@@ -6,7 +6,7 @@
 - Timezone: America/New_York
 - Created At: 2024-10-21T15:48:20Z
 - Contact Email: info@dvjewelrydesigns.com
-- Updated At: 2026-12-07T00:41:53.865Z
+- Updated At: 2026-12-14T00:42:38.253Z
 
 ## Products
 
@@ -206,7 +206,7 @@
     Availability: Available
     Price: $2,095.00 USD
 - [Blue Natural Zircon Gemstone Beach Ring | Sterling Silver](https://dvjewelrydesigns.com/products/zircons-sea-fan-coral-ring): Blue Natural Zircon Gemstone Beach Ring in hand-sculpted sterling silver features three natural blue zircon stones, sea fan coral details, and polished oxidation finish.
-  Updated: 2026-11-29T05:21:40Z
+  Updated: 2026-12-12T20:40:04Z
   Vendor: DV Jewelry Designs
   Product Type: 
   Availability: Available
@@ -314,7 +314,7 @@
     Availability: Available
     Price: $210.00 USD
 - [Sea Fan Coral Pendant - Sterling Silver Beach Jewelry | DV Designs](https://dvjewelrydesigns.com/products/handmade-coral-sea-fan-silver-pendant-with-tiny-sea-bubbles): Hand-sculpted sea fan coral pendant in sterling silver with tiny bubbles. 2 3/8" unique beach-inspired design. Lost wax casting. Perfect ocean lover gift.
-  Updated: 2026-11-29T05:21:41Z
+  Updated: 2026-12-12T20:39:14Z
   Vendor: DV Jewelry Designs
   Product Type: 
   Availability: Available
@@ -326,10 +326,10 @@
   - [Polished](https://dvjewelrydesigns.com/products/handmade-coral-sea-fan-silver-pendant-with-tiny-sea-bubbles?variant=49341241164061)
     Availability: Available
     Price: $230.00 USD
-- [Raw Diamond Twig Pendant in Sterling Silver](https://dvjewelrydesigns.com/products/raw-rough-diamond-hand-sculpted-pendant-in-sterling-silver): Unique hand-sculpted diamond pendant by DV Jewelry Designs. One-of-a-kind raw rough diamond set in sterling silver twig style design.
-  Updated: 2026-11-29T07:07:13Z
+- [Raw Diamond Necklace – Sterling Silver Twig Pendant](https://dvjewelrydesigns.com/products/raw-rough-diamond-hand-sculpted-pendant-in-sterling-silver): Shop a handmade raw diamond necklace featuring a natural 1.5ct rough diamond in a sterling silver twig pendant. One-of-a-kind jewelry by DV Jewelry Designs.
+  Updated: 2026-12-13T06:03:05Z
   Vendor: DV Jewelry Designs
-  Product Type: 
+  Product Type: Necklace Pendant
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0905/9903/1069/files/raw-rough-diamond-hand-sculpted-pendant-in-sterling-silver-528277.jpg?v=1741121957
   - [Oxidized / Pendant Only (No Chain)](https://dvjewelrydesigns.com/products/raw-rough-diamond-hand-sculpted-pendant-in-sterling-silver?variant=49357722222877)
@@ -508,7 +508,7 @@
     Availability: Available
     Price: $305.00 USD
 - [Beach Style Wedding Band Starfish Jewelry](https://dvjewelrydesigns.com/products/fan-coral-cuff): Hand-sculpted Sea Fan Coral Cuff Bracelet in Sterling Silver with optional customization options. Perfect for wrist sizes Small to X-Large.
-  Updated: 2026-11-24T19:53:01Z
+  Updated: 2026-12-12T20:36:55Z
   Vendor: DV Jewelry Designs
   Product Type: 
   Availability: Available
@@ -735,7 +735,7 @@
     Availability: Available
     Price: $1,365.00 USD
 - [DV Jewelry Designs Gift Card - Perfect for any occasion](https://dvjewelrydesigns.com/products/gift-card): Give the gift of choice with a gift card for that special someone who is hard to shop for.
-  Updated: 2026-11-24T19:53:02Z
+  Updated: 2026-12-12T20:20:19Z
   Vendor: DV Jewelry Designs
   Product Type: Gift Card
   Availability: Available
@@ -770,8 +770,8 @@
   - [$500.00](https://dvjewelrydesigns.com/products/gift-card?variant=50733882147101)
     Availability: Available
     Price: $500.00 USD
-- [Gold Twig Wedding Band - Hand-Sculpted Branch Ring | DV Jewelry](https://dvjewelrydesigns.com/products/twig-branch-wedding-band-in-solid-gold): Hand-sculpted solid gold twig branch wedding band. Stackable, nature-inspired, perfect as a unique wedding ring or anniversary band | DV Jewelry Designs.
-  Updated: 2026-11-24T19:53:01Z
+- [Twig Wedding Band – Hand-Sculpted Gold Branch Ring | DV Jewelry](https://dvjewelrydesigns.com/products/twig-branch-wedding-band-in-solid-gold): Discover a hand-sculpted solid gold twig wedding band. A nature-inspired, stackable branch ring for weddings and anniversaries. Shop DV Jewelry Designs.
+  Updated: 2026-12-12T18:14:15Z
   Vendor: DV Jewelry Designs
   Product Type: Ring
   Availability: Available
@@ -1020,8 +1020,8 @@
   - [11.5](https://dvjewelrydesigns.com/products/topaz-ring-starfish-sea-fan-coral-design?variant=49741961429277)
     Availability: Available
     Price: $400.00 USD
-- [Radiant Cut Moissanite Engagement Ring | 1.5ct Solitaire](https://dvjewelrydesigns.com/products/radiant-cut-moissanite-engagement-ring): Radiant Cut Moissanite Engagement Ring, hand-sculpted using the lost wax method. Features a 1.5ct stone, with a ring box and small ring tote included.
-  Updated: 2026-11-24T19:53:01Z
+- [Radiant Cut Moissanite Engagement Ring | 14k Gold Twig](https://dvjewelrydesigns.com/products/radiant-cut-moissanite-engagement-ring): Radiant Cut Moissanite Engagement Ring, hand-sculpted using the lost wax method. Features a 1.5ct stone, with a ring box and small ring tote included.
+  Updated: 2026-12-12T19:59:05Z
   Vendor: DV Jewelry Designs
   Product Type: Ring
   Availability: Available
@@ -1177,7 +1177,7 @@
     Availability: Available
     Price: $2,350.00 USD
 - [Radiant Cut Moissanite | Bridal Set with Ring Guard Style](https://dvjewelrydesigns.com/products/radiant-cut-moissanite-ring-guard-style-bridal-set): Radiant Cut Moissanite bridal set featuring a 1.5ct radiant stone and branch-style ring guard. Includes GRA certificate, warranty card, ring box, and ring tote.
-  Updated: 2026-12-03T02:05:49Z
+  Updated: 2026-12-12T20:19:14Z
   Vendor: DV Jewelry Designs
   Product Type: Ring
   Availability: Available
@@ -1583,7 +1583,7 @@
   Image: https://cdn.shopify.com/s/files/1/0905/9903/1069/files/sea-fan-coral-pendant-607807.jpg?v=1741121956
   Price: $255.00 USD
 - [Pear Shaped Aquamarine | Twig Engagement Ring or Wedding Set](https://dvjewelrydesigns.com/products/pear-shaped-aquamarine-twig-engagement-ring-wedding-set): Pear Shaped Aquamarine twig engagement ring or wedding set, hand-sculpted and made to order in 14k rose gold. Features a 7 × 5mm, 0.70 carat gemstone.
-  Updated: 2026-11-24T19:53:02Z
+  Updated: 2026-12-12T20:03:46Z
   Vendor: DV Jewelry Designs
   Product Type: 
   Availability: Available
@@ -1739,7 +1739,7 @@
     Availability: Available
     Price: $1,800.00 USD
 - [Driftwood Style Blue Sapphire Wedding Band in Sterling Silver | DV Jewelry Designs](https://dvjewelrydesigns.com/products/driftwood-style-blue-sapphire-wedding-band): Hand-sculpted driftwood wedding band with a 3mm natural blue sapphire. Sterling silver in oxidized or polished finish. Sizes 3.5–9.5. Unique nature-inspired ring.
-  Updated: 2026-10-19T03:03:36Z
+  Updated: 2026-12-12T20:15:47Z
   Vendor: DV Jewelry Designs
   Product Type: Ring
   Availability: Available
@@ -1865,7 +1865,7 @@
     Availability: Available
     Price: $495.00 USD
 - [Peridot Leaf Ring - Sterling Silver Vine Design | DV Jewelry](https://dvjewelrydesigns.com/products/the-maddox-ring): Handmade nature inspired jewelry with a 2mm peridot stone, created in memory of precious little Maddox.
-  Updated: 2026-08-31T23:13:59Z
+  Updated: 2026-12-13T20:23:31Z
   Vendor: DV Jewelry Designs
   Product Type: Ring
   Availability: Available
@@ -2390,7 +2390,7 @@
     Availability: Available
     Price: $1,900.00 USD
 - [Rough Diamond Ring - Sterling Silver Twig Design | DV Jewelry](https://dvjewelrydesigns.com/products/rough-diamond-hand-sculpted-ring-in-sterling-silver): Handmade nature-inspired jewelry: Raw Diamond Sterling Silver Engagement Ring with twig and leaf detail. One-of-a-kind beauty for the nature lover.
-  Updated: 2026-08-31T23:14:02Z
+  Updated: 2026-12-12T20:17:56Z
   Vendor: DV Jewelry Designs
   Product Type: 
   Availability: Available
@@ -2480,7 +2480,7 @@
     Availability: Available
     Price: $575.00 USD
 - [Oval Moissanite Ring - 14k Gold Twig Engagement Ring | DV Jewelry](https://dvjewelrydesigns.com/products/oval-moissanite-diamond-twig-style-ring): Handmade Branch Style Moissanite Diamond Ring in 14k Yellow & White Gold. Conflict-free & sustainable with a radiant cut Moissanite gemstone.
-  Updated: 2026-12-03T01:48:59Z
+  Updated: 2026-12-12T20:02:06Z
   Vendor: DV Jewelry Designs
   Product Type: Ring
   Availability: Available
@@ -2636,7 +2636,7 @@
     Availability: Available
     Price: $1,800.00 USD
 - [Three Moissanite Ring Set - 14k Gold Bridal Set | DV Jewelry](https://dvjewelrydesigns.com/products/three-round-moissanite-twig-bridal-set): Beautiful Moissanite Diamond Ring in 14k Yellow & White Gold. Conflict-free & sustainable. Perfect for that special someone.
-  Updated: 2026-12-03T05:42:37Z
+  Updated: 2026-12-12T20:07:17Z
   Vendor: DV Jewelry Designs
   Product Type: Ring
   Availability: Available
@@ -2792,7 +2792,7 @@
     Availability: Available
     Price: $2,700.00 USD
 - [Moissanite Beach Ring - Starfish Coral 14k Gold | DV Jewelry](https://dvjewelrydesigns.com/products/round-moissanite-beach-ring): Handmade 14k gold beach-style ring with round moissanite, starfish & coral details. Conflict-free & sustainable. Perfect bridal or anniversary ring | DV Jewelry.
-  Updated: 2026-12-04T00:09:31Z
+  Updated: 2026-12-12T20:04:27Z
   Vendor: DV Jewelry Designs
   Product Type: Ring
   Availability: Available
@@ -2948,7 +2948,7 @@
     Availability: Available
     Price: $1,800.00 USD
 - [Three Stone Moissanite Ring - 14k Gold Leaf & Twig | DV Jewelry](https://dvjewelrydesigns.com/products/three-moissanite-leaf-twig-ring): Hand-sculpted 14k gold three-stone moissanite engagement ring with leaf & twig details. Conflict-free, nature-inspired bridal jewelry | DV Jewelry Designs.
-  Updated: 2026-12-03T04:48:51Z
+  Updated: 2026-12-12T20:05:20Z
   Vendor: DV Jewelry Designs
   Product Type: Ring
   Availability: Available
@@ -3625,7 +3625,7 @@
     Availability: Available
     Price: $325.00 USD
 - [Solid Gold Twig Pendant with Rough Uncut Diamond | DV Jewelry Designs](https://dvjewelrydesigns.com/products/solid-gold-twig-pendant-with-rough-uncut-diamond): Hand-sculpted 14k gold twig pendant with a 1.4–1.75ct cruelty-free rough diamond. White, yellow, or rose gold with 16–20" chain. A unique nature-inspired gift.
-  Updated: 2026-11-29T07:09:15Z
+  Updated: 2026-12-12T20:25:45Z
   Vendor: DV Jewelry Designs
   Product Type: Necklace Pendant
   Availability: Available
@@ -3775,8 +3775,8 @@
 
 ## Collections
 
-- [Raw Diamond Jewelry](https://dvjewelrydesigns.com/collections/rawdiamondjewelry): Shop handmade raw diamond rings, necklaces and pendants in gold and sterling silver. Discover twig engagement rings hand-sculpted in North Carolina.
-  Updated: 2026-11-04T16:55:05Z
+- [Raw Diamond Jewelry](https://dvjewelrydesigns.com/collections/rawdiamondjewelry): Shop handmade raw and rough diamond jewelry, including rings, necklaces and pendants in gold and sterling silver. Hand-sculpted in North Carolina.
+  Updated: 2026-12-12T18:02:59Z
   Total Products: 25
 - [Beach Style Jewelry](https://dvjewelrydesigns.com/collections/beachy-styles): Handcrafted beach jewelry with starfish, coral & shell designs. Ocean-inspired rings, necklaces & earrings in sterling silver & gold.
   Updated: 2026-11-16T17:34:53Z
@@ -3791,7 +3791,7 @@
   Updated: 2026-07-09T17:56:35Z
   Total Products: 6
 - [Necklaces & Pendants](https://dvjewelrydesigns.com/collections/necklaces-pendants): Artisan necklaces & pendants with raw diamonds, gemstones & nature motifs. Handmade in sterling silver & gold. Unique nature-inspired jewelry.
-  Updated: 2026-11-04T15:09:55Z
+  Updated: 2026-12-12T18:02:59Z
   Total Products: 21
 - [Moissanite Jewelry](https://dvjewelrydesigns.com/collections/moissanite-jewelry): Handcrafted moissanite rings, necklaces & earrings in silver & gold. Ethical, brilliant alternative to diamonds. Nature-inspired artisan designs.
   Updated: 2026-10-23T14:14:34Z
@@ -3800,7 +3800,7 @@
   Updated: 2026-07-09T17:56:02Z
   Total Products: 5
 - [Recommended products (Seguno)](https://dvjewelrydesigns.com/collections/recommended-products-seguno): This collection was generated by the Seguno app for use in email marketing and is not available on any sales channels. By default, it is configured to show your best- products that are in stock and not free.
-  Updated: 2026-11-16T17:34:53Z
+  Updated: 2026-12-12T18:02:59Z
   Total Products: 135
 - [One-of-a-Kind Jewelry](https://dvjewelrydesigns.com/collections/one-of-a-kind-jewelry): Discover unique one-of-a-kind jewelry pieces. Handcrafted rings, necklaces & pendants featuring raw diamonds, gemstones & nature-inspired designs.
   Updated: 2026-11-19T21:04:39Z
@@ -3890,13 +3890,15 @@
   Updated: 2026-02-02T18:29:08Z
 - [About DV Jewelry Designs](https://dvjewelrydesigns.com/pages/about): Hi! I'm Dawn, and I love what I do! I express myself & my personality through my love of sculpting and designing! We all start somewhere to end up ...
   Updated: 2026-05-20T17:34:28Z
+- [Frequently Asked Questions - DV Jewelry Designs | Handcrafted Nature-Inspired Jewelry](https://dvjewelrydesigns.com/pages/faq): Have a question? You're in the right place. Browse our most frequently asked questions below, or contact us and we'll be happy to help.Custom & Mad...
+  Updated: 2026-12-07T16:24:35Z
 - [Refund and Resizing Policy with DV Jewelry Designs](https://dvjewelrydesigns.com/pages/refund-and-resizing-policy): Refund policy Returns Our policy lasts 14 days. If 14 days have gone by since your purchase, unfortunately, we can’t offer you a refund or exchange...
   Updated: 2026-09-17T21:20:14Z
 
 ## Policies
 
 - [Privacy Policy](https://dvjewelrydesigns.com/policies/privacy-policy)
-  Updated: 2026-10-30T00:12:52Z
+  Updated: 2026-12-08T19:52:25Z
 - [Shipping Policy](https://dvjewelrydesigns.com/policies/shipping-policy)
   Updated: 2026-06-23T20:43:03Z
 - [Refund Policy](https://dvjewelrydesigns.com/policies/refund-policy)
