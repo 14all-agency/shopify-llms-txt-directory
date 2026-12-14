@@ -6,7 +6,7 @@
 - Timezone: Europe/Rome
 - Created At: 2021-01-09T19:52:42Z
 - Contact Email: opartysrl@gmail.com
-- Updated At: 2026-12-07T00:30:42.171Z
+- Updated At: 2026-12-14T00:37:46.123Z
 
 ## Products
 
@@ -415,6 +415,112 @@
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0526/0424/0034/products/Schermata2022-06-15alle16.09.00.png?v=1655304009
   Price: 79,90 € EUR
+- [Cornice Photo Booth Personalizzata per Feste | Oparty](https://www.oparty.it/products/cornice-photo-booth-personalizzata): Crea la tua cornice photo booth personalizzata in Forex PVC con stampa UV. Ideale per matrimoni, compleanni, lauree ed eventi. Scopri Oparty.
+  Updated: 2026-12-09T07:02:33Z
+  Vendor: Oparty
+  Product Type: Cornici
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0526/0424/0034/files/7cf07f86f20d_cornice_fotografica_laurea_con_alloro_e_diploma.png?v=1796756624
+  - [Laurea / Modello 1](https://www.oparty.it/products/cornice-photo-booth-personalizzata?variant=42272105922722)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0526/0424/0034/files/7cf07f86f20d_cornice_fotografica_laurea_con_alloro_e_diploma.png?v=1796756624
+    Price: 134,90 € EUR
+  - [Laurea / Modello 2](https://www.oparty.it/products/cornice-photo-booth-personalizzata?variant=55334130418010)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0526/0424/0034/files/7e28cf97840e_portafoto_laurea_con_alloro_e_diploma.png?v=1796757917
+    Price: 134,90 € EUR
+  - [Matrimonio / Modello 1](https://www.oparty.it/products/cornice-photo-booth-personalizzata?variant=55334130450778)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0526/0424/0034/files/882f1933247e_cornice_floreale_nuziale_con_fedi_d_oro.png?v=1796756640
+    Price: 134,90 € EUR
+  - [Matrimonio / Modello 2](https://www.oparty.it/products/cornice-photo-booth-personalizzata?variant=55334130483546)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0526/0424/0034/files/284c5db0c166_cornice_nuziale_floreale_in_oro_e_avorio.png?v=1796757974
+    Price: 134,90 € EUR
+  - [Battesimo / Modello 1](https://www.oparty.it/products/cornice-photo-booth-personalizzata?variant=55334130516314)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0526/0424/0034/files/60ac49ea0f0a_cornice_battesimale_con_colomba_e_fiocco.png?v=1796761571
+    Price: 134,90 € EUR
+  - [Battesimo / Modello 2](https://www.oparty.it/products/cornice-photo-booth-personalizzata?variant=55334130549082)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0526/0424/0034/files/965b8b4f323e_cornice_battesimale_rosa_e_azzurra.png?v=1796763258
+    Price: 134,90 € EUR
+  - [Eventi aziendali / Modello 1](https://www.oparty.it/products/cornice-photo-booth-personalizzata?variant=55334130581850)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0526/0424/0034/files/3bd185c3e1b6_cornice_fotografica_corporate_blu_e_oro.png?v=1796763299
+    Price: 134,90 € EUR
+  - [Eventi aziendali / Modello 2](https://www.oparty.it/products/cornice-photo-booth-personalizzata?variant=55334130614618)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0526/0424/0034/files/e4335cf08e07_cornice_fotografica_gala_nera_e_oro.png?v=1796763208
+    Price: 134,90 € EUR
+  - [Pride / Modello 1](https://www.oparty.it/products/cornice-photo-booth-personalizzata?variant=55334130647386)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0526/0424/0034/files/67141f111b9a_cornice_arcobaleno_con_cuori_e_coriandoli.png?v=1796757001
+    Price: 134,90 € EUR
+  - [Pride / Modello 2](https://www.oparty.it/products/cornice-photo-booth-personalizzata?variant=55334130680154)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0526/0424/0034/files/bfcefe442170_cornice_fotografica_arcobaleno_con_cuori_scintilla.png?v=1796756665
+    Price: 134,90 € EUR
+  - [Gaming / Modello 1](https://www.oparty.it/products/cornice-photo-booth-personalizzata?variant=55334130712922)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0526/0424/0034/files/34a9151e9f94_cornice-gaming-neon-rgb.png?v=1796765191
+    Price: 134,90 € EUR
+  - [Gaming / Modello 2](https://www.oparty.it/products/cornice-photo-booth-personalizzata?variant=55334130745690)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0526/0424/0034/files/6eaafcf8ba62_cornice-gaming-retro-arcade.png?v=1796765701
+    Price: 134,90 € EUR
+  - [Laurea / Modello 3](https://www.oparty.it/products/cornice-photo-booth-personalizzata?variant=55334925631834)
+    Availability: Not Available
+    Image: https://cdn.shopify.com/s/files/1/0526/0424/0034/files/a_vertical_poster_like_photo_booth_frame_design_o.png?v=1796771845
+    Price: 134,90 € EUR
+  - [Laurea / Modello 4](https://www.oparty.it/products/cornice-photo-booth-personalizzata?variant=55334925664602)
+    Availability: Not Available
+    Image: https://cdn.shopify.com/s/files/1/0526/0424/0034/files/a_clean_graphic_photo_frame_template_for_a_graduat.png?v=1796771845
+    Price: 134,90 € EUR
+  - [Battesimo / Modello 3](https://www.oparty.it/products/cornice-photo-booth-personalizzata?variant=55334925697370)
+    Availability: Not Available
+    Image: https://cdn.shopify.com/s/files/1/0526/0424/0034/files/a_vertical_portrait_graphic_a_decorative_photo_fr.png?v=1796771845
+    Price: 134,90 € EUR
+  - [Battesimo / Modello 4](https://www.oparty.it/products/cornice-photo-booth-personalizzata?variant=55334925730138)
+    Availability: Not Available
+    Image: https://cdn.shopify.com/s/files/1/0526/0424/0034/files/a_vertical_portrait_photo_frame_style_graphic_fram.png?v=1796771845
+    Price: 134,90 € EUR
+  - [Eventi aziendali / Modello 3](https://www.oparty.it/products/cornice-photo-booth-personalizzata?variant=55334925762906)
+    Availability: Not Available
+    Image: https://cdn.shopify.com/s/files/1/0526/0424/0034/files/a_clean_graphic_photo_frame_template_portrait_fo.png?v=1796771845
+    Price: 134,90 € EUR
+  - [Eventi aziendali / Modello 4](https://www.oparty.it/products/cornice-photo-booth-personalizzata?variant=55334925795674)
+    Availability: Not Available
+    Image: https://cdn.shopify.com/s/files/1/0526/0424/0034/files/a_clean_flat_graphic_photo_booth_frame_design_no.png?v=1796771844
+    Price: 134,90 € EUR
+  - [Laurea / Modello 5](https://www.oparty.it/products/cornice-photo-booth-personalizzata?variant=55334938411354)
+    Availability: Not Available
+    Image: https://cdn.shopify.com/s/files/1/0526/0424/0034/files/cornice_fotografica_di_laurea_elegante.png?v=1796771845
+    Price: 134,90 € EUR
+  - [Matrimonio / Modello 3](https://www.oparty.it/products/cornice-photo-booth-personalizzata?variant=55334938444122)
+    Availability: Not Available
+    Image: https://cdn.shopify.com/s/files/1/0526/0424/0034/files/cornice_fotografica_nuziale_floreale_rosa_e_oro.png?v=1796771845
+    Price: 134,90 € EUR
+  - [Matrimonio / Modello 4](https://www.oparty.it/products/cornice-photo-booth-personalizzata?variant=55334938476890)
+    Availability: Not Available
+    Image: https://cdn.shopify.com/s/files/1/0526/0424/0034/files/cornice_floreale_con_cuore_dorato.png?v=1796771844
+    Price: 134,90 € EUR
+  - [Battesimo / Modello 5](https://www.oparty.it/products/cornice-photo-booth-personalizzata?variant=55334938509658)
+    Availability: Not Available
+    Image: https://cdn.shopify.com/s/files/1/0526/0424/0034/files/cornice_del_battesimo_con_colomba_e_croce.png?v=1796771844
+    Price: 134,90 € EUR
+  - [Eventi aziendali / Modello 5](https://www.oparty.it/products/cornice-photo-booth-personalizzata?variant=55334938542426)
+    Availability: Not Available
+    Image: https://cdn.shopify.com/s/files/1/0526/0424/0034/files/cornice_fotografica_blu_oro_elegante.png?v=1796771844
+    Price: 134,90 € EUR
+  - [Pride / Modello 3](https://www.oparty.it/products/cornice-photo-booth-personalizzata?variant=55334938575194)
+    Availability: Not Available
+    Image: https://cdn.shopify.com/s/files/1/0526/0424/0034/files/cornice_arcobaleno_festosa_con_cuori_lucenti.png?v=1796771844
+    Price: 134,90 € EUR
+  - [Gaming / Modello 3](https://www.oparty.it/products/cornice-photo-booth-personalizzata?variant=55334938607962)
+    Availability: Not Available
+    Image: https://cdn.shopify.com/s/files/1/0526/0424/0034/files/cornice_neon_gaming_con_controller_retro.png?v=1796771845
+    Price: 134,90 € EUR
 - [Facce giganti - accessori per feste ed eventi | Oparty.it](https://www.oparty.it/products/facce-giganti): Crea facce giganti dei tuoi amici per fare fotografie divertenti. Ideali per matrimoni, compleanni, eventi aziendali, baby shower, lauree, feste private.
   Updated: 2026-06-17T14:43:36Z
   Vendor: Oparty
@@ -648,57 +754,60 @@
 
 ## Collections
 
-- [Cornici Social Networks](https://www.oparty.it/collections/cornici-social-networks): Cornici photo booth a tema social networks. Ideali per divertire gli ospiti durante le feste, eventi privati e aziendali. Personalizza il tuo party!
-  Updated: 2026-11-25T12:08:52Z
+- [Cornici Social Networks](https://www.oparty.it/collections/cornici-social-networks): Cornici photo booth a tema social (Instagram, TikTok, Facebook) personalizzabili con nome e hashtag. Perfette per feste ed eventi. Spedizione 24/48h.
+  Updated: 2026-12-08T17:32:03Z
   Total Products: 6
-- [Tutte Le Cornici](https://www.oparty.it/collections/cornici-personalizzate): Scopri la gamma di cornici oparty: il contenuto lo scegli tu! Ideale per eventi e festeggiamenti. Personalizzabili al 100% anche da mobile. Spedizione 24h
-  Updated: 2026-11-25T12:08:52Z
+- [Tutte Le Cornici](https://www.oparty.it/collections/cornici-personalizzate): Tutte le cornici photo booth personalizzate Oparty per matrimoni, lauree, compleanni, comunioni ed eventi aziendali. Anteprima online. Spedizione 24/48h.
+  Updated: 2026-12-08T23:32:00Z
   Total Products: 30
 - [Tutti i Prodotti](https://www.oparty.it/collections/tutti-i-prodotti): Scopri tutti i prodotti personalizzabili Oparty per rendere unico il tuo evento! Cornici selfie, striscioni, accessori photo booth, oggetti giganti, etc.
-  Updated: 2026-11-25T12:08:52Z
+  Updated: 2026-12-08T23:32:00Z
   Total Products: 43
 - [OrderlyEmails - Recommended Products](https://www.oparty.it/collections/orderlyemails-recommended-products): This collection is used by the OrderlyEmails app, to make product recommendations in your notification emails, which automatically update over time. This service is currenty provided for FREE, with any theme purchase. Recommended products shown in your email are automatically updated every 4 hours, to match this collection. By default, your Best- products (that are in stock & not already purchased) will be recommended. You can modify the rules below to change which products are recommended. Products at the top of the list are more likely to be shown. To enable/disable recommendations in your emails, login to the OrderlyEmails app (Shopify Admin -> Apps) and add the "Recommended products" section to an email in the editor. Note: This collection is "hidden", it is not be visible on your website.
-  Updated: 2026-11-25T12:08:52Z
+  Updated: 2026-12-08T23:32:00Z
   Total Products: 47
-- [Cornici Natale e Capodanno](https://www.oparty.it/collections/natale-e-capodanno): Cornici photo booth a tema di Natale e Capodanno. Ideali per divertire gli ospiti durante le feste, eventi privati e aziendali. Personalizza il tuo party!
-  Updated: 2023-12-16T21:47:37Z
+- [Cornici Natale e Capodanno](https://www.oparty.it/collections/natale-e-capodanno): Cornici photo booth a tema Natale e Capodanno, personalizzabili con auguri e grafica. Perfette per feste in casa e in ufficio. Spedizione 24/48h.
+  Updated: 2026-12-08T17:32:04Z
   Total Products: 2
-- [Tutti Gli Accessori](https://www.oparty.it/collections/tutti-gli-accessori): Scopri la nostra collezione di accessori personalizzabili. Ideale per coinvolgere gli invitati e fare fotografie divertenti. Spedizione gratuita 24/48h
-  Updated: 2026-07-23T12:22:07Z
+- [Tutti Gli Accessori](https://www.oparty.it/collections/tutti-gli-accessori): Accessori per photo booth: supporti e tutto il necessario per scatti perfetti a feste ed eventi. Pratici e resistenti. Spedizione express 24/48h.
+  Updated: 2026-12-08T17:32:04Z
   Total Products: 7
-- [Cornici Wedding](https://www.oparty.it/collections/cornici-wedding): Scopri le nostra collezione di cornici a tema wedding. Ideale per coinvolgere gli invitati e fare fotografie divertenti. Spedizione gratuita 24/48 ore.
-  Updated: 2026-11-25T12:08:52Z
-  Total Products: 15
-- [Wedding - Matrimonio](https://www.oparty.it/collections/wedding): Scopri la nostra collezione di prodotti a tema wedding. Ideale per coinvolgere gli invitati e fare fotografie divertenti. Spedizione gratuita 24/48 ore.
-  Updated: 2026-11-25T12:08:52Z
+- [Cornici Wedding](https://www.oparty.it/collections/cornici-wedding): Cornici photo booth personalizzate per matrimonio con nomi, data e grafica dedicata. Divertimento per gli invitati e ricordi unici. Spedizione 24/48h.
+  Updated: 2026-12-08T23:32:00Z
+  Total Products: 14
+- [Wedding - Matrimonio](https://www.oparty.it/collections/wedding): Cornici photo booth, tele e allestimenti personalizzati per matrimonio. Divertimento per gli ospiti e ricordi unici. Stampa HD e spedizione express 24/48h.
+  Updated: 2026-12-08T18:21:22Z
   Total Products: 17
 - [Social](https://www.oparty.it/collections/social): Scopri la nostra collezione di prodotti a tema social. Ideale per coinvolgere gli invitati e fare fotografie divertenti. Spedizione gratuita 24/48 ore.
   Updated: 2026-11-25T12:08:52Z
   Total Products: 8
-- [Laurea](https://www.oparty.it/collections/laurea)
-  Updated: 2026-11-25T12:08:52Z
+- [Laurea](https://www.oparty.it/collections/laurea): Cornici photo booth personalizzate per laurea con nome, facoltà e data. Perfette per foto di gruppo e per festeggiare il traguardo. Spedizione 24/48h.
+  Updated: 2026-12-08T17:31:15Z
   Total Products: 11
-- [Comunione](https://www.oparty.it/collections/comunione)
-  Updated: 2026-11-25T12:08:52Z
+- [Comunione](https://www.oparty.it/collections/comunione): Cornici photo booth personalizzate per la Prima Comunione con nome e data. Divertimento per grandi e piccini e ricordi di giornata. Spedizione 24/48h.
+  Updated: 2026-12-08T17:31:16Z
   Total Products: 12
-- [Compleanno](https://www.oparty.it/collections/compleanni)
-  Updated: 2026-11-25T12:08:52Z
+- [Compleanno](https://www.oparty.it/collections/compleanni): Cornici photo booth personalizzate per compleanno con nome ed età. Scatti divertenti e ricordi per ogni festa, a ogni età. Spedizione express 24/48h.
+  Updated: 2026-12-08T17:31:16Z
   Total Products: 9
 - [Neon](https://www.oparty.it/collections/neon)
   Updated: 2023-11-12T19:03:41Z
   Total Products: 0
-- [Neonato](https://www.oparty.it/collections/neonati)
-  Updated: 2026-06-08T13:10:11Z
+- [Neonato e Battesimo](https://www.oparty.it/collections/neonati): Striscioni nascita, cornici photo booth e prodotti personalizzati per baby shower, nascita e battesimo. Personalizza nome e data. Spedizione 24/48h.
+  Updated: 2026-12-08T17:31:18Z
   Total Products: 5
 - [Roll-Up Personalizzati per Eventi](https://www.oparty.it/collections/roll-up-personalizzati-per-eventi): Roll-up pubblicitari personalizzati per il tuo evento! Disponibili in tre formati, tutti con stampa digitale ad alta definizione e telaio in legno inclusi!
   Updated: 2026-07-23T12:25:33Z
   Total Products: 3
-- [Foto su Tela con Cornice](https://www.oparty.it/collections/foto-su-tela-con-cornice): Trasforma i tuoi ricordi più belli in un quadro su tela canvas, con o senza telaio in legno. Perfetta per matrimoni, lauree, compleanni, comunioni, eventi aziendali e per celebrare la nascita di un bambino.
-  Updated: 2026-07-23T13:06:39Z
+- [Foto su Tela con Cornice](https://www.oparty.it/collections/foto-su-tela-con-cornice): Rivivi il tuo evento con una foto su tela personalizzata Oparty. Stampa il tuo scatto preferito con o senza telaio in legno, in quattro formati.
+  Updated: 2026-12-08T23:05:28Z
   Total Products: 6
-- [Eventi Aziendali - Prodotti Personalizzati](https://www.oparty.it/collections/eventi-aziendali)
-  Updated: 2026-11-25T12:08:52Z
+- [Eventi Aziendali - Prodotti Personalizzati](https://www.oparty.it/collections/eventi-aziendali): Cornici photo booth, roll-up e tele personalizzati con il tuo logo per eventi aziendali, fiere e team building. Stampa HD e spedizione express 24/48h.
+  Updated: 2026-12-08T17:31:17Z
   Total Products: 8
+- [Pride](https://www.oparty.it/collections/pride): Prodotti personalizzati per il Gay Pride: cornici photo booth, roll-up e allestimenti arcobaleno per manifestazioni, carri ed eventi come il Pride Village della tua città.
+  Updated: 2026-12-08T23:32:00Z
+  Total Products: 6
 
 ## Store Pages
 
@@ -708,15 +817,23 @@
   Updated: 2022-06-02T20:14:48Z
 - [FAQs](https://www.oparty.it/pages/pushdaddy-faq-1): Your FAQ content here
   Updated: 2024-01-11T18:17:22Z
+- [Sconti Matrimoni 2027-2028](https://www.oparty.it/pages/sconti-matrimoni-2027-2028): Sconti Matrimoni 2027-2028 Organizzi il tuo matrimonio nel 2027 o 2028? Approfitta delle promozioni Oparty su cornici photo booth, tele e allestime...
+  Updated: 2026-12-08T18:20:43Z
+- [Pacchetto Matrimonio](https://www.oparty.it/pages/pacchetto-matrimonio)
+  Updated: 2026-12-08T21:29:23Z
+- [Il Laboratorio del tuo Party](https://www.oparty.it/pages/laboratorio-del-party): Il Laboratorio del tuo Party — crea con noi la tua grafica personalizzata.
+  Updated: 2026-12-09T11:20:48Z
+- [Lavora con noi](https://www.oparty.it/pages/lavora-con-noi): Diventa Partner Oparty — il programma B2B dedicato a professionisti e aziende che lavorano con eventi.
+  Updated: 2026-12-09T11:24:23Z
 
 ## Policies
 
 - [Privacy Policy](https://www.oparty.it/policies/privacy-policy)
-  Updated: 2023-11-14T11:30:00Z
+  Updated: 2026-12-08T16:35:14Z
 - [Shipping Policy](https://www.oparty.it/policies/shipping-policy)
-  Updated: 2022-10-22T06:40:46Z
+  Updated: 2026-12-08T10:20:30Z
 - [Refund Policy](https://www.oparty.it/policies/refund-policy)
-  Updated: 2023-11-12T18:36:50Z
+  Updated: 2026-12-08T10:21:16Z
 - [Terms of Service](https://www.oparty.it/policies/terms-of-service)
   Updated: 2023-11-14T11:28:27Z
 - [Contact Information](https://www.oparty.it/policies/contact-information)
