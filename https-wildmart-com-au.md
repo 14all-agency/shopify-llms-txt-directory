@@ -6,7 +6,7 @@
 - Timezone: Australia/Melbourne
 - Created At: 2026-01-21T05:18:30Z
 - Contact Email: ash@heaustralia.com.au
-- Updated At: 2026-12-07T00:32:27.877Z
+- Updated At: 2026-12-14T00:37:56.076Z
 
 ## Products
 
@@ -2283,7 +2283,7 @@
 ## Policies
 
 - [Privacy Policy](https://wildmart.com.au/policies/privacy-policy)
-  Updated: 2026-10-31T02:48:42Z
+  Updated: 2026-12-09T09:56:50Z
 - [Shipping Policy](https://wildmart.com.au/policies/shipping-policy)
   Updated: 2026-03-18T07:18:06Z
 - [Refund Policy](https://wildmart.com.au/policies/refund-policy)
