@@ -10,7 +10,7 @@ Founded in 2021 and based in 74564 Crailsheim Germany, AnicBeauty was born from 
 - Created At: 2024-12-21T15:29:50Z
 - Contact Email: info@anicbeauty.de
 - Address: 74564 Crailsheim
-- Updated At: 2026-12-07T00:43:05.131Z
+- Updated At: 2026-12-14T00:49:00.503Z
 
 ## Products
 
@@ -111,7 +111,7 @@ Founded in 2021 and based in 74564 Crailsheim Germany, AnicBeauty was born from 
     Image: https://cdn.shopify.com/s/files/1/0910/9114/0872/files/Hailicare-purateur-ultrasonique-pour-la-peau-du-visage-appareil-EMS-micro-courant-pour-pelletage-du-visage.jpg_640x640_acfbb146-48dd-411f-84ac-a84bf5863200_1.jpg?v=1789645560
     Price: 13,95 € EUR
 - [Forever Aloe Lips – Lippenpflege 3er-Pack | LUX-Anic](https://anicbeauty.de/products/pack-3forever-aloe-lips™-with-jojoba-powerful-soothing-moisture-for-any-season): Forever Aloe Lips mit Aloe Vera, Jojobaöl und natürlichen Wachsen. Pflegender Lippenbalsam für trockene Lippen im praktischen 3er-Pack.
-  Updated: 2026-12-02T08:08:27Z
+  Updated: 2026-12-08T20:42:35Z
   Vendor: LUX-Anic
   Product Type: Forever Skin and Personal care
   Availability: Available
@@ -499,16 +499,16 @@ Founded in 2021 and based in 74564 Crailsheim Germany, AnicBeauty was born from 
 ## Collections
 
 - [Startseite](https://anicbeauty.de/collections/home-page): LUX-Anic – Dein Shop für Forever Living Naturkosmetik, Aloe Vera Pflege. Schnelle Lieferung nach Deutschland & ganz Europa.
-  Updated: 2026-12-02T15:45:14Z
+  Updated: 2026-12-13T10:18:36Z
   Total Products: 78
 - [Echthaar-Perücken-Haarstyling-Geräte und Zubehör](https://anicbeauty.de/collections/echthaar-perucken-haarstyling-gerate): Entdecke unsere Echthaar-Perücken – natürlicher Look, hoher Tragekomfort & vielseitige Frisuren für jeden Anlass. Kostenloser Versand
   Updated: 2026-12-02T15:45:14Z
   Total Products: 14
 - [Bestseller](https://anicbeauty.de/collections/bestseller): Entdecken Sie die Bestseller von LUX-Anic: Forever Living Produkte, Aloe-Vera-Pflege, Haarpflege, Perücken und Beauty-Accessoires für Ihre tägliche Routine.
-  Updated: 2026-12-02T15:45:14Z
+  Updated: 2026-12-09T12:37:19Z
   Total Products: 19
 - [Forever Essentials - Hautpflege](https://anicbeauty.de/collections/skin-and-personal-care-aloe-vera-by-forever-living): Entdecke Forever Living Naturkosmetik – Aloe Vera Gels, Cremes & Serum für Feuchtigkeit, Straffung & Regeneration. Für alle Hauttypen. Kaufen bei LUX-Anic.
-  Updated: 2026-12-02T12:40:32Z
+  Updated: 2026-12-13T10:18:36Z
   Total Products: 35
 - [Haarpflege mit Aloe Vera – Forever Living](https://anicbeauty.de/collections/hair-care-collection-aloe-vera-by-forever-living): Entdecken Sie Aloe Vera Shampoo, Conditioner, nährendes Haaröl und Pflegespray von Forever Living. Ihre tägliche Haarpflege bei LUX-Anic.
   Updated: 2026-12-01T18:46:15Z
@@ -517,7 +517,7 @@ Founded in 2021 and based in 74564 Crailsheim Germany, AnicBeauty was born from 
   Updated: 2026-12-01T18:46:15Z
   Total Products: 15
 - [Forever Living Products](https://anicbeauty.de/collections/forever-living-products): Alle Forever Living Produkte auf einen Blick – Aloe Vera Gels, Naturkosmetik, Nahrungsergänzung & mehr. Kaufen bei LUX-Anic, schnelle Lieferung.
-  Updated: 2026-12-02T12:40:32Z
+  Updated: 2026-12-13T10:18:36Z
   Total Products: 63
 - [Haarstyling-Geräte und Zubehör](https://anicbeauty.de/collections/accessories): Entdecke professionelle Haarstyling-Geräte & Zubehör bei LUX-Anic – Haarglätter, Lockenwickler, Bürsten & mehr für perfekte Frisuren zu Hause.
   Updated: 2026-12-02T15:45:14Z
@@ -576,13 +576,13 @@ Founded in 2021 and based in 74564 Crailsheim Germany, AnicBeauty was born from 
 ## Policies
 
 - [Privacy Policy](https://anicbeauty.de/policies/privacy-policy)
-  Updated: 2026-12-06T04:29:49Z
+  Updated: 2026-12-10T20:17:51Z
 - [Shipping Policy](https://anicbeauty.de/policies/shipping-policy)
-  Updated: 2026-11-30T11:56:41Z
+  Updated: 2026-12-13T10:08:38Z
 - [Refund Policy](https://anicbeauty.de/policies/refund-policy)
-  Updated: 2026-12-05T04:42:56Z
+  Updated: 2026-12-11T14:27:08Z
 - [Terms of Service](https://anicbeauty.de/policies/terms-of-service)
-  Updated: 2026-12-03T23:30:41Z
+  Updated: 2026-12-10T20:09:24Z
 - [Contact Information](https://anicbeauty.de/policies/contact-information)
   Updated: 2026-07-04T20:02:47Z
 
