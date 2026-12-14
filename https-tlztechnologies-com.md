@@ -6,7 +6,7 @@
 - Timezone: America/New_York
 - Created At: 2022-10-11T13:50:08Z
 - Contact Email: sales@tlztechnologies.com
-- Updated At: 2026-12-07T00:33:09.638Z
+- Updated At: 2026-12-14T00:43:08.446Z
 
 ## Products
 
@@ -697,7 +697,7 @@
   Image: https://cdn.shopify.com/s/files/1/0577/8148/5616/files/48353088.jpg?v=1711017425
   Price: $20.97 USD
 - [Universal Printer Cable for Computer 6ft USB A to B High](https://tlztechnologies.com/products/usb-printer-cable-hi-speed-6ft-type-a-male-to-usb-type-b-male-tid-60000467): Shop Universal Printer Cable for Computer 6ft USB A to B High Speed TID 60000467. Check item condition and compatibility before ordering from TLZ Technologies.
-  Updated: 2026-11-14T14:05:34Z
+  Updated: 2026-12-08T20:39:26Z
   Vendor: Universal
   Product Type: Printer Cable
   Availability: Available
@@ -1074,13 +1074,6 @@
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0577/8148/5616/products/52602365.jpg?v=1697908385
   Price: $44.43 USD
-- [GTS Replacement Battery 7Ah 24V APCRBC123-GTS for APC BN1250](https://tlztechnologies.com/products/gts-replacement-battery-7ah-24v-apcrbc123-gts-for-apc-bn1250-back-ups-2-pack): Shop GTS Replacement Battery 7Ah 24V APCRBC123-GTS for APC BN1250 Back-UPS - 2 Pack. See photos and check the listed condition and model number before ordering.
-  Updated: 2026-12-04T15:15:37Z
-  Vendor: TLZ Technologies
-  Product Type: Replacement Battery
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0577/8148/5616/files/53492645.jpg?v=1711609351
-  Price: $38.28 USD
 - [RJ50 to DB9F Data Cable Shielded 6ft Power Custom Pinout C2G](https://tlztechnologies.com/products/c2g-ctg-7082609-data-power-cable-rj50-to-db9f-6ft-shielded-custom-pinout-7082609): RJ50 to DB9F Data Cable Shielded 6ft Power Custom Pinout C2G CTG-7082609 7082609. Check item condition and compatibility before ordering from TLZ Technologies.
   Updated: 2026-11-14T14:06:19Z
   Vendor: Cables To Go
@@ -1320,14 +1313,14 @@
   Image: https://cdn.shopify.com/s/files/1/0577/8148/5616/files/54015302.jpg?v=1765200910
   Price: $15.28 USD
 - [Honeywell CT50 CT60 Mobile Computer Holster Carry Case](https://tlztechnologies.com/products/honeywell-ct50-ct60-mobile-computer-holster-carry-case-hsm-825239001-genuine-oem-1): Honeywell CT50 CT60 Mobile Computer Holster Carry Case HSM-825239001 Genuine OEM. Check item condition and compatibility before ordering from TLZ Technologies.
-  Updated: 2026-11-14T14:06:50Z
+  Updated: 2026-12-12T13:35:16Z
   Vendor: Honeywell
   Product Type: Holster
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0577/8148/5616/files/51616462.jpg?v=1786009389
   Price: $8.97 USD
 - [Verifone MX925 Signature Terminal Pen Holster Assembly](https://tlztechnologies.com/products/verifone-mx925-signature-terminal-pen-holster-assembly-vfn-sub17701401a-genuine): Verifone MX925 Signature Terminal Pen Holster Assembly VFN-SUB17701401A Genuine. See photos, condition, and model details before ordering from TLZ Technologies.
-  Updated: 2026-12-03T22:52:16Z
+  Updated: 2026-12-08T21:20:45Z
   Vendor: Verifone
   Product Type: Holster Assembly
   Availability: Available
@@ -1362,7 +1355,7 @@
   Image: https://cdn.shopify.com/s/files/1/0577/8148/5616/files/55504754.jpg?v=1787134631
   Price: $98.28 USD
 - [Zebra ZT610 Color Touchscreen Control Panel Kit | TLZ Tech](https://tlztechnologies.com/products/zebra-zt610-zt610r-color-touchscreen-control-panel-kit-ds-ztamkp1116912-oem): Shop Zebra ZT610 Color Touchscreen Control Panel Kit DS-ZTAMKP1116912 OEM. See photos, condition, and model details before ordering from TLZ Technologies.
-  Updated: 2026-11-14T14:06:56Z
+  Updated: 2026-12-07T21:46:16Z
   Vendor: Zebra
   Product Type: Control Panel Kit
   Availability: Available
@@ -1760,7 +1753,14 @@
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0577/8148/5616/files/57191702.jpg?v=1746428870
   Price: $850.97 USD
-[List Continued](https://tlztechnologies.com/a/llms-agent/llms.txt?shop=tlz-technologies.myshopify.com&type=PRODUCTS&cursor=eyJsYXN0X2lkIjo3NjY4NzcxMjU4NDE2LCJsYXN0X3ZhbHVlIjoiNzY2ODc3MTI1ODQxNiJ9)
+- [Symbol TC70 Battery Mobile Computer 3.7V 4620mAh 17.1Wh](https://tlztechnologies.com/products/symbol-tc70-battery-mobile-computer-3-7v-4620mah-17-1wh-82-171249-02-genuine-oem-1): Symbol TC70 Battery Mobile Computer 3.7V 4620mAh 17.1Wh 82-171249-02 Genuine OEM. Check item condition and compatibility before ordering from TLZ Technologies.
+  Updated: 2026-11-14T14:07:36Z
+  Vendor: Symbol
+  Product Type: Battery
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0577/8148/5616/files/55958500_7802b771-f590-4ae1-b25b-da4c5e500258.jpg?v=1746564862
+  Price: $28.36 USD
+[List Continued](https://tlztechnologies.com/a/llms-agent/llms.txt?shop=tlz-technologies.myshopify.com&type=PRODUCTS&cursor=eyJsYXN0X2lkIjo3NjY5NDc3NzM2NDk2LCJsYXN0X3ZhbHVlIjoiNzY2OTQ3NzczNjQ5NiJ9)
 
 ## Collections
 
@@ -1774,7 +1774,7 @@
   Updated: 2026-11-14T13:58:32Z
   Total Products: 34
 - [Networking Equipment, Servers & Storage](https://tlztechnologies.com/collections/networking-equipment-servers-storage): Browse networking equipment, servers, storage, and replacement hardware at TLZ Technologies. Check model and part numbers to match your network or server setup.
-  Updated: 2026-12-01T14:37:23Z
+  Updated: 2026-12-13T15:02:57Z
   Total Products: 152
 - [Business Phones & Video Conferencing](https://tlztechnologies.com/collections/business-phones-video-conferencing): Shop business phones, video conferencing hardware, and related accessories at TLZ Technologies. Compare model numbers to find equipment that fits your office.
   Updated: 2026-11-14T13:58:32Z
@@ -1783,17 +1783,17 @@
   Updated: 2026-11-25T12:13:22Z
   Total Products: 18
 - [Super Saver Deals](https://tlztechnologies.com/collections/): Browse  business electronics and surplus equipment at TLZ Technologies. Check current prices, product condition, and model details before ordering.
-  Updated: 2026-12-05T12:15:36Z
+  Updated: 2026-12-12T12:24:19Z
   Total Products: 1143
 - [Security Systems](https://tlztechnologies.com/collections/security-systems): Browse security cameras, surveillance equipment, and related parts at TLZ Technologies. Compare model numbers and specifications for your installation.
   Updated: 2026-11-14T13:58:33Z
   Total Products: 9
 - [Best Sellers](https://tlztechnologies.com/collections/best-sellers): Explore best- business electronics at TLZ Technologies, including scanners, printers, and accessories. Compare model numbers and check current stock.
-  Updated: 2026-12-06T21:21:47Z
-  Total Products: 875
+  Updated: 2026-12-13T15:03:27Z
+  Total Products: 865
 - [Zebra Products](https://tlztechnologies.com/collections/zebra-technologies): Shop Zebra label printers, barcode scanners, mobile computers, and replacement parts at TLZ Technologies. Match each model and part number to your equipment.
-  Updated: 2026-12-06T04:23:32Z
-  Total Products: 1075
+  Updated: 2026-12-12T12:24:19Z
+  Total Products: 1084
 - [Security Systems (Copy)](https://tlztechnologies.com/collections/security-systems-copy): Browse security cameras, surveillance devices, and related equipment from TLZ Technologies. Check model numbers, condition, and included parts before buying.
   Updated: 2026-11-14T14:06:16Z
   Total Products: 9
@@ -2169,6 +2169,15 @@
     Author: Joe Muita
   - [Zebra and Enterprise Hardware Solutions: Achieving Balance and Efficiency](https://tlztechnologies.com/blogs/news/zebra-and-enterprise-hardware-solutions-achieving-balance-and-efficiency): Zebra and Enterprise Hardware Solutions: Achieving Balance and Efficiency
     Updated: 2026-12-04T00:43:52Z
+    Author: Joe Muita
+  - [Honeywell's Budget-Friendly Enterprise Hardware Roadmap](https://tlztechnologies.com/blogs/news/honeywells-budget-friendly-enterprise-hardware-roadmap): Honeywell's Budget-Friendly Enterprise Hardware Roadmap
+    Updated: 2026-12-07T00:46:08Z
+    Author: Joe Muita
+  - [Enterprise Hardware Mastery with Zebra's Insightful Guides](https://tlztechnologies.com/blogs/news/enterprise-hardware-mastery-with-zebras-insightful-guides): Enterprise Hardware Mastery with Zebra's Insightful Guides
+    Updated: 2026-12-09T00:44:46Z
+    Author: Joe Muita
+  - [How to Optimize Business Efficiency Using Honeywell Hardware](https://tlztechnologies.com/blogs/news/how-to-optimize-business-efficiency-using-honeywell-hardware): How to Optimize Business Efficiency Using Honeywell Hardware
+    Updated: 2026-12-11T00:44:07Z
     Author: Joe Muita
 
 ## Store Pages
