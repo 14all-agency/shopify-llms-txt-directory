@@ -6,7 +6,7 @@
 - Timezone: Europe/Paris
 - Created At: 2026-02-27T22:45:08Z
 - Contact Email: support@novaplusstor.com
-- Updated At: 2026-12-07T00:21:49.086Z
+- Updated At: 2026-12-14T00:31:27.627Z
 
 Nova+ est une boutique française spécialisée dans les genouillères et supports de genou pour la récupération, le sport et le quotidien. Site : novaplusstor.com
 
@@ -14,7 +14,7 @@ Nova+ est une boutique française spécialisée dans les genouillères et suppor
 ## Products
 
 - [Genouillère Kuangmi® Nova+ — Soulager la douleur au genou | Maintien réglable](https://novaplusstor.com/products/genouillere-kuangmi-nova-plus): Genouillère réglable et respirante pour soulager la douleur au genou, l'arthrose et la reprise du sport. Tailles M à XL. Livraison rapide.
-  Updated: 2026-11-09T07:58:22Z
+  Updated: 2026-12-11T19:58:04Z
   Vendor: Nova+
   Product Type: Genouillère
   Availability: Available
@@ -89,7 +89,7 @@ Nova+ est une boutique française spécialisée dans les genouillères et suppor
   Image: https://cdn.shopify.com/s/files/1/0938/8920/0509/files/rn-image_picker_lib_temp_b3fbe75f-d8b6-4faa-9cc2-4a96efb34bfd.png?v=1780870780
   Price: 14,99 € EUR
 - [Genouillère Sport 3D Nova+ — Maintien genou pour course et musculation](https://novaplusstor.com/products/genouillere-flex-3d-nova-plus): Genouillère sport 3D en nylon/lycra pour maintien renforcé du genou. Idéale course, musculation, rééducation. Tailles S à 4XL, 5 coloris.
-  Updated: 2026-11-09T08:00:42Z
+  Updated: 2026-12-13T02:28:12Z
   Vendor: Nova+
   Product Type: Genouillère
   Availability: Available
@@ -291,21 +291,22 @@ Nova+ est une boutique française spécialisée dans les genouillères et suppor
     Image: https://cdn.shopify.com/s/files/1/0938/8920/0509/files/654adec2-c5bd-4f69-9eb1-e046755d28b4.jpg?v=1781893857
     Price: 14,99 € EUR
 - [Genouillère Articulée Rotule](https://novaplusstor.com/products/genouillere-articulee-avec-renforts-lateraux-maintien-rotule): Dimensions : 15,5 x 31 x 21 cm
-  Updated: 2026-11-09T08:00:40Z
+  Updated: 2026-12-13T02:28:15Z
   Vendor: Nova+
   Product Type: Genouillère
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0938/8920/0509/files/2801118069314.jpg?v=1786470927
   Price: 49,90 € EUR
+[List Continued](https://novaplusstor.com/a/llms-agent/llms.txt?shop=tg7b2z-b1.myshopify.com&type=PRODUCTS&cursor=eyJsYXN0X2lkIjoxNjE1MzIwODE2MDYzNywibGFzdF92YWx1ZSI6IjE2MTUzMjA4MTYwNjM3In0%3D)
 
 ## Collections
 
 - [Genouillère Rotulienne](https://novaplusstor.com/collections/genouillere-rotulienne): Découvrez nos genouillères rotuliennes pour soulager les douleurs de la rotule, syndrome rotulien et chondromalacie. Maintien optimal et confort.
-  Updated: 2026-12-03T17:00:09Z
-  Total Products: 11
+  Updated: 2026-12-08T18:57:25Z
+  Total Products: 13
 - [Genouillère Arthrose](https://novaplusstor.com/collections/genouillere-arthrose): Genouillères spéciales arthrose pour soulager les douleurs articulaires, réduire l'inflammation et retrouver de la mobilité au quotidien.
-  Updated: 2026-12-03T17:00:08Z
-  Total Products: 6
+  Updated: 2026-12-14T00:28:17Z
+  Total Products: 36
 - [Genouillère Ligamentaire](https://novaplusstor.com/collections/genouillere-ligamentaire): Genouillères ligamentaires pour stabiliser le genou après entorse, rupture du LCA ou LCL. Maintien fort et protection optimale.
   Updated: 2026-12-02T22:42:41Z
   Total Products: 30
@@ -316,7 +317,7 @@ Nova+ est une boutique française spécialisée dans les genouillères et suppor
   Updated: 2026-12-03T17:00:08Z
   Total Products: 2
 - [Orthèse de genou](https://novaplusstor.com/collections/orthese-de-genou): Orthèses de genou rigides et semi-rigides pour stabilisation médicale, rééducation et protection après blessure ou opération.
-  Updated: 2026-11-20T17:50:55Z
+  Updated: 2026-12-09T16:33:01Z
   Total Products: 1
 - [Toutes Genouillères Sport](https://novaplusstor.com/collections/genouillere-sport): Toutes nos genouillères de sport pour toutes les disciplines. Protection, maintien et performance pour vos activités sportives.
   Updated: 2026-09-05T20:58:31Z
@@ -388,7 +389,7 @@ Nova+ est une boutique française spécialisée dans les genouillères et suppor
   Updated: 2026-08-12T16:50:52Z
   Total Products: 0
 - [Orthèse de Genou](https://novaplusstor.com/collections/orthese-genou): Découvrez notre sélection d’orthèses de genou. Comparez les modèles souples, articulés et renforcés selon le maintien, le confort et les réglages recherchés.
-  Updated: 2026-12-04T18:48:17Z
+  Updated: 2026-12-09T16:33:01Z
   Total Products: 17
 
 ## Blogs
