@@ -6,7 +6,7 @@
 - Timezone: America/Phoenix
 - Created At: 2022-02-25T03:40:50Z
 - Contact Email: avilacarina619@gmail.com
-- Updated At: 2026-12-07T01:02:46.906Z
+- Updated At: 2026-12-14T01:04:01.948Z
 
 ## Products
 
@@ -23,7 +23,7 @@
     Availability: Available
     Price: $17.99 USD
 - [D Mixed Volume](https://exoticblinksaz.com/products/dd-mixed-volume-1): 12-17mm or 18-23mm D 0.05 16 rows soft and dark cashmere
-  Updated: 2026-12-06T21:46:58Z
+  Updated: 2026-12-09T04:53:21Z
   Vendor: Exoticblinksaz
   Product Type: 
   Availability: Available
@@ -38,7 +38,7 @@
     Availability: Available
     Price: $17.99 USD
 - [CC Mixed Volume](https://exoticblinksaz.com/products/cc-mixed-volume): 12mm-17mm or 15-23mm CC 0.05 16 rows soft and dark cashmere
-  Updated: 2026-12-06T21:46:51Z
+  Updated: 2026-12-11T22:55:03Z
   Vendor: Exoticblinksaz
   Product Type: 
   Availability: Available
@@ -60,7 +60,7 @@
   Image: https://cdn.shopify.com/s/files/1/0629/7285/4523/files/IMG-3499.png?v=1725616259
   Price: $180.00 USD
 - [C Mixed Volume](https://exoticblinksaz.com/products/c-mixed-volume): 15-23mm or 12-17mm C 0.05 16 rows soft and dark cashmere
-  Updated: 2026-12-03T03:28:22Z
+  Updated: 2026-12-10T15:00:28Z
   Vendor: Exoticblinksaz
   Product Type: 
   Availability: Available
@@ -75,15 +75,8 @@
   - [9-15mm](https://exoticblinksaz.com/products/c-mixed-volume?variant=49235143393531)
     Availability: Available
     Price: $17.99 USD
-- [J Curl bottoms 0.18](https://exoticblinksaz.com/products/j-curl-0-10): 6-13mm 0.18 dark cashmere matte trays 12 rows ideal for bottom lashes
-  Updated: 2026-12-02T18:17:18Z
-  Vendor: Exoticblinksaz
-  Product Type: 
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0629/7285/4523/files/IMG-1610.heic?v=1722467940
-  Price: $16.00 USD
 - [C Single Length Volume](https://exoticblinksaz.com/products/single-length-c-volume): Soft dark Cashmere matted C trays 0.05 12 rows available in 15mm-25mm single length
-  Updated: 2026-12-05T00:18:25Z
+  Updated: 2026-12-13T06:18:00Z
   Vendor: Exoticblinksaz
   Product Type: 
   Availability: Available
@@ -146,7 +139,7 @@
     Availability: Available
     Price: $14.99 USD
 - [CC Single Length Volume](https://exoticblinksaz.com/products/cc-single-length): Soft dark Cashmere matted CC trays 0.05 12 rows available in 15mm-24mm single length
-  Updated: 2026-12-06T03:48:35Z
+  Updated: 2026-12-13T23:55:25Z
   Vendor: Exoticblinksaz
   Product Type: 
   Availability: Available
@@ -209,7 +202,7 @@
     Availability: Available
     Price: $14.99 USD
 - [D Single Length Volume](https://exoticblinksaz.com/products/d-single-length-volume): Soft dark Cashmere matted D trays 0.05 PURPLE BACKGROUND trays are $15.99, if you notice price differences 12 rows available in 15mm-24mm single length
-  Updated: 2026-12-03T18:39:27Z
+  Updated: 2026-12-13T23:55:36Z
   Vendor: Exoticblinksaz
   Product Type: 
   Availability: Available
@@ -269,7 +262,7 @@
     Availability: Available
     Price: $14.99 USD
 - [B curl Mixed Volume](https://exoticblinksaz.com/products/8-14mm-mixed-volume): 16-21mm 0.05 Soft cashmere matte 16 rows 10-16mm 12 rows 16-21mm
-  Updated: 2026-11-30T23:57:15Z
+  Updated: 2026-12-13T16:15:33Z
   Vendor: Exoticblinksaz
   Product Type: 
   Availability: Available
@@ -284,14 +277,14 @@
     Availability: Available
     Price: $17.99 USD
 - [RAZOR HOLD 5ml](https://exoticblinksaz.com/products/ickie-stickie-adhesive-5ml): RAZOR HOLD, previously ICKIE STICKIE OIL RESISTANT glue. It's suitable for your more "oily" client and is developed to resist those oils that normally break down your adhesive. This is a 0.5-1 second dry time, it can be used for Classic, Volume or Mega. 5mL bottle. And works best with temperatures between 64-80 degrees. The humidity range is 30-70%. Feature: Oil-resistant, heat-resistant, waterproof Low fumes Latex/Formaldehyde/Carbon free For professional use only
-  Updated: 2026-12-02T05:16:56Z
+  Updated: 2026-12-13T21:03:56Z
   Vendor: Exoticblinksaz
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0629/7285/4523/files/163539B1-1444-435D-A802-DD99C1DCBE8F.jpg?v=1766605386
   Price: $41.99 USD
 - [HYPOALLERGENIC SILICONE TAPE](https://exoticblinksaz.com/products/3-6m-sensitive-gel-tape): 2.5cmx3.6m gel sensitive tape Hypoallergenic Latex Free Lint Free Pain-Free Removal Adhesive and Easy to Tear Gentle to Skin Lifting up Eye Lids Securing Bottom Lashes Taping Back Lashes green, red or white
-  Updated: 2026-11-30T23:57:16Z
+  Updated: 2026-12-07T22:01:05Z
   Vendor: Exoticblinksaz
   Product Type: 
   Availability: Available
@@ -312,31 +305,19 @@
     Availability: Available
     Price: $8.50 USD
 - [DEATH GRIP 5mL](https://exoticblinksaz.com/products/speedy-bond-5ml-adhesive): DEATH GRIP, previouslySPEEDY BOND OIL/WATER RESISTANT glue. It's suitable for your more "oily" client and is developed to resist those oils that normally break down your adhesive. NEW formula created and dries as fast as 0.1secs , it can be used for Classic, Volume or Mega. 5mL bottle. 6MONTH UNOPENED SHELF LIFE, 2MONTH OPENED SHELF LIFE And works best with temperatures between 64-80 degrees. The humidity range is 20-65%. Feature: Oil-resistant, heat-resistant, waterproof Low fumes Latex/Formaldehyde/Carbon free For professional use only
-  Updated: 2026-12-04T08:10:46Z
+  Updated: 2026-12-08T16:11:52Z
   Vendor: Exoticblinksaz
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0629/7285/4523/files/D0BD4E99-65BD-4A59-AC28-833EE00EF5DC.jpg?v=1766604527
   Price: $43.99 USD
 - [J Curl bottoms 0.07 easy fanning](https://exoticblinksaz.com/products/j-curl-bottoms-0-05-easy-fanning): 6-12mm 0.07 dark cashmere matte trays 12 rows ideal for bottom lashes
-  Updated: 2026-12-03T03:28:26Z
+  Updated: 2026-12-09T04:51:16Z
   Vendor: Exoticblinksaz
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0629/7285/4523/files/AD3DADB7-5575-4D6D-8DCF-6A41FCED23EE.jpg?v=1725662590
   Price: $16.00 USD
-- [J curl volume](https://exoticblinksaz.com/products/j-curl-volume): 0.05 7-14mm or 14-20mm cashmere volume trays 16 rows
-  Updated: 2026-12-03T03:28:16Z
-  Vendor: Exoticblinksaz
-  Product Type: 
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0629/7285/4523/files/64979A22-69E8-4EED-9538-C0EDA6C2AEB9.jpg?v=1749791080
-  - [14-20mm](https://exoticblinksaz.com/products/j-curl-volume?variant=46123360649467)
-    Availability: Available
-    Price: $17.99 USD
-  - [7-14mm](https://exoticblinksaz.com/products/j-curl-volume?variant=46123360682235)
-    Availability: Available
-    Price: $17.99 USD
 - [SPIDER SET MAPPING](https://exoticblinksaz.com/products/spider-set-mapping): MAPPING FOR MY NEWLY ADDED SPIDER SET INCLUDES USED CURLS AND LENGTHS AND SMALL DESCRIPTION
   Updated: 2026-11-19T16:26:43Z
   Vendor: Exoticblinksaz
@@ -408,7 +389,7 @@
   Image: https://cdn.shopify.com/s/files/1/0629/7285/4523/files/CEAEC0A7-57EF-498A-AE8D-BC9682095250.heic?v=1702268383
   Price: $18.00 USD
 - [CLAW LOCK 10mL](https://exoticblinksaz.com/products/super-bonder-10ml): CLAW LOCK SUPER BONDER, use with our adhesive for the best retention of your LIFE! Real life lash clientele retention reviews, read back of bottle for usage instructions 🤎
-  Updated: 2026-12-06T16:42:36Z
+  Updated: 2026-12-13T18:03:28Z
   Vendor: Exoticblinksaz
   Product Type: 
   Availability: Available
@@ -436,7 +417,7 @@
   Image: https://cdn.shopify.com/s/files/1/0629/7285/4523/files/B3A9A249-65DD-4F48-A560-1E9870D0B90F.jpg?v=1720835125
   Price: $20.00 USD
 - [Classic 0.15](https://exoticblinksaz.com/products/classic-0-15): 0.15 classic cashmere trays, perfect for a dark classic set mixed 8-16mm 12 rows
-  Updated: 2026-11-30T23:31:31Z
+  Updated: 2026-12-07T19:31:56Z
   Vendor: Exoticblinksaz
   Product Type: 
   Availability: Available
@@ -489,7 +470,7 @@
   Image: https://cdn.shopify.com/s/files/1/0629/7285/4523/files/FullSizeRender_79c549c5-816d-4b57-99ea-c0c9e945d9dd.jpg?v=1725616151
   Price: $20.00 USD
 - [J Single length](https://exoticblinksaz.com/products/j-curl-single-length)
-  Updated: 2026-12-05T13:30:30Z
+  Updated: 2026-12-09T21:30:46Z
   Vendor: Exoticblinksaz
   Product Type: 
   Availability: Available
@@ -543,8 +524,26 @@
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0629/7285/4523/files/586F1B1B-E06B-41CD-A253-B0C5B9284DBD.jpg?v=1730417600
   Price: $20.00 USD
+- [STRAWBERRIES AND CREAM, CREAMY LASH SHAMPOO](https://exoticblinksaz.com/products/strawberries-and-cream-creamy-lash-shampoo): 135mL Strawberries & Cream Whipped Lash Cleanser Indulge your lashes in the sweetest clean with our Strawberries & Cream Whipped Lash Cleanser—a decadent lash shampoo designed to cleanse, nourish, and pamper your lash extensions like never before. This creamy, white foam mimics the texture of whipped cream, dispensing from a signature swirl-top nozzle that makes every cleanse feel like a treat. Infused with a soft strawberry scent and gentle, lash-safe ingredients, this vegan and cruelty-free formula effectively removes oils, makeup residue, and buildup without compromising lash retention. A LITTLE GOES A LONG WAY!!!!! Why it’s the best choice for lash care: 🍓 Whipped Foam Texture: Luxurious, dense foam hugs every lash for a deep yet gentle clean. 🍦 Whipped Cream Nozzle: Designed to deliver the perfect amount of product with a playful, aesthetic twist. 💖 Extension-Safe Formula: Helps maintain adhesive bond, supporting longer-lasting lashes. 🌱 Vegan & Cruelty-Free: Kind to your lashes and the planet. ✨ Soothing & Nourishing: Calms the lash line and supports a healthy lash environment. Perfect for both professionals and clients, this lash cleanser transforms your lash routine into a self-care ritual. Ingredients: WATER, BUTANE, PROPANE, PEG-6 CAPRYLIC/CAPRIC GLYCERIDES, SODIUM COCOYL GLYCINATE, COCAMIDOPROPYL BETAINE, DECYL GLUCOSIDE, PENTYLENE GLYCOL, PROPANEDIOL, PANTHENOL,PEG-80 SORBITAN LAURATE, POTASSIUM COCOYL,HYDROLYZED OAT PROTEIN, SODUM LAURYL GLUCOSE CARBOXYATE, TOTOPHENOLIC ACETATE, MANDELIC ACD, PORTULACA OLERACEA EXTRACT, CHRYSANTHELLUM INDICUM FLOWER WATER BIDTA ORIENTALIS LEAF EXTRACT, FRAGRANC CAPRYLHYDROXAMIC ACID, YIMOTHER GRASS EXTRACT, ASTRAGALUS ROOT EXTRACT DIRECTIONS FOR USE Shake well before use. Apply one pump of Lash shampoo directly onto closed eyelid.Using a shampoo brush, work through lashes and wipe eyelid until all dirt and debris are cleansed away. Rinse well and pat dry. disclaimer; discontinue use if irritation occurs, irrigation should be done immediately after inadvertently entering the eyes.
+  Updated: 2026-12-09T07:42:29Z
+  Vendor: Exoticblinksaz
+  Product Type: 
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0629/7285/4523/files/C59A6DDE-2257-4E65-B47B-2D842D84B79F.png?v=1749791018
+  - [1 bottle](https://exoticblinksaz.com/products/strawberries-and-cream-creamy-lash-shampoo?variant=47412956725499)
+    Availability: Available
+    Price: $16.00 USD
+  - [3 bottles](https://exoticblinksaz.com/products/strawberries-and-cream-creamy-lash-shampoo?variant=47412956758267)
+    Availability: Available
+    Price: $44.00 USD
+  - [5 bottles](https://exoticblinksaz.com/products/strawberries-and-cream-creamy-lash-shampoo?variant=47412956791035)
+    Availability: Available
+    Price: $70.00 USD
+  - [10](https://exoticblinksaz.com/products/strawberries-and-cream-creamy-lash-shampoo?variant=47413009613051)
+    Availability: Available
+    Price: $128.00 USD
 - [LC Mixed Volume](https://exoticblinksaz.com/products/lc-mixed-volume)
-  Updated: 2026-12-06T11:15:58Z
+  Updated: 2026-12-08T04:07:21Z
   Vendor: Exoticblinksaz
   Product Type: 
   Availability: Available
@@ -571,7 +570,7 @@
     Availability: Available
     Price: $4.99 USD
 - [LASH KITS](https://exoticblinksaz.com/products/deluxe-lash-kit): DELUXE-2 tweezers, 5 mixed lash trays (4 premium 16 rows 0.05 & 1 classic mixed), glue ring pack, adhesive wipe pack, 2 5ml adhesive (or 1 apex adhesive if regular adhesives out of stock and 1 extra tray) , bonder, primer , sensitive tape, spoolies, practice sponges, lash tile, mannequin eye, remover ($375value) BASIC- 2 tweezers, 4 mixed trays (3 premium 16 rows 0.05 & 1 classic mixed), glue ring pack, adhesive wipes, 5ml adhesive, sensitive tape, spoolies, remover, sponges, tile
-  Updated: 2026-12-06T16:39:18Z
+  Updated: 2026-12-11T14:44:08Z
   Vendor: Exoticblinksaz
   Product Type: 
   Availability: Available
@@ -580,10 +579,10 @@
     Availability: Available
     Price: $340.00 USD
   - [BASIC](https://exoticblinksaz.com/products/deluxe-lash-kit?variant=46750099865851)
-    Availability: Available
+    Availability: Not Available
     Price: $250.00 USD
 - [Lash tiles](https://exoticblinksaz.com/products/lash-tiles)
-  Updated: 2026-12-06T16:39:26Z
+  Updated: 2026-12-11T06:48:56Z
   Vendor: Exoticblinksaz
   Product Type: 
   Availability: Available
@@ -607,7 +606,7 @@
     Availability: Not Available
     Price: $17.00 USD
   - [Blue flower](https://exoticblinksaz.com/products/lash-tiles?variant=48994191769851)
-    Availability: Available
+    Availability: Not Available
     Price: $17.00 USD
   - [Teddy kitty](https://exoticblinksaz.com/products/lash-tiles?variant=48994191835387)
     Availability: Available
@@ -631,7 +630,7 @@
     Availability: Available
     Price: $17.00 USD
 - [VELVET COLLECTION MIXED](https://exoticblinksaz.com/products/velvet-collection): Your Soft, velvety and Jet black Y2K dream 💭 16 heavenly rows of 0.02 velvet goodness use at your own risk, YOU WILL BECOME OBSESSED! come in C,CC,D, J, LB and B curl 10-15mm & 14-20mm
-  Updated: 2026-12-07T00:27:36Z
+  Updated: 2026-12-12T15:37:55Z
   Vendor: Exoticblinksaz
   Product Type: 
   Availability: Available
@@ -652,7 +651,7 @@
     Availability: Available
     Price: $18.99 USD
   - [CC 14-20mm](https://exoticblinksaz.com/products/velvet-collection?variant=46907165114619)
-    Availability: Available
+    Availability: Not Available
     Price: $18.99 USD
   - [D 10-15mm](https://exoticblinksaz.com/products/velvet-collection?variant=46907165147387)
     Availability: Available
@@ -683,7 +682,7 @@
   Image: https://cdn.shopify.com/s/files/1/0629/7285/4523/files/8FA8D440-57B7-4C3F-900B-F98C2948CDC5.jpg?v=1739919574
   Price: $40.00 USD
 - [CC SINGLE VELVET COLLECTION](https://exoticblinksaz.com/products/cc-single-velvet-collection): Your Soft, velvety and Jet black Y2K dream 💭 12 heavenly rows of 0.02 velvet goodness use at your own risk, YOU WILL BECOME OBSESSED!
-  Updated: 2026-12-06T17:34:51Z
+  Updated: 2026-12-12T17:25:18Z
   Vendor: Exoticblinksaz
   Product Type: 
   Availability: Available
@@ -731,7 +730,7 @@
     Availability: Available
     Price: $17.00 USD
 - [KITTY CLAWS](https://exoticblinksaz.com/products/kitty-claws-tweezer-bundle): Kitty Claws Are Back & Bolder Than Ever!Our fan-favorite Kitty Claws tweezers just got a major upgrade — now with a sleek glossy finish and revamped luxury packaging. Designed for precision and comfort, these claws come in four fierce styles to match every lash artist's vibe:🐾 Boot🐾 90 Slim🐾 45 Iso🐾 J Curve Whether you're isolating or volume fanning, these tweezers grab like a dream and feel like an extension of your hand. Build your perfect set and bundle to save — because quality tools should never break the bank. 💖 1 Tweezer – $32.99💖 2 Tweezers – $50 (save $15.98)💖 3 Tweezers – $72 (save $26.97)💖 4 Tweezers – $90 (save $41.96)
-  Updated: 2026-12-07T00:27:45Z
+  Updated: 2026-12-13T18:03:37Z
   Vendor: Exoticblinksaz
   Product Type: 
   Availability: Available
@@ -749,7 +748,7 @@
     Availability: Available
     Price: $32.99 USD
 - [C SINGLE VELVET COLLECTION](https://exoticblinksaz.com/products/c-single-velvet-collection): Your Soft, velvety and Jet black Y2K dream 💭 12 heavenly rows of 0.02 velvet goodness use at your own risk, YOU WILL BECOME OBSESSED!
-  Updated: 2026-12-06T16:43:36Z
+  Updated: 2026-12-12T17:25:10Z
   Vendor: Exoticblinksaz
   Product Type: 
   Availability: Available
@@ -791,7 +790,7 @@
     Availability: Available
     Price: $17.00 USD
 - [100 pack Glue Ring](https://exoticblinksaz.com/products/glue-ring-pack): ExoticBlinks 100pc Premium Glue Rings Elevate your lash artistry with ExoticBlinks’ 100-piece Premium Glue Rings—expertly designed for the discerning professional. Crafted from the highest quality materials, each ring features precision-cut side slits to effortlessly create flawless, snatched volume fans. The innovative spill-resistant design offers 99% protection against glue leakage, even if the ring is turned upside down. With a double-sided format for enhanced efficiency, these rings streamline your workflow—saving you both time and product. A must-have for lash artists who demand excellence.
-  Updated: 2026-12-06T17:34:36Z
+  Updated: 2026-12-09T21:43:07Z
   Vendor: Exoticblinksaz
   Product Type: 
   Availability: Available
@@ -803,7 +802,7 @@
     Availability: Available
     Price: $6.50 USD
   - [Barbie pink](https://exoticblinksaz.com/products/glue-ring-pack?variant=48824416567547)
-    Availability: Not Available
+    Availability: Available
     Price: $6.50 USD
   - [Yellow](https://exoticblinksaz.com/products/glue-ring-pack?variant=48824416600315)
     Availability: Available
@@ -837,7 +836,7 @@
     Availability: Available
     Price: $9.00 USD
 - [LASH ADDICT Loungewear ⭐️](https://exoticblinksaz.com/products/lash-addict-loungewear-⭐️): For the Lash Addicts Only ⭐️ Comfy never looked this good. Our Lash Addict embroidered loungewear set is made for the lash baddies who run their business, their beauty, and their vibe — all from the comfort of a fire fit. With a buttery-soft feel and a flattering relaxed cut, this set includes a cozy top and matching bottoms, both reppin’ Lash Addict in luxe embroidery. Whether you’re packing orders or catching flights, this set says what you don’t have to. ✨ “Lash Addict” embroidered detail ✨ Includes matching Headband, Shirt, Shorts ✨ Baddie- comfort ✨ Soft, breathable, & stretchy ✨ Available in sizes XS–XL ✨ Limited stock — because not everyone’s built for this level of cute Fit: True to size with stretch. This set is made with soft, stretchy fabric that hugs in all the right places. For a more relaxed fit, we recommend sizing up. For girls that are curious about the fit/size, for reference as your CEO, I’m a size 14 in bottoms, and tops XL, I'm 175 and 4'11 gone through postpartum and have a C section belly, the XL fits perfectly! And it's nice and stretchy too Treat your loungewear with the same care you give your lashes: 💧 Gentle machine wash in cold water 🧴 Use mild detergent to preserve softness and color 🚫 No bleach – keep it clean, not harsh 🌬️ Tumble dry on low or lay flat to air dry 🚫 Avoid ironing over embroidery – luxury details need protection ❌ Skip the dry cleaning – home care is all you need All sales are final. No returns or exchanges.
-  Updated: 2026-12-04T08:02:38Z
+  Updated: 2026-12-12T14:36:17Z
   Vendor: Exoticblinksaz
   Product Type: 
   Availability: Available
@@ -1032,7 +1031,7 @@
     Availability: Available
     Price: $20.99 USD
 - [BOTTOM MEOWS](https://exoticblinksaz.com/products/bottom-meows): BOTTOM MEOWS – J Curl Bottom Lash Trays Complete your sets with the perfect finishing touch — our Whisker Collection J Curl Bottom Lash Trays. Designed specifically for lower lashes, these trays create a natural, eye-opening effect that beautifully balances any lash look. Each tray includes 12 full rows of ultra-soft, cruelty-free PBT fibers in a natural J curl, sized 6–10mm for a flawless lower lash application. At a comfortable 0.15 diameter, they provide the ideal thickness for visibility and definition without overpowering the eye. This mixed-color set includes all your favorite Whisker Collection shades except Toasted Tabby, giving you a versatile color palette for endless creativity: Mystic Meow – C65 golden blonde Cherry Meow – Red brown Cocoa Kitty – Dark brown Charcoal Cat – Black brown Perfect for adding dimension, softness, or a pop of color to bottom lash work, these trays are a must-have for artists who want to perfect every detail from top to bottom.
-  Updated: 2026-12-01T06:21:14Z
+  Updated: 2026-12-12T15:37:47Z
   Vendor: Exoticblinksaz
   Product Type: 
   Availability: Available
@@ -1084,7 +1083,7 @@
     Availability: Available
     Price: $17.00 USD
 - [B Single Length](https://exoticblinksaz.com/products/b-single-length): 12 rows of 0.05 cashmere single length trays in B curl
-  Updated: 2026-12-05T13:30:35Z
+  Updated: 2026-12-09T21:30:55Z
   Vendor: Exoticblinksaz
   Product Type: 
   Availability: Available
@@ -1120,7 +1119,7 @@
     Availability: Available
     Price: $14.99 USD
 - [Blood Fangs Tweezers](https://exoticblinksaz.com/products/blood-fangs-duo-tweezers): Unleash your inner predator with the Blood Fang Tweezers, designed for lash artists who crave luxury, precision, and bite. This fierce red leopard collection includes two of our most iconic shapes: 💉 J Curve – Ideal for mega volume and flawless fan control. Its sharp precision tip and smooth tension make gripping and fanning effortless, even with the thinnest lashes. 🩸 Slim 90° – Engineered for crisp isolation and flawless placement. Lightweight, perfectly balanced, and razor-aligned for ultimate control during long sets. Wrapped in a blood-red leopard print finish with holographic “Fangs” and “Blood” engraving, these tweezers aren’t just tools, they’re a statement of dominance behind the lash bed. Features: Hand-tested for perfect grip and tension Non-slip glossy leopard coating Anti-static, corrosion-resistant Japanese steel Designed for both classic and volume artists Comes in a luxury case 🔪 Perfect for artists who lash with passion — and a little bite.
-  Updated: 2026-12-04T08:05:03Z
+  Updated: 2026-12-13T18:03:34Z
   Vendor: Exoticblinksaz
   Product Type: 
   Availability: Available
@@ -1134,15 +1133,8 @@
   - [Boot](https://exoticblinksaz.com/products/blood-fangs-duo-tweezers?variant=68654451523835)
     Availability: Available
     Price: $32.99 USD
-- [Spike Styler 🌟](https://exoticblinksaz.com/products/spike-styler-🌟): Meet your new must-have for textured sets, wet sets, and ultra-clean spikes. The Styler is a lightweight, extension-safe formula designed to keep every spike perfectly tight, sharp, and intact from mapping to final photo. Whether you’re creating crispy top spikes, wispy texture, or pointed bottom lashes, The Styler binds the lash fibers together without stiffness, flaking, or clumping, just clean, controlled definition. What It Does 💖 Keeps spikes from splitting — holds them tightly together for a crisp, clean finish 😼 Perfect for wet sets, whisker sets, and textured styles ✨ Defines and sharpens bottom lashes for that pointed, doll-like look 🌬️ Lightweight, flexible hold 🖤 Extension-friendly & safe for natural lashes (bonus is it is also a growth serum) 💧 Dries quickly so you can work efficiently without slowing down your set Perfect For Lash artists who want clean, consistent spikes Creating strip-lash style wispy sets Sharp, elongated bottom-lash spikes Achieving photo-ready texture every single time How to Use Apply a small amount to the lash fibers before or after building the spike. Use on top or bottom lashes to create clean, pointed definition that stays in place.
-  Updated: 2026-12-06T21:46:55Z
-  Vendor: Exoticblinksaz
-  Product Type: 
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0629/7285/4523/files/A39927B7-ABDD-4CF5-9EF5-1A36C84E61FA.jpg?v=1763164194
-  Price: $18.00 USD
 - [Velvet 2.0 SINGLES CC](https://exoticblinksaz.com/products/velvet-2-0-singles-cc): Designed for artists who demand control, consistency, and luxury in every set. Our Velvet Cashmere Lash Trays feature ultra-soft, deep-black fibers with a true matte finish that create bold density without added weight. Each lash is precision-aligned for effortless pickup, clean fan creation, and flawless wrapping, perfect for both mega volume and advanced handmade techniques. Crafted with a velvet base strip for smooth removal and minimal stickiness, these trays keep your workspace clean and your sets consistent from the first fan to the last. Ultra-soft cashmere fibers for lightweight, comfortable wear True matte black for rich, dramatic sets Velvet base strip for easy pickup & minimal residue Consistent curl & diameter across every row Ideal for mega volume, volume, and advanced wrapping techniques 18 Rows
-  Updated: 2026-12-06T16:44:16Z
+  Updated: 2026-12-07T13:24:01Z
   Vendor: Exoticblinksaz
   Product Type: 
   Availability: Available
@@ -1172,37 +1164,37 @@
     Availability: Available
     Price: $21.99 USD
 - [Velvet 2.0 SINGLES D](https://exoticblinksaz.com/products/velvet-2-0-singles-d): Designed for artists who demand control, consistency, and luxury in every set. Our Velvet Cashmere Lash Trays feature ultra-soft, deep-black fibers with a true matte finish that create bold density without added weight. Each lash is precision-aligned for effortless pickup, clean fan creation, and flawless wrapping, perfect for both mega volume and advanced handmade techniques. Crafted with a velvet base strip for smooth removal and minimal stickiness, these trays keep your workspace clean and your sets consistent from the first fan to the last. Ultra-soft cashmere fibers for lightweight, comfortable wear True matte black for rich, dramatic sets Velvet base strip for easy pickup & minimal residue Consistent curl & diameter across every row Ideal for mega volume, volume, and advanced wrapping techniques 18 Rows
-  Updated: 2026-12-06T16:43:06Z
+  Updated: 2026-12-11T18:09:32Z
   Vendor: Exoticblinksaz
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0629/7285/4523/files/E5AB9154-AF50-4B1D-BEA1-4D4C7A43106A.jpg?v=1766498370
   - [10mm](https://exoticblinksaz.com/products/velvet-2-0-singles-d?variant=47787708907771)
     Availability: Available
-    Price: $22.99 USD
+    Price: $21.99 USD
   - [11mm](https://exoticblinksaz.com/products/velvet-2-0-singles-d?variant=47787708940539)
     Availability: Available
-    Price: $22.99 USD
+    Price: $21.99 USD
   - [12mm](https://exoticblinksaz.com/products/velvet-2-0-singles-d?variant=47787708973307)
     Availability: Available
-    Price: $22.99 USD
+    Price: $21.99 USD
   - [13mm](https://exoticblinksaz.com/products/velvet-2-0-singles-d?variant=47787709006075)
     Availability: Available
-    Price: $22.99 USD
+    Price: $21.99 USD
   - [14mm](https://exoticblinksaz.com/products/velvet-2-0-singles-d?variant=47787709038843)
     Availability: Available
-    Price: $22.99 USD
+    Price: $21.99 USD
   - [15mm](https://exoticblinksaz.com/products/velvet-2-0-singles-d?variant=47787709071611)
     Availability: Available
-    Price: $22.99 USD
+    Price: $21.99 USD
   - [16mm](https://exoticblinksaz.com/products/velvet-2-0-singles-d?variant=47787709104379)
     Availability: Available
-    Price: $22.99 USD
+    Price: $21.99 USD
   - [17mm](https://exoticblinksaz.com/products/velvet-2-0-singles-d?variant=48963208216827)
     Availability: Available
-    Price: $22.99 USD
+    Price: $21.99 USD
 - [VELVET 2.0 MIXED TRAYS](https://exoticblinksaz.com/products/velvet-2-0-mixed-trays): Designed for artists who demand luxury, efficiency, and flawless consistency in every set. Our Velvet Cashmere Mixed Lash Trays feature ultra-soft fibers with a true matte black finish, delivering rich density without added weight. With 20 perfectly organized rows of graduated lengths, these trays allow you to complete full sets seamlessly—no tray switching, no interruptions, just smooth workflow from start to finish. Each lash is precision-aligned on a velvet base strip for effortless pickup, clean fan creation, and advanced wrapping techniques. Whether you’re creating wispy sets, bold mega volume, or textured looks, these trays give you full creative control while saving time at the lash bed. Ultra-soft velvet cashmere fibers for lightweight, comfortable wear True matte black finish for bold, luxurious results Velvet base strip for smooth removal & minimal residue 20 rows of mixed lengths for faster, more efficient sets Consistent curl & diameter across every row Perfect for volume, mega volume, and advanced techniques
-  Updated: 2026-12-06T16:41:27Z
+  Updated: 2026-12-13T18:07:56Z
   Vendor: Exoticblinksaz
   Product Type: 
   Availability: Available
@@ -1262,7 +1254,7 @@
     Availability: Available
     Price: $22.99 USD
 - [CATTIE SPIKES](https://exoticblinksaz.com/products/untitled-dec23_16-23): Cattie Spikes are 3D-printed precision lash spikes designed to give you perfect, uniform texture every single time — no hand-making, no uneven spikes, no wasted time. 20 Rows 10-16mm in thick or 12-19mm in thin! Created for artists who crave control, structure, and drama, these spikes are the ultimate accent for anime sets, wet looks, wispy texture, and strip-lash effects. ✨ WHY YOU’LL LOVE THEM ✔️ Perfect spike shape — every pick ✔️ Clean, sharp texture without bulk ✔️ Saves time vs. hand-crafted spikes ✔️ Ideal for accent placement & statement sets ✔️ Exclusive ExoticBlinks innovation 🖤 BEST USED FOR • Anime & doll-eye sets • Wet lash looks • Wispy & textured designs • Inner or outer corner accents • Strip-lash inspired effects 🐾 HOW TO USE Apply closed fans or wet lashes as your base. Pick up Cattie Spike with tweezers and dip lightly in adhesive. Place strategically as an accent. you can even pair 2 or 3 nearby in same direction for a bolder looking spike! Seal with bonder once placement is complete. Pair with our spike sealant for a more pointed look or if you’re doing a bolder spike! 💡 Pro Tip: Pair with closed fans underneath for the most seamless blend. 📌 IMPORTANT NOTES • Designed as accent spikes, not full-set coverage
-  Updated: 2026-12-07T00:27:45Z
+  Updated: 2026-12-13T23:55:04Z
   Vendor: Exoticblinksaz
   Product Type: 
   Availability: Available
@@ -1280,7 +1272,7 @@
     Availability: Available
     Price: $18.99 USD
   - [J 12-19mm THIN (BOLD)](https://exoticblinksaz.com/products/untitled-dec23_16-23?variant=48411390509307)
-    Availability: Available
+    Availability: Not Available
     Price: $18.99 USD
   - [C 12-19mm THIN](https://exoticblinksaz.com/products/untitled-dec23_16-23?variant=48411390542075)
     Availability: Available
@@ -1299,7 +1291,7 @@
   Image: https://cdn.shopify.com/s/files/1/0629/7285/4523/files/IMG-4355.heic?v=1768249526
   Price: $24.99 USD
 - [Retention Elixir](https://exoticblinksaz.com/products/retention-elixir): The secret  for longer lasting lash sets! Take your lash retention to the next level with our Retention Elixir, a professional grade balancing liquid designed to prep, protect, and lock in your sets for maximum hold. Formulated to remove residual oils and impurities while creating the ideal bonding environment, this elixir helps boost adhesion, reduce shock curing, and extend retention, without weighing down the natural lashes. Whether you’re working in high humidity, low humidity, or just want consistent results every time, this is a must-have in every lash artist’s setup. ✨ Key Benefits • Improves lash retention and bond strength Removes grease, oils, and debris from natural lashes Creates a protective coating before application, Adds hydration, perfect for low porosity natural lashes Helps accelerate curing after application Lightweight, non-sticky formula 💖 How to Use Before Lash Application: Apply a small amount to the natural lashes to cleanse, balance, and prep the lash surface. Allow to sit for approximately 1 minute before starting your set. After Lash Application: Using a microbrush, apply a small amount to the bonding area in a gentle circular motion to help accelerate curing and improve overall retention. 📦 Product Details Size: 10ML For professional use only Cruelty-free Shelf life: 12 months after opening 🗄️ Storage Instructions Keep bottle cap tightly closed. Store in a cool, dry place at room temperature. Avoid direct sunlight. 💋 Pro Tip: Pair this with your favorite Exotic Blinks adhesive for elite-level retention your clients will notice.
-  Updated: 2026-12-03T02:34:05Z
+  Updated: 2026-12-13T21:04:05Z
   Vendor: Exoticblinksaz
   Product Type: 
   Availability: Available
@@ -1340,7 +1332,7 @@
     Availability: Available
     Price: $26.99 USD
 - [Flower practice sponge (2pc)](https://exoticblinksaz.com/products/flower-practice-sponge-2pc): Flower Practice Sponge – 2pc Set 🌸 A simple, cute essential for your lash setup. These flower-shaped practice sponges are perfect for holding adhesive during your sets while keeping your workspace neat and organized. Designed with a soft texture and compact size, they sit easily on your lash tile or station for quick, convenient access throughout practicing. Details: Flower design for a clean, aesthetic setup Ideal for holding lash adhesive Lightweight + easy to use Perfect for fan practice, or application practice Includes: • 2 Flower Practice Sponges A small detail that keeps your setup looking elevated and put together ✨
-  Updated: 2026-11-28T00:06:47Z
+  Updated: 2026-12-09T04:52:20Z
   Vendor: Exoticblinksaz
   Product Type: 
   Availability: Available
@@ -1415,7 +1407,7 @@
     Availability: Available
     Price: $17.00 USD
 - [i Curl bottoms 0.15](https://exoticblinksaz.com/products/i-curl-bottoms-0-15): 5-10mm 0.15 dark cashmere matte bottoms 12 rows ideal for bottom lashes, i curl is flatter than J curl
-  Updated: 2026-11-27T22:03:18Z
+  Updated: 2026-12-13T23:55:25Z
   Vendor: Exoticblinksaz
   Product Type: 
   Availability: Available
@@ -1455,7 +1447,7 @@
     Availability: Available
     Price: $32.99 USD
 - [J BOTTOMS 20 rows 5-10mm](https://exoticblinksaz.com/products/j-18-bottoms-20-rows-5-10mm)
-  Updated: 2026-11-30T01:19:47Z
+  Updated: 2026-12-12T22:29:55Z
   Vendor: Exoticblinksaz
   Product Type: 
   Availability: Available
@@ -1560,7 +1552,7 @@
     Availability: Available
     Price: $18.99 USD
 - [CATTIE SPIKE VAULT](https://exoticblinksaz.com/products/cattie-spike-vault): Cattie Spike Vault | 50-Row Premade Spike Tray From airy wisps to full strip-lash drama, the Cattie Spike Vault packs two styles of premade spikes into one XL tray. Go thick for bold, chunky peaks, go thin for sharp anime points, or mix both for a lash map with extra dimension. 25 rows of double-stacked thin spikes for airy wispy sets and defined anime peaks 25 rows of regular thick spikes for bold, chunky strip-lash sets Mixed lengths from 12–19 mm Curl options in C or CC
-  Updated: 2026-12-06T19:06:13Z
+  Updated: 2026-12-10T15:40:50Z
   Vendor: Exoticblinksaz
   Product Type: 
   Availability: Available
@@ -1572,7 +1564,7 @@
     Availability: Available
     Price: $45.99 USD
 - [LIMITED EDITION FROST FANGS ❄️](https://exoticblinksaz.com/products/limited-edition-frost-fangs-❄️-preorder): Give your lash cart a little holiday glam. Our Frost Fangs Duo features two lash tweezers with icy white shimmer handles and gold tips, tucked into a deep red keepsake box. PREORDERS before November 27 and get a FREE matching lash mirror with every duo. Order two duos and get two mirrors ✨ Price — $58.99 per duo Last day to preorder — Friday, November 27 Preorders ship — Monday, November 30 Limited release — Only 100 duos available Preorder your Frost Fangs Duo to snag your matching mirror ❄️
-  Updated: 2026-12-04T08:04:26Z
+  Updated: 2026-12-11T06:47:24Z
   Vendor: Exoticblinksaz
   Product Type: 
   Availability: Available
@@ -1588,46 +1580,46 @@
 ## Collections
 
 - [MIXED Trays](https://exoticblinksaz.com/collections/volume-trays): These aren’t Easy fans, they’re VOLUME, so soft and dark!
-  Updated: 2026-12-06T12:19:39Z
+  Updated: 2026-12-13T12:18:19Z
   Total Products: 23
 - [Single Length Trays](https://exoticblinksaz.com/collections/single-length-trays): Volume trays only no easy fanning
-  Updated: 2026-12-06T12:19:39Z
+  Updated: 2026-12-13T12:18:19Z
   Total Products: 6
 - [Retention](https://exoticblinksaz.com/collections/adhesive)
-  Updated: 2026-12-05T12:18:33Z
+  Updated: 2026-12-13T12:18:19Z
   Total Products: 8
 - [LASH MAPS/VIDEO TUTORIAL](https://exoticblinksaz.com/collections/lash-maps): CAN PURCHASE INDIVIDUAL MAPS OR THE WHOLE MAPPING EBOOK! MY MOST ICONIC LASH SETS IVE EVER CREATED, 16 unique lash maps to choose from to make you stand out as a lash artist 🌟
   Updated: 2026-11-29T12:18:45Z
   Total Products: 22
 - [Lash tools, accessories and outfits](https://exoticblinksaz.com/collections/tweezers)
-  Updated: 2026-12-06T12:19:39Z
+  Updated: 2026-12-13T12:18:19Z
   Total Products: 24
 - [Courses](https://exoticblinksaz.com/collections/courses): ALL COURSE SALES ARE FINAL! No refunds! Courses are only for educational purposes and hands on learning, service clients at own risk, we have state board course options available! Please choose the appropriate course below, but you will learn everything you need to know, plus my lash styling!
   Updated: 2026-10-28T11:16:11Z
   Total Products: 14
 - [Bottom lash trays](https://exoticblinksaz.com/collections/bottom-lash-trays)
-  Updated: 2026-12-04T12:20:13Z
+  Updated: 2026-12-13T12:18:19Z
   Total Products: 5
 - [CLASSICS & CATTIE SPIKES](https://exoticblinksaz.com/collections/classics)
-  Updated: 2026-12-06T12:19:39Z
+  Updated: 2026-12-12T12:24:54Z
   Total Products: 9
 - [LASH KITS](https://exoticblinksaz.com/collections/lash-kits)
-  Updated: 2026-12-01T12:17:17Z
+  Updated: 2026-12-12T12:24:54Z
   Total Products: 1
 - [Velvet Collection 🐆](https://exoticblinksaz.com/collections/velvet-collection-🐆)
-  Updated: 2026-12-06T12:19:39Z
+  Updated: 2026-12-13T12:18:19Z
   Total Products: 9
 - [COLOR COLLECTION](https://exoticblinksaz.com/collections/color-collection)
-  Updated: 2026-12-06T12:19:39Z
+  Updated: 2026-12-13T12:18:19Z
   Total Products: 3
 - [cashmere singles ⭐️](https://exoticblinksaz.com/collections/8-99-cashmere-singles-⭐️)
-  Updated: 2026-12-06T12:19:39Z
+  Updated: 2026-12-13T12:18:19Z
   Total Products: 6
 - [Tweezers](https://exoticblinksaz.com/collections/tweezers-1)
-  Updated: 2026-12-06T12:19:39Z
+  Updated: 2026-12-12T12:24:54Z
   Total Products: 5
 - [All Lash Trays](https://exoticblinksaz.com/collections/all-lash-trays)
-  Updated: 2026-12-06T12:19:39Z
+  Updated: 2026-12-13T12:18:19Z
   Total Products: 38
 
 ## Blogs
