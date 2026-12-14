@@ -6,7 +6,7 @@
 - Timezone: America/New_York
 - Created At: 2026-03-17T21:21:04Z
 - Contact Email: koreanotc@gmail.com
-- Updated At: 2026-12-07T00:26:14.640Z
+- Updated At: 2026-12-14T00:35:32.173Z
 
 ## Products
 
@@ -32,7 +32,7 @@
   Image: https://cdn.shopify.com/s/files/1/0810/3051/2899/files/o-my-enzyme-30-sticks-4683803.webp?v=1783463079
   Price: $39.99 USD
 - [AESTURA Hydro Soothing Cream for Daily Comfort](https://www.koreanotc.com/products/atobarrier-365-hydro-soothing-cream): AESTURA hydro soothing cream delivers lightweight hydration and soothing care to help support dry, sensitive skin with a smooth, calming finish.
-  Updated: 2026-12-02T16:04:07Z
+  Updated: 2026-12-13T01:39:00Z
   Vendor: AESTURA
   Product Type: 
   Availability: Available
@@ -46,14 +46,14 @@
   Image: https://cdn.shopify.com/s/files/1/0810/3051/2899/files/aestura-atobarrier365-hydro-cera-ha-ampoule-30ml-6570549.png?v=1783450784
   Price: $32.00 USD
 - [Travel Size Moisturizer for Barrier Repair](https://www.koreanotc.com/products/aestura-travel-size-atobarrier365-cream-moisturizer-30ml-ceramide-barrier-repair-cream): AESTURA travel size moisturizer helps repair and protect the skin barrier with ceramides. A rich, gentle cream for daily hydration anywhere.
-  Updated: 2026-12-06T01:49:07Z
+  Updated: 2026-12-11T06:26:44Z
   Vendor: AESTURA
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0810/3051/2899/files/aestura-travel-size-atobarrier365-cream-moisturizer-30ml-ceramide-barrier-repair-cream-6303295.png?v=1783451061
   Price: $8.99 USD
 - [Shoulder Pain Patch for Fast Relief Comfort](https://www.koreanotc.com/products/antiphlamine-double-power-pain-relief-patch-30ct): Relieve sore muscles with this shoulder pain patch. Antiphlamine Double Power Pain Relief Patch 6ct offers targeted comfort for daily aches.
-  Updated: 2026-12-02T16:04:07Z
+  Updated: 2026-12-13T19:14:01Z
   Vendor: Yuhan Pharm
   Product Type: 
   Availability: Available
@@ -67,21 +67,21 @@
   Image: https://cdn.shopify.com/s/files/1/0810/3051/2899/files/aestura-atobarrier-365-cream-mist-120ml-7748738.png?v=1783450797
   Price: $24.00 USD
 - [AESTURA Atobarrier 365 Essence for Deep Hydration](https://www.koreanotc.com/products/aestura-atobarrier-365-hydro-essence-200ml): AESTURA Atobarrier 365 essence delivers long-lasting hydration, barrier support, and a lightweight finish for calm, healthy-looking skin.
-  Updated: 2026-12-02T16:04:08Z
+  Updated: 2026-12-11T06:26:42Z
   Vendor: Korean OTC
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0810/3051/2899/files/aestura-atobarrier-365-hydro-essence-200ml-6736526.png?v=1783463065
   Price: $26.00 USD
 - [Korean Moisturizer Lotion for Barrier Care](https://www.koreanotc.com/products/aestura-atobarrier365-face-lotion): Discover AESTURA ATOBARRIER365, a Korean moisturizer lotion that delivers lightweight hydration and helps support a healthy skin barrier.
-  Updated: 2026-12-02T16:04:08Z
+  Updated: 2026-12-11T06:26:52Z
   Vendor: AESTURA
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0810/3051/2899/files/aestura-atobarrier365-lightweight-face-lotion-moisturizer-6816033.webp?v=1783463060
   Price: $30.00 USD
 - [Sensitive Skin Foaming Cleanser with Gentle pH Balance](https://www.koreanotc.com/products/aestura-ph-balancing-cleanser): Discover a sensitive skin foaming cleanser that gently removes impurities, supports pH balance, and helps keep skin soft, calm, and comfortable.
-  Updated: 2026-12-02T16:04:08Z
+  Updated: 2026-12-13T01:38:59Z
   Vendor: AESTURA
   Product Type: 
   Availability: Available
@@ -114,25 +114,25 @@ This is the strongest direction because the current formula specifically emphasi
 ## Collections
 
 - [Moisturizer](https://www.koreanotc.com/collections/skincare): Discover the benefits of Korean moisturizer for deep hydration, smooth texture, and a healthy glow. Find the best formula for your skin type.
-  Updated: 2026-12-06T12:24:47Z
+  Updated: 2026-12-11T12:23:55Z
   Total Products: 8
 - [Supplements](https://www.koreanotc.com/collections/health): Discover Korean supplements designed to support daily wellness, energy, immunity, and balance with trusted ingredients and easy routines.
   Updated: 2026-11-25T12:18:31Z
   Total Products: 2
 - [Shop All](https://www.koreanotc.com/collections/all-skincare): Shop Korean skincare products designed to hydrate, brighten, and support healthy skin with gentle formulas and daily essentials for every routine.
-  Updated: 2026-12-06T12:24:47Z
+  Updated: 2026-12-11T12:23:55Z
   Total Products: 15
 - [Cleansers](https://www.koreanotc.com/collections/cleansers): Discover Korean cleansers that remove dirt, oil, and makeup while keeping skin soft, calm, and refreshed for daily cleansing.
   Updated: 2026-10-02T11:22:03Z
   Total Products: 1
 - [AESTURA](https://www.koreanotc.com/collections/aestura): Discover AESTURA products designed to support sensitive skin with gentle care, hydration, and daily comfort for a healthier-looking complexion.
-  Updated: 2026-12-06T17:17:12Z
+  Updated: 2026-12-11T12:23:55Z
   Total Products: 9
 - [Vitamins](https://www.koreanotc.com/collections/vitamins): Discover Korean vitamins for daily wellness, energy, and immune support. Explore key benefits, types, and how to choose the right supplement.
   Updated: 2026-11-25T12:18:31Z
   Total Products: 1
 - [Serums & Essences](https://www.koreanotc.com/collections/serums): Compare AESTURA ATOBARRIER365 Hydro Cera-HA Ampoule and Hydro Essence at Korean OTC. Explore product photos, sizes, and directions for your skincare routine.
-  Updated: 2026-12-06T17:17:12Z
+  Updated: 2026-12-11T12:23:55Z
   Total Products: 2
 - [Pain Relief](https://www.koreanotc.com/collections/pain-relief): Discover pain relief patches for targeted, long-lasting comfort. Learn how they work, where to use them, and why they’re a simple pain relief option.
   Updated: 2026-10-24T11:24:10Z
@@ -144,7 +144,7 @@ This is the strongest direction because the current formula specifically emphasi
   Updated: 2026-08-27T06:24:02Z
   Total Products: 1
 - [Korean Skincare](https://www.koreanotc.com/collections/korean-skincare): Shop the best Korean skincare products for sensitive, dry, oily and combination skin. Discover Korean moisturizers, toners, serums, cleansers and more at Korean OTC.
-  Updated: 2026-12-06T12:24:47Z
+  Updated: 2026-12-11T12:23:55Z
   Total Products: 11
 - [Health & Wellness](https://www.koreanotc.com/collections/health-wellness): Shop Korean supplements and topical pain relief patches. Browse LEMONA vitamin C, O! MY ENZYME sticks, and Antiphlamine patches by category.
   Updated: 2026-12-06T17:15:03Z
@@ -157,6 +157,10 @@ This is the strongest direction because the current formula specifically emphasi
     Updated: 2026-07-25T19:37:07Z
     Author: Oh Min
     Tags: AESTURA
+  - [Unlock the Secret to Radiant Skin with AESTURA Atobarrier 365 Cream Mist A Must-Try in Korean Skincare](https://www.koreanotc.com/blogs/aestura-the-best-korean-skincare-brand-for-deep-hydration-and-skin-barrier-repair/unlock-the-secret-to-radiant-skin-with-aestura-atobarrier-365-cream-mist-a-must-try-in-korean-skincare): Unlock the Secret to Radiant Skin with AESTURA Atobarrier 365 Cream Mist A Must-Try in Korean Skincare
+    Updated: 2026-12-08T23:59:08Z
+    Author: Yobin
+    Tags: aestura, aestura atobarrier 365 cream mist, atobarrier, barrier repair mist, best cream for radiant skin, ceramide face mist, cream, korean beauty products, korean skincare for dry sensitive skin, radiant, skin mist, skincare
   - [AESTURA Atobarrier 365 Cream Mist Review The Ultimate Ceramide Face Mist for Dry and Sensitive Skin](https://www.koreanotc.com/blogs/aestura-the-best-korean-skincare-brand-for-deep-hydration-and-skin-barrier-repair/aestura-atobarrier-365-cream-mist-review-the-ultimate-ceramide-face-mist-for-dry-and-sensitive-skin): AESTURA Atobarrier 365 Cream Mist Review The Ultimate Ceramide Face Mist for Dry and Sensitive Skin
     Updated: 2026-07-25T19:37:15Z
     Author: Yobin
@@ -298,7 +302,7 @@ This is the strongest direction because the current formula specifically emphasi
 ## Policies
 
 - [Privacy Policy](https://www.koreanotc.com/policies/privacy-policy)
-  Updated: 2026-10-31T13:46:21Z
+  Updated: 2026-12-09T15:31:22Z
 - [Shipping Policy](https://www.koreanotc.com/policies/shipping-policy)
   Updated: 2026-07-05T06:07:24Z
 - [Refund Policy](https://www.koreanotc.com/policies/refund-policy)
