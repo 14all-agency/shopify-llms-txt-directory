@@ -6,7 +6,7 @@
 - Timezone: America/New_York
 - Created At: 2026-04-11T11:58:19Z
 - Contact Email: larolyn.young@gmail.com
-- Updated At: 2026-12-07T00:32:09.210Z
+- Updated At: 2026-12-14T00:34:12.885Z
 
 ## Products
 
@@ -915,7 +915,7 @@
 ## Policies
 
 - [Privacy Policy](https://www.houseofmaryland.skin/policies/privacy-policy)
-  Updated: 2026-12-04T10:37:53Z
+  Updated: 2026-12-09T19:02:03Z
 - [Shipping Policy](https://www.houseofmaryland.skin/policies/shipping-policy)
   Updated: 2026-06-27T14:04:54Z
 - [Refund Policy](https://www.houseofmaryland.skin/policies/refund-policy)
