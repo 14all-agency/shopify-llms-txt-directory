@@ -6,169 +6,10 @@
 - Timezone: America/Boise
 - Created At: 2026-10-30T01:00:14Z
 - Contact Email: amapshe@gmail.com
-- Updated At: 2026-12-06T01:36:25.422Z
+- Updated At: 2026-12-14T00:17:48.548Z
 
 ## Products
 
-- [Unisex Heavyweight Sweatpants - Vol. 2](https://streetspec.site/products/unisex-heavyweight-sweatpants): STREET / SPEC Vol. 2 heavyweight sweatpants with a regular fit, straight legs, mid-rise drawstring waist and slash pockets. Made with 420 gsm fabric.
-  Updated: 2026-12-04T18:52:00Z
-  Vendor: ODMPOD
-  Product Type: 
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/1019/3685/7366/files/9e7efaa7491e45afb00562b4ae83cd9f.png?v=1793325216
-  - [Black / S](https://streetspec.site/products/unisex-heavyweight-sweatpants?variant=67851994530070)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/1019/3685/7366/files/9e7efaa7491e45afb00562b4ae83cd9f.png?v=1793325216
-    Price: $64.99 USD
-  - [Black / M](https://streetspec.site/products/unisex-heavyweight-sweatpants?variant=67851994562838)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/1019/3685/7366/files/9e7efaa7491e45afb00562b4ae83cd9f.png?v=1793325216
-    Price: $64.99 USD
-  - [Black / L](https://streetspec.site/products/unisex-heavyweight-sweatpants?variant=67851994595606)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/1019/3685/7366/files/9e7efaa7491e45afb00562b4ae83cd9f.png?v=1793325216
-    Price: $64.99 USD
-  - [Black / XL](https://streetspec.site/products/unisex-heavyweight-sweatpants?variant=67851994628374)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/1019/3685/7366/files/9e7efaa7491e45afb00562b4ae83cd9f.png?v=1793325216
-    Price: $64.99 USD
-  - [Black / 2XL](https://streetspec.site/products/unisex-heavyweight-sweatpants?variant=67851994661142)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/1019/3685/7366/files/9e7efaa7491e45afb00562b4ae83cd9f.png?v=1793325216
-    Price: $64.99 USD
-  - [Black / 3XL](https://streetspec.site/products/unisex-heavyweight-sweatpants?variant=67851994693910)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/1019/3685/7366/files/9e7efaa7491e45afb00562b4ae83cd9f.png?v=1793325216
-    Price: $64.99 USD
-- [Snow Washed Loose Cotton Hoodie - "be different" Vol. 2](https://streetspec.site/products/snow-washed-loose-cotton-hoodie): STREET / SPEC "be different" Vol. 2 snow washed hoodie with a loose fit, long sleeves and rib cuffs. Heavyweight 420 gsm fabric for cool-weather layering.
-  Updated: 2026-12-04T18:52:00Z
-  Vendor: ODMPOD
-  Product Type: 
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/1019/3685/7366/files/95ac292e9cb44c6c90a774b997c19688.png?v=1793325698
-  - [Black Beauty / S](https://streetspec.site/products/snow-washed-loose-cotton-hoodie?variant=67851995250966)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/1019/3685/7366/files/95ac292e9cb44c6c90a774b997c19688.png?v=1793325698
-    Price: $69.99 USD
-  - [Black Beauty / M](https://streetspec.site/products/snow-washed-loose-cotton-hoodie?variant=67851995283734)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/1019/3685/7366/files/95ac292e9cb44c6c90a774b997c19688.png?v=1793325698
-    Price: $69.99 USD
-  - [Black Beauty / L](https://streetspec.site/products/snow-washed-loose-cotton-hoodie?variant=67851995316502)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/1019/3685/7366/files/95ac292e9cb44c6c90a774b997c19688.png?v=1793325698
-    Price: $69.99 USD
-  - [Black Beauty / XL](https://streetspec.site/products/snow-washed-loose-cotton-hoodie?variant=67851995349270)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/1019/3685/7366/files/95ac292e9cb44c6c90a774b997c19688.png?v=1793325698
-    Price: $69.99 USD
-  - [Black Beauty / 2XL](https://streetspec.site/products/snow-washed-loose-cotton-hoodie?variant=67851995382038)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/1019/3685/7366/files/95ac292e9cb44c6c90a774b997c19688.png?v=1793325698
-    Price: $69.99 USD
-  - [Black Beauty / 3XL](https://streetspec.site/products/snow-washed-loose-cotton-hoodie?variant=67851995414806)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/1019/3685/7366/files/95ac292e9cb44c6c90a774b997c19688.png?v=1793325698
-    Price: $69.99 USD
-- [VOL. 2 STREET / SPEC 100% Cotton Unisex T-Shirt](https://streetspec.site/products/vol-2-street-spec-100-cotton-unisex-t-shirt): M L XL 2XL 3XL inch cm inch cm inch cm inch cm inch cm Length 25.98 66 26.77 68 27.56 70 28.35 72 29.13 74 Shoulder 18.50 47 19.29 49 20.08 51 20.87 53 21.65 55 Chest 19.69 50 20.67 52.5 21.46 54.5 22.44 57 23.23 59 Sleeve length 7.09 18 7.48 19 7.48 19 7.87 20 8.27 21 Less noise. More rotation. This VOL. 2 unisex tee keeps it straightforward: lightweight 180 gsm, 100% cotton and a regular fit. A classic crewneck and short sleeves give it a clean profile, worn on its own or under your heavier layers. Features - Fit: Regular - Neckline: Round Neck / O-Neck - Sleeve Style: Regular Sleeve - Sleeve Length: Short Sleeve - Season: Summer / Autumn / Winter / Spring - Style: Basics / Casual Care Instructions - Machine wash at 30°C (gentle cycle) - Do not bleach - Tumble dry low - Iron at low temperature, avoid ironing on print - Do not dry clean Fabric - Material: 100% cotton - Fabric Weight: 180 gsm (5.3 oz) - Thickness: Thin - Breathability: Moderate
-  Updated: 2026-12-04T18:52:01Z
-  Vendor: ODMPOD
-  Product Type: 
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/1019/3685/7366/files/b69e5b1688d14db79767a57c1fc3e6ce.png?v=1793379723
-  - [Classic Black / M](https://streetspec.site/products/vol-2-street-spec-100-cotton-unisex-t-shirt?variant=67858417549590)
-    Availability: Available
-    Price: $37.99 USD
-  - [Classic Black / L](https://streetspec.site/products/vol-2-street-spec-100-cotton-unisex-t-shirt?variant=67858417582358)
-    Availability: Available
-    Price: $37.99 USD
-  - [Classic Black / XL](https://streetspec.site/products/vol-2-street-spec-100-cotton-unisex-t-shirt?variant=67858417615126)
-    Availability: Available
-    Price: $37.99 USD
-  - [Classic Black / 2XL](https://streetspec.site/products/vol-2-street-spec-100-cotton-unisex-t-shirt?variant=67858417647894)
-    Availability: Available
-    Price: $37.99 USD
-  - [Classic Black / 3XL](https://streetspec.site/products/vol-2-street-spec-100-cotton-unisex-t-shirt?variant=67858417680662)
-    Availability: Available
-    Price: $37.99 USD
-- [STREET / SPEC Vol.2 Men’s Vintage Wash Drawstring Shorts](https://streetspec.site/products/street-spec-vol2-mens-vintage-wash-drawstring-shorts): S M L XL 2XL 3XL inch cm inch cm inch cm inch cm inch cm inch cm Length 20.08 51 20.47 52 20.87 53 21.26 54 21.65 55 22.05 56 Waist 13.78 35 14.57 37 15.35 39 16.14 41 16.93 43 17.72 45 Hip 21.65 55 22.44 57 23.23 59 24.02 61 25.00 63.5 25.98 66 Washed texture. Room to move. These VOL. 2 men’s shorts pair a lived-in vintage finish with a loose, straight-leg cut that lands at the knee. Cotton-blend knit, a drawstring waist, and slash pockets keep the build comfortable and functional. An easy summer counterpart to a graphic tee or hoodie, with room for casual and gym wear.Features- Effects: Drawstring / Washed- Fit: Loose- Season: Summer- Style: BasicsCare Instructions- Machine wash at 30°C (gentle cycle)- Do not bleach- Tumble dry low- Iron at low temperature, avoid ironing on print- Do not dry cleanFabric- Material: Outer Fabric: 55.1% cotton, 44.9% polyester; Inner Fabric: 95.4% polyester, 4.6% spandex- Fabric Weight: 300 gsm (8.8 oz)- Thickness: Moderate- Breathability: Moderate
-  Updated: 2026-12-04T18:52:01Z
-  Vendor: ODMPOD
-  Product Type: 
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/1019/3685/7366/files/2438846e4ce44396b44371c6f5b8359b_922524b2-05ff-45f2-9fda-9fbd80f9bd38.png?v=1793388124
-  - [Pink / S](https://streetspec.site/products/street-spec-vol2-mens-vintage-wash-drawstring-shorts?variant=67858621497622)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/1019/3685/7366/files/9c167ebd6e49445fb74daabc61d220f5.png?v=1793388124
-    Price: $42.99 USD
-  - [Pink / M](https://streetspec.site/products/street-spec-vol2-mens-vintage-wash-drawstring-shorts?variant=67858621530390)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/1019/3685/7366/files/9c167ebd6e49445fb74daabc61d220f5.png?v=1793388124
-    Price: $42.99 USD
-  - [Pink / L](https://streetspec.site/products/street-spec-vol2-mens-vintage-wash-drawstring-shorts?variant=67858621563158)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/1019/3685/7366/files/9c167ebd6e49445fb74daabc61d220f5.png?v=1793388124
-    Price: $42.99 USD
-  - [Pink / XL](https://streetspec.site/products/street-spec-vol2-mens-vintage-wash-drawstring-shorts?variant=67858621595926)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/1019/3685/7366/files/9c167ebd6e49445fb74daabc61d220f5.png?v=1793388124
-    Price: $42.99 USD
-  - [Pink / 2XL](https://streetspec.site/products/street-spec-vol2-mens-vintage-wash-drawstring-shorts?variant=67858621628694)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/1019/3685/7366/files/9c167ebd6e49445fb74daabc61d220f5.png?v=1793388124
-    Price: $42.99 USD
-  - [Pink / 3XL](https://streetspec.site/products/street-spec-vol2-mens-vintage-wash-drawstring-shorts?variant=67858621661462)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/1019/3685/7366/files/9c167ebd6e49445fb74daabc61d220f5.png?v=1793388124
-    Price: $42.99 USD
-  - [Black / S](https://streetspec.site/products/street-spec-vol2-mens-vintage-wash-drawstring-shorts?variant=67858621694230)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/1019/3685/7366/files/7fa6b52bd8744373bbe04c1a2257f96c.png?v=1793388124
-    Price: $42.99 USD
-  - [Black / M](https://streetspec.site/products/street-spec-vol2-mens-vintage-wash-drawstring-shorts?variant=67858621726998)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/1019/3685/7366/files/7fa6b52bd8744373bbe04c1a2257f96c.png?v=1793388124
-    Price: $42.99 USD
-  - [Black / L](https://streetspec.site/products/street-spec-vol2-mens-vintage-wash-drawstring-shorts?variant=67858621759766)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/1019/3685/7366/files/7fa6b52bd8744373bbe04c1a2257f96c.png?v=1793388124
-    Price: $42.99 USD
-  - [Black / XL](https://streetspec.site/products/street-spec-vol2-mens-vintage-wash-drawstring-shorts?variant=67858621792534)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/1019/3685/7366/files/7fa6b52bd8744373bbe04c1a2257f96c.png?v=1793388124
-    Price: $42.99 USD
-  - [Black / 2XL](https://streetspec.site/products/street-spec-vol2-mens-vintage-wash-drawstring-shorts?variant=67858621825302)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/1019/3685/7366/files/7fa6b52bd8744373bbe04c1a2257f96c.png?v=1793388124
-    Price: $42.99 USD
-  - [Black / 3XL](https://streetspec.site/products/street-spec-vol2-mens-vintage-wash-drawstring-shorts?variant=67858621858070)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/1019/3685/7366/files/7fa6b52bd8744373bbe04c1a2257f96c.png?v=1793388124
-    Price: $42.99 USD
-  - [Dark Gray / S](https://streetspec.site/products/street-spec-vol2-mens-vintage-wash-drawstring-shorts?variant=67858621890838)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/1019/3685/7366/files/2438846e4ce44396b44371c6f5b8359b_922524b2-05ff-45f2-9fda-9fbd80f9bd38.png?v=1793388124
-    Price: $42.99 USD
-  - [Dark Gray / M](https://streetspec.site/products/street-spec-vol2-mens-vintage-wash-drawstring-shorts?variant=67858621923606)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/1019/3685/7366/files/2438846e4ce44396b44371c6f5b8359b_922524b2-05ff-45f2-9fda-9fbd80f9bd38.png?v=1793388124
-    Price: $42.99 USD
-  - [Dark Gray / L](https://streetspec.site/products/street-spec-vol2-mens-vintage-wash-drawstring-shorts?variant=67858621956374)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/1019/3685/7366/files/2438846e4ce44396b44371c6f5b8359b_922524b2-05ff-45f2-9fda-9fbd80f9bd38.png?v=1793388124
-    Price: $42.99 USD
-  - [Dark Gray / XL](https://streetspec.site/products/street-spec-vol2-mens-vintage-wash-drawstring-shorts?variant=67858621989142)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/1019/3685/7366/files/2438846e4ce44396b44371c6f5b8359b_922524b2-05ff-45f2-9fda-9fbd80f9bd38.png?v=1793388124
-    Price: $42.99 USD
-  - [Dark Gray / 2XL](https://streetspec.site/products/street-spec-vol2-mens-vintage-wash-drawstring-shorts?variant=67858622021910)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/1019/3685/7366/files/2438846e4ce44396b44371c6f5b8359b_922524b2-05ff-45f2-9fda-9fbd80f9bd38.png?v=1793388124
-    Price: $42.99 USD
-  - [Dark Gray / 3XL](https://streetspec.site/products/street-spec-vol2-mens-vintage-wash-drawstring-shorts?variant=67858622054678)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/1019/3685/7366/files/2438846e4ce44396b44371c6f5b8359b_922524b2-05ff-45f2-9fda-9fbd80f9bd38.png?v=1793388124
-    Price: $42.99 USD
 - [VOL. 3 Oversized Fleece Hoodie](https://streetspec.site/products/vol-3-oversized-fleece-hoodie): S M L XL 2XL inch cm inch cm inch cm inch cm inch cm Length 27.56 70 28.35 72 29.13 74 29.92 76 30.71 78 Shoulder 25.59 65 26.38 67 27.17 69 27.95 71 28.74 73 Chest 25.98 66 26.77 68 27.56 70 28.35 72 29.13 74 Sleeve length 21.06 53.5 21.46 54.5 21.85 55.5 22.24 56.5 22.64 57.5 Volume up. Everything else pared back. The VOL. 3 fleece hoodie pairs a bold, oversized fit with soft fleece and dropped shoulders. Thick 350 gsm fabric, a hood, and long sleeves give it a substantial feel for autumn and winter, with slight stretch for everyday comfort.Features- Fit: Loose- Neckline: Hooded- Sleeve Style: Drop Shoulder- Sleeve Length: Long Sleeve- Season: Autumn / Winter- Style: Casual / StreetCare Instructions- Machine wash at 30°C (gentle cycle)- Do not bleach- Tumble dry low- Iron at low temperature, avoid ironing on print- Do not dry cleanFabric- Material: 42% cotton, 53% polyester, 5% other fibers- Fabric Weight: 350 gsm (10.3 oz)- Thickness: Thick- Elasticity: Slight Stretch- Breathability: Moderate
   Updated: 2026-12-05T18:12:55Z
   Vendor: ODMPOD
@@ -327,20 +168,20 @@
   Updated: 2026-12-02T21:23:39Z
   Total Products: 2
 - [all pieces](https://streetspec.site/collections/all-pieces)
-  Updated: 2026-12-04T18:06:12Z
-  Total Products: 7
+  Updated: 2026-12-07T19:03:19Z
+  Total Products: 4
 - [VOL. 3 new drops](https://streetspec.site/collections/vol-3-new-drops)
   Updated: 2026-12-02T21:23:39Z
   Total Products: 4
 - [All](https://streetspec.site/collections/all)
-  Updated: 2026-12-04T18:06:12Z
-  Total Products: 8
+  Updated: 2026-12-07T19:03:19Z
+  Total Products: 4
 - [Newest Arrivals](https://streetspec.site/collections/newest-arrivals)
   Updated: 2026-12-02T21:23:39Z
   Total Products: 4
 - [VOL. 2](https://streetspec.site/collections/vol-2)
-  Updated: 2026-12-04T18:06:12Z
-  Total Products: 4
+  Updated: 2026-12-07T19:03:19Z
+  Total Products: 0
 
 ## Blogs
 
@@ -390,6 +231,15 @@
   - [Exploring the High Quality Essentials of VOL. 2 STREET SPEC: An Understated Approach with INTENTION Leading to VOL.3 Launch](https://streetspec.site/blogs/news/exploring-the-high-quality-essentials-of-vol-2-street-spec-an-understated-approach-with-intention-leading-to-vol-3-launch): Exploring the High Quality Essentials of VOL. 2 STREET SPEC: An Understated Approach with INTENTION Leading to VOL.3 Launch
     Updated: 2026-12-04T12:01:18Z
     Author: Charles Osborne
+  - [Elevate Your Wardrobe with the Minimalist and High Quality Essentials of the VOL. 3 Unisex Boxy Quarter-Zip Sweatshirt with INTENTION Driving the VOL.3 LAUNCH](https://streetspec.site/blogs/news/elevate-your-wardrobe-with-the-minimalist-and-high-quality-essentials-of-the-vol-3-unisex-boxy-quarter-zip-sweatshirt-with-intention-driving-the-vol-3-launch): Elevate Your Wardrobe with the Minimalist and High Quality Essentials of the VOL. 3 Unisex Boxy Quarter-Zip Sweatshirt with INTENTION Driving the VOL.3 LAUNCH
+    Updated: 2026-12-09T12:00:21Z
+    Author: Charles Osborne
+  - [Unlock the Power of Intentional Quality in VOL 3 Collection drop](https://streetspec.site/blogs/news/unlock-the-power-of-intentional-quality-in-vol-3-collection-drop): Unlock the Power of Intentional Quality in VOL 3 Collection drop
+    Updated: 2026-12-10T16:00:23Z
+    Author: STREET  SPEC
+  - [Achieving Minimalist Perfection with VOL. 3: Combining High Quality Essentials with an Intentional Approach in This Launch](https://streetspec.site/blogs/news/achieving-minimalist-perfection-with-vol-3-combining-high-quality-essentials-with-an-intentional-approach-in-this-launch): Achieving Minimalist Perfection with VOL. 3: Combining High Quality Essentials with an Intentional Approach in This Launch
+    Updated: 2026-12-11T12:00:47Z
+    Author: Charles Osborne
 
 ## Store Pages
 
@@ -417,7 +267,7 @@
 ## Policies
 
 - [Privacy Policy](https://streetspec.site/policies/privacy-policy)
-  Updated: 2026-10-30T01:00:20Z
+  Updated: 2026-12-09T21:35:35Z
 - [Shipping Policy](https://streetspec.site/policies/shipping-policy)
   Updated: 2026-10-30T01:00:21Z
 - [Refund Policy](https://streetspec.site/policies/refund-policy)
