@@ -9,7 +9,7 @@
 - Created At: 2023-04-26T05:16:10Z
 - Contact Email: joliestoreuae@gmail.com
 - Contact Phone: +971502963596
-- Updated At: 2026-12-07T08:45:28.639Z
+- Updated At: 2026-12-14T12:45:27.383Z
 
 ## Products
 
@@ -708,7 +708,7 @@
   Image: https://cdn.shopify.com/s/files/1/0752/8720/0065/files/BIODANCE-Bio-Collagen-Real-Deep-Mask-34-gm-BIODANCE-JOLIE_S-165528868.jpg?v=1795889742
   Price: AED 100.00 AED
 - [KARSEELL Argan Shampoo & Conditioner Set 500 ml | JOLIES UAE](https://www.jolies.ae/products/karseell-argan-oil-collagen-biotin-organic-nourishing-shampoo-super-detangle-conditioner-set-500-ml-each): Shop the KARSEELL Argan Oil, Collagen and Biotin Shampoo and Conditioner Set for cleansing and conditioning dry or damaged hair.
-  Updated: 2026-11-28T18:16:42Z
+  Updated: 2026-12-10T15:55:41Z
   Vendor: KARSEELL
   Product Type: Shampoo
   Availability: Available
@@ -1826,6 +1826,13 @@
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0752/8720/0065/files/Medicube-Collagen-Booster-Set-JOLIE_S-JOLIE_S-200517837.png?v=1795890891
   Price: AED 800.00 AED
+- [CAPIXY Intense Hair Tonic Spray | JOLIE'S UAE](https://www.jolies.ae/products/capixy-intense-hair-tonic-spray-125-ml): Shop CAPIXY Intense Hair Tonic Spray at JOLIE'S UAE. View product information, routine guidance and current availability online.
+  Updated: 2026-12-13T18:01:43Z
+  Vendor: CAPIXY
+  Product Type: Hair Tonic
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0752/8720/0065/files/Capixy-Intense-Tonic-Spray-125ml-JOLIE_S-JOLIE_S-201146468.webp?v=1795890896
+  Price: AED 220.00 AED
 - [EVA Skin Clinic Collagen Eyes & Lips | JOLIE'S UAE](https://www.jolies.ae/products/eva-skin-clinic-collagen-makeup-remover-for-eyes-lips): Shop EVA Skin Clinic Collagen Eyes & Lips at JOLIE'S UAE. View product information, routine guidance and current availability online.
   Updated: 2026-11-28T18:35:36Z
   Vendor: EVA
@@ -2163,14 +2170,14 @@
   Image: https://cdn.shopify.com/s/files/1/0752/8720/0065/files/MEDICUBE-Zero-Pore-6-Pcs-Set-Medicube-JOLIE_S-202259254.png?v=1795891513
   Price: AED 599.00 AED
 - [MEDICUBE PDRN Booster Lip Pink Toning | JOLIE'S UAE](https://www.jolies.ae/products/medicube-pdrn-booster-lip-pink-toning-collagen-6-pcs-set): Shop MEDICUBE PDRN Booster Lip Pink Toning at JOLIE'S UAE. View product information, routine guidance and current availability online.
-  Updated: 2026-11-28T18:45:29Z
+  Updated: 2026-12-14T00:48:07Z
   Vendor: Medicube
   Product Type: Cosmetic Sets
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0752/8720/0065/files/MEDICUBE-PDRN-Booster-Lip-Pink-Toning-Collagen-6-Pcs-Set-Medicube-JOLIE_S-202260071.png?v=1795891528
   Price: AED 1,100.00 AED
 - [MEDICUBE AGE-R Bloom Glow | JOLIE'S UAE](https://www.jolies.ae/products/medicube-age-r-bloom-glow-4-pcs-set): Shop MEDICUBE AGE-R Bloom Glow at JOLIE'S UAE. View product information, routine guidance and current availability online.
-  Updated: 2026-11-28T18:45:26Z
+  Updated: 2026-12-11T02:01:38Z
   Vendor: Medicube
   Product Type: Anti-Aging Skin Care
   Availability: Available
@@ -2190,6 +2197,13 @@
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0752/8720/0065/files/X_Care-Professional-Hair-Straightener-230_oC-X-CARE-JOLIE_S-202113373.jpg?v=1795891499
   Price: AED 350.00 AED
+- [CAPIXY Hair Tonic Spray | JOLIE'S UAE](https://www.jolies.ae/products/capixy-tonic-spray-250ml): Shop CAPIXY Hair Tonic Spray at JOLIE'S UAE. View product information, routine guidance and current availability online.
+  Updated: 2026-12-13T18:01:36Z
+  Vendor: CAPIXY
+  Product Type: Hair Tonic
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0752/8720/0065/files/CAPIXY-TONIC-SPRAY-250ML-JOLIE_S-JOLIE_S-202398311.webp?v=1795891541
+  Price: AED 180.00 AED
 - [Purple Radiance Duo – Youth Boosting | JOLIE'S UAE](https://www.jolies.ae/products/purple-radiance-duo-youth-boosting-skincare-set): Shop Purple Radiance Duo – Youth Boosting at JOLIE'S UAE. View product information, routine guidance and current availability online.
   Updated: 2026-11-28T18:46:10Z
   Vendor: EQQUALBERRY
@@ -2335,13 +2349,6 @@
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0752/8720/0065/files/CELIMAX-The-Real-Noni-Acne-Bubble-Cleanser-155-ML-JOLIE_S-JOLIE_S-202712276.jpg?v=1795891692
   Price: AED 75.00 AED
-- [Rhea Beauty Massage Dry oil | JOLIE'S UAE](https://www.jolies.ae/products/dry-oil-100-mls-oud): Shop Rhea Beauty Massage Dry oil at JOLIE'S UAE. View product information, routine guidance and current availability online.
-  Updated: 2026-11-28T18:48:27Z
-  Vendor: RHEA BEAUTY
-  Product Type: Bath & Body
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0752/8720/0065/files/Dry-oil-100-mls-oud-RheaBeauty-JOLIE_S-202745085.png?v=1795891702
-  Price: AED 150.00 AED
 - [MEDICUBE Kojic Acid Turmeric Toning Cleanser | JOLIE'S UAE](https://www.jolies.ae/products/medicube-kojic-acid-turmeric-toning-cleanser-120g): Shop MEDICUBE Kojic Acid Turmeric Toning Cleanser at JOLIE'S UAE. View product information, routine guidance and current availability online.
   Updated: 2026-11-28T18:48:28Z
   Vendor: Medicube
@@ -2420,7 +2427,7 @@
   Image: https://cdn.shopify.com/s/files/1/0752/8720/0065/files/Bobai-Sunscreen-Extra-Lightening-gel-spf-50-gm-Bobai-JOLIE_S-202940985.jpg?v=1795891795
   Price: AED 99.00 AED
 - [Amazonico Professional Xtreme Liss Advance | JOLIE'S UAE](https://www.jolies.ae/products/amazonico-professional-xtreme-liss-advance-brazilian-protein-hair--set-1l-2-x-400ml-shampoo-conditioner): Shop Amazonico Professional Xtreme Liss Advance at JOLIE'S UAE. View product information, routine guidance and current availability online.
-  Updated: 2026-11-28T19:30:19Z
+  Updated: 2026-12-13T01:06:05Z
   Vendor: AMAZONICO
   Product Type: Hair Care Kit
   Availability: Available
@@ -2504,7 +2511,7 @@
     Image: https://cdn.shopify.com/s/files/1/0752/8720/0065/files/L_OREAL-PROFESSIONNEL-Pro-Longer-Shampoo-With-Filler-A100-and-Amino-Acid-for-Long-Hair-with-Thinned-Ends-L_OREAL-PROFESSIONNEL-JOLIE_S-203191769.jpg?v=1795891987
     Price: AED 180.00 AED
 - [TIRTIR Mask Fit Red Cushion | JOLIE'S UAE](https://www.jolies.ae/products/tirtir-mask-fit-red-cushion): Shop TIRTIR Mask Fit Red Cushion at JOLIE'S UAE. View product information, routine guidance and current availability online.
-  Updated: 2026-11-28T18:56:20Z
+  Updated: 2026-12-14T00:48:08Z
   Vendor: TIRTIR
   Product Type: Cushion Foundation
   Availability: Available
@@ -2566,7 +2573,7 @@
     Image: https://cdn.shopify.com/s/files/1/0752/8720/0065/files/TIRTIR-Mask-Fit-Red-Cushion-TIRTIR-JOLIE_S-203226627.webp?v=1795892068
     Price: AED 90.00 AED
 - [TIRTIR Mask Fit Red Foundation | JOLIE'S UAE](https://www.jolies.ae/products/mask-fit-red-foundation): Shop TIRTIR Mask Fit Red Foundation at JOLIE'S UAE. View product information, routine guidance and current availability online.
-  Updated: 2026-11-28T18:57:53Z
+  Updated: 2026-12-14T00:48:09Z
   Vendor: TIRTIR
   Product Type: Foundation
   Availability: Available
@@ -2592,7 +2599,7 @@
     Image: https://cdn.shopify.com/s/files/1/0752/8720/0065/files/Mask-Fit-Red-Foundation-TIRTIR-Official-JOLIE_S-203269472.png?v=1795892238
     Price: AED 120.00 AED
 - [CELIMAX The Real Noni Starter Kit | JOLIE'S UAE](https://www.jolies.ae/products/the-real-noni-starter-kit): Shop CELIMAX The Real Noni Starter Kit at JOLIE'S UAE. View product information, routine guidance and current availability online.
-  Updated: 2026-11-28T18:58:00Z
+  Updated: 2026-12-14T00:48:09Z
   Vendor: CELIMAX
   Product Type: Skin Care Kits & Sets
   Availability: Available
@@ -2635,14 +2642,14 @@
     Image: https://cdn.shopify.com/s/files/1/0752/8720/0065/files/Anastasia-Beverly-Hills-DIPBROWr-Pomade-Anastasia-Beverly-Hills-JOLIE_S-203354021.jpg?v=1795892464
     Price: AED 90.00 AED
 - [URBAN DECAY All Nighter Long-Lasting Makeup | JOLIE'S UAE](https://www.jolies.ae/products/urban-decay-all-nighter-long-lasting-makeup-setting-spray-with-vitamin-c): Shop URBAN DECAY All Nighter Long-Lasting Makeup at JOLIE'S UAE. View product information, routine guidance and current availability online.
-  Updated: 2026-11-28T19:01:50Z
+  Updated: 2026-12-14T00:48:09Z
   Vendor: URBAN DECAY
   Product Type: Makeup Finishing Sprays
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0752/8720/0065/files/URBAN-DECAY-All-Nighter-Long-Lasting-Makeup-Setting-Spray-with-Vitamin-C-URBAN-DECAY-JOLIE_S-203356982.jpg?v=1795892500
   Price: AED 165.00 AED
 - [MAC FIX+ Multitasking Setting Spray | JOLIE'S UAE](https://www.jolies.ae/products/mac-fix-multitasking-setting-spray-100-ml): Shop MAC FIX+ Multitasking Setting Spray at JOLIE'S UAE. View product information, routine guidance and current availability online.
-  Updated: 2026-11-28T19:01:49Z
+  Updated: 2026-12-14T00:48:11Z
   Vendor: MAC
   Product Type: Makeup Finishing Sprays
   Availability: Available
@@ -3033,22 +3040,15 @@
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0752/8720/0065/files/Numbuzin-No.2-Rose-PDRN-Collagen-2X-Plumping-Serum-_-Collagen-Shot-30ml-Numbuzin-JOLIE_S-203570740.jpg?v=1795893135
   Price: AED 99.00 AED
-- [NUMBUZIN No.5+ Vitamin Glutathione Dark Spot | JOLIE'S UAE](https://www.jolies.ae/products/numbuzin-no-5-vitamin-glutathione-dark-spot-cream): Shop NUMBUZIN No.5+ Vitamin Glutathione Dark Spot at JOLIE'S UAE. View product information, routine guidance and current availability online.
-  Updated: 2026-11-28T19:15:01Z
-  Vendor: Numbuzin
-  Product Type: CREAM
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0752/8720/0065/files/NUMBUZIN-No.5_-Vitamin-Glutathione-Dark-Spot-Cream-Numbuzin-JOLIE_S-203573553.png?v=1795893292
-  Price: AED 105.00 AED
-[List Continued](https://www.jolies.ae/a/llms-agent/llms.txt?shop=joliesuae.myshopify.com&type=PRODUCTS&cursor=eyJsYXN0X2lkIjoxMDA2MzAzMTE0MDY3MywibGFzdF92YWx1ZSI6IjEwMDYzMDMxMTQwNjczIn0%3D)
+[List Continued](https://www.jolies.ae/a/llms-agent/llms.txt?shop=joliesuae.myshopify.com&type=PRODUCTS&cursor=eyJsYXN0X2lkIjoxMDA2MzAzMTA0MjM2OSwibGFzdF92YWx1ZSI6IjEwMDYzMDMxMDQyMzY5In0%3D)
 
 ## Collections
 
 - [Hair ](https://www.jolies.ae/collections/hair-): Shop professional hair treatments, Brazilian protein and conditioning formulas online from JOLIE'S, with delivery across the UAE.
-  Updated: 2026-12-04T12:15:39Z
+  Updated: 2026-12-12T12:15:33Z
   Total Products: 27
 - [Hair Care](https://www.jolies.ae/collections/hair-care): Shop shampoos, conditioners, masks, oils, serums and scalp care products online from JOLIE'S, with delivery across the UAE.
-  Updated: 2026-12-05T22:13:06Z
+  Updated: 2026-12-11T12:12:06Z
   Total Products: 86
 - [Skin Care](https://www.jolies.ae/collections/skin-care): Shop cleansers, serums, moisturizers, sunscreens, masks and skin care routines online in the UAE at JOLIE'S. UAE and international delivery available.
   Updated: 2026-12-05T22:13:06Z
@@ -3063,7 +3063,7 @@
   Updated: 2026-11-28T16:26:19Z
   Total Products: 0
 - [Best Sellers](https://www.jolies.ae/collections/best-sellers): Shop popular skincare, hair care, treatments and beauty sets online in the UAE. Explore selected in-stock products available from JOLIE'S.
-  Updated: 2026-12-06T10:28:12Z
+  Updated: 2026-12-13T18:02:19Z
   Total Products: 184
 - [Hair Dryer](https://www.jolies.ae/collections/hair-dryer): Shop professional hair dryers online in the UAE. Compare available wattages, designs and features for everyday or salon-style drying.
   Updated: 2026-11-28T16:26:22Z
@@ -3084,7 +3084,7 @@
   Updated: 2026-10-03T12:14:33Z
   Total Products: 9
 - [Premium products](https://www.jolies.ae/collections/premium-products): - JOLIE'S
-  Updated: 2026-12-05T22:08:30Z
+  Updated: 2026-12-12T12:15:33Z
   Total Products: 389
 - [Normal products](https://www.jolies.ae/collections/premium-products-copy): - JOLIE'S
   Updated: 2026-12-05T22:10:41Z
