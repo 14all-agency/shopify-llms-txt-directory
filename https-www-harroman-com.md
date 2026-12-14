@@ -6,12 +6,12 @@
 - Timezone: America/Los_Angeles
 - Created At: 2025-05-12T04:06:04Z
 - Contact Email: hello@harroman.com
-- Updated At: 2026-12-07T00:33:10.292Z
+- Updated At: 2026-12-14T00:33:21.914Z
 
 ## Products
 
 - [HARROMAN 2-in-1 Face Wash & Shave Stick](https://www.harroman.com/products/harroman-2-in-1-face-wash-shave-stick): Discover the HARROMAN shave stick: softens beard roots, protects skin, moisturizes & soothes. Perfect for travel with creamy, convenient 2-in-1 formula.
-  Updated: 2026-12-06T20:51:56Z
+  Updated: 2026-12-13T16:05:56Z
   Vendor: Harroman
   Product Type: 
   Availability: Available
@@ -25,14 +25,14 @@
     Image: https://cdn.shopify.com/s/files/1/0684/6198/5948/files/ChatGPT_Image_Sep_8_2026_01_30_25_PM_a264e7b7-7fb2-40ca-a32d-32db4cc44456.png?v=1788845535
     Price: $39.00 USD
 - [Harroman 5 Blade Razor – Platinum-Coated Precision Shaver](https://www.harroman.com/products/harroman-razor-5-blade-razor-platinum-coated-razor-premium-shaving-with-blade): Experience smooth shaving with the Harroman 5 blade razor featuring platinum-coated blades for ultimate precision and comfort.
-  Updated: 2026-11-30T03:09:37Z
+  Updated: 2026-12-10T09:44:38Z
   Vendor: HARROMAN
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0684/6198/5948/files/harroman-razor-5-blade-platinum-coated-shaver-for-precision-1202964.jpg?v=1766714890
   Price: $29.00 USD
 - [Harroman Nose Scissors](https://www.harroman.com/products/harroman-nose-scissors)
-  Updated: 2026-12-06T20:51:56Z
+  Updated: 2026-12-13T16:05:52Z
   Vendor: HARROMAN
   Product Type: 
   Availability: Available
@@ -49,16 +49,16 @@
 ## Collections
 
 - [home page](https://www.harroman.com/collections/frontpage)
-  Updated: 2026-12-05T12:21:40Z
+  Updated: 2026-12-13T12:23:45Z
   Total Products: 3
 - [APPPlaza - Best Sellers](https://www.harroman.com/collections/appplaza-best-sellers)
-  Updated: 2026-12-05T12:21:40Z
+  Updated: 2026-12-13T12:23:45Z
   Total Products: 5
 - [AVADA - Best Sellers](https://www.harroman.com/collections/avada-best-sellers)
-  Updated: 2026-12-05T12:21:40Z
+  Updated: 2026-12-13T12:23:45Z
   Total Products: 5
 - [All item](https://www.harroman.com/collections/all-item)
-  Updated: 2026-12-05T12:21:40Z
+  Updated: 2026-12-13T12:23:45Z
   Total Products: 5
 
 ## Blogs
