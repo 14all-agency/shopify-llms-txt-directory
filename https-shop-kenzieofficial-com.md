@@ -83,12 +83,12 @@ your agent can transact everywhere.
 - Timezone: America/Chicago
 - Created At: 2024-09-27T14:55:39Z
 - Contact Email: support@merchmadeeasy.com
-- Updated At: 2026-12-07T01:11:00.929Z
+- Updated At: 2026-12-14T01:30:17.714Z
 
 ## Products
 
-- [Casualty Hoodie](https://shop.kenzieofficial.com/products/casualty-hoodie): 80/20 cotton/polyester hoodie in black Size Chart Size Body Length (in) Chest Width (Laid Flat) Sleeve Length (in) S 27 20 33 1/2 M 28 22 34 1/2 L 29 24 35 1/2 XL 30 26 36 1/2 2XL 31 28 37 1/2 3XL 32 30 38 1/2
-  Updated: 2026-12-05T22:51:36Z
+- [Casualty Hoodie](https://shop.kenzieofficial.com/products/casualty-hoodie): 80/20 cotton/polyester hoodie in black with logo print on the front and casualty design on the back
+  Updated: 2026-12-13T01:33:05Z
   Vendor: Kenzie
   Product Type: Hoodie
   Availability: Available
@@ -108,8 +108,8 @@ your agent can transact everywhere.
   - [2XL](https://shop.kenzieofficial.com/products/casualty-hoodie?variant=46240569262335)
     Availability: Available
     Price: $50.00 USD
-- [Bow Tee](https://shop.kenzieofficial.com/products/portrait-tee): 100% cotton t-shirt in white Size Chart Size Body Length (in) Chest Width (in) S 28 18 M 29 20 L 30 22 XL 31 24 2XL 32 26
-  Updated: 2026-12-03T07:01:15Z
+- [Bow Tee](https://shop.kenzieofficial.com/products/portrait-tee): 100% cotton t-shirt in white with logo design printed on the front. certain tees are printed with tour dates on the back
+  Updated: 2026-12-11T08:41:37Z
   Vendor: Kenzie
   Product Type: T-Shirt
   Availability: Available
@@ -162,14 +162,14 @@ your agent can transact everywhere.
   Image: https://cdn.shopify.com/s/files/1/0720/2963/4815/files/P1010112.jpg?v=1731946597
   Price: $20.00 USD
 - [Logo Sticker](https://shop.kenzieofficial.com/products/logo-sticker): Black die-cut vinyl sticker featuring Kenzie's logo
-  Updated: 2026-12-01T16:23:07Z
+  Updated: 2026-12-09T17:50:25Z
   Vendor: Kenzie
   Product Type: Sticker
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0720/2963/4815/files/KNZIE_Logo_Sticker.png?v=1738882332
   Price: $5.00 USD
-- [Cat Crop Tank](https://shop.kenzieofficial.com/products/cat-crop-tank): 100% combed cotton, baby rib cropped tank top in white. stretches up to 2x its original size. made in the USA. Size Chart Size Body Length (in) Chest Width (in) XS 15 1/4 11 3/4 S 15 3/4 12 3/4 M 16 1/4 13 3/4 L 16 5/8 15 3/4 XL 17 1/8 16 3/4
-  Updated: 2026-12-01T16:23:08Z
+- [Cat Crop Tank](https://shop.kenzieofficial.com/products/cat-crop-tank): 100% combed cotton, baby rib cropped tank top in white. stretches up to 2x its original size. made in the USA
+  Updated: 2026-12-08T09:37:23Z
   Vendor: Kenzie
   Product Type: T-Shirt
   Availability: Available
@@ -189,8 +189,8 @@ your agent can transact everywhere.
   - [XL](https://shop.kenzieofficial.com/products/cat-crop-tank?variant=46904148328703)
     Availability: Available
     Price: $35.00 USD
-- [Logo Boxer Shorts](https://shop.kenzieofficial.com/products/logo-boxer-shorts): 100% woven cotton shorts in blue stripe with woven label. Single button fly opening. Size Chart Size Half Waist (in) Full Length (in) S 12 1/2 13 3/4 M 13 3/4 14 L 14 3/4 14 1/2 XL 15 3/4 15 2XL 16 3/4 15 1/4
-  Updated: 2026-12-01T16:23:09Z
+- [Logo Boxer Shorts](https://shop.kenzieofficial.com/products/logo-boxer-shorts): 100% woven cotton shorts in blue stripe with woven label. Single button fly opening.
+  Updated: 2026-12-09T17:50:28Z
   Vendor: Kenzie
   Product Type: Shorts
   Availability: Available
@@ -217,8 +217,8 @@ your agent can transact everywhere.
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0720/2963/4815/files/KENZIE_Embroidered_Dad_Hat.png?v=1748626673
   Price: $30.00 USD
-- [Mutual Destruction Baby Tee](https://shop.kenzieofficial.com/products/mutual-destruction-baby-tee): if we got to loving, it would end up in our mutual destruction ❤️🔥 100% combed cotton baby rib t-shirt in crème; stretches up to 2 times its original size Size Chart Size Body Length (in) Chest Width (in) S 20 7/8 12 1/8 M 21 3/8 13 1/8 L 21 7/8 14 XL 22 3/8 15 2XL 22 7/8 16
-  Updated: 2026-12-01T16:23:11Z
+- [Mutual Destruction Baby Tee](https://shop.kenzieofficial.com/products/mutual-destruction-baby-tee): if we got to loving, it would end up in our mutual destruction ❤️🔥 100% combed cotton baby rib t-shirt in crème; stretches up to 2 times its original size
+  Updated: 2026-12-08T09:47:12Z
   Vendor: Kenzie
   Product Type: T-Shirt
   Availability: Available
@@ -242,16 +242,16 @@ your agent can transact everywhere.
 ## Collections
 
 - [Home page](https://shop.kenzieofficial.com/collections/frontpage)
-  Updated: 2026-12-06T12:25:53Z
+  Updated: 2026-12-13T12:29:10Z
   Total Products: 9
 - [Apparel](https://shop.kenzieofficial.com/collections/apparel)
-  Updated: 2026-12-06T12:25:53Z
+  Updated: 2026-12-13T12:29:10Z
   Total Products: 6
 - [All](https://shop.kenzieofficial.com/collections/all)
-  Updated: 2026-12-06T12:25:53Z
+  Updated: 2026-12-13T12:29:10Z
   Total Products: 7
 - [Accessories](https://shop.kenzieofficial.com/collections/accessories)
-  Updated: 2026-12-04T12:46:49Z
+  Updated: 2026-12-10T12:24:08Z
   Total Products: 4
 - [Hats](https://shop.kenzieofficial.com/collections/hats)
   Updated: 2026-07-08T20:52:14Z
@@ -260,7 +260,7 @@ your agent can transact everywhere.
   Updated: 2026-07-08T20:52:14Z
   Total Products: 0
 - [Birthday Collection](https://shop.kenzieofficial.com/collections/birthday-collection)
-  Updated: 2026-12-04T12:46:49Z
+  Updated: 2026-12-10T12:24:08Z
   Total Products: 3
 - [Notes from the In Between](https://shop.kenzieofficial.com/collections/notes-from-the-in-between)
   Updated: 2026-12-01T16:23:14Z
