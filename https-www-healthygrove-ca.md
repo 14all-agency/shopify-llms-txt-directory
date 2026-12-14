@@ -10,7 +10,7 @@
 - Contact Email: info@thevitaminstore.ca
 - Contact Phone: 2042283321
 - Address: 91 Royal Crest Drive Winnipeg Manitoba R3P 2R1
-- Updated At: 2026-12-06T00:39:37.475Z
+- Updated At: 2026-12-14T00:47:16.527Z
 
 ## Products
 
@@ -458,7 +458,7 @@
   Image: https://cdn.shopify.com/s/files/1/0845/5693/9559/files/TrifibeSAP-340ShopifyProductPhoto.jpg?v=1731467535
   Price: $44.90 CAD
 - [Cyto-Matrix Active ACES + Zn](https://www.healthygrove.ca/products/active-a-c-e-s-zn): Cyto-Matrix Active ACES + Zn offers zinc to support immune function, skin repair and hormones. Shop Cyto-Matrix at The Vitamin Store.
-  Updated: 2026-11-23T17:02:05Z
+  Updated: 2026-12-13T01:56:29Z
   Vendor: Cyto-Matrix
   Product Type: 
   Availability: Available
@@ -479,14 +479,14 @@
   Image: https://cdn.shopify.com/s/files/1/0845/5693/9559/files/Image224.jpg?v=1769901698
   Price: $37.15 CAD
 - [Cyto-Matrix Ashwagandha Matrix 60 Capsules](https://www.healthygrove.ca/products/ashwagandha-matrix): Cyto-Matrix Ashwagandha Matrix provides omega-3 EPA and DHA for heart, brain and joint health. 60 capsules. Shop Cyto-Matrix at The Vitamin Store.
-  Updated: 2026-11-30T15:56:23Z
+  Updated: 2026-12-13T19:29:35Z
   Vendor: Cyto-Matrix
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0845/5693/9559/files/image_ecdc17c2-738b-4ca4-ab70-a35d10039a32.png?v=1744917290
   Price: $33.55 CAD
 - [Cyto-Matrix ACES + Zinc](https://www.healthygrove.ca/products/a-c-e-s-zinc): Cyto-Matrix ACES + Zinc offers zinc to support immune function, skin repair and hormones. Shop Cyto-Matrix at The Vitamin Store.
-  Updated: 2026-11-30T15:58:08Z
+  Updated: 2026-12-13T19:50:44Z
   Vendor: Cyto-Matrix
   Product Type: 
   Availability: Available
@@ -500,14 +500,14 @@
     Image: https://cdn.shopify.com/s/files/1/0845/5693/9559/files/image_2e7c9803-8e90-4759-b1a8-5fc3a6d2a47e.png?v=1758064957
     Price: $53.11 CAD
 - [Cyto-Matrix Berber - 500mg 60 Capsules](https://www.healthygrove.ca/products/berber-500mg): Cyto-Matrix Berber - 500mg delivers digestive enzymes to reduce bloating and improve nutrient absorption. 60 capsules. Shop Cyto-Matrix at The Vitamin Store.
-  Updated: 2026-11-23T17:02:07Z
+  Updated: 2026-12-13T01:56:37Z
   Vendor: Cyto-Matrix
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0845/5693/9559/files/image_b1c8cca6-86d7-4131-abcc-ff8921b54486.png?v=1744917558
   Price: $46.93 CAD
 - [Cyto-Matrix Bio-B Matrix B6 60 Capsules](https://www.healthygrove.ca/products/bio-b-matrix-b6): Cyto-Matrix Bio-B Matrix B6 provides vitamin B6 to support neurotransmitter and hormone balance. 60 capsules. Shop Cyto-Matrix at The Vitamin Store.
-  Updated: 2026-11-30T15:56:39Z
+  Updated: 2026-12-13T22:27:05Z
   Vendor: Cyto-Matrix
   Product Type: 
   Availability: Available
@@ -521,14 +521,14 @@
   Image: https://cdn.shopify.com/s/files/1/0845/5693/9559/files/image_f7cd2a34-7c81-4752-8f25-c21d49bcf296.png?v=1744917626
   Price: $56.91 CAD
 - [Cyto-Matrix Bio-B Matrix LT (Formerly Cyto B-Complex) 60 Veggie Caps](https://www.healthygrove.ca/products/bio-b-matrix-lt-formerly-cyto-b-complex): Cyto-Matrix Bio-B Matrix LT delivers a complete B-complex for energy metabolism and stress support. 60 capsules. Shop Cyto-Matrix at The Vitamin Store.
-  Updated: 2026-11-30T15:56:33Z
+  Updated: 2026-12-13T01:57:29Z
   Vendor: Cyto-Matrix
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0845/5693/9559/files/image_baf51f0f-e040-4fd7-a274-72d7a5380982.png?v=1744917641
   Price: $36.01 CAD
 - [Cyto-Matrix Bio-Ferra - Liquid Iron Supplement - Green Apple 300ml](https://www.healthygrove.ca/products/bio-ferra-liquid-iron-supplement-green-apple): Cyto-Matrix Bio-Ferra - Liquid Iron Supplement - Green Apple provides gentle, non-constipating iron to restore energy and healthy blood. 300 ml liquid.
-  Updated: 2026-11-30T15:56:34Z
+  Updated: 2026-12-13T01:57:29Z
   Vendor: Cyto-Matrix
   Product Type: 
   Availability: Available
@@ -542,14 +542,14 @@
   Image: https://cdn.shopify.com/s/files/1/0845/5693/9559/files/image_61cbda1b-1eda-45bf-9c84-5cbf19946196.png?v=1744917712
   Price: $46.65 CAD
 - [Cyto-Matrix Bone Collagen Peptides - Powder 213g](https://www.healthygrove.ca/products/bone-collagen-peptides-powder): Cyto-Matrix Bone Collagen Peptides provides collagen peptides to support skin elasticity, joints and bones. 213 g powder. Shop Cyto-Matrix at The Vitamin Store.
-  Updated: 2026-11-30T15:56:38Z
+  Updated: 2026-12-13T19:50:49Z
   Vendor: Cyto-Matrix
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0845/5693/9559/files/image_79702cbe-87c4-481d-b98a-f61fdaba2140.png?v=1744917750
   Price: $59.91 CAD
 - [Cyto-Matrix Bone-Matrix MCHA 240 Capsules](https://www.healthygrove.ca/products/bone-matrix-mcha): Cyto-Matrix Bone-Matrix MCHA delivers bone-building calcium, D3 and cofactors for lifelong bone density. 240 capsules. Shop Cyto-Matrix at The Vitamin Store.
-  Updated: 2026-11-30T15:56:33Z
+  Updated: 2026-12-13T01:57:30Z
   Vendor: Cyto-Matrix
   Product Type: 
   Availability: Available
@@ -563,14 +563,14 @@
   Image: https://cdn.shopify.com/s/files/1/0845/5693/9559/files/image_60d58536-e982-4c84-9d9e-0cf1a9438469.png?v=1744917807
   Price: $72.11 CAD
 - [Cyto-Matrix Cal-Mag + 1000IU Vitamin D3 - Liquid - Blueberry 450ml](https://www.healthygrove.ca/products/cal-mag-1000iu-vitamin-d3-liquid-blueberry): Cyto-Matrix Cal-Mag + 1000IU Vitamin D3 - Liquid - Blueberry delivers calcium and magnesium to build and maintain strong bones. 450 ml liquid.
-  Updated: 2026-11-30T15:56:32Z
+  Updated: 2026-12-13T01:58:06Z
   Vendor: Cyto-Matrix
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0845/5693/9559/files/image_93ba20a5-3c67-4a69-b1a2-e0fc1f926c04.png?v=1744917833
   Price: $45.51 CAD
 - [Cyto-Matrix Complete Collagen Peptides - Powder 250g](https://www.healthygrove.ca/products/complete-collagen-peptides-powder): Cyto-Matrix Complete Collagen Peptides delivers collagen peptides to support skin elasticity, joints and bones. 250 g powder.
-  Updated: 2026-11-30T15:56:38Z
+  Updated: 2026-12-13T01:57:07Z
   Vendor: Cyto-Matrix
   Product Type: 
   Availability: Available
@@ -584,7 +584,7 @@
   Image: https://cdn.shopify.com/s/files/1/0845/5693/9559/files/image_5ff60298-7e0f-48ef-8d3c-38d039458999.png?v=1744917909
   Price: $49.95 CAD
 - [Cyto-Matrix Cran-Mannose 90 Capsules](https://www.healthygrove.ca/products/cran-mannose): Cyto-Matrix Cran-Mannose delivers cranberry and D-mannose to support urinary tract health. 90 capsules. Shop Cyto-Matrix at The Vitamin Store.
-  Updated: 2026-11-30T15:56:32Z
+  Updated: 2026-12-09T15:37:50Z
   Vendor: Cyto-Matrix
   Product Type: 
   Availability: Available
@@ -696,7 +696,7 @@
   Image: https://cdn.shopify.com/s/files/1/0845/5693/9559/files/image_c64a9662-0551-4b89-b468-e5ae5052f7a5.png?v=1744918706
   Price: $51.21 CAD
 - [Cyto-Matrix DT-Matrix 90 Capsules](https://www.healthygrove.ca/products/dt-matrix): Cyto-Matrix DT-Matrix delivers milk thistle and botanicals to support liver detoxification. 90 capsules. Shop Cyto-Matrix at The Vitamin Store.
-  Updated: 2026-11-30T15:56:33Z
+  Updated: 2026-12-10T05:24:43Z
   Vendor: Cyto-Matrix
   Product Type: 
   Availability: Available
@@ -1129,7 +1129,7 @@
   Image: https://cdn.shopify.com/s/files/1/0845/5693/9559/files/image_67a2c9f5-d914-40fc-bf09-0ccc4123855e.png?v=1744920718
   Price: $75.91 CAD
 - [Cyto-Matrix Testosterone Matrix 90 Capsules](https://www.healthygrove.ca/products/testosterone-matrix): Cyto-Matrix Testosterone Matrix offers natural support for testosterone, vitality and performance. 90 capsules. Shop Cyto-Matrix at The Vitamin Store.
-  Updated: 2026-11-30T15:57:25Z
+  Updated: 2026-12-12T00:34:56Z
   Vendor: Cyto-Matrix
   Product Type: 
   Availability: Available
@@ -1213,7 +1213,7 @@
   Image: https://cdn.shopify.com/s/files/1/0845/5693/9559/files/image_985e710e-d46c-4ede-bb05-de4178664193.png?v=1744919334
   Price: $45.92 CAD
 - [Cyto-Matrix Ashwagandha 60 Capsules](https://www.healthygrove.ca/products/ashwagandha): Cyto-Matrix Ashwagandha provides omega-3 EPA and DHA for heart, brain and joint health. 60 capsules. Shop Cyto-Matrix at The Vitamin Store.
-  Updated: 2026-11-30T15:57:24Z
+  Updated: 2026-12-13T01:56:33Z
   Vendor: Cyto-Matrix
   Product Type: 
   Availability: Available
@@ -1386,7 +1386,7 @@
   Updated: 2026-11-26T12:17:43Z
   Total Products: 23
 - [Men's Health](https://www.healthygrove.ca/collections/mens-health): Men's health supplements support overall wellness, energy, and vitality. They often include ingredients like saw palmetto, zinc, vitamin D, and ginseng. These supplements enhance prostate health, boost testosterone levels, improve energy and stamina, and support cardiovascular and immune function, making them ideal for maintaining men's health.
-  Updated: 2026-11-27T12:15:22Z
+  Updated: 2026-12-12T12:24:58Z
   Total Products: 33
 - [Mental Health](https://www.healthygrove.ca/collections/mental-health): Mental health supplements support emotional well-being and cognitive function. They often contain ingredients like omega-3 fatty acids, B vitamins, magnesium, and adaptogens like ashwagandha. These supplements help reduce stress, improve mood, enhance mental clarity, and support overall brain health, making them ideal for those seeking to boost mental wellness.
   Updated: 2026-10-10T11:19:13Z
@@ -1455,7 +1455,7 @@
   Updated: 2026-09-30T11:17:33Z
   Total Products: 184
 - [Cyto-Matrix](https://www.healthygrove.ca/collections/cyto-matrix): Shop Cyto-Matrix supplements at The Vitamin Store. Browse our high-quality selection of professional-grade vitamins, minerals, and natural health products designed to support your wellness journey. Enjoy free shipping on qualifying Canadian orders.
-  Updated: 2026-12-02T12:18:17Z
+  Updated: 2026-12-12T12:24:58Z
   Total Products: 153
 - [Orange Naturals](https://www.healthygrove.ca/collections/orange-naturals): Shop the Orange Naturals collection at The Vitamin Store for high-quality, family-friendly supplements. Explore a wide range of vitamins, minerals, and natural remedies designed to support kids, women's wellness, and daily health. Free shipping on qualifying Canadian orders.
   Updated: 2026-06-10T17:25:48Z
@@ -1464,7 +1464,7 @@
   Updated: 2026-06-16T01:30:09Z
   Total Products: 4
 - [Health Topics](https://www.healthygrove.ca/collections/health-topics): Explore a wide range of natural health topics and find the best supplements for your wellness journey at The Vitamin Store. From immune support to skin health, discover high-quality vitamins and minerals with free shipping on qualifying Canadian orders.
-  Updated: 2026-12-02T12:18:17Z
+  Updated: 2026-12-12T12:24:58Z
   Total Products: 982
 - [Acne](https://www.healthygrove.ca/collections/acne): Shop natural acne treatments and supplements at The Vitamin Store. Discover effective, high-quality vitamins and skincare solutions to help clear your skin and promote a healthy complexion. Free shipping on qualifying Canadian orders.
   Updated: 2026-11-26T12:17:43Z
@@ -1479,7 +1479,7 @@
   Updated: 2026-11-26T12:17:43Z
   Total Products: 23
 - [Andropause & Low Testosterone](https://www.healthygrove.ca/collections/andropause-low-testosterone): Shop natural supplements for andropause and low testosterone at The Vitamin Store. Discover high-quality vitamins and targeted formulas designed to support male hormonal health and vitality. Enjoy free shipping on qualifying Canadian orders.
-  Updated: 2026-11-27T12:15:22Z
+  Updated: 2026-12-12T12:24:58Z
   Total Products: 24
 - [Anti-aging Supplements](https://www.healthygrove.ca/collections/anti-aging-supplements): Science-backed anti-aging supplements: NAD+ precursors, NR, resveratrol, CoQ10, collagen peptides & cellular health formulas. Shipped across Canada.
   Updated: 2026-11-23T23:50:06Z
@@ -1560,10 +1560,10 @@
   Updated: 2026-12-02T12:18:17Z
   Total Products: 58
 - [Kidney Health](https://www.healthygrove.ca/collections/kidney-health): Support your renal health with high-quality kidney supplements at The Vitamin Store. Browse our selection of natural vitamins and herbal formulas designed to promote detoxification and optimal kidney function. Enjoy fast shipping on qualifying Canadian orders.
-  Updated: 2026-10-02T19:29:29Z
+  Updated: 2026-12-10T12:19:15Z
   Total Products: 15
 - [Liver Support](https://www.healthygrove.ca/collections/liver-support): Support your liver health with premium supplements from The Vitamin Store. Browse our collection of natural liver support formulas, including milk thistle and antioxidant blends, to aid detoxification and promote optimal organ function. Shop now for quality vitamins with fast shipping across Canada.
-  Updated: 2026-11-23T23:50:06Z
+  Updated: 2026-12-10T12:19:15Z
   Total Products: 26
 - [Lymes Disease](https://www.healthygrove.ca/collections/lymes-disease): Shop natural supplements and vitamins for Lyme disease support at The Vitamin Store. Browse our collection of high-quality herbs, tinctures, and protocols designed to aid your recovery and wellness. Enjoy free shipping on qualifying Canadian orders.
   Updated: 2026-09-22T23:07:21Z
@@ -1599,7 +1599,7 @@
   Updated: 2026-10-10T11:19:13Z
   Total Products: 13
 - [UTIs](https://www.healthygrove.ca/collections/utis): Find effective natural UTI relief and bladder support supplements at The Vitamin Store. Explore our curated selection of high-quality vitamins and herbal remedies designed to support urinary tract health. Enjoy free shipping on qualifying Canadian orders.
-  Updated: 2026-11-23T23:47:30Z
+  Updated: 2026-12-10T12:19:15Z
   Total Products: 8
 - [Varicose Veins](https://www.healthygrove.ca/collections/varicose-veins): Improve circulation and reduce discomfort with our natural varicose vein supplements. Shop premium formulas like Grape Seed SAP and Stellar C from top brands.
   Updated: 2026-09-22T23:09:09Z
@@ -1629,7 +1629,7 @@
   Updated: 2026-12-02T12:18:17Z
   Total Products: 71
 - [Health support](https://www.healthygrove.ca/collections/health-support)
-  Updated: 2026-12-02T12:18:17Z
+  Updated: 2026-12-12T12:24:58Z
   Total Products: 940
 - [Magnesium & Vitamin D](https://www.healthygrove.ca/collections/magnesium-vitamin-d)
   Updated: 2026-12-02T12:18:17Z
