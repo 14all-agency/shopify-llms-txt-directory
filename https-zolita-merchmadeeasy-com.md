@@ -6,7 +6,7 @@
 - Timezone: America/Chicago
 - Created At: 2024-04-12T17:27:05Z
 - Contact Email: support@merchmadeeasy.com
-- Updated At: 2026-12-07T00:32:15.441Z
+- Updated At: 2026-12-14T00:34:28.150Z
 
 ## Products
 
@@ -59,7 +59,7 @@
     Availability: Available
     Price: $30.00 USD
 - [Ride A Cowgirl Tee](https://zolita.merchmadeeasy.com/products/ride-a-cowgirl-tee): 100% heavyweight cotton beige t-shirt. Designed by @peaceandpowershop . Please note: This t-shirt is pigment dyed. Pigment-dyed garments are specially dyed for one-of-a-kind coloring. Size Body Length (in) Chest Width (Laid Flat) S 27 3/4 19 M 28 1/2 21 L 29 1/2 23 XL 30 1/2 24 3/4 2XL 31 1/4 26 1/2 3XL 32 1/4 28 1/2
-  Updated: 2026-12-04T00:50:21Z
+  Updated: 2026-12-10T19:03:16Z
   Vendor: Zolita
   Product Type: Tee
   Availability: Available
@@ -109,7 +109,7 @@
     Image: https://cdn.shopify.com/s/files/1/0866/3875/6124/files/SAH_ZoEDIT2_474b9948-3a8a-4215-8342-c9ecb9fafd1d.png?v=1716495171
     Price: $35.00 USD
 - [Heaven Tank](https://zolita.merchmadeeasy.com/products/heaven-tank): 100% cotton tank top. Designed by @peaceandpowershop.
-  Updated: 2026-12-06T00:05:45Z
+  Updated: 2026-12-09T17:37:36Z
   Vendor: Zolita
   Product Type: Tee
   Availability: Available
@@ -130,7 +130,7 @@
     Availability: Available
     Price: $25.00 USD
 - [SIGNED God Is Gay Tote](https://zolita.merchmadeeasy.com/products/god-is-gay-tote): 100% cotton tote bag, hand signed by Zolita. Designed by @peaceandpowershop.
-  Updated: 2026-12-01T16:00:17Z
+  Updated: 2026-12-08T23:13:06Z
   Vendor: Zolita
   Product Type: Tote
   Availability: Available
@@ -158,7 +158,7 @@
     Availability: Available
     Price: $25.00 USD
 - [Gay Ass Shorts - Black](https://zolita.merchmadeeasy.com/products/gay-ass-shorts): Please note: these shorts will ship in approximately 2 weeks 100% cotton booty shorts Size Relaxed Waist (in) Inseam (in) Outseam (in) S 12 3/4 2 1/2 6 1/2 M 13 1/4 2 3/4 7 L 13 3/4 3 1/4 7 1/4 XL 14 1/4 3 3/4 7 3/4 2XL 14 3/4 4 1/4 8
-  Updated: 2026-12-01T16:00:18Z
+  Updated: 2026-12-07T22:05:38Z
   Vendor: Zolita
   Product Type: Shorts
   Availability: Available
@@ -179,7 +179,7 @@
     Availability: Available
     Price: $30.00 USD
 - [Queen of Hearts - Webstore Vinyl](https://zolita.merchmadeeasy.com/products/queen-of-hearts-webstore-exclusive-vinyl-1): Track Listing All Over Again Bloodstream Queen of Hearts All Girls Go to Heaven No One Tells You No When You’re Beautiful Small Town Scandal What If Grown Up Release Date: May 31st, 2024
-  Updated: 2026-11-30T04:21:35Z
+  Updated: 2026-12-09T16:19:31Z
   Vendor: Zolita
   Product Type: Vinyl
   Availability: Available
@@ -199,8 +199,8 @@
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0866/3875/6124/files/FallingInOutZolitaCD.png?v=1721768004
   Price: $10.00 USD
-- [Queen of Hearts Tour Tee](https://zolita.merchmadeeasy.com/products/queen-of-hearts-tour-tee): 100% cotton Comfort Colors t-shirt. Size Body Length (in) Chest Width (Laid Flat) S 26 1/2 18 1/4 M 28 20 1/4 L 29 1/4 22 XL 30 3/4 24 2XL 31 1/2 26
-  Updated: 2026-11-27T22:24:56Z
+- [Queen of Hearts Tour Tee](https://zolita.merchmadeeasy.com/products/queen-of-hearts-tour-tee): 100% cotton Comfort Colors t-shirt.
+  Updated: 2026-12-12T04:08:55Z
   Vendor: Zolita
   Product Type: Tee
   Availability: Available
@@ -221,7 +221,7 @@
     Availability: Available
     Price: $30.00 USD
 - [Gay Ass Mesh Shorts](https://zolita.merchmadeeasy.com/products/gay-ass-mesh-shorts): 100% polyester breathable mesh shorts Size Waist Width (in) Inseam (in) Outseam (in) S 30 5 1/2 16 M 32 5 1/2 16 1/2 L 34 5 1/2 17 XL 36 5 1/2 17 1/2 2XL 38 5 1/2 18
-  Updated: 2026-12-01T16:00:18Z
+  Updated: 2026-12-11T15:06:05Z
   Vendor: Zolita
   Product Type: Shorts
   Availability: Available
@@ -233,7 +233,7 @@
     Availability: Available
     Price: $35.00 USD
   - [L](https://zolita.merchmadeeasy.com/products/gay-ass-mesh-shorts?variant=50387689275676)
-    Availability: Available
+    Availability: Not Available
     Price: $35.00 USD
   - [XL](https://zolita.merchmadeeasy.com/products/gay-ass-mesh-shorts?variant=50387689308444)
     Availability: Available
@@ -266,7 +266,7 @@
     Availability: Available
     Price: $60.00 USD
 - [Gay Ass Rugby Shirt](https://zolita.merchmadeeasy.com/products/gay-ass-rugby-shirt): 100% carded cotton heavyweight rugby shirt. Made in Los Angeles. Size Chart Size Body Length (in) Chest Width (Laid Flat) S 29 1/2 19 1/2 M 30 1/4 20 3/4 L 31 1/4 22 1/4 XL 32 23 1/2 2XL 32 3/4 25
-  Updated: 2026-12-01T16:00:19Z
+  Updated: 2026-12-10T19:03:15Z
   Vendor: Zolita
   Product Type: Shirt
   Availability: Available
@@ -402,14 +402,14 @@
     Availability: Available
     Price: $40.00 USD
 - [Hell's Belles - Clear Vinyl (SIGNED)](https://zolita.merchmadeeasy.com/products/hells-belles-clear-vinyl-signed): Zolita’s third album Hell’s Belles on 12” 140 gram clear vinyl with single pocket jacket and printed insert. Hand-signed by Zolita Track Listing 1. Hell’s Belles2. Miss Misunderstood3. Everybody’s Lover4. Best Ex of Your Life5. Belle’s HELL (Interlude)6. HARDCORE7. VOODOO DOLL8. DOPPELBANGER9. FINAL FANTASY
-  Updated: 2026-12-06T00:39:40Z
+  Updated: 2026-12-13T01:32:46Z
   Vendor: Zolita
   Product Type: Vinyl
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0866/3875/6124/files/ZOL_Hell_s_Belles_Vinyl_Signed.png?v=1787257269
   Price: $30.00 USD
 - [Gay Cult Tee](https://zolita.merchmadeeasy.com/products/gay-cult-tee): Zolita Gay Cult Tee made of 100% ring-spun USA premium cotton in Black
-  Updated: 2026-12-01T16:00:16Z
+  Updated: 2026-12-13T01:32:45Z
   Vendor: Zolita
   Product Type: Tee
   Availability: Available
@@ -451,7 +451,7 @@
     Availability: Available
     Price: $30.00 USD
 - [Hell's Belles SIGNED Vinyl + T-Shirt Bundle](https://zolita.merchmadeeasy.com/products/hells-belles-signed-vinyl-t-shirt-bundle): This is a pre-order item - the vinyl will not ship until November 2026. Zolita’s third album Hell’s Belles on 12” 140 gram clear vinyl with single pocket jacket and printed insert. Hand-signed by Zolita This bundle includes a Gay Cult Tee. Track Listing 1. Hell’s Belles2. Miss Misunderstood3. Everybody’s Lover4. Best Ex of Your Life5. Belle’s HELL (Interlude)6. HARDCORE7. VOODOO DOLL8. DOPPELBANGER9. FINAL FANTASY
-  Updated: 2026-12-01T16:00:17Z
+  Updated: 2026-12-13T01:32:57Z
   Vendor: Zolita
   Product Type: Bundle
   Availability: Available
@@ -472,7 +472,7 @@
     Availability: Available
     Price: $60.00 USD
 - [Hell's Belles Tour Tee](https://zolita.merchmadeeasy.com/products/hells-belles-tour-tee): Zolita Gay Cult Tee made of 100% ring-spun USA premium cotton in Black
-  Updated: 2026-12-01T02:27:36Z
+  Updated: 2026-12-11T16:08:50Z
   Vendor: Zolita
   Product Type: Tee
   Availability: Available
@@ -503,31 +503,31 @@
 ## Collections
 
 - [Home page](https://zolita.merchmadeeasy.com/collections/frontpage)
-  Updated: 2026-12-06T12:14:46Z
+  Updated: 2026-12-12T12:21:03Z
   Total Products: 37
 - [Apparel](https://zolita.merchmadeeasy.com/collections/apparel)
-  Updated: 2026-12-06T12:14:46Z
+  Updated: 2026-12-13T12:16:34Z
   Total Products: 33
 - [Accessories](https://zolita.merchmadeeasy.com/collections/accessories)
-  Updated: 2026-12-01T16:00:21Z
+  Updated: 2026-12-09T12:15:05Z
   Total Products: 7
 - [Music](https://zolita.merchmadeeasy.com/collections/media)
-  Updated: 2026-12-01T12:16:37Z
+  Updated: 2026-12-13T12:16:34Z
   Total Products: 11
 - [Hats](https://zolita.merchmadeeasy.com/collections/hats)
   Updated: 2026-12-01T16:00:21Z
   Total Products: 2
 - [All](https://zolita.merchmadeeasy.com/collections/all)
-  Updated: 2026-12-06T12:14:46Z
+  Updated: 2026-12-13T12:16:34Z
   Total Products: 50
 - [Queen of Hearts](https://zolita.merchmadeeasy.com/collections/queen-of-hearts)
-  Updated: 2026-12-01T16:00:19Z
+  Updated: 2026-12-10T12:15:37Z
   Total Products: 9
 - [Queen of Hearts Merch](https://zolita.merchmadeeasy.com/collections/queen-of-hearts-merch)
-  Updated: 2026-12-06T12:14:46Z
+  Updated: 2026-12-11T12:17:01Z
   Total Products: 11
 - [Old Favorites](https://zolita.merchmadeeasy.com/collections/old-favorites)
-  Updated: 2026-12-04T12:16:32Z
+  Updated: 2026-12-08T12:13:31Z
   Total Products: 15
 - [Cult of Girls Collection](https://zolita.merchmadeeasy.com/collections/cult-of-girls-collection)
   Updated: 2026-12-01T16:00:19Z
@@ -536,40 +536,40 @@
   Updated: 2026-12-01T16:00:19Z
   Total Products: 1
 - [Queen of Hearts Tour](https://zolita.merchmadeeasy.com/collections/queen-of-hearts-tour)
-  Updated: 2026-12-04T12:16:32Z
+  Updated: 2026-12-12T12:21:03Z
   Total Products: 12
 - [Gay Ass Collection](https://zolita.merchmadeeasy.com/collections/gay-ass-collection)
-  Updated: 2026-12-04T12:16:32Z
+  Updated: 2026-12-12T12:21:03Z
   Total Products: 8
 - [$20.24](https://zolita.merchmadeeasy.com/collections/20-24)
   Updated: 2026-08-05T18:57:59Z
   Total Products: 0
 - [EasyGift All Products](https://zolita.merchmadeeasy.com/collections/easygift-all-products): EasyGift all products collection
-  Updated: 2026-12-06T12:14:46Z
+  Updated: 2026-12-13T12:16:34Z
   Total Products: 52
 - [New](https://zolita.merchmadeeasy.com/collections/new)
   Updated: 2026-12-01T16:00:17Z
   Total Products: 5
 - [New Arrivals](https://zolita.merchmadeeasy.com/collections/new-arrivals)
-  Updated: 2026-12-06T12:14:46Z
+  Updated: 2026-12-13T12:16:34Z
   Total Products: 52
 - [Best Sellers](https://zolita.merchmadeeasy.com/collections/best-sellers)
-  Updated: 2026-12-06T12:14:46Z
+  Updated: 2026-12-13T12:16:34Z
   Total Products: 52
 - [](https://zolita.merchmadeeasy.com/collections/)
-  Updated: 2026-12-04T12:16:32Z
+  Updated: 2026-12-12T12:21:03Z
   Total Products: 11
 - [Tees & Tanks](https://zolita.merchmadeeasy.com/collections/tees-tanks)
-  Updated: 2026-12-06T12:14:46Z
+  Updated: 2026-12-13T12:16:34Z
   Total Products: 24
 - [I <3 GIRLS](https://zolita.merchmadeeasy.com/collections/i-3-girls)
   Updated: 2026-12-01T16:00:17Z
   Total Products: 2
 - [Hell's Belles](https://zolita.merchmadeeasy.com/collections/hells-belles)
-  Updated: 2026-12-01T16:00:18Z
+  Updated: 2026-12-13T12:16:34Z
   Total Products: 9
 - [Hell's Belles Tour](https://zolita.merchmadeeasy.com/collections/hells-belles-tour)
-  Updated: 2026-12-01T16:00:19Z
+  Updated: 2026-12-13T12:16:34Z
   Total Products: 6
 
 ## Store Pages
