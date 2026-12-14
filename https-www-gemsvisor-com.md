@@ -6,7 +6,7 @@
 - Timezone: America/Los_Angeles
 - Created At: 2024-02-24T17:17:41Z
 - Contact Email: shfgemspk@gmail.com
-- Updated At: 2026-12-06T01:00:10.857Z
+- Updated At: 2026-12-14T01:15:32.470Z
 
 ## Products
 
@@ -25,7 +25,7 @@
   Image: https://cdn.shopify.com/s/files/1/0569/5818/9667/files/natural_emerald_necklace.jpg?v=1748543694
   Price: $950.00 USD
 - [50 carats Natural Kashmir Sapphire Facet Grade Rough | Uncut Gemstones](https://www.gemsvisor.com/products/50ct-raw-kashmir-sapphires): This is beautiful Lot of facet grade rough Kashmir sapphire. The colors of lot are very appealing bluish purple to purplish pink. This corundum comes from the valley of Kashmir-Pakistan. Pictures are under yellow and white light are attached.
-  Updated: 2026-09-17T16:41:30Z
+  Updated: 2026-12-13T23:03:28Z
   Vendor: Rough Facet Grade Gems
   Product Type: Sapphire
   Availability: Available
@@ -137,7 +137,7 @@
   Image: https://cdn.shopify.com/s/files/1/0569/5818/9667/files/mint_green_tourmaline.jpg?v=1740595383
   Price: $899.00 USD
 - [80 carats Natural Tsavorite Garnets](https://www.gemsvisor.com/products/80-carats-natural-tsavorite-garnets): This is package of 80 carats Natural Tsavorite Garnets Sizes: 2 to 12 carats : no Clarity: si Origin: African country
-  Updated: 2026-09-17T16:41:31Z
+  Updated: 2026-12-13T23:03:29Z
   Vendor: Rough Gemstones
   Product Type: Garnets
   Availability: Available
@@ -262,7 +262,7 @@
   Image: https://cdn.shopify.com/s/files/1/0569/5818/9667/files/peach_morganite.jpg?v=1738159812
   Price: $250.00 USD
 - [53 carats Facet Grade Rough Aquamarine Gemstones](https://www.gemsvisor.com/products/53-carats-aquamarine): Check out these beautiful parcel of facet-grade aquamarine 53carats. Sizes are started from 2.3 to 7.8 carats. These rough gemstones can be facets for both jewellery designers and collectors. The key features of Aquamarine gemstone are under given below. Product Details : Origin: Africa Gemstone Type: Aquamarine Weight: 53 carats Sizes Available: 2.6 to 4.9 carats Quality: SI To VS : non This is parcel of facet Quality rough gems. These 53carats of facet grade rough gems sizes 2.6 ct to 4.9 ct. The clarity is ranging from si to vs indicates a stones with some visible inclusions to virtually flawless pieces. These facet grade natural aquamarine raw minerals that to be shaped and faceted in oval , pear, round as per your requirement. This small parcel best for faceting and try his own design from this raw facet quality gems . Uses of Aquamarine : This aquamarine can be faceted it into different shapes. These shapes can be oval, emerald, round shape or what you want. Beautiful and unique jewellery with natural raw crystals which is very famous now a days can be made through this gemstone. Gemstones lovers and ehnthusiastics can add them into their natural gems collection. Jewllery in wirewrap and with raw crystals can be made. Aquamarine is March Birthstone.
-  Updated: 2026-09-17T16:41:30Z
+  Updated: 2026-12-13T23:03:30Z
   Vendor: New-GemsVisor
   Product Type: Aquamarine
   Availability: Available
@@ -325,7 +325,7 @@
   Image: https://cdn.shopify.com/s/files/1/0569/5818/9667/files/WhatsAppImage2024-01-31at9.17.41PM_f83493c5-f719-4e34-8cdd-0800cb53eb28.jpg?v=1713439607
   Price: $695.00 USD
 - [49 carats Loose Pink Rubies Stones](https://www.gemsvisor.com/products/loose-pink-rubies-stones): Customize your jewelry designs with our exquisite Loose Pink Rubies Stones. Key Feature of the Stone:- Total weight :- 48 carats Sizes :- under 1ct Dimensions:- 2.5mm to 3.9mm Color Tone: Pink : Minor Heat Origin:- Thailand
-  Updated: 2026-09-17T16:41:30Z
+  Updated: 2026-12-13T23:03:30Z
   Vendor: New-GemsVisor
   Product Type: Ruby
   Availability: Available
@@ -437,7 +437,7 @@
   Image: https://cdn.shopify.com/s/files/1/0569/5818/9667/files/blue_zircon_stone.jpg?v=1737535177
   Price: $200.00 USD
 - [Natural Rubies Stones Crystals for lapidary art | Rough Gemstones](https://www.gemsvisor.com/products/rubies-crystals-for-lapidary-art): Grab this parcel of natural raw rubies crystals. These are very suitable for cabbing , crystals pendents, beading and other lapidary projects. Total Weight: 1000 Grams Rough Ruby CrystalsSizes: under 1 to 2 gramsShape: RawColors: Pink and brownish pink Clarity: Cabs grade , Opaque & Translucent Origin: MadagascarTreatment: No heat Madagascar rubies are rare gemstones found in Madagascar. They're prized for their red color and hexagonal crystal shape. These are perfect for wirewrapping , lapidary projects and other rough crystals crafts
-  Updated: 2026-09-17T16:41:32Z
+  Updated: 2026-12-13T23:03:31Z
   Vendor: New-GemsVisor
   Product Type: Ruby
   Availability: Available
@@ -500,14 +500,14 @@
   Image: https://cdn.shopify.com/s/files/1/0569/5818/9667/files/047BF16E-09B2-483A-8CF6-25904AC3E356.jpg?v=1772051462
   Price: $585.00 USD
 - [84 Carat amethyst topaz citrine and peridot](https://www.gemsvisor.com/products/bundle-of-amethyst-topaz-citrine-and-peridot): 84 Carats Amethyst Topaz Citrine and Peridot . Key Features Of Cut Amethyst Topaz Citrine and Peridot. stone Name ___________amethyst Total Weight:_____________20.10 carats Sizes :__________________1.85 carats to 1.50 caratsDimensions :____________ 7x9mm to 8x9mm Origin :________________________Brazil Stone Name :_____________Citrine Total Weight:_____________20.95 carats Sizes :__________________ 1.55ct to 1.85ct Dimensions:_____________8x7mm to 7x9mm to Origin: ____________________Brazil Stone Name:____________Blue Topaz Topal Weight:___________________19.55 carats Sizes :____________________________ 1.65ct to 1.70ct Dimensions:-____________________6x8mm to 8x7mm Origin: ___________________________ London Stone Name : __________________Peridot Total Weight:________________23.80 carats Sizes :____________________ 1.95ct to 2.20 carats Dimensions:-_______________7x8mm to 9x7mm Origin:_________________________Pakistan Kohistan Introducing an 84-carat mixed lot of Amethyst, Peridot, Citrine, and Blue Topaz, perfect for creating stunning and colorful jewelry. Each gemstone in this collection offers unique beauty and vibrant hues, ideal for adding a touch of elegance and excitement to your designs. This diverse mix allows for endless creative possibilities, ensuring your jewelry pieces will stand out. Don’t miss this opportunity to enhance your collection with these exquisite, high-quality gemstones. Act now and bring your colorful jewelry visions to life!
-  Updated: 2026-09-17T16:41:31Z
+  Updated: 2026-12-12T23:19:59Z
   Vendor: New-GemsVisor
   Product Type: loose Stones
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0569/5818/9667/files/44B8B1BD-17B3-4717-801C-B7104B9DB2CF.jpg?v=1772053753
   Price: $625.00 USD
 - [500 Carats Rough Citrine for faceting|| Facet Grade Rough Citrine](https://www.gemsvisor.com/products/500-carats-raw-citrine-for-faceting): Grab these 500 carats of rough citrine for your faceting art! This citrine has a beautiful golden yellow color and is sourced from the mines of Brazil. Each piece boasts good clarity, making this a fantastic parcel for small cutters who want to work with quality stones. Key Features Of Rough Citrine Stone Stone Name: Citrine : Heated Quality: Good quality, eye clean to loupe clean (VS to VVS) Quantity: 12 pieces Total Weight: 500 carats Weight per Piece: 7 to 13 carats each
-  Updated: 2026-09-17T16:41:30Z
+  Updated: 2026-12-13T23:03:31Z
   Vendor: New-GemsVisor
   Product Type: Facet grade rough
   Availability: Available
@@ -632,7 +632,7 @@
   Availability: Available
   Price: $650.00 USD
 - [Black Tourmaline 1 kg Parcel | Wholesale Black Tourmaline Raw Crystals](https://www.gemsvisor.com/products/black-tourmaline-2-kg-parcel): Black Tourmaline 1 kg from Pakistan Skardu Key Features Of Black Tourmaline Crystals Stone Name:_____ Black Tourmaline Total Weight:____ 1 kg Color: Black Sizes: Shape: Raw Crystals Terminated and Half Terminated :___ No Clarity: Opaque Origin:____ Pakistan Is the Black Tourmaline in the 1 kg parcel natural or treated? Black tourmaline package is 100% natural and there is no  done on it. What is the origin of the Black Tourmaline in this parcel? Black Tourmaline is extracted from Skardu Mine of Pakistan. They are coming in natural form. Black Tourmaline is another tremendously beautiful gemstone. its total weight is 1 kg this is a powerful gemstone to have. Natural stone originating from Pakistan where the product is untamed, and hence has not been through any form of . Black Tourmaline is well known as the protector against negativity of any kind as well as the electromagnetic radiation. It has a very shiny black appearance and is regarded as dimensionally stable which qualifies it for religious as well as utility applications. This specimen has not been treated and modified in any way, which only increases its natural aesthetic appeal and effectiveness.
-  Updated: 2026-09-17T16:41:31Z
+  Updated: 2026-12-13T23:03:32Z
   Vendor: GemsVisor
   Product Type: Raw Crystals
   Availability: Available
@@ -695,14 +695,14 @@
   Image: https://cdn.shopify.com/s/files/1/0569/5818/9667/files/FC368AB1-E12B-4D6C-914B-ECC832CDADD9.jpg?v=1725796498
   Price: $650.00 USD
 - [Small  of Different gemstones Both Facet Cut and Rough](https://www.gemsvisor.com/products/small--of-different-gemstones-both-facet-cut-and-rough): This is a small parcel of rough gemstones and raw crystals . this package is best for learning the same stone in its natural shape and and after facet cut shape result. 1. Rough Crystals 1. Prasiolite. 11 grams 2 pcs 2. Lemon Quartz 12 grams 2 pcs 3. Amethyst 16 grams 2 pcs 4. Citrine. 6 grams 6 Pcs 5. Garnet under 11 Grams assorted pcs 6. Peridot 6 Grams 09 Pcs 7. Blue Apatite 5 Grams assorted pcs 8. Zircon 7 Grams 1 Pcs 9. Blue Topaz. 2 Gram. 1 Pc 2. Facet Cut Crystals 1. Citrin 1 pc 2. Blue Topaz. 1 Pc 3. Amethyst 1 Pc 4. Peridot 1 Pc 5. Leon Quartz. 1 Pc 6. Red Garnet 1 Pc 7. Blue Apatite 4 Pcs 9. Opal 1 Pc 10. Blue Topaz 1 Pc This is very best deals for gemstones students, beginners and gemstones lovers. Because this  has both rough and cut varieties.
-  Updated: 2026-09-17T16:41:32Z
+  Updated: 2026-12-13T23:03:34Z
   Vendor: New-GemsVisor
   Product Type: Aquamarine, Blue topaz, opal, citrine, aquamarine, amethyst, blue sapphire, apatite, peridot, garnet
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0569/5818/9667/files/WhatsAppImage2024-09-21at4.27.17PM.jpg?v=1726942125
   Price: $350.00 USD
 - [Calibrated Round Brilliant Diamond Loose Peridot I Gemstone](https://www.gemsvisor.com/products/natural-peridot-cut-loose-stones-8ct): This is package of 3 pairs 8 carats in round brilliant diamond shape loose peridot. These are calibrated. Material: 8 carats calibrated Size: 1 carat : No Origin: Pakistan , China Type: orthorhombic system Shape: Round Brilliant Diamond Color: green Clarity: VS to VVS Available Quantity: 1000 carats (available upon request) These are good quality clean and with very good luster. These natural peridot stones are sourced from china and Pakistan. They are ideal for creating Peridot rings, peridot earrings , peridot pendants, and can also be used in wire wrapping. A certificate can provide with one piece.
-  Updated: 2026-09-17T16:41:31Z
+  Updated: 2026-12-13T23:03:36Z
   Vendor: GemsVisor
   Product Type: Peridots
   Availability: Available
@@ -828,7 +828,7 @@
   Image: https://cdn.shopify.com/s/files/1/0569/5818/9667/files/B36393B5-C3E0-4858-A3C2-4DF512D5B7F4.jpg?v=1772055061
   Price: $250.00 USD
 - [Calibrated Round Brilliant Diamond Loose Peridot I Gemstone](https://www.gemsvisor.com/products/calibrated-round-brilliant-diamond-loose-peridot-i-gemstone): This is package of 3 pairs 8 carats in round brilliant diamond shape loose peridot. These are calibrated. Material: 8 carats calibrated Size: 1 carat : No Origin: Pakistan , China Type: orthorhombic system Shape: Round Brilliant Diamond Color: green Clarity: VS to VVS Available Quantity: 1000 carats (available upon request)
-  Updated: 2026-09-17T16:41:31Z
+  Updated: 2026-12-13T23:03:36Z
   Vendor: GemsVisor
   Product Type: Peridots
   Availability: Available
@@ -1150,7 +1150,7 @@
   Image: https://cdn.shopify.com/s/files/1/0569/5818/9667/files/black_spinel_cost.jpg?v=1772057218
   Price: $2,650.00 USD
 - [1000 GRAMS FACET QUALITY  PRASIOLITE (Green Amethyst) | RAW STONE](https://www.gemsvisor.com/products/green-amethyst): This 1 kg parcel of Prasiolite features rough crystals ranging in size from 4 gram to 12 grams. Prasiolite, also called Vermarine or Green Amethyst, is simply a green variety of quartz. 1 Kg Prasiolite Description Total Weight: 1 kg (1000 grams) Size Range: 4 gram to 12 grams Shape: Rough crystals Color: Green Clarity: VVS to VS Origin: Brazil : Heated
-  Updated: 2026-09-17T16:41:27Z
+  Updated: 2026-12-13T23:03:33Z
   Vendor: GemsVisor
   Product Type: Prasiolite
   Availability: Available
@@ -1221,14 +1221,14 @@ Ruby is a precious and widely recognized gemstone, known for its beauty and rari
   Image: https://cdn.shopify.com/s/files/1/0569/5818/9667/files/garnet_stone.jpg?v=1740425089
   Price: $1,850.00 USD
 - [2 pieces Panjsher Emeralds - Loose Gemstones - Color Green](https://www.gemsvisor.com/products/2-pieces-pansjhir-emeralds): If you are looking natural green emerald in low cost. This is stunning piece of natural emerald. These emeralds are sourced from Panjsher region of Afghanistan. This facet cut emerald boasts a captivating green hue. Product Features: Gemstone Type: Natural Emerald Weight: 2.1, 0.88 ct Dimensions:7.75*5.77*6.31mm, 3.89*4.34*6.41mm Origin: Afghanistan, Panjsher Clarity: Slight inclusions Color: Light Green : Untreated Birthstone: May
-  Updated: 2026-09-17T16:41:28Z
+  Updated: 2026-12-13T23:03:33Z
   Vendor: GemsVisor
   Product Type: Emerald
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0569/5818/9667/files/emerald_cut_diamond_ring.jpg?v=1737717439
   Price: $850.00 USD
 - [1 kg Natural Rough Aquamarine Stone | Rough Gemstone](https://www.gemsvisor.com/products/raw-crystals-aquamarine): 1kg / 1000 grams of Natural Raw Aquamarine for faceting and cabbing. These rough gemstones of aquamarine has very nice delicate blue color. These come from the region of Madagascar. Product Details : Total Weight: 1000 grams sizes: Under 1 to 2.5 plus gram : Non Clarity: Translucent, SI , VS Quality: Mix Quality Color: Very clear Light Blue Origin: Madagascar This is mix quality natural rough Aquamarine. This is suitable Faceting, wire wrapping jewelry and cabochon making.
-  Updated: 2026-09-17T16:41:27Z
+  Updated: 2026-12-13T23:03:33Z
   Vendor: GemsVisor
   Product Type: Lapidary Rough
   Availability: Available
@@ -1622,11 +1622,11 @@ Ruby is a precious and widely recognized gemstone, known for its beauty and rari
 ## Collections
 
 - [Home page](https://www.gemsvisor.com/collections/frontpage)
-  Updated: 2026-11-26T11:15:53Z
-  Total Products: 186
+  Updated: 2026-12-12T12:19:04Z
+  Total Products: 187
 - [All Rough Gemstones](https://www.gemsvisor.com/collections/raw-crystal-collections): Explore our Rough Gemstones Collection featuring natural crystals perfect for faceting, lapidary. Discover a variety of gemstones in their raw form, ideal for cutting and polishing. Shop now for unique mineral specimens.
-  Updated: 2026-12-01T12:19:15Z
-  Total Products: 223
+  Updated: 2026-12-08T12:27:04Z
+  Total Products: 225
 - [Uncut gemstones | Wholesale Raw Gemstones for ](https://www.gemsvisor.com/collections/buy-uncut-raw-gemstones-wholesale): Variety of Uncut Gemstones Available with us | Buy Wholesale Raw Gemstones Welcome to GemsVisor, where we present wholesale mesmerising collection of raw gemstones in its natural beauty . Our Uncut Gemstones Collection is nature's raw, unfiltered beauty, carefully collected for those who appreciate the genuine appeal of gemstones. As you explore this collection, you'll discover a world of natural taste. We are offering a unique opportunity to acquire these treasures in bulk for your creative endeavours.
   Updated: 2026-07-15T11:12:50Z
   Total Products: 97
@@ -1634,7 +1634,7 @@ Ruby is a precious and widely recognized gemstone, known for its beauty and rari
   Updated: 2026-11-27T08:40:44Z
   Total Products: 148
 - [All Gemstones for ](https://www.gemsvisor.com/collections/shop-all-gemstones-raw-cut): Gemsvisor offers your variety of natural gemstones in form of rough gemstones for faceting / lapidary, loose gemstones for jewelry designers, and Mineral collections.
-  Updated: 2026-12-01T12:19:15Z
+  Updated: 2026-12-08T12:27:04Z
   Total Products: 431
 - [Crystal Pendants](https://www.gemsvisor.com/collections/crystal-pendants): Explore our Crystal Pendants Collection featuring healing crystals and gemstones. Each pendant is crafted to bring positive energy and spiritual healing. Shop now for unique, meaningful jewelry.
   Updated: 2026-08-01T08:00:49Z
@@ -1646,8 +1646,8 @@ Ruby is a precious and widely recognized gemstone, known for its beauty and rari
   Updated: 2026-12-01T12:19:15Z
   Total Products: 124
 - [Fine Mineral Specimens](https://www.gemsvisor.com/collections/fine-mineral-specimens): Buy variety of rare fine mineral specimens for collections. Gemsvisor is proud to offer unique and rare rocks, crystal collections and mineral specimens. We collect mineral specimens mainly from Skardu, Nagar, Gilgit, Pakistan, Afghanistan.
-  Updated: 2026-09-20T12:22:13Z
-  Total Products: 22
+  Updated: 2026-12-12T12:19:04Z
+  Total Products: 23
 - [Emerald](https://www.gemsvisor.com/collections/emerald-raw-cut-stones): Explore our Emerald Collection for vivid green natural emerald stones, perfect for cutting, jewelry-making, and collecting. Discover rough emeralds for lapidary artists and more.
   Updated: 2026-10-21T12:50:07Z
   Total Products: 70
@@ -1658,13 +1658,13 @@ Ruby is a precious and widely recognized gemstone, known for its beauty and rari
   Updated: 2026-07-09T18:03:48Z
   Total Products: 3
 - [Sapphires](https://www.gemsvisor.com/collections/sapphire-gemstones): Shop authentic natural sapphires at GemsVisor. Premium Kashmir, Ceylon, Burma & Madagascar sapphires in blue, pink, yellow colors. Raw, loose & faceted sapphire gemstones for jewelry making. Free worldwide shipping on genuine sapphire stones.
-  Updated: 2026-07-30T12:22:37Z
+  Updated: 2026-12-08T12:16:32Z
   Total Products: 42
 - [New Arrivals](https://www.gemsvisor.com/collections/new-arrivals-natural-gemstones)
-  Updated: 2026-12-01T12:19:15Z
-  Total Products: 447
+  Updated: 2026-12-12T12:19:04Z
+  Total Products: 448
 - [Rubies](https://www.gemsvisor.com/collections/rubies-gemstones): Explore our Natural Rubies Gemstones Collection featuring luxury red gemstones. Perfect for those seeking a touch of elegance and allure. Shop now!
-  Updated: 2026-11-15T12:12:57Z
+  Updated: 2026-12-08T12:16:32Z
   Total Products: 38
 - [Spinels](https://www.gemsvisor.com/collections/spinels-gemstones): Explore our collection of natural spinels, a gemstone known for its sparkling elegance. Each piece is unique, offering a touch of sophistication to any jewelry collection.
   Updated: 2026-10-21T12:38:56Z
@@ -1739,8 +1739,8 @@ Ruby is a precious and widely recognized gemstone, known for its beauty and rari
   Updated: 2026-07-09T18:02:53Z
   Total Products: 2
 - [Blue Gemstones](https://www.gemsvisor.com/collections/blue-gemstones)
-  Updated: 2026-12-01T12:19:15Z
-  Total Products: 102
+  Updated: 2026-12-08T12:27:04Z
+  Total Products: 103
 - [Calcite Gemstone](https://www.gemsvisor.com/collections/calcite-gemstone)
   Updated: 2026-07-09T16:48:55Z
   Total Products: 0
@@ -1766,8 +1766,8 @@ Ruby is a precious and widely recognized gemstone, known for its beauty and rari
   Updated: 2026-07-09T16:48:56Z
   Total Products: 0
 - [Discounts on Gemstones Deals](https://www.gemsvisor.com/collections/discounts-on-gemstones-deals)
-  Updated: 2026-12-01T12:19:15Z
-  Total Products: 545
+  Updated: 2026-12-12T12:19:04Z
+  Total Products: 546
 - [Epidote Crystals](https://www.gemsvisor.com/collections/epidote-crystals)
   Updated: 2026-07-09T18:02:56Z
   Total Products: 1
@@ -1790,8 +1790,8 @@ Ruby is a precious and widely recognized gemstone, known for its beauty and rari
   Updated: 2026-12-01T12:19:15Z
   Total Products: 41
 - [Gemstones for Valentines Day](https://www.gemsvisor.com/collections/gemstones-for-valentines-day)
-  Updated: 2026-07-13T19:11:16Z
-  Total Products: 77
+  Updated: 2026-12-08T12:09:20Z
+  Total Products: 78
 - [Get Quote Now on Gems and Minerals](https://www.gemsvisor.com/collections/get-quote-now-on-gems-and-minerals)
   Updated: 2026-07-09T16:48:56Z
   Total Products: 0
@@ -1829,14 +1829,14 @@ Ruby is a precious and widely recognized gemstone, known for its beauty and rari
   Updated: 2026-07-09T18:04:47Z
   Total Products: 8
 - [Lapis Lazulli](https://www.gemsvisor.com/collections/lapis-lazulli)
-  Updated: 2026-12-01T12:19:15Z
-  Total Products: 16
+  Updated: 2026-12-08T12:27:04Z
+  Total Products: 17
 - [Lemon Quartz](https://www.gemsvisor.com/collections/lemon-quartz)
   Updated: 2026-07-09T18:02:41Z
   Total Products: 2
 - [List of Gemstones of Pakistan | Pakistan Gemstones and Minerals](https://www.gemsvisor.com/collections/list-of-gemstones-of-pakistan-pakistan-gemstones-and-minerals)
-  Updated: 2026-11-27T08:40:44Z
-  Total Products: 148
+  Updated: 2026-12-12T12:19:04Z
+  Total Products: 150
 - [Loose Emerald Gems](https://www.gemsvisor.com/collections/loose-emerald-gems)
   Updated: 2026-07-09T18:04:44Z
   Total Products: 21
@@ -1943,11 +1943,11 @@ Ruby is a precious and widely recognized gemstone, known for its beauty and rari
   Updated: 2026-09-23T18:15:16Z
   Total Products: 23
 - [Rare Gems](https://www.gemsvisor.com/collections/rare-gems)
-  Updated: 2026-11-17T11:13:11Z
-  Total Products: 71
+  Updated: 2026-12-08T12:16:32Z
+  Total Products: 70
 - [Raw Crystals](https://www.gemsvisor.com/collections/raw-crystals)
-  Updated: 2026-11-19T13:11:22Z
-  Total Products: 169
+  Updated: 2026-12-08T12:09:20Z
+  Total Products: 170
 - [Red Gemstones](https://www.gemsvisor.com/collections/red-gemstones)
   Updated: 2026-07-13T19:11:16Z
   Total Products: 29
@@ -1976,7 +1976,7 @@ Ruby is a precious and widely recognized gemstone, known for its beauty and rari
   Updated: 2026-07-09T16:49:00Z
   Total Products: 0
 - [Sold Out Gems and Minerals](https://www.gemsvisor.com/collections/sold-out-gems-and-minerals)
-  Updated: 2026-12-01T12:19:15Z
+  Updated: 2026-12-06T19:08:05Z
   Total Products: 81
 - [Sold Out Gemstones and Minerals](https://www.gemsvisor.com/collections/sold-out-gemstones-and-minerals)
   Updated: 2026-07-09T16:49:01Z
@@ -2015,14 +2015,14 @@ Ruby is a precious and widely recognized gemstone, known for its beauty and rari
   Updated: 2026-07-09T18:03:10Z
   Total Products: 8
 - [Under $300USD Gems ](https://www.gemsvisor.com/collections/under-300usd-gems-)
-  Updated: 2026-12-01T12:19:15Z
-  Total Products: 184
+  Updated: 2026-12-12T12:19:04Z
+  Total Products: 185
 - [Under $500 Gems Deals](https://www.gemsvisor.com/collections/under-500-gems-deals)
-  Updated: 2026-12-01T12:19:15Z
-  Total Products: 274
+  Updated: 2026-12-12T12:19:04Z
+  Total Products: 275
 - [Vayrynenite Minerals](https://www.gemsvisor.com/collections/vayrynenite-minerals)
-  Updated: 2026-07-09T16:49:01Z
-  Total Products: 0
+  Updated: 2026-12-08T12:09:20Z
+  Total Products: 1
 - [Vesuvianite](https://www.gemsvisor.com/collections/vesuvianite)
   Updated: 2026-07-09T16:49:01Z
   Total Products: 0
@@ -2063,11 +2063,11 @@ Ruby is a precious and widely recognized gemstone, known for its beauty and rari
   Updated: 2026-11-27T08:40:44Z
   Total Products: 53
 - [September Birthstone](https://www.gemsvisor.com/collections/september-birthstone)
-  Updated: 2026-12-01T12:19:15Z
-  Total Products: 61
+  Updated: 2026-12-08T12:27:04Z
+  Total Products: 62
 - [October Birthstone](https://www.gemsvisor.com/collections/october-birthstone)
-  Updated: 2026-11-26T11:15:53Z
-  Total Products: 46
+  Updated: 2026-12-08T12:09:20Z
+  Total Products: 47
 - [November Birthstone](https://www.gemsvisor.com/collections/november-birthstone)
   Updated: 2026-11-09T14:35:00Z
   Total Products: 71
@@ -2105,8 +2105,8 @@ Ruby is a precious and widely recognized gemstone, known for its beauty and rari
   Updated: 2026-07-09T18:04:19Z
   Total Products: 1
 - [All Gemstones A to Z](https://www.gemsvisor.com/collections/all-gemstones-a-to-z): Explore every gemstone at Gemsvisor, listed from A to Z. Each stone is natural and hand-picked. You will find peridot, ruby, emerald, sapphire, topaz, amethyst and many more. Browse by name, check the details, and choose the stone that suits you. We ship worldwide.
-  Updated: 2026-12-05T10:30:56Z
-  Total Products: 544
+  Updated: 2026-12-12T12:19:04Z
+  Total Products: 545
 
 ## Blogs
 
@@ -2230,6 +2230,10 @@ Ruby is a precious and widely recognized gemstone, known for its beauty and rari
   Updated: 2026-03-27T12:09:41Z
 - [Shipping & Delivery](https://www.gemsvisor.com/pages/shipping-delivery-policy): SHIPPING & DELIVERY We aim to ship all items as quickly as possible. However, due to differences in time zones, shipping origins (Pakistan, Thailan...
   Updated: 2026-03-27T12:08:32Z
+- [A–Z Gemstone Directory & Glossary | GemsVisor](https://www.gemsvisor.com/pages/a-z-gemstone-directory): THE GEMSVISOR GEMSTONE LIBRARY A world of gemstones.One beautiful directory. Explore the world of gemstones with the GemsVisor A to Z Gemstone Dire...
+  Updated: 2026-12-09T15:13:54Z
+- [Precious Gemstones: Emerald, Ruby & Sapphire | GemsVisor](https://www.gemsvisor.com/pages/precious-gemstones-emerald-ruby-sapphire): THE GEMSVISOR GEMSTONE LIBRARY Three remarkable gemstones.One precious stone guide. Explore emerald, ruby and sapphire with the GemsVisor precious ...
+  Updated: 2026-12-09T18:13:15Z
 
 ## Policies
 
