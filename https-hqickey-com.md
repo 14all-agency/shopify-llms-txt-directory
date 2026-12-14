@@ -8,7 +8,7 @@
 - Timezone: Asia/Hong_Kong
 - Created At: 2024-11-13T07:18:54Z
 - Contact Email: sales@hqickey.com
-- Updated At: 2026-12-07T00:49:25.868Z
+- Updated At: 2026-12-14T00:49:50.397Z
 
 Shop original electronic components, integrated circuits & semiconductors at HQICKEY. 100% authentic parts, support small batch orders, quick global delivery from US/Singapore warehouses. Buy ICs, FPGAs, AI chips online - fast shipping & low MOQ!
 
@@ -297,7 +297,7 @@ Shop original electronic components, integrated circuits & semiconductors at HQI
   Updated: 2026-09-16T04:11:24Z
   Total Products: 4151
 - [Supervisors - PMIC Voltage Monitoring & Watchdog ICs for Embedded Systems](https://hqickey.com/collections/supervisors): High-reliability PMIC supervisors for voltage monitoring, reset generation & watchdog timing. Single/multi-rail supervision ICs for automotive, industrial,  & aerospace embedded systems.
-  Updated: 2026-10-01T13:34:22Z
+  Updated: 2026-12-07T12:18:57Z
   Total Products: 39494
 - [Thermal Management ICs - Precision Temperature Control Solutions](https://hqickey.com/collections/thermal-management): High-reliability thermal management ICs for extreme temperatures (-260°C to +1800°C). Fan control, thermocouple conditioning, PWM/SPI/I2C interfaces. Aerospace & industrial grade.
   Updated: 2026-07-13T00:15:21Z
@@ -396,7 +396,7 @@ Shop original electronic components, integrated circuits & semiconductors at HQI
   Updated: 2026-07-11T21:59:30Z
   Total Products: 2
 - [ABLIC Inc Semiconductor Components - High-Reliability ICs](https://hqickey.com/collections/ablic-inc): Authorized ABLIC Inc distributor. High-reliability voltage detectors, power management ICs, RTCs & sensor interfaces. Full traceability, RoHS compliant, long lifecycle.
-  Updated: 2026-10-24T09:13:59Z
+  Updated: 2026-12-07T12:18:57Z
   Total Products: 18847
 - [Abracon LLC Components - Crystals, Oscillators & Timing Solutions](https://hqickey.com/collections/abracon-llc): Shop authentic Abracon LLC crystals, oscillators, and timing components. RoHS compliant, full traceability, long lifecycle support. Authorized distributor.
   Updated: 2026-09-18T04:41:20Z
@@ -919,7 +919,7 @@ Shop original electronic components, integrated circuits & semiconductors at HQI
 ## Policies
 
 - [Privacy Policy](https://hqickey.com/policies/privacy-policy)
-  Updated: 2026-10-30T02:24:58Z
+  Updated: 2026-12-08T20:10:41Z
 - [Shipping Policy](https://hqickey.com/policies/shipping-policy)
   Updated: 2026-01-08T14:58:45Z
 - [Refund Policy](https://hqickey.com/policies/refund-policy)
