@@ -6,7 +6,7 @@
 - Timezone: Europe/London
 - Created At: 2026-08-03T13:53:40Z
 - Contact Email: accounts@fleeta.co.uk
-- Updated At: 2026-12-06T01:39:07.810Z
+- Updated At: 2026-12-14T01:12:56.955Z
 
 ## Products
 
@@ -97,7 +97,7 @@
     Image: https://cdn.shopify.com/s/files/1/1083/3225/3509/files/ChatGPT_Image_Apr_4_2026_09_33_56_PM.png?v=1786029432
     Price: £51.00 GBP
 - [SUPER STRETCHY DENIM JEANS WITH SEQUIN PATCHES](https://peppervale.co.uk/products/super-stretchy-denim-jeans-with-sequin-patches): Experience the perfect combination of comfort and style with our SUPER STRETCHY DENIM JEANS WITH SEQUIN PATCHES! Made with stretch denim and featuring a stylish straight leg design, these jeans will flatter your figure while providing a comfortable fit. The inside leg measures approximately 31" and the sequin patches add a touch of glamour to your look. Available in plus sizes, these jeans from ROCK THOSE CURVES are a must-have for every fashion-forward individual.
-  Updated: 2026-11-16T11:06:10Z
+  Updated: 2026-12-12T10:06:26Z
   Vendor: rockthosecurves
   Product Type: jeans
   Availability: Available
@@ -127,7 +127,7 @@
     Image: https://cdn.shopify.com/s/files/1/1083/3225/3509/files/sparkle_jeans_black_2.png?v=1786029432
     Price: £45.33 GBP
   - [BLACK / UK 26](https://peppervale.co.uk/products/super-stretchy-denim-jeans-with-sequin-patches?variant=58787410673989)
-    Availability: Available
+    Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/1083/3225/3509/files/sparkle_jeans_black_2.png?v=1786029432
     Price: £45.33 GBP
   - [BLUE / UK 14](https://peppervale.co.uk/products/super-stretchy-denim-jeans-with-sequin-patches?variant=58787410706757)
@@ -181,7 +181,7 @@
     Image: https://cdn.shopify.com/s/files/1/1083/3225/3509/files/ChatGPT_Image_May_7_2026_02_03_53_PM.png?v=1786029432
     Price: £35.42 GBP
 - [Tile Print Fitted 3/4 Sleeve Dress](https://peppervale.co.uk/products/tile-print-fitted-3-4-sleeve-dress): Turn heads with the Tile Print Fitted 3/4 Sleeve Dress – a stunning combination of bold print and flattering design. Crafted from thick, stretchy material, this plus-size dress is designed to contour your curves while providing all-day comfort. The slimming panel details and round neckline with a small v creates a sleek, feminine silhouette, while the 3/4 sleeves offer just the right amount of coverage. Perfect for work, evenings out, or special occasions, this dress will quickly become a wardrobe favourite. Product Features:✨ Tile print design – Bold, eye-catching pattern👗 Slimming panels – Flattering fit for curvy figures🖤 Thick, stretchy material – Comfort with shape retention👒 3/4 sleeves – Stylish and versatile coverage📏 Round neck – Classic and elegant neckline with a slight v➕ Plus-size fit – Designed for RockThoseCurves women (recommend sizing up)🚚 Fast dispatch – Ships in 1–2 working days Confident, chic, and curve-enhancing – this RockThoseCurves dress is a must-have addition to your new-season wardrobe.
-  Updated: 2026-11-16T11:06:10Z
+  Updated: 2026-12-06T23:12:45Z
   Vendor: rockthosecurves
   Product Type: dress
   Availability: Available
@@ -191,7 +191,7 @@
     Image: https://cdn.shopify.com/s/files/1/1083/3225/3509/files/sale_square_867.png?v=1786029432
     Price: £17.00 GBP
   - [BLACK WHITE / UK 16](https://peppervale.co.uk/products/tile-print-fitted-3-4-sleeve-dress?variant=58787410968901)
-    Availability: Available
+    Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/1083/3225/3509/files/sale_square_867.png?v=1786029432
     Price: £17.00 GBP
   - [BLACK WHITE / UK 18](https://peppervale.co.uk/products/tile-print-fitted-3-4-sleeve-dress?variant=58787411001669)
@@ -311,7 +311,7 @@
     Image: https://cdn.shopify.com/s/files/1/1083/3225/3509/files/ChatGPT_Image_Jun_3_2026_09_08_29_PM.png?v=1786029432
     Price: £34.00 GBP
 - [Sequin & Lace Short Sleeve Peplum Blouse](https://peppervale.co.uk/products/sequin-lace-short-sleeve-peplum-blouse): Step into glamour with the Sequin & Lace Short Sleeve Peplum Blouse from RockThoseCurves ✨This stunning top features delicate lace, sparkling sequin accents and a beautifully flattering peplum silhouette that enhances your waist and skims over curves.With its hip-length fit, comfortable stretch fabric and fully lined bodice, it offers both style and confidence in every movement.Machine washable and crafted for plus-size women, it’s the perfect blend of elegance, comfort and practicality — your new go-to party top. ✨ Key Features ✨ Sequin + lace detailing — elegant, glamorous and perfect for evening style 👚 Short sleeves for comfort with a dressy finish 👗 Peplum shape — flattering, waist-enhancing and curve-defining 🧵 Lined bodice for smooth, comfortable coverage 🧺 Machine washable — easy-care party glamour 📏 Hip-length fit for a sleek silhouette 💕 Designed for plus-size curves
-  Updated: 2026-11-16T11:06:10Z
+  Updated: 2026-12-08T08:30:33Z
   Vendor: rockthosecurves
   Product Type: Tops
   Availability: Available
@@ -389,7 +389,7 @@
     Image: https://cdn.shopify.com/s/files/1/1083/3225/3509/files/sale_square_1275.png?v=1786029433
     Price: £41.08 GBP
 - [Flared Hem Studded Butterflies Long Top](https://peppervale.co.uk/products/flared-hem-studded-butterflies-long-top): 🦋 Add a touch of sparkle to your everyday wardrobe with our Flared Hem Studded Butterflies Long Top. Beautifully designed with shimmering studded butterfly embellishments and a flattering flared hem, this stylish longline top offers the perfect blend of comfort and elegance. The relaxed fit drapes effortlessly, creating a flattering silhouette that's ideal for everyday wear. Perfect for pairing with leggings, jeans or jeggings, this versatile top is long enough to provide extra coverage while keeping your look effortlessly chic. Whether you're shopping, meeting friends or heading out for lunch, this is a piece you'll wear again and again. ✨ Why You'll Love It: 🦋 Sparkling studded butterfly design 👚 Flattering longline length 🌸 Stylish flared hem for a feminine silhouette 🌿 Soft, lightweight and comfortable fabric 💕 Relaxed fit for effortless everyday wear 👖 Perfect with leggings, jeans or jeggings ☀️ Ideal for casual days, holidays and weekends 💖 Designed to complement curves Style with skinny jeans and trainers for a relaxed daytime outfit, or pair with leggings, ankle boots and a statement bag for an effortlessly stylish look. Sparkly • Flattering • Effortlessly Stylish ✨ 💖 A must-have long top from Rockthosecurves™. ✨
-  Updated: 2026-12-05T19:48:45Z
+  Updated: 2026-12-10T07:16:36Z
   Vendor: rockthosecurves
   Product Type: swing top
   Availability: Available
@@ -841,7 +841,7 @@
     Image: https://cdn.shopify.com/s/files/1/1083/3225/3509/files/IMG-1500.png?v=1786029433
     Price: £32.58 GBP
 - [Sparkly Shimmer Off Shoulder Bardot Top](https://peppervale.co.uk/products/sparkly-shimmer-off-shoulder-bardot-top): Indulge in pure glamour with the Sparkly Shimmer Off Shoulder Bardot Top from RockThoseCurves.This stunning party top features a versatile Bardot neckline that can be worn either off the shoulder or slightly on for more coverage.The batwing sleeves add beautiful drama and movement, while the shimmering fabric catches the light to create a truly show-stopping look.Finished with a stretchy wide band hem, it offers comfort, shape and a flattering fit for every curve.The perfect plus-size party top when you want confidence, sparkle and standout style. ✨ Key Features ✨ Shimmer sparkle fabric — glamorous, eye-catching and perfect for party nights 💃 Off shoulder Bardot style — wear on or off the shoulders for multiple looks 🪽 Batwing sleeves — dramatic, flowy and beautifully flattering on curves 🩱 Stretchy wide band hem — comfortable, secure and smoothing 👚 Versatile party top ideal for evening, going-out or event dressing 💕 Designed for plus-size women with drape and movement in all the right places 📏 Available up to size 28
-  Updated: 2026-11-30T07:46:37Z
+  Updated: 2026-12-11T17:52:21Z
   Vendor: rockthosecurves
   Product Type: Blouse / Shirt
   Availability: Available
@@ -1173,7 +1173,7 @@
     Image: https://cdn.shopify.com/s/files/1/1083/3225/3509/files/JEGGINGS_TAUPE.png?v=1786029433
     Price: £25.50 GBP
 - [3/4 Length Beaded Scallop Hem Leggings](https://peppervale.co.uk/products/3-4-length-beaded-scallop-hem-leggings): 3/4 LENGTH BEADED SCALLOP HEM LEGGINGS – Comfort with Elegant Detail Add a touch of sparkle to your style with these stunning 3/4 Length Beaded Scallop Hem Leggings from Rockthosecurves™ — where comfort meets elegant finishing touches. Designed with beautifully stretchy fabric, these leggings move effortlessly with your body, offering comfort and flexibility. The standout feature is the delicate beaded scallop hem, adding a subtle touch of glamour that instantly elevates your outfit. Perfect for pairing with tunics, long tops or dresses, these versatile leggings bring both practicality and style to your wardrobe. (Please note: a small amount of initial bead shedding may occur, which will reduce with wear.) ✨ Why You’ll Love Them: ✨ Elegant beaded scallop hem detail 👖 Flattering 3/4 length design 💕 Super stretchy, comfortable fabric 🌟 Easy pull-on style 👗 Perfect with tunics, tops and dresses ➕ Designed to complement curves Style with a flowing tunic and sandals for effortless daytime chic, or pair with a statement top for an elevated casual look. Comfort. Style. A hint of sparkle. A wardrobe essential with a glamorous twist from Rockthosecurves™. ✨
-  Updated: 2026-11-18T12:02:56Z
+  Updated: 2026-12-09T00:21:35Z
   Vendor: rockthosecurves
   Product Type: Leggings
   Availability: Available
@@ -1291,7 +1291,7 @@
     Image: https://cdn.shopify.com/s/files/1/1083/3225/3509/files/SCALLOP_LEGG_GR-SI.png?v=1786029433
     Price: £21.25 GBP
 - [Plain Elastic High Waist Wide Leg Culottes Shorts](https://peppervale.co.uk/products/plain-elastic-high-waist-wide-leg-culottes-shorts): PLAIN ELASTIC HIGH WAIST WIDE LEG CULOTTES SHORTS – Effortless Comfort, Everyday Style Upgrade your everyday wardrobe with these versatile Plain Elastic High Waist Wide Leg Culottes Shorts from Rockthosecurves™ — designed for comfort, movement and easy styling. Featuring a flattering high waist with elasticated waistband, these culottes provide a comfortable pull-on fit that sits perfectly on your curves. The wide leg design creates beautiful movement while offering a relaxed, breathable feel — ideal for warmer days. Crafted from soft, stretchy fabric, they deliver all-day comfort without compromising on style, making them a go-to piece for both casual and dressed-up looks. ✨ Why You’ll Love Them: 👖 Flattering high waist design 💕 Comfortable elasticated waistband 🌿 Soft, stretchy fabric for all-day wear 💃 Stylish wide leg culotte fit ☀️ Lightweight and perfect for warm weather 🌟 Easy to dress up or down ➕ Designed to complement curves Pair with a simple vest and sandals for relaxed daytime style, or dress them up with a blouse and wedges for effortless summer chic. Comfort. Movement. Effortless style. A must-have wardrobe essential from Rockthosecurves™. ✨
-  Updated: 2026-11-11T17:40:06Z
+  Updated: 2026-12-07T14:10:30Z
   Vendor: rockthosecurves
   Product Type: CULOTTES
   Availability: Available
@@ -1695,7 +1695,7 @@
     Image: https://cdn.shopify.com/s/files/1/1083/3225/3509/files/IMG-9981_19d6204f-8cb2-40e1-92e5-b01eae0caf9c.png?v=1786029434
     Price: £26.92 GBP
 - [Tracksuit with Straight Leopard Panels](https://peppervale.co.uk/products/tracksuit-with-straight-leopard-panels): Take athleisure to the next level with our Tracksuit with Leopard Panels, combining comfort and bold style in one must-have outfit. Crafted with a fierce leopard panel design, this set adds a wild twist to classic loungewear, making it perfect for workouts, errands, or casual days out. The elasticated waist trousers offer a comfortable, flexible fit, while the matching top with leopard accents brings effortless coordination. Designed for plus-size curves, this tracksuit ensures you look and feel fabulous wherever your day takes you. Product Features: 🐆 Leopard panel detailing – Bold, on-trend styling 👖 Elasticated waist trousers – Comfortable and flattering 👕 Coordinated top with panels – Effortless matching look ✨ Versatile design – Perfect for workouts, lounging, or casual outings ➕ Plus-size fit – Designed for sizes 14–28 Stylish, comfortable, and unapologetically bold – this RockThoseCurves tracksuit is your go-to for everyday confidence and standout athleisure style.
-  Updated: 2026-11-28T13:17:36Z
+  Updated: 2026-12-10T18:30:51Z
   Vendor: rockthosecurves
   Product Type: Tracksuit
   Availability: Available
@@ -1879,7 +1879,7 @@
     Image: https://cdn.shopify.com/s/files/1/1083/3225/3509/files/ChatGPT_Image_May_25_2026_07_27_25_AM.png?v=1786029434
     Price: £25.50 GBP
 - [ROCKTHOSECURVES CRINKLE PLEATED ELASTIC WAIST TROUSERS](https://peppervale.co.uk/products/rockthosecurves-crinkle-pleated-elastic-waist-trousers): ROCKTHOSECURVES CRINKLE PLEATED ELASTIC WAIST TROUSERS features fine pleats, a high waist, and a straight leg design with an elasticated waist for maximum comfort and style. Elevate your wardrobe with these must-have pants from Rockthosecurves!
-  Updated: 2026-11-27T20:30:08Z
+  Updated: 2026-12-12T13:22:25Z
   Vendor: rockthosecurves
   Product Type: trousers
   Availability: Available
@@ -2018,189 +2018,7 @@
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/1083/3225/3509/files/NAVY_PALAZZO.png?v=1786029436
     Price: £34.00 GBP
-- [ELASTIC WAIST FLARED A-LINE SKATER SKIRT](https://peppervale.co.uk/products/elastic-waist-flared-a-line-skater-skirt): ELASTIC WAIST FLARED A-LINE SKATER SKIRT elastic waist skater skirt plus sizes skirts from Rockthosecurves
-  Updated: 2026-11-16T11:06:11Z
-  Vendor: rockthosecurves
-  Product Type: Skirt
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/1083/3225/3509/files/IMG-1728.png?v=1786029437
-  - [BLACK / UK 14](https://peppervale.co.uk/products/elastic-waist-flared-a-line-skater-skirt?variant=58787427090757)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/1083/3225/3509/files/IMG-1729.png?v=1786029437
-    Price: £42.50 GBP
-  - [BLACK / UK 16](https://peppervale.co.uk/products/elastic-waist-flared-a-line-skater-skirt?variant=58787427123525)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/1083/3225/3509/files/IMG-1729.png?v=1786029437
-    Price: £42.50 GBP
-  - [BLACK / UK 18](https://peppervale.co.uk/products/elastic-waist-flared-a-line-skater-skirt?variant=59138302968133)
-    Availability: Available
-    Price: £42.50 GBP
-  - [BLACK / UK 20](https://peppervale.co.uk/products/elastic-waist-flared-a-line-skater-skirt?variant=58787427156293)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/1083/3225/3509/files/IMG-1729.png?v=1786029437
-    Price: £42.50 GBP
-  - [BLACK / UK 22-24](https://peppervale.co.uk/products/elastic-waist-flared-a-line-skater-skirt?variant=58787427189061)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/1083/3225/3509/files/IMG-1729.png?v=1786029437
-    Price: £42.50 GBP
-  - [BLACK / UK 26-28](https://peppervale.co.uk/products/elastic-waist-flared-a-line-skater-skirt?variant=59138303000901)
-    Availability: Available
-    Price: £42.50 GBP
-  - [NAVY BLUE / UK 14](https://peppervale.co.uk/products/elastic-waist-flared-a-line-skater-skirt?variant=58787427352901)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/1083/3225/3509/files/5007plainskaterskirtnavyblue.jpg?v=1786029436
-    Price: £42.50 GBP
-  - [NAVY BLUE / UK 16](https://peppervale.co.uk/products/elastic-waist-flared-a-line-skater-skirt?variant=58787427385669)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/1083/3225/3509/files/5007plainskaterskirtnavyblue.jpg?v=1786029436
-    Price: £42.50 GBP
-  - [NAVY BLUE / UK 18](https://peppervale.co.uk/products/elastic-waist-flared-a-line-skater-skirt?variant=59138303099205)
-    Availability: Available
-    Price: £42.50 GBP
-  - [NAVY BLUE / UK 20](https://peppervale.co.uk/products/elastic-waist-flared-a-line-skater-skirt?variant=58787427418437)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/1083/3225/3509/files/5007plainskaterskirtnavyblue.jpg?v=1786029436
-    Price: £42.50 GBP
-  - [NAVY BLUE / UK 22-24](https://peppervale.co.uk/products/elastic-waist-flared-a-line-skater-skirt?variant=58787427451205)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/1083/3225/3509/files/5007plainskaterskirtnavyblue.jpg?v=1786029436
-    Price: £42.50 GBP
-  - [NAVY BLUE / UK 26-28](https://peppervale.co.uk/products/elastic-waist-flared-a-line-skater-skirt?variant=59138303131973)
-    Availability: Available
-    Price: £42.50 GBP
-  - [RED / UK 14](https://peppervale.co.uk/products/elastic-waist-flared-a-line-skater-skirt?variant=58787427483973)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/1083/3225/3509/files/5007plainskaterskirtred.jpg?v=1786029436
-    Price: £42.50 GBP
-  - [RED / UK 16](https://peppervale.co.uk/products/elastic-waist-flared-a-line-skater-skirt?variant=58787427516741)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/1083/3225/3509/files/5007plainskaterskirtred.jpg?v=1786029436
-    Price: £42.50 GBP
-  - [RED / UK 18](https://peppervale.co.uk/products/elastic-waist-flared-a-line-skater-skirt?variant=59138303164741)
-    Availability: Available
-    Price: £42.50 GBP
-  - [RED / UK 20](https://peppervale.co.uk/products/elastic-waist-flared-a-line-skater-skirt?variant=58787427549509)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/1083/3225/3509/files/5007plainskaterskirtred.jpg?v=1786029436
-    Price: £42.50 GBP
-  - [RED / UK 22-24](https://peppervale.co.uk/products/elastic-waist-flared-a-line-skater-skirt?variant=58787427582277)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/1083/3225/3509/files/5007plainskaterskirtred.jpg?v=1786029436
-    Price: £42.50 GBP
-  - [RED / UK 26-28](https://peppervale.co.uk/products/elastic-waist-flared-a-line-skater-skirt?variant=59138303197509)
-    Availability: Available
-    Price: £42.50 GBP
-  - [ROYAL BLUE / UK 14](https://peppervale.co.uk/products/elastic-waist-flared-a-line-skater-skirt?variant=58787427615045)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/1083/3225/3509/files/5007plainskaterskirtroyalblue.jpg?v=1786029436
-    Price: £42.50 GBP
-  - [ROYAL BLUE / UK 16](https://peppervale.co.uk/products/elastic-waist-flared-a-line-skater-skirt?variant=58787427647813)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/1083/3225/3509/files/5007plainskaterskirtroyalblue.jpg?v=1786029436
-    Price: £42.50 GBP
-  - [ROYAL BLUE / UK 18](https://peppervale.co.uk/products/elastic-waist-flared-a-line-skater-skirt?variant=59138303230277)
-    Availability: Available
-    Price: £42.50 GBP
-  - [ROYAL BLUE / UK 20](https://peppervale.co.uk/products/elastic-waist-flared-a-line-skater-skirt?variant=58787427680581)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/1083/3225/3509/files/5007plainskaterskirtroyalblue.jpg?v=1786029436
-    Price: £42.50 GBP
-  - [ROYAL BLUE / UK 22-24](https://peppervale.co.uk/products/elastic-waist-flared-a-line-skater-skirt?variant=58787427713349)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/1083/3225/3509/files/5007plainskaterskirtroyalblue.jpg?v=1786029436
-    Price: £42.50 GBP
-  - [ROYAL BLUE / UK 26-28](https://peppervale.co.uk/products/elastic-waist-flared-a-line-skater-skirt?variant=59138303263045)
-    Availability: Available
-    Price: £42.50 GBP
-  - [GREY / UK 14](https://peppervale.co.uk/products/elastic-waist-flared-a-line-skater-skirt?variant=58787427746117)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/1083/3225/3509/files/5007plainskaterskirtgrey.jpg?v=1786029436
-    Price: £42.50 GBP
-  - [GREY / UK 16](https://peppervale.co.uk/products/elastic-waist-flared-a-line-skater-skirt?variant=58787427778885)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/1083/3225/3509/files/5007plainskaterskirtgrey.jpg?v=1786029436
-    Price: £42.50 GBP
-  - [GREY / UK 18](https://peppervale.co.uk/products/elastic-waist-flared-a-line-skater-skirt?variant=59138303295813)
-    Availability: Available
-    Price: £42.50 GBP
-  - [GREY / UK 20](https://peppervale.co.uk/products/elastic-waist-flared-a-line-skater-skirt?variant=58787427811653)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/1083/3225/3509/files/5007plainskaterskirtgrey.jpg?v=1786029436
-    Price: £42.50 GBP
-  - [GREY / UK 22-24](https://peppervale.co.uk/products/elastic-waist-flared-a-line-skater-skirt?variant=58787427844421)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/1083/3225/3509/files/5007plainskaterskirtgrey.jpg?v=1786029436
-    Price: £42.50 GBP
-  - [GREY / UK 26-28](https://peppervale.co.uk/products/elastic-waist-flared-a-line-skater-skirt?variant=59138303328581)
-    Availability: Available
-    Price: £42.50 GBP
-  - [TEAL / UK 14](https://peppervale.co.uk/products/elastic-waist-flared-a-line-skater-skirt?variant=58787427877189)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/1083/3225/3509/files/5007plainskaterskirtdarkteal.jpg?v=1786029436
-    Price: £42.50 GBP
-  - [TEAL / UK 16](https://peppervale.co.uk/products/elastic-waist-flared-a-line-skater-skirt?variant=58787427909957)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/1083/3225/3509/files/5007plainskaterskirtdarkteal.jpg?v=1786029436
-    Price: £42.50 GBP
-  - [TEAL / UK 18](https://peppervale.co.uk/products/elastic-waist-flared-a-line-skater-skirt?variant=59138303361349)
-    Availability: Available
-    Price: £42.50 GBP
-  - [TEAL / UK 20](https://peppervale.co.uk/products/elastic-waist-flared-a-line-skater-skirt?variant=58787427942725)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/1083/3225/3509/files/5007plainskaterskirtdarkteal.jpg?v=1786029436
-    Price: £42.50 GBP
-  - [TEAL / UK 22-24](https://peppervale.co.uk/products/elastic-waist-flared-a-line-skater-skirt?variant=58787427975493)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/1083/3225/3509/files/5007plainskaterskirtdarkteal.jpg?v=1786029436
-    Price: £42.50 GBP
-  - [TEAL / UK 26-28](https://peppervale.co.uk/products/elastic-waist-flared-a-line-skater-skirt?variant=59138303394117)
-    Availability: Available
-    Price: £42.50 GBP
-  - [WINE / UK 14](https://peppervale.co.uk/products/elastic-waist-flared-a-line-skater-skirt?variant=58787428008261)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/1083/3225/3509/files/5007plainskaterskirtlighwine.jpg?v=1786029436
-    Price: £42.50 GBP
-  - [WINE / UK 16](https://peppervale.co.uk/products/elastic-waist-flared-a-line-skater-skirt?variant=58787428041029)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/1083/3225/3509/files/5007plainskaterskirtlighwine.jpg?v=1786029436
-    Price: £42.50 GBP
-  - [WINE / UK 18](https://peppervale.co.uk/products/elastic-waist-flared-a-line-skater-skirt?variant=59138303426885)
-    Availability: Available
-    Price: £42.50 GBP
-  - [WINE / UK 20](https://peppervale.co.uk/products/elastic-waist-flared-a-line-skater-skirt?variant=58787428073797)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/1083/3225/3509/files/5007plainskaterskirtlighwine.jpg?v=1786029436
-    Price: £42.50 GBP
-  - [WINE / UK 22-24](https://peppervale.co.uk/products/elastic-waist-flared-a-line-skater-skirt?variant=58787428106565)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/1083/3225/3509/files/5007plainskaterskirtlighwine.jpg?v=1786029436
-    Price: £42.50 GBP
-  - [WINE / UK 26-28](https://peppervale.co.uk/products/elastic-waist-flared-a-line-skater-skirt?variant=59138303459653)
-    Availability: Available
-    Price: £42.50 GBP
-  - [PURPLE / UK 14](https://peppervale.co.uk/products/elastic-waist-flared-a-line-skater-skirt?variant=58787427221829)
-    Availability: Not Available
-    Image: https://cdn.shopify.com/s/files/1/1083/3225/3509/files/5007plainskaterskirtpurple.jpg?v=1786029436
-    Price: £42.50 GBP
-  - [PURPLE / UK 16](https://peppervale.co.uk/products/elastic-waist-flared-a-line-skater-skirt?variant=58787427254597)
-    Availability: Not Available
-    Image: https://cdn.shopify.com/s/files/1/1083/3225/3509/files/5007plainskaterskirtpurple.jpg?v=1786029436
-    Price: £42.50 GBP
-  - [PURPLE / UK 18](https://peppervale.co.uk/products/elastic-waist-flared-a-line-skater-skirt?variant=59138303033669)
-    Availability: Not Available
-    Price: £42.50 GBP
-  - [PURPLE / UK 20](https://peppervale.co.uk/products/elastic-waist-flared-a-line-skater-skirt?variant=58787427287365)
-    Availability: Not Available
-    Image: https://cdn.shopify.com/s/files/1/1083/3225/3509/files/5007plainskaterskirtpurple.jpg?v=1786029436
-    Price: £42.50 GBP
-  - [PURPLE / UK 22-24](https://peppervale.co.uk/products/elastic-waist-flared-a-line-skater-skirt?variant=58787427320133)
-    Availability: Not Available
-    Image: https://cdn.shopify.com/s/files/1/1083/3225/3509/files/5007plainskaterskirtpurple.jpg?v=1786029436
-    Price: £42.50 GBP
-  - [PURPLE / UK 26-28](https://peppervale.co.uk/products/elastic-waist-flared-a-line-skater-skirt?variant=59138303066437)
-    Availability: Not Available
-    Price: £42.50 GBP
-[List Continued](https://peppervale.co.uk/a/llms-agent/llms.txt?shop=c1jiyr-z1.myshopify.com&type=PRODUCTS&cursor=eyJsYXN0X2lkIjoxNjA3MTU0MTk4MTUwOSwibGFzdF92YWx1ZSI6IjE2MDcxNTQxOTgxNTA5In0%3D)
+[List Continued](https://peppervale.co.uk/a/llms-agent/llms.txt?shop=c1jiyr-z1.myshopify.com&type=PRODUCTS&cursor=eyJsYXN0X2lkIjoxNjA3MTU0MTk0ODc0MSwibGFzdF92YWx1ZSI6IjE2MDcxNTQxOTQ4NzQxIn0%3D)
 
 ## Collections
 
@@ -2208,16 +2026,16 @@
   Updated: 2026-10-08T10:56:35Z
   Total Products: 1060
 - [Women’s Clothing](https://peppervale.co.uk/collections/womens-clothing): Shop women's clothing at PepperVale, including dresses, tops, knitwear, jackets and easy everyday layers from independent brands, with UK delivery.
-  Updated: 2026-12-04T08:22:45Z
+  Updated: 2026-12-12T08:14:33Z
   Total Products: 13675
 - [Dresses & One-Pieces](https://peppervale.co.uk/collections/dresses-one-pieces): Explore PepperVale’s dresses and one-piece styles, from easy day dresses to standout occasion pieces. Shop women’s fashion with UK delivery and secure checkout.
-  Updated: 2026-12-03T14:58:49Z
+  Updated: 2026-12-12T08:14:33Z
   Total Products: 1180
 - [Tops & Blouses](https://peppervale.co.uk/collections/tops-blouses): Find everyday tops, blouses and easy layers at PepperVale, selected for colourful UK wardrobes. Shop relaxed essentials and statement pieces with secure checkout.
-  Updated: 2026-11-29T11:41:51Z
+  Updated: 2026-12-07T21:48:07Z
   Total Products: 3206
 - [Knitwear & Sweatshirts](https://peppervale.co.uk/collections/knitwear-sweatshirts): Discover soft knitwear, cosy sweaters and easy sweatshirts at PepperVale, with colourful layers for relaxed UK dressing. Shop securely with UK delivery.
-  Updated: 2026-11-26T21:36:50Z
+  Updated: 2026-12-11T08:36:34Z
   Total Products: 639
 - [Jackets & Coats](https://peppervale.co.uk/collections/jackets-coats): Layer up with PepperVale’s women’s jackets and coats, from lightweight cover-ups to cosy outerwear for changeable UK days. Shop secure checkout and UK delivery.
   Updated: 2026-11-26T21:36:43Z
@@ -2253,8 +2071,8 @@
   Updated: 2026-11-26T21:36:40Z
   Total Products: 478
 - [Home & Living](https://peppervale.co.uk/collections/home-bedding): Shop bedding and home essentials at PepperVale, including bamboo duvet covers and pillowcases, with clear UK delivery information, secure checkout and returns.
-  Updated: 2026-11-24T00:21:49Z
-  Total Products: 149
+  Updated: 2026-12-12T15:48:21Z
+  Total Products: 150
 - [Accessories](https://peppervale.co.uk/collections/accessories): Shop bags, hats, scarves and useful everyday accessories from independent and trusted brands, with clear UK delivery information and returns.
   Updated: 2026-12-01T17:17:38Z
   Total Products: 5194
@@ -2271,31 +2089,31 @@
   Updated: 2026-12-05T01:57:33Z
   Total Products: 1
 - [Baby & Toddler Clothing](https://peppervale.co.uk/collections/baby-toddler-clothing): Shop soft baby and toddler clothing, organic cotton layers, bodysuits, leggings, hoodies, hats and everyday essentials for little ones.
-  Updated: 2026-12-05T10:18:42Z
-  Total Products: 781
+  Updated: 2026-12-12T20:13:27Z
+  Total Products: 776
 - [Kids' Clothing & Outerwear](https://peppervale.co.uk/collections/kids-clothing-outerwear): Shop kids' coats, fleeces, practical layers and outdoor clothing selected for everyday adventures, playtime and changing UK weather.
-  Updated: 2026-12-04T19:34:56Z
-  Total Products: 245
+  Updated: 2026-12-13T09:40:40Z
+  Total Products: 240
 - [Bedding & Bed Linen](https://peppervale.co.uk/collections/bedding-bed-linen): Shop breathable pillowcases, fitted sheets, duvet covers and comfortable bed linen in soft natural fabrics for a calmer, more inviting bedroom.
-  Updated: 2026-12-05T12:08:20Z
-  Total Products: 715
+  Updated: 2026-12-13T14:47:04Z
+  Total Products: 687
 - [Men's Clothing](https://peppervale.co.uk/collections/mens-workwear-clothing): Shop men's clothing at Peppervale — T-shirts, shirts, jumpers, hoodies, jackets, trousers, jeans, shorts and everyday essentials, plus durable workwear and safety layers. UK sellers, clear delivery and easy returns.
-  Updated: 2026-12-05T10:38:09Z
-  Total Products: 7111
+  Updated: 2026-12-13T18:05:17Z
+  Total Products: 7092
 - [Kitchen & Dining](https://peppervale.co.uk/collections/kitchen-dining): Shop kitchen and dining essentials at PepperVale, including drinkware, tableware, cookware and useful accessories from independent brands.
   Updated: 2026-11-21T12:18:43Z
   Total Products: 2530
 - [Products A–E](https://peppervale.co.uk/collections/products-a-e): Browse PepperVale products from A to E across clothing, home, beauty, gifts and everyday essentials from independent and trusted brands.
-  Updated: 2026-12-04T08:22:45Z
+  Updated: 2026-12-10T16:21:48Z
   Total Products: 15067
 - [Products F–K](https://peppervale.co.uk/collections/products-f-k): Browse PepperVale products from F to K across clothing, home, beauty, gifts and everyday essentials from independent and trusted brands.
-  Updated: 2026-12-04T12:56:52Z
+  Updated: 2026-12-07T21:48:07Z
   Total Products: 9980
 - [Products L–P](https://peppervale.co.uk/collections/products-l-p): Browse PepperVale products from L to P across clothing, home, beauty, gifts and everyday essentials from independent and trusted brands.
-  Updated: 2026-12-03T14:58:49Z
+  Updated: 2026-12-12T09:48:39Z
   Total Products: 15609
 - [Products Q–U](https://peppervale.co.uk/collections/products-q-u): Browse PepperVale products from Q to U across clothing, home, beauty, gifts and everyday essentials from independent and trusted brands.
-  Updated: 2026-11-29T11:41:51Z
+  Updated: 2026-12-12T11:43:11Z
   Total Products: 12076
 - [Products V–Z](https://peppervale.co.uk/collections/products-v-z): Browse PepperVale products from V to Z across clothing, home, beauty, gifts and everyday essentials from independent and trusted brands.
   Updated: 2026-11-28T12:48:12Z
@@ -2310,10 +2128,10 @@
   Updated: 2026-09-18T22:52:49Z
   Total Products: 137
 - [eBay ramp - £20 profit](https://peppervale.co.uk/collections/ebay-ramp-20-profit)
-  Updated: 2026-12-04T08:22:45Z
+  Updated: 2026-12-12T08:14:33Z
   Total Products: 8350
 - [eBay ramp - £20 profit - part 01](https://peppervale.co.uk/collections/ebay-ramp-20-profit-part-01)
-  Updated: 2026-12-04T08:22:45Z
+  Updated: 2026-12-12T08:14:33Z
   Total Products: 1000
 - [eBay ramp - £20 profit - part 02](https://peppervale.co.uk/collections/ebay-ramp-20-profit-part-02)
   Updated: 2026-11-26T21:36:55Z
@@ -2343,13 +2161,13 @@
   Updated: 2026-12-01T17:17:38Z
   Total Products: 11924
 - [eBay ramp - 100pc cost + 15 net](https://peppervale.co.uk/collections/ebay-ramp-100pc-cost-15-net): Auto-built. Qualifies for 100% markup on cost AND >= 15 GBP net profit at +85% MC markup. Not published to any sales channel.
-  Updated: 2026-12-03T15:12:48Z
+  Updated: 2026-12-12T11:43:11Z
   Total Products: 22496
 - [eBay eligible – stock 3+ and cost ](https://peppervale.co.uk/collections/ebay-eligible-stock-3-cost-): Internal Marketplace Connect source. Products qualify only after all variants pass the Peppervale cost check and at least one variant has Shopify inventory greater than 2.
-  Updated: 2026-12-05T22:32:25Z
-  Total Products: 32802
+  Updated: 2026-12-14T00:56:45Z
+  Total Products: 32249
 - [eBay rollout – audited stock 3+ – 13 Sep 2026](https://peppervale.co.uk/collections/ebay-rollout-audited-stock-3-2026-09-13): Internal Marketplace Connect rollout set generated from the 13 September 2026 Peppervale cost and inventory audit. The live quantity formula remains the final stock safeguard.
-  Updated: 2026-12-04T08:22:45Z
+  Updated: 2026-12-12T11:43:11Z
   Total Products: 35463
 
 ## Blogs
@@ -2974,6 +2792,42 @@
   - [Women’s running kit that works in British weather](https://peppervale.co.uk/blogs/news/womens-running-kit-british-weather): A practical guide to women’s running clothing for the UK: fabrics, layers, fit, support and weather changes, so you buy kit you will wear.
     Updated: 2026-12-05T06:30:03Z
     Author: peppervale.co.uk
+  - [Holiday clothes that fit plus sizes in UK heat and travel](https://peppervale.co.uk/blogs/news/holiday-clothes-that-fit-plus-sizes-in-uk-heat-and-travel): A practical guide to plus size holiday clothing for UK travellers, covering fabrics, fit, packing, swimwear, layers and what works in real heat.
+    Updated: 2026-12-06T06:30:02Z
+    Author: peppervale.co.uk
+  - [What Changed? A Look at the Impact of Lifestyle Shifts on Climate](https://peppervale.co.uk/blogs/news/what-changed-a-look-at-the-impact-of-lifestyle-shifts-on-climate): What Changed? A Look at the Impact of Lifestyle Shifts on Climate
+    Updated: 2026-12-07T00:26:28Z
+    Author: PepperVale Editorial Team
+  - [Work boots that pass site rules and stay wearable](https://peppervale.co.uk/blogs/news/work-boots-that-pass-site-rules-and-stay-wearable): A practical guide to choosing hi vis boots for UK work: safety ratings, materials, sole grip, waterproofing and fit for long shifts.
+    Updated: 2026-12-07T06:30:03Z
+    Author: peppervale.co.uk
+  - [Spotlight on Electric Vehicles: What Makes Them a Smart Choice](https://peppervale.co.uk/blogs/news/spotlight-on-electric-vehicles-what-makes-them-a-smart-choice): Spotlight on Electric Vehicles: What Makes Them a Smart Choice
+    Updated: 2026-12-09T00:11:47Z
+    Author: PepperVale Editorial Team
+  - [Buying hi-vis in the UK without getting the standard wrong](https://peppervale.co.uk/blogs/news/buying-hi-vis-in-the-uk-without-getting-the-standard-wrong): A practical guide to buying hi-vis in the UK, from classes and garment types to fit, weather use and what small firms should check before ordering.
+    Updated: 2026-12-09T06:30:01Z
+    Author: peppervale.co.uk
+  - [Grey Christmas bedding that looks seasonal without dating fast](https://peppervale.co.uk/blogs/news/grey-christmas-bedding-seasonal-without-dating-fast): A practical guide to grey Christmas bedding in the UK, covering shades, fabrics, sizes, warmth, care and how to keep it useful after December.
+    Updated: 2026-12-09T06:30:19Z
+    Author: peppervale.co.uk
+  - [Plain cotton bedding that stays comfortable and washes well](https://peppervale.co.uk/blogs/news/plain-cotton-bedding-stays-comfortable-washes-well): A practical guide to plain cotton bedding in the UK, including weave, GSM, fit, care and what to choose for children, guests and everyday use.
+    Updated: 2026-12-10T06:30:03Z
+    Author: peppervale.co.uk
+  - [Demystifying Carbon Footprint: A Practical Guide to Reducing Yours](https://peppervale.co.uk/blogs/news/demystifying-carbon-footprint-a-practical-guide-to-reducing-yours): Demystifying Carbon Footprint: A Practical Guide to Reducing Yours
+    Updated: 2026-12-11T00:09:37Z
+    Author: PepperVale Editorial Team
+  - [Christmas cotton bedding that stays comfortable all winter](https://peppervale.co.uk/blogs/news/christmas-cotton-bedding-stays-comfortable-all-winter): A practical guide to choosing Christmas cotton bedding in the UK, from fabric and warmth to sizes, washing and what suits children or guest rooms.
+    Updated: 2026-12-11T06:30:02Z
+    Author: peppervale.co.uk
+  - [Women’s ski wear that keeps you warm without bulk](https://peppervale.co.uk/blogs/news/womens-ski-wear-keeps-you-warm-without-bulk): A practical guide to women’s ski wear for UK buyers: layers, waterproofing, insulation, fit and what to pack for a warmer, drier day on the slopes.
+    Updated: 2026-12-12T06:30:02Z
+    Author: peppervale.co.uk
+  - [How to buy Rave women’s clothing without fit mistakes](https://peppervale.co.uk/blogs/news/how-to-buy-rave-womens-clothing-without-fit-mistakes): A practical UK guide to buying Rave women’s clothing online, with fit checks, fabric points, sizing tips and what to look for before you order.
+    Updated: 2026-12-13T06:30:02Z
+    Author: peppervale.co.uk
+  - [Unpacking the Economics of Going Green: Is Sustainability Cost-Effective?](https://peppervale.co.uk/blogs/news/unpacking-the-economics-of-going-green-is-sustainability-cost-effective): Unpacking the Economics of Going Green: Is Sustainability Cost-Effective?
+    Updated: 2026-12-14T00:25:02Z
+    Author: PepperVale Editorial Team
 
 ## Store Pages
 
