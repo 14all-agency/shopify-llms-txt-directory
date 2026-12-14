@@ -6,7 +6,7 @@
 - Timezone: Asia/Dubai
 - Created At: 2026-07-09T16:24:29Z
 - Contact Email: customercare@qtplushies.com
-- Updated At: 2026-12-07T00:59:17.687Z
+- Updated At: 2026-12-14T01:14:18.331Z
 
 ## Products
 
@@ -103,7 +103,7 @@
     Image: https://cdn.shopify.com/s/files/1/0808/0814/9049/files/S1c143c58a2eb4b4991a7001ae9b85f8cH.webp?v=1783673170
     Price: $47.49 USD
 - [Gojo & Geto Plush – Jujutsu Kaisen](https://qtplushies.com/products/gojo-geto-plush-jujutsu-kaisen): 🖤✨ Geto & Gojo Plush Duo Bring the iconic duo to your plush collection with the Geto & Gojo Plush Duo. Inspired by the powerful and unforgettable characters, these adorable plushies capture their signature looks in a cute, chibi-style design that fans will instantly recognize. With soft plush fabric, expressive faces, and detailed outfits, these plushies are perfect for decorating your desk, gaming setup, or anime collection while adding a fun and cozy vibe. 💙 Why you’ll love these plushies 🧸 Ultra-soft & huggableMade with premium plush material that feels soft and cozy. ✨ Adorable chibi designCute mini versions of your favorite characters. 🎨 Detailed character outfitsCarefully crafted to match their iconic looks. 🎁 Perfect gift for anime fansGreat for collectors, anime lovers, and plush fans. ⭐ Perfect for 🎮 Gaming & anime room decor🧸 Plush collections🎁 Gifts for anime fans📚 Desk or shelf decoration Bring home this legendary duo and add a touch of anime charm to your plush collection.
-  Updated: 2026-11-24T04:59:41Z
+  Updated: 2026-12-11T04:16:17Z
   Vendor: Qtplushies
   Product Type: 
   Availability: Available
@@ -286,7 +286,7 @@
   Image: https://cdn.shopify.com/s/files/1/0808/0814/9049/files/S6730d9575c6c4fa8bdbf825de4bbe70c7-removebg-preview.png?v=1783673180
   Price: $26.00 USD
 - [Chillet Plush – Giant Soft Plushie from Palworld Game stuffed animal](https://qtplushies.com/products/chillet-plush): Snuggle up with the official Chillet Plush from Palworld! This large, soft, and huggable plush is perfect for gamers, collectors, and fans. Bring your favorite Pal to life today!
-  Updated: 2026-12-05T05:01:56Z
+  Updated: 2026-12-13T23:42:56Z
   Vendor: chillet
   Product Type: 
   Availability: Available
@@ -816,7 +816,7 @@ Genshin impact plush pillow soft kittens cats gift for fans.
     Image: https://cdn.shopify.com/s/files/1/0808/0814/9049/files/Sdb9e4153cf224908a5d5a6f8a83228dex.webp?v=1783673201
     Price: $44.00 USD
 - [Shop Ultra-Soft & Adorable Clodsire Toy Online | Qtplushies](https://qtplushies.com/products/clodsire-plush): Bring home the joy to your collection with this ultra-soft Clodsire plush. Designed for comfort and smiles. Perfect for Pokémon fans. Grab yours today!
-  Updated: 2026-12-06T04:01:17Z
+  Updated: 2026-12-14T00:27:22Z
   Vendor: Poke
   Product Type: 
   Availability: Available
@@ -926,7 +926,7 @@ Stuffed insect plush beetle plushie.
     Image: https://cdn.shopify.com/s/files/1/0808/0814/9049/files/S8f6444eecdd54891bf7c9fe910ff96897.webp?v=1783673208
     Price: $28.00 USD
 - [Pokemon Meowscarada Plush Velvety Soft Toy | Qtplushies](https://qtplushies.com/products/meowscarada-plush): Shop stylish grass-type magician Pokemon Meowscarada plush with ultra-soft, velvety comfort. Perfect for collectors & cozy cuddles. Order yours now!
-  Updated: 2026-12-04T13:00:05Z
+  Updated: 2026-12-10T04:33:01Z
   Vendor: Poke
   Product Type: 
   Availability: Available
@@ -944,7 +944,7 @@ Stuffed insect plush beetle plushie.
     Image: https://cdn.shopify.com/s/files/1/0808/0814/9049/files/S77522e479c4e4c8e95ceda9c972c49dbq.webp?v=1783673209
     Price: $399.00 USD
 - [Buy Soft & Cute Gardevoir Pokemon Plush Online | Qtplushies](https://qtplushies.com/products/gardevoir-plush): Looking for the perfect plush? This Gardevoir Pokemon plush offers comfort, style, charm, and is available in two colors. Shop now before it sells out!
-  Updated: 2026-11-16T11:07:35Z
+  Updated: 2026-12-07T16:04:28Z
   Vendor: Poke
   Product Type: 
   Availability: Available
@@ -2171,7 +2171,7 @@ Stuffed animal plush toy soft dog plushie pillow puppy using pajamas adorable gi
   Image: https://cdn.shopify.com/s/files/1/0808/0814/9049/files/S0225ad66fabd4469a0ec9401413a6592p-removebg-preview.png?v=1783673251
   Price: $49.00 USD
 - [Buy Cute, Soft & Huggable Bulbasaur Plush Toy | Qtplushies](https://qtplushies.com/products/bulbasaur-plush): Shop cute, soft Bulbasaur plush crafted for cozy hugs and everyday joy. Ideal gift for Pokémon fans. Don’t wait. Shop Now!
-  Updated: 2026-11-29T08:48:26Z
+  Updated: 2026-12-07T16:04:26Z
   Vendor: Poke
   Product Type: 
   Availability: Available
@@ -2221,7 +2221,7 @@ Stuffed animal plush toy soft dog plushie pillow puppy using pajamas adorable gi
     Image: https://cdn.shopify.com/s/files/1/0808/0814/9049/files/Ad24f10506e6f4fb4842a6a26b0f77f53H.webp?v=1783673254
     Price: $25.00 USD
 - [Buy Greninja Plush Ultra-Soft Pokemon Comfort Toy | Qtplushies](https://qtplushies.com/products/greninja-plush): Bring home Greninja Plush toy. Ultra-soft plush made for comfort and smiles. A must-have for iconic Water/Dark-type Pokemon fans. Buy now!
-  Updated: 2026-11-12T19:08:16Z
+  Updated: 2026-12-09T17:28:56Z
   Vendor: Poke
   Product Type: 
   Availability: Available
@@ -2535,7 +2535,7 @@ Stuffed animal plush toy soft dog plushie pillow puppy using pajamas adorable gi
     Image: https://cdn.shopify.com/s/files/1/0808/0814/9049/files/Seabfe16397f84b0ca5ee95d04e2f4bc9o.webp?v=1783673267
     Price: $40.00 USD
 - [Buy Soft Grass Turtwig Plush For Gift Online | Qtplushies](https://qtplushies.com/products/turtwig): Explore soft grass, an adorable Turtwig plush designed for comfort and joy. Perfect gift for Pokemon lovers. Buy now and feel the softness!
-  Updated: 2026-11-01T00:21:05Z
+  Updated: 2026-12-07T04:30:16Z
   Vendor: Poke
   Product Type: 
   Availability: Available
@@ -2858,7 +2858,7 @@ Stuffed animal plush toy soft dog plushie pillow puppy using pajamas adorable gi
     Image: https://cdn.shopify.com/s/files/1/0808/0814/9049/files/S6cb284d27511455c9c3cab0f44cc80d7k.webp?v=1783673279
     Price: $23.00 USD
 - [Kiwi Bird Plush – Soft and Adorable Flightless Bird Toy | Pals Plushies](https://qtplushies.com/products/kiwi-bird): Cuddle up with the Kiwi Bird Plush! Soft, charming, and uniquely lovable, this plush is perfect for bird lovers and collectors of all ages. Shop now at Pals Plushies!
-  Updated: 2026-11-12T19:08:22Z
+  Updated: 2026-12-07T12:31:22Z
   Vendor: Pals Plushies
   Product Type: 
   Availability: Available
@@ -3004,7 +3004,7 @@ Stuffed animal plush toy soft dog plushie pillow puppy using pajamas adorable gi
     Image: https://cdn.shopify.com/s/files/1/0808/0814/9049/files/S2cd596e6f3ff40d284409204ea144ba5A.webp?v=1783673286
     Price: $54.00 USD
 - [Toji Worm Cursed Spirit Plush – Eerie Jujutsu Kaisen Anime Plush Collectible](https://qtplushies.com/products/toji-cursed-spirit): Own the Toji Worm Cursed Spirit Plush, inspired by Jujutsu Kaisen. A unique blend of eerie design and soft charm, perfect for anime fans and collectors. Shop now!
-  Updated: 2026-11-24T04:59:46Z
+  Updated: 2026-12-11T12:15:02Z
   Vendor: Pals Plushies
   Product Type: 
   Availability: Available
@@ -3262,49 +3262,49 @@ Stuffed animal plush toy soft dog plushie pillow puppy using pajamas adorable gi
   Updated: 2026-10-09T17:38:51Z
   Total Products: 1
 - [Pokemon](https://qtplushies.com/collections/pokemon): Discover adorable pokemon plushies with ultra-soft fabric for comfort and joy. Perfect for fans, kids & collectors. Shop cute stuffed toys online now. Shop Now!
-  Updated: 2026-12-06T12:20:11Z
+  Updated: 2026-12-13T12:16:50Z
   Total Products: 70
 - [All plushies](https://qtplushies.com/collections/all-plushies): Explore our collection of plushies and stuffed animals, from Pokémon and Palworld to cute animals, dragons and life-size plush toys.
-  Updated: 2026-12-06T12:20:11Z
-  Total Products: 271
+  Updated: 2026-12-13T13:38:27Z
+  Total Products: 270
 - [Deals Of The Week!](https://qtplushies.com/collections/deals-of-the-week)
-  Updated: 2026-12-06T12:20:11Z
+  Updated: 2026-12-11T12:24:10Z
   Total Products: 13
 - [Best sellers](https://qtplushies.com/collections/best-sellers)
   Updated: 2026-10-09T17:38:51Z
   Total Products: 0
 - [Animals](https://qtplushies.com/collections/animals): Shop soft and cute animal plush toys at affordable prices. Ideal for kids, gifts, and collectors. Browse the latest animal plush toy collection now!
-  Updated: 2026-12-06T12:20:11Z
+  Updated: 2026-12-13T12:16:50Z
   Total Products: 83
 - [Featured Products](https://qtplushies.com/collections/featured-products)
   Updated: 2026-12-06T12:20:11Z
   Total Products: 18
 - [Lifesize plushies](https://qtplushies.com/collections/lifesize-plushies): Shop life size plushies and giant stuffed toys. Ultra-soft, high-quality designs perfect for cuddling, décor, or gifting. Explore big plush collection now!
-  Updated: 2026-12-06T12:20:11Z
+  Updated: 2026-12-13T12:16:50Z
   Total Products: 72
 - [QTworld](https://qtplushies.com/collections/qtworld)
-  Updated: 2026-12-05T12:21:06Z
+  Updated: 2026-12-13T12:16:50Z
   Total Products: 15
 - [Amuseables](https://qtplushies.com/collections/amuseables): Shop cute Amuseables plush toys online. Soft, unique, and perfect for gifts, décor, and plush collectors. Order your favorite plushies today!
-  Updated: 2026-12-06T12:20:11Z
+  Updated: 2026-12-13T12:16:50Z
   Total Products: 48
 - [Pal world](https://qtplushies.com/collections/pal-world): Shop adorable Palworld plush toys featuring fan-favorite characters like Chillet, Lamball & Depresso. Perfect for collectors & gifts. Order now!
-  Updated: 2026-12-05T12:21:06Z
+  Updated: 2026-12-13T12:16:50Z
   Total Products: 38
 - [Big Plushies](https://qtplushies.com/collections/big-plushies)
-  Updated: 2026-12-06T12:20:11Z
+  Updated: 2026-12-13T12:16:50Z
   Total Products: 75
 - [Dragons](https://qtplushies.com/collections/dragons): Shop dragon plush toys and cute stuffed dragon animals. Soft, cuddly, and perfect for kids, gifts, and fantasy lovers. Explore the collection, Shop Now!
-  Updated: 2026-12-06T12:20:11Z
+  Updated: 2026-12-12T12:23:04Z
   Total Products: 29
 - [Pokemon world](https://qtplushies.com/collections/pokemon-world): Discover Pokémon plushies with ultra-soft fabric for comfort and joy. Perfect for fans, kids & collectors. Shop cute stuffed toys online now. Shop Now!
-  Updated: 2026-12-06T12:20:11Z
+  Updated: 2026-12-12T12:23:04Z
   Total Products: 59
 - [Limited drop](https://qtplushies.com/collections/limited-drop)
   Updated: 2026-12-03T12:20:44Z
   Total Products: 9
 - [Deals of the Day](https://qtplushies.com/collections/deals-of-the-day)
-  Updated: 2026-12-06T12:20:11Z
+  Updated: 2026-12-12T12:23:04Z
   Total Products: 47
 
 ## Blogs
@@ -3342,7 +3342,7 @@ Stuffed animal plush toy soft dog plushie pillow puppy using pajamas adorable gi
 ## Policies
 
 - [Privacy Policy](https://qtplushies.com/policies/privacy-policy)
-  Updated: 2026-10-31T15:49:06Z
+  Updated: 2026-12-09T23:26:15Z
 - [Shipping Policy](https://qtplushies.com/policies/shipping-policy)
   Updated: 2026-08-28T16:16:37Z
 - [Refund Policy](https://qtplushies.com/policies/refund-policy)
