@@ -6,7 +6,7 @@
 - Timezone: America/New_York
 - Created At: 2025-12-12T23:31:41Z
 - Contact Email: sales@jrsgl.ca
-- Updated At: 2026-12-07T00:18:47.837Z
+- Updated At: 2026-12-14T00:22:04.549Z
 
 ## Products
 
@@ -290,8 +290,8 @@
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0971/4738/8202/files/netfiber-9-454.webp?v=1792355621
   Price: $249.00 USD
-- [Mikrotik CRS326-24G-2S+IN: Compact Power for Home Networking](https://bi-distribution.com/products/crs326-24g-2s-in): Discover the Mikrotik CRS326-24G-2S+IN with 24 Gigabit ports and 2 SFP+ cages. Ideal for robust, efficient home networking solutions.
-  Updated: 2026-11-30T19:15:50Z
+- [Mikrotik CRS326-24G-2S+IN: Compact Power for Home Networking](https://bi-distribution.com/products/crs326-24g-2s): Discover the Mikrotik CRS326-24G-2S+IN with 24 Gigabit ports and 2 SFP+ cages. Ideal for robust, efficient home networking solutions.
+  Updated: 2026-12-13T02:58:21Z
   Vendor: Mikrotik
   Product Type: 
   Availability: Available
@@ -585,7 +585,7 @@
   Image: https://cdn.shopify.com/s/files/1/0971/4738/8202/files/hap-ac-242.webp?v=1792355278
   Price: $79.00 USD
 - [cAP ac](https://bi-distribution.com/products/cap-ac): Dual-band 2.4 / 5GHz wireless access point for mounting on a ceiling or wall with two Gigabit Ethernet ports (one with PoE output), 802.11ac support and IPsec hardware encryption support. The cAP ac is a very capable and powerful wireless access point that looks beautiful on both walls and ceilings. The concurrent dual band wireless radio supports dual chain 2 GHz 802.11b/g/n and 5 GHz in a/n/ас standards, and will provide coverage in 360 degrees around it. Even though the radio supports repeater mode, the two Ethernet ports give you the ability to extend your network with cables, even if PoE power is required, since the cAP ac supports 802.3af/at PoE input on the first port, and passive PoE output on the second port. Device supports IPsec hardware acceleration too.
-  Updated: 2026-11-30T19:15:50Z
+  Updated: 2026-12-13T02:40:11Z
   Vendor: Mikrotik
   Product Type: 
   Availability: Available
@@ -640,8 +640,8 @@
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0971/4738/8202/files/audience-880.webp?v=1792355214
   Price: $169.00 USD
-- [Mikrotik Chateau LTE6-US D53G-5HacD2HnD-TC&EG06-A](https://bi-distribution.com/products/chateau-lte6-us): Discover the Mikrotik Chateau LTE6-US D53G-5HacD2HnD-TC&EG06-A, a US carrier- access point with LTE6 speeds and multiple Ethernet ports.
-  Updated: 2026-11-30T19:15:50Z
+- [Mikrotik Chateau LTE6-US D53G-5HacD2HnD-TC&EG06-A](https://bi-distribution.com/products/chateau-lte6): Discover the Mikrotik Chateau LTE6-US D53G-5HacD2HnD-TC&EG06-A, a US carrier- access point with LTE6 speeds and multiple Ethernet ports.
+  Updated: 2026-12-13T20:38:15Z
   Vendor: Mikrotik
   Product Type: 
   Availability: Available
@@ -655,7 +655,7 @@
   Image: https://cdn.shopify.com/s/files/1/0971/4738/8202/files/chateau-pro-ax-897.webp?v=1792355197
   Price: $199.00 USD
 - [Chateau LTE18 ax](https://bi-distribution.com/products/chateau-lte18-ax): The best home AP just got even better. Generation 6 version of the Chateau LTE18. Much faster wireless, improved CPU, and now – with 2.5 Gigabit Ethernet! On the surface, the new Chateau is very similair to the previous models. We had a fantastic LTE18 launch with our partners at LMT – the leading mobile operator in Latvia. Our Chateau replaced the usual brands – and the client satisfaction skyrocketed. Most users appreciated better speed and stability, as well as the abundance of useful RouterOS features and general flexibility. And don’t forget the elegant look that fits right in anywhere – from traditional homes and luxury residences to modern office and corporate environments. The next obvious step in the Chateau series was perfecting the wireless capabilities. With the Generation6 802.11ax wireless standard and Wave 2 support, Chateau LTE18 ax can deliver unprecedented speed. If we compare it to the previous generation, we’re looking at up to 40% higher speed in the 5 GHz and up to 90% higher speed in the 2.4 GHz spectrum! We’ve made massive improvements to the wireless radio and antennas. Chateau LTE18 ax supports MIMO 4x4 on LTE. There are 4 built-in LTE antennas and 2 optional external network antennas for exceptional coverage in your whole home!
-  Updated: 2026-11-30T19:15:50Z
+  Updated: 2026-12-13T23:21:25Z
   Vendor: Mikrotik
   Product Type: 
   Availability: Available
@@ -816,7 +816,7 @@
   Image: https://cdn.shopify.com/s/files/1/0971/4738/8202/files/metal-52-ac-109.webp?v=1792354935
   Price: $119.00 USD
 - [Mikrotik OmniTIK 5 PoE ac RBOmniTikPG-5HacD](https://bi-distribution.com/products/omnitik-5-poe-ac): Discover the Mikrotik OmniTIK 5 PoE ac RBOmniTikPG-5HacD, featuring 5GHz dual-chain, 720MHz CPU, and five Gigabit Ethernet ports with PoE-out.
-  Updated: 2026-11-30T19:15:50Z
+  Updated: 2026-12-13T21:00:25Z
   Vendor: Mikrotik
   Product Type: 
   Availability: Available
@@ -844,14 +844,14 @@
   Image: https://cdn.shopify.com/s/files/1/0971/4738/8202/files/mantbox-ax-15s-163.webp?v=1792354902
   Price: $179.00 USD
 - [KNOT Embedded LTE4](https://bi-distribution.com/products/knot-embedded-lte4): Industrial LTE/BLE/GNSS connectivity that fits anywhere. Originally designed for coffee and vending machines – perfect for all kinds of industrial automation. KNOT Embedded LTE4 is a tiny but powerful industrial LTE gateway designed for integrators, automation specialists, and IoT system builders. It fits into tight spaces, mounts directly on a DIN rail, and delivers reliable LTE Cat4 connectivity with Bluetooth and GNSS support. Use it as a primary gateway, a backup link, or an IoT data collection node – everything is powered by RouterOS for maximum flexibility.
-  Updated: 2026-11-30T19:15:50Z
+  Updated: 2026-12-13T19:36:38Z
   Vendor: Mikrotik
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0971/4738/8202/files/knot-embedded-lte4-438.webp?v=1792354894
   Price: $79.00 USD
 - [Chateau LTE7](https://bi-distribution.com/products/chateau-lte7): Our most versatile home router, featuring the new CAT7 modem and a speedy quad-core CPU for all your household network security and management tasks. Dual-band, dual-chain Wi-Fi, 5x Gigabit ports, and full RouterOS v7 features – all at a significantly lower price than the previous LTE6 version.Perfect for secure VPN work, home offices, or small business networks that care about both function and aesthetics. Chateau LTE7 keeps the same elegant design, powerful hardware, and flexible RouterOS features that made the Chateau series a global favorite – now upgraded with a faster LTE Category 7 modem, expanded frequency support, and a lower price than the previous LTE6 model. One router for home, office, and everything in-between Chateau LTE7 was designed to replace the weak, feature-limited contact routers often supplied by service providers. It features a purposeful balance of performance, flexibility, and clean design that fits naturally into modern homes and offices – without looking like a piece of industrial equipment. 5× Gigabit Ethernet ports for wired devices, NAS, TVs, or PCs Use LTE as: your main internet connection; or a reliable backup to wired ISP services dual-band, dual-chain Wi-Fi for reliable everyday wireless coverage even in large homes or offices. Whether LTE is your primary connection or a fallback link – Chateau adapts to your setup. Powerful when you need it. Simple when you don’t. At the heart of Chateau LTE7 is a powerful quad-core ARM CPU, paired with full RouterOS v7 functionality. That means you can: • Run secure VPNs for remote work • Configure advanced firewall rule • Set up VLANs and traffic prioritization • Monitor usage and automate notifications Or… you can simply plug it in and forget it exists. Chateau is built to scale with your knowledge and lifestyle – equally useful to network professionals, researchers, homelab enthusiasts, as well as regular households with limited IT skills.
-  Updated: 2026-11-30T19:15:50Z
+  Updated: 2026-12-11T06:31:44Z
   Vendor: Mikrotik
   Product Type: 
   Availability: Available
@@ -865,14 +865,14 @@
   Image: https://cdn.shopify.com/s/files/1/0971/4738/8202/files/chateau-lte7-ax-960.webp?v=1792354887
   Price: $169.00 USD
 - [R11e-LTE7](https://bi-distribution.com/products/r11e-lte7): An easy drop-in upgrade for RouterBOARD integrators. This miniPCIe CAT7 modem delivers up to 300 Mbps with Band 28 & 32 support and carrier aggregation for better rural performance. Fully compatible with RouterOS v7 devices such as LtAP and RBM33G – upgrade your LTE speed without changing your setup. The next-generation miniPCIe LTE CAT7 modem for your RouterBOARDs. Drop-in replacement for FG621-EA – now offering 300 Mbps down / 100 Mbps up, with added Band 32 & Band 28 support. Perfect for LtAP, RBM33G, or any system with miniPCIe or USB (if you’re using an adapter). Compared to the previous FG621 version, this miniPCIe unit has a smaller form-factor, so it should fit better inside more devices. Upgrade your mobile connectivity without changing the whole setup!
-  Updated: 2026-11-30T19:15:50Z
+  Updated: 2026-12-13T17:14:12Z
   Vendor: Mikrotik
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0971/4738/8202/files/r11e-lte7-353.webp?v=1792354884
   Price: $65.00 USD
 - [SXT LTE7 kit](https://bi-distribution.com/products/sxt-lte7-kit): A rugged outdoor LTE CPE with the new R11e-LTE7 modem inside. Delivers stable, fast Internet where phones fail – ideal for farms, off-grid connections, and countryside estates. Now with better uplink, PoE in/out, and a wide 12–57 V power range. Mount it, connect, and stay online. The SXT LTE7 kit is a rugged, outdoor LTE access point designed for remote and hard-to-reach locations that are still within cellular network coverage. It keeps the same trusted SXT enclosure that has proven itself in thousands of deployments worldwide – but now features a faster LTE Category 7 modem, delivering higher speeds, better stability, and improved performance in crowded or rural LTE networks. Mount it outside, point it at the nearest tower, and always stay connected! SXT has always been about reliable connectivity with minimal visual impact: • Weatherproof/Snow-resistant • Unobtrusive, durable and discreet • Designed to attract less unwanted attention
-  Updated: 2026-11-30T19:15:51Z
+  Updated: 2026-12-13T22:57:03Z
   Vendor: Mikrotik
   Product Type: 
   Availability: Available
@@ -886,14 +886,14 @@
   Image: https://cdn.shopify.com/s/files/1/0971/4738/8202/files/ltap-lte7-kit-339.webp?v=1792354875
   Price: $169.00 USD
 - [ATL 5G R16](https://bi-distribution.com/products/atl-5g-r16): Our first outdoor 5G device with built-in eSIM support, powerful directional antennas, and a cutting-edge Release 16 modem – ideal for rural, urban, and IoT deployments. With Gigabit Ethernet, PoE-in, and instant MikroTik Connectivity out of the box, it’s the smart, rugged choice for fast and flexible internet anywhere. IP66 . Instant Connectivity, No Strings Attached Installing an antenna on a rooftop and realizing you forgot a SIM card? Or trying to activate your eSIM, but got stuck in the mobile operator call-center queue, endlessly listening to some classical “Your call is important” melodies over the phone? MikroTik Connectivity solves both issues! Log in to your MikroTik account, choose a data plan, and you’re online. This pre-activated, self-sufficient eSIM setup bridges the gap between “just installed” and “fully operational.” Ideal for remote locations, failover setups, or any place you need reliable internet right now — without any extra steps.
-  Updated: 2026-11-30T19:15:49Z
+  Updated: 2026-12-13T02:40:20Z
   Vendor: Mikrotik
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0971/4738/8202/files/atl-5g-r16-879.webp?v=1792354869
   Price: $349.00 USD
 - [ATL LTE18 kit](https://bi-distribution.com/products/atl-lte18-kit): An advanced technology level (ATL) LTE solution with wide range MIMO 4x4 antennas for fast and stable connectivity in rural and urban areas. Make the most of your mobile coverage! The world keeps changing, but one thing remains certain: you’ve got to stay connected. Immediate access to information is vital. That’s why we’ve developed the ATL: an advanced technology level directional LTE solution for those who want to squeeze the most out of LTE base stations. ATL features a phenomenal Category 18 LTE modem and a Gigabit Ethernet port with PoE-in. Combined with the modern ARM CPU, this means speeds up to 1 Gbps, no bottlenecks! One of the key features is the 4x4 MIMO or multiple-input, multiple-output support. More antennas to work with – higher speed and better signal! You can expect fantastic performance in the cities with modern base stations. But ATL can also do wonders in rural areas as it supports a wider frequency band range for lower band antennas.
-  Updated: 2026-11-30T19:15:49Z
+  Updated: 2026-12-13T02:40:11Z
   Vendor: Mikrotik
   Product Type: 
   Availability: Available
@@ -907,7 +907,7 @@
   Image: https://cdn.shopify.com/s/files/1/0971/4738/8202/files/chateau-lte18-ax-912.webp?v=1792354848
   Price: $299.00 USD
 - [Mikrotik hAP be³ Media MA53UG+HbeH](https://bi-distribution.com/products/hap-be-media): Explore the Mikrotik hAP be³ Media MA53UG+HbeH, your all-in-one solution for advanced networking and smart home technology. Coming soon!
-  Updated: 2026-11-30T19:15:50Z
+  Updated: 2026-12-13T22:30:54Z
   Vendor: Mikrotik
   Product Type: 
   Availability: Available
@@ -920,8 +920,22 @@
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0971/4738/8202/files/hap-be-lite-953.webp?v=1792354808
   Price: $79.00 USD
+- [Mikrotik LAMP 5G R16 LAMPGM&RG520F Outdoor Connectivity Device](https://bi-distribution.com/products/lamp-5g-r16): Explore the Mikrotik LAMP 5G R16 LAMPGM&RG520F, a durable device with eSIM, IP67 rating, and automatic tower connectivity for outdoor adventures.
+  Updated: 2026-12-13T22:39:08Z
+  Vendor: Mikrotik
+  Product Type: 
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0971/4738/8202/files/lamp-5g-r16-985.webp?v=1792354788
+  Price: $349.00 USD
+- [Cube 60Pro ac](https://bi-distribution.com/products/cube-60pro-ac): A powerful point-to-point 60 GHz 802.11ay CPE for bridging distances up to 2.4 km.
+  Updated: 2026-12-13T02:40:10Z
+  Vendor: Mikrotik
+  Product Type: wireless access point
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0971/4738/8202/files/cube-60pro-ac-wireless-access-point-467.webp?v=1795203616
+  Price: $149.00 USD
 - [MikroTik Wireless Wire Cube Pro 60GHz Kit](https://bi-distribution.com/products/wireless-wire-cube-pro): The MikroTik Wireless Wire Cube Pro (model CubeG-5ac60aypair) is a plug-and-play, pre-configured 60 GHz point-to-point (PtP) wireless bridge kit designed to connect two locations without needing physical fiber or cables
-  Updated: 2026-11-30T19:15:51Z
+  Updated: 2026-12-13T22:39:33Z
   Vendor: Mikrotik
   Product Type: 
   Availability: Available
@@ -937,14 +951,14 @@
   Updated: 2026-11-29T12:23:51Z
   Total Products: 40
 - [LTE/5G Products](https://bi-distribution.com/collections/wireless-home-office): BI Distribution makes networking equipment accessible to businesses and individual customers through a diverse selection of affordable products. From MikroTik routers and network switches to wireless systems and LTE/5G devices, customers can find practical solutions for their connectivity needs.
-  Updated: 2026-11-27T00:39:20Z
+  Updated: 2026-12-11T00:38:21Z
   Total Products: 32
 - [New](https://bi-distribution.com/collections/new): BI Distribution offers a comprehensive selection of routers, network switches, and wireless systems for different connectivity requirements. Featuring products from MikroTik and Mimosa, the company serves individuals, businesses, IT professionals, and network installers looking for dependable networking hardware.
   Updated: 2026-11-26T19:46:25Z
   Total Products: 12
 - [In Stock](https://bi-distribution.com/collections/in-stock): BI Distribution, also known as JRS Global Networks Inc., offers quality networking equipment and connectivity solutions for businesses, professionals, and individual users. Its product range includes routers, switches, wireless devices, and networking accessories from trusted brands such as MikroTik and Mimosa, since 2019.
-  Updated: 2026-11-29T12:23:51Z
-  Total Products: 130
+  Updated: 2026-12-07T17:47:42Z
+  Total Products: 132
 - [Wireless Systems](https://bi-distribution.com/collections/wireless-systems): BI Distribution offers reliable networking hardware and wireless connectivity solutions for various applications. Customers can explore routers, switches, wireless systems, and LTE/5G networking devices designed to support modern communication and network infrastructure requirements
   Updated: 2026-11-27T00:40:16Z
   Total Products: 23
@@ -1152,6 +1166,22 @@
     Updated: 2026-12-06T02:16:00Z
     Author: Ravinder Pal Singh
     Tags: how to choose industrial ethernet switches for msp, industrial ethernet switch, industrial ethernet switch selection criteria, layer 2 vs layer 3 industrial switches, managed vs unmanaged industrial ethernet switches, msp network switch monitoring and remote management
+  - [Managed PoE Switch Setup Guide for Beginners](https://bi-distribution.com/blogs/news/managed-poe-switch-setup-guide-for-beginners): Managed PoE Switch Setup Guide for Beginners
+    Updated: 2026-12-07T02:16:06Z
+    Author: Ravinder Pal Singh
+    Tags: cat6 poe wiring diagram, how to connect poe switch to router, how to use poe injector, managed poe switch setup, managed poe switch setup guide for beginners, managed switch configuration
+  - [Does L3 Hardware Offloading Speed Up Your MikroTik Router?](https://bi-distribution.com/blogs/news/hardware-offloading-mikrotik-routers): Does L3 Hardware Offloading Speed Up Your MikroTik Router?
+    Updated: 2026-12-09T02:25:25Z
+    Author: Ravinder Pal Singh
+    Tags: hardware offloading, mikrotik l3hw configuration, mikrotik l3hw troubleshooting, mikrotik pcc load balancing l3hw, optimizing l3 hardware offloading on mikrotik routers, routeros l3 hardware offloading vlans
+  - [Why Your PoE Switch Power Cycles Randomly Under Load](https://bi-distribution.com/blogs/news/poe-switch-power-cycles-randomly-under-load): Why Your PoE Switch Power Cycles Randomly Under Load
+    Updated: 2026-12-11T02:19:04Z
+    Author: Ravinder Pal Singh
+    Tags: poe injector troubleshooting, poe switch, poe switch overheating, poe switch power budget, poe switch troubleshooting steps, why does my poe switch power cycle randomly under load
+  - [7 Fiber Switch Choices for Multi-Site Enterprise Networks](https://bi-distribution.com/blogs/news/fiber-switches-multi-site-enterprise-networks): 7 Fiber Switch Choices for Multi-Site Enterprise Networks
+    Updated: 2026-12-13T02:20:04Z
+    Author: Ravinder Pal Singh
+    Tags: enterprise network switch brands, fiber switch redundancy, fiber switches, fiber switches for multi-site enterprise networks, layer 3 switches for enterprise networks, multi-site network topology
 
 ## Store Pages
 
@@ -1165,7 +1195,7 @@
 ## Policies
 
 - [Privacy Policy](https://bi-distribution.com/policies/privacy-policy)
-  Updated: 2026-10-29T18:25:37Z
+  Updated: 2026-12-09T10:57:22Z
 - [Shipping Policy](https://bi-distribution.com/policies/shipping-policy)
   Updated: 2026-10-30T18:19:37Z
 - [Refund Policy](https://bi-distribution.com/policies/refund-policy)
