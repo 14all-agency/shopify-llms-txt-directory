@@ -6,7 +6,7 @@
 - Timezone: America/Los_Angeles
 - Created At: 2026-08-05T05:41:06Z
 - Contact Email: meyermarlonkl031023@gmail.com
-- Updated At: 2026-12-06T00:17:39.182Z
+- Updated At: 2026-12-14T00:20:11.666Z
 
 ## Products
 
@@ -3106,28 +3106,7 @@
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0745/3605/9041/files/FAR1498RealTouchLargeDrapedNorfolkBranchesinX-LargeGlassBowlwithRiverRocksChristmasWaterIll_3.jpg?v=1792476766
   Price: $468.99 USD
-- [Distressed Red Large Shatterproof Finial | Yulemere](https://yulemere.shop/products/distressed-red-large-shatterproof-finial-christmas-ornament): Distressed Red Large Shatterproof Finial Christmas Ornament. An ornament for trees, garlands and bowls. Add it to your cart today.
-  Updated: 2026-10-20T18:12:51Z
-  Vendor: Yulemere
-  Product Type: Christmas Ornaments
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0745/3605/9041/files/DistressedHolidayRedLargeShatterproofFinialChristmasTreeOrnament-SetofTwoORNAM1232_1.jpg?v=1792476767
-  Price: $28.99 USD
-- [Rose Pink and Gold Beaded Pearl and Gem Ornament | Yulemere](https://yulemere.shop/products/rose-pink-and-gold-beaded-pearl-and-gem-christmas-ornament): Rose Pink and Gold Beaded Pearl and Gem Christmas Ornament. An ornament for trees, garlands and bowls. Shop Yulemere today.
-  Updated: 2026-10-20T18:12:55Z
-  Vendor: Yulemere
-  Product Type: Christmas Ornaments
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0745/3605/9041/files/ORNAM1432-SingleRose_Pink_GoldBeadedPearl_GemChristmasBallOrnament_1.jpg?v=1792476770
-  - [Single / Pink & Gold](https://yulemere.shop/products/rose-pink-and-gold-beaded-pearl-and-gem-christmas-ornament?variant=48149823586465)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0745/3605/9041/files/ORNAM1432-SingleRose_Pink_GoldBeadedPearl_GemChristmasBallOrnament_1.jpg?v=1792476770
-    Price: $8.99 USD
-  - [Set of 2 / Pink & Gold](https://yulemere.shop/products/rose-pink-and-gold-beaded-pearl-and-gem-christmas-ornament?variant=48149823619233)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0745/3605/9041/files/ORNAM1432-Setof2Rose_Pink_GoldBeadedPearl_GemChristmasBallOrnament_2.jpg?v=1792476770
-    Price: $15.99 USD
-[List Continued](https://yulemere.shop/a/llms-agent/llms.txt?shop=3yu0md-rp.myshopify.com&type=PRODUCTS&cursor=eyJsYXN0X2lkIjo4ODA5MTk1Mjc0NDAxLCJsYXN0X3ZhbHVlIjoiODgwOTE5NTI3NDQwMSJ9)
+[List Continued](https://yulemere.shop/a/llms-agent/llms.txt?shop=3yu0md-rp.myshopify.com&type=PRODUCTS&cursor=eyJsYXN0X2lkIjo4ODA5MTk0OTc5NDg5LCJsYXN0X3ZhbHVlIjoiODgwOTE5NDk3OTQ4OSJ9)
 
 ## Collections
 
@@ -3249,6 +3228,15 @@
   - [Enhancing Outdoor Christmas Wreaths with the Yulemere Antique Gold Bell Ornament for a Luxurious Holiday Aesthetic](https://yulemere.shop/blogs/news/enhancing-outdoor-christmas-wreaths-with-the-yulemere-antique-gold-bell-ornament-for-a-luxurious-holiday-aesthetic): Enhancing Outdoor Christmas Wreaths with the Yulemere Antique Gold Bell Ornament for a Luxurious Holiday Aesthetic
     Updated: 2026-12-02T11:03:45Z
     Author: Yulemere
+  - [Transform Your Outdoor Christmas Wreaths with Yulemere's Lifelike Greenery and Antique Mercury Glass Accents for a Vintage Holiday Aesthetic](https://yulemere.shop/blogs/news/transform-your-outdoor-christmas-wreaths-with-yulemeres-lifelike-greenery-and-antique-mercury-glass-accents-for-a-vintage-holiday-aesthetic): Transform Your Outdoor Christmas Wreaths with Yulemere's Lifelike Greenery and Antique Mercury Glass Accents for a Vintage Holiday Aesthetic
+    Updated: 2026-12-07T11:02:58Z
+    Author: Yulemere
+  - [Elevate Your Front Door Holiday Decor with Yulemere's Flameless LED Gold Candles Vintage Christmas Aesthetic and Real Touch Greenery](https://yulemere.shop/blogs/news/elevate-your-front-door-holiday-decor-with-yulemeres-flameless-led-gold-candles-vintage-christmas-aesthetic-and-real-touch-greenery): Elevate Your Front Door Holiday Decor with Yulemere's Flameless LED Gold Candles Vintage Christmas Aesthetic and Real Touch Greenery
+    Updated: 2026-12-08T11:02:07Z
+    Author: Yulemere
+  - [Transform Your Front Door Holiday Decor with Yulemere's Silk Velvet Drape Bow and Lifelike Christmas Garland Accents](https://yulemere.shop/blogs/news/transform-your-front-door-holiday-decor-with-yulemeres-silk-velvet-drape-bow-and-lifelike-christmas-garland-accents): Transform Your Front Door Holiday Decor with Yulemere's Silk Velvet Drape Bow and Lifelike Christmas Garland Accents
+    Updated: 2026-12-09T11:03:48Z
+    Author: Yulemere
 
 ## Store Pages
 
@@ -3262,7 +3250,7 @@
 ## Policies
 
 - [Privacy Policy](https://yulemere.shop/policies/privacy-policy)
-  Updated: 2026-12-04T11:36:03Z
+  Updated: 2026-12-09T03:37:54Z
 - [Shipping Policy](https://yulemere.shop/policies/shipping-policy)
   Updated: 2026-10-29T15:07:55Z
 - [Refund Policy](https://yulemere.shop/policies/refund-policy)
