@@ -6,7 +6,7 @@
 - Timezone: America/Chicago
 - Created At: 2025-10-21T15:47:11Z
 - Contact Email: support@merchmadeeasy.com
-- Updated At: 2026-12-07T00:24:01.182Z
+- Updated At: 2026-12-14T00:27:12.620Z
 
 ## Products
 
@@ -191,7 +191,7 @@
     Availability: Not Available
     Price: $65.00 USD
 - [Rose Hoodie](https://shop.ernestofficial.com/products/rose-hoodie): Grey unisex hoodie Tattoo inspired graphics on the front over the pocket and sleeves 80/20 Cotton/Polyester
-  Updated: 2026-11-30T23:13:16Z
+  Updated: 2026-12-09T06:28:51Z
   Vendor: ERNEST Official Store
   Product Type: Hoodie
   Availability: Available
@@ -212,7 +212,7 @@
     Availability: Not Available
     Price: $65.00 USD
 - [Ernest Portrait Tee](https://shop.ernestofficial.com/products/ernest-portrait-tee): Black unisex tee Portrait style photo on the front Legalize Country Music road shows on the back
-  Updated: 2026-12-03T21:14:06Z
+  Updated: 2026-12-09T21:16:37Z
   Vendor: ERNEST Official Store
   Product Type: T-Shirt
   Availability: Available
@@ -377,7 +377,7 @@
     Availability: Available
     Price: $35.00 USD
 - [Would If I Could Lyric Tee](https://shop.ernestofficial.com/products/would-if-i-could-tee): Cream unisex tee Would If I Could lyrics on the front with guitar and roses graphic 100% Cotton
-  Updated: 2026-10-05T14:01:14Z
+  Updated: 2026-12-13T18:21:35Z
   Vendor: ERNEST Official Store
   Product Type: T-Shirt
   Availability: Available
@@ -546,7 +546,7 @@
     Availability: Not Available
     Price: $35.00 USD
 - [Silhouette Tee](https://shop.ernestofficial.com/products/silhouette-tee): Silhouette graphic of Ernest on the front Unisex tee in Navy 100% cotton
-  Updated: 2026-11-28T23:36:36Z
+  Updated: 2026-12-08T12:59:17Z
   Vendor: ERNEST Official Store
   Product Type: T-Shirt
   Availability: Available
@@ -595,7 +595,7 @@
   Image: https://cdn.shopify.com/s/files/1/0777/6652/5166/files/SOUTHERNHAT.png?v=1768249249
   Price: $40.00 USD
 - [Flags Patch Hat](https://shop.ernestofficial.com/products/flags-patch-hat): USA and Tennessee flags with Live From The South on the front Mid Profile Baseball Cap with patch sewn on the front in Navy/White
-  Updated: 2026-11-28T03:08:16Z
+  Updated: 2026-12-08T17:06:06Z
   Vendor: ERNEST Official Store
   Product Type: Hat
   Availability: Available
@@ -609,7 +609,7 @@
   Image: https://cdn.shopify.com/s/files/1/0777/6652/5166/files/ERNKOOZIE.png?v=1768249651
   Price: $5.00 USD
 - [Flower Shops Vinyl](https://shop.ernestofficial.com/products/flower-shops-vinyl): 11-track debut record FLOWER SHOPS, from Ernest Option of Coke bottle vinyl or clear vinyl
-  Updated: 2026-12-06T17:30:45Z
+  Updated: 2026-12-12T16:43:05Z
   Vendor: ERNEST Official Store
   Product Type: Vinyl
   Availability: Available
@@ -721,7 +721,7 @@
     Availability: Not Available
     Price: $25.00 USD
 - [Just Being Ernest Flamingo Tee](https://shop.ernestofficial.com/products/just-being-ernest-tee): Just Being Ernest graphic 100% cotton tee Unisex
-  Updated: 2026-10-05T14:01:27Z
+  Updated: 2026-12-07T02:06:55Z
   Vendor: ERNEST Official Store
   Product Type: T-Shirt
   Availability: Available
@@ -811,28 +811,28 @@
   Image: https://cdn.shopify.com/s/files/1/0777/6652/5166/files/Legalize-Country-Music-Hat.png?v=1773768254
   Price: $40.00 USD
 - [Deep Blue CD](https://shop.ernestofficial.com/products/deep-blue-cd): Triple threat talent ERNEST will release his new album Deep Blue on May 1. The 13-song collection continues to mix his country sensibilities with a coastal feel. Produced by ERNEST and Jacob Durrett the album features previously released single “Lorelei,” which Billboard named “a worthy inclusion to country music’s history of balmy, tropical-infused tracks,” and “Boat Named After You.” Deep Blue also includes a previously unreleased demo by Toby Keith, “End of The Night,” which ERNEST first recorded for Apple Music’s ‘Lost & Found’ series in October of 2025. Tracklist 1 Lorelei2 Edge Of The U.S.A. 3 What’s A Little Rain 4 Lucky 5 Quit While We’re Behind6 Somewhere In The Caribbean7 End Of The Night 8 Waste A Day 9 Deep Blue 10 If I’m Not Careful 11 Same Moon 12 Boat Named After You 13 Time Is A Thief (feat. Lukas Nelson)
-  Updated: 2026-11-27T16:13:19Z
+  Updated: 2026-12-09T01:33:37Z
   Vendor: ERNEST Official Store
   Product Type: CD
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0777/6652/5166/files/Deep-Blue-CD.png?v=1773857892
   Price: $13.98 USD
 - [Deep Blue Vinyl](https://shop.ernestofficial.com/products/deep-blue-vinyl): Triple threat talent ERNEST will release his new album Deep Blue on May 1. The 13-song collection continues to mix his country sensibilities with a coastal feel. Produced by ERNEST and Jacob Durrett the album features previously released single “Lorelei,” which Billboard named “a worthy inclusion to country music’s history of balmy, tropical-infused tracks,” and “Boat Named After You.” Deep Blue also includes a previously unreleased demo by Toby Keith, “End of The Night,” which ERNEST first recorded for Apple Music’s ‘Lost & Found’ series in October of 2025. Deep Blue by Ernest on Dark Water 2LP vinyl Gatefold jacket with inner sleeve Tracklist 1 Lorelei2 Edge Of The U.S.A. 3 What’s A Little Rain 4 Lucky 5 Quit While We’re Behind6 Somewhere In The Caribbean7 End Of The Night 8 Waste A Day 9 Deep Blue 10 If I’m Not Careful 11 Same Moon 12 Boat Named After You 13 Time Is A Thief (feat. Lukas Nelson)
-  Updated: 2026-11-30T17:20:16Z
+  Updated: 2026-12-11T02:29:33Z
   Vendor: ERNEST Official Store
   Product Type: Vinyl
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0777/6652/5166/files/Deep-Blue-Vinyl_1b275325-9b0f-40bb-957e-9b5a2bbf4df0.png?v=1774626970
   Price: $39.98 USD
 - [Deep Blue Vinyl (Signed)](https://shop.ernestofficial.com/products/deep-blue-vinyl-signed): Triple threat talent ERNEST will release his new album Deep Blue on May 1. The 13-song collection continues to mix his country sensibilities with a coastal feel. Produced by ERNEST and Jacob Durrett the album features previously released single “Lorelei,” which Billboard named “a worthy inclusion to country music’s history of balmy, tropical-infused tracks,” and “Boat Named After You.” Deep Blue also includes a previously unreleased demo by Toby Keith, “End of The Night,” which ERNEST first recorded for Apple Music’s ‘Lost & Found’ series in October of 2025. Deep Blue by Ernest on Dark Water 2LP vinyl Inner sleeve SIGNED by Ernest Gatefold jacket Tracklist 1 Lorelei2 Edge Of The U.S.A. 3 What’s A Little Rain 4 Lucky 5 Quit While We’re Behind6 Somewhere In The Caribbean7 End Of The Night 8 Waste A Day 9 Deep Blue 10 If I’m Not Careful 11 Same Moon 12 Boat Named After You 13 Time Is A Thief (feat. Lukas Nelson)
-  Updated: 2026-12-04T18:00:26Z
+  Updated: 2026-12-11T18:17:57Z
   Vendor: ERNEST Official Store
   Product Type: Vinyl
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0777/6652/5166/files/Deep-Blue-Signed.png?v=1774626985
   Price: $45.98 USD
 - [It Ain't That Deep Tee](https://shop.ernestofficial.com/products/it-aint-that-deep-tee): Life isn't fair out in the Deep Blue Unisex tee in Indigo Blue 100% USA cotton
-  Updated: 2026-11-24T00:25:06Z
+  Updated: 2026-12-09T00:21:56Z
   Vendor: ERNEST Official Store
   Product Type: T-Shirt
   Availability: Available
@@ -862,28 +862,28 @@
   Updated: 2026-12-02T12:26:21Z
   Total Products: 12
 - [Apparel](https://shop.ernestofficial.com/collections/apparel)
-  Updated: 2026-12-04T12:42:05Z
+  Updated: 2026-12-10T12:26:37Z
   Total Products: 38
 - [Accessories](https://shop.ernestofficial.com/collections/accessories)
-  Updated: 2026-12-04T12:42:05Z
+  Updated: 2026-12-09T12:26:42Z
   Total Products: 12
 - [Hats](https://shop.ernestofficial.com/collections/hats)
-  Updated: 2026-12-04T12:42:05Z
+  Updated: 2026-12-09T12:26:42Z
   Total Products: 11
 - [Music](https://shop.ernestofficial.com/collections/music)
-  Updated: 2026-12-06T12:28:57Z
+  Updated: 2026-12-13T12:29:35Z
   Total Products: 7
 - [All](https://shop.ernestofficial.com/collections/all)
-  Updated: 2026-12-06T12:28:57Z
+  Updated: 2026-12-13T12:29:35Z
   Total Products: 64
 - [Live From The South Tour](https://shop.ernestofficial.com/collections/live-from-the-south-tour)
-  Updated: 2026-12-02T12:26:21Z
+  Updated: 2026-12-09T12:26:42Z
   Total Products: 7
 - [Deep Blue](https://shop.ernestofficial.com/collections/deep-blue)
-  Updated: 2026-12-05T12:26:11Z
+  Updated: 2026-12-12T12:34:25Z
   Total Products: 8
 - [Summer ](https://shop.ernestofficial.com/collections/summer-)
-  Updated: 2026-12-04T12:42:05Z
+  Updated: 2026-12-10T12:26:37Z
   Total Products: 38
 
 ## Store Pages
