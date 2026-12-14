@@ -8,19 +8,19 @@
 - Contact Email: Shop@ittihadclub.sa
 - Contact Phone: +966126728888
 - Address: Jeddah Park Mall Store
-- Updated At: 2026-12-06T01:04:24.974Z
+- Updated At: 2026-12-14T01:00:48.873Z
 
 ## Products
 
 - [أسورة سيليكون مضيئة من الاتحاد | المتجر الرسمي](https://shop.ittihadclub.sa/products/silicone-bracelet-with-light): إسورة سيليكون مضيئة الاتحاد الرسمية — إكسسوار فريد يضيء بألوان النادي.
-  Updated: 2026-12-05T10:06:15Z
+  Updated: 2026-12-11T19:01:38Z
   Vendor: Al Ittihad Club - نادي الاتحاد
   Product Type: أساور
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0678/0597/0615/files/Ittihad_mar_20_20253873.jpg?v=1745850201
   Price: ‏5.00 ر.س.‏ SAR
 - [تيشيرت تدريب الاتحاد 24/25 رجالي | المتجر الرسمي](https://shop.ittihadclub.sa/products/training-jersey): تيشيرت تدريب نادي الاتحاد الرجالي 24/25 — نايك أصلي 100%. منتج رسمي من المتجر الرسمي.
-  Updated: 2026-11-25T10:35:25Z
+  Updated: 2026-12-13T00:18:01Z
   Vendor: Nike
   Product Type: 
   Availability: Available
@@ -41,7 +41,7 @@
     Availability: Not Available
     Price: ‏79.00 ر.س.‏ SAR
 - [بولو الاتحاد السفر رجالي 24/25 | متجر الاتحاد](https://shop.ittihadclub.sa/products/travel-polo): بولو سفر نادي الاتحاد الرجالي 24/25 — نايك أصلي 100%. منتج رسمي من متجر نادي الاتحاد.
-  Updated: 2026-11-28T00:39:19Z
+  Updated: 2026-12-13T21:10:34Z
   Vendor: Nike
   Product Type: بولو
   Availability: Available
@@ -68,7 +68,7 @@
     Availability: Not Available
     Price: ‏99.00 ر.س.‏ SAR
 - [جاكيت تدريب الاتحاد 24/25 من نايك | المتجر الرسمي](https://shop.ittihadclub.sa/products/ittihad-training-jacket-24-25-long-sleeve): Shop the official Ittihad FC long sleeve training jacket 24/25. Nike performance fabric for training & everyday wear. Fast shipping across KSA & GCC.
-  Updated: 2026-12-04T17:29:25Z
+  Updated: 2026-12-11T01:16:02Z
   Vendor: Nike
   Product Type: جاكيتات
   Availability: Available
@@ -92,7 +92,7 @@
     Availability: Not Available
     Price: ‏129.00 ر.س.‏ SAR
 - [جاكيت السفر الاتحاد 24/25 للجنسين | المتجر الرسمي](https://shop.ittihadclub.sa/products/training-jacket): جاكيت سفر نادي الاتحاد 24/25 — نايك أصلي 100%. منتج رسمي من المتجر الرسمي لنادي الاتحاد.
-  Updated: 2026-12-03T09:52:26Z
+  Updated: 2026-12-11T01:15:56Z
   Vendor: Nike
   Product Type: جاكيتات
   Availability: Available
@@ -124,7 +124,7 @@
   Image: https://cdn.shopify.com/s/files/1/0678/0597/0615/files/flag.jpg?v=1748785662
   Price: ‏50.00 ر.س.‏ SAR
 - [تيشيرت أبطال الدوري 25 أبيض | المتجر الرسمي](https://shop.ittihadclub.sa/products/تيشيرت-أبطال-الدوري-25-ابيض-نادي-الاتحاد): تيشيرت أبطال الدوري السعودي 25 باللون الأبيض — تذكار بطولة حصرية. منتج رسمي 100%.
-  Updated: 2026-11-30T23:44:05Z
+  Updated: 2026-12-08T08:55:22Z
   Vendor: Al Ittihad Club
   Product Type: تيشيرتات
   Availability: Available
@@ -148,7 +148,7 @@
     Availability: Available
     Price: ‏39.00 ر.س.‏ SAR
 - [قميص الاتحاد الأساسي 25/26 رجالي فئة الملعب](https://shop.ittihadclub.sa/products/ittihad-mens-home-jersey-25-26-stadium): Shop the official Ittihad FC men's home jersey 25/26 Stadium Edition. Authentic Nike design. Fast shipping across Saudi Arabia & GCC.
-  Updated: 2026-12-04T17:07:02Z
+  Updated: 2026-12-13T23:49:07Z
   Vendor: Nike
   Product Type: قمصان
   Availability: Available
@@ -166,7 +166,7 @@
     Availability: Available
     Price: ‏59.00 ر.س.‏ SAR
   - [Black/Yellow / XL](https://shop.ittihadclub.sa/products/ittihad-mens-home-jersey-25-26-stadium?variant=45100402901175)
-    Availability: Available
+    Availability: Not Available
     Price: ‏59.00 ر.س.‏ SAR
   - [Black/Yellow / 2XL](https://shop.ittihadclub.sa/products/ittihad-mens-home-jersey-25-26-stadium?variant=45100402933943)
     Availability: Available
@@ -175,7 +175,7 @@
     Availability: Not Available
     Price: ‏59.00 ر.س.‏ SAR
 - [تيشيرت الاتحاد الأساسي 25/26 ناشئين فئة الملعب](https://shop.ittihadclub.sa/products/تيشيرت-الاتحاد-الناشئين-أساسي-فئة-الملعب): تيشيرت نادي الاتحاد للناشئين الأساسي 25/26 فئة الملعب — نايك أصلي 100%. الطقم الرسمية لموسم 25/26.
-  Updated: 2026-11-30T14:10:56Z
+  Updated: 2026-12-13T17:29:04Z
   Vendor: Nike
   Product Type: قمصان
   Availability: Available
@@ -196,7 +196,7 @@
     Availability: Available
     Price: ‏59.00 ر.س.‏ SAR
 - [تيشيرت الاتحاد نسائي 25/26 | متجر الاتحاد](https://shop.ittihadclub.sa/products/تيشيرت-الاتحاد-نسائي-أساسي-فئة-الملعب): تيشيرت نادي الاتحاد النسائي 25/26 — نايك أصلي 100%. منتج رسمي من المتجر الرسمي.
-  Updated: 2026-12-05T16:02:26Z
+  Updated: 2026-12-08T08:55:20Z
   Vendor: Nike
   Product Type: قمصان
   Availability: Available
@@ -217,7 +217,7 @@
     Availability: Available
     Price: ‏59.00 ر.س.‏ SAR
 - [قميص الاتحاد الأساسي 25/26 رجالي فئة الجمهور](https://shop.ittihadclub.sa/products/تيشيرت-الاتحاد-رجالي-أساسي-فئة-الجمهور): تيشيرت نادي الاتحاد الرجالي الأساسي 25/26 فئة الجمهور — نايك أصلي 100%. الطقم الرسمية لموسم 25/26.
-  Updated: 2026-12-04T20:09:16Z
+  Updated: 2026-12-08T20:39:49Z
   Vendor: Nike
   Product Type: قمصان
   Availability: Available
@@ -241,7 +241,7 @@
     Availability: Not Available
     Price: ‏39.00 ر.س.‏ SAR
 - [شورت الاتحاد الاحتياطي 25/26 رجالي فئة اللاعبين](https://shop.ittihadclub.sa/products/شورت-الاتحاد-رجالي-أساسي-فئة-اللاعبين): شورت نادي الاتحاد الرجالي 25/26 فئة اللاعبين — نايك أصلي 100%. منتج رسمي من المتجر الرسمي.
-  Updated: 2026-11-15T12:41:29Z
+  Updated: 2026-12-13T00:18:04Z
   Vendor: Nike
   Product Type: شورتات
   Availability: Available
@@ -264,32 +264,8 @@
   - [Beige / 2XL](https://shop.ittihadclub.sa/products/شورت-الاتحاد-رجالي-أساسي-فئة-اللاعبين?variant=45100404080823)
     Availability: Available
     Price: ‏84.75 ر.س.‏ SAR
-- [تيشيرت تدريب الاتحاد 25/26 بدون أكمام | المتجر الرسمي](https://shop.ittihadclub.sa/products/al-ittihad-fc-training-sleeveless-jersey): تيشيرت تدريب بلا أكمام من نادي الاتحاد 25/26 — نايك أصلي 100%. منتج رسمي من المتجر الرسمي.
-  Updated: 2026-12-04T21:37:05Z
-  Vendor: Nike
-  Product Type: قمصان
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0678/0597/0615/files/3_96785c42-ee06-48f9-b4b7-12bb56946f64.png?v=1761943071
-  - [اسود / XS](https://shop.ittihadclub.sa/products/al-ittihad-fc-training-sleeveless-jersey?variant=45108781056183)
-    Availability: Available
-    Price: ‏59.00 ر.س.‏ SAR
-  - [اسود / S](https://shop.ittihadclub.sa/products/al-ittihad-fc-training-sleeveless-jersey?variant=45108781088951)
-    Availability: Not Available
-    Price: ‏59.00 ر.س.‏ SAR
-  - [اسود / M](https://shop.ittihadclub.sa/products/al-ittihad-fc-training-sleeveless-jersey?variant=45108781121719)
-    Availability: Not Available
-    Price: ‏59.00 ر.س.‏ SAR
-  - [اسود / L](https://shop.ittihadclub.sa/products/al-ittihad-fc-training-sleeveless-jersey?variant=45108781154487)
-    Availability: Not Available
-    Price: ‏59.00 ر.س.‏ SAR
-  - [اسود / XL](https://shop.ittihadclub.sa/products/al-ittihad-fc-training-sleeveless-jersey?variant=45108781187255)
-    Availability: Not Available
-    Price: ‏59.00 ر.س.‏ SAR
-  - [اسود / 2XL](https://shop.ittihadclub.sa/products/al-ittihad-fc-training-sleeveless-jersey?variant=45108781220023)
-    Availability: Not Available
-    Price: ‏59.00 ر.س.‏ SAR
 - [بنطال رياضي نادي الاتحاد 25/26 | متجر الاتحاد](https://shop.ittihadclub.sa/products/الاتحاد-بنطال-رياضي): بنطال رياضي نادي الاتحاد 25/26 — نايك أصلي 100%. منتج رسمي من المتجر الرسمي لنادي الاتحاد.
-  Updated: 2026-11-23T09:58:18Z
+  Updated: 2026-12-11T01:15:56Z
   Vendor: Nike
   Product Type: ملابس تدريب
   Availability: Available
@@ -323,14 +299,14 @@
   Image: https://cdn.shopify.com/s/files/1/0678/0597/0615/files/S2526ACCL6006.jpg?v=1753615917
   Price: ‏5.00 ر.س.‏ SAR
 - [علم الاتحاد أصفر | المتجر الرسمي](https://shop.ittihadclub.sa/products/علم-الاتحاد): علم نادي الاتحاد الرسمي باللون الأصفر. أظهر دعمك للنادي بأسلوب رسمي. اطلبه الآن من المتجر الرسمي.
-  Updated: 2026-12-03T05:37:38Z
+  Updated: 2026-12-13T00:18:04Z
   Vendor: Al Ittihad Club - نادي الاتحاد
   Product Type: أعلام
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0678/0597/0615/files/FLAG.png?v=1753791863
   Price: ‏22.50 ر.س.‏ SAR
 - [قميص الاتحاد الاحتياطي 25/26 ناشئين جمهور](https://shop.ittihadclub.sa/products/تيشيرت-الاتحاد-أطفال-احتياطي-25-26-فئة-الجمهور): تيشيرت الاتحاد الرسمي للناشئين احتياطي 25/26 فئة الجمهور — نفس تصميم المحترفين بسعر مناسب.
-  Updated: 2026-12-05T06:42:15Z
+  Updated: 2026-12-08T08:55:16Z
   Vendor: Nike
   Product Type: تيشيرتات
   Availability: Available
@@ -375,7 +351,7 @@
     Availability: Not Available
     Price: ‏59.00 ر.س.‏ SAR
 - [قميص الاتحاد الاحتياطي 25/26 رجالي بدون رعاة](https://shop.ittihadclub.sa/products/تيشيرت-الاتحاد-رجالي-احتياطي-25-26-فئة-الجمهور): تيشيرت الاتحاد الرسمي الاحتياطي بدون رعاة 25/26 فئة الجمهور — تصميم نظيف بسعر مناسب.
-  Updated: 2026-12-04T19:14:42Z
+  Updated: 2026-12-13T23:14:56Z
   Vendor: Nike
   Product Type: تيشيرتات
   Availability: Available
@@ -402,7 +378,7 @@
     Availability: Not Available
     Price: ‏39.00 ر.س.‏ SAR
 - [شورت الاتحاد الاحتياطي 25/26 ناشئين فئة الملعب](https://shop.ittihadclub.sa/products/شورت-الاتحاد-أطفال-احتياطي-25-26-فئة-الملعب): شورت الاتحاد الرسمي للناشئين احتياطي 25/26 فئة الملعب — نفس تصميم المحترفين.
-  Updated: 2026-11-23T03:29:41Z
+  Updated: 2026-12-08T08:55:15Z
   Vendor: Nike
   Product Type: شورتات
   Availability: Available
@@ -423,7 +399,7 @@
     Availability: Available
     Price: ‏44.75 ر.س.‏ SAR
 - [شورت الاتحاد الاحتياطي 25/26 رجالي فئة الملعب](https://shop.ittihadclub.sa/products/شورت-الاتحاد-رجالي-احتياطي-25-26-فئة-الملعب): شورت الاتحاد الرسمي رجالي احتياطي 25/26 فئة الملعب — نفس تصميم المحترفين.
-  Updated: 2026-12-04T19:14:42Z
+  Updated: 2026-12-08T08:55:15Z
   Vendor: Nike
   Product Type: شورتات
   Availability: Available
@@ -444,7 +420,7 @@
     Availability: Available
     Price: ‏49.75 ر.س.‏ SAR
 - [شورت الاتحاد الأساسي 25/26 رجالي فئة اللاعبين](https://shop.ittihadclub.sa/products/شورت-الاتحاد-رجالي-احطياطي-فئة-اللاعبين): شورت الاتحاد الرسمي رجالي أساسي 25/26 فئة اللاعبين — نفس تصميم المحترفين. نايك أصلي 100%.
-  Updated: 2026-12-04T09:57:21Z
+  Updated: 2026-12-08T08:55:14Z
   Vendor: Nike
   Product Type: شورتات
   Availability: Available
@@ -468,7 +444,7 @@
     Availability: Available
     Price: ‏84.75 ر.س.‏ SAR
 - [شورت الاتحاد الأساسي نسائي فئة الملعب | المتجر الرسمي](https://shop.ittihadclub.sa/products/شورت-الاتحاد-نسائي-احطياطي-فئة-الملعب): شورت الاتحاد الرسمي النسائي أساسي فئة الملعب — خفيف ومريح. نايك أصلي 100%.
-  Updated: 2026-12-04T20:24:41Z
+  Updated: 2026-12-12T19:52:33Z
   Vendor: Nike
   Product Type: شورتات
   Availability: Available
@@ -489,7 +465,7 @@
     Availability: Available
     Price: ‏44.75 ر.س.‏ SAR
 - [قميص الاتحاد الثالث 25/26 ناشئين فئة الجمهور](https://shop.ittihadclub.sa/products/تيشيرت-الاتحاد-الاساسي-ناشئين-2526): تيشيرت الاتحاد الرسمي للناشئين الثالث 25/26 فئة الجمهور — تصميم ملهم بسعر مناسب. نايك أصلي 100%.
-  Updated: 2026-12-04T19:14:50Z
+  Updated: 2026-12-12T07:45:08Z
   Vendor: Nike
   Product Type: قمصان
   Availability: Available
@@ -510,7 +486,7 @@
     Availability: Available
     Price: ‏39.00 ر.س.‏ SAR
 - [شورت الاتحاد الثالث 25/26 رجالي فئة الملعب](https://shop.ittihadclub.sa/products/شورت-الاتحاد-25-26-رجالي-الثالث-فئة-الملعب-copy): شورت الاتحاد الرسمي الثالث 25/26 فئة الملعب — خفيف ومريح. نايك أصلي 100%.
-  Updated: 2026-11-24T20:15:42Z
+  Updated: 2026-12-08T08:55:13Z
   Vendor: Nike
   Product Type: شورتات
   Availability: Available
@@ -536,35 +512,8 @@
   - [Black / 3XL](https://shop.ittihadclub.sa/products/شورت-الاتحاد-25-26-رجالي-الثالث-فئة-الملعب-copy?variant=45257679241399)
     Availability: Not Available
     Price: ‏49.75 ر.س.‏ SAR
-- [قميص الاتحاد الثالث رجالي فئة اللاعبين بدون رعاة](https://shop.ittihadclub.sa/products/تيشيرت-الاتحاد-رجالي-الثالث-بدون-رعاة-فئة-اللاعبين-copy): كما يرتديها المحترفون مجموعة Match تمنحك نفس التصميم الذي يرتديه نجوم الفريق. تتميز بتفاصيل أصلية وتقنيات خفيفة وجافة سريعًا، لتمنحك إحساسًا بالراحة والانتعاش داخل الملعب. تهوية متقدمة تقنية Nike Dri-FIT ADV ترتقي بمستوى التحكم في الرطوبة، حيث توفر تبريدًا فائقًا ومناطق تهوية مخصصة، لتساعدك على البقاء جافًا ومريحًا أثناء اللعب.
-  Updated: 2026-11-27T18:01:46Z
-  Vendor: Nike
-  Product Type: قمصان
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0678/0597/0615/files/IM6844-010_1.jpg?v=1761050797
-  - [Black / XS](https://shop.ittihadclub.sa/products/تيشيرت-الاتحاد-رجالي-الثالث-بدون-رعاة-فئة-اللاعبين-copy?variant=45257689399479)
-    Availability: Not Available
-    Price: ‏99.00 ر.س.‏ SAR
-  - [Black / S](https://shop.ittihadclub.sa/products/تيشيرت-الاتحاد-رجالي-الثالث-بدون-رعاة-فئة-اللاعبين-copy?variant=45257689432247)
-    Availability: Available
-    Price: ‏99.00 ر.س.‏ SAR
-  - [Black / M](https://shop.ittihadclub.sa/products/تيشيرت-الاتحاد-رجالي-الثالث-بدون-رعاة-فئة-اللاعبين-copy?variant=45257689465015)
-    Availability: Not Available
-    Price: ‏99.00 ر.س.‏ SAR
-  - [Black / L](https://shop.ittihadclub.sa/products/تيشيرت-الاتحاد-رجالي-الثالث-بدون-رعاة-فئة-اللاعبين-copy?variant=45257689497783)
-    Availability: Not Available
-    Price: ‏99.00 ر.س.‏ SAR
-  - [Black / XL](https://shop.ittihadclub.sa/products/تيشيرت-الاتحاد-رجالي-الثالث-بدون-رعاة-فئة-اللاعبين-copy?variant=45257689530551)
-    Availability: Not Available
-    Price: ‏99.00 ر.س.‏ SAR
-  - [Black / 2XL](https://shop.ittihadclub.sa/products/تيشيرت-الاتحاد-رجالي-الثالث-بدون-رعاة-فئة-اللاعبين-copy?variant=45257689563319)
-    Availability: Not Available
-    Price: ‏99.00 ر.س.‏ SAR
-  - [Black / 3XL](https://shop.ittihadclub.sa/products/تيشيرت-الاتحاد-رجالي-الثالث-بدون-رعاة-فئة-اللاعبين-copy?variant=45257689596087)
-    Availability: Not Available
-    Price: ‏99.00 ر.س.‏ SAR
 - [تيشيرت نادي الاتحاد العربي السعودي أبيض](https://shop.ittihadclub.sa/products/تي-شيرت-تراثي-بسيط): تيشيرت نادي الاتحاد العربي السعودي باللون الأبيض — تصميم حصري فاخر. أصلي 100%.
-  Updated: 2026-11-26T19:58:16Z
+  Updated: 2026-12-11T19:08:51Z
   Vendor: Al Ittihad Club
   Product Type: تيشيرتات
   Availability: Available
@@ -582,7 +531,7 @@
     Availability: Available
     Price: ‏32.25 ر.س.‏ SAR
   - [White / XL](https://shop.ittihadclub.sa/products/تي-شيرت-تراثي-بسيط?variant=45258013049015)
-    Availability: Available
+    Availability: Not Available
     Price: ‏32.25 ر.س.‏ SAR
   - [White / XXL](https://shop.ittihadclub.sa/products/تي-شيرت-تراثي-بسيط?variant=45258013081783)
     Availability: Not Available
@@ -642,7 +591,7 @@
     Availability: Not Available
     Price: ‏32.25 ر.س.‏ SAR
 - [مجموعة نادي الاتحاد – تصميم جريء وهوية عصرية داخل وخارج الملعب](https://shop.ittihadclub.sa/products/تي-شيرت-جرافيتي-للأطفال): مجموعة نادي الاتحاد – تصميم جريء وهوية عصرية داخل وخارج الملعب
-  Updated: 2026-12-03T16:11:32Z
+  Updated: 2026-12-10T15:56:05Z
   Vendor: Al Ittihad Club
   Product Type: تيشيرتات
   Availability: Available
@@ -668,7 +617,7 @@
     Image: https://cdn.shopify.com/s/files/1/0678/0597/0615/files/Back_7928fc93-92a7-4c09-856d-4cf490a4baf6.jpg?v=1782377272
     Price: ‏27.25 ر.س.‏ SAR
 - [حافظة لابتوب الإرث المستدام | المتجر الرسمي](https://shop.ittihadclub.sa/products/الاتحاد-حافظة-اللابتوب): حافظة لاب توب رسمية من نادي الاتحاد بتصميم الارث المستدام. اكسسوار عملي أنيق لمحبي الاتحاد. اطلبه الآن.
-  Updated: 2026-11-26T19:17:16Z
+  Updated: 2026-12-06T10:31:01Z
   Vendor: Al Ittihad Club - نادي الاتحاد
   Product Type: حقائب
   Availability: Available
@@ -689,7 +638,7 @@
   Image: https://cdn.shopify.com/s/files/1/0678/0597/0615/files/37326024-F89A-49B5-8673-5EECC29AA093.jpg?v=1760446472
   Price: ‏125.00 ر.س.‏ SAR
 - [جوارب الاتحاد الثالث فئة اللاعبين | المتجر الرسمي](https://shop.ittihadclub.sa/products/جوارب-الاتحاد-أساسية-فئة-اللاعبين): جوارب الاتحاد الرسمية للطقم الثالث فئة اللاعبين — نفس تصميم المحترفين.
-  Updated: 2026-12-03T09:14:47Z
+  Updated: 2026-12-08T08:55:12Z
   Vendor: Nike
   Product Type: جوارب
   Availability: Available
@@ -707,7 +656,7 @@
     Availability: Available
     Price: ‏32.25 ر.س.‏ SAR
 - [تيشيرت سترايك الاتحاد 25/26 للجماهير | المتجر الرسمي](https://shop.ittihadclub.sa/products/تيشيرت-سترايك): تيشيرت الاتحاد سترايك 25/26 للجماهير — تصميم حصري بسعر مناسب. نايك أصلي 100% من المتجر الرسمي.
-  Updated: 2026-12-05T16:28:06Z
+  Updated: 2026-12-11T01:15:58Z
   Vendor: Nike
   Product Type: ملابس تدريب
   Availability: Available
@@ -728,21 +677,21 @@
     Availability: Not Available
     Price: ‏39.00 ر.س.‏ SAR
 - [ميدالية نادي الاتحاد | المتجر الرسمي](https://shop.ittihadclub.sa/products/شعار-العميد-المعدني): ميدالية نادي الاتحاد الرسمية — هدية فاخرة لكل محب للاتحاد. أصلية 100%.
-  Updated: 2026-11-29T12:39:06Z
+  Updated: 2026-12-13T18:09:01Z
   Vendor: Al Ittihad Club - نادي الاتحاد
   Product Type: إكسسوارات
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0678/0597/0615/files/S2526ACCSPZ003.png?v=1782373640
   Price: ‏35.00 ر.س.‏ SAR
 - [بروش شعار نادي الاتحاد | المتجر الرسمي](https://shop.ittihadclub.sa/products/بروش-شعار-نادي-الاتحاد): مغناطيس رسمية من نادي الاتحاد موسم 25/26. هدية صغيرة مثالية لمحبي الاتحاد. اطلبها الآن.
-  Updated: 2026-11-30T17:53:25Z
+  Updated: 2026-12-12T06:04:47Z
   Vendor: Al Ittihad Club - نادي الاتحاد
   Product Type: إكسسوارات
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0678/0597/0615/files/S2526ACCSPZ001.png?v=1769935784
   Price: ‏17.50 ر.س.‏ SAR
 - [شال كأس الملك 24/25 أصفر | المتجر الرسمي](https://shop.ittihadclub.sa/products/شال-كأس-الملك-24-25): شال كأس الملك 24/25 باللون الأصفر — تذكار بطولة رسمية من متجر نادي الاتحاد الرسمي.
-  Updated: 2026-12-05T10:06:15Z
+  Updated: 2026-12-08T08:55:11Z
   Vendor: Al Ittihad Club - نادي الاتحاد
   Product Type: شالات
   Availability: Available
@@ -756,7 +705,7 @@
   Image: https://cdn.shopify.com/s/files/1/0678/0597/0615/files/S2526ACCDKOO31_2.png?v=1766472632
   Price: ‏19.00 ر.س.‏ SAR
 - [شورت كاجوال رياضي الاتحاد | المتجر الرسمي](https://shop.ittihadclub.sa/products/شورت-الاتحاد-كاجول-رياضي-1): شورت كاجوال رياضي الاتحاد الرسمي — تصميم فاخر مريح للاستخدام اليومي. أصلي 100%.
-  Updated: 2026-12-04T13:40:22Z
+  Updated: 2026-12-13T18:26:17Z
   Vendor: Nike
   Product Type: شورتات
   Availability: Available
@@ -783,7 +732,7 @@
     Availability: Not Available
     Price: ‏112.25 ر.س.‏ SAR
 - [بنطال كاجول نادي الاتحاد الرياضي | المتجر الرسمي](https://shop.ittihadclub.sa/products/بنطال-كاجول-نادي-الاتحاد-الرياضي): بنطال كاجوال نادي الاتحاد الرياضي الرسمي — تصميم فاخر للاستخدام اليومي. أصلي 100%.
-  Updated: 2026-12-04T13:40:21Z
+  Updated: 2026-12-13T07:21:42Z
   Vendor: Nike
   Product Type: بناطيل
   Availability: Available
@@ -810,7 +759,7 @@
     Availability: Not Available
     Price: ‏139.75 ر.س.‏ SAR
 - [تيشيرت روح الاتحاد للكبار رمادي | المتجر الرسمي](https://shop.ittihadclub.sa/products/تيشيرت-روح-الاتحاد-فواز): تيشيرت روح الاتحاد الرسمي للكبار باللون الرمادي — تصميم حصري فاخر. أصلي 100%.
-  Updated: 2026-11-23T23:36:50Z
+  Updated: 2026-12-11T22:00:08Z
   Vendor: Al Ittihad Club
   Product Type: تيشيرتات
   Availability: Available
@@ -868,7 +817,7 @@
     Image: https://cdn.shopify.com/s/files/1/0678/0597/0615/files/S2526APPDKO032-L_fa6949ca-c68a-4c82-b151-589855910c88.png?v=1755787316
     Price: ‏39.00 ر.س.‏ SAR
 - [قميص الاتحاد الأساسي 25/26 ناشئين فئة الملعب](https://shop.ittihadclub.sa/products/تيشيرت-الاتحاد-الناشئين-أساسي-25-26-فئة-الملعب): تيشيرت الاتحاد الرسمي للناشئين أساسي 25/26 فئة الملعب — نفس تصميم المحترفين.
-  Updated: 2026-11-25T05:36:49Z
+  Updated: 2026-12-08T08:55:09Z
   Vendor: Nike
   Product Type: قمصان
   Availability: Available
@@ -889,7 +838,7 @@
     Availability: Not Available
     Price: ‏59.00 ر.س.‏ SAR
 - [جاكيت كانفس كلاسيكي 1927 | المتجر الرسمي](https://shop.ittihadclub.sa/products/جاكيت-كانفس-كلاسيكي-1927): جاكيت كانفس الاتحاد الكلاسيكي 1927 — تصميم تراثي فاخر يجمع بين الأصالة والأناقة. من مجموعة الإرث 1927.
-  Updated: 2026-12-02T19:25:48Z
+  Updated: 2026-12-13T07:21:42Z
   Vendor: Al Ittihad Club - نادي الاتحاد
   Product Type: جاكيتات
   Availability: Available
@@ -913,7 +862,7 @@
     Availability: Not Available
     Price: ‏124.50 ر.س.‏ SAR
 - [هودي 1927 الكلاسيكي | المتجر الرسمي](https://shop.ittihadclub.sa/products/هودي-1927): هودي الاتحاد الكلاسيكي 1927 — تصميم تراثي فاخر للاستخدام اليومي. من مجموعة الإرث 1927. أصلي 100%.
-  Updated: 2026-12-04T22:23:05Z
+  Updated: 2026-12-12T14:48:07Z
   Vendor: Al Ittihad Club - نادي الاتحاد
   Product Type: هوديز
   Availability: Available
@@ -937,7 +886,7 @@
     Availability: Not Available
     Price: ‏114.50 ر.س.‏ SAR
 - [هودي بشعار الدرع بلاك آوت | المتجر الرسمي](https://shop.ittihadclub.sa/products/هودي-بشعار-الدرع-بلاك-آوت): هودي الاتحاد الرسمي بشعار الدرع إصدار بلاك آوت — تصميم حصري أسود فاخر.
-  Updated: 2026-12-05T13:19:21Z
+  Updated: 2026-12-12T12:16:38Z
   Vendor: Al Ittihad Club - نادي الاتحاد
   Product Type: هوديز
   Availability: Available
@@ -961,7 +910,7 @@
     Availability: Not Available
     Price: ‏99.00 ر.س.‏ SAR
 - [قبعة الاتحاد بشعار الدرع بلاك آوت | المتجر الرسمي](https://shop.ittihadclub.sa/products/قبعة-بشعار-الدرع-بلاك-آوت): قبعة الاتحاد الرسمي بشعار الدرع إصدار بلاك آوت — إكسسوار حصري أسود فاخر.
-  Updated: 2026-11-29T12:39:10Z
+  Updated: 2026-12-12T15:38:02Z
   Vendor: Al Ittihad Club - نادي الاتحاد
   Product Type: قبعات
   Availability: Available
@@ -975,7 +924,7 @@
   Image: https://cdn.shopify.com/s/files/1/0678/0597/0615/files/6300000000532-1_5e6cd0e9-568e-4023-b94a-6d01738aafea.jpg?v=1782374181
   Price: ‏49.50 ر.س.‏ SAR
 - [حقيبة ظهر بشعار الاتحاد | المتجر الرسمي](https://shop.ittihadclub.sa/products/حقيبة-ظهر-بشعار-الاتحاد): حقيبة ظهر بشعار الاتحاد الرسمي — عملية وأنيقة لكل محب للاتحاد. أصلية 100%.
-  Updated: 2026-11-27T02:05:22Z
+  Updated: 2026-12-13T00:18:05Z
   Vendor: Al Ittihad Club - نادي الاتحاد
   Product Type: حقائب
   Availability: Available
@@ -996,7 +945,7 @@
   Image: https://cdn.shopify.com/s/files/1/0678/0597/0615/files/16.jpg?v=1782374965
   Price: ‏7.00 ر.س.‏ SAR
 - [دبوس بشعار الاتحاد أصفر | المتجر الرسمي](https://shop.ittihadclub.sa/products/دبوس-بشعار-الاتحاد-أصفر): دبوس رسمي بشعار نادي الاتحاد باللون الأصفر. اكسسوار أنيق لمحبي الاتحاد. اطلبه الآن.
-  Updated: 2026-12-03T13:53:55Z
+  Updated: 2026-12-11T19:08:58Z
   Vendor: Al Ittihad Club - نادي الاتحاد
   Product Type: دبابيس
   Availability: Available
@@ -1017,14 +966,14 @@
   Image: https://cdn.shopify.com/s/files/1/0678/0597/0615/files/36_ee4fdf59-7128-46db-abda-22676532b696.jpg?v=1782377204
   Price: ‏7.00 ر.س.‏ SAR
 - [دبوس الشعار الكلاسيكي ذهبي | المتجر الرسمي](https://shop.ittihadclub.sa/products/دبوس-الشعار-الكلاسيكي-ذهبي): دبوس الشعار الكلاسيكي لنادي الاتحاد بتصميم ذهبي فاخر. هدية مثالية لمحبي الاتحاد. اطلبه الآن.
-  Updated: 2026-12-01T17:53:01Z
+  Updated: 2026-12-09T21:04:05Z
   Vendor: Al Ittihad Club - نادي الاتحاد
   Product Type: دبابيس
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0678/0597/0615/files/30_a9f9d4db-5629-4b13-8005-41ae31104697.jpg?v=1782377145
   Price: ‏7.00 ر.س.‏ SAR
 - [حقيبة كتف بشعار الدرع | المتجر الرسمي](https://shop.ittihadclub.sa/products/حقيبة-كتف-بشعار-الدرع): حقيبة كتف رسمية بشعار الدرع من نادي الاتحاد. تصميم عصري أنيق. اطلبها الآن.
-  Updated: 2026-12-03T11:13:16Z
+  Updated: 2026-12-13T00:18:08Z
   Vendor: Al Ittihad Club - نادي الاتحاد
   Product Type: حقائب
   Availability: Available
@@ -1038,14 +987,14 @@
   Image: https://cdn.shopify.com/s/files/1/0678/0597/0615/files/Image_11_14d2d9a0-fa47-48d6-99a4-0d470a959573.jpg?v=1784027444
   Price: ‏79.00 ر.س.‏ SAR
 - [ميدالية مفاتيح بشعار الدرع فضي | المتجر الرسمي](https://shop.ittihadclub.sa/products/ميدالية-مفاتيح-بشعار-الدرع-فضي): ميدالية مفاتيح رسمية بشعار الدرع من نادي الاتحاد بتصميم فضي. هدية صغيرة مثالية. اطلبها الآن.
-  Updated: 2026-11-24T21:53:17Z
+  Updated: 2026-12-11T19:14:08Z
   Vendor: Al Ittihad Club - نادي الاتحاد
   Product Type: ميداليات مفاتيح
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0678/0597/0615/files/image_23.jpg?v=1782373940
   Price: ‏9.00 ر.س.‏ SAR
 - [ميدالية مفاتيح بشعار الدرع أصفر | المتجر الرسمي](https://shop.ittihadclub.sa/products/ميدالية-مفاتيح-بشعار-الدرع-أصفر): ميدالية مفاتيح الاتحاد بشعار الدرع باللون الأصفر — هدية صغيرة فاخرة.
-  Updated: 2026-11-29T23:34:46Z
+  Updated: 2026-12-11T19:15:03Z
   Vendor: Al Ittihad Club - نادي الاتحاد
   Product Type: ميداليات مفاتيح
   Availability: Available
@@ -1073,14 +1022,14 @@
   Image: https://cdn.shopify.com/s/files/1/0678/0597/0615/files/image_12.jpg?v=1782456819
   Price: ‏7.00 ر.س.‏ SAR
 - [ميدالية مفاتيح بشعار الاتحاد ذهبي | المتجر الرسمي](https://shop.ittihadclub.sa/products/ميدالية-مفاتيح-بشعار-الاتحاد-ذهبي): ميدالية مفاتيح رسمية بشعار نادي الاتحاد بتصميم ذهبي فاخر. هدية صغيرة مثالية. اطلبها الآن.
-  Updated: 2026-11-24T15:57:59Z
+  Updated: 2026-12-09T11:49:17Z
   Vendor: Al Ittihad Club - نادي الاتحاد
   Product Type: ميداليات مفاتيح
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0678/0597/0615/files/10.jpg?v=1782456479
   Price: ‏9.00 ر.س.‏ SAR
 - [ميدالية مفاتيح بشعار الاتحاد فضي | المتجر الرسمي](https://shop.ittihadclub.sa/products/ميدالية-مفاتيح-بشعار-الاتحاد-فضي): ميدالية مفاتيح رسمية بشعار نادي الاتحاد بتصميم فضي أنيق. هدية صغيرة مثالية. اطلبها الآن.
-  Updated: 2026-11-28T20:40:46Z
+  Updated: 2026-12-08T08:55:08Z
   Vendor: Al Ittihad Club - نادي الاتحاد
   Product Type: ميداليات مفاتيح
   Availability: Available
@@ -1108,14 +1057,14 @@
   Image: https://cdn.shopify.com/s/files/1/0678/0597/0615/files/26.jpg?v=1782456668
   Price: ‏7.00 ر.س.‏ SAR
 - [ميدالية مفاتيح الشعار الكلاسيكي فضي | المتجر الرسمي](https://shop.ittihadclub.sa/products/ميدالية-مفاتيح-الشعار-الكلاسيكي-فضي): ميدالية مفاتيح رسمية بالشعار الكلاسيكي لنادي الاتحاد بتصميم فضي. هدية صغيرة مثالية. اطلبها الآن.
-  Updated: 2026-11-30T04:16:35Z
+  Updated: 2026-12-09T11:49:17Z
   Vendor: Al Ittihad Club - نادي الاتحاد
   Product Type: ميداليات مفاتيح
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0678/0597/0615/files/image_8.jpg?v=1782456246
   Price: ‏7.00 ر.س.‏ SAR
 - [دبوس الشعار الكلاسيكي نحاسي | المتجر الرسمي](https://shop.ittihadclub.sa/products/دبوس-الشعار-الكلاسيكي-نحاسي): دبوس الشعار الكلاسيكي لنادي الاتحاد بتصميم نحاسي أصيل. هدية مثالية لمحبي الاتحاد. اطلبه الآن.
-  Updated: 2026-11-26T15:25:35Z
+  Updated: 2026-12-13T00:18:07Z
   Vendor: Al Ittihad Club - نادي الاتحاد
   Product Type: دبابيس
   Availability: Available
@@ -1143,7 +1092,7 @@
   Image: https://cdn.shopify.com/s/files/1/0678/0597/0615/files/image_bf545407-bd5e-4180-a188-b253295c58f1.jpg?v=1782455752
   Price: ‏7.00 ر.س.‏ SAR
 - [قميص فليم الاتحاد رجالي 2025 | المتجر الرسمي](https://shop.ittihadclub.sa/products/قميص-فليم-الاتحاد-رجالي-2025): قميص فليم الاتحاد الرسمي للرجال 2025 — طقم تدريب عصري بتصميم فاخر. مناسب للتدريب والاستخدام اليومي.
-  Updated: 2026-12-02T21:19:16Z
+  Updated: 2026-12-12T16:30:56Z
   Vendor: Al Ittihad Club - نادي الاتحاد
   Product Type: ملابس تدريب
   Availability: Available
@@ -1164,7 +1113,7 @@
     Availability: Not Available
     Price: ‏39.00 ر.س.‏ SAR
 - [جاكيت رياضي بشعار الدرع بلاك آوت | المتجر الرسمي](https://shop.ittihadclub.sa/products/جاكيت-رياضي-بشعار-الدرع-بلاك-آوت): جاكيت الاتحاد الرياضي بشعار الدرع إصدار بلاك آوت — تصميم حصري أسود فاخر.
-  Updated: 2026-12-04T14:17:05Z
+  Updated: 2026-12-13T19:07:13Z
   Vendor: Al Ittihad Club - نادي الاتحاد
   Product Type: جاكيتات
   Availability: Available
@@ -1188,7 +1137,7 @@
     Availability: Not Available
     Price: ‏114.50 ر.س.‏ SAR
 - [تيشيرت بشعار الدرع بلاك آوت | المتجر الرسمي](https://shop.ittihadclub.sa/products/تيشيرت-بشعار-الدرع-بلاك-آوت): تيشيرت الاتحاد الرسمي بشعار الدرع بلاك آوت — تصميم عصري أسود فاخر. من مجموعة الاتحاد الحصرية.
-  Updated: 2026-12-03T12:05:37Z
+  Updated: 2026-12-12T22:33:16Z
   Vendor: Al Ittihad Club - نادي الاتحاد
   Product Type: تيشيرتات
   Availability: Available
@@ -1212,7 +1161,7 @@
     Availability: Not Available
     Price: ‏49.50 ر.س.‏ SAR
 - [هودي الاتحاد الأساسي | المتجر الرسمي](https://shop.ittihadclub.sa/products/هودي-الاتحاد-أساسي): هودي الاتحاد الأساسي الرسمي — تصميم كلاسيكي دافئ ومريح للاستخدام اليومي. أصلي 100%.
-  Updated: 2026-12-04T11:50:06Z
+  Updated: 2026-12-12T17:12:09Z
   Vendor: Al Ittihad Club - نادي الاتحاد
   Product Type: هوديز
   Availability: Available
@@ -1260,7 +1209,7 @@
     Availability: Not Available
     Price: ‏49.50 ر.س.‏ SAR
 - [تيشيرت الاتحاد الأساسي | المتجر الرسمي](https://shop.ittihadclub.sa/products/تيشيرت-الاتحاد-أساسي): تيشيرت الاتحاد الرسمي الأساسي — تصميم كلاسيكي مريح للاستخدام اليومي. أصلي 100% من المتجر الرسمي.
-  Updated: 2026-11-28T23:15:25Z
+  Updated: 2026-12-08T08:55:07Z
   Vendor: Al Ittihad Club - نادي الاتحاد
   Product Type: تيشيرتات
   Availability: Available
@@ -1284,7 +1233,7 @@
     Availability: Not Available
     Price: ‏49.50 ر.س.‏ SAR
 - [تيشيرت الاتحاد الأساسي الكلاسيكي | المتجر الرسمي](https://shop.ittihadclub.sa/products/تيشيرت-الاتحاد-أساسي-1): تيشيرت الاتحاد الأساسي الرسمي — تصميم كلاسيكي مريح للاستخدام اليومي. أصلي 100%.
-  Updated: 2026-11-29T10:49:21Z
+  Updated: 2026-12-12T07:06:08Z
   Vendor: Al Ittihad Club - نادي الاتحاد
   Product Type: تيشيرتات
   Availability: Available
@@ -1322,7 +1271,7 @@
   Image: https://cdn.shopify.com/s/files/1/0678/0597/0615/files/Ittihad-Origen-Carbon-1_8e218120-ef3b-4e05-8a31-0a8095995ccf.png?v=1789480915
   Price: ‏999.00 ر.س.‏ SAR
 - [ساعة الاتحاد الأساسية | المتجر الرسمي](https://shop.ittihadclub.sa/products/ساعة-الاتحاد-الأساسية): ساعة الاتحاد الأساسية الرسمية — تصميم فاخر يجمع الدقة والهوية. هدية مثالية لكل محب للاتحاد.
-  Updated: 2026-10-23T12:01:18Z
+  Updated: 2026-12-08T08:55:05Z
   Vendor: Al Ittihad Club - نادي الاتحاد
   Product Type: ساعات
   Availability: Available
@@ -1336,7 +1285,7 @@
   Image: https://cdn.shopify.com/s/files/1/0678/0597/0615/files/Ittihad-OS-1.png?v=1789381239
   Price: ‏3,220.00 ر.س.‏ SAR
 - [قميص الاتحاد الأساسي 25/26 فئة اللاعبين بدون رعاة](https://shop.ittihadclub.sa/products/تيشيرت-الاتحاد-رجالي-أساسي-25-26-فئة-اللاعبين-بدون-رعاة): تيشيرت الاتحاد الرسمي رجالي أساسي 25/26 بدون رعاة فئة اللاعبين — تصميم نظيف وأنيق.
-  Updated: 2026-12-04T20:24:41Z
+  Updated: 2026-12-08T08:55:05Z
   Vendor: Nike
   Product Type: قمصان
   Availability: Available
@@ -1363,7 +1312,7 @@
     Availability: Not Available
     Price: ‏99.00 ر.س.‏ SAR
 - [قميص كرة السلة الاتحاد 25/26 فئة اللاعبين](https://shop.ittihadclub.sa/products/تشيرت-كرة-السلة-فئة-اللاعبين-25-26): اشترِ تشيرت نادي الاتحاد الرسمي لكرة السلة فئة اللاعبين موسم 25/26. خامة احترافية، تصميم أصيل، صُنع للأبطال.
-  Updated: 2026-11-27T10:28:25Z
+  Updated: 2026-12-08T08:55:05Z
   Vendor: Al Ittihad Club
   Product Type: قمصان
   Availability: Available
@@ -1424,7 +1373,7 @@
   Image: https://cdn.shopify.com/s/files/1/0678/0597/0615/files/WhatsAppImage2026-10-12at2.33.31PM.jpg?v=1791807863
   Price: ‏79.00 ر.س.‏ SAR
 - [كاب الاتحاد الكلاسيكي الأسود | المتجر الرسمي](https://shop.ittihadclub.sa/products/كاب-أصفر-بشعار-الدرع): كاب أصفر بشعار درع الاتحاد الرسمي. ONE SIZE يونيسكس. جودة عالية.
-  Updated: 2026-11-24T13:31:56Z
+  Updated: 2026-12-12T07:05:59Z
   Vendor: 19 Agency
   Product Type: قبعات
   Availability: Available
@@ -1454,7 +1403,7 @@
   Image: https://cdn.shopify.com/s/files/1/0678/0597/0615/files/20260621_121003234_iOS.png?v=1782476010
   Price: ‏79.00 ر.س.‏ SAR
 - [كاب أسود بشعار الدرع | المتجر الرسمي](https://shop.ittihadclub.sa/products/نادي-الشعب-كاب-أسود): كاب أسود The People's Club من نادي الاتحاد. ONE SIZE يونيسكس. جودة عالية.
-  Updated: 2026-11-30T22:01:46Z
+  Updated: 2026-12-08T08:55:04Z
   Vendor: 19 Agency
   Product Type: قبعات
   Availability: Available
@@ -1470,7 +1419,7 @@
 الجنس: يونيسكس
 
 الاتحاد. دائماً وأبداً.
-  Updated: 2026-11-24T02:32:29Z
+  Updated: 2026-12-13T08:31:16Z
   Vendor: 19 Agency
   Product Type: قبعات
   Availability: Available
@@ -1491,7 +1440,7 @@
   Image: https://cdn.shopify.com/s/files/1/0678/0597/0615/files/e730e31a5c213d1e9d37d8792dacad07.jpg?v=1782730098
   Price: ‏139.00 ر.س.‏ SAR
 - [كرة قدم الاتحاد أصفر مقاس ميني | المتجر الرسمي](https://shop.ittihadclub.sa/products/كرة-قدم-نادي-الاتحاد-أصفر-مقاس-ميني): اشترِ كرة قدم نادي الاتحاد الأصفر المصغرة الرسمية. هدية مثالية لمشجعي الاتحاد.
-  Updated: 2026-11-23T04:00:21Z
+  Updated: 2026-12-10T21:55:11Z
   Vendor: Line 6
   Product Type: إكسسوارات
   Availability: Available
@@ -1512,7 +1461,7 @@
   Image: https://cdn.shopify.com/s/files/1/0678/0597/0615/files/e56b737efda67bcf39b5d7ed5926dacd.jpg?v=1782730642
   Price: ‏179.00 ر.س.‏ SAR
 - [قميص ربان السفينة من الاتحاد | المتجر الرسمي](https://shop.ittihadclub.sa/products/qamis-rabban-al-safina-al-ittihad): تسوق قميص ربان السفينة من نادي الاتحاد بالألوان الأسود والأبيض والرمادي. جودة عالية، مقاسات XS–XXL. بضائع رسمية لنادي الاتحاد.
-  Updated: 2026-12-02T22:49:26Z
+  Updated: 2026-12-10T22:41:58Z
   Vendor: Hafiz
   Product Type: تيشيرتات
   Availability: Available
@@ -1520,77 +1469,77 @@
   - [Black / XS](https://shop.ittihadclub.sa/products/qamis-rabban-al-safina-al-ittihad?variant=48534972072119)
     Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/0678/0597/0615/files/Roban_Al-Safina_Black_Shirt_back.png?v=1789289732
-    Price: ‏119.00 ر.س.‏ SAR
+    Price: ‏149.00 ر.س.‏ SAR
   - [Black / S](https://shop.ittihadclub.sa/products/qamis-rabban-al-safina-al-ittihad?variant=48534972104887)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0678/0597/0615/files/Roban_Al-Safina_Black_Shirt_back.png?v=1789289732
-    Price: ‏119.00 ر.س.‏ SAR
+    Price: ‏149.00 ر.س.‏ SAR
   - [Black / M](https://shop.ittihadclub.sa/products/qamis-rabban-al-safina-al-ittihad?variant=48534972137655)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0678/0597/0615/files/Roban_Al-Safina_Black_Shirt_back.png?v=1789289732
-    Price: ‏119.00 ر.س.‏ SAR
+    Price: ‏149.00 ر.س.‏ SAR
   - [Black / L](https://shop.ittihadclub.sa/products/qamis-rabban-al-safina-al-ittihad?variant=48534972170423)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0678/0597/0615/files/Roban_Al-Safina_Black_Shirt_back.png?v=1789289732
-    Price: ‏119.00 ر.س.‏ SAR
+    Price: ‏149.00 ر.س.‏ SAR
   - [Black / XL](https://shop.ittihadclub.sa/products/qamis-rabban-al-safina-al-ittihad?variant=48534972203191)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0678/0597/0615/files/Roban_Al-Safina_Black_Shirt_back.png?v=1789289732
-    Price: ‏119.00 ر.س.‏ SAR
+    Price: ‏149.00 ر.س.‏ SAR
   - [Black / 2XL](https://shop.ittihadclub.sa/products/qamis-rabban-al-safina-al-ittihad?variant=48534972235959)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0678/0597/0615/files/Roban_Al-Safina_Black_Shirt_back.png?v=1789289732
-    Price: ‏119.00 ر.س.‏ SAR
+    Price: ‏149.00 ر.س.‏ SAR
   - [White / XS](https://shop.ittihadclub.sa/products/qamis-rabban-al-safina-al-ittihad?variant=48534972268727)
     Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/0678/0597/0615/files/Roban_Al-Safina_White_Shirt_back.png?v=1789289836
-    Price: ‏119.00 ر.س.‏ SAR
+    Price: ‏149.00 ر.س.‏ SAR
   - [White / S](https://shop.ittihadclub.sa/products/qamis-rabban-al-safina-al-ittihad?variant=48534972301495)
     Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/0678/0597/0615/files/Roban_Al-Safina_White_Shirt_back.png?v=1789289836
-    Price: ‏119.00 ر.س.‏ SAR
+    Price: ‏149.00 ر.س.‏ SAR
   - [White / M](https://shop.ittihadclub.sa/products/qamis-rabban-al-safina-al-ittihad?variant=48534972334263)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0678/0597/0615/files/Roban_Al-Safina_White_Shirt_back.png?v=1789289836
-    Price: ‏119.00 ر.س.‏ SAR
+    Price: ‏149.00 ر.س.‏ SAR
   - [White / L](https://shop.ittihadclub.sa/products/qamis-rabban-al-safina-al-ittihad?variant=48534972367031)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0678/0597/0615/files/Roban_Al-Safina_White_Shirt_back.png?v=1789289836
-    Price: ‏119.00 ر.س.‏ SAR
+    Price: ‏149.00 ر.س.‏ SAR
   - [White / XL](https://shop.ittihadclub.sa/products/qamis-rabban-al-safina-al-ittihad?variant=48534972399799)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0678/0597/0615/files/Roban_Al-Safina_White_Shirt_back.png?v=1789289836
-    Price: ‏119.00 ر.س.‏ SAR
+    Price: ‏149.00 ر.س.‏ SAR
   - [White / 2XL](https://shop.ittihadclub.sa/products/qamis-rabban-al-safina-al-ittihad?variant=48534972432567)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0678/0597/0615/files/Roban_Al-Safina_White_Shirt_back.png?v=1789289836
-    Price: ‏119.00 ر.س.‏ SAR
+    Price: ‏149.00 ر.س.‏ SAR
   - [Gray / XS](https://shop.ittihadclub.sa/products/qamis-rabban-al-safina-al-ittihad?variant=48534972465335)
     Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/0678/0597/0615/files/Roban_Al-Safina_Grey_Shirt_back.png?v=1789289784
-    Price: ‏119.00 ر.س.‏ SAR
+    Price: ‏149.00 ر.س.‏ SAR
   - [Gray / S](https://shop.ittihadclub.sa/products/qamis-rabban-al-safina-al-ittihad?variant=48534972498103)
     Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/0678/0597/0615/files/Roban_Al-Safina_Grey_Shirt_back.png?v=1789289784
-    Price: ‏119.00 ر.س.‏ SAR
+    Price: ‏149.00 ر.س.‏ SAR
   - [Gray / M](https://shop.ittihadclub.sa/products/qamis-rabban-al-safina-al-ittihad?variant=48534972530871)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0678/0597/0615/files/Roban_Al-Safina_Grey_Shirt_back.png?v=1789289784
-    Price: ‏119.00 ر.س.‏ SAR
+    Price: ‏149.00 ر.س.‏ SAR
   - [Gray / L](https://shop.ittihadclub.sa/products/qamis-rabban-al-safina-al-ittihad?variant=48534972563639)
     Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/0678/0597/0615/files/Roban_Al-Safina_Grey_Shirt_back.png?v=1789289784
-    Price: ‏119.00 ر.س.‏ SAR
+    Price: ‏149.00 ر.س.‏ SAR
   - [Gray / XL](https://shop.ittihadclub.sa/products/qamis-rabban-al-safina-al-ittihad?variant=48534972596407)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0678/0597/0615/files/Roban_Al-Safina_Grey_Shirt_back.png?v=1789289784
-    Price: ‏119.00 ر.س.‏ SAR
+    Price: ‏149.00 ر.س.‏ SAR
   - [Gray / 2XL](https://shop.ittihadclub.sa/products/qamis-rabban-al-safina-al-ittihad?variant=48534972629175)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0678/0597/0615/files/Roban_Al-Safina_Grey_Shirt_back.png?v=1789289784
-    Price: ‏119.00 ر.س.‏ SAR
+    Price: ‏149.00 ر.س.‏ SAR
 - [تيشيرت نصيدة بالسنارة أسود | المتجر الرسمي](https://shop.ittihadclub.sa/products/تيشيرت-نصيدة-بالسنارة-أسود-نادي-الاتحاد): تيشيرت صيد أسود من نادي الاتحاد، مناسب للرجال والنساء، قماش عالي الجودة مريح وخفيف. متوفر بمقاسات XS، S، M، L، XL، XXL. اطلب الآن!
-  Updated: 2026-11-29T12:28:03Z
+  Updated: 2026-12-10T22:41:18Z
   Vendor: Hafiz
   Product Type: تيشيرتات
   Availability: Available
@@ -1598,45 +1547,45 @@
   - [BLACK / XS](https://shop.ittihadclub.sa/products/تيشيرت-نصيدة-بالسنارة-أسود-نادي-الاتحاد?variant=48535245586615)
     Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/0678/0597/0615/files/Fishing_Black_T-shirt_back.png?v=1789291841
-    Price: ‏119.00 ر.س.‏ SAR
+    Price: ‏149.00 ر.س.‏ SAR
   - [BLACK / S](https://shop.ittihadclub.sa/products/تيشيرت-نصيدة-بالسنارة-أسود-نادي-الاتحاد?variant=48535245619383)
     Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/0678/0597/0615/files/Fishing_Black_T-shirt_back.png?v=1789291841
-    Price: ‏119.00 ر.س.‏ SAR
+    Price: ‏149.00 ر.س.‏ SAR
   - [BLACK / M](https://shop.ittihadclub.sa/products/تيشيرت-نصيدة-بالسنارة-أسود-نادي-الاتحاد?variant=48535245652151)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0678/0597/0615/files/Fishing_Black_T-shirt_back.png?v=1789291841
-    Price: ‏119.00 ر.س.‏ SAR
+    Price: ‏149.00 ر.س.‏ SAR
   - [BLACK / L](https://shop.ittihadclub.sa/products/تيشيرت-نصيدة-بالسنارة-أسود-نادي-الاتحاد?variant=48535245684919)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0678/0597/0615/files/Fishing_Black_T-shirt_back.png?v=1789291841
-    Price: ‏119.00 ر.س.‏ SAR
+    Price: ‏149.00 ر.س.‏ SAR
   - [BLACK / XL](https://shop.ittihadclub.sa/products/تيشيرت-نصيدة-بالسنارة-أسود-نادي-الاتحاد?variant=48535245717687)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0678/0597/0615/files/Fishing_Black_T-shirt_back.png?v=1789291841
-    Price: ‏119.00 ر.س.‏ SAR
+    Price: ‏149.00 ر.س.‏ SAR
   - [BLACK / XXL](https://shop.ittihadclub.sa/products/تيشيرت-نصيدة-بالسنارة-أسود-نادي-الاتحاد?variant=48535245750455)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0678/0597/0615/files/Fishing_Black_T-shirt_back.png?v=1789291841
-    Price: ‏119.00 ر.س.‏ SAR
+    Price: ‏149.00 ر.س.‏ SAR
   - [GRAY / XS](https://shop.ittihadclub.sa/products/تيشيرت-نصيدة-بالسنارة-أسود-نادي-الاتحاد?variant=48535245783223)
     Availability: Not Available
-    Price: ‏119.00 ر.س.‏ SAR
+    Price: ‏149.00 ر.س.‏ SAR
   - [GRAY / S](https://shop.ittihadclub.sa/products/تيشيرت-نصيدة-بالسنارة-أسود-نادي-الاتحاد?variant=48535245815991)
     Availability: Not Available
-    Price: ‏119.00 ر.س.‏ SAR
+    Price: ‏149.00 ر.س.‏ SAR
   - [GRAY / M](https://shop.ittihadclub.sa/products/تيشيرت-نصيدة-بالسنارة-أسود-نادي-الاتحاد?variant=48535245848759)
     Availability: Available
-    Price: ‏119.00 ر.س.‏ SAR
+    Price: ‏149.00 ر.س.‏ SAR
   - [GRAY / L](https://shop.ittihadclub.sa/products/تيشيرت-نصيدة-بالسنارة-أسود-نادي-الاتحاد?variant=48535245881527)
     Availability: Available
-    Price: ‏119.00 ر.س.‏ SAR
+    Price: ‏149.00 ر.س.‏ SAR
   - [GRAY / XL](https://shop.ittihadclub.sa/products/تيشيرت-نصيدة-بالسنارة-أسود-نادي-الاتحاد?variant=48535245914295)
     Availability: Available
-    Price: ‏119.00 ر.س.‏ SAR
+    Price: ‏149.00 ر.س.‏ SAR
   - [GRAY / XXL](https://shop.ittihadclub.sa/products/تيشيرت-نصيدة-بالسنارة-أسود-نادي-الاتحاد?variant=48535245947063)
     Availability: Available
-    Price: ‏119.00 ر.س.‏ SAR
+    Price: ‏149.00 ر.س.‏ SAR
 - [ربان السفينة شنطة توت باق | نادي الاتحاد](https://shop.ittihadclub.sa/products/ربان-السفينة-شنطة-توت-باق): شنطة توت باق من مجموعة ربان السفينة – نادي الاتحاد. مقاس موحد، مناسبة للجنسين، تصميم أنيق يعكس هوية النادي.
   Updated: 2026-11-20T22:13:26Z
   Vendor: Hafiz
@@ -1652,7 +1601,7 @@
     Image: https://cdn.shopify.com/s/files/1/0678/0597/0615/files/Roban_Al-Safina_Beige_Tote_Bag_a8b19d55-d4b9-4129-b240-21fc4370cd70.png?v=1789389556
     Price: ‏29.00 ر.س.‏ SAR
 - [تيشيرت الاتحاد تيفو آورا | المتجر الرسمي](https://shop.ittihadclub.sa/products/tishirt-al-ittihad-tifo-aura): تيشيرت تيفو آورا الحصري من نادي الاتحاد، للجنسين، بألوان أسود وأبيض ورمادي، مقاسات XS-XXL. SAR 99.
-  Updated: 2026-11-29T12:25:08Z
+  Updated: 2026-12-12T21:37:26Z
   Vendor: Hafiz
   Product Type: تيشيرتات
   Availability: Available
@@ -1660,58 +1609,58 @@
   - [Black / S](https://shop.ittihadclub.sa/products/tishirt-al-ittihad-tifo-aura?variant=48571853570231)
     Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/0678/0597/0615/files/Tifo_Aura_Black_Shirt_back.png?v=1789290869
-    Price: ‏119.00 ر.س.‏ SAR
+    Price: ‏149.00 ر.س.‏ SAR
   - [Black / M](https://shop.ittihadclub.sa/products/tishirt-al-ittihad-tifo-aura?variant=48571853602999)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0678/0597/0615/files/Tifo_Aura_Black_Shirt_back.png?v=1789290869
-    Price: ‏119.00 ر.س.‏ SAR
+    Price: ‏149.00 ر.س.‏ SAR
   - [Black / L](https://shop.ittihadclub.sa/products/tishirt-al-ittihad-tifo-aura?variant=48571853635767)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0678/0597/0615/files/Tifo_Aura_Black_Shirt_back.png?v=1789290869
-    Price: ‏119.00 ر.س.‏ SAR
+    Price: ‏149.00 ر.س.‏ SAR
   - [Black / XL](https://shop.ittihadclub.sa/products/tishirt-al-ittihad-tifo-aura?variant=48571853668535)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0678/0597/0615/files/Tifo_Aura_Black_Shirt_back.png?v=1789290869
-    Price: ‏119.00 ر.س.‏ SAR
+    Price: ‏149.00 ر.س.‏ SAR
   - [Black / 2XL](https://shop.ittihadclub.sa/products/tishirt-al-ittihad-tifo-aura?variant=48571853701303)
     Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/0678/0597/0615/files/Tifo_Aura_Black_Shirt_back.png?v=1789290869
-    Price: ‏119.00 ر.س.‏ SAR
+    Price: ‏149.00 ر.س.‏ SAR
   - [White / S](https://shop.ittihadclub.sa/products/tishirt-al-ittihad-tifo-aura?variant=48571853734071)
     Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/0678/0597/0615/files/Tifo_Aura_White_Shirt_back.png?v=1789290819
-    Price: ‏119.00 ر.س.‏ SAR
+    Price: ‏149.00 ر.س.‏ SAR
   - [White / M](https://shop.ittihadclub.sa/products/tishirt-al-ittihad-tifo-aura?variant=48571853766839)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0678/0597/0615/files/Tifo_Aura_White_Shirt_back.png?v=1789290819
-    Price: ‏119.00 ر.س.‏ SAR
+    Price: ‏149.00 ر.س.‏ SAR
   - [White / L](https://shop.ittihadclub.sa/products/tishirt-al-ittihad-tifo-aura?variant=48571853799607)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0678/0597/0615/files/Tifo_Aura_White_Shirt_back.png?v=1789290819
-    Price: ‏119.00 ر.س.‏ SAR
+    Price: ‏149.00 ر.س.‏ SAR
   - [White / XL](https://shop.ittihadclub.sa/products/tishirt-al-ittihad-tifo-aura?variant=48571853832375)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0678/0597/0615/files/Tifo_Aura_White_Shirt_back.png?v=1789290819
-    Price: ‏119.00 ر.س.‏ SAR
+    Price: ‏149.00 ر.س.‏ SAR
   - [White / 2XL](https://shop.ittihadclub.sa/products/tishirt-al-ittihad-tifo-aura?variant=48571853865143)
     Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/0678/0597/0615/files/Tifo_Aura_White_Shirt_back.png?v=1789290819
-    Price: ‏119.00 ر.س.‏ SAR
+    Price: ‏149.00 ر.س.‏ SAR
   - [Gray / S](https://shop.ittihadclub.sa/products/tishirt-al-ittihad-tifo-aura?variant=48571853897911)
     Availability: Not Available
-    Price: ‏119.00 ر.س.‏ SAR
+    Price: ‏149.00 ر.س.‏ SAR
   - [Gray / M](https://shop.ittihadclub.sa/products/tishirt-al-ittihad-tifo-aura?variant=48571853930679)
     Availability: Available
-    Price: ‏119.00 ر.س.‏ SAR
+    Price: ‏149.00 ر.س.‏ SAR
   - [Gray / L](https://shop.ittihadclub.sa/products/tishirt-al-ittihad-tifo-aura?variant=48571853963447)
     Availability: Available
-    Price: ‏119.00 ر.س.‏ SAR
+    Price: ‏149.00 ر.س.‏ SAR
   - [Gray / XL](https://shop.ittihadclub.sa/products/tishirt-al-ittihad-tifo-aura?variant=48571853996215)
     Availability: Not Available
-    Price: ‏119.00 ر.س.‏ SAR
+    Price: ‏149.00 ر.س.‏ SAR
   - [Gray / 2XL](https://shop.ittihadclub.sa/products/tishirt-al-ittihad-tifo-aura?variant=48571854028983)
     Availability: Not Available
-    Price: ‏119.00 ر.س.‏ SAR
+    Price: ‏149.00 ر.س.‏ SAR
 - [الاتحاد مغناطيس ربان السفينة أسود | المتجر الرسمي](https://shop.ittihadclub.sa/products/مغناطيس-ربان-السفينة-أسود): مغناطيس ربان السفينة الأسود - منتج رسمي من نادي الاتحاد، مناسب للجنسين، مقاس موحد. من تصميم Hafiz.
   Updated: 2026-12-02T17:12:47Z
   Vendor: Hafiz
@@ -1727,14 +1676,14 @@
   Image: https://cdn.shopify.com/s/files/1/0678/0597/0615/files/FishingKeychain.png?v=1789377909
   Price: ‏15.00 ر.س.‏ SAR
 - [الاتحاد كوب أبيض نصيده بالسنارة | المتجر الرسمي](https://shop.ittihadclub.sa/products/نصيدة-بالسناره-كوب-أبيض): كوب نصيدة بالسنارة أبيض - منتج رسمي من نادي الاتحاد، ألوان متعددة، مناسب للجنسين. من تصميم Hafiz.
-  Updated: 2026-12-03T19:03:16Z
+  Updated: 2026-12-08T08:55:04Z
   Vendor: Hafiz
   Product Type: إكسسوارات
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0678/0597/0615/files/FishingWhiteMug.png?v=1789377970
   Price: ‏25.00 ر.س.‏ SAR
 - [تيشيرت الاتحاد جمهورك الروح | المتجر الرسمي](https://shop.ittihadclub.sa/products/tishirt-al-ittihad-fans-spirit): تيشيرت جمهورك الروح الحصري من نادي الاتحاد، للجنسين، بألوان أسود وأبيض، مقاسات XS-XXL. SAR 99.
-  Updated: 2026-11-26T10:41:57Z
+  Updated: 2026-12-10T22:41:17Z
   Vendor: Hafiz
   Product Type: تيشيرتات
   Availability: Available
@@ -1742,75 +1691,75 @@
   - [Black / XS](https://shop.ittihadclub.sa/products/tishirt-al-ittihad-fans-spirit?variant=48573098623159)
     Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/0678/0597/0615/files/The_Fans_Spirit_Black_Shirt_back.png?v=1789290322
-    Price: ‏119.00 ر.س.‏ SAR
+    Price: ‏149.00 ر.س.‏ SAR
   - [Black / S](https://shop.ittihadclub.sa/products/tishirt-al-ittihad-fans-spirit?variant=48573098655927)
     Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/0678/0597/0615/files/The_Fans_Spirit_Black_Shirt_back.png?v=1789290322
-    Price: ‏119.00 ر.س.‏ SAR
+    Price: ‏149.00 ر.س.‏ SAR
   - [Black / M](https://shop.ittihadclub.sa/products/tishirt-al-ittihad-fans-spirit?variant=48573098688695)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0678/0597/0615/files/The_Fans_Spirit_Black_Shirt_back.png?v=1789290322
-    Price: ‏119.00 ر.س.‏ SAR
+    Price: ‏149.00 ر.س.‏ SAR
   - [Black / L](https://shop.ittihadclub.sa/products/tishirt-al-ittihad-fans-spirit?variant=48573098721463)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0678/0597/0615/files/The_Fans_Spirit_Black_Shirt_back.png?v=1789290322
-    Price: ‏119.00 ر.س.‏ SAR
+    Price: ‏149.00 ر.س.‏ SAR
   - [Black / XL](https://shop.ittihadclub.sa/products/tishirt-al-ittihad-fans-spirit?variant=48573098754231)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0678/0597/0615/files/The_Fans_Spirit_Black_Shirt_back.png?v=1789290322
-    Price: ‏119.00 ر.س.‏ SAR
+    Price: ‏149.00 ر.س.‏ SAR
   - [Black / 2XL](https://shop.ittihadclub.sa/products/tishirt-al-ittihad-fans-spirit?variant=48573098786999)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0678/0597/0615/files/The_Fans_Spirit_Black_Shirt_back.png?v=1789290322
-    Price: ‏119.00 ر.س.‏ SAR
+    Price: ‏149.00 ر.س.‏ SAR
   - [White / XS](https://shop.ittihadclub.sa/products/tishirt-al-ittihad-fans-spirit?variant=48573098819767)
     Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/0678/0597/0615/files/The_Fans_Spirit_White_shirt_back_1ad98c73-6fe5-480e-a021-649c240b7f47.png?v=1789290677
-    Price: ‏119.00 ر.س.‏ SAR
+    Price: ‏149.00 ر.س.‏ SAR
   - [White / S](https://shop.ittihadclub.sa/products/tishirt-al-ittihad-fans-spirit?variant=48573098852535)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0678/0597/0615/files/The_Fans_Spirit_White_shirt_back_1ad98c73-6fe5-480e-a021-649c240b7f47.png?v=1789290677
-    Price: ‏119.00 ر.س.‏ SAR
+    Price: ‏149.00 ر.س.‏ SAR
   - [White / M](https://shop.ittihadclub.sa/products/tishirt-al-ittihad-fans-spirit?variant=48573098885303)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0678/0597/0615/files/The_Fans_Spirit_White_shirt_back_1ad98c73-6fe5-480e-a021-649c240b7f47.png?v=1789290677
-    Price: ‏119.00 ر.س.‏ SAR
+    Price: ‏149.00 ر.س.‏ SAR
   - [White / L](https://shop.ittihadclub.sa/products/tishirt-al-ittihad-fans-spirit?variant=48573098918071)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0678/0597/0615/files/The_Fans_Spirit_White_shirt_back_1ad98c73-6fe5-480e-a021-649c240b7f47.png?v=1789290677
-    Price: ‏119.00 ر.س.‏ SAR
+    Price: ‏149.00 ر.س.‏ SAR
   - [White / XL](https://shop.ittihadclub.sa/products/tishirt-al-ittihad-fans-spirit?variant=48573098950839)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0678/0597/0615/files/The_Fans_Spirit_White_shirt_back_1ad98c73-6fe5-480e-a021-649c240b7f47.png?v=1789290677
-    Price: ‏119.00 ر.س.‏ SAR
+    Price: ‏149.00 ر.س.‏ SAR
   - [White / 2XL](https://shop.ittihadclub.sa/products/tishirt-al-ittihad-fans-spirit?variant=48573098983607)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0678/0597/0615/files/The_Fans_Spirit_White_shirt_back_1ad98c73-6fe5-480e-a021-649c240b7f47.png?v=1789290677
-    Price: ‏119.00 ر.س.‏ SAR
+    Price: ‏149.00 ر.س.‏ SAR
 - [تيشيرت الاتحاد شعار Itti متدرج الألوان | Gradient Logo Itti Shirt](https://shop.ittihadclub.sa/products/tishirt-al-ittihad-gradient-logo-itti): تيشيرت أسود حصري من نادي الاتحاد بشعار Itti متدرج الألوان، للجنسين، مقاسات XS-XXL. SAR 99.
-  Updated: 2026-12-03T14:44:55Z
+  Updated: 2026-12-10T22:41:17Z
   Vendor: Hafiz
   Product Type: تيشيرتات
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0678/0597/0615/files/GradientLogoIttiBlackShirtback.png?v=1789289481
   - [Black / XS](https://shop.ittihadclub.sa/products/tishirt-al-ittihad-gradient-logo-itti?variant=48574058397879)
     Availability: Not Available
-    Price: ‏119.00 ر.س.‏ SAR
+    Price: ‏149.00 ر.س.‏ SAR
   - [Black / S](https://shop.ittihadclub.sa/products/tishirt-al-ittihad-gradient-logo-itti?variant=48574058430647)
     Availability: Not Available
-    Price: ‏119.00 ر.س.‏ SAR
+    Price: ‏149.00 ر.س.‏ SAR
   - [Black / M](https://shop.ittihadclub.sa/products/tishirt-al-ittihad-gradient-logo-itti?variant=48574058463415)
     Availability: Available
-    Price: ‏119.00 ر.س.‏ SAR
+    Price: ‏149.00 ر.س.‏ SAR
   - [Black / L](https://shop.ittihadclub.sa/products/tishirt-al-ittihad-gradient-logo-itti?variant=48574058496183)
     Availability: Available
-    Price: ‏119.00 ر.س.‏ SAR
+    Price: ‏149.00 ر.س.‏ SAR
   - [Black / XL](https://shop.ittihadclub.sa/products/tishirt-al-ittihad-gradient-logo-itti?variant=48574058528951)
     Availability: Available
-    Price: ‏119.00 ر.س.‏ SAR
+    Price: ‏149.00 ر.س.‏ SAR
   - [Black / 2XL](https://shop.ittihadclub.sa/products/tishirt-al-ittihad-gradient-logo-itti?variant=48574058561719)
     Availability: Not Available
-    Price: ‏119.00 ر.س.‏ SAR
+    Price: ‏149.00 ر.س.‏ SAR
 - [الاتحاد زجاجة ماء روح الجمهور | المتجر الرسمي](https://shop.ittihadclub.sa/products/جمهورك-الروح-زجاجة-ماء): زجاجة ماء جمهورك الروح - منتج رسمي من نادي الاتحاد، لون أسود، مناسب للجنسين.
   Updated: 2026-11-12T08:04:38Z
   Vendor: Hafiz
@@ -1826,29 +1775,29 @@
   Image: https://cdn.shopify.com/s/files/1/0678/0597/0615/files/CactusWaterbottle_07a54fcb-0da5-45d7-9314-e4d828717d70.png?v=1789377849
   Price: ‏45.00 ر.س.‏ SAR
 - [تيشيرت الاتحاد اتحادي أسود | المتجر الرسمي](https://shop.ittihadclub.sa/products/tishirt-al-ittihad-ittihadi-black): تيشيرت اتحادي أسود حصري من نادي الاتحاد، للجنسين، مقاسات XS-XXL. SAR 99.
-  Updated: 2026-11-30T08:43:26Z
+  Updated: 2026-12-11T19:08:56Z
   Vendor: Hafiz
   Product Type: تيشيرتات
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0678/0597/0615/files/IttihadiBlackShirtback_2be6c4aa-f9f4-4897-9221-6f119b00e38e.png?v=1789476158
   - [Black / XS](https://shop.ittihadclub.sa/products/tishirt-al-ittihad-ittihadi-black?variant=48578443083959)
     Availability: Not Available
-    Price: ‏119.00 ر.س.‏ SAR
+    Price: ‏149.00 ر.س.‏ SAR
   - [Black / S](https://shop.ittihadclub.sa/products/tishirt-al-ittihad-ittihadi-black?variant=48578443116727)
     Availability: Not Available
-    Price: ‏119.00 ر.س.‏ SAR
+    Price: ‏149.00 ر.س.‏ SAR
   - [Black / M](https://shop.ittihadclub.sa/products/tishirt-al-ittihad-ittihadi-black?variant=48578443149495)
     Availability: Available
-    Price: ‏119.00 ر.س.‏ SAR
+    Price: ‏149.00 ر.س.‏ SAR
   - [Black / L](https://shop.ittihadclub.sa/products/tishirt-al-ittihad-ittihadi-black?variant=48578443182263)
     Availability: Available
-    Price: ‏119.00 ر.س.‏ SAR
+    Price: ‏149.00 ر.س.‏ SAR
   - [Black / XL](https://shop.ittihadclub.sa/products/tishirt-al-ittihad-ittihadi-black?variant=48578443215031)
     Availability: Available
-    Price: ‏119.00 ر.س.‏ SAR
+    Price: ‏149.00 ر.س.‏ SAR
   - [Black / 2XL](https://shop.ittihadclub.sa/products/tishirt-al-ittihad-ittihadi-black?variant=48578443247799)
     Availability: Not Available
-    Price: ‏119.00 ر.س.‏ SAR
+    Price: ‏149.00 ر.س.‏ SAR
 - [الاتحاد مفكرة تيفو آورا | المتجر الرسمي](https://shop.ittihadclub.sa/products/مفكرة-تيفو-آورا): مفكرة تيفو آورا - منتج رسمي من نادي الاتحاد، لون أسود، مناسب للجنسين.
   Updated: 2026-11-29T10:49:21Z
   Vendor: Hafiz
@@ -1864,28 +1813,28 @@
   Image: https://cdn.shopify.com/s/files/1/0678/0597/0615/files/GradientLogoIttiMagnet.png?v=1789378117
   Price: ‏12.00 ر.س.‏ SAR
 - [الاتحاد زجاجة ماء بشعار Itti متدرج الألوان | المتجر الرسمي](https://shop.ittihadclub.sa/products/شعار-itti-متدرج-الألوان-على-زجاجة-ماء): زجاجة ماء شعار Itti متدرج الألوان - منتج رسمي من نادي الاتحاد، لون أسود، مناسب للجنسين.
-  Updated: 2026-11-26T21:02:16Z
+  Updated: 2026-12-08T18:57:36Z
   Vendor: Hafiz
   Product Type: إكسسوارات
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0678/0597/0615/files/GradientLogoIttiWaterBottle.png?v=1789378230
   Price: ‏45.00 ر.س.‏ SAR
 - [الاتحاد ميدالية بشعار Itti متدرج الألوان | المتجر الرسمي](https://shop.ittihadclub.sa/products/شعار-itti-متدرج-الألوان-ميدالية): ميدالية شعار Itti متدرج الألوان - منتج رسمي من نادي الاتحاد، لون أسود.
-  Updated: 2026-12-04T08:14:47Z
+  Updated: 2026-12-08T08:55:03Z
   Vendor: Hafiz
   Product Type: إكسسوارات
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0678/0597/0615/files/GradientLogoIttikeychain.png?v=1789378063
   Price: ‏18.00 ر.س.‏ SAR
 - [الاتحاد كوب بشعار Itti متدرج الألوان | المتجر الرسمي](https://shop.ittihadclub.sa/products/شعار-itti-متدرج-الألوان-على-كوب): كوب شعار Itti متدرج الألوان - منتج رسمي من نادي الاتحاد، لون أسود.
-  Updated: 2026-11-29T23:34:47Z
+  Updated: 2026-12-06T17:36:47Z
   Vendor: Hafiz
   Product Type: إكسسوارات
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0678/0597/0615/files/GradientLogoIttiMug.png?v=1789378144
   Price: ‏29.00 ر.س.‏ SAR
 - [الاتحاد حقيبة قماشية سوداء اتحادي | المتجر الرسمي](https://shop.ittihadclub.sa/products/اتحادي-حقيبة-سوداء): حقيبة اتحادي السوداء - منتج رسمي من نادي الاتحاد، لون أسود، مناسب للجنسين.
-  Updated: 2026-12-03T18:59:36Z
+  Updated: 2026-12-08T05:45:12Z
   Vendor: Hafiz
   Product Type: إكسسوارات
   Availability: Available
@@ -1899,7 +1848,7 @@
   Image: https://cdn.shopify.com/s/files/1/0678/0597/0615/files/IttihadiBlackMagnet.png?v=1789378339
   Price: ‏12.00 ر.س.‏ SAR
 - [الاتحاد ميدالية بالخط الديواني | المتجر الرسمي](https://shop.ittihadclub.sa/products/ميدالية-الاتحاد-بخط-الدواني): ميدالية الاتحاد بخط الدواني - منتج رسمي من نادي الاتحاد، لون أسود.
-  Updated: 2026-12-03T14:44:56Z
+  Updated: 2026-12-11T20:37:56Z
   Vendor: Hafiz
   Product Type: إكسسوارات
   Availability: Available
@@ -1913,7 +1862,7 @@
   Image: https://cdn.shopify.com/s/files/1/0678/0597/0615/files/AlittihadDiwaniFontWaterBottle.png?v=1789377567
   Price: ‏45.00 ر.س.‏ SAR
 - [الاتحاد مغناطيس بالخط الديواني | المتجر الرسمي](https://shop.ittihadclub.sa/products/الاتحاد-بخط-الدواني-مغناطيس): مغناطيس الاتحاد بخط الدواني - منتج رسمي من نادي الاتحاد، لون أسود.
-  Updated: 2026-12-04T08:14:47Z
+  Updated: 2026-12-11T20:37:56Z
   Vendor: Hafiz
   Product Type: إكسسوارات
   Availability: Available
@@ -1927,7 +1876,7 @@
   Image: https://cdn.shopify.com/s/files/1/0678/0597/0615/files/ShieldCrestGraphicBlackNotebook.png?v=1789373571
   Price: ‏29.00 ر.س.‏ SAR
 - [الاتحاد زجاجة ماء سوداء بالشعار الكلاسيكي | المتجر الرسمي](https://shop.ittihadclub.sa/products/شعار-الاتحاد-الكلاسيكي-على-زجاجة-ماء): زجاجة ماء بشعار الاتحاد الكلاسيكي - منتج رسمي أنيق للاستخدام اليومي. مقاس موحد، مناسب للجميع.
-  Updated: 2026-12-05T10:06:15Z
+  Updated: 2026-12-12T07:06:06Z
   Vendor: Hafiz
   Product Type: إكسسوارات
   Availability: Available
@@ -1955,21 +1904,21 @@
   Image: https://cdn.shopify.com/s/files/1/0678/0597/0615/files/WavePosterGraphicMug__1.png?v=1789376655
   Price: ‏25.00 ر.س.‏ SAR
 - [الاتحاد ميدالية موقع النادي | المتجر الرسمي](https://shop.ittihadclub.sa/products/ميدالية-موقع-نادي-الاتحاد-جرافك): ميدالية مفاتيح بموقع نادي الاتحاد بتصميم جرافيكي - منتج رسمي أنيق. مقاس موحد، مناسب للجميع.
-  Updated: 2026-12-04T08:14:43Z
+  Updated: 2026-12-12T07:05:53Z
   Vendor: Hafiz
   Product Type: إكسسوارات
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0678/0597/0615/files/AlittihadClublocationGraphicKeychain.png?v=1789377182
   Price: ‏15.00 ر.س.‏ SAR
 - [الاتحاد مفكرة موقع النادي | المتجر الرسمي](https://shop.ittihadclub.sa/products/مفكرة-موقع-نادي-الاتحاد-جرافك): مفكرة بموقع نادي الاتحاد بتصميم جرافيكي - منتج رسمي أنيق. مقاس موحد، مناسب للجميع.
-  Updated: 2026-11-27T10:14:48Z
+  Updated: 2026-12-12T07:06:07Z
   Vendor: Hafiz
   Product Type: إكسسوارات
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0678/0597/0615/files/AlittihadClublocationGraphicNotebook.png?v=1789377294
   Price: ‏29.00 ر.س.‏ SAR
 - [Alittihad Club Location Graphic Mug | Al Ittihad Club](https://shop.ittihadclub.sa/products/كوب-موقع-نادي-الاتحاد-جرافك): كوب بموقع نادي الاتحاد بتصميم جرافيكي - منتج رسمي أنيق. مقاس موحد، مناسب للجميع.
-  Updated: 2026-12-04T08:14:45Z
+  Updated: 2026-12-12T07:06:04Z
   Vendor: Hafiz
   Product Type: إكسسوارات
   Availability: Available
@@ -1990,7 +1939,7 @@
   Image: https://cdn.shopify.com/s/files/1/0678/0597/0615/files/Al-ittihadClubGateBackpack.png?v=1789376887
   Price: ‏99.00 ر.س.‏ SAR
 - [كاب نادي الاتحاد EST.1927 أسود | المتجر الرسمي](https://shop.ittihadclub.sa/products/كاب-نادي-الاتحاد-est-1927-أسود): كاب نادي الاتحاد الرسمي إصدار EST.1927 باللون الأسود - منتج رسمي من متجر نادي الاتحاد.
-  Updated: 2026-11-29T21:40:26Z
+  Updated: 2026-12-11T04:50:26Z
   Vendor: 19 Agency
   Product Type: قبعات
   Availability: Available
@@ -2036,38 +1985,38 @@
   Image: https://cdn.shopify.com/s/files/1/0678/0597/0615/files/Image_3_56e4acdc-0f75-47fb-b2ce-adcd9f88ec24.jpg?v=1782378677
   Price: ‏79.00 ر.س.‏ SAR
 - [كاب Not Like Us الاتحاد | المتجر الرسمي](https://shop.ittihadclub.sa/products/not-like-us-black-cap): Stand out with the Not Like Us Black Cap by Al Ittihad. A bold statement piece for fans who know they're different. Shop now.
-  Updated: 2026-12-05T21:07:56Z
+  Updated: 2026-12-09T20:24:56Z
   Vendor: 19 Agency
   Product Type: قبعات
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0678/0597/0615/files/Image_ba14ce7e-d131-4835-ba11-599790eb242a.jpg?v=1789381263
   Price: ‏79.00 ر.س.‏ SAR
 - [تيشيرت تشكيلة فريق الاتحاد أسود | المتجر الرسمي](https://shop.ittihadclub.sa/products/alittihad-squad-formation-black-shirt): تشكيلة فريق الاتحاد تيشيرت أسود - Unisex بجودة عالية. متوفر بمقاسات XS حتى XXL. اطلب الآن من المتجر الرسمي لنادي الاتحاد.
-  Updated: 2026-12-05T15:55:27Z
+  Updated: 2026-12-10T22:43:49Z
   Vendor: Hafiz
   Product Type: تيشيرتات
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0678/0597/0615/files/AlittihadSquadFormationBlackShirt.png?v=1789289181
   - [XS](https://shop.ittihadclub.sa/products/alittihad-squad-formation-black-shirt?variant=48664647893175)
     Availability: Not Available
-    Price: ‏119.00 ر.س.‏ SAR
+    Price: ‏149.00 ر.س.‏ SAR
   - [S](https://shop.ittihadclub.sa/products/alittihad-squad-formation-black-shirt?variant=48664647925943)
     Availability: Not Available
-    Price: ‏119.00 ر.س.‏ SAR
+    Price: ‏149.00 ر.س.‏ SAR
   - [M](https://shop.ittihadclub.sa/products/alittihad-squad-formation-black-shirt?variant=48664647958711)
     Availability: Available
-    Price: ‏119.00 ر.س.‏ SAR
+    Price: ‏149.00 ر.س.‏ SAR
   - [L](https://shop.ittihadclub.sa/products/alittihad-squad-formation-black-shirt?variant=48664647991479)
     Availability: Available
-    Price: ‏119.00 ر.س.‏ SAR
+    Price: ‏149.00 ر.س.‏ SAR
   - [XL](https://shop.ittihadclub.sa/products/alittihad-squad-formation-black-shirt?variant=48664648024247)
     Availability: Available
-    Price: ‏119.00 ر.س.‏ SAR
+    Price: ‏149.00 ر.س.‏ SAR
   - [2XL](https://shop.ittihadclub.sa/products/alittihad-squad-formation-black-shirt?variant=48664648057015)
     Availability: Available
-    Price: ‏119.00 ر.س.‏ SAR
+    Price: ‏149.00 ر.س.‏ SAR
 - [تيشيرت أسود بشعار الدرع | المتجر الرسمي](https://shop.ittihadclub.sa/products/shield-crest-graphic-black-shirt): تيشيرت مطبوع بشعار درع الاتحاد الأيقوني باللون الأسود. تصميم Unisex بجودة عالية، متوفر بمقاسات XS حتى XXL. اطلب الآن.
-  Updated: 2026-12-05T10:50:06Z
+  Updated: 2026-12-10T22:43:49Z
   Vendor: Hafiz
   Product Type: تيشيرتات
   Availability: Available
@@ -2075,45 +2024,45 @@
   - [Black / S](https://shop.ittihadclub.sa/products/shield-crest-graphic-black-shirt?variant=48665191088311)
     Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/0678/0597/0615/files/Shield_Crest_Graphic_Black_Shirt.png?v=1789301200
-    Price: ‏119.00 ر.س.‏ SAR
+    Price: ‏149.00 ر.س.‏ SAR
   - [Black / M](https://shop.ittihadclub.sa/products/shield-crest-graphic-black-shirt?variant=48665191121079)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0678/0597/0615/files/Shield_Crest_Graphic_Black_Shirt.png?v=1789301200
-    Price: ‏119.00 ر.س.‏ SAR
+    Price: ‏149.00 ر.س.‏ SAR
   - [Black / L](https://shop.ittihadclub.sa/products/shield-crest-graphic-black-shirt?variant=48665191153847)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0678/0597/0615/files/Shield_Crest_Graphic_Black_Shirt.png?v=1789301200
-    Price: ‏119.00 ر.س.‏ SAR
+    Price: ‏149.00 ر.س.‏ SAR
   - [Black / XL](https://shop.ittihadclub.sa/products/shield-crest-graphic-black-shirt?variant=48665191186615)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0678/0597/0615/files/Shield_Crest_Graphic_Black_Shirt.png?v=1789301200
-    Price: ‏119.00 ر.س.‏ SAR
+    Price: ‏149.00 ر.س.‏ SAR
   - [Black / 2XL](https://shop.ittihadclub.sa/products/shield-crest-graphic-black-shirt?variant=48665191219383)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0678/0597/0615/files/Shield_Crest_Graphic_Black_Shirt.png?v=1789301200
-    Price: ‏119.00 ر.س.‏ SAR
+    Price: ‏149.00 ر.س.‏ SAR
   - [Beige / S](https://shop.ittihadclub.sa/products/shield-crest-graphic-black-shirt?variant=49172954939575)
     Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/0678/0597/0615/files/Shield_Crest_Graphic_Beige_Shirt.png?v=1789300609
-    Price: ‏119.00 ر.س.‏ SAR
+    Price: ‏149.00 ر.س.‏ SAR
   - [Beige / M](https://shop.ittihadclub.sa/products/shield-crest-graphic-black-shirt?variant=49172954972343)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0678/0597/0615/files/Shield_Crest_Graphic_Beige_Shirt.png?v=1789300609
-    Price: ‏119.00 ر.س.‏ SAR
+    Price: ‏149.00 ر.س.‏ SAR
   - [Beige / L](https://shop.ittihadclub.sa/products/shield-crest-graphic-black-shirt?variant=49172955005111)
     Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/0678/0597/0615/files/Shield_Crest_Graphic_Beige_Shirt.png?v=1789300609
-    Price: ‏119.00 ر.س.‏ SAR
+    Price: ‏149.00 ر.س.‏ SAR
   - [Beige / XL](https://shop.ittihadclub.sa/products/shield-crest-graphic-black-shirt?variant=49172955037879)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0678/0597/0615/files/Shield_Crest_Graphic_Beige_Shirt.png?v=1789300609
-    Price: ‏119.00 ر.س.‏ SAR
+    Price: ‏149.00 ر.س.‏ SAR
   - [Beige / 2XL](https://shop.ittihadclub.sa/products/shield-crest-graphic-black-shirt?variant=49172955070647)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0678/0597/0615/files/Shield_Crest_Graphic_Beige_Shirt.png?v=1789300609
-    Price: ‏119.00 ر.س.‏ SAR
+    Price: ‏149.00 ر.س.‏ SAR
 - [تيشيرت بشعار الاتحاد الكلاسيكي | المتجر الرسمي](https://shop.ittihadclub.sa/products/retro-abstract-logo-black-shirt): تيشيرت أسود بشعار الاتحاد الكلاسيكي - Unisex بجودة عالية. متوفر بمقاسات XS حتى XXL. اطلب الآن من المتجر الرسمي لنادي الاتحاد.
-  Updated: 2026-11-29T12:28:05Z
+  Updated: 2026-12-10T22:43:49Z
   Vendor: Hafiz
   Product Type: تيشيرتات
   Availability: Available
@@ -2121,53 +2070,53 @@
   - [Black / XS](https://shop.ittihadclub.sa/products/retro-abstract-logo-black-shirt?variant=48665957040311)
     Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/0678/0597/0615/files/Retro_Abstract_Logo_Black_Shirt_back_36b474dd-ae28-45ff-b062-01b40026ca85.png?v=1789386838
-    Price: ‏119.00 ر.س.‏ SAR
+    Price: ‏149.00 ر.س.‏ SAR
   - [Black / S](https://shop.ittihadclub.sa/products/retro-abstract-logo-black-shirt?variant=48665957073079)
     Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/0678/0597/0615/files/Retro_Abstract_Logo_Black_Shirt_back_36b474dd-ae28-45ff-b062-01b40026ca85.png?v=1789386838
-    Price: ‏119.00 ر.س.‏ SAR
+    Price: ‏149.00 ر.س.‏ SAR
   - [Black / M](https://shop.ittihadclub.sa/products/retro-abstract-logo-black-shirt?variant=48665957105847)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0678/0597/0615/files/Retro_Abstract_Logo_Black_Shirt_back_36b474dd-ae28-45ff-b062-01b40026ca85.png?v=1789386838
-    Price: ‏119.00 ر.س.‏ SAR
+    Price: ‏149.00 ر.س.‏ SAR
   - [Black / L](https://shop.ittihadclub.sa/products/retro-abstract-logo-black-shirt?variant=48665957138615)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0678/0597/0615/files/Retro_Abstract_Logo_Black_Shirt_back_36b474dd-ae28-45ff-b062-01b40026ca85.png?v=1789386838
-    Price: ‏119.00 ر.س.‏ SAR
+    Price: ‏149.00 ر.س.‏ SAR
   - [Black / XL](https://shop.ittihadclub.sa/products/retro-abstract-logo-black-shirt?variant=48665957171383)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0678/0597/0615/files/Retro_Abstract_Logo_Black_Shirt_back_36b474dd-ae28-45ff-b062-01b40026ca85.png?v=1789386838
-    Price: ‏119.00 ر.س.‏ SAR
+    Price: ‏149.00 ر.س.‏ SAR
   - [Black / 2XL](https://shop.ittihadclub.sa/products/retro-abstract-logo-black-shirt?variant=48665957204151)
     Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/0678/0597/0615/files/Retro_Abstract_Logo_Black_Shirt_back_36b474dd-ae28-45ff-b062-01b40026ca85.png?v=1789386838
-    Price: ‏119.00 ر.س.‏ SAR
+    Price: ‏149.00 ر.س.‏ SAR
   - [Beige / XS](https://shop.ittihadclub.sa/products/retro-abstract-logo-black-shirt?variant=49173623013559)
     Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/0678/0597/0615/files/Retro_Abstract_Logo_baige_Shirt_back_e96d15eb-23fc-4864-9b8a-d5db47e1e105.png?v=1789386826
-    Price: ‏119.00 ر.س.‏ SAR
+    Price: ‏149.00 ر.س.‏ SAR
   - [Beige / S](https://shop.ittihadclub.sa/products/retro-abstract-logo-black-shirt?variant=49173623046327)
     Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/0678/0597/0615/files/Retro_Abstract_Logo_baige_Shirt_back_e96d15eb-23fc-4864-9b8a-d5db47e1e105.png?v=1789386826
-    Price: ‏119.00 ر.س.‏ SAR
+    Price: ‏149.00 ر.س.‏ SAR
   - [Beige / M](https://shop.ittihadclub.sa/products/retro-abstract-logo-black-shirt?variant=49173623079095)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0678/0597/0615/files/Retro_Abstract_Logo_baige_Shirt_back_e96d15eb-23fc-4864-9b8a-d5db47e1e105.png?v=1789386826
-    Price: ‏119.00 ر.س.‏ SAR
+    Price: ‏149.00 ر.س.‏ SAR
   - [Beige / L](https://shop.ittihadclub.sa/products/retro-abstract-logo-black-shirt?variant=49173623111863)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0678/0597/0615/files/Retro_Abstract_Logo_baige_Shirt_back_e96d15eb-23fc-4864-9b8a-d5db47e1e105.png?v=1789386826
-    Price: ‏119.00 ر.س.‏ SAR
+    Price: ‏149.00 ر.س.‏ SAR
   - [Beige / XL](https://shop.ittihadclub.sa/products/retro-abstract-logo-black-shirt?variant=49173623144631)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0678/0597/0615/files/Retro_Abstract_Logo_baige_Shirt_back_e96d15eb-23fc-4864-9b8a-d5db47e1e105.png?v=1789386826
-    Price: ‏119.00 ر.س.‏ SAR
+    Price: ‏149.00 ر.س.‏ SAR
   - [Beige / 2XL](https://shop.ittihadclub.sa/products/retro-abstract-logo-black-shirt?variant=49173623177399)
     Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/0678/0597/0615/files/Retro_Abstract_Logo_baige_Shirt_back_e96d15eb-23fc-4864-9b8a-d5db47e1e105.png?v=1789386826
-    Price: ‏119.00 ر.س.‏ SAR
+    Price: ‏149.00 ر.س.‏ SAR
 - [تيشيرت الشعار الكلاسيكي بخط كوفي أسود | المتجر الرسمي](https://shop.ittihadclub.sa/products/retro-logo-kufi-font-black-shirt): تيشيرت أسود بشعار كلاسيكي وخط كوفي من نادي الاتحاد - Unisex بجودة عالية. متوفر بمقاسات XS حتى XXL.
-  Updated: 2026-11-30T16:23:56Z
+  Updated: 2026-12-10T22:43:50Z
   Vendor: Hafiz
   Product Type: تيشيرتات
   Availability: Available
@@ -2175,53 +2124,53 @@
   - [Black / XS](https://shop.ittihadclub.sa/products/retro-logo-kufi-font-black-shirt?variant=48666739376311)
     Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/0678/0597/0615/files/Retro_logo_with_Kufi_font_Black_back.png?v=1789303032
-    Price: ‏119.00 ر.س.‏ SAR
+    Price: ‏149.00 ر.س.‏ SAR
   - [Black / S](https://shop.ittihadclub.sa/products/retro-logo-kufi-font-black-shirt?variant=48666739409079)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0678/0597/0615/files/Retro_logo_with_Kufi_font_Black_back.png?v=1789303032
-    Price: ‏119.00 ر.س.‏ SAR
+    Price: ‏149.00 ر.س.‏ SAR
   - [Black / M](https://shop.ittihadclub.sa/products/retro-logo-kufi-font-black-shirt?variant=48666739441847)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0678/0597/0615/files/Retro_logo_with_Kufi_font_Black_back.png?v=1789303032
-    Price: ‏119.00 ر.س.‏ SAR
+    Price: ‏149.00 ر.س.‏ SAR
   - [Black / L](https://shop.ittihadclub.sa/products/retro-logo-kufi-font-black-shirt?variant=48666739474615)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0678/0597/0615/files/Retro_logo_with_Kufi_font_Black_back.png?v=1789303032
-    Price: ‏119.00 ر.س.‏ SAR
+    Price: ‏149.00 ر.س.‏ SAR
   - [Black / XL](https://shop.ittihadclub.sa/products/retro-logo-kufi-font-black-shirt?variant=48666739507383)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0678/0597/0615/files/Retro_logo_with_Kufi_font_Black_back.png?v=1789303032
-    Price: ‏119.00 ر.س.‏ SAR
+    Price: ‏149.00 ر.س.‏ SAR
   - [Black / 2XL](https://shop.ittihadclub.sa/products/retro-logo-kufi-font-black-shirt?variant=48666739540151)
     Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/0678/0597/0615/files/Retro_logo_with_Kufi_font_Black_back.png?v=1789303032
-    Price: ‏119.00 ر.س.‏ SAR
+    Price: ‏149.00 ر.س.‏ SAR
   - [White / XS](https://shop.ittihadclub.sa/products/retro-logo-kufi-font-black-shirt?variant=49174246785207)
     Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/0678/0597/0615/files/Retro_logo_with_Kufi_font_White_Shirt_back.png?v=1789303020
-    Price: ‏119.00 ر.س.‏ SAR
+    Price: ‏149.00 ر.س.‏ SAR
   - [White / S](https://shop.ittihadclub.sa/products/retro-logo-kufi-font-black-shirt?variant=49174246817975)
     Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/0678/0597/0615/files/Retro_logo_with_Kufi_font_White_Shirt_back.png?v=1789303020
-    Price: ‏119.00 ر.س.‏ SAR
+    Price: ‏149.00 ر.س.‏ SAR
   - [White / M](https://shop.ittihadclub.sa/products/retro-logo-kufi-font-black-shirt?variant=49174246850743)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0678/0597/0615/files/Retro_logo_with_Kufi_font_White_Shirt_back.png?v=1789303020
-    Price: ‏119.00 ر.س.‏ SAR
+    Price: ‏149.00 ر.س.‏ SAR
   - [White / L](https://shop.ittihadclub.sa/products/retro-logo-kufi-font-black-shirt?variant=49174246883511)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0678/0597/0615/files/Retro_logo_with_Kufi_font_White_Shirt_back.png?v=1789303020
-    Price: ‏119.00 ر.س.‏ SAR
+    Price: ‏149.00 ر.س.‏ SAR
   - [White / XL](https://shop.ittihadclub.sa/products/retro-logo-kufi-font-black-shirt?variant=49174246916279)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0678/0597/0615/files/Retro_logo_with_Kufi_font_White_Shirt_back.png?v=1789303020
-    Price: ‏119.00 ر.س.‏ SAR
+    Price: ‏149.00 ر.س.‏ SAR
   - [White / 2XL](https://shop.ittihadclub.sa/products/retro-logo-kufi-font-black-shirt?variant=49174246949047)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0678/0597/0615/files/Retro_logo_with_Kufi_font_White_Shirt_back.png?v=1789303020
-    Price: ‏119.00 ر.س.‏ SAR
+    Price: ‏149.00 ر.س.‏ SAR
 - [تيشيرت اتي ياموج البحر | المتجر الرسمي](https://shop.ittihadclub.sa/products/wave-poster-graphic-black-shirt): تيشيرت أسود بتصميم ملصق الموجة من نادي الاتحاد - Unisex بجودة عالية. متوفر بمقاسات XS حتى XXL.
-  Updated: 2026-11-29T15:21:18Z
+  Updated: 2026-12-11T19:08:47Z
   Vendor: Hafiz
   Product Type: تيشيرتات
   Availability: Available
@@ -2229,534 +2178,534 @@
   - [Black / S](https://shop.ittihadclub.sa/products/wave-poster-graphic-black-shirt?variant=48667768062135)
     Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/0678/0597/0615/files/Wave_Poster_Graphic_Black_Shirt_back.png?v=1789291431
-    Price: ‏119.00 ر.س.‏ SAR
+    Price: ‏149.00 ر.س.‏ SAR
   - [Black / M](https://shop.ittihadclub.sa/products/wave-poster-graphic-black-shirt?variant=48667768094903)
     Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/0678/0597/0615/files/Wave_Poster_Graphic_Black_Shirt_back.png?v=1789291431
-    Price: ‏119.00 ر.س.‏ SAR
+    Price: ‏149.00 ر.س.‏ SAR
   - [Black / L](https://shop.ittihadclub.sa/products/wave-poster-graphic-black-shirt?variant=48667768127671)
     Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/0678/0597/0615/files/Wave_Poster_Graphic_Black_Shirt_back.png?v=1789291431
-    Price: ‏119.00 ر.س.‏ SAR
+    Price: ‏149.00 ر.س.‏ SAR
   - [Black / XL](https://shop.ittihadclub.sa/products/wave-poster-graphic-black-shirt?variant=48667768160439)
     Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/0678/0597/0615/files/Wave_Poster_Graphic_Black_Shirt_back.png?v=1789291431
-    Price: ‏119.00 ر.س.‏ SAR
+    Price: ‏149.00 ر.س.‏ SAR
   - [Black / 2XL](https://shop.ittihadclub.sa/products/wave-poster-graphic-black-shirt?variant=48667768193207)
     Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/0678/0597/0615/files/Wave_Poster_Graphic_Black_Shirt_back.png?v=1789291431
-    Price: ‏119.00 ر.س.‏ SAR
+    Price: ‏149.00 ر.س.‏ SAR
   - [Brown / S](https://shop.ittihadclub.sa/products/wave-poster-graphic-black-shirt?variant=49172269367479)
     Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/0678/0597/0615/files/WhatsApp_Image_2026-09-12_at_1.33.06_AM.jpg?v=1789283116
-    Price: ‏119.00 ر.س.‏ SAR
+    Price: ‏149.00 ر.س.‏ SAR
   - [Brown / M](https://shop.ittihadclub.sa/products/wave-poster-graphic-black-shirt?variant=49172269400247)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0678/0597/0615/files/WhatsApp_Image_2026-09-12_at_1.33.06_AM.jpg?v=1789283116
-    Price: ‏119.00 ر.س.‏ SAR
+    Price: ‏149.00 ر.س.‏ SAR
   - [Brown / L](https://shop.ittihadclub.sa/products/wave-poster-graphic-black-shirt?variant=49172269433015)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0678/0597/0615/files/WhatsApp_Image_2026-09-12_at_1.33.06_AM.jpg?v=1789283116
-    Price: ‏119.00 ر.س.‏ SAR
+    Price: ‏149.00 ر.س.‏ SAR
   - [Brown / XL](https://shop.ittihadclub.sa/products/wave-poster-graphic-black-shirt?variant=49172269465783)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0678/0597/0615/files/WhatsApp_Image_2026-09-12_at_1.33.06_AM.jpg?v=1789283116
-    Price: ‏119.00 ر.س.‏ SAR
+    Price: ‏149.00 ر.س.‏ SAR
   - [Brown / 2XL](https://shop.ittihadclub.sa/products/wave-poster-graphic-black-shirt?variant=49172269498551)
     Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/0678/0597/0615/files/WhatsApp_Image_2026-09-12_at_1.33.06_AM.jpg?v=1789283116
-    Price: ‏119.00 ر.س.‏ SAR
+    Price: ‏149.00 ر.س.‏ SAR
 - [تيشيرت أطفال نمور آسيا أسود | المتجر الرسمي](https://shop.ittihadclub.sa/products/asia-tigers-black-kids-shirt): تيشيرت أطفال أسود بتصميم نمور آسيا من نادي الاتحاد. متوفر بمقاسات XS حتى XXL.
-  Updated: 2026-11-29T10:46:57Z
+  Updated: 2026-12-10T22:38:01Z
   Vendor: Hafiz
   Product Type: تيشيرتات
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0678/0597/0615/files/AisaTigersBlackKidsShirt.jpg?v=1789287966
   - [XS](https://shop.ittihadclub.sa/products/asia-tigers-black-kids-shirt?variant=48668549120183)
     Availability: Not Available
-    Price: ‏103.00 ر.س.‏ SAR
+    Price: ‏129.00 ر.س.‏ SAR
   - [S](https://shop.ittihadclub.sa/products/asia-tigers-black-kids-shirt?variant=48668549152951)
     Availability: Not Available
-    Price: ‏103.00 ر.س.‏ SAR
+    Price: ‏129.00 ر.س.‏ SAR
   - [M](https://shop.ittihadclub.sa/products/asia-tigers-black-kids-shirt?variant=48668549185719)
     Availability: Available
-    Price: ‏103.00 ر.س.‏ SAR
+    Price: ‏129.00 ر.س.‏ SAR
   - [L](https://shop.ittihadclub.sa/products/asia-tigers-black-kids-shirt?variant=48668549218487)
     Availability: Available
-    Price: ‏103.00 ر.س.‏ SAR
+    Price: ‏129.00 ر.س.‏ SAR
   - [XL](https://shop.ittihadclub.sa/products/asia-tigers-black-kids-shirt?variant=48668549251255)
     Availability: Not Available
-    Price: ‏103.00 ر.س.‏ SAR
+    Price: ‏129.00 ر.س.‏ SAR
   - [2XL](https://shop.ittihadclub.sa/products/asia-tigers-black-kids-shirt?variant=48668549284023)
     Availability: Not Available
-    Price: ‏103.00 ر.س.‏ SAR
+    Price: ‏129.00 ر.س.‏ SAR
 - [هودي تيفو آورا أسود | المتجر الرسمي](https://shop.ittihadclub.sa/products/tifo-aura-black-hoodie): هودي تيفو آورا باللونين الأسود والأصفر من نادي الاتحاد - Unisex بجودة عالية. متوفر بمقاسات XS حتى XXL.
-  Updated: 2026-11-28T18:50:36Z
+  Updated: 2026-12-11T18:40:35Z
   Vendor: Hafiz
   Product Type: هوديز
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0678/0597/0615/files/TifoAuraBlackHoodiefront.png?v=1789289117
   - [XS](https://shop.ittihadclub.sa/products/tifo-aura-black-hoodie?variant=48669253107895)
     Availability: Not Available
-    Price: ‏183.00 ر.س.‏ SAR
+    Price: ‏229.00 ر.س.‏ SAR
   - [S](https://shop.ittihadclub.sa/products/tifo-aura-black-hoodie?variant=48669253140663)
     Availability: Not Available
-    Price: ‏183.00 ر.س.‏ SAR
+    Price: ‏229.00 ر.س.‏ SAR
   - [M](https://shop.ittihadclub.sa/products/tifo-aura-black-hoodie?variant=48669253173431)
     Availability: Available
-    Price: ‏183.00 ر.س.‏ SAR
+    Price: ‏229.00 ر.س.‏ SAR
   - [L](https://shop.ittihadclub.sa/products/tifo-aura-black-hoodie?variant=48669253206199)
     Availability: Available
-    Price: ‏183.00 ر.س.‏ SAR
+    Price: ‏229.00 ر.س.‏ SAR
   - [XL](https://shop.ittihadclub.sa/products/tifo-aura-black-hoodie?variant=48669253238967)
     Availability: Available
-    Price: ‏183.00 ر.س.‏ SAR
+    Price: ‏229.00 ر.س.‏ SAR
   - [2XL](https://shop.ittihadclub.sa/products/tifo-aura-black-hoodie?variant=48669253271735)
     Availability: Available
-    Price: ‏183.00 ر.س.‏ SAR
+    Price: ‏229.00 ر.س.‏ SAR
 - [هودي أسود بشعار Itti متدرج الألوان | المتجر الرسمي](https://shop.ittihadclub.sa/products/gradient-logo-itti-black-hoodie): هودي أسود بشعار Itti متدرج الألوان من نادي الاتحاد - Unisex بجودة عالية. متوفر بمقاسات XS حتى XXL.
-  Updated: 2026-12-05T15:55:21Z
+  Updated: 2026-12-12T23:29:06Z
   Vendor: Hafiz
   Product Type: هوديز
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0678/0597/0615/files/GRADIENTITTIHoodieback_302bdeb1-d086-4cf5-bb1a-070e2893a9e9.png?v=1789294862
   - [XS](https://shop.ittihadclub.sa/products/gradient-logo-itti-black-hoodie?variant=48669694689463)
     Availability: Not Available
-    Price: ‏183.00 ر.س.‏ SAR
+    Price: ‏229.00 ر.س.‏ SAR
   - [S](https://shop.ittihadclub.sa/products/gradient-logo-itti-black-hoodie?variant=48669694722231)
     Availability: Not Available
-    Price: ‏183.00 ر.س.‏ SAR
+    Price: ‏229.00 ر.س.‏ SAR
   - [M](https://shop.ittihadclub.sa/products/gradient-logo-itti-black-hoodie?variant=48669694754999)
     Availability: Available
-    Price: ‏183.00 ر.س.‏ SAR
+    Price: ‏229.00 ر.س.‏ SAR
   - [L](https://shop.ittihadclub.sa/products/gradient-logo-itti-black-hoodie?variant=48669694787767)
     Availability: Available
-    Price: ‏183.00 ر.س.‏ SAR
+    Price: ‏229.00 ر.س.‏ SAR
   - [XL](https://shop.ittihadclub.sa/products/gradient-logo-itti-black-hoodie?variant=48669694820535)
     Availability: Available
-    Price: ‏183.00 ر.س.‏ SAR
+    Price: ‏229.00 ر.س.‏ SAR
   - [2XL](https://shop.ittihadclub.sa/products/gradient-logo-itti-black-hoodie?variant=48669694853303)
     Availability: Available
-    Price: ‏183.00 ر.س.‏ SAR
+    Price: ‏229.00 ر.س.‏ SAR
 - [هودي تشكيلة فريق الاتحاد أسود | المتجر الرسمي](https://shop.ittihadclub.sa/products/alittihad-squad-formation-hoodie): هودي أسود بتصميم تشكيلة فريق الاتحاد من نادي الاتحاد - Unisex بجودة عالية. متوفر بمقاسات XS حتى XXL.
-  Updated: 2026-11-26T11:10:42Z
+  Updated: 2026-12-10T22:43:11Z
   Vendor: Hafiz
   Product Type: هوديز
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0678/0597/0615/files/AlittihadSquadFormationHoodiefront.png?v=1789289269
   - [XS](https://shop.ittihadclub.sa/products/alittihad-squad-formation-hoodie?variant=48670079221943)
     Availability: Not Available
-    Price: ‏183.00 ر.س.‏ SAR
+    Price: ‏229.00 ر.س.‏ SAR
   - [S](https://shop.ittihadclub.sa/products/alittihad-squad-formation-hoodie?variant=48670079254711)
     Availability: Not Available
-    Price: ‏183.00 ر.س.‏ SAR
+    Price: ‏229.00 ر.س.‏ SAR
   - [M](https://shop.ittihadclub.sa/products/alittihad-squad-formation-hoodie?variant=48670079287479)
     Availability: Available
-    Price: ‏183.00 ر.س.‏ SAR
+    Price: ‏229.00 ر.س.‏ SAR
   - [L](https://shop.ittihadclub.sa/products/alittihad-squad-formation-hoodie?variant=48670079320247)
     Availability: Available
-    Price: ‏183.00 ر.س.‏ SAR
+    Price: ‏229.00 ر.س.‏ SAR
   - [XL](https://shop.ittihadclub.sa/products/alittihad-squad-formation-hoodie?variant=48670079353015)
     Availability: Available
-    Price: ‏183.00 ر.س.‏ SAR
+    Price: ‏229.00 ر.س.‏ SAR
   - [2XL](https://shop.ittihadclub.sa/products/alittihad-squad-formation-hoodie?variant=48670079385783)
     Availability: Available
-    Price: ‏183.00 ر.س.‏ SAR
+    Price: ‏229.00 ر.س.‏ SAR
 - [هودي أسود بشعار الدرع | المتجر الرسمي](https://shop.ittihadclub.sa/products/shield-crest-graphic-black-hoodie): هودي أسود بشعار الدرع من نادي الاتحاد - Unisex بجودة عالية. متوفر بمقاسات XS حتى XXL.
-  Updated: 2026-11-30T07:37:05Z
+  Updated: 2026-12-10T22:43:12Z
   Vendor: Hafiz
   Product Type: هوديز
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0678/0597/0615/files/ShieldCrestGraphicBlackHoodiefront.png?v=1789289971
   - [XS](https://shop.ittihadclub.sa/products/shield-crest-graphic-black-hoodie?variant=48671224463543)
     Availability: Not Available
-    Price: ‏183.00 ر.س.‏ SAR
+    Price: ‏229.00 ر.س.‏ SAR
   - [S](https://shop.ittihadclub.sa/products/shield-crest-graphic-black-hoodie?variant=48671224496311)
     Availability: Not Available
-    Price: ‏183.00 ر.س.‏ SAR
+    Price: ‏229.00 ر.س.‏ SAR
   - [M](https://shop.ittihadclub.sa/products/shield-crest-graphic-black-hoodie?variant=48671224529079)
     Availability: Available
-    Price: ‏183.00 ر.س.‏ SAR
+    Price: ‏229.00 ر.س.‏ SAR
   - [L](https://shop.ittihadclub.sa/products/shield-crest-graphic-black-hoodie?variant=48671224561847)
     Availability: Available
-    Price: ‏183.00 ر.س.‏ SAR
+    Price: ‏229.00 ر.س.‏ SAR
   - [XL](https://shop.ittihadclub.sa/products/shield-crest-graphic-black-hoodie?variant=48671224594615)
     Availability: Available
-    Price: ‏183.00 ر.س.‏ SAR
+    Price: ‏229.00 ر.س.‏ SAR
   - [2XL](https://shop.ittihadclub.sa/products/shield-crest-graphic-black-hoodie?variant=48671224627383)
     Availability: Available
-    Price: ‏183.00 ر.س.‏ SAR
+    Price: ‏229.00 ر.س.‏ SAR
 - [هودي أسود بشعار الاتحاد الكلاسيكي | المتجر الرسمي](https://shop.ittihadclub.sa/products/retro-abstract-logo-black-hoodie): هودي أسود بشعار الاتحاد الكلاسيكي من نادي الاتحاد - Unisex بجودة عالية. متوفر بمقاسات XS حتى XXL.
-  Updated: 2026-11-28T18:50:37Z
+  Updated: 2026-12-12T20:31:36Z
   Vendor: Hafiz
   Product Type: هوديز
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0678/0597/0615/files/RetroAbstractLogoBlackHoodieback.jpg?v=1789295043
   - [XS](https://shop.ittihadclub.sa/products/retro-abstract-logo-black-hoodie?variant=48673856389303)
     Availability: Not Available
-    Price: ‏183.00 ر.س.‏ SAR
+    Price: ‏229.00 ر.س.‏ SAR
   - [S](https://shop.ittihadclub.sa/products/retro-abstract-logo-black-hoodie?variant=48673856422071)
     Availability: Not Available
-    Price: ‏183.00 ر.س.‏ SAR
+    Price: ‏229.00 ر.س.‏ SAR
   - [M](https://shop.ittihadclub.sa/products/retro-abstract-logo-black-hoodie?variant=48673856454839)
     Availability: Available
-    Price: ‏183.00 ر.س.‏ SAR
+    Price: ‏229.00 ر.س.‏ SAR
   - [L](https://shop.ittihadclub.sa/products/retro-abstract-logo-black-hoodie?variant=48673856487607)
     Availability: Available
-    Price: ‏183.00 ر.س.‏ SAR
+    Price: ‏229.00 ر.س.‏ SAR
   - [XL](https://shop.ittihadclub.sa/products/retro-abstract-logo-black-hoodie?variant=48673856520375)
     Availability: Available
-    Price: ‏183.00 ر.س.‏ SAR
+    Price: ‏229.00 ر.س.‏ SAR
   - [2XL](https://shop.ittihadclub.sa/products/retro-abstract-logo-black-hoodie?variant=48673856553143)
     Availability: Not Available
-    Price: ‏183.00 ر.س.‏ SAR
+    Price: ‏229.00 ر.س.‏ SAR
 - [هودي أطفال موقع نادي الاتحاد | المتجر الرسمي](https://shop.ittihadclub.sa/products/alittihad-club-location-graphic-kids-hoodie): هودي أطفال بتصميم جرافك موقع نادي الاتحاد باللون الأسود. متوفر بمقاسات XS حتى XXL.
-  Updated: 2026-12-04T14:17:06Z
+  Updated: 2026-12-12T07:45:08Z
   Vendor: Hafiz
   Product Type: هوديز
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0678/0597/0615/files/AlittihadClublocationGraphicKidsHback.png?v=1789291568
   - [XS](https://shop.ittihadclub.sa/products/alittihad-club-location-graphic-kids-hoodie?variant=48674285420727)
     Availability: Not Available
-    Price: ‏183.00 ر.س.‏ SAR
+    Price: ‏229.00 ر.س.‏ SAR
   - [S](https://shop.ittihadclub.sa/products/alittihad-club-location-graphic-kids-hoodie?variant=48674285453495)
     Availability: Available
-    Price: ‏183.00 ر.س.‏ SAR
+    Price: ‏229.00 ر.س.‏ SAR
   - [M](https://shop.ittihadclub.sa/products/alittihad-club-location-graphic-kids-hoodie?variant=48674285486263)
     Availability: Available
-    Price: ‏183.00 ر.س.‏ SAR
+    Price: ‏229.00 ر.س.‏ SAR
   - [L](https://shop.ittihadclub.sa/products/alittihad-club-location-graphic-kids-hoodie?variant=48674285519031)
     Availability: Available
-    Price: ‏183.00 ر.س.‏ SAR
+    Price: ‏229.00 ر.س.‏ SAR
   - [XL](https://shop.ittihadclub.sa/products/alittihad-club-location-graphic-kids-hoodie?variant=48674285551799)
     Availability: Not Available
-    Price: ‏183.00 ر.س.‏ SAR
+    Price: ‏229.00 ر.س.‏ SAR
   - [2XL](https://shop.ittihadclub.sa/products/alittihad-club-location-graphic-kids-hoodie?variant=48674285584567)
     Availability: Not Available
-    Price: ‏183.00 ر.س.‏ SAR
+    Price: ‏229.00 ر.س.‏ SAR
 - [بولو الاتحاد أسود | المتجر الرسمي](https://shop.ittihadclub.sa/products/black-polo-shirt): تيشيرت بولو أسود رجالي من نادي الاتحاد - جودة عالية. متوفر بمقاسات XS حتى XXL.
-  Updated: 2026-11-29T12:28:07Z
+  Updated: 2026-12-11T20:37:56Z
   Vendor: Hafiz
   Product Type: بولو
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0678/0597/0615/files/IMG-2298.jpg?v=1793035134
   - [XS](https://shop.ittihadclub.sa/products/black-polo-shirt?variant=48678141132983)
     Availability: Not Available
-    Price: ‏119.00 ر.س.‏ SAR
+    Price: ‏149.00 ر.س.‏ SAR
   - [S](https://shop.ittihadclub.sa/products/black-polo-shirt?variant=48678141165751)
     Availability: Not Available
-    Price: ‏119.00 ر.س.‏ SAR
+    Price: ‏149.00 ر.س.‏ SAR
   - [M](https://shop.ittihadclub.sa/products/black-polo-shirt?variant=48678141198519)
     Availability: Available
-    Price: ‏119.00 ر.س.‏ SAR
+    Price: ‏149.00 ر.س.‏ SAR
   - [L](https://shop.ittihadclub.sa/products/black-polo-shirt?variant=48678141231287)
     Availability: Available
-    Price: ‏119.00 ر.س.‏ SAR
+    Price: ‏149.00 ر.س.‏ SAR
   - [XL](https://shop.ittihadclub.sa/products/black-polo-shirt?variant=48678141264055)
     Availability: Not Available
-    Price: ‏119.00 ر.س.‏ SAR
+    Price: ‏149.00 ر.س.‏ SAR
   - [2XL](https://shop.ittihadclub.sa/products/black-polo-shirt?variant=48678141296823)
     Availability: Not Available
-    Price: ‏119.00 ر.س.‏ SAR
+    Price: ‏149.00 ر.س.‏ SAR
 - [بنطلون رياضي أسود من الاتحاد | المتجر الرسمي](https://shop.ittihadclub.sa/products/sweat-black-pants): بنطلون رياضي أسود رجالي من نادي الاتحاد - جودة عالية. متوفر بمقاسات XS حتى XXL.
-  Updated: 2026-12-02T17:12:46Z
+  Updated: 2026-12-10T22:44:26Z
   Vendor: Hafiz
   Product Type: بناطيل
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0678/0597/0615/files/SweatBlackPants1LOGO.png?v=1789290094
   - [XS](https://shop.ittihadclub.sa/products/sweat-black-pants?variant=48678484508855)
     Availability: Not Available
-    Price: ‏183.00 ر.س.‏ SAR
+    Price: ‏229.00 ر.س.‏ SAR
   - [S](https://shop.ittihadclub.sa/products/sweat-black-pants?variant=48678484541623)
     Availability: Available
-    Price: ‏183.00 ر.س.‏ SAR
+    Price: ‏229.00 ر.س.‏ SAR
   - [M](https://shop.ittihadclub.sa/products/sweat-black-pants?variant=48678484574391)
     Availability: Available
-    Price: ‏183.00 ر.س.‏ SAR
+    Price: ‏229.00 ر.س.‏ SAR
   - [L](https://shop.ittihadclub.sa/products/sweat-black-pants?variant=48678484607159)
     Availability: Available
-    Price: ‏183.00 ر.س.‏ SAR
+    Price: ‏229.00 ر.س.‏ SAR
   - [XL](https://shop.ittihadclub.sa/products/sweat-black-pants?variant=48678484639927)
     Availability: Available
-    Price: ‏183.00 ر.س.‏ SAR
+    Price: ‏229.00 ر.س.‏ SAR
   - [2XL](https://shop.ittihadclub.sa/products/sweat-black-pants?variant=48678484672695)
     Availability: Available
-    Price: ‏183.00 ر.س.‏ SAR
+    Price: ‏229.00 ر.س.‏ SAR
 - [بنطلون رياضي الاتحاد بخط الدواني أسود](https://shop.ittihadclub.sa/products/alittihad-diwani-font-black-pants): بنطلون رياضي أسود بخط الدواني من نادي الاتحاد - جودة عالية. متوفر بمقاسات XS حتى XXL.
-  Updated: 2026-11-26T10:29:06Z
+  Updated: 2026-12-10T22:43:11Z
   Vendor: Hafiz
   Product Type: بناطيل
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0678/0597/0615/files/AlittihadDiwaniFontBlackPants.png?v=1789298509
   - [XS](https://shop.ittihadclub.sa/products/alittihad-diwani-font-black-pants?variant=48678788300983)
     Availability: Not Available
-    Price: ‏183.00 ر.س.‏ SAR
+    Price: ‏229.00 ر.س.‏ SAR
   - [S](https://shop.ittihadclub.sa/products/alittihad-diwani-font-black-pants?variant=48678788333751)
     Availability: Not Available
-    Price: ‏183.00 ر.س.‏ SAR
+    Price: ‏229.00 ر.س.‏ SAR
   - [M](https://shop.ittihadclub.sa/products/alittihad-diwani-font-black-pants?variant=48678788366519)
     Availability: Available
-    Price: ‏183.00 ر.س.‏ SAR
+    Price: ‏229.00 ر.س.‏ SAR
   - [L](https://shop.ittihadclub.sa/products/alittihad-diwani-font-black-pants?variant=48678788399287)
     Availability: Available
-    Price: ‏183.00 ر.س.‏ SAR
+    Price: ‏229.00 ر.س.‏ SAR
   - [XL](https://shop.ittihadclub.sa/products/alittihad-diwani-font-black-pants?variant=48678788432055)
     Availability: Available
-    Price: ‏183.00 ر.س.‏ SAR
+    Price: ‏229.00 ر.س.‏ SAR
   - [2XL](https://shop.ittihadclub.sa/products/alittihad-diwani-font-black-pants?variant=48678788464823)
     Availability: Not Available
-    Price: ‏183.00 ر.س.‏ SAR
+    Price: ‏229.00 ر.س.‏ SAR
 - [شورت رياضي أسود بشعار الاتحاد | المتجر الرسمي](https://shop.ittihadclub.sa/products/sweat-black-short-1logo): شورت رياضي أسود للرجال بشعار نادي الاتحاد. قماش عالي الجودة، تصميم أنيق، متوفر بمقاسات XS حتى XXL. اطلبه الآن من المتجر الرسمي.
-  Updated: 2026-11-26T11:10:41Z
+  Updated: 2026-12-10T22:42:29Z
   Vendor: Hafiz
   Product Type: شورتات
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0678/0597/0615/files/Addshorts1logo.png?v=1789287926
   - [XS](https://shop.ittihadclub.sa/products/sweat-black-short-1logo?variant=48745139962039)
     Availability: Not Available
-    Price: ‏143.00 ر.س.‏ SAR
+    Price: ‏179.00 ر.س.‏ SAR
   - [S](https://shop.ittihadclub.sa/products/sweat-black-short-1logo?variant=48745139994807)
     Availability: Not Available
-    Price: ‏143.00 ر.س.‏ SAR
+    Price: ‏179.00 ر.س.‏ SAR
   - [M](https://shop.ittihadclub.sa/products/sweat-black-short-1logo?variant=48745140027575)
     Availability: Available
-    Price: ‏143.00 ر.س.‏ SAR
+    Price: ‏179.00 ر.س.‏ SAR
   - [L](https://shop.ittihadclub.sa/products/sweat-black-short-1logo?variant=48745140060343)
     Availability: Available
-    Price: ‏143.00 ر.س.‏ SAR
+    Price: ‏179.00 ر.س.‏ SAR
   - [XL](https://shop.ittihadclub.sa/products/sweat-black-short-1logo?variant=48745140093111)
     Availability: Available
-    Price: ‏143.00 ر.س.‏ SAR
+    Price: ‏179.00 ر.س.‏ SAR
   - [2XL](https://shop.ittihadclub.sa/products/sweat-black-short-1logo?variant=48745140125879)
     Availability: Available
-    Price: ‏143.00 ر.س.‏ SAR
+    Price: ‏179.00 ر.س.‏ SAR
 - [شورت أطفال رياضي أسود | المتجر الرسمي](https://shop.ittihadclub.sa/products/sweat-black-kids-short): شورت رياضي أسود للأطفال بشعار نادي الاتحاد. قماش عالي الجودة، تصميم أنيق، متوفر بمقاسات XS حتى XXL. اطلبه الآن من المتجر الرسمي.
-  Updated: 2026-11-26T11:15:25Z
+  Updated: 2026-12-10T22:42:29Z
   Vendor: Hafiz
   Product Type: شورتات
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0678/0597/0615/files/SweatBlackwithSmileyFaceShortkids.png?v=1789287721
   - [XS](https://shop.ittihadclub.sa/products/sweat-black-kids-short?variant=48745148973239)
     Availability: Not Available
-    Price: ‏165.00 ر.س.‏ SAR
+    Price: ‏206.00 ر.س.‏ SAR
   - [S](https://shop.ittihadclub.sa/products/sweat-black-kids-short?variant=48745149006007)
     Availability: Not Available
-    Price: ‏165.00 ر.س.‏ SAR
+    Price: ‏206.00 ر.س.‏ SAR
   - [M](https://shop.ittihadclub.sa/products/sweat-black-kids-short?variant=48745149038775)
     Availability: Available
-    Price: ‏165.00 ر.س.‏ SAR
+    Price: ‏206.00 ر.س.‏ SAR
   - [L](https://shop.ittihadclub.sa/products/sweat-black-kids-short?variant=48745149071543)
     Availability: Available
-    Price: ‏165.00 ر.س.‏ SAR
+    Price: ‏206.00 ر.س.‏ SAR
   - [XL](https://shop.ittihadclub.sa/products/sweat-black-kids-short?variant=48745149104311)
     Availability: Not Available
-    Price: ‏165.00 ر.س.‏ SAR
+    Price: ‏206.00 ر.س.‏ SAR
   - [2XL](https://shop.ittihadclub.sa/products/sweat-black-kids-short?variant=48745149137079)
     Availability: Not Available
-    Price: ‏165.00 ر.س.‏ SAR
+    Price: ‏206.00 ر.س.‏ SAR
 - [اتحادي هودي أسود | Ittihadi Black Hoodie](https://shop.ittihadclub.sa/products/ittihadi-black-hoodie): هودي رياضي أسود للجميع بشعار نادي الاتحاد. قماش عالي الجودة، تصميم أنيق، متوفر بمقاسات XS حتى XXL. اطلبه الآن من المتجر الرسمي.
-  Updated: 2026-12-05T15:55:24Z
+  Updated: 2026-12-11T20:37:56Z
   Vendor: Hafiz
   Product Type: هوديز
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0678/0597/0615/files/IttihadiBlackHoodieback.png?v=1789294916
   - [XS](https://shop.ittihadclub.sa/products/ittihadi-black-hoodie?variant=48745171976375)
     Availability: Not Available
-    Price: ‏183.00 ر.س.‏ SAR
+    Price: ‏229.00 ر.س.‏ SAR
   - [S](https://shop.ittihadclub.sa/products/ittihadi-black-hoodie?variant=48745172009143)
     Availability: Not Available
-    Price: ‏183.00 ر.س.‏ SAR
+    Price: ‏229.00 ر.س.‏ SAR
   - [M](https://shop.ittihadclub.sa/products/ittihadi-black-hoodie?variant=48745172041911)
     Availability: Available
-    Price: ‏183.00 ر.س.‏ SAR
+    Price: ‏229.00 ر.س.‏ SAR
   - [L](https://shop.ittihadclub.sa/products/ittihadi-black-hoodie?variant=48745172074679)
     Availability: Available
-    Price: ‏183.00 ر.س.‏ SAR
+    Price: ‏229.00 ر.س.‏ SAR
   - [XL](https://shop.ittihadclub.sa/products/ittihadi-black-hoodie?variant=48745172107447)
     Availability: Available
-    Price: ‏183.00 ر.س.‏ SAR
+    Price: ‏229.00 ر.س.‏ SAR
   - [2XL](https://shop.ittihadclub.sa/products/ittihadi-black-hoodie?variant=48745172140215)
     Availability: Available
-    Price: ‏183.00 ر.س.‏ SAR
+    Price: ‏229.00 ر.س.‏ SAR
 - [شورت رياضي أسود بطبعة وجه مبتسم | المتجر الرسمي](https://shop.ittihadclub.sa/products/sweat-black-short-smiley-face): شورت رياضي أسود للرجال بطبعة وجه مبتسم وشعار نادي الاتحاد. قماش عالي الجودة، متوفر بمقاسات XS حتى XXL.
-  Updated: 2026-11-26T11:10:41Z
+  Updated: 2026-12-10T22:41:57Z
   Vendor: Hafiz
   Product Type: شورتات
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0678/0597/0615/files/SweatBlackShortwithSmileyFaceS2627APPHFZ126.png?v=1789290246
   - [XS](https://shop.ittihadclub.sa/products/sweat-black-short-smiley-face?variant=48750433304759)
     Availability: Not Available
-    Price: ‏143.00 ر.س.‏ SAR
+    Price: ‏179.00 ر.س.‏ SAR
   - [S](https://shop.ittihadclub.sa/products/sweat-black-short-smiley-face?variant=48750433337527)
     Availability: Not Available
-    Price: ‏143.00 ر.س.‏ SAR
+    Price: ‏179.00 ر.س.‏ SAR
   - [M](https://shop.ittihadclub.sa/products/sweat-black-short-smiley-face?variant=48750433370295)
     Availability: Available
-    Price: ‏143.00 ر.س.‏ SAR
+    Price: ‏179.00 ر.س.‏ SAR
   - [L](https://shop.ittihadclub.sa/products/sweat-black-short-smiley-face?variant=48750433403063)
     Availability: Available
-    Price: ‏143.00 ر.س.‏ SAR
+    Price: ‏179.00 ر.س.‏ SAR
   - [XL](https://shop.ittihadclub.sa/products/sweat-black-short-smiley-face?variant=48750433435831)
     Availability: Not Available
-    Price: ‏143.00 ر.س.‏ SAR
+    Price: ‏179.00 ر.س.‏ SAR
   - [2XL](https://shop.ittihadclub.sa/products/sweat-black-short-smiley-face?variant=48750433468599)
     Availability: Not Available
-    Price: ‏143.00 ر.س.‏ SAR
+    Price: ‏179.00 ر.س.‏ SAR
 - [طقم الاتحاد الأساسي 26/27 أطفال | المتجر الرسمي](https://shop.ittihadclub.sa/products/طقم-الاتحاد-الأساسي-2026-2027-رجال): تسوق الطقم الرسمي لنادي الاتحاد للموسم 2026/2027. متوفر بفئة اللاعبين بـ 599 ريال، فئة الملعب بـ 499 ريال، وفئة الجمهور بـ 199 ريال.
-  Updated: 2026-12-01T12:50:55Z
+  Updated: 2026-12-12T10:25:17Z
   Vendor: Nike
   Product Type: قمصان
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0678/0597/0615/files/IMG_6635.png?v=1788446587
   - [XS](https://shop.ittihadclub.sa/products/طقم-الاتحاد-الأساسي-2026-2027-رجال?variant=48770819293367)
     Availability: Available
-    Price: ‏319.00 ر.س.‏ SAR
+    Price: ‏399.00 ر.س.‏ SAR
   - [S](https://shop.ittihadclub.sa/products/طقم-الاتحاد-الأساسي-2026-2027-رجال?variant=48770819326135)
     Availability: Available
-    Price: ‏319.00 ر.س.‏ SAR
+    Price: ‏399.00 ر.س.‏ SAR
   - [M](https://shop.ittihadclub.sa/products/طقم-الاتحاد-الأساسي-2026-2027-رجال?variant=48770819358903)
     Availability: Available
-    Price: ‏319.00 ر.س.‏ SAR
+    Price: ‏399.00 ر.س.‏ SAR
   - [L](https://shop.ittihadclub.sa/products/طقم-الاتحاد-الأساسي-2026-2027-رجال?variant=48770819391671)
     Availability: Available
-    Price: ‏319.00 ر.س.‏ SAR
+    Price: ‏399.00 ر.س.‏ SAR
   - [XL](https://shop.ittihadclub.sa/products/طقم-الاتحاد-الأساسي-2026-2027-رجال?variant=48770819424439)
     Availability: Available
-    Price: ‏319.00 ر.س.‏ SAR
+    Price: ‏399.00 ر.س.‏ SAR
 - [قميص الاتحاد الأساسي 26/27 نسائي | المتجر الرسمي](https://shop.ittihadclub.sa/products/طقم-الاتحاد-الأساسي-26-27-نسائي): البس ألوان ناديك بفخر واعتزاز. الطقم الرسمي لنادي الاتحاد لموسم 2026/2027 مصنوع بأعلى معايير الجودة، يجمع بين الأناقة والراحة ليرافقك في كل مناسبة.
-  Updated: 2026-12-03T11:51:57Z
+  Updated: 2026-12-10T22:45:01Z
   Vendor: Nike
   Product Type: قمصان
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0678/0597/0615/files/b2a89f41-dd67-46a1-8a0e-934e2d327d87.png?v=1788447001
   - [XS](https://shop.ittihadclub.sa/products/طقم-الاتحاد-الأساسي-26-27-نسائي?variant=48776168145079)
     Availability: Available
-    Price: ‏319.00 ر.س.‏ SAR
+    Price: ‏399.00 ر.س.‏ SAR
   - [S](https://shop.ittihadclub.sa/products/طقم-الاتحاد-الأساسي-26-27-نسائي?variant=48776168210615)
     Availability: Available
-    Price: ‏319.00 ر.س.‏ SAR
+    Price: ‏399.00 ر.س.‏ SAR
   - [M](https://shop.ittihadclub.sa/products/طقم-الاتحاد-الأساسي-26-27-نسائي?variant=48776168276151)
     Availability: Available
-    Price: ‏319.00 ر.س.‏ SAR
+    Price: ‏399.00 ر.س.‏ SAR
   - [L](https://shop.ittihadclub.sa/products/طقم-الاتحاد-الأساسي-26-27-نسائي?variant=48776168341687)
     Availability: Available
-    Price: ‏319.00 ر.س.‏ SAR
+    Price: ‏399.00 ر.س.‏ SAR
   - [XL](https://shop.ittihadclub.sa/products/طقم-الاتحاد-الأساسي-26-27-نسائي?variant=48776168407223)
     Availability: Available
-    Price: ‏319.00 ر.س.‏ SAR
+    Price: ‏399.00 ر.س.‏ SAR
   - [2XL](https://shop.ittihadclub.sa/products/طقم-الاتحاد-الأساسي-26-27-نسائي?variant=48776168472759)
     Availability: Available
-    Price: ‏319.00 ر.س.‏ SAR
+    Price: ‏399.00 ر.س.‏ SAR
 - [قميص الاتحاد الأساسي 26/27 رجالي | المتجر الرسمي](https://shop.ittihadclub.sa/products/طقم-الاتحاد-الأساسي-26-27-رجال): قميص الاتحاد الأساسي الرسمي 2026/2027 — فئة اللاعبين بتقنية Nike Aero-FIT. نفس القميص الذي يرتديه النجوم. اطلبه الآن وشحن سريع داخل المملكة.
-  Updated: 2026-12-05T16:28:08Z
+  Updated: 2026-12-13T19:14:11Z
   Vendor: Nike
   Product Type: قمصان
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0678/0597/0615/files/03.jpg?v=1794137831
   - [فئة الملعب / XS](https://shop.ittihadclub.sa/products/طقم-الاتحاد-الأساسي-26-27-رجال?variant=49044210843831)
     Availability: Available
-    Price: ‏319.00 ر.س.‏ SAR
+    Price: ‏399.00 ر.س.‏ SAR
   - [فئة الملعب / S](https://shop.ittihadclub.sa/products/طقم-الاتحاد-الأساسي-26-27-رجال?variant=49044210876599)
     Availability: Available
-    Price: ‏319.00 ر.س.‏ SAR
+    Price: ‏399.00 ر.س.‏ SAR
   - [فئة الملعب / M](https://shop.ittihadclub.sa/products/طقم-الاتحاد-الأساسي-26-27-رجال?variant=49044210909367)
     Availability: Available
-    Price: ‏319.00 ر.س.‏ SAR
+    Price: ‏399.00 ر.س.‏ SAR
   - [فئة الملعب / L](https://shop.ittihadclub.sa/products/طقم-الاتحاد-الأساسي-26-27-رجال?variant=49044210942135)
     Availability: Available
-    Price: ‏319.00 ر.س.‏ SAR
+    Price: ‏399.00 ر.س.‏ SAR
   - [فئة الملعب / XL](https://shop.ittihadclub.sa/products/طقم-الاتحاد-الأساسي-26-27-رجال?variant=49044210974903)
     Availability: Available
-    Price: ‏319.00 ر.س.‏ SAR
+    Price: ‏399.00 ر.س.‏ SAR
   - [فئة الملعب / 2XL](https://shop.ittihadclub.sa/products/طقم-الاتحاد-الأساسي-26-27-رجال?variant=49044211007671)
     Availability: Available
-    Price: ‏319.00 ر.س.‏ SAR
+    Price: ‏399.00 ر.س.‏ SAR
   - [فئة الملعب / 3XL](https://shop.ittihadclub.sa/products/طقم-الاتحاد-الأساسي-26-27-رجال?variant=49044211663031)
     Availability: Available
-    Price: ‏319.00 ر.س.‏ SAR
+    Price: ‏399.00 ر.س.‏ SAR
   - [فئة اللاعبين / XS](https://shop.ittihadclub.sa/products/طقم-الاتحاد-الأساسي-26-27-رجال?variant=48776278442167)
     Availability: Available
-    Price: ‏479.00 ر.س.‏ SAR
+    Price: ‏599.00 ر.س.‏ SAR
   - [فئة اللاعبين / S](https://shop.ittihadclub.sa/products/طقم-الاتحاد-الأساسي-26-27-رجال?variant=48776278507703)
     Availability: Available
-    Price: ‏479.00 ر.س.‏ SAR
+    Price: ‏599.00 ر.س.‏ SAR
   - [فئة اللاعبين / M](https://shop.ittihadclub.sa/products/طقم-الاتحاد-الأساسي-26-27-رجال?variant=48776278573239)
     Availability: Available
-    Price: ‏479.00 ر.س.‏ SAR
+    Price: ‏599.00 ر.س.‏ SAR
   - [فئة اللاعبين / L](https://shop.ittihadclub.sa/products/طقم-الاتحاد-الأساسي-26-27-رجال?variant=48776278638775)
     Availability: Available
-    Price: ‏479.00 ر.س.‏ SAR
+    Price: ‏599.00 ر.س.‏ SAR
   - [فئة اللاعبين / XL](https://shop.ittihadclub.sa/products/طقم-الاتحاد-الأساسي-26-27-رجال?variant=48776278704311)
     Availability: Available
-    Price: ‏479.00 ر.س.‏ SAR
+    Price: ‏599.00 ر.س.‏ SAR
   - [فئة اللاعبين / 2XL](https://shop.ittihadclub.sa/products/طقم-الاتحاد-الأساسي-26-27-رجال?variant=48776278769847)
     Availability: Available
-    Price: ‏479.00 ر.س.‏ SAR
+    Price: ‏599.00 ر.س.‏ SAR
   - [فئة اللاعبين / 3XL](https://shop.ittihadclub.sa/products/طقم-الاتحاد-الأساسي-26-27-رجال?variant=49044211630263)
     Availability: Not Available
-    Price: ‏479.00 ر.س.‏ SAR
+    Price: ‏599.00 ر.س.‏ SAR
 - [قميص الاتحاد الأساسي 26/27 ناشئين | المتجر الرسمي](https://shop.ittihadclub.sa/products/تيشيرت-الاتحاد-الأساسي-26-27-ناشئين): تسوق الطقم الرسمي لنادي الاتحاد للموسم 2026/2027. متوفر بفئة اللاعبين بـ 599 ريال، فئة الملعب بـ 499 ريال، وفئة الجمهور بـ 199 ريال.
-  Updated: 2026-12-03T17:02:45Z
+  Updated: 2026-12-13T10:46:47Z
   Vendor: Nike
   Product Type: قمصان
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0678/0597/0615/files/NEWJERSEY-E-COM.png?v=1784625977
   - [فئة الملعب / XS](https://shop.ittihadclub.sa/products/تيشيرت-الاتحاد-الأساسي-26-27-ناشئين?variant=48776386937015)
     Availability: Available
-    Price: ‏303.00 ر.س.‏ SAR
+    Price: ‏379.00 ر.س.‏ SAR
   - [فئة الملعب / S](https://shop.ittihadclub.sa/products/تيشيرت-الاتحاد-الأساسي-26-27-ناشئين?variant=48776387002551)
     Availability: Available
-    Price: ‏303.00 ر.س.‏ SAR
+    Price: ‏379.00 ر.س.‏ SAR
   - [فئة الملعب / M](https://shop.ittihadclub.sa/products/تيشيرت-الاتحاد-الأساسي-26-27-ناشئين?variant=48776387068087)
     Availability: Available
-    Price: ‏303.00 ر.س.‏ SAR
+    Price: ‏379.00 ر.س.‏ SAR
   - [فئة الملعب / L](https://shop.ittihadclub.sa/products/تيشيرت-الاتحاد-الأساسي-26-27-ناشئين?variant=48776387133623)
     Availability: Available
-    Price: ‏303.00 ر.س.‏ SAR
+    Price: ‏379.00 ر.س.‏ SAR
   - [فئة الملعب / XL](https://shop.ittihadclub.sa/products/تيشيرت-الاتحاد-الأساسي-26-27-ناشئين?variant=48776387199159)
     Availability: Available
-    Price: ‏303.00 ر.س.‏ SAR
+    Price: ‏379.00 ر.س.‏ SAR
 - [طقم الاتحاد الأساسي 26/27 مواليد | المتجر الرسمي](https://shop.ittihadclub.sa/products/طقم-الاتحاد-الأساسي-26-27-مواليد): تسوق الطقم الرسمي لنادي الاتحاد للموسم 2026/2027. متوفر بفئة اللاعبين بـ 599 ريال، فئة الملعب بـ 499 ريال، وفئة الجمهور بـ 199 ريال.
-  Updated: 2026-12-05T18:43:06Z
+  Updated: 2026-12-12T11:19:28Z
   Vendor: Nike
   Product Type: قمصان
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0678/0597/0615/files/Image_47bf34cc-bb75-46a1-b797-940ef2e760c6.jpg?v=1788343317
   - [3-6 months](https://shop.ittihadclub.sa/products/طقم-الاتحاد-الأساسي-26-27-مواليد?variant=48776471740599)
     Availability: Available
-    Price: ‏319.00 ر.س.‏ SAR
+    Price: ‏399.00 ر.س.‏ SAR
   - [6-9 months](https://shop.ittihadclub.sa/products/طقم-الاتحاد-الأساسي-26-27-مواليد?variant=48776471806135)
     Availability: Available
-    Price: ‏319.00 ر.س.‏ SAR
+    Price: ‏399.00 ر.س.‏ SAR
   - [9-12 months](https://shop.ittihadclub.sa/products/طقم-الاتحاد-الأساسي-26-27-مواليد?variant=48776471871671)
     Availability: Available
-    Price: ‏319.00 ر.س.‏ SAR
+    Price: ‏399.00 ر.س.‏ SAR
   - [12-18 months](https://shop.ittihadclub.sa/products/طقم-الاتحاد-الأساسي-26-27-مواليد?variant=48776471937207)
     Availability: Available
-    Price: ‏319.00 ر.س.‏ SAR
+    Price: ‏399.00 ر.س.‏ SAR
 - [شورت الاتحاد الأساسي 26/27 ناشئين فئة الملعب](https://shop.ittihadclub.sa/products/شورت-الاتحاد-اطفال-الأساسي-فئة-الملعب-26-27): شورت أساسي للأطفال من نادي الاتحاد - مجموعة فئة الملعب 26/27. راحة وأناقة رياضية بهوية النادي.
-  Updated: 2026-11-26T10:01:32Z
+  Updated: 2026-12-10T22:45:37Z
   Vendor: Nike
   Product Type: شورتات
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0678/0597/0615/files/Image_7_07475b4a-6f1f-449c-86fc-0e6255f07706.jpg?v=1788343166
   - [XS](https://shop.ittihadclub.sa/products/شورت-الاتحاد-اطفال-الأساسي-فئة-الملعب-26-27?variant=48948052295863)
     Availability: Available
-    Price: ‏125.00 ر.س.‏ SAR
+    Price: ‏179.00 ر.س.‏ SAR
   - [S](https://shop.ittihadclub.sa/products/شورت-الاتحاد-اطفال-الأساسي-فئة-الملعب-26-27?variant=48948052328631)
     Availability: Available
-    Price: ‏125.00 ر.س.‏ SAR
+    Price: ‏179.00 ر.س.‏ SAR
   - [M](https://shop.ittihadclub.sa/products/شورت-الاتحاد-اطفال-الأساسي-فئة-الملعب-26-27?variant=48948052361399)
     Availability: Available
-    Price: ‏125.00 ر.س.‏ SAR
+    Price: ‏179.00 ر.س.‏ SAR
   - [L](https://shop.ittihadclub.sa/products/شورت-الاتحاد-اطفال-الأساسي-فئة-الملعب-26-27?variant=48948052394167)
     Availability: Available
-    Price: ‏125.00 ر.س.‏ SAR
+    Price: ‏179.00 ر.س.‏ SAR
   - [XL](https://shop.ittihadclub.sa/products/شورت-الاتحاد-اطفال-الأساسي-فئة-الملعب-26-27?variant=48948052426935)
     Availability: Available
-    Price: ‏125.00 ر.س.‏ SAR
+    Price: ‏179.00 ر.س.‏ SAR
 - [قميص الاتحاد الاحتياطي 26/27 رجالي | المتجر الرسمي](https://shop.ittihadclub.sa/products/تيشيرت-الاتحاد-الاحتياطي-26-27-رجال): اشترِ القميص الاحتياطي الرسمي لنادي الاتحاد موسم 2026/2027. متوفر بفئة اللاعبين وفئة الملعب. تصميم مستوحى من جدة التاريخية — منتج رسمي معتمد من نادي الاتحاد.
-  Updated: 2026-12-04T10:25:25Z
+  Updated: 2026-12-13T10:47:45Z
   Vendor: Nike
   Product Type: قمصان
   Availability: Available
@@ -2764,537 +2713,597 @@
   - [فئة اللاعبين / XS](https://shop.ittihadclub.sa/products/تيشيرت-الاتحاد-الاحتياطي-26-27-رجال?variant=48954423247031)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0678/0597/0615/files/01.jpg?v=1795682314
-    Price: ‏479.00 ر.س.‏ SAR
+    Price: ‏599.00 ر.س.‏ SAR
   - [فئة اللاعبين / S](https://shop.ittihadclub.sa/products/تيشيرت-الاتحاد-الاحتياطي-26-27-رجال?variant=48954423279799)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0678/0597/0615/files/01.jpg?v=1795682314
-    Price: ‏479.00 ر.س.‏ SAR
+    Price: ‏599.00 ر.س.‏ SAR
   - [فئة اللاعبين / M](https://shop.ittihadclub.sa/products/تيشيرت-الاتحاد-الاحتياطي-26-27-رجال?variant=48954423312567)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0678/0597/0615/files/01.jpg?v=1795682314
-    Price: ‏479.00 ر.س.‏ SAR
+    Price: ‏599.00 ر.س.‏ SAR
   - [فئة اللاعبين / L](https://shop.ittihadclub.sa/products/تيشيرت-الاتحاد-الاحتياطي-26-27-رجال?variant=48954423345335)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0678/0597/0615/files/01.jpg?v=1795682314
-    Price: ‏479.00 ر.س.‏ SAR
+    Price: ‏599.00 ر.س.‏ SAR
   - [فئة اللاعبين / XL](https://shop.ittihadclub.sa/products/تيشيرت-الاتحاد-الاحتياطي-26-27-رجال?variant=48954423378103)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0678/0597/0615/files/01.jpg?v=1795682314
-    Price: ‏479.00 ر.س.‏ SAR
+    Price: ‏599.00 ر.س.‏ SAR
   - [فئة اللاعبين / 2XL](https://shop.ittihadclub.sa/products/تيشيرت-الاتحاد-الاحتياطي-26-27-رجال?variant=48954423410871)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0678/0597/0615/files/01.jpg?v=1795682314
-    Price: ‏479.00 ر.س.‏ SAR
+    Price: ‏599.00 ر.س.‏ SAR
   - [فئة اللاعبين / 3XL](https://shop.ittihadclub.sa/products/تيشيرت-الاتحاد-الاحتياطي-26-27-رجال?variant=48982568698039)
     Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/0678/0597/0615/files/01.jpg?v=1795682314
-    Price: ‏479.00 ر.س.‏ SAR
+    Price: ‏599.00 ر.س.‏ SAR
   - [فئة الملعب / XS](https://shop.ittihadclub.sa/products/تيشيرت-الاتحاد-الاحتياطي-26-27-رجال?variant=48982561063095)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0678/0597/0615/files/6016DDC7-A9DF-4009-8C47-4BC1816A17A1.png?v=1786386278
-    Price: ‏319.00 ر.س.‏ SAR
+    Price: ‏399.00 ر.س.‏ SAR
   - [فئة الملعب / S](https://shop.ittihadclub.sa/products/تيشيرت-الاتحاد-الاحتياطي-26-27-رجال?variant=48982561095863)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0678/0597/0615/files/6016DDC7-A9DF-4009-8C47-4BC1816A17A1.png?v=1786386278
-    Price: ‏319.00 ر.س.‏ SAR
+    Price: ‏399.00 ر.س.‏ SAR
   - [فئة الملعب / M](https://shop.ittihadclub.sa/products/تيشيرت-الاتحاد-الاحتياطي-26-27-رجال?variant=48982561128631)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0678/0597/0615/files/6016DDC7-A9DF-4009-8C47-4BC1816A17A1.png?v=1786386278
-    Price: ‏319.00 ر.س.‏ SAR
+    Price: ‏399.00 ر.س.‏ SAR
   - [فئة الملعب / L](https://shop.ittihadclub.sa/products/تيشيرت-الاتحاد-الاحتياطي-26-27-رجال?variant=48982561161399)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0678/0597/0615/files/6016DDC7-A9DF-4009-8C47-4BC1816A17A1.png?v=1786386278
-    Price: ‏319.00 ر.س.‏ SAR
+    Price: ‏399.00 ر.س.‏ SAR
   - [فئة الملعب / XL](https://shop.ittihadclub.sa/products/تيشيرت-الاتحاد-الاحتياطي-26-27-رجال?variant=48982561194167)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0678/0597/0615/files/6016DDC7-A9DF-4009-8C47-4BC1816A17A1.png?v=1786386278
-    Price: ‏319.00 ر.س.‏ SAR
+    Price: ‏399.00 ر.س.‏ SAR
   - [فئة الملعب / 2XL](https://shop.ittihadclub.sa/products/تيشيرت-الاتحاد-الاحتياطي-26-27-رجال?variant=48982561226935)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0678/0597/0615/files/6016DDC7-A9DF-4009-8C47-4BC1816A17A1.png?v=1786386278
-    Price: ‏319.00 ر.س.‏ SAR
+    Price: ‏399.00 ر.س.‏ SAR
   - [فئة الملعب / 3XL](https://shop.ittihadclub.sa/products/تيشيرت-الاتحاد-الاحتياطي-26-27-رجال?variant=48982568730807)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0678/0597/0615/files/6016DDC7-A9DF-4009-8C47-4BC1816A17A1.png?v=1786386278
-    Price: ‏319.00 ر.س.‏ SAR
+    Price: ‏399.00 ر.س.‏ SAR
 - [شورت الاتحاد الاحتياطي 26/27 رجالي فئة الملعب](https://shop.ittihadclub.sa/products/شورت-الاتحاد-رجالي-الاحتياطي-فئة-الملعب-26-27): شورت الاتحاد الرجالي للموسم 2026/2027 - الطقم الاحتياطي فئة الملعب. متوفر بمقاسات XS، S، M، L، XL، 2XL، 3XL.
-  Updated: 2026-11-26T10:01:31Z
+  Updated: 2026-12-13T10:15:16Z
   Vendor: Nike
   Product Type: شورتات
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0678/0597/0615/files/Image_1_95347987-5b6d-4528-8167-5ebcbbf9f00f.jpg?v=1789481166
   - [XS](https://shop.ittihadclub.sa/products/شورت-الاتحاد-رجالي-الاحتياطي-فئة-الملعب-26-27?variant=48954547241143)
     Availability: Available
-    Price: ‏139.00 ر.س.‏ SAR
+    Price: ‏199.00 ر.س.‏ SAR
   - [S](https://shop.ittihadclub.sa/products/شورت-الاتحاد-رجالي-الاحتياطي-فئة-الملعب-26-27?variant=48954547273911)
     Availability: Available
-    Price: ‏139.00 ر.س.‏ SAR
+    Price: ‏199.00 ر.س.‏ SAR
   - [M](https://shop.ittihadclub.sa/products/شورت-الاتحاد-رجالي-الاحتياطي-فئة-الملعب-26-27?variant=48954547306679)
     Availability: Available
-    Price: ‏139.00 ر.س.‏ SAR
+    Price: ‏199.00 ر.س.‏ SAR
   - [L](https://shop.ittihadclub.sa/products/شورت-الاتحاد-رجالي-الاحتياطي-فئة-الملعب-26-27?variant=48954547339447)
     Availability: Available
-    Price: ‏139.00 ر.س.‏ SAR
+    Price: ‏199.00 ر.س.‏ SAR
   - [XL](https://shop.ittihadclub.sa/products/شورت-الاتحاد-رجالي-الاحتياطي-فئة-الملعب-26-27?variant=48954547372215)
     Availability: Available
-    Price: ‏139.00 ر.س.‏ SAR
+    Price: ‏199.00 ر.س.‏ SAR
   - [2XL](https://shop.ittihadclub.sa/products/شورت-الاتحاد-رجالي-الاحتياطي-فئة-الملعب-26-27?variant=48954547404983)
     Availability: Available
-    Price: ‏139.00 ر.س.‏ SAR
+    Price: ‏199.00 ر.س.‏ SAR
   - [3XL](https://shop.ittihadclub.sa/products/شورت-الاتحاد-رجالي-الاحتياطي-فئة-الملعب-26-27?variant=48954547437751)
     Availability: Available
-    Price: ‏139.00 ر.س.‏ SAR
+    Price: ‏199.00 ر.س.‏ SAR
 - [شورت الاتحاد الأساسي 26/27 رجالي | المتجر الرسمي](https://shop.ittihadclub.sa/products/شورت-الاتحاد-رجالي-الأساسي-26-27): شورت الاتحاد الرجالي الأساسي لموسم 26/27 — قماش خفيف ومريح بتصميم يعكس هوية النادي. اطلبه الآن من المتجر الرسمي.
-  Updated: 2026-12-03T17:02:36Z
+  Updated: 2026-12-13T10:23:17Z
   Vendor: Nike
   Product Type: شورتات
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0678/0597/0615/files/Image_7_7cb8b0c3-1583-4daf-b36e-ff311b15bccd.jpg?v=1788345121
   - [فئة الملعب / XS](https://shop.ittihadclub.sa/products/شورت-الاتحاد-رجالي-الأساسي-26-27?variant=49044224802999)
     Availability: Available
-    Price: ‏139.00 ر.س.‏ SAR
+    Price: ‏199.00 ر.س.‏ SAR
   - [فئة الملعب / S](https://shop.ittihadclub.sa/products/شورت-الاتحاد-رجالي-الأساسي-26-27?variant=49044224835767)
     Availability: Available
-    Price: ‏139.00 ر.س.‏ SAR
+    Price: ‏199.00 ر.س.‏ SAR
   - [فئة الملعب / M](https://shop.ittihadclub.sa/products/شورت-الاتحاد-رجالي-الأساسي-26-27?variant=49044224868535)
     Availability: Available
-    Price: ‏139.00 ر.س.‏ SAR
+    Price: ‏199.00 ر.س.‏ SAR
   - [فئة الملعب / L](https://shop.ittihadclub.sa/products/شورت-الاتحاد-رجالي-الأساسي-26-27?variant=49044224901303)
     Availability: Available
-    Price: ‏139.00 ر.س.‏ SAR
+    Price: ‏199.00 ر.س.‏ SAR
   - [فئة الملعب / XL](https://shop.ittihadclub.sa/products/شورت-الاتحاد-رجالي-الأساسي-26-27?variant=49044224934071)
     Availability: Available
-    Price: ‏139.00 ر.س.‏ SAR
+    Price: ‏199.00 ر.س.‏ SAR
   - [فئة الملعب / 2XL](https://shop.ittihadclub.sa/products/شورت-الاتحاد-رجالي-الأساسي-26-27?variant=49044224999607)
     Availability: Available
-    Price: ‏139.00 ر.س.‏ SAR
+    Price: ‏199.00 ر.س.‏ SAR
   - [فئة الملعب / 3XL](https://shop.ittihadclub.sa/products/شورت-الاتحاد-رجالي-الأساسي-26-27?variant=49044225032375)
     Availability: Available
-    Price: ‏139.00 ر.س.‏ SAR
+    Price: ‏199.00 ر.س.‏ SAR
 - [قميص الاتحاد الاحتياطي 26/27 نسائي | المتجر الرسمي](https://shop.ittihadclub.sa/products/قميص-نادي-الاتحاد-الرسمي-للسيدات-الاحتياطي-26-27): قميص نادي الاتحاد الرسمي للسيدات من نايك دراي-فيت - الاحتياطي 26/27
-  Updated: 2026-11-27T19:43:42Z
+  Updated: 2026-12-13T00:22:26Z
   Vendor: Nike
   Product Type: قمصان
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0678/0597/0615/files/IMG_6644.png?v=1789481358
   - [XS](https://shop.ittihadclub.sa/products/قميص-نادي-الاتحاد-الرسمي-للسيدات-الاحتياطي-26-27?variant=49044227195063)
     Availability: Available
-    Price: ‏319.00 ر.س.‏ SAR
+    Price: ‏399.00 ر.س.‏ SAR
   - [S](https://shop.ittihadclub.sa/products/قميص-نادي-الاتحاد-الرسمي-للسيدات-الاحتياطي-26-27?variant=49044227227831)
     Availability: Available
-    Price: ‏319.00 ر.س.‏ SAR
+    Price: ‏399.00 ر.س.‏ SAR
   - [M](https://shop.ittihadclub.sa/products/قميص-نادي-الاتحاد-الرسمي-للسيدات-الاحتياطي-26-27?variant=49044227260599)
     Availability: Available
-    Price: ‏319.00 ر.س.‏ SAR
+    Price: ‏399.00 ر.س.‏ SAR
   - [L](https://shop.ittihadclub.sa/products/قميص-نادي-الاتحاد-الرسمي-للسيدات-الاحتياطي-26-27?variant=49044227293367)
     Availability: Available
-    Price: ‏319.00 ر.س.‏ SAR
+    Price: ‏399.00 ر.س.‏ SAR
   - [XL](https://shop.ittihadclub.sa/products/قميص-نادي-الاتحاد-الرسمي-للسيدات-الاحتياطي-26-27?variant=49044227326135)
     Availability: Available
-    Price: ‏319.00 ر.س.‏ SAR
+    Price: ‏399.00 ر.س.‏ SAR
   - [2XL](https://shop.ittihadclub.sa/products/قميص-نادي-الاتحاد-الرسمي-للسيدات-الاحتياطي-26-27?variant=49044227358903)
     Availability: Available
-    Price: ‏319.00 ر.س.‏ SAR
+    Price: ‏399.00 ر.س.‏ SAR
 - [قميص الاتحاد الاحتياطي 26/27 ناشئين | المتجر الرسمي](https://shop.ittihadclub.sa/products/قميص-نادي-الاتحاد-الرسمي-للأطفال-الاحتياط): قميص نادي الاتحاد الرسمي للأطفال من نايك دراي-فيت - طقم الاحتياط
-  Updated: 2026-11-26T10:01:31Z
+  Updated: 2026-12-10T22:46:07Z
   Vendor: Nike
   Product Type: قمصان
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0678/0597/0615/files/6016DDC7-A9DF-4009-8C47-4BC1816A17A1.png?v=1786386278
   - [XS](https://shop.ittihadclub.sa/products/قميص-نادي-الاتحاد-الرسمي-للأطفال-الاحتياط?variant=49044229587127)
     Availability: Available
-    Price: ‏303.00 ر.س.‏ SAR
+    Price: ‏379.00 ر.س.‏ SAR
   - [S](https://shop.ittihadclub.sa/products/قميص-نادي-الاتحاد-الرسمي-للأطفال-الاحتياط?variant=49044229619895)
     Availability: Available
-    Price: ‏303.00 ر.س.‏ SAR
+    Price: ‏379.00 ر.س.‏ SAR
   - [M](https://shop.ittihadclub.sa/products/قميص-نادي-الاتحاد-الرسمي-للأطفال-الاحتياط?variant=49044229652663)
     Availability: Available
-    Price: ‏303.00 ر.س.‏ SAR
+    Price: ‏379.00 ر.س.‏ SAR
   - [L](https://shop.ittihadclub.sa/products/قميص-نادي-الاتحاد-الرسمي-للأطفال-الاحتياط?variant=49044229685431)
     Availability: Available
-    Price: ‏303.00 ر.س.‏ SAR
+    Price: ‏379.00 ر.س.‏ SAR
   - [XL](https://shop.ittihadclub.sa/products/قميص-نادي-الاتحاد-الرسمي-للأطفال-الاحتياط?variant=49044229718199)
     Availability: Available
-    Price: ‏303.00 ر.س.‏ SAR
+    Price: ‏379.00 ر.س.‏ SAR
 - [شورت الاتحاد نايك دراي-فيت أكاديمي برو | المتجر الرسمي](https://shop.ittihadclub.sa/products/شورت-الاتحاد-نايك-دراي-فيت-أكاديمي-برو): شورت الاتحاد نايك دراي-فيت أكاديمي برو للرجال - قماش تقني خفيف ومريح للتدريب
-  Updated: 2026-11-27T10:28:30Z
+  Updated: 2026-12-10T22:45:37Z
   Vendor: Nike
   Product Type: شورتات
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0678/0597/0615/files/Image_22_44a55db0-b9fe-4b9c-9ee8-114d9ecb6574.jpg?v=1788343883
   - [XS](https://shop.ittihadclub.sa/products/شورت-الاتحاد-نايك-دراي-فيت-أكاديمي-برو?variant=49047665377463)
     Availability: Available
-    Price: ‏125.00 ر.س.‏ SAR
+    Price: ‏179.00 ر.س.‏ SAR
   - [S](https://shop.ittihadclub.sa/products/شورت-الاتحاد-نايك-دراي-فيت-أكاديمي-برو?variant=49047665410231)
     Availability: Available
-    Price: ‏125.00 ر.س.‏ SAR
+    Price: ‏179.00 ر.س.‏ SAR
   - [M](https://shop.ittihadclub.sa/products/شورت-الاتحاد-نايك-دراي-فيت-أكاديمي-برو?variant=49047665442999)
     Availability: Available
-    Price: ‏125.00 ر.س.‏ SAR
+    Price: ‏179.00 ر.س.‏ SAR
   - [L](https://shop.ittihadclub.sa/products/شورت-الاتحاد-نايك-دراي-فيت-أكاديمي-برو?variant=49047665475767)
     Availability: Available
-    Price: ‏125.00 ر.س.‏ SAR
+    Price: ‏179.00 ر.س.‏ SAR
   - [XL](https://shop.ittihadclub.sa/products/شورت-الاتحاد-نايك-دراي-فيت-أكاديمي-برو?variant=49047665508535)
     Availability: Available
-    Price: ‏125.00 ر.س.‏ SAR
+    Price: ‏179.00 ر.س.‏ SAR
   - [2XL](https://shop.ittihadclub.sa/products/شورت-الاتحاد-نايك-دراي-فيت-أكاديمي-برو?variant=49047665541303)
     Availability: Available
-    Price: ‏125.00 ر.س.‏ SAR
+    Price: ‏179.00 ر.س.‏ SAR
   - [3XL](https://shop.ittihadclub.sa/products/شورت-الاتحاد-نايك-دراي-فيت-أكاديمي-برو?variant=49047665574071)
     Availability: Available
-    Price: ‏125.00 ر.س.‏ SAR
+    Price: ‏179.00 ر.س.‏ SAR
 - [بنطلون الاتحاد نايك دراي-فيت أكاديمي برو](https://shop.ittihadclub.sa/products/بنطلون-الاتحاد-نايك-دراي-فيت-أكاديمي-برو): بنطلون الاتحاد نايك دراي-فيت أكاديمي برو للرجال - قماش تقني خفيف ومريح للتدريب
-  Updated: 2026-12-03T17:02:37Z
+  Updated: 2026-12-10T22:45:37Z
   Vendor: Nike
   Product Type: بناطيل
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0678/0597/0615/files/Image_24_7c64316a-90a5-4500-89cf-d5599b104c49.jpg?v=1788345965
   - [S](https://shop.ittihadclub.sa/products/بنطلون-الاتحاد-نايك-دراي-فيت-أكاديمي-برو?variant=49047679893687)
     Availability: Available
-    Price: ‏247.00 ر.س.‏ SAR
+    Price: ‏329.00 ر.س.‏ SAR
   - [M](https://shop.ittihadclub.sa/products/بنطلون-الاتحاد-نايك-دراي-فيت-أكاديمي-برو?variant=49047679926455)
     Availability: Available
-    Price: ‏247.00 ر.س.‏ SAR
+    Price: ‏329.00 ر.س.‏ SAR
   - [L](https://shop.ittihadclub.sa/products/بنطلون-الاتحاد-نايك-دراي-فيت-أكاديمي-برو?variant=49047679959223)
     Availability: Available
-    Price: ‏247.00 ر.س.‏ SAR
+    Price: ‏329.00 ر.س.‏ SAR
   - [XL](https://shop.ittihadclub.sa/products/بنطلون-الاتحاد-نايك-دراي-فيت-أكاديمي-برو?variant=49047679991991)
     Availability: Available
-    Price: ‏247.00 ر.س.‏ SAR
+    Price: ‏329.00 ر.س.‏ SAR
   - [2XL](https://shop.ittihadclub.sa/products/بنطلون-الاتحاد-نايك-دراي-فيت-أكاديمي-برو?variant=49047680024759)
     Availability: Available
-    Price: ‏247.00 ر.س.‏ SAR
+    Price: ‏329.00 ر.س.‏ SAR
 - [تيشيرت الاتحاد نايك دراي-فيت ستريك دريل](https://shop.ittihadclub.sa/products/تيشيرت-الاتحاد-نايك-دراي-فيت-ستريك-دريل): تيشيرت الاتحاد نايك دراي-فيت ستريك دريل للرجال - قماش تقني خفيف ومريح للتدريب
-  Updated: 2026-12-02T17:12:47Z
+  Updated: 2026-12-10T22:45:01Z
   Vendor: Nike
   Product Type: تيشيرتات
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0678/0597/0615/files/IMG_6544_5247322a-c62a-44b3-a37e-fa90d40d4922.png?v=1788447609
   - [XS](https://shop.ittihadclub.sa/products/تيشيرت-الاتحاد-نايك-دراي-فيت-ستريك-دريل?variant=49047695786167)
     Availability: Available
-    Price: ‏284.00 ر.س.‏ SAR
+    Price: ‏379.00 ر.س.‏ SAR
   - [S](https://shop.ittihadclub.sa/products/تيشيرت-الاتحاد-نايك-دراي-فيت-ستريك-دريل?variant=49047695818935)
     Availability: Available
-    Price: ‏284.00 ر.س.‏ SAR
+    Price: ‏379.00 ر.س.‏ SAR
   - [M](https://shop.ittihadclub.sa/products/تيشيرت-الاتحاد-نايك-دراي-فيت-ستريك-دريل?variant=49047695851703)
     Availability: Available
-    Price: ‏284.00 ر.س.‏ SAR
+    Price: ‏379.00 ر.س.‏ SAR
   - [L](https://shop.ittihadclub.sa/products/تيشيرت-الاتحاد-نايك-دراي-فيت-ستريك-دريل?variant=49047695884471)
     Availability: Available
-    Price: ‏284.00 ر.س.‏ SAR
+    Price: ‏379.00 ر.س.‏ SAR
   - [XL](https://shop.ittihadclub.sa/products/تيشيرت-الاتحاد-نايك-دراي-فيت-ستريك-دريل?variant=49047695917239)
     Availability: Available
-    Price: ‏284.00 ر.س.‏ SAR
+    Price: ‏379.00 ر.س.‏ SAR
   - [2XL](https://shop.ittihadclub.sa/products/تيشيرت-الاتحاد-نايك-دراي-فيت-ستريك-دريل?variant=49047695950007)
     Availability: Available
-    Price: ‏284.00 ر.س.‏ SAR
+    Price: ‏379.00 ر.س.‏ SAR
   - [3XL](https://shop.ittihadclub.sa/products/تيشيرت-الاتحاد-نايك-دراي-فيت-ستريك-دريل?variant=49047695982775)
     Availability: Available
-    Price: ‏284.00 ر.س.‏ SAR
+    Price: ‏379.00 ر.س.‏ SAR
 - [تيشيرت الاتحاد نايك 26/27 بدون أكمام | المتجر الرسمي](https://shop.ittihadclub.sa/products/تيشيرت-الاتحاد-نايك-دراي-فيت-ستريك-بأكمام-طويلة): تيشيرت الاتحاد نايك دراي-فيت ستريك بأكمام طويلة للرجال - قماش تقني خفيف ومريح
-  Updated: 2026-11-30T08:02:46Z
+  Updated: 2026-12-13T10:46:28Z
   Vendor: Nike
   Product Type: تيشيرتات
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0678/0597/0615/files/Image_30.jpg?v=1788347178
   - [XS](https://shop.ittihadclub.sa/products/تيشيرت-الاتحاد-نايك-دراي-فيت-ستريك-بأكمام-طويلة?variant=49047699718327)
     Availability: Available
-    Price: ‏187.00 ر.س.‏ SAR
+    Price: ‏249.00 ر.س.‏ SAR
   - [S](https://shop.ittihadclub.sa/products/تيشيرت-الاتحاد-نايك-دراي-فيت-ستريك-بأكمام-طويلة?variant=49047699751095)
     Availability: Available
-    Price: ‏187.00 ر.س.‏ SAR
+    Price: ‏249.00 ر.س.‏ SAR
   - [M](https://shop.ittihadclub.sa/products/تيشيرت-الاتحاد-نايك-دراي-فيت-ستريك-بأكمام-طويلة?variant=49047699783863)
     Availability: Available
-    Price: ‏187.00 ر.س.‏ SAR
+    Price: ‏249.00 ر.س.‏ SAR
   - [L](https://shop.ittihadclub.sa/products/تيشيرت-الاتحاد-نايك-دراي-فيت-ستريك-بأكمام-طويلة?variant=49047699816631)
     Availability: Available
-    Price: ‏187.00 ر.س.‏ SAR
+    Price: ‏249.00 ر.س.‏ SAR
   - [XL](https://shop.ittihadclub.sa/products/تيشيرت-الاتحاد-نايك-دراي-فيت-ستريك-بأكمام-طويلة?variant=49047699849399)
     Availability: Available
-    Price: ‏187.00 ر.س.‏ SAR
+    Price: ‏249.00 ر.س.‏ SAR
   - [2XL](https://shop.ittihadclub.sa/products/تيشيرت-الاتحاد-نايك-دراي-فيت-ستريك-بأكمام-طويلة?variant=49047699882167)
     Availability: Available
-    Price: ‏187.00 ر.س.‏ SAR
+    Price: ‏249.00 ر.س.‏ SAR
   - [3XL](https://shop.ittihadclub.sa/products/تيشيرت-الاتحاد-نايك-دراي-فيت-ستريك-بأكمام-طويلة?variant=49047699914935)
     Availability: Not Available
-    Price: ‏187.00 ر.س.‏ SAR
+    Price: ‏249.00 ر.س.‏ SAR
 - [تيشيرت الاتحاد نايك 26/27 بأكمام قصيرة | المتجر الرسمي](https://shop.ittihadclub.sa/products/تيشيرت-الاتحاد-نايك-دراي-فيت-ستريك-بأكمام-قصيرة): تيشيرت الاتحاد نايك دراي-فيت ستريك بأكمام قصيرة للرجال - قماش تقني خفيف ومريح للتدريب. متوفر من XS حتى 3XL.
-  Updated: 2026-12-01T18:42:25Z
+  Updated: 2026-12-13T10:11:16Z
   Vendor: Nike
   Product Type: تيشيرتات
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0678/0597/0615/files/Image_28.jpg?v=1788346875
   - [XS](https://shop.ittihadclub.sa/products/تيشيرت-الاتحاد-نايك-دراي-فيت-ستريك-بأكمام-قصيرة?variant=49047703978167)
     Availability: Available
-    Price: ‏209.00 ر.س.‏ SAR
+    Price: ‏279.00 ر.س.‏ SAR
   - [S](https://shop.ittihadclub.sa/products/تيشيرت-الاتحاد-نايك-دراي-فيت-ستريك-بأكمام-قصيرة?variant=49047704010935)
     Availability: Available
-    Price: ‏209.00 ر.س.‏ SAR
+    Price: ‏279.00 ر.س.‏ SAR
   - [M](https://shop.ittihadclub.sa/products/تيشيرت-الاتحاد-نايك-دراي-فيت-ستريك-بأكمام-قصيرة?variant=49047704043703)
     Availability: Available
-    Price: ‏209.00 ر.س.‏ SAR
+    Price: ‏279.00 ر.س.‏ SAR
   - [L](https://shop.ittihadclub.sa/products/تيشيرت-الاتحاد-نايك-دراي-فيت-ستريك-بأكمام-قصيرة?variant=49047704076471)
     Availability: Available
-    Price: ‏209.00 ر.س.‏ SAR
+    Price: ‏279.00 ر.س.‏ SAR
   - [XL](https://shop.ittihadclub.sa/products/تيشيرت-الاتحاد-نايك-دراي-فيت-ستريك-بأكمام-قصيرة?variant=49047704109239)
     Availability: Available
-    Price: ‏209.00 ر.س.‏ SAR
+    Price: ‏279.00 ر.س.‏ SAR
   - [2XL](https://shop.ittihadclub.sa/products/تيشيرت-الاتحاد-نايك-دراي-فيت-ستريك-بأكمام-قصيرة?variant=49047704142007)
     Availability: Available
-    Price: ‏209.00 ر.س.‏ SAR
+    Price: ‏279.00 ر.س.‏ SAR
   - [3XL](https://shop.ittihadclub.sa/products/تيشيرت-الاتحاد-نايك-دراي-فيت-ستريك-بأكمام-قصيرة?variant=49047704174775)
     Availability: Not Available
-    Price: ‏209.00 ر.س.‏ SAR
-[List Continued](https://shop.ittihadclub.sa/a/llms-agent/llms.txt?shop=al-ittihad-club.myshopify.com&type=PRODUCTS&cursor=eyJsYXN0X2lkIjo4NzMwNDE4MTE4ODM5LCJsYXN0X3ZhbHVlIjoiODczMDQxODExODgzOSJ9)
+    Price: ‏279.00 ر.س.‏ SAR
+- [جاكيت الاتحاد نايك 26/27 | المتجر الرسمي](https://shop.ittihadclub.sa/products/جاكيت-الاتحاد-نايك-دراي-فيت-ستريك-تراك): جاكيت الاتحاد نايك دراي-فيد ستريك تراك للرجال - تصميم تقني أنيق للتدريب
+  Updated: 2026-12-12T15:37:21Z
+  Vendor: Nike
+  Product Type: جاكيتات
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0678/0597/0615/files/Image_10_08c5d1ff-a7c1-440c-8823-155747b53b73.jpg?v=1788343436
+  - [XS](https://shop.ittihadclub.sa/products/جاكيت-الاتحاد-نايك-دراي-فيت-ستريك-تراك?variant=49047808311479)
+    Availability: Available
+    Price: ‏449.00 ر.س.‏ SAR
+  - [S](https://shop.ittihadclub.sa/products/جاكيت-الاتحاد-نايك-دراي-فيت-ستريك-تراك?variant=49047808344247)
+    Availability: Available
+    Price: ‏449.00 ر.س.‏ SAR
+  - [M](https://shop.ittihadclub.sa/products/جاكيت-الاتحاد-نايك-دراي-فيت-ستريك-تراك?variant=49047808377015)
+    Availability: Available
+    Price: ‏449.00 ر.س.‏ SAR
+  - [L](https://shop.ittihadclub.sa/products/جاكيت-الاتحاد-نايك-دراي-فيت-ستريك-تراك?variant=49047808409783)
+    Availability: Available
+    Price: ‏449.00 ر.س.‏ SAR
+  - [XL](https://shop.ittihadclub.sa/products/جاكيت-الاتحاد-نايك-دراي-فيت-ستريك-تراك?variant=49047808442551)
+    Availability: Available
+    Price: ‏449.00 ر.س.‏ SAR
+  - [2XL](https://shop.ittihadclub.sa/products/جاكيت-الاتحاد-نايك-دراي-فيت-ستريك-تراك?variant=49047808475319)
+    Availability: Available
+    Price: ‏449.00 ر.س.‏ SAR
+  - [3XL](https://shop.ittihadclub.sa/products/جاكيت-الاتحاد-نايك-دراي-فيت-ستريك-تراك?variant=49047808508087)
+    Availability: Not Available
+    Price: ‏449.00 ر.س.‏ SAR
+- [بولو الاتحاد نايك 26/27 رجالي | المتجر الرسمي](https://shop.ittihadclub.sa/products/بولو-نادي-الاتحاد-رجالي): NK Polo DF Slim 2.0 - تصميم تقني للتدريب بتقنية Dri-FIT
+  Updated: 2026-12-10T22:44:26Z
+  Vendor: Nike
+  Product Type: بولو
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0678/0597/0615/files/Image_21.jpg?v=1788343498
+  - [XS](https://shop.ittihadclub.sa/products/بولو-نادي-الاتحاد-رجالي?variant=49051266416823)
+    Availability: Available
+    Price: ‏449.00 ر.س.‏ SAR
+  - [S](https://shop.ittihadclub.sa/products/بولو-نادي-الاتحاد-رجالي?variant=49051266449591)
+    Availability: Available
+    Price: ‏449.00 ر.س.‏ SAR
+  - [M](https://shop.ittihadclub.sa/products/بولو-نادي-الاتحاد-رجالي?variant=49051266482359)
+    Availability: Available
+    Price: ‏449.00 ر.س.‏ SAR
+  - [L](https://shop.ittihadclub.sa/products/بولو-نادي-الاتحاد-رجالي?variant=49051266515127)
+    Availability: Available
+    Price: ‏449.00 ر.س.‏ SAR
+  - [XL](https://shop.ittihadclub.sa/products/بولو-نادي-الاتحاد-رجالي?variant=49051266547895)
+    Availability: Available
+    Price: ‏449.00 ر.س.‏ SAR
+  - [2XL](https://shop.ittihadclub.sa/products/بولو-نادي-الاتحاد-رجالي?variant=49051266580663)
+    Availability: Available
+    Price: ‏449.00 ر.س.‏ SAR
+- [تيشيرت الاتحاد نايك 26/27 رجالي | المتجر الرسمي](https://shop.ittihadclub.sa/products/تيشيرت-نادي-الاتحاد-رجالي): اشترِ تيشيرت نادي الاتحاد الرجالي NK DF Verbiage Tee بتقنية Dri-FIT. متوفر بمقاسات XS إلى 2XL.
+  Updated: 2026-12-13T00:22:24Z
+  Vendor: Nike
+  Product Type: تيشيرتات
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0678/0597/0615/files/Image_3_b47cb695-0159-4bcf-8175-0b3dedf9cc71.jpg?v=1788345415
+  - [Gray / XS](https://shop.ittihadclub.sa/products/تيشيرت-نادي-الاتحاد-رجالي?variant=49051293614263)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0678/0597/0615/files/Image_5_101a25ff-cef1-45cf-9ef8-c490e28d000e.jpg?v=1788345405
+    Price: ‏179.00 ر.س.‏ SAR
+  - [Gray / S](https://shop.ittihadclub.sa/products/تيشيرت-نادي-الاتحاد-رجالي?variant=49051293647031)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0678/0597/0615/files/Image_5_101a25ff-cef1-45cf-9ef8-c490e28d000e.jpg?v=1788345405
+    Price: ‏179.00 ر.س.‏ SAR
+  - [Gray / M](https://shop.ittihadclub.sa/products/تيشيرت-نادي-الاتحاد-رجالي?variant=49051293679799)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0678/0597/0615/files/Image_5_101a25ff-cef1-45cf-9ef8-c490e28d000e.jpg?v=1788345405
+    Price: ‏179.00 ر.س.‏ SAR
+  - [Gray / L](https://shop.ittihadclub.sa/products/تيشيرت-نادي-الاتحاد-رجالي?variant=49051293712567)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0678/0597/0615/files/Image_5_101a25ff-cef1-45cf-9ef8-c490e28d000e.jpg?v=1788345405
+    Price: ‏179.00 ر.س.‏ SAR
+  - [Gray / XL](https://shop.ittihadclub.sa/products/تيشيرت-نادي-الاتحاد-رجالي?variant=49051293745335)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0678/0597/0615/files/Image_5_101a25ff-cef1-45cf-9ef8-c490e28d000e.jpg?v=1788345405
+    Price: ‏179.00 ر.س.‏ SAR
+  - [Gray / 2XL](https://shop.ittihadclub.sa/products/تيشيرت-نادي-الاتحاد-رجالي?variant=49051293778103)
+    Availability: Not Available
+    Image: https://cdn.shopify.com/s/files/1/0678/0597/0615/files/Image_5_101a25ff-cef1-45cf-9ef8-c490e28d000e.jpg?v=1788345405
+    Price: ‏179.00 ر.س.‏ SAR
+  - [Black / XS](https://shop.ittihadclub.sa/products/تيشيرت-نادي-الاتحاد-رجالي?variant=49104183427255)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0678/0597/0615/files/Image_3_b47cb695-0159-4bcf-8175-0b3dedf9cc71.jpg?v=1788345415
+    Price: ‏179.00 ر.س.‏ SAR
+  - [Black / S](https://shop.ittihadclub.sa/products/تيشيرت-نادي-الاتحاد-رجالي?variant=49104183460023)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0678/0597/0615/files/Image_3_b47cb695-0159-4bcf-8175-0b3dedf9cc71.jpg?v=1788345415
+    Price: ‏179.00 ر.س.‏ SAR
+  - [Black / M](https://shop.ittihadclub.sa/products/تيشيرت-نادي-الاتحاد-رجالي?variant=49104183492791)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0678/0597/0615/files/Image_3_b47cb695-0159-4bcf-8175-0b3dedf9cc71.jpg?v=1788345415
+    Price: ‏179.00 ر.س.‏ SAR
+  - [Black / L](https://shop.ittihadclub.sa/products/تيشيرت-نادي-الاتحاد-رجالي?variant=49104183525559)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0678/0597/0615/files/Image_3_b47cb695-0159-4bcf-8175-0b3dedf9cc71.jpg?v=1788345415
+    Price: ‏179.00 ر.س.‏ SAR
+  - [Black / XL](https://shop.ittihadclub.sa/products/تيشيرت-نادي-الاتحاد-رجالي?variant=49104183558327)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0678/0597/0615/files/Image_3_b47cb695-0159-4bcf-8175-0b3dedf9cc71.jpg?v=1788345415
+    Price: ‏179.00 ر.س.‏ SAR
+  - [Black / 2XL](https://shop.ittihadclub.sa/products/تيشيرت-نادي-الاتحاد-رجالي?variant=49104183591095)
+    Availability: Not Available
+    Image: https://cdn.shopify.com/s/files/1/0678/0597/0615/files/Image_3_b47cb695-0159-4bcf-8175-0b3dedf9cc71.jpg?v=1788345415
+    Price: ‏179.00 ر.س.‏ SAR
+- [صمّم قميصك](https://shop.ittihadclub.sa/products/design-your-jersey)
+  Updated: 2026-12-08T08:38:38Z
+  Vendor: Al Ittihad Club - نادي الاتحاد
+  Product Type: easify_addon_product
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0678/0597/0615/files/NK_NKIR1006_719IT27_2050005234182_1.jpg?v=1794908648
+  - [الأساسي](https://shop.ittihadclub.sa/products/design-your-jersey?variant=58011350925495)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0678/0597/0615/files/ICC-Home-3D-Back-Easify-2048px.jpg?v=1795428795
+    Price: ‏0.00 ر.س.‏ SAR
+  - [الاحتياطي](https://shop.ittihadclub.sa/products/design-your-jersey?variant=58011350958263)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0678/0597/0615/files/ICC-Away-3D-Back-Easify-2048px.jpg?v=1795428816
+    Price: ‏0.00 ر.س.‏ SAR
+  - [الثالث](https://shop.ittihadclub.sa/products/design-your-jersey?variant=58011350991031)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0678/0597/0615/files/ICC-Third-3D-Back-Easify-2048px.jpg?v=1795428840
+    Price: ‏0.00 ر.س.‏ SAR
+[List Continued](https://shop.ittihadclub.sa/a/llms-agent/llms.txt?shop=al-ittihad-club.myshopify.com&type=PRODUCTS&cursor=eyJsYXN0X2lkIjo4ODExNzYyNDE3ODQ3LCJsYXN0X3ZhbHVlIjoiODgxMTc2MjQxNzg0NyJ9)
 
 ## Collections
 
 - [جميع الأطقم](https://shop.ittihadclub.sa/collections/kits): تسوّق جميع أطقم نادي الاتحاد الرسمية: الأساسي والاحتياطي والثالث. نايك أصلي 100% مع طباعة الاسم والرقم. شحن مجاني فوق 200 ر.س وتقسيط مع تابي وتمارا.
-  Updated: 2026-12-05T12:16:08Z
-  Total Products: 29
+  Updated: 2026-12-13T13:24:02Z
+  Total Products: 30
 - [التدريب](https://shop.ittihadclub.sa/collections/training): ملابس تدريب نادي الاتحاد الرسمية — جاكيتات، بناطيل، وتيشيرتات نايك Dri-FIT. نفس ما يرتديه اللاعبون. شحن مجاني فوق 200 ر.س.
-  Updated: 2026-12-05T12:16:08Z
-  Total Products: 32
+  Updated: 2026-12-13T13:24:02Z
+  Total Products: 34
 - [الاكسسوارات](https://shop.ittihadclub.sa/collections/accessories): تسوق إكسسوارات نادي الاتحاد الرسمية — شنط، أعلام، أكواب، شالات، وهدايا رسمية. منتجات أصلية 100%. شحن مجاني فوق 200 ر.س.
-  Updated: 2026-12-05T12:16:08Z
-  Total Products: 95
-- [Digital Goods VAT Tax](https://shop.ittihadclub.sa/collections/digital-goods-vat-tax)
-  Updated: 2026-10-21T11:19:18Z
-  Total Products: 0
+  Updated: 2026-12-13T21:15:49Z
+  Total Products: 98
 - [نسائي](https://shop.ittihadclub.sa/collections/نسائي): أطقم نادي الاتحاد النسائية الرسمية: القميص الأساسي والاحتياطي 26/27 والشورت بقصة نسائية من نايك، مقاسات XS-XL. أصلية 100% وشحن مجاني فوق 200 ر.س.
-  Updated: 2026-12-05T12:16:08Z
+  Updated: 2026-12-13T12:18:27Z
   Total Products: 7
 - [رجال](https://shop.ittihadclub.sa/collections/رجالي): أطقم وملابس نادي الاتحاد للرجال: الطقم الأساسي والاحتياطي 26/27، تيشيرتات، هوديز، جاكيتات وشورتات نايك الأصلية. شحن مجاني فوق 200 ر.س.
-  Updated: 2026-12-05T12:16:08Z
-  Total Products: 71
+  Updated: 2026-12-13T13:24:02Z
+  Total Products: 75
 - [قسم الاطفال](https://shop.ittihadclub.sa/collections/اطفال): أطقم نادي الاتحاد للأطفال الرسمية — تيشيرتات وشورتات نايك بمقاسات 4-14 سنة. هدية مثالية لصغار المشجعين. أصلية 100%.
-  Updated: 2026-12-05T12:16:08Z
+  Updated: 2026-12-13T12:18:27Z
   Total Products: 29
 - [تخفيضات](https://shop.ittihadclub.sa/collections/تخفيضات): تسوق تخفيضات المتجر الرسمي لنادي الاتحاد — خصومات حتى 70% على الأطقم، ملابس التدريب، والإكسسوارات. كميات محدودة.
-  Updated: 2026-12-05T12:16:08Z
-  Total Products: 232
+  Updated: 2026-12-13T22:00:13Z
+  Total Products: 184
 - [الطقم الاساسي 25/26](https://shop.ittihadclub.sa/collections/25-26-القميص-الاساسي): طقم نادي الاتحاد الأساسي الجديد 25/26 — فئة اللاعبين، الملعب، والجمهور. نايك Dri-FIT أصلي 100%. اطلب الآن!
-  Updated: 2026-12-05T12:16:08Z
-  Total Products: 12
+  Updated: 2026-12-13T13:24:02Z
+  Total Products: 13
 - [مجموعة المشجع الاساسية](https://shop.ittihadclub.sa/collections/ملابس): كل ما يحتاجه مشجع الاتحاد في مكان واحد — أطقم، إكسسوارات، وهدايا رسمية. شحن مجاني داخل المملكة.
-  Updated: 2026-12-04T12:19:20Z
-  Total Products: 23
+  Updated: 2026-12-13T22:00:13Z
+  Total Products: 24
 - [ناشئين](https://shop.ittihadclub.sa/collections/ناشئين): أطقم الاتحاد للناشئين - مقاسات الشباب من 12-18 سنة. تيشيرتات أصلية بجودة اللاعبين. نايك Dri-FIT. شحن سريع
-  Updated: 2026-12-05T12:16:08Z
+  Updated: 2026-12-13T12:18:27Z
   Total Products: 12
 - [مواليد](https://shop.ittihadclub.sa/collections/baby-مواليد): أطقم الاتحاد للمواليد - مقاسات 3-24 شهر. ألبسي طفلك ألوان النمور من الصغر! هدية مثالية للمولود الجديد
-  Updated: 2026-12-04T12:19:20Z
+  Updated: 2026-12-10T22:45:38Z
   Total Products: 2
 - [25/26 جميع منتجات](https://shop.ittihadclub.sa/collections/25-26): تسوق جميع منتجات نادي الاتحاد الرسمية لموسم 25/26 — أطقم أساسي واحتياطي وثالث، ملابس تدريب وإكسسوارات. نايك أصلي 100%.
-  Updated: 2026-12-05T12:16:08Z
-  Total Products: 41
+  Updated: 2026-12-13T13:24:02Z
+  Total Products: 43
 - [الطقم الاحتياطي 25/26](https://shop.ittihadclub.sa/collections/away-25-26): طقم نادي الاتحاد الاحتياطي 25/26 — تصميم أسود أنيق للموسم الجديد. نايك Dri-FIT أصلي 100%. شحن مجاني فوق 200 ر.س.
-  Updated: 2026-12-05T12:16:08Z
+  Updated: 2026-12-12T12:21:48Z
   Total Products: 9
 - [الأوشحة والأعلام](https://shop.ittihadclub.sa/collections/شالات): شالات الاتحاد الرسمية - ارفع شالك في المدرجات! تصاميم مميزة بألوان النادي. هدية مثالية لمشجعي النمور
-  Updated: 2026-12-04T12:19:20Z
+  Updated: 2026-12-12T12:21:48Z
   Total Products: 12
 - [مجموعة اكواب](https://shop.ittihadclub.sa/collections/mugs): أكواب الاتحاد الرسمية - ابدأ يومك مع النمور! مجات بتصاميم مميزة وشعار النادي. هدية مثالية للمشجعين
   Updated: 2026-10-23T11:31:53Z
   Total Products: 5
 - [مجموعة تصاميم 25/26](https://shop.ittihadclub.sa/collections/25-26-graphics-collection): مجموعة جرافيكس الاتحاد 25/26 — تيشيرتات كاجوال بتصاميم مميزة للاستخدام اليومي خارج الملعب. منتجات أصلية 100%.
-  Updated: 2026-12-04T12:19:20Z
+  Updated: 2026-12-13T22:00:13Z
   Total Products: 16
 - [اعلام](https://shop.ittihadclub.sa/collections/اعلام): أعلام الاتحاد الرسمية - ارفع راية النمور! أعلام بأحجام متعددة للمنزل والسيارة والمدرجات. منتجات أصلية
-  Updated: 2026-12-04T12:19:20Z
+  Updated: 2026-12-12T12:21:48Z
   Total Products: 6
 - [طقم حارس الاتحاد 25/26](https://shop.ittihadclub.sa/collections/goalkeeper): طقم حارس نادي الاتحاد الرسمي 25/26 — تصميم مميز للبطل. نايك Dri-FIT أصلي 100%. شحن مجاني فوق 200 ر.س.
-  Updated: 2026-10-30T08:03:03Z
+  Updated: 2026-12-08T13:30:34Z
   Total Products: 3
 - [مجموعة الإرث المستدام](https://shop.ittihadclub.sa/collections/fc88-1): مجموعة الإرث المستدام من نادي الاتحاد — تصميم تراثي فاخر يجمع بين الأصالة والاستدامة. اطلب الآن.
-  Updated: 2026-12-03T12:16:53Z
+  Updated: 2026-12-06T12:18:17Z
   Total Products: 5
 - [الطقم الثالث 25/26](https://shop.ittihadclub.sa/collections/الطقم-الثالث-25-26): طقم نادي الاتحاد الثالث 25/26 — تصميم حصري وفريد للمناسبات الخاصة. نايك أصلي. إصدار محدود — اطلب الآن!
-  Updated: 2026-12-05T12:16:08Z
+  Updated: 2026-12-12T12:21:48Z
   Total Products: 10
 - [شنط](https://shop.ittihadclub.sa/collections/bags): تسوّق حقائب نادي الاتحاد الرسمية: حقائب رياضية وحقائب سفر وحقائب يومية بهوية النادي الأصلية. شحن مجاني للطلبات التي تزيد عن 200 ريال سعودي.
-  Updated: 2026-12-03T12:16:53Z
+  Updated: 2026-12-09T01:11:35Z
   Total Products: 11
 - [هدايا](https://shop.ittihadclub.sa/collections/gifts): اعثر على الهدية المثالية من نادي الاتحاد. أوشحة وأكواب وميداليات مفاتيح ودبابيس وغيرها، مثالية لكل مشجع للنمور. شحن سريع داخل السعودية ودول الخليج.
-  Updated: 2026-12-01T12:19:00Z
+  Updated: 2026-12-12T12:21:48Z
   Total Products: 9
 - [كاجول](https://shop.ittihadclub.sa/collections/casual): تسوّق ملابس نادي الاتحاد الكاجوال: تيشيرتات وهوديات وملابس لايف ستايل يومية لمشجعي النمور. تصاميم أصلية للنادي للاستخدام اليومي في السعودية ودول الخليج.
-  Updated: 2026-12-05T12:16:08Z
+  Updated: 2026-12-13T12:18:27Z
   Total Products: 6
 - [مجموعة باك تو باك](https://shop.ittihadclub.sa/collections/back-to-back): احتفل بلقبي دوري روشن السعودي المتتاليين لنادي الاتحاد مع منتجات تذكارية حصرية. تسوّق المجموعة الرسمية.
-  Updated: 2026-11-12T08:04:40Z
+  Updated: 2026-12-08T13:30:35Z
   Total Products: 6
 - [مجموعة مارس](https://shop.ittihadclub.sa/collections/new-drop): Be first to shop the latest Ittihad FC drops — new kits, apparel & accessories added regularly. Fast shipping across Saudi Arabia & GCC.
-  Updated: 2026-12-05T12:16:08Z
+  Updated: 2026-12-13T12:18:27Z
   Total Products: 42
 - [مجموعة نايكي × الاتحاد](https://shop.ittihadclub.sa/collections/nike-ittihad-collection): اكتشف مجموعة نايك × الاتحاد الرسمية. أطقم مباريات وملابس تدريب عالية الأداء صُممت خصيصاً للنمور. تسوّق الآن.
-  Updated: 2026-11-24T12:15:07Z
-  Total Products: 9
+  Updated: 2026-12-13T12:18:27Z
+  Total Products: 10
 - [تيشيرتات](https://shop.ittihadclub.sa/collections/t-shirts): تسوّق تيشيرتات نادي الاتحاد الرسمية: تصاميم جماهيرية وتيفو وتيشيرتات نايك 26/27 للرجال والنساء والأطفال. أصلية 100% وشحن مجاني فوق 200 ر.س.
-  Updated: 2026-12-04T12:19:20Z
-  Total Products: 54
+  Updated: 2026-12-13T13:24:02Z
+  Total Products: 56
 - [شورتات وبناطيل رياضية](https://shop.ittihadclub.sa/collections/shorts-joggers): تسوق شورتات وبناطيل نادي الاتحاد الرسمية — نايك Dri-FIT للتدريب والاستخدام اليومي. أصلية 100%. شحن مجاني فوق 200 ر.س.
-  Updated: 2026-12-05T12:16:08Z
+  Updated: 2026-12-13T12:18:27Z
   Total Products: 22
 - [هوديز وجاكيتات](https://shop.ittihadclub.sa/collections/hoodies-jackets): تسوق هوديز وجاكيتات نادي الاتحاد الرسمية — نايك Dri-FIT وFleece أصلية للرجال والنساء والأطفال. شحن مجاني فوق 200 ر.س.
-  Updated: 2026-12-05T12:16:08Z
-  Total Products: 25
+  Updated: 2026-12-13T22:00:13Z
+  Total Products: 26
 - [الأطقم](https://shop.ittihadclub.sa/collections/jerseys): تسوّق أطقم نادي الاتحاد الرسمية: الأساسي والاحتياطي 26/27 وأطقم 25/26 للرجال والنساء والأطفال. نايك أصلي 100%، طباعة الاسم والرقم، وشحن مجاني فوق 200 ر.س.
-  Updated: 2026-12-05T12:16:08Z
-  Total Products: 29
+  Updated: 2026-12-13T13:24:02Z
+  Total Products: 30
 - [ما وصل حديثاً](https://shop.ittihadclub.sa/collections/new-arrivals): أحدث منتجات المتجر الرسمي لنادي الاتحاد: أطقم 26/27 الجديدة، تيشيرتات، هوديز وإكسسوارات. كن أول من يقتنيها. شحن مجاني فوق 200 ر.س.
-  Updated: 2026-12-05T12:16:08Z
-  Total Products: 347
+  Updated: 2026-12-13T22:00:13Z
+  Total Products: 356
 - [ساعات Nuun](https://shop.ittihadclub.sa/collections/nuun-watches): تسوّق مجموعة ساعات Nuun الحصرية من نادي الاتحاد. ساعات بإصدار محدود صُنعت لمشجعي النمور الحقيقيين. منتجات رسمية من النادي.
   Updated: 2026-11-21T12:15:13Z
   Total Products: 4
 - [مجموعة ريترو](https://shop.ittihadclub.sa/collections/retro-collections): احتفل بإرث نادي الاتحاد مع أطقم مستوحاة من الطراز الريترو وملابس تراثية. تصاميم كلاسيكية لمشجعي النمور الحقيقيين.
-  Updated: 2026-12-05T12:16:08Z
+  Updated: 2026-12-13T12:18:27Z
   Total Products: 10
 - [المجموعة الأساسية](https://shop.ittihadclub.sa/collections/essential-collections): تسوّق أساسيات نادي الاتحاد: ملابس يومية للمشجعين وتيشيرتات وإكسسوارات. منتجات النادي عالية الجودة لمشجعي النمور في السعودية ودول الخليج.
-  Updated: 2026-12-05T12:16:08Z
+  Updated: 2026-12-13T12:18:27Z
   Total Products: 18
 - [مجموعة بلاك آوت](https://shop.ittihadclub.sa/collections/blackout-collections): اكتشف إصدار بلاك آوت من نادي الاتحاد: ملابس وإكسسوارات سوداء بالكامل بتصميم جريء لأكثر مشجعي النمور إخلاصاً.
-  Updated: 2026-12-05T12:16:08Z
+  Updated: 2026-12-13T12:18:27Z
   Total Products: 13
 - [جميع المنتجات](https://shop.ittihadclub.sa/collections/all-products): تصفح متجر نادي الاتحاد الكامل: الأطقم والساعات والملابس الكاجوال والإكسسوارات وغيرها. منتجات أصلية 100%. شحن سريع داخل السعودية ودول الخليج.
-  Updated: 2026-12-05T12:16:08Z
-  Total Products: 349
+  Updated: 2026-12-13T22:00:13Z
+  Total Products: 358
 - [منتجات الاتحاد](https://shop.ittihadclub.sa/collections/wiser-ai-collection-do-not-delete)
-  Updated: 2026-12-05T12:16:08Z
-  Total Products: 345
+  Updated: 2026-12-13T22:00:13Z
+  Total Products: 354
 - [أكمل طقمك](https://shop.ittihadclub.sa/collections/wiser-ai-featured-products)
-  Updated: 2026-12-05T12:16:08Z
-  Total Products: 16
+  Updated: 2026-12-13T12:18:27Z
+  Total Products: 17
 - [إكسسوارات مقترحة](https://shop.ittihadclub.sa/collections/wiser-ai-accessories-cart-page)
-  Updated: 2026-12-05T12:16:08Z
-  Total Products: 95
+  Updated: 2026-12-13T21:15:49Z
+  Total Products: 98
 - [قبعات](https://shop.ittihadclub.sa/collections/caps): تسوّق كاب نادي الاتحاد الرسمي. تصاميم أصيلة بشعار النادي وجودة عالية. شحن سريع لجميع مناطق المملكة والخليج.
-  Updated: 2026-12-02T12:16:42Z
-  Total Products: 13
+  Updated: 2026-12-13T13:24:02Z
+  Total Products: 14
 - [كرات نادي الاتحاد](https://shop.ittihadclub.sa/collections/كرات-نادي-الاتحاد): كرات نادي الاتحاد — حيث تلتقي الروح الرياضية بهوية النادي الأصيلة. اكتشف تشكيلتنا الحصرية من الكرات الرسمية، المصممة لكل من يعيش لحظات الملعب ويقتني إرث الأصفر والأسود.
-  Updated: 2026-12-04T12:19:20Z
-  Total Products: 9
+  Updated: 2026-12-13T12:18:27Z
+  Total Products: 10
 - [الطقم الاساسي 26/27](https://shop.ittihadclub.sa/collections/الطقم-الاساسي-27-26): تسوّق قميص الاتحاد الأساسي 26/27 الرسمي من نايك: رجالي، نسائي، ناشئين وأطفال. فئة الملعب واللاعبين مع طباعة الاسم والرقم. شحن مجاني فوق 200 ر.س.
-  Updated: 2026-12-04T12:19:20Z
-  Total Products: 8
+  Updated: 2026-12-13T09:54:04Z
+  Total Products: 9
 - [مجموعة كرة السلة](https://shop.ittihadclub.sa/collections/basketball-collection): كل ما يحتاجه عشاق كرة السلة في مكان واحد. تضم هذه المجموعة أفضل منتجات نادي الاتحاد المخصصة لمحبي اللعبة، من الملابس الرسمية إلى الإكسسوارات التي تحمل ألوان النادي بفخر داخل الملعب وخارجه.
   Updated: 2026-11-27T12:16:42Z
   Total Products: 2
 - [فئة اللاعبين](https://shop.ittihadclub.sa/collections/فئة-اللاعبين): فئة اللاعبين "الطقم الرسمي بأعلى مواصفات — حصري للمحترفين."
-  Updated: 2026-12-05T12:16:08Z
+  Updated: 2026-12-12T12:21:48Z
   Total Products: 6
 - [فئة الملعب](https://shop.ittihadclub.sa/collections/فئة-الملعب): فئة الملعب "تجربة كاملة بجودة تليق بيوم المباراة."
-  Updated: 2026-12-05T12:16:08Z
-  Total Products: 14
+  Updated: 2026-12-13T13:24:03Z
+  Total Products: 15
 - [فئة الجمهور](https://shop.ittihadclub.sa/collections/فئة-الجمهور): فئة الجمهور "كل ما يحتاجه المشجع ليُعلن انتماءه بفخر."
-  Updated: 2026-12-05T12:16:08Z
+  Updated: 2026-12-12T12:21:48Z
   Total Products: 6
 - [الطقم الاحتياطي 26/27](https://shop.ittihadclub.sa/collections/away-26-27): تسوّق الطقم الاحتياطي الرسمي 26/27 لنادي الاتحاد من نايك. قمصان وشورتات أصلية للرجال والنساء والناشئين. شحن مجاني للطلبات فوق 200 ريال.
-  Updated: 2026-12-05T12:16:08Z
+  Updated: 2026-12-13T12:18:27Z
   Total Products: 5
 - [تسوق حسب اللاعب](https://shop.ittihadclub.sa/collections/shop-by-player): تسوّق قمصان الاتحاد حسب اللاعب. اختر نجمك المفضل من النمور، وأضف طباعة الاسم والرقم الرسمية، والبس قميص الفريق.
   Updated: 2026-10-30T06:44:14Z
   Total Products: 0
 - [دبابيس](https://shop.ittihadclub.sa/collections/pins-keychains): دبابيس وميداليات مفاتيح رسمية بشعار نادي الاتحاد. مقتنيات صغيرة وهدايا سهلة تناسب كل اتحادي. أضفها لطلبك واقترب من الشحن المجاني.
-  Updated: 2026-12-04T12:19:20Z
+  Updated: 2026-12-12T12:21:48Z
   Total Products: 15
 - [Staff ](https://shop.ittihadclub.sa/collections/full-price-staff-): Full price products eligible for the Ittihad staff .
-  Updated: 2026-12-05T12:16:08Z
-  Total Products: 114
+  Updated: 2026-12-13T21:15:49Z
+  Total Products: 171
 - [مجموعة جمهور الذهب](https://shop.ittihadclub.sa/collections/مجموعة-جمهور-الذهب): مجموعة جمهور الذهب من نادي الاتحاد. تيشيرتات وهوديز وشورتات رسمية للجمهور الذي لا يغيب عن أي مباراة.
-  Updated: 2026-12-05T12:16:08Z
-  Total Products: 91
+  Updated: 2026-12-13T21:15:49Z
+  Total Products: 95
 - [تصفية أطقم موسم 25/26](https://shop.ittihadclub.sa/collections/25-26-season-kits-): أطقم الاتحاد الرسمية لموسم 25/26، الأساسي والاحتياطي والثالث، بأسعار التصفية. منتجات نايك أصلية حتى نفاد الكمية.
-  Updated: 2026-12-05T12:16:08Z
-  Total Products: 33
-- [الطقم الثالث 26/27](https://shop.ittihadclub.sa/collections/third-kit-26-27): تسوق مجموعة الطقم الثالث لنادي الاتحاد لموسم 2026/2027.
-  Updated: 2026-10-16T11:21:37Z
-  Total Products: 0
+  Updated: 2026-12-13T13:24:03Z
+  Total Products: 34
 - [أكمل طقمك 26/27](https://shop.ittihadclub.sa/collections/أكمل-طقمك-26-27)
-  Updated: 2026-12-04T12:19:20Z
-  Total Products: 5
-- [WELCOME10 - Full-price products](https://shop.ittihadclub.sa/collections/welcome10-full-price-products)
-  Updated: 2026-10-21T11:19:46Z
-  Total Products: 0
-- [يوسف النصيري](https://shop.ittihadclub.sa/collections/player-en-nesyri): تسوّق قميص يوسف النصيري رقم 21 الرسمي من متجر نادي الاتحاد – طقم 26/27 باسم ورقم لاعبك المفضل.
-  Updated: 2026-12-04T12:19:20Z
-  Total Products: 8
-- [بريدراغ رايكوفيش](https://shop.ittihadclub.sa/collections/player-rajkovic): تسوّق قميص بريدراغ رايكوفيش رقم 1 الرسمي من متجر نادي الاتحاد – طقم 26/27 باسم ورقم لاعبك المفضل.
-  Updated: 2026-12-04T12:19:20Z
-  Total Products: 8
-- [محمد العبسي](https://shop.ittihadclub.sa/collections/player-al-absi): تسوّق قميص محمد العبسي رقم 50 الرسمي من متجر نادي الاتحاد – طقم 26/27 باسم ورقم لاعبك المفضل.
-  Updated: 2026-12-04T12:19:20Z
-  Total Products: 8
-- [أسامة المرمش](https://shop.ittihadclub.sa/collections/player-al-mermesh): تسوّق قميص أسامة المرمش رقم 88 الرسمي من متجر نادي الاتحاد – طقم 26/27 باسم ورقم لاعبك المفضل.
-  Updated: 2026-12-04T12:19:20Z
-  Total Products: 8
-- [دانيلو بيريرا](https://shop.ittihadclub.sa/collections/player-danilo-pereira): تسوّق قميص دانيلو بيريرا رقم 2 الرسمي من متجر نادي الاتحاد – طقم 26/27 باسم ورقم لاعبك المفضل.
-  Updated: 2026-12-04T12:19:20Z
-  Total Products: 8
-- [يان كارلو سيميتش](https://shop.ittihadclub.sa/collections/player-simic): تسوّق قميص يان كارلو سيميتش رقم 4 الرسمي من متجر نادي الاتحاد – طقم 26/27 باسم ورقم لاعبك المفضل.
-  Updated: 2026-12-04T12:19:20Z
-  Total Products: 8
-- [سعد الموسى](https://shop.ittihadclub.sa/collections/player-al-mousa): تسوّق قميص سعد الموسى رقم 6 الرسمي من متجر نادي الاتحاد – طقم 26/27 باسم ورقم لاعبك المفضل.
-  Updated: 2026-12-04T12:19:20Z
-  Total Products: 8
-- [مهند الشنقيطي](https://shop.ittihadclub.sa/collections/player-al-shanqiti): تسوّق قميص مهند الشنقيطي رقم 13 الرسمي من متجر نادي الاتحاد – طقم 26/27 باسم ورقم لاعبك المفضل.
-  Updated: 2026-12-04T12:19:20Z
-  Total Products: 8
-- [حسن كادش](https://shop.ittihadclub.sa/collections/player-kadesh): تسوّق قميص حسن كادش رقم 15 الرسمي من متجر نادي الاتحاد – طقم 26/27 باسم ورقم لاعبك المفضل.
-  Updated: 2026-12-04T12:19:20Z
-  Total Products: 8
-- [أحمد شراحيلي](https://shop.ittihadclub.sa/collections/player-sharahili): تسوّق قميص أحمد شراحيلي رقم 20 الرسمي من متجر نادي الاتحاد – طقم 26/27 باسم ورقم لاعبك المفضل.
-  Updated: 2026-12-04T12:19:20Z
-  Total Products: 8
-- [فارس عابدي](https://shop.ittihadclub.sa/collections/player-abdi): تسوّق قميص فارس عابدي رقم 25 الرسمي من متجر نادي الاتحاد – طقم 26/27 باسم ورقم لاعبك المفضل.
-  Updated: 2026-12-04T12:19:20Z
-  Total Products: 8
-- [أحمد الجليدان](https://shop.ittihadclub.sa/collections/player-al-julaydan): تسوّق قميص أحمد الجليدان رقم 32 الرسمي من متجر نادي الاتحاد – طقم 26/27 باسم ورقم لاعبك المفضل.
-  Updated: 2026-12-04T12:19:20Z
-  Total Products: 8
-- [معاذ فقيهي](https://shop.ittihadclub.sa/collections/player-faqihi): تسوّق قميص معاذ فقيهي رقم 42 الرسمي من متجر نادي الاتحاد – طقم 26/27 باسم ورقم لاعبك المفضل.
-  Updated: 2026-12-04T12:19:20Z
-  Total Products: 8
-- [محمد برناوي](https://shop.ittihadclub.sa/collections/player-barnawi): تسوّق قميص محمد برناوي رقم 66 الرسمي من متجر نادي الاتحاد – طقم 26/27 باسم ورقم لاعبك المفضل.
-  Updated: 2026-12-04T12:19:20Z
-  Total Products: 8
-- [ريتشارد ريوس](https://shop.ittihadclub.sa/collections/player-rios): تسوّق قميص ريتشارد ريوس رقم 5 الرسمي من متجر نادي الاتحاد – طقم 26/27 باسم ورقم لاعبك المفضل.
-  Updated: 2026-12-04T12:19:20Z
-  Total Products: 8
-- [مختار علي](https://shop.ittihadclub.sa/collections/player-mukhtar-ali): تسوّق قميص مختار علي رقم 8 الرسمي من متجر نادي الاتحاد – طقم 26/27 باسم ورقم لاعبك المفضل.
-  Updated: 2026-12-04T12:19:20Z
-  Total Products: 8
-- [حسام عوار](https://shop.ittihadclub.sa/collections/player-aouar): تسوّق قميص حسام عوار رقم 10 الرسمي من متجر نادي الاتحاد – طقم 26/27 باسم ورقم لاعبك المفضل.
-  Updated: 2026-12-04T12:19:20Z
-  Total Products: 8
-- [محمدو دومبيا](https://shop.ittihadclub.sa/collections/player-doumbia): تسوّق قميص محمدو دومبيا رقم 17 الرسمي من متجر نادي الاتحاد – طقم 26/27 باسم ورقم لاعبك المفضل.
-  Updated: 2026-12-04T12:19:20Z
-  Total Products: 8
+  Updated: 2026-12-13T12:18:27Z
+  Total Products: 6
 - [26/27 الطقم الثالث](https://shop.ittihadclub.sa/collections/third-kit)
-  Updated: 2026-12-05T12:16:08Z
+  Updated: 2026-12-10T22:48:45Z
   Total Products: 4
 - [Full Price](https://shop.ittihadclub.sa/collections/full-price)
-  Updated: 2026-12-05T12:16:08Z
-  Total Products: 133
+  Updated: 2026-12-13T21:15:49Z
+  Total Products: 190
 - [جمعة الأصفر والأسود](https://shop.ittihadclub.sa/collections/جمعة-الأصفر-والأسود)
-  Updated: 2026-12-05T12:16:08Z
-  Total Products: 49
-- [عروض الجمعة – الشورتات](https://shop.ittihadclub.sa/collections/عروض-الجمعة-الشورتات)
-  Updated: 2026-12-04T12:19:20Z
-  Total Products: 4
+  Updated: 2026-12-13T13:24:03Z
+  Total Products: 53
 - [عروض الجمعة – ملابس الجمهور](https://shop.ittihadclub.sa/collections/عروض-الجمعة-ملابس-الجمهور)
-  Updated: 2026-12-04T12:19:20Z
-  Total Products: 13
+  Updated: 2026-12-13T13:24:03Z
+  Total Products: 15
 - [عروض الجمعة – الأطفال](https://shop.ittihadclub.sa/collections/عروض-الجمعة-الأطفال)
-  Updated: 2026-12-05T12:16:08Z
+  Updated: 2026-12-12T12:21:48Z
   Total Products: 7
 - [عروض الجمعة – التدريب](https://shop.ittihadclub.sa/collections/عروض-الجمعة-التدريب)
-  Updated: 2026-12-04T12:19:20Z
-  Total Products: 7
-- [عروض الجمعة – الأطقم](https://shop.ittihadclub.sa/collections/عروض-الجمعة-الأطقم)
-  Updated: 2026-12-05T12:16:08Z
+  Updated: 2026-12-13T13:24:03Z
   Total Products: 8
+- [عروض الجمعة – الأطقم](https://shop.ittihadclub.sa/collections/عروض-الجمعة-الأطقم)
+  Updated: 2026-12-13T12:18:27Z
+  Total Products: 9
+- [هدايا بأقل من 50 ريال](https://shop.ittihadclub.sa/collections/هدايا-بأقل-من-50-ريال)
+  Updated: 2026-12-12T12:21:48Z
+  Total Products: 57
 
 ## Blogs
 
