@@ -6,7 +6,7 @@
 - Timezone: Europe/Amsterdam
 - Created At: 2025-12-07T00:30:26Z
 - Contact Email: info@femeniqa.com
-- Updated At: 2026-12-07T00:16:56.395Z
+- Updated At: 2026-12-14T00:19:25.307Z
 
 ## Products
 
@@ -3816,7 +3816,7 @@
 ## Policies
 
 - [Privacy Policy](https://femeniqa.com/policies/privacy-policy)
-  Updated: 2026-10-29T21:59:30Z
+  Updated: 2026-12-09T16:22:08Z
 - [Shipping Policy](https://femeniqa.com/policies/shipping-policy)
   Updated: 2026-11-01T15:04:17Z
 - [Refund Policy](https://femeniqa.com/policies/refund-policy)
