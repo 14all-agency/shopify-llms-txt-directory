@@ -14,7 +14,7 @@ Based in Queensland, Australia, and inspired by the Whitsundays, Summer Rayes co
 - Timezone: Australia/Brisbane
 - Created At: 2025-04-03T08:16:52Z
 - Contact Email: nikki@summerrayes.com.au
-- Updated At: 2026-12-07T00:43:54.992Z
+- Updated At: 2026-12-14T00:46:18.016Z
 
 Summer Rayes is an Australian-made natural skincare brand designed specifically for teens and tweens. Our mission is to simplify skincare for young, sensitive, and breakout-prone skin using gentle, effective, and clean formulations.
 
@@ -23,21 +23,21 @@ We focus on easy daily routines powered by natural ingredients and Australian bo
 ## Products
 
 - [Wave Wash Enzyme Cleanser | Teen Skincare | Summer Rayes](https://summerrayes.com.au/products/enzyme-cleanser): Gentle teen cleanser with fruit enzymes | Clears pores, calms breakouts & smooths skin | Australian-made, natural & sensitive-skin safe
-  Updated: 2026-10-18T22:39:31Z
+  Updated: 2026-12-10T21:40:35Z
   Vendor: Summer Rayes
   Product Type: cleanser
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0586/4613/4913/files/Wave_Wash_OA1.jpg?v=1769115787
   Price: $34.00 AUD
 - [Sea Mist Teen Anti-Blemish Toning Mist](https://summerrayes.com.au/products/anti-blemish-toning-mist): Gentle toning mist for teens & tweens | Balances oil, calms breakouts & hydrates with Aussie botanicals | Natural, fresh glow daily
-  Updated: 2026-11-30T22:18:15Z
+  Updated: 2026-12-10T21:40:35Z
   Vendor: Summer Rayes
   Product Type: toner
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0586/4613/4913/files/Sea_Mist_OA1.jpg?v=1769083002
   Price: $34.00 AUD
 - [Glow Drops Vitamin B Serum | Teen Skincare | Summer Rayes](https://summerrayes.com.au/products/vitamin-b-serum): Lightweight Vitamin B serum for teens & tweens | Balances oil, calms breakouts & soothes sensitive skin | Australian-made & fragrance free
-  Updated: 2026-12-05T23:18:15Z
+  Updated: 2026-12-08T03:12:06Z
   Vendor: Summer Rayes
   Product Type: serum
   Availability: Available
@@ -51,14 +51,14 @@ We focus on easy daily routines powered by natural ingredients and Australian bo
   Image: https://cdn.shopify.com/s/files/1/0586/4613/4913/files/Clear_Tide_OA1.jpg?v=1769115786
   Price: $34.00 AUD
 - [Calm Surf Teen Moisturiser | Teen Skincare | Summer Rayes](https://summerrayes.com.au/products/anti-blemish-lotion): Lightweight teen lotion to calm blemishes & balance oily skin | Natural Aussie botanicals hydrate, clarify & boost glow daily
-  Updated: 2026-10-10T08:42:06Z
+  Updated: 2026-12-10T21:40:35Z
   Vendor: Summer Rayes
   Product Type: moisturiser
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0586/4613/4913/files/Calm_Surf_OA1.jpg?v=1769115786
   Price: $34.00 AUD
 - [Dew Mist - Hydrating Toning Mist | Summer Rayes Skincare](https://summerrayes.com.au/products/hydrating-toning-mist): Hydrating toning mist for teens & tweens | Brightens, refreshes & exfoliates gently | Clean, natural & vitamin-packed | good for dry, sensitive and young skin.
-  Updated: 2026-10-13T10:03:06Z
+  Updated: 2026-12-13T03:30:45Z
   Vendor: Summer Rayes
   Product Type: toner
   Availability: Available
@@ -72,28 +72,28 @@ We focus on easy daily routines powered by natural ingredients and Australian bo
   Image: https://cdn.shopify.com/s/files/1/0586/4613/4913/files/Sun_Veil_OA1.jpg?v=1769115786
   Price: $34.00 AUD
 - [Clear Start Trio | Teen Skincare Routine for Breakouts | Summer Rayes](https://summerrayes.com.au/products/clear-start-trio): A simple 3-product teen skincare routine with gentle cleanser, lightweight moisturiser and targeted spot gel. Australian made for tween and teen skin.
-  Updated: 2026-12-05T06:48:05Z
+  Updated: 2026-12-13T03:30:45Z
   Vendor: Summer Rayes
   Product Type: skincare bundle
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0586/4613/4913/files/new_clear_start_product_image_1.jpg?v=1789278565
   Price: $95.00 AUD
 - [Sunset Skin Quad | Teen Anti-Blemish Routine | Summer Rayes](https://summerrayes.com.au/products/sunset-skin-quad): A complete 4-step teen skincare routine designed to cleanse, calm and target blemishes. Gentle, Australian-made skincare for sensitive teen and tween skin
-  Updated: 2026-12-06T06:15:55Z
+  Updated: 2026-12-13T21:15:25Z
   Vendor: Summer Rayes
   Product Type: skincare bundle
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0586/4613/4913/files/Sunset_Skin_Quad_OA1.jpg?v=1769083774
   Price: $125.00 AUD
 - [Dream Glow Duo | Teen Bundles | Summer Rayes Skincare](https://summerrayes.com.au/products/dream-glow-duo): Custom skincare duo for teens & tweens | Pick your perfect pair to fight blemishes or boost hydration | Natural, Aussie-made glow
-  Updated: 2026-12-02T18:14:43Z
+  Updated: 2026-12-13T23:12:37Z
   Vendor: Summer Rayes
   Product Type: skincare bundle
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0586/4613/4913/files/Dream_Glow_Duo_-_front_image.png?v=1756306040
   Price: $63.00 AUD
 - [Fresh Face Trio | Teen Hydration Set | Summer Rayes Skincare](https://summerrayes.com.au/products/fresh-face-trio): Hydrating skincare routine for teens & tweens | Cleanser, mist & moisturiser | Natural, Australian made skincare set for soft, dewy, glowing skin
-  Updated: 2026-12-06T10:41:35Z
+  Updated: 2026-12-13T23:12:37Z
   Vendor: Summer Rayes
   Product Type: skincare bundle
   Availability: Available
@@ -107,10 +107,10 @@ We focus on easy daily routines powered by natural ingredients and Australian bo
   Image: https://cdn.shopify.com/s/files/1/0586/4613/4913/files/Wave_Wash_ORC_OA1.jpg?v=1769115785
   Price: $34.00 AUD
 - [Calm Surf | Lightweight Moisturiser for Teen Boys](https://summerrayes.com.au/products/calm-surf-anti-blemish-moisturiser-outer-reef-collection): A lightweight, non-greasy daily moisturiser for teenage boys. Absorbs fast with no shine or stickiness. Australian made, naturally derived.
-  Updated: 2026-09-29T21:26:00Z
+  Updated: 2026-12-13T23:12:37Z
   Vendor: Summer Rayes
   Product Type: moisturiser
-  Availability: Available
+  Availability: Not Available
   Image: https://cdn.shopify.com/s/files/1/0586/4613/4913/files/Calm_Surf_ORC_OA1.jpg?v=1769084064
   Price: $34.00 AUD
 - [Clear Tide | Targeted Spot Gel for Teen Boys](https://summerrayes.com.au/products/clear-tide-blemish-spot-remover-outer-reef-collection): A gentle spot gel for teenage boys, made with Australian tea tree and lemon myrtle. For use when a blemish shows up. Australian made.
@@ -121,65 +121,65 @@ We focus on easy daily routines powered by natural ingredients and Australian bo
   Image: https://cdn.shopify.com/s/files/1/0586/4613/4913/files/Clear_Tide_ORC_-_OA1.jpg?v=1769082157
   Price: $34.00 AUD
 - [Clean Slate Quad | 4-Step Skincare Routine for Teen Boys](https://summerrayes.com.au/products/clean-slate-quad-teen-anti-blemish-routine): A complete 4-step skincare routine for teenage boys. Cleanse, tone, hydrate and target blemishes with natural, Australian-made skincare.
-  Updated: 2026-12-04T13:48:52Z
+  Updated: 2026-12-11T12:39:10Z
   Vendor: Summer Rayes
   Product Type: skincare bundle
-  Availability: Available
+  Availability: Not Available
   Image: https://cdn.shopify.com/s/files/1/0586/4613/4913/files/NEW_BOYS_Clean_Slate_Quad_1.jpg?v=1794636508
   Price: $125.00 AUD
 - [Bare Basics – Minimal Skincare Kit for Teen Boys](https://summerrayes.com.au/products/bare-basics-teen-anti-blemish-routine): A no-fuss 3-step skincare kit for teenage boys. Cleanse, moisturise and target blemishes. Gentle, natural, Australian made.
-  Updated: 2026-11-23T09:37:15Z
+  Updated: 2026-12-12T09:49:45Z
   Vendor: Summer Rayes
   Product Type: skincare bundle
-  Availability: Available
+  Availability: Not Available
   Image: https://cdn.shopify.com/s/files/1/0586/4613/4913/files/BOYS_Bare_Basics_Boat_Deck_2_RAW.jpg?v=1784360185
   Price: $95.00 AUD
 - [Daily Duo – 2 Step Teen Skincare Routine | Summer Rayes](https://summerrayes.com.au/products/daily-duo-2-step-teen-skincare-routine): A simple 2-step skincare routine for teenage skin. Wave Wash cleanser + Calm Surf moisturiser. Gentle, Australian made, no extra steps required.
-  Updated: 2026-12-06T03:14:51Z
+  Updated: 2026-12-11T09:48:46Z
   Vendor: Summer Rayes
   Product Type: skincare bundle
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0586/4613/4913/files/DD_Product_Card_2.jpg?v=1790742246
   Price: $63.00 AUD
 - [First Steps Duo – 2-Step Routine for Teen Boys | Summer Rayes](https://summerrayes.com.au/products/first-steps-duo-2-step-skincare-routine-for-teen-boys): A simple 2-step starter skincare routine for teenage boys. Wave Wash cleanser + Calm Surf moisturiser, Outer Reef Collection. Gentle, Australian made.
-  Updated: 2026-12-06T10:41:35Z
+  Updated: 2026-12-13T23:12:37Z
   Vendor: Summer Rayes
   Product Type: skincare bundle
-  Availability: Available
+  Availability: Not Available
   Image: https://cdn.shopify.com/s/files/1/0586/4613/4913/files/First_Step_Duo_Ocean_2.jpg?v=1788002834
   Price: $63.00 AUD
 
 ## Collections
 
 - [Teen Skincare Routines & Bundles](https://summerrayes.com.au/collections/bundles): Simple skincare routines for teens. Save on clean, gentle sets designed to hydrate, calm, and fight blemishes naturally.
-  Updated: 2026-12-06T12:05:16Z
+  Updated: 2026-12-13T12:04:13Z
   Total Products: 9
 - [Our New Arrivals](https://summerrayes.com.au/collections/new-arrivals): Discover the latest in teen skincare. Clean, safe, and natural new arrivals designed to hydrate, balance, and glow.
-  Updated: 2026-12-06T12:05:16Z
+  Updated: 2026-12-13T12:04:13Z
   Total Products: 11
 - [Teen Skincare Best Sellers](https://summerrayes.com.au/collections/best-sellers): Shop our best- teen skincare - gentle, natural, and effective. Clear, calm, confident skin powered by Australian fruits and botanicals.
-  Updated: 2026-12-06T12:05:16Z
+  Updated: 2026-12-13T12:04:13Z
   Total Products: 8
 - [Summer Rayes Teen Skincare Collection](https://summerrayes.com.au/collections/skincare): Clean, safe, and effective skincare made for teens and tweens. From daily basics to targeted treatments, every product is designed to nurture young skin.
-  Updated: 2026-12-06T12:05:16Z
+  Updated: 2026-12-13T12:04:13Z
   Total Products: 21
 - [Natural Anti-Blemish Skincare Solutions](https://summerrayes.com.au/collections/anti-blemish-natural-skincare-for-teens): A skincare collection made for teens and tweens navigating oily, blemish-prone skin. Each product helps clear, calm, and restore confidence.
-  Updated: 2026-12-06T12:05:16Z
+  Updated: 2026-12-13T12:04:13Z
   Total Products: 8
 - [Outer Reef Collection – Skincare for Teen Boys](https://summerrayes.com.au/collections/outer-reef-collection): Gentle, natural skincare made for teenage boys. Simple 3-step routines for sport, sweat and first breakouts. Australian made, cruelty-free.
-  Updated: 2026-12-06T12:05:16Z
+  Updated: 2026-12-12T12:08:42Z
   Total Products: 8
 - [Natural Cleansers for Teens](https://summerrayes.com.au/collections/cleansers): Gentle natural cleansers for teens & tweens | Remove oil, dirt & impurities without stripping | Australian-made for clear, balanced skin
   Updated: 2026-11-22T12:04:15Z
   Total Products: 2
 - [Toning Face Mists for Teens](https://summerrayes.com.au/collections/toning-face-mists): Hydrating toning mists for teens & tweens | Refresh, calm & balance skin | Natural Aussie-made formulas for a fresh, dewy glow
-  Updated: 2026-12-01T12:08:58Z
+  Updated: 2026-12-13T12:04:13Z
   Total Products: 3
 - [Moisturisers for Teens](https://summerrayes.com.au/collections/moisturisers): Lightweight moisturisers for teens & tweens | Hydrate, soften & protect without clogging pores | Natural, Australian-made for glowing skin
   Updated: 2026-12-06T12:05:16Z
   Total Products: 3
 - [Serums for Teens & Tweens](https://summerrayes.com.au/collections/serums): Targeted serums for teens & tweens | Balance oil, calm breakouts & support healthy skin | Lightweight, natural & Australian-made
-  Updated: 2026-12-06T12:05:16Z
+  Updated: 2026-12-08T12:08:37Z
   Total Products: 3
 - [Masks & Scrubs for Teen Skin](https://summerrayes.com.au/collections/masks-scrubs): Gentle masks & scrubs for teens & tweens | Exfoliate, clear pores & boost glow | Natural, Australian-made weekly skin reset
   Updated: 2026-11-13T11:49:14Z
@@ -235,7 +235,7 @@ We focus on easy daily routines powered by natural ingredients and Australian bo
 ## Policies
 
 - [Privacy Policy](https://summerrayes.com.au/policies/privacy-policy)
-  Updated: 2026-10-29T20:01:10Z
+  Updated: 2026-12-08T20:55:47Z
 - [Shipping Policy](https://summerrayes.com.au/policies/shipping-policy)
   Updated: 2026-09-25T00:53:07Z
 - [Refund Policy](https://summerrayes.com.au/policies/refund-policy)
