@@ -6,12 +6,12 @@
 - Timezone: Pacific/Auckland
 - Created At: 2024-10-07T20:11:51Z
 - Contact Email: k@kdesign.co.nz
-- Updated At: 2026-12-07T00:54:35.277Z
+- Updated At: 2026-12-14T00:57:57.330Z
 
 ## Products
 
 - [Paperweight Ornaments](https://kdesign.co.nz/products/paperweight-ornament): Six iconic New Zealand animals, each one ready to travel the world with you. Whether you're heading overseas or simply want a little piece of New Zealand to keep, these charming ornaments make a gift worth giving. Small enough to tuck into any corner of a suitcase (45mm x 30mm), each one comes in its own special presentation box. Made from solid zinc alloy. Designed in New Zealand.
-  Updated: 2026-12-01T05:28:50Z
+  Updated: 2026-12-10T04:26:02Z
   Vendor: My Store
   Product Type: Figurine
   Availability: Available
@@ -165,7 +165,7 @@
     Image: https://cdn.shopify.com/s/files/1/0724/6590/7958/files/CP_Map.png?v=1786582036
     Price: $7.39 NZD
 - [Cotton Wallets](https://kdesign.co.nz/products/wallet): Every traveller needs a reliable travel pouch — and this is it. The K Design travel wallet keeps your passport, documents, and daily essentials organised and easy to find. At 19cm x 13cm, there's plenty of room for all the important things you can't afford to lose. Made from a tight-weave 100% cotton with a sturdy zip closure — practical, durable, and beautifully designed. 19cm x 13cm | Waterproof treated 100% cotton | Recycled yarn
-  Updated: 2026-10-28T21:10:27Z
+  Updated: 2026-12-07T21:50:25Z
   Vendor: K DESIGN
   Product Type: Cotton Wallet
   Availability: Available
@@ -225,7 +225,7 @@
     Image: https://cdn.shopify.com/s/files/1/0724/6590/7958/files/Apron_If_you_dont.png?v=1786588998
     Price: $30.43 NZD
 - [Apron Black Mens | Funny Kitchen Apron | K DESIGN](https://kdesign.co.nz/products/apron-black-mens): Fun and functional black cotton aprons for men. A great gift for kitchen lovers and BBQ fans. Larger fit, proudly designed in New Zealand. Shop K DESIGN.
-  Updated: 2026-12-01T00:29:33Z
+  Updated: 2026-12-10T20:51:36Z
   Vendor: K DESIGN
   Product Type: Apron
   Availability: Available
@@ -239,7 +239,7 @@
     Image: https://cdn.shopify.com/s/files/1/0724/6590/7958/files/Apron_Trophy_Husband.png?v=1786589466
     Price: $34.79 NZD
   - [Step away from the BBQ](https://kdesign.co.nz/products/apron-black-mens?variant=51460531716342)
-    Availability: Available
+    Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/0724/6590/7958/files/Apron_Step_Away.png?v=1786589467
     Price: $34.79 NZD
   - [20% Stud 80% Muffin](https://kdesign.co.nz/products/apron-black-mens?variant=51460531749110)
@@ -538,7 +538,7 @@
 ## Collections
 
 - [Paperweights](https://kdesign.co.nz/collections/frontpage): Choose from six iconic New Zealand animals — the perfect little gift or keepsake. Compact at just 45 × 30mm, each piece weighs a substantial 75g and comes beautifully presented in its own gift box. Made from solid zinc alloy and designed in New Zealand.
-  Updated: 2026-12-02T12:24:36Z
+  Updated: 2026-12-10T12:41:22Z
   Total Products: 1
 - [Cotton Wallets & Coin Purses](https://kdesign.co.nz/collections/travel-wallets-coin-purses): Keep your documents handy in these stylish, 100% recycled cotton wallets and coin purses featuring a range of New Zealand designs.
   Updated: 2026-11-25T12:22:35Z
@@ -550,13 +550,13 @@
   Updated: 2026-10-31T11:19:25Z
   Total Products: 2
 - [Little Treasures](https://kdesign.co.nz/collections/little-treasures): Little treasures that travel well — the perfect reminder of your New Zealand journey.
-  Updated: 2026-12-02T12:24:36Z
+  Updated: 2026-12-10T12:41:22Z
   Total Products: 3
 - [Kitchen, Tableware & Things](https://kdesign.co.nz/collections/kitchen-tableware): From the kitchen to the table, our Kitchen & Tableware collection brings bold New Zealand design into your everyday. Featuring aprons, coasters, placemats, pot mats, shoe bags and oven mitts — practical pieces that make great gifts too.
   Updated: 2026-11-27T12:23:14Z
   Total Products: 15
 - [New Zealand](https://kdesign.co.nz/collections/new-zealand): Take home a little piece of New Zealand with these gorgeous New Zealand momentos.
-  Updated: 2026-12-02T12:24:36Z
+  Updated: 2026-12-10T12:41:22Z
   Total Products: 13
 
 ## Store Pages
@@ -581,7 +581,7 @@
 ## Policies
 
 - [Privacy Policy](https://kdesign.co.nz/policies/privacy-policy)
-  Updated: 2026-10-29T21:32:17Z
+  Updated: 2026-12-08T19:35:10Z
 
 ## Optional
 
