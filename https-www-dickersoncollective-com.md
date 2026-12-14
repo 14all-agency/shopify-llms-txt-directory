@@ -6,7 +6,7 @@
 - Timezone: America/Los_Angeles
 - Created At: 2020-05-06T18:06:04Z
 - Contact Email: bonitainteriors@yahoo.com
-- Updated At: 2026-12-07T01:02:26.713Z
+- Updated At: 2026-12-14T01:12:35.752Z
 
 ## Products
 
@@ -1529,13 +1529,6 @@
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0376/3571/9304/files/91004B67-1E89-460E-AFC6-1FA22D0D4418.jpg?v=1781035612
   Price: $125.00 USD
-- [Vintage Chinese Green Cloisonné Floral Trinket Box | DC](https://www.dickersoncollective.com/products/vintage-chinese-green-cloisonne-trinket-box): Vintage Chinese cloisonné trinket box with emerald green enamel, all-over floral pattern, and brass wirework.
-  Updated: 2026-10-28T13:40:40Z
-  Vendor: Dickerson Collective
-  Product Type: Jewelry Boxes
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0376/3571/9304/files/D64D0B05-119D-4848-BE6D-F99CBBD4AC17.jpg?v=1781037104
-  Price: $45.00 USD
 - [Vintage Chinese Cloisonné Lidded Ginger Jars – Pair | DC](https://www.dickersoncollective.com/products/vintage-chinese-green-cloisonne-trinket-box-1): Pair of vintage Chinese cloisonné lidded ginger jars with colorful floral enamel decoration, brass wirework, and figural finials.
   Updated: 2026-10-28T13:39:10Z
   Vendor: Dickerson Collective
@@ -1910,7 +1903,7 @@
   Updated: 2026-07-30T00:08:41Z
   Total Products: 0
 - [Chinoiserie](https://www.dickersoncollective.com/collections/chinoiserie): Shop Chinoiserie at Dickerson Collective.
-  Updated: 2026-10-12T03:12:39Z
+  Updated: 2026-12-12T12:15:10Z
   Total Products: 83
 - [Hollywood Regency](https://www.dickersoncollective.com/collections/hollywood-regency): Shop Hollywood Regency at Dickerson Collective.
   Updated: 2026-11-12T18:57:59Z
@@ -2111,16 +2104,16 @@
   Updated: 2026-07-30T00:08:09Z
   Total Products: 0
 - [Under $100](https://www.dickersoncollective.com/collections/under-100): Shop one-of-a-kind vintage art, pottery, clothing and objects priced under $100 from Dickerson Collective.
-  Updated: 2026-12-03T16:58:21Z
-  Total Products: 391
+  Updated: 2026-12-11T12:47:26Z
+  Total Products: 390
 - [Under $500](https://www.dickersoncollective.com/collections/under-500): Shop one-of-a-kind vintage art, pottery, fashion, furniture and objects priced under $500 from Dickerson Collective.
-  Updated: 2026-12-03T16:58:21Z
-  Total Products: 1021
+  Updated: 2026-12-11T12:47:26Z
+  Total Products: 1020
 - [Best  Products](https://www.dickersoncollective.com/collections/best--products)
-  Updated: 2026-12-04T12:16:59Z
+  Updated: 2026-12-12T12:15:10Z
   Total Products: 1585
 - [Newest Products](https://www.dickersoncollective.com/collections/newest-products)
-  Updated: 2026-12-04T12:16:59Z
+  Updated: 2026-12-12T12:15:10Z
   Total Products: 1585
 - [Accessories](https://www.dickersoncollective.com/collections/accessories): Shop Accessories at Dickerson Collective.
   Updated: 2026-11-26T12:08:15Z
@@ -2504,7 +2497,7 @@
 ## Policies
 
 - [Privacy Policy](https://www.dickersoncollective.com/policies/privacy-policy)
-  Updated: 2026-10-29T17:27:48Z
+  Updated: 2026-12-08T19:56:14Z
 - [Shipping Policy](https://www.dickersoncollective.com/policies/shipping-policy)
   Updated: 2023-01-25T22:27:07Z
 - [Refund Policy](https://www.dickersoncollective.com/policies/refund-policy)
