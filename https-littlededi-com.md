@@ -6,7 +6,7 @@
 - Timezone: America/Chicago
 - Created At: 2026-03-12T08:34:46Z
 - Contact Email: dalisa@littlededi.com
-- Updated At: 2026-12-06T01:17:33.631Z
+- Updated At: 2026-12-14T00:16:57.925Z
 
 ## Products
 
@@ -319,7 +319,7 @@
 ## Policies
 
 - [Privacy Policy](https://littlededi.com/policies/privacy-policy)
-  Updated: 2026-10-30T11:05:09Z
+  Updated: 2026-12-13T14:04:11Z
 - [Shipping Policy](https://littlededi.com/policies/shipping-policy)
   Updated: 2026-11-07T22:07:34Z
 - [Refund Policy](https://littlededi.com/policies/refund-policy)
