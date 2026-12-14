@@ -10,7 +10,7 @@ Kurostash es una tienda en línea que vende figuras de acción, peluches, cajas 
 - Timezone: America/Los_Angeles
 - Created At: 2026-06-18T04:03:56Z
 - Contact Email: denicezura@kurostash.com
-- Updated At: 2026-12-07T00:22:15.164Z
+- Updated At: 2026-12-14T00:25:03.497Z
 
 KURO STASH
 Kurostash es una tienda en línea que vende figuras de acción, peluches, cajas sorpresa, sets armables y accesorios de escritorio/setup, todos inspirados en videojuegos y anime. La tienda está conectada a varios proveedores y los productos están inspirados en franquicias populares de videojuegos y anime — ninguno es mercancía licenciada. La tienda envía desde varios proveedores, con la mayoría de los pedidos llegando en 2-3 semanas. Kurostash atiende principalmente a coleccionistas y gamers en Estados Unidos, con contenido disponible en inglés y español.
@@ -40,7 +40,7 @@ Políticas
 ## Products
 
 - [Lámpara de noche Sanrio TV retro | Kuro Stash](https://www.kurostash.com/products/lampara-serie-kawaii-sanrio-character-tv-channel): Lámpara de noche Sanrio en forma de TV retro con Cinnamoroll, Kuromi o Hello Kitty. Luz kawaii para tu escritorio.
-  Updated: 2026-12-06T05:19:26Z
+  Updated: 2026-12-13T05:25:16Z
   Vendor: LANGBOWANG
   Product Type: 
   Availability: Available
@@ -58,7 +58,7 @@ Políticas
     Image: https://cdn.shopify.com/s/files/1/0676/3993/5075/files/Hello_Kity_Kawaii_Sanrio_Character_TV_Kuro_Stash.webp?v=1783528820
     Price: 35,00 $ USD
 - [Caja sorpresa Sanrio Fox Island y Blue Flutter](https://www.kurostash.com/products/familia-sanrio-caja-fox-island-y-blue-flutter-serie-caja-sorpresa): Caja sorpresa Sanrio Fox Island y Blue Flutter: peluches con cara de vinilo de Kuromi, My Melody, Cinnamoroll y Hello Kitty.
-  Updated: 2026-12-06T05:19:26Z
+  Updated: 2026-12-13T05:25:06Z
   Vendor: Miniso
   Product Type: 
   Availability: Available
@@ -108,35 +108,35 @@ Políticas
     Image: https://cdn.shopify.com/s/files/1/0676/3993/5075/files/Sb23adf823bf54644a7e87048d50a19f6B_36d1a671-3e24-4ede-82b5-397fc1a37721.webp?v=1783529220
     Price: 25,00 $ USD
 - [Caja sorpresa Cinnamoroll Cooking Cabin | Kuro Stash](https://www.kurostash.com/products/cinnamoroll-blind-box-cooking-cabin-series): Caja sorpresa de Cinnamoroll, serie Cooking Cabin: figuras de Sanrio con accesorios de cocina en miniatura. ¡Descubre cuál te toca!
-  Updated: 2026-12-06T05:19:26Z
+  Updated: 2026-12-13T05:24:56Z
   Vendor: Miniso
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0676/3993/5075/files/Cinnamoroll_Caja_sorpresa_serie_Cooking_Cabin_Kuro_Stash.jpg?v=1783530357
   Price: 30,00 $ USD
 - [Peluche dragón Morax Zhongli 67 cm – Genshin Impact](https://www.kurostash.com/products/67cm-peluche-dragon-morax): Peluche de dragón Morax (Zhongli) de Genshin Impact, 67 cm de felpa suave. Ideal para abrazar, decorar o regalar.
-  Updated: 2026-12-06T05:19:25Z
+  Updated: 2026-12-13T05:24:57Z
   Vendor: Kuro Stash
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0676/3993/5075/files/Peluche_drago_kuro_stash.webp?v=1791235609
   Price: 35,00 $ USD
 - [Bloques armadura robótica roja y dorada 29 cm](https://www.kurostash.com/products/2700-piezas-iron-hero-bloques-de-construccion-coleccionable): Set de bloques de armadura robótica roja y dorada, más de 2600 piezas y 29 cm de alto. Un reto de armado para exhibir.
-  Updated: 2026-12-06T05:19:25Z
+  Updated: 2026-12-13T05:25:05Z
   Vendor: Kuro Stash
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0676/3993/5075/files/Bloques_de_contrucci_n_Iron_Hero_coleccionable_Kuro_Stash_1.webp?v=1788214746
   Price: 150,00 $ USD
 - [Bloques Barca dragón 2453 piezas | Kuro Stash](https://www.kurostash.com/products/2453-piezas-bloques-de-construccion-barca-dragon-estilo-chino): Bloques de construcción Barca dragón de 2453 piezas con dragón central y manual a color. Un reto de armado ideal para exhibir.
-  Updated: 2026-12-06T05:19:25Z
+  Updated: 2026-12-13T05:25:15Z
   Vendor: KAVOWORLD
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0676/3993/5075/files/Bloques_de_contruccion_Barca_dragon_coleccionable_Kuro_Stash_1.webp?v=1788214745
   Price: 195,00 $ USD
 - [Caja sorpresa peluches Stitch animales | Kuro Stash](https://www.kurostash.com/products/caja-sorpresa-serie-stitch-animal): Caja sorpresa de peluches de Stitch disfrazado de animales: león, tigre, oso y más. Suaves y coleccionables. ¡Descubre cuál te toca!
-  Updated: 2026-12-06T05:19:25Z
+  Updated: 2026-12-13T05:25:16Z
   Vendor: Bandai
   Product Type: 
   Availability: Available
@@ -150,7 +150,7 @@ Políticas
     Image: https://cdn.shopify.com/s/files/1/0676/3993/5075/files/6_Cajas_sorpresa_Stitch_Animals_Kuro_Stash_13ab5401-fab9-4950-9ff2-65db030c2546.webp?v=1788214746
     Price: 75,00 $ USD
 - [Figura Hollow Knight en PVC | Kuro Stash](https://www.kurostash.com/products/hollow-knight-serie-de-figuras): Figura de Hollow Knight en PVC: el Caballero en versión clásica o en escena de batalla. Ideal para tu vitrina o setup gamer.
-  Updated: 2026-12-06T05:19:26Z
+  Updated: 2026-12-13T05:25:16Z
   Vendor: HEROCROSS
   Product Type: 
   Availability: Available
@@ -184,7 +184,7 @@ Políticas
     Image: https://cdn.shopify.com/s/files/1/0676/3993/5075/files/Figura_de_coleccion_Hollow_Knight_Hornet_Kuro_Stash_0ab26327-5d9d-4612-b4c9-ad80cc0973f3.webp?v=1783398845
     Price: 35,00 $ USD
 - [Figuras Link y Zelda a caballo – Breath of the Wild](https://www.kurostash.com/products/figuras-de-accion-zelda-y-link-botw): Set de figuras de Link y Zelda a caballo (Breath of the Wild), articuladas, con espada, escudo, arco y más accesorios.
-  Updated: 2026-12-06T05:19:25Z
+  Updated: 2026-12-13T05:24:56Z
   Vendor: Bandai
   Product Type: 
   Availability: Available
@@ -202,14 +202,14 @@ Políticas
     Image: https://cdn.shopify.com/s/files/1/0676/3993/5075/files/Figuras_de_accion_Link_BOTW_DX_Kuro_Stash_1.webp?v=1788214746
     Price: 45,00 $ USD
 - [Soporte de vidrio para mando PS5, PS4, Xbox y Switch](https://www.kurostash.com/products/soporte-de-controles-comandos-ps5-xbox-ps4-gamepad): Soporte de vidrio para mando de PS5, PS4, Xbox y Switch. 28 × 19 × 18 cm, estable y decorativo para tu setup.
-  Updated: 2026-12-06T05:19:25Z
+  Updated: 2026-12-13T05:25:10Z
   Vendor: Royaldraid
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0676/3993/5075/files/Soporte_para_Mandos_God_of_War_Kuro_Stash.webp?v=1788214746
   Price: 45,00 $ USD
 - [Figura figma Link Tears of the Kingdom | Kuro Stash](https://www.kurostash.com/products/figura-figma-link-totk): Figura figma de Link (Zelda: Tears of the Kingdom), articulada, con Espada Maestra, escudo, capa y peana.
-  Updated: 2026-12-06T05:19:26Z
+  Updated: 2026-12-13T05:25:11Z
   Vendor: GOOD SMILE COMPANY
   Product Type: 
   Availability: Available
@@ -231,13 +231,13 @@ Políticas
     Image: https://cdn.shopify.com/s/files/1/0676/3993/5075/files/S9b5b10f004834a1f8daab29eee9753c7F_db115df9-6c3d-4326-b2af-218251a2a24f.webp?v=1783539894
     Price: 68,00 $ USD
 - [Figura Cartethyia 26 cm – Wuthering Waves](https://www.kurostash.com/products/figura-de-accion-26cm-wuthering-waves-cartethyia): Figura de Cartethyia de Wuthering Waves, 26 cm en PVC, con alas extendidas y gran detalle. Ideal para tu vitrina.
-  Updated: 2026-12-06T05:19:26Z
+  Updated: 2026-12-13T05:24:56Z
   Vendor: Kuro Stash
   Product Type: 
   Availability: Available
   Price: 120,00 $ USD
 - [Bloques Dragón de Hielo motorizado 1646 piezas](https://www.kurostash.com/products/bloques-de-construccion-dragon-de-hielo): Bloques Dragón de Hielo de 1646 piezas con motor que mueve la cabeza y ojos iluminados. Reto para constructores avanzados.
-  Updated: 2026-12-06T05:19:25Z
+  Updated: 2026-12-13T05:25:06Z
   Vendor: FUNXINEE
   Product Type: 
   Availability: Available
@@ -250,8 +250,38 @@ Políticas
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0676/3993/5075/files/FUNXINEE_1646_piezas_Bloques_de_construcci_n_con_motor_electrico_Drag_n_de_hielo_Kuro_Stash.jpg?v=1791224001
     Price: 145,00 $ USD
+- [Caja sorpresa Neo Eden muñeca articulada 1/6](https://www.kurostash.com/products/caja-sorpresa-neo-eden-light-nightmare-twin): Caja sorpresa Neo Eden Light Nightmare Twin: muñeca articulada 1/6 en PVC, con ediciones secretas. ¡Descubre cuál te toca!
+  Updated: 2026-12-13T05:25:16Z
+  Vendor: XiDonDon
+  Product Type: 
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0676/3993/5075/files/S556d1b5c3cae4a88855b1d0897b5e8c4X.webp?v=1793848646
+  - [1 caja sorpresa](https://www.kurostash.com/products/caja-sorpresa-neo-eden-light-nightmare-twin?variant=67877360435299)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0676/3993/5075/files/S79f8f354eac9407c9b05679ebd51009d1.webp?v=1793848646
+    Price: 28,57 $ USD
+  - [2 cajas sorpresa](https://www.kurostash.com/products/caja-sorpresa-neo-eden-light-nightmare-twin?variant=67877360402531)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0676/3993/5075/files/S616dddab3daa42778733e0ec0568e218b.webp?v=1793848646
+    Price: 54,15 $ USD
+  - [Robacorazones](https://www.kurostash.com/products/caja-sorpresa-neo-eden-light-nightmare-twin?variant=67877360304227)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0676/3993/5075/files/S914344e701e74fe09a3c7b36e63139be0.webp?v=1793848646
+    Price: 28,61 $ USD
+  - [Deseo de estrella](https://www.kurostash.com/products/caja-sorpresa-neo-eden-light-nightmare-twin?variant=67877360336995)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0676/3993/5075/files/S9eb8629241ca47239407a756aa1d9209d.webp?v=1793848646
+    Price: 27,96 $ USD
+  - [Emociones](https://www.kurostash.com/products/caja-sorpresa-neo-eden-light-nightmare-twin?variant=67877360369763)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0676/3993/5075/files/Scf463eff5f00415caac10437230a6356H.webp?v=1793848647
+    Price: 36,26 $ USD
+  - [Energía](https://www.kurostash.com/products/caja-sorpresa-neo-eden-light-nightmare-twin?variant=67877360468067)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0676/3993/5075/files/Sa4fa500e7da047b99fc3fb3732771004u.webp?v=1793848646
+    Price: 28,47 $ USD
 - [Soporte para audífonos anime Sakura Card Captor | Kuro Stash](https://www.kurostash.com/products/soporte-audifonos-anime-kawaii): Soporte para audífonos con diseño anime kawaii. Ordena tu escritorio gamer y decora tu espacio. En 4 colores.
-  Updated: 2026-12-06T07:49:38Z
+  Updated: 2026-12-13T05:25:10Z
   Vendor: TLXT
   Product Type: 
   Availability: Available
@@ -273,14 +303,250 @@ Políticas
     Image: https://cdn.shopify.com/s/files/1/0676/3993/5075/files/S5f1878488e084d11ba0979992f4cc74bw.webp?v=1793848814
     Price: 80,00 $ USD
 - [Paraguas cosplay Navia – Genshin Impact | Kuro Stash](https://www.kurostash.com/products/paraguas-cosplay-navia): Paraguas de Navia para cosplay (Genshin Impact). Accesorio fiel al personaje para convenciones y sesiones de fotos.
-  Updated: 2026-12-06T07:49:37Z
+  Updated: 2026-12-13T05:25:11Z
   Vendor: Wetrose
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0676/3993/5075/files/Sb0854604159b424fb7cefc430675e721U.webp?v=1793849243
   Price: 115,00 $ USD
+- [Mousepad Augusta – Wuthering Waves | Kuro Stash](https://www.kurostash.com/products/mousepad-augusta-wuthering-waves): Mousepad de Augusta (Wuthering Waves) con base antideslizante e impresión HD. 20 diseños, hasta 100×50 cm.
+  Updated: 2026-12-13T05:25:16Z
+  Vendor: BuDuCoost
+  Product Type: 
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0676/3993/5075/files/Sf6d9a023f8d347ce8bed01eb72bea5c0l.webp?v=1793849871
+  - [Diseño 1 / 30 × 60 cm, 2 mm](https://www.kurostash.com/products/mousepad-augusta-wuthering-waves?variant=67877442781283)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0676/3993/5075/files/Sa91661dd4759486abb75c30c692ea9c87.webp?v=1793849871
+    Price: 20,00 $ USD
+  - [Diseño 1 / 30 × 70 cm, 2 mm](https://www.kurostash.com/products/mousepad-augusta-wuthering-waves?variant=67877443010659)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0676/3993/5075/files/Sa91661dd4759486abb75c30c692ea9c87.webp?v=1793849871
+    Price: 24,00 $ USD
+  - [Diseño 1 / 30 × 80 cm, 2 mm](https://www.kurostash.com/products/mousepad-augusta-wuthering-waves?variant=67877442912355)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0676/3993/5075/files/Sa91661dd4759486abb75c30c692ea9c87.webp?v=1793849871
+    Price: 26,50 $ USD
+  - [Diseño 1 / 40 × 70 cm, 2 mm](https://www.kurostash.com/products/mousepad-augusta-wuthering-waves?variant=67877442814051)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0676/3993/5075/files/Sa91661dd4759486abb75c30c692ea9c87.webp?v=1793849871
+    Price: 27,99 $ USD
+  - [Diseño 1 / 40 × 70 cm, 3 mm](https://www.kurostash.com/products/mousepad-augusta-wuthering-waves?variant=67877443567715)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0676/3993/5075/files/Sa91661dd4759486abb75c30c692ea9c87.webp?v=1793849871
+    Price: 30,00 $ USD
+  - [Diseño 1 / 40 × 80 cm, 2 mm](https://www.kurostash.com/products/mousepad-augusta-wuthering-waves?variant=67877442879587)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0676/3993/5075/files/Sa91661dd4759486abb75c30c692ea9c87.webp?v=1793849871
+    Price: 32,00 $ USD
+  - [Diseño 1 / 40 × 80 cm, 3 mm](https://www.kurostash.com/products/mousepad-augusta-wuthering-waves?variant=67877442977891)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0676/3993/5075/files/Sa91661dd4759486abb75c30c692ea9c87.webp?v=1793849871
+    Price: 45,00 $ USD
+  - [Diseño 1 / 40 × 90 cm, 2 mm](https://www.kurostash.com/products/mousepad-augusta-wuthering-waves?variant=67877442945123)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0676/3993/5075/files/Sa91661dd4759486abb75c30c692ea9c87.webp?v=1793849871
+    Price: 30,00 $ USD
+  - [Diseño 1 / 40 × 90 cm, 3 mm](https://www.kurostash.com/products/mousepad-augusta-wuthering-waves?variant=67877442846819)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0676/3993/5075/files/Sa91661dd4759486abb75c30c692ea9c87.webp?v=1793849871
+    Price: 47,00 $ USD
+  - [Diseño 1 / 40 × 90 cm, 4 mm](https://www.kurostash.com/products/mousepad-augusta-wuthering-waves?variant=67877442682979)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0676/3993/5075/files/Sa91661dd4759486abb75c30c692ea9c87.webp?v=1793849871
+    Price: 52,00 $ USD
+  - [Diseño 1 / 50 × 100 cm, 2 mm](https://www.kurostash.com/products/mousepad-augusta-wuthering-waves?variant=67877442650211)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0676/3993/5075/files/Sa91661dd4759486abb75c30c692ea9c87.webp?v=1793849871
+    Price: 55,00 $ USD
+  - [Diseño 1 / 50 × 100 cm, 3 mm](https://www.kurostash.com/products/mousepad-augusta-wuthering-waves?variant=67877442748515)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0676/3993/5075/files/Sa91661dd4759486abb75c30c692ea9c87.webp?v=1793849871
+    Price: 65,00 $ USD
+  - [Diseño 2 / 30 × 60 cm, 2 mm](https://www.kurostash.com/products/mousepad-augusta-wuthering-waves?variant=67877443436643)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0676/3993/5075/files/Sf9b1f69ed5954416903c799b23390ab9u.webp?v=1793849870
+    Price: 20,00 $ USD
+  - [Diseño 2 / 30 × 70 cm, 2 mm](https://www.kurostash.com/products/mousepad-augusta-wuthering-waves?variant=67877442617443)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0676/3993/5075/files/Sf9b1f69ed5954416903c799b23390ab9u.webp?v=1793849870
+    Price: 24,00 $ USD
+  - [Diseño 2 / 30 × 80 cm, 2 mm](https://www.kurostash.com/products/mousepad-augusta-wuthering-waves?variant=67877442519139)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0676/3993/5075/files/Sf9b1f69ed5954416903c799b23390ab9u.webp?v=1793849870
+    Price: 26,50 $ USD
+  - [Diseño 2 / 40 × 70 cm, 2 mm](https://www.kurostash.com/products/mousepad-augusta-wuthering-waves?variant=67877443469411)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0676/3993/5075/files/Sf9b1f69ed5954416903c799b23390ab9u.webp?v=1793849870
+    Price: 27,99 $ USD
+  - [Diseño 2 / 40 × 70 cm, 3 mm](https://www.kurostash.com/products/mousepad-augusta-wuthering-waves?variant=67877442715747)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0676/3993/5075/files/Sf9b1f69ed5954416903c799b23390ab9u.webp?v=1793849870
+    Price: 30,00 $ USD
+  - [Diseño 2 / 40 × 80 cm, 2 mm](https://www.kurostash.com/products/mousepad-augusta-wuthering-waves?variant=67877443534947)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0676/3993/5075/files/Sf9b1f69ed5954416903c799b23390ab9u.webp?v=1793849870
+    Price: 32,00 $ USD
+  - [Diseño 2 / 40 × 80 cm, 3 mm](https://www.kurostash.com/products/mousepad-augusta-wuthering-waves?variant=67877442584675)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0676/3993/5075/files/Sf9b1f69ed5954416903c799b23390ab9u.webp?v=1793849870
+    Price: 45,00 $ USD
+  - [Diseño 2 / 40 × 90 cm, 2 mm](https://www.kurostash.com/products/mousepad-augusta-wuthering-waves?variant=67877442551907)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0676/3993/5075/files/Sf9b1f69ed5954416903c799b23390ab9u.webp?v=1793849870
+    Price: 30,00 $ USD
+  - [Diseño 2 / 40 × 90 cm, 3 mm](https://www.kurostash.com/products/mousepad-augusta-wuthering-waves?variant=67877443502179)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0676/3993/5075/files/Sf9b1f69ed5954416903c799b23390ab9u.webp?v=1793849870
+    Price: 47,00 $ USD
+  - [Diseño 2 / 40 × 90 cm, 4 mm](https://www.kurostash.com/products/mousepad-augusta-wuthering-waves?variant=67877443338339)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0676/3993/5075/files/Sf9b1f69ed5954416903c799b23390ab9u.webp?v=1793849870
+    Price: 52,00 $ USD
+  - [Diseño 2 / 50 × 100 cm, 2 mm](https://www.kurostash.com/products/mousepad-augusta-wuthering-waves?variant=67877443305571)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0676/3993/5075/files/Sf9b1f69ed5954416903c799b23390ab9u.webp?v=1793849870
+    Price: 55,00 $ USD
+  - [Diseño 2 / 50 × 100 cm, 3 mm](https://www.kurostash.com/products/mousepad-augusta-wuthering-waves?variant=67877443403875)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0676/3993/5075/files/Sf9b1f69ed5954416903c799b23390ab9u.webp?v=1793849870
+    Price: 65,00 $ USD
+  - [Diseño 3 / 30 × 60 cm, 2 mm](https://www.kurostash.com/products/mousepad-augusta-wuthering-waves?variant=67877443043427)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0676/3993/5075/files/S668cb754c45347a8929940dc9209b90an.webp?v=1793849870
+    Price: 20,00 $ USD
+  - [Diseño 3 / 30 × 70 cm, 2 mm](https://www.kurostash.com/products/mousepad-augusta-wuthering-waves?variant=67877443272803)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0676/3993/5075/files/S668cb754c45347a8929940dc9209b90an.webp?v=1793849870
+    Price: 24,00 $ USD
+  - [Diseño 3 / 30 × 80 cm, 2 mm](https://www.kurostash.com/products/mousepad-augusta-wuthering-waves?variant=67877443174499)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0676/3993/5075/files/S668cb754c45347a8929940dc9209b90an.webp?v=1793849870
+    Price: 26,50 $ USD
+  - [Diseño 3 / 40 × 70 cm, 2 mm](https://www.kurostash.com/products/mousepad-augusta-wuthering-waves?variant=67877443076195)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0676/3993/5075/files/S668cb754c45347a8929940dc9209b90an.webp?v=1793849870
+    Price: 27,99 $ USD
+  - [Diseño 3 / 40 × 70 cm, 3 mm](https://www.kurostash.com/products/mousepad-augusta-wuthering-waves?variant=67877443371107)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0676/3993/5075/files/S668cb754c45347a8929940dc9209b90an.webp?v=1793849870
+    Price: 30,00 $ USD
+  - [Diseño 3 / 40 × 80 cm, 2 mm](https://www.kurostash.com/products/mousepad-augusta-wuthering-waves?variant=67877443141731)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0676/3993/5075/files/S668cb754c45347a8929940dc9209b90an.webp?v=1793849870
+    Price: 32,00 $ USD
+  - [Diseño 3 / 40 × 80 cm, 3 mm](https://www.kurostash.com/products/mousepad-augusta-wuthering-waves?variant=67877443240035)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0676/3993/5075/files/S668cb754c45347a8929940dc9209b90an.webp?v=1793849870
+    Price: 45,00 $ USD
+  - [Diseño 3 / 40 × 90 cm, 2 mm](https://www.kurostash.com/products/mousepad-augusta-wuthering-waves?variant=67877443207267)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0676/3993/5075/files/S668cb754c45347a8929940dc9209b90an.webp?v=1793849870
+    Price: 30,00 $ USD
+  - [Diseño 3 / 40 × 90 cm, 3 mm](https://www.kurostash.com/products/mousepad-augusta-wuthering-waves?variant=67877443108963)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0676/3993/5075/files/S668cb754c45347a8929940dc9209b90an.webp?v=1793849870
+    Price: 47,00 $ USD
+  - [Diseño 3 / 40 × 90 cm, 4 mm](https://www.kurostash.com/products/mousepad-augusta-wuthering-waves?variant=67877444583523)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0676/3993/5075/files/S668cb754c45347a8929940dc9209b90an.webp?v=1793849870
+    Price: 52,00 $ USD
+  - [Diseño 3 / 50 × 100 cm, 2 mm](https://www.kurostash.com/products/mousepad-augusta-wuthering-waves?variant=67877444550755)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0676/3993/5075/files/S668cb754c45347a8929940dc9209b90an.webp?v=1793849870
+    Price: 55,00 $ USD
+  - [Diseño 3 / 50 × 100 cm, 3 mm](https://www.kurostash.com/products/mousepad-augusta-wuthering-waves?variant=67877444649059)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0676/3993/5075/files/S668cb754c45347a8929940dc9209b90an.webp?v=1793849870
+    Price: 65,00 $ USD
+  - [Diseño 4 / 30 × 60 cm, 2 mm](https://www.kurostash.com/products/mousepad-augusta-wuthering-waves?variant=67877444288611)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0676/3993/5075/files/Sc1880bc5069f435384369aa4a71222cbO.webp?v=1793849870
+    Price: 20,00 $ USD
+  - [Diseño 4 / 30 × 70 cm, 2 mm](https://www.kurostash.com/products/mousepad-augusta-wuthering-waves?variant=67877444517987)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0676/3993/5075/files/Sc1880bc5069f435384369aa4a71222cbO.webp?v=1793849870
+    Price: 24,00 $ USD
+  - [Diseño 4 / 30 × 80 cm, 2 mm](https://www.kurostash.com/products/mousepad-augusta-wuthering-waves?variant=67877444419683)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0676/3993/5075/files/Sc1880bc5069f435384369aa4a71222cbO.webp?v=1793849870
+    Price: 26,50 $ USD
+  - [Diseño 4 / 40 × 70 cm, 2 mm](https://www.kurostash.com/products/mousepad-augusta-wuthering-waves?variant=67877444321379)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0676/3993/5075/files/Sc1880bc5069f435384369aa4a71222cbO.webp?v=1793849870
+    Price: 27,99 $ USD
+  - [Diseño 4 / 40 × 70 cm, 3 mm](https://www.kurostash.com/products/mousepad-augusta-wuthering-waves?variant=67877444616291)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0676/3993/5075/files/Sc1880bc5069f435384369aa4a71222cbO.webp?v=1793849870
+    Price: 30,00 $ USD
+  - [Diseño 4 / 40 × 80 cm, 2 mm](https://www.kurostash.com/products/mousepad-augusta-wuthering-waves?variant=67877444386915)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0676/3993/5075/files/Sc1880bc5069f435384369aa4a71222cbO.webp?v=1793849870
+    Price: 32,00 $ USD
+  - [Diseño 4 / 40 × 80 cm, 3 mm](https://www.kurostash.com/products/mousepad-augusta-wuthering-waves?variant=67877444485219)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0676/3993/5075/files/Sc1880bc5069f435384369aa4a71222cbO.webp?v=1793849870
+    Price: 45,00 $ USD
+  - [Diseño 4 / 40 × 90 cm, 2 mm](https://www.kurostash.com/products/mousepad-augusta-wuthering-waves?variant=67877444452451)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0676/3993/5075/files/Sc1880bc5069f435384369aa4a71222cbO.webp?v=1793849870
+    Price: 30,00 $ USD
+  - [Diseño 4 / 40 × 90 cm, 3 mm](https://www.kurostash.com/products/mousepad-augusta-wuthering-waves?variant=67877444354147)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0676/3993/5075/files/Sc1880bc5069f435384369aa4a71222cbO.webp?v=1793849870
+    Price: 47,00 $ USD
+  - [Diseño 4 / 40 × 90 cm, 4 mm](https://www.kurostash.com/products/mousepad-augusta-wuthering-waves?variant=67877444190307)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0676/3993/5075/files/Sc1880bc5069f435384369aa4a71222cbO.webp?v=1793849870
+    Price: 52,00 $ USD
+  - [Diseño 4 / 50 × 100 cm, 2 mm](https://www.kurostash.com/products/mousepad-augusta-wuthering-waves?variant=67877444157539)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0676/3993/5075/files/Sc1880bc5069f435384369aa4a71222cbO.webp?v=1793849870
+    Price: 55,00 $ USD
+  - [Diseño 4 / 50 × 100 cm, 3 mm](https://www.kurostash.com/products/mousepad-augusta-wuthering-waves?variant=67877444255843)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0676/3993/5075/files/Sc1880bc5069f435384369aa4a71222cbO.webp?v=1793849870
+    Price: 65,00 $ USD
+  - [Diseño 5 / 30 × 60 cm, 2 mm](https://www.kurostash.com/products/mousepad-augusta-wuthering-waves?variant=67877444943971)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0676/3993/5075/files/S967e70f750654bd8bea5820a40f77cccz.webp?v=1793849870
+    Price: 20,00 $ USD
+  - [Diseño 5 / 30 × 70 cm, 2 mm](https://www.kurostash.com/products/mousepad-augusta-wuthering-waves?variant=67877445173347)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0676/3993/5075/files/S967e70f750654bd8bea5820a40f77cccz.webp?v=1793849870
+    Price: 24,00 $ USD
+- [Pines esmaltados de Maomao, 6 diseños | Kuro Stash](https://www.kurostash.com/products/pines-maomao): Pines esmaltados de Maomao, 6 diseños (Los diarios de la boticaria). Decora tu mochila o chaqueta con tu anime favorito.
+  Updated: 2026-12-13T05:25:02Z
+  Vendor: Miss Zoe
+  Product Type: 
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0676/3993/5075/files/S8149e4bae83a49e28b363ff47cc9e3bce.webp?v=1794092799
+  - [Diseño 1](https://www.kurostash.com/products/pines-maomao?variant=67890574065763)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0676/3993/5075/files/Sf9b43e812011407da03bfca68887a022o.webp?v=1794092799
+    Price: 5,00 $ USD
+  - [Diseño 2](https://www.kurostash.com/products/pines-maomao?variant=67890574098531)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0676/3993/5075/files/S59c17be2544d44a388673e10e7045fb04.webp?v=1794092799
+    Price: 5,00 $ USD
+  - [Diseño 3](https://www.kurostash.com/products/pines-maomao?variant=67890574131299)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0676/3993/5075/files/Sf2ad6adf4f7f4dc5b2b522a54f18fd31l.webp?v=1794092799
+    Price: 5,00 $ USD
+  - [Diseño 4](https://www.kurostash.com/products/pines-maomao?variant=67890574164067)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0676/3993/5075/files/S1a26aecfc6f74e08ad66827d5b083b0e0.webp?v=1794092800
+    Price: 5,00 $ USD
+  - [Diseño 5](https://www.kurostash.com/products/pines-maomao?variant=67890574196835)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0676/3993/5075/files/Sccccc45430314db4b0492fe778a6c040E.webp?v=1794092799
+    Price: 5,00 $ USD
+  - [Diseño 6](https://www.kurostash.com/products/pines-maomao?variant=67890574229603)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0676/3993/5075/files/S4bbdbb85d004434d943232d28902cb1eJ.webp?v=1794092799
+    Price: 15,00 $ USD
 - [Pintura con diamantes Maomao y Jinshi | Kuro Stash](https://www.kurostash.com/products/pintura-diamantes-maomao-jinshi): Kit de pintura con diamantes de Maomao y Jinshi. 22 diseños, piezas redondas o cuadradas, de 20×30 a 50×70 cm.
-  Updated: 2026-12-06T07:46:54Z
+  Updated: 2026-12-13T05:25:05Z
   Vendor: KAYOU
   Product Type: 
   Availability: Available
@@ -485,8 +751,37 @@ Políticas
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0676/3993/5075/files/Sf2075548be3449b08d655d746c5acf04P.webp?v=1794093037
     Price: 60,00 $ USD
+- [Peluca cosplay Maomao con moños y trenzas | Kuro Stash](https://www.kurostash.com/products/peluca-cosplay-maomao): Peluca cosplay de Maomao con moños y trenzas (Los diarios de la boticaria). Set de 6 peinados, talla única.
+  Updated: 2026-12-13T05:24:55Z
+  Vendor: DOKIDOKI
+  Product Type: 
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0676/3993/5075/files/Sbd543d48866d486aab582497f08dc1513.webp?v=1794093057
+  - [Solo peluca / Talla única](https://www.kurostash.com/products/peluca-cosplay-maomao?variant=67890592645219)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0676/3993/5075/files/Sd2410f88d3204f658299b39572baeaeet.webp?v=1794093057
+    Price: 42,00 $ USD
+  - [Set de 6 estilos / Talla única](https://www.kurostash.com/products/peluca-cosplay-maomao?variant=67890592677987)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0676/3993/5075/files/Sbd543d48866d486aab582497f08dc1513.webp?v=1794093057
+    Price: 70,00 $ USD
+  - [2 moños de jardín / Talla única](https://www.kurostash.com/products/peluca-cosplay-maomao?variant=67890592710755)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0676/3993/5075/files/S3b2daebf7c7746c488d4a066aec3d8b97.webp?v=1794093057
+    Price: 24,00 $ USD
+  - [Solo 2 trenzas / Talla única](https://www.kurostash.com/products/peluca-cosplay-maomao?variant=67890592743523)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0676/3993/5075/files/S9e2f25dc58e449eea34c333b2e18966dp.webp?v=1794093057
+    Price: 7,69 $ USD
+- [Figura de Maomao 10.6 cm – Los diarios de la boticaria](https://www.kurostash.com/products/figura-maomao-10cm): Figura de Maomao de 10.6 cm en PVC, con caja (Los diarios de la boticaria). Ideal para tu vitrina o escritorio.
+  Updated: 2026-12-11T08:44:19Z
+  Vendor: Glazovin
+  Product Type: 
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0676/3993/5075/files/S48da500ab076451396220893510019b9K.webp?v=1794093080
+  Price: 70,00 $ USD
 - [Sticker holográfico tarjeta – Los diarios de la boticaria](https://www.kurostash.com/products/sticker-tarjeta-anime-apothecary-diaries-holografico): Sticker holográfico para tarjeta con diseño de Los diarios de la boticaria. Personaliza tu tarjeta de débito o crédito.
-  Updated: 2026-12-06T12:18:37Z
+  Updated: 2026-12-13T05:25:11Z
   Vendor: Magic Shark
   Product Type: 
   Availability: Available
@@ -612,7 +907,7 @@ Políticas
     Image: https://cdn.shopify.com/s/files/1/0676/3993/5075/files/S503b9f244d4546d79e27eaa8978654a6u.webp?v=1794093105
     Price: 6,50 $ USD
 - [Pintura con diamantes Los diarios de la boticaria](https://www.kurostash.com/products/pintura-diamantes-diarios-de-la-boticaria): Kit de pintura con diamantes de Los diarios de la boticaria: 23 diseños, piezas redondas o cuadradas, de 20×30 a 50×70 cm.
-  Updated: 2026-12-06T07:46:56Z
+  Updated: 2026-12-13T05:25:10Z
   Vendor: KAYOU
   Product Type: 
   Availability: Available
@@ -818,7 +1113,7 @@ Políticas
     Image: https://cdn.shopify.com/s/files/1/0676/3993/5075/files/Sc8ff87ebbf724955bf7d0754120f47ac8.webp?v=1794093138
     Price: 16,99 $ USD
 - [Disfraz cosplay Maomao – Los diarios de la boticaria](https://www.kurostash.com/products/partial-ready-for-ship-maomao-cosplay-costume-the-apothecary-diaries-xs-3xl-dokidoki-sr-mao-mao-upgraded-dress-plus-size): Disfraz cosplay de Maomao (Los diarios de la boticaria): chaqueta, falda y top. Tallas XS a 4XL. Ideal para convenciones.
-  Updated: 2026-12-06T15:17:41Z
+  Updated: 2026-12-13T05:25:21Z
   Vendor: DOKIDOKI
   Product Type: 
   Availability: Available
@@ -947,42 +1242,50 @@ Políticas
 ## Collections
 
 - [Tus personajes de Hello Kitty favoritos](https://www.kurostash.com/collections/sanrio): Explora la colección de Kurostash de coleccionables estilo kawaii — peluches, figuras y accesorios inspirados en tu universo de personajes tiernos favorito.
-  Updated: 2026-12-06T04:47:53Z
+  Updated: 2026-12-10T20:44:08Z
   Total Products: 3
 - [Tus personajes de Zelda favoritos](https://www.kurostash.com/collections/zelda): Explora la colección de Kuro Stash de coleccionables, figuras y accesorios inspirados en Zelda, piezas hechas para jugadores que viven por Hyrule.
-  Updated: 2026-10-05T20:58:48Z
+  Updated: 2026-12-10T20:44:14Z
   Total Products: 2
 - [Tus videojuegos favoritos](https://www.kurostash.com/collections/videojuegos): Explora la colección de Kurostash de figuras, peluches y coleccionables inspirados en videojuegos — piezas inspiradas en los mundos y personajes que ya conoces.
-  Updated: 2026-12-06T21:05:42Z
+  Updated: 2026-12-11T09:23:47Z
   Total Products: 17
 - [Set up gamer](https://www.kurostash.com/collections/set-up-gamer): Explora la colección de Kurostash de esenciales para tu setup gamer — mouse pads, accesorios de escritorio y complementos para controles, para tu espacio.
-  Updated: 2026-12-06T21:05:42Z
+  Updated: 2026-12-10T21:28:07Z
   Total Products: 12
 - [Armables](https://www.kurostash.com/collections/armables): Explora la colección de Kurostash de figuras armables con bloques de construcción, inspiradas en épicas figuras — horas de armado, piezas de exhibición serias.
-  Updated: 2026-10-05T18:24:46Z
+  Updated: 2026-12-10T20:44:14Z
   Total Products: 3
 - [Cajas Sorpresa](https://www.kurostash.com/collections/cajas-sorpresa): Explora la colección de cajas sorpresa de Kurostash — figuras y coleccionables sorpresa para quienes les gusta un poco de caos en su stash.
-  Updated: 2026-11-08T06:19:56Z
+  Updated: 2026-12-10T20:44:06Z
   Total Products: 3
 - [Pintura con diamantes](https://www.kurostash.com/collections/pintura-con-diamantes): Kits de pintura con diamantes (diamond painting) de anime y videojuegos. Full drill, piezas redondas o cuadradas, varios tamaños. Ideal para decorar o regalar.
-  Updated: 2026-12-06T09:12:22Z
+  Updated: 2026-12-10T21:20:13Z
   Total Products: 3
 
 ## Blogs
 
 - [Tendencias](https://www.kurostash.com/blogs/tendencias): ¡Bienvenidos al Blog de Kuro Stash! 🎮✨ Tu zona de aterrizaje para todo lo que está rompiendo el internet en el mundo del anime, el gaming y el coleccionismo.
   - [Guía Completa: Decoración de Setup Gamer (2026)](https://www.kurostash.com/blogs/tendencias/guia-completa-para-decorar-tu-espacio-gamer-2026)
-    Updated: 2026-12-06T05:04:41Z
+    Updated: 2026-12-10T22:18:18Z
     Author: Denice Zura
     Tags: cómo decorar mi espacio, cómo decorar mi setup, decoración gamer, decorar escritorio, setup gamer temático
   - [Tendencias Decoración Otaku y Gamer 2026](https://www.kurostash.com/blogs/tendencias/tendencias-de-decoracion-otaku-y-gamer-para-2026)
-    Updated: 2026-12-06T05:04:41Z
+    Updated: 2026-12-10T22:18:18Z
     Author: Denice Zura
     Tags: cómo decorar mi espacio, cómo decorar mi setup, decoración gamer, decorar escritorio, setup gamer temático
   - [Los diarios de la boticaria: temporada 3 y película 2026](https://www.kurostash.com/blogs/tendencias/diarios-de-la-boticaria-2026-temporada-3-pelicula): Los diarios de la boticaria: temporada 3 y película 2026
-    Updated: 2026-12-06T15:00:02Z
+    Updated: 2026-12-10T22:18:18Z
     Author: Kuro Stash
     Tags: Anime 2026, Jinshi, Kusuriya no Hitorigoto, Los diarios de la boticaria, Maomao, Noticias anime, Temporada 3, The Apothecary Diaries
+  - [Pintura con diamantes de la boticaria: guía | Kuro Stash](https://www.kurostash.com/blogs/tendencias/pintura-con-diamantes-diarios-de-la-boticaria-guia): Pintura con diamantes de la boticaria: guía | Kuro Stash
+    Updated: 2026-12-10T22:18:18Z
+    Author: Kuro Stash
+    Tags: Diamond painting, Guía para principiantes, Los diarios de la boticaria, Manualidades anime, Maomao, Pintura con diamantes, Regalos anime
+  - [Genshin Impact 7.3 y Wuthering Waves 4.0: fechas y personajes](https://www.kurostash.com/blogs/tendencias/genshin-impact-7-3-wuthering-waves-4-0-diciembre-2026): Genshin Impact 7.3 y Wuthering Waves 4.0: fechas y personajes
+    Updated: 2026-12-11T16:00:01Z
+    Author: Kuro Stash
+    Tags: Anastasya, Danica, Genshin Impact, Genshin Impact 7.3, Noticias videojuegos, Wuthering Waves, Wuthering Waves 4.0
 
 ## Store Pages
 
