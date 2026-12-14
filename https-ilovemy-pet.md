@@ -6,7 +6,7 @@
 - Timezone: America/New_York
 - Created At: 2019-05-19T11:52:45Z
 - Contact Email: hello@ilovemy.pet
-- Updated At: 2026-12-07T00:50:42.309Z
+- Updated At: 2026-12-14T00:55:16.741Z
 
 ## Products
 
@@ -64,7 +64,7 @@
     Image: https://cdn.shopify.com/s/files/1/0033/4754/6157/products/crown-labrador-embroidered-sew-on-patch-apparel-ilovemypet-iron-on-174847.jpg?v=1609896823
     Price: $18.00 USD
 - [Corgi Shorts - Cute Corgi Bum Sleeping Shorts](https://ilovemy.pet/products/cute-corgi-bum-sleeping-shorts): How cute are these Corgi bum sleeping shorts? Simply the cutest shorts to wear at home for Corgi lovers. Made of Cotton, Polyester and Spandex, available in two variants - blended cotton for Summer, and warm fleece fabric for Winter.
-  Updated: 2026-12-01T18:18:04Z
+  Updated: 2026-12-10T15:07:16Z
   Vendor: Winsleter
   Product Type: Pajamas
   Availability: Available
@@ -85,7 +85,7 @@
   Image: https://cdn.shopify.com/s/files/1/0033/4754/6157/products/reversible-boston-terrier-french-bulldog-sequinned-patch.jpg?v=1679124234
   Price: $9.00 USD
 - [I Love Boston Terriers Cotton Pajama Set](https://ilovemy.pet/products/i-love-boston-terriers-cotton-pajama-set): Get ready for the cutest Boston Terrier dreams in this most adorable Boston Terrier Pajama set! Featuring the cutest infinite baby Boston Terrier print. Made of soft cotton, with a turn-down collar, available in three sizes including Small, Medium and Large.
-  Updated: 2026-10-10T16:04:16Z
+  Updated: 2026-12-13T21:52:00Z
   Vendor: Winsleter
   Product Type: Pajamas
   Availability: Available
@@ -300,7 +300,7 @@ Hand embroidered design on a canvas upper, rubber sole and fabric inner. Availab
   Image: https://cdn.shopify.com/s/files/1/0033/4754/6157/products/boston-terrier-love-resin-glasses-holder.jpg?v=1679392257
   Price: $28.00 USD
 - [French Bulldog Statue - Crown French Bulldog Decorative Table Organiser](https://ilovemy.pet/products/crown-bulldog-decorative-table-organiser): Stay organised with the Crown Frenchie Decorative Table Organiser! Place it in the living room for keys and change, bedroom or bed for remotes, glasses, or even the bathroom for fresh hand towels! Made of resin, available in three colors - Blue, Pink and Gold.
-  Updated: 2026-10-10T16:04:18Z
+  Updated: 2026-12-13T21:51:58Z
   Vendor: Colophony Crafts
   Product Type: Home Decor
   Availability: Available
@@ -430,7 +430,7 @@ Measuring 10" in height and 8.5" in width.
     Image: https://cdn.shopify.com/s/files/1/0033/4754/6157/products/mini-schnauzer-love-silver-earrings-earring-bamoer-923778.jpg?v=1667252424
     Price: $24.00 USD
 - [Baby Boston Terrier Summer Sleeping Set](https://ilovemy.pet/products/baby-boston-terrier-summer-sleeping-set): Gear up for summer with the Baby Boston Terrier Summer Sleeping set. Made of soft, light and breathable cotton, with the cutest print for paw-some dreams.
-  Updated: 2026-10-10T16:04:23Z
+  Updated: 2026-12-13T21:52:00Z
   Vendor: LARNT
   Product Type: Pajamas
   Availability: Available
@@ -714,7 +714,7 @@ Made of high quality resin and silicone, measuring approximately 5" in height an
     Image: https://cdn.shopify.com/s/files/1/0033/4754/6157/products/baby-labrador-love-silver-bracelet-10.jpg?v=1679062676
     Price: $74.00 USD
 - [Dachshund Blanket - Dachshund Love Throw Blankets - 5 Designs](https://ilovemy.pet/products/dachshund-love-throw-blanket): Get ready for Dachshund dreams in this Dachshund blanket. Made of the softest micro fiber fleece, featuring the cutest Dachshund print. Available in four sizes.
-  Updated: 2026-11-05T23:04:27Z
+  Updated: 2026-12-13T21:52:00Z
   Vendor: Blessliving
   Product Type: Blanket
   Availability: Available
@@ -1183,7 +1183,7 @@ Made of resin and PVC, approximately 2.35" wide by 3.15" tall. To be placed on t
   Image: https://cdn.shopify.com/s/files/1/0033/4754/6157/products/corgi-glasses-holder.jpg?v=1771507583
   Price: $32.00 USD
 - [Boston Terrier Socks - Cute Boston Terrier Pattern Socks](https://ilovemy.pet/products/cute-boston-terrier-french-bulldog-pattern-socks-2-pairs): Infinite Boston Terrier socks for your infinite Boston Terrier love. Boston Terrier merchandise doesn't get cuter than this! Made of cotton - get both styles in each pack. Get these cutest Boston Terrier socks for yourself, or gift them to your Boston Terrier accessories loving family and friends! Material: Cotton Package Includes: 2 pairs of socks
-  Updated: 2026-10-10T16:04:42Z
+  Updated: 2026-12-13T21:52:00Z
   Vendor: I LOVE DAD
   Product Type: Apparel
   Availability: Available
@@ -1201,7 +1201,7 @@ Made of resin and PVC, approximately 2.35" wide by 3.15" tall. To be placed on t
     Image: https://cdn.shopify.com/s/files/1/0033/4754/6157/products/cute-boston-terrier-pattern-socks-6.jpg?v=1679392693
     Price: $12.00 USD
 - [Dachshund Socks - Cute Dachshund Pattern Socks - 2 Pairs](https://ilovemy.pet/products/cute-dachshund-pattern-socks-2-pairs): Express your infinite Dachshund love with these adorable Infinite Dachshund Socks! These cute socks are made of soft and comfortable cotton and come in two delightful styles in each package. Treat yourself to these charming Doxie socks or gift them to your Wiener dog loving family and friends, spreading the joy of Dachshunds to those you care about. Dachshund merchandise doesn't get any cuter than this! Embrace your passion for Dachshunds with these heartwarming socks that celebrate the lovable and loyal nature of these four-legged companions. Discover more Dachshund socks or explore our selection of Dachshund accessories designed with both Dachshunds and their adoring humans in mind. Our products are made with love and care, just like the way you treat your furry family member, ensuring they are high-quality and affordable gifts that Dachshund enthusiasts will cherish for years to come. Material: Cotton Package Includes: 2 pairs of socks
-  Updated: 2026-10-10T16:04:42Z
+  Updated: 2026-12-13T21:51:49Z
   Vendor: I LOVE DAD
   Product Type: Apparel
   Availability: Available
@@ -1223,130 +1223,130 @@ Made of resin and PVC, approximately 2.35" wide by 3.15" tall. To be placed on t
 ## Collections
 
 - [Gifts for Dog Lovers](https://ilovemy.pet/collections/dog-lover-gifts): Shop 15,000+ gifts for dog lovers including car bobbleheads, lifelike stuffed animals, dog themed jewellery, and lots more. Perfect presents for dog owners.
-  Updated: 2026-12-06T12:11:03Z
-  Total Products: 15458
+  Updated: 2026-12-13T12:11:40Z
+  Total Products: 15441
 - [Dog Decor for Dog Lovers](https://ilovemy.pet/collections/dog-decor): Shop 5000+ dog decor pieces: wall art, statues, planters, doormats, pillows, signboards and more in 50+ dog breeds. Find your perfect dog home decor today.
-  Updated: 2026-12-06T12:11:03Z
+  Updated: 2026-12-13T07:26:20Z
   Total Products: 4267
 - [Boston Terrier Gifts](https://ilovemy.pet/collections/boston-terrier-gifts): Shop 350+ Boston Terrier gifts including jewellery, pajamas, and home decor. Perfect presents for every Boston Terrier lover. Find something they'll adore.
-  Updated: 2026-11-28T12:13:39Z
+  Updated: 2026-12-07T12:10:08Z
   Total Products: 412
 - [French Bulldog Gifts](https://ilovemy.pet/collections/french-bulldog-gifts): Shop French Bulldog gifts including home decor, apparel, and accessories for every Frenchie lover. Great presents for her, for him, or just because.
-  Updated: 2026-12-06T12:11:03Z
+  Updated: 2026-12-08T12:10:12Z
   Total Products: 738
 - [Pug Gifts](https://ilovemy.pet/collections/pug-gifts): Shop 500+ Pug dog gifts including silver charms, bobbleheads, doormats, and tote bags. Great presents for Pug lovers. Find a Pug gift they'll adore.
-  Updated: 2026-12-03T23:30:38Z
+  Updated: 2026-12-13T12:11:40Z
   Total Products: 595
 - [Corgi Gifts](https://ilovemy.pet/collections/corgi-gifts): Shop Corgi gifts and Corgi presents, including pajamas, plush toys, home decor, jewelry, and fun Corgi merchandise for dog lovers.
-  Updated: 2026-12-06T05:07:28Z
+  Updated: 2026-12-11T12:10:31Z
   Total Products: 586
 - [Labrador Gifts](https://ilovemy.pet/collections/labrador-retriever-gifts): Shop 50+ Labrador Retriever gifts including home decor, Christmas ornaments, and silver jewelry. Perfect presents for any Lab lover. Find yours today.
-  Updated: 2026-12-06T05:05:05Z
-  Total Products: 704
+  Updated: 2026-12-13T06:36:35Z
+  Total Products: 705
 - [Dachshund Gifts](https://ilovemy.pet/collections/dachshund-gifts): Shop Dachshund gifts and presents for her and him, including jewelry, blankets, home decor, apparel, plush toys, and fun sausage dog merchandise.
-  Updated: 2026-12-06T12:11:03Z
+  Updated: 2026-12-12T12:15:35Z
   Total Products: 849
 - [Schnauzer Gifts](https://ilovemy.pet/collections/schnauzer-gifts-ornaments): Shop 50+ Schnauzer gifts including apparel, silver jewelry, and home decor for every Mini, Standard, or Giant Schnauzer lover. Find the perfect present today.
-  Updated: 2026-12-03T12:10:14Z
+  Updated: 2026-12-12T12:15:35Z
   Total Products: 352
 - [Bull Terrier Gifts](https://ilovemy.pet/collections/bull-terrier-gifts-merchandise): Shop Bull Terrier gifts including jewelry, home decor, and apparel for him and her. Find Bull Terrier presents as bold and lovable as the breed.
-  Updated: 2026-11-30T12:10:04Z
+  Updated: 2026-12-11T12:10:31Z
   Total Products: 281
 - [Husky Gifts](https://ilovemy.pet/collections/husky-malamute-gifts-ornaments): Shop Siberian Husky gifts for owners and lovers, including stuffed animals, home decor, slippers, and more. Perfect for him or her. Find something they'll love.
-  Updated: 2026-12-06T05:06:00Z
+  Updated: 2026-12-12T01:25:47Z
   Total Products: 470
 - [Chihuahua Gifts](https://ilovemy.pet/collections/chihuahua-accessories-ornaments-gifts): Shop 50+ Chihuahua gifts including jewelry, pajamas, and home decor. Perfect presents for Chihuahua lovers who wear their breed with pride.
-  Updated: 2026-12-04T12:13:24Z
+  Updated: 2026-12-12T12:15:35Z
   Total Products: 499
 - [German Shepherd Gifts](https://ilovemy.pet/collections/german-shepherd-gifts-accessories): Shop German Shepherd gifts including apparel, home decor, and plush toys. Perfect presents for GSD lovers, owners, and anyone who adores the Alsatian. Shop now.
-  Updated: 2026-12-04T12:13:24Z
+  Updated: 2026-12-11T12:10:31Z
   Total Products: 360
 - [English Bulldog Gifts](https://ilovemy.pet/collections/english-bulldog-gifts): Shop English Bulldog gifts including home decor, apparel, and bobbleheads. Great presents for English Bulldog owners and lovers. Find something they'll adore.
   Updated: 2026-12-04T12:13:24Z
   Total Products: 320
 - [Bichon Frise Gifts](https://ilovemy.pet/collections/bichon-frise-gifts): Shop Bichon Frise gifts including stuffed animals, pajamas, and home decor. Perfect presents for every Bichon lover on your list.
-  Updated: 2026-12-05T12:10:27Z
+  Updated: 2026-12-12T12:15:35Z
   Total Products: 214
 - [Yorkie Gifts](https://ilovemy.pet/collections/yorshire-terrier-yorkie-gifts): Shop 50+ Yorkshire Terrier gifts including apparel, jewelry, and home decor. Perfect gifts for Yorkie lovers and owners. Find something they'll love today.
-  Updated: 2026-11-27T15:59:26Z
+  Updated: 2026-12-12T01:25:46Z
   Total Products: 174
 - [Border Collie Gifts](https://ilovemy.pet/collections/border-collie-gifts): Shop 175+ Border Collie gifts and presents, including home decor, apparel, accessories, and more for every Border Collie lover.
-  Updated: 2026-12-06T12:11:03Z
+  Updated: 2026-12-11T12:10:31Z
   Total Products: 193
 - [Shiba Inu Gifts](https://ilovemy.pet/collections/shiba-inu-akita-inu-gifts): Shop 50+ Shiba Inu gifts including socks, slippers, home decor, and accessories. Perfect presents for Shiba Inu lovers. Find something they'll adore.
-  Updated: 2026-12-06T12:11:03Z
-  Total Products: 463
+  Updated: 2026-12-12T01:23:03Z
+  Total Products: 461
 - [Dalmatian Gifts](https://ilovemy.pet/collections/dalmatian-gifts): Shop Dalmatian gifts and presents, including stuffed animals, pajamas, home decor, apparel, and gift ideas for Dalmatian lovers.
-  Updated: 2026-11-27T15:55:51Z
+  Updated: 2026-12-09T12:10:01Z
   Total Products: 201
 - [Samoyed Gifts](https://ilovemy.pet/collections/samoyed-gifts): Shop 50+ Samoyed gifts including stuffed animals, cozy blankets, coffee mugs, home decor, apparel, and ornaments. Perfect for every Samoyed lover.
-  Updated: 2026-12-04T12:13:24Z
+  Updated: 2026-12-11T12:10:31Z
   Total Products: 166
 - [Poodle Gifts](https://ilovemy.pet/collections/poodle-gifts): Shop 50+ Poodle gifts including jewelry, stuffed animals, home decor, and apparel. Perfect presents for any Poodle lover. Find something they'll adore.
-  Updated: 2026-12-05T12:10:27Z
-  Total Products: 246
+  Updated: 2026-12-13T05:10:14Z
+  Total Products: 245
 - [Shih Tzu Gifts](https://ilovemy.pet/collections/shih-tzu-gifts-ornaments): Shop 50+ Shih Tzu gifts including jewelry, Christmas ornaments, plush toys, apparel, and home decor. Perfect presents for Shih Tzu lovers. Find yours today.
-  Updated: 2026-12-02T00:05:35Z
-  Total Products: 261
+  Updated: 2026-12-12T01:25:46Z
+  Total Products: 260
 - [Dog Bobbleheads for Cars - 50+ Breeds](https://ilovemy.pet/collections/dog-bobblehead-car): Shop 50+ dog bobbleheads for your car dashboard. Realistic, breed-specific bobble head dogs for cars - from Pugs to Corgis to Dachshunds. Find your breed today.
   Updated: 2026-11-25T12:08:50Z
   Total Products: 73
 - [Beagle Gifts](https://ilovemy.pet/collections/beagle-gifts): Shop Beagle gifts for Beagle lovers - from cozy blankets and stuffed animals to jewelry and apparel. Find the perfect gift today.
-  Updated: 2026-12-06T12:11:03Z
+  Updated: 2026-12-13T07:25:21Z
   Total Products: 322
 - [Scottie Dog Gifts](https://ilovemy.pet/collections/scottish-terrier-gifts): Shop 50+ Scottish Terrier gifts including pajamas, home decor, and accessories for every Scottie Dog lover. Find something special for her, him, or yourself.
-  Updated: 2026-12-06T12:11:03Z
+  Updated: 2026-12-13T12:11:40Z
   Total Products: 185
 - [Golden Retriever Gifts](https://ilovemy.pet/collections/golden-retriever-gifts): Shop Golden Retriever gifts including mugs, wrapping paper, keyrings, figurines, socks, and more. Perfect presents for every Golden lover. Find yours today.
-  Updated: 2026-12-06T05:05:05Z
+  Updated: 2026-12-13T12:11:40Z
   Total Products: 365
 - [Pomeranian Gifts](https://ilovemy.pet/collections/pomeranian-gifts): Shop 50+ Pomeranian gifts including stuffed animals, 925 silver charms, and apparel. Perfect presents for every Pom lover. Find something they'll adore today.
   Updated: 2026-11-27T15:57:48Z
   Total Products: 141
 - [Weimaraner Gifts](https://ilovemy.pet/collections/weimaraner-gifts): Shop Weimaraner gifts for owners and lovers, including personalized home decor, 925 silver charms, cozy blankets, and more. Find the perfect present today.
-  Updated: 2026-11-06T12:45:38Z
+  Updated: 2026-12-13T12:11:40Z
   Total Products: 43
 - [Basset Hound Gifts](https://ilovemy.pet/collections/basset-hound-gifts): Shop Basset Hound gifts including women's pajamas, apparel, and stuffed animals. Perfect Basset Hound presents for every lover of this droopy-eared breed.
-  Updated: 2026-12-05T12:10:27Z
+  Updated: 2026-12-13T07:26:20Z
   Total Products: 252
 - [Jack Russell Terrier Gifts](https://ilovemy.pet/collections/jack-russell-terrier-gifts): Shop Jack Russell Terrier gifts including pajamas, blankets, stuffed animals, and apparel. Perfect presents for Jack Russell owners. Find yours today.
   Updated: 2026-12-03T12:10:14Z
   Total Products: 229
 - [Cocker Spaniel Gifts](https://ilovemy.pet/collections/cocker-spaniel-gifts): Shop Cocker Spaniel gifts for her and him, from ornaments and Christmas decorations to women’s pajamas and personalized Cocker Spaniel gifts.
-  Updated: 2026-12-04T14:10:54Z
+  Updated: 2026-12-13T07:22:45Z
   Total Products: 299
 - [Dog Statues for Dog Lovers](https://ilovemy.pet/collections/dog-statues): Shop 200+ dog statues and sculptures in breed-specific designs. Resin, metal, and graffiti-style pieces for your home, desk, or yard. Find your breed.
-  Updated: 2026-12-04T12:13:24Z
+  Updated: 2026-12-09T12:10:01Z
   Total Products: 243
 - [Dog Figurines for Dog Lovers](https://ilovemy.pet/collections/dog-figurines): Shop 75+ dog figurines in resin, brass, and crystal. Lifelike breed miniatures, teacup desktop ornaments, and home decor pieces. Find your breed today.
-  Updated: 2026-12-06T06:07:08Z
+  Updated: 2026-12-09T12:10:01Z
   Total Products: 222
 - [Beware of Dog Signs - Breed-Specific Tin Designs | iLoveMy.Pet](https://ilovemy.pet/collections/beware-of-dog-sign-boards): Shop Beware of Dog Sign Boards in breed-specific tin designs. Perfect dog warning signs for gates, doors, and yards. Find your breed and order today.
   Updated: 2026-10-10T16:04:14Z
   Total Products: 11
 - [Dog Stuffed Animals & Plush Toys](https://ilovemy.pet/collections/stuffed-dog-animal-plush-toys): Shop 1250+ dog stuffed animals, plush toys, and dog teddy bears, with 90+ breeds available. Soft, huggable, and breed-accurate. Find your dog's mini-me.
-  Updated: 2026-12-06T12:11:03Z
+  Updated: 2026-12-13T12:11:40Z
   Total Products: 1438
 - [Pit Bull Gifts](https://ilovemy.pet/collections/staffordshire-terrier-american-pit-bull-gifts): Shop 50+ Pit Bull gifts including stuffed animals, personalized pillows, and apparel. Great presents for Pit Bull lovers, owners, and moms. Find yours today.
-  Updated: 2026-12-05T12:10:27Z
-  Total Products: 288
+  Updated: 2026-12-11T03:20:09Z
+  Total Products: 286
 - [Australian Shepherd Gifts](https://ilovemy.pet/collections/australian-shepherd-gifts): Shop Australian Shepherd gifts including pajamas, stuffed animals, and Christmas ornaments. Perfect for any Aussie owner. Find something they'll love.
-  Updated: 2026-12-03T12:10:14Z
+  Updated: 2026-12-13T12:11:40Z
   Total Products: 224
 - [Bernese Mountain Dog Gifts](https://ilovemy.pet/collections/bernese-mountain-dog-gifts): Shop Bernese Mountain Dog gifts including cozy blankets, home decor, and personalized ornaments. Perfect presents for every Berner lover.
   Updated: 2026-11-27T15:54:52Z
   Total Products: 137
 - [Boxer Dog Gifts](https://ilovemy.pet/collections/boxer-gifts): Shop Boxer dog gifts and presents, including home decor, pajamas, and apparel for true Boxer lovers. Find thoughtful Boxer gifts for him and her.
-  Updated: 2026-12-06T12:11:03Z
+  Updated: 2026-12-12T12:15:35Z
   Total Products: 236
 - [Great Pyrenees Gifts](https://ilovemy.pet/collections/great-pyrenees-gifts): Shop Great Pyrenees gifts including stuffed animals, cozy blankets, and personalized apparel. Perfect gift ideas for Great Pyrenees lovers. Find yours today.
-  Updated: 2026-12-06T12:11:03Z
-  Total Products: 62
+  Updated: 2026-12-13T06:31:56Z
+  Total Products: 63
 - [Whippet Gifts](https://ilovemy.pet/collections/whippet-gifts): Shop 50+ Whippet gifts including blankets, figurines, and apparel for every Whippet lover. Great presents for her, for him, or just because. Browse now.
-  Updated: 2026-11-27T15:56:44Z
+  Updated: 2026-12-12T12:15:35Z
   Total Products: 187
 - [Cavalier King Charles Spaniel Gifts](https://ilovemy.pet/collections/cavalier-king-charles-spaniel-gifts): Shop Cavalier King Charles Spaniel gifts including apparel, pajamas, stuffed animals, and home decor. Perfect presents for every Cavalier lover.
-  Updated: 2026-12-06T12:11:03Z
+  Updated: 2026-12-13T12:11:40Z
   Total Products: 209
 - [Doberman Gifts](https://ilovemy.pet/collections/doberman-gifts): Shop Doberman Pinscher gifts including apparel, home decor, and stuffed animals. Great presents for her, for him, or any Doberman lover. Find yours today.
   Updated: 2026-12-01T12:12:50Z
@@ -1355,31 +1355,31 @@ Made of resin and PVC, approximately 2.35" wide by 3.15" tall. To be placed on t
   Updated: 2026-12-01T23:32:54Z
   Total Products: 149
 - [Rottweiler Gifts](https://ilovemy.pet/collections/rottweiler-gifts): Shop 50+ Rottweiler gifts including stuffed animals, Christmas ornaments, blankets, and home decor. Perfect for Rottweiler owners and lovers. Find yours today.
-  Updated: 2026-11-29T12:11:11Z
+  Updated: 2026-12-07T12:10:08Z
   Total Products: 166
 - [Sheltie Gifts](https://ilovemy.pet/collections/sheltie-gifts): Shop 150+ Sheltie gifts including pajamas, mugs, blankets, and home decor. Perfect for Sheltie owners and lovers. Find something they'll truly use and adore.
-  Updated: 2026-12-02T00:25:45Z
+  Updated: 2026-12-12T12:15:35Z
   Total Products: 185
 - [Westie Gifts](https://ilovemy.pet/collections/west-highland-terrier-gifts-for-westie-lovers): Shop West Highland Terrier gifts including silver jewelry, cozy pajamas, stuffed animals, home decor, and more. Perfect Westie gifts for her and him.
-  Updated: 2026-12-04T12:13:24Z
-  Total Products: 283
+  Updated: 2026-12-13T06:52:13Z
+  Total Products: 284
 - [Dog Mom Shirts: Tees & Tops for Her](https://ilovemy.pet/collections/dog-mom-shirts): Shop 1000+ dog mom shirts, cotton tees, and all-over print tops made for proud dog mamas. Fun designs for popular dog breeds. Find your favorite today.
-  Updated: 2026-12-04T12:13:24Z
+  Updated: 2026-12-13T12:11:40Z
   Total Products: 1338
 - [Vizsla Gifts](https://ilovemy.pet/collections/vizsla-gifts): Shop 50+ Vizsla gifts including plush toys, home decor, and apparel. Perfect presents for Vizsla owners and lovers. Find something they'll adore today.
-  Updated: 2026-11-27T15:59:13Z
+  Updated: 2026-12-11T03:20:08Z
   Total Products: 76
 - [Maltese Gifts](https://ilovemy.pet/collections/maltese-gifts): Shop 50+ Maltese dog gifts including stuffed animals, home decor, and apparel. Perfect for any Maltese lover on your list. Find something they'll adore.
-  Updated: 2026-12-06T12:11:03Z
+  Updated: 2026-12-13T12:11:40Z
   Total Products: 144
 - [Dog Jewelry for Humans: Rings, Necklaces & Charms](https://ilovemy.pet/collections/dog-themed-jewellery): Shop 500+ dog mom jewelry pieces, including rings, necklaces, earrings, and charms in 925 silver and gold. Jewelry for women who wear their love daily.
-  Updated: 2026-12-06T02:20:01Z
-  Total Products: 571
+  Updated: 2026-12-12T01:25:53Z
+  Total Products: 569
 - [Black Lab Gifts](https://ilovemy.pet/collections/black-labrador-gifts): Shop Black Lab gifts that celebrate the loyalty, playful spirit, and lovable charm of the Black Labrador Retriever, perfect for devoted Black Lab lovers.
-  Updated: 2026-12-04T12:13:24Z
+  Updated: 2026-12-09T12:10:01Z
   Total Products: 242
 - [Chocolate Lab Gifts](https://ilovemy.pet/collections/chocolate-labrador-gifts): Shop Chocolate Lab gifts for the Chocolate Lab lover in your life. Find apparel, mugs, and home decor that celebrate that loyal, goofy brown dog they adore.
-  Updated: 2026-12-04T12:13:24Z
+  Updated: 2026-12-11T03:20:09Z
   Total Products: 206
 - [Chow Chow Gifts](https://ilovemy.pet/collections/chow-chow-gifts): Shop Chow Chow gifts including stuffed animals, home decor, mugs, apparel, and Christmas ornaments. Perfect presents for every Chow Chow lover.
   Updated: 2026-12-02T12:12:44Z
@@ -1400,16 +1400,16 @@ Made of resin and PVC, approximately 2.35" wide by 3.15" tall. To be placed on t
   Updated: 2026-11-27T15:28:23Z
   Total Products: 78
 - [Personalized Dog Gifts](https://ilovemy.pet/collections/personalized-dog-gifts): Shop 35+ Personalized Dog Gifts including custom mugs, dog socks, and photo pillowcases. Unique Custom Dog Presents made for every proud pet parent.
-  Updated: 2026-12-03T12:10:14Z
+  Updated: 2026-12-13T12:11:40Z
   Total Products: 38
 - [American Eskimo Dog Gifts - Plush Toys, Apparel & Decor](https://ilovemy.pet/collections/american-eskimo-dog-gifts): Shop American Eskimo Dog gifts including lifelike stuffed animals, cozy pajamas, and home decor. Perfect for every Eskie lover. Find yours today.
   Updated: 2026-11-27T23:18:50Z
   Total Products: 138
 - [Alaskan Malamute Gifts - Decor, Plush & More](https://ilovemy.pet/collections/alaskan-malamute-gifts): Shop Alaskan Malamute gifts including Christmas ornaments, home decor, stuffed animals, and personalized blankets. Perfect for every Malamute owner and lover.
-  Updated: 2026-11-27T23:06:03Z
+  Updated: 2026-12-12T01:25:47Z
   Total Products: 40
 - [Blue Heeler Gifts & Australian Cattle Dog Gifts](https://ilovemy.pet/collections/australian-cattle-dog-gifts): Shop Blue Heeler gifts for Australian Cattle Dog lovers - apparel, cozy blankets, personalized pillows, home decor, and more. Find something they'll love.
-  Updated: 2026-12-03T12:10:14Z
+  Updated: 2026-12-12T12:15:35Z
   Total Products: 93
 - [Basenji Gifts](https://ilovemy.pet/collections/basenji-gifts): Shop Basenji gifts including personalized hoodies, sherpa blankets, and Christmas ornaments made for fans of this adorable, catlike breed. Find yours today.
   Updated: 2026-12-05T12:10:27Z
@@ -1421,7 +1421,7 @@ Made of resin and PVC, approximately 2.35" wide by 3.15" tall. To be placed on t
   Updated: 2026-10-10T16:04:16Z
   Total Products: 11
 - [Havanese Gifts](https://ilovemy.pet/collections/havanese-gifts): Shop Havanese gifts including personalized accessories, home decor, and apparel made for Havanese owners and lovers. Find the perfect present today.
-  Updated: 2026-11-14T23:12:14Z
+  Updated: 2026-12-10T12:10:16Z
   Total Products: 29
 - [Irish Red Setter Gifts](https://ilovemy.pet/collections/irish-setter-gifts): Shop Irish Setter gifts including personalized jewelry, cozy blankets, and home decor. Perfect presents for Red Setter lovers. Find something they'll adore.
   Updated: 2026-11-27T15:28:29Z
@@ -1430,10 +1430,10 @@ Made of resin and PVC, approximately 2.35" wide by 3.15" tall. To be placed on t
   Updated: 2026-11-26T12:09:17Z
   Total Products: 102
 - [Goldendoodle Gifts](https://ilovemy.pet/collections/goldendoodle-gifts): Shop Goldendoodle gifts, including mugs, stockings, wrapping paper, apparel, jewelry, and fun merchandise for Doodle lovers.
-  Updated: 2026-12-06T12:11:03Z
+  Updated: 2026-12-13T12:11:40Z
   Total Products: 105
 - [Dog Christmas Decorations](https://ilovemy.pet/collections/dog-christmas-stockings-ornaments-decoration): Shop 3000+ dog Christmas decorations, from breed-specific ornaments and cozy pajamas to personalized stockings. Festive decor for dog lovers.
-  Updated: 2026-12-06T12:11:03Z
+  Updated: 2026-12-12T12:15:35Z
   Total Products: 3482
 - [American Bully Gifts - Apparel, Home Decor & More](https://ilovemy.pet/collections/american-bully-gifts): Shop American Bully gifts including home decor, apparel, and accessories built for true Bully fans. Find something worthy of that blocky-headed charmer.
   Updated: 2026-11-14T23:12:21Z
@@ -1442,34 +1442,34 @@ Made of resin and PVC, approximately 2.35" wide by 3.15" tall. To be placed on t
   Updated: 2026-11-27T15:58:03Z
   Total Products: 73
 - [Brittany Spaniel Gifts](https://ilovemy.pet/collections/brittany-spaniel-gifts): Shop 50+ Brittany Spaniel gifts including stuffed animals, home decor, and personalized apparel. Perfect presents for every Brittany lover.
-  Updated: 2026-12-02T12:12:45Z
+  Updated: 2026-12-12T12:15:35Z
   Total Products: 53
 - [Dog Mom Gifts](https://ilovemy.pet/collections/dog-mom-gifts): Shop 5000+ dog mom gifts, including breed-specific jewelry, pajamas, apparel, and more. Perfect presents for birthdays, Christmas, and Mother's Day.
-  Updated: 2026-12-06T12:11:03Z
-  Total Products: 6406
+  Updated: 2026-12-13T12:11:40Z
+  Total Products: 6404
 - [Dog Mom Sweatshirts & Hoodies](https://ilovemy.pet/collections/dog-mom-sweatshirts): Shop 500+ dog mom sweatshirts, personalized hoodies, and cozy fleece pullovers made for proud dog mamas. Find your pup's breed and make it yours.
-  Updated: 2026-11-29T12:11:10Z
+  Updated: 2026-12-12T12:15:35Z
   Total Products: 588
 - [Dog Dad Gifts](https://ilovemy.pet/collections/dog-dad-gifts): Shop 500+ dog dad gifts, including breed bobbleheads, coffee mugs, wall decor, T-shirts, and more. Great for Father's Day, birthdays, or any day.
   Updated: 2026-11-26T12:09:17Z
   Total Products: 540
 - [Dog Mom Caps & Hats](https://ilovemy.pet/collections/dog-mom-hats-caps): Shop 300+ Dog Mom baseball caps and bucket hats made for proud dog mamas. Breed-specific designs you'll actually want to wear. Find yours today.
-  Updated: 2026-11-29T12:11:11Z
+  Updated: 2026-12-11T12:10:31Z
   Total Products: 313
 - [Dog Themed Shirts for Dog Lovers](https://ilovemy.pet/collections/dog-themed-shirts): Shop 1000+ dog themed shirts, tees, and all-over prints for every breed. Cotton and casual dog lover styles made for women and men. Find your perfect fit today.
-  Updated: 2026-12-04T12:13:24Z
+  Updated: 2026-12-13T12:11:40Z
   Total Products: 1458
 - [Dog Sweatshirts for Dog Lovers](https://ilovemy.pet/collections/sweatshirts-with-dogs): Shop 500+ dog sweatshirts including personalized dog sweatshirt designs for men and women. Breed-specific styles you'll actually want to wear. Browse now.
-  Updated: 2026-11-29T12:11:10Z
+  Updated: 2026-12-12T12:15:35Z
   Total Products: 758
 - [Giant Stuffed Dogs: Large Life-Size Plush Pals](https://ilovemy.pet/collections/giant-dog-stuffed-animals): Shop 100+ giant stuffed dogs and life-size plush toys in breeds like Huskies, Corgis, Labs, and Pugs. Soft, huggable, and perfect for dog lovers.
-  Updated: 2026-12-06T12:11:03Z
+  Updated: 2026-12-13T07:26:20Z
   Total Products: 107
 - [Realistic Dog Stuffed Animals: Precious Lifelike Plush Dogs](https://ilovemy.pet/collections/realistic-dog-stuffed-animals): Shop 110+ realistic dog stuffed animals, soft toys, and home decor. Find lifelike plush dogs in breeds from Beagles to Golden Retrievers.
-  Updated: 2026-12-06T12:11:03Z
+  Updated: 2026-12-12T12:15:35Z
   Total Products: 163
 - [Dog Posters & Wall Art - Canvas Prints](https://ilovemy.pet/collections/dog-art): Shop 650+ dog posters, canvas prints, and personalized wall art. Starry Night, Renaissance portraits, and watercolour styles for every breed lover.
-  Updated: 2026-12-03T12:10:14Z
+  Updated: 2026-12-10T12:10:16Z
   Total Products: 661
 - [Dog Garden Statues for Dog Lovers](https://ilovemy.pet/collections/dog-garden-statues): Shop 30+ dog garden statues, from sleeping pups and yoga poses to swinging and namaste designs. Perfect for any dog lover's yard. Find yours today.
   Updated: 2026-11-18T12:07:39Z
@@ -1478,16 +1478,16 @@ Made of resin and PVC, approximately 2.35" wide by 3.15" tall. To be placed on t
   Updated: 2026-11-27T16:47:17Z
   Total Products: 59
 - [Dog Car Decals & Stickers for Dog Lovers](https://ilovemy.pet/collections/dog-car-decals): Shop 45+ dog car decals and stickers, including peeping pups, breed-specific bumper stickers, and dog window decals. Find your breed and hit the road.
-  Updated: 2026-11-29T12:11:11Z
+  Updated: 2026-12-11T12:10:31Z
   Total Products: 67
 - [Funny Dog Signs for Home & Gifts](https://ilovemy.pet/collections/funny-dog-signs): Shop 300+ funny beware of dog signs, parking signs, and tin signboards for dozens of breeds. Many let you match your dog's actual coat color.
   Updated: 2026-11-29T12:11:11Z
   Total Products: 348
 - [Dog Blankets & Throws for Dog Lovers](https://ilovemy.pet/collections/blankets-with-dogs): Shop 1500+ dog blankets in sherpa fleece and warm throws. Dachshunds, Corgis, French Bulldogs, and more breeds available. Find your perfect cozy gift today.
-  Updated: 2026-12-06T12:11:03Z
+  Updated: 2026-12-12T12:15:35Z
   Total Products: 1512
 - [Dog Welcome Mats: Breed Doormats](https://ilovemy.pet/collections/dog-welcome-mats): Shop 100+ dog welcome mats in breed-specific designs. Cute doormats, funny dog door mats, and outdoor welcome mats for every dog lover. Find your breed today.
-  Updated: 2026-12-04T12:13:24Z
+  Updated: 2026-12-12T12:15:35Z
   Total Products: 104
 - [Dog Wall Clocks for Dog Lovers](https://ilovemy.pet/collections/dog-clocks): Shop dog wall clocks in vinyl, wooden texture, and DIY styles. Find breed-specific designs from Pugs to Huskies, perfect for dog lovers.
   Updated: 2026-10-10T16:04:18Z
@@ -1496,22 +1496,22 @@ Made of resin and PVC, approximately 2.35" wide by 3.15" tall. To be placed on t
   Updated: 2026-11-26T00:39:00Z
   Total Products: 172
 - [Dog Bathroom Decor](https://ilovemy.pet/collections/dog-themed-bathroom-decor): Shop 150+ dog bathroom decor items, including breed-themed bath rugs, embroidered towels, and toilet roll holders. Find your breed today.
-  Updated: 2026-12-01T12:12:50Z
+  Updated: 2026-12-07T12:10:08Z
   Total Products: 152
 - [Old English Sheepdog Gifts](https://ilovemy.pet/collections/old-english-sheepdog-gifts): Shop Old English Sheepdog gifts including stuffed animals, home decor, apparel, and personalized keepsakes. Perfect for every OES lover. Find yours today.
-  Updated: 2026-11-27T15:57:33Z
+  Updated: 2026-12-08T12:10:12Z
   Total Products: 46
 - [Anatolian Shepherd Gifts](https://ilovemy.pet/collections/anatolian-shepherd-dog-gifts): Shop Anatolian Shepherd gifts including personalized pillows, Christmas ornaments, and tote bags. Perfect for any proud Anatolian Shepherd owner.
   Updated: 2026-11-14T23:12:20Z
   Total Products: 28
 - [German Pointer Gifts](https://ilovemy.pet/collections/german-pointer-gifts): Shop German Pointer gifts including personalized apparel, signs, and keychains for German Shorthaired and Wirehaired Pointer owners. Find the perfect GSP present.
-  Updated: 2026-11-27T15:56:23Z
+  Updated: 2026-12-11T12:10:31Z
   Total Products: 29
 - [Rhodesian Ridgeback Gifts](https://ilovemy.pet/collections/rhodesian-ridgeback-gifts): Shop 50+ Rhodesian Ridgeback gifts including stuffed animals, jewelry, and home decor. Personalized options available for every Ridgeback lover. Find yours now.
-  Updated: 2026-12-04T12:13:24Z
+  Updated: 2026-12-11T12:10:31Z
   Total Products: 56
 - [Bloodhound Gifts](https://ilovemy.pet/collections/bloodhound-gifts): Shop Bloodhound gifts including plush pillows, home decor signs, and personalized accessories. Perfect for every Bloodhound lover.
-  Updated: 2026-12-04T14:10:54Z
+  Updated: 2026-12-13T07:24:23Z
   Total Products: 22
 - [Bearded Collie Gifts](https://ilovemy.pet/collections/bearded-collie-gifts): Shop Bearded Collie gifts including home decor, personalized keychains, and cozy blankets. Perfect for every Beardie lover. Find something they'll adore.
   Updated: 2026-11-14T23:12:19Z
@@ -1532,22 +1532,22 @@ Made of resin and PVC, approximately 2.35" wide by 3.15" tall. To be placed on t
   Updated: 2026-11-27T15:28:46Z
   Total Products: 35
 - [Dog Blanket Hoodies: Oodie-Style Wearable Blankets](https://ilovemy.pet/collections/dog-blanket-hoodie): Shop 500+ wearable dog blanket hoodies in breed-specific prints. Cozy hooded blankets for dog lovers who want warmth with style. Find your breed today!
-  Updated: 2026-12-06T12:11:03Z
+  Updated: 2026-12-12T12:15:35Z
   Total Products: 575
 - [Dog Christmas Stockings: Festive Designs for 50+ Breeds](https://ilovemy.pet/collections/dog-christmas-stockings): Shop 375+ dog Christmas stockings in 50+ breeds. Breed-specific holiday stockings for your dog's spot by the fireplace. Find your breed today.
-  Updated: 2026-12-06T12:11:03Z
+  Updated: 2026-12-11T12:10:31Z
   Total Products: 385
 - [Christmas Pajamas with Dogs for Women](https://ilovemy.pet/collections/dog-christmas-pajamas): Shop 250+ Christmas pajamas with dogs in breed-specific designs for women. Cozy holiday PJ sets featuring your favorite dog breeds.
-  Updated: 2026-12-05T12:10:27Z
+  Updated: 2026-12-12T12:15:35Z
   Total Products: 257
 - [Dog Christmas Blankets & Throws for Dog Lovers](https://ilovemy.pet/collections/dog-christmas-blankets): Shop 150+ dog Christmas blankets and sherpa fleece throws featuring dozens of breeds. Cozy, festive designs made for dog lovers.
   Updated: 2026-11-29T12:11:11Z
   Total Products: 441
 - [Dog Mom Apparel](https://ilovemy.pet/collections/dog-mom-apparel): Shop 1000+ dog mom apparel picks, including pajamas, shirts, and blanket hoodies. Dog-themed clothes designed for proud dog mamas. Find your new favorite.
-  Updated: 2026-12-06T12:11:03Z
+  Updated: 2026-12-13T12:11:40Z
   Total Products: 3503
 - [Personalized Dog Mom Gifts](https://ilovemy.pet/collections/personalized-dog-mom-gifts): Shop personalized dog mom gifts, including cozy sweatshirts, shirts, custom mugs, pillowcases, socks, and more, made with your dog's photo and name.
-  Updated: 2026-12-03T12:10:14Z
+  Updated: 2026-12-11T12:10:31Z
   Total Products: 24
 - [Personalized Dog Dad Gifts: Mugs, Tees & More](https://ilovemy.pet/collections/personalized-dog-dad-gifts): Shop personalized dog dad gifts, including custom mugs, T-shirts, hoodies, and keychains made just for him. Great for Father's Day or any day.
   Updated: 2026-11-15T12:10:14Z
@@ -1568,10 +1568,10 @@ Made of resin and PVC, approximately 2.35" wide by 3.15" tall. To be placed on t
   Updated: 2026-10-10T16:04:20Z
   Total Products: 18
 - [Australian Shepherd Christmas Ornaments & Decorations](https://ilovemy.pet/collections/australian-shepherd-christmas-ornaments-decorations): Shop Australian Shepherd Christmas ornaments and decorations - including tree ornaments, stockings, mugs, sweatshirts, and more.
-  Updated: 2026-11-27T15:27:55Z
+  Updated: 2026-12-08T12:10:12Z
   Total Products: 57
 - [Australian Shepherd Apparel & Clothing for Humans](https://ilovemy.pet/collections/australian-shepherd-apparel): Shop Australian Shepherd apparel including t-shirts, pajamas sets, and blanket hoodies. Discover Australian Shepherd clothing designed for Aussie lovers.
-  Updated: 2026-11-27T15:54:36Z
+  Updated: 2026-12-08T12:10:12Z
   Total Products: 49
 - [Australian Shepherd Art - Posters & Canvas Artwork](https://ilovemy.pet/collections/australian-shepherd-art): Shop Australian Shepherd art prints, canvas posters, and custom art work - including personalized and merle designs. Find the perfect piece for your walls.
   Updated: 2026-10-10T16:04:20Z
@@ -1589,7 +1589,7 @@ Made of resin and PVC, approximately 2.35" wide by 3.15" tall. To be placed on t
   Updated: 2026-11-27T15:28:45Z
   Total Products: 83
 - [Basset Hound Apparel & Clothes for Humans](https://ilovemy.pet/collections/basset-hound-apparel): Shop Basset Hound clothes and apparel styles including women's shirts, pajamas sets, and blanket hoodies. Perfect for every Basset lover. Find your favorite today.
-  Updated: 2026-12-05T12:10:27Z
+  Updated: 2026-12-12T12:15:35Z
   Total Products: 91
 - [Basset Hound Bedding Sets](https://ilovemy.pet/collections/basset-hound-bedding): Shop Basset Hound bedding sets, including watercolor quilted sets, Christmas bedding, and tricolor designs. Perfect for Basset lovers. Find yours today.
   Updated: 2026-10-24T11:54:22Z
@@ -1598,16 +1598,16 @@ Made of resin and PVC, approximately 2.35" wide by 3.15" tall. To be placed on t
   Updated: 2026-10-24T12:10:36Z
   Total Products: 32
 - [Basset Hound Pajamas for Women](https://ilovemy.pet/collections/basset-hound-pajamas): Shop Basset Hound pajamas for women, including Christmas pajama sets, watercolor prints, and cotton PJ sets. Find your perfect pair today.
-  Updated: 2026-12-05T12:10:27Z
+  Updated: 2026-12-12T12:15:35Z
   Total Products: 28
 - [Basset Hound Pillows - Plush, Cushion Covers & More](https://ilovemy.pet/collections/basset-hound-pillows): Shop Basset Hound pillows - plush pillows, personalized cushion covers, and Christmas pillowcases made for true Basset lovers. Find your perfect pick.
-  Updated: 2026-12-04T14:10:54Z
+  Updated: 2026-12-13T07:26:20Z
   Total Products: 28
 - [Basset Hound Shirts & T-Shirts](https://ilovemy.pet/collections/basset-hound-shirts): Shop Basset Hound shirts and t-shirts for women and men — watercolor designs, Christmas styles, and 100% cotton tees. Find your perfect match today.
   Updated: 2026-10-13T11:08:08Z
   Total Products: 32
 - [Basset Hound Stuffed Animals & Plush Toys](https://ilovemy.pet/collections/basset-hound-stuffed-animal-plush-toys): Shop Basset Hound stuffed animals, plush toys, and soft toys - including giant huggable sizes and custom designs. Find the perfect Basset Hound plush.
-  Updated: 2026-12-04T14:10:54Z
+  Updated: 2026-12-13T07:26:20Z
   Total Products: 24
 - [Beagle Christmas Ornaments & Decorations](https://ilovemy.pet/collections/beagle-christmas-ornaments-decorations): Shop Beagle Christmas ornaments, stockings, pajamas, and more. Thoughtful Beagle Christmas decorations and holiday gifts for every Beagle lover on your list.
   Updated: 2026-11-27T15:27:29Z
@@ -1622,10 +1622,10 @@ Made of resin and PVC, approximately 2.35" wide by 3.15" tall. To be placed on t
   Updated: 2026-10-10T16:04:21Z
   Total Products: 25
 - [Beagle Blankets - Sherpa Fleece & Throw Blankets](https://ilovemy.pet/collections/beagle-blankets): Shop Beagle blankets, including sherpa fleece throws, personalized designs, and Christmas blankets. Perfect gifts for Beagle lovers. Find yours today!
-  Updated: 2026-10-27T11:09:53Z
+  Updated: 2026-12-12T12:15:35Z
   Total Products: 24
 - [Beagle Home Decor](https://ilovemy.pet/collections/beagle-home-decor): Shop Beagle home decor pieces including blankets, mugs, cushion covers, and more. Bring your Beagle love home in style. Find your favorites today.
-  Updated: 2026-12-04T14:10:54Z
+  Updated: 2026-12-13T07:25:21Z
   Total Products: 91
 - [Beagle Jewelry - Necklaces, Earrings & Rings](https://ilovemy.pet/collections/beagle-jewelry-necklaces-earrings-charms): Shop Beagle jewelry including 925 silver earrings, charms, and rings made for Beagle lovers. Perfect gifts for any occasion. Find yours today.
   Updated: 2026-12-06T02:20:01Z
@@ -1634,13 +1634,13 @@ Made of resin and PVC, approximately 2.35" wide by 3.15" tall. To be placed on t
   Updated: 2026-11-08T09:42:49Z
   Total Products: 16
 - [Beagle Pillows](https://ilovemy.pet/collections/beagle-pillows): Shop Beagle pillows including personalized cushion covers, plush Beagle face pillows, and festive Beagle Christmas pillow designs. Find your perfect match.
-  Updated: 2026-12-04T14:10:54Z
+  Updated: 2026-12-13T07:25:21Z
   Total Products: 44
 - [Beagle Shirts & T-Shirts](https://ilovemy.pet/collections/beagle-shirts): Shop Beagle shirts and t-shirts for women and men - watercolor designs, Beagle mom tees, and vintage styles. Find your favorite and wear your Beagle love.
   Updated: 2026-10-10T16:04:22Z
   Total Products: 30
 - [Beagle Stuffed Animals & Plush Toys](https://ilovemy.pet/collections/beagle-stuffed-animal-plush-toys): Shop Beagle stuffed animals and soft plush toys, including lifelike, sleepy, and roly-poly designs. Find the perfect Beagle stuffed toy for Beagle lovers.
-  Updated: 2026-12-06T12:11:03Z
+  Updated: 2026-12-13T07:25:21Z
   Total Products: 53
 - [Bernese Mountain Dog Christmas Ornaments & Decorations](https://ilovemy.pet/collections/bernese-mountain-dog-christmas-ornaments-decorations): Shop Bernese Mountain Dog Christmas decorations - ornaments, stockings, mugs, blankets, sweatshirts & more. Perfect gifts for Berner lovers. Find yours today!
   Updated: 2026-11-27T15:28:00Z
@@ -1664,7 +1664,7 @@ Made of resin and PVC, approximately 2.35" wide by 3.15" tall. To be placed on t
   Updated: 2026-11-21T12:08:05Z
   Total Products: 11
 - [Bichon Frise Christmas Ornaments & Decorations](https://ilovemy.pet/collections/bichon-frise-christmas-ornaments-decorations): Shop Bichon Frise Christmas ornaments, stockings, decorations, cozy pajamas, sweatshirts, mugs, and more - perfect Christmas gifts for every Bichon lover.
-  Updated: 2026-11-27T15:28:44Z
+  Updated: 2026-12-12T12:15:35Z
   Total Products: 40
 - [Bichon Frise Art - Posters & Wall Art](https://ilovemy.pet/collections/bichon-frise-art): Shop Bichon Frise art, from Renaissance portraits to Starry Night-inspired wall art and canvas posters. Find the perfect piece for your home.
   Updated: 2026-10-10T16:04:22Z
@@ -1673,7 +1673,7 @@ Made of resin and PVC, approximately 2.35" wide by 3.15" tall. To be placed on t
   Updated: 2026-10-10T16:04:23Z
   Total Products: 26
 - [Bichon Frise Plush Toys & Stuffed Animals](https://ilovemy.pet/collections/bichon-frise-teddy-bear-stuffed-animal-plush-toys): Shop Bichon Frise stuffed animals and plush toys, from lifelike poses to custom designs. Find the perfect Bichon Frise plush today.
-  Updated: 2026-12-05T12:10:27Z
+  Updated: 2026-12-08T12:10:12Z
   Total Products: 34
 - [Black Lab Christmas Ornaments & Decor](https://ilovemy.pet/collections/black-labrador-christmas-ornaments-decorations): Shop Black Labrador Christmas ornaments, stockings, blankets, mugs, apparel & more. Perfect Christmas decorations for every Black Lab lover this holiday season.
   Updated: 2026-12-03T12:10:14Z
@@ -1691,13 +1691,13 @@ Made of resin and PVC, approximately 2.35" wide by 3.15" tall. To be placed on t
   Updated: 2026-12-04T12:13:24Z
   Total Products: 88
 - [Black Labrador Pillows & Cushion Covers](https://ilovemy.pet/collections/black-labrador-pillows): Shop Black Labrador pillows, cushion covers, and plush pillows, including personalized designs. Perfect pillows for Black Lab lovers.
-  Updated: 2026-10-10T16:04:23Z
+  Updated: 2026-12-09T12:10:01Z
   Total Products: 28
 - [Black Lab Shirts & T-Shirts](https://ilovemy.pet/collections/black-labrador-shirts): Shop Black Labrador shirts, including personalized tees, Christmas designs, and all-over print styles. Perfect for every Black Lab lover.
   Updated: 2026-10-10T16:04:23Z
   Total Products: 21
 - [Black Lab Stuffed Animals & Plush Toys](https://ilovemy.pet/collections/black-labrador-stuffed-animal-plush-toys): Shop Black Lab stuffed animals, soft plush toys, and cozy plush pillows made for Black Labrador lovers. Perfect Black Labrador plush toys for any age.
-  Updated: 2026-10-10T16:04:23Z
+  Updated: 2026-12-09T12:10:01Z
   Total Products: 9
 - [Black Pug Christmas Ornaments & Decor](https://ilovemy.pet/collections/black-pug-christmas-ornaments-decorations): Shop Black Pug Christmas ornaments, stockings, blanket hoodies, pajamas, and more. Thoughtful Christmas decorations for Black Pug lovers.
   Updated: 2026-10-24T11:56:54Z
@@ -1709,7 +1709,7 @@ Made of resin and PVC, approximately 2.35" wide by 3.15" tall. To be placed on t
   Updated: 2026-11-27T15:28:35Z
   Total Products: 43
 - [Border Collie Apparel & Clothes for Humans](https://ilovemy.pet/collections/border-collie-apparel): Shop Border Collie clothing and apparel, including shirts, blanket hoodies, and pajamas for women. Watercolor designs, Christmas styles & more.
-  Updated: 2026-12-05T12:10:27Z
+  Updated: 2026-12-09T12:10:01Z
   Total Products: 59
 - [Border Collie Blankets](https://ilovemy.pet/collections/border-collie-blankets): Shop Border Collie blankets, from cozy sherpa fleece throws to festive Christmas blankets. Perfect blankets for Border Collie lovers.
   Updated: 2026-10-24T12:10:14Z
@@ -1718,13 +1718,13 @@ Made of resin and PVC, approximately 2.35" wide by 3.15" tall. To be placed on t
   Updated: 2026-11-27T23:00:03Z
   Total Products: 55
 - [Border Collie Pajamas for Women](https://ilovemy.pet/collections/border-collie-pajamas): Shop Border Collie pajama sets for women, including Christmas styles and watercolor designs. Perfect for BC lovers who sleep in style. Find yours today!
-  Updated: 2026-12-05T12:10:27Z
+  Updated: 2026-12-09T12:10:01Z
   Total Products: 18
 - [Border Collie Shirts & T-Shirts](https://ilovemy.pet/collections/border-collie-shirts): Shop Border Collie shirts and t-shirts for women and men, including watercolor tees, Border Collie mom shirts, and personalized styles. Find your favorite.
   Updated: 2026-10-10T16:04:24Z
   Total Products: 20
 - [Border Collie Stuffed Animals & Plush Toys](https://ilovemy.pet/collections/border-collie-stuffed-animal-plush-toys): Shop Border Collie stuffed animals, plush toys, and soft toys made for true BC lovers. Realistic, cuddly, and gift-ready. Find your favorite now.
-  Updated: 2026-12-06T12:11:03Z
+  Updated: 2026-12-11T12:10:31Z
   Total Products: 30
 - [Boston Terrier Christmas Ornaments & Decor](https://ilovemy.pet/collections/boston-terrier-christmas-ornaments-decorations): Shop 40+ Boston Terrier Christmas ornaments and decorations - stockings, blankets, festive mugs, apparel, and more. Find the perfect Xmas decor for Boston lovers.
   Updated: 2026-11-27T15:27:42Z
@@ -1748,7 +1748,7 @@ Made of resin and PVC, approximately 2.35" wide by 3.15" tall. To be placed on t
   Updated: 2026-11-27T15:55:04Z
   Total Products: 23
 - [Boston Terrier Jewelry - Necklaces, Rings & Earrings](https://ilovemy.pet/collections/boston-terrier-jewelry-necklace-ring-earrings): Shop Boston Terrier jewelry pieces including 925 silver necklaces, earrings, rings, and a sweet jewelry box. Perfect bling for Boston Terrier lovers.
-  Updated: 2026-10-10T16:04:24Z
+  Updated: 2026-12-07T12:10:08Z
   Total Products: 23
 - [Boston Terrier Pajamas for Women](https://ilovemy.pet/collections/boston-terrier-pajamas): Shop Boston Terrier pajamas including women's soft pajama sets, Christmas PJs, and summer sleeping sets. Find your perfect pair today.
   Updated: 2026-11-23T12:08:26Z
@@ -1772,13 +1772,13 @@ Made of resin and PVC, approximately 2.35" wide by 3.15" tall. To be placed on t
   Updated: 2026-12-06T12:11:03Z
   Total Products: 65
 - [Boxer Dog Pajamas for Women](https://ilovemy.pet/collections/boxer-dog-pajamas): Shop Boxer dog pajamas for women, including watercolor sets, Christmas pajamas, and floral designs. Perfect PJs for every Boxer mom.
-  Updated: 2026-11-08T09:42:41Z
+  Updated: 2026-12-12T12:15:35Z
   Total Products: 36
 - [Boxer Dog Pillows](https://ilovemy.pet/collections/boxer-dog-pillows): Shop Boxer dog pillows including personalized cushion covers, throw pillowcases, and custom plush. Perfect pillows for every Boxer lover.
   Updated: 2026-10-26T19:27:31Z
   Total Products: 16
 - [Boxer Dog Shirts & T-Shirts](https://ilovemy.pet/collections/boxer-dog-shirts): Shop Boxer dog shirts and T-shirts, including watercolor tees, Christmas shirts, and floral designs. Perfect for every proud Boxer mom and dad.
-  Updated: 2026-10-10T16:04:25Z
+  Updated: 2026-12-08T12:10:12Z
   Total Products: 36
 - [Bull Terrier Christmas Ornaments & Decor](https://ilovemy.pet/collections/bull-terrier-christmas-ornaments-decorations): Shop Bull Terrier Christmas ornaments, stockings, cozy blankets, mugs, and festive apparel - 60+ holiday decorations made for Bull Terrier lovers.
   Updated: 2026-11-30T12:10:04Z
@@ -1790,22 +1790,22 @@ Made of resin and PVC, approximately 2.35" wide by 3.15" tall. To be placed on t
   Updated: 2026-10-10T16:04:25Z
   Total Products: 30
 - [Bull Terrier Stuffed Animals & Plush Toys](https://ilovemy.pet/collections/bull-terrier-stuffed-animal-plush-toys): Shop Bull Terrier plush toys and stuffed animals, made for devoted Bull Terrier lovers. Find your perfect Bull Terrier soft toy companion here.
-  Updated: 2026-10-26T19:27:28Z
+  Updated: 2026-12-07T12:10:08Z
   Total Products: 7
 - [Cavalier King Charles Spaniel Christmas Ornaments & Decor](https://ilovemy.pet/collections/cavalier-king-charles-spaniel-christmas-ornaments-decorations): Shop Cavalier King Charles Spaniel Christmas ornaments, stockings, pajamas, sweatshirts, mugs, blankets, and more. Perfect Christmas decor for every CKCS lover.
-  Updated: 2026-12-05T12:10:27Z
+  Updated: 2026-12-08T12:10:12Z
   Total Products: 98
 - [Cavalier King Charles Spaniel Blankets](https://ilovemy.pet/collections/cavalier-king-charles-spaniel-blankets): Shop Cavalier King Charles Spaniel blankets, sherpa fleece throws, and blanket bedding sets. Watercolor art and personalized styles available.
   Updated: 2026-12-06T12:11:03Z
   Total Products: 27
 - [Cavalier King Charles Spaniel Pajamas](https://ilovemy.pet/collections/cavalier-king-charles-spaniel-pajamas): Shop Cavalier King Charles Spaniel pajama sets for women, including Christmas and watercolor designs. Perfect PJs for Cavalier lovers.
-  Updated: 2026-12-05T12:10:27Z
+  Updated: 2026-12-12T12:15:35Z
   Total Products: 18
 - [Cavalier King Charles Spaniel Shirts & T-Shirts](https://ilovemy.pet/collections/cavalier-king-charles-spaniel-shirts): Shop Cavalier King Charles Spaniel shirts and t-shirts for women, including personalized tees and seasonal designs. Find your perfect fit today.
-  Updated: 2026-10-10T16:04:26Z
+  Updated: 2026-12-09T12:10:01Z
   Total Products: 19
 - [Cavalier King Charles Spaniel Stuffed Animals & Plush](https://ilovemy.pet/collections/cavalier-king-charles-spaniel-stuffed-animal-plush-toys): Shop Cavalier King Charles Spaniel stuffed animals, from realistic plush toys to interactive and custom options. Find the perfect gift for any CKCS lover.
-  Updated: 2026-12-02T00:10:13Z
+  Updated: 2026-12-13T12:11:40Z
   Total Products: 17
 - [Chihuahua Christmas Ornaments & Decorations](https://ilovemy.pet/collections/chihuahua-christmas-ornaments-decorations): Shop 50+ Chihuahua Christmas ornaments, sweatshirts, stockings, and pajamas. Festive decorations for every Chihuahua lover on your list. Find yours today.
   Updated: 2026-11-27T15:28:40Z
@@ -1814,19 +1814,19 @@ Made of resin and PVC, approximately 2.35" wide by 3.15" tall. To be placed on t
   Updated: 2026-10-10T16:04:26Z
   Total Products: 30
 - [Chihuahua Blankets](https://ilovemy.pet/collections/chihuahua-blankets): Shop 50+ Chihuahua blankets, sherpa fleece throws, and blanket bedding sets made for true Chihuahua lovers. Find your perfect cozy pick today.
-  Updated: 2026-11-11T12:09:09Z
+  Updated: 2026-12-12T12:15:35Z
   Total Products: 56
 - [Chihuahua Home Decor](https://ilovemy.pet/collections/chihuahua-home-decor): Shop 50+ Chihuahua home decor pieces including resin statues, sherpa blankets, and canvas art. Perfect for any Chihuahua lover's home.
-  Updated: 2026-12-04T12:13:24Z
+  Updated: 2026-12-09T12:10:01Z
   Total Products: 152
 - [Chihuahua Hoodies & Sweatshirts](https://ilovemy.pet/collections/chihuahua-hoodies-sweatshirts): Shop 32+ Chihuahua sweatshirts, including styles for men and women, Christmas sweatshirts, and more. Find your perfect fit.
   Updated: 2026-11-27T15:55:28Z
   Total Products: 32
 - [Chihuahua Jewelry - Necklaces, Charms & Rings](https://ilovemy.pet/collections/chihuahua-jewelry-necklaces-charms-earrings): Shop 21+ pieces of Chihuahua jewelry including 925 silver charms, pendant necklaces, stud earrings, and rings. Perfect for any Chihuahua mom, aunt, or sister.
-  Updated: 2026-11-17T02:43:36Z
+  Updated: 2026-12-12T01:25:51Z
   Total Products: 20
 - [Chihuahua Pajamas for Women](https://ilovemy.pet/collections/chihuahua-pajamas): Shop 20+ Chihuahua pajama sets, cotton crop top sleeping sets, and other styles designed for women who love their tiny, big-personality dogs.
-  Updated: 2026-11-11T12:09:09Z
+  Updated: 2026-12-11T12:10:31Z
   Total Products: 28
 - [Chihuahua Pillows](https://ilovemy.pet/collections/chihuahua-pillows): Shop 50+ Chihuahua pillows including cushion covers, plush pillows, and personalized Christmas pillowcases. Perfect for any Chihuahua lover.
   Updated: 2026-10-26T19:27:27Z
@@ -1835,7 +1835,7 @@ Made of resin and PVC, approximately 2.35" wide by 3.15" tall. To be placed on t
   Updated: 2026-12-04T12:13:24Z
   Total Products: 44
 - [Chihuahua Statues & Garden Statues](https://ilovemy.pet/collections/chihuahua-statues): Shop Chihuahua statues including resin art pieces, wire metal silhouettes, and garden statues. Perfect for any Chihuahua lover's home. Find yours today.
-  Updated: 2026-10-24T12:36:12Z
+  Updated: 2026-12-09T12:10:01Z
   Total Products: 14
 - [Chihuahua Stuffed Animals & Plush Toys](https://ilovemy.pet/collections/chihuahua-stuffed-animal-plush-toys): Shop Chihuahua stuffed animals, plush toys, and plush pillows - lifelike, huggable, and made for serious Chihuahua fans. Find your favorite today.
   Updated: 2026-12-03T12:10:14Z
@@ -1862,16 +1862,16 @@ Made of resin and PVC, approximately 2.35" wide by 3.15" tall. To be placed on t
   Updated: 2026-10-10T16:04:27Z
   Total Products: 18
 - [Chocolate Lab Stuffed Animals & Plush Toys](https://ilovemy.pet/collections/chocolate-lab-stuffed-animal-plush-toys): Shop 15+ Chocolate Lab stuffed animals and plush toys, including sleeping, sitting, and belly flop styles. Perfect plushies for Chocolate Lab lovers.
-  Updated: 2026-12-01T23:37:37Z
+  Updated: 2026-12-11T03:20:09Z
   Total Products: 19
 - [Cocker Spaniel Home Decor](https://ilovemy.pet/collections/cocker-spaniel-home-decor): Shop Cocker Spaniel home decor including blankets, doormats, lamps, mugs, signs, statues, and more. Personalized options available.
-  Updated: 2026-12-04T14:10:54Z
+  Updated: 2026-12-13T07:22:45Z
   Total Products: 85
 - [Cocker Spaniel Shirts & T-Shirts](https://ilovemy.pet/collections/cocker-spaniel-shirts): Shop Cocker Spaniel shirts and t-shirts for women, including Christmas tees, personalized mom and dad styles, and all-over prints. Find your favorite today.
   Updated: 2026-10-10T16:04:27Z
   Total Products: 28
 - [Cocker Spaniel Stuffed Animals & Plush Toys](https://ilovemy.pet/collections/cocker-spaniel-stuffed-animal-plush-toys): Shop Cocker Spaniel stuffed animals and plush toys - realistic, playful, and cuddly stuffed toys for every Cocker Spaniel lover.
-  Updated: 2026-12-04T14:10:54Z
+  Updated: 2026-12-13T07:22:45Z
   Total Products: 45
 - [Corgi Christmas Decorations & Ornaments](https://ilovemy.pet/collections/corgi-christmas-decorations-ornaments): Shop Corgi Christmas decorations including ornaments, stockings, pajamas, and mugs. Perfect decor for Corgi lovers this holiday season. Find yours today.
   Updated: 2026-11-27T15:28:40Z
@@ -1895,7 +1895,7 @@ Made of resin and PVC, approximately 2.35" wide by 3.15" tall. To be placed on t
   Updated: 2026-10-10T16:04:28Z
   Total Products: 11
 - [Corgi Pajamas for Women](https://ilovemy.pet/collections/corgi-pajamas): Shop Corgi pajamas made for women who love their Corgis. Find pajama sets, cozy onesies, and Christmas PJs in fun Corgi prints. Browse the full collection.
-  Updated: 2026-12-04T12:13:24Z
+  Updated: 2026-12-11T12:10:31Z
   Total Products: 55
 - [Corgi Pillows](https://ilovemy.pet/collections/corgi-pillows): Shop Corgi pillows and personalized cushion covers, including plush pillows, body pillows, throw pillowcases, and Christmas Corgi pillows for dog lovers.
   Updated: 2026-11-28T12:13:39Z
@@ -1913,19 +1913,19 @@ Made of resin and PVC, approximately 2.35" wide by 3.15" tall. To be placed on t
   Updated: 2026-10-10T16:04:28Z
   Total Products: 23
 - [Dachshund Blankets - Sherpa, Fleece & Throw](https://ilovemy.pet/collections/dachshund-blankets): Shop Dachshund blankets including sherpa fleece throws, Christmas blankets, and cozy Wiener Dog blanket designs made for sausage dog lovers.
-  Updated: 2026-12-06T12:11:03Z
+  Updated: 2026-12-11T12:10:31Z
   Total Products: 93
 - [Dachshund Home Decor](https://ilovemy.pet/collections/dachshund-home-decor): Shop Dachshund decor and Wiener Dog decor, including home accessories, home goods, and decorative items for every room.
-  Updated: 2026-12-05T12:10:27Z
+  Updated: 2026-12-11T12:10:31Z
   Total Products: 231
 - [Dachshund Hoodies & Sweatshirts](https://ilovemy.pet/collections/dachshund-hoodies-sweatshirts): Shop Dachshund sweatshirts for women and men - including Christmas sweatshirts and personalized designs. Find your perfect Wiener dog sweatshirt.
-  Updated: 2026-11-27T15:55:47Z
+  Updated: 2026-12-12T12:15:35Z
   Total Products: 60
 - [Dachshund Jewelry - Necklaces, Earrings & Rings](https://ilovemy.pet/collections/dachshund-jewelry-necklaces-earrings-rings): Shop Dachshund jewelry including 925 silver necklaces, earrings, rings, bracelets, and charms. Perfect jewelry for Sausage Dog lovers.
   Updated: 2026-12-04T01:53:51Z
   Total Products: 59
 - [Dachshund Pajamas for Women](https://ilovemy.pet/collections/dachshund-pajamas): Shop Dachshund pajama sets, Christmas PJs, and women's sleeping shorts made for sausage dog lovers. Cute prints, cozy fits. Find your perfect pair today.
-  Updated: 2026-12-06T12:11:03Z
+  Updated: 2026-12-12T12:15:35Z
   Total Products: 70
 - [Dachshund Pillows - Pillowcases, Plush & Throw Pillows](https://ilovemy.pet/collections/dachshund-pillows): Shop Dachshund pillows, throw pillowcases, body pillows, Dachshund-shaped plush pillows, and Christmas styles made for Wiener Dog lovers.
   Updated: 2026-12-04T12:13:23Z
@@ -1934,10 +1934,10 @@ Made of resin and PVC, approximately 2.35" wide by 3.15" tall. To be placed on t
   Updated: 2026-10-10T16:04:29Z
   Total Products: 107
 - [Dachshund Stuffed Animals & Plush Toys](https://ilovemy.pet/collections/dachshund-stuffed-animal-plush-toys): Shop Dachshund stuffed animals, giant plush toys, and realistic Wiener Dog stuffed toys. Perfect plushies for Sausage Dog lovers. Find yours today.
-  Updated: 2026-12-04T12:13:24Z
+  Updated: 2026-12-12T12:15:35Z
   Total Products: 57
 - [Dalmatian Christmas Ornaments & Decor](https://ilovemy.pet/collections/dalmatian-christmas-ornaments-decorations): Shop Dalmatian Christmas ornaments, stockings, mugs, bedding, apparel, and more. Festive decorations made for Dalmatian lovers. Find your favorites today.
-  Updated: 2026-11-27T15:28:34Z
+  Updated: 2026-12-09T12:10:01Z
   Total Products: 30
 - [Dalmatian Blankets - Sherpa Fleece & Throw Blankets](https://ilovemy.pet/collections/dalmatian-blankets): Shop Dalmatian blankets, including sherpa fleece throws, quilted bedding sets, and dog blankets made for Dalmatian lovers. Find your favorite today.
   Updated: 2026-10-24T12:10:25Z
@@ -2021,7 +2021,7 @@ Made of resin and PVC, approximately 2.35" wide by 3.15" tall. To be placed on t
   Updated: 2026-11-14T23:12:15Z
   Total Products: 12
 - [French Bulldog Pajamas for Women](https://ilovemy.pet/collections/french-bulldog-pajamas): Shop French Bulldog pajama sets, Christmas PJs, and cotton sleeping sets made for Frenchie-obsessed women. Find your perfect pair today.
-  Updated: 2026-11-28T12:13:39Z
+  Updated: 2026-12-08T12:10:12Z
   Total Products: 35
 - [French Bulldog Pillows](https://ilovemy.pet/collections/french-bulldog-pillows): Shop French Bulldog pillows, Frenchie pillowcases, throw pillow covers, Christmas designs, and personalized cushion styles for Frenchie lovers.
   Updated: 2026-10-26T19:27:23Z
@@ -2045,13 +2045,13 @@ Made of resin and PVC, approximately 2.35" wide by 3.15" tall. To be placed on t
   Updated: 2026-10-24T12:10:30Z
   Total Products: 35
 - [German Shepherd Home Decor](https://ilovemy.pet/collections/german-shepherd-home-decor): Shop German Shepherd home decor including sherpa blankets, brass figurines, and floor rugs. 50+ decor pieces made for real GSD lovers.
-  Updated: 2026-11-14T22:37:33Z
+  Updated: 2026-12-07T12:10:08Z
   Total Products: 122
 - [German Shepherd Jewelry - Necklaces, Charms & Earrings](https://ilovemy.pet/collections/german-shepherd-jewelry-necklaces-charms-earrings): Shop German Shepherd jewelry including 925 silver charms, pendants, necklaces, and earrings made for devoted GSD owners. Find the perfect piece here.
   Updated: 2026-10-10T16:04:32Z
   Total Products: 11
 - [German Shepherd Pajamas for Women](https://ilovemy.pet/collections/german-shepherd-pajamas): Shop German Shepherd pajamas, Christmas PJs, and sweatpants made for women who love this loyal breed. Cozy, cute, and built for GSD fans. Find your perfect pair.
-  Updated: 2026-12-01T12:12:50Z
+  Updated: 2026-12-11T12:10:31Z
   Total Products: 21
 - [German Shepherd Pillows](https://ilovemy.pet/collections/german-shepherd-pillows): Shop German Shepherd pillow designs - personalized cushion covers, decorative throw pillowcases, and custom plush pillows. Perfect for any GSD lover.
   Updated: 2026-10-26T19:27:22Z
@@ -2075,10 +2075,10 @@ Made of resin and PVC, approximately 2.35" wide by 3.15" tall. To be placed on t
   Updated: 2026-11-15T12:10:14Z
   Total Products: 112
 - [Golden Retriever Jewelry - Necklaces, Charms & Rings](https://ilovemy.pet/collections/golden-retriever-jewelry-necklace-earrings): Shop Golden Retriever jewelry including 925 silver necklaces, charms, earrings, and rings made for Golden lovers. Find the perfect piece today.
-  Updated: 2026-11-29T12:11:11Z
+  Updated: 2026-12-12T01:25:53Z
   Total Products: 29
 - [Golden Retriever Pajamas for Women](https://ilovemy.pet/collections/golden-retriever-pajamas): Shop Golden Retriever pajama sets for women, including Christmas PJs, floral prints, and cozy matching sets. Find your perfect pair today.
-  Updated: 2026-10-10T16:04:33Z
+  Updated: 2026-12-13T12:11:40Z
   Total Products: 14
 - [Golden Retriever Pillows](https://ilovemy.pet/collections/golden-retriever-pillows): Shop Golden Retriever pillows, including throw pillowcases, Christmas designs, and personalized cushion covers. Perfect for any Golden lover.
   Updated: 2026-10-26T19:27:22Z
@@ -2096,10 +2096,10 @@ Made of resin and PVC, approximately 2.35" wide by 3.15" tall. To be placed on t
   Updated: 2026-11-18T12:07:39Z
   Total Products: 24
 - [Goldendoodle Stuffed Animals & Plush Toys](https://ilovemy.pet/collections/goldendoodle-stuffed-animals-plush-toys): Shop Goldendoodle stuffed animals, plush toys, and soft toy walking dogs made for Doodle lovers. Find the perfect huggable gift. Browse the collection.
-  Updated: 2026-12-04T12:13:24Z
+  Updated: 2026-12-13T12:11:40Z
   Total Products: 23
 - [Goldendoodle Jewelry - Necklaces, Charms & Earrings](https://ilovemy.pet/collections/goldendoodle-jewelry-necklaces-charms-earrings): Shop Goldendoodle jewelry including 925 silver charms, Doodle earrings, and wrap rings. Perfect gifts for Goldendoodle lovers. Find your favorite piece today.
-  Updated: 2026-10-10T16:04:33Z
+  Updated: 2026-12-12T01:25:48Z
   Total Products: 7
 - [Great Dane Pajamas for Women](https://ilovemy.pet/collections/great-dane-pajamas): Shop Great Dane pajama sets for women, including Christmas styles and everyday watercolor designs. Cozy PJs for every Great Dane mom, aunt, or sister.
   Updated: 2026-10-10T16:04:33Z
@@ -2108,10 +2108,10 @@ Made of resin and PVC, approximately 2.35" wide by 3.15" tall. To be placed on t
   Updated: 2026-10-10T16:04:33Z
   Total Products: 14
 - [Greyhound Gifts](https://ilovemy.pet/collections/greyhound-gifts): Shop Greyhound gifts including pajamas, blanket hoodies, statues, and home decor. Perfect presents for Greyhound lovers. Find something they'll truly love.
-  Updated: 2026-11-29T12:11:10Z
+  Updated: 2026-12-12T12:15:35Z
   Total Products: 203
 - [Greyhound Pajamas for Women & Adults](https://ilovemy.pet/collections/greyhound-pajamas): Shop Greyhound pajama sets, Christmas PJs, and pajama pants made for adults who love this graceful breed. Find your perfect pair today.
-  Updated: 2026-11-29T12:11:10Z
+  Updated: 2026-12-12T12:15:35Z
   Total Products: 18
 - [Greyhound Shirts & Tees for Women](https://ilovemy.pet/collections/greyhound-shirts): Shop Greyhound shirts and t-shirts made for women who love this graceful breed. Watercolor prints, festive Christmas tees, and floral styles. Find your favorite.
   Updated: 2026-10-10T16:04:34Z
@@ -2123,8 +2123,8 @@ Made of resin and PVC, approximately 2.35" wide by 3.15" tall. To be placed on t
   Updated: 2026-10-27T11:09:53Z
   Total Products: 9
 - [Great Pyrenees Stuffed Animals & Plush Toys](https://ilovemy.pet/collections/great-pyrenees-stuffed-animal-plush-toys): Shop Great Pyrenees stuffed animals and plush toys, including sleepy cuddle plush, kawaii designs, and interactive toys. Find the perfect Pyrenees plush today.
-  Updated: 2026-12-06T05:05:05Z
-  Total Products: 11
+  Updated: 2026-12-13T06:31:56Z
+  Total Products: 12
 - [Yorkie Christmas Decorations](https://ilovemy.pet/collections/yorkie-christmas-ornaments-decorations): Shop Yorkie Christmas decor including ornaments, festive apparel, mugs, and more. Find the perfect holiday decorations for Yorkshire Terrier lovers.
   Updated: 2026-11-27T15:28:13Z
   Total Products: 49
@@ -2132,13 +2132,13 @@ Made of resin and PVC, approximately 2.35" wide by 3.15" tall. To be placed on t
   Updated: 2026-10-10T16:04:34Z
   Total Products: 14
 - [Yorkie Blankets - Sherpa Fleece & Throws](https://ilovemy.pet/collections/yorkie-blankets): Shop Yorkie blankets for Yorkshire Terrier lovers, including sherpa fleece throws, Christmas blankets, and quilted bedding sets. Find the perfect blanket today.
-  Updated: 2026-10-24T12:11:04Z
+  Updated: 2026-12-10T12:10:16Z
   Total Products: 17
 - [Yorkie Home Decor](https://ilovemy.pet/collections/yorkie-home-decor): Shop 50+ Yorkshire Terrier home decor pieces, including wall art, blankets, and pillowcases. Many designs are personalized. Find your favorite Yorkie decor.
-  Updated: 2026-10-10T16:04:34Z
+  Updated: 2026-12-10T12:10:16Z
   Total Products: 43
 - [Yorkie Jewelry - Charms, Necklaces & Rings](https://ilovemy.pet/collections/yorkie-jewelry-necklaces-charms-earrings): Shop Yorkie jewelry including 925 silver charms, pendant necklaces, and rings made for Yorkshire Terrier lovers. Find the perfect piece now.
-  Updated: 2026-11-23T12:08:26Z
+  Updated: 2026-12-12T01:25:46Z
   Total Products: 12
 - [Yorkie Pillows - Throw Pillows & Cushion Covers](https://ilovemy.pet/collections/yorkie-pillows): Shop Yorkshire Terrier pillows, cushion covers, and personalized plush designs made for true Yorkie lovers. Find your perfect Yorkie pillow now.
   Updated: 2026-10-26T19:27:08Z
@@ -2150,10 +2150,10 @@ Made of resin and PVC, approximately 2.35" wide by 3.15" tall. To be placed on t
   Updated: 2026-11-27T15:28:12Z
   Total Products: 107
 - [Westie Blankets - Sherpa Fleece & Throws](https://ilovemy.pet/collections/westie-blankets): Shop West Highland Terrier blankets and sherpa fleece throws, including festive Christmas designs. Find the perfect Westie blanket today.
-  Updated: 2026-12-04T12:13:24Z
+  Updated: 2026-12-07T12:10:08Z
   Total Products: 27
 - [Westie Jewelry - Rings, Earrings & Charms](https://ilovemy.pet/collections/westie-jewelry-necklaces-earrings-charms): Shop Westie jewelry, including 925 silver rings, earrings, charms, pendants, and bracelets made for West Highland Terrier lovers. Find your perfect piece today.
-  Updated: 2026-12-04T12:13:24Z
+  Updated: 2026-12-12T01:25:46Z
   Total Products: 16
 - [Westie Pajamas](https://ilovemy.pet/collections/westie-pajamas): Shop West Highland Terrier pajama sets for women, including Christmas styles and watercolor prints. Perfect for Westie lovers. Find your favorite today.
   Updated: 2026-10-22T11:14:30Z
@@ -2162,8 +2162,8 @@ Made of resin and PVC, approximately 2.35" wide by 3.15" tall. To be placed on t
   Updated: 2026-10-10T16:04:35Z
   Total Products: 33
 - [Westie Stuffed Animals & Plush Toys](https://ilovemy.pet/collections/westie-stuffed-animal-plush-toys): Shop West Highland Terrier stuffed animals, plush toys, and soft toys made for Westie lovers. Find the perfect cuddly gift today.
-  Updated: 2026-12-02T00:05:34Z
-  Total Products: 53
+  Updated: 2026-12-13T06:52:13Z
+  Total Products: 54
 - [Husky Christmas Decorations](https://ilovemy.pet/collections/husky-christmas-ornaments-decorations): Shop Husky Christmas decorations including ornaments, sweatshirts, pajamas, and more. Perfect Siberian Husky Christmas decorations for every Husky lover.
   Updated: 2026-11-27T15:28:32Z
   Total Products: 87
@@ -2177,13 +2177,13 @@ Made of resin and PVC, approximately 2.35" wide by 3.15" tall. To be placed on t
   Updated: 2026-12-01T12:12:50Z
   Total Products: 127
 - [Husky Jewelry - Necklaces, Earrings & Charms](https://ilovemy.pet/collections/husky-jewelry-necklaces-earrings-charms): Shop Husky jewelry including 925 silver charms, earrings, and pendant necklaces made for Siberian Husky lovers. Find the perfect piece today.
-  Updated: 2026-10-10T16:04:35Z
+  Updated: 2026-12-12T01:25:47Z
   Total Products: 11
 - [Husky Keychains - Metal, Leather & Plush](https://ilovemy.pet/collections/husky-keychains): Shop Husky keychains including 3D metal, genuine leather, and plush styles. Perfect keychains for Siberian Husky lovers. Find your favorite now.
   Updated: 2026-11-14T23:12:08Z
   Total Products: 11
 - [Husky Pajamas for Women](https://ilovemy.pet/collections/husky-pajamas): Shop Husky pajamas for women, from cozy sleeping sets to cotton shorts and Christmas PJs. Perfect for every Siberian Husky lover. Find your favorite today.
-  Updated: 2026-11-19T12:07:20Z
+  Updated: 2026-12-08T12:10:12Z
   Total Products: 18
 - [Husky Body Pillows, Pillows & Pillowcases](https://ilovemy.pet/collections/husky-pillows): Shop Siberian Husky body pillows, plush pillows, pillowcases, and custom photo designs, including festive Christmas Husky styles.
   Updated: 2026-12-01T23:37:36Z
@@ -2192,7 +2192,7 @@ Made of resin and PVC, approximately 2.35" wide by 3.15" tall. To be placed on t
   Updated: 2026-10-10T16:04:36Z
   Total Products: 25
 - [Husky Stuffed Animals & Plush Toys](https://ilovemy.pet/collections/husky-stuffed-animal-plush-toys): Shop Husky stuffed animals and plush toys, including lifelike styles, giant huggable plush animals, and sleeping Husky stuffed toy designs.
-  Updated: 2026-12-06T05:06:00Z
+  Updated: 2026-12-08T12:10:12Z
   Total Products: 114
 - [Jack Russell Terrier Shirts & Tees](https://ilovemy.pet/collections/jack-russell-terrier-shirts): Shop Jack Russell Terrier shirts and t-shirts for women, moms, and Christmas wear. Cotton tees, personalized styles, and seasonal designs. Find yours today.
   Updated: 2026-10-10T16:04:36Z
@@ -2210,7 +2210,7 @@ Made of resin and PVC, approximately 2.35" wide by 3.15" tall. To be placed on t
   Updated: 2026-12-04T12:13:24Z
   Total Products: 209
 - [Labrador Retriever Jewelry - Necklaces, Rings & Earrings](https://ilovemy.pet/collections/labrador-retriever-jewelry-necklaces-earrings): Shop Labrador Retriever jewelry pieces including 925 silver necklaces, earrings, charms, and bracelets made for true Lab lovers. Find your perfect piece today.
-  Updated: 2026-10-22T11:14:30Z
+  Updated: 2026-12-12T01:25:51Z
   Total Products: 41
 - [Labrador Pajamas for Women](https://ilovemy.pet/collections/labrador-pajamas): Shop Labrador Retriever pajama sets, sleeping shorts, and crop top sets made for Lab-loving women. Perfect for Christmas or any night. Find your favorite.
   Updated: 2026-11-29T12:11:10Z
@@ -2225,19 +2225,19 @@ Made of resin and PVC, approximately 2.35" wide by 3.15" tall. To be placed on t
   Updated: 2026-10-10T16:04:36Z
   Total Products: 20
 - [Labrador Stuffed Animals & Plush Toys](https://ilovemy.pet/collections/labrador-stuffed-animal-plush-toys): Shop 50+ Labrador stuffed animals and plush toys, including lifelike Lab plush, sleeping Lab stuffed toys, and soft toys in sizes from mini to giant.
-  Updated: 2026-12-06T05:05:05Z
-  Total Products: 60
+  Updated: 2026-12-13T06:36:35Z
+  Total Products: 61
 - [Maltese Stuffed Animals & Plush Toys](https://ilovemy.pet/collections/maltese-stuffed-animal-plush-toys): Shop Maltese stuffed animals, plush toys, and pillow plushies made for Maltese lovers. Realistic, giant, and kawaii styles available. Find your favorite today.
-  Updated: 2026-12-01T12:12:50Z
+  Updated: 2026-12-13T12:11:40Z
   Total Products: 18
 - [Pit Bull Stuffed Animals & Plush Toys](https://ilovemy.pet/collections/pit-bull-stuffed-animal-plush-toys): Shop Pit Bull stuffed animals, plush toys, and teddy bears made for true Pit Bull lovers. Sizes from small to giant. Find your perfect Pit Bull plush today.
-  Updated: 2026-12-05T12:10:27Z
-  Total Products: 34
+  Updated: 2026-12-11T03:20:09Z
+  Total Products: 32
 - [Pit Bull Blankets - Sherpa Fleece & Throw Blankets](https://ilovemy.pet/collections/pit-bull-blankets): Shop Pit Bull blankets and bedding sets, including sherpa fleece throws, Christmas blankets, and more. Find the perfect blanket for any Pit Bull lover.
   Updated: 2026-10-24T12:10:49Z
   Total Products: 29
 - [Pit Bull Home Decor](https://ilovemy.pet/collections/pit-bull-home-decor): Shop Pit Bull home decor including sherpa blankets, pillowcases, mugs, and statues. Personalized options available. Find the perfect Pit Bull decor.
-  Updated: 2026-12-03T12:10:14Z
+  Updated: 2026-12-09T12:10:01Z
   Total Products: 85
 - [Pit Bull Shirts & Tees for Women](https://ilovemy.pet/collections/pit-bull-shirts): Shop Pit Bull shirts and tees made for proud Pit Bull moms. Find women's cotton tees, personalized Pit Bull mom shirts, and Christmas designs. Browse below.
   Updated: 2026-10-10T16:04:37Z
@@ -2261,13 +2261,13 @@ Made of resin and PVC, approximately 2.35" wide by 3.15" tall. To be placed on t
   Updated: 2026-10-10T16:04:37Z
   Total Products: 18
 - [Poodle Home Decor](https://ilovemy.pet/collections/poodle-home-decor): Shop Poodle home decor including pillow covers, resin figurines, and signs. 50+ home decor pieces that any Poodle lover will adore.
-  Updated: 2026-12-05T12:10:27Z
+  Updated: 2026-12-12T12:15:35Z
   Total Products: 79
 - [Poodle Jewelry - Necklaces, Earrings & Rings](https://ilovemy.pet/collections/poodle-jewelry-necklaces-earrings-rings): Shop Poodle jewelry including 925 silver earrings, pendants, charms, and rings made for Poodle lovers. Browse our collection now.
-  Updated: 2026-10-10T16:04:38Z
+  Updated: 2026-12-12T01:25:48Z
   Total Products: 25
 - [Poodle Pillows](https://ilovemy.pet/collections/poodle-pillows): Shop Poodle pillows, from personalized cushion covers and plush body pillows to throw pillowcases. Perfect for Poodle lovers. Find yours today.
-  Updated: 2026-12-05T12:10:27Z
+  Updated: 2026-12-08T12:10:12Z
   Total Products: 25
 - [Poodle Shirts & T-Shirts for Women and Men](https://ilovemy.pet/collections/poodle-shirts): Shop Poodle shirts and t-shirts for women, men, moms, and dads. Cotton tees, Christmas designs, and personalized options for every Poodle lover.
   Updated: 2026-10-10T16:04:38Z
@@ -2276,7 +2276,7 @@ Made of resin and PVC, approximately 2.35" wide by 3.15" tall. To be placed on t
   Updated: 2026-10-10T16:04:38Z
   Total Products: 13
 - [Poodle Stuffed Animals & Plush Toys](https://ilovemy.pet/collections/poodle-stuffed-animal-plush-toys): Shop Poodle stuffed animals, plush toys, and teddy bears for every Poodle lover. Black, white, and pink styles available. Find your perfect Poodle plush today.
-  Updated: 2026-12-05T12:10:27Z
+  Updated: 2026-12-10T12:10:16Z
   Total Products: 23
 - [Pug Christmas Decor](https://ilovemy.pet/collections/pug-christmas-ornaments-decorations): Shop Pug Christmas decorations including tree ornaments, festive mugs, holiday blankets, and more. Perfect decor for Pug lovers this Christmas season.
   Updated: 2026-11-27T15:28:39Z
@@ -2288,7 +2288,7 @@ Made of resin and PVC, approximately 2.35" wide by 3.15" tall. To be placed on t
   Updated: 2026-10-24T12:20:30Z
   Total Products: 52
 - [Pug Home Decor](https://ilovemy.pet/collections/pug-home-decor): Shop Pug home decor including wall art, throw pillows, doormats, desk lamps, and more. 50+ home decor products made for Pug lovers. Find your favorite today.
-  Updated: 2026-11-30T12:10:04Z
+  Updated: 2026-12-07T12:10:08Z
   Total Products: 174
 - [Pug Hoodies & Sweatshirts for Women](https://ilovemy.pet/collections/pug-hoodies-sweatshirts): Shop Pug hoodies and sweatshirts for women, including cozy fleece and Christmas styles made for Pug moms. Find your favorite today.
   Updated: 2026-11-27T15:58:03Z
@@ -2297,19 +2297,19 @@ Made of resin and PVC, approximately 2.35" wide by 3.15" tall. To be placed on t
   Updated: 2026-10-10T16:04:39Z
   Total Products: 11
 - [Pug Pajamas for Women - Sets, Shorts & Christmas PJs](https://ilovemy.pet/collections/pug-pajamas): Shop Pug pajamas for women, including cozy summer and winter pajama sets and festive Christmas PJs. Perfect for any Pug mom. Find your favorite now.
-  Updated: 2026-11-30T12:10:04Z
+  Updated: 2026-12-08T12:10:12Z
   Total Products: 26
 - [Pug Pillows](https://ilovemy.pet/collections/pug-pillows): Shop 50+ Pug dog pillows, throw pillowcases, body pillows, and stuffed Pug pillows - including personalized designs. Perfect pillows for Pug lovers.
-  Updated: 2026-11-24T12:08:24Z
+  Updated: 2026-12-13T12:11:40Z
   Total Products: 49
 - [Pug Shirts & T-Shirts for Women](https://ilovemy.pet/collections/pug-shirts): Shop Pug shirts and tees made for Pug moms who wear their love proudly. Find women's cotton tees, funny Pug designs, and personalized styles. Browse now.
-  Updated: 2026-10-10T16:04:39Z
+  Updated: 2026-12-08T12:10:12Z
   Total Products: 76
 - [Pug Statues](https://ilovemy.pet/collections/pug-statues): Shop 20+ Pug dog statues including garden statues, desktop organizers, and resin sculptures in fawn and black Pug coat colors. Perfect statues for Pug lovers.
   Updated: 2026-10-26T16:11:15Z
   Total Products: 21
 - [Pug Stuffed Animals & Plush Toys](https://ilovemy.pet/collections/pug-stuffed-animal-plush-toys): Shop Pug stuffed animals, plush toys, and cuddle pillows made for every Pug lover. From lifelike poses to giant sizes, find the perfect Pug plush now.
-  Updated: 2026-11-30T12:10:04Z
+  Updated: 2026-12-13T12:11:40Z
   Total Products: 32
 - [Rottweiler Christmas Decor](https://ilovemy.pet/collections/rottweiler-christmas-ornaments-decorations): Shop Rottweiler Christmas decor including ornaments, stockings, apparel, blankets, bedding sets, and more. 50+ Christmas decor pieces for Rottweiler lovers.
   Updated: 2026-11-27T15:28:24Z
@@ -2324,13 +2324,13 @@ Made of resin and PVC, approximately 2.35" wide by 3.15" tall. To be placed on t
   Updated: 2026-10-10T16:04:39Z
   Total Products: 13
 - [Rottweiler Stuffed Animals & Plush Toys](https://ilovemy.pet/collections/rottweiler-stuffed-animal-plush-toys): Shop Rottweiler stuffed animals, plush toys, and soft toys in realistic poses, cuddly designs, and sizes for every Rottweiler lover, including large and giant options.
-  Updated: 2026-11-29T12:11:11Z
+  Updated: 2026-12-07T12:10:08Z
   Total Products: 22
 - [Saint Bernard Christmas Decor](https://ilovemy.pet/collections/saint-bernard-christmas-ornaments-decorations): Shop Saint Bernard Christmas decorations including ornaments, stockings, cozy pajamas, mugs, holiday apparel, and more. For the St. Bernard lover in your life.
   Updated: 2026-11-27T15:28:23Z
   Total Products: 19
 - [Samoyed Stuffed Animals & Plush Toys](https://ilovemy.pet/collections/samoyed-stuffed-animal-cuddly-plush-toys): Shop Samoyed stuffed animals and soft plush toys made for fans of this fluffy, smiling breed. Find the perfect Samoyed plush toy today.
-  Updated: 2026-12-04T12:13:24Z
+  Updated: 2026-12-08T12:10:12Z
   Total Products: 27
 - [Schnauzer Christmas Decor](https://ilovemy.pet/collections/schnauzer-christmas-ornaments-decorations): Shop Schnauzer Christmas decor including ornaments, blankets, pajamas, and more. Festive Christmas decorations made for Standard, Giant, and Miniature Schnauzer lovers.
   Updated: 2026-11-27T15:28:04Z
@@ -2342,10 +2342,10 @@ Made of resin and PVC, approximately 2.35" wide by 3.15" tall. To be placed on t
   Updated: 2026-11-27T23:19:46Z
   Total Products: 99
 - [Schnauzer Jewelry - Rings, Earrings & Charms](https://ilovemy.pet/collections/schnauzer-jewelry-necklaces-earrings-charms): Shop Schnauzer jewelry including 925 silver earrings, charms, and rings made for Standard, Giant, and Miniature Schnauzer lovers. Find the perfect piece now.
-  Updated: 2026-10-10T16:04:40Z
+  Updated: 2026-12-12T01:25:46Z
   Total Products: 22
 - [Schnauzer Pajamas for Women](https://ilovemy.pet/collections/schnauzer-pajamas): Shop Schnauzer pajama sets for women, including Christmas PJs, watercolor prints, and summer styles. Perfect for any Schnauzer lover. Find your favorite now.
-  Updated: 2026-12-03T12:10:14Z
+  Updated: 2026-12-12T12:15:35Z
   Total Products: 26
 - [Schnauzer Pillows](https://ilovemy.pet/collections/schnauzer-pillows): Shop Schnauzer pillows including throw pillowcases, cushion covers, and plush body pillows. Personalized options available. Find your favorite today.
   Updated: 2026-11-27T23:19:46Z
@@ -2354,13 +2354,13 @@ Made of resin and PVC, approximately 2.35" wide by 3.15" tall. To be placed on t
   Updated: 2026-10-10T16:04:40Z
   Total Products: 34
 - [Schnauzer Stuffed Animals & Plush Toys](https://ilovemy.pet/collections/schnauzer-stuffed-animal-plush-toys): Shop Schnauzer stuffed animals, plush toys, and soft toys, including cuddly sitting, belly-flop, and realistic styles. Find the perfect Schnauzer plush today.
-  Updated: 2026-12-02T00:05:34Z
+  Updated: 2026-12-11T03:20:08Z
   Total Products: 60
 - [Scottie Dog Blankets - Sherpa Fleece & Throws](https://ilovemy.pet/collections/scottie-dog-blankets): Shop Scottie dog blankets, including sherpa fleece throws, quilted bedding sets, and personalized designs for Scottish Terrier lovers.
   Updated: 2026-12-06T12:11:03Z
   Total Products: 16
 - [Scottie Dog Jewelry - Rings, Earrings & Pendants](https://ilovemy.pet/collections/scottie-dog-jewelry-necklaces-earrings-charms): Shop Scottish Terrier jewelry including 925 silver earrings, adjustable rings, pendants, and charms. Perfect jewelry for Scottie lovers. Find yours now.
-  Updated: 2026-10-10T16:04:40Z
+  Updated: 2026-12-12T01:25:51Z
   Total Products: 15
 - [Scottie Dog Shirts & T-Shirts for Women and Men](https://ilovemy.pet/collections/scottie-dog-shirts): Shop Scottish Terrier shirts and t-shirts for women and men, including Christmas tees and all-over print styles. Perfect for Scottie dog moms and dads.
   Updated: 2026-10-10T16:04:41Z
@@ -2375,8 +2375,8 @@ Made of resin and PVC, approximately 2.35" wide by 3.15" tall. To be placed on t
   Updated: 2026-10-24T12:11:01Z
   Total Products: 52
 - [Shiba Inu Jewelry - Necklaces, Earrings & Charms](https://ilovemy.pet/collections/shiba-inu-jewelry-necklaces-earrings-charms): Shop Shiba Inu jewelry including 925 silver charms, stud earrings, necklaces, and rings made for Shiba lovers. Find the perfect piece now.
-  Updated: 2026-10-10T16:04:41Z
-  Total Products: 12
+  Updated: 2026-12-12T01:23:03Z
+  Total Products: 10
 - [Shiba Inu Keychains - Metal, Plush & Leather](https://ilovemy.pet/collections/shiba-inu-keychains): Shop Shiba Inu keychains including plush keychains, carved wood, and leather key rings. Perfect keychains for Shiba Inu lovers. Find yours today.
   Updated: 2026-11-14T23:12:08Z
   Total Products: 16
@@ -2393,10 +2393,10 @@ Made of resin and PVC, approximately 2.35" wide by 3.15" tall. To be placed on t
   Updated: 2026-10-10T16:04:41Z
   Total Products: 6
 - [Shiba Inu Stuffed Animals & Plush Toys](https://ilovemy.pet/collections/shiba-inu-stuffed-animal-plush-toys): Shop 50+ Shiba Inu stuffed animals, plush toys, and soft toys for every Shiba lover. Realistic, cuddly, and seriously hard to put down. Find yours today.
-  Updated: 2026-12-06T12:11:03Z
+  Updated: 2026-12-09T12:10:01Z
   Total Products: 84
 - [Shih Tzu Christmas Ornaments & Decorations](https://ilovemy.pet/collections/shih-tzu-christmas-ornaments-decorations): Shop Shih Tzu Christmas decorations including ornaments, festive sweatshirts, stockings, wrapping paper, and more. Perfect Christmas decor for Shih Tzu lovers.
-  Updated: 2026-11-29T12:11:11Z
+  Updated: 2026-12-07T12:10:08Z
   Total Products: 78
 - [Shih Tzu Art - Wall Art & Posters](https://ilovemy.pet/collections/shih-tzu-art): Shop Shih Tzu art, from wall art posters to canvas prints. Beautiful artwork made for every proud Shih Tzu owner. Find your favorite today.
   Updated: 2026-10-10T16:04:42Z
@@ -2408,13 +2408,13 @@ Made of resin and PVC, approximately 2.35" wide by 3.15" tall. To be placed on t
   Updated: 2026-11-29T12:11:11Z
   Total Products: 52
 - [Shih Tzu Jewelry - Charms, Necklaces & Rings](https://ilovemy.pet/collections/shih-tzu-jewelry-necklaces-earrings-charms): Shop Shih Tzu jewelry including 925 silver charms, pendant necklaces, earrings, and rings. Perfect jewelry pieces for Shih Tzu lovers.
-  Updated: 2026-11-08T12:09:11Z
+  Updated: 2026-12-12T01:25:46Z
   Total Products: 16
 - [Shih Tzu Keychains - Metal, Enamel & Plush](https://ilovemy.pet/collections/shih-tzu-keychain): Shop Shih Tzu keychains in metal, enamel, plush, and personalized styles for every Shih Tzu lover. Find your perfect keychain today.
   Updated: 2026-11-14T23:12:08Z
   Total Products: 7
 - [Shih Tzu Pajamas for Women](https://ilovemy.pet/collections/shih-tzu-pajamas): Shop Shih Tzu pajamas for women, including cozy pajama sets, summer PJs, and Christmas styles. Perfect jammies for Shih Tzu lovers. Find your favorite now.
-  Updated: 2026-11-08T09:42:50Z
+  Updated: 2026-12-07T12:10:08Z
   Total Products: 16
 - [Shih Tzu Pillows](https://ilovemy.pet/collections/shih-tzu-pillows): Shop Shih Tzu pillows, cushion covers, and plush body pillows, many personalized with your dog's name or photo. Find your favorite today.
   Updated: 2026-11-29T12:11:11Z
@@ -2423,11 +2423,11 @@ Made of resin and PVC, approximately 2.35" wide by 3.15" tall. To be placed on t
   Updated: 2026-10-10T16:04:42Z
   Total Products: 20
 - [Shih Tzu Stuffed Animals & Cuddly Plush Toys](https://ilovemy.pet/collections/shih-tzu-teddy-bear-cuddly-toys): Shop Shih Tzu stuffed animals, plush toys, and cuddly soft toys, including lifelike and kawaii styles. Perfect plushies for Shih Tzu lovers.
-  Updated: 2026-12-02T00:05:35Z
-  Total Products: 19
+  Updated: 2026-12-09T04:33:16Z
+  Total Products: 18
 - [Dog Memorial Gifts](https://ilovemy.pet/collections/dog-memorial-gifts): Shop 1000+ dog memorial gifts, including lifelike stuffed animals, dog-themed jewelry, and home decor. Find something meaningful. Browse the collection.
-  Updated: 2026-12-06T12:11:03Z
-  Total Products: 2835
+  Updated: 2026-12-13T12:11:40Z
+  Total Products: 2831
 - [Dog Socks for Dog Lovers: Cute & Custom](https://ilovemy.pet/collections/socks-with-dogs): Shop 150+ dog socks in breed-specific patterns, custom dog socks, and personalized dog socks. Cotton, ankle & mid-calf styles for every dog lover.
   Updated: 2026-12-04T12:13:24Z
   Total Products: 196
@@ -2438,37 +2438,37 @@ Made of resin and PVC, approximately 2.35" wide by 3.15" tall. To be placed on t
   Updated: 2026-10-10T16:04:42Z
   Total Products: 78
 - [350+ Dog Coffee Mugs for Dog Lovers](https://ilovemy.pet/collections/mugs-with-dogs): Shop 350+ dog coffee mugs for every dog lover, including personalized mugs, breed-specific designs, and Christmas mugs. Find one that looks like your dog.
-  Updated: 2026-11-27T15:28:46Z
+  Updated: 2026-12-08T12:10:12Z
   Total Products: 479
 - [Dog Keychains for Dog Lovers: 250+ Styles](https://ilovemy.pet/collections/dog-keychains): Shop 250+ dog keychains and key rings in breed-specific designs. Enamel, PU leather, and metal styles. Find your breed today.
-  Updated: 2026-12-06T12:11:03Z
-  Total Products: 250
+  Updated: 2026-12-13T05:10:14Z
+  Total Products: 249
 - [Dog Charms for Pandora-Style Bracelets: 50+ Breeds](https://ilovemy.pet/collections/pandora-style-dog-charms): Shop 150+ Pandora-style dog charms in 925 silver, featuring Dachshunds, French Bulldogs, Labradors, and more. Compatible with Pandora bracelets.
-  Updated: 2026-12-06T02:20:02Z
+  Updated: 2026-12-12T01:25:53Z
   Total Products: 167
 - [Dog Necklaces for Women](https://ilovemy.pet/collections/necklaces-with-dogs): Shop 50+ dog necklaces for women, including sterling silver pendants, crystal dog mom necklaces, and breed-specific charms. Find your perfect piece.
   Updated: 2026-12-04T01:53:51Z
   Total Products: 54
 - [Dog Ring Jewelry for Dog Moms](https://ilovemy.pet/collections/dog-ring-jewelry): Shop 100+ dog rings, including 3D finger-wrap, sterling silver, and crystal-studded styles. Find rings for Dachshunds, Labradors, Pugs, and more.
-  Updated: 2026-10-22T11:14:30Z
+  Updated: 2026-12-11T12:10:31Z
   Total Products: 99
 - [Dog Earrings for Dog Lovers: 925 Silver & More](https://ilovemy.pet/collections/earrings-with-dogs): Shop 100+ dog earrings in 925 silver, gold-plated hoops, and stone-studded styles. Find designs for Dachshunds, Corgis, French Bulldogs, Poodles, and more.
-  Updated: 2026-12-04T12:13:24Z
-  Total Products: 97
+  Updated: 2026-12-10T04:36:06Z
+  Total Products: 95
 - [Dog Hoodies for Men & Women](https://ilovemy.pet/collections/hoodies-with-dogs): Shop 50+ dog hoodies for men and women, including personalized breed designs, cotton fleece pullovers, and custom name options. Find your perfect dog lover hoodie today.
-  Updated: 2026-11-27T15:59:26Z
+  Updated: 2026-12-10T12:10:16Z
   Total Products: 183
 - [Personalized Dog Memorial Gifts](https://ilovemy.pet/collections/personalized-dog-memorial-gifts): Shop 20+ personalized dog memorial gifts, including custom keychains, pillows, and portrait art. Meaningful, customized tributes to a beloved pup.
-  Updated: 2026-12-03T12:10:14Z
+  Updated: 2026-12-13T12:11:40Z
   Total Products: 20
 - [Dog Remembrance Jewelry - Necklaces, Pendants & More](https://ilovemy.pet/collections/dog-remembrance-jewellery): Shop 500+ dog memorial jewelry pieces - necklaces, pendants, rings and charms in 925 silver. All made to look exactly like your pup. Made to honor their memory.
-  Updated: 2026-12-06T02:20:02Z
-  Total Products: 571
+  Updated: 2026-12-12T01:25:53Z
+  Total Products: 569
 - [Dog Memorial Keychains: Remembrance Gifts](https://ilovemy.pet/collections/dog-remembrance-keychains): Shop 250+ dog memorial keychains, enamel charms, and personalized remembrance accessories. Keep your pup's memory close with a meaningful keepsake.
-  Updated: 2026-11-17T12:18:53Z
-  Total Products: 146
+  Updated: 2026-12-13T05:10:14Z
+  Total Products: 145
 - [Dog Memorial Statues & Garden Ornaments](https://ilovemy.pet/collections/dog-memorial-statues): Shop 200+ dog memorial statues, garden ornaments, and angel wings memorials. Beautiful resin and ceramic tributes to honor the dog you'll always love.
-  Updated: 2026-12-04T12:13:24Z
+  Updated: 2026-12-09T12:10:01Z
   Total Products: 207
 - [Dog Tote Bags for Dog Lovers](https://ilovemy.pet/collections/tote-bags-with-dogs): Shop 300+ dog tote bags in canvas, personalized, and embroidered styles. Find your breed, add your dog's name, and carry your dog love everywhere.
   Updated: 2026-11-30T12:10:04Z
@@ -2480,20 +2480,20 @@ Made of resin and PVC, approximately 2.35" wide by 3.15" tall. To be placed on t
   Updated: 2026-10-24T12:20:31Z
   Total Products: 413
 - [Dog Christmas Ornaments: Personalized for 50+ Breeds](https://ilovemy.pet/collections/dog-christmas-ornaments): Shop 300+ personalized dog Christmas ornaments in 50+ breeds. Add your dog's name to breed-specific holiday ornaments. Find yours today.
-  Updated: 2026-12-03T12:10:14Z
+  Updated: 2026-12-12T12:15:35Z
   Total Products: 507
 - [Cockapoo Shirts & T-Shirts](https://ilovemy.pet/collections/cockapoo-shirts-t-shirts): Shop Cockapoo shirts, sweatshirts, and tees made for dog moms who love their curly-coated pups. Many styles to choose from. Find your favorite today.
   Updated: 2026-10-14T11:29:43Z
   Total Products: 15
 - [Cockapoo Stuffed Animals & Plush Toys](https://ilovemy.pet/collections/cockapoo-stuffed-animals): Shop Cockapoo stuffed animals, plush toys, and soft toys made for Cockapoo lovers. Cuddly, adorable, and gift-ready. Find your favorite Cockapoo plush today.
-  Updated: 2026-12-04T12:13:24Z
+  Updated: 2026-12-13T12:11:40Z
   Total Products: 33
 - [Cockapoo Gifts](https://ilovemy.pet/collections/cockapoo-gifts-presents): Shop Cockapoo gifts including stuffed animals, home decor, and jewelry. Perfect presents for any Cockapoo lover. Find something they'll adore today.
-  Updated: 2026-12-04T12:13:24Z
+  Updated: 2026-12-13T12:11:40Z
   Total Products: 142
 - [iLoveMy.Pet Exclusive](https://ilovemy.pet/collections/ilovemy-pet-exclusive)
-  Updated: 2026-12-06T12:11:03Z
-  Total Products: 11925
+  Updated: 2026-12-13T12:11:40Z
+  Total Products: 11837
 - [Basset Hound Mugs](https://ilovemy.pet/collections/basset-hound-coffee-mugs): Shop Basset Hound coffee mugs, including Starry Night and Christmas holiday designs. Perfect gifts for every Basset lover. Find your favorite below.
   Updated: 2026-11-27T15:28:45Z
   Total Products: 6
@@ -2528,7 +2528,7 @@ Made of resin and PVC, approximately 2.35" wide by 3.15" tall. To be placed on t
   Updated: 2026-11-27T15:28:46Z
   Total Products: 18
 - [French Bulldog Coffee Mugs for Frenchie Lovers](https://ilovemy.pet/collections/french-bulldog-coffee-mugs): Shop French Bulldog coffee mugs, including personalized designs, Christmas mugs, and floral styles. The perfect mug for any Frenchie lover. Find yours today.
-  Updated: 2026-11-27T15:28:43Z
+  Updated: 2026-12-08T12:10:12Z
   Total Products: 31
 - [German Shepherd Coffee Mugs & Cups](https://ilovemy.pet/collections/german-shepherd-coffee-mugs): Shop German Shepherd coffee mugs, including Christmas mugs, personalized designs, and floral styles. Find the perfect cup for every GSD lover.
   Updated: 2026-11-27T15:28:31Z
@@ -2561,7 +2561,7 @@ Made of resin and PVC, approximately 2.35" wide by 3.15" tall. To be placed on t
   Updated: 2026-10-26T19:27:23Z
   Total Products: 14
 - [Old English Sheepdog Stuffed Animals & Plush Toys](https://ilovemy.pet/collections/old-english-sheepdog-stuffed-animals): Shop Old English Sheepdog stuffed animals, including giant plush toys, shaggy coat styles, and custom pillows. Find the perfect fluffy companion today.
-  Updated: 2026-10-26T19:27:16Z
+  Updated: 2026-12-08T12:10:12Z
   Total Products: 7
 - [Saint Bernard Stuffed Animals & Plush Toys](https://ilovemy.pet/collections/saint-bernard-stuffed-animals): Shop Saint Bernard stuffed animals and plush toys, including soft, huggable gifts for fans of this gentle giant breed. Find your perfect St. Bernard plush today.
   Updated: 2026-11-06T09:09:42Z
@@ -2576,58 +2576,58 @@ Made of resin and PVC, approximately 2.35" wide by 3.15" tall. To be placed on t
   Updated: 2026-11-13T12:08:01Z
   Total Products: 6
 - [Cat Stuffed Animal Plush Toys](https://ilovemy.pet/collections/cat-stuffed-animal-plush-toys): Shop 750+ cat plush toys including realistic stuffed cats, belly flop poses, and breed-specific designs. Perfect for cat lovers of all ages. Find yours today.
-  Updated: 2026-12-06T12:11:03Z
-  Total Products: 843
+  Updated: 2026-12-13T12:11:40Z
+  Total Products: 854
 - [Black Cat Stuffed Animal Plush Toys](https://ilovemy.pet/collections/black-cat-stuffed-animal-plush-toys): Shop black cat plush toys including realistic stuffed animals, giant plush toys, and tiny soft plush cats. Perfect for cat lovers of all ages. Find yours today.
-  Updated: 2026-12-06T05:07:44Z
+  Updated: 2026-12-13T12:11:40Z
   Total Products: 106
 - [Calico Cat Stuffed Animal Plush Toys](https://ilovemy.pet/collections/calico-cat-stuffed-animal-plush-toys): Shop 100+ Calico Cat plush toys, from realistic play-pose stuffed animals to cuddly pillow plushes and Minecraft calico cat designs. Find the perfect one today.
-  Updated: 2026-12-06T05:07:07Z
-  Total Products: 106
+  Updated: 2026-12-13T06:53:22Z
+  Total Products: 109
 - [Black and White Cat Plush Toys](https://ilovemy.pet/collections/black-and-white-cat-stuffed-animal-plush-toys): Shop 40+ black and white cat stuffed animals in realistic and cuddly plush designs. Perfect gifts for cat lovers of all ages. Find yours today.
-  Updated: 2026-12-04T13:19:55Z
-  Total Products: 81
+  Updated: 2026-12-13T09:53:46Z
+  Total Products: 83
 - [Tabby Cat Stuffed Animals & Plush Toys](https://ilovemy.pet/collections/striped-tabby-cat-stuffed-animal-plush-toys): Shop 150+ tabby cat stuffed animals in orange, brown, and grey. Realistic plush toys, chonky pillow pals, and belly flop cats for cat lovers of every age.
-  Updated: 2026-12-06T12:11:03Z
-  Total Products: 156
+  Updated: 2026-12-13T09:54:07Z
+  Total Products: 158
 - [Grey Cat Stuffed Animals & Plush Toys](https://ilovemy.pet/collections/grey-cat-stuffed-animal-plush-toys): Shop 30+ grey cat stuffed animals including realistic plush toys, kawaii designs, and giant plush toys. Perfect for grey cat lovers. Find your favorite today.
-  Updated: 2026-12-04T11:32:05Z
-  Total Products: 32
+  Updated: 2026-12-13T07:36:25Z
+  Total Products: 33
 - [White Cat Plush Toys & Stuffed Animals](https://ilovemy.pet/collections/white-cat-stuffed-animal-plush-toys): Shop 75+ white cat plush toys, from realistic stuffed animals to kawaii designs and loaf-shaped plush. Soft, charming, and gift-ready. Find your favorite now.
-  Updated: 2026-12-06T05:10:06Z
-  Total Products: 87
+  Updated: 2026-12-13T09:54:52Z
+  Total Products: 88
 - [Orange Cat Plush Toys & Stuffed Animals](https://ilovemy.pet/collections/orange-cat-stuffed-animal-plush-toys): Shop 40+ orange cat stuffed animals, from chonky fat cats to realistic tabby plush toys and giant plush toys. Find your perfect orange cat plush here.
-  Updated: 2026-12-04T13:19:55Z
-  Total Products: 44
+  Updated: 2026-12-13T09:56:23Z
+  Total Products: 45
 - [Realistic Cat Plush Toys - Lifelike Stuffed Cats](https://ilovemy.pet/collections/realistic-cat-plush-toys): Shop 120+ realistic cat plush toys, from Maine Coon and Ragdoll stuffed animals to lifelike cats in all coats and colors. Soft, detailed, and totally huggable.
-  Updated: 2026-12-06T12:11:03Z
+  Updated: 2026-12-12T12:15:35Z
   Total Products: 200
 - [Grey and White Cat Plush Toys](https://ilovemy.pet/collections/grey-and-white-cat-stuffed-animal-plush-toys): Shop 35+ grey and white cat stuffed animals, from realistic Maine Coon plush to chonky heterochromia cats and sitting teddy bear styles. Find your perfect match.
-  Updated: 2026-12-06T05:10:53Z
-  Total Products: 51
+  Updated: 2026-12-13T06:35:43Z
+  Total Products: 52
 - [Siamese Cat Plush Toys & Stuffed Animals](https://ilovemy.pet/collections/siamese-cat-stuffed-animals-plush-toys): Shop 70+ Siamese cat plush toys, from realistic stuffed Siamese cats to giant plush toys and tiny teddy bears. Perfect for kids and collectors. Find yours today.
   Updated: 2026-12-02T00:05:33Z
   Total Products: 74
 - [Ragdoll Cat Plush Toys](https://ilovemy.pet/collections/ragdoll-cat-stuffed-animals-plush-toys): Shop Ragdoll cat plush toys, from belly flop poses to sitting stuffed animals. Soft, lifelike, and perfect for collectors or gifting. Find your favorite today.
-  Updated: 2026-12-06T12:11:03Z
-  Total Products: 29
+  Updated: 2026-12-13T06:53:50Z
+  Total Products: 30
 - [Bengal Cat Stuffed Animal Plush Toys](https://ilovemy.pet/collections/bengal-cat-stuffed-animal-plush-toys): Shop Bengal cat plush toys, including stuffed Bengal cat designs in brown and snow mink. Perfect for Bengal lovers of all ages. Find yours today.
   Updated: 2026-12-05T12:10:27Z
   Total Products: 12
 - [Orange and White Cat Plush Toys](https://ilovemy.pet/collections/orange-and-white-cat-stuffed-animal-plush-toys): Shop 30+ orange and white cat stuffed animals, from lifelike tabby plush to Maine Coon and Minecraft cat styles. Perfect for collectors and cat lovers.
-  Updated: 2026-12-06T12:11:03Z
-  Total Products: 69
+  Updated: 2026-12-13T06:53:01Z
+  Total Products: 70
 - [Maine Coon Cat Plush Toys - Realistic Stuffed Animals](https://ilovemy.pet/collections/maine-coon-cat-stuffed-animal-plush-toys): Shop realistic Maine Coon stuffed animals in brown tabby, grey, black, orange, and white. Soft, lifelike plush toys perfect for any Maine Coon lover.
   Updated: 2026-12-05T12:10:27Z
   Total Products: 8
 - [Airedale Terrier Gifts - Apparel, Mugs & More](https://ilovemy.pet/collections/airedale-terrier-gifts): Shop Airedale Terrier gifts including apparel, personalized socks, and cozy blankets. Perfect for every proud Airedale owner. Find your favorites today.
-  Updated: 2026-11-27T15:28:45Z
+  Updated: 2026-12-13T12:11:40Z
   Total Products: 137
 - [Australian Shepherd Home Decor](https://ilovemy.pet/collections/australian-shepherd-home-decor): Shop Australian Shepherd home decor pieces including mugs, sherpa blankets, wall decor and more. Find your perfect Australian Shepherd decor piece today.
   Updated: 2026-11-14T22:37:13Z
   Total Products: 62
 - [Basset Hound Home Decor](https://ilovemy.pet/collections/basset-hound-home-decor): Shop Basset Hound home decor pieces including bedding, throw blankets, mugs, and desk lamps. Perfect decor for Basset Hound lovers. Find yours today.
-  Updated: 2026-12-04T14:10:54Z
+  Updated: 2026-12-13T07:26:20Z
   Total Products: 67
 - [Chocolate Lab Pajamas for Women](https://ilovemy.pet/collections/chocolate-lab-pajamas): Shop Chocolate Lab pajamas sets, sleeping shorts, and Christmas pajamas for women. Soft, sweet, and made for Lab lovers. Find your favorites today.
   Updated: 2026-11-29T12:11:10Z
@@ -2642,46 +2642,46 @@ Made of resin and PVC, approximately 2.35" wide by 3.15" tall. To be placed on t
   Updated: 2026-11-27T15:28:21Z
   Total Products: 66
 - [Vizsla Stuffed Animals & Plush Toys](https://ilovemy.pet/collections/vizsla-stuffed-animal-plush-toys): Shop Vizsla stuffed animals and plush toys made for Vizsla lovers. From mini soft toys to giant sizes, find the perfect Vizsla plush today.
-  Updated: 2026-11-13T12:08:01Z
+  Updated: 2026-12-11T03:20:08Z
   Total Products: 15
 - [Giant Husky Stuffed Animals & Plush Toys](https://ilovemy.pet/collections/giant-husky-stuffed-animals): Shop giant Husky stuffed animals, including huge huggable plush toys, large plush pillows, and lifelike Husky designs. Big sizes for big-time Siberian Husky lovers.
   Updated: 2026-12-01T12:12:50Z
   Total Products: 12
 - [Dog Baseball Caps for Dog Lovers](https://ilovemy.pet/collections/dog-baseball-caps): Shop 100+ dog baseball caps featuring popular breeds, including Golden Retrievers, Dachshunds, Bulldogs, and Corgis. Personalized options available.
-  Updated: 2026-11-29T12:11:11Z
+  Updated: 2026-12-11T12:10:31Z
   Total Products: 186
 - [Pajamas with Dogs for Dog Moms](https://ilovemy.pet/collections/pajamas-with-dogs): Shop 150+ pajamas with dogs, cozy PJ sets, and cute sleeping shorts made for dog lovers. Find your breed and snuggle up in style.
-  Updated: 2026-12-06T12:11:03Z
+  Updated: 2026-12-13T12:11:40Z
   Total Products: 973
 - [Dog Memorial Pendants: 925 Silver Keepsakes](https://ilovemy.pet/collections/dog-memorial-pendant): Shop 100+ dog memorial pendants in 925 silver, including breed charms, love pendants, and heart keepsakes. Honor your dog's memory with a piece you'll treasure.
-  Updated: 2026-10-10T16:04:48Z
+  Updated: 2026-12-12T01:25:46Z
   Total Products: 110
 - [Dog Memorial Necklaces](https://ilovemy.pet/collections/dog-memorial-necklace): Shop 50+ dog memorial necklaces in 925 silver and gold. Find remembrance necklaces, breed pendants, and keepsake jewelry to honor your beloved pup.
   Updated: 2026-12-04T01:53:51Z
   Total Products: 54
 - [Dog Memorial Rings: Remembrance Jewelry](https://ilovemy.pet/collections/dog-memorial-rings): Shop 100+ dog memorial rings in sterling silver, stainless steel, and crystal-studded styles. Find a breed-specific remembrance ring to honor your dog.
-  Updated: 2026-10-22T11:14:30Z
+  Updated: 2026-12-11T12:10:31Z
   Total Products: 99
 - [Dog Pendants for Necklaces: 925 Silver](https://ilovemy.pet/collections/dog-pendants-for-necklaces): Shop 100+ dog pendants for necklaces in 925 silver. Find breed-specific charms, love pendants, and heart designs for every dog lover. See the full collection.
-  Updated: 2026-10-10T16:04:48Z
+  Updated: 2026-12-12T01:25:46Z
   Total Products: 110
 - [Dachshund Blanket Hoodie - Oodie-Style Wearable Blankets](https://ilovemy.pet/collections/dachshund-blanket-hoodie-oodie-style-wearable-blankets): Shop 40+ Dachshund blanket hoodies in oodie-style wearable blankets. Christmas prints, flower garden designs, and colorful sausage dog oodies. Find your favorite today.
-  Updated: 2026-10-10T16:04:48Z
+  Updated: 2026-12-12T12:15:35Z
   Total Products: 40
 - [Personalized Dog Pillows: Custom Photo Pillows for 77 Breeds](https://ilovemy.pet/collections/personalized-dog-pillows): Shop 77 custom dog pillows with your dog's face on a pillow. Personalized, breed-specific, and made from your photo. Order yours today.
-  Updated: 2026-11-19T12:07:20Z
+  Updated: 2026-12-13T12:11:40Z
   Total Products: 76
 - [Dog Shaped Pillows: Plush Body Pillows & More](https://ilovemy.pet/collections/dog-shaped-pillow): Shop 150+ dog shaped pillows, plush body pillows, and soft toy pillows in dozens of breeds. Sized from small to giant. Find your breed today.
-  Updated: 2026-12-06T05:14:43Z
+  Updated: 2026-12-13T12:11:40Z
   Total Products: 166
 - [Dog Throw Pillows & Pillowcases](https://ilovemy.pet/collections/dog-throw-pillow): Shop 450+ dog throw pillows, cushion covers, and personalized pillowcases made for dog lovers. Breed-specific designs you'll want on every couch. Order now.
   Updated: 2026-12-06T12:11:03Z
   Total Products: 1091
 - [Labradoodle Gifts](https://ilovemy.pet/collections/labradoodle-gifts): Shop 100+ Labradoodle gifts for her, for him, or for any Doodle lover, including home decor, soft toys, jewelry, apparel, and more. Perfect presents for Labradoodle owners.
-  Updated: 2026-12-04T12:13:24Z
+  Updated: 2026-12-13T12:11:40Z
   Total Products: 119
 - [Personalized Dog Christmas Stockings](https://ilovemy.pet/collections/personalized-dog-christmas-stocking): Shop 200+ personalized dog Christmas stockings, from large stockings with breed-specific designs to shiny sequin styles. Find the perfect custom stocking.
-  Updated: 2026-12-06T12:11:03Z
+  Updated: 2026-12-11T12:10:31Z
   Total Products: 200
 - [Dog Oven Gloves & Mitts for Dog Lovers](https://ilovemy.pet/collections/dog-oven-gloves-mitts): Shop 100+ dog oven gloves and mitts, with breed-specific kitchen decor designs for Dachshunds, Corgis, Pugs, and more. Great gifts for dog lovers who cook.
   Updated: 2026-12-04T12:13:24Z
@@ -2690,85 +2690,85 @@ Made of resin and PVC, approximately 2.35" wide by 3.15" tall. To be placed on t
   Updated: 2026-11-27T23:20:10Z
   Total Products: 12
 - [Russian Blue Cat Plush Toys - Stuffed Animals](https://ilovemy.pet/collections/russian-blue-cat-plush-toys): Shop our Russian Blue cat plush toys. Realistic stuffed animals made for Russian Blue cat lovers who adore this sleek, silver-coated breed.
-  Updated: 2026-11-07T12:08:55Z
+  Updated: 2026-12-10T12:10:16Z
   Total Products: 4
 - [Persian Cat Plush Toys & Stuffed Animals](https://ilovemy.pet/collections/persian-cat-plush-toys-stuffed-animals): Shop Persian cat plush toys, including stuffed white Persian cats, sleeping plushies, and bag charms. Soft, realistic, and totally giftable.
   Updated: 2026-12-05T12:10:27Z
   Total Products: 12
 - [Fat Cat Plush Toys - Chubby Stuffed Animals](https://ilovemy.pet/collections/fat-cat-plush-toys): Shop 25+ fat cat plush toys including chubby stuffed animals, kawaii cat pillows, and rolly polly plushies in every coat pattern. Find your favorite chonk.
-  Updated: 2026-12-06T12:11:03Z
+  Updated: 2026-12-13T12:11:40Z
   Total Products: 90
 - [Giant Cat Stuffed Animals and Plush Toys](https://ilovemy.pet/collections/giant-cat-plush-toys): Shop 30+ giant cat plush toys including kawaii stuffed animals, and oversized cat plushies in every color. Find your perfect big cuddly cat today.
-  Updated: 2026-12-06T12:11:03Z
-  Total Products: 52
+  Updated: 2026-12-13T06:51:53Z
+  Total Products: 54
 - [Long Cat Plush & Cat Body Pillows](https://ilovemy.pet/collections/longcat-plush-cat-body-pillow): Shop 30+ longcat plush toys, cat body pillows, and giant stuffed animals in breeds like Calico, Ragdoll, and more. Find your perfect snuggly cat today.
-  Updated: 2026-12-06T12:11:03Z
-  Total Products: 51
+  Updated: 2026-12-13T06:51:53Z
+  Total Products: 53
 - [Cat Bag Charms - Purse & Handbag Charms](https://ilovemy.pet/collections/cat-bag-charms): Shop cat bag charms including plush handbag charms and sitting cat purse charms in realistic breeds. Perfect for any cat lover. Find your favorite now.
   Updated: 2026-10-16T12:03:26Z
   Total Products: 25
 - [Cat Plush Pillows & Stuffed Cat Pillows](https://ilovemy.pet/collections/cat-plush-pillows): Shop 100+ cat plush pillows - stuffed cat pillows, cuddly cat pillows, and cute plushie pillows for every cat lover. Find your perfect snuggly pick today.
-  Updated: 2026-12-06T12:11:03Z
-  Total Products: 129
+  Updated: 2026-12-13T09:56:26Z
+  Total Products: 131
 - [Cat Shark Plush Toys](https://ilovemy.pet/collections/cat-shark-plush): Shop 5+ cat shark plush toys, from gray tabby to calico styles. Find soft stuffed animals and home decor for every cat shark fan. Grab yours today!
   Updated: 2026-12-01T12:12:50Z
   Total Products: 5
 - [Dog Print Umbrellas for Dog Lovers](https://ilovemy.pet/collections/umbrella-with-dogs): Shop 100+ dog print umbrellas for every breed lover. Find breed-specific designs, flower garden prints, and bold graphics. Stay dry in style. Browse them all.
-  Updated: 2026-12-05T12:10:27Z
+  Updated: 2026-12-13T12:11:40Z
   Total Products: 105
 - [Shoes with Dogs on Them for Dog Lovers](https://ilovemy.pet/collections/shoes-with-dogs): Shop 100+ styles of shoes with dogs on them, from embroidered canvas loafers to breed-printed sneakers. Perfect for dog lovers who wear their passion daily.
-  Updated: 2026-11-29T12:11:11Z
+  Updated: 2026-12-12T12:15:35Z
   Total Products: 112
 - [Dog Lamps for Dog Lovers: Desk & Table Lamps](https://ilovemy.pet/collections/lamp-with-dog): Shop 125+ dog table lamps and dog lampshade designs for every breed lover. Find desk lamps featuring your favorite dogs, perfect for your home or office.
   Updated: 2026-11-22T12:08:42Z
   Total Products: 125
 - [Dog Slippers for Women: Cozy Ladies Dog House Slippers](https://ilovemy.pet/collections/dog-slippers-womens): Shop 200+ dog slippers for women, from plush dog house slippers to dog print slippers in dozens of breeds. Cozy dog mom slippers for days at home.
-  Updated: 2026-11-23T12:08:26Z
+  Updated: 2026-12-11T12:10:31Z
   Total Products: 253
 - [Bernese Mountain Dog Plush Toys & Stuffed Animals](https://ilovemy.pet/collections/bernese-mountain-dog-stuffed-animal-plush-toys): Shop Bernese mountain dog stuffed animals, plush toys, and custom pillows made for true Berner fans. Soft, adorable, and gift-ready. Find your favorite today.
   Updated: 2026-10-26T19:27:33Z
   Total Products: 8
 - [Dog Themed Apparel for Dog Lovers](https://ilovemy.pet/collections/dog-themed-apparel): Shop 3500+ dog themed apparel for dog lovers, including breed-specific shirts, hoodies, sweatshirts, pajamas & socks for women and men. Find your breed today.
-  Updated: 2026-12-06T12:11:03Z
+  Updated: 2026-12-13T12:11:40Z
   Total Products: 3821
 - [Dog Themed Accessories for Humans](https://ilovemy.pet/collections/dog-themed-accessories): Shop dog themed accessories for dog lovers - bags, purses, keychains, caps, phone cases & more in dozens of breeds. Accessories for humans, not pets.
-  Updated: 2026-12-06T12:11:03Z
-  Total Products: 2626
+  Updated: 2026-12-13T12:11:40Z
+  Total Products: 2625
 - [Horse Stuffed Animal Plush Toys](https://ilovemy.pet/collections/horse-stuffed-animal-plush-toys): Shop 100+ horse stuffed animals, stuffed horse toys, and soft horse plush for every age. Cuddly, well-made, and perfect for horse lovers. Find your favorite below.
-  Updated: 2026-12-06T06:07:21Z
+  Updated: 2026-12-13T10:16:37Z
   Total Products: 126
 - [Large & Giant Horse Stuffed Animals](https://ilovemy.pet/collections/giant-stuffed-horse): Shop 20+ giant stuffed horse toys and large stuffed horse plushies perfect for kids and horse lovers. Soft, huggable, and ready to ride. Find yours today.
-  Updated: 2026-12-06T05:25:26Z
+  Updated: 2026-12-13T10:14:51Z
   Total Products: 30
 - [Pony Stuffed Animals & Plush Toys](https://ilovemy.pet/collections/pony-stuffed-animals-plush-toys): Shop pony stuffed animals and plush toys perfect for kids and collectors alike. Soft, cuddly pony plush in all sizes. Find your favorite today.
-  Updated: 2026-12-06T06:00:24Z
+  Updated: 2026-12-13T10:16:37Z
   Total Products: 9
 - [Realistic Horse Stuffed Animals & Plush Toys](https://ilovemy.pet/collections/realistic-horse-stuffed-animals-plush-toys): Shop 35+ realistic horse stuffed animals and plush toys in a range of sizes and breeds. Perfect gifts for horse lovers of all ages. Find your favorite today.
-  Updated: 2026-12-06T06:07:21Z
+  Updated: 2026-12-13T10:11:23Z
   Total Products: 41
 - [White Horse Stuffed Animals & Plush Toys](https://ilovemy.pet/collections/white-horse-stuffed-animals-plush-toys): Shop 20+ white horse stuffed animals and plush toys in all sizes. Soft, huggable companions perfect for horse lovers and collectors. Find your favorite below.
-  Updated: 2026-12-06T06:07:21Z
+  Updated: 2026-12-13T10:15:39Z
   Total Products: 22
 - [Black Horse Stuffed Animals & Plush Toys](https://ilovemy.pet/collections/black-horse-stuffed-animals-plush-toys): Shop 10+ black horse stuffed animals and plush toys in all sizes. Find a cuddly black stuffed horse or black horse plush toy that's perfect for any horse lover.
-  Updated: 2026-12-06T05:24:32Z
+  Updated: 2026-12-13T10:13:26Z
   Total Products: 13
 - [Brown Horse Stuffed Animals & Plush Toys](https://ilovemy.pet/collections/brown-horse-stuffed-animals-plush-toys): Shop 20+ brown horse stuffed animals and plush toys in all sizes. Soft, huggable brown horse plush gifts perfect for kids and horse lovers alike. Find yours today.
-  Updated: 2026-12-06T06:07:20Z
+  Updated: 2026-12-13T10:16:07Z
   Total Products: 26
 - [Chestnut Horse Stuffed Animals & Plush Toys](https://ilovemy.pet/collections/chestnut-horse-stuffed-animals-plush-toys): Shop 20+ chestnut horse stuffed animals and plush toys in all sizes. Soft, huggable, and perfect for horse lovers of every age. Find your favorite below.
-  Updated: 2026-12-06T06:07:20Z
+  Updated: 2026-12-13T10:11:51Z
   Total Products: 19
 - [Appaloosa Horse Plush Toys & Stuffed Animals](https://ilovemy.pet/collections/appaloosa-horse-stuffed-animals-plush-toys): Shop Appaloosa horse plush toys and stuffed animals perfect for horse lovers of all ages. Soft, spotted, and ready to be loved. Find yours today.
-  Updated: 2026-11-19T20:41:43Z
+  Updated: 2026-12-13T10:05:47Z
   Total Products: 4
 - [Paint & Pinto Horse Stuffed Animals](https://ilovemy.pet/collections/paint-pinto-horse-stuffed-animals-plush-toys): Shop 10+ Paint Horse stuffed animals and Pinto Horse plush toys in all sizes. Find your perfect black and white horse plush to cuddle or gift. Browse now.
-  Updated: 2026-12-06T05:23:46Z
+  Updated: 2026-12-13T10:03:34Z
   Total Products: 12
 - [Palomino Horse Stuffed Animals & Plush Toys](https://ilovemy.pet/collections/palomino-horse-stuffed-animals-plush-toys): Shop Palomino horse stuffed animals and plush toys in all sizes. Soft, golden-coated plush horses perfect for collectors and horse lovers. Browse the collection now.
-  Updated: 2026-12-06T06:05:35Z
+  Updated: 2026-12-13T10:13:03Z
   Total Products: 6
 - [Cat Pajamas for Women | Women’s Cat Pajamas & Cute PJs](https://ilovemy.pet/collections/womens-cat-pajamas): Shop cat pajamas for women in cute, colorful cat prints. Discover women’s cat pajamas, funny cat PJs, cat mom pajamas and cozy sets for cat lovers.
-  Updated: 2026-12-01T12:12:50Z
+  Updated: 2026-12-09T12:10:01Z
   Total Products: 48
 - [Black Cat Pajamas for Women & Adults](https://ilovemy.pet/collections/black-cat-pajamas): Shop our collection of black cat pajamas for women and adults, featuring playful prints made for cat lovers. From cute and colorful designs to cozy black cat pajama sets, these styles are perfect for relaxing at home, gifting a cat mom, or showing off your love for black cats. Explore our black cat PJs in a range of fun patterns and find your new favorite pair of cat pajamas for women.
   Updated: 2026-12-01T12:12:50Z
