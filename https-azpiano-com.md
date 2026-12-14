@@ -6,7 +6,7 @@
 - Timezone: America/Phoenix
 - Created At: 2021-03-12T22:00:33Z
 - Contact Email: info@azpiano.com
-- Updated At: 2026-12-07T00:59:51.625Z
+- Updated At: 2026-12-14T01:05:34.568Z
 
 ## Products
 
@@ -956,7 +956,7 @@
   Image: https://cdn.shopify.com/s/files/1/0553/0055/4936/files/Kawai-K800-upright-used-1.jpg?v=1729155929
   Price: $0.00 USD
 - [Kawai GL-20](https://azpiano.com/products/kawai-gl-20): MODEL NUMBER: GL-20SIZE: 5′2"COLOR/FINISH STYLE: Ebony Polish
-  Updated: 2026-05-26T18:29:26Z
+  Updated: 2026-12-12T23:10:47Z
   Vendor: AZ PIANO
   Product Type: NEW KAWAI GRAND PIANO
   Availability: Available
@@ -1548,8 +1548,8 @@
   Updated: 2026-09-26T08:57:55Z
 - [AZ Piano Reviews | The Best and Most Trusted Piano Reviews](https://azpiano.com/pages/az-piano-reviews-the-best-and-most-trusted-piano-reviews): .azp{ --azp-ebony:#1C1A19; --azp-ink:#34302D; --azp-stone:#6A645E; --azp-panel:#F4F4F2; --azp-line:#DEDBD6; --azp-red:#B8292F; --azp-red-dark:#9320...
   Updated: 2026-09-25T09:29:09Z
-- [Black Friday Piano  | AZ Piano](https://azpiano.com/pages/black-friday-piano-): .azp-bf { --red:#e10d15; --red-dk:#b80a11; --yellow:#f5c211; --ink:#111111; --ivory:#f8f4ec; --paper:#ffffff; --muted:#5e5850; --line:#e3dccd; font...
-  Updated: 2026-11-24T01:31:33Z
+- [Holiday End of Year   at AZ Piano](https://azpiano.com/pages/holiday-end-of-year--): .azp-eoy { --red:#e10d15; --red-dk:#b80a11; --yellow:#f5c211; --ink:#111111; --ivory:#f8f4ec; --paper:#ffffff; --muted:#5e5850; --line:#e3dccd; fon...
+  Updated: 2026-12-12T23:19:34Z
 - [Steinway & Sons Used Piano Store at AZ Piano](https://azpiano.com/pages/steinway-sons-pianos-handmade-in-the-usa-az-piano): .swp{ --swp-ebony:#1C1A19; --swp-ink:#34302D; --swp-stone:#6A645E; --swp-panel:#F4F4F2; --swp-line:#DEDBD6; --swp-red:#B8292F; --swp-red-dark:#9320...
   Updated: 2026-10-22T22:42:12Z
 
