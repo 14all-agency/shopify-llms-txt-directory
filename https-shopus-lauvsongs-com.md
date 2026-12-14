@@ -83,12 +83,12 @@ your agent can transact everywhere.
 - Timezone: America/Chicago
 - Created At: 2024-06-14T16:33:32Z
 - Contact Email: support@merchmadeeasy.com
-- Updated At: 2026-12-06T01:35:35.024Z
+- Updated At: 2026-12-14T01:31:12.785Z
 
 ## Products
 
 - [First Heartbreak Blanket](https://shopus.lauvsongs.com/products/first-heartbreak-blanket): 50x60" woven blanket
-  Updated: 2026-12-01T17:12:04Z
+  Updated: 2026-12-08T15:11:36Z
   Vendor: Lauv
   Product Type: Blanket
   Availability: Available
@@ -101,8 +101,8 @@ your agent can transact everywhere.
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0607/9466/7059/files/LAUVlovehat_ae8ec62c-f582-41ce-9f94-1859e4284b47.png?v=1726172757
   Price: $25.00 USD
-- [Lauv = Love Tee](https://shopus.lauvsongs.com/products/lauv-love-tee): Heavyweight, garment-dyed t-shirt. 100% USA cotton, made in Los Angeles. Size Chart Size Body Length (in) Chest Width (in) S 27 3/4 19 M 28 1/2 21 L 29 1/2 23 XL 30 1/2 24 3/4 2XL 31 1/4 26 1/2 3XL 32 1/4 28 1/2
-  Updated: 2026-12-01T17:12:05Z
+- [Lauv = Love Tee](https://shopus.lauvsongs.com/products/lauv-love-tee): Heavyweight, garment-dyed t-shirt. 100% USA cotton, made in Los Angeles.
+  Updated: 2026-12-08T09:56:14Z
   Vendor: Lauv
   Product Type: T-Shirt
   Availability: Available
@@ -122,8 +122,8 @@ your agent can transact everywhere.
   - [2XL](https://shopus.lauvsongs.com/products/lauv-love-tee?variant=42653014523955)
     Availability: Available
     Price: $30.00 USD
-- [First Heartbreak Tee](https://shopus.lauvsongs.com/products/first-heartbreak-tee): Heavyweight, garment-dyed t-shirt. 100% USA cotton, made in Los Angeles. Size Chart Size Body Length (in) Chest Width (in) S 27 3/4 19 M 28 1/2 21 L 29 1/2 23 XL 30 1/2 24 3/4 2XL 31 1/4 26 1/2 3XL 32 1/4 28 1/2
-  Updated: 2026-12-01T17:12:06Z
+- [First Heartbreak Tee](https://shopus.lauvsongs.com/products/first-heartbreak-tee): Heavyweight, garment-dyed t-shirt. 100% USA cotton, made in Los Angeles.
+  Updated: 2026-12-08T09:56:14Z
   Vendor: Lauv
   Product Type: T-Shirt
   Availability: Available
@@ -143,8 +143,8 @@ your agent can transact everywhere.
   - [2XL](https://shopus.lauvsongs.com/products/first-heartbreak-tee?variant=42653015081011)
     Availability: Available
     Price: $25.00 USD
-- [First Heartbreak Hoodie](https://shopus.lauvsongs.com/products/first-heartbreak-hoodie): 70% combed ringspun US cotton / 30% recycled polyester hoodie Size Chart Size Body Length (in) Chest Width (in) Sleeve Length (in) S 28 20 34 M 29 22 35 L 30 24 36 XL 31 26 37 2XL 32 28 38 3XL 33 30 39
-  Updated: 2026-12-01T17:12:06Z
+- [First Heartbreak Hoodie](https://shopus.lauvsongs.com/products/first-heartbreak-hoodie): 70% combed ringspun US cotton / 30% recycled polyester hoodie
+  Updated: 2026-12-08T09:54:25Z
   Vendor: Lauv
   Product Type: Hoodie
   Availability: Available
@@ -164,8 +164,8 @@ your agent can transact everywhere.
   - [2XL](https://shopus.lauvsongs.com/products/first-heartbreak-hoodie?variant=42653015310387)
     Availability: Available
     Price: $60.00 USD
-- [Overlap Tee](https://shopus.lauvsongs.com/products/overlap-tee): Heavyweight, garment-dyed t-shirt in mushroom. 100% USA cotton, made in Los Angeles. Size Chart Size Body Length (in) Chest Width (in) S 27 3/4 19 M 28 1/2 21 L 29 1/2 23 XL 30 1/2 24 3/4 2XL 31 1/4 26 1/2 3XL 32 1/4 28 1/2
-  Updated: 2026-12-01T17:12:07Z
+- [Overlap Tee](https://shopus.lauvsongs.com/products/overlap-tee): Heavyweight, garment-dyed t-shirt in mushroom. 100% USA cotton, made in Los Angeles.
+  Updated: 2026-12-08T09:56:14Z
   Vendor: Lauv
   Product Type: T-Shirt
   Availability: Available
@@ -185,8 +185,8 @@ your agent can transact everywhere.
   - [2XL](https://shopus.lauvsongs.com/products/overlap-tee?variant=43663763243059)
     Availability: Available
     Price: $30.00 USD
-- [Blush Logo Hoodie](https://shopus.lauvsongs.com/products/blush-logo-hoodie): 70% combed ringspun US cotton / 30% recycled polyester hoodie in blush Size Chart Size Body Length (in) Chest Width (in) Sleeve Length (in) S 28 20 34 M 29 22 35 L 30 24 36 XL 31 26 37 2XL 32 28 38 3XL 33 30 39
-  Updated: 2026-12-01T17:12:07Z
+- [Blush Logo Hoodie](https://shopus.lauvsongs.com/products/blush-logo-hoodie): 70% combed ringspun US cotton / 30% recycled polyester hoodie in blush
+  Updated: 2026-12-08T09:54:32Z
   Vendor: Lauv
   Product Type: Hoodie
   Availability: Available
@@ -207,7 +207,7 @@ your agent can transact everywhere.
     Availability: Not Available
     Price: $80.00 USD
 - [Cassette Keychain](https://shopus.lauvsongs.com/products/cassette-keychain): Metal and enamel keychain
-  Updated: 2026-12-01T17:12:09Z
+  Updated: 2026-12-07T22:38:40Z
   Vendor: Lauv
   Product Type: Keychain
   Availability: Available
@@ -235,7 +235,7 @@ your agent can transact everywhere.
     Availability: Available
     Price: $40.00 USD
 - [Heart Tee](https://shopus.lauvsongs.com/products/heart-tee): 100% cotton t-shirt in cream.
-  Updated: 2026-12-01T17:12:10Z
+  Updated: 2026-12-08T04:41:07Z
   Vendor: Lauv
   Product Type: T-Shirt
   Availability: Available
@@ -287,13 +287,13 @@ your agent can transact everywhere.
 ## Collections
 
 - [Home page](https://shopus.lauvsongs.com/collections/frontpage)
-  Updated: 2026-12-01T17:12:13Z
+  Updated: 2026-12-09T12:10:34Z
   Total Products: 8
 - [Apparel](https://shopus.lauvsongs.com/collections/apparel)
-  Updated: 2026-12-01T17:12:12Z
+  Updated: 2026-12-08T12:10:03Z
   Total Products: 10
 - [Accessories](https://shopus.lauvsongs.com/collections/accessories)
-  Updated: 2026-12-01T17:12:13Z
+  Updated: 2026-12-09T12:10:34Z
   Total Products: 6
 - [Hats](https://shopus.lauvsongs.com/collections/hats)
   Updated: 2026-12-01T17:12:13Z
@@ -302,19 +302,19 @@ your agent can transact everywhere.
   Updated: 2026-07-08T20:19:36Z
   Total Products: 0
 - [All](https://shopus.lauvsongs.com/collections/all)
-  Updated: 2026-12-01T17:12:13Z
+  Updated: 2026-12-09T12:10:34Z
   Total Products: 12
 - [First Heartbreak](https://shopus.lauvsongs.com/collections/first-heartbreak)
-  Updated: 2026-12-01T17:12:08Z
+  Updated: 2026-12-09T12:10:34Z
   Total Products: 5
 - [Potential](https://shopus.lauvsongs.com/collections/potential)
   Updated: 2026-07-08T20:19:37Z
   Total Products: 0
 - [New](https://shopus.lauvsongs.com/collections/new)
-  Updated: 2026-12-01T17:12:13Z
+  Updated: 2026-12-09T12:10:34Z
   Total Products: 16
 - [2026 Tour Merch](https://shopus.lauvsongs.com/collections/songs-i-couldnt-forget-collection)
-  Updated: 2026-12-01T17:12:13Z
+  Updated: 2026-12-08T12:10:03Z
   Total Products: 9
 
 ## Store Pages
