@@ -6,12 +6,12 @@
 - Timezone: America/Los_Angeles
 - Created At: 2024-05-02T19:13:32Z
 - Contact Email: intiiva1@gmail.com
-- Updated At: 2026-12-06T03:38:45.248Z
+- Updated At: 2026-12-14T00:17:30.680Z
 
 ## Products
 
 - [INTIIVA COTA ID TEE BLACC (BOXY)](https://intiivaapparel.com/products/intiiva-cota-tee): 100% PRE-SHRUNK COTTON DROP SHOULDER BOXY FIT
-  Updated: 2026-11-23T18:25:10Z
+  Updated: 2026-12-06T03:40:22Z
   Vendor: INTIIVA
   Product Type: TSHIRT
   Availability: Available
@@ -35,7 +35,7 @@
     Availability: Available
     Price: $65.00 USD
 - [INTIIVA CLASSIC HOODIE WHITE](https://intiivaapparel.com/products/intiiva-classic-hoodie): Intiiva classic style hoodie. 100% Heavyweight cotton fleece
-  Updated: 2026-11-23T18:25:10Z
+  Updated: 2026-12-06T03:40:23Z
   Vendor: INTIIVA
   Product Type: HOODIE
   Availability: Available
@@ -59,7 +59,7 @@
     Availability: Available
     Price: $75.00 USD
 - [INTIIVA "CLASSIC" T Shirt BLACC](https://intiivaapparel.com/products/intiiva-classic-t-shirt): 100% COTTON
-  Updated: 2026-11-23T18:25:10Z
+  Updated: 2026-12-06T03:40:23Z
   Vendor: INTIIVA
   Product Type: TSHIRT
   Availability: Available
@@ -83,7 +83,7 @@
     Availability: Available
     Price: $35.00 USD
 - [INTIIVA "COTA" Shorts BLACK](https://intiivaapparel.com/products/intiiva-cota-shorts): 100% COTTON FLEECE SHORTS
-  Updated: 2026-11-23T18:25:11Z
+  Updated: 2026-12-06T03:40:24Z
   Vendor: INTIIVA
   Product Type: SHORTS
   Availability: Available
@@ -134,7 +134,7 @@
     Availability: Available
     Price: $35.00 USD
 - [INTIIVA JOGGERS WHITE](https://intiivaapparel.com/products/intiiva-trucker-hat): 100% COTTON FLEECE
-  Updated: 2026-11-23T18:25:11Z
+  Updated: 2026-12-06T03:40:24Z
   Vendor: INTIIVA
   Product Type: PANTS
   Availability: Available
@@ -158,7 +158,7 @@
     Availability: Available
     Price: $100.00 USD
 - [INTIIVA "WHERE IS COTA" T-Shirt PURPLE](https://intiivaapparel.com/products/intiiva-where-is-cota-t-shirt): 100% COTTON
-  Updated: 2026-11-23T18:25:11Z
+  Updated: 2026-12-06T03:40:25Z
   Vendor: INTIIVA
   Product Type: TSHIRT
   Availability: Available
@@ -182,7 +182,7 @@
     Availability: Available
     Price: $65.00 USD
 - [INTIIVA CLASSIC HOODIE BLACK](https://intiivaapparel.com/products/intiiva-classic-hoodie-black): Intiiva classic style hoodie. 100% Heavyweight cotton fleece
-  Updated: 2026-11-23T18:25:12Z
+  Updated: 2026-12-06T03:40:25Z
   Vendor: INTIIVA
   Product Type: HOODIE
   Availability: Available
@@ -206,7 +206,7 @@
     Availability: Available
     Price: $75.00 USD
 - [INTIIVA CLASSIC HOODIE SAND](https://intiivaapparel.com/products/intiiva-classic-hoodie-sand): Intiiva classic style hoodie. 100% Heavyweight cotton fleece
-  Updated: 2026-11-23T18:25:13Z
+  Updated: 2026-12-06T03:40:26Z
   Vendor: INTIIVA
   Product Type: HOODIE
   Availability: Available
@@ -230,7 +230,7 @@
     Availability: Available
     Price: $75.00 USD
 - [INTIIVA COTA ID TEE WHITE (BOXY)](https://intiivaapparel.com/products/intiiva-cota-id-tee-white): 100% PRE-SHRUNK COTTON BOXY FIT
-  Updated: 2026-11-23T18:25:13Z
+  Updated: 2026-12-06T03:40:26Z
   Vendor: INTIIVA
   Product Type: TSHIRT
   Availability: Available
@@ -254,7 +254,7 @@
     Availability: Available
     Price: $65.00 USD
 - [INTIIVA COTA ID TEE PURPLE](https://intiivaapparel.com/products/intiiva-cota-id-tee-purple): 100% PRE-SHRUNK COTTON SLIM FIT
-  Updated: 2026-11-23T18:25:13Z
+  Updated: 2026-12-06T03:40:26Z
   Vendor: INTIIVA
   Product Type: TSHIRT
   Availability: Available
@@ -278,7 +278,7 @@
     Availability: Available
     Price: $65.00 USD
 - [INTIIVA "CLASSIC" T Shirt WHITE](https://intiivaapparel.com/products/intiiva-classic-t-shirt-white): 100% COTTON
-  Updated: 2026-11-23T18:25:14Z
+  Updated: 2026-12-06T03:40:27Z
   Vendor: INTIIVA
   Product Type: TSHIRT
   Availability: Available
@@ -302,7 +302,7 @@
     Availability: Available
     Price: $35.00 USD
 - [INTIIVA "COTA" Shorts WHITE](https://intiivaapparel.com/products/intiiva-cota-shorts-white): 100% COTTON FLEECE SHORTS
-  Updated: 2026-11-23T18:25:14Z
+  Updated: 2026-12-06T03:40:27Z
   Vendor: INTIIVA
   Product Type: SHORTS
   Availability: Available
@@ -353,7 +353,7 @@
     Availability: Available
     Price: $35.00 USD
 - [INTIIVA JOGGERS BLACK](https://intiivaapparel.com/products/intiiva-joggers-blacc): 100% PRE SHRUNK COTTON FLEECE
-  Updated: 2026-11-23T18:25:15Z
+  Updated: 2026-12-06T03:40:28Z
   Vendor: INTIIVA
   Product Type: PANTS
   Availability: Available
@@ -377,7 +377,7 @@
     Availability: Available
     Price: $100.00 USD
 - [INTIIVA "WHERE IS COTA" T-Shirt WHITE](https://intiivaapparel.com/products/intiiva-where-is-cota-t-shirt-white): 100% COTTON
-  Updated: 2026-11-23T18:25:15Z
+  Updated: 2026-12-06T03:40:29Z
   Vendor: INTIIVA
   Product Type: TSHIRT
   Availability: Available
@@ -401,7 +401,7 @@
     Availability: Available
     Price: $65.00 USD
 - [INTIIVA "WHERE IS COTA" T-Shirt BLACC](https://intiivaapparel.com/products/intiiva-where-is-cota-t-shirt-blacc): 100% COTTON
-  Updated: 2026-11-23T18:25:16Z
+  Updated: 2026-12-06T03:40:29Z
   Vendor: INTIIVA
   Product Type: TSHIRT
   Availability: Available
@@ -425,7 +425,7 @@
     Availability: Available
     Price: $65.00 USD
 - [INTIIVA OVERSIZED DISTRESSED “COTA ID” T SHIRT](https://intiivaapparel.com/products/intiiva-oversized-distressed-cota-id-t-shirt): 100% PRESHRUNK COTTON BOXY FIT
-  Updated: 2026-11-23T18:25:16Z
+  Updated: 2026-12-06T03:40:30Z
   Vendor: INTIIVA
   Product Type: TSHIRT
   Availability: Available
@@ -446,7 +446,7 @@
     Availability: Available
     Price: $70.00 USD
 - [INTIIVA CLASSIC HOODIE PURPLE AND BLACK](https://intiivaapparel.com/products/intiiva-classic-hoodie-purple-and-black): Intiiva classic style hoodie. 100% Heavyweight cotton fleece
-  Updated: 2026-11-23T18:25:16Z
+  Updated: 2026-12-06T03:40:30Z
   Vendor: INTIIVA
   Product Type: HOODIE
   Availability: Available
@@ -470,7 +470,7 @@
     Availability: Available
     Price: $75.00 USD
 - [INTIIVA JOGGERS SAND](https://intiivaapparel.com/products/intiiva-joggers-white-copy): 100% PRESHRUNK COTTON FLEECE
-  Updated: 2026-11-23T18:25:17Z
+  Updated: 2026-12-06T03:40:31Z
   Vendor: INTIIVA
   Product Type: PANTS
   Availability: Available
@@ -494,7 +494,7 @@
     Availability: Available
     Price: $100.00 USD
 - [INTIIVA WOMENS CROP ZIP UP HOODIE (WHITE)](https://intiivaapparel.com/products/intiiva-womens-crop-zip-up-hoodie-white): 100% PRESHRUNK COTTON FLEECE WITH FULL ZIPPER
-  Updated: 2026-11-23T18:25:18Z
+  Updated: 2026-12-06T03:40:31Z
   Vendor: INTIIVA
   Product Type: HOODIE
   Availability: Available
@@ -515,7 +515,7 @@
     Availability: Available
     Price: $140.00 USD
 - [INTIIVA WOMENS CROP ZIP UP HOODIE (SAND)](https://intiivaapparel.com/products/intiiva-womens-crop-zip-up-hoodie-sand): 100% PRESHRUNK COTTON FLEECE WITH FULL ZIPPER
-  Updated: 2026-11-23T18:25:18Z
+  Updated: 2026-12-06T03:40:32Z
   Vendor: INTIIVA
   Product Type: HOODIE
   Availability: Available
@@ -536,42 +536,42 @@
     Availability: Available
     Price: $140.00 USD
 - [INTIIVA TRUCKER BLACK STYLE 1](https://intiivaapparel.com/products/intiiva-trucker-black-style-1): FULLY ADJUSTABLE TOP QUALITY MESH BACK TRUCKER HAT
-  Updated: 2026-11-23T18:25:19Z
+  Updated: 2026-12-06T03:40:32Z
   Vendor: INTIIVA
   Product Type: HATS
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0630/9924/0587/files/BLAK_INTIIVA_TRUCKER_HAT_5.png?v=1731723654
   Price: $20.00 USD
 - [INTIIVA TRUCKER BLACK STYLE 2](https://intiivaapparel.com/products/intiiva-trucker-black-style-2): FULLY ADJUSTABLE TOP QUALITY MESH BACK TRUCKER HAT
-  Updated: 2026-11-23T18:25:19Z
+  Updated: 2026-12-06T03:40:32Z
   Vendor: INTIIVA
   Product Type: HATS
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0630/9924/0587/files/BLAK_INTIIVA_TRUCKER_HAT_5.png?v=1731723654
   Price: $20.00 USD
 - [INTIIVA TRUCKER BLACK STYLE 3](https://intiivaapparel.com/products/intiiva-trucker-black-style-2-copy): FULLY ADJUSTABLE TOP QUALITY MESH BACK TRUCKER HAT
-  Updated: 2026-11-23T18:25:19Z
+  Updated: 2026-12-06T03:40:32Z
   Vendor: INTIIVA
   Product Type: HATS
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0630/9924/0587/files/BLACK_INTIIVA_TRUCKER_HAT.png?v=1731723686
   Price: $20.00 USD
 - [INTIIVA TRUCKER BLACK STYLE 4](https://intiivaapparel.com/products/intiiva-trucker-black-style-4): FULLY ADJUSTABLE TOP QUALITY MESH BACK TRUCKER HAT
-  Updated: 2026-11-23T18:25:20Z
+  Updated: 2026-12-06T03:40:33Z
   Vendor: INTIIVA
   Product Type: HATS
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0630/9924/0587/files/BLACK_INTIIVA_TRUCKER_HAT_2.png?v=1731723688
   Price: $20.00 USD
 - [INTIIVA TRUCKER BLACK STYLE 5](https://intiivaapparel.com/products/intiiva-trucker-black-style-5): FULLY ADJUSTABLE TOP QUALITY MESH BACK TRUCKER HAT
-  Updated: 2026-11-23T18:25:20Z
+  Updated: 2026-12-06T03:40:33Z
   Vendor: INTIIVA
   Product Type: HATS
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0630/9924/0587/files/BLAK_INTIIVA_TRUCKER_HAT_3.png?v=1731723688
   Price: $20.00 USD
 - [INTIIVA "WHERE IS COTA" BOMBER JACKET](https://intiivaapparel.com/products/intiiva-where-is-cota-bomber-jacket): BLACK LIGHTWEIGHT BOMBER JACKET WITH COTA LICENSE DEPICTED
-  Updated: 2026-11-23T18:25:21Z
+  Updated: 2026-12-06T03:40:34Z
   Vendor: INTIIVA
   Product Type: JACKET
   Availability: Available
@@ -592,7 +592,7 @@
     Availability: Available
     Price: $150.00 USD
 - [CUSTOM 5 ELEMENTS LETTERMAN JACKET](https://intiivaapparel.com/products/custom-letterman): THE 5 ELEMENTS OF HIP HOP™ — VARSITY JACKET A legacy you can wear. A culture you can represent. A statement they won't forget. Meet the INTIIVA™ The 5 Elements of Hip Hop™ Varsity Jacket—a bold reinterpretation of classic varsity style infused with the creativity, attitude, and cultural significance of hip-hop. This isn't just another letterman jacket. It is a wearable tribute to the artists, innovators, and visionaries who helped build hip-hop culture. THE CULTURE IS IN THE DETAILS The centerpiece of the jacket is the commanding back graphic featuring THE 5 ELEMENTS OF HIP HOP™. Five distinct panels showcase the creative disciplines represented throughout the design: EMCEE.The voice. The storyteller. The lyricist. PRODUCER.The architect behind the sound. DJ.The selector. The mixer. The foundation. BREAKDANCE.Movement transformed into art. GRAFFITI.The visual language of the streets. Each element is framed and individually illustrated, creating the appearance of a collection of cultural emblems assembled into one powerful composition. And surrounding it all is the unmistakable INTIIVA™ identity. BLACK, WHITE & GOLD — BUILT TO COMMAND ATTENTION The jacket's black body and crisp white sleeves create a classic varsity silhouette, while the contrasting striped ribbing at the collar, cuffs, and waistband reinforces the traditional letterman aesthetic. Then comes the gold. The rich gold-toned artwork immediately jumps from the black body of the jacket, giving the piece an elevated, luxurious edge. The combination creates a striking visual balance: CLASSIC VARSITY.MODERN STREETWEAR.HIP-HOP CULTURE.INTIIVA ATTITUDE. The result is a jacket that can be styled casually but still has enough visual presence to become the centerpiece of an outfit. THE SLEEVE MAKES A STATEMENT TOO Turn the jacket slightly and the story continues. Running vertically down the white sleeve is the bold: THE 5 ELEMENTS detail. It's a subtle but powerful design choice that reinforces the concept from another angle and ensures the jacket doesn't rely solely on the back graphic to make an impression. Whether you're walking toward someone, passing by, or standing with your back turned, the jacket continues communicating its identity. WHY THIS JACKET IS DIFFERENT IT HAS MEANING The five graphics aren't random decorations. Each represents a different form of creative expression within hip-hop, giving the jacket a story that goes deeper than fashion. IT HAS PRESENCE The contrast between the black body, white sleeves, gold artwork, and varsity striping gives this piece an unmistakable visual impact. IT BLENDS ERAS The classic letterman silhouette references traditional American varsity fashion, while the artwork brings it firmly into contemporary street culture. IT'S MADE TO BE SEEN The large back composition creates an immediate visual statement, while the sleeve typography adds another layer of detail for people who take a closer look. IT REPRESENTS CREATIVITY Hip-hop has always been about taking an idea and making it your own. MCs turned words into art. Producers turned sounds into worlds. DJs turned records into experiences. Breakers turned movement into expression. Graffiti artists turned surfaces into canvases. INTIIVA brings those five forms of expression together in one jacket. FROM THE STREETS TO THE SPOTLIGHT This is the jacket you throw on when a basic outfit isn't enough. Pair it with: Black jeans for a clean monochromatic look Baggy denim for classic streetwear energy Cargo pants for a contemporary urban fit Black or white sneakers for a coordinated finish A simple tee underneath to let the jacket remain the centerpiece Whether you're heading to a studio session, concert, creative event, night out, or simply moving through the city, this piece is designed to make the outfit feel intentional. FOR THE ONES WHO KNOW You don't have to explain every detail. The people who know will recognize the references. The people who don't will ask. And that's exactly what great fashion should do. It should make people look twice. The INTIIVA™ The 5 Elements of Hip Hop™ Varsity Jacket takes something deeply rooted in culture and gives it a new form—one that can be worn, styled, photographed, collected, and remembered. THE INTIIVA™ STATEMENT EMCEE.PRODUCER.DJ.BREAKDANCE.GRAFFITI. Five elements. Five forms of expression. One culture. One statement. THE 5 ELEMENTS OF HIP HOP™ BY INTIIVA™ DON'T JUST WEAR THE CULTURE. REPRESENT IT.
-  Updated: 2026-11-23T18:25:21Z
+  Updated: 2026-12-06T03:40:34Z
   Vendor: INTIIVA
   Product Type: JACKET
   Availability: Available
@@ -621,8 +621,206 @@
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0630/9924/0587/files/5_ELEMENTS_LETTERMAN_2.png?v=1793297594
     Price: $500.00 USD
+- [INTIIVA Holiday COTA Hoodie | Ugly Ass Hoodie](https://intiivaapparel.com/products/intiiva-holiday-cota-hoodie): Shop the INTIIVA Holiday COTA Hoodie. A playful holiday graphic hoodie featuring bold artwork, signature branding, and seven color options.
+  Updated: 2026-12-07T05:13:28Z
+  Vendor: INTIIVA
+  Product Type: HOODIE
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0630/9924/0587/files/XMAS_COTA_HOODIE_FRONT_WHT.png?v=1796524904
+  - [S / White](https://intiivaapparel.com/products/intiiva-holiday-cota-hoodie?variant=42945287356555)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0630/9924/0587/files/XMAS_COTA_HOODIE_FRONT_WHT.png?v=1796524904
+    Price: $125.00 USD
+  - [S / Green](https://intiivaapparel.com/products/intiiva-holiday-cota-hoodie?variant=51462891536523)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0630/9924/0587/files/XMAS_COTA_HOODIE_FRONT_lg.png?v=1796524911
+    Price: $125.00 USD
+  - [S / Red](https://intiivaapparel.com/products/intiiva-holiday-cota-hoodie?variant=51462891569291)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0630/9924/0587/files/XMAS_COTA_HOODIE_FRONT_RED.png?v=1796526241
+    Price: $125.00 USD
+  - [S / Navy](https://intiivaapparel.com/products/intiiva-holiday-cota-hoodie?variant=51462891602059)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0630/9924/0587/files/XMAS_COTA_HOODIE_FRONT_nb.png?v=1796524910
+    Price: $125.00 USD
+  - [S / Purple](https://intiivaapparel.com/products/intiiva-holiday-cota-hoodie?variant=51462891634827)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0630/9924/0587/files/XMAS_COTA_HOODIE_FRONT_PURP.png?v=1796524910
+    Price: $125.00 USD
+  - [S / FOREST GREEN](https://intiivaapparel.com/products/intiiva-holiday-cota-hoodie?variant=51462891667595)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0630/9924/0587/files/XMAS_COTA_HOODIE_FRONT_fg.png?v=1796524911
+    Price: $125.00 USD
+  - [S / Black](https://intiivaapparel.com/products/intiiva-holiday-cota-hoodie?variant=51462891700363)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0630/9924/0587/files/XMAS_COTA_HOODIE_FRONT_blk.png?v=1796524903
+    Price: $125.00 USD
+  - [S / Beige](https://intiivaapparel.com/products/intiiva-holiday-cota-hoodie?variant=51462891733131)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0630/9924/0587/files/XMAS_COTA_HOODIE_FRONT_TAN.png?v=1796524911
+    Price: $125.00 USD
+  - [M / White](https://intiivaapparel.com/products/intiiva-holiday-cota-hoodie?variant=42945287389323)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0630/9924/0587/files/XMAS_COTA_HOODIE_FRONT_WHT.png?v=1796524904
+    Price: $125.00 USD
+  - [M / Green](https://intiivaapparel.com/products/intiiva-holiday-cota-hoodie?variant=51462891765899)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0630/9924/0587/files/XMAS_COTA_HOODIE_FRONT_lg.png?v=1796524911
+    Price: $125.00 USD
+  - [M / Red](https://intiivaapparel.com/products/intiiva-holiday-cota-hoodie?variant=51462891798667)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0630/9924/0587/files/XMAS_COTA_HOODIE_FRONT_RED.png?v=1796526241
+    Price: $125.00 USD
+  - [M / Navy](https://intiivaapparel.com/products/intiiva-holiday-cota-hoodie?variant=51462891831435)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0630/9924/0587/files/XMAS_COTA_HOODIE_FRONT_nb.png?v=1796524910
+    Price: $125.00 USD
+  - [M / Purple](https://intiivaapparel.com/products/intiiva-holiday-cota-hoodie?variant=51462891864203)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0630/9924/0587/files/XMAS_COTA_HOODIE_FRONT_PURP.png?v=1796524910
+    Price: $125.00 USD
+  - [M / FOREST GREEN](https://intiivaapparel.com/products/intiiva-holiday-cota-hoodie?variant=51462891896971)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0630/9924/0587/files/XMAS_COTA_HOODIE_FRONT_fg.png?v=1796524911
+    Price: $125.00 USD
+  - [M / Black](https://intiivaapparel.com/products/intiiva-holiday-cota-hoodie?variant=51462891929739)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0630/9924/0587/files/XMAS_COTA_HOODIE_FRONT_blk.png?v=1796524903
+    Price: $125.00 USD
+  - [M / Beige](https://intiivaapparel.com/products/intiiva-holiday-cota-hoodie?variant=51462891962507)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0630/9924/0587/files/XMAS_COTA_HOODIE_FRONT_TAN.png?v=1796524911
+    Price: $125.00 USD
+  - [L / White](https://intiivaapparel.com/products/intiiva-holiday-cota-hoodie?variant=42945287422091)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0630/9924/0587/files/XMAS_COTA_HOODIE_FRONT_WHT.png?v=1796524904
+    Price: $125.00 USD
+  - [L / Green](https://intiivaapparel.com/products/intiiva-holiday-cota-hoodie?variant=51462891995275)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0630/9924/0587/files/XMAS_COTA_HOODIE_FRONT_lg.png?v=1796524911
+    Price: $125.00 USD
+  - [L / Red](https://intiivaapparel.com/products/intiiva-holiday-cota-hoodie?variant=51462892028043)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0630/9924/0587/files/XMAS_COTA_HOODIE_FRONT_RED.png?v=1796526241
+    Price: $125.00 USD
+  - [L / Navy](https://intiivaapparel.com/products/intiiva-holiday-cota-hoodie?variant=51462892060811)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0630/9924/0587/files/XMAS_COTA_HOODIE_FRONT_nb.png?v=1796524910
+    Price: $125.00 USD
+  - [L / Purple](https://intiivaapparel.com/products/intiiva-holiday-cota-hoodie?variant=51462892093579)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0630/9924/0587/files/XMAS_COTA_HOODIE_FRONT_PURP.png?v=1796524910
+    Price: $125.00 USD
+  - [L / FOREST GREEN](https://intiivaapparel.com/products/intiiva-holiday-cota-hoodie?variant=51462892126347)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0630/9924/0587/files/XMAS_COTA_HOODIE_FRONT_fg.png?v=1796524911
+    Price: $125.00 USD
+  - [L / Black](https://intiivaapparel.com/products/intiiva-holiday-cota-hoodie?variant=51462892159115)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0630/9924/0587/files/XMAS_COTA_HOODIE_FRONT_blk.png?v=1796524903
+    Price: $125.00 USD
+  - [L / Beige](https://intiivaapparel.com/products/intiiva-holiday-cota-hoodie?variant=51462892191883)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0630/9924/0587/files/XMAS_COTA_HOODIE_FRONT_TAN.png?v=1796524911
+    Price: $125.00 USD
+  - [Xl / White](https://intiivaapparel.com/products/intiiva-holiday-cota-hoodie?variant=42945287454859)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0630/9924/0587/files/XMAS_COTA_HOODIE_FRONT_WHT.png?v=1796524904
+    Price: $125.00 USD
+  - [Xl / Green](https://intiivaapparel.com/products/intiiva-holiday-cota-hoodie?variant=51462892224651)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0630/9924/0587/files/XMAS_COTA_HOODIE_FRONT_lg.png?v=1796524911
+    Price: $125.00 USD
+  - [Xl / Red](https://intiivaapparel.com/products/intiiva-holiday-cota-hoodie?variant=51462892257419)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0630/9924/0587/files/XMAS_COTA_HOODIE_FRONT_RED.png?v=1796526241
+    Price: $125.00 USD
+  - [Xl / Navy](https://intiivaapparel.com/products/intiiva-holiday-cota-hoodie?variant=51462892290187)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0630/9924/0587/files/XMAS_COTA_HOODIE_FRONT_nb.png?v=1796524910
+    Price: $125.00 USD
+  - [Xl / Purple](https://intiivaapparel.com/products/intiiva-holiday-cota-hoodie?variant=51462892322955)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0630/9924/0587/files/XMAS_COTA_HOODIE_FRONT_PURP.png?v=1796524910
+    Price: $125.00 USD
+  - [Xl / FOREST GREEN](https://intiivaapparel.com/products/intiiva-holiday-cota-hoodie?variant=51462892355723)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0630/9924/0587/files/XMAS_COTA_HOODIE_FRONT_fg.png?v=1796524911
+    Price: $125.00 USD
+  - [Xl / Black](https://intiivaapparel.com/products/intiiva-holiday-cota-hoodie?variant=51462892388491)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0630/9924/0587/files/XMAS_COTA_HOODIE_FRONT_blk.png?v=1796524903
+    Price: $125.00 USD
+  - [Xl / Beige](https://intiivaapparel.com/products/intiiva-holiday-cota-hoodie?variant=51462892421259)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0630/9924/0587/files/XMAS_COTA_HOODIE_FRONT_TAN.png?v=1796524911
+    Price: $125.00 USD
+  - [XXL / White](https://intiivaapparel.com/products/intiiva-holiday-cota-hoodie?variant=42945287487627)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0630/9924/0587/files/XMAS_COTA_HOODIE_FRONT_WHT.png?v=1796524904
+    Price: $125.00 USD
+  - [XXL / Green](https://intiivaapparel.com/products/intiiva-holiday-cota-hoodie?variant=51462892454027)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0630/9924/0587/files/XMAS_COTA_HOODIE_FRONT_lg.png?v=1796524911
+    Price: $125.00 USD
+  - [XXL / Red](https://intiivaapparel.com/products/intiiva-holiday-cota-hoodie?variant=51462892486795)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0630/9924/0587/files/XMAS_COTA_HOODIE_FRONT_RED.png?v=1796526241
+    Price: $125.00 USD
+  - [XXL / Navy](https://intiivaapparel.com/products/intiiva-holiday-cota-hoodie?variant=51462892519563)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0630/9924/0587/files/XMAS_COTA_HOODIE_FRONT_nb.png?v=1796524910
+    Price: $125.00 USD
+  - [XXL / Purple](https://intiivaapparel.com/products/intiiva-holiday-cota-hoodie?variant=51462892552331)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0630/9924/0587/files/XMAS_COTA_HOODIE_FRONT_PURP.png?v=1796524910
+    Price: $125.00 USD
+  - [XXL / FOREST GREEN](https://intiivaapparel.com/products/intiiva-holiday-cota-hoodie?variant=51462892585099)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0630/9924/0587/files/XMAS_COTA_HOODIE_FRONT_fg.png?v=1796524911
+    Price: $125.00 USD
+  - [XXL / Black](https://intiivaapparel.com/products/intiiva-holiday-cota-hoodie?variant=51462892617867)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0630/9924/0587/files/XMAS_COTA_HOODIE_FRONT_blk.png?v=1796524903
+    Price: $125.00 USD
+  - [XXL / Beige](https://intiivaapparel.com/products/intiiva-holiday-cota-hoodie?variant=51462892650635)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0630/9924/0587/files/XMAS_COTA_HOODIE_FRONT_TAN.png?v=1796524911
+    Price: $125.00 USD
+  - [XXXL / White](https://intiivaapparel.com/products/intiiva-holiday-cota-hoodie?variant=42945287520395)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0630/9924/0587/files/XMAS_COTA_HOODIE_FRONT_WHT.png?v=1796524904
+    Price: $125.00 USD
+  - [XXXL / Green](https://intiivaapparel.com/products/intiiva-holiday-cota-hoodie?variant=51462892683403)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0630/9924/0587/files/XMAS_COTA_HOODIE_FRONT_lg.png?v=1796524911
+    Price: $125.00 USD
+  - [XXXL / Red](https://intiivaapparel.com/products/intiiva-holiday-cota-hoodie?variant=51462892716171)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0630/9924/0587/files/XMAS_COTA_HOODIE_FRONT_RED.png?v=1796526241
+    Price: $125.00 USD
+  - [XXXL / Navy](https://intiivaapparel.com/products/intiiva-holiday-cota-hoodie?variant=51462892748939)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0630/9924/0587/files/XMAS_COTA_HOODIE_FRONT_nb.png?v=1796524910
+    Price: $125.00 USD
+  - [XXXL / Purple](https://intiivaapparel.com/products/intiiva-holiday-cota-hoodie?variant=51462892781707)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0630/9924/0587/files/XMAS_COTA_HOODIE_FRONT_PURP.png?v=1796524910
+    Price: $125.00 USD
+  - [XXXL / FOREST GREEN](https://intiivaapparel.com/products/intiiva-holiday-cota-hoodie?variant=51462892814475)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0630/9924/0587/files/XMAS_COTA_HOODIE_FRONT_fg.png?v=1796524911
+    Price: $125.00 USD
+  - [XXXL / Black](https://intiivaapparel.com/products/intiiva-holiday-cota-hoodie?variant=51462892847243)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0630/9924/0587/files/XMAS_COTA_HOODIE_FRONT_blk.png?v=1796524903
+    Price: $125.00 USD
+  - [XXXL / Beige](https://intiivaapparel.com/products/intiiva-holiday-cota-hoodie?variant=51462892880011)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0630/9924/0587/files/XMAS_COTA_HOODIE_FRONT_TAN.png?v=1796524911
+    Price: $125.00 USD
 - [INTIIVA "WHERE IS COTA" BOMBER JACKET (WHITE)](https://intiivaapparel.com/products/intiiva-where-is-cota-bomber-jacket-white): WHITE LIGHTWEIGHT BOMBER JACKET WITH COTA LICENSE DEPICTED
-  Updated: 2026-11-23T18:25:22Z
+  Updated: 2026-12-06T03:40:36Z
   Vendor: INTIIVA
   Product Type: JACKET
   Availability: Available
@@ -643,7 +841,7 @@
     Availability: Available
     Price: $150.00 USD
 - [INTIIVA SPORT WOMENS WORKOUT SET](https://intiivaapparel.com/products/intiiva-womens-workout-set): TOP QUALITY WOMENS FITTED WORKOUT SET WITH PANTS, SHORTS, AND SPORT TOP COMPLETE SET AVAILABLE IN VARIOUS COLORS
-  Updated: 2026-11-23T18:25:23Z
+  Updated: 2026-12-06T03:40:37Z
   Vendor: INTIIVA
   Product Type: WORKOUT
   Availability: Available
@@ -799,7 +997,7 @@
     Availability: Available
     Price: $60.00 USD
 - [INTIIVA SPORT WOMENS CASUALWORKOUT SET](https://intiivaapparel.com/products/intiiva-sport-womens-workout-set-copy): TOP QUALITY WOMENS CAUSUAL WORKOUT SET WITH PANTS AND JACKET. PANTS AVAILABLE IN VARIOUS COLORS SOLD AS SET
-  Updated: 2026-11-23T18:25:25Z
+  Updated: 2026-12-06T03:40:38Z
   Vendor: INTIIVA
   Product Type: WORKOUT
   Availability: Available
@@ -895,7 +1093,7 @@
     Availability: Available
     Price: $55.00 USD
 - [INTIIVA MENS COMPRESSION SHIRT](https://intiivaapparel.com/products/intiiva-mens-compression-shirt): LONG SLEEVED DRI FIT COMPRESSION SHIRT PERFECT FOR ACTIVE INDIVIDUALS
-  Updated: 2026-11-23T18:25:25Z
+  Updated: 2026-12-06T03:40:39Z
   Vendor: INTIIVA
   Product Type: TSHIRT
   Availability: Available
@@ -941,7 +1139,7 @@
     Image: https://cdn.shopify.com/s/files/1/0630/9924/0587/files/INTIIVASPORTMENSCOMPRESSIONWHITE.png?v=1740863066
     Price: $20.00 USD
 - [INTIIVA MENS COMPRESSION SHIRT SHORT](https://intiivaapparel.com/products/intiiva-mens-compression-shirt-short): SHORT SLEEVED DRIFIT COMPRESSION SHIRT PERFECT FOR ACTIVE INDIVIDUALS
-  Updated: 2026-11-23T18:25:25Z
+  Updated: 2026-12-06T03:40:39Z
   Vendor: INTIIVA
   Product Type: TSHIRT
   Availability: Available
@@ -987,7 +1185,7 @@
     Image: https://cdn.shopify.com/s/files/1/0630/9924/0587/files/INTIIVA_SPORT_MENS_COMPRESSION_SHORT_WHITE.png?v=1741039352
     Price: $20.00 USD
 - [INTIIVA MENS HOODED SLEEVELESS DRIFIT T SHIRT](https://intiivaapparel.com/products/intiiva-mens-compression-hooded-t-shirt): HOODED SLEEVELESS DRIFIT T SHIRT PERFECT FOR ACTIVE INDIVIDUALS
-  Updated: 2026-11-23T18:25:26Z
+  Updated: 2026-12-06T03:40:40Z
   Vendor: INTIIVA
   Product Type: TSHIRT
   Availability: Available
@@ -1033,7 +1231,7 @@
     Image: https://cdn.shopify.com/s/files/1/0630/9924/0587/files/HOODEDSLEEVELESSDRIFITTWHITE.png?v=1741193447
     Price: $25.00 USD
 - [INTIIVA SPORT HOODED JERSEY DRESS](https://intiivaapparel.com/products/intiiva-sport-hooded-jersey-dress): TOP QUALITY INTIIVA MESH HOODED JERSEY DRESS PERFECT FOR CASUAL SITUATIONS CAN BE PERSONALIZED FOR $25 (DEFAULT IS "INTIIVA 10")
-  Updated: 2026-11-23T18:25:26Z
+  Updated: 2026-12-06T03:40:40Z
   Vendor: INTIIVA
   Product Type: DRESSES
   Availability: Available
@@ -1054,7 +1252,7 @@
     Availability: Available
     Price: $100.00 USD
 - [INTIIVA SPORT OVERSIZED BASEBALL JERSEY](https://intiivaapparel.com/products/intiiva-sport-oversized-baseball-jersey): TOP QUALITY MESH INTIIVA SPORT OVERSIZED BASEBALL JERSEY DESIGNED FOR CASUAL SITUATIONS
-  Updated: 2026-11-23T18:25:27Z
+  Updated: 2026-12-06T03:40:41Z
   Vendor: INTIIVA
   Product Type: JERSEY
   Availability: Available
@@ -1078,7 +1276,7 @@
     Availability: Available
     Price: $75.00 USD
 - [INTIIVA MENS HOODED SLEEVELESS DRIFIT T SHIRT GOLD BEAR](https://intiivaapparel.com/products/intiiva-mens-hooded-sleeveless-drifit-t-shirt-gold-bear): HOODED SLEEVELESS DRIFIT T SHIRT PERFECT FOR ACTIVE INDIVIDUALS
-  Updated: 2026-11-23T18:25:27Z
+  Updated: 2026-12-06T03:40:41Z
   Vendor: INTIIVA
   Product Type: TSHIRT
   Availability: Available
@@ -1124,7 +1322,7 @@
     Image: https://cdn.shopify.com/s/files/1/0630/9924/0587/files/HOODED_SLEEVELESS_DRIFIT_22_T_WHITE.png?v=1741113817
     Price: $25.00 USD
 - [INTIIVA WOMENS SHORTS (WHITE)](https://intiivaapparel.com/products/intiiva-womens-shorts-white): 100% COTTON SHORTS FOR WOMEN, PRINTED WITH INTIIVA ROSE INSIGNIA
-  Updated: 2026-11-23T18:25:28Z
+  Updated: 2026-12-06T03:40:42Z
   Vendor: INTIIVA
   Product Type: SHORTS
   Availability: Available
@@ -1194,7 +1392,7 @@
     Image: https://cdn.shopify.com/s/files/1/0630/9924/0587/files/womens_shorts_intiiva_white_gold.png?v=1746474782
     Price: $40.00 USD
 - [INTIIVA WOMENS SHORTS (BLACK)](https://intiivaapparel.com/products/intiiva-womens-shorts-black): 100% COTTON SHORTS FOR WOMEN, PRINTED WITH INTIIVA ROSE INSIGNIA
-  Updated: 2026-11-23T18:25:28Z
+  Updated: 2026-12-06T03:40:43Z
   Vendor: INTIIVA
   Product Type: SHORTS
   Availability: Available
@@ -1264,7 +1462,7 @@
     Image: https://cdn.shopify.com/s/files/1/0630/9924/0587/files/womens_shorts_intiiva_black_white.png?v=1746474815
     Price: $40.00 USD
 - [INTIIVA WOMENS CROPPED OVERSIZED T SHIRT](https://intiivaapparel.com/products/intiiva-womens-shorts-black-copy): 100% COTTON CROPPED OVERSIZED T, WITH INTIIVA LOGO AND ROSE DEPICTED
-  Updated: 2026-11-23T18:25:30Z
+  Updated: 2026-12-06T03:40:44Z
   Vendor: INTIIVA
   Product Type: TSHIRT
   Availability: Available
@@ -1450,7 +1648,7 @@
     Image: https://cdn.shopify.com/s/files/1/0630/9924/0587/files/womens_cropped_unfinished_t_shirt_ROSE_pink.png?v=1747063640
     Price: $60.00 USD
 - [INTIIVA WOMENS UNFINIISHED "UR MOM" T SHIRT](https://intiivaapparel.com/products/intiiva-womens-unfiniished-ur-mom-t-shirt): 100% COTTON CROPPED OVERSIZED T, WITH "UR MOM THINKS IM CUTE" DEPICTED
-  Updated: 2026-11-23T18:25:30Z
+  Updated: 2026-12-06T03:40:45Z
   Vendor: INTIIVA
   Product Type: SHORTS
   Availability: Available
@@ -1496,7 +1694,7 @@
     Image: https://cdn.shopify.com/s/files/1/0630/9924/0587/files/urmomoversizedwomenblackfin.png?v=1746477057
     Price: $80.00 USD
 - [INTIIVA MENS UNFINIISHED "UR MOM" T SHIRT](https://intiivaapparel.com/products/intiiva-womens-unfiniished-ur-mom-t-shirt-copy): 100% COTTON CROPPED OVERSIZED T, WITH "UR MOM THINKS IM CUTE" DEPICTED
-  Updated: 2026-11-23T18:25:31Z
+  Updated: 2026-12-06T03:40:45Z
   Vendor: INTIIVA
   Product Type: TSHIRT
   Availability: Available
@@ -1517,7 +1715,7 @@
     Availability: Available
     Price: $120.00 USD
 - [INTIIVA MENS INTIIVA ROSE T SHIRT (BLACK)](https://intiivaapparel.com/products/intiiva-mens-unfiniished-ur-mom-t-shirt-copy): 100% COTTON COVERSIZED T, WITH INTIIVA ROSE LOGO DEPICTED
-  Updated: 2026-11-23T18:25:32Z
+  Updated: 2026-12-06T03:40:46Z
   Vendor: INTIIVA
   Product Type: TSHIRT
   Availability: Available
@@ -1643,7 +1841,7 @@
     Image: https://cdn.shopify.com/s/files/1/0630/9924/0587/files/INTIIVA_BADGE_SHIRT_BL_PRPLE.png?v=1746622921
     Price: $80.00 USD
 - [INTIIVA MENS INTIIVA ROSE T SHIRT (WHITE)](https://intiivaapparel.com/products/intiiva-mens-intiiva-rose-t-shirt-white): 100% COTTON COVERSIZED T, WITH INTIIVA ROSE LOGO DEPICTED
-  Updated: 2026-11-23T18:25:33Z
+  Updated: 2026-12-06T03:40:48Z
   Vendor: INTIIVA
   Product Type: TSHIRT
   Availability: Available
@@ -1789,7 +1987,7 @@
     Image: https://cdn.shopify.com/s/files/1/0630/9924/0587/files/INTIIVA_BADGE_SHIRT_whi-pink_-_Copy.png?v=1746623703
     Price: $80.00 USD
 - [INTIIVA MENS INTIIVA ROSE SHORTS (BLACK)](https://intiivaapparel.com/products/intiiva-mens-intiiva-rose-shorts-white): 100% COTTON SHORTS, WITH INTIIVA ROSE LOGO DEPICTED
-  Updated: 2026-11-23T18:25:34Z
+  Updated: 2026-12-06T03:40:49Z
   Vendor: INTIIVA
   Product Type: SHORTS
   Availability: Available
@@ -1915,7 +2113,7 @@
     Image: https://cdn.shopify.com/s/files/1/0630/9924/0587/files/INTIIVA_COTTON_SHORTS_bl-pink.png?v=1747063680
     Price: $60.00 USD
 - [INTIIVA MENS INTIIVA ROSE SHORTS (WHITE)](https://intiivaapparel.com/products/intiiva-mens-intiiva-rose-shorts-black-copy): 100% COTTON SHORTS, WITH INTIIVA ROSE LOGO DEPICTED
-  Updated: 2026-11-23T18:25:35Z
+  Updated: 2026-12-06T03:40:50Z
   Vendor: INTIIVA
   Product Type: SHORTS
   Availability: Available
@@ -2021,7 +2219,7 @@
     Image: https://cdn.shopify.com/s/files/1/0630/9924/0587/files/INTIIVA_COTTON_SHORTS_WP.png?v=1746627240
     Price: $50.00 USD
 - [INTIIVA MENS INTIIVA BLEEDING ROSE SLEEVELESS T SHIRT (BLACK)](https://intiivaapparel.com/products/intiiva-mens-intiiva-bleeding-rose-sleeveless-t-shirt-black): 100% COTTON SLEEVELESS T, WITH INTIIVA BLEEDING ROSE LOGO DEPICTED
-  Updated: 2026-11-23T18:25:35Z
+  Updated: 2026-12-06T03:40:50Z
   Vendor: INTIIVA
   Product Type: TSHIRT
   Availability: Available
@@ -2042,7 +2240,7 @@
     Availability: Available
     Price: $80.00 USD
 - [INTIIVA MENS INTIIVA BLEEDING ROSE OVERSIZED T SHIRT](https://intiivaapparel.com/products/intiiva-mens-intiiva-bleeding-rose-oversized-t-shirt): 100% COTTON OVERSIZED T, WITH INTIIVA BLEEDING ROSE LOGO DEPICTED
-  Updated: 2026-11-23T18:25:37Z
+  Updated: 2026-12-06T03:40:50Z
   Vendor: INTIIVA
   Product Type: TSHIRT
   Availability: Available
@@ -2088,7 +2286,7 @@
     Image: https://cdn.shopify.com/s/files/1/0630/9924/0587/files/BLEEDINGROSESHIRTFIN3white.png?v=1747030749
     Price: $80.00 USD
 - [INTIIVA WOMENS SUPER CROPPED HOODIE](https://intiivaapparel.com/products/intiiva-womens-super-cropped-hoodie): 100% COTTON “SUPER” CROPPED HOODIE WITH BLEEDING ROSE DEPICTED
-  Updated: 2026-11-23T18:25:37Z
+  Updated: 2026-12-06T03:40:51Z
   Vendor: INTIIVA
   Product Type: SHORTS
   Availability: Available
@@ -2109,7 +2307,7 @@
     Availability: Available
     Price: $100.00 USD
 - [INTIIVA WOMENS RED ROSE DRESS](https://intiivaapparel.com/products/intiiva-womens-bleeding-rose-dress): 100% COTTON FITTED DRESS WITH INTIIVA ROSE DEPICTED
-  Updated: 2026-11-23T18:25:37Z
+  Updated: 2026-12-06T03:40:51Z
   Vendor: INTIIVA
   Product Type: SHORTS
   Availability: Available
@@ -2130,7 +2328,7 @@
     Availability: Available
     Price: $150.00 USD
 - [INTIIVA WOMENS CROPPED CREW NECK](https://intiivaapparel.com/products/intiiva-womens-cropped-crew-neck): 100% COTTON CROPPED CROPPED CREW NECK, WITH INTIIVA ROSE LOGO DEPICTED
-  Updated: 2026-11-23T18:25:38Z
+  Updated: 2026-12-06T03:40:52Z
   Vendor: INTIIVA
   Product Type: SWEATSHIRT
   Availability: Available
@@ -2196,7 +2394,7 @@
     Image: https://cdn.shopify.com/s/files/1/0630/9924/0587/files/womenscroppedcrewneckpink.png?v=1747030694
     Price: $80.00 USD
 - [INTIIVA WOMENS TIGHTS](https://intiivaapparel.com/products/intiiva-womens-tights): 100% NYLON LEGGINGS PERFECT FOR WORKING OUT OR CASUAL WEAR
-  Updated: 2026-11-23T18:25:39Z
+  Updated: 2026-12-06T03:40:53Z
   Vendor: INTIIVA
   Product Type: TIGHTS
   Availability: Available
@@ -2346,7 +2544,7 @@
     Image: https://cdn.shopify.com/s/files/1/0630/9924/0587/files/intiivawomenstightsblack.png?v=1747082975
     Price: $50.00 USD
 - [INTIIVA ENERGY SPHINX HOODIE](https://intiivaapparel.com/products/intiiva-energy-sphinx-hoodie): INTIIVA ENERGY — SPHINX HOODIE Find your power zone with the Sphinx Hoodie — a bold statement piece designed for those who command attention. The hoodie blends comfort and character: cozy fleece interior meets powerful, assertive styling. The Sphinx print gives it a symbolic, edgy vibe. Perfect for layering up on colder days or making a statement when you hit the streets. Ideal for: Casual streetwear outfits Lounging in comfort with style Layered looks — under jackets or over tees
-  Updated: 2026-11-23T18:25:39Z
+  Updated: 2026-12-06T03:40:53Z
   Vendor: INTIIVA
   Product Type: HOODIE
   Availability: Available
@@ -2370,7 +2568,7 @@
     Availability: Available
     Price: $150.00 USD
 - [INTIIVA ENERGY PYRAMID TEE](https://intiivaapparel.com/products/intiiva-energy-pyramid-tee): 100% COTTON OVERSIZED T, WITH INTIIVA PYRAMID DESIGN
-  Updated: 2026-11-23T18:25:42Z
+  Updated: 2026-12-06T03:40:55Z
   Vendor: INTIIVA
   Product Type: TSHIRT
   Availability: Available
@@ -2421,7 +2619,7 @@
     Availability: Available
     Price: $100.00 USD
 - [INTIIVA ENERGY SPHINX TEE](https://intiivaapparel.com/products/intiiva-energy-sphinx-tee): 100% COTTON OVERSIZED T, WITH INTIIVA SPHINX DESIGN
-  Updated: 2026-11-23T18:25:42Z
+  Updated: 2026-12-06T03:40:56Z
   Vendor: INTIIVA
   Product Type: TSHIRT
   Availability: Available
@@ -2472,7 +2670,7 @@
     Availability: Available
     Price: $100.00 USD
 - [INTIIVA KNOCKOUT JOGGERS BLACK](https://intiivaapparel.com/products/intiiva-knockout-joggers-blk-purp): 100% PRE SHRUNK COTTON FLEECE... AVAILABLE IN VARIOUS COLORS
-  Updated: 2026-11-23T18:25:43Z
+  Updated: 2026-12-06T03:40:57Z
   Vendor: INTIIVA
   Product Type: PANTS
   Availability: Available
@@ -2598,7 +2796,7 @@
     Image: https://cdn.shopify.com/s/files/1/0630/9924/0587/files/steve1.png?v=1764639754
     Price: $100.00 USD
 - [INTIIVA KNOCKOUT JOGGERS WHITE](https://intiivaapparel.com/products/intiiva-knockout-joggers-white): INTIIVA KNOCKOUT JOGGERS — White Clean. Crisp. Versatile. These white Knockout Joggers give you a fresh-faced twist on classic comfort. With the same 100% pre-shrunk cotton fleece build as their black counterpart, they offer a breathable softness that’s perfect for everyday wear. Pair with sporty sneakers and a hoodie or oversized tee — style them up or keep it casual. Highlights: Lightweight fleece — soft and breathable Slim fit for a contemporary, street-ready silhouette Clean white finish — easy to pair with almost anything Elastic waistband for easy wear and premium comfort
-  Updated: 2026-11-23T18:25:44Z
+  Updated: 2026-12-06T03:40:58Z
   Vendor: INTIIVA
   Product Type: PANTS
   Availability: Available
@@ -2704,7 +2902,7 @@
     Image: https://cdn.shopify.com/s/files/1/0630/9924/0587/files/Heavyweight_Sweatpants_Front_intiiva_WHTGRN.png?v=1764562752
     Price: $100.00 USD
 - [INTIIVA KNOCKOUT OPEN LEG JOGGERS BLACK](https://intiivaapparel.com/products/intiiva-knockout-open-leg-joggers-black): INTIIVA KNOCKOUT OPEN LEG JOGGERS — Black For the ones who like a little extra airflow and a streetwear-forward look. These joggers combine comfort with a relaxed, open-leg silhouette for movement and style. Whether you're hitting the gym, lounging, or heading out, they’re versatile enough to match your mood — while still turning heads. Features: Soft fleece construction for comfort Open leg cut for breathability and a relaxed silhouette Easy pull-on style with elastic waistband Pair with hoodies, oversized tees, or sneakers for a bold streetwear vibe
-  Updated: 2026-11-23T18:25:45Z
+  Updated: 2026-12-06T03:40:58Z
   Vendor: INTIIVA
   Product Type: PANTS
   Availability: Available
@@ -2830,7 +3028,7 @@
     Image: https://cdn.shopify.com/s/files/1/0630/9924/0587/files/Fleece_Joggers_Front_ENERGY_BLKWHITE.png?v=1764557290
     Price: $100.00 USD
 - [INTIIVA KNOCKOUT OPEN LEG JOGGERS WHITE](https://intiivaapparel.com/products/intiiva-knockout-open-leg-joggers-white): INTIIVA KNOCKOUT OPEN LEG JOGGERS — White Fresh, breathable, and effortlessly easy — these joggers offer comfort and style in equal measure. The white finish gives them a clean, versatile look, while the open-leg cut adds movement and breathability. Great paired with hoodies, cropped tops, or graphic tees for a clean streetwear aesthetic. Key perks: Soft, breathable fleece Relaxed open leg design — for comfort and style Clean white look — easy to style with many outfits Comfortable elastic waistband for all-day wear
-  Updated: 2026-11-23T18:25:46Z
+  Updated: 2026-12-06T03:41:00Z
   Vendor: INTIIVA
   Product Type: PANTS
   Availability: Available
@@ -2956,7 +3154,7 @@
     Image: https://cdn.shopify.com/s/files/1/0630/9924/0587/files/Fleece_Joggers_Front_ENERGY_WHT_BLK.png?v=1764564156
     Price: $100.00 USD
 - [INTIIVA KNOCKOUT OPEN LEG JOGGERS SAND](https://intiivaapparel.com/products/intiiva-knockout-open-leg-joggers-sand): 100% PRE SHRUNK COTTON FLEECE, OPEN LEG STYLE
-  Updated: 2026-11-23T18:25:47Z
+  Updated: 2026-12-06T03:41:00Z
   Vendor: INTIIVA
   Product Type: PANTS
   Availability: Available
@@ -2977,7 +3175,7 @@
     Availability: Available
     Price: $100.00 USD
 - [INTIIVA SPORT WORKOUT SET](https://intiivaapparel.com/products/intiiva-sport-workout-set): INTIIVA SPORT WORKOUT SET INTIIVA DRY FIT WORKOUT SET DESIGNED TO MEET YOUR EVERYDAY WORKOUT NEEDS! Me and breathable dry fit material designed to provide increased airflow during strenuous activity
-  Updated: 2026-11-23T18:25:47Z
+  Updated: 2026-12-06T03:41:01Z
   Vendor: INTIIVA
   Product Type: 
   Availability: Available
@@ -2991,7 +3189,7 @@
     Image: https://cdn.shopify.com/s/files/1/0630/9924/0587/files/BA518BB3-C536-4B9F-A4E5-AE2E0D91F85C.png?v=1778350796
     Price: $45.00 USD
 - [CUSTOM INTIIVA SPORT VEST](https://intiivaapparel.com/products/custom-intiiva-sport-vest): Custom Intiiva Sport vest with DRIFIT HOODIE CUSTOM VEST WITH INITIALS AND LAST NAME ADDED! Just let us know in the comments what u would like as it name!!! (please be respectful 😎)
-  Updated: 2026-11-23T18:25:48Z
+  Updated: 2026-12-06T03:41:01Z
   Vendor: INTIIVA
   Product Type: 
   Availability: Available
@@ -3021,7 +3219,7 @@
     Image: https://cdn.shopify.com/s/files/1/0630/9924/0587/files/B735DB57-1F08-4915-B69F-C7A72AE42A19.jpg?v=1778352194
     Price: $45.00 USD
 - [INTIIVA SOPHISTICATED PANDA TEE](https://intiivaapparel.com/products/intiiva-sophisticated-panda-tee): 100% COTTON OVERSIZED T, WITH COTA IN TUXEDO DESIGN
-  Updated: 2026-11-23T18:25:48Z
+  Updated: 2026-12-06T03:41:02Z
   Vendor: INTIIVA
   Product Type: TSHIRT
   Availability: Available
@@ -3087,7 +3285,7 @@
     Image: https://cdn.shopify.com/s/files/1/0630/9924/0587/files/E55500BB-8210-4FF6-A1B5-1B9CB3C828C0.png?v=1778539495
     Price: $55.00 USD
 - [INTIIVA RACERQWEST TEE](https://intiivaapparel.com/products/intiiva-racerqwest-tee-copy): 100% COTTON GARMENT DYED OVERSIZED T, WITH RACERQWEST DESIGN
-  Updated: 2026-11-23T18:25:49Z
+  Updated: 2026-12-06T03:41:02Z
   Vendor: INTIIVA
   Product Type: TSHIRT
   Availability: Available
@@ -3113,7 +3311,7 @@
     Image: https://cdn.shopify.com/s/files/1/0630/9924/0587/files/388C754E-8013-4434-B1EB-D194D80D2270.png?v=1778539825
     Price: $55.00 USD
 - [INTIIVA 5 ELEMENTS TEE (BLACK)](https://intiivaapparel.com/products/intiiva-5-elements-tee): THE 5 ELEMENTS OF HIP HOP — WEAR THE CULTURE. REPRESENT THE LEGACY. Hip hop isn't just music. It's a culture. It's a language. It's a lifestyle built on creativity, self-expression, and the courage to create something from nothing. Introducing the INTIIVA The 5 Elements of Hip Hop™ Graphic T-Shirt—a bold tribute to the essential pillars of hip-hop culture, designed for those who understand that true style carries meaning. Crafted around a striking black-and-gold aesthetic, this statement piece showcases five iconic elements: Emcee, Producer, DJ, Breakdance, and Graffiti. Each element is represented through a detailed, framed graphic inspired by the artistry and energy that continue to shape hip-hop. The gold-toned artwork stands out against the black foundation, creating a refined yet unmistakably street-inspired look. From the expressive breakdance silhouette to the producer's equipment, DJ imagery, and graffiti artwork, every panel adds another layer to the story. At the center of the design, THE 5 ELEMENTS OF HIP HOP makes the message clear. This is more than a graphic on a shirt—it's a visual celebration of the culture, the creators, and the people who keep the movement alive. The INTIIVA branding completes the design with a signature finish, blending cultural heritage with a modern, elevated streetwear aesthetic. BUILT FOR THE CULTURE. DESIGNED FOR THE ONES WHO LIVE IT. Whether you're heading to a studio session, linking up with your crew, hitting the city, or putting together a standout everyday fit, this tee brings attitude, storytelling, and recognizable hip-hop identity to your wardrobe. Wear it with confidence. Let the graphic speak. Carry the culture forward. INTIIVA — MORE THAN APPAREL. IT'S EXPRESSION.
-  Updated: 2026-12-05T19:23:12Z
+  Updated: 2026-12-06T03:41:03Z
   Vendor: INTIIVA
   Product Type: TSHIRT
   Availability: Available
@@ -3139,7 +3337,7 @@
     Image: https://cdn.shopify.com/s/files/1/0630/9924/0587/files/INTIIVA_5_ELEMENTS_BLACK_TSHIRT_FRONT.png?v=1793299119
     Price: $85.00 USD
 - [INTIIVA 5 ELEMENTS HOODIE (BLACK)](https://intiivaapparel.com/products/intiiva-5-elements-hoodie): THE 5 ELEMENTS OF HIP HOP — THE CULTURE ON YOUR BACK. Some pieces complete an outfit. Others become the centerpiece of it. The INTIIVA The 5 Elements of Hip Hop™ Black Hoodie brings iconic hip-hop culture, bold graphic storytelling, and elevated streetwear energy together in one commanding design. Featuring a powerful gold-toned back graphic, this hoodie pays tribute to the five foundational elements of hip-hop: Emcee, Producer, DJ, Breakdance, and Graffiti. Each element occupies its own detailed panel, creating a unified composition that celebrates the creativity, skill, and individuality behind the culture. The black hoodie serves as a strong backdrop for the gold artwork, allowing the graphic to stand out with a striking, sophisticated contrast. The structured framing, numbered elements, and detailed illustrations give the design a distinctive visual identity that rewards a closer look. Across the back, THE 5 ELEMENTS OF HIP HOP establishes the statement, while the INTIIVA branding reinforces the collection's identity. The small LEGEND detail at the back neckline adds an additional touch of character, and the sleeve branding brings the design into a cohesive, full-garment experience. This isn't simply a hoodie with a graphic. It's a statement about where you come from, what you represent, and the creative energy you carry with you. FOR THE EMCEES. THE PRODUCERS. THE DJS. THE DANCERS. THE WRITERS. THE LEGENDS IN THE MAKING. Wear it on cool nights, city adventures, creative sessions, or whenever your outfit needs a strong visual statement. Layer it over your favorite essentials or let the back graphic take center stage. The design is made for those who appreciate streetwear with substance—people who see clothing as an extension of their identity, their influences, and their culture. Make your presence known. Let your style tell the story. INTIIVA — THE CULTURE. THE CRAFT. THE STATEMENT.
-  Updated: 2026-12-05T19:29:06Z
+  Updated: 2026-12-06T03:41:03Z
   Vendor: INTIIVA
   Product Type: TSHIRT
   Availability: Available
@@ -3165,7 +3363,7 @@
     Image: https://cdn.shopify.com/s/files/1/0630/9924/0587/files/5_ELEMENTS_HOODIE_BLACK_BACK.png?v=1793298545
     Price: $125.00 USD
 - [INTIIVA 5 ELEMENTS HOODIE (WHITE)](https://intiivaapparel.com/products/intiiva-5-elements-hoodie-white): THE 5 ELEMENTS OF HIP HOP — THE CULTURE ON YOUR BACK. Some pieces complete an outfit. Others become the centerpiece of it. The INTIIVA The 5 Elements of Hip Hop™ White Hoodie brings iconic hip-hop culture, bold graphic storytelling, and elevated streetwear energy together in one commanding design. Featuring a powerful gold-toned back graphic, this hoodie pays tribute to the five foundational elements of hip-hop: Emcee, Producer, DJ, Breakdance, and Graffiti. Each element occupies its own detailed panel, creating a unified composition that celebrates the creativity, skill, and individuality behind the culture. The black hoodie serves as a strong backdrop for the gold artwork, allowing the graphic to stand out with a striking, sophisticated contrast. The structured framing, numbered elements, and detailed illustrations give the design a distinctive visual identity that rewards a closer look. Across the back, THE 5 ELEMENTS OF HIP HOP establishes the statement, while the INTIIVA branding reinforces the collection's identity. The small LEGEND detail at the back neckline adds an additional touch of character, and the sleeve branding brings the design into a cohesive, full-garment experience. This isn't simply a hoodie with a graphic. It's a statement about where you come from, what you represent, and the creative energy you carry with you. FOR THE EMCEES. THE PRODUCERS. THE DJS. THE DANCERS. THE WRITERS. THE LEGENDS IN THE MAKING. Wear it on cool nights, city adventures, creative sessions, or whenever your outfit needs a strong visual statement. Layer it over your favorite essentials or let the back graphic take center stage. The design is made for those who appreciate streetwear with substance—people who see clothing as an extension of their identity, their influences, and their culture. Make your presence known. Let your style tell the story. INTIIVA — THE CULTURE. THE CRAFT. THE STATEMENT.
-  Updated: 2026-12-05T19:29:06Z
+  Updated: 2026-12-06T03:41:04Z
   Vendor: INTIIVA
   Product Type: TSHIRT
   Availability: Available
@@ -3191,7 +3389,7 @@
     Image: https://cdn.shopify.com/s/files/1/0630/9924/0587/files/5_ELEMENTS_HOODIE_BACK.WHITE.png?v=1793297635
     Price: $125.00 USD
 - [INTIIVA SUPERCOTA TEE (BLACK)](https://intiivaapparel.com/products/intiiva-supercota-tee-black): QUESTION EVERYTHING. The COTA™ Graphic Tee brings the INTIIVA universe to life with a powerful comic-book-inspired design that feels like a discovered page from the origin story of a new superhero. At the center stands COTA™, an unmistakable bear character portrayed as a larger-than-life hero, complete with a dramatic red cape, powerful stance, and classic comic-book styling. Surrounding the character are detailed “COTA” character-profile elements, giving the graphic the feel of an authentic superhero dossier rather than just another printed image. The artwork tells a story. From the VITAL STATS and character information to the POWERS & ABILITIES, every detail contributes to the identity of COTA™. The lower comic panel continues the narrative with COTA taking flight while the message “QUESTION EVERYTHING…” reinforces the philosophy behind the character. The oversized INTIIVA™ branding integrated into the artwork gives the piece a distinctive editorial/streetwear feel, while the contrast of the black tee against the saturated red, blue, gold, white, and black artwork makes the graphic immediately command attention. This isn't simply a graphic tee. It's an introduction to COTA™. A character.A mindset.A reminder to challenge assumptions, think independently, and never stop asking questions. Why You'll Want It COTA™ original character artwork Detailed comic-book-inspired front graphic Dramatic superhero composition Character profile and origin-story elements Signature “QUESTION EVERYTHING…” message Prominent INTIIVA™ branding High-impact artwork designed to stand out against black A statement piece for collectors, creatives, streetwear enthusiasts, and anyone who refuses to think inside the box Wear the character. Carry the message. Question everything. COTA™ by INTIIVA™
-  Updated: 2026-11-23T18:25:51Z
+  Updated: 2026-12-06T03:41:04Z
   Vendor: INTIIVA
   Product Type: TSHIRT
   Availability: Available
@@ -3217,7 +3415,7 @@
     Image: https://cdn.shopify.com/s/files/1/0630/9924/0587/files/INTIIVA_SUPERCOTA_TSHIRT_BLACK_FRONT.png?v=1793299014
     Price: $85.00 USD
 - [INTIIVA SUPERCOTA TEE (WHITE)](https://intiivaapparel.com/products/intiiva-supercota-tee-white): QUESTION EVERYTHING. The COTA™ Graphic Tee brings the INTIIVA universe to life with a powerful comic-book-inspired design that feels like a discovered page from the origin story of a new superhero. At the center stands COTA™, an unmistakable bear character portrayed as a larger-than-life hero, complete with a dramatic red cape, powerful stance, and classic comic-book styling. Surrounding the character are detailed “COTA” character-profile elements, giving the graphic the feel of an authentic superhero dossier rather than just another printed image. The artwork tells a story. From the VITAL STATS and character information to the POWERS & ABILITIES, every detail contributes to the identity of COTA™. The lower comic panel continues the narrative with COTA taking flight while the message “QUESTION EVERYTHING…” reinforces the philosophy behind the character. The oversized INTIIVA™ branding integrated into the artwork gives the piece a distinctive editorial/streetwear feel, while the contrast of the black tee against the saturated red, blue, gold, white, and black artwork makes the graphic immediately command attention. This isn't simply a graphic tee. It's an introduction to COTA™. A character.A mindset.A reminder to challenge assumptions, think independently, and never stop asking questions. Why You'll Want It COTA™ original character artwork Detailed comic-book-inspired front graphic Dramatic superhero composition Character profile and origin-story elements Signature “QUESTION EVERYTHING…” message Prominent INTIIVA™ branding High-impact artwork designed to stand out against black A statement piece for collectors, creatives, streetwear enthusiasts, and anyone who refuses to think inside the box Wear the character. Carry the message. Question everything. COTA™ by INTIIVA™
-  Updated: 2026-11-23T18:25:51Z
+  Updated: 2026-12-06T03:41:05Z
   Vendor: INTIIVA
   Product Type: TSHIRT
   Availability: Available
@@ -3243,7 +3441,7 @@
     Image: https://cdn.shopify.com/s/files/1/0630/9924/0587/files/INTIIVA_SUPERCOTA_TSHIRT_WHITE.png?v=1793298687
     Price: $85.00 USD
 - [INTIIVA 5 ELEMENTS TEE (WHITE)](https://intiivaapparel.com/products/intiiva-5-elements-tee-white): THE 5 ELEMENTS OF HIP HOP — WEAR THE CULTURE. REPRESENT THE LEGACY. Hip hop isn't just music. It's a culture. It's a language. It's a lifestyle built on creativity, self-expression, and the courage to create something from nothing. Introducing the INTIIVA The 5 Elements of Hip Hop™ Graphic T-Shirt—a bold tribute to the essential pillars of hip-hop culture, designed for those who understand that true style carries meaning. Crafted around a striking black-and-gold aesthetic, this statement piece showcases five iconic elements: Emcee, Producer, DJ, Breakdance, and Graffiti. Each element is represented through a detailed, framed graphic inspired by the artistry and energy that continue to shape hip-hop. The gold-toned artwork stands out against the black foundation, creating a refined yet unmistakably street-inspired look. From the expressive breakdance silhouette to the producer's equipment, DJ imagery, and graffiti artwork, every panel adds another layer to the story. At the center of the design, THE 5 ELEMENTS OF HIP HOP makes the message clear. This is more than a graphic on a shirt—it's a visual celebration of the culture, the creators, and the people who keep the movement alive. The INTIIVA branding completes the design with a signature finish, blending cultural heritage with a modern, elevated streetwear aesthetic. BUILT FOR THE CULTURE. DESIGNED FOR THE ONES WHO LIVE IT. Whether you're heading to a studio session, linking up with your crew, hitting the city, or putting together a standout everyday fit, this tee brings attitude, storytelling, and recognizable hip-hop identity to your wardrobe. Wear it with confidence. Let the graphic speak. Carry the culture forward. INTIIVA — MORE THAN APPAREL. IT'S EXPRESSION.
-  Updated: 2026-11-26T09:54:17Z
+  Updated: 2026-12-06T03:41:05Z
   Vendor: INTIIVA
   Product Type: TSHIRT
   Availability: Available
@@ -3264,7 +3462,7 @@
     Availability: Available
     Price: $85.00 USD
 - [INTIIVA SUPERCOTA HOODIE](https://intiivaapparel.com/products/intiiva-supercota-hoodie): SUPER COTA™ — QUESTION EVERYTHING Some heroes wear a cape. Others wear a question mark. Introducing the INTIIVA SUPER COTA™ FULL ZIP Hoodie—a bold, comic-inspired statement piece created for the individual who refuses to accept the world exactly as it is presented. Built around the mysterious COTA character, this white hoodie transforms the back into a full visual story. At the center stands Super COTA in a powerful superhero pose, complete with a flowing red cape, blue-toned suit, gold accents, and the unmistakable INTIIVA attitude. Surrounding the character are editorial-style information panels that make the garment feel less like ordinary streetwear and more like a page pulled from the archives of an undiscovered universe. The COTA heading immediately establishes the character, while the surrounding “Vital Stats” and “Powers and Abilities” panels invite you to stop, look closer, and discover the story hidden inside the artwork. And then comes the message: QUESTION EVERYTHING. That statement is at the heart of the piece. The lower graphic presents another interpretation of COTA in flight, reinforcing the idea of movement, imagination, and limitless possibility. Behind the artwork, oversized INTIIVA typography gives the composition an unmistakable brand identity while allowing the character to remain the visual centerpiece. The clean white foundation creates a striking canvas for the black, red, blue, and gold artwork, giving this hoodie a completely different presence from traditional dark streetwear. This is the kind of piece that gets noticed from across the room—and becomes even more interesting when someone gets close enough to examine the details. WHY YOU'LL WANT IT A CHARACTER WITH A STORYSuper COTA isn't simply an illustration. The surrounding panels make the character feel like part of an evolving INTIIVA mythology. BUILT AROUND A MESSAGE“QUESTION EVERYTHING” transforms the design from decoration into a philosophy. It represents curiosity, independent thought, imagination, and refusing to follow the crowd. COMIC-BOOK ENERGY MEETS STREETWEARThe superhero imagery, information panels, oversized typography, and bold color contrasts create a distinctive aesthetic that feels equally at home in streetwear, music, art, and contemporary fashion. THE WHITE MAKES IT POPThe crisp white garment gives the artwork room to breathe while making the red cape, blue character, black typography, and gold details stand out dramatically. A CONVERSATION STARTERThere's something to discover throughout the entire graphic. The closer you look, the more details reveal themselves. THE INTIIVA STATEMENT You don't have to wear what everyone else is wearing. You don't have to think the way everyone else thinks. You don't have to accept the obvious answer. Question everything. Be original. Be curious. Be INTIIVA. INTIIVA™ — MORE THAN APPAREL. IT'S A MINDSET. Perfect for: elevated streetwear looks, creative environments, music and art events, everyday statement outfits, collectors of distinctive graphic apparel, and anyone who believes clothing should say something about the person wearing it.
-  Updated: 2026-12-05T19:29:06Z
+  Updated: 2026-12-06T03:41:05Z
   Vendor: INTIIVA
   Product Type: TSHIRT
   Availability: Available
@@ -3290,7 +3488,7 @@
     Image: https://cdn.shopify.com/s/files/1/0630/9924/0587/files/INTIIVA_SUPERCOTA_WHITE_HOODIE_BACK.png?v=1793298783
     Price: $125.00 USD
 - [INTIIVA 5 ELEMENTS BOMBER JACKET (WHITE)](https://intiivaapparel.com/products/intiiva-5-elements-bomber-jacket-white): THE 5 ELEMENTS OF HIP HOP™ — WHITE BOMBER Five elements. One culture. One statement. Take the foundations of hip-hop and turn them into a wearable work of art. The INTIIVA The 5 Elements of Hip Hop™ White Bomber Jacket takes one of the most influential cultural movements in modern history and translates its creative DNA into a bold, contemporary outerwear piece. Across the back is an unmistakable tribute to the essential creative disciplines represented throughout the design: EMCEE.PRODUCER.DJ.BREAKDANCE.GRAFFITI. Each element is presented inside its own framed graphic, creating the appearance of a curated collection of cultural artifacts. Together, they form one powerful composition that celebrates the different artists and disciplines that have helped make hip-hop a global cultural force. At the top, THE 5 ELEMENTS OF HIP HOP immediately establishes the purpose of the design, while by INTIIVA™ gives the piece its signature identity. The artwork is finished with the distinctive INTIIVA character graphic positioned alongside the five panels, giving the jacket another layer of personality and separating it from conventional hip-hop tribute apparel. WHITE. BLACK. UNAPOLOGETIC. The white bomber creates a clean, high-contrast foundation for the black artwork. Rather than relying on excessive color, the design uses bold black graphic elements against white to create a sharp, architectural appearance. The result is simultaneously clean enough to feel elevated and expressive enough to command attention. The bomber silhouette takes the artwork beyond the traditional T-shirt or hoodie. This is a statement outer layer designed to become the focal point of an entire outfit. THE DETAILS TELL THE STORY Look closely and you'll find individual visual representations of each element: 🎤 EMCEE — the voice and lyrical expression. 🎛️ PRODUCER — the architect behind the sound. 🎧 DJ — the selector, mixer, and sonic foundation. 🕺 BREAKDANCE — movement, athleticism, individuality, and expression. 🎨 GRAFFITI — visual language and artistic expression in the streets. Together, they create a visual reminder that hip-hop has never been only about one thing. It is a culture built through multiple forms of creativity and self-expression. WHY THIS JACKET STANDS OUT A CULTURAL STATEMENTThe back graphic immediately communicates what this piece represents. It's recognizable, meaningful, and designed to start conversations. A CLEAN MODERN AESTHETICThe white-and-black  gives the classic subject matter a contemporary visual language. THE BACK DOES THE TALKINGThe large graphic is designed to make an impact when you're walking away, entering a room, or moving through the city. VERSATILE STREETWEAR PIECEPair it with relaxed denim, wide-leg pants, cargos, sneakers, or layer it over a simple monochromatic outfit and allow the jacket to become the centerpiece. FOR PEOPLE WHO KNOW THE CULTUREThis isn't simply a jacket decorated with random imagery. Each panel represents a different creative discipline, giving the wearer a connection to the history and continuing evolution of hip-hop culture. WEAR THE LEGACY. Hip-hop fashion has continually evolved while remaining deeply connected to self-expression and cultural identity. The INTIIVA The 5 Elements of Hip Hop™ Bomber captures that spirit in a piece designed for today. For the MCs. For the DJs. For the producers. For the breakers. For the writers. For the artists. For the people who understand that culture isn't something you simply watch—it’s something you participate in. THE 5 ELEMENTS OF HIP HOP™ ONE CULTURE. FIVE EXPRESSIONS. INFINITE CREATIVITY. INTIIVA™
-  Updated: 2026-11-23T18:25:53Z
+  Updated: 2026-12-06T03:41:06Z
   Vendor: INTIIVA
   Product Type: JACKET
   Availability: Available
@@ -3316,7 +3514,7 @@
     Image: https://cdn.shopify.com/s/files/1/0630/9924/0587/files/5_ELEMENTS_WHITE_BOMBER_BACK.png?v=1793298813
     Price: $100.00 USD
 - [INTIIVA SUPERHUMAN TEE (WHITE)](https://intiivaapparel.com/products/intiiva-superhuman-tee-white): SUPERHUMAN ENERGY. INTIIVA ATTITUDE. Take your everyday rotation to another level with the INTIIVA “SUPERHUMAN” Tee—a high-impact graphic tee inspired by the explosive visual language of classic comic books and superhero culture. Built on a clean white base, the shirt features a striking oversized INTIIVA graphic surrounded by an energetic explosion of red and blue paint splashes. But look closer. Inside the bold INTIIVA lettering are dramatic comic-inspired character illustrations, creating a layered graphic that feels like a vintage superhero comic collided with modern streetwear. Heavy outlines, dynamic character artwork, splattered color, and dimensional lettering give the graphic a powerful visual presence without overwhelming the clean white foundation of the tee. And underneath it all sits the finishing statement: SUPERHUMAN Because INTIIVA isn't about blending in. It's about showing up with energy. The combination of comic-book artwork + street-art splatter + bold typography gives this piece an unmistakable graphic-streetwear identity. It's the kind of shirt that grabs attention from across the room and rewards people who stop to take a closer look. DESIGN DETAILS Clean white base Bold oversized INTIIVA chest graphic Comic-book-inspired character artwork integrated into the lettering Red and blue paint-splash background High-energy superhero aesthetic Strong black outlines and graphic detailing “SUPERHUMAN” statement beneath the main artwork INTIIVA branding detail near the lower hem Designed as a statement piece for graphic-streetwear lovers THE IDEA BEHIND THE DESIGN Everyone has another level. That moment when you stop moving like everybody else and start moving with purpose. SUPERHUMAN isn't about being perfect. It's about the energy you bring. The confidence you carry. The mindset that tells you there's always another level to reach. INTIIVA — TAP INTO YOUR SUPERHUMAN. Wear it with cargos, distressed denim, shorts, sneakers, or layer it underneath an oversized jacket for a complete streetwear fit.
-  Updated: 2026-11-23T18:25:53Z
+  Updated: 2026-12-06T03:41:07Z
   Vendor: INTIIVA
   Product Type: TSHIRT
   Availability: Available
@@ -3341,102 +3539,12 @@
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0630/9924/0587/files/INTIIVA_SUPERHUMAN_TSHIRT_WHITE.png?v=1793298499
     Price: $85.00 USD
-- [INTIIVA BELEIVE NOTHING TEE SAND](https://intiivaapparel.com/products/intiiva-beleive-nothing-tee-sand): QUESTION EVERYTHING. WEAR THE MESSAGE. The INTIIVA “BELIEVE NONE OF WHAT U READ” Tee is built for those who don't simply accept the world at face value. Set against a vintage-inspired sand-colored tee, the front graphic combines raw street-art energy with a chaotic collage of newspapers, headlines, photographs, and printed media. Sitting boldly above the collage is the unmistakable INTIIVA logo, rendered with a weathered spray-paint aesthetic and dripping ink that gives the design the feeling of something discovered on an underground city wall. At the center, the statement: “BELIEVE NONE OF WHAT U READ” cuts through the newspaper-covered background like a warning. The contrast between the distressed media collage and handwritten-style typography creates a design that feels deliberately imperfect, rebellious, and thought-provoking. It's not just a graphic—it's a conversation starter. The monochromatic newspaper artwork keeps the piece versatile, while the warm sand base gives it a vintage, understated streetwear character that works effortlessly with denim, cargos, sweats, or layered fits. Whether you're building a complete streetwear look or simply want a piece that says something without having to explain itself, this tee brings attitude, individuality, and INTIIVA energy into the rotation. DESIGN DETAILS Sand-colored base Large statement graphic across the front Distressed INTIIVA spray-paint logo Authentic dripping-paint aesthetic Black-and-white newspaper collage artwork Handwritten-style “BELIEVE NONE OF WHAT U READ” typography INTIIVA branding detail near the lower hem Designed for a bold, contemporary streetwear aesthetic THE INTIIVA STATEMENT Information is everywhere. Opinions are everywhere. Truth can be harder to find. Don't just read it. Question it. INTIIVA — WEAR WHAT YOU BELIEVE. Pair it with: relaxed denim, cargos, vintage sneakers, hoodies, or your favorite layered streetwear pieces.
-  Updated: 2026-11-23T18:25:54Z
-  Vendor: INTIIVA
-  Product Type: TSHIRT
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0630/9924/0587/files/INTIIVA_BELIEVE_NOT_TSHIRT_SAND.png?v=1793298466
-  - [S / Sand](https://intiivaapparel.com/products/intiiva-beleive-nothing-tee-sand?variant=50563883991179)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0630/9924/0587/files/INTIIVA_BELIEVE_NOT_TSHIRT_SAND.png?v=1793298466
-    Price: $85.00 USD
-  - [M / Sand](https://intiivaapparel.com/products/intiiva-beleive-nothing-tee-sand?variant=50563884023947)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0630/9924/0587/files/INTIIVA_BELIEVE_NOT_TSHIRT_SAND.png?v=1793298466
-    Price: $85.00 USD
-  - [L / Sand](https://intiivaapparel.com/products/intiiva-beleive-nothing-tee-sand?variant=50563884056715)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0630/9924/0587/files/INTIIVA_BELIEVE_NOT_TSHIRT_SAND.png?v=1793298466
-    Price: $85.00 USD
-  - [XL / Sand](https://intiivaapparel.com/products/intiiva-beleive-nothing-tee-sand?variant=50563884089483)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0630/9924/0587/files/INTIIVA_BELIEVE_NOT_TSHIRT_SAND.png?v=1793298466
-    Price: $85.00 USD
-  - [2XL / Sand](https://intiivaapparel.com/products/intiiva-beleive-nothing-tee-sand?variant=50563884122251)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0630/9924/0587/files/INTIIVA_BELIEVE_NOT_TSHIRT_SAND.png?v=1793298466
-    Price: $85.00 USD
-  - [3XL / Sand](https://intiivaapparel.com/products/intiiva-beleive-nothing-tee-sand?variant=50563884155019)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0630/9924/0587/files/INTIIVA_BELIEVE_NOT_TSHIRT_SAND.png?v=1793298466
-    Price: $85.00 USD
-- [INTIIVA BELEIVE NOTHING TEE (BLACK)](https://intiivaapparel.com/products/intiiva-beleive-nothing-tee-black): INTIIVA “BELIEVE NOT WHAT U READ” OVERSIZED TEE — BLACK Short Product Hook QUESTION EVERYTHING. WEAR SOMETHING THAT SAYS IT WITHOUT SAYING TOO MUCH. Full Product Description Not everything you read deserves to be believed. The INTIIVA “BELIEVE NOT WHAT U READ” Tee takes a familiar graphic language and turns it into something darker, more disruptive, and unmistakably INTIIVA. Cut on a deep black base, this statement tee features a bold INTIIVA wordmark across the chest, layered over a distressed urban/map-inspired graphic. At the center, a barcode-inspired design interrupts the artwork with the message: BELIEVE NOT WHAT U READ and below it: WHAT U READ Finished with “QUESTION EVERYTHING”, the graphic feels like a visual transmission from a world where information, identity, and perception are constantly being rewritten. The distressed typography, photographic textures, industrial barcode elements, and dark blue-gray artwork create a worn-in underground aesthetic that feels equally at home on the street, at a show, or styled as the centerpiece of an everyday fit. This isn't a tee designed to blend into the background. It's for the person who notices the details. The person who questions the obvious. The person who doesn't need permission to think differently. Why You'll Want It Bold INTIIVA front branding commands attention without overwhelming the design. Layered graphic composition gives the shirt depth and visual texture. Barcode-inspired detailing adds an industrial, contemporary edge. “BELIEVE NOT WHAT U READ” creates an immediate conversation starter. “QUESTION EVERYTHING” completes the design with INTIIVA's rebellious visual attitude. Black colorway makes it easy to pair with denim, cargos, sweats, shorts, or layered streetwear looks. The intentionally distressed artwork gives the piece a raw, underground feel rather than a polished mass-market appearance. The Vibe Dark. Urban. Experimental. Unfiltered. Think late-night city lights, concrete streets, vintage print textures, underground culture, and a mindset that refuses to accept everything at face value. The graphic does the talking. You just have to put it on. Styling Pair it with: Black cargos + sneakers for a clean streetwear fit.Baggy denim + statement footwear for a more vintage-inspired look.INTIIVA bottoms + layered accessories when you want the full branded aesthetic. The predominantly black foundation also makes the muted blue-gray artwork pop without requiring the rest of the outfit to compete with it. Website-Ready Closing CTA DON'T JUST WEAR A GRAPHIC. WEAR A MESSAGE. BELIEVE NOT WHAT U READ.QUESTION EVERYTHING.
-  Updated: 2026-11-23T18:25:55Z
-  Vendor: INTIIVA
-  Product Type: TSHIRT
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0630/9924/0587/files/INTIIVA_BELEIVE_NOT_BLACK_TSHIRT.png?v=1793298432
-  - [S / Black](https://intiivaapparel.com/products/intiiva-beleive-nothing-tee-black?variant=50563926524043)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0630/9924/0587/files/INTIIVA_BELEIVE_NOT_BLACK_TSHIRT.png?v=1793298432
-    Price: $85.00 USD
-  - [M / Black](https://intiivaapparel.com/products/intiiva-beleive-nothing-tee-black?variant=50563926556811)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0630/9924/0587/files/INTIIVA_BELEIVE_NOT_BLACK_TSHIRT.png?v=1793298432
-    Price: $85.00 USD
-  - [L / Black](https://intiivaapparel.com/products/intiiva-beleive-nothing-tee-black?variant=50563926589579)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0630/9924/0587/files/INTIIVA_BELEIVE_NOT_BLACK_TSHIRT.png?v=1793298432
-    Price: $85.00 USD
-  - [XL / Black](https://intiivaapparel.com/products/intiiva-beleive-nothing-tee-black?variant=50563926622347)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0630/9924/0587/files/INTIIVA_BELEIVE_NOT_BLACK_TSHIRT.png?v=1793298432
-    Price: $85.00 USD
-  - [2XL / Black](https://intiivaapparel.com/products/intiiva-beleive-nothing-tee-black?variant=50563926655115)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0630/9924/0587/files/INTIIVA_BELEIVE_NOT_BLACK_TSHIRT.png?v=1793298432
-    Price: $85.00 USD
-  - [3XL / Black](https://intiivaapparel.com/products/intiiva-beleive-nothing-tee-black?variant=50563935436939)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0630/9924/0587/files/INTIIVA_BELEIVE_NOT_BLACK_TSHIRT.png?v=1793298432
-    Price: $85.00 USD
-- [INTIIVA SHINING COTA TEE (BLACK)](https://intiivaapparel.com/products/intiiva-shiny-cota-tee-black): INTIIVA SHINING COTA TEE — BLACK Short Product Hook BIG PERSONALITY. CLEAN BLACK CANVAS. ONE UNFORGETTABLE ICON. Full Product Description Meet SHINING COTA. The INTIIVA Shining Cota Tee takes the familiar energy of a cartoon-inspired character and transforms it into a bold, elevated graphic designed to stand out against a clean black backdrop. At the center of the tee is a large, instantly recognizable Shining Cota character graphic featuring a soft white body, oversized expressive eyes, dark features, and a distinctive gold-toned outline that gives the artwork an almost dimensional, collectible feel. The contrast is what makes this piece hit. The deep black tee creates a dramatic canvas, while the white character and metallic-looking gold detailing pull the eye directly toward the graphic. It's playful without feeling childish, polished without losing personality, and unmistakably different from the standard logo tee. The small INTIIVA branding near the lower hem keeps the design connected to the larger INTIIVA aesthetic while allowing Shining Cota to remain the star of the show. It's the kind of piece people notice from across the room. Why You'll Want It Large-scale Shining Cota graphic creates an immediate visual focal point. Black + white + gold contrast gives the design a premium, high-impact appearance. Character-driven artwork adds personality to an otherwise minimal black tee. Oversized graphic presence makes this a natural centerpiece for your outfit. Subtle INTIIVA branding near the lower hem adds a signature finishing detail. Easy to style with denim, cargos, sweats, shorts, or layered streetwear. Designed for people who want their clothing to have character—literally. The Vibe Playful. Bold. Clean. Collectible. Shining Cota brings a completely different energy to the INTIIVA lineup. Where some pieces speak through words, this one speaks through character and attitude. The oversized graphic gives you that immediate “what shirt is that?” effect, while the restrained black base keeps the overall look wearable. Styling Keep it simple and let Shining Cota take center stage. Pair it with: Black cargos + white sneakers for a crisp graphic-heavy look. Baggy blue denim + sneakers for a relaxed streetwear fit. Black sweats + accessories for an understated monochrome outfit where the graphic becomes the focal point. For a stronger INTIIVA look, combine it with other pieces from the brand's graphic-driven collections. The current INTIIVA catalog similarly emphasizes statement graphics across tees, hoodies, bombers, and other pieces. Website-Ready Closing CTA YOU DON'T HAVE TO SAY A WORD.SHINY COTA ALREADY HAS THE ATTITUDE. WEAR THE CHARACTER.OWN THE LOOK.
-  Updated: 2026-11-23T18:25:55Z
-  Vendor: INTIIVA
-  Product Type: TSHIRT
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0630/9924/0587/files/SHINY_COTA_BLACK_TSHIRT_FRONT.png?v=1793298309
-  - [S / Black](https://intiivaapparel.com/products/intiiva-shiny-cota-tee-black?variant=50563961487499)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0630/9924/0587/files/SHINY_COTA_BLACK_TSHIRT_FRONT.png?v=1793298309
-    Price: $85.00 USD
-  - [M / Black](https://intiivaapparel.com/products/intiiva-shiny-cota-tee-black?variant=50563961520267)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0630/9924/0587/files/SHINY_COTA_BLACK_TSHIRT_FRONT.png?v=1793298309
-    Price: $85.00 USD
-  - [L / Black](https://intiivaapparel.com/products/intiiva-shiny-cota-tee-black?variant=50563961553035)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0630/9924/0587/files/SHINY_COTA_BLACK_TSHIRT_FRONT.png?v=1793298309
-    Price: $85.00 USD
-  - [XL / Black](https://intiivaapparel.com/products/intiiva-shiny-cota-tee-black?variant=50563961585803)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0630/9924/0587/files/SHINY_COTA_BLACK_TSHIRT_FRONT.png?v=1793298309
-    Price: $85.00 USD
-  - [2XL / Black](https://intiivaapparel.com/products/intiiva-shiny-cota-tee-black?variant=50563961618571)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0630/9924/0587/files/SHINY_COTA_BLACK_TSHIRT_FRONT.png?v=1793298309
-    Price: $85.00 USD
-  - [3XL / Black](https://intiivaapparel.com/products/intiiva-shiny-cota-tee-black?variant=50563961651339)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0630/9924/0587/files/SHINY_COTA_BLACK_TSHIRT_FRONT.png?v=1793298309
-    Price: $85.00 USD
-[List Continued](https://intiivaapparel.com/a/llms-agent/llms.txt?shop=4e3342-cf.myshopify.com&type=PRODUCTS&cursor=eyJsYXN0X2lkIjoxMDMyNjg0MTE5NjY4MywibGFzdF92YWx1ZSI6IjEwMzI2ODQxMTk2NjgzIn0%3D)
+[List Continued](https://intiivaapparel.com/a/llms-agent/llms.txt?shop=4e3342-cf.myshopify.com&type=PRODUCTS&cursor=eyJsYXN0X2lkIjoxMDMyNjgyMjgxMzgzNSwibGFzdF92YWx1ZSI6IjEwMzI2ODIyODEzODM1In0%3D)
 
 ## Collections
 
 - [INTIIVA CLASSICS](https://intiivaapparel.com/collections/frontpage): INTIIVA CLASSIC COLLECTION DISPLAYING "COTA" BEAR LOGO
-  Updated: 2026-12-05T19:29:08Z
+  Updated: 2026-12-06T17:15:19Z
   Total Products: 30
 - [WHERE IS COTA](https://intiivaapparel.com/collections/where-is-cota): NEW COLLECTION DISPLAYING "COTA" ID, AND JAPANESE KANJI
   Updated: 2026-09-28T15:36:22Z
@@ -3448,7 +3556,7 @@
   Updated: 2026-07-08T22:08:23Z
   Total Products: 15
 - [WINTER COLLECTION](https://intiivaapparel.com/collections/winter-collection): A COLLECTION OF THE WINTER GEAR
-  Updated: 2026-12-05T19:29:08Z
+  Updated: 2026-12-06T17:15:19Z
   Total Products: 39
 - [5 ELEMENTS](https://intiivaapparel.com/collections/5-elements): NEW WINTER COLLECTION DEPICTING THE 5 ELEMENTS OF HIP HOP!!!
   Updated: 2026-12-05T19:29:07Z
@@ -3459,6 +3567,9 @@
 - [FEATURED](https://intiivaapparel.com/collections/featured): Newest designs available from INTIIVA
   Updated: 2026-12-05T20:23:04Z
   Total Products: 17
+- [WINTER 2026](https://intiivaapparel.com/collections/winter-2026): NEWEST ADDITIONS TO WINTER FLAVORS!!!
+  Updated: 2026-12-07T16:12:54Z
+  Total Products: 24
 
 ## Store Pages
 
@@ -3468,7 +3579,7 @@
 ## Policies
 
 - [Privacy Policy](https://intiivaapparel.com/policies/privacy-policy)
-  Updated: 2026-12-06T03:35:52Z
+  Updated: 2026-12-08T21:04:09Z
 - [Shipping Policy](https://intiivaapparel.com/policies/shipping-policy)
   Updated: 2025-12-02T01:18:08Z
 - [Refund Policy](https://intiivaapparel.com/policies/refund-policy)
