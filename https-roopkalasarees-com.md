@@ -6,7 +6,7 @@
 - Timezone: Asia/Kolkata
 - Created At: 2025-04-28T08:04:01Z
 - Contact Email: website@roopkalasarees.com
-- Updated At: 2026-12-07T00:59:14.585Z
+- Updated At: 2026-12-14T01:12:45.808Z
 
 # Roopkala Heritage
 
@@ -144,7 +144,7 @@ Roopkala Heritage sells premium fabrics (Banarasi silk, pure silk, tussar silk, 
   Image: https://cdn.shopify.com/s/files/1/0642/0647/1245/files/grey_net_lehenga.jpg?v=1759922923
   Price: ₹51,770.00 INR
 - [Blush Pink Tissue Lehenga for Women | Roopkala Heritage](https://roopkalasarees.com/products/blush-pink-tissue-lehenga-set-with-zardosi-pearl-resham-detailing): Buy a blush pink tissue lehenga set for women with zardosi, pearl and resham work at Roopkala Heritage, Mumbai. A graceful choice for engagements, sangeet, weddings and receptions. Order online now!
-  Updated: 2026-11-26T07:13:29Z
+  Updated: 2026-12-13T01:19:26Z
   Vendor: Roopkalasarees
   Product Type: 
   Availability: Available
@@ -236,15 +236,15 @@ Roopkala Heritage sells premium fabrics (Banarasi silk, pure silk, tussar silk, 
   - [L](https://roopkalasarees.com/products/pink-raw-silk-salwar-suit-with-net-dupatta-and-mirror-work?variant=42451743506509)
     Availability: Available
     Price: ₹19,330.00 INR
-- [Pink Georgette Salwar Kameez with Sequin & Cutdana Detailing](https://roopkalasarees.com/products/pink-georgette-salwar-kameez-with-sequin-cutdana-detailing): Elegant pink georgette salwar kameez with sequin and cutdana detailing, perfect for parties, festive wear and stylish ethnic occasions.
-  Updated: 2026-11-25T02:38:18Z
+- [Pink Georgette Salwar Kameez for Women | Roopkala Heritage](https://roopkalasarees.com/products/pink-georgette-salwar-kameez-with-sequin-cutdana-detailing): Pick an elegant pink georgette salwar kameez with sequin and cutdana work for festive gatherings, sangeet evenings and daytime celebrations. Shop online.
+  Updated: 2026-12-08T06:36:03Z
   Vendor: Roopkalasarees
   Product Type: Salwar Kameez
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0642/0647/1245/files/IMG_7806.jpg?v=1755602838
   Price: ₹30,690.00 INR
-- [Pink Raw Silk Salwar Kameez with Zardosi & Stone Embroidery](https://roopkalasarees.com/products/pink-raw-silk-salwar-kameez-with-zardosi-stone-embroidery): Crafted in luxurious raw silk and silk, this pink salwar kameez set is a celebration of timeless artistry. Intricately detailed with cutdana, tikki, zardosi, and stone embellishments, alongside subtle printed accents, it strikes the perfect balance between grandeur and grace. The soft pink palette lends it a romantic charm, while the rich craftsmanship makes it an heirloom-worthy ensemble.
-  Updated: 2026-11-25T02:38:20Z
+- [Pink Raw Silk Salwar Kameez Online | Roopkala Heritage](https://roopkalasarees.com/products/pink-raw-silk-salwar-kameez-with-zardosi-stone-embroidery): Explore a pink raw silk salwar kameez with zardosi, cutdana, tikki and stone work in a soft pink palette. Suited to weddings and engagement evenings. Shop now.
+  Updated: 2026-12-08T06:32:41Z
   Vendor: Roopkalasarees
   Product Type: Salwar Kameez
   Availability: Available
@@ -268,8 +268,8 @@ Roopkala Heritage sells premium fabrics (Banarasi silk, pure silk, tussar silk, 
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0642/0647/1245/files/1J8A0337.jpg?v=1762175059
     Price: ₹21,450.00 INR
-- [Lime Raw Silk Suit Set with Abla Work & Organza Dupatta](https://roopkalasarees.com/products/lime-raw-silk-suit-set-with-organza-dupatta-abla-work): Shop this elegant Lime Raw Silk Suit Set with intricate Abla work and a soft Organza dupatta. Perfect for festive and wedding occasions. Order now!
-  Updated: 2026-11-23T03:38:05Z
+- [Lime Raw Silk Suit Set for Women | Roopkala Heritage](https://roopkalasarees.com/products/lime-raw-silk-suit-set-with-organza-dupatta-abla-work): Brighten haldi and mehendi in a lime raw silk suit set with abla, moti, sequin and tikki work and an organza dupatta. Festive daytime style. Shop online.
+  Updated: 2026-12-08T06:31:46Z
   Vendor: Roopkalasarees
   Product Type: Salwar Kameez
   Availability: Available
@@ -452,8 +452,8 @@ Roopkala Heritage sells premium fabrics (Banarasi silk, pure silk, tussar silk, 
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0642/0647/1245/files/1J8A0370.jpg?v=1762263813
     Price: ₹18,240.00 INR
-- [Buy Beige Chinon Suit Set Online – Kundan Moti Sequins Work](https://roopkalasarees.com/products/beige-chinnon-suit-set-with-kundan-moti-sequins-work): Shop this elegant beige chiffon suit set featuring intricate kundan, moti and sequin work—ideal for festive events and weddings. Available online at the best price.
-  Updated: 2026-11-23T03:38:09Z
+- [Beige Chinnon Suit Set for Women | Roopkala Heritage](https://roopkalasarees.com/products/beige-chinnon-suit-set-with-kundan-moti-sequins-work): Discover a beige chinnon suit set with kundan, moti, sequin and cutdana work in a soft, fluid fabric. Ideal for evening parties and family celebrations.
+  Updated: 2026-12-08T06:30:26Z
   Vendor: Roopkalasarees
   Product Type: Salwar Kameez
   Availability: Available
@@ -488,8 +488,8 @@ Roopkala Heritage sells premium fabrics (Banarasi silk, pure silk, tussar silk, 
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0642/0647/1245/files/1J8A0885.jpg?v=1763382234
     Price: ₹18,450.00 INR
-- [Buy Pure Green Banarasi Silk Suit Set with Mirror, Stone & Zari Work](https://roopkalasarees.com/products/green-banarasi-silk-suit-set-with-mirror-stone-zari-work): This pure green Banarasi silk suit set features luxurious mirror, stone and zari work on the kurta and dupatta, a royal choice for weddings, grand receptions and festive celebrations.
-  Updated: 2026-11-23T03:38:10Z
+- [Green Banarasi Silk Suit Set Online | Roopkala Heritage](https://roopkalasarees.com/products/green-banarasi-silk-suit-set-with-mirror-stone-zari-work): Wear a green Banarasi silk suit set with mirror, stone and zari work and a regal drape. Made for grand receptions and festive events. Shop online today.
+  Updated: 2026-12-08T06:29:09Z
   Vendor: Roopkalasarees
   Product Type: Salwar Kameez
   Availability: Available
@@ -506,8 +506,8 @@ Roopkala Heritage sells premium fabrics (Banarasi silk, pure silk, tussar silk, 
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0642/0647/1245/files/1J8A1161.jpg?v=1762264323
     Price: ₹15,700.00 INR
-- [Buy Rust Dola Silk Salwar Suit with Zardosi & Heavy Work](https://roopkalasarees.com/products/rust-dola-silk-suit-set-with-moti-thread-work-zardosi): Pure rust-colour dola silk suit set featuring luxurious moti, intricate thread work & rich zardosi embroidery. Ideal for weddings, festive occasions & grand gatherings.
-  Updated: 2026-11-24T04:22:52Z
+- [Rust Dola Silk Suit Set for Women | Roopkala Heritage](https://roopkalasarees.com/products/rust-dola-silk-suit-set-with-moti-thread-work-zardosi): Choose a rust Dola silk suit set with moti, thread work, stone and zardosi embroidery. Rich for festive evenings and formal family celebrations. Shop now.
+  Updated: 2026-12-08T06:28:19Z
   Vendor: Roopkalasarees
   Product Type: Salwar Kameez
   Availability: Available
@@ -524,8 +524,8 @@ Roopkala Heritage sells premium fabrics (Banarasi silk, pure silk, tussar silk, 
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0642/0647/1245/files/1J8A0791.jpg?v=1762264491
     Price: ₹20,480.00 INR
-- [Buy Pure Pink Crepe Salwar Suit Set with Multi-Color Dupatta](https://roopkalasarees.com/products/pink-crepe-suit-set-with-multi-color-dupatta-hand-work): Buy this pure pink crepe suit set featuring a multi-color dupatta with intricate hand work. A gorgeous designer outfit for weddings, festivities & special occasions.
-  Updated: 2026-11-24T04:22:53Z
+- [Pink Crepe Suit Set for Women | Roopkala Heritage](https://roopkalasarees.com/products/pink-crepe-suit-set-with-multi-color-dupatta-hand-work): Pair a pink crepe suit set with a multicolour dupatta in moti, thread, pearl and stone work. Lovely for festive gatherings and daytime events. Shop online.
+  Updated: 2026-12-08T06:27:25Z
   Vendor: Roopkalasarees
   Product Type: Salwar Kameez
   Availability: Available
@@ -851,8 +851,8 @@ Roopkala Heritage sells premium fabrics (Banarasi silk, pure silk, tussar silk, 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0642/0647/1245/files/Rust_Orange_Banarasi_Silk_Suit_Set.jpg?v=1773399149
   Price: ₹11,700.00 INR
-- [Beige Georgette Outfit with Sequins, Pearls & Stone Work](https://roopkalasarees.com/products/beige-georgette-outfit-with-sequins-pearls-stone-work): This beige georgette outfit features delicate sequins, pearl and stone embellishments that add graceful sparkle without overwhelming the silhouette. Lightweight and fluid, it is ideal for cocktail evenings, receptions and elegant celebrations.
-  Updated: 2026-11-25T02:38:22Z
+- [Beige Georgette Outfit for Women | Roopkala Heritage](https://roopkalasarees.com/products/beige-georgette-outfit-with-sequins-pearls-stone-work): Shine softly in a beige georgette outfit with sequins, cutdana, pearls and stone work. Lightweight and fluid for cocktail evenings and receptions. Shop online.
+  Updated: 2026-12-08T06:26:28Z
   Vendor: Roopkalasarees
   Product Type: Salwar Kameez
   Availability: Available
@@ -872,8 +872,8 @@ Roopkala Heritage sells premium fabrics (Banarasi silk, pure silk, tussar silk, 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0642/0647/1245/files/Peach_Net_Organza_Salwar_Suit.jpg?v=1773398116
   Price: ₹18,880.00 INR
-- [Purple Banarasi Silk Outfit with Zardosi & Pearl Work](https://roopkalasarees.com/products/purple-banarasi-silk-outfit-with-zardosi-pearl-work): This purple Banarasi silk outfit is enhanced with sequins, weaving, cutdana, pearls and zardosi work. Rich in craftsmanship, it is perfect for weddings and grand festive celebrations.
-  Updated: 2026-11-25T02:38:21Z
+- [Purple Banarasi Silk Outfit for Women | Roopkala Heritage](https://roopkalasarees.com/products/purple-banarasi-silk-outfit-with-zardosi-pearl-work): Dress for weddings and grand festive events in a purple Banarasi silk outfit with zardosi, pearl, cutdana and sequin work and a Banarasi dupatta. Shop online.
+  Updated: 2026-12-08T06:25:34Z
   Vendor: Roopkalasarees
   Product Type: Salwar Kameez
   Availability: Available
@@ -893,8 +893,8 @@ Roopkala Heritage sells premium fabrics (Banarasi silk, pure silk, tussar silk, 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0642/0647/1245/files/Green_Raw_Silk_Net.jpg?v=1773390558
   Price: ₹22,520.00 INR
-- [Gold Net & Velvet Outfit with Sequins & Stone Work](https://roopkalasarees.com/products/gold-net-velvet-outfit-with-sequins-stone-work): This luxurious gold outfit combines net, velvet and silk with elegant sequins and stone embellishments. Ideal for receptions and evening functions, it offers a rich, statement look.
-  Updated: 2026-11-25T02:38:21Z
+- [Gold Net Velvet Outfit for Women | Roopkala Heritage](https://roopkalasarees.com/products/gold-net-velvet-outfit-with-sequins-stone-work): Discover a gold net velvet outfit with sequins and stone work for festive evenings. Check the fabric, set details and available sizes, then shop online today.
+  Updated: 2026-12-08T06:24:40Z
   Vendor: Roopkalasarees
   Product Type: Salwar Kameez
   Availability: Available
@@ -907,22 +907,22 @@ Roopkala Heritage sells premium fabrics (Banarasi silk, pure silk, tussar silk, 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0642/0647/1245/files/Yellow_Organza_Salwar_Kameez.jpg?v=1773389863
   Price: ₹12,790.00 INR
-- [Green Satin Silk Outfit with Bandhej & Zari Work](https://roopkalasarees.com/products/green-satin-silk-outfit-with-bandhej-zari-work): This green satin silk outfit showcases traditional bandhej patterns highlighted with sequins and zari work. A perfect blend of heritage and elegance for festive occasions.
-  Updated: 2026-11-25T02:38:19Z
+- [Green Satin Silk Bandhej Outfit Online | Roopkala Heritage](https://roopkalasarees.com/products/green-satin-silk-outfit-with-bandhej-zari-work): Celebrate in a green satin silk bandhej outfit with sequins, zari and a tissue dupatta. Heritage and elegance for festive wear and functions. Shop now.
+  Updated: 2026-12-08T06:23:44Z
   Vendor: Roopkalasarees
   Product Type: Salwar Kameez
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0642/0647/1245/files/00000164.jpg?v=1771317009
   Price: ₹14,570.00 INR
-- [Lilac Net & Satin Silk Outfit with Pearl Work](https://roopkalasarees.com/products/lilac-net-satin-silk-outfit-with-pearl-work): A soft lilac outfit crafted using net and satin silk, adorned with sequins, cutdana and pearls. Subtle and elegant, it is ideal for engagements and evening events.
-  Updated: 2026-11-25T02:38:23Z
+- [Lilac Net Satin Silk Outfit for Women | Roopkala Heritage](https://roopkalasarees.com/products/lilac-net-satin-silk-outfit-with-pearl-work): Explore a lilac net satin silk outfit with elegant pearl work, styled for festive celebrations. See the fabric, work and size details, then shop online.
+  Updated: 2026-12-08T06:22:53Z
   Vendor: Roopkalasarees
   Product Type: Salwar Kameez
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0642/0647/1245/files/00000076.jpg?v=1771322532
   Price: ₹17,160.00 INR
-- [Beige Net & Satin Silk Outfit with Pearl Work](https://roopkalasarees.com/products/beige-net-satin-silk-outfit-with-pearl-work): This beige outfit combines net and satin silk with refined sequins, cutdana and pearl embellishments. Designed for cocktail parties and receptions, it offers understated luxury.
-  Updated: 2026-11-25T02:38:23Z
+- [Beige Net Satin Silk Outfit for Women | Roopkala Heritage](https://roopkalasarees.com/products/beige-net-satin-silk-outfit-with-pearl-work): Go understated in a beige net satin silk outfit with sequins, cutdana and pearl work. A refined look for cocktail parties and receptions. Shop online.
+  Updated: 2026-12-08T06:21:51Z
   Vendor: Roopkalasarees
   Product Type: Salwar Kameez
   Availability: Available
@@ -1282,8 +1282,8 @@ Roopkala Heritage sells premium fabrics (Banarasi silk, pure silk, tussar silk, 
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0642/0647/1245/files/1J8A4784.jpg?v=1772608073
     Price: ₹4,150.00 INR
-- [Red Chinnon Kurta Set with French Knots & Resham](https://roopkalasarees.com/products/red-chinnon-kurta-set-with-french-knots-resham): This red chinnon kurta set boasts beautiful French knots, sequins, resham, and zari work. The intricate embroidery and rich red color make it perfect for grand occasions.
-  Updated: 2026-11-22T04:08:52Z
+- [Red Chinnon Kurta Set for Women | Roopkala Heritage](https://roopkalasarees.com/products/red-chinnon-kurta-set-with-french-knots-resham): Make a statement in a red chinnon kurta set with French knots, sequins, resham, pearls and zari. Made for weddings and evening receptions. Shop online today.
+  Updated: 2026-12-08T06:20:43Z
   Vendor: Roopkalasarees
   Product Type: Kurta Sets
   Availability: Available
@@ -1304,8 +1304,8 @@ Roopkala Heritage sells premium fabrics (Banarasi silk, pure silk, tussar silk, 
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0642/0647/1245/files/1J8A4298.jpg?v=1772609332
     Price: ₹6,100.00 INR
-- [Chinnon Cream Kurta Set with Sequins & Pearls](https://roopkalasarees.com/products/chinnon-cream-kurta-set-with-sequins-pearls): This cream chinnon kurta is delicately embellished with sequins, French knots, pearls, and zari, making it perfect for elegant evening events.
-  Updated: 2026-11-22T04:08:50Z
+- [Cream Chinnon Kurta Set for Women | Roopkala Heritage](https://roopkalasarees.com/products/chinnon-cream-kurta-set-with-sequins-pearls): Choose a cream chinnon kurta set with sequins, French knots, pearls and zari. A soft, elegant option for evening events and festive occasions. Shop now.
+  Updated: 2026-12-08T06:19:48Z
   Vendor: Roopkalasarees
   Product Type: Kurta Sets
   Availability: Available
@@ -1407,119 +1407,119 @@ Roopkala Heritage sells premium fabrics (Banarasi silk, pure silk, tussar silk, 
   Image: https://cdn.shopify.com/s/files/1/0642/0647/1245/files/1J8A1515.jpg?v=1780739883
   Price: ₹28,640.00 INR
 - [Buy Beige Printed Georgette Saree for Women | Roopkala Heritage](https://roopkalasarees.com/products/beige-printed-georgette-saree-with-unstitched-blouse): Shop a beige printed georgette saree with unstitched blouse. Soft, light and easy to style for festive days. Roopkala Heritage, Mumbai. Order now!
-  Updated: 2026-11-26T11:21:39Z
+  Updated: 2026-12-13T23:42:41Z
   Vendor: Roopkalasarees
   Product Type: Sarees
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0642/0647/1245/files/1J8A1032_bc5a866e-cc69-4ecc-b57e-d604cdc4630e.jpg?v=1782378849
   Price: ₹29,820.00 INR
 - [Buy Black and Grey Shaded Georgette Saree | Roopkala Heritage](https://roopkalasarees.com/products/black-and-grey-shaded-georgette-saree-with-unstitched-blouse): Buy a black and grey shaded georgette saree with unstitched blouse. Modern, light and great for evening events. Roopkala Heritage, Mumbai. Shop now!
-  Updated: 2026-11-26T11:20:38Z
+  Updated: 2026-12-12T23:57:56Z
   Vendor: Roopkalasarees
   Product Type: Sarees
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0642/0647/1245/files/1J8A1063_6e5747c9-87ce-405d-869e-cf1790389885.jpg?v=1782379081
   Price: ₹32,690.00 INR
 - [Buy Light Blue Embellished Georgette Saree | Roopkala Heritage](https://roopkalasarees.com/products/light-blue-embellished-georgette-saree-with-unstitched-blouse): Shop a light blue georgette saree with rich embellishment and unstitched blouse. Light and flowy for parties. Roopkala Heritage, Mumbai. Order now!
-  Updated: 2026-11-26T11:19:44Z
+  Updated: 2026-12-12T23:57:54Z
   Vendor: Roopkalasarees
   Product Type: Sarees
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0642/0647/1245/files/1J8A0966_b0bd4075-cdbd-461a-aae2-1302d2d7599e.jpg?v=1782378336
   Price: ₹28,140.00 INR
 - [Buy Indigo Blue Printed Tussar Silk Saree | Roopkala Heritage](https://roopkalasarees.com/products/indigo-blue-printed-tussar-silk-saree-with-unstitched-blouse): Buy an indigo blue printed tussar silk saree with unstitched blouse. A classic pick for festive days. Roopkala Heritage, Mumbai. Shop yours today!
-  Updated: 2026-11-26T11:18:34Z
+  Updated: 2026-12-11T00:55:04Z
   Vendor: Roopkalasarees
   Product Type: Sarees
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0642/0647/1245/files/1J8A0953_dfc79ed6-2499-4667-90be-5ec996fc6cb6.jpg?v=1782378181
   Price: ₹25,110.00 INR
 - [Buy Bottle Green Crepe Saree Stitched Blouse | Roopkala Heritage](https://roopkalasarees.com/products/bottle-green-embellished-crepe-saree-with-stitched-blouse): Shop an embellished bottle green crepe saree with a stitched blouse. Ready to wear for weddings and parties. Roopkala Heritage, Mumbai. Order now!
-  Updated: 2026-11-26T11:17:29Z
+  Updated: 2026-12-11T00:55:03Z
   Vendor: Roopkalasarees
   Product Type: Sarees
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0642/0647/1245/files/1J8A0876_43b12bd4-7cb5-4c9d-ab54-b038af06a9bd.jpg?v=1782378069
   Price: ₹25,870.00 INR
-- [Green Raw Silk Suit Set with Abla, Zardosi & Hand Embellished Work](https://roopkalasarees.com/products/green-raw-silk-suit-set-with-abla-zardosi-hand-embellished-work): Make a grand statement with this luxurious Green Raw Silk Suit Set from the Roopkala Heritage collection. Crafted from rich Raw Silk for the kameez and salwar, and paired with an elegant Silk dupatta, this ensemble offers a regal texture, structured drape, and timeless sophistication. The kameez is lavishly adorned with an exquisite blend of Abla work, shimmering Sequins, fine Cutdana, delicate Pearls, intricate Printed detailing, brilliant Stones, rich Zari embroidery, and traditional Zardosi craftsmanship. Available in size L, this suit set beautifully showcases the artistry of Indian handwork while exuding refined elegance. Perfect for weddings, festive celebrations, receptions, and special occasions, it is designed for those who appreciate heritage craftsmanship and statement-making style.
-  Updated: 2026-10-16T17:17:24Z
+- [Green Raw Silk Suit Set for Women | Roopkala Heritage](https://roopkalasarees.com/products/green-raw-silk-suit-set-with-abla-zardosi-hand-embellished-work): Wear a green raw silk suit set with abla, zardosi, cutdana and pearl work, plus a silk dupatta. A regal pick for weddings and receptions. Shop online.
+  Updated: 2026-12-11T00:55:02Z
   Vendor: Roopkalasarees
   Product Type: Salwar Kameez
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0642/0647/1245/files/1J8A0713_34c9ff93-6d6d-4ce1-bc7e-2dedf9bae7cc.jpg?v=1781952864
   Price: ₹18,230.00 INR
 - [Buy Green Draped Saree with Dola Silk Blouse | Roopkala Heritage](https://roopkalasarees.com/products/green-sareee): Buy a green draped crepe saree with a stitched dola silk blouse and cutdana, pearl work. Great for weddings. Roopkala Heritage, Mumbai. Shop now!
-  Updated: 2026-11-26T11:16:18Z
+  Updated: 2026-12-11T00:55:03Z
   Vendor: Roopkalasarees
   Product Type: Sarees
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0642/0647/1245/files/1J8A0746_c3925210-5b0a-49e3-b839-e902a137bbed.jpg?v=1781953015
   Price: ₹31,269.00 INR
 - [Bronze Gold Tissue Suit Set with Cutdana, Zari & Zardosi Work](https://roopkalasarees.com/products/bronze-gold-tissue-suit-set-with-cutdana-zari-zardosi-work): Make a regal statement with this exquisite Bronze Gold Tissue Suit Set from the Roopkala Heritage collection. Crafted from shimmering Tissue fabric for the kameez and bottom, and complemented by a luxurious Silk dupatta, this ensemble offers a rich texture, graceful structure, and festive elegance. The kameez is intricately adorned with fine Cutdana work, rich Zari embroidery, and traditional Zardosi detailing, creating a masterpiece of artisanal craftsmanship and timeless sophistication. Available in size M, this suit set beautifully blends heritage-inspired embellishments with contemporary refinement, making it an exceptional choice for weddings, receptions, festive celebrations, and grand occasions.
-  Updated: 2026-08-28T18:39:05Z
+  Updated: 2026-12-12T23:57:52Z
   Vendor: Roopkalasarees
   Product Type: Salwar Kameez
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0642/0647/1245/files/1J8A0593_04bd003a-1d36-4a7d-9a99-5f214555913b.jpg?v=1781948895
   Price: ₹18,240.00 INR
 - [Green Raw Silk Suit Set with Sequins, Pearls & Zardosi Work](https://roopkalasarees.com/products/green-raw-silk-suit-set-with-sequins-pearls-zardosi-work): Embrace regal elegance with this exquisite Green Raw Silk Suit Set from the Roopkala Heritage collection. Crafted from luxurious Raw Silk for the kameez, paired with a soft Crepe bottom and an elegant Silk dupatta, this ensemble offers a rich texture, graceful drape, and timeless sophistication. The kameez is beautifully adorned with shimmering Sequins, intricate Cutdana work, delicate Pearls, and traditional Zardosi embroidery, creating a refined blend of festive glamour and artisanal craftsmanship. Available in size L, this suit set perfectly balances heritage detailing with contemporary elegance, making it an exceptional choice for weddings, festive celebrations, receptions, and special occasions that call for a statement look.
-  Updated: 2026-08-28T18:39:05Z
+  Updated: 2026-12-12T23:57:53Z
   Vendor: Roopkalasarees
   Product Type: Salwar Kameez
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0642/0647/1245/files/1J8A0607_1e6d3eff-a3bb-465a-8dc8-6934b25edff5.jpg?v=1781950078
   Price: ₹24,670.00 INR
 - [Buy Black Draped Saree with Kundan Blouse | Roopkala Heritage](https://roopkalasarees.com/products/black-draped-saree-with-intricate-kundan-blouse): Shop a black pre-draped saree with an intricate kundan blouse. Easy to wear, ideal for parties and receptions. Roopkala Heritage, Mumbai. Order now!
-  Updated: 2026-11-26T11:15:09Z
+  Updated: 2026-12-11T00:55:01Z
   Vendor: Roopkalasarees
   Product Type: Sarees
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0642/0647/1245/files/1J8A0665_0418e4ae-9b00-4a49-98e2-264bfe401503.jpg?v=1781952270
   Price: ₹12,900.00 INR
 - [Sea Green Tissue Suit Set with Sequins, Cutdana & Zari Work](https://roopkalasarees.com/products/sea-green-tissue-suit-set-with-sequins-cutdana-zari-work): Step into graceful elegance with this stunning Sea Green Tissue Suit Set from the Roopkala Heritage collection. Crafted from luminous Tissue fabric for the kameez and salwar, and paired with a delicate Net dupatta, this ensemble offers a beautiful balance of structure, lightness, and sophistication. The kameez is intricately embellished with shimmering Sequins, fine Cutdana work, and rich Zari embroidery, creating a refined festive look with timeless appeal. Available in size M, this suit set effortlessly blends traditional craftsmanship with contemporary elegance, making it an ideal choice for festive celebrations, engagement functions, family gatherings, and special occasions where subtle glamour takes centre stage.
-  Updated: 2026-10-16T17:17:24Z
+  Updated: 2026-12-12T23:57:54Z
   Vendor: Roopkalasarees
   Product Type: Salwar Kameez
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0642/0647/1245/files/1J8A0675_59a1381b-9747-443d-b489-f47ab1d5fb1e.jpg?v=1781952604
   Price: ₹13,670.00 INR
 - [Peach Tissue Organza Suit Set Online | Roopkala Heritage](https://roopkalasarees.com/products/peach-tissue-organza-suit-set-with-sequins-stone-zari-work): Explore anarkali peach tissue organza suit set for women at Roopkala Heritage, Mumbai. Free delivery, worldwide shipping, easy exchanges. Shop now!
-  Updated: 2026-11-20T08:09:43Z
+  Updated: 2026-12-11T00:55:00Z
   Vendor: Roopkalasarees
   Product Type: Salwar Kameez
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0642/0647/1245/files/1J8A0531_f7cde480-d854-4794-a570-1573d441cd7d.jpg?v=1781947327
   Price: ₹14,020.00 INR
 - [Ivory Dola Silk Suit Set with Thread Work, Swarovski & Zari Work](https://roopkalasarees.com/products/ivory-dola-silk-suit-set-with-thread-work-swarovski-zari-work): Embrace timeless elegance with this exquisite Ivory Dola Silk Suit Set from the Roopkala Heritage collection. Crafted from luxurious Dola Silk for the kameez and dupatta, paired with a smooth Satin Silk bottom, this ensemble offers a graceful drape, subtle sheen, and refined sophistication. The kameez is beautifully embellished with intricate Thread Work, sparkling Swarovski accents, and rich Zari embroidery, creating a harmonious blend of traditional craftsmanship and contemporary elegance. Available in size XL, this suit set is a perfect choice for festive celebrations, engagement ceremonies, family gatherings, and special occasions where understated luxury leaves a lasting impression.
-  Updated: 2026-10-16T17:17:24Z
+  Updated: 2026-12-11T00:55:00Z
   Vendor: Roopkalasarees
   Product Type: Salwar Kameez
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0642/0647/1245/files/1J8A0417_f7baf3f9-11e6-4a37-8399-38e6b04a3b15.jpg?v=1781945317
   Price: ₹13,670.00 INR
 - [Red Crepe Suit Set with Sequins, Thread Work & Zari Embroidery](https://roopkalasarees.com/products/red-crepe-suit-set-with-sequins-thread-work-zari-embroidery): Make a striking statement with this elegant Red Suit Set from the Roopkala Heritage collection. The kameez is crafted from soft and flowing Crepe fabric, paired with a graceful Georgette salwar and a delicate Net dupatta, all beautifully coordinated in a rich red hue. The kameez is exquisitely embellished with a luxurious blend of Sequins, Thread Work, Resham embroidery, brilliant Stones, and intricate Zari detailing, creating a look that is both timeless and festive. Available in size XL, this ensemble perfectly combines refined craftsmanship with graceful silhouettes, making it an ideal choice for weddings, festive celebrations, receptions, and special occasions where elegance takes centre stage.
-  Updated: 2026-08-28T18:39:07Z
+  Updated: 2026-12-11T00:54:58Z
   Vendor: Roopkalasarees
   Product Type: Salwar Kameez
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0642/0647/1245/files/1J8A0398_350fd096-c17a-4eff-8b11-16c4e23d10d3.jpg?v=1781937671
   Price: ₹13,350.00 INR
 - [Gold Net Suit Set with Sequins & Cutdana Work](https://roopkalasarees.com/products/gold-net-suit-set-with-sequins-cutdana-work): Radiate elegance with this stunning Gold Suit Set from the Roopkala Heritage collection. The kameez is crafted from delicate Net fabric, paired with a soft Crepe salwar and a flowing Crepe dupatta, creating a beautifully balanced ensemble with graceful movement and sophistication. The kameez is intricately embellished with shimmering Sequins and fine Cutdana work, adding a touch of festive sparkle and refined glamour. Available in size XL, this suit set effortlessly combines contemporary charm with timeless craftsmanship, making it an ideal choice for festive celebrations, wedding functions, receptions, and elegant evening occasions.
-  Updated: 2026-08-28T18:39:07Z
+  Updated: 2026-12-11T00:54:59Z
   Vendor: Roopkalasarees
   Product Type: Salwar Kameez
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0642/0647/1245/files/1J8A0453_71caad92-b2f6-41bc-8f00-8b3f0766be22.jpg?v=1781946001
   Price: ₹13,350.00 INR
 - [Embroidered Beige Tissue Suit Set | Roopkala Heritage](https://roopkalasarees.com/products/beige-tissue-suit-set-with-sequins-thread-work-swarovski-zari-work): Shop this beige tissue salwar suit set with sequins & zari embroidery. Easy 72-hour exchange, Mumbai delivery & worldwide shipping. Book a video call now.
-  Updated: 2026-11-25T10:43:45Z
+  Updated: 2026-12-11T00:55:01Z
   Vendor: Roopkalasarees
   Product Type: Salwar Kameez
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0642/0647/1245/files/1J8A0492_08a88494-c876-4878-bc2d-c47e44af7434.jpg?v=1781946275
   Price: ₹8,420.00 INR
 - [Buy Navy Blue Satin Silk Suit Set | Roopkala Heritage](https://roopkalasarees.com/products/navy-blue-satin-silk-suit-set-with-thread-work-resham-stone-embellishments): Looking for a navy blue party wear suit? This satin silk set blends sequins, cutdana & zari for evening celebrations. Easy exchange. Shop now.
-  Updated: 2026-11-25T10:45:23Z
+  Updated: 2026-12-11T00:55:02Z
   Vendor: Roopkalasarees
   Product Type: Salwar Kameez
   Availability: Available
@@ -1539,6 +1539,13 @@ Roopkala Heritage sells premium fabrics (Banarasi silk, pure silk, tussar silk, 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0642/0647/1245/files/1J8A7787.jpg?v=1784977163
   Price: ₹35,110.00 INR
+- [Purple Organza Saree with Unstitched Blouse](https://roopkalasarees.com/products/purple-organza-saree-with-unstitched-blouse): The charm of deep purple is beautifully expressed through this Organza saree, offering a soft silhouette with a delicate translucent finish. Fine Resham embroidery adds graceful detailing to the fabric, creating a balanced look where the richness of the colour meets understated craftsmanship. Designed for elegant celebrations, this saree carries a refined appeal that transitions effortlessly from festive gatherings to special occasions.Fabric: OrganzaColour: PurpleWork: ReshamBlouse: UnstitchedOccasion: Festive celebrations, evening gatherings, receptions, cultural eventsStyle Note: Pair with pearl accessories or antique gold jewellery to complement the rich purple toneHighlight: Sheer Organza texture highlighted with delicate Resham work, creating a graceful statement in a classic festive colour palette
+  Updated: 2026-12-11T11:34:36Z
+  Vendor: Roopkalasarees
+  Product Type: Sarees
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0642/0647/1245/files/1J8A8613.jpg?v=1785234323
+  Price: ₹18,460.00 INR
 - [Buy Light Blue Organza Saree for Women | Roopkala Heritage](https://roopkalasarees.com/products/light-blue-organza-saree-with-unstitched-blouse): Shop a light blue organza saree with unstitched blouse. Fresh, airy and lovely for day events and festive days. Roopkala Heritage, Mumbai. Order now!
   Updated: 2026-11-26T11:10:16Z
   Vendor: Roopkalasarees
@@ -1773,7 +1780,7 @@ Roopkala Heritage sells premium fabrics (Banarasi silk, pure silk, tussar silk, 
   Updated: 2026-09-07T06:27:24Z
   Total Products: 150
 - [Bridal Lehenga](https://roopkalasarees.com/collections/bridal-lehenga): Shop designer bridal lehengas online at Roopkala Heritage, Mumbai. Find luxurious wedding lehengas for brides with premium fabrics & pan-India delivery.
-  Updated: 2026-12-03T12:13:13Z
+  Updated: 2026-12-13T12:10:58Z
   Total Products: 20
 - [Moonlit Herilooms](https://roopkalasarees.com/collections/moonlit): Shop the Moonlit Collection - elegant sarees and ethnic outfits in serene tones and luminous fabrics. Perfect for festive evenings and graceful celebrations
   Updated: 2026-08-11T05:48:09Z
@@ -1782,7 +1789,7 @@ Roopkala Heritage sells premium fabrics (Banarasi silk, pure silk, tussar silk, 
   Updated: 2026-11-06T07:29:23Z
   Total Products: 166
 - [Lehengas](https://roopkalasarees.com/collections/lehengas): Shop modern designer lehengas online at Roopkala Heritage, Mumbai. Find party wear, reception & ready-to-wear lehengas with worldwide shipping  & easy exchanges.
-  Updated: 2026-12-03T12:13:13Z
+  Updated: 2026-12-13T12:10:58Z
   Total Products: 47
 - [Unstitched](https://roopkalasarees.com/collections/unstiched): Explore Roopkala’s premium unstitched fabric collection—perfect for custom tailoring. Choose from vibrant colors and patterns. Free Shipping & COD available!
   Updated: 2026-07-11T07:57:27Z
@@ -1791,7 +1798,7 @@ Roopkala Heritage sells premium fabrics (Banarasi silk, pure silk, tussar silk, 
   Updated: 2026-11-28T06:32:20Z
   Total Products: 237
 - [New Arrivals](https://roopkalasarees.com/collections/new-arrivals): Discover the latest sarees, suits & ethnic wear in Roopkala’s New Arrivals. Fresh styles added regularly to keep your wardrobe trendy & elegant.
-  Updated: 2026-12-03T12:13:13Z
+  Updated: 2026-12-13T12:10:58Z
   Total Products: 485
 - [Bestsellers](https://roopkalasarees.com/collections/bestsellers): Shop Roopkala’s bestselling sarees, lehengas & suits—customer favorites known for quality and style. Grab your top picks today with Free Shipping & COD!
   Updated: 2026-12-03T12:13:13Z
@@ -1803,8 +1810,8 @@ Roopkala Heritage sells premium fabrics (Banarasi silk, pure silk, tussar silk, 
   Updated: 2026-09-02T14:11:28Z
   Total Products: 101
 - [all-products](https://roopkalasarees.com/collections/all): Browse Roopkala Heritage's complete collection of sarees, suits, lehengas & more. Find your perfect ethnic outfit for any occasion with Free Shipping & COD.
-  Updated: 2026-12-03T12:13:13Z
-  Total Products: 722
+  Updated: 2026-12-13T12:10:58Z
+  Total Products: 724
 - [Pre-Stitched Sarees](https://roopkalasarees.com/collections/pre-stiched-sarees): Find ready-to-wear sarees online at Roopkala Heritage. Shop pre-stitched sarees with pre-set pleats for quick, fuss-free draping. Order yours today.
   Updated: 2026-11-06T07:22:47Z
   Total Products: 21
@@ -1833,7 +1840,7 @@ Roopkala Heritage sells premium fabrics (Banarasi silk, pure silk, tussar silk, 
   Updated: 2026-11-06T07:25:26Z
   Total Products: 13
 - [Active Products](https://roopkalasarees.com/collections/active-products)
-  Updated: 2026-12-03T12:13:13Z
+  Updated: 2026-12-13T12:10:58Z
   Total Products: 313
 - [Gowns](https://roopkalasarees.com/collections/gowns): Find designer gowns for women online at Roopkala Heritage, Mumbai. Sequin, mirror & zari embellished styles for parties and weddings. Easy exchanges. Order now!
   Updated: 2026-11-20T08:35:49Z
@@ -1900,19 +1907,19 @@ Roopkala Heritage sells premium fabrics (Banarasi silk, pure silk, tussar silk, 
     Updated: 2026-10-03T11:52:57Z
     Author: Sakshi Jain
   - [5 Elegant Evening Lehengas That Move with You](https://roopkalasarees.com/blogs/article/5-elegant-evening-lehengas-that-move-with-you)
-    Updated: 2026-10-03T09:55:33Z
+    Updated: 2026-12-10T06:06:13Z
     Author: Sahil Kakade
   - [Modern Bride's Guide: Stunning Bridal & Party Wear Lehenga Designs](https://roopkalasarees.com/blogs/article/modern-brides-guide-stunning-bridal-party-wear-lehenga-designs)
-    Updated: 2025-07-31T11:56:46Z
+    Updated: 2026-12-10T06:00:11Z
     Author: Sahil Kakade
   - [Festive Outfit Ideas for Ganesh Chaturthi 2025](https://roopkalasarees.com/blogs/article/festive-outfit-ideas-for-ganesh-chaturthi-2025): <p><span>Ganesh Chaturthi isn’t just a festival, it’s a feeling. There’s this unspoken magic in the air: homes smell like incense, kitchens are busy with </span></p>
-    Updated: 2026-10-03T09:57:28Z
+    Updated: 2026-12-10T06:07:22Z
     Author: Sahil Kakade
   - [Rakshabandhan Outfit Ideas for Women 2025](https://roopkalasarees.com/blogs/article/rakshabandhan-outfit-ideas-for-women-2025): <p><span>Rakshabandhan is a rich blend of memories, joy, and that quiet sibling bond, which emerges through</span></p>
     Updated: 2026-10-03T10:06:15Z
     Author: Sahil Kakade
   - [How to Wear Saree Perfectly – Step-by-Step Draping Guide](https://roopkalasarees.com/blogs/article/how-to-wear-saree-step-by-step-guide): How to Wear Saree Perfectly – Step-by-Step Draping Guide
-    Updated: 2026-10-03T11:07:07Z
+    Updated: 2026-12-10T05:58:50Z
     Author: Sahil Kakade
   - [Navratri Saree Colours for 9 Days 2025 – Styling Guide for Each Day](https://roopkalasarees.com/blogs/article/navratri-saree-colours-for-9-days-2025-festive-styling-guide): Navratri Saree Colours for 9 Days 2025 – Styling Guide for Each Day
     Updated: 2026-10-03T10:06:38Z
@@ -1976,7 +1983,7 @@ Roopkala Heritage sells premium fabrics (Banarasi silk, pure silk, tussar silk, 
     Updated: 2026-10-03T11:32:12Z
     Author: Sakshi Jain
   - [What to Wear for Eid Celebrations This Year: Elegant Eid Outfit Ideas](https://roopkalasarees.com/blogs/article/what-to-wear-for-eid-celebrations-this-year): What to Wear for Eid Celebrations This Year: Elegant Eid Outfit Ideas
-    Updated: 2026-03-21T07:50:29Z
+    Updated: 2026-12-10T06:03:03Z
     Author: Sakshi Jain
   - [Premium Ethnic Wear for Women: 15 Stunning Styles](https://roopkalasarees.com/blogs/article/premium-ethnic-wear-for-women): Premium Ethnic Wear for Women: 15 Stunning Styles
     Updated: 2026-09-17T15:29:28Z
@@ -1998,6 +2005,9 @@ Roopkala Heritage sells premium fabrics (Banarasi silk, pure silk, tussar silk, 
     Author: Harshvardhan Motla
   - [Stunning Winter Wedding Outfit Ideas for Women](https://roopkalasarees.com/blogs/article/winter-wedding-outfit-ideas-for-women): Stunning Winter Wedding Outfit Ideas for Women
     Updated: 2026-11-17T07:02:32Z
+    Author: Harshvardhan Motla
+  - [Bridal Lehenga Designs: How to Choose the Perfect One](https://roopkalasarees.com/blogs/article/bridal-lehenga-designs-for-wedding): Bridal Lehenga Designs: How to Choose the Perfect One
+    Updated: 2026-12-09T08:29:34Z
     Author: Harshvardhan Motla
 - [News](https://roopkalasarees.com/blogs/news)
   - [Diwali Festive Fable : Unwrapping Our Fashion Collection!](https://roopkalasarees.com/blogs/news/diwali-festive-fable-unwrapping-our-fashion-collection)
@@ -2030,6 +2040,10 @@ Roopkala Heritage sells premium fabrics (Banarasi silk, pure silk, tussar silk, 
   Updated: 2026-11-05T07:55:42Z
 - [Thank you](https://roopkalasarees.com/pages/thank-you)
   Updated: 2026-05-23T06:29:39Z
+- [Roopkala Heritage Borivali | Sarees and Bridal Wear, Borivali West](https://roopkalasarees.com/pages/borivali): Roopkala Heritage is now open in Borivali West. Visit our store to explore sarees, lehengas, gowns, salwar kameez and bridal wear. Find us Address ...
+  Updated: 2026-12-10T19:48:31Z
+- [Roopkala Heritage Santacruz | Sarees and Bridal Wear, Santacruz West](https://roopkalasarees.com/pages/santacruz): Roopkala Heritage, founded in 1952, is a trusted name in bridal couture and occasion wear. Our Santacruz store offers curated collections and exper...
+  Updated: 2026-12-10T19:52:47Z
 
 ## Policies
 
