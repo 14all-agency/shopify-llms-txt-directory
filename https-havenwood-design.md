@@ -6,7 +6,7 @@
 - Timezone: America/New_York
 - Created At: 2026-07-20T07:48:41Z
 - Contact Email: floreshopejeffrey16071994@gmail.com
-- Updated At: 2026-12-07T00:16:17.197Z
+- Updated At: 2026-12-14T00:18:12.291Z
 
 ## Products
 
@@ -1734,6 +1734,15 @@
   - [Maximize Space with Rustic Floating Shelves: Innovative Ideas for Bathroom Over-the-Toilet Storage and Kitchen Spice Racks](https://havenwood.design/blogs/news/maximize-space-with-rustic-floating-shelves-innovative-ideas-for-bathroom-over-the-toilet-storage-and-kitchen-spice-racks): Maximize Space with Rustic Floating Shelves: Innovative Ideas for Bathroom Over-the-Toilet Storage and Kitchen Spice Racks
     Updated: 2026-12-07T00:10:58Z
     Author: Havenwood
+  - [Redesign Your Living Space: The Ultimate Guide to Utilizing LEDREM Floating Corner Shelves as Stylish Wall-Mounted Solutions](https://havenwood.design/blogs/news/redesign-your-living-space-the-ultimate-guide-to-utilizing-ledrem-floating-corner-shelves-as-stylish-wall-mounted-solutions): Redesign Your Living Space: The Ultimate Guide to Utilizing LEDREM Floating Corner Shelves as Stylish Wall-Mounted Solutions
+    Updated: 2026-12-08T00:21:47Z
+    Author: Havenwood
+  - [Maximize Every Inch: Innovative Uses for Havenwood™ Wood Wall Shelves in Compact Spaces with Rustic Charm](https://havenwood.design/blogs/news/maximize-every-inch-innovative-uses-for-havenwood™-wood-wall-shelves-in-compact-spaces-with-rustic-charm): Maximize Every Inch: Innovative Uses for Havenwood™ Wood Wall Shelves in Compact Spaces with Rustic Charm
+    Updated: 2026-12-09T00:50:47Z
+    Author: Havenwood
+  - [Revamp Your Home's Ambiance with Havenwood™ Stockholm Floating Shelves for Stylish Wood Wall Decor and Optimal Space Saving Solutions](https://havenwood.design/blogs/news/revamp-your-homes-ambiance-with-havenwood™-stockholm-floating-shelves-for-stylish-wood-wall-decor-and-optimal-space-saving-solutions): Revamp Your Home's Ambiance with Havenwood™ Stockholm Floating Shelves for Stylish Wood Wall Decor and Optimal Space Saving Solutions
+    Updated: 2026-12-14T00:09:54Z
+    Author: Havenwood
 
 ## Store Pages
 
@@ -1747,7 +1756,7 @@
 ## Policies
 
 - [Privacy Policy](https://havenwood.design/policies/privacy-policy)
-  Updated: 2026-10-31T11:28:29Z
+  Updated: 2026-12-08T10:12:35Z
 - [Shipping Policy](https://havenwood.design/policies/shipping-policy)
   Updated: 2026-09-16T05:24:47Z
 - [Refund Policy](https://havenwood.design/policies/refund-policy)
