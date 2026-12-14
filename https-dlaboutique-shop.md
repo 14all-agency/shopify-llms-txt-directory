@@ -6,93 +6,93 @@
 - Timezone: America/Los_Angeles
 - Created At: 2025-02-04T00:05:27Z
 - Contact Email: dlaboutiqueorders@gmail.com
-- Updated At: 2026-12-07T01:08:43.966Z
+- Updated At: 2026-12-14T01:10:34.210Z
 
 Welcome to D'LA BOUTIQUE 
 
 ## Products
 
 - [Womens Romantic Floral Smocked One Shoulder Jumpsuit: Pink](https://dlaboutique.shop/products/womens-romantic-floral-smocked-one-shoulder-jumpsuit-pink-1xl): Womens Product Details: Our Romantic Floral Smocked One Shoulder Jumpsuit Features: * Romantic Floral Fabric * Tie Waist * One Shoulder Measurements: Size Length Chest Waist Inseam 1XL 58" 18.5" 17.5" 27" The measurements in the chart above reflect the garment laying flat. For body measurements please visit our Size Guide. Model Stats: * Height: 5'10" * Bust: 34" * Waist: 24" * Hip: 35" * Wearing Size: S * Plus Model Height: 5'9" * Plus Model Bust: 36" * Plus Model Waist: 32" * Plus Model Hip: 44" * Plus Model Wearing Size: 1XL Material & Care: * 100% Polyester * Hand Wash Cold * Hang Dry
-  Updated: 2026-08-28T20:08:10Z
+  Updated: 2026-12-08T19:41:06Z
   Vendor: Hayden LA
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0681/2047/7891/files/dcd89150773b44846c975f0bbe873f8a4bfe30e7c331d803fa6043a74934c3ff_31378d78-9da5-4de7-ab37-dfa1512134f9.jpg?v=1782420652
   - [1XL](https://dlaboutique.shop/products/womens-romantic-floral-smocked-one-shoulder-jumpsuit-pink-1xl?variant=54041586401475)
     Availability: Available
-    Price: $62.00 USD
+    Price: $49.00 USD
   - [2XL](https://dlaboutique.shop/products/womens-romantic-floral-smocked-one-shoulder-jumpsuit-pink-1xl?variant=54041586434243)
     Availability: Available
-    Price: $62.00 USD
+    Price: $49.00 USD
   - [3XL](https://dlaboutique.shop/products/womens-romantic-floral-smocked-one-shoulder-jumpsuit-pink-1xl?variant=54041586467011)
     Availability: Available
-    Price: $62.00 USD
+    Price: $49.00 USD
 - [Smocked Waist Print Romper: GREEN](https://dlaboutique.shop/products/smocked-waist-print-romper-green-l): Smocked Waist Print Romper . / Designed in USA - Body Length: 31 1/2 in - Bust Width: 39 in - Sleeve Length: 10 1/2 in . / Model Sizes - Wearing Size S - Height 5' 9", Bust 32", Waist 25 1/2", Hips 36" . XS, S, M,L
-  Updated: 2026-08-28T20:08:10Z
+  Updated: 2026-12-08T19:42:03Z
   Vendor: THML
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0681/2047/7891/files/ff70cd665740c144ba14f8923bd34a46398ad8fdf7c79cf1e0aab0c0f7b3abd2.jpg?v=1782421652
   - [XS](https://dlaboutique.shop/products/smocked-waist-print-romper-green-l?variant=54040484479171)
     Availability: Available
-    Price: $78.20 USD
+    Price: $48.00 USD
   - [S](https://dlaboutique.shop/products/smocked-waist-print-romper-green-l?variant=54040484511939)
     Availability: Available
-    Price: $78.20 USD
+    Price: $48.00 USD
   - [M](https://dlaboutique.shop/products/smocked-waist-print-romper-green-l?variant=54040484544707)
     Availability: Available
-    Price: $78.20 USD
+    Price: $48.00 USD
   - [L](https://dlaboutique.shop/products/smocked-waist-print-romper-green-l?variant=54040484577475)
     Availability: Available
-    Price: $78.20 USD
+    Price: $48.00 USD
 - [Border Print Maxi Dress: White-Blue](https://dlaboutique.shop/products/border-print-maxi-dress-white-blue-s): Skies are blue | Border Print Maxi Dress Elegant and effortlessly feminine, this border print maxi dress features a beautiful blue floral print that brings a fresh, romantic feel to your wardrobe. Designed with a flowing maxi silhouette, it drapes gracefully for a flattering and comfortable fit. The border print detailing adds visual interest and a refined touch, enhancing the overall design with a hint of bohemian charm. Crafted from lightweight fabric, it’s perfect for warm-weather wear, whether you're heading to a brunch, vacation, or special daytime event. Style it with sandals or wedges for an easy yet polished look.
-  Updated: 2026-08-28T20:08:10Z
+  Updated: 2026-12-08T19:42:56Z
   Vendor: SKIES ARE BLUE
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0681/2047/7891/files/a67f320a3555668b84c0d0559b417b91ee27c1446ffc5bf13cd0f041b01aef1b.jpg?v=1782492232
   - [XS](https://dlaboutique.shop/products/border-print-maxi-dress-white-blue-s?variant=54040502894787)
     Availability: Available
-    Price: $69.50 USD
+    Price: $45.00 USD
   - [S](https://dlaboutique.shop/products/border-print-maxi-dress-white-blue-s?variant=54040502927555)
     Availability: Available
-    Price: $69.50 USD
+    Price: $45.00 USD
   - [M](https://dlaboutique.shop/products/border-print-maxi-dress-white-blue-s?variant=54040502960323)
     Availability: Available
-    Price: $69.50 USD
+    Price: $45.00 USD
   - [L](https://dlaboutique.shop/products/border-print-maxi-dress-white-blue-s?variant=54040502993091)
     Availability: Available
-    Price: $69.50 USD
+    Price: $45.00 USD
 - [PLUS SIZE CINCHED WAIST CARGO UTILITY JACKET: Natural / Plus Size](https://dlaboutique.shop/products/plus-size-cinched-waist-cargo-utility-jacket-natural-plus-size-2x): * PLUS SIZE * CURVY LINE * UTILITY JACKET * SOFT * SNAP BUTTONS * PATCHED CHEST POCKETS * DRAWSTRING AT THE WAIST * LONG SLEEVES * ROLL CUFF * STANDARD COLLAR * CUFF TABS * ZIPPER AND BUTTON CLOSURE REGULAR SIZE IS AVAILABLE
-  Updated: 2026-10-22T15:01:23Z
+  Updated: 2026-12-08T19:43:43Z
   Vendor: Be Cool
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0681/2047/7891/files/eae715f6f4da4e46a50951c68d76e0530d1f5ea5e53f3684e4c70a0b50f5fc4a.jpg?v=1782492769
   - [1XL](https://dlaboutique.shop/products/plus-size-cinched-waist-cargo-utility-jacket-natural-plus-size-2x?variant=54040504205507)
     Availability: Available
-    Price: $49.50 USD
+    Price: $25.00 USD
   - [3XL](https://dlaboutique.shop/products/plus-size-cinched-waist-cargo-utility-jacket-natural-plus-size-2x?variant=54040504238275)
     Availability: Available
-    Price: $49.50 USD
+    Price: $25.00 USD
   - [2XL](https://dlaboutique.shop/products/plus-size-cinched-waist-cargo-utility-jacket-natural-plus-size-2x?variant=54040504271043)
     Availability: Available
-    Price: $49.50 USD
+    Price: $25.00 USD
 - [STRIPED UTILITY STYLE SHIRT DRESS W WAIST TIE : Blue](https://dlaboutique.shop/products/striped-utility-style-shirt-dress-w-waist-tie-blue-l): * DRESS * BUTTON UP * UTILITY STYLE * COLLARED * SHORT SLEEVE * FRONT PATCH POCKETS * TIE AT WAIST * SIDE POCKETS * ROUNDED HEM * STRIPED * LINEN BLEND
-  Updated: 2026-08-28T20:08:11Z
+  Updated: 2026-12-08T19:44:41Z
   Vendor: Be Cool
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0681/2047/7891/files/3c5f4808337d57c87b3bfd3842544063020404fdefe266327086db9742381a47_044306f6-f964-4440-b48d-26248eb9c184.jpg?v=1782492795
   - [Small](https://dlaboutique.shop/products/striped-utility-style-shirt-dress-w-waist-tie-blue-l?variant=54040506761411)
     Availability: Available
-    Price: $53.00 USD
+    Price: $35.00 USD
   - [Medium](https://dlaboutique.shop/products/striped-utility-style-shirt-dress-w-waist-tie-blue-l?variant=54040506794179)
     Availability: Available
-    Price: $53.00 USD
+    Price: $35.00 USD
   - [Large](https://dlaboutique.shop/products/striped-utility-style-shirt-dress-w-waist-tie-blue-l?variant=54040506826947)
     Availability: Available
-    Price: $53.00 USD
+    Price: $35.00 USD
 - [CINCHED WAIST SAFARI CARGO UTILITY JACKET : Beige](https://dlaboutique.shop/products/cinched-waist-safari-cargo-utility-jacket-beige-l): * UTILITY * JACKET * SOFT * BUTTON * PATCHED CHEST POCKETS * DRAWSTRING AT THE WAIST * LONG SLEEVES * ROLL CUFF * STANDARD COLLAR * CUFF TAPS * ZIPPER AND BUTTON CLOSURE
   Updated: 2026-10-22T15:00:19Z
   Vendor: Be Cool
@@ -580,23 +580,23 @@ Welcome to D'LA BOUTIQUE
     Availability: Available
     Price: $80.00 USD
 - [Corduroy Reversible Button Down Jacket: OLIVE](https://dlaboutique.shop/products/corduroy-reversible-button-down-jacket-olive-185033-xl): FEATURES: - Front Pockets, Long Sleeve & Button Down Closure * 2- In 1 Jacket, The Reversible Part Has Pockets & Different Design * SIZE + FIT - Model is 5'9", Wearing Size Small Material: 90% POLYESTER, 10% NYLON
-  Updated: 2026-08-28T20:08:20Z
+  Updated: 2026-12-08T19:40:25Z
   Vendor: 42POPS
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0681/2047/7891/files/19c7aa01d7b8abf4bc5fc47f90c711645f185efcb6cb5dd157059efeabbcfb26_797b1d56-82ef-4551-ad70-071be990957e.png?v=1787193773
   - [S](https://dlaboutique.shop/products/corduroy-reversible-button-down-jacket-olive-185033-xl?variant=54073432015043)
     Availability: Available
-    Price: $43.75 USD
+    Price: $35.00 USD
   - [M](https://dlaboutique.shop/products/corduroy-reversible-button-down-jacket-olive-185033-xl?variant=54073432047811)
     Availability: Available
-    Price: $43.75 USD
+    Price: $35.00 USD
   - [L](https://dlaboutique.shop/products/corduroy-reversible-button-down-jacket-olive-185033-xl?variant=54073432080579)
     Availability: Available
-    Price: $43.75 USD
+    Price: $35.00 USD
   - [XL](https://dlaboutique.shop/products/corduroy-reversible-button-down-jacket-olive-185033-xl?variant=54073432113347)
     Availability: Available
-    Price: $43.75 USD
+    Price: $35.00 USD
 - [A solid sweater knit top - FSW1545 CAMEL: CAMEL / Contemporary](https://dlaboutique.shop/products/a-solid-sweater-knit-top-fsw1545-camel-camel-contemporary-l): A solid sweater knit top with cap sleeve, neck tie and back neck button closure Details: Self : 63% Viscose 37% Nylon Size & Fit - Model is 5`8" And Wearing Size Small - Measurements Taken From Size Small - Approx. Length: 22"
   Updated: 2026-08-28T20:08:20Z
   Vendor: FLYING TOMATO
@@ -1183,7 +1183,7 @@ Welcome to D'LA BOUTIQUE
     Image: https://cdn.shopify.com/s/files/1/0681/2047/7891/files/60af55328168497983f75c0deddd16a3-Max-Origin.webp?v=1789507415
     Price: $59.66 USD
 - [Judy Blue Full Size High Waist Tummy Control Straight Jeans](https://dlaboutique.shop/products/judy-blue-full-size-high-waist-tummy-control-straight-jeans): High Waist Tummy Control Jeans are designed to flatter your figure and give you a sleek silhouette. They feature a high waistband that smooths and shapes your tummy area for a slimming effect. These jeans are perfect for creating a stylish and chic look while also providing comfortable support. The tummy control feature helps to accentuate your curves and enhance your overall appearance. These jeans are versatile and can be dressed up or down for various occasions. Say goodbye to muffin tops and hello to a more confident you with High Waist Tummy Control Jeans!Style #:88869 Features: Washed, Pocketed Stretch: Moderate stretch Material composition: 74% cotton, 11% polyester, 6% t400, 7% rayon, 2% lycra Care instructions: Machine wash cold. Tumble dry low. Imported Product Measurements (Measurements by inches) & Size Conversion Size Waist Hip Inseam Rise 0/24 23 29 32 10 1/25 24 30 32 10 3/26 25 31 32 10.5 5/27 26 32 32 10.5 7/28 27 33 32 11 9/29 28 34 32 11 11/30 29 35 32 11 13/31 30 37 32 11.5 15/32 31 38 32 11.5 14W 31 40 32 11.5 16W 30 40 32 12 18W 32 42 32 12 20W 35 45 32 12.5 22W 37 47 32 13 24W 39 50 32 13.5
-  Updated: 2026-12-06T17:17:05Z
+  Updated: 2026-12-13T07:10:35Z
   Vendor: Trendsi
   Product Type: 
   Availability: Available
@@ -1303,7 +1303,7 @@ Welcome to D'LA BOUTIQUE
     Image: https://cdn.shopify.com/s/files/1/0681/2047/7891/files/4ed98818506d4aad83d52cabb4540e54-Max-Origin.webp?v=1789507480
     Price: $68.34 USD
 - [Judy Blue Full Size Tummy Control Cut Raw Hem Straight Jeans](https://dlaboutique.shop/products/judy-blue-full-size-tummy-control-cut-raw-hem-straight-jeans): The Tummy Control Cut Raw Hem Straight jeans combine style and comfort effortlessly. Designed with a flattering high-waist and tummy control feature, they provide a smooth silhouette while enhancing your natural shape. The raw hem adds a trendy touch, making these jeans perfect for both casual and dressed-up looks. Pair them with a fitted top or an oversized sweater for versatile styling options. Made from soft, stretchy fabric, they offer all-day comfort without compromising on fashion. Elevate your wardrobe with these chic and functional straight jeans!Style #: 88848 Features: Washed, Pocketed Stretch: Moderate stretch Material composition:95% Cotton, 5% spandex Care instructions: Machine wash cold. Tumble dry low. Imported Product Measurements (Measurements by inches) & Size Conversion Size Waist Hip Inseam Rise 0/24 23 29 33 11 1/25 24 30 33 11 3/26 25 31 33 11 5/27 26 32 33 11.5 7/28 27 33 33 11.5 9/29 28 34 33 11.5 11/30 29 35 33 12 13/31 30 37 33 12 15/32 31 38 33 12 14W 31 40 33.5 12.5 16W 30 40 33.5 12.5 18W 32 42 33.5 12.5 20W 35 45 33.5 13 22W 37 47 33.5 13 24W 39 50 33.5 13
-  Updated: 2026-12-04T08:20:12Z
+  Updated: 2026-12-08T15:05:46Z
   Vendor: Trendsi
   Product Type: 
   Availability: Available
@@ -1325,7 +1325,7 @@ Welcome to D'LA BOUTIQUE
     Image: https://cdn.shopify.com/s/files/1/0681/2047/7891/files/fe63b355-6d0f-45e5-9283-bbf66cf0d4bd-Max.webp?v=1789507495
     Price: $64.00 USD
   - [Medium / 7/28](https://dlaboutique.shop/products/judy-blue-full-size-tummy-control-cut-raw-hem-straight-jeans?variant=54085137662147)
-    Availability: Available
+    Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/0681/2047/7891/files/fe63b355-6d0f-45e5-9283-bbf66cf0d4bd-Max.webp?v=1789507495
     Price: $64.00 USD
   - [Medium / 9/29](https://dlaboutique.shop/products/judy-blue-full-size-tummy-control-cut-raw-hem-straight-jeans?variant=54085137694915)
@@ -1407,13 +1407,13 @@ Welcome to D'LA BOUTIQUE
     Image: https://cdn.shopify.com/s/files/1/0681/2047/7891/files/bbf9cd39-bc3e-4df5-bd99-17abf9976931-Max-Origin.webp?v=1789507507
     Price: $67.76 USD
 - [Double Take Full Size Texture Round Neck Long Sleeve Top and Pants Set](https://dlaboutique.shop/products/double-take-full-size-texture-round-neck-long-sleeve-top-and-pants-set): Features: Basic style Number of pieces: Two-piece Stretch: Slightly stretchy Material composition: 95% polyester, 5% spandex Care instructions: Machine wash cold. Tumble dry low. Imported Product Measurements (Measurements by inches) & Size Conversion Size US Top Length Shoulder Bust Sleeve Length Bottom Length Waist Hip S 2/4 25 21.1 42.1 20.1 37.6 39.4 39.4 M 6/8 25.4 22.2 44.5 20.1 38 41.7 41.7 L 10/12 25.8 23.4 46.9 20.1 38.4 44.1 44.1 XL 14 26.2 24.6 49.2 20.1 38.8 46.5 46.5 1XL 16 26.6 25.4 50.8 20.1 39.2 48 49.2 2XL 18/20 27 27.4 54.7 20.1 39.6 52 53.1 3XL 22/24 27.4 29.3 58.7 20.1 40 55.9 57.1
-  Updated: 2026-12-01T15:05:35Z
+  Updated: 2026-12-13T15:10:35Z
   Vendor: Trendsi
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0681/2047/7891/files/d0053c7d-f1b8-4222-a50e-490e8542a348-Max.webp?v=1789507564
   - [Beige / S](https://dlaboutique.shop/products/double-take-full-size-texture-round-neck-long-sleeve-top-and-pants-set?variant=54085138972867)
-    Availability: Available
+    Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/0681/2047/7891/files/d0053c7d-f1b8-4222-a50e-490e8542a348-Max.webp?v=1789507564
     Price: $53.80 USD
   - [Beige / M](https://dlaboutique.shop/products/double-take-full-size-texture-round-neck-long-sleeve-top-and-pants-set?variant=54085139005635)
@@ -1815,7 +1815,7 @@ Welcome to D'LA BOUTIQUE
     Image: https://cdn.shopify.com/s/files/1/0681/2047/7891/files/ba0b749773d34f22a96232e0c37df44e-Max-Origin.webp?v=1789507700
     Price: $48.06 USD
 - [Zenana Scuba Half Zip Sweatshirt and Joggers Set](https://dlaboutique.shop/products/zenana-scuba-half-zip-sweatshirt-and-joggers-set): Stay stylish and comfortable in this Scuba Half Zip Sweatshirt and Joggers Set. The scuba fabric gives it a modern and sleek look. The half zip detail adds a sporty touch to the sweatshirt. Coordinated with joggers for a trendy and effortless outfit. Perfect for lounging at home or running errands in style. A must-have set for your casual wardrobe. Features:Pocketed,Zipper Number of pieces:Two-piece Stretch:Moderate stretch Material composition:90%POLYESTER, 6%RAYON, 4%SPANDEX Care instructions:Machine wash cold. Tumble dry low. Imported Product measurements: S:Bust 34-36 in, Waist 26-28 in, HIP 36-38 inM:Bust 37-38 in, Waist 29-31 in, HIP 39-41 inL:Bust 39-40 in, Waist 32-33 in, HIP 42-43 inXL:Bust 41-42 in, Waist 34-35 in, HIP 44-45 in
-  Updated: 2026-11-18T01:07:41Z
+  Updated: 2026-12-07T13:30:42Z
   Vendor: Trendsi
   Product Type: 
   Availability: Available
@@ -1854,24 +1854,6 @@ Welcome to D'LA BOUTIQUE
     Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/0681/2047/7891/files/4adf46d6-2b16-4504-ba5b-102913ae0694-Max.webp?v=1789512339
     Price: $40.28 USD
-- [Zenana Scuba Half Zip Pullover and Jogger Set](https://dlaboutique.shop/products/zenana-scuba-half-zip-pullover-and-jogger-set): This Scuba Half Zip Pullover & Jogger Set is the perfect combination of style and comfort. The pullover features a half zip design for easy on and off, while the joggers have a relaxed fit for all-day wear. Made from soft, cozy scuba fabric, this set is ideal for lounging or running errands. Available in a variety of colors, you can mix and match to create your own unique look. Upgrade your loungewear collection with this trendy set today! Features:Basic style,Pocketed Number of pieces:Two-piece Stretch:Slightly stretchy Material composition:90%POLYESTER, 6%RAYON, 4%SPANDEX Care instructions:Machine wash cold. Tumble dry low. Imported Product Measurements (Measurements by inches) & Size Conversion Size Bust Waist Hip S 34-36 26-28 36-38 M 37-38 29-31 39-41 L 39-40 32-33 42-43
-  Updated: 2026-09-16T22:23:54Z
-  Vendor: Trendsi
-  Product Type: 
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0681/2047/7891/files/b826a771d5b54a1eb7bd85130b8fd316-Max-Origin.webp?v=1789512349
-  - [H GREY / S](https://dlaboutique.shop/products/zenana-scuba-half-zip-pullover-and-jogger-set?variant=54085149425859)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0681/2047/7891/files/b826a771d5b54a1eb7bd85130b8fd316-Max-Origin.webp?v=1789512349
-    Price: $42.22 USD
-  - [H GREY / M](https://dlaboutique.shop/products/zenana-scuba-half-zip-pullover-and-jogger-set?variant=54085149458627)
-    Availability: Not Available
-    Image: https://cdn.shopify.com/s/files/1/0681/2047/7891/files/b826a771d5b54a1eb7bd85130b8fd316-Max-Origin.webp?v=1789512349
-    Price: $42.22 USD
-  - [H GREY / L](https://dlaboutique.shop/products/zenana-scuba-half-zip-pullover-and-jogger-set?variant=54085149491395)
-    Availability: Not Available
-    Image: https://cdn.shopify.com/s/files/1/0681/2047/7891/files/b826a771d5b54a1eb7bd85130b8fd316-Max-Origin.webp?v=1789512349
-    Price: $42.22 USD
 - [Zenana Scuba 3/4 Sleeve Pullover & Pants Set](https://dlaboutique.shop/products/zenana-scuba-3-4-sleeve-pullover-pants-set): This matching two-piece set is crafted from smooth, soft scuba fabric with gentle stretch and a refined structured drape. The relaxed 3/4 sleeve pullover delivers lightweight comfort and effortless everyday layering, paired with coordinating pants for a streamlined, polished silhouette. Designed for unrestricted movement and all-day wear, this casual loungewear set offers seamless mix-and-match versatility, perfect for daily outings, relaxed weekends and effortless casual styling. Features:Basic style Number of pieces:Two-piece Stretch:Slightly stretchy Material composition:90%POLYESTER, 6%RAYON, 4%SPANDEX Care instructions:Machine wash cold. Tumble dry low. Imported Product Measurements (Measurements by inches) & Size Conversion Size Bust Waist Hip Top Length Inseam S 44 25 36-38 24 27.5 M 46 27 39-41 24.5 28 L 48 29 42-43 25 28.5
   Updated: 2026-11-29T04:44:24Z
   Vendor: Trendsi
@@ -1891,7 +1873,7 @@ Welcome to D'LA BOUTIQUE
     Image: https://cdn.shopify.com/s/files/1/0681/2047/7891/files/e33d07aa-140f-4323-8862-f91da4700f2c-Max-Origin.webp?v=1789512359
     Price: $43.58 USD
 - [Zenana Viscose Round Neck Top & Pants Set](https://dlaboutique.shop/products/zenana-viscose-round-neck-top-pants-set): Made of smooth soft viscose fabric, lightweight, skin-friendly and highly breathable. Classic round neck short-sleeve top matches loose casual pants for a cohesive relaxed look. Simple minimalist design with comfortable loose fit ensures unrestricted movement. Easy to wear and match, ideal for daily leisure, home wear and casual outings. Features:Basic style Number of pieces:Two-piece Stretch:Slightly stretchy Material composition:50%VISCOSE, 28%NYLON, 22%POLYESTER Care instructions:Machine wash cold. Tumble dry low. Imported Product Measurements (Measurements by inches) & Size Conversion Size Bust Top Length S 42 23 M 37-38 23.5 L 39-40 24
-  Updated: 2026-09-16T23:30:39Z
+  Updated: 2026-12-08T17:09:26Z
   Vendor: Trendsi
   Product Type: 
   Availability: Available
@@ -1905,11 +1887,11 @@ Welcome to D'LA BOUTIQUE
     Image: https://cdn.shopify.com/s/files/1/0681/2047/7891/files/5bea9d5b-4a9c-4aed-a49c-5262db0b7827-Max-Origin.webp?v=1789512383
     Price: $62.44 USD
   - [DEEP CAMEL / L](https://dlaboutique.shop/products/zenana-viscose-round-neck-top-pants-set?variant=54085149688003)
-    Availability: Available
+    Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/0681/2047/7891/files/5bea9d5b-4a9c-4aed-a49c-5262db0b7827-Max-Origin.webp?v=1789512383
     Price: $62.44 USD
 - [RISEN High Rise Ruffle Long Skirts](https://dlaboutique.shop/products/risen-high-rise-ruffle-long-skirts): This tiered denim maxi skirt is a stylish and versatile addition to any wardrobe. Crafted from comfortable denim fabric, it features a flattering A-line silhouette and a button-front closure for easy wear. The tiered design adds a touch of bohemian flair, while the maxi length provides coverage and elegance. Perfect for casual outings or dressed-up events, this skirt is a must-have for any fashion-conscious woman. The light wash denim makes it ideal for spring and summer, while the durable construction ensures long-lasting wear. Features:Buttoned,Tiered Body:Not lined Material composition:100% COTTON Care instructions:Machine wash cold. Tumble dry low. Imported Product Measurements (Measurements by inches) & Size Conversion Size Waist Length S 26 36.5 M 28 37 L 30 37.5 XL 32 38
-  Updated: 2026-10-05T14:23:31Z
+  Updated: 2026-12-08T22:35:25Z
   Vendor: Trendsi
   Product Type: 
   Availability: Available
@@ -1972,73 +1954,7 @@ Welcome to D'LA BOUTIQUE
     Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/0681/2047/7891/files/57361ed3-20cc-4235-99b5-5eaa50ea183d-Max-Origin.webp?v=1789515502
     Price: $68.92 USD
-- [Judy Blue Full Size Mid Rise Bootcut Jeans with Contrast Wash & Front Patch Pockets Plus Size](https://dlaboutique.shop/products/judy-blue-full-size-mid-rise-bootcut-jeans-with-contrast-wash-front-patch-pockets-plus-size): These Mid Rise Bootcut Jeans feature a stylish contrast wash and front patch pockets for a modern twist on a classic style. The mid-rise design offers a flattering fit that sits comfortably at the waist. The bootcut silhouette adds a touch of retro flair while elongating the legs. The contrast wash detailing adds visual interest and makes these jeans stand out from the crowd. Elevate your denim collection with these fashionable and edgy jeans that are sure to turn heads.Style#:881053 Features:Buttoned,Pocketed Stretch:Slightly stretchy Material composition:81%Cotton 16%Polyester 3%Spandex Care instructions:Machine wash cold. Tumble dry low. Imported Product Measurements (Measurements by inches) & Size Conversion Size Waist Hip Rise Inseam 0/24 24 31 10 30 1/25 25 32 10 30 3/26 26 33 10 30 5/27 27 34 11 30 7/28 28 35 11 30 9/29 29 36 11 30 11/30 30 37 12 30 13/31 31 38 12 30 15/32 32 39 12 30 14W 33 40 12.5 31 16W 34 41 12.5 31 18W 35 42 12.5 31 20W 36 43 13 31 22W 37 44 13 31 24W 38 45 13 31
-  Updated: 2026-12-01T00:01:15Z
-  Vendor: Trendsi
-  Product Type: 
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0681/2047/7891/files/3f8f42ab931547cb9d0ec98c22b8401e-Max-Origin.webp?v=1789515513
-  - [MD / 0(24)](https://dlaboutique.shop/products/judy-blue-full-size-mid-rise-bootcut-jeans-with-contrast-wash-front-patch-pockets-plus-size?variant=54085152932035)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0681/2047/7891/files/3f8f42ab931547cb9d0ec98c22b8401e-Max-Origin.webp?v=1789515513
-    Price: $66.60 USD
-  - [MD / 1(25)](https://dlaboutique.shop/products/judy-blue-full-size-mid-rise-bootcut-jeans-with-contrast-wash-front-patch-pockets-plus-size?variant=54085152964803)
-    Availability: Not Available
-    Image: https://cdn.shopify.com/s/files/1/0681/2047/7891/files/3f8f42ab931547cb9d0ec98c22b8401e-Max-Origin.webp?v=1789515513
-    Price: $66.60 USD
-  - [MD / 3(26)](https://dlaboutique.shop/products/judy-blue-full-size-mid-rise-bootcut-jeans-with-contrast-wash-front-patch-pockets-plus-size?variant=54085152997571)
-    Availability: Not Available
-    Image: https://cdn.shopify.com/s/files/1/0681/2047/7891/files/3f8f42ab931547cb9d0ec98c22b8401e-Max-Origin.webp?v=1789515513
-    Price: $66.60 USD
-  - [MD / 5(27)](https://dlaboutique.shop/products/judy-blue-full-size-mid-rise-bootcut-jeans-with-contrast-wash-front-patch-pockets-plus-size?variant=54085153030339)
-    Availability: Not Available
-    Image: https://cdn.shopify.com/s/files/1/0681/2047/7891/files/3f8f42ab931547cb9d0ec98c22b8401e-Max-Origin.webp?v=1789515513
-    Price: $66.60 USD
-  - [MD / 7(28)](https://dlaboutique.shop/products/judy-blue-full-size-mid-rise-bootcut-jeans-with-contrast-wash-front-patch-pockets-plus-size?variant=54085153063107)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0681/2047/7891/files/3f8f42ab931547cb9d0ec98c22b8401e-Max-Origin.webp?v=1789515513
-    Price: $66.60 USD
-  - [MD / 9(29)](https://dlaboutique.shop/products/judy-blue-full-size-mid-rise-bootcut-jeans-with-contrast-wash-front-patch-pockets-plus-size?variant=54085153095875)
-    Availability: Not Available
-    Image: https://cdn.shopify.com/s/files/1/0681/2047/7891/files/3f8f42ab931547cb9d0ec98c22b8401e-Max-Origin.webp?v=1789515513
-    Price: $66.60 USD
-  - [MD / 11(30)](https://dlaboutique.shop/products/judy-blue-full-size-mid-rise-bootcut-jeans-with-contrast-wash-front-patch-pockets-plus-size?variant=54085153128643)
-    Availability: Not Available
-    Image: https://cdn.shopify.com/s/files/1/0681/2047/7891/files/3f8f42ab931547cb9d0ec98c22b8401e-Max-Origin.webp?v=1789515513
-    Price: $66.60 USD
-  - [MD / 13(31)](https://dlaboutique.shop/products/judy-blue-full-size-mid-rise-bootcut-jeans-with-contrast-wash-front-patch-pockets-plus-size?variant=54085153161411)
-    Availability: Not Available
-    Image: https://cdn.shopify.com/s/files/1/0681/2047/7891/files/3f8f42ab931547cb9d0ec98c22b8401e-Max-Origin.webp?v=1789515513
-    Price: $66.60 USD
-  - [MD / 15(32)](https://dlaboutique.shop/products/judy-blue-full-size-mid-rise-bootcut-jeans-with-contrast-wash-front-patch-pockets-plus-size?variant=54085153194179)
-    Availability: Not Available
-    Image: https://cdn.shopify.com/s/files/1/0681/2047/7891/files/3f8f42ab931547cb9d0ec98c22b8401e-Max-Origin.webp?v=1789515513
-    Price: $66.60 USD
-  - [MD / 14W](https://dlaboutique.shop/products/judy-blue-full-size-mid-rise-bootcut-jeans-with-contrast-wash-front-patch-pockets-plus-size?variant=54085153226947)
-    Availability: Not Available
-    Image: https://cdn.shopify.com/s/files/1/0681/2047/7891/files/3f8f42ab931547cb9d0ec98c22b8401e-Max-Origin.webp?v=1789515513
-    Price: $71.24 USD
-  - [MD / 16W](https://dlaboutique.shop/products/judy-blue-full-size-mid-rise-bootcut-jeans-with-contrast-wash-front-patch-pockets-plus-size?variant=54085153259715)
-    Availability: Not Available
-    Image: https://cdn.shopify.com/s/files/1/0681/2047/7891/files/3f8f42ab931547cb9d0ec98c22b8401e-Max-Origin.webp?v=1789515513
-    Price: $71.24 USD
-  - [MD / 18W](https://dlaboutique.shop/products/judy-blue-full-size-mid-rise-bootcut-jeans-with-contrast-wash-front-patch-pockets-plus-size?variant=54085153292483)
-    Availability: Not Available
-    Image: https://cdn.shopify.com/s/files/1/0681/2047/7891/files/3f8f42ab931547cb9d0ec98c22b8401e-Max-Origin.webp?v=1789515513
-    Price: $71.24 USD
-  - [MD / 20W](https://dlaboutique.shop/products/judy-blue-full-size-mid-rise-bootcut-jeans-with-contrast-wash-front-patch-pockets-plus-size?variant=54085153325251)
-    Availability: Not Available
-    Image: https://cdn.shopify.com/s/files/1/0681/2047/7891/files/3f8f42ab931547cb9d0ec98c22b8401e-Max-Origin.webp?v=1789515513
-    Price: $71.24 USD
-  - [MD / 22W](https://dlaboutique.shop/products/judy-blue-full-size-mid-rise-bootcut-jeans-with-contrast-wash-front-patch-pockets-plus-size?variant=54085153358019)
-    Availability: Not Available
-    Image: https://cdn.shopify.com/s/files/1/0681/2047/7891/files/3f8f42ab931547cb9d0ec98c22b8401e-Max-Origin.webp?v=1789515513
-    Price: $71.24 USD
-  - [MD / 24W](https://dlaboutique.shop/products/judy-blue-full-size-mid-rise-bootcut-jeans-with-contrast-wash-front-patch-pockets-plus-size?variant=54085153390787)
-    Availability: Not Available
-    Image: https://cdn.shopify.com/s/files/1/0681/2047/7891/files/3f8f42ab931547cb9d0ec98c22b8401e-Max-Origin.webp?v=1789515513
-    Price: $71.24 USD
-[List Continued](https://dlaboutique.shop/a/llms-agent/llms.txt?shop=s1bc5y-za.myshopify.com&type=PRODUCTS&cursor=eyJsYXN0X2lkIjoxNDk0Njk4NjYyMzE3MSwibGFzdF92YWx1ZSI6IjE0OTQ2OTg2NjIzMTcxIn0%3D)
+[List Continued](https://dlaboutique.shop/a/llms-agent/llms.txt?shop=s1bc5y-za.myshopify.com&type=PRODUCTS&cursor=eyJsYXN0X2lkIjoxNDk0Njk4NjU5MDQwMywibGFzdF92YWx1ZSI6IjE0OTQ2OTg2NTkwNDAzIn0%3D)
 
 ## Collections
 
@@ -2046,19 +1962,19 @@ Welcome to D'LA BOUTIQUE
   Updated: 2026-09-05T20:43:30Z
   Total Products: 5
 - [Dresses](https://dlaboutique.shop/collections/dresses): Shop women's dresses at D'LA Boutique — casual, flowy, and boutique styles perfect for every occasion. Free shipping available.
-  Updated: 2026-08-23T03:25:23Z
+  Updated: 2026-12-08T19:44:25Z
   Total Products: 6
 - [Rompers](https://dlaboutique.shop/collections/rompers): Shop women's rompers and jumpsuits at D'LA Boutique. Cute, casual one-piece styles perfect for warm days and weekend outings.
-  Updated: 2026-08-23T03:25:23Z
+  Updated: 2026-12-08T19:41:54Z
   Total Products: 7
 - [Jeans](https://dlaboutique.shop/collections/jeans): Find your perfect pair of women's jeans at D'LA Boutique. Casual, flattering denim styles for everyday wear. Shop our curated collection.
-  Updated: 2026-12-04T08:44:51Z
-  Total Products: 10
+  Updated: 2026-12-08T19:37:57Z
+  Total Products: 9
 - [Tops](https://dlaboutique.shop/collections/tops): Shop women's tops at D'LA Boutique — casual blouses, tees, and going-out tops in fresh boutique styles. Easy, everyday looks you'll love.
-  Updated: 2026-12-05T08:00:52Z
-  Total Products: 10
+  Updated: 2026-12-08T19:37:10Z
+  Total Products: 7
 - [Jackets & More](https://dlaboutique.shop/collections/jackets-more): Shop women's jackets, cardigans, and layering pieces at D'LA Boutique. Stylish, casual outerwear to complete any outfit.
-  Updated: 2026-10-21T03:17:05Z
+  Updated: 2026-12-08T19:43:35Z
   Total Products: 15
 - [Accessories](https://dlaboutique.shop/collections/accessories): Complete your look with women's accessories from D'LA Boutique. Shop bags, jewelry, and finishing touches in boutique-curated styles.
   Updated: 2026-12-02T12:12:20Z
@@ -2067,8 +1983,8 @@ Welcome to D'LA BOUTIQUE
   Updated: 2026-12-02T12:12:20Z
   Total Products: 32
 - [All Products (ChatGPT-AI Product Description)](https://dlaboutique.shop/collections/all-products-chatgpt-ai-product-description): Bulk Description Generator This hidden collection is created exclusively to help you generate product descriptions for all your products at once—it remains hidden from your storefront. Steps to Generate All Product Descriptions: Start on the Home Screen: Open the app's home screen and follow the easy flow for content generation. Select "Entire Collection" to be redirected to the collection order page and click Start. Select Your Collection: Choose this collection All Products (ChatGPT-AI Product Description) for which you want to generate descriptions. Generate Descriptions: Click the Generate button to automatically create new product descriptions for all the products in the selected collection. This streamlined process lets you update your product details quickly and efficiently, boosting your store's SEO and customer engagement without affecting your live storefront.
-  Updated: 2026-12-05T08:00:52Z
-  Total Products: 153
+  Updated: 2026-12-11T08:00:20Z
+  Total Products: 138
 
 ## Blogs
 
@@ -2644,6 +2560,60 @@ Welcome to D'LA BOUTIQUE
   - [A Guide to Eco-Friendly Fabrics for the Fashion Conscious Consumer](https://dlaboutique.shop/blogs/news/a-guide-to-eco-friendly-fabrics-for-the-fashion-conscious-consumer): A Guide to Eco-Friendly Fabrics for the Fashion Conscious Consumer
     Updated: 2026-12-07T00:07:45Z
     Author: D'LA BOUTIQUE
+  - [How Do You Choose Heels for Foot Support?](https://dlaboutique.shop/blogs/news/how-to-choose-heels-for-foot-support): How Do You Choose Heels for Foot Support?
+    Updated: 2026-12-07T01:35:14Z
+    Author: Editorial Team
+    Tags: best heel height for comfort, heel placement for comfort, heels for foot support, how to choose heels for foot support, how to make heels more comfortable for toes, how to tell if heels will be comfortable
+  - [7 Steps to Hem Petite Jeans and Keep the Original Hem](https://dlaboutique.shop/blogs/news/7-steps-to-hem-petite-jeans-keep-original-hem): 7 Steps to Hem Petite Jeans and Keep the Original Hem
+    Updated: 2026-12-08T01:35:01Z
+    Author: Editorial Team
+    Tags: hem petite jeans, how to hem jeans by hand, how to hem jeans without a sewing machine, how to hem pants without cutting the original hem, how to hem petite jeans without losing the original hem, shorten jeans and keep original hem
+  - [Tips for Curating a Versatile Work-to-Weekend Wardrobe](https://dlaboutique.shop/blogs/news/tips-for-curating-a-versatile-work-to-weekend-wardrobe): Tips for Curating a Versatile Work-to-Weekend Wardrobe
+    Updated: 2026-12-09T00:08:12Z
+    Author: D'LA BOUTIQUE
+  - [What Textile Labels Mean for Clothing Shoppers](https://dlaboutique.shop/blogs/news/what-textile-labels-mean-for-clothing-shoppers): What Textile Labels Mean for Clothing Shoppers
+    Updated: 2026-12-09T01:36:18Z
+    Author: Editorial Team
+    Tags: clothing care label symbols, clothing size labels explained, fabric content labels explained, how to read clothing labels, textile labels, what textile labels mean for clothing shoppers
+  - [How to Spot Ethical Manufacturing Labels on Clothing](https://dlaboutique.shop/blogs/news/how-to-spot-ethical-manufacturing-labels): How to Spot Ethical Manufacturing Labels on Clothing
+    Updated: 2026-12-09T01:39:39Z
+    Author: Editorial Team
+    Tags: ethical fashion certifications, ethical fashion label examples, ethical manufacturing labels, ethical manufacturing labels to look for, how to check clothing certifications, oeko-tex certification meaning
+  - [12 Best Ways to Support Small Clothing Businesses](https://dlaboutique.shop/blogs/news/best-ways-to-support-small-clothing-businesses): 12 Best Ways to Support Small Clothing Businesses
+    Updated: 2026-12-10T01:35:29Z
+    Author: Editorial Team
+    Tags: best ways to support small clothing businesses, how to promote a clothing brand, how to support small businesses without buying, independent clothing brands, shop small clothing brands, support small clothing
+  - [Why Supporting Small-Batch Fashion Brands Pays Off](https://dlaboutique.shop/blogs/news/why-supporting-small-batch-fashion-brands-pays-off): Why Supporting Small-Batch Fashion Brands Pays Off
+    Updated: 2026-12-10T01:38:51Z
+    Author: Editorial Team
+    Tags: benefits of supporting small batch fashion brands, how to support small businesses, small-batch clothing, small-batch fashion, small-batch vs. fast fashion
+  - [7 Ways to Stretch Tight Leather Heels for a Pain-Free Fit](https://dlaboutique.shop/blogs/news/stretch-leather-heels-how-to-stretch-tight-leather-heels): 7 Ways to Stretch Tight Leather Heels for a Pain-Free Fit
+    Updated: 2026-12-11T01:35:49Z
+    Author: Editorial Team
+    Tags: how to stretch leather shoes without a stretcher, how to stretch out heels from the front, how to stretch tight leather heels, how to stretch tight leather heels overnight, shoe stretcher for leather heels, stretch leather heels
+  - [How Do You Compare Online Boutique Shipping Speeds?](https://dlaboutique.shop/blogs/news/how-to-compare-online-boutique-shipping-speeds): How Do You Compare Online Boutique Shipping Speeds?
+    Updated: 2026-12-11T01:38:36Z
+    Author: Editorial Team
+    Tags: boutique order processing time, boutique shipping speeds, compare shipping rates usps, expedited shipping delivery time, fedex, how to compare online boutique shipping speeds, online boutiques with fast shipping, ups
+  - [Are Heels Actually Comfortable for All-Day Wear?](https://dlaboutique.shop/blogs/news/are-heels-actually-comfortable-all-day-wear-heel-materials): Are Heels Actually Comfortable for All-Day Wear?
+    Updated: 2026-12-12T01:36:25Z
+    Author: Editorial Team
+    Tags: best heel materials for all day comfort, comfortable heels for standing all day, cushioned insoles for high heels, heel materials, most comfortable heels for walking all day, most comfortable heels for wedding
+  - [How to Find Swimsuits That Fit a Long Torso](https://dlaboutique.shop/blogs/news/long-torso-swimsuits-fit-guide): How to Find Swimsuits That Fit a Long Torso
+    Updated: 2026-12-12T01:40:13Z
+    Author: Editorial Team
+    Tags: best swimsuits for long torso women, best swimsuits for long torso women over 50, long torso swimsuits, long torso swimsuits with tummy control, long-torso one-piece swimsuits, tankini swimsuits for long torsos
+  - [What Makes Sustainable Denim Brands Worth Buying?](https://dlaboutique.shop/blogs/news/what-makes-sustainable-denim-brands-worth-buying): What Makes Sustainable Denim Brands Worth Buying?
+    Updated: 2026-12-13T01:36:02Z
+    Author: Editorial Team
+    Tags: how to tell if denim is high quality, identifying high quality sustainable denim brands, sustainable denim, sustainable denim materials, sustainable jeans brand comparison, sustainable jeans brands
+  - [Slip Dresses for Sheer Skirts: A Practical Buying Guide](https://dlaboutique.shop/blogs/news/slip-dresses-for-sheer-skirts-buying-guide): Slip Dresses for Sheer Skirts: A Practical Buying Guide
+    Updated: 2026-12-13T01:38:16Z
+    Author: Editorial Team
+    Tags: bamboo slip dress, best slip dresses for under sheer skirts, lightweight slip for summer, slip dresses, slip skirt for women, what to wear under a sheer skirt
+  - [The dos and donts of Choosing the Right Accessories](https://dlaboutique.shop/blogs/news/the-dos-and-donts-of-choosing-the-right-accessories): The dos and donts of Choosing the Right Accessories
+    Updated: 2026-12-14T00:06:57Z
+    Author: D'LA BOUTIQUE
 
 ## Store Pages
 
@@ -2657,7 +2627,7 @@ Welcome to D'LA BOUTIQUE
 ## Policies
 
 - [Privacy Policy](https://dlaboutique.shop/policies/privacy-policy)
-  Updated: 2026-10-30T03:46:59Z
+  Updated: 2026-12-08T22:47:44Z
 - [Shipping Policy](https://dlaboutique.shop/policies/shipping-policy)
   Updated: 2026-09-17T16:39:08Z
 - [Refund Policy](https://dlaboutique.shop/policies/refund-policy)
