@@ -6,7 +6,7 @@
 - Timezone: America/Los_Angeles
 - Created At: 2026-08-28T13:02:33Z
 - Contact Email: yasarrolande561@gmail.com
-- Updated At: 2026-12-07T00:18:19.572Z
+- Updated At: 2026-12-14T00:19:53.360Z
 
 ## Products
 
@@ -1480,7 +1480,7 @@
   Image: https://cdn.shopify.com/s/files/1/0838/6537/0877/files/53545.jpg?v=1793121165
   Price: $118.99 USD
 - [Fabric Halloween Pumpkins - Set of 4, 5 Inch | Mossaline](https://mossaline.shop/products/fabric-halloween-pumpkins-set-of-4-in-5-inch-cute-pumpkins): Set of 4 soft fabric pumpkins, 5 inches tall each, in classic orange for mantels and trays. Shop now with free US shipping.
-  Updated: 2026-10-28T05:12:53Z
+  Updated: 2026-12-13T01:53:14Z
   Vendor: Mossaline
   Product Type: Pumpkins and Gourds
   Availability: Available
@@ -1583,6 +1583,15 @@
   - [11 Cozy Cottagecore Home Decor Ideas Using Mossaline Forged Iron Ring Taper Candle Holders for Warm Minimalist and Rustic Touch This Fall](https://mossaline.shop/blogs/news/11-cozy-cottagecore-home-decor-ideas-using-mossaline-forged-iron-ring-taper-candle-holders-for-warm-minimalist-and-rustic-touch-this-fall): 11 Cozy Cottagecore Home Decor Ideas Using Mossaline Forged Iron Ring Taper Candle Holders for Warm Minimalist and Rustic Touch This Fall
     Updated: 2026-12-02T11:04:34Z
     Author: Mossaline
+  - [Mossaline™ Silicone Baby Training Mug: Cozy Cottage Decor Ideas for Rustic Seasonal Home Accents](https://mossaline.shop/blogs/news/mossaline™-silicone-baby-training-mug-cozy-cottage-decor-ideas-for-rustic-seasonal-home-accents): Mossaline™ Silicone Baby Training Mug: Cozy Cottage Decor Ideas for Rustic Seasonal Home Accents
+    Updated: 2026-12-07T11:03:45Z
+    Author: Mossaline
+  - [Mossaline Carved Teakwood Horse Sculpture to Elevate Your Cottagecore Home Decor with Rustic Accents and Cozy Autumn Style](https://mossaline.shop/blogs/news/mossaline-carved-teakwood-horse-sculpture-to-elevate-your-cottagecore-home-decor-with-rustic-accents-and-cozy-autumn-style): Mossaline Carved Teakwood Horse Sculpture to Elevate Your Cottagecore Home Decor with Rustic Accents and Cozy Autumn Style
+    Updated: 2026-12-08T11:02:44Z
+    Author: Mossaline
+  - [10 Cozy Autumn Home Styling Ideas Using Mossaline Faux White Mini Pumpkins for Seasonal Home Accents](https://mossaline.shop/blogs/news/10-cozy-autumn-home-styling-ideas-using-mossaline-faux-white-mini-pumpkins-for-seasonal-home-accents): 10 Cozy Autumn Home Styling Ideas Using Mossaline Faux White Mini Pumpkins for Seasonal Home Accents
+    Updated: 2026-12-09T11:04:22Z
+    Author: Mossaline
 
 ## Store Pages
 
@@ -1598,7 +1607,7 @@
 ## Policies
 
 - [Privacy Policy](https://mossaline.shop/policies/privacy-policy)
-  Updated: 2026-10-31T13:54:41Z
+  Updated: 2026-12-09T03:55:28Z
 - [Shipping Policy](https://mossaline.shop/policies/shipping-policy)
   Updated: 2026-10-27T19:08:02Z
 - [Refund Policy](https://mossaline.shop/policies/refund-policy)
