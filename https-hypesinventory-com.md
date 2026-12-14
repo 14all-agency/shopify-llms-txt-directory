@@ -8,7 +8,7 @@
 - Timezone: America/New_York
 - Created At: 2025-04-16T15:55:12Z
 - Contact Email: admin@hypesinventory.com
-- Updated At: 2026-12-07T00:59:07.830Z
+- Updated At: 2026-12-14T01:07:13.518Z
 
 ## Products
 
@@ -205,7 +205,7 @@
     Image: https://cdn.shopify.com/s/files/1/0753/0378/0605/files/flaire-flared-leggings-light-gray-s-flaire-30-high-waisted-flare-leggings-with-pockets-yoga-athleisure-pants-36483823304957.webp?v=1775785958
     Price: $34.95 USD
 - [Pressed Powder – PHOFAY Matte Setting Powder Oil-Control Finish](https://hypesinventory.com/products/phofay-matte-setting-pressed-powder): Shop pressed powder by PHOFAY. This pressed powder controls oil, blurs pores, and sets makeup for a smooth, matte, long-lasting finish with lightweight coverage.
-  Updated: 2026-11-25T04:29:56Z
+  Updated: 2026-12-07T02:10:26Z
   Vendor: Hypes Inventory
   Product Type: Setting Powder
   Availability: Available
@@ -219,7 +219,7 @@
     Image: https://cdn.shopify.com/s/files/1/0753/0378/0605/files/hypes-inventory-setting-powder-04-pressed-powder-phofay-matte-setting-powder-35159639884029.webp?v=1775784811
     Price: $13.99 USD
   - [05](https://hypesinventory.com/products/phofay-matte-setting-pressed-powder?variant=46260558201085)
-    Availability: Available
+    Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/0753/0378/0605/files/hypes-inventory-setting-powder-04-pressed-powder-phofay-matte-setting-powder-35159625629949.webp?v=1775784833
     Price: $13.99 USD
   - [07](https://hypesinventory.com/products/phofay-matte-setting-pressed-powder?variant=46260558233853)
@@ -243,11 +243,11 @@
     Image: https://cdn.shopify.com/s/files/1/0753/0378/0605/files/hypes-inventory-setting-powder-04-pressed-powder-phofay-matte-setting-powder-35159622582525.webp?v=1775784826
     Price: $13.99 USD
   - [01](https://hypesinventory.com/products/phofay-matte-setting-pressed-powder?variant=46260558397693)
-    Availability: Available
+    Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/0753/0378/0605/files/hypes-inventory-setting-powder-04-pressed-powder-phofay-matte-setting-powder-35159630348541.webp?v=1775784835
     Price: $13.99 USD
 - [Lip Liner Pencil – PHOFAY Waterproof Long-Lasting Lip Liner](https://hypesinventory.com/products/phofay-lip-liner-pencil-waterproof): Shop lip liner pencil by PHOFAY. Waterproof, long-lasting formula defines, shapes, and contours lips for smooth, precise, and fade-resistant wear.
-  Updated: 2026-12-04T14:16:16Z
+  Updated: 2026-12-12T14:06:46Z
   Vendor: Hypes Inventory
   Product Type: Lip Liner
   Availability: Available
@@ -331,7 +331,7 @@
     Image: https://cdn.shopify.com/s/files/1/0753/0378/0605/files/hypes-inventory-liquid-blush-pink-liquid-blush-phofay-mousse-lightweight-blush-35159685595389.webp?v=1775784972
     Price: $19.98 USD
 - [Cream and Powder Blush Duo | PHOFAY Buildable Glow](https://hypesinventory.com/products/phofay-cream-and-powder-blush-duo): Shop cream and powder blush duo by PHOFAY. Buildable cream and powder blush delivers a smooth, radiant glow with long-lasting, lightweight coverage in one compact.
-  Updated: 2026-12-06T22:24:50Z
+  Updated: 2026-12-13T17:21:15Z
   Vendor: Hypes Inventory
   Product Type: Blush Duo
   Availability: Available
@@ -2868,7 +2868,7 @@
   Updated: 2026-11-13T04:41:19Z
   Total Products: 11
 - [Bag Charms for Purses](https://hypesinventory.com/collections/bag-charms-for-purses): Shop bag charms for purses, keychains, and accessories. Cute, trendy, and gift-ready styles to elevate your bags and everyday look.
-  Updated: 2026-12-07T00:06:35Z
+  Updated: 2026-12-14T00:40:05Z
   Total Products: 29
 - [New Fashion Arrivals ✨](https://hypesinventory.com/collections/new-fashion-arrivals): Shop new fashion arrivals featuring trending women’s activewear, accessories, handbags, jewelry, and stylish everyday fashion.
   Updated: 2026-12-04T10:22:45Z
@@ -2877,10 +2877,10 @@
   Updated: 2026-11-24T09:12:10Z
   Total Products: 35
 - [The Bag Edit](https://hypesinventory.com/collections/bag-edit): Shop The Bag Edit for stylish everyday bags, totes, handbags, and crossbody styles made to elevate your outfits with ease.
-  Updated: 2026-12-05T11:33:41Z
+  Updated: 2026-12-13T09:43:39Z
   Total Products: 32
 - [Mothers Day Gifts](https://hypesinventory.com/collections/mothers-day-gifts): Shop mothers day gifts designed for style and everyday use. Discover elegant bags and thoughtful gift ideas perfect for moms.
-  Updated: 2026-12-05T11:33:41Z
+  Updated: 2026-12-13T09:43:39Z
   Total Products: 9
 
 ## Blogs
@@ -2985,7 +2985,7 @@
 ## Policies
 
 - [Privacy Policy](https://hypesinventory.com/policies/privacy-policy)
-  Updated: 2026-10-30T06:47:43Z
+  Updated: 2026-12-09T00:48:15Z
 - [Shipping Policy](https://hypesinventory.com/policies/shipping-policy)
   Updated: 2026-05-18T02:11:11Z
 - [Refund Policy](https://hypesinventory.com/policies/refund-policy)
