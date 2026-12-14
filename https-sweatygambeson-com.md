@@ -6,7 +6,7 @@
 - Timezone: America/New_York
 - Created At: 2026-06-04T23:01:09Z
 - Contact Email: jeremymcanally@gmail.com
-- Updated At: 2026-12-07T00:30:57.341Z
+- Updated At: 2026-12-14T00:31:47.621Z
 
 ## Products
 
@@ -79,7 +79,7 @@
     Image: https://cdn.shopify.com/s/files/1/0730/8604/2200/files/all-over-print-womens-rash-guard-white-front-6a2242ad26161.png?v=1780630199
     Price: $50.00 USD
 - [Dancing Corpse Tee](https://sweatygambeson.com/products/dancing-corpse-tee): Pseudo-Hans Döbringer may have mocked flamboyant fencing instructors as Leichmeisters (a play on dance/corpse masters), but we all know the core of all fencing is to be fancy. This is the heaviest, boxiest tee we have, built to outlive its wearer (low bar, given the artwork).
-  Updated: 2026-12-06T20:52:46Z
+  Updated: 2026-12-07T14:55:49Z
   Vendor: The Sweaty Gambeson
   Product Type: 
   Availability: Available
@@ -117,7 +117,7 @@
     Image: https://cdn.shopify.com/s/files/1/0730/8604/2200/files/mens-box-tee-vintage-white-back-6a28bb83d8ccc.png?v=1781054352
     Price: $28.00 USD
   - [Parchment / M](https://sweatygambeson.com/products/dancing-corpse-tee?variant=44213976367192)
-    Availability: Available
+    Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/0730/8604/2200/files/mens-box-tee-vintage-white-back-6a28bb83d8ccc.png?v=1781054352
     Price: $28.00 USD
   - [Parchment / L](https://sweatygambeson.com/products/dancing-corpse-tee?variant=44213976399960)
@@ -125,7 +125,7 @@
     Image: https://cdn.shopify.com/s/files/1/0730/8604/2200/files/mens-box-tee-vintage-white-back-6a28bb83d8ccc.png?v=1781054352
     Price: $28.00 USD
   - [Parchment / XL](https://sweatygambeson.com/products/dancing-corpse-tee?variant=44213976432728)
-    Availability: Available
+    Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/0730/8604/2200/files/mens-box-tee-vintage-white-back-6a28bb83d8ccc.png?v=1781054352
     Price: $28.00 USD
   - [Parchment / 2XL](https://sweatygambeson.com/products/dancing-corpse-tee?variant=44213976465496)
@@ -1890,7 +1890,7 @@
 ## Policies
 
 - [Privacy Policy](https://sweatygambeson.com/policies/privacy-policy)
-  Updated: 2026-11-01T00:21:14Z
+  Updated: 2026-12-09T21:33:52Z
 - [Refund Policy](https://sweatygambeson.com/policies/refund-policy)
   Updated: 2026-06-25T01:46:18Z
 - [Terms of Service](https://sweatygambeson.com/policies/terms-of-service)
