@@ -6,7 +6,7 @@
 - Timezone: America/Chicago
 - Created At: 2022-06-10T19:18:52Z
 - Contact Email: support@merchmadeeasy.com
-- Updated At: 2026-12-07T01:23:38.564Z
+- Updated At: 2026-12-14T01:31:34.452Z
 
 ## Products
 
@@ -53,7 +53,7 @@
     Availability: Available
     Price: $55.00 USD
 - [Antler Koozie - Black](https://jacksondeanofficialstore.merchmadeeasy.com/products/antler-koozie): Jackson Dean antler koozie in black 12 oz koozie
-  Updated: 2026-12-03T22:33:49Z
+  Updated: 2026-12-08T13:54:43Z
   Vendor: Jackson Dean
   Product Type: Apparel & Accessories
   Availability: Available
@@ -81,7 +81,7 @@
     Availability: Not Available
     Price: $35.00 USD
 - [Train Car Tee](https://jacksondeanofficialstore.merchmadeeasy.com/products/train-car-tee): Jackson Dean Train Car Tee in brown Unisex fit 100% Cotton
-  Updated: 2026-12-01T19:52:58Z
+  Updated: 2026-12-13T15:38:27Z
   Vendor: Jackson Dean
   Product Type: Apparel & Accessories
   Availability: Available
@@ -93,7 +93,7 @@
     Availability: Available
     Price: $35.00 USD
   - [L](https://jacksondeanofficialstore.merchmadeeasy.com/products/train-car-tee?variant=41389426311202)
-    Availability: Available
+    Availability: Not Available
     Price: $35.00 USD
   - [XL](https://jacksondeanofficialstore.merchmadeeasy.com/products/train-car-tee?variant=41389426343970)
     Availability: Not Available
@@ -102,7 +102,7 @@
     Availability: Not Available
     Price: $35.00 USD
 - [Photo Tee](https://jacksondeanofficialstore.merchmadeeasy.com/products/photo-tee): Jackson Dean Photo Tee-- order the new tee now! Unisex fit 100% Cotton
-  Updated: 2026-12-01T19:52:58Z
+  Updated: 2026-12-08T13:54:42Z
   Vendor: Jackson Dean
   Product Type: Apparel & Accessories
   Availability: Available
@@ -114,7 +114,7 @@
     Availability: Available
     Price: $35.00 USD
   - [L](https://jacksondeanofficialstore.merchmadeeasy.com/products/photo-tee?variant=42866241994786)
-    Availability: Available
+    Availability: Not Available
     Price: $35.00 USD
   - [XL](https://jacksondeanofficialstore.merchmadeeasy.com/products/photo-tee?variant=42866242027554)
     Availability: Not Available
@@ -130,7 +130,7 @@
   Image: https://cdn.shopify.com/s/files/1/0580/0165/3794/files/BackofMyDreams2LP.png?v=1722618350
   Price: $29.98 USD
 - [On The Back Of My Dreams - CD](https://jacksondeanofficialstore.merchmadeeasy.com/products/on-the-back-of-my-dreams-jewelcase-cd): Jackson Dean's album On The Back Of My Dreams now available on CD! Release Date: September 6, 2024
-  Updated: 2026-11-12T20:36:22Z
+  Updated: 2026-12-13T14:11:06Z
   Vendor: Jackson Dean Official Store
   Product Type: Music CDs
   Availability: Available
@@ -158,7 +158,7 @@
     Availability: Available
     Price: $25.00 USD
 - [Free Tee](https://jacksondeanofficialstore.merchmadeeasy.com/products/free-tee): This tee is an online exclusive Jackson Dean Free Tee in the color brown savana 100% Cotton
-  Updated: 2026-12-01T19:53:00Z
+  Updated: 2026-12-13T15:38:26Z
   Vendor: Jackson Dean
   Product Type: Apparel & Accessories
   Availability: Available
@@ -182,7 +182,7 @@
     Availability: Available
     Price: $35.00 USD
 - [Crow Pocket Tee](https://jacksondeanofficialstore.merchmadeeasy.com/products/crow-pocket-tee): Jackson Dean Crow Pocket Tee in Black 100% Cotton Unisex SIZE CHART Size Body Length (in) Chest Width (Laid Flat) S 27 18 M 29 20 L 31 22 XL 32 24 2XL 33 26 3XL 34 28
-  Updated: 2026-12-01T19:53:03Z
+  Updated: 2026-12-12T15:46:45Z
   Vendor: Jackson Dean
   Product Type: Apparel & Accessories
   Availability: Available
@@ -206,7 +206,7 @@
     Availability: Not Available
     Price: $35.00 USD
 - [Magnolia Tee](https://jacksondeanofficialstore.merchmadeeasy.com/products/magnolia-tee): Jackson Dean Magnolia Tee in Charcoal 100% Cotton Unisex SIZE CHART Size Body Length (in) Chest Width (Laid Flat) S 28 18 M 29 20 L 30 22 XL 31 24 2XL 32 26 3XL 33 28
-  Updated: 2026-12-03T14:57:46Z
+  Updated: 2026-12-13T00:57:46Z
   Vendor: Jackson Dean
   Product Type: Apparel & Accessories
   Availability: Available
@@ -258,7 +258,7 @@
     Availability: Not Available
     Price: $35.00 USD
 - [Magnolia Sage - CD](https://jacksondeanofficialstore.merchmadeeasy.com/products/magnolia-sage-cd): Jackson Dean's new album Magnolia Dreams available on CD Release Date: April 24, 2026
-  Updated: 2026-12-03T22:33:51Z
+  Updated: 2026-12-13T16:34:30Z
   Vendor: Jackson Dean Official Store
   Product Type: Music CDs
   Availability: Available
@@ -289,37 +289,37 @@
 ## Collections
 
 - [Featured](https://jacksondeanofficialstore.merchmadeeasy.com/collections/frontpage)
-  Updated: 2026-12-04T12:16:00Z
+  Updated: 2026-12-13T12:08:38Z
   Total Products: 25
 - [Apparel](https://jacksondeanofficialstore.merchmadeeasy.com/collections/apparel)
-  Updated: 2026-12-04T12:16:00Z
+  Updated: 2026-12-13T12:08:38Z
   Total Products: 14
 - [Accessories](https://jacksondeanofficialstore.merchmadeeasy.com/collections/accessories)
-  Updated: 2026-12-01T06:00:20Z
+  Updated: 2026-12-09T12:09:09Z
   Total Products: 7
 - [All](https://jacksondeanofficialstore.merchmadeeasy.com/collections/all)
-  Updated: 2026-12-06T20:46:46Z
+  Updated: 2026-12-13T12:08:38Z
   Total Products: 16
 - [Music](https://jacksondeanofficialstore.merchmadeeasy.com/collections/music)
-  Updated: 2026-12-06T12:08:01Z
+  Updated: 2026-12-07T12:10:22Z
   Total Products: 8
 - [On The Back Of My Dreams Collection](https://jacksondeanofficialstore.merchmadeeasy.com/collections/on-the-back-of-my-dreams-collection)
-  Updated: 2026-12-06T12:08:01Z
+  Updated: 2026-12-07T12:10:22Z
   Total Products: 2
 - [New Arrivals](https://jacksondeanofficialstore.merchmadeeasy.com/collections/new-arrivals)
-  Updated: 2026-12-06T12:08:01Z
+  Updated: 2026-12-13T12:08:38Z
   Total Products: 10
 - [EasyGift All Products](https://jacksondeanofficialstore.merchmadeeasy.com/collections/easygift-all-products): EasyGift all products collection
-  Updated: 2026-12-06T12:08:01Z
+  Updated: 2026-12-13T12:08:38Z
   Total Products: 29
 - [Memorial Day ](https://jacksondeanofficialstore.merchmadeeasy.com/collections/memorial-day-)
-  Updated: 2026-12-01T12:12:15Z
+  Updated: 2026-12-13T12:08:38Z
   Total Products: 7
 - [Magnolia Sage](https://jacksondeanofficialstore.merchmadeeasy.com/collections/magnolia-sage-collection)
-  Updated: 2026-12-06T12:08:01Z
+  Updated: 2026-12-13T12:08:38Z
   Total Products: 4
 - [Black Friday ](https://jacksondeanofficialstore.merchmadeeasy.com/collections/black-friday-)
-  Updated: 2026-12-04T12:16:00Z
+  Updated: 2026-12-13T12:08:38Z
   Total Products: 13
 
 ## Store Pages
