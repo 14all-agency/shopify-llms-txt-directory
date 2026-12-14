@@ -6,7 +6,7 @@
 - Timezone: Europe/Vienna
 - Created At: 2024-02-22T10:59:22Z
 - Contact Email: shop@kraeuterdrogerie.at
-- Updated At: 2026-12-06T01:13:57.676Z
+- Updated At: 2026-12-14T01:00:15.434Z
 
 ## Products
 
@@ -53,12 +53,12 @@
   Image: https://cdn.shopify.com/s/files/1/0815/1705/2242/files/230601_PILLOW_SPRAY_Montage_1_d9d3e2d9-aa88-4f26-bb3e-7af84503db8a.jpg?v=1748587166
   Price: 23,00 € EUR
 - [Sommersonne Räuchermischung 15g](https://shop.kraeuterdrogerie.at/products/sommersonne-raeuchermischung-15g): Zutaten: Myrrhe, Alant, Opopanax,Johanniskraut, Beifuß, Königskerze, Ringelblume Lagerung: Kühl, trocken und lichtgeschützt lagern. Für Kinder unerreichbar aufbewahren. weitere Informationen: Mehr Info über das Räuchern findest Du auf unserer Website www.kräuterdrogerie.at
-  Updated: 2026-03-29T15:24:06Z
+  Updated: 2026-12-10T14:00:38Z
   Vendor: Die Kräuterdrogerie
   Product Type: Räucherwerk & Räuchermischungen
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0815/1705/2242/files/Sommersonne_RM_offen_Copyright-Christoph-Moser_Die-Kraeuterdrogerie.webp?v=1752586185
-  Price: 4,50 € EUR
+  Price: 4,90 € EUR
 - [Aquarius Deostick 60 g](https://shop.kraeuterdrogerie.at/products/aquarius-deostick-60-g): Veganer Bio Deostick belebender, frischer Duft Anhaltende, belebende Frische und wirksamer Schutz Ganz ohne Aluminiumsalze oder schädliche Konservierungsstoffe. Alle Inhaltstoffe außer dem unbedenklichen, beliebten Duft aus rein natürlichen Rohstoffen aus kontrolliert biologischem Anbau. Nach dem Duschen dünn auf die Achsel auftragen. Da das Deo ohne Alkohol auskommt, ist es auch für besonders empfindliche Haut geeignet. Anwendung: Einfach mit dem Finger nach oben schieben, kurz an der Achselhaut anwärmen und dünn auf die Achsel auftragen. Da das Deo ohne Alkohol auskommt, ist es auch für besonders empfindliche Haut geeignet. Der Papiercontainer ist zu 100% biologisch abbaubar. Die Rezeptur ist so konzipiert, dass das Deo bei Körpertemperatur zart schmilzt und sich gut auftragen lässt, aber trotzdem auch im Sommer nicht flüssig wird. Sollte es in der Sonne gelagert worden sein, bitte kurz in den Kühlschrank stellen (bitte auch bei Postlieferung im Sommer), dann wird es gleich wieder fest. Das Deo färbt, wie alle anderen HautSinn Deos nicht die Wäsche und ist zu 100% biologisch abbaubar. Inhalt nicht zu weit herausdrücken. Sollte der Stick sich nicht leicht hochdrücken lassen, kann man den geschlossenen Stick mit leichtem Druck auf einer geraden Oberflächen rollen, so löst sich der Inhalt und der Stick kann leicht hochgeschoben werden.
   Updated: 2026-11-05T14:35:25Z
   Vendor: Hautsinn
@@ -67,7 +67,7 @@
   Image: https://cdn.shopify.com/s/files/1/0815/1705/2242/files/aquarius-deostick_hautsinn_kraeuterdrogerie.jpg?v=1748587175
   Price: 11,99 € EUR
 - [Labdanum 20g Räucherwerk im Glas](https://shop.kraeuterdrogerie.at/products/labdanum-raeucherwerk-im-glas): Labdanum Räucherwerk Labdanum ist das Harz der Cistrose. Duftet balsamisch, warm, vanillig Fördert die Sinnlichkeit, aphrodisierend. Gut zu mischen mit Alant, Myrrhe, Damiana, Palo Santo, Holunder. Gut geeignet für sinnliche Abendräucherungen, Beruhigung, Erdung, Harmonisierung. Tipp: Im Tiefkühlfach aufbewahren, dann lässt es sich leichter verarbeiten. Füllmenge: 20g Mehr Info über das Räuchern finden Sie auf unserer Website
-  Updated: 2026-09-30T06:56:51Z
+  Updated: 2026-12-13T16:13:38Z
   Vendor: Die Kräuterdrogerie
   Product Type: Räucherwerk & Räuchermischungen
   Availability: Available
@@ -88,7 +88,7 @@
   Image: https://cdn.shopify.com/s/files/1/0815/1705/2242/files/Bahnhof-Apotheke_Ut_Oel_30ml_Die-Kraeuterdrogerie_a780cbeb-b498-4b38-ba0f-70c16df0bf35.webp?v=1751581350
   Price: 10,50 € EUR
 - [Rosenblüten](https://shop.kraeuterdrogerie.at/products/rosenblueten)
-  Updated: 2026-12-01T21:10:48Z
+  Updated: 2026-12-09T07:10:46Z
   Vendor: Die Kräuterdrogerie
   Product Type: Kräuter
   Availability: Available
@@ -154,7 +154,7 @@
     Availability: Available
     Price: 28,50 € EUR
 - [Berberitzenfrucht](https://shop.kraeuterdrogerie.at/products/berberitzenfrucht): Fructus Berberidis Bei leichten Verdauungsbeschwerden. Für eine Tasse Tee 2 Teelöffel voll mit kochendem Wasser übergießen und nach 10 Minuten abseihen. Nach Entnahme wieder gut verschließen. Für Kinder unerreichbar aufbewahren.
-  Updated: 2026-12-02T15:22:04Z
+  Updated: 2026-12-13T16:13:36Z
   Vendor: Die Kräuterdrogerie
   Product Type: Kräuter
   Availability: Available
@@ -362,7 +362,7 @@
   Image: https://cdn.shopify.com/s/files/1/0815/1705/2242/files/kd-tm-fitnesstee_Die-Kraeuterdrogerie_Copyright_Christoph-Moser.jpg?v=1748587394
   Price: 5,50 € EUR
 - [Blumige Minze – Erfrischender Kräutertee | Die Kräuterdrogerie](https://shop.kraeuterdrogerie.at/products/blumige-minze-50g): Die milde, blumige Variante des Klassikers. Ideal für den täglichen Genuss, heiß oder als Eistee. Jetzt Bio-Kräuter online kaufen.
-  Updated: 2026-10-13T21:20:56Z
+  Updated: 2026-12-12T14:17:45Z
   Vendor: Die Kräuterdrogerie
   Product Type: Teemischungen
   Availability: Available
@@ -493,7 +493,7 @@
   Image: https://cdn.shopify.com/s/files/1/0815/1705/2242/files/caveman-deostick_hautsinn_kraeuterdrogerie.jpg?v=1748587619
   Price: 11,99 € EUR
 - [Abwehrer Mundspray Dr. Neuburger 10ml](https://shop.kraeuterdrogerie.at/products/abwehrer-mundspray-dr-neuburger-10ml): Der Abwehrer ist ein antimikrobieller Mundspray für frischen Atem, der ein angenehm sauberes Mundgefühl erzeugt. Anwendung: 2 Sprühstöße in den Rachen und bei Bedarf wiederholen. Beruhigt Bisse und Stiche von Insekten bei lokaler Anwendung auf der Haut. Inhaltsstoffe: Der Abwehrer arbeitet mit Lärchenharz aus nachhaltiger Wildsammlung und wertvollem Propolis Extrakt.
-  Updated: 2026-11-16T14:52:45Z
+  Updated: 2026-12-09T13:24:15Z
   Vendor: Dr. Neuburger
   Product Type: Gesundheit
   Availability: Available
@@ -730,22 +730,22 @@
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0815/1705/2242/files/Hibiskusbluetenpulver.webp?v=1748588012
   Price: 3,50 € EUR
-- [Kiefernsprossen Räucherwerk 20g](https://shop.kraeuterdrogerie.at/products/kiefernsprossen-raeucherwerk-20g): Kiefernsprossen Räucherwerk Waldiger, warmer Duft. Kiefernsprossen sind die jungen Austriebe der Waldkiefer (Pinus sylvestris), die im Frühjahr gesammelt und anschließend getrocknet werden. Sie sind harzhaltig und enthalten ätherische Öle, die beim Verräuchern einen angenehm waldigen Duft verströmen! Mehr Info über das Räuchern finden Sie auf unserer Website www.kräuterdrogerie.at
-  Updated: 2026-11-25T12:09:46Z
+- [Kiefernsprossen Räucherwerk 20g](https://shop.kraeuterdrogerie.at/products/kiefernsprossen-raeucherwerk-20g): Kiefernsprossen RäucherwerkWaldiger, warmer Duft.Kiefernsprossen sind die jungen Austriebe der Waldkiefer (Pinus sylvestris), die im Frühjahr gesammelt und anschließend getrocknet werden. Sie sind harzhaltig und enthalten ätherische Öle, die beim Verräuchern einen angenehm waldigen Duft verströmen!Mehr Info über das Räuchern finden Sie auf unserer Website www.kräuterdrogerie.at
+  Updated: 2026-12-13T16:13:37Z
   Vendor: Die Kräuterdrogerie
   Product Type: Räucherwerk & Räuchermischungen
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0815/1705/2242/files/Kiefernsprossen.webp?v=1760181823
   Price: 3,50 € EUR
 - [Wertschätzung](https://shop.kraeuterdrogerie.at/products/wertschaetzung): Die Linde Wir alle wünschen uns, wertgeschätzt zu werden, so wie wir sind. Es ist ein Grundbedürfnis aller Lebewesen auf diesem Planeten und der Schlüssel für ein harmonisches Miteinander. Nur in einer wertschätzenden, wohlwollenden Atmosphäre können wir gedeihen und unsere besten Seiten entwickeln. Wertschätzung ist gleichsam eine Herz- und Geisteshaltung, auf die wir uns bewusst besinnen können: Wer und was ist es mir „wert“, meine Lebenszeit und meine Ressourcen zu investieren? Sie ist also ein Wegweiser, der uns zu einem (herz-)erfüllten Leben verhilft. Seit langer Zeit wird die Linde in Liedern besungen und in Mythen und Gedichten verehrt. Unter ihr saßen Alt und Jung beisammen, es wurde gelacht, getanzt und Hochzeit gefeiert. Noch heute ist sie der Mittelpunkt in vielen Dörfern und ein Symbol für Gemeinschaft, Miteinander und Heimat. So lädt die majestätische Linde uns ein, an ihren dicken Stamm anzulehnen und das sanfte Licht zu betrachten, das durch ihre freundlich grünen, herzförmigen Blätter fällt. Ihr Name bezieht sich auf ihr weiches, geschmeidiges Holz, das schon bei den Germanen als heilig galt. Ganz „linde“ zeigt sie uns, wie es sich anfühlt, von ihr umarmt zu werden. Damit öffnet sie uns ein Tor, uns selbst und andere wohlwollend zu betrachten und sich der Schätze, die jeder in sich trägt, bewusst zu werden und dankbar dafür zu sein. So fällt es uns leichter, unser Herz für die Bedürfnisse der anderen zu öffnen, denn es tut uns selbst gut, wenn wir ihnen zeigen, dass wir sie wertschätzen. Mit einem Lächeln, einer Umarmung oder diesem warmen Licht sagen wir: Ich mag Dich genauso wie Du bist! Die Linde wird begleitet von den herzwärmenden Ölen der Rosengeranie, von Tonka und Petit Grain. Allgäuer Heilkräuterkerzen werden in einer kleinen Manufaktur von Hand hergestellt, bestehen aus 100% pflanzlichem Stearin und einer auf das jeweilige Lebensthema abgestimmten Mischung aus Pflanzenauszügen, Heilkräuteressenzen, ätherischen Ölen und mehr. Die Wirkungsweise ist ähnlich einer feinen Räucherung: Transformiert durch das Feuer wird die Information und Schwingung der Auszüge freigesetzt und unterstützt geistige Intentionen und mentale Absichten. Allgäuer Heilkräuterkerzen sind keine Duftkerzen im klassischen Sinn, sie brennen bis zu 40 Stunden und sind tropffrei, solange sie keiner Zugluft ausgesetzt sind. Mehr über Allgäuer Heilkräuterkerzen.
-  Updated: 2026-11-25T09:55:25Z
+  Updated: 2026-12-13T16:13:35Z
   Vendor: Allgäuer Kräuterwerkstatt
   Product Type: Kerzen
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0815/1705/2242/files/wertschaetzung_06_800x800px.jpg?v=1748588040
   Price: 21,90 € EUR
 - [Eichenblätter](https://shop.kraeuterdrogerie.at/products/eichenblaetter)
-  Updated: 2026-12-02T18:54:48Z
+  Updated: 2026-12-13T08:03:56Z
   Vendor: Die Kräuterdrogerie
   Product Type: Kräuter
   Availability: Available
@@ -883,12 +883,12 @@
   Image: https://cdn.shopify.com/s/files/1/0815/1705/2242/files/ACHSELKUSS_Rose_top_SQ_Freig-Kopie.webp?v=1760352104
   Price: 16,90 € EUR
 - [Gelbwurz gemahlen  250g](https://shop.kraeuterdrogerie.at/products/gelbwurz-gemahlen-250g): Gelbwurz, ist ein Gewürz, das aus den getrockneten und pulverisierten Wurzeln der Kurkumapflanze gewonnen wird. Es ist vor allem für seine leuchtend goldgelbe Farbe bekannt, die von dem aktiven Inhaltsstoff Curcumin stammt. Geschmacklich ist gemahlene Kurkuma mild und leicht bitter, mit einem warmen, erdigen Aroma, das an eine Mischung aus Ingwer und Orange erinnert. Es ist weitaus milder als Ingwer und seine Hauptaufgabe ist es, eine subtile, warme Basis zu schaffen und Gerichten eine tiefgoldene Farbe zu verleihen. In der Küche ist Kurkumapulver ein unverzichtbarer Bestandteil fast jeder Curry-Mischung und findet breite Anwendung in südasiatischen, indischen und nordafrikanischen Gerichten. Es wird in Currys, Dals (Linsengerichten), Reisspeisen wie Pilaf, Suppen und Marinaden verwendet. Aufgrund seiner intensiven Färbekraft wird es auch als natürlicher Farbstoff eingesetzt. Auch außerhalb der Küche wird es in der Heilkunde geschätzt und ist ein Hauptbestandteil von "goldener Milch".
-  Updated: 2026-12-02T11:52:56Z
+  Updated: 2026-12-06T18:36:13Z
   Vendor: Die Kräuterdrogerie
   Product Type: Gewürze
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0815/1705/2242/files/Gelbwurzel-Kurkuma_KRT_offen_Copyright-Christoph-Moser_Die-Kraeuterdrogerie.webp?v=1752764054
-  Price: 15,00 € EUR
+  Price: 13,10 € EUR
 - [Soba Cha – 100g](https://shop.kraeuterdrogerie.at/products/soba-cha-100g)
   Updated: 2026-12-02T18:48:54Z
   Vendor: Die Kräuterdrogerie
@@ -995,7 +995,7 @@
     Availability: Available
     Price: 6,50 € EUR
 - [Gelbwurzel](https://shop.kraeuterdrogerie.at/products/gelbwurz): Curcumae xanthorrhizae rhizoma Zur Steigerung des Gallenflusses bei Verdauungsbeschwerden. Für eine Tasse Tee 1 Teelöffel voll mit Wasser kochen und nach 15 Minuten abseihen. Alle 2 Stunden 1 Esslöffel voll einnehmen. Nach Entnahme wieder gut verschließen. Für Kinder unerreichbar aufbewahren.
-  Updated: 2026-12-02T15:18:49Z
+  Updated: 2026-12-06T22:16:51Z
   Vendor: Die Kräuterdrogerie
   Product Type: Kräuter
   Availability: Available
@@ -1079,7 +1079,7 @@
     Availability: Available
     Price: 19,00 € EUR
 - [Ingwerwurzel](https://shop.kraeuterdrogerie.at/products/ingwerwurzel): Zingiberis rhizoma Zur Vorbeugung gegen die Symptome der Reisekrankheit, wie Schwindel, Übelkeit und Erbrechen. Für eine Tasse Tee 1 Teelöffel voll mit kochendem Wasser übergießen und nach 15 Minuten abseihen. Mehrmals täglich 1 Tasse Tee 1/2 Stunde vor den Mahlzeiten trinken. Nach Entnahme wieder gut verschließen. Für Kinder unerreichbar aufbewahren.
-  Updated: 2026-12-02T14:20:34Z
+  Updated: 2026-12-08T15:26:46Z
   Vendor: Die Kräuterdrogerie
   Product Type: Kräuter
   Availability: Available
@@ -1385,7 +1385,7 @@
   Image: https://cdn.shopify.com/s/files/1/0815/1705/2242/files/In-Balance-TM_offen_Copyright-Christoph-Moser_Die-Kraeuterdrogerie.webp?v=1760128765
   Price: 8,90 € EUR
 - [Imnu Tee – Die Immun-Power-Mischung | Die Kräuterdrogerie](https://shop.kraeuterdrogerie.at/products/imnutee-100g): Geballte Pflanzenkraft für Ihr Immunsystem. Hochwertige Kräuter, die Ihren Körper widerstandsfähig machen. Jetzt Imnu-Tee kaufen.
-  Updated: 2026-11-28T12:00:05Z
+  Updated: 2026-12-06T22:16:56Z
   Vendor: Die Kräuterdrogerie
   Product Type: Teemischungen
   Availability: Available
@@ -1551,12 +1551,12 @@
   Image: https://cdn.shopify.com/s/files/1/0815/1705/2242/files/Niermison_SonnenMoor_800ml_Die-Kraeuterdrogerie.webp?v=1760194933
   Price: 39,90 € EUR
 - [Frühlingszauber Räuchermischung 15g](https://shop.kraeuterdrogerie.at/products/fruehlingszauber-raeuchermischung-15g): Frühlingszauber Räuchermischung Bernstein, Iriswurzel, Birke, Schlüsselblume, Lindenblüte, Holunderholz, Gänseblümchen, Löwenzahnblüte, Kornblume Kräuterdrogerie Räucherwerk besteht aus hochwertigen Substanzen, die meisten der Kräuter werden nach den strengen Kriterien des Österreichischen oder Europäischen Arzneibuchs auf ihre Reinheit (Verunreinigungen und Rückstände) und vor allem auf ihren festgelegten Mindestanteil an wirksamen Inhaltsstoffen überprüft. Mehr Info über das Räuchern finden Sie auf unserer Website www.kräuterdrogerie.at
-  Updated: 2026-11-12T03:44:55Z
+  Updated: 2026-12-09T14:17:00Z
   Vendor: Die Kräuterdrogerie
   Product Type: Räucherwerk & Räuchermischungen
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0815/1705/2242/files/Fruehlingszauber_RM_offen_Copyright-Christoph-Moser_Die-Kraeuterdrogerie.webp?v=1752585893
-  Price: 4,50 € EUR
+  Price: 4,90 € EUR
 - [Allzweckreiniger Citrus 1l](https://shop.kraeuterdrogerie.at/products/emc-citrus-allzweckreiniger-1l): Probiotischer Reiniger mit Zitrusduft Ökolgisch & wasserschonend eMC Reiniger verringern die Wiederverschmutzung Qualität aus Österreich Kräuterdrogistinnen LIEBEN eMC-Reiniger! Sie bauen mit Hilfe probiotischer Mikroorganismen Verunreinigungen auf natürliche Weise ab. Die regelmäßige Anwendung fördert ein gesundes Raumklima in allen Bereichen des Alltags und wirkt nachhaltig, weil die Wiederverschmutzung verzögert wird. eMC Reiniger sind für's tägliche Putzen bestens geeignet und besonders sparsam in der Anwendung (1 Liter eMC Reiniger ergibt bis zu 1000 Liter gebrauchsfertige Lösung). Der eMC Allzweckreiniger Citrus ist optimal für die Reinigung in Sanitärräumen sowie im Haushalt und verleiht den Räumen einen angenehmen Citrus-Duft. Probiotische Mikroorganismen in den eMC Reinigern bauen Verunreinigungen auf natürliche Weise ab. Die regelmäßige Anwendung fördert ein gesundes Raumklima. Wir führen EM-Produkte seit vielen Jahren, haben umfassende Erfahrung und beraten Sie gerne. Informationen dazu finden Sie auch auf unserer Website kräuterdrogerie.at/effektive-mikroorganismen
   Updated: 2026-12-01T10:15:36Z
   Vendor: Multikraft
@@ -1607,7 +1607,7 @@
   Image: https://cdn.shopify.com/s/files/1/0815/1705/2242/files/Rose-Love-Khadi_kraeuterdrogerie.png?v=1748589045
   Price: 21,90 € EUR
 - [Gutschein für Produkte und Dienstleistungen der Kräuterdrogerie](https://shop.kraeuterdrogerie.at/products/gutschein): Freude schenken mit einem Gutschein für die Kräuterdrogerie! Gültig für das gesamte Angebot der Kräuterdrogerie, sowie die individuelle Ernährungsberatung.
-  Updated: 2026-10-28T19:42:15Z
+  Updated: 2026-12-12T16:30:44Z
   Vendor: Die Kräuterdrogerie
   Product Type: Gutscheine
   Availability: Available
@@ -1835,7 +1835,7 @@
     Availability: Available
     Price: 2,70 € EUR
 - [Punsch & Glüh – Winterlicher Gewürzgenuss | Die Kräuterdrogerie](https://shop.kraeuterdrogerie.at/products/punsch-glueh-100g): Die Basis für Ihren selbstgemachten Punsch oder Glühwein. Aromatische Gewürze für einen stimmungsvollen Winterabend.
-  Updated: 2026-06-12T14:52:59Z
+  Updated: 2026-12-09T13:24:28Z
   Vendor: Die Kräuterdrogerie
   Product Type: Teemischungen
   Availability: Available
@@ -1867,64 +1867,64 @@
 ## Collections
 
 - [Kräuter - Heilkräuter und Monodrogen](https://shop.kraeuterdrogerie.at/collections/kraeuter): Die Kräuterdrogerie bietet Heilkräuter & Monodrogen in Arzneibuchqualität. Wohltuend seit 1793 verbinden wir Tradition & Innovation für dein Wohlbefinden.
-  Updated: 2026-12-05T12:15:18Z
+  Updated: 2026-12-13T12:21:26Z
   Total Products: 167
 - [Ayurveda](https://shop.kraeuterdrogerie.at/collections/ayurveda): Ayurvedische Produkte, Gewürze und Literatur für Balance und Wohlbefinden. Lassen Sie sich von unseren Wiener Kräuterdrogistinnen beraten.
-  Updated: 2026-12-05T12:15:18Z
+  Updated: 2026-12-13T12:21:26Z
   Total Products: 110
 - [Gewürze](https://shop.kraeuterdrogerie.at/collections/gewuerze): Gewürze: Aroma und Gesundheit in Arzneibuch-Qualität Unsere Gewürze sind mehr als nur Würzmittel – sie sind oft von so hoher Reinheit und Qualität, dass sie den strengen Standards der Arzneibuchqualität (Arzneimittelqualität) entsprechen. Wir garantieren Frische, intensive Aromen und höchste Verträglichkeit. Entdecken Sie Einzelgewürze für die Gourmetküche, die ayurvedische Ernährung oder zur gezielten gesundheitlichen Anwendung. Seit 1793 steht die Kräuterdrogerie Wien für kompromisslose Qualität bei Kräutern und Gewürzen.
-  Updated: 2026-12-05T12:15:18Z
+  Updated: 2026-12-12T12:24:19Z
   Total Products: 118
 - [Ostern](https://shop.kraeuterdrogerie.at/collections/ostern): Besondere Kräuter, Tees und Dekoratives für Ostern. Natürliche Geschenke und Frühlingsprodukte von Ihrer Kräuterdrogerie. Jetzt entdecken!
   Updated: 2026-10-24T08:08:21Z
   Total Products: 11
 - [Immunsystem](https://shop.kraeuterdrogerie.at/collections/immunsystem): Immunsystem: Stärken Sie Ihre Abwehrkräfte natürlich Ein starkes Immunsystem ist die beste Gesundheitsvorsorge. In dieser Kollektion finden Sie gezielt Produkte zur Stärkung Ihrer Abwehrkräfte: Stärkende Tees, spezielle Heilkräuterwie Echinacea oder Zistrose, Tinkturen, Oxymel und essentielle Mikronährstoffe. Wir kombinieren traditionelles Kräuterwissen mit modernen Nahrungsergänzung-Erkenntnissen, um Ihnen die beste natürliche Unterstützung aus unserer Drogerie in Wien zu bieten.
-  Updated: 2026-11-29T12:22:03Z
+  Updated: 2026-12-10T12:19:28Z
   Total Products: 31
 - [Naturkosmetik](https://shop.kraeuterdrogerie.at/collections/naturkosmetik): Hochwertige Naturkosmetik für Gesicht und Körper. Sanfte Pflege mit der Kraft der Kräuter. Biologisch und nachhaltig aus Wien.
-  Updated: 2026-12-03T21:42:33Z
+  Updated: 2026-12-13T12:21:26Z
   Total Products: 478
 - [Medizinalkräuter](https://shop.kraeuterdrogerie.at/collections/medizinalkraeuter): Echte Medizinalkräuter und Monodrogen in Arzneibuch-Qualität. Expertenberatung seit 1793 in Ihrer Kräuterdrogerie Wien.
-  Updated: 2026-12-05T12:15:18Z
+  Updated: 2026-12-13T12:21:26Z
   Total Products: 107
 - [Räuchern](https://shop.kraeuterdrogerie.at/collections/raeuchern): Alles zum Thema Räuchern: Harze, Kräuter, Kohle und Zubehör. Für eine klärende Atmosphäre – Beratung in der Kräuterdrogerie Wien.
-  Updated: 2026-12-05T12:15:18Z
+  Updated: 2026-12-13T16:43:40Z
   Total Products: 155
 - [Aromatherapie](https://shop.kraeuterdrogerie.at/collections/aromatherapie): Tauchen Sie in die Welt der Aromatherapie ein! Naturreine Ätherische Öle, Duftmischungen und Expertenberatung von der Kräuterdrogerie Wien.
-  Updated: 2026-12-03T12:20:41Z
+  Updated: 2026-12-11T12:26:13Z
   Total Products: 162
 - [Frauenleben](https://shop.kraeuterdrogerie.at/collections/frauenleben): Das Frauenleben natürlich begleiten: Menstruation, Geburt & Menopause Die Kräuterdrogerie Wien ist Ihr Spezialist für die Begleitung des Frauenlebens durch die Kraft der Natur. In dieser umfassenden Kollektion finden Sie alles von sanfter Unterstützung während der Menstruation bis hin zur Begleitung durch die Menopause. Wir bieten spezielle Heilkräuter, Teemischungen und Tinkturen, oft basierend auf traditionellem Hebammenwissen (wie den Stadelmann Aromamischungen). Vertrauen Sie auf unser fundiertes Kräuterwissen und unsere persönliche Beratung, um die Herausforderungen jeder Lebensphase wohltuend zu meistern.
-  Updated: 2026-12-05T12:15:18Z
+  Updated: 2026-12-13T12:21:26Z
   Total Products: 92
 - [Rund um die Geburt](https://shop.kraeuterdrogerie.at/collections/rund-um-die-geburt): Produkte rund um die Geburt: Stadelmann Aromamischungen, Kräuter und Tees für Schwangerschaft, Geburt & Stillzeit. Beratung in Wien.
-  Updated: 2026-12-03T12:20:41Z
+  Updated: 2026-12-11T12:26:13Z
   Total Products: 66
 - [Bücher](https://shop.kraeuterdrogerie.at/collections/buecher): Geballtes Kräuterwissen, Rezepte & Infos zu Naturkosmetik und Räuchern. Die Fachliteratur Ihrer Kräuterdrogerie Wien seit 1793.
   Updated: 2026-10-23T14:45:00Z
   Total Products: 48
 - [Teemischungen](https://shop.kraeuterdrogerie.at/collections/teemischungen): Unsere beliebten, frisch gemischten Teemischungen. Heiltees, Genusstees und Kräutermischungen in bester Qualität seit 1793.
-  Updated: 2026-12-05T12:15:18Z
+  Updated: 2026-12-13T12:21:26Z
   Total Products: 103
 - [10% MwSt](https://shop.kraeuterdrogerie.at/collections/10-mwst): Produkte mit 10% MwSt innerhalb Österreichs
-  Updated: 2026-12-05T12:15:18Z
+  Updated: 2026-12-13T12:21:26Z
   Total Products: 412
 - [Lebensmittel](https://shop.kraeuterdrogerie.at/collections/lebensmittel): Ausgewählte, natürliche Lebensmittel in bester Qualität: Superfoods, Tees und besondere Zutaten für die gesunde Küche. Jetzt in Wien shoppen!
-  Updated: 2026-12-04T12:28:21Z
+  Updated: 2026-12-13T16:39:33Z
   Total Products: 198
 - [Bitterstoffe](https://shop.kraeuterdrogerie.at/collections/bitterstoffe): Stärken Sie Ihre Verdauung natürlich mit Bitterstoffen. Entdecken Sie Tinkturen und Pulver, empfohlen von unseren Kräuterexperten. Jetzt bestellen!
   Updated: 2026-12-05T12:15:18Z
   Total Products: 15
 - [Basisches](https://shop.kraeuterdrogerie.at/collections/basisches): Basische Produkte für mehr Balance und Säure-Basen-Haushalt. Hochwertige Salze, Bäder & mehr von Ihrer Kräuterdrogerie in Wien.
-  Updated: 2026-11-07T12:20:49Z
+  Updated: 2026-12-13T16:39:33Z
   Total Products: 32
 - [Gewürzmischungen](https://shop.kraeuterdrogerie.at/collections/gewuerzmischungen): Unsere beliebten, frisch gemischten Gewürzmischungen. Großteils in Arzneimittelqualität, perfekt zum Kochen und Würzen. Kräuterdrogerie Wien.
-  Updated: 2026-11-30T12:26:46Z
+  Updated: 2026-12-12T12:24:19Z
   Total Products: 36
 - [Spagyrische Essenzen](https://shop.kraeuterdrogerie.at/collections/spagyrische-essenzen): Hochwertige Spagyrische Essenzen in bester Qualität. Traditionelle Pflanzenheilkunde von der Kräuterdrogerie Wien. Jetzt entdecken!
-  Updated: 2026-11-03T12:21:52Z
+  Updated: 2026-12-11T12:26:13Z
   Total Products: 42
 - [Sommer](https://shop.kraeuterdrogerie.at/collections/sommer): Natürliche Sommerprodukte: Heilkräuter, Sonnencreme, Insektenschutz & Pflege für einen gesunden, entspannten Sommer aus der Kräuterdrogerie.
-  Updated: 2026-12-03T12:20:41Z
+  Updated: 2026-12-12T12:24:19Z
   Total Products: 38
 - [Allergie](https://shop.kraeuterdrogerie.at/collections/allergie): Natürliche Unterstützung bei Allergien. Entdecken Sie ausgewählte Heilkräuter, Mischungen und ätherische Öle von der Kräuterdrogerie in Wien. Jetzt online bestellen!
   Updated: 2026-11-24T12:19:14Z
@@ -1936,52 +1936,52 @@
   Updated: 2026-12-04T12:28:21Z
   Total Products: 28
 - [Körperpflege](https://shop.kraeuterdrogerie.at/collections/koerperpflege): Körperpflege: Das Beste der Natur für Ihren Körper Von Kopf bis Fuß perfekt gepflegt – unsere Körperpflege-Kollektion umfasst alles, was Ihre Haut braucht. Von sanften Seifen und Duschbutter über feuchtigkeitsspendende Lotionen und Körperöle. Wir setzen auf biologische, natürliche Inhaltsstoffe und die wirksame Kraft unserer Heilkräuter und Pflanzenextrakte. Erleben Sie Naturkosmetik in bester Qualität.
-  Updated: 2026-12-03T12:20:41Z
+  Updated: 2026-12-13T12:21:26Z
   Total Products: 467
 - [Made in Vienna](https://shop.kraeuterdrogerie.at/collections/made-in-vienna): Entdecken Sie unsere Produkte, die mit Liebe und Expertise direkt in Wien hergestellt wurden. Tradition und Qualität seit 1793.
-  Updated: 2026-12-05T12:15:18Z
+  Updated: 2026-12-13T12:21:26Z
   Total Products: 440
 - [Kleine Kooperativen](https://shop.kraeuterdrogerie.at/collections/kleine-kooperativen): Entdecken Sie Produkte aus kleinen, nachhaltigen Kooperativen. Unterstützen Sie regionale Qualität und faire Herstellung in Wien.
-  Updated: 2026-11-16T12:18:20Z
+  Updated: 2026-12-13T12:21:26Z
   Total Products: 17
 - [Conditioner](https://shop.kraeuterdrogerie.at/collections/conditioner): Natürliche Conditioner für gesundes, glänzendes Haar. Hochwertige, biologische Naturkosmetik und Haarpflege aus Wien. Jetzt entdecken!
-  Updated: 2026-11-27T12:27:14Z
+  Updated: 2026-12-13T12:21:26Z
   Total Products: 19
 - [Süßungsmittel](https://shop.kraeuterdrogerie.at/collections/suessungsmittel): Natürliche Süßungsmittel: Honig, Sirup und gesunde Alternativen zu Zucker. Für bewusste Ernährung. Jetzt in Wien entdecken!
-  Updated: 2026-12-03T12:20:41Z
+  Updated: 2026-12-09T14:17:23Z
   Total Products: 13
 - [Ätherische Öle](https://shop.kraeuterdrogerie.at/collections/aetherische-oele): Reine, hochwertige Ätherische Öle für Aromatherapie, Kosmetik und Wohlbefinden. Ihr Spezialist seit 1793 in Wien. Jetzt Öle kaufen!
-  Updated: 2026-12-03T12:20:41Z
+  Updated: 2026-12-13T12:21:26Z
   Total Products: 106
 - [Nahrungsergänzung & Mikronährstoffe](https://shop.kraeuterdrogerie.at/collections/nahrungsergaenzung): Hochwertige Mikronährstoffe und Nahrungsergänzungsmittel für Ihre Gesundheit. Expertenberatung in der Kräuterdrogerie Wien seit 1793.
-  Updated: 2026-12-02T12:21:19Z
+  Updated: 2026-12-11T12:26:13Z
   Total Products: 194
 - [Nicht Vorrätig](https://shop.kraeuterdrogerie.at/collections/nicht-vorraetig): Diese Produkte sind aktuell leider nicht vorrätig. Wir arbeiten daran, sie schnellstmöglich wieder für Sie in Wien verfügbar zu machen.
-  Updated: 2026-12-04T12:28:21Z
-  Total Products: 514
+  Updated: 2026-12-13T16:45:32Z
+  Total Products: 530
 - [Herbst](https://shop.kraeuterdrogerie.at/collections/herbst): Stärken Sie Ihr Immunsystem für den Herbst! Tees, stärkende Kräuter und Vitamine für die kalte Jahreszeit. Jetzt vorsorgen!
-  Updated: 2026-12-05T12:15:18Z
+  Updated: 2026-12-13T12:21:26Z
   Total Products: 144
 - [Grand Cru](https://shop.kraeuterdrogerie.at/collections/grand-cru): Die erlesensten Ätherischen Öle in Grand Cru Qualität. Reinheit und höchste Potenz für anspruchsvolle Aromatherapie. Jetzt entdecken!
-  Updated: 2026-11-05T12:30:04Z
+  Updated: 2026-12-09T12:22:54Z
   Total Products: 30
 - [Geringer Lagerbestand](https://shop.kraeuterdrogerie.at/collections/geringer-lagerbestand)
-  Updated: 2026-12-03T15:19:32Z
-  Total Products: 215
+  Updated: 2026-12-13T18:05:20Z
+  Total Products: 219
 - [Neu im Sortiment](https://shop.kraeuterdrogerie.at/collections/neu-im-sortiment): Entdecken Sie die neuesten Naturprodukte der Kräuterdrogerie! Heilkräuter, Kosmetik und mehr – frisch für Sie in Wien eingetroffen.
-  Updated: 2026-12-05T12:15:18Z
+  Updated: 2026-12-13T16:43:40Z
   Total Products: 2396
 - [Angebote](https://shop.kraeuterdrogerie.at/collections/deals): Angebote: ausgewählte Produkte aus Kräutern, Naturkosmetik &amp; Lebensmitteln zu attraktiven Preisen – Qualität zum Vorteilspreis.
   Updated: 2026-11-11T18:25:53Z
   Total Products: 7
 - [Stadelmann Aromamischungen](https://shop.kraeuterdrogerie.at/collections/stadelmann-aromamischungen): Original Stadelmann Aromamischungen und Öle für Schwangerschaft, Geburt und Alltag. Qualität, auf die Du vertrauen kannst.
-  Updated: 2026-12-03T12:20:41Z
+  Updated: 2026-12-11T12:26:13Z
   Total Products: 58
 - [Kerzen](https://shop.kraeuterdrogerie.at/collections/kerzen): Natürliche Bienenwachs- und Duftkerzen für eine gemütliche Atmosphäre. Umweltfreundlich und von Hand gefertigt. Jetzt in Wien kaufen.
-  Updated: 2026-12-04T12:28:21Z
+  Updated: 2026-12-13T12:21:26Z
   Total Products: 49
 - [Alle Produkte](https://shop.kraeuterdrogerie.at/collections/alle-produkte): Entdecken Sie alle Heilkräuter, Naturkosmetik, Ätherischen Öle und Räuchermischungen der Kräuterdrogerie – wohltuend seit 1793 in Wien. Beratung inklusive!
-  Updated: 2026-12-05T12:15:18Z
+  Updated: 2026-12-13T16:43:40Z
   Total Products: 2396
 - [1001 Organic](https://shop.kraeuterdrogerie.at/collections/1001-organic): Hochwertige 1001 Organic Naturprodukte. Entdecken Sie Bio-Qualität für Kosmetik und Wohlbefinden bei der Kräuterdrogerie in Wien.
   Updated: 2026-06-02T13:40:36Z
@@ -1993,7 +1993,7 @@
   Updated: 2026-11-25T12:18:23Z
   Total Products: 19
 - [Deodorants](https://shop.kraeuterdrogerie.at/collections/deodorants): Sanfte und effektive Deodorants ohne Aluminium. Nur natürliche Inhaltsstoffe von Ihrer Kräuterdrogerie für den ganzen Tag.
-  Updated: 2026-11-27T12:27:14Z
+  Updated: 2026-12-12T12:24:19Z
   Total Products: 126
 - [Diffuser Vernebler Zerstäuber](https://shop.kraeuterdrogerie.at/collections/diffuser-vernebler-zerstauber): Für die feine Verteilung Ätherischer Öle: Hochwertige Diffuser, Vernebler & Zerstäuber. Beratung zu Duftgeräten in Wien.
   Updated: 2026-10-23T11:20:43Z
@@ -2002,22 +2002,22 @@
   Updated: 2026-09-19T11:16:06Z
   Total Products: 12
 - [Duftlampen](https://shop.kraeuterdrogerie.at/collections/duftlampen): Entspannung pur: Schöne Duftlampen für Ihre Aromatherapie. Sanfte Beduftung mit Ätherischen Ölen. Jetzt bei uns in Wien kaufen.
-  Updated: 2026-11-21T12:16:54Z
+  Updated: 2026-12-07T12:20:31Z
   Total Products: 9
 - [Duftmischung](https://shop.kraeuterdrogerie.at/collections/duftmischung): Fertige, naturreine Duftmischungen für Diffuser, Lampen oder Sauna. Erleben Sie die Kraft der Aromatherapie von der Kräuterdrogerie Wien.
-  Updated: 2026-11-29T12:22:03Z
+  Updated: 2026-12-11T12:26:13Z
   Total Products: 46
 - [Duftsackerl](https://shop.kraeuterdrogerie.at/collections/duftsackerl): Natürliche Duftsackerl für frische Wäsche, Schränke oder als Mottenabwehr. Gefüllt mit duftenden Blüten und Kräutern. Jetzt entdecken!
   Updated: 2026-09-19T11:16:06Z
   Total Products: 2
 - [Effektive Mikroorganismen](https://shop.kraeuterdrogerie.at/collections/effektive-mikroorganismen): EM-Produkte für Haus, Garten & Wohlbefinden. Fördern Sie gesunde Prozesse mit Effektiven Mikroorganismen. Kompetente Beratung in Wien.
-  Updated: 2026-11-05T12:30:04Z
+  Updated: 2026-12-13T12:21:26Z
   Total Products: 80
 - [Verdauung](https://shop.kraeuterdrogerie.at/collections/verdauung): Natürliche Unterstützung für eine gesunde Verdauung. Kräuter, Tees und Bitterstoffe, empfohlen von Deinen Kräuterexperten in Wien.
-  Updated: 2026-12-05T12:15:18Z
+  Updated: 2026-12-11T12:26:13Z
   Total Products: 32
 - [Zahnpflege](https://shop.kraeuterdrogerie.at/collections/zahnpflege): Zahnpflege: Natürliche Produkte für ein gesundes Lächeln Unsere Zahnpflege-Kollektion bietet Zahnpasten und Mundpflege ohne aggressive Inhaltsstoffe, mit der reinigenden und pflegenden Kraft von Kräutern und Mineralien.
-  Updated: 2026-10-01T11:22:52Z
+  Updated: 2026-12-09T12:22:54Z
   Total Products: 10
 - [Ratgeber](https://shop.kraeuterdrogerie.at/collections/ratgeber): Fundiertes Wissen: Ratgeber zu Heilkräutern, Aromatherapie und Naturkosmetik. Die Fachliteratur Deiner Kräuterdrogerie Wien.
   Updated: 2025-10-21T23:46:28Z
@@ -2026,7 +2026,7 @@
   Updated: 2026-12-02T18:10:39Z
   Total Products: 8
 - [Räucherzubehör](https://shop.kraeuterdrogerie.at/collections/raeucherzubehor): Das passende Zubehör für Ihr Räucherritual: Kohle, Sand, Zangen und Siebstövchen. Qualität und Beratung in der Kräuterdrogerie Wien.
-  Updated: 2026-12-01T12:37:42Z
+  Updated: 2026-12-13T12:21:26Z
   Total Products: 42
 - [Hanfprodukte](https://shop.kraeuterdrogerie.at/collections/hanfprodukte): Hochwertige Hanfprodukte: CBD-Öle, Kosmetik und Lebensmittel. Expertise und natürliche Qualität von der Kräuterdrogerie Wien.
   Updated: 2026-11-22T15:32:26Z
@@ -2056,46 +2056,46 @@
   Updated: 2026-10-06T11:18:42Z
   Total Products: 24
 - [Räuchermischungen](https://shop.kraeuterdrogerie.at/collections/raeuchermischungen): Unsere beliebten, handgemischten Räuchermischungen für Reinigung, Entspannung und Ritual. Tradition seit 1793. Jetzt in Wien und online kaufen!
-  Updated: 2026-12-05T12:15:18Z
+  Updated: 2026-12-13T16:43:40Z
   Total Products: 20
 - [Raumsprays](https://shop.kraeuterdrogerie.at/collections/raumsprays): Natürliche Raumsprays mit Ätherischen Ölen für ein angenehmes Raumklima. Frische Düfte und klärende Mischungen. Jetzt in Wien kaufen!
   Updated: 2026-11-23T12:20:43Z
   Total Products: 43
 - [Körper & Massageöle](https://shop.kraeuterdrogerie.at/collections/koerper-massageoele): Hochwertige Körper- und Massageöle mit naturreinen ätherischen Ölen und Pflanzenextrakten. Entspannung und Pflege aus Wien.
-  Updated: 2026-12-01T12:37:42Z
+  Updated: 2026-12-10T12:19:28Z
   Total Products: 56
 - [Räucherstäbchen](https://shop.kraeuterdrogerie.at/collections/raeucherstabchen): Natürliche Räucherstäbchen aus Harzen und Kräutern. Für sanfte Beduftung und Entspannung. Jetzt online bei uns in Wien bestellen.
-  Updated: 2026-12-03T12:20:41Z
+  Updated: 2026-12-12T12:24:19Z
   Total Products: 24
 - [Ernährung](https://shop.kraeuterdrogerie.at/collections/ernaehrung): Bewusste Ernährung beginnt hier: Ausgewählte Lebensmittel, Öle, Tees und Superfoods für Ihre gesunde Küche. Jetzt online kaufen!
   Updated: 2025-10-21T23:31:28Z
   Total Products: 0
 - [Shampoo & Festes Shampoo](https://shop.kraeuterdrogerie.at/collections/shampoo-festes-shampoo): Natürliches Shampoo und festes Shampoo ohne Silikone. Für eine sanfte und effektive Haarpflege. Jetzt in Wien bestellen!
-  Updated: 2026-11-29T12:22:03Z
+  Updated: 2026-12-13T12:21:26Z
   Total Products: 43
 - [Seife & Duschbutter](https://shop.kraeuterdrogerie.at/collections/seife-duschbutter): Natürliche Seifen und pflegende Duschbutter. Sanfte Reinigung und Pflege mit biologischen Ölen. Jetzt online von der Kräuterdrogerie!
   Updated: 2026-12-02T18:10:39Z
   Total Products: 96
 - [Hautpflege](https://shop.kraeuterdrogerie.at/collections/hautpflege): Umfassende Naturkosmetik für jeden Hauttyp. Cremes, Öle und Seren mit der besten Kraft der Kräuter. Beratung in der Kochgasse 34.
-  Updated: 2026-12-03T12:20:41Z
+  Updated: 2026-12-10T12:19:28Z
   Total Products: 101
 - [Räucherwerk](https://shop.kraeuterdrogerie.at/collections/raeucherwerk): Hochwertiges Räucherwerk, Harze und Kräuter. Klären Sie Ihre Räume und schaffen Sie eine bewusste Atmosphäre. Jetzt in Wien entdecken!
-  Updated: 2026-12-05T12:15:18Z
+  Updated: 2026-12-13T16:43:40Z
   Total Products: 69
 - [Fußpflege](https://shop.kraeuterdrogerie.at/collections/fusspflege): Wohltuende Fußpflege mit der Kraft der Natur. Entdecken Sie Balsame, Salze und Cremes für gepflegte und entspannte Füße.
-  Updated: 2026-10-10T11:17:06Z
+  Updated: 2026-12-10T12:19:28Z
   Total Products: 4
 - [Intimpflege](https://shop.kraeuterdrogerie.at/collections/intimpflege): Sanfte, natürliche Intimpflege ohne unnötige Zusätze. Für ein gutes Gefühl und sensibles Wohlbefinden. Jetzt online entdecken!
-  Updated: 2026-12-02T12:21:19Z
+  Updated: 2026-12-11T12:26:13Z
   Total Products: 12
 - [Gesichtspflege](https://shop.kraeuterdrogerie.at/collections/gesichtspflege): Hochwertige, natürliche Gesichtspflege aus biologischen Inhaltsstoffen. Für jeden Hauttyp die passende Creme oder das passende Serum finden.
-  Updated: 2026-10-24T08:08:54Z
+  Updated: 2026-12-13T12:21:26Z
   Total Products: 69
 - [Haarpflege](https://shop.kraeuterdrogerie.at/collections/haarpflege): Natürliche Haarpflege für Glanz und Volumen. Biologische Shampoos und Spülungen, die Ihr Haar sanft pflegen. Jetzt in Wien kaufen!
-  Updated: 2026-11-27T12:27:14Z
+  Updated: 2026-12-13T12:21:26Z
   Total Products: 103
 - [Handpflege](https://shop.kraeuterdrogerie.at/collections/handpflege): Natürliche Handpflege: Cremes, Balsame und Seifen, die Ihre Hände geschmeidig pflegen und schützen. Entdecken Sie unser Sortiment.
-  Updated: 2026-11-23T12:20:43Z
+  Updated: 2026-12-07T12:20:31Z
   Total Products: 16
 - [Lippenpflege](https://shop.kraeuterdrogerie.at/collections/lippenpflege): Natürliche Lippenpflege mit Bienenwachs und Pflanzenölen. Schützt und pflegt Ihre Lippen sanft. Jetzt online von der Kräuterdrogerie!
   Updated: 2026-11-06T12:19:59Z
@@ -2104,25 +2104,25 @@
   Updated: 2026-09-10T08:14:21Z
   Total Products: 3
 - [Dekorative Kosmetik](https://shop.kraeuterdrogerie.at/collections/dekorative-kosmetik): Natürliche Schönheit mit dekorativer Kosmetik. Entdecken Sie biologisches Make-up, Lippenstifte und Puder für jeden Anlass.
-  Updated: 2026-10-21T11:19:44Z
+  Updated: 2026-12-10T12:19:28Z
   Total Products: 62
 - [Menstruation](https://shop.kraeuterdrogerie.at/collections/menstruation): Sanfte Unterstützung während der Menstruation. Entspannende Tees, Kräuter und natürliche Produkte für Ihr Wohlbefinden. Jetzt in Wien!
-  Updated: 2026-12-05T12:15:18Z
+  Updated: 2026-12-13T12:21:26Z
   Total Products: 7
 - [Menopause](https://shop.kraeuterdrogerie.at/collections/menopause): Natürliche Begleitung durch die Menopause. Wohltuende Kräuter, Tees und Essenzen zur Unterstützung in dieser Lebensphase.
   Updated: 2025-10-21T23:44:14Z
   Total Products: 0
 - [HautSinn](https://shop.kraeuterdrogerie.at/collections/hautsinn): HautSinn: Premium Bio-Naturkosmetik, von Hand in Wien hergestellt. Entdecke den Testsieger Shampoos, pflegende Öle & Zero Waste Seifen der Wiener Manufaktur.
-  Updated: 2026-11-27T12:27:14Z
+  Updated: 2026-12-12T12:24:19Z
   Total Products: 128
 - [APPPlaza - Best Sellers](https://shop.kraeuterdrogerie.at/collections/appplaza-best-sellers)
-  Updated: 2026-12-05T12:15:18Z
+  Updated: 2026-12-13T16:43:40Z
   Total Products: 2396
 - [AVADA - Best Sellers](https://shop.kraeuterdrogerie.at/collections/avada-best-sellers)
-  Updated: 2026-12-05T12:15:18Z
+  Updated: 2026-12-13T16:43:40Z
   Total Products: 2396
 - [20%](https://shop.kraeuterdrogerie.at/collections/20)
-  Updated: 2026-12-05T12:15:18Z
+  Updated: 2026-12-13T16:39:33Z
   Total Products: 1587
 
 ## Store Pages
