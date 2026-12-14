@@ -6,7 +6,7 @@
 - Timezone: Asia/Kolkata
 - Created At: 2026-10-06T05:57:22Z
 - Contact Email: hello@garimas.com
-- Updated At: 2026-12-06T01:05:10.087Z
+- Updated At: 2026-12-14T00:54:48.849Z
 
 ## Products
 
@@ -240,12 +240,12 @@
   Image: https://cdn.shopify.com/s/files/1/0783/1175/1734/files/20250515_125948.jpg?v=1791478865
   Price: ₹1,499.00 INR
 - [Silver Plated Aqua Yellow American Diamond Necklace Set | GARIMAS](https://garimas.in/products/silver-plated-aqua-yellow-stone-american-diamond-necklace-sets): Discover a silver plated American diamond necklace set with aqua yellow stones at GARIMAS. Complete celebration outfits with coordinated jewellery.
-  Updated: 2026-11-06T14:09:46Z
+  Updated: 2026-12-10T10:27:25Z
   Vendor: GARIMAS
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0783/1175/1734/files/20250515_131144.jpg?v=1791478871
-  Price: ₹499.00 INR
+  Price: ₹999.00 INR
 - [Sky Blue Bow and Flower Hair Clip Set for Girls | GARIMAS](https://garimas.in/products/sky-blue-hair-clip-set-for-girls-adorable-bow-and-flower-designs-hair-pin-soft-with-pearl-beads-lightweight-and-stylish-for-party): Shop sky blue hair clips for girls with bow and flower designs and pearl bead details at GARIMAS. A playful accessory set for parties and ceremonies.
   Updated: 2026-11-06T14:09:46Z
   Vendor: GARIMAS
@@ -386,14 +386,14 @@
   Image: https://cdn.shopify.com/s/files/1/0783/1175/1734/files/garimas-ivory-cream-geometric-drop-earrings.png?v=1792056564
   Price: ₹399.00 INR
 - [Blush Pink Geometric Drop Earrings](https://garimas.in/products/blush-pink-geometric-drop-earrings): Add a soft pink accent to your jewellery collection with these blush pink geometric drop earrings from GARIMAS. The design features rectangular tops, round drops and gold-tone borders.Colour: Blush pinkStyle: Geometric drop earringsMaterial: To be confirmed
-  Updated: 2026-11-06T12:56:20Z
+  Updated: 2026-12-08T13:49:05Z
   Vendor: GARIMAS
   Product Type: Earrings
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0783/1175/1734/files/garimas-blush-pink-geometric-drop-earrings.png?v=1792056571
   Price: ₹399.00 INR
 - [Floral Iridescent Teardrop Earrings](https://garimas.in/products/floral-iridescent-teardrop-earrings): Bring floral detail and iridescent shine to your look with these drop earrings from GARIMAS. Flower-shaped tops are paired with luminous teardrop-shaped dangles and gold-tone accents.Style: Floral drop earringsFinish: Iridescent appearanceMaterial: To be confirmed
-  Updated: 2026-11-06T15:38:44Z
+  Updated: 2026-12-08T13:48:35Z
   Vendor: GARIMAS
   Product Type: Earrings
   Availability: Available
@@ -651,42 +651,42 @@
   Image: https://cdn.shopify.com/s/files/1/0783/1175/1734/files/garimas-kolkata-handmade-necklace-set-9.png?v=1793198997
   Price: ₹299.00 INR
 - [Christmas Tree Pendant Necklace Set for Women | GARIMAS](https://garimas.in/products/garimas-christmas-tree-pendant-necklace-and-earrings-set-red-star): Shop GARIMAS Christmas tree pendant and earring set with festive red and green details. A cheerful Christmas jewellery gift for her at ₹299.
-  Updated: 2026-11-06T03:56:28Z
+  Updated: 2026-12-08T13:53:57Z
   Vendor: GARIMAS
   Product Type: Necklace Sets
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0783/1175/1734/files/Garimas2.png?v=1793291491
   Price: ₹299.00 INR
 - [Red Christmas Bell Pendant Necklace and Earrings Set | GARIMAS](https://garimas.in/products/garimas-red-christmas-bell-pendant-necklace-and-earrings-set): Shop GARIMAS red Christmas bell pendant necklace and matching earrings. Festive gold-tone holiday jewellery and a sweet gift for her at ₹299.
-  Updated: 2026-11-06T14:09:31Z
+  Updated: 2026-12-08T13:53:56Z
   Vendor: GARIMAS
   Product Type: Necklace Sets
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0783/1175/1734/files/Garimas6.png?v=1793291502
   Price: ₹299.00 INR
 - [Santa Pendant Necklace and Christmas Tree Earrings Set | GARIMAS](https://garimas.in/products/garimas-santa-pendant-necklace-with-christmas-tree-earrings-set): Shop GARIMAS Santa pendant necklace with colourful Christmas tree earrings. A playful festive jewellery set and Christmas gift for her at ₹299.
-  Updated: 2026-11-06T14:09:34Z
+  Updated: 2026-12-08T13:53:55Z
   Vendor: GARIMAS
   Product Type: Necklace Sets
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0783/1175/1734/files/Garimas1.png?v=1793291512
   Price: ₹299.00 INR
 - [Green Christmas Tree Pendant Necklace Set with Earrings | GARIMAS](https://garimas.in/products/garimas-green-christmas-tree-necklace-and-multicolour-stone-earrings-set): Shop GARIMAS green Christmas tree pendant necklace and matching multicolour accent earrings. A festive jewellery set for holiday looks at ₹299.
-  Updated: 2026-11-02T23:46:40Z
+  Updated: 2026-12-08T13:53:56Z
   Vendor: GARIMAS
   Product Type: Necklace Sets
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0783/1175/1734/files/Garimas4.png?v=1793291528
   Price: ₹299.00 INR
 - [Santa Face Pendant Necklace and Red Bell Earrings Set | GARIMAS](https://garimas.in/products/garimas-santa-face-pendant-necklace-and-red-bell-earrings-set): Shop GARIMAS Santa face pendant necklace with red Christmas bell earrings. A cheerful festive accessory and gift for her, priced at ₹299.
-  Updated: 2026-11-06T14:09:32Z
+  Updated: 2026-12-08T13:53:57Z
   Vendor: GARIMAS
   Product Type: Necklace Sets
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0783/1175/1734/files/Garimas3.png?v=1793291539
   Price: ₹299.00 INR
 - [Santa Pendant Necklace and Christmas Tree Earrings Set | GARIMAS](https://garimas.in/products/garimas-santa-pendant-necklace-and-red-star-christmas-tree-earrings-set): Shop GARIMAS Santa pendant necklace with red star Christmas tree earrings. A festive red and green jewellery set and gift for her at ₹299.
-  Updated: 2026-11-06T14:09:34Z
+  Updated: 2026-12-08T13:53:55Z
   Vendor: GARIMAS
   Product Type: Necklace Sets
   Availability: Available
@@ -699,13 +699,6 @@
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0783/1175/1734/files/Pink_butterfly_crackle_glass_bracelet-3.png?v=1794461776
   Price: ₹249.00 INR
-- [GARIMAS Lavender Floral Crystal Hoop Earrings](https://garimas.in/products/garimas-lavender-floral-crystal-hoop-earrings): Add a charming touch to your look with GARIMAS Lavender Floral Crystal Hoop Earrings. These statement earrings feature layered lavender rose-shaped studs, delicate flower accents, and a circular arrangement of colourful iridescent crystal-style beads with gold-tone details.Perfect for festive occasions, parties, celebrations, gifting, or adding a playful floral accent to everyday outfits. Design: Lavender rose stud with floral hoop drop Details: Multicolour iridescent beads and gold-tone accents Style: Floral, statement, fashion earrings Ideal for: Women and girls
-  Updated: 2026-11-12T18:05:46Z
-  Vendor: GARIMAS
-  Product Type: Earrings
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0783/1175/1734/files/garimas_earrings_01_product_photo.png?v=1794463269
-  Price: ₹349.00 INR
 - [GARIMAS Pink Floral Crystal Hoop Earrings](https://garimas.in/products/garimas-pink-floral-crystal-hoop-earrings): Bring a soft, feminine touch to your look with GARIMAS Pink Floral Crystal Hoop Earrings. Designed with delicate pink rose-shaped studs, pretty flower accents, and a circular drop embellished with sparkling iridescent beads and crystal-style heart details, these earrings add colour and charm to any outfit.The gold-tone links and pastel floral details create a playful statement look for festive occasions, parties, celebrations, gifting, or everyday styling. Design: Pink rose stud with floral hoop drop Details: Multicolour iridescent beads, heart-shaped crystals and flower charms Finish: Gold-tone accents Style: Floral statement fashion earrings Ideal for: Women and girls
   Updated: 2026-11-12T18:43:58Z
   Vendor: GARIMAS
@@ -727,12 +720,19 @@
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0783/1175/1734/files/garimas-kundan-pearl-drop-maang-tikka.webp?v=1796194303
   Price: ₹299.00 INR
-[List Continued](https://garimas.in/a/llms-agent/llms.txt?shop=yj6rzf-it.myshopify.com&type=PRODUCTS&cursor=eyJsYXN0X2lkIjo5OTAwNTM3ODM5NjcwLCJsYXN0X3ZhbHVlIjoiOTkwMDUzNzgzOTY3MCJ9)
+- [GARIMAS Gold Tone CZ Pendant Necklace Set with Earrings studds](https://garimas.in/products/garimas-gold-tone-cz-pendant-necklace-set): Elegant Gold-Tone Pendant Necklace Set for Women Add a refined sparkle to your look with this GARIMAS pendant and matching earring set. The fan-inspired design features clear, baguette-style and round sparkling stones set in a gold-tone finish. Pair it with festive outfits, party wear or elegant occasion looks. Product Highlights Coordinated necklace, pendant and matching stud earrings Fan-inspired design with clear sparkling stone details Gold-tone finish for an elegant look Suitable for festive wear, parties and special occasions A thoughtful gifting option Approximate Dimensions Pendant: 2.2 cm (W) x 2.0 cm (H) Each earring: 1.2 cm (W) x 1.1 cm (H) Specifications Brand: GARIMAS Product type: Pendant necklace and earring set Colour: Gold tone Stone colour: Clear Design: Fan-inspired Condition: New Material/base metal: Please confirm from supplier before publishing Chain length: Adjustable, as shown in product image; exact length not specified Package contents: 1 necklace with pendant and 1 pair of matching earrings. Care: Store separately in a dry place and avoid contact with water, perfume and harsh chemicals to help maintain its finish.
+  Updated: 2026-12-08T04:51:34Z
+  Vendor: GARIMAS
+  Product Type: Necklace Set
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0783/1175/1734/files/GARIMAS_jewellery_3.jpg?v=1796662078
+  Price: ₹299.00 INR
+[List Continued](https://garimas.in/a/llms-agent/llms.txt?shop=yj6rzf-it.myshopify.com&type=PRODUCTS&cursor=eyJsYXN0X2lkIjo5OTU0NjA1MjY5MDQ2LCJsYXN0X3ZhbHVlIjoiOTk1NDYwNTI2OTA0NiJ9)
 
 ## Collections
 
 - [Best Seller](https://garimas.in/collections/best-seller): Shop best- jewellery and fashion accessories at GARIMAS. Discover popular earrings, necklace sets, bracelets and thoughtful gifts for every occasion.
-  Updated: 2026-11-30T12:22:47Z
+  Updated: 2026-12-10T10:27:26Z
   Total Products: 18
 - [Bracelets](https://garimas.in/collections/bracelets): Explore stylish bracelets at Garimas, from everyday beaded designs to charming accessories. Find versatile pieces to layer, gift and wear your way.
   Updated: 2026-11-13T05:03:53Z
@@ -744,17 +744,17 @@
   Updated: 2026-11-30T12:22:47Z
   Total Products: 5
 - [Necklace Sets](https://garimas.in/collections/necklace-sets-garimas): Shop necklace sets at GARIMAS, from American diamond designs to colourful pendant sets. Discover coordinated jewellery for parties, festive looks and gifting.
-  Updated: 2026-11-23T05:08:01Z
-  Total Products: 23
+  Updated: 2026-12-10T10:27:26Z
+  Total Products: 24
 - [New Arrivals](https://garimas.in/collections/new-arrivals): Shop new arrivals at GARIMAS and discover fresh earrings, necklace sets and fashion accessories. Explore new styles for everyday outfits, festive occasions and gifting.
-  Updated: 2026-12-03T05:01:24Z
+  Updated: 2026-12-10T10:27:26Z
   Total Products: 20
 - [Pendants](https://garimas.in/collections/pendants): Shop pendant sets at GARIMAS, including colourful stone and crystal designs with matching chains. Explore jewellery for parties, gifting and special occasions.
-  Updated: 2026-11-06T12:16:36Z
-  Total Products: 13
+  Updated: 2026-12-08T05:01:18Z
+  Total Products: 14
 - [Earrings](https://garimas.in/collections/earrings): Shop fashion earrings at Garimas, including sparkling drops, elegant studs and statement designs. Find versatile earrings for parties, gifting and everyday wear.
-  Updated: 2026-11-30T12:22:47Z
-  Total Products: 51
+  Updated: 2026-12-09T05:00:48Z
+  Total Products: 33
 - [Phone Charms](https://garimas.in/collections/phone-charms-1): Shop cute phone charms at Garimas to personalise your phone with playful style. Discover charming accessories for everyday use and thoughtful gifting.
   Updated: 2026-11-05T16:46:58Z
   Total Products: 4
@@ -858,6 +858,15 @@
   - [Adorn Your Little Glamour Queen with GARIMAS Silver Plated American Diamond Necklace Sets for Ultimate Girls Fashion and Jewellery](https://garimas.in/blogs/news/adorn-your-little-glamour-queen-with-garimas-silver-plated-american-diamond-necklace-sets-for-ultimate-girls-fashion-and-jewellery): Adorn Your Little Glamour Queen with GARIMAS Silver Plated American Diamond Necklace Sets for Ultimate Girls Fashion and Jewellery
     Updated: 2026-12-05T17:00:38Z
     Author: GARIMAS
+  - [Adorable GARIMAS Multicolor Necklace and Bracelet Set: A Stylish Leap for Baby Girls Jewellery in Kids Fashion Incorporation](https://garimas.in/blogs/news/adorable-garimas-multicolor-necklace-and-bracelet-set-a-stylish-leap-for-baby-girls-jewellery-in-kids-fashion-incorporation): Adorable GARIMAS Multicolor Necklace and Bracelet Set: A Stylish Leap for Baby Girls Jewellery in Kids Fashion Incorporation
+    Updated: 2026-12-08T17:01:07Z
+    Author: GARIMAS
+  - [Unveiling GARIMAS Multicolor Necklace and Bracelet Set for Baby Girls: A New Era in Girls Fashion and Jewellery for Kids Fashion](https://garimas.in/blogs/news/unveiling-garimas-multicolor-necklace-and-bracelet-set-for-baby-girls-a-new-era-in-girls-fashion-and-jewellery-for-kids-fashion): Unveiling GARIMAS Multicolor Necklace and Bracelet Set for Baby Girls: A New Era in Girls Fashion and Jewellery for Kids Fashion
+    Updated: 2026-12-10T17:00:45Z
+    Author: GARIMAS
+  - [GARIMAS Floral Turkish Handmade Earrings A Perfect Match for Girls Fashion and Kids Jewellery](https://garimas.in/blogs/news/garimas-floral-turkish-handmade-earrings-a-perfect-match-for-girls-fashion-and-kids-jewellery): GARIMAS Floral Turkish Handmade Earrings A Perfect Match for Girls Fashion and Kids Jewellery
+    Updated: 2026-12-12T17:00:34Z
+    Author: GARIMAS
 
 ## Store Pages
 
@@ -887,7 +896,7 @@
 ## Policies
 
 - [Privacy Policy](https://garimas.in/policies/privacy-policy)
-  Updated: 2026-10-29T15:21:01Z
+  Updated: 2026-12-08T13:42:10Z
 - [Shipping Policy](https://garimas.in/policies/shipping-policy)
   Updated: 2026-10-29T15:16:27Z
 - [Refund Policy](https://garimas.in/policies/refund-policy)
