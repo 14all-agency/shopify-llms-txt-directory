@@ -6,7 +6,7 @@
 - Timezone: Asia/Karachi
 - Created At: 2024-09-30T18:36:55Z
 - Contact Email: info@zananii.com
-- Updated At: 2026-12-07T00:38:26.462Z
+- Updated At: 2026-12-14T00:45:11.973Z
 
 ## Products
 
@@ -886,7 +886,7 @@
     Availability: Available
     Price: Rs 4,799.00 PKR
 - [Flapper Pants – Taab Collection by Zananii](https://zananii.com/products/flapper-pants): Taab flapper pants made from soft slub viscose. Light, breathable, and easy to style for a relaxed and comfortable everyday look.
-  Updated: 2026-11-09T23:54:51Z
+  Updated: 2026-12-12T15:10:36Z
   Vendor: Zananii by KAH
   Product Type: 
   Availability: Available
@@ -2262,7 +2262,7 @@
   Updated: 2026-07-10T15:20:20Z
   Total Products: 4
 - [New Arrival](https://zananii.com/collections/new-arrival)
-  Updated: 2026-09-07T11:18:18Z
+  Updated: 2026-12-13T12:21:57Z
   Total Products: 31
 - [Casual Wear](https://zananii.com/collections/casual-wear): Discover the latest trends in casual wear for a comfortable and stylish look. Shop now!
   Updated: 2026-08-11T11:20:42Z
@@ -2298,7 +2298,7 @@
   Updated: 2026-08-05T19:28:51Z
   Total Products: 4
 - [Taab](https://zananii.com/collections/taab): Discover Taab by Zananii — soft, breathable pieces made for everyday comfort with a touch of timeless Pakistani style.
-  Updated: 2026-08-13T11:22:06Z
+  Updated: 2026-12-13T12:21:57Z
   Total Products: 3
 - [Dastoor](https://zananii.com/collections/dastoor): Explore Dastoor by Zananii — classic cuts, rich fabrics, and handcrafted details celebrating traditional Pakistani elegance with a modern touch.
   Updated: 2026-07-10T14:20:56Z
@@ -2340,7 +2340,7 @@
   Updated: 2026-08-03T11:19:24Z
   Total Products: 13
 - [Bottoms](https://zananii.com/collections/bottoms)
-  Updated: 2026-09-21T11:18:01Z
+  Updated: 2026-12-13T12:21:57Z
   Total Products: 12
 - [Exclusive](https://zananii.com/collections/exclusive)
   Updated: 2026-09-07T11:18:18Z
@@ -2352,7 +2352,7 @@
   Updated: 2026-07-10T14:20:56Z
   Total Products: 1
 - [Smart Products Filter Index - Do not delete](https://zananii.com/collections/globofilter-best--products-index)
-  Updated: 2026-09-21T11:18:01Z
+  Updated: 2026-12-13T12:21:57Z
   Total Products: 70
 - [Khushbakht Couture](https://zananii.com/collections/khushbakht-couture): Discover Khusbakht Couture by Zananii, a formal collection featuring elegant Korean silk, embroidered details, flowing silhouettes, and statement dupattas. Perfect for Eid and festive occasions.
   Updated: 2026-09-07T11:18:18Z
@@ -2361,13 +2361,13 @@
   Updated: 2026-08-25T14:56:19Z
   Total Products: 5
 - [Summer '26](https://zananii.com/collections/summer-26)
-  Updated: 2026-09-07T11:18:18Z
+  Updated: 2026-12-13T12:21:57Z
   Total Products: 24
 - [AVADA - Best Sellers](https://zananii.com/collections/avada-best-sellers)
-  Updated: 2026-09-21T11:18:01Z
+  Updated: 2026-12-13T12:21:57Z
   Total Products: 70
 - [Qurban Eid ](https://zananii.com/collections/qurban-eid-)
-  Updated: 2026-09-07T11:18:18Z
+  Updated: 2026-12-13T12:21:57Z
   Total Products: 47
 - [Bags](https://zananii.com/collections/bags)
   Updated: 2026-06-24T13:18:41Z
@@ -2409,7 +2409,7 @@
 ## Policies
 
 - [Privacy Policy](https://zananii.com/policies/privacy-policy)
-  Updated: 2026-10-29T20:11:01Z
+  Updated: 2026-12-08T19:43:26Z
 - [Shipping Policy](https://zananii.com/policies/shipping-policy)
   Updated: 2025-10-06T11:48:45Z
 - [Refund Policy](https://zananii.com/policies/refund-policy)
