@@ -6,7 +6,7 @@
 - Timezone: Europe/Paris
 - Created At: 2026-06-13T20:02:34Z
 - Contact Email: kamivastienda@gmail.com
-- Updated At: 2026-12-07T00:26:31.998Z
+- Updated At: 2026-12-14T00:29:45.122Z
 
 ## Products
 
@@ -39,7 +39,7 @@
   Image: https://cdn.shopify.com/s/files/1/1079/5050/6323/files/set-m-stico.png?v=1785666321
   Price: 7,00 € EUR
 - [Incienso Masala de jazmín | Aroma floral para el hogar | KAMIVAS](https://kamivas.com/products/cajas-de-incienso-masala-a-base-de-plantas-jazmin413): Incienso masala de jazmín a base de plantas, con aroma floral dulce e intenso. Una forma sencilla de acompañar tus momentos tranquilos en casa.
-  Updated: 2026-12-06T08:13:14Z
+  Updated: 2026-12-13T10:08:03Z
   Vendor: AWArtisan Dropship
   Product Type: Varitas Incienso Masala a base de Plantas
   Availability: Available
@@ -67,14 +67,14 @@
   Image: https://cdn.shopify.com/s/files/1/1079/5050/6323/files/set-ex-tico.png?v=1785666311
   Price: 7,00 € EUR
 - [Incienso Sueño de Maharání | Cuentos de la India | Aroma Floral](https://kamivas.com/products/incienso-cuentos-de-la-india-maharani-dream432): Incienso Cuentos de la India Sueño de Maharání, en varillas masala. Aroma floral inspirado en los jardines de los palacios indios.
-  Updated: 2026-11-25T15:05:49Z
+  Updated: 2026-12-09T18:08:21Z
   Vendor: AWArtisan Dropship
   Product Type: Incienso Cuentos de la India
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1079/5050/6323/files/image_ad332875-a0ef-4e10-b6b2-aeaffe0b36ed.png?v=1785583884
   Price: 2,40 € EUR
 - [Porta Incienso Bandeja Madera de Mango | Recoge Cenizas Natural y](https://kamivas.com/products/plain-mango-wood-ashcatcher434): Porta incienso bandeja de madera de mango natural. Descubre más en Kamivas.
-  Updated: 2026-12-05T06:36:19Z
+  Updated: 2026-12-13T20:14:26Z
   Vendor: AWArtisan Dropship
   Product Type: Soporte de Incienso
   Availability: Available
@@ -88,35 +88,35 @@
   Image: https://cdn.shopify.com/s/files/1/1079/5050/6323/files/incienso-citronela-stamford.png?v=1785586571
   Price: 2,92 € EUR
 - [Disco Porta Incienso Buda para Conos y Varillas | Kamivas](https://kamivas.com/products/disco-porta-incienso-para-conos-y-varillas-buda447): Disco porta incienso con figura de Buda, compatible con conos y varillas. Un accesorio decorativo para tu rincón de incienso.
-  Updated: 2026-11-27T09:13:23Z
+  Updated: 2026-12-07T10:12:37Z
   Vendor: AWArtisan Dropship
   Product Type: Soporte de Incienso
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1079/5050/6323/files/disco-buda.png?v=1786882331
   Price: 6,50 € EUR
 - [Vela de Hormigón Caja Grande | Aroma Lima Especiada | Mecha de Madera](https://kamivas.com/products/caja-grande-spiced-south-sea-lime451): Vela artesanal de hormigón caja grande con mecha de madera y aroma tropical a lima especiada. Recipiente reutilizable. Perfecta para decoración y regalo.
-  Updated: 2026-12-02T17:19:21Z
+  Updated: 2026-12-11T11:06:56Z
   Vendor: AWArtisan Dropship
   Product Type: Velas de madera de hormigón
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1079/5050/6323/files/bG9jYWw6Ly9tZWRpYS8xUC8wRC82MFIzMEMxRzZNVEswRDFQLzdjNjRiNzQ3LmpwZWc.jpg?v=1782309454
   Price: 16,95 € EUR
 - [Incienso Nag Champa Satya Sai Baba 15 g | Kamivas](https://kamivas.com/products/incienso-nag-champa-15g454): Compra incienso Nag Champa Satya Sai Baba de 15 g. Varillas con aroma floral, terroso y ligeramente dulce. Consulta los portainciensos compatibles.
-  Updated: 2026-12-06T12:05:47Z
+  Updated: 2026-12-13T12:06:56Z
   Vendor: AWArtisan Dropship
   Product Type: Nag Champa incienso
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1079/5050/6323/files/image_75d050c7-146c-4271-be59-96d92fa591ce.png?v=1785583054
   Price: 2,00 € EUR
 - [Incienso Masala Aloe Vera a Base de Plantas | Kamivas](https://kamivas.com/products/cajas-de-incienso-masala-a-base-de-plantas-aloe-vera457): Incienso masala de aloe vera a base de plantas, en caja de varillas. Aroma fresco, verde y suave.
-  Updated: 2026-11-13T04:23:15Z
+  Updated: 2026-12-13T10:07:54Z
   Vendor: AWArtisan Dropship
   Product Type: Varitas Incienso Masala a base de Plantas
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1079/5050/6323/files/incienso-aloe-vera-stamford.png?v=1785586577
   Price: 2,92 € EUR
 - [Incienso Masala Gardenia a Base de Plantas | Kamivas](https://kamivas.com/products/cajas-de-incienso-masala-a-base-de-plantas-gardenia-fresca460): Incienso masala de gardenia a base de plantas, en caja de varillas. Aroma floral, cremoso y elegante.
-  Updated: 2026-11-16T05:16:31Z
+  Updated: 2026-12-13T10:07:56Z
   Vendor: AWArtisan Dropship
   Product Type: Varitas Incienso Masala a base de Plantas
   Availability: Available
@@ -144,7 +144,7 @@
   Image: https://cdn.shopify.com/s/files/1/1079/5050/6323/files/mandala.png?v=1786882536
   Price: 14,40 € EUR
 - [Bandeja para Incienso Árbol de la Vida 30x10cm | Madera de Mango](https://kamivas.com/products/bandeja-grande-para-incienso-30x10cm-arbol-de-la-vida475): Bandeja grande para incienso 30x10cm con Árbol de la Vida tallado en madera de mango. Recoge cenizas. Ideal para meditación, altares espirituales y decoración.
-  Updated: 2026-12-01T14:54:26Z
+  Updated: 2026-12-12T13:08:36Z
   Vendor: AWArtisan Dropship
   Product Type: Soporte de Incienso
   Availability: Available
@@ -158,21 +158,21 @@
   Image: https://cdn.shopify.com/s/files/1/1079/5050/6323/files/cl-sico-encalada.png?v=1786882580
   Price: 14,40 € EUR
 - [Vela Zodiaco Libra con Pulsera de Piedras Preciosas | Kamivas](https://kamivas.com/products/vela-de-cristal-del-zodiaco-con-pulsera-de-piedras-preciosas-libra485): Vela de cristal del zodiaco Libra con una pulsera de piedras preciosas escondida en su interior. Un regalo de cumpleaños con sorpresa para Libra.
-  Updated: 2026-12-04T10:08:27Z
+  Updated: 2026-12-13T23:17:06Z
   Vendor: AWArtisan Dropship
   Product Type: Velas de cristal del zodiaco con brazalete de piedras preciosas
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1079/5050/6323/files/bG9jYWw6Ly9tZWRpYS8xSy8yRS82MFIzMEMxRzZXVEsyRTFLL2IyMWZlNzViLmpwZWc.jpg?v=1782309488
   Price: 17,50 € EUR
 - [Vela de Cristal Chakra del Plexo Solar | Kamivas](https://kamivas.com/products/velas-de-cristal-de-chakra-chakra-del-plexo-solar492): Vela de cristal del chakra del plexo solar, asociada a la confianza y la fuerza de voluntad. Aroma cálido para tus rituales de yoga o meditación.
-  Updated: 2026-12-06T20:08:23Z
+  Updated: 2026-12-09T13:09:35Z
   Vendor: AWArtisan Dropship
   Product Type: Velas de Cristal de Chakras
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1079/5050/6323/files/bG9jYWw6Ly9tZWRpYS9TRy8yQy82MFIzMEMxRzZXUjMyQ1NHLzA2YmExMmIzLmpwZWc.jpg?v=1782309495
   Price: 12,50 € EUR
 - [Difusor de aromas Jellyfish Puff con LED | Kamivas](https://kamivas.com/products/difusor-de-aromas-con-efecto-jellyfish-puff-y-led-de-cambio-de-color495): Difusor de aromas Jellyfish Puff con LED. Descubre más en Kamivas.
-  Updated: 2026-12-05T18:24:59Z
+  Updated: 2026-12-11T01:05:47Z
   Vendor: AWArtisan Dropship
   Product Type: Difusores de aromas
   Availability: Available
@@ -199,22 +199,15 @@
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1079/5050/6323/files/set-estado-de-nimo.png?v=1785666308
   Price: 7,00 € EUR
-- [Difusor de aromas decorativo con forma de barco | Kamivas](https://kamivas.com/products/difusor-de-aromas-con-efecto-de-modelo-de-barco-y-led-que-cambia-de-color508): Difusor de aromas decorativo con forma de barco. Descubre más en Kamivas.
-  Updated: 2026-12-05T18:24:59Z
-  Vendor: AWArtisan Dropship
-  Product Type: Difusores de aromas
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/1079/5050/6323/files/difusor-barco.png?v=1785587705
-  Price: 40,25 € EUR
 - [Difusor de aromas efecto volcán mediano con enchufe | KAMIVAS](https://kamivas.com/products/medium-volcano-effect-aroma-diffuser-plug-two-colours511): Difusor de aromas efecto volcán con luz LED, enchufe incluido y dos aromas sorpresa de regalo. Un detalle especial para crear ambiente en casa.
-  Updated: 2026-12-06T08:14:14Z
+  Updated: 2026-12-11T15:07:08Z
   Vendor: AWArtisan Dropship
   Product Type: Difusores de aromas
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1079/5050/6323/files/bG9jYWw6Ly9tZWRpYS85Sy9FRS82MFIzMEMxRzZSVzNFRTlLLzNlY2U1Y2M1LmpwZWc.jpg?v=1782309514
   Price: 33,90 € EUR
 - [Difusor de aromas Palma con efecto concha USB | Kamivas](https://kamivas.com/products/palma-atomiser-shell-effect-usb-colour-change-timer514): Difusor de aromas Palma con efecto concha USB. Descubre más en Kamivas.
-  Updated: 2026-12-05T18:25:00Z
+  Updated: 2026-12-13T11:08:15Z
   Vendor: AWArtisan Dropship
   Product Type: Difusores de aromas
   Availability: Available
@@ -235,21 +228,21 @@
   Image: https://cdn.shopify.com/s/files/1/1079/5050/6323/files/difusor-rosa-mondo.png?v=1785587593
   Price: 11,38 € EUR
 - [Difusor de aromas efecto llama con sonido de aves USB | Kamivas](https://kamivas.com/products/difusor-de-aroma-con-efecto-de-llama-y-sonido-de-aves-usb-negro-cambio-de-color523): Difusor de aromas efecto llama con sonido de aves USB. Descubre más en Kamivas.
-  Updated: 2026-12-05T18:25:29Z
+  Updated: 2026-12-11T14:16:30Z
   Vendor: AWArtisan Dropship
   Product Type: Difusores de aromas
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1079/5050/6323/files/bG9jYWw6Ly9tZWRpYS9ITS9KRC82MFIzMEMxSjY0UjNKREhNLzJkMGVmNGVjLmpwZw.jpg?v=1782309527
   Price: 35,56 € EUR
 - [Difusor de aromas Blaze con sal del Himalaya y efecto llama | Kamivas](https://kamivas.com/products/difusor-de-aroma-blaze-camara-de-sal-del-himalaya-usb-c-efecto-llama-sal-incluida526): Difusor de aromas Blaze con sal del Himalaya y efecto llama. Descubre más en Kamivas.
-  Updated: 2026-12-05T23:06:45Z
+  Updated: 2026-12-11T08:12:08Z
   Vendor: AWArtisan Dropship
   Product Type: Difusores de aromas
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1079/5050/6323/files/difusor-blaze-sal-himalaya.png?v=1785587200
   Price: 36,19 € EUR
 - [Difusor de aromas efecto volcán grande con enchufe | Kamivas](https://kamivas.com/products/large-volcano-effect-aroma-diffuser-plug-two-colours529): Difusor de aromas efecto volcán grande con enchufe. Descubre más en Kamivas.
-  Updated: 2026-12-05T18:25:30Z
+  Updated: 2026-12-11T15:07:01Z
   Vendor: AWArtisan Dropship
   Product Type: Difusores de aromas
   Availability: Available
@@ -277,14 +270,14 @@
   Image: https://cdn.shopify.com/s/files/1/1079/5050/6323/files/set-ingeniosa.png?v=1785666251
   Price: 7,00 € EUR
 - [Difusor de aromas verde y bronce USB | Regalo | KAMIVAS](https://kamivas.com/products/difusor-aroma-verde-y-bronce-usb-cambio-de-color545): Un difusor de aromas verde y bronce con luz LED de cambio de color y conexión USB. Un detalle decorativo para regalar esta Navidad. Descúbrelo en KAMIVAS.
-  Updated: 2026-12-05T20:08:06Z
+  Updated: 2026-12-11T11:07:05Z
   Vendor: AWArtisan Dropship
   Product Type: Difusores de aromas
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1079/5050/6323/files/bG9jYWw6Ly9tZWRpYS85Uy84RS82MFIzMEMxRzZXU0s4RTlTLzgwZTE0NmUxLmpwZWc.jpg?v=1782309548
   Price: 21,77 € EUR
 - [Difusor de aromas con sal del Himalaya y luz nocturna USB-C | Kamivas](https://kamivas.com/products/difusor-de-aroma-de-sal-del-himalaya-luz-nocturna-usb-c-efecto-llama-sal-incluida548): Difusor de aromas con sal del Himalaya y luz nocturna USB-C. Descubre más en Kamivas.
-  Updated: 2026-12-05T18:25:52Z
+  Updated: 2026-12-13T11:08:26Z
   Vendor: AWArtisan Dropship
   Product Type: Difusores de aromas
   Availability: Available
@@ -298,7 +291,7 @@
   Image: https://cdn.shopify.com/s/files/1/1079/5050/6323/files/difusor-mondo-transparente.png?v=1785587116
   Price: 11,38 € EUR
 - [Conos de Incienso Palo Santo Satya Dhoop | Kamivas](https://kamivas.com/products/conos-de-palo-santo560): Conos Dhoop de palo santo Satya. Aroma dulce, amaderado y ligeramente cítrico, en formato cono fácil de encender.
-  Updated: 2026-11-26T08:21:55Z
+  Updated: 2026-12-11T00:05:36Z
   Vendor: AWArtisan Dropship
   Product Type: Nag Champa incienso
   Availability: Available
@@ -312,7 +305,7 @@
   Image: https://cdn.shopify.com/s/files/1/1079/5050/6323/files/incienso-almizcle-stamford.png?v=1785586583
   Price: 2,92 € EUR
 - [Difusor de aromas blanco y bronce USB | Kamivas](https://kamivas.com/products/difusor-aroma-blanco-y-bronce-usb-cambio-de-color566): Difusor de aromas blanco y bronce USB. Descubre más en Kamivas.
-  Updated: 2026-12-05T18:25:55Z
+  Updated: 2026-12-11T11:06:57Z
   Vendor: AWArtisan Dropship
   Product Type: Difusores de aromas
   Availability: Available
@@ -326,14 +319,14 @@
   Image: https://cdn.shopify.com/s/files/1/1079/5050/6323/files/set-de-incienso-stamford-lifestyle-con-caja.png?v=1785580526
   Price: 7,00 € EUR
 - [Conos de incienso Nag Champa Satya Dhoop | Kamivas](https://kamivas.com/products/incienso-nagchampa-dhoop-conos572): Conos de incienso Dhoop Nag Champa Satya Sai Baba. Aroma floral, terroso y ligeramente dulce en formato cono. Utiliza un soporte resistente al calor.
-  Updated: 2026-12-05T10:06:16Z
+  Updated: 2026-12-09T09:06:07Z
   Vendor: AWArtisan Dropship
   Product Type: Nag Champa incienso
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1079/5050/6323/files/image_c3e45d15-4fb3-4d91-91b7-b4e03dc0e93e.png?v=1785582765
   Price: 1,63 € EUR
 - [Vela de Hormigón Olla Mediana | Aroma Higo Púrpura y Casís | Mecha](https://kamivas.com/products/olla-mediana-love-purple-fig-casis584): Vela artesanal de hormigón olla mediana con mecha de madera y aroma a higo púrpura y casís. Descubre más en Kamivas.
-  Updated: 2026-12-05T06:36:33Z
+  Updated: 2026-12-10T10:16:42Z
   Vendor: AWArtisan Dropship
   Product Type: Velas de madera de hormigón
   Availability: Available
@@ -361,14 +354,14 @@
   Image: https://cdn.shopify.com/s/files/1/1079/5050/6323/files/bG9jYWw6Ly9tZWRpYS9IUi8wQy82MFIzMEMxRzZXVDMwQ0hSLzcxZjNjNmI1LmpwZWc.jpg?v=1782309597
   Price: 24,48 € EUR
 - [Difusor de aromas Palermo USB con luz LED y temporizador | Kamivas](https://kamivas.com/products/palermo-atomiser-usb-colour-change-timer596): Difusor de aromas Palermo USB con luz LED y temporizador. Descubre más en Kamivas.
-  Updated: 2026-12-06T12:10:45Z
+  Updated: 2026-12-11T11:07:05Z
   Vendor: AWArtisan Dropship
   Product Type: Difusores de aromas
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1079/5050/6323/files/difusor-palermo.png?v=1785586867
   Price: 20,62 € EUR
 - [Difusor de aromas Viena con altavoz Bluetooth | Kamivas](https://kamivas.com/products/viennese-atomiser-bluetooth-speaker-usb-colour-change-timer599): Difusor de aromas Viena con altavoz Bluetooth. Descubre más en Kamivas.
-  Updated: 2026-12-07T00:11:52Z
+  Updated: 2026-12-13T22:06:55Z
   Vendor: AWArtisan Dropship
   Product Type: Difusores de aromas
   Availability: Available
@@ -389,7 +382,7 @@
   Image: https://cdn.shopify.com/s/files/1/1079/5050/6323/files/mystic-temple-tales-of-india-lifestyle.png?v=1785583300
   Price: 2,40 € EUR
 - [Incienso Masala Salvia Blanca Californiana | Kamivas](https://kamivas.com/products/cajas-de-incienso-masala-a-base-de-plantas-salvia-blanca-californiana609): Incienso masala de salvia blanca californiana a base de plantas, en caja de varillas. Aroma fresco y herbáceo.
-  Updated: 2026-12-05T23:06:45Z
+  Updated: 2026-12-13T10:07:57Z
   Vendor: AWArtisan Dropship
   Product Type: Varitas Incienso Masala a base de Plantas
   Availability: Available
@@ -403,21 +396,21 @@
   Image: https://cdn.shopify.com/s/files/1/1079/5050/6323/files/image_ca68147a-7376-4595-b0fa-779f4f832456.png?v=1785585049
   Price: 2,92 € EUR
 - [Conos Dhoop Reflujo Satya Salvia Blanca 24 unidades | Kamivas](https://kamivas.com/products/conos-dhoop-de-reflujo-satya-salvia-blanca-24und616): Conos dhoop de reflujo Satya de salvia blanca, en pack de 24 unidades. Efecto cascada de humo; compatibles con quemadores de reflujo (backflow).
-  Updated: 2026-12-05T06:34:24Z
+  Updated: 2026-12-10T13:14:25Z
   Vendor: AWArtisan Dropship
   Product Type: Nag Champa incienso
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1079/5050/6323/files/kamivas-conos-home-e05f2395-9d9c-4688-844b-3458d2f71822.png?v=1796033442
   Price: 4,95 € EUR
 - [Vela de Cristal Zodiaco Virgo con Pulsera de Piedras Preciosas](https://kamivas.com/products/vela-de-cristal-del-zodiaco-con-pulsera-de-piedras-preciosas-virgo619): Vela de cristal del zodiaco para Virgo con una pulsera de piedras preciosas escondida en su interior. Un regalo de cumpleaños con sorpresa incluida.
-  Updated: 2026-12-04T16:21:22Z
+  Updated: 2026-12-13T23:17:07Z
   Vendor: AWArtisan Dropship
   Product Type: Velas de cristal del zodiaco con brazalete de piedras preciosas
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1079/5050/6323/files/bG9jYWw6Ly9tZWRpYS8xRy8yRS82MFIzMEMxRzZXVEsyRTFHLzVlZjY3NmUwLmpwZWc.jpg?v=1782309622
   Price: 17,50 € EUR
 - [Vela de Cristal Chakra Raíz | Kamivas](https://kamivas.com/products/velas-de-cristal-de-chakra-chakra-raiz625): Vela de cristal del chakra raíz, asociada a la estabilidad y la conexión con la tierra. Aroma terroso y profundo para tus rituales de meditación.
-  Updated: 2026-12-06T20:08:26Z
+  Updated: 2026-12-09T13:09:29Z
   Vendor: AWArtisan Dropship
   Product Type: Velas de Cristal de Chakras
   Availability: Available
@@ -431,7 +424,7 @@
   Image: https://cdn.shopify.com/s/files/1/1079/5050/6323/files/bG9jYWw6Ly9tZWRpYS85Ry80RS82MFIzMEMxRzZDV0s0RTlHL2I1NjFkY2M3LmpwZWc.jpg?v=1782919272
   Price: 22,50 € EUR
 - [Quemador de aceite Yin Yang de madera de mango | Kamivas](https://kamivas.com/products/quemador-de-aceite-de-madera-de-mango-cuadrado-yin-yang272): Quemador de aceite de madera de mango con diseño Yin Yang. Una pieza decorativa para ambientar el hogar. Comprueba qué fragancias admite.
-  Updated: 2026-12-05T06:23:18Z
+  Updated: 2026-12-11T15:07:03Z
   Vendor: AWArtisan Dropship
   Product Type: Quemadores de aceite de madera de mango
   Availability: Available
@@ -459,7 +452,7 @@
   Image: https://cdn.shopify.com/s/files/1/1079/5050/6323/files/bG9jYWw6Ly9tZWRpYS8xUy80RS82MFIzMEMxRzZDV0s0RTFTL2MwN2QxODYwLmpwZWc.jpg?v=1782919285
   Price: 22,50 € EUR
 - [Quemador de aceite Flor de la Vida en madera | Kamivas](https://kamivas.com/products/quemador-de-aceite-de-madera-de-mango-cuadrado-flor-de-la-vida284): Quemador de aceite de madera de mango con diseño Flor de la Vida. Consulta las indicaciones de uso y la fragancia compatible.
-  Updated: 2026-12-05T06:23:18Z
+  Updated: 2026-12-11T11:07:05Z
   Vendor: AWArtisan Dropship
   Product Type: Quemadores de aceite de madera de mango
   Availability: Available
@@ -515,42 +508,35 @@
   Image: https://cdn.shopify.com/s/files/1/1079/5050/6323/files/bG9jYWw6Ly9tZWRpYS8xUC80RS82MFIzMEMxRzZDV0s0RTFQL2U1NmFkMzVhLmpwZWc.jpg?v=1782919318
   Price: 16,10 € EUR
 - [Quemador de aceite cerámico Zen negro mate | Kamivas](https://kamivas.com/products/quemador-de-aceite-zen-ceramico-guijarro-ovalado-negro-mate316): Quemador de aceite cerámico Zen con forma ovalada y acabado negro mate. Consulta las instrucciones y utiliza solo fragancias compatibles.
-  Updated: 2026-12-05T17:11:26Z
+  Updated: 2026-12-11T11:07:05Z
   Vendor: AWArtisan Dropship
   Product Type: Quemadores de aceite cerámicos Zen
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1079/5050/6323/files/bG9jYWw6Ly9tZWRpYS8xUi9HQy82MFIzMEMxSjY4U0tHQzFSLzJlOGJhY2FkLmpwZw.jpg?v=1782919320
   Price: 6,35 € EUR
 - [Gran quemador de aceite cerámico Zen negro mate | Kamivas](https://kamivas.com/products/quemador-de-aceite-ceramico-zen-gran-guijarro-ovalado-negro-mate319): Modelo grande de quemador de aceite cerámico Zen, ovalado y negro mate. Revisa las indicaciones del fabricante antes de usarlo.
-  Updated: 2026-12-05T17:11:25Z
+  Updated: 2026-12-11T11:07:06Z
   Vendor: AWArtisan Dropship
   Product Type: Quemadores de aceite cerámicos Zen
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1079/5050/6323/files/bG9jYWw6Ly9tZWRpYS85SC9HQy82MFIzMEMxSjY4U0tHQzlILzdlNDllZjYyLmpwZw.jpg?v=1782919322
   Price: 6,35 € EUR
 - [Quemador de Aceite Cerámico Zen Clásico Negro | Aromaterapia](https://kamivas.com/products/quemador-de-aceite-ceramico-zen-pequeno-clasico-negro-mate322): Quemador de aceite cerámico Zen pequeño en negro mate. Descubre más en Kamivas.
-  Updated: 2026-12-05T06:36:41Z
+  Updated: 2026-12-13T12:38:56Z
   Vendor: AWArtisan Dropship
   Product Type: Quemadores de aceite cerámicos Zen
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1079/5050/6323/files/bG9jYWw6Ly9tZWRpYS8xSi9HQy82MFIzMEMxSjY4U0tHQzFKL2I5YWQxNDE4LmpwZw.jpg?v=1782919326
   Price: 6,35 € EUR
 - [Quemador de Aceite Amigos Ángeles Blanco | Kamivas](https://kamivas.com/products/quemador-de-aceite-amigos-angeles-blanco325): Quemador de aceite de cerámica blanca con dos figuras de ángeles. Para usar con vela de té y aceite apto para quemadores.
-  Updated: 2026-12-02T19:15:12Z
+  Updated: 2026-12-11T11:07:01Z
   Vendor: AWArtisan Dropship
   Product Type: Cool Designs Oil Burners
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1079/5050/6323/files/bG9jYWw6Ly9tZWRpYS85US9FRS82MFIzMEMxRzZDVktFRTlRLzMwMTcxOTliLmpwZWc.jpg?v=1782919328
   Price: 5,90 € EUR
-- [Quemador de aceite cerámico Zen blanco moteado | Kamivas](https://kamivas.com/products/quemador-de-aceite-ceramico-zen-guijarro-ovalado-blanco-roto-moteado328): Quemador de aceite cerámico Zen ovalado con acabado blanco moteado. Una pieza decorativa para el hogar; consulta la compatibilidad de uso.
-  Updated: 2026-12-05T06:23:19Z
-  Vendor: AWArtisan Dropship
-  Product Type: Quemadores de aceite cerámicos Zen
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/1079/5050/6323/files/bG9jYWw6Ly9tZWRpYS85Si9FRS82MFIzMEMxSjY4U0tFRTlKL2ExN2FjZWQxLmpwZw.jpg?v=1782919333
-  Price: 5,75 € EUR
 - [Quemador de Aceite Castillo Gris de Cerámica | Kamivas](https://kamivas.com/products/quemador-castillo-gris331): Quemador de aceite de cerámica gris con diseño de castillo. Para usar con vela de té y aceite de fragancia apto para quemadores.
-  Updated: 2026-11-28T14:15:25Z
+  Updated: 2026-12-11T17:11:26Z
   Vendor: AWArtisan Dropship
   Product Type: Various Shaped Ceramic Oil Burners
   Availability: Available
@@ -564,7 +550,7 @@
   Image: https://cdn.shopify.com/s/files/1/1079/5050/6323/files/bG9jYWw6Ly9tZWRpYS9ITS9HRC82MFIzMEMxSjY0VjNHREhNLzA0NDkzMzk2LmpwZw.jpg?v=1782919341
   Price: 11,50 € EUR
 - [Quemador de aceite de madera de mango Árbol de la Vida | Kamivas](https://kamivas.com/products/gran-quemador-de-aceite-de-madera-de-mango-cuadrado-arbol-de-la-vida341): Quemador de aceite de madera de mango con diseño Árbol de la Vida. Se utiliza con vela de té, agua y aceite de fragancia apto para quemadores.
-  Updated: 2026-12-05T17:11:26Z
+  Updated: 2026-12-09T13:09:24Z
   Vendor: AWArtisan Dropship
   Product Type: Quemadores de aceite de madera de mango
   Availability: Available
@@ -578,7 +564,7 @@
   Image: https://cdn.shopify.com/s/files/1/1079/5050/6323/files/bG9jYWw6Ly9tZWRpYS8xTi84RS82MFIzMEMxRzZDUjM4RTFOLzM5YjI4ZmFhLmpwZWc.jpg?v=1782919348
   Price: 2,50 € EUR
 - [Quemador de aceite Diosa de la Luna en madera de mango | KAMIVAS](https://kamivas.com/products/gran-quemador-de-aceite-de-madera-de-mango-cuadrado-diosa-de-la-luna348): Quemador de aceite cuadrado de madera de mango con diseño Diosa de la Luna. Un detalle decorativo y especial para regalar o crear tu rincón de aromas.
-  Updated: 2026-12-06T08:14:24Z
+  Updated: 2026-12-09T13:09:27Z
   Vendor: AWArtisan Dropship
   Product Type: Quemadores de aceite de madera de mango
   Availability: Available
@@ -592,21 +578,21 @@
   Image: https://cdn.shopify.com/s/files/1/1079/5050/6323/files/bG9jYWw6Ly9tZWRpYS9IUC8wRC82MFIzMEMxRzZDUkswREhQLzliZGY2YWU4LmpwZWc.jpg?v=1782919355
   Price: 2,50 € EUR
 - [Quemador de aceite Elefante de madera de mango | Kamivas](https://kamivas.com/products/quemador-de-aceite-de-madera-de-mango-cuadrado-elefante354): Quemador de aceite de madera de mango con diseño de elefante. Descubre este soporte decorativo y consulta qué fragancias admite.
-  Updated: 2026-12-05T06:23:20Z
+  Updated: 2026-12-11T15:07:09Z
   Vendor: AWArtisan Dropship
   Product Type: Quemadores de aceite de madera de mango
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1079/5050/6323/files/bG9jYWw6Ly9tZWRpYS8xUS9HRC82MFIzMEMxSjY0VjNHRDFRL2Y3OWUyMjAzLmpwZw.jpg?v=1782919358
   Price: 9,00 € EUR
 - [Quemador de Aceite de Madera de Mango Hamsa - Kamivas](https://kamivas.com/products/quemador-de-aceite-de-madera-de-mango-cuadrado-hamsa357): Quemador artesanal en madera de mango con símbolo Hamsa. Protección y bienestar en tu hogar. Ideal para rituales y meditación. Envío a España.
-  Updated: 2026-12-02T09:11:36Z
+  Updated: 2026-12-09T13:09:38Z
   Vendor: AWArtisan Dropship
   Product Type: Quemadores de aceite de madera de mango
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1079/5050/6323/files/bG9jYWw6Ly9tZWRpYS8xRy9HRC82MFIzMEMxSjY0VjNHRDFHLzRmYTg1MDIxLmpwZw.jpg?v=1782919361
   Price: 9,00 € EUR
 - [Aceite de Fragancia Zodíaco Tauro 10ml | Esmeralda y Pachulí](https://kamivas.com/products/aceite-de-fragancia-del-zodiaco-10ml-tauro360): Aceite de fragancia Tauro 10ml. Descubre más en Kamivas.
-  Updated: 2026-12-05T06:36:41Z
+  Updated: 2026-12-10T19:09:06Z
   Vendor: AWArtisan Dropship
   Product Type: Aceites de Fragancia del Zodíaco 10ml
   Availability: Available
@@ -620,7 +606,7 @@
   Image: https://cdn.shopify.com/s/files/1/1079/5050/6323/files/bG9jYWw6Ly9tZWRpYS8xUi8wQy82MFIzMEMxRzZXVDMwQzFSLzkzYmUzN2ZjLmpwZWc.jpg?v=1782919367
   Price: 19,20 € EUR
 - [Aceite de Fragancia Capricornio 10 ml | Kamivas](https://kamivas.com/products/aceite-de-fragancia-del-zodiaco-10ml-capricornio367): Aceite de fragancia Capricornio de 10 ml, con notas aromáticas de coco, jazmín y sándalo según su ficha. Comprueba la compatibilidad antes de usarlo.
-  Updated: 2026-12-05T06:23:21Z
+  Updated: 2026-12-10T19:09:06Z
   Vendor: AWArtisan Dropship
   Product Type: Aceites de Fragancia del Zodíaco 10ml
   Availability: Available
@@ -634,7 +620,7 @@
   Image: https://cdn.shopify.com/s/files/1/1079/5050/6323/files/bG9jYWw6Ly9tZWRpYS85Ui9FRS82MFIzMEMxRzZDVktFRTlSLzRjMjE1YTRmLmpwZWc.jpg?v=1782919373
   Price: 5,90 € EUR
 - [Quemador de Aceite Molino de Viento Gris Cerámico - Kamivas](https://kamivas.com/products/quemador-de-aceite-en-forma-de-molino-de-viento-gris373): Quemador cerámico en forma de molino de viento en color gris. Decoración única para difundir tus fragancias favoritas. Envío a España.
-  Updated: 2026-12-05T11:12:25Z
+  Updated: 2026-12-11T17:11:25Z
   Vendor: AWArtisan Dropship
   Product Type: Various Shaped Ceramic Oil Burners
   Availability: Available
@@ -648,14 +634,14 @@
   Image: https://cdn.shopify.com/s/files/1/1079/5050/6323/files/s-ndalo.png?v=1785668117
   Price: 3,22 € EUR
 - [Quemador de Aceite Geométrico Azul Cerámico - Kamivas](https://kamivas.com/products/quemador-de-aceite-geometrico-azul380): Quemador cerámico de diseño geométrico en azul. Moderno y funcional para difundir aceites y fragancias en tu hogar. Envío a España.
-  Updated: 2026-11-26T11:05:47Z
+  Updated: 2026-12-11T17:11:26Z
   Vendor: AWArtisan Dropship
   Product Type: Quemadores de Aceite Florales y en Forma de Caldero
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1079/5050/6323/files/bG9jYWw6Ly9tZWRpYS85US9HQy82MFIzMEMxRzZXU0tHQzlRLzgxYjZmNjlmLmpwZWc.jpg?v=1782919382
   Price: 9,75 € EUR
 - [Quemador de Aceite Geométrico Gris Cerámico - Kamivas](https://kamivas.com/products/quemador-de-aceite-geometrico-gris383): Quemador cerámico de diseño geométrico en gris. Estilo moderno y minimalista para difundir aceites en tu espacio. Envío a España.
-  Updated: 2026-12-01T03:12:26Z
+  Updated: 2026-12-09T13:09:32Z
   Vendor: AWArtisan Dropship
   Product Type: Various Shaped Ceramic Oil Burners
   Availability: Available
@@ -669,7 +655,7 @@
   Image: https://cdn.shopify.com/s/files/1/1079/5050/6323/files/bG9jYWw6Ly9tZWRpYS85Sy9HQy82MFIzMEMxRzZXU0tHQzlLLzA2YmZkMGNhLmpwZWc.jpg?v=1782919389
   Price: 9,75 € EUR
 - [Quemador de Aceite con Recorte de Buda Blanco - Kamivas](https://kamivas.com/products/quemador-de-aceite-con-recorte-de-buda-blanco389): Quemador cerámico blanco con silueta de Buda. Paz, aroma y estética zen en tu hogar. Perfecto para meditación. Envío a España.
-  Updated: 2026-12-02T16:13:25Z
+  Updated: 2026-12-09T13:09:28Z
   Vendor: AWArtisan Dropship
   Product Type: Various Shaped Ceramic Oil Burners
   Availability: Available
@@ -690,7 +676,7 @@
   Image: https://cdn.shopify.com/s/files/1/1079/5050/6323/files/bG9jYWw6Ly9tZWRpYS85UC8wQy82MFIzMEMxRzZXUjMwQzlQL2IyZjdiYmQ4LmpwZWc.jpg?v=1782919398
   Price: 2,50 € EUR
 - [Quemador de Aceite en Forma de Casa Gris Cerámico - Kamivas](https://kamivas.com/products/quemador-de-aceite-en-forma-de-casa-gris399): Quemador cerámico con forma de casa en color gris. Acogedor y decorativo, perfecto para difundir aceites y crear ambiente. Envío a España.
-  Updated: 2026-11-30T17:05:46Z
+  Updated: 2026-12-11T17:11:26Z
   Vendor: AWArtisan Dropship
   Product Type: Quemadores de Aceite Florales y en Forma de Caldero
   Availability: Available
@@ -746,7 +732,7 @@
   Image: https://cdn.shopify.com/s/files/1/1079/5050/6323/files/cal-ndula.png?v=1785669674
   Price: 3,22 € EUR
 - [Aceite de Fragancia Banjara Loto del Nilo 10 ml | Kamivas](https://kamivas.com/products/aceite-con-fragancia-de-la-india-banjara-10ml-loto-del-nilo424): Aceite de fragancia Banjara Loto del Nilo de 10 ml. Aroma acuoso, floral y ligeramente dulce. Para dispositivos compatibles.
-  Updated: 2026-12-02T17:19:26Z
+  Updated: 2026-12-10T11:08:18Z
   Vendor: AWArtisan Dropship
   Product Type: Aceites de Fragancias Indias 10ml
   Availability: Available
@@ -767,7 +753,7 @@
   Image: https://cdn.shopify.com/s/files/1/1079/5050/6323/files/bG9jYWw6Ly9tZWRpYS8xUy80RS82MFIzMEMxRzZSV0s0RTFTLzk2ZDg5MzQ5LmpwZWc.jpg?v=1782919433
   Price: 2,50 € EUR
 - [Aceite de Fragancia Brisa Marina 10 ml | Kamivas](https://kamivas.com/products/aceites-de-fragancia-10ml-brisa-marina434): Aceite de fragancia Brisa Marina de 10 ml, con un perfil fresco y salino. Consulta las indicaciones del dispositivo compatible.
-  Updated: 2026-12-05T10:08:29Z
+  Updated: 2026-12-12T16:10:27Z
   Vendor: AWArtisan Dropship
   Product Type: Aceites de Fragancia 10ml
   Availability: Available
@@ -816,7 +802,7 @@
   Image: https://cdn.shopify.com/s/files/1/1079/5050/6323/files/dewberry.png?v=1785667688
   Price: 2,50 € EUR
 - [Aceite de Fragancia Banjara Opio Negro 10 ml | Kamivas](https://kamivas.com/products/aceite-con-fragancia-de-la-india-banjara-10ml-opio-negro455): Aceite de fragancia Banjara Opio Negro de 10 ml. Aroma profundo, especiado y cálido. Para usar en dispositivos compatibles.
-  Updated: 2026-11-26T20:20:30Z
+  Updated: 2026-12-13T18:08:22Z
   Vendor: AWArtisan Dropship
   Product Type: Aceites de Fragancias Indias 10ml
   Availability: Available
@@ -830,35 +816,35 @@
   Image: https://cdn.shopify.com/s/files/1/1079/5050/6323/files/copal-negro.png?v=1785668261
   Price: 3,22 € EUR
 - [Aceite de Fragancia Banjara Arruda Rue 10 ml | Kamivas](https://kamivas.com/products/aceite-con-fragancia-de-la-india-banjara-10ml-arruda-rue462): Aceite de fragancia Banjara Arruda Rue de 10 ml. Aroma herbáceo, verde y ligeramente amargo. Consulta las instrucciones del dispositivo compatible.
-  Updated: 2026-12-01T16:24:17Z
+  Updated: 2026-12-13T11:08:25Z
   Vendor: AWArtisan Dropship
   Product Type: Aceites de Fragancias Indias 10ml
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1079/5050/6323/files/bG9jYWw6Ly9tZWRpYS8xTi84RS82MFIzMEMxRzZXVDM4RTFOLzZjNzdlZjMwLmpwZWc.jpg?v=1782919465
   Price: 3,22 € EUR
 - [Aceite de Fragancia Zodíaco Piscis 10ml - Aroma Espiritual | Kamivas](https://kamivas.com/products/aceite-de-fragancia-del-zodiaco-10ml-piscis465): Aceite de fragancia zodiacal Piscis 10ml. Aroma intuitivo y acútico para difusor y quemador. Colección zodiacal completa en Kamivas. Envío a España.
-  Updated: 2026-12-04T15:12:11Z
+  Updated: 2026-12-10T19:09:09Z
   Vendor: AWArtisan Dropship
   Product Type: Aceites de Fragancia del Zodíaco 10ml
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1079/5050/6323/files/piscis.png?v=1785668468
   Price: 4,81 € EUR
 - [Aceite de Fragancia Zodíaco Acuario 10ml | Amatista y Ámbar](https://kamivas.com/products/aceite-de-fragancia-del-zodiaco-10ml-acuario468): Aceite de fragancia Acuario 10ml. Aroma cítrico, herbal y cálido con lavanda y sándalo. Ideal para difusores, momentos de calma y regalo signo Acuario.
-  Updated: 2026-12-04T15:12:15Z
+  Updated: 2026-12-10T19:09:08Z
   Vendor: AWArtisan Dropship
   Product Type: Aceites de Fragancia del Zodíaco 10ml
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1079/5050/6323/files/bG9jYWw6Ly9tZWRpYS85UC9HRC82MFIzMEMxRzZXUktHRDlQL2Y1ODExMWFhLmpwZWc.jpg?v=1782919471
   Price: 4,81 € EUR
 - [Aceite de Fragancia Zodíaco Escorpio 10ml | Obsidiana y Café Oscuro](https://kamivas.com/products/aceite-de-fragancia-del-zodiaco-10ml-escorpio471): Aceite de fragancia Escorpio 10ml. Aroma amaderado, especiado y sensual con pimienta y vainilla. Ideal para difusores, rituales y regalo signo Escorpio.
-  Updated: 2026-12-04T15:12:15Z
+  Updated: 2026-12-10T19:09:06Z
   Vendor: AWArtisan Dropship
   Product Type: Aceites de Fragancia del Zodíaco 10ml
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1079/5050/6323/files/escorpio.png?v=1785668377
   Price: 4,81 € EUR
 - [Aceite de Fragancia Zodíaco Aries 10ml | Cuarzo Claro y Cedro](https://kamivas.com/products/aceite-de-fragancia-del-zodiaco-10ml-aries474): Aceite de fragancia Aries 10ml. Aroma fresco y vigorizante con pino, eucalipto y cedro. Ideal para difusores, rituales de energía y regalo signo Aries.
-  Updated: 2026-12-04T15:12:16Z
+  Updated: 2026-12-10T19:09:07Z
   Vendor: AWArtisan Dropship
   Product Type: Aceites de Fragancia del Zodíaco 10ml
   Availability: Available
@@ -872,21 +858,21 @@
   Image: https://cdn.shopify.com/s/files/1/1079/5050/6323/files/vino-especiado.png?v=1785667688
   Price: 2,90 € EUR
 - [Aceite de Fragancia Zodíaco Géminis 10ml | Ojo de Tigre y Ámbar](https://kamivas.com/products/aceite-de-fragancia-del-zodiaco-10ml-geminis480): Aceite de fragancia Géminis 10ml. Aroma cítrico, floral y especiado con bergamota y cedro. Ideal para difusores, momentos de calma y regalo signo Géminis.
-  Updated: 2026-12-04T15:12:11Z
+  Updated: 2026-12-10T19:09:09Z
   Vendor: AWArtisan Dropship
   Product Type: Aceites de Fragancia del Zodíaco 10ml
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1079/5050/6323/files/bG9jYWw6Ly9tZWRpYS85Si9HRC82MFIzMEMxRzZXUktHRDlKL2RjNGUxNGUwLmpwZWc.jpg?v=1782919483
   Price: 4,81 € EUR
 - [Aceite de Fragancia Almizcle Árabe 10 ml | Kamivas](https://kamivas.com/products/aceites-de-fragancia-10ml-amizcle-arabe484): Aceite de fragancia Almizcle Árabe de 10 ml, con notas cálidas, especiadas y almizcladas. Revisa la compatibilidad del dispositivo.
-  Updated: 2026-12-05T10:08:29Z
+  Updated: 2026-12-12T16:10:29Z
   Vendor: AWArtisan Dropship
   Product Type: Aceites de Fragancia 10ml
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1079/5050/6323/files/almizcle-rabe.png?v=1785667659
   Price: 2,50 € EUR
 - [Aceite de Fragancia Zodíaco Cáncer 10ml | Piedra Lunar y Flores](https://kamivas.com/products/aceite-de-fragancia-del-zodiaco-10ml-cancer487): Aceite de fragancia Cáncer 10ml. Aroma suave, floral y reconfortante. Ideal para difusores, rituales de amor propio, momentos de calma y regalo signo Cáncer.
-  Updated: 2026-12-04T15:12:12Z
+  Updated: 2026-12-10T19:09:07Z
   Vendor: AWArtisan Dropship
   Product Type: Aceites de Fragancia del Zodíaco 10ml
   Availability: Available
@@ -907,21 +893,21 @@
   Image: https://cdn.shopify.com/s/files/1/1079/5050/6323/files/bG9jYWw6Ly9tZWRpYS9TUy80RC82MFIzMEMxRzZSV0s0RFNTLzUwN2M0NGYyLmpwZWc.jpg?v=1782919496
   Price: 2,50 € EUR
 - [Aceite de Fragancia Zodíaco Leo 10ml | Citrino y Jengibre | Kamivas](https://kamivas.com/products/aceite-de-fragancia-del-zodiaco-10ml-leo496): Aceite de fragancia Leo 10ml con notas de citrino y jengibre. Aroma audaz, cálido y especiado para difusores, rituales y momentos de calma astrológica.
-  Updated: 2026-12-04T15:12:11Z
+  Updated: 2026-12-10T19:09:06Z
   Vendor: AWArtisan Dropship
   Product Type: Aceites de Fragancia del Zodíaco 10ml
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1079/5050/6323/files/bG9jYWw6Ly9tZWRpYS85Ry9HRC82MFIzMEMxRzZXUktHRDlHLzgxYjIxNzdhLmpwZWc.jpg?v=1782919499
   Price: 4,81 € EUR
 - [Aceite de Fragancia Virgo 10 ml | Colección Zodíaco | Kamivas](https://kamivas.com/products/aceite-de-fragancia-del-zodiaco-10ml-virgo499): Aceite de fragancia Virgo de 10 ml, de la colección inspirada en el zodíaco. Presenta notas de ágata de árbol y oud según la ficha del producto.
-  Updated: 2026-12-04T15:12:11Z
+  Updated: 2026-12-10T19:09:07Z
   Vendor: AWArtisan Dropship
   Product Type: Aceites de Fragancia del Zodíaco 10ml
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1079/5050/6323/files/bG9jYWw6Ly9tZWRpYS8xUy9HRC82MFIzMEMxRzZXUktHRDFTLzBhNzNhYzA5LmpwZWc.jpg?v=1782919502
   Price: 4,81 € EUR
 - [Aceite de Fragancia Zodíaco Libra 10ml | Jade y Musgo | Kamivas](https://kamivas.com/products/aceite-de-fragancia-del-zodiaco-10ml-libra502): Aceite de fragancia Libra 10ml con notas de jade y musgo de roble. Aroma floral y equilibrado para difusores, rituales y momentos de calma astrológica.
-  Updated: 2026-12-04T15:12:12Z
+  Updated: 2026-12-10T19:09:07Z
   Vendor: AWArtisan Dropship
   Product Type: Aceites de Fragancia del Zodíaco 10ml
   Availability: Available
@@ -935,7 +921,7 @@
   Image: https://cdn.shopify.com/s/files/1/1079/5050/6323/files/kiwi.png?v=1785667471
   Price: 2,50 € EUR
 - [Aceite de Fragancia Zodíaco Sagitario 10ml | Aroma Aventurero](https://kamivas.com/products/aceite-de-fragancia-del-zodiaco-10ml-sagitario512): Aceite de fragancia Sagitario 10ml con notas cítricas y amaderadas. Aroma vibrante y libre para difusores, rituales y momentos de calma astrológica.
-  Updated: 2026-12-05T06:36:42Z
+  Updated: 2026-12-10T19:09:06Z
   Vendor: AWArtisan Dropship
   Product Type: Aceites de Fragancia del Zodíaco 10ml
   Availability: Available
@@ -956,7 +942,7 @@
   Image: https://cdn.shopify.com/s/files/1/1079/5050/6323/files/mangosteen.png?v=1785667257
   Price: 2,50 € EUR
 - [Aceite de Fragancia Mañanas Festivas 10 ml | Kamivas](https://kamivas.com/products/aceite-de-fragancia-10-ml-mananas-festivas522): Aceite de fragancia Mañanas Festivas de 10 ml, con un aroma cálido, especiado y alegre para ambientar el hogar en Navidad.
-  Updated: 2026-11-26T22:20:44Z
+  Updated: 2026-12-10T17:08:36Z
   Vendor: AWArtisan Dropship
   Product Type: Aceites de Fragancia 10ml
   Availability: Available
@@ -984,7 +970,7 @@
   Image: https://cdn.shopify.com/s/files/1/1079/5050/6323/files/aloe-vera.png?v=1785669540
   Price: 2,50 € EUR
 - [Aceite de Fragancia Chocolate Caliente 10 ml | Kamivas](https://kamivas.com/products/aceite-de-fragancia-10-ml-chocolate-caliente534): Aceite de fragancia Chocolate Caliente de 10 ml, con un aroma dulce y cremoso. Consulta la ficha y las indicaciones del dispositivo compatible.
-  Updated: 2026-12-01T10:15:35Z
+  Updated: 2026-12-10T18:18:06Z
   Vendor: AWArtisan Dropship
   Product Type: Aceites de Fragancia 10ml
   Availability: Available
@@ -1019,49 +1005,49 @@
   Image: https://cdn.shopify.com/s/files/1/1079/5050/6323/files/bG9jYWw6Ly9tZWRpYS9IUC8wQy82MFIzMEMxRzZXUjMwQ0hQL2RhNjM3NzRiLmpwZWc.jpg?v=1782919550
   Price: 2,50 € EUR
 - [Aceite de Fragancia Ylang Ylang 10 ml | Kamivas](https://kamivas.com/products/aceites-de-fragancia-10ml-ylang-ylang550): Aceite de fragancia Ylang Ylang de 10 ml, con aroma floral, exótico e intenso. Para ambientar tu hogar. Comprueba la compatibilidad con tu difusor o quemador.
-  Updated: 2026-12-05T18:20:08Z
+  Updated: 2026-12-12T16:10:26Z
   Vendor: AWArtisan Dropship
   Product Type: Aceites de Fragancia 10ml
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1079/5050/6323/files/ylang-ylang.png?v=1785666985
   Price: 2,50 € EUR
 - [Aceite de Fragancia Flores de Primavera 10 ml | Kamivas](https://kamivas.com/products/aceites-de-fragancia-10ml-flores-de-primavera553): Aceite de fragancia Flores de Primavera de 10 ml, con aroma floral, fresco y luminoso. Descubre más en Kamivas.
-  Updated: 2026-12-05T18:20:10Z
+  Updated: 2026-12-12T16:10:36Z
   Vendor: AWArtisan Dropship
   Product Type: Aceites de Fragancia 10ml
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1079/5050/6323/files/bG9jYWw6Ly9tZWRpYS9TUC84RC82MFIzMEMxRzZDUjM4RFNQL2U1NmU5MTlhLmpwZWc.jpg?v=1782919556
   Price: 2,50 € EUR
 - [Aceite de Fragancia Abeto 10 ml | Kamivas](https://kamivas.com/products/aceite-de-fragancia-10-ml-abeto557): Aceite de fragancia Abeto de 10 ml, con aroma verde, fresco y resinoso. Para ambientar tu hogar. Comprueba la compatibilidad con tu difusor o quemador.
-  Updated: 2026-12-05T18:20:09Z
+  Updated: 2026-12-10T15:05:37Z
   Vendor: AWArtisan Dropship
   Product Type: Aceites de Fragancia 10ml
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1079/5050/6323/files/abeto.png?v=1785666955
   Price: 2,50 € EUR
 - [Aceite de Fragancia Jazmín 10 ml | Kamivas](https://kamivas.com/products/aceites-de-fragancia-10ml-jazmin560): Aceite de fragancia Jazmín de 10 ml, con aroma dulce, floral e intenso. Para ambientar tu hogar. Comprueba la compatibilidad con tu difusor o quemador.
-  Updated: 2026-12-05T18:20:12Z
+  Updated: 2026-12-12T16:10:36Z
   Vendor: AWArtisan Dropship
   Product Type: Aceites de Fragancia 10ml
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1079/5050/6323/files/bG9jYWw6Ly9tZWRpYS8xTi84Qy82MFIzMEMxRzZDUjM4QzFOL2U1MTU4YTE4LmpwZWc.jpg?v=1782919563
   Price: 2,50 € EUR
 - [Aceite de Fragancia Blanca Navidad 10 ml | Kamivas](https://kamivas.com/products/aceite-de-fragancia-10-ml-blanca-navidad564): Aceite de fragancia Blanca Navidad de 10 ml, con aroma fresco, limpio e invernal. Descubre más en Kamivas.
-  Updated: 2026-12-05T18:20:11Z
+  Updated: 2026-12-08T20:11:05Z
   Vendor: AWArtisan Dropship
   Product Type: Aceites de Fragancia 10ml
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1079/5050/6323/files/bG9jYWw6Ly9tZWRpYS85Uy80RS82MFIzMEMxRzZSV0s0RTlTLzhkZDk1NjAwLmpwZWc.jpg?v=1782919567
   Price: 2,50 € EUR
 - [Aceite de Fragancia Almizcle de Rosa 10 ml | Kamivas](https://kamivas.com/products/aceites-de-fragancia-10ml-almizcle-de-rosa570): Aceite de fragancia Almizcle de Rosa de 10 ml, con aroma floral, dulce y almizclado. Descubre más en Kamivas.
-  Updated: 2026-12-05T18:20:47Z
+  Updated: 2026-12-12T16:10:27Z
   Vendor: AWArtisan Dropship
   Product Type: Aceites de Fragancia 10ml
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1079/5050/6323/files/bG9jYWw6Ly9tZWRpYS9ISy84RC82MFIzMEMxRzZDUjM4REhLLzIyZTc0ZDVkLmpwZWc.jpg?v=1782919574
   Price: 2,50 € EUR
 - [Aceite de Fragancia Almizcle de Violeta 10 ml | Kamivas](https://kamivas.com/products/aceites-de-fragancia-10ml-almizcle-de-violeta573): Aceite de fragancia Almizcle de Violeta de 10 ml, con aroma suave, floral y almizclado. Descubre más en Kamivas.
-  Updated: 2026-12-05T18:20:47Z
+  Updated: 2026-12-12T16:10:32Z
   Vendor: AWArtisan Dropship
   Product Type: Aceites de Fragancia 10ml
   Availability: Available
@@ -1082,14 +1068,14 @@
   Image: https://cdn.shopify.com/s/files/1/1079/5050/6323/files/cereza.png?v=1785666844
   Price: 2,50 € EUR
 - [Aceite de Fragancia Cedro 10 ml | Kamivas](https://kamivas.com/products/aceites-de-fragancia-10ml-cedro585): Aceite de fragancia Cedro de 10 ml, con aroma cálido, amaderado y resinoso. Para ambientar tu hogar. Comprueba la compatibilidad con tu difusor o quemador.
-  Updated: 2026-12-05T18:20:49Z
+  Updated: 2026-12-09T13:09:28Z
   Vendor: AWArtisan Dropship
   Product Type: Aceites de Fragancia 10ml
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1079/5050/6323/files/cedro.png?v=1785666842
   Price: 2,50 € EUR
 - [Aceite de Fragancia Flor de Naranja 10 ml | Kamivas](https://kamivas.com/products/aceites-de-fragancia-10ml-flor-de-naranja589): Aceite de fragancia Flor de Naranja de 10 ml, con aroma floral, cítrico y delicado. Descubre más en Kamivas.
-  Updated: 2026-12-05T18:21:01Z
+  Updated: 2026-12-12T16:10:27Z
   Vendor: AWArtisan Dropship
   Product Type: Aceites de Fragancia 10ml
   Availability: Available
@@ -1145,70 +1131,70 @@
   Image: https://cdn.shopify.com/s/files/1/1079/5050/6323/files/guayaba.png?v=1785666616
   Price: 2,50 € EUR
 - [Vela Zodiaco Acuario con Pulsera de Piedras Preciosas | Kamivas](https://kamivas.com/products/vela-de-cristal-del-zodiaco-con-pulsera-de-piedras-preciosas-aquarious110): Vela de cristal del zodiaco Acuario con una pulsera de piedras preciosas escondida en su interior. Un regalo de cumpleaños con sorpresa para Acuario.
-  Updated: 2026-12-04T08:09:57Z
+  Updated: 2026-12-13T23:17:15Z
   Vendor: AWArtisan Dropship
   Product Type: Velas de cristal del zodiaco con brazalete de piedras preciosas
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1079/5050/6323/files/bG9jYWw6Ly9tZWRpYS85SC8yRC82MFIzMEMxRzZXVEsyRDlILzQ2ODI2NTA3LmpwZWc.jpg?v=1786722113
   Price: 17,50 € EUR
 - [Vela Zodiaco Tauro con Pulsera de Piedras Preciosas | Kamivas](https://kamivas.com/products/vela-de-cristal-del-zodiaco-con-pulsera-de-piedras-preciosas-tauro111): Vela de cristal del zodiaco Tauro con una pulsera de piedras preciosas escondida en su interior. Un regalo de cumpleaños con sorpresa para Tauro.
-  Updated: 2026-12-05T14:17:26Z
+  Updated: 2026-12-13T23:17:07Z
   Vendor: AWArtisan Dropship
   Product Type: Velas de cristal del zodiaco con brazalete de piedras preciosas
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1079/5050/6323/files/bG9jYWw6Ly9tZWRpYS9ISy8yRC82MFIzMEMxRzZXVEsyREhLLzc5ZjM2NWJmLmpwZWc.jpg?v=1786722114
   Price: 17,50 € EUR
 - [Vela Zodiaco Sagitario con Pulsera de Piedras Preciosas | Kamivas](https://kamivas.com/products/vela-de-cristal-del-zodiaco-con-pulsera-de-piedras-preciosas-sagitario113): Vela de cristal del zodiaco Sagitario con una pulsera de piedras preciosas escondida en su interior. Un regalo de cumpleaños con sorpresa para Sagitario.
-  Updated: 2026-12-05T14:17:27Z
+  Updated: 2026-12-13T23:17:15Z
   Vendor: AWArtisan Dropship
   Product Type: Velas de cristal del zodiaco con brazalete de piedras preciosas
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1079/5050/6323/files/bG9jYWw6Ly9tZWRpYS8xUi8yRS82MFIzMEMxRzZXVEsyRTFSLzc3OTk5MjdmLmpwZWc.jpg?v=1786722117
   Price: 17,50 € EUR
 - [Vela Zodiaco Géminis con Pulsera de Piedras Preciosas | Kamivas](https://kamivas.com/products/vela-de-cristal-del-zodiaco-con-pulsera-de-piedras-preciosas-geminis113): Vela de cristal del zodiaco Géminis con una pulsera de piedras preciosas escondida en su interior. Un regalo de cumpleaños con sorpresa para Géminis.
-  Updated: 2026-12-03T14:06:43Z
+  Updated: 2026-12-13T23:17:06Z
   Vendor: AWArtisan Dropship
   Product Type: Velas de cristal del zodiaco con brazalete de piedras preciosas
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1079/5050/6323/files/bG9jYWw6Ly9tZWRpYS9TRy8yRC82MFIzMEMxRzZXVEsyRFNHLzc4NDU3NzNlLmpwZWc.jpg?v=1786722116
   Price: 17,50 € EUR
 - [Vela Zodiaco Escorpio con Pulsera de Piedras Preciosas | Kamivas](https://kamivas.com/products/vela-de-cristal-del-zodiaco-con-pulsera-de-piedras-preciosas-escorpio115): Vela de cristal del zodiaco Escorpio con una pulsera de piedras preciosas escondida en su interior. Un regalo de cumpleaños con sorpresa para Escorpio.
-  Updated: 2026-12-04T08:09:56Z
+  Updated: 2026-12-13T23:17:15Z
   Vendor: AWArtisan Dropship
   Product Type: Velas de cristal del zodiaco con brazalete de piedras preciosas
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1079/5050/6323/files/bG9jYWw6Ly9tZWRpYS8xTi8yRS82MFIzMEMxRzZXVEsyRTFOL2E0M2M5NDA3LmpwZWc.jpg?v=1786722117
   Price: 17,50 € EUR
 - [Vela Zodiaco Capricornio con Pulsera de Piedras Preciosas | Kamivas](https://kamivas.com/products/vela-de-cristal-del-zodiaco-con-pulsera-de-piedras-preciosas-capricornio116): Vela de cristal del zodiaco Capricornio con una pulsera de piedras preciosas escondida en su interior. Un regalo de cumpleaños con sorpresa para Capricornio.
-  Updated: 2026-12-03T14:06:48Z
+  Updated: 2026-12-13T23:17:15Z
   Vendor: AWArtisan Dropship
   Product Type: Velas de cristal del zodiaco con brazalete de piedras preciosas
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1079/5050/6323/files/bG9jYWw6Ly9tZWRpYS85Si8yRS82MFIzMEMxRzZXVEsyRTlKLzYzNTViN2M4LmpwZWc.jpg?v=1786722119
   Price: 17,50 € EUR
 - [Vela Zodiaco Aries con Pulsera de Piedras Preciosas | Kamivas](https://kamivas.com/products/vela-de-cristal-del-zodiaco-con-pulsera-de-piedras-preciosas-aries116): Vela de cristal del zodiaco Aries con una pulsera de piedras preciosas escondida en su interior. Un regalo de cumpleaños con sorpresa para Aries.
-  Updated: 2026-12-04T08:09:56Z
+  Updated: 2026-12-13T23:17:16Z
   Vendor: AWArtisan Dropship
   Product Type: Velas de cristal del zodiaco con brazalete de piedras preciosas
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1079/5050/6323/files/bG9jYWw6Ly9tZWRpYS85Sy8yRC82MFIzMEMxRzZXVEsyRDlLL2UwYzE3MzMyLmpwZWc_9f93a3b1-ee6e-4ee7-8893-8ea6e89dda02.jpg?v=1786722120
   Price: 17,50 € EUR
 - [Vela Zodiaco Leo con Pulsera de Piedras Preciosas | Kamivas](https://kamivas.com/products/vela-de-cristal-del-zodiaco-con-pulsera-de-piedras-preciosas-leo117): Vela de cristal del zodiaco Leo con una pulsera de piedras preciosas escondida en su interior. Un regalo de cumpleaños con sorpresa para Leo.
-  Updated: 2026-12-04T08:10:06Z
+  Updated: 2026-12-13T23:17:15Z
   Vendor: AWArtisan Dropship
   Product Type: Velas de cristal del zodiaco con brazalete de piedras preciosas
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1079/5050/6323/files/bG9jYWw6Ly9tZWRpYS9TUi8yRC82MFIzMEMxRzZXVEsyRFNSL2QxNGIyZGIwLmpwZWc.jpg?v=1786722120
   Price: 17,50 € EUR
 - [Vela Zodiaco Piscis con Pulsera de Piedras Preciosas | Kamivas](https://kamivas.com/products/vela-de-cristal-del-zodiaco-con-pulsera-de-piedras-preciosas-piscis118): Vela de cristal del zodiaco Piscis con una pulsera de piedras preciosas escondida en su interior. Un regalo de cumpleaños con sorpresa para Piscis.
-  Updated: 2026-12-03T14:06:51Z
+  Updated: 2026-12-13T23:17:16Z
   Vendor: AWArtisan Dropship
   Product Type: Velas de cristal del zodiaco con brazalete de piedras preciosas
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1079/5050/6323/files/bG9jYWw6Ly9tZWRpYS85Ui8yRC82MFIzMEMxRzZXVEsyRDlSLzc4NDY0ZjA2LmpwZWc.jpg?v=1786722121
   Price: 17,50 € EUR
 - [Vela Zodiaco Cáncer con Pulsera de Piedras Preciosas | Kamivas](https://kamivas.com/products/vela-de-cristal-del-zodiaco-con-pulsera-de-piedras-preciosas-cancer119): Vela de cristal del zodiaco Cáncer con una pulsera de piedras preciosas escondida en su interior. Un regalo de cumpleaños con sorpresa para Cáncer.
-  Updated: 2026-12-04T08:09:59Z
+  Updated: 2026-12-13T23:17:15Z
   Vendor: AWArtisan Dropship
   Product Type: Velas de cristal del zodiaco con brazalete de piedras preciosas
   Availability: Available
@@ -1236,7 +1222,7 @@
   Image: https://cdn.shopify.com/s/files/1/1079/5050/6323/files/bG9jYWw6Ly9tZWRpYS85Ti9FRC82MFIzMEMxRzZXUjNFRDlOLzFiYmIzOTY5LmpwZWc.jpg?v=1786822439
   Price: 6,00 € EUR
 - [Mini árbol de piedras múltiples con base de orgonita | Kamivas](https://kamivas.com/products/mini-arbol-de-piedras-preciosas-sobre-base-de-orgonita-piedras-multiples-15-piedras438): Mini árbol decorativo con 15 piedras variadas y base de orgonita. Una pieza artesanal para decorar estanterías, escritorios o regalar.
-  Updated: 2026-12-05T06:38:45Z
+  Updated: 2026-12-11T14:16:28Z
   Vendor: AWArtisan Dropship
   Product Type: Mini Árboles De Piedras Preciosas
   Availability: Available
@@ -1306,7 +1292,7 @@
   Image: https://cdn.shopify.com/s/files/1/1079/5050/6323/files/bG9jYWw6Ly9tZWRpYS8xTS9FRS82MFIzMEMxRzZXUjNFRTFNLzk1ZWVhNTNiLmpwZWc.jpg?v=1786822447
   Price: 6,00 € EUR
 - [Mini árbol de piedras variadas con base de madera | Kamivas](https://kamivas.com/products/mini-arbol-de-piedras-preciosas-sobre-base-de-madera-piedras-multiples-15-piedras444): Mini árbol decorativo con 15 piedras variadas y base de madera. Cada pieza aporta color y textura a estanterías, escritorios o rincones del hogar.
-  Updated: 2026-12-05T06:38:46Z
+  Updated: 2026-12-11T14:16:36Z
   Vendor: AWArtisan Dropship
   Product Type: Mini Árboles De Piedras Preciosas
   Availability: Available
@@ -1348,7 +1334,7 @@
   Image: https://cdn.shopify.com/s/files/1/1079/5050/6323/files/bG9jYWw6Ly9tZWRpYS9ISC8wRC82MFIzMEMxRzZSVEswREhILzJhZjdjNGZiLmpwZWc.jpg?v=1786911781
   Price: 1,50 € EUR
 - [Velas de Té Perfumadas de Canela | Set 6 Unidades - Kamivas](https://kamivas.com/products/1x-set-de-6-velas-de-te-perfumadas-canela778): Set de 6 velas de té con aroma a canela. Hasta 4h de duración, cálidas y especiadas. Ideales para ambientes acogedores y regalo. Kamivas.
-  Updated: 2026-11-26T10:10:24Z
+  Updated: 2026-12-13T11:08:25Z
   Vendor: AWArtisan Dropship
   Product Type: Velas de té perfumadas
   Availability: Available
@@ -1362,7 +1348,7 @@
   Image: https://cdn.shopify.com/s/files/1/1079/5050/6323/files/bG9jYWw6Ly9tZWRpYS8xTi8wRC82MFIzMEMxRzZSVEswRDFOLzYzMjEyNzVmLmpwZWc.jpg?v=1786911783
   Price: 1,50 € EUR
 - [Velas de Té Perfumadas Frutas del Bosque | Set 6 Unidades - Kamivas](https://kamivas.com/products/1x-set-de-6-velas-de-te-perfumadas-frutas-del-bosque781): Set de 6 velas de té con aroma a frutas del bosque. Hasta 4h de duración, frescas y vibrantes. Ideales para decoración y regalo. Kamivas.
-  Updated: 2026-11-26T10:10:24Z
+  Updated: 2026-12-13T11:08:25Z
   Vendor: AWArtisan Dropship
   Product Type: Velas de té perfumadas
   Availability: Available
@@ -1376,42 +1362,42 @@
   Image: https://cdn.shopify.com/s/files/1/1079/5050/6323/files/bG9jYWw6Ly9tZWRpYS8xUS8wRC82MFIzMEMxRzZSVEswRDFRLzA3OWM0MGNiLmpwZWc.jpg?v=1786911785
   Price: 1,50 € EUR
 - [Velas de Té Perfumadas de Vainilla | Set 6 Unidades - Kamivas](https://kamivas.com/products/1x-set-de-6-velas-de-te-perfumadas-vainilla783): Set de 6 velas de té con aroma a vainilla. Hasta 4h de duración, ideales para crear ambientes cálidos y acogedores. Envío rápido desde Kamivas.
-  Updated: 2026-11-26T10:10:24Z
+  Updated: 2026-12-13T11:08:26Z
   Vendor: AWArtisan Dropship
   Product Type: Velas de té perfumadas
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1079/5050/6323/files/bG9jYWw6Ly9tZWRpYS8xSy8wRC82MFIzMEMxRzZSVEswRDFLL2NkYTZhMmMzLmpwZWc.jpg?v=1786911786
   Price: 1,50 € EUR
 - [Velas de Té Perfumadas de Lavanda | Set 6 Unidades - Kamivas](https://kamivas.com/products/set-de-6-velas-de-te-perfumadas-lavanda784): Set de 6 velas de té perfumadas con aroma a lavanda. Hasta 4h de duración, ideales para relajación, baños y decoración. Envío rápido desde Kamivas.
-  Updated: 2026-12-05T12:10:02Z
+  Updated: 2026-12-13T11:08:26Z
   Vendor: AWArtisan Dropship
   Product Type: Velas de té perfumadas
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1079/5050/6323/files/bG9jYWw6Ly9tZWRpYS8xUy8wRC82MFIzMEMxRzZSVEswRDFTLzM0M2M2OWU2LmpwZWc.jpg?v=1786911787
   Price: 1,50 € EUR
 - [Vela Mágica Hop Hare Caballero de la Espada | Cristal Tarot - Kamivas](https://kamivas.com/products/vela-flor-magica-de-cristal-hop-hare-caballero-de-la-espada243): Vela flor mágica de cristal Hop Hare - Caballero de la Espada. 330g, diseño exclusivo de tarot. Ideal para rituales y regalo premium. Kamivas.
-  Updated: 2026-12-05T12:10:01Z
+  Updated: 2026-12-13T20:14:27Z
   Vendor: AWArtisan Dropship
   Product Type: Velas Mágicas Hope Hare
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1079/5050/6323/files/bG9jYWw6Ly9tZWRpYS85US84RC82MFIzMEMxRzZXUks4RDlRLzY0MzZiY2RjLmpwZWc.jpg?v=1788270246
   Price: 14,95 € EUR
 - [Vela Mágica Hop Hare El Demonio | Cristal Tarot - Kamivas](https://kamivas.com/products/vela-flor-magica-de-cristal-hop-hare-demonio246): Vela flor mágica de cristal Hop Hare - El Demonio. 330g, arcano tarot de la liberación. Para rituales shadow work y regalo único premium. Kamivas.
-  Updated: 2026-12-05T12:10:02Z
+  Updated: 2026-12-13T21:41:51Z
   Vendor: AWArtisan Dropship
   Product Type: Velas Mágicas Hope Hare
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1079/5050/6323/files/bG9jYWw6Ly9tZWRpYS8xSC84RC82MFIzMEMxRzZXUks4RDFIL2NiMzRhNTE4LmpwZWc.jpg?v=1788270249
   Price: 14,95 € EUR
 - [Lámpara de Coco Natural Envoltura Plateada | Vela Artesanal - Kamivas](https://kamivas.com/products/lampara-de-coco-natural-envoltura-plateada396): Lámpara de coco natural con envoltura plateada artesanal. 350g, diseño orgánico y elegante. Decoración premium. Envío rápido. Kamivas.
-  Updated: 2026-12-02T08:11:47Z
+  Updated: 2026-12-11T09:14:35Z
   Vendor: AWArtisan Dropship
   Product Type: Lámpara de Coco Natural
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1079/5050/6323/files/bG9jYWw6Ly9tZWRpYS9ISC8wQy82MFIzMEMxSDY4VzMwQ0hIL2NjNmQ5NTQ3LmpwZWc.jpg?v=1788271399
   Price: 33,10 € EUR
 - [Lámpara de Coco Natural Torcida Chocolate | Vela Artesanal - Kamivas](https://kamivas.com/products/lampara-de-coco-natural-torcida-chocolate400): Lámpara de coco natural con acabado torcida chocolate artesanal. 350g, pieza única orgánica. Decoración minimalista premium. Kamivas.
-  Updated: 2026-12-04T13:07:56Z
+  Updated: 2026-12-07T12:13:33Z
   Vendor: AWArtisan Dropship
   Product Type: Lámpara de Coco Natural
   Availability: Available
@@ -1425,7 +1411,7 @@
   Image: https://cdn.shopify.com/s/files/1/1079/5050/6323/files/bG9jYWw6Ly9tZWRpYS9ISC8wQy82MFIzMEMxRzZHV0swQ0hIL2JjNDYyYjAwLmpwZWc.jpg?v=1788528040
   Price: 7,50 € EUR
 - [Vela de Cera de Soja Sándalo en Botella | Kamivas](https://kamivas.com/products/botellas-de-cera-de-soja-sandalo035): Vela de cera de soja en formato botella con fragancia sándalo, de perfil cálido y amaderado. Consulta las indicaciones del fabricante antes de usarla.
-  Updated: 2026-11-26T22:19:02Z
+  Updated: 2026-12-07T15:20:34Z
   Vendor: AWArtisan Dropship
   Product Type: Frascos de vela de soja
   Availability: Available
@@ -1453,7 +1439,7 @@
   Image: https://cdn.shopify.com/s/files/1/1079/5050/6323/files/bG9jYWw6Ly9tZWRpYS9ISi8wRC82MFIzMEMxRzZHV0swREhKLzI3ZTk1ZjYyLmpwZWc.jpg?v=1788528043
   Price: 7,50 € EUR
 - [Vela de Cera de Soja Almizcle Blanco en Botella | Kamivas](https://kamivas.com/products/botellas-de-cera-de-soja-almizcle-blanco039): Vela de cera de soja en formato botella con fragancia almizcle blanco, de perfil suave, limpio y envolvente.
-  Updated: 2026-12-05T06:37:11Z
+  Updated: 2026-12-09T13:09:26Z
   Vendor: AWArtisan Dropship
   Product Type: Frascos de vela de soja
   Availability: Available
@@ -1467,7 +1453,7 @@
   Image: https://cdn.shopify.com/s/files/1/1079/5050/6323/files/bG9jYWw6Ly9tZWRpYS9TTi8wRC82MFIzMEMxRzZHV0swRFNOLzkyZDEyNTlkLmpwZWc.jpg?v=1788528043
   Price: 7,50 € EUR
 - [Vela de Cera de Soja Vainilla en Botella | Kamivas](https://kamivas.com/products/botellas-de-cera-de-soja-vainilla041): Vela de cera de soja en formato botella con fragancia vainilla, de perfil dulce, cálido y envolvente. Consulta las indicaciones del fabricante antes de usarla.
-  Updated: 2026-11-27T20:10:17Z
+  Updated: 2026-12-09T13:09:32Z
   Vendor: AWArtisan Dropship
   Product Type: Frascos de vela de soja
   Availability: Available
@@ -1502,7 +1488,7 @@
   Image: https://cdn.shopify.com/s/files/1/1079/5050/6323/files/bG9jYWw6Ly9tZWRpYS85Uy8wQy82MFIzMEMxRzZHV0swQzlTLzVlYjY2M2ZiLmpwZWc.jpg?v=1788528047
   Price: 7,50 € EUR
 - [Vela de Cera de Soja Canela y Naranja en Botella | Kamivas](https://kamivas.com/products/botellas-de-cera-de-soja-canela-y-naranja045): Vela de cera de soja en formato botella con fragancia canela y naranja, de perfil especiado y cítrico. Consulta las indicaciones del fabricante antes de usarla.
-  Updated: 2026-11-27T18:13:19Z
+  Updated: 2026-12-13T13:41:53Z
   Vendor: AWArtisan Dropship
   Product Type: Frascos de vela de soja
   Availability: Available
@@ -1523,28 +1509,28 @@
   Image: https://cdn.shopify.com/s/files/1/1079/5050/6323/files/bG9jYWw6Ly9tZWRpYS8xSC8wRC82MFIzMEMxRzZHV0swRDFILzZiNGFmOTJlLmpwZWc.jpg?v=1788528049
   Price: 7,50 € EUR
 - [Vela de Cera de Soja Mango en Botella | Kamivas](https://kamivas.com/products/botellas-de-cera-de-soja-mango046): Vela de cera de soja en formato botella con fragancia mango, de perfil dulce y frutal, de carácter tropical.
-  Updated: 2026-12-05T06:37:14Z
+  Updated: 2026-12-09T13:09:27Z
   Vendor: AWArtisan Dropship
   Product Type: Frascos de vela de soja
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1079/5050/6323/files/bG9jYWw6Ly9tZWRpYS8xTS8wRC82MFIzMEMxRzZHV0swRDFNLzkzNWI0MjQxLmpwZWc.jpg?v=1788528050
   Price: 7,50 € EUR
 - [Vela de Cera de Soja Magnolia Japonesa en Botella | Kamivas](https://kamivas.com/products/botellas-de-cera-de-soja-magnolia-japonesa047): Vela de cera de soja en formato botella con fragancia magnolia japonesa, de perfil floral y ligeramente especiado.
-  Updated: 2026-12-05T06:37:20Z
+  Updated: 2026-12-09T13:09:24Z
   Vendor: AWArtisan Dropship
   Product Type: Frascos de vela de soja
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1079/5050/6323/files/bG9jYWw6Ly9tZWRpYS85Ry8wRC82MFIzMEMxRzZHV0swRDlHLzZkNDBiMDM0LmpwZWc.jpg?v=1788528051
   Price: 7,50 € EUR
 - [Pack de Aromas Lavanda y Aloe Vera | Regalo para el Hogar | Kamivas](https://kamivas.com/products/pack-lavanda): Pack con vela de soja de lavanda, 6 velas de té, aceite de fragancia de 10 ml e incienso masala de aloe vera como sustituto temporal.
-  Updated: 2026-12-05T12:10:15Z
+  Updated: 2026-12-13T11:08:36Z
   Vendor: AWArtisan Dropship
   Product Type: Pack
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1079/5050/6323/files/pack-lavanda-productos-reales.png?v=1788590036
   Price: 11,99 € EUR
 - [Quemador de incienso de reflujo Montaña de Dragón | Kamivas](https://kamivas.com/products/fuente-de-incienso-montana-de-dragon899): Quemador de incienso de reflujo Montaña de Dragón, de cerámica y con efecto cascada de humo. Necesita conos de reflujo, que se venden por separado.
-  Updated: 2026-12-05T10:06:14Z
+  Updated: 2026-12-12T13:08:35Z
   Vendor: AW Dropship España
   Product Type: Quemador de Incienso de Flujo Inverso
   Availability: Available
@@ -1572,7 +1558,7 @@
   Image: https://cdn.shopify.com/s/files/1/1079/5050/6323/files/kamivas-box-home-654ddc65-7178-439b-967c-0f2aed02d2eb.png?v=1796033727
   Price: 2,20 € EUR
 - [Conos de Incienso de Lavanda | Kamivas](https://kamivas.com/products/conos-de-incienso-de-lavanda903): Conos de incienso Stamford Premium con aroma fresco y floral de lavanda. Consulta el envase para conocer la cantidad y las instrucciones.
-  Updated: 2026-11-30T14:11:01Z
+  Updated: 2026-12-11T12:11:11Z
   Vendor: AW Dropship España
   Product Type: Incienso Stamford Premium Conos
   Availability: Available
@@ -1593,14 +1579,14 @@
   Image: https://cdn.shopify.com/s/files/1/1079/5050/6323/files/kamivas-box-home-328122cc-1cc9-4bd4-b3f1-6659c023d0e3.png?v=1796033729
   Price: 2,20 € EUR
 - [Conos de incienso de reflujo Aromatika Sándalo | Kamivas](https://kamivas.com/products/conos-de-incienso-reflujo-aromatika-sandalo905): Conos de incienso de reflujo Aromatika Sándalo, con aroma cálido y amaderado. Para quemadores backflow; el quemador se vende por separado.
-  Updated: 2026-12-05T10:06:16Z
+  Updated: 2026-12-13T10:08:04Z
   Vendor: AW Dropship España
   Product Type: Conos de Incienso Reflujo Aromatika
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1079/5050/6323/files/kamivas-box-home-45f1ba07-c52d-4262-abe5-c4ce6a2809c7.png?v=1796033724
   Price: 2,10 € EUR
 - [Quemador de Incienso de Reflujo Buda Serine | Meditación | Kamivas](https://kamivas.com/products/quemador-de-incienso-de-reflujo-serine-buddha906): Quemador de incienso de reflujo con figura de Buda en reposo: una suave cascada de humo a sus pies. Cerámica decorativa; requiere conos (no incluidos).
-  Updated: 2026-12-05T06:34:24Z
+  Updated: 2026-12-09T08:10:58Z
   Vendor: AW Dropship España
   Product Type: Quemador de Incienso de Flujo Inverso
   Availability: Available
@@ -1614,7 +1600,7 @@
   Image: https://cdn.shopify.com/s/files/1/1079/5050/6323/files/bG9jYWw6Ly9tZWRpYS8xUC84RS82MFIzMEMxRzZSU0s4RTFQLzRhYmJiOWUyLmpwZWc.jpg?v=1789128909
   Price: 1,95 € EUR
 - [Conos Incienso Reflujo Relajantes Plantas | Cascada - Kamivas](https://kamivas.com/products/conos-de-incienso-de-reflujo-a-base-de-plantas-relajantes907): Conos de incienso de reflujo a base de plantas con aroma suave, pensado para el final del día. Efecto cascada; compatibles con quemadores de reflujo.
-  Updated: 2026-12-05T06:34:24Z
+  Updated: 2026-12-11T12:11:16Z
   Vendor: AW Dropship España
   Product Type: Conos de Incienso de Reflujo Stamford Premium a base de Plantas
   Availability: Available
@@ -1628,7 +1614,7 @@
   Image: https://cdn.shopify.com/s/files/1/1079/5050/6323/files/kamivas-box-home-8805b5e2-8e53-47b3-9c8c-2cfbe045b2d5.png?v=1796033721
   Price: 2,10 € EUR
 - [Quemador de Incienso de Reflujo Cascada de Piscinas | Kamivas](https://kamivas.com/products/quemador-de-incienso-de-flujo-inverso-piscinas-grandes-a-piscinas908): Quemador de incienso de reflujo con piscinas escalonadas: el humo desciende de nivel en nivel. Cerámica decorativa; requiere conos de reflujo (no incluidos).
-  Updated: 2026-12-05T06:34:24Z
+  Updated: 2026-12-13T10:08:04Z
   Vendor: AW Dropship España
   Product Type: Quemador de Incienso de Flujo Inverso
   Availability: Available
@@ -1642,7 +1628,7 @@
   Image: https://cdn.shopify.com/s/files/1/1079/5050/6323/files/kamivas-box-home-0f9eca00-e86b-4a4e-87f8-3b8a789649bc.png?v=1796033729
   Price: 2,20 € EUR
 - [Conos Incienso Reflujo Pachulí Picante Plantas | Cascada - Kamivas](https://kamivas.com/products/conos-de-incienso-de-reflujo-a-base-de-plantas-pachuli-picante910): Conos de incienso de reflujo a base de plantas con aroma a pachulí picante. Efecto cascada de humo; compatibles con quemadores de reflujo (backflow).
-  Updated: 2026-12-05T06:34:24Z
+  Updated: 2026-12-13T19:35:01Z
   Vendor: AW Dropship España
   Product Type: Conos de Incienso de Reflujo Stamford Premium a base de Plantas
   Availability: Available
@@ -1677,7 +1663,7 @@
   Image: https://cdn.shopify.com/s/files/1/1079/5050/6323/files/kamivas-home-20261130-10845885923667.png?v=1796032270
   Price: 16,20 € EUR
 - [Conos de Incienso Relax | Aroma Balsámico y Floral | Kamivas](https://kamivas.com/products/conos-relax914): Conos de incienso Relax con aroma balsámico y floral. Una fragancia suave para acompañar tus momentos de pausa.
-  Updated: 2026-11-26T20:22:35Z
+  Updated: 2026-12-11T12:11:11Z
   Vendor: AW Dropship España
   Product Type: Incienso Stamford Premium Conos
   Availability: Available
@@ -1698,7 +1684,7 @@
   Image: https://cdn.shopify.com/s/files/1/1079/5050/6323/files/bG9jYWw6Ly9tZWRpYS8xUi84RS82MFIzMEMxRzZSU0s4RTFSLzQxMDI1YzkwLmpwZWc.jpg?v=1789128919
   Price: 1,95 € EUR
 - [Conos Incienso Reflujo Loto Aromatika | Cascada de Humo - Kamivas](https://kamivas.com/products/10-conos-de-incienso-reflujo-aromatika-loto916): Conos de incienso de reflujo Aromatika con aroma a loto: floral, con efecto cascada de humo. Compatibles con quemadores de reflujo (backflow).
-  Updated: 2026-12-05T06:34:24Z
+  Updated: 2026-12-13T10:08:56Z
   Vendor: AW Dropship España
   Product Type: Conos de Incienso Reflujo Aromatika
   Availability: Available
