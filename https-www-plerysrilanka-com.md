@@ -6,26 +6,26 @@
 - Timezone: Asia/Colombo
 - Created At: 2026-02-10T02:09:46Z
 - Contact Email: admin@plerysrilanka.com
-- Updated At: 2026-12-07T00:42:28.054Z
+- Updated At: 2026-12-14T00:46:53.400Z
 
 ## Products
 
 - [Plery R602 4G LTE WiFi 6 AX300 Router – Sri Lanka](https://www.plerysrilanka.com/products/r602-4g-lte-cat4-ax300-wifi6-router-version-2-0): Plery R602 4G LTE WiFi 6 Router with CAT4 high-speed internet. Portable, SIM-ready and ideal for home, office or travel in Sri Lanka.
-  Updated: 2026-12-05T14:36:36Z
+  Updated: 2026-12-13T16:34:11Z
   Vendor: Plery SriLanka
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0977/6693/2852/files/473449206_122150842472361801_5593426397371235846_n.jpg?v=1770732420
   Price: Rs 11,499.00 LKR
 - [Plery R702 4G LTE Outdoor Router (AX300 WiFi 6) Sri Lanka](https://www.plerysrilanka.com/products/r702-4g-lte-cat4-ax300-wifi6-outdoor-router): Buy Plery R702 4G LTE CAT4 outdoor router in Sri Lanka. Waterproof WiFi 6 (AX300) router ideal for CCTV, warehouses and remote monitoring.
-  Updated: 2026-12-04T06:11:56Z
+  Updated: 2026-12-12T04:35:59Z
   Vendor: Plery SriLanka
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0977/6693/2852/files/ChatGPTImageMay24_2026_11_53_18PM.png?v=1779647111
   Price: Rs 14,800.00 LKR
 - [Huawei B312-926 4G LTE Router – 150Mbps, External Antenna SriLanka](https://www.plerysrilanka.com/products/huawei-b312-926-4g-lte-router-unlocked-150mbps-cat4-external-antenna-port-wifi-300mbps-gigabit-lan-sri-lanka): Buy Huawei B312-926 4G LTE router in Sri Lanka. Unlocked, 150Mbps speed, WIFI 300Mbps & external antenna support. Ideal for home & office use.
-  Updated: 2026-12-02T04:13:31Z
+  Updated: 2026-12-13T16:33:58Z
   Vendor: Plery SriLanka
   Product Type: 
   Availability: Available
@@ -60,14 +60,14 @@
   Image: https://cdn.shopify.com/s/files/1/0977/6693/2852/files/Meari-S1C-3mp-WiFi-indoor-Camera-1-copy-1.jpg?v=1791370475
   Price: Rs 7,190.00 LKR
 - [Huawei Brovi H155-380 5G Router Wi-Fi 6 AX3000 | Plery SriLanka](https://www.plerysrilanka.com/products/huawei-brovi-h155-380-5g-cpe-5-wifi-6-router-open-box): Huawei Brovi H155-380 5G Router with Wi-Fi 6 AX3000, speeds up to 3.6Gbps and support for 128 devices. Available in Sri Lanka with 1-year warranty from PLERY ELECTRONICS (PVT) LTD.
-  Updated: 2026-12-01T17:10:07Z
+  Updated: 2026-12-13T16:33:44Z
   Vendor: Plery SriLanka
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0977/6693/2852/files/Huawei_5G_Router_Product_Hero.png?v=1792128618
   Price: Rs 28,000.00 LKR
 - [Jio MF680s 4G LTE-Advanced Mobile Hotspot Router](https://www.plerysrilanka.com/products/jio-mf680s-4g-lte-advanced-mobile-hotspot-router): JIO MF680S Portable 4G WiFi Router with 150Mbps speed, 2100mAh battery and support for 10 devices. Compatible with Sri Lankan SIM networks. 6-month warranty. 3x or 4x Payzy & Koko installments at Plery SriLanka.
-  Updated: 2026-11-24T16:45:45Z
+  Updated: 2026-12-10T05:58:08Z
   Vendor: JIO
   Product Type: 
   Availability: Available
@@ -84,19 +84,19 @@
 ## Collections
 
 - [Unlocked Routers](https://www.plerysrilanka.com/collections/unlocked-routers): Shop the best- WiFi routers, mesh systems, and networking accessories in Sri Lanka. Fast delivery, top brands, and unbeatable prices.
-  Updated: 2026-12-06T12:24:38Z
+  Updated: 2026-12-13T12:25:28Z
   Total Products: 10
 - [5G Routers](https://www.plerysrilanka.com/collections/5g-routers): Shop 5G routers in Sri Lanka. Get ultra-fast 5G home and office internet with Plery SriLanka's latest 5G router range.
-  Updated: 2026-12-03T12:28:06Z
+  Updated: 2026-12-11T12:28:03Z
   Total Products: 3
 - [Outdoor Routers](https://www.plerysrilanka.com/collections/outdoor-routers): Shop outdoor WiFi routers in Sri Lanka. Weatherproof, long-range routers for gardens, warehouses & large spaces from Plery SriLanka.
-  Updated: 2026-12-05T12:24:35Z
+  Updated: 2026-12-10T12:22:18Z
   Total Products: 1
 - [Portable WiFi](https://www.plerysrilanka.com/collections/portable-wifi): Shop portable WiFi routers & mobile hotspots in Sri Lanka. Stay connected anywhere with Plery SriLanka's compact travel routers.
-  Updated: 2026-11-24T16:32:45Z
+  Updated: 2026-12-10T12:22:18Z
   Total Products: 3
 - [4G Routers](https://www.plerysrilanka.com/collections/4g-routers): Shop 4G LTE routers in Sri Lanka. Unlocked, high-speed 4G routers for home & office. Free delivery available. Browse Plery's full range today.
-  Updated: 2026-12-06T12:24:38Z
+  Updated: 2026-12-13T12:25:28Z
   Total Products: 9
 - [CCTV Camera](https://www.plerysrilanka.com/collections/cctv-camera)
   Updated: 2026-11-24T16:32:45Z
@@ -134,7 +134,7 @@
 ## Policies
 
 - [Privacy Policy](https://www.plerysrilanka.com/policies/privacy-policy)
-  Updated: 2026-12-03T14:27:36Z
+  Updated: 2026-12-08T18:03:37Z
 - [Shipping Policy](https://www.plerysrilanka.com/policies/shipping-policy)
   Updated: 2026-11-02T08:53:59Z
 - [Refund Policy](https://www.plerysrilanka.com/policies/refund-policy)
