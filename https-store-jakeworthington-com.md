@@ -6,7 +6,7 @@
 - Timezone: America/Chicago
 - Created At: 2026-08-19T15:43:14Z
 - Contact Email: shopifyadmin@futureshirts.com
-- Updated At: 2026-12-07T01:05:28.095Z
+- Updated At: 2026-12-14T01:21:44.035Z
 
 ## Products
 
@@ -32,7 +32,7 @@
     Availability: Not Available
     Price: $30.00 USD
 - [Straws & Ralls Tee](https://store.jakeworthington.com/products/straws-ralls-tee): Straws & Ralls Tee in heather columbia blue with front print only.
-  Updated: 2026-12-01T14:43:59Z
+  Updated: 2026-12-09T22:59:26Z
   Vendor: Jake Worthington
   Product Type: Apparel
   Availability: Available
@@ -90,8 +90,8 @@
   - [3XL](https://store.jakeworthington.com/products/tonk-tee?variant=50527088443469)
     Availability: Available
     Price: $35.00 USD
-- [It Ain't The Whiskey Truck Tee Jake Worthington Tour Merch](https://store.jakeworthington.com/products/truck-tee): It Ain't The Whiskey Truck Tee in "gravel" with front print only. This item is a pre-order that will ship mid-October. 100% Cotton
-  Updated: 2026-12-01T22:59:58Z
+- [It Ain't The Whiskey Truck Tee Jake Worthington Tour Merch](https://store.jakeworthington.com/products/truck-tee): It Ain't The Whiskey Truck Tee in "gravel" with front print only. 100% Cotton
+  Updated: 2026-12-10T07:04:20Z
   Vendor: Jake Worthington
   Product Type: Apparel
   Availability: Available
@@ -114,8 +114,8 @@
   - [3XL](https://store.jakeworthington.com/products/truck-tee?variant=50527088509005)
     Availability: Available
     Price: $35.00 USD
-- [Texas Photo Tee Jake Worthington Tour Merch](https://store.jakeworthington.com/products/texas-photo-tee): Jake Worthington Texas Photo Tee in "natural" with front print only. This item is a pre-order that will ship mid-October. 100% Cotton
-  Updated: 2026-11-24T21:38:06Z
+- [Texas Photo Tee Jake Worthington Tour Merch](https://store.jakeworthington.com/products/texas-photo-tee): Jake Worthington Texas Photo Tee in "natural" with front print only. 100% Cotton
+  Updated: 2026-12-10T07:04:12Z
   Vendor: Jake Worthington
   Product Type: Apparel
   Availability: Available
@@ -215,14 +215,14 @@
     Availability: Not Available
     Price: $30.00 USD
 - [When I Write The Song - Vinyl (SIGNED)](https://store.jakeworthington.com/products/when-i-write-the-song-vinyl-signed): SIGNED copy of Jake Worthington's "When I Write The Song" on standard black double vinyl.
-  Updated: 2026-11-25T01:51:16Z
+  Updated: 2026-12-13T05:50:36Z
   Vendor: Jake Worthington
   Product Type: Music
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0725/5903/4445/files/JWWIWTSSIGNEDVINYL.png?v=1790710384
   Price: $44.99 USD
 - [When I Write The Song - CD](https://store.jakeworthington.com/products/when-i-write-the-song-cd): Jake Worthington's "When I Write The Song" on standard CD
-  Updated: 2026-12-04T21:17:57Z
+  Updated: 2026-12-07T17:19:43Z
   Vendor: Jake Worthington
   Product Type: Music
   Availability: Available
@@ -351,7 +351,7 @@
 ## Collections
 
 - [Home page](https://store.jakeworthington.com/collections/frontpage)
-  Updated: 2026-12-05T12:16:38Z
+  Updated: 2026-12-13T12:13:49Z
   Total Products: 22
 - [Apparel](https://store.jakeworthington.com/collections/apparel)
   Updated: 2026-12-03T12:16:13Z
@@ -363,11 +363,11 @@
   Updated: 2026-12-03T12:16:13Z
   Total Products: 3
 - [Music](https://store.jakeworthington.com/collections/music)
-  Updated: 2026-12-05T12:16:38Z
+  Updated: 2026-12-13T12:13:49Z
   Total Products: 3
 - [All](https://store.jakeworthington.com/collections/all)
-  Updated: 2026-12-05T12:16:38Z
-  Total Products: 22
+  Updated: 2026-12-13T12:13:49Z
+  Total Products: 21
 - [Tour Collection](https://store.jakeworthington.com/collections/tour-collection)
   Updated: 2026-12-03T12:16:13Z
   Total Products: 6
@@ -378,7 +378,7 @@
   Updated: 2026-12-03T12:16:13Z
   Total Products: 13
 - [EG All Products - DO NOT EDIT](https://store.jakeworthington.com/collections/eg-all-products-do-not-edit): Please do not edit this collection, as the  logic requires this to be configured as EG creates it. Veuillez ne pas modifier cette collection, car la logique de remise exige qu'elle soit configurée telle que créée par EG. Bitte bearbeiten Sie diese Kollektion nicht, da die Rabattlogik erfordert, dass sie so konfiguriert bleibt, wie sie von EG erstellt wurde. No edite esta colección, ya que la lógica de descuento requiere que esté configurada tal como la crea EG. Non modificare questa collezione, perché la logica dello sconto richiede che rimanga configurata così come viene creata da EG. Não edite esta coleção, pois a lógica de desconto exige que ela seja configurada exatamente como criada pela EG. Bewerk deze collectie niet, omdat de kortingslogica vereist dat deze zo blijft zoals EG deze aanmaakt. このコレクションは編集しないでください。割引ロジックの都合上、EG が作成した状態のままにしておく必要があります。 请不要编辑此系列，因为折扣逻辑要求其保持由 EG 创建时的配置。 請不要編輯此系列，因為折扣邏輯要求其保持 EG 建立時的設定。 이 컬렉션은 EG가 생성한 구성 그대로 유지해야 하므로 수정하지 마십시오.
-  Updated: 2026-12-05T12:16:38Z
+  Updated: 2026-12-13T12:13:49Z
   Total Products: 23
 
 ## Store Pages
@@ -399,7 +399,7 @@
 - [Shipping Policy](https://store.jakeworthington.com/policies/shipping-policy)
   Updated: 2026-08-19T19:15:09Z
 - [Refund Policy](https://store.jakeworthington.com/policies/refund-policy)
-  Updated: 2026-08-19T19:13:57Z
+  Updated: 2026-12-10T21:32:36Z
 - [Terms of Service](https://store.jakeworthington.com/policies/terms-of-service)
   Updated: 2026-08-19T19:14:53Z
 - [Contact Information](https://store.jakeworthington.com/policies/contact-information)
