@@ -6,7 +6,7 @@
 - Timezone: Africa/Casablanca
 - Created At: 2026-06-20T20:18:48Z
 - Contact Email: gelnext1@gmail.com
-- Updated At: 2026-12-07T01:07:23.002Z
+- Updated At: 2026-12-14T01:29:18.471Z
 
 ## Products
 
@@ -1742,7 +1742,7 @@
     Availability: Available
     Price: 13 000,00 FCFA XAF
 - [Nike air force 1](https://gelnext.click/products/nike-air-force-2)
-  Updated: 2026-08-04T02:07:15Z
+  Updated: 2026-12-11T07:31:06Z
   Vendor: GelNext
   Product Type: 
   Availability: Available
@@ -2726,7 +2726,7 @@
   Updated: 2026-08-18T11:23:15Z
   Total Products: 4
 - [Nike](https://gelnext.click/collections/special-nike)
-  Updated: 2026-09-20T11:24:05Z
+  Updated: 2026-12-11T12:29:13Z
   Total Products: 12
 - [Asics](https://gelnext.click/collections/asics): - GelNext
   Updated: 2026-11-15T14:21:40Z
