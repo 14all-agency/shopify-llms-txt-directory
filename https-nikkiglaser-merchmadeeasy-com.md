@@ -6,12 +6,12 @@
 - Timezone: America/Chicago
 - Created At: 2025-03-04T22:42:46Z
 - Contact Email: support@merchmadeeasy.com
-- Updated At: 2026-12-08T01:05:06.435Z
+- Updated At: 2026-12-15T01:08:14.393Z
 
 ## Products
 
 - [Alive and Unwell Crewneck - Black](https://nikkiglaser.merchmadeeasy.com/products/alive-and-unwell-crewneck): Welcome to the Alive and Unwell University 90/10 US grown cotton/polyester Size Body Length (in) Chest Width (in) Sleeve Length (in) S 28 21 24 M 29 23 24 L 30 25 24 XL 31 27 24 2XL 32 29 23 1/2 3XL 33 31 23
-  Updated: 2026-11-27T17:43:56Z
+  Updated: 2026-12-12T19:02:30Z
   Vendor: Nikki Glaser Official Store
   Product Type: 
   Availability: Available
@@ -150,7 +150,7 @@
   Image: https://cdn.shopify.com/s/files/1/0646/2803/1623/files/NGGHOSTKEYCHAIN.png?v=1760558188
   Price: $5.00 USD
 - [Live Tee](https://nikkiglaser.merchmadeeasy.com/products/live-tee): Nikki Glaser Live Photo Tee in charcoal with front print only.
-  Updated: 2026-12-01T15:00:08Z
+  Updated: 2026-12-13T12:58:41Z
   Vendor: Nikki Glaser Official Store
   Product Type: Apparel
   Availability: Available
@@ -276,7 +276,7 @@
     Availability: Available
     Price: $30.00 USD
 - [Tour Koozie](https://nikkiglaser.merchmadeeasy.com/products/tour-koozie): Alive & Unwell Tour Koozie
-  Updated: 2026-11-23T21:15:31Z
+  Updated: 2026-12-13T19:09:46Z
   Vendor: Nikki Glaser Official Store
   Product Type: Accessories
   Availability: Available
@@ -444,7 +444,7 @@
   Image: https://cdn.shopify.com/s/files/1/0646/2803/1623/files/NGSTUNNINGCOMPACTMIRROR.png?v=1784834723
   Price: $15.00 USD
 - [Stunning Hat](https://nikkiglaser.merchmadeeasy.com/products/stunning-hat): The Stunning Tour Hat in brown with red embroidery on front. Adjustable closure, one size fits most.
-  Updated: 2026-11-23T21:15:29Z
+  Updated: 2026-12-12T20:31:36Z
   Vendor: Nikki Glaser Official Store
   Product Type: Accessories
   Availability: Available
@@ -458,7 +458,7 @@
   Image: https://cdn.shopify.com/s/files/1/0646/2803/1623/files/NGGOODGIRLHAT.png?v=1784835389
   Price: $35.00 USD
 - [Good Boy Hat](https://nikkiglaser.merchmadeeasy.com/products/good-boy-hat): Good Boy Hat in classic navy with front and back embroidery. Adjustable closure, one size fits most.
-  Updated: 2026-11-23T21:15:29Z
+  Updated: 2026-12-13T00:53:58Z
   Vendor: Nikki Glaser Official Store
   Product Type: Accessories
   Availability: Available
@@ -493,7 +493,7 @@
     Availability: Not Available
     Price: $40.00 USD
 - [Eyes Tee](https://nikkiglaser.merchmadeeasy.com/products/eye-tee): The Stunning Tour Eyes Tee in natural with front print only. 100% cotton Size Body Length (in) Chest Width (in) S 28 18 M 29 20 L 30 22 XL 31 24 2XL 32 26
-  Updated: 2026-12-06T13:06:23Z
+  Updated: 2026-12-13T19:09:37Z
   Vendor: Nikki Glaser Official Store
   Product Type: Apparel
   Availability: Available
@@ -535,7 +535,7 @@
     Availability: Available
     Price: $45.00 USD
 - [Stunning Crewneck](https://nikkiglaser.merchmadeeasy.com/products/stunning-crewneck): The Stunning Tour Crewneck in maroon with front and back print. 90/10 US grown cotton/polyester Size Body Length (in) Chest Width (in) Sleeve Length (in) S 28 21 24 M 29 23 24 L 30 25 24 XL 31 27 24 2XL 32 29 23 1/2
-  Updated: 2026-12-06T16:37:27Z
+  Updated: 2026-12-10T15:20:46Z
   Vendor: Nikki Glaser Official Store
   Product Type: Apparel
   Availability: Available
@@ -559,49 +559,49 @@
 ## Collections
 
 - [SHOP FULL COLLECTION](https://nikkiglaser.merchmadeeasy.com/collections/frontpage)
-  Updated: 2026-12-07T12:14:44Z
+  Updated: 2026-12-14T12:18:29Z
   Total Products: 34
 - [APPAREL](https://nikkiglaser.merchmadeeasy.com/collections/apparel)
-  Updated: 2026-12-07T12:14:44Z
+  Updated: 2026-12-14T12:18:29Z
   Total Products: 24
 - [ACCESSORIES](https://nikkiglaser.merchmadeeasy.com/collections/accessories)
-  Updated: 2026-12-01T15:00:09Z
+  Updated: 2026-12-14T12:18:29Z
   Total Products: 14
 - [ALL](https://nikkiglaser.merchmadeeasy.com/collections/all)
-  Updated: 2026-12-07T12:14:44Z
+  Updated: 2026-12-14T12:18:29Z
   Total Products: 39
 - [Limited Edition City Tees](https://nikkiglaser.merchmadeeasy.com/collections/city-tees)
   Updated: 2026-08-15T11:16:16Z
   Total Products: 5
 - [UPSELL](https://nikkiglaser.merchmadeeasy.com/collections/upsell)
-  Updated: 2026-12-01T15:00:09Z
+  Updated: 2026-12-14T12:18:29Z
   Total Products: 7
 - [$15 TEES](https://nikkiglaser.merchmadeeasy.com/collections/15-tees)
-  Updated: 2026-12-07T12:14:44Z
+  Updated: 2026-12-14T12:18:29Z
   Total Products: 21
 - [$5 POSTERS](https://nikkiglaser.merchmadeeasy.com/collections/5-posters)
   Updated: 2026-12-01T15:00:09Z
   Total Products: 5
 - [UPSELL](https://nikkiglaser.merchmadeeasy.com/collections/upsell-1)
-  Updated: 2026-12-01T15:00:08Z
+  Updated: 2026-12-14T12:18:29Z
   Total Products: 5
 - [Tour](https://nikkiglaser.merchmadeeasy.com/collections/tour)
-  Updated: 2026-11-28T12:18:39Z
+  Updated: 2026-12-13T12:15:10Z
   Total Products: 3
 - [THE STUNNING TOUR](https://nikkiglaser.merchmadeeasy.com/collections/the-stunning-tour)
-  Updated: 2026-12-07T12:14:44Z
+  Updated: 2026-12-14T12:18:29Z
   Total Products: 9
 - [Last Chance](https://nikkiglaser.merchmadeeasy.com/collections/last-chance)
-  Updated: 2026-12-02T12:16:50Z
+  Updated: 2026-12-14T12:18:29Z
   Total Products: 8
 - [$10 Vintage ](https://nikkiglaser.merchmadeeasy.com/collections/10-vintage-)
-  Updated: 2026-12-06T12:15:23Z
+  Updated: 2026-12-14T12:18:29Z
   Total Products: 14
 - [20% Off Select Items](https://nikkiglaser.merchmadeeasy.com/collections/20-off-select-items)
   Updated: 2026-12-01T15:00:15Z
   Total Products: 5
 - [STOCKING STUFFERS](https://nikkiglaser.merchmadeeasy.com/collections/stocking-stuffers)
-  Updated: 2026-12-01T15:00:08Z
+  Updated: 2026-12-14T12:18:29Z
   Total Products: 11
 
 ## Store Pages
