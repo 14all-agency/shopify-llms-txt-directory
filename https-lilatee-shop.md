@@ -8,7 +8,7 @@
 - Timezone: Europe/Berlin
 - Created At: 2025-11-11T17:29:16Z
 - Contact Email: info@lilatee.shop
-- Updated At: 2026-12-08T00:28:08.756Z
+- Updated At: 2026-12-15T00:33:21.997Z
 
 ## German description:
 
@@ -39,14 +39,14 @@ LILATEE ist eine Premium Teemarke aus Deutschland, inspiriert von der Eleganz un
   Image: https://cdn.shopify.com/s/files/1/0996/8291/0540/files/Peace_Infusion_LILA_TEE_Apfel_Stevia_Kardamom_Produktverpackung_Frontansicht.jpg?v=1772548800
   Price: 13,99 € EUR
 - [Love Night: Schwarztee mit Pfirsich und Rose | LILATEE](https://lilatee.shop/products/love-night-tee-pfirsich-rose): Schwarztee mit weichem Pfirsichgeschmack und feiner Rosennote. Love Night enthält Koffein. 10 Teebeutel, 100 g. Jetzt bei LILATEE entdecken.
-  Updated: 2026-12-04T14:08:27Z
+  Updated: 2026-12-10T20:08:12Z
   Vendor: LILATEE
   Product Type: Schwarztee
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0996/8291/0540/files/Love_Night_LILA_TEE_Infusion_Schwarzer_Tee_Pfirsich_Rosenblueten_Produktverpackung_Frontansicht.jpg?v=1772548396
   Price: 11,99 € EUR
 - [Elysian Infusion: Schwarztee mit Minze und Carob | LILATEE](https://lilatee.shop/products/elysian-infusion-johannisbrot-minze-tee): Kräftiger Schwarztee trifft auf Minze, Johannisbrot und Apfel. Elysian Infusion enthält Koffein und schmeckt auch als Eistee. 10 Beutel, 100 g.
-  Updated: 2026-12-04T14:08:28Z
+  Updated: 2026-12-13T07:49:30Z
   Vendor: LILATEE
   Product Type: Schwarztee
   Availability: Available
@@ -67,14 +67,14 @@ LILATEE ist eine Premium Teemarke aus Deutschland, inspiriert von der Eleganz un
   Image: https://cdn.shopify.com/s/files/1/0996/8291/0540/files/Creation_Tropical_Infusion_LILA_TEE_Hibiskus_Schwarzer_Tee_Produktverpackung_Frontansicht.jpg?v=1772548372
   Price: 13,99 € EUR
 - [Tee-Geschenkset mit 10 Sorten zum Probieren | LILATEE](https://lilatee.shop/products/lila-special-geschenk-hibiskus-tropischertee): Zehn LILATEE Sorten zum Kennenlernen oder Verschenken: von Kräutertee bis Safrantee. Mit und ohne Koffein. 10 Teebeutel, 107 g. Jetzt entdecken.
-  Updated: 2026-12-07T11:12:33Z
+  Updated: 2026-12-14T14:22:56Z
   Vendor: LILATEE
   Product Type: Tee-Geschenkset
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0996/8291/0540/files/Lila_Special_-_10_Lila_Tee_Sorten_in_einem_Paket.jpg?v=1772548369
   Price: 12,99 € EUR
 - [Lemon Mix: Kräutertee mit Zitrone und Ingwer | LILATEE](https://lilatee.shop/products/lemon-mix-zitronen-ingwer-tee): Zitrone, Ingwer und Zitronengras für einen frischen, leicht würzigen Kräutertee. Lemon Mix ist koffeinfrei. 10 Teebeutel, 100 g. Jetzt entdecken.
-  Updated: 2026-12-03T15:57:05Z
+  Updated: 2026-12-10T20:08:12Z
   Vendor: LILATEE
   Product Type: Kräutertee
   Availability: Available
@@ -95,7 +95,7 @@ LILATEE ist eine Premium Teemarke aus Deutschland, inspiriert von der Eleganz un
   Image: https://cdn.shopify.com/s/files/1/0996/8291/0540/files/Golden_Smile_Lila_Tee_Gruener_Tee_Produktverpackung_Frontansicht.jpg?v=1772548390
   Price: 11,99 € EUR
 - [Royal: Safrantee mit Apfel und Kardamom | LILATEE](https://lilatee.shop/products/royal-safran-infusion-tee-safran): Safran, Apfel, Kardamom und Steviablätter: Royal ist ein koffeinfreier Tee mit fruchtiger Würze. Warm oder als Eistee genießen. 10 Beutel, 100 g.
-  Updated: 2026-12-07T16:26:52Z
+  Updated: 2026-12-14T14:23:05Z
   Vendor: LILATEE
   Product Type: Safran Tee
   Availability: Available
@@ -134,35 +134,35 @@ LILATEE ist eine Premium Teemarke aus Deutschland, inspiriert von der Eleganz un
   Image: https://cdn.shopify.com/s/files/1/0996/8291/0540/files/LILATEENaturalEnergyTeaBundle_2_91092091-8f36-4d43-ae2e-6a856ca26042.png?v=1793809384
   Price: 32,99 € EUR
 - [Treasures](https://lilatee.shop/products/persian-treasures): Ein Geschenk mit dem Geschmack persischer Teekultur Duftende Rosen, charakteristischer Safran und warme Kardamomnoten: Persian Treasures vereint drei Teekompositionen aus dem Iran, die zum Entdecken und Teilen einladen. Das Zusammenspiel aus Frucht, Blüten und Gewürzen macht dieses Bundle zu einer besonderen Geschenkidee für Menschen, die aromatische Tees und die iranische Teekultur schätzen. Von weichem Pfirsich auf Schwarzteebasis bis zu zwei koffeinfreien Safranmischungen bietet jede Sorte einen eigenen Zugang zu dieser Auswahl. Diese drei Sorten sind enthalten 1 × Love Night: Schwarzer Tee mit Pfirsich und roter Rose – fruchtig, blumig und leicht herb. 1 × Paradise: Safran, Damaszenerrose und Apfel – ein feines Zusammenspiel aus Blütenduft und milder Frucht. 1 × Royal: Safran und Kardamom auf einer Apfelbasis, abgerundet mit Steviablättern – warm, würzig und süßlich. Auf einen Blick 3 Packungen mit insgesamt 30 Teebeuteln · 300 g Love Night enthält Koffein; Paradise und Royal sind koffeinfrei. Eine edle Auswahl zum Verschenken, für Gäste oder für deine eigene Teesammlung. Genusstipp: Serviere die Sorten nacheinander und entdecke, wie unterschiedlich Rose und Safran in der Tasse wirken. Zubereitung nach den Angaben auf der jeweiligen Packung.
-  Updated: 2026-12-07T16:27:07Z
+  Updated: 2026-12-14T14:23:11Z
   Vendor: LILATEE
   Product Type: Safran Tee
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0996/8291/0540/files/LilateePersianTreasuresTeaBundle.png?v=1793809562
   Price: 39,99 € EUR
 - [Golden Moments](https://lilatee.shop/products/golden-moments): Feine Aromen für besondere Teemomente Golden Moments ist eine Einladung, Tee bewusst zu genießen. Milde Birne und Rosenblüten, klare Zitrusnoten mit Ingwer sowie duftender Safran mit Damaszenerrose bilden eine Auswahl voller feiner Kontraste. Drei unterschiedliche Kompositionen für alle, die sich im Alltag gern einen besonderen Genuss gönnen. Ob als Begleitung zu einem ruhigen Nachmittag oder als Teeauswahl für Gäste: Dieses Bundle verbindet zarte Frucht- und Blütennoten mit frischen, würzigen Akzenten. Diese drei Sorten sind enthalten 1 × Golden Smile: Grüner Tee mit Birne, Rosenblüten und Steviablättern – mild und blumig mit süßlichem Ausklang. 1 × Lemon Mix: Zitrone, Zitronengras und Ingwer – frisch, zitronig und mit leichter Schärfe. 1 × Paradise: Apfel, Damaszenerrose und Safran – weich, fruchtig und fein duftend. Auf einen Blick 3 Packungen mit insgesamt 30 Teebeuteln · 300 g Golden Smile enthält Koffein; Lemon Mix und Paradise sind koffeinfrei. Für Liebhaber feiner Aromen und besonderer Genussrituale. Dein Genussmoment: Nimm dir Zeit für den Duft jeder Sorte und finde deinen Favoriten. Beachte die Zubereitung auf der jeweiligen Packung.
-  Updated: 2026-12-07T16:27:03Z
+  Updated: 2026-12-10T20:08:25Z
   Vendor: LILATEE
   Product Type: Kräutertee
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0996/8291/0540/files/GoldenMomentsTeaBundle.png?v=1793809639
   Price: 35,99 € EUR
 - [Pure Harmony](https://lilatee.shop/products/pure-harmony): Minze, Zitrus und Blüten für deine Auszeit Pure Harmony bringt die Vielfalt von Kräutern, Früchten und Blüten in deine Tasse. Frische Minze, Zitrone mit Ingwer und sanfte Blütennoten bieten drei unterschiedliche Geschmacksrichtungen für deine persönliche Auszeit. Alle enthaltenen Sorten sind koffeinfrei. Für alle, die bewusste Pausen und kleine Wellnessrituale mögen, ist dieses Bundle eine abwechslungsreiche Teeauswahl: mal minzig und fruchtig, mal zitronig und würzig, mal zart und floral. Diese drei Sorten sind enthalten 1 × Green Menta: Minze, Zitrone und Apfel – frisch, klar und mild fruchtig. 1 × Lemon Mix: Zitrone und Zitronengras mit Ingwer – zitronig mit einer warmen, leicht scharfen Note. 1 × Spring Miracle: Orangenblüten, Malve, Damaszenerrose und Zitronenverbene – sanft, blumig und fein zitrisch. Auf einen Blick 3 Packungen mit insgesamt 30 Teebeuteln · 270 g Alle drei Sorten sind koffeinfrei. Für Freunde frischer Kräutertees, floraler Aromen und bewusster Genussmomente. Serviertipp: Die Mischungen schmecken warm oder nach dem Aufgießen abgekühlt als Eistee. Bereite jede Sorte nach den Angaben auf ihrer Packung zu.
-  Updated: 2026-12-04T14:08:37Z
+  Updated: 2026-12-10T20:08:28Z
   Vendor: LILATEE
   Product Type: Früchtetee
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0996/8291/0540/files/PureHarmonyTeaBundle_1.png?v=1793809703
   Price: 34,99 € EUR
 - [Royal Selection](https://lilatee.shop/products/royal-selection): Drei charaktervolle Tees für deine Entdeckungsreise Du suchst Tees, die sich geschmacklich deutlich voneinander unterscheiden? Royal Selection verbindet fruchtigen Hibiskus auf Schwarzteebasis, vollmundigen Schwarztee mit Minze und eine koffeinfreie Safranmischung mit Kardamom. Eine Auswahl für neugierige Teeliebhaber, die ungewöhnliche Kombinationen ausprobieren möchten. Von lebendiger Fruchtsäure über frische Minze und malzige Tiefe bis zu warmer Gewürznote: Jede Tasse zeigt einen anderen Charakter. Diese drei Sorten sind enthalten 1 × Creation: Hibiskus, Kaki, Erdbeere, Ananas und Quitte mit schwarzem Tee – fruchtig, exotisch und säuerlich. 1 × Elysian Infusion: Schwarzer Tee, Johannisbrot, Minze und Apfel – kräftig und frisch, mit einer süßlichen Note, die an Kakao und Karamell erinnert. 1 × Royal: Apfel, Kardamom, Safran und Steviablätter – warm, würzig und weich im Ausklang. Auf einen Blick 3 Packungen mit insgesamt 30 Teebeuteln · 400 g Creation und Elysian Infusion enthalten Koffein; Royal ist koffeinfrei. Für Entdecker, Fans besonderer Teemischungen und gemeinsame Teeverkostungen. Genusstipp: Probiere die drei Sorten an verschiedenen Tagen oder teile eine kleine Verkostung mit Freunden. Beachte die jeweilige Zubereitung auf der Packung.
-  Updated: 2026-12-07T16:27:05Z
+  Updated: 2026-12-14T14:23:18Z
   Vendor: LILATEE
   Product Type: Safran Tee
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0996/8291/0540/files/LilateeRoyalSelectionTeaBundle.png?v=1793809867
   Price: 39,99 € EUR
 - [Lady’s Ritual](https://lilatee.shop/products/lady-s-ritual): Deine kleine Auszeit – Tasse für Tasse Eine duftende Kanne Tee, ein gutes Buch oder Zeit mit deinen Lieblingsmenschen: Lady’s Ritual macht aus einer alltäglichen Pause einen besonderen Genussmoment. Drei koffeinfreie Mischungen bringen Abwechslung in dein Teeritual – von frischer Zitrone und Ingwer über feinen Safran und Rose bis zu mildem Fenchel mit Kamille. Diese drei Sorten sind enthalten 1 × Lemon Mix: Zitrone, Zitronengras und Ingwer – frisch und zitronig, mit einer angenehm würzigen Note. 1 × Paradise: Apfel, Damaszenerrose und Safran – mild fruchtig, blumig und fein duftend. 1 × Lady Moon: Quitte, Kamille, Fenchel und Apfel – weich, mild und leicht süßlich. Für deinen Moment Genieße die frischen Zitrusnoten am Nachmittag, serviere Paradise zu Gebäck mit Gästen oder lass den Abend mit einer Tasse Lady Moon ausklingen. Alle drei Sorten sind koffeinfrei und passen auch in deine persönliche Abendroutine. Auf einen Blick Drei Packungen mit unterschiedlichen Aromen: zitronig, floral und mild würzig. Koffeinfrei · Vegan · 100 % natürliche Zutaten. Ohne künstliche Aromen, Farbstoffe und Konservierungsstoffe. Eine liebevolle Geschenkidee: Zum Geburtstag, zum Muttertag, als Dankeschön oder als Mitbringsel für eine Einladung – für Menschen, die duftende Tees und kleine Auszeiten schätzen. Oder gönne dir selbst eine neue Auswahl für deine Lieblingstasse. Zubereitung: Bereite jede Sorte nach den Angaben auf ihrer Packung zu. Für eine gemeinsame Teepause lässt sich eine ganze Kanne aufgießen und teilen.
-  Updated: 2026-12-07T16:27:03Z
+  Updated: 2026-12-10T20:08:22Z
   Vendor: LILATEE
   Product Type: Kräutertee
   Availability: Available
@@ -175,16 +175,16 @@ LILATEE ist eine Premium Teemarke aus Deutschland, inspiriert von der Eleganz un
   Updated: 2026-12-05T12:27:44Z
   Total Products: 2
 - [Clear Focus - Tee für klare Pausen](https://lilatee.shop/collections/clear-focus-tee-klare-pausen): Clear Focus von LILATEE vereint Love Night, Golden Smile und Elysian Infusion: Schwarztee und Grüntee mit natürlichem Koffein.
-  Updated: 2026-12-05T12:27:44Z
+  Updated: 2026-12-11T12:41:51Z
   Total Products: 3
 - [Pure Energy - Erfrischungstees](https://lilatee.shop/collections/pure-energy-belebende-tees): Pure Energy von LILATEE vereint Creation, Green Menta und Lemon Mix: frische Kräutertee und Früchtetee Mischungen.
-  Updated: 2026-12-05T12:27:44Z
+  Updated: 2026-12-11T12:41:51Z
   Total Products: 3
 - [Deep Calm - Tee für ruhige Momente](https://lilatee.shop/collections/deep-calm-entspannungstee): Deep Calm von LILATEE vereint Royal, Paradise und Peace: koffeinfreie Safran Tee und Früchtetee Mischungen für ruhige Teemomente.
-  Updated: 2026-12-05T12:27:44Z
+  Updated: 2026-12-08T12:33:30Z
   Total Products: 3
 - [LILATEE Tee-Geschenke](https://lilatee.shop/collections/lilatee-tee-geschenke): Entdecken Sie hochwertige Tee Geschenkideen von LILATEE: exklusives Tee Geschenkset, Safran Tee, Schwarztee und Früchtetee, inspiriert von iranischer Teekultur.
-  Updated: 2026-12-07T12:33:01Z
+  Updated: 2026-12-11T12:41:51Z
   Total Products: 6
 
 ## Blogs
@@ -239,6 +239,10 @@ LILATEE ist eine Premium Teemarke aus Deutschland, inspiriert von der Eleganz un
     Updated: 2026-07-17T10:17:36Z
     Author: LILATEE Redaktion
     Tags: Ceratonia siliqua, Elysian, Johannisbrot, Johannisbrot-Tee, Karob, LILATEE, Tee-Wissen
+  - [Elysian: Zutaten, Nährstoffe & Studien | LILATEE](https://lilatee.shop/blogs/news/elysian-zutaten-naehrstoffe-pflanzenstoffe-studien): Elysian: Zutaten, Nährstoffe & Studien | LILATEE
+    Updated: 2026-12-08T14:25:27Z
+    Author: LILATEE
+    Tags: Apfel, Elysian, Johannisbrot, LILATEE Science, Minze, Schwarzer Tee, Teewissen
 - [news-fa](https://lilatee.shop/blogs/news-fa)
   - [چای زعفران پریمیوم لی لا تی؛ رویال و پردیس](https://lilatee.shop/blogs/news-fa/premium-saffron-tea-lilatee): چای زعفران پریمیوم لی لا تی؛ رویال و پردیس
     Updated: 2026-05-27T15:08:56Z
@@ -249,6 +253,10 @@ LILATEE ist eine Premium Teemarke aus Deutschland, inspiriert von der Eleganz un
   - [چه دمنوشی برای چرخه قاعدگی بانوان مناسب است؟](https://lilatee.shop/blogs/news-fa/damenzyklus-kraeutertee-lady-moon-fa): چه دمنوشی برای چرخه قاعدگی بانوان مناسب است؟
     Updated: 2026-05-27T15:07:40Z
     Author: Nafiseh Mohammadzadeh
+  - [الیزیان: ترکیبات، ارزش غذایی و پژوهش‌ها | LILATEE](https://lilatee.shop/blogs/news-fa/elysian-zutaten-naehrstoffe-studien-fa): الیزیان: ترکیبات، ارزش غذایی و پژوهش‌ها | LILATEE
+    Updated: 2026-12-08T14:24:50Z
+    Author: LILATEE
+    Tags: Elysian, LILATEE Science, الیزیان, خرنوب, دانستنی‌های چای, سیب, نعناع, چای سیاه
 - [news-eng](https://lilatee.shop/blogs/news-eng)
   - [Premium Saffron Tea by LILATEE: Royal and Paradis](https://lilatee.shop/blogs/news-eng/premium-saffron-tea-lilatee): Premium Saffron Tea by LILATEE: Royal and Paradis
     Updated: 2026-05-27T15:08:47Z
@@ -259,6 +267,11 @@ LILATEE ist eine Premium Teemarke aus Deutschland, inspiriert von der Eleganz un
   - [Which tea is suitable for the female cycle?](https://lilatee.shop/blogs/news-eng/which-tea-is-suitable-for-the-different-phases-of-the-female-cycle): Which tea is suitable for the female cycle?
     Updated: 2026-06-10T17:43:35Z
     Author: Nafiseh Mohammadzadeh
+- [LILATEE Magazin](https://lilatee.shop/blogs/lilatee-magazin)
+  - [Bestes Geschenk: Persische Teeideen & Nowruz | LILATEE](https://lilatee.shop/blogs/lilatee-magazin/das-beste-geschenk-genuss-kultur-bedeutung): Bestes Geschenk: Persische Teeideen & Nowruz | LILATEE
+    Updated: 2026-12-08T14:26:03Z
+    Author: LILATEE
+    Tags: Corporate Gifting, Firmengeschenke, Geschenkideen, Iranisches Geschenk, LILATEE, Nowruz, Persisches Geschenk, Premium Tee
 
 ## Store Pages
 
