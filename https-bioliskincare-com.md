@@ -12,7 +12,7 @@ Beyond its products, Bioli publishes Bionotes, an educational knowledge hub feat
 - Timezone: Europe/Copenhagen
 - Created At: 2022-01-14T11:41:51Z
 - Contact Email: info@bioliskincare.com
-- Updated At: 2026-12-08T00:25:33.244Z
+- Updated At: 2026-12-15T00:26:03.954Z
 
 Bioli is a Danish biotech skincare company founded in 2021. Our mission is to improve skin health while minimizing environmental impact through biotechnology.
 
@@ -32,8 +32,8 @@ https://bioliskincare.com/blogs/bionotes
 
 ## Products
 
-- [Moisturizing and Protecting Day Cream – Antioxidant & 8hr Moisture | Bioli](https://bioliskincare.com/products/moisturizing-and-protecting-day-cream): Gift set with Bioli's gentle face cream and a soft facial towel. Fragrance-free, unisex skincare for healthy skin, with 8-hour moisturization and antioxidant protection. In a beautiful gift box. 100% biodegradable packaging
-  Updated: 2026-12-04T08:01:58Z
+- [Moisturizing and Protecting Face Cream – Antoxidant & 8hr Moisture | B](https://bioliskincare.com/products/moisturizing-and-protecting-face-cream): Rich yet airy face cream with high protection and all-day moisture for smooth, balanced, healthy skin. AllergyCertified, unisex, 100% biodegradable jar.
+  Updated: 2026-12-13T20:41:13Z
   Vendor: Bioli
   Product Type: Day cream
   Availability: Available
@@ -47,14 +47,14 @@ https://bioliskincare.com/blogs/bionotes
   Image: https://cdn.shopify.com/s/files/1/0568/2672/4492/files/Face_Cream_Face_Towel_Bioli_skincare_routine_set.png?v=1795871528
   Price: kr 488.00 DKK
 - [Strengthening Serum – Silky soft for a healthy skin | Bioli](https://bioliskincare.com/products/strengthening-serum): Silky-smooth serum filled with bioactives to provide protection, soothe, and support the skin barrier. Leaves skin strong and resilient. 100% biodegradable packaging.
-  Updated: 2026-12-03T02:48:46Z
+  Updated: 2026-12-13T23:02:56Z
   Vendor: Bioli
   Product Type: Serum
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0568/2672/4492/files/bioli-skincare-strengthening_serum-30ml-grey-background.jpg?v=1776617996
   Price: kr 625.00 DKK
 - [Clarifying Cleanser and Exfoliator – 2-in-1 for all skin types | Bioli](https://bioliskincare.com/products/clarifying-cleanser-and-exfoliator): A velvety 2-in-1 gel cleanser that gently cleanses and moisturizes. When left on the skin for longer, it also exfoliates. Leaves skin clean, soft and refreshed. 100% biodegradable packaging.
-  Updated: 2026-12-03T14:41:35Z
+  Updated: 2026-12-13T23:02:55Z
   Vendor: Bioli
   Product Type: Cleanser
   Availability: Available
@@ -68,42 +68,42 @@ https://bioliskincare.com/blogs/bionotes
   Image: https://cdn.shopify.com/s/files/1/0568/2672/4492/files/Bioli_Face_Towel_white_cotton_Sensitive_skin.png?v=1795871053
   Price: kr 125.00 DKK
 - [Skincare Trio Set – Cleanser, Serum & Cream | Bioli](https://bioliskincare.com/products/trio-cleanser-serum-day-cream): Mindful skincare gift set with cleanser, face cream and serum. Fragrance-free, allergy- and gentle on sensitive skin. Save 20% on Routine Sets.
-  Updated: 2026-12-05T12:55:07Z
+  Updated: 2026-12-13T23:02:55Z
   Vendor: Bioli
   Product Type: Bundle
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0568/2672/4492/files/Bioli_Gift_Set_-_Cleanser_Serum_Day_Cream.png?v=1777442179
   Price: kr 1,188.00 DKK
-- [Full Skincare Gift Set – 4 Piece Biotech Bundle | Bioli](https://bioliskincare.com/products/gift-set-cleanser-serum-daycream-towel): Beautiful skincare gift set with cleanser, day cream, serum and a facial towel. Fragrance-free, allergy- and gentle on sensitive skin. Beautifully gift-ready.
-  Updated: 2026-12-03T09:58:36Z
+- [Full Skincare Gift Set – 4 Piece Biotech Bundle | Bioli](https://bioliskincare.com/products/gift-set-cleanser-serum-facecream-towel): Beautiful skincare gift set with cleanser, cream, serum and a facial towel. Fragrance-free, allergy- and gentle on sensitive skin. Beautifully gift-ready.
+  Updated: 2026-12-14T00:58:36Z
   Vendor: Bioli
   Product Type: Gift Set
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0568/2672/4492/files/bioli-skincare-conscious-gift-set-cleanser-serum-daycream-towel-4.5.png?v=1780646584
   Price: kr 1,449.00 DKK
-- [Skincare Gift Set – Cleanser, Serum & Cream | Bioli](https://bioliskincare.com/products/gift-set-cleanser-serum-daycream): Conscious gift set with cleanser, day cream and serum. Fragrance-free, allergy- and gentle on sensitive skin. 100% biodegradable packaging. For yourself or some you care about.
-  Updated: 2026-12-07T01:30:06Z
+- [Skincare Gift Set – Cleanser, Serum & Face Cream | Bioli](https://bioliskincare.com/products/gift-set-cleanser-serum-facecream): Conscious gift set with cleanser, cream and serum. Fragrance-free, allergy- and gentle on sensitive skin. 100% biodegradable packaging. For yourself or some you care about.
+  Updated: 2026-12-14T00:57:39Z
   Vendor: Bioli
   Product Type: Gift Set
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0568/2672/4492/files/bioliskincare.com_Images_4.5.png?v=1780645959
   Price: kr 1,336.50 DKK
-- [Skincare Essentials – Cleanser & Face Cream | Bioli](https://bioliskincare.com/products/cleanser-day-cream): Mindful skincare gift set with cleanser and face cream. Fragrance-free, allergy- and gentle on sensitive skin. Save 20% on Routine Sets.
-  Updated: 2026-12-01T14:09:45Z
+- [Skincare Essentials – Cleanser & Face Cream | Bioli](https://bioliskincare.com/products/cleanser-face-cream): Mindful skincare gift set with cleanser and face cream. Fragrance-free, allergy- and gentle on sensitive skin. Save 20% on Routine Sets.
+  Updated: 2026-12-14T00:53:25Z
   Vendor: Bioli
   Product Type: Bundle
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0568/2672/4492/files/Cleanser_DayCream.png?v=1780747040
   Price: kr 688.00 DKK
-- [Serum & Face Cream – Daily Skincare | Bioli](https://bioliskincare.com/products/serum-day-cream): Mindful skincare gift set with serum and face cream. Fragrance-free, allergy- and gentle on sensitive skin. Save 20% on Routine Sets.
-  Updated: 2026-12-01T13:12:31Z
+- [Serum & Face Cream – Daily Skincare | Bioli](https://bioliskincare.com/products/serum-face-cream): Mindful skincare gift set with serum and face cream. Fragrance-free, allergy- and gentle on sensitive skin. Save 20% on Routine Sets.
+  Updated: 2026-12-14T00:52:57Z
   Vendor: Bioli
   Product Type: Bundle
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0568/2672/4492/files/Serum_DayCream.png?v=1780747700
   Price: kr 880.00 DKK
 - [Skincare Gift Set – 2-in-1-cleanser and face towel | Bioli](https://bioliskincare.com/products/gift-set-cleanser-towel): Gift set with Bioli's gentle 2-in-1-cleanser and exfoliator and a soft facial towel. Fragrance-free, unisex skincare for healthy skin in a beautiful gift box. 100% biodegradable packaging.
-  Updated: 2026-12-01T16:52:59Z
+  Updated: 2026-12-13T23:02:55Z
   Vendor: Bioli
   Product Type: Gift Set
   Availability: Available
@@ -135,7 +135,7 @@ https://bioliskincare.com/blogs/bionotes
     Availability: Available
     Price: kr 1,500.00 DKK
 - [2-1 Cleanser and Exfoliator plus Facial Towel – Daily Skincare | Bioli](https://bioliskincare.com/products/cleanser-facial-towel): Discover mindful daily skincare with Clarifying Cleanser and Exfoliator, paired with a soft Bioli face towel for gentle cleansing and simple everyday care. Save 20% on Routine Sets.
-  Updated: 2026-12-02T02:11:52Z
+  Updated: 2026-12-13T23:02:55Z
   Vendor: Bioli
   Product Type: Bundle
   Availability: Available
@@ -152,13 +152,13 @@ https://bioliskincare.com/blogs/bionotes
 ## Collections
 
 - [Conscious Gift Boxes](https://bioliskincare.com/collections/conscious-gift-set): Thoughtful skincare gift sets for all skin types. Fragrance-free, allergy-, and 100% biodegradable packaging.
-  Updated: 2026-12-07T12:08:22Z
+  Updated: 2026-12-13T12:58:33Z
   Total Products: 4
 - [Bioli Products](https://bioliskincare.com/collections/bioli-products): Everyday biotech skincare with targeted efficacy and silky textures. Fragrance-free, dermatologically , made in Denmark. 100% biodegradable packaging.
-  Updated: 2026-12-04T12:12:40Z
+  Updated: 2026-12-14T12:16:14Z
   Total Products: 6
 - [Routine Sets](https://bioliskincare.com/collections/routine-sets): Complete daily skincare routines with bioactive enzyme technology. Gentle, effective, and eco-friendly.
-  Updated: 2026-12-06T12:07:09Z
+  Updated: 2026-12-13T12:53:22Z
   Total Products: 5
 
 ## Blogs
@@ -297,7 +297,7 @@ https://bioliskincare.com/blogs/bionotes
   - [A guide to sustainable, thoughtful gifts](https://bioliskincare.com/blogs/bionotes/a-guide-to-sustainable-thoughtful-gifts): <p>No matter how well you know someone, selecting the right gift can be difficult. These days, you may also want it to feel thoughtful and long-lasting. <a href="https://www.theguardian.com/lifeandstyle/2026/mar/27/lessons-from-enoughfluencers-how-to-live-happier-simpler-life">The rise of “enoughfluencers”</a> reflects a growing interest in conscious consumption as a way to improve our day-to-day lives – and the world.</p>
 <p>So how do you pick a gift that feels relevant and personal, maybe even a bit luxe, without adding to the pile? While gift-giving is often associated with indulgence, thoughtfully chosen, sustainable gifts offer an impactful way to show you care for both the recipient and the planet.</p>
 <p>But how do you find those? We’ve put together a guide to sustainable, quality gifts that don’t cost the Earth, including a few tips for getting started.<br></p>
-    Updated: 2026-11-15T10:10:03Z
+    Updated: 2026-12-09T18:42:44Z
     Author: Nina Wiberg Rosenquist
     Tags: Article, Sustainable care
   - [Interview in Elle – Changing the direction of skincare with biotech](https://bioliskincare.com/blogs/bionotes/interview-in-elle-changing-the-direction-of-skincare-with-biotech): <h5>
@@ -318,6 +318,12 @@ https://bioliskincare.com/blogs/bionotes
     Updated: 2026-10-15T07:05:45Z
     Author: Nina Wiberg Rosenquist
     Tags: Article, Ingredient spotlight
+  - [Interview in Fashion Forum – She left Novozymes to challenge the beauty industry's notion of what clean skincare is](https://bioliskincare.com/blogs/bionotes/interview-in-fashion-forum-she-left-novozymes-to-challenge-the-beauty-industrys-notion-of-what-clean-skincare-is): <h5>Interview with Nina Wiberg Rosenquist, CEO of Bioli, <a href="https://fashionforum.dk/en/2026/12/09/hun-forlod-novozymes-for-at-udfordre-skoenhedsbranchens-forestilling-om-hvad-ren-hudpleje-er/" title="Bioli interview in Fashion Forum" rel="noopener" target="_blank">featured in Fashion Forum, December 2026.</a>
+</h5>
+<p><br>With a background in the biotech industry, Bioli founder Nina Wiberg Rosenquist has set out to challenge some of the beauty industry’s most established quality benchmarks. But how do you build a business based on science in an industry where storytelling often carries more weight than evidence?</p>
+    Updated: 2026-12-11T10:41:31Z
+    Author: Nina Wiberg Rosenquist
+    Tags: Interview
 - [Media](https://bioliskincare.com/blogs/media): Explore the latest media mentions, press releases, and announcements on research, development, and new product releases.
   - [DTU & Bioli to collaborate on low-impact skincare innovations](https://bioliskincare.com/blogs/media/dtu-bioli-to-collaborate-on-low-impact-skincare-innovations): <p><meta charset="utf-8"><meta charset="utf-8"><strong>Copenhagen, November 2023 - </strong><em>Bioli is excited to announce its collaboration with DTU to develop novel, low-environmental-impact skincare formulations. The innovation project: ‘Advancing skincare through biosolutions’, made possible by Innovation Fund Denmark, will focus on efficacy and sustainability in skincare, prioritizing both skin health and environmental well-being.</em><br></p>
     Updated: 2025-04-21T14:16:44Z
@@ -377,17 +383,20 @@ https://bioliskincare.com/blogs/bionotes
 - [Skincare questions answered](https://bioliskincare.com/blogs/skincare-questions-answered): Clear, straightforward answers to common questions about skincare, ingredients and skin concerns, helping you make informed choices for your skin.
   - [What is the best skincare routine for men?](https://bioliskincare.com/blogs/skincare-questions-answered/what-is-the-best-skincare-routine-for-men): <p>Skincare doesn’t have to be complicated. It’s first and foremost about understanding what your skin needs, rather than following a long routine or choosing products simply because they are marketed to men.</p>
 <p>Biologically, there are differences between men’s and women’s skin, including skin thickness, sebum production and facial hair. But men’s skin has the same fundamental needs as women’s skin: cleansing, hydration, barrier support and protection. The right skincare routine therefore depends less on gender and more on your individual skin, its condition and what you want to achieve.</p>
-    Updated: 2026-12-05T13:38:48Z
+    Updated: 2026-12-11T10:02:38Z
     Author: Nina Wiberg Rosenquist
   - [What is the best face cream for redness-prone skin?](https://bioliskincare.com/blogs/skincare-questions-answered/what-is-the-best-face-cream-for-redness-prone-skin): <p>Facial redness can have many different causes. Skin may become red in response to environmental factors such as heat, cold or sunlight, or because of dryness, irritation or sensitivity. Persistent redness can also be associated with rosacea or other skin conditions.</p>
 <p>If your skin is prone to redness, skincare does not necessarily need to be more complicated. A simple routine with mild, well-tolerated formulations can help maintain hydration, support the skin barrier and minimise unnecessary irritation. Read more below on this Focus Page, where we dive deeper into the topic, drawing on the science and expertise behind Bioli.</p>
-    Updated: 2026-12-05T13:42:29Z
+    Updated: 2026-12-11T10:03:24Z
+    Author: Nina Wiberg Rosenquist
+  - [What is fragrance-free skincare, and why does it matter?](https://bioliskincare.com/blogs/skincare-questions-answered/what-is-fragrance-free-skincare-and-why-does-it-matter): What is fragrance-free skincare, and why does it matter?
+    Updated: 2026-12-14T14:39:03Z
     Author: Nina Wiberg Rosenquist
 
 ## Store Pages
 
 - [Shipping and Delivery](https://bioliskincare.com/pages/shipping-and-delivery): Fulfillment Location:Bioli ApSSankt Pauls Gade 661313 København K, Denmark Shipping Rates Free shipping across Europe on orders over 700 DKK / €90 ...
-  Updated: 2026-08-29T07:01:41Z
+  Updated: 2026-12-10T08:50:15Z
 - [Terms and Conditions](https://bioliskincare.com/pages/terms-and-conditions): The terms and conditions on bioliskincare.com are administered by: Bioli ApSSankt Pauls Gade 661313 København KDenmark Phone: +45 31530010CVR: 4280...
   Updated: 2025-02-11T10:59:27Z
 - [Retailers](https://bioliskincare.com/pages/retailers): Want to become a retailer? We are on the lookout for partners to join the biomovement, offering better products that prioritize both skin health an...
@@ -450,7 +459,7 @@ https://bioliskincare.com/blogs/bionotes
 ## Policies
 
 - [Privacy Policy](https://bioliskincare.com/policies/privacy-policy)
-  Updated: 2026-10-29T16:47:05Z
+  Updated: 2026-12-08T19:11:39Z
 - [Shipping Policy](https://bioliskincare.com/policies/shipping-policy)
   Updated: 2025-11-13T07:15:11Z
 - [Refund Policy](https://bioliskincare.com/policies/refund-policy)
