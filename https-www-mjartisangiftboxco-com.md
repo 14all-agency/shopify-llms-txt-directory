@@ -6,12 +6,12 @@
 - Timezone: Europe/London
 - Created At: 2025-05-23T08:42:47Z
 - Contact Email: info@mjartisangiftboxco.com
-- Updated At: 2026-12-08T00:36:29.527Z
+- Updated At: 2026-12-15T00:39:21.635Z
 
 ## Products
 
 - [Mum and Baby gift hamper | Baby shower | knitted pink dinosaur](https://www.mjartisangiftboxco.com/products/mum-and-baby-gift-hamper-baby-shower-knitted-pink-dinosaur): Mum and baby gift hamper baby girl pink dinosaur The perfect gift for a new mummy with a baby girl. A gorgeous set of gifts for both Mummy and little one suitable from birth. Filled with gorgeous goodies that will help get you through the early stages of feeding and onto to the troublesome teething months. Beautiful Mum and baby gift hamper baby girl which is the perfect gift for treating both Mum and baby Comprises: Dora the Dinosaur pink knitted cotton teething toy / rattle Vegan natural hand made Lip balm for Mama Mama Jewels natural bump and baby balm - Vegan Organic cotton bandana bib Pineapple Silicone Teething toy Lavender heart mini bath bombs for Mama Message card with choice of 'Mama You Rock' or Hello little one!' Paper flower in co-ordinating colour Re-usable kraft gift box, that would make a fabulous memory box Finished with co-ordinating polka dot ribbon Choose your personalised message card and write a message of your choice NB: Toys CE  and suitable from birth,
-  Updated: 2026-08-29T00:59:09Z
+  Updated: 2026-12-08T13:06:46Z
   Vendor: MJ Artisan Gift Co
   Product Type: 
   Availability: Available
@@ -228,7 +228,7 @@
   Image: https://cdn.shopify.com/s/files/1/0934/0528/2634/files/letterbox-postal-eco-gift-saying-sorry-care-package-246.jpg?v=1781141071
   Price: £23.95 GBP
 - [New Mum Gift Box Self care, Relaxation, Pamper, Natural, Vegan, Eco | SK green](https://www.mjartisangiftboxco.com/products/relaxation-pregnancy-self-care-spa-gift-box-natural-vegan-wellness-grey): A gorgeous box of loveliness to help you relax and unwind at the end of a stressful day. Everything is vegan-friendly and pregnancy-safe, but lovely for everyone! Everything you need to create pampering and a feeling of wellness from the comfort of your own home. This beautiful box of home spa pampering is 100% natural, 100% vegan and cruelty free. Your Relaxation spa box natural vegan wellness contains: Matcha green tea antioxidant face mask 45g Avocado vegan natural lip butter 15ml Lavender essential oil heart mini bath bombs x 2 bath bombs Lavender essential oil candle in a tin. 100g Personal message on gift card Gift box All wrapped up in a beautiful ribbon wrapped box, with a personalised gift card that can be posted directly to mummy to be! box dimensions 150 x 150mm
-  Updated: 2026-12-07T22:11:43Z
+  Updated: 2026-12-09T18:11:57Z
   Vendor: MJ Artisan Gift Co
   Product Type: 
   Availability: Available
@@ -373,7 +373,7 @@
   Image: https://cdn.shopify.com/s/files/1/0934/0528/2634/files/ae89af32-3-3.jpg?v=1748274427
   Price: £7.36 GBP
 - [Hug in a box care package Letterbox postal gift | Eco Vegan | DS](https://www.mjartisangiftboxco.com/products/hug-in-a-box-care-package-letterbox-postal-gift-eco-vegan-ds): Hug in a box care package Letterbox postal gift | Eco Vegan A beautifully thought-out care package gift box for sending love, because sometimes it's just so difficult to know what to say or do at difficult times. A gorgeous mini postal box of self-care and wellness for a friend, work colleague or family member going through a tough time. MJ Artisan Gift Box Co. Hug in a box package contains White Lavender self-heating eye mask by Sensory Retreats with guided meditation music download Lavender heart aromatherapy bath bombs by MJ Otherly vegan milk chocolate bar 25g Calming Aromatherapy roll-on essential oil therapy 'Peace' Lavender aromatherapy soy tea light by VelleDomus (5 hours burn time) Hanging wooden mini heart 'Sending you the biggest hug' Personal message on gift card Gift box and wrap. 100% natural, 100% vegan and cruelty-free, and eco-friendly All wrapped up in a beautifully gift-wrapped box, with a personalised gift card that can be posted directly to your loved one. Box size 11cm x 17cm x 2cm
-  Updated: 2026-12-07T22:11:57Z
+  Updated: 2026-12-10T10:49:51Z
   Vendor: MJ Artisan Gift Co
   Product Type: 
   Availability: Available
@@ -394,14 +394,14 @@
   Image: https://cdn.shopify.com/s/files/1/0934/0528/2634/files/thinking-of-you-gift-set-vegan-all-natural-wellness-white-ds-204.jpg?v=1783001779
   Price: £29.56 GBP
 - [Bereavement Gift Sympathy Grief Care package | Letterbox postal eco gift | blue | Vegan | DS](https://www.mjartisangiftboxco.com/products/bereavement-gift-sympathy-grief-care-package-letterbox-postal-eco-gift-blue-vegan-ds): A beautifully thought-out care package gift box for grief, because sometimes it's just so difficult to know what to say or do when someone loses a loved one. A gorgeous mini postal box of self-care and wellness for a friend, work colleague or family member going through a tough time.
-  Updated: 2026-12-02T14:40:18Z
+  Updated: 2026-12-14T13:57:11Z
   Vendor: MJ Artisan Gift Co
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0934/0528/2634/files/bereavement-gift-sympathy-grief-care-package-letterbox-postal-eco-498.jpg?v=1781524036
   Price: £16.98 GBP
 - [Grief Sympathy Bereavement Gift Care package | Letterbox postal eco gift | Sage | Vegan |DS](https://www.mjartisangiftboxco.com/products/grief-sympathy-bereavement-gift-care-package-letterbox-postal-eco-gift-sage-vegan-ds): Grief Sympathy Bereavement Care package | Letterbox postal eco gift | Sage | Vegan A beautifully thought-out care package gift box for grief, because sometimes it's just so difficult to know what to say or do when someone loses a loved one. A gorgeous mini postal box of self-care and wellness for a friend, work colleague or family member going through a tough time. MJ Artisan Gift Box Co. Grief care package contains White Lavender self-heating eye mask by Sensory Retreats with guided meditation music download Lavender heart aromatherapy bath bombs by MJ Otherly vegan milk chocolate bar 25g Calming Aromatherapy roll-on essential oil therapy 'PEACE' by MJ Lavender aromatherapy soy tea light by VelleDomus (5 hours burn time) Hanging wooden mini heart 'Sending you the biggest hug' Well being card 'Difficult day reminders' Personal message on gift card Gift box and wrap. 100% natural, 100% vegan and cruelty-free, and eco-friendly All wrapped up in a beautifully gift-wrapped box, with a personalised gift card that can be posted directly to your loved one. Box size 11cm x 17cm x 0.22cm
-  Updated: 2026-12-07T22:11:59Z
+  Updated: 2026-12-09T09:57:50Z
   Vendor: MJ Artisan Gift Co
   Product Type: 
   Availability: Available
@@ -756,31 +756,31 @@ It was the first of September, a day that felt like a quiet sigh after the wild 
   Updated: 2026-10-07T11:26:42Z
   Total Products: 21
 - [BabyShower Gifts](https://www.mjartisangiftboxco.com/collections/babyshower-gifts): MJ Artisan Gift Co offers eco-conscious baby shower gifts including bespoke sets for infants, new mums, and dads featuring handcrafted items to celebrate new life.
-  Updated: 2026-12-03T12:26:50Z
+  Updated: 2026-12-10T12:25:29Z
   Total Products: 57
 - [Best sellers](https://www.mjartisangiftboxco.com/collections/best-sellers): MJ Artisan Gift Co offers a curated selection of handcrafted gift boxes and artisanal goods featuring popular brands and unique items for every special occasion.
   Updated: 2026-08-08T11:04:04Z
   Total Products: 4
 - [Thinking of You Gifts](https://www.mjartisangiftboxco.com/collections/thinking-of-you-gifts): MJ Artisan Gift Co offers eco friendly and vegan thinking of you hampers. These letterbox gifts feature natural self care sets for relaxation and stress relief.
-  Updated: 2026-12-01T12:51:51Z
+  Updated: 2026-12-10T12:25:29Z
   Total Products: 28
 - [Hug In A Box Gifts](https://www.mjartisangiftboxco.com/collections/hug-in-a-box-gifts): Send a heartfelt Hug in a Box care package, designed by a qualified psychotherapist to soothe stress, comfort grief, and nurture mental wellbeing. Shop now.
-  Updated: 2026-12-01T12:51:51Z
+  Updated: 2026-12-10T12:25:29Z
   Total Products: 28
 - [Mum to be Gifts | Natural, Vegan friendly, artisan made in UK](https://www.mjartisangiftboxco.com/collections/mum-to-be-gifts): Beautifully made in the UK, natural, vegan-friendly Mum to Be Gifts and Gift sets, to nurture and pamper Mums to be. Perfect for Baby Shower, New Mum gifts or Pregnancy.
-  Updated: 2026-12-03T12:26:50Z
+  Updated: 2026-12-10T12:25:29Z
   Total Products: 32
 - [Dad to be Gifts for new Dads](https://www.mjartisangiftboxco.com/collections/gifts-for-new-dads): MJ Artisan Gift Co offers curated keepsakes and practical essentials for new fathers. This collection features handcrafted mementos and quality lifestyle items.
   Updated: 2026-06-11T12:49:09Z
   Total Products: 4
 - [New Mum Gifts](https://www.mjartisangiftboxco.com/collections/gifts-for-new-mums): MJ Artisan Gift Co provides keepsake boxes, luxury self-care essentials, and practical accessories designed to support new mothers throughout early parenthood.
-  Updated: 2026-12-03T12:26:50Z
+  Updated: 2026-12-10T12:25:29Z
   Total Products: 33
 - [Self Care Spa Gifts](https://www.mjartisangiftboxco.com/collections/self-care-spa-gifts): MJ Artisan Gift Co Self Care Spa Gifts feature handcrafted soaps, botanical bath salts, and organic body oils from local makers and premium wellness brands.
-  Updated: 2026-12-01T12:51:51Z
+  Updated: 2026-12-10T12:25:29Z
   Total Products: 25
 - [New Baby Gifts](https://www.mjartisangiftboxco.com/collections/new-baby-gifts): MJ Artisan Gift Co offers curated gift hampers featuring knitted dinosaurs, vegan treats, and personalised baby boxes in pink, teal, and gender neutral rainbows.
-  Updated: 2026-10-12T11:32:18Z
+  Updated: 2026-12-09T12:30:43Z
   Total Products: 16
 - [Mental Health Gifts](https://www.mjartisangiftboxco.com/collections/mental-health-gifts): MJ Artisan Gift Co offers a curated selection of self-care boxes, journals, and calming treats designed to provide comfort and support during difficult moments.
   Updated: 2026-11-23T12:26:01Z
@@ -789,13 +789,13 @@ It was the first of September, a day that felt like a quiet sigh after the wild 
   Updated: 2026-08-04T15:43:15Z
   Total Products: 7
 - [SUE RYDER DROPSHIP](https://www.mjartisangiftboxco.com/collections/sue-ryder-dropship): MJ Artisan Gift Co provides a specialized trade portal for Sue Ryder dropship partners. This collection features discounted giftware and products at agreed prices.
-  Updated: 2026-12-03T12:26:50Z
+  Updated: 2026-12-10T12:25:29Z
   Total Products: 19
 - [Get Well Soon Gifts](https://www.mjartisangiftboxco.com/collections/get-well-soon-gifts): MJ Artisan Gift Co offers eco friendly get well soon hampers and vegan relaxation letterbox gifts featuring natural self care treats for stress and new mothers.
-  Updated: 2026-12-01T12:51:51Z
+  Updated: 2026-12-10T12:25:29Z
   Total Products: 30
 - [New Baby Girl Gifts](https://www.mjartisangiftboxco.com/collections/baby-girl-gifts): MJ Artisan Gift Co offers personalized new baby girl gift boxes and hampers featuring knitted pink dinosaurs and coordinated sets for mum and baby celebrations.
-  Updated: 2026-10-12T11:32:18Z
+  Updated: 2026-12-09T12:30:43Z
   Total Products: 8
 - [New Baby Boy Gifts](https://www.mjartisangiftboxco.com/collections/baby-boy-gifts): MJ Artisan Gift Co offers new baby boy gift sets featuring knitted blue dinosaur hampers, vegan mum and baby boxes, and personalised teal rainbow dinosaur gifts.
   Updated: 2026-06-25T00:42:16Z
@@ -840,7 +840,7 @@ It was the first of September, a day that felt like a quiet sigh after the wild 
   Updated: 2026-12-03T12:26:50Z
   Total Products: 10
 - [Maternity Leave Gifts](https://www.mjartisangiftboxco.com/collections/maternity-leave-gifts): Send the perfect Maternity Leave Gift: Eco-conscious, natural, and ethically sourced pampering hampers and spa boxes for the mum-to-be. Shop luxurious relaxation gifts from MJ Artisan Gift Box Co.
-  Updated: 2026-12-03T12:26:50Z
+  Updated: 2026-12-10T12:25:29Z
   Total Products: 28
 - [Personalised Gifts](https://www.mjartisangiftboxco.com/collections/personalised-gifts): MJ Artisan Gift Co offers custom nursery art prints and baby onesies featuring floral pink or blue teal botanical monograms for unique personalised baby gifts.
   Updated: 2026-06-11T12:49:08Z
@@ -855,7 +855,7 @@ It was the first of September, a day that felt like a quiet sigh after the wild 
   Updated: 2026-11-23T12:26:01Z
   Total Products: 3
 - [View All | Vegan friendly Gifts](https://www.mjartisangiftboxco.com/collections/view-all-vegan-friendly-gifts): MJ Artisan Gift Co offers sustainable UK hampers featuring luxury plant based chocolates, botanical skincare, organic snacks, and eco friendly lifestyle brands.
-  Updated: 2026-12-03T12:26:50Z
+  Updated: 2026-12-10T12:25:29Z
   Total Products: 192
 - [Saying Sorry Gifts](https://www.mjartisangiftboxco.com/collections/saying-sorry-gifts): MJ Artisan Gift Co offers vegan bereavement care packages and eco friendly sympathy gifts designed to fit through letterboxes for peaceful and thoughtful support.
   Updated: 2026-06-18T11:27:58Z
@@ -891,7 +891,7 @@ It was the first of September, a day that felt like a quiet sigh after the wild 
   Updated: 2026-06-11T00:52:34Z
   Total Products: 0
 - [Mum to be presents](https://www.mjartisangiftboxco.com/collections/mum-to-be-presents): Rachel found herself drawn to the beautifully curated hampers from MJ Artisan Gift Co. They promised a holistic experience of pregnancy self-care. As she read the descriptions, she knew she'd found the perfect presents for Mum to be.
-  Updated: 2026-12-03T12:26:50Z
+  Updated: 2026-12-10T12:25:29Z
   Total Products: 58
 - [Christian Faith Religious Artisan Gifts for Men Women UK](https://www.mjartisangiftboxco.com/collections/christian-faith-religious-artisan-gifts-for-men-women-uk): MJ Artisan Gift Co offers Christian faith gifts for men and women UK including prayer journals, photo frames, and vegan self care hampers for mums and sympathy.
   Updated: 2026-08-08T11:04:04Z
@@ -921,16 +921,16 @@ It was the first of September, a day that felt like a quiet sigh after the wild 
   Updated: 2026-06-25T00:55:07Z
   Total Products: 1
 - [Gift Box Hampers Postal](https://www.mjartisangiftboxco.com/collections/gift-box-hampers-postal): MJ Artisan Gift Co offers natural vegan pregnancy and new mum gift hampers featuring luxury spa sets, self-care pamper boxes, and knitted dinosaur baby shower gifts.
-  Updated: 2026-12-03T12:26:50Z
+  Updated: 2026-12-10T12:25:29Z
   Total Products: 57
 - [Mother's day Mum to be Gifts | Natural, Vegan friendly, artisan made in UK](https://www.mjartisangiftboxco.com/collections/mothers-day-mum-to-be-gifts-natural-vegan-friendly-artisan-made-in-uk): Beautifully made in the UK for sending that special pampering treat on Mother's day. Natural, vegan-friendly Mum to Be Gifts and Gift sets, to nurture and pamper Mums to be. Perfect for Baby Shower, New Mum gifts or Pregnancy.
-  Updated: 2026-12-03T12:26:50Z
+  Updated: 2026-12-10T12:25:29Z
   Total Products: 34
 - [Gifts good for Mothers Day](https://www.mjartisangiftboxco.com/collections/gifts-good-for-mothers-day): MJ Artisan Gift Co offers natural vegan self care hampers for mothers. The collection includes luxury pregnancy spa boxes and eco friendly relaxation gift sets.
-  Updated: 2026-12-03T12:26:50Z
+  Updated: 2026-12-10T12:25:29Z
   Total Products: 53
 - [Mum to-be Gifts](https://www.mjartisangiftboxco.com/collections/mum-to-be-gifts-uk): Beautifully made in the UK, natural, vegan-friendly Mum to Be Gifts and Gift sets, to nurture and pamper Mums to be. Perfect for Baby Shower, New Mum gifts or Pregnancy.
-  Updated: 2026-12-03T12:26:50Z
+  Updated: 2026-12-10T12:25:29Z
   Total Products: 33
 - [HAD A GLOW UP 2026](https://www.mjartisangiftboxco.com/collections/glow-up-2026): MJ Artisan Gift Co offers Christian fathers day postal gifts featuring photo frames, religious journals, and eco friendly vegan self care items for men in 2026.
   Updated: 2026-07-15T10:50:19Z
@@ -1180,6 +1180,15 @@ It was the first of September, a day that felt like a quiet sigh after the wild 
     Author: Amanda Waring MBACP MACC
   - [Simple Steps to Create Your Own Hug in a Box](https://www.mjartisangiftboxco.com/blogs/practical-ways-to-support-someone-s-mental-health/simple-steps-to-create-your-own-hug-in-a-box): Simple Steps to Create Your Own Hug in a Box
     Updated: 2026-12-07T10:02:20Z
+    Author: Amanda Waring MBACP MACC
+  - [The Magic Behind Personalised Hug in a Box Gifts](https://www.mjartisangiftboxco.com/blogs/practical-ways-to-support-someone-s-mental-health/the-magic-behind-personalised-hug-in-a-box-gifts): The Magic Behind Personalised Hug in a Box Gifts
+    Updated: 2026-12-09T10:02:14Z
+    Author: Amanda Waring MBACP MACC
+  - [Why Hug in a Box Gifts Are Loved By All Ages](https://www.mjartisangiftboxco.com/blogs/practical-ways-to-support-someone-s-mental-health/why-hug-in-a-box-gifts-are-loved-by-all-ages): Why Hug in a Box Gifts Are Loved By All Ages
+    Updated: 2026-12-11T10:03:36Z
+    Author: Amanda Waring MBACP MACC
+  - [Top Mistakes to Avoid When Crafting a Hug in a Box](https://www.mjartisangiftboxco.com/blogs/practical-ways-to-support-someone-s-mental-health/top-mistakes-to-avoid-when-crafting-a-hug-in-a-box): Top Mistakes to Avoid When Crafting a Hug in a Box
+    Updated: 2026-12-14T10:02:40Z
     Author: Amanda Waring MBACP MACC
 - [Parenting and Mental Health](https://www.mjartisangiftboxco.com/blogs/parenting-and-mental-health)
   - [The Perfect Mum to Be Hamper: Meaningful Gifts](https://www.mjartisangiftboxco.com/blogs/parenting-and-mental-health/the-perfect-mum-to-be-hamper): The Perfect Mum to Be Hamper: Meaningful Gifts
@@ -1527,7 +1536,7 @@ It was the first of September, a day that felt like a quiet sigh after the wild 
 ## Policies
 
 - [Privacy Policy](https://www.mjartisangiftboxco.com/policies/privacy-policy)
-  Updated: 2026-11-01T04:05:29Z
+  Updated: 2026-12-09T05:44:35Z
 - [Shipping Policy](https://www.mjartisangiftboxco.com/policies/shipping-policy)
   Updated: 2025-05-30T06:35:21Z
 - [Refund Policy](https://www.mjartisangiftboxco.com/policies/refund-policy)
