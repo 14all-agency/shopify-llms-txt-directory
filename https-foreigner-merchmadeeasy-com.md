@@ -83,7 +83,7 @@ your agent can transact everywhere.
 - Timezone: America/Chicago
 - Created At: 2023-04-11T17:41:16Z
 - Contact Email: support@merchmadeeasy.com
-- Updated At: 2026-12-08T00:32:46.517Z
+- Updated At: 2026-12-15T00:34:18.860Z
 
 ## Products
 
@@ -368,7 +368,7 @@ your agent can transact everywhere.
     Availability: Not Available
     Price: $45.00 USD
 - [2023 Gold Farewell Tour Tee](https://foreigner.merchmadeeasy.com/products/farewell-tour-tee): Celebrate the Foreigner Farewell Tour with this gilded tour tee! 100% ring-spun cotton t-shirt in black Size Chart Size Body Length (in) Chest Width (in) Sleeve Length (in) S 28 18 16 3/4 M 29 20 17 3/4 L 30 22 19 1/4 XL 31 24 20 1/4 2XL 32 26 21 1/2 3XL 33 28 22 3/4
-  Updated: 2026-12-07T17:53:17Z
+  Updated: 2026-12-08T23:01:27Z
   Vendor: Foreigner
   Product Type: T-Shirt
   Availability: Available
@@ -392,7 +392,7 @@ your agent can transact everywhere.
     Availability: Not Available
     Price: $25.00 USD
 - [4Ever Tour Tee](https://foreigner.merchmadeeasy.com/products/4ever-tour-tee): Celebrate Foreigner forever with this 4-inspired tee! 65% polyester / 35% ring-spun cotton t-shirt in grey Size Chart Size Body Length (in) Chest Width (in) S 28 18 M 29 20 L 30 22 XL 31 24 2XL 32 26 3XL 33 28
-  Updated: 2026-12-01T16:06:21Z
+  Updated: 2026-12-12T00:42:47Z
   Vendor: Foreigner
   Product Type: T-Shirt
   Availability: Available
@@ -547,7 +547,7 @@ your agent can transact everywhere.
     Availability: Available
     Price: $40.00 USD
 - [2024 Plane Tour Tee](https://foreigner.merchmadeeasy.com/products/2024-plane-tour-tee): Join Foreigner as they jet across America this year! 100% ring-spun cotton in navy Size Chart Size Body Length (in) Chest Width (in) Sleeve Length (in) S 28 18 16 3/4 M 29 20 17 3/4 L 30 22 19 1/4 XL 31 24 20 1/4 2XL 32 26 21 1/2 3XL 33 28 22 3/4
-  Updated: 2026-12-06T12:25:38Z
+  Updated: 2026-12-12T00:42:42Z
   Vendor: Foreigner
   Product Type: T-Shirt
   Availability: Available
@@ -925,7 +925,7 @@ your agent can transact everywhere.
     Availability: Available
     Price: $40.00 USD
 - [Juke Box Hero Tee - Navy](https://foreigner.merchmadeeasy.com/products/jukebox-hero-tee-navy): 100% ringspun cotton t-shirt in Navy Size Chart Size Body Length (in) Chest Width (in) S 28 18 M 29 20 L 30 22 XL 31 24 2XL 32 26 3XL 33 28
-  Updated: 2026-12-01T16:01:16Z
+  Updated: 2026-12-10T01:20:56Z
   Vendor: Foreigner
   Product Type: T-Shirt
   Availability: Available
@@ -1087,7 +1087,7 @@ your agent can transact everywhere.
   Image: https://cdn.shopify.com/s/files/1/0751/1683/9232/files/FOR_0008_164121_1_301138_d.png?v=1748454850
   Price: $10.00 USD
 - [SIGNED Mick Jones - A Foreigner's Tale VIP Edition](https://foreigner.merchmadeeasy.com/products/signed-mick-jones-a-foreigners-tale-vip-edition): The VIP Edition is hand-signed by Mick Jones. The first fully authorised, illustrated history of Foreigner by Mick Jones. A lavishly designed autobiography packed with rare and unseen photographs, the story is told in Mick’s own words and includes many items from his personal archive. Mick takes us on a remarkable journey through his life and career, both before and during the forty years of Foreigner. He recalls stories of performing and recording with a host of superstars, including Jimi Hendrix, Otis Redding, Johnny Hallyday, Jimmy Page, Billy Joel, Van Halen, Eric Clapton, and many, many more.
-  Updated: 2026-12-07T15:42:55Z
+  Updated: 2026-12-13T20:42:16Z
   Vendor: Foreigner
   Product Type: Book
   Availability: Available
@@ -1132,7 +1132,7 @@ your agent can transact everywhere.
     Availability: Not Available
     Price: $30.00 USD
 - [2025 Canadian Tour Tee](https://foreigner.merchmadeeasy.com/products/2025-canadian-tour-tee): 100% ringspun cotton t-shirt in Black Size Chart Size Body Length (in) Chest Width (in) S 28 18 M 29 20 L 30 22 XL 31 24 2XL 32 26 3XL 33 28
-  Updated: 2026-12-07T17:53:14Z
+  Updated: 2026-12-08T16:04:16Z
   Vendor: Foreigner
   Product Type: T-Shirt
   Availability: Available
@@ -1205,7 +1205,7 @@ your agent can transact everywhere.
   Image: https://cdn.shopify.com/s/files/1/0751/1683/9232/files/FOR_4_Deluxe_Poster.png?v=1763763996
   Price: $75.00 USD
 - [50th Anniversary Eagle Tour Tee](https://foreigner.merchmadeeasy.com/products/2026-eagle-tour-tee): 100% ringspun cotton t-shirt in black Size Chart Size Body Length (in) Chest Width (in) S 28 18 M 29 20 L 30 22 XL 31 24 2XL 32 26 3XL 33 28
-  Updated: 2026-12-06T13:10:35Z
+  Updated: 2026-12-12T12:51:36Z
   Vendor: Foreigner
   Product Type: T-Shirt
   Availability: Available
@@ -1322,7 +1322,7 @@ your agent can transact everywhere.
     Availability: Available
     Price: $35.00 USD
 - [50th Anniversary Eagle Zip Hoodie](https://foreigner.merchmadeeasy.com/products/50th-anniversary-eagle-zip-hoodie): 50/50 cotton/poly fleece zip hoodie in heather dark grey Size Chart Size Body Length (in) Chest Width (in) Sleeve Length (in) S 28 20 34 1/4 M 29 22 35 1/4 L 30 24 36 1/4 XL 31 26 37 1/4 2XL 32 28 37 1/4 3XL 33 30 38 1/4
-  Updated: 2026-12-04T00:45:33Z
+  Updated: 2026-12-12T04:31:06Z
   Vendor: Foreigner
   Product Type: Hoodie
   Availability: Available
@@ -1360,7 +1360,7 @@ your agent can transact everywhere.
   Image: https://cdn.shopify.com/s/files/1/0751/1683/9232/files/FOR_0005_166952_1_307080_d.png?v=1770405030
   Price: $25.00 USD
 - [50th Anniversary Ticket Magnet](https://foreigner.merchmadeeasy.com/products/50th-anniversary-ticket-magnet): Didn't get a physical ticket for your Foreigner show? Grab an acrylic Ticket Magnet to remember the concert forever! 5 inches wide
-  Updated: 2026-12-07T15:44:09Z
+  Updated: 2026-12-11T02:58:37Z
   Vendor: Foreigner
   Product Type: Magnet
   Availability: Available
@@ -1374,7 +1374,7 @@ your agent can transact everywhere.
   Image: https://cdn.shopify.com/s/files/1/0751/1683/9232/files/FOR_0003_166954_1_307082_d.png?v=1770405029
   Price: $5.00 USD
 - [Foreigner 2026-2027 Calendar](https://foreigner.merchmadeeasy.com/products/foreigner-2026-2027-calendar): Celebrate Foreigner all year long with this 18-month wall calendar spanning July 2026-December 2027. Featuring rare photographs of the band members, this calendar brings the energy and presence of Foreigner into your space every day. Perfect for fans and collectors, it combines functionality with premium imagery that captures the essence of one of rock's greatest acts. Display your fandom while staying organized throughout the year.
-  Updated: 2026-12-07T15:42:56Z
+  Updated: 2026-12-14T00:47:02Z
   Vendor: Foreigner
   Product Type: Calendar
   Availability: Available
@@ -1427,7 +1427,7 @@ your agent can transact everywhere.
   Image: https://cdn.shopify.com/s/files/1/0751/1683/9232/files/FOR_Orch_Tote.png?v=1782852215
   Price: $10.00 USD
 - [Head Games Tee](https://foreigner.merchmadeeasy.com/products/head-games-tee): 100% ringspun cotton t-shirt in natural Size Chart Size Body Length (in) Chest Width (in) S 28 18 M 29 20 L 30 22 XL 31 24 2XL 32 26 3XL 33 28
-  Updated: 2026-12-05T04:58:56Z
+  Updated: 2026-12-11T04:27:48Z
   Vendor: Foreigner
   Product Type: T-Shirt
   Availability: Available
@@ -1451,7 +1451,7 @@ your agent can transact everywhere.
     Availability: Available
     Price: $35.00 USD
 - [Double Vision Tee](https://foreigner.merchmadeeasy.com/products/double-vision-tee): 100% ringspun cotton t-shirt in natural Size Chart Size Body Length (in) Chest Width (in) S 28 18 M 29 20 L 30 22 XL 31 24 2XL 32 26 3XL 33 28
-  Updated: 2026-12-04T15:33:59Z
+  Updated: 2026-12-12T00:45:10Z
   Vendor: Foreigner
   Product Type: T-Shirt
   Availability: Available
@@ -1475,7 +1475,7 @@ your agent can transact everywhere.
     Availability: Available
     Price: $35.00 USD
 - [Fire & Ice Jukebox Tee](https://foreigner.merchmadeeasy.com/products/fire-ice-jukebox-tee): 100% ringspun cotton t-shirt in black Size Chart Size Body Length (in) Chest Width (in) S 28 18 M 29 20 L 30 22 XL 31 24 2XL 32 26 3XL 33 28
-  Updated: 2026-12-01T16:01:13Z
+  Updated: 2026-12-09T03:38:57Z
   Vendor: Foreigner
   Product Type: T-Shirt
   Availability: Available
@@ -1513,7 +1513,7 @@ your agent can transact everywhere.
   Image: https://cdn.shopify.com/s/files/1/0751/1683/9232/files/FONRHeadGamesDeluxeVinyl.png?v=1790270328
   Price: $29.98 USD
 - [Head Games Deluxe Vinyl + T-Shirt Fan Pack](https://foreigner.merchmadeeasy.com/products/head-games-vinyl-t-shirt-bundle): Please note: this is a pre-order item. Orders containing this item will ship on or around October 30, 2026. Celebrate 50 years of the iconic rock band FOREIGNER with newly re-mixed and remastered Super Deluxe editions of their multi-platinum 1979 album HEAD GAMES. This bundle contains the Head Games Deluxe Vinyl and a Head Games T-Shirt FOR YOUR AWARENESS The album product and merchandise product for  within this merchandise fan pack are also sold separately in this webstore. The album product is available HERE and the merchandise product is available HERE. Track Listing Side 1 Dirty White Boy Love On The Telephone Women I'll Get Even With You Seventeen Side 2 Head Games The Modern Day Blinded By Science Do What You Like Rev On The Red Line
-  Updated: 2026-12-05T04:59:03Z
+  Updated: 2026-12-11T04:27:57Z
   Vendor: Foreigner
   Product Type: Bundle
   Availability: Available
@@ -1540,13 +1540,13 @@ your agent can transact everywhere.
 ## Collections
 
 - [Home page](https://foreigner.merchmadeeasy.com/collections/frontpage)
-  Updated: 2026-12-07T12:09:56Z
-  Total Products: 151
+  Updated: 2026-12-14T12:10:29Z
+  Total Products: 152
 - [Apparel](https://foreigner.merchmadeeasy.com/collections/apparel)
-  Updated: 2026-12-07T12:09:56Z
-  Total Products: 75
+  Updated: 2026-12-13T12:12:10Z
+  Total Products: 76
 - [Accessories](https://foreigner.merchmadeeasy.com/collections/accessories)
-  Updated: 2026-12-07T15:41:53Z
+  Updated: 2026-12-14T12:10:29Z
   Total Products: 66
 - [Music](https://foreigner.merchmadeeasy.com/collections/music)
   Updated: 2026-09-24T15:22:22Z
@@ -1555,10 +1555,10 @@ your agent can transact everywhere.
   Updated: 2026-12-06T12:11:08Z
   Total Products: 16
 - [Tour Merch](https://foreigner.merchmadeeasy.com/collections/tour-merch)
-  Updated: 2026-12-07T12:09:56Z
-  Total Products: 117
+  Updated: 2026-12-14T12:10:29Z
+  Total Products: 118
 - [Hot Blooded](https://foreigner.merchmadeeasy.com/collections/hot-blooded)
-  Updated: 2026-12-04T12:17:37Z
+  Updated: 2026-12-12T12:17:18Z
   Total Products: 14
 - [Juke Box Hero](https://foreigner.merchmadeeasy.com/collections/juke-box-hero)
   Updated: 2026-12-01T16:01:25Z
@@ -1570,31 +1570,31 @@ your agent can transact everywhere.
   Updated: 2026-09-24T15:22:23Z
   Total Products: 2
 - [4](https://foreigner.merchmadeeasy.com/collections/4)
-  Updated: 2026-12-06T12:11:08Z
+  Updated: 2026-12-12T12:17:18Z
   Total Products: 12
 - [Can't Slow Down](https://foreigner.merchmadeeasy.com/collections/cant-slow-down)
   Updated: 2026-09-24T15:22:23Z
   Total Products: 1
 - [Tour Book](https://foreigner.merchmadeeasy.com/collections/tour-book)
-  Updated: 2026-12-04T12:17:37Z
+  Updated: 2026-12-14T12:10:29Z
   Total Products: 5
 - [Farewell Tour](https://foreigner.merchmadeeasy.com/collections/farewell-tour)
-  Updated: 2026-12-04T12:17:37Z
+  Updated: 2026-12-12T12:17:18Z
   Total Products: 51
 - [All](https://foreigner.merchmadeeasy.com/collections/all)
-  Updated: 2026-12-07T15:41:53Z
-  Total Products: 158
+  Updated: 2026-12-14T12:10:29Z
+  Total Products: 159
 - [](https://foreigner.merchmadeeasy.com/collections/)
-  Updated: 2026-12-06T12:11:08Z
+  Updated: 2026-12-12T12:17:18Z
   Total Products: 43
 - [Best Sellers](https://foreigner.merchmadeeasy.com/collections/best-sellers)
-  Updated: 2026-12-07T15:41:53Z
-  Total Products: 158
+  Updated: 2026-12-14T12:10:29Z
+  Total Products: 159
 - [Holiday](https://foreigner.merchmadeeasy.com/collections/holiday)
   Updated: 2026-12-04T12:17:37Z
   Total Products: 8
 - [Media](https://foreigner.merchmadeeasy.com/collections/media)
-  Updated: 2026-12-06T12:11:08Z
+  Updated: 2026-12-14T12:10:29Z
   Total Products: 18
 - [Cyber Monday](https://foreigner.merchmadeeasy.com/collections/cyber-monday)
   Updated: 2026-09-24T15:22:23Z
@@ -1603,7 +1603,7 @@ your agent can transact everywhere.
   Updated: 2026-12-01T16:01:15Z
   Total Products: 5
 - [2024 Tour Merch](https://foreigner.merchmadeeasy.com/collections/2024-tour-merch)
-  Updated: 2026-12-04T12:17:37Z
+  Updated: 2026-12-12T12:17:18Z
   Total Products: 32
 - [4 for $40](https://foreigner.merchmadeeasy.com/collections/4-for-40)
   Updated: 2026-09-24T15:22:24Z
@@ -1621,53 +1621,53 @@ your agent can transact everywhere.
   Updated: 2026-12-06T12:11:08Z
   Total Products: 6
 - [The Signed Section](https://foreigner.merchmadeeasy.com/collections/the-signed-section)
-  Updated: 2026-12-04T12:17:37Z
+  Updated: 2026-12-14T12:10:29Z
   Total Products: 11
 - [$20.25](https://foreigner.merchmadeeasy.com/collections/20-24)
   Updated: 2026-09-24T15:22:24Z
   Total Products: 0
 - [Tees](https://foreigner.merchmadeeasy.com/collections/tees)
-  Updated: 2026-12-07T12:09:56Z
-  Total Products: 57
+  Updated: 2026-12-13T12:12:10Z
+  Total Products: 58
 - [2025 World Tour Merch](https://foreigner.merchmadeeasy.com/collections/2025-world-tour-merch)
-  Updated: 2026-12-02T12:12:31Z
-  Total Products: 18
+  Updated: 2026-12-10T12:11:57Z
+  Total Products: 19
 - [New Arrivals](https://foreigner.merchmadeeasy.com/collections/new-arrivals)
-  Updated: 2026-12-07T15:41:53Z
-  Total Products: 158
+  Updated: 2026-12-14T12:10:29Z
+  Total Products: 159
 - [Red Stickers](https://foreigner.merchmadeeasy.com/collections/red-stickers)
-  Updated: 2026-12-02T12:12:31Z
-  Total Products: 21
+  Updated: 2026-12-09T12:10:01Z
+  Total Products: 22
 - [White Stickers](https://foreigner.merchmadeeasy.com/collections/white-stickers)
   Updated: 2026-12-02T12:12:31Z
   Total Products: 13
 - [Blue Stickers](https://foreigner.merchmadeeasy.com/collections/blue-stickers)
-  Updated: 2026-12-06T12:11:08Z
+  Updated: 2026-12-12T12:17:18Z
   Total Products: 36
 - [Jukebox Hero](https://foreigner.merchmadeeasy.com/collections/jukebox-hero): Shop the full Jukebox Hero Collection including crewnecks, t-shirts and accessories.
-  Updated: 2026-12-02T12:12:31Z
+  Updated: 2026-12-10T12:11:57Z
   Total Products: 8
 - [4 Deluxe](https://foreigner.merchmadeeasy.com/collections/4-deluxe)
   Updated: 2026-12-06T12:11:08Z
   Total Products: 5
 - [EasyGift All Products](https://foreigner.merchmadeeasy.com/collections/easygift-all-products): EasyGift all products collection
-  Updated: 2026-12-07T15:41:53Z
-  Total Products: 158
+  Updated: 2026-12-14T12:10:29Z
+  Total Products: 159
 - [BFCM 2025](https://foreigner.merchmadeeasy.com/collections/bfcm-2025)
-  Updated: 2026-12-06T12:11:08Z
-  Total Products: 8
+  Updated: 2026-12-09T12:10:01Z
+  Total Products: 9
 - [Stocking Stuffers](https://foreigner.merchmadeeasy.com/collections/stocking-stuffers)
-  Updated: 2026-12-06T12:11:08Z
+  Updated: 2026-12-11T12:12:49Z
   Total Products: 21
 - [The Love Collection](https://foreigner.merchmadeeasy.com/collections/the-love-collection)
   Updated: 2026-12-01T16:06:20Z
   Total Products: 7
 - [2026 Tour Merch](https://foreigner.merchmadeeasy.com/collections/2026-tour-merch)
-  Updated: 2026-12-07T12:09:56Z
-  Total Products: 15
+  Updated: 2026-12-13T12:12:10Z
+  Total Products: 16
 - [Double Vision - BOGO 50%](https://foreigner.merchmadeeasy.com/collections/double-vision-bogo-50): Buy a Foreigner x Lynyrd Skynyrd Tee, Get another tee 50% off! Now through 4/19
-  Updated: 2026-12-04T12:17:37Z
-  Total Products: 10
+  Updated: 2026-12-12T12:17:18Z
+  Total Products: 11
 - [FOURth of July](https://foreigner.merchmadeeasy.com/collections/fourth-of-july)
   Updated: 2026-12-06T12:11:08Z
   Total Products: 2
@@ -1675,19 +1675,19 @@ your agent can transact everywhere.
   Updated: 2026-12-06T12:11:08Z
   Total Products: 2
 - [Head Games](https://foreigner.merchmadeeasy.com/collections/head-games)
-  Updated: 2026-12-05T12:11:07Z
+  Updated: 2026-12-11T12:12:49Z
   Total Products: 3
 - [$40](https://foreigner.merchmadeeasy.com/collections/40)
-  Updated: 2026-12-07T15:41:53Z
+  Updated: 2026-12-12T12:17:18Z
   Total Products: 9
 - [$20](https://foreigner.merchmadeeasy.com/collections/20)
-  Updated: 2026-12-07T12:09:56Z
-  Total Products: 41
+  Updated: 2026-12-13T12:12:10Z
+  Total Products: 42
 - [$10 & Under](https://foreigner.merchmadeeasy.com/collections/10-under)
-  Updated: 2026-12-06T12:11:08Z
+  Updated: 2026-12-12T12:17:18Z
   Total Products: 26
 - [Gifts & Stocking Stuffers](https://foreigner.merchmadeeasy.com/collections/gifts-stocking-stuffers)
-  Updated: 2026-12-07T15:45:59Z
+  Updated: 2026-12-14T12:10:29Z
   Total Products: 14
 
 ## Store Pages
