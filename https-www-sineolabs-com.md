@@ -10,7 +10,7 @@
 - Contact Email: info@sineolabs.com
 - Contact Phone: +1 (302) 209-5999
 - Address: 15 Boulden Blvd, New Castle, DE 19720, United States
-- Updated At: 2026-12-08T01:01:39.117Z
+- Updated At: 2026-12-15T01:07:50.104Z
 
 ## Products
 
@@ -130,7 +130,7 @@
   Image: https://cdn.shopify.com/s/files/1/0973/3639/4063/files/4ad9bd95896cbc1f5bbb61278bf22cc0.png?v=1775575808
   Price: $29.90 USD
 - [Aged Garlic Extract Softgels, 7,500mg Equivalent, Odorless](https://www.sineolabs.com/products/aged-odorless-garlic): Odorless aged garlic extract softgels with 7,500mg equivalent per serving. Naturally aged for 2 years and easy to take daily with meals.
-  Updated: 2026-11-12T13:00:35Z
+  Updated: 2026-12-14T00:13:56Z
   Vendor: SineoLabs
   Product Type: Supplements > Herbal Supplements
   Availability: Available
@@ -490,14 +490,7 @@
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0973/3639/4063/files/hydration-powder-lemonade-hero.jpg?v=1793535358
   Price: $44.99 USD
-- [Resveratrol 50% 600mg Capsules, Trans-Resveratrol](https://www.sineolabs.com/products/resveratrol-50-600mg): 600 mg of Polygonum cuspidatum root complex with 50% trans-resveratrol in every vegan capsule, made to support healthy aging and your cells' defense against oxidative stress.* Helps support healthy aging and cellular health with 600 mg of resveratrol complex per capsule.* 50% trans-resveratrol, from the root of Polygonum cuspidatum, also called Japanese knotweed. Supports healthy circulation and your body's natural defense against everyday oxidative stress.* Vegan-friendly and gluten-free; 60 capsules at two a day make a 30-day supply. What Resveratrol Is, and Where Ours Comes FromResveratrol is a natural compound that plants make to defend themselves, found in grape skins, berries and peanuts. In your body, it acts as an antioxidant, supporting your cells against the oxidative stress of everyday life.*Grapes hold only small amounts, so ours comes from the root of Polygonum cuspidatum, also known as Japanese knotweed, a rich natural source. Each capsule holds 600 mg of root complex containing 50% trans-resveratrol, and two a day are made to support healthy aging and circulation.*What's InsidePer serving (1 capsule):Resveratrol complex: 600 mg, from Polygonum cuspidatum (Japanese knotweed) root, containing 50% trans-resveratrol. A plant compound there to support healthy aging and cellular health.*Other ingredients: hypromellose (the vegetable capsule) and microcrystalline cellulose, a plant fiber that keeps each capsule evenly filled.The label's daily amount is two capsules: one, twice a day.How to Take ItTake one (1) veggie capsule twice a day as a dietary supplement. For best results, take it 20–30 minutes before a meal, or as directed by your  professional. One bottle holds 60 capsules, a 30-day supply. A capsule before breakfast and one before dinner is an easy way to remember.Quality & SafetyMade in the USA in an FDA-registered facility that follows Good Manufacturing Practices (GMP). Vegan-friendly, vegetarian, gluten-free and lactose-free. Do not exceed the recommended dose. If you are pregnant or nursing, under 18, or have a known  condition, consult a physician before use. Keep out of reach of children. Do not use if the safety seal is damaged or missing. Store in a cool, dry place.
-  Updated: 2026-11-11T13:53:27Z
-  Vendor: SineoLabs
-  Product Type: Supplements > Antioxidant Supplements
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0973/3639/4063/files/resveratrol-50-600mg-hero.jpg?v=1793535366
-  Price: $39.99 USD
-[List Continued](https://www.sineolabs.com/a/llms-agent/llms.txt?shop=knv2pq-x1.myshopify.com&type=PRODUCTS&cursor=eyJsYXN0X2lkIjoxNjQxODYzMDM2OTYxNSwibGFzdF92YWx1ZSI6IjE2NDE4NjMwMzY5NjE1In0%3D)
+[List Continued](https://www.sineolabs.com/a/llms-agent/llms.txt?shop=knv2pq-x1.myshopify.com&type=PRODUCTS&cursor=eyJsYXN0X2lkIjoxNjQxODYyOTUxNzY0NywibGFzdF92YWx1ZSI6IjE2NDE4NjI5NTE3NjQ3In0%3D)
 
 ## Collections
 
@@ -511,7 +504,7 @@
   Updated: 2026-12-03T12:33:07Z
   Total Products: 174
 - [Supplements](https://www.sineolabs.com/collections/supplements)
-  Updated: 2026-12-03T12:33:07Z
+  Updated: 2026-12-12T19:58:55Z
   Total Products: 121
 - [Coffee](https://www.sineolabs.com/collections/coffee)
   Updated: 2026-11-01T19:53:17Z
@@ -544,7 +537,7 @@
   Updated: 2026-11-02T01:38:43Z
   Total Products: 3
 - [Herbal Supplements](https://www.sineolabs.com/collections/herbal-supplements)
-  Updated: 2026-11-02T01:38:43Z
+  Updated: 2026-12-12T19:58:55Z
   Total Products: 15
 - [Joint Supplements](https://www.sineolabs.com/collections/joint-supplements)
   Updated: 2026-11-02T01:38:44Z
@@ -1348,6 +1341,18 @@
     Updated: 2026-12-07T00:31:40Z
     Author: Connor Davis
     Tags: enhance sleep, health, melatonin, melatonin sleep benefits, natural sleep aids, nightly rituals, sleep supplements, wellness
+  - [Vitamin K2: Supporting Bone Health with Confidence.](https://www.sineolabs.com/blogs/wellness-insights/vitamin-k2-supporting-bone-health-with-confidence): Vitamin K2: Supporting Bone Health with Confidence.
+    Updated: 2026-12-09T00:29:36Z
+    Author: Connor Davis
+    Tags: best supplements for bones, bone health supplements, health products, minerals, natural bone support solutions, vitamin k2 benefits, vitamins, wellness
+  - [Ginseng: Boosting Cognitive Endurance in Everyday Life](https://www.sineolabs.com/blogs/wellness-insights/ginseng-boosting-cognitive-endurance-in-everyday-life): Ginseng: Boosting Cognitive Endurance in Everyday Life
+    Updated: 2026-12-11T00:29:07Z
+    Author: Connor Davis
+    Tags: benefits of ginseng for cognition, cognitive health, daily supplements, endurance, ginseng, mental performance, natural remedies for focus, supplements
+  - [Beginner’s Guide to Using Curcumin for Joint Health](https://www.sineolabs.com/blogs/wellness-insights/beginner-s-guide-to-using-curcumin-for-joint-health): Beginner’s Guide to Using Curcumin for Joint Health
+    Updated: 2026-12-14T00:30:00Z
+    Author: Connor Davis
+    Tags: curcumin, curcumin for arthritis, health, health benefits, joint health, natural joint support, pain relief, supplements
 
 ## Store Pages
 
