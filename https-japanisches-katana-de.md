@@ -6,7 +6,7 @@
 - Timezone: Europe/Berlin
 - Created At: 2023-01-03T07:27:50Z
 - Contact Email: info@japanisches-katana.de
-- Updated At: 2026-12-08T00:39:14.008Z
+- Updated At: 2026-12-15T00:42:37.109Z
 
 ## Products
 
@@ -29,7 +29,7 @@
     Availability: Available
     Price: 350,00 € EUR
 - [Wakizashi Ryu 竜 | Japanisches Katana](https://japanisches-katana.de/products/wakizashi-ryu): Geschnitztes Kupfer Säbelscheide (Saya 鞘) Ebenholz, lackiert & Kurigata aus Stierhorn Griff Katana (tsuka 柄) Weißes Rochenleder Menuki-Set aus Kupfer Mekugi aus Bambus &nbsp; DIMENSIONEN Länge mit Scheide 78 cm Länge der Klinge 52 cm Länge des Stiels 23 cm Breite der Klinge 3.2 cm Dicke der Klinge 0.7 cm Gewicht 1 kg mit Scheide
-  Updated: 2026-11-22T11:33:55Z
+  Updated: 2026-12-11T07:02:05Z
   Vendor: Japanisches Katana
   Product Type: Wakizashi
   Availability: Available
@@ -101,7 +101,7 @@
     Availability: Available
     Price: 300,00 € EUR
 - [Tanto Ginga 銀河 | Japanisches Katana](https://japanisches-katana.de/products/tanto-ginga): SPEZIFIKATIONEN Klinge Blau schimmernder Damaststahl Schwertstichblatt (Tsuba 鍔) Kupfer- und Messinglegierung Säbelscheide (Saya 鞘) Lackiertes Holz & Kurigata aus Stierhorn Griff Katana (tsuka 柄) Leder aus GaluchatMenuki-Set aus Kupfer- und MessinglegierungMekugi aus Bambus DIMENSIONEN Länge mit Scheide 55 cm Länge der Klinge 33 cm Länge des Stiels 17 cm Breite der Klinge 3.2 cm Dicke der Klinge 0.7 cm Gewicht 0.8 Kg mit Scheide
-  Updated: 2026-11-24T11:47:28Z
+  Updated: 2026-12-14T19:00:28Z
   Vendor: Japanisches Katana
   Product Type: Tanto
   Availability: Available
@@ -119,7 +119,7 @@
     Availability: Available
     Price: 280,00 € EUR
 - [Katana Tsuyuri Kanao](https://japanisches-katana.de/products/katana-tsuyuri-kanao): Kanao Tsuyuris Blumenatmungs-Katana aus Demon Slayer kaufen: 1060 Kohlenstoffstahl, 72 cm Klinge, 103 cm gesamt, Eisen-Tsuba. Ab 199 €.
-  Updated: 2026-11-22T11:33:58Z
+  Updated: 2026-12-13T23:51:26Z
   Vendor: Japanisches Katana
   Product Type: Katana
   Availability: Available
@@ -155,7 +155,7 @@
     Availability: Available
     Price: 219,00 € EUR
 - [Katana Wado Ichimonji](https://japanisches-katana.de/products/katana-wado-ichimonji): Wado Ichimonji, Zoros weißes Katana aus One Piece, kaufen: 1060 Kohlenstoffstahl, 72 cm Klinge, 103 cm gesamt, geschnitzte Eisen-Tsuba. Ab 199 €.
-  Updated: 2026-12-06T08:55:16Z
+  Updated: 2026-12-12T17:41:55Z
   Vendor: Japanisches Katana
   Product Type: Katana
   Availability: Available
@@ -173,7 +173,7 @@
     Availability: Available
     Price: 219,00 € EUR
 - [Sanemi Shinazugawa Katana kaufen – Demon Slayer Wind-Replik](https://japanisches-katana.de/products/katana-sanemi-shinazugawa): Sanemi Shinazugawas Wind-Katana aus Demon Slayer kaufen: 1060 Kohlenstoffstahl, 72 cm Klinge, 103 cm gesamt, geschnitzte Eisen-Tsuba. Ab 199 €.
-  Updated: 2026-11-22T11:33:59Z
+  Updated: 2026-12-10T21:50:16Z
   Vendor: Japanisches Katana
   Product Type: Katana
   Availability: Available
@@ -209,7 +209,7 @@
     Availability: Available
     Price: 219,00 € EUR
 - [Katana Ame no Habakiri | Japanisches Katana](https://japanisches-katana.de/products/katana-ame-no-habakiri): SPEZIFIKATIONEN Klinge Kohlenstoffstahl 1060 Schwertstichblatt (Tsuba 鍔) Geschnitztes Eisen Säbelscheide (Saya 鞘) Lackiertes Leichtholz Griff Katana (tsuka 柄) Synthetisches GaluchatlederMenuki-Set aus geschnitztem Eisen2 Mekugi aus Bambus DIMENSIONEN Länge mit Scheide 103 cm Länge der Klinge 72 cm Länge des Stiels 25 cm Breite der Klinge 3.2 cm Dicke der Klinge 0.7 cm Gewicht 1.4 Kg mit Scheide Dieses außergewöhnliche Katana mit einer Klinge aus 1060er Kohlenstoffstahl ist ein Meisterstück an Eleganz und Kraft. Getreu dem Wesen traditioneller japanischer Schwerter bietet es eine harmonische Mischung aus Funktionalität und anspruchsvoller Ästhetik. Klinge: Die 72 cm lange Klinge aus 1060er Karbonstahl ist für ihre außergewöhnliche Elastizität und Schärfe bekannt. Sie weist einen sorgfältigen Schliff auf, der die feinen Nuancen des Stahls hervorhebt. Tsuba: Der Schutz besteht aus geschnitztem Eisen und weist detaillierte Muster auf, die das handwerkliche Können verdeutlichen. Er schützt nicht nur die Hand, sondern verleiht ihr auch einen Hauch von historischer Anmut. Saya: Die Scheide ist makellos weiß und lackiert und bildet einen wunderschönen Kontrast zur Klinge. Sie ist leicht und ermöglicht eine einfache Handhabung und eine makellose Präsentation. Tsuka: Der mit synthetischem Rochenleder überzogene Griff bietet einen sicheren und angenehmen Halt. Die Menuki aus geschnitztem Eisen und die Mekugi aus Bambus sorgen dafür, dass der Griff sowohl schön als auch funktional ist. Mit einer Gesamtlänge von 103 cm und einem Gewicht von 1,4 kg mit Scheide ist dieses Katana gut ausbalanciert für die Ausübung von Kampfkünsten oder als distinguiertes Dekorationselement.
-  Updated: 2026-11-22T11:34:00Z
+  Updated: 2026-12-13T23:51:27Z
   Vendor: Japanisches Katana
   Product Type: Katana
   Availability: Available
@@ -431,7 +431,7 @@
     Availability: Available
     Price: 410,00 € EUR
 - [Katana Bleach Ichigo Bankai](https://japanisches-katana.de/products/katana-bleach-ichigo-bankai): Ichigo Kurosakis Bankai-Katana aus Bleach kaufen: handgeschmiedete Klinge aus 1060 Kohlenstoffstahl, 72 cm Klinge, 103 cm gesamt, Eisen-Tsuba. Ab 199 €.
-  Updated: 2026-12-02T21:07:37Z
+  Updated: 2026-12-11T13:11:46Z
   Vendor: Japanisches Katana
   Product Type: Katana
   Availability: Available
@@ -449,7 +449,7 @@
     Availability: Available
     Price: 219,00 € EUR
 - [Katana Sasuke](https://japanisches-katana.de/products/katana-sasuke): Sasukes Katana aus Naruto kaufen: handgeschmiedete Klinge aus 1060 Kohlenstoffstahl, 72 cm Klinge, 103 cm gesamt, lackierte Saya, Eisen-Tsuba. Ab 199 €.
-  Updated: 2026-12-03T14:41:03Z
+  Updated: 2026-12-10T07:43:56Z
   Vendor: Japanisches Katana
   Product Type: Katana
   Availability: Available
@@ -467,7 +467,7 @@
     Availability: Available
     Price: 219,00 € EUR
 - [Katana Zoro](https://japanisches-katana.de/products/katana-zoro): Zoros Katana aus One Piece kaufen: handgeschmiedete Klinge aus 1060 Kohlenstoffstahl, 72 cm Klinge, 103 cm gesamt, geschnitzte Eisen-Tsuba. Ab 199 €.
-  Updated: 2026-12-04T13:40:27Z
+  Updated: 2026-12-11T15:34:18Z
   Vendor: Japanisches Katana
   Product Type: Katana
   Availability: Available
@@ -485,7 +485,7 @@
     Availability: Available
     Price: 219,00 € EUR
 - [Trafalgar Law Katana Kikoku kaufen – One Piece Replik](https://japanisches-katana.de/products/katana-trafalgar-law): Trafalgar Laws Kikoku-Katana aus One Piece kaufen: handgeschmiedet aus 1060 Kohlenstoffstahl, 72 cm Klinge, 103 cm gesamt, lackierte Saya. Ab 199 €.
-  Updated: 2026-11-22T11:34:09Z
+  Updated: 2026-12-14T22:01:53Z
   Vendor: Japanisches Katana
   Product Type: Katana
   Availability: Available
@@ -503,7 +503,7 @@
     Availability: Available
     Price: 219,00 € EUR
 - [Yubashiri Katana kaufen – Zoro One Piece Replik 1060 Stahl](https://japanisches-katana.de/products/katana-yubashiri-zoro): Yubashiri, Zoros Katana aus One Piece, kaufen: handgeschmiedet aus 1060 Kohlenstoffstahl, 72 cm Klinge, 103 cm gesamt, lackierte Saya. Ab 190 €.
-  Updated: 2026-12-01T20:34:26Z
+  Updated: 2026-12-11T20:07:15Z
   Vendor: Japanisches Katana
   Product Type: Katana
   Availability: Available
@@ -521,7 +521,7 @@
     Availability: Available
     Price: 220,00 € EUR
 - [Katana Enma](https://japanisches-katana.de/products/katana-enma): Enma, Zoros Katana aus One Piece, kaufen: handgeschmiedet aus 1060 Kohlenstoffstahl, 72 cm Klinge, 103 cm gesamt, lackierte Holz-Saya. Ab 199 €.
-  Updated: 2026-12-04T12:48:36Z
+  Updated: 2026-12-14T22:08:45Z
   Vendor: Japanisches Katana
   Product Type: Katana
   Availability: Available
@@ -539,7 +539,7 @@
     Availability: Available
     Price: 219,00 € EUR
 - [Tanjiro Katana V2 (Demon Slayer) – Replik seines zweiten Schwerts](https://japanisches-katana.de/products/katana-tanjiro-v2): Tanjiros zweites Schwert aus Demon Slayer: die V2-Nichirin-Klinge als handgefertigte Replik, originalgetreu nach dem Anime. Jetzt entdecken.
-  Updated: 2026-12-02T21:07:38Z
+  Updated: 2026-12-14T09:51:17Z
   Vendor: Japanisches Katana
   Product Type: Katana
   Availability: Available
@@ -611,7 +611,7 @@
     Availability: Available
     Price: 219,00 € EUR
 - [Katana Zenitsu](https://japanisches-katana.de/products/katana-zenitsu): Zenitsus Donner-Katana aus Demon Slayer kaufen: handgeschmiedet aus 1060 Kohlenstoffstahl, 72 cm Klinge, 103 cm gesamt. Nichirin-Replik ab 199 €.
-  Updated: 2026-11-27T15:27:17Z
+  Updated: 2026-12-11T08:22:36Z
   Vendor: Japanisches Katana
   Product Type: Katana
   Availability: Available
@@ -629,7 +629,7 @@
     Availability: Available
     Price: 219,00 € EUR
 - [Katana Rengoku](https://japanisches-katana.de/products/katana-rengoku): Rengokus Flammen-Katana aus Demon Slayer kaufen: handgeschmiedet aus 1060 Kohlenstoffstahl, 72 cm Klinge, 103 cm gesamt, Eisen-Tsuba. Ab 199 €.
-  Updated: 2026-12-02T21:07:35Z
+  Updated: 2026-12-14T18:49:42Z
   Vendor: Japanisches Katana
   Product Type: Katana
   Availability: Available
@@ -665,7 +665,7 @@
     Availability: Available
     Price: 219,00 € EUR
 - [Katana Koori 氷 | Japanisches Katana](https://japanisches-katana.de/products/katana-koori): SPEZIFIKATIONEN Farbe der Klinge Blau Material Manganstahl Schwertstichblatt(Tsuba 鍔) Zinklegierung Säbelscheide (Saya 鞘) Ebenholz & Kurigata aus Stierhorn mit Schnur Griff Katana (tsuka 柄) Leder aus GaluchatMenuki-Set aus Zinklegierung2 Mekugi aus Bambus DIMENSIONEN Länge mit Scheide 103 cm Länge der Klinge 71 cm Dicke der Klinge 0.75 cm Länge des Stiels 26 cm Breite der Klinge 3.2 cm Das Katana Koori 氷 ist ein Kunstwerk, das eisige Schönheit und messerscharfe Präzision verkörpert. Klinge (刀身) : Die aus Manganstahl gefertigte Klinge hat einen auffallend blauen Farbton, der an die Kälte und Klarheit von Eis erinnert. Dieser Stahl ist für seine Härte und Verschleißfestigkeit bekannt und bietet dem Benutzer eine außergewöhnliche Haltbarkeit und Zuverlässigkeit bei der Ausübung und Handhabung. Garde (Tsuba 鍔) : Die für die Tsuba verwendete Zinklegierung vereint Leichtigkeit und Stärke. Sie ist präzise geformt und weist komplexe Muster auf, die den Blick auf sich ziehen, während ihre Robustheit dafür sorgt, dass die Hände bei der Verwendung geschützt sind. Scheide (Saya 鞘) : Das für die Saya gewählte Ebenholz ist für seine Dichte und Haltbarkeit bekannt. Die Kurigata aus Stierhorn sorgt nicht nur für die Sicherheit der Klinge, sondern verleiht dem Ganzen auch ein natürliches und luxuriöses Element. Die Bespannung vervollständigt die Ästhetik und bietet gleichzeitig eine zusätzliche Funktionalität. Griff (Tsuka 柄) : Der mit Rochenleder überzogene Griff verspricht eine einwandfreie Griffigkeit und Komfort beim Halten. Das Menuki-Kit aus Zinklegierung und die beiden Mekugi aus Bambus sorgen für eine solide strukturelle Integrität, die für eine reibungslose Leistung unerlässlich ist. Das Katana Koori 氷 ist also viel mehr als ein Übungsinstrument; es ist eine Feier von Eleganz und Kraft, die die tödliche Anmut eines ewigen Winters widerspiegelt.
-  Updated: 2026-12-07T22:22:10Z
+  Updated: 2026-12-11T19:04:08Z
   Vendor: Japanisches Katana
   Product Type: Katana
   Availability: Available
@@ -881,7 +881,7 @@
     Availability: Available
     Price: 310,00 € EUR
 - [Katana Ikoi 勢い | Japanisches Katana](https://japanisches-katana.de/products/katana-ikoi): SPEZIFIKATIONEN Klinge T10 Stahl mit flammenförmiger Hamon. Hochglanzpoliert. Schwertstichblatt (Tsuba 鍔) Reines Kupfer Vergoldet & Versilbert Geschnitzt Säbelscheide (Saya 鞘) Ebenholz & Kurigata aus Stierhorn Griff Katana (tsuka 柄) Echtes Galuchat-LederMenuki-Set aus vergoldetem Kupfer2 Mekugi aus Bambus DIMENSIONEN Länge mit Scheide 103 cm Länge der Klinge 72 cm Länge des Stiels 25 cm Breite der Klinge 3.2 cm Dicke der Klinge 0.7 cm Gewicht 1.4 Kg mit Scheide Das Katana Ikoi 勢い, dessen Name an Schwung oder Impuls erinnern kann, ist ein Kampfkunstwerk, das Kraft und raffinierte Ästhetik vereint. Entworfen für den Kampfkunstexperten oder den anspruchsvollen Sammler, wurde jedes Detail dieses Katanas sorgfältig durchdacht, um sowohl visuelle Schönheit als auch Leistung zu bieten. Klinge (刀身): Die aus T10-Stahl geschmiedete Klinge verfügt über eine bemerkenswerte Festigkeit und die Fähigkeit, eine optimale Schärfe beizubehalten, die ideal für präzise Schnitte ist. Der flammenförmige Hamon ist das Ergebnis eines speziellen Härteverfahrens, das von sorgfältiger Handwerkskunst und einem besonderen Augenmerk auf die Schneidleistung zeugt. Schutzblech (Tsuba 鍔): Das Schutzblech aus reinem Kupfer, das mit Vergoldung und Versilberung kombiniert wird, ist sorgfältig geformt. Er dient nicht nur als Schutz für die Hand, sondern ist auch ein starkes dekoratives Element, das den Charakter und die Kraft des Katanas zeigt. Scheide (Saya 鞘): Das Ebenholz für die Scheide sorgt für unübertroffene Festigkeit und Robustheit, während das Kurigata aus Stierhorn eine Verbindung mit der Natur und der Tierkraft suggeriert. Hand (Tsuka 柄): Das für seine Langlebigkeit und natürliche Schönheit beliebte Material aus Rochenleder sorgt für einen festen Griff und ein luxuriöses Gefühl beim Berühren. Menuki-Set: Die Griffverzierungen aus vergoldetem Kupfer bereichern den ästhetischen Wert des Katanas und verbessern die Gesamtbalance der Waffe. Das Ikoi Katana ist die Waffe der Wahl für alle, die sich ein Katana nicht nur wegen seiner Schneidfähigkeit wünschen, sondern auch wegen seiner ästhetischen Präsenz - ein wahrer Schatz an Handwerkskunst und Design.
-  Updated: 2026-11-22T11:34:21Z
+  Updated: 2026-12-12T07:14:11Z
   Vendor: Japanisches Katana
   Product Type: Katana
   Availability: Available
@@ -917,7 +917,7 @@
     Availability: Available
     Price: 615,00 € EUR
 - [Katana Nara 楢 | Japanisches Katana](https://japanisches-katana.de/products/katana-nara): SPEZIFIKATIONEN Klinge Stahl T10 Mit Hamon und BO-HI Schwertstichblatt (Tsuba 鍔) Reines Kupfer Vergoldet Geschnitzt Säbelscheide (Saya 鞘) Ebenholz & Kurigata aus Stierhorn Griff Katana (tsuka 柄) Echtes Galuchat-LederMenuki-Set aus vergoldetem Kupfer2 Mekugi aus Bambus DIMENSIONEN Länge mit Scheide 103 cm Länge der Klinge 72 cm Länge des Stiels 25 cm Breite der Klinge 3.2 cm Dicke der Klinge 0.7 cm Gewicht 1.4 Kg mit Scheide Das Katana Nara 楢 ist ein funktionales Kunstwerk, das für Kampfsportbegeisterte und diskrete Sammler geschmiedet wurde. Klinge (刀身) : Der T10-Stahl mit Hamon und BO-HI wurde aufgrund seiner perfekten Balance zwischen Härte und Festigkeit ausgewählt und bietet eine außergewöhnliche Schneidfähigkeit, während er gleichzeitig präzise und kontrollierte Schläge ermöglicht. Hamon, das Zeichen für eine gut ausgeführte Härtung, ist nicht nur dekorativ, sondern trägt auch zur Flexibilität der Klinge bei. Das Vorhandensein des BO-HI reduziert das Gewicht der Klinge und ermöglicht eine schnellere Handhabung und Reaktion, die beim Üben von entscheidender Bedeutung sind. Garde (Tsuba 鍔) : Die vergoldete Tsuba aus reinem Kupfer sorgt nicht nur mit ihrem goldenen Glanz für einen Hauch von Eleganz, sondern ist auch extrem korrosionsbeständig und fügt ein wertvolles Gegengewicht hinzu, das zur Gesamtbalance des Katanas beiträgt. Scheide (Saya 鞘) : Das Ebenholz der Saya ist für seine Dichte und Haltbarkeit bekannt und macht diese Scheide zu einem robusten Schutz für die Klinge. Das Kurigata aus Stierhorn ist nicht nur attraktiv, sondern verleiht der Scheide auch eine höhere Festigkeit, die dem Zahn der Zeit besser standhält. Griff (Tsuka 柄) : Das echte Rochenleder am Griff sorgt für eine rutschfeste Textur, die den Griff verbessert, der für Sicherheit und Präzision entscheidend ist. Die Menuki aus vergoldetem Kupfer sorgen für ästhetische Finesse und die Mekugi aus Bambus garantieren die strukturelle Integrität des Griffs und halten die Klinge sicher an ihrem Platz.
-  Updated: 2026-11-23T04:11:32Z
+  Updated: 2026-12-11T11:45:33Z
   Vendor: Japanisches Katana
   Product Type: Katana
   Availability: Available
@@ -1032,7 +1032,7 @@
     Availability: Available
     Price: 280,00 € EUR
 - [Tanto Ōkami 狼](https://japanisches-katana.de/products/tanto-okami): SPEZIFIKATIONEN Klinge Stahl T10 mit Hamon Schwertstichblatt (Tsuba 鍔) Kupfer- und Messinglegierung Säbelscheide (Saya 鞘) Ebenholz, lackiert & Kurigata aus Stierhorn Griff Katana (tsuka 柄) Echtes GaluchatlederMenuki-Set aus Kupfer- und MessinglegierungMekugi aus Bambus DIMENSIONEN Länge mit Scheide 55 cm Länge der Klinge 33 cm Länge des Stiels 27 cm Breite der Klinge 3.2 cm Dicke der Klinge 0.7 cm Gewicht 0.8 Kg mit Scheide
-  Updated: 2026-11-22T11:34:25Z
+  Updated: 2026-12-08T11:44:31Z
   Vendor: Japanisches Katana
   Product Type: Tanto
   Availability: Available
@@ -1165,7 +1165,7 @@
     Availability: Available
     Price: 230,00 € EUR
 - [Katana Kamon 家紋 | Japanisches Katana](https://japanisches-katana.de/products/katana-kamon): SPEZIFIKATIONEN Klinge Flexibler Stahl mit zwei BO-HI Schwertstichblatt (Tsuba 鍔) Fein geformtes Kupfer Säbelscheide (Saya 鞘) Lackiertes Holz mit Drachenmotiv und Baumwoll-Sageo Griff Katana (tsuka 柄) Echtes weißes GaluchatMenuki aus Kupfer DIMENSIONEN Länge mit Scheide 103 cm Länge mit Klinge 71 cm Dicke der Klinge 0.75 cm Länge des Griffs 26 cm Breite der Klinge 3.2 cm Das Katana Kamon 家紋 ist ein herausragendes Beispiel japanischer Handwerkskunst, das traditionelle Ästhetik und Funktionalität für den modernen Kendō- oder Iaidō-Anhänger vereint. Klinge (刀身) : Die aus flexiblem Stahl gefertigte Klinge ist auf Flexibilität und Elastizität ausgelegt und ermöglicht eine sichere und effiziente Schneidpraxis. Die beiden BO-HI (Klingenrillen) sind nicht nur ein ästhetisches Merkmal; sie machen die Klinge leichter, verbessern die Balance und erzeugen bei schnellen Schnitten einen deutlichen Klang, der dabei hilft, die Technik des Benutzers zu korrigieren. Garde (Tsuba 鍔) : Kupfer, das Material der Tsuba, ist für seine Formbarkeit bekannt und ermöglicht extrem feine Schnitzdetails. Es bildet im Laufe der Zeit eine natürliche Patina, die den Charakter des Schwertes noch verstärkt. Die fein gearbeiteten Details der Tsuba bieten einen robusten Schutz und eine Ästhetik, die der Samurai-Tradition huldigt. Scheide (Saya 鞘) : Die Saya aus lackiertem Holz trägt ein Drachenmotiv, das Macht und Weisheit symbolisiert. Das Holz wurde aufgrund seiner Robustheit ausgewählt und zum Schutz vor den Elementen lackiert. Der Sageo aus Baumwolle sorgt für einen sicheren Transport und eine ästhetische Präsentation. Hand (Tsuka 柄) : Mit echtem weißen Rochenleder überzogen, bietet das Tsuka einen sicheren und bequemen Griff. Das Rochenleder wird für seine Haltbarkeit und seine einzigartige Textur geschätzt, die ein Abrutschen verhindert. Die kupferfarbenen Menuki sehen nicht nur gut aus, sondern dienen auch als Griffstangen für einen besseren Halt.
-  Updated: 2026-11-22T11:34:30Z
+  Updated: 2026-12-13T14:18:51Z
   Vendor: Japanisches Katana
   Product Type: Katana
   Availability: Available
@@ -1387,7 +1387,7 @@
     Availability: Available
     Price: 445,00 € EUR
 - [Support Katana | Japanisches Katana](https://japanisches-katana.de/products/support-katana): Eine Reihe von Katana-Ständern für ein, zwei oder drei Schwerter.Es ist nicht möglich, einen einzelnen Ständer ohne Schwert zu bestellen.
-  Updated: 2026-12-07T22:22:15Z
+  Updated: 2026-12-14T22:08:46Z
   Vendor: Japanisches Katana
   Product Type: Zubehör
   Availability: Available
@@ -1459,7 +1459,7 @@
     Availability: Available
     Price: 445,00 € EUR
 - [Katana Tonbo トンボ | Japanisches Katana](https://japanisches-katana.de/products/katana-tonbo): SPEZIFIKATIONEN Farbe der Klinge Grau Material Damaszener-Stahl mit Hamon Schwertstichblatt(Tsuba 鍔) Geschnitztes Kupfer und Silber Säbelscheide (Saya 鞘) Massives Ebenholz Griff Katana (tsuka 柄) Galuchat-Leder DIMENSIONEN Länge mit Scheide 105 cm Länge der Klinge 73 cm Länge des Stiels 28 cm Breite der Klinge 3.2 cm Dicke der Klinge 0.75 cm Gewicht 1.7 Kg mit Scheide Das Katana Tonbo トンボ verkörpert raffinierte Eleganz und subtile Kraft und veranschaulicht die Agilität und Anmut der Libelle, von der es seinen Namen hat. Klinge (刀身) : Die aus Damaststahl geschmiedete Klinge weist ein komplexes Muster auf, das an die Wellen eines ruhigen Wasserlaufs erinnert. Damast ist bekannt für seine Widerstandsfähigkeit und seine Fähigkeit, eine scharfe Schneide zu halten, die sowohl Schönheit als auch Funktionalität bietet. Das ausgeprägte Hamon unterstreicht die handwerkliche Expertise und erhöht die Härte der Klinge, wodurch sie ideal für präzise Schnitte ist. Garde (Tsuba 鍔) : Die Garde ist ein Meisterwerk aus geschnitztem Kupfer, das mit Silber veredelt ist und den zarten Flug der Tonbo (Libelle) durch fein gearbeitetes Blattsilber darstellt. Das Kupfer ist langlebig und korrosionsbeständig, während das Silber einen Hauch von Eleganz verleiht. Fourreau (Saya 鞘) : Das massive Ebenholz der Saya, das für seine Härte und Robustheit bekannt ist, schützt die Klinge effektiv. Das Ebenholz bietet Widerstandsfähigkeit gegen die Elemente und eine längere Lebensdauer, während es einen starken visuellen Kontrast zur Klinge bildet. Griff (Tsuka 柄) : Das Rochenleder, das für den Griff verwendet wird, wurde aufgrund seiner einzigartigen Textur und des verbesserten Griffs ausgewählt. Es ist wasser- und verschleißfest, erhöht die Haltbarkeit des Katanas und bietet gleichzeitig eine unvergleichliche Ästhetik. Das Katana Tonbo トンボ ist daher ein außergewöhnliches Stück, das Kampfkunstliebhaber und Sammler gleichermaßen begeistern wird, da es in jedem Detail Leistung und Kunst vereint.
-  Updated: 2026-12-06T09:11:26Z
+  Updated: 2026-12-14T19:40:00Z
   Vendor: Japanisches Katana
   Product Type: Katana
   Availability: Available
@@ -1574,28 +1574,28 @@
   Updated: 2026-07-13T17:38:41Z
   Total Products: 1
 - [Katana kaufen](https://japanisches-katana.de/collections/katana-kaufen): Katana kaufen bei Japanisches-Katana: handgeschmiedete, funktionale Schwerter aus Kohlenstoffstahl – vom Einsteiger-Katana bis zum Sammlerstück.
-  Updated: 2026-12-07T12:19:52Z
+  Updated: 2026-12-14T12:34:21Z
   Total Products: 163
 - [Ninjato](https://japanisches-katana.de/collections/ninjato): Ninjato kaufen: handgeschmiedete Ninja-Schwerter mit gerader Klinge aus Kohlenstoffstahl. Die legendäre Waffe der Shinobi – voll funktional.
   Updated: 2026-11-25T12:21:13Z
   Total Products: 4
 - [Katana Manga](https://japanisches-katana.de/collections/katana-manga): Manga-Katanas kaufen: handgeschmiedete Repliken legendärer Schwerter aus Manga und Anime – Demon Slayer, One Piece, Bleach, Naruto. Voll funktional.
-  Updated: 2026-12-07T12:19:52Z
+  Updated: 2026-12-14T12:34:21Z
   Total Products: 25
 - [Katana One Piece](https://japanisches-katana.de/collections/katana-one-piece): One-Piece-Katanas kaufen: handgeschmiedete Repliken – Zoros Wado Ichimonji, Enma, Yubashiri und Trafalgar Laws Kikoku. Echte Klingen, keine Deko.
-  Updated: 2026-12-06T12:14:56Z
+  Updated: 2026-12-14T12:34:21Z
   Total Products: 5
 - [Wakizashi](https://japanisches-katana.de/collections/wakizashi): Wakizashi kaufen: handgeschmiedete japanische Kurzschwerter aus Kohlenstoffstahl. Der traditionelle Begleiter des Katana – voll funktional, ab Lager.
-  Updated: 2026-11-22T12:15:20Z
+  Updated: 2026-12-11T12:24:10Z
   Total Products: 9
 - [Katana Bleach](https://japanisches-katana.de/collections/katana-bleach): Bleach-Katanas kaufen: handgeschmiedete Repliken der Zanpakuto aus Bleach – Ichigos Zangetsu, Bankai und mehr. Echte Schwerter aus Kohlenstoffstahl.
-  Updated: 2026-12-03T12:20:26Z
+  Updated: 2026-12-13T12:18:26Z
   Total Products: 3
 - [Katana Demon Slayer](https://japanisches-katana.de/collections/katana-demon-slayer): Demon-Slayer-Katanas kaufen: handgeschmiedete Nichirin-Repliken von Tanjiro, Zenitsu, Rengoku, Giyu und mehr. Echte Schwerter aus Kohlenstoffstahl.
-  Updated: 2026-12-04T12:22:35Z
+  Updated: 2026-12-14T12:34:21Z
   Total Products: 11
 - [Tanto](https://japanisches-katana.de/collections/tanto): Tanto kaufen: handgeschmiedete japanische Kurzschwerter und Messer aus Kohlenstoffstahl – traditionell montiert, voll funktional. Jetzt entdecken.
-  Updated: 2026-11-30T12:27:07Z
+  Updated: 2026-12-08T12:16:58Z
   Total Products: 10
 - [Samurai-Rüstung](https://japanisches-katana.de/collections/samurai-rustung): Samurai-Rüstungen kaufen: tragbare Repliken in traditioneller Lamellenbauweise – Kabuto, Mempo und komplette Yoroi. Jetzt Kollektion entdecken.
   Updated: 2026-07-16T07:11:58Z
@@ -1604,16 +1604,16 @@
   Updated: 2026-12-06T12:14:56Z
   Total Products: 141
 - [Katanas Mittelklasse](https://japanisches-katana.de/collections/katanas-mittelklasse): Mittelklasse-Katanas: handgeschmiedet aus 1095- oder T10-Stahl, in Lehm gehärtet, mit echtem Hamon. Ideal für Sammler und Tameshigiri.
-  Updated: 2026-12-07T12:19:52Z
+  Updated: 2026-12-14T12:34:21Z
   Total Products: 90
 - [Katanas Einstiegsklasse](https://japanisches-katana.de/collections/katana-einstiegsklasse): Katanas der Einstiegsklasse: handgeschmiedet, funktional und erschwinglich. Ideale erste Klinge für Einsteiger – aus 1045/1060-Kohlenstoffstahl mit Full Tang.
-  Updated: 2026-12-07T12:19:52Z
+  Updated: 2026-12-14T12:34:21Z
   Total Products: 97
 - [COMING SOON](https://japanisches-katana.de/collections/coming-soon)
   Updated: 2026-07-13T17:38:43Z
   Total Products: 0
 - [Neuheiten](https://japanisches-katana.de/collections/neue-munzen): Die Neuheiten von Japanisches-Katana: neueste handgeschmiedete Katanas, Anime- und Gaming-Schwerter sowie mittelalterliche Klingen – jetzt entdecken.
-  Updated: 2026-12-07T12:19:52Z
+  Updated: 2026-12-12T12:23:35Z
   Total Products: 13
 - [Antike japanische Schwerter (Nihonto)](https://japanisches-katana.de/collections/antike-japanische-schwerter-nihonto): Antike japanische Schwerter (Nihonto) kaufen: authentische Katana und Wakizashi mit Zertifikat, direkt aus Japan. Geprüfte Sammlerstücke entdecken.
   Updated: 2026-10-02T08:49:57Z
@@ -1625,10 +1625,10 @@
   Updated: 2026-11-20T12:22:39Z
   Total Products: 3
 - [Mittelalterliches Schwert](https://japanisches-katana.de/collections/mittelalterliches-schwert): Mittelalterliche Schwerter kaufen: handgeschmiedete, voll funktionale Repliken europäischer Klingen – Langschwerter, Wikingerschwerter und mehr.
-  Updated: 2026-12-07T12:19:52Z
+  Updated: 2026-12-14T12:34:21Z
   Total Products: 35
 - [Handgeschmiedete japanische Schwerter](https://japanisches-katana.de/collections/japanese-handmade-swords): Handgeschmiedete japanische Schwerter: Katana, Wakizashi, Tanto und Odachi aus Kohlenstoffstahl, gefertigt nach traditionellen Methoden. Jetzt entdecken.
-  Updated: 2026-12-07T12:19:52Z
+  Updated: 2026-12-14T12:34:21Z
   Total Products: 361
 - [Taktische Schwerter](https://japanisches-katana.de/collections/taktische-schwerter): Moderne taktische Schwerter, voll funktionsfähig: Full-Tang-Federstahl, G10-Griffe, Kydex-Scheiden. Blackout-Katanas, Gladius, Kukri & mehr.
   Updated: 2026-12-05T12:14:37Z
@@ -1637,28 +1637,28 @@
   Updated: 2026-12-03T12:20:26Z
   Total Products: 9
 - [Zoro Katana – Alle Schwerter von Roronoa Zoro (One Piece)](https://japanisches-katana.de/collections/zoro-katana): Zoro Katana kaufen: handgeschmiedete Repliken aller Schwerter von Roronoa Zoro aus One Piece – Wado Ichimonji, Enma und Yubashiri. Jetzt entdecken.
-  Updated: 2026-12-06T12:14:56Z
+  Updated: 2026-12-13T12:18:26Z
   Total Products: 4
 - [Anime Katana – Schwerter aus Anime & Gaming](https://japanisches-katana.de/collections/anime-katana): Anime-Katanas kaufen: handgeschmiedete Repliken aus Demon Slayer, One Piece, Bleach, Naruto und Elden Ring – echte Schwerter aus Kohlenstoffstahl.
-  Updated: 2026-12-06T12:14:56Z
+  Updated: 2026-12-14T12:34:21Z
   Total Products: 19
 - [Naginata kaufen – Japanische Stangenwaffen](https://japanisches-katana.de/collections/naginata-kaufen): Naginata kaufen: handgeschmiedete japanische Stangenwaffen und antike Naginata-Naoshi-Klingen. Die legendäre Waffe der Samurai und Onna-Bugeisha.
   Updated: 2026-10-02T08:49:51Z
   Total Products: 2
 - [T10-Stahl Katana](https://japanisches-katana.de/collections/t10-stahl-katana): T10-Stahl-Katanas kaufen: handgeschmiedet, in Lehm gehärtet, mit echtem Hamon. Extrem harter Werkzeugstahl für Tameshigiri und Sammler.
-  Updated: 2026-11-29T12:19:29Z
+  Updated: 2026-12-08T12:16:58Z
   Total Products: 7
 - [Damast Katana](https://japanisches-katana.de/collections/damast-katana): Damast-Katanas kaufen: handgeschmiedet aus gefaltetem Stahl mit einzigartiger Hada-Maserung. Voll funktionale japanische Schwerter – jetzt entdecken.
-  Updated: 2026-12-06T12:14:56Z
+  Updated: 2026-12-11T12:24:10Z
   Total Products: 8
 - [Promo HALLOWEEN10 (hors antiques)](https://japanisches-katana.de/collections/promo-halloween10): Collection technique du code HALLOWEEN10 : tous les produits sauf les antiques (Tokyo Nihonto). Non publiée.
-  Updated: 2026-12-07T12:19:52Z
+  Updated: 2026-12-14T12:34:21Z
   Total Products: 354
 - [Promo KATANA30 (katanas hors antiques)](https://japanisches-katana.de/collections/promo-katanas)
-  Updated: 2026-12-07T12:19:52Z
+  Updated: 2026-12-14T12:34:21Z
   Total Products: 221
 - [Promo KATANA30 (médiévales hors antiques)](https://japanisches-katana.de/collections/promo-medieval)
-  Updated: 2026-12-07T12:19:52Z
+  Updated: 2026-12-14T12:34:21Z
   Total Products: 38
 - [Promo KATANA30 (épées tactiques hors antiques)](https://japanisches-katana.de/collections/promo-modern)
   Updated: 2026-12-05T12:14:37Z
@@ -1667,13 +1667,13 @@
   Updated: 2026-12-07T12:19:52Z
   Total Products: 4
 - [Der Herr der Ringe Repliken](https://japanisches-katana.de/collections/herr-der-ringe-repliken)
-  Updated: 2026-12-07T12:19:52Z
+  Updated: 2026-12-12T12:23:35Z
   Total Products: 6
 - [The Witcher Repliken](https://japanisches-katana.de/collections/the-witcher-repliken)
-  Updated: 2026-11-10T19:43:05Z
+  Updated: 2026-12-12T12:23:35Z
   Total Products: 3
 - [Game of Thrones Repliken](https://japanisches-katana.de/collections/game-of-thrones-repliken)
-  Updated: 2026-11-04T13:55:03Z
+  Updated: 2026-12-12T12:23:35Z
   Total Products: 1
 - [Zweihänder & Bastardschwerter](https://japanisches-katana.de/collections/zweihander-schwerter): Zweihänder sind die Riesen des mittelalterlichen Arsenals: Bidenhänder, Bastardschwerter und Claymore-Klingen mit enormer Präsenz. Jedes Stück ist von Hand aus kohlenstoffreichem Stahl geschmiedet, mit durchgehender Angel und detailreichen Beschlägen – gemacht für Sammler und als Blickfang an der Wand.
   Updated: 2026-12-06T12:14:56Z
@@ -1685,7 +1685,7 @@
   Updated: 2026-12-06T12:14:56Z
   Total Products: 57
 - [Katana Naruto](https://japanisches-katana.de/collections/katana-naruto)
-  Updated: 2026-11-25T12:21:13Z
+  Updated: 2026-12-10T12:18:04Z
   Total Products: 1
 
 ## Blogs
