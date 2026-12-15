@@ -6,54 +6,54 @@
 - Timezone: America/Chicago
 - Created At: 2019-09-11T19:17:57Z
 - Contact Email: support@merchmadeeasy.com
-- Updated At: 2026-12-07T00:30:43.728Z
+- Updated At: 2026-12-15T00:36:29.332Z
 
 ## Products
 
 - [H A R D L O V E - Vinyl](https://www.shopneedco.com/products/h-a-r-d-l-o-v-e-vinyl-w-1): H A R D L O V E standard black color vinyl. Track Listing MOUNTAIN, Pt 1 HARD LOVE MONEY & FAME NO EXCUSES WHEN I SING HAPPINESS GREAT NIGHT (Feat. Shovels & Rope) BE HERE LONG DON’T BRING THAT TROUBLE LET’S STAY HOME TONIGHT TESTIFY CLEAR
-  Updated: 2026-12-02T04:24:50Z
+  Updated: 2026-12-14T04:15:46Z
   Vendor: NEEDCO
   Product Type: Music
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0273/1579/8100/files/NTB_Hard_Love_Vinyl.png?v=1784048026
   Price: $30.00 USD
 - [Rivers In the Wasteland - Vinyl](https://www.shopneedco.com/products/rivers-in-the-wasteland-vinyl): Rivers In The Wasteland features 11 tracks across a standard 12” vinyl. Tracklist: Side A1. Wasteland2. State I'm In3. Feet Don't Fail Me Now4. Oh Carolina5. Difference Maker6. Rise AgainSide B1. The Heart2. Where The Money Is3. Multiplied4. Brother5. More Heart, Less Attack
-  Updated: 2026-12-06T08:14:27Z
+  Updated: 2026-12-13T15:52:38Z
   Vendor: NEEDCO
   Product Type: Vinyl
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0273/1579/8100/files/RITWVINYL.png?v=1744815737
   Price: $30.00 USD
 - [Out of Body - Coke Bottle Green Vinyl](https://www.shopneedco.com/products/out-of-body-d2c-exclusive-vinyl): Coke Bottle Colored Out of Body Vinyl. Tracklist: Mercy's Shore Alive Hang On Survival (feat. Drew + Ellie Holcomb) Child Again Out of Body Who Am I Banks Riding High Bottom Of A Heartbreak Seasons
-  Updated: 2026-12-06T20:46:31Z
+  Updated: 2026-12-14T15:52:18Z
   Vendor: NEEDCO
   Product Type: Vinyl
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0273/1579/8100/files/exclusived2coutofbodyvinyl.png?v=1744815733
   Price: $30.00 USD
 - [Out of Body Poster](https://www.shopneedco.com/products/out-of-body-poster): 18x24 inch offset print poster
-  Updated: 2026-12-01T15:54:05Z
+  Updated: 2026-12-11T04:20:30Z
   Vendor: NeedToBreathe
   Product Type: Poster
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0273/1579/8100/files/OutofBodyPoster.png?v=1686601770
   Price: $20.00 USD
 - [Daylight - Vinyl](https://www.shopneedco.com/products/daylight-vinyl): Tracklist: Don't Wait for Daylight Quit Shine On Don't Leave Just Yet Haley You Are Here Knew It All More Than Over Now Lost I Won't Look Back
-  Updated: 2026-12-06T08:14:26Z
+  Updated: 2026-12-11T04:20:32Z
   Vendor: NEEDCO
   Product Type: Vinyl
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0273/1579/8100/files/daylight-black-vinyl_NEEDTOBREATHE-removebg-preview.png?v=1744815731
   Price: $30.00 USD
 - [Live From the Woods Vol. 2 - CD](https://www.shopneedco.com/products/live-from-the-woods-vol-2-cd): Live From The Woods Vol. 2 was recorded live on March 13 and 14 at The Caverns in Pelham, TN. This is for a double-disc CD.
-  Updated: 2026-12-02T14:38:49Z
+  Updated: 2026-12-13T06:39:56Z
   Vendor: NEEDCO
   Product Type: CD
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0273/1579/8100/files/LiveFromtheWoodsVol.2CD.png?v=1744815726
   Price: $12.00 USD
 - [Flannel Button Down](https://www.shopneedco.com/products/flannel): Long sleeve 100% Cotton double brushed Buffalo Checkered flannel w/ chest pockets. Branded woven label on wearer's left chest pocket. Interior back neckline has printed neck tape. A key staple in anyone's closet. Fits true to size. Only a Small Batch of these custom items will be made. When they’re gone, they’re gone. Product details: Printed Back Neck TapeInterior Printed Back NeckLabelWoven label at hemImprint on PocketCotton
-  Updated: 2026-12-01T04:43:17Z
+  Updated: 2026-12-11T04:20:39Z
   Vendor: NEEDCO
   Product Type: Flannel
   Availability: Available
@@ -77,7 +77,7 @@
     Availability: Not Available
     Price: $30.00 USD
 - [Need Script Onesie](https://www.shopneedco.com/products/onesie): Super soft baby onesie made with 100% pre-shrunk Pima Cotton. Contrast ribbing around neckline, sleeve hem and leg openings. Screen printed artwork on front, back tag is attached at the exterior back of neck and printed back neck label to avoid irritation on the baby. Only a Small Batch of these custom items will be made. When they’re gone, they’re gone. Product details: Printed Back Neck TapeInterior Printed Back NeckLabelWoven label at hemImprint on Pocket
-  Updated: 2026-11-27T18:28:16Z
+  Updated: 2026-12-11T15:45:53Z
   Vendor: NEEDCO
   Product Type: Onesie
   Availability: Available
@@ -92,28 +92,28 @@
     Availability: Available
     Price: $14.00 USD
 - [Into The Mystery - CD](https://www.shopneedco.com/products/into-the-mystery-cd): Into The Mystery on CD. Track Listing: What I'm Here For Into The Mystery Sunshine Carry Me (feat. Jon Foreman of Switchfoot) I Am Yours Chances Sittin' In The Back Seat Give Me A Chance Don't Throw All The Good Things Away (feat. Natalie Hemby) Innocence I Wanna Remember (feat. Carrie Underwood) West Texas Wind
-  Updated: 2026-12-03T17:32:17Z
+  Updated: 2026-12-13T06:39:56Z
   Vendor: NEEDCO
   Product Type: CD
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0273/1579/8100/files/intothemysteryCD.png?v=1744815718
   Price: $10.00 USD
 - [Into The Mystery - Cassette](https://www.shopneedco.com/products/into-the-mystery-cassette): Into The Mystery on Cassette. Track Listing: Side A What I'm Here For Into The Mystery Sunshine Carry Me (feat. Jon Foreman of Switchfoot) I Am Yours Chances Side B Sittin' In The Back Seat Give Me A Chance Don't Throw All The Good Things Away (feat. Natalie Hemby) Innocence I Wanna Remember (feat. Carrie Underwood) West Texas Wind
-  Updated: 2026-11-25T04:02:44Z
+  Updated: 2026-12-11T04:20:42Z
   Vendor: NEEDCO
   Product Type: Cassette
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0273/1579/8100/files/IntoTheMysteryCassette.png?v=1744815715
   Price: $12.00 USD
 - [Into The Mystery Film Poster](https://www.shopneedco.com/products/film-poster-2): 24 inches wide x 18 inches tall
-  Updated: 2026-12-06T21:36:56Z
+  Updated: 2026-12-11T04:20:44Z
   Vendor: NEEDCO
   Product Type: Poster
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0273/1579/8100/files/intothemysteryfilmposter.png?v=1744815713
   Price: $5.00 USD
 - [Into The Mystery Tie Dye Tee](https://www.shopneedco.com/products/desert-tie-dye-tee): Unisex tee with front pocket + back print!
-  Updated: 2026-11-30T22:35:26Z
+  Updated: 2026-12-11T04:20:46Z
   Vendor: NEEDCO
   Product Type: T-Shirt
   Availability: Available
@@ -134,7 +134,7 @@
     Availability: Not Available
     Price: $15.00 USD
 - [Into The Mystery Tour Crewneck](https://www.shopneedco.com/products/eagle-ladies-tee): Unisex fit Limited sizes + quantities available!
-  Updated: 2026-12-06T21:36:57Z
+  Updated: 2026-12-11T04:20:46Z
   Vendor: NEEDCO
   Product Type: Crewneck
   Availability: Available
@@ -155,14 +155,14 @@
     Availability: Not Available
     Price: $25.00 USD
 - [Into The Mystery Tour Fanny Pack](https://www.shopneedco.com/products/clear-fanny-pack): Please note: this item is final  Clear fanny pack with 'NEEDTOBREATHE Into The Mystery Tour" printed on the front.
-  Updated: 2026-12-01T15:54:06Z
+  Updated: 2026-12-11T04:20:47Z
   Vendor: NEEDCO
   Product Type: Bag
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0273/1579/8100/products/into-the-mystery-clear-fanny-pack_NEEDTOBREATHE.png?v=1744815703
   Price: $18.00 USD
 - [NASHVILLE 2021 TOUR KOOZIE](https://www.shopneedco.com/products/bridgestone-arena-koozie): Please note: this item is final  This 12 oz. koozie is from NEEDTOBREATHE's performance at Bridgestone Arena in Nashville, TN on October 29th, 2021. Available in orange or black!
-  Updated: 2026-12-05T19:43:53Z
+  Updated: 2026-12-13T22:16:10Z
   Vendor: NEEDCO
   Product Type: Koozie
   Availability: Available
@@ -176,21 +176,21 @@
     Image: https://cdn.shopify.com/s/files/1/0273/1579/8100/files/NTB-BLACK-EVENT-KOOZIE.png?v=1744815693
     Price: $4.00 USD
 - [NASHVILLE 2021 TOUR RALLY TOWEL](https://www.shopneedco.com/products/ntb-nashville-event-rally-flag): Please note: this item is final  This Rally Flag, designed for NEEDTOBREATHE'S Bridgestone Arena show on October 29,2021, is crafted with 100% cotton terry material and measures 15 1/2" W x 13 1/4" H. This item is from the vault, these will no longer be replaced once sold out.
-  Updated: 2026-11-24T03:12:24Z
+  Updated: 2026-12-11T04:20:53Z
   Vendor: NEEDCO
   Product Type: Towel
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0273/1579/8100/products/towel.png?v=1744815693
   Price: $3.00 USD
 - [CAVES - Smoke Vinyl](https://www.shopneedco.com/products/caves-vinyl): Order your copy of NEEDTOBREATHE's studio album "CAVES". This vinyl is in the color smoke. Tracklist: SIDE AThe CaveEverknownHow Wonderful We AreDreams (ft. Judah & The Lion)Fall On Me (ft. Carly Pearce)SIDE BWhen You Forgive SomeoneWasting Time (ft. Old Dominion)HideawayBy and ByReaching Out To Find YouTemporary Tears (ft. Foy Vance) Released 2023
-  Updated: 2026-12-01T00:32:54Z
+  Updated: 2026-12-11T04:20:55Z
   Vendor: NEEDCO
   Product Type: Vinyl
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0273/1579/8100/files/CAVES_BLACKICE_MOCKtransparent.png?v=1744815683
   Price: $30.00 USD
 - [Rock & Roll Skull Tee](https://www.shopneedco.com/products/skull-tee): Order the Rock & Roll Skull Tee from the Caves Tour! 100% Cotton
-  Updated: 2026-12-06T15:15:16Z
+  Updated: 2026-12-14T21:37:56Z
   Vendor: NEEDCO
   Product Type: T-Shirt
   Availability: Available
@@ -214,7 +214,7 @@
     Availability: Available
     Price: $35.00 USD
 - [Custom Brixton Hat - Cohen Cowboy](https://www.shopneedco.com/products/brown-custom-brixton-hat): This hat is an exclusive, custom design produced by Brixton in partnership with NEEDTOBREATHE. Previously only available on The CAVES World Tour, a limited amount of these custom hats have been made available on shopneedco.com. This is a western style, structured wide-brim hat with a raw edge. Made from 100% Australian wool with the adjustable interior sweatband to find your perfect fit. It's finished with a thin grosgrain band and a metal Brixton pin, as well as a unique feather detail. Custom bear imprint below the rim for a subtle NEEDTOBREATHE statement. See the size guide here: https://www.brixton.com/pages/headwear-fit-guide#hat-sizing
-  Updated: 2026-11-24T08:34:24Z
+  Updated: 2026-12-11T15:40:28Z
   Vendor: NEEDCO
   Product Type: Hat
   Availability: Available
@@ -235,7 +235,7 @@
     Availability: Not Available
     Price: $80.00 USD
 - [CAVES WORLD TOUR POSTCARDS](https://www.shopneedco.com/products/caves-world-tour-postcards): Please note: this item is final  This is a limited run of printed postcards commemorating specific stops of the CAVES World Tour. These are the final postcards; once they are sold out, they're gone for good. 6 x 4 in
-  Updated: 2026-11-24T05:00:34Z
+  Updated: 2026-12-11T17:14:16Z
   Vendor: NEEDCO
   Product Type: Postcard
   Availability: Available
@@ -268,15 +268,8 @@
     Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/0273/1579/8100/files/NTB-POSTCARD-MAY-12.png?v=1744815649
     Price: $3.00 USD
-- [Into The Mystery - Coke Bottle Green Vinyl](https://www.shopneedco.com/products/into-the-mystery-coke-bottle-green-vinyl): Into The Mystery D2C Exclusive vinyl is be on an exclusive coke bottle-colored vinyl with an alternate cover. Tracklist: What I'm Here For Into The Mystery Sunshine Carry Me (feat. Jon Foreman of Switchfoot) I Am Yours Chances Sittin' In The Back Seat Give Me A Chance Don't Throw All The Good Things Away (feat. Natalie Hemby) Innocence I Wanna Remember (feat. Carrie Underwood) West Texas Wind
-  Updated: 2026-12-05T13:58:52Z
-  Vendor: NEEDCO
-  Product Type: Vinyl
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0273/1579/8100/files/NTB-INSIDERS-VINYL-COKE-BOTTLE-GREEN.png?v=1744815643
-  Price: $30.00 USD
 - [Bridgestone Event Tee](https://www.shopneedco.com/products/bridgestone-event-tee): Bridgestone Event Tee from October 29, 2021, front print only. Limited sizes + quantities available.
-  Updated: 2026-11-23T02:50:52Z
+  Updated: 2026-12-11T04:21:04Z
   Vendor: NEEDCO
   Product Type: T-Shirt
   Availability: Available
@@ -291,49 +284,49 @@
     Availability: Not Available
     Price: $15.00 USD
 - [Live From The Woods Postcard](https://www.shopneedco.com/products/live-from-the-woods-postcard): Please note: this item is final  Live From The Woods Postcard 4 x 6 in
-  Updated: 2026-11-24T14:49:00Z
+  Updated: 2026-12-11T04:21:05Z
   Vendor: NEEDCO
   Product Type: Postcard
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0273/1579/8100/files/NTB_LFTW_Postcard_Front.png?v=1744815636
   Price: $5.00 USD
 - [Into The Mystery Block Party Fan](https://www.shopneedco.com/products/into-the-mystery-block-party-fan): Handheld paper fan
-  Updated: 2026-11-24T11:18:17Z
+  Updated: 2026-12-11T04:21:06Z
   Vendor: NEEDCO
   Product Type: Fan
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0273/1579/8100/files/NTB_ITM_Fan.png?v=1744815634
   Price: $2.00 USD
 - [Live From The Woods - SIGNED Print](https://www.shopneedco.com/products/live-from-the-woods-vinyl-insert-signed): Please note: this item is final  12x12 print, featuring Live From The Woods, Vol. 2 album art. Signed by Needtobreathe
-  Updated: 2026-12-01T15:54:08Z
+  Updated: 2026-12-11T04:21:06Z
   Vendor: NEEDCO
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0273/1579/8100/files/NTB_LFTW_Vol_2.png?v=1744815633
   Price: $20.00 USD
 - [Live From The Woods, Vol. 2 Print](https://www.shopneedco.com/products/live-from-the-woods-vinyl-insert-unsigned): Please note: this item is final  12x12 print, featuring Live From The Woods, Vol. 2 album art. Please note, this print does not include artist signatures
-  Updated: 2026-11-30T22:20:47Z
+  Updated: 2026-12-11T04:21:07Z
   Vendor: NEEDCO
   Product Type: Print
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0273/1579/8100/files/NTB_LFTW_V2_Print_99820493-10ac-493a-b729-aeb4a18454ba.png?v=1744815632
   Price: $10.00 USD
 - [Skull Patch - Small](https://www.shopneedco.com/products/skull-patch-small): Embroidered appliqué patch
-  Updated: 2026-12-03T01:28:12Z
+  Updated: 2026-12-11T04:21:08Z
   Vendor: NEEDCO
   Product Type: Patch
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0273/1579/8100/files/NTB_Small_Skull_Patch.png?v=1744815629
   Price: $3.00 USD
 - [Into The Mystery Blanket](https://www.shopneedco.com/products/into-the-mystery-blanket): Authentic Mexican blanket, made from reclaimed acrylic, polyester, and cotton fibers. 72 inches long x 52 inches wide.
-  Updated: 2026-12-01T15:54:08Z
+  Updated: 2026-12-11T04:21:09Z
   Vendor: NEEDCO
   Product Type: Blanket
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0273/1579/8100/files/NTB_ITM_Blue_Blanket.png?v=1744815624
   Price: $70.00 USD
 - [Banks Tee](https://www.shopneedco.com/products/banks-tee): 100% airlume combed and ring-spun cotton t-shirt in light blue Size Chart Size Body Length (in) Chest Width (in) XS 27 16 1/2 S 28 18 M 29 20 L 30 22 XL 31 24 2XL 32 26 3XL 33 28
-  Updated: 2026-12-03T15:48:36Z
+  Updated: 2026-12-11T04:21:10Z
   Vendor: NEEDCO
   Product Type: T-Shirt
   Availability: Available
@@ -360,7 +353,7 @@
     Availability: Available
     Price: $35.00 USD
 - [Tiger Hoodie](https://www.shopneedco.com/products/tiger-hoodie): Heavyweight pullover hoodie in navy. Made from 70/10/20 cotton/polyester/ recycled polyester from plastic bottles. Size Chart Size Body Length (in) Chest Width (in) S 28 1/2 21 M 29 1/2 23 L 30 1/2 24 1/2 XL 31 1/2 26 1/2 2XL 32 1/2 27 1/2 3XL 33 1/2 28 1/2
-  Updated: 2026-12-03T06:09:26Z
+  Updated: 2026-12-12T21:00:09Z
   Vendor: NEEDCO
   Product Type: Hoodie
   Availability: Available
@@ -384,21 +377,21 @@
     Availability: Available
     Price: $70.00 USD
 - [CAVES - Signed Print](https://www.shopneedco.com/products/caves-signed-print): 4.75 x 4.75" CD-sized print, hand-signed by the Bear, Seth, Josh, Tyler, and Randall
-  Updated: 2026-12-01T15:54:11Z
+  Updated: 2026-12-11T04:21:10Z
   Vendor: NEEDCO
   Product Type: Print
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0273/1579/8100/files/NTB_CAVES_Signed_CD_Print.png?v=1762963680
   Price: $15.00 USD
 - [The Long Surrender - SIGNED CD](https://www.shopneedco.com/products/the-long-surrender-signed-cd): The Long Surrender is NEEDTOBREATHE landmark 10th studio album. Each album contains an art card hand-signed by NEEDTOBREATHE. Tracklist The Long Surrender Say It Now Highlands Sing To Me Savannah Where You Call Home Strangeness Of It All Take Me Dancing The Door Growing Slow Momma Loves Me (feat. The Red Clay Strays) Take The Blame Spread The Ashes Release Date: March 27th, 2026
-  Updated: 2026-12-06T21:37:01Z
+  Updated: 2026-12-13T06:39:56Z
   Vendor: NEEDCO
   Product Type: CD
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0273/1579/8100/files/NTB_TLS_Signed_CD.png?v=1768946573
   Price: $15.00 USD
 - [Stallion Hoodie](https://www.shopneedco.com/products/stallion-hoodie): 80/20 ring-spun cotton/polyester hoodie in black. Features a front and back print. Size Chart Size Body Length (in) Chest Width (in) S 27 1/2 23 1/4 M 28 1/2 24 1/2 L 29 1/2 25 1/2 XL 30 1/2 26 3/4 2XL 32 28 3XL 33 29
-  Updated: 2026-12-01T15:54:12Z
+  Updated: 2026-12-13T23:09:37Z
   Vendor: NEEDCO
   Product Type: Hoodie
   Availability: Available
@@ -422,7 +415,7 @@
     Availability: Available
     Price: $70.00 USD
 - [The Long Surrender Tee](https://www.shopneedco.com/products/the-long-surrender-tee): 100% airlume combed and ring-spun cotton t-shirt in natural Size Chart Size Body Length (in) Chest Width (in) S 28 18 M 29 20 L 30 22 XL 31 24 2XL 32 26 3XL 33 28
-  Updated: 2026-12-06T05:19:56Z
+  Updated: 2026-12-13T20:44:55Z
   Vendor: NEEDCO
   Product Type: T-Shirt
   Availability: Available
@@ -446,7 +439,7 @@
     Availability: Available
     Price: $35.00 USD
 - [The Long Surrender Long Sleeve](https://www.shopneedco.com/products/the-long-surrender-long-sleeve): 100% ring-spun cotton, heavyweight long sleeve t-shirt in black. Features a front print and two sleeve prints. Size Chart Size Body Length (in) Chest Width (in) S 28 1/2 18 M 29 1/2 20 L 30 1/2 22 XL 31 1/2 24 2XL 32 1/2 26 3XL 33 1/2 28
-  Updated: 2026-12-02T07:14:36Z
+  Updated: 2026-12-13T18:00:15Z
   Vendor: NEEDCO
   Product Type: Long Sleeve
   Availability: Available
@@ -470,14 +463,14 @@
     Availability: Not Available
     Price: $50.00 USD
 - [Stallion Trucker Hat](https://www.shopneedco.com/products/stallion-hat): 100% cotton twill trucker hat with mesh backing and braid in black. Features printed stallion design on front and embroidered logo on side.
-  Updated: 2026-12-01T15:54:14Z
+  Updated: 2026-12-11T22:22:07Z
   Vendor: NEEDCO
   Product Type: Hat
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0273/1579/8100/files/NTB_0004_166597_1_306356_d.png?v=1768856541
   Price: $35.00 USD
 - [Barely Elegant Acoustic Tour Tee](https://www.shopneedco.com/products/barely-elegant-acoustic-tour-tee): 100% airlume combed and ring-spun cotton t-shirt in asphalt Size Chart Size Body Length (in) Chest Width (in) S 28 18 M 29 20 L 30 22 XL 31 24 2XL 32 26 3XL 33 28
-  Updated: 2026-12-07T00:14:46Z
+  Updated: 2026-12-11T04:21:13Z
   Vendor: NEEDCO
   Product Type: T-Shirt
   Availability: Available
@@ -501,7 +494,7 @@
     Availability: Available
     Price: $25.00 USD
 - [Momma Loves Me Tee - Blue](https://www.shopneedco.com/products/momma-loves-me-tee-blue): 100% airlume combed and ring-spun cotton t-shirt in blue Size Chart Size Body Length (in) Chest Width (in) S 28 18 M 29 20 L 30 22 XL 31 24 2XL 32 26 3XL 33 28
-  Updated: 2026-12-04T16:33:58Z
+  Updated: 2026-12-13T14:16:24Z
   Vendor: NEEDCO
   Product Type: T-Shirt
   Availability: Available
@@ -525,7 +518,7 @@
     Availability: Not Available
     Price: $35.00 USD
 - [NTB Camo Long Sleeve](https://www.shopneedco.com/products/ntb-camo-long-sleeve): 100% cotton, heavyweight boxy fit long sleeve t-shirt in vintage wood camo. Features "NTB" printed on the front Size Chart Size Body Length (in) Chest Width (in) Sleeve Length (in) S 27 1/4 20 1/2 24 M 28 1/4 22 24 1/2 L 29 1/4 23 1/2 25 1/2 XL 30 1/4 25 26 1/4 2XL 32 1/2 26 1/2 26 3/4
-  Updated: 2026-12-04T00:22:32Z
+  Updated: 2026-12-12T01:11:16Z
   Vendor: NEEDCO
   Product Type: Long Sleeve
   Availability: Available
@@ -546,7 +539,7 @@
     Availability: Available
     Price: $50.00 USD
 - [The Long Surrender Tour Tee](https://www.shopneedco.com/products/the-long-surrender-tour-tee): 100% airlume combed and ring-spun cotton t-shirt in asphalt Size Chart Size Body Length (in) Chest Width (in) S 28 18 M 29 20 L 30 22 XL 31 24 2XL 32 26 3XL 33 28
-  Updated: 2026-12-04T19:56:37Z
+  Updated: 2026-12-14T00:32:43Z
   Vendor: NEEDCO
   Product Type: T-Shirt
   Availability: Available
@@ -558,28 +551,28 @@
     Availability: Available
     Price: $24.50 USD
 - [The Long Surrender Foil Tour Poster - SIGNED](https://www.shopneedco.com/products/the-long-surrender-foil-tour-poster-signed): 18x24" poster, hand-signed by NEEDTOBREATHE
-  Updated: 2026-12-03T18:36:31Z
+  Updated: 2026-12-12T23:43:17Z
   Vendor: NEEDCO
   Product Type: Poster
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0273/1579/8100/files/NTBTLSFoilPoster.png?v=1794000452
   Price: $30.00 USD
 - [The Long Surrender Tour Poster](https://www.shopneedco.com/products/the-long-surrender-tour-poster): 18x24" poster, hand-signed by NEEDTOBREATHE
-  Updated: 2026-12-03T21:16:36Z
+  Updated: 2026-12-11T04:21:16Z
   Vendor: NEEDCO
   Product Type: Poster
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0273/1579/8100/files/NTBTLSPoster.png?v=1794000453
   Price: $30.00 USD
 - [Skull Camo Hat](https://www.shopneedco.com/products/skull-camo-hat): 65% polyester, 35% cotton, 6-panel mid-profile trucker hat with mesh backing and snapback closure in camo. Features embroidered skull & logo design on front.
-  Updated: 2026-12-02T01:21:42Z
+  Updated: 2026-12-14T03:47:33Z
   Vendor: NEEDCO
   Product Type: Hat
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0273/1579/8100/files/NTB_Skull_Camo_Hat.png?v=1795104319
   Price: $40.00 USD
 - [The Long Surrender and the Fellow Passengers of Pain - Deluxe 12" Vinyl](https://www.shopneedco.com/products/the-long-surrender-and-the-fellow-passengers-of-pain-deluxe-12-vinyl): This item will ship in approximately 1-2 weeks. This vinyl release of The Long Surrender and the Fellow Passengers of Pain features the 6 deluxe tracks that expand on the themes of surrender, transformation, and renewal explored on The Long Surrender. Please note, this album does not contain the standard album tracks. Tracklist Side A Last Drink (feat. The Jack Wharff Band) Can’t Apologize (feat. Jonah Kagen) Past The Gates (feat. Anne Wilson) Side B Never Gonna Deserve Ya (feat. Evan Honer) Free Fall (feat. Conner Smith) Sparrow (feat. Bre Kennedy) Release Date: November 19, 2026
-  Updated: 2026-12-06T23:06:56Z
+  Updated: 2026-12-14T17:20:36Z
   Vendor: NEEDCO
   Product Type: Vinyl
   Availability: Available
@@ -589,133 +582,133 @@
 ## Collections
 
 - [Music](https://www.shopneedco.com/collections/music)
-  Updated: 2026-12-06T12:08:07Z
+  Updated: 2026-12-14T12:06:09Z
   Total Products: 59
 - [Vinyl](https://www.shopneedco.com/collections/vinyl)
-  Updated: 2026-12-06T12:08:07Z
+  Updated: 2026-12-14T12:06:09Z
   Total Products: 37
 - [Apparel](https://www.shopneedco.com/collections/apparel)
-  Updated: 2026-12-06T12:08:07Z
+  Updated: 2026-12-14T12:06:09Z
   Total Products: 124
 - [Accessories](https://www.shopneedco.com/collections/accessories)
-  Updated: 2026-12-06T12:08:07Z
+  Updated: 2026-12-14T12:06:09Z
   Total Products: 97
 - [Small Batch Collection](https://www.shopneedco.com/collections/small-batch-collection)
-  Updated: 2026-12-02T12:06:22Z
+  Updated: 2026-12-12T12:11:25Z
   Total Products: 11
 - [OrderlyEmails - Recommended Products](https://www.shopneedco.com/collections/orderlyemails-recommended-products): This collection is used by the OrderlyEmails app, to make product recommendations in your notification emails, which automatically update over time. This service is currenty provided for FREE, with any theme purchase. Recommended products shown in your email are automatically updated every 4 hours, to match this collection. By default, your Best- products (that are in stock & not already purchased) will be recommended. You can modify the rules below to change which products are recommended. Products at the top of the list are more likely to be shown. To enable/disable recommendations in your emails, login to the OrderlyEmails app (Shopify Admin -> Apps) and add the "Recommended products" section to an email in the editor. Note: This collection is "hidden", it is not be visible on your website.
-  Updated: 2026-12-06T12:08:07Z
-  Total Products: 68
+  Updated: 2026-12-14T12:06:09Z
+  Total Products: 67
 - [Featured Collection](https://www.shopneedco.com/collections/caves-tour-collection)
-  Updated: 2026-12-05T12:06:07Z
+  Updated: 2026-12-12T12:11:25Z
   Total Products: 31
 - [Solo Projects](https://www.shopneedco.com/collections/solo-projects)
-  Updated: 2026-07-08T20:58:45Z
+  Updated: 2026-12-10T20:22:32Z
   Total Products: 4
 - [SIGNED COLLECTION](https://www.shopneedco.com/collections/signed-collection)
-  Updated: 2026-12-06T12:08:07Z
+  Updated: 2026-12-13T12:09:56Z
   Total Products: 25
 - [Restocked Favorites](https://www.shopneedco.com/collections/restocked-favorites)
-  Updated: 2026-11-10T12:04:12Z
+  Updated: 2026-12-10T20:22:32Z
   Total Products: 11
 - [The Bargain Bin](https://www.shopneedco.com/collections/the-bargain-bin)
-  Updated: 2026-12-02T12:06:22Z
+  Updated: 2026-12-10T20:22:32Z
   Total Products: 8
 - [The Music Bin](https://www.shopneedco.com/collections/the-music-bin)
-  Updated: 2026-12-06T12:08:07Z
+  Updated: 2026-12-14T12:06:09Z
   Total Products: 46
 - [Daylight](https://www.shopneedco.com/collections/daylight)
-  Updated: 2026-12-06T12:08:07Z
+  Updated: 2026-12-10T20:22:32Z
   Total Products: 1
 - [The Heat](https://www.shopneedco.com/collections/the-heat)
-  Updated: 2026-11-12T12:05:49Z
+  Updated: 2026-12-10T20:22:32Z
   Total Products: 1
 - [The Outsiders](https://www.shopneedco.com/collections/the-outsiders)
-  Updated: 2026-11-13T12:05:52Z
+  Updated: 2026-12-10T20:22:32Z
   Total Products: 2
 - [The Reckoning](https://www.shopneedco.com/collections/the-reckoning)
-  Updated: 2026-11-12T12:05:49Z
+  Updated: 2026-12-10T20:22:32Z
   Total Products: 1
 - [Rivers in the Wasteland](https://www.shopneedco.com/collections/rivers-in-the-wasteland)
-  Updated: 2026-12-06T12:08:07Z
+  Updated: 2026-12-14T12:06:09Z
   Total Products: 2
 - [Out of Body](https://www.shopneedco.com/collections/out-of-body)
-  Updated: 2026-12-06T12:08:07Z
+  Updated: 2026-12-14T12:06:09Z
   Total Products: 4
 - [Into The Mystery](https://www.shopneedco.com/collections/into-the-mystery)
-  Updated: 2026-12-06T12:08:07Z
+  Updated: 2026-12-13T12:09:56Z
   Total Products: 20
 - [Caves](https://www.shopneedco.com/collections/caves)
-  Updated: 2026-12-02T12:06:22Z
+  Updated: 2026-12-12T12:11:25Z
   Total Products: 17
 - [Live From The Woods Vol. 2](https://www.shopneedco.com/collections/live-from-the-woods-vol-2)
-  Updated: 2026-12-02T12:06:22Z
+  Updated: 2026-12-10T20:22:33Z
   Total Products: 5
 - [The Attic Bin](https://www.shopneedco.com/collections/the-attic-bin)
-  Updated: 2026-12-04T12:09:35Z
+  Updated: 2026-12-10T20:22:33Z
   Total Products: 24
 - [The $5 Bin](https://www.shopneedco.com/collections/the-5-bin)
-  Updated: 2026-12-06T12:08:07Z
+  Updated: 2026-12-14T12:06:09Z
   Total Products: 39
 - [Green Stickers](https://www.shopneedco.com/collections/green-sticker)
-  Updated: 2026-12-06T12:08:07Z
+  Updated: 2026-12-13T12:09:56Z
   Total Products: 101
 - [Orange Stickers](https://www.shopneedco.com/collections/orange-sticker)
-  Updated: 2026-12-02T12:06:22Z
+  Updated: 2026-12-10T20:22:33Z
   Total Products: 31
 - [Yellow Stickers](https://www.shopneedco.com/collections/yellow-sticker)
-  Updated: 2026-12-06T12:08:07Z
+  Updated: 2026-12-14T12:06:09Z
   Total Products: 84
 - [Red Stickers](https://www.shopneedco.com/collections/red-sticker)
-  Updated: 2026-12-06T12:08:07Z
+  Updated: 2026-12-14T12:06:09Z
   Total Products: 90
 - [The Bundle Bin](https://www.shopneedco.com/collections/the-bundle-bin)
-  Updated: 2026-12-01T15:06:07Z
+  Updated: 2026-12-10T20:22:33Z
   Total Products: 7
 - [EasyGift All Products](https://www.shopneedco.com/collections/easygift-all-products): EasyGift all products collection
-  Updated: 2026-12-06T12:08:07Z
+  Updated: 2026-12-14T12:06:09Z
   Total Products: 331
 - [All](https://www.shopneedco.com/collections/all)
-  Updated: 2026-12-06T12:08:07Z
+  Updated: 2026-12-14T12:06:09Z
   Total Products: 330
 - [Best Sellers](https://www.shopneedco.com/collections/best-sellers)
-  Updated: 2026-12-06T12:08:07Z
+  Updated: 2026-12-14T12:06:09Z
   Total Products: 331
 - [New Arrivals](https://www.shopneedco.com/collections/new-arrivals)
-  Updated: 2026-12-06T12:08:07Z
+  Updated: 2026-12-14T12:06:09Z
   Total Products: 331
 - [Momma Loves Me](https://www.shopneedco.com/collections/momma-loves-me)
-  Updated: 2026-12-06T12:08:07Z
+  Updated: 2026-12-14T12:06:09Z
   Total Products: 11
 - [Barely Elegant Tour Merch](https://www.shopneedco.com/collections/barely-elegant-tour-merch)
-  Updated: 2026-12-06T12:08:07Z
+  Updated: 2026-12-14T12:06:09Z
   Total Products: 11
 - [](https://www.shopneedco.com/collections/-items)
-  Updated: 2026-12-06T12:08:07Z
+  Updated: 2026-12-14T12:06:09Z
   Total Products: 148
 - [The Long Surrender](https://www.shopneedco.com/collections/the-long-surrender)
-  Updated: 2026-12-06T12:08:07Z
+  Updated: 2026-12-14T12:06:09Z
   Total Products: 12
 - [The Long Surrender Music](https://www.shopneedco.com/collections/the-long-surrender-music)
-  Updated: 2026-12-06T12:08:07Z
+  Updated: 2026-12-13T12:09:56Z
   Total Products: 3
 - [The Long Surrender Merch](https://www.shopneedco.com/collections/the-long-surrender-merch)
-  Updated: 2026-12-06T12:08:07Z
+  Updated: 2026-12-14T12:06:09Z
   Total Products: 6
 - [The Long Surrender Bundles](https://www.shopneedco.com/collections/the-long-surrender-bundles)
-  Updated: 2026-07-08T20:58:48Z
+  Updated: 2026-12-10T20:22:34Z
   Total Products: 3
 - [All Merch](https://www.shopneedco.com/collections/all-merch)
-  Updated: 2026-12-06T12:08:07Z
+  Updated: 2026-12-14T12:06:09Z
   Total Products: 214
 - [The Long Surrender Tour Merch](https://www.shopneedco.com/collections/the-long-surrender-tour-merch)
-  Updated: 2026-12-06T12:08:07Z
+  Updated: 2026-12-14T12:06:09Z
   Total Products: 14
 - [T-Shirts](https://www.shopneedco.com/collections/t-shirts)
-  Updated: 2026-12-06T12:08:07Z
+  Updated: 2026-12-14T12:06:09Z
   Total Products: 13
 - [The Long Surrender and the Fellow Passengers of Pain](https://www.shopneedco.com/collections/the-long-surrender-and-the-fellow-passengers-of-pain)
-  Updated: 2026-12-06T12:08:07Z
+  Updated: 2026-12-13T12:09:56Z
   Total Products: 1
 
 ## Store Pages
