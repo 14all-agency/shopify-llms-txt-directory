@@ -6,7 +6,7 @@
 - Timezone: America/Chicago
 - Created At: 2024-01-16T15:49:21Z
 - Contact Email: support@merchmadeeasy.com
-- Updated At: 2026-12-08T01:09:24.709Z
+- Updated At: 2026-12-15T01:11:05.410Z
 
 ## Products
 
@@ -25,14 +25,14 @@
   Image: https://cdn.shopify.com/s/files/1/0591/5600/4925/files/DISPATCH-BREAKOURFALL-CD.png?v=1708116582
   Price: $13.00 USD
 - [Silent Steeples - Highlighter Yellow Vinyl](https://dispatchmerch.com/products/silent-steeples-highlighter-yellow-vinyl): 2x LP Highlighter Yellow vinylTRACKLIST: SIDE A1. Steeples2. Past The Falls3. Water Stop SIDE B4. Hey, Hey5. Flying Horses6. Questioned Apocalypse SIDE C7. Seasons - Movement III8. Mayday9. Born Normal SIDE D10. Bridges11. Walk With You12. Elias Released 1996
-  Updated: 2026-12-01T19:59:12Z
+  Updated: 2026-12-14T21:09:47Z
   Vendor: Dispatch
   Product Type: Music
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0591/5600/4925/files/DISPATCH-SILENT-STEEPLES-NEON-YELLOW-DOUBLE-VINYL.png?v=1708117145
   Price: $35.00 USD
 - [Silent Steeples - Black Vinyl](https://dispatchmerch.com/products/silent-steeples-black-vinyl): 2x LP Standard black vinylTRACKLIST: SIDE A1. Steeples2. Past The Falls3. Water Stop SIDE B4. Hey, Hey5. Flying Horses6. Questioned Apocalypse SIDE C7. Seasons - Movement III8. Mayday9. Born Normal SIDE D10. Bridges11. Walk With You12. Elias Released 1996
-  Updated: 2026-12-02T17:49:27Z
+  Updated: 2026-12-14T01:00:25Z
   Vendor: Dispatch
   Product Type: Music
   Availability: Available
@@ -81,7 +81,7 @@
   Image: https://cdn.shopify.com/s/files/1/0591/5600/4925/files/Dispatch_Live_18.png?v=1708968297
   Price: $35.00 USD
 - [Who Are We Living For - Pink Vinyl](https://dispatchmerch.com/products/who-are-we-living-for-pink-vinyl): 2x LP pink vinylTRACKLIST: SIDE A1. Everybody Clap2. Open Up3. Just Like Larry4. Time Served5. Even SIDE B6. Passerby7. Carry You8. D. Bits9. How Now10. Lightning SIDE C11. Granite12. Prince of Spades13. Parade Speed14. Headlights15. Blood SIDE D16. 10ft, 5ft Bag ‘em17. Douggie Mayu’s18. Gone19. Spades (Acoustic)20. 5 / 4
-  Updated: 2026-12-05T14:48:16Z
+  Updated: 2026-12-14T21:09:46Z
   Vendor: Dispatch
   Product Type: Music
   Availability: Available
@@ -130,7 +130,7 @@
   Image: https://cdn.shopify.com/s/files/1/0591/5600/4925/files/SummerStops2019TruckerHatfront3.png?v=1710520356
   Price: $30.00 USD
 - [Enamel Pin Set](https://dispatchmerch.com/products/dispatch-enamel-pin-set): Custom Dispatch enamel pin set and printed backing card. Silver pin clutches Dimensions:- Owl: 2" x 1"- Bison: 1 1/4" x 1"- Dispatch 2019: 1 1/4" x 1"
-  Updated: 2026-12-01T15:00:12Z
+  Updated: 2026-12-13T19:51:16Z
   Vendor: Dispatch
   Product Type: ACCESSORIES
   Availability: Available
@@ -158,7 +158,7 @@
   Image: https://cdn.shopify.com/s/files/1/0591/5600/4925/files/DispatchWaterBottle.png?v=1710520910
   Price: $25.00 USD
 - [Sun Is Shining Youth Tee](https://dispatchmerch.com/products/sun-is-shining-youth-tee): Sun Is Shining youth tee in white. 100% Cotton
-  Updated: 2026-12-05T04:45:41Z
+  Updated: 2026-12-15T00:27:45Z
   Vendor: Dispatch
   Product Type: APPAREL
   Availability: Available
@@ -176,7 +176,7 @@
     Availability: Available
     Price: $10.00 USD
 - [Bomber Logo Crewneck Sweatshirt](https://dispatchmerch.com/products/black-letter-logo-crewneck-sweatshirt): Dispatch logo crewneck in gray. Features raglan sleeves and soft material. 50% Polyester, 37.5% Cotton, 12.5% Rayon
-  Updated: 2026-12-04T16:52:48Z
+  Updated: 2026-12-09T23:01:29Z
   Vendor: Dispatch
   Product Type: APPAREL
   Availability: Available
@@ -218,7 +218,7 @@
     Availability: Not Available
     Price: $30.00 USD
 - [Rainbow Tee](https://dispatchmerch.com/products/rainbow-t-shirt): Dispatch rainbow print on navy tee. 100% Cotton
-  Updated: 2026-12-02T18:12:38Z
+  Updated: 2026-12-11T19:20:17Z
   Vendor: Dispatch
   Product Type: APPAREL
   Availability: Available
@@ -422,7 +422,7 @@
   Image: https://cdn.shopify.com/s/files/1/0591/5600/4925/files/DISPATCH-AD-TEE-BUTTON.png?v=1730125312
   Price: $4.00 USD
 - [Amplifying Democracy Sticker](https://dispatchmerch.com/products/amplifying-democracy-sticker): Amplifying Democracy sticker! 3 x 3.5 in
-  Updated: 2026-12-04T15:36:16Z
+  Updated: 2026-12-14T00:26:36Z
   Vendor: Dispatch
   Product Type: ACCESSORIES
   Availability: Available
@@ -464,14 +464,14 @@
     Availability: Available
     Price: $35.00 USD
 - [Yellow Jacket - CD [SIGNED]](https://dispatchmerch.com/products/yellow-jacket-cd): Standard CD + SIGNED art card. Tracklist: 1. Yellow Jacket 2. Whisk Me Away 3. Trinket (ft. John Butler) 4. The Night Young 5. Everyone's In The Street (ft. Ani DiFranco) 6. Johnny Whoops 7. Flood 8. The Moon and the Seven Seas 9. Hush Money 10. Tulsa Picnic 11. Darker Light Release Date: June 6, 2025 "Yellow Jacket" was recorded and produced almost entirely in Boston, together with the full band and Craig Welsch at Rear Window Studios. The 11-song collection of music harkens back to the infectious blend of reggae, ska and roots rock that built the band’s heralded career and dedicated fanbase.“For us, this album is a way to acknowledge what our culture is facing and the effects of the abuse of power. In this album, you’ll find the effects war has on family in 'Johnny Whoops,' the complexity and brilliance of Emily Dickinson’s words in 'Trinket (ft. John Butler),' and we pay homage to the great activists of our time alongside Ani DiFranco on 'In the Street,' as a reminder of how crucial it is to not sit back idly. But mostly, our goal with this album is for listeners to enjoy the tunes in whatever way, hopefully at times collectively, and in community.” - Chadwick Stokes
-  Updated: 2026-12-04T21:35:06Z
+  Updated: 2026-12-10T19:26:36Z
   Vendor: Dispatch
   Product Type: Music
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0591/5600/4925/files/DISPATCH_YELLOW_JACKET_SIGNED_CD-6.png?v=1746018959
   Price: $9.99 USD
 - [Yellow Jacket - Standard Black Vinyl](https://dispatchmerch.com/products/yellow-jacket-vinyl): Standard vinyl Each vinyl includes a double sided 11x17 lyric poster. Tracklist: Side A 1. Yellow Jacket 2. Whisk Me Away 3. Trinket (ft. John Butler) 4. The Night Young 5. Everyone's In The Street (ft. Ani DiFranco) 6. Johnny Whoops Side B 7. Flood 8. The Moon and the Seven Seas 9. Hush Money 10. Tulsa Picnic 11. Darker Light Release Date: June 6, 2025 "Yellow Jacket" was recorded and produced almost entirely in Boston, together with the full band and Craig Welsch at Rear Window Studios. The 11-song collection of music harkens back to the infectious blend of reggae, ska and roots rock that built the band’s heralded career and dedicated fanbase.“For us, this album is a way to acknowledge what our culture is facing and the effects of the abuse of power. In this album, you’ll find the effects war has on family in 'Johnny Whoops,' the complexity and brilliance of Emily Dickinson’s words in 'Trinket (ft. John Butler),' and we pay homage to the great activists of our time alongside Ani DiFranco on 'In the Street,' as a reminder of how crucial it is to not sit back idly. But mostly, our goal with this album is for listeners to enjoy the tunes in whatever way, hopefully at times collectively, and in community.” - Chadwick Stokes
-  Updated: 2026-12-05T04:45:42Z
+  Updated: 2026-12-12T23:30:51Z
   Vendor: Dispatch
   Product Type: Music
   Availability: Available
@@ -492,14 +492,14 @@
   Image: https://cdn.shopify.com/s/files/1/0591/5600/4925/files/DISPATCHMICROPHONEHAT.png?v=1748879475
   Price: $40.00 USD
 - [Yellow Jacket - CD](https://dispatchmerch.com/products/yellow-jacket-cd-1): Standard CD Tracklist: 1. Yellow Jacket 2. Whisk Me Away 3. Trinket (ft. John Butler) 4. The Night Young 5. Everyone's In The Street (ft. Ani DiFranco) 6. Johnny Whoops 7. Flood 8. The Moon and the Seven Seas 9. Hush Money 10. Tulsa Picnic 11. Darker Light Release Date: June 6, 2025 "Yellow Jacket" was recorded and produced almost entirely in Boston, together with the full band and Craig Welsch at Rear Window Studios. The 11-song collection of music harkens back to the infectious blend of reggae, ska and roots rock that built the band’s heralded career and dedicated fanbase.“For us, this album is a way to acknowledge what our culture is facing and the effects of the abuse of power. In this album, you’ll find the effects war has on family in 'Johnny Whoops,' the complexity and brilliance of Emily Dickinson’s words in 'Trinket (ft. John Butler),' and we pay homage to the great activists of our time alongside Ani DiFranco on 'In the Street,' as a reminder of how crucial it is to not sit back idly. But mostly, our goal with this album is for listeners to enjoy the tunes in whatever way, hopefully at times collectively, and in community.” - Chadwick Stokes
-  Updated: 2026-11-26T03:09:38Z
+  Updated: 2026-12-11T05:32:26Z
   Vendor: Dispatch
   Product Type: Music
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0591/5600/4925/files/DISPATCHYELLOWJACKETCD.png?v=1749158750
   Price: $8.99 USD
 - [Yellow Jacket Tee - Black](https://dispatchmerch.com/products/yellow-jacket-tee-black): Dispatch Yellow Jacket Tee in back with front print only. 100% combed ring-spun cotton
-  Updated: 2026-12-07T22:02:47Z
+  Updated: 2026-12-09T13:02:47Z
   Vendor: Dispatch
   Product Type: APPAREL
   Availability: Available
@@ -520,7 +520,7 @@
     Availability: Available
     Price: $30.00 USD
 - [Summer Tour Tee](https://dispatchmerch.com/products/summer-tour-tee): Dispatch Summer Tour Tee in "natural" with front and back print. 100% combed ring-spun cotton
-  Updated: 2026-12-05T18:48:05Z
+  Updated: 2026-12-09T01:17:55Z
   Vendor: Dispatch
   Product Type: APPAREL
   Availability: Available
@@ -541,7 +541,7 @@
     Availability: Available
     Price: $30.00 USD
 - [Charleston, SC Poster [SIGNED]](https://dispatchmerch.com/products/charleston-sc-poster): Limited quantities available. 18 x 24 in
-  Updated: 2026-12-01T15:00:28Z
+  Updated: 2026-12-13T19:51:16Z
   Vendor: Dispatch
   Product Type: ACCESSORIES
   Availability: Available
@@ -555,7 +555,7 @@
   Image: https://cdn.shopify.com/s/files/1/0591/5600/4925/files/DISPATCHLFTWREPRESS.png?v=1783016598
   Price: $35.00 USD
 - [Bang Bang - Blended Citrus Vinyl](https://dispatchmerch.com/products/bang-bang-blended-citrus-vinyl): Limited Edition Bang Bang Vinyl in "Blended Citrus" TRACKLIST: SIDE A1. Here We Go2. Bats In The Belfry3. The General4. Bang Bang5. Mission SIDE B6. Drive7. Two Coins8. Railway9. Whirlwind10. Out Loud
-  Updated: 2026-12-08T01:04:45Z
+  Updated: 2026-12-14T21:09:43Z
   Vendor: Dispatch
   Product Type: Music
   Availability: Available
@@ -569,7 +569,7 @@
   Image: https://cdn.shopify.com/s/files/1/0591/5600/4925/files/DISPLOCATION13REDVINYL.png?v=1785437906
   Price: $75.00 USD
 - [Live From The Boston Woods - Lumberjack Vinyl (Weathered)](https://dispatchmerch.com/products/live-from-the-boston-woods-lumberjack-vinyl-weathered): 30th Anniversary Edition Live From The Boston Woods - Lumberjack Edition 2 LP in “Evergreen” and “Stump Brown". Please note: vinyl have been bent and scratched in transit. The price has been updated to reflect these damages. TRACKLIST: SIDE APasserbyBreak Our FallOpen UpOnly the Wild OnesSIDE BPainted Yellow LinesBang BangPast The FallsSIDE COutloud feat. G. LoveFlying HorsesLookin’ Out My Back DoorEliasSIDE DCame For The FireThe General feat. Jerry DePizzo and Jon LampleyIt’s the End of the World As We Know It (and I Feel Fine) feat. O.A.R., G. LoveLetter to Lady J feat. O.A.R., G. Love
-  Updated: 2026-12-07T23:40:08Z
+  Updated: 2026-12-14T00:26:37Z
   Vendor: Dispatch
   Product Type: Music
   Availability: Available
@@ -579,97 +579,97 @@
 ## Collections
 
 - [Apparel](https://dispatchmerch.com/collections/apparel)
-  Updated: 2026-12-06T12:16:43Z
+  Updated: 2026-12-13T12:18:23Z
   Total Products: 37
 - [Accessories](https://dispatchmerch.com/collections/accessories)
-  Updated: 2026-12-06T12:16:43Z
+  Updated: 2026-12-14T12:14:49Z
   Total Products: 52
 - [Hats](https://dispatchmerch.com/collections/hats)
   Updated: 2026-07-08T21:40:16Z
   Total Products: 0
 - [All Music](https://dispatchmerch.com/collections/music)
-  Updated: 2026-12-07T12:15:24Z
+  Updated: 2026-12-14T19:00:56Z
   Total Products: 51
 - [CDs](https://dispatchmerch.com/collections/cds)
-  Updated: 2026-12-05T12:15:44Z
+  Updated: 2026-12-14T19:00:55Z
   Total Products: 10
 - [Featured](https://dispatchmerch.com/collections/featured)
-  Updated: 2026-12-05T12:15:44Z
+  Updated: 2026-12-12T12:20:42Z
   Total Products: 21
 - [Garage ](https://dispatchmerch.com/collections/)
-  Updated: 2026-12-06T12:16:43Z
+  Updated: 2026-12-13T12:18:23Z
   Total Products: 22
 - [Amplifying Democracy Collection](https://dispatchmerch.com/collections/amplifying-democracy-collection)
-  Updated: 2026-12-05T12:15:44Z
+  Updated: 2026-12-14T12:14:49Z
   Total Products: 4
 - [Winter Gear Collection](https://dispatchmerch.com/collections/winter-gear-collection)
   Updated: 2026-12-05T12:15:44Z
   Total Products: 14
 - [The Yellow Jacket Album Collection](https://dispatchmerch.com/collections/yellow-jacket-album-collection)
-  Updated: 2026-12-05T12:15:44Z
+  Updated: 2026-12-12T12:20:42Z
   Total Products: 7
 - [Pre-Order Yellow Jacket](https://dispatchmerch.com/collections/pre-order-yellow-jacket)
-  Updated: 2026-12-05T12:15:44Z
+  Updated: 2026-12-12T12:20:42Z
   Total Products: 5
 - [Tour Essentials](https://dispatchmerch.com/collections/tour-essentials)
   Updated: 2026-12-06T12:16:43Z
   Total Products: 10
 - [Vinyl](https://dispatchmerch.com/collections/vinyl)
-  Updated: 2026-12-07T12:15:24Z
+  Updated: 2026-12-14T19:00:55Z
   Total Products: 32
 - [Summer Tour Collection](https://dispatchmerch.com/collections/summer-tour-collection)
-  Updated: 2026-12-06T12:16:43Z
+  Updated: 2026-12-14T12:14:49Z
   Total Products: 15
 - [All](https://dispatchmerch.com/collections/all)
-  Updated: 2026-12-07T12:15:24Z
+  Updated: 2026-12-14T19:00:56Z
   Total Products: 137
 - [4th of July ](https://dispatchmerch.com/collections/4th-of-july-)
-  Updated: 2026-12-05T12:15:44Z
+  Updated: 2026-12-14T12:14:49Z
   Total Products: 10
 - [UPSELL](https://dispatchmerch.com/collections/upsell)
   Updated: 2026-12-01T15:11:05Z
   Total Products: 4
 - [Black Friday ](https://dispatchmerch.com/collections/black-friday-)
-  Updated: 2026-12-06T12:16:43Z
+  Updated: 2026-12-14T12:14:49Z
   Total Products: 48
 - [$20.25 Tees](https://dispatchmerch.com/collections/20-25-tees)
-  Updated: 2026-12-06T12:16:43Z
+  Updated: 2026-12-09T12:15:46Z
   Total Products: 4
 - [$5 and Below Collection](https://dispatchmerch.com/collections/5-and-below-collection)
-  Updated: 2026-12-06T12:16:43Z
+  Updated: 2026-12-14T12:14:49Z
   Total Products: 9
 - [$10 Collection](https://dispatchmerch.com/collections/10-collection)
-  Updated: 2026-12-06T12:16:43Z
+  Updated: 2026-12-14T12:14:49Z
   Total Products: 13
 - [$15 Collection](https://dispatchmerch.com/collections/15-collection)
-  Updated: 2026-12-06T12:16:43Z
+  Updated: 2026-12-12T12:20:42Z
   Total Products: 12
 - [$25 and Above Collection](https://dispatchmerch.com/collections/25-and-above-collection)
-  Updated: 2026-12-03T12:15:54Z
+  Updated: 2026-12-14T12:14:49Z
   Total Products: 6
 - [SPRING CLEANING ](https://dispatchmerch.com/collections/spring-cleaning-)
-  Updated: 2026-12-06T12:16:43Z
+  Updated: 2026-12-14T19:00:55Z
   Total Products: 43
 - [DISPATCH30](https://dispatchmerch.com/collections/dispatch30)
-  Updated: 2026-12-07T12:15:24Z
+  Updated: 2026-12-14T12:14:49Z
   Total Products: 2
 - [From the Garage](https://dispatchmerch.com/collections/from-the-garage)
   Updated: 2026-11-29T12:16:32Z
   Total Products: 11
 - [VINYL ](https://dispatchmerch.com/collections/vinyl-)
-  Updated: 2026-12-07T12:15:24Z
+  Updated: 2026-12-14T12:14:49Z
   Total Products: 14
 - [90's Pricing ](https://dispatchmerch.com/collections/90s-pricing-)
-  Updated: 2026-12-06T12:16:43Z
+  Updated: 2026-12-14T12:14:49Z
   Total Products: 41
 - [$40 CD/VINYL BUNDLES](https://dispatchmerch.com/collections/cd-vinyl-bundles)
-  Updated: 2026-12-02T22:45:58Z
+  Updated: 2026-12-14T19:00:56Z
   Total Products: 4
 - [Black Friday ](https://dispatchmerch.com/collections/black-friday--1)
-  Updated: 2026-12-06T12:16:43Z
+  Updated: 2026-12-14T12:14:49Z
   Total Products: 94
 - [Weathered Vinyl](https://dispatchmerch.com/collections/weathered-vinyl)
-  Updated: 2026-12-01T15:09:23Z
+  Updated: 2026-12-14T19:00:55Z
   Total Products: 2
 
 ## Store Pages
