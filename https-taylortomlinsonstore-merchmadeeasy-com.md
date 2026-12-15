@@ -83,12 +83,12 @@ your agent can transact everywhere.
 - Timezone: America/Chicago
 - Created At: 2022-08-15T20:35:15Z
 - Contact Email: support@merchmadeeasy.com
-- Updated At: 2026-12-07T01:20:38.222Z
+- Updated At: 2026-12-15T01:31:28.320Z
 
 ## Products
 
 - [Black Have It All Crewneck](https://taylortomlinsonstore.merchmadeeasy.com/products/black-jacket-crewneck-sweatshirt): Black TTOM Productions crewneck. Unisex
-  Updated: 2026-12-01T16:00:09Z
+  Updated: 2026-12-08T21:58:14Z
   Vendor: Taylor Tomlinson Store
   Product Type: Crewneck
   Availability: Available
@@ -112,7 +112,7 @@ your agent can transact everywhere.
     Availability: Not Available
     Price: $40.00 USD
 - [Black Have It All Tour Tee](https://taylortomlinsonstore.merchmadeeasy.com/products/black-have-it-all-tour-tee): Taylor Tomlinson's Official Have It All tour tee with the listed dates on the back. Black Unisex 100% Cotton
-  Updated: 2026-12-01T16:00:10Z
+  Updated: 2026-12-08T21:57:59Z
   Vendor: Taylor Tomlinson Store
   Product Type: T-Shirt
   Availability: Available
@@ -166,7 +166,7 @@ your agent can transact everywhere.
     Image: https://cdn.shopify.com/s/files/1/0593/6172/2421/files/HaveItAll2023Back_ea5b5904-94df-4c22-9906-e87768ce9d9d.png?v=1687384381
     Price: $12.50 USD
 - [Black Jacket Hat](https://taylortomlinsonstore.merchmadeeasy.com/products/black-jacket-hat): 100% cotton twill dad hat in black
-  Updated: 2026-12-01T16:00:11Z
+  Updated: 2026-12-09T03:05:57Z
   Vendor: Taylor Tomlinson Store
   Product Type: Hat
   Availability: Available
@@ -179,8 +179,8 @@ your agent can transact everywhere.
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0593/6172/2421/products/HOTHATFINAL.png?v=1662745884
   Price: $25.00 USD
-- [Black Have It All Sweatpants](https://taylortomlinsonstore.merchmadeeasy.com/products/black-have-it-all-sweatpants): Only available online! 50% cotton / 50% polyester sweatpants in black Size Chart Size Hip (in) Inseam (in) Waist Relaxed (in) Waist Extended (in) S 21 29 13 18 M 22 29 1/2 14 19 L 23 30 15 20 XL 24 30 1/2 16 21 2XL 26 31 18 23
-  Updated: 2026-12-01T16:00:12Z
+- [Black Have It All Sweatpants](https://taylortomlinsonstore.merchmadeeasy.com/products/black-have-it-all-sweatpants): Only available online! 50% cotton / 50% polyester sweatpants in black
+  Updated: 2026-12-09T13:00:56Z
   Vendor: Taylor Tomlinson Store
   Product Type: Sweatpants
   Availability: Available
@@ -221,8 +221,8 @@ your agent can transact everywhere.
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0593/6172/2421/files/TTOMWhiteTumbler.png?v=1693535021
   Price: $15.00 USD
-- [Save Me Tour Tee](https://taylortomlinsonstore.merchmadeeasy.com/products/save-me-tour-tee): 100% combed ringspun cotton t-shirt in black Size Chart Size Body Length (in) Chest Width (in) S 28 19 M 29 20 1/2 L 30 22 XL 31 24 2XL 32 26 3XL 33 28
-  Updated: 2026-12-01T09:27:37Z
+- [Save Me Tour Tee](https://taylortomlinsonstore.merchmadeeasy.com/products/save-me-tour-tee): 100% combed ringspun cotton t-shirt in black
+  Updated: 2026-12-09T12:04:03Z
   Vendor: Taylor Tomlinson Store
   Product Type: T-Shirt
   Availability: Available
@@ -245,8 +245,8 @@ your agent can transact everywhere.
   - [3XL](https://taylortomlinsonstore.merchmadeeasy.com/products/save-me-tour-tee?variant=43997627908149)
     Availability: Available
     Price: $28.00 USD
-- [Doodle Tee](https://taylortomlinsonstore.merchmadeeasy.com/products/doodle-tee): 100% combed ringspun cotton t-shirt in black Size Chart Size Body Length (in) Chest Width (in) S 28 19 M 29 20 1/2 L 30 22 XL 31 24 2XL 32 26 3XL 33 28
-  Updated: 2026-11-30T21:10:36Z
+- [Doodle Tee](https://taylortomlinsonstore.merchmadeeasy.com/products/doodle-tee): 100% combed ringspun cotton t-shirt in black
+  Updated: 2026-12-13T19:55:06Z
   Vendor: Taylor Tomlinson Store
   Product Type: T-Shirt
   Availability: Available
@@ -270,7 +270,7 @@ your agent can transact everywhere.
     Availability: Available
     Price: $28.00 USD
 - [Pop Art Tote](https://taylortomlinsonstore.merchmadeeasy.com/products/pop-art-tote): 100% cotton oversized tote in black
-  Updated: 2026-11-29T22:05:36Z
+  Updated: 2026-12-11T20:26:06Z
   Vendor: Taylor Tomlinson Store
   Product Type: Tote
   Availability: Available
@@ -290,8 +290,8 @@ your agent can transact everywhere.
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0593/6172/2421/files/TTOMStickerPackAssemb.png?v=1727470742
   Price: $10.50 USD
-- [Save Me Crewneck](https://taylortomlinsonstore.merchmadeeasy.com/products/save-me-crewneck): 80% cotton 20% recycled polyester crewneck in black Size Chart Size Body Length (in) Chest Width (in) S 27 1/2 22 1/2 M 28 1/2 23 1/2 L 29 24 3/4 XL 30 1/2 26 2XL 31 1/2 27 1/4 3XL 32 1/2 28 1/4
-  Updated: 2026-11-21T02:37:35Z
+- [Save Me Crewneck](https://taylortomlinsonstore.merchmadeeasy.com/products/save-me-crewneck): 80% cotton 20% recycled polyester crewneck in black
+  Updated: 2026-12-13T19:54:56Z
   Vendor: Taylor Tomlinson Store
   Product Type: Crewneck
   Availability: Available
@@ -314,8 +314,8 @@ your agent can transact everywhere.
   - [3XL](https://taylortomlinsonstore.merchmadeeasy.com/products/save-me-crewneck?variant=44006584713269)
     Availability: Available
     Price: $49.00 USD
-- [Save Me Long Sleeve](https://taylortomlinsonstore.merchmadeeasy.com/products/save-me-long-sleeve): 100% cotton long sleeve t-shirt in black Size Chart Size Body Length (in) Chest Width (in) Sleeve Length (in) S 28 18 33 1/2 M 29 20 35 L 30 22 36 1/2 XL 31 24 38 2XL 32 26 39 1/2 3XL 33 28 39 1/2
-  Updated: 2026-11-30T20:08:56Z
+- [Save Me Long Sleeve](https://taylortomlinsonstore.merchmadeeasy.com/products/save-me-long-sleeve): 100% cotton long sleeve t-shirt in black
+  Updated: 2026-12-09T12:08:04Z
   Vendor: Taylor Tomlinson Store
   Product Type: Long Sleeve
   Availability: Available
@@ -338,8 +338,8 @@ your agent can transact everywhere.
   - [3XL](https://taylortomlinsonstore.merchmadeeasy.com/products/save-me-long-sleeve?variant=44006599229493)
     Availability: Available
     Price: $35.00 USD
-- [Save Me Embroidered Baby Tee](https://taylortomlinsonstore.merchmadeeasy.com/products/save-me-embroidered-baby-tee): 100% cotton micro-rib baby tee in black. Made in Los Angeles. Shrinks 7% in wash and stretches up to 2x its original size. Size Chart Size Body Length (in) Chest Width (in) S 17 7/8 13 1/2 M 18 3/8 14 1/2 L 18 7/8 15 1/2 XL 19 3/8 16 1/2 2XL 19 7/8 17 1/2
-  Updated: 2026-11-30T21:28:27Z
+- [Save Me Embroidered Baby Tee](https://taylortomlinsonstore.merchmadeeasy.com/products/save-me-embroidered-baby-tee): 100% cotton micro-rib baby tee in black. Made in Los Angeles. Shrinks 7% in wash and stretches up to 2x its original size.
+  Updated: 2026-12-12T04:50:26Z
   Vendor: Taylor Tomlinson Store
   Product Type: T-Shirt
   Availability: Available
@@ -363,22 +363,22 @@ your agent can transact everywhere.
 ## Collections
 
 - [Apparel](https://taylortomlinsonstore.merchmadeeasy.com/collections/aparrel)
-  Updated: 2026-12-02T12:15:40Z
+  Updated: 2026-12-14T12:16:11Z
   Total Products: 18
 - [Accessories](https://taylortomlinsonstore.merchmadeeasy.com/collections/accessories)
-  Updated: 2026-12-06T12:17:17Z
+  Updated: 2026-12-12T12:23:49Z
   Total Products: 18
 - [All](https://taylortomlinsonstore.merchmadeeasy.com/collections/all)
-  Updated: 2026-12-06T12:17:17Z
+  Updated: 2026-12-14T12:16:11Z
   Total Products: 21
 - [](https://taylortomlinsonstore.merchmadeeasy.com/collections/)
-  Updated: 2026-12-06T12:17:17Z
+  Updated: 2026-12-14T12:16:11Z
   Total Products: 26
 - [ with It Tour Collection - Up to 75% Off!](https://taylortomlinsonstore.merchmadeeasy.com/collections/-with-it-tour)
   Updated: 2025-10-14T21:40:30Z
   Total Products: 10
 - [Have It All - 2022](https://taylortomlinsonstore.merchmadeeasy.com/collections/the-have-it-all-tour)
-  Updated: 2026-12-01T16:00:13Z
+  Updated: 2026-12-09T12:16:41Z
   Total Products: 9
 - [Candles](https://taylortomlinsonstore.merchmadeeasy.com/collections/candles): Taylor Tomlinson Candles. Changed My Whole Life Candle and Nostalgically Horny Boxed Candle.
   Updated: 2026-04-14T21:02:51Z
@@ -390,16 +390,16 @@ your agent can transact everywhere.
   Updated: 2026-12-06T12:17:17Z
   Total Products: 7
 - [Have It All](https://taylortomlinsonstore.merchmadeeasy.com/collections/have-it-all)
-  Updated: 2026-12-06T12:17:17Z
+  Updated: 2026-12-09T12:16:41Z
   Total Products: 13
 - [Vintage Collection](https://taylortomlinsonstore.merchmadeeasy.com/collections/vintage-collection)
   Updated: 2026-06-02T04:49:09Z
   Total Products: 1
 - [Save Me Tour](https://taylortomlinsonstore.merchmadeeasy.com/collections/save-me-tour)
-  Updated: 2026-12-02T12:15:40Z
+  Updated: 2026-12-14T12:16:11Z
   Total Products: 10
 - [EasyGift All Products](https://taylortomlinsonstore.merchmadeeasy.com/collections/easygift-all-products): EasyGift all products collection
-  Updated: 2026-12-06T12:17:17Z
+  Updated: 2026-12-14T12:16:11Z
   Total Products: 37
 - [Hats](https://taylortomlinsonstore.merchmadeeasy.com/collections/hats)
   Updated: 2026-12-01T16:00:13Z
@@ -411,13 +411,13 @@ your agent can transact everywhere.
   Updated: 2026-04-14T21:02:51Z
   Total Products: 0
 - [$30](https://taylortomlinsonstore.merchmadeeasy.com/collections/30)
-  Updated: 2026-12-01T16:00:56Z
+  Updated: 2026-12-14T12:16:11Z
   Total Products: 7
 - [Best Sellers](https://taylortomlinsonstore.merchmadeeasy.com/collections/best-sellers)
-  Updated: 2026-12-06T12:17:17Z
+  Updated: 2026-12-14T12:16:11Z
   Total Products: 37
 - [New Arrivals](https://taylortomlinsonstore.merchmadeeasy.com/collections/new-arrivals)
-  Updated: 2026-12-06T12:17:17Z
+  Updated: 2026-12-14T12:16:11Z
   Total Products: 37
 - [$10 Tees & $30 Crewnecks](https://taylortomlinsonstore.merchmadeeasy.com/collections/10-tees-30-crewnecks)
   Updated: 2026-12-01T16:00:11Z
