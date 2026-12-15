@@ -6,7 +6,7 @@
 - Timezone: Europe/Oslo
 - Created At: 2025-05-29T11:01:59Z
 - Contact Email: gloriousnorway@gmail.com
-- Updated At: 2026-12-07T01:07:58.426Z
+- Updated At: 2026-12-15T01:05:53.266Z
 
 ## Products
 
@@ -686,7 +686,7 @@ mermaid wedding dress
 ## Policies
 
 - [Privacy Policy](https://bridedresses4you.com/policies/privacy-policy)
-  Updated: 2026-10-30T17:24:19Z
+  Updated: 2026-12-09T04:13:59Z
 - [Refund Policy](https://bridedresses4you.com/policies/refund-policy)
   Updated: 2025-06-14T13:16:43Z
 - [Terms of Service](https://bridedresses4you.com/policies/terms-of-service)
