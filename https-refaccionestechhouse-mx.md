@@ -6,264 +6,257 @@
 - Timezone: America/Mexico_City
 - Created At: 2023-12-28T19:46:20Z
 - Contact Email: tienda@techhouse.com.mx
-- Updated At: 2026-12-07T01:10:32.370Z
+- Updated At: 2026-12-15T01:08:04.186Z
 
 Refacciones Tech House es una tienda en línea mexicana especializada en refacciones y herramientas para la reparación de celulares, tablets, laptops y smartwatches: pantallas (OLED, AMOLED, Incell, LCD), baterías, centros de carga, bandejas porta SIM, tapas, cámaras, flexores y equipo de taller. Piezas compatibles y originales, seleccionables por modelo exacto, con envío a todo México y precios de mayoreo para talleres y técnicos. Marcas: Apple, Samsung, Xiaomi, Motorola, Huawei, Honor, Oppo, Realme, Vivo y más; equipo profesional Forward, Relife, Sunshine y TBK.
 
 ## Products
 
 - [Kit de Tintas para Sublimación FW-IC01](https://refaccionestechhouse.mx/products/kit-de-tintas-para-sublimacion-fw-ic01): Kit de Tintas para Sublimación FW-IC01. Para micas de hidrogel y sublimación. Envío a todo México y precio de mayoreo para talleres. Compra en Tech House.
-  Updated: 2026-11-20T22:01:57Z
+  Updated: 2026-12-10T23:16:41Z
   Vendor: Forward
   Product Type: Equipo de sublimación
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0561/8086/7134/files/FORWARD-Dye-Sublimation-Ink-Productcopia.png?v=1720212811
-  Price: 1680,00 $ MXN
+  Price: 1765,00 $ MXN
 - [Batería compatible con iPhone 6 A1549, A1586, A1589 | Tech House](https://refaccionestechhouse.mx/products/bateria-para-iphone-6-a1549-a1586-a1589): Batería compatible con iPhone 6 A1549, A1586, A1589: recupera la autonomía del equipo.
-  Updated: 2026-12-05T06:03:17Z
+  Updated: 2026-12-10T03:29:41Z
   Vendor: Refacciones Tech House
   Product Type: Batería
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0561/8086/7134/files/NP0111D002.png?v=1746548267
-  Price: 244,00 $ MXN
-- [Batería compatible con iPhone 6 Plus A1522, A1524, A1593](https://refaccionestechhouse.mx/products/bateria-para-iphone-6-plus-a1522-a1524-a1593): Batería para iPhone 6 Plus. Capacidad real y protección contra sobrecarga. Envío a todo México y precio de mayoreo para talleres. Compra en Tech House.
-  Updated: 2026-11-22T05:14:23Z
+  Price: 229,00 $ MXN
+- [Batería iPhone 6 Plus A1522, A1524, A1593 | Compatible](https://refaccionestechhouse.mx/products/bateria-para-iphone-6-plus-a1522-a1524-a1593): Batería compatible con iPhone 6 Plus A1522, A1524, A1593 para recuperar la autonomía del equipo. Precio de mayoreo para talleres y envío a todo México.
+  Updated: 2026-12-14T03:42:32Z
   Vendor: Refacciones Tech House
   Product Type: Batería
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0561/8086/7134/files/NP0111D004.webp?v=1761779265
-  Price: 139,00 $ MXN
-- [Batería compatible con iPhone 6S Plus | Refacción Compatible](https://refaccionestechhouse.mx/products/bateria-iphone-6s-plus-a1634-a1687-a1699): Batería compatible con iPhone 6S Plus: recupera la autonomía del equipo. Refacción de reemplazo compatible, calidad garantizada para talleres y técnicos.
-  Updated: 2026-12-06T04:06:55Z
+  Price: 159,00 $ MXN
+- [Batería iPhone 6S Plus | Compatible, lista para instalar](https://refaccionestechhouse.mx/products/bateria-iphone-6s-plus-a1634-a1687-a1699): Batería compatible con iPhone 6S Plus para recuperar la autonomía del equipo. Precio de mayoreo para talleres y envío a todo México.
+  Updated: 2026-12-11T04:47:43Z
   Vendor: Refacciones Tech House
   Product Type: Batería
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0561/8086/7134/files/NP0114D003.png?v=1746548264
-  Price: 300,77 $ MXN
-- [Batería compatible con iPhone 8 Plus A1864, A1897, A1898](https://refaccionestechhouse.mx/products/bateria-para-iphone-8-plus-a1864-a1897-a1898): Batería para iPhone 8 Plus Modelo de batería: 616-00367 / 616-00364 Modelo compatible: A1864, A1897, A1898 Recomendaciones: Antes de instalar la batería en el teléfono te sugerimos hacer pruebas. Manipule la pieza con precaución, utilice guantes antiestáticos o de nitrilo. Para hacer válida la garantía es importante no retirar sellos o etiquetas y que el producto no tenga rastros de adhesivos y conserve el empaque. Te sugerimos que tanto las pruebas como la instalación sean realizadas por un especialista. Garantía: La garantía tiene 7 días de vigencia, para hacerla válida es indispensable que el producto no presente rastro de adhesivos, humedad y tampoco esté dañado.
-  Updated: 2026-12-06T06:03:25Z
+  Price: 168,00 $ MXN
+- [Batería compatible con iPhone 8 Plus A1864, A1897, A1898](https://refaccionestechhouse.mx/products/bateria-para-iphone-8-plus-a1864-a1897-a1898): Batería compatible con iPhone 8 Plus A1864, A1897, A1898. Envío a todo México y precio de mayoreo para talleres. Compra en Tech House.
+  Updated: 2026-12-12T20:15:48Z
   Vendor: Refacciones Tech House
   Product Type: Batería
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0561/8086/7134/files/NP0120D002.png?v=1746548260
-  Price: 339,94 $ MXN
-- [Batería Deji compatible con iPhone SE3 2022](https://refaccionestechhouse.mx/products/bateria-deji-para-iphone-se3-2022-capacidad-extendida): Batería para iPhone SE (2022). Capacidad real y protección contra sobrecarga. Envío a todo México y precio de mayoreo para talleres. Compra en Tech House.
-  Updated: 2026-11-20T21:17:50Z
+  Price: 180,00 $ MXN
+- [Batería DEJI compatible con iPhone 7G – Capacidad Original](https://refaccionestechhouse.mx/products/bateria-deji-para-iphone-7-a1660-a1778-a1779): Batería para iPhone 7. Capacidad real y protección contra sobrecarga. Envío a todo México y precio de mayoreo para talleres. Compra en Tech House.
+  Updated: 2026-12-10T03:29:45Z
+  Vendor: Refacciones Tech House
+  Product Type: Batería
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0561/8086/7134/files/DEJI-COBAT-IPH7-1.jpg?v=1775578715
+  Price: 159,00 $ MXN
+- [Batería Deji iPhone SE3 2022 | Compatible](https://refaccionestechhouse.mx/products/bateria-deji-para-iphone-se3-2022-capacidad-extendida): Batería Deji compatible con iPhone SE3 2022 para recuperar la autonomía del equipo. Precio de mayoreo para talleres y envío a todo México.
+  Updated: 2026-12-14T03:38:20Z
   Vendor: Refacciones Tech House
   Product Type: Batería
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0561/8086/7134/files/Photoroom_20240413_144529.png?v=1746548256
-  Price: 385,00 $ MXN
-- [Batería Huawei Nova 3 | Repuesto DEJI HB386589ECW](https://refaccionestechhouse.mx/products/bateria-compatible-huawei-nova-3-deji-hb386589ecw): Reemplaza la batería de tu Huawei Nova 3 con la refacción DEJI HB386589ECW de 3750 mAh y 3.82 V. Recupera la autonomía original de tu equipo.
-  Updated: 2026-11-22T05:17:57Z
+  Price: 400,00 $ MXN
+- [Batería Huawei Nova 3 | Compatible](https://refaccionestechhouse.mx/products/bateria-compatible-huawei-nova-3-deji-hb386589ecw): Batería compatible con Huawei Nova 3 para recuperar la autonomía del equipo. Precio de mayoreo para talleres y envío a todo México.
+  Updated: 2026-12-14T03:46:36Z
   Vendor: Refacciones Tech House
   Product Type: Batería
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0561/8086/7134/files/DEJI-HB386589ECW.png?v=1746548250
-  Price: 473,00 $ MXN
-- [Batería Honor 9A | Repuesto Deji HB526489EFW 5000mAh](https://refaccionestechhouse.mx/products/bateria-deji-compatible-honor-9a-deji-hb526489efw): Cambia la batería de tu Honor 9A con la refacción Deji HB526489EFW de 5000 mAh y 3.85 V. Recupera la energía constante de tu equipo.
-  Updated: 2026-11-22T05:17:30Z
+  Price: 156,00 $ MXN
+- [Batería Deji Honor 9A | Compatible](https://refaccionestechhouse.mx/products/bateria-deji-compatible-honor-9a-deji-hb526489efw): Batería Deji compatible con Honor 9A para recuperar la autonomía del equipo. Precio de mayoreo para talleres y envío a todo México.
+  Updated: 2026-12-14T03:42:20Z
   Vendor: Refacciones Tech House
   Product Type: Batería
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0561/8086/7134/files/DEJI-HB526489EFW.png?v=1746548250
-  Price: 168,00 $ MXN
-- [Batería sin Flexor iPhone 11](https://refaccionestechhouse.mx/products/bateria-sin-flexor-iphone-11-tech-house-3110-mah): Celda de batería sin flexor para iPhone 11 de Tech House. Capacidad de 3110 mAh. Ideal para técnicos que trasplantan el BMS original para eliminar mensajes de pieza desconocida.
-  Updated: 2026-12-06T04:06:51Z
+  Price: 170,00 $ MXN
+- [Batería Tech House sin Flexor iPhone 11 | Compatible](https://refaccionestechhouse.mx/products/bateria-sin-flexor-iphone-11-tech-house-3110-mah): Batería Tech House sin Flexor compatible con iPhone 11 para recuperar la autonomía del equipo. Precio de mayoreo para talleres y envío a todo México.
+  Updated: 2026-12-13T22:59:10Z
   Vendor: Refacciones Tech House
   Product Type: Batería
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0561/8086/7134/files/TH-11-SFLEX.jpg?v=1746548240
-  Price: 166,00 $ MXN
+  Price: 184,00 $ MXN
 - [Batería compatible con iPhone 11 Pro](https://refaccionestechhouse.mx/products/bateria-para-iphone-11-pro): Batería para iPhone 11 Pro. Capacidad real y protección contra sobrecarga. Envío a todo México y precio de mayoreo para talleres. Compra en Tech House.
-  Updated: 2026-12-06T18:14:45Z
+  Updated: 2026-12-12T22:15:47Z
   Vendor: Refacciones Tech House
   Product Type: Batería
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0561/8086/7134/files/NP0125D002.png?v=1746548238
-  Price: 535,43 $ MXN
+  Price: 249,00 $ MXN
 - [Batería iPhone 11 Pro compatible | Tech House](https://refaccionestechhouse.mx/products/bateria-tech-house-para-iphone-11-pro): Batería para iPhone 11 Pro marca Tech House. Capacidad real y protección contra sobrecarga. Envío a todo México y precio de mayoreo para talleres.
-  Updated: 2026-12-05T06:02:31Z
+  Updated: 2026-12-15T00:33:05Z
   Vendor: Refacciones Tech House
   Product Type: Batería
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0561/8086/7134/files/TH-IPH11PRO-3046-1.jpg?v=1777565776
   Price: 295,00 $ MXN
 - [Batería Tech House compatible con iPhone 11 Pro](https://refaccionestechhouse.mx/products/bateria-autoprogramable-tech-house-para-iphone-11-pro): Batería para iPhone 11 Pro. Capacidad real y protección contra sobrecarga. Envío a todo México y precio de mayoreo para talleres. Compra en Tech House.
-  Updated: 2026-12-06T04:06:55Z
+  Updated: 2026-12-11T20:16:49Z
   Vendor: Refacciones Tech House
   Product Type: Batería
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0561/8086/7134/files/TH-IPH11PRO-CRACK.jpg?v=1746548237
-  Price: 407,00 $ MXN
-- [Batería Tech House compatible con iPhone 11 Pro Max](https://refaccionestechhouse.mx/products/bateria-tech-house-para-iphone-11-pro-max): Batería para iPhone 11 Pro Max. Capacidad real y protección contra sobrecarga. Envío a todo México y precio de mayoreo para talleres. Compra en Tech House.
-  Updated: 2026-12-06T18:14:35Z
+  Price: 256,00 $ MXN
+- [Batería Tech House iPhone 11 Pro Max | Compatible](https://refaccionestechhouse.mx/products/bateria-tech-house-para-iphone-11-pro-max): Batería Tech House compatible con iPhone 11 Pro Max para recuperar la autonomía del equipo. Precio de mayoreo para talleres y envío a todo México.
+  Updated: 2026-12-14T03:46:04Z
   Vendor: Refacciones Tech House
   Product Type: Batería
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0561/8086/7134/files/TH-IPH11PM-3969.jpg?v=1746548235
-  Price: 311,00 $ MXN
-- [Batería Tech House compatible con iPhone 11 Pro Max | Tech House](https://refaccionestechhouse.mx/products/bateria-compatible-iphone-11-pro-max-tech-house): Una batería degradada reduce drásticamente la autonomía de un smartphone, provoca apagados inesperados y disminuye el rendimiento general del sistema. Devuelve la máxima duración de carga al iPhone 11 Pro Max con esta refacción de alta calidad de la marca Tech House, diseñada para restaurar los ciclos de vida y la estabilidad energética original del dispositivo. Características y Beneficios Capacidad total de fábrica: Con 3969 mAh, ofrece la densidad de energía exacta requerida para soportar jornadas intensas de uso sin necesidad de recargas constantes. Componentes de seguridad avanzados: Desarrollada por Tech House con circuitos de protección contra sobrecargas, sobrecalentamientos y cortocircuitos, garantizando una instalación segura y un uso confiable. Ajuste y flexores de precisión: Diseñada con las dimensiones idénticas a la pieza original para encajar perfectamente en el chasis interno, evitando presiones peligrosas sobre la lógica o la pantalla. Especificaciones Técnicas Marca: Tech House Capacidad: 3969 mAh Tipo de celda: Polímero de iones de litio (Li-ion) Componente: Batería interna de repuesto Modelos compatibles: A2218, A2161, A2220 ¿Buscas refacciones confiables para mantener la reputación de tu servicio técnico en lo más alto? Contáctanos hoy mismo y accede a precios preferenciales en nuestro catálogo.
-  Updated: 2026-12-06T06:04:09Z
+  Price: 289,00 $ MXN
+- [Batería Tech House compatible con iPhone 11 Pro Max | Tech House](https://refaccionestechhouse.mx/products/bateria-compatible-iphone-11-pro-max-tech-house): Restaura la autonomía de tu iPhone 11 Pro Max con esta batería Tech House de 3969 mAh.
+  Updated: 2026-12-11T04:40:06Z
   Vendor: Refacciones Tech House
   Product Type: Batería
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0561/8086/7134/files/TH-IPH11PM-CRACK.jpg?v=1746548234
-  Price: 421,00 $ MXN
-- [Batería para iPhone 12 mini | Reemplazo](https://refaccionestechhouse.mx/products/bateria-para-iphone-12-mini): Batería de reemplazo para iPhone 12 mini: recupera la autonomía original de tu equipo. Refacción de alta calidad para talleres y técnicos.
-  Updated: 2026-12-05T02:46:13Z
-  Vendor: Refacciones Tech House
-  Product Type: Batería
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0561/8086/7134/files/NP0129D002.png?v=1746548233
-  Price: 242,00 $ MXN
-- [Batería para iPhone 12 Mini](https://refaccionestechhouse.mx/products/bateria-iphone-12-mini-tech-house-2227mah): Sustituye la batería de tu iPhone 12 Mini con el repuesto profesional Tech House. 2227 mAh de capacidad real, seguridad certificada y compatibilidad total. ¡Compra ahora!
-  Updated: 2026-12-06T04:06:56Z
+  Price: 289,00 $ MXN
+- [Batería iPhone 12 mini Crack | Compatible, lista para instalar](https://refaccionestechhouse.mx/products/bateria-iphone-12-mini-tech-house-2227mah): Batería Crack compatible con iPhone 12 mini para recuperar la autonomía del equipo. Precio de mayoreo para talleres y envío a todo México.
+  Updated: 2026-12-11T05:26:45Z
   Vendor: Refacciones Tech House
   Product Type: Batería
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0561/8086/7134/files/TH-IPH12MINI-CRACK-1.jpg?v=1777576304
-  Price: 339,00 $ MXN
+  Price: 219,00 $ MXN
 - [Cristal de Cámara Trasera compatible con Samsung A71](https://refaccionestechhouse.mx/products/cristal-de-camara-trasera-para-samsung-a71): Cristal de cámara trasera para Samsung Galaxy A71. Repara el lente sin cambiar la cámara. Envío a todo México y precio de mayoreo para talleres.
-  Updated: 2026-11-20T21:17:56Z
+  Updated: 2026-12-10T03:29:51Z
   Vendor: Refacciones Tech House
   Product Type: Cristal de cámara
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0561/8086/7134/files/Photoroom_20240502_175122_a3fe2550-d88a-4230-9f1a-7780c7d62395.png?v=1746548230
-  Price: 49,00 $ MXN
-- [Pantalla/Display compatible con Xiaomi Mi 11 5G](https://refaccionestechhouse.mx/products/pantalla-compatible-con-xiaomi-mi-11-5g): Pantalla para Xiaomi Mi 11. Imagen y táctil listos para instalar. Envío a todo México y precio de mayoreo para talleres. Compra en Tech House.
-  Updated: 2026-11-20T22:01:46Z
+  Price: 69,00 $ MXN
+- [Pantalla Xiaomi Mi 11 5G | Display compatible](https://refaccionestechhouse.mx/products/pantalla-compatible-con-xiaomi-mi-11-5g): Pantalla compatible con Xiaomi Mi 11 5G: imagen y táctil listos para instalar. Precio de mayoreo para talleres y envío a todo México.
+  Updated: 2026-12-14T03:40:22Z
   Vendor: Refacciones Tech House
   Product Type: Pantalla
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0561/8086/7134/files/D_954040-MLM71330690344_082023-B_3e43f972-b6b8-49fe-b232-0221397432d6.jpg?v=1746548229
-  Price: 4080,00 $ MXN
-- [Pantalla/Display compatible con Xiaomi Mi Redmi 5](https://refaccionestechhouse.mx/products/pantalla-compatible-con-xiaomi-mi-redmi-5): Pantalla para Redmi 5. Imagen y táctil listos para instalar. Envío a todo México y precio de mayoreo para talleres. Compra en Tech House.
-  Updated: 2026-11-22T05:14:53Z
+  Price: 4330,00 $ MXN
+- [Pantalla Xiaomi Mi Redmi 5 | Display compatible](https://refaccionestechhouse.mx/products/pantalla-compatible-con-xiaomi-mi-redmi-5): Pantalla compatible con Xiaomi Mi Redmi 5: imagen y táctil listos para instalar. Precio de mayoreo para talleres y envío a todo México.
+  Updated: 2026-12-14T03:39:02Z
   Vendor: Refacciones Tech House
   Product Type: Pantalla
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0561/8086/7134/files/D_914638-MLM75345247039_032024-B.jpg?v=1746548227
-  Price: 662,00 $ MXN
-- [Pantalla/Display compatible con ZTE Blade A7S 2020](https://refaccionestechhouse.mx/products/pantalla-compatible-con-zte-blade-a7s-2020): Pantalla para ZTE Blade A7s. Imagen y táctil listos para instalar. Envío a todo México y precio de mayoreo para talleres. Compra en Tech House.
-  Updated: 2026-11-22T05:14:35Z
+  Price: 620,00 $ MXN
+- [Pantalla ZTE Blade A7S 2020 | Display compatible](https://refaccionestechhouse.mx/products/pantalla-compatible-con-zte-blade-a7s-2020): Pantalla compatible con ZTE Blade A7S 2020: imagen y táctil listos para instalar. Precio de mayoreo para talleres y envío a todo México.
+  Updated: 2026-12-13T03:24:43Z
   Vendor: Refacciones Tech House
   Product Type: Pantalla
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0561/8086/7134/files/D_902150-MLM75197372232_032024-B.jpg?v=1746548227
-  Price: 600,00 $ MXN
+  Price: 879,00 $ MXN
 - [Adhesivo compatible con Batería de iPhone X](https://refaccionestechhouse.mx/products/adhesivo-para-bateria-de-iphone-x-a1865): Adhesivo compatible con Batería de iPhone X. Refacción para tu equipo. Envío a todo México y precio de mayoreo para talleres. Compra en Tech House.
-  Updated: 2026-12-06T04:06:57Z
+  Updated: 2026-12-10T03:29:53Z
   Vendor: Refacciones Tech House
   Product Type: Adhesivo
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0561/8086/7134/files/D_671069-MLM74399396306_022024-B.jpg?v=1746548226
-  Price: 148,00 $ MXN
-- [Pantalla/Display compatible con LG K40S](https://refaccionestechhouse.mx/products/pantalla-compatible-con-lg-k40s-lmx430emw): Pantalla para LG K40s. Imagen y táctil listos para instalar. Envío a todo México y precio de mayoreo para talleres. Compra en Tech House.
-  Updated: 2026-11-22T05:14:47Z
+  Price: 33,00 $ MXN
+- [Pantalla LG K40S | Display compatible](https://refaccionestechhouse.mx/products/pantalla-compatible-con-lg-k40s-lmx430emw): Pantalla compatible con LG K40S: imagen y táctil listos para instalar. Precio de mayoreo para talleres y envío a todo México.
+  Updated: 2026-12-14T03:42:29Z
   Vendor: Refacciones Tech House
   Product Type: Pantalla
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0561/8086/7134/files/D_696116-MLM71137386648_082023-B_f2d3717f-6306-4023-8368-b35e538e043f.jpg?v=1746548224
-  Price: 673,00 $ MXN
-- [Pantalla/Display para Samsung Galaxy A10 Dual SIM](https://refaccionestechhouse.mx/products/pantalla-compatible-samsung-galaxy-a10-dual-sim): Pantalla para Samsung Galaxy A10. Imagen y táctil listos para instalar. Envío a todo México y precio de mayoreo para talleres. Compra en Tech House.
-  Updated: 2026-12-06T04:07:12Z
+  Price: 631,00 $ MXN
+- [Pantalla Samsung Galaxy A10 Dual SIM | Display compatible](https://refaccionestechhouse.mx/products/pantalla-compatible-samsung-galaxy-a10-dual-sim): Pantalla compatible con Samsung Galaxy A10 Dual SIM: imagen y táctil listos para instalar. Precio de mayoreo para talleres y envío a todo México.
+  Updated: 2026-12-14T03:43:08Z
   Vendor: Refacciones Tech House
   Product Type: Pantalla
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0561/8086/7134/files/NP0702F856.jpg?v=1782249478
-  - [Incell FHD+](https://refaccionestechhouse.mx/products/pantalla-compatible-samsung-galaxy-a10-dual-sim?variant=42943405293630)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0561/8086/7134/files/NP0702F856.jpg?v=1782249478
-    Price: 399,00 $ MXN
-  - [HD con Marco](https://refaccionestechhouse.mx/products/pantalla-compatible-samsung-galaxy-a10-dual-sim?variant=42943405326398)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0561/8086/7134/files/NZ0701F804.jpg?v=1782249487
-    Price: 700,00 $ MXN
-- [Pantalla/Display compatible con ZTE Blade V9 Vita Premium](https://refaccionestechhouse.mx/products/pantalla-compatible-con-zte-blade-v9-vita-v0920-premium): Pantalla para ZTE Blade V9 Vita. Imagen y táctil listos para instalar. Envío a todo México y precio de mayoreo para talleres. Compra en Tech House.
-  Updated: 2026-11-22T05:15:02Z
+  Price: 249,00 $ MXN
+- [Pantalla ZTE Blade V9 Vita Premium | Display compatible](https://refaccionestechhouse.mx/products/pantalla-compatible-con-zte-blade-v9-vita-v0920-premium): Pantalla compatible con ZTE Blade V9 Vita Premium: imagen y táctil listos para instalar. Precio de mayoreo para talleres y envío a todo México.
+  Updated: 2026-12-14T03:34:53Z
   Vendor: Refacciones Tech House
   Product Type: Pantalla
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0561/8086/7134/files/D_673402-MLM71172819487_082023-B.jpg?v=1746548222
-  Price: 525,00 $ MXN
+  Price: 491,00 $ MXN
 - [Pantalla/Display compatible con Honor X6](https://refaccionestechhouse.mx/products/pantalla-compatible-con-honor-x6-vne-lx1): Pantalla para Honor X6. Imagen y táctil listos para instalar. Envío a todo México y precio de mayoreo para talleres. Compra en Tech House.
-  Updated: 2026-12-05T02:46:54Z
+  Updated: 2026-12-08T00:31:45Z
   Vendor: Refacciones Tech House
   Product Type: Pantalla
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0561/8086/7134/files/D_966829-MLM75231402192_032024-B.jpg?v=1746548220
-  Price: 435,00 $ MXN
+  Price: 455,00 $ MXN
 - [Pantalla/Display compatible con Xiaomi Mi 11 Ultra M2102K1G](https://refaccionestechhouse.mx/products/pantalla-compatible-con-xiaomi-mi-11-ultra-m2102k1g): Pantalla para Xiaomi Mi 11 Ultra. Imagen y táctil listos para instalar. Envío a todo México y precio de mayoreo para talleres. Compra en Tech House.
-  Updated: 2026-12-06T18:14:45Z
+  Updated: 2026-12-08T00:31:46Z
   Vendor: Refacciones Tech House
   Product Type: Pantalla
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0561/8086/7134/files/D_706368-MLM71121395571_082023-B.jpg?v=1746548220
-  Price: 4000,00 $ MXN
-- [Pantalla/Display compatible con Huawei P40 Lite JNY-L21A](https://refaccionestechhouse.mx/products/pantalla-compatible-con-huawei-p40-lite-jny-l21a): Pantalla para Huawei P40 Lite y Huawei Nova 7i. Imagen y táctil listos para instalar. Envío a todo México y precio de mayoreo para talleres.
-  Updated: 2026-12-01T19:26:13Z
+  Price: 4245,00 $ MXN
+- [Pantalla Huawei P40 Lite JNY-L21A | Display compatible](https://refaccionestechhouse.mx/products/pantalla-compatible-con-huawei-p40-lite-jny-l21a): Pantalla compatible con Huawei P40 Lite JNY-L21A: imagen y táctil listos para instalar. Precio de mayoreo para talleres y envío a todo México.
+  Updated: 2026-12-14T03:43:44Z
   Vendor: Refacciones Tech House
   Product Type: Pantalla
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0561/8086/7134/files/D_774932-MLM75381345027_032024-B.jpg?v=1746548219
   - [Incell HD](https://refaccionestechhouse.mx/products/pantalla-compatible-con-huawei-p40-lite-jny-l21a?variant=68248629018686)
     Availability: Available
-    Price: 435,00 $ MXN
+    Price: 508,00 $ MXN
   - [Incell FHD+](https://refaccionestechhouse.mx/products/pantalla-compatible-con-huawei-p40-lite-jny-l21a?variant=68248629051454)
     Availability: Available
-    Price: 725,00 $ MXN
+    Price: 650,00 $ MXN
 - [Adhesivo compatible con Batería de iPhone XR Premium](https://refaccionestechhouse.mx/products/adhesivo-para-bateria-de-iphone-xr-a2105-premium): Adhesivo compatible con Batería de iPhone XR Premium. Refacción para tu equipo. Envío a todo México y precio de mayoreo para talleres. Compra en Tech House.
-  Updated: 2026-11-25T05:33:22Z
+  Updated: 2026-12-10T03:30:26Z
   Vendor: Refacciones Tech House
   Product Type: Adhesivo
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0561/8086/7134/files/D_706069-MLM54869921827_042023-B_ca628dc3-6d35-4758-b336-a64eacb97f12.jpg?v=1746548218
-  Price: 189,00 $ MXN
-- [Pantalla/Display compatible con Honor 50 Lite](https://refaccionestechhouse.mx/products/pantalla-compatible-con-huawei-honor-50-lite-ntn-l22): Pantalla para Honor 50 Lite. Imagen y táctil listos para instalar. Envío a todo México y precio de mayoreo para talleres. Compra en Tech House.
-  Updated: 2026-12-01T19:53:27Z
+  Price: 33,00 $ MXN
+- [Pantalla Honor 50 Lite | Display compatible](https://refaccionestechhouse.mx/products/pantalla-compatible-con-huawei-honor-50-lite-ntn-l22): Pantalla compatible con Honor 50 Lite: imagen y táctil listos para instalar. Precio de mayoreo para talleres y envío a todo México.
+  Updated: 2026-12-14T03:45:57Z
   Vendor: Refacciones Tech House
   Product Type: Pantalla
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0561/8086/7134/files/D_704405-MLM75381335567_032024-B.jpg?v=1746548218
-  Price: 790,00 $ MXN
-- [Pantalla/Display Compatible con Moto G8 Play | Repuesto LCD XT2015](https://refaccionestechhouse.mx/products/pantalla-compatible-moto-g8-play-lcd-xt2015): Pantalla LCD para Moto G8 Play. Imagen y táctil listos para instalar. Envío a todo México y precio de mayoreo para talleres. Compra en Tech House.
-  Updated: 2026-11-22T05:14:11Z
+  Price: 835,00 $ MXN
+- [Display Moto G8 Play LCD XT2015 | Pantalla táctil](https://refaccionestechhouse.mx/products/pantalla-compatible-moto-g8-play-lcd-xt2015): Pantalla LCD compatible con Motorola Moto G8 Play (XT2015): imagen y táctil listos para instalar. Precio de mayoreo y envío a todo México.
+  Updated: 2026-12-11T04:47:52Z
   Vendor: Refacciones Tech House
   Product Type: Pantalla
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0561/8086/7134/files/D_943865-MLM71088768494_082023-B_5accf5c4-de04-4bd7-91d0-5ec1644ddb60.jpg?v=1746548217
-  Price: 488,00 $ MXN
-- [Pantalla/Display compatible con Huawei Y6P ART-l27](https://refaccionestechhouse.mx/products/pantalla-compatible-con-huawei-y6p-art-l27): Pantalla para Huawei Y6p. Imagen y táctil listos para instalar. Envío a todo México y precio de mayoreo para talleres. Compra en Tech House.
-  Updated: 2026-12-01T19:53:29Z
+  Price: 714,00 $ MXN
+- [Pantalla Huawei Y6P ART-L27 | Display compatible](https://refaccionestechhouse.mx/products/pantalla-compatible-con-huawei-y6p-art-l27): Pantalla compatible con Huawei Y6P ART-L27: imagen y táctil listos para instalar. Precio de mayoreo para talleres y envío a todo México.
+  Updated: 2026-12-13T03:24:33Z
   Vendor: Refacciones Tech House
   Product Type: Pantalla
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0561/8086/7134/files/D_762705-MLM71136222960_082023-B.jpg?v=1746548216
-  Price: 418,00 $ MXN
-- [Pantalla/Display Compatible Con Xiaomi Redmi Note 9 5g M2007j22c](https://refaccionestechhouse.mx/products/pantalla-compatible-con-xiaomi-redmi-note-9-5g-m2007j22c): Pantalla para Redmi Note 9 5G. Imagen y táctil listos para instalar. Envío a todo México y precio de mayoreo para talleres. Compra en Tech House.
-  Updated: 2026-11-22T05:15:01Z
+  Price: 612,00 $ MXN
+- [Pantalla Xiaomi Redmi Note 9 5G M2007J22C | Display compatible](https://refaccionestechhouse.mx/products/pantalla-compatible-con-xiaomi-redmi-note-9-5g-m2007j22c): Pantalla compatible con Xiaomi Redmi Note 9 5G M2007J22C: imagen y táctil listos para instalar. Precio de mayoreo para talleres y envío a todo México.
+  Updated: 2026-12-13T03:25:25Z
   Vendor: Refacciones Tech House
   Product Type: Pantalla
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0561/8086/7134/files/D_675739-MLM75097477082_032024-B.jpg?v=1746548216
   Price: 532,00 $ MXN
 - [Pantalla/Display para Samsung Galaxy J6](https://refaccionestechhouse.mx/products/pantalla-compatible-samsung-galaxy-j6): Pantalla para Samsung Galaxy J6. Imagen y táctil listos para instalar. Envío a todo México y precio de mayoreo para talleres. Compra en Tech House.
-  Updated: 2026-11-22T05:16:26Z
+  Updated: 2026-12-10T03:29:56Z
   Vendor: Refacciones Tech House
   Product Type: Pantalla
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0561/8086/7134/files/D_769372-MLM75097486524_032024-B.jpg?v=1746548214
-  Price: 998,00 $ MXN
-- [Pantalla/Display Compatible Con LG K22 Para Lmk200z](https://refaccionestechhouse.mx/products/pantalla-compatible-con-lg-k22-para-lmk200z): Pantalla para LG K22. Imagen y táctil listos para instalar. Envío a todo México y precio de mayoreo para talleres. Compra en Tech House.
-  Updated: 2026-11-22T05:15:59Z
+  Price: 948,00 $ MXN
+- [Pantalla LG K22 para LMK200Z | Display compatible](https://refaccionestechhouse.mx/products/pantalla-compatible-con-lg-k22-para-lmk200z): Pantalla compatible con LG K22 para LMK200Z: imagen y táctil listos para instalar. Precio de mayoreo para talleres y envío a todo México.
+  Updated: 2026-12-14T03:35:59Z
   Vendor: Refacciones Tech House
   Product Type: Pantalla
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0561/8086/7134/files/D_896366-MLM75242091235_032024-B.jpg?v=1746548213
-  Price: 449,00 $ MXN
+  Price: 420,00 $ MXN
 - [Pantalla/Display para Samsung Galaxy A73 5G](https://refaccionestechhouse.mx/products/pantalla-compatible-samsung-galaxy-a73-5g): Pantalla para Samsung Galaxy A73 5G. Imagen y táctil listos para instalar. Envío a todo México y precio de mayoreo para talleres. Compra en Tech House.
-  Updated: 2026-11-20T21:18:01Z
+  Updated: 2026-12-08T01:03:52Z
   Vendor: Refacciones Tech House
   Product Type: Pantalla
   Availability: Available
@@ -271,29 +264,29 @@ Refacciones Tech House es una tienda en línea mexicana especializada en refacci
   - [Negro / OEM / sin Marco](https://refaccionestechhouse.mx/products/pantalla-compatible-samsung-galaxy-a73-5g?variant=42971866464318)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0561/8086/7134/files/NP0702F799.jpg?v=1782757092
-    Price: 1830,00 $ MXN
+    Price: 1935,00 $ MXN
   - [Gris / Oled / con Marco](https://refaccionestechhouse.mx/products/pantalla-compatible-samsung-galaxy-a73-5g?variant=42971866497086)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0561/8086/7134/files/NZ0702F621.jpg?v=1782757100
-    Price: 1460,00 $ MXN
+    Price: 1545,00 $ MXN
   - [Blanco / Oled / con Marco](https://refaccionestechhouse.mx/products/pantalla-compatible-samsung-galaxy-a73-5g?variant=42971866628158)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0561/8086/7134/files/NZ0702F620.jpg?v=1782757108
-    Price: 1460,00 $ MXN
+    Price: 1545,00 $ MXN
   - [Blanco / OEM / con Marco](https://refaccionestechhouse.mx/products/pantalla-compatible-samsung-galaxy-a73-5g?variant=42971866693694)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0561/8086/7134/files/NZ0702F238.jpg?v=1782757117
-    Price: 2175,00 $ MXN
+    Price: 2305,00 $ MXN
   - [Verde / OEM / con Marco](https://refaccionestechhouse.mx/products/pantalla-compatible-samsung-galaxy-a73-5g?variant=42971866824766)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0561/8086/7134/files/NZ0702F240.jpg?v=1782757125
-    Price: 2175,00 $ MXN
+    Price: 2305,00 $ MXN
   - [Menta / Oled / con Marco](https://refaccionestechhouse.mx/products/pantalla-compatible-samsung-galaxy-a73-5g?variant=42971866890302)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0561/8086/7134/files/NZ0702F619.jpg?v=1782757132
-    Price: 1460,00 $ MXN
+    Price: 1545,00 $ MXN
 - [Pantalla compatible con Samsung Galaxy A32 | Tech House](https://refaccionestechhouse.mx/products/pantalla-compatible-samsung-galaxy-a32): Pantalla compatible con Samsung Galaxy A32: módulo completo con buen color y respuesta táctil precisa.
-  Updated: 2026-12-06T18:15:33Z
+  Updated: 2026-12-08T01:03:44Z
   Vendor: Refacciones Tech House
   Product Type: Pantalla
   Availability: Available
@@ -301,105 +294,98 @@ Refacciones Tech House es una tienda en línea mexicana especializada en refacci
   - [Incell / con Marco](https://refaccionestechhouse.mx/products/pantalla-compatible-samsung-galaxy-a32?variant=42954053156926)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0561/8086/7134/files/NZ0702F388.jpg?v=1782423273
-    Price: 505,00 $ MXN
+    Price: 530,00 $ MXN
   - [Incell / sin Marco](https://refaccionestechhouse.mx/products/pantalla-compatible-samsung-galaxy-a32?variant=42954053189694)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0561/8086/7134/files/NP0702F824.jpg?v=1782423280
-    Price: 480,00 $ MXN
+    Price: 505,00 $ MXN
   - [Oled / con Marco](https://refaccionestechhouse.mx/products/pantalla-compatible-samsung-galaxy-a32?variant=42954053222462)
     Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/0561/8086/7134/files/NZ0702F142.jpg?v=1782423289
-    Price: 775,00 $ MXN
+    Price: 820,00 $ MXN
   - [Oled / sin Marco](https://refaccionestechhouse.mx/products/pantalla-compatible-samsung-galaxy-a32?variant=42954053255230)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0561/8086/7134/files/NP0702F563.jpg?v=1782423294
-    Price: 740,00 $ MXN
-- [Pantalla/Display Compatible Con Xiaomi Poco F2 Pro Para M2004j11g](https://refaccionestechhouse.mx/products/pantalla-compatible-con-xiaomi-poco-f2-pro-para-m2004j11g): Pantalla para Poco F2 Pro. Imagen y táctil listos para instalar. Envío a todo México y precio de mayoreo para talleres. Compra en Tech House.
-  Updated: 2026-11-22T05:18:25Z
+    Price: 780,00 $ MXN
+- [Pantalla Xiaomi Poco F2 Pro para M2004J11G | Display compatible](https://refaccionestechhouse.mx/products/pantalla-compatible-con-xiaomi-poco-f2-pro-para-m2004j11g): Pantalla compatible con Xiaomi Poco F2 Pro para M2004J11G: imagen y táctil listos para instalar. Precio de mayoreo para talleres y envío a todo México.
+  Updated: 2026-12-14T03:37:33Z
   Vendor: Refacciones Tech House
   Product Type: Pantalla
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0561/8086/7134/files/D_983459-MLM75242091267_032024-B.jpg?v=1746548211
-  Price: 471,00 $ MXN
+  Price: 295,00 $ MXN
 - [Pantalla/Display C/marco Samsung M30s Sm-m307 Incell](https://refaccionestechhouse.mx/products/pantalla-c-marco-compatible-con-samsung-m30s-sm-m307-incell): Pantalla Incell para Samsung Galaxy M30s. Imagen y táctil listos para instalar. Envío a todo México y precio de mayoreo para talleres. Compra en Tech House.
-  Updated: 2026-12-06T04:06:56Z
+  Updated: 2026-12-15T00:36:35Z
   Vendor: Refacciones Tech House
   Product Type: Pantalla
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0561/8086/7134/files/D_887188-MLM75242091271_032024-B.jpg?v=1746548210
-  Price: 363,00 $ MXN
+  Price: 227,00 $ MXN
 - [Pantalla Redmi 10C 220333QAG Incell compatible](https://refaccionestechhouse.mx/products/pantalla-compatible-con-xiaomi-redmi-10c-220333qag-incell): Pantalla display Incell compatible con Xiaomi Redmi 10C (220333QAG). Imagen y táctil listos para instalar. Envío a todo México.
-  Updated: 2026-12-05T02:43:28Z
+  Updated: 2026-12-08T00:31:52Z
   Vendor: Refacciones Tech House
   Product Type: Pantalla
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0561/8086/7134/files/D_712298-MLM75097486366_032024-B.jpg?v=1746548209
-  Price: 435,00 $ MXN
+  Price: 455,00 $ MXN
 - [Pantalla/Display Compatible Con Xiaomi Redmi Note 10 4g / Note](https://refaccionestechhouse.mx/products/pantalla-compatible-con-xiaomi-redmi-note-10-4g-note-10s-1): Pantalla Compatible Con Xiaomi Redmi Note 10 4g / Note 10s. Envío a todo México y precio de mayoreo para talleres. Compra en Tech House.
-  Updated: 2026-12-05T02:47:05Z
+  Updated: 2026-12-08T00:31:52Z
   Vendor: Refacciones Tech House
   Product Type: Pantalla
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0561/8086/7134/files/D_983661-MLM75097486346_032024-B.jpg?v=1746548207
-  Price: 1055,00 $ MXN
-- [Pantalla/Display Compatible Con Oppo Reno 6 Pro Para Cph22499 Amoled](https://refaccionestechhouse.mx/products/pantalla-compatible-con-oppo-reno-6-pro-para-cph22499-amoled): Pantalla OLED para Oppo Reno 6 Pro. Imagen y táctil listos para instalar. Envío a todo México y precio de mayoreo para talleres. Compra en Tech House.
-  Updated: 2026-11-20T21:18:02Z
+  Price: 1115,00 $ MXN
+- [Pantalla Oppo Reno 6 Pro para CPH22499 AMOLED](https://refaccionestechhouse.mx/products/pantalla-compatible-con-oppo-reno-6-pro-para-cph22499-amoled): Pantalla compatible con Oppo Reno 6 Pro para CPH22499 AMOLED: imagen y táctil listos para instalar. Precio de mayoreo para talleres y envío a todo México.
+  Updated: 2026-12-14T03:34:46Z
   Vendor: Refacciones Tech House
   Product Type: Pantalla
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0561/8086/7134/files/D_945897-MLM75097486164_032024-B.jpg?v=1746548207
-  Price: 2175,00 $ MXN
-- [Pantalla/Display Apple Watch 42mm A1802 A1803 Negra | Repuesto](https://refaccionestechhouse.mx/products/pantalla-compatible-con-apple-watch-42mm-a1802-a1803): Compra la pantalla compatible con Apple Watch 42mm (A1802 / A1803). Recupera la nitidez y el control táctil con resolución 340x272 píxeles.
-  Updated: 2026-11-22T05:17:07Z
+  Price: 2305,00 $ MXN
+- [Pantalla Apple Watch Series 1 | Display compatible](https://refaccionestechhouse.mx/products/pantalla-compatible-con-apple-watch-42mm-a1802-a1803): Pantalla compatible con Apple Watch Series 1: imagen y táctil listos para instalar. Precio de mayoreo para talleres y envío a todo México.
+  Updated: 2026-12-14T18:30:14Z
   Vendor: Refacciones Tech House
   Product Type: Pantalla
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0561/8086/7134/files/D_617622-MLM78070290187_072024-B.jpg?v=1746548204
-  Price: 691,00 $ MXN
-- [Pantalla/Display Oppo A53 4g / A53s 4g / A32 / A33 (CPH2127)](https://refaccionestechhouse.mx/products/pantalla-compatible-con-oppo-a53-4g-a53s-4g-a32-a33): Pantalla para Oppo A53 y Oppo A53s (CPH2127). Imagen y táctil listos para instalar. Envío a todo México y precio de mayoreo para talleres. Compra en Tech House.
-  Updated: 2026-12-06T18:14:47Z
-  Vendor: Refacciones Tech House
-  Product Type: Pantalla
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0561/8086/7134/files/D_867586-MLM75097477198_032024-B.jpg?v=1746548204
-  Price: 360,00 $ MXN
+  Price: 776,00 $ MXN
 - [Pantalla/Display Compatible Con Honor X5 Vna-lx2 Oled](https://refaccionestechhouse.mx/products/pantalla-compatible-con-honor-x5-vna-lx2-oled): Pantalla OLED para Honor X5. Imagen y táctil listos para instalar. Envío a todo México y precio de mayoreo para talleres. Compra en Tech House.
-  Updated: 2026-12-05T06:02:52Z
+  Updated: 2026-12-08T00:31:56Z
   Vendor: Refacciones Tech House
   Product Type: Pantalla
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0561/8086/7134/files/D_781719-MLM75242091151_032024-B.jpg?v=1746548203
-  Price: 350,00 $ MXN
-- [Pantalla/Display Compatible Con Zte Axon 10 Pro Para A10p3251 Oled](https://refaccionestechhouse.mx/products/pantalla-compatible-con-zte-axon-10-pro-para-a10p3251-oled): Pantalla OLED para ZTE Axon 10 Pro. Imagen y táctil listos para instalar. Envío a todo México y precio de mayoreo para talleres. Compra en Tech House.
-  Updated: 2026-11-22T05:15:13Z
+  Price: 365,00 $ MXN
+- [Pantalla ZTE Axon 10 Pro para A10P3251 OLED | Display compatible](https://refaccionestechhouse.mx/products/pantalla-compatible-con-zte-axon-10-pro-para-a10p3251-oled): Pantalla compatible con ZTE Axon 10 Pro para A10P3251 OLED: imagen y táctil listos para instalar. Precio de mayoreo para talleres y envío a todo México.
+  Updated: 2026-12-14T03:40:30Z
   Vendor: Refacciones Tech House
   Product Type: Pantalla
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0561/8086/7134/files/D_673129-MLM75097477156_032024-B.jpg?v=1746548202
-  Price: 1628,00 $ MXN
-- [Pantalla/Display compatible con Oppo & Realme A9 A8 A5 C3](https://refaccionestechhouse.mx/products/pantalla-compatible-con-oppo-a9-2020-a8-a5-2020-c3): Pantalla para Oppo A9 y Oppo A8. Imagen y táctil listos para instalar. Envío a todo México y precio de mayoreo para talleres. Compra en Tech House.
-  Updated: 2026-11-22T05:15:05Z
+  Price: 1527,00 $ MXN
+- [Pantalla Oppo & Realme A9 A8 A5 C3 | Display compatible](https://refaccionestechhouse.mx/products/pantalla-compatible-con-oppo-a9-2020-a8-a5-2020-c3): Pantalla compatible con Oppo & Realme A9 A8 A5 C3: imagen y táctil listos para instalar. Precio de mayoreo para talleres y envío a todo México.
+  Updated: 2026-12-13T03:24:41Z
   Vendor: Refacciones Tech House
   Product Type: Pantalla
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0561/8086/7134/files/D_708826-MLM75242091153_032024-B.jpg?v=1746548202
-  Price: 275,00 $ MXN
+  Price: 245,00 $ MXN
 - [Pantalla/Display Huawei Psmart Z Y9 Prime 2019 Incell (STK-LX3)](https://refaccionestechhouse.mx/products/pantalla-compatible-con-huawei-psmart-z-y9-prime-2019-incell): Pantalla Incell para Huawei P Smart Z y Huawei Y9 Prime 2019 (STK-LX3). Imagen y táctil listos para instalar. Envío a todo México y precio de mayoreo para talleres.
-  Updated: 2026-12-06T18:14:40Z
+  Updated: 2026-12-10T03:29:59Z
   Vendor: Refacciones Tech House
   Product Type: Pantalla
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0561/8086/7134/files/D_907834-MLM75097477088_032024-B.jpg?v=1746548197
-  Price: 400,00 $ MXN
+  Price: 370,00 $ MXN
 - [Pantalla/Display para Moto G52 4G | Reemplazo OEM XT2221-1](https://refaccionestechhouse.mx/products/pantalla-compatible-moto-g52-4g-xt2221-1-oem): Pantalla para Moto G52. Imagen y táctil listos para instalar. Envío a todo México y precio de mayoreo para talleres. Compra en Tech House.
-  Updated: 2026-12-05T02:47:10Z
+  Updated: 2026-12-08T00:31:58Z
   Vendor: Refacciones Tech House
   Product Type: Pantalla
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0561/8086/7134/files/D_620397-MLM75097477196_032024-B.jpg?v=1746548197
-  Price: 1855,00 $ MXN
+  Price: 1965,00 $ MXN
 - [Pantalla iPhone 7 Plus EBR compatible | Tech House](https://refaccionestechhouse.mx/products/pantalla-ebr-compatible-iphone-7-plus-incell): Pantalla display EBR compatible con iPhone 7 Plus. Imagen y táctil listos para instalar. Envío a todo México y precio de mayoreo para talleres.
-  Updated: 2026-12-06T04:07:18Z
+  Updated: 2026-12-10T03:51:10Z
   Vendor: Refacciones Tech House
   Product Type: Pantalla
   Availability: Available
@@ -407,20 +393,20 @@ Refacciones Tech House es una tienda en línea mexicana especializada en refacci
   - [Blanco](https://refaccionestechhouse.mx/products/pantalla-ebr-compatible-iphone-7-plus-incell?variant=42915765485630)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0561/8086/7134/files/NZ0117F034.jpg?v=1781291621
-    Price: 332,00 $ MXN
+    Price: 486,00 $ MXN
   - [Negro](https://refaccionestechhouse.mx/products/pantalla-ebr-compatible-iphone-7-plus-incell?variant=42915765518398)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0561/8086/7134/files/NZ0117F033.jpg?v=1781291628
-    Price: 211,00 $ MXN
-- [Pantalla/Display compatible con Samsung Galaxy M14 5G | Incell](https://refaccionestechhouse.mx/products/pantalla-compatible-samsung-galaxy-m14-5g-incell): Pantalla para Samsung Galaxy M14 5G. Imagen y táctil listos para instalar. Envío a todo México y precio de mayoreo para talleres. Compra en Tech House.
-  Updated: 2026-12-06T18:14:47Z
+    Price: 308,00 $ MXN
+- [Pantalla Samsung Galaxy M14 5G | Display compatible](https://refaccionestechhouse.mx/products/pantalla-compatible-samsung-galaxy-m14-5g-incell): Pantalla compatible con Samsung Galaxy M14 5G: imagen y táctil listos para instalar. Precio de mayoreo para talleres y envío a todo México.
+  Updated: 2026-12-13T03:24:02Z
   Vendor: Refacciones Tech House
   Product Type: Pantalla
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0561/8086/7134/files/D_792780-MLM75242091143_032024-B.jpg?v=1746548195
   Price: 465,00 $ MXN
-- [Pantalla/Display para Samsung Galaxy A13 5G](https://refaccionestechhouse.mx/products/pantalla-compatible-samsung-galaxy-a13-5g-sm-a136u): Pantalla para Samsung Galaxy A13 5G. Imagen y táctil listos para instalar. Envío a todo México y precio de mayoreo para talleres. Compra en Tech House.
-  Updated: 2026-12-05T06:03:15Z
+- [Pantalla Samsung A13 5G | Display táctil de reemplazo](https://refaccionestechhouse.mx/products/pantalla-compatible-samsung-galaxy-a13-5g-sm-a136u): Pantalla compatible con Samsung Galaxy A13 5G: imagen y táctil listos para instalar. Precio de mayoreo para talleres y envío a todo México.
+  Updated: 2026-12-11T04:49:10Z
   Vendor: Refacciones Tech House
   Product Type: Pantalla
   Availability: Available
@@ -428,156 +414,156 @@ Refacciones Tech House es una tienda en línea mexicana especializada en refacci
   - [Incell FHD+](https://refaccionestechhouse.mx/products/pantalla-compatible-samsung-galaxy-a13-5g-sm-a136u?variant=42947179708478)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0561/8086/7134/files/NP0702F771.jpg?v=1782318711
-    Price: 480,00 $ MXN
+    Price: 505,00 $ MXN
   - [HD con Marco](https://refaccionestechhouse.mx/products/pantalla-compatible-samsung-galaxy-a13-5g-sm-a136u?variant=42947179741246)
     Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/0561/8086/7134/files/NZ0702F476.jpg?v=1782318714
-    Price: 465,00 $ MXN
+    Price: 485,00 $ MXN
 - [Pantalla/Display con Marco compatible con Huawei Y9](https://refaccionestechhouse.mx/products/pantalla-c-marco-compatible-con-huawei-y9-2019-jkm-lx1-lcd): Pantalla para Huawei Y9. Imagen y táctil listos para instalar. Envío a todo México y precio de mayoreo para talleres. Compra en Tech House.
-  Updated: 2026-12-05T06:03:01Z
+  Updated: 2026-12-10T03:29:59Z
   Vendor: Refacciones Tech House
   Product Type: Pantalla
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0561/8086/7134/files/D_632951-MLM76948237039_062024-B.jpg?v=1746548192
   - [Negro](https://refaccionestechhouse.mx/products/pantalla-c-marco-compatible-con-huawei-y9-2019-jkm-lx1-lcd?variant=41271543627838)
     Availability: Available
-    Price: 801,00 $ MXN
+    Price: 502,00 $ MXN
   - [Azul](https://refaccionestechhouse.mx/products/pantalla-c-marco-compatible-con-huawei-y9-2019-jkm-lx1-lcd?variant=41271543660606)
     Availability: Available
-    Price: 826,00 $ MXN
+    Price: 517,00 $ MXN
   - [Violeta](https://refaccionestechhouse.mx/products/pantalla-c-marco-compatible-con-huawei-y9-2019-jkm-lx1-lcd?variant=41271543693374)
     Availability: Available
-    Price: 787,00 $ MXN
-- [Pantalla/Display compatible con Huawei Nova Y90](https://refaccionestechhouse.mx/products/pantalla-compatible-con-huawei-nova-y90): Pantalla para Huawei Nova Y90. Imagen y táctil listos para instalar. Envío a todo México y precio de mayoreo para talleres. Compra en Tech House.
-  Updated: 2026-11-20T21:18:05Z
+    Price: 493,00 $ MXN
+- [Pantalla Huawei Nova Y90 | Display compatible](https://refaccionestechhouse.mx/products/pantalla-compatible-con-huawei-nova-y90): Pantalla compatible con Huawei Nova Y90: imagen y táctil listos para instalar. Precio de mayoreo para talleres y envío a todo México.
+  Updated: 2026-12-13T03:24:00Z
   Vendor: Refacciones Tech House
   Product Type: Pantalla
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0561/8086/7134/files/D_657317-MLM75532285713_042024-B.jpg?v=1746548191
-  Price: 540,00 $ MXN
-- [Pantalla/Display compatible con Vivo V21](https://refaccionestechhouse.mx/products/pantalla-compatible-con-vivo-v21): Pantalla para Vivo V21. Imagen y táctil listos para instalar. Envío a todo México y precio de mayoreo para talleres. Compra en Tech House.
-  Updated: 2026-12-06T18:15:10Z
+  Price: 565,00 $ MXN
+- [Pantalla Vivo V21 | Display compatible](https://refaccionestechhouse.mx/products/pantalla-compatible-con-vivo-v21): Pantalla compatible con Vivo V21: imagen y táctil listos para instalar. Precio de mayoreo para talleres y envío a todo México.
+  Updated: 2026-12-14T21:17:06Z
   Vendor: Refacciones Tech House
   Product Type: Pantalla
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0561/8086/7134/files/D_616466-MLM75072888444_032024-B.jpg?v=1746548191
   - [LCD](https://refaccionestechhouse.mx/products/pantalla-compatible-con-vivo-v21?variant=68262001016894)
     Availability: Available
-    Price: 600,00 $ MXN
+    Price: 495,00 $ MXN
   - [Amoled](https://refaccionestechhouse.mx/products/pantalla-compatible-con-vivo-v21?variant=68262001049662)
     Availability: Available
-    Price: 2500,00 $ MXN
+    Price: 2650,00 $ MXN
 - [Cintas Adhesivas iMac 21.5" pulgadas A1418 Premium](https://refaccionestechhouse.mx/products/cintas-adhesivas-imac-21-5-compatible-a1418-premium): Cintas Adhesivas compatible con iMac 21.5" pulgadas A1418 Premium. Refacción para tu laptop. Envío a todo México y precio de mayoreo para talleres.
-  Updated: 2026-11-22T05:14:47Z
+  Updated: 2026-12-10T03:29:59Z
   Vendor: Refacciones Tech House
   Product Type: Adhesivo
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0561/8086/7134/files/D_977177-MLM52526684691_112022-B.jpg?v=1724777721
-  Price: 171,00 $ MXN
-- [Pantalla/Display Compatible Con  Huawei Honor V20 /  Nova 4 Lcd](https://refaccionestechhouse.mx/products/pantalla-compatible-con-huawei-honor-v20-nova-4-lcd): Pantalla LCD para Honor V20 y Honor View 20. Imagen y táctil listos para instalar. Envío a todo México y precio de mayoreo para talleres.
-  Updated: 2026-11-22T05:15:26Z
+  Price: 168,00 $ MXN
+- [Pantalla Huawei Honor V20/Nova 4 LCD | Display compatible](https://refaccionestechhouse.mx/products/pantalla-compatible-con-huawei-honor-v20-nova-4-lcd): Pantalla compatible con Huawei Honor V20/Nova 4 LCD: imagen y táctil listos para instalar. Precio de mayoreo para talleres y envío a todo México.
+  Updated: 2026-12-14T03:38:53Z
   Vendor: Refacciones Tech House
   Product Type: Pantalla
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0561/8086/7134/files/D_873796-MLM75254905714_032024-B.jpg?v=1746548190
-  Price: 532,00 $ MXN
+  Price: 498,00 $ MXN
 - [Pantalla/Display Apple Watch Serie 6 | Repuesto 40/44mm](https://refaccionestechhouse.mx/products/pantalla-compatible-con-apple-watch-serie-6-40mm-44mm): Compra la pantalla compatible con Apple Watch Serie 6 (A2375 / A2376). Recupera la nitidez y el control táctil con resolución de 448x368 píxeles.
-  Updated: 2026-11-22T05:15:17Z
+  Updated: 2026-12-10T03:30:01Z
   Vendor: Refacciones Tech House
   Product Type: Pantalla
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0561/8086/7134/files/D_796766-MLM74476878925_022024-B.jpg?v=1746548190
   - [40mm](https://refaccionestechhouse.mx/products/pantalla-compatible-con-apple-watch-serie-6-40mm-44mm?variant=41271544053822)
     Availability: Available
-    Price: 1929,00 $ MXN
+    Price: 2408,00 $ MXN
   - [44mm](https://refaccionestechhouse.mx/products/pantalla-compatible-con-apple-watch-serie-6-40mm-44mm?variant=41271544086590)
     Availability: Available
-    Price: 2692,00 $ MXN
-- [Batería Compatible Con Xiaomi Mi A2/ Mi 6x M1804d2sg Bn36](https://refaccionestechhouse.mx/products/bateria-compatible-con-xiaomi-mi-a2-mi-6x-m1804d2sg-bn36): Batería para Xiaomi Mi A2 y Xiaomi Mi 6X. Capacidad real y protección contra sobrecarga. Envío a todo México y precio de mayoreo para talleres.
-  Updated: 2026-11-22T05:16:01Z
+    Price: 1770,00 $ MXN
+- [Batería Xiaomi Mi A2/Mi 6x M1804D2SG BN36 | Compatible](https://refaccionestechhouse.mx/products/bateria-compatible-con-xiaomi-mi-a2-mi-6x-m1804d2sg-bn36): Batería compatible con Xiaomi Mi A2/Mi 6x M1804D2SG BN36 para recuperar la autonomía del equipo. Precio de mayoreo para talleres y envío a todo México.
+  Updated: 2026-12-14T03:41:39Z
   Vendor: Refacciones Tech House
   Product Type: Batería
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0561/8086/7134/files/D_887137-MLM77442318604_072024-B_af47eebd-9caf-485b-becc-a30d48c8a834.jpg?v=1746548189
-  Price: 115,00 $ MXN
-- [Batería Compatible Con Huawei Honor 9 Lite Hb366481ecw](https://refaccionestechhouse.mx/products/bateria-compatible-con-huawei-honor-9-lite-hb366481ecw): Batería para Honor 9 Lite. Capacidad real y protección contra sobrecarga. Envío a todo México y precio de mayoreo para talleres. Compra en Tech House.
-  Updated: 2026-11-22T05:16:16Z
+  Price: 161,00 $ MXN
+- [Batería Huawei Honor 9 Lite HB366481ECW | Compatible](https://refaccionestechhouse.mx/products/bateria-compatible-con-huawei-honor-9-lite-hb366481ecw): Batería compatible con Huawei Honor 9 Lite HB366481ECW para recuperar la autonomía del equipo. Precio de mayoreo para talleres y envío a todo México.
+  Updated: 2026-12-14T03:47:24Z
   Vendor: Refacciones Tech House
   Product Type: Batería
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0561/8086/7134/files/D_761822-MLM77573597241_072024-B.jpg?v=1746548188
-  Price: 284,00 $ MXN
-- [Batería Compatible Con Xiaomi Mi A2 Lite/ Redmi 6 Pro Bn47](https://refaccionestechhouse.mx/products/bateria-compatible-con-xiaomi-mi-a2-lite-redmi-6-pro-bn47): Batería para Xiaomi Mi A2 Lite y Redmi 6 Pro. Capacidad real y protección contra sobrecarga. Envío a todo México y precio de mayoreo para talleres.
-  Updated: 2026-12-06T04:06:55Z
+  Price: 126,00 $ MXN
+- [Batería Xiaomi Mi A2 Lite/Redmi 6 Pro BN47 | Compatible](https://refaccionestechhouse.mx/products/bateria-compatible-con-xiaomi-mi-a2-lite-redmi-6-pro-bn47): Batería compatible con Xiaomi Mi A2 Lite/Redmi 6 Pro BN47 para recuperar la autonomía del equipo. Precio de mayoreo para talleres y envío a todo México.
+  Updated: 2026-12-14T03:36:52Z
   Vendor: Refacciones Tech House
   Product Type: Batería
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0561/8086/7134/files/D_745108-MLM77461631460_072024-B.jpg?v=1746548188
-  Price: 124,00 $ MXN
+  Price: 182,00 $ MXN
 - [Batería Compatible Con Huawei Honor V10 Bkl-al20 Hb386589ecw](https://refaccionestechhouse.mx/products/bateria-compatible-con-huawei-honor-v10-bkl-al20-hb386589ecw): Batería para Honor V10. Capacidad real y protección contra sobrecarga. Envío a todo México y precio de mayoreo para talleres. Compra en Tech House.
-  Updated: 2026-11-22T05:15:54Z
+  Updated: 2026-12-10T03:30:02Z
   Vendor: Refacciones Tech House
   Product Type: Batería
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0561/8086/7134/files/D_880387-MLM77571398241_072024-B.jpg?v=1746548187
-  Price: 397,00 $ MXN
-- [Batería Compatible Con Xiaomi Redmi 9c M2006c3mg Bn56](https://refaccionestechhouse.mx/products/bateria-compatible-con-xiaomi-redmi-9c-m2006c3mg-bn56): Batería para Redmi 9C. Capacidad real y protección contra sobrecarga. Envío a todo México y precio de mayoreo para talleres. Compra en Tech House.
-  Updated: 2026-12-06T04:07:09Z
+  Price: 203,00 $ MXN
+- [Batería Redmi 9C BN56 M2006C3MG | Compatible](https://refaccionestechhouse.mx/products/bateria-compatible-con-xiaomi-redmi-9c-m2006c3mg-bn56): Batería BN56 compatible con Xiaomi Redmi 9C (M2006C3MG) para recuperar la autonomía del equipo. Precio de mayoreo para talleres y envío a todo México.
+  Updated: 2026-12-11T05:27:43Z
   Vendor: Refacciones Tech House
   Product Type: Batería
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0561/8086/7134/files/D_671425-MLM77462940880_072024-B.jpg?v=1746548187
-  Price: 163,00 $ MXN
-- [Bateria Compatible Con Motorola G8 Play Xt2015 Kg40](https://refaccionestechhouse.mx/products/bateria-compatible-con-motorola-g8-play-xt2015-kg40): Batería para Moto G8 Play. Capacidad real y protección contra sobrecarga. Envío a todo México y precio de mayoreo para talleres. Compra en Tech House.
-  Updated: 2026-11-22T05:16:23Z
+  Price: 199,00 $ MXN
+- [Batería KG40 Moto G8 Play XT2015 | Compatible](https://refaccionestechhouse.mx/products/bateria-compatible-con-motorola-g8-play-xt2015-kg40): Batería KG40 compatible con Motorola Moto G8 Play (XT2015). Lista para instalar. Precio de mayoreo para talleres y envío a todo México.
+  Updated: 2026-12-11T04:49:18Z
   Vendor: Refacciones Tech House
   Product Type: Batería
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0561/8086/7134/files/D_873032-MLM77359107430_072024-B.jpg?v=1746548186
-  Price: 124,00 $ MXN
+  Price: 203,00 $ MXN
 - [Batería Compatible Con Nokia 7.1 Ta-1100 He342](https://refaccionestechhouse.mx/products/bateria-compatible-con-nokia-7-1-ta-1100-he342): Batería para Nokia 7.1. Capacidad real y protección contra sobrecarga. Envío a todo México y precio de mayoreo para talleres. Compra en Tech House.
-  Updated: 2026-11-22T05:16:32Z
+  Updated: 2026-12-10T03:30:04Z
   Vendor: Refacciones Tech House
   Product Type: Batería
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0561/8086/7134/files/D_848118-MLM77679395273_072024-B.jpg?v=1746548186
-  Price: 132,00 $ MXN
-- [Batería Compatible Con Moto G10 Power Pamr0002in Mh60](https://refaccionestechhouse.mx/products/bateria-compatible-con-moto-g10-power-pamr0002in-mh60): Batería para Moto G10 Power. Capacidad real y protección contra sobrecarga. Envío a todo México y precio de mayoreo para talleres. Compra en Tech House.
-  Updated: 2026-11-20T21:18:08Z
+  Price: 129,00 $ MXN
+- [Batería Moto G10 Power PAMR0002IN MH60 | Compatible](https://refaccionestechhouse.mx/products/bateria-compatible-con-moto-g10-power-pamr0002in-mh60): Batería compatible con Moto G10 Power PAMR0002IN MH60 para recuperar la autonomía del equipo. Precio de mayoreo para talleres y envío a todo México.
+  Updated: 2026-12-13T03:27:10Z
   Vendor: Refacciones Tech House
   Product Type: Batería
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0561/8086/7134/files/D_901822-MLM77570368295_072024-B.jpg?v=1746548185
-  Price: 320,00 $ MXN
-- [Bateria Samsung A21 Sm-a215 Scud-wt-n6](https://refaccionestechhouse.mx/products/bateria-compatible-con-samsung-a21-sm-a215-scud-wt-n6): Batería SCUD-WT-N6 compatible con Samsung A21 SM-A215. Potencia duradera para tu dispositivo. Cotiza con nosotros
-  Updated: 2026-11-22T05:16:53Z
+  Price: 335,00 $ MXN
+- [Batería Samsung A21 SM-A215 SCUD-WT-N6 | Compatible](https://refaccionestechhouse.mx/products/bateria-compatible-con-samsung-a21-sm-a215-scud-wt-n6): Batería compatible con Samsung A21 SM-A215 SCUD-WT-N6 para recuperar la autonomía del equipo. Precio de mayoreo para talleres y envío a todo México.
+  Updated: 2026-12-14T06:15:54Z
   Vendor: Refacciones Tech House
   Product Type: Batería
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0561/8086/7134/files/D_638440-MLM77597133083_072024-B.jpg?v=1746548184
-  Price: 116,00 $ MXN
-- [Batería compatible con Huawei Y5 2019](https://refaccionestechhouse.mx/products/bateria-compatible-con-huawei-y5-2019-amn-lx9-hb405979ecw): Batería para Huawei Y5 2019. Capacidad real y protección contra sobrecarga. Envío a todo México y precio de mayoreo para talleres. Compra en Tech House.
-  Updated: 2026-12-06T18:15:11Z
+  Price: 113,00 $ MXN
+- [Batería Huawei Y5 2019 | Compatible](https://refaccionestechhouse.mx/products/bateria-compatible-con-huawei-y5-2019-amn-lx9-hb405979ecw): Batería compatible con Huawei Y5 2019 para recuperar la autonomía del equipo. Precio de mayoreo para talleres y envío a todo México.
+  Updated: 2026-12-14T03:39:37Z
   Vendor: Refacciones Tech House
   Product Type: Batería
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0561/8086/7134/files/D_791895-MLM77600852179_072024-B.jpg?v=1746548183
   - [Opción 1](https://refaccionestechhouse.mx/products/bateria-compatible-con-huawei-y5-2019-amn-lx9-hb405979ecw?variant=41271646748734)
     Availability: Not Available
-    Price: 210,00 $ MXN
+    Price: 220,00 $ MXN
   - [Opción 2](https://refaccionestechhouse.mx/products/bateria-compatible-con-huawei-y5-2019-amn-lx9-hb405979ecw?variant=67860209696830)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0561/8086/7134/files/NP0901D046-1_ad9e1edc-1c90-425c-a32a-f25b0cbed65e.jpg?v=1791487753
-    Price: 490,00 $ MXN
-- [Batería Compatible Con Xiaomi Poco F2 Pro M2004j11g Bm4q](https://refaccionestechhouse.mx/products/bateria-compatible-con-xiaomi-poco-f2-pro-m2004j11g-bm4q): Batería para Poco F2 Pro. Capacidad real y protección contra sobrecarga. Envío a todo México y precio de mayoreo para talleres. Compra en Tech House.
-  Updated: 2026-11-22T05:17:19Z
+    Price: 172,00 $ MXN
+- [Batería Xiaomi Poco F2 Pro M2004J11G BM4Q | Compatible](https://refaccionestechhouse.mx/products/bateria-compatible-con-xiaomi-poco-f2-pro-m2004j11g-bm4q): Batería compatible con Xiaomi Poco F2 Pro M2004J11G BM4Q para recuperar la autonomía del equipo. Precio de mayoreo para talleres y envío a todo México.
+  Updated: 2026-12-14T03:38:53Z
   Vendor: Refacciones Tech House
   Product Type: Batería
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0561/8086/7134/files/D_901294-MLM77710242779_072024-B_beebfd94-321e-4884-9df3-79d66b3011c9.jpg?v=1746548183
-  Price: 186,00 $ MXN
+  Price: 344,00 $ MXN
 - [Bandeja Porta Sim Compatible Con Samsung A22 5g Sm-a226](https://refaccionestechhouse.mx/products/bandeja-porta-sim-compatible-con-samsung-a22-5g-sm-a226): Bandeja porta SIM para Samsung Galaxy A22 5G. Recupera la lectura de tu chip. Envío a todo México y precio de mayoreo para talleres. Compra en Tech House.
-  Updated: 2026-12-06T18:15:15Z
+  Updated: 2026-12-07T22:04:59Z
   Vendor: Refacciones Tech House
   Product Type: Bandeja SIM
   Availability: Available
@@ -596,98 +582,100 @@ Refacciones Tech House es una tienda en línea mexicana especializada en refacci
     Image: https://cdn.shopify.com/s/files/1/0561/8086/7134/files/NP07020753-1_266eba50-7f59-44b0-837e-93e6bf6b3301.jpg?v=1791408199
     Price: 75,00 $ MXN
 - [Batería compatible con Huawei Mate 10 Pro/Mate10](https://refaccionestechhouse.mx/products/bateria-compatible-con-huawei-mate-10-pro-mate10-hb436486ecw): Batería para Huawei Mate 10 Pro y Huawei Mate 10. Capacidad real y protección contra sobrecarga. Envío a todo México y precio de mayoreo para talleres.
-  Updated: 2026-11-22T05:15:23Z
+  Updated: 2026-12-10T03:32:26Z
   Vendor: Refacciones Tech House
   Product Type: Batería
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0561/8086/7134/files/D_624837-MLA77508314771_072024-B_d7004f81-cf9b-4ac7-9962-af44f6656e78.jpg?v=1746548181
-  Price: 245,00 $ MXN
-- [Bateria Compatible Con LG K22 Plus Lmk200haw Bl-m03](https://refaccionestechhouse.mx/products/bateria-compatible-con-lg-k22-plus-lmk200haw-bl-m03): Batería para LG K22+. Capacidad real y protección contra sobrecarga. Envío a todo México y precio de mayoreo para talleres. Compra en Tech House.
-  Updated: 2026-12-06T18:14:46Z
+  Price: 230,00 $ MXN
+- [Batería LG K22 Plus BL-M03 LMK200HAW | Compatible](https://refaccionestechhouse.mx/products/bateria-compatible-con-lg-k22-plus-lmk200haw-bl-m03): Batería BL-M03 compatible con LG K22 Plus (LMK200HAW) para recuperar la autonomía del equipo. Precio de mayoreo para talleres y envío a todo México.
+  Updated: 2026-12-11T05:29:21Z
   Vendor: Refacciones Tech House
   Product Type: Batería
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0561/8086/7134/files/D_652916-MLM77498561808_072024-B.jpg?v=1746548181
-  Price: 117,00 $ MXN
-- [Batería Compatible Con Xiaomi Mi 10 T Lite M2007j17g Bm4w](https://refaccionestechhouse.mx/products/bateria-compatible-con-xiaomi-mi-10-t-lite-m2007j17g-bm4w): Batería para Xiaomi Mi 10T Lite. Capacidad real y protección contra sobrecarga. Envío a todo México y precio de mayoreo para talleres. Compra en Tech House.
-  Updated: 2026-12-06T04:06:51Z
+  Price: 159,00 $ MXN
+- [Batería Xiaomi Mi 10 T Lite M2007J17G BM4W | Compatible](https://refaccionestechhouse.mx/products/bateria-compatible-con-xiaomi-mi-10-t-lite-m2007j17g-bm4w): Batería compatible con Xiaomi Mi 10 T Lite M2007J17G BM4W para recuperar la autonomía del equipo. Precio de mayoreo para talleres y envío a todo México.
+  Updated: 2026-12-14T03:43:48Z
   Vendor: Refacciones Tech House
   Product Type: Batería
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0561/8086/7134/files/D_826242-MLM77675634113_072024-B_3daf00c5-8f88-4175-aaf3-6836f74e5756.jpg?v=1746548180
-  Price: 583,00 $ MXN
+  Price: 323,00 $ MXN
 - [Bandeja Porta Sim Compatible Con Samsung A02s Sm-a025](https://refaccionestechhouse.mx/products/bandeja-porta-sim-compatible-con-samsung-a02s-sm-a025): Bandeja porta SIM para Samsung Galaxy A02s. Recupera la lectura de tu chip. Envío a todo México y precio de mayoreo para talleres. Compra en Tech House.
-  Updated: 2026-12-06T18:14:48Z
+  Updated: 2026-12-10T03:30:05Z
   Vendor: Refacciones Tech House
   Product Type: Bandeja SIM
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0561/8086/7134/files/D_740880-MLM75533773440_042024-B.jpg?v=1746548180
   - [Negro Dual](https://refaccionestechhouse.mx/products/bandeja-porta-sim-compatible-con-samsung-a02s-sm-a025?variant=41271544905790)
     Availability: Available
-    Price: 39,00 $ MXN
+    Price: 55,00 $ MXN
   - [Azul Dual](https://refaccionestechhouse.mx/products/bandeja-porta-sim-compatible-con-samsung-a02s-sm-a025?variant=41271544938558)
     Availability: Available
-    Price: 39,00 $ MXN
+    Price: 55,00 $ MXN
   - [Rojo Dual](https://refaccionestechhouse.mx/products/bandeja-porta-sim-compatible-con-samsung-a02s-sm-a025?variant=41271544971326)
     Availability: Available
-    Price: 39,00 $ MXN
+    Image: https://cdn.shopify.com/s/files/1/0561/8086/7134/files/D_810061-MLM86043618245_062025-O.jpg?v=1796764440
+    Price: 49,00 $ MXN
   - [Blanco Dual](https://refaccionestechhouse.mx/products/bandeja-porta-sim-compatible-con-samsung-a02s-sm-a025?variant=41271545004094)
     Availability: Available
-    Price: 39,00 $ MXN
+    Price: 49,00 $ MXN
 - [Bandeja Porta Sim Compatible Con Samsung M20 Sm-m205](https://refaccionestechhouse.mx/products/bandeja-porta-sim-compatible-con-samsung-m20-sm-m205): Bandeja porta SIM para Samsung Galaxy M20. Recupera la lectura de tu chip. Envío a todo México y precio de mayoreo para talleres. Compra en Tech House.
-  Updated: 2026-12-06T18:14:45Z
+  Updated: 2026-12-10T03:30:05Z
   Vendor: Refacciones Tech House
   Product Type: Bandeja SIM
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0561/8086/7134/files/D_992854-MLM75533782768_042024-B.jpg?v=1746548179
   - [Negro Single](https://refaccionestechhouse.mx/products/bandeja-porta-sim-compatible-con-samsung-m20-sm-m205?variant=41271545036862)
     Availability: Available
-    Price: 39,00 $ MXN
+    Price: 46,00 $ MXN
   - [Azul Dual](https://refaccionestechhouse.mx/products/bandeja-porta-sim-compatible-con-samsung-m20-sm-m205?variant=68055769645118)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0561/8086/7134/files/NP07021425-DUAL-1.webp?v=1793980400
-    Price: 39,00 $ MXN
+    Price: 76,00 $ MXN
 - [Bandeja Porta SIM Samsung S20 Single y Dual | Repuesto](https://refaccionestechhouse.mx/products/bandeja-porta-sim-compatible-con-samsung-galaxy-s20): Compra la bandeja porta SIM para Samsung Galaxy S20. Restaura la lectura de tu chip y recupera tu señal móvil al instante con versión Single o Dual.
-  Updated: 2026-12-06T18:15:31Z
+  Updated: 2026-12-10T03:53:03Z
   Vendor: Refacciones Tech House
   Product Type: Bandeja SIM
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0561/8086/7134/files/D_996832-MLM75693567363_042024-B.jpg?v=1746548177
   - [Azul / Single](https://refaccionestechhouse.mx/products/bandeja-porta-sim-compatible-con-samsung-galaxy-s20?variant=67890254086206)
     Availability: Available
-    Price: 35,00 $ MXN
+    Price: 53,00 $ MXN
   - [Azul / Dual](https://refaccionestechhouse.mx/products/bandeja-porta-sim-compatible-con-samsung-galaxy-s20?variant=67890254118974)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0561/8086/7134/files/NP07019949.jpg?v=1792169522
-    Price: 35,00 $ MXN
+    Price: 53,00 $ MXN
   - [Negro / Single](https://refaccionestechhouse.mx/products/bandeja-porta-sim-compatible-con-samsung-galaxy-s20?variant=67890254151742)
     Availability: Not Available
     Price: 80,00 $ MXN
   - [Negro / Dual](https://refaccionestechhouse.mx/products/bandeja-porta-sim-compatible-con-samsung-galaxy-s20?variant=67890254184510)
     Availability: Available
-    Price: 35,00 $ MXN
+    Image: https://cdn.shopify.com/s/files/1/0561/8086/7134/files/D_902544-MLM93920751099_102025-O.jpg?v=1796764437
+    Price: 53,00 $ MXN
   - [Gris / Single](https://refaccionestechhouse.mx/products/bandeja-porta-sim-compatible-con-samsung-galaxy-s20?variant=67890254217278)
     Availability: Not Available
     Price: 70,00 $ MXN
   - [Gris / Dual](https://refaccionestechhouse.mx/products/bandeja-porta-sim-compatible-con-samsung-galaxy-s20?variant=67890254250046)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0561/8086/7134/files/NP07019947.jpg?v=1792169580
-    Price: 35,00 $ MXN
+    Price: 53,00 $ MXN
   - [Rosa / Single](https://refaccionestechhouse.mx/products/bandeja-porta-sim-compatible-con-samsung-galaxy-s20?variant=67890254282814)
     Availability: Available
-    Price: 35,00 $ MXN
+    Price: 53,00 $ MXN
   - [Rosa / Dual](https://refaccionestechhouse.mx/products/bandeja-porta-sim-compatible-con-samsung-galaxy-s20?variant=67890254315582)
     Availability: Available
-    Price: 35,00 $ MXN
-- [Pantalla/Display Compatible Con Oppo A72 5g  Pdym20 Incell](https://refaccionestechhouse.mx/products/pantalla-compatible-con-oppo-a72-5g-pdym20-incell): Pantalla Incell para Oppo A72 5G. Imagen y táctil listos para instalar. Envío a todo México y precio de mayoreo para talleres. Compra en Tech House.
-  Updated: 2026-11-22T05:16:08Z
+    Price: 53,00 $ MXN
+- [Pantalla Oppo A72 5G PDYM20 Incell | Display compatible](https://refaccionestechhouse.mx/products/pantalla-compatible-con-oppo-a72-5g-pdym20-incell): Pantalla compatible con Oppo A72 5G PDYM20 Incell: imagen y táctil listos para instalar. Precio de mayoreo para talleres y envío a todo México.
+  Updated: 2026-12-14T03:38:12Z
   Vendor: Refacciones Tech House
   Product Type: Pantalla
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0561/8086/7134/files/D_891124-MLM75344987029_032024-B.jpg?v=1746548175
-  Price: 491,00 $ MXN
+  Price: 307,00 $ MXN
 - [Pantalla/Display para Samsung Galaxy A70 | Calidad Premium SM-A705F](https://refaccionestechhouse.mx/products/pantalla-con-marco-compatible-samsung-galaxy-a70): Pantalla para Samsung Galaxy A70. Imagen y táctil listos para instalar. Envío a todo México y precio de mayoreo para talleres. Compra en Tech House.
-  Updated: 2026-11-22T05:15:36Z
+  Updated: 2026-12-10T03:51:25Z
   Vendor: Refacciones Tech House
   Product Type: Pantalla
   Availability: Available
@@ -695,17 +683,17 @@ Refacciones Tech House es una tienda en línea mexicana especializada en refacci
   - [Incell](https://refaccionestechhouse.mx/products/pantalla-con-marco-compatible-samsung-galaxy-a70?variant=42958557937726)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0561/8086/7134/files/NZ0701F860.jpg?v=1782586793
-    Price: 361,00 $ MXN
+    Price: 453,00 $ MXN
   - [Oled](https://refaccionestechhouse.mx/products/pantalla-con-marco-compatible-samsung-galaxy-a70?variant=42958557970494)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0561/8086/7134/files/NZ0701F713.jpg?v=1782586801
-    Price: 792,00 $ MXN
+    Price: 776,00 $ MXN
   - [Original del Equipo](https://refaccionestechhouse.mx/products/pantalla-con-marco-compatible-samsung-galaxy-a70?variant=42958558003262)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0561/8086/7134/files/NZ0701F838.jpg?v=1782586807
-    Price: 1428,00 $ MXN
+    Price: 1134,00 $ MXN
 - [Pantalla (display) Samsung Galaxy A23 compatible](https://refaccionestechhouse.mx/products/pantalla-compatible-samsung-galaxy-a23): Pantalla display compatible con Samsung Galaxy A23. Imagen y táctil listos para instalar. Envío a todo México y precio de mayoreo para talleres.
-  Updated: 2026-12-05T06:02:02Z
+  Updated: 2026-12-08T01:03:41Z
   Vendor: Refacciones Tech House
   Product Type: Pantalla
   Availability: Available
@@ -713,114 +701,109 @@ Refacciones Tech House es una tienda en línea mexicana especializada en refacci
   - [Incell FHD+](https://refaccionestechhouse.mx/products/pantalla-compatible-samsung-galaxy-a23?variant=42953247981630)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0561/8086/7134/files/NP0702F792.jpg?v=1782408209
-    Price: 435,00 $ MXN
+    Price: 455,00 $ MXN
   - [FHD+](https://refaccionestechhouse.mx/products/pantalla-compatible-samsung-galaxy-a23?variant=42953248014398)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0561/8086/7134/files/NP0702F781.jpg?v=1782408335
-    Price: 530,00 $ MXN
+    Price: 555,00 $ MXN
   - [HD con Marco](https://refaccionestechhouse.mx/products/pantalla-compatible-samsung-galaxy-a23?variant=42953248047166)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0561/8086/7134/files/NZ0702F233.jpg?v=1782408337
-    Price: 485,00 $ MXN
-- [Teclado Macbook Pro 13.3" pulgadas](https://refaccionestechhouse.mx/products/teclado-macbook-pro-13-3-para-a1278-2009-2012-espanol): Teclado compatible con Macbook Pro 13.3" pulgadas - Versión Español. Refacción para tu laptop. Envío a todo México y precio de mayoreo para talleres.
-  Updated: 2026-11-22T05:16:10Z
+    Price: 510,00 $ MXN
+- [Teclado MacBook Pro 13.3" en español | Reemplazo](https://refaccionestechhouse.mx/products/teclado-macbook-pro-13-3-para-a1278-2009-2012-espanol): Teclado compatible con MacBook Pro de 13.3 pulgadas, versión en español. Precio de mayoreo para talleres y envío a todo México.
+  Updated: 2026-12-14T18:30:15Z
   Vendor: Refacciones Tech House
   Product Type: Teclado
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0561/8086/7134/files/NP04010244-1.webp?v=1764273384
-  Price: 342,00 $ MXN
-- [Pantalla/Display compatible con Xiaomi Poco F4](https://refaccionestechhouse.mx/products/pantalla-compatible-con-xiaomi-poco-f4): Pantalla para Poco F4. Imagen y táctil listos para instalar. Envío a todo México y precio de mayoreo para talleres. Compra en Tech House.
-  Updated: 2026-12-06T18:14:35Z
+  Price: 385,00 $ MXN
+- [Pantalla Xiaomi Poco F4 | Display compatible](https://refaccionestechhouse.mx/products/pantalla-compatible-con-xiaomi-poco-f4): Pantalla compatible con Xiaomi Poco F4: imagen y táctil listos para instalar. Precio de mayoreo para talleres y envío a todo México.
+  Updated: 2026-12-14T03:34:42Z
   Vendor: Refacciones Tech House
   Product Type: Pantalla
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0561/8086/7134/files/D_624467-MLM75343694713_032024-B.jpg?v=1746548172
-  Price: 2595,00 $ MXN
+  Price: 2570,00 $ MXN
 - [Pantalla/Display compatible con Honor X9](https://refaccionestechhouse.mx/products/pantalla-compatible-con-huawei-honor-x9): Pantalla para Honor X9. Imagen y táctil listos para instalar. Envío a todo México y precio de mayoreo para talleres. Compra en Tech House.
-  Updated: 2026-12-05T02:47:36Z
+  Updated: 2026-12-08T00:32:10Z
   Vendor: Refacciones Tech House
   Product Type: Pantalla
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0561/8086/7134/files/D_606114-MLM75319722449_032024-B.jpg?v=1746548172
-  Price: 625,00 $ MXN
+  Price: 660,00 $ MXN
 - [Teclado Retroiluminado Macbook Air 13.3" pulgadas](https://refaccionestechhouse.mx/products/teclado-macbook-air-13-3-a2337-iluminado-para-2020-ingles): Teclado Retroiluminado compatible con Macbook Air 13.3" pulgadas - Versión Inglés. Refacción para tu laptop. Compra en Tech House.
-  Updated: 2026-12-02T05:19:46Z
+  Updated: 2026-12-10T03:30:07Z
   Vendor: Refacciones Tech House
   Product Type: Teclado
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0561/8086/7134/files/NP04010773-1.webp?v=1764268760
-  Price: 538,00 $ MXN
-- [Pantalla/Display compatible con Oppo A52 / A72 4G](https://refaccionestechhouse.mx/products/pantalla-compatible-con-oppo-a52-a72-4g): Pantalla compatible con Oppo A52 y A72 4G: módulo completo con buen color y táctil preciso. Refacción de reemplazo para talleres y técnicos.
-  Updated: 2026-11-22T05:15:00Z
+  Price: 605,00 $ MXN
+- [Pantalla Oppo A52/A72 4G | Display compatible](https://refaccionestechhouse.mx/products/pantalla-compatible-con-oppo-a52-a72-4g): Pantalla compatible con Oppo A52/A72 4G: imagen y táctil listos para instalar. Precio de mayoreo para talleres y envío a todo México.
+  Updated: 2026-12-13T03:25:24Z
   Vendor: Refacciones Tech House
   Product Type: Pantalla
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0561/8086/7134/files/D_994184-MLM75212722081_032024-B.jpg?v=1746548170
-  Price: 310,00 $ MXN
+  Price: 453,00 $ MXN
 - [Adhesivo 3M sellado a prueba de agua Apple Watch Series 4/5](https://refaccionestechhouse.mx/products/adhesivo-3m-sellado-prueba-agua-compatible-apple-watch-series-4-5): Compra el adhesivo 3M de repuesto compatible con Apple Watch Series 4 y Series 5. Sellado hermético para modelos de 40 mm y 44 mm. ¡Envío rápido!
-  Updated: 2026-12-06T18:14:46Z
+  Updated: 2026-12-10T03:30:07Z
   Vendor: Refacciones Tech House
   Product Type: Adhesivo
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0561/8086/7134/files/D_703612-MLM54968687057_042023-B.jpg?v=1746548169
-  - [40MM](https://refaccionestechhouse.mx/products/adhesivo-3m-sellado-prueba-agua-compatible-apple-watch-series-4-5?variant=41271546019902)
-    Availability: Not Available
-    Price: 98,72 $ MXN
-  - [44MM](https://refaccionestechhouse.mx/products/adhesivo-3m-sellado-prueba-agua-compatible-apple-watch-series-4-5?variant=41271546052670)
-    Availability: Available
-    Price: 44,00 $ MXN
-- [Pantalla/Display Con Marco Compatible Con Xiaomi Mi 10t 5g](https://refaccionestechhouse.mx/products/pantalla-con-marco-compatible-con-xiaomi-mi-10t-5g): Pantalla para Xiaomi Mi 10T. Imagen y táctil listos para instalar. Envío a todo México y precio de mayoreo para talleres. Compra en Tech House.
-  Updated: 2026-11-22T05:15:42Z
+  Price: 52,00 $ MXN
+- [Pantalla con marco Xiaomi Mi 10t 5G | Display compatible](https://refaccionestechhouse.mx/products/pantalla-con-marco-compatible-con-xiaomi-mi-10t-5g): Pantalla con marco compatible con Xiaomi Mi 10t 5G: imagen y táctil listos para instalar. Precio de mayoreo para talleres y envío a todo México.
+  Updated: 2026-12-14T03:42:30Z
   Vendor: Refacciones Tech House
   Product Type: Pantalla
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0561/8086/7134/files/D_745040-MLM75378264549_032024-B.jpg?v=1746548167
   - [Cosmic Black](https://refaccionestechhouse.mx/products/pantalla-con-marco-compatible-con-xiaomi-mi-10t-5g?variant=41271546150974)
     Availability: Available
-    Price: 1117,00 $ MXN
+    Price: 1071,00 $ MXN
   - [Luna Silver](https://refaccionestechhouse.mx/products/pantalla-con-marco-compatible-con-xiaomi-mi-10t-5g?variant=41271546183742)
     Availability: Available
-    Price: 1142,00 $ MXN
+    Price: 1097,00 $ MXN
 - [Pantalla/Display compatible con MacBook Air 13" A1932 (2018-2019)](https://refaccionestechhouse.mx/products/pantalla-y-tapa-compatible-con-macbook-air-13-2018-a1932): Pantalla para MacBook Air 13 (A1932). Imagen y táctil listos para instalar. Envío a todo México y precio de mayoreo para talleres. Compra en Tech House.
-  Updated: 2026-11-22T05:14:16Z
+  Updated: 2026-12-10T03:50:38Z
   Vendor: Refacciones Tech House
   Product Type: Pantalla
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0561/8086/7134/files/NP0401L080.jpg?v=1773159090
   - [Plateado](https://refaccionestechhouse.mx/products/pantalla-y-tapa-compatible-con-macbook-air-13-2018-a1932?variant=42647165042750)
     Availability: Available
-    Price: 6699,00 $ MXN
+    Price: 7518,00 $ MXN
   - [Gris](https://refaccionestechhouse.mx/products/pantalla-y-tapa-compatible-con-macbook-air-13-2018-a1932?variant=68055772397630)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0561/8086/7134/files/NP0401L079-1_88e65d5e-dcc6-450b-a6af-2853fd9e673b.webp?v=1793913052
-    Price: 6699,00 $ MXN
+    Price: 7518,00 $ MXN
   - [Dorado](https://refaccionestechhouse.mx/products/pantalla-y-tapa-compatible-con-macbook-air-13-2018-a1932?variant=68055772430398)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0561/8086/7134/files/NP0401L081-1_871faba9-0f0f-4c32-9893-d824cc5ce4a0.webp?v=1793917052
-    Price: 6699,00 $ MXN
+    Price: 7518,00 $ MXN
 - [Flex Centro de carga compatible con Macbook Air 11.6" A1465](https://refaccionestechhouse.mx/products/flex-centro-de-carga-compatible-con-macbook-air-11-6-a1465): Centro de carga para MacBook Air 11 (A1465). Recupera la carga y la conexión USB. Envío a todo México y precio de mayoreo para talleres. Compra en Tech House.
-  Updated: 2026-12-06T18:14:45Z
+  Updated: 2026-12-10T03:30:08Z
   Vendor: Refacciones Tech House
   Product Type: Centro de carga
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0561/8086/7134/files/D_685182-MLM75910514061_042024-B.jpg?v=1746548166
-  Price: 608,00 $ MXN
+  Price: 687,00 $ MXN
 - [Flex Centro De Carga Compatible Con iPad Mini 2 / Mini 3](https://refaccionestechhouse.mx/products/flex-centro-de-carga-compatible-con-ipad-mini-2-mini-3): Centro de carga para iPad mini 2 y iPad mini 3. Recupera la carga y la conexión USB. Envío a todo México y precio de mayoreo para talleres.
-  Updated: 2026-12-06T18:14:45Z
+  Updated: 2026-12-10T03:30:09Z
   Vendor: Refacciones Tech House
   Product Type: Centro de carga
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0561/8086/7134/files/D_696500-MLM75910514103_042024-B.jpg?v=1746548165
-  Price: 121,00 $ MXN
+  Price: 49,00 $ MXN
 - [Bandeja Porta Sim Compatible Con Motorola G100 Xt2125](https://refaccionestechhouse.mx/products/bandeja-porta-sim-compatible-con-motorola-g100-xt2125): Bandeja porta SIM para Moto G100. Recupera la lectura de tu chip. Envío a todo México y precio de mayoreo para talleres. Compra en Tech House.
-  Updated: 2026-12-06T18:15:21Z
+  Updated: 2026-12-08T00:32:14Z
   Vendor: Refacciones Tech House
   Product Type: Bandeja SIM
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0561/8086/7134/files/D_753493-MLM75910687631_042024-B.jpg?v=1746548163
   - [Azul Dual](https://refaccionestechhouse.mx/products/bandeja-porta-sim-compatible-con-motorola-g100-xt2125?variant=41271547134014)
     Availability: Available
-    Price: 125,00 $ MXN
+    Price: 130,00 $ MXN
   - [Negro Single](https://refaccionestechhouse.mx/products/bandeja-porta-sim-compatible-con-motorola-g100-xt2125?variant=41271547166782)
     Availability: Available
     Price: 65,00 $ MXN
@@ -829,14 +812,14 @@ Refacciones Tech House es una tienda en línea mexicana especializada en refacci
     Image: https://cdn.shopify.com/s/files/1/0561/8086/7134/files/PO370SP1096-1.jpg?v=1791916063
     Price: 115,00 $ MXN
 - [Flex Centro De Carga Compatible Con iPad 3 A1416](https://refaccionestechhouse.mx/products/flex-centro-de-carga-compatible-con-ipad-3-a1416): Centro de carga para iPad 3. Recupera la carga y la conexión USB. Envío a todo México y precio de mayoreo para talleres. Compra en Tech House.
-  Updated: 2026-12-06T18:14:41Z
+  Updated: 2026-12-10T03:30:10Z
   Vendor: Refacciones Tech House
   Product Type: Centro de carga
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0561/8086/7134/files/D_768092-MLM75910504157_042024-B.jpg?v=1746548162
-  Price: 69,00 $ MXN
-- [Pantalla/Display para Samsung Galaxy A30](https://refaccionestechhouse.mx/products/pantalla-compatible-samsung-galaxy-a30): Pantalla para Samsung Galaxy A30. Imagen y táctil listos para instalar. Envío a todo México y precio de mayoreo para talleres. Compra en Tech House.
-  Updated: 2026-11-22T05:16:27Z
+  Price: 85,00 $ MXN
+- [Display Samsung A30 | Pantalla táctil de reemplazo](https://refaccionestechhouse.mx/products/pantalla-compatible-samsung-galaxy-a30): Pantalla compatible con Samsung Galaxy A30: imagen y táctil listos para instalar. Precio de mayoreo para talleres y envío a todo México.
+  Updated: 2026-12-11T04:47:44Z
   Vendor: Refacciones Tech House
   Product Type: Pantalla
   Availability: Available
@@ -844,51 +827,51 @@ Refacciones Tech House es una tienda en línea mexicana especializada en refacci
   - [Incell FHD+](https://refaccionestechhouse.mx/products/pantalla-compatible-samsung-galaxy-a30?variant=42953594798142)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0561/8086/7134/files/NP0702F319.png?v=1782415379
-    Price: 448,00 $ MXN
+    Price: 310,00 $ MXN
   - [HD con Marco](https://refaccionestechhouse.mx/products/pantalla-compatible-samsung-galaxy-a30?variant=42953594830910)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0561/8086/7134/files/NZ0701F720.jpg?v=1782415384
-    Price: 493,00 $ MXN
+    Price: 722,00 $ MXN
 - [Flex Centro De Carga Compatible Con iPad 7 A2197](https://refaccionestechhouse.mx/products/flex-centro-de-carga-compatible-con-ipad-7-a2197): Centro de carga para iPad 7. Recupera la carga y la conexión USB. Envío a todo México y precio de mayoreo para talleres. Compra en Tech House.
-  Updated: 2026-11-22T05:18:58Z
+  Updated: 2026-12-10T03:30:10Z
   Vendor: Refacciones Tech House
   Product Type: Centro de carga
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0561/8086/7134/files/D_837409-MLM75910504161_042024-B_33f72250-3c5b-43a3-85ab-9361dd117d20.jpg?v=1746548161
   - [Negro](https://refaccionestechhouse.mx/products/flex-centro-de-carga-compatible-con-ipad-7-a2197?variant=41271547330622)
     Availability: Available
-    Price: 74,00 $ MXN
+    Price: 96,00 $ MXN
   - [blanco](https://refaccionestechhouse.mx/products/flex-centro-de-carga-compatible-con-ipad-7-a2197?variant=41271547363390)
     Availability: Not Available
-    Price: 85,00 $ MXN
+    Price: 90,00 $ MXN
 - [Flex de Carga Magsafe compatible con Macbook Pro 15.4 A1398](https://refaccionestechhouse.mx/products/flex-de-carga-magsafe-compatible-con-macbook-pro-15-4-a1398): Centro de carga para MacBook Pro 15 (A1398). Recupera la carga y la conexión USB. Envío a todo México y precio de mayoreo para talleres. Compra en Tech House.
-  Updated: 2026-12-06T18:14:50Z
+  Updated: 2026-12-10T03:34:47Z
   Vendor: Refacciones Tech House
   Product Type: Centro de carga
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0561/8086/7134/files/D_864556-MLM75910514065_042024-B_7dc9392e-f314-4986-b841-af1118f32a82.jpg?v=1746548160
-  Price: 155,00 $ MXN
+  Price: 178,00 $ MXN
 - [Flex Centro De Carga Compatible Con iPad Pro 12.9 (2.ª Gen) A1670 / A1671](https://refaccionestechhouse.mx/products/flex-centro-de-carga-compatible-con-ipad-pro-12-9-a1701): Centro de carga para iPad Pro 12.9 (2ª gen). Recupera la carga y la conexión USB. Envío a todo México y precio de mayoreo para talleres. Compra en Tech House.
-  Updated: 2026-11-22T05:22:21Z
+  Updated: 2026-12-14T19:16:58Z
   Vendor: Refacciones Tech House
   Product Type: Centro de carga
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0561/8086/7134/files/D_719808-MLM75742670652_042024-B_bf9eb411-5515-4490-a0ef-e5588acf48f8.jpg?v=1746548159
-  Price: 204,00 $ MXN
+  Price: 95,00 $ MXN
 - [Bandeja Porta Sim Compatible Con Moto Edge 20 Lite Xt2139](https://refaccionestechhouse.mx/products/bandeja-porta-sim-compatible-con-moto-edge-20-lite-xt2139): Bandeja porta SIM para Moto Edge 20 Lite. Recupera la lectura de tu chip. Envío a todo México y precio de mayoreo para talleres. Compra en Tech House.
-  Updated: 2026-12-06T18:14:45Z
+  Updated: 2026-12-08T00:32:18Z
   Vendor: Refacciones Tech House
   Product Type: Bandeja SIM
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0561/8086/7134/files/D_892573-MLM75742843116_042024-B.jpg?v=1746548158
   - [Gris Dual](https://refaccionestechhouse.mx/products/bandeja-porta-sim-compatible-con-moto-edge-20-lite-xt2139?variant=41271547592766)
     Availability: Available
-    Price: 75,00 $ MXN
+    Price: 80,00 $ MXN
   - [Verde Dual](https://refaccionestechhouse.mx/products/bandeja-porta-sim-compatible-con-moto-edge-20-lite-xt2139?variant=41271547625534)
     Availability: Available
-    Price: 75,00 $ MXN
+    Price: 80,00 $ MXN
 - [Bandeja Porta Sim Compatible Con Motorola E6s Xt2053](https://refaccionestechhouse.mx/products/bandeja-porta-sim-compatible-con-motorola-e6s-xt2053): Bandeja porta SIM para Moto E6s. Recupera la lectura de tu chip. Envío a todo México y precio de mayoreo para talleres. Compra en Tech House.
-  Updated: 2026-11-20T21:18:16Z
+  Updated: 2026-12-10T03:30:10Z
   Vendor: Refacciones Tech House
   Product Type: Bandeja SIM
   Availability: Available
@@ -900,7 +883,7 @@ Refacciones Tech House es una tienda en línea mexicana especializada en refacci
     Availability: Available
     Price: 49,00 $ MXN
 - [Bandeja Porta Sim Compatible Con Motorola E7 Plus Xt2081](https://refaccionestechhouse.mx/products/bandeja-porta-sim-compatible-con-motorola-e7-plus-xt2081): Bandeja porta SIM para Moto E7 Plus. Recupera la lectura de tu chip. Envío a todo México y precio de mayoreo para talleres. Compra en Tech House.
-  Updated: 2026-12-06T18:14:36Z
+  Updated: 2026-12-07T22:04:41Z
   Vendor: Refacciones Tech House
   Product Type: Bandeja SIM
   Availability: Available
@@ -912,7 +895,7 @@ Refacciones Tech House es una tienda en línea mexicana especializada en refacci
     Availability: Available
     Price: 65,00 $ MXN
 - [Bandeja Porta Sim Compatible Con Motorola G60s Xt2133-2](https://refaccionestechhouse.mx/products/bandeja-porta-sim-compatible-con-motorola-g60s-xt2133-2): Bandeja porta SIM para Moto G60s. Recupera la lectura de tu chip. Envío a todo México y precio de mayoreo para talleres. Compra en Tech House.
-  Updated: 2026-12-06T18:15:20Z
+  Updated: 2026-12-07T22:04:41Z
   Vendor: Refacciones Tech House
   Product Type: Bandeja SIM
   Availability: Available
@@ -925,7 +908,7 @@ Refacciones Tech House es una tienda en línea mexicana especializada en refacci
     Image: https://cdn.shopify.com/s/files/1/0561/8086/7134/files/NP09012062-1_12831a38-a99c-4c21-99e4-4d91fb22b3b4.jpg?v=1791485960
     Price: 60,00 $ MXN
 - [Bandeja Porta Sim Compatible Con Moto Edge 30 Fusion Xt2243](https://refaccionestechhouse.mx/products/bandeja-porta-sim-compatible-con-moto-edge-30-fusion-xt2243): Bandeja porta SIM para Moto Edge 30 Fusion. Recupera la lectura de tu chip. Envío a todo México y precio de mayoreo para talleres. Compra en Tech House.
-  Updated: 2026-12-06T18:14:47Z
+  Updated: 2026-12-07T22:04:40Z
   Vendor: Refacciones Tech House
   Product Type: Bandeja SIM
   Availability: Available
@@ -937,7 +920,7 @@ Refacciones Tech House es una tienda en línea mexicana especializada en refacci
     Availability: Available
     Price: 80,00 $ MXN
 - [Bandeja Porta Sim Compatible Con Motorola G32 Xt2235](https://refaccionestechhouse.mx/products/bandeja-porta-sim-compatible-con-motorola-g32-xt2235): Bandeja porta SIM para Moto G32. Recupera la lectura de tu chip. Envío a todo México y precio de mayoreo para talleres. Compra en Tech House.
-  Updated: 2026-12-06T18:14:45Z
+  Updated: 2026-12-07T22:04:23Z
   Vendor: Refacciones Tech House
   Product Type: Bandeja SIM
   Availability: Available
@@ -952,79 +935,79 @@ Refacciones Tech House es una tienda en línea mexicana especializada en refacci
     Availability: Available
     Price: 65,00 $ MXN
 - [Bandeja Porta Sim Compatible Con Xiaomi Redmi Note 8t](https://refaccionestechhouse.mx/products/bandeja-porta-sim-compatible-con-xiaomi-redmi-note-8t): Bandeja porta SIM para Redmi Note 8T. Recupera la lectura de tu chip. Envío a todo México y precio de mayoreo para talleres. Compra en Tech House.
-  Updated: 2026-12-06T18:14:46Z
+  Updated: 2026-12-10T03:30:11Z
   Vendor: Refacciones Tech House
   Product Type: Bandeja SIM
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0561/8086/7134/files/D_713900-MLM75742842850_042024-B_394821c9-9bdc-497c-9183-2ceadb60dcf1.jpg?v=1746548153
   - [Azul Dual](https://refaccionestechhouse.mx/products/bandeja-porta-sim-compatible-con-xiaomi-redmi-note-8t?variant=41271547920446)
     Availability: Available
-    Price: 48,00 $ MXN
+    Price: 42,00 $ MXN
   - [Blanco Dual](https://refaccionestechhouse.mx/products/bandeja-porta-sim-compatible-con-xiaomi-redmi-note-8t?variant=41271547953214)
     Availability: Available
-    Price: 48,00 $ MXN
+    Price: 42,00 $ MXN
   - [Gris Dual](https://refaccionestechhouse.mx/products/bandeja-porta-sim-compatible-con-xiaomi-redmi-note-8t?variant=41271547985982)
     Availability: Available
-    Price: 48,00 $ MXN
+    Price: 42,00 $ MXN
 - [Bandeja Porta Sim Compatible Con Xiaomi Redmi Note 9 Pro (M2003J6B2G)](https://refaccionestechhouse.mx/products/bandeja-porta-sim-compatible-con-xiaomi-redmi-note-9-pro): Bandeja porta SIM para Redmi Note 9 Pro (M2003J6B2G). Recupera la lectura de tu chip. Envío a todo México y precio de mayoreo para talleres. Compra en Tech House.
-  Updated: 2026-12-06T18:14:45Z
+  Updated: 2026-12-10T03:30:12Z
   Vendor: Refacciones Tech House
   Product Type: Bandeja SIM
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0561/8086/7134/files/D_926988-MLM75742842830_042024-B_52427e93-523e-470d-b0e0-a68f9f464c99.jpg?v=1746548152
   - [Blanco Dual](https://refaccionestechhouse.mx/products/bandeja-porta-sim-compatible-con-xiaomi-redmi-note-9-pro?variant=41271548117054)
     Availability: Available
-    Price: 39,00 $ MXN
+    Price: 51,00 $ MXN
   - [Gris Dual](https://refaccionestechhouse.mx/products/bandeja-porta-sim-compatible-con-xiaomi-redmi-note-9-pro?variant=41271548149822)
     Availability: Available
-    Price: 39,00 $ MXN
+    Price: 45,00 $ MXN
   - [Verde Dual](https://refaccionestechhouse.mx/products/bandeja-porta-sim-compatible-con-xiaomi-redmi-note-9-pro?variant=41271548182590)
     Availability: Available
-    Price: 39,00 $ MXN
+    Price: 45,00 $ MXN
 - [Pantalla/Display compatible con Realme 3 RMX1821](https://refaccionestechhouse.mx/products/pantalla-compatible-con-realme-3-para-rmx1821-incell): Pantalla para Realme 3. Imagen y táctil listos para instalar. Envío a todo México y precio de mayoreo para talleres. Compra en Tech House.
-  Updated: 2026-12-01T19:53:28Z
+  Updated: 2026-12-10T03:30:13Z
   Vendor: Refacciones Tech House
   Product Type: Pantalla
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0561/8086/7134/files/D_937991-MLM75380564017_032024-B.jpg?v=1746548152
-  Price: 343,00 $ MXN
+  Price: 327,00 $ MXN
 - [Pantalla (display) Moto E7 2020 compatible](https://refaccionestechhouse.mx/products/pantalla-compatible-motorola-moto-e7-2020-incell): Pantalla display compatible con Motorola Moto E7 (2020). Imagen y táctil listos para instalar. Envío a todo México y precio de mayoreo para talleres.
-  Updated: 2026-12-05T02:43:41Z
+  Updated: 2026-12-10T03:30:13Z
   Vendor: Refacciones Tech House
   Product Type: Pantalla
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0561/8086/7134/files/D_768646-MLM75531669769_042024-B_a7f491cf-21c6-4981-aeaa-046f5d50a747.jpg?v=1746548152
-  Price: 1339,00 $ MXN
+  Price: 854,00 $ MXN
 - [Adhesivo compatible con Batería de iPhone 8 Plus A1864](https://refaccionestechhouse.mx/products/adhesivo-para-bateria-de-iphone-8-plus-a1864-premium): Adhesivo compatible con Batería de iPhone 8 Plus A1864. Refacción para tu equipo. Envío a todo México y precio de mayoreo para talleres. Compra en Tech House.
-  Updated: 2026-11-22T05:19:34Z
+  Updated: 2026-12-13T20:40:51Z
   Vendor: Refacciones Tech House
   Product Type: Adhesivo
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0561/8086/7134/files/D_702375-MLM54874340776_042023-B.jpg?v=1746548151
-  Price: 109,00 $ MXN
+  Price: 33,00 $ MXN
 - [Adhesivo para Batería de iPhone 12 Pro Max](https://refaccionestechhouse.mx/products/adhesivo-bateria-iphone-12-pro-max-pull-tabs): Adhesivo de doble cara con pestañas de extracción para batería de iPhone 12 Pro Max. Asegura una fijación profesional y segura. Compatible con modelos A2411, A2342.
-  Updated: 2026-11-22T05:19:30Z
+  Updated: 2026-12-13T17:09:49Z
   Vendor: Refacciones Tech House
   Product Type: Adhesivo
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0561/8086/7134/files/NT01320024-1.jpg?v=1778090716
-  Price: 144,00 $ MXN
+  Price: 41,00 $ MXN
 - [Pantalla/Display para Vivo Y11S | 6.51" HD+ | Modelo V2028](https://refaccionestechhouse.mx/products/pantalla-compatible-vivo-y11s-v2028-hd): Pantalla Incell para Vivo Y11s. Imagen y táctil listos para instalar. Envío a todo México y precio de mayoreo para talleres. Compra en Tech House.
-  Updated: 2026-12-05T06:02:32Z
+  Updated: 2026-12-10T03:30:14Z
   Vendor: Refacciones Tech House
   Product Type: Pantalla
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0561/8086/7134/files/D_907202-MLM75197202372_032024-B.jpg?v=1746548149
-  Price: 332,00 $ MXN
+  Price: 207,00 $ MXN
 - [Sticker Adhesivo iMac 27" A1419 2012-2017 | Kit Profesional](https://refaccionestechhouse.mx/products/sticker-adhesivo-imac-27-a1419-2012-2017): Kit de adhesivos precortados para sellar la pantalla de tu iMac 27 pulgadas A1419. Calidad técnica para modelos 2012 a 2017. ¡Asegura tu pantalla con calidad de fábrica!
-  Updated: 2026-12-06T04:07:09Z
+  Updated: 2026-12-10T03:30:15Z
   Vendor: Refacciones Tech House
   Product Type: Adhesivo
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0561/8086/7134/files/D_747244-MLM53499948289_012023-B_f57b9eda-2041-42be-8875-573b6b75bf15.jpg?v=1725380623
-  Price: 171,00 $ MXN
+  Price: 155,00 $ MXN
 - [Pantalla/Display para Moto G41 4G | Reemplazo Incell y Oled XT2167-2](https://refaccionestechhouse.mx/products/pantalla-compatible-motorola-moto-g41-4g-xt2167-2): Pantalla para Moto G41 (XT2167). Imagen y táctil listos para instalar. Envío a todo México y precio de mayoreo para talleres. Compra en Tech House.
-  Updated: 2026-12-05T06:03:59Z
+  Updated: 2026-12-08T01:03:18Z
   Vendor: Refacciones Tech House
   Product Type: Pantalla
   Availability: Available
@@ -1032,13 +1015,13 @@ Refacciones Tech House es una tienda en línea mexicana especializada en refacci
   - [Incell](https://refaccionestechhouse.mx/products/pantalla-compatible-motorola-moto-g41-4g-xt2167-2?variant=42935055745086)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0561/8086/7134/files/NP1403F616.jpg?v=1781735750
-    Price: 1050,00 $ MXN
+    Price: 1110,00 $ MXN
   - [Oled](https://refaccionestechhouse.mx/products/pantalla-compatible-motorola-moto-g41-4g-xt2167-2?variant=42935055777854)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0561/8086/7134/files/NP1403F501.jpg?v=1781735754
-    Price: 1945,00 $ MXN
+    Price: 2060,00 $ MXN
 - [Pantalla/Display para Samsung Galaxy A30s | Calidad Premium SM-A307F](https://refaccionestechhouse.mx/products/pantalla-compatible-samsung-galaxy-a30s): Pantalla para Samsung Galaxy A30s. Imagen y táctil listos para instalar. Envío a todo México y precio de mayoreo para talleres. Compra en Tech House.
-  Updated: 2026-12-06T18:15:32Z
+  Updated: 2026-12-10T03:51:22Z
   Vendor: Refacciones Tech House
   Product Type: Pantalla
   Availability: Available
@@ -1046,13 +1029,13 @@ Refacciones Tech House es una tienda en línea mexicana especializada en refacci
   - [Incell](https://refaccionestechhouse.mx/products/pantalla-compatible-samsung-galaxy-a30s?variant=42953637658686)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0561/8086/7134/files/NP0702F863.jpg?v=1782416154
-    Price: 348,00 $ MXN
+    Price: 509,00 $ MXN
   - [Oled](https://refaccionestechhouse.mx/products/pantalla-compatible-samsung-galaxy-a30s?variant=42953637691454)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0561/8086/7134/files/NZ0701F673.jpg?v=1782416157
-    Price: 325,00 $ MXN
+    Price: 476,00 $ MXN
 - [Pantalla/Display para Samsung Galaxy A20](https://refaccionestechhouse.mx/products/pantalla-compatible-samsung-galaxy-a20): Pantalla para Samsung Galaxy A20. Imagen y táctil listos para instalar. Envío a todo México y precio de mayoreo para talleres. Compra en Tech House.
-  Updated: 2026-12-06T18:15:20Z
+  Updated: 2026-12-10T03:51:21Z
   Vendor: Refacciones Tech House
   Product Type: Pantalla
   Availability: Available
@@ -1060,140 +1043,134 @@ Refacciones Tech House es una tienda en línea mexicana especializada en refacci
   - [Incell / sin Marco](https://refaccionestechhouse.mx/products/pantalla-compatible-samsung-galaxy-a20?variant=42948588437566)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0561/8086/7134/files/NP0702F585.jpg?v=1782342546
-    Price: 238,00 $ MXN
+    Price: 232,00 $ MXN
   - [Oled / con Marco](https://refaccionestechhouse.mx/products/pantalla-compatible-samsung-galaxy-a20?variant=42948588470334)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0561/8086/7134/files/NZ0701F719.jpg?v=1782342551
-    Price: 499,00 $ MXN
+    Price: 378,00 $ MXN
   - [Oled / sin Marco](https://refaccionestechhouse.mx/products/pantalla-compatible-samsung-galaxy-a20?variant=42948588503102)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0561/8086/7134/files/NP0702F327.jpg?v=1782342558
-    Price: 409,00 $ MXN
+    Price: 334,00 $ MXN
 - [Camara Trasera Compatible Con Xiaomi Mi Mix 2s M1803d5xa](https://refaccionestechhouse.mx/products/camara-trasera-compatible-con-xiaomi-mi-mix-2s-m1803d5xa): Cámara trasera para Xiaomi Mi Mix 2S. Recupera fotos y videos nítidos. Envío a todo México y precio de mayoreo para talleres. Compra en Tech House.
-  Updated: 2026-12-06T18:14:36Z
+  Updated: 2026-12-10T03:30:15Z
   Vendor: Refacciones Tech House
   Product Type: Cámara trasera
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0561/8086/7134/files/D_621222-MLM75917555574_042024-B.jpg?v=1746548144
-  Price: 275,00 $ MXN
+  Price: 167,00 $ MXN
 - [Camara Trasera Compatible Con Xiaomi Poco F1 M1805e10a](https://refaccionestechhouse.mx/products/camara-trasera-compatible-con-xiaomi-poco-f1-m1805e10a): Cámara trasera para Poco F1. Recupera fotos y videos nítidos. Envío a todo México y precio de mayoreo para talleres. Compra en Tech House.
-  Updated: 2026-12-06T18:14:46Z
+  Updated: 2026-12-10T03:30:16Z
   Vendor: Refacciones Tech House
   Product Type: Cámara trasera
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0561/8086/7134/files/D_887989-MLM75917555522_042024-B.jpg?v=1746548144
-  Price: 494,00 $ MXN
+  Price: 291,00 $ MXN
 - [Camara Trasera Compatible Con Xiaomi Mi A3 M1906f9sh](https://refaccionestechhouse.mx/products/camara-trasera-compatible-con-xiaomi-mi-a3-m1906f9sh): Cámara trasera para Xiaomi Mi A3. Recupera fotos y videos nítidos. Envío a todo México y precio de mayoreo para talleres. Compra en Tech House.
-  Updated: 2026-12-06T18:14:40Z
+  Updated: 2026-12-10T03:30:16Z
   Vendor: Refacciones Tech House
   Product Type: Cámara trasera
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0561/8086/7134/files/D_653989-MLM75917564998_042024-B.jpg?v=1746548144
-  Price: 462,00 $ MXN
+  Price: 265,00 $ MXN
 - [Camara Trasera Compatible Con Xiaomi Redmi Note 8 M1908c3j](https://refaccionestechhouse.mx/products/camara-trasera-compatible-con-xiaomi-redmi-note-8-m1908c3j): Cámara trasera para Redmi Note 8. Recupera fotos y videos nítidos. Envío a todo México y precio de mayoreo para talleres. Compra en Tech House.
-  Updated: 2026-11-22T05:21:48Z
+  Updated: 2026-12-10T03:30:16Z
   Vendor: Refacciones Tech House
   Product Type: Cámara trasera
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0561/8086/7134/files/D_731609-MLM75917565066_042024-B.jpg?v=1746548143
-  Price: 243,00 $ MXN
+  Price: 231,00 $ MXN
 - [Camara Trasera Compatible Con Xiaomi Mi 9 Se M1903f2g](https://refaccionestechhouse.mx/products/camara-trasera-compatible-con-xiaomi-mi-9-se-m1903f2g): Cámara trasera para Xiaomi Mi 9 SE. Recupera fotos y videos nítidos. Envío a todo México y precio de mayoreo para talleres. Compra en Tech House.
-  Updated: 2026-12-06T18:14:46Z
+  Updated: 2026-12-10T03:30:18Z
   Vendor: Refacciones Tech House
   Product Type: Cámara trasera
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0561/8086/7134/files/D_793251-MLM75917555566_042024-B.jpg?v=1746548143
-  Price: 285,00 $ MXN
+  Price: 175,00 $ MXN
 - [Camara Trasera Compatible Con Xiaomi Redmi Note 11 4g](https://refaccionestechhouse.mx/products/camara-trasera-compatible-con-xiaomi-redmi-note-11-4g): Cámara trasera para Redmi Note 11 4G. Recupera fotos y videos nítidos. Envío a todo México y precio de mayoreo para talleres. Compra en Tech House.
-  Updated: 2026-12-06T18:14:45Z
+  Updated: 2026-12-08T00:32:25Z
   Vendor: Refacciones Tech House
   Product Type: Cámara trasera
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0561/8086/7134/files/D_621401-MLM75917531210_042024-B.jpg?v=1746548142
-  Price: 265,00 $ MXN
+  Price: 280,00 $ MXN
 - [Camara Trasera Compatible Con Xiaomi Redmi Note 6 Pro](https://refaccionestechhouse.mx/products/camara-trasera-compatible-con-xiaomi-redmi-note-6-pro): Cámara trasera para Redmi Note 6 Pro. Recupera fotos y videos nítidos. Envío a todo México y precio de mayoreo para talleres. Compra en Tech House.
-  Updated: 2026-12-06T18:14:37Z
+  Updated: 2026-12-10T03:30:18Z
   Vendor: Refacciones Tech House
   Product Type: Cámara trasera
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0561/8086/7134/files/D_735121-MLM75917531170_042024-B.jpg?v=1746548142
-  Price: 244,00 $ MXN
+  Price: 141,00 $ MXN
 - [Camara Trasera Compatible Con Xiaomi Redmi Note 8 Pro](https://refaccionestechhouse.mx/products/camara-trasera-compatible-con-xiaomi-redmi-note-8-pro): Cámara trasera para Redmi Note 8 Pro. Recupera fotos y videos nítidos. Envío a todo México y precio de mayoreo para talleres. Compra en Tech House.
-  Updated: 2026-12-06T18:14:45Z
+  Updated: 2026-12-10T03:30:18Z
   Vendor: Refacciones Tech House
   Product Type: Cámara trasera
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0561/8086/7134/files/D_636548-MLM75917531180_042024-B.jpg?v=1746548141
-  Price: 589,00 $ MXN
+  Price: 356,00 $ MXN
 - [Camara Trasera Compatible Con Xiaomi Redmi 5 Plus Meg7](https://refaccionestechhouse.mx/products/camara-trasera-compatible-con-xiaomi-redmi-5-plus-meg7): Cámara trasera para Redmi 5 Plus. Recupera fotos y videos nítidos. Envío a todo México y precio de mayoreo para talleres. Compra en Tech House.
-  Updated: 2026-12-06T18:14:46Z
+  Updated: 2026-12-10T03:30:19Z
   Vendor: Refacciones Tech House
   Product Type: Cámara trasera
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0561/8086/7134/files/D_943378-MLM75917531176_042024-B.jpg?v=1746548141
-  Price: 380,00 $ MXN
+  Price: 197,00 $ MXN
 - [Camara Trasera Compatible Con Xiaomi Redmi S2 M1803e6g](https://refaccionestechhouse.mx/products/camara-trasera-compatible-con-xiaomi-redmi-s2-m1803e6g): Cámara trasera para Redmi S2. Recupera fotos y videos nítidos. Envío a todo México y precio de mayoreo para talleres. Compra en Tech House.
-  Updated: 2026-12-06T18:14:37Z
+  Updated: 2026-12-10T03:30:19Z
   Vendor: Refacciones Tech House
   Product Type: Cámara trasera
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0561/8086/7134/files/D_810852-MLM75917565002_042024-B.jpg?v=1746548141
-  Price: 228,00 $ MXN
+  Price: 139,00 $ MXN
 - [Bandeja Porta Sim Compatible Con Oppo Reno 5 Lite Cph2205](https://refaccionestechhouse.mx/products/bandeja-porta-sim-compatible-con-oppo-reno-5-lite-cph2205): Bandeja porta SIM para Oppo Reno 5 Lite. Recupera la lectura de tu chip. Envío a todo México y precio de mayoreo para talleres. Compra en Tech House.
-  Updated: 2026-12-06T04:07:13Z
+  Updated: 2026-12-10T17:16:50Z
   Vendor: Refacciones Tech House
   Product Type: Bandeja SIM
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0561/8086/7134/files/D_654406-MLM76092722059_042024-B.jpg?v=1746548140
-  - [Negro Dual](https://refaccionestechhouse.mx/products/bandeja-porta-sim-compatible-con-oppo-reno-5-lite-cph2205?variant=41271549296702)
-    Availability: Not Available
-    Price: 112,26 $ MXN
-  - [Negro](https://refaccionestechhouse.mx/products/bandeja-porta-sim-compatible-con-oppo-reno-5-lite-cph2205?variant=67822073577534)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0561/8086/7134/files/NP20003171-1.jpg?v=1791308732
-    Price: 39,00 $ MXN
+  Price: 55,00 $ MXN
 - [Camara Trasera Compatible Con Xiaomi Redmi Note 9c](https://refaccionestechhouse.mx/products/camara-trasera-compatible-con-xiaomi-redmi-note-9c): Cámara trasera para Redmi Note 9C. Recupera fotos y videos nítidos. Envío a todo México y precio de mayoreo para talleres. Compra en Tech House.
-  Updated: 2026-11-22T05:23:00Z
+  Updated: 2026-12-10T03:30:20Z
   Vendor: Refacciones Tech House
   Product Type: Cámara trasera
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0561/8086/7134/files/D_985789-MLM75917555572_042024-B.jpg?v=1746548140
-  Price: 240,00 $ MXN
+  Price: 90,00 $ MXN
 - [Camara Trasera Compatible Con Xiaomi Poco F3 M2012k11ag](https://refaccionestechhouse.mx/products/camara-trasera-compatible-con-xiaomi-poco-f3-m2012k11ag): Cámara trasera para Poco F3. Recupera fotos y videos nítidos. Envío a todo México y precio de mayoreo para talleres. Compra en Tech House.
-  Updated: 2026-12-06T18:14:46Z
+  Updated: 2026-12-08T00:32:28Z
   Vendor: Refacciones Tech House
   Product Type: Cámara trasera
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0561/8086/7134/files/D_692392-MLM75917555514_042024-B.jpg?v=1746548139
-  Price: 330,00 $ MXN
+  Price: 345,00 $ MXN
 - [Camara Trasera Compatible Con Xiaomi Mi Note 10 M2002f4LG](https://refaccionestechhouse.mx/products/camara-trasera-compatible-con-xiaomi-mi-note-10-m2002f4lg): Cámara trasera para Xiaomi Mi Note 10. Recupera fotos y videos nítidos. Envío a todo México y precio de mayoreo para talleres. Compra en Tech House.
-  Updated: 2026-12-06T18:14:53Z
+  Updated: 2026-12-08T00:43:44Z
   Vendor: Refacciones Tech House
   Product Type: Cámara trasera
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0561/8086/7134/files/D_859429-MLM75917531174_042024-B_a41cf6ec-f3c6-408a-9ecc-c4bae10add99.jpg?v=1746548139
-  Price: 335,00 $ MXN
+  Price: 350,00 $ MXN
 - [Bandeja Porta Sim Compatible Con Realme Narzo 50a Rmx3430](https://refaccionestechhouse.mx/products/bandeja-porta-sim-compatible-con-realme-narzo-50a-rmx3430): Bandeja porta SIM para Realme Narzo 50A. Recupera la lectura de tu chip. Envío a todo México y precio de mayoreo para talleres. Compra en Tech House.
-  Updated: 2026-12-06T18:14:35Z
+  Updated: 2026-12-08T00:32:29Z
   Vendor: Refacciones Tech House
   Product Type: Bandeja SIM
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0561/8086/7134/files/D_689271-MLM76092971243_042024-B.jpg?v=1746548138
   - [Azul Dual](https://refaccionestechhouse.mx/products/bandeja-porta-sim-compatible-con-realme-narzo-50a-rmx3430?variant=41271549427774)
     Availability: Available
-    Price: 55,00 $ MXN
+    Price: 60,00 $ MXN
   - [Negro Dual](https://refaccionestechhouse.mx/products/bandeja-porta-sim-compatible-con-realme-narzo-50a-rmx3430?variant=41271549460542)
     Availability: Available
-    Price: 55,00 $ MXN
+    Price: 60,00 $ MXN
 - [Camara Trasera Compatible Con Xiaomi Mi 9 M1902f1g](https://refaccionestechhouse.mx/products/camara-trasera-compatible-con-xiaomi-mi-9-m1902f1g): Cámara trasera para Xiaomi Mi 9. Recupera fotos y videos nítidos. Envío a todo México y precio de mayoreo para talleres. Compra en Tech House.
-  Updated: 2026-12-06T18:14:54Z
+  Updated: 2026-12-10T03:36:43Z
   Vendor: Refacciones Tech House
   Product Type: Cámara trasera
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0561/8086/7134/files/D_773538-MLM75917555518_042024-B_e5b8aa45-27e2-4430-b05b-14b536bfcdba.jpg?v=1746548137
-  Price: 850,00 $ MXN
+  Price: 586,00 $ MXN
 - [Bandeja Porta Sim Compatible Con Realme 10 Rmx3630](https://refaccionestechhouse.mx/products/bandeja-porta-sim-compatible-con-realme-10-rmx3630): Bandeja porta SIM para Realme 10. Recupera la lectura de tu chip. Envío a todo México y precio de mayoreo para talleres. Compra en Tech House.
-  Updated: 2026-12-06T18:14:46Z
+  Updated: 2026-12-07T22:04:09Z
   Vendor: Refacciones Tech House
   Product Type: Bandeja SIM
   Availability: Available
@@ -1205,52 +1182,49 @@ Refacciones Tech House es una tienda en línea mexicana especializada en refacci
     Availability: Available
     Price: 65,00 $ MXN
 - [Bandeja Porta Sim Compatible Con One Plus Nord Ac2001](https://refaccionestechhouse.mx/products/bandeja-porta-sim-compatible-con-one-plus-nord-ac2001): Bandeja porta SIM para OnePlus Nord. Recupera la lectura de tu chip. Envío a todo México y precio de mayoreo para talleres. Compra en Tech House.
-  Updated: 2026-12-06T04:06:56Z
+  Updated: 2026-12-10T03:30:21Z
   Vendor: Refacciones Tech House
   Product Type: Bandeja SIM
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0561/8086/7134/files/D_957063-MLM76092756105_042024-B_96ba2f57-086f-40cb-9f93-762731dd0b00.jpg?v=1746548136
   - [Azul Dual](https://refaccionestechhouse.mx/products/bandeja-porta-sim-compatible-con-one-plus-nord-ac2001?variant=41271549657150)
     Availability: Available
-    Price: 33,00 $ MXN
+    Price: 55,00 $ MXN
   - [Gris Dual](https://refaccionestechhouse.mx/products/bandeja-porta-sim-compatible-con-one-plus-nord-ac2001?variant=41271549689918)
     Availability: Available
-    Price: 33,00 $ MXN
+    Price: 55,00 $ MXN
 - [Bandeja Porta Sim Compatible Con Realme 7 Rmx2155](https://refaccionestechhouse.mx/products/bandeja-porta-sim-compatible-con-realme-7-rmx2155): Bandeja porta SIM para Realme 7. Recupera la lectura de tu chip. Envío a todo México y precio de mayoreo para talleres. Compra en Tech House.
-  Updated: 2026-12-06T18:14:36Z
+  Updated: 2026-12-10T03:30:21Z
   Vendor: Refacciones Tech House
   Product Type: Bandeja SIM
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0561/8086/7134/files/D_788967-MLM76092756019_042024-B.jpg?v=1746548135
   - [Azul Dual](https://refaccionestechhouse.mx/products/bandeja-porta-sim-compatible-con-realme-7-rmx2155?variant=41271549722686)
     Availability: Available
-    Price: 19,00 $ MXN
-  - [Azul Fuerte Dual](https://refaccionestechhouse.mx/products/bandeja-porta-sim-compatible-con-realme-7-rmx2155?variant=41271549755454)
-    Availability: Available
-    Price: 29,00 $ MXN
+    Price: 51,00 $ MXN
   - [Negro Dual](https://refaccionestechhouse.mx/products/bandeja-porta-sim-compatible-con-realme-7-rmx2155?variant=41271549788222)
     Availability: Available
     Price: 19,00 $ MXN
   - [Blanco](https://refaccionestechhouse.mx/products/bandeja-porta-sim-compatible-con-realme-7-rmx2155?variant=67859969572926)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0561/8086/7134/files/NP20008584-1_1869277a-cca1-4d90-8f1b-a0aa85826104.jpg?v=1791645224
-    Price: 19,00 $ MXN
-- [Pantalla/Display Compatible Con Huawei Honor 20 Pro](https://refaccionestechhouse.mx/products/pantalla-compatible-con-huawei-honor-20-pro): Pantalla para Honor 20 Pro. Imagen y táctil listos para instalar. Envío a todo México y precio de mayoreo para talleres. Compra en Tech House.
-  Updated: 2026-11-22T05:15:29Z
+    Price: 45,00 $ MXN
+- [Pantalla Huawei Honor 20 Pro | Display compatible](https://refaccionestechhouse.mx/products/pantalla-compatible-con-huawei-honor-20-pro): Pantalla compatible con Huawei Honor 20 Pro: imagen y táctil listos para instalar. Precio de mayoreo para talleres y envío a todo México.
+  Updated: 2026-12-14T03:39:41Z
   Vendor: Refacciones Tech House
   Product Type: Pantalla
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0561/8086/7134/files/D_684954-MLM75295923691_032024-B.jpg?v=1746548135
-  Price: 1195,00 $ MXN
+  Price: 896,00 $ MXN
 - [Pantalla Poco X4 GT 22041216G compatible](https://refaccionestechhouse.mx/products/pantalla-compatible-con-xiaomi-poco-x4-gt-22041216g): Pantalla display compatible con Xiaomi Poco X4 GT (22041216G). Imagen y táctil listos para instalar. Envío a todo México y precio de mayoreo para talleres.
-  Updated: 2026-12-05T02:43:23Z
+  Updated: 2026-12-07T22:04:07Z
   Vendor: Refacciones Tech House
   Product Type: Pantalla
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0561/8086/7134/files/D_915326-MLM75407724947_032024-B.jpg?v=1746548133
   Price: 680,00 $ MXN
 - [Pantalla/Display para Moto G200 | Reemplazo Incell y Oled XT2141-1](https://refaccionestechhouse.mx/products/pantalla-compatible-moto-g200-xt2141-1-incell-oled): Pantalla para Moto G200. Imagen y táctil listos para instalar. Envío a todo México y precio de mayoreo para talleres. Compra en Tech House.
-  Updated: 2026-11-20T21:45:56Z
+  Updated: 2026-12-08T01:03:18Z
   Vendor: Refacciones Tech House
   Product Type: Pantalla
   Availability: Available
@@ -1258,41 +1232,27 @@ Refacciones Tech House es una tienda en línea mexicana especializada en refacci
   - [Incell](https://refaccionestechhouse.mx/products/pantalla-compatible-moto-g200-xt2141-1-incell-oled?variant=42934758801470)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0561/8086/7134/files/NP1403F606.jpg?v=1781719469
-    Price: 640,00 $ MXN
+    Price: 675,00 $ MXN
   - [Oled](https://refaccionestechhouse.mx/products/pantalla-compatible-moto-g200-xt2141-1-incell-oled?variant=42934758834238)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0561/8086/7134/files/NP1403F504.jpg?v=1781719474
-    Price: 965,00 $ MXN
-- [Pantalla/Display con Marco para Samsung Galaxy A02s | HD+ SM-A025M](https://refaccionestechhouse.mx/products/pantalla-con-marco-samsung-galaxy-a02s-sm-a025m-hd): Pantalla para Samsung Galaxy A02s (con marco). Imagen y táctil listos para instalar. Envío a todo México y precio de mayoreo para talleres.
-  Updated: 2026-11-20T21:18:25Z
-  Vendor: Refacciones Tech House
-  Product Type: Pantalla
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0561/8086/7134/files/NZ0702F111.jpg?v=1782230630
-  - [Incell FHD+](https://refaccionestechhouse.mx/products/pantalla-con-marco-samsung-galaxy-a02s-sm-a025m-hd?variant=42941643948094)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0561/8086/7134/files/NZ0702F111.jpg?v=1782230630
-    Price: 375,00 $ MXN
-  - [FHD+](https://refaccionestechhouse.mx/products/pantalla-con-marco-samsung-galaxy-a02s-sm-a025m-hd?variant=42941643980862)
-    Availability: Not Available
-    Image: https://cdn.shopify.com/s/files/1/0561/8086/7134/files/NP0702F851.jpg?v=1782230633
-    Price: 500,00 $ MXN
+    Price: 1015,00 $ MXN
 - [Pantalla (display) Honor X5 Plus WOD-LX1 LCD](https://refaccionestechhouse.mx/products/pantalla-compatible-con-honor-x5-plus-wod-lx1-lcd): Pantalla display LCD compatible con Honor X5 Plus (WOD-LX1). Imagen y táctil listos para instalar. Envío a todo México y precio de mayoreo para talleres.
-  Updated: 2026-12-06T04:06:55Z
+  Updated: 2026-12-08T00:32:31Z
   Vendor: Refacciones Tech House
   Product Type: Pantalla
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0561/8086/7134/files/D_874599-MLM76424295428_052024-B.jpg?v=1746548128
-  Price: 455,00 $ MXN
+  Price: 475,00 $ MXN
 - [Adhesivo compatible con Batería iPhone 13 Mini](https://refaccionestechhouse.mx/products/adhesivo-para-bateria-iphone-13-mini): Adhesivo compatible con Batería iPhone 13 Mini. Refacción para tu equipo. Envío a todo México y precio de mayoreo para talleres. Compra en Tech House.
-  Updated: 2026-11-20T21:18:25Z
+  Updated: 2026-12-13T19:44:57Z
   Vendor: Refacciones Tech House
   Product Type: Adhesivo
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0561/8086/7134/files/D_730794-MLM76536993644_052024-B.jpg?v=1746548127
   Price: 65,00 $ MXN
-- [Pantalla compatible con Samsung Galaxy A35 | Tech House](https://refaccionestechhouse.mx/products/pantalla-compatible-samsung-galaxy-a35): ¿Pantalla rota, estrellada o con fallas en el táctil de tu Samsung Galaxy A35? Recupera de inmediato los colores vivos y la respuesta táctil precisa de tu smartphone con este repuesto de grado profesional disponible con o sin marco. Características y Beneficios Opciones de Tecnología: Disponible en paneles Incell, OLED y Calidad Original que aseguran tonos estables y un correcto nivel de brillo diario. Respuesta Táctil Fluida: Integra un digitalizador de alta precisión que responde al instante y sin retrasos al escribir o navegar por tus redes. Montaje a la Medida: Versiones con o sin marco que garantizan un calce milimétrico de 6.6" pulgadas, evitando filtraciones de luz laterales. Especificaciones Técnicas Tipo de Refacción: Módulo completo de pantalla. Tamaño de Pantalla: 6.6” pulgadas. Tecnología del Panel: Opciones en Incell / OLED / OEM / Calidad Original del equipo. Resolución Nativa: 1080 x 2340 píxeles Modelos Compatibles: SM-A356E, SM-A356E/DS, SM-A356B, SM-A356B/DS, SM-A356U, SM-A356U1. ¡No dejes tu teléfono en el olvido! Añade tu pantalla para Samsung Galaxy A35 al carrito hoy mismo y vuelve a disfrutar de tu equipo al 100%.
-  Updated: 2026-12-06T06:03:26Z
+- [Pantalla compatible con Samsung Galaxy A35 | Tech House](https://refaccionestechhouse.mx/products/pantalla-compatible-samsung-galaxy-a35): Pantalla compatible con Samsung Galaxy A35. Envío a todo México y precio de mayoreo para talleres. Compra en Tech House.
+  Updated: 2026-12-15T00:52:39Z
   Vendor: Refacciones Tech House
   Product Type: Pantalla
   Availability: Available
@@ -1300,15 +1260,15 @@ Refacciones Tech House es una tienda en línea mexicana especializada en refacci
   - [Negro / Incell / con Marco](https://refaccionestechhouse.mx/products/pantalla-compatible-samsung-galaxy-a35?variant=42954312777790)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0561/8086/7134/files/NP20005189.jpg?v=1782431178
-    Price: 605,00 $ MXN
+    Price: 635,00 $ MXN
   - [Negro / Oled / sin Marco](https://refaccionestechhouse.mx/products/pantalla-compatible-samsung-galaxy-a35?variant=42954312876094)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0561/8086/7134/files/NP0703F677.jpg?v=1782431187
-    Price: 2370,00 $ MXN
+    Price: 2515,00 $ MXN
   - [Negro / OEM / con Marco](https://refaccionestechhouse.mx/products/pantalla-compatible-samsung-galaxy-a35?variant=42954312908862)
     Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/0561/8086/7134/files/NZ0702F998.jpg?v=1782431196
-    Price: 2460,00 $ MXN
+    Price: 2610,00 $ MXN
   - [Negro / Original del Equipo / sin Marco](https://refaccionestechhouse.mx/products/pantalla-compatible-samsung-galaxy-a35?variant=42954313007166)
     Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/0561/8086/7134/files/GH82-34224A.jpg?v=1782431204
@@ -1316,108 +1276,108 @@ Refacciones Tech House es una tienda en línea mexicana especializada en refacci
   - [Azul / OEM / con Marco](https://refaccionestechhouse.mx/products/pantalla-compatible-samsung-galaxy-a35?variant=42954313171006)
     Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/0561/8086/7134/files/NZ0702F995.jpg?v=1782431211
-    Price: 2430,00 $ MXN
+    Price: 2575,00 $ MXN
   - [Azul Claro / OEM / con Marco](https://refaccionestechhouse.mx/products/pantalla-compatible-samsung-galaxy-a35?variant=42954313433150)
     Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/0561/8086/7134/files/NZ0702F899.jpg?v=1782431216
-    Price: 2505,00 $ MXN
+    Price: 2655,00 $ MXN
   - [Púrpura / OEM / con Marco](https://refaccionestechhouse.mx/products/pantalla-compatible-samsung-galaxy-a35?variant=42954313695294)
     Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/0561/8086/7134/files/NZ0702F997.jpg?v=1782431237
-    Price: 2460,00 $ MXN
+    Price: 2610,00 $ MXN
 - [Pantalla/Display con Marco Xiaomi Redmi 13C LCD (23100RN82L)](https://refaccionestechhouse.mx/products/pantalla-c-marco-compatible-con-xiaomi-redmi-13c-lcd): Pantalla LCD para Redmi 13C (23100RN82L). Imagen y táctil listos para instalar. Envío a todo México y precio de mayoreo para talleres. Compra en Tech House.
-  Updated: 2026-12-06T04:07:01Z
+  Updated: 2026-12-08T00:32:31Z
   Vendor: Refacciones Tech House
   Product Type: Pantalla
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0561/8086/7134/files/D_NQ_NP_2X_899101-MLM90757940596_082025-F.webp?v=1761261281
-  Price: 455,00 $ MXN
+  Price: 480,00 $ MXN
 - [Pantalla/Display LCD compatible con Xiaomi Redmi 13 / Poco C65](https://refaccionestechhouse.mx/products/pantalla-lcd-compatible-xiaomi-redmi-13-poco-c65): Pantalla LCD para Redmi 13 y Poco C65. Imagen y táctil listos para instalar. Envío a todo México y precio de mayoreo para talleres. Compra en Tech House.
-  Updated: 2026-12-06T18:14:45Z
+  Updated: 2026-12-08T00:32:32Z
   Vendor: Refacciones Tech House
   Product Type: Pantalla
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0561/8086/7134/files/NP1420F005-1.jpg?v=1779205172
-  Price: 385,00 $ MXN
+  Price: 405,00 $ MXN
 - [Adhesivo compatible con Batería iPhone XS](https://refaccionestechhouse.mx/products/adhesivo-para-bateria-iphone-xs): Adhesivo compatible con Batería iPhone XS. Refacción para tu equipo. Envío a todo México y precio de mayoreo para talleres. Compra en Tech House.
-  Updated: 2026-11-22T05:19:35Z
+  Updated: 2026-12-12T23:15:40Z
   Vendor: Refacciones Tech House
   Product Type: Adhesivo
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0561/8086/7134/files/D_774323-MLM76735847155_052024-B.jpg?v=1746548120
-  Price: 229,00 $ MXN
+  Price: 33,00 $ MXN
 - [Adhesivo compatible con Batería de iPhone 11 Pro Max](https://refaccionestechhouse.mx/products/adhesivo-para-bateria-iphone-11-pro-max): Adhesivo compatible con Batería de iPhone 11 Pro Max. Refacción para tu equipo. Envío a todo México y precio de mayoreo para talleres. Compra en Tech House.
-  Updated: 2026-12-06T04:07:09Z
+  Updated: 2026-12-10T03:30:23Z
   Vendor: Refacciones Tech House
   Product Type: Adhesivo
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0561/8086/7134/files/D_887259-MLM76735854881_052024-B.jpg?v=1746548119
-  Price: 140,00 $ MXN
+  Price: 40,00 $ MXN
 - [Pantalla/Display para OPPO A78 5G | Repuesto Incell](https://refaccionestechhouse.mx/products/pantalla-compatible-con-oppo-a78-5g): Pantalla para Oppo A78 5G. Imagen y táctil listos para instalar. Envío a todo México y precio de mayoreo para talleres. Compra en Tech House.
-  Updated: 2026-12-06T04:06:51Z
+  Updated: 2026-12-15T00:17:07Z
   Vendor: Refacciones Tech House
   Product Type: Pantalla
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0561/8086/7134/files/D_763392-MLM76424282762_052024-B.jpg?v=1746548118
-  Price: 330,00 $ MXN
+  Price: 345,00 $ MXN
 - [Adhesivo compatible con batería iPhone 13](https://refaccionestechhouse.mx/products/adhesivo-para-bateria-iphone-13): Adhesivo compatible con batería iPhone 13. Refacción para tu equipo. Envío a todo México y precio de mayoreo para talleres. Compra en Tech House.
-  Updated: 2026-11-25T09:53:54Z
+  Updated: 2026-12-10T17:16:51Z
   Vendor: Refacciones Tech House
   Product Type: Adhesivo
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0561/8086/7134/files/D_757623-MLM76735847159_052024-B.jpg?v=1746548117
   Price: 65,00 $ MXN
 - [Adhesivo compatible con Batería de iPhone 11 Pro](https://refaccionestechhouse.mx/products/adhesivo-para-bateria-iphone-11-pro): Adhesivo compatible con Batería de iPhone 11 Pro. Refacción para tu equipo. Envío a todo México y precio de mayoreo para talleres. Compra en Tech House.
-  Updated: 2026-11-25T06:41:02Z
+  Updated: 2026-12-10T03:30:23Z
   Vendor: Refacciones Tech House
   Product Type: Adhesivo
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0561/8086/7134/files/D_849733-MLM76537167208_052024-B.jpg?v=1746548115
-  Price: 140,00 $ MXN
+  Price: 35,00 $ MXN
 - [Adhesivo para Batería de iPhone XS Max | Tiras de Sujeción](https://refaccionestechhouse.mx/products/adhesivo-bateria-iphone-xs-max-pull-tabs): Compra el adhesivo de doble cara para batería de iPhone XS Max. Incluye pestañas de extracción elásticas para una reparación segura y profesional. Ajuste perfecto garantizado.
-  Updated: 2026-11-22T05:19:26Z
+  Updated: 2026-12-10T03:30:24Z
   Vendor: Refacciones Tech House
   Product Type: Adhesivo
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0561/8086/7134/files/D_932272-MLM76735847161_052024-B.jpg?v=1746548113
-  Price: 140,00 $ MXN
+  Price: 33,00 $ MXN
 - [Adhesivo compatible con Batería de iPhone 13 Pro](https://refaccionestechhouse.mx/products/adhesivo-para-bateria-iphone-13-pro): Adhesivo compatible con Batería de iPhone 13 Pro. Refacción para tu equipo. Envío a todo México y precio de mayoreo para talleres. Compra en Tech House.
-  Updated: 2026-11-25T07:55:04Z
+  Updated: 2026-12-07T22:03:56Z
   Vendor: Refacciones Tech House
   Product Type: Adhesivo
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0561/8086/7134/files/D_914817-MLM76735854879_052024-B.jpg?v=1746548106
   Price: 65,00 $ MXN
 - [Pantalla/Display compatible con Honor X6A LCD](https://refaccionestechhouse.mx/products/pantalla-compatible-con-huawei-honor-x6a-lcd): Pantalla LCD para Honor X6a. Imagen y táctil listos para instalar. Envío a todo México y precio de mayoreo para talleres. Compra en Tech House.
-  Updated: 2026-12-06T04:06:58Z
+  Updated: 2026-12-08T22:14:56Z
   Vendor: Refacciones Tech House
   Product Type: Pantalla
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0561/8086/7134/files/D_908289-MLM76424282768_052024-B.jpg?v=1746548105
-  Price: 345,00 $ MXN
+  Price: 360,00 $ MXN
 - [Pantalla (display) Moto G7 Power XT1955 compatible](https://refaccionestechhouse.mx/products/pantalla-compatible-motorola-moto-g7-power-xt1955-incell): Pantalla display compatible con Motorola Moto G7 Power (XT1955). Imagen y táctil listos para instalar. Envío a todo México.
-  Updated: 2026-12-05T02:43:32Z
+  Updated: 2026-12-10T03:30:24Z
   Vendor: Refacciones Tech House
   Product Type: Pantalla
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0561/8086/7134/files/D_768612-MLM75233009310_032024-B.jpg?v=1746548103
-  Price: 480,00 $ MXN
-- [Pantalla/Display compatible con Vivo Y20](https://refaccionestechhouse.mx/products/pantalla-compatible-con-vivo-y20-v2027): Pantalla para Vivo Y20. Imagen y táctil listos para instalar. Envío a todo México y precio de mayoreo para talleres. Compra en Tech House.
-  Updated: 2026-12-05T06:03:43Z
+  Price: 450,00 $ MXN
+- [Pantalla Vivo Y20 V2027 | Display táctil completo](https://refaccionestechhouse.mx/products/pantalla-compatible-con-vivo-y20-v2027): Pantalla compatible con Vivo Y20 (V2027): imagen y táctil listos para instalar. Precio de mayoreo para talleres y envío a todo México.
+  Updated: 2026-12-11T05:26:41Z
   Vendor: Refacciones Tech House
   Product Type: Pantalla
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0561/8086/7134/files/D_951757-MLM75234098554_032024-B.jpg?v=1746548102
-  Price: 392,00 $ MXN
-- [Pantalla/Display compatible con Huawei P40 Lite JNY-L21A Premium](https://refaccionestechhouse.mx/products/pantalla-compatible-con-huawei-p40-lite-jny-l21a-premium): Pantalla para Huawei P40 Lite y Huawei Nova 7i (premium). Imagen y táctil listos para instalar. Envío a todo México y precio de mayoreo para talleres.
-  Updated: 2026-11-22T05:14:22Z
+  Price: 320,00 $ MXN
+- [Pantalla Huawei P40 Lite JNY-L21A Premium | Display compatible](https://refaccionestechhouse.mx/products/pantalla-compatible-con-huawei-p40-lite-jny-l21a-premium): Pantalla compatible con Huawei P40 Lite JNY-L21A Premium: imagen y táctil listos para instalar. Precio de mayoreo para talleres y envío a todo México.
+  Updated: 2026-12-13T03:24:44Z
   Vendor: Refacciones Tech House
   Product Type: Pantalla
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0561/8086/7134/files/D_605330-MLM75380916237_032024-B.jpg?v=1746548101
-  Price: 505,00 $ MXN
-- [Pantalla/Display para Samsung Galaxy A10s](https://refaccionestechhouse.mx/products/pantalla-compatible-samsung-galaxy-a10s-sm-a107m): Pantalla para Samsung Galaxy A10s. Imagen y táctil listos para instalar. Envío a todo México y precio de mayoreo para talleres. Compra en Tech House.
-  Updated: 2026-11-22T05:15:07Z
+  Price: 485,00 $ MXN
+- [Pantalla Samsung Galaxy A10s | Display compatible](https://refaccionestechhouse.mx/products/pantalla-compatible-samsung-galaxy-a10s-sm-a107m): Pantalla compatible con Samsung Galaxy A10s: imagen y táctil listos para instalar. Precio de mayoreo para talleres y envío a todo México.
+  Updated: 2026-12-14T03:36:09Z
   Vendor: Refacciones Tech House
   Product Type: Pantalla
   Availability: Available
@@ -1425,64 +1385,60 @@ Refacciones Tech House es una tienda en línea mexicana especializada en refacci
   - [Con Marco / Incell FHD+](https://refaccionestechhouse.mx/products/pantalla-compatible-samsung-galaxy-a10s-sm-a107m?variant=42943494094910)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0561/8086/7134/files/NP0702F858.jpg?v=1782251501
-    Price: 340,00 $ MXN
+    Price: 235,00 $ MXN
   - [Con Marco / FHD+](https://refaccionestechhouse.mx/products/pantalla-compatible-samsung-galaxy-a10s-sm-a107m?variant=42943494127678)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0561/8086/7134/files/NZ0701F681.jpg?v=1782251504
-    Price: 450,00 $ MXN
-  - [Sin Marco / Incell FHD+](https://refaccionestechhouse.mx/products/pantalla-compatible-samsung-galaxy-a10s-sm-a107m?variant=42943494160446)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0561/8086/7134/files/NP0702F857.jpg?v=1782251510
-    Price: 360,00 $ MXN
+    Price: 658,00 $ MXN
 - [Adhesivo compatible con Batería de iPhone 12 Mini](https://refaccionestechhouse.mx/products/adhesivo-para-bateria-de-iphone-12-mini-a2399-premium): Adhesivo compatible con Batería de iPhone 12 Mini. Refacción para tu equipo. Envío a todo México y precio de mayoreo para talleres. Compra en Tech House.
-  Updated: 2026-11-25T05:33:26Z
+  Updated: 2026-12-10T03:30:26Z
   Vendor: Refacciones Tech House
   Product Type: Adhesivo
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0561/8086/7134/files/D_910864-MLM54869977237_042023-B.jpg?v=1746548098
-  Price: 144,00 $ MXN
-- [Pantalla/Display compatible con Xiaomi Poco M3](https://refaccionestechhouse.mx/products/pantalla-compatible-con-xiaomi-poco-m3-m2010j19cg): Pantalla para Poco M3. Imagen y táctil listos para instalar. Envío a todo México y precio de mayoreo para talleres. Compra en Tech House.
-  Updated: 2026-11-22T05:14:17Z
+  Price: 41,00 $ MXN
+- [Pantalla Xiaomi Poco M3 | Display compatible](https://refaccionestechhouse.mx/products/pantalla-compatible-con-xiaomi-poco-m3-m2010j19cg): Pantalla compatible con Xiaomi Poco M3: imagen y táctil listos para instalar. Precio de mayoreo para talleres y envío a todo México.
+  Updated: 2026-12-14T03:44:25Z
   Vendor: Refacciones Tech House
   Product Type: Pantalla
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0561/8086/7134/files/D_608400-MLM75173881948_032024-B.jpg?v=1746548097
-  Price: 520,00 $ MXN
+  Price: 761,00 $ MXN
 - [Pantalla (display) Honor X8 compatible | Tech House](https://refaccionestechhouse.mx/products/pantalla-compatible-con-huawei-honor-x8-jsn-l22): Pantalla display compatible con Honor X8. Imagen y táctil listos para instalar. Envío a todo México y precio de mayoreo para talleres.
-  Updated: 2026-12-06T04:06:51Z
+  Updated: 2026-12-09T17:15:06Z
   Vendor: Refacciones Tech House
   Product Type: Pantalla
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0561/8086/7134/files/NP0902F676.png?v=1746548097
-  Price: 515,00 $ MXN
+  Price: 540,00 $ MXN
 - [Adhesivo Batería de iPhone 12 Pro A2407 Premium](https://refaccionestechhouse.mx/products/adhesivo-para-bateria-de-iphone-12-pro-a2407-premium): Adhesivo compatible con Batería de iPhone 12 Pro A2407 Premium. Refacción para tu equipo. Envío a todo México y precio de mayoreo para talleres.
-  Updated: 2026-11-25T06:33:23Z
+  Updated: 2026-12-10T03:30:40Z
   Vendor: Refacciones Tech House
   Product Type: Adhesivo
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0561/8086/7134/files/D_621272-MLM54874293826_042023-B_af559fc7-5010-4928-b7bb-5d44ab49773a.jpg?v=1746548096
-  Price: 144,00 $ MXN
-- [Pantalla/Display compatible con Xiaomi Mi 8 Lite M1808D2TT Premium](https://refaccionestechhouse.mx/products/pantalla-compatible-con-xiaomi-mi-8-lite-m1808d2tt-premium): Pantalla para Xiaomi Mi 8 Lite. Imagen y táctil listos para instalar. Envío a todo México y precio de mayoreo para talleres. Compra en Tech House.
-  Updated: 2026-11-22T05:14:49Z
+  Price: 47,00 $ MXN
+- [Pantalla Xiaomi Mi 8 Lite M1808D2TT Premium | Display compatible](https://refaccionestechhouse.mx/products/pantalla-compatible-con-xiaomi-mi-8-lite-m1808d2tt-premium): Pantalla compatible con Xiaomi Mi 8 Lite M1808D2TT Premium: imagen y táctil listos para instalar. Precio de mayoreo para talleres y envío a todo México.
+  Updated: 2026-12-14T03:34:38Z
   Vendor: Refacciones Tech House
   Product Type: Pantalla
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0561/8086/7134/files/D_957015-MLA71536677586_092023-B.jpg?v=1746548095
-  Price: 403,00 $ MXN
-- [Pantalla/Display C/ Marco Compatible Con Huawei Mate 40 Pro Noh-nx9](https://refaccionestechhouse.mx/products/pantalla-c-marco-compatible-con-huawei-mate-40-pro-noh-nx9): Pantalla para Huawei Mate 40 Pro. Imagen y táctil listos para instalar. Envío a todo México y precio de mayoreo para talleres. Compra en Tech House.
-  Updated: 2026-12-01T19:53:12Z
+  Price: 589,00 $ MXN
+- [Pantalla C/marco Huawei Mate 40 Pro NOH-NX9 | Display compatible](https://refaccionestechhouse.mx/products/pantalla-c-marco-compatible-con-huawei-mate-40-pro-noh-nx9): Pantalla C/marco compatible con Huawei Mate 40 Pro NOH-NX9: imagen y táctil listos para instalar. Precio de mayoreo para talleres y envío a todo México.
+  Updated: 2026-12-13T03:25:25Z
   Vendor: Refacciones Tech House
   Product Type: Pantalla
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0561/8086/7134/files/D_989457-MLM75255127164_032024-B.jpg?v=1746548095
   - [Negro](https://refaccionestechhouse.mx/products/pantalla-c-marco-compatible-con-huawei-mate-40-pro-noh-nx9?variant=41271552868414)
     Availability: Available
-    Price: 2943,00 $ MXN
+    Price: 2883,00 $ MXN
   - [Silver](https://refaccionestechhouse.mx/products/pantalla-c-marco-compatible-con-huawei-mate-40-pro-noh-nx9?variant=41271552901182)
     Availability: Available
-    Price: 2943,00 $ MXN
+    Price: 2883,00 $ MXN
 - [Pantalla/Display para Samsung Galaxy A22 4G](https://refaccionestechhouse.mx/products/pantalla-compatible-samsung-galaxy-a22-4g): Pantalla para Samsung Galaxy A22. Imagen y táctil listos para instalar. Envío a todo México y precio de mayoreo para talleres. Compra en Tech House.
-  Updated: 2026-12-05T06:02:58Z
+  Updated: 2026-12-09T23:36:53Z
   Vendor: Refacciones Tech House
   Product Type: Pantalla
   Availability: Available
@@ -1490,17 +1446,13 @@ Refacciones Tech House es una tienda en línea mexicana especializada en refacci
   - [Incell / con Marco](https://refaccionestechhouse.mx/products/pantalla-compatible-samsung-galaxy-a22-4g?variant=42953136537662)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0561/8086/7134/files/NP0702F862.jpg?v=1782406243
-    Price: 510,00 $ MXN
+    Price: 535,00 $ MXN
   - [Incell / sin Marco](https://refaccionestechhouse.mx/products/pantalla-compatible-samsung-galaxy-a22-4g?variant=42953136570430)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0561/8086/7134/files/NP0702F861.jpg?v=1782406167
-    Price: 450,00 $ MXN
-  - [Oled / con Marco](https://refaccionestechhouse.mx/products/pantalla-compatible-samsung-galaxy-a22-4g?variant=42953136603198)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0561/8086/7134/files/NZ0702F100.jpg?v=1782406331
-    Price: 1690,00 $ MXN
-- [Pantalla/Display Motorola Moto E7 Power](https://refaccionestechhouse.mx/products/pantalla-compatible-motorola-moto-e7-power-incell): Pantalla para Moto E7 Power. Imagen y táctil listos para instalar. Envío a todo México y precio de mayoreo para talleres. Compra en Tech House.
-  Updated: 2026-12-06T06:04:44Z
+    Price: 475,00 $ MXN
+- [Display Moto E7 Power | Pantalla táctil completa](https://refaccionestechhouse.mx/products/pantalla-compatible-motorola-moto-e7-power-incell): Pantalla compatible con Motorola Moto E7 Power (2021): imagen y táctil listos para instalar. Precio de mayoreo y envío a todo México.
+  Updated: 2026-12-11T04:49:12Z
   Vendor: Refacciones Tech House
   Product Type: Pantalla
   Availability: Available
@@ -1508,13 +1460,13 @@ Refacciones Tech House es una tienda en línea mexicana especializada en refacci
   - [Amoled](https://refaccionestechhouse.mx/products/pantalla-compatible-motorola-moto-e7-power-incell?variant=42928748888126)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0561/8086/7134/files/NP1403F497.jpg?v=1781565015
-    Price: 1388,00 $ MXN
+    Price: 914,00 $ MXN
   - [Incell](https://refaccionestechhouse.mx/products/pantalla-compatible-motorola-moto-e7-power-incell?variant=42928748920894)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0561/8086/7134/files/NP1403F551.jpg?v=1781565022
-    Price: 572,00 $ MXN
+    Price: 645,00 $ MXN
 - [Adhesivo 3M sellado a prueba de agua Apple Watch Series 7](https://refaccionestechhouse.mx/products/adhesivo-3m-sellado-prueba-agua-apple-watch-series-7): Compra el adhesivo 3M de repuesto para Apple Watch Series 7. Sellado hermético a prueba de agua para modelos de 41 mm y 45 mm (A2475, A2476, A2477, A2478). ¡Envío rápido!
-  Updated: 2026-11-20T21:18:32Z
+  Updated: 2026-12-15T00:17:17Z
   Vendor: Refacciones Tech House
   Product Type: Adhesivo
   Availability: Available
@@ -1527,29 +1479,29 @@ Refacciones Tech House es una tienda en línea mexicana especializada en refacci
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0561/8086/7134/files/45MM_5a559964-241d-4f3b-932b-0bde1550c861.webp?v=1764694780
     Price: 80,00 $ MXN
-- [Pantalla/Display compatible con ZTE Blade A53 LCD](https://refaccionestechhouse.mx/products/pantalla-compatible-con-zte-blade-a53-lcd): Pantalla LCD para ZTE Blade A53. Imagen y táctil listos para instalar. Envío a todo México y precio de mayoreo para talleres. Compra en Tech House.
-  Updated: 2026-11-20T21:18:32Z
+- [Pantalla ZTE Blade A53 LCD | Display compatible](https://refaccionestechhouse.mx/products/pantalla-compatible-con-zte-blade-a53-lcd): Pantalla compatible con ZTE Blade A53 LCD: imagen y táctil listos para instalar. Precio de mayoreo para talleres y envío a todo México.
+  Updated: 2026-12-13T03:24:37Z
   Vendor: Refacciones Tech House
   Product Type: Pantalla
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0561/8086/7134/files/NP0102F592.webp?v=1762458608
-  Price: 452,80 $ MXN
+  Price: 475,00 $ MXN
 - [Pantalla Poco F5 LCD compatible | Tech House](https://refaccionestechhouse.mx/products/pantalla-compatible-con-xiaomi-poco-f5-lcd): Pantalla display LCD compatible con Xiaomi Poco F5. Imagen y táctil listos para instalar. Envío a todo México y precio de mayoreo para talleres.
-  Updated: 2026-12-05T02:43:37Z
+  Updated: 2026-12-08T00:32:45Z
   Vendor: Refacciones Tech House
   Product Type: Pantalla
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0561/8086/7134/files/D_629437-MLM77295039275_062024-B.jpg?v=1746548091
-  Price: 500,00 $ MXN
-- [Pantalla/Display Samsung Galaxy M34 5g | Refacciones Tech House](https://refaccionestechhouse.mx/products/pantalla-compatible-con-samsung-galaxy-m34-5g-oled): Pantalla OLED para Samsung Galaxy M34 5G. Imagen y táctil listos para instalar. Envío a todo México y precio de mayoreo para talleres. Compra en Tech House.
-  Updated: 2026-11-20T21:18:33Z
+  Price: 525,00 $ MXN
+- [Pantalla Samsung Galaxy M34 5G OLED | Display compatible](https://refaccionestechhouse.mx/products/pantalla-compatible-con-samsung-galaxy-m34-5g-oled): Pantalla compatible con Samsung Galaxy M34 5G OLED: imagen y táctil listos para instalar. Precio de mayoreo para talleres y envío a todo México.
+  Updated: 2026-12-14T03:34:55Z
   Vendor: Refacciones Tech House
   Product Type: Pantalla
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0561/8086/7134/files/D_837447-MLM77295039161_062024-B.jpg?v=1746548090
-  Price: 1795,00 $ MXN
+  Price: 1900,00 $ MXN
 - [Hilo de Molibdeno de Alta Tenacidad](https://refaccionestechhouse.mx/products/hilo-de-molibdeno-para-separar-glass-display-100m): Hilo de Molibdeno de Alta Tenacidad. Herramienta profesional para técnicos en reparación. Envío a todo México y precio de mayoreo para talleres.
-  Updated: 2026-12-03T09:27:56Z
+  Updated: 2026-12-07T22:03:45Z
   Vendor: Refacciones Tech House
   Product Type: Consumible de reparación
   Availability: Available
@@ -1581,759 +1533,843 @@ Refacciones Tech House es una tienda en línea mexicana especializada en refacci
   - [0.035mm](https://refaccionestechhouse.mx/products/hilo-de-molibdeno-para-separar-glass-display-100m?variant=41271553753150)
     Availability: Available
     Price: 165,00 $ MXN
-[List Continued](https://refaccionestechhouse.mx/a/llms-agent/llms.txt?shop=a3509a-3.myshopify.com&type=PRODUCTS&cursor=eyJsYXN0X2lkIjo3NjYzMTYzMjQ0NjA2LCJsYXN0X3ZhbHVlIjoiNzY2MzE2MzI0NDYwNiJ9)
+- [Pantalla/Display compatible con Honor V40 Amoled](https://refaccionestechhouse.mx/products/pantalla-compatible-con-huawei-honor-v40-amoled): Pantalla AMOLED para Honor V40. Imagen y táctil listos para instalar. Envío a todo México y precio de mayoreo para talleres. Compra en Tech House.
+  Updated: 2026-12-08T00:32:46Z
+  Vendor: Refacciones Tech House
+  Product Type: Pantalla
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0561/8086/7134/files/D_848578-MLM77295055479_062024-B.jpg?v=1746548089
+  Price: 1585,00 $ MXN
+- [Pantalla/Display Compatible Con Realme C67 Rmx3890 Lcd](https://refaccionestechhouse.mx/products/pantalla-compatible-con-realme-c67-rmx3890-lcd): Pantalla LCD para Realme C67. Imagen y táctil listos para instalar. Envío a todo México y precio de mayoreo para talleres. Compra en Tech House.
+  Updated: 2026-12-08T00:32:46Z
+  Vendor: Refacciones Tech House
+  Product Type: Pantalla
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0561/8086/7134/files/D_747938-MLM77082866888_062024-B.jpg?v=1746548089
+  Price: 610,00 $ MXN
+- [Pantalla AMOLED sin marco Infinix Zero 30 X6731B](https://refaccionestechhouse.mx/products/pantalla-compatible-con-telefono-infinix-zero-30-amoled): Pantalla AMOLED sin marco compatible con Infinix Zero 30 X6731B: imagen y táctil listos para instalar. Precio de mayoreo para talleres y envío a todo México.
+  Updated: 2026-12-14T03:34:51Z
+  Vendor: Infinix
+  Product Type: Pantalla
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0561/8086/7134/files/D_940966-MLM77297264879_062024-B.jpg?v=1746548089
+  Price: 2295,00 $ MXN
+- [Pantalla ZTE Blade A34 LCD | Display táctil completo](https://refaccionestechhouse.mx/products/pantalla-compatible-con-zte-blade-a34-lcd): Pantalla LCD compatible con ZTE Blade A34: imagen y táctil listos para instalar. Precio de mayoreo para talleres y envío a todo México.
+  Updated: 2026-12-11T05:26:41Z
+  Vendor: Refacciones Tech House
+  Product Type: Pantalla
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0561/8086/7134/files/NP0102F591-1.webp?v=1762458310
+  Price: 545,00 $ MXN
+- [Pantalla Externa Plegable Moto Razr 5G | Display compatible](https://refaccionestechhouse.mx/products/pantalla-externa-compatible-motorola-moto-razr-5g-xt2071-oled): Pantalla Externa Plegable compatible con Moto Razr 5G: imagen y táctil listos para instalar. Precio de mayoreo para talleres y envío a todo México.
+  Updated: 2026-12-13T03:25:21Z
+  Vendor: Refacciones Tech House
+  Product Type: Pantalla
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0561/8086/7134/files/D_761088-MLM78300568191_082024-B.jpg?v=1746548088
+  Price: 2735,00 $ MXN
+- [Pantalla ZTE Axon 40 Lite LCD | Display táctil completo](https://refaccionestechhouse.mx/products/pantalla-compatible-con-zte-axon-40-lite-5g-lcd): Pantalla LCD compatible con ZTE Axon 40 Lite 5G: imagen y táctil listos para instalar. Precio de mayoreo para talleres y envío a todo México.
+  Updated: 2026-12-11T04:47:48Z
+  Vendor: Refacciones Tech House
+  Product Type: Pantalla
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0561/8086/7134/files/D_NQ_NP_2X_881547-MLM86357255960_062025-F.webp?v=1761581491
+  Price: 610,00 $ MXN
+- [Pantalla/Display Compatible Con Xiaomi Redmi Note 12 4g/5g Oled](https://refaccionestechhouse.mx/products/pantalla-compatible-con-xiaomi-redmi-note-12-4g-5g-oled): Pantalla OLED para Redmi Note 12. Imagen y táctil listos para instalar. Envío a todo México y precio de mayoreo para talleres. Compra en Tech House.
+  Updated: 2026-12-08T00:32:50Z
+  Vendor: Refacciones Tech House
+  Product Type: Pantalla
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0561/8086/7134/files/D_692059-MLM77295033659_062024-B.jpg?v=1746548086
+  Price: 1105,00 $ MXN
+- [Cámara Frontal compatible con Xiaomi Mi 10 Lite M2002J9G](https://refaccionestechhouse.mx/products/camara-frontal-compatible-con-xiaomi-mi-10-lite-m2002j9g): Cámara frontal para Xiaomi Mi 10 Lite. Recupera tus selfies y videollamadas. Envío a todo México y precio de mayoreo para talleres. Compra en Tech House.
+  Updated: 2026-12-10T03:30:28Z
+  Vendor: Refacciones Tech House
+  Product Type: Cámara frontal
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0561/8086/7134/files/D_831413-MLM77302351155_062024-B.jpg?v=1746548085
+  Price: 191,00 $ MXN
+- [Cámara Frontal compatible con Xiaomi Redmi 7 M1810F6LG](https://refaccionestechhouse.mx/products/camara-frontal-compatible-con-xiaomi-redmi-7-m1810f6lg): Cámara frontal para Redmi 7. Recupera tus selfies y videollamadas. Envío a todo México y precio de mayoreo para talleres. Compra en Tech House.
+  Updated: 2026-12-10T03:30:29Z
+  Vendor: Refacciones Tech House
+  Product Type: Cámara frontal
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0561/8086/7134/files/D_924491-MLM77090032276_062024-B.jpg?v=1746548085
+  Price: 91,00 $ MXN
+- [Cámara Frontal compatible con Huawei Honor V20 PCT-L29](https://refaccionestechhouse.mx/products/camara-frontal-compatible-con-huawei-honor-v20-pct-l29): Cámara frontal para Honor V20 y Honor View 20. Recupera tus selfies y videollamadas. Envío a todo México y precio de mayoreo para talleres.
+  Updated: 2026-12-10T03:30:29Z
+  Vendor: Refacciones Tech House
+  Product Type: Cámara frontal
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0561/8086/7134/files/D_879763-MLM77090039268_062024-B.jpg?v=1746548085
+  Price: 107,00 $ MXN
+- [Display Xiaomi Mi Note 10 M1910F4G AMOLED | Pantalla compatible](https://refaccionestechhouse.mx/products/pantalla-compatible-con-xiaomi-mi-note-10-m1910f4g-amoled): Pantalla AMOLED compatible con Xiaomi Mi Note 10 (M1910F4G): imagen y táctil listos para instalar. Precio de mayoreo para talleres y envío a todo México.
+  Updated: 2026-12-11T05:29:50Z
+  Vendor: Refacciones Tech House
+  Product Type: Pantalla
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0561/8086/7134/files/D_881688-MLM77295038951_062024-B_85f2264f-6f44-4a36-a037-ec9d62efb660.jpg?v=1746548084
+  Price: 1295,00 $ MXN
+- [Pantalla Samsung Galaxy M30s/M30/M31 Incell | Display compatible](https://refaccionestechhouse.mx/products/pantalla-compatible-con-samsung-galaxy-m30s-m30-m31-incell): Pantalla compatible con Samsung Galaxy M30s/M30/M31 Incell: imagen y táctil listos para instalar. Precio de mayoreo para talleres y envío a todo México.
+  Updated: 2026-12-13T03:25:19Z
+  Vendor: Refacciones Tech House
+  Product Type: Pantalla
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0561/8086/7134/files/D_653686-MLM77295055483_062024-B.jpg?v=1746548084
+  Price: 434,00 $ MXN
+[List Continued](https://refaccionestechhouse.mx/a/llms-agent/llms.txt?shop=a3509a-3.myshopify.com&type=PRODUCTS&cursor=eyJsYXN0X2lkIjo3NjYzMTYzODY3MTk4LCJsYXN0X3ZhbHVlIjoiNzY2MzE2Mzg2NzE5OCJ9)
 
 ## Collections
 
 - [Microscopios, Monitores, Cámaras y más](https://refaccionestechhouse.mx/collections/microscopios-trinoculares): Microscopios, Monitores, Cámaras y más en Tech House: refacciones para técnicos con envío a todo México y precio de mayoreo para talleres.
-  Updated: 2026-11-20T21:17:46Z
+  Updated: 2026-12-09T23:22:48Z
   Total Products: 38
 - [Máquinas Cortadoras de Hidrogel](https://refaccionestechhouse.mx/collections/corte-e-instalacion-de-micas-de-hidrogel): Máquinas cortadoras de micas de hidrogel para taller: corta protectores a la medida de cualquier modelo. Equipo profesional para tu negocio.
-  Updated: 2026-11-20T21:17:46Z
+  Updated: 2026-12-09T23:25:07Z
   Total Products: 9
 - [Forward (selección anterior)](https://refaccionestechhouse.mx/collections/forward-anterior): Refacciones para Forward Machine Factory: pantallas, baterías, centros de carga y más para reparación. Calidad garantizada para tu taller. Envío a todo México.
-  Updated: 2026-12-03T18:47:26Z
+  Updated: 2026-12-09T23:22:49Z
   Total Products: 70
 - [Baterías](https://refaccionestechhouse.mx/collections/baterias): Baterías: refacciones para celulares con garantía, envío a todo México y precio de mayoreo para talleres. Compra en Tech House.
-  Updated: 2026-12-06T18:37:14Z
+  Updated: 2026-12-14T12:18:08Z
   Total Products: 795
 - [Baterías para iPhone](https://refaccionestechhouse.mx/collections/baterias-para-iphone): Batería y pila para iPhone de reemplazo por modelo (iPhone X y más), en calidad compatible u original. Refacciones para talleres y técnicos.
-  Updated: 2026-11-22T12:14:05Z
+  Updated: 2026-12-10T15:36:36Z
   Total Products: 146
 - [Baterías para Apple Watch](https://refaccionestechhouse.mx/collections/baterias-para-apple-watch): Batería para Apple Watch de reemplazo por serie. Recupera la autonomía de tu reloj; refacción para talleres y técnicos.
-  Updated: 2026-11-27T12:20:08Z
+  Updated: 2026-12-10T03:51:31Z
   Total Products: 29
 - [Baterías para MacBook](https://refaccionestechhouse.mx/collections/baterias-para-macbook): Batería para MacBook Air y Pro de reemplazo por modelo. Recupera la autonomía de tu laptop Apple; refacción para talleres.
-  Updated: 2026-12-03T12:21:29Z
+  Updated: 2026-12-10T03:51:31Z
   Total Products: 40
 - [Baterías para AirPods](https://refaccionestechhouse.mx/collections/baterias-para-airpods): Batería para AirPods de reemplazo por modelo. Refacción para reparación de audífonos inalámbricos; para talleres y técnicos.
-  Updated: 2026-12-05T12:17:28Z
+  Updated: 2026-12-10T03:48:12Z
   Total Products: 7
 - [Baterías para Samsung](https://refaccionestechhouse.mx/collections/baterias-samsung): Batería o pila Samsung de reemplazo por modelo exacto (Galaxy A, S, Note), en calidad compatible u original. Refacciones para talleres.
-  Updated: 2026-12-06T18:36:23Z
+  Updated: 2026-12-14T12:18:08Z
   Total Products: 277
 - [Baterías para Xiaomi](https://refaccionestechhouse.mx/collections/baterias-xiaomi): Batería o pila Xiaomi de reemplazo por modelo: Redmi, Note, POCO y Mi. Refacción compatible para talleres y técnicos.
-  Updated: 2026-12-06T18:37:18Z
+  Updated: 2026-12-14T12:18:08Z
   Total Products: 210
 - [Baterías para Huawei](https://refaccionestechhouse.mx/collections/baterias-huawei): Batería o pila Huawei de reemplazo por modelo: series P, Mate, Nova y Y. Refacción compatible para talleres y técnicos.
-  Updated: 2026-12-06T18:36:48Z
+  Updated: 2026-12-14T12:18:08Z
   Total Products: 117
 - [Baterías para LG](https://refaccionestechhouse.mx/collections/baterias-para-lg): Batería LG de reemplazo por modelo: series K, G y Q. Refacción compatible para talleres y técnicos.
-  Updated: 2026-11-22T05:24:32Z
+  Updated: 2026-12-10T03:47:51Z
   Total Products: 27
 - [Pantallas iPhone](https://refaccionestechhouse.mx/collections/pantallas-apple): Pantalla y display para iPhone de reemplazo por modelo, del iPhone 6 a la serie 15. Calidad original y compatible de alta gama para tu reparación.
-  Updated: 2026-12-06T22:04:51Z
+  Updated: 2026-12-10T15:36:44Z
   Total Products: 129
 - [Pantallas Samsung](https://refaccionestechhouse.mx/collections/pantallas-samsung): Pantalla y display Samsung de reemplazo por modelo: Galaxy A, S, Note y más. Calidad OLED, Incell u Original para tu reparación.
-  Updated: 2026-12-06T22:04:53Z
-  Total Products: 374
+  Updated: 2026-12-12T20:03:17Z
+  Total Products: 382
 - [Pantallas Xiaomi](https://refaccionestechhouse.mx/collections/pantallas-xiaomi): Pantalla Xiaomi de reemplazo por modelo: Redmi, Note, POCO y más. Calidad OLED, Incell u Original para tu reparación.
-  Updated: 2026-12-06T18:37:31Z
-  Total Products: 290
+  Updated: 2026-12-14T19:16:55Z
+  Total Products: 295
 - [Pantallas Huawei](https://refaccionestechhouse.mx/collections/pantallas-huawei): Pantalla Huawei de reemplazo por modelo: series P, Mate, Nova y Y. Calidad OLED, Incell u Original para tu reparación.
-  Updated: 2026-12-06T18:36:45Z
+  Updated: 2026-12-10T15:36:33Z
   Total Products: 191
 - [Pantallas Honor](https://refaccionestechhouse.mx/collections/pantallas-honor): Pantalla Honor de reemplazo por modelo: series Magic, X y Play. Calidad OLED e Incell para tu reparación.
-  Updated: 2026-12-06T18:36:48Z
-  Total Products: 142
+  Updated: 2026-12-14T12:18:08Z
+  Total Products: 143
 - [Pantallas Realme (selección anterior)](https://refaccionestechhouse.mx/collections/pantallas-realme-anterior): Pantalla Realme de reemplazo por modelo: series C, Narzo y GT. Módulo completo para tu reparación.
-  Updated: 2026-11-22T05:22:03Z
+  Updated: 2026-12-14T12:18:08Z
   Total Products: 118
 - [Pantallas LG (selección anterior)](https://refaccionestechhouse.mx/collections/pantallas-lg-anterior): Pantalla LG de reemplazo por modelo: series K, G y Q. Módulo completo para tu reparación.
-  Updated: 2026-11-22T05:23:35Z
+  Updated: 2026-12-10T03:37:53Z
   Total Products: 31
 - [Pantallas Motorola](https://refaccionestechhouse.mx/collections/pantallas-motorola): Pantalla Motorola de reemplazo por modelo: Moto G, E, Edge y One. Módulo completo con o sin marco para tu reparación.
-  Updated: 2026-12-06T22:04:50Z
+  Updated: 2026-12-10T12:17:02Z
   Total Products: 170
 - [Pantallas Oppo (selección anterior)](https://refaccionestechhouse.mx/collections/pantalla-oppo-anterior): Pantalla Oppo de reemplazo por modelo: series A, Reno y Find. Calidad OLED e Incell para tu reparación.
-  Updated: 2026-12-06T12:17:46Z
+  Updated: 2026-12-14T12:18:08Z
   Total Products: 98
 - [Pantallas Infinix (selección anterior)](https://refaccionestechhouse.mx/collections/pantallas-infinix-anterior): Pantalla Infinix de reemplazo por modelo: módulo completo (display + táctil) para tu reparación, compatible con los modelos de la marca.
-  Updated: 2026-11-21T20:52:14Z
+  Updated: 2026-12-09T23:23:23Z
   Total Products: 27
 - [Pantallas Wiko (selección anterior)](https://refaccionestechhouse.mx/collections/pantallas-wiko-anterior): Pantalla Wiko de reemplazo por modelo: módulo completo (display + táctil) para tu reparación, compatible con los modelos de la marca.
-  Updated: 2026-11-02T21:45:58Z
+  Updated: 2026-12-09T23:24:41Z
   Total Products: 4
 - [Pantallas Google (selección anterior)](https://refaccionestechhouse.mx/collections/pantallas-google-anterior): Pantalla Google Pixel de reemplazo por modelo: serie Pixel y Pixel A. Calidad OLED e Incell para tu reparación.
-  Updated: 2026-12-06T12:17:46Z
+  Updated: 2026-12-11T12:21:15Z
   Total Products: 61
 - [Pantallas Vivo (selección anterior)](https://refaccionestechhouse.mx/collections/pantallas-vivo-anterior): Pantalla Vivo de reemplazo por modelo: series Y, V y X. Módulo completo para tu reparación.
-  Updated: 2026-12-03T21:08:07Z
+  Updated: 2026-12-12T12:24:56Z
   Total Products: 48
 - [Pantallas OnePlus (selección anterior)](https://refaccionestechhouse.mx/collections/pantallas-one-plus-anterior): Pantalla OnePlus de reemplazo por modelo: series Nord y OnePlus. Calidad OLED e Incell para tu reparación.
-  Updated: 2026-11-29T12:19:05Z
+  Updated: 2026-12-10T03:47:10Z
   Total Products: 21
 - [Pantallas Sony (selección anterior)](https://refaccionestechhouse.mx/collections/pantallas-sony-anterior): Pantalla Sony Xperia de reemplazo por modelo: módulo completo (display + táctil) para tu reparación, compatible con los modelos de la marca.
-  Updated: 2026-11-22T05:22:52Z
+  Updated: 2026-12-10T03:52:50Z
   Total Products: 7
 - [Pantallas HTC (selección anterior)](https://refaccionestechhouse.mx/collections/pantallas-htc-anterior): Pantalla HTC de reemplazo por modelo: módulo completo (display + táctil) para tu reparación, compatible con los modelos de la marca.
-  Updated: 2026-11-22T05:17:44Z
+  Updated: 2026-12-10T03:36:26Z
   Total Products: 1
 - [Pantallas Lenovo (selección anterior)](https://refaccionestechhouse.mx/collections/pantallas-lenovo-anterior): Pantalla Lenovo de reemplazo por modelo: módulo completo para tu reparación, compatible con los modelos de la marca (celular y tablet).
-  Updated: 2026-11-22T05:21:55Z
+  Updated: 2026-12-10T03:51:39Z
   Total Products: 12
 - [Pantallas ZTE (selección anterior)](https://refaccionestechhouse.mx/collections/pantallas-zte-anterior): Pantalla ZTE de reemplazo por modelo: series Blade, A y V. Módulo completo para tu reparación.
-  Updated: 2026-12-06T12:17:46Z
+  Updated: 2026-12-10T03:36:26Z
   Total Products: 70
 - [Pantallas Nokia (selección anterior)](https://refaccionestechhouse.mx/collections/pantallas-nokia-anterior): Pantalla Nokia de reemplazo por modelo: módulo completo (display + táctil) para tu reparación, compatible con los modelos de la marca.
-  Updated: 2026-11-22T05:25:20Z
+  Updated: 2026-12-10T03:47:01Z
   Total Products: 8
 - [Pantallas Hisense (selección anterior)](https://refaccionestechhouse.mx/collections/pantalla-hisense-anterior): Pantalla Hisense de reemplazo por modelo: módulo completo (display + táctil) para tu reparación, compatible con los modelos de la marca.
-  Updated: 2026-11-22T05:21:10Z
+  Updated: 2026-12-10T03:35:28Z
   Total Products: 1
 - [Pantallas para Celular](https://refaccionestechhouse.mx/collections/pantallas): Pantallas para celular por marca y modelo: iPhone, Samsung, Xiaomi, Motorola y más. Calidad OLED, Incell u Original para tu reparación.
-  Updated: 2026-12-06T22:04:51Z
-  Total Products: 1754
+  Updated: 2026-12-14T12:18:08Z
+  Total Products: 1757
 - [Wuzip](https://refaccionestechhouse.mx/collections/wuzip): Productos Wuzip para reparación de celulares: pasta de estaño, soldadura, desarmadores y multímetro. Distribuidor oficial. Para talleres y técnicos.
-  Updated: 2026-11-28T16:04:08Z
+  Updated: 2026-12-08T20:48:12Z
   Total Products: 8
 - [Flexores (selección anterior)](https://refaccionestechhouse.mx/collections/flexores-anterior): Flexores (flex) para celular: flex de carga, encendido, volumen, huella y más, para todas las marcas y modelos. Refacciones para talleres y técnicos.
-  Updated: 2026-12-06T12:17:46Z
+  Updated: 2026-12-14T18:30:23Z
   Total Products: 408
 - [Cámaras para Celular: Trasera y Frontal](https://refaccionestechhouse.mx/collections/camaras-traseras-para-celulares): Cámara trasera y frontal de reemplazo para celular por modelo: Samsung, iPhone, Xiaomi, Motorola y más. Recupera fotos nítidas en tu taller.
-  Updated: 2026-12-06T12:17:46Z
-  Total Products: 726
+  Updated: 2026-12-14T18:30:23Z
+  Total Products: 731
 - [Centros de Carga](https://refaccionestechhouse.mx/collections/centros-de-carga): Centros de carga y pines de carga para celular por modelo: USB-C, Lightning y Micro USB, para todas las marcas. Refacciones para talleres y técnicos.
-  Updated: 2026-12-06T02:41:42Z
+  Updated: 2026-12-14T18:30:35Z
   Total Products: 672
 - [Teclados](https://refaccionestechhouse.mx/collections/teclados): Teclados: teclas que responden como nuevas. Piezas compatibles y originales, con envío a todo México.
-  Updated: 2026-11-22T05:23:26Z
+  Updated: 2026-12-14T18:30:42Z
   Total Products: 49
 - [Wekome](https://refaccionestechhouse.mx/collections/wekome): Refacciones para Wekome: pantallas, baterías, centros de carga y más para reparación. Calidad garantizada para tu taller. Envío a todo México.
-  Updated: 2026-11-20T21:17:48Z
+  Updated: 2026-12-09T23:36:25Z
   Total Products: 30
 - [DMooster](https://refaccionestechhouse.mx/collections/dmooster-1): Productos dMooster: audífonos bluetooth, bocinas portátiles y power banks con diseños únicos y sonido premium. Compra en México.
-  Updated: 2026-11-20T21:17:48Z
+  Updated: 2026-12-09T23:20:07Z
   Total Products: 19
 - [Baterías Deji](https://refaccionestechhouse.mx/collections/baterias-deji): Baterías Deji de reemplazo por modelo, con 1 año de garantía. Refacción de alta calidad para talleres y técnicos.
-  Updated: 2026-12-06T12:17:46Z
+  Updated: 2026-12-14T12:18:08Z
   Total Products: 145
 - [Baterías para Sony](https://refaccionestechhouse.mx/collections/baterias-para-sony): Batería Sony Xperia de reemplazo por modelo. Refacción compatible para talleres y técnicos; recupera la autonomía del equipo.
-  Updated: 2026-11-22T05:19:41Z
+  Updated: 2026-12-10T03:36:47Z
   Total Products: 3
 - [Baterías para Google](https://refaccionestechhouse.mx/collections/baterias-para-google): Batería Google Pixel de reemplazo por modelo. Refacción compatible u original para talleres y técnicos.
-  Updated: 2026-12-01T12:19:40Z
+  Updated: 2026-12-10T03:47:56Z
   Total Products: 17
 - [Baterías para ZTE](https://refaccionestechhouse.mx/collections/baterias-para-zte): Batería ZTE de reemplazo por modelo: series Blade y A. Refacción compatible para talleres y técnicos.
-  Updated: 2026-11-22T05:24:15Z
+  Updated: 2026-12-10T03:47:52Z
   Total Products: 17
 - [Remanufactura de Pantallas](https://refaccionestechhouse.mx/collections/remanufactura): Remanufactura de Pantallas en Tech House: refacciones para técnicos con envío a todo México y precio de mayoreo para talleres.
-  Updated: 2026-12-03T22:15:02Z
+  Updated: 2026-12-09T23:22:49Z
   Total Products: 12
 - [Celulares](https://refaccionestechhouse.mx/collections/telefonia): Refacciones para Celulares: pantallas, baterías, centros de carga y más para reparación. Compra segura con envío a todo México.
-  Updated: 2026-12-06T01:15:01Z
+  Updated: 2026-12-14T16:45:46Z
   Total Products: 179
 - [Accesorios Forward](https://refaccionestechhouse.mx/collections/accesorios-forward): En Refacciones Tech House tenemos las herramientas para reparar celulares que estás buscando para tu taller de celulares
-  Updated: 2026-11-24T17:49:22Z
+  Updated: 2026-12-10T03:30:23Z
   Total Products: 14
 - [Sunshine](https://refaccionestechhouse.mx/collections/sunshine): Refacciones para Sunshine: pantallas, baterías, centros de carga y más para reparación. Piezas compatibles y originales, con envío a todo México.
-  Updated: 2026-12-04T12:21:11Z
+  Updated: 2026-12-10T03:46:27Z
   Total Products: 46
 - [Baterías para HP](https://refaccionestechhouse.mx/collections/baterias-hp): Batería para laptop HP de reemplazo por modelo. Recupera la autonomía del equipo; refacción para talleres.
-  Updated: 2026-12-05T03:26:54Z
+  Updated: 2026-12-10T03:48:12Z
   Total Products: 4
 - [Baterías para Nokia](https://refaccionestechhouse.mx/collections/baterias-nokia): Batería Nokia de reemplazo por modelo. Refacción compatible para talleres y técnicos; recupera la autonomía del equipo.
-  Updated: 2026-11-22T05:23:25Z
+  Updated: 2026-12-10T03:41:05Z
   Total Products: 11
 - [Baterías para Asus](https://refaccionestechhouse.mx/collections/baterias-asus): Batería Asus de reemplazo por modelo (Zenfone y ROG Phone). Refacción compatible para talleres y técnicos.
-  Updated: 2026-11-20T21:17:48Z
+  Updated: 2026-12-09T23:19:10Z
   Total Products: 5
 - [Baterías para Lenovo](https://refaccionestechhouse.mx/collections/baterias-lenovo): Baterías para Lenovo: recupera la autonomía de tu equipo. Calidad garantizada para tu taller. Envío a todo México.
-  Updated: 2026-11-22T05:17:49Z
+  Updated: 2026-12-10T03:47:56Z
   Total Products: 6
 - [Baterías para OnePlus](https://refaccionestechhouse.mx/collections/baterias-oneplus): Baterías para OnePlus: recupera la autonomía de tu equipo. Precios de mayoreo y envío a todo México.
-  Updated: 2026-11-22T05:15:34Z
+  Updated: 2026-12-10T03:46:37Z
   Total Products: 12
 - [Baterías para Infinix](https://refaccionestechhouse.mx/collections/baterias-infinix): Baterías para Infinix: recupera la autonomía de tu equipo. Piezas compatibles y originales, con envío a todo México.
-  Updated: 2026-11-22T05:23:28Z
+  Updated: 2026-12-10T03:47:21Z
   Total Products: 10
 - [Pantallas Alcatel (selección anterior)](https://refaccionestechhouse.mx/collections/pantallas-alcatel-anterior): Pantallas Alcatel en Tech House: refacciones para técnicos con envío a todo México y precio de mayoreo para talleres.
-  Updated: 2026-11-22T05:21:22Z
+  Updated: 2026-12-10T03:47:10Z
   Total Products: 3
 - [Pantallas Asus (selección anterior)](https://refaccionestechhouse.mx/collections/pantallas-asus-anterior): Pantallas Asus en Tech House: refacciones para técnicos con envío a todo México y precio de mayoreo para talleres.
-  Updated: 2026-11-02T22:12:31Z
+  Updated: 2026-12-09T23:24:11Z
   Total Products: 5
 - [Pantallas Macbook](https://refaccionestechhouse.mx/collections/pantallas-macbook): Refacciones para Pantallas Macbook: pantallas, baterías, centros de carga, cámaras y más. Envío a todo México y precio de mayoreo para talleres.
-  Updated: 2026-12-06T03:00:41Z
+  Updated: 2026-12-10T03:53:51Z
   Total Products: 42
 - [Tapas para Samsung (selección anterior)](https://refaccionestechhouse.mx/collections/tapas-para-samsung-anterior): Tapas para Samsung: restaura la estética original. Calidad garantizada para tu taller. Envío a todo México.
-  Updated: 2026-12-06T12:17:46Z
+  Updated: 2026-12-10T12:17:02Z
   Total Products: 113
 - [Tapas para Xiaomi (selección anterior)](https://refaccionestechhouse.mx/collections/tapas-para-xiaomi-anterior): Tapas para Xiaomi: restaura la estética original. Precios de mayoreo y envío a todo México.
-  Updated: 2026-12-05T20:28:34Z
+  Updated: 2026-12-10T03:52:59Z
   Total Products: 100
 - [Tapas para Realme (selección anterior)](https://refaccionestechhouse.mx/collections/tapas-para-realme-anterior): Tapas para Realme: restaura la estética original. Piezas compatibles y originales, con envío a todo México.
-  Updated: 2026-11-22T05:23:20Z
+  Updated: 2026-12-10T03:49:59Z
   Total Products: 33
 - [Tapas para Vivo (selección anterior)](https://refaccionestechhouse.mx/collections/tapas-para-vivo-anterior): Tapas para Vivo: restaura la estética original. Compra segura con envío a todo México.
-  Updated: 2026-11-22T05:20:30Z
+  Updated: 2026-12-10T03:49:45Z
   Total Products: 13
 - [Tapas para Huawei (selección anterior)](https://refaccionestechhouse.mx/collections/tapas-para-huawei-anterior): Tapas para Huawei: restaura la estética original. Compra segura con envío a todo México.
-  Updated: 2026-12-03T21:00:51Z
+  Updated: 2026-12-10T12:17:02Z
   Total Products: 53
 - [Tapas para Oppo (selección anterior)](https://refaccionestechhouse.mx/collections/tapas-para-oppo-anterior): Tapas para Oppo: restaura la estética original. Piezas compatibles y originales, con envío a todo México.
-  Updated: 2026-12-05T17:56:12Z
+  Updated: 2026-12-10T03:50:54Z
   Total Products: 35
 - [Tapas para HTC (selección anterior)](https://refaccionestechhouse.mx/collections/tapas-para-htc-anterior): Tapas para HTC: restaura la estética original. Precios de mayoreo y envío a todo México.
-  Updated: 2026-10-24T15:54:24Z
+  Updated: 2026-12-09T23:25:11Z
   Total Products: 2
 - [Tapas para OnePlus (selección anterior)](https://refaccionestechhouse.mx/collections/tapas-para-oneplus-anterior): Tapas para OnePlus: restaura la estética original. Calidad garantizada para tu taller. Envío a todo México.
-  Updated: 2026-11-22T05:20:55Z
+  Updated: 2026-12-10T03:49:49Z
   Total Products: 11
 - [Tapas para Motorola (selección anterior)](https://refaccionestechhouse.mx/collections/tapas-para-motorola-anterior): Tapas para Motorola: restaura la estética original. Piezas compatibles y originales, con envío a todo México.
-  Updated: 2026-12-03T21:08:14Z
+  Updated: 2026-12-10T03:53:36Z
   Total Products: 67
 - [Tapas para Honor (selección anterior)](https://refaccionestechhouse.mx/collections/tapas-para-honor-anterior): Tapas para Honor: restaura la estética original. Piezas compatibles y originales, con envío a todo México.
-  Updated: 2026-12-06T22:04:55Z
+  Updated: 2026-12-10T03:40:08Z
   Total Products: 40
 - [Tapas para iPhone (selección anterior)](https://refaccionestechhouse.mx/collections/tapas-para-iphone-anterior): Tapas para iPhone: restaura la estética original. Precios de mayoreo y envío a todo México.
-  Updated: 2026-12-06T12:17:46Z
+  Updated: 2026-12-10T03:53:17Z
   Total Products: 35
 - [Baterías para iPod](https://refaccionestechhouse.mx/collections/bateria-para-ipod): Baterías para iPod: recupera la autonomía de tu equipo. Calidad garantizada para tu taller. Envío a todo México.
-  Updated: 2026-11-22T05:24:33Z
+  Updated: 2026-12-10T03:35:04Z
   Total Products: 4
 - [Pantallas iPad](https://refaccionestechhouse.mx/collections/pantallas-para-ipad): Pantalla y display para iPad de reemplazo por modelo: iPad, Air, Mini y Pro. Refacciones para talleres y técnicos.
-  Updated: 2026-12-06T03:00:45Z
-  Total Products: 55
+  Updated: 2026-12-14T18:30:39Z
+  Total Products: 56
 - [Pantallas iMac](https://refaccionestechhouse.mx/collections/pantallas-para-imac): Pantallas iMac: recupera imagen nítida y táctil perfecto. Piezas compatibles y originales, con envío a todo México.
-  Updated: 2026-11-22T05:16:12Z
+  Updated: 2026-12-10T03:50:26Z
   Total Products: 9
 - [Bandejas Porta SIM](https://refaccionestechhouse.mx/collections/bandejas-sim): Bandeja porta SIM (slot de chip) de reemplazo para celular por modelo: iPhone, Samsung, Xiaomi y más. Ajuste exacto para tu reparación.
-  Updated: 2026-12-06T03:00:47Z
-  Total Products: 510
+  Updated: 2026-12-14T18:30:40Z
+  Total Products: 522
 - [Botón Home para Samsung](https://refaccionestechhouse.mx/collections/boton-home-para-samsung): Botón Home para Samsung: restablece el botón y sus funciones. Precios de mayoreo y envío a todo México.
-  Updated: 2026-12-05T15:51:47Z
+  Updated: 2026-12-10T03:39:45Z
   Total Products: 2
 - [Botón Home para iPhone](https://refaccionestechhouse.mx/collections/boton-home-para-iphone): Botón Home para iPhone: restablece el botón y sus funciones. Compra segura con envío a todo México.
-  Updated: 2026-11-22T05:23:40Z
+  Updated: 2026-12-10T03:53:15Z
   Total Products: 2
 - [Flex de Huella para Samsung](https://refaccionestechhouse.mx/collections/flex-de-huella-para-samsung): Flex de Huella para Samsung: restablece botones y funciones. Compra segura con envío a todo México.
-  Updated: 2026-12-05T16:04:13Z
+  Updated: 2026-12-10T03:52:28Z
   Total Products: 4
 - [Flex de Huella para MacBook (selección anterior)](https://refaccionestechhouse.mx/collections/flex-de-huella-para-macbook-anterior): Flex de Huella para MacBook: restablece botones y funciones. Compra segura con envío a todo México.
-  Updated: 2026-11-22T05:16:42Z
+  Updated: 2026-12-10T03:39:43Z
   Total Products: 1
 - [Jack de Audio para Samsung](https://refaccionestechhouse.mx/collections/jack-de-audio-para-samsung): Jack de Audio para Samsung: restaura la salida de audio. Compra segura con envío a todo México.
-  Updated: 2026-11-22T05:20:40Z
+  Updated: 2026-12-10T03:39:43Z
   Total Products: 2
 - [Jack de Audio para iPhone](https://refaccionestechhouse.mx/collections/jack-de-audio-para-iphone): Jack de Audio para iPhone: restaura la salida de audio. Piezas compatibles y originales, con envío a todo México.
-  Updated: 2026-11-22T05:24:22Z
+  Updated: 2026-12-10T03:52:21Z
   Total Products: 13
 - [Jack de Audio para iPad](https://refaccionestechhouse.mx/collections/jack-de-audio-para-ipad): Jack de Audio para iPad: restaura la salida de audio. Piezas compatibles y originales, con envío a todo México.
-  Updated: 2026-11-22T05:25:19Z
+  Updated: 2026-12-10T03:39:41Z
   Total Products: 1
 - [Herramientas para Reparar Celulares](https://refaccionestechhouse.mx/collections/herramientas): Herramientas para reparar celulares: kits de destornilladores, cautines, pistolas de calor, ventosas, pinzas y más para tu taller.
-  Updated: 2026-12-04T12:21:11Z
+  Updated: 2026-12-10T03:46:27Z
   Total Products: 90
 - [Cargadores](https://refaccionestechhouse.mx/collections/cargadores): Cargadores, cables y adaptadores para celular: carga rápida USB-C, Lightning y Micro USB. Accesorios compatibles con las principales marcas.
-  Updated: 2026-11-20T21:17:49Z
+  Updated: 2026-12-09T23:36:25Z
   Total Products: 3
 - [Fuente de Poder para iMac](https://refaccionestechhouse.mx/collections/fuente-de-poder-para-imac): Fuente de Poder para iMac: energía estable para tu equipo. Precios de mayoreo y envío a todo México.
-  Updated: 2026-11-22T05:19:49Z
+  Updated: 2026-12-08T00:48:50Z
   Total Products: 4
 - [Micas de Hidrogel](https://refaccionestechhouse.mx/collections/micas-de-hidrogel): Mica de hidrogel por modelo: protector de pantalla flexible y autorreparable, sin burbujas. Para talleres y técnicos.
-  Updated: 2026-12-03T20:06:25Z
+  Updated: 2026-12-09T23:37:08Z
   Total Products: 19
 - [Pines de Carga](https://refaccionestechhouse.mx/collections/pin-de-carga): Pin de carga (conector de carga) para celular por modelo. Soluciona fallas de carga y falso contacto. Refacciones para talleres.
-  Updated: 2026-12-03T21:00:49Z
+  Updated: 2026-12-10T03:51:38Z
   Total Products: 23
 - [Baterías para iPad](https://refaccionestechhouse.mx/collections/baterias-apple): Baterías para iPad: recupera la autonomía de tu equipo. Compra segura con envío a todo México.
-  Updated: 2026-11-22T12:14:05Z
+  Updated: 2026-12-10T03:52:33Z
   Total Products: 55
 - [Pin de Carga para Samsung](https://refaccionestechhouse.mx/collections/pin-de-carga-samsung): Pin de Carga Samsung: soluciona fallas de carga. Compra segura con envío a todo México.
-  Updated: 2026-11-22T05:24:01Z
+  Updated: 2026-12-10T03:32:53Z
   Total Products: 5
 - [Pin de Carga para Motorola](https://refaccionestechhouse.mx/collections/pin-de-carga-motorola): Pin de Carga Motorola: soluciona fallas de carga. Compra segura con envío a todo México.
-  Updated: 2026-11-22T05:24:16Z
+  Updated: 2026-12-10T03:34:29Z
   Total Products: 6
 - [Cristales de Cámara para Celulares](https://refaccionestechhouse.mx/collections/cristales-de-camara-para-celulares): Cristal (lente) de cámara trasera para celular de reemplazo por modelo: Samsung, iPhone, Xiaomi, Motorola y más. Refacciones para talleres y técnicos.
-  Updated: 2026-12-06T22:04:52Z
+  Updated: 2026-12-10T03:53:31Z
   Total Products: 595
 - [Auriculares y Altavoces](https://refaccionestechhouse.mx/collections/auriculares-y-altavoces): Bocina, auricular y altavoz de reemplazo para celular por modelo: iPhone, Samsung, Xiaomi y más. Recupera el audio en tu taller.
-  Updated: 2026-12-05T03:26:52Z
+  Updated: 2026-12-13T12:19:08Z
   Total Products: 908
 - [Glass con OCA](https://refaccionestechhouse.mx/collections/glass-y-touch-1): Glass con OCA: cristal y touch de reemplazo. Precios de mayoreo y envío a todo México.
-  Updated: 2026-12-06T22:09:37Z
-  Total Products: 96
+  Updated: 2026-12-14T18:30:17Z
+  Total Products: 98
 - [Glass para iPhone (selección anterior)](https://refaccionestechhouse.mx/collections/glass-para-iphone-anterior): Glass para iPhone: cristal y touch de reemplazo. Precios de mayoreo y envío a todo México.
-  Updated: 2026-11-22T05:20:26Z
+  Updated: 2026-12-10T15:36:41Z
   Total Products: 7
 - [Glass para Samsung (selección anterior)](https://refaccionestechhouse.mx/collections/glass-samsung-anterior): Glass para Samsung: cristal y touch de reemplazo. Calidad garantizada para tu taller. Envío a todo México.
-  Updated: 2026-11-02T20:03:08Z
+  Updated: 2026-12-07T17:12:11Z
   Total Products: 5
 - [Glass para Xiaomi (selección anterior)](https://refaccionestechhouse.mx/collections/glass-xiaomi-anterior): Glass para Xiaomi: cristal y touch de reemplazo. Precios de mayoreo y envío a todo México.
-  Updated: 2026-10-24T15:54:27Z
+  Updated: 2026-12-08T07:25:25Z
   Total Products: 8
 - [Glass para Honor (selección anterior)](https://refaccionestechhouse.mx/collections/glass-honor-anterior): Glass para Honor: cristal y touch de reemplazo. Precios de mayoreo y envío a todo México.
-  Updated: 2026-11-02T20:01:06Z
+  Updated: 2026-12-09T12:18:22Z
   Total Products: 4
 - [Glass para Motorola (selección anterior)](https://refaccionestechhouse.mx/collections/glass-motorola-anterior): Glass para Motorola: cristal y touch de reemplazo. Compra segura con envío a todo México.
-  Updated: 2026-12-04T12:21:11Z
+  Updated: 2026-12-07T17:57:10Z
   Total Products: 8
 - [Glass para iPad (selección anterior)](https://refaccionestechhouse.mx/collections/glass-ipad-anterior): Glass para iPad: cristal y touch de reemplazo. Precios de mayoreo y envío a todo México.
-  Updated: 2026-11-22T05:19:20Z
+  Updated: 2026-12-07T17:12:12Z
   Total Products: 1
 - [Glass para Apple Watch (selección anterior)](https://refaccionestechhouse.mx/collections/glass-apple-watch-anterior): Glass para Apple Watch: cristal y touch de reemplazo. Precios de mayoreo y envío a todo México.
-  Updated: 2026-11-22T05:14:42Z
+  Updated: 2026-12-10T03:50:07Z
   Total Products: 2
 - [Glass para Realme (selección anterior)](https://refaccionestechhouse.mx/collections/glass-realme-anterior): Glass para Realme: cristal y touch de reemplazo. Compra segura con envío a todo México.
-  Updated: 2026-10-24T15:54:29Z
+  Updated: 2026-12-08T07:25:24Z
   Total Products: 6
 - [Glass para Infinix (selección anterior)](https://refaccionestechhouse.mx/collections/glass-infinix-anterior): Glass para Infinix: cristal y touch de reemplazo. Compra segura con envío a todo México.
   Updated: 2026-10-24T15:54:30Z
   Total Products: 2
 - [Glass para Huawei (selección anterior)](https://refaccionestechhouse.mx/collections/glass-huawei-anterior): Glass para Huawei: cristal y touch de reemplazo. Compra segura con envío a todo México.
-  Updated: 2026-11-22T05:22:28Z
+  Updated: 2026-12-10T15:36:30Z
   Total Products: 6
 - [Glass para Vivo (selección anterior)](https://refaccionestechhouse.mx/collections/glass-vivo-anterior): Glass para Vivo: cristal y touch de reemplazo. Compra segura con envío a todo México.
-  Updated: 2026-12-03T21:08:06Z
+  Updated: 2026-12-10T03:50:00Z
   Total Products: 3
 - [Glass para Oppo (selección anterior)](https://refaccionestechhouse.mx/collections/glass-para-oppo-anterior): Glass para Oppo: cristal y touch de reemplazo. Calidad garantizada para tu taller. Envío a todo México.
-  Updated: 2026-11-22T05:23:52Z
+  Updated: 2026-12-10T03:50:26Z
   Total Products: 2
 - [Touch para iPhone (selección anterior)](https://refaccionestechhouse.mx/collections/touch-para-iphone-anterior): Touch para iPhone: cristal y touch de reemplazo. Compra segura con envío a todo México.
-  Updated: 2026-11-22T05:19:30Z
+  Updated: 2026-12-10T15:36:43Z
   Total Products: 3
 - [Touch para iPad (selección anterior)](https://refaccionestechhouse.mx/collections/touch-para-ipad-anterior): Touch para iPad: cristal y touch de reemplazo. Precios de mayoreo y envío a todo México.
-  Updated: 2026-11-22T05:19:26Z
+  Updated: 2026-12-10T03:46:48Z
   Total Products: 7
 - [Touch para Apple Watch (selección anterior)](https://refaccionestechhouse.mx/collections/touch-para-apple-watch-anterior): Touch para Apple Watch: cristal y touch de reemplazo. Compra segura con envío a todo México.
-  Updated: 2026-11-22T05:17:35Z
+  Updated: 2026-12-14T18:30:17Z
   Total Products: 3
 - [Glass para OnePlus (selección anterior)](https://refaccionestechhouse.mx/collections/glass-para-oneplus-anterior): Glass para OnePlus: cristal y touch de reemplazo. Precios de mayoreo y envío a todo México.
   Updated: 2026-10-24T15:54:32Z
   Total Products: 1
 - [Cautines Profesionales](https://refaccionestechhouse.mx/collections/cautines-forward): Cautines profesionales para soldar con precisión y control de temperatura. El cautín ideal para reparación de celulares y electrónica, para talleres y técnicos.
-  Updated: 2026-12-03T18:47:26Z
+  Updated: 2026-12-08T00:31:31Z
   Total Products: 8
 - [Planchas de Calor](https://refaccionestechhouse.mx/collections/planchas-de-calor-forward): Planchas de Calor: equipo para tu taller de reparación. Piezas compatibles y originales, con envío a todo México.
-  Updated: 2026-11-20T21:17:50Z
+  Updated: 2026-12-08T00:58:03Z
   Total Products: 5
 - [Flex de Proximidad y Auricular (selección anterior)](https://refaccionestechhouse.mx/collections/flex-de-proximidad-y-auricular-anterior): Flex de Proximidad y Auricular: sonido claro sin distorsión. Piezas compatibles y originales, con envío a todo México.
-  Updated: 2026-11-22T05:16:47Z
+  Updated: 2026-12-10T03:43:25Z
   Total Products: 1
 - [Soldadura de puntos Quian-Li Macaroon](https://refaccionestechhouse.mx/collections/soldadura-de-puntos-quian-li-macaroon): Soldadura de puntos Quian-Li Macaroon: equipo para tu taller de reparación. Compra segura con envío a todo México.
-  Updated: 2026-11-20T21:17:50Z
+  Updated: 2026-12-07T18:55:13Z
   Total Products: 1
 - [Pantalla Touch para Lenovo (selección anterior)](https://refaccionestechhouse.mx/collections/pantalla-touch-para-lenovo-anterior): Pantalla Touch para Lenovo: recupera imagen nítida y táctil perfecto. Calidad garantizada para tu taller. Envío a todo México.
-  Updated: 2026-11-22T05:16:10Z
+  Updated: 2026-12-10T03:40:09Z
   Total Products: 1
 - [Touch + Marco para Table Blu (selección anterior)](https://refaccionestechhouse.mx/collections/touch-marco-para-table-blu-anterior): Touch + Marco para Table Blu: cristal y touch de reemplazo. Compra segura con envío a todo México.
-  Updated: 2026-10-24T15:54:33Z
+  Updated: 2026-12-09T23:25:28Z
   Total Products: 1
 - [Cristal Touch Screen para Apple Watch (selección anterior)](https://refaccionestechhouse.mx/collections/cristal-touch-screen-para-apple-watch-anterior): Cristal Touch Screen para Apple Watch: cristal y touch de reemplazo. Piezas compatibles y originales, con envío a todo México.
-  Updated: 2026-10-24T15:54:33Z
+  Updated: 2026-12-10T03:48:42Z
   Total Products: 1
 - [Trackpad para Macbook Pro](https://refaccionestechhouse.mx/collections/trackpad-para-macbook-pro): Trackpad para Macbook Pro: control preciso restaurado. Calidad garantizada para tu taller. Envío a todo México.
-  Updated: 2026-11-22T05:17:36Z
+  Updated: 2026-12-14T18:30:36Z
   Total Products: 2
 - [Touch para Macbook](https://refaccionestechhouse.mx/collections/touchpad-para-macbook): Touch para Macbook: cristal y touch de reemplazo. Piezas compatibles y originales, con envío a todo México.
-  Updated: 2026-11-22T05:22:51Z
+  Updated: 2026-12-10T03:50:35Z
   Total Products: 5
 - [Ventiladores para Macbook Pro](https://refaccionestechhouse.mx/collections/ventiladores-para-macbook-pro): Ventiladores para Macbook Pro: evita el sobrecalentamiento de tu equipo. Precios de mayoreo y envío a todo México.
-  Updated: 2026-11-22T05:20:25Z
+  Updated: 2026-12-14T18:30:23Z
   Total Products: 8
 - [Ventiladores para Macbook Air](https://refaccionestechhouse.mx/collections/ventiladores-para-macbook-air): Ventiladores para Macbook Air: evita el sobrecalentamiento de tu equipo. Piezas compatibles y originales, con envío a todo México.
-  Updated: 2026-11-22T05:22:37Z
+  Updated: 2026-12-14T18:30:22Z
   Total Products: 3
 - [Vibrador para iPhone (selección anterior)](https://refaccionestechhouse.mx/collections/vibrador-para-iphone-1-anterior): Vibrador para iPhone: restaura la vibración de tu equipo. Piezas compatibles y originales, con envío a todo México.
-  Updated: 2026-11-22T05:24:47Z
+  Updated: 2026-12-10T03:46:57Z
   Total Products: 11
 - [Vibrador para Samsung (selección anterior)](https://refaccionestechhouse.mx/collections/vibrador-para-samsung-1-anterior): Vibrador para Samsung: restaura la vibración de tu equipo. Compra segura con envío a todo México.
-  Updated: 2026-11-22T05:24:09Z
+  Updated: 2026-12-10T03:39:48Z
   Total Products: 7
 - [Vibrador para Nokia (selección anterior)](https://refaccionestechhouse.mx/collections/vibrador-para-nokia-1-anterior): Vibrador para Nokia: restaura la vibración de tu equipo. Compra segura con envío a todo México.
-  Updated: 2026-10-24T15:54:34Z
+  Updated: 2026-12-09T23:22:51Z
   Total Products: 1
 - [Vibrador para LG (selección anterior)](https://refaccionestechhouse.mx/collections/vibrador-para-lg-1-anterior): Vibrador para LG: restaura la vibración de tu equipo. Piezas compatibles y originales, con envío a todo México.
-  Updated: 2026-10-24T15:54:35Z
+  Updated: 2026-12-09T23:22:50Z
   Total Products: 1
 - [Flexor de Cámara Frontal para iPhone (selección anterior)](https://refaccionestechhouse.mx/collections/flexor-de-camara-frontal-para-iphone-anterior): Flexor de Cámara Frontal para iPhone: restablece la cámara frontal. Piezas compatibles y originales, con envío a todo México.
-  Updated: 2026-11-02T20:05:50Z
+  Updated: 2026-12-07T18:52:04Z
   Total Products: 4
 - [Flexor de Cámara Frontal para Samsung (selección anterior)](https://refaccionestechhouse.mx/collections/flexor-de-camara-frontal-para-samsung-anterior): Flexor de Cámara Frontal para Samsung: restablece la cámara frontal. Calidad garantizada para tu taller. Envío a todo México.
-  Updated: 2026-12-03T21:07:54Z
+  Updated: 2026-12-10T03:49:54Z
   Total Products: 35
 - [Flexor de Cámara Frontal para Xiaomi (selección anterior)](https://refaccionestechhouse.mx/collections/flexor-de-camara-frontal-para-xiaomi-anterior): Flexor de Cámara Frontal para Xiaomi: restablece la cámara frontal. Precios de mayoreo y envío a todo México.
-  Updated: 2026-12-03T20:53:25Z
+  Updated: 2026-12-10T03:49:54Z
   Total Products: 19
 - [Flexor de Cámara Frontal para Oppo (selección anterior)](https://refaccionestechhouse.mx/collections/flexor-de-camara-frontal-para-oppo-anterior): Flexor de Cámara Frontal para Oppo: restablece la cámara frontal. Compra segura con envío a todo México.
-  Updated: 2026-12-03T20:57:54Z
+  Updated: 2026-12-07T18:51:27Z
   Total Products: 19
 - [Flexor de Cámara Frontal para Realme (selección anterior)](https://refaccionestechhouse.mx/collections/flexor-de-camara-frontal-para-realme-anterior): Flexor de Cámara Frontal para Realme: restablece la cámara frontal. Compra segura con envío a todo México.
-  Updated: 2026-11-22T05:22:21Z
+  Updated: 2026-12-10T03:49:58Z
   Total Products: 27
 - [Flexor de Cámara Frontal para Honor (selección anterior)](https://refaccionestechhouse.mx/collections/flexor-de-camara-frontal-para-honor-1-anterior): Flexor de Cámara Frontal para Honor: restablece la cámara frontal. Compra segura con envío a todo México.
-  Updated: 2026-12-03T21:01:00Z
+  Updated: 2026-12-07T18:51:49Z
   Total Products: 11
 - [Flexor de Cámara Frontal para Vivo (selección anterior)](https://refaccionestechhouse.mx/collections/flexor-de-camara-frontal-para-vivo-anterior): Flexor de Cámara Frontal para Vivo: restablece la cámara frontal. Precios de mayoreo y envío a todo México.
-  Updated: 2026-11-02T20:05:24Z
+  Updated: 2026-12-07T18:51:48Z
   Total Products: 9
 - [Flexor de Cámara Frontal para Motorola (selección anterior)](https://refaccionestechhouse.mx/collections/flexor-de-camara-frontal-para-motorola-anterior): Flexor de Cámara Frontal para Motorola: restablece la cámara frontal. Calidad garantizada para tu taller. Envío a todo México.
-  Updated: 2026-12-03T21:08:13Z
+  Updated: 2026-12-10T12:17:02Z
   Total Products: 35
 - [Flexor de Cámara Frontal para OnePlus (selección anterior)](https://refaccionestechhouse.mx/collections/flexor-de-camara-frontal-para-oneplus-anterior): Flexor de Cámara Frontal para OnePlus: restablece la cámara frontal. Piezas compatibles y originales, con envío a todo México.
-  Updated: 2026-10-24T15:54:38Z
+  Updated: 2026-12-07T18:51:17Z
   Total Products: 6
 - [Stenciil para Apple iPhone](https://refaccionestechhouse.mx/collections/stenciil-para-apple-iphone): Stencil para Apple iPhone: equipo para tu taller de reparación. Precios de mayoreo y envío a todo México.
-  Updated: 2026-11-20T21:17:50Z
+  Updated: 2026-12-07T19:00:41Z
   Total Products: 9
 - [Stencil para Maxim Max](https://refaccionestechhouse.mx/collections/stencil-para-maxim-max): Stencil para Maxim Max: equipo para tu taller de reparación. Piezas compatibles y originales, con envío a todo México.
-  Updated: 2026-11-20T21:17:50Z
+  Updated: 2026-12-07T19:00:17Z
   Total Products: 2
 - [Stencil para Kirin](https://refaccionestechhouse.mx/collections/stencil-para-kirin): Stencil para Kirin: equipo para tu taller de reparación. Precios de mayoreo y envío a todo México.
-  Updated: 2026-12-03T18:03:38Z
+  Updated: 2026-12-07T19:00:26Z
   Total Products: 2
 - [Probador de Corriente y Voltaje](https://refaccionestechhouse.mx/collections/probador-de-corriente-y-voltaje): Probador de Corriente y Voltaje: equipo para tu taller de reparación. Piezas compatibles y originales, con envío a todo México.
-  Updated: 2026-11-20T21:17:50Z
+  Updated: 2026-12-07T19:01:00Z
   Total Products: 1
 - [Pinza Curva de Aleación de Titanio](https://refaccionestechhouse.mx/collections/pinza-curva-de-aleacion-de-titanio): Pinza Curva de Aleación de Titanio: equipo para tu taller de reparación. Precios de mayoreo y envío a todo México.
-  Updated: 2026-11-20T21:17:50Z
+  Updated: 2026-12-07T19:01:16Z
   Total Products: 1
 - [Plantilla de puntos de soldadura](https://refaccionestechhouse.mx/collections/plantilla-de-puntos-de-soldadura): Plantilla de puntos de soldadura: equipo para tu taller de reparación. Calidad garantizada para tu taller. Envío a todo México.
-  Updated: 2026-11-20T21:17:50Z
+  Updated: 2026-12-07T17:52:58Z
   Total Products: 1
 - [Relife](https://refaccionestechhouse.mx/collections/relife): Relife en Tech House: refacciones para técnicos con envío a todo México y precio de mayoreo para talleres.
-  Updated: 2026-12-03T18:03:38Z
+  Updated: 2026-12-09T23:25:06Z
   Total Products: 90
 - [Tapas para Asus (selección anterior)](https://refaccionestechhouse.mx/collections/tapas-para-asus-anterior): Tapas para Asus: restaura la estética original. Calidad garantizada para tu taller. Envío a todo México.
-  Updated: 2026-11-02T20:06:27Z
+  Updated: 2026-12-07T18:52:44Z
   Total Products: 3
 - [Tapas para Google (selección anterior)](https://refaccionestechhouse.mx/collections/tapas-para-google-anterior): Tapas para Google: restaura la estética original. Piezas compatibles y originales, con envío a todo México.
-  Updated: 2026-11-02T20:06:59Z
+  Updated: 2026-12-12T12:24:56Z
   Total Products: 11
 - [Sugon](https://refaccionestechhouse.mx/collections/sugon): Refacciones para Sugon: pantallas, baterías, centros de carga y más para reparación. Compra segura con envío a todo México.
-  Updated: 2026-11-20T21:17:50Z
+  Updated: 2026-12-07T17:50:03Z
   Total Products: 11
 - [Kaisi](https://refaccionestechhouse.mx/collections/kaisi): Refacciones para Kaisi: pantallas, baterías, centros de carga y más para reparación. Calidad garantizada para tu taller. Envío a todo México.
-  Updated: 2026-11-20T21:17:51Z
+  Updated: 2026-12-07T19:03:45Z
   Total Products: 9
 - [Yaogong](https://refaccionestechhouse.mx/collections/yaogong): Refacciones para Yaogong: pantallas, baterías, centros de carga y más para reparación. Calidad garantizada para tu taller. Envío a todo México.
-  Updated: 2026-11-20T21:17:51Z
+  Updated: 2026-12-07T17:49:48Z
   Total Products: 4
 - [Pistolas de Calor](https://refaccionestechhouse.mx/collections/pistolas-de-calor): Pistola de calor para reparación de celulares y electrónica: remoción de componentes SMD, separación de pantallas, reballing y desoldadura. Para talleres y técnicos.
-  Updated: 2026-11-20T21:17:51Z
+  Updated: 2026-12-07T18:58:01Z
   Total Products: 12
 - [Pantallas Autoprogramables (selección anterior)](https://refaccionestechhouse.mx/collections/pantallas-autoprogramables-anterior): Pantallas Autoprogramables: recupera imagen nítida y táctil perfecto. Compra segura con envío a todo México.
-  Updated: 2026-11-22T05:14:08Z
+  Updated: 2026-12-09T23:22:57Z
   Total Products: 11
 - [Glass para Google Pixel (selección anterior)](https://refaccionestechhouse.mx/collections/glass-para-google-pixel-anterior): Glass para Google Pixel: cristal y touch de reemplazo. Calidad garantizada para tu taller. Envío a todo México.
-  Updated: 2026-10-24T15:54:39Z
+  Updated: 2026-12-12T12:24:56Z
   Total Products: 4
 - [Cristales (selección anterior)](https://refaccionestechhouse.mx/collections/glass-para-imac-anterior): Cristales: cristal y touch de reemplazo. Piezas compatibles y originales, con envío a todo México.
-  Updated: 2026-11-02T21:06:26Z
+  Updated: 2026-12-07T17:52:28Z
   Total Products: 4
 - [Touchscreen (selección anterior)](https://refaccionestechhouse.mx/collections/touchscreen-anterior): Touchscreen: cristal y touch de reemplazo. Precios de mayoreo y envío a todo México.
-  Updated: 2026-11-22T05:19:26Z
+  Updated: 2026-12-10T15:36:14Z
   Total Products: 7
 - [Pantallas Apple Watch](https://refaccionestechhouse.mx/collections/pantalla-para-apple-watch): Pantallas Apple Watch: recupera imagen nítida y táctil perfecto. Calidad garantizada para tu taller. Envío a todo México.
-  Updated: 2026-11-22T05:21:43Z
+  Updated: 2026-12-14T18:30:41Z
   Total Products: 19
 - [Sublimación de Fundas Personalizadas](https://refaccionestechhouse.mx/collections/sublimacion-de-fundas-personalizadas): Sublimación de Fundas Personalizadas: personaliza fundas y celulares. Piezas compatibles y originales, con envío a todo México.
-  Updated: 2026-12-06T03:01:23Z
+  Updated: 2026-12-09T23:22:38Z
   Total Products: 14
 - [Laminadoras](https://refaccionestechhouse.mx/collections/laminadoras): Laminadora y equipo de laminado OCA para reconstrucción de pantallas de celular. Máquinas para talleres de reparación y remanufactura de displays.
-  Updated: 2026-11-20T21:17:51Z
+  Updated: 2026-12-09T23:22:42Z
   Total Products: 4
 - [Fuentes de Poder](https://refaccionestechhouse.mx/collections/fuentes-de-poder): Fuentes de Poder: energía estable para tu equipo. Precios de mayoreo y envío a todo México.
-  Updated: 2026-11-20T21:17:51Z
+  Updated: 2026-12-07T19:10:53Z
   Total Products: 3
 - [Herramientas y Accesorios](https://refaccionestechhouse.mx/collections/herramientas-y-accesorios): Herramientas y Accesorios: equipo para tu taller de reparación. Precios de mayoreo y envío a todo México.
-  Updated: 2026-12-03T22:15:02Z
+  Updated: 2026-12-13T12:19:08Z
   Total Products: 25
 - [Baterías - Android](https://refaccionestechhouse.mx/collections/baterias-android): Baterías Android: recupera la autonomía de tu equipo. Compra segura con envío a todo México.
-  Updated: 2026-11-22T05:17:08Z
+  Updated: 2026-12-10T15:36:14Z
   Total Products: 4
 - [Skins Personalizados para Celulares](https://refaccionestechhouse.mx/collections/skins-personalizados-para-celulares): Skins Personalizados para Celulares: personaliza fundas y celulares. Piezas compatibles y originales, con envío a todo México.
-  Updated: 2026-11-20T21:17:51Z
+  Updated: 2026-12-07T17:57:07Z
   Total Products: 4
 - [Baterías Forward](https://refaccionestechhouse.mx/collections/baterias-forward): Baterías Forward: recupera la autonomía de tu equipo. Compra segura con envío a todo México.
-  Updated: 2026-12-06T12:17:46Z
+  Updated: 2026-12-13T12:19:08Z
   Total Products: 47
 - [Marco / Chasis](https://refaccionestechhouse.mx/collections/carcasas-y-marco-chasis): Marco / Chasis: chasis de reemplazo por modelo. Calidad garantizada para tu taller. Envío a todo México.
-  Updated: 2026-12-06T12:17:46Z
-  Total Products: 126
+  Updated: 2026-12-14T19:16:58Z
+  Total Products: 141
 - [Carcasas iPhone](https://refaccionestechhouse.mx/collections/carcasas): Carcasas iPhone en Tech House: refacciones para técnicos con envío a todo México y precio de mayoreo para talleres.
-  Updated: 2026-12-04T12:21:11Z
+  Updated: 2026-12-10T03:50:44Z
   Total Products: 30
 - [Marco para Motorola (selección anterior)](https://refaccionestechhouse.mx/collections/marco-para-motorola-anterior): Marco para Motorola: chasis de reemplazo por modelo. Compra segura con envío a todo México.
-  Updated: 2026-12-05T20:04:49Z
+  Updated: 2026-12-09T23:22:44Z
   Total Products: 9
 - [Marco para iPhone (selección anterior)](https://refaccionestechhouse.mx/collections/marco-para-iphone-anterior): Marco para iPhone: chasis de reemplazo por modelo. Precios de mayoreo y envío a todo México.
-  Updated: 2026-12-06T12:17:46Z
+  Updated: 2026-12-07T17:51:01Z
   Total Products: 6
 - [Marco para Samsung (selección anterior)](https://refaccionestechhouse.mx/collections/marco-para-samsung-anterior): Marco para Samsung: chasis de reemplazo por modelo. Precios de mayoreo y envío a todo México.
-  Updated: 2026-12-02T12:22:37Z
+  Updated: 2026-12-07T17:52:16Z
   Total Products: 8
 - [Blue Láser](https://refaccionestechhouse.mx/collections/blue-laser): Blue Láser: equipo para tu taller de reparación. Piezas compatibles y originales, con envío a todo México.
-  Updated: 2026-11-20T21:17:51Z
+  Updated: 2026-12-08T00:57:42Z
   Total Products: 2
 - [Electrónicos](https://refaccionestechhouse.mx/collections/electronicos): Refacciones para Electrónicos: pantallas, baterías, centros de carga y más para reparación. Piezas compatibles y originales, con envío a todo México.
-  Updated: 2026-11-26T18:14:19Z
+  Updated: 2026-12-09T23:25:34Z
   Total Products: 10
 - [Cargadores de pared](https://refaccionestechhouse.mx/collections/cargadores-wekome): Cargadores de pared en Tech House: refacciones para técnicos con envío a todo México y precio de mayoreo para talleres.
-  Updated: 2026-11-20T21:17:51Z
+  Updated: 2026-12-09T23:36:26Z
   Total Products: 8
 - [Cables de carga](https://refaccionestechhouse.mx/collections/cables-wekome): Cables de carga: carga y sincronización sin fallas. Compra segura con envío a todo México.
-  Updated: 2026-11-20T21:17:51Z
+  Updated: 2026-12-09T23:36:16Z
   Total Products: 19
 - [Power Bank](https://refaccionestechhouse.mx/collections/powerbank-wekome): Power Bank: energía portátil de respaldo. Piezas compatibles y originales, con envío a todo México.
-  Updated: 2026-11-20T21:17:51Z
+  Updated: 2026-12-08T01:01:59Z
   Total Products: 3
 - [Localizadores](https://refaccionestechhouse.mx/collections/localizador-wekome): Localizadores GPS y rastreadores para tus dispositivos. Piezas compatibles y originales, con envío a todo México.
-  Updated: 2026-11-20T21:17:51Z
+  Updated: 2026-12-08T00:59:40Z
   Total Products: 2
 - [Equipos TBK](https://refaccionestechhouse.mx/collections/tbk): Equipos TBK en Tech House, distribuidor autorizado: máquinas láser, pulidoras, separadores, prensas y extractores. Envío a todo México y mayoreo para talleres.
-  Updated: 2026-12-06T12:17:46Z
+  Updated: 2026-12-13T12:19:08Z
   Total Products: 30
 - [Flex de Interconexión (selección anterior)](https://refaccionestechhouse.mx/collections/flex-de-interconexion-anterior): Flex de Interconexión: restablece botones y funciones. Piezas compatibles y originales, con envío a todo México.
-  Updated: 2026-12-03T21:08:00Z
+  Updated: 2026-12-12T12:24:56Z
   Total Products: 171
 - [Flex de Carga](https://refaccionestechhouse.mx/collections/flex-de-carga-1): Flex de Carga: restablece botones y funciones. Compra segura con envío a todo México.
-  Updated: 2026-12-06T02:41:42Z
+  Updated: 2026-12-14T18:30:35Z
   Total Products: 677
 - [Flex de Botones (selección anterior)](https://refaccionestechhouse.mx/collections/flex-de-botones-anterior): Flex de Botones: restablece botones y funciones. Piezas compatibles y originales, con envío a todo México.
-  Updated: 2026-12-06T12:17:46Z
+  Updated: 2026-12-10T03:53:15Z
   Total Products: 162
 - [Flex de Cámara Frontal (selección anterior)](https://refaccionestechhouse.mx/collections/flex-de-camara-frontal-anterior): Flex de Cámara Frontal: restablece la cámara frontal. Calidad garantizada para tu taller. Envío a todo México.
-  Updated: 2026-12-03T21:08:13Z
+  Updated: 2026-12-10T12:17:02Z
   Total Products: 157
 - [Flexor Centro de Carga Macbook](https://refaccionestechhouse.mx/collections/flexor-centro-de-carga-macbook): Flexor Centro de Carga Macbook: soluciona fallas de carga. Piezas compatibles y originales, con envío a todo México.
-  Updated: 2026-11-22T05:20:48Z
+  Updated: 2026-12-10T03:34:54Z
   Total Products: 7
 - [Nuevos](https://refaccionestechhouse.mx/collections/equipos-nuevos): Refacciones para Nuevos: pantallas, baterías, centros de carga y más para reparación. Compra segura con envío a todo México.
-  Updated: 2026-12-06T01:10:53Z
+  Updated: 2026-12-12T22:43:21Z
   Total Products: 122
 - [Open Box](https://refaccionestechhouse.mx/collections/open-box): Refacciones para Open Box: pantallas, baterías, centros de carga y más para reparación. Compra segura con envío a todo México.
-  Updated: 2026-12-06T01:33:49Z
+  Updated: 2026-12-12T22:43:24Z
   Total Products: 77
 - [Reacondicionados](https://refaccionestechhouse.mx/collections/reacondicionados): Refacciones para Reacondicionados: pantallas, baterías, centros de carga y más para reparación. Piezas compatibles y originales, con envío a todo México.
-  Updated: 2026-12-06T01:33:53Z
+  Updated: 2026-12-14T16:45:46Z
   Total Products: 44
 - [Marco para Honor (selección anterior)](https://refaccionestechhouse.mx/collections/marco-para-honor-anterior): Marco para Honor: chasis de reemplazo por modelo. Piezas compatibles y originales, con envío a todo México.
-  Updated: 2026-11-02T20:10:35Z
+  Updated: 2026-12-12T12:24:56Z
   Total Products: 8
 - [Adhesivo para iPhone](https://refaccionestechhouse.mx/collections/adhesivos-para-iphone): Adhesivo para iPhone: sellado y fijación profesional. Precios de mayoreo y envío a todo México.
-  Updated: 2026-11-22T05:19:59Z
+  Updated: 2026-12-13T12:19:08Z
   Total Products: 24
 - [Adhesivo para Apple Watch](https://refaccionestechhouse.mx/collections/adhesivo-para-apple-watch): Adhesivo para Apple Watch: sellado y fijación profesional. Compra segura con envío a todo México.
-  Updated: 2026-11-22T05:23:03Z
+  Updated: 2026-12-10T03:30:08Z
   Total Products: 4
 - [Pantallas Nothing (selección anterior)](https://refaccionestechhouse.mx/collections/pantallas-para-nothing-anterior): Pantallas Nothing: recupera imagen nítida y táctil perfecto. Piezas compatibles y originales, con envío a todo México.
-  Updated: 2026-11-25T16:42:09Z
+  Updated: 2026-12-07T17:01:39Z
   Total Products: 8
 - [Motor Vibrador para Samsung (selección anterior)](https://refaccionestechhouse.mx/collections/motor-vibrador-para-samsung-anterior): Motores vibradores compatibles con Samsung. Repuestos de calidad para restaurar la vibración de tu dispositivo. Envío rápido en México.
-  Updated: 2026-11-22T05:23:05Z
+  Updated: 2026-12-07T16:57:15Z
   Total Products: 2
 - [Flex de Antena para Samsung](https://refaccionestechhouse.mx/collections/flex-de-antena-para-samsung): Flex de antena compatibles con Samsung. Repuestos de calidad para restaurar señal de red, WiFi y Bluetooth. Envío rápido en México.
   Updated: 2026-11-20T21:17:52Z
   Total Products: 2
 - [Outlet](https://refaccionestechhouse.mx/collections/outlet): Outlet en Tech House: refacciones para técnicos con envío a todo México y precio de mayoreo para talleres.
-  Updated: 2026-12-06T12:17:46Z
-  Total Products: 38
+  Updated: 2026-12-13T12:19:08Z
+  Total Products: 37
 - [Adaptadores Outlet](https://refaccionestechhouse.mx/collections/adaptadores-outlet): Refacciones para Adaptadores Outlet: pantallas, baterías, centros de carga y más para reparación. Compra segura con envío a todo México.
-  Updated: 2026-11-20T21:17:52Z
+  Updated: 2026-12-09T23:22:32Z
   Total Products: 9
 - [Cables Outlet](https://refaccionestechhouse.mx/collections/cables-outlet): Cables Outlet: carga y sincronización sin fallas. Precios de mayoreo y envío a todo México.
-  Updated: 2026-11-20T21:17:52Z
+  Updated: 2026-12-08T01:04:01Z
   Total Products: 7
 - [Pantalla LCD Portátil](https://refaccionestechhouse.mx/collections/pantalla-lcd-portatil): Pantalla LCD Portátil: recupera imagen nítida y táctil perfecto. Compra segura con envío a todo México.
-  Updated: 2026-11-20T21:17:52Z
+  Updated: 2026-12-09T23:37:09Z
   Total Products: 1
 - [Póster LED](https://refaccionestechhouse.mx/collections/poster-led): Refacciones para Póster LED: pantallas, baterías, centros de carga y más para reparación. Precios de mayoreo y envío a todo México.
-  Updated: 2026-11-20T21:17:52Z
+  Updated: 2026-12-09T23:25:35Z
   Total Products: 6
 - [Pantalla LED Gigante](https://refaccionestechhouse.mx/collections/pantalla-led-gigante): Pantalla LED Gigante: recupera imagen nítida y táctil perfecto. Compra segura con envío a todo México.
   Updated: 2026-11-20T21:17:52Z
   Total Products: 5
 - [Top Baterías con Más Ventas](https://refaccionestechhouse.mx/collections/top-baterias-mas-vendidas): Top Baterías con Más Ventas en Tech House: refacciones para técnicos con envío a todo México y precio de mayoreo para talleres.
-  Updated: 2026-12-06T12:17:46Z
+  Updated: 2026-12-14T12:18:08Z
   Total Products: 35
 - [Lápices Ópticos y Stylus](https://refaccionestechhouse.mx/collections/lapices-opticos-y-stylus): Refacciones para Lápices Ópticos y Stylus: pantallas, baterías, centros de carga y más para reparación. Calidad garantizada para tu taller. Envío a todo México.
-  Updated: 2026-11-20T21:17:52Z
+  Updated: 2026-12-08T01:04:03Z
   Total Products: 1
 - [Pantallas Oficiales Honor](https://refaccionestechhouse.mx/collections/pantallas-oficiales-honor): Pantallas Oficiales Honor: recupera imagen nítida y táctil perfecto. Precios de mayoreo y envío a todo México.
-  Updated: 2026-12-02T21:56:43Z
+  Updated: 2026-12-12T12:24:56Z
   Total Products: 12
 - [Pantallas Oficiales Samsung](https://refaccionestechhouse.mx/collections/pantallas-samsung-oficiales): Pantallas Oficiales Samsung: recupera imagen nítida y táctil perfecto. Calidad garantizada para tu taller. Envío a todo México.
-  Updated: 2026-11-26T12:17:32Z
+  Updated: 2026-12-09T12:18:22Z
   Total Products: 24
 - [Baterías Oficiales Honor](https://refaccionestechhouse.mx/collections/pantallas-oficiales-honor-1): Baterías Oficiales Honor: recupera la autonomía de tu equipo. Calidad garantizada para tu taller. Envío a todo México.
-  Updated: 2026-12-06T12:17:46Z
+  Updated: 2026-12-13T12:19:08Z
   Total Products: 11
 - [Todo para iPhone 13 Pro Max](https://refaccionestechhouse.mx/collections/todo-iphone-13-pro-max): Refacciones y partes para Todo para iPhone 13 Pro Max. Envío a todo México.
-  Updated: 2026-12-06T03:01:23Z
-  Total Products: 43
+  Updated: 2026-12-10T20:12:25Z
+  Total Products: 44
 - [Microscopios](https://refaccionestechhouse.mx/collections/microscopios): Microscopios: equipo para tu taller de reparación. Compra segura con envío a todo México.
-  Updated: 2026-12-03T18:31:20Z
+  Updated: 2026-12-09T23:20:50Z
   Total Products: 38
 - [Baterías para Motorola](https://refaccionestechhouse.mx/collections/baterias-para-motorola-1): Baterías para Motorola: recupera la autonomía de tu equipo. Piezas compatibles y originales, con envío a todo México.
-  Updated: 2026-12-06T18:37:40Z
+  Updated: 2026-12-14T18:30:44Z
   Total Products: 122
 - [Baterías para Oppo](https://refaccionestechhouse.mx/collections/baterias-para-oppo-2): Baterías para Oppo: recupera la autonomía de tu equipo. Piezas compatibles y originales, con envío a todo México.
-  Updated: 2026-12-03T20:57:56Z
+  Updated: 2026-12-10T15:36:25Z
   Total Products: 94
 - [Baterías para Realme](https://refaccionestechhouse.mx/collections/baterias-para-realme-2): Baterías para Realme: recupera la autonomía de tu equipo. Piezas compatibles y originales, con envío a todo México.
-  Updated: 2026-12-04T12:21:11Z
+  Updated: 2026-12-10T15:36:19Z
   Total Products: 71
 - [Baterías para Honor](https://refaccionestechhouse.mx/collections/bateria-para-honor): Baterías para Honor: recupera la autonomía de tu equipo. Calidad garantizada para tu taller. Envío a todo México.
-  Updated: 2026-12-06T12:17:46Z
+  Updated: 2026-12-13T12:19:08Z
   Total Products: 53
 - [Divoom](https://refaccionestechhouse.mx/collections/divoom-1): Refacciones para Divoom: pantallas, baterías, centros de carga y más para reparación. Precios de mayoreo y envío a todo México.
-  Updated: 2026-11-20T21:17:53Z
+  Updated: 2026-12-07T17:11:03Z
   Total Products: 22
 - [Apple](https://refaccionestechhouse.mx/collections/apple): Refacciones para Apple: pantallas, baterías, centros de carga y más para reparación. Precios de mayoreo y envío a todo México.
-  Updated: 2026-12-06T22:04:51Z
-  Total Products: 1267
+  Updated: 2026-12-14T19:16:58Z
+  Total Products: 1274
 - [Samsung](https://refaccionestechhouse.mx/collections/samsung): Refacciones para Samsung: pantallas, baterías, centros de carga y más para reparación. Piezas compatibles y originales, con envío a todo México.
-  Updated: 2026-12-06T22:04:53Z
-  Total Products: 2028
+  Updated: 2026-12-14T18:30:20Z
+  Total Products: 2069
 - [Xiaomi](https://refaccionestechhouse.mx/collections/xiaomi): Refacciones para Xiaomi: pantallas, baterías, centros de carga y más para reparación. Precios de mayoreo y envío a todo México.
-  Updated: 2026-12-06T18:37:31Z
-  Total Products: 1309
+  Updated: 2026-12-14T19:16:55Z
+  Total Products: 1315
 - [Motorola](https://refaccionestechhouse.mx/collections/motorola): Refacciones para Motorola: pantallas, baterías, centros de carga y más para reparación. Piezas compatibles y originales, con envío a todo México.
-  Updated: 2026-12-06T22:04:52Z
-  Total Products: 1025
+  Updated: 2026-12-14T19:16:56Z
+  Total Products: 1032
 - [Huawei](https://refaccionestechhouse.mx/collections/huawei): Refacciones para Huawei: pantallas, baterías, centros de carga y más para reparación. Piezas compatibles y originales, con envío a todo México.
-  Updated: 2026-12-06T18:36:49Z
+  Updated: 2026-12-14T18:30:40Z
   Total Products: 711
 - [Realme](https://refaccionestechhouse.mx/collections/realme): Refacciones para Realme: pantallas, baterías, centros de carga y más para reparación. Compra segura con envío a todo México.
-  Updated: 2026-12-06T01:10:57Z
-  Total Products: 591
+  Updated: 2026-12-14T12:18:08Z
+  Total Products: 592
 - [Oppo](https://refaccionestechhouse.mx/collections/oppo): Refacciones para Oppo: pantallas, baterías, centros de carga y más para reparación. Piezas compatibles y originales, con envío a todo México.
-  Updated: 2026-12-06T12:17:46Z
-  Total Products: 527
+  Updated: 2026-12-14T12:18:08Z
+  Total Products: 533
 - [Honor](https://refaccionestechhouse.mx/collections/honor): Refacciones para Honor: pantallas, baterías, centros de carga y más para reparación. Piezas compatibles y originales, con envío a todo México.
-  Updated: 2026-12-06T22:09:37Z
-  Total Products: 556
+  Updated: 2026-12-14T12:18:08Z
+  Total Products: 558
 - [Vivo](https://refaccionestechhouse.mx/collections/vivo): Refacciones para Vivo: pantallas, baterías, centros de carga y más para reparación. Piezas compatibles y originales, con envío a todo México.
-  Updated: 2026-12-06T22:04:54Z
+  Updated: 2026-12-14T12:18:08Z
   Total Products: 263
 - [OnePlus](https://refaccionestechhouse.mx/collections/oneplus): Refacciones para OnePlus: pantallas, baterías, centros de carga y más para reparación. Piezas compatibles y originales, con envío a todo México.
-  Updated: 2026-12-06T12:17:46Z
+  Updated: 2026-12-10T03:53:13Z
   Total Products: 164
 - [ZTE](https://refaccionestechhouse.mx/collections/zte): Refacciones para ZTE: pantallas, baterías, centros de carga y más para reparación. Compra segura con envío a todo México.
-  Updated: 2026-12-06T12:17:46Z
+  Updated: 2026-12-10T03:47:52Z
   Total Products: 138
 - [Google](https://refaccionestechhouse.mx/collections/google): Refacciones para Google: pantallas, baterías, centros de carga y más para reparación. Precios de mayoreo y envío a todo México.
-  Updated: 2026-12-06T12:17:46Z
+  Updated: 2026-12-12T12:24:56Z
   Total Products: 136
 - [LG](https://refaccionestechhouse.mx/collections/lg): Refacciones para LG: pantallas, baterías, centros de carga y más para reparación. Piezas compatibles y originales, con envío a todo México.
-  Updated: 2026-12-06T18:37:09Z
+  Updated: 2026-12-10T03:53:41Z
   Total Products: 76
 - [Infinix](https://refaccionestechhouse.mx/collections/infinix): Refacciones para Infinix: pantallas, baterías, centros de carga y más para reparación. Calidad garantizada para tu taller. Envío a todo México.
-  Updated: 2026-12-06T18:36:17Z
-  Total Products: 62
+  Updated: 2026-12-10T03:47:21Z
+  Total Products: 64
 - [Lenovo](https://refaccionestechhouse.mx/collections/lenovo): Refacciones para Lenovo: pantallas, baterías, centros de carga y más para reparación. Piezas compatibles y originales, con envío a todo México.
-  Updated: 2026-12-06T03:01:33Z
-  Total Products: 32
+  Updated: 2026-12-12T20:02:50Z
+  Total Products: 33
 - [Nokia](https://refaccionestechhouse.mx/collections/nokia): Refacciones para Nokia: pantallas, baterías, centros de carga y más para reparación. Compra segura con envío a todo México.
-  Updated: 2026-12-06T18:36:32Z
+  Updated: 2026-12-10T03:53:51Z
   Total Products: 25
 - [Asus](https://refaccionestechhouse.mx/collections/asus): Refacciones para Asus: pantallas, baterías, centros de carga y más para reparación. Calidad garantizada para tu taller. Envío a todo México.
-  Updated: 2026-11-20T21:17:54Z
+  Updated: 2026-12-09T23:24:11Z
   Total Products: 23
 - [Sony](https://refaccionestechhouse.mx/collections/sony): Refacciones para Sony: pantallas, baterías, centros de carga y más para reparación. Precios de mayoreo y envío a todo México.
-  Updated: 2026-11-22T05:22:52Z
+  Updated: 2026-12-10T03:52:50Z
   Total Products: 13
 - [Tablets](https://refaccionestechhouse.mx/collections/tablets): Refacciones para Tablets: pantallas, baterías, centros de carga y más para reparación. Precios de mayoreo y envío a todo México.
-  Updated: 2026-12-06T18:36:49Z
-  Total Products: 312
+  Updated: 2026-12-14T19:16:55Z
+  Total Products: 323
 - [Laptops y Mac](https://refaccionestechhouse.mx/collections/laptops-y-mac): Refacciones para Laptops y Mac: pantallas, baterías, centros de carga y más para reparación. Piezas compatibles y originales, con envío a todo México.
-  Updated: 2026-12-06T03:00:41Z
+  Updated: 2026-12-14T18:30:42Z
   Total Products: 232
 - [Smartwatch](https://refaccionestechhouse.mx/collections/smartwatch): Refacciones para Smartwatch: pantallas, baterías, centros de carga y más para reparación. Compra segura con envío a todo México.
-  Updated: 2026-11-27T12:20:08Z
+  Updated: 2026-12-14T18:30:41Z
   Total Products: 75
 - [Audífonos y auriculares](https://refaccionestechhouse.mx/collections/audifonos-y-auriculares): Audífonos y auriculares: sonido claro sin distorsión. Piezas compatibles y originales, con envío a todo México.
-  Updated: 2026-12-06T02:37:10Z
+  Updated: 2026-12-08T00:34:08Z
   Total Products: 21
 - [Gadgets y accesorios](https://refaccionestechhouse.mx/collections/gadgets-y-accesorios): Refacciones para Gadgets y accesorios: pantallas, baterías, centros de carga y más para reparación. Precios de mayoreo y envío a todo México.
-  Updated: 2026-12-06T02:38:38Z
+  Updated: 2026-12-09T23:37:08Z
   Total Products: 117
 - [Equipo de reparación](https://refaccionestechhouse.mx/collections/equipo-de-reparacion): Equipo de reparación: equipo para tu taller de reparación. Calidad garantizada para tu taller. Envío a todo México.
-  Updated: 2026-12-06T02:37:27Z
+  Updated: 2026-12-13T12:19:08Z
   Total Products: 377
 - [Señalización LED](https://refaccionestechhouse.mx/collections/senalizacion-led): Refacciones para Señalización LED: pantallas, baterías, centros de carga y más para reparación. Calidad garantizada para tu taller. Envío a todo México.
-  Updated: 2026-11-26T18:14:19Z
+  Updated: 2026-12-09T23:37:09Z
   Total Products: 13
 - [Baterías para Vivo](https://refaccionestechhouse.mx/collections/baterias-para-vivo): Baterías para Vivo: recupera la autonomía de tu equipo. Precios de mayoreo y envío a todo México.
-  Updated: 2026-12-03T21:08:05Z
+  Updated: 2026-12-14T12:18:08Z
   Total Products: 36
 - [Flex Main Samsung](https://refaccionestechhouse.mx/collections/flex-main-samsung): Flex Main Samsung: restablece botones y funciones. Compra segura con envío a todo México.
-  Updated: 2026-12-03T21:08:00Z
+  Updated: 2026-12-10T03:41:02Z
   Total Products: 63
 - [Centros de Carga para Samsung](https://refaccionestechhouse.mx/collections/centros-de-carga-samsung): Centros de Carga para Samsung: soluciona fallas de carga. Compra segura con envío a todo México.
-  Updated: 2026-12-06T02:41:42Z
+  Updated: 2026-12-14T18:30:17Z
   Total Products: 139
 - [Centros de Carga para Xiaomi](https://refaccionestechhouse.mx/collections/centros-de-carga-xiaomi): Centros de Carga para Xiaomi: soluciona fallas de carga. Calidad garantizada para tu taller. Envío a todo México.
-  Updated: 2026-12-03T21:00:43Z
+  Updated: 2026-12-14T18:30:19Z
   Total Products: 90
 - [Centros de Carga para Realme](https://refaccionestechhouse.mx/collections/centros-de-carga-realme): Centros de Carga para Realme: soluciona fallas de carga. Piezas compatibles y originales, con envío a todo México.
-  Updated: 2026-11-22T05:25:02Z
+  Updated: 2026-12-10T03:53:18Z
   Total Products: 41
 - [Centros de Carga para Vivo](https://refaccionestechhouse.mx/collections/centros-de-carga-vivo): Centros de Carga para Vivo: soluciona fallas de carga. Precios de mayoreo y envío a todo México.
-  Updated: 2026-11-22T05:25:02Z
+  Updated: 2026-12-10T03:48:10Z
   Total Products: 22
 - [Centros de Carga para Huawei](https://refaccionestechhouse.mx/collections/centros-de-carga-huawei): Centros de Carga para Huawei: soluciona fallas de carga. Calidad garantizada para tu taller. Envío a todo México.
-  Updated: 2026-12-03T20:58:05Z
+  Updated: 2026-12-10T03:48:04Z
   Total Products: 54
 - [Centros de Carga para Oppo](https://refaccionestechhouse.mx/collections/centro-de-carga-oppo): Centros de Carga para Oppo: soluciona fallas de carga. Compra segura con envío a todo México.
-  Updated: 2026-12-03T20:57:49Z
+  Updated: 2026-12-10T03:48:06Z
   Total Products: 35
 - [Centros de Carga para Motorola](https://refaccionestechhouse.mx/collections/centro-de-carga-motorola): Centros de Carga para Motorola: soluciona fallas de carga. Precios de mayoreo y envío a todo México.
-  Updated: 2026-11-22T05:24:36Z
+  Updated: 2026-12-10T03:48:06Z
   Total Products: 93
 - [Centros de Carga para ZTE](https://refaccionestechhouse.mx/collections/centros-de-carga-para-zte): Centros de Carga para ZTE: soluciona fallas de carga. Compra segura con envío a todo México.
-  Updated: 2026-11-22T05:25:01Z
+  Updated: 2026-12-10T03:34:35Z
   Total Products: 33
 - [Centros de Carga para Asus](https://refaccionestechhouse.mx/collections/centro-de-carga-asus): Centros de Carga para Asus: soluciona fallas de carga. Piezas compatibles y originales, con envío a todo México.
-  Updated: 2026-11-20T21:17:55Z
+  Updated: 2026-12-08T00:40:25Z
   Total Products: 6
 - [Centros de Carga para Nokia](https://refaccionestechhouse.mx/collections/centro-de-carga-nokia): Centros de Carga para Nokia: soluciona fallas de carga. Piezas compatibles y originales, con envío a todo México.
-  Updated: 2026-11-20T21:17:55Z
+  Updated: 2026-12-09T23:25:08Z
   Total Products: 2
 - [Centros de Carga para OnePlus](https://refaccionestechhouse.mx/collections/centros-de-carga-oneplus): Centros de Carga para OnePlus: soluciona fallas de carga. Calidad garantizada para tu taller. Envío a todo México.
-  Updated: 2026-11-22T05:21:48Z
+  Updated: 2026-12-10T03:35:11Z
   Total Products: 14
 - [Centros de Carga para Honor](https://refaccionestechhouse.mx/collections/centros-de-carga-para-honor): Centros de Carga para Honor: soluciona fallas de carga. Calidad garantizada para tu taller. Envío a todo México.
-  Updated: 2026-11-22T05:22:32Z
+  Updated: 2026-12-10T03:40:48Z
   Total Products: 44
 - [Centros de Carga para Google](https://refaccionestechhouse.mx/collections/centros-de-carga-para-google): Centros de Carga para Google: soluciona fallas de carga. Calidad garantizada para tu taller. Envío a todo México.
-  Updated: 2026-11-22T05:25:01Z
+  Updated: 2026-12-10T03:48:12Z
   Total Products: 18
 - [Centros de Carga para iPhone](https://refaccionestechhouse.mx/collections/centros-de-carga-iphone): Centros de Carga para iPhone: soluciona fallas de carga. Calidad garantizada para tu taller. Envío a todo México.
-  Updated: 2026-12-06T02:38:46Z
+  Updated: 2026-12-10T03:53:31Z
   Total Products: 43
 - [Centros de Carga para MacBook](https://refaccionestechhouse.mx/collections/centros-de-carga-macbook): Centros de Carga para MacBook: soluciona fallas de carga. Precios de mayoreo y envío a todo México.
-  Updated: 2026-11-22T05:24:01Z
+  Updated: 2026-12-10T03:35:13Z
   Total Products: 16
 - [Centros de Carga para iPad](https://refaccionestechhouse.mx/collections/centros-de-carga-para-ipad): Centros de Carga para iPad: soluciona fallas de carga. Calidad garantizada para tu taller. Envío a todo México.
-  Updated: 2026-11-22T05:24:52Z
+  Updated: 2026-12-14T18:30:35Z
   Total Products: 20
 - [Cristales de Cámara para Samsung](https://refaccionestechhouse.mx/collections/cristales-para-camara-para-samsung): Cristales de Cámara para Samsung: protege el lente de tu cámara. Precios de mayoreo y envío a todo México.
-  Updated: 2026-12-05T16:37:14Z
+  Updated: 2026-12-10T03:52:44Z
   Total Products: 152
 - [Cristales de Cámara para Xiaomi](https://refaccionestechhouse.mx/collections/cristales-de-camara-para-xiaomi): Cristales de Cámara para Xiaomi: protege el lente de tu cámara. Precios de mayoreo y envío a todo México.
-  Updated: 2026-12-06T02:39:42Z
+  Updated: 2026-12-10T03:52:26Z
   Total Products: 106
 - [Cristales de Cámara para Realme](https://refaccionestechhouse.mx/collections/cristales-de-camara-para-realme): Cristales de Cámara para Realme: protege el lente de tu cámara. Precios de mayoreo y envío a todo México.
-  Updated: 2026-11-22T05:23:32Z
+  Updated: 2026-12-10T03:53:31Z
   Total Products: 48
 - [Cristales de Cámara para Vivo](https://refaccionestechhouse.mx/collections/cristales-de-camara-para-vivo): Cristales de Cámara para Vivo: protege el lente de tu cámara. Piezas compatibles y originales, con envío a todo México.
-  Updated: 2026-11-22T05:21:30Z
+  Updated: 2026-12-10T03:53:20Z
   Total Products: 21
 - [Cristales de Cámara para Huawei](https://refaccionestechhouse.mx/collections/cristales-de-camara-para-huawei): Cristales de Cámara para Huawei: protege el lente de tu cámara. Compra segura con envío a todo México.
-  Updated: 2026-12-03T21:00:55Z
+  Updated: 2026-12-10T03:50:05Z
   Total Products: 51
 - [Cristales de Cámara para Oppo](https://refaccionestechhouse.mx/collections/cristales-de-camara-para-oppo): Cristales de Cámara para Oppo: protege el lente de tu cámara. Piezas compatibles y originales, con envío a todo México.
-  Updated: 2026-12-03T20:57:52Z
+  Updated: 2026-12-10T03:53:20Z
   Total Products: 41
 - [Cristales de Cámara para HTC](https://refaccionestechhouse.mx/collections/cristales-de-camara-para-htc): Cristales de Cámara para HTC: protege el lente de tu cámara. Precios de mayoreo y envío a todo México.
-  Updated: 2026-11-22T05:23:19Z
+  Updated: 2026-12-10T03:43:28Z
   Total Products: 4
 - [Cristales de Cámara para OnePlus](https://refaccionestechhouse.mx/collections/cristales-de-camara-para-oneplus): Cristales de Cámara para OnePlus: protege el lente de tu cámara. Precios de mayoreo y envío a todo México.
-  Updated: 2026-11-22T05:18:20Z
+  Updated: 2026-12-10T03:43:41Z
   Total Products: 14
 
 ## Blogs
