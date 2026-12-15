@@ -6,7 +6,7 @@
 - Timezone: America/Los_Angeles
 - Created At: 2025-04-07T04:56:42Z
 - Contact Email: rpulsifer@-crafted.com
-- Updated At: 2026-12-08T00:30:51.773Z
+- Updated At: 2026-12-15T00:32:01.260Z
 
 ## Collections
 
@@ -102,7 +102,7 @@
 ## Policies
 
 - [Privacy Policy](https://-crafted.com/policies/privacy-policy)
-  Updated: 2026-10-30T12:10:59Z
+  Updated: 2026-12-09T01:49:02Z
 
 ## Optional
 
