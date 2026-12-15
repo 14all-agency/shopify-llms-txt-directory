@@ -6,54 +6,47 @@
 - Timezone: America/New_York
 - Created At: 2023-06-04T13:58:10Z
 - Contact Email: hello@thephoenixcandles.com
-- Updated At: 2026-12-07T00:42:28.506Z
+- Updated At: 2026-12-15T00:40:18.328Z
 
 ## Products
 
 - [Perseverance | Tiger's Eye Aromachology Soy Candle | The Phoenix Candles](https://thephoenixcandles.com/products/perseverance-original-scent): Perseverance is an Aromachology soy candle with Tiger's Eye. Mandarin, sea gardenia, and cypress with a crackling wooden wick. Hand-poured in NJ.
-  Updated: 2026-11-26T07:39:59Z
+  Updated: 2026-12-10T15:39:45Z
   Vendor: The Phoenix Candles
   Product Type: Candle
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0773/6252/8572/files/Overhead_flat_lay_of_the_Perseverance_crystal-infused_soy_candle_by_The_Phoenix_Candles_open_matte_cream_vessel_with_wooden_wick_centered.png?v=1782414281
   Price: $36.00 USD
 - [Hope | Amazonite Aromachology Soy Candle | The Phoenix Candles](https://thephoenixcandles.com/products/hope-amazonite-crystal-infused-candle): Hope is an Aromachology soy candle with Amazonite. Blanc citrus, neroli, and driftwood with a crackling wooden wick. Hand-poured in NJ.
-  Updated: 2026-11-26T07:39:43Z
+  Updated: 2026-12-13T01:19:52Z
   Vendor: The Phoenix Candles
   Product Type: Candle
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0773/6252/8572/files/Overhead_flat_lay_of_the_Hope_crystal-infused_soy_candle.png?v=1782414603
   Price: $60.00 USD
 - [Optimism | Citrine Aromachology Soy Candle | The Phoenix Candles](https://thephoenixcandles.com/products/optimism-citrine-crystal-infused-candle): Optimism is an Aromachology soy candle with Citrine. Bright bergamot, pink guava, and earthy vetiver with a crackling wooden wick. Hand-poured in NJ.
-  Updated: 2026-12-01T19:00:27Z
+  Updated: 2026-12-08T20:43:37Z
   Vendor: The Phoenix Candles
   Product Type: Candle
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0773/6252/8572/files/optimism-bergamot-pink-guava-vetiver-flat-lay.png?v=1795634301
   Price: $60.00 USD
-- [Empowerment | Sodalite Aromachology Soy Candle | The Phoenix Candles](https://thephoenixcandles.com/products/empowerment-sodalite-crystal-infused-candle): Empowerment is an Aromachology soy candle with Sodalite. Bergamot, mint leaf, and eucalyptus with a crackling wooden wick. Hand-poured in NJ.
-  Updated: 2026-12-01T17:35:27Z
-  Vendor: The Phoenix Candles
-  Product Type: Candle
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0773/6252/8572/files/Overhead_flat_lay_of_the_Empowerment_crystal-infused_soy_candle.png?v=1782493472
-  Price: $60.00 USD
 - [Nurture | Amethyst Aromachology Soy Candle | The Phoenix Candles](https://thephoenixcandles.com/products/nurture-amethyst-crystal-infused-candle): Nurture is an Aromachology soy candle with Amethyst. Grapefruit, ginger, and turmeric with a crackling wooden wick. Hand-poured in NJ.
-  Updated: 2026-11-28T16:42:32Z
+  Updated: 2026-12-13T18:25:57Z
   Vendor: The Phoenix Candles
   Product Type: Candle
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0773/6252/8572/files/Overhead_flat_lay_of_the_Nurture_crystal-infused_soy_candle.png?v=1782493097
   Price: $60.00 USD
 - [Intuition | Clear Quartz Aromachology Soy Candle | The Phoenix Candles](https://thephoenixcandles.com/products/intuition-clear-quartz-crystal-infused-candle): Intuition is an Aromachology soy candle with Clear Quartz. Casaba melon, sage, and gurjum balsam with a crackling wooden wick. Hand-poured in NJ.
-  Updated: 2026-11-26T07:25:05Z
+  Updated: 2026-12-08T18:51:49Z
   Vendor: The Phoenix Candles
   Product Type: Candle
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0773/6252/8572/files/intuition-casaba-melon-sage-gurjum-balsam-flat-lay.png?v=1795634689
   Price: $60.00 USD
 - [Xenacious | Carnelian Aromachology Soy Candle | The Phoenix Candles](https://thephoenixcandles.com/products/xenacious-carnelian-crystal-infused-candle): Xenacious is an Aromachology soy candle with Carnelian. Fresh lemon, neroli, and vanilla orchid with a crackling wooden wick. Hand-poured in NJ.
-  Updated: 2026-12-06T20:13:16Z
+  Updated: 2026-12-08T20:43:35Z
   Vendor: The Phoenix Candles
   Product Type: Candle
   Availability: Available
@@ -75,36 +68,12 @@
     Availability: Available
     Price: $15.00 USD
 - [Namaste | Shiva Lingam Soy Candle | The Phoenix Candles](https://thephoenixcandles.com/products/namaste): Namaste is a limited-edition Aromachology soy candle with Shiva Lingam. Cinnamon bark, clove, and sandalwood, in 12 oz or a 2.5 oz mini. Hand-poured in NJ.
-  Updated: 2026-11-08T00:47:05Z
+  Updated: 2026-12-08T19:29:16Z
   Vendor: The Phoenix Candles
   Product Type: Candle
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0773/6252/8572/files/namaste-crystal-infused-candle-cinnamon-clove-sandalwood-shiva-lingam.png?v=1787361706
   Price: $60.00 USD
-- [Bergamot, Lavender + Clean Cotton | Aromachology Soy Candle | The Phoenix Candles](https://thephoenixcandles.com/products/bergamot-lavender-clean-cotton): Bergamot, lavender, and clean cotton in a small-batch Aromachology soy candle with a crackling wooden wick. 7 oz or 12 oz. Hand-poured in NJ.
-  Updated: 2026-12-06T15:05:03Z
-  Vendor: The Phoenix Candles
-  Product Type: Candle
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0773/6252/8572/files/Overhead_flat_lay_of_The_Lab_limited-edition_Bergamot_Lavender_and_Clean_Cotton_soy_candle.png?v=1782321899
-  - [7 oz](https://thephoenixcandles.com/products/bergamot-lavender-clean-cotton?variant=53154472886588)
-    Availability: Not Available
-    Price: $35.00 USD
-  - [12 oz](https://thephoenixcandles.com/products/bergamot-lavender-clean-cotton?variant=53154472853820)
-    Availability: Available
-    Price: $50.00 USD
-- [Gardenia + Grapefruit | Aromachology Soy Candle | The Phoenix Candles](https://thephoenixcandles.com/products/gardenia-grapefruit): Grapefruit and gardenia in a small-batch Aromachology soy candle with a crackling wooden wick. 7 oz or 12 oz. Hand-poured in NJ.
-  Updated: 2026-12-06T14:16:59Z
-  Vendor: The Phoenix Candles
-  Product Type: Candle
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0773/6252/8572/files/Overhead_flat_lay_of_The_Lab_limited-edition_Gardenia_and_Grapefruit_soy_candle.png?v=1782320969
-  - [7 oz](https://thephoenixcandles.com/products/gardenia-grapefruit?variant=53154473673020)
-    Availability: Available
-    Price: $35.00 USD
-  - [12 oz](https://thephoenixcandles.com/products/gardenia-grapefruit?variant=53154473640252)
-    Availability: Available
-    Price: $50.00 USD
 - [The Phoenix Candles Gift Card](https://thephoenixcandles.com/products/the-phoenix-candles-gift-card): Give a gift card from The Phoenix Candles. Delivered by email in minutes, redeemable for crystal-infused Aromachology soy candles hand-poured in NJ.
   Updated: 2026-11-19T13:57:18Z
   Vendor: The Phoenix Candles
@@ -120,23 +89,8 @@
   - [$120.00](https://thephoenixcandles.com/products/the-phoenix-candles-gift-card?variant=67985395155260)
     Availability: Available
     Price: $120.00 USD
-- [Gift Set: For the One Who Carries Everything](https://thephoenixcandles.com/products/for-the-one-who-carries-everything): Hope and Empowerment, our two most-loved Aromachology candles, in one gift set with a wick trimmer. Crystal-infused, hand-poured in NJ. Ships free.
-  Updated: 2026-12-01T17:35:46Z
-  Vendor: The Phoenix Candles
-  Product Type: gift set
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0773/6252/8572/files/gift-set-for-the-one-who-carries-everything.png?v=1793651541
-  - [Gold](https://thephoenixcandles.com/products/for-the-one-who-carries-everything?variant=67985424023868)
-    Availability: Available
-    Price: $120.00 USD
-  - [Silver](https://thephoenixcandles.com/products/for-the-one-who-carries-everything?variant=67985424056636)
-    Availability: Available
-    Price: $120.00 USD
-  - [Black](https://thephoenixcandles.com/products/for-the-one-who-carries-everything?variant=67985424089404)
-    Availability: Available
-    Price: $120.00 USD
 - [Gift Set: For the New Parent](https://thephoenixcandles.com/products/gift-set-for-the-new-parent): A candle gift set for new parents: Nurture and Hope, with a wick trimmer. Crystal-infused Aromachology soy candles, hand-poured in NJ. Ships free.
-  Updated: 2026-12-01T17:35:46Z
+  Updated: 2026-12-13T18:25:57Z
   Vendor: The Phoenix Candles
   Product Type: gift set
   Availability: Available
@@ -151,7 +105,7 @@
     Availability: Available
     Price: $120.00 USD
 - [Gift Set: For the Friend Who Needs a Minute](https://thephoenixcandles.com/products/gift-set-for-the-friend-who-needs-a-minute): A gift set for the friend who needs a minute: Intuition and Optimism, with a wick trimmer. Crystal-infused soy candles, hand-poured in NJ. Ships free.
-  Updated: 2026-12-01T19:00:36Z
+  Updated: 2026-12-08T20:43:54Z
   Vendor: The Phoenix Candles
   Product Type: gift set
   Availability: Available
@@ -166,7 +120,7 @@
     Availability: Available
     Price: $120.00 USD
 - [Gift Set: For the Host](https://thephoenixcandles.com/products/gift-set-for-the-host): A host gift set: Namaste and Nurture, two warm, spiced Aromachology candles with a wick trimmer. Crystal-infused, hand-poured in NJ. Ships free.
-  Updated: 2026-12-01T17:35:45Z
+  Updated: 2026-12-13T18:25:57Z
   Vendor: The Phoenix Candles
   Product Type: gift set
   Availability: Available
@@ -181,7 +135,7 @@
     Availability: Available
     Price: $120.00 USD
 - [Mini Aromachology Soy Candles | 2.5 oz | The Phoenix Candles](https://thephoenixcandles.com/products/the-minis): Try our Aromachology soy candles in 2.5 oz: Namaste, Xenacious, and a first look at the new Perseverance. Wooden wick, hand-poured in NJ.
-  Updated: 2026-12-06T19:58:16Z
+  Updated: 2026-12-14T21:20:56Z
   Vendor: The Phoenix Candles
   Product Type: 
   Availability: Available
@@ -203,7 +157,7 @@
   Image: https://cdn.shopify.com/s/files/1/0773/6252/8572/files/mystery-classic.png?v=1795192733
   Price: $50.00 USD
 - [Within | Garnet Aromachology Soy Candle | The Phoenix Candles](https://thephoenixcandles.com/products/within-garnet-crystal-infused-candle): Within is a limited-edition Aromachology soy candle with Garnet. Fig, black currant, and cedarwood in a matte wine vessel. Hand-poured in NJ.
-  Updated: 2026-12-06T17:33:27Z
+  Updated: 2026-12-08T20:15:16Z
   Vendor: The Phoenix Candles
   Product Type: Candle
   Availability: Available
@@ -214,82 +168,63 @@
   - [12oz](https://thephoenixcandles.com/products/within-garnet-crystal-infused-candle?variant=68223292047676)
     Availability: Available
     Price: $60.00 USD
-- [Perseverance | Tiger’s Eye Aromachology Soy Candle | The Phoenix Candles](https://thephoenixcandles.com/products/perseverance-tigers-eye-crystal-infused-candle): Perseverance is an Aromachology soy candle with Tiger's Eye. Blood orange, ginger, and cedarwood with a crackling wooden wick. Hand-poured in NJ.
-  Updated: 2026-12-06T16:20:36Z
-  Vendor: The Phoenix Candles
-  Product Type: Candle
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0773/6252/8572/files/perseverance-blood-orange-ginger-cedarwood-flat-lay.png?v=1795631133
-  Price: $60.00 USD
 - [Gift Wrap Add-on](https://thephoenixcandles.com/products/gift-wrap-add-on)
-  Updated: 2026-12-06T16:49:40Z
+  Updated: 2026-12-07T04:40:46Z
   Vendor: The Phoenix Candles
   Product Type: gift set
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0773/6252/8572/files/library-37F07FF6-A72A-4F4A-BC74-FE4E3731DA57-L0-001.png?v=1795629339
   Price: $4.00 USD
-- [Orange Blossom, Fig + Rosemary](https://thephoenixcandles.com/products/orange-blossom-fig-rosemary): Orange blossom, fig, and rosemary in a small-batch Aromachology soy candle with a crackling wooden wick. 7 oz or 12 oz. Hand-poured in NJ.
-  Updated: 2026-12-01T16:52:41Z
-  Vendor: The Phoenix Candles
-  Product Type: Candle
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0773/6252/8572/files/orange-blossom-fig-rosemary-flat-lay.png?v=1795632159
-  - [7oz](https://thephoenixcandles.com/products/orange-blossom-fig-rosemary?variant=68257172324668)
-    Availability: Not Available
-    Price: $35.00 USD
-  - [12oz](https://thephoenixcandles.com/products/orange-blossom-fig-rosemary?variant=68257172357436)
-    Availability: Available
-    Price: $50.00 USD
 
 ## Collections
 
 - [classics](https://thephoenixcandles.com/collections/classics): The candles that started it all. Seven small-batch Aromachology soy candles, each paired with a genuine crystal and built on fragrance notes research has linked to specific emotional states. Handcrafted in New Jersey.
-  Updated: 2026-12-06T16:41:19Z
+  Updated: 2026-12-11T12:21:21Z
   Total Products: 8
 - [the lab](https://thephoenixcandles.com/collections/the-lab): Small-batch Aromachology soy candles born from our creative process. Poured with the same love and clean ingredients as our core collection. Handcrafted in NJ.
-  Updated: 2026-12-06T16:41:19Z
+  Updated: 2026-12-11T12:21:21Z
   Total Products: 9
 - [limited editions](https://thephoenixcandles.com/collections/limited-editions): Small-batch Aromachology soy candles crafted seasonally in limited quantities. Built on scent research. Handcrafted in New Jersey.
-  Updated: 2026-12-06T16:41:19Z
+  Updated: 2026-12-09T12:18:53Z
   Total Products: 4
 - [accessories](https://thephoenixcandles.com/collections/accessories)
   Updated: 2026-12-02T12:22:24Z
   Total Products: 1
 - [spring picks](https://thephoenixcandles.com/collections/spring-picks): You've been running on fumes since January — holding it together through the cold, the dark, the endless demands. But something is shifting. The light is coming back, and so is that quiet voice inside you whispering: it's time. Not time to add more. Time to let yourself bloom. These three candles were chosen for this season because they meet you exactly where you are — exhausted but hopeful, worn but ready. Let them be your first intentional act of renewal.Every candle is hand-poured in small batches — never mass-produced, always made with intention. New drops release every 4 to 6 weeks. Join the List to be the first to know when the next batch is ready.
-  Updated: 2026-11-25T19:39:39Z
+  Updated: 2026-12-09T12:18:53Z
   Total Products: 2
 - [shop all](https://thephoenixcandles.com/collections/shop-all): Handcrafted aromachology soy candles infused with crystals, wooden wicks, and toxin-free fragrance. Built on scent science, made by hand in New Jersey. Shop now.
-  Updated: 2026-12-06T16:41:19Z
+  Updated: 2026-12-11T12:21:21Z
   Total Products: 23
 - [summer edit](https://thephoenixcandles.com/collections/summer-edit): Three soy candles for the woman summer drains instead of restores. Be held, choose your light, believe in renewal. Science-backed Aromachology, soul-led ritual.
-  Updated: 2026-12-03T12:21:34Z
+  Updated: 2026-12-09T12:18:53Z
   Total Products: 4
 - [fall edit](https://thephoenixcandles.com/collections/fall-edit): Fall asks more of you. It always does. The school year. The work push. The holidays stacking up before you've had a chance to catch your breath. From the outside, you handle it. You always do. This edit is for what's happening underneath that. Three candles, one quiet arc: keep going, trust yourself, come home. Perseverance moves alongside you on the days that demand everything. Intuition keeps you company while you trust what you already know. Namaste is for the quiet at the end of the day. Not a reward you have to earn. A place you already belong. Aromachology built on scent notes research has associated with strength, clarity, and grounding. Craftswomanship in every pour.
-  Updated: 2026-11-25T19:39:54Z
+  Updated: 2026-12-11T12:21:21Z
   Total Products: 3
 - [New! Shopify performance sharing is now turned on](https://thephoenixcandles.com/collections/for-shopify-performance-tracking): This collection was automatically created by Faire as part of the "Performance sharing" feature which shares product performance data from Shopify to optimize your Faire catalog. Please do not modify or delete this collection, as it is used for analytics and sales insights. You can manage the "Performance sharing" feature from the Preferences page within the Faire sales channel.
-  Updated: 2026-12-06T16:40:43Z
+  Updated: 2026-12-11T12:21:21Z
   Total Products: 30
 - [For the one who carries everything](https://thephoenixcandles.com/collections/for-the-one-who-carries-everything): Candle gifts for the one who carries everything. Crystal-infused Aromachology soy candles, hand-poured in NJ.
-  Updated: 2026-12-06T16:41:19Z
+  Updated: 2026-12-11T12:21:21Z
   Total Products: 5
 - [For the New Parent](https://thephoenixcandles.com/collections/for-the-new-parent): Candle gifts for new parents. Soft, warm Aromachology soy candles with a crystal sealed inside, hand-poured in NJ.
-  Updated: 2026-12-06T16:41:19Z
+  Updated: 2026-12-09T12:18:53Z
   Total Products: 5
 - [For the friend who needs a minute](https://thephoenixcandles.com/collections/for-the-friend-who-needs-a-minute): Candle gifts for a friend who needs a minute. Fresh, bright Aromachology soy candles, hand-poured in NJ.
-  Updated: 2026-12-06T16:41:19Z
+  Updated: 2026-12-09T12:18:53Z
   Total Products: 5
 - [For the Host](https://thephoenixcandles.com/collections/for-the-host): Host gifts that feel personal. Warm, spiced Aromachology soy candles with a crystal sealed inside, hand-poured in NJ.
-  Updated: 2026-12-06T16:41:19Z
+  Updated: 2026-12-09T12:18:53Z
   Total Products: 4
 - [gifts](https://thephoenixcandles.com/collections/gifts): Thoughtful Aromachology candle gifts, hand-poured in NJ. Crystal-infused soy candles and gift sets for the people who carry everything.
-  Updated: 2026-12-06T16:41:19Z
+  Updated: 2026-12-11T12:21:21Z
   Total Products: 26
 - [Gift Sets](https://thephoenixcandles.com/collections/gift-sets): Curated pairs of Aromachology soy candles, each with a wick trimmer. Crystal-infused, hand-poured in NJ, and shipping free.
   Updated: 2026-12-06T16:41:19Z
   Total Products: 6
 - [under $50](https://thephoenixcandles.com/collections/under-50): Candle gifts under $50 from The Phoenix Candles: Aromachology minis, small-batch Lab candles, and wick trimmers. Hand-poured in NJ.
-  Updated: 2026-12-06T16:40:43Z
+  Updated: 2026-12-11T12:21:21Z
   Total Products: 15
 
 ## Blogs
@@ -428,6 +363,10 @@
     Updated: 2026-11-30T17:12:53Z
     Author: Shaina Brooks
     Tags: Classics Collection, Gifting, Holiday, Intention, Light + Literature
+  - [Why Does Scent Bring Back Memories? What the Research Says](https://thephoenixcandles.com/blogs/rise-up/why-scent-brings-back-memories): <p data-lfile-container="d95c1165-a945-4991-bac1-b5de2efe5742" data-pm-slice="1 1 []">One smell and you're nine years old again. Here's what research says about why scent brings back memories, and why those memories hit so hard.</p>
+    Updated: 2026-12-08T05:00:01Z
+    Author: Shaina Brooks
+    Tags: aromachology, Classics Collection, Holiday, Scent and Memory, science of scent
 
 ## Store Pages
 
@@ -451,7 +390,7 @@
 ## Policies
 
 - [Privacy Policy](https://thephoenixcandles.com/policies/privacy-policy)
-  Updated: 2026-10-29T16:44:44Z
+  Updated: 2026-12-14T15:26:58Z
 - [Shipping Policy](https://thephoenixcandles.com/policies/shipping-policy)
   Updated: 2026-11-14T03:37:04Z
 - [Refund Policy](https://thephoenixcandles.com/policies/refund-policy)
