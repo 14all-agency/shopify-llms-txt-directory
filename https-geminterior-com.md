@@ -6,7 +6,7 @@
 - Timezone: America/Chicago
 - Created At: 2026-07-27T04:31:22Z
 - Contact Email: ramirezjoshuavpnwu7318@gmail.com
-- Updated At: 2026-12-07T01:12:36.504Z
+- Updated At: 2026-12-15T00:16:30.332Z
 
 ## Products
 
@@ -2973,37 +2973,7 @@
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0762/1980/9983/files/WOLFEC1441-PBR-SSD_001.jpg?v=1790758514
   Price: $415.20 USD
-- [Mason Outdoor Sconce | Wall Sconces | Geminterior](https://geminterior.com/products/mason-outdoor-sconce-wall-sconce-lighting-for-bedrooms-fixture): The Mason sconce brings timeless elegance to a modern lighting fixture. Shop Mason Outdoor Sconce at Geminterior.
-  Updated: 2026-10-03T15:44:25Z
-  Vendor: geminterior
-  Product Type: Wall Sconces
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0762/1980/9983/files/14065bk.jpg?v=1790758516
-  - [Bronze / Large](https://geminterior.com/products/mason-outdoor-sconce-wall-sconce-lighting-for-bedrooms-fixture?variant=67529475653823)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0762/1980/9983/files/14065bu.jpg?v=1790758517
-    Price: $358.80 USD
-  - [Black / Large](https://geminterior.com/products/mason-outdoor-sconce-wall-sconce-lighting-for-bedrooms-fixture?variant=67529475686591)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0762/1980/9983/files/14065bk.jpg?v=1790758516
-    Price: $358.80 USD
-  - [Black / Small](https://geminterior.com/products/mason-outdoor-sconce-wall-sconce-lighting-for-bedrooms-fixture?variant=67529475719359)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0762/1980/9983/files/14060bk.jpg?v=1790758517
-    Price: $178.80 USD
-  - [Bronze / Small](https://geminterior.com/products/mason-outdoor-sconce-wall-sconce-lighting-for-bedrooms-fixture?variant=67529475752127)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0762/1980/9983/files/14060bu.jpg?v=1790758516
-    Price: $178.80 USD
-  - [Black / Medium](https://geminterior.com/products/mason-outdoor-sconce-wall-sconce-lighting-for-bedrooms-fixture?variant=67529475784895)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0762/1980/9983/files/14064BK..jpg?v=1790758517
-    Price: $238.80 USD
-  - [Bronze / Medium](https://geminterior.com/products/mason-outdoor-sconce-wall-sconce-lighting-for-bedrooms-fixture?variant=67529475817663)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0762/1980/9983/files/14064BU..jpg?v=1790758517
-    Price: $238.80 USD
-[List Continued](https://geminterior.com/a/llms-agent/llms.txt?shop=1aibqq-vx.myshopify.com&type=PRODUCTS&cursor=eyJsYXN0X2lkIjoxNTM3NTY3MjIxMzY5NSwibGFzdF92YWx1ZSI6IjE1Mzc1NjcyMjEzNjk1In0%3D)
+[List Continued](https://geminterior.com/a/llms-agent/llms.txt?shop=1aibqq-vx.myshopify.com&type=PRODUCTS&cursor=eyJsYXN0X2lkIjoxNTM3NTY3MjE4MDkyNywibGFzdF92YWx1ZSI6IjE1Mzc1NjcyMTgwOTI3In0%3D)
 
 ## Collections
 
@@ -3143,6 +3113,15 @@
   - [Transform Your Bedroom into a Sanctuary with Salo Sconce Lighting and Trendy Modern Ceiling & Pendant Lamp Innovations](https://geminterior.com/blogs/news/transform-your-bedroom-into-a-sanctuary-with-salo-sconce-lighting-and-trendy-modern-ceiling-pendant-lamp-innovations): Transform Your Bedroom into a Sanctuary with Salo Sconce Lighting and Trendy Modern Ceiling & Pendant Lamp Innovations
     Updated: 2026-12-07T00:11:46Z
     Author: Geminterior
+  - [Illuminating Your Bedroom: How Matos Sconce Complements Modern Ceiling Lighting and Designer Table Lamps for Layered Ambience](https://geminterior.com/blogs/news/illuminating-your-bedroom-how-matos-sconce-complements-modern-ceiling-lighting-and-designer-table-lamps-for-layered-ambience): Illuminating Your Bedroom: How Matos Sconce Complements Modern Ceiling Lighting and Designer Table Lamps for Layered Ambience
+    Updated: 2026-12-08T00:22:35Z
+    Author: Geminterior
+  - [Revamp Your Dining Experience with the Bossio Chandelier: Integrating Modern Ceiling Lighting and Designer Pendant Lights for Effortlessly Elegant Living Spaces](https://geminterior.com/blogs/news/revamp-your-dining-experience-with-the-bossio-chandelier-integrating-modern-ceiling-lighting-and-designer-pendant-lights-for-effortlessly-elegant-living-spaces): Revamp Your Dining Experience with the Bossio Chandelier: Integrating Modern Ceiling Lighting and Designer Pendant Lights for Effortlessly Elegant Living Spaces
+    Updated: 2026-12-09T00:51:33Z
+    Author: Geminterior
+  - [Creating a Cozy Oasis: The Role of Alouette Sconce in Modern Ceiling Lighting and Layered Ambient Bedroom Spaces](https://geminterior.com/blogs/news/creating-a-cozy-oasis-the-role-of-alouette-sconce-in-modern-ceiling-lighting-and-layered-ambient-bedroom-spaces): Creating a Cozy Oasis: The Role of Alouette Sconce in Modern Ceiling Lighting and Layered Ambient Bedroom Spaces
+    Updated: 2026-12-14T00:10:38Z
+    Author: Geminterior
 
 ## Store Pages
 
@@ -3156,7 +3135,7 @@
 ## Policies
 
 - [Privacy Policy](https://geminterior.com/policies/privacy-policy)
-  Updated: 2026-10-31T15:36:43Z
+  Updated: 2026-12-08T07:36:43Z
 - [Shipping Policy](https://geminterior.com/policies/shipping-policy)
   Updated: 2026-11-30T10:01:45Z
 - [Refund Policy](https://geminterior.com/policies/refund-policy)
