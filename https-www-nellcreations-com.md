@@ -6,7 +6,7 @@
 - Timezone: Europe/Paris
 - Created At: 2025-04-21T12:46:29Z
 - Contact Email: annienellcreations@gmail.com
-- Updated At: 2026-12-08T00:37:29.302Z
+- Updated At: 2026-12-15T00:40:11.108Z
 
 ## Products
 
@@ -18,14 +18,14 @@
   Image: https://cdn.shopify.com/s/files/1/0946/2061/4985/files/gommage-visage-avril-tube-vert-menthe-550.webp?v=1780330806
   Price: 8,00 € EUR
 - [Gel nettoyant visage Avril bio cosmétique peau douce](https://www.nellcreations.com/products/gel-nettoyant-visage-100ml-certifie-bio): Ce gel nettoyant visage Avril certifié bio élimine les impuretés de l'épiderme. Sa formule pour peaux sèches ou grasses contient un parfum naturel d'agrumes.
-  Updated: 2026-11-26T17:23:55Z
+  Updated: 2026-12-10T10:38:06Z
   Vendor: Nellcréations
   Product Type: Gel nettoyant
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0946/2061/4985/files/gel-nettoyant-visage-avril-tube-bleu-clair-897.webp?v=1780330815
   Price: 5,00 € EUR
 - [Crème jour et nuit Avril bio hydratation visage](https://www.nellcreations.com/products/creme-jour-et-nuit-50-ml-certifiee-bio): La crème jour et nuit certifiée bio Avril contient de l'aloe vera et du beurre de karité. Ce soin hydrate les peaux normales, sèches, grasses, mixtes ou matures.
-  Updated: 2026-11-26T17:27:17Z
+  Updated: 2026-12-08T19:52:15Z
   Vendor: Nellcréations
   Product Type: crème visage jour et nuit
   Availability: Available
@@ -53,7 +53,7 @@
   Image: https://cdn.shopify.com/s/files/1/0946/2061/4985/files/creme-visage-et-corps-avril-tube-bleu-clair-899.webp?v=1780330936
   Price: 8,00 € EUR
 - [Gel Aloé Vera Avril Soin Bio Corps Visage Cheveux](https://www.nellcreations.com/products/gel-d-aloe-vera-150-ml-certifie-bio): Le gel d aloe vera certifié bio Avril apaise le corps, le visage et les cheveux. Ce soin testé sous contrôle dermatologique convient à tous les types de peaux.
-  Updated: 2026-11-26T17:23:26Z
+  Updated: 2026-12-14T17:33:39Z
   Vendor: Nellcréations
   Product Type: gel aloe vera
   Availability: Available
@@ -137,7 +137,7 @@
   Image: https://cdn.shopify.com/s/files/1/0946/2061/4985/files/boucles-doreilles-petale-de-rosee-nellcreations-bijoux-doreilles-320.webp?v=1780330609
   Price: 16,00 € EUR
 - [Bougie parfumée Nuage de Coton senteur linge frais](https://www.nellcreations.com/products/bougie-100-vegetale-nuage-de-coton): Cette bougie Nuage de Coton Nellcréations en cire végétale diffuse un parfum de linge propre. Sa mèche en coton assure une combustion sans paraffine ni minéraux.
-  Updated: 2026-07-21T22:33:03Z
+  Updated: 2026-12-09T15:40:46Z
   Vendor: Nellcréations
   Product Type: Bougie
   Availability: Available
@@ -277,11 +277,11 @@
 ## Policies
 
 - [Privacy Policy](https://www.nellcreations.com/policies/privacy-policy)
-  Updated: 2026-11-25T22:50:09Z
+  Updated: 2026-12-09T02:39:38Z
 - [Shipping Policy](https://www.nellcreations.com/policies/shipping-policy)
-  Updated: 2026-09-30T10:13:29Z
+  Updated: 2026-12-09T16:10:50Z
 - [Refund Policy](https://www.nellcreations.com/policies/refund-policy)
-  Updated: 2026-01-20T16:15:05Z
+  Updated: 2026-12-09T16:12:56Z
 - [Terms of Service](https://www.nellcreations.com/policies/terms-of-service)
   Updated: 2025-06-22T14:08:31Z
 - [Contact Information](https://www.nellcreations.com/policies/contact-information)
