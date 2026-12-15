@@ -6,7 +6,7 @@
 - Timezone: America/Chicago
 - Created At: 2024-02-01T16:53:23Z
 - Contact Email: james.carlson@shopify.com
-- Updated At: 2026-12-07T01:00:01.047Z
+- Updated At: 2026-12-15T00:59:06.825Z
 
 ## Products
 
@@ -72,7 +72,7 @@
     Image: https://cdn.shopify.com/s/files/1/0711/3156/2018/files/inland-grove-signature-golf-gloveaccessories-2280371.png?v=1787295260
     Price: $20.00 USD
 - [Caddy Bear Hoodie | Inland Grove](https://inlandgrove.com/products/caddy-bear-hoodie): A Forest Green fleece hoodie with the Inland Grove Caddy bear graphic and a kangaroo pocket.
-  Updated: 2026-11-22T21:17:20Z
+  Updated: 2026-12-13T00:39:38Z
   Vendor: Inland Grove
   Product Type: Hoodies
   Availability: Available
@@ -120,14 +120,14 @@
   Image: https://cdn.shopify.com/s/files/1/0711/3156/2018/files/inland-grove-hat-clip-ball-markeraccessories-8647889.png?v=1787295259
   Price: $10.00 USD
 - [The Greenside Patch Hat | Inland Grove](https://inlandgrove.com/products/greenside-patch-hat): A lightweight white hat with the woven Inland Grove Greenside patch, made for the course and off it.
-  Updated: 2026-11-22T21:17:20Z
+  Updated: 2026-12-13T00:39:42Z
   Vendor: Inland Grove
   Product Type: Hats
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0711/3156/2018/files/the-greenside-patch-hathats-9727426.png?v=1781826550
   Price: $40.00 USD
 - [Caddy the Bear Perforated Hat | Inland Grove](https://inlandgrove.com/products/caddy-the-bear-hat-perforated): Black perforated golf hat with oversized Caddy bear embroidery and vented panels for hot rounds.
-  Updated: 2026-11-22T21:17:20Z
+  Updated: 2026-12-13T00:39:41Z
   Vendor: Inland Grove
   Product Type: Hats
   Availability: Available
@@ -161,7 +161,7 @@
     Availability: Not Available
     Price: $60.00 USD
 - [Classic Knit Polo | Inland Grove](https://inlandgrove.com/products/striped-knitted-polo): A striped knit golf polo with the embroidered Caddy logo, in Forest Green, Cream or Navy.
-  Updated: 2026-11-22T21:17:21Z
+  Updated: 2026-12-13T00:39:37Z
   Vendor: Inland Grove
   Product Type: Polos
   Availability: Available
@@ -227,7 +227,7 @@
     Image: https://cdn.shopify.com/s/files/1/0711/3156/2018/files/classic-knittops-6589104.png?v=1781826561
     Price: $95.00 USD
 - [The Staple Polo | Inland Grove](https://inlandgrove.com/products/the-staple-cotton-polo): The Inland Grove everyday golf polo: a classic cut with a structured collar and the embroidered Caddy logo.
-  Updated: 2026-11-22T21:17:21Z
+  Updated: 2026-12-13T00:39:37Z
   Vendor: Inland Grove
   Product Type: Polos
   Availability: Available
@@ -289,7 +289,7 @@
     Image: https://cdn.shopify.com/s/files/1/0711/3156/2018/files/the-staple-polotops-1787863.jpg?v=1781826551
     Price: $95.00 USD
 - [The Grove Quarter Zip | Inland Grove](https://inlandgrove.com/products/the-grove-quarter-zip): A golf quarter-zip pullover with a structured collar and embroidered Caddy logo, made to layer over a polo.
-  Updated: 2026-11-22T21:17:21Z
+  Updated: 2026-12-13T00:39:39Z
   Vendor: Inland Grove
   Product Type: Sweaters
   Availability: Available
@@ -335,7 +335,7 @@
     Image: https://cdn.shopify.com/s/files/1/0711/3156/2018/files/the-grove-quarter-zipouterwear-2242094.png?v=1781826553
     Price: $90.00 USD
 - [ATHLETE  BUTTON POLO](https://inlandgrove.com/products/athlete-zip-polo-copy): Button down Pique polo on a solid base with contrast White Caddy on left chest.
-  Updated: 2026-11-22T21:17:21Z
+  Updated: 2026-12-13T20:17:49Z
   Vendor: Qiandao
   Product Type: Polos
   Availability: Available
@@ -543,7 +543,7 @@
     Image: https://cdn.shopify.com/s/files/1/0711/3156/2018/files/hills-button-polotops-9047370.png?v=1784560871
     Price: $95.00 USD
 - [OPEN COLLAR POLO](https://inlandgrove.com/products/open-collar-polo): Open collar polo in bone with forest green side panels, collar and sleeve trim. Printed Caddy bear logo on bottom left front.
-  Updated: 2026-12-03T20:34:06Z
+  Updated: 2026-12-13T20:17:42Z
   Vendor: Qiandao
   Product Type: Polos
   Availability: Available
@@ -782,7 +782,7 @@
     Image: https://cdn.shopify.com/s/files/1/0711/3156/2018/files/piped-crewnecktops-7235909.jpg?v=1784560869
     Price: $98.00 USD
 - [CITRUS ROUND T-SHIRT](https://inlandgrove.com/products/citrus-round-t-shirt): Circular Inland Grove wordmark anchored by an orange with leaf detail.
-  Updated: 2026-11-22T21:17:36Z
+  Updated: 2026-12-13T20:17:46Z
   Vendor: Stock Blank
   Product Type: T-Shirts
   Availability: Available
@@ -944,7 +944,7 @@
     Availability: Available
     Price: $88.00 USD
 - [WINDSHIRT](https://inlandgrove.com/products/windshirt): Shortsleeve quarter zip popover windshirt with a tonal rubber Caddy bear logo on the left chest.
-  Updated: 2026-12-02T22:48:14Z
+  Updated: 2026-12-13T20:17:42Z
   Vendor: Qiandao
   Product Type: T-Shirts
   Availability: Available
@@ -1133,7 +1133,7 @@
     Availability: Available
     Price: $105.00 USD
 - [TECHNICAL PIPING SHORT](https://inlandgrove.com/products/technical-short): Technical stretch short with contrast piping down side hem with Caddy bear logo on front left leg and Inland Grove wordmark on back pocket.
-  Updated: 2026-12-03T05:13:22Z
+  Updated: 2026-12-13T20:17:37Z
   Vendor: Qiandao
   Product Type: Bottoms
   Availability: Available
@@ -1440,7 +1440,7 @@
     Image: https://cdn.shopify.com/s/files/1/0711/3156/2018/files/staple-performance-shortbottoms-2485419.png?v=1787295252
     Price: $68.00 USD
 - [RELAXED PANT](https://inlandgrove.com/products/relaxed-pant): Clean Daydrift pant, Caddy Bear embroidery and INLAND GROVE wordmark on back pocket.
-  Updated: 2026-12-03T10:01:57Z
+  Updated: 2026-12-13T20:17:41Z
   Vendor: Well Succeed - Lucia
   Product Type: Bottoms
   Availability: Available
@@ -1486,7 +1486,7 @@
     Image: https://cdn.shopify.com/s/files/1/0711/3156/2018/files/18D.jpg?v=1795823798
     Price: $105.00 USD
 - [INLAND GROVE SCRIPT FLAG HAT - GREEN TO WHITE](https://inlandgrove.com/products/inland-grove-script-flag-hat): Corduroy Inland Grove Flag Logo, with bicolor bill in Green and skull in BONE. Strapback closure. 5 Panel.
-  Updated: 2026-11-28T06:52:20Z
+  Updated: 2026-12-13T20:17:46Z
   Vendor: Meidiney / Mosquito
   Product Type: Hats
   Availability: Available
@@ -1563,7 +1563,7 @@
   Image: https://cdn.shopify.com/s/files/1/0711/3156/2018/files/america-caddy-hathats-1544309.png?v=1787295253
   Price: $48.00 USD
 - [CADDY ROPE HAT - GREEN / ORANGE ROPE](https://inlandgrove.com/products/caddy-rope-hat-1): Inland Grove Script embroidery in Orange on Green base with Orange rope detailing. Snapback closure. 5 Panel.
-  Updated: 2026-11-28T06:52:20Z
+  Updated: 2026-12-13T20:17:46Z
   Vendor: Meidiney / Mosquito
   Product Type: Hats
   Availability: Available
@@ -1734,7 +1734,7 @@
     Availability: Available
     Price: $68.00 USD
 - [CHI CHI RODRIGUEZ T-SHIRT](https://inlandgrove.com/products/chc-chi-rodriguez-t-shirt): Photo Box logo tee with Caddy Bear on back neck.
-  Updated: 2026-11-22T21:17:40Z
+  Updated: 2026-12-13T20:17:48Z
   Vendor: Stock Blank
   Product Type: T-Shirts
   Availability: Available
@@ -1788,7 +1788,7 @@
     Availability: Available
     Price: $68.00 USD
 - [TED RHODES T-SHIRT](https://inlandgrove.com/products/ted-rhodes-t-shirt): Photo Box logo tee with Caddy Bear on back neck.
-  Updated: 2026-11-22T21:17:40Z
+  Updated: 2026-12-13T20:17:41Z
   Vendor: Stock Blank
   Product Type: T-Shirts
   Availability: Available
@@ -1815,7 +1815,7 @@
     Availability: Available
     Price: $68.00 USD
 - [CHARLIE SIFFORD T-SHIRT](https://inlandgrove.com/products/charlie-sifford-t-shirt): Photo Box logo tee with Caddy Bear on back neck.
-  Updated: 2026-11-22T21:17:43Z
+  Updated: 2026-12-13T20:17:42Z
   Vendor: Stock Blank
   Product Type: T-Shirts
   Availability: Available
@@ -1977,7 +1977,7 @@
     Availability: Available
     Price: $68.00 USD
 - [CITRUS ROUND HOODY](https://inlandgrove.com/products/citrus-round-hoody): Circular Inland Grove wordmark anchored by an orange with leaf detail embroidered on back with Caddy bear embroidery on front center chest.
-  Updated: 2026-12-03T05:14:11Z
+  Updated: 2026-12-13T20:17:43Z
   Vendor: Sona
   Product Type: Hoodies
   Availability: Available
@@ -2583,7 +2583,7 @@
     Image: https://cdn.shopify.com/s/files/1/0711/3156/2018/files/Front_5a2c8dd9-0100-4b41-82ca-32bf141ee5ac.png?v=1784767364
     Price: $95.00 USD
 - [CLUB PERFORMANCE POLO](https://inlandgrove.com/products/performance-button-polo-4): Classic 3 button down textured polo with Caddy embroidery logo on left chest, and INLAND GROVE wordmark embroidery on top center back.
-  Updated: 2026-12-03T10:01:53Z
+  Updated: 2026-12-13T20:17:46Z
   Vendor: Well Succeed - Lucia
   Product Type: Polos
   Availability: Available
@@ -2645,66 +2645,66 @@
     Image: https://cdn.shopify.com/s/files/1/0711/3156/2018/files/13D_abeef855-429f-41aa-9167-922c6f1a8722.jpg?v=1795848726
     Price: $95.00 USD
 - [GOLD RIDGES BUTTON POLO](https://inlandgrove.com/products/gold-ridges-button-polo): Horizontal stripe polo with fine white stripes, available in Teal and Red. Silicone Caddy logo on left chest and silicone INLAND GROVE wordmark on back bottom left seam.
-  Updated: 2026-12-05T17:55:01Z
+  Updated: 2026-12-13T20:17:38Z
   Vendor: MZLF - Anna
   Product Type: Polos
   Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0711/3156/2018/files/16D.jpg?v=1795823798
+  Image: https://cdn.shopify.com/s/files/1/0711/3156/2018/files/gold-ridges-red-model-front.jpg?v=1796777813
   - [Red / Gold / XS](https://inlandgrove.com/products/gold-ridges-button-polo?variant=46057373466658)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0711/3156/2018/files/16D.jpg?v=1795823798
+    Image: https://cdn.shopify.com/s/files/1/0711/3156/2018/files/gold-ridges-red-model-front.jpg?v=1796777813
     Price: $95.00 USD
   - [Red / Gold / S](https://inlandgrove.com/products/gold-ridges-button-polo?variant=46075875852322)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0711/3156/2018/files/16D.jpg?v=1795823798
+    Image: https://cdn.shopify.com/s/files/1/0711/3156/2018/files/gold-ridges-red-model-front.jpg?v=1796777813
     Price: $95.00 USD
   - [Red / Gold / M](https://inlandgrove.com/products/gold-ridges-button-polo?variant=46075875885090)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0711/3156/2018/files/16D.jpg?v=1795823798
+    Image: https://cdn.shopify.com/s/files/1/0711/3156/2018/files/gold-ridges-red-model-front.jpg?v=1796777813
     Price: $95.00 USD
   - [Red / Gold / L](https://inlandgrove.com/products/gold-ridges-button-polo?variant=46075875917858)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0711/3156/2018/files/16D.jpg?v=1795823798
+    Image: https://cdn.shopify.com/s/files/1/0711/3156/2018/files/gold-ridges-red-model-front.jpg?v=1796777813
     Price: $95.00 USD
   - [Red / Gold / XL](https://inlandgrove.com/products/gold-ridges-button-polo?variant=46075875950626)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0711/3156/2018/files/16D.jpg?v=1795823798
+    Image: https://cdn.shopify.com/s/files/1/0711/3156/2018/files/gold-ridges-red-model-front.jpg?v=1796777813
     Price: $95.00 USD
   - [Red / Gold / XXL](https://inlandgrove.com/products/gold-ridges-button-polo?variant=46075875983394)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0711/3156/2018/files/16D.jpg?v=1795823798
+    Image: https://cdn.shopify.com/s/files/1/0711/3156/2018/files/gold-ridges-red-model-front.jpg?v=1796777813
     Price: $95.00 USD
   - [Red / Gold / XXXL](https://inlandgrove.com/products/gold-ridges-button-polo?variant=46075876016162)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0711/3156/2018/files/16D.jpg?v=1795823798
+    Image: https://cdn.shopify.com/s/files/1/0711/3156/2018/files/gold-ridges-red-model-front.jpg?v=1796777813
     Price: $95.00 USD
   - [Teal / Gold / XS](https://inlandgrove.com/products/gold-ridges-button-polo?variant=46057373499426)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0711/3156/2018/files/15D-2880.jpg?v=1796250102
+    Image: https://cdn.shopify.com/s/files/1/0711/3156/2018/files/gold-ridges-teal-model-front.jpg?v=1796777813
     Price: $95.00 USD
   - [Teal / Gold / S](https://inlandgrove.com/products/gold-ridges-button-polo?variant=46075876048930)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0711/3156/2018/files/15D-2880.jpg?v=1796250102
+    Image: https://cdn.shopify.com/s/files/1/0711/3156/2018/files/gold-ridges-teal-model-front.jpg?v=1796777813
     Price: $95.00 USD
   - [Teal / Gold / M](https://inlandgrove.com/products/gold-ridges-button-polo?variant=46075876081698)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0711/3156/2018/files/15D-2880.jpg?v=1796250102
+    Image: https://cdn.shopify.com/s/files/1/0711/3156/2018/files/gold-ridges-teal-model-front.jpg?v=1796777813
     Price: $95.00 USD
   - [Teal / Gold / L](https://inlandgrove.com/products/gold-ridges-button-polo?variant=46075876114466)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0711/3156/2018/files/15D-2880.jpg?v=1796250102
+    Image: https://cdn.shopify.com/s/files/1/0711/3156/2018/files/gold-ridges-teal-model-front.jpg?v=1796777813
     Price: $95.00 USD
   - [Teal / Gold / XL](https://inlandgrove.com/products/gold-ridges-button-polo?variant=46075876147234)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0711/3156/2018/files/15D-2880.jpg?v=1796250102
+    Image: https://cdn.shopify.com/s/files/1/0711/3156/2018/files/gold-ridges-teal-model-front.jpg?v=1796777813
     Price: $95.00 USD
   - [Teal / Gold / XXL](https://inlandgrove.com/products/gold-ridges-button-polo?variant=46075876180002)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0711/3156/2018/files/15D-2880.jpg?v=1796250102
+    Image: https://cdn.shopify.com/s/files/1/0711/3156/2018/files/gold-ridges-teal-model-front.jpg?v=1796777813
     Price: $95.00 USD
   - [Teal / Gold / XXXL](https://inlandgrove.com/products/gold-ridges-button-polo?variant=46075876212770)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0711/3156/2018/files/15D-2880.jpg?v=1796250102
+    Image: https://cdn.shopify.com/s/files/1/0711/3156/2018/files/gold-ridges-teal-model-front.jpg?v=1796777813
     Price: $95.00 USD
 
 ## Collections
@@ -2929,7 +2929,7 @@
 ## Policies
 
 - [Privacy Policy](https://inlandgrove.com/policies/privacy-policy)
-  Updated: 2026-10-29T17:28:24Z
+  Updated: 2026-12-08T19:56:35Z
 - [Shipping Policy](https://inlandgrove.com/policies/shipping-policy)
   Updated: 2026-11-24T18:33:38Z
 - [Refund Policy](https://inlandgrove.com/policies/refund-policy)
