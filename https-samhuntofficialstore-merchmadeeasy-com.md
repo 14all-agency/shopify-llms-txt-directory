@@ -6,7 +6,7 @@
 - Timezone: America/Chicago
 - Created At: 2022-04-25T16:37:41Z
 - Contact Email: support@merchmadeeasy.com
-- Updated At: 2026-12-08T01:08:56.511Z
+- Updated At: 2026-12-15T01:10:56.389Z
 
 ## Products
 
@@ -187,7 +187,7 @@
   Image: https://cdn.shopify.com/s/files/1/0642/4562/9155/products/montevallohat.png?v=1742480866
   Price: $30.00 USD
 - [Montevallo CD](https://samhuntofficialstore.merchmadeeasy.com/products/montevallo-cd): Montevallo CD
-  Updated: 2026-12-01T14:00:16Z
+  Updated: 2026-12-12T19:29:38Z
   Vendor: Sam Hunt
   Product Type: Music
   Availability: Available
@@ -232,7 +232,7 @@
     Availability: Available
     Price: $25.00 USD
 - [Outskirts 2023 White Photo Tee](https://samhuntofficialstore.merchmadeeasy.com/products/white-photo-tour-tee): 100% cotton pre-shrunk jersey Size Chart Size Body Length (in) Chest Width (in) S 28 18 M 29 20 L 30 22 XL 31 24 2XL 32 26 3XL 33 28
-  Updated: 2026-12-01T14:00:19Z
+  Updated: 2026-12-13T13:11:57Z
   Vendor: Sam Hunt Official Store
   Product Type: T-Shirt
   Availability: Available
@@ -319,7 +319,7 @@
     Availability: Available
     Price: $25.00 USD
 - [Classic Trucker Patch Hat](https://samhuntofficialstore.merchmadeeasy.com/products/classic-trucker-patch-hat): This 6-panel structured black patch snapback hat has a firm front panel featuring Sam Hunt's name and is made of a 65/35 poly-cotton blend.
-  Updated: 2026-12-01T14:00:21Z
+  Updated: 2026-12-13T13:12:02Z
   Vendor: Sam Hunt Official Store
   Product Type: Hat
   Availability: Available
@@ -594,7 +594,7 @@
   Image: https://cdn.shopify.com/s/files/1/0642/4562/9155/files/SamSticker.png?v=1723653521
   Price: $5.00 USD
 - [Block Tee](https://samhuntofficialstore.merchmadeeasy.com/products/block-tee): Sam Hunt ONLINE EXCLUSIVE Block Tee in white with front print only. 100% cotton Size Chart Size Body Length (in) Chest Width (in) S 28 18 M 29 20 L 30 22 XL 31 24 2XL 32 26
-  Updated: 2026-12-01T14:00:31Z
+  Updated: 2026-12-13T13:11:56Z
   Vendor: Sam Hunt Official Store
   Product Type: T-Shirt
   Availability: Available
@@ -618,7 +618,7 @@
     Availability: Not Available
     Price: $35.00 USD
 - [Liberty Tee](https://samhuntofficialstore.merchmadeeasy.com/products/liberty-tee): Sam Hunt Liberty Tee in "old gold" with front and back print. 100% cotton Size Chart Size Body Length (in) Chest Width (in) S 28 18 M 29 20 L 30 22 XL 31 24 2XL 32 26
-  Updated: 2026-12-01T14:00:32Z
+  Updated: 2026-12-13T13:11:52Z
   Vendor: Sam Hunt Official Store
   Product Type: T-Shirt
   Availability: Available
@@ -648,28 +648,28 @@
   Updated: 2026-12-02T12:24:32Z
   Total Products: 15
 - [Apparel](https://samhuntofficialstore.merchmadeeasy.com/collections/apparel)
-  Updated: 2026-12-05T12:28:14Z
+  Updated: 2026-12-09T12:20:19Z
   Total Products: 45
 - [Accessories](https://samhuntofficialstore.merchmadeeasy.com/collections/accessories)
   Updated: 2026-12-05T12:28:14Z
   Total Products: 16
 - [All](https://samhuntofficialstore.merchmadeeasy.com/collections/all)
-  Updated: 2026-12-05T12:28:14Z
+  Updated: 2026-12-13T12:24:04Z
   Total Products: 99
 - [2022 Tour Collection](https://samhuntofficialstore.merchmadeeasy.com/collections/2022-tour)
   Updated: 2026-12-01T14:00:24Z
   Total Products: 7
 - [Vintage](https://samhuntofficialstore.merchmadeeasy.com/collections/vintage)
-  Updated: 2026-12-02T12:24:32Z
+  Updated: 2026-12-13T12:24:04Z
   Total Products: 54
 - [Music](https://samhuntofficialstore.merchmadeeasy.com/collections/music)
-  Updated: 2026-12-02T12:24:32Z
+  Updated: 2026-12-13T12:24:04Z
   Total Products: 2
 - [Outskirts](https://samhuntofficialstore.merchmadeeasy.com/collections/summer-on-the-outskirts-tour)
-  Updated: 2026-12-05T12:28:14Z
+  Updated: 2026-12-09T12:20:19Z
   Total Products: 17
 - [T-Shirts](https://samhuntofficialstore.merchmadeeasy.com/collections/t-shirts)
-  Updated: 2026-12-05T12:28:14Z
+  Updated: 2026-12-09T12:20:19Z
   Total Products: 27
 - [Outerwear](https://samhuntofficialstore.merchmadeeasy.com/collections/outerwear)
   Updated: 2026-12-01T14:00:29Z
@@ -681,7 +681,7 @@
   Updated: 2026-12-05T12:28:14Z
   Total Products: 10
 - [LAST CHANCE TOUR MERCH](https://samhuntofficialstore.merchmadeeasy.com/collections/last-chance-tour-merch)
-  Updated: 2026-12-05T12:28:14Z
+  Updated: 2026-12-09T12:20:19Z
   Total Products: 22
 - [Mystery Bags](https://samhuntofficialstore.merchmadeeasy.com/collections/mystery-bags)
   Updated: 2026-07-08T21:42:46Z
@@ -693,10 +693,10 @@
   Updated: 2026-12-02T12:24:32Z
   Total Products: 10
 - [BUY ONE TEE GET ONE FREE](https://samhuntofficialstore.merchmadeeasy.com/collections/buy-one-tee-get-one-free)
-  Updated: 2026-12-05T12:28:14Z
+  Updated: 2026-12-09T12:20:19Z
   Total Products: 21
 - [UPSELL](https://samhuntofficialstore.merchmadeeasy.com/collections/upsell)
-  Updated: 2026-12-05T12:28:14Z
+  Updated: 2026-12-13T12:24:04Z
   Total Products: 8
 
 ## Store Pages
