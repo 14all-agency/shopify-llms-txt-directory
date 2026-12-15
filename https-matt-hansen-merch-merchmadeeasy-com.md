@@ -83,12 +83,12 @@ your agent can transact everywhere.
 - Timezone: America/Chicago
 - Created At: 2024-02-21T16:02:32Z
 - Contact Email: support@merchmadeeasy.com
-- Updated At: 2026-12-08T01:06:12.983Z
+- Updated At: 2026-12-15T01:16:33.024Z
 
 ## Products
 
-- [Yellowstone Records Tee](https://matt-hansen-merch.merchmadeeasy.com/products/yellowstone-records-tee): 100% heavyweight cotton, garment-dyed t-shirt in ivory. Features a front and back print. Size Chart Size Body Length (in) Chest Width (in) S 26 1/2 18 1/4 M 28 20 1/4 L 29 1/2 22 XL 30 3/4 24 2XL 31 1/2 26
-  Updated: 2026-12-02T04:47:57Z
+- [Yellowstone Records Tee](https://matt-hansen-merch.merchmadeeasy.com/products/yellowstone-records-tee): 100% heavyweight cotton, garment-dyed t-shirt in ivory. Features a front and back print.
+  Updated: 2026-12-14T16:43:21Z
   Vendor: Matt Hansen
   Product Type: Shirt
   Availability: Available
@@ -109,7 +109,7 @@ your agent can transact everywhere.
     Availability: Available
     Price: $40.00 USD
 - [Orchid - Sunspot Double Vinyl](https://matt-hansen-merch.merchmadeeasy.com/products/orchid-sunspot-vinyl): The debut album from Matt Hansen, pressed on Sunspot vinyl. Features a 2 disc double sided LP, Yellowstone postcard, exclusive BTS photo collage, full production credits and a note from Matt. Track Listing Disc 1 - Side A love is like a garden something to remember SOMEWHERE IN BETWEEN SOMEONE TO YOU GRAVITY Disc 1 - Side B VERSIONS OF FOREVER SAME TIME LET EM GO FOUND Disc 2 - Side C BEFORE WE KNOW IT yellowstone COMPASS VISION Disc 2 - Side D DON'T LOOK BACK whirlwind FIRST TIME orchid Release date: May 15th, 2026
-  Updated: 2026-12-07T15:53:26Z
+  Updated: 2026-12-13T17:18:11Z
   Vendor: Matt Hansen
   Product Type: Vinyl
   Availability: Available
@@ -126,10 +126,10 @@ your agent can transact everywhere.
 ## Collections
 
 - [Home page](https://matt-hansen-merch.merchmadeeasy.com/collections/frontpage)
-  Updated: 2026-12-07T15:52:44Z
+  Updated: 2026-12-14T12:12:01Z
   Total Products: 17
 - [Apparel](https://matt-hansen-merch.merchmadeeasy.com/collections/apparel)
-  Updated: 2026-12-07T15:52:44Z
+  Updated: 2026-12-14T12:12:01Z
   Total Products: 12
 - [Accessories](https://matt-hansen-merch.merchmadeeasy.com/collections/accessories)
   Updated: 2026-12-07T15:52:43Z
@@ -138,10 +138,10 @@ your agent can transact everywhere.
   Updated: 2026-12-07T15:52:43Z
   Total Products: 2
 - [Music](https://matt-hansen-merch.merchmadeeasy.com/collections/music)
-  Updated: 2026-12-07T15:51:34Z
+  Updated: 2026-12-14T12:12:01Z
   Total Products: 2
 - [All](https://matt-hansen-merch.merchmadeeasy.com/collections/all)
-  Updated: 2026-12-07T15:52:44Z
+  Updated: 2026-12-14T12:12:01Z
   Total Products: 22
 - [2024 Fall Tour](https://matt-hansen-merch.merchmadeeasy.com/collections/2024-fall-tour)
   Updated: 2026-06-02T04:52:18Z
@@ -156,10 +156,10 @@ your agent can transact everywhere.
   Updated: 2026-07-08T20:41:12Z
   Total Products: 2
 - [Orchid](https://matt-hansen-merch.merchmadeeasy.com/collections/orchid)
-  Updated: 2026-12-07T15:52:38Z
+  Updated: 2026-12-14T12:12:01Z
   Total Products: 9
 - [Music](https://matt-hansen-merch.merchmadeeasy.com/collections/music-1)
-  Updated: 2026-12-07T15:51:34Z
+  Updated: 2026-12-14T12:12:01Z
   Total Products: 2
 
 ## Store Pages
