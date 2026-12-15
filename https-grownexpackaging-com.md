@@ -6,7 +6,7 @@
 - Timezone: Asia/Kolkata
 - Created At: 2024-09-16T12:02:11Z
 - Contact Email: online@grownexpackaging.com
-- Updated At: 2026-12-07T00:55:39.680Z
+- Updated At: 2026-12-15T00:56:28.754Z
 
 ## Products
 
@@ -32,7 +32,7 @@
     Availability: Available
     Price: ₹5,399.00 INR
 - [Green Leaf 4 Line Sweet Box 1Kg | India Sweet Box](https://grownexpackaging.com/products/green-leaf-4-line-sweet-box-1kg): Buy Green Leaf 1Kg sweet box online - premium quality, elegant design, best india sweet box for gifting & mithai packing.
-  Updated: 2026-12-01T09:15:47Z
+  Updated: 2026-12-13T19:32:57Z
   Vendor: Grownex Packaging
   Product Type: Sweet Box
   Availability: Available
@@ -80,7 +80,7 @@
     Availability: Available
     Price: ₹9,599.00 INR
 - [Green Elephant 4 Line Sweet Box 1Kg | India Sweet Box](https://grownexpackaging.com/products/green-elephant-4-line-sweet-box-1kg): Buy Green Elephant 1Kg sweet box online - premium quality, elegant design, best india sweet box for gifting & mithai packing.
-  Updated: 2026-12-05T12:16:07Z
+  Updated: 2026-12-13T19:55:45Z
   Vendor: Grownex Packaging
   Product Type: Sweet Box
   Availability: Available
@@ -92,7 +92,7 @@
     Availability: Available
     Price: ₹1,899.00 INR
   - [1 Kg / 60](https://grownexpackaging.com/products/green-elephant-4-line-sweet-box-1kg?variant=51448141349155)
-    Availability: Available
+    Availability: Not Available
     Price: ₹3,599.00 INR
   - [1 Kg / 100](https://grownexpackaging.com/products/green-elephant-4-line-sweet-box-1kg?variant=54475472929059)
     Availability: Not Available
@@ -104,7 +104,7 @@
     Availability: Not Available
     Price: ₹9,599.00 INR
 - [Brown Elephant 4 Line Sweet Box 1Kg | Sweet Box Price](https://grownexpackaging.com/products/brown-elephant-4-line-sweet-box-1kg): Shop Brown Elephant 1Kg sweet box at best sweet box price. Sturdy, festive-ready packaging for sweets & gifts.
-  Updated: 2026-11-24T17:33:38Z
+  Updated: 2026-12-14T07:35:45Z
   Vendor: Grownex Packaging
   Product Type: Sweet Box
   Availability: Available
@@ -128,7 +128,7 @@
     Availability: Available
     Price: ₹12,399.00 INR
 - [Blue Foil 4 Line Sweet Box 1Kg | Sweet Box Design](https://grownexpackaging.com/products/blue-foil-4-line-sweet-box-1kg): Blue Foil 1Kg sweet box - stylish sweet box design ideal for Diwali, weddings & mithai gifting in India.
-  Updated: 2026-12-05T12:16:11Z
+  Updated: 2026-12-14T07:35:46Z
   Vendor: Grownex Packaging
   Product Type: Sweet Box
   Availability: Available
@@ -143,16 +143,16 @@
     Availability: Available
     Price: ₹6,169.00 INR
   - [1 Kg / 100](https://grownexpackaging.com/products/blue-foil-4-line-sweet-box-1kg?variant=54478795473187)
-    Availability: Not Available
+    Availability: Available
     Price: ₹8,999.00 INR
   - [1 Kg / 160](https://grownexpackaging.com/products/blue-foil-4-line-sweet-box-1kg?variant=54478795505955)
-    Availability: Not Available
+    Availability: Available
     Price: ₹13,439.00 INR
   - [1 Kg / 200](https://grownexpackaging.com/products/blue-foil-4-line-sweet-box-1kg?variant=54478795538723)
-    Availability: Not Available
+    Availability: Available
     Price: ₹15,599.00 INR
 - [Textured Print 4 Line Sweet Box 1Kg | Sweets Packing](https://grownexpackaging.com/products/textured-print-4-line-sweet-box-1kg): Premium Textured 1Kg sweet box for elegant sweets packing. Explore sweets packing & festive gift options.
-  Updated: 2026-12-01T10:25:41Z
+  Updated: 2026-12-13T19:32:57Z
   Vendor: Grownex Packaging
   Product Type: Sweet Box
   Availability: Available
@@ -176,7 +176,7 @@
     Availability: Not Available
     Price: ₹13,699.00 INR
 - [Red Elephant Foil 4 Line Sweet Box 1Kg | India Sweet Box](https://grownexpackaging.com/products/red-elephant-foil-4-line-sweet-box-1kg): Buy Red Elephant Foil 1Kg sweet box online - premium quality, elegant design, best india sweet box for gifting & mithai packing.
-  Updated: 2026-12-05T12:16:09Z
+  Updated: 2026-12-07T12:15:43Z
   Vendor: Grownex Packaging
   Product Type: Sweet Box
   Availability: Available
@@ -200,7 +200,7 @@
     Availability: Available
     Price: ₹15,599.00 INR
 - [Big Size Blue Foil 4 Line Sweet Box | Sweet Box Price](https://grownexpackaging.com/products/big-size-blue-foil-4-line-sweet-box-1kg): Shop Blue Foil sweet box at best sweet box price. Sturdy, festive-ready packaging for sweets & gifts.
-  Updated: 2026-11-29T04:15:55Z
+  Updated: 2026-12-08T09:25:46Z
   Vendor: Grownex Packaging
   Product Type: Sweet Box
   Availability: Available
@@ -224,7 +224,7 @@
     Availability: Not Available
     Price: ₹19,999.00 INR
 - [Green Elephant 4 Line Sweet Box 500Gm | India Sweet Box](https://grownexpackaging.com/products/green-elephant-4-line-sweet-box-500gm): Buy Green Elephant 500Gm sweet box online - premium quality, elegant design, best india sweet box for gifting & mithai packing.
-  Updated: 2026-12-03T13:56:07Z
+  Updated: 2026-12-11T05:18:20Z
   Vendor: Grownex Packaging
   Product Type: Sweet Box
   Availability: Available
@@ -247,8 +247,32 @@
   - [500 gm / 200](https://grownexpackaging.com/products/green-elephant-4-line-sweet-box-500gm?variant=54475473387811)
     Availability: Not Available
     Price: ₹8,099.00 INR
+- [Blue Foil 4 Line Sweet Box 500Gm | Sweet Box Design](https://grownexpackaging.com/products/blue-foil-4-line-sweet-box-500gm): Blue Foil 500Gm sweet box - stylish sweet box design ideal for Diwali, weddings & mithai gifting in India.
+  Updated: 2026-12-07T10:35:41Z
+  Vendor: Grownex Packaging
+  Product Type: Sweet Box
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0903/5851/3955/files/SUB_6907.jpg?v=1770716563
+  - [500 gm / 2](https://grownexpackaging.com/products/blue-foil-4-line-sweet-box-500gm?variant=54522687422755)
+    Availability: Available
+    Price: ₹219.00 INR
+  - [500 gm / 20](https://grownexpackaging.com/products/blue-foil-4-line-sweet-box-500gm?variant=54223206514979)
+    Availability: Available
+    Price: ₹2,154.00 INR
+  - [500 gm / 60](https://grownexpackaging.com/products/blue-foil-4-line-sweet-box-500gm?variant=54478795768099)
+    Availability: Not Available
+    Price: ₹4,259.00 INR
+  - [500 gm / 100](https://grownexpackaging.com/products/blue-foil-4-line-sweet-box-500gm?variant=54478795800867)
+    Availability: Not Available
+    Price: ₹6,419.00 INR
+  - [500 gm / 160](https://grownexpackaging.com/products/blue-foil-4-line-sweet-box-500gm?variant=54478795833635)
+    Availability: Not Available
+    Price: ₹10,399.00 INR
+  - [500 gm / 200](https://grownexpackaging.com/products/blue-foil-4-line-sweet-box-500gm?variant=54478795866403)
+    Availability: Not Available
+    Price: ₹12,399.00 INR
 - [8 Partition Red Book Style Lawana Box | Sweet Box Price](https://grownexpackaging.com/products/8-partition-red-book-style-lawana-box-1kg): Shop 8 Partition Red Book Style Lawana lawana box at best sweet box price. Sturdy, festive-ready packaging for sweets & gifts.
-  Updated: 2026-12-03T19:01:05Z
+  Updated: 2026-12-11T10:15:57Z
   Vendor: Grownex Packaging
   Product Type: Sweet Box
   Availability: Available
@@ -272,7 +296,7 @@
     Availability: Not Available
     Price: ₹34,299.00 INR
 - [Rajasthani Theme Book Style Lawana 5 Partitions | India Sweet Box](https://grownexpackaging.com/products/rajasthani-theme-book-style-lawana-box-with-5-partitions-1kg): Buy Rajasthani Theme Book Style Lawana 5 Partitions lawana box online - premium quality, elegant design, best india sweet box for gifting & mithai packing.
-  Updated: 2026-11-23T15:10:25Z
+  Updated: 2026-12-12T06:46:37Z
   Vendor: Grownex Packaging
   Product Type: Sweet Box
   Availability: Available
@@ -296,7 +320,7 @@
     Availability: Not Available
     Price: ₹34,299.00 INR
 - [Elephant Print 4 Line File Sweet Box 1Kg | Sweet Box Design](https://grownexpackaging.com/products/elephant-print-4-line-file-sweet-box-1kg): Elephant 1Kg file sweet box - stylish sweet box design ideal for Diwali, weddings & mithai gifting in India.
-  Updated: 2026-12-01T15:55:51Z
+  Updated: 2026-12-11T05:36:36Z
   Vendor: Grownex Packaging
   Product Type: Sweet Box
   Availability: Available
@@ -320,7 +344,7 @@
     Availability: Not Available
     Price: ₹12,999.00 INR
 - [Golden Jaal 4 Line File Box 1Kg | Sweets Packing](https://grownexpackaging.com/products/golden-jaal-4-line-file-box-1kg): Premium Golden Jaal 1Kg file sweet box for elegant sweets packing. Explore sweets packing & festive gift options.
-  Updated: 2026-09-30T05:26:35Z
+  Updated: 2026-12-13T02:15:27Z
   Vendor: Grownex Packaging
   Product Type: Sweet Box
   Availability: Available
@@ -350,7 +374,7 @@
     Availability: Not Available
     Price: ₹9,999.00 INR
 - [Grownex Packaging: Purple 5 Cavity Box - Lightweight & Eco-Friendly](https://grownexpackaging.com/products/5-pcs-folding-chocolate-box-purple): 5 Cavity Folding Chocolates packing Box - Purple: Perfect for gifting and chocolate storage. High quality 300gsm SBS paperboard. Shop now!
-  Updated: 2026-11-29T02:23:26Z
+  Updated: 2026-12-09T22:15:44Z
   Vendor: Grownex Packaging
   Product Type: Chocolate Box
   Availability: Available
@@ -371,7 +395,7 @@
     Availability: Available
     Price: ₹5,399.00 INR
 - [Lightweight 5 Cavity Chocolate Packaging Box - Food Safe | Grownex Packaging](https://grownexpackaging.com/products/5-pcs-folding-chocolate-box-marble): 5 Cavity Folding Chocolates packing Box - Marble Print: Perfect for gifting chocolates. Features a matt finish, food safe quality, and easy folding. Shop now!
-  Updated: 2026-11-29T04:06:16Z
+  Updated: 2026-12-12T04:48:40Z
   Vendor: Grownex Packaging
   Product Type: Chocolate Box
   Availability: Available
@@ -392,7 +416,7 @@
     Availability: Available
     Price: ₹5,399.00 INR
 - [Beige Folding Chocolate Box - 300gsm Material, No Bad Odor | Grownex Packaging](https://grownexpackaging.com/products/5-pcs-folding-chocolate-box-cream): 5 Cavity Folding Chocolates packing Box - Beige: Perfect for gifting or storing chocolates. High quality, food safe, matt finish box with easy folding. Shop now!
-  Updated: 2026-11-23T13:25:59Z
+  Updated: 2026-12-12T04:48:39Z
   Vendor: Grownex Packaging
   Product Type: Chocolate Box
   Availability: Available
@@ -434,7 +458,7 @@
     Availability: Not Available
     Price: ₹6,049.00 INR
 - [8 Cavity Folding Chocolate Packing Box – Floral Red | 300 GSM](https://grownexpackaging.com/products/8-cavity-folding-chocolate-packing-box-floral-red): Premium 8 cavity folding chocolates packing box in floral red design made from 300 GSM SBS paperboard. Ideal for chocolates & gifting.
-  Updated: 2026-11-16T05:45:47Z
+  Updated: 2026-12-11T05:35:10Z
   Vendor: Grownex Packaging
   Product Type: Chocolate Box
   Availability: Available
@@ -497,7 +521,7 @@
     Availability: Not Available
     Price: ₹7,099.00 INR
 - [Grownex 9 Cavity Chocolate Packing Box - Durable & Easy to Fold](https://grownexpackaging.com/products/9-pcs-folding-chocolate-box-white-floral): 9 Cavity Folding Chocolates Packing Box - Floral White: Perfect for gifting chocolates. Features high quality 300gsm paperboard & food safe quality. Shop now!
-  Updated: 2026-11-29T07:06:42Z
+  Updated: 2026-12-09T09:16:03Z
   Vendor: Grownex Packaging
   Product Type: Chocolate Box
   Availability: Available
@@ -518,7 +542,7 @@
     Availability: Available
     Price: ₹7,099.00 INR
 - [Premium 16 Cavity Chocolate Box - Purple Packaging Solution | Grownex Packaging](https://grownexpackaging.com/products/16-pcs-folding-chocolate-box-purple): 16 Cavity Folding Chocolates Packing Box - Purple: Perfect for gifting or parties. Made from high quality 300gsm SBS paperboard. Shop now!
-  Updated: 2026-12-02T11:36:07Z
+  Updated: 2026-12-09T09:16:08Z
   Vendor: Grownex Packaging
   Product Type: Chocolate Box
   Availability: Available
@@ -560,7 +584,7 @@
     Availability: Available
     Price: ₹8,599.00 INR
 - [Grownex Packaging 20 Cavity Chocolate Box - Easy to Fold & Odor-Free](https://grownexpackaging.com/products/20-pcs-folding-chocolate-box-purple): 20 Cavity Folding Chocolates Packing Box - Purple: Perfect for gifting and chocolate storage. High quality 300gsm SBS Paperboard. Shop now!
-  Updated: 2026-11-29T07:11:03Z
+  Updated: 2026-12-13T19:45:37Z
   Vendor: Grownex Packaging
   Product Type: Chocolate Box
   Availability: Available
@@ -601,8 +625,29 @@
   - [200](https://grownexpackaging.com/products/20-pcs-folding-chocolate-box-pink?variant=54483029459235)
     Availability: Not Available
     Price: ₹10,299.00 INR
+- [Elegant Folding Chocolate Box - Food-Safe, 20 Cavity | Grownex Packaging](https://grownexpackaging.com/products/20-pcs-folding-chocolate-box-orange): 20 Cavity Folding Chocolates Packing Box -Orange: Perfect for gifting or party favors. High quality 300gsm SBS Paperboard, lightweight & easy to fold. Shop now!
+  Updated: 2026-12-09T09:16:02Z
+  Vendor: Grownex Packaging
+  Product Type: Chocolate Box
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0903/5851/3955/files/SUB_0622.jpg?v=1770711719
+  - [20](https://grownexpackaging.com/products/20-pcs-folding-chocolate-box-orange?variant=52059541766435)
+    Availability: Available
+    Price: ₹1,199.00 INR
+  - [60](https://grownexpackaging.com/products/20-pcs-folding-chocolate-box-orange?variant=52059541799203)
+    Availability: Available
+    Price: ₹3,449.00 INR
+  - [100](https://grownexpackaging.com/products/20-pcs-folding-chocolate-box-orange?variant=52059541864739)
+    Availability: Available
+    Price: ₹5,299.00 INR
+  - [160](https://grownexpackaging.com/products/20-pcs-folding-chocolate-box-orange?variant=54483029262627)
+    Availability: Available
+    Price: ₹8,349.00 INR
+  - [200](https://grownexpackaging.com/products/20-pcs-folding-chocolate-box-orange?variant=54483029295395)
+    Availability: Available
+    Price: ₹10,299.00 INR
 - [Grownex Folding Chocolate Packing Box: 300gsm, Matt Finish & Easy to Fold](https://grownexpackaging.com/products/20-pcs-folding-chocolate-box-grey): 20 Cavity Folding Chocolates Packing Box -Grey: Perfect for gifting or storing chocolates. High quality 300gsm SBS Paperboard, food safe, easy to fold. Shop now!
-  Updated: 2026-12-05T17:55:38Z
+  Updated: 2026-12-09T09:16:03Z
   Vendor: Grownex Packaging
   Product Type: Chocolate Box
   Availability: Available
@@ -695,7 +740,7 @@
     Availability: Available
     Price: ₹4,249.00 INR
 - [6 Cavity Chocolate Packing Box - Red](https://grownexpackaging.com/products/6-pcs-cavity-chocolate-box-red): 6 Pcs Cavity Chocolate Box - Red: Perfect for gifting and presenting chocolates. High quality Kapaboard material with cavity tray included. Shop now!
-  Updated: 2026-11-29T04:06:18Z
+  Updated: 2026-12-07T05:55:46Z
   Vendor: Grownex Packaging
   Product Type: Chocolate Box
   Availability: Available
@@ -965,7 +1010,7 @@
     Availability: Available
     Price: ₹10,199.00 INR
 - [24 Cavity Chocolate Packing Box - Brown](https://grownexpackaging.com/products/24-pcs-cavity-chocolate-box-brown): 24 Pcs Cavity Chocolate Box - Brown: Perfect for gifting chocolates or special occasions. High quality Kapaboard material. Shop now!
-  Updated: 2026-12-06T12:05:47Z
+  Updated: 2026-12-11T16:36:07Z
   Vendor: Grownex Packaging
   Product Type: Chocolate Box
   Availability: Available
@@ -1091,7 +1136,7 @@
     Availability: Available
     Price: ₹17,029.00 INR
 - [Beige Lid Pattern Earring Box 9.5x9.5x4 cm | Grownex](https://grownexpackaging.com/products/earrings-box-lid-pattern-beige): Shop Grownex Beige Lid Pattern Earring Box 9.5x9.5x4 cm — foam padded interior, machine made, perfect for jewelry retail, wedding & festive gifting. Bulk orders available!
-  Updated: 2026-11-26T19:50:01Z
+  Updated: 2026-12-12T11:06:21Z
   Vendor: Grownex Packaging
   Product Type: Jewellery Box
   Availability: Available
@@ -1139,7 +1184,7 @@
     Availability: Not Available
     Price: ₹17,029.00 INR
 - [Premium Beige Ring Box 4.5x4.5x5 cm | Jewellery Packaging](https://grownexpackaging.com/products/ring-box-lid-pattern-beige): Shop Premium Beige Ring Box with textured finish and foam padding. Perfect for jewellery retailers, boutiques, online sellers, resellers, and premium ring packaging.
-  Updated: 2026-11-26T19:38:17Z
+  Updated: 2026-12-08T13:25:46Z
   Vendor: Grownex Packaging
   Product Type: Jewellery Box
   Availability: Available
@@ -1211,7 +1256,7 @@
     Availability: Available
     Price: ₹17,029.00 INR
 - [Black Chain Jewellery Box 20x3.5x4 cm | Premium Packaging](https://grownexpackaging.com/products/chain-box-lid-pattern-black): Lid Pattern Chain Box - Black: Perfect for storing your jewelry securely. Textured finish paper machine made box with inner foam padding. Shop now!
-  Updated: 2026-10-15T10:05:47Z
+  Updated: 2026-12-13T02:15:22Z
   Vendor: Grownex Packaging
   Product Type: Jewellery Box
   Availability: Available
@@ -1235,7 +1280,7 @@
     Availability: Not Available
     Price: ₹18,169.00 INR
 - [Stylish Chain Box - 20.5x5x4 cm Textured Finish Jewellery Box | Grownex Packaging](https://grownexpackaging.com/products/chain-box-lid-pattern-beige): Lid Pattern Chain Box - Beige: Perfect for storing and protecting your jewelry. Textured finish paper, Kapaboard material, inner foam padding. Shop now!
-  Updated: 2026-10-06T08:04:38Z
+  Updated: 2026-12-14T02:36:29Z
   Vendor: Grownex Packaging
   Product Type: Jewellery Box
   Availability: Available
@@ -1259,7 +1304,7 @@
     Availability: Available
     Price: ₹18,169.00 INR
 - [Grey Luxury Jewellery Box for Chains & Bracelets | Grownex](https://grownexpackaging.com/products/chain-box-lid-pattern-grey): Lid Pattern Chain Box - Grey: Perfect for keeping jewellery safe and organized. Textured finish paper machine made box with inner foam padding. Shop now!
-  Updated: 2026-10-12T08:25:46Z
+  Updated: 2026-12-14T04:33:11Z
   Vendor: Grownex Packaging
   Product Type: Jewellery Box
   Availability: Available
@@ -1307,7 +1352,7 @@
     Availability: Not Available
     Price: ₹20,699.00 INR
 - [14x14x3 Inches Corrugated Mailer Box - White](https://grownexpackaging.com/products/14x14x3-inches-mailer-box-white): 14x14x3 Inches Mailer Box - White: Perfect for securely packing garments and items. Rigid after fold, holds up to 1000g. Shop now!
-  Updated: 2026-12-01T23:42:24Z
+  Updated: 2026-12-07T09:15:41Z
   Vendor: Grownex Packaging
   Product Type: Mailer Box
   Availability: Available
@@ -1361,7 +1406,7 @@
     Availability: Not Available
     Price: ₹13,699.00 INR
 - [9.75x7x2.5 Inches Corrugated Mailer Box - White](https://grownexpackaging.com/products/9-75x7x2-5-inches-mailer-box-white): 9.75x7x2.5 Inches Mailer Box - White: Perfect for secure garment packing and shipping. Rigid, foldable design with white coated surface. Shop now!
-  Updated: 2026-11-07T10:35:43Z
+  Updated: 2026-12-14T09:47:13Z
   Vendor: Grownex Packaging
   Product Type: Mailer Box
   Availability: Available
@@ -1618,27 +1663,6 @@
   - [200](https://grownexpackaging.com/products/hut-shape-folding-box-white?variant=52243212009763)
     Availability: Available
     Price: ₹3,599.00 INR
-- [Hut Shape Folding Box - Easy Fold, Matt Laminated | Grownex Packaging](https://grownexpackaging.com/products/hut-shape-folding-box-pink-blue): Hut Shape Folding Box Pink Blue: Perfect for multi purpose use. Food safe SBS paperboard, matt laminated, easy to fold, no pasting needed. Shop now!
-  Updated: 2026-11-01T08:45:46Z
-  Vendor: Grownex Packaging
-  Product Type: hamper box
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0903/5851/3955/files/DSC_1262_6fd433bc-6f96-4b83-833d-0d191f29fd9d.jpg?v=1770712591
-  - [20](https://grownexpackaging.com/products/hut-shape-folding-box-pink-blue?variant=52243212665123)
-    Availability: Available
-    Price: ₹379.00 INR
-  - [60](https://grownexpackaging.com/products/hut-shape-folding-box-pink-blue?variant=52243212697891)
-    Availability: Not Available
-    Price: ₹1,129.00 INR
-  - [100](https://grownexpackaging.com/products/hut-shape-folding-box-pink-blue?variant=52243212730659)
-    Availability: Not Available
-    Price: ₹1,849.00 INR
-  - [140](https://grownexpackaging.com/products/hut-shape-folding-box-pink-blue?variant=53556542308643)
-    Availability: Not Available
-    Price: ₹2,589.00 INR
-  - [200](https://grownexpackaging.com/products/hut-shape-folding-box-pink-blue?variant=52243212763427)
-    Availability: Not Available
-    Price: ₹3,679.00 INR
 - [Grownex 3.5x3.5x4.5 Hut Shape Folding Box - Multi-Purpose Use](https://grownexpackaging.com/products/hut-shape-folding-box-black-ball): Hut Shape Folding Box Black Ball: Perfect for multi purpose use. Matt laminated for durability and easily to fold, no pasting required. Shop now!
   Updated: 2026-10-06T09:35:43Z
   Vendor: Grownex Packaging
@@ -1661,7 +1685,7 @@
     Availability: Available
     Price: ₹3,679.00 INR
 - [Stylish Brown Folding Box with Window Design - Grownex Packaging](https://grownexpackaging.com/products/pillow-shape-folding-box-brown): Pillow Shape Folding Box Brown: Perfect for multi purpose use. Window cut design for product visibility. Shop now!
-  Updated: 2026-11-23T11:06:13Z
+  Updated: 2026-12-14T12:25:48Z
   Vendor: Grownex Packaging
   Product Type: hamper box
   Availability: Available
@@ -1868,7 +1892,7 @@
     Availability: Available
     Price: ₹3,919.00 INR
 - [Food Safe Folding Box with Golden Handle - 4.5x3.5x3 Inches | Grownex Packaging](https://grownexpackaging.com/products/golden-handle-folding-box-golden): Golden Handle Folding Box Golden: Perfect for multi purpose use. Golden Matt Laminated for durability. Shop now!
-  Updated: 2026-10-10T13:45:46Z
+  Updated: 2026-12-07T08:26:21Z
   Vendor: Grownex Packaging
   Product Type: hamper box
   Availability: Available
@@ -1904,7 +1928,7 @@
     Availability: Not Available
     Price: ₹3,079.00 INR
 - [Decorative Folding Gift Box - 3.5x3.5 Inches, Floral Design | Grownex Packaging](https://grownexpackaging.com/products/small-gift-folding-box-floral-design-2): Small Gift Folding Box Floral Design-2: Perfect for gifting and food storage. Gloss laminated, easy to fold, and multipurpose use. Shop now!
-  Updated: 2026-11-12T10:25:46Z
+  Updated: 2026-12-14T04:33:13Z
   Vendor: Grownex Packaging
   Product Type: hamper box
   Availability: Available
@@ -2280,7 +2304,7 @@
     Image: https://cdn.shopify.com/s/files/1/0903/5851/3955/files/14_10.jpg?v=1785997051
     Price: ₹319.00 INR
 - [Floral Gold Hamper Basket | Unique Hampers - Grownex Packaging](https://grownexpackaging.com/products/floral-gold-hamper-basket): Floral Gold MDF Gift Hamper Basket – Elevate Your Gifting Game. Reusable, handcrafted & elegant, perfect for Diwali, weddings & corporate gifting. Shop now at Grownex!
-  Updated: 2026-12-06T14:55:56Z
+  Updated: 2026-12-14T16:05:45Z
   Vendor: Grownex Packaging
   Product Type: Basket & Tray
   Availability: Available
@@ -2316,7 +2340,7 @@
     Image: https://cdn.shopify.com/s/files/1/0903/5851/3955/files/22_4.jpg?v=1785994530
     Price: ₹319.00 INR
 - [Baby Pink Festive Gift Hamper Basket for Baby Shower & Return Gifts – Grownex](https://grownexpackaging.com/products/polka-pink-basket): Beautifully crafted gift hamper baskets for festive gifting, sweets, dry fruits, chocolates, return gifts, and elegant celebration packaging.
-  Updated: 2026-12-05T16:55:47Z
+  Updated: 2026-12-14T06:45:57Z
   Vendor: Grownex Packaging
   Product Type: Basket & Tray
   Availability: Available
@@ -2418,7 +2442,7 @@
     Image: https://cdn.shopify.com/s/files/1/0903/5851/3955/files/28_6.jpg?v=1785995797
     Price: ₹349.00 INR
 - [Royal Blue Gift Basket with Lace | Festive Hampers - Grownex Packaging](https://grownexpackaging.com/products/decorative-royal-blue-basket-lace): Royal Blue Lace Gift Basket – Regal Elegance for Every Occasion. Premium MDF, handcrafted & reusable for weddings, Navratri & corporate gifting. Shop at Grownex!
-  Updated: 2026-12-03T01:17:44Z
+  Updated: 2026-12-08T09:15:56Z
   Vendor: Grownex Packaging
   Product Type: Basket & Tray
   Availability: Available
@@ -2490,7 +2514,7 @@
     Image: https://cdn.shopify.com/s/files/1/0903/5851/3955/files/26_10.jpg?v=1785996563
     Price: ₹349.00 INR
 - [Golden Jute Gift Basket | Festive Hampers - Grownex Packaging](https://grownexpackaging.com/products/golden-jute-hamper-basket): Golden Jute Gift Basket – Rustic Elegance Meets Festive Charm. Eco-friendly, handcrafted & reusable for Diwali, weddings & corporate gifting. Shop now!
-  Updated: 2026-11-29T04:06:26Z
+  Updated: 2026-12-07T08:26:17Z
   Vendor: Grownex Packaging
   Product Type: Basket & Tray
   Availability: Available
@@ -2522,7 +2546,7 @@
     Availability: Available
     Price: ₹349.00 INR
 - [Square Lace Red Gift Basket | Festive Hampers - Grownex Packaging](https://grownexpackaging.com/products/square-lace-red-basket): Square Lace Red Gift Basket – premium mdf wooden basket for diwali, navratri, wedding gifting. Reusable, handcrafted & elegant packaging. Shop now at Grownex.
-  Updated: 2026-12-06T14:15:46Z
+  Updated: 2026-12-09T10:05:45Z
   Vendor: Grownex Packaging
   Product Type: Basket & Tray
   Availability: Available
@@ -2537,7 +2561,7 @@
     Availability: Available
     Price: ₹349.00 INR
 - [Yellow Lace Gift Hamper Basket | Gourmet Hampers - Grownex Packaging](https://grownexpackaging.com/products/square-lace-yellow-basket): Square Lace Yellow Gift Basket – premium mdf wooden basket for navratri, wedding, corporate gifting. Reusable, handcrafted & elegant packaging. Shop now at...
-  Updated: 2026-12-03T01:17:39Z
+  Updated: 2026-12-09T10:05:46Z
   Vendor: Grownex Packaging
   Product Type: Basket & Tray
   Availability: Available
@@ -2594,7 +2618,7 @@
     Availability: Available
     Price: ₹1,839.00 INR
 - [7.5x7.5x2 Inch Printed Corrugated Pizza Box - Grownex Packaging](https://grownexpackaging.com/products/7-5x7-5x2-inch-printed-corrugated-pizza-box): 7.5x7.5x2 Inch Printed Corrugated Pizza Box: Perfect for pizza delivery and bakery takeout. Durable protection with vibrant printed designs. Shop now!
-  Updated: 2026-12-02T11:55:46Z
+  Updated: 2026-12-14T13:51:10Z
   Vendor: Grownex Packaging
   Product Type: Bakery Box
   Availability: Available
@@ -2612,7 +2636,7 @@
     Availability: Available
     Price: ₹3,329.00 INR
 - [Disposal French Fries Cups - Red - Grownex Packaging](https://grownexpackaging.com/products/fries-cups-red): Disposal French Fries Cups - Red: Perfect for parties, food trucks, or takeout. Eye-catching red color enhances presentation. Shop now!
-  Updated: 2026-10-16T07:05:37Z
+  Updated: 2026-12-14T01:57:24Z
   Vendor: Grownex Packaging
   Product Type: Basket & Tray
   Availability: Available
@@ -2666,7 +2690,7 @@
     Availability: Available
     Price: ₹2,069.00 INR
 - [Pink Peacock Dry Fruit Gift Box 6 Jars | Wooden Products | house Gifts](https://grownexpackaging.com/products/pink-peacock-dry-fruit-gift-box-6-jars): Make a statement with the Pink Peacock Wooden Dry Fruit Gift Box, a spacious six-jar hamper designed for those who love to gift generously. Each glass jar sits securely within a sturdy wooden frame finished in a striking gold-foil peacock print, while the reliable lock closure ensures safe delivery every time. Perfect for large festive hampers, weddings, and premium client gifting. Shop the collection now!
-  Updated: 2026-12-03T01:17:42Z
+  Updated: 2026-12-10T05:45:46Z
   Vendor: Grownex Packaging
   Product Type: wooden box
   Availability: Available
@@ -2687,7 +2711,7 @@
     Availability: Available
     Price: ₹72,599.00 INR
 - [White Marble Print | Diwali Gift Hampers for Corporate](https://grownexpackaging.com/products/white-marble-dry-fruit-gift-box-2-jars): White Marble Print – top diwali gift hampers for corporate gifting. Premium quality & custom branding available. Order in bulk now!
-  Updated: 2026-12-03T01:17:38Z
+  Updated: 2026-12-09T09:25:41Z
   Vendor: Grownex Packaging
   Product Type: wooden box
   Availability: Available
@@ -2750,7 +2774,7 @@
     Availability: Not Available
     Price: ₹55,999.00 INR
 - [Red Floral Wooden Dry Fruit Gift Box 6 Jar | Gift Box Design](https://grownexpackaging.com/products/red-floral-dry-fruit-gift-box-6-jars): Make every gift memorable with this Red Floral Wooden Dry Fruit Box, offering six generous glass jars wrapped in a bold, gold-embossed floral print. Reusable and sturdily built, it's designed to hold dry fruits and sweets while adding a festive flourish to any occasion. A striking centrepiece for premium hampers — order yours today!
-  Updated: 2026-11-29T04:06:19Z
+  Updated: 2026-12-12T04:14:45Z
   Vendor: Grownex Packaging
   Product Type: wooden box
   Availability: Available
@@ -2776,19 +2800,19 @@
     Image: https://cdn.shopify.com/s/files/1/0903/5851/3955/files/SQUARE_EDIT_Brown.jpg?v=1770713510
     Price: ₹72,599.00 INR
 - [Blue Peacock Print | Sweet Box Diwali](https://grownexpackaging.com/products/blue-peacock-gift-hamper-box-4-jars): Shop premium sweet box diwali collection – Blue Peacock Print for elegant festive gifting. Bulk corporate orders welcome!
-  Updated: 2026-12-05T12:14:31Z
+  Updated: 2026-12-07T06:15:42Z
   Vendor: Grownex Packaging
   Product Type: wooden box
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0903/5851/3955/files/187_2_779822cc-bdb2-4072-ab5c-8215dc8e6d40.jpg?v=1789622152
   - [1](https://grownexpackaging.com/products/blue-peacock-gift-hamper-box-4-jars?variant=51817476718883)
-    Availability: Not Available
+    Availability: Available
     Price: ₹619.00 INR
   - [5](https://grownexpackaging.com/products/blue-peacock-gift-hamper-box-4-jars?variant=51817476751651)
     Availability: Available
     Price: ₹3,089.00 INR
   - [10](https://grownexpackaging.com/products/blue-peacock-gift-hamper-box-4-jars?variant=51817476784419)
-    Availability: Not Available
+    Availability: Available
     Price: ₹6,159.00 INR
   - [50](https://grownexpackaging.com/products/blue-peacock-gift-hamper-box-4-jars?variant=51817476817187)
     Availability: Not Available
@@ -2823,7 +2847,7 @@
     Image: https://cdn.shopify.com/s/files/1/0903/5851/3955/files/654454854.jpg?v=1770713572
     Price: ₹77,599.00 INR
 - [Radha Krishna Festive Hampers | Diwali Packaging | Gifting in India](https://grownexpackaging.com/products/radha-krishna-wooden-gift-hamper-box): Celebrate devotion and tradition with this Radha Krishna Wooden Mithai Box, adorned with a graceful gold-foil print. Thoughtfully designed for sweets, dry fruits, and Pooja offerings, it brings a touch of spirituality to festive gifting. A meaningful choice for Diwali and religious occasions — shop this devotional hamper today!
-  Updated: 2026-12-01T15:41:27Z
+  Updated: 2026-12-12T09:46:27Z
   Vendor: Grownex Packaging
   Product Type: wooden box
   Availability: Available
@@ -2849,7 +2873,7 @@
     Image: https://cdn.shopify.com/s/files/1/0903/5851/3955/files/12_a8d14d75-1385-4938-908c-1bfdefb18bcb.jpg?v=1770713598
     Price: ₹29,699.00 INR
 - [Net Pattern Dry fruit Folding Box – Purple | Elegant, Compact Storage & Gifting Box](https://grownexpackaging.com/products/purple-net-pattern-dryfruit-folding-box): Shop the Purple Net-Pattern 4-Compartment Folding Dry fruit Box — durable, hygienic, and compact. Ideal for stylish dry fruit storage, gifting, and pantry organization.
-  Updated: 2026-11-29T04:06:18Z
+  Updated: 2026-12-13T19:45:41Z
   Vendor: Grownex Packaging
   Product Type: Dry Fruit Box
   Availability: Available
@@ -2867,7 +2891,7 @@
     Availability: Available
     Price: ₹4,319.00 INR
 - [Blue Floral Print Dry Fruit Box for Elegant Gifting](https://grownexpackaging.com/products/blue-floral-print-6-dryfruit-box): Discover our Blue Floral Print 6-Compartment Dry Fruit Box, perfect for gifting and elegant storage solutions. Get yours today!
-  Updated: 2026-12-04T17:59:07Z
+  Updated: 2026-12-13T19:45:46Z
   Vendor: Grownex Packaging
   Product Type: Dry Fruit Box
   Availability: Available
@@ -3098,7 +3122,7 @@
     Availability: Not Available
     Price: ₹36,999.00 INR
 - [Royal Blue Foil Print Sweet | Diwali Gift Hampers for Corporate](https://grownexpackaging.com/products/royal-blue-foil-print-sweet-gift-box-1kg): Royal Blue Foil Print Sweet & Chocolate – top diwali gift hampers for corporate gifting. Premium quality & custom branding available. Order in bulk now!
-  Updated: 2026-11-29T04:06:25Z
+  Updated: 2026-12-13T19:33:00Z
   Vendor: Grownex Packaging
   Product Type: wooden box
   Availability: Available
@@ -3124,7 +3148,7 @@
     Image: https://cdn.shopify.com/s/files/1/0903/5851/3955/files/SUB_0332.jpg?v=1770716098
     Price: ₹31,299.00 INR
 - [Brown Foil Magnetic File Box 1Kg | Sweet Box Price](https://grownexpackaging.com/products/brown-foil-magnetic-file-box-1kg): Shop Brown Foil Magnetic 1Kg magnetic file box at best sweet box price. Sturdy, festive-ready packaging for sweets & gifts.
-  Updated: 2026-12-04T18:05:47Z
+  Updated: 2026-12-07T05:15:47Z
   Vendor: Grownex Packaging
   Product Type: Sweet Box
   Availability: Available
@@ -3148,7 +3172,7 @@
     Availability: Available
     Price: ₹37,599.00 INR
 - [Brown Foil Magnetic File Box 500Gm | Sweet Box Design](https://grownexpackaging.com/products/brown-foil-magnetic-file-box-500gm): Brown Foil Magnetic 500Gm magnetic file box - stylish sweet box design ideal for Diwali, weddings & mithai gifting in India.
-  Updated: 2026-11-29T04:06:20Z
+  Updated: 2026-12-13T19:32:57Z
   Vendor: Grownex Packaging
   Product Type: Sweet Box
   Availability: Available
@@ -3172,7 +3196,7 @@
     Availability: Available
     Price: ₹31,999.00 INR
 - [Sky Blue Foil Magnetic File Box | Sweets Packing](https://grownexpackaging.com/products/sky-blue-foil-magnetic-file-box-1kg): Premium Sky Blue Foil Magnetic magnetic file box for elegant sweets packing. Explore sweets packing & festive gift options.
-  Updated: 2026-12-01T11:36:43Z
+  Updated: 2026-12-12T05:25:48Z
   Vendor: Grownex Packaging
   Product Type: Sweet Box
   Availability: Available
@@ -3181,22 +3205,22 @@
     Availability: Available
     Price: ₹399.00 INR
   - [1 Kg / 10](https://grownexpackaging.com/products/sky-blue-foil-magnetic-file-box-1kg?variant=53939943932195)
-    Availability: Available
+    Availability: Not Available
     Price: ₹1,999.00 INR
   - [1 Kg / 50](https://grownexpackaging.com/products/sky-blue-foil-magnetic-file-box-1kg?variant=51847316930851)
-    Availability: Available
+    Availability: Not Available
     Price: ₹6,999.00 INR
   - [1 Kg / 100](https://grownexpackaging.com/products/sky-blue-foil-magnetic-file-box-1kg?variant=51847316963619)
-    Availability: Available
+    Availability: Not Available
     Price: ₹13,999.00 INR
   - [1 Kg / 150](https://grownexpackaging.com/products/sky-blue-foil-magnetic-file-box-1kg?variant=51847317029155)
-    Availability: Available
+    Availability: Not Available
     Price: ₹20,899.00 INR
   - [1 Kg / 200](https://grownexpackaging.com/products/sky-blue-foil-magnetic-file-box-1kg?variant=51847317061923)
     Availability: Not Available
     Price: ₹27,699.00 INR
 - [Floral Print Red Gift Hampers | Unique Hampers - Grownex Packaging](https://grownexpackaging.com/products/floral-print-red-hamper-basket): Floral Print Red Gift Hamper Basket – Timeless Design, Festive Spirit. Premium MDF, handcrafted & reusable for Diwali, weddings & return gifts. Shop now!
-  Updated: 2026-11-26T12:56:03Z
+  Updated: 2026-12-13T02:15:36Z
   Vendor: Grownex Packaging
   Product Type: Basket & Tray
   Availability: Available
@@ -3211,7 +3235,7 @@
     Availability: Available
     Price: ₹319.00 INR
 - [Square Lace Orange Decorative Basket | Diwali Packaging](https://grownexpackaging.com/products/square-lace-orange-hamper-basket): Buy Square Lace Orange Decorative Basket online – stylish diwali packaging for sweets, dry fruits & gifts. Perfect for corporate & personal gifting.
-  Updated: 2026-12-04T12:46:22Z
+  Updated: 2026-12-14T02:25:56Z
   Vendor: Grownex Packaging
   Product Type: Basket & Tray
   Availability: Available
@@ -3240,7 +3264,7 @@
     Image: https://cdn.shopify.com/s/files/1/0903/5851/3955/files/DSC_3821.jpg?v=1789022719
     Price: ₹499.00 INR
 - [Red Elephant Print Decorative Hamper Basket for Festive Gifting – Grownex](https://grownexpackaging.com/products/red-elephant-print-room-hamper-basket): Beautifully crafted gift hamper baskets for festive gifting, sweets, dry fruits, chocolates, return gifts, and celebration packaging. Durable, reusable, and eco-friendly.
-  Updated: 2026-11-29T04:06:25Z
+  Updated: 2026-12-12T11:06:17Z
   Vendor: Grownex Packaging
   Product Type: Basket & Tray
   Availability: Available
@@ -3272,7 +3296,7 @@
     Image: https://cdn.shopify.com/s/files/1/0903/5851/3955/files/DSC06167dfgdf.jpg?v=1770714185
     Price: ₹359.00 INR
 - [Premium 15 Pcs Cavity Chocolate Box - Machine Made Quality | Grownex](https://grownexpackaging.com/products/15-pcs-cavity-chocolate-box-brown): 15 Pcs Cavity Chocolate Box - Brown: Perfect for gifting chocolates or special occasions. High quality Kapaboard material with included cavity tray. Shop now!
-  Updated: 2026-12-06T12:05:46Z
+  Updated: 2026-12-11T04:37:42Z
   Vendor: Grownex Packaging
   Product Type: Chocolate Box
   Availability: Available
@@ -3290,7 +3314,7 @@
     Availability: Available
     Price: ₹8,999.00 INR
 - [Premium 15 Pcs Cavity Chocolate Box - Odorless & Sturdy | Grownex Packaging](https://grownexpackaging.com/products/15-pcs-cavity-chocolate-box-red): 15 Pcs Cavity Chocolate Box - Red: Perfect for gifting chocolates in style. High quality Kapaboard material with cavity tray included. Shop now!
-  Updated: 2026-11-30T16:56:09Z
+  Updated: 2026-12-13T22:13:50Z
   Vendor: Grownex Packaging
   Product Type: Chocolate Box
   Availability: Available
@@ -3308,7 +3332,7 @@
     Availability: Available
     Price: ₹8,999.00 INR
 - [Premium 15 Pcs Cavity Chocolate Box - No Odor & Machine-Made | Grownex Packaging](https://grownexpackaging.com/products/15-pcs-cavity-chocolate-box-baby-pink): 15 Pcs Cavity Chocolate Box - Baby Pink: Perfect for gifting or party favors. High quality Kapaboard, sturdy and lightweight with a cavity tray. Shop now!
-  Updated: 2026-12-03T07:15:58Z
+  Updated: 2026-12-11T05:57:16Z
   Vendor: Grownex Packaging
   Product Type: Chocolate Box
   Availability: Available
@@ -3326,7 +3350,7 @@
     Availability: Available
     Price: ₹8,999.00 INR
 - [Premium 15 Pcs Cavity Chocolate Box - Durable & Odor-Free | Grownex Packaging](https://grownexpackaging.com/products/15-pcs-cavity-chocolatebox-marble-blue): 15 Pcs Cavity Chocolate Box - Marble Blue: Perfect for gifting and chocolate storage. High quality Kapaboard material, cavity tray included. Shop now!
-  Updated: 2026-10-25T17:45:49Z
+  Updated: 2026-12-13T03:34:42Z
   Vendor: Grownex Packaging
   Product Type: Chocolate Box
   Availability: Available
@@ -3392,7 +3416,7 @@
     Availability: Not Available
     Price: ₹9,599.00 INR
 - [Pink Golden Sweet Box 1Kg | Sweets Packing](https://grownexpackaging.com/products/pink-golden-sweet-box-1kg): Premium Pink Golden 1Kg sweet box for elegant sweets packing. Explore sweets packing & festive gift options.
-  Updated: 2026-11-29T04:06:16Z
+  Updated: 2026-12-13T02:15:28Z
   Vendor: Grownex Packaging
   Product Type: Sweet Box
   Availability: Available
@@ -3410,13 +3434,13 @@
     Availability: Available
     Price: ₹5,299.00 INR
   - [1 Kg / 160](https://grownexpackaging.com/products/pink-golden-sweet-box-1kg?variant=54478881128739)
-    Availability: Available
+    Availability: Not Available
     Price: ₹8,009.00 INR
   - [1 Kg / 200](https://grownexpackaging.com/products/pink-golden-sweet-box-1kg?variant=54478881161507)
-    Availability: Available
+    Availability: Not Available
     Price: ₹9,599.00 INR
 - [White Floral Sweet Packing Box 1Kg | Sweet Box Price](https://grownexpackaging.com/products/white-floral-sweet-packing-box-1kg): Shop White Floral 1Kg sweet box at best sweet box price. Sturdy, festive-ready packaging for sweets & gifts.
-  Updated: 2026-12-02T10:46:20Z
+  Updated: 2026-12-11T06:09:14Z
   Vendor: Grownex Packaging
   Product Type: Sweet Box
   Availability: Available
@@ -3440,7 +3464,7 @@
     Availability: Available
     Price: ₹9,599.00 INR
 - [Sea Green Lotus Print Foil Sweet Box 1Kg | Sweets Packing](https://grownexpackaging.com/products/sea-green-lotus-print-foil-sweet-box-1kg): Premium Sea Green Lotus Foil 1Kg sweet box for elegant sweets packing. Explore sweets packing & festive gift options.
-  Updated: 2026-11-29T04:06:16Z
+  Updated: 2026-12-11T05:51:07Z
   Vendor: Grownex Packaging
   Product Type: Sweet Box
   Availability: Available
@@ -3464,7 +3488,7 @@
     Availability: Not Available
     Price: ₹15,599.00 INR
 - [Designer Floral Sweet Packing Box 500Gm | Sweet Box Price](https://grownexpackaging.com/products/designer-floral-sweet-packing-box-500gm): Shop Designer Floral 500Gm sweet box at best sweet box price. Sturdy, festive-ready packaging for sweets & gifts.
-  Updated: 2026-11-29T04:06:18Z
+  Updated: 2026-12-11T08:36:26Z
   Vendor: Grownex Packaging
   Product Type: Sweet Box
   Availability: Available
@@ -3488,7 +3512,7 @@
     Availability: Not Available
     Price: ₹8,099.00 INR
 - [Royal Blue Designer Sweet Box 500Gm | Sweet Box Design](https://grownexpackaging.com/products/royal-blue-designer-sweet-box-500gm): Royal Blue Designer 500Gm sweet box - stylish sweet box design ideal for Diwali, weddings & mithai gifting in India.
-  Updated: 2026-11-29T04:06:19Z
+  Updated: 2026-12-13T19:32:56Z
   Vendor: Grownex Packaging
   Product Type: Sweet Box
   Availability: Available
@@ -3535,42 +3559,18 @@
   - [250](https://grownexpackaging.com/products/6-pcs-cupcake-folding-box-multi-color?variant=53620650410275)
     Availability: Available
     Price: ₹8,499.00 INR
-- [Pink 6 Cavity Cupcake Folding Box | Bakery Packaging](https://grownexpackaging.com/products/6-pcs-cupcake-folding-box-pink): 6 Pcs Cupcake Folding Box Pink: Perfect for gifting cupcakes or muffins. Made with high quality food safe SBS paperboard. Shop now!
-  Updated: 2026-12-04T00:54:30Z
-  Vendor: Grownex Packaging
-  Product Type: Bakery Box
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0903/5851/3955/files/DSC_0109_8083bf51-7bcb-4147-bf66-2fac0be12931.jpg?v=1770714437
-  - [10](https://grownexpackaging.com/products/6-pcs-cupcake-folding-box-pink?variant=53620568555811)
-    Availability: Available
-    Price: ₹399.00 INR
-  - [30](https://grownexpackaging.com/products/6-pcs-cupcake-folding-box-pink?variant=53620568588579)
-    Availability: Available
-    Price: ₹1,099.00 INR
-  - [50](https://grownexpackaging.com/products/6-pcs-cupcake-folding-box-pink?variant=53620568621347)
-    Availability: Available
-    Price: ₹1,799.00 INR
-  - [150](https://grownexpackaging.com/products/6-pcs-cupcake-folding-box-pink?variant=53620650475811)
-    Availability: Available
-    Price: ₹5,299.00 INR
-  - [200](https://grownexpackaging.com/products/6-pcs-cupcake-folding-box-pink?variant=53620650508579)
-    Availability: Available
-    Price: ₹6,999.00 INR
-  - [250](https://grownexpackaging.com/products/6-pcs-cupcake-folding-box-pink?variant=53620650541347)
-    Availability: Available
-    Price: ₹8,499.00 INR
-[List Continued](https://grownexpackaging.com/a/llms-agent/llms.txt?shop=6b9a8a-60.myshopify.com&type=PRODUCTS&cursor=eyJsYXN0X2lkIjo5ODkyNDg3Mjk5MzYzLCJsYXN0X3ZhbHVlIjoiOTg5MjQ4NzI5OTM2MyJ9)
+[List Continued](https://grownexpackaging.com/a/llms-agent/llms.txt?shop=6b9a8a-60.myshopify.com&type=PRODUCTS&cursor=eyJsYXN0X2lkIjo5ODkyNDc4MjU1Mzk1LCJsYXN0X3ZhbHVlIjoiOTg5MjQ3ODI1NTM5NSJ9)
 
 ## Collections
 
 - [Sweet Mithai Boxes](https://grownexpackaging.com/collections/sweet-box): Shop empty sweet boxes for mithai, sweets & festive gifting. Beautiful designs for sweet shops, home bakers & gifting businesses.
-  Updated: 2026-12-06T12:19:45Z
+  Updated: 2026-12-14T12:17:46Z
   Total Products: 91
 - [Chocolate Boxes](https://grownexpackaging.com/collections/chocolate-box): Shop empty chocolate boxes in folding & rigid styles for gifting. Fill with your favourite chocolates & gift with love.
-  Updated: 2026-12-06T12:19:45Z
+  Updated: 2026-12-12T12:24:18Z
   Total Products: 79
 - [Hamper Boxes](https://grownexpackaging.com/collections/hamper-box): Shop premium Gift Hamper Boxes & stylish Hamper Items for festive, wedding and corporate gifting. Explore elegant designs and order your perfect hamper today!
-  Updated: 2026-12-06T12:19:45Z
+  Updated: 2026-12-13T12:20:30Z
   Total Products: 58
 - [Mailer Boxes](https://grownexpackaging.com/collections/mailer-box): Shop empty mailer boxes for ecommerce, shipping & branded packaging. Perfect for online businesses & bulk orders.
   Updated: 2026-11-19T12:16:57Z
@@ -3579,16 +3579,16 @@
   Updated: 2026-10-12T11:21:11Z
   Total Products: 27
 - [Recommended products (Seguno)](https://grownexpackaging.com/collections/recommended-products-seguno): This collection was generated by the Seguno app for use in email marketing and is not available on any sales channels. By default, it is configured to  - Grownex Packaging
-  Updated: 2026-12-06T12:19:45Z
-  Total Products: 492
+  Updated: 2026-12-14T12:17:46Z
+  Total Products: 498
 - [Wooden Dry Fruit Boxes](https://grownexpackaging.com/collections/wooden-dry-fruit-boxes): Shop empty wooden dry fruit boxes for a luxurious gifting touch. Available in multiple jar sizes, ideal for festive gifts.
-  Updated: 2026-12-06T12:19:45Z
+  Updated: 2026-12-13T12:20:30Z
   Total Products: 39
 - [Gift Hamper Baskets](https://grownexpackaging.com/collections/basket-tray): Shop empty gift hamper baskets for weddings, festivals & everyday gifting. Fill with your favourites & gift with love.
-  Updated: 2026-12-02T12:20:32Z
+  Updated: 2026-12-13T12:20:30Z
   Total Products: 72
 - [Dry Fruit Gift Boxes](https://grownexpackaging.com/collections/dry-fruit-box): Shop empty dry fruit gift boxes in folding, rigid & wooden styles. Perfect for gifting, sweet shops & businesses.
-  Updated: 2026-12-05T12:19:39Z
+  Updated: 2026-12-14T12:17:46Z
   Total Products: 28
 - [Paper Bags](https://grownexpackaging.com/collections/paper-bags): Shop paper bags for gifting, sweets & retail packaging. Perfect for sweet shops, retailers, brands & bulk orders.
   Updated: 2026-11-16T12:15:30Z
@@ -3597,10 +3597,10 @@
   Updated: 2026-09-23T04:43:45Z
   Total Products: 27
 - [Smart Products Filter Index - Do not delete](https://grownexpackaging.com/collections/globofilter-best--products-index): - Grownex Packaging
-  Updated: 2026-12-06T15:50:30Z
+  Updated: 2026-12-14T12:17:46Z
   Total Products: 727
 - [test](https://grownexpackaging.com/collections/test): - Grownex Packaging
-  Updated: 2026-12-04T12:27:17Z
+  Updated: 2026-12-14T12:17:46Z
   Total Products: 40
 - [Wedding Shagun Trays](https://grownexpackaging.com/collections/tray): Shop empty wedding shagun trays to fill with sweets & shagun. Perfect for ceremonies filled with blessings.
   Updated: 2026-10-17T11:28:32Z
@@ -3618,13 +3618,13 @@
   Updated: 2026-11-30T12:21:04Z
   Total Products: 31
 - [All You Need to Know About Diversity](https://grownexpackaging.com/collections/all): Discover what diversity means in society, its importance, and how it shapes our lives. Learn why embracing all differences matters.
-  Updated: 2026-12-06T15:50:30Z
+  Updated: 2026-12-14T12:17:46Z
   Total Products: 727
 - [Rakhi Gift Boxes](https://grownexpackaging.com/collections/rakhi-gift-box): Shop empty Rakhi gift boxes to fill with love for your sibling. Perfect for rakhi hampers & heartfelt surprises.
   Updated: 2026-09-22T11:26:43Z
   Total Products: 7
 - [Gift Envelopes](https://grownexpackaging.com/collections/envelopes): Shop gift envelopes to fill with shagun & blessings for weddings & festivals. A simple way to gift with love.
-  Updated: 2026-12-06T12:19:45Z
+  Updated: 2026-12-07T12:21:05Z
   Total Products: 35
 - [Rakhi Hamper Boxes](https://grownexpackaging.com/collections/rakhi-hamper-boxes): Explore our beautiful Rakhi hampers. Perfect for showing love on Raksha Bandhan, our boxes are filled with amazing surprises!
   Updated: 2026-09-10T11:08:38Z
@@ -3633,16 +3633,16 @@
   Updated: 2026-11-30T12:21:04Z
   Total Products: 29
 - [Tags & Stickers](https://grownexpackaging.com/collections/tags-stickers): Explore a vibrant collection of Tags & Stickers that add a personal touch to your projects. Perfect for gifts, scrapbooking, and events!
-  Updated: 2026-12-06T15:49:56Z
+  Updated: 2026-12-07T06:37:29Z
   Total Products: 32
 - [Luxury Gifting Combo](https://grownexpackaging.com/collections/luxury-gifting-combo): Shop premium combo packaging, combo boxes & luxury gift packaging. Discover stylish, durable and ready-to-gift packaging solutions for every special occasion.
   Updated: 2026-11-06T12:15:45Z
   Total Products: 26
 - [Wedding Collection](https://grownexpackaging.com/collections/wedding-collection): Shop stylish wedding boxes, the gift box & unique gift box ideas for weddings. Discover premium gift packaging at GROWNEX Packaging for every celebration.
-  Updated: 2026-12-06T12:19:45Z
+  Updated: 2026-12-13T12:20:30Z
   Total Products: 120
 - [Navaratri Return Gifts](https://grownexpackaging.com/collections/navaratri-gifting-basket): Shop empty Navratri return gift boxes to fill & share with loved ones. Perfect for pujas, gatherings & celebrations.
-  Updated: 2026-12-02T12:20:32Z
+  Updated: 2026-12-13T12:20:30Z
   Total Products: 43
 - [Customized Sweet Boxes](https://grownexpackaging.com/collections/customized-sweet-boxes): Shop customized sweet boxes with your name or logo. Perfect for personal gifting, brands & festive celebrations.
   Updated: 2026-11-21T12:15:44Z
@@ -3651,28 +3651,28 @@
   Updated: 2026-12-06T12:19:45Z
   Total Products: 27
 - [Rigid Chocolate Boxes](https://grownexpackaging.com/collections/rigid-box): Shop empty rigid chocolate boxes for a premium gifting look. Perfect for special occasions & festive gifting.
-  Updated: 2026-12-04T12:27:17Z
+  Updated: 2026-12-12T12:24:18Z
   Total Products: 47
 - [Optionize Add-ons](https://grownexpackaging.com/collections/optionize-add-ons): - Grownex Packaging
   Updated: 2026-07-10T13:08:55Z
   Total Products: 0
 - [Wedding Lawana & Mix Mithai Boxes](https://grownexpackaging.com/collections/lawana-bhaji-boxes): Shop empty Lawana & mix mithai boxes to fill with sweets for weddings. Carry forward tradition with every gift.
-  Updated: 2026-12-06T12:19:45Z
+  Updated: 2026-12-11T12:22:58Z
   Total Products: 23
 - [Personalized Jewellery Boxes](https://grownexpackaging.com/collections/personalized-jewellery-boxes): Shop personalized jewellery boxes with custom designs & names. Add a special touch to every jewellery gift.
   Updated: 2026-09-23T04:35:01Z
   Total Products: 4
 - [APPPlaza - Best Sellers](https://grownexpackaging.com/collections/appplaza-best-sellers): Explore the trending collections in APPPlaza - Best Sellers for must-have apps that fit your needs.
-  Updated: 2026-12-06T15:50:30Z
+  Updated: 2026-12-14T12:17:46Z
   Total Products: 695
 - [Premium Hamper Boxes](https://grownexpackaging.com/collections/premium-packaging-hamper-boxes): Shop empty premium hamper boxes for luxury gifting. Fill with sweets, dry fruits or chocolates & gift in style.
-  Updated: 2026-12-02T12:20:32Z
+  Updated: 2026-12-14T12:17:46Z
   Total Products: 26
 - [Holi](https://grownexpackaging.com/collections/holi): Celebrate the festival of colors with our Holi Gifting Collection, featuring premium and customizable gift boxes, elegant combos, and festive packaging designed for joyful celebrations. Perfect for Holi hampers, corporate gifting, family gifting, and return gifts, our collection blends vibrant designs with luxury finishes. Each product is crafted to elevate your Holi gifting experience—ideal for packing dry fruits, sweets, chocolates, and festive treats. Whether you’re gifting loved ones or planning bulk festive gifting, our Holi collection offers a complete, ready-to-gift solution with style and quality. ✨ Why Choose Our Holi Collection? Festive & premium gifting designs Customizable gift boxes & combos Ideal for personal & corporate Holi gifting Durable, reusable & elegant packaging Perfect for dry fruits, sweets & festive hampers Add colors, joy, and elegance to your celebrations with our Holi Special Gifting Collection.
   Updated: 2026-07-10T13:54:15Z
   Total Products: 7
 - [Eid Gift Boxes](https://grownexpackaging.com/collections/eid): Shop empty Eid gift boxes to fill with sweets & dry fruits for loved ones. Celebrate Eid with warmth & generosity.
-  Updated: 2026-11-26T12:18:11Z
+  Updated: 2026-12-14T12:17:46Z
   Total Products: 14
 - [Personalized Wedding Gifts](https://grownexpackaging.com/collections/personalized-wedding-gifts): Shop personalized wedding gift packaging with names, dates & designs. Make every wedding gift one of a kind.
   Updated: 2026-09-23T04:36:04Z
@@ -3684,31 +3684,31 @@
   Updated: 2026-09-17T08:59:55Z
   Total Products: 9
 - [Setof3Basket](https://grownexpackaging.com/collections/setof3basket): Pack of Software Setup Collection do not delete not visible on website
-  Updated: 2026-10-31T11:14:44Z
+  Updated: 2026-12-13T12:20:30Z
   Total Products: 21
 - [Regular Sweet Boxes](https://grownexpackaging.com/collections/regular-sweet-boxes): Shop empty sweet boxes perfect for homemade or store mithai. Great for sweet shops, home bakers, gifting & bulk orders too.
-  Updated: 2026-12-04T12:27:17Z
+  Updated: 2026-12-14T12:17:46Z
   Total Products: 41
 - [Magnetic Sweet Boxes](https://grownexpackaging.com/collections/magnetic-sweet-boxes): Shop empty magnetic sweet boxes for a premium gifting look. Perfect for mithai lovers, sweet shops & special occasion gifting.
-  Updated: 2026-12-05T12:19:39Z
+  Updated: 2026-12-14T12:17:46Z
   Total Products: 7
 - [Premium Wooden Sweet Boxes](https://grownexpackaging.com/collections/premium-wooden-sweet-boxes): Shop empty premium wooden sweet boxes for a luxurious gifting touch. Perfect for special mithai gifts, weddings & festive hampers.
-  Updated: 2026-12-02T12:20:32Z
+  Updated: 2026-12-14T12:17:46Z
   Total Products: 6
 - [Mix Mithai / Lawna Boxes](https://grownexpackaging.com/collections/mix-mithai-ladoo-boxes): Shop empty mix mithai & lawana boxes made for traditional celebrations. Ideal for weddings, festivals & everyday family gifting.
-  Updated: 2026-12-06T12:19:45Z
+  Updated: 2026-12-11T12:22:58Z
   Total Products: 24
 - [Folding Dry Fruit Boxes](https://grownexpackaging.com/collections/folding-dry-fruit-boxes): Shop empty folding dry fruit boxes, easy to pack & gift. Great for everyday gifting, sweet shops & home businesses too.
-  Updated: 2026-11-19T12:16:57Z
+  Updated: 2026-12-14T12:17:46Z
   Total Products: 4
 - [Rigid Dry Fruit Boxes](https://grownexpackaging.com/collections/rigid-dry-fruit-boxes): Shop empty rigid dry fruit boxes for a sturdy, premium gifting look. Perfect for special occasions & gifting businesses.
-  Updated: 2026-12-05T12:19:39Z
+  Updated: 2026-12-14T12:17:46Z
   Total Products: 12
 - [Sweet & Dry Fruit Gift Boxes](https://grownexpackaging.com/collections/sweet-dry-fruit-gift-boxes): Shop empty sweet & dry fruit gift boxes, perfect for mixed festive gifting. Ideal for family, gifting brands & bulk orders.
-  Updated: 2026-11-25T12:17:38Z
+  Updated: 2026-12-12T12:24:18Z
   Total Products: 8
 - [Wooden Hamper Boxes](https://grownexpackaging.com/collections/wooden-hamper-boxes): Shop empty wooden hamper boxes for elegant festive gifting. Fill your way & gift a luxurious hamper with ease.
-  Updated: 2026-11-25T12:17:38Z
+  Updated: 2026-12-12T12:24:18Z
   Total Products: 12
 - [Premium Rigid Hamper Boxes](https://grownexpackaging.com/collections/premium-rigid-hamper-boxes): Shop empty premium hamper boxes for sweets & dry fruits. Perfect for festive gifting, weddings & corporate gifts too.
   Updated: 2026-11-05T12:17:03Z
@@ -3834,7 +3834,7 @@
     Updated: 2026-09-19T07:34:29Z
     Author: Grownex  Packaging
   - [Navaratri 2026 Gift Ideas: 9 Special Basket Picks to Buy](https://grownexpackaging.com/blogs/grownex-packaging/navaratri-2026-gift-ideas): Navaratri 2026 Gift Ideas: 9 Special Basket Picks to Buy
-    Updated: 2026-09-21T08:44:52Z
+    Updated: 2026-12-08T06:35:56Z
     Author: Grownex  Packaging
 
 ## Store Pages
