@@ -6,7 +6,7 @@
 - Timezone: Europe/Istanbul
 - Created At: 2026-06-10T10:24:28Z
 - Contact Email: info@koltuxs.com
-- Updated At: 2026-12-07T01:10:29.264Z
+- Updated At: 2026-12-15T01:10:47.035Z
 
 ## Products
 
@@ -1555,7 +1555,7 @@
 ## Policies
 
 - [Privacy Policy](https://koltuxs.com/policies/privacy-policy)
-  Updated: 2026-11-26T00:10:22Z
+  Updated: 2026-12-09T23:31:53Z
 - [Shipping Policy](https://koltuxs.com/policies/shipping-policy)
   Updated: 2026-08-14T09:08:36Z
 - [Refund Policy](https://koltuxs.com/policies/refund-policy)
