@@ -43,7 +43,7 @@ The website includes an interactive jewelry builder that helps customers preview
 - Contact Email: emeloul@aol.com
 - Contact Phone: (800)709-9445
 - Address: Central Diamond Center, 818 South Central Expressway, Suite 1 Richardson, Texas 75080, USA
-- Updated At: 2026-12-07T00:35:27.434Z
+- Updated At: 2026-12-15T00:42:18.548Z
 
 # Mama’s Ring
 
@@ -214,7 +214,7 @@ The website includes interactive customization tools that allow customers to pre
   Updated: 2026-10-18T20:15:46Z
   Price: $79.95 USD
 - [Shared Prong Mothers Birthstone Ring – 1 to 6 Stones, Silver or Gold](https://mamasring.com/products/nana-jewels-shared-prong-mothers-ring-with-1-to-6-birthstones-in-sterling-silver-10k-or-14k-white-yellow-or-rose-gold): Customize your Family ring with 1 to 6 simulated birthstones. Available in sterling silver, 10K, or 14K gold. A perfect gift for moms.
-  Updated: 2026-10-18T20:15:47Z
+  Updated: 2026-12-11T14:26:36Z
   Price: $79.95 USD
 - [Elegant S-Bar ring with 1–6 simulated birthstones in Sterling Silver, 10K or 14K Gold. A perfect mother’s keepsake.](https://mamasring.com/products/nana-jewels-s-bar-with-side-czs-mothers-ring-with-1-to-6-birthstones-in-sterling-silver-10k-or-14k-white-yellow-or-rose-gold): s-bar mothers ring, birthstone ring for mom, 6 stone mothers ring, custom family ring, simulated gemstone ring
   Updated: 2026-10-18T20:15:48Z
@@ -568,7 +568,7 @@ The website includes interactive customization tools that allow customers to pre
   Updated: 2026-10-18T20:16:11Z
   Price: $24.99 USD
 - [Infinity Mother & Child Birthstone Necklace – 1 to 12 Stones](https://mamasring.com/products/yours-infinity-mother-child-birthstone-necklace-w-1-to-12-stones-in-silver-10k-or-14k-gold): Celebrate family love with our infinity necklace. Custom birthstones (1–12) in Silver, 10K or 14K Gold.
-  Updated: 2026-10-21T05:19:26Z
+  Updated: 2026-12-11T14:26:42Z
   Price: $134.95 USD
 - [Halo Tower Mothers Necklace with 3–6 Birthstones in Silver or Gold](https://mamasring.com/products/nana-jewels-halo-tower-mothers-necklace-w-3-to-6-simulated-birthstones-in-silver-10k-or-14k-gold): Celebrate motherhood with a Halo Tower necklace featuring 3–6 simulated birthstones in silver or gold.
   Updated: 2026-10-30T19:48:26Z
@@ -661,7 +661,7 @@ The website includes interactive customization tools that allow customers to pre
   Updated: 2026-10-18T20:16:25Z
   Price: $29.99 USD
 - [Shema Israel Hebrew Prayer Pendant Necklace in Solid Sterling Silver](https://mamasring.com/products/nana-jewels-sterling-silver-shema-israel-pendant-with-a-cz-bezel-and-a-22-adjustable-box-chain-large-full): Solid sterling silver pendant engraved with full Shema Israel prayer. A timeless piece of faith and elegance by Central Diamond Center.
-  Updated: 2026-10-18T20:16:25Z
+  Updated: 2026-12-08T05:24:17Z
   Price: $51.95 USD — $56.95 USD
 - [Central Diamond Center Shema Israel Partial Hebrew Prayer Pendant Necklace in Sterling Silver w/ Pure Brilliance Zirconia CZ](https://mamasring.com/products/nana-jewels-sterling-silver-shema-israel-pendant-with-a-cz-bezel-and-a-22-adjustable-box-chain-med-partial): Sterling silver Shema Israel pendant with Pure Brilliance CZ, 22" adjustable chain, platinum plated. Elegant Hebrew prayer jewelry for men & women.
   Updated: 2026-10-18T20:16:26Z
@@ -806,13 +806,13 @@ The website includes interactive customization tools that allow customers to pre
 ## Collections
 
 - [Ring](https://mamasring.com/collections/ring)
-  Updated: 2026-12-05T12:16:39Z
+  Updated: 2026-12-12T12:24:56Z
   Total Products: 79
 - [Mothers Pendents](https://mamasring.com/collections/mothers-pendants)
-  Updated: 2026-10-15T11:20:07Z
+  Updated: 2026-12-12T12:24:56Z
   Total Products: 6
 - [Fashion Pendents / Necklaces](https://mamasring.com/collections/fashion-pendants-necklaces)
-  Updated: 2026-12-01T12:20:03Z
+  Updated: 2026-12-08T12:18:46Z
   Total Products: 67
 - [Stud Earrings](https://mamasring.com/collections/stud-earrings2)
   Updated: 2026-12-03T12:15:45Z
@@ -824,16 +824,16 @@ The website includes interactive customization tools that allow customers to pre
   Updated: 2026-09-01T03:19:31Z
   Total Products: 6
 - [Judaica Jewelry](https://mamasring.com/collections/religious-jewelry)
-  Updated: 2026-06-06T10:57:49Z
+  Updated: 2026-12-08T12:18:46Z
   Total Products: 7
 - [All Products New](https://mamasring.com/collections/all-products-new)
-  Updated: 2026-12-05T12:16:39Z
+  Updated: 2026-12-12T12:24:56Z
   Total Products: 6009
 - [Necklace](https://mamasring.com/collections/necklace)
-  Updated: 2026-12-01T12:20:03Z
+  Updated: 2026-12-08T12:18:46Z
   Total Products: 67
 - [Pendent](https://mamasring.com/collections/pendent)
-  Updated: 2026-12-01T12:20:03Z
+  Updated: 2026-12-12T12:24:56Z
   Total Products: 69
 - [Engagement Rings](https://mamasring.com/collections/ring-1)
   Updated: 2026-09-01T03:19:37Z
@@ -845,7 +845,7 @@ The website includes interactive customization tools that allow customers to pre
   Updated: 2026-10-14T11:20:16Z
   Total Products: 20
 - [Rings](https://mamasring.com/collections/rings-1)
-  Updated: 2026-12-05T12:16:39Z
+  Updated: 2026-12-12T12:24:56Z
   Total Products: 79
 - [Earrings](https://mamasring.com/collections/earrings2)
   Updated: 2026-12-03T12:15:45Z
@@ -857,7 +857,7 @@ The website includes interactive customization tools that allow customers to pre
   Updated: 2026-09-01T03:19:09Z
   Total Products: 9
 - [Mother Birthstone Jewelry](https://mamasring.com/collections/mothers-jwelery)
-  Updated: 2026-12-05T12:16:39Z
+  Updated: 2026-12-12T12:24:56Z
   Total Products: 23
 - [Gemstone Jewelry](https://mamasring.com/collections/gemstone-jewelry)
   Updated: 2026-10-14T11:20:16Z
@@ -869,10 +869,10 @@ The website includes interactive customization tools that allow customers to pre
   Updated: 2026-12-03T12:15:45Z
   Total Products: 27
 - [Mothers Rings](https://mamasring.com/collections/mothers-rings)
-  Updated: 2026-12-05T12:16:39Z
+  Updated: 2026-12-12T12:24:56Z
   Total Products: 21
 - [Mothers Necklaces](https://mamasring.com/collections/mothers-necklaces)
-  Updated: 2026-12-01T12:20:03Z
+  Updated: 2026-12-12T12:24:56Z
   Total Products: 21
 - [Engagement Ring](https://mamasring.com/collections/engagement-ring)
   Updated: 2026-09-01T03:19:37Z
@@ -905,7 +905,7 @@ The website includes interactive customization tools that allow customers to pre
   Updated: 2026-09-01T03:19:09Z
   Total Products: 9
 - [Judaica Jewelry](https://mamasring.com/collections/judaica-jewelry)
-  Updated: 2026-05-08T22:07:49Z
+  Updated: 2026-12-08T12:18:46Z
   Total Products: 12
 - [Bracelet](https://mamasring.com/collections/bracelet)
   Updated: 2026-09-01T03:19:31Z
@@ -923,22 +923,22 @@ The website includes interactive customization tools that allow customers to pre
   Updated: 2026-05-08T22:07:50Z
   Total Products: 1
 - [Mothers Day ](https://mamasring.com/collections/mothers-day-)
-  Updated: 2026-12-05T12:16:39Z
+  Updated: 2026-12-12T12:24:56Z
   Total Products: 451
 - [All Products](https://mamasring.com/collections/all-products)
-  Updated: 2026-12-05T12:16:39Z
+  Updated: 2026-12-12T12:24:56Z
   Total Products: 209
 - [No Returns](https://mamasring.com/collections/no-returns)
   Updated: 2026-12-05T12:16:39Z
   Total Products: 4174
 - [Personalized Family Jewelry](https://mamasring.com/collections/personalized-family-jewelry)
-  Updated: 2026-12-05T12:16:39Z
+  Updated: 2026-12-12T12:24:56Z
   Total Products: 20
 - [New Christmas ](https://mamasring.com/collections/new-christmas-)
   Updated: 2026-12-05T12:16:39Z
   Total Products: 205
 - [Birthstone Products](https://mamasring.com/collections/birthstone-products)
-  Updated: 2026-12-05T12:16:39Z
+  Updated: 2026-12-12T12:24:56Z
   Total Products: 33
 - [Round Cut  Product Collection](https://mamasring.com/collections/round-stones-product-collection)
   Updated: 2026-09-01T03:19:37Z
@@ -962,7 +962,7 @@ The website includes interactive customization tools that allow customers to pre
   Updated: 2026-12-03T12:15:45Z
   Total Products: 18
 - [$10 Off  Collection](https://mamasring.com/collections/mothers-day--2026)
-  Updated: 2026-12-05T12:16:39Z
+  Updated: 2026-12-12T12:24:56Z
   Total Products: 63
 - [20% Off  Collection](https://mamasring.com/collections/20-off-collection)
   Updated: 2026-11-21T12:14:10Z
@@ -971,13 +971,13 @@ The website includes interactive customization tools that allow customers to pre
   Updated: 2026-12-04T14:31:15Z
   Total Products: 20
 - [15% Off  Collection](https://mamasring.com/collections/20-off--collection-copy)
-  Updated: 2026-12-03T12:15:45Z
+  Updated: 2026-12-08T12:18:46Z
   Total Products: 47
 - [22150](https://mamasring.com/collections/22150)
   Updated: 2026-08-07T23:44:01Z
   Total Products: 0
 - [Fashion Necklace](https://mamasring.com/collections/fashion-necklace)
-  Updated: 2026-07-02T07:53:29Z
+  Updated: 2026-12-08T12:18:46Z
   Total Products: 39
 - [CVD Stud Earrings](https://mamasring.com/collections/cvd-stud-earrings)
   Updated: 2026-09-01T03:09:21Z
@@ -1050,7 +1050,7 @@ The website includes interactive customization tools that allow customers to pre
 ## Policies
 
 - [Privacy Policy](https://mamasring.com/policies/privacy-policy)
-  Updated: 2026-10-29T18:21:36Z
+  Updated: 2026-12-08T19:21:58Z
 - [Shipping Policy](https://mamasring.com/policies/shipping-policy)
   Updated: 2025-09-09T03:56:24Z
 - [Refund Policy](https://mamasring.com/policies/refund-policy)
