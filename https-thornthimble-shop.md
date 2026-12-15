@@ -8,7 +8,7 @@
 - Timezone: America/Los_Angeles
 - Created At: 2026-08-14T09:12:11Z
 - Contact Email: ThornandThimble@proton.me
-- Updated At: 2026-12-07T01:00:07.489Z
+- Updated At: 2026-12-15T01:07:16.299Z
 
 ## Products
 
@@ -1724,29 +1724,43 @@
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0649/2523/7345/files/kiss-cut-stickers-white-5.5x5.5-default-6a88a1192c1de.jpg?v=1788352666
     Price: $3.99 USD
+- [Arfvedsonite & Golden Healer Quartz Bracelet | Thorn & Thimble](https://thornthimble.shop/products/the-arfvedsonite-deep-healing-bracelet-6mm): Dark arfvedsonite meets golden healer quartz in this dainty 6 mm bead bracelet. A distinctive crystal jewelry pairing for everyday wear or thoughtful gifts.
+  Updated: 2026-12-15T00:18:28Z
+  Vendor: Conscious Items
+  Product Type: Bracelets
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0649/2523/7345/files/2DBF12F8-7808-49B4-8829-549BE5FC7546.png?v=1791028105
+  Price: $13.99 USD
 - [Sakura Flower Agate Bracelet – Growth & New Beginnings](https://thornthimble.shop/products/the-woman-you-re-becoming-sakura-flower-agate-bracelet): Sakura flower agate bracelet with blossom-like stone patterns, chosen for everyday crystal jewelry and intentions of growth and new beginnings.
-  Updated: 2026-12-06T23:06:36Z
+  Updated: 2026-12-14T14:45:21Z
   Vendor: Conscious Items
   Product Type: Bracelets
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0649/2523/7345/files/98233AD1-3C23-4113-8ACF-FFEB89CE9A67.png?v=1790986604
   Price: $20.99 USD
+- [Black Obsidian Phoenix Bead Bracelet | Thorn & Thimble](https://thornthimble.shop/products/soul-cleansing-black-obsidian-bracelet): Polished black obsidian beads and a phoenix motif create a bold crystal bracelet. A meaningful jewelry gift inspired by the symbolism of renewal.
+  Updated: 2026-12-14T16:30:10Z
+  Vendor: Conscious Items
+  Product Type: Bracelets
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0649/2523/7345/files/57EDF91C-C96D-461B-A800-C7E9BBF4359B.png?v=1791028112
+  Price: $20.99 USD
 - [Chalcedony Leaf Charm Bracelet – Calm & Communication](https://thornthimble.shop/products/the-elegant-calming-bracelet): Chalcedony bracelet with a leaf charm, pairing natural stone jewelry with symbols of renewal, calm, and thoughtful communication.
-  Updated: 2026-12-06T23:02:36Z
+  Updated: 2026-12-14T20:41:19Z
   Vendor: Conscious Items
   Product Type: Bracelets
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0649/2523/7345/files/8117D173-5C44-45A1-B6E6-9FCCC56FE885.png?v=1790970016
   Price: $20.99 USD
 - [Lapis Lazuli Bracelet – Focus & Self-Expression](https://thornthimble.shop/products/the-blue-focus-bracelet): Lapis lazuli bracelet for everyday crystal jewelry, journaling, and intentions of focus, truth, and self-expression.
-  Updated: 2026-12-06T23:02:34Z
+  Updated: 2026-12-14T15:00:26Z
   Vendor: Conscious Items
   Product Type: Bracelets
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0649/2523/7345/files/8522696D-0A08-4517-BA29-5141AFA81DD9.png?v=1791028119
   Price: $20.99 USD
 - [Hematite, Black Obsidian & Tiger’s Eye Protection Bracelet](https://thornthimble.shop/products/the-triple-protection-bracelet): Hematite, black obsidian, and tiger’s eye bracelet combining three stones traditionally associated with grounding, courage, and protection.
-  Updated: 2026-12-07T00:51:26Z
+  Updated: 2026-12-15T00:56:46Z
   Vendor: Conscious Items
   Product Type: Bracelets
   Availability: Available
@@ -1757,127 +1771,183 @@
   - [Get 3 for $39](https://thornthimble.shop/products/the-triple-protection-bracelet?variant=46416832528481)
     Availability: Available
     Price: $27.99 USD
+- [Blue Tiger's Eye Bead Bracelet | Thorn & Thimble](https://thornthimble.shop/products/blue-tiger-s-eye-bracelet): Polished dyed blue tiger's eye beads show shifting reflective bands in this stretch bracelet. An 8 mm crystal jewelry design with a dark blue palette.
+  Updated: 2026-12-14T16:30:10Z
+  Vendor: Conscious Items
+  Product Type: Bracelets
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0649/2523/7345/files/59711B37-D60C-4C9C-B535-F1530F7E7B38.png?v=1790986646
+  Price: $20.99 USD
 - [7 Chakra Lotus Bracelet & Natural Crystal Stone Set](https://thornthimble.shop/products/7-chakra-bracelet-and-stones-set): Seven-chakra crystal set with a multicolored stone bracelet, lotus charm, and coordinating loose stones for meditation layouts and altar displays.
-  Updated: 2026-12-06T23:02:31Z
+  Updated: 2026-12-15T00:18:38Z
   Vendor: Conscious Items
   Product Type: Bracelet Sets
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0649/2523/7345/files/7-chakra-bracelet-and-stones-set-7396970.jpg?v=1788352993
   Price: $20.99 USD
 - [Rose Quartz 3-Piece Crystal Set | Thorn & Thimble](https://thornthimble.shop/products/the-rose-quartz-healing-crystal-set): Three-piece rose quartz crystal set with a polished stone, Tree of Life charm bracelet and dowsing pendulum for coordinated wear, reflection and altar display.
-  Updated: 2026-12-07T00:23:36Z
+  Updated: 2026-12-14T20:19:35Z
   Vendor: Conscious Items
   Product Type: Bracelet Sets
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0649/2523/7345/files/E0A46A7F-BC28-4448-8BBC-5130F149647E.png?v=1790970034
   Price: $20.99 USD
 - [Seven-Chakra Crystal Hanging Tassel | Thorn & Thimble](https://thornthimble.shop/products/the-7-chakra-healing-tassel): Seven large stones are secured in dark woven netting above a colorful cascade of polished crystal chips in this decorative chakra tassel.
-  Updated: 2026-12-06T23:29:05Z
+  Updated: 2026-12-13T16:38:25Z
   Vendor: Conscious Items
   Product Type: Decorative Tassels
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0649/2523/7345/files/F8C5E3A4-7864-4508-B2EB-B949683E96A3.png?v=1790986874
   Price: $27.99 USD
 - [White Agate Butterfly Bracelet – Balance & Spiritual Growth](https://thornthimble.shop/products/the-spiritual-growth-bracelet): White agate bead bracelet with a butterfly charm, combining soft neutral color with symbols of transformation, balance, and personal growth.
-  Updated: 2026-12-06T23:02:26Z
+  Updated: 2026-12-14T18:46:39Z
   Vendor: Conscious Items
   Product Type: Bracelets
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0649/2523/7345/files/38B2182F-F9EF-47F9-9F01-A72C9562DE8B.png?v=1790986883
   Price: $20.99 USD
 - [Rainbow Fluorite Crystal Point | Thorn & Thimble](https://thornthimble.shop/products/the-cleansing-stone): Layered shades of purple, blue, teal, and green give this polished rainbow fluorite point its extraordinary color.
-  Updated: 2026-12-07T00:37:45Z
+  Updated: 2026-12-14T23:11:17Z
   Vendor: Conscious Items
   Product Type: Crystal Decor
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0649/2523/7345/files/19C48D9A-F762-452B-93D6-DDCB262E676D.png?v=1790966021
   Price: $15.99 USD
 - [Tiger’s Eye Bracelet – Courage & Clear Decisions](https://thornthimble.shop/products/the-bracelet-of-resolve): Dyed multicolor tiger’s eye bead bracelet with shifting reflective bands, for crystal jewelry and intentions of courage and clear decisions.
-  Updated: 2026-12-07T00:30:36Z
+  Updated: 2026-12-13T15:45:15Z
   Vendor: Conscious Items
   Product Type: Bracelets
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0649/2523/7345/files/9B732128-2EED-4C64-8CD0-7DE4C43EAF21.png?v=1790986897
   Price: $20.99 USD
+- [Aquamarine Bead Bracelet | Thorn & Thimble](https://thornthimble.shop/products/the-soothing-bracelet): Polished aquamarine beads bring soft blue color and natural variation to this crystal bracelet. Wear it alone or layer it with your favorite gemstone jewelry.
+  Updated: 2026-12-14T16:30:12Z
+  Vendor: Conscious Items
+  Product Type: Bracelets
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0649/2523/7345/files/8D376D9D-9747-48B5-AE30-0E9D76DA9A85.png?v=1790986906
+  Price: $20.99 USD
+- [Garnet, Clear Quartz, Red Jasper & Pyrite 4-Piece Bracelet Set](https://thornthimble.shop/products/prosperity-magnet-bracelet-pack-of-4): Four-piece garnet, clear quartz, red jasper, and pyrite bracelet set to wear as a stack or in separate combinations.
+  Updated: 2026-12-14T23:46:26Z
+  Vendor: Conscious Items
+  Product Type: Bracelet Sets
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0649/2523/7345/files/6051DFBF-F5D0-4270-9F9B-CFD0556F88C0.png?v=1791028150
+  Price: $34.99 USD
 - [Seven-Chakra Crystal Tree with Agate Base | Thorn & Thimble](https://thornthimble.shop/products/limitless-possibilities-feng-shui-chakra-tree): Colorful gemstone leaves extend from flexible copper branches in this seven-chakra crystal tree, which stands on a natural agate base.
-  Updated: 2026-12-07T00:43:16Z
+  Updated: 2026-12-14T21:06:38Z
   Vendor: Conscious Items
   Product Type: Home Decor
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0649/2523/7345/files/D2233EBE-4F59-4419-8357-FA54E0EB6BDA.png?v=1790986912
   Price: $41.99 USD
 - [Eight-Stone Natural Energy Crystal Lamp | Thorn & Thimble](https://thornthimble.shop/products/the-natural-energy-lamp): A USB-powered lamp with eight loose crystals, including amethyst, rose quartz and black tourmaline, for a colorful altar or desk display.
-  Updated: 2026-12-07T00:01:26Z
+  Updated: 2026-12-14T00:45:55Z
   Vendor: Conscious Items
   Product Type: Crystal Lamps
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0649/2523/7345/files/22555293-EF2F-4BB3-8341-D98750488A1D.png?v=1790970044
   Price: $34.99 USD
 - [Amethyst, Aquamarine & Rose Quartz Pixiu Prosperity Bracelet](https://thornthimble.shop/products/the-prosperity-bracelet): Amethyst, aquamarine, and rose quartz bracelet with a temperature-responsive alloy Pixiu charm that shifts color as its temperature changes.
-  Updated: 2026-12-06T23:02:03Z
+  Updated: 2026-12-13T16:32:35Z
   Vendor: Conscious Items
   Product Type: Bracelets
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0649/2523/7345/files/89CD2587-8DF6-4366-9E5A-EB812747123E.png?v=1791028166
   Price: $20.99 USD
+- [Tiger's Eye & Apatite 4-Piece Bracelet Set | Thorn & Thimble](https://thornthimble.shop/products/endless-abundance-bracelet-pack-of-4): Four bracelets combine tiger's eye, apatite, moonstone and aquamarine. Mix their golden, blue and pearly tones or wear the full crystal jewelry stack.
+  Updated: 2026-12-14T23:45:48Z
+  Vendor: Conscious Items
+  Product Type: Bracelet Sets
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0649/2523/7345/files/AE0033E7-8D00-4DC3-A8BD-E05828C9BB0A.png?v=1790986922
+  Price: $34.99 USD
 - [Citrine & Clear Quartz Crystal Tree Lamp | Thorn & Thimble](https://thornthimble.shop/products/golden-lamp-of-wealth-citrine-tree): A citrine crystal tree lamp with clear quartz at the base and a wooden stand with a Flower of Life-inspired emblem for warm ambient decor.
-  Updated: 2026-12-06T23:02:00Z
+  Updated: 2026-12-14T23:06:07Z
   Vendor: Conscious Items
   Product Type: Crystal Lamps
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0649/2523/7345/files/golden-lamp-of-wealth-citrine-tree-2647821.jpg?v=1788353555
   Price: $34.99 USD
+- [Amethyst, Lapis Lazuli, Aventurine & Chalcedony Bracelet Set](https://thornthimble.shop/products/good-karma-bracelet-set-of-luck-success-pack-of-4): Four-piece amethyst, lapis lazuli, green aventurine, and chalcedony bracelet set in complementary purple, blue, and green tones.
+  Updated: 2026-12-14T23:45:37Z
+  Vendor: Conscious Items
+  Product Type: Bracelet Sets
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0649/2523/7345/files/6094D18B-2C07-428B-B736-06B9A1177C12.png?v=1790966036
+  Price: $34.99 USD
 - [Uruguayan Amethyst Heart Cluster | Thorn & Thimble](https://thornthimble.shop/products/uruguayan-amethyst-love-heart-cluster-aaa-premium-quality): The polished outline frames the raw crystal formation within, allowing both sides of the stone’s personality to shine.
-  Updated: 2026-12-07T00:49:56Z
+  Updated: 2026-12-14T21:56:26Z
   Vendor: Conscious Items
   Product Type: Crystal Decor
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0649/2523/7345/files/6D9A02B7-E6B2-4C27-857E-6228663C0A92.png?v=1790970056
   Price: $6.99 USD
 - [Blue Tiger’s Eye & Black Tourmaline Protection Bracelet](https://thornthimble.shop/products/stress-less-aura-protection-bracelet): Dyed blue tiger’s eye and natural black tourmaline bracelet with reflective blue flashes and contrasting dark stone texture.
-  Updated: 2026-12-06T23:01:55Z
+  Updated: 2026-12-13T23:42:15Z
   Vendor: Conscious Items
   Product Type: Bracelets
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0649/2523/7345/files/A9499EB0-7180-4723-8F93-E8CCB0F5ED5F.png?v=1790966043
   Price: $20.99 USD
+- [Rose Quartz & Moonstone Divine Feminine Bracelet](https://thornthimble.shop/products/fertility-bracelet): Rose quartz, Madagascar rose quartz, and moonstone bracelet in blush and pearly tones, inspired by moonlight and divine feminine symbolism.
+  Updated: 2026-12-15T00:22:36Z
+  Vendor: Conscious Items
+  Product Type: Bracelets
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0649/2523/7345/files/C48D860F-D460-4D0F-A6AF-E1BC40316C34.png?v=1790970063
+  Price: $20.99 USD
 - [Citrine Halo Crystal Lamp | Thorn & Thimble](https://thornthimble.shop/products/infinite-abundance-citrine-lamp-of-manifestation): A circular citrine halo lamp with raw crystal clusters and adjustable brightness, for golden accent lighting in an office or altar space.
-  Updated: 2026-12-06T23:01:53Z
+  Updated: 2026-12-14T20:41:17Z
   Vendor: Conscious Items
   Product Type: Crystal Lamps
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0649/2523/7345/files/infinite-abundance-citrine-lamp-of-manifestation-7659473.jpg?v=1788353803
   Price: $55.99 USD
 - [Amethyst & Citrine Decorative Crystal Tree | Thorn & Thimble](https://thornthimble.shop/products/supreme-abundance-tree-of-everlasting-fortune): Purple amethyst and golden citrine stones form the colorful branches of this decorative crystal tree.
-  Updated: 2026-12-07T00:43:25Z
+  Updated: 2026-12-14T10:01:47Z
   Vendor: Conscious Items
   Product Type: Home Decor
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0649/2523/7345/files/E741DCE6-0059-4BCE-919D-488F0ACCD058.png?v=1790986939
   Price: $48.99 USD
 - [Eight-Stone Divine Feminine Crystal Lamp | Thorn & Thimble](https://thornthimble.shop/products/wealth-goddess-the-divine-feminine-lamp): An eight-stone crystal lamp with turquoise, citrine, amethyst and other colorful stones for a divine feminine altar or decorative display.
-  Updated: 2026-12-06T23:01:51Z
+  Updated: 2026-12-13T17:35:45Z
   Vendor: Conscious Items
   Product Type: Crystal Lamps
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0649/2523/7345/files/wealth-goddess-the-divine-feminine-lamp-9265485.jpg?v=1788353868
   Price: $34.99 USD
 - [Eight-Stone Selenite Prosperity Crystal Lamp | Thorn & Thimble](https://thornthimble.shop/products/money-magnet-lamp): A selenite lamp surrounded by pyrite, citrine and five more stones for a colorful prosperity-themed altar display or crystal grid.
-  Updated: 2026-12-06T23:01:50Z
+  Updated: 2026-12-14T20:37:06Z
   Vendor: Conscious Items
   Product Type: Crystal Lamps
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0649/2523/7345/files/6079AAE6-F948-4781-B111-AA82C03F18F0.png?v=1790986943
   Price: $34.99 USD
+- [Labradorite & Carnelian 4-Piece Bracelet Set | Thorn & Thimble](https://thornthimble.shop/products/i-am-healthy-mind-body-spirit-restoration-bracelet-pack-of-4): Four bracelets feature labradorite, carnelian, amazonite and Botswana agate. Mix earthy orange, blue-green and iridescent tones in a crystal jewelry stack.
+  Updated: 2026-12-14T23:46:06Z
+  Vendor: Conscious Items
+  Product Type: Bracelet Sets
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0649/2523/7345/files/4842FC00-D066-41FA-9E68-A8B5C5DBED75.png?v=1790986956
+  Price: $34.99 USD
+- [Amazonite, Labradorite, Amethyst & Lapis Lazuli Bracelet Set](https://thornthimble.shop/products/manifestation-magnet-pack-of-4): Four-piece amazonite, labradorite, amethyst, and lapis lazuli bracelet set for colorful crystal stacks or separate wear.
+  Updated: 2026-12-14T23:45:36Z
+  Vendor: Conscious Items
+  Product Type: Bracelet Sets
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0649/2523/7345/files/manifestation-magnet-pack-of-4-7740119.jpg?v=1788353976
+  Price: $34.99 USD
 - [Black Onyx, Pink Opal & Amethyst Eye of Horus Bracelet](https://thornthimble.shop/products/i-am-strong-illuminating-bracelet-of-feminine-power): Adjustable black onyx, pink opal, and amethyst bracelet with an Eye of Horus charm decorated with stars and crescent moons.
-  Updated: 2026-12-06T23:01:46Z
+  Updated: 2026-12-14T21:46:37Z
   Vendor: Conscious Items
   Product Type: Bracelets
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0649/2523/7345/files/E52849D1-7CA0-4948-BDE5-35DD32B0E621.png?v=1790987863
   Price: $27.99 USD
 - [Amethyst Halo Crystal Protection Lamp | Thorn & Thimble](https://thornthimble.shop/products/i-am-at-peace-spiritual-protection-amethyst-lamp): An amethyst-point halo lamp with 30 adjustable light modes. Select one lamp or the two-lamp option for your decorative lighting setup.
-  Updated: 2026-12-07T00:49:35Z
+  Updated: 2026-12-15T00:18:40Z
   Vendor: Conscious Items
   Product Type: Crystal Lamps
   Availability: Available
@@ -1889,91 +1959,120 @@
     Availability: Available
     Price: $62.99 USD
 - [Citrine, Moonstone & Labradorite Hamsa 2-Piece Bracelet Set](https://thornthimble.shop/products/golden-hand-of-fortune-bracelets-of-wealth): Two-piece citrine, moonstone, and labradorite bracelet set with a gold-plated Hamsa charm and an adjustable labradorite bracelet.
-  Updated: 2026-12-06T23:01:44Z
+  Updated: 2026-12-13T06:43:55Z
   Vendor: Conscious Items
   Product Type: Bracelets
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0649/2523/7345/files/D2103721-CAB9-4541-87F0-77321872CD76.png?v=1790987885
   Price: $34.99 USD
 - [Malachite & Black Onyx Hamsa Bracelet Set – Strength & Protection](https://thornthimble.shop/products/fortress-of-heart-mind-bracelet-set-for-mental-healing): Malachite and black onyx bracelet set with a Hamsa charm, pairing banded green stone and polished black beads.
-  Updated: 2026-12-06T23:01:43Z
+  Updated: 2026-12-13T19:09:16Z
   Vendor: Conscious Items
   Product Type: Bracelet Sets
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0649/2523/7345/files/0AF072B1-9681-47D7-9C4E-10A423DB4739.png?v=1790987892
   Price: $41.99 USD
 - [Malachite & Clear Quartz Crystal Tree Lamp | Thorn & Thimble](https://thornthimble.shop/products/malachite-anxiety-tree-lamp): A green malachite crystal tree lamp with clear quartz at its base, for nature-inspired ambient lighting on a desk or meditation shelf.
-  Updated: 2026-12-07T00:43:27Z
+  Updated: 2026-12-14T16:00:56Z
   Vendor: Conscious Items
   Product Type: Crystal Lamps
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0649/2523/7345/files/malachite-anxiety-tree-lamp-2876938.png?v=1790970074
   Price: $34.99 USD
+- [Moonstone, Botswana Agate, Carnelian & Rhodonite 4-Piece Bracelet Set](https://thornthimble.shop/products/change-transformation-bracelet-pack-of-4): Four-piece moonstone, Botswana agate, carnelian, and rhodonite bracelet set in soft neutral, orange, and pink tones.
+  Updated: 2026-12-14T23:45:47Z
+  Vendor: Conscious Items
+  Product Type: Bracelet Sets
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0649/2523/7345/files/81C4E75C-FF08-431C-BC8F-68A6C1564F57.png?v=1790987900
+  Price: $34.99 USD
 - [Aquamarine & Clear Quartz Crystal Tree Lamp | Thorn & Thimble](https://thornthimble.shop/products/guardian-angel-lamp-of-protection-aquamarine-tree): An aquamarine crystal tree with clear quartz at the base and a wooden stand, for blue gemstone accent lighting in a bedroom or meditation nook.
-  Updated: 2026-12-06T23:53:15Z
+  Updated: 2026-12-14T11:46:46Z
   Vendor: Conscious Items
   Product Type: Crystal Lamps
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0649/2523/7345/files/D6E0AB41-1027-45B8-874B-2FDB7B4B8FA5.png?v=1790970082
   Price: $34.99 USD
-- [Shungite, Rose Quartz & Moonstone Bracelet – Grounding & Intuition](https://thornthimble.shop/products/digital-detox-shungite-super-charged-bracelet): Shungite, rose quartz, and moonstone bracelet with gold-plated copper accents, combining black, blush, and pearly stone tones.
-  Updated: 2026-12-06T23:01:38Z
-  Vendor: Conscious Items
-  Product Type: Bracelets
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0649/2523/7345/files/A10CB00F-932E-432F-B7DE-ACAF55768D56.png?v=1791028172
-  Price: $20.99 USD
 - [Shungite & Howlite 2-Piece Bracelet Set – Calm & Grounding](https://thornthimble.shop/products/negativity-banisher-bracelet-set): Two-piece shungite and howlite bracelet set with deep black stone and white beads marked by gray veining.
-  Updated: 2026-12-06T23:01:36Z
+  Updated: 2026-12-07T05:41:56Z
   Vendor: Conscious Items
   Product Type: Bracelet Sets
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0649/2523/7345/files/negativity-banisher-bracelet-set-2850291.jpg?v=1788354274
   Price: $27.99 USD
 - [Clear Quartz Crystal Cleansing Lamp | Thorn & Thimble](https://thornthimble.shop/products/the-healing-lamp): A clear quartz crystal lamp for ambient lighting on a nightstand, desk or altar. Natural inclusions and crystal formations vary between pieces.
-  Updated: 2026-12-07T00:49:16Z
+  Updated: 2026-12-14T18:58:26Z
   Vendor: Conscious Items
   Product Type: Crystal Lamps
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0649/2523/7345/files/the-healing-lamp-3460079.jpg?v=1788354333
   Price: $27.99 USD
 - [Tiger’s Eye & Black Onyx Bracelet – Focus & Success](https://thornthimble.shop/products/the-professional-success-bracelet): Golden tiger’s eye and black onyx bracelet with reflective banding and polished contrast, for everyday wear or crystal jewelry stacks.
-  Updated: 2026-12-07T00:23:57Z
+  Updated: 2026-12-14T12:41:25Z
   Vendor: Conscious Items
   Product Type: Bracelets
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0649/2523/7345/files/7F82501F-59DC-4347-9D56-9A2AC093F87D.png?v=1790970098
   Price: $20.99 USD
+- [Chakra Balancing 7-Piece Crystal Bracelet Set | Thorn & Thimble](https://thornthimble.shop/products/the-chakra-balancing-bracelets-set): Seven crystal bracelets feature mookaite, carnelian agate, smoky quartz, rhodonite, malachite, chalcedony and sodalite. Create your own colorful chakra stack.
+  Updated: 2026-12-14T23:54:26Z
+  Vendor: Conscious Items
+  Product Type: Bracelet Sets
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0649/2523/7345/files/1E4EDCC8-2D7D-4BF2-AC9B-850F4E70F40B.png?v=1790970513
+  Price: $41.99 USD
+- [Black Tourmaline & Golden Obsidian Bracelet | Thorn & Thimble](https://thornthimble.shop/products/the-spiritual-protection-bracelet): Raw black tourmaline meets polished golden obsidian in this crystal bracelet. Dark texture and subtle reflective detail create a distinctive jewelry pairing.
+  Updated: 2026-12-14T23:53:06Z
+  Vendor: Conscious Items
+  Product Type: Bracelets
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0649/2523/7345/files/the-spiritual-protection-bracelet-7167051.jpg?v=1788373730
+  - [Get 1 - Save 25%](https://thornthimble.shop/products/the-spiritual-protection-bracelet?variant=46416883515489)
+    Availability: Available
+    Price: $20.99 USD
+  - [Get 2 - Save 40%](https://thornthimble.shop/products/the-spiritual-protection-bracelet?variant=46416883548257)
+    Availability: Available
+    Price: $33.99 USD
+  - [Get 3 - Save 59%](https://thornthimble.shop/products/the-spiritual-protection-bracelet?variant=46416883581025)
+    Availability: Available
+    Price: $34.99 USD
 - [Rainbow Hematite, Tourmaline & Amethyst 4-Piece Bracelet Set](https://thornthimble.shop/products/veil-of-protection-the-absolute-bracelet-set): Four-piece bracelet set with rainbow hematite, metallic hematite, black tourmaline, and amethyst for colorful crystal stacks.
-  Updated: 2026-12-07T00:23:27Z
+  Updated: 2026-12-14T20:41:05Z
   Vendor: Conscious Items
   Product Type: Bracelet Sets
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0649/2523/7345/files/D5A2E08D-2789-49FF-A65A-6A16B7C849BF.png?v=1790970546
   Price: $34.99 USD
 - [Tiger’s Eye & Black Agate Bracelet – Stability & Protection](https://thornthimble.shop/products/the-tiger-s-eye-stability-bracelet): Dyed blue tiger’s eye and black agate bracelet with cool reflective detail and dark polished contrast.
-  Updated: 2026-12-06T23:01:29Z
+  Updated: 2026-12-14T22:44:26Z
   Vendor: Conscious Items
   Product Type: Bracelets
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0649/2523/7345/files/04882F97-ED36-4493-8861-AFE634D4B7EB.png?v=1790970553
   Price: $15.99 USD
 - [Blue Apatite Bracelet – Focus & Manifestation](https://thornthimble.shop/products/the-brighter-future-bracelet): Blue apatite bead bracelet in varied teal, turquoise, and blue-green tones, for crystal jewelry and focused intention setting.
-  Updated: 2026-12-06T23:01:27Z
+  Updated: 2026-12-14T23:53:52Z
   Vendor: Conscious Items
   Product Type: Bracelets
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0649/2523/7345/files/EAB46019-8C28-4187-AD96-3B4F55D91640.png?v=1790987915
   Price: $20.99 USD
+- [Selenite Bead Bracelet | Thorn & Thimble](https://thornthimble.shop/products/the-cleansing-bracelet): Pale, translucent selenite beads create an understated crystal bracelet. Wear it alone or pair it with favorite gemstone jewelry for a soft, luminous look.
+  Updated: 2026-12-14T16:30:19Z
+  Vendor: Conscious Items
+  Product Type: Bracelets
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0649/2523/7345/files/E1C97CEF-BF04-4BA3-8B14-B57D8473A3A3.png?v=1790970559
+  Price: $20.99 USD
 - [Lapis Lazuli, Onyx & Hematite Protection Bracelet](https://thornthimble.shop/products/the-energy-shield-bracelet): Lapis lazuli, black onyx, and hematite bracelet with blue, black, and silver-gray beads for everyday wear and personal ritual.
-  Updated: 2026-12-06T23:48:26Z
+  Updated: 2026-12-13T23:42:12Z
   Vendor: Conscious Items
   Product Type: Bracelets
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0649/2523/7345/files/3734E1A1-7948-4699-8DA0-5B1CC84BB105.png?v=1790980623
   Price: $20.99 USD
 - [Obsidian or Clear Quartz Crystal Pyramid | Thorn & Thimble](https://thornthimble.shop/products/the-pyramids-of-power): Obsidian or Clear Quartz Crystal Pyramid for gemstone collections and personal display.
-  Updated: 2026-12-06T23:01:24Z
+  Updated: 2026-12-12T23:12:24Z
   Vendor: Conscious Items
   Product Type: Crystal Decor
   Availability: Available
@@ -1986,14 +2085,14 @@
     Availability: Not Available
     Price: $20.99 USD
 - [Eight-Stone Sacred Protection Crystal Lamp | Thorn & Thimble](https://thornthimble.shop/products/the-sacred-protection-lamp): An eight-stone crystal lamp with a selenite point and a golden mandala engraved in the base, for a symbolic protection-themed altar display.
-  Updated: 2026-12-07T00:07:15Z
+  Updated: 2026-12-14T19:56:56Z
   Vendor: Conscious Items
   Product Type: Crystal Lamps
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0649/2523/7345/files/the-sacred-protection-lamp-7137914.png?v=1790966074
   Price: $34.99 USD
 - [Selenite Crystal Cleansing Lamp | Thorn & Thimble](https://thornthimble.shop/products/selenite-cleansing-lamp): A selenite crystal lamp for luminous bedside, altar or meditation decor. Select one lamp or two lamps using the quantity options.
-  Updated: 2026-12-06T23:01:20Z
+  Updated: 2026-12-14T16:04:06Z
   Vendor: Conscious Items
   Product Type: Crystal Lamps
   Availability: Available
@@ -2004,57 +2103,78 @@
   - [Get 2 - Save 51%](https://thornthimble.shop/products/selenite-cleansing-lamp?variant=46416903929953)
     Availability: Available
     Price: $48.99 USD
+- [Amethyst, Sodalite, Aquamarine & Moonstone 4-Piece Bracelet Set](https://thornthimble.shop/products/spiritual-healing-bracelet-pack-of-4): Four-piece amethyst, sodalite, aquamarine, and rainbow moonstone bracelet set for coordinating crystal jewelry combinations.
+  Updated: 2026-12-14T23:45:46Z
+  Vendor: Conscious Items
+  Product Type: Bracelet Sets
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0649/2523/7345/files/CC34F208-5424-4C17-A0D2-4F8AC7F099A2.png?v=1790988889
+  Price: $34.99 USD
+- [Pink Opal & Amazonite 4-Piece Bracelet Set | Thorn & Thimble](https://thornthimble.shop/products/stress-reliever-bracelet-pack-of-4): Four slender bracelets feature pink opal, amazonite, clear quartz and howlite. Mix pastel, clear and white stones in a stack or wear them individually.
+  Updated: 2026-12-14T23:55:36Z
+  Vendor: Conscious Items
+  Product Type: Bracelet Sets
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0649/2523/7345/files/5D0CFAC1-05EC-42D3-ABDD-075AD58D523D.png?v=1790987944
+  Price: $34.99 USD
 - [Clear Quartz & Pink Tourmaline Crystal Lamp | Thorn & Thimble](https://thornthimble.shop/products/find-my-peace-quartz-tourmaline-lamp-of-blooming-tranquility): Clear quartz and pink tourmaline crystal lamp with 30 adjustable light settings for a softly colored desk, bedroom or meditation display.
-  Updated: 2026-12-06T23:01:16Z
+  Updated: 2026-12-14T23:01:12Z
   Vendor: Conscious Items
   Product Type: Crystal Lamps
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0649/2523/7345/files/find-my-peace-quartz-tourmaline-lamp-of-blooming-tranquility-8284769.jpg?v=1788374372
   Price: $41.99 USD
 - [Labradorite Owl Crystal Carving | Thorn & Thimble](https://thornthimble.shop/products/-of-wisdom-labradorite-owl-talisman): Add an owl-shaped labradorite carving to a reading nook, desk or altar with the  of Wisdom crystal talisman.
-  Updated: 2026-12-06T23:01:14Z
+  Updated: 2026-12-13T02:28:15Z
   Vendor: Conscious Items
   Product Type: Home Decor
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0649/2523/7345/files/F57D9BA7-FFCC-4EC3-A924-86FDC213CB02.png?v=1790964893
   Price: $17.99 USD
 - [Rose Quartz Heart Crystal Lamp | Thorn & Thimble](https://thornthimble.shop/products/love-magnet-rose-quartz-heart-lamp): A rose quartz heart-shaped crystal lamp with 30 adjustable light settings, for a bedroom, journaling corner or love-themed altar.
-  Updated: 2026-12-07T00:35:26Z
+  Updated: 2026-12-14T16:28:12Z
   Vendor: Conscious Items
   Product Type: Crystal Lamps
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0649/2523/7345/files/love-magnet-rose-quartz-heart-lamp-2654660.jpg?v=1788374472
   Price: $48.99 USD
 - [Amethyst & Aura Quartz Crystal Lamp Set | Thorn & Thimble](https://thornthimble.shop/products/protect-my-home-best-value): A two-lamp crystal set pairing amethyst with aura-coated clear quartz halo designs. Adjustable lighting for a coordinated display or separate rooms.
-  Updated: 2026-12-06T23:01:12Z
+  Updated: 2026-12-15T00:37:11Z
   Vendor: Conscious Items
   Product Type: Crystal Lamps
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0649/2523/7345/files/5A4F2EF0-16D0-4D68-A1B0-78550733D69B.png?v=1790961596
   Price: $69.99 USD
 - [Malachite & Black Onyx 2-Piece Bracelet Set – Balance & Strength](https://thornthimble.shop/products/the-anxiety-double-bracelet-set): Two-piece malachite and black onyx bracelet set with a small stainless-steel charm, for separate wear or a contrasting green-and-black stack.
-  Updated: 2026-12-06T23:01:10Z
+  Updated: 2026-12-14T21:03:56Z
   Vendor: Conscious Items
   Product Type: Bracelet Sets
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0649/2523/7345/files/the-anxiety-double-bracelet-set-9144320.png?v=1790980661
   Price: $34.99 USD
+- [Copper, Obsidian & Black Tourmaline Bracelet | Thorn & Thimble](https://thornthimble.shop/products/born-to-thrive-copper-bracelet-of-power): Copper accents, golden obsidian and black tourmaline create a unisex crystal bracelet. Metallic detail and dark stones give this jewelry a bold contrast.
+  Updated: 2026-12-14T16:30:21Z
+  Vendor: Conscious Items
+  Product Type: Bracelets
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0649/2523/7345/files/3706582C-1F5E-4AA0-B34F-6294D42BD187.png?v=1790988894
+  Price: $20.99 USD
 - [Citrine & Selenite Good Luck Charm Bracelet](https://thornthimble.shop/products/quartet-of-luck-citrine-selenite-bracelet-of-serendipity): Citrine and selenite bracelet with a detailed good-luck charm and zircon accent, for crystal jewelry and personal intention setting.
-  Updated: 2026-12-06T23:01:06Z
+  Updated: 2026-12-14T22:44:32Z
   Vendor: Conscious Items
   Product Type: Bracelets
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0649/2523/7345/files/1324B59E-A658-4901-8F7A-F0456862BEF7.png?v=1790988907
   Price: $27.99 USD
 - [Aura Clear Quartz Halo Lamp | Thorn & Thimble](https://thornthimble.shop/products/rainbow-after-the-storm-clear-quartz-lamp-of-hope): A halo lamp with aura-coated clear quartz points and 30 adjustable light modes, for rainbow-colored accent lighting in a mystical room.
-  Updated: 2026-12-06T23:01:00Z
+  Updated: 2026-12-15T00:36:06Z
   Vendor: Conscious Items
   Product Type: Crystal Lamps
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0649/2523/7345/files/rainbow-after-the-storm-clear-quartz-lamp-of-hope-5353123.jpg?v=1788374720
   Price: $48.99 USD
 - [Moroccan Selenite Tower Lamp with Remote | Thorn & Thimble](https://thornthimble.shop/products/the-cleanse-all-selenite-lamp-2-pounds-of-healing-power): Light a reading nook or altar with a Moroccan selenite tower lamp, walnut-tone base and 30 remote-controlled light modes. Natural crystal variation.
-  Updated: 2026-12-07T00:43:36Z
+  Updated: 2026-12-15T01:03:26Z
   Vendor: Conscious Items
   Product Type: Crystal Lamps
   Availability: Available
@@ -2066,266 +2186,294 @@
     Availability: Available
     Price: $74.99 USD
 - [Aura Clear Quartz Crystal Lamp | Thorn & Thimble](https://thornthimble.shop/products/manifest-success-clear-quartz-lamp-of-achievement): A blue aura-coated clear quartz lamp with 30 light modes, remote control and timer, for a colorful desk or intention-setting space.
-  Updated: 2026-12-06T23:00:57Z
+  Updated: 2026-12-14T16:46:06Z
   Vendor: Conscious Items
   Product Type: Crystal Lamps
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0649/2523/7345/files/manifest-success-clear-quartz-lamp-of-achievement-7057864.jpg?v=1788374813
   Price: $48.99 USD
 - [Citrine & Amethyst 2-Piece Crystal Anklet Set | Thorn & Thimble](https://thornthimble.shop/products/destiny-maker-powerhouse-anklet-set): Rose-gold accent beads plated with 18K gold bring a warm metallic finish to the colorful collection.
-  Updated: 2026-12-06T23:00:56Z
+  Updated: 2026-12-13T18:01:45Z
   Vendor: Conscious Items
   Product Type: Anklets
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0649/2523/7345/files/01C33D73-1E41-4DF4-9BC0-7046753B7FA6.png?v=1790988992
   Price: $27.99 USD
 - [Orca Agate Bracelet – Serenity & Self-Expression](https://thornthimble.shop/products/exotic-orca-agate-bracelet-of-deep-healing): Orca agate bracelet with individually patterned polished beads and ocean-inspired color, for everyday crystal jewelry and reflection.
-  Updated: 2026-12-07T00:43:16Z
+  Updated: 2026-12-14T21:05:07Z
   Vendor: Conscious Items
   Product Type: Bracelets
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0649/2523/7345/files/A747262A-F7B5-487F-815B-B7C38D2A6F2E.png?v=1790989001
   Price: $13.99 USD
 - [Amethyst Halo Crystal Lamp | Thorn & Thimble](https://thornthimble.shop/products/portal-to-peace-amethyst-lamp-of-stress-relief): An amethyst halo lamp with remote control and 30 adjustable light modes, for ambient bedroom, meditation or reading-nook decor.
-  Updated: 2026-12-06T23:00:53Z
+  Updated: 2026-12-14T18:45:27Z
   Vendor: Conscious Items
   Product Type: Crystal Lamps
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0649/2523/7345/files/portal-to-peace-amethyst-lamp-of-stress-relief-9306264.jpg?v=1788374917
   Price: $48.99 USD
 - [Selenite Hamsa Hand Crystal Mood Lamp | Thorn & Thimble](https://thornthimble.shop/products/my-aura-spa-mood-lamp-of-rejuvenation): A selenite Hamsa hand mood lamp with 30 adjustable light modes, for symbolic hand-shaped altar decor or gentle bedside illumination.
-  Updated: 2026-12-06T23:00:52Z
+  Updated: 2026-12-14T20:28:07Z
   Vendor: Conscious Items
   Product Type: Crystal Lamps
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0649/2523/7345/files/C2D3A244-3D72-477F-ABEB-55C4056C9C3E.png?v=1790989010
   Price: $41.99 USD
 - [Black Tourmaline & Golden Obsidian Protection Bracelet](https://thornthimble.shop/products/the-energy-protection-bracelet): Black tourmaline and golden obsidian bracelet with contrasting stone textures and reflective detail, for everyday wear or personal ritual.
-  Updated: 2026-12-06T23:00:41Z
+  Updated: 2026-12-13T03:09:15Z
   Vendor: Conscious Items
   Product Type: Bracelets
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0649/2523/7345/files/the-energy-protection-bracelet-2147070.png?v=1790989030
   Price: $20.99 USD
 - [Zebra Jasper Bracelet – Balance & Grounding](https://thornthimble.shop/products/permission-to-pause-the-zebra-jasper-bracelet): Zebra jasper bracelet with contrasting natural markings, for earthy crystal jewelry and intentions of balance and grounding.
-  Updated: 2026-12-06T23:00:40Z
+  Updated: 2026-12-14T03:04:05Z
   Vendor: Conscious Items
   Product Type: Bracelets
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0649/2523/7345/files/AE9623EA-6B62-4F6B-8507-C30305485E8B.png?v=1791028205
   Price: $17.99 USD
 - [Royal Blue Tiger’s Eye Bracelet – Focus & Confidence](https://thornthimble.shop/products/hawk-s-focus-royal-blue-tiger-s-eye-bracelet): Royal blue dyed tiger’s eye bracelet with reflective banding, for crystal jewelry and intentions of focus and confidence.
-  Updated: 2026-12-07T00:21:46Z
+  Updated: 2026-12-14T23:53:06Z
   Vendor: Conscious Items
   Product Type: Bracelets
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0649/2523/7345/files/AA1E9864-258D-4B64-AEEC-42BA492EF7DD.png?v=1790989041
   Price: $20.99 USD
 - [Dalmatian Jasper & Black Obsidian Bracelet – Joy & Protection](https://thornthimble.shop/products/soul-reset-dalmatian-jasper-bracelet-of-healing): Dalmatian jasper, green malachite, and black obsidian bracelet combining speckled, banded, and polished stones.
-  Updated: 2026-12-07T00:06:16Z
+  Updated: 2026-12-14T23:45:46Z
   Vendor: Conscious Items
   Product Type: Bracelets
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0649/2523/7345/files/D24A06DF-E382-427A-B27F-9C79AC9CC115.png?v=1791028226
   Price: $20.99 USD
+- [Clear Quartz Crystal Tower Manifestation Lamp | Thorn & Thimble](https://thornthimble.shop/products/the-clear-quartz-manifestation-tower-lamp): A sculptural clear quartz tower lamp with 30 adjustable light modes, for an altar, nightstand or illuminated crystal display.
+  Updated: 2026-12-14T03:37:45Z
+  Vendor: Conscious Items
+  Product Type: Crystal Lamps
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0649/2523/7345/files/the-clear-quartz-manifestation-tower-lamp-9265426.jpg?v=1788375176
+  Price: $48.99 USD
 - [Amethyst Halo Crystal Meditation Lamp | Thorn & Thimble](https://thornthimble.shop/products/stress-less-sleep-more-amethyst-healing-lamp): An amethyst halo lamp with 30 adjustable light modes and an included remote, for a meditation corner, nightstand or atmospheric display.
-  Updated: 2026-12-06T23:41:36Z
+  Updated: 2026-12-14T21:26:34Z
   Vendor: Conscious Items
   Product Type: Crystal Lamps
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0649/2523/7345/files/stress-less-sleep-more-amethyst-healing-lamp-conscious-items-2186037.jpg?v=1788375213
   Price: $41.99 USD
 - [Snowflake Obsidian Bracelet – Pattern Breaking & Self-Trust](https://thornthimble.shop/products/the-pattern-breaker-snowflake-obsidian-bracelet): Snowflake obsidian bracelet with individual stone patterns, for crystal jewelry and intentions of grounding, reflection, and self-trust.
-  Updated: 2026-12-06T23:00:33Z
+  Updated: 2026-12-13T03:30:05Z
   Vendor: Conscious Items
   Product Type: Bracelets
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0649/2523/7345/files/CA0AEDEE-48EC-4B1B-9BD9-23DC6AF3688C.png?v=1790980679
   Price: $20.99 USD
 - [Rare Seraphinite Bracelet – Transformation & Renewal](https://thornthimble.shop/products/angel-energy-rare-seraphinite-bracelet-of-transformation): Seraphinite bracelet with natural wing-like patterns, for crystal jewelry collections and intentions of transformation and renewal.
-  Updated: 2026-12-06T23:20:16Z
+  Updated: 2026-12-15T00:07:16Z
   Vendor: Conscious Items
   Product Type: Bracelets
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0649/2523/7345/files/CD1D03D9-8F9B-4106-A728-293FF5FB4524.png?v=1790989055
   Price: $27.99 USD
 - [Natural Blue Kyanite Bracelet – Truth & Self-Expression](https://thornthimble.shop/products/my-truth-my-power-rare-kyanite-bracelet): Natural blue kyanite bracelet featuring untreated stone, for crystal jewelry and intentions of honest communication and self-expression.
-  Updated: 2026-12-07T00:36:32Z
+  Updated: 2026-12-14T23:53:16Z
   Vendor: Conscious Items
   Product Type: Bracelets
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0649/2523/7345/files/52997333-1113-483B-A992-BC7E03F975E4.png?v=1791028236
   Price: $27.99 USD
 - [Amethyst, Selenite & Rose Quartz Bracelet – Calm & Clarity](https://thornthimble.shop/products/trinity-bracelet-of-stress-resilience): Amethyst, selenite, and rose quartz bracelet in purple, white, and pink tones, for everyday crystal jewelry and quiet reflection.
-  Updated: 2026-12-06T23:00:29Z
+  Updated: 2026-12-13T16:01:38Z
   Vendor: Conscious Items
   Product Type: Bracelets
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0649/2523/7345/files/trinity-bracelet-of-stress-resilience-7260658.jpg?v=1788375354
   Price: $20.99 USD
 - [Blue Tiger’s Eye, Obsidian & Quartz Protection Bracelet](https://thornthimble.shop/products/the-negativity-filter-bracelet): Dyed blue tiger’s eye, black obsidian, and clear quartz bracelet with deep blue and black beads and a bright quartz accent.
-  Updated: 2026-12-07T00:38:56Z
+  Updated: 2026-12-14T23:45:46Z
   Vendor: Conscious Items
   Product Type: Bracelets
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0649/2523/7345/files/7C2419F3-B2BA-497B-B1B1-AC7167CEE5D0.png?v=1790989064
   Price: $20.99 USD
 - [Hypersthene & Clear Quartz Bracelet – Intuition & Abundance](https://thornthimble.shop/products/the-hypersthene-millionaire-manifestation-bracelet): Hypersthene and clear quartz bracelet with a subtle silvery sheen, for crystal jewelry and intentions of discernment, intuition, and abundance.
-  Updated: 2026-12-07T00:36:56Z
+  Updated: 2026-12-15T00:28:36Z
   Vendor: Conscious Items
   Product Type: Bracelets
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0649/2523/7345/files/B94EF0F7-12B2-40B7-B809-806D56CB62D1.png?v=1791028322
   Price: $27.99 USD
 - [River Agate Bracelet – Calm & Steady Energy](https://thornthimble.shop/products/calm-in-the-chaos-river-agate-bracelet): River agate bracelet with natural stone variations, for everyday crystal jewelry and intentions of calm, stability, and steady progress.
-  Updated: 2026-12-07T00:43:47Z
+  Updated: 2026-12-14T13:50:11Z
   Vendor: Conscious Items
   Product Type: Bracelets
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0649/2523/7345/files/9EF400E4-DAF6-4BDC-9928-460149B9A995.png?v=1790980718
   Price: $20.99 USD
 - [Carnelian & Orca Agate Bracelet – Confidence & Inner Strength](https://thornthimble.shop/products/feminine-force-carnelian-orca-agate-bracelet): Carnelian and orca agate bracelet combining warm orange stone and softly patterned blue-gray agate in a fire-and-water-inspired design.
-  Updated: 2026-12-06T23:00:24Z
+  Updated: 2026-12-14T17:16:32Z
   Vendor: Conscious Items
   Product Type: Bracelets
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0649/2523/7345/files/A51688F3-2F07-4D96-8D2C-0EF1E0E7E493.png?v=1790980731
   Price: $20.99 USD
 - [Citrine Crystal Point Bracelet – Prosperity & New Beginnings](https://thornthimble.shop/products/365-days-of-brilliance-citrine-bracelet): Citrine bracelet with a pointed centerpiece, for crystal jewelry and intentions of prosperity, confidence, and new beginnings.
-  Updated: 2026-12-06T23:23:06Z
+  Updated: 2026-12-14T17:21:16Z
   Vendor: Conscious Items
   Product Type: Bracelets
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0649/2523/7345/files/365-days-of-brilliance-citrine-bracelet-5138249.jpg?v=1788375515
   Price: $20.99 USD
 - [Dalmatian Jasper Bracelet – Joy & Grounding](https://thornthimble.shop/products/emotional-detox-dalmatian-jasper-bracelet): Dalmatian jasper bracelet with playful natural spotting, for earthy crystal jewelry and intentions of joy and grounding.
-  Updated: 2026-12-06T23:00:21Z
+  Updated: 2026-12-13T15:39:51Z
   Vendor: Conscious Items
   Product Type: Bracelets
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0649/2523/7345/files/32930DA3-E83F-4D3D-A70B-C59EC7A351EA.png?v=1790989073
   Price: $17.99 USD
 - [Obsidian, Hematite, Tiger’s Eye & Citrine Protection Bracelet](https://thornthimble.shop/products/the-quadruple-protection-bracelet): Obsidian, hematite, tiger’s eye, and citrine bracelet combining dark polished beads with warm honey-and-gold accents.
-  Updated: 2026-12-07T00:43:05Z
+  Updated: 2026-12-14T23:45:46Z
   Vendor: Conscious Items
   Product Type: Bracelets
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0649/2523/7345/files/the-quadruple-protection-bracelet-1328174.png?v=1790989089
   Price: $8.99 USD
 - [Amethyst, Selenite & Malachite Bracelet – Balance & Renewal](https://thornthimble.shop/products/the-triple-healing-bracelet): Amethyst, selenite, and malachite bracelet combining purple, white, and green stones, for crystal jewelry and intentions of balance and renewal.
-  Updated: 2026-12-06T23:00:19Z
+  Updated: 2026-12-14T22:37:05Z
   Vendor: Conscious Items
   Product Type: Bracelets
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0649/2523/7345/files/79CAFE77-EE67-41D3-9487-F65BC3FAD92B.png?v=1790989428
   Price: $20.99 USD
 - [Clear Quartz, Moonstone & Citrine Bracelet – New Beginnings](https://thornthimble.shop/products/spark-hope-golden-bracelet-of-new-beginnings): Clear quartz, moonstone, and citrine bracelet in clear, pearly, and honey-colored tones, for crystal jewelry and fresh-start intentions.
-  Updated: 2026-12-06T23:00:17Z
+  Updated: 2026-12-09T19:24:07Z
   Vendor: Conscious Items
   Product Type: Bracelets
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0649/2523/7345/files/F6097611-6F12-40BD-9601-872A1A56F542.png?v=1790980754
   Price: $20.99 USD
 - [Black Obsidian & Raw Tourmaline Bracelet – Protection & Renewal](https://thornthimble.shop/products/habit-breaker-black-obsidian-tourmaline-bracelet): Black obsidian and raw black tourmaline bracelet combining polished and natural surfaces, for crystal jewelry and intentions of renewal.
-  Updated: 2026-12-07T00:50:24Z
+  Updated: 2026-12-15T00:09:16Z
   Vendor: Conscious Items
   Product Type: Bracelets
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0649/2523/7345/files/habit-breaker-black-obsidian-tourmaline-bracelet-6761505.jpg?v=1788375722
   Price: $20.99 USD
 - [Citrine Crystal Geyser Lamp | Thorn & Thimble](https://thornthimble.shop/products/turn-my-life-to-gold-midas-citrine-lamp): A citrine crystal geyser lamp with 30 adjustable light modes, for golden accent lighting in a creative studio or prosperity-themed altar.
-  Updated: 2026-12-07T00:23:35Z
+  Updated: 2026-12-13T23:53:09Z
   Vendor: Conscious Items
   Product Type: Crystal Lamps
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0649/2523/7345/files/51A6EE6D-5382-470C-A600-BEEF17A5A1FB.png?v=1790980771
   Price: $48.99 USD
 - [Citrine Pi Yao Bracelet – Prosperity & Protection](https://thornthimble.shop/products/the-ultimate-wealth-bracelet): Citrine bracelet with a Pi Yao guardian figure, for crystal jewelry collections and intentions of prosperity and protection.
-  Updated: 2026-12-07T00:36:16Z
+  Updated: 2026-12-14T18:31:57Z
   Vendor: Conscious Items
   Product Type: Bracelets
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0649/2523/7345/files/7DD4C1F8-7061-420F-A9B5-B388D139719C.png?v=1790989461
   Price: $27.99 USD
 - [Galaxy Tiger’s Eye & Selenite Bracelet – Intention & Clarity](https://thornthimble.shop/products/cosmic-energy-amplifier-galaxy-tiger-s-eye-bracelet): Dyed Galaxy tiger’s eye and selenite bracelet with 14K gold-plated stainless-steel accents, combining vivid celestial color and pale stone.
-  Updated: 2026-12-07T00:15:26Z
+  Updated: 2026-12-14T16:31:16Z
   Vendor: Conscious Items
   Product Type: Bracelets
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0649/2523/7345/files/cosmic-energy-amplifier-galaxy-tigers-eye-bracelet-4442951.jpg?v=1788375854
   Price: $20.99 USD
+- [Peace & Protection 3-Piece Bracelet Set | Thorn & Thimble](https://thornthimble.shop/products/peace-protection-bracelet-collection): Three bracelets combine malachite, tourmaline, obsidian, hematite and tiger's eye in distinct designs. Wear a complete crystal stack or mix individual pieces.
+  Updated: 2026-12-14T21:46:36Z
+  Vendor: Conscious Items
+  Product Type: Bracelet Sets
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0649/2523/7345/files/93945518-1F53-4015-8DB7-1F0BCEE7EA96.png?v=1790980776
+  Price: $41.99 USD
+- [Indian Agate 6 mm Bead Bracelet | Thorn & Thimble](https://thornthimble.shop/products/the-energy-bracelet-6mm): Polished 6 mm Indian agate beads display an earthy mix of colors and patterns. A versatile gemstone bracelet for daily wear, crystal stacks or jewelry gifts.
+  Updated: 2026-12-15T00:14:51Z
+  Vendor: Conscious Items
+  Product Type: Bracelets
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0649/2523/7345/files/DSC00057-w_1.jpg?v=1788375915
+  Price: $13.99 USD
 - [Seven-Crystal Selenite Sanctuary Lamp | Thorn & Thimble](https://thornthimble.shop/products/the-stress-shield-lamp-7-stones-of-healing): A selenite sanctuary lamp with seven complementary crystals, for a textured gemstone display on a bedside table or meditation shelf.
-  Updated: 2026-12-06T23:00:08Z
+  Updated: 2026-12-14T17:44:36Z
   Vendor: Conscious Items
   Product Type: Crystal Lamps
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0649/2523/7345/files/295741EF-9E89-46DC-B0BC-C3435A7448F7.png?v=1790964912
   Price: $34.99 USD
 - [Obsidian, Hematite & Tiger’s Eye Protection Bracelet](https://thornthimble.shop/products/the-triple-karma-shield-bracelet): Obsidian, hematite, and tiger’s eye bracelet for everyday crystal jewelry, layering, and intentions of grounding and protective boundaries.
-  Updated: 2026-12-06T23:00:06Z
+  Updated: 2026-12-13T00:34:45Z
   Vendor: Conscious Items
   Product Type: Bracelets
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0649/2523/7345/files/F4E8F529-9F71-4F1A-823E-D0EFF271981C.png?v=1790989482
   Price: $17.99 USD
 - [Amethyst, Apatite & Howlite Raw Crystal Trio | Thorn & Thimble](https://thornthimble.shop/products/the-anti-anxiety-trio): The three contrasting stones arrive in a satin storage pouch with an informational guide card for beginning a personal crystal practice.
-  Updated: 2026-12-07T00:12:32Z
+  Updated: 2026-12-14T23:46:16Z
   Vendor: Conscious Items
   Product Type: Crystals & Stones
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0649/2523/7345/files/the-anti-anxiety-trio-conscious-items-5229120.png?v=1790980796
   Price: $8.99 USD
 - [Blue Lace Agate, Howlite & Selenite Bracelet – Calm & Clarity](https://thornthimble.shop/products/the-empath-s-trio-daily-reset-bracelet): Blue lace agate, howlite, and selenite bracelet in a gentle palette, for everyday crystal jewelry and quiet reflection.
-  Updated: 2026-12-06T23:00:03Z
+  Updated: 2026-12-14T00:52:42Z
   Vendor: Conscious Items
   Product Type: Bracelets
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0649/2523/7345/files/47FC2403-795C-4060-9960-44C15D280FBD.png?v=1790966133
   Price: $20.99 USD
 - [Arfvedsonite Crystal Point | Thorn & Thimble](https://thornthimble.shop/products/this-is-your-breakthrough-rare-arfvedsonite-point): Arfvedsonite Crystal Point – Breakthrough for gemstone collections and personal display.
-  Updated: 2026-12-07T00:36:56Z
+  Updated: 2026-12-14T17:17:07Z
   Vendor: Conscious Items
   Product Type: Crystals & Stones
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0649/2523/7345/files/385FB726-B0C4-43F3-B9B1-EB1D4AF5A5F7.png?v=1790966145
   Price: $15.99 USD
 - [Obsidian, Tiger's Eye & Hematite Raw Stone Trio | Thorn & Thimble](https://thornthimble.shop/products/the-triple-protection-trio): Obsidian, Tiger’s Eye & Hematite Crystal Trio for gemstone collections and personal display.
-  Updated: 2026-12-07T00:01:22Z
+  Updated: 2026-12-14T18:45:17Z
   Vendor: Conscious Items
   Product Type: Crystals & Stones
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0649/2523/7345/files/the-triple-protection-trio-conscious-items-6306604.jpg?v=1788376191
   Price: $8.99 USD
 - [Citrine, Pyrite & Aventurine Raw Crystal Trio | Thorn & Thimble](https://thornthimble.shop/products/the-abundance-trio): The three natural stones arrive with a satin storage pouch and informational guide card.
-  Updated: 2026-12-07T00:23:36Z
+  Updated: 2026-12-14T21:55:36Z
   Vendor: Conscious Items
   Product Type: Crystals & Stones
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0649/2523/7345/files/8B2A5802-9613-4749-BF23-5A23D87F3256.png?v=1790989498
   Price: $8.99 USD
 - [Hypersthene Teardrop Crystal Pendant Necklace | Thorn & Thimble](https://thornthimble.shop/products/the-hypersthene-millionaire-manifestation-pendant): Hypersthene Teardrop Crystal Pendant – Manifestation for gemstone collections and personal display.
-  Updated: 2026-12-06T23:14:45Z
+  Updated: 2026-12-14T17:16:38Z
   Vendor: Conscious Items
   Product Type: Pendants
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0649/2523/7345/files/CC33FE05-4958-4C09-8756-50D60FE5AF90.png?v=1790980810
   Price: $27.99 USD
+- [Obsidian & Orca Agate 3-Piece Bracelet Set | Thorn & Thimble](https://thornthimble.shop/products/sacred-healing-protection-trio): Three bracelets combine obsidian, hematite, tiger's eye, citrine and orca agate. Mix dark, metallic, golden and oceanic tones in a versatile crystal stack.
+  Updated: 2026-12-14T23:45:38Z
+  Vendor: Conscious Items
+  Product Type: Bracelet Sets
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0649/2523/7345/files/77C4BE15-857E-4EF2-9D48-5E4DE32317C6.png?v=1790980817
+  Price: $41.99 USD
 - [Orca Agate Protection Bracelet – Obsidian, Hematite & Tiger’s Eye](https://thornthimble.shop/products/orca-s-armor-the-triple-protection-healing-bracelet): Orca agate, obsidian, hematite, and tiger’s eye bracelet inspired by moonlit ocean colors, for crystal jewelry and grounding intentions.
-  Updated: 2026-12-07T00:37:45Z
+  Updated: 2026-12-14T23:53:05Z
   Vendor: Conscious Items
   Product Type: Bracelets
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0649/2523/7345/files/DBA7D193-83DC-41CD-9484-14BD7496D5F9.png?v=1790980835
   Price: $20.99 USD
 - [Pink Kunzite Bracelet – Compassion & Self-Love](https://thornthimble.shop/products/the-heart-reset-rare-pink-kunzite-bracelet): Pink kunzite bracelet with delicate color and a luminous polished finish, for crystal jewelry and intentions of compassion and self-love.
-  Updated: 2026-12-06T22:59:56Z
+  Updated: 2026-12-14T20:41:06Z
   Vendor: Conscious Items
   Product Type: Bracelets
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0649/2523/7345/files/Copy_of_Product_Annotated_-_Badge_Remote_6f96d55a-ff05-4841-8199-f7dfccb53d5d.png?v=1790966152
   Price: $27.99 USD
 - [Seraphinite Crystal Pendant Necklace | Thorn & Thimble](https://thornthimble.shop/products/the-angel-by-my-side-rare-seraphinite-pendant): Seraphinite Crystal Pendant – Angel by My Side for gemstone collections and personal display.
-  Updated: 2026-12-07T00:30:56Z
+  Updated: 2026-12-14T16:38:56Z
   Vendor: Conscious Items
   Product Type: Pendants
   Availability: Available
@@ -2337,240 +2485,146 @@
     Availability: Available
     Price: $27.99 USD
 - [Malachite Crystal Point | Thorn & Thimble](https://thornthimble.shop/products/this-changes-everything-malachite-phoenix-point): Malachite Crystal Point – Phoenix Transformation for gemstone collections and personal display.
-  Updated: 2026-12-06T22:59:54Z
+  Updated: 2026-12-14T16:48:36Z
   Vendor: Conscious Items
   Product Type: Crystal Decor
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0649/2523/7345/files/D9995B33-9B5C-4BCA-A4AA-D7669E07B989.png?v=1790980842
   Price: $17.99 USD
 - [Blue Amazonite Bracelet – Courage & Self-Expression](https://thornthimble.shop/products/empire-of-her-own-premium-blue-amazonite-bracelet): Blue amazonite bracelet with bold color and a smooth finish, for everyday crystal jewelry and intentions of courage and self-expression.
-  Updated: 2026-12-06T22:59:53Z
+  Updated: 2026-12-14T15:40:25Z
   Vendor: Conscious Items
   Product Type: Bracelets
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0649/2523/7345/files/DSC00115-e-w_1.jpg?v=1788376553
   Price: $27.99 USD
 - [Malachite Bracelet – Transformation & Balance](https://thornthimble.shop/products/the-anxiety-bracelet-6mm): Malachite bracelet with rich natural patterns, for crystal jewelry and intentions of transformation and balance. Keep dry.
-  Updated: 2026-12-07T00:23:36Z
+  Updated: 2026-12-14T23:45:37Z
   Vendor: Conscious Items
   Product Type: Bracelets
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0649/2523/7345/files/8C94BCF7-6077-4980-A340-0C5186D9FB53.png?v=1791024441
   Price: $13.99 USD
 - [Siberian Charoite Bracelet – Intuition & Self-Trust](https://thornthimble.shop/products/unshakeable-intuition-rare-siberian-charoite-bracelet): Siberian charoite bracelet with lavender, purple, and darker mineral detail, for crystal jewelry and intentions of intuition and self-trust.
-  Updated: 2026-12-06T22:59:51Z
+  Updated: 2026-12-14T23:23:17Z
   Vendor: Conscious Items
   Product Type: Bracelets
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0649/2523/7345/files/D37C2B8A-DAEA-4E66-9E93-CAB1B65EE5CA.png?v=1791024449
   Price: $34.99 USD
+- [Aqua Terra Jasper 6 mm Bead Bracelet | Thorn & Thimble](https://thornthimble.shop/products/empath-s-shield-aqua-terra-jasper-bracelet-6mm): Polished 6 mm aqua terra jasper beads bring varied earthy color to this bracelet. A versatile gemstone jewelry piece for daily wear or layered crystal stacks.
+  Updated: 2026-12-14T20:41:07Z
+  Vendor: Conscious Items
+  Product Type: Bracelets
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0649/2523/7345/files/6BB083E3-CB44-4F87-9998-6880C3C4B7D5.png?v=1790964918
+  Price: $8.99 USD
 - [Moroccan Selenite Twin-Tower Crystal Lamp | Thorn & Thimble](https://thornthimble.shop/products/two-tower-selenite-lamp-deep-energy-cleanse-reset): A twin-tower Moroccan selenite lamp with 30 adjustable light modes and remote control, for symmetrical crystal accent lighting.
-  Updated: 2026-12-06T22:59:49Z
+  Updated: 2026-12-13T15:45:11Z
   Vendor: Conscious Items
   Product Type: Crystal Lamps
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0649/2523/7345/files/two-tower-selenite-lamp-deep-energy-cleanse-reset-conscious-items-7336795.jpg?v=1788376689
   Price: $41.99 USD
 - [Rainbow Tourmaline Bracelet – Grounding & Balance](https://thornthimble.shop/products/the-spiral-breaker-rainbow-tourmaline-bracelet): Rainbow tourmaline bracelet with varied stone colors and patterns, for everyday crystal jewelry and intentions of grounding and balance.
-  Updated: 2026-12-07T00:30:45Z
+  Updated: 2026-12-14T22:23:26Z
   Vendor: Conscious Items
   Product Type: Bracelets
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0649/2523/7345/files/6841F46F-D024-4C9F-BE10-ACC8B3518799.png?v=1791024459
   Price: $27.99 USD
 - [Galaxy Tiger’s Eye Bracelet – Focus & Purpose](https://thornthimble.shop/products/destiny-activator-all-galaxy-tiger-s-eye-bracelet-6mm): Dyed Galaxy tiger’s eye bracelet with vivid celestial colors and reflective detail, for crystal jewelry and intentions of focus and purpose.
-  Updated: 2026-12-07T00:40:36Z
+  Updated: 2026-12-14T20:31:55Z
   Vendor: Conscious Items
   Product Type: Bracelets
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0649/2523/7345/files/DF147564-E247-424C-AA82-6B311E2E03DE.png?v=1791028350
   Price: $13.99 USD
 - [K2 Stone Bracelet – Azurite in Granite](https://thornthimble.shop/products/rare-k2-stone-bracelet-of-spiritual-adventure-6mm): K2 stone bracelet featuring azurite in granite, with sky-blue color against naturally patterned stone.
-  Updated: 2026-12-06T22:59:45Z
+  Updated: 2026-12-14T23:45:36Z
   Vendor: Conscious Items
   Product Type: Bracelets
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0649/2523/7345/files/8C73D608-4985-42EF-8BF7-3CC0837ECC8D.png?v=1790966165
   Price: $13.99 USD
 - [Peruvian Pink Opal Bracelet – Love & Emotional Renewal](https://thornthimble.shop/products/repair-my-heart-the-peruvian-pink-opal-bracelet): Peruvian pink opal bracelet in gentle tones, for crystal jewelry and intentions of love, compassion, and emotional renewal.
-  Updated: 2026-12-07T00:10:26Z
+  Updated: 2026-12-14T01:22:05Z
   Vendor: Conscious Items
   Product Type: Bracelets
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0649/2523/7345/files/5D3BF9F4-0604-4647-8384-301C1422A497.png?v=1791024466
   Price: $20.99 USD
 - [Ocean Jasper Bracelet – Calm & Emotional Balance](https://thornthimble.shop/products/quiet-my-mind-ocean-jasper-bracelet): Ocean jasper bracelet with individual natural color and markings, for crystal jewelry and intentions of calm and emotional balance.
-  Updated: 2026-12-06T22:59:43Z
+  Updated: 2026-12-14T19:46:06Z
   Vendor: Conscious Items
   Product Type: Bracelets
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0649/2523/7345/files/3F17405D-8389-4604-A199-1067C5745E7D.png?v=1791024474
   Price: $20.99 USD
 - [Black Moonstone Bracelet – Boundaries & New Beginnings](https://thornthimble.shop/products/the-empath-s-cord-cutter-black-moonstone-bracelet): Black moonstone bracelet with natural color, flash, and pattern variations, for crystal jewelry and intentions of boundaries and new beginnings.
-  Updated: 2026-12-07T00:37:46Z
+  Updated: 2026-12-15T00:22:37Z
   Vendor: Conscious Items
   Product Type: Bracelets
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0649/2523/7345/files/25FA1EC7-319C-4214-857D-841A78828768.png?v=1790980852
   Price: $27.99 USD
 - [Snowflake Obsidian Crystal Point | Thorn & Thimble](https://thornthimble.shop/products/spiritual-bodyguard-snowflake-obsidian-point): Snowflake Obsidian Crystal Point – Spiritual Bodyguard for gemstone collections and personal display.
-  Updated: 2026-12-07T00:23:35Z
+  Updated: 2026-12-13T21:10:35Z
   Vendor: Conscious Items
   Product Type: Crystals & Stones
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0649/2523/7345/files/DSC09542-w_1.jpg?v=1788376950
   Price: $15.99 USD
+- [Ice Quartz 6 mm Bead Bracelet | Thorn & Thimble](https://thornthimble.shop/products/emotional-ice-bath-the-ice-quartz-bracelet-6mm): Polished 6 mm Ice Quartz beads shimmer with internal fractures in this stretch bracelet. A light-catching gemstone accessory for daily wear or crystal stacks.
+  Updated: 2026-12-14T23:54:06Z
+  Vendor: Conscious Items
+  Product Type: Bracelets
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0649/2523/7345/files/DSC00227-w_1.jpg?v=1788376984
+  Price: $13.99 USD
 - [7A Grade Tiger’s Eye Bracelet – Focus & Prosperity](https://thornthimble.shop/products/built-to-win-7a-grade-tiger-s-eye-bracelet): 7A Grade tiger’s eye bracelet with natural reflective movement, for crystal jewelry and intentions of focus, confidence, and prosperity.
-  Updated: 2026-12-06T23:25:56Z
+  Updated: 2026-12-14T04:47:05Z
   Vendor: Conscious Items
   Product Type: Bracelets
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0649/2523/7345/files/1D7FBBD1-1BB0-48D3-A636-33F384B6CCCD.png?v=1790980866
   Price: $17.99 USD
-- [Gold or Silver Sheen Obsidian Crystal Point | Thorn & Thimble](https://thornthimble.shop/products/the-upper-hand-gold-silver-sheen-obsidian-points): Gold or Silver Sheen Obsidian Crystal Point for gemstone collections and personal display.
-  Updated: 2026-12-07T00:23:26Z
-  Vendor: Conscious Items
-  Product Type: Crystal Decor
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0649/2523/7345/files/B2B9917E-6526-4A93-9240-4F719F3E6F9A.png?v=1790964941
-  - [Gold Sheen Obsidian](https://thornthimble.shop/products/the-upper-hand-gold-silver-sheen-obsidian-points?variant=46416956686433)
-    Availability: Available
-    Price: $15.99 USD
-  - [Silver Sheen Obsidian](https://thornthimble.shop/products/the-upper-hand-gold-silver-sheen-obsidian-points?variant=46416956719201)
-    Availability: Available
-    Price: $15.99 USD
-- [Ice Quartz Crystal Point | Thorn & Thimble](https://thornthimble.shop/products/limitless-manifestation-ice-quartz-point): Ice Quartz Crystal Point – Limitless Manifestation for gemstone collections and personal display.
-  Updated: 2026-12-07T00:23:35Z
-  Vendor: Conscious Items
-  Product Type: Crystal Decor
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0649/2523/7345/files/902D25AD-875E-4040-BCBD-F9EF23047174.png?v=1790980874
-  Price: $15.99 USD
-- [Golden Healer Quartz Bracelet – Transformation & Renewal](https://thornthimble.shop/products/the-master-reset-golden-healer-quartz-bracelet): Golden Healer quartz bracelet with natural colors and patterns, for crystal jewelry and intentions of transformation and renewal.
-  Updated: 2026-12-06T22:59:36Z
-  Vendor: Conscious Items
-  Product Type: Bracelets
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0649/2523/7345/files/E1E606EB-DC2E-4BEA-92DB-B1FC70CD857F.png?v=1790966193
-  Price: $20.99 USD
-- [Chevron Amethyst Crystal Point | Thorn & Thimble](https://thornthimble.shop/products/cycle-breaker-chevron-amethyst-point-of-transformation): Chevron Amethyst Crystal Point – Cycle Breaker for gemstone collections and personal display.
-  Updated: 2026-12-07T00:23:35Z
-  Vendor: Conscious Items
-  Product Type: Crystal Decor
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0649/2523/7345/files/8A9AF569-15A7-4FA8-91F5-AF89BB73F9CD.png?v=1790980887
-  Price: $15.99 USD
-- [Mahogany Obsidian Bracelet – Grounding & Boundaries](https://thornthimble.shop/products/the-self-sabotage-breaker-mahogany-obsidian-bracelet): Mahogany obsidian bracelet with a polished, earthy appearance, for crystal jewelry and intentions of grounding and personal boundaries.
-  Updated: 2026-12-07T00:30:38Z
-  Vendor: Conscious Items
-  Product Type: Bracelets
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0649/2523/7345/files/206F617C-6E31-46C7-BCA7-A435BBFA59B4.png?v=1791024482
-  Price: $20.99 USD
-- [Howlite, Blue Lace Agate & Rose Quartz Nighttime Bracelet](https://thornthimble.shop/products/3am-thoughts-off-deep-sleep-trio-bracelet): One howlite, blue lace agate, and rose quartz bracelet in white, blue, and blush tones, for quiet journaling and evening reflection.
-  Updated: 2026-12-07T00:15:45Z
-  Vendor: Conscious Items
-  Product Type: Bracelets
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0649/2523/7345/files/image_2_1.jpg?v=1788377265
-  Price: $20.99 USD
-- [Pink Galaxy Tiger’s Eye & Selenite Bracelet – Focus & Intention](https://thornthimble.shop/products/shape-your-future-pink-galaxy-tiger-s-eye-bracelet): Pink Galaxy tiger’s eye and selenite bracelet for celestial crystal jewelry and intentions of focus and clarity; color and finish vary.
-  Updated: 2026-12-06T22:59:27Z
-  Vendor: Conscious Items
-  Product Type: Bracelets
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0649/2523/7345/files/E86E120B-018E-49BE-B976-694208C52321.png?v=1790980895
-  Price: $20.99 USD
-- [Labradorite Reign Fringe Necklace | Thorn & Thimble](https://thornthimble.shop/products/labradorite-reign-necklace): A delicate Reign fringe necklace with gemstone and metal choices. Select labradorite or another listed stone in gold- or rhodium-plated silver.
-  Updated: 2026-12-06T22:59:25Z
-  Vendor: PARKEN JEWELRY
-  Product Type: Necklaces
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0649/2523/7345/files/0C266E7F-DEA6-4460-9667-69251C84E12F.png?v=1790871381
-  - [Labradorite / 14k Gold Plated Silver (Vermeil)](https://thornthimble.shop/products/labradorite-reign-necklace?variant=46417470160993)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0649/2523/7345/files/2B9A9181-Edited-Edited.png?v=1790871587
-    Price: $91.99 USD
-  - [Labradorite / Rhodium / Silver](https://thornthimble.shop/products/labradorite-reign-necklace?variant=46417470193761)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0649/2523/7345/files/2B9A9181-Edited-Edited.png?v=1790871587
-    Price: $91.99 USD
-  - [Pearl / 14k Gold Plated Silver (Vermeil)](https://thornthimble.shop/products/labradorite-reign-necklace?variant=46417470226529)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0649/2523/7345/files/2B9A9169-Edited.png?v=1790871536
-    Price: $121.99 USD
-  - [Pearl / Rhodium / Silver](https://thornthimble.shop/products/labradorite-reign-necklace?variant=46417470259297)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0649/2523/7345/files/2B9A9169-Edited.png?v=1790871536
-    Price: $121.99 USD
-  - [Multicolor Gemstone / 14k Gold Plated Silver (Vermeil)](https://thornthimble.shop/products/labradorite-reign-necklace?variant=46417470292065)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0649/2523/7345/files/2B9A9177_1_-Edited.png?v=1790871529
-    Price: $121.99 USD
-  - [Multicolor Gemstone / Rhodium / Silver](https://thornthimble.shop/products/labradorite-reign-necklace?variant=46417470324833)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0649/2523/7345/files/2B9A9177_1_-Edited.png?v=1790871529
-    Price: $121.99 USD
-  - [Amethyst / 14k Gold Plated Silver (Vermeil)](https://thornthimble.shop/products/labradorite-reign-necklace?variant=46417470357601)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0649/2523/7345/files/2B9A9182_2_-Edited.png?v=1790871521
-    Price: $121.99 USD
-  - [Amethyst / Rhodium / Silver](https://thornthimble.shop/products/labradorite-reign-necklace?variant=46417470390369)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0649/2523/7345/files/2B9A9182_2_-Edited.png?v=1790871521
-    Price: $121.99 USD
-  - [Black Spinel / 14k Gold Plated Silver (Vermeil)](https://thornthimble.shop/products/labradorite-reign-necklace?variant=46417470423137)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0649/2523/7345/files/2B9A9172-Edited-Edited.png?v=1790871511
-    Price: $121.99 USD
-  - [Black Spinel / Rhodium / Silver](https://thornthimble.shop/products/labradorite-reign-necklace?variant=46417470455905)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0649/2523/7345/files/2B9A9172-Edited-Edited.png?v=1790871511
-    Price: $121.99 USD
-  - [London Blue Quartz / 14k Gold Plated Silver (Vermeil)](https://thornthimble.shop/products/labradorite-reign-necklace?variant=46417470488673)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0649/2523/7345/files/2B9A9183_1_-Edited.png?v=1790871499
-    Price: $121.99 USD
-  - [London Blue Quartz / Rhodium / Silver](https://thornthimble.shop/products/labradorite-reign-necklace?variant=46417470521441)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0649/2523/7345/files/2B9A9183_1_-Edited.png?v=1790871499
-    Price: $121.99 USD
-[List Continued](https://thornthimble.shop/a/llms-agent/llms.txt?shop=9kdmmm-yb.myshopify.com&type=PRODUCTS&cursor=eyJsYXN0X2lkIjo3NjYxMzM4MTk4MTEzLCJsYXN0X3ZhbHVlIjoiNzY2MTMzODE5ODExMyJ9)
+[List Continued](https://thornthimble.shop/a/llms-agent/llms.txt?shop=9kdmmm-yb.myshopify.com&type=PRODUCTS&cursor=eyJsYXN0X2lkIjo3NjYxMjgxODA0Mzg1LCJsYXN0X3ZhbHVlIjoiNzY2MTI4MTgwNDM4NSJ9)
 
 ## Collections
 
 - [All Thorn & Thimble Products](https://thornthimble.shop/collections/full-catalog): Shop all Thorn & Thimble finds: witchy gifts, mystical décor, tarot, crystals, books, games, dice and curious oddities for magical souls.
-  Updated: 2026-12-06T23:02:39Z
-  Total Products: 1886
+  Updated: 2026-12-15T01:00:47Z
+  Total Products: 1785
 - [Garden Flags](https://thornthimble.shop/collections/flags): Shop witchy garden flags with mushrooms, skulls, celestial details and whimsical artwork. Add gothic charm to your porch, patio or garden with Thorn & Thimble.
-  Updated: 2026-12-06T09:26:23Z
+  Updated: 2026-12-09T09:26:14Z
   Total Products: 16
 - [Enchanted Frog Witches](https://thornthimble.shop/collections/frogs): Shop frog witch stickers, mugs and garden flags with mushrooms, potions and woodland charm. Discover whimsical cottagecore frog gifts at Thorn & Thimble.
-  Updated: 2026-12-06T09:26:26Z
+  Updated: 2026-12-09T09:26:17Z
   Total Products: 25
 - [Unique Mugs and Drinkware](https://thornthimble.shop/collections/mugs): Shop witchy and cottagecore mugs, enamel cups and gothic rocks glasses. Discover mushrooms, botanical designs and whimsical witches at Thorn & Thimble.
-  Updated: 2026-12-06T09:26:29Z
+  Updated: 2026-12-09T09:26:22Z
   Total Products: 45
 - [Whimsical Chicken Witches](https://thornthimble.shop/collections/chicken): Shop whimsical chicken witch mugs, vinyl stickers and tote bags. Discover cottagecore gifts featuring feathered bakers, gardeners, readers and stargazers.
-  Updated: 2026-12-06T09:26:31Z
+  Updated: 2026-12-09T09:26:24Z
   Total Products: 24
 - [Vinyl Stickers](https://thornthimble.shop/collections/stickers): Shop witchy vinyl stickers with cottagecore creatures, mushrooms, skulls and magical designs. Add personality to journals, laptops and more at Thorn & Thimble.
-  Updated: 2026-12-06T09:26:35Z
+  Updated: 2026-12-09T09:26:27Z
   Total Products: 74
 - [Eco-Friendly Tote Bags](https://thornthimble.shop/collections/eco-totes): Shop reusable witchy and cottagecore tote bags with mushrooms, botanical art, celestial moths and animal witches for books, groceries and everyday outings.
-  Updated: 2026-12-06T09:26:38Z
+  Updated: 2026-12-09T09:26:29Z
   Total Products: 42
 - [Adorable Mouse Witches](https://thornthimble.shop/collections/mouse-witches): Shop mouse witch stickers, mugs and garden flags filled with potions, mushrooms and cozy magic. Discover whimsical cottagecore gifts at Thorn & Thimble.
-  Updated: 2026-12-06T09:26:40Z
+  Updated: 2026-12-09T09:26:32Z
   Total Products: 23
 - [Spiritual Bracelets](https://thornthimble.shop/collections/bracelets): Shop crystal and gemstone bracelets featuring tiger’s eye, amethyst, quartz and more. Explore beaded styles and bracelet sets for meaningful everyday wear.
-  Updated: 2026-12-06T23:02:40Z
+  Updated: 2026-12-14T23:45:43Z
   Total Products: 106
 - [Labradorite Jewelry](https://thornthimble.shop/collections/labradorite): Shop labradorite necklaces, earrings and bracelets from Parken Jewelry. Explore halo pendants, drop earrings and layering sets with luminous gemstone color.
-  Updated: 2026-12-06T22:59:26Z
+  Updated: 2026-12-15T00:22:59Z
   Total Products: 28
 - [Sweet Little Spiders Collection](https://thornthimble.shop/collections/sweet-little-spiders): Shop cute spider vinyl stickers and sticker sheets in bright and pastel colors. Add a little spooky charm to journals, laptops and notebooks.
-  Updated: 2026-12-06T09:26:49Z
+  Updated: 2026-12-09T09:26:39Z
   Total Products: 10
 - [Handpicked Treasures](https://thornthimble.shop/collections/spotlight): Explore handpicked witchy gifts, mystical décor, gemstone jewelry and tabletop gaming finds. Discover a rotating selection of Thorn & Thimble favorites.
   Updated: 2026-12-06T23:01:00Z
@@ -2579,37 +2633,37 @@
   Updated: 2026-10-06T12:01:44Z
   Total Products: 0
 - [Fantasy & Cryptid Plush Toys](https://thornthimble.shop/collections/toys-plushies): Shop fantasy plush toys, cryptid plushies and geeky stuffed creatures for cuddling, collecting and unusual gifts. Discover soft oddities at Thorn & Thimble.
-  Updated: 2026-12-06T22:58:21Z
+  Updated: 2026-12-14T16:39:31Z
   Total Products: 213
 - [Cthulhu Collection](https://thornthimble.shop/collections/cthulhu): Shop Cthulhu games, RPG books, dice and accessories. Explore Call of Cthulhu, Death May Die and Lovecraftian gifts for cosmic horror fans and gamers.
-  Updated: 2026-12-06T22:57:39Z
+  Updated: 2026-12-14T16:33:34Z
   Total Products: 92
 - [Refillable Oil Candles](https://thornthimble.shop/collections/oil-candles): Shop scented refillable oil candles inspired by deities, zodiac signs and the elements. Explore individual candles and ritual gift sets at Thorn & Thimble.
-  Updated: 2026-12-06T22:48:32Z
+  Updated: 2026-12-14T15:17:55Z
   Total Products: 53
 - [Spiritual Crystals](https://thornthimble.shop/collections/crystals): Shop crystals and gemstones for altars, collecting, meditation and mystical décor. Discover colorful stones and meaningful crystal gifts at Thorn & Thimble.
-  Updated: 2026-12-06T23:02:31Z
+  Updated: 2026-12-14T16:40:06Z
   Total Products: 40
 - [Magical Fantasy Wands](https://thornthimble.shop/collections/magical_fantasy_wands): Shop decorative fantasy magic wands with Green Man, raven, serpent and celestial designs for cosplay, display and unusual gifts at Thorn & Thimble.
-  Updated: 2026-12-06T22:58:06Z
+  Updated: 2026-12-14T16:37:48Z
   Total Products: 24
 - [Affordable Gifts Under $20](https://thornthimble.shop/collections/under-20): Find witchy gifts under $20, from crystals and gemstone bracelets to stickers, books and RPG dice. Discover affordable little treasures at Thorn & Thimble.
-  Updated: 2026-12-06T23:03:20Z
-  Total Products: 960
+  Updated: 2026-12-15T00:53:14Z
+  Total Products: 963
 - [Unique Gifts $20 - $50](https://thornthimble.shop/collections/gifts-20-50): Explore witchy gifts from $20 to under $50, including candles, spell kits, crystal lamps, games and décor. Find thoughtful gifts for magical souls.
-  Updated: 2026-12-06T23:03:20Z
-  Total Products: 1198
+  Updated: 2026-12-15T00:53:00Z
+  Total Products: 1201
 - [Discover Gifts $50 - $100](https://thornthimble.shop/collections/gifts-50-under-100): Discover witchy gifts from $50 to under $100, including gemstone jewelry, premium dice, statues and ritual finds for collectors, gamers and magical souls.
-  Updated: 2026-12-06T23:02:24Z
-  Total Products: 572
+  Updated: 2026-12-14T16:39:39Z
+  Total Products: 571
 - [Luxury Gifts Over $100](https://thornthimble.shop/collections/gifts-100): Explore witchy gifts $100 and up, including statement gemstone carvings, statues, jewelry and tabletop collectibles for memorable celebrations.
-  Updated: 2026-12-06T22:59:41Z
+  Updated: 2026-12-15T01:00:04Z
   Total Products: 137
 - [Esoteric and Occult Books](https://thornthimble.shop/collections/esoteric-occult-books): Explore witchcraft, occult and spiritual books on tarot, astrology, crystals, mythology and more. Browse reading for curious minds and personal practice.
   Updated: 2026-10-06T03:38:48Z
   Total Products: 0
 - [Decorative Statues](https://thornthimble.shop/collections/statues): Shop goddess and pagan altar statues, mythological figures and gothic décor. Discover Hecate, Lilith, Nyx, Gaia and more from Dellamorte & Co.
-  Updated: 2026-12-06T22:45:19Z
+  Updated: 2026-12-14T16:38:33Z
   Total Products: 63
 - [Spell Ingredients](https://thornthimble.shop/collections/oddities-curiosities): Explore spell ingredients, ritual inks, bones, animal oddities and magical notions. Browse curious supplies for spellwork, crafting and personal rituals.
   Updated: 2026-10-21T13:31:17Z
@@ -2618,13 +2672,13 @@
   Updated: 2026-10-08T21:24:47Z
   Total Products: 0
 - [Incense](https://thornthimble.shop/collections/incense-smudge): Shop ritual incense, fragrant resins and incense burners for altars and everyday atmosphere. Explore herbal, floral and earthy scents at Thorn & Thimble.
-  Updated: 2026-12-06T22:55:58Z
+  Updated: 2026-12-14T16:57:20Z
   Total Products: 71
 - [Ritual Brooms](https://thornthimble.shop/collections/ritual-brooms-collection): Shop witch brooms, ritual besoms and cinnamon altar brooms for symbolic cleansing, seasonal rituals and witchy décor. Explore Thorn & Thimble.
-  Updated: 2026-12-06T22:39:09Z
+  Updated: 2026-12-14T16:38:59Z
   Total Products: 37
 - [Curated Bundles](https://thornthimble.shop/collections/curated-bundles): Shop curated gift bundles and witchy gift sets with complementary finds for rituals, hobbies and themed gifting. Explore magical pairings at Thorn & Thimble.
-  Updated: 2026-12-06T22:44:27Z
+  Updated: 2026-12-15T01:00:04Z
   Total Products: 24
 - [Altars](https://thornthimble.shop/collections/altars): Explore altar tables, cloths, chests, bells, athames and ritual brooms. Browse supplies for witchcraft, devotional spaces and personal rituals.
   Updated: 2026-10-12T21:08:34Z
@@ -2633,13 +2687,13 @@
   Updated: 2026-10-06T12:00:22Z
   Total Products: 0
 - [Cauldrons & Mortar & Pestles](https://thornthimble.shop/collections/cauldrons-mortar-pestles): Shop witchcraft cauldrons and mortar and pestle sets for preparing herbs, spell ingredients and altar displays. Find ritual tools at Thorn & Thimble.
-  Updated: 2026-12-06T22:32:58Z
+  Updated: 2026-12-14T16:40:07Z
   Total Products: 8
 - [Lamps](https://thornthimble.shop/collections/lamps): Shop crystal lamps featuring selenite, amethyst, quartz and more. Discover tower, halo, heart and gemstone tree designs for atmospheric lighting and décor.
-  Updated: 2026-12-06T23:02:05Z
+  Updated: 2026-12-14T15:43:21Z
   Total Products: 25
 - [Altar Chests & Boxes](https://thornthimble.shop/collections/altar-chests-boxes): Shop altar boxes and chests for storing crystals, herbs, tarot cards and ritual tools. Organize your sacred space with magical finds from Thorn & Thimble.
-  Updated: 2026-12-06T22:32:45Z
+  Updated: 2026-12-14T15:43:19Z
   Total Products: 11
 - [Altar Tables](https://thornthimble.shop/collections/altar-table): Shop small altar tables with pentagram and triple moon designs for crystals, ritual tools and sacred displays. Create your altar space with Thorn & Thimble.
   Updated: 2026-12-06T22:33:00Z
@@ -2648,10 +2702,10 @@
   Updated: 2026-12-06T22:33:09Z
   Total Products: 6
 - [Bells](https://thornthimble.shop/collections/bells): Shop altar bells and brass ritual bells with triple moon, triquetra and Om designs. Bring sound to your witchcraft practice and sacred space at Thorn & Thimble.
-  Updated: 2026-12-06T22:38:16Z
+  Updated: 2026-12-14T16:39:29Z
   Total Products: 6
 - [Smudge & Cleansing](https://thornthimble.shop/collections/smudge-cleansing): Shop smudge sticks and herbal smoke cleansing bundles for ritual, meditation and aromatic atmosphere. Find your next ritual companion at Thorn & Thimble.
-  Updated: 2026-12-06T22:40:18Z
+  Updated: 2026-12-14T15:43:32Z
   Total Products: 19
 - [Smoke & Scent](https://thornthimble.shop/collections/smoke-scent): Explore incense, resins and smoke cleansing supplies for ritual, meditation and fragrance. Browse smudge bundles and burners for your sacred space.
   Updated: 2026-10-12T21:08:38Z
@@ -2669,10 +2723,10 @@
   Updated: 2026-10-12T21:08:41Z
   Total Products: 0
 - [Tarot & Oracle](https://thornthimble.shop/collections/tarot-decks): Shop tarot cards and oracle decks for readings, reflection and collecting. Discover witchy, fantasy and illustrated divination decks at Thorn & Thimble.
-  Updated: 2026-12-06T22:58:02Z
+  Updated: 2026-12-14T16:32:39Z
   Total Products: 111
 - [Pendulums](https://thornthimble.shop/collections/pendulums): Shop crystal and brass pendulums for dowsing, divination and intuitive practice. Explore gemstone styles, chakra pendulums and more at Thorn & Thimble.
-  Updated: 2026-12-06T23:02:32Z
+  Updated: 2026-12-14T16:40:15Z
   Total Products: 51
 - [Crystal Balls](https://thornthimble.shop/collections/crystal-balls): Shop crystal balls and gemstone spheres in quartz, amethyst, labradorite and more for scrying, meditation, altar displays and collecting at Thorn & Thimble.
   Updated: 2026-12-06T22:36:11Z
@@ -2684,10 +2738,10 @@
   Updated: 2026-10-12T21:08:46Z
   Total Products: 0
 - [Spell Jar](https://thornthimble.shop/collections/spell-jar): Explore spell jars and jar spell kits centered on protection, love, prosperity and seasonal rituals. Discover small jars, larger designs and themed sets.
-  Updated: 2026-12-06T22:44:26Z
+  Updated: 2026-12-14T23:26:36Z
   Total Products: 36
 - [Spell Kits](https://thornthimble.shop/collections/spell-kits): Gather the pieces without hunting them down one by one. Explore spell kits that bring together coordinated ritual supplies for specific intentions, practices, and magical workings.
-  Updated: 2026-12-06T22:42:02Z
+  Updated: 2026-12-14T16:38:40Z
   Total Products: 59
 - [Housewares & Mystical Décor](https://thornthimble.shop/collections/housewares): Explore witchy and cottagecore home décor, mugs, blankets, pillows, lamps and statues. Browse mystical housewares and gifts with unusual character.
   Updated: 2026-10-12T21:08:47Z
@@ -2699,116 +2753,116 @@
   Updated: 2026-10-12T21:08:49Z
   Total Products: 0
 - [Budget Dice](https://thornthimble.shop/collections/budget-dice): Shop affordable D&D dice sets and colorful polyhedral RPG dice for tabletop adventures. Build your dice hoard for less at Thorn & Thimble.
-  Updated: 2026-12-06T22:35:09Z
+  Updated: 2026-12-14T16:40:04Z
   Total Products: 70
 - [Premium Dice](https://thornthimble.shop/collections/premium-dice): Shop premium polyhedral D&D dice sets in gemstone, glass, metal and liquid-core styles. Discover collectible RPG dice for your next tabletop adventure.
-  Updated: 2026-12-06T22:50:49Z
+  Updated: 2026-12-14T16:37:16Z
   Total Products: 116
 - [Dice Accessories](https://thornthimble.shop/collections/dice-accessories): Shop dice bags, rolling trays, dice towers and storage cases for D&D and tabletop RPGs. Keep your polyhedral dice organized at Thorn & Thimble.
-  Updated: 2026-12-06T22:52:23Z
+  Updated: 2026-12-14T16:37:13Z
   Total Products: 20
 - [Catan](https://thornthimble.shop/collections/catan): Shop Catan board games, expansions, 5–6 player extensions, accessories and organizers. Explore strategy games and Catan favorites at Thorn & Thimble.
-  Updated: 2026-12-06T22:54:37Z
+  Updated: 2026-12-14T16:34:42Z
   Total Products: 79
 - [Fluxx](https://thornthimble.shop/collections/fluxx): Shop Fluxx card games, themed editions and expansions, from Pirate Fluxx to Marvel Fluxx and more. Find ever-changing game night fun at Thorn & Thimble.
-  Updated: 2026-12-06T22:55:34Z
+  Updated: 2026-12-14T16:33:55Z
   Total Products: 36
 - [Munchkin](https://thornthimble.shop/collections/munchkins): Shop Munchkin card games, expansions and themed editions, including Munchkin Warhammer, Scooby-Doo and more. Find tabletop game night favorites at Thorn & Thimble.
-  Updated: 2026-12-06T22:56:11Z
+  Updated: 2026-12-14T16:35:49Z
   Total Products: 79
 - [Miscellaneous Games](https://thornthimble.shop/collections/miscellaneous-games): Shop board games, card games, party games and strategy games for your next game night. Find unusual tabletop games and gamer gifts at Thorn & Thimble.
-  Updated: 2026-12-06T22:58:21Z
+  Updated: 2026-12-14T16:39:25Z
   Total Products: 636
 - [Ritual Inks](https://thornthimble.shop/collections/ritual-inks): Shop ritual inks for spell writing, petitions and sigils, including Dragon's Blood, Dove's Blood, Bat's Blood and black ink at Thorn & Thimble.
   Updated: 2026-10-21T03:24:44Z
   Total Products: 5
 - [Bones & Animal Oddities](https://thornthimble.shop/collections/bones-animal-curios): Shop animal bones, natural curiosities and oddities for witchcraft, altar displays, crafting and curiosity cabinets. Explore Thorn & Thimble.
-  Updated: 2026-12-06T22:45:52Z
+  Updated: 2026-12-15T00:53:10Z
   Total Products: 43
 - [Curios & Notions](https://thornthimble.shop/collections/curios-notions): Shop witchcraft supplies, bottles, pins and ritual notions for spellwork, crafting and altar practice. Explore the witch’s cabinet at Thorn & Thimble.
-  Updated: 2026-12-06T22:45:27Z
+  Updated: 2026-12-15T00:53:14Z
   Total Products: 27
 - [Witchcraft Books](https://thornthimble.shop/collections/witchcraft-books): Shop witchcraft books on spells, Wicca, green witchcraft and folk magic. Explore practical guides, magical traditions and witchcraft history.
-  Updated: 2026-12-06T09:48:49Z
-  Total Products: 63
+  Updated: 2026-12-14T17:38:29Z
+  Total Products: 66
 - [Celtic Spirituality Books](https://thornthimble.shop/collections/celtic-books): Explore Celtic spirituality books on wisdom, mythology, sacred traditions and connection to nature. Discover thoughtful spiritual reading at Thorn & Thimble.
-  Updated: 2026-12-06T09:48:49Z
-  Total Products: 39
+  Updated: 2026-12-14T17:38:28Z
+  Total Products: 41
 - [Ancient Mysteries Books](https://thornthimble.shop/collections/ancient-mysteries-books): Explore ancient mysteries and esoteric books, including The Kybalion and The Books of Enoch. Browse spiritual texts, alternative ideas and hidden knowledge.
   Updated: 2026-11-03T09:29:17Z
   Total Products: 9
 - [Crystals Books](https://thornthimble.shop/collections/crystals-books): Explore crystal books and gemstone guides covering identification, symbolism and spiritual uses. Discover reference books for beginners and crystal lovers.
-  Updated: 2026-12-06T09:29:07Z
+  Updated: 2026-12-14T16:39:33Z
   Total Products: 4
 - [Divination Books](https://thornthimble.shop/collections/divination-books): Shop tarot and divination books on card meanings, spreads, symbolism and intuitive reading. Explore beginner guides and deeper studies for your practice.
-  Updated: 2026-12-06T09:29:09Z
+  Updated: 2026-12-14T20:19:21Z
   Total Products: 61
 - [Astrology Books](https://thornthimble.shop/collections/astrology-books): Explore astrology books on birth charts, zodiac signs, planetary aspects and transits. Discover beginner guides, reference works and traditional techniques.
-  Updated: 2026-12-06T09:29:10Z
-  Total Products: 15
+  Updated: 2026-12-14T17:38:28Z
+  Total Products: 16
 - [Angels & Spirit Guide Books](https://thornthimble.shop/collections/angels-books): Explore books on angels, spirit guides, spiritual connection and unseen helpers. Discover folklore, reference works and perspectives on personal guidance.
-  Updated: 2026-12-06T09:29:11Z
+  Updated: 2026-12-14T17:38:12Z
   Total Products: 9
 - [Magick Studies Books](https://thornthimble.shop/collections/magick-studies-books): Explore magick books on ritual, spellwork, chaos magic and magical theory. Discover practical guides and esoteric studies for a deeper reading practice.
-  Updated: 2026-12-06T09:48:49Z
-  Total Products: 75
+  Updated: 2026-12-14T20:19:21Z
+  Total Products: 78
 - [Occultism Books](https://thornthimble.shop/collections/occultism-books): Explore occult books on esoteric philosophy, sacred symbolism, grimoires and ritual traditions. Discover historical studies and practical perspectives.
-  Updated: 2026-12-06T09:29:14Z
+  Updated: 2026-12-14T16:39:34Z
   Total Products: 34
 - [Mysticism Books](https://thornthimble.shop/collections/mysticism-books): Explore mysticism books on spiritual philosophy, consciousness, mystical experience and inner transformation. Find your next read at Thorn & Thimble.
-  Updated: 2026-12-06T09:29:15Z
+  Updated: 2026-12-14T17:38:09Z
   Total Products: 19
 - [Dreams Books](https://thornthimble.shop/collections/dreams-books): Explore dream interpretation books on symbolism, dreamwork and the inner world. Discover psychological and spiritual perspectives for reflective reading.
-  Updated: 2026-12-06T09:29:17Z
+  Updated: 2026-12-14T16:38:21Z
   Total Products: 4
 - [Healing Books](https://thornthimble.shop/collections/healing-books): Explore spiritual healing and self-care books on mindfulness, grief, energy practices and personal wellbeing. Discover reflective reading across traditions.
-  Updated: 2026-12-06T09:29:18Z
+  Updated: 2026-12-14T17:38:14Z
   Total Products: 56
 - [Gaia & Earth Energies Books](https://thornthimble.shop/collections/gaia-books): Explore Earth spirituality and nature magic books on plant lore, natural symbolism and connection to the land. Discover reading inspired by Gaia and nature.
-  Updated: 2026-12-06T09:29:20Z
+  Updated: 2026-12-14T17:38:17Z
   Total Products: 7
 - [Goddess Worship Books](https://thornthimble.shop/collections/goddess-worship-books): Explore goddess worship books on mythology, devotion, sacred feminine traditions and pagan practice. Discover spiritual perspectives across cultures.
-  Updated: 2026-12-03T09:32:28Z
+  Updated: 2026-12-14T17:37:57Z
   Total Products: 7
 - [Candle Spells](https://thornthimble.shop/collections/candle-spells): Shop candle spells and ritual spell candles for protection, love, prosperity and cleansing intentions. Bring candle magic to your altar with Thorn & Thimble.
-  Updated: 2026-12-06T22:44:24Z
+  Updated: 2026-12-14T15:43:38Z
   Total Products: 105
 - [Sacred Oils, Washes & Waters](https://thornthimble.shop/collections/oils-washes-waters): Shop ritual oils, spiritual washes and waters, including Florida Water, for anointing, cleansing rituals and spellwork. Explore Thorn & Thimble.
-  Updated: 2026-12-06T22:44:22Z
+  Updated: 2026-12-14T16:38:34Z
   Total Products: 129
 - [Athames & Bolines](https://thornthimble.shop/collections/athames-bolines): Shop jade athames with owl, tiger and dragon designs for ritual symbolism, ceremonial practice and altar displays. Discover witchcraft tools at Thorn & Thimble.
-  Updated: 2026-12-06T22:33:12Z
+  Updated: 2026-12-14T15:43:18Z
   Total Products: 3
 - [Mystery & Blind Boxes](https://thornthimble.shop/collections/mystery-blind-boxes): Shop witchy mystery boxes, crystal carving blind boxes and crystal-and-oddities mystery bags. Discover surprise gifts for curious souls at Thorn & Thimble.
-  Updated: 2026-12-06T22:41:35Z
+  Updated: 2026-12-14T16:39:26Z
   Total Products: 7
 - [Mojo Bags](https://thornthimble.shop/collections/mojo-bag-spells): Shop mojo bag kits and ritual spell bags centered on luck, prosperity, peace and creativity. Explore intention-focused spiritual supplies at Thorn & Thimble.
   Updated: 2026-12-06T22:29:43Z
   Total Products: 49
 - [Gemstone Carvings](https://thornthimble.shop/collections/gemstone-carvings): Shop gemstone and crystal carvings featuring Anubis, Bastet, lucky cats, ankhs and more. Discover carved stone gifts and altar décor at Thorn & Thimble.
-  Updated: 2026-12-06T23:01:15Z
+  Updated: 2026-12-14T15:43:34Z
   Total Products: 29
 - [Leather Journals](https://thornthimble.shop/collections/leather-journals): Shop leather journals for writing, dream records and your Book of Shadows. Discover dragon, moon, pentagram and Tree of Life designs at Thorn & Thimble.
-  Updated: 2026-12-06T22:32:17Z
+  Updated: 2026-12-14T17:48:16Z
   Total Products: 15
 - [Salts, Dirts & Ashes](https://thornthimble.shop/collections/salts-dirts-ashes): Shop ritual salts, graveyard dirt, ashes and curio vials for spellwork, altar use and folk magic. Stock your witch’s cabinet at Thorn & Thimble.
-  Updated: 2026-12-06T22:45:28Z
+  Updated: 2026-12-15T00:52:40Z
   Total Products: 9
 - [Dried Herbs & Flowers](https://thornthimble.shop/collections/dried-herbs-flowers): Shop dried herbs and flowers for witchcraft, spellwork, ritual and botanical crafts. Stock your witch’s cabinet with magical botanicals at Thorn & Thimble.
-  Updated: 2026-12-06T22:44:27Z
+  Updated: 2026-12-14T16:38:33Z
   Total Products: 35
 - [Futhark Rune Sets](https://thornthimble.shop/collections/futhark-rune-sets): Shop Futhark rune sets in amethyst, rose quartz, tiger’s eye and more for rune casting, divination and collecting. Discover gemstone runes at Thorn & Thimble.
   Updated: 2026-12-06T22:37:19Z
   Total Products: 10
 - [Resins](https://thornthimble.shop/collections/resins): Shop incense resins including frankincense, myrrh, white copal, benzoin and dragon’s blood for ritual, meditation and aromatic atmosphere at Thorn & Thimble.
-  Updated: 2026-12-03T09:33:06Z
+  Updated: 2026-12-14T15:43:44Z
   Total Products: 5
 - [Dungeons & Dragons](https://thornthimble.shop/collections/dungeons-dragons): Explore Dungeons & Dragons board games and expansions for fantasy adventures. Discover tabletop gaming finds and gifts for D&D fans at Thorn & Thimble.
   Updated: 2026-12-06T22:58:11Z
   Total Products: 1
 - [Recommended products (Seguno)](https://thornthimble.shop/collections/recommended-products-seguno): This collection was generated by the Seguno app for use in email marketing and is not available on any sales channels. By default, it is configured to show your best- products that are in stock and not free.
-  Updated: 2026-12-06T23:02:40Z
-  Total Products: 1814
+  Updated: 2026-12-15T00:53:45Z
+  Total Products: 1786
 
 ## Blogs
 
@@ -2968,6 +3022,18 @@
     Updated: 2026-12-07T00:08:51Z
     Author: — Loretta, Human Dark Overlord
     Tags: discovering herbal magic, herbal spells, herbs, historical herbal practices, magic, spell ingredients, witchcraft, witchy gifts
+  - [Creating and Personalizing Witchcraft Ritual Tools](https://thornthimble.shop/blogs/news/creating-and-personalizing-witchcraft-ritual-tools): Creating and Personalizing Witchcraft Ritual Tools
+    Updated: 2026-12-09T00:09:23Z
+    Author: — Loretta, Human Dark Overlord
+    Tags: creating witchcraft tools, personalized ritual supplies, rituals, spell ingredients, spells, witch tools, witchcraft, witchy gifts
+  - [Compelling Reasons to Start an RPG Dice Game Club](https://thornthimble.shop/blogs/news/compelling-reasons-to-start-an-rpg-dice-game-club): Compelling Reasons to Start an RPG Dice Game Club
+    Updated: 2026-12-12T00:01:53Z
+    Author: — Loretta, Human Dark Overlord
+    Tags: benefits of rpg gaming, dice, dice games, games, join a gaming club, role-playing game club, rpg, tabletop rpg
+  - [Elemental Magic: Understanding and Using the Four Elements in Your Practice](https://thornthimble.shop/blogs/news/elemental-magic-understanding-and-using-the-four-elements-in-your-practice): Elemental Magic: Understanding and Using the Four Elements in Your Practice
+    Updated: 2026-12-14T14:51:30Z
+    Author: — Loretta, Human Dark Overlord
+    Tags: elemental magic, elements, spell ingredients, spells, understanding elemental practices, using the four elements, witchcraft, witchy gifts
 
 ## Store Pages
 
@@ -2979,7 +3045,7 @@
 ## Policies
 
 - [Privacy Policy](https://thornthimble.shop/policies/privacy-policy)
-  Updated: 2026-10-31T01:24:43Z
+  Updated: 2026-12-09T16:29:30Z
 - [Shipping Policy](https://thornthimble.shop/policies/shipping-policy)
   Updated: 2026-09-23T19:27:23Z
 - [Refund Policy](https://thornthimble.shop/policies/refund-policy)
