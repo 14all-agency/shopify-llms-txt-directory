@@ -6,7 +6,7 @@
 - Timezone: America/New_York
 - Created At: 2019-01-08T19:10:02Z
 - Contact Email: nt_wholesale@verizon.net
-- Updated At: 2026-12-08T01:04:44.738Z
+- Updated At: 2026-12-15T01:05:15.472Z
 
 # NT Souvenirs & Gifts — Washington, DC Souvenir Store
 
@@ -214,7 +214,7 @@ Customers can shop online or visit our physical store in Washington, DC. We welc
     Image: https://cdn.shopify.com/s/files/1/0186/2824/7616/products/CR25-64.png?v=1556042421
     Price: $18.00 USD
 - [Lincoln Memorial Crystal Cube Paperweight 3 1/8" X 2 X 1 7/8](https://ntsouvenirs.com/products/lincoln-memorial-crystal-cube-paperweight): Lincoln Memorial Crystal Cube Paperweight 3 1/8" X 2 X 1 7/8
-  Updated: 2026-11-29T14:52:46Z
+  Updated: 2026-12-13T22:06:28Z
   Vendor: NT Souvenirs & Gifts
   Product Type: Crystal
   Availability: Available
@@ -263,7 +263,7 @@ Customers can shop online or visit our physical store in Washington, DC. We welc
   Image: https://cdn.shopify.com/s/files/1/0186/2824/7616/files/28-56.jpg?v=1705007236
   Price: $2.00 USD
 - [Plastic Keychain Washington DC Monuments App in iPad, 3.5"](https://ntsouvenirs.com/products/washington-dc-monuments-app-in-ipad-plastic-keychain): Washington DC Monuments App in iPad Plastic Keychain
-  Updated: 2026-12-01T04:44:16Z
+  Updated: 2026-12-14T02:52:42Z
   Vendor: NT Souvenirs & Gifts
   Product Type: Plastic Keychain
   Availability: Available
@@ -284,14 +284,14 @@ Customers can shop online or visit our physical store in Washington, DC. We welc
   Image: https://cdn.shopify.com/s/files/1/0186/2824/7616/products/CR25-102.png?v=1556126444
   Price: $15.00 USD
 - [The National WWII Memorial Lapel Pin 3/4" X 1 1/8"](https://ntsouvenirs.com/products/the-national-wwii-memorial-lapel-pin): The National WWII Memorial Lapel Pin
-  Updated: 2026-11-29T14:52:47Z
+  Updated: 2026-12-13T22:06:29Z
   Vendor: NT Souvenirs & Gifts
   Product Type: Lapel Pins
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0186/2824/7616/products/IMG_8706.png?v=1556135916
   Price: $4.00 USD
 - [Breast Cancer Awareness Ribbon Stars & Strips Lapel Pin 1 1/4" X 1/2"](https://ntsouvenirs.com/products/breast-cancer-awareness-ribbon-stars-strips-lapel-pin): Breast Cancer Awareness Ribbon Stars & Strips Lapel Pin 1 1/4" X 1/2"
-  Updated: 2026-11-29T16:15:51Z
+  Updated: 2026-12-13T22:06:30Z
   Vendor: NT Souvenirs & Gifts
   Product Type: Lapel Pins
   Availability: Available
@@ -333,14 +333,14 @@ Customers can shop online or visit our physical store in Washington, DC. We welc
   Image: https://cdn.shopify.com/s/files/1/0186/2824/7616/products/C20019.jpg?v=1556204358
   Price: $4.00 USD
 - [I Heart DC Mini Frog Plush Toy](https://ntsouvenirs.com/products/i-heart-dc-mini-frog-plush-toy): I Heart DC Mini Frog Plush Toy
-  Updated: 2026-11-29T14:52:46Z
+  Updated: 2026-12-13T22:06:30Z
   Vendor: NT Souvenirs & Gifts
   Product Type: Mini Plush Toy
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0186/2824/7616/products/Mini_Frog.png?v=1556206674
   Price: $4.00 USD
 - [Ceramic Magnet Jefferson Memorial & Cherry Blossom Fan Shape, 3.5"X2.125"](https://ntsouvenirs.com/products/jefferson-memorial-on-a-fan-ceramic-magnet): Jefferson Memorial & Cherry Blossom Fan Shape Ceramic Magnet, 3.5"X2.125"
-  Updated: 2026-11-29T16:15:50Z
+  Updated: 2026-12-13T22:06:32Z
   Vendor: NT Souvenirs & Gifts
   Product Type: Ceramic Magnet
   Availability: Available
@@ -409,7 +409,7 @@ Customers can shop online or visit our physical store in Washington, DC. We welc
   Image: https://cdn.shopify.com/s/files/1/0186/2824/7616/products/CM38-9.png?v=1556284962
   Price: $5.00 USD
 - [Ceramic Magnet Eagle, Flag, US Capitol & Cherry Blossom, 2.75"X3.5"](https://ntsouvenirs.com/products/eagle-flag-and-us-capitol-ceramic-magnet): Eagle, Flag, US Capitol & Cherry Blossom Ceramic Magnet, 2.75"X3.5"
-  Updated: 2026-11-29T16:15:49Z
+  Updated: 2026-12-13T22:06:31Z
   Vendor: NT Souvenirs & Gifts
   Product Type: Ceramic Magnet
   Availability: Available
@@ -434,7 +434,7 @@ Customers can shop online or visit our physical store in Washington, DC. We welc
     Image: https://cdn.shopify.com/s/files/1/0186/2824/7616/products/FM1026.png?v=1556312032
     Price: $4.00 USD
 - [US Capitol & Stars Rectangle Crystal Paperweight, Clear, Pink, Blue 2.375" X 3.125" X 1.5"](https://ntsouvenirs.com/products/us-capitol-stars-rectangle-crystal-paperweight-clear-pink-blue): US Capitol & Stars Rectangle Crystal Paperweight, Clear, Pink, Blue
-  Updated: 2026-11-29T14:52:47Z
+  Updated: 2026-12-13T22:06:32Z
   Vendor: NT Souvenirs & Gifts
   Product Type: Crystal
   Availability: Available
@@ -452,7 +452,7 @@ Customers can shop online or visit our physical store in Washington, DC. We welc
     Image: https://cdn.shopify.com/s/files/1/0186/2824/7616/products/Untitled-1_ef4ccb79-2f43-4460-86b2-3593d6960c24.png?v=1557251073
     Price: $10.00 USD
 - [DC Panorama Rectangle Crystal Paperweight, Pink, Blue 2.375" X 3.125" X 1.5"](https://ntsouvenirs.com/products/dc-3-buildings-panorama-rectangle-crystal-paperweight-pink-blue): DC Panorama Rectangle Crystal Paperweight, Pink, Blue
-  Updated: 2026-11-29T16:15:46Z
+  Updated: 2026-12-13T22:06:32Z
   Vendor: NT Souvenirs & Gifts
   Product Type: Crystal
   Availability: Available
@@ -466,14 +466,14 @@ Customers can shop online or visit our physical store in Washington, DC. We welc
     Image: https://cdn.shopify.com/s/files/1/0186/2824/7616/products/CR25-94.png?v=1557251230
     Price: $10.00 USD
 - [Washington Monument & US Capitol Polyhedral Lucite Crystal Paperweight 2"](https://ntsouvenirs.com/products/washington-dc-panorama-lucite-crystal-paperweight): Washington Monument & US Capitol Polyhedral Lucite Crystal Paperweight 2"
-  Updated: 2026-11-29T14:52:48Z
+  Updated: 2026-12-13T22:06:32Z
   Vendor: NT Souvenirs & Gifts
   Product Type: Crystal
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0186/2824/7616/products/PW25-27.png?v=1557331179
   Price: $8.00 USD
 - [7 Monuments Polyhedral Crystal Paperweight 4.75" x 2"](https://ntsouvenirs.com/products/7-monuments-polyhedral-crystal-paperweight): 7 Monuments Polyhedral Crystal Paperweight 4.75" x 2"
-  Updated: 2026-11-29T16:15:46Z
+  Updated: 2026-12-12T22:26:27Z
   Vendor: NT Souvenirs & Gifts
   Product Type: Paperweight
   Availability: Available
@@ -487,7 +487,7 @@ Customers can shop online or visit our physical store in Washington, DC. We welc
   Image: https://cdn.shopify.com/s/files/1/0186/2824/7616/files/Screenshot2026-10-12113540_20fe33ef-905c-4fa4-b5f1-1a3016f78860.png?v=1791819564
   Price: $14.00 USD
 - [USA Red White Blue Pullover Hoodie Sweatshirt,  and Youth](https://ntsouvenirs.com/products/usa-red-white-blue-pullover-hoodie-sweatshirt): Red and White Stripes Printed White Stars on Blue Background Embroidered USA, flag, and Washington DC
-  Updated: 2026-11-29T14:52:48Z
+  Updated: 2026-12-14T02:52:42Z
   Vendor: NT Souvenirs & Gifts
   Product Type: SWEATSHIRT
   Availability: Available
@@ -520,7 +520,7 @@ Customers can shop online or visit our physical store in Washington, DC. We welc
     Availability: Available
     Price: $22.00 USD
 - [Crewneck Sweatshirt Presidential Seal Navy Blue,  and Youth](https://ntsouvenirs.com/products/presidential-seal-navy-blue-crewneck-sweatshirt): Embroidered Presidential Seal Fleece Lined Crewneck Sweatshirt 50% Cotton 50% Polyester Available in both Ault and Youth Sizes
-  Updated: 2026-11-29T16:15:44Z
+  Updated: 2026-12-12T22:26:28Z
   Vendor: NT Souvenirs & Gifts
   Product Type: SWEATSHIRT
   Availability: Available
@@ -553,7 +553,7 @@ Customers can shop online or visit our physical store in Washington, DC. We welc
     Availability: Available
     Price: $22.00 USD
 - [Black & Gold Washington DC Landmark Keychain](https://ntsouvenirs.com/products/washington-dc-3-charm-black-gold-metal-keychain-3-25): Mixed metallic finishes give this Washington DC keychain a distinctive two-tone look. A round Presidential Seal medallion anchors the design, while three hanging landmark charms highlight the Washington Monument, Lincoln Memorial, and White House in raised gold-tone detail over a black-metal background. Each charm moves independently, adding dimension and visual interest whenever the keychain is carried. The polished gold-tone key ring ties the design together and makes it easy to attach to keys, backpacks, purses, or travel bags. A stylish souvenir with a more detailed, collectible feel.
-  Updated: 2026-11-29T16:15:44Z
+  Updated: 2026-12-12T22:26:30Z
   Vendor: NT Souvenirs & Gifts
   Product Type: Metal Keychain
   Availability: Available
@@ -609,7 +609,7 @@ Customers can shop online or visit our physical store in Washington, DC. We welc
   Image: https://cdn.shopify.com/s/files/1/0186/2824/7616/files/Screenshot2026-09-26101411.png?v=1790432060
   Price: $5.99 USD
 - [Tie Dye T-Shirt Keep Off the Grass ! Washington DC](https://ntsouvenirs.com/products/tie-dye-t-shirt-keep-off-the-grass-washington-dc): Classic Rainbow Tie Dye T-Shirt Keep Off the Grass! 100% Preshrunk Cotton
-  Updated: 2026-11-29T14:52:47Z
+  Updated: 2026-12-13T22:06:33Z
   Vendor: NT Souvenirs & Gifts
   Product Type: 
   Availability: Available
@@ -635,7 +635,7 @@ Customers can shop online or visit our physical store in Washington, DC. We welc
     Image: https://cdn.shopify.com/s/files/1/0186/2824/7616/products/111TSTDClassicRainbow.jpg?v=1676989226
     Price: $15.00 USD
 - [Tie Dye T-Shirt Neon Rainbow I Love  DC,  and Youth](https://ntsouvenirs.com/products/tie-dye-t-shirt-neon-rainbow-i-love-dc): Neon Rainbow Tie Dye T-Shirt I Love DC 100% Preshrunk Cotton
-  Updated: 2026-11-29T14:52:47Z
+  Updated: 2026-12-13T22:06:33Z
   Vendor: NT Souvenirs & Gifts
   Product Type: SWEATSHIRT
   Availability: Available
@@ -668,7 +668,7 @@ Customers can shop online or visit our physical store in Washington, DC. We welc
     Availability: Available
     Price: $15.00 USD
 - [Tie Dye T-Shirt Classic Pink Sunny DC,  and Youth](https://ntsouvenirs.com/products/tie-dye-t-shirt-classic-pink-sunny-dc): Classic Pink Tie Dye T-Shirt Sunny DC 100% Preshrunk Cotton
-  Updated: 2026-11-29T14:52:47Z
+  Updated: 2026-12-13T22:06:34Z
   Vendor: NT Souvenirs & Gifts
   Product Type: SWEATSHIRT
   Availability: Available
@@ -701,7 +701,7 @@ Customers can shop online or visit our physical store in Washington, DC. We welc
     Availability: Available
     Price: $15.00 USD
 - [Tie Dye T-Shirt Neon Pink Omega Capitol,  and Youth](https://ntsouvenirs.com/products/tie-dye-t-shirt-neon-pink-omega-capitol): Neon Pink Tie Dye T-Shirt Omega Capitol 100% Preshrunk Cotton Available in  and Youth Sizes
-  Updated: 2026-11-29T14:52:47Z
+  Updated: 2026-12-13T22:06:34Z
   Vendor: NT Souvenirs & Gifts
   Product Type: SWEATSHIRT
   Availability: Available
@@ -759,7 +759,7 @@ Customers can shop online or visit our physical store in Washington, DC. We welc
   Image: https://cdn.shopify.com/s/files/1/0186/2824/7616/files/CAP12-8NAVY.png?v=1705444795
   Price: $10.00 USD
 - [Crewneck Sweatshirt Washington DC](https://ntsouvenirs.com/products/washington-dc-crewneck-sweatshirt-4-colors): Embroidered Washington DC Fleece Lined Crewneck Sweatshirt 50% Cotton 50% Polyester
-  Updated: 2026-11-29T16:15:43Z
+  Updated: 2026-12-12T22:26:30Z
   Vendor: NT Souvenirs & Gifts
   Product Type: SWEATSHIRT
   Availability: Available
@@ -1412,13 +1412,6 @@ Customers can shop online or visit our physical store in Washington, DC. We welc
   Product Type: Ceramic Magnet
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0186/2824/7616/files/Screenshot2026-09-26115324.png?v=1790438030
-  Price: $5.99 USD
-- [Washington DC Round Landmarks Ceramic Magnet](https://ntsouvenirs.com/products/washington-dc-round-landmarks-ceramic-magnet): Celebrate the nation’s capital with this Washington DC Round Landmarks Ceramic Magnet. Featuring the U.S. Capitol, Washington Monument, Jefferson Memorial, White House, and Lincoln Memorial, the design brings together several of the city’s most recognizable sights in one colorful display. Cherry blossom accents, bright blue scenery, and gold-tone “Washington, D.C.” lettering create an attractive souvenir look. Raised ceramic detailing adds texture and dimension, making this magnet perfect for refrigerators, lockers, cabinets, or magnetic displays. A memorable keepsake for travelers, collectors, and Washington, D.C. gift shoppers. Size: 3 x 3 x 0.2 inWeight: 0.115 lb
-  Updated: 2026-11-29T14:52:48Z
-  Vendor: NT Souvenirs & Gifts
-  Product Type: Ceramic Magnet
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0186/2824/7616/files/Screenshot2026-09-26115445.png?v=1790438145
   Price: $5.99 USD
 - [Washington DC Heart Landmarks Magnet](https://ntsouvenirs.com/products/washington-dc-heart-landmarks-magnet): Celebrate the nation’s capital with this Washington DC Heart Landmarks Magnet. Designed in a heart shape, it features the Washington Monument, U.S. Capitol, White House, and Lincoln Memorial, surrounded by bright greenery, a blue sky, and patriotic details. The seated Abraham Lincoln figure adds a recognizable historic touch, while the bold red “Washington, DC” banner completes the classic souvenir look. Colorful and eye-catching, this decorative magnet is perfect for refrigerators, lockers, cabinets, or magnetic displays and makes a memorable keepsake for travelers, collectors, students, and Washington, D.C. gift shoppers.
   Updated: 2026-11-29T14:52:48Z
@@ -2167,19 +2160,19 @@ Customers can shop online or visit our physical store in Washington, DC. We welc
   Updated: 2026-11-28T19:53:48Z
   Total Products: 13
 - [Keychains](https://ntsouvenirs.com/collections/keychains)
-  Updated: 2026-12-01T12:11:12Z
+  Updated: 2026-12-14T12:14:17Z
   Total Products: 46
 - [Metal Keychains](https://ntsouvenirs.com/collections/metal-keychains): Shop Washington, D.C. metal keychains featuring iconic landmarks, patriotic designs, cherry blossoms, military themes, and classic capital souvenirs. Durable, collectible, and perfect for keys, bags, gifts, or everyday keepsakes.
   Updated: 2026-12-01T12:11:12Z
   Total Products: 33
 - [Plastic Keychains](https://ntsouvenirs.com/collections/plastic-keychains)
-  Updated: 2026-12-01T12:11:12Z
+  Updated: 2026-12-14T12:14:17Z
   Total Products: 8
 - [Lapel Pins](https://ntsouvenirs.com/collections/lapel-pins): Shop Washington, D.C. lapel pins featuring iconic landmarks, patriotic designs, military themes, cherry blossoms, and classic capital souvenirs. Perfect for collectors, gifts, jackets, bags, and everyday keepsakes.
   Updated: 2026-12-01T12:11:12Z
   Total Products: 17
 - [Magnets](https://ntsouvenirs.com/collections/magnets): Shop Washington, D.C. magnets featuring iconic landmarks, cherry blossoms, patriotic designs, eagles, flags, monuments, and classic capital souvenirs. Perfect for refrigerators, offices, gifts, collections, and memorable keepsakes from the nation’s capital.
-  Updated: 2026-11-28T19:53:48Z
+  Updated: 2026-12-13T12:10:23Z
   Total Products: 66
 - [2D Magnet](https://ntsouvenirs.com/collections/2d-magnet)
   Updated: 2026-11-28T19:53:48Z
@@ -2194,7 +2187,7 @@ Customers can shop online or visit our physical store in Washington, DC. We welc
   Updated: 2026-11-28T19:53:48Z
   Total Products: 12
 - [Cherry Blossom Collection](https://ntsouvenirs.com/collections/cherry-blossom-collection): Celebrate Washington, D.C.’s iconic cherry blossom season with souvenirs featuring pink blossoms, famous landmarks, and colorful capital scenes. Explore magnets, mugs, plates, snow globes, décor, gifts, and collectibles inspired by springtime in Washington, D.C.
-  Updated: 2026-12-01T12:11:12Z
+  Updated: 2026-12-14T12:14:17Z
   Total Products: 74
 - [Apparel](https://ntsouvenirs.com/collections/sweatshirt)
   Updated: 2026-11-29T12:08:10Z
@@ -2242,37 +2235,37 @@ Customers can shop online or visit our physical store in Washington, DC. We welc
   Updated: 2026-11-28T19:53:49Z
   Total Products: 12
 - [Crewneck Sweatshirts](https://ntsouvenirs.com/collections/crewneck-sweatshirts): Shop Washington, D.C. sweatshirts featuring iconic landmarks, patriotic designs, DC graphics, colorful prints, and classic capital styles. Soft, comfortable, and easy to layer, they’re perfect for cooler weather, sightseeing, travel, gifts, and everyday wear.
-  Updated: 2026-11-29T12:08:10Z
+  Updated: 2026-12-14T12:14:17Z
   Total Products: 14
 - [Patriot Collection](https://ntsouvenirs.com/collections/patriot-collection): Celebrate American pride with Washington, D.C. souvenirs featuring USA flags, bald eagles, patriotic colors, iconic landmarks, and classic red, white, and blue designs. Perfect for gifts, travel keepsakes, patriotic events, and everyday displays.
-  Updated: 2026-12-01T12:11:12Z
+  Updated: 2026-12-14T12:14:17Z
   Total Products: 53
 - [Apparel](https://ntsouvenirs.com/collections/apparel): Shop Washington, D.C. apparel featuring patriotic graphics, iconic landmarks, presidential themes, DC designs, and classic souvenir styles. Explore T-shirts, sweatshirts, hoodies, hats, caps, and more for sightseeing, travel, gifts, and everyday wear.
-  Updated: 2026-12-01T12:11:12Z
+  Updated: 2026-12-14T12:14:17Z
   Total Products: 77
 - [Drinkware](https://ntsouvenirs.com/collections/drinkware): Shop Washington, D.C. drinkware featuring iconic landmarks, presidential seals, cherry blossoms, patriotic designs, and classic capital souvenirs. Explore mugs, tumblers, travel cups, and shot glasses that are perfect for gifts, collections, travel memories, and everyday use.
   Updated: 2026-12-01T12:11:12Z
   Total Products: 39
 - [White House Collection](https://ntsouvenirs.com/collections/white-house): Shop White House souvenirs and collectibles featuring one of Washington, D.C.’s most iconic landmarks. Explore plates, magnets, mugs, replicas, ornaments, and other keepsakes perfect for gifts, display, and remembering a visit to the nation’s capital.
-  Updated: 2026-12-01T20:03:39Z
+  Updated: 2026-12-14T12:14:17Z
   Total Products: 52
 - [The Capitol Collection](https://ntsouvenirs.com/collections/the-capitol): Shop U.S. Capitol souvenirs and collectibles featuring one of Washington, D.C.’s most recognizable landmarks. Explore replicas, magnets, mugs, plates, apparel, ornaments, and other keepsakes perfect for gifts, display, and memories of the nation’s capital.
   Updated: 2026-12-01T12:11:12Z
   Total Products: 46
 - [All Keepsakes](https://ntsouvenirs.com/collections/all-keepsakes): Explore our complete collection of Washington, D.C. keepsakes featuring iconic landmarks, patriotic designs, cherry blossoms, presidential themes, and classic capital souvenirs. Shop keychains, magnets, plates, figurines, coins, ornaments, snow globes, picture frames, lapel pins, and more for gifts, collections, and lasting memories of Washington, D.C.
-  Updated: 2026-12-01T20:03:39Z
+  Updated: 2026-12-14T12:14:17Z
   Total Products: 259
 - [Best Sellers](https://ntsouvenirs.com/collections/best-sellers)
   Updated: 2026-11-28T19:53:49Z
   Total Products: 25
 - [Holiday Gifts Under $15](https://ntsouvenirs.com/collections/dc-gifts-under-15): Shop holiday gifts under $15! Discover Washington DC Christmas ornaments, snow globes, stocking stuffers and affordable keepsakes for everyone.
-  Updated: 2026-12-01T12:11:12Z
+  Updated: 2026-12-14T12:14:17Z
   Total Products: 220
 - [DC Holiday Gifts & Keepsakes](https://ntsouvenirs.com/collections/dc-holiday-gifts-keepsakes): Celebrate the holiday season with a little piece of Washington, D.C.! Discover festive souvenirs, collectible snow globes, cozy winter accessories, ornaments, and thoughtful gifts inspired by the nation's capital. Whether you're shopping for family, friends, or yourself, find memorable DC keepsakes to make the season special.
-  Updated: 2026-12-01T12:11:12Z
+  Updated: 2026-12-14T12:14:17Z
   Total Products: 55
 - [New! Shopify performance sharing is now turned on](https://ntsouvenirs.com/collections/for-shopify-performance-tracking): This collection was automatically created by Faire as part of the "Performance sharing" feature which shares product performance data from Shopify to optimize your Faire catalog. Please do not modify or delete this collection, as it is used for analytics and sales insights. You can manage the "Performance sharing" feature from the Preferences page within the Faire sales channel.
-  Updated: 2026-12-01T20:03:39Z
+  Updated: 2026-12-14T12:14:17Z
   Total Products: 542
 
 ## Blogs
