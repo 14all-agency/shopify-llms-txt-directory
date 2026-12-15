@@ -6,7 +6,7 @@
 - Timezone: America/New_York
 - Created At: 2024-12-25T17:57:36Z
 - Contact Email: psycous2@gmail.com
-- Updated At: 2026-12-08T00:33:25.799Z
+- Updated At: 2026-12-15T00:33:48.246Z
 
 ## Products
 
@@ -47,7 +47,7 @@
     Image: https://cdn.shopify.com/s/files/1/0660/2810/9869/files/d8f5d55b-56f9-459b-8ac4-53d43f5691d2.jpg?v=1782916401
     Price: $79.48 USD
 - [Metallic Souls Mars Saga Poster with Magnetic Hanger](https://metallicsouls.myshopify.com/products/premium-matte-paper-poster-with-hanger): Original artwork from the dystopian Mars saga behind the Metallic Souls cyberpunk sci-fi trilogy and the Living Metal universe.
-  Updated: 2026-12-06T08:23:46Z
+  Updated: 2026-12-09T07:55:23Z
   Vendor: LIVING METAL
   Product Type: Print Material
   Availability: Available
@@ -161,7 +161,7 @@
     Image: https://cdn.shopify.com/s/files/1/0660/2810/9869/files/2336b438-9f01-4679-8c24-c2217133cc35.jpg?v=1782916403
     Price: $37.70 USD
 - [Metallic Souls Dystopian Art Poster with Hanger](https://metallicsouls.myshopify.com/products/premium-matte-paper-poster-with-hanger-2): Original artwork from the Metallic Souls cyberpunk trilogy — the dystopian Mars saga of Anna Matrix, Nakita, and Sara Bennett. Ready to hang.
-  Updated: 2026-12-06T08:21:06Z
+  Updated: 2026-12-09T07:54:18Z
   Vendor: LIVING METAL
   Product Type: Print on demand
   Availability: Available
@@ -275,7 +275,7 @@
     Image: https://cdn.shopify.com/s/files/1/0660/2810/9869/files/dd83b7f5-f9be-4d08-9056-d55b91adb694.jpg?v=1735746463
     Price: $80.80 USD
 - [Metallic Souls Anna Matrix Poster — Living Metal Universe](https://metallicsouls.myshopify.com/products/premium-matte-paper-poster-with-hanger-3): Original artwork of Anna Matrix, the Mars cop with metal-manipulation powers from the Metallic Souls cyberpunk sci-fi trilogy.
-  Updated: 2026-12-06T08:23:16Z
+  Updated: 2026-12-09T21:33:04Z
   Vendor: LIVING METAL
   Product Type: Print Material
   Availability: Available
@@ -333,7 +333,7 @@
     Image: https://cdn.shopify.com/s/files/1/0660/2810/9869/files/d57d4a98-2787-481f-9dff-12f4c5849876.jpg?v=1735749877
     Price: $37.70 USD
   - [28x43  cm / XL (11x17″) / White wall hanger](https://metallicsouls.myshopify.com/products/premium-matte-paper-poster-with-hanger-3?variant=43196860596269)
-    Availability: Not Available
+    Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0660/2810/9869/files/c6361a51-283c-4e6e-a8c7-dad8aac128c3.jpg?v=1735749869
     Price: $37.70 USD
   - [30x30 cm / 12x12″ / Black wall hanger](https://metallicsouls.myshopify.com/products/premium-matte-paper-poster-with-hanger-3?variant=43196860629037)
@@ -341,7 +341,7 @@
     Image: https://cdn.shopify.com/s/files/1/0660/2810/9869/files/3b6dae32-96b7-4989-be35-9e75b63b42c3.jpg?v=1735749892
     Price: $37.70 USD
   - [30x30 cm / 12x12″ / White wall hanger](https://metallicsouls.myshopify.com/products/premium-matte-paper-poster-with-hanger-3?variant=43196860661805)
-    Availability: Not Available
+    Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0660/2810/9869/files/a6bd458b-a3df-417f-a4fb-ab159694c005.jpg?v=1735749862
     Price: $37.70 USD
   - [30x40 cm / 12x16″ / Black wall hanger](https://metallicsouls.myshopify.com/products/premium-matte-paper-poster-with-hanger-3?variant=43196860694573)
@@ -349,7 +349,7 @@
     Image: https://cdn.shopify.com/s/files/1/0660/2810/9869/files/171ec538-358e-465d-94b4-520af0b0166e.jpg?v=1735749864
     Price: $37.70 USD
   - [30x40 cm / 12x16″ / White wall hanger](https://metallicsouls.myshopify.com/products/premium-matte-paper-poster-with-hanger-3?variant=43196860727341)
-    Availability: Not Available
+    Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0660/2810/9869/files/c80af296-782a-4623-8e4e-33e558019108.jpg?v=1735749879
     Price: $37.70 USD
   - [30x45 cm / 12x18″ / Black wall hanger](https://metallicsouls.myshopify.com/products/premium-matte-paper-poster-with-hanger-3?variant=43196860760109)
@@ -357,7 +357,7 @@
     Image: https://cdn.shopify.com/s/files/1/0660/2810/9869/files/614d526e-d3c2-46cc-854c-759ba1f62098.jpg?v=1735749874
     Price: $37.70 USD
   - [30x45 cm / 12x18″ / White wall hanger](https://metallicsouls.myshopify.com/products/premium-matte-paper-poster-with-hanger-3?variant=43196860792877)
-    Availability: Not Available
+    Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0660/2810/9869/files/f0eb1b33-f4b9-4365-8a1d-a82c83332a0f.jpg?v=1735749865
     Price: $37.70 USD
   - [35x35 cm / 14x14″ / Black wall hanger](https://metallicsouls.myshopify.com/products/premium-matte-paper-poster-with-hanger-3?variant=43196860825645)
@@ -3455,7 +3455,7 @@
 ## Policies
 
 - [Privacy Policy](https://metallicsouls.myshopify.com/policies/privacy-policy)
-  Updated: 2026-10-29T23:25:58Z
+  Updated: 2026-12-08T21:03:37Z
 - [Refund Policy](https://metallicsouls.myshopify.com/policies/refund-policy)
   Updated: 2025-01-02T18:39:10Z
 - [Terms of Service](https://metallicsouls.myshopify.com/policies/terms-of-service)
