@@ -6,19 +6,19 @@
 - Timezone: Asia/Dhaka
 - Created At: 2025-10-31T16:58:48Z
 - Contact Email: customercare@framecrafts.org
-- Updated At: 2026-12-08T01:17:13.568Z
+- Updated At: 2026-12-15T01:23:58.248Z
 
 ## Products
 
 - [Beauty Glazed Three Colors Concealer Palette Shade 402](https://pinkflashbd.com/products/beauty-glazed-three-colors-corrector-palette): Get flawless, corrected coverage with Beauty Glazed Concealer Corrector Palette – high-pigment, versatile, portable, and perfect for any look. Shop now!
-  Updated: 2026-12-07T09:38:46Z
+  Updated: 2026-12-08T20:27:06Z
   Vendor: Beauty Glazed
   Product Type: simple
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0692/8662/5442/files/Beauty-Glazed-three-colors-concealer-corrector-palette.jpg?v=1791624954
   Price: ৳220.00 BDT
 - [Beauty Glazed Three Colors Concealer Palette Shade 401](https://pinkflashbd.com/products/beauty-glazed-three-colors-concealer-palette): Achieve flawless looks with Beauty Glazed Concealer Palette – full coverage, blendable, portable, and perfect for any skin tone. Shop now and create your style!
-  Updated: 2026-12-07T09:38:42Z
+  Updated: 2026-12-13T06:53:37Z
   Vendor: Beauty Glazed
   Product Type: simple
   Availability: Available
@@ -32,21 +32,21 @@
   Image: https://cdn.shopify.com/s/files/1/0692/8662/5442/files/fa-160-focallure-waterproof-mascara-eyeliner-2in1-8.jpg?v=1791624956
   Price: ৳249.00 BDT
 - [Imagic Gel Eyeliner Pen | Pink Flash BD](https://pinkflashbd.com/products/imagic-gel-eyeliner-pen): Get bold, precise eyes with Imagic Gel Eyeliner Pen. Waterproof, smudge-proof, high-pigment, and long-lasting. Shop now for flawless lines from PinkFlashBD!
-  Updated: 2026-12-06T16:55:27Z
+  Updated: 2026-12-14T10:15:27Z
   Vendor: IMAGIC
   Product Type: simple
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0692/8662/5442/files/Dusty-Rose-Winged-Eyeliner-Ad.png?v=1796128741
   Price: ৳139.00 BDT
 - [Imagic Liquid Eyeliner Pen | Pink Flash BD](https://pinkflashbd.com/products/imagic-liquid-eyeliner-pen): Create bold, precise eyes with Imagic Waterproof Liquid Eyeliner. Matte, long-lasting, smudge-proof & sweat-proof. Shop now for flawless, easy-to-remove lines!
-  Updated: 2026-12-02T15:12:06Z
+  Updated: 2026-12-13T06:53:36Z
   Vendor: IMAGIC
   Product Type: simple
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0692/8662/5442/files/Imagic-Liquid-Eyeliner-Pen-1.jpg?v=1791624958
   Price: ৳220.00 BDT
 - [Imagic Perfect Volume Mascara | Pink Flash BD](https://pinkflashbd.com/products/imagic-perfect-volume-mascara): Get bold lashes & perfect lines with Imagic Mascara and Liquid Eyeliner. High volume, waterproof, long-lasting pigment. Shop now for flawless eye makeup!
-  Updated: 2026-12-03T07:19:34Z
+  Updated: 2026-12-12T03:23:04Z
   Vendor: IMAGIC
   Product Type: simple
   Availability: Available
@@ -88,7 +88,7 @@
   Image: https://cdn.shopify.com/s/files/1/0692/8662/5442/files/Pink-Flash-Chic-In-Cheek-Blush-8.jpg?v=1791624956
   Price: ৳169.00 BDT
 - [Pink Flash Double Fixing Setting Spray-#SP01 | Pink Flash BD](https://pinkflashbd.com/products/pink-flash-double-fixing-setting-spray-sp01): Keep your makeup flawless all day with Pink Flash Double Fixing Setting Spray. Get a matte, long-lasting finish with hydration. Shop now from Pink Flash BD!
-  Updated: 2026-12-05T16:52:37Z
+  Updated: 2026-12-13T06:07:46Z
   Vendor: Pink Flash
   Product Type: simple
   Availability: Available
@@ -123,7 +123,7 @@
   Image: https://cdn.shopify.com/s/files/1/0692/8662/5442/files/Pink-Flash-Chic-In-Cheek-Blush-13.jpg?v=1791624955
   Price: ৳169.00 BDT
 - [Pink Flash Lasting Matte Concealer | Pink Flash BD](https://pinkflashbd.com/products/pink-flash-lasting-matte-concealer): Achieve flawless skin with Pink Flash Lasting Matte Concealer! High coverage hides dark circles/acne, waterproof, and perfect for brown skin. Buy yours today!
-  Updated: 2026-12-06T06:48:56Z
+  Updated: 2026-12-13T23:00:44Z
   Vendor: Pink Flash
   Product Type: variable
   Availability: Available
@@ -149,14 +149,14 @@
     Image: https://cdn.shopify.com/s/files/1/0692/8662/5442/files/Pink-Flash-Lasting-Matte-Concealer-9.jpg?v=1791624955
     Price: ৳249.00 BDT
 - [Pink Flash Lock All Day Waterproof Eyeliner -E01 | BD](https://pinkflashbd.com/products/pink-flash-lock-all-day-waterproof-eyeliner): Define your eyes with PinkFlash Lock All Day Waterproof Eyeliner PF-E01 in black. Explore product details and the current price at Pink Flash BD.
-  Updated: 2026-12-07T15:15:07Z
+  Updated: 2026-12-14T18:36:17Z
   Vendor: Pink Flash
   Product Type: simple
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0692/8662/5442/files/e01.png?v=1788419766
   Price: ৳170.00 BDT
 - [Pink Flash Pro Touch Makeup Base Primer | Pink Flash BD](https://pinkflashbd.com/products/pink-flash-pro-touch-makeup-base-primer): Get flawless, smooth skin with Pink Flash Pro Touch Makeup Base Primer. Blur pores, control shine, and prep your face—shop now for a perfect base!
-  Updated: 2026-12-07T09:38:47Z
+  Updated: 2026-12-10T19:31:36Z
   Vendor: Pink Flash
   Product Type: simple
   Availability: Available
@@ -177,14 +177,14 @@
   Image: https://cdn.shopify.com/s/files/1/0692/8662/5442/files/Pink-Flash-Shimmer-Highlighter-1.jpg?v=1761948804
   Price: ৳189.00 BDT
 - [Pink Flash Waterproof Day Mascara -Length E08](https://pinkflashbd.com/products/pink-flash-waterproof-day-mascara-length-e08): Get natural long curls with PinkFlash Waterproof Day Mascara. Fiber-rich, waterproof, and perfect for daily wear. Shop now from Pink Flash BD!
-  Updated: 2026-12-06T06:41:56Z
+  Updated: 2026-12-14T01:19:51Z
   Vendor: Pink Flash
   Product Type: simple
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0692/8662/5442/files/Pink-Flash-Waterproof-Day-Night-Mascara-9.jpg?v=1761948858
   Price: ৳250.00 BDT
 - [Pink Flash Waterproof Night Mascara -Volume E08](https://pinkflashbd.com/products/pink-flash-waterproof-night-mascara-volume-e08): Get 4X thicker, curled lashes with Pink Flash Waterproof Night Mascara. Long-lasting, gentle, and easy to remove. Order yours today from Pink Flash BD!
-  Updated: 2026-12-06T10:54:18Z
+  Updated: 2026-12-11T17:17:42Z
   Vendor: Pink Flash
   Product Type: simple
   Availability: Available
@@ -219,7 +219,7 @@
   Image: https://cdn.shopify.com/s/files/1/0692/8662/5442/files/makeup-wipes.jpg?v=1761949010
   Price: ৳349.00 BDT
 - [Simple Kind to Skin Hydrating Light Moisturiser](https://pinkflashbd.com/products/simple-skin-hydrating-light-moisturiser): Include Simple Kind to Skin Hydrating Light Moisturiser in your personal-care routine. Follow the product directions.
-  Updated: 2026-12-04T14:07:36Z
+  Updated: 2026-12-12T11:11:38Z
   Vendor: Simple
   Product Type: simple
   Availability: Available
@@ -247,7 +247,7 @@
   Image: https://cdn.shopify.com/s/files/1/0692/8662/5442/files/kind-to-skin-Refreshing-facial-gel-wash-2.jpg?v=1761949019
   Price: ৳570.00 BDT
 - [Simple kind to skin Purifying Facial Wash | Pink Flash BD](https://pinkflashbd.com/products/simple-kind-to-skin-purifying-facial-wash): Make Simple kind to skin Purifying Facial Wash part of your facial-cleansing routine. Use as directed.
-  Updated: 2026-12-06T18:12:54Z
+  Updated: 2026-12-08T08:08:46Z
   Vendor: Simple
   Product Type: simple
   Availability: Available
@@ -275,56 +275,56 @@
   Image: https://cdn.shopify.com/s/files/1/0692/8662/5442/files/Water-Boost-Micellar-Facial-Gel-Wash-1.jpg?v=1761949029
   Price: ৳650.00 BDT
 - [Technic Makeup Setting Spray 31ml | Pink Flash BD](https://pinkflashbd.com/products/technic-makeup-setting-spray-31ml): Set and Glow! Technic Setting Spray is a fragrance-free, oil-controlling mist that gives a long-lasting, fresh matte finish & radiant glow. Shop at PinkFlashBD!
-  Updated: 2026-12-01T22:04:24Z
+  Updated: 2026-12-13T06:49:56Z
   Vendor: Technic
   Product Type: simple
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0692/8662/5442/files/Technic-Makeup-Setting-Spray-31ml-1.jpg?v=1761949049
   Price: ৳359.00 BDT
 - [Technic Matte Mega Blush | Pink Flash BD](https://pinkflashbd.com/products/technic-matte-mega-blush): Get a Radiant Flush! Technic's Matte Finish Mega Blush delivers high-pigment, silky, and long-lasting color. Shop at Pink Flash BD!
-  Updated: 2026-12-07T12:47:06Z
+  Updated: 2026-12-13T13:42:37Z
   Vendor: Technic
   Product Type: simple
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0692/8662/5442/files/Technic-Matte-Mega-Blush-1.jpg?v=1761949051
   Price: ৳349.00 BDT
 - [Technic Mega Bronzer | Pink Flash BD](https://pinkflashbd.com/products/technic-mega-bronzer): Complete your face-makeup look with Technic Mega Bronzer. Apply and blend as desired.
-  Updated: 2026-12-04T15:29:17Z
+  Updated: 2026-12-11T06:36:26Z
   Vendor: Technic
   Product Type: simple
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0692/8662/5442/files/Technic-Mega-Bronzer-1.jpg?v=1761949052
   Price: ৳349.00 BDT
 - [Technic Mega Glow Highlighter Palette | Pink Flash BD](https://pinkflashbd.com/products/technic-mega-glow-highlighter-palette): Glow all day with Technic Mega Glow Highlighter Palette! Buildable, high-pigment shades for highlighting, bronzing & eye looks. Get your radiant glow now!
-  Updated: 2026-12-07T09:37:37Z
+  Updated: 2026-12-14T15:12:23Z
   Vendor: Technic
   Product Type: simple
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0692/8662/5442/files/Technic-Mega-Glow-Highlighter-Palette-1.jpg?v=1761949054
   Price: ৳349.00 BDT
 - [Technic Mega Lash Waterproof Mascara | Pink Flash BD](https://pinkflashbd.com/products/technic-mega-lash-waterproof-mascara): Define your lash look with Technic Mega Lash Waterproof Mascara. Use as directed on the packaging.
-  Updated: 2026-12-07T07:28:07Z
+  Updated: 2026-12-09T17:32:31Z
   Vendor: Technic
   Product Type: simple
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0692/8662/5442/files/Technic-Mega-Lash-Waterproof-Mascara-1.jpg?v=1761949061
   Price: ৳339.00 BDT
 - [Technic Primer setting Spray 31ml | Pink Flash BD](https://pinkflashbd.com/products/technic-primer-setting-spray-31ml): Buy Technic Primer setting Spray 31ml online in Bangladesh at Pink Flash BD. 100% authentic products, best price, and fast delivery across BD.
-  Updated: 2026-12-02T21:28:02Z
+  Updated: 2026-12-09T17:32:26Z
   Vendor: Technic
   Product Type: simple
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0692/8662/5442/files/Technic-Primer-setting-Spray-31ml-1.jpg?v=1761949062
   Price: ৳350.00 BDT
 - [W7 Banana Dreams Loose Powder | Pink Flash BD](https://pinkflashbd.com/products/w7-banana-dreams-loose-powder): Set makeup & brighten! W7 Banana Dreams Loose Powder, a silica-based, yellow-toned powder. Perfect for all skin types. Buy now from PinkFlash BD.
-  Updated: 2026-12-07T12:51:21Z
+  Updated: 2026-12-13T09:21:36Z
   Vendor: W7
   Product Type: simple
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0692/8662/5442/files/WhatsApp-Image-2026-10-31-at-5.59.png?v=1796037405
   Price: ৳480.00 BDT
 - [W7 Liquid Eyeliner Pot 8ml | Pink Flash BD](https://pinkflashbd.com/products/w7-liquid-eyeliner-pot-8ml): Authentic and Most famous w7 pot eyeliner is now available at Pink Flash BD. Order now !!
-  Updated: 2026-12-06T06:41:57Z
+  Updated: 2026-12-12T09:58:16Z
   Vendor: W7
   Product Type: simple
   Availability: Available
@@ -352,70 +352,70 @@
   Image: https://cdn.shopify.com/s/files/1/0692/8662/5442/files/W7-The-Matte-Fixer-Makeup-Setting-Spray-1.jpg?v=1761949090
   Price: ৳470.00 BDT
 - [BEAUTY GLAZED 24H Pure Kajal Liner – Black | Pink Flash BD](https://pinkflashbd.com/products/beauty-glazed-24h-pure-kajal-liner-black): Get bold, defined eyes with Beauty Glazed Pure Kajal Liner Black. Waterproof, smudge-proof, and long-lasting. Shop now at PinkFlashBD for intense black kajal!
-  Updated: 2026-12-07T07:28:05Z
+  Updated: 2026-12-14T16:49:37Z
   Vendor: Beauty Glazed
   Product Type: simple
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0692/8662/5442/files/1cdd75046e58e6623ee940fe8b3b84f5_png_960x960q80_png.webp?v=1784190894
   Price: ৳149.00 BDT
 - [BEAUTY GLAZED 24H Pure Kajal Liner – Navy Blue](https://pinkflashbd.com/products/beauty-glazed-24h-pure-kajal-liner-navy-blue): Define your eyes with Beauty Glazed Navy Blue Kajal Liner. Waterproof, smudge-proof, long-lasting. Shop now at PinkFlashBD for bold, vibrant eyes!
-  Updated: 2026-12-07T18:00:56Z
+  Updated: 2026-12-14T17:11:38Z
   Vendor: Beauty Glazed
   Product Type: simple
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0692/8662/5442/files/normal-OO9bUepX5TIUtn2UyF0bjEDLPOoMka.jpg?v=1784190997
   Price: ৳149.00 BDT
 - [BEAUTY GLAZED 24H Pure Kajal Liner – White | Pink Flash BD](https://pinkflashbd.com/products/beauty-glazed-24h-pure-kajal-liner-white): Brighten and define your eyes with Beauty Glazed White Kajal Liner. Smudge-proof, long-lasting, and perfect for waterline or creative looks. Shop now!
-  Updated: 2026-12-05T15:03:37Z
+  Updated: 2026-12-14T12:38:07Z
   Vendor: Beauty Glazed
   Product Type: simple
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0692/8662/5442/files/2040232c4a0eb733f9965daa696ac55c.jpg_720x720q80.jpg?v=1784192053
   Price: ৳149.00 BDT
 - [BEAUTY GLAZED 24H Pure Kajal Liner – Nude | Pink Flash BD](https://pinkflashbd.com/products/beauty-glazed-24h-pure-kajal-liner-nude): Brighten your eyes instantly with Beauty Glazed Nude Kajal. Smudge-proof, long-lasting, and perfect for a natural, wide-awake look. Shop now!
-  Updated: 2026-12-07T18:00:56Z
+  Updated: 2026-12-14T17:08:56Z
   Vendor: Beauty Glazed
   Product Type: simple
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0692/8662/5442/files/beauty-glazed-kajal-pure-liner-nude-1080x1080_jpg.webp?v=1784191375
   Price: ৳149.00 BDT
 - [Beauty Glazed 2-in-1 Bushy Big Eyeliner & Mascara](https://pinkflashbd.com/products/beauty-glazed-2-in-1-bushy-big-eyeliner-mascara): Unleash captivating eyes with Beauty Glazed 2-in-1 Eyeliner & Mascara at PinkFlashBD – bold, dreamy lashes & sharp, flawless eyeliner. Buy Now!
-  Updated: 2026-12-07T13:11:06Z
+  Updated: 2026-12-14T16:49:36Z
   Vendor: Beauty Glazed
   Product Type: simple
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0692/8662/5442/files/Bushy_Big.png?v=1790401902
   Price: ৳349.00 BDT
 - [Beauty Glazed Stay All Day Waterproof Black Pen Eyeliner](https://pinkflashbd.com/products/beauty-glazed-stay-all-day-waterproof-black-pen-eyeliner): Create bold, precise eyes with Beauty Glazed Waterproof Black Pen Eyeliner. Long-lasting, smudge-proof, and travel-friendly. Shop authentic PinkFlashBD now!
-  Updated: 2026-12-02T04:13:56Z
+  Updated: 2026-12-14T10:50:35Z
   Vendor: Beauty Glazed
   Product Type: simple
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0692/8662/5442/files/Beauty-Glazed-Eyeliner-Extremely-Black-Waterproof.jpg?v=1764350919
   Price: ৳299.00 BDT
 - [Beauty Glazed Turquoise Green Kajal | Pink Flash BD](https://pinkflashbd.com/products/beauty-glazed-turquoise-green-eyeliner-smooth-bold-long-lasting-eye-definition): Define your eyes with Beauty Glazed Turquoise Green Eyeliner. Long-lasting, smudge-proof, and bold. Shop authentic PinkFlashBD now for vibrant eye looks!"
-  Updated: 2026-12-06T16:57:46Z
+  Updated: 2026-12-13T19:35:16Z
   Vendor: Beauty Glazed
   Product Type: simple
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0692/8662/5442/files/Beauty-Glazed-Turquoise-Green-liner.jpg?v=1784197269
   Price: ৳149.00 BDT
 - [Beauty Glazed Brown Kajal | Pink Flash BD](https://pinkflashbd.com/products/beauty-glazed-brown-kajal-gel-liner-smooth-waterproof-long-lasting-eye-definition): Define your eyes with Beauty Glazed Brown Kajal Gel Liner – smooth, waterproof, long-lasting. Shop PinkFlashBD for rich, smudge-proof brown eyes!
-  Updated: 2026-12-05T12:18:37Z
+  Updated: 2026-12-14T04:47:33Z
   Vendor: Beauty Glazed
   Product Type: simple
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0692/8662/5442/files/1766480580669.jpg?v=1784197030
   Price: ৳149.00 BDT
 - [Beauty Glazed 6 Colors Concealer Palette Shade 401](https://pinkflashbd.com/products/beauty-glazed-six-colors-concealer-palette-shade-401-multi-tonal-shades-creamy-blendable-for-flawless-coverage): Achieve flawless skin with Beauty Glazed 6 Colors Concealer Palette Shade 401 – multi-tonal shades for dark circles, blemishes & radiant coverage. Shop now!
-  Updated: 2026-12-07T15:58:51Z
+  Updated: 2026-12-14T10:15:27Z
   Vendor: Beauty Glazed
   Product Type: simple
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0692/8662/5442/files/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC83ODgyNlwvNzg4MjYtMTc3NjM4ZTE4NmE3ZGY0MzgzZjBhODcwNGFkYjY2MDAtNzY4eDc2OC1vaHVtOW0uanBlZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0a.jpg?v=1764359047
   Price: ৳299.00 BDT
 - [Beauty Glazed Soft Phantom 6 Color Concealer Palette 402](https://pinkflashbd.com/products/beauty-glazed-soft-phantom-6-color-concealer-palette-402-creamy-blendable-shades-for-flawless-coverage-highlighting-contouring): Get flawless skin with Beauty Glazed Soft Phantom 6 Color Concealer Palette 402 – conceal, correct, highlight & contour effortlessly. Shop now at PinkFlashBD!
-  Updated: 2026-12-07T11:39:05Z
+  Updated: 2026-12-13T16:18:50Z
   Vendor: Beauty Glazed
   Product Type: simple
   Availability: Available
@@ -436,7 +436,7 @@
   Image: https://cdn.shopify.com/s/files/1/0692/8662/5442/files/VcT4bOXkZZSSE2M5E0Y7ydlWAsEgs5IQiZLFa6E4_483b87aa-dabf-4b9f-b818-4ba071409527.jpg?v=1764411223
   Price: ৳199.00 BDT
 - [Technic Cheek Gel Blusher Shade-Angle | Pink Flash BD](https://pinkflashbd.com/products/technic-cheek-gel-blusher-shade-angle): GET effortless, luminous cheeks with Technic Gel Blush #Angel – light warm nude, smooth, long-lasting, cruelty-free, and perfect for a natural flush! Buy Now!
-  Updated: 2026-12-06T18:12:52Z
+  Updated: 2026-12-11T10:47:37Z
   Vendor: Technic
   Product Type: simple
   Availability: Available
@@ -485,35 +485,35 @@
   Image: https://cdn.shopify.com/s/files/1/0692/8662/5442/files/Handaiyanhaloshade1.jpg?v=1764481089
   Price: ৳359.00 BDT
 - [BOB Showy Smooth Eyeliner – Precise, Long-Lasting Definition](https://pinkflashbd.com/products/bob-showy-smooth-eyeliner-precise-long-lasting-definition): Draw precise, bold lines with BOB Showy Smooth Eyeliner – waterproof, smudge-proof, long-lasting. Buy now from PinkFlashBD!
-  Updated: 2026-12-07T18:05:57Z
+  Updated: 2026-12-12T19:01:56Z
   Vendor: BOB
   Product Type: simple
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0692/8662/5442/files/showyeyelinerwebsite2_918dba56-6794-4467-9adf-69617f9d4da0.webp?v=1764484933
   Price: ৳199.00 BDT
 - [BOB Keen Black 24 Hr Pencil Gel Eyeliner](https://pinkflashbd.com/products/bob-keen-black-24-hr-pencil-gel-eyeliner): Define your eyes with BOB Keen Black Gel Liner 3D Kajal – 1.5 g. Waterproof, long-lasting, creamy, and intensely black for all-day bold elegance. Shop now!
-  Updated: 2026-12-06T16:02:46Z
+  Updated: 2026-12-10T20:57:06Z
   Vendor: BOB
   Product Type: simple
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0692/8662/5442/files/keen1.jpg?v=1764505527
   Price: ৳149.00 BDT
 - [BOB AMAZING SLENDER MASCARA | Pink Flash BD](https://pinkflashbd.com/products/bob-amazing-slender-mascara): Enhance your lashes with BOB Amazing Slender Mascara – waterproof, smudge-proof, and long-lasting for fuller, curlier lashes. Shop now at PinkFlashBD!
-  Updated: 2026-12-07T12:47:06Z
+  Updated: 2026-12-14T16:49:39Z
   Vendor: BOB
   Product Type: simple
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0692/8662/5442/files/bobamazingslendermascaragoodpic.webp?v=1764505932
   Price: ৳249.00 BDT
 - [BOB Extreme Matte Eyeliner Sharp & Slim Eyeliner](https://pinkflashbd.com/products/bob-extreme-matte-eyeliner-sharp-slim-eyeliner): Discover BOB Extreme Matte Eyeliner Sharp & Slim – a waterproof, smudge-proof eyeliner for bold, precise eye looks. Shop now for ultra-matte perfection!
-  Updated: 2026-12-05T14:18:28Z
+  Updated: 2026-12-10T03:40:27Z
   Vendor: BOB
   Product Type: simple
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0692/8662/5442/files/extremematte3.webp?v=1764506750
   Price: ৳220.00 BDT
 - [Bob Liquid Eyeliner Lambskin Long Wearing & Waterproof](https://pinkflashbd.com/products/bob-liquid-eyeliner-lambskin-long-wearing-waterproof): Craft razor-sharp lines with Bob Lambskin Eyeliner — luxurious tip, intense black color, and all-day waterproof perfection. Shop Now from PinkFlashBD!
-  Updated: 2026-12-06T16:02:38Z
+  Updated: 2026-12-12T01:37:28Z
   Vendor: BOB
   Product Type: simple
   Availability: Available
@@ -534,21 +534,21 @@
   Image: https://cdn.shopify.com/s/files/1/0692/8662/5442/files/laikousunscreen.jpg?v=1764592327
   Price: ৳350.00 BDT
 - [Laikou Japan Sakura Cleanser – 50gm | Pink Flash BD](https://pinkflashbd.com/products/laikou-japan-sakura-cleanser-50gm): Revitalize your complexion with Laikou Sakura Cleanser — a brightening, pore-purifying formula that leaves skin luminous, and flawlessly refreshed. Shop Now!
-  Updated: 2026-12-02T07:38:16Z
+  Updated: 2026-12-14T02:57:27Z
   Vendor: Laikou
   Product Type: simple
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0692/8662/5442/files/cleanser2.jpg?v=1764592762
   Price: ৳220.00 BDT
 - [LAIKOU Matcha Deep Cleansing & Oil Control Mud Mask](https://pinkflashbd.com/products/laikou-matcha-mud-mask-deep-cleansing-oil-control-clay-mask): Detoxify your skin with Laikou Matcha Mud Mask — a pore-purifying, oil-controlling clay  that leaves your complexion clarified and refreshed. Shop Now!
-  Updated: 2026-12-02T13:46:48Z
+  Updated: 2026-12-13T08:41:06Z
   Vendor: Laikou
   Product Type: simple
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0692/8662/5442/files/matcha4.jpg?v=1764593116
   Price: ৳25.00 BDT
 - [LAIKOU Sakura Deep Cleansing Clay Mud Mask](https://pinkflashbd.com/products/laikou-sakura-mud-mask-deep-cleansing-brightening-hydrating-clay-mask): Reveal brighter, purified skin with Laikou Sakura Mud Mask—deep cleansing, oil control, and hydrating radiance powered by sakura extract and minerals. Buy Now!
-  Updated: 2026-12-05T12:02:17Z
+  Updated: 2026-12-13T08:41:06Z
   Vendor: Laikou
   Product Type: simple
   Availability: Available
@@ -576,7 +576,7 @@
   Image: https://cdn.shopify.com/s/files/1/0692/8662/5442/files/sheetmask3.jpg?v=1764595443
   Price: ৳55.00 BDT
 - [SADOER Real Rose Moisturizing Facial Sheet Mask](https://pinkflashbd.com/products/sadoer-real-rose-moisturizing-facial-mask-deep-hydrating-nourishing-sheet-mask): Hydrate and brighten your skin with SADOER Real Rose Sheet Mask — soothes, nourishes, and restores a soft, radiant glow. Shop Now at PinkFlashBD!
-  Updated: 2026-11-27T15:02:46Z
+  Updated: 2026-12-11T14:00:17Z
   Vendor: SADOER
   Product Type: simple
   Availability: Available
@@ -604,7 +604,7 @@
   Image: https://cdn.shopify.com/s/files/1/0692/8662/5442/files/1043022_laikou-sakura-serum-shrinks-pores-japan-extract-17ml.jpg?v=1764599283
   Price: ৳220.00 BDT
 - [BOB 24H Precision Liquid Eyeliner - Black](https://pinkflashbd.com/products/bob-24h-long-wearing-smudgeproof-precision-liquid-eyeliner-black): Create bold, flawless eyes with BOB 24H Precision Liquid Eyeliner – Black. Smudge-proof, waterproof, and long-lasting for all-day stunning looks. Buy Now!
-  Updated: 2026-12-03T11:38:56Z
+  Updated: 2026-12-14T06:38:36Z
   Vendor: BOB
   Product Type: simple
   Availability: Available
@@ -618,21 +618,21 @@
   Image: https://cdn.shopify.com/s/files/1/0692/8662/5442/files/swissbeautyloosepowder2.webp?v=1764680276
   Price: ৳549.00 BDT
 - [LMLTOP Organic Cotton Pads 80pcs | Pink Flash BD](https://pinkflashbd.com/products/lmltop-organic-80-pieces-cotton-pads): Gently cleanse and refresh your skin with LMLTOP Organic Cotton Pads – 100% organic, lint-free, eco-friendly, and perfect for sensitive skin. Shop Now!
-  Updated: 2026-12-02T03:57:46Z
+  Updated: 2026-12-14T12:33:21Z
   Vendor: LMLTop
   Product Type: simple
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0692/8662/5442/files/lmltopcotton.webp?v=1764829932
   Price: ৳199.00 BDT
 - [LMLTOP Professional Eyelash Curler | Pink Flash BD](https://pinkflashbd.com/products/lmltop-eyelash-curler): Lift and define your lashes instantly with LMLTOP Eyelash Curler – gentle silicone pads, ergonomic grip, and travel-friendly design. Shop now!
-  Updated: 2026-12-06T05:42:57Z
+  Updated: 2026-12-11T11:50:16Z
   Vendor: LMLTop
   Product Type: simple
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0692/8662/5442/files/LMLTOP-Eyelash-Curler.webp?v=1787564476
   Price: ৳150.00 BDT
 - [LMLTOP Professional Soft Makeup Sponge Blender](https://pinkflashbd.com/products/lmltop-beauty-blender): Achieve a flawless, streak-free finish with LMLTOP Beauty Puff – soft, reusable, travel-friendly, and perfect for powder, foundation, and blush. SHOP NOW!
-  Updated: 2026-12-07T18:01:38Z
+  Updated: 2026-12-12T22:06:36Z
   Vendor: LMLTop
   Product Type: simple
   Availability: Available
@@ -653,14 +653,14 @@
   Image: https://cdn.shopify.com/s/files/1/0692/8662/5442/files/nail.jpg?v=1764831394
   Price: ৳120.00 BDT
 - [Bamboo Professional 11Pcs Makeup Brush Set | Pink Flash BD](https://pinkflashbd.com/products/bamboo-professional-11pcs-makeup-brush-set): Professional-quality Bamboo Makeup Brush Set with 11 pieces, lightweight bamboo handles, non-shedding bristles, and a free premium bag. Shop Now!
-  Updated: 2026-12-07T12:47:06Z
+  Updated: 2026-12-12T08:16:27Z
   Vendor: Pink Flash BD
   Product Type: simple
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0692/8662/5442/files/Brush-4.jpg?v=1764838102
   Price: ৳380.00 BDT
 - [IMAGIC Perfect Radiance BB Powder 50g | Pink Flash BD](https://pinkflashbd.com/products/imagic-perfect-radiance-bb-powder-50g): Get a flawless, shine-free look with IMAGIC Perfect Radiance BB Powder. Mattifying, buildable coverage for all-day confidence. Shop now at PinkFlashBD!
-  Updated: 2026-12-01T21:49:36Z
+  Updated: 2026-12-14T17:08:56Z
   Vendor: IMAGIC
   Product Type: simple
   Availability: Available
@@ -674,21 +674,21 @@
   Image: https://cdn.shopify.com/s/files/1/0692/8662/5442/files/imagic-beauty-blender-makeup-sponge.jpg?v=1769667833
   Price: ৳150.00 BDT
 - [TRENDY Beauties Master Cleansing Cotton Pads 80pcs](https://pinkflashbd.com/products/tredndy-beauties-master-cleansing-cotton-pads-80pcs): Explore TRENDY Beauties Master Cleansing Cotton Pads 80pcs for your personal-care collection. Review the product details before use.
-  Updated: 2026-12-01T22:42:01Z
+  Updated: 2026-12-13T19:13:06Z
   Vendor: Trendy Beauties
   Product Type: simple
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0692/8662/5442/files/trendy-beauties-master-cleansing-cotton-pads-80pcs.jpg?v=1769606896
   Price: ৳160.00 BDT
 - [COSRX Salicylic Acid Daily Gentle Cleanser 150ml](https://pinkflashbd.com/products/cosrx-salicylic-acid-daily-gentle-cleanser-150-ml): Shop COSRX Salicylic Acid Daily Gentle Cleanser (150 ml) to deeply cleanse pores, reduce acne, and control oil without irritation. Buy now for clearer skin!
-  Updated: 2026-12-01T23:28:42Z
+  Updated: 2026-12-09T10:14:35Z
   Vendor: COSRX
   Product Type: simple
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0692/8662/5442/files/cosrx-salicylic-acid-daily-gentle-cleanser-150ml.webp?v=1769606262
   Price: ৳990.00 BDT
 - [COSRX Salicylic Acid Daily Gentle Cleanser 50ml](https://pinkflashbd.com/products/cosrx-salicylic-acid-daily-gentle-cleanser-50ml): Buy COSRX Salicylic Acid Daily Gentle Cleanser 50ml for acne control, oil balance, and gentle exfoliation. Ideal for oily & acne-prone skin. Order now!
-  Updated: 2026-12-06T18:12:54Z
+  Updated: 2026-12-14T11:18:26Z
   Vendor: COSRX
   Product Type: simple
   Availability: Available
@@ -744,14 +744,14 @@
   Image: https://cdn.shopify.com/s/files/1/0692/8662/5442/files/swiss-beauty-3-in-1-eyebrow-palette-shade-02.webp?v=1769593044
   Price: ৳522.00 BDT
 - [Garnier Micellar Cleansing Water Makeup Remover 125ml](https://pinkflashbd.com/products/garnier-skin-active-micellar-clear-water-125ml): Cleanse and remove makeup instantly with Garnier Micellar Clear Water 125ml. No rinse, gentle, hydrating & perfect for sensitive skin. Buy now!
-  Updated: 2026-12-05T10:17:07Z
+  Updated: 2026-12-13T16:31:24Z
   Vendor: Garnier
   Product Type: simple
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0692/8662/5442/files/b581cfc8-40cb-48a0-b0d8-d6de8b049a8c.jpg?v=1796018070
   Price: ৳450.00 BDT
 - [Essence I Love Extreme Crazy Volume Mascara](https://pinkflashbd.com/products/essence-i-love-extreme-crazy-volume-mascara): Get dramatic, bold lashes with Essence I Love Extreme Crazy Volume Mascara. Intense black, long-lasting volume at a budget-friendly price. Shop now!
-  Updated: 2026-12-07T16:33:27Z
+  Updated: 2026-12-12T11:53:08Z
   Vendor: Essence
   Product Type: simple
   Availability: Available
@@ -786,7 +786,7 @@
   Image: https://cdn.shopify.com/s/files/1/0692/8662/5442/files/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC85NDA2MlwvOTQwNjItU3RyZWF4LUhhaXItU2VydW0tVml0YWxpemVkLTEtZWJpbnJ6LndlYnAiLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjEwMDAsI.jpg?v=1793778892
   Price: ৳550.00 BDT
 - [Streax Professional Vitariche Gloss Hair Serum](https://pinkflashbd.com/products/streax-professional-vitariche-gloss-hair-serum): Get salon-glossy hair with Streax Professional Vitariche Gloss Hair Serum. Enriched with macadamia oil & vitamin E for shine and frizz control. Buy now!
-  Updated: 2026-12-05T02:06:36Z
+  Updated: 2026-12-09T18:41:36Z
   Vendor: Streax
   Product Type: simple
   Availability: Available
@@ -800,35 +800,35 @@
   Image: https://cdn.shopify.com/s/files/1/0692/8662/5442/files/swiss-beauty-select-blur-it-all-primer.webp?v=1769265803
   Price: ৳620.00 BDT
 - [Sweet Mint 3 Color Concealer Palette | Pink Flash BD](https://pinkflashbd.com/products/sweet-mint-3-color-concealer-palette-9gm): Get flawless, full-coverage skin instantly with Sweet Mint 3 Colour Concealer Palette—lightweight shades to hide dark circles, spots & redness. Buy Now!
-  Updated: 2026-12-05T12:42:43Z
+  Updated: 2026-12-10T07:18:07Z
   Vendor: Sweet Mint
   Product Type: simple
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0692/8662/5442/files/sweet-mint-3-color-concealer-palette-9g.webp?v=1769266558
   Price: ৳145.00 BDT
 - [IMAGIC Multiuse Cream Foundation & Blush Palette](https://pinkflashbd.com/products/imagic-professional-blush-contour-concealer-palette-12-cream-shades): Buy IMAGIC Professional 12-Shade Cream Palette at Pink Flash BD. Includes blush, contour & concealer shades for easy blending & a flawless makeup finish.
-  Updated: 2026-12-05T13:38:42Z
+  Updated: 2026-12-13T16:18:37Z
   Vendor: IMAGIC
   Product Type: simple
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0692/8662/5442/files/imagic-professional-blush-contour-and-concealer-palette-12-cream-shades-01.webp?v=1768126151
   Price: ৳750.00 BDT
 - [IMAGIC Mix & Blend Duraline Makeup Transformer](https://pinkflashbd.com/products/imagic-professional-cosmetics-mix-blend-duraline): Buy IMAGIC Duraline Mix & Blend at Pink Flash BD. Transform powders into liquids, revive dried makeup & create waterproof eyeliner, lip color & more.
-  Updated: 2026-12-06T05:24:28Z
+  Updated: 2026-12-12T18:42:27Z
   Vendor: IMAGIC
   Product Type: simple
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0692/8662/5442/files/Duraline-Poster-with-Pink-Flash-BD-Lockup.png?v=1796043823
   Price: ৳380.00 BDT
 - [LMLTOP Exfoliating Bath Gloves | Pink Flash BD](https://pinkflashbd.com/products/lmltop-exfoliating-bath-gloves): Buy LMLTOP Exfoliating Bath Gloves today for deep cleansing, smooth skin, and spa-like exfoliation at home—gentle yet effective for all skin types. Shop Now!
-  Updated: 2026-12-07T15:45:26Z
+  Updated: 2026-12-09T13:11:10Z
   Vendor: LMLTop
   Product Type: simple
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0692/8662/5442/files/2_3482b23f-4f7c-4800-9c26-c325b98b28ea.jpg?v=1766640782
   Price: ৳109.00 BDT
 - [Essence Lash Princess False Lash Effect Mascara - Deep Black](https://pinkflashbd.com/products/essence-lash-princess-false-lash-effect-mascara): Buy Essence Lash Princess False Effect Mascara (Green) at Pink Flash BD. Dramatic volume & length for a false lash look. Smudge-proof & cruelty-free.
-  Updated: 2026-12-02T07:24:56Z
+  Updated: 2026-12-13T19:35:16Z
   Vendor: Essence
   Product Type: simple
   Availability: Available
@@ -842,14 +842,14 @@
   Image: https://cdn.shopify.com/s/files/1/0692/8662/5442/files/essence-lash-princess-false-lash-effect-waterproof-mascara-01.jpg?v=1768109553
   Price: ৳510.00 BDT
 - [Vaseline Intensive Care Cocoa Radiant Body Oil 200ml](https://pinkflashbd.com/products/vaseline-intensive-care-cocoa-radiant-body-oil-with-pure-cocoa-butter-200ml): Restore your skin’s natural glow today! Vaseline Cocoa Radiant Body Oil deeply nourishes dry skin with cocoa butter for soft, radiant results. Shop Now!
-  Updated: 2026-12-04T02:25:06Z
+  Updated: 2026-12-10T08:00:05Z
   Vendor: Vaseline
   Product Type: simple
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0692/8662/5442/files/24163.png?v=1766642877
   Price: ৳1,190.00 BDT
 - [Christian Dean Secret Tone Up Sun Cream SPF50+](https://pinkflashbd.com/products/christian-dean-secret-tone-up-sun-cream): Shop the Christian Dean Secret Tone Up Sun Cream at Pink Flash BD. Korean 3-in-1 SPF50+ PA+++ sunscreen for UV protection, instant brightening & moisturizing.
-  Updated: 2026-12-07T18:01:38Z
+  Updated: 2026-12-12T10:50:16Z
   Vendor: Christian Dean
   Product Type: simple
   Availability: Available
@@ -891,35 +891,35 @@
   Image: https://cdn.shopify.com/s/files/1/0692/8662/5442/files/imagic-long-wear-liquid-eyeliner-shade-e02-shiny-finish-01.webp?v=1768129052
   Price: ৳270.00 BDT
 - [MAANGE Powder Puff | Pink Flash BD](https://pinkflashbd.com/products/maange-powder-puff): Perfect your makeup effortlessly! MAANGE Powder Puff Set delivers smooth blending, precise application, and reusable quality—shop now!
-  Updated: 2026-12-05T15:38:27Z
+  Updated: 2026-12-14T18:36:16Z
   Vendor: Maange
   Product Type: simple
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0692/8662/5442/files/14.jpg?v=1766686381
   Price: ৳45.00 BDT
 - [IMAGIC Giant Brush Perfect Mascara | Pink Flash BD](https://pinkflashbd.com/products/imagic-giant-brush-perfect-mascara): Get bold, voluminous lashes instantly! IMAGIC Giant Brush Mascara delivers clump-free volume, intense black color, and all-day waterproof wear. Buy Now!
-  Updated: 2026-12-05T14:17:12Z
+  Updated: 2026-12-14T17:08:57Z
   Vendor: IMAGIC
   Product Type: simple
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0692/8662/5442/files/images_3632417f-0e46-4018-be29-daea50404dbe.jpg?v=1766686766
   Price: ৳199.00 BDT
 - [Wet n Wild Photo Focus Matte Setting Spray 45ml](https://pinkflashbd.com/products/wet-n-wild-photo-focus-matte-finish-setting-spray): Lock your makeup in place all day! Wet n Wild Photo Focus Matte Setting Spray controls shine, prevents smudging, and keeps makeup flawless for hours. Buy Now!
-  Updated: 2026-12-06T18:22:55Z
+  Updated: 2026-12-11T20:43:17Z
   Vendor: Wet n wild
   Product Type: simple
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0692/8662/5442/files/wet-n-wild-photo-focus-matte-setting-spray-matte-appeal.jpg?v=1766687157
   Price: ৳390.00 BDT
 - [HANDAIYAN 12-Piece Matte Liquid Lipstick Set](https://pinkflashbd.com/products/handaiyan-12-piece-lipstick-set): Upgrade your lip wardrobe instantly! HANDAIYAN 12-Piece Lipstick Set delivers rich matte shades, long wear, and smooth comfort for every occasion. Buy Now!
-  Updated: 2026-12-01T23:01:32Z
+  Updated: 2026-12-13T17:38:06Z
   Vendor: HANDAIYAN
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0692/8662/5442/files/HANDAIYAN-12-piece-lipstick-set.webp?v=1766687408
   Price: ৳699.00 BDT
 - [IMAGIC HD High Definition Foundation | Pink Flash BD](https://pinkflashbd.com/products/imagic-hd-high-definition-foundation-shade-25): Create your makeup base with IMAGIC HD High Definition Foundation. Apply and blend to suit your look.
-  Updated: 2026-12-01T21:38:47Z
+  Updated: 2026-12-14T10:22:16Z
   Vendor: IMAGIC
   Product Type: variable
   Availability: Available
@@ -949,7 +949,7 @@
     Image: https://cdn.shopify.com/s/files/1/0692/8662/5442/files/imagic-hd-foundation-shade-25-sand-beige.jpg?v=1784633776
     Price: ৳480.00 BDT
 - [BIRTHDAY Eyelash Glue | Pink Flash BD](https://pinkflashbd.com/products/birthday-eyelash-glue): Get flawless lashes instantly with BIRTHDAY Eyelash Glue! Waterproof, quick-dry, clear adhesive for professional and beginner-friendly false lash glue. Buy Now!
-  Updated: 2026-12-01T23:21:07Z
+  Updated: 2026-12-12T23:37:06Z
   Vendor: Birthday
   Product Type: simple
   Availability: Available
@@ -977,7 +977,7 @@
   Image: https://cdn.shopify.com/s/files/1/0692/8662/5442/files/images_10_d3bdcd25-4b9a-498f-9396-51a18c1fb217.jpg?v=1792100539
   Price: ৳460.00 BDT
 - [COSRX Advanced Snail 96 Mucin Power Essence (100ml)](https://pinkflashbd.com/products/cosrx-advanced-snail-96-mucin-power-essence): Repair, hydrate, and brighten your skin with COSRX Advanced Snail 96 Mucin Power Essence. Reduce wrinkles, scars, and dark spots. Shop at PinkFlashBD!
-  Updated: 2026-11-22T03:28:08Z
+  Updated: 2026-12-12T18:42:27Z
   Vendor: COSRX
   Product Type: simple
   Availability: Available
@@ -991,7 +991,7 @@
   Image: https://cdn.shopify.com/s/files/1/0692/8662/5442/files/ea639ba3-9366-43f4-94e6-fda3b09850c7.jpg?v=1796042058
   Price: ৳320.00 BDT
 - [Beauty Glazed Nose Pore Strips | Pink Flash BD](https://pinkflashbd.com/products/beauty-glazed-nose-pore-strips): Clear blackheads instantly with Beauty Glazed Nose Pore Strips! Deep-clean pores, control oil, and reveal smoother skin in just 10–15 minutes. Buy Now!
-  Updated: 2026-12-07T16:33:30Z
+  Updated: 2026-12-14T11:18:26Z
   Vendor: Beauty Glazed
   Product Type: simple
   Availability: Available
@@ -1005,7 +1005,7 @@
   Image: https://cdn.shopify.com/s/files/1/0692/8662/5442/files/moisturizer_50gm.jpg?v=1767178324
   Price: ৳900.00 BDT
 - [COSRX Advanced Snail 92 All In One Cream (100g)](https://pinkflashbd.com/products/cosrx-advanced-snail-92-all-in-one-cream-100gm): Shop COSRX Snail 92 All In One Cream today! Deep hydration, skin repair & anti-aging care with 92% snail mucin for radiant, healthy skin.
-  Updated: 2026-11-22T05:46:47Z
+  Updated: 2026-12-12T18:42:27Z
   Vendor: COSRX
   Product Type: simple
   Availability: Available
@@ -1173,7 +1173,7 @@
   Image: https://cdn.shopify.com/s/files/1/0692/8662/5442/files/missha-essence-sun-block-50ml.jpg?v=1767283257
   Price: ৳1,150.00 BDT
 - [Technic Water-Resistant Liquid Eyeliner – Black](https://pinkflashbd.com/products/technic-water-resistant-liquid-eyeliner-black): Define your eyes instantly with Technic Water-Resistant Liquid Eyeliner! Smudge-proof black pigment, smooth glide, and all-day waterproof wear. Buy Now!
-  Updated: 2026-12-01T23:30:11Z
+  Updated: 2026-12-13T06:50:05Z
   Vendor: Pink Flash BD
   Product Type: simple
   Availability: Available
@@ -1201,7 +1201,7 @@
   Image: https://cdn.shopify.com/s/files/1/0692/8662/5442/files/ponds-magic-bb-powder-50-g.jpg?v=1767446096
   Price: ৳360.00 BDT
 - [Pond's Perfect Radiance BB Translucent Powder 50g](https://pinkflashbd.com/products/pond-s-perfect-radiance-bb-translucent-powder-50-g): Add Pond's Perfect Radiance BB Translucent Powder 50g to your face-makeup routine. Apply to suit your preferred look.
-  Updated: 2026-12-06T06:06:55Z
+  Updated: 2026-12-14T18:36:16Z
   Vendor: Pond’s
   Product Type: simple
   Availability: Available
@@ -1215,28 +1215,28 @@
   Image: https://cdn.shopify.com/s/files/1/0692/8662/5442/files/Watermelon_832c8f5d-b0ff-43ae-852b-51ec1bd47431.jpg?v=1790403841
   Price: ৳259.00 BDT
 - [Pond's Pinkish Glow Translucent Facial Powder](https://pinkflashbd.com/products/ponds-pinkish-glow-translucent-facial-powder-50g): Pond's Pinkish Glow Translucent Powder 50g adds a healthy pinkish radiance. Sets makeup, controls oil, and gives a natural flush. Buy now at Pink Flash BD.
-  Updated: 2026-12-02T13:25:50Z
+  Updated: 2026-12-11T06:36:26Z
   Vendor: Pond’s
   Product Type: simple
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0692/8662/5442/files/Pink-Week-Glow-Powder-Offer.png?v=1795960141
   Price: ৳259.00 BDT
 - [Pond's Dual Acne & Oil Solution Powder](https://pinkflashbd.com/products/pond-s-dual-acne-oil-solution-ultra-matte-facial-powder-50gm): POND'S Dual Acne & Oil Solution Matte Powder 50g controls oil, fights acne & gives a flawless matte finish. Dermatologically tested. Buy now at Pink Flash BD.
-  Updated: 2026-12-02T15:13:10Z
+  Updated: 2026-12-13T13:42:37Z
   Vendor: Pond’s
   Product Type: simple
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0692/8662/5442/files/Pond_s-Mint-Acne-Solution--Poster.png?v=1795961114
   Price: ৳259.00 BDT
 - [Pond's Blurring Filler Transparent Powder](https://pinkflashbd.com/products/pond-s-blurring-filler-transparent-powder): Add Pond's Blurring Filler Transparent Powder to your face-makeup routine. Apply to suit your preferred look.
-  Updated: 2026-12-06T01:45:23Z
+  Updated: 2026-12-14T10:34:05Z
   Vendor: Pond’s
   Product Type: simple
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0692/8662/5442/files/Pond_s-powder-poster-with--tag.png?v=1795961504
   Price: ৳259.00 BDT
 - [Pond's 3D Hya Korean Glow Powder 50g](https://pinkflashbd.com/products/ponds-3d-hya-korean-glow-powder-50g): Complete your face-makeup routine with Pond's 3D Hya Korean Glow Powder 50g, a translucent powder for your preferred finish.
-  Updated: 2026-12-06T06:41:52Z
+  Updated: 2026-12-14T15:42:57Z
   Vendor: Pond’s
   Product Type: simple
   Availability: Available
@@ -1264,7 +1264,7 @@
   Image: https://cdn.shopify.com/s/files/1/0692/8662/5442/files/fasmc-bath-salts.jpg?v=1767537440
   Price: ৳499.00 BDT
 - [3W Intensive UV Sunblock SPF 50+ PA+++ 70ml | Pink Flash BD](https://pinkflashbd.com/products/3w-intensive-uv-sunblock-70ml): Include 3W Intensive UV Sunblock SPF 50+ PA+++ 70ml in your daytime skincare routine. Apply as directed on the label.
-  Updated: 2026-12-04T14:11:51Z
+  Updated: 2026-12-12T17:07:18Z
   Vendor: 3W Clinic
   Product Type: simple
   Availability: Available
@@ -1439,14 +1439,14 @@
   Image: https://cdn.shopify.com/s/files/1/0692/8662/5442/files/swiss-beauty-matte-liquid-lipstick-shade-19-deep-maroon.webp?v=1769065042
   Price: ৳335.00 BDT
 - [MARS Oil Blotter Gel Compact – Poreless Matte Finish](https://pinkflashbd.com/products/mars-oil-blotter-gel-compact): Vanquish shine instantly! Buy the MARS Oil Blotter Gel Compact for expert sebum control, poreless matte finish and all-day freshness. Shop the ultimate oil fix!
-  Updated: 2026-12-06T07:33:16Z
+  Updated: 2026-12-14T23:20:27Z
   Vendor: MARS
   Product Type: simple
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0692/8662/5442/files/mars-oil-blotter-gel-compact.webp?v=1769065616
   Price: ৳499.00 BDT
 - [MARS Steal the  Makeup Setting Spray](https://pinkflashbd.com/products/mars-steal-the--makeup-fixer): Secure your glow! Shop MARS Steal the  Makeup Fixer for an 8-hour dewy hold and moisture-rich base. Buy now for a seamless, smudge-free, and radiant finish!
-  Updated: 2026-12-01T21:52:12Z
+  Updated: 2026-12-14T11:57:56Z
   Vendor: MARS
   Product Type: simple
   Availability: Available
@@ -1460,28 +1460,28 @@
   Image: https://cdn.shopify.com/s/files/1/0692/8662/5442/files/mars-skyliner-liquid-eyeliner-intense-black.webp?v=1768980868
   Price: ৳390.00 BDT
 - [Ponds BB+ Cream – Shade Ivory | Pink Flash BD](https://pinkflashbd.com/products/ponds-bb-cream-instant-spot-coverage-light-make-up-shade-ivory): Brighten your skin instantly with Pond’s BB Cream Ivory. Lightweight coverage, dark spot care & SPF 30 PA protection—shop now for flawless glow!
-  Updated: 2026-12-07T18:05:54Z
+  Updated: 2026-12-14T23:20:26Z
   Vendor: Pond’s
   Product Type: simple
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0692/8662/5442/files/Pond_s-Ivory-BB-Cream-Pink-Week.png?v=1795959685
   Price: ৳299.00 BDT
 - [BOB Fast Dense Mascara – Volume & Length Waterproof Mascara](https://pinkflashbd.com/products/bob-fast-dense-mascara): Shop BOB Fast Dense Mascara for bold volume, rich black intensity & smudge-proof wear. Lift, lengthen, and define lashes effortlessly.
-  Updated: 2026-12-06T08:17:27Z
+  Updated: 2026-12-13T16:25:37Z
   Vendor: BOB
   Product Type: simple
   Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0692/8662/5442/files/Infinite-Charm_-Midnight-Eye-Editorial.png?v=1796037622
+  Image: https://cdn.shopify.com/s/files/1/0692/8662/5442/files/bob-fast-dense-mascara-waterproof-black.jpg?v=1768885774
   Price: ৳275.00 BDT
 - [Essence Lash & Brow Gel Mascara | Pink Flash BD](https://pinkflashbd.com/products/essence-lash-brow-gel-mascara-clear-2-in-1-long-lasting-brow-setter-lash-nourisher-9ml-pink-flash-bd): Transform your lashes instantly with essence Lash Princess Mascara—dramatic volume, bold length, clump-free wear, and a false-lash effect all day. Buy Now!
-  Updated: 2026-12-07T06:56:26Z
+  Updated: 2026-12-08T14:05:27Z
   Vendor: Essence
   Product Type: simple
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0692/8662/5442/files/Lash_Brow_Gel_open_479f1e7a-c063-41bd-9cfa-72b04a85bd98.webp?v=1790405233
   Price: ৳650.00 BDT
 - [Trendy Beauties Master Blender | Pink Flash BD](https://pinkflashbd.com/products/trendy-beauties-master-blender-professional-teardrop-makeup-sponge-for-flawless-blending-pink-flash-bd): Achieve a flawless, airbrushed complexion with Trendy Beauties Master Blender—ultra-soft blending, seamless coverage, and pro-level makeup results. Buy Now.
-  Updated: 2026-11-23T09:16:31Z
+  Updated: 2026-12-13T11:01:57Z
   Vendor: Trendy Beauties
   Product Type: simple
   Availability: Available
@@ -1509,7 +1509,7 @@
   Image: https://cdn.shopify.com/s/files/1/0692/8662/5442/files/ice-roller-for-neck-face-eyes-massager-face-and-eye-puffiness_400.webp?v=1769616328
   Price: ৳350.00 BDT
 - [MARS Zero Primer | Pink Flash BD](https://pinkflashbd.com/products/mars-zero-primer-pore-perfecting-silicone-based-primer-for-smooth-matte-skin): Create a flawless base with MARS Zero Primer. This primer smooths texture and extends makeup wear for all-day perfection. Shop now for a poreless, matte finish!
-  Updated: 2026-12-07T05:24:27Z
+  Updated: 2026-12-12T17:10:25Z
   Vendor: MARS
   Product Type: simple
   Availability: Available
@@ -1523,7 +1523,7 @@
   Image: https://cdn.shopify.com/s/files/1/0692/8662/5442/files/mars-pore-filling-primer-pore--mattifying.webp?v=1771343658
   Price: ৳399.00 BDT
 - [Maange Eyelash Curler | Pink Flash BD](https://pinkflashbd.com/products/maange-eyelash-curler-professional-lash-curling-tool-for-eye-makeup): Lift and curl your lashes with the Maange Eyelash Curler. Gentle, and long-lasting curl performance for all eye shapes. Shop now for salon-style lashes at home!
-  Updated: 2026-12-06T19:01:07Z
+  Updated: 2026-12-13T06:53:36Z
   Vendor: Maange
   Product Type: simple
   Availability: Available
@@ -1551,7 +1551,7 @@
   Image: https://cdn.shopify.com/s/files/1/0692/8662/5442/files/mars_dark_magic_blush_front.webp?v=1774173484
   Price: ৳469.00 BDT
 - [MARS Double Trouble Two-in-One Mascara | Pink Flash BD](https://pinkflashbd.com/products/mars-double-trouble-two-in-one-mascara): Shop now for bold, fuller lashes! Discover MARS Two-in-One Mascara—lengthen, volumize & curl with dual wands. Smudge-proof, water-resistant glam in one.
-  Updated: 2026-12-07T18:10:36Z
+  Updated: 2026-12-14T11:57:56Z
   Vendor: MARS
   Product Type: simple
   Availability: Available
@@ -1565,7 +1565,7 @@
   Image: https://cdn.shopify.com/s/files/1/0692/8662/5442/files/mars_kajal_blue_high_tide.webp?v=1774175483
   Price: ৳399.00 BDT
 - [MARS Smooth Glide Kajal – 03 Velour Black | Pink Flash BD](https://pinkflashbd.com/products/mars-smooth-glide-kajal-03-velour-black): Shop now for bold definition! MARS Smooth Glide Kajal Velour Black offers intense pigment, smudge-proof, waterproof & long-lasting perfection. Buy Now!
-  Updated: 2026-12-04T15:29:16Z
+  Updated: 2026-12-08T17:50:36Z
   Vendor: MARS
   Product Type: simple
   Availability: Available
@@ -1621,14 +1621,14 @@
   Image: https://cdn.shopify.com/s/files/1/0692/8662/5442/files/mars_micro_precision_eyebrow_brown.webp?v=1775489103
   Price: ৳299.00 BDT
 - [W7 The Dewy Fixer Makeup Setting Spray (60ml)](https://pinkflashbd.com/products/w7-the-dewy-fixer-makeup-setting-spray-60ml): Shop Now W7 Dewy Fixer Setting Spray – Ultra-fine mist that locks makeup, prevents smudging & delivers a radiant, dewy glow for all-day perfection.
-  Updated: 2026-12-05T04:05:06Z
+  Updated: 2026-12-14T15:07:58Z
   Vendor: W7
   Product Type: simple
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0692/8662/5442/files/w7_dewy_spray.jpg?v=1775904074
   Price: ৳470.00 BDT
 - [Wet n Wild Photo Focus Matte Face Primer (25ml)](https://pinkflashbd.com/products/wet-n-wild-photo-focus-matte-face-primer-25ml): Shop Now Wet n Wild Matte Primer – Lightweight formula that blurs pores, controls oil & creates a smooth matte base for long-lasting flawless makeup. Buy Now!
-  Updated: 2026-12-06T16:55:28Z
+  Updated: 2026-12-12T11:11:35Z
   Vendor: Wet n wild
   Product Type: simple
   Availability: Available
@@ -1649,7 +1649,7 @@
   Image: https://cdn.shopify.com/s/files/1/0692/8662/5442/files/dot_n_key_cica_moisturizer_2.jpg?v=1776002368
   Price: ৳950.00 BDT
 - [MARS Take A Glow Strobe Cream - 02 Light Beam](https://pinkflashbd.com/products/mars-take-a-glow-illuminating-primer-strobe-cream-shade-02-light-beam): Get your glow instantly! Shop MARS Take A Glow Primer & Strobe Cream (Light Beam) for hydrated, radiant skin with a soft-focus luminous finish. Buy Now!
-  Updated: 2026-12-07T15:45:26Z
+  Updated: 2026-12-09T09:29:25Z
   Vendor: MARS
   Product Type: simple
   Availability: Available
@@ -1663,7 +1663,7 @@
   Image: https://cdn.shopify.com/s/files/1/0692/8662/5442/files/imagic_multi_functional_mascara_blue.jpg?v=1776388167
   Price: ৳320.00 BDT
 - [LAIKOU Whitening Sunscreen SPF50+ PA+ – 30gm | Pink Flash BD](https://pinkflashbd.com/products/laikou-whitening-sunscreen-spf50-pa-30gm): Protect and glow effortlessly! Shop LAIKOU Whitening Sunscreen SPF50+ PA+ for UV defense, hydration & a bright, smooth finish all day.
-  Updated: 2026-11-22T08:43:47Z
+  Updated: 2026-12-10T05:42:06Z
   Vendor: Laikou
   Product Type: simple
   Availability: Available
@@ -1677,49 +1677,49 @@
   Image: https://cdn.shopify.com/s/files/1/0692/8662/5442/files/Luxury-Sakura-Eye-Cream-in-Pearl-Cradle.png?v=1796121347
   Price: ৳230.00 BDT
 - [LAIKOU Refreshing Sunscreen SPF50 PA+++ – 50gm](https://pinkflashbd.com/products/laikou-refreshing-sunscreen-spf50-pa-50gm): Shield and brighten your skin today! Shop LAIKOU Refreshing Sunscreen SPF50 PA+++ for UV defense, hydration & a radiant, non-greasy finish.
-  Updated: 2026-11-24T11:06:01Z
+  Updated: 2026-12-13T00:27:48Z
   Vendor: Laikou
   Product Type: simple
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0692/8662/5442/files/Laikou-Refreshing-Sunscreen-SPF50-PA-50g.jpg?v=1777728586
   Price: ৳299.00 BDT
 - [BioAqua 24K Gold Skin Care Facial Serum-30ml | Pink Flash BD](https://pinkflashbd.com/products/bioaqua-24k-gold-moisturizing-and-beautifying-essence-30ml): Reawaken your glow today! Shop BIOAQUA 24K Gold Essence Serum to hydrate, smooth wrinkles & reveal luminous, youthful skin.
-  Updated: 2026-12-04T02:25:06Z
+  Updated: 2026-12-14T06:38:58Z
   Vendor: Bioaqua
   Product Type: simple
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0692/8662/5442/files/stock_clearance.png?v=1786358280
   Price: ৳99.00 BDT
 - [LAIKOU Eggplant Deep Purifying Mud Mask](https://pinkflashbd.com/products/laikou-eggplant-mud-mask-deep-purifying-acne-care-): Purify and perfect your skin today! Shop LAIKOU Eggplant Mud Mask to clear acne, unclog pores & reveal smooth, radiant skin effortlessly.
-  Updated: 2026-12-06T15:40:07Z
+  Updated: 2026-12-11T16:52:26Z
   Vendor: Laikou
   Product Type: simple
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0692/8662/5442/files/laikou_eggplant_mud_mask_single.jpg?v=1777826436
   Price: ৳19.00 BDT
 - [Bioaqua Avocado Moisturizing Mask | Pink Flash BD](https://pinkflashbd.com/products/bioaqua-avocado-moisturizing-mask): Quench your skin with rich hydration today! Shop BIOAQUA Avocado Mask to nourish, soften & revive dull, dehydrated skin instantly.
-  Updated: 2026-12-05T08:41:36Z
+  Updated: 2026-12-13T06:50:05Z
   Vendor: Bioaqua
   Product Type: simple
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0692/8662/5442/files/bioaqua-avocado-moisturizing-mask-25g-1.jpg?v=1777826995
   Price: ৳55.00 BDT
 - [BIOAQUA Rose Essence Moisturizing Facial Sheet Mask](https://pinkflashbd.com/products/bioaqua-rose-essence-moisturizing-tender-skin-face-sheet-mask): Indulge your skin in floral luxury today! Shop BIOAQUA Rose Essence Mask to hydrate, soften & reveal a radiant, velvety glow instantly.
-  Updated: 2026-12-04T14:14:42Z
+  Updated: 2026-12-12T13:21:07Z
   Vendor: Bioaqua
   Product Type: simple
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0692/8662/5442/files/b-4.jpg?v=1784706248
   Price: ৳55.00 BDT
 - [BIOAQUA Cucumber Deep Moisturizing Facial Sheet Mask](https://pinkflashbd.com/products/bioaqua-cucumber-deep-moisturizing-facial-sheet-mask): Refresh and hydrate your skin instantly! Shop BIOAQUA Cucumber Centella Mask to soothe, moisturize & reveal soft, radiant skin today.
-  Updated: 2026-12-07T05:24:26Z
+  Updated: 2026-12-11T14:00:14Z
   Vendor: Bioaqua
   Product Type: simple
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0692/8662/5442/files/bioaqua_cucumber_sheet_mask_4.png?v=1777827857
   Price: ৳55.00 BDT
 - [BIOAQUA Strawberry Tender & Smooth Facial Mask](https://pinkflashbd.com/products/bioaqua-strawberry-tender-smooth-facial-mask): Glow with fruity freshness today! Shop BIOAQUA Strawberry Mask to smooth, hydrate & brighten your skin for a soft, radiant finish instantly.
-  Updated: 2026-12-06T15:39:55Z
+  Updated: 2026-12-13T08:40:56Z
   Vendor: Bioaqua
   Product Type: simple
   Availability: Available
@@ -1733,7 +1733,7 @@
   Image: https://cdn.shopify.com/s/files/1/0692/8662/5442/files/Some-By-Mi-AHA-BHA-PHA-14-Days-Super-Miracle-Spot-All-Kill-Cream-30ml-Price-In-Bangladesh.jpg?v=1778819077
   Price: ৳990.00 BDT
 - [PINKFLASH Makeup Brush Cleaner | Pink Flash BD](https://pinkflashbd.com/products/pinkflash-makeup-brush-cleaner): Keep your brushes flawlessly clean today! Shop PINKFLASH PF-T13 Brush Cleaner for quick dry & deep wash cleaning with durable, travel-friendly design.
-  Updated: 2026-12-05T08:50:45Z
+  Updated: 2026-12-09T13:11:46Z
   Vendor: Pink Flash
   Product Type: simple
   Availability: Available
@@ -1747,7 +1747,7 @@
   Image: https://cdn.shopify.com/s/files/1/0692/8662/5442/files/ireneda_eyebrow_brush.webp?v=1778821452
   Price: ৳99.00 BDT
 - [Essence Lash Princess Sculpted Volume Mascara](https://pinkflashbd.com/products/essence-lash-princess-sculpted-volume-mascara): Get bold, sculpted lashes instantly! Shop Essence Lash Princess Sculpted Volume Mascara for dramatic volume, definition, and long-lasting wear.
-  Updated: 2026-12-01T21:52:13Z
+  Updated: 2026-12-11T17:23:26Z
   Vendor: Essence
   Product Type: simple
   Availability: Available
@@ -2020,7 +2020,7 @@
   Image: https://cdn.shopify.com/s/files/1/0692/8662/5442/files/nature-beauty-jasmine-dew-air-freshener.jpg?v=1781012157
   Price: ৳325.00 BDT
 - [Nature Beauty Pink Rose Lip Balm (3.4g) | Pink Flash BD](https://pinkflashbd.com/products/nature-beauty-pink-rose-lip-balm-3-4g): Buy Nature Beauty Pink Rose Lip Balm 3.4g. Moisturizes, protects with SPF 15 & gives soft pink tint for smooth, hydrated, healthy lips.
-  Updated: 2026-11-24T11:50:46Z
+  Updated: 2026-12-13T23:00:47Z
   Vendor: Nature Beauty
   Product Type: simple
   Availability: Available
@@ -2041,7 +2041,7 @@
   Image: https://cdn.shopify.com/s/files/1/0692/8662/5442/files/Sadoer-22894-Hydrating-Multicare-Mask-Blueberry.jpg?v=1783146727
   Price: ৳55.00 BDT
 - [SADOER Black Bean Beauty Moisturizer Facial Sheet Mask](https://pinkflashbd.com/products/sadoer-black-bean-beauty-moisturizer-facial-sheet-mask): SADOER Black Bean Beauty Moisturizer Facial Sheet Mask for deep hydration, nourishment, and smoother skin. Suitable for all skin types. Shop now!
-  Updated: 2026-12-01T21:41:07Z
+  Updated: 2026-12-09T13:35:56Z
   Vendor: SADOER
   Product Type: simple
   Availability: Available
@@ -2090,7 +2090,7 @@
   Image: https://cdn.shopify.com/s/files/1/0692/8662/5442/files/bronzer.jpg?v=1792225455
   Price: ৳339.00 BDT
 - [PASTEL BEAUTY The Blush Theory | Pink Flash BD](https://pinkflashbd.com/products/pastel-beauty-the-blush-theory): Complete your face-makeup look with PASTEL BEAUTY The Blush Theory. Apply and blend as desired.
-  Updated: 2026-12-01T21:41:09Z
+  Updated: 2026-12-13T23:00:47Z
   Vendor: Pastel Beauty
   Product Type: simple
   Availability: Available
@@ -2104,7 +2104,7 @@
   Image: https://cdn.shopify.com/s/files/1/0692/8662/5442/files/MaliaoEyeDefinerAutoKohlKajal.png?v=1782819467
   Price: ৳249.00 BDT
 - [LAIKOU California Vitamin C Serum 1.5ml | Pink Flash BD](https://pinkflashbd.com/products/laikou-california-vitamin-c-serum-1-5ml): LAIKOU California Vitamin C Serum 1.5ml at PinkFlashBD. A lightweight facial serum that hydrates, brightens, and helps improve skin texture for radiant skin.
-  Updated: 2026-12-01T21:41:12Z
+  Updated: 2026-12-10T16:10:59Z
   Vendor: Laikou
   Product Type: simple
   Availability: Available
@@ -2167,14 +2167,14 @@
   Image: https://cdn.shopify.com/s/files/1/0692/8662/5442/files/IMAGICvolutionsmudgeproofmascara.jpg?v=1782890594
   Price: ৳260.00 BDT
 - [IMAGIC 6 Colour Touch Blush pallete | Pink Flash BD](https://pinkflashbd.com/products/imagic-6-colour-touch-blush-pallete): Complete your face-makeup look with IMAGIC 6 Colour Touch Blush pallete. Apply and blend as desired.
-  Updated: 2026-11-30T19:23:26Z
+  Updated: 2026-12-14T10:15:26Z
   Vendor: IMAGIC
   Product Type: simple
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0692/8662/5442/files/Imagic6COLORTOUCHBLUSHPALETTE.1.jpg?v=1782891109
   Price: ৳749.00 BDT
 - [Imagic 6 Color Highlight & Blush & Contour Palette | BD](https://pinkflashbd.com/products/imagic-6-color-highlight-blush-contour-palette): Explore the IMAGIC 6 Color Highlight, Blush & Contour Palette at Pink Flash BD in Bangladesh. Check current price and compare its face-makeup shades.
-  Updated: 2026-12-06T18:34:48Z
+  Updated: 2026-12-11T08:49:18Z
   Vendor: IMAGIC
   Product Type: simple
   Availability: Available
@@ -2230,14 +2230,14 @@
   Image: https://cdn.shopify.com/s/files/1/0692/8662/5442/files/IMAGICxUNIQUEWaterproofLiquidEyelinerPen.jpg?v=1782906761
   Price: ৳299.00 BDT
 - [IMAGIC x UNIQUE Giant Brush Perfect Mascara | Pink Flash BD](https://pinkflashbd.com/products/imagic-x-unique-giant-brush-perfect-mascara): Define your lash look with IMAGIC x UNIQUE Giant Brush Perfect Mascara. Use as directed on the packaging.
-  Updated: 2026-11-21T12:25:51Z
+  Updated: 2026-12-13T03:19:46Z
   Vendor: IMAGIC UNIQUE
   Product Type: simple
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0692/8662/5442/files/ImagicxUniqueGiantBrushPerfectMascara.jpg?v=1782906911
   Price: ৳299.00 BDT
 - [Pastel Beauty Go Go Tint Lip & Cheek | Pink Flash BD](https://pinkflashbd.com/products/pastel-beauty-go-go-tint-lip-cheek): Buy Pastel Beauty Go Go Tint Lip & Cheek online in Bangladesh at Pink Flash BD. 100% authentic products, best price, and fast delivery across BD.
-  Updated: 2026-12-06T19:26:37Z
+  Updated: 2026-12-12T13:28:26Z
   Vendor: Pastel Beauty
   Product Type: variable
   Availability: Available
@@ -2277,7 +2277,7 @@
     Image: https://cdn.shopify.com/s/files/1/0692/8662/5442/files/04_Natural_Nude.jpg?v=1782975084
     Price: ৳440.00 BDT
 - [IMAGIC x UNIQUE Full Coverage Foundation Natural Flawless](https://pinkflashbd.com/products/imagic-x-unique-full-coverage-foundation-natural-flawless): IMAGIC x UNIQUE Full Coverage Foundation Natural Flawless in Bangladesh. Lightweight, long-lasting full coverage foundation for a smooth, natural finish.
-  Updated: 2026-12-05T14:18:32Z
+  Updated: 2026-12-14T21:01:28Z
   Vendor: IMAGIC UNIQUE
   Product Type: variable
   Availability: Available
@@ -2303,7 +2303,7 @@
     Image: https://cdn.shopify.com/s/files/1/0692/8662/5442/files/Imagic_x_Unique_Full_Coverage_Foundation_Natural_Flawless_05_Sandy_Tan_e9515f49-2063-42f2-a2bf-a1cf474f9e95.jpg?v=1782978748
     Price: ৳699.00 BDT
 - [Imagic x Unique Studio Fix Powder Plus Foundation](https://pinkflashbd.com/products/imagic-x-unique-studio-fix-powder-plus-foundation): IMAGIC x UNIQUE Studio Fix Powder Plus Foundation in Bangladesh. Lightweight, buildable powder foundation with a smooth matte finish for everyday wear.
-  Updated: 2026-12-07T19:30:06Z
+  Updated: 2026-12-13T03:19:46Z
   Vendor: IMAGIC UNIQUE
   Product Type: variable
   Availability: Available
@@ -2347,7 +2347,7 @@
     Image: https://cdn.shopify.com/s/files/1/0692/8662/5442/files/Imagic_x_Unique_Concealer_Corrector_05_Cotton.jpg?v=1782987302
     Price: ৳249.00 BDT
 - [IMAGIC x UNIQUE High Coverage sculpting concealer](https://pinkflashbd.com/products/imagic-x-unique-high-coverage-sculpting-concealer): IMAGIC x UNIQUE High Coverage Sculpting Concealer in Bangladesh. Lightweight, buildable concealer for covering blemishes, brightening, and sculpting.
-  Updated: 2026-12-05T14:18:26Z
+  Updated: 2026-12-08T11:40:42Z
   Vendor: IMAGIC UNIQUE
   Product Type: variable
   Availability: Available
@@ -2373,7 +2373,7 @@
     Image: https://cdn.shopify.com/s/files/1/0692/8662/5442/files/Imagic_x_Unique_Sculpting_Concealer_06_Orange.jpg?v=1782988468
     Price: ৳349.00 BDT
 - [IMAGIC x UNIQUE Beauty Lip Gloss | Pink Flash BD](https://pinkflashbd.com/products/imagic-x-unique-beauty-lip-gloss): IMAGIC x UNIQUE Beauty Lip Gloss in Bangladesh. Lightweight, non-sticky lip gloss with a radiant shine for smooth, beautiful-looking lips.
-  Updated: 2026-12-03T19:57:18Z
+  Updated: 2026-12-14T12:33:27Z
   Vendor: IMAGIC UNIQUE
   Product Type: variable
   Availability: Available
@@ -2513,7 +2513,7 @@
     Image: https://cdn.shopify.com/s/files/1/0692/8662/5442/files/Imagic_x_Unique_Waterproof_Matte_Lipstick_3.1g_-10.jpg?v=1782994399
     Price: ৳399.00 BDT
 - [Imagic x Unique Waterproof Gel Eyeliner | Pink Flash BD](https://pinkflashbd.com/products/imagic-x-unique-waterproof-gel-eyeliner): IMAGIC x UNIQUE Waterproof Gel Eyeliner in Bangladesh. Smooth, richly pigmented gel eyeliner with a waterproof formula for precise eye definition.
-  Updated: 2026-12-05T10:08:05Z
+  Updated: 2026-12-13T16:34:33Z
   Vendor: IMAGIC UNIQUE
   Product Type: variable
   Availability: Available
@@ -2573,14 +2573,14 @@
   Image: https://cdn.shopify.com/s/files/1/0692/8662/5442/files/hair-combo-with-attractive-background.png?v=1783161371
   Price: ৳130.00 BDT
 - [Laikou japan Sakura Day Night Pimple Patch - 24 Patches](https://pinkflashbd.com/products/laikou-japan-sakura-day-night-pimple-patch-24-patches): Explore Laikou japan Sakura Day Night Pimple Patch - 24 Patches for your personal-care collection. Review the product details before use.
-  Updated: 2026-12-03T16:59:37Z
+  Updated: 2026-12-10T19:13:57Z
   Vendor: Laikou
   Product Type: simple
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0692/8662/5442/files/LaikoujapanSakuraPimplePatch-24Patches.webp?v=1783253070
   Price: ৳190.00 BDT
 - [LAIKOU Tea Tree Mud Mask - 5gm | Pink Flash BD](https://pinkflashbd.com/products/laikou-tea-tree-mud-mask-5gm): Include LAIKOU Tea Tree Mud Mask - 5gm in your personal-care routine. Follow the product directions.
-  Updated: 2026-12-02T13:46:26Z
+  Updated: 2026-12-11T14:00:14Z
   Vendor: Laikou
   Product Type: simple
   Availability: Available
@@ -2594,14 +2594,14 @@
   Image: https://cdn.shopify.com/s/files/1/0692/8662/5442/files/BioaquaPink-CherryCream-30g.jpg?v=1783255952
   Price: ৳290.00 BDT
 - [Laikou Japan Sakura Essence Cream - 60gm | Pink Flash BD](https://pinkflashbd.com/products/laikou-japan-sakura-essence-cream-60gm): Include Laikou Japan Sakura Essence Cream - 60gm in your personal-care routine. Follow the product directions.
-  Updated: 2026-12-03T16:59:36Z
+  Updated: 2026-12-11T17:14:17Z
   Vendor: Laikou
   Product Type: simple
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0692/8662/5442/files/LaikouJapanSakuraEssenceCream-60gm.jpg?v=1783256333
   Price: ৳340.00 BDT
 - [MARS Take A Glow Primer & Strobe Cream - 01 Moon Glow](https://pinkflashbd.com/products/mars-take-a-glow-illuminating-primer-strobe-cream-01-moon-glow): Prepare for your makeup routine with MARS Take A Glow Primer & Strobe Cream - 01 Moon Glow. Apply as directed.
-  Updated: 2026-12-02T16:39:26Z
+  Updated: 2026-12-11T08:32:06Z
   Vendor: MARS
   Product Type: simple
   Availability: Available
@@ -2615,14 +2615,14 @@
   Image: https://cdn.shopify.com/s/files/1/0692/8662/5442/files/LanbenaHairNourishingEssentialOil-20ml.jpg?v=1783320712
   Price: ৳249.00 BDT
 - [Power Knight Pro Fiber Damaged Hair Recovering Masque 120ml](https://pinkflashbd.com/products/power-knight-pro-fiber-very-damaged-hair-recovering-masque-120ml): Explore Power Knight Pro Fiber Damaged Hair Recovering Masque 120ml for your personal-care collection. Review the product details before use.
-  Updated: 2026-12-01T21:41:15Z
+  Updated: 2026-12-14T12:53:26Z
   Vendor: Power Knight
   Product Type: simple
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0692/8662/5442/files/PowerKnightProFiberVeryDamagedHairRecoveringMasque120ml.jpg?v=1783321982
   Price: ৳349.00 BDT
 - [BEAUTY GLAZED Velvet Soft Mist Lipstick | Pink Flash BD](https://pinkflashbd.com/products/beauty-glazed-velvet-soft-mist-lipstick): Add color to your lip makeup with BEAUTY GLAZED Velvet Soft Mist Lipstick.
-  Updated: 2026-12-01T21:38:49Z
+  Updated: 2026-12-14T15:42:56Z
   Vendor: Beauty Glazed
   Product Type: variable
   Availability: Available
@@ -2676,21 +2676,21 @@
     Image: https://cdn.shopify.com/s/files/1/0692/8662/5442/files/112_04476eac-3ace-4d74-a09f-14aca4153f10.jpg?v=1783326383
     Price: ৳199.00 BDT
 - [Beauty Glazed Nourishing and Healing Lip Oil-B198](https://pinkflashbd.com/products/beauty-glazed-nourishing-and-healing-lip-oil-b198-1): Add Beauty Glazed Nourishing and Healing Lip Oil-B198 to your lip-care routine. Follow the product directions.
-  Updated: 2026-12-02T16:20:26Z
+  Updated: 2026-12-11T12:33:40Z
   Vendor: Beauty Glazed
   Product Type: simple
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0692/8662/5442/files/BeautyGlazedNourishingandHealingLipOilB198.4_593db4a9-0557-4051-9766-e3c2a5c95830.jpg?v=1783405279
   Price: ৳349.00 BDT
 - [Beauty Glazed Face Primer | Pink Flash BD](https://pinkflashbd.com/products/beauty-glazed-face-primer): Prepare for your makeup routine with Beauty Glazed Face Primer. Apply as directed.
-  Updated: 2026-12-07T23:04:44Z
+  Updated: 2026-12-13T06:50:05Z
   Vendor: Beauty Glazed
   Product Type: simple
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0692/8662/5442/files/Clear-Canvas-Gel-Primer.png?v=1796538383
   Price: ৳199.00 BDT
 - [Trendy Beauties Instahide Full Coverage Concealer](https://pinkflashbd.com/products/trendy-beauties-instahide-full-coverage-concealer): Create your makeup base with Trendy Beauties Instahide Full Coverage Concealer. Apply and blend to suit your look.
-  Updated: 2026-12-05T14:12:46Z
+  Updated: 2026-12-10T09:30:52Z
   Vendor: Trendy Beauties
   Product Type: variable
   Availability: Available
@@ -2738,7 +2738,7 @@
     Image: https://cdn.shopify.com/s/files/1/0692/8662/5442/files/4_b679ee90-e05e-4370-80b1-0a9230e71e02.jpg?v=1783498829
     Price: ৳599.00 BDT
 - [Trendy Beauties Pro Matte Full Coverage Compact Powder](https://pinkflashbd.com/products/trendy-beauties-pro-matte-full-coverage-compact-powder): Add Trendy Beauties Pro Matte Full Coverage Compact Powder to your face-makeup routine. Apply to suit your preferred look.
-  Updated: 2026-12-05T14:12:42Z
+  Updated: 2026-12-14T21:40:04Z
   Vendor: Trendy Beauties
   Product Type: variable
   Availability: Available
@@ -2764,88 +2764,88 @@
 ## Collections
 
 - [Eyeshadow Palettes](https://pinkflashbd.com/collections/eyeshadow-palettes): Explore eyeshadow palettes from IMAGIC, MARS and Makeup Revolution at Pink Flash BD. Compare colour selections and palette details for your eye makeup.
-  Updated: 2026-12-06T09:11:30Z
+  Updated: 2026-12-12T12:31:33Z
   Total Products: 14
 - [Eyeliner](https://pinkflashbd.com/collections/eyeliner): Browse eyeliner from Absolute New York, Beauty Glazed and more at Pink Flash BD. Compare liquid liners, pen formats and shades for your preferred eye look.
-  Updated: 2026-12-07T12:22:37Z
+  Updated: 2026-12-14T12:23:30Z
   Total Products: 33
 - [False Eyelash](https://pinkflashbd.com/collections/false-eyelash): Explore false eyelashes from TRENDY Beauties at Pink Flash BD. Compare three-pair sets in styles 001, 002 and 004 for your makeup look.
-  Updated: 2026-12-06T09:11:30Z
+  Updated: 2026-12-09T12:23:18Z
   Total Products: 3
 - [Kajal](https://pinkflashbd.com/collections/kajal): Discover kajal and eye pencils at Pink Flash BD, including Beauty Glazed shades in Black, Navy Blue, Nude and White. Compare individual product details.
-  Updated: 2026-12-07T12:22:37Z
+  Updated: 2026-12-14T12:23:30Z
   Total Products: 19
 - [Gel Eyeliner](https://pinkflashbd.com/collections/gel-eyeliner): Explore gel eyeliner and eye pencils at Pink Flash BD, including BOB Kajal Gel Eyeliner and Beauty Glazed kajal. Compare product types and shades.
-  Updated: 2026-12-07T12:22:37Z
+  Updated: 2026-12-14T12:23:30Z
   Total Products: 19
 - [Mascara](https://pinkflashbd.com/collections/mascara): Explore mascara from Absolute New York, BOB, Beauty Glazed and more at Pink Flash BD. Compare individual formulas and brush options for your lash look.
-  Updated: 2026-12-07T12:22:37Z
+  Updated: 2026-12-14T12:23:30Z
   Total Products: 41
 - [BB Cream](https://pinkflashbd.com/collections/bb-cream): Browse BB Cream listings at Pink Flash BD in Bangladesh. Compare available shades, coverage details, formula notes, and current prices on each page.
-  Updated: 2026-12-07T12:22:35Z
+  Updated: 2026-12-14T12:23:30Z
   Total Products: 5
 - [Blusher](https://pinkflashbd.com/collections/blusher): Browse blush and cheek makeup at Pink Flash BD, including blush sticks, palettes and liquid options. Compare shades and product details before choosing.
-  Updated: 2026-12-07T12:22:37Z
-  Total Products: 23
+  Updated: 2026-12-14T12:23:30Z
+  Total Products: 24
 - [Liquid Blusher](https://pinkflashbd.com/collections/liquid-blusher): Explore liquid, cream and gel blush from Handaiyan, Swiss Beauty, Technic and Pastel Beauty at Pink Flash BD. Compare individual shades and formats.
-  Updated: 2026-12-07T12:22:37Z
-  Total Products: 6
+  Updated: 2026-12-14T12:23:29Z
+  Total Products: 7
 - [Bronzer](https://pinkflashbd.com/collections/bronzer): Browse Bronzer listings at Pink Flash BD in Bangladesh. Compare matte and shimmer shades, finishes, pack details, and current prices on each product page.
-  Updated: 2026-12-06T09:07:40Z
+  Updated: 2026-12-11T12:27:07Z
   Total Products: 3
 - [Compact Face Powder](https://pinkflashbd.com/collections/compact-face-powder): Browse compact face powders at Pink Flash BD, including BOB Velvet Mist and IMAGIC Studio Fix options. Compare shades and pack details for your makeup.
-  Updated: 2026-12-07T12:22:37Z
+  Updated: 2026-12-14T12:23:30Z
   Total Products: 19
 - [Concealer](https://pinkflashbd.com/collections/concealer): Explore concealers and concealer palettes at Pink Flash BD, including Beauty Glazed and Handaiyan. Compare individual shades, formats and product details.
-  Updated: 2026-12-07T12:22:37Z
+  Updated: 2026-12-14T12:23:30Z
   Total Products: 16
 - [Contour](https://pinkflashbd.com/collections/contour): Browse contouring makeup online at Pink Flash BD in Bangladesh. Compare contour kits, shades, finishes, and application details on each product page.
-  Updated: 2026-12-06T12:28:20Z
+  Updated: 2026-12-14T12:23:29Z
   Total Products: 6
 - [Face Palette](https://pinkflashbd.com/collections/face-palette): Explore face makeup palettes at Pink Flash BD in Bangladesh. Browse the collection and review individual product details to plan your makeup routine.
   Updated: 2026-12-06T09:07:39Z
   Total Products: 0
 - [Primer](https://pinkflashbd.com/collections/primer): Discover primers at Pink Flash BD, including Absolute New York face primers and BOB lash primer. Check each listing for its intended use and pack size.
-  Updated: 2026-12-07T12:22:37Z
-  Total Products: 27
+  Updated: 2026-12-13T12:23:49Z
+  Total Products: 28
 - [Foundation](https://pinkflashbd.com/collections/foundation): Browse foundation at Pink Flash BD, including IMAGIC and MARS options plus L.A. Girl mixing pigment. Compare shades, formats and individual product details.
-  Updated: 2026-12-07T12:22:37Z
+  Updated: 2026-12-14T12:23:30Z
   Total Products: 14
 - [Highlighter](https://pinkflashbd.com/collections/highlighter): Explore highlighters and cheek palettes at Pink Flash BD, including PINKFLASH, MARS and Pastel Beauty. Compare shades and formats for your makeup look.
-  Updated: 2026-12-07T12:22:37Z
+  Updated: 2026-12-13T12:23:47Z
   Total Products: 9
 - [Liquid Highlighter](https://pinkflashbd.com/collections/liquid-highlighter): Discover Swiss Beauty Drop & Glow Liquid Highlighter at Pink Flash BD. Explore the product listing for shade options, pack details and application guidance.
   Updated: 2026-12-06T09:07:32Z
   Total Products: 1
 - [Loose Powder](https://pinkflashbd.com/collections/loose-powder): Browse setting and finishing powders from Beauty Glazed, IMAGIC, MARS, Nicka K and PINKFLASH at Pink Flash BD. Compare shades and product details.
-  Updated: 2026-12-07T12:22:37Z
+  Updated: 2026-12-14T12:23:30Z
   Total Products: 15
 - [Banana Powder](https://pinkflashbd.com/collections/banana-powder): Shop authentic Banana Powder at PinkFlash BD. Set makeup, brighten under-eyes and create a smooth finish with yellow-toned face powder.
-  Updated: 2026-12-07T12:22:37Z
+  Updated: 2026-12-13T12:23:49Z
   Total Products: 3
 - [Makeup Remover](https://pinkflashbd.com/collections/makeup-remover): Explore the makeup remover collection page at Pink Flash BD, with information on micellar water, cleansing balms and makeup-removal routines.
   Updated: 2026-12-06T09:07:35Z
   Total Products: 0
 - [Setting Spray](https://pinkflashbd.com/collections/setting-spray): Explore makeup setting sprays and fixing mists at Pink Flash BD, including BOB Glow Mist and Power Grip. Compare variants, pack sizes and product details.
-  Updated: 2026-12-07T12:22:37Z
+  Updated: 2026-12-14T12:23:29Z
   Total Products: 19
 - [Lip Balm](https://pinkflashbd.com/collections/lip-balm): Browse lip balms at Pink Flash BD, including Dot & Key tinted and SPF-labelled options. Compare shades, sizes and individual product descriptions.
-  Updated: 2026-12-06T12:28:20Z
+  Updated: 2026-12-14T12:23:30Z
   Total Products: 21
 - [Lip Crayon](https://pinkflashbd.com/collections/lip-crayon): Explore lip crayons from Beauty Glazed, MARS and Swiss Beauty at Pink Flash BD. Compare shades and product details for your preferred lip makeup look.
-  Updated: 2026-12-07T12:22:37Z
+  Updated: 2026-12-14T12:23:30Z
   Total Products: 4
 - [Lip Gloss](https://pinkflashbd.com/collections/lip-gloss): Explore Beauty Glazed lip gloss at Pink Flash BD, including Hydra Extreme, Glow and Volume Plumping options. Compare shades, sizes and product details.
-  Updated: 2026-12-07T12:22:37Z
-  Total Products: 25
+  Updated: 2026-12-14T12:23:29Z
+  Total Products: 26
 - [Lip Liner](https://pinkflashbd.com/collections/lip-liner): Shop lip liners and sets from Beauty Glazed, MARS and Swiss Beauty at Pink Flash BD. See shades and price, order online in Bangladesh.
-  Updated: 2026-12-07T12:22:37Z
+  Updated: 2026-12-14T12:23:29Z
   Total Products: 7
 - [Bullet Lipstick](https://pinkflashbd.com/collections/bullet-lipstick): Explore bullet lipsticks from Beauty Glazed, IMAGIC and more at Pink Flash BD. Compare individual shades and finishes to choose your lip makeup.
-  Updated: 2026-12-07T12:22:37Z
+  Updated: 2026-12-14T12:23:30Z
   Total Products: 11
 - [Matte Liquid Lipstick](https://pinkflashbd.com/collections/matte-liquid-lipstick): Discover the matte lipstick collection at Pink Flash BD, including Absolute New York and Beauty Glazed. Check each listing for its format and shade.
-  Updated: 2026-12-07T12:22:37Z
+  Updated: 2026-12-14T12:23:30Z
   Total Products: 28
 - [Fake Nails](https://pinkflashbd.com/collections/fake-nails): Explore the false nail collection page at Pink Flash BD, with information on artificial nail styles and nail-care considerations for your manicure routine.
   Updated: 2026-12-06T07:14:59Z
@@ -2857,16 +2857,16 @@
   Updated: 2026-12-01T12:09:34Z
   Total Products: 0
 - [Beauty Blender](https://pinkflashbd.com/collections/beauty-blender): Browse makeup sponges from IMAGIC, LMLTOP, PINKFLASH and TRENDY Beauties at Pink Flash BD. Compare individual sponge designs and product details.
-  Updated: 2026-12-06T12:28:20Z
+  Updated: 2026-12-13T12:23:49Z
   Total Products: 5
 - [Makeup Puff](https://pinkflashbd.com/collections/makeup-puff): Explore makeup puffs, sponges and a makeup-remover towel at Pink Flash BD. Compare MAANGE and IMAGIC options and check each tool for its intended use.
-  Updated: 2026-12-07T12:22:37Z
+  Updated: 2026-12-13T12:23:49Z
   Total Products: 3
 - [Brush Set](https://pinkflashbd.com/collections/brush-set): Browse makeup brush sets and brow brushes at Pink Flash BD, including MAANGE and Ireneda options. Compare brush types, set contents and product details.
-  Updated: 2026-12-07T12:22:37Z
+  Updated: 2026-12-14T12:23:30Z
   Total Products: 11
 - [Cotton Pad](https://pinkflashbd.com/collections/cotton-pad): Explore LMLTOP and TRENDY Beauties cotton pads at Pink Flash BD. Compare the 80-piece pack listings and product details for your cleansing routine.
-  Updated: 2026-12-06T09:07:36Z
+  Updated: 2026-12-14T12:23:30Z
   Total Products: 2
 - [Eyebrow Razor](https://pinkflashbd.com/collections/eyebrow-razor): Explore the eyebrow razor collection page at Pink Flash BD, with information on brow shaping, grooming tools and usage precautions.
   Updated: 2026-12-06T07:15:02Z
@@ -2881,40 +2881,40 @@
   Updated: 2026-12-06T09:07:36Z
   Total Products: 1
 - [Eyelash Curler](https://pinkflashbd.com/collections/eyelash-curler): Explore eyelash curlers from LMLTOP and MAANGE at Pink Flash BD. Compare individual tool details and usage guidance for your eye makeup routine.
-  Updated: 2026-12-07T12:22:37Z
+  Updated: 2026-12-13T12:23:49Z
   Total Products: 2
 - [Micellar Water](https://pinkflashbd.com/collections/miceller-water): Explore micellar water at Pink Flash BD in Bangladesh. Compare individual cleansing formulas, pack sizes and usage directions for your makeup-removal routine.
-  Updated: 2026-12-06T12:28:19Z
+  Updated: 2026-12-14T12:23:29Z
   Total Products: 3
 - [Face wash](https://pinkflashbd.com/collections/face-wash): Browse face wash at Pink Flash BD in Bangladesh. Compare individual cleanser descriptions, pack sizes and usage directions to choose for your skincare routine.
-  Updated: 2026-12-06T07:15:03Z
+  Updated: 2026-12-14T12:23:30Z
   Total Products: 23
 - [Face Scrub](https://pinkflashbd.com/collections/face-scrub): Explore the upcoming Face Scrub collection page at Pink Flash BD in Bangladesh. Review exfoliation tips and skincare info while products are prepared.
   Updated: 2026-12-06T09:07:40Z
   Total Products: 0
 - [Sunscreen Cream](https://pinkflashbd.com/collections/sunscreen-cream): Protect your skin with PinkFlash BD Sunscreen Cream! Hydrating, thick lotion guards against UV rays. Buy now for healthy, protected skin! Shop PinkFlash BD!
-  Updated: 2026-12-06T12:28:20Z
+  Updated: 2026-12-13T12:23:47Z
   Total Products: 26
 - [Serum](https://pinkflashbd.com/collections/serum): Explore facial serums at Pink Flash BD in Bangladesh. Compare individual ingredients, formula descriptions, pack sizes and directions for your skincare routine.
-  Updated: 2026-12-06T07:15:06Z
+  Updated: 2026-12-14T12:23:30Z
   Total Products: 15
 - [Face Cream](https://pinkflashbd.com/collections/face-cream): Browse face creams at Pink Flash BD in Bangladesh. Explore the collection and compare individual formula descriptions, pack sizes and application directions.
-  Updated: 2026-12-07T12:22:35Z
+  Updated: 2026-12-14T12:23:29Z
   Total Products: 13
 - [Essence](https://pinkflashbd.com/collections/essence): Explore Essence Lash Princess and I Love Extreme mascara, plus Lash & Brow Gel Mascara. Compare the eye makeup collection at Pink Flash BD.
-  Updated: 2026-12-07T12:22:37Z
+  Updated: 2026-12-14T12:23:30Z
   Total Products: 8
 - [Lipstick Set Box](https://pinkflashbd.com/collections/lipstick-set-box): Explore premium lipstick set boxes with multiple shades and finishes. Get more value in one pack. Shop authentic sets from PinkFlash BD — buy now!
-  Updated: 2026-12-06T12:28:19Z
+  Updated: 2026-12-14T12:23:30Z
   Total Products: 7
 - [Toner](https://pinkflashbd.com/collections/toner): Browse facial toners at Pink Flash BD in Bangladesh. Compare individual ingredients, product descriptions, pack sizes and directions before choosing.
   Updated: 2026-12-06T09:07:35Z
   Total Products: 2
 - [Face Pack](https://pinkflashbd.com/collections/face-pack): Browse Face Packs at Pink Flash BD in Bangladesh. Explore the collection and compare individual product details, pack sizes and directions before choosing.
-  Updated: 2026-12-07T12:22:35Z
+  Updated: 2026-12-13T12:23:49Z
   Total Products: 4
 - [Sheet Mask](https://pinkflashbd.com/collections/sheet-mask): Browse facial sheet masks at Pink Flash BD in Bangladesh. Compare brands, pack sizes, ingredients and individual product directions for your skincare routine.
-  Updated: 2026-12-07T12:22:37Z
+  Updated: 2026-12-14T12:23:30Z
   Total Products: 75
 - [Skin Cafe](https://pinkflashbd.com/collections/skin-cafe): Browse Skin Cafe at Pink Flash BD in Bangladesh. Explore the collection and compare individual product details, pack sizes and directions before choosing.
   Updated: 2026-12-06T09:11:30Z
@@ -2923,16 +2923,16 @@
   Updated: 2026-12-06T09:07:40Z
   Total Products: 0
 - [Wet n Wild](https://pinkflashbd.com/collections/wet-n-wild): Browse Wet n Wild Makeup at Pink Flash BD. Explore the collection and compare individual product details, pack sizes and directions.
-  Updated: 2026-12-07T12:22:37Z
+  Updated: 2026-12-14T12:23:29Z
   Total Products: 13
 - [W7](https://pinkflashbd.com/collections/w7): Browse W7 Makeup at Pink Flash BD in Bangladesh. Explore the collection and compare individual product details, pack sizes and directions before choosing.
-  Updated: 2026-12-07T12:22:37Z
+  Updated: 2026-12-13T12:23:49Z
   Total Products: 8
 - [Technic](https://pinkflashbd.com/collections/technic): Browse Technic makeup at Pink Flash BD in Bangladesh. Explore the collection and compare individual shades, product formats and pack sizes before choosing.
-  Updated: 2026-12-07T12:22:37Z
+  Updated: 2026-12-14T12:23:29Z
   Total Products: 26
 - [Simple](https://pinkflashbd.com/collections/simple): Explore Simple facial washes, moisturisers, micellar water and toner at Pink Flash BD. Compare individual formula descriptions, pack sizes and directions.
-  Updated: 2026-12-06T07:15:02Z
+  Updated: 2026-12-12T12:31:34Z
   Total Products: 9
 - [Rajkonna](https://pinkflashbd.com/collections/rajkonna): Explore the upcoming Rajkonna collection page at Pink Flash BD in Bangladesh. Browse other skincare and beauty collections while listings are prepared.
   Updated: 2026-12-06T09:07:40Z
@@ -2944,7 +2944,7 @@
   Updated: 2026-12-06T09:07:38Z
   Total Products: 0
 - [Pink Flash](https://pinkflashbd.com/collections/pink-flash): Explore PINKFLASH makeup at Pink Flash BD in Bangladesh. Browse the collection and compare individual shades, product formats and application details.
-  Updated: 2026-12-07T12:22:37Z
+  Updated: 2026-12-14T12:23:30Z
   Total Products: 30
 - [Nirvana](https://pinkflashbd.com/collections/nirvana): Explore the upcoming Nirvana Color collection page at Pink Flash BD in Bangladesh. Browse other face, eye, and lip collections while items are prepared.
   Updated: 2026-12-06T09:07:40Z
@@ -2953,37 +2953,37 @@
   Updated: 2026-12-06T09:07:33Z
   Total Products: 1
 - [Beauty Glazed](https://pinkflashbd.com/collections/beauty-glazed): Shop Beauty Glazed lip liner, lip gloss, lip crayon and kajal at Pink Flash BD. Compare shades, check price and order online in Bangladesh.
-  Updated: 2026-12-07T12:22:37Z
+  Updated: 2026-12-14T12:23:30Z
   Total Products: 41
 - [Swiss Beauty](https://pinkflashbd.com/collections/swiss-beauty): Explore Swiss Beauty makeup at Pink Flash BD in Bangladesh. Browse the collection and compare shades, product formats and individual product details.
-  Updated: 2026-12-07T12:22:37Z
+  Updated: 2026-12-13T12:23:49Z
   Total Products: 39
 - [BOB](https://pinkflashbd.com/collections/bob): Browse BOB Cosmetics at Pink Flash BD in Bangladesh. Explore the collection and compare individual product details, pack sizes and directions before choosing.
-  Updated: 2026-12-07T12:22:37Z
+  Updated: 2026-12-14T12:23:30Z
   Total Products: 25
 - [Laikou](https://pinkflashbd.com/collections/laikou): Browse the Laikou skincare collection at Pink Flash BD in Bangladesh. Compare individual product descriptions, pack sizes and directions before choosing.
-  Updated: 2026-12-07T12:22:35Z
+  Updated: 2026-12-14T12:23:30Z
   Total Products: 30
 - [LMLTOP](https://pinkflashbd.com/collections/lmtop): Explore LMLTOP beauty tools at Pink Flash BD, including cotton pads, eyebrow razors, an eyelash curler and makeup sponge. Compare individual pack details.
-  Updated: 2026-12-07T12:22:37Z
+  Updated: 2026-12-13T12:23:49Z
   Total Products: 7
 - [Fafamoon](https://pinkflashbd.com/collections/fafamoon): Browse Fafamoon Cosmetics at Pink Flash BD. Explore the collection and compare individual product details, pack sizes and directions.
-  Updated: 2026-12-07T12:22:35Z
+  Updated: 2026-12-14T12:23:29Z
   Total Products: 1
 - [Bio Aqua](https://pinkflashbd.com/collections/bio-aqua): Explore the Bio Aqua skincare collection at Pink Flash BD in Bangladesh. Browse the range and compare product descriptions, pack sizes and usage directions.
-  Updated: 2026-12-07T12:22:37Z
+  Updated: 2026-12-14T12:23:30Z
   Total Products: 52
 - [COSRX](https://pinkflashbd.com/collections/cosrx): Browse COSRX Skincare at Pink Flash BD in Bangladesh. Explore the collection and compare individual product details, pack sizes and directions before choosing.
-  Updated: 2026-12-06T07:15:05Z
+  Updated: 2026-12-14T12:23:30Z
   Total Products: 10
 - [Handaiyan](https://pinkflashbd.com/collections/handaiyan): Browse Handaiyan Makeup at Pink Flash BD. Explore the collection and compare individual product details, pack sizes and directions.
-  Updated: 2026-12-07T12:22:37Z
+  Updated: 2026-12-14T12:23:30Z
   Total Products: 9
 - [Trendy beauties](https://pinkflashbd.com/collections/trendy-beauties): Buy authentic Trendy beauties products from PinkFlash BD. Best service, authentic products and fast delivery are the main factors for PinkFlash BD.
-  Updated: 2026-12-06T12:28:20Z
+  Updated: 2026-12-14T12:23:30Z
   Total Products: 15
 - [Sadoer](https://pinkflashbd.com/collections/sadoer): Browse Sadoer Skincare at Pink Flash BD in Bangladesh. Explore the collection and compare individual product details, pack sizes and directions before choosing.
-  Updated: 2026-12-07T12:22:35Z
+  Updated: 2026-12-13T12:23:49Z
   Total Products: 18
 - [Ice Rollers](https://pinkflashbd.com/collections/ice-rollers): Browse Ice Rollers at Pink Flash BD in Bangladesh. Explore the collection and compare individual product details, pack sizes and directions before choosing.
   Updated: 2026-12-06T07:15:03Z
@@ -2995,40 +2995,40 @@
   Updated: 2026-12-06T09:07:41Z
   Total Products: 0
 - [Pimple Patch and Peel off Black Mask](https://pinkflashbd.com/collections/pimple-patch-and-peel-off-black-mask): To ensure safety and effectiveness, always choose authentic skincare products. Pink Flash BD offers genuine pimple patches and peel-off black masks.
-  Updated: 2026-12-07T12:22:37Z
+  Updated: 2026-12-13T12:23:49Z
   Total Products: 9
 - [Lip Tint](https://pinkflashbd.com/collections/lip-tint): Browse Lip Tints at Pink Flash BD in Bangladesh. Explore the collection and compare individual product details, pack sizes and directions before choosing.
-  Updated: 2026-12-07T12:22:37Z
+  Updated: 2026-12-14T12:23:29Z
   Total Products: 5
 - [Lip Mud](https://pinkflashbd.com/collections/lip-mud): Explore lip mud makeup at Pink Flash BD in Bangladesh. Browse the collection and compare individual shades, product descriptions and application details.
-  Updated: 2026-12-07T12:22:35Z
+  Updated: 2026-12-14T12:23:29Z
   Total Products: 2
 - [Eyebrow Pen](https://pinkflashbd.com/collections/eyebrow-pen): Browse Eyebrow Pens at Pink Flash BD in Bangladesh. Explore the collection and compare individual product details, pack sizes and directions before choosing.
-  Updated: 2026-12-07T12:22:37Z
+  Updated: 2026-12-14T12:23:30Z
   Total Products: 6
 - [Lip Oil](https://pinkflashbd.com/collections/lip-oil): Browse Lip Oils at Pink Flash BD in Bangladesh. Explore the collection and compare individual product details, pack sizes and directions before choosing.
-  Updated: 2026-12-07T12:22:37Z
+  Updated: 2026-12-14T12:23:30Z
   Total Products: 7
 - [AVADA - Best Sellers](https://pinkflashbd.com/collections/avada-best-sellers): Explore beauty and personal care at Pink Flash BD, including cleansers, sun care, eye creams and soothing gels. Compare individual product details.
-  Updated: 2026-12-07T12:22:37Z
-  Total Products: 702
+  Updated: 2026-12-14T12:23:30Z
+  Total Products: 705
 - [Etude](https://pinkflashbd.com/collections/etude): Browse Etude Cosmetics at Pink Flash BD in Bangladesh. Explore the collection and compare individual product details, pack sizes and directions before choosing.
-  Updated: 2026-12-07T12:22:37Z
+  Updated: 2026-12-13T12:23:49Z
   Total Products: 1
 - [Garnier](https://pinkflashbd.com/collections/garnier): Browse Garnier at Pink Flash BD in Bangladesh. Explore the collection and compare individual product details, pack sizes and directions before choosing.
-  Updated: 2026-12-06T12:28:19Z
+  Updated: 2026-12-14T12:23:29Z
   Total Products: 1
 - [Maange](https://pinkflashbd.com/collections/maange): Browse MAANGE Beauty Tools at Pink Flash BD. Explore the collection and compare individual product details, pack sizes and directions.
-  Updated: 2026-12-07T12:22:37Z
+  Updated: 2026-12-14T12:23:30Z
   Total Products: 12
 - [Sweet Mint](https://pinkflashbd.com/collections/sweet-mint): Browse Sweet Mint Cosmetics at Pink Flash BD. Explore the collection and compare individual product details, pack sizes and directions.
-  Updated: 2026-12-06T12:28:19Z
+  Updated: 2026-12-10T12:23:24Z
   Total Products: 1
 - [Vaseline](https://pinkflashbd.com/collections/vaseline): Browse Vaseline Skincare at Pink Flash BD. Explore the collection and compare individual product details, pack sizes and directions.
-  Updated: 2026-12-06T12:28:20Z
+  Updated: 2026-12-12T12:31:34Z
   Total Products: 13
 - [Christian Dean](https://pinkflashbd.com/collections/chirstian-dean): Browse Christian Dean Skincare at Pink Flash BD. Explore the collection and compare individual product details, pack sizes and directions.
-  Updated: 2026-12-06T12:28:20Z
+  Updated: 2026-12-12T12:31:34Z
   Total Products: 1
 - [IKT](https://pinkflashbd.com/collections/ikt): Browse IKT Hair Care at Pink Flash BD in Bangladesh. Explore the collection and compare individual product details, pack sizes and directions before choosing.
   Updated: 2026-12-06T07:15:01Z
@@ -3049,28 +3049,28 @@
   Updated: 2026-12-06T07:15:01Z
   Total Products: 2
 - [Hair Serum](https://pinkflashbd.com/collections/hair-serum): Browse Hair Serums at Pink Flash BD in Bangladesh. Explore the collection and compare individual product details, pack sizes and directions before choosing.
-  Updated: 2026-12-06T09:07:35Z
+  Updated: 2026-12-12T12:31:34Z
   Total Products: 6
 - [Bath Accessories](https://pinkflashbd.com/collections/bath-accessories): Explore LMLTOP exfoliating bath gloves at Pink Flash BD. Read the individual product listing for bath accessory details and directions for use.
-  Updated: 2026-12-03T12:23:02Z
+  Updated: 2026-12-10T12:23:22Z
   Total Products: 1
 - [Streax](https://pinkflashbd.com/collections/streax): Browse Streax Hair Care at Pink Flash BD. Explore the collection and compare individual product details, pack sizes and directions.
-  Updated: 2026-12-06T09:07:35Z
+  Updated: 2026-12-10T12:23:24Z
   Total Products: 6
 - [Skin care](https://pinkflashbd.com/collections/skin-care): Explore facial cleansers, sun care, nose strips and other skincare at Pink Flash BD. Compare product types, sizes and directions to plan your routine.
-  Updated: 2026-12-07T12:22:37Z
+  Updated: 2026-12-14T12:23:30Z
   Total Products: 285
 - [Lipstick](https://pinkflashbd.com/collections/lipstick): Explore IMAGIC and Pastel Beauty lipsticks at Pink Flash BD. Compare individual shade options, product formats and application details before choosing.
   Updated: 2026-12-06T12:28:20Z
   Total Products: 2
 - [Body care](https://pinkflashbd.com/collections/body-care): Browse Body Care at Pink Flash BD in Bangladesh. Explore the collection and compare individual product details, pack sizes and directions before choosing.
-  Updated: 2026-12-05T12:24:40Z
+  Updated: 2026-12-14T12:23:30Z
   Total Products: 34
 - [Sunscreen](https://pinkflashbd.com/collections/sunscreen): Explore sunscreens from 3W Clinic, Beauty of Joseon, Dot & Key and more at Pink Flash BD. Compare labelled SPF, PA ratings, variants and sizes.
-  Updated: 2026-12-07T12:22:37Z
+  Updated: 2026-12-13T12:23:47Z
   Total Products: 35
 - [Face Wash, Serums & Essences](https://pinkflashbd.com/collections/face-wash-2): Browse face wash, serums and essences at Pink Flash BD, including 3W Clinic, BioAqua and COSRX. Check product types and sizes to plan your routine.
-  Updated: 2026-12-05T12:24:40Z
+  Updated: 2026-12-14T12:23:30Z
   Total Products: 36
 - [Eye cream](https://pinkflashbd.com/collections/eye-cream): Explore eye creams and eye serum from 3W Clinic, LAIKOU and Mary & May at Pink Flash BD. Compare individual formula descriptions and pack sizes.
   Updated: 2026-12-01T12:23:44Z
@@ -3079,31 +3079,31 @@
   Updated: 2026-11-30T08:11:45Z
   Total Products: 1
 - [Nose strip](https://pinkflashbd.com/collections/nose-strip): Browse nose strips from Beauty Formulas, Beauty Glazed and Lanbena at Pink Flash BD. Beauty Formulas Charcoal and Tea Tree are one strip per purchase.
-  Updated: 2026-12-07T12:22:37Z
+  Updated: 2026-12-14T12:23:30Z
   Total Products: 5
 - [Mega Flash ](https://pinkflashbd.com/collections/mega-flash-): Explore selected makeup, skincare and beauty accessories in the Mega Flash  collection at Pink Flash BD. Check current prices and individual offer details.
-  Updated: 2026-12-07T12:22:37Z
+  Updated: 2026-12-14T12:23:30Z
   Total Products: 59
 - [Mars Cosmetics](https://pinkflashbd.com/collections/mars-cosmetics): Mars Cosmetics is an Indian cruelty-free makeup brand offering affordable, high-quality products for diverse skin tones. Shop now at Pink Flash BD.
-  Updated: 2026-12-07T12:22:37Z
+  Updated: 2026-12-14T12:23:30Z
   Total Products: 46
 - [Dot & Key](https://pinkflashbd.com/collections/dot-key): Browse Dot & Key Skincare at Pink Flash BD. Explore the collection and compare individual product details, pack sizes and directions.
-  Updated: 2026-12-07T12:22:37Z
+  Updated: 2026-12-12T12:31:33Z
   Total Products: 27
 - [BB Powder](https://pinkflashbd.com/collections/bb-powder): Browse BB Powder at Pink Flash BD in Bangladesh. Explore the collection and compare individual product details, pack sizes and directions before choosing.
-  Updated: 2026-12-06T12:28:20Z
+  Updated: 2026-12-11T12:27:09Z
   Total Products: 5
 - [Eid Salami Offer](https://pinkflashbd.com/collections/eid-salami-offer): Eid salami offer for Kurbani Eid campaign for Pink Flash BD becomes the perfect opportunity for beauty lovers across Bangladesh.
-  Updated: 2026-12-07T12:22:37Z
+  Updated: 2026-12-14T12:23:30Z
   Total Products: 45
 - [3W Clinic](https://pinkflashbd.com/collections/3w-clinic): Explore 3W Clinic facial cleansers and Intensive UV Sunblock Cream at Pink Flash BD. Compare cleanser variants, pack sizes and labelled sun-care details.
-  Updated: 2026-12-06T09:11:31Z
+  Updated: 2026-12-13T12:23:47Z
   Total Products: 8
 - [Hchana](https://pinkflashbd.com/collections/hchana): Hchana collection at Pink Flash BD, reserved for future product additions. Explore other beauty collections while this range is being prepared.
   Updated: 2026-11-30T08:11:45Z
   Total Products: 0
 - [Birthday](https://pinkflashbd.com/collections/birthday): Explore BIRTHDAY eyelash glue at Pink Flash BD. Read the product listing for pack details, application instructions and lash adhesive precautions.
-  Updated: 2026-12-02T12:25:42Z
+  Updated: 2026-12-13T12:23:49Z
   Total Products: 1
 - [Disaar](https://pinkflashbd.com/collections/disaar): Discover Disaar Collagen Snail Sunscreen 50g at Pink Flash BD. Check the product listing for labelled SPF and PA ratings, formula details and directions.
   Updated: 2026-12-06T09:07:33Z
@@ -3112,8 +3112,8 @@
   Updated: 2026-11-30T08:11:45Z
   Total Products: 1
 - [IMAGIC](https://pinkflashbd.com/collections/imagic-1): Discover IMAGIC lipsticks, lip balms, concealers, eyeliners, mascara and makeup tools at Pink Flash BD. Compare shades and individual product details.
-  Updated: 2026-12-07T12:22:37Z
-  Total Products: 33
+  Updated: 2026-12-14T12:23:30Z
+  Total Products: 34
 - [Ireneda](https://pinkflashbd.com/collections/ireneda): Discover the Ireneda Soft Makeup Eyebrow Brush at Pink Flash BD. Read the product details to compare this brow tool for your makeup routine.
   Updated: 2026-12-06T08:09:47Z
   Total Products: 1
@@ -3127,7 +3127,7 @@
   Updated: 2026-12-04T12:49:26Z
   Total Products: 6
 - [Nature Beauty](https://pinkflashbd.com/collections/nature-beauty): Explore Nature Beauty lip balms, face washes, scrubs and other personal care at Pink Flash BD. Compare variants, pack sizes and product details.
-  Updated: 2026-12-06T09:07:36Z
+  Updated: 2026-12-14T12:23:30Z
   Total Products: 45
 - [Rorec](https://pinkflashbd.com/collections/rorec): Discover ROREC White Rice Moisturizing Facial Mask at Pink Flash BD. Check the product page for sheet mask pack details and application instructions.
   Updated: 2026-12-06T09:07:37Z
@@ -3139,13 +3139,13 @@
   Updated: 2026-12-05T12:24:40Z
   Total Products: 4
 - [Pastel Beauty](https://pinkflashbd.com/collections/pastel-beauty): Browse Pastel Beauty Makeup at Pink Flash BD. Explore the collection and compare individual product details, pack sizes and directions.
-  Updated: 2026-12-06T12:28:19Z
+  Updated: 2026-12-14T12:23:30Z
   Total Products: 12
 - [Maliao](https://pinkflashbd.com/collections/maliao): Browse MALIAO Makeup at Pink Flash BD in Bangladesh. Explore the collection and compare individual product details, pack sizes and directions before choosing.
   Updated: 2026-12-06T09:07:37Z
   Total Products: 5
 - [IMAGIC UNIQUE](https://pinkflashbd.com/collections/imagic-unique): Discover IMAGIC x UNIQUE foundations, powders, concealers, lipsticks, gloss and eye makeup at Pink Flash BD. Compare individual shades and product details.
-  Updated: 2026-12-07T12:22:37Z
+  Updated: 2026-12-14T12:23:29Z
   Total Products: 12
 - [Hair Brush](https://pinkflashbd.com/collections/hair-brush): Explore hair brushes, combs and mirror brushes at Pink Flash BD, including Xiao Ya Tou and Toni & Guy. Compare individual designs and tool details.
   Updated: 2026-12-04T12:49:26Z
@@ -3157,19 +3157,19 @@
   Updated: 2026-12-06T08:09:46Z
   Total Products: 4
 - [Hair Wax](https://pinkflashbd.com/collections/hair-wax): Explore a styling wax stick, hair-removal wax strips and a hair masque at Pink Flash BD. Check each listing carefully for the intended product use.
-  Updated: 2026-12-01T12:21:31Z
+  Updated: 2026-12-10T12:23:22Z
   Total Products: 5
 - [Power Knight](https://pinkflashbd.com/collections/power-knight): Discover Power Knight Pro Fiber Hair Masque 120ml at Pink Flash BD. Read the product listing for formula information, pack details and usage guidance.
-  Updated: 2026-12-01T12:21:32Z
+  Updated: 2026-12-10T12:23:22Z
   Total Products: 1
 - [Quinsia](https://pinkflashbd.com/collections/quinsia): Explore Quinsia sheet masks, micellar water, sunscreen and facial cleansers at Pink Flash BD. Compare individual variants, pack sizes and directions.
   Updated: 2026-12-06T09:07:32Z
   Total Products: 7
 - [Korean Beauty](https://pinkflashbd.com/collections/korean-beauty): Browse Korean beauty at Pink Flash BD, including COSRX, Missha, 3W Clinic and Mary & May. Explore sun care, eye cream, patches and other skincare.
-  Updated: 2026-12-06T09:07:34Z
+  Updated: 2026-12-14T12:23:30Z
   Total Products: 36
 - [Sunsilk](https://pinkflashbd.com/collections/sunsilk): Explore Sunsilk Power Shot treatments, Wondermist hair perfume treatments and Super Serums at Pink Flash BD. Compare individual variants and sizes.
-  Updated: 2026-12-07T12:22:37Z
+  Updated: 2026-12-14T12:23:30Z
   Total Products: 12
 - [The Face Shop](https://pinkflashbd.com/collections/the-face-shop): Discover The Face Shop Rice Water Bright Facial Foaming Cleanser 150ml at Pink Flash BD. Read product details and directions for your cleansing routine.
   Updated: 2026-12-01T12:23:46Z
@@ -3178,16 +3178,16 @@
   Updated: 2026-12-05T12:24:40Z
   Total Products: 2
 - [Absolute New York](https://pinkflashbd.com/collections/absolute-new-york): Explore Absolute New York lipsticks, brow pencils, eyeliners and face primers at Pink Flash BD. Compare individual shade options and product details.
-  Updated: 2026-12-07T12:22:37Z
+  Updated: 2026-12-14T12:23:29Z
   Total Products: 10
 - [Nicka K](https://pinkflashbd.com/collections/nicka-k): Discover Nicka K eyeshadow palettes, lip oils, colours, glosses, mascara and finishing powder at Pink Flash BD. Compare shades and product details.
-  Updated: 2026-12-06T12:28:19Z
+  Updated: 2026-12-12T12:31:33Z
   Total Products: 12
 - [Form Stoy](https://pinkflashbd.com/collections/form-stoy): Browse Form Stoy facial sheet masks at Pink Flash BD, including Pomegranate and Avocado Extract options. Compare pack details and application guidance.
   Updated: 2026-12-06T09:07:38Z
   Total Products: 2
 - [ZOZU](https://pinkflashbd.com/collections/zozu): Explore ZOZU facial sheet masks at Pink Flash BD, including 24K Gold Hyaluronic Acid and Vitamin C variants. Check pack sizes and product descriptions.
-  Updated: 2026-12-06T09:07:39Z
+  Updated: 2026-12-10T12:23:22Z
   Total Products: 2
 - [Underarm Essentials](https://pinkflashbd.com/collections/underarm-essentials): Explore underarm care at Pink Flash BD with Lady Speed Stick Invisible Dry Antiperspirant Deodorant 65g. Read product details and usage directions.
   Updated: 2026-12-07T12:22:37Z
@@ -3196,13 +3196,13 @@
   Updated: 2026-12-07T12:22:37Z
   Total Products: 2
 - [Medicube](https://pinkflashbd.com/collections/medicube): Discover Medicube PDRN Pink Collagen Gel Mask at Pink Flash BD. Explore the single-piece listing for formula information and application instructions.
-  Updated: 2026-12-01T12:23:48Z
+  Updated: 2026-12-12T12:31:33Z
   Total Products: 1
 - [CeraVe](https://pinkflashbd.com/collections/cerave): Explore CeraVe night cream and Hydrating, Foaming and Renewing SA cleansers at Pink Flash BD. Compare labelled skin types, pack sizes and product details.
   Updated: 2026-12-01T12:23:47Z
   Total Products: 4
 - [Cetaphil](https://pinkflashbd.com/collections/cetaphil): Discover CETAPHIL ECZEMA RESTORADERM Soothing Moisturizer 473ml at Pink Flash BD. Read the product listing for formula details and directions for use.
-  Updated: 2026-12-01T12:28:41Z
+  Updated: 2026-12-12T12:31:33Z
   Total Products: 1
 - [Lady Speed Stick](https://pinkflashbd.com/collections/lady-speed-stick): Discover Lady Speed Stick Invisible Dry Antiperspirant Deodorant for Women 65g at Pink Flash BD. Explore the product page for details and directions.
   Updated: 2026-12-07T12:22:37Z
@@ -3217,50 +3217,53 @@
   Updated: 2026-12-01T12:28:41Z
   Total Products: 1
 - [Makeup](https://pinkflashbd.com/collections/makeup): Browse makeup at Pink Flash BD, including lipsticks, liners, glosses, lip oils, kajal and eyeliner. Explore shades and individual product details.
-  Updated: 2026-12-07T12:22:37Z
+  Updated: 2026-12-14T12:23:30Z
   Total Products: 313
 - [Eyes](https://pinkflashbd.com/collections/eyes): Discover eye makeup at Pink Flash BD, including kajal, eyeliner and mascara from Beauty Glazed, BOB and more. Compare shades for your preferred eye look.
-  Updated: 2026-12-07T12:22:37Z
+  Updated: 2026-12-14T12:23:30Z
   Total Products: 58
 - [Face](https://pinkflashbd.com/collections/face): Explore face makeup at Pink Flash BD, including concealers, palettes, primers and powders, plus nose strips. Compare shades, product types and sizes.
-  Updated: 2026-12-07T12:22:37Z
+  Updated: 2026-12-14T12:23:30Z
   Total Products: 48
 - [Lips](https://pinkflashbd.com/collections/lips): Browse lip makeup at Pink Flash BD, including lipsticks, liners, crayons, glosses and oils. Compare individual shades and finishes for your lip look.
-  Updated: 2026-12-07T12:22:37Z
+  Updated: 2026-12-14T12:23:30Z
   Total Products: 39
 - [](https://pinkflashbd.com/collections/): Explore the  collection at Pink Flash BD, featuring selected makeup and facial-care items. Check current prices and any offer details per product.
-  Updated: 2026-12-07T12:22:37Z
+  Updated: 2026-12-14T12:23:30Z
   Total Products: 97
 - [Hair](https://pinkflashbd.com/collections/hair): Browse Sunsilk hair treatments, Wondermist hair perfume treatments, serums and other hair-care items at Pink Flash BD. Compare individual variants and sizes.
-  Updated: 2026-12-07T12:22:37Z
+  Updated: 2026-12-14T12:23:30Z
   Total Products: 22
 - [Face Care](https://pinkflashbd.com/collections/face-care): Shop face care at Pink Flash BD: sheet masks, clay masks, sunscreen, serums and cleansing water. Compare brands, product sizes and application details.
-  Updated: 2026-12-07T12:22:37Z
+  Updated: 2026-12-14T12:23:30Z
   Total Products: 106
 - [Cappuvini](https://pinkflashbd.com/collections/cappuvini): Explore Cappuvini makeup at Pink Flash BD. Browse the collection and check individual product pages for available variants, sizes and application details.
-  Updated: 2026-12-07T12:22:37Z
-  Total Products: 3
+  Updated: 2026-12-14T12:23:29Z
+  Total Products: 4
 - [DEAR BODY](https://pinkflashbd.com/collections/dear-body): Explore DEAR BODY body mists, fragrance mist, eau de parfum, and body splash at Pink Flash BD in Bangladesh. Compare fragrance names, formats, and sizes.
-  Updated: 2026-12-06T09:07:39Z
+  Updated: 2026-12-10T12:23:22Z
   Total Products: 4
 - [Beauty & Personal Care](https://pinkflashbd.com/collections/beauty-personal-care): Explore Beauty & Personal Care at Pink Flash BD in Bangladesh, featuring Dear Body Pina Colado Eau De Parfum. Review pack details, directions, and price.
   Updated: 2026-12-06T09:07:39Z
   Total Products: 1
 - [Perfumes & Body Mists](https://pinkflashbd.com/collections/perfumes-body-mists): Compare perfumes, body mists, and body splash from DEAR BODY and HERES B2UTY at Pink Flash BD in Bangladesh. Check scents, formats, and pack sizes.
-  Updated: 2026-12-06T09:07:39Z
+  Updated: 2026-12-12T12:31:34Z
   Total Products: 5
 - [HERES B2UTY](https://pinkflashbd.com/collections/heres-b2uty): View the HERES B2UTY Peach Pleasure Body Mist Spray listing at Pink Flash BD in Bangladesh. Check fragrance notes, bottle details, and current price.
-  Updated: 2026-12-06T09:07:39Z
+  Updated: 2026-12-12T12:31:34Z
   Total Products: 1
 - [FAYANKOU](https://pinkflashbd.com/collections/fayankou): View the FAYANKOU Travel-Size Botanical Fruit Hand Cream Set at Pink Flash BD in Bangladesh. Check included pieces, pack sizes, and usage directions.
-  Updated: 2026-12-06T09:07:39Z
+  Updated: 2026-12-13T12:23:49Z
   Total Products: 1
 - [Hand Care](https://pinkflashbd.com/collections/hand-care): Browse hand care at Pink Flash BD in Bangladesh, featuring the FAYANKOU travel-size hand cream set. Compare pack details, ingredients, and usage info.
-  Updated: 2026-12-06T09:07:39Z
+  Updated: 2026-12-13T12:23:49Z
   Total Products: 1
 - [Pink Week Offer](https://pinkflashbd.com/collections/pink-week-offer): Browse the Pink Week Offer collection at Pink Flash BD in Bangladesh, featuring selected lip gloss, BB cream, and lipliner sets. Check prices and shades.
-  Updated: 2026-12-07T12:22:37Z
+  Updated: 2026-12-14T12:23:30Z
   Total Products: 10
+- [QIBEST](https://pinkflashbd.com/collections/qibest)
+  Updated: 2026-12-13T05:42:56Z
+  Total Products: 1
 
 ## Blogs
 
