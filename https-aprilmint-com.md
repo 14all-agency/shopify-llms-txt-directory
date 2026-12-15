@@ -6,7 +6,7 @@
 - Timezone: Asia/Taipei
 - Created At: 2020-05-06T12:41:58Z
 - Contact Email: evan5471@gmail.com
-- Updated At: 2026-12-08T00:26:53.441Z
+- Updated At: 2026-12-15T00:28:23.849Z
 
 ## Products
 
@@ -1176,7 +1176,7 @@
 ## Policies
 
 - [Privacy Policy](https://aprilmint.com/policies/privacy-policy)
-  Updated: 2026-10-29T20:26:42Z
+  Updated: 2026-12-08T21:06:09Z
 - [Shipping Policy](https://aprilmint.com/policies/shipping-policy)
   Updated: 2025-02-14T23:32:26Z
 - [Refund Policy](https://aprilmint.com/policies/refund-policy)
