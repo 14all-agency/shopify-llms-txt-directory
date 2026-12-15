@@ -6,7 +6,7 @@
 - Timezone: America/New_York
 - Created At: 2025-01-06T14:57:49Z
 - Contact Email: nexxtmartllc@gmail.com
-- Updated At: 2026-12-08T00:50:58.745Z
+- Updated At: 2026-12-15T00:52:50.838Z
 
 ## Products
 
@@ -83,17 +83,17 @@
   Image: https://cdn.shopify.com/s/files/1/0683/1688/9140/files/cerelac.png?v=1758922661
   Price: $29.99 USD
 - [Ayoola Poundo Yam 2lb & 4lb, Instant Pounded Yam | Nexxtmart](https://nexxtmart.com/products/ayoola-poundo-yam-flour): Buy Ayoola poundo yam flour, instant pounded yam in four minutes. Includes how to turn it smooth. Shipped across the United States.
-  Updated: 2026-11-07T05:00:51Z
+  Updated: 2026-12-08T22:43:26Z
   Vendor: Ayoola
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0683/1688/9140/files/Ayoola_Poundo_Yam_Flour.png?v=1758922662
   - [1 Pack 2LB (0.9KG)](https://nexxtmart.com/products/ayoola-poundo-yam-flour?variant=45825925054516)
     Availability: Available
-    Price: $11.99 USD
+    Price: $12.99 USD
   - [1 Pack 4LB (1.8KG)](https://nexxtmart.com/products/ayoola-poundo-yam-flour?variant=45825925087284)
     Availability: Available
-    Price: $21.99 USD
+    Price: $20.99 USD
 - [Nigerian Brown Beans (Oloyin) – Honey Beans | Nexxtmart](https://nexxtmart.com/products/brown-beans): Buy Nigerian brown beans, oloyin honey beans, for ewa agoyin, beans porridge and moi moi. Includes how to cook them soft. Shipped across the US.
   Updated: 2026-11-07T05:02:40Z
   Vendor: Nexxtmart LLC
@@ -128,12 +128,12 @@
     Availability: Available
     Price: $90.99 USD
 - [Uziza Leaves 2oz, Dried Nigerian Pepper Leaf | Nexxtmart](https://nexxtmart.com/products/uziza-dry-leaves-cut-sifted): Buy dried uziza leaves 2oz for pepper soup, ofe nsala and ofe ugba. Includes when to add it so the aroma survives. Shipped across the US.
-  Updated: 2026-11-07T05:01:06Z
+  Updated: 2026-12-09T08:46:25Z
   Vendor: Nexxtmart LLC
   Product Type: 
   Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0683/1688/9140/files/Uziza_Dry_Leaf.png?v=1758922681
-  Price: $8.99 USD
+  Image: https://cdn.shopify.com/s/files/1/0683/1688/9140/files/uziza-leaves-nexxtmart-label.jpg?v=1796760372
+  Price: $9.99 USD
 - [Knorr Seasoning Cubes, 1 to 6 Packs | Nexxtmart](https://nexxtmart.com/products/knorr-cubes-seasoning): Buy Knorr chicken seasoning cubes for jollof, stew, soup and marinades. Packs of 1 to 6. Shipped across the United States.
   Updated: 2026-11-07T05:01:40Z
   Vendor: Knorr
@@ -271,14 +271,14 @@
     Availability: Available
     Price: $26.40 USD
 - [Yellow Garri 2lb-20lb, Nigerian Cassava Flakes | Nexxtmart](https://nexxtmart.com/products/yellow-garri): Buy yellow garri online, fried in palm oil, for eba or for drinking. 2lb, 4lb, 8lb and 20lb. Shipped across the United States.
-  Updated: 2026-11-07T05:02:35Z
+  Updated: 2026-12-08T22:41:18Z
   Vendor: Nexxtmart LLC
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0683/1688/9140/files/Yellow_Garri.png?v=1758922724
   - [2LB](https://nexxtmart.com/products/yellow-garri?variant=45837654491188)
     Availability: Available
-    Price: $5.99 USD
+    Price: $7.99 USD
   - [4LB](https://nexxtmart.com/products/yellow-garri?variant=45837654523956)
     Availability: Available
     Price: $11.99 USD
@@ -296,17 +296,17 @@
   Image: https://cdn.shopify.com/s/files/1/0683/1688/9140/files/Gino_Sachet_Tomato_Paste.png?v=1758922725
   Price: $11.99 USD
 - [Whole Egusi Seeds 7.8oz & 1.24lb, Peeled Melon Seed | Nexxtmart](https://nexxtmart.com/products/melon-whole-egusi-seed): Buy whole peeled egusi melon seeds. Keeps far longer than ground. Includes how to grind it without turning it to paste. Shipped across the US.
-  Updated: 2026-11-07T05:02:35Z
+  Updated: 2026-12-08T22:44:19Z
   Vendor: Nexxtmart LLC
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0683/1688/9140/files/Melon_Seeds_Egusi.png?v=1758922730
   - [7.8oz](https://nexxtmart.com/products/melon-whole-egusi-seed?variant=45831552958516)
     Availability: Available
-    Price: $7.19 USD
+    Price: $11.19 USD
   - [1.24lb](https://nexxtmart.com/products/melon-whole-egusi-seed?variant=45831552991284)
     Availability: Available
-    Price: $12.99 USD
+    Price: $16.99 USD
 - [Tasty Tom Tomato Paste, Roll of 5 & Box of 50 | Nexxtmart](https://nexxtmart.com/products/tasty-tom-tomato-paste-jollof-mix): Buy Tasty Tom tomato paste sachets for jollof and stew. Roll of 5 or a box of 50. Shipped across the United States.
   Updated: 2026-11-07T05:01:35Z
   Vendor: Tasty Tom
@@ -381,7 +381,7 @@
     Availability: Available
     Price: $199.99 USD
 - [Beloxxi Cream Crackers, Pack of 6 & Box of 48 | Nexxtmart](https://nexxtmart.com/products/beloxxi-cream-crackers): Beloxxi Cream Crackers The pale blue and white pack that turns up at every Nigerian gathering, in every hospital bag, and in the boot of every long journey. Light, crisp, faintly sweet cream crackers. Not exciting on paper, and yet somehow the single most reliably present biscuit in Nigerian life. How they get eaten With tea, in the morning, dunked until they nearly collapse. With Milo or Peak, by children who have been told to have something before school. Handed out at naming ceremonies and church, alongside a bottle of malt. In hospital, because they are the one thing everybody can manage. Straight from the pack on a long drive. Product details Brand: Beloxxi Sizes: Pack of 6 (40g each), box of 48 Contains: Wheat. May contain milk and soy. Storage: Cool, dry cupboard. Seal after opening or they soften. Shipped from Nexxtmart to anywhere in the United States. The box of 48 is what people order for parties, churches and care packages home. Allergen: contains wheat. May contain milk and soy.
-  Updated: 2026-11-07T05:00:31Z
+  Updated: 2026-12-13T14:52:25Z
   Vendor: Beloxxi
   Product Type: 
   Availability: Available
@@ -495,21 +495,6 @@
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0683/1688/9140/files/glucose-D.png?v=1758922791
   Price: $11.99 USD
-- [Hollandia Yoghurt 1L, Plain, Strawberry & Vanilla | Nexxtmart](https://nexxtmart.com/products/hollandia-yoghurt): Buy Hollandia drinking yoghurt 1 litre in plain, strawberry or vanilla. Best cold, with chin chin. Shipped across the United States.
-  Updated: 2026-12-07T23:05:24Z
-  Vendor: Hollandia
-  Product Type: 
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0683/1688/9140/files/plain_Hollandia_Yoghurt.png?v=1758922797
-  - [Plain Sweetened 1LT](https://nexxtmart.com/products/hollandia-yoghurt?variant=45830044909620)
-    Availability: Available
-    Price: $9.10 USD
-  - [Strawberry Flavor 1LT](https://nexxtmart.com/products/hollandia-yoghurt?variant=45830044942388)
-    Availability: Available
-    Price: $9.10 USD
-  - [Vanilla Flavor 1LT](https://nexxtmart.com/products/hollandia-yoghurt?variant=45895116783668)
-    Availability: Available
-    Price: $9.10 USD
 - [Indomie Noodles 70g, Single & Box of 40 | Nexxtmart](https://nexxtmart.com/products/indomie-noodles): Buy Nigerian Indomie instant noodles 70g, single packs or a box of 40. Shipped across the United States.
   Updated: 2026-11-07T05:01:30Z
   Vendor: Indomie
@@ -563,12 +548,12 @@
     Availability: Available
     Price: $11.99 USD
 - [Maggi Star Seasoning Cubes 400g, 100 Cubes | Nexxtmart](https://nexxtmart.com/products/maggi-star-seasoning): Buy Maggi Star seasoning cubes, 400g pack of 100. The Nigerian kitchen staple for stew, soup and rice. Shipped across the US.
-  Updated: 2026-11-07T05:01:31Z
+  Updated: 2026-12-08T22:42:20Z
   Vendor: Maggi
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0683/1688/9140/files/Maggi_Star_Seasoning.png?v=1758922820
-  Price: $6.99 USD
+  Price: $7.99 USD
 - [Banga Spice 2.8oz & 6.75oz, Palm Nut Soup Seasoning | Nexxtmart](https://nexxtmart.com/products/banga-soup-seasoning-spice): Buy banga spice for Delta banga soup and ofe akwu. Includes the full method and why you simmer it uncovered. Shipped across the United States.
   Updated: 2026-11-07T05:02:35Z
   Vendor: Nexxtmart LLC
@@ -629,11 +614,11 @@
   Image: https://cdn.shopify.com/s/files/1/0683/1688/9140/files/Scent_Leaves-1.6oz.png?v=1758922840
   Price: $8.99 USD
 - [Ukazi Leaves 2.7oz, Afang / Eru / Okazi Dried | Nexxtmart](https://nexxtmart.com/products/ukazi-leaves): Buy dried ukazi leaves 2.7oz, known as afang, eru and okazi. For afang soup and eru. Includes how to slice it. Shipped across the United States.
-  Updated: 2026-11-07T05:02:35Z
+  Updated: 2026-12-09T08:45:47Z
   Vendor: Nexxtmart LLC
   Product Type: 
   Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0683/1688/9140/files/Ukazi_Leaves.png?v=1758922842
+  Image: https://cdn.shopify.com/s/files/1/0683/1688/9140/files/ukazi-leaves-nexxtmart-label.jpg?v=1796760536
   Price: $6.99 USD
 - [Semovita Golden Penny 1kg-5kg, Nigerian Swallow | Nexxtmart](https://nexxtmart.com/products/semovita-golden-penny): Buy Golden Penny Semovita for swallow. Includes how to turn it smooth and how it differs from semolina. 1kg to 5kg. Shipped across the US.
   Updated: 2026-11-07T05:01:25Z
@@ -1203,11 +1188,11 @@
     Availability: Available
     Price: $13.85 USD
 - [Red Palm Oil 16oz-65oz, Unrefined for Cooking | Nexxtmart](https://nexxtmart.com/products/palm-oil-100-pure-organic): Buy unrefined red palm oil 16oz, 32oz or 65oz for egusi, banga, ofada and abacha. Includes how to bleach it. Shipped across the US.
-  Updated: 2026-11-07T05:02:00Z
+  Updated: 2026-12-09T09:11:38Z
   Vendor: Nexxtmart LLC
   Product Type: 
   Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0683/1688/9140/files/Palm_Oil.png?v=1758922960
+  Image: https://cdn.shopify.com/s/files/1/0683/1688/9140/files/palm-oil-nexxtmart-label.jpg?v=1796761647
   - [16oz](https://nexxtmart.com/products/palm-oil-100-pure-organic?variant=45893728534580)
     Availability: Available
     Price: $12.99 USD
@@ -1243,12 +1228,12 @@
   Image: https://cdn.shopify.com/s/files/1/0683/1688/9140/files/Ogiri_Okpeyi.png?v=1758922968
   Price: $8.00 USD
 - [Iru 8oz, Fermented Locust Beans / Dawadawa | Nexxtmart](https://nexxtmart.com/products/locust-beans-fresh-and-fermented-iru): Buy iru 8oz, fermented African locust beans, also called dawadawa. Essential for efo riro, ewedu and ofada sauce. Shipped across the US.
-  Updated: 2026-11-07T05:00:56Z
+  Updated: 2026-12-09T08:47:30Z
   Vendor: Nexxtmart LLC
   Product Type: 
   Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0683/1688/9140/files/Locust_Beans.png?v=1758922976
-  Price: $8.00 USD
+  Image: https://cdn.shopify.com/s/files/1/0683/1688/9140/files/iru-locust-beans-nexxtmart-label.jpg?v=1796760530
+  Price: $11.00 USD
 - [Ugba / Ukpaka 1lb-2lb, Dried African Oil Bean Seed | Nexxtmart](https://nexxtmart.com/products/ugba): Buy dried ugba online, also called ukpaka. Sliced fermented African oil bean for abacha, nkwobi and ugba na okporoko. Shipped across the US.
   Updated: 2026-11-07T05:02:01Z
   Vendor: Nexxtmart LLC
@@ -1288,7 +1273,7 @@
     Availability: Available
     Price: $59.99 USD
 - [Stockfish Heads with Ears 1.5lb, Dried Cod Heads | Nexxtmart](https://nexxtmart.com/products/stockfish-cod-heads-with-ears): Buy dried Norwegian stockfish heads with ears, 3 pieces 1.5lb. Traditional for ofe nsala and long-simmered soups. Shipped across the US.
-  Updated: 2026-11-07T05:01:55Z
+  Updated: 2026-12-08T03:53:57Z
   Vendor: Nexxtmart LLC
   Product Type: 
   Availability: Available
@@ -1359,7 +1344,7 @@
     Availability: Available
     Price: $47.89 USD
 - [Dried Periwinkle (Isam) 8oz & 1lb, Shell-Free | Nexxtmart](https://nexxtmart.com/products/african-seafood-dried-periwinkle-snail): Buy dried shell-free periwinkle, isam, for afang soup and edikang ikong. Cleaned and ready for the pot. Shipped across the United States.
-  Updated: 2026-11-07T05:01:50Z
+  Updated: 2026-12-13T20:29:16Z
   Vendor: Nexxtmart LLC
   Product Type: 
   Availability: Available
@@ -1371,14 +1356,14 @@
     Availability: Available
     Price: $18.99 USD
 - [Cameroon Pepper 2.8oz-3lb, Ground Scotch Bonnet | Nexxtmart](https://nexxtmart.com/products/scotch-bonnet-cameroon-pepper): Buy ground Cameroon pepper, dried scotch bonnet, for stew, jollof and suya. 2.8oz to 3lb catering size. Shipped across the United States.
-  Updated: 2026-11-07T05:01:50Z
+  Updated: 2026-12-08T22:42:00Z
   Vendor: Nexxtmart LLC
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0683/1688/9140/files/Cameroon_Pepper.png?v=1758923011
   - [2.8oz](https://nexxtmart.com/products/scotch-bonnet-cameroon-pepper?variant=45897242148916)
     Availability: Available
-    Price: $7.99 USD
+    Price: $9.99 USD
   - [5.7oz](https://nexxtmart.com/products/scotch-bonnet-cameroon-pepper?variant=45897242181684)
     Availability: Available
     Price: $9.99 USD
@@ -1497,31 +1482,31 @@
 ## Collections
 
 - [Food Stuffs](https://nexxtmart.com/collections/food-stuffs): Stock up on high-quality foodstuffs at Nexxtmart! From pantry staples like rice, pasta, and flour to  - Nexxtmart
-  Updated: 2026-11-15T17:20:28Z
+  Updated: 2026-12-08T22:42:44Z
   Total Products: 63
 - [New Arrivals](https://nexxtmart.com/collections/new-arrivals): Stay ahead with Nexxtmart’s New Arrivals! Discover the latest and freshest products, from pantry  - Nexxtmart
-  Updated: 2026-11-13T12:10:56Z
+  Updated: 2026-12-14T12:12:32Z
   Total Products: 27
 - [Featured Items](https://nexxtmart.com/collections/featured-items): Discover Nexxtmart’s Featured Items – a handpicked selection of top-quality products chosen just for  - Nexxtmart
-  Updated: 2026-11-24T19:27:47Z
+  Updated: 2026-12-14T12:12:32Z
   Total Products: 145
 - [Best Sellers](https://nexxtmart.com/collections/best-sellers): Shop Nexxtmart’s Best Sellers – the most popular and highly rated products loved by our customers!  - Nexxtmart
-  Updated: 2026-11-24T19:27:47Z
+  Updated: 2026-12-12T23:08:08Z
   Total Products: 57
 - [cooking oil](https://nexxtmart.com/collections/cooking-oil): Discover high-quality cooking oils at Nexxtmart. From healthy vegetable oils to rich palm and  - Nexxtmart
   Updated: 2026-09-15T22:05:03Z
   Total Products: 1
 - [Baby](https://nexxtmart.com/collections/baby): Give your little one the best with Nexxtmart’s Baby collection. From nutritious baby food and gentle  - Nexxtmart
-  Updated: 2026-11-13T12:10:56Z
+  Updated: 2026-12-14T12:12:32Z
   Total Products: 4
 - [Spices](https://nexxtmart.com/collections/spices): Discover Nexxtmart Spices for Every Kitchen Spices are the heart of every dish, adding depth, aroma,  - Nexxtmart
-  Updated: 2026-10-29T11:11:54Z
+  Updated: 2026-12-08T22:42:01Z
   Total Products: 46
 - [Drinks](https://nexxtmart.com/collections/drinks): Refreshing Drinks for Every Occasion Drinks bring people together, whether it’s a chilled soda on a  - Nexxtmart
-  Updated: 2026-11-15T12:13:49Z
+  Updated: 2026-12-12T23:08:08Z
   Total Products: 18
 - [Condiments](https://nexxtmart.com/collections/condiments): Elevate your cooking with Nexxtmart’s premium selection of condiments. From rich sauces and  - Nexxtmart
-  Updated: 2026-11-08T15:54:32Z
+  Updated: 2026-12-14T12:12:32Z
   Total Products: 44
 - [Health and Beauty](https://nexxtmart.com/collections/health-and-beauty): Nourish Your Body Inside and Out Your health and beauty routine deserves the best. At Nexxtmart, our  - Nexxtmart
   Updated: 2026-11-13T12:10:56Z
@@ -1530,20 +1515,20 @@
   Updated: 2026-10-26T14:53:19Z
   Total Products: 6
 - [Grains & Legumes](https://nexxtmart.com/collections/grains-legumes): - Nexxtmart
-  Updated: 2026-09-26T11:10:51Z
+  Updated: 2026-12-08T22:43:57Z
   Total Products: 10
 - [Best  Products](https://nexxtmart.com/collections/best--products): Discover the best  products that everyone is talking about. These products trend due to quality, popularity, and consumer demand. Explore top picks and trends now!
-  Updated: 2026-11-24T19:27:47Z
+  Updated: 2026-12-12T23:08:08Z
   Total Products: 18
 - [Digital Goods VAT Tax](https://nexxtmart.com/collections/digital-goods-vat-tax): - Nexxtmart
   Updated: 2025-09-26T22:02:18Z
   Total Products: 0
 - [Recommended Products (Wiz Email)](https://nexxtmart.com/collections/recommended-products-wiz-email): This collection was generated by Wiz for internal app use. It won't appear on your storefront or other sales channels. It automatically includes your best- products that are in stock.
-  Updated: 2026-11-24T19:27:47Z
-  Total Products: 108
+  Updated: 2026-12-14T12:12:32Z
+  Total Products: 109
 - [Recommended Products (Wiz Email)](https://nexxtmart.com/collections/recommended-products-wiz-email-1): This collection was generated by Wiz for internal app use. It won't appear on your storefront or other sales channels. It automatically includes your best- products that are in stock.
-  Updated: 2026-11-24T19:27:47Z
-  Total Products: 108
+  Updated: 2026-12-14T12:12:32Z
+  Total Products: 109
 
 ## Blogs
 
@@ -1640,6 +1625,9 @@
     Updated: 2026-08-28T09:00:02Z
     Author: Nexxtmart
     Tags: catering, nigerian food, owambe, party, planning, quantities
+  - [The Christmas Pot: Egusi Soup, Uziza, and the Smell of Home](https://nexxtmart.com/blogs/nigerian-cuisine-culture/the-christmas-pot-egusi-soup-uziza-smell-of-home): The Christmas Pot: Egusi Soup, Uziza, and the Smell of Home
+    Updated: 2026-12-14T15:00:04Z
+    Author: Nexxtmart
 
 ## Store Pages
 
@@ -1650,7 +1638,7 @@
 - [Authentic African online shop, Nigerian Spice, herbs and Grocery Delivery in the USA](https://nexxtmart.com/pages/about-us): We are a real shop, run by a real person My name is Cletus Ori. I am the Founder of Nexxtmart in Midlothian, Texas. Every order that leaves here, I...
   Updated: 2026-09-16T21:29:01Z
 - [FAQ | Answers to Common Questions About Nexxtmart](https://nexxtmart.com/pages/faq): Answers to the questions we get asked most. Can't find what you need? Call or text (682) 441-4590 or email info@nexxtmart.com. About Nexxtmart Who ...
-  Updated: 2026-09-16T21:29:01Z
+  Updated: 2026-12-08T18:28:26Z
 - [Video Shopping | Shop Live & Interactive Product Demos – Nexxtmart](https://nexxtmart.com/pages/video-shopping): 
   Updated: 2025-02-10T15:38:30Z
 - [html sitemap products](https://nexxtmart.com/pages/html-sitemap-products): Products African Salad Abacha Virgin Air Fertilizer Minimie Chin chin Jigsimur Natural Herbal Drink Jekonmo Herbal Mixture Egusi Grinded Melon Nest...
@@ -1665,6 +1653,8 @@
   Updated: 2025-09-26T22:02:28Z
 - [html sitemap](https://nexxtmart.com/pages/html-sitemap): Products African Salad Abacha Virgin Air Fertilizer Minimie Chin chin Jigsimur Natural Herbal Drink Jekonmo Herbal Mixture Egusi Grinded Melon Nest...
   Updated: 2025-09-26T22:02:29Z
+- [What Our Customers Say](https://nexxtmart.com/pages/customer-reviews): Real words from real customers — these reviews were first left on our Etsy shop, NEXXTMART, and are shared here with the reviewer's first name and ...
+  Updated: 2026-12-09T17:49:13Z
 
 ## Policies
 
