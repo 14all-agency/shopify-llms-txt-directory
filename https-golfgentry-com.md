@@ -14,7 +14,7 @@ Customers can use  code VIP2026 for 10% off. We also offer an automatic Buy 5, P
 - Timezone: America/New_York
 - Created At: 2024-03-13T06:46:22Z
 - Contact Email: info@golfgentry.com
-- Updated At: 2026-12-08T08:47:25.471Z
+- Updated At: 2026-12-15T08:55:27.227Z
 
 Golf Gentry is an online golf apparel brand specializing in men's and women's golf clothing, custom golf apparel, team uniforms, and tournament outfits.
 
@@ -29,7 +29,7 @@ Customers can order ready-made golf apparel or request custom logo printing, per
 ## Policies
 
 - [Privacy Policy](https://golfgentry.com/policies/privacy-policy)
-  Updated: 2026-10-29T16:47:00Z
+  Updated: 2026-12-15T08:49:12Z
 - [Shipping Policy](https://golfgentry.com/policies/shipping-policy)
   Updated: 2024-03-14T02:48:33Z
 - [Refund Policy](https://golfgentry.com/policies/refund-policy)
