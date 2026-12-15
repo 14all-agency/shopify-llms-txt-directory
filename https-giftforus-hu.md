@@ -6,7 +6,7 @@
 - Timezone: Europe/Vienna
 - Created At: 2025-03-06T08:40:55Z
 - Contact Email: info@myprintpix.hu
-- Updated At: 2026-12-08T01:02:50.430Z
+- Updated At: 2026-12-15T01:05:23.056Z
 
 ## Products
 
@@ -81,7 +81,7 @@
     Image: https://cdn.shopify.com/s/files/1/0903/6428/1205/files/69204bfc6ef9a.webp?v=1763724905
     Price: 7990,00 Ft HUF
 - [Scrabble - személyre szabott ajándékok](https://giftforus.hu/products/scrabble-szemelyre-szabott-ajandekok): Minden név egy külön történet. Együtt – egy egészen különleges világ. 🧩❤️ Az Scrabble egy egyedi, személyre szabható poszter, amely a megadott neveket Scrabble stílusban, keresztrejtvényszerűen összekapcsolva jeleníti meg. Legyen szó családtagokról vagy baráti társaságról, ez a játékos, mégis megható elrendezés tökéletesen mutatja meg, hogyan kapcsolódnak össze az életek – űről űre, névről névre. 🔠 Mit adhatsz meg hozzá? Neveket, amelyeket automatikusan Scrabble-rácsba rendezünk A családnevet vagy a baráti csapat nevét, ami a poszter címeként jelenik meg Egy idézetet – választhatsz az előre megadott, szeretettel teli sorok közül, vagy megadhatod a saját szövegedet is A dizájnt teljesen személyre szabhatod – akár elegáns, rusztikus, modern vagy színes stílusban 👨👩👧👦 Tökéletes ajándék: Családi poszterként a nappaliba, előszobába vagy ajándékba nagyszülőknek Baráti ajándékként születésnapra, közös élmények emlékére Új otthonba költözéskor vagy évfordulóra 🕒 1 munkanapos gyártás – gyors, megbízható elkészítés🎨 Scrabble stílusú űrács, ízléses és játékos elrendezés📜 Személyre szabható idézet és cím📞 Kiemelt ügyfélszolgálat✅ 100% elégedettségi garancia Ahogy a űk összeérnek, úgy fonódik össze a család vagy a barátság is.Tervezd meg a saját Scrabble-posztered, és mutasd meg: együtt vagytok a legnagyobb érték!
-  Updated: 2026-11-11T01:00:53Z
+  Updated: 2026-12-13T19:59:17Z
   Vendor: TeeInBlue
   Product Type: Customizer
   Availability: Available
@@ -987,7 +987,7 @@
     Image: https://cdn.shopify.com/s/files/1/0903/6428/1205/files/6985d6209aa6c.webp?v=1770378792
     Price: 7990,00 Ft HUF
 - [Spotify - személyre szabott ajándékok](https://giftforus.hu/products/spotify-szemelyre-szabott-ajandekok): Minden kapcsolatnak van egy dala – most végre látható és hallható is lehet. 🎵❤️ A Spotify Poszter egy modern, érzelmekkel teli, személyre szabható plakát, amely megörökíti a ti közös dalotokat. A poszteren szerepel a dal címe, az előadó neve, valamint egy QR-kód, amelyet beolvasva azonnal elérhető a Spotify-on. A különleges hangulatot pedig egy saját közös fotótok teszi teljessé. 📱 Mit adhatsz meg hozzá? A közös dal címe és az előadó neve Egy saját fotó, amit a design részeként helyezünk el – legyen az egy ölelés, utazás vagy épp az első csók pillanata A dalhoz generálunk egy Spotify QR-kódot, amit a poszterre helyezünk – így egy pillanat alatt újra átélhetitek azt a dalt Választhatsz többféle design stílus közül: minimalista, romantikus, vintage vagy színes, fiatalos 🎁 Tökéletes ajándék: Valentin-napra vagy évfordulóra Születésnapra a párodnak Eljegyzéshez, esküvőre, nászajándékként Vagy csak úgy – mert van, amit egy dallal lehet elmondani igazán 🕒 1 munkanapos gyártás – gyors és minőségi kivitelezés🎶 Spotify QR-kód, azonnali zenelejátszással📸 Személyes fotóval és teljesen egyedi szöveggel📞 Kiemelt ügyfélszolgálat – segítünk, ha elakadnál✅ 100% elégedettségi garancia Egy dal. Egy emlék. Egy kattintás – és újra ott vagytok.Ajándékozz egy plakátot, ami nemcsak a falat, de a szívet is megszólítja.
-  Updated: 2026-10-22T09:44:31Z
+  Updated: 2026-12-10T22:42:32Z
   Vendor: TeeInBlue
   Product Type: Customizer
   Availability: Available
@@ -2644,19 +2644,19 @@
   Updated: 2026-11-28T12:57:40Z
   Total Products: 29
 - [Ajándékok férfiaknak](https://giftforus.hu/collections/ajandekok-ferfiaknak): Alkoss egyedi fényképes ajándékokat online, egyszerűen, gyorsan. Ajándékötletek édeapáknak, nagypapának,férfiaknak, barátoknak, vagy testvérnek. Ajándékok születésnapra, névnapra, ballagásra, évfordulóra, karácsonyra.
-  Updated: 2026-11-11T12:42:17Z
+  Updated: 2026-12-14T12:52:16Z
   Total Products: 25
 - [Csaladnak](https://giftforus.hu/collections/csaladnak)
-  Updated: 2026-11-23T12:45:48Z
+  Updated: 2026-12-14T12:52:16Z
   Total Products: 23
 - [Párok](https://giftforus.hu/collections/parok)
-  Updated: 2026-12-01T13:04:48Z
+  Updated: 2026-12-11T12:48:49Z
   Total Products: 35
 - [Gyermekeknek](https://giftforus.hu/collections/gyermekeknek)
   Updated: 2026-11-28T12:57:40Z
   Total Products: 16
 - [Barátoknak](https://giftforus.hu/collections/baratoknak)
-  Updated: 2026-12-01T13:04:48Z
+  Updated: 2026-12-14T12:52:16Z
   Total Products: 12
 - [Esküvő](https://giftforus.hu/collections/eskuvo)
   Updated: 2026-09-18T11:38:40Z
@@ -2671,13 +2671,13 @@
   Updated: 2026-12-01T13:04:48Z
   Total Products: 8
 - [Képek - fotókollázsok](https://giftforus.hu/collections/kepek-fotokollazsok): Alkoss egyedi fotókollázsokat a család minden tagja számára.
-  Updated: 2026-12-01T13:04:48Z
+  Updated: 2026-12-14T12:52:16Z
   Total Products: 54
 - [Anyák napja](https://giftforus.hu/collections/anyak-napja): Egyedi, megszemélyesített ajándékok Anyák napjára.
   Updated: 2026-10-11T11:36:23Z
   Total Products: 28
 - [Apák napja](https://giftforus.hu/collections/apak-napja): Egyedi ajándékötletek Apák napjára. Kényelmes online felület, különleges megoldások, a siker garantált.
-  Updated: 2026-11-29T12:46:38Z
+  Updated: 2026-12-14T12:52:16Z
   Total Products: 14
 - [Szülőknek, nagyszülőknek](https://giftforus.hu/collections/szuloknek-nagyszuloknek): Egyedi ajándékok szülőknek, nagyszülőknek.
   Updated: 2026-11-29T12:46:38Z
@@ -2718,7 +2718,7 @@
 ## Policies
 
 - [Privacy Policy](https://giftforus.hu/policies/privacy-policy)
-  Updated: 2026-10-29T23:02:05Z
+  Updated: 2026-12-12T01:05:37Z
 - [Refund Policy](https://giftforus.hu/policies/refund-policy)
   Updated: 2025-07-24T10:15:25Z
 - [Terms of Service](https://giftforus.hu/policies/terms-of-service)
