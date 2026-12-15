@@ -10,7 +10,7 @@
 - Contact Email: art@grahamwatts.art
 - Contact Phone: (604) 200-0170
 - Address: 1704 Charles Street, Vancouver, BC V5L 2T6
-- Updated At: 2026-12-07T00:28:12.562Z
+- Updated At: 2026-12-15T00:30:40.192Z
 
 ## Products
 
@@ -468,12 +468,42 @@
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0991/0412/9317/files/framed-poster-whistler-blackcomb-resorts-design-no-2-5624648.webp?v=1788269347
   Price: $71.99 CAD
+- [Coastal Catch | Black Bear Cub Oil Painting by Graham Watts](https://www.grahamwattsart.com/products/coastal-catch-black-bear-cub-salmon-painting): Coastal Catch is an original oil painting by Canadian artist Graham Watts: a black bear cub holding a vivid red sockeye salmon. Signed and ready to hang.
+  Updated: 2026-12-14T15:16:07Z
+  Vendor: Graham Watts Art
+  Product Type: Original Oil Painting
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0991/0412/9317/files/coastal-catch-original-bear-cub-and-salmon-wildlife-painting-4146550.jpg?v=1797261366
+  - [Multicolor](https://www.grahamwattsart.com/products/coastal-catch-black-bear-cub-salmon-painting?variant=54951847985445)
+    Availability: Available
+    Price: $2,999.00 CAD
+  - [Animal](https://www.grahamwattsart.com/products/coastal-catch-black-bear-cub-salmon-painting?variant=54951848018213)
+    Availability: Not Available
+    Price: $2,999.00 CAD
+  - [Black](https://www.grahamwattsart.com/products/coastal-catch-black-bear-cub-salmon-painting?variant=54951848050981)
+    Availability: Not Available
+    Price: $2,999.00 CAD
+- [Arctic Tranquility | Polar Bear Oil Painting by Graham Watts](https://www.grahamwattsart.com/products/arctic-tranquility-polar-bear-oil-painting): Discover Arctic Tranquility, a 30 × 40 inch original oil painting by Canadian artist Graham Watts. A polar bear stands above deep blue water on an icy shore.
+  Updated: 2026-12-14T15:16:07Z
+  Vendor: Graham Watts Art
+  Product Type: Original Oil Painting
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0991/0412/9317/files/arctic-tranquility-original-polar-bear-oil-painting-1662273.jpg?v=1797261366
+  - [Canvas](https://www.grahamwattsart.com/products/arctic-tranquility-polar-bear-oil-painting?variant=54951938392357)
+    Availability: Available
+    Price: $2,999.00 CAD
+  - [Wood](https://www.grahamwattsart.com/products/arctic-tranquility-polar-bear-oil-painting?variant=54951938425125)
+    Availability: Not Available
+    Price: $2,999.00 CAD
+  - [Gallery wrapped canvas](https://www.grahamwattsart.com/products/arctic-tranquility-polar-bear-oil-painting?variant=54951938457893)
+    Availability: Not Available
+    Price: $2,999.00 CAD
 
 ## Collections
 
 - [Graham Watts Art Store | Original Canadian Wildlife & Landscape Paintings](https://www.grahamwattsart.com/collections/buy-art-by-canadian-artist-graham-watts): Graham Watts Art Store specializing in wildlife and local scenery of BC. His work has gained widespread appeal, with pieces sold across Canada, USA, and UK.
-  Updated: 2026-12-06T20:09:45Z
-  Total Products: 9
+  Updated: 2026-12-07T23:35:24Z
+  Total Products: 10
 - [Limited Edition Canvas Prints](https://www.grahamwattsart.com/collections/fine-art-limited-editions): Shop limited edition canvas prints by Canadian artist Graham Watts, featuring wildlife art, Whistler mountains, Vancouver cityscapes, and BC landscapes.
   Updated: 2026-11-13T12:21:09Z
   Total Products: 17
@@ -481,14 +511,14 @@
   Updated: 2026-12-03T12:26:59Z
   Total Products: 9
 - [Original Canadian Oil Paintings](https://www.grahamwattsart.com/collections/buy-original-art): Shop original Canadian oil paintings by Graham Watts, featuring wildlife, Whistler mountains, Vancouver scenes and bold West Coast landscapes.
-  Updated: 2026-11-06T17:12:54Z
-  Total Products: 13
+  Updated: 2026-12-13T16:31:04Z
+  Total Products: 15
 - [Custom Oil Painting Commissions by Graham Watts](https://www.grahamwattsart.com/collections/fine-art-commissions):  a custom oil painting from Vancouver artist Graham Watts. Wildlife, Whistler, Vancouver and landscape art created personally for your space.
   Updated: 2026-11-06T17:12:54Z
   Total Products: 9
 - [Canadian Wildlife Art & Original Paintings](https://www.grahamwattsart.com/collections/canadian-wildlife-art): Shop original Canadian wildlife paintings and limited edition prints of grizzly bears, wolves and eagles by Vancouver oil painter Graham Watts. Ships across Canada.
-  Updated: 2026-11-13T12:21:09Z
-  Total Products: 46
+  Updated: 2026-12-13T16:22:29Z
+  Total Products: 48
 - [Whistler Mountain Art & Prints](https://www.grahamwattsart.com/collections/whistler-mountain-art-prints): Shop Whistler mountain art and prints by Graham Watts, including Black Tusk, Fissile Peak, ski art, and Sea-to-Sky landscape paintings.
   Updated: 2026-12-06T20:09:45Z
   Total Products: 46
@@ -496,10 +526,10 @@
   Updated: 2026-11-06T17:12:54Z
   Total Products: 22
 - [Sold Original Paintings](https://www.grahamwattsart.com/collections/sold-original-paintings): Explore sold original paintings of Canadian by Graham Watts, then discover available artwork or  a new wildlife, mountain or cityscape painting.
-  Updated: 2026-12-02T04:44:22Z
+  Updated: 2026-12-07T22:51:41Z
   Total Products: 45
 - [Grizzly Bear Paintings & Prints](https://www.grahamwattsart.com/collections/grizzly-bear-paintings-prints): Shop grizzly bear paintings and signed limited-edition prints by Canadian wildlife artist Graham Watts. Original art in CAD with shipping available.
-  Updated: 2026-11-13T12:21:09Z
+  Updated: 2026-12-07T23:10:55Z
   Total Products: 27
 - [Shop All Travel Posters](https://www.grahamwattsart.com/collections/whistler-travel-posters): Shop Whistler travel posters and framed prints featuring Black Tusk, Blackcomb and Fissile Peak, based on original artwork by Canadian artist Graham Watts.
   Updated: 2026-12-06T20:09:45Z
@@ -511,8 +541,8 @@
   Updated: 2026-12-06T20:09:45Z
   Total Products: 8
 - [Originals](https://www.grahamwattsart.com/collections/originals): Shop original Canadian oil paintings by Graham Watts, featuring wildlife, Whistler mountains, Vancouver scenes and bold West Coast landscapes.
-  Updated: 2026-10-03T21:56:27Z
-  Total Products: 13
+  Updated: 2026-12-13T16:22:29Z
+  Total Products: 15
 - [Whistler](https://www.grahamwattsart.com/collections/whistler): Shop Whistler mountain art and prints by Graham Watts, including Black Tusk, Fissile Peak, ski art, and Sea-to-Sky landscape paintings.
   Updated: 2026-12-06T20:09:45Z
   Total Products: 46
@@ -520,8 +550,8 @@
   Updated: 2026-10-04T16:54:17Z
   Total Products: 22
 - [Wildlife](https://www.grahamwattsart.com/collections/wildlife): Shop Canadian wildlife paintings and prints by Graham Watts, including original grizzly bear, wolf and eagle art inspired by Western Canada.
-  Updated: 2026-11-13T12:21:09Z
-  Total Products: 46
+  Updated: 2026-12-13T16:32:14Z
+  Total Products: 48
 - [Travel Posters](https://www.grahamwattsart.com/collections/travel-posters): Shop Whistler travel posters and framed prints featuring Black Tusk, Blackcomb and Fissile Peak, based on original artwork by Canadian artist Graham Watts.
   Updated: 2026-12-06T20:09:45Z
   Total Products: 16
