@@ -6,7 +6,7 @@
 - Timezone: America/New_York
 - Created At: 2026-04-02T13:28:30Z
 - Contact Email: officialrovano@gmail.com
-- Updated At: 2026-12-08T00:32:12.321Z
+- Updated At: 2026-12-15T00:34:52.428Z
 
 ## Products
 
@@ -3013,11 +3013,11 @@
   Updated: 2026-11-02T13:14:52Z
   Total Products: 38
 - [New Arrival](https://rovanoleather.com/collections/new-arrival): Shop Rovano New Arrival — latest leather jackets and outerwear in genuine leather and suede. New styles, limited runs, free shipping & 14-day returns.
-  Updated: 2026-11-06T12:48:50Z
-  Total Products: 66
+  Updated: 2026-12-14T12:19:25Z
+  Total Products: 69
 - [Women](https://rovanoleather.com/collections/women): Shop Rovano women’s outerwear — leather biker jackets, blazers, suede, shearling, puffers, and more. Premium styles with 14-day returns and exchanges.
-  Updated: 2026-11-02T13:14:52Z
-  Total Products: 107
+  Updated: 2026-12-14T12:19:25Z
+  Total Products: 110
 - [Men](https://rovanoleather.com/collections/men): Shop Rovano men’s outerwear — leather biker jackets, blazers, suede, shearling, puffers, and more. Premium styles with 14-day returns and exchanges.
   Updated: 2026-11-05T11:37:34Z
   Total Products: 99
@@ -3046,16 +3046,16 @@
   Updated: 2026-10-29T11:14:45Z
   Total Products: 20
 - [Women's Leather Jackets](https://rovanoleather.com/collections/womens-leather-jackets): Rovano Women's Leather Jackets — shop premium women's leather jackets in black, tan. 100% genuine leather options, free shipping & easy returns.
-  Updated: 2026-10-28T10:31:41Z
-  Total Products: 72
+  Updated: 2026-12-14T12:19:25Z
+  Total Products: 75
 - [Women's Shearling Leather Jackets](https://rovanoleather.com/collections/womens-shearling-jackets): Rovano Women Shearling Leather Jackets — shop aviator, cropped & long shearling coats. 100% leather exteriors, free worldwide shipping & 14-day returns.
-  Updated: 2026-10-26T10:57:55Z
-  Total Products: 7
+  Updated: 2026-12-14T12:19:25Z
+  Total Products: 10
 - [Women's Hooded Leather Jackets](https://rovanoleather.com/collections/womens-hooded-leather-jackets): Trending 2026: Rovano women's hooded leather jackets. Premium genuine leather, weather-ready hoods, versatile styles. Shop now.
   Updated: 2026-10-26T11:10:17Z
   Total Products: 8
 - [Women's Suede Leather Jackets](https://rovanoleather.com/collections/womens-suede-leather-jackets): Shop Rovano women's suede leather jackets — 100% genuine suede, soft hand, tailored fits. Free shipping & 14-day quality guarantee.
-  Updated: 2026-10-23T15:05:03Z
+  Updated: 2026-12-09T12:10:44Z
   Total Products: 10
 - [Women's Bomber Leather Jackets](https://rovanoleather.com/collections/womens-bomber-leather-jackets): Rovano Women's Bomber Leather Jackets — shop black, olive & tan bombers. 100% genuine leather options, ribbed trims, free worldwide shipping & 14-day returns.
   Updated: 2026-10-21T09:22:45Z
@@ -3189,7 +3189,7 @@
 ## Policies
 
 - [Privacy Policy](https://rovanoleather.com/policies/privacy-policy)
-  Updated: 2026-12-03T12:23:10Z
+  Updated: 2026-12-09T15:28:43Z
 - [Shipping Policy](https://rovanoleather.com/policies/shipping-policy)
   Updated: 2026-08-07T22:19:16Z
 - [Refund Policy](https://rovanoleather.com/policies/refund-policy)
