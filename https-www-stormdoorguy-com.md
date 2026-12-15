@@ -6,7 +6,7 @@
 - Timezone: America/Denver
 - Created At: 2024-04-09T19:42:44Z
 - Contact Email: office@stormdoorguy.com
-- Updated At: 2026-12-08T01:40:26.490Z
+- Updated At: 2026-12-15T04:52:57.203Z
 
 ## Products
 
@@ -15,7 +15,7 @@
 ## Policies
 
 - [Privacy Policy](https://www.stormdoorguy.com/policies/privacy-policy)
-  Updated: 2026-11-10T06:41:13Z
+  Updated: 2026-12-08T19:57:17Z
 - [Shipping Policy](https://www.stormdoorguy.com/policies/shipping-policy)
   Updated: 2026-09-11T15:53:21Z
 - [Refund Policy](https://www.stormdoorguy.com/policies/refund-policy)
