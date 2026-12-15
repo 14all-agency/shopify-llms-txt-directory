@@ -6,7 +6,7 @@
 - Timezone: America/Mexico_City
 - Created At: 2026-07-11T13:41:51Z
 - Contact Email: contacto@prosalud.me
-- Updated At: 2026-12-07T00:29:48.412Z
+- Updated At: 2026-12-15T00:29:04.586Z
 
 ## Products
 
@@ -965,9 +965,9 @@
 - [Dispensadores de Gel y Jabón](https://prosalud.me/collections/dispensadores-de-gel-y-jabon): Dispensadores de gel antibacterial automáticos sin contacto, con pedal, de pedestal y tótems con termómetro integrado, y jaboneras rellenables de 1 litro. CFDI y envío a todo México.
   Updated: 2026-10-29T15:20:02Z
   Total Products: 20
-- [Oxímetros](https://prosalud.me/collections/oximetros): Oxímetros de pulso de dedo y de mesa para medición de saturación de oxígeno. Envío a todo México. Cotiza en PROSALUD.
-  Updated: 2026-11-17T19:51:06Z
-  Total Products: 4
+- [Oxímetros](https://prosalud.me/collections/oximetros): Oxímetros de pulso de dedo, pediátricos, de mano, de mesa y compatibles con resonancia, más sensores SpO₂. Masimo, Nonin, ChoiceMMed. Factura CFDI y envío a todo México.
+  Updated: 2026-12-10T04:17:58Z
+  Total Products: 78
 - [Nebulizadoras y Termonebulizadoras](https://prosalud.me/collections/nebulizadoras-y-termonebulizadoras): Nebulizadores y termonebulizadores para terapia respiratoria en casa y clínica. Envío a todo México. Cotiza en PROSALUD.
   Updated: 2026-09-22T23:20:58Z
   Total Products: 12
@@ -1016,9 +1016,9 @@
 - [CPAP, Apnea del Sueño y Alto Flujo](https://prosalud.me/collections/cpap-apnea-del-sueno-y-alto-flujo): Equipos de CPAP y APAP, monitores para diagnóstico de apnea del sueño, mascarillas oronasales y sistemas de alto flujo con humidificador. ResMed, Fisher & Paykel AIRVO 2. CFDI y envío a todo México.
   Updated: 2026-10-29T15:22:09Z
   Total Products: 6
-- [Desfibriladores y Accesorios](https://prosalud.me/collections/desfibriladores-y-accesorios): Desfibriladores DEA de acceso público y desfibriladores-monitor bifásicos con marcapasos y SpO2, con electrodos y baterías. Zoll, Philips y Mindray. CFDI.
-  Updated: 2026-11-14T15:19:24Z
-  Total Products: 36
+- [Desfibriladores y Accesorios](https://prosalud.me/collections/desfibriladores-y-accesorios): Desfibriladores DEA de acceso público desde $37,611 MXN y desfibriladores-monitor Zoll, Philips, Mindray y Schiller, con parches y baterías. Factura CFDI.
+  Updated: 2026-12-11T19:11:40Z
+  Total Products: 184
 - [Equipos para Corte de Yeso](https://prosalud.me/collections/equipos-para-corte-de-yeso): Sierras y equipos para corte de yeso en traumatología y ortopedia. Seguras y con envío a todo México. Cotiza en PROSALUD.
   Updated: 2026-09-23T15:19:56Z
   Total Products: 2
@@ -1062,7 +1062,7 @@
   Updated: 2026-11-17T19:49:14Z
   Total Products: 29
 - [Refrigeradores y Congeladores](https://prosalud.me/collections/refrigeradores-y-congeladores): Refrigeradores y congeladores para vacunas, medicamentos y laboratorio. Control de temperatura y envío a todo México. Cotiza en PROSALUD.
-  Updated: 2026-11-17T19:52:03Z
+  Updated: 2026-12-10T04:17:12Z
   Total Products: 69
 - [Sillas de Ruedas](https://prosalud.me/collections/sillas-de-ruedas): Sillas de ruedas estándar, eléctricas, de traslado, todo terreno, infantiles y PCI/PCA. Cómo medir el ancho de asiento. Drive  y Eko-Mobility. CFDI.
   Updated: 2026-11-14T15:12:12Z
@@ -1241,23 +1241,23 @@
 - [Transformadores para carga de equipos](https://prosalud.me/collections/transformadores-para-carga-de-equipos): Transformadores y fuentes de carga para equipo médico. Compatibles y con envío a todo México. Cotiza en PROSALUD.
   Updated: 2026-09-23T00:08:22Z
   Total Products: 6
-- [Electrocardiógrafos (ECG)](https://prosalud.me/collections/electrocardiografos-ecg): Electrocardiógrafos ECG/EKG de 3, 6 y 12 canales con interpretación, Holter, DICOM y espirómetro. Welch Allyn y Bionet. Factura CFDI y envío a todo México.
-  Updated: 2026-11-17T19:49:15Z
-  Total Products: 16
+- [Electrocardiógrafos (ECG)](https://prosalud.me/collections/electrocardiografos-ecg): Electrocardiógrafos de 3, 6 y 12 canales: Welch Allyn, Mortara, Edan, Bionet y Contec. Precios desde $19,590 MXN, factura CFDI y envío a todo México.
+  Updated: 2026-12-11T19:11:40Z
+  Total Products: 43
 - [Mastógrafos](https://prosalud.me/collections/mastografos): Mastógrafos digitales de campo completo (FFDM), con tomosíntesis 3D, estereotaxia y biopsia por vacío. Hologic Selenia Dimensions y PinkView. Instalación y CFDI.
   Updated: 2026-11-17T19:50:18Z
   Total Products: 18
-- [Tococardiógrafos](https://prosalud.me/collections/tococardiografos): Tococardiógrafos y monitores fetales para vigilancia del embarazo. Marcas confiables y envío a todo México. Cotiza en PROSALUD.
-  Updated: 2026-11-02T21:01:27Z
-  Total Products: 5
+- [Tococardiógrafos](https://prosalud.me/collections/tococardiografos): Tococardiógrafos sencillos y gemelares, monitores fetales Philips Avalon, Bionet y Sonicaid, doppler fetal portátil, transductores y papel. Factura CFDI y envío a todo México.
+  Updated: 2026-12-10T04:17:58Z
+  Total Products: 73
 - [Tomógrafos](https://prosalud.me/collections/tomografos): Tomógrafos CT de 32, 64 y 128 cortes, ortopantomógrafos digitales y OCT. Qué define el precio de un tomógrafo y cómo cotizarlo completo. Factura CFDI.
   Updated: 2026-10-29T15:20:39Z
   Total Products: 15
-- [Ultrasonidos](https://prosalud.me/collections/ultrasonidos): Equipos de ultrasonido y ecógrafos para diagnóstico por imagen. Marcas líderes y envío a todo México. Cotiza tu ultrasonido en PROSALUD.
-  Updated: 2026-11-17T19:49:17Z
-  Total Products: 13
+- [Ultrasonidos](https://prosalud.me/collections/ultrasonidos): Ultrasonidos portátiles, de gabinete y de mano: Mindray, Vinno, Alpinion, Chison, Edan y Samsung, y 66 transductores. Precios desde $71,803 MXN, factura CFDI y envío a todo México.
+  Updated: 2026-12-10T04:38:06Z
+  Total Products: 163
 - [Insumos Médicos](https://prosalud.me/collections/insumos-medicos): Guantes de nitrilo y látex, gasas estériles, vendas, jeringas, sondas Nelaton y Foley y fijadores. Precio por pieza y factura CFDI. Envío a todo México.
-  Updated: 2026-11-17T19:51:24Z
+  Updated: 2026-12-10T12:13:54Z
   Total Products: 656
 - [Proteina vegetal](https://prosalud.me/collections/proteina-vegetal)
   Updated: 2026-09-17T03:50:20Z
@@ -1313,8 +1313,8 @@
 - [Imagenología y Diagnóstico](https://prosalud.me/collections/imagenologia-y-diagnostico): Equipos de imagen y sus accesorios: rayos X fijo, móvil y portátil, ultrasonidos, transductores, mastógrafos, tomógrafos y negatoscopios. COFEPRIS, CFDI y envío a todo México.
   Updated: 2026-11-17T19:52:19Z
   Total Products: 545
-- [Monitoreo y Signos Vitales](https://prosalud.me/collections/monitoreo-y-signos-vitales): Monitores de signos vitales portátiles, de mesa y de traslado, con SpO₂, PANI, ECG y capnografía. Factura CFDI y envío a todo México.
-  Updated: 2026-12-04T12:15:15Z
+- [Monitoreo y Signos Vitales](https://prosalud.me/collections/monitoreo-y-signos-vitales): Monitores de signos vitales desde $17,186 MXN: portátiles, de cabecera y de traslado. Mindray, Philips, Edan y Nihon Kohden. Factura CFDI y envío a todo México.
+  Updated: 2026-12-11T19:11:40Z
   Total Products: 936
 - [Cuidado Respiratorio: Oxigenoterapia e Insumos](https://prosalud.me/collections/cuidado-respiratorio-oxigenoterapia-e-insumos): Cánulas nasales, mascarillas de oxígeno, circuitos para ventilador, nebulizadores, humidificación, succión cerrada y consolas de gases. Fisher & Paykel, Salter Labs, Ventlab, Ambu. CFDI.
   Updated: 2026-11-17T19:52:21Z
@@ -1335,7 +1335,7 @@
   Updated: 2026-11-17T19:52:23Z
   Total Products: 633
 - [Novedades](https://prosalud.me/collections/novedades): Descubre los nuevos ingresos y lanzamientos de equipo médico e insumos en PROSALUD. Registro COFEPRIS, garantía y factura CFDI. Envío a todo México.
-  Updated: 2026-12-04T12:15:15Z
+  Updated: 2026-12-10T12:13:54Z
   Total Products: 16219
 - [Welch Allyn](https://prosalud.me/collections/welch-allyn): Compra equipo Welch Allyn en México: diagnóstico clínico. Cotización para hospitales, clínicas y gobierno, factura CFDI y envío a todo el país.
   Updated: 2026-12-04T12:15:15Z
@@ -1382,6 +1382,12 @@
 - [BTL](https://prosalud.me/collections/btl): Compra equipo BTL en México: fisioterapia y diagnóstico. Cotización para hospitales, clínicas y gobierno, factura CFDI y envío a todo el país.
   Updated: 2026-11-17T19:52:55Z
   Total Products: 61
+- [Refrigeradores y Congeladores para Banco de Sangre](https://prosalud.me/collections/refrigeradores-y-congeladores-para-banco-de-sangre): Refrigeradores para banco de sangre de 4 °C, congeladores de -20 a -35 °C con graficador y centrífugas refrigeradas. Cotiza con PROSALUD, factura CFDI.
+  Updated: 2026-12-11T04:03:46Z
+  Total Products: 22
+- [Holter y Monitoreo Ambulatorio de Presión (MAPA)](https://prosalud.me/collections/holter-y-monitoreo-ambulatorio-de-presion-mapa): Grabadoras Holter de ECG de 3 a 12 canales y monitores de presión arterial ambulatoria (MAPA) con software. Cotiza con PROSALUD, factura CFDI.
+  Updated: 2026-12-11T04:03:46Z
+  Total Products: 51
 
 ## Blogs
 
@@ -1713,7 +1719,7 @@
 ## Policies
 
 - [Privacy Policy](https://prosalud.me/policies/privacy-policy)
-  Updated: 2026-12-02T12:58:44Z
+  Updated: 2026-12-10T03:20:51Z
 - [Shipping Policy](https://prosalud.me/policies/shipping-policy)
   Updated: 2026-11-18T00:43:42Z
 - [Refund Policy](https://prosalud.me/policies/refund-policy)
