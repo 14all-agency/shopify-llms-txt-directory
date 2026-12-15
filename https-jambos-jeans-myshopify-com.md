@@ -6,7 +6,7 @@
 - Timezone: America/New_York
 - Created At: 2025-07-25T03:25:11Z
 - Contact Email: mitchell@14all.agency
-- Updated At: 2026-12-08T00:39:01.442Z
+- Updated At: 2026-12-15T00:43:21.692Z
 
 ## Collections
 
@@ -26,7 +26,7 @@
 ## Policies
 
 - [Privacy Policy](https://jambos-jeans.myshopify.com/policies/privacy-policy)
-  Updated: 2026-10-30T16:39:42Z
+  Updated: 2026-12-10T20:58:44Z
 
 ## Optional
 
