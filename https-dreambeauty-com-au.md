@@ -6,7 +6,7 @@
 - Timezone: Australia/Sydney
 - Created At: 2025-01-06T07:45:28Z
 - Contact Email: info@dreambeauty.com.au
-- Updated At: 2026-12-08T00:25:24.502Z
+- Updated At: 2026-12-15T00:30:42.002Z
 
 ## Products
 
@@ -1934,7 +1934,7 @@
 ## Policies
 
 - [Privacy Policy](https://dreambeauty.com.au/policies/privacy-policy)
-  Updated: 2026-10-30T04:17:13Z
+  Updated: 2026-12-08T22:40:30Z
 - [Shipping Policy](https://dreambeauty.com.au/policies/shipping-policy)
   Updated: 2025-01-23T04:30:35Z
 - [Refund Policy](https://dreambeauty.com.au/policies/refund-policy)
