@@ -6,19 +6,19 @@
 - Timezone: America/Los_Angeles
 - Created At: 2025-06-05T07:31:59Z
 - Contact Email: stevemar@stevestonmarine.com
-- Updated At: 2026-12-08T00:26:14.260Z
+- Updated At: 2026-12-15T00:28:44.788Z
 
 ## Products
 
 - [Dickinson Newport Explorer Propane Fireplace - 00-NEW-EXPLORER | Steveston Marine Canada](https://www.stevestonmarine.com/products/dickinson-newport-explorer-propane-fireplace-00-new-explorer): Introducing the Newport Explorer Propane Fireplace: Efficient and Safe: This propane fireplace is designed with an air-tight, direct vent system that ensures the combustion process is isolated from the living space. It includes a built-in blower for more rapid heat distribution. Complete Package: The fireplace comes with all necessary accessories, including a stainless steel backing plate, 28 inches of flexible double stainless chimney, and a wind resistant deck fitting cap. Please note that a propane hose, 11” WC regulator, and fittings are required and sold separately. Everything you need for installation is included! User-Friendly: Easy to install and easy to operate. Features a stainless steel burner and a large ceramic glass viewing window with a safety screen. Safety and Efficiency: Operates via safe, direct-vent operation. Thermally isolated construction prevents contact burns. Push button ignition. Works reliably regardless of boat motion or wind conditions. Rated for up to 5000 feet of elevation. Offers variable heat output and excellent thermal efficiency. Demonstrates low fuel consumption. Durable and Marine-: Constructed with high-quality 304 stainless steel. No risk of interior oxygen depletion. CSA/AISI  for home and recreational vehicle use ABYC  for MARINE use Specifications: Width: 10.75″ Height: 17″ Depth: 8.25″ Weight: 22 lbs Mounting Backplate: Width: 10.25″ Depth: 0.500″ Height: 24.75″ Fuel Consumption (per hour): 1 lb tank: 7 hrs on LOW, 5 hrs on HIGH 20 lb tank: 140 hrs on LOW, 100 hrs on HIGH Heat Output: Low: 3,200 BTU High: 4,700 BTU The Newport Explorer Propane Fireplace offers reliable and safe heating with easy installation and operation. Please ensure you have the necessary propane hose, regulator, and fittings for use. Follow this guide by Dickinson for optimal performance! CSA  for use on Boats, RV Cabins, and Apartments.
-  Updated: 2026-12-05T06:03:36Z
+  Updated: 2026-12-13T19:12:29Z
   Vendor: Dickinson
   Product Type: MAP
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0752/6495/0501/files/00-NEW-EXPLORER.png?v=1777119290
   Price: $1,283.50 CAD
 - [Dickinson BBQ Small Propane Sea-B-Que - 00-SBQ-S | Steveston Marine Canada](https://www.stevestonmarine.com/products/dickinson-bbq-small-propane-sea-b-que-00-sbq-s): The Dickinson Sea-B-Que Small is a reliable and space-saving solution for outdoor grilling. Its sturdy construction and wind-resistant design make it an ideal choice for marine environments. Enjoy the convenience of hassle-free barbecuing for two. Compact and Sturdy: The Sea-B-Que Small by Dickinson is a compact, robust barbecue designed for two people. Its rollaway hood is equipped with easy-to-use knobs, ensuring smooth opening and closing even when hot. Versatile Fuel Options: Compatible with either a 1 lb. green disposable propane bottle or can be connected to larger propane tanks using available hoses. Wind-Resistant Design: Engineered to prevent flame outs even in windy conditions, thanks to its high-strength octagonal design. Premium Materials: Constructed with 20-gauge grained 304 marine-grade stainless steel for durability. Sturdy build for maximum strength. Features: Equipped with a powerful 10,000 BTU burner. Rollaway hood with convenient hood knobs. Attractive design with dock appeal. Covered by a one-year warranty, with a three-year warranty for the burner. CSA and ABYC . Included Accessories: Comes with deck legs, drip tray, four removable porcelain grill sections, a thermometer, and a stainless latch to secure the hood during storage. Specifications: Width: 24″ Height: 12.375″ Depth: 10″ Weight: 18 lbs Cooking Surface: W 9.25″ x L 16″ BTU: 10,000 BTU Use with a 1 lb. green disposable bottle of propane or hoses are available for larger propane tanks. This design also prevents flame outs in the windiest of conditions. Follow this installation guide by Dickinson for optimal performance!
-  Updated: 2026-10-06T21:13:09Z
+  Updated: 2026-12-14T20:45:33Z
   Vendor: Dickinson
   Product Type: MAP
   Availability: Available
@@ -60,11 +60,11 @@
   Image: https://cdn.shopify.com/s/files/1/0752/6495/0501/files/4090946-1000x500.jpg?v=1777117555
   Price: $2,518.74 CAD
 - [sudbury-bilge-cleaner-gl | Steveston Marine](https://www.stevestonmarine.com/products/sudbury-bilge-cleaner-gl): Shop sudbury-bilge-cleaner-gl at Steveston Marine. Quality marine products, boating supplies, fishing gear and accessories with reliable service across Canada.
-  Updated: 2026-10-06T21:13:11Z
+  Updated: 2026-12-11T08:33:55Z
   Vendor: Sudbury
   Product Type: 
   Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0752/6495/0501/files/sudbury-bilge-cleaner-gl-44655.jpg?v=1777117556
+  Image: https://cdn.shopify.com/s/files/1/0752/6495/0501/files/large-829-800Q.jpg?v=1796864949
   Price: $52.97 CAD
 - [Mastervolt ChargeMaster Plus 12/75-3 - 44310755](https://www.stevestonmarine.com/products/mastervolt-chargemaster-plus-12-75-3-44310755): Mastervolt ChargeMaster Plus 12/75-3 - 44310755 - 44310755 - Battery Chargers - The ChargeMaster Plus by Mastervolt is the next generation of battery chargers that integrate multiple functions into a single device.
   Updated: 2026-11-20T22:35:54Z
@@ -1765,11 +1765,11 @@
 ## Collections
 
 - [Best  Products](https://www.stevestonmarine.com/collections/best--products): Shop our most popular marine gear PFDs, VHF radios, BBQs & foul weather wear from Mustang, Garmin, Grundens & more. Trusted by boaters since 1941.
-  Updated: 2026-12-05T12:21:24Z
+  Updated: 2026-12-13T12:28:20Z
   Total Products: 53
 - [Newest Products](https://www.stevestonmarine.com/collections/newest-products): Browse the newest marine products at Steveston Marine — fresh arrivals across boats, electronics, hardware & fishing gear. Ships Canada-wide.
-  Updated: 2026-12-07T22:43:59Z
-  Total Products: 43394
+  Updated: 2026-12-14T19:52:32Z
+  Total Products: 43397
 - [Coolers](https://www.stevestonmarine.com/collections/coolers): Shop Igloo Cooler and Coleman Cooler, mounting kits at Steveston Marine.Trusted performance for fishing, cruising, and marine use.
   Updated: 2026-09-25T20:06:53Z
   Total Products: 7
@@ -1789,7 +1789,7 @@
   Updated: 2026-12-02T12:19:54Z
   Total Products: 229
 - [Cabin Heaters](https://www.stevestonmarine.com/collections/cabin-heaters): Shop Dickinson Heater, Propane Heaters  & Webasto Heaters from Electric Boat Heaters, including Dickinson Newport. Reliable marine heating at Steveston Marine.
-  Updated: 2026-12-05T12:21:24Z
+  Updated: 2026-12-14T12:19:43Z
   Total Products: 110
 - [Boat Generators](https://www.stevestonmarine.com/collections/boat-generators): Shop Firman generators at Steveston Marine. Endurance, inverter, dual fuel & tri fuel generators—reliable power for marine, RV, camping & backup needs.
   Updated: 2026-11-16T17:06:28Z
@@ -1804,10 +1804,10 @@
   Updated: 2026-11-16T17:07:25Z
   Total Products: 18
 - [Watermakers](https://www.stevestonmarine.com/collections/watermakers): Buy Online Marine HRO, Head Hunter Mach5 115V, Village Marine Watermakers, Little Wonder & pumps. Trusted marine watermaker experts at Steveston Marine.
-  Updated: 2026-12-01T12:26:58Z
+  Updated: 2026-12-09T12:20:41Z
   Total Products: 237
 - [All Boat Covers](https://www.stevestonmarine.com/collections/all-boat-covers): Buy Online quality boat covers from Attwood, Lalizas, and Walker Bay. Durable mooring and storage covers designed for protection and long-lasting marine use.
-  Updated: 2026-11-24T20:54:23Z
+  Updated: 2026-12-08T12:22:07Z
   Total Products: 110
 - [Boat Cover Supports](https://www.stevestonmarine.com/collections/boat-cover-supports): Shop boat cover supports, Attwood, Carver & Taylor boat covers, plus SeaDog rail mount bow sockets. Durable marine-grade protection for boats.
   Updated: 2026-11-15T11:09:25Z
@@ -1837,7 +1837,7 @@
   Updated: 2026-10-05T11:20:48Z
   Total Products: 36
 - [Battery And Wire Hardware](https://www.stevestonmarine.com/collections/battery-and-wire-hardware): Buy Online Ancor battery cable, Attwood battery, Cobra wire & Cole Hersee. Find the best marine battery and 12V deep cycle boat battery at Steveston Marine.
-  Updated: 2026-12-05T12:21:24Z
+  Updated: 2026-12-08T12:22:07Z
   Total Products: 682
 - [Battery Meters and Gauges](https://www.stevestonmarine.com/collections/battery-meters-and-gauges): Buy Online Victron, Blue Sea, BEP, Xantrex & more battery meters at Steveston Marine. Monitor boat battery performance with trusted marine brands.
   Updated: 2026-10-14T11:28:03Z
@@ -1939,13 +1939,13 @@
   Updated: 2026-11-15T11:06:30Z
   Total Products: 30
 - [Batteries](https://www.stevestonmarine.com/collections/batteries): Shop Marine Battery and Boat Battery options at Steveston Marine. Find the best marine battery for reliable power, long life, and top performance.
-  Updated: 2026-11-20T10:17:36Z
+  Updated: 2026-12-12T12:30:02Z
   Total Products: 64
 - [What is the best marine battery charger for your boat?](https://www.stevestonmarine.com/collections/battery-chargers): Shop 200+ marine battery chargers for boats & RVs. Victron, Xantrex, Promariner & more. 12V, 24V, multi-bank & waterproof options. Free shipping over $99 across Canada.
-  Updated: 2026-12-05T12:21:24Z
+  Updated: 2026-12-12T12:30:02Z
   Total Products: 200
 - [Inverter](https://www.stevestonmarine.com/collections/inverter): Buy Online Boat Inverters Samlex, Victron, Xantrex & Newmar Energy batteries and battery isolators at Steveston Marine.
-  Updated: 2026-12-04T12:37:06Z
+  Updated: 2026-12-10T12:22:25Z
   Total Products: 156
 - [Isolators and Relays](https://www.stevestonmarine.com/collections/isolators-and-relays): Buy Online Blue Sea Systems relays, Cole Hersee isolators, Newmar integrators, ProMariner and SurePower battery isolators at Steveston Marine.
   Updated: 2026-11-28T12:22:24Z
@@ -2008,7 +2008,7 @@
   Updated: 2026-10-13T17:43:28Z
   Total Products: 80
 - [Wire](https://www.stevestonmarine.com/collections/wire): Steveston Marine & Hardware has a large selection of Electrical Wires for all your electrical needs! We have wires from Ancor, Pacer Electronics, Sierra, and more. Shop in one of our stores located in Vancouver or Langley! You can contact us if you have any questions. Order online and receive FREE SHIPPING on orders over $99! (Some exceptions may apply)
-  Updated: 2026-12-05T12:21:24Z
+  Updated: 2026-12-14T12:19:43Z
   Total Products: 46
 - [Cabin Lighting](https://www.stevestonmarine.com/collections/cabin-lighting): Buy your boat with premium marine cabin lighting. Shop marine LED cabin lights and boat interior lighting at Steveston Marine for durability and style.
   Updated: 2026-11-15T11:02:23Z
@@ -2074,7 +2074,7 @@
   Updated: 2026-09-04T17:43:07Z
   Total Products: 5
 - [Fuse Blocks](https://www.stevestonmarine.com/collections/fuse-blocks): You Are Looking Blue Sea Systems, Victron, and Littelfuse marine fuse blocks, fuse holders, and mega fuses. Reliable power protection for every boat at Steveston Marine.
-  Updated: 2026-11-13T12:20:18Z
+  Updated: 2026-12-08T12:22:07Z
   Total Products: 69
 - [Fuses](https://www.stevestonmarine.com/collections/fuses): Buy Online marine fuse and boat fuse from Ancor, Cole Hersee, SEADOG, Sierra, Vetus, Victron & Sleipner. Reliable protection for marine electrical systems.
   Updated: 2026-11-13T12:20:18Z
@@ -2122,7 +2122,7 @@
   Updated: 2026-12-01T12:26:58Z
   Total Products: 10
 - [Throw Bags/Safety Kits](https://www.stevestonmarine.com/collections/throw-bags-safety-kits): Steveston Marine & Hardware has Throw Bags and Safety Kits ready to make sure you stay safe out on the water. We have inflation rings from Victory, throwing lines from Kwik Tek, fill plugs from SEADOG, and more. Shop in one of our stores located in Vancouver or Langley! Or order online and receive FREE SHIPPING on orders over $99! (Some exceptions may apply)
-  Updated: 2026-12-03T12:22:10Z
+  Updated: 2026-12-10T12:22:25Z
   Total Products: 22
 - [Whistles](https://www.stevestonmarine.com/collections/whistles): Steveston Marine & Hardware has a large assortment of Whistles to help keep everyone around you alert at all times. We have whistles from Scotty, safety whistles from Seachoice, life jacket whistles from SEADOG, and many more!
   Updated: 2026-11-17T12:18:40Z
@@ -2134,7 +2134,7 @@
   Updated: 2026-12-03T19:40:31Z
   Total Products: 4
 - [Paper Charts](https://www.stevestonmarine.com/collections/paper-charts): Steveston Marine & Hardware has Paper Charts available for ! We have a variety of charts from Canadian Hydro Graphics. Contact us if you have any questions about paper charts.
-  Updated: 2026-12-04T12:37:06Z
+  Updated: 2026-12-14T12:19:43Z
   Total Products: 159
 - [WaterProof Charts](https://www.stevestonmarine.com/collections/waterproof-charts): Steveston Marine & Hardware has Water Proof Charts from Canadian Hydrographic Services available for you! We have a large selection of charts from various locations for you! You can find these products in one of our stores located in Vancouver, Richmond, or Langley!
   Updated: 2026-09-04T17:43:08Z
@@ -2182,16 +2182,16 @@
   Updated: 2026-11-30T23:23:58Z
   Total Products: 214
 - [Sailboat Hardware](https://www.stevestonmarine.com/collections/sailboat-hardware): Buy Online sailboat hardware and Harken sailboat hardware at Steveston Marine. Shop high-quality marine parts, fast shipping & great prices today
-  Updated: 2026-12-04T12:37:06Z
+  Updated: 2026-12-09T12:20:41Z
   Total Products: 390
 - [Sailboat Steering Parts](https://www.stevestonmarine.com/collections/sailboat-steering-parts): Buy Online sailboat steering wheels, autopilot wheel systems & Edson pedestals at Steveston Marine. Buy premium boat steering wheels online today.
   Updated: 2026-10-27T11:28:28Z
   Total Products: 90
 - [Sailing Rope](https://www.stevestonmarine.com/collections/sailing-rope): Buy Online sailing rope for  at Steveston Marine. Buy premium sailboat halyards and sheets with top performance, durability, and fast shipping in Canada.
-  Updated: 2026-11-30T19:04:09Z
+  Updated: 2026-12-10T12:22:25Z
   Total Products: 39
 - [Rigging Knives and Marlin Spikes](https://www.stevestonmarine.com/collections/rigging-knives-and-marlin-spikes): Shop Online rigging knives & marlin spikes at Steveston Marine. Durable, reliable tools for boating—shop now for top marine gear.
-  Updated: 2026-12-01T12:26:58Z
+  Updated: 2026-12-12T12:30:02Z
   Total Products: 30
 - [Rope Splicing Tools](https://www.stevestonmarine.com/collections/rope-splicing-tools): Shop Online rope splicing tools and kits at Steveston Marine. Buy high-quality gear for strong, secure rope work—perfect for marine and boating needs.
   Updated: 2026-09-04T17:43:10Z
@@ -2200,22 +2200,22 @@
   Updated: 2026-09-26T13:47:05Z
   Total Products: 151
 - [Track and Car Hardware](https://www.stevestonmarine.com/collections/track-and-car-hardware): Shop Now premium car hardware and track systems at Steveston Marine. Shop durable, marine-grade solutions designed for performance and reliability.
-  Updated: 2026-11-30T23:24:16Z
+  Updated: 2026-12-10T20:11:55Z
   Total Products: 236
 - [Sail Track Stops](https://www.stevestonmarine.com/collections/sail-track-stops): Shop Online sail track stops and sail track online at Steveston Marine. Shop high-quality marine hardware for smooth sailing. Order now with fast shipping!
   Updated: 2026-09-25T19:47:42Z
   Total Products: 3
 - [Turnbuckles and Boots](https://www.stevestonmarine.com/collections/turnbuckles-and-boots): Shop Online heavy duty turnbuckles and stainless steel turnbuckles at Steveston Marine. Built for strength and durability. Buy now for secure marine rigging solutions.
-  Updated: 2026-10-02T11:22:32Z
+  Updated: 2026-12-09T12:20:41Z
   Total Products: 1345
 - [Anodes](https://www.stevestonmarine.com/collections/anodes): Find reliable Anodes marine equipment, parts, and accessories at Steveston Marine. We offer trusted products, fast Canadian shipping, and support for boat owners looking for dependable Anodes solutions. Browse our selection for quality gear built for the water.
-  Updated: 2026-11-21T12:17:55Z
+  Updated: 2026-12-12T12:30:02Z
   Total Products: 747
 - [Adhesive Cleaner and Remover](https://www.stevestonmarine.com/collections/adhesive-cleaner-and-remover): Easily remove sticky residue, glue, and sealants with our Adhesive Cleaners and Removers. Perfect for boat maintenance and surface prep.
   Updated: 2026-09-25T20:34:00Z
   Total Products: 1
 - [Bilge Cleaners](https://www.stevestonmarine.com/collections/bilge-cleaners): Steveston Marine & Hardware has a large selection of Bilge Cleaners for you to choose from! We carry products from STARBRITE, Boatlife, Captain Phab, and more! You can find these products in one of our stores located in Vancouver!
-  Updated: 2026-09-14T11:22:53Z
+  Updated: 2026-12-10T01:10:50Z
   Total Products: 16
 - [Black Streak Removers](https://www.stevestonmarine.com/collections/black-streak-removers): Steveston Marine & Hardware has a selection of Black Streak Removers for you! We carry products from Captain Phab, STARBRITE, 3M Marine, and more! You can shop for these products in one of our stores located in Vancouver or Langley!
   Updated: 2026-09-04T17:43:10Z
@@ -2341,7 +2341,7 @@
   Updated: 2026-09-27T11:26:40Z
   Total Products: 23
 - [ Deals - Limited Quantities Available](https://www.stevestonmarine.com/collections/): Check back often for great deals on Marine Electronics, Marine Hardware, Fishing Gear, and many other boating gadgets. These items are limited in stock, so act fast! Steveston Marine & Hardware has the best boating deals in Canada! You can find these products in one of our stores located in Vancouver !
-  Updated: 2026-12-06T12:23:50Z
+  Updated: 2026-12-12T12:30:02Z
   Total Products: 63
 - [AIS Receivers and Transponders](https://www.stevestonmarine.com/collections/ais-receivers-and-transponders): Buy Online AIS receivers, marine AIS transponders & Raymarine AIS transceivers for safer navigation. Improve vessel tracking & collision avoidance today.
   Updated: 2026-12-02T12:19:54Z
@@ -2362,7 +2362,7 @@
   Updated: 2026-11-13T12:20:18Z
   Total Products: 158
 - [VHF Antennas](https://www.stevestonmarine.com/collections/vhf-antennas): Buy Online VHF antennas, boat VHF antennas & marine VHF antennas at Steveston Marine. Reliable range, durable build & fast Canadian shipping.
-  Updated: 2026-09-25T21:30:44Z
+  Updated: 2026-12-12T12:30:02Z
   Total Products: 29
 - [Electronic Charts](https://www.stevestonmarine.com/collections/electronic-charts): Buy Online marine chart plotters, Raymarine & Garmin units plus Navionics electronic charts. Reliable boat navigation systems at great prices.
   Updated: 2026-11-13T22:47:40Z
@@ -2425,7 +2425,7 @@
   Updated: 2026-12-05T12:21:24Z
   Total Products: 49
 - [VHF Radios - Handheld](https://www.stevestonmarine.com/collections/vhf-radios-handheld): Shop online VHF radios handheld and handheld marine radio for boating safety. Waterproof, floating & reliable models at Steveston Marine.
-  Updated: 2026-12-03T12:22:10Z
+  Updated: 2026-12-08T12:22:07Z
   Total Products: 13
 - [Wifi Products](https://www.stevestonmarine.com/collections/wifi-products): Buy Online marine WiFi booster, marine WiFi router & best marine WiFi antenna. Improve boat internet range and signal strength with reliable marine internet boosters.
   Updated: 2026-09-04T17:43:15Z
@@ -2464,7 +2464,7 @@
   Updated: 2026-11-20T12:18:23Z
   Total Products: 26
 - [Downriggers Accessories](https://www.stevestonmarine.com/collections/downriggers-and-accessories): Buy downrigger accessories, Scotty and Cannon Downrigger Parts at Steveston Marine. Durable, reliable gear to keep your fishing setup running smoothly.
-  Updated: 2026-12-01T12:26:58Z
+  Updated: 2026-12-12T12:30:02Z
   Total Products: 141
 - [Scotty Other Fishing Gear](https://www.stevestonmarine.com/collections/scotty-other-fishing-gear): Shop Online premium fishing gear and Scotty fishing gear at Steveston Marine. Durable, reliable equipment for every angler. Explore top-quality gear now!
   Updated: 2026-11-06T12:34:33Z
@@ -2641,7 +2641,7 @@
   Updated: 2026-01-27T02:09:17Z
 - [Search Results](https://www.stevestonmarine.com/pages/search-results-page): (function(window, undefined) { var snize_search_results_page = '/pages/search-results-page'; if ( window.location.pathname.indexOf(snize_search_res...
   Updated: 2026-03-13T14:40:00Z
-- [Search Results](https://www.stevestonmarine.com/pages/ssr-search-results)
+- [Search Results](https://www.stevestonmarine.com/pages/ssr-search-results): #shopify-section-footer { display: none; } var FAST_SIMON_STORE_ID = "75264950501"; const createHTMLDocument=()=>document.implementation.createHTML...
   Updated: 2026-03-22T17:23:49Z
 - [Search Results](https://www.stevestonmarine.com/pages/search-results): #shopify-section-footer { display: none; } None var STORE_UUID = "c8d960f9-d5a7-4d0b-ba7c-22f2be0ebdcc"; var STORE_ID = Number("75264950501"); var ...
   Updated: 2026-03-22T17:23:49Z
@@ -2655,7 +2655,7 @@
 ## Policies
 
 - [Privacy Policy](https://www.stevestonmarine.com/policies/privacy-policy)
-  Updated: 2026-10-30T14:32:18Z
+  Updated: 2026-12-10T05:27:20Z
 - [Shipping Policy](https://www.stevestonmarine.com/policies/shipping-policy)
   Updated: 2025-12-25T06:09:36Z
 - [Refund Policy](https://www.stevestonmarine.com/policies/refund-policy)
