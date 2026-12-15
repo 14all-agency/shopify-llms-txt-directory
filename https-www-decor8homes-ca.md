@@ -6,7 +6,7 @@
 - Timezone: America/Toronto
 - Created At: 2025-08-10T20:26:08Z
 - Contact Email: decor8homesinc@gmail.com
-- Updated At: 2026-12-07T00:48:09.683Z
+- Updated At: 2026-12-15T00:49:25.654Z
 
 ## Products
 
@@ -579,7 +579,7 @@
 ## Policies
 
 - [Privacy Policy](https://www.decor8homes.ca/policies/privacy-policy)
-  Updated: 2026-12-03T10:43:23Z
+  Updated: 2026-12-09T06:20:31Z
 - [Shipping Policy](https://www.decor8homes.ca/policies/shipping-policy)
   Updated: 2025-09-09T12:07:56Z
 - [Refund Policy](https://www.decor8homes.ca/policies/refund-policy)
