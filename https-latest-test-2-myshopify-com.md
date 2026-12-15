@@ -6,7 +6,7 @@
 - Timezone: America/New_York
 - Created At: 2025-10-09T12:18:15Z
 - Contact Email: mahfuzar@smartdatasoft.net
-- Updated At: 2026-12-07T01:06:29.269Z
+- Updated At: 2026-12-15T01:13:11.690Z
 
 ## Products
 
@@ -25,7 +25,7 @@
   Image: https://cdn.shopify.com/s/files/1/0948/8629/7873/files/resort-2.jpg?v=1796282433
   Price: 899,95 $ USD
 - [Sample Studio Print 01](https://latest-test-2.myshopify.com/products/sample-studio-print-01): Sample listing for catalog testing. Image is illustrative; verify product details before .
-  Updated: 2026-12-06T11:28:37Z
+  Updated: 2026-12-08T07:29:51Z
   Vendor: Latest Test
   Product Type: 
   Availability: Available
@@ -46,21 +46,21 @@
   Image: https://cdn.shopify.com/s/files/1/0948/8629/7873/files/resort-2-3.jpg?v=1796282430
   Price: 35,00 $ USD
 - [Sample Digital Display 04](https://latest-test-2.myshopify.com/products/sample-digital-display-04): Sample listing for catalog testing. Image is illustrative; verify product details before .
-  Updated: 2026-12-06T11:28:37Z
+  Updated: 2026-12-08T07:29:51Z
   Vendor: Latest Test
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0948/8629/7873/files/image_78.jpg?v=1796120107
   Price: 29,00 $ USD
 - [Sample Creative Sheet 05](https://latest-test-2.myshopify.com/products/sample-creative-sheet-05): Sample listing for catalog testing. Image is illustrative; verify product details before .
-  Updated: 2026-12-06T02:16:20Z
+  Updated: 2026-12-08T07:29:51Z
   Vendor: Latest Test
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0948/8629/7873/files/resort-3-2.jpg?v=1796282436
   Price: 17,00 $ USD
 - [Sample Gallery Piece 06](https://latest-test-2.myshopify.com/products/sample-gallery-piece-06): Sample listing for catalog testing. Image is illustrative; verify product details before .
-  Updated: 2026-12-06T03:07:15Z
+  Updated: 2026-12-08T07:29:51Z
   Vendor: Latest Test
   Product Type: 
   Availability: Available
@@ -81,7 +81,7 @@
   Image: https://cdn.shopify.com/s/files/1/0948/8629/7873/files/child_ducati_raptor.jpg?v=1796282452
   Price: 14,00 $ USD
 - [Sample Showcase 09](https://latest-test-2.myshopify.com/products/sample-showcase-09): Sample listing for catalog testing. Image is illustrative; verify product details before .
-  Updated: 2026-12-06T11:28:37Z
+  Updated: 2026-12-08T07:29:51Z
   Vendor: Latest Test
   Product Type: 
   Availability: Available
@@ -101,14 +101,14 @@
   Availability: Available
   Price: 27,00 $ USD
 - [Sample City Ride 12](https://latest-test-2.myshopify.com/products/sample-city-ride-12): Sample listing for catalog testing. Image is illustrative; verify product details before .
-  Updated: 2026-12-06T02:06:38Z
+  Updated: 2026-12-08T07:29:51Z
   Vendor: Latest Test
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0948/8629/7873/files/child_ducati_raptor.jpg?v=1796282452
   Price: 64,00 $ USD
 - [Sample Studio Print 13](https://latest-test-2.myshopify.com/products/sample-studio-print-13): Sample listing for catalog testing. Image is illustrative; verify product details before .
-  Updated: 2026-12-06T11:28:37Z
+  Updated: 2026-12-08T07:29:51Z
   Vendor: Latest Test
   Product Type: 
   Availability: Available
@@ -122,11 +122,11 @@
   Image: https://cdn.shopify.com/s/files/1/0948/8629/7873/files/resort-4.jpg?v=1796282447
   Price: 42,00 $ USD
 - [Sample Display Study 15](https://latest-test-2.myshopify.com/products/sample-display-study-15): Sample listing for catalog testing. Image is illustrative; verify product details before .
-  Updated: 2026-12-06T11:28:37Z
+  Updated: 2026-12-08T07:29:51Z
   Vendor: Latest Test
   Product Type: 
   Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0948/8629/7873/files/street-4.jpg?v=1796282413
+  Image: https://cdn.shopify.com/s/files/1/0948/8629/7873/files/street-4.jpg?v=1796714980
   Price: 36,00 $ USD
 - [Sample Scrapbook Page 16](https://latest-test-2.myshopify.com/products/sample-scrapbook-page-16): Sample listing for catalog testing. Image is illustrative; verify product details before .
   Updated: 2026-12-06T02:26:41Z
@@ -143,7 +143,7 @@
   Image: https://cdn.shopify.com/s/files/1/0948/8629/7873/files/street-1.jpg?v=1796556506
   Price: 33,00 $ USD
 - [Sample Creative Sheet 18](https://latest-test-2.myshopify.com/products/sample-creative-sheet-18): Sample listing for catalog testing. Image is illustrative; verify product details before .
-  Updated: 2026-12-06T11:28:37Z
+  Updated: 2026-12-08T07:29:51Z
   Vendor: Latest Test
   Product Type: 
   Availability: Available
@@ -185,7 +185,7 @@
   Image: https://cdn.shopify.com/s/files/1/0948/8629/7873/files/child_ducati_raptor.jpg?v=1796282452
   Price: 0,00 $ USD
 - [Drift Screen Study](https://latest-test-2.myshopify.com/products/drift-screen-study): A screen study concept paired with an image from this store. Confirm the item format, image rights and specifications before publishing.
-  Updated: 2026-12-06T03:04:00Z
+  Updated: 2026-12-08T07:29:51Z
   Vendor: Latest Test
   Product Type: 
   Availability: Available
@@ -199,7 +199,7 @@
   Image: https://cdn.shopify.com/s/files/1/0948/8629/7873/files/street-2.jpg?v=1796282407
   Price: 0,00 $ USD
 - [Aurora Screen Study](https://latest-test-2.myshopify.com/products/aurora-screen-study): A screen study concept paired with an image from this store. Confirm the item format, image rights and specifications before publishing.
-  Updated: 2026-12-06T02:16:20Z
+  Updated: 2026-12-08T07:29:51Z
   Vendor: Latest Test
   Product Type: 
   Availability: Available
@@ -227,7 +227,7 @@
   Image: https://cdn.shopify.com/s/files/1/0948/8629/7873/files/resort-4-2.jpg?v=1796282444
   Price: 0,00 $ USD
 - [Cobalt Motorcycle Portrait](https://latest-test-2.myshopify.com/products/cobalt-motorcycle-portrait): A motorcycle portrait concept paired with an image from this store. Confirm the item format, image rights and specifications before publishing.
-  Updated: 2026-12-06T11:28:37Z
+  Updated: 2026-12-08T07:29:51Z
   Vendor: Latest Test
   Product Type: 
   Availability: Available
@@ -248,11 +248,11 @@
     Availability: Available
     Price: 12,00 $ USD
 - [Cascade Motorcycle Portrait](https://latest-test-2.myshopify.com/products/cascade-motorcycle-portrait): A motorcycle portrait concept paired with an image from this store. Confirm the item format, image rights and specifications before publishing.
-  Updated: 2026-12-06T03:03:59Z
+  Updated: 2026-12-08T07:29:51Z
   Vendor: Latest Test
   Product Type: 
   Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0948/8629/7873/files/street-4.jpg?v=1796282413
+  Image: https://cdn.shopify.com/s/files/1/0948/8629/7873/files/street-4.jpg?v=1796714980
   Price: 0,00 $ USD
 - [Drift Studio Visual](https://latest-test-2.myshopify.com/products/drift-studio-visual): A studio visual concept paired with an image from this store. Confirm the item format, image rights and specifications before publishing.
   Updated: 2026-12-06T11:28:37Z
@@ -269,7 +269,7 @@
   Image: https://cdn.shopify.com/s/files/1/0948/8629/7873/files/resort-3-3.jpg?v=1796282439
   Price: 0,00 $ USD
 - [Cascade Studio Visual](https://latest-test-2.myshopify.com/products/cascade-studio-visual): A studio visual concept paired with an image from this store. Confirm the item format, image rights and specifications before publishing.
-  Updated: 2026-12-06T03:07:15Z
+  Updated: 2026-12-08T07:29:51Z
   Vendor: Latest Test
   Product Type: 
   Availability: Available
@@ -316,11 +316,11 @@
   Availability: Available
   Price: 0,00 $ USD
 - [QA History Delete Me](https://latest-test-2.myshopify.com/products/qa-history-delete-me)
-  Updated: 2026-12-06T02:12:35Z
+  Updated: 2026-12-08T07:29:51Z
   Vendor: Latest Test
   Product Type: 
   Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0948/8629/7873/files/street-4.jpg?v=1796282413
+  Image: https://cdn.shopify.com/s/files/1/0948/8629/7873/files/street-4.jpg?v=1796714980
   Price: 30,00 $ USD
 - [Horizon Motorcycle Portrait](https://latest-test-2.myshopify.com/products/horizon-motorcycle-portrait): A motorcycle portrait concept paired with an image from this store. Confirm the item format, image rights and specifications before publishing.
   Updated: 2026-12-06T11:28:37Z
@@ -337,7 +337,7 @@
   Image: https://cdn.shopify.com/s/files/1/0948/8629/7873/files/resort-4.jpg?v=1796282447
   Price: 0,00 $ USD
 - [Horizon Gallery Composition](https://latest-test-2.myshopify.com/products/horizon-gallery-composition): A gallery composition concept paired with an image from this store. Confirm the item format, image rights and specifications before publishing.
-  Updated: 2026-12-06T02:26:42Z
+  Updated: 2026-12-08T07:29:51Z
   Vendor: Latest Test
   Product Type: 
   Availability: Available
@@ -352,21 +352,21 @@
     Availability: Available
     Price: 0,00 $ USD
 - [Willow Gallery Composition](https://latest-test-2.myshopify.com/products/willow-gallery-composition): A gallery composition concept paired with an image from this store. Confirm the item format, image rights and specifications before publishing.
-  Updated: 2026-12-06T03:04:00Z
+  Updated: 2026-12-08T07:29:51Z
   Vendor: Latest Test
   Product Type: 
   Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0948/8629/7873/files/street-4.jpg?v=1796282413
+  Image: https://cdn.shopify.com/s/files/1/0948/8629/7873/files/street-4.jpg?v=1796714980
   Price: 0,00 $ USD
 - [Sienna Road Machine Study](https://latest-test-2.myshopify.com/products/sienna-road-machine-study): A road machine study concept paired with an image from this store. Confirm the item format, image rights and specifications before publishing.
-  Updated: 2026-12-06T03:04:00Z
+  Updated: 2026-12-08T07:29:51Z
   Vendor: Latest Test
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0948/8629/7873/files/bmw_s100rr.jpg?v=1796283399
   Price: 0,00 $ USD
 - [Cascade Road Machine Study](https://latest-test-2.myshopify.com/products/cascade-road-machine-study): A road machine study concept paired with an image from this store. Confirm the item format, image rights and specifications before publishing.
-  Updated: 2026-12-06T02:26:41Z
+  Updated: 2026-12-08T07:29:51Z
   Vendor: Latest Test
   Product Type: 
   Availability: Available
@@ -409,7 +409,7 @@
   Image: https://cdn.shopify.com/s/files/1/0948/8629/7873/files/grand_child_bmw_naked.jpg?v=1796282460
   Price: 0,00 $ USD
 - [Mosaic Studio Visual](https://latest-test-2.myshopify.com/products/mosaic-studio-visual): A studio visual concept paired with an image from this store. Confirm the item format, image rights and specifications before publishing.
-  Updated: 2026-12-06T11:28:37Z
+  Updated: 2026-12-08T07:29:51Z
   Vendor: Latest Test
   Product Type: 
   Availability: Available
@@ -486,7 +486,7 @@
   Image: https://cdn.shopify.com/s/files/1/0948/8629/7873/files/street-5.jpg?v=1796282416
   Price: 0,00 $ USD
 - [QA Older History Restore](https://latest-test-2.myshopify.com/products/qa-older-history-restore)
-  Updated: 2026-12-06T03:07:15Z
+  Updated: 2026-12-08T07:29:51Z
   Vendor: Latest Test
   Product Type: Gift Card
   Availability: Available
@@ -562,7 +562,7 @@
   Image: https://cdn.shopify.com/s/files/1/0948/8629/7873/files/street-3.jpg?v=1796282411
   Price: 0,00 $ USD
 - [Mosaic Motorcycle Portrait](https://latest-test-2.myshopify.com/products/mosaic-motorcycle-portrait): A motorcycle portrait concept paired with an image from this store. Confirm the item format, image rights and specifications before publishing.
-  Updated: 2026-12-06T11:28:37Z
+  Updated: 2026-12-08T07:29:51Z
   Vendor: Latest Test
   Product Type: 
   Availability: Available
@@ -586,7 +586,7 @@
     Availability: Available
     Price: 0,00 $ USD
 - [Cobalt Studio Visual](https://latest-test-2.myshopify.com/products/cobalt-studio-visual): A studio visual concept paired with an image from this store. Confirm the item format, image rights and specifications before publishing.
-  Updated: 2026-12-06T02:26:41Z
+  Updated: 2026-12-08T07:29:51Z
   Vendor: Latest Test
   Product Type: 
   Availability: Available
@@ -604,7 +604,7 @@
   Availability: Available
   Price: 19,99 $ USD
 - [Aurora Studio Visual](https://latest-test-2.myshopify.com/products/aurora-studio-visual-1): A studio visual concept paired with an image from this store. Confirm the item format, image rights and specifications before publishing.
-  Updated: 2026-12-06T11:28:37Z
+  Updated: 2026-12-08T07:29:51Z
   Vendor: Latest Test
   Product Type: 
   Availability: Available
@@ -638,7 +638,7 @@
   Availability: Available
   Price: 0,00 $ USD
 - [Horizon Road Machine Study](https://latest-test-2.myshopify.com/products/horizon-road-machine-study-1): A road machine study concept paired with an image from this store. Confirm the item format, image rights and specifications before publishing.
-  Updated: 2026-12-06T03:07:15Z
+  Updated: 2026-12-08T07:29:51Z
   Vendor: Latest Test
   Product Type: 
   Availability: Available
@@ -652,7 +652,7 @@
   Image: https://cdn.shopify.com/s/files/1/0948/8629/7873/files/street-5.jpg?v=1796282416
   Price: 0,00 $ USD
 - [Cobalt Road Machine Study](https://latest-test-2.myshopify.com/products/cobalt-road-machine-study-1): A road machine study concept paired with an image from this store. Confirm the item format, image rights and specifications before publishing.
-  Updated: 2026-12-06T11:28:37Z
+  Updated: 2026-12-08T07:29:51Z
   Vendor: Latest Test
   Product Type: 
   Availability: Available
@@ -666,7 +666,7 @@
   Image: https://cdn.shopify.com/s/files/1/0948/8629/7873/files/street-1.jpg?v=1796556506
   Price: 0,00 $ USD
 - [Sienna Studio Visual](https://latest-test-2.myshopify.com/products/sienna-studio-visual-1): A studio visual concept paired with an image from this store. Confirm the item format, image rights and specifications before publishing.
-  Updated: 2026-12-06T03:07:15Z
+  Updated: 2026-12-08T07:29:51Z
   Vendor: Latest Test
   Product Type: 
   Availability: Available
@@ -685,25 +685,25 @@
     Availability: Available
     Price: 8,00 $ USD
 - [Cascade Studio Visual](https://latest-test-2.myshopify.com/products/cascade-studio-visual-1): A studio visual concept paired with an image from this store. Confirm the item format, image rights and specifications before publishing.
-  Updated: 2026-12-06T03:04:00Z
+  Updated: 2026-12-08T07:29:51Z
   Vendor: Latest Test
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0948/8629/7873/files/resort-1-2.jpg?v=1796282419
   Price: 0,00 $ USD
 - [Cascade Gallery Composition](https://latest-test-2.myshopify.com/products/cascade-gallery-composition-1): A gallery composition concept paired with an image from this store. Confirm the item format, image rights and specifications before publishing.
-  Updated: 2026-12-06T03:07:15Z
+  Updated: 2026-12-08T07:29:51Z
   Vendor: Latest Test
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0948/8629/7873/files/street-3.jpg?v=1796282411
   Price: 0,00 $ USD
 - [Sienna Motorcycle Portrait](https://latest-test-2.myshopify.com/products/sienna-motorcycle-portrait-1): A motorcycle portrait concept paired with an image from this store. Confirm the item format, image rights and specifications before publishing.
-  Updated: 2026-12-06T03:07:15Z
+  Updated: 2026-12-08T07:29:51Z
   Vendor: Latest Test
   Product Type: 
   Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0948/8629/7873/files/street-4.jpg?v=1796282413
+  Image: https://cdn.shopify.com/s/files/1/0948/8629/7873/files/street-4.jpg?v=1796714980
   Price: 0,00 $ USD
 - [[variant-metafields test]](https://latest-test-2.myshopify.com/products/variant-metafields-test-1)
   Updated: 2026-12-06T03:07:15Z
@@ -721,7 +721,7 @@
     Availability: Available
     Price: 12,00 $ USD
 - [Drift Gallery Composition](https://latest-test-2.myshopify.com/products/drift-gallery-composition-1): A gallery composition concept paired with an image from this store. Confirm the item format, image rights and specifications before publishing.
-  Updated: 2026-12-06T03:07:15Z
+  Updated: 2026-12-08T07:29:51Z
   Vendor: Latest Test
   Product Type: 
   Availability: Available
@@ -770,14 +770,14 @@
   Image: https://cdn.shopify.com/s/files/1/0948/8629/7873/files/resort-2-3.jpg?v=1796282430
   Price: 0,00 $ USD
 - [Cobalt Gallery Composition](https://latest-test-2.myshopify.com/products/cobalt-gallery-composition-1): A gallery composition concept paired with an image from this store. Confirm the item format, image rights and specifications before publishing.
-  Updated: 2026-12-06T11:28:37Z
+  Updated: 2026-12-08T07:29:51Z
   Vendor: Latest Test
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0948/8629/7873/files/bmw_s100rr.jpg?v=1796283399
   Price: 0,00 $ USD
 - [Mosaic Road Machine Study test](https://latest-test-2.myshopify.com/products/mosaic-road-machine-study-test-1): A road machine study concept paired with an image from this store. Confirm the item format, image rights and specifications before publishing.
-  Updated: 2026-12-06T11:28:37Z
+  Updated: 2026-12-08T07:29:51Z
   Vendor: Latest Test
   Product Type: 
   Availability: Available
@@ -805,7 +805,7 @@
   Image: https://cdn.shopify.com/s/files/1/0948/8629/7873/files/resort-3-2.jpg?v=1796282436
   Price: 0,00 $ USD
 - [Amber Gallery Composition](https://latest-test-2.myshopify.com/products/amber-gallery-composition-1): A gallery composition concept paired with an image from this store. Confirm the item format, image rights and specifications before publishing.
-  Updated: 2026-12-06T02:26:41Z
+  Updated: 2026-12-08T07:29:51Z
   Vendor: Latest Test
   Product Type: 
   Availability: Available
@@ -835,21 +835,21 @@
     Availability: Available
     Price: 0,00 $ USD
 - [Mosaic Studio Visual](https://latest-test-2.myshopify.com/products/mosaic-studio-visual-1): A studio visual concept paired with an image from this store. Confirm the item format, image rights and specifications before publishing.
-  Updated: 2026-12-06T03:04:00Z
+  Updated: 2026-12-08T07:29:51Z
   Vendor: Latest Test
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0948/8629/7873/files/resort-3.jpg?v=1796282442
   Price: 0,00 $ USD
 - [Solstice Motorcycle Portrait](https://latest-test-2.myshopify.com/products/solstice-motorcycle-portrait-1): A motorcycle portrait concept paired with an image from this store. Confirm the item format, image rights and specifications before publishing.
-  Updated: 2026-12-06T03:07:15Z
+  Updated: 2026-12-08T07:29:51Z
   Vendor: Latest Test
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0948/8629/7873/files/car_on_speed.jpg?v=1796283399
   Price: 0,00 $ USD
 - [Solstice Road Machine Study](https://latest-test-2.myshopify.com/products/solstice-road-machine-study-1): A road machine study concept paired with an image from this store. Confirm the item format, image rights and specifications before publishing.
-  Updated: 2026-12-06T01:28:16Z
+  Updated: 2026-12-08T07:29:51Z
   Vendor: Latest Test
   Product Type: 
   Availability: Available
@@ -870,18 +870,18 @@
   Image: https://cdn.shopify.com/s/files/1/0948/8629/7873/files/resort-1.jpg?v=1796282425
   Price: 0,00 $ USD
 - [Horizon Motorcycle Portrait](https://latest-test-2.myshopify.com/products/horizon-motorcycle-portrait-1): A motorcycle portrait concept paired with an image from this store. Confirm the item format, image rights and specifications before publishing.
-  Updated: 2026-12-06T11:28:37Z
+  Updated: 2026-12-08T07:29:51Z
   Vendor: Latest Test
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0948/8629/7873/files/bmw_s100rr.jpg?v=1796283399
   Price: 0,00 $ USD
 - [Solstice Gallery Composition](https://latest-test-2.myshopify.com/products/solstice-gallery-composition-1): A gallery composition concept paired with an image from this store. Confirm the item format, image rights and specifications before publishing.
-  Updated: 2026-12-06T11:28:37Z
+  Updated: 2026-12-08T07:29:51Z
   Vendor: Latest Test
   Product Type: 
   Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0948/8629/7873/files/street-4.jpg?v=1796282413
+  Image: https://cdn.shopify.com/s/files/1/0948/8629/7873/files/street-4.jpg?v=1796714980
   Price: 0,00 $ USD
 - [Willow Motorcycle Portrait](https://latest-test-2.myshopify.com/products/willow-motorcycle-portrait-1): A motorcycle portrait concept paired with an image from this store. Confirm the item format, image rights and specifications before publishing.
   Updated: 2026-12-06T11:28:37Z
@@ -891,7 +891,7 @@
   Image: https://cdn.shopify.com/s/files/1/0948/8629/7873/files/resort-4-2.jpg?v=1796282444
   Price: 0,00 $ USD
 - [Cascade Road Machine Study](https://latest-test-2.myshopify.com/products/cascade-road-machine-study-1): A road machine study concept paired with an image from this store. Confirm the item format, image rights and specifications before publishing.
-  Updated: 2026-12-06T02:16:20Z
+  Updated: 2026-12-08T07:29:51Z
   Vendor: Latest Test
   Product Type: 
   Availability: Available
@@ -912,11 +912,11 @@
   Image: https://cdn.shopify.com/s/files/1/0948/8629/7873/files/resort-4-2.jpg?v=1796282444
   Price: 0,00 $ USD
 - [Willow Studio Visual](https://latest-test-2.myshopify.com/products/willow-studio-visual-1): A studio visual concept paired with an image from this store. Confirm the item format, image rights and specifications before publishing.
-  Updated: 2026-12-06T11:28:37Z
+  Updated: 2026-12-08T07:29:51Z
   Vendor: Latest Test
   Product Type: 
   Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0948/8629/7873/files/street-4.jpg?v=1796282413
+  Image: https://cdn.shopify.com/s/files/1/0948/8629/7873/files/street-4.jpg?v=1796714980
   - [Rahia](https://latest-test-2.myshopify.com/products/willow-studio-visual-1?variant=68166389465361)
     Availability: Available
     Price: 0,00 $ USD
@@ -933,7 +933,7 @@
   Availability: Available
   Price: 0,00 $ USD
 - [Horizon Gallery Composition](https://latest-test-2.myshopify.com/products/horizon-gallery-composition-1): A gallery composition concept paired with an image from this store. Confirm the item format, image rights and specifications before publishing.
-  Updated: 2026-12-06T11:28:37Z
+  Updated: 2026-12-08T07:29:51Z
   Vendor: Latest Test
   Product Type: 
   Availability: Available
@@ -948,21 +948,21 @@
     Availability: Available
     Price: 0,00 $ USD
 - [QA History Delete Me](https://latest-test-2.myshopify.com/products/qa-history-delete-me-2)
-  Updated: 2026-12-06T11:28:37Z
+  Updated: 2026-12-08T07:29:51Z
   Vendor: Latest Test
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0948/8629/7873/files/bmw_s100rr.jpg?v=1796283399
   Price: 30,00 $ USD
 - [Image Test Rug B (15 images)](https://latest-test-2.myshopify.com/products/image-test-rug-b-15-images-1): QA product with 15 images for backup image-count testing.
-  Updated: 2026-12-06T02:16:21Z
+  Updated: 2026-12-08T07:29:51Z
   Vendor: StoreSync QA
   Product Type: Rug
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0948/8629/7873/files/street-5.jpg?v=1796282416
   Price: 0,00 $ USD
 - [Aurora Road Machine Study](https://latest-test-2.myshopify.com/products/aurora-road-machine-study-1): A road machine study concept paired with an image from this store. Confirm the item format, image rights and specifications before publishing.
-  Updated: 2026-12-06T11:28:37Z
+  Updated: 2026-12-08T07:29:51Z
   Vendor: Latest Test
   Product Type: 
   Availability: Available
@@ -976,7 +976,7 @@
   Image: https://cdn.shopify.com/s/files/1/0948/8629/7873/files/child_ducati_raptor.jpg?v=1796282452
   Price: 0,00 $ USD
 - [Restore Test Product](https://latest-test-2.myshopify.com/products/restore-test-product-1): Day 1 description
-  Updated: 2026-12-06T11:28:37Z
+  Updated: 2026-12-08T07:29:51Z
   Vendor: Latest Test
   Product Type: 
   Availability: Available
@@ -1061,7 +1061,7 @@
 ## Policies
 
 - [Privacy Policy](https://latest-test-2.myshopify.com/policies/privacy-policy)
-  Updated: 2026-11-24T10:30:32Z
+  Updated: 2026-12-13T09:40:42Z
 
 ## Optional
 
