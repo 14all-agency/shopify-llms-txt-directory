@@ -6,7 +6,7 @@
 - Timezone: America/Los_Angeles
 - Created At: 2026-02-18T10:06:25Z
 - Contact Email: info@mallturk.com
-- Updated At: 2026-12-07T01:11:57.666Z
+- Updated At: 2026-12-15T01:11:55.936Z
 
 ## Products
 
@@ -2206,7 +2206,7 @@
   Updated: 2026-10-31T10:28:34Z
   Total Products: 1359
 - [Rose Products](https://mallturk.com/collections/rose-products): Shop Turkish rose products, from rose water to rose oil and cosmetics, made with roses from Turkey. Free express shipping worldwide.
-  Updated: 2026-10-23T12:13:10Z
+  Updated: 2026-12-14T12:15:09Z
   Total Products: 86
 - [Lipstick](https://mallturk.com/collections/lipstick): Shop lipstick made in Turkey in a range of shades, from everyday nudes to bold reds. Free express shipping worldwide.
   Updated: 2026-10-23T12:13:10Z
@@ -2266,10 +2266,10 @@
   Updated: 2026-11-28T23:57:45Z
   Total Products: 3720
 - [Household Essentials](https://mallturk.com/collections/household-essentials): Shop household essentials made in Turkey for cleaning, storage, kitchen and bathroom. Free express shipping worldwide.
-  Updated: 2026-12-03T12:43:03Z
+  Updated: 2026-12-13T12:14:33Z
   Total Products: 2575
 - [Personal Care](https://mallturk.com/collections/personal-care): Shop personal care products made in Turkey: skin, hair, body and hygiene essentials. Free express shipping worldwide.
-  Updated: 2026-11-28T23:57:42Z
+  Updated: 2026-12-14T12:15:09Z
   Total Products: 449
 - [Pharmacy & Health](https://mallturk.com/collections/pharmacy-and-health): Shop pharmacy and health products made in Turkey: personal care and wellness essentials. Free express shipping worldwide.
   Updated: 2026-11-28T23:50:37Z
@@ -2449,7 +2449,7 @@
   Updated: 2026-11-28T23:51:38Z
   Total Products: 39
 - [Flatware Sets](https://mallturk.com/collections/flatware-sets): Shop flatware sets made in Turkey: forks, knives and spoons in classic and modern designs. Free express shipping worldwide.
-  Updated: 2026-11-28T23:48:28Z
+  Updated: 2026-12-13T12:14:33Z
   Total Products: 897
 - [Standing Mosaic Lamps](https://mallturk.com/collections/standing-mosaic-lamps): Shop standing mosaic lamps made in Turkey: colorful table and floor lamps in Ottoman style. Free express shipping worldwide.
   Updated: 2026-11-28T23:54:30Z
@@ -2647,7 +2647,7 @@
   Updated: 2026-12-04T12:18:18Z
   Total Products: 322
 - [Spices](https://mallturk.com/collections/turkish-spices): Shop Turkish spices like pepper flakes, sumac and cumin, made in Turkey for authentic flavor. Free express shipping worldwide.
-  Updated: 2026-11-30T12:15:44Z
+  Updated: 2026-12-14T12:15:09Z
   Total Products: 207
 - [Nuts & Dried Fruits](https://mallturk.com/collections/nuts-and-dried-fruits): Shop Turkish nuts and dried fruits: hazelnuts, pistachios, apricots and figs from Turkey. Free express shipping worldwide.
   Updated: 2026-12-01T12:19:15Z
@@ -2659,7 +2659,7 @@
   Updated: 2026-11-29T01:31:19Z
   Total Products: 30
 - [Pantry](https://mallturk.com/collections/turkish-pantry): Shop Turkish pantry staples: pastes, sauces, grains, preserves and snacks made in Turkey. Free express shipping worldwide.
-  Updated: 2026-12-01T12:12:02Z
+  Updated: 2026-12-07T12:17:03Z
   Total Products: 39
 - [Talking Coins](https://mallturk.com/collections/talking-coins): Paşabahçe Talking Coins collection: glass vases and candle holders inspired by ancient Anatolian coins. Free express shipping worldwide.
   Updated: 2026-11-29T11:52:42Z
@@ -2671,7 +2671,7 @@
   Updated: 2026-11-29T11:52:43Z
   Total Products: 3
 - [Supermarket](https://mallturk.com/collections/supermarket): Shop our Turkish supermarket online: tea, coffee, spices, sweets and groceries made in Turkey. Free express shipping worldwide.
-  Updated: 2026-12-05T12:15:45Z
+  Updated: 2026-12-07T12:17:03Z
   Total Products: 6339
 - [Pumps](https://mallturk.com/collections/pumps): Shop agricultural sprayer pumps made in Turkey, including 3- and 4-diaphragm pump models for field spraying. Free express shipping worldwide.
   Updated: 2026-12-03T23:51:43Z
@@ -2788,7 +2788,7 @@
 - [Privacy Policy](https://mallturk.com/policies/privacy-policy)
   Updated: 2026-10-31T19:54:16Z
 - [Shipping Policy](https://mallturk.com/policies/shipping-policy)
-  Updated: 2026-09-16T14:37:37Z
+  Updated: 2026-12-08T20:29:51Z
 - [Refund Policy](https://mallturk.com/policies/refund-policy)
   Updated: 2026-07-14T09:51:14Z
 - [Terms of Service](https://mallturk.com/policies/terms-of-service)
