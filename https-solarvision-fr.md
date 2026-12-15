@@ -6,7 +6,7 @@
 - Timezone: Europe/Paris
 - Created At: 2021-12-17T16:53:59Z
 - Contact Email: solarvision.shop@gmail.com
-- Updated At: 2026-12-07T00:29:13.512Z
+- Updated At: 2026-12-15T00:35:32.881Z
 
 ## Products
 
@@ -370,27 +370,39 @@
     Image: https://cdn.shopify.com/s/files/1/0616/8402/3508/files/santiago-solar-vision.jpg?v=1792276529
     Price: 89,00 € EUR
 - [Lunettes de soleil MONACO | Solar Vision](https://solarvision.fr/products/monaco): Lunettes de soleil MONACO Solar Vision : monture en acier inoxydable. Verres organiques. Filtration cat. 2 ou 3 selon la teinte.
-  Updated: 2026-11-21T10:24:58Z
+  Updated: 2026-12-11T02:00:43Z
   Vendor: Solar Vision
   Product Type: Lunettes de soleil
   Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0616/8402/3508/files/monaco-solar-vision.jpg?v=1792276549
-  - [Noir](https://solarvision.fr/products/monaco?variant=48587951898952)
+  Image: https://cdn.shopify.com/s/files/1/0616/8402/3508/files/27696.jpg?v=1796949254
+  - [Noir](https://solarvision.fr/products/monaco?variant=55359955108168)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0616/8402/3508/files/monaco-solar-vision.jpg?v=1792276549
-    Price: 69,00 € EUR
-  - [Brun](https://solarvision.fr/products/monaco?variant=48587951931720)
+    Image: https://cdn.shopify.com/s/files/1/0616/8402/3508/files/27696.jpg?v=1796949254
+    Price: 89,00 € EUR
+  - [Argent](https://solarvision.fr/products/monaco?variant=55359955173704)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0616/8402/3508/files/monaco-solar-vision-2.jpg?v=1792276549
-    Price: 69,00 € EUR
-  - [Flash Rouge](https://solarvision.fr/products/monaco?variant=48587951964488)
+    Image: https://cdn.shopify.com/s/files/1/0616/8402/3508/files/27701.jpg?v=1796949256
+    Price: 89,00 € EUR
+  - [Gris](https://solarvision.fr/products/monaco?variant=55359955140936)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0616/8402/3508/files/monaco-solar-vision-3.jpg?v=1792276549
-    Price: 69,00 € EUR
-  - [Flash Bleu](https://solarvision.fr/products/monaco?variant=48587951997256)
+    Image: https://cdn.shopify.com/s/files/1/0616/8402/3508/files/27698.jpg?v=1796949257
+    Price: 89,00 € EUR
+  - [Vert](https://solarvision.fr/products/monaco?variant=55359955206472)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0616/8402/3508/files/monaco-solar-vision-4.jpg?v=1792276549
-    Price: 69,00 € EUR
+    Image: https://cdn.shopify.com/s/files/1/0616/8402/3508/files/27694.jpg?v=1796949258
+    Price: 89,00 € EUR
+  - [Bleu](https://solarvision.fr/products/monaco?variant=55359955239240)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0616/8402/3508/files/27697.jpg?v=1796949260
+    Price: 89,00 € EUR
+  - [Blanc](https://solarvision.fr/products/monaco?variant=55359955272008)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0616/8402/3508/files/27700.jpg?v=1796949261
+    Price: 89,00 € EUR
+  - [Brun](https://solarvision.fr/products/monaco?variant=55359955304776)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0616/8402/3508/files/27702.jpg?v=1796949262
+    Price: 89,00 € EUR
 - [Lunettes de soleil VENISE | Solar Vision](https://solarvision.fr/products/venise): Lunettes de soleil VENISE Solar Vision : monture en acétate. Verres organiques. Filtration cat. 2 ou 3 selon la teinte.
   Updated: 2026-11-21T10:24:59Z
   Vendor: Solar Vision
@@ -560,7 +572,7 @@
     Image: https://cdn.shopify.com/s/files/1/0616/8402/3508/files/caracas-solar-vision-3.jpg?v=1792276631
     Price: 130,00 € EUR
 - [Lunettes de soleil LONDRES | Solar Vision](https://solarvision.fr/products/londres): Lunettes de soleil LONDRES Solar Vision : monture en acier inoxydable. Verres organiques. Filtration cat. 2 ou 3 selon la teinte.
-  Updated: 2026-11-30T21:06:47Z
+  Updated: 2026-12-11T00:42:50Z
   Vendor: Solar Vision
   Product Type: Lunettes de soleil
   Availability: Available
@@ -1738,7 +1750,7 @@
     Image: https://cdn.shopify.com/s/files/1/0616/8402/3508/files/vancouver-solar-vision-3.jpg?v=1792277184
     Price: 149,00 € EUR
 - [Lunettes de soleil BEYROUTH | Solar Vision](https://solarvision.fr/products/beyrouth): Lunettes de soleil BEYROUTH Solar Vision : monture en acier inoxydable. Verres organiques. Filtration cat. 2 ou 3 selon la teinte.
-  Updated: 2026-11-29T22:57:10Z
+  Updated: 2026-12-11T00:44:05Z
   Vendor: Solar Vision
   Product Type: Lunettes de soleil
   Availability: Available
@@ -2267,7 +2279,7 @@
   Image: https://cdn.shopify.com/s/files/1/0616/8402/3508/files/vision-g06-solar-vision.png?v=1792277421
   Price: 249,00 € EUR
 - [Lunettes de soleil OSLO | Solar Vision](https://solarvision.fr/products/oslo-1): Lunettes de soleil OSLO Solar Vision : monture rectangulaire en acier inoxydable. Étui et kit offerts, livraison offerte dès une paire.
-  Updated: 2026-11-21T10:25:45Z
+  Updated: 2026-12-11T00:47:35Z
   Vendor: Solar Vision
   Product Type: Lunettes de soleil
   Availability: Available
@@ -2329,7 +2341,7 @@
     Image: https://cdn.shopify.com/s/files/1/0616/8402/3508/files/osaka-solar-vision-4.jpg?v=1792277442
     Price: 89,00 € EUR
 - [Lunettes de soleil KYOTO | Solar Vision](https://solarvision.fr/products/kyoto): Lunettes de soleil KYOTO Solar Vision : monture carrée en acier inoxydable. Étui et kit offerts, livraison offerte dès une paire.
-  Updated: 2026-11-21T10:25:46Z
+  Updated: 2026-12-11T00:47:20Z
   Vendor: Solar Vision
   Product Type: Lunettes de soleil
   Availability: Available
@@ -2430,7 +2442,7 @@
     Image: https://cdn.shopify.com/s/files/1/0616/8402/3508/files/casablanca-solar-vision-3.jpg?v=1792277485
     Price: 89,00 € EUR
 - [Lunettes de soleil BANGALORE | Solar Vision](https://solarvision.fr/products/bangalore): Lunettes de soleil BANGALORE Solar Vision : monture en acier inoxydable. Verres organiques. Filtration cat. 2 ou 3 selon la teinte.
-  Updated: 2026-11-21T10:25:47Z
+  Updated: 2026-12-11T00:47:05Z
   Vendor: Solar Vision
   Product Type: Lunettes de soleil
   Availability: Available
@@ -2452,25 +2464,29 @@
     Image: https://cdn.shopify.com/s/files/1/0616/8402/3508/files/bangalore-solar-vision-4.jpg?v=1792277504
     Price: 99,00 € EUR
 - [Lunettes de soleil ORLANDO | Solar Vision](https://solarvision.fr/products/orlando): Lunettes de soleil ORLANDO Solar Vision : monture aviateur en acier inoxydable. Verres organiques. Filtration cat. 2 ou 3 selon la teinte.
-  Updated: 2026-11-21T10:25:50Z
+  Updated: 2026-12-10T23:42:10Z
   Vendor: Solar Vision
   Product Type: Lunettes de soleil
   Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0616/8402/3508/files/orlando-solar-vision.jpg?v=1792277504
-  - [Noir](https://solarvision.fr/products/orlando?variant=50142475354440)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0616/8402/3508/files/orlando-solar-vision.jpg?v=1792277504
-    Price: 69,00 € EUR
+  Image: https://cdn.shopify.com/s/files/1/0616/8402/3508/files/27678.jpg?v=1796946087
   - [Brun](https://solarvision.fr/products/orlando?variant=50142475387208)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0616/8402/3508/files/orlando-solar-vision-2.jpg?v=1792277504
-    Price: 69,00 € EUR
+    Image: https://cdn.shopify.com/s/files/1/0616/8402/3508/files/27679.jpg?v=1796946123
+    Price: 99,00 € EUR
+  - [Noir](https://solarvision.fr/products/orlando?variant=50142475354440)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0616/8402/3508/files/27678.jpg?v=1796946087
+    Price: 99,00 € EUR
   - [Bleu](https://solarvision.fr/products/orlando?variant=50142475419976)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0616/8402/3508/files/orlando-solar-vision-3.jpg?v=1792277504
-    Price: 69,00 € EUR
+    Image: https://cdn.shopify.com/s/files/1/0616/8402/3508/files/27680.jpg?v=1796946126
+    Price: 99,00 € EUR
+  - [Gris](https://solarvision.fr/products/orlando?variant=55359879840072)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0616/8402/3508/files/27681.jpg?v=1796946129
+    Price: 99,00 € EUR
 - [Lunettes de soleil CHENNAI | Solar Vision](https://solarvision.fr/products/chennai): Lunettes de soleil CHENNAI Solar Vision : monture en acier inoxydable. Verres organiques. Filtration cat. 2 ou 3 selon la teinte.
-  Updated: 2026-11-21T10:25:49Z
+  Updated: 2026-12-11T00:46:50Z
   Vendor: Solar Vision
   Product Type: Lunettes de soleil
   Availability: Available
@@ -2494,7 +2510,7 @@
     Availability: Available
     Price: 99,00 € EUR
 - [Lunettes de soleil MUMBAI | Solar Vision](https://solarvision.fr/products/mumbai): Lunettes de soleil MUMBAI Solar Vision : monture en acier inoxydable. Verres organiques. Filtration cat. 2 ou 3 selon la teinte.
-  Updated: 2026-11-21T10:25:50Z
+  Updated: 2026-12-11T00:46:25Z
   Vendor: Solar Vision
   Product Type: Lunettes de soleil
   Availability: Available
@@ -2599,7 +2615,7 @@
     Image: https://cdn.shopify.com/s/files/1/0616/8402/3508/files/seattle-solar-vision-4.jpg?v=1792277568
     Price: 149,00 € EUR
 - [Lunettes de soleil SÉOUL | Solar Vision](https://solarvision.fr/products/seoul): Lunettes de soleil SÉOUL Solar Vision : monture ovale en acier inoxydable. Verres organiques. Filtration cat. 2 ou 3 selon la teinte.
-  Updated: 2026-11-21T10:25:51Z
+  Updated: 2026-12-11T00:46:05Z
   Vendor: Solar Vision
   Product Type: Lunettes de soleil
   Availability: Available
@@ -2617,7 +2633,7 @@
     Image: https://cdn.shopify.com/s/files/1/0616/8402/3508/files/seoul-solar-vision-3.jpg?v=1792277568
     Price: 149,00 € EUR
 - [Lunettes de soleil INCHEON | Solar Vision](https://solarvision.fr/products/incheon): Lunettes de soleil INCHEON Solar Vision : monture ovale en acier inoxydable. Verres organiques. Filtration cat. 2 ou 3 selon la teinte.
-  Updated: 2026-11-21T10:25:51Z
+  Updated: 2026-12-11T00:45:40Z
   Vendor: Solar Vision
   Product Type: Lunettes de soleil
   Availability: Available
@@ -2705,7 +2721,7 @@
     Image: https://cdn.shopify.com/s/files/1/0616/8402/3508/files/munich-solar-vision-14.jpg?v=1792277625
     Price: 149,00 € EUR
 - [Lunettes de soleil FLORENCE | Solar Vision](https://solarvision.fr/products/florence): Lunettes de soleil FLORENCE Solar Vision : monture œil de chat en acier inoxydable. Verres organiques. Filtration cat. 2 ou 3 selon la teinte.
-  Updated: 2026-11-21T10:25:53Z
+  Updated: 2026-12-11T00:45:20Z
   Vendor: Solar Vision
   Product Type: Lunettes de soleil
   Availability: Available
@@ -2885,7 +2901,7 @@
     Image: https://cdn.shopify.com/s/files/1/0616/8402/3508/files/leipzig-solar-vision-4.jpg?v=1792277670
     Price: 149,00 € EUR
 - [Lunettes de soleil NICE | Solar Vision](https://solarvision.fr/products/nice): Lunettes de soleil NICE Solar Vision : monture rectangulaire en acier inoxydable. Étui et kit offerts, livraison offerte dès une paire.
-  Updated: 2026-11-21T10:25:57Z
+  Updated: 2026-12-11T00:45:10Z
   Vendor: Solar Vision
   Product Type: Lunettes de soleil
   Availability: Available
@@ -2991,7 +3007,7 @@
     Image: https://cdn.shopify.com/s/files/1/0616/8402/3508/files/busan-solar-vision-2.jpg?v=1792277711
     Price: 99,00 € EUR
 - [Lunettes de soleil INARI | Solar Vision](https://solarvision.fr/products/inari): Lunettes de soleil INARI Solar Vision : monture ovale en acétate. Verres organiques. Filtration cat. 2 ou 3 selon la teinte.
-  Updated: 2026-11-21T10:25:57Z
+  Updated: 2026-12-11T00:44:50Z
   Vendor: Solar Vision
   Product Type: Lunettes de soleil
   Availability: Available
@@ -3017,7 +3033,7 @@
     Image: https://cdn.shopify.com/s/files/1/0616/8402/3508/files/inari-solar-vision-5.jpg?v=1792277731
     Price: 99,00 € EUR
 - [Lunettes de soleil RIO | Solar Vision](https://solarvision.fr/products/rio): Lunettes de soleil RIO Solar Vision : monture œil de chat en acier inoxydable. Verres organiques. Filtration cat. 2 ou 3 selon la teinte.
-  Updated: 2026-11-21T10:25:58Z
+  Updated: 2026-12-11T00:44:35Z
   Vendor: Solar Vision
   Product Type: Lunettes de soleil
   Availability: Available
@@ -3792,20 +3808,13 @@
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0616/8402/3508/files/ophtalmic-cocktail-rosee.png?v=1795134398
   Price: 80,00 € EUR
-- [Verre solaire VIOLINE Ophtalmic | Solar Vision](https://solarvision.fr/products/violine): Verre solaire plano VIOLINE Ophtalmic, gamme COCKTAILS. Sans correction optique, vendu à l’unité : commandez 2 verres pour une paire.
-  Updated: 2026-11-25T01:11:52Z
-  Vendor: Ophtalmic
-  Product Type: Verre solaire plano
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0616/8402/3508/files/ophtalmic-cocktail-violine.png?v=1795134402
-  Price: 80,00 € EUR
-[List Continued](https://solarvision.fr/a/llms-agent/llms.txt?shop=solarvision-fr.myshopify.com&type=PRODUCTS&cursor=eyJsYXN0X2lkIjoxMDc4MTg3NjQyMDkzNiwibGFzdF92YWx1ZSI6IjEwNzgxODc2NDIwOTM2In0%3D)
+[List Continued](https://solarvision.fr/a/llms-agent/llms.txt?shop=solarvision-fr.myshopify.com&type=PRODUCTS&cursor=eyJsYXN0X2lkIjoxMDc4MTg3NDg0ODA3MiwibGFzdF92YWx1ZSI6IjEwNzgxODc0ODQ4MDcyIn0%3D)
 
 ## Collections
 
 - [GAMME ESSENTIELLE](https://solarvision.fr/collections/gamme-essentielle): Découvrez la gamme Essentielle Solar Vision : lunettes de soleil aux formes variées, avec montures en acétate ou acier inoxydable selon les modèles.
-  Updated: 2026-11-29T23:39:28Z
-  Total Products: 29
+  Updated: 2026-12-11T00:41:36Z
+  Total Products: 30
 - [GAMME LUXE](https://solarvision.fr/collections/gamme-luxe): Explorez la gamme Luxe Solar Vision : des lunettes de soleil aux designs variés, avec montures en acétate ou acier inoxydable selon les références.
   Updated: 2026-11-29T23:00:50Z
   Total Products: 25
@@ -3813,10 +3822,10 @@
   Updated: 2026-11-29T23:00:44Z
   Total Products: 12
 - [FEMMES](https://solarvision.fr/collections/femme): Découvrez notre collection de lunettes de soleil pour femme : des modèles Solar Vision aux formes variées et aux différents coloris et finitions.
-  Updated: 2026-11-29T23:39:28Z
+  Updated: 2026-12-11T00:41:36Z
   Total Products: 68
 - [HOMMES](https://solarvision.fr/collections/homme): Explorez notre collection de lunettes de soleil pour homme : des modèles Solar Vision aux lignes classiques ou contemporaines et aux coloris variés.
-  Updated: 2026-11-29T23:39:28Z
+  Updated: 2026-12-11T00:41:36Z
   Total Products: 81
 - [NOUVEAUTÉS](https://solarvision.fr/collections/nouveautes): Découvrez les nouveautés Solar Vision : lunettes de soleil aux formes et coloris variés, ainsi que des modèles connectés à explorer en ligne.
   Updated: 2026-11-29T22:57:32Z
@@ -3825,11 +3834,11 @@
   Updated: 2026-11-14T01:18:34Z
   Total Products: 6
 - [GAMME VINTAGE](https://solarvision.fr/collections/gamme-vintage): Explorez la gamme Vintage Solar Vision : des lunettes de soleil aux inspirations rétro, avec différentes formes, montures et coloris.
-  Updated: 2026-11-29T23:25:36Z
+  Updated: 2026-12-10T23:42:23Z
+  Total Products: 31
+- [](https://solarvision.fr/collections/): Profitez de la sélection en  Solar Vision : retrouvez des lunettes de soleil à prix réduits, selon les modèles et disponibilités.
+  Updated: 2026-12-11T00:35:45Z
   Total Products: 30
-- [BLACK FRIDAY](https://solarvision.fr/collections/black-friday): Profitez de la sélection en  Solar Vision : retrouvez des lunettes de soleil à prix réduits, selon les modèles et disponibilités.
-  Updated: 2026-11-29T23:38:34Z
-  Total Products: 32
 - [GAMME SPORT](https://solarvision.fr/collections/gamme-sport): Découvrez la gamme Sport Solar Vision et ses modèles SYDNEY et MIAMI, identifiés pour leur usage sportif. Consultez leurs caractéristiques en ligne.
   Updated: 2026-11-29T23:04:27Z
   Total Products: 2
@@ -3846,19 +3855,19 @@
   Updated: 2026-11-03T18:51:14Z
   Total Products: 1
 - [Best  Products](https://solarvision.fr/collections/best--products): Parcourez les lunettes de soleil et accessoires Solar Vision. Comparez les formes, les coloris et les caractéristiques indiquées sur chaque fiche produit.
-  Updated: 2026-11-29T23:39:28Z
+  Updated: 2026-12-11T00:41:36Z
   Total Products: 280
 - [Newest Products](https://solarvision.fr/collections/newest-products): Parcourez les références Solar Vision : lunettes de soleil, modèles connectés et accessoires. Retrouvez les caractéristiques sur chaque fiche produit.
-  Updated: 2026-11-29T23:39:28Z
+  Updated: 2026-12-11T00:41:36Z
   Total Products: 280
 - [All Products (ChatGPT-AI Product Description)](https://solarvision.fr/collections/all-products-chatgpt-ai-product-description): Parcourez le catalogue Solar Vision : lunettes de soleil classiques, lunettes connectées et accessoires. Découvrez les collections et trouvez le modèle adapté à votre style.
-  Updated: 2026-11-29T23:39:28Z
+  Updated: 2026-12-11T00:41:36Z
   Total Products: 280
 - [VISION GENESIS](https://solarvision.fr/collections/vision-genesis): Découvrez VISION GENESIS, la collection de lunettes connectées Solar Vision. Explorez les modèles disponibles et leurs fonctionnalités selon chaque référence.
   Updated: 2026-11-21T14:25:37Z
   Total Products: 3
 - [Lunettes de soleil rectangulaires](https://solarvision.fr/collections/lunettes-de-soleil-rectangulaires): Découvrez les lunettes de soleil rectangulaires Solar Vision : acétate et acier inoxydable, femme, homme et mixtes. Livraison offerte dès une paire.
-  Updated: 2026-11-29T23:30:27Z
+  Updated: 2026-12-11T00:41:36Z
   Total Products: 62
 - [Lunettes de soleil carrées](https://solarvision.fr/collections/lunettes-de-soleil-carrees): Découvrez les lunettes de soleil carrées Solar Vision : acétate et acier inoxydable, femme, homme et mixtes. Livraison offerte dès une paire.
   Updated: 2026-11-29T23:39:28Z
@@ -3867,7 +3876,7 @@
   Updated: 2026-11-11T01:46:00Z
   Total Products: 17
 - [Lunettes de soleil aviateur](https://solarvision.fr/collections/lunettes-de-soleil-aviateur): Découvrez les lunettes de soleil aviateur Solar Vision : un classique intemporel, aux verres larges. Livraison offerte dès une paire.
-  Updated: 2026-11-11T01:46:00Z
+  Updated: 2026-12-10T23:40:44Z
   Total Products: 13
 - [Lunettes de soleil ovales](https://solarvision.fr/collections/lunettes-de-soleil-ovales): Découvrez les lunettes de soleil ovales Solar Vision : des lignes douces en acétate ou acier inoxydable. Livraison offerte dès une paire.
   Updated: 2026-11-11T01:46:00Z
@@ -3954,15 +3963,15 @@
 ## Policies
 
 - [Privacy Policy](https://solarvision.fr/policies/privacy-policy)
-  Updated: 2026-10-29T17:05:57Z
+  Updated: 2026-12-08T19:27:48Z
 - [Shipping Policy](https://solarvision.fr/policies/shipping-policy)
-  Updated: 2026-11-07T04:40:28Z
+  Updated: 2026-12-09T19:38:54Z
 - [Refund Policy](https://solarvision.fr/policies/refund-policy)
   Updated: 2026-11-07T04:47:43Z
 - [Terms of Service](https://solarvision.fr/policies/terms-of-service)
   Updated: 2026-11-07T05:04:45Z
 - [Contact Information](https://solarvision.fr/policies/contact-information)
-  Updated: 2026-11-07T04:36:59Z
+  Updated: 2026-12-09T19:39:03Z
 
 ## Optional
 
