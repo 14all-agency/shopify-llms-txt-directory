@@ -6,12 +6,12 @@
 - Timezone: America/Los_Angeles
 - Created At: 2026-12-02T02:07:18Z
 - Contact Email: kyledominique8261@outlook.com
-- Updated At: 2026-12-07T12:31:53.561Z
+- Updated At: 2026-12-15T01:19:08.217Z
 
 ## Products
 
-- [Tote Bag](https://myclaspandbloom.com/products/tk-1738861258797844342): Tote Bag.Shoulder carryUse the bag as a color accent with a neutral outfit, or match it to your shoes or belt. Check the product photos for the shape and color, and compare the listed measurements with what you plan to carry.
-  Updated: 2026-12-02T20:32:47Z
+- [Women's Tote Bag – Shoulder Carry – JP0003956A | Myclaspandbloom](https://myclaspandbloom.com/products/tk-1738861258797844342): Shop Women's Tote Bag – Shoulder Carry – Ivory & Black + 1 at Myclaspandbloom. View product photos, details and available options, then choose your...
+  Updated: 2026-12-14T19:59:32Z
   Vendor: myclaspandbloom
   Product Type: 
   Availability: Available
@@ -28,8 +28,8 @@
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/1000/9680/3000/files/70095d26f2784534b9cf34d924649af8_tplv-aphluv4xwc-origin-jpeg.jpg?v=1796199069
     Price: $3.00 USD
-- [Tote Bag](https://myclaspandbloom.com/products/tk-1738871543251371894): Tote Bag. Shoulder carry Hand carry Use the bag as a color accent with a neutral outfit, or match it to your shoes or belt. Check the product photos for the shape and color, and compare the listed measurements with what you plan to carry.
-  Updated: 2026-12-03T03:21:16Z
+- [Women's Tote Bag – Shoulder & Hand – JP0003959A | Myclaspandbloom](https://myclaspandbloom.com/products/tk-1738871543251371894): Shop Women's Tote Bag – Shoulder & Hand Carry – Black with at Myclaspandbloom. View product photos, details and available options, then choose your...
+  Updated: 2026-12-14T19:59:32Z
   Vendor: myclaspandbloom
   Product Type: 
   Availability: Available
@@ -82,29 +82,29 @@
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/1000/9680/3000/files/c5ddb81283844b849833a896eaaf945d_tplv-aphluv4xwc-origin-jpeg.jpg?v=1796199070
     Price: $3.00 USD
-- [Tote Bag](https://myclaspandbloom.com/products/tk-1738844920084531062): Tote Bag.Shoulder carryUse the bag as a color accent with a neutral outfit, or match it to your shoes or belt. Check the product photos for the shape and color, and compare the listed measurements with what you plan to carry.
-  Updated: 2026-12-02T20:34:32Z
+- [Women's Tote Bag – Shoulder Carry – JP0003161A | Myclaspandbloom](https://myclaspandbloom.com/products/tk-1738844920084531062): Shop Women's Tote Bag – Shoulder Carry – Orange at Myclaspandbloom. View product photos, details and available options, then choose your preferred style....
+  Updated: 2026-12-14T19:59:33Z
   Vendor: myclaspandbloom
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1000/9680/3000/files/7830c2d7a1cc4180b0990ddafe5fb5a8_tplv-aphluv4xwc-origin-jpeg.jpg?v=1796199071
   Price: $3.00 USD
-- [Handbag](https://myclaspandbloom.com/products/tk-1738845044374079350): Handbag.Hand carryUse the bag as a color accent with a neutral outfit, or match it to your shoes or belt. Check the product photos for the shape and color, and compare the listed measurements with what you plan to carry.
-  Updated: 2026-12-02T20:33:10Z
+- [Women's Handbag – Hand Carry – Black – JP0003162A | Myclaspandbloom](https://myclaspandbloom.com/products/tk-1738845044374079350): Shop Women's Handbag – Hand Carry – Black – Style JP0003162A at Myclaspandbloom. View product photos, details and available options, then choose your...
+  Updated: 2026-12-14T19:59:35Z
   Vendor: myclaspandbloom
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1000/9680/3000/files/62e9b9d5d58944baad5e3171b5697ad3_tplv-aphluv4xwc-origin-jpeg.jpg?v=1796199072
   Price: $3.00 USD
-- [Handbag with Crossbody Carry](https://myclaspandbloom.com/products/tk-1738845106585896822): Handbag with Crossbody Carry. Crossbody carry Shoulder carry Use the bag as a color accent with a neutral outfit, or match it to your shoes or belt. Check the product photos for the shape and color, and compare the listed measurements with what you plan to carry.
-  Updated: 2026-12-02T20:33:17Z
+- [Women's Handbag with Crossbody Carry – JP0003163A | Myclaspandbloom](https://myclaspandbloom.com/products/tk-1738845106585896822): Shop Women's Handbag with Crossbody Carry – Shoulder Carry at Myclaspandbloom. View product photos, details and available options, then choose your...
+  Updated: 2026-12-14T19:59:34Z
   Vendor: myclaspandbloom
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1000/9680/3000/files/b070915322dc478e8eacf82115f534b9_tplv-aphluv4xwc-origin-jpeg.jpg?v=1796199072
   Price: $3.00 USD
-- [Handbag](https://myclaspandbloom.com/products/tk-1738871559706478454): Handbag. Shoulder carry Hand carry Use the bag as a color accent with a neutral outfit, or match it to your shoes or belt. Check the product photos for the shape and color, and compare the listed measurements with what you plan to carry.
-  Updated: 2026-12-02T20:33:12Z
+- [Women's Handbag – Shoulder & Hand – JP0003971A | Myclaspandbloom](https://myclaspandbloom.com/products/tk-1738871559706478454): Shop Women's Handbag – Shoulder & Hand Carry – White & at Myclaspandbloom. View product photos, details and available options, then choose your preferred...
+  Updated: 2026-12-14T19:59:34Z
   Vendor: myclaspandbloom
   Product Type: 
   Availability: Available
@@ -121,29 +121,29 @@
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/1000/9680/3000/files/27de17c3c7b94edf99a8ee60686a1d1d_tplv-aphluv4xwc-origin-jpeg.jpg?v=1796199073
     Price: $3.00 USD
-- [Handbag with Crossbody Carry](https://myclaspandbloom.com/products/tk-1738845073527572342): Handbag with Crossbody Carry. Crossbody carry Hand carry Use the bag as a color accent with a neutral outfit, or match it to your shoes or belt. Check the product photos for the shape and color, and compare the listed measurements with what you plan to carry.
-  Updated: 2026-12-03T03:13:46Z
+- [Women's Handbag with Crossbody Carry – JP0003164A | Myclaspandbloom](https://myclaspandbloom.com/products/tk-1738845073527572342): Shop Women's Handbag with Crossbody Carry – Hand Carry at Myclaspandbloom. View product photos, details and available options, then choose your preferred...
+  Updated: 2026-12-14T19:59:35Z
   Vendor: myclaspandbloom
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1000/9680/3000/files/bbd1d88ba94a4dcb952b9ce78f06ffc4_tplv-aphluv4xwc-origin-jpeg.jpg?v=1796199074
   Price: $3.00 USD
-- [Backpack](https://myclaspandbloom.com/products/tk-1738845109951039350): Backpack.Use the bag as a color accent with a neutral outfit, or match it to your shoes or belt. Check the product photos for the shape and color, and compare the listed measurements with what you plan to carry.
-  Updated: 2026-12-03T03:13:47Z
+- [Women's Backpack – White – JP0003167A | Myclaspandbloom](https://myclaspandbloom.com/products/tk-1738845109951039350): Shop Women's Backpack – White at Myclaspandbloom. View product photos, details and available options, then choose your preferred style. U.S. shipping is...
+  Updated: 2026-12-14T19:59:35Z
   Vendor: myclaspandbloom
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1000/9680/3000/files/7fa1251788e3438b9413ae16522a62a2_tplv-aphluv4xwc-origin-jpeg.jpg?v=1796199076
   Price: $3.00 USD
-- [Handbag](https://myclaspandbloom.com/products/tk-1738861211388839798): Handbag. Shoulder carry Hand carry Use the bag as a color accent with a neutral outfit, or match it to your shoes or belt. Check the product photos for the shape and color, and compare the listed measurements with what you plan to carry.
-  Updated: 2026-12-02T20:36:38Z
+- [Women's Handbag – Shoulder & Hand – JP0003974A | Myclaspandbloom](https://myclaspandbloom.com/products/tk-1738861211388839798): Shop Women's Handbag – Shoulder & Hand Carry – Dark Red at Myclaspandbloom. View product photos, details and available options, then choose your preferred...
+  Updated: 2026-12-14T19:59:37Z
   Vendor: myclaspandbloom
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1000/9680/3000/files/c162ca0333ec4265a07ce2cdd2ca466e_tplv-aphluv4xwc-origin-jpeg.jpg?v=1796199076
   Price: $3.00 USD
-- [Tote Bag with Crossbody Carry](https://myclaspandbloom.com/products/tk-1738845051597653878): Tote Bag with Crossbody Carry. Crossbody carry Shoulder carry Hand carry Use the bag as a color accent with a neutral outfit, or match it to your shoes or belt. Check the product photos for the shape and color, and compare the listed measurements with what you plan to carry.
-  Updated: 2026-12-03T03:21:17Z
+- [Women's Tote Bag with Crossbody Carry – JP0002993A | Myclaspandbloom](https://myclaspandbloom.com/products/tk-1738845051597653878): Shop Women's Tote Bag with Crossbody Carry – Shoulder & at Myclaspandbloom. View product photos, details and available options, then choose your preferred...
+  Updated: 2026-12-14T19:59:35Z
   Vendor: myclaspandbloom
   Product Type: 
   Availability: Available
@@ -156,8 +156,8 @@
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/1000/9680/3000/files/8336a6054de74408b4bac4ed7b853b1f_tplv-aphluv4xwc-origin-jpeg.jpg?v=1796199076
     Price: $3.00 USD
-- [Tote Bag](https://myclaspandbloom.com/products/tk-1738845150696933238): Tote Bag.Shoulder carryUse the bag as a color accent with a neutral outfit, or match it to your shoes or belt. Check the product photos for the shape and color, and compare the listed measurements with what you plan to carry.
-  Updated: 2026-12-02T20:31:28Z
+- [Women's Tote Bag – Shoulder Carry – JP0003165A | Myclaspandbloom](https://myclaspandbloom.com/products/tk-1738845150696933238): Shop Women's Tote Bag – Shoulder Carry – Black & Khaki at Myclaspandbloom. View product photos, details and available options, then choose your preferred...
+  Updated: 2026-12-14T19:59:36Z
   Vendor: myclaspandbloom
   Product Type: 
   Availability: Available
@@ -170,15 +170,15 @@
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/1000/9680/3000/files/2e0b4fd170d241bab24b87edb78e6882_tplv-aphluv4xwc-origin-jpeg.jpg?v=1796199077
     Price: $3.00 USD
-- [Handbag with Crossbody Carry](https://myclaspandbloom.com/products/tk-1738845117077227382): Handbag with Crossbody Carry. Crossbody carry Shoulder carry Use the bag as a color accent with a neutral outfit, or match it to your shoes or belt. Check the product photos for the shape and color, and compare the listed measurements with what you plan to carry.
-  Updated: 2026-12-02T20:33:41Z
+- [Women's Handbag with Crossbody Carry – JP0002995A | Myclaspandbloom](https://myclaspandbloom.com/products/tk-1738845117077227382): Shop Women's Handbag with Crossbody Carry – Shoulder Carry at Myclaspandbloom. View product photos, details and available options, then choose your...
+  Updated: 2026-12-14T19:59:35Z
   Vendor: myclaspandbloom
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1000/9680/3000/files/17c0e605a2264542b8fdf14de89ea77b_tplv-aphluv4xwc-origin-jpeg.jpg?v=1796199078
   Price: $3.00 USD
-- [Chain-Strap Handbag with Crossbody Carry](https://myclaspandbloom.com/products/tk-1738861224525072246): Chain-Strap Handbag with Crossbody Carry. Chain strap Crossbody carry Use the bag as a color accent with a neutral outfit, or match it to your shoes or belt. Check the product photos for the shape and color, and compare the listed measurements with what you plan to carry.
-  Updated: 2026-12-02T20:30:21Z
+- [Women's Chain-Strap Handbag with – JP0003975A | Myclaspandbloom](https://myclaspandbloom.com/products/tk-1738861224525072246): Shop Women's Chain-Strap Handbag with Crossbody Carry at Myclaspandbloom. View product photos, details and available options, then choose your preferred...
+  Updated: 2026-12-14T19:59:37Z
   Vendor: myclaspandbloom
   Product Type: 
   Availability: Available
@@ -191,8 +191,8 @@
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/1000/9680/3000/files/5ed095fe834348479eb221e1aedb1adf_tplv-aphluv4xwc-origin-jpeg.jpg?v=1796199079
     Price: $3.00 USD
-- [Handbag with Crossbody Carry](https://myclaspandbloom.com/products/tk-1738844985395677046): Handbag with Crossbody Carry. Crossbody carry Hand carry Use the bag as a color accent with a neutral outfit, or match it to your shoes or belt. Check the product photos for the shape and color, and compare the listed measurements with what you plan to carry.
-  Updated: 2026-12-03T02:38:56Z
+- [Women's Handbag with Crossbody Carry – JP0003108A | Myclaspandbloom](https://myclaspandbloom.com/products/tk-1738844985395677046): Shop Women's Handbag with Crossbody Carry – Hand Carry at Myclaspandbloom. View product photos, details and available options, then choose your preferred...
+  Updated: 2026-12-14T19:59:37Z
   Vendor: myclaspandbloom
   Product Type: 
   Availability: Available
@@ -217,8 +217,8 @@
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/1000/9680/3000/files/e54dccf7d28c47aca973d383ad1323d1_tplv-aphluv4xwc-origin-jpeg.jpg?v=1796199079
     Price: $3.00 USD
-- [Handbag](https://myclaspandbloom.com/products/tk-1738845056769623926): Handbag. Shoulder carry Hand carry Use the bag as a color accent with a neutral outfit, or match it to your shoes or belt. Check the product photos for the shape and color, and compare the listed measurements with what you plan to carry.
-  Updated: 2026-12-02T20:29:42Z
+- [Women's Handbag – Shoulder & Hand – JP0003114A | Myclaspandbloom](https://myclaspandbloom.com/products/tk-1738845056769623926): Shop Women's Handbag – Shoulder & Hand Carry – Black & at Myclaspandbloom. View product photos, details and available options, then choose your preferred...
+  Updated: 2026-12-14T19:59:37Z
   Vendor: myclaspandbloom
   Product Type: 
   Availability: Available
@@ -255,8 +255,8 @@
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/1000/9680/3000/files/14c06372ceac4a229234e76066c05c68_tplv-aphluv4xwc-origin-jpeg.jpg?v=1796199081
     Price: $3.00 USD
-- [Tote Bag](https://myclaspandbloom.com/products/tk-1738861240972773238): Tote Bag. Shoulder carry Hand carry Use the bag as a color accent with a neutral outfit, or match it to your shoes or belt. Check the product photos for the shape and color, and compare the listed measurements with what you plan to carry.
-  Updated: 2026-12-03T05:57:02Z
+- [Women's Tote Bag – Shoulder & Hand – JP0003978A | Myclaspandbloom](https://myclaspandbloom.com/products/tk-1738861240972773238): Shop Women's Tote Bag – Shoulder & Hand Carry – Black & Red at Myclaspandbloom. View product photos, details and available options, then choose your...
+  Updated: 2026-12-14T19:59:38Z
   Vendor: myclaspandbloom
   Product Type: 
   Availability: Available
@@ -285,8 +285,8 @@
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/1000/9680/3000/files/afb5e0d572914d56befea6c45e04c88c_tplv-aphluv4xwc-origin-jpeg.jpg?v=1796199083
     Price: $3.00 USD
-- [Handbag with Crossbody Carry](https://myclaspandbloom.com/products/tk-1738871595531667318): Handbag with Crossbody Carry. Crossbody carry Shoulder carry Hand carry Use the bag as a color accent with a neutral outfit, or match it to your shoes or belt. Check the product photos for the shape and color, and compare the listed measurements with what you plan to carry.
-  Updated: 2026-12-02T20:33:26Z
+- [Women's Handbag with Crossbody Carry – JP0003985A | Myclaspandbloom](https://myclaspandbloom.com/products/tk-1738871595531667318): Shop Women's Handbag with Crossbody Carry – Shoulder & Hand at Myclaspandbloom. View product photos, details and available options, then choose your...
+  Updated: 2026-12-14T19:59:38Z
   Vendor: myclaspandbloom
   Product Type: 
   Availability: Available
@@ -299,8 +299,8 @@
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/1000/9680/3000/files/bbe262a90d3c4d97a0fc9d90bd917938_tplv-aphluv4xwc-origin-jpeg.jpg?v=1796199083
     Price: $3.00 USD
-- [Handbag with Crossbody Carry](https://myclaspandbloom.com/products/tk-1738845089022510966): Handbag with Crossbody Carry. Crossbody carry Shoulder carry Use the bag as a color accent with a neutral outfit, or match it to your shoes or belt. Check the product photos for the shape and color, and compare the listed measurements with what you plan to carry.
-  Updated: 2026-12-03T03:21:17Z
+- [Women's Handbag with Crossbody Carry – JP0003122A | Myclaspandbloom](https://myclaspandbloom.com/products/tk-1738845089022510966): Shop Women's Handbag with Crossbody Carry – Shoulder Carry at Myclaspandbloom. View product photos, details and available options, then choose your...
+  Updated: 2026-12-14T19:59:41Z
   Vendor: myclaspandbloom
   Product Type: 
   Availability: Available
@@ -337,15 +337,15 @@
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/1000/9680/3000/files/71af448fb8fa4584a6434900a12c5d50_tplv-aphluv4xwc-origin-jpeg.jpg?v=1796199084
     Price: $3.00 USD
-- [Handbag with Crossbody Carry](https://myclaspandbloom.com/products/tk-1738845033078359926): Handbag with Crossbody Carry. Crossbody carry Shoulder carry Hand carry Use the bag as a color accent with a neutral outfit, or match it to your shoes or belt. Check the product photos for the shape and color, and compare the listed measurements with what you plan to carry.
-  Updated: 2026-12-02T20:29:55Z
+- [Women's Handbag with Crossbody Carry – JP0003130A | Myclaspandbloom](https://myclaspandbloom.com/products/tk-1738845033078359926): Shop Women's Handbag with Crossbody Carry – Shoulder & Hand at Myclaspandbloom. View product photos, details and available options, then choose your...
+  Updated: 2026-12-14T19:59:40Z
   Vendor: myclaspandbloom
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1000/9680/3000/files/8499390c1b9b466db5ed2a81f73c8757_tplv-aphluv4xwc-origin-jpeg.jpg?v=1796199086
   Price: $3.00 USD
-- [Handbag](https://myclaspandbloom.com/products/tk-1738845159600392054): Handbag. Shoulder carry Hand carry Use the bag as a color accent with a neutral outfit, or match it to your shoes or belt. Check the product photos for the shape and color, and compare the listed measurements with what you plan to carry.
-  Updated: 2026-12-02T20:37:12Z
+- [Women's Handbag – Shoulder & Hand – JP0002996A | Myclaspandbloom](https://myclaspandbloom.com/products/tk-1738845159600392054): Shop Women's Handbag – Shoulder & Hand Carry – Dark Brown & at Myclaspandbloom. View product photos, details and available options, then choose your...
+  Updated: 2026-12-14T19:59:39Z
   Vendor: myclaspandbloom
   Product Type: 
   Availability: Available
@@ -358,8 +358,8 @@
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/1000/9680/3000/files/8b793c22abaa4cb6a9e0c1035ec868ae_tplv-aphluv4xwc-origin-jpeg.jpg?v=1796199087
     Price: $3.00 USD
-- [Tote Bag](https://myclaspandbloom.com/products/tk-1738845159772424054): Tote Bag. Shoulder carry Hand carry Use the bag as a color accent with a neutral outfit, or match it to your shoes or belt. Check the product photos for the shape and color, and compare the listed measurements with what you plan to carry.
-  Updated: 2026-12-02T20:34:06Z
+- [Women's Tote Bag – Shoulder & Hand – JP0002998A | Myclaspandbloom](https://myclaspandbloom.com/products/tk-1738845159772424054): Shop Women's Tote Bag – Shoulder & Hand Carry – Black & at Myclaspandbloom. View product photos, details and available options, then choose your preferred...
+  Updated: 2026-12-14T19:59:39Z
   Vendor: myclaspandbloom
   Product Type: 
   Availability: Available
@@ -372,8 +372,8 @@
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/1000/9680/3000/files/4114f52acf334851a2ad0c0a1b7a2e03_tplv-aphluv4xwc-origin-jpeg.jpg?v=1796199088
     Price: $3.00 USD
-- [Handbag](https://myclaspandbloom.com/products/tk-1738845095116834678): Handbag.Shoulder carryUse the bag as a color accent with a neutral outfit, or match it to your shoes or belt. Check the product photos for the shape and color, and compare the listed measurements with what you plan to carry.
-  Updated: 2026-12-03T03:21:17Z
+- [Women's Handbag – Shoulder Carry – JP0003131A | Myclaspandbloom](https://myclaspandbloom.com/products/tk-1738845095116834678): Shop Women's Handbag – Shoulder Carry – Coffee Brown & at Myclaspandbloom. View product photos, details and available options, then choose your preferred...
+  Updated: 2026-12-14T19:59:43Z
   Vendor: myclaspandbloom
   Product Type: 
   Availability: Available
@@ -414,8 +414,8 @@
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/1000/9680/3000/files/71e22a5f065f40baa679dcf368d01961_tplv-aphluv4xwc-origin-jpeg.jpg?v=1796199089
     Price: $3.00 USD
-- [Handbag](https://myclaspandbloom.com/products/tk-1738845096081721206): Handbag.Shoulder carryUse the bag as a color accent with a neutral outfit, or match it to your shoes or belt. Check the product photos for the shape and color, and compare the listed measurements with what you plan to carry.
-  Updated: 2026-12-02T20:33:47Z
+- [Women's Handbag – Shoulder Carry – JP0003000A | Myclaspandbloom](https://myclaspandbloom.com/products/tk-1738845096081721206): Shop Women's Handbag – Shoulder Carry – Brown & Black at Myclaspandbloom. View product photos, details and available options, then choose your preferred...
+  Updated: 2026-12-14T19:59:40Z
   Vendor: myclaspandbloom
   Product Type: 
   Availability: Available
@@ -428,8 +428,8 @@
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/1000/9680/3000/files/015b6f2651a24f68ad92aa16cccd8b9c_tplv-aphluv4xwc-origin-jpeg.jpg?v=1796199089
     Price: $3.00 USD
-- [Straw-Style Tote Bag](https://myclaspandbloom.com/products/tk-1738845131112744822): Straw-Style Tote Bag. Shoulder carry Straw-look finish Use the bag as a color accent with a neutral outfit, or match it to your shoes or belt. Check the product photos for the shape and color, and compare the listed measurements with what you plan to carry.
-  Updated: 2026-12-03T03:13:47Z
+- [Women's Straw-Style Tote Bag – JP0003140A | Myclaspandbloom](https://myclaspandbloom.com/products/tk-1738845131112744822): Shop Women's Straw-Style Tote Bag – Shoulder Carry – Brown at Myclaspandbloom. View product photos, details and available options, then choose your...
+  Updated: 2026-12-14T19:59:41Z
   Vendor: myclaspandbloom
   Product Type: 
   Availability: Available
@@ -442,8 +442,8 @@
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/1000/9680/3000/files/d18e5a81036747f48757797663fec7fa_tplv-aphluv4xwc-origin-jpeg.jpg?v=1796199091
     Price: $3.00 USD
-- [Tote Bag](https://myclaspandbloom.com/products/tk-1738861303102408566): Tote Bag.Shoulder carryUse the bag as a color accent with a neutral outfit, or match it to your shoes or belt. Check the product photos for the shape and color, and compare the listed measurements with what you plan to carry.
-  Updated: 2026-12-02T20:31:18Z
+- [Women's Tote Bag – Shoulder Carry – JP0003987A | Myclaspandbloom](https://myclaspandbloom.com/products/tk-1738861303102408566): Shop Women's Tote Bag – Shoulder Carry – Black & Burgundy + at Myclaspandbloom. View product photos, details and available options, then choose your...
+  Updated: 2026-12-14T19:59:42Z
   Vendor: myclaspandbloom
   Product Type: 
   Availability: Available
@@ -464,15 +464,15 @@
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/1000/9680/3000/files/87af4c47e10148c191d0c2e87daec91d_tplv-aphluv4xwc-origin-jpeg.jpg?v=1796199092
     Price: $3.00 USD
-- [Chain-Strap Handbag with Crossbody Carry](https://myclaspandbloom.com/products/tk-1738861265835165558): Chain-Strap Handbag with Crossbody Carry. Chain strap Crossbody carry Use the bag as a color accent with a neutral outfit, or match it to your shoes or belt. Check the product photos for the shape and color, and compare the listed measurements with what you plan to carry.
-  Updated: 2026-12-02T20:32:06Z
+- [Women's Chain-Strap Handbag with – JP0004008A | Myclaspandbloom](https://myclaspandbloom.com/products/tk-1738861265835165558): Shop Women's Chain-Strap Handbag with Crossbody Carry at Myclaspandbloom. View product photos, details and available options, then choose your preferred...
+  Updated: 2026-12-14T19:59:40Z
   Vendor: myclaspandbloom
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1000/9680/3000/files/7d45f0c96e7a48a8920950adbcb50f7d_tplv-aphluv4xwc-origin-jpeg.jpg?v=1796199093
   Price: $3.00 USD
-- [Handbag](https://myclaspandbloom.com/products/tk-1738845232077244278): Handbag. Shoulder carry Hand carry Use the bag as a color accent with a neutral outfit, or match it to your shoes or belt. Check the product photos for the shape and color, and compare the listed measurements with what you plan to carry.
-  Updated: 2026-12-02T20:34:03Z
+- [Women's Handbag – Shoulder & Hand – JP0003142A | Myclaspandbloom](https://myclaspandbloom.com/products/tk-1738845232077244278): Shop Women's Handbag – Shoulder & Hand Carry – Green & Blue at Myclaspandbloom. View product photos, details and available options, then choose your...
+  Updated: 2026-12-14T19:59:41Z
   Vendor: myclaspandbloom
   Product Type: 
   Availability: Available
@@ -497,8 +497,8 @@
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/1000/9680/3000/files/39bec55402dd45ad866cb01724152f05_tplv-aphluv4xwc-origin-jpeg.jpg?v=1796199094
     Price: $3.00 USD
-- [Handbag with Crossbody Carry](https://myclaspandbloom.com/products/tk-1738845259861821302): Handbag with Crossbody Carry. Crossbody carry Shoulder carry Hand carry Use the bag as a color accent with a neutral outfit, or match it to your shoes or belt. Check the product photos for the shape and color, and compare the listed measurements with what you plan to carry.
-  Updated: 2026-12-03T03:21:17Z
+- [Women's Handbag with Crossbody Carry – JP0003147A | Myclaspandbloom](https://myclaspandbloom.com/products/tk-1738845259861821302): Shop Women's Handbag with Crossbody Carry – Shoulder & Hand at Myclaspandbloom. View product photos, details and available options, then choose your...
+  Updated: 2026-12-14T19:59:41Z
   Vendor: myclaspandbloom
   Product Type: 
   Availability: Available
@@ -539,8 +539,8 @@
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/1000/9680/3000/files/c57557dc695f4b46b8fb2dcda249ca61_tplv-aphluv4xwc-origin-jpeg.jpg?v=1796199094
     Price: $3.00 USD
-- [Handbag](https://myclaspandbloom.com/products/tk-1738845172130678646): Handbag. Shoulder carry Hand carry Use the bag as a color accent with a neutral outfit, or match it to your shoes or belt. Check the product photos for the shape and color, and compare the listed measurements with what you plan to carry.
-  Updated: 2026-12-02T20:33:46Z
+- [Women's Handbag – Shoulder & Hand – JP0003003A | Myclaspandbloom](https://myclaspandbloom.com/products/tk-1738845172130678646): Shop Women's Handbag – Shoulder & Hand Carry – Silver & Gold at Myclaspandbloom. View product photos, details and available options, then choose your...
+  Updated: 2026-12-14T19:59:42Z
   Vendor: myclaspandbloom
   Product Type: 
   Availability: Available
@@ -553,15 +553,15 @@
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/1000/9680/3000/files/0ed978e662464a9ca9dbaee528ee1efd_tplv-aphluv4xwc-origin-jpeg.jpg?v=1796199095
     Price: $3.00 USD
-- [Canvas Tote Bag with Crossbody Carry](https://myclaspandbloom.com/products/tk-1738845237219723126): Canvas Tote Bag with Crossbody Carry. Crossbody carry Shoulder carry Use the bag as a color accent with a neutral outfit, or match it to your shoes or belt. Check the product photos for the shape and color, and compare the listed measurements with what you plan to carry.
-  Updated: 2026-12-03T03:13:48Z
+- [Women's Canvas Tote Bag with Crossbody – JP0003005A | Myclaspandbloom](https://myclaspandbloom.com/products/tk-1738845237219723126): Shop Women's Canvas Tote Bag with Crossbody Carry at Myclaspandbloom. View product photos, details and available options, then choose your preferred style....
+  Updated: 2026-12-14T19:59:42Z
   Vendor: myclaspandbloom
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1000/9680/3000/files/06a802a489574614b52830902b15a328_tplv-aphluv4xwc-origin-jpeg.jpg?v=1796199096
   Price: $3.00 USD
-- [Handbag with Crossbody Carry](https://myclaspandbloom.com/products/tk-1738845208966170486): Handbag with Crossbody Carry.Crossbody carryUse the bag as a color accent with a neutral outfit, or match it to your shoes or belt. Check the product photos for the shape and color, and compare the listed measurements with what you plan to carry.
-  Updated: 2026-12-02T20:37:15Z
+- [Women's Handbag with Crossbody Carry – JP0003156A | Myclaspandbloom](https://myclaspandbloom.com/products/tk-1738845208966170486): Shop Women's Handbag with Crossbody Carry – Chocolate Brown at Myclaspandbloom. View product photos, details and available options, then choose your...
+  Updated: 2026-12-14T19:59:43Z
   Vendor: myclaspandbloom
   Product Type: 
   Availability: Available
@@ -586,8 +586,8 @@
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/1000/9680/3000/files/cdb5d7bb262043e083751d12a505cb53_tplv-aphluv4xwc-origin-jpeg.jpg?v=1796199097
     Price: $3.00 USD
-- [Chain-Strap Handbag](https://myclaspandbloom.com/products/tk-1738861312266635126): Chain-Strap Handbag. Chain strap Hand carry Use the bag as a color accent with a neutral outfit, or match it to your shoes or belt. Check the product photos for the shape and color, and compare the listed measurements with what you plan to carry.
-  Updated: 2026-12-02T20:33:34Z
+- [Women's Chain-Strap Handbag – Hand – JP0004009A | Myclaspandbloom](https://myclaspandbloom.com/products/tk-1738861312266635126): Shop Women's Chain-Strap Handbag – Hand Carry – Pink & at Myclaspandbloom. View product photos, details and available options, then choose your preferred...
+  Updated: 2026-12-14T19:59:42Z
   Vendor: myclaspandbloom
   Product Type: 
   Availability: Available
@@ -612,8 +612,8 @@
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/1000/9680/3000/files/8cc94a38800b4947aac1a8e568f7705d_tplv-aphluv4xwc-origin-jpeg.jpg?v=1796199097
     Price: $3.00 USD
-- [Handbag with Crossbody Carry](https://myclaspandbloom.com/products/tk-1738859985938974582): Handbag with Crossbody Carry. Crossbody carry Shoulder carry Hand carry Use the bag as a color accent with a neutral outfit, or match it to your shoes or belt. Check the product photos for the shape and color, and compare the listed measurements with what you plan to carry.
-  Updated: 2026-12-03T03:13:48Z
+- [Women's Handbag with Crossbody Carry – JP0004014A | Myclaspandbloom](https://myclaspandbloom.com/products/tk-1738859985938974582): Shop Women's Handbag with Crossbody Carry – Shoulder & Hand at Myclaspandbloom. View product photos, details and available options, then choose your...
+  Updated: 2026-12-14T19:59:43Z
   Vendor: myclaspandbloom
   Product Type: 
   Availability: Available
@@ -642,8 +642,8 @@
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/1000/9680/3000/files/14825ae9a00c4ef4a6382c6959410b7d_tplv-aphluv4xwc-origin-jpeg.jpg?v=1796199098
     Price: $3.00 USD
-- [Chain-Strap Handbag with Crossbody Carry](https://myclaspandbloom.com/products/tk-1738853537550731126): Chain-Strap Handbag with Crossbody Carry. Chain strap Crossbody carry Shoulder carry Use the bag as a color accent with a neutral outfit, or match it to your shoes or belt. Check the product photos for the shape and color, and compare the listed measurements with what you plan to carry.
-  Updated: 2026-12-02T20:32:30Z
+- [Women's Chain-Strap Handbag with – JP0003803A | Myclaspandbloom](https://myclaspandbloom.com/products/tk-1738853537550731126): Shop Women's Chain-Strap Handbag with Crossbody Carry at Myclaspandbloom. View product photos, details and available options, then choose your preferred...
+  Updated: 2026-12-14T19:59:43Z
   Vendor: myclaspandbloom
   Product Type: 
   Availability: Available
@@ -656,15 +656,15 @@
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/1000/9680/3000/files/88b6b703913e489f9f3b1dceb4d9d218_tplv-aphluv4xwc-origin-jpeg.jpg?v=1796199099
     Price: $3.00 USD
-- [Handbag with Crossbody Carry](https://myclaspandbloom.com/products/tk-1738859986548655990): Handbag with Crossbody Carry. Crossbody carry Shoulder carry Hand carry Use the bag as a color accent with a neutral outfit, or match it to your shoes or belt. Check the product photos for the shape and color, and compare the listed measurements with what you plan to carry.
-  Updated: 2026-12-02T20:35:12Z
+- [Women's Handbag with Crossbody Carry – JP0004020A | Myclaspandbloom](https://myclaspandbloom.com/products/tk-1738859986548655990): Shop Women's Handbag with Crossbody Carry – Shoulder & Hand at Myclaspandbloom. View product photos, details and available options, then choose your...
+  Updated: 2026-12-14T19:59:45Z
   Vendor: myclaspandbloom
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1000/9680/3000/files/933d8d12743b464fbf6c352a452070f1_tplv-aphluv4xwc-origin-jpeg.jpg?v=1796199101
   Price: $3.00 USD
-- [Chain-Strap Handbag with Crossbody Carry](https://myclaspandbloom.com/products/tk-1738845177519310710): Chain-Strap Handbag with Crossbody Carry. Chain strap Crossbody carry Shoulder carry Hand carry Use the bag as a color accent with a neutral outfit, or match it to your shoes or belt. Check the product photos for the shape and color, and compare the listed measurements with what you plan to carry.
-  Updated: 2026-12-02T20:35:16Z
+- [Women's Chain-Strap Handbag with – JP0003006A | Myclaspandbloom](https://myclaspandbloom.com/products/tk-1738845177519310710): Shop Women's Chain-Strap Handbag with Crossbody Carry at Myclaspandbloom. View product photos, details and available options, then choose your preferred...
+  Updated: 2026-12-14T19:59:45Z
   Vendor: myclaspandbloom
   Product Type: 
   Availability: Available
@@ -677,8 +677,8 @@
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/1000/9680/3000/files/ce91732d8f314dba83806df85db707f4_tplv-aphluv4xwc-origin-jpeg.jpg?v=1796199101
     Price: $3.00 USD
-- [Handbag](https://myclaspandbloom.com/products/tk-1738853466820544374): Handbag. Shoulder carry Hand carry Use the bag as a color accent with a neutral outfit, or match it to your shoes or belt. Check the product photos for the shape and color, and compare the listed measurements with what you plan to carry.
-  Updated: 2026-12-03T03:21:18Z
+- [Women's Handbag – Shoulder & Hand – JP0003790A | Myclaspandbloom](https://myclaspandbloom.com/products/tk-1738853466820544374): Shop Women's Handbag – Shoulder & Hand Carry – Coffee and at Myclaspandbloom. View product photos, details and available options, then choose your preferred...
+  Updated: 2026-12-14T19:59:45Z
   Vendor: myclaspandbloom
   Product Type: 
   Availability: Available
@@ -711,8 +711,8 @@
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/1000/9680/3000/files/c1c94e65fb5d48e28c3e23ce845b95e6_tplv-aphluv4xwc-origin-jpeg.jpg?v=1796199102
     Price: $3.00 USD
-- [Chain-Strap Handbag with Crossbody Carry](https://myclaspandbloom.com/products/tk-1738853539477030774): Chain-Strap Handbag with Crossbody Carry. Chain strap Crossbody carry Shoulder carry Use the bag as a color accent with a neutral outfit, or match it to your shoes or belt. Check the product photos for the shape and color, and compare the listed measurements with what you plan to carry.
-  Updated: 2026-12-02T20:30:54Z
+- [Women's Chain-Strap Handbag with – JP0003805A | Myclaspandbloom](https://myclaspandbloom.com/products/tk-1738853539477030774): Shop Women's Chain-Strap Handbag with Crossbody Carry at Myclaspandbloom. View product photos, details and available options, then choose your preferred...
+  Updated: 2026-12-14T19:59:46Z
   Vendor: myclaspandbloom
   Product Type: 
   Availability: Available
@@ -729,8 +729,8 @@
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/1000/9680/3000/files/026302b075df4f45bfcf811842a44a0c_tplv-aphluv4xwc-origin-jpeg.jpg?v=1796199103
     Price: $3.00 USD
-- [Straw-Style Tote Bag](https://myclaspandbloom.com/products/tk-1738859965927753590): Straw-Style Tote Bag. Shoulder carry Straw-look finish Use the bag as a color accent with a neutral outfit, or match it to your shoes or belt. Check the product photos for the shape and color, and compare the listed measurements with what you plan to carry.
-  Updated: 2026-12-02T20:32:13Z
+- [Women's Straw-Style Tote Bag – JP0004021A | Myclaspandbloom](https://myclaspandbloom.com/products/tk-1738859965927753590): Shop Women's Straw-Style Tote Bag – Shoulder Carry – White at Myclaspandbloom. View product photos, details and available options, then choose your...
+  Updated: 2026-12-14T19:59:45Z
   Vendor: myclaspandbloom
   Product Type: 
   Availability: Available
@@ -751,8 +751,8 @@
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/1000/9680/3000/files/2ca9498d341f4192811947ccc55b4d6e_tplv-aphluv4xwc-origin-jpeg.jpg?v=1796199103
     Price: $3.00 USD
-- [Handbag with Crossbody Carry](https://myclaspandbloom.com/products/tk-1738871598426392438): Handbag with Crossbody Carry. Crossbody carry Shoulder carry Hand carry Use the bag as a color accent with a neutral outfit, or match it to your shoes or belt. Check the product photos for the shape and color, and compare the listed measurements with what you plan to carry.
-  Updated: 2026-12-03T03:21:18Z
+- [Women's Handbag with Crossbody Carry – JP0004025A | Myclaspandbloom](https://myclaspandbloom.com/products/tk-1738871598426392438): Shop Women's Handbag with Crossbody Carry – Shoulder & Hand at Myclaspandbloom. View product photos, details and available options, then choose your...
+  Updated: 2026-12-14T19:59:46Z
   Vendor: myclaspandbloom
   Product Type: 
   Availability: Available
@@ -801,8 +801,8 @@
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/1000/9680/3000/files/a8359d96c9334763b701f9960f4cf87e_tplv-aphluv4xwc-origin-jpeg.jpg?v=1796199105
     Price: $3.00 USD
-- [Straw-Style Tote Bag](https://myclaspandbloom.com/products/tk-1738845236529563510): Straw-Style Tote Bag. Shoulder carry Straw-look finish Use the bag as a color accent with a neutral outfit, or match it to your shoes or belt. Check the product photos for the shape and color, and compare the listed measurements with what you plan to carry.
-  Updated: 2026-12-03T03:13:49Z
+- [Women's Straw-Style Tote Bag – JP0003008A | Myclaspandbloom](https://myclaspandbloom.com/products/tk-1738845236529563510): Shop Women's Straw-Style Tote Bag – Shoulder Carry – Ivory at Myclaspandbloom. View product photos, details and available options, then choose your...
+  Updated: 2026-12-14T19:59:45Z
   Vendor: myclaspandbloom
   Product Type: 
   Availability: Available
@@ -815,8 +815,8 @@
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/1000/9680/3000/files/7d89e0bbef5846a78b6f2688787b1078_tplv-aphluv4xwc-origin-jpeg.jpg?v=1796199105
     Price: $3.00 USD
-- [Handbag with Crossbody Carry](https://myclaspandbloom.com/products/tk-1738853469744760694): Handbag with Crossbody Carry. Crossbody carry Hand carry Use the bag as a color accent with a neutral outfit, or match it to your shoes or belt. Check the product photos for the shape and color, and compare the listed measurements with what you plan to carry.
-  Updated: 2026-12-03T03:21:18Z
+- [Women's Handbag with Crossbody Carry – JP0003808A | Myclaspandbloom](https://myclaspandbloom.com/products/tk-1738853469744760694): Shop Women's Handbag with Crossbody Carry – Hand Carry at Myclaspandbloom. View product photos, details and available options, then choose your preferred...
+  Updated: 2026-12-14T19:59:45Z
   Vendor: myclaspandbloom
   Product Type: 
   Availability: Available
@@ -845,8 +845,8 @@
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/1000/9680/3000/files/db0bea586b034028b4415c889c6a14bb_tplv-aphluv4xwc-origin-jpeg.jpg?v=1796199106
     Price: $3.00 USD
-- [Handbag with Crossbody Carry](https://myclaspandbloom.com/products/tk-1738853530249365366): Handbag with Crossbody Carry. Crossbody carry Hand carry Use the bag as a color accent with a neutral outfit, or match it to your shoes or belt. Check the product photos for the shape and color, and compare the listed measurements with what you plan to carry.
-  Updated: 2026-12-02T20:33:59Z
+- [Women's Handbag with Crossbody Carry – JP0003814A | Myclaspandbloom](https://myclaspandbloom.com/products/tk-1738853530249365366): Shop Women's Handbag with Crossbody Carry – Hand Carry at Myclaspandbloom. View product photos, details and available options, then choose your preferred...
+  Updated: 2026-12-14T19:59:47Z
   Vendor: myclaspandbloom
   Product Type: 
   Availability: Available
@@ -859,8 +859,8 @@
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/1000/9680/3000/files/4bf837e9f1b24eba85708f033091bc61_tplv-aphluv4xwc-origin-jpeg.jpg?v=1796199108
     Price: $3.00 USD
-- [Handbag](https://myclaspandbloom.com/products/tk-1738853514112436086): Handbag. Shoulder carry Hand carry Use the bag as a color accent with a neutral outfit, or match it to your shoes or belt. Check the product photos for the shape and color, and compare the listed measurements with what you plan to carry.
-  Updated: 2026-12-02T20:36:21Z
+- [Women's Handbag – Shoulder & Hand – JP0003816A | Myclaspandbloom](https://myclaspandbloom.com/products/tk-1738853514112436086): Shop Women's Handbag – Shoulder & Hand Carry – Black & at Myclaspandbloom. View product photos, details and available options, then choose your preferred...
+  Updated: 2026-12-14T19:59:49Z
   Vendor: myclaspandbloom
   Product Type: 
   Availability: Available
@@ -877,8 +877,8 @@
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/1000/9680/3000/files/7e8c2b598ea7482797fb6d5a357c796c_tplv-aphluv4xwc-origin-jpeg.jpg?v=1796199108
     Price: $3.00 USD
-- [Handbag with Crossbody Carry](https://myclaspandbloom.com/products/tk-1738860058883032950): Handbag with Crossbody Carry. Crossbody carry Shoulder carry Hand carry Use the bag as a color accent with a neutral outfit, or match it to your shoes or belt. Check the product photos for the shape and color, and compare the listed measurements with what you plan to carry.
-  Updated: 2026-12-02T20:32:16Z
+- [Women's Handbag with Crossbody Carry – JP0004037A | Myclaspandbloom](https://myclaspandbloom.com/products/tk-1738860058883032950): Shop Women's Handbag with Crossbody Carry – Shoulder & Hand at Myclaspandbloom. View product photos, details and available options, then choose your...
+  Updated: 2026-12-14T19:59:47Z
   Vendor: myclaspandbloom
   Product Type: 
   Availability: Available
@@ -895,8 +895,8 @@
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/1000/9680/3000/files/811d0d587e5e490ab913e6348c352e7c_tplv-aphluv4xwc-origin-jpeg.jpg?v=1796199109
     Price: $3.00 USD
-- [Tote Bag](https://myclaspandbloom.com/products/tk-1738871608135485302): Tote Bag.Shoulder carryUse the bag as a color accent with a neutral outfit, or match it to your shoes or belt. Check the product photos for the shape and color, and compare the listed measurements with what you plan to carry.
-  Updated: 2026-12-02T20:37:26Z
+- [Women's Tote Bag – Shoulder Carry – JP0004040A | Myclaspandbloom](https://myclaspandbloom.com/products/tk-1738871608135485302): Shop Women's Tote Bag – Shoulder Carry – Black & Ivory + 4 at Myclaspandbloom. View product photos, details and available options, then choose your...
+  Updated: 2026-12-14T19:59:47Z
   Vendor: myclaspandbloom
   Product Type: 
   Availability: Available
@@ -925,8 +925,8 @@
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/1000/9680/3000/files/ebcd211b7e24460eacb4107230c67b9e_tplv-aphluv4xwc-origin-jpeg.jpg?v=1796199110
     Price: $3.00 USD
-- [Tote Bag with Crossbody Carry](https://myclaspandbloom.com/products/tk-1738871602285217654): Tote Bag with Crossbody Carry. Crossbody carry Hand carry Use the bag as a color accent with a neutral outfit, or match it to your shoes or belt. Check the product photos for the shape and color, and compare the listed measurements with what you plan to carry.
-  Updated: 2026-12-02T20:34:30Z
+- [Women's Tote Bag with Crossbody Carry – JP0004046A | Myclaspandbloom](https://myclaspandbloom.com/products/tk-1738871602285217654): Shop Women's Tote Bag with Crossbody Carry – Hand Carry at Myclaspandbloom. View product photos, details and available options, then choose your preferred...
+  Updated: 2026-12-14T19:59:47Z
   Vendor: myclaspandbloom
   Product Type: 
   Availability: Available
@@ -947,8 +947,8 @@
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/1000/9680/3000/files/843910c7d5fa479597aea20e55b73389_tplv-aphluv4xwc-origin-jpeg.jpg?v=1796199110
     Price: $3.00 USD
-- [Tote Bag](https://myclaspandbloom.com/products/tk-1738845301381760886): Tote Bag.Shoulder carryUse the bag as a color accent with a neutral outfit, or match it to your shoes or belt. Check the product photos for the shape and color, and compare the listed measurements with what you plan to carry.
-  Updated: 2026-12-03T03:21:37Z
+- [Women's Tote Bag – Shoulder Carry – JP0003010A | Myclaspandbloom](https://myclaspandbloom.com/products/tk-1738845301381760886): Shop Women's Tote Bag – Shoulder Carry – Custom Order at Myclaspandbloom. View product photos, details and available options, then choose your preferred...
+  Updated: 2026-12-14T19:59:48Z
   Vendor: myclaspandbloom
   Product Type: 
   Availability: Available
@@ -961,8 +961,8 @@
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/1000/9680/3000/files/3cfab4e4c5b546df9339d0fe08579d46_tplv-aphluv4xwc-origin-jpeg.jpg?v=1796199111
     Price: $3.00 USD
-- [Handbag](https://myclaspandbloom.com/products/tk-1738871622868305782): Handbag.Hand carryUse the bag as a color accent with a neutral outfit, or match it to your shoes or belt. Check the product photos for the shape and color, and compare the listed measurements with what you plan to carry.
-  Updated: 2026-12-02T20:33:42Z
+- [Women's Handbag – Hand Carry – Silver – JP0004050A | Myclaspandbloom](https://myclaspandbloom.com/products/tk-1738871622868305782): Shop Women's Handbag – Hand Carry – Silver & Black + 1 more at Myclaspandbloom. View product photos, details and available options, then choose your...
+  Updated: 2026-12-14T19:59:49Z
   Vendor: myclaspandbloom
   Product Type: 
   Availability: Available
@@ -979,8 +979,8 @@
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/1000/9680/3000/files/44805546002a485cb07b20957b0737fa_tplv-aphluv4xwc-origin-jpeg.jpg?v=1796199112
     Price: $3.00 USD
-- [Handbag](https://myclaspandbloom.com/products/tk-1738860013372999542): Handbag.Hand carryUse the bag as a color accent with a neutral outfit, or match it to your shoes or belt. Check the product photos for the shape and color, and compare the listed measurements with what you plan to carry.
-  Updated: 2026-12-02T20:30:27Z
+- [Women's Handbag – Hand Carry – Silver – JP0004053A | Myclaspandbloom](https://myclaspandbloom.com/products/tk-1738860013372999542): Shop Women's Handbag – Hand Carry – Silver & Black + 2 more at Myclaspandbloom. View product photos, details and available options, then choose your...
+  Updated: 2026-12-14T19:59:48Z
   Vendor: myclaspandbloom
   Product Type: 
   Availability: Available
@@ -1001,8 +1001,8 @@
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/1000/9680/3000/files/3942d037633a4e9abff601ef95f5c07e_tplv-aphluv4xwc-origin-jpeg.jpg?v=1796199113
     Price: $3.00 USD
-- [Handbag with Crossbody Carry](https://myclaspandbloom.com/products/tk-1738845330637227894): Handbag with Crossbody Carry. Crossbody carry Shoulder carry Use the bag as a color accent with a neutral outfit, or match it to your shoes or belt. Check the product photos for the shape and color, and compare the listed measurements with what you plan to carry.
-  Updated: 2026-12-02T20:32:44Z
+- [Women's Handbag with Crossbody Carry – JP0003012A | Myclaspandbloom](https://myclaspandbloom.com/products/tk-1738845330637227894): Shop Women's Handbag with Crossbody Carry, style JP0003012A, at Myclaspandbloom. Review photos and product details. U.S. shipping is $11.99 per order.
+  Updated: 2026-12-14T20:03:08Z
   Vendor: myclaspandbloom
   Product Type: 
   Availability: Available
@@ -1027,8 +1027,8 @@
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/1000/9680/3000/files/9ca3491e362e46e8b0ff4be9715134ae_tplv-aphluv4xwc-origin-jpeg.jpg?v=1796199114
     Price: $3.00 USD
-- [Crescent Handbag](https://myclaspandbloom.com/products/tk-1738860042089629558): Crescent Handbag. Hand carry Crescent silhouette Use the bag as a color accent with a neutral outfit, or match it to your shoes or belt. Check the product photos for the shape and color, and compare the listed measurements with what you plan to carry.
-  Updated: 2026-12-02T20:34:03Z
+- [Crescent Handbag | Myclaspandbloom](https://myclaspandbloom.com/products/tk-1738860042089629558): Shop Crescent Handbag at Myclaspandbloom. Review photos, product details and available options. U.S. shipping is $11.99 per order.
+  Updated: 2026-12-14T20:03:11Z
   Vendor: myclaspandbloom
   Product Type: 
   Availability: Available
@@ -1049,8 +1049,8 @@
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/1000/9680/3000/files/35d257b7ab614306b3631eb9c3b07bd9_tplv-aphluv4xwc-origin-jpeg.jpg?v=1796199114
     Price: $3.00 USD
-- [Handbag](https://myclaspandbloom.com/products/tk-1738859994312509302): Handbag.Hand carryUse the bag as a color accent with a neutral outfit, or match it to your shoes or belt. Check the product photos for the shape and color, and compare the listed measurements with what you plan to carry.
-  Updated: 2026-12-02T20:35:32Z
+- [Women's Handbag – Hand Carry – JP0004061A | Myclaspandbloom](https://myclaspandbloom.com/products/tk-1738859994312509302): Shop Women's Handbag – Hand Carry, style JP0004061A, at Myclaspandbloom. Explore photos, listed dimensions, product details and available options. U.S. shipping is $11.99 per order.
+  Updated: 2026-12-14T20:03:10Z
   Vendor: myclaspandbloom
   Product Type: 
   Availability: Available
@@ -1079,8 +1079,8 @@
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/1000/9680/3000/files/a181f28c1b354368905e7a0db5f171c9_tplv-aphluv4xwc-origin-jpeg.jpg?v=1796199116
     Price: $3.00 USD
-- [Handbag](https://myclaspandbloom.com/products/tk-1738860097151469430): Handbag.Hand carryUse the bag as a color accent with a neutral outfit, or match it to your shoes or belt. Check the product photos for the shape and color, and compare the listed measurements with what you plan to carry.
-  Updated: 2026-12-02T20:34:41Z
+- [Women's Handbag – Hand Carry – JP0004067A | Myclaspandbloom](https://myclaspandbloom.com/products/tk-1738860097151469430): Shop Women's Handbag – Hand Carry, style JP0004067A, at Myclaspandbloom. Explore photos, listed dimensions, product details and available options. U.S. shipping is $11.99 per order.
+  Updated: 2026-12-14T20:03:08Z
   Vendor: myclaspandbloom
   Product Type: 
   Availability: Available
@@ -1101,8 +1101,8 @@
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/1000/9680/3000/files/e61bdc70b6674efd884c9724d25be14c_tplv-aphluv4xwc-origin-jpeg.jpg?v=1796199116
     Price: $3.00 USD
-- [Handbag](https://myclaspandbloom.com/products/tk-1738871603438126966): Handbag.Hand carryUse the bag as a color accent with a neutral outfit, or match it to your shoes or belt. Check the product photos for the shape and color, and compare the listed measurements with what you plan to carry.
-  Updated: 2026-12-02T20:32:28Z
+- [Women's Handbag – Hand Carry – Black & – JP0004136A | Myclaspandbloom](https://myclaspandbloom.com/products/tk-1738871603438126966): Shop Women's Handbag – Hand Carry – Black, style JP0004136A, at Myclaspandbloom. Review photos and product details. U.S. shipping is $11.99 per order.
+  Updated: 2026-12-14T20:03:10Z
   Vendor: myclaspandbloom
   Product Type: 
   Availability: Available
@@ -1123,8 +1123,8 @@
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/1000/9680/3000/files/8a542c1313074de89219291a3724eaf1_tplv-aphluv4xwc-origin-jpeg.jpg?v=1796199117
     Price: $3.00 USD
-- [Handbag with Crossbody Carry](https://myclaspandbloom.com/products/tk-1738853544713553782): Handbag with Crossbody Carry.Crossbody carryUse the bag as a color accent with a neutral outfit, or match it to your shoes or belt. Check the product photos for the shape and color, and compare the listed measurements with what you plan to carry.
-  Updated: 2026-12-02T20:30:27Z
+- [Women's Handbag with Crossbody Carry – JP0003819A | Myclaspandbloom](https://myclaspandbloom.com/products/tk-1738853544713553782): Shop Women's Handbag with Crossbody Carry, style JP0003819A, at Myclaspandbloom. Review photos and product details. U.S. shipping is $11.99 per order.
+  Updated: 2026-12-14T20:03:10Z
   Vendor: myclaspandbloom
   Product Type: 
   Availability: Available
@@ -1145,8 +1145,8 @@
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/1000/9680/3000/files/1d69da043bfb4152869db8c5330adcd5_tplv-aphluv4xwc-origin-jpeg.jpg?v=1796199118
     Price: $3.00 USD
-- [Chain-Strap Handbag](https://myclaspandbloom.com/products/tk-1738871667239978870): Chain-Strap Handbag.Chain strapUse the bag as a color accent with a neutral outfit, or match it to your shoes or belt. Check the product photos for the shape and color, and compare the listed measurements with what you plan to carry.
-  Updated: 2026-12-02T20:32:27Z
+- [Women's Chain-Strap Handbag – Black & – JP0004071A | Myclaspandbloom](https://myclaspandbloom.com/products/tk-1738871667239978870): Shop Women's Chain-Strap Handbag – Black &, style JP0004071A, at Myclaspandbloom. Review photos and product details. U.S. shipping is $11.99 per order.
+  Updated: 2026-12-14T20:03:24Z
   Vendor: myclaspandbloom
   Product Type: 
   Availability: Available
@@ -1163,8 +1163,8 @@
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/1000/9680/3000/files/0d476e05ad0c421b96435e7585b46a3e_tplv-aphluv4xwc-origin-jpeg.jpg?v=1796199119
     Price: $3.00 USD
-- [Handbag](https://myclaspandbloom.com/products/tk-1738861352078641014): Handbag. Shoulder carry Hand carry Use the bag as a color accent with a neutral outfit, or match it to your shoes or belt. Check the product photos for the shape and color, and compare the listed measurements with what you plan to carry.
-  Updated: 2026-12-02T20:34:05Z
+- [Women's Handbag – Shoulder & Hand – JP0004074A | Myclaspandbloom](https://myclaspandbloom.com/products/tk-1738861352078641014): Shop Women's Handbag – Shoulder & Hand, style JP0004074A, at Myclaspandbloom. Review photos and product details. U.S. shipping is $11.99 per order.
+  Updated: 2026-12-14T20:03:11Z
   Vendor: myclaspandbloom
   Product Type: 
   Availability: Available
@@ -1189,8 +1189,8 @@
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/1000/9680/3000/files/d2fd336a4a1e42fdb35d7452349d4f87_tplv-aphluv4xwc-origin-jpeg.jpg?v=1796199120
     Price: $3.00 USD
-- [Handbag](https://myclaspandbloom.com/products/tk-1738860064297289590): Handbag. Shoulder carry Hand carry Sequin detailing Use the bag as a color accent with a neutral outfit, or match it to your shoes or belt. Check the product photos for the shape and color, and compare the listed measurements with what you plan to carry.
-  Updated: 2026-12-02T20:33:53Z
+- [Women's Handbag – Shoulder & Hand – JP0004079A | Myclaspandbloom](https://myclaspandbloom.com/products/tk-1738860064297289590): Shop Women's Handbag – Shoulder & Hand, style JP0004079A, at Myclaspandbloom. Review photos and product details. U.S. shipping is $11.99 per order.
+  Updated: 2026-12-14T20:03:10Z
   Vendor: myclaspandbloom
   Product Type: 
   Availability: Available
@@ -1207,8 +1207,8 @@
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/1000/9680/3000/files/5e6239cd19c140bc89c708aeb0e56eb8_tplv-aphluv4xwc-origin-jpeg.jpg?v=1796199121
     Price: $3.00 USD
-- [Handbag](https://myclaspandbloom.com/products/tk-1738853623959947126): Handbag.Hand carryUse the bag as a color accent with a neutral outfit, or match it to your shoes or belt. Check the product photos for the shape and color, and compare the listed measurements with what you plan to carry.
-  Updated: 2026-12-02T20:35:48Z
+- [Women's Handbag – Hand Carry – Black & – JP0003797A | Myclaspandbloom](https://myclaspandbloom.com/products/tk-1738853623959947126): Shop Women's Handbag – Hand Carry – Black, style JP0003797A, at Myclaspandbloom. Review photos and product details. U.S. shipping is $11.99 per order.
+  Updated: 2026-12-14T20:03:11Z
   Vendor: myclaspandbloom
   Product Type: 
   Availability: Available
@@ -1225,8 +1225,8 @@
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/1000/9680/3000/files/bb2d12b44e7a428a86052d2233da8290_tplv-aphluv4xwc-origin-jpeg.jpg?v=1796199122
     Price: $3.00 USD
-- [Handbag](https://myclaspandbloom.com/products/tk-1738860087056107382): Handbag.Hand carryUse the bag as a color accent with a neutral outfit, or match it to your shoes or belt. Check the product photos for the shape and color, and compare the listed measurements with what you plan to carry.
-  Updated: 2026-12-02T20:37:45Z
+- [Women's Handbag – Hand Carry – Black & – JP0004082A | Myclaspandbloom](https://myclaspandbloom.com/products/tk-1738860087056107382): Shop Women's Handbag – Hand Carry – Black, style JP0004082A, at Myclaspandbloom. Review photos and product details. U.S. shipping is $11.99 per order.
+  Updated: 2026-12-14T20:03:11Z
   Vendor: myclaspandbloom
   Product Type: 
   Availability: Available
@@ -1247,8 +1247,8 @@
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/1000/9680/3000/files/4ab7a7641de0407999be6d681ce0cd15_tplv-aphluv4xwc-origin-jpeg.jpg?v=1796199122
     Price: $3.00 USD
-- [Handbag with Crossbody Carry](https://myclaspandbloom.com/products/tk-1738847444505560950): Handbag with Crossbody Carry. Crossbody carry Shoulder carry Use the bag as a color accent with a neutral outfit, or match it to your shoes or belt. Check the product photos for the shape and color, and compare the listed measurements with what you plan to carry.
-  Updated: 2026-12-02T20:37:45Z
+- [Women's Handbag with Crossbody Carry – JP0003168A | Myclaspandbloom](https://myclaspandbloom.com/products/tk-1738847444505560950): Shop Women's Handbag with Crossbody Carry, style JP0003168A, at Myclaspandbloom. Review photos and product details. U.S. shipping is $11.99 per order.
+  Updated: 2026-12-14T20:03:12Z
   Vendor: myclaspandbloom
   Product Type: 
   Availability: Available
@@ -1273,8 +1273,8 @@
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/1000/9680/3000/files/48d1269824874ac5beb1866a4feeb0de_tplv-aphluv4xwc-origin-jpeg.jpg?v=1796199123
     Price: $3.00 USD
-- [Handbag](https://myclaspandbloom.com/products/tk-1738845357668534134): Handbag. Shoulder carry Hand carry Sequin detailing Use the bag as a color accent with a neutral outfit, or match it to your shoes or belt. Check the product photos for the shape and color, and compare the listed measurements with what you plan to carry.
-  Updated: 2026-12-03T03:21:18Z
+- [Women's Handbag – Shoulder & Hand – JP0003173A | Myclaspandbloom](https://myclaspandbloom.com/products/tk-1738845357668534134): Shop Women's Handbag – Shoulder & Hand, style JP0003173A, at Myclaspandbloom. Review photos and product details. U.S. shipping is $11.99 per order.
+  Updated: 2026-12-14T20:03:12Z
   Vendor: myclaspandbloom
   Product Type: 
   Availability: Available
@@ -1299,8 +1299,8 @@
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/1000/9680/3000/files/7006e6dc379e4ee891ae7c038020eeb9_tplv-aphluv4xwc-origin-jpeg.jpg?v=1796199124
     Price: $3.00 USD
-- [Handbag](https://myclaspandbloom.com/products/tk-1738871954293426038): Handbag.Hand carryUse the bag as a color accent with a neutral outfit, or match it to your shoes or belt. Check the product photos for the shape and color, and compare the listed measurements with what you plan to carry.
-  Updated: 2026-12-02T20:33:54Z
+- [Women's Handbag – Hand Carry – White & – JP0004086A | Myclaspandbloom](https://myclaspandbloom.com/products/tk-1738871954293426038): Shop Women's Handbag – Hand Carry – White, style JP0004086A, at Myclaspandbloom. Review photos and product details. U.S. shipping is $11.99 per order.
+  Updated: 2026-12-14T20:03:12Z
   Vendor: myclaspandbloom
   Product Type: 
   Availability: Available
@@ -1321,8 +1321,8 @@
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/1000/9680/3000/files/26d0bf8fb1e14f2281b32a790c8c6029_tplv-aphluv4xwc-origin-jpeg.jpg?v=1796199125
     Price: $3.00 USD
-- [Handbag](https://myclaspandbloom.com/products/tk-1738853546326591350): Handbag.Hand carryUse the bag as a color accent with a neutral outfit, or match it to your shoes or belt. Check the product photos for the shape and color, and compare the listed measurements with what you plan to carry.
-  Updated: 2026-12-02T20:34:21Z
+- [Women's Handbag – Hand Carry – Khaki & – JP0003800A | Myclaspandbloom](https://myclaspandbloom.com/products/tk-1738853546326591350): Shop Women's Handbag – Hand Carry – Khaki, style JP0003800A, at Myclaspandbloom. Review photos and product details. U.S. shipping is $11.99 per order.
+  Updated: 2026-12-14T20:03:13Z
   Vendor: myclaspandbloom
   Product Type: 
   Availability: Available
@@ -1339,8 +1339,8 @@
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/1000/9680/3000/files/77db48a699d64d4787d0e3b609cc4326_tplv-aphluv4xwc-origin-jpeg.jpg?v=1796199125
     Price: $3.00 USD
-- [Handbag](https://myclaspandbloom.com/products/tk-1738871959042426742): Handbag.Shoulder carryUse the bag as a color accent with a neutral outfit, or match it to your shoes or belt. Check the product photos for the shape and color, and compare the listed measurements with what you plan to carry.
-  Updated: 2026-12-03T03:13:55Z
+- [Women's Handbag – Shoulder Carry – Red – JP0004090A | Myclaspandbloom](https://myclaspandbloom.com/products/tk-1738871959042426742): Shop Women's Handbag – Shoulder Carry, style JP0004090A, at Myclaspandbloom. Review photos and product details. U.S. shipping is $11.99 per order.
+  Updated: 2026-12-14T20:03:12Z
   Vendor: myclaspandbloom
   Product Type: 
   Availability: Available
@@ -1373,8 +1373,8 @@
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/1000/9680/3000/files/2c4796b521df4fd68d545173ad7a69fb_tplv-aphluv4xwc-origin-jpeg.jpg?v=1796199127
     Price: $3.00 USD
-- [Handbag](https://myclaspandbloom.com/products/tk-1738872057486608246): Handbag. Shoulder carry Hand carry Use the bag as a color accent with a neutral outfit, or match it to your shoes or belt. Check the product photos for the shape and color, and compare the listed measurements with what you plan to carry.
-  Updated: 2026-12-02T20:37:53Z
+- [Women's Handbag – Shoulder & Hand – JP0004097A | Myclaspandbloom](https://myclaspandbloom.com/products/tk-1738872057486608246): Shop Women's Handbag – Shoulder & Hand, style JP0004097A, at Myclaspandbloom. Review photos and product details. U.S. shipping is $11.99 per order.
+  Updated: 2026-12-14T20:03:13Z
   Vendor: myclaspandbloom
   Product Type: 
   Availability: Available
@@ -1395,8 +1395,8 @@
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/1000/9680/3000/files/430b837cf6644c98a1cb8837ab717e90_tplv-aphluv4xwc-origin-jpeg.jpg?v=1796199127
     Price: $3.00 USD
-- [Handbag](https://myclaspandbloom.com/products/tk-1738872059120486262): Handbag.Hand carryUse the bag as a color accent with a neutral outfit, or match it to your shoes or belt. Check the product photos for the shape and color, and compare the listed measurements with what you plan to carry.
-  Updated: 2026-12-02T20:30:45Z
+- [Women's Handbag – Hand Carry – Black & – JP0004101A | Myclaspandbloom](https://myclaspandbloom.com/products/tk-1738872059120486262): Shop Women's Handbag – Hand Carry – Black, style JP0004101A, at Myclaspandbloom. Review photos and product details. U.S. shipping is $11.99 per order.
+  Updated: 2026-12-14T20:03:28Z
   Vendor: myclaspandbloom
   Product Type: 
   Availability: Available
@@ -1413,8 +1413,8 @@
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/1000/9680/3000/files/e1bdd9e24cc94948a6813a2dc18b0d2e_tplv-aphluv4xwc-origin-jpeg.jpg?v=1796199128
     Price: $3.00 USD
-- [Handbag](https://myclaspandbloom.com/products/tk-1738861317395154806): Handbag. Shoulder carry Hand carry Use the bag as a color accent with a neutral outfit, or match it to your shoes or belt. Check the product photos for the shape and color, and compare the listed measurements with what you plan to carry.
-  Updated: 2026-12-02T20:31:06Z
+- [Women's Handbag – Shoulder & Hand – JP0004104A | Myclaspandbloom](https://myclaspandbloom.com/products/tk-1738861317395154806): Shop Women's Handbag – Shoulder & Hand, style JP0004104A, at Myclaspandbloom. Review photos and product details. U.S. shipping is $11.99 per order.
+  Updated: 2026-12-14T20:03:14Z
   Vendor: myclaspandbloom
   Product Type: 
   Availability: Available
@@ -1435,8 +1435,8 @@
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/1000/9680/3000/files/98c1dc167b3943edb22770aa61526859_tplv-aphluv4xwc-origin-jpeg.jpg?v=1796199130
     Price: $3.00 USD
-- [Handbag](https://myclaspandbloom.com/products/tk-1738861338683017078): Handbag.Shoulder carryUse the bag as a color accent with a neutral outfit, or match it to your shoes or belt. Check the product photos for the shape and color, and compare the listed measurements with what you plan to carry.
-  Updated: 2026-12-02T20:34:34Z
+- [Women's Handbag – Shoulder Carry – Red – JP0004108A | Myclaspandbloom](https://myclaspandbloom.com/products/tk-1738861338683017078): Shop Women's Handbag – Shoulder Carry, style JP0004108A, at Myclaspandbloom. Review photos and product details. U.S. shipping is $11.99 per order.
+  Updated: 2026-12-14T20:03:14Z
   Vendor: myclaspandbloom
   Product Type: 
   Availability: Available
@@ -1457,8 +1457,8 @@
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/1000/9680/3000/files/0a0e0acb0d3a4b9eadc34ecc4f80d32b_tplv-aphluv4xwc-origin-jpeg.jpg?v=1796199131
     Price: $3.00 USD
-- [Handbag](https://myclaspandbloom.com/products/tk-1738861339144783734): Handbag.Use the bag as a color accent with a neutral outfit, or match it to your shoes or belt. Check the product photos for the shape and color, and compare the listed measurements with what you plan to carry.
-  Updated: 2026-12-02T20:30:50Z
+- [Women's Handbag – Yellow & Khaki + 2 – JP0004112A | Myclaspandbloom](https://myclaspandbloom.com/products/tk-1738861339144783734): Shop Women's Handbag – Yellow & Khaki + 2, style JP0004112A, at Myclaspandbloom. Review photos and product details. U.S. shipping is $11.99 per order.
+  Updated: 2026-12-14T20:03:14Z
   Vendor: myclaspandbloom
   Product Type: 
   Availability: Available
@@ -1479,8 +1479,8 @@
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/1000/9680/3000/files/a5442e5158284cc48051c846483f51a3_tplv-aphluv4xwc-origin-jpeg.jpg?v=1796199131
     Price: $3.00 USD
-- [Chain-Strap Handbag with Crossbody Carry](https://myclaspandbloom.com/products/tk-1738872061219342198): Chain-Strap Handbag with Crossbody Carry. Chain strap Crossbody carry Shoulder carry Use the bag as a color accent with a neutral outfit, or match it to your shoes or belt. Check the product photos for the shape and color, and compare the listed measurements with what you plan to carry.
-  Updated: 2026-12-02T20:30:44Z
+- [Women's Chain-Strap Handbag with – JP0004116A | Myclaspandbloom](https://myclaspandbloom.com/products/tk-1738872061219342198): Shop Women's Chain-Strap Handbag with, style JP0004116A, at Myclaspandbloom. Review photos and product details. U.S. shipping is $11.99 per order.
+  Updated: 2026-12-14T20:03:15Z
   Vendor: myclaspandbloom
   Product Type: 
   Availability: Available
@@ -1501,8 +1501,8 @@
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/1000/9680/3000/files/4a851888fb7a486a8cba1335f5e11043_tplv-aphluv4xwc-origin-jpeg.jpg?v=1796199132
     Price: $3.00 USD
-- [Handbag](https://myclaspandbloom.com/products/tk-1738872103761708918): Handbag.Hand carryUse the bag as a color accent with a neutral outfit, or match it to your shoes or belt. Check the product photos for the shape and color, and compare the listed measurements with what you plan to carry.
-  Updated: 2026-12-02T20:35:06Z
+- [Women's Handbag – Hand Carry – White & – JP0004120A | Myclaspandbloom](https://myclaspandbloom.com/products/tk-1738872103761708918): Shop Women's Handbag – Hand Carry – White, style JP0004120A, at Myclaspandbloom. Review photos and product details. U.S. shipping is $11.99 per order.
+  Updated: 2026-12-14T20:03:33Z
   Vendor: myclaspandbloom
   Product Type: 
   Availability: Available
@@ -1523,8 +1523,8 @@
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/1000/9680/3000/files/baa817318e814d36b1ef99d17aa2c06f_tplv-aphluv4xwc-origin-jpeg.jpg?v=1796199133
     Price: $3.00 USD
-- [Handbag](https://myclaspandbloom.com/products/tk-1738860103052330870): Handbag. Shoulder carry Hand carry Use the bag as a color accent with a neutral outfit, or match it to your shoes or belt. Check the product photos for the shape and color, and compare the listed measurements with what you plan to carry.
-  Updated: 2026-12-02T20:37:57Z
+- [Women's Handbag – Shoulder & Hand – JP0004124A | Myclaspandbloom](https://myclaspandbloom.com/products/tk-1738860103052330870): Shop Women's Handbag – Shoulder & Hand, style JP0004124A, at Myclaspandbloom. Review photos and product details. U.S. shipping is $11.99 per order.
+  Updated: 2026-12-14T20:03:15Z
   Vendor: myclaspandbloom
   Product Type: 
   Availability: Available
@@ -1545,15 +1545,15 @@
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/1000/9680/3000/files/76cc1c818a5d455abf4b56bf00f6b5cb_tplv-aphluv4xwc-origin-jpeg.jpg?v=1796199134
     Price: $3.00 USD
-- [Handbag](https://myclaspandbloom.com/products/tk-1738860090550945654): Handbag.Hand carryUse the bag as a color accent with a neutral outfit, or match it to your shoes or belt. Check the product photos for the shape and color, and compare the listed measurements with what you plan to carry.
-  Updated: 2026-12-02T20:32:54Z
+- [Women's Handbag – Hand Carry – Black – JP0004140A | Myclaspandbloom](https://myclaspandbloom.com/products/tk-1738860090550945654): Shop Women's Handbag – Hand Carry – Black, style JP0004140A, at Myclaspandbloom. Review photos and product details. U.S. shipping is $11.99 per order.
+  Updated: 2026-12-14T20:03:16Z
   Vendor: myclaspandbloom
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1000/9680/3000/files/edf9e9bfb7dc4bbeb8689d8ba9732a8f_tplv-aphluv4xwc-origin-jpeg.jpg?v=1796199135
   Price: $3.00 USD
-- [Handbag with Crossbody Carry](https://myclaspandbloom.com/products/tk-1738860091679672182): Handbag with Crossbody Carry. Crossbody carry Hand carry Use the bag as a color accent with a neutral outfit, or match it to your shoes or belt. Check the product photos for the shape and color, and compare the listed measurements with what you plan to carry.
-  Updated: 2026-12-02T20:38:13Z
+- [Women's Handbag with Crossbody Carry – JP0004128A | Myclaspandbloom](https://myclaspandbloom.com/products/tk-1738860091679672182): Shop Women's Handbag with Crossbody Carry, style JP0004128A, at Myclaspandbloom. Review photos and product details. U.S. shipping is $11.99 per order.
+  Updated: 2026-12-14T20:03:16Z
   Vendor: myclaspandbloom
   Product Type: 
   Availability: Available
@@ -1570,8 +1570,8 @@
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/1000/9680/3000/files/906f1d2cdd5647ed80669f5cb79410db_tplv-aphluv4xwc-origin-jpeg.jpg?v=1796199135
     Price: $3.00 USD
-- [Handbag](https://myclaspandbloom.com/products/tk-1738845218659927926): Handbag.Hand carryUse the bag as a color accent with a neutral outfit, or match it to your shoes or belt. Check the product photos for the shape and color, and compare the listed measurements with what you plan to carry.
-  Updated: 2026-12-02T20:32:48Z
+- [Women's Handbag – Hand Carry – Black & – JP0003178A | Myclaspandbloom](https://myclaspandbloom.com/products/tk-1738845218659927926): Shop Women's Handbag – Hand Carry – Black, style JP0003178A, at Myclaspandbloom. Review photos and product details. U.S. shipping is $11.99 per order.
+  Updated: 2026-12-14T20:03:16Z
   Vendor: myclaspandbloom
   Product Type: 
   Availability: Available
@@ -1596,8 +1596,8 @@
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/1000/9680/3000/files/60bbd327eb884257b173566d7f0ffe2a_tplv-aphluv4xwc-origin-jpeg.jpg?v=1796199136
     Price: $3.00 USD
-- [Handbag](https://myclaspandbloom.com/products/tk-1738860164001073014): Handbag.Hand carryUse the bag as a color accent with a neutral outfit, or match it to your shoes or belt. Check the product photos for the shape and color, and compare the listed measurements with what you plan to carry.
-  Updated: 2026-12-02T20:32:55Z
+- [Women's Handbag – Hand Carry – Dark – JP0004131A | Myclaspandbloom](https://myclaspandbloom.com/products/tk-1738860164001073014): Shop Women's Handbag – Hand Carry – Dark, style JP0004131A, at Myclaspandbloom. Review photos and product details. U.S. shipping is $11.99 per order.
+  Updated: 2026-12-14T20:03:17Z
   Vendor: myclaspandbloom
   Product Type: 
   Availability: Available
@@ -1622,8 +1622,8 @@
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/1000/9680/3000/files/89d619df2ecd4ff199ca9dddc399db21_tplv-aphluv4xwc-origin-jpeg.jpg?v=1796199137
     Price: $3.00 USD
-- [Handbag](https://myclaspandbloom.com/products/tk-1738872128663095158): Handbag.Shoulder carryUse the bag as a color accent with a neutral outfit, or match it to your shoes or belt. Check the product photos for the shape and color, and compare the listed measurements with what you plan to carry.
-  Updated: 2026-12-02T20:31:07Z
+- [Women's Handbag – Shoulder Carry – JP0004141A | Myclaspandbloom](https://myclaspandbloom.com/products/tk-1738872128663095158): Shop Women's Handbag – Shoulder Carry, style JP0004141A, at Myclaspandbloom. Review photos and product details. U.S. shipping is $11.99 per order.
+  Updated: 2026-12-14T20:03:16Z
   Vendor: myclaspandbloom
   Product Type: 
   Availability: Available
@@ -1644,8 +1644,8 @@
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/1000/9680/3000/files/1c78ad4a32384aa9871bfe1873f3a45a_tplv-aphluv4xwc-origin-jpeg.jpg?v=1796199138
     Price: $3.00 USD
-- [Handbag](https://myclaspandbloom.com/products/tk-1738860131588081526): Handbag. Hand carry Sequin detailing Use the bag as a color accent with a neutral outfit, or match it to your shoes or belt. Check the product photos for the shape and color, and compare the listed measurements with what you plan to carry.
-  Updated: 2026-12-02T20:31:00Z
+- [Women's Handbag – Hand Carry – White & – JP0004145A | Myclaspandbloom](https://myclaspandbloom.com/products/tk-1738860131588081526): Shop Women's Handbag – Hand Carry – White, style JP0004145A, at Myclaspandbloom. Review photos and product details. U.S. shipping is $11.99 per order.
+  Updated: 2026-12-14T20:03:18Z
   Vendor: myclaspandbloom
   Product Type: 
   Availability: Available
@@ -1666,8 +1666,8 @@
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/1000/9680/3000/files/ab39194d76ee403f9313deacc5c864ab_tplv-aphluv4xwc-origin-jpeg.jpg?v=1796199139
     Price: $3.00 USD
-- [Handbag](https://myclaspandbloom.com/products/tk-1738860151699310454): Handbag. Hand carry Sequin detailing Use the bag as a color accent with a neutral outfit, or match it to your shoes or belt. Check the product photos for the shape and color, and compare the listed measurements with what you plan to carry.
-  Updated: 2026-12-02T20:36:22Z
+- [Women's Handbag – Hand Carry – Pink & – JP0004149A | Myclaspandbloom](https://myclaspandbloom.com/products/tk-1738860151699310454): Shop Women's Handbag – Hand Carry – Pink &, style JP0004149A, at Myclaspandbloom. Review photos and product details. U.S. shipping is $11.99 per order.
+  Updated: 2026-12-14T20:03:18Z
   Vendor: myclaspandbloom
   Product Type: 
   Availability: Available
@@ -1684,8 +1684,8 @@
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/1000/9680/3000/files/a8795adae7674daea069ee467be5c8e8_tplv-aphluv4xwc-origin-jpeg.jpg?v=1796199140
     Price: $3.00 USD
-- [Handbag](https://myclaspandbloom.com/products/tk-1738845273408636790): Handbag.Hand carryUse the bag as a color accent with a neutral outfit, or match it to your shoes or belt. Check the product photos for the shape and color, and compare the listed measurements with what you plan to carry.
-  Updated: 2026-12-02T20:31:00Z
+- [Women's Handbag – Hand Carry – Silver – JP0003183A | Myclaspandbloom](https://myclaspandbloom.com/products/tk-1738845273408636790): Shop Women's Handbag – Hand Carry – Silver, style JP0003183A, at Myclaspandbloom. Review photos and product details. U.S. shipping is $11.99 per order.
+  Updated: 2026-12-14T20:03:18Z
   Vendor: myclaspandbloom
   Product Type: 
   Availability: Available
@@ -1702,8 +1702,8 @@
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/1000/9680/3000/files/bfd7a57826de4b4c9fc0dfc1d6641a72_tplv-aphluv4xwc-origin-jpeg.jpg?v=1796199141
     Price: $3.00 USD
-- [Handbag](https://myclaspandbloom.com/products/tk-1738845250025391990): Handbag.Hand carryUse the bag as a color accent with a neutral outfit, or match it to your shoes or belt. Check the product photos for the shape and color, and compare the listed measurements with what you plan to carry.
-  Updated: 2026-12-02T20:33:06Z
+- [Women's Handbag – Hand Carry – JP0003186A | Myclaspandbloom](https://myclaspandbloom.com/products/tk-1738845250025391990): Shop Women's Handbag – Hand Carry, style JP0003186A, at Myclaspandbloom. Explore photos, listed dimensions, product details and available options. U.S. shipping is $11.99 per order.
+  Updated: 2026-12-14T20:03:18Z
   Vendor: myclaspandbloom
   Product Type: 
   Availability: Available
@@ -1716,8 +1716,8 @@
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/1000/9680/3000/files/0dab2eceba7b4f5894f4509a6dedc290_tplv-aphluv4xwc-origin-jpeg.jpg?v=1796199142
     Price: $3.00 USD
-- [Handbag](https://myclaspandbloom.com/products/tk-1738861387566712694): Handbag.Hand carryUse the bag as a color accent with a neutral outfit, or match it to your shoes or belt. Check the product photos for the shape and color, and compare the listed measurements with what you plan to carry.
-  Updated: 2026-12-03T03:21:23Z
+- [Women's Handbag – Hand Carry – Black & – JP0004152A | Myclaspandbloom](https://myclaspandbloom.com/products/tk-1738861387566712694): Shop Women's Handbag – Hand Carry – Black, style JP0004152A, at Myclaspandbloom. Review photos and product details. U.S. shipping is $11.99 per order.
+  Updated: 2026-12-14T20:03:18Z
   Vendor: myclaspandbloom
   Product Type: 
   Availability: Available
@@ -1742,8 +1742,8 @@
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/1000/9680/3000/files/f3087deccbf14233bbecb2163132fa4a_tplv-aphluv4xwc-origin-jpeg.jpg?v=1796199143
     Price: $3.00 USD
-- [Handbag](https://myclaspandbloom.com/products/tk-1738860197604657014): Handbag.Hand carryUse the bag as a color accent with a neutral outfit, or match it to your shoes or belt. Check the product photos for the shape and color, and compare the listed measurements with what you plan to carry.
-  Updated: 2026-12-02T20:31:19Z
+- [Women's Handbag – Hand Carry – Red & – JP0004157A | Myclaspandbloom](https://myclaspandbloom.com/products/tk-1738860197604657014): Shop Women's Handbag – Hand Carry – Red &, style JP0004157A, at Myclaspandbloom. Review photos and product details. U.S. shipping is $11.99 per order.
+  Updated: 2026-12-14T20:03:21Z
   Vendor: myclaspandbloom
   Product Type: 
   Availability: Available
@@ -1764,8 +1764,8 @@
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/1000/9680/3000/files/056450b9dd2d4eba8b59af39daf7beac_tplv-aphluv4xwc-origin-jpeg.jpg?v=1796199144
     Price: $3.00 USD
-- [Handbag](https://myclaspandbloom.com/products/tk-1738845221358307190): Handbag.Hand carryUse the bag as a color accent with a neutral outfit, or match it to your shoes or belt. Check the product photos for the shape and color, and compare the listed measurements with what you plan to carry.
-  Updated: 2026-12-02T20:33:33Z
+- [Women's Handbag – Hand Carry – JP0003188A | Myclaspandbloom](https://myclaspandbloom.com/products/tk-1738845221358307190): Shop Women's Handbag – Hand Carry, style JP0003188A, at Myclaspandbloom. Explore photos, listed dimensions, product details and available options. U.S. shipping is $11.99 per order.
+  Updated: 2026-12-14T20:03:19Z
   Vendor: myclaspandbloom
   Product Type: 
   Availability: Available
@@ -1786,8 +1786,8 @@
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/1000/9680/3000/files/fee2035087074c509b264b5cbc5136f0_tplv-aphluv4xwc-origin-jpeg.jpg?v=1796199145
     Price: $3.00 USD
-- [Handbag](https://myclaspandbloom.com/products/tk-1738853535064557430): Handbag.Hand carryUse the bag as a color accent with a neutral outfit, or match it to your shoes or belt. Check the product photos for the shape and color, and compare the listed measurements with what you plan to carry.
-  Updated: 2026-12-02T20:34:42Z
+- [Women's Handbag – Hand Carry – Black & – JP0003773A | Myclaspandbloom](https://myclaspandbloom.com/products/tk-1738853535064557430): Shop Women's Handbag – Hand Carry – Black, style JP0003773A, at Myclaspandbloom. Review photos and product details. U.S. shipping is $11.99 per order.
+  Updated: 2026-12-14T20:03:20Z
   Vendor: myclaspandbloom
   Product Type: 
   Availability: Available
@@ -1800,8 +1800,8 @@
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/1000/9680/3000/files/2b647e4580de4c059e47638ed239658a_tplv-aphluv4xwc-origin-jpeg.jpg?v=1796199145
     Price: $3.00 USD
-- [Handbag](https://myclaspandbloom.com/products/tk-1738860186785646454): Handbag. Shoulder carry Hand carry Use the bag as a color accent with a neutral outfit, or match it to your shoes or belt. Check the product photos for the shape and color, and compare the listed measurements with what you plan to carry.
-  Updated: 2026-12-02T20:33:12Z
+- [Women's Handbag – Shoulder & Hand – JP0004161A | Myclaspandbloom](https://myclaspandbloom.com/products/tk-1738860186785646454): Shop Women's Handbag – Shoulder & Hand, style JP0004161A, at Myclaspandbloom. Review photos and product details. U.S. shipping is $11.99 per order.
+  Updated: 2026-12-14T20:03:20Z
   Vendor: myclaspandbloom
   Product Type: 
   Availability: Available
@@ -1814,8 +1814,8 @@
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/1000/9680/3000/files/3faf3bf01f924078b8e3c8820c337e0c_tplv-aphluv4xwc-origin-jpeg.jpg?v=1796199147
     Price: $3.00 USD
-- [Handbag](https://myclaspandbloom.com/products/tk-1738860170526033782): Handbag.Shoulder carryUse the bag as a color accent with a neutral outfit, or match it to your shoes or belt. Check the product photos for the shape and color, and compare the listed measurements with what you plan to carry.
-  Updated: 2026-12-02T20:38:50Z
+- [Women's Handbag – Shoulder Carry – JP0004163A | Myclaspandbloom](https://myclaspandbloom.com/products/tk-1738860170526033782): Shop Women's Handbag – Shoulder Carry, style JP0004163A, at Myclaspandbloom. Review photos and product details. U.S. shipping is $11.99 per order.
+  Updated: 2026-12-14T20:03:24Z
   Vendor: myclaspandbloom
   Product Type: 
   Availability: Available
@@ -1836,8 +1836,8 @@
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/1000/9680/3000/files/6d1013f76a1f48f28af207ce51c9e676_tplv-aphluv4xwc-origin-jpeg.jpg?v=1796199147
     Price: $3.00 USD
-- [Handbag](https://myclaspandbloom.com/products/tk-1738872045991987062): Handbag.Hand carryUse the bag as a color accent with a neutral outfit, or match it to your shoes or belt. Check the product photos for the shape and color, and compare the listed measurements with what you plan to carry.
-  Updated: 2026-12-02T20:35:27Z
+- [Women's Handbag – Hand Carry – Silver – JP0004167A | Myclaspandbloom](https://myclaspandbloom.com/products/tk-1738872045991987062): Shop Women's Handbag – Hand Carry – Silver, style JP0004167A, at Myclaspandbloom. Review photos and product details. U.S. shipping is $11.99 per order.
+  Updated: 2026-12-14T20:03:21Z
   Vendor: myclaspandbloom
   Product Type: 
   Availability: Available
@@ -1854,8 +1854,8 @@
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/1000/9680/3000/files/251d6dbd2746463688a69774853e5c07_tplv-aphluv4xwc-origin-jpeg.jpg?v=1796199148
     Price: $3.00 USD
-- [Handbag](https://myclaspandbloom.com/products/tk-1738861323532797814): Handbag.Hand carryUse the bag as a color accent with a neutral outfit, or match it to your shoes or belt. Check the product photos for the shape and color, and compare the listed measurements with what you plan to carry.
-  Updated: 2026-12-02T20:36:49Z
+- [Women's Handbag – Hand Carry – Black & – JP0004170A | Myclaspandbloom](https://myclaspandbloom.com/products/tk-1738861323532797814): Shop Women's Handbag – Hand Carry – Black, style JP0004170A, at Myclaspandbloom. Review photos and product details. U.S. shipping is $11.99 per order.
+  Updated: 2026-12-14T20:03:22Z
   Vendor: myclaspandbloom
   Product Type: 
   Availability: Available
@@ -1880,8 +1880,8 @@
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/1000/9680/3000/files/8af85ee5ceb24f87a34df9ee204c0d12_tplv-aphluv4xwc-origin-jpeg.jpg?v=1796199149
     Price: $3.00 USD
-- [Handbag with Crossbody Carry](https://myclaspandbloom.com/products/tk-1738872132703127414): Handbag with Crossbody Carry. Crossbody carry Hand carry Use the bag as a color accent with a neutral outfit, or match it to your shoes or belt. Check the product photos for the shape and color, and compare the listed measurements with what you plan to carry.
-  Updated: 2026-12-02T20:38:13Z
+- [Women's Handbag with Crossbody Carry – JP0004175A | Myclaspandbloom](https://myclaspandbloom.com/products/tk-1738872132703127414): Shop Women's Handbag with Crossbody Carry, style JP0004175A, at Myclaspandbloom. Review photos and product details. U.S. shipping is $11.99 per order.
+  Updated: 2026-12-14T20:03:22Z
   Vendor: myclaspandbloom
   Product Type: 
   Availability: Available
@@ -1902,8 +1902,8 @@
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/1000/9680/3000/files/31c7a6f0938447df931a62d7058d6f8d_tplv-aphluv4xwc-origin-jpeg.jpg?v=1796199150
     Price: $3.00 USD
-- [Handbag](https://myclaspandbloom.com/products/tk-1738860174781089654): Handbag.Hand carryUse the bag as a color accent with a neutral outfit, or match it to your shoes or belt. Check the product photos for the shape and color, and compare the listed measurements with what you plan to carry.
-  Updated: 2026-12-02T20:36:36Z
+- [Women's Handbag – Hand Carry – Gold & – JP0004179A | Myclaspandbloom](https://myclaspandbloom.com/products/tk-1738860174781089654): Shop Women's Handbag – Hand Carry – Gold &, style JP0004179A, at Myclaspandbloom. Review photos and product details. U.S. shipping is $11.99 per order.
+  Updated: 2026-12-14T20:03:22Z
   Vendor: myclaspandbloom
   Product Type: 
   Availability: Available
@@ -1916,8 +1916,8 @@
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/1000/9680/3000/files/321d6cd26ecb4a65a6e69493841ad1bd_tplv-aphluv4xwc-origin-jpeg.jpg?v=1796199151
     Price: $3.00 USD
-- [Chain-Strap Handbag with Crossbody Carry](https://myclaspandbloom.com/products/tk-1738860229158733686): Chain-Strap Handbag with Crossbody Carry. Chain strap Crossbody carry Hand carry Use the bag as a color accent with a neutral outfit, or match it to your shoes or belt. Check the product photos for the shape and color, and compare the listed measurements with what you plan to carry.
-  Updated: 2026-12-02T20:31:01Z
+- [Women's Chain-Strap Handbag with – JP0004181A | Myclaspandbloom](https://myclaspandbloom.com/products/tk-1738860229158733686): Shop Women's Chain-Strap Handbag with, style JP0004181A, at Myclaspandbloom. Review photos and product details. U.S. shipping is $11.99 per order.
+  Updated: 2026-12-14T20:03:22Z
   Vendor: myclaspandbloom
   Product Type: 
   Availability: Available
@@ -1938,8 +1938,8 @@
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/1000/9680/3000/files/c5d2948e82994a46a5e52d098f8c777b_tplv-aphluv4xwc-origin-jpeg.jpg?v=1796199150
     Price: $3.00 USD
-- [Handbag](https://myclaspandbloom.com/products/tk-1738872131959031670): Handbag.Hand carryUse the bag as a color accent with a neutral outfit, or match it to your shoes or belt. Check the product photos for the shape and color, and compare the listed measurements with what you plan to carry.
-  Updated: 2026-12-03T03:13:55Z
+- [Women's Handbag – Hand Carry – Silver – JP0004185A | Myclaspandbloom](https://myclaspandbloom.com/products/tk-1738872131959031670): Shop Women's Handbag – Hand Carry – Silver, style JP0004185A, at Myclaspandbloom. Review photos and product details. U.S. shipping is $11.99 per order.
+  Updated: 2026-12-14T20:03:24Z
   Vendor: myclaspandbloom
   Product Type: 
   Availability: Available
@@ -1956,8 +1956,8 @@
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/1000/9680/3000/files/b57ecb6f373d4df28c18e7263374218f_tplv-aphluv4xwc-origin-jpeg.jpg?v=1796199152
     Price: $3.00 USD
-- [Handbag](https://myclaspandbloom.com/products/tk-1738872078447511414): Handbag. Shoulder carry Hand carry Use the bag as a color accent with a neutral outfit, or match it to your shoes or belt. Check the product photos for the shape and color, and compare the listed measurements with what you plan to carry.
-  Updated: 2026-12-02T20:35:24Z
+- [Women's Handbag – Shoulder & Hand – JP0004188A | Myclaspandbloom](https://myclaspandbloom.com/products/tk-1738872078447511414): Shop Women's Handbag – Shoulder & Hand, style JP0004188A, at Myclaspandbloom. Review photos and product details. U.S. shipping is $11.99 per order.
+  Updated: 2026-12-14T20:03:23Z
   Vendor: myclaspandbloom
   Product Type: 
   Availability: Available
@@ -1982,8 +1982,8 @@
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/1000/9680/3000/files/89eb62790ea3432696b00d9712545656_tplv-aphluv4xwc-origin-jpeg.jpg?v=1796199153
     Price: $3.00 USD
-- [Handbag](https://myclaspandbloom.com/products/tk-1738845310202316662): Handbag.Hand carryUse the bag as a color accent with a neutral outfit, or match it to your shoes or belt. Check the product photos for the shape and color, and compare the listed measurements with what you plan to carry.
-  Updated: 2026-12-02T20:34:34Z
+- [Women's Handbag – Hand Carry – Gold & – JP0003192A | Myclaspandbloom](https://myclaspandbloom.com/products/tk-1738845310202316662): Shop Women's Handbag – Hand Carry – Gold &, style JP0003192A, at Myclaspandbloom. Review photos and product details. U.S. shipping is $11.99 per order.
+  Updated: 2026-12-14T20:03:24Z
   Vendor: myclaspandbloom
   Product Type: 
   Availability: Available
@@ -2004,8 +2004,8 @@
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/1000/9680/3000/files/1a3fad26b7cb4ac38d926d0b72cad670_tplv-aphluv4xwc-origin-jpeg.jpg?v=1796199154
     Price: $3.00 USD
-- [Handbag with Crossbody Carry](https://myclaspandbloom.com/products/tk-1738845365646296950): Handbag with Crossbody Carry. Crossbody carry Hand carry Use the bag as a color accent with a neutral outfit, or match it to your shoes or belt. Check the product photos for the shape and color, and compare the listed measurements with what you plan to carry.
-  Updated: 2026-12-02T20:31:26Z
+- [Women's Handbag with Crossbody Carry – JP0003017A | Myclaspandbloom](https://myclaspandbloom.com/products/tk-1738845365646296950): Shop Women's Handbag with Crossbody Carry, style JP0003017A, at Myclaspandbloom. Review photos and product details. U.S. shipping is $11.99 per order.
+  Updated: 2026-12-14T20:03:23Z
   Vendor: myclaspandbloom
   Product Type: 
   Availability: Available
@@ -2030,8 +2030,8 @@
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/1000/9680/3000/files/35b3b524774d454194441b61aab00c03_tplv-aphluv4xwc-origin-jpeg.jpg?v=1796199155
     Price: $3.00 USD
-- [Handbag with Crossbody Carry](https://myclaspandbloom.com/products/tk-1738845313700497270): Handbag with Crossbody Carry. Crossbody carry Hand carry Use the bag as a color accent with a neutral outfit, or match it to your shoes or belt. Check the product photos for the shape and color, and compare the listed measurements with what you plan to carry.
-  Updated: 2026-12-02T20:31:26Z
+- [Women's Handbag with Crossbody Carry – JP0003022A | Myclaspandbloom](https://myclaspandbloom.com/products/tk-1738845313700497270): Shop Women's Handbag with Crossbody Carry, style JP0003022A, at Myclaspandbloom. Review photos and product details. U.S. shipping is $11.99 per order.
+  Updated: 2026-12-14T20:03:27Z
   Vendor: myclaspandbloom
   Product Type: 
   Availability: Available
@@ -2052,15 +2052,15 @@
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/1000/9680/3000/files/3be41feeeedb450d917c0d62ae15ecd7_tplv-aphluv4xwc-origin-jpeg.jpg?v=1796199156
     Price: $3.00 USD
-- [Handbag](https://myclaspandbloom.com/products/tk-1738845280809158518): Handbag.Hand carryUse the bag as a color accent with a neutral outfit, or match it to your shoes or belt. Check the product photos for the shape and color, and compare the listed measurements with what you plan to carry.
-  Updated: 2026-12-02T20:36:52Z
+- [Women's Handbag – Hand Carry – Pink – JP0003026A | Myclaspandbloom](https://myclaspandbloom.com/products/tk-1738845280809158518): Shop Women's Handbag – Hand Carry – Pink, style JP0003026A, at Myclaspandbloom. Review photos and product details. U.S. shipping is $11.99 per order.
+  Updated: 2026-12-14T20:03:24Z
   Vendor: myclaspandbloom
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1000/9680/3000/files/556b24e3c23c47d2b17b8b30234c0f57_tplv-aphluv4xwc-origin-jpeg.jpg?v=1796199156
   Price: $3.00 USD
-- [Handbag with Crossbody Carry](https://myclaspandbloom.com/products/tk-1738847398626690934): Handbag with Crossbody Carry. Crossbody carry Hand carry Use the bag as a color accent with a neutral outfit, or match it to your shoes or belt. Check the product photos for the shape and color, and compare the listed measurements with what you plan to carry.
-  Updated: 2026-12-02T20:32:20Z
+- [Women's Handbag with Crossbody Carry – JP0003196A | Myclaspandbloom](https://myclaspandbloom.com/products/tk-1738847398626690934): Shop Women's Handbag with Crossbody Carry, style JP0003196A, at Myclaspandbloom. Review photos and product details. U.S. shipping is $11.99 per order.
+  Updated: 2026-12-14T20:03:31Z
   Vendor: myclaspandbloom
   Product Type: 
   Availability: Available
@@ -2073,8 +2073,8 @@
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/1000/9680/3000/files/87e1621a545a40439f2fcce1c0edc717_tplv-aphluv4xwc-origin-jpeg.jpg?v=1796199159
     Price: $3.00 USD
-- [Handbag](https://myclaspandbloom.com/products/tk-1738847438659946358): Handbag.Hand carryUse the bag as a color accent with a neutral outfit, or match it to your shoes or belt. Check the product photos for the shape and color, and compare the listed measurements with what you plan to carry.
-  Updated: 2026-12-02T20:31:25Z
+- [Women's Handbag – Hand Carry – Gold & – JP0003198A | Myclaspandbloom](https://myclaspandbloom.com/products/tk-1738847438659946358): Shop Women's Handbag – Hand Carry – Gold &, style JP0003198A, at Myclaspandbloom. Review photos and product details. U.S. shipping is $11.99 per order.
+  Updated: 2026-12-14T20:03:29Z
   Vendor: myclaspandbloom
   Product Type: 
   Availability: Available
@@ -2087,8 +2087,8 @@
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/1000/9680/3000/files/2ee58b18c8404687b9cdf39ba7a06d99_tplv-aphluv4xwc-origin-jpeg.jpg?v=1796199159
     Price: $3.00 USD
-- [Handbag](https://myclaspandbloom.com/products/tk-1738845317916624758): Handbag.Hand carryUse the bag as a color accent with a neutral outfit, or match it to your shoes or belt. Check the product photos for the shape and color, and compare the listed measurements with what you plan to carry.
-  Updated: 2026-12-02T20:35:22Z
+- [Women's Handbag – Hand Carry – Silver – JP0003027A | Myclaspandbloom](https://myclaspandbloom.com/products/tk-1738845317916624758): Shop Women's Handbag – Hand Carry – Silver, style JP0003027A, at Myclaspandbloom. Review photos and product details. U.S. shipping is $11.99 per order.
+  Updated: 2026-12-14T20:03:28Z
   Vendor: myclaspandbloom
   Product Type: 
   Availability: Available
@@ -2113,8 +2113,8 @@
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/1000/9680/3000/files/e7fd7f136e9f48eca692840ac112a154_tplv-aphluv4xwc-origin-jpeg.jpg?v=1796199160
     Price: $3.00 USD
-- [Chain-Strap Handbag with Crossbody Carry](https://myclaspandbloom.com/products/tk-1738845371356383094): Chain-Strap Handbag with Crossbody Carry. Chain strap Crossbody carry Shoulder carry Hand carry Use the bag as a color accent with a neutral outfit, or match it to your shoes or belt. Check the product photos for the shape and color, and compare the listed measurements with what you plan to carry.
-  Updated: 2026-12-03T03:21:24Z
+- [Women's Chain-Strap Handbag with – JP0003032A | Myclaspandbloom](https://myclaspandbloom.com/products/tk-1738845371356383094): Shop Women's Chain-Strap Handbag with, style JP0003032A, at Myclaspandbloom. Review photos and product details. U.S. shipping is $11.99 per order.
+  Updated: 2026-12-14T20:03:30Z
   Vendor: myclaspandbloom
   Product Type: 
   Availability: Available
@@ -2143,8 +2143,8 @@
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/1000/9680/3000/files/e83cc4093747417e8a5b7952bcd49059_tplv-aphluv4xwc-origin-jpeg.jpg?v=1796199161
     Price: $3.00 USD
-- [Handbag with Crossbody Carry](https://myclaspandbloom.com/products/tk-1738845392934700918): Handbag with Crossbody Carry. Crossbody carry Hand carry Sequin detailing Use the bag as a color accent with a neutral outfit, or match it to your shoes or belt. Check the product photos for the shape and color, and compare the listed measurements with what you plan to carry.
-  Updated: 2026-12-02T20:33:13Z
+- [Women's Handbag with Crossbody Carry – JP0003038A | Myclaspandbloom](https://myclaspandbloom.com/products/tk-1738845392934700918): Shop Women's Handbag with Crossbody Carry, style JP0003038A, at Myclaspandbloom. Review photos and product details. U.S. shipping is $11.99 per order.
+  Updated: 2026-12-14T20:03:31Z
   Vendor: myclaspandbloom
   Product Type: 
   Availability: Available
@@ -2169,8 +2169,8 @@
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/1000/9680/3000/files/06391ceec5aa40ffa36218cb03da4780_tplv-aphluv4xwc-origin-jpeg.jpg?v=1796199162
     Price: $3.00 USD
-- [Handbag with Crossbody Carry](https://myclaspandbloom.com/products/tk-1738845498604685174): Handbag with Crossbody Carry. Crossbody carry Shoulder carry Hand carry Use the bag as a color accent with a neutral outfit, or match it to your shoes or belt. Check the product photos for the shape and color, and compare the listed measurements with what you plan to carry.
-  Updated: 2026-12-02T20:38:39Z
+- [Women's Handbag with Crossbody Carry – JP0003043A | Myclaspandbloom](https://myclaspandbloom.com/products/tk-1738845498604685174): Shop Women's Handbag with Crossbody Carry, style JP0003043A, at Myclaspandbloom. Review photos and product details. U.S. shipping is $11.99 per order.
+  Updated: 2026-12-14T20:03:30Z
   Vendor: myclaspandbloom
   Product Type: 
   Availability: Available
@@ -2191,8 +2191,8 @@
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/1000/9680/3000/files/669fa4ad8d054515a4f5165cb79a7f84_tplv-aphluv4xwc-origin-jpeg.jpg?v=1796199163
     Price: $3.00 USD
-- [Handbag with Crossbody Carry](https://myclaspandbloom.com/products/tk-1738845416930248566): Handbag with Crossbody Carry. Crossbody carry Hand carry Use the bag as a color accent with a neutral outfit, or match it to your shoes or belt. Check the product photos for the shape and color, and compare the listed measurements with what you plan to carry.
-  Updated: 2026-12-02T20:38:25Z
+- [Women's Handbag with Crossbody Carry – JP0003047A | Myclaspandbloom](https://myclaspandbloom.com/products/tk-1738845416930248566): Shop Women's Handbag with Crossbody Carry, style JP0003047A, at Myclaspandbloom. Review photos and product details. U.S. shipping is $11.99 per order.
+  Updated: 2026-12-14T20:03:30Z
   Vendor: myclaspandbloom
   Product Type: 
   Availability: Available
@@ -2209,8 +2209,8 @@
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/1000/9680/3000/files/93e1697adf35407dbb10c4e7a19c97e1_tplv-aphluv4xwc-origin-jpeg.jpg?v=1796199163
     Price: $3.00 USD
-- [Chain-Strap Handbag with Crossbody Carry](https://myclaspandbloom.com/products/tk-1738872155546093430): Chain-Strap Handbag with Crossbody Carry. Chain strap Crossbody carry Shoulder carry Hand carry Use the bag as a color accent with a neutral outfit, or match it to your shoes or belt. Check the product photos for the shape and color, and compare the listed measurements with what you plan to carry.
-  Updated: 2026-12-02T20:34:51Z
+- [Women's Chain-Strap Handbag with – JP0004243A | Myclaspandbloom](https://myclaspandbloom.com/products/tk-1738872155546093430): Shop Women's Chain-Strap Handbag with, style JP0004243A, at Myclaspandbloom. Review photos and product details. U.S. shipping is $11.99 per order.
+  Updated: 2026-12-14T20:03:32Z
   Vendor: myclaspandbloom
   Product Type: 
   Availability: Available
@@ -2231,8 +2231,8 @@
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/1000/9680/3000/files/0abbc6a9739d45f89a2eea82026c0d9e_tplv-aphluv4xwc-origin-jpeg.jpg?v=1796199164
     Price: $3.00 USD
-- [Handbag](https://myclaspandbloom.com/products/tk-1738845474371897206): Handbag.Hand carryUse the bag as a color accent with a neutral outfit, or match it to your shoes or belt. Check the product photos for the shape and color, and compare the listed measurements with what you plan to carry.
-  Updated: 2026-12-02T20:31:28Z
+- [Women's Handbag – Hand Carry – Nude – JP0003050A | Myclaspandbloom](https://myclaspandbloom.com/products/tk-1738845474371897206): Shop Women's Handbag – Hand Carry – Nude, style JP0003050A, at Myclaspandbloom. Review photos and product details. U.S. shipping is $11.99 per order.
+  Updated: 2026-12-14T20:03:31Z
   Vendor: myclaspandbloom
   Product Type: 
   Availability: Available
@@ -2253,8 +2253,8 @@
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/1000/9680/3000/files/0c9efad7304b4dee84f1052efbb40267_tplv-aphluv4xwc-origin-jpeg.jpg?v=1796199164
     Price: $3.00 USD
-- [Handbag](https://myclaspandbloom.com/products/tk-1738860249403787126): Handbag. Shoulder carry Hand carry Use the bag as a color accent with a neutral outfit, or match it to your shoes or belt. Check the product photos for the shape and color, and compare the listed measurements with what you plan to carry.
-  Updated: 2026-12-02T20:35:39Z
+- [Women's Handbag – Shoulder & Hand – JP0004193A | Myclaspandbloom](https://myclaspandbloom.com/products/tk-1738860249403787126): Shop Women's Handbag – Shoulder & Hand, style JP0004193A, at Myclaspandbloom. Review photos and product details. U.S. shipping is $11.99 per order.
+  Updated: 2026-12-14T20:04:01Z
   Vendor: myclaspandbloom
   Product Type: 
   Availability: Available
@@ -2275,8 +2275,8 @@
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/1000/9680/3000/files/b42e214bdd374efe9045835cf1bcde01_tplv-aphluv4xwc-origin-jpeg.jpg?v=1796199165
     Price: $3.00 USD
-- [Chain-Strap Handbag](https://myclaspandbloom.com/products/tk-1738860233103214454): Chain-Strap Handbag. Chain strap Shoulder carry Hand carry Use the bag as a color accent with a neutral outfit, or match it to your shoes or belt. Check the product photos for the shape and color, and compare the listed measurements with what you plan to carry.
-  Updated: 2026-12-02T20:33:17Z
+- [Women's Chain-Strap Handbag – Shoulder – JP0004197A | Myclaspandbloom](https://myclaspandbloom.com/products/tk-1738860233103214454): Shop Women's Chain-Strap Handbag, style JP0004197A, at Myclaspandbloom. Explore photos, listed dimensions, product details and available options. U.S. shipping is $11.99 per order.
+  Updated: 2026-12-14T20:04:00Z
   Vendor: myclaspandbloom
   Product Type: 
   Availability: Available
@@ -2301,8 +2301,8 @@
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/1000/9680/3000/files/61a7b7f8abce485a86a323f4e0529872_tplv-aphluv4xwc-origin-jpeg.jpg?v=1796199166
     Price: $3.00 USD
-- [Handbag](https://myclaspandbloom.com/products/tk-1738853625346492278): Handbag.Hand carryUse the bag as a color accent with a neutral outfit, or match it to your shoes or belt. Check the product photos for the shape and color, and compare the listed measurements with what you plan to carry.
-  Updated: 2026-12-02T20:36:59Z
+- [Women's Handbag – Hand Carry – JP0003823A | Myclaspandbloom](https://myclaspandbloom.com/products/tk-1738853625346492278): Shop Women's Handbag – Hand Carry, style JP0003823A, at Myclaspandbloom. Explore photos, listed dimensions, product details and available options. U.S. shipping is $11.99 per order.
+  Updated: 2026-12-14T20:03:32Z
   Vendor: myclaspandbloom
   Product Type: 
   Availability: Available
@@ -2331,8 +2331,8 @@
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/1000/9680/3000/files/24d30cc9b68e45d99443db9e2af045cb_tplv-aphluv4xwc-origin-jpeg.jpg?v=1796199167
     Price: $3.00 USD
-- [Chain-Strap Handbag](https://myclaspandbloom.com/products/tk-1738853626543507318): Chain-Strap Handbag. Chain strap Hand carry Use the bag as a color accent with a neutral outfit, or match it to your shoes or belt. Check the product photos for the shape and color, and compare the listed measurements with what you plan to carry.
-  Updated: 2026-12-02T20:33:26Z
+- [Women's Chain-Strap Handbag – Hand – JP0003829A | Myclaspandbloom](https://myclaspandbloom.com/products/tk-1738853626543507318): Shop Women's Chain-Strap Handbag – Hand, style JP0003829A, at Myclaspandbloom. Review photos and product details. U.S. shipping is $11.99 per order.
+  Updated: 2026-12-14T20:03:31Z
   Vendor: myclaspandbloom
   Product Type: 
   Availability: Available
@@ -2353,8 +2353,8 @@
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/1000/9680/3000/files/65eaa2a034d049909a14aff0094a5e89_tplv-aphluv4xwc-origin-jpeg.jpg?v=1796199167
     Price: $3.00 USD
-- [Handbag](https://myclaspandbloom.com/products/tk-1738853627744716662): Handbag. Shoulder carry Hand carry Use the bag as a color accent with a neutral outfit, or match it to your shoes or belt. Check the product photos for the shape and color, and compare the listed measurements with what you plan to carry.
-  Updated: 2026-12-02T20:35:22Z
+- [Women's Handbag – Shoulder & Hand – JP0003833A | Myclaspandbloom](https://myclaspandbloom.com/products/tk-1738853627744716662): Shop Women's Handbag – Shoulder & Hand, style JP0003833A, at Myclaspandbloom. Review photos and product details. U.S. shipping is $11.99 per order.
+  Updated: 2026-12-14T20:03:32Z
   Vendor: myclaspandbloom
   Product Type: 
   Availability: Available
@@ -2391,8 +2391,8 @@
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/1000/9680/3000/files/0437d8465bb947b9a8100c6de7866617_tplv-aphluv4xwc-origin-jpeg.jpg?v=1796199169
     Price: $3.00 USD
-- [Handbag](https://myclaspandbloom.com/products/tk-1738853661536651126): Handbag. Shoulder carry Hand carry Use the bag as a color accent with a neutral outfit, or match it to your shoes or belt. Check the product photos for the shape and color, and compare the listed measurements with what you plan to carry.
-  Updated: 2026-12-02T20:35:26Z
+- [Women's Handbag – Shoulder & Hand – JP0003841A | Myclaspandbloom](https://myclaspandbloom.com/products/tk-1738853661536651126): Shop Women's Handbag – Shoulder & Hand, style JP0003841A, at Myclaspandbloom. Review photos and product details. U.S. shipping is $11.99 per order.
+  Updated: 2026-12-14T20:03:31Z
   Vendor: myclaspandbloom
   Product Type: 
   Availability: Available
@@ -2409,8 +2409,8 @@
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/1000/9680/3000/files/32f3febd25834282a72b59fcfe74b39c_tplv-aphluv4xwc-origin-jpeg.jpg?v=1796199169
     Price: $3.00 USD
-- [Handbag](https://myclaspandbloom.com/products/tk-1738845442469234550): Handbag.Hand carryUse the bag as a color accent with a neutral outfit, or match it to your shoes or belt. Check the product photos for the shape and color, and compare the listed measurements with what you plan to carry.
-  Updated: 2026-12-02T20:35:13Z
+- [Women's Handbag – Hand Carry – Silver – JP0003054A | Myclaspandbloom](https://myclaspandbloom.com/products/tk-1738845442469234550): Shop Women's Handbag – Hand Carry – Silver, style JP0003054A, at Myclaspandbloom. Review photos and product details. U.S. shipping is $11.99 per order.
+  Updated: 2026-12-14T20:03:33Z
   Vendor: myclaspandbloom
   Product Type: 
   Availability: Available
@@ -2431,8 +2431,8 @@
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/1000/9680/3000/files/fad53d9424d2412791bc9ec2f5843254_tplv-aphluv4xwc-origin-jpeg.jpg?v=1796199170
     Price: $3.00 USD
-- [Chain-Strap Handbag](https://myclaspandbloom.com/products/tk-1738853608375027574): Chain-Strap Handbag. Chain strap Hand carry Use the bag as a color accent with a neutral outfit, or match it to your shoes or belt. Check the product photos for the shape and color, and compare the listed measurements with what you plan to carry.
-  Updated: 2026-12-02T20:37:06Z
+- [Women's Chain-Strap Handbag – Hand – JP0003844A | Myclaspandbloom](https://myclaspandbloom.com/products/tk-1738853608375027574): Shop Women's Chain-Strap Handbag – Hand, style JP0003844A, at Myclaspandbloom. Review photos and product details. U.S. shipping is $11.99 per order.
+  Updated: 2026-12-14T20:03:33Z
   Vendor: myclaspandbloom
   Product Type: 
   Availability: Available
@@ -2453,8 +2453,8 @@
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/1000/9680/3000/files/1a4f5d55611f4e2ea36bfd7df7119a0c_tplv-aphluv4xwc-origin-jpeg.jpg?v=1796199170
     Price: $3.00 USD
-- [Handbag](https://myclaspandbloom.com/products/tk-1738845399715972982): Handbag.Hand carryUse the bag as a color accent with a neutral outfit, or match it to your shoes or belt. Check the product photos for the shape and color, and compare the listed measurements with what you plan to carry.
-  Updated: 2026-12-02T20:31:44Z
+- [Women's Handbag – Hand Carry – Gold & – JP0003058A | Myclaspandbloom](https://myclaspandbloom.com/products/tk-1738845399715972982): Shop Women's Handbag – Hand Carry – Gold &, style JP0003058A, at Myclaspandbloom. Review photos and product details. U.S. shipping is $11.99 per order.
+  Updated: 2026-12-14T20:03:33Z
   Vendor: myclaspandbloom
   Product Type: 
   Availability: Available
@@ -2467,8 +2467,8 @@
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/1000/9680/3000/files/eb3e02884a2744dfb0847c9ffbdfa91c_tplv-aphluv4xwc-origin-jpeg.jpg?v=1796199171
     Price: $3.00 USD
-- [Handbag](https://myclaspandbloom.com/products/tk-1738845544380467062): Handbag.Use the bag as a color accent with a neutral outfit, or match it to your shoes or belt. Check the product photos for the shape and color, and compare the listed measurements with what you plan to carry.
-  Updated: 2026-12-02T20:38:35Z
+- [Women's Handbag – Gold & Silver + 1 – JP0003060A | Myclaspandbloom](https://myclaspandbloom.com/products/tk-1738845544380467062): Shop Women's Handbag – Gold & Silver + 1, style JP0003060A, at Myclaspandbloom. Review photos and product details. U.S. shipping is $11.99 per order.
+  Updated: 2026-12-14T20:03:34Z
   Vendor: myclaspandbloom
   Product Type: 
   Availability: Available
@@ -2485,8 +2485,8 @@
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/1000/9680/3000/files/1fc0dbaf83ec4684af5b0bfee359dcdc_tplv-aphluv4xwc-origin-jpeg.jpg?v=1796199172
     Price: $3.00 USD
-- [Handbag with Crossbody Carry](https://myclaspandbloom.com/products/tk-1738860279047096182): Handbag with Crossbody Carry. Crossbody carry Hand carry Use the bag as a color accent with a neutral outfit, or match it to your shoes or belt. Check the product photos for the shape and color, and compare the listed measurements with what you plan to carry.
-  Updated: 2026-12-02T20:35:13Z
+- [Women's Handbag with Crossbody Carry – JP0004202A | Myclaspandbloom](https://myclaspandbloom.com/products/tk-1738860279047096182): Shop Women's Handbag with Crossbody Carry, style JP0004202A, at Myclaspandbloom. Review photos and product details. U.S. shipping is $11.99 per order.
+  Updated: 2026-12-14T20:03:34Z
   Vendor: myclaspandbloom
   Product Type: 
   Availability: Available
@@ -2507,8 +2507,8 @@
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/1000/9680/3000/files/63e70025d5654c80b7d2e628b77808d8_tplv-aphluv4xwc-origin-jpeg.jpg?v=1796199173
     Price: $3.00 USD
-- [Handbag](https://myclaspandbloom.com/products/tk-1738860253818095478): Handbag.Hand carryUse the bag as a color accent with a neutral outfit, or match it to your shoes or belt. Check the product photos for the shape and color, and compare the listed measurements with what you plan to carry.
-  Updated: 2026-12-02T20:31:36Z
+- [Women's Handbag – Hand Carry – JP0004206A | Myclaspandbloom](https://myclaspandbloom.com/products/tk-1738860253818095478): Shop Women's Handbag – Hand Carry, style JP0004206A, at Myclaspandbloom. Explore photos, listed dimensions, product details and available options. U.S. shipping is $11.99 per order.
+  Updated: 2026-12-14T20:03:34Z
   Vendor: myclaspandbloom
   Product Type: 
   Availability: Available
@@ -2521,8 +2521,8 @@
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/1000/9680/3000/files/21a3c5875ae345299bc4c2a668fc09e0_tplv-aphluv4xwc-origin-jpeg.jpg?v=1796199173
     Price: $3.00 USD
-- [Handbag](https://myclaspandbloom.com/products/tk-1738845503855036278): Handbag.Hand carryUse the bag as a color accent with a neutral outfit, or match it to your shoes or belt. Check the product photos for the shape and color, and compare the listed measurements with what you plan to carry.
-  Updated: 2026-12-02T20:35:08Z
+- [Women's Handbag – Hand Carry – Red & – JP0003063A | Myclaspandbloom](https://myclaspandbloom.com/products/tk-1738845503855036278): Shop Women's Handbag – Hand Carry – Red &, style JP0003063A, at Myclaspandbloom. Review photos and product details. U.S. shipping is $11.99 per order.
+  Updated: 2026-12-14T20:03:35Z
   Vendor: myclaspandbloom
   Product Type: 
   Availability: Available
@@ -2539,8 +2539,8 @@
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/1000/9680/3000/files/c57a47f8b3054cd9a02a6864a53edfca_tplv-aphluv4xwc-origin-jpeg.jpg?v=1796199174
     Price: $3.00 USD
-- [Handbag](https://myclaspandbloom.com/products/tk-1738845545526560630): Handbag.Hand carryUse the bag as a color accent with a neutral outfit, or match it to your shoes or belt. Check the product photos for the shape and color, and compare the listed measurements with what you plan to carry.
-  Updated: 2026-12-02T20:35:04Z
+- [Women's Handbag – Hand Carry – Gold & – JP0003066A | Myclaspandbloom](https://myclaspandbloom.com/products/tk-1738845545526560630): Shop Women's Handbag – Hand Carry – Gold &, style JP0003066A, at Myclaspandbloom. Review photos and product details. U.S. shipping is $11.99 per order.
+  Updated: 2026-12-14T20:03:38Z
   Vendor: myclaspandbloom
   Product Type: 
   Availability: Available
@@ -2569,8 +2569,8 @@
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/1000/9680/3000/files/ebcead7cc9a04cc3bc082d4573ab37d3_tplv-aphluv4xwc-origin-jpeg.jpg?v=1796199174
     Price: $3.00 USD
-- [Handbag](https://myclaspandbloom.com/products/tk-1738845525703493494): Handbag.Hand carryUse the bag as a color accent with a neutral outfit, or match it to your shoes or belt. Check the product photos for the shape and color, and compare the listed measurements with what you plan to carry.
-  Updated: 2026-12-02T20:35:45Z
+- [Women's Handbag – Hand Carry – Black & – JP0003072A | Myclaspandbloom](https://myclaspandbloom.com/products/tk-1738845525703493494): Shop Women's Handbag – Hand Carry – Black, style JP0003072A, at Myclaspandbloom. Review photos and product details. U.S. shipping is $11.99 per order.
+  Updated: 2026-12-14T20:03:34Z
   Vendor: myclaspandbloom
   Product Type: 
   Availability: Available
@@ -2587,8 +2587,8 @@
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/1000/9680/3000/files/10eafec4ffe04119a448eafb63051e3a_tplv-aphluv4xwc-origin-jpeg.jpg?v=1796199175
     Price: $3.00 USD
-- [Chain-Strap Handbag with Crossbody Carry](https://myclaspandbloom.com/products/tk-1738845448539441014): Chain-Strap Handbag with Crossbody Carry. Chain strap Crossbody carry Hand carry Use the bag as a color accent with a neutral outfit, or match it to your shoes or belt. Check the product photos for the shape and color, and compare the listed measurements with what you plan to carry.
-  Updated: 2026-12-03T03:21:24Z
+- [Women's Chain-Strap Handbag with – JP0003075A | Myclaspandbloom](https://myclaspandbloom.com/products/tk-1738845448539441014): Shop Women's Chain-Strap Handbag with, style JP0003075A, at Myclaspandbloom. Review photos and product details. U.S. shipping is $11.99 per order.
+  Updated: 2026-12-14T20:03:38Z
   Vendor: myclaspandbloom
   Product Type: 
   Availability: Available
@@ -2605,8 +2605,8 @@
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/1000/9680/3000/files/e23c735b809e4b488683484312be220e_tplv-aphluv4xwc-origin-jpeg.jpg?v=1796199176
     Price: $3.00 USD
-- [Chain-Strap Handbag](https://myclaspandbloom.com/products/tk-1738860237490980726): Chain-Strap Handbag. Chain strap Shoulder carry Hand carry Use the bag as a color accent with a neutral outfit, or match it to your shoes or belt. Check the product photos for the shape and color, and compare the listed measurements with what you plan to carry.
-  Updated: 2026-12-02T20:33:43Z
+- [Women's Chain-Strap Handbag – Shoulder – JP0004208A | Myclaspandbloom](https://myclaspandbloom.com/products/tk-1738860237490980726): Shop Women's Chain-Strap Handbag, style JP0004208A, at Myclaspandbloom. Explore photos, listed dimensions, product details and available options. U.S. shipping is $11.99 per order.
+  Updated: 2026-12-14T20:03:35Z
   Vendor: myclaspandbloom
   Product Type: 
   Availability: Available
@@ -2627,8 +2627,8 @@
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/1000/9680/3000/files/34edff2957d540faa7e88122d4203b96_tplv-aphluv4xwc-origin-jpeg.jpg?v=1796199177
     Price: $3.00 USD
-- [Chain-Strap Handbag](https://myclaspandbloom.com/products/tk-1738845527896328054): Chain-Strap Handbag. Chain strap Hand carry Use the bag as a color accent with a neutral outfit, or match it to your shoes or belt. Check the product photos for the shape and color, and compare the listed measurements with what you plan to carry.
-  Updated: 2026-12-02T20:37:21Z
+- [Women's Chain-Strap Handbag – Hand – JP0003078A | Myclaspandbloom](https://myclaspandbloom.com/products/tk-1738845527896328054): Shop Women's Chain-Strap Handbag – Hand, style JP0003078A, at Myclaspandbloom. Review photos and product details. U.S. shipping is $11.99 per order.
+  Updated: 2026-12-14T20:03:36Z
   Vendor: myclaspandbloom
   Product Type: 
   Availability: Available
@@ -2645,8 +2645,8 @@
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/1000/9680/3000/files/a1faa572f57743a3bbda28b9c1928669_tplv-aphluv4xwc-origin-jpeg.jpg?v=1796199178
     Price: $3.00 USD
-- [Handbag](https://myclaspandbloom.com/products/tk-1738872137358804854): Handbag. Shoulder carry Hand carry Use the bag as a color accent with a neutral outfit, or match it to your shoes or belt. Check the product photos for the shape and color, and compare the listed measurements with what you plan to carry.
-  Updated: 2026-12-02T20:36:01Z
+- [Women's Handbag – Shoulder & Hand – JP0004247A | Myclaspandbloom](https://myclaspandbloom.com/products/tk-1738872137358804854): Shop Women's Handbag – Shoulder & Hand, style JP0004247A, at Myclaspandbloom. Review photos and product details. U.S. shipping is $11.99 per order.
+  Updated: 2026-12-14T20:03:37Z
   Vendor: myclaspandbloom
   Product Type: 
   Availability: Available
@@ -2667,8 +2667,8 @@
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/1000/9680/3000/files/190c2827264743dcbff6dbc45d639716_tplv-aphluv4xwc-origin-jpeg.jpg?v=1796199178
     Price: $3.00 USD
-- [Handbag](https://myclaspandbloom.com/products/tk-1738872219843987318): Handbag.Shoulder carryUse the bag as a color accent with a neutral outfit, or match it to your shoes or belt. Check the product photos for the shape and color, and compare the listed measurements with what you plan to carry.
-  Updated: 2026-12-02T20:35:59Z
+- [Women's Handbag – Shoulder Carry – JP0004251A | Myclaspandbloom](https://myclaspandbloom.com/products/tk-1738872219843987318): Shop Women's Handbag – Shoulder Carry, style JP0004251A, at Myclaspandbloom. Review photos and product details. U.S. shipping is $11.99 per order.
+  Updated: 2026-12-14T20:03:38Z
   Vendor: myclaspandbloom
   Product Type: 
   Availability: Available
@@ -2689,8 +2689,8 @@
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/1000/9680/3000/files/f902d422eff246fcaf0eac74e816f194_tplv-aphluv4xwc-origin-jpeg.jpg?v=1796199179
     Price: $3.00 USD
-- [Handbag](https://myclaspandbloom.com/products/tk-1738845565229303670): Handbag.Hand carryUse the bag as a color accent with a neutral outfit, or match it to your shoes or belt. Check the product photos for the shape and color, and compare the listed measurements with what you plan to carry.
-  Updated: 2026-12-02T20:37:31Z
+- [Women's Handbag – Hand Carry – Black & – JP0003081A | Myclaspandbloom](https://myclaspandbloom.com/products/tk-1738845565229303670): Shop Women's Handbag – Hand Carry – Black, style JP0003081A, at Myclaspandbloom. Review photos and product details. U.S. shipping is $11.99 per order.
+  Updated: 2026-12-14T20:03:38Z
   Vendor: myclaspandbloom
   Product Type: 
   Availability: Available
@@ -2711,8 +2711,8 @@
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/1000/9680/3000/files/ab647f572d104c81b8c969927285015c_tplv-aphluv4xwc-origin-jpeg.jpg?v=1796199180
     Price: $3.00 USD
-- [Chain-Strap Handbag](https://myclaspandbloom.com/products/tk-1738860265678079862): Chain-Strap Handbag. Chain strap Shoulder carry Hand carry Use the bag as a color accent with a neutral outfit, or match it to your shoes or belt. Check the product photos for the shape and color, and compare the listed measurements with what you plan to carry.
-  Updated: 2026-12-02T20:31:55Z
+- [Women's Chain-Strap Handbag – Shoulder – JP0004212A | Myclaspandbloom](https://myclaspandbloom.com/products/tk-1738860265678079862): Shop Women's Chain-Strap Handbag, style JP0004212A, at Myclaspandbloom. Explore photos, listed dimensions, product details and available options. U.S. shipping is $11.99 per order.
+  Updated: 2026-12-14T20:03:37Z
   Vendor: myclaspandbloom
   Product Type: 
   Availability: Available
@@ -2741,8 +2741,8 @@
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/1000/9680/3000/files/76f749d8dfb74bfd8e5e17913e6aec08_tplv-aphluv4xwc-origin-jpeg.jpg?v=1796199181
     Price: $3.00 USD
-- [Handbag](https://myclaspandbloom.com/products/tk-1738845618149754742): Handbag.Hand carryUse the bag as a color accent with a neutral outfit, or match it to your shoes or belt. Check the product photos for the shape and color, and compare the listed measurements with what you plan to carry.
-  Updated: 2026-12-02T20:35:46Z
+- [Women's Handbag – Hand Carry – White & – JP0003085A | Myclaspandbloom](https://myclaspandbloom.com/products/tk-1738845618149754742): Shop Women's Handbag – Hand Carry – White, style JP0003085A, at Myclaspandbloom. Review photos and product details. U.S. shipping is $11.99 per order.
+  Updated: 2026-12-14T20:03:41Z
   Vendor: myclaspandbloom
   Product Type: 
   Availability: Available
@@ -2763,8 +2763,8 @@
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/1000/9680/3000/files/1184b97f56d043e29e61e61e10f06dd7_tplv-aphluv4xwc-origin-jpeg.jpg?v=1796199182
     Price: $3.00 USD
-- [Handbag](https://myclaspandbloom.com/products/tk-1738872139669210998): Handbag.Hand carryUse the bag as a color accent with a neutral outfit, or match it to your shoes or belt. Check the product photos for the shape and color, and compare the listed measurements with what you plan to carry.
-  Updated: 2026-12-02T20:34:04Z
+- [Women's Handbag – Hand Carry – Gold & – JP0004255A | Myclaspandbloom](https://myclaspandbloom.com/products/tk-1738872139669210998): Shop Women's Handbag – Hand Carry – Gold &, style JP0004255A, at Myclaspandbloom. Review photos and product details. U.S. shipping is $11.99 per order.
+  Updated: 2026-12-14T20:03:39Z
   Vendor: myclaspandbloom
   Product Type: 
   Availability: Available
@@ -2785,8 +2785,8 @@
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/1000/9680/3000/files/e0ae6beac207416db98432d58027c5dc_tplv-aphluv4xwc-origin-jpeg.jpg?v=1796199182
     Price: $3.00 USD
-- [Handbag](https://myclaspandbloom.com/products/tk-1738845487489386358): Handbag.Hand carryUse the bag as a color accent with a neutral outfit, or match it to your shoes or belt. Check the product photos for the shape and color, and compare the listed measurements with what you plan to carry.
-  Updated: 2026-12-02T20:35:36Z
+- [Women's Handbag – Hand Carry – Blue & – JP0003089A | Myclaspandbloom](https://myclaspandbloom.com/products/tk-1738845487489386358): Shop Women's Handbag – Hand Carry – Blue &, style JP0003089A, at Myclaspandbloom. Review photos and product details. U.S. shipping is $11.99 per order.
+  Updated: 2026-12-14T20:03:39Z
   Vendor: myclaspandbloom
   Product Type: 
   Availability: Available
@@ -2803,8 +2803,8 @@
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/1000/9680/3000/files/504b8d7be6794165af2c3ca392a36315_tplv-aphluv4xwc-origin-jpeg.jpg?v=1796199183
     Price: $3.00 USD
-- [Handbag](https://myclaspandbloom.com/products/tk-1738860284035368822): Handbag.Hand carryUse the bag as a color accent with a neutral outfit, or match it to your shoes or belt. Check the product photos for the shape and color, and compare the listed measurements with what you plan to carry.
-  Updated: 2026-12-02T20:33:23Z
+- [Women's Handbag – Hand Carry – JP0004218A | Myclaspandbloom](https://myclaspandbloom.com/products/tk-1738860284035368822): Shop Women's Handbag – Hand Carry, style JP0004218A, at Myclaspandbloom. Explore photos, listed dimensions, product details and available options. U.S. shipping is $11.99 per order.
+  Updated: 2026-12-14T20:03:39Z
   Vendor: myclaspandbloom
   Product Type: 
   Availability: Available
@@ -2825,8 +2825,8 @@
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/1000/9680/3000/files/b1c1202e61054cf2bda5e6e135b64ba1_tplv-aphluv4xwc-origin-jpeg.jpg?v=1796199183
     Price: $3.00 USD
-- [Handbag](https://myclaspandbloom.com/products/tk-1738845582401505142): Handbag.Hand carryUse the bag as a color accent with a neutral outfit, or match it to your shoes or belt. Check the product photos for the shape and color, and compare the listed measurements with what you plan to carry.
-  Updated: 2026-12-02T20:35:29Z
+- [Women's Handbag – Hand Carry – Black & – JP0003092A | Myclaspandbloom](https://myclaspandbloom.com/products/tk-1738845582401505142): Shop Women's Handbag – Hand Carry – Black, style JP0003092A, at Myclaspandbloom. Review photos and product details. U.S. shipping is $11.99 per order.
+  Updated: 2026-12-14T20:03:39Z
   Vendor: myclaspandbloom
   Product Type: 
   Availability: Available
@@ -2847,8 +2847,8 @@
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/1000/9680/3000/files/f2af9def309d470db9370f47d27fefe3_tplv-aphluv4xwc-origin-jpeg.jpg?v=1796199185
     Price: $3.00 USD
-- [Straw-Style Handbag](https://myclaspandbloom.com/products/tk-1738845535104567158): Straw-Style Handbag. Hand carry Straw-look finish Use the bag as a color accent with a neutral outfit, or match it to your shoes or belt. Check the product photos for the shape and color, and compare the listed measurements with what you plan to carry.
-  Updated: 2026-12-02T20:33:51Z
+- [Women's Straw-Style Handbag – Hand – JP0003096A | Myclaspandbloom](https://myclaspandbloom.com/products/tk-1738845535104567158): Shop Women's Straw-Style Handbag – Hand, style JP0003096A, at Myclaspandbloom. Review photos and product details. U.S. shipping is $11.99 per order.
+  Updated: 2026-12-14T20:03:39Z
   Vendor: myclaspandbloom
   Product Type: 
   Availability: Available
@@ -2861,8 +2861,8 @@
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/1000/9680/3000/files/39787c4aa10c4e6e9cb2d8a3b690cded_tplv-aphluv4xwc-origin-jpeg.jpg?v=1796199185
     Price: $3.00 USD
-- [Handbag with Crossbody Carry](https://myclaspandbloom.com/products/tk-1738845549365397366): Handbag with Crossbody Carry. Crossbody carry Hand carry Use the bag as a color accent with a neutral outfit, or match it to your shoes or belt. Check the product photos for the shape and color, and compare the listed measurements with what you plan to carry.
-  Updated: 2026-12-03T03:13:55Z
+- [Women's Handbag with Crossbody Carry – JP0003098A | Myclaspandbloom](https://myclaspandbloom.com/products/tk-1738845549365397366): Shop Women's Handbag with Crossbody Carry, style JP0003098A, at Myclaspandbloom. Review photos and product details. U.S. shipping is $11.99 per order.
+  Updated: 2026-12-14T20:03:39Z
   Vendor: myclaspandbloom
   Product Type: 
   Availability: Available
@@ -2883,8 +2883,8 @@
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/1000/9680/3000/files/82c7e7b29f9f4e5281bd7280e666b17e_tplv-aphluv4xwc-origin-jpeg.jpg?v=1796199186
     Price: $3.00 USD
-- [Chain-Strap Handbag with Crossbody Carry](https://myclaspandbloom.com/products/tk-1738845585897129846): Chain-Strap Handbag with Crossbody Carry. Chain strap Crossbody carry Hand carry Use the bag as a color accent with a neutral outfit, or match it to your shoes or belt. Check the product photos for the shape and color, and compare the listed measurements with what you plan to carry.
-  Updated: 2026-12-02T20:37:25Z
+- [Women's Chain-Strap Handbag with – JP0003102A | Myclaspandbloom](https://myclaspandbloom.com/products/tk-1738845585897129846): Shop Women's Chain-Strap Handbag with, style JP0003102A, at Myclaspandbloom. Review photos and product details. U.S. shipping is $11.99 per order.
+  Updated: 2026-12-14T20:03:41Z
   Vendor: myclaspandbloom
   Product Type: 
   Availability: Available
@@ -2905,8 +2905,8 @@
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/1000/9680/3000/files/d1ca0f204af7444d8f439f5145377a3a_tplv-aphluv4xwc-origin-jpeg.jpg?v=1796199187
     Price: $3.00 USD
-- [Handbag](https://myclaspandbloom.com/products/tk-1738845537708967798): Handbag.Hand carryUse the bag as a color accent with a neutral outfit, or match it to your shoes or belt. Check the product photos for the shape and color, and compare the listed measurements with what you plan to carry.
-  Updated: 2026-12-02T20:34:10Z
+- [Women's Handbag – Hand Carry – Black & – JP0003106A | Myclaspandbloom](https://myclaspandbloom.com/products/tk-1738845537708967798): Shop Women's Handbag – Hand Carry – Black, style JP0003106A, at Myclaspandbloom. Review photos and product details. U.S. shipping is $11.99 per order.
+  Updated: 2026-12-14T20:03:40Z
   Vendor: myclaspandbloom
   Product Type: 
   Availability: Available
@@ -2919,8 +2919,8 @@
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/1000/9680/3000/files/8b14a04ee45f4bdea25a38b92ac4c4b9_tplv-aphluv4xwc-origin-jpeg.jpg?v=1796199188
     Price: $3.00 USD
-- [Chain-Strap Handbag with Crossbody Carry](https://myclaspandbloom.com/products/tk-1738845586661738358): Chain-Strap Handbag with Crossbody Carry. Chain strap Crossbody carry Hand carry Use the bag as a color accent with a neutral outfit, or match it to your shoes or belt. Check the product photos for the shape and color, and compare the listed measurements with what you plan to carry.
-  Updated: 2026-12-02T20:32:27Z
+- [Women's Chain-Strap Handbag with – JP0003200A | Myclaspandbloom](https://myclaspandbloom.com/products/tk-1738845586661738358): Shop Women's Chain-Strap Handbag with, style JP0003200A, at Myclaspandbloom. Review photos and product details. U.S. shipping is $11.99 per order.
+  Updated: 2026-12-14T20:03:41Z
   Vendor: myclaspandbloom
   Product Type: 
   Availability: Available
@@ -2937,8 +2937,8 @@
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/1000/9680/3000/files/2ef215c909bc46c6a36cab18ae73373c_tplv-aphluv4xwc-origin-jpeg.jpg?v=1796199188
     Price: $3.00 USD
-- [Handbag](https://myclaspandbloom.com/products/tk-1738845553961174902): Handbag.Hand carryUse the bag as a color accent with a neutral outfit, or match it to your shoes or belt. Check the product photos for the shape and color, and compare the listed measurements with what you plan to carry.
-  Updated: 2026-12-02T20:36:09Z
+- [Women's Handbag – Hand Carry – JP0003203A | Myclaspandbloom](https://myclaspandbloom.com/products/tk-1738845553961174902): Shop Women's Handbag – Hand Carry, style JP0003203A, at Myclaspandbloom. Explore photos, listed dimensions, product details and available options. U.S. shipping is $11.99 per order.
+  Updated: 2026-12-14T20:03:41Z
   Vendor: myclaspandbloom
   Product Type: 
   Availability: Available
@@ -2967,8 +2967,8 @@
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/1000/9680/3000/files/a181f28c1b354368905e7a0db5f171c9_tplv-aphluv4xwc-origin-jpeg_b4ac725c-d786-4384-ac2b-3cdb27b117e6.jpg?v=1796199187
     Price: $3.00 USD
-- [Chain-Strap Handbag](https://myclaspandbloom.com/products/tk-1738845607211861878): Chain-Strap Handbag. Chain strap Shoulder carry Hand carry Use the bag as a color accent with a neutral outfit, or match it to your shoes or belt. Check the product photos for the shape and color, and compare the listed measurements with what you plan to carry.
-  Updated: 2026-12-02T20:38:49Z
+- [Women's Chain-Strap Handbag – Shoulder – JP0003209A | Myclaspandbloom](https://myclaspandbloom.com/products/tk-1738845607211861878): Shop Women's Chain-Strap Handbag, style JP0003209A, at Myclaspandbloom. Explore photos, listed dimensions, product details and available options. U.S. shipping is $11.99 per order.
+  Updated: 2026-12-14T20:03:42Z
   Vendor: myclaspandbloom
   Product Type: 
   Availability: Available
@@ -2985,8 +2985,8 @@
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/1000/9680/3000/files/1bf4dad23063450b969635b5e23adbf4_tplv-aphluv4xwc-origin-jpeg.jpg?v=1796199189
     Price: $3.00 USD
-- [Handbag](https://myclaspandbloom.com/products/tk-1738860285691463542): Handbag. Shoulder carry Hand carry Sequin detailing Use the bag as a color accent with a neutral outfit, or match it to your shoes or belt. Check the product photos for the shape and color, and compare the listed measurements with what you plan to carry.
-  Updated: 2026-12-02T20:34:02Z
+- [Women's Handbag – Shoulder & Hand – JP0003848A | Myclaspandbloom](https://myclaspandbloom.com/products/tk-1738860285691463542): Shop Women's Handbag – Shoulder & Hand, style JP0003848A, at Myclaspandbloom. Review photos and product details. U.S. shipping is $11.99 per order.
+  Updated: 2026-12-14T20:03:42Z
   Vendor: myclaspandbloom
   Product Type: 
   Availability: Available
@@ -3011,8 +3011,8 @@
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/1000/9680/3000/files/d4acf43ea8204f208a0ea40302269e7b_tplv-aphluv4xwc-origin-jpeg.jpg?v=1796199190
     Price: $3.00 USD
-- [Handbag](https://myclaspandbloom.com/products/tk-1738845607704758134): Handbag. Hand carry Sequin detailing Use the bag as a color accent with a neutral outfit, or match it to your shoes or belt. Check the product photos for the shape and color, and compare the listed measurements with what you plan to carry.
-  Updated: 2026-12-02T20:32:17Z
+- [Women's Handbag – Hand Carry – White & – JP0003212A | Myclaspandbloom](https://myclaspandbloom.com/products/tk-1738845607704758134): Shop Women's Handbag – Hand Carry – White, style JP0003212A, at Myclaspandbloom. Review photos and product details. U.S. shipping is $11.99 per order.
+  Updated: 2026-12-14T20:03:42Z
   Vendor: myclaspandbloom
   Product Type: 
   Availability: Available
@@ -3029,8 +3029,8 @@
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/1000/9680/3000/files/c83bfdd3fcfc40658a8e01c5be2b560e_tplv-aphluv4xwc-origin-jpeg.jpg?v=1796199191
     Price: $3.00 USD
-- [Chain-Strap Straw-Style Handbag with Crossbody Carry](https://myclaspandbloom.com/products/tk-1738847410335745910): Chain-Strap Straw-Style Handbag with Crossbody Carry. Chain strap Crossbody carry Hand carry Straw-look finish Use the bag as a color accent with a neutral outfit, or match it to your shoes or belt. Check the product photos for the shape and color, and compare the listed measurements with what you plan to carry.
-  Updated: 2026-12-03T03:13:56Z
+- [Chain-Strap Straw-Style Handbag with Crossbody Carry | Myclaspandbloom](https://myclaspandbloom.com/products/tk-1738847410335745910): Shop Chain-Strap Straw-Style Handbag with at Myclaspandbloom. Review photos, product details and available options. U.S. shipping is $11.99 per order.
+  Updated: 2026-12-14T20:03:41Z
   Vendor: myclaspandbloom
   Product Type: 
   Availability: Available
@@ -3047,8 +3047,8 @@
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/1000/9680/3000/files/a223e0a01d5d4491a8ea7da44d82d585_tplv-aphluv4xwc-origin-jpeg.jpg?v=1796199192
     Price: $3.00 USD
-- [Chain-Strap Handbag](https://myclaspandbloom.com/products/tk-1738845699717105526): Chain-Strap Handbag. Chain strap Shoulder carry Hand carry Use the bag as a color accent with a neutral outfit, or match it to your shoes or belt. Check the product photos for the shape and color, and compare the listed measurements with what you plan to carry.
-  Updated: 2026-12-02T20:35:43Z
+- [Women's Chain-Strap Handbag – Shoulder – JP0003218A | Myclaspandbloom](https://myclaspandbloom.com/products/tk-1738845699717105526): Shop Women's Chain-Strap Handbag, style JP0003218A, at Myclaspandbloom. Explore photos, listed dimensions, product details and available options. U.S. shipping is $11.99 per order.
+  Updated: 2026-12-14T20:03:44Z
   Vendor: myclaspandbloom
   Product Type: 
   Availability: Available
@@ -3065,8 +3065,8 @@
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/1000/9680/3000/files/fc25cbbba496431ab7cc1b9d178a2bff_tplv-aphluv4xwc-origin-jpeg.jpg?v=1796199192
     Price: $3.00 USD
-- [Chain-Strap Handbag with Crossbody Carry](https://myclaspandbloom.com/products/tk-1738845555581814646): Chain-Strap Handbag with Crossbody Carry. Chain strap Crossbody carry Shoulder carry Hand carry Use the bag as a color accent with a neutral outfit, or match it to your shoes or belt. Check the product photos for the shape and color, and compare the listed measurements with what you plan to carry.
-  Updated: 2026-12-02T20:33:59Z
+- [Women's Chain-Strap Handbag with – JP0003221A | Myclaspandbloom](https://myclaspandbloom.com/products/tk-1738845555581814646): Shop Women's Chain-Strap Handbag with, style JP0003221A, at Myclaspandbloom. Review photos and product details. U.S. shipping is $11.99 per order.
+  Updated: 2026-12-14T20:03:43Z
   Vendor: myclaspandbloom
   Product Type: 
   Availability: Available
@@ -3091,8 +3091,8 @@
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/1000/9680/3000/files/ba81197f176a4c339f390019c1c579b2_tplv-aphluv4xwc-origin-jpeg.jpg?v=1796199193
     Price: $3.00 USD
-- [Handbag](https://myclaspandbloom.com/products/tk-1738845647621490550): Handbag.Hand carryUse the bag as a color accent with a neutral outfit, or match it to your shoes or belt. Check the product photos for the shape and color, and compare the listed measurements with what you plan to carry.
-  Updated: 2026-12-02T20:39:11Z
+- [Women's Handbag – Hand Carry – Silver – JP0003226A | Myclaspandbloom](https://myclaspandbloom.com/products/tk-1738845647621490550): Shop Women's Handbag – Hand Carry – Silver, style JP0003226A, at Myclaspandbloom. Review photos and product details. U.S. shipping is $11.99 per order.
+  Updated: 2026-12-14T20:03:43Z
   Vendor: myclaspandbloom
   Product Type: 
   Availability: Available
@@ -3109,8 +3109,8 @@
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/1000/9680/3000/files/f535ec5857ba4012bc5eb292a2111093_tplv-aphluv4xwc-origin-jpeg.jpg?v=1796199194
     Price: $3.00 USD
-- [Chain-Strap Handbag with Crossbody Carry](https://myclaspandbloom.com/products/tk-1738845612003985270): Chain-Strap Handbag with Crossbody Carry. Chain strap Crossbody carry Hand carry Use the bag as a color accent with a neutral outfit, or match it to your shoes or belt. Check the product photos for the shape and color, and compare the listed measurements with what you plan to carry.
-  Updated: 2026-12-02T20:35:43Z
+- [Women's Chain-Strap Handbag with – JP0003229A | Myclaspandbloom](https://myclaspandbloom.com/products/tk-1738845612003985270): Shop Women's Chain-Strap Handbag with, style JP0003229A, at Myclaspandbloom. Review photos and product details. U.S. shipping is $11.99 per order.
+  Updated: 2026-12-14T20:03:44Z
   Vendor: myclaspandbloom
   Product Type: 
   Availability: Available
@@ -3127,8 +3127,8 @@
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/1000/9680/3000/files/d9aa750fc01f41b59cf5d2f5bd0601c5_tplv-aphluv4xwc-origin-jpeg.jpg?v=1796199195
     Price: $3.00 USD
-- [Handbag](https://myclaspandbloom.com/products/tk-1738845631875417974): Handbag.Hand carryUse the bag as a color accent with a neutral outfit, or match it to your shoes or belt. Check the product photos for the shape and color, and compare the listed measurements with what you plan to carry.
-  Updated: 2026-12-03T03:13:56Z
+- [Women's Handbag – Hand Carry – Pure – JP0003232A | Myclaspandbloom](https://myclaspandbloom.com/products/tk-1738845631875417974): Shop Women's Handbag – Hand Carry – Pure, style JP0003232A, at Myclaspandbloom. Review photos and product details. U.S. shipping is $11.99 per order.
+  Updated: 2026-12-14T20:03:47Z
   Vendor: myclaspandbloom
   Product Type: 
   Availability: Available
@@ -3145,8 +3145,8 @@
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/1000/9680/3000/files/16a871ff8c30442a8bcb5b40a90a6109_tplv-aphluv4xwc-origin-jpeg.jpg?v=1796199196
     Price: $3.00 USD
-- [Handbag with Crossbody Carry](https://myclaspandbloom.com/products/tk-1738845615226324854): Handbag with Crossbody Carry. Crossbody carry Hand carry Use the bag as a color accent with a neutral outfit, or match it to your shoes or belt. Check the product photos for the shape and color, and compare the listed measurements with what you plan to carry.
-  Updated: 2026-12-03T03:13:56Z
+- [Women's Handbag with Crossbody Carry – JP0003235A | Myclaspandbloom](https://myclaspandbloom.com/products/tk-1738845615226324854): Shop Women's Handbag with Crossbody Carry, style JP0003235A, at Myclaspandbloom. Review photos and product details. U.S. shipping is $11.99 per order.
+  Updated: 2026-12-14T20:03:46Z
   Vendor: myclaspandbloom
   Product Type: 
   Availability: Available
@@ -3171,35 +3171,93 @@
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/1000/9680/3000/files/ccdd91a4a3b64c2fae6ba3b52697ba8d_tplv-aphluv4xwc-origin-jpeg.jpg?v=1796199196
     Price: $3.00 USD
-- [Handbag](https://myclaspandbloom.com/products/tk-1738860337690478454): Handbag.Hand carryUse the bag as a color accent with a neutral outfit, or match it to your shoes or belt. Check the product photos for the shape and color, and compare the listed measurements with what you plan to carry.
-  Updated: 2026-12-02T20:39:14Z
+- [Women's Handbag – Hand Carry – Black – JP0003240A | Myclaspandbloom](https://myclaspandbloom.com/products/tk-1738860337690478454): Shop Women's Handbag – Hand Carry – Black, style JP0003240A, at Myclaspandbloom. Review photos and product details. U.S. shipping is $11.99 per order.
+  Updated: 2026-12-14T20:03:48Z
   Vendor: myclaspandbloom
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1000/9680/3000/files/f6222f5883504a07bd2557b960f23617_tplv-aphluv4xwc-origin-jpeg.jpg?v=1796199197
   Price: $3.00 USD
-[List Continued](https://myclaspandbloom.com/a/llms-agent/llms.txt?shop=rfg6j4-ni.myshopify.com&type=PRODUCTS&cursor=eyJsYXN0X2lkIjoxMDc4MDg2NzU1OTYwOCwibGFzdF92YWx1ZSI6IjEwNzgwODY3NTU5NjA4In0%3D)
+- [Women's Handbag – Hand Carry – Green & – JP0003241A | Myclaspandbloom](https://myclaspandbloom.com/products/tk-1738847446975481718): Shop Women's Handbag – Hand Carry – Green, style JP0003241A, at Myclaspandbloom. Review photos and product details. U.S. shipping is $11.99 per order.
+  Updated: 2026-12-14T20:03:48Z
+  Vendor: myclaspandbloom
+  Product Type: 
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/1000/9680/3000/files/629a19f96373495eb77db74311ee2425_tplv-aphluv4xwc-origin-jpeg.jpg?v=1796199198
+  - [Green / 20 x 14 x 6 cm](https://myclaspandbloom.com/products/tk-1738847446975481718?variant=55095843750072)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/1000/9680/3000/files/ce4e39cd512f4f54a59f820378d23c1f_tplv-aphluv4xwc-origin-jpeg.jpg?v=1796199198
+    Price: $3.00 USD
+  - [Silver / 20 x 14 x 6 cm](https://myclaspandbloom.com/products/tk-1738847446975481718?variant=55095843782840)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/1000/9680/3000/files/c001d089a68042bfb796f8682b7382d4_tplv-aphluv4xwc-origin-jpeg.jpg?v=1796199198
+    Price: $3.00 USD
+  - [Gold / 20 x 14 x 6 cm](https://myclaspandbloom.com/products/tk-1738847446975481718?variant=55095843815608)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/1000/9680/3000/files/a0ffa710bda949e4bf07f57da5d0e9d3_tplv-aphluv4xwc-origin-jpeg.jpg?v=1796199198
+    Price: $3.00 USD
+  - [Red / 20 x 14 x 6 cm](https://myclaspandbloom.com/products/tk-1738847446975481718?variant=55095843848376)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/1000/9680/3000/files/476600c29c644af5b6257ba02b381afc_tplv-aphluv4xwc-origin-jpeg.jpg?v=1796199198
+    Price: $3.00 USD
+- [Women's Handbag – Hand Carry – Black & – JP0003245A | Myclaspandbloom](https://myclaspandbloom.com/products/tk-1738845702720423798): Shop Women's Handbag – Hand Carry – Black, style JP0003245A, at Myclaspandbloom. Review photos and product details. U.S. shipping is $11.99 per order.
+  Updated: 2026-12-14T20:04:05Z
+  Vendor: myclaspandbloom
+  Product Type: 
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/1000/9680/3000/files/8cd0fdab1d50457fbd5a02d63d23c6b3_tplv-aphluv4xwc-origin-jpeg.jpg?v=1796199198
+  - [Black / 23 x 20 x 8 cm](https://myclaspandbloom.com/products/tk-1738845702720423798?variant=55095843946680)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/1000/9680/3000/files/5626b0e74fec4b2a95256214685f95dd_tplv-aphluv4xwc-origin-jpeg.jpg?v=1796199198
+    Price: $3.00 USD
+  - [Silver / 23 x 20 x 8 cm](https://myclaspandbloom.com/products/tk-1738845702720423798?variant=55095843979448)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/1000/9680/3000/files/351f20420e424afeac7bcbda66fc9cf2_tplv-aphluv4xwc-origin-jpeg.jpg?v=1796199198
+    Price: $3.00 USD
+  - [Gold / 23 x 20 x 8 cm](https://myclaspandbloom.com/products/tk-1738845702720423798?variant=55095844012216)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/1000/9680/3000/files/8dc4c88dff3d43fc906e85caf7c4552e_tplv-aphluv4xwc-origin-jpeg.jpg?v=1796199199
+    Price: $3.00 USD
+  - [Red / 23 x 20 x 8 cm](https://myclaspandbloom.com/products/tk-1738845702720423798?variant=55095844044984)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/1000/9680/3000/files/fcee9617b12045f5a988225f752b478c_tplv-aphluv4xwc-origin-jpeg.jpg?v=1796199198
+    Price: $3.00 USD
+- [Women's Chain-Strap Handbag – Hand – JP0003249A | Myclaspandbloom](https://myclaspandbloom.com/products/tk-1738845616419211126): Shop Women's Chain-Strap Handbag – Hand, style JP0003249A, at Myclaspandbloom. Review photos and product details. U.S. shipping is $11.99 per order.
+  Updated: 2026-12-14T20:03:50Z
+  Vendor: myclaspandbloom
+  Product Type: 
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/1000/9680/3000/files/92cd5959f58b410fad340943a1cbd2fc_tplv-aphluv4xwc-origin-jpeg.jpg?v=1796199199
+  - [Black / 21.5 x 14 x 8 cm](https://myclaspandbloom.com/products/tk-1738845616419211126?variant=55095844798648)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/1000/9680/3000/files/6e59982dde004945848a2efdf9eb09c8_tplv-aphluv4xwc-origin-jpeg.jpg?v=1796199199
+    Price: $3.00 USD
+  - [Gold / 21.5 x 14 x 8 cm](https://myclaspandbloom.com/products/tk-1738845616419211126?variant=55095844831416)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/1000/9680/3000/files/d829b5f0ed0a4eb1b46d7db2fed46bd2_tplv-aphluv4xwc-origin-jpeg.jpg?v=1796199198
+    Price: $3.00 USD
+[List Continued](https://myclaspandbloom.com/a/llms-agent/llms.txt?shop=rfg6j4-ni.myshopify.com&type=PRODUCTS&cursor=eyJsYXN0X2lkIjoxMDc4MDg2Nzg1NDUyMCwibGFzdF92YWx1ZSI6IjEwNzgwODY3ODU0NTIwIn0%3D)
 
 ## Collections
 
-- [主页](https://myclaspandbloom.com/collections/frontpage)
-  Updated: 2026-12-02T09:12:44Z
+- [Home page](https://myclaspandbloom.com/collections/frontpage)
+  Updated: 2026-12-14T07:59:28Z
   Total Products: 1
 - [Handbags](https://myclaspandbloom.com/collections/handbags)
-  Updated: 2026-12-03T03:17:02Z
+  Updated: 2026-12-14T08:12:22Z
   Total Products: 636
 - [Totes](https://myclaspandbloom.com/collections/totes)
-  Updated: 2026-12-02T09:45:53Z
+  Updated: 2026-12-14T08:12:24Z
   Total Products: 183
 - [Shoulder Bags](https://myclaspandbloom.com/collections/shoulder-bags)
-  Updated: 2026-12-02T09:45:53Z
+  Updated: 2026-12-14T08:12:27Z
   Total Products: 86
 - [Backpacks](https://myclaspandbloom.com/collections/backpacks)
-  Updated: 2026-12-02T09:45:53Z
+  Updated: 2026-12-14T08:10:51Z
   Total Products: 18
 - [Crossbody Bags](https://myclaspandbloom.com/collections/crossbody-bags)
-  Updated: 2026-12-02T09:45:53Z
-  Total Products: 285
+  Updated: 2026-12-14T08:13:04Z
+  Total Products: 319
 
 ## Store Pages
 
@@ -3211,9 +3269,9 @@
 ## Policies
 
 - [Privacy Policy](https://myclaspandbloom.com/policies/privacy-policy)
-  Updated: 2026-12-03T09:01:15Z
+  Updated: 2026-12-14T07:40:04Z
 - [Shipping Policy](https://myclaspandbloom.com/policies/shipping-policy)
-  Updated: 2026-12-03T02:09:26Z
+  Updated: 2026-12-14T07:37:07Z
 - [Refund Policy](https://myclaspandbloom.com/policies/refund-policy)
   Updated: 2026-12-03T02:11:32Z
 - [Terms of Service](https://myclaspandbloom.com/policies/terms-of-service)
