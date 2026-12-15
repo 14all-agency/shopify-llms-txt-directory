@@ -6,7 +6,7 @@
 - Timezone: Europe/Berlin
 - Created At: 2026-10-20T14:13:27Z
 - Contact Email: gregorbiadmed@gmail.com
-- Updated At: 2026-12-07T00:57:02.380Z
+- Updated At: 2026-12-15T01:01:28.007Z
 
 ## Products
 
@@ -62,7 +62,7 @@
 ## Policies
 
 - [Privacy Policy](https://elovibeauty.myshopify.com/policies/privacy-policy)
-  Updated: 2026-10-29T21:20:55Z
+  Updated: 2026-12-09T22:39:13Z
 - [Shipping Policy](https://elovibeauty.myshopify.com/policies/shipping-policy)
   Updated: 2026-10-31T18:12:25Z
 - [Refund Policy](https://elovibeauty.myshopify.com/policies/refund-policy)
