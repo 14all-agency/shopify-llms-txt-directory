@@ -6,7 +6,7 @@
 - Timezone: America/New_York
 - Created At: 2025-07-21T05:22:02Z
 - Contact Email: ascorenutra@gmail.com
-- Updated At: 2026-12-08T00:23:16.383Z
+- Updated At: 2026-12-15T00:29:12.865Z
 
 ## Products
 
@@ -175,6 +175,12 @@
   - [Curcumin Benefits: How It Supports Inflammation Balance](https://allovedaai.com/blogs/alloveda-ai/curcumin-inflammation-benefits): Curcumin Benefits: How It Supports Inflammation Balance
     Updated: 2026-11-30T13:48:43Z
     Author: Manan Mehta
+  - [Anti-Inflammatory Diet: What to Eat and What to Avoid](https://allovedaai.com/blogs/alloveda-ai/anti-inflammatory-diet-guide): Anti-Inflammatory Diet: What to Eat and What to Avoid
+    Updated: 2026-12-10T10:31:11Z
+    Author: Manan Mehta
+  - [Stress and Inflammation: How Cortisol Affects Your Body](https://allovedaai.com/blogs/alloveda-ai/stress-and-inflammation): Stress and Inflammation: How Cortisol Affects Your Body
+    Updated: 2026-12-10T10:40:42Z
+    Author: Manan Mehta
 
 ## Store Pages
 
@@ -214,7 +220,7 @@
 ## Policies
 
 - [Privacy Policy](https://allovedaai.com/policies/privacy-policy)
-  Updated: 2026-10-30T06:10:02Z
+  Updated: 2026-12-09T02:09:35Z
 - [Shipping Policy](https://allovedaai.com/policies/shipping-policy)
   Updated: 2025-11-28T06:08:38Z
 - [Refund Policy](https://allovedaai.com/policies/refund-policy)
