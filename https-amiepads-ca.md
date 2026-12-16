@@ -6,7 +6,7 @@
 - Timezone: America/New_York
 - Created At: 2021-01-06T00:09:01Z
 - Contact Email: christine@amiepads.ca
-- Updated At: 2026-12-08T00:51:23.822Z
+- Updated At: 2026-12-16T00:54:16.041Z
 
 ## Products
 
@@ -18,21 +18,21 @@
   Image: https://cdn.shopify.com/s/files/1/0526/4700/2286/products/IMG_5601.jpg?v=1613177222
   Price: $119.00 CAD
 - [Period Essentials Starter Set | Reusable Pads](https://amiepads.ca/products/period-essentials-starter-set): A curated mix of reusable period pads in a variety of lengths and absorbencies, plus a small wet bag for on the go. No guesswork required. Click to check it out!
-  Updated: 2026-11-12T15:05:47Z
+  Updated: 2026-12-10T23:52:36Z
   Vendor: Amie Reusable Pads
   Product Type: Feminine Sanitary Supplies
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0526/4700/2286/files/Basic_Starter_Set.png?v=1741979684
   Price: $105.00 CAD
 - [Period Essentials Complete Set | Reusable Pads](https://amiepads.ca/products/period-essentials-complete-set): Everything you need to switch to reusable period pads in one set. Ten pads in four absorbencies, plus wet bags, a drying strap, and wing extender.
-  Updated: 2026-11-28T14:13:36Z
+  Updated: 2026-12-10T23:52:51Z
   Vendor: Amie Reusable Pads
   Product Type: Feminine Sanitary Supplies
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0526/4700/2286/files/period_essentials_complete_set.png?v=1777493120
   Price: $239.00 CAD
 - [Interlabial Pad Boosters | Reusable Period & Bladder Leak | Amie Pads](https://amiepads.ca/products/interlabial-pad-boosters): Reusable interlabial pad boosters (set of 5 or 10) for periods or bladder leaks. Worn between the labia to slow and direct flow. Learn how they can help.
-  Updated: 2026-12-02T13:52:57Z
+  Updated: 2026-12-08T03:50:35Z
   Vendor: Amie Reusable Pads
   Product Type: Feminine Sanitary Supplies
   Availability: Available
@@ -44,7 +44,7 @@
     Availability: Available
     Price: $19.00 CAD
 - [The Padscription | Reusable Pad Subscription | Amie Pads](https://amiepads.ca/products/the-padscription-reusable-pad-subscription): Do you looooove surprises and are looking to build your stash of reusable pads?!   Come on over and check out our Padscription for your monthly dose of guilt-free surprise happy mail!!
-  Updated: 2026-11-29T05:06:16Z
+  Updated: 2026-12-15T23:04:22Z
   Vendor: Amie Reusable Pads
   Product Type: Feminine Sanitary Supplies
   Availability: Available
@@ -62,7 +62,7 @@
     Availability: Available
     Price: $15.00 CAD
 - [Small Wet Bag | Reusable Pads on the Go](https://amiepads.ca/products/small-wet-bag): Looking for something quick and easy to toss in your purse or backpack? This little guy has a waterproof inner layer, a zipper closure and will hold 2 pads. You can take along a clean pad and bring home a soiled one. Click over to see lots of other ideas for making your life easier with these wet bags!
-  Updated: 2026-11-29T19:24:47Z
+  Updated: 2026-12-14T18:13:47Z
   Vendor: Amie Reusable Pads
   Product Type: Diaper Wet Bags
   Availability: Available
@@ -96,7 +96,7 @@
     Image: https://cdn.shopify.com/s/files/1/0526/4700/2286/files/8184_-_Wild_Mushrooms.jpg?v=1784565977
     Price: $9.50 CAD
 - [Medium Wet Bag | Reusable Pad Storage](https://amiepads.ca/products/medium-wet-bag): Looking for something to hold your cloth pads when you are away for the day or overnight?  This bag is perfect for holding 4-6 pads and both a wet and dry pocket,  which will fit easily into your backpack making reusables on the go a breeze! Click over to see!
-  Updated: 2026-12-07T00:01:46Z
+  Updated: 2026-12-12T21:24:45Z
   Vendor: Amie Reusable Pads
   Product Type: Diaper Wet Bags
   Availability: Available
@@ -126,7 +126,7 @@
     Image: https://cdn.shopify.com/s/files/1/0526/4700/2286/files/medium_Rainbows.jpg?v=1785956618
     Price: $19.95 CAD
 - [Large Wet Bag | Reusable Pads](https://amiepads.ca/products/large-wet-bag): Where do you put your soiled pads during your cycle while they await washing? Made by our friends at Colibri Canada, this roomy bag holds plenty of pads in one large waterproof pocket with a zipper closure. Click over to see!
-  Updated: 2026-11-22T22:56:31Z
+  Updated: 2026-12-10T23:52:47Z
   Vendor: Amie Reusable Pads
   Product Type: Diaper Wet Bags
   Availability: Available
@@ -156,7 +156,7 @@
     Image: https://cdn.shopify.com/s/files/1/0526/4700/2286/files/large_Rainbow.jpg?v=1785957056
     Price: $25.00 CAD
 - [Reusable Liner Surprise Bundle | Washable Pantyliners](https://amiepads.ca/products/reusable-liner-surprise-bundle): Love surprises and love reusables?!  Then, you'll love this set of four reusable liners in surprise prints. Come on over to see for yourself!
-  Updated: 2026-12-06T00:10:35Z
+  Updated: 2026-12-12T20:40:54Z
   Vendor: Amie Reusable Pads
   Product Type: Feminine Sanitary Supplies
   Availability: Available
@@ -182,7 +182,7 @@
     Availability: Available
     Price: $235.00 CAD
 - [Heavy Absorbency Reusable Pads | Wicking Jersey](https://amiepads.ca/products/heavy-absorbency-reusable-pads-amie-active): Athletic topped, super-easy care, heavy absorbency reusable pads with a stay-dry, stay-cool feel, even after exercising or in the summer heat. Amie Active pads are stain resistant, meaning there is no need to soak soiled pads. Just toss them in the washer with your regular laundry.  Visit our site for more info!
-  Updated: 2026-12-06T23:59:46Z
+  Updated: 2026-12-08T22:16:58Z
   Vendor: Amie Reusable Pads
   Product Type: Feminine Sanitary Supplies
   Availability: Available
@@ -202,7 +202,7 @@
     Availability: Available
     Price: $115.00 CAD
 - [Moderate Reusable Pads | Athletic Wicking Jersey](https://amiepads.ca/products/moderate-absorbency-reusable-pads-amie-active): Athletic topped, super-easy care, moderate absorbency reusable pads with a stay-dry, stay-cool feel, even after exercising or in the summer heat. Our black wicking jersey is stain resistant, meaning there is no need to soak soiled pads. Just toss them in the washer with your regular laundry.  Visit our site for more info!
-  Updated: 2026-12-05T17:17:06Z
+  Updated: 2026-12-14T05:18:46Z
   Vendor: Amie Reusable Pads
   Product Type: Feminine Sanitary Supplies
   Availability: Available
@@ -222,7 +222,7 @@
     Availability: Available
     Price: $87.00 CAD
 - [Light Absorbency Reusable Pads — Amie Active](https://amiepads.ca/products/light-absorbency-reusable-menstrual-pads-amie-active): Athletic topped super-easy care reusable pads with a stay-dry, stay-cool feel, even after exercising or in the summer heat, our light absorbency reusable pads are terrific menstrual cup back-up, protection on your lighter flow days or for light bladder leakage.
-  Updated: 2026-11-24T03:19:54Z
+  Updated: 2026-12-12T20:40:55Z
   Vendor: Amie Reusable Pads
   Product Type: Feminine Sanitary Supplies
   Availability: Available
@@ -234,7 +234,7 @@
     Availability: Available
     Price: $71.00 CAD
 - [Reusable Liner — Amie Active](https://amiepads.ca/products/reusable-liner-amie-active): Athletic topped super-easy care reusable liners with a stay-dry, stay-cool feel, even after exercising or in the summer heat. Our black wicking jersey is stain resistant, meaning there is no need to soak. Just toss them in the washer with your regular laundry. Visit our site for more info!
-  Updated: 2026-11-24T03:19:55Z
+  Updated: 2026-12-08T19:58:37Z
   Vendor: Amie Reusable Pads
   Product Type: Feminine Sanitary Supplies
   Availability: Available
@@ -267,7 +267,7 @@
   Image: https://cdn.shopify.com/s/files/1/0526/4700/2286/products/AmieActive-27resized2048.jpg?v=1623270099
   Price: $63.00 CAD
 - [Reusable Pad Set | Periods | Bladder Incontinence](https://amiepads.ca/products/single-absorbency-reusable-pad-starter-sets): Looking to start using reusable pads but only need one absorbency?!  Whether you want washable incontinence pads for bladder leaks or reusable period pads. This is the place for you!
-  Updated: 2026-12-07T04:52:51Z
+  Updated: 2026-12-11T13:19:48Z
   Vendor: Amie Reusable Pads
   Product Type: Feminine Sanitary Supplies
   Availability: Available
@@ -311,7 +311,7 @@
     Image: https://cdn.shopify.com/s/files/1/0526/4700/2286/files/amiegiftcards.png?v=1787334232
     Price: $100.00 CAD
 - [Reusable Liner | Neutral Rainbow Print](https://amiepads.ca/products/reusable-liner-neutral-rainbow): Trim, discreet, comfy and in a neutral rainbow print, Amie Reusable Pantyliners are the perfect zero-waste solution for for menstrual cup back-up or daily wear. Click to check us out!
-  Updated: 2026-11-23T00:25:56Z
+  Updated: 2026-12-10T23:53:13Z
   Vendor: Amie Reusable Pads
   Product Type: Feminine Sanitary Supplies
   Availability: Available
@@ -332,7 +332,7 @@
   Image: https://cdn.shopify.com/s/files/1/0526/4700/2286/products/IMG_9485.jpg?v=1658174368
   Price: $12.00 CAD
 - [Light Absorbency Reusable Pads — Neutral Rainbow](https://amiepads.ca/products/light-absorbency-reusable-pads-neutral-rainbow): Our neutral rainbow print light absorbency reusable pads are terrific for menstrual cup back-up, protection on your lighter flow days, or for light bladder incontinence
-  Updated: 2026-11-10T01:51:15Z
+  Updated: 2026-12-10T23:52:38Z
   Vendor: Amie Reusable Pads
   Product Type: Feminine Sanitary Supplies
   Availability: Available
@@ -353,7 +353,7 @@
   Image: https://cdn.shopify.com/s/files/1/0526/4700/2286/products/IMG_9481.jpg?v=1658173700
   Price: $19.00 CAD
 - [Moderate Absorbency Reusable Pads — Neutral Rainbow](https://amiepads.ca/products/moderate-absorbency-reusable-pads-neutral-rainbow): Whether you are looking for reusable pads for your period or washable incontinence pads for bladder leaks, our moderate absorbency pads are a great place to start. And, they're simply divine in this sweet neutral rainbow print.
-  Updated: 2026-10-17T17:50:38Z
+  Updated: 2026-12-10T23:52:58Z
   Vendor: Amie Reusable Pads
   Product Type: Feminine Sanitary Supplies
   Availability: Available
@@ -395,7 +395,7 @@
     Image: https://cdn.shopify.com/s/files/1/0526/4700/2286/products/IMG_9469_4214bcfc-129d-44d2-affe-d76976a947c2.jpg?v=1658174081
     Price: $23.00 CAD
 - [Heavy Absorbency Reusable Pads — Neutral Rainbow](https://amiepads.ca/products/heavy-absorbency-reusable-pads-neutral-rainbow): You will love our heavy absorbency reusable pads, in a fabulous neutral rainbow print, with excellent absorbency to serve you well on your heavier cycle days or for moderate bladder incontinence. Visit our site for more info!
-  Updated: 2026-10-17T17:50:57Z
+  Updated: 2026-12-10T23:52:58Z
   Vendor: Amie Reusable Pads
   Product Type: Feminine Sanitary Supplies
   Availability: Available
@@ -437,7 +437,7 @@
     Image: https://cdn.shopify.com/s/files/1/0526/4700/2286/products/IMG_9465.jpg?v=1658173301
     Price: $31.00 CAD
 - [Reusable Pad Set | New Prints](https://amiepads.ca/products/new-prints-reusable-pads-sampler-sets): Reusable pad set for periods or bladder leaks. Choose your absorbency and get 4 pads in our newest prints—Water Lily, Dragonfly, and more. Come on over and try them today!
-  Updated: 2026-12-05T04:03:55Z
+  Updated: 2026-12-11T02:57:56Z
   Vendor: Amie Reusable Pads
   Product Type: Feminine Sanitary Supplies
   Availability: Available
@@ -474,7 +474,7 @@
   Image: https://cdn.shopify.com/s/files/1/0526/4700/2286/files/IMG_1704.jpg?v=1685989399
   Price: $6.00 CAD
 - [Reusable Pad Set | Floral Prints](https://amiepads.ca/products/floral-prints-reusable-pads-sampler-sets): Love florals and looking to start using reusable pads but only need one absorbency? Whether you want washable incontinence pads for bladder leaks or reusable period pads...this is the place for you!
-  Updated: 2026-12-05T20:08:47Z
+  Updated: 2026-12-15T13:00:09Z
   Vendor: Amie Reusable Pads
   Product Type: Feminine Sanitary Supplies
   Availability: Available
@@ -532,7 +532,7 @@
   Image: https://cdn.shopify.com/s/files/1/0526/4700/2286/files/light_absorbency_hydrangea.png?v=1784142158
   Price: $19.00 CAD
 - [Moderate Absorbency Reusable Pads — Pansy](https://amiepads.ca/products/moderate-absorbency-reusable-pads-pansy): Whether you are looking for reusable pads for your period or washable incontinence pads for bladder leaks, our pansy print moderate absorbency pads are a great place to start.
-  Updated: 2026-12-01T15:45:48Z
+  Updated: 2026-12-15T12:15:05Z
   Vendor: Amie Reusable Pads
   Product Type: Feminine Sanitary Supplies
   Availability: Available
@@ -574,7 +574,7 @@
     Image: https://cdn.shopify.com/s/files/1/0526/4700/2286/files/extra-long_hydrangea.png?v=1784142158
     Price: $31.00 CAD
 - [Heavy Absorbency Reusable Pads — Pansy](https://amiepads.ca/products/heavy-absorbency-reusable-pads-pansy): In a stunning pansy print, you'll love our heavy absorbency reusable pads, with excellent absorbency to serve you well on your heavier cycle days or for moderate bladder incontinence. Visit our site for more info!
-  Updated: 2026-10-17T17:51:27Z
+  Updated: 2026-12-13T21:51:57Z
   Vendor: Amie Reusable Pads
   Product Type: Feminine Sanitary Supplies
   Availability: Available
@@ -588,7 +588,7 @@
     Image: https://cdn.shopify.com/s/files/1/0526/4700/2286/files/extra-long_pansy.png?v=1784142069
     Price: $31.00 CAD
 - [Reusable Liner | Moody Mushroom](https://amiepads.ca/products/reusable-liner-moody-mushroom): Trim, discreet, comfy and in our moody mushroom print, Amie Reusable Pantyliners are the perfect zero-waste solution for for menstrual cup back-up or daily wear. Click to check us out!
-  Updated: 2026-10-16T14:01:35Z
+  Updated: 2026-12-14T23:56:53Z
   Vendor: Amie Reusable Pads
   Product Type: Feminine Sanitary Supplies
   Availability: Available
@@ -630,7 +630,7 @@
     Image: https://cdn.shopify.com/s/files/1/0526/4700/2286/files/extra_long_mushroom.png?v=1731446245
     Price: $31.00 CAD
 - [Active Reusable Pad Set | Periods | Bladder Incontinence](https://amiepads.ca/products/amie-active-single-absorbency-reusable-pad-starter-set): Looking to start using reusable pads but only need one absorbency?!  You'll love this set of our easy-care Amie Active pads for bladder leaks or periods.
-  Updated: 2026-12-06T23:59:47Z
+  Updated: 2026-12-12T21:24:45Z
   Vendor: Amie Reusable Pads
   Product Type: Feminine Sanitary Supplies
   Availability: Available
@@ -684,7 +684,7 @@
     Image: https://cdn.shopify.com/s/files/1/0526/4700/2286/files/dragonfly_light.png?v=1751302615
     Price: $71.00 CAD
 - [Moderate Reusable Pad | Amie Active Dragonfly Print | Athletic Wicking](https://amiepads.ca/products/moderate-absorbency-reusable-pads-amie-active-dragonfly): Reusable pads for moderate flow or light incontinence. Cool, dry feel with a sporty dragonfly print. No soaking—just wash and reuse. Try them today.
-  Updated: 2026-12-07T16:50:07Z
+  Updated: 2026-12-09T17:18:16Z
   Vendor: Amie Reusable Pads
   Product Type: Feminine Sanitary Supplies
   Availability: Available
@@ -735,7 +735,7 @@
   Image: https://cdn.shopify.com/s/files/1/0526/4700/2286/files/water_lily_liner.png?v=1751497967
   Price: $12.00 CAD
 - [Light Absorbency Reusable Pads — Water Lily](https://amiepads.ca/products/light-absorbency-reusable-pads-water-lily): Reusable pad for light flow, cup backup, or minor leaks—topped with soft cotton in a tranquil Water Lily print. Easy to wash. Try one and feel the difference.
-  Updated: 2026-11-24T03:19:58Z
+  Updated: 2026-12-14T18:13:58Z
   Vendor: Amie Reusable Pads
   Product Type: Feminine Sanitary Supplies
   Availability: Available
@@ -756,7 +756,7 @@
     Image: https://cdn.shopify.com/s/files/1/0526/4700/2286/files/water_lily_long.png?v=1755734520
     Price: $23.00 CAD
 - [Heavy Absorbency Reusable Pads | Cotton Spandex | Water Lily](https://amiepads.ca/products/heavy-absorbency-reusable-pads-water-lily): Reusable pad for heavy flow or moderate bladder leaks. Soft cotton top in a tranquil Water Lily print with waterproof backing. Gentle, reliable—try one today.
-  Updated: 2026-11-23T02:34:42Z
+  Updated: 2026-12-14T05:18:46Z
   Vendor: Amie Reusable Pads
   Product Type: Feminine Sanitary Supplies
   Availability: Available
@@ -769,72 +769,6 @@
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0526/4700/2286/files/water_lily_extra-long.png?v=1755734604
     Price: $31.00 CAD
-- [Reusable Pads | Seconds ](https://amiepads.ca/products/amie-seconds-reusable-pads-reusable-liners-accessories): These functional, but not quite perfect items, are only available for a few days. We don't screw up much stuff, so seconds sales at Amie are rare!
-  Updated: 2026-12-07T19:53:46Z
-  Vendor: Amie Reusable Pads
-  Product Type: Feminine Sanitary Supplies
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0526/4700/2286/files/light_second.png?v=1760387799
-  - [Interlabial Pad (set of 5) (second)](https://amiepads.ca/products/amie-seconds-reusable-pads-reusable-liners-accessories?variant=47034061521070)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0526/4700/2286/files/ILP_seconds.png?v=1760388012
-    Price: $4.40 CAD
-  - [Pad Wrapper Mini Wet Bag (second)](https://amiepads.ca/products/amie-seconds-reusable-pads-reusable-liners-accessories?variant=47034061553838)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0526/4700/2286/files/pad_wrapper_second.png?v=1760387799
-    Price: $2.80 CAD
-  - [Liner (second)](https://amiepads.ca/products/amie-seconds-reusable-pads-reusable-liners-accessories?variant=47034007879854)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0526/4700/2286/files/liner_second.png?v=1760387799
-    Price: $4.80 CAD
-  - [Light Absorbency Pad (second)](https://amiepads.ca/products/amie-seconds-reusable-pads-reusable-liners-accessories?variant=47034007716014)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0526/4700/2286/files/light_second.png?v=1760387799
-    Price: $7.60 CAD
-  - [Standard Moderate Absorbency Pad (second)](https://amiepads.ca/products/amie-seconds-reusable-pads-reusable-liners-accessories?variant=47034007748782)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0526/4700/2286/files/standard_moderate_second.png?v=1760387799
-    Price: $8.40 CAD
-  - [Long Moderate Absorbency Pad (second)](https://amiepads.ca/products/amie-seconds-reusable-pads-reusable-liners-accessories?variant=47034007781550)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0526/4700/2286/files/long_second.png?v=1760387799
-    Price: $9.20 CAD
-  - [Extra-Long Heavy Absorbency Pad (second)](https://amiepads.ca/products/amie-seconds-reusable-pads-reusable-liners-accessories?variant=47034007847086)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0526/4700/2286/files/extra-long_second.png?v=1760387799
-    Price: $12.40 CAD
-  - [Postpartum/Super Absorbency Pad (second)](https://amiepads.ca/products/amie-seconds-reusable-pads-reusable-liners-accessories?variant=68291386736814)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0526/4700/2286/files/postpartum_second.png?v=1760387799
-    Price: $7.60 CAD
-  - [Light Absorbency Pad (past style)](https://amiepads.ca/products/amie-seconds-reusable-pads-reusable-liners-accessories?variant=67687129448622)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0526/4700/2286/files/IMG_2232.jpg?v=1698007611
-    Price: $9.50 CAD
-  - [Standard Moderate Absorbency Pad (past style)](https://amiepads.ca/products/amie-seconds-reusable-pads-reusable-liners-accessories?variant=67687129481390)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0526/4700/2286/products/IMG_6133.jpg?v=1620843678
-    Price: $10.50 CAD
-  - [Standard Heavy Absorbency Pad (past style)](https://amiepads.ca/products/amie-seconds-reusable-pads-reusable-liners-accessories?variant=68291384017070)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0526/4700/2286/products/IMG_6133.jpg?v=1620843678
-    Price: $12.25 CAD
-  - [Long Moderate Absorbency Pad (past style)](https://amiepads.ca/products/amie-seconds-reusable-pads-reusable-liners-accessories?variant=67687129514158)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0526/4700/2286/files/IMG_4515.jpg?v=1729731167
-    Price: $11.50 CAD
-  - [Long Heavy Absorbency Pad (past style)](https://amiepads.ca/products/amie-seconds-reusable-pads-reusable-liners-accessories?variant=67687129546926)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0526/4700/2286/files/IMG_4515.jpg?v=1729731167
-    Price: $13.75 CAD
-  - [Extra-Long Heavy Absorbency Pad (past style)](https://amiepads.ca/products/amie-seconds-reusable-pads-reusable-liners-accessories?variant=67687129579694)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0526/4700/2286/files/extra_long_mushroom.png?v=1731446245
-    Price: $15.50 CAD
-  - [Postpartum/Super Absorbency Pad (past style)](https://amiepads.ca/products/amie-seconds-reusable-pads-reusable-liners-accessories?variant=67687131381934)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0526/4700/2286/files/undyed_bamboo_velour_pad_standard_background.png?v=1766516284
-    Price: $20.50 CAD
 - [Active Reusable Pad Set - Dragonfly | Periods | Bladder Incontinence](https://amiepads.ca/products/amie-active-dragonfly-single-absorbency-reusable-pad-starter-set): Looking to start using reusable pads but only need one absorbency?!  You'll love this set of our easy-care Amie Active pads for bladder leaks or periods in a fabulous dragonfly print!
   Updated: 2026-11-30T20:45:55Z
   Vendor: Amie Reusable Pads
@@ -862,7 +796,7 @@
     Image: https://cdn.shopify.com/s/files/1/0526/4700/2286/files/dragonfly_active_extra_long_set.png?v=1770654592
     Price: $115.00 CAD
 - [Reusable Incontinence Pad Set | Amie Active](https://amiepads.ca/products/amie-active-reusable-pad-incontinence-essentials-set): Everything you need to switch to reusable incontinence pads — 7 pads, two wet bags, a drying strap, and more. Easy-care Amie Active black starter kit.
-  Updated: 2026-12-05T18:09:06Z
+  Updated: 2026-12-13T18:03:55Z
   Vendor: Amie Reusable Pads
   Product Type: Feminine Sanitary Supplies
   Availability: Available
@@ -888,7 +822,7 @@
     Image: https://cdn.shopify.com/s/files/1/0526/4700/2286/files/extra_long_amie_active_incontinence_essentials_set.png?v=1774643854
     Price: $250.00 CAD
 - [Reusable Incontinence Essentials Pad Set | Floral Print](https://amiepads.ca/products/floral-print-reusable-pad-incontinence-essentials-set): A complete reusable pad set for bladder leaks, in gorgeous floral prints. 7 pads, two wet bags, a drying strap, and more — all in one place.
-  Updated: 2026-12-05T19:19:16Z
+  Updated: 2026-12-15T15:58:52Z
   Vendor: Amie Reusable Pads
   Product Type: Feminine Sanitary Supplies
   Availability: Available
@@ -914,7 +848,7 @@
     Image: https://cdn.shopify.com/s/files/1/0526/4700/2286/files/Extra-Long_Floral_Incontinence_Essentials_Set.png?v=1774643649
     Price: $250.00 CAD
 - [Wing Extender](https://amiepads.ca/products/wing-extender): A simple snap-on wing extender that adds 1¼" of width for a more secure pad fit. Works with Amie pads and most other reusable pad brands.
-  Updated: 2026-12-05T14:41:12Z
+  Updated: 2026-12-08T03:50:36Z
   Vendor: Amie Pads
   Product Type: Accessories
   Availability: Available
@@ -934,28 +868,28 @@
   Updated: 2026-05-18T19:20:48Z
   Total Products: 0
 - [Reusable Pantyliners](https://amiepads.ca/collections/reusable-pantyliners): Shop reusable pantyliners — trim, discreet, and comfy for daily wear or menstrual cup backup. Beautiful prints, zero-waste, made in Canada.
-  Updated: 2026-12-06T12:11:45Z
+  Updated: 2026-12-13T12:10:29Z
   Total Products: 25
 - [Heavy Absorbency Reusable Pads](https://amiepads.ca/collections/heavy-absorbency-reusable-pads): Shop heavy absorbency reusable pads for heavier period days or moderate bladder incontinence. Beautiful prints, made in Canada by Amie Pads.
-  Updated: 2026-12-07T12:11:33Z
+  Updated: 2026-12-15T12:14:38Z
   Total Products: 37
 - [Light Absorbency Reusable Pads](https://amiepads.ca/collections/light-absorbency-reusable-pads): Shop light absorbency reusable pads for lighter period days, menstrual cup backup, or light bladder leakage. Beautiful prints, made in Canada.
-  Updated: 2026-12-07T12:11:33Z
+  Updated: 2026-12-15T12:14:38Z
   Total Products: 36
 - [Moderate Absorbency Reusable Pads](https://amiepads.ca/collections/moderate-absorbency-reusable-pads): Shop moderate absorbency reusable pads, the perfect everyday pad for regular flow days or mild bladder leakage. Beautiful prints, made in Canada.
-  Updated: 2026-12-07T12:11:33Z
+  Updated: 2026-12-15T12:14:38Z
   Total Products: 49
 - [Postpartum/Super Absorbency Pads](https://amiepads.ca/collections/postpartum-pads): Shop postpartum and super absorbency reusable pads for heavy flow, overnight protection, or moderately-heavy bladder leakage. Beefy, comfy, made in Canada.
   Updated: 2026-11-20T12:11:36Z
   Total Products: 3
 - [Starter Sets](https://amiepads.ca/collections/starter-kits-and-sets): New to reusable pads? Our starter sets take the guesswork out of switching. Curated mixes of absorbencies and prints, made in Canada by Amie Pads.
-  Updated: 2026-12-07T12:11:33Z
+  Updated: 2026-12-15T12:14:38Z
   Total Products: 15
 - [Newest Releases](https://amiepads.ca/collections/newest-releases): Whether reusable pads for periods or washable pads for incontinence, build your stash with our freshest awesomeness right here!  Click to drool over them all!
-  Updated: 2026-12-07T12:11:33Z
+  Updated: 2026-12-15T12:14:38Z
   Total Products: 28
 - [Wet Bags and Accessories](https://amiepads.ca/collections/wet-bags): Shop waterproof wet bags and accessories to make your reusable pad routine effortless on the go. Our wetbags are available in small, medium, and large sizes.
-  Updated: 2026-12-07T12:11:33Z
+  Updated: 2026-12-15T12:14:38Z
   Total Products: 10
 - [Custom Orders: For Members of the WWC Private Facebook Group Only](https://amiepads.ca/collections/custom-orders-for-members-of-the-wwc-private-facebook-group-only): This is a collection only available at this time for members of the Wishy-Washy Cloth Private Facebook group who are on the custom waitlist. We'd love to have you join our group where you'll have a chance to get onto the custom order list!
   Updated: 2021-02-14T21:17:34Z
@@ -970,19 +904,19 @@
   Updated: 2026-06-03T18:19:53Z
   Total Products: 12
 - [All Pads](https://amiepads.ca/collections/all-pads): Be comfy, confident, and planet-friendly with beautiful reusable pads for periods and bladder incontinence. Quality, fabulous prints, made in Canada.
-  Updated: 2026-12-07T12:11:33Z
+  Updated: 2026-12-15T12:14:38Z
   Total Products: 7
 - [Interlabial Pad Boosters](https://amiepads.ca/collections/interlabial-pads): Love surprises? Build your reusable pad stash with the padscription! Guilt-free, super-fun happy mail delivered right to your door, every month.
-  Updated: 2026-12-03T12:10:29Z
+  Updated: 2026-12-08T12:10:15Z
   Total Products: 1
 - [The Padscription](https://amiepads.ca/collections/the-padscription): If you love surprises and are looking to build your reusable pad stash, the padscription will be right up your alley!  Guilt-free, super-fun happy mail will be on its way to you in no time!
-  Updated: 2026-12-06T12:11:45Z
+  Updated: 2026-12-15T12:14:38Z
   Total Products: 1
 - [Secret ](https://amiepads.ca/collections/secret-): Shop Amie Pads' secret  for discounted reusable pads and liners. Limited time, limited stock — beautiful prints, made in Canada.
   Updated: 2026-09-28T11:10:00Z
   Total Products: 22
 - [Amie Active](https://amiepads.ca/collections/amie-active): Athletic-topped reusable pads with a stay-dry, stay-cool feel. Stain-resistant wicking jersey means no soaking needed, just toss in the wash.
-  Updated: 2026-12-07T12:11:33Z
+  Updated: 2026-12-14T12:11:34Z
   Total Products: 13
 - [Special Preorder](https://amiepads.ca/collections/special-preorder): Join Amie Pads' special preorder for semi-custom reusable pads and liners. A unique way to get exactly what you want, made in Canada.
   Updated: 2026-06-03T18:59:22Z
@@ -991,10 +925,10 @@
   Updated: 2026-10-24T11:11:22Z
   Total Products: 3
 - [Best Sellers](https://amiepads.ca/collections/best-sellers): Shop Amie Pads' best  reusable pads, liners and accessories, customer favourites in top prints and absorbencies, made in Canada.
-  Updated: 2026-12-07T12:11:33Z
+  Updated: 2026-12-15T12:14:38Z
   Total Products: 76
 - [Christine's Favourite Products](https://amiepads.ca/collections/christines-favourite-products)
-  Updated: 2026-12-07T12:11:33Z
+  Updated: 2026-12-15T12:14:38Z
   Total Products: 8
 
 ## Blogs
