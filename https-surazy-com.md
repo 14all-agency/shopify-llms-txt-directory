@@ -6,7 +6,7 @@
 - Timezone: America/New_York
 - Created At: 2023-07-05T10:38:43Z
 - Contact Email: hdmans@yahoo.com
-- Updated At: 2026-12-08T01:10:26.277Z
+- Updated At: 2026-12-16T01:19:50.254Z
 
 ## Products
 
@@ -2222,21 +2222,7 @@
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0789/5302/1744/files/3b5b986d-bc26-4c49-a6ef-966a6d780023.jpg?v=1698010753
   Price: $95.99 USD
-- [Simple Fashion Rhinestone Breast Chain](https://surazy.com/products/womens-simple-fashion-rhinestone-breast-chain): Be Bold, Be Beautiful: Embrace your bold and beautiful self with our Women's Simple Fashion Rhinestone Breast Chain. The striking rhinestones and minimalist design create a captivating accessory that empowers you to express your unique sense of style. Perfect Gift for Her: Surprise a special woman in your life with the gift of elegance. Elevate your style with our Simple Fashion Rhinestone Breast Chain, a dazzling accessory that effortlessly adds a touch of glamour to any outfit. Crafted with precision and adorned with sparkling rhinestones, this chic breast chain beautifully accentuates your neckline. Versatile and stylish, it's the perfect choice for enhancing your everyday look or making a statement on special occasions. Discover the allure of understated elegance with our Simple Fashion Rhinestone Breast Chain today!  Process: Electroplating Color: KC gold, white K Style: Women's Material: Rhinestone Shape: Geometry Packing list: Breast Chain * 1
-  Updated: 2026-07-27T10:11:08Z
-  Vendor: SURAZY
-  Product Type: JEWELLERY
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0789/5302/1744/files/d600a7db-2182-4e3e-9182-819204935ce3.jpg?v=1698012615
-  Price: $28.95 USD
-- [Super Elegant Geometric Glazed Bracelet](https://surazy.com/products/super-fairy-stitching-color-geometric-glazed-bracelet): Discover timeless elegance with our Super Elegant Geometric Glazed Bracelet. Crafted with precision and adorned with intricate geometric patterns, this bracelet seamlessly blends sophistication with style. The high-quality glazed finish adds a touch of luxury, making it the perfect accessory for any occasion. Elevate your look with this exquisite piece that captures the essence of modern glamour. Product information:  Process: Electroplating Color: N6-13269A-BT-11800,N6-13269-BT-11800 Shape: Geometry Popular Elements: Round Style: Retro Material: Metal Packing list: Bracelet*1 Product Image:
-  Updated: 2026-07-10T13:38:57Z
-  Vendor: SURAZY
-  Product Type: JEWELLERY
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0789/5302/1744/files/1ca3e8f9-fed9-4ba2-8a05-b5c1d6dbe49d.jpg?v=1698012775
-  Price: $53.30 USD
-[List Continued](https://surazy.com/a/llms-agent/llms.txt?shop=hassan-mansaray-gk.myshopify.com&type=PRODUCTS&cursor=eyJsYXN0X2lkIjo4Nzg0OTQ5NDEyMTQ0LCJsYXN0X3ZhbHVlIjoiODc4NDk0OTQxMjE0NCJ9)
+[List Continued](https://surazy.com/a/llms-agent/llms.txt?shop=hassan-mansaray-gk.myshopify.com&type=PRODUCTS&cursor=eyJsYXN0X2lkIjo4Nzg0OTI5ODQ5NjQ4LCJsYXN0X3ZhbHVlIjoiODc4NDkyOTg0OTY0OCJ9)
 
 ## Collections
 
@@ -2244,10 +2230,10 @@
   Updated: 2026-07-10T13:41:09Z
   Total Products: 218
 - [Watches & jewellry](https://surazy.com/collections/watches-jewellry)
-  Updated: 2026-11-16T01:40:30Z
+  Updated: 2026-12-08T08:00:15Z
   Total Products: 218
 - [Clothing](https://surazy.com/collections/clothing)
-  Updated: 2026-12-04T08:50:52Z
+  Updated: 2026-12-15T08:00:31Z
   Total Products: 444
 - [Shoes](https://surazy.com/collections/shoes)
   Updated: 2026-12-04T08:41:27Z
@@ -2259,7 +2245,7 @@
   Updated: 2026-07-10T15:22:32Z
   Total Products: 46
 - [Dresses](https://surazy.com/collections/dresses)
-  Updated: 2026-12-04T08:50:52Z
+  Updated: 2026-12-15T08:00:31Z
   Total Products: 155
 - [Coats & Jackets](https://surazy.com/collections/coats-jackets)
   Updated: 2026-11-28T12:13:38Z
@@ -2274,7 +2260,7 @@
   Updated: 2026-07-10T15:22:29Z
   Total Products: 82
 - [Women's Clothing](https://surazy.com/collections/womens-clothing)
-  Updated: 2026-12-05T08:00:15Z
+  Updated: 2026-12-15T08:00:31Z
   Total Products: 265
 - [Hobbies & Creative Arts](https://surazy.com/collections/hobbies-creative-arts)
   Updated: 2026-07-10T15:18:21Z
@@ -2340,13 +2326,13 @@
   Updated: 2026-07-10T15:20:28Z
   Total Products: 11
 - [Jewelry](https://surazy.com/collections/jewelry)
-  Updated: 2026-11-16T01:40:30Z
+  Updated: 2026-12-08T08:00:15Z
   Total Products: 26
 - [Room Divider Accessories](https://surazy.com/collections/room-divider-accessories)
   Updated: 2026-07-10T15:20:22Z
   Total Products: 1
 - [Apparel & Accessories](https://surazy.com/collections/apparel-accessories)
-  Updated: 2026-12-04T08:50:52Z
+  Updated: 2026-12-15T08:00:31Z
   Total Products: 113
 - [Electronics](https://surazy.com/collections/electronics)
   Updated: 2026-07-10T15:21:28Z
@@ -2604,7 +2590,7 @@
   Updated: 2026-07-10T15:22:06Z
   Total Products: 6
 - [Jumpsuit](https://surazy.com/collections/jumpsuit)
-  Updated: 2026-12-04T08:48:31Z
+  Updated: 2026-12-15T08:00:31Z
   Total Products: 7
 - [Denim](https://surazy.com/collections/denim)
   Updated: 2026-12-04T08:50:52Z
@@ -2619,7 +2605,7 @@
   Updated: 2026-07-10T15:21:53Z
   Total Products: 1
 - [Necklace](https://surazy.com/collections/necklace)
-  Updated: 2026-11-16T01:40:29Z
+  Updated: 2026-12-08T08:00:15Z
   Total Products: 5
 - [Silver Necklace](https://surazy.com/collections/silver-necklace)
   Updated: 2026-07-10T15:21:52Z
@@ -2649,16 +2635,16 @@
   Updated: 2026-07-10T15:21:49Z
   Total Products: 2
 - [Gold Plated](https://surazy.com/collections/gold-plated)
-  Updated: 2026-11-16T01:40:30Z
+  Updated: 2026-12-08T08:00:15Z
   Total Products: 8
 - [Gold Plated Earrings](https://surazy.com/collections/gold-plated-earrings)
   Updated: 2026-11-16T01:40:28Z
   Total Products: 2
 - [Pearl](https://surazy.com/collections/pearl)
-  Updated: 2026-11-16T01:40:29Z
+  Updated: 2026-12-08T08:00:15Z
   Total Products: 3
 - [Pendant Necklace](https://surazy.com/collections/pendant-necklace)
-  Updated: 2026-11-16T01:40:29Z
+  Updated: 2026-12-08T08:00:15Z
   Total Products: 2
 - [Silver Bracelet](https://surazy.com/collections/silver-bracelet)
   Updated: 2026-07-10T15:21:46Z
@@ -3080,6 +3066,18 @@
     Author: Surazy.com
   - [How to Choose the Perfect 3pcs Halterneck Swimsuit Set for Your Body Type](https://surazy.com/blogs/news/how-to-choose-the-perfect-3pcs-halterneck-swimsuit-set-for-your-body-type): How to Choose the Perfect 3pcs Halterneck Swimsuit Set for Your Body Type
     Updated: 2026-12-07T00:49:49Z
+    Author: Surazy.com
+  - [Stylish Ways to Elevate Your Ensemble with the Fame Glossy Faux Leather Rivet Trim Shoulder Bag](https://surazy.com/blogs/news/stylish-ways-to-elevate-your-ensemble-with-the-fame-glossy-faux-leather-rivet-trim-shoulder-bag): Stylish Ways to Elevate Your Ensemble with the Fame Glossy Faux Leather Rivet Trim Shoulder Bag
+    Updated: 2026-12-09T00:43:13Z
+    Author: Surazy.com
+  - [Elevate Your Summer Style with Full Size Cutout Printed Sleeveless Swimwear](https://surazy.com/blogs/news/elevate-your-summer-style-with-full-size-cutout-printed-sleeveless-swimwear): Elevate Your Summer Style with Full Size Cutout Printed Sleeveless Swimwear
+    Updated: 2026-12-12T00:06:56Z
+    Author: Surazy.com
+  - [5 Ways to Elevate Your Sophisticated Look with a Square Neck Wide Strap Jumpsuit](https://surazy.com/blogs/news/5-ways-to-elevate-your-sophisticated-look-with-a-square-neck-wide-strap-jumpsuit): 5 Ways to Elevate Your Sophisticated Look with a Square Neck Wide Strap Jumpsuit
+    Updated: 2026-12-14T00:47:05Z
+    Author: Surazy.com
+  - [Embrace Effortless Elegance with the Ruched Short Sleeve Mini Dress for Every Occasion](https://surazy.com/blogs/news/embrace-effortless-elegance-with-the-ruched-short-sleeve-mini-dress-for-every-occasion): Embrace Effortless Elegance with the Ruched Short Sleeve Mini Dress for Every Occasion
+    Updated: 2026-12-16T00:42:53Z
     Author: Surazy.com
 
 ## Store Pages
