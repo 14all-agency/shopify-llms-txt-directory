@@ -6,17 +6,17 @@
 - Timezone: America/New_York
 - Created At: 2025-09-22T21:55:26Z
 - Contact Email: Info@nestncuddle.com
-- Updated At: 2026-12-09T01:22:07.773Z
+- Updated At: 2026-12-16T01:28:47.610Z
 
 ## Products
 
 - [Premium Postpartum Recovery Essentials Kit (20-Piece) | Hospital Bag Essentials for New Moms](https://nestncuddle.com/products/postpartum-recovery-care-kit): All-in-one postpartum care kit with peri bottle, witch hazel foam, ice pads & recovery underwear. Hospital-to-home healing essentials for new mothers.
-  Updated: 2026-12-04T16:55:23Z
+  Updated: 2026-12-15T14:20:00Z
   Vendor: Nest&Cuddle
   Product Type: recovery kit
   Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0944/9399/9470/files/nest-cuddle-kit-lifestyle-a3d5b772.png?v=1794105839
-  Price: $109.99 CAD
+  Image: https://cdn.shopify.com/s/files/1/0944/9399/9470/files/24406.png?v=1797247248
+  Price: $97.99 CAD
 - [Disposable Postpartum Underwear (5-Pack) | High-Waist Recovery Underwear](https://nestncuddle.com/products/disposable-postpartum-underwears): Ultra-soft, breathable disposable postpartum underwear with high-waist fit. Securely holds pads. Perfect for hospital & home recovery.
   Updated: 2026-12-08T23:22:58Z
   Vendor: Nest&Cuddle
@@ -60,31 +60,31 @@
   Image: https://cdn.shopify.com/s/files/1/0944/9399/9470/files/rn-image_picker_lib_temp_e9fa84de-43a9-49db-997c-31decb25248e.png?v=1774663093
   Price: $24.99 CAD
 - [Nest&Cuddle Premium C-Section Recovery Kit (21 piece)|Postpartum Cesarean Hospital Bag Essentials with Belly Band, Silicone Scar Sheets & Skip Shower Wipes](https://nestncuddle.com/products/c-section-recovery-essentials-kit): Prepare for your postpartum days with Nest&Cuddle’s C-section Recovery Essentials Kit. A thoughtful addition to your hospital bag and care routine at home.
-  Updated: 2026-11-29T16:24:45Z
+  Updated: 2026-12-14T23:23:54Z
   Vendor: Nest&Cuddle
   Product Type: recovery kit
   Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0944/9399/9470/files/23628.png?v=1795260813
-  Price: $84.99 CAD
+  Image: https://cdn.shopify.com/s/files/1/0944/9399/9470/files/22914_26069660-f6b6-4f50-b02e-42b10f08b9e8.png?v=1794309171
+  Price: $79.99 CAD
 - [Premium Postpartum Recovery Care Kit (19-Piece) | Hospital Bag Essentials for New Moms](https://nestncuddle.com/products/19pc-postpartum-and-delivery-care-kit): Prepare for baby with Nest&Cuddle’s 19-piece postpartum care kit, featuring a peri bottle, cold pads, briefs and more for your hospital bag and home.
-  Updated: 2026-11-29T16:24:35Z
+  Updated: 2026-12-14T11:21:32Z
   Vendor: Nest&Cuddle
   Product Type: recovery kit
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0944/9399/9470/files/22999_44deda4f-e9be-482d-9030-d0be08f79a61.png?v=1795022587
-  Price: $89.99 CAD
+  Price: $84.99 CAD
 
 ## Collections
 
 - [Featured products](https://nestncuddle.com/collections/frontpage): Discover Nest & Cuddle postpartum and C-section recovery kits. Thoughtfully curated with cooling liners, hospital gowns, and peri care for complete comfort.
-  Updated: 2026-12-05T12:18:16Z
+  Updated: 2026-12-15T12:18:58Z
   Total Products: 8
 - [New! Shopify performance sharing is now turned on](https://nestncuddle.com/collections/for-shopify-performance-tracking): This collection was automatically created by Faire as part of the "Performance sharing" feature which shares product performance data from Shopify to optimize your Faire catalog. Please do not modify or delete this collection, as it is used for analytics and sales insights. You can manage the "Performance sharing" feature from the Preferences page within the Faire sales channel.
-  Updated: 2026-12-05T12:18:16Z
+  Updated: 2026-12-15T12:18:58Z
   Total Products: 11
-- [Recovery Kits](https://nestncuddle.com/collections/recovery-kits)
-  Updated: 2026-12-05T12:18:16Z
-  Total Products: 3
+- [Recovery Kits](https://nestncuddle.com/collections/recovery-kits): Shop Nest&Cuddle postpartum & C-section recovery kits — everything mom needs for healing after birth, in one box. Free shipping across Canada on orders $80+.
+  Updated: 2026-12-15T12:18:58Z
+  Total Products: 5
 
 ## Blogs
 
@@ -143,6 +143,15 @@
   - [A Gentle Postpartum Perineal Care Routine | Nest&Cuddle](https://nestncuddle.com/blogs/news/gentle-perineal-care-routine-first-weeks-home): A Gentle Postpartum Perineal Care Routine | Nest&Cuddle
     Updated: 2026-12-06T15:28:24Z
     Author: Nest&Cuddle
+  - [Hospital Bag Essentials for New Moms | Nest&Cuddle](https://nestncuddle.com/blogs/news/hospital-bag-essentials-gentle-guide-new-moms): Hospital Bag Essentials for New Moms | Nest&Cuddle
+    Updated: 2026-12-09T14:05:05Z
+    Author: Nest&Cuddle
+  - [Gentle Postpartum Self-Care for Your First Months | Nest&Cuddle](https://nestncuddle.com/blogs/news/gentle-self-care-moments-first-postpartum-months): Gentle Postpartum Self-Care for Your First Months | Nest&Cuddle
+    Updated: 2026-12-11T14:00:12Z
+    Author: Nest&Cuddle
+  - [Comfortable Postpartum Clothing: Soft, Easy-Access Picks | Nest&Cuddle](https://nestncuddle.com/blogs/news/dressing-for-comfort-after-birth-easy-access-clothing): Comfortable Postpartum Clothing: Soft, Easy-Access Picks | Nest&Cuddle
+    Updated: 2026-12-14T14:00:11Z
+    Author: Nest&Cuddle
 
 ## Store Pages
 
@@ -162,7 +171,7 @@
 ## Policies
 
 - [Privacy Policy](https://nestncuddle.com/policies/privacy-policy)
-  Updated: 2026-12-06T15:08:00Z
+  Updated: 2026-12-15T19:00:12Z
 - [Shipping Policy](https://nestncuddle.com/policies/shipping-policy)
   Updated: 2026-10-25T18:25:03Z
 - [Refund Policy](https://nestncuddle.com/policies/refund-policy)
