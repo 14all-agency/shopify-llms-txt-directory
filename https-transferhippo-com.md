@@ -8,7 +8,7 @@
 - Timezone: America/New_York
 - Created At: 2024-08-22T11:47:34Z
 - Contact Email: hello@transferhippo.com
-- Updated At: 2026-12-09T00:52:15.990Z
+- Updated At: 2026-12-16T01:02:38.640Z
 
 # Transfer Hippo
 
@@ -24,8 +24,8 @@ Official website: https://transferhippo.com
 
 ## Products
 
-- [DTF Auto Gang sheet Builder](https://transferhippo.com/products/dtf-gang-sheet-calculators): Full Color Transfers On Gang Sheet No Setup Fees Fits Two 11" Wide Artwork No Minimum 24 - 48 Hour Production Free Shipping Over $100+ OEKO TEX  Supplies Used Soft Hand Feel Durable & Stretchable Recommended Commercial Grade Heat Press Use heavy pressure For cotton, cotton/poly blends press at 300F for 10-12 seconds For 100% polyester press at 275F for 15 seconds Warm or cold peel Second press after peeling for 5 seconds (optional) WASHING : Turn t-shirt inside out. Use cold water & wash with similar colors. Wash on gentle setting. DRYING : Tumble dry on low, or hang dry. IRONING : If ironing is needed, turn the garment inside out. DO NOT : Do not use bleach. Do not dry clean.
-  Updated: 2026-12-04T14:44:23Z
+- [DTF Auto Gang sheet Builder](https://transferhippo.com/products/dtf-gang-sheet-calculators): $5.99 per linear foot on 10–99 ft orders. Upload your designs and enter your sizes and quantities. The builder calculates your total and applies the right  automatically. No preset sheet sizes or order minimums. Rates vary by length; see your exact price in the builder before ordering.Build your gang sheet and see your exact price. Full Color Transfers On Gang Sheet No Setup Fees Fits Two 11" Wide Artwork No Minimum 24 - 48 Hour Production Free Shipping Over $100+ OEKO TEX  Supplies Used Soft Hand Feel Durable & Stretchable
+  Updated: 2026-12-15T22:48:52Z
   Vendor: Transfer Hippo
   Product Type: 
   Availability: Available
@@ -42,7 +42,7 @@ Official website: https://transferhippo.com
 ## Collections
 
 - [Custom Heat Transfers](https://transferhippo.com/collections/home-custom-heat-transfers)
-  Updated: 2026-08-13T18:27:07Z
+  Updated: 2026-12-11T16:34:15Z
   Total Products: 2
 - [kixxl_rolling_canvas_products](https://transferhippo.com/collections/kixxl_rolling_canvas_products)
   Updated: 2025-11-29T00:02:17Z
@@ -100,7 +100,9 @@ Official website: https://transferhippo.com
 ## Policies
 
 - [Privacy Policy](https://transferhippo.com/policies/privacy-policy)
-  Updated: 2026-12-08T19:35:07Z
+  Updated: 2026-12-15T16:29:05Z
+- [Refund Policy](https://transferhippo.com/policies/refund-policy)
+  Updated: 2026-12-11T20:01:46Z
 - [Terms of Service](https://transferhippo.com/policies/terms-of-service)
   Updated: 2024-08-28T06:02:28Z
 - [Contact Information](https://transferhippo.com/policies/contact-information)
