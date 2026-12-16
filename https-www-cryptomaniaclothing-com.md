@@ -8,12 +8,12 @@
 - Timezone: Europe/Madrid
 - Created At: 2025-01-17T18:18:40Z
 - Contact Email: contact@cryptomaniaclothing.com
-- Updated At: 2026-12-08T00:40:33.227Z
+- Updated At: 2026-12-16T00:39:36.057Z
 
 ## Products
 
 - [Bitcoin – Web3 Trucker Cap](https://www.cryptomaniaclothing.com/products/bitcoin-btc-hat-cap): Shop the Bitcoin — a  trucker cap for BTC traders and HODLers. Breathable mesh back, adjustable snapback. Great gift under €35. Ships worldwide.
-  Updated: 2026-11-23T05:25:52Z
+  Updated: 2026-12-08T09:47:54Z
   Vendor: Cryptomania Clothing
   Product Type: cap
   Availability: Available
@@ -21,6 +21,10 @@
   - [Black](https://www.cryptomaniaclothing.com/products/bitcoin-btc-hat-cap?variant=52399624257802)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0882/8361/1402/files/retro-trucker-hat-black-front-67b5a56fa0134.jpg?v=1779406033
+    Price: €29.90 EUR
+  - [White](https://www.cryptomaniaclothing.com/products/bitcoin-btc-hat-cap?variant=52399624716554)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0882/8361/1402/files/retro-trucker-hat-white-front-6967b909cb70a.jpg?v=1779406033
     Price: €29.90 EUR
   - [Black/ White](https://www.cryptomaniaclothing.com/products/bitcoin-btc-hat-cap?variant=52399624290570)
     Availability: Available
@@ -37,6 +41,10 @@
   - [Charcoal/ Black](https://www.cryptomaniaclothing.com/products/bitcoin-btc-hat-cap?variant=52399624388874)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0882/8361/1402/files/retro-trucker-hat-charcoal-black-front-6967b909c6fa5.jpg?v=1779406030
+    Price: €29.90 EUR
+  - [Khaki](https://www.cryptomaniaclothing.com/products/bitcoin-btc-hat-cap?variant=52399624651018)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0882/8361/1402/files/retro-trucker-hat-khaki-front-6967b909ca4bd.jpg?v=1779406033
     Price: €29.90 EUR
   - [Brown/ Khaki](https://www.cryptomaniaclothing.com/products/bitcoin-btc-hat-cap?variant=52399624421642)
     Availability: Available
@@ -66,17 +74,9 @@
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0882/8361/1402/files/retro-trucker-hat-silver-front-6967b909c9c97.jpg?v=1779406032
     Price: €29.90 EUR
-  - [Khaki](https://www.cryptomaniaclothing.com/products/bitcoin-btc-hat-cap?variant=52399624651018)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0882/8361/1402/files/retro-trucker-hat-khaki-front-6967b909ca4bd.jpg?v=1779406033
-    Price: €29.90 EUR
   - [Moss/ Khaki](https://www.cryptomaniaclothing.com/products/bitcoin-btc-hat-cap?variant=52399624683786)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0882/8361/1402/files/retro-trucker-hat-moss-khaki-front-6967b909cada1.jpg?v=1779406033
-    Price: €29.90 EUR
-  - [White](https://www.cryptomaniaclothing.com/products/bitcoin-btc-hat-cap?variant=52399624716554)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0882/8361/1402/files/retro-trucker-hat-white-front-6967b909cb70a.jpg?v=1779406033
     Price: €29.90 EUR
 - [Pepe Meme  Trucker Cap – Bitcoin Mesh-Back Cap](https://www.cryptomaniaclothing.com/products/pepe-logo-hat-cap): Shop the Pepe Meme  — a  trucker cap for  traders and blockchain believers. Breathable mesh back, adjustable snapback. Great gift under.
   Updated: 2026-08-29T01:34:49Z
@@ -97,7 +97,7 @@
     Image: https://cdn.shopify.com/s/files/1/0882/8361/1402/files/retro-trucker-hat-white-front-6968920fa5207.jpg?v=1779406029
     Price: €29.90 EUR
 - [ Millionaire Russian –  Streetwear Hat](https://www.cryptomaniaclothing.com/products/-millionaire-in-russian-hat-cap): Shop the  Millionaire Russian — a  trucker cap for  traders and blockchain believers. Breathable mesh back, adjustable. Ships worldwide.
-  Updated: 2026-08-29T01:34:49Z
+  Updated: 2026-12-08T10:09:12Z
   Vendor: Cryptomania Clothing
   Product Type: cap
   Availability: Available
@@ -120,7 +120,7 @@
     Price: €29.90 EUR
   - [Charcoal/ Black](https://www.cryptomaniaclothing.com/products/-millionaire-in-russian-hat-cap?variant=52399110881546)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0882/8361/1402/files/retro-trucker-hat-dark-heather-gray-front-6967b08606493.jpg?v=1779406031
+    Image: https://cdn.shopify.com/s/files/1/0882/8361/1402/files/retro-trucker-hat-charcoal-black-front-6b17d57a2741b.jpg?v=1796724516
     Price: €29.90 EUR
   - [Cranberry](https://www.cryptomaniaclothing.com/products/-millionaire-in-russian-hat-cap?variant=52399110914314)
     Availability: Available
@@ -129,6 +129,10 @@
   - [Red](https://www.cryptomaniaclothing.com/products/-millionaire-in-russian-hat-cap?variant=52399110947082)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0882/8361/1402/files/retro-trucker-hat-red-front-6967b08605dbb.jpg?v=1779406031
+    Price: €29.90 EUR
+  - [Khaki](https://www.cryptomaniaclothing.com/products/-millionaire-in-russian-hat-cap?variant=52399111176458)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0882/8361/1402/files/retro-trucker-hat-khaki-front-6967b08607914.jpg?v=1779406033
     Price: €29.90 EUR
   - [Brown/ Khaki](https://www.cryptomaniaclothing.com/products/-millionaire-in-russian-hat-cap?variant=52399110979850)
     Availability: Available
@@ -153,10 +157,6 @@
   - [Pink](https://www.cryptomaniaclothing.com/products/-millionaire-in-russian-hat-cap?variant=52399111143690)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0882/8361/1402/files/retro-trucker-hat-pink-front-6967b08607473.jpg?v=1779406032
-    Price: €29.90 EUR
-  - [Khaki](https://www.cryptomaniaclothing.com/products/-millionaire-in-russian-hat-cap?variant=52399111176458)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0882/8361/1402/files/retro-trucker-hat-khaki-front-6967b08607914.jpg?v=1779406033
     Price: €29.90 EUR
   - [Moss/ Khaki](https://www.cryptomaniaclothing.com/products/-millionaire-in-russian-hat-cap?variant=52399111209226)
     Availability: Available
@@ -402,7 +402,7 @@
     Image: https://cdn.shopify.com/s/files/1/0882/8361/1402/files/retro-trucker-hat-white-front-69677d3882b1a.jpg?v=1779406494
     Price: €29.90 EUR
 - [Cardano (ADA) Trucker –  Trucker Hat](https://www.cryptomaniaclothing.com/products/cardano-ada-trucker-hat): Shop the Cardano (ADA) — a  trucker cap for ADA holders and blockchain believers. Breathable mesh back, adjustable snapback. Great gift under €35.
-  Updated: 2026-08-29T01:34:55Z
+  Updated: 2026-12-08T09:47:54Z
   Vendor: Cryptomania Clothing
   Product Type: cap
   Availability: Available
@@ -415,6 +415,10 @@
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0882/8361/1402/files/retro-trucker-hat-navy-front-69677c71bc493.jpg?v=1779406496
     Price: €29.90 EUR
+  - [White](https://www.cryptomaniaclothing.com/products/cardano-ada-trucker-hat?variant=52398520500490)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0882/8361/1402/files/retro-trucker-hat-white-front-69677c71bd863.jpg?v=1779406494
+    Price: €29.90 EUR
   - [Navy/ White](https://www.cryptomaniaclothing.com/products/cardano-ada-trucker-hat?variant=52398520434954)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0882/8361/1402/files/retro-trucker-hat-navy-white-front-69677c71bd383.jpg?v=1779406496
@@ -423,12 +427,8 @@
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0882/8361/1402/files/retro-trucker-hat-silver-front-69677c71bd60d.jpg?v=1779406494
     Price: €29.90 EUR
-  - [White](https://www.cryptomaniaclothing.com/products/cardano-ada-trucker-hat?variant=52398520500490)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0882/8361/1402/files/retro-trucker-hat-white-front-69677c71bd863.jpg?v=1779406494
-    Price: €29.90 EUR
 - [Dogecoin –  Trucker Hat](https://www.cryptomaniaclothing.com/products/dogecoin-doge-trucker-hat): Shop the Dogecoin — a  trucker cap for DOGE holders and meme coin fans. Breathable mesh back, adjustable snapback. Great gift. Ships worldwide.
-  Updated: 2026-08-29T01:34:56Z
+  Updated: 2026-12-08T09:47:54Z
   Vendor: Cryptomania Clothing
   Product Type: cap
   Availability: Available
@@ -437,13 +437,13 @@
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0882/8361/1402/files/dogecoin-cap-1.jpg?v=1779406498
     Price: €29.90 EUR
-  - [Brown/ Khaki](https://www.cryptomaniaclothing.com/products/dogecoin-doge-trucker-hat?variant=52398504870154)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0882/8361/1402/files/retro-trucker-hat-brown-khaki-front-69677b3acf75d.jpg?v=1779406496
-    Price: €29.90 EUR
   - [Khaki](https://www.cryptomaniaclothing.com/products/dogecoin-doge-trucker-hat?variant=52398504902922)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0882/8361/1402/files/retro-trucker-hat-khaki-front-69677b3ad0b0a.jpg?v=1779406494
+    Price: €29.90 EUR
+  - [Brown/ Khaki](https://www.cryptomaniaclothing.com/products/dogecoin-doge-trucker-hat?variant=52398504870154)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0882/8361/1402/files/retro-trucker-hat-brown-khaki-front-69677b3acf75d.jpg?v=1779406496
     Price: €29.90 EUR
   - [White](https://www.cryptomaniaclothing.com/products/dogecoin-doge-trucker-hat?variant=52398504935690)
     Availability: Available
@@ -520,7 +520,7 @@
     Image: https://cdn.shopify.com/s/files/1/0882/8361/1402/files/retro-trucker-hat-heather-black-front-696769ce4b63f.jpg?v=1779406497
     Price: €29.90 EUR
 - [Minimal ARB Inspired Trucker – HODLer Snapback Hat](https://www.cryptomaniaclothing.com/products/arbitrum-arb-trucker-hat): Shop the Minimal ARB Inspired — a  trucker cap for  traders and blockchain believers. Breathable mesh back, adjustable snapback. Great gift.
-  Updated: 2026-08-29T01:34:58Z
+  Updated: 2026-12-08T09:47:53Z
   Vendor: Cryptomania Clothing
   Product Type: cap
   Availability: Available
@@ -533,6 +533,10 @@
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0882/8361/1402/files/retro-trucker-hat-navy-front-696768f0d7508.jpg?v=1779406499
     Price: €29.90 EUR
+  - [White](https://www.cryptomaniaclothing.com/products/arbitrum-arb-trucker-hat?variant=52398282998026)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0882/8361/1402/files/retro-trucker-hat-white-front-696768f0d85af.jpg?v=1779406498
+    Price: €29.90 EUR
   - [Navy/ White](https://www.cryptomaniaclothing.com/products/arbitrum-arb-trucker-hat?variant=52398282932490)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0882/8361/1402/files/retro-trucker-hat-navy-white-front-696768f0d8142.jpg?v=1779406498
@@ -541,12 +545,8 @@
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0882/8361/1402/files/retro-trucker-hat-silver-front-696768f0d8373.jpg?v=1779406498
     Price: €29.90 EUR
-  - [White](https://www.cryptomaniaclothing.com/products/arbitrum-arb-trucker-hat?variant=52398282998026)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0882/8361/1402/files/retro-trucker-hat-white-front-696768f0d85af.jpg?v=1779406498
-    Price: €29.90 EUR
 - [Minimal LINK Inspired Trucker – HODLer Snapback Hat](https://www.cryptomaniaclothing.com/products/chainlink-link-trucker-hat): Shop the Minimal LINK Inspired — a  trucker cap for  traders and blockchain believers. Breathable mesh back, adjustable snapback. Great gift.
-  Updated: 2026-08-29T01:34:58Z
+  Updated: 2026-12-08T09:44:09Z
   Vendor: Cryptomania Clothing
   Product Type: cap
   Availability: Available
@@ -559,6 +559,10 @@
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0882/8361/1402/files/retro-trucker-hat-navy-front-6967682ed525b.jpg?v=1779406500
     Price: €29.90 EUR
+  - [White](https://www.cryptomaniaclothing.com/products/chainlink-link-trucker-hat?variant=52398273954058)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0882/8361/1402/files/retro-trucker-hat-white-front-6967682ed6583.jpg?v=1779406498
+    Price: €29.90 EUR
   - [Navy/ White](https://www.cryptomaniaclothing.com/products/chainlink-link-trucker-hat?variant=52398273888522)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0882/8361/1402/files/retro-trucker-hat-navy-white-front-6967682ed60f0.jpg?v=1779406500
@@ -566,10 +570,6 @@
   - [Silver](https://www.cryptomaniaclothing.com/products/chainlink-link-trucker-hat?variant=52398273921290)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0882/8361/1402/files/retro-trucker-hat-silver-front-6967682ed6344.jpg?v=1779406498
-    Price: €29.90 EUR
-  - [White](https://www.cryptomaniaclothing.com/products/chainlink-link-trucker-hat?variant=52398273954058)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0882/8361/1402/files/retro-trucker-hat-white-front-6967682ed6583.jpg?v=1779406498
     Price: €29.90 EUR
 - [Minimal TRX Inspired Trucker – Bitcoin Culture Cap](https://www.cryptomaniaclothing.com/products/tron-trx-trucker-hat): Shop the Minimal TRX Inspired — a  trucker cap for  traders and blockchain believers. Breathable mesh back, adjustable snapback. Great gift.
   Updated: 2026-08-29T01:34:59Z
@@ -686,7 +686,7 @@
     Image: https://cdn.shopify.com/s/files/1/0882/8361/1402/files/retro-trucker-hat-white-front-696761f476588.jpg?v=1779406501
     Price: €29.90 EUR
 - [Ethereum ETH Trucker –  Streetwear Hat](https://www.cryptomaniaclothing.com/products/ethereum-eth-trucker-hat): Shop the Ethereum ETH Trucker — a  trucker cap for ETH holders and Web3 builders. Breathable mesh back, adjustable snapback. Great gift under €35.
-  Updated: 2026-08-29T01:35:01Z
+  Updated: 2026-12-08T09:47:53Z
   Vendor: Cryptomania Clothing
   Product Type: cap
   Availability: Available
@@ -699,6 +699,10 @@
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0882/8361/1402/files/retro-trucker-hat-navy-front-696523cfa3535.jpg?v=1779406503
     Price: €29.90 EUR
+  - [White](https://www.cryptomaniaclothing.com/products/ethereum-eth-trucker-hat?variant=52386588000522)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0882/8361/1402/files/retro-trucker-hat-white-front-696523cfa5627.jpg?v=1779406501
+    Price: €29.90 EUR
   - [Navy/ White](https://www.cryptomaniaclothing.com/products/ethereum-eth-trucker-hat?variant=52386587934986)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0882/8361/1402/files/retro-trucker-hat-navy-white-front-696523cfa4e76.jpg?v=1779406503
@@ -707,12 +711,8 @@
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0882/8361/1402/files/retro-trucker-hat-silver-front-696523cfa5230.jpg?v=1779406502
     Price: €29.90 EUR
-  - [White](https://www.cryptomaniaclothing.com/products/ethereum-eth-trucker-hat?variant=52386588000522)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0882/8361/1402/files/retro-trucker-hat-white-front-696523cfa5627.jpg?v=1779406501
-    Price: €29.90 EUR
 - [Solana SOL Trucker – Bitcoin Culture Cap](https://www.cryptomaniaclothing.com/products/solana-sol-logo-trucker-hat): Shop the Solana SOL Trucker — a  trucker cap for SOL holders and DeFi fans. Breathable mesh back, adjustable snapback. Great gift. Ships worldwide.
-  Updated: 2026-12-02T20:17:02Z
+  Updated: 2026-12-08T09:47:53Z
   Vendor: Cryptomania Clothing
   Product Type: cap
   Availability: Available
@@ -720,6 +720,10 @@
   - [Black](https://www.cryptomaniaclothing.com/products/solana-sol-logo-trucker-hat?variant=52386576531722)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0882/8361/1402/files/solana-sol-trucker-cap-1.jpg?v=1779406505
+    Price: €29.90 EUR
+  - [White](https://www.cryptomaniaclothing.com/products/solana-sol-logo-trucker-hat?variant=52386576761098)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0882/8361/1402/files/retro-trucker-hat-white-front-696522a3ea239.jpg?v=1779406502
     Price: €29.90 EUR
   - [Black/ White](https://www.cryptomaniaclothing.com/products/solana-sol-logo-trucker-hat?variant=52386576564490)
     Availability: Available
@@ -745,12 +749,8 @@
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0882/8361/1402/files/retro-trucker-hat-silver-front-696522a3e9c3a.jpg?v=1779406502
     Price: €29.90 EUR
-  - [White](https://www.cryptomaniaclothing.com/products/solana-sol-logo-trucker-hat?variant=52386576761098)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0882/8361/1402/files/retro-trucker-hat-white-front-696522a3ea239.jpg?v=1779406502
-    Price: €29.90 EUR
 - [Solana Round Symbol Trucker –  Streetwear Hat](https://www.cryptomaniaclothing.com/products/solana-sol-logo-trucker-hat-1): Shop the Solana Round Symbol Trucker — a  trucker cap for SOL holders and DeFi fans. Breathable mesh back, adjustable snapback. Great gift under.
-  Updated: 2026-08-29T01:35:02Z
+  Updated: 2026-12-08T09:47:53Z
   Vendor: Cryptomania Clothing
   Product Type: cap
   Availability: Available
@@ -758,6 +758,10 @@
   - [Black](https://www.cryptomaniaclothing.com/products/solana-sol-logo-trucker-hat-1?variant=52386570240266)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0882/8361/1402/files/solana-round-symbol-trucker-cap-1.jpg?v=1779406510
+    Price: €29.90 EUR
+  - [White](https://www.cryptomaniaclothing.com/products/solana-sol-logo-trucker-hat-1?variant=52386570469642)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0882/8361/1402/files/retro-trucker-hat-white-front-6965217c5b74d.jpg?v=1779406503
     Price: €29.90 EUR
   - [Black/ White](https://www.cryptomaniaclothing.com/products/solana-sol-logo-trucker-hat-1?variant=52386570273034)
     Availability: Available
@@ -783,12 +787,8 @@
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0882/8361/1402/files/retro-trucker-hat-silver-front-6965217c5b40f.jpg?v=1779406503
     Price: €29.90 EUR
-  - [White](https://www.cryptomaniaclothing.com/products/solana-sol-logo-trucker-hat-1?variant=52386570469642)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0882/8361/1402/files/retro-trucker-hat-white-front-6965217c5b74d.jpg?v=1779406503
-    Price: €29.90 EUR
 - [Solana Wordmark Trucker – Blockchain Trucker Hat](https://www.cryptomaniaclothing.com/products/solana-sol-logo-name-trucker-hat): Shop the Solana Wordmark Trucker — a  trucker cap for SOL holders and DeFi fans. Breathable mesh back, adjustable snapback. Great gift under €35.
-  Updated: 2026-08-29T01:35:02Z
+  Updated: 2026-12-08T09:47:42Z
   Vendor: Cryptomania Clothing
   Product Type: cap
   Availability: Available
@@ -796,6 +796,10 @@
   - [Black](https://www.cryptomaniaclothing.com/products/solana-sol-logo-name-trucker-hat?variant=52386560311562)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0882/8361/1402/files/solana-wordmark-trucker-cap-1.jpg?v=1779406509
+    Price: €29.90 EUR
+  - [White](https://www.cryptomaniaclothing.com/products/solana-sol-logo-name-trucker-hat?variant=52386560573706)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0882/8361/1402/files/retro-trucker-hat-white-front-6965207d7c6eb.jpg?v=1779406505
     Price: €29.90 EUR
   - [Black/ White](https://www.cryptomaniaclothing.com/products/solana-sol-logo-name-trucker-hat?variant=52386560344330)
     Availability: Available
@@ -825,12 +829,8 @@
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0882/8361/1402/files/retro-trucker-hat-pink-front-6965207d7c35e.jpg?v=1779406505
     Price: €29.90 EUR
-  - [White](https://www.cryptomaniaclothing.com/products/solana-sol-logo-name-trucker-hat?variant=52386560573706)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0882/8361/1402/files/retro-trucker-hat-white-front-6965207d7c6eb.jpg?v=1779406505
-    Price: €29.90 EUR
 - [Black SUI Trucker – Bitcoin Mesh-Back Cap](https://www.cryptomaniaclothing.com/products/sui-logo-trucker-hat): Shop the SUI Trucker — a  trucker cap for  traders and blockchain believers. Breathable mesh back, adjustable snapback. Great gift under €35
-  Updated: 2026-08-29T01:35:02Z
+  Updated: 2026-12-08T09:47:42Z
   Vendor: Cryptomania Clothing
   Product Type: cap
   Availability: Available
@@ -843,6 +843,10 @@
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0882/8361/1402/files/retro-trucker-hat-navy-front-69651f8256fc5.jpg?v=1779406507
     Price: €29.90 EUR
+  - [White](https://www.cryptomaniaclothing.com/products/sui-logo-trucker-hat?variant=52386551628042)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0882/8361/1402/files/retro-trucker-hat-white-front-69651f8258866.jpg?v=1779406507
+    Price: €29.90 EUR
   - [Navy/ White](https://www.cryptomaniaclothing.com/products/sui-logo-trucker-hat?variant=52386551562506)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0882/8361/1402/files/retro-trucker-hat-navy-white-front-69651f825822a.jpg?v=1779406507
@@ -851,12 +855,8 @@
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0882/8361/1402/files/retro-trucker-hat-silver-front-69651f82585af.jpg?v=1779406507
     Price: €29.90 EUR
-  - [White](https://www.cryptomaniaclothing.com/products/sui-logo-trucker-hat?variant=52386551628042)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0882/8361/1402/files/retro-trucker-hat-white-front-69651f8258866.jpg?v=1779406507
-    Price: €29.90 EUR
 - [SUI Trucker –  Streetwear Hat](https://www.cryptomaniaclothing.com/products/sui-logo-name-tucker-hat): Shop the SUI Trucker — a  trucker cap for  traders and blockchain believers. Breathable mesh back, adjustable snapback. Great gift under €35.
-  Updated: 2026-08-29T01:35:03Z
+  Updated: 2026-12-08T09:47:42Z
   Vendor: Cryptomania Clothing
   Product Type: cap
   Availability: Available
@@ -869,6 +869,10 @@
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0882/8361/1402/files/retro-trucker-hat-navy-front-69651e9bcc5ed.jpg?v=1779406506
     Price: €29.90 EUR
+  - [White](https://www.cryptomaniaclothing.com/products/sui-logo-name-tucker-hat?variant=52386544353546)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0882/8361/1402/files/retro-trucker-hat-white-front-69651e9bcdb59.jpg?v=1779406505
+    Price: €29.90 EUR
   - [Navy/ White](https://www.cryptomaniaclothing.com/products/sui-logo-name-tucker-hat?variant=52386544288010)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0882/8361/1402/files/retro-trucker-hat-navy-white-front-69651e9bcd711.jpg?v=1779406506
@@ -877,12 +881,8 @@
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0882/8361/1402/files/retro-trucker-hat-silver-front-69651e9bcd943.jpg?v=1779406506
     Price: €29.90 EUR
-  - [White](https://www.cryptomaniaclothing.com/products/sui-logo-name-tucker-hat?variant=52386544353546)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0882/8361/1402/files/retro-trucker-hat-white-front-69651e9bcdb59.jpg?v=1779406505
-    Price: €29.90 EUR
 - [Binance Trucker – Web3 Trucker Cap](https://www.cryptomaniaclothing.com/products/binance-logo-trucker-hat): Shop the Binance Trucker — a  trucker cap for  traders and blockchain believers. Breathable mesh back, adjustable snapback. Great gift under.
-  Updated: 2026-08-29T01:35:03Z
+  Updated: 2026-12-08T09:47:41Z
   Vendor: Cryptomania Clothing
   Product Type: cap
   Availability: Available
@@ -891,13 +891,13 @@
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0882/8361/1402/files/binance--trucker-cap-1.jpg?v=1779406508
     Price: €29.90 EUR
-  - [Charcoal/ Black](https://www.cryptomaniaclothing.com/products/binance-logo-trucker-hat?variant=52386534162698)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0882/8361/1402/files/retro-trucker-hat-charcoal-black-front-69651d5c39cb8.jpg?v=1779406507
-    Price: €29.90 EUR
   - [Charcoal](https://www.cryptomaniaclothing.com/products/binance-logo-trucker-hat?variant=52386534195466)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0882/8361/1402/files/retro-trucker-hat-charcoal-front-69651d5c3b2d0.jpg?v=1779406507
+    Price: €29.90 EUR
+  - [Charcoal/ Black](https://www.cryptomaniaclothing.com/products/binance-logo-trucker-hat?variant=52386534162698)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0882/8361/1402/files/retro-trucker-hat-charcoal-black-front-69651d5c39cb8.jpg?v=1779406507
     Price: €29.90 EUR
   - [Brown/ Khaki](https://www.cryptomaniaclothing.com/products/binance-logo-trucker-hat?variant=52386534228234)
     Availability: Available
@@ -922,7 +922,7 @@
     Image: https://cdn.shopify.com/s/files/1/0882/8361/1402/files/retro-trucker-hat-heather-grey-white-front-69651c7fada1f.jpg?v=1779406508
     Price: €29.90 EUR
 - [XRP Inspired Trucker Hat –  Trucker Hat](https://www.cryptomaniaclothing.com/products/xrp-logo-trucker-hat): Shop the XRP Inspired Trucker — a  trucker cap for XRP holders and digital asset traders. Breathable mesh back, adjustable snapback. Great gift
-  Updated: 2026-12-04T00:55:07Z
+  Updated: 2026-12-08T09:47:41Z
   Vendor: Cryptomania Clothing
   Product Type: cap
   Availability: Available
@@ -931,13 +931,13 @@
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0882/8361/1402/files/xrp-inspired--trucker-cap-1.jpg?v=1779406511
     Price: €29.90 EUR
-  - [Black/ White](https://www.cryptomaniaclothing.com/products/xrp-logo-trucker-hat?variant=52386503262474)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0882/8361/1402/files/retro-trucker-hat-black-white-front-69651b86cae9b.jpg?v=1779406510
-    Price: €29.90 EUR
   - [White](https://www.cryptomaniaclothing.com/products/xrp-logo-trucker-hat?variant=52386503295242)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0882/8361/1402/files/retro-trucker-hat-white-front-69651b86cc426.jpg?v=1779406509
+    Price: €29.90 EUR
+  - [Black/ White](https://www.cryptomaniaclothing.com/products/xrp-logo-trucker-hat?variant=52386503262474)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0882/8361/1402/files/retro-trucker-hat-black-white-front-69651b86cae9b.jpg?v=1779406510
     Price: €29.90 EUR
 - [XRP Inspired Trucker – Bitcoin Culture Cap](https://www.cryptomaniaclothing.com/products/xrp-logo-trucker-hat-1): Shop the XRP Inspired Trucker — a  trucker cap for XRP holders and digital asset traders. Breathable mesh back, adjustable snapback. Great gift.
   Updated: 2026-11-24T06:12:55Z
@@ -1057,7 +1057,7 @@
     Image: https://cdn.shopify.com/s/files/1/0882/8361/1402/files/retro-trucker-hat-white-front-67b5e32399b25.jpg?v=1779406512
     Price: €29.90 EUR
 - [Bitcoin BTC Name Trucker Cap for  – Web3 Trucker Cap](https://www.cryptomaniaclothing.com/products/bitcoin-btc-logo-name-trucker-hat): Shop the Bitcoin BTC Name Trucker Cap for  Market Traders — a  trucker cap for BTC traders and HODLers. Breathable mesh back, adjustable.
-  Updated: 2026-08-29T01:35:07Z
+  Updated: 2026-12-13T02:08:22Z
   Vendor: Cryptomania Clothing
   Product Type: cap
   Availability: Available
@@ -1074,13 +1074,13 @@
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0882/8361/1402/files/retro-trucker-hat-navy-white-front-696509ceec49a.jpg?v=1779406518
     Price: €29.90 EUR
-  - [Charcoal/ Black](https://www.cryptomaniaclothing.com/products/bitcoin-btc-logo-name-trucker-hat?variant=52385944633610)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0882/8361/1402/files/retro-trucker-hat-charcoal-front-696509ceec979.jpg?v=1779406518
-    Price: €29.90 EUR
   - [Charcoal](https://www.cryptomaniaclothing.com/products/bitcoin-btc-logo-name-trucker-hat?variant=52385944666378)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0882/8361/1402/files/retro-trucker-hat-charcoal-front-696509ceec979.jpg?v=1779406518
+    Price: €29.90 EUR
+  - [Charcoal/ Black](https://www.cryptomaniaclothing.com/products/bitcoin-btc-logo-name-trucker-hat?variant=52385944633610)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0882/8361/1402/files/retro-trucker-hat-charcoal-black-front-6b17d507eb1e7.jpg?v=1796724516
     Price: €29.90 EUR
   - [Cranberry](https://www.cryptomaniaclothing.com/products/bitcoin-btc-logo-name-trucker-hat?variant=52385944699146)
     Availability: Available
@@ -1089,6 +1089,10 @@
   - [Red](https://www.cryptomaniaclothing.com/products/bitcoin-btc-logo-name-trucker-hat?variant=52385944731914)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0882/8361/1402/files/retro-trucker-hat-red-front-696509ceece8f.jpg?v=1779406517
+    Price: €29.90 EUR
+  - [Khaki](https://www.cryptomaniaclothing.com/products/bitcoin-btc-logo-name-trucker-hat?variant=52385944961290)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0882/8361/1402/files/retro-trucker-hat-khaki-front-696509ceee997.jpg?v=1779406512
     Price: €29.90 EUR
   - [Brown/ Khaki](https://www.cryptomaniaclothing.com/products/bitcoin-btc-logo-name-trucker-hat?variant=52385944764682)
     Availability: Available
@@ -1113,10 +1117,6 @@
   - [Heather Grey/White](https://www.cryptomaniaclothing.com/products/bitcoin-btc-logo-name-trucker-hat?variant=52385944928522)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0882/8361/1402/files/retro-trucker-hat-heather-grey-white-front-696509ceee4fa.jpg?v=1779406513
-    Price: €29.90 EUR
-  - [Khaki](https://www.cryptomaniaclothing.com/products/bitcoin-btc-logo-name-trucker-hat?variant=52385944961290)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0882/8361/1402/files/retro-trucker-hat-khaki-front-696509ceee997.jpg?v=1779406512
     Price: €29.90 EUR
   - [Moss/ Khaki](https://www.cryptomaniaclothing.com/products/bitcoin-btc-logo-name-trucker-hat?variant=52385944994058)
     Availability: Available
@@ -1217,7 +1217,7 @@
     Image: https://cdn.shopify.com/s/files/1/0882/8361/1402/files/retro-trucker-hat-heather-grey-white-front-6965036eb7733.jpg?v=1779406515
     Price: €29.90 EUR
 - [Nexo Inspired  Trucker Cap for –  Snapback Cap](https://www.cryptomaniaclothing.com/products/nexo-logo-trucker-hat): Shop the Nexo Inspired  Trucker Cap for Digital Finance Fans — a  trucker cap for  traders and blockchain believers. Breathable mesh.
-  Updated: 2026-08-29T01:35:09Z
+  Updated: 2026-12-08T09:47:40Z
   Vendor: Cryptomania Clothing
   Product Type: cap
   Availability: Available
@@ -1230,6 +1230,10 @@
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0882/8361/1402/files/retro-trucker-hat-navy-front-6965025227511.jpg?v=1779406518
     Price: €29.90 EUR
+  - [White](https://www.cryptomaniaclothing.com/products/nexo-logo-trucker-hat?variant=52385724170506)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0882/8361/1402/files/retro-trucker-hat-white-front-6965025228b93.jpg?v=1779406516
+    Price: €29.90 EUR
   - [Navy/ White](https://www.cryptomaniaclothing.com/products/nexo-logo-trucker-hat?variant=52385724104970)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0882/8361/1402/files/retro-trucker-hat-navy-white-front-6965025228765.jpg?v=1779406517
@@ -1237,10 +1241,6 @@
   - [Silver](https://www.cryptomaniaclothing.com/products/nexo-logo-trucker-hat?variant=52385724137738)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0882/8361/1402/files/retro-trucker-hat-silver-front-6965025228989.jpg?v=1779406516
-    Price: €29.90 EUR
-  - [White](https://www.cryptomaniaclothing.com/products/nexo-logo-trucker-hat?variant=52385724170506)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0882/8361/1402/files/retro-trucker-hat-white-front-6965025228b93.jpg?v=1779406516
     Price: €29.90 EUR
 - [Optimism OP Streetwear Trucker Cap for – Bitcoin Culture Cap](https://www.cryptomaniaclothing.com/products/optimism-op-trucker-hat): Shop the Optimism OP Streetwear Trucker Cap for  Holders — a  trucker cap for ETH holders and Web3 builders. Breathable mesh back, adjustable.
   Updated: 2026-08-29T01:35:10Z
@@ -1261,7 +1261,7 @@
     Image: https://cdn.shopify.com/s/files/1/0882/8361/1402/files/retro-trucker-hat-white-front-69650140c8769.jpg?v=1779406518
     Price: €29.90 EUR
 - [Ethereum ETH Premium Trucker Cap for – Bitcoin Mesh-Back Cap](https://www.cryptomaniaclothing.com/products/ethereum-eth-trucker-hat-1): Shop the Ethereum ETH Premium Trucker Cap for Blockchain Enthusiasts — a  trucker cap for ETH holders and Web3 builders. Breathable mesh back,.
-  Updated: 2026-08-29T01:35:10Z
+  Updated: 2026-12-08T09:47:40Z
   Vendor: Cryptomania Clothing
   Product Type: cap
   Availability: Available
@@ -1273,6 +1273,10 @@
   - [Navy](https://www.cryptomaniaclothing.com/products/ethereum-eth-trucker-hat-1?variant=52385652932874)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0882/8361/1402/files/retro-trucker-hat-navy-front-6964ffc61c06e.jpg?v=1779406520
+    Price: €29.90 EUR
+  - [White](https://www.cryptomaniaclothing.com/products/ethereum-eth-trucker-hat-1?variant=52385653096714)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0882/8361/1402/files/retro-trucker-hat-white-front-6964ffc61e7c2.jpg?v=1779406517
     Price: €29.90 EUR
   - [Navy/ White](https://www.cryptomaniaclothing.com/products/ethereum-eth-trucker-hat-1?variant=52385652965642)
     Availability: Available
@@ -1290,10 +1294,6 @@
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0882/8361/1402/files/retro-trucker-hat-silver-front-6964ffc61e43b.jpg?v=1779406517
     Price: €29.90 EUR
-  - [White](https://www.cryptomaniaclothing.com/products/ethereum-eth-trucker-hat-1?variant=52385653096714)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0882/8361/1402/files/retro-trucker-hat-white-front-6964ffc61e7c2.jpg?v=1779406517
-    Price: €29.90 EUR
 - [NEAR Protocol  Trucker Cap for Web3 – Web3 Trucker Cap](https://www.cryptomaniaclothing.com/products/near-protocol-near-trucker-hat): Shop the NEAR Protocol  Trucker Cap for Web3 Traders — a  trucker cap for  traders and blockchain believers. Breathable mesh back,.
   Updated: 2026-08-29T01:35:11Z
   Vendor: Cryptomania Clothing
@@ -1309,7 +1309,7 @@
     Image: https://cdn.shopify.com/s/files/1/0882/8361/1402/files/retro-trucker-hat-black-white-front-6964fdc923edf.jpg?v=1779406518
     Price: €29.90 EUR
 - [Hedera HBAR  Trucker Cap for – Bitcoin Culture Cap](https://www.cryptomaniaclothing.com/products/hedera-hbar-trucker-hat): Shop the Hedera HBAR  Trucker Cap for Enterprise Blockchain Culture — a  trucker cap for  traders and blockchain believers. Breathable.
-  Updated: 2026-08-29T01:35:11Z
+  Updated: 2026-12-08T09:47:30Z
   Vendor: Cryptomania Clothing
   Product Type: cap
   Availability: Available
@@ -1317,6 +1317,10 @@
   - [Black](https://www.cryptomaniaclothing.com/products/hedera-hbar-trucker-hat?variant=52385603977482)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0882/8361/1402/files/hedera-trucker-cap-1.jpg?v=1779876940
+    Price: €29.90 EUR
+  - [White](https://www.cryptomaniaclothing.com/products/hedera-hbar-trucker-hat?variant=52385604075786)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0882/8361/1402/files/retro-trucker-hat-white-front-6964fcb757289.jpg?v=1779406518
     Price: €29.90 EUR
   - [Black/ White](https://www.cryptomaniaclothing.com/products/hedera-hbar-trucker-hat?variant=52385604010250)
     Availability: Available
@@ -1326,12 +1330,8 @@
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0882/8361/1402/files/retro-trucker-hat-heather-black-front-6964fcb75701f.jpg?v=1779406522
     Price: €29.90 EUR
-  - [White](https://www.cryptomaniaclothing.com/products/hedera-hbar-trucker-hat?variant=52385604075786)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0882/8361/1402/files/retro-trucker-hat-white-front-6964fcb757289.jpg?v=1779406518
-    Price: €29.90 EUR
 - [Injective INJ   Trucker Cap – Blockchain Trucker Hat](https://www.cryptomaniaclothing.com/products/injective-inj-trucker-hat): Shop the Injective INJ   Trucker Cap for DeFi Traders — a  trucker cap for  traders and blockchain believers. Breathable mesh.
-  Updated: 2026-08-29T01:35:11Z
+  Updated: 2026-12-08T09:47:30Z
   Vendor: Cryptomania Clothing
   Product Type: cap
   Availability: Available
@@ -1344,6 +1344,10 @@
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0882/8361/1402/files/retro-trucker-hat-navy-front-6963df68c040f.jpg?v=1779406519
     Price: €29.90 EUR
+  - [White](https://www.cryptomaniaclothing.com/products/injective-inj-trucker-hat?variant=52382019682570)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0882/8361/1402/files/retro-trucker-hat-white-front-6963df68c0913.jpg?v=1779406519
+    Price: €29.90 EUR
   - [Navy/ White](https://www.cryptomaniaclothing.com/products/injective-inj-trucker-hat?variant=52382019617034)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0882/8361/1402/files/retro-trucker-hat-navy-white-front-6963df68c063b.jpg?v=1779406519
@@ -1351,10 +1355,6 @@
   - [Silver](https://www.cryptomaniaclothing.com/products/injective-inj-trucker-hat?variant=52382019649802)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0882/8361/1402/files/retro-trucker-hat-silver-front-6963df68bf02e.jpg?v=1779406519
-    Price: €29.90 EUR
-  - [White](https://www.cryptomaniaclothing.com/products/injective-inj-trucker-hat?variant=52382019682570)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0882/8361/1402/files/retro-trucker-hat-white-front-6963df68c0913.jpg?v=1779406519
     Price: €29.90 EUR
 - [Internet Computer ICP  Trucker Cap –  Snapback Cap](https://www.cryptomaniaclothing.com/products/internet-computer-icp-trucker-hat): Shop the Internet Computer ICP  Trucker Cap for Web3 Builders — a  trucker cap for  traders and blockchain believers. Breathable mesh.
   Updated: 2026-08-29T01:35:12Z
@@ -1411,7 +1411,7 @@
     Image: https://cdn.shopify.com/s/files/1/0882/8361/1402/files/retro-trucker-hat-white-front-6963d953169b0.jpg?v=1779406520
     Price: €29.90 EUR
 - [Filecoin FIL Blockchain Trucker Cap for – Bitcoin Culture Cap](https://www.cryptomaniaclothing.com/products/filecoin-fil-trucker-hat): Shop the Filecoin FIL Blockchain Trucker Cap for Decentralized Storage Fan — a  trucker cap for  traders and blockchain believers. Breathable.
-  Updated: 2026-08-29T01:35:13Z
+  Updated: 2026-12-08T09:47:30Z
   Vendor: Cryptomania Clothing
   Product Type: cap
   Availability: Available
@@ -1420,13 +1420,13 @@
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0882/8361/1402/files/filecoin-trucker-cap-1.jpg?v=1779877366
     Price: €29.90 EUR
-  - [Navy/ White](https://www.cryptomaniaclothing.com/products/filecoin-fil-trucker-hat?variant=52381990256906)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0882/8361/1402/files/retro-trucker-hat-navy-white-front-6963d849b0baa.jpg?v=1779406520
-    Price: €29.90 EUR
   - [White](https://www.cryptomaniaclothing.com/products/filecoin-fil-trucker-hat?variant=52381990322442)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0882/8361/1402/files/retro-trucker-hat-white-front-6963d849b244d.jpg?v=1779406520
+    Price: €29.90 EUR
+  - [Navy/ White](https://www.cryptomaniaclothing.com/products/filecoin-fil-trucker-hat?variant=52381990256906)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0882/8361/1402/files/retro-trucker-hat-navy-white-front-6963d849b0baa.jpg?v=1779406520
     Price: €29.90 EUR
 - [Monero XMR Privacy  Trucker Cap for – Bitcoin Culture Cap](https://www.cryptomaniaclothing.com/products/monero-xmr-privacy--trucker-cap): Shop the Monero XMR Privacy  Trucker Cap for Digital Freedom — a  trucker cap for  traders and blockchain believers. Breathable mesh.
   Updated: 2026-08-29T01:35:14Z
@@ -1496,7 +1496,7 @@
     Image: https://cdn.shopify.com/s/files/1/0882/8361/1402/files/retro-trucker-hat-red-front-6963d14ce38b3.jpg?v=1779406522
     Price: €29.90 EUR
 - [Pudgy Penguins PENGU  Trucker Cap for –  Snapback Cap](https://www.cryptomaniaclothing.com/products/pudgy-penguins-pengu-trucker-hat): Shop the Pudgy Penguins PENGU  Trucker Cap for  Culture — a  trucker cap for  traders and blockchain believers. Breathable mesh back,.
-  Updated: 2026-08-29T01:35:16Z
+  Updated: 2026-12-08T09:47:29Z
   Vendor: Cryptomania Clothing
   Product Type: cap
   Availability: Available
@@ -1505,13 +1505,13 @@
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0882/8361/1402/files/pudgy-penguins-trucker-cap-1.jpg?v=1779878019
     Price: €29.90 EUR
-  - [Navy/ White](https://www.cryptomaniaclothing.com/products/pudgy-penguins-pengu-trucker-hat?variant=52381966401802)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0882/8361/1402/files/retro-trucker-hat-navy-white-front-6963d061db703.jpg?v=1779406525
-    Price: €29.90 EUR
   - [White](https://www.cryptomaniaclothing.com/products/pudgy-penguins-pengu-trucker-hat?variant=52381966434570)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0882/8361/1402/files/retro-trucker-hat-white-front-6963d061dca40.jpg?v=1779406525
+    Price: €29.90 EUR
+  - [Navy/ White](https://www.cryptomaniaclothing.com/products/pudgy-penguins-pengu-trucker-hat?variant=52381966401802)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0882/8361/1402/files/retro-trucker-hat-navy-white-front-6963d061db703.jpg?v=1779406525
     Price: €29.90 EUR
 - [Pyth Network PYTH Trucker Cap for Web3 – Web3 Trucker Cap](https://www.cryptomaniaclothing.com/products/pyth-network-pyth-trucker-hat): Shop the Pyth Network PYTH Trucker Cap for Web3 Market Enthusiasts — a  trucker cap for  traders and blockchain believers. Breathable mesh.
   Updated: 2026-08-29T01:35:16Z
@@ -1535,7 +1535,7 @@
   Image: https://cdn.shopify.com/s/files/1/0882/8361/1402/files/raydium--cap-1.jpg?v=1779879948
   Price: €29.90 EUR
 - [Nexo  Trucker –  Snapback Cap](https://www.cryptomaniaclothing.com/products/nexo-logo-trucker-hat-1): Shop the Nexo  — a  trucker cap for  traders and blockchain believers. Breathable mesh back, adjustable snapback. Great gift under €35.
-  Updated: 2026-08-29T01:35:17Z
+  Updated: 2026-12-08T09:47:29Z
   Vendor: Cryptomania Clothing
   Product Type: cap
   Availability: Available
@@ -1544,6 +1544,10 @@
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0882/8361/1402/files/nexo--trucker-cap-black-1.jpg?v=1779879805
     Price: €29.90 EUR
+  - [White](https://www.cryptomaniaclothing.com/products/nexo-logo-trucker-hat-1?variant=52381090480394)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0882/8361/1402/files/retro-trucker-hat-white-front-6963ab0008814.jpg?v=1779406523
+    Price: €29.90 EUR
   - [Black/ White](https://www.cryptomaniaclothing.com/products/nexo-logo-trucker-hat-1?variant=52381090414858)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0882/8361/1402/files/retro-trucker-hat-black-white-front-6963ab0007546.jpg?v=1779406523
@@ -1551,10 +1555,6 @@
   - [Silver](https://www.cryptomaniaclothing.com/products/nexo-logo-trucker-hat-1?variant=52381090447626)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0882/8361/1402/files/retro-trucker-hat-silver-front-6963ab00085e1.jpg?v=1779406523
-    Price: €29.90 EUR
-  - [White](https://www.cryptomaniaclothing.com/products/nexo-logo-trucker-hat-1?variant=52381090480394)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0882/8361/1402/files/retro-trucker-hat-white-front-6963ab0008814.jpg?v=1779406523
     Price: €29.90 EUR
 - [Virtuals Protocol  Trucker Cap for AI – Bitcoin Culture Cap](https://www.cryptomaniaclothing.com/products/virtuals-protocol-virtual-trucker-hat): Shop the Virtuals Protocol  Trucker Cap for AI & Web3 Culture — a  trucker cap for  traders and blockchain believers. Breathable mesh.
   Updated: 2026-08-29T01:35:17Z
@@ -1579,7 +1579,7 @@
     Image: https://cdn.shopify.com/s/files/1/0882/8361/1402/files/retro-trucker-hat-white-front-6963aa1a058ed.jpg?v=1779406523
     Price: €29.90 EUR
 - [Solflare Wallet Inspired Trucker Cap for – Bitcoin Mesh-Back Cap](https://www.cryptomaniaclothing.com/products/solflare-wallet-trucker-hat): Shop the Solflare Wallet Inspired Trucker Cap for Solana Web3 Users — a  trucker cap for SOL holders and DeFi fans. Breathable mesh back, adjustable.
-  Updated: 2026-08-29T01:35:18Z
+  Updated: 2026-12-08T09:47:29Z
   Vendor: Cryptomania Clothing
   Product Type: cap
   Availability: Available
@@ -1592,6 +1592,10 @@
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0882/8361/1402/files/retro-trucker-hat-cranberry-front-6963a947548b6.jpg?v=1779406527
     Price: €29.90 EUR
+  - [White](https://www.cryptomaniaclothing.com/products/solflare-wallet-trucker-hat?variant=52381068099850)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0882/8361/1402/files/retro-trucker-hat-white-front-6963a9475503d.jpg?v=1779406526
+    Price: €29.90 EUR
   - [Heather Grey/White](https://www.cryptomaniaclothing.com/products/solflare-wallet-trucker-hat?variant=52381068001546)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0882/8361/1402/files/retro-trucker-hat-heather-grey-white-front-6963a94754add.jpg?v=1779406526
@@ -1603,10 +1607,6 @@
   - [Khaki](https://www.cryptomaniaclothing.com/products/solflare-wallet-trucker-hat?variant=52381068067082)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0882/8361/1402/files/retro-trucker-hat-khaki-front-6963a94754d8e.jpg?v=1779406526
-    Price: €29.90 EUR
-  - [White](https://www.cryptomaniaclothing.com/products/solflare-wallet-trucker-hat?variant=52381068099850)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0882/8361/1402/files/retro-trucker-hat-white-front-6963a9475503d.jpg?v=1779406526
     Price: €29.90 EUR
 - [Aave DeFi  Trucker Cap for – Bitcoin Mesh-Back Cap](https://www.cryptomaniaclothing.com/products/aave--trucker-hat-1): Shop the Aave DeFi  Trucker Cap for Blockchain Finance Culture — a  trucker cap for  traders and blockchain believers. Breathable mesh.
   Updated: 2026-08-29T01:35:18Z
@@ -1634,7 +1634,7 @@
   Image: https://cdn.shopify.com/s/files/1/0882/8361/1402/files/aptos--trucker-cap-1.jpg?v=1779878598
   Price: €29.90 EUR
 - [Axie Infinity AXS Gaming  Trucker Cap – HODLer Snapback Hat](https://www.cryptomaniaclothing.com/products/axie-infinity-axs-trucker-hat): Shop the Axie Infinity AXS Gaming  Trucker Cap for  Culture — a  trucker cap for  traders and blockchain believers. Breathable mesh.
-  Updated: 2026-08-29T01:35:19Z
+  Updated: 2026-12-08T09:47:29Z
   Vendor: Cryptomania Clothing
   Product Type: cap
   Availability: Available
@@ -1643,6 +1643,10 @@
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0882/8361/1402/files/axie-infinity-trucler-cap-1.jpg?v=1779878671
     Price: €29.90 EUR
+  - [White](https://www.cryptomaniaclothing.com/products/axie-infinity-axs-trucker-hat?variant=52381054173450)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0882/8361/1402/files/retro-trucker-hat-white-front-6963a6ef68073.jpg?v=1779406524
+    Price: €29.90 EUR
   - [Navy/ White](https://www.cryptomaniaclothing.com/products/axie-infinity-axs-trucker-hat?variant=52381054107914)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0882/8361/1402/files/retro-trucker-hat-navy-white-front-6963a6ef66cb9.jpg?v=1779406525
@@ -1650,10 +1654,6 @@
   - [Silver](https://www.cryptomaniaclothing.com/products/axie-infinity-axs-trucker-hat?variant=52381054140682)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0882/8361/1402/files/retro-trucker-hat-silver-front-6963a6ef67e46.jpg?v=1779406525
-    Price: €29.90 EUR
-  - [White](https://www.cryptomaniaclothing.com/products/axie-infinity-axs-trucker-hat?variant=52381054173450)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0882/8361/1402/files/retro-trucker-hat-white-front-6963a6ef68073.jpg?v=1779406524
     Price: €29.90 EUR
 - [GateToken GT  Trucker Cap for –  Trucker Hat](https://www.cryptomaniaclothing.com/products/gate--gt-trucker-hat): Shop the GateToken GT  Trucker Cap for Exchange & Web3 Enthusiasts — a  trucker cap for  traders and blockchain believers. Breathable.
   Updated: 2026-08-29T01:35:20Z
@@ -1710,7 +1710,7 @@
     Image: https://cdn.shopify.com/s/files/1/0882/8361/1402/files/retro-trucker-hat-white-front-6963815cee621.jpg?v=1779406526
     Price: €29.90 EUR
 - [Litecoin LTC  Trucker Cap for Digital –  Trucker Hat](https://www.cryptomaniaclothing.com/products/litecoin-ltc-trucker-hat): Shop the Litecoin LTC  Trucker Cap for Digital Currency Supporters — a  trucker cap for  traders and blockchain believers. Breathable.
-  Updated: 2026-08-29T01:35:21Z
+  Updated: 2026-12-08T09:47:28Z
   Vendor: Cryptomania Clothing
   Product Type: cap
   Availability: Available
@@ -1719,6 +1719,10 @@
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0882/8361/1402/files/litecoin--trucker-cap-1.jpg?v=1779879610
     Price: €29.90 EUR
+  - [White](https://www.cryptomaniaclothing.com/products/litecoin-ltc-trucker-hat?variant=52380847276298)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0882/8361/1402/files/retro-trucker-hat-white-front-6963807421e4d.jpg?v=1779406527
+    Price: €29.90 EUR
   - [Navy/ White](https://www.cryptomaniaclothing.com/products/litecoin-ltc-trucker-hat?variant=52380847210762)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0882/8361/1402/files/retro-trucker-hat-navy-white-front-6963807420cbd.jpg?v=1779406528
@@ -1726,10 +1730,6 @@
   - [Silver](https://www.cryptomaniaclothing.com/products/litecoin-ltc-trucker-hat?variant=52380847243530)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0882/8361/1402/files/retro-trucker-hat-silver-front-6963807421c49.jpg?v=1779406528
-    Price: €29.90 EUR
-  - [White](https://www.cryptomaniaclothing.com/products/litecoin-ltc-trucker-hat?variant=52380847276298)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0882/8361/1402/files/retro-trucker-hat-white-front-6963807421e4d.jpg?v=1779406527
     Price: €29.90 EUR
 - [Hyperliquid HYPE  Trucker Cap for – Web3 Trucker Cap](https://www.cryptomaniaclothing.com/products/hyperliquid-hype-trucker-hat): Shop the Hyperliquid HYPE  Trucker Cap for  Market Traders — a  trucker cap for  traders and blockchain believers. Breathable.
   Updated: 2026-08-29T01:35:21Z
@@ -1817,28 +1817,28 @@
     Image: https://cdn.shopify.com/s/files/1/0882/8361/1402/files/theta-network-trucker-cap-1.jpg?v=1779879161
     Price: €29.90 EUR
 - [Algorand  Desk Mug – Blockchain Coffee Mug](https://www.cryptomaniaclothing.com/products/algorand-algo-mug): Shop the Algorand  Desk Mug for  Market Supporters — a ceramic coffee cup for  traders and blockchain believers. Dishwasher safe,.
-  Updated: 2026-12-05T16:11:33Z
+  Updated: 2026-12-11T20:45:07Z
   Vendor: Cryptomania Clothing
   Product Type: mug
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0882/8361/1402/files/algorand-mug-1.jpg?v=1779969613
   Price: €21.90 EUR
 - [Stellar XLM  Mug for –  Culture Coffee Cup](https://www.cryptomaniaclothing.com/products/stellar-xlm-mug): Shop the Stellar XLM  Mug for Blockchain Finance Enthusiasts — a ceramic coffee cup for  traders and blockchain believers. Dishwasher safe,.
-  Updated: 2026-12-05T16:11:35Z
+  Updated: 2026-12-11T20:47:11Z
   Vendor: Cryptomania Clothing
   Product Type: mug
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0882/8361/1402/files/stellar-mug-1.jpg?v=1779971451
   Price: €21.90 EUR
 - [Altcoin Addict  –  Culture Coffee Cup](https://www.cryptomaniaclothing.com/products/altcoin-addict--mug): Shop the Altcoin Addict  — a ceramic coffee cup for  traders and blockchain believers. Dishwasher safe, desk-ready daily use. Perfect gift.
-  Updated: 2026-12-05T16:11:36Z
+  Updated: 2026-12-11T20:47:53Z
   Vendor: Cryptomania Clothing
   Product Type: mug
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0882/8361/1402/files/altcoin-addict-mug-1.jpg?v=1779968602
   Price: €21.90 EUR
 - [Bitcoin BTC  Mug for –   Desk Mug](https://www.cryptomaniaclothing.com/products/bitcoin-btc-mug): Shop the Bitcoin BTC  Mug for Digital Asset Traders — a ceramic coffee cup for BTC traders and HODLers. Dishwasher safe, desk-ready daily use.
-  Updated: 2026-12-05T16:11:37Z
+  Updated: 2026-12-11T20:48:35Z
   Vendor: Cryptomania Clothing
   Product Type: mug
   Availability: Available
@@ -1848,18 +1848,18 @@
     Image: https://cdn.shopify.com/s/files/1/0882/8361/1402/files/bitcoin-mug-orange-1.jpg?v=1779969225
     Price: €21.90 EUR
   - [Version 2](https://www.cryptomaniaclothing.com/products/bitcoin-btc-mug?variant=53174761095434)
-    Availability: Not Available
+    Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0882/8361/1402/files/bitcoin-mug-orange-1.jpg?v=1779969225
     Price: €21.90 EUR
 - [Celestia TIA  Mug for – Web3 Trader Ceramic Mug](https://www.cryptomaniaclothing.com/products/celestia-tia-mug): Shop the Celestia TIA  Mug for Modular Blockchain Enthusiasts — a ceramic coffee cup for  traders and blockchain believers. Dishwasher safe,.
-  Updated: 2026-12-05T16:11:38Z
+  Updated: 2026-12-11T20:49:53Z
   Vendor: Cryptomania Clothing
   Product Type: mug
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0882/8361/1402/files/celestia--mug-black-1.jpg?v=1779973136
   Price: €21.90 EUR
 - [Chainlink LINK  Mug – Web3 Trader Ceramic Mug](https://www.cryptomaniaclothing.com/products/chainlink-link-mug): Shop the Chainlink LINK  Mug for Blockchain & Oracle Fans — a ceramic coffee cup for  traders and blockchain believers. Dishwasher safe,.
-  Updated: 2026-12-05T16:11:39Z
+  Updated: 2026-12-11T20:49:52Z
   Vendor: Cryptomania Clothing
   Product Type: mug
   Availability: Available
@@ -1869,25 +1869,25 @@
     Image: https://cdn.shopify.com/s/files/1/0882/8361/1402/files/chainlink-link-mug-white-1.jpg?v=1779976593
     Price: €21.90 EUR
   - [Version 2](https://www.cryptomaniaclothing.com/products/chainlink-link-mug?variant=53174761849098)
-    Availability: Not Available
+    Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0882/8361/1402/files/chainlink-link-mug-black-1_a71fe993-d80b-46f4-aefa-fc4c5f768669.jpg?v=1780936377
     Price: €21.90 EUR
 - [Coinbase Inspired – BTC Trader Ceramic Cup](https://www.cryptomaniaclothing.com/products/coinbase-mug): Shop the Coinbase Inspired Mug | Premium   — a ceramic coffee cup for  traders and blockchain believers. Dishwasher safe, desk-ready.
-  Updated: 2026-08-29T01:35:26Z
+  Updated: 2026-12-11T20:51:05Z
   Vendor: Cryptomania Clothing
   Product Type: mug
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0882/8361/1402/files/coinbase-mug-white-1.jpg?v=1779976808
   Price: €19.90 EUR
 - [Ethereum ETH Variations Mug –  Enthusiast Ceramic Cup](https://www.cryptomaniaclothing.com/products/ethereum-eth-logo-variations-mug): Shop the Ethereum ETH Variations Mug for  Market Enthusiasts — a ceramic coffee cup for ETH holders and Web3 builders. Dishwasher safe, desk-ready.
-  Updated: 2026-12-02T20:16:49Z
+  Updated: 2026-12-11T20:51:05Z
   Vendor: Cryptomania Clothing
   Product Type: mug
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0882/8361/1402/files/white-glossy-mug-white-11-oz-handle-on-right-67b81062d6834.jpg?v=1779406532
   Price: €19.90 EUR
 - [TRON TRX  Mug for –   Desk Mug](https://www.cryptomaniaclothing.com/products/tron-trx-mug): Shop the TRON TRX  Mug for Blockchain Lifestyle Setups — a ceramic coffee cup for  traders and blockchain believers. Dishwasher safe,.
-  Updated: 2026-12-05T16:11:40Z
+  Updated: 2026-12-11T20:52:18Z
   Vendor: Cryptomania Clothing
   Product Type: mug
   Availability: Available
@@ -1897,15 +1897,15 @@
     Image: https://cdn.shopify.com/s/files/1/0882/8361/1402/files/white-glossy-mug-white-11-oz-handle-on-right-67b810b67a7e2.jpg?v=1779406534
     Price: €21.90 EUR
   - [Version 2](https://www.cryptomaniaclothing.com/products/tron-trx-mug?variant=53174791766282)
-    Availability: Not Available
+    Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0882/8361/1402/files/black-glossy-mug-black-11-oz-handle-on-right-67b86747f145f_38a375bd-b6f2-4333-920c-8922aac2cbb1.jpg?v=1780936554
     Price: €21.90 EUR
   - [Version 3](https://www.cryptomaniaclothing.com/products/tron-trx-mug?variant=53174791799050)
-    Availability: Not Available
+    Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0882/8361/1402/files/tron-mug-1_fd7faebb-48d7-4190-b395-782617c82c8c.jpg?v=1780936554
     Price: €21.90 EUR
 - [Uniswap UNI  Desk Mug – Blockchain Coffee Mug](https://www.cryptomaniaclothing.com/products/uniswap-uni-mug): Shop the Uniswap UNI  Desk Mug for  Enthusiasts — a ceramic coffee cup for  traders and blockchain believers. Dishwasher safe,.
-  Updated: 2026-12-05T16:11:41Z
+  Updated: 2026-12-11T20:52:18Z
   Vendor: Cryptomania Clothing
   Product Type: mug
   Availability: Available
@@ -1915,19 +1915,19 @@
     Image: https://cdn.shopify.com/s/files/1/0882/8361/1402/files/white-glossy-mug-white-11-oz-handle-on-right-67b8116c115e2.jpg?v=1779406535
     Price: €21.90 EUR
   - [Version 2](https://www.cryptomaniaclothing.com/products/uniswap-uni-mug?variant=53174793699594)
-    Availability: Not Available
+    Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0882/8361/1402/files/white-glossy-mug-white-11-oz-handle-on-right-67b811cdbb91a_7d89b617-c8c7-4c76-8617-529efcfc3e9c.jpg?v=1780936566
     Price: €21.90 EUR
   - [Version 3](https://www.cryptomaniaclothing.com/products/uniswap-uni-mug?variant=53174793732362)
-    Availability: Not Available
+    Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0882/8361/1402/files/uniswap-mug-1_2688d146-8082-4b26-a5cc-8d3bd1598b45.jpg?v=1780936566
     Price: €21.90 EUR
   - [Version 4](https://www.cryptomaniaclothing.com/products/uniswap-uni-mug?variant=53174793765130)
-    Availability: Not Available
+    Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0882/8361/1402/files/black-glossy-mug-black-11-oz-handle-on-right-67b8686344835_7ad61e3f-e779-458c-9fe1-8d500749893a.jpg?v=1780936566
     Price: €21.90 EUR
 - [White Ethereum ETH  Mug for –  Enthusiast Ceramic Cup](https://www.cryptomaniaclothing.com/products/ethereum-eth-mug): Shop the Ethereum ETH  Mug for Web3 & Blockchain Culture — a ceramic coffee cup for ETH holders and Web3 builders. Dishwasher safe, desk-ready daily
-  Updated: 2026-11-23T18:01:54Z
+  Updated: 2026-12-11T20:53:39Z
   Vendor: Cryptomania Clothing
   Product Type: mug
   Availability: Available
@@ -1937,11 +1937,11 @@
     Image: https://cdn.shopify.com/s/files/1/0882/8361/1402/files/ethereum-mug-white-1.jpg?v=1779976530
     Price: €19.90 EUR
   - [Version 2](https://www.cryptomaniaclothing.com/products/ethereum-eth-mug?variant=53174773612810)
-    Availability: Not Available
+    Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0882/8361/1402/files/ethereum-mug-black-2_1301de93-23dc-46fd-af39-6b2874433c47.jpg?v=1780936443
     Price: €19.90 EUR
 - [Solana SOL  Mug for – Blockchain Coffee Mug](https://www.cryptomaniaclothing.com/products/solana-sol-mug): Shop the Solana SOL  Mug for Blockchain Coffee Setups — a ceramic coffee cup for SOL holders and DeFi fans. Dishwasher safe, desk-ready daily use.
-  Updated: 2026-08-29T01:35:29Z
+  Updated: 2026-12-11T21:05:26Z
   Vendor: Cryptomania Clothing
   Product Type: mug
   Availability: Available
@@ -1951,25 +1951,25 @@
     Image: https://cdn.shopify.com/s/files/1/0882/8361/1402/files/solana-mug-white-1.jpg?v=1779974927
     Price: €19.90 EUR
   - [Version 2](https://www.cryptomaniaclothing.com/products/solana-sol-mug?variant=53174787014922)
-    Availability: Not Available
+    Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0882/8361/1402/files/solana-mug-black-1_f59f44f1-3e18-442c-a2fe-862c3408768a.jpg?v=1780936523
     Price: €19.90 EUR
 - [Solana SOL Round Mug for – Bitcoin HODLer Coffee Mug](https://www.cryptomaniaclothing.com/products/solana-sol-round-logo-mug): Shop the Solana SOL Round Mug for  Traders & Web3 Fans — a ceramic coffee cup for SOL holders and DeFi fans. Dishwasher safe, desk-ready daily use.
-  Updated: 2026-12-05T16:11:43Z
+  Updated: 2026-12-11T21:06:45Z
   Vendor: Cryptomania Clothing
   Product Type: mug
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0882/8361/1402/files/solana-round-symbol-mug-1.jpg?v=1779978819
   Price: €21.90 EUR
 - [Solana SOL Name Mug for Web3 – Web3 Trader Ceramic Mug](https://www.cryptomaniaclothing.com/products/solana-sol-logo-name-mug): Shop the Solana SOL Name Mug for Web3 & Blockchain Supporters — a ceramic coffee cup for SOL holders and DeFi fans. Dishwasher safe, desk-ready daily use.
-  Updated: 2026-08-29T01:35:30Z
+  Updated: 2026-12-11T21:07:35Z
   Vendor: Cryptomania Clothing
   Product Type: mug
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0882/8361/1402/files/white-glossy-mug-white-11-oz-handle-on-right-67b8132198f8b.jpg?v=1779406537
   Price: €19.90 EUR
 - [Binance Inspired  Mug –   Desk Mug](https://www.cryptomaniaclothing.com/products/binance-logo-mug): Shop the Binance Inspired  Mug for Exchange  Enthusiasts — a ceramic coffee cup for  traders and blockchain believers. Dishwasher safe,
-  Updated: 2026-08-29T01:35:30Z
+  Updated: 2026-12-11T21:08:28Z
   Vendor: Cryptomania Clothing
   Product Type: mug
   Availability: Available
@@ -1979,15 +1979,15 @@
     Image: https://cdn.shopify.com/s/files/1/0882/8361/1402/files/white-glossy-mug-white-11-oz-handle-on-right-67b8137965bef.jpg?v=1779406538
     Price: €19.90 EUR
   - [Version 2](https://www.cryptomaniaclothing.com/products/binance-logo-mug?variant=53174754148618)
-    Availability: Not Available
+    Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0882/8361/1402/files/binance-mug-yellow-1_f5198a93-0a5d-47da-9408-2c96fdbadeba.jpg?v=1780936319
     Price: €19.90 EUR
   - [Version 3](https://www.cryptomaniaclothing.com/products/binance-logo-mug?variant=53174754181386)
-    Availability: Not Available
+    Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0882/8361/1402/files/binance-mug-black-1_55ab9d41-8c10-4b46-b231-c55ea3bdaa7e.jpg?v=1780936319
     Price: €19.90 EUR
 - [XRP  Mug for – Bitcoin HODLer Coffee Mug](https://www.cryptomaniaclothing.com/products/xrp-mug): Shop the XRP  Mug for Blockchain &  Culture — a ceramic coffee cup for XRP holders and digital asset traders. Dishwasher safe, desk-ready.
-  Updated: 2026-12-05T16:11:44Z
+  Updated: 2026-12-11T20:01:26Z
   Vendor: Cryptomania Clothing
   Product Type: mug
   Availability: Available
@@ -1997,58 +1997,58 @@
     Image: https://cdn.shopify.com/s/files/1/0882/8361/1402/files/white-glossy-mug-white-11-oz-handle-on-right-67b813cb0a491.jpg?v=1779406536
     Price: €21.90 EUR
   - [Version 2](https://www.cryptomaniaclothing.com/products/xrp-mug?variant=53174677504266)
-    Availability: Not Available
+    Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0882/8361/1402/files/white-glossy-mug-white-11-oz-handle-on-right-67b81412916b9_7310be71-22a3-4c7d-9443-d3d559ee7e26.jpg?v=1780935626
     Price: €21.90 EUR
   - [Version 3](https://www.cryptomaniaclothing.com/products/xrp-mug?variant=53174677537034)
-    Availability: Not Available
+    Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0882/8361/1402/files/white-glossy-mug-white-11-oz-handle-on-right-67b814e844fe6_bcfe42a7-c606-4e0d-a978-2b6cf8c6cf30.jpg?v=1780935625
     Price: €21.90 EUR
   - [Version 4](https://www.cryptomaniaclothing.com/products/xrp-mug?variant=53174677569802)
-    Availability: Not Available
+    Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0882/8361/1402/files/xrp-mug-2_ad4c350a-7924-4a42-93e0-ee83f8fe96e5.jpg?v=1780935625
     Price: €21.90 EUR
   - [Version 5](https://www.cryptomaniaclothing.com/products/xrp-mug?variant=53174677602570)
-    Availability: Not Available
+    Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0882/8361/1402/files/xrp-mug-3_ef99188f-13c7-482d-879c-940d2aad0680.jpg?v=1780935625
     Price: €21.90 EUR
 - [White XRP  Desk Mug for – Bitcoin Ceramic Coffee Mug](https://www.cryptomaniaclothing.com/products/xrp-mug-1): Shop the XRP  Desk Mug for Digital Asset Market Fans — a ceramic coffee cup for XRP holders and digital asset traders. Dishwasher safe, desk-ready.
-  Updated: 2026-12-05T16:11:45Z
+  Updated: 2026-12-11T21:09:44Z
   Vendor: Cryptomania Clothing
   Product Type: mug
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0882/8361/1402/files/white-glossy-mug-white-11-oz-handle-on-right-67b81412916b9.jpg?v=1779406535
   Price: €21.90 EUR
 - [Bittensor TAO AI  – BTC Trader Ceramic Cup](https://www.cryptomaniaclothing.com/products/bittensor-tao-mug): Shop the Bittensor TAO AI  — a ceramic coffee cup for  traders and blockchain believers. Dishwasher safe, desk-ready daily use. Perfect gift.
-  Updated: 2026-12-05T16:11:46Z
+  Updated: 2026-12-11T21:10:24Z
   Vendor: Cryptomania Clothing
   Product Type: mug
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0882/8361/1402/files/bittensor-tao-mug-1.jpg?v=1779979083
   Price: €21.90 EUR
 - [The Graph GRT  Mug for –  Enthusiast Ceramic Cup](https://www.cryptomaniaclothing.com/products/the-graph-grt-mug): Shop the The Graph GRT  Mug for Web3 Developers & Traders — a ceramic coffee cup for  traders and blockchain believers. Dishwasher safe,.
-  Updated: 2026-12-05T16:11:47Z
+  Updated: 2026-12-11T21:11:41Z
   Vendor: Cryptomania Clothing
   Product Type: mug
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0882/8361/1402/files/the-graph--mug-1.jpg?v=1779977934
   Price: €21.90 EUR
 - [XRP  Desk Mug for – Web3 Trader Ceramic Mug](https://www.cryptomaniaclothing.com/products/xrp-mug-2): Shop the XRP  Desk Mug for Digital Asset Market Enthusiasts — a ceramic coffee cup for XRP holders and digital asset traders. Dishwasher safe,.
-  Updated: 2026-12-05T16:11:48Z
+  Updated: 2026-12-11T21:13:11Z
   Vendor: Cryptomania Clothing
   Product Type: mug
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0882/8361/1402/files/white-glossy-mug-white-11-oz-handle-on-right-67b814e844fe6.jpg?v=1779406539
   Price: €21.90 EUR
 - [SEI  Mug for Modern – Blockchain Coffee Mug](https://www.cryptomaniaclothing.com/products/sei-mug): Shop the SEI  Mug for Modern  Culture — a ceramic coffee cup for  traders and blockchain believers. Dishwasher safe, desk-ready daily.
-  Updated: 2026-12-05T16:11:49Z
+  Updated: 2026-12-11T21:13:54Z
   Vendor: Cryptomania Clothing
   Product Type: mug
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0882/8361/1402/files/sei--mug-1.jpg?v=1779978930
   Price: €21.90 EUR
 - [Polygon MATIC  Mug for – Bitcoin Ceramic Coffee Mug](https://www.cryptomaniaclothing.com/products/polygon-matic-mug): Shop the Polygon MATIC  Mug for Blockchain Ecosystem Supporters — a ceramic coffee cup for  traders and blockchain believers. Dishwasher safe,.
-  Updated: 2026-08-29T01:35:33Z
+  Updated: 2026-12-11T21:14:36Z
   Vendor: Cryptomania Clothing
   Product Type: mug
   Availability: Available
@@ -2058,11 +2058,11 @@
     Image: https://cdn.shopify.com/s/files/1/0882/8361/1402/files/polygon-matic-mug-white-1.jpg?v=1779975194
     Price: €19.90 EUR
   - [Version 2](https://www.cryptomaniaclothing.com/products/polygon-matic-mug?variant=53174782918922)
-    Availability: Not Available
+    Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0882/8361/1402/files/polygon-matic-mug-black-1_96131581-31c3-4927-b463-3793f21cb2d2.jpg?v=1780936496
     Price: €19.90 EUR
 - [Bitcoin BTC Name Mug for – Web3 Trader Ceramic Mug](https://www.cryptomaniaclothing.com/products/bitcoin-btc-logo-name-mug): Shop the Bitcoin BTC Name Mug for  Traders & Blockchain Fans — a ceramic coffee cup for BTC traders and HODLers. Dishwasher safe, desk-ready daily.
-  Updated: 2026-12-05T16:11:50Z
+  Updated: 2026-12-11T21:15:19Z
   Vendor: Cryptomania Clothing
   Product Type: mug
   Availability: Available
@@ -2072,25 +2072,25 @@
     Image: https://cdn.shopify.com/s/files/1/0882/8361/1402/files/bitcoin-mug-name-1.jpg?v=1779969024
     Price: €21.90 EUR
   - [Version 2](https://www.cryptomaniaclothing.com/products/bitcoin-btc-logo-name-mug?variant=53174760309002)
-    Availability: Not Available
+    Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0882/8361/1402/files/bitcoin-mug-name-1.jpg?v=1779969024
     Price: €21.90 EUR
 - [SingularityNET AGIX AI Mug –  Culture Coffee Cup](https://www.cryptomaniaclothing.com/products/singularuty-net-agix-mug): Shop the SingularityNET AGIX AI Mug for Web3 Innovation Culture — a ceramic coffee cup for  traders and blockchain believers. Dishwasher safe,.
-  Updated: 2026-08-29T01:35:34Z
+  Updated: 2026-12-11T21:16:03Z
   Vendor: Cryptomania Clothing
   Product Type: mug
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0882/8361/1402/files/white-glossy-mug-white-11-oz-handle-on-right-67b8165078fed.jpg?v=1779406538
   Price: €19.90 EUR
 - [Quant QNT  Mug for – Blockchain Coffee Mug](https://www.cryptomaniaclothing.com/products/quant-qnt-mug): Shop the Quant QNT  Mug for Serious Blockchain Investors — a ceramic coffee cup for  traders and blockchain believers. Dishwasher safe,.
-  Updated: 2026-12-05T16:11:52Z
+  Updated: 2026-12-11T21:16:41Z
   Vendor: Cryptomania Clothing
   Product Type: mug
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0882/8361/1402/files/quant-qnt-mug-1.jpg?v=1779977603
   Price: €21.90 EUR
 - [Render RNDR  Mug for – Bitcoin HODLer Coffee Mug](https://www.cryptomaniaclothing.com/products/render-rndr-mug): Shop the Render RNDR  Mug for AI & Digital Creator Culture — a ceramic coffee cup for  traders and blockchain believers. Dishwasher safe,
-  Updated: 2026-12-05T16:11:53Z
+  Updated: 2026-12-11T21:17:55Z
   Vendor: Cryptomania Clothing
   Product Type: mug
   Availability: Available
@@ -2100,11 +2100,11 @@
     Image: https://cdn.shopify.com/s/files/1/0882/8361/1402/files/white-glossy-mug-white-11-oz-handle-on-right-67b816f16f449.jpg?v=1779406540
     Price: €21.90 EUR
   - [Version 2](https://www.cryptomaniaclothing.com/products/render-rndr-mug?variant=53174783541514)
-    Availability: Not Available
+    Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0882/8361/1402/files/render--mug-black-1_4d6c090b-6666-4562-a5bf-a1f26cba4789.jpg?v=1780936504
     Price: €21.90 EUR
 - [Polkadot DOT Premium Mug for – Bitcoin Ceramic Coffee Mug](https://www.cryptomaniaclothing.com/products/polkadot-dot-mug): Shop the Polkadot DOT Premium Mug for Blockchain Enthusiasts — a ceramic coffee cup for  traders and blockchain believers. Dishwasher safe,.
-  Updated: 2026-12-05T16:11:54Z
+  Updated: 2026-12-11T21:18:39Z
   Vendor: Cryptomania Clothing
   Product Type: mug
   Availability: Available
@@ -2114,29 +2114,29 @@
     Image: https://cdn.shopify.com/s/files/1/0882/8361/1402/files/white-glossy-mug-white-11-oz-handle-on-right-67b81759c8401.jpg?v=1779406539
     Price: €21.90 EUR
   - [Version 2](https://www.cryptomaniaclothing.com/products/polkadot-dot-mug?variant=53174781444362)
-    Availability: Not Available
+    Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0882/8361/1402/files/white-glossy-mug-white-11-oz-handle-on-right-67b817c76f323_624e9cd9-c238-49fd-87cf-3329ff68ff3f.jpg?v=1780936486
     Price: €21.90 EUR
   - [Version 3](https://www.cryptomaniaclothing.com/products/polkadot-dot-mug?variant=53174781477130)
-    Availability: Not Available
+    Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0882/8361/1402/files/polkadot-mug-black-1_fee9d35c-e84a-499d-be78-e4d4062b5c96.jpg?v=1780936486
     Price: €21.90 EUR
 - [Optimism OP Mug for Modern – BTC Trader Ceramic Cup](https://www.cryptomaniaclothing.com/products/optimism-op-mug): Shop the Optimism OP Mug for Modern Blockchain Culture — a ceramic coffee cup for  traders and blockchain believers. Dishwasher safe, desk-ready.
-  Updated: 2026-12-05T16:11:55Z
+  Updated: 2026-12-11T21:19:28Z
   Vendor: Cryptomania Clothing
   Product Type: mug
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0882/8361/1402/files/optimism-op-mug-1.jpg?v=1779978727
   Price: €21.90 EUR
 - [NEAR Protocol NEAR  –   Desk Mug](https://www.cryptomaniaclothing.com/products/near-protocol-near-mug): Shop the NEAR Protocol NEAR  Mug for Web3 Builders & Traders — a ceramic coffee cup for  traders and blockchain believers. Dishwasher safe,.
-  Updated: 2026-12-05T16:11:56Z
+  Updated: 2026-12-11T21:20:14Z
   Vendor: Cryptomania Clothing
   Product Type: mug
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0882/8361/1402/files/near-protocol-mug-1.jpg?v=1779977548
   Price: €21.90 EUR
 - [Ethereum ETH Name Mug for – Bitcoin HODLer Coffee Mug](https://www.cryptomaniaclothing.com/products/ethereum-eth-logo-name-mug): Shop the Ethereum ETH Name Mug for  Market Enthusiasts — a ceramic coffee cup for ETH holders and Web3 builders. Dishwasher safe, desk-ready daily.
-  Updated: 2026-12-05T16:11:57Z
+  Updated: 2026-12-11T21:21:32Z
   Vendor: Cryptomania Clothing
   Product Type: mug
   Availability: Available
@@ -2146,11 +2146,11 @@
     Image: https://cdn.shopify.com/s/files/1/0882/8361/1402/files/white-glossy-mug-white-11-oz-handle-on-right-67b818ad5d94e.jpg?v=1779406540
     Price: €21.90 EUR
   - [Version 2](https://www.cryptomaniaclothing.com/products/ethereum-eth-logo-name-mug?variant=53174772400394)
-    Availability: Not Available
+    Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0882/8361/1402/files/ethereum-mug-name-1_5544716e-773a-4e3d-8479-9c83e953abe8.jpg?v=1780936434
     Price: €21.90 EUR
 - [White Ethereum ETH  Mug for – Web3 Trader Ceramic Mug](https://www.cryptomaniaclothing.com/products/ethereum-eth-grey-logo-mug): Shop the Ethereum ETH  Mug for Web3 & Blockchain Culture — a ceramic coffee cup for ETH holders and Web3 builders. Dishwasher safe, desk-ready daily.
-  Updated: 2026-12-05T16:11:58Z
+  Updated: 2026-12-11T21:22:48Z
   Vendor: Cryptomania Clothing
   Product Type: mug
   Availability: Available
@@ -2160,29 +2160,29 @@
     Image: https://cdn.shopify.com/s/files/1/0882/8361/1402/files/white-glossy-mug-white-11-oz-handle-on-right-67b81a247a5d9.jpg?v=1779406542
     Price: €21.90 EUR
   - [Version 2](https://www.cryptomaniaclothing.com/products/ethereum-eth-grey-logo-mug?variant=53174770925834)
-    Availability: Not Available
+    Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0882/8361/1402/files/ethereum-mug-black-1_aef8a5be-76d9-494e-a388-c15b1f704927.jpg?v=1780936423
     Price: €21.90 EUR
   - [Version 3](https://www.cryptomaniaclothing.com/products/ethereum-eth-grey-logo-mug?variant=53174770958602)
-    Availability: Not Available
+    Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0882/8361/1402/files/ethereum-mug-grey-symbol-1_789d466b-9ebc-4d13-ba01-9f2e061bfa27.jpg?v=1780936424
     Price: €21.90 EUR
 - [Hedera HBAR Name Mug for – Blockchain Coffee Mug](https://www.cryptomaniaclothing.com/products/hedera-hbar-logo-name-mug): Shop the Hedera HBAR Name Mug for Enterprise Blockchain Enthusiasts — a ceramic coffee cup for  traders and blockchain believers. Dishwasher safe,.
-  Updated: 2026-12-05T16:11:59Z
+  Updated: 2026-12-11T21:24:05Z
   Vendor: Cryptomania Clothing
   Product Type: mug
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0882/8361/1402/files/hedera-hbar-mug-2.jpg?v=1779970929
   Price: €21.90 EUR
 - [Kaspa KAS Name Mug for – Bitcoin HODLer Coffee Mug](https://www.cryptomaniaclothing.com/products/kaspa-kas-logo-name-mug): Shop the Kaspa KAS Name Mug for Next-Generation Blockchain Supporters — a ceramic coffee cup for  traders and blockchain believers. Dishwasher safe,.
-  Updated: 2026-12-05T16:12:01Z
+  Updated: 2026-12-11T21:25:25Z
   Vendor: Cryptomania Clothing
   Product Type: mug
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0882/8361/1402/files/kaspa-mug-black-1.jpg?v=1779978478
   Price: €21.90 EUR
 - [Helium HNT  Mug for – Bitcoin HODLer Coffee Mug](https://www.cryptomaniaclothing.com/products/helium-hnt-mug): Shop the Helium HNT  Mug for DePIN & Web3 Enthusiasts — a ceramic coffee cup for  traders and blockchain believers. Dishwasher safe, fast.
-  Updated: 2026-12-05T16:12:02Z
+  Updated: 2026-12-11T21:26:42Z
   Vendor: Cryptomania Clothing
   Product Type: mug
   Availability: Available
@@ -2192,18 +2192,18 @@
     Image: https://cdn.shopify.com/s/files/1/0882/8361/1402/files/white-glossy-mug-white-11-oz-handle-on-right-67b81b00b425b.jpg?v=1779406542
     Price: €21.90 EUR
   - [Version 2](https://www.cryptomaniaclothing.com/products/helium-hnt-mug?variant=53174774890762)
-    Availability: Not Available
+    Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0882/8361/1402/files/helium-hnt-mug-black-1_bc2bddd1-3966-4962-b503-639d39197449.jpg?v=1780936451
     Price: €21.90 EUR
 - [Filecoin FIL  Mug for – Bitcoin Ceramic Coffee Mug](https://www.cryptomaniaclothing.com/products/filecoin-fil-mug): Shop the Filecoin FIL  Mug for Decentralized Storage Enthusiasts — a ceramic coffee cup for  traders and blockchain believers. Dishwasher.
-  Updated: 2026-08-29T01:35:39Z
+  Updated: 2026-12-11T21:28:00Z
   Vendor: Cryptomania Clothing
   Product Type: mug
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0882/8361/1402/files/filecoin-fil-mug-white-1.jpg?v=1779976744
   Price: €19.90 EUR
 - [Cosmos ATOM  Mug for –  Culture Coffee Cup](https://www.cryptomaniaclothing.com/products/cosmos-atom-mug): Shop the Cosmos ATOM  Mug for Blockchain Ecosystem Supporters — a ceramic coffee cup for  traders and blockchain believers. Dishwasher safe,.
-  Updated: 2026-12-05T16:12:03Z
+  Updated: 2026-12-11T21:29:17Z
   Vendor: Cryptomania Clothing
   Product Type: mug
   Availability: Available
@@ -2213,32 +2213,32 @@
     Image: https://cdn.shopify.com/s/files/1/0882/8361/1402/files/atom-mug-1.jpg?v=1779969999
     Price: €21.90 EUR
   - [Version 2](https://www.cryptomaniaclothing.com/products/cosmos-atom-mug?variant=53174765420810)
-    Availability: Not Available
+    Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0882/8361/1402/files/cosmos-atom-mug-1_9c5c0d39-bacc-4533-bd46-35c39184ba22.jpg?v=1780936385
     Price: €21.90 EUR
 - [Monero XMR  Mug for –   Desk Mug](https://www.cryptomaniaclothing.com/products/monero-xmr-mug): Shop the Monero XMR  Mug for Privacy-Focused Web3 Culture — a ceramic coffee cup for  traders and blockchain believers. Dishwasher safe,.
-  Updated: 2026-12-05T16:12:04Z
+  Updated: 2026-12-11T21:30:44Z
   Vendor: Cryptomania Clothing
   Product Type: mug
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0882/8361/1402/files/monero-xmr--mug-1.jpg?v=1779978231
   Price: €21.90 EUR
 - [Bitcoin BTC Cryptonaire Mug –   Desk Mug](https://www.cryptomaniaclothing.com/products/bitcoin-btc-cryptonaire-mug): Shop the Bitcoin BTC Cryptonaire Mug for Luxury  Lifestyle Fans — a ceramic coffee cup for BTC traders and HODLers. Dishwasher safe, desk-ready.
-  Updated: 2026-08-29T01:35:40Z
+  Updated: 2026-12-11T21:31:27Z
   Vendor: Cryptomania Clothing
   Product Type: mug
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0882/8361/1402/files/-miilioniare-mug-plane-1.jpg?v=1779974513
   Price: €19.90 EUR
 - [Bitcoin BTC Shaolin Keep –   Desk Mug](https://www.cryptomaniaclothing.com/products/bitcoin-btc-saolin-keep-calm-and-hodl-mug): Shop the Bitcoin BTC Shaolin Keep Calm and HODL Mug for Diamond Hands Trad — a ceramic coffee cup for BTC traders and HODLers. Dishwasher safe, desk-ready.
-  Updated: 2026-08-29T01:35:41Z
+  Updated: 2026-12-11T21:32:06Z
   Vendor: Cryptomania Clothing
   Product Type: mug
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0882/8361/1402/files/keep-calm-and-hodl-mug-1.jpg?v=1779974793
   Price: €19.90 EUR
 - [White Bitcoin BTC HODL Your – BTC Trader Ceramic BIT](https://www.cryptomaniaclothing.com/products/bitcoin-btc-hodl-your-cryptoballs-mug): Shop the Bitcoin BTC HODL Your Cryptoballs Mug for Viral  Humor — a ceramic coffee cup for BTC traders and HODLers. Dishwasher safe, desk-ready.
-  Updated: 2026-12-05T16:12:06Z
+  Updated: 2026-12-11T21:32:46Z
   Vendor: Cryptomania Clothing
   Product Type: mug
   Availability: Available
@@ -2248,67 +2248,67 @@
     Image: https://cdn.shopify.com/s/files/1/0882/8361/1402/files/white-glossy-mug-white-11-oz-handle-on-right-67b81d1a2dcc7.jpg?v=1779406548
     Price: €19.90 EUR
   - [Version 2](https://www.cryptomaniaclothing.com/products/bitcoin-btc-hodl-your-cryptoballs-mug?variant=53174758703370)
-    Availability: Not Available
+    Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0882/8361/1402/files/white-ceramic-mug-with-color-inside-orange-11-oz-right-67b886966ac0e_9521cc38-ebee-4f75-9907-c03c10407cf3.jpg?v=1780936357
     Price: €19.90 EUR
 - [Bitcoin BTC Revolution Mug –  Enthusiast Ceramic Cup](https://www.cryptomaniaclothing.com/products/bitcoin-btc-revolution-mug): Shop the Bitcoin BTC Revolution Mug for Decentralized Freedom Culture — a ceramic coffee cup for BTC traders and HODLers. Dishwasher safe, desk-ready.
-  Updated: 2026-08-29T01:35:42Z
+  Updated: 2026-12-11T21:33:47Z
   Vendor: Cryptomania Clothing
   Product Type: mug
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0882/8361/1402/files/bitcoin-revolution-mug-1.jpg?v=1779974023
   Price: €19.90 EUR
 - [White Bitcoin BTC HODL Your – BTC Trader Ceramic Cup](https://www.cryptomaniaclothing.com/products/bitcoin-btc-hodl-your-bitcoinball-mug): Shop the Bitcoin BTC HODL Your Bitcoinball Collector Mug for  Degens — a ceramic coffee cup for BTC traders and HODLers. Dishwasher safe, desk-ready.
-  Updated: 2026-12-05T16:12:07Z
+  Updated: 2026-12-11T21:34:05Z
   Vendor: Cryptomania Clothing
   Product Type: mug
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0882/8361/1402/files/white-ceramic-mug-with-color-inside-orange-11-oz-right-67b81de3f2c2c.jpg?v=1779406546
   Price: €22.90 EUR
 - [Bitcoin BTC HODL Your – Bitcoin HODLer Coffee Mug](https://www.cryptomaniaclothing.com/products/bitcoin-btc-hodl-your-bitcoinball-tight-mug): Shop the Bitcoin BTC HODL Your Bitcoinball Tight Mug for Meme Coin Culture — a ceramic coffee cup for BTC traders and HODLers. Dishwasher safe, desk-ready.
-  Updated: 2026-12-05T16:12:08Z
+  Updated: 2026-12-11T21:34:47Z
   Vendor: Cryptomania Clothing
   Product Type: mug
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0882/8361/1402/files/white-ceramic-mug-with-color-inside-blue-11-oz-right-67b81e33ebcbf.jpg?v=1779406545
   Price: €22.90 EUR
 - [Bitcoin BTC Supercar –  Enthusiast Ceramic Cup](https://www.cryptomaniaclothing.com/products/bitcoin-btc-supercar-mug): Shop the Bitcoin BTC Supercar Lifestyle Mug for  Enthusiasts — a ceramic coffee cup for BTC traders and HODLers. Dishwasher safe, desk-ready daily.
-  Updated: 2026-08-29T01:35:43Z
+  Updated: 2026-12-11T21:35:26Z
   Vendor: Cryptomania Clothing
   Product Type: mug
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0882/8361/1402/files/bitcoin-mug-car-1.jpg?v=1779974408
   Price: €19.90 EUR
 - [Bitcoin BTC To The Moon –   Desk Mug](https://www.cryptomaniaclothing.com/products/bitcoin-btc-flag-to-the-moon-mug): Shop the Bitcoin BTC To The Moon  Mug for Bullish Traders — a ceramic coffee cup for BTC traders and HODLers. Dishwasher safe, desk-ready daily use.
-  Updated: 2026-08-29T01:35:43Z
+  Updated: 2026-12-11T21:36:04Z
   Vendor: Cryptomania Clothing
   Product Type: mug
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0882/8361/1402/files/bitcoin-astronaut--mug-1.jpg?v=1779973729
   Price: €19.90 EUR
 - [Bitcoin BTC Mining Another –  Culture Coffee Cup](https://www.cryptomaniaclothing.com/products/bitcoin-btc-mining-another-day-at-the-office-mug): Shop the Bitcoin BTC Mining Another Day at the Office — a ceramic coffee cup for BTC traders and HODLers. Dishwasher safe, desk-ready daily use. Perfect.
-  Updated: 2026-08-29T01:35:44Z
+  Updated: 2026-12-11T21:37:20Z
   Vendor: Cryptomania Clothing
   Product Type: mug
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0882/8361/1402/files/bitcoin-mining-mug-white-1.jpg?v=1779977107
   Price: €19.90 EUR
 - [Bitcoin BTC  Boss Mug – Web3 Trader Ceramic Mug](https://www.cryptomaniaclothing.com/products/bitcoin-btc-cryptotrafficante-mug): Shop the Bitcoin BTC  Boss Mug for Modern  Lifestyles — a ceramic coffee cup for BTC traders and HODLers. Dishwasher safe, desk-ready daily.
-  Updated: 2026-08-29T01:35:44Z
+  Updated: 2026-12-11T21:38:37Z
   Vendor: Cryptomania Clothing
   Product Type: mug
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0882/8361/1402/files/white-glossy-mug-white-11-oz-handle-on-right-67b81fdef32bd.jpg?v=1779406546
   Price: €19.90 EUR
 - [Bitcoin BTC Top G  Mug – Bitcoin HODLer Coffee Mug](https://www.cryptomaniaclothing.com/products/bitcoin-btc-top-g-mug): Shop the Bitcoin BTC Top G  Mug for Digital Hustle Culture — a ceramic coffee cup for BTC traders and HODLers. Dishwasher safe, desk-ready daily.
-  Updated: 2026-08-29T01:35:44Z
+  Updated: 2026-12-11T21:39:59Z
   Vendor: Cryptomania Clothing
   Product Type: mug
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0882/8361/1402/files/bitcoin-mug-dubai-car-3.jpg?v=1779974214
   Price: €19.90 EUR
 - [Bitcoin BTC Bull Market Mug – Blockchain Coffee Mug](https://www.cryptomaniaclothing.com/products/bitcoin-btc-bull-mug): Shop the Bitcoin BTC Bull Market Mug for   Enthusiasts — a ceramic coffee cup for BTC traders and HODLers. Dishwasher safe, desk-ready daily.
-  Updated: 2026-08-29T01:35:45Z
+  Updated: 2026-12-11T21:41:15Z
   Vendor: Cryptomania Clothing
   Product Type: mug
   Availability: Available
@@ -2318,53 +2318,53 @@
     Image: https://cdn.shopify.com/s/files/1/0882/8361/1402/files/bitcoin-bull-mug-1.jpg?v=1779974561
     Price: €19.90 EUR
   - [Version 2](https://www.cryptomaniaclothing.com/products/bitcoin-btc-bull-mug?variant=53174756638986)
-    Availability: Not Available
+    Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0882/8361/1402/files/bull-run-mug-1_5424e8bd-3a7e-4c31-8186-c8c99f3b2add.jpg?v=1780936340
     Price: €19.90 EUR
 - [Bitcoin BTC Spartan Warrior –  Culture Coffee Cup](https://www.cryptomaniaclothing.com/products/bitcoin-btc-spartan-mug): Shop the Bitcoin BTC Spartan Warrior Mug for  Market Fighters — a ceramic coffee cup for BTC traders and HODLers. Dishwasher safe, desk-ready daily.
-  Updated: 2026-08-29T01:35:45Z
+  Updated: 2026-12-11T21:42:56Z
   Vendor: Cryptomania Clothing
   Product Type: mug
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0882/8361/1402/files/bitcoin-mug-hodl-startan-1.jpg?v=1779973954
   Price: €19.90 EUR
 - [Bitcoin BTC Burj Khalifa – BTC Trader Ceramic Cup](https://www.cryptomaniaclothing.com/products/bitcoin-btc-top-g-burj-khalifa-mug): Shop the Bitcoin BTC Burj Khalifa  Mug for Luxury Web3 Lifestyles — a ceramic coffee cup for BTC traders and HODLers. Dishwasher safe, desk-ready.
-  Updated: 2026-08-29T01:35:46Z
+  Updated: 2026-12-11T21:43:37Z
   Vendor: Cryptomania Clothing
   Product Type: mug
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0882/8361/1402/files/bitcoin-mug-dubai-car-1.jpg?v=1779974089
   Price: €19.90 EUR
 - [Bitcoin BTC Dubai Luxury – Web3 Trader Ceramic Mug](https://www.cryptomaniaclothing.com/products/bitcoin-btc-top-g-dubai-mug): Shop the Bitcoin BTC Dubai Luxury  Mug for Digital Wealth Culture — a ceramic coffee cup for BTC traders and HODLers. Dishwasher safe, desk-ready.
-  Updated: 2026-08-29T01:35:46Z
+  Updated: 2026-12-11T21:44:20Z
   Vendor: Cryptomania Clothing
   Product Type: mug
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0882/8361/1402/files/bitcoin-mug-dubai-car-2.jpg?v=1779974150
   Price: €19.90 EUR
 - [Bitcoin BTC Alice in – Bitcoin HODLer Coffee Mug](https://www.cryptomaniaclothing.com/products/bitcoin-btc-mug-alice-in-bitcoinland): Shop the Bitcoin BTC Alice in Bitcoinland Mug for  Fantasy Fans — a ceramic coffee cup for BTC traders and HODLers. Dishwasher safe, desk-ready.
-  Updated: 2026-08-29T01:35:47Z
+  Updated: 2026-12-11T21:45:42Z
   Vendor: Cryptomania Clothing
   Product Type: mug
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0882/8361/1402/files/bitcoin-mug-funny-1.jpg?v=1779976965
   Price: €19.90 EUR
 - [Bitcoin BTC Gheisa Art Mug –  Culture Coffee Cup](https://www.cryptomaniaclothing.com/products/bitcoin-btc-mug-gheisa-hodler-edition): Shop the Bitcoin BTC Gheisa Art Mug for Luxury  Culture — a ceramic coffee cup for BTC traders and HODLers. Dishwasher safe, desk-ready daily use.
-  Updated: 2026-08-29T01:35:47Z
+  Updated: 2026-12-11T21:46:25Z
   Vendor: Cryptomania Clothing
   Product Type: mug
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0882/8361/1402/files/bitcoin-mug-gheisa-1.jpg?v=1779974351
   Price: €19.90 EUR
 - [Bitcoin BTC Cryptopunk – Web3 Trader Ceramic Mug](https://www.cryptomaniaclothing.com/products/bitcoin-btc-mug-cryptopunk-hodler-edition): Shop the Bitcoin BTC Cryptopunk Inspired Mug for  & Web3 Enthusiasts — a ceramic coffee cup for BTC traders and HODLers. Dishwasher safe, desk-ready.
-  Updated: 2026-08-29T01:35:48Z
+  Updated: 2026-12-11T21:47:11Z
   Vendor: Cryptomania Clothing
   Product Type: mug
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0882/8361/1402/files/bitcoin-mug-cyberpunk-1.jpg?v=1779973901
   Price: €19.90 EUR
 - [Bitcoin BTC Spartan HODL Mug – Bitcoin HODLer Coffee Mug](https://www.cryptomaniaclothing.com/products/bitcoin-btc-mug-spartan-hodler-edition): Shop the Bitcoin BTC Spartan HODL Mug for  Warrior Culture — a ceramic coffee cup for BTC traders and HODLers. Dishwasher safe, desk-ready daily.
-  Updated: 2026-08-29T01:35:48Z
+  Updated: 2026-12-11T21:47:53Z
   Vendor: Cryptomania Clothing
   Product Type: mug
   Availability: Available
@@ -2378,56 +2378,56 @@
   Image: https://cdn.shopify.com/s/files/1/0882/8361/1402/files/white-ceramic-mug-with-color-inside-black-11-oz-right-67b83c610c6d8.jpg?v=1779406550
   Price: €22.90 EUR
 - [Bitcoin BTC Moonwalk Mug for – Bitcoin HODLer Coffee Mug](https://www.cryptomaniaclothing.com/products/bitcoin-btc-mug-moonwalk): Shop the Bitcoin BTC Moonwalk Mug for To The Moon  Culture — a ceramic coffee cup for BTC traders and HODLers. Dishwasher safe, desk-ready daily.
-  Updated: 2026-08-29T01:35:49Z
+  Updated: 2026-12-11T21:48:34Z
   Vendor: Cryptomania Clothing
   Product Type: mug
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0882/8361/1402/files/white-glossy-mug-white-11-oz-handle-on-right-67b83cd0c781c.jpg?v=1779406553
   Price: €19.90 EUR
 - [Mantra OM  Mug for – Web3 Trader Ceramic Mug](https://www.cryptomaniaclothing.com/products/mantra-om-mug): Shop the Mantra OM  Mug for Modern Web3 Investors — a ceramic coffee cup for  traders and blockchain believers. Dishwasher safe, desk-ready.
-  Updated: 2026-12-05T16:12:10Z
+  Updated: 2026-12-11T21:49:14Z
   Vendor: Cryptomania Clothing
   Product Type: mug
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0882/8361/1402/files/mantra-om--mug-1.jpg?v=1779978287
   Price: €21.90 EUR
 - [Flare FLR  Mug for –  Culture Coffee Cup](https://www.cryptomaniaclothing.com/products/flare-flr-mug): Shop the Flare FLR  Mug for Blockchain Infrastructure Supporters — a ceramic coffee cup for  traders and blockchain believers. Dishwasher.
-  Updated: 2026-12-05T16:12:11Z
+  Updated: 2026-12-11T21:55:33Z
   Vendor: Cryptomania Clothing
   Product Type: mug
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0882/8361/1402/files/flare--mug-1.jpg?v=1779978610
   Price: €21.90 EUR
 - [Pyth Network PYTH  Mug –  Enthusiast Ceramic Cup](https://www.cryptomaniaclothing.com/products/pyth-network-pyth-mug): Shop the Pyth Network PYTH  Mug for Web3 Data Ecosystems — a ceramic coffee cup for  traders and blockchain believers. Dishwasher safe,.
-  Updated: 2026-12-05T16:12:12Z
+  Updated: 2026-12-11T21:55:37Z
   Vendor: Cryptomania Clothing
   Product Type: mug
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0882/8361/1402/files/pyth-network-mug-1.jpg?v=1779978877
   Price: €21.90 EUR
 - [Raydium RAY DeFi  Mug –  Enthusiast Ceramic Cup](https://www.cryptomaniaclothing.com/products/raydium-ray-mug): Shop the Raydium RAY DeFi  Mug for Solana Traders — a ceramic coffee cup for  traders and blockchain believers. Dishwasher safe, desk-ready.
-  Updated: 2026-08-29T01:35:51Z
+  Updated: 2026-12-11T21:55:57Z
   Vendor: Cryptomania Clothing
   Product Type: mug
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0882/8361/1402/files/raydium-mug-white-1.jpg?v=1779975046
   Price: €19.90 EUR
 - [Cronos CRO  Mug for –   Desk Mug](https://www.cryptomaniaclothing.com/products/cronos-cro-mug): Shop the Cronos CRO  Mug for Blockchain Finance Enthusiasts — a ceramic coffee cup for  traders and blockchain believers. Dishwasher safe,.
-  Updated: 2026-12-05T16:12:13Z
+  Updated: 2026-12-11T21:55:55Z
   Vendor: Cryptomania Clothing
   Product Type: mug
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0882/8361/1402/files/cronos-cro-mug-1.jpg?v=1779977741
   Price: €21.90 EUR
 - [Virtuals Protocol AI  – Blockchain Coffee Mug](https://www.cryptomaniaclothing.com/products/virtuals-protocol-virtual-mug): Shop the Virtuals Protocol AI  Mug for Web3 Innovation Culture — a ceramic coffee cup for  traders and blockchain believers. Dishwasher safe,.
-  Updated: 2026-08-29T01:35:51Z
+  Updated: 2026-12-11T21:56:15Z
   Vendor: Cryptomania Clothing
   Product Type: mug
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0882/8361/1402/files/white-glossy-mug-white-11-oz-handle-on-right-67b83ebfc3477.jpg?v=1779406554
   Price: €19.90 EUR
 - [Solflare Wallet Inspired – Blockchain Coffee Mug](https://www.cryptomaniaclothing.com/products/solflare-wallet-mug): Shop the Solflare Wallet Inspired  Mug for Solana Web3 Users — a ceramic coffee cup for SOL holders and DeFi fans. Dishwasher safe, desk-ready daily.
-  Updated: 2026-12-04T00:54:48Z
+  Updated: 2026-12-11T21:55:56Z
   Vendor: Cryptomania Clothing
   Product Type: mug
   Availability: Available
@@ -2437,50 +2437,50 @@
     Image: https://cdn.shopify.com/s/files/1/0882/8361/1402/files/white-glossy-mug-white-11-oz-handle-on-right-67b83f679f02b.jpg?v=1779406556
     Price: €19.90 EUR
   - [Version 2](https://www.cryptomaniaclothing.com/products/solflare-wallet-mug?variant=53174788555018)
-    Availability: Not Available
+    Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0882/8361/1402/files/solflare-solana-mug-1_0c3bca8a-fe93-4af8-8f5e-f4e4814b73b1.jpg?v=1780936532
     Price: €19.90 EUR
   - [Version 3](https://www.cryptomaniaclothing.com/products/solflare-wallet-mug?variant=53174788587786)
-    Availability: Not Available
+    Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0882/8361/1402/files/solflare-mug-black-1_3be4ce38-d798-4aac-b542-9163983f7c79.jpg?v=1780936532
     Price: €19.90 EUR
 - [UNUS SED LEO  Mug for – Bitcoin Ceramic Coffee Mug](https://www.cryptomaniaclothing.com/products/unus-sed-leo-mug): Shop the UNUS SED LEO  Mug for Digital Asset Enthusiasts — a ceramic coffee cup for  traders and blockchain believers. Dishwasher safe,.
-  Updated: 2026-12-05T16:12:15Z
+  Updated: 2026-12-11T21:56:36Z
   Vendor: Cryptomania Clothing
   Product Type: mug
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0882/8361/1402/files/unus-sed-leo-mug-1.jpg?v=1779977481
   Price: €21.90 EUR
 - [XDC Network XDC  Mug – Bitcoin Ceramic Coffee Mug](https://www.cryptomaniaclothing.com/products/xdc-network-xdc-mug): Shop the XDC Network XDC  Mug for Enterprise Blockchain Supporters — a ceramic coffee cup for  traders and blockchain believers. Dishwasher.
-  Updated: 2026-08-29T01:35:53Z
+  Updated: 2026-12-11T21:57:52Z
   Vendor: Cryptomania Clothing
   Product Type: mug
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0882/8361/1402/files/white-glossy-mug-white-11-oz-handle-on-right-67b840471d154.jpg?v=1779406554
   Price: €19.90 EUR
 - [Solflare Wallet Inspired  Mug –  Culture Coffee Cup](https://www.cryptomaniaclothing.com/products/solflare-wallet-logo-name-mug): Shop the Solflare Wallet Inspired  Mug for Solana Web3 Enthusiasts — a ceramic coffee cup for SOL holders and DeFi fans. Dishwasher safe, desk-ready.
-  Updated: 2026-08-29T01:35:53Z
+  Updated: 2026-12-11T21:59:09Z
   Vendor: Cryptomania Clothing
   Product Type: mug
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0882/8361/1402/files/white-glossy-mug-white-11-oz-handle-on-right-67b84090ce223.jpg?v=1779406554
   Price: €19.90 EUR
 - [Aave DeFi  Mug for  – Bitcoin HODLer Coffee Mug](https://www.cryptomaniaclothing.com/products/aave--mug): Shop the Aave DeFi  Mug for Blockchain Finance Enthusiasts — a ceramic coffee cup for  traders and blockchain believers. Dishwasher safe,.
-  Updated: 2026-12-05T16:12:16Z
+  Updated: 2026-12-13T02:08:23Z
   Vendor: Cryptomania Clothing
   Product Type: mug
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0882/8361/1402/files/aave--mug-1.jpg?v=1779978662
   Price: €21.90 EUR
 - [Aptos APT  Mug for Blockchain – Bitcoin HODLer Coffee Mug](https://www.cryptomaniaclothing.com/products/aptos-apt-mug): Shop the Aptos APT  Mug for Modern Web3 Enthusiasts — a ceramic coffee cup for  traders and blockchain believers. Dishwasher safe, desk-ready.
-  Updated: 2026-08-29T01:35:54Z
+  Updated: 2026-12-11T22:01:46Z
   Vendor: Cryptomania Clothing
   Product Type: mug
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0882/8361/1402/files/aptos--mug-1.jpg?v=1779977799
   Price: €19.90 EUR
 - [Binance Inspired  Mug for  – Blockchain Coffee Mug](https://www.cryptomaniaclothing.com/products/binance-logo-name-mug): Shop the Binance Inspired  Mug for Web3  Culture — a ceramic coffee cup for  traders and blockchain believers. Dishwasher safe,.
-  Updated: 2026-12-05T16:12:17Z
+  Updated: 2026-12-11T22:03:05Z
   Vendor: Cryptomania Clothing
   Product Type: mug
   Availability: Available
@@ -2490,39 +2490,39 @@
     Image: https://cdn.shopify.com/s/files/1/0882/8361/1402/files/white-glossy-mug-white-11-oz-handle-on-right-67b853e70f547.jpg?v=1779406560
     Price: €21.90 EUR
   - [Version 2](https://www.cryptomaniaclothing.com/products/binance-logo-name-mug?variant=53174755361034)
-    Availability: Not Available
+    Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0882/8361/1402/files/black-glossy-mug-black-11-oz-front-67b889ab0032e_83dab520-1985-4c91-9c98-938baa2b9a53.jpg?v=1780936331
     Price: €21.90 EUR
 - [Bitget BGB  Mug for  Traders – Blockchain Coffee Mug](https://www.cryptomaniaclothing.com/products/bidget-bgb-mug): Shop the Bitget BGB  Mug for Exchange  Enthusiasts — a ceramic coffee cup for  traders and blockchain believers. Dishwasher safe,.
-  Updated: 2026-08-29T01:35:55Z
+  Updated: 2026-12-11T22:03:49Z
   Vendor: Cryptomania Clothing
   Product Type: mug
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0882/8361/1402/files/bidget--mug-1.jpg?v=1779977388
   Price: €19.90 EUR
 - [DeXe   Mug for Blockchain & – BTC Trader Ceramic Cup](https://www.cryptomaniaclothing.com/products/dexe--mug): Shop the DeXe   Mug for DeFi Governance Enthusiasts — a ceramic coffee cup for  traders and blockchain believers. Dishwasher safe,.
-  Updated: 2026-12-05T16:12:18Z
+  Updated: 2026-12-11T22:04:31Z
   Vendor: Cryptomania Clothing
   Product Type: mug
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0882/8361/1402/files/dexe--mug-1.jpg?v=1779977683
   Price: €21.90 EUR
 - [DeepSeek AI  Mug for AI & –  Enthusiast Ceramic Cup](https://www.cryptomaniaclothing.com/products/deepseek-ai-mug): Shop the DeepSeek AI  Mug for Artificial Intelligence Enthusiasts — a ceramic coffee cup for  traders and blockchain believers. Dishwasher.
-  Updated: 2026-12-05T16:12:19Z
+  Updated: 2026-12-11T22:05:13Z
   Vendor: Cryptomania Clothing
   Product Type: mug
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0882/8361/1402/files/white-glossy-mug-white-11-oz-handle-on-right-67b8557ab2315.jpg?v=1779406558
   Price: €21.90 EUR
 - [AI16Z  Mug for Meme Coin & Degen – Blockchain Coffee Mug](https://www.cryptomaniaclothing.com/products/ai16z-mug): Shop the AI16Z Meme  Mug for Degens & Web3 Culture — a ceramic coffee cup for  traders and blockchain believers. Dishwasher safe, desk-ready.
-  Updated: 2026-08-29T01:35:56Z
+  Updated: 2026-12-11T22:05:57Z
   Vendor: Cryptomania Clothing
   Product Type: mug
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0882/8361/1402/files/ai16z-meme--mug-1.jpg?v=1779973655
   Price: €19.90 EUR
 - [GateToken GT  Mug for  – Bitcoin Ceramic Coffee Mug](https://www.cryptomaniaclothing.com/products/gate--gt-mug): Shop the GateToken GT  Mug for Exchange & Web3 Enthusiasts — a ceramic coffee cup for  traders and blockchain believers. Dishwasher safe,.
-  Updated: 2026-08-29T01:35:57Z
+  Updated: 2026-12-11T22:07:32Z
   Vendor: Cryptomania Clothing
   Product Type: mug
   Availability: Available
@@ -2536,132 +2536,139 @@
   Image: https://cdn.shopify.com/s/files/1/0882/8361/1402/files/melania-meme--mug-1.jpg?v=1779978345
   Price: €21.90 EUR
 - [HEX   Mug for  –  Enthusiast Ceramic Cup](https://www.cryptomaniaclothing.com/products/hex--mug): Shop the HEX   Mug for Blockchain Community Supporters — a ceramic coffee cup for  traders and blockchain believers. Dishwasher safe,.
-  Updated: 2026-12-05T16:12:22Z
+  Updated: 2026-12-11T22:08:09Z
   Vendor: Cryptomania Clothing
   Product Type: mug
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0882/8361/1402/files/hex--mug-1.jpg?v=1779978561
   Price: €21.90 EUR
 - [Immutable IMX  Mug for  & –  Culture Coffee Cup](https://www.cryptomaniaclothing.com/products/immutable-imx-mug): Shop the Immutable IMX Gaming  Mug for Web3  Enthusiasts — a ceramic coffee cup for  traders and blockchain believers. Dishwasher safe,.
-  Updated: 2026-08-29T01:35:58Z
+  Updated: 2026-12-11T22:08:52Z
   Vendor: Cryptomania Clothing
   Product Type: mug
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0882/8361/1402/files/immutable-x-mig-1.jpg?v=1779976308
   Price: €19.90 EUR
 - [Kraken Inspired  Mug for –  Culture Coffee Cup](https://www.cryptomaniaclothing.com/products/kraken-mug): Shop the Kraken Inspired  Mug for  Culture Enthusiasts — a ceramic coffee cup for  traders and blockchain believers. Dishwasher safe,.
-  Updated: 2026-12-05T16:12:23Z
+  Updated: 2026-12-11T22:10:10Z
   Vendor: Cryptomania Clothing
   Product Type: mug
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0882/8361/1402/files/kraken-mug-black-1.jpg?v=1779978395
   Price: €21.90 EUR
 - [Lido DAO  Mug for Blockchain – Blockchain Coffee Mug](https://www.cryptomaniaclothing.com/products/lido-dao-mug): Shop the Lido DAO Inspired  Mug for Staking & Web3 Fans — a ceramic coffee cup for  traders and blockchain believers. Dishwasher safe,.
-  Updated: 2026-08-29T01:35:59Z
+  Updated: 2026-12-11T22:11:36Z
   Vendor: Cryptomania Clothing
   Product Type: mug
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0882/8361/1402/files/lido-mug-1.jpg?v=1779976252
   Price: €19.90 EUR
 - [Hyperliquid HYPE  Mug for DeFi & – Blockchain Coffee Mug](https://www.cryptomaniaclothing.com/products/hyperliquid-hype-mug): Shop the Hyperliquid HYPE  Mug for DeFi  Enthusiasts — a ceramic coffee cup for  traders and blockchain believers. Dishwasher safe,.
-  Updated: 2026-08-29T01:35:59Z
+  Updated: 2026-12-11T22:12:57Z
   Vendor: Cryptomania Clothing
   Product Type: mug
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0882/8361/1402/files/hyperliquid--mug-1.jpg?v=1779976407
   Price: €19.90 EUR
 - [THORChain RUNE  Mug for DeFi –   Desk Mug](https://www.cryptomaniaclothing.com/products/thorchain-rune-mug): Shop the THORChain RUNE  Mug for DeFi & Cross-Chain Enthusiasts — a ceramic coffee cup for  traders and blockchain believers. Dishwasher safe,.
-  Updated: 2026-12-05T16:12:24Z
+  Updated: 2026-12-11T22:14:11Z
   Vendor: Cryptomania Clothing
   Product Type: mug
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0882/8361/1402/files/thorchain-mug-black-1.jpg?v=1779978985
   Price: €21.90 EUR
 - [Movement MOVE  Mug for Web3 – Blockchain Coffee Mug](https://www.cryptomaniaclothing.com/products/movement-move-mug): Shop the Movement MOVE  Mug for Next-Gen Blockchain Culture — a ceramic coffee cup for  traders and blockchain believers. Dishwasher safe,.
-  Updated: 2026-12-05T16:12:25Z
+  Updated: 2026-12-11T22:15:30Z
   Vendor: Cryptomania Clothing
   Product Type: mug
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0882/8361/1402/files/movement-move-mug-black-1.jpg?v=1779978129
   Price: €21.90 EUR
 - [Sandbox SAND  Mug for Gaming & –   Desk Mug](https://www.cryptomaniaclothing.com/products/the-sandbox-sand-mug): Shop the Sandbox SAND  Mug for Metaverse & Web3 Enthusiasts — a ceramic coffee cup for  traders and blockchain believers. Dishwasher safe,.
-  Updated: 2026-12-05T16:12:26Z
+  Updated: 2026-12-11T22:16:47Z
   Vendor: Cryptomania Clothing
   Product Type: mug
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0882/8361/1402/files/the-sandbox-mug-black-1.jpg?v=1779978069
   Price: €21.90 EUR
 - [Stacks STX  Mug for Bitcoin – Bitcoin HODLer Coffee Mug](https://www.cryptomaniaclothing.com/products/stacks-stx-mug): Shop the Stacks STX  Mug for Bitcoin Web3 Builders — a ceramic coffee cup for  traders and blockchain believers. Dishwasher safe, desk-ready.
-  Updated: 2026-12-05T16:12:27Z
+  Updated: 2026-12-11T22:18:05Z
   Vendor: Cryptomania Clothing
   Product Type: mug
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0882/8361/1402/files/stacks-mug-black-1.jpg?v=1779978024
   Price: €21.90 EUR
 - [Tezos XTZ  Mug for Web3 – Bitcoin Ceramic Coffee Mug](https://www.cryptomaniaclothing.com/products/tezos-xtz-mug): Shop the Tezos XTZ  Mug for Blockchain Innovation Fans — a ceramic coffee cup for  traders and blockchain believers. Dishwasher safe,.
-  Updated: 2026-08-29T01:36:02Z
+  Updated: 2026-12-11T22:19:27Z
   Vendor: Cryptomania Clothing
   Product Type: mug
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0882/8361/1402/files/white-glossy-mug-white-11-oz-handle-on-right-67b85c9573b82.jpg?v=1779406563
   Price: €19.90 EUR
 - [THETA Network  Mug for –  Culture Coffee Cup](https://www.cryptomaniaclothing.com/products/theta-network-theta-mug): Shop the THETA Network  Mug for Web3 Streaming Culture — a ceramic coffee cup for  traders and blockchain believers. Dishwasher safe,.
-  Updated: 2026-12-05T16:12:28Z
+  Updated: 2026-12-11T22:20:43Z
   Vendor: Cryptomania Clothing
   Product Type: mug
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0882/8361/1402/files/white-glossy-mug-white-11-oz-handle-on-right-67b85d0eb4239.jpg?v=1779406562
   Price: €21.90 EUR
 - [Trust Wallet  Mug for Blockchain – Blockchain Coffee Mug](https://www.cryptomaniaclothing.com/products/trust-wallet-mug): Shop the Trust Wallet  Mug for Web3 Wallet Enthusiasts — a ceramic coffee cup for  traders and blockchain believers. Dishwasher safe,.
-  Updated: 2026-08-29T01:36:02Z
+  Updated: 2026-12-11T22:22:06Z
   Vendor: Cryptomania Clothing
   Product Type: mug
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0882/8361/1402/files/trust-wallet-mug-white-1.jpg?v=1779977247
   Price: €19.90 EUR
 - [Arweave AR  Mug for Web3 Storage –   Desk Mug](https://www.cryptomaniaclothing.com/products/arweave-ar-mug): Shop the Arweave AR  Mug for Decentralized Storage Enthusiasts — a ceramic coffee cup for  traders and blockchain believers. Dishwasher safe,.
-  Updated: 2026-08-29T01:36:03Z
+  Updated: 2026-12-11T22:22:47Z
   Vendor: Cryptomania Clothing
   Product Type: mug
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0882/8361/1402/files/arweave-mug-1.jpg?v=1779974677
   Price: €19.90 EUR
 - [Pepe Meme  Mug for Meme Coin –   Desk Mug](https://www.cryptomaniaclothing.com/products/pepe-trump-make--great-again-mug): Shop the Pepe Meme  Mug for Viral Web3 Culture — a ceramic coffee cup for  traders and blockchain believers. Dishwasher safe, desk-ready daily.
-  Updated: 2026-12-05T16:12:29Z
+  Updated: 2026-12-11T22:23:26Z
   Vendor: Cryptomania Clothing
   Product Type: mug
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0882/8361/1402/files/white-ceramic-mug-with-color-inside-black-11-oz-right-67b85e73187bf.jpg?v=1779406564
   Price: €22.90 EUR
 - [Avalanche AVAX  Mug for Web3 & – Blockchain Coffee Mug](https://www.cryptomaniaclothing.com/products/avalance-avax-mug): Shop the Avalanche AVAX  Mug for Blockchain Enthusiasts — a ceramic coffee cup for  traders and blockchain believers. Dishwasher safe,.
-  Updated: 2026-12-05T16:12:31Z
+  Updated: 2026-12-11T22:24:10Z
   Vendor: Cryptomania Clothing
   Product Type: mug
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0882/8361/1402/files/avalanche-mug-1.jpg?v=1779968398
   Price: €21.90 EUR
 - [Ethereum ETH Blockchain Mug for  – BTC Trader Ceramic Cup](https://www.cryptomaniaclothing.com/products/ethereum-eth-blockchain-mug): Shop the Ethereum ETH Blockchain Mug for Web3 Enthusiasts — a ceramic coffee cup for ETH holders and Web3 builders. Dishwasher safe, desk-ready daily use.
-  Updated: 2026-12-05T16:12:32Z
+  Updated: 2026-12-15T03:08:56Z
   Vendor: Cryptomania Clothing
   Product Type: mug
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0882/8361/1402/files/ethereum-mug-blockchain-1.jpg?v=1779971584
   Price: €21.90 EUR
 - [Bitcoin BTC Facts Mug for  –  Culture Coffee Cup](https://www.cryptomaniaclothing.com/products/bitcoin-btc-facts-mug): Shop the Bitcoin BTC Facts Mug for Blockchain Culture Enthusiasts — a ceramic coffee cup for BTC traders and HODLers. Dishwasher safe, desk-ready daily.
-  Updated: 2026-12-05T16:12:33Z
+  Updated: 2026-12-11T22:25:42Z
   Vendor: Cryptomania Clothing
   Product Type: mug
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0882/8361/1402/files/bitcoin-facts-mug-1.jpg?v=1779968902
   Price: €21.90 EUR
 - [Arbitrum  Desk Mug for –  Culture Coffee Cup](https://www.cryptomaniaclothing.com/products/arbitrum-arb-mug): Shop the Arbitrum  Desk Mug for Layer 2 Web3 Enthusiasts — a ceramic coffee cup for  traders and blockchain believers. Dishwasher safe,.
-  Updated: 2026-12-05T16:12:34Z
+  Updated: 2026-12-11T22:26:32Z
   Vendor: Cryptomania Clothing
   Product Type: mug
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0882/8361/1402/files/arbitrum-mug-1.jpg?v=1779968215
   Price: €21.90 EUR
-[List Continued](https://www.cryptomaniaclothing.com/a/llms-agent/llms.txt?shop=0timre-ei.myshopify.com&type=PRODUCTS&cursor=eyJsYXN0X2lkIjo5OTU3NDMxODM2OTM4LCJsYXN0X3ZhbHVlIjoiOTk1NzQzMTgzNjkzOCJ9)
+- [Bitcoin BTC Blockchain Mug for – Bitcoin HODLer Coffee Mug](https://www.cryptomaniaclothing.com/products/bitcoin-btc-blockchain-mug): Shop the Bitcoin BTC Blockchain Mug for Digital Asset Enthusiasts — a ceramic coffee cup for BTC traders and HODLers. Dishwasher safe, desk-ready daily.
+  Updated: 2026-12-11T22:27:14Z
+  Vendor: Cryptomania Clothing
+  Product Type: mug
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0882/8361/1402/files/bitcoin-mug-blockchain-1.jpg?v=1779968745
+  Price: €21.90 EUR
+[List Continued](https://www.cryptomaniaclothing.com/a/llms-agent/llms.txt?shop=0timre-ei.myshopify.com&type=PRODUCTS&cursor=eyJsYXN0X2lkIjo5OTU3NDMzMjQ1OTYyLCJsYXN0X3ZhbHVlIjoiOTk1NzQzMzI0NTk2MiJ9)
 
 ## Collections
 
@@ -2669,19 +2676,19 @@
   Updated: 2026-06-22T14:13:17Z
   Total Products: 0
 - [ Clothing — Premium Bitcoin, Ethereum & Web3 Apparel](https://www.cryptomaniaclothing.com/collections/-clothing): The complete  clothing store — Bitcoin hoodies, Ethereum tees, Solana streetwear and Web3 accessories for traders and HODLers. Ships worldwide.
-  Updated: 2026-12-07T12:31:23Z
-  Total Products: 1655
+  Updated: 2026-12-13T11:07:30Z
+  Total Products: 1661
 - [New Arrivals — Latest  Clothing & Blockchain Streetwear](https://www.cryptomaniaclothing.com/collections/new-arrivals): The latest  clothing drops — new Bitcoin hoodies, Ethereum tees, Solana streetwear and Web3 designs added regularly Ships to US, EU and UAE.
-  Updated: 2026-12-05T16:39:53Z
-  Total Products: 244
+  Updated: 2026-12-13T11:07:04Z
+  Total Products: 249
 - [Bitcoin Clothing — Premium BTC Apparel for Traders & HODLers](https://www.cryptomaniaclothing.com/collections/bitcoin-clothing): Bitcoin clothing for traders and HODLers — BTC hoodies, t-shirts, sweatshirts, caps and mugs in clean minimal design Fast worldwide tracked delivery.
-  Updated: 2026-12-07T12:31:23Z
-  Total Products: 799
+  Updated: 2026-12-13T11:07:30Z
+  Total Products: 804
 - [Ethereum Clothing — Premium ETH Apparel for Web3 Builders](https://www.cryptomaniaclothing.com/collections/ethereum-clothing): Ethereum clothing for DeFi traders and Web3 builders — ETH hoodies, t-shirts, mugs and accessories in clean minimal design Ships to US, EU and UAE.
   Updated: 2026-12-05T16:36:28Z
   Total Products: 66
 - [Solana Clothing — SOL Apparel for the Fast Blockchain Community](https://www.cryptomaniaclothing.com/collections/solana-clothing): Solana clothing for the SOL community — SOL hoodies, t-shirts, caps, beanies and mugs in fast modern design. Ships worldwide. Ships to US, EU and UAE.
-  Updated: 2026-12-05T16:38:58Z
+  Updated: 2026-12-08T12:29:21Z
   Total Products: 125
 - [XRP Clothing — Ripple-Inspired Apparel for the XRP Community](https://www.cryptomaniaclothing.com/collections/xrp-clothing): XRP clothing for the Ripple community — XRP hoodies, t-shirts and accessories in clean minimal Ripple-inspired design Fast worldwide tracked delivery.
   Updated: 2026-12-05T16:39:27Z
@@ -2702,28 +2709,28 @@
   Updated: 2026-12-05T16:36:24Z
   Total Products: 6
 - [HODL Clothing — Premium Apparel for Bitcoin Long-Term Holders](https://www.cryptomaniaclothing.com/collections/hodl-clothing): HODL clothing for long-term Bitcoin holders — BTC hoodies, t-shirts and  apparel for those who never . Ships worldwide. Ships to US, EU and UAE.
-  Updated: 2026-12-05T16:39:51Z
-  Total Products: 143
+  Updated: 2026-12-13T11:07:01Z
+  Total Products: 144
 - [Shop by Coin — Bitcoin, Ethereum, Solana, XRP & Altcoin Apparel](https://www.cryptomaniaclothing.com/collections/-coins): Find  apparel by your coin — Bitcoin, Ethereum, Solana, XRP, Cardano, Dogecoin and 16+ blockchain communities Fast worldwide tracked delivery.
-  Updated: 2026-12-07T12:31:23Z
-  Total Products: 1445
+  Updated: 2026-12-13T11:07:30Z
+  Total Products: 1450
 - [Oversized  T-Shirts — Heavyweight Web3 Streetwear Tees](https://www.cryptomaniaclothing.com/collections/oversized--tshirts): Oversized  t-shirts — heavyweight Web3 streetwear tees in Bitcoin, Ethereum and blockchain designs. Relaxed fit Fast worldwide tracked delivery.
   Updated: 2026-12-05T16:19:02Z
   Total Products: 14
 - [ T-Shirts — Premium Bitcoin, Ethereum & Web3 Tees](https://www.cryptomaniaclothing.com/collections/-tshirts):  t-shirts in Bitcoin, Ethereum, Solana and Web3 designs — soft cotton, built for traders and HODLers. Perfect gift Ships to US, EU and UAE.
-  Updated: 2026-12-07T12:31:23Z
+  Updated: 2026-12-10T12:29:28Z
   Total Products: 548
 - [ Hoodies — Premium Bitcoin, Ethereum & Web3 Streetwear](https://www.cryptomaniaclothing.com/collections/-hoodies):  hoodies in Bitcoin, Ethereum, Solana and Web3 designs — heavyweight cotton for traders and HODLers. Gift-ready Fast worldwide tracked delivery.
-  Updated: 2026-12-05T16:39:53Z
-  Total Products: 453
+  Updated: 2026-12-13T11:07:30Z
+  Total Products: 458
 - [ Beanies — Premium Winter Hats for BTC & Web3 Fans](https://www.cryptomaniaclothing.com/collections/-beanies):  beanies in Bitcoin, Ethereum, Solana and Web3 designs — warm knit winter hats for cold-weather blockchain culture Ships to US, EU and UAE.
-  Updated: 2026-12-07T12:31:23Z
+  Updated: 2026-12-08T12:29:21Z
   Total Products: 97
 - [ Sweatshirts — Premium Crewneck Apparel for Traders](https://www.cryptomaniaclothing.com/collections/-sweatshirts):  sweatshirts and crewnecks — Bitcoin, Ethereum and Web3 designs in heavyweight cotton for daily blockchain wear Fast worldwide tracked delivery.
   Updated: 2026-12-05T16:26:25Z
   Total Products: 49
 - [ Mugs — Premium Bitcoin & Web3 Coffee Cups for Traders](https://www.cryptomaniaclothing.com/collections/-mugs):  mugs in Bitcoin, Ethereum, Solana and Web3 designs — ceramic coffee cups for traders and collectors. Ships worldwide. Ships to US, EU and UAE.
-  Updated: 2026-12-05T16:35:54Z
+  Updated: 2026-12-11T12:33:22Z
   Total Products: 346
 - [Best Sellers — Most Popular  Clothing & Bitcoin Apparel](https://www.cryptomaniaclothing.com/collections/best-sellers): Cryptomania's most popular  clothing — Bitcoin hoodies, Ethereum tees and Web3 streetwear trusted by traders and HODLers. Ships fast Ships globally.
   Updated: 2026-12-07T12:31:23Z
@@ -2732,14 +2739,14 @@
   Updated: 2026-12-05T16:31:38Z
   Total Products: 22
 - [ Gifts — Best Bitcoin & Web3 Gift Ideas for Every Budget](https://www.cryptomaniaclothing.com/collections/-gifts): The best  gifts — Bitcoin hoodies,  mugs, Ethereum tees and Web3 accessories for traders and HODLers. Ships worldwide. Ships to US, EU and UAE.
-  Updated: 2026-12-07T12:31:23Z
-  Total Products: 567
+  Updated: 2026-12-13T11:07:04Z
+  Total Products: 572
 - [Shop by Product —  Hoodies, T-Shirts, Mugs & Accessories](https://www.cryptomaniaclothing.com/collections/-products): Shop  clothing by product — hoodies, t-shirts, sweatshirts, caps, beanies, mugs and lifestyle accessories. Ships worldwide. Ships to US, EU and UAE.
-  Updated: 2026-12-07T12:31:23Z
-  Total Products: 1102
+  Updated: 2026-12-13T11:07:30Z
+  Total Products: 1107
 - [Shop by Theme — Bitcoin Culture,  Identity & Web3 Apparel](https://www.cryptomaniaclothing.com/collections/-themes): Shop  clothing by theme — HODL, Bull Market, Bear Market Survivor, Traders, Web3 Culture, Viral Quotes and Degens Fast worldwide tracked delivery.
-  Updated: 2026-12-07T12:31:23Z
-  Total Products: 691
+  Updated: 2026-12-13T11:07:30Z
+  Total Products: 696
 - [Chainlink Clothing — LINK Apparel for Oracle & DeFi Believers](https://www.cryptomaniaclothing.com/collections/chainlink-clothing): Chainlink clothing for LINK holders — LINK-inspired hoodies, t-shirts and accessories for decentralised oracle believers Ships to US, EU and UAE.
   Updated: 2026-12-05T16:36:25Z
   Total Products: 9
@@ -2762,41 +2769,41 @@
   Updated: 2026-12-05T16:15:23Z
   Total Products: 3
 - [SUI Clothing — Next-Gen Web3 Apparel for Sui Blockchain Traders](https://www.cryptomaniaclothing.com/collections/sui-clothing): SUI clothing for next-generation Web3 traders — Sui blockchain hoodies, t-shirts and accessories in modern design Fast worldwide tracked delivery.
-  Updated: 2026-12-05T16:36:39Z
+  Updated: 2026-12-11T12:33:22Z
   Total Products: 9
 - [Altcoin Clothing — Premium Apparel for Every  Community](https://www.cryptomaniaclothing.com/collections/altcoin-clothing): Altcoin clothing for every blockchain — Solana, XRP, Cardano, AVAX, Chainlink, Dogecoin, SHIB and 16+ coins. Ships worldwide. Ships to US, EU and UAE.
-  Updated: 2026-12-05T16:37:50Z
+  Updated: 2026-12-11T12:33:22Z
   Total Products: 479
 - [ Gifts Under €10 — Affordable Blockchain Accessories & Stickers](https://www.cryptomaniaclothing.com/collections/gifts-under-10):  gifts under €10 — affordable Bitcoin stickers, blockchain accessories and small gifts for  fans. Ships worldwide. Ships to US, EU and UAE.
-  Updated: 2026-06-09T13:29:52Z
-  Total Products: 0
+  Updated: 2026-12-09T12:32:24Z
+  Total Products: 1
 - [ Gifts Under €20 — Affordable Bitcoin & Web3 Gift Ideas](https://www.cryptomaniaclothing.com/collections/gifts-under-20):  gifts under €20 — Bitcoin mugs, stickers, blockchain accessories and Web3 ideas that impress on any budget Fast worldwide tracked delivery.
   Updated: 2026-12-05T16:36:31Z
   Total Products: 73
 - [ Gifts Under €50 — Premium Bitcoin & Web3 Gift Ideas](https://www.cryptomaniaclothing.com/collections/gifts-under-50):  gifts under €50 — Bitcoin t-shirts,  caps, mugs and Web3 accessories for traders and HODLers. Ships worldwide. Ships to US, EU and UAE.
-  Updated: 2026-12-07T12:31:23Z
+  Updated: 2026-12-11T12:33:22Z
   Total Products: 1024
 - [ Gifts Under €100 - Bitcoin Hoodies & Web3 Gift Sets](https://www.cryptomaniaclothing.com/collections/gifts-under-100):  gifts under €100 — heavyweight Bitcoin hoodies, Ethereum sweatshirts and premium Web3 apparel for HODLers. Ships worldwide. Ships to US, EU and UAE.
-  Updated: 2026-12-05T16:39:53Z
-  Total Products: 566
+  Updated: 2026-12-13T11:07:30Z
+  Total Products: 571
 - [Degens & Meme Coins —  Streetwear for the Degen Community](https://www.cryptomaniaclothing.com/collections/degens-meme-coins): Degen and meme coin clothing — DOGE, SHIB, BONK and viral meme coin streetwear for the degen community. Ships worldwide. Ships to US, EU and UAE.
-  Updated: 2026-12-05T16:39:51Z
-  Total Products: 116
+  Updated: 2026-12-13T11:07:30Z
+  Total Products: 117
 - [Traders & Chart Masters — Technical Analysis  Apparel](https://www.cryptomaniaclothing.com/collections/trader-apparel): Traders and Chart Masters clothing —  hoodies and tees for day traders, analysts and chart watchers. Ships worldwide. Ships to US, EU and UAE.
-  Updated: 2026-12-05T16:39:50Z
-  Total Products: 133
+  Updated: 2026-12-13T11:07:03Z
+  Total Products: 134
 - [Bitcoin Mining Apparel — PoW Clothing for  Miners](https://www.cryptomaniaclothing.com/collections/bitcoin-mining): Bitcoin mining apparel — Proof of Work hoodies, t-shirts and streetwear for  miners and hash rate believers Fast worldwide tracked delivery.
   Updated: 2026-12-05T16:38:00Z
   Total Products: 11
 - [Viral  Quotes — Funny Bitcoin Shirts & Motivational Apparel](https://www.cryptomaniaclothing.com/collections/viral--quotes): Viral  quote clothing — funny Bitcoin shirts, motivational hoodies and bold blockchain quote apparel for traders Fast worldwide tracked delivery.
-  Updated: 2026-12-07T12:31:23Z
-  Total Products: 194
+  Updated: 2026-12-13T11:07:04Z
+  Total Products: 198
 - [To the Moon — Bullish  Apparel for Rocket Ride Believers](https://www.cryptomaniaclothing.com/collections/to-the-moon): To the Moon  clothing — bullish Bitcoin hoodies and t-shirts for believers who held long through every dip. Ships worldwide. Ships to US, EU and UAE.
   Updated: 2026-12-05T16:39:53Z
   Total Products: 49
 - [Buy the Dip Clothing —  Apparel for Strategic Traders](https://www.cryptomaniaclothing.com/collections/buy-the-dip): Buy the Dip clothing — Bitcoin hoodies and t-shirts for traders who stack more when markets fall. Bold strategy wear Fast worldwide tracked delivery.
-  Updated: 2026-12-05T16:37:26Z
-  Total Products: 12
+  Updated: 2026-12-13T11:07:03Z
+  Total Products: 13
 - [Bull Market Energy —  Apparel for Bull Run Season](https://www.cryptomaniaclothing.com/collections/bull-market-energy): Bull Market Energy clothing — Bitcoin hoodies and t-shirts for bull run season and green candle culture. Ships worldwide. Ships to US, EU and UAE.
   Updated: 2026-12-05T16:38:47Z
   Total Products: 67
@@ -2804,10 +2811,10 @@
   Updated: 2026-12-05T16:39:45Z
   Total Products: 27
 - [Web3 & Blockchain Culture — Apparel for the Decentralised Future](https://www.cryptomaniaclothing.com/collections/web3): Web3 and blockchain culture clothing —  apparel for builders, founders and believers in the decentralised internet Ships to US, EU and UAE.
-  Updated: 2026-12-07T12:31:23Z
+  Updated: 2026-12-10T12:29:28Z
   Total Products: 283
 - [ Accessories — Bitcoin & Web3 Lifestyle Essentials](https://www.cryptomaniaclothing.com/collections/-accessories):  accessories — Bitcoin and Web3 caps, beanies, phone cases, bags, stickers and lifestyle gear for traders. Ships worldwide. Ships to US, EU and UAE.
-  Updated: 2026-12-07T12:31:23Z
+  Updated: 2026-12-08T12:29:21Z
   Total Products: 207
 - [ Caps & Hats — Premium Bitcoin & Web3 Streetwear Headwear](https://www.cryptomaniaclothing.com/collections/-caps-hats):  caps and hats — Bitcoin trucker caps, snapbacks, beanies and bucket hats for Web3 traders and HODLers. Ships worldwide. Ships to US, EU and UAE.
   Updated: 2026-12-05T16:26:34Z
@@ -2867,7 +2874,7 @@
   Updated: 2026-05-26T10:08:51Z
   Total Products: 0
 - [Classic  T-Shirts — Everyday Bitcoin & Web3 Essentials](https://www.cryptomaniaclothing.com/collections/classic--tshirts): Classic  t-shirts — everyday Bitcoin, Ethereum and Web3 tees in clean minimal design. Foundation of every  wardrobe. Ships worldwide.
-  Updated: 2026-12-07T12:31:23Z
+  Updated: 2026-12-10T12:29:28Z
   Total Products: 534
 - [ Jerseys — Premium Web3 Sports-Inspired Tees for Traders](https://www.cryptomaniaclothing.com/collections/-jerseys):  jerseys — Web3 sports-inspired jersey tees for  traders and blockchain culture enthusiasts worldwide Fast worldwide tracked delivery.
   Updated: 2026-05-26T10:08:53Z
@@ -2876,8 +2883,8 @@
   Updated: 2026-05-26T10:09:00Z
   Total Products: 0
 - [Classic  Hoodies — Bitcoin, Ethereum & Solana Streetwear](https://www.cryptomaniaclothing.com/collections/classic--hoodies): Classic  hoodies — Bitcoin, Ethereum and Solana pullover designs in clean minimal style. Foundation of every  wardrobe. Ships worldwide.
-  Updated: 2026-12-05T16:39:53Z
-  Total Products: 440
+  Updated: 2026-12-13T11:07:30Z
+  Total Products: 445
 - [Zip-Up  Hoodies — Premium Bitcoin & Ethereum Zip Streetwear](https://www.cryptomaniaclothing.com/collections/zip--hoodies): Zip-up  hoodies — Bitcoin and Ethereum full-zip streetwear for traders, HODLers and Web3 enthusiasts who want versatile layering. Ships worldwide.
   Updated: 2026-12-05T16:27:42Z
   Total Products: 15
@@ -2936,10 +2943,10 @@
   Updated: 2026-05-26T10:08:21Z
   Total Products: 0
 - [ Home & Living — Bitcoin Mugs, Drinkware & Blockchain Decor](https://www.cryptomaniaclothing.com/collections/home-living):  home and living products — Bitcoin mugs, ceramic drinkware, blockchain decor and Web3 accessories for home Fast worldwide tracked delivery.
-  Updated: 2026-12-05T16:35:54Z
+  Updated: 2026-12-11T12:33:22Z
   Total Products: 346
 - [ Drinkware — Bitcoin Mugs, Tumblers &  Desk Cups](https://www.cryptomaniaclothing.com/collections/-drinkware):  drinkware — Bitcoin mugs, ceramic coffee cups, travel mugs and tumblers for traders and  home offices Fast worldwide tracked delivery.
-  Updated: 2026-12-05T16:35:54Z
+  Updated: 2026-12-11T12:33:22Z
   Total Products: 346
 - [ Travel Mugs — Insulated On-The-Go Drinkware for Traders](https://www.cryptomaniaclothing.com/collections/-travel-mugs):  travel mugs — insulated Bitcoin and Web3 on-the-go coffee cups for  traders and HODLers. Ships worldwide. Fast worldwide tracked delivery.
   Updated: 2026-12-05T16:27:08Z
@@ -2984,13 +2991,13 @@
   Updated: 2026-05-26T10:08:36Z
   Total Products: 0
 - [Bitcoin Hoodies — Premium BTC Streetwear Hoodies for HODLers](https://www.cryptomaniaclothing.com/collections/bitcoin-hoodies): Bitcoin hoodies — heavyweight BTC pullover and zip-up designs for traders, investors and long-term holders. Ships worldwide. Ships to US, EU and UAE.
-  Updated: 2026-12-05T16:39:53Z
-  Total Products: 183
+  Updated: 2026-12-13T11:07:30Z
+  Total Products: 188
 - [Bitcoin T-Shirts — Premium BTC Tees for Traders & HODLers](https://www.cryptomaniaclothing.com/collections/bitcoin-tshirts): 400+ unique Bitcoin t-shirts — BTC graphic tees in minimal and bold designs for traders and HODLers. Ships worldwide. Fast worldwide tracked delivery.
-  Updated: 2026-12-07T12:31:23Z
+  Updated: 2026-12-10T12:29:28Z
   Total Products: 410
 - [Bitcoin Mugs — Premium BTC Coffee Cups for  Traders](https://www.cryptomaniaclothing.com/collections/bitcoin-mugs): 175+ unique Bitcoin mugs — BTC ceramic coffee cups for  desks and collector shelves. Best Bitcoin gift under $30 Fast worldwide tracked delivery.
-  Updated: 2026-12-05T16:35:54Z
+  Updated: 2026-12-10T12:29:28Z
   Total Products: 164
 - [Bitcoin Sweatshirts — Premium BTC Crewneck Apparel for Traders](https://www.cryptomaniaclothing.com/collections/bitcoin-sweatshirts): Bitcoin sweatshirts and crewnecks — heavyweight BTC apparel in clean minimal design for traders and HODLers. Ships worldwide. Ships to US, EU and UAE.
   Updated: 2026-12-05T16:26:25Z
@@ -3053,7 +3060,7 @@
   Updated: 2026-06-22T14:13:23Z
   Total Products: 0
 - [Solana Accessories — SOL Lifestyle Gear for the Web3 Community](https://www.cryptomaniaclothing.com/collections/solana-accessories): Solana accessories — SOL caps, stickers and lifestyle gear for Solana holders and Web3 community members. Ships worldwide. Ships to US, EU and UAE.
-  Updated: 2026-12-05T16:14:53Z
+  Updated: 2026-12-08T12:29:21Z
   Total Products: 25
 - [Solana Mugs — SOL Coffee Cups for  Traders & Holders](https://www.cryptomaniaclothing.com/collections/solana-mugs): Solana mugs — SOL ceramic coffee cups for Solana holders and Web3 traders. Best Solana gift under $30. Ships worldwide. Fast worldwide tracked delivery.
   Updated: 2026-12-05T16:29:10Z
@@ -3086,7 +3093,7 @@
   Updated: 2026-12-05T16:13:38Z
   Total Products: 1
 - [Solana Beanies — SOL Winter Hats for the Solana Community](https://www.cryptomaniaclothing.com/collections/solana-beanies): Solana beanies — SOL knit winter hats for Solana community members, DeFi traders and Web3 enthusiasts. Ships worldwide. Fast worldwide tracked delivery.
-  Updated: 2026-12-05T16:14:53Z
+  Updated: 2026-12-08T12:29:21Z
   Total Products: 6
 - [Bitcoin Flag Mugs — Country BTC Coffee Cups for  Patriots](https://www.cryptomaniaclothing.com/collections/bitcoin-flag-mugs): Bitcoin flag mugs repping your country's BTC pride. Ceramic coffee cups for  patriots & HODLers. The perfect  gift. Ships worldwide — US, EU, UAE.
   Updated: 2026-12-05T16:35:54Z
@@ -3133,7 +3140,7 @@
 - [Order Tracking | Cryptomania Clothing](https://www.cryptomaniaclothing.com/pages/order-tracking-cryptomania-clothing): Track Your Cryptomania Clothing Order Want to know where your order is? Tracking your Cryptomania Clothing package is quick and easy. Enter your or...
   Updated: 2026-05-28T17:43:09Z
 - [Shipping Policy - Cryptomania Clothing](https://www.cryptomaniaclothing.com/pages/shipping-policy): Shipping Policy Welcome to Cryptomania Clothing. This Shipping Policy explains how we process, ship, and deliver orders worldwide. All products are...
-  Updated: 2026-12-07T07:36:16Z
+  Updated: 2026-12-10T13:16:12Z
 - [Return & Refund Policy - Cryptomania Clothing](https://www.cryptomaniaclothing.com/pages/return-refund-policy): Return & Refund Policy At Cryptomania Clothing, customer satisfaction is our priority. If you're not fully satisfied with your purchase, we're here...
   Updated: 2026-05-28T17:48:32Z
 - [Privacy Policy | Cryptomania Clothing](https://www.cryptomaniaclothing.com/pages/privacy-policy): Privacy Policy Effective Date: November 2025 Welcome to Cryptomania Clothing (“we”, “our”, “us”). This Privacy Policy explains how we collect, use,...
@@ -3156,7 +3163,7 @@
 ## Policies
 
 - [Privacy Policy](https://www.cryptomaniaclothing.com/policies/privacy-policy)
-  Updated: 2026-10-31T12:06:58Z
+  Updated: 2026-12-15T18:09:36Z
 - [Shipping Policy](https://www.cryptomaniaclothing.com/policies/shipping-policy)
   Updated: 2026-05-28T17:06:19Z
 - [Refund Policy](https://www.cryptomaniaclothing.com/policies/refund-policy)
