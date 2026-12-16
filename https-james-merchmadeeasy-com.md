@@ -83,12 +83,12 @@ your agent can transact everywhere.
 - Timezone: America/Chicago
 - Created At: 2025-12-01T19:12:19Z
 - Contact Email: support@merchmadeeasy.com
-- Updated At: 2026-12-08T01:14:37.653Z
+- Updated At: 2026-12-16T01:15:06.324Z
 
 ## Products
 
 - [2025 Tour Tee](https://james.merchmadeeasy.com/products/2025-tour-tee): 100% combed ring-spun cotton t-shirt in charcoal grey
-  Updated: 2026-12-07T20:17:26Z
+  Updated: 2026-12-08T08:17:37Z
   Vendor: James US
   Product Type: T-Shirt
   Availability: Available
@@ -112,7 +112,7 @@ your agent can transact everywhere.
     Availability: Available
     Price: $20.00 USD
 - [Mosaic Flower Tee - Cool Blue](https://james.merchmadeeasy.com/products/mosaic-flower-tee-cool-blue): 100% combed ring-spun cotton t-shirt in cool blue
-  Updated: 2026-12-07T20:17:26Z
+  Updated: 2026-12-08T08:17:33Z
   Vendor: James US
   Product Type: T-Shirt
   Availability: Available
@@ -136,7 +136,7 @@ your agent can transact everywhere.
     Availability: Available
     Price: $20.00 USD
 - [Flower Tee - Natural](https://james.merchmadeeasy.com/products/flower-tee-natural): 100% combed ring-spun cotton t-shirt in natural
-  Updated: 2026-12-07T20:17:26Z
+  Updated: 2026-12-08T08:17:37Z
   Vendor: James US
   Product Type: T-Shirt
   Availability: Available
@@ -160,7 +160,7 @@ your agent can transact everywhere.
     Availability: Available
     Price: $20.00 USD
 - [Flower Logo Tee - Maroon](https://james.merchmadeeasy.com/products/flower-logo-tee-maroon): 100% combed ring-spun cotton t-shirt in maroon
-  Updated: 2026-12-07T20:17:26Z
+  Updated: 2026-12-08T16:20:17Z
   Vendor: James US
   Product Type: T-Shirt
   Availability: Available
@@ -184,7 +184,7 @@ your agent can transact everywhere.
     Availability: Available
     Price: $20.00 USD
 - [Embroidered Flower Hoodie](https://james.merchmadeeasy.com/products/embroidered-flower-hoodie): 80/20 ring-spun cotton/polyester hoodie with contrast hood in jet black/orange
-  Updated: 2026-12-07T20:42:41Z
+  Updated: 2026-12-08T08:42:47Z
   Vendor: James US
   Product Type: Hoodie
   Availability: Available
@@ -246,16 +246,16 @@ your agent can transact everywhere.
 ## Collections
 
 - [Home page](https://james.merchmadeeasy.com/collections/frontpage)
-  Updated: 2026-12-07T12:14:55Z
+  Updated: 2026-12-09T12:16:36Z
   Total Products: 13
 - [Apparel](https://james.merchmadeeasy.com/collections/apparel)
-  Updated: 2026-12-07T12:14:55Z
+  Updated: 2026-12-09T12:16:36Z
   Total Products: 5
 - [Accessories](https://james.merchmadeeasy.com/collections/accessories)
   Updated: 2026-12-04T12:20:03Z
   Total Products: 8
 - [All](https://james.merchmadeeasy.com/collections/all)
-  Updated: 2026-12-07T12:14:55Z
+  Updated: 2026-12-09T12:16:36Z
   Total Products: 13
 
 ## Store Pages
