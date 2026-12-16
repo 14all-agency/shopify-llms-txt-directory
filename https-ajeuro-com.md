@@ -6,7 +6,7 @@
 - Timezone: Asia/Phnom_Penh
 - Created At: 2025-12-30T03:37:42Z
 - Contact Email: franceajluxe@gmail.com
-- Updated At: 2026-12-08T00:41:00.166Z
+- Updated At: 2026-12-16T00:41:58.081Z
 
 ## Products
 
@@ -539,7 +539,7 @@
     Image: https://cdn.shopify.com/s/files/1/0736/6311/9552/files/mini-sorbetiere-electrique-rose-vue-laterale.jpg?v=1796272005
     Price: 54,99 € EUR
 - [Distributeur d'Eau Chaude Instantané 2000W — Bureau | AJ Euro](https://ajeuro.com/products/distributeur-eau-chaude-instantane-bureau-2000w-portable): Distributeur d'eau chaude instantané de bureau 2000W, portable pour la maison. Commandes mécaniques, 220V, coloris jaune crème ou beige. Livré en France.
-  Updated: 2026-12-07T14:41:32Z
+  Updated: 2026-12-10T02:05:26Z
   Vendor: Company of Animals
   Product Type: Electronics, Mobile communication and ac
   Availability: Available
@@ -550,6 +550,26 @@
   - [Cream Yellow / EU](https://ajeuro.com/products/distributeur-eau-chaude-instantane-bureau-2000w-portable?variant=51128027119808)
     Availability: Available
     Price: 39,99 € EUR
+- [Vidéoprojecteur Android M300 MAX avec 2 manettes sans fil : films, str](https://ajeuro.com/products/videoprojecteur-android-m300-max-2-manettes-720p): Vidéoprojecteur Android M300 MAX avec 2 manettes sans fil : films, streaming et jeux jusqu'à 150 pouces, résolution 720p, 35W. Livré en France.
+  Updated: 2026-12-14T18:02:39Z
+  Vendor: Company of Animals
+  Product Type: Electronics, Mobile communication and ac
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0736/6311/9552/files/Projecteur_HY300___divertissement_grand_ecran.png?v=1797228099
+  - [Red packaging 1080p / EU](https://ajeuro.com/products/videoprojecteur-android-m300-max-2-manettes-720p?variant=51306894885056)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0736/6311/9552/files/8c06628f-3823-4ff5-88ec-70d77f42777c.jpg?v=1796978100
+    Price: 59,99 € EUR
+  - [Red packaging 4k / EU](https://ajeuro.com/products/videoprojecteur-android-m300-max-2-manettes-720p?variant=51306895016128)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0736/6311/9552/files/8c06628f-3823-4ff5-88ec-70d77f42777c.jpg?v=1796978100
+    Price: 59,99 € EUR
+  - [White packaging 1080p / EU](https://ajeuro.com/products/videoprojecteur-android-m300-max-2-manettes-720p?variant=51306895147200)
+    Availability: Available
+    Price: 59,99 € EUR
+  - [White packaging 4k / EU](https://ajeuro.com/products/videoprojecteur-android-m300-max-2-manettes-720p?variant=51306895278272)
+    Availability: Available
+    Price: 59,99 € EUR
 
 ## Collections
 
@@ -557,7 +577,7 @@
   Updated: 2026-12-03T06:42:34Z
   Total Products: 21
 - [Électronique](https://ajeuro.com/collections/electronics): Shop electronics at AJ Euro — mini projectors, wireless chargers, security cameras, bamboo keyboards and more. Ships to France and the UK. EUR pricing.
-  Updated: 2026-12-03T06:52:47Z
+  Updated: 2026-12-14T03:24:39Z
   Total Products: 24
 - [Audio](https://ajeuro.com/collections/audio): Shop Bluetooth speakers, TWS earbuds, over-ear headphones, bone conduction headsets and microphones at AJ Euro. Ships to France and the UK.
   Updated: 2026-12-03T06:52:47Z
@@ -607,7 +627,7 @@
 ## Policies
 
 - [Privacy Policy](https://ajeuro.com/policies/privacy-policy)
-  Updated: 2026-11-25T21:30:10Z
+  Updated: 2026-12-15T18:36:00Z
 
 ## Optional
 
