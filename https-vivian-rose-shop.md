@@ -6,7 +6,7 @@
 - Timezone: America/Chicago
 - Created At: 2020-12-06T02:03:24Z
 - Contact Email: hello@vivian-rose.shop
-- Updated At: 2026-12-08T01:05:47.867Z
+- Updated At: 2026-12-16T00:55:41.653Z
 
 ## Products
 
@@ -182,7 +182,7 @@
   Image: https://cdn.shopify.com/s/files/1/0513/7953/6021/products/smallboxwoodplantminimalistplant.jpg?v=1648996252
   Price: $28.00 USD
 - [Faux Potted Orchid Plant - White Phalaenopsis Orchid - 21"](https://vivian-rose.shop/products/faux-potted-orchid-plant-white-phalaenopsis-orchid-in-black-pot): Beautiful single stem faux potted orchid plant; handcrafted and styled in a gorgeous black planter. Low maintenance floral decor, orchid blooms year round!
-  Updated: 2026-12-03T22:06:40Z
+  Updated: 2026-12-09T02:31:26Z
   Vendor: Vivian Rose Shop
   Product Type: Home & Garden > Decor > Artificial Flora > Artificial Floral Arrangements
   Availability: Available
@@ -210,7 +210,7 @@
   Image: https://cdn.shopify.com/s/files/1/0513/7953/6021/products/artificialorchidplant-pinkorchidinblackpot-21_-VivianRoseShop.jpg?v=1655755101
   Price: $185.00 USD
 - [Silk orchid plant - pink phalaenopsis orchid in white pot - 21"](https://vivian-rose.shop/products/single-stem-silk-orchid-arrangement-pink-orchid-in-white-pot): Beautiful single stem silk orchid plant handcrafted and styled in a gorgeous white washed fiberclay textured planter. | Artificial pink orchid plant in white pot - 21"
-  Updated: 2026-11-22T10:38:26Z
+  Updated: 2026-12-14T23:52:59Z
   Vendor: Vivian Rose Shop
   Product Type: Home & Garden > Decor > Artificial Flora > Artificial Floral Arrangements
   Availability: Available
@@ -484,65 +484,27 @@
   Image: https://cdn.shopify.com/s/files/1/0513/7953/6021/files/artificial_minimalist_tree.jpg?v=1765320856
   Price: $285.00 USD
 - [White Buddha Candle](https://vivian-rose.shop/products/white-buddha-candle): Find serenity and peace in your home with this beautiful White Buddha 3-wick scented candle. Each candle is hand-sculpted and hand-poured in the USA, using only the finest essential oils curated by the Swiss perfume house, Givaudan. The white buddha vessel, symbolizes purity and simplicity. Filled with a proprietary wax blend and finished with three wicks, this candle is a true work of art, offering a clean and long-lasting burn. Its elegant white design adds a touch of minimalism to your living room or bedroom, while the gardenia fragrance transports you to a serene and tranquil world. Experience the ultimate in luxury home decor fragrance with this Buddha 3-wick scented candle.
-  Updated: 2026-12-07T05:32:56Z
+  Updated: 2026-12-09T03:26:51Z
   Vendor: Vivian Rose Shop
   Product Type: Luxury Scented Candle
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0513/7953/6021/files/Buddha_White_2.png?v=1765573598
   Price: $195.00 USD
-- [Silver Grande Buddha Candle](https://vivian-rose.shop/products/silver-grande-buddha-candle): Silver Grande Buddha Candle: Experience the epitome of luxury and grandeur with our Silver Grande Buddha Candle. Each candle is hand-sculpted, intricately detailed, and hand-poured in the USA, using only the finest essential oils curated by the renowned Swiss perfume house, Givaudan. This larger-than-life masterpiece stands at 12" x 12" x 12" and offers over 3,500 hours of burn time. The silver Buddha ceramic vessel, designed in our NYC office, symbolizes wisdom and tranquility. Light this candle and let its warm glow transport you to a world of serenity and enlightenment. The vessel is filled with a proprietary wax blend and finished with cotton wicks to ensure a clean burn. The decorative lid features a branded handle, adding an elegant touch. Experience the ultimate in luxury home decor and fragrance with our Silver Grande Buddha Candle. Let its warm ambiance envelop your space, and allow the stories of ancient wisdom and tranquility to unfold in your home. Available In These Fragrances: Ash Ember Rose Palo Santo Cassis Pomegranate Champagne Rose English Rose French Gardenia Ivory Musk Jasmine Lily Midnight Orchid Neroli Eucalyptus Orange Blossom Unscented
-  Updated: 2026-12-02T20:01:06Z
+- [Blue Glass Buddha Candle](https://vivian-rose.shop/products/blue-glass-buddha-candle): 24K Gold Sapphire Blue Glass Buddha Candle Royale: Transport yourself to the world of ancient royalty  Each candle is hand-sculpted and hand-poured in the USA.
+  Updated: 2026-12-14T22:07:25Z
   Vendor: Thompson Ferrier
   Product Type: Luxury Scented Candle
   Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0513/7953/6021/files/Buddha-Grande-Scented-DecorativeCandle-Thompson-Ferrier.jpg?v=1765397535
-  - [Ash Ember Rose](https://vivian-rose.shop/products/silver-grande-buddha-candle?variant=46735810363541)
-    Availability: Available
-    Price: $1,540.00 USD
-  - [Palo Santo](https://vivian-rose.shop/products/silver-grande-buddha-candle?variant=46735810396309)
-    Availability: Available
-    Price: $1,540.00 USD
-  - [Cassis Pomegranate](https://vivian-rose.shop/products/silver-grande-buddha-candle?variant=46735810429077)
-    Availability: Available
-    Price: $1,540.00 USD
-  - [Champagne Rose](https://vivian-rose.shop/products/silver-grande-buddha-candle?variant=46735810461845)
-    Availability: Available
-    Price: $1,540.00 USD
-  - [English Rose](https://vivian-rose.shop/products/silver-grande-buddha-candle?variant=46735810494613)
-    Availability: Available
-    Price: $1,540.00 USD
-  - [French Gardenia](https://vivian-rose.shop/products/silver-grande-buddha-candle?variant=46735810527381)
-    Availability: Available
-    Price: $1,540.00 USD
-  - [Ivory Musk](https://vivian-rose.shop/products/silver-grande-buddha-candle?variant=46735810560149)
-    Availability: Available
-    Price: $1,540.00 USD
-  - [Jasmine Lily](https://vivian-rose.shop/products/silver-grande-buddha-candle?variant=46735810592917)
-    Availability: Available
-    Price: $1,540.00 USD
-  - [Midnight Orchid](https://vivian-rose.shop/products/silver-grande-buddha-candle?variant=46735810625685)
-    Availability: Available
-    Price: $1,540.00 USD
-  - [Neroli Eucalyptus](https://vivian-rose.shop/products/silver-grande-buddha-candle?variant=46735810658453)
-    Availability: Available
-    Price: $1,540.00 USD
-  - [Orange Blossom](https://vivian-rose.shop/products/silver-grande-buddha-candle?variant=46735810691221)
-    Availability: Available
-    Price: $1,540.00 USD
-  - [Unscented](https://vivian-rose.shop/products/silver-grande-buddha-candle?variant=46735810723989)
-    Availability: Available
-    Price: $1,540.00 USD
-  - [Five Layer (Best  Fragrances)](https://vivian-rose.shop/products/silver-grande-buddha-candle?variant=47131907752085)
-    Availability: Available
-    Price: $1,540.00 USD
+  Image: https://cdn.shopify.com/s/files/1/0513/7953/6021/files/glass-buddha-head-candle-with-24-gold-lining-3-cotton-wicks-soy-wax1.png?v=1765398205
+  Price: $385.00 USD
 - [Gold Grand Alligator Decorative Candle](https://vivian-rose.shop/products/gold-grand-alligator-decorative-candle): Gold Grand Alligator Decorative Candle designed as a bold decorative statement piece, meticulously hand crafted in the USA.
-  Updated: 2026-12-07T22:55:08Z
+  Updated: 2026-12-13T18:56:25Z
   Vendor: Thompson Ferrier
   Product Type: Luxury Scented Candle
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0513/7953/6021/files/Alligator_Gold_7.png?v=1765398477
   - [Palo Santo](https://vivian-rose.shop/products/gold-grand-alligator-decorative-candle?variant=46735841656981)
-    Availability: Available
+    Availability: Not Available
     Price: $950.00 USD
   - [Cassis Pomegranate](https://vivian-rose.shop/products/gold-grand-alligator-decorative-candle?variant=46735841689749)
     Availability: Not Available
@@ -608,9 +570,9 @@
     Availability: Available
     Price: $950.00 USD
 - [Large Home Candle](https://vivian-rose.shop/products/large-home-candle): This large home candle is a magnificent fusion of natural beauty and artisan craftsmanship. Meticulously handcrafted at 14 inches high x 8 inches in diameter
-  Updated: 2026-11-12T16:00:55Z
+  Updated: 2026-12-15T02:36:33Z
   Vendor: Thompson Ferrier
-  Product Type: Home & Garden > Decor > Home Fragrances > Candles
+  Product Type: Luxury Home Fragrance
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0513/7953/6021/files/7583593872_IMG_7215.jpg?v=1765398575
   - [Ash Ember Rose](https://vivian-rose.shop/products/large-home-candle?variant=46735842082965)
@@ -620,7 +582,7 @@
     Availability: Available
     Price: $950.00 USD
   - [Cassis Pomegranate](https://vivian-rose.shop/products/large-home-candle?variant=46735842148501)
-    Availability: Not Available
+    Availability: Available
     Price: $950.00 USD
   - [Champagne Rose](https://vivian-rose.shop/products/large-home-candle?variant=46735842181269)
     Availability: Available
@@ -655,15 +617,22 @@
   - [Buddha Royale Collection](https://vivian-rose.shop/products/large-home-candle?variant=47358228922517)
     Availability: Available
     Price: $950.00 USD
-- [Gold Buddha Candle](https://vivian-rose.shop/products/gold-buddha-candle): Elevate your home decor with the captivating Gold Buddha 3-wick scented candle. Hand-sculpted and hand-poured in the USA with only the finest essential oils.
-  Updated: 2026-12-07T21:07:07Z
+- [24K Gold Clear Glass Buddha Royale Candle](https://vivian-rose.shop/products/croesus-24k-gold-clear-glass-buddha-royale): Experience the ultimate in luxury and opulence with this Clear Glass Buddha Candle, lined with 24K Gold. Each candle is hand-sculpted and hand-poured in the USA
+  Updated: 2026-12-11T23:55:46Z
   Vendor: Thompson Ferrier
   Product Type: Luxury Scented Candle
   Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0513/7953/6021/files/gold-ceramic-buddha-head-candle-with-3-cotton-wicks.jpg?v=1765398287
-  Price: $195.00 USD
+  Image: https://cdn.shopify.com/s/files/1/0513/7953/6021/files/glass-buddha-head-candle-with-24-gold-lining-3-cotton-wicks-soy-wax_2024-04-27T20_56_17.244Z.png?v=1765398629
+  Price: $385.00 USD
+- [Glass Buddha Candle](https://vivian-rose.shop/products/glass-buddha-candle): Experience modern luxury and elegance with the Supernova Clear Glass Buddha Candle, lined with Pure Silver. Hand-sculpted and hand-poured in the USA.
+  Updated: 2026-12-11T23:55:45Z
+  Vendor: Thompson Ferrier
+  Product Type: Luxury Scented Candle
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0513/7953/6021/files/glass-buddha-head-candle-with-24-gold-lining-3-cotton-wicks-soy-wax.png?v=1765398688
+  Price: $385.00 USD
 - [Silver Grand Alligator Candle](https://vivian-rose.shop/products/silver-grand-alligator-candle): Silver Grand Alligator CandleSilver Grand Alligator Candle is designed as a bold decorative statement piece that also serves to fragrance your home. This ceramic candle is meticulously hand-detailed to ensure every aspect of the design stands out, making it a striking addition to any space. The Silver Grand Alligator Candle allows you to fill your room with luxurious fragrance while making a bold design statement. Each Silver Grand Alligator Candle includes a scaled alligator cover (lid), allowing you to conceal the candle when it’s not in use. The base of each figurine is finished with our signature blue velvet for an added touch of elegance. The candle features a removable tray and comes with four refill trays. Each tray is hand-poured with a proprietary wax blend, highly fragranced with essential oils, and finished with two lead-free cotton wicks to ensure a clean, even burn. This candle is available in your choice of 11 fragrances, and with your purchase, you will receive four trays of your selected fragrance.
-  Updated: 2026-12-07T22:39:32Z
+  Updated: 2026-12-09T00:14:31Z
   Vendor: Thompson Ferrier
   Product Type: Luxury Scented Candle
   Availability: Available
@@ -791,7 +760,7 @@
   Image: https://cdn.shopify.com/s/files/1/0513/7953/6021/files/N2CC06.jpg?v=1765494017
   Price: $375.00 USD
 - [Fiddle Leaf Fig Tree 43"](https://vivian-rose.shop/products/fiddle-leaf-fig-tree-43): Fiddle Leaf Fig Tree 43" Brighten any room with this realistic fiddle leaf fig tree. Add this indoor faux tree to any space to bring a touch of nature indoors.
-  Updated: 2026-11-12T16:00:34Z
+  Updated: 2026-12-15T23:29:48Z
   Vendor: Napa Home & Garden
   Product Type: Home & Garden > Decor > Artificial Flora > Artificial Trees
   Availability: Available
@@ -844,42 +813,35 @@
   Image: https://cdn.shopify.com/s/files/1/0513/7953/6021/files/FLT-W3-72.jpg?v=1767876317
   Price: $315.00 USD
 - [55oz Natural Non-Toxic Candle ( Inspired by YSL L'Homme®)](https://vivian-rose.shop/products/non-toxic-candle-coconut-soy-candle): Vegan, cruelty free, natural non-toxic candle, coconut apricot wax candle. Inspired by YSL L'HOMME®. 55 oz
-  Updated: 2026-11-27T01:44:17Z
+  Updated: 2026-12-12T01:47:07Z
   Vendor: Stone Candles
   Product Type: Environment - Candle
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0513/7953/6021/files/YSL_Candle.jpg?v=1765572871
   Price: $139.00 USD
 - [55oz Natural Non-Toxic Candle, Rosewater, Peony Water, Washed Woods](https://vivian-rose.shop/products/natural-non-toxic-candle-rosewater-peony): 55oz Natural Non-Toxic Candle. Vegan, cruelty free, made with coconut apricot wax. Inspired by Issey Miyake L'Eau d'Issey®. Clean burning candle.
-  Updated: 2026-12-08T00:37:36Z
+  Updated: 2026-12-15T17:06:38Z
   Vendor: Stone Candles
   Product Type: Environment - Candle
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0513/7953/6021/files/d_IsseyMiyake_1000pxx1000px.jpg?v=1765574211
   Price: $139.00 USD
-- [Artificial Succulent Arrangement In Natural Planter](https://vivian-rose.shop/products/round-artificial-succulent-arrangement-natural-planter): This artificial succulent arrangement in natural planter is a modern house plant for indoor or outdoors.
-  Updated: 2026-12-07T19:06:41Z
-  Vendor: CG Hunter
-  Product Type: Faux Plant
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0513/7953/6021/files/round-natural-succulent-main.jpg?v=1765974351
-  Price: $149.99 USD
 - [Rectangular Artificial Succulent Arrangement, Natural Planter](https://vivian-rose.shop/products/rectangular-artificial-succulent-arrangement-natural-planter): Artificial Succulent Arrangement In Natural Planter Incorporate natural elements into your home with this stylish and versatile lifelike faux succulent arrangement. This meticulously crafted arrangement brings the eternal beauty of succulents into any space, effortlessly complementing a wide range of interior design styles. Perfect centerpiece for tables indoors or covered areas outdoors, or can be displayed on a shelf, tabletop, or windowsill. Lifelike appearance, maintaining an elegant and vibrant look for years to come Modern natural pot, adding a sleek and sophisticated design to your space Low maintenance and built to last Dimensions: 17" length Weight: 8 lbs This item is Final .
-  Updated: 2026-12-03T17:06:13Z
+  Updated: 2026-12-15T19:09:54Z
   Vendor: CG Hunter
   Product Type: Faux Plant
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0513/7953/6021/files/Untitled-Session0526.jpg?v=1765974469
   Price: $249.99 USD
 - [30" Faux Olive Arrangement in Artisan Vase](https://vivian-rose.shop/products/30-faux-olive-arrangement-in-artisan-vase): Bring a sense of timeless beauty to your home with this lifelike 30" faux olive arrangement, set in an exquisite artisan cream natural vase.
-  Updated: 2026-12-07T17:51:46Z
+  Updated: 2026-12-15T17:39:27Z
   Vendor: CG Hunter
   Product Type: Faux Plant
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0513/7953/6021/files/Olive-Arrangement.jpg?v=1765974650
   Price: $249.99 USD
 - [7ft Artificial Olive Tree with Planter](https://vivian-rose.shop/products/7ft-artificial-olive-tree-with-planter): Large Artificial Olive tree with realistic leaves; Mediterranean Style faux olive tree. This Artificial Olive Tree is 7 feet tall.
-  Updated: 2026-12-07T21:37:45Z
+  Updated: 2026-12-14T22:05:55Z
   Vendor: CG Hunter
   Product Type: Faux Tree
   Availability: Available
@@ -900,21 +862,21 @@
   Image: https://cdn.shopify.com/s/files/1/0513/7953/6021/files/Eucalyptus-Tree.jpg?v=1769310124
   Price: $499.99 USD
 - [Artificial Olive Topiary Tree with Mediterranean Pot, 34"](https://vivian-rose.shop/products/artificial-olive-topiary-tree-with-mediterranean-pot): Lifelike Artificial Faux Olive Topiary Tree; meticulously crafted 34" tall lifelike artificial faux Olive Topiary Tree.
-  Updated: 2026-12-07T03:22:18Z
+  Updated: 2026-12-15T23:56:03Z
   Vendor: CG Hunter
   Product Type: Faux Tree
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0513/7953/6021/files/OLV-23004-34in-Olive-Topiary-White-Background-Image_shadow.jpg?v=1765975616
   Price: $199.99 USD
 - [5' Artificial Monstera Tree](https://vivian-rose.shop/products/5-artificial-monstera-tree): Elevate your interior with this realistic 5' artificial monstera tree; the perfect statement piece to enhance the contemporary elegance of your living space.
-  Updated: 2026-12-01T11:01:23Z
+  Updated: 2026-12-14T23:09:30Z
   Vendor: CG Hunter
   Product Type: Faux Tree
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0513/7953/6021/files/Monstera-Plant.jpg?v=1765975264
   Price: $289.99 USD
 - [6.5' Faux Potted Olive Tree](https://vivian-rose.shop/products/6-5-faux-potted-olive-tree): Tall Faux Potted Olive Tree Transform your space with this Tall Faux Olive Tree, a stunning addition to your home decor. This lifelike olive tree stands 6.5' tall.
-  Updated: 2026-12-07T19:38:46Z
+  Updated: 2026-12-14T20:21:45Z
   Vendor: CG Hunter
   Product Type: Faux Tree
   Availability: Available
@@ -928,35 +890,35 @@
   Image: https://cdn.shopify.com/s/files/1/0513/7953/6021/files/PAL-230247FTPalmTreewDropInPlanter_WhiteBackgroundPhoto_dca14b8d-7920-443b-acef-e05ea7381d92.jpg?v=1765975693
   Price: $399.99 USD
 - [Mixed Artificial Succulent Arrangement](https://vivian-rose.shop/products/mixed-artificial-succulent-arrangement): Mixed Artificial Succulent Arrangement is a stylish and versatile centerpiece arrangement. Bring the natural beauty of succulents into any space, effortlessly.
-  Updated: 2026-12-08T00:29:26Z
+  Updated: 2026-12-11T02:51:22Z
   Vendor: CG Hunter
   Product Type: Faux Plant
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0513/7953/6021/files/Square_0003_oblong_succulent_white__3.jpg?v=1765976282
   Price: $249.99 USD
 - [Artificial Succulent Arrangement](https://vivian-rose.shop/products/artificial-succulent-arrangement): This lifelike artificial succulent arrangement is the perfect centerpiece for tables; a versatile and stylish piece for modern home decor.
-  Updated: 2026-12-07T19:52:13Z
+  Updated: 2026-12-15T20:23:26Z
   Vendor: CG Hunter
   Product Type: Faux Plant
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0513/7953/6021/files/Artificial_Succulent_Arrangement.jpg?v=1765977560
   Price: $149.99 USD
 - [Artificial Snake Plant - 40"](https://vivian-rose.shop/products/artificial-snake-plant): This sansevieria artificial snake plant will elevate your interior design; 40" faux snake plant in a modern grey pot.
-  Updated: 2026-12-05T08:54:32Z
+  Updated: 2026-12-14T20:37:46Z
   Vendor: CG Hunter
   Product Type: Faux Plant
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0513/7953/6021/files/Artificial_Snake_Plant.jpg?v=1768567540
   Price: $229.99 USD
 - [Faux Maidenhair Fern Plant, 48"](https://vivian-rose.shop/products/faux-maidenhair-fern-plant-48): This artificial fern plant is the perfect way to add greenery to any space. Perfect medium size faux fern plant measuring 48” high x 20” wide.
-  Updated: 2026-12-02T16:22:37Z
+  Updated: 2026-12-15T17:39:36Z
   Vendor: CG Hunter
   Product Type: Faux Plant
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0513/7953/6021/files/fern_plant_drop_in.jpg?v=1772926659
   Price: $299.99 USD
 - [Faux Potted Fiddle Leaf Fig Tree, 3ft](https://vivian-rose.shop/products/faux-potted-fiddle-leaf-fig-tree-3ft): Potted Fiddle Leaf Fig Tree Transform your space with this 3 ft Faux Potted Fiddle Leaf Fig Tree, a stunning addition to your home decor. This lifelike artificial tree boasts broad, lush leaves that infuse a modern, botanical vibe into any room,
-  Updated: 2026-12-01T21:39:36Z
+  Updated: 2026-12-12T21:05:56Z
   Vendor: CG Hunter
   Product Type: Faux Tree
   Availability: Available
@@ -970,7 +932,7 @@
   Image: https://cdn.shopify.com/s/files/1/0513/7953/6021/files/JH-XLargeOlive901.webp?v=1766669443
   Price: $2,074.00 USD
 - [Artificial Minimalist Tree, Green Leaf Faux Tree In Pot](https://vivian-rose.shop/products/artificial-minimalist-tree-green-leaf-faux-tree-in-pot): Artificial Minimalist Green Leaf Tree DIMENSIONS & WEIGHT [Small] 59" Tall; 5.3 lb[Pot] 5.9" D X 4.7" H [Large] 70.1" Tall; 8.9 lb[Pot] 6.5" D X 5.7" H This item is Final .
-  Updated: 2026-12-01T18:29:04Z
+  Updated: 2026-12-15T23:17:24Z
   Vendor: RusticReach
   Product Type: 
   Availability: Available
@@ -1061,35 +1023,35 @@
     Image: https://cdn.shopify.com/s/files/1/0513/7953/6021/files/JH-FigTreeS11-min.jpg?v=1766670093
     Price: $535.00 USD
 - [10’ Artificial Olive Tree](https://vivian-rose.shop/products/10-artificial-olive-tree): Tall faux olive tree, 10’ artificial olive tree
-  Updated: 2026-12-07T17:53:08Z
+  Updated: 2026-12-15T02:51:04Z
   Vendor: Nearly Natural
   Product Type: Tree
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0513/7953/6021/files/artificial-10-artificial-olive-tree-tree-nearly-natural-793754.jpg?v=1768930450
   Price: $189.00 USD
 - [6’ Olive Tree in Stone Planter](https://vivian-rose.shop/products/6-olive-tree-in-stone-planter): 6ft Olive Tree in Stone Planter a Mediterranean Style faux olive tree.
-  Updated: 2026-12-03T17:48:26Z
+  Updated: 2026-12-12T17:44:21Z
   Vendor: Nearly Natural
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0513/7953/6021/files/artificial-6-olive-tree-in-stone-planter-nearly-natural-586776.jpg?v=1768930546
   Price: $404.99 USD
 - [5’ Olive Tree in White Planter](https://vivian-rose.shop/products/5-olive-tree-in-white-planter): 5ft Olive Tree in White Planter Exquisite craftsmanship is evident in the fine details of this artificial olive tree.
-  Updated: 2026-12-02T17:48:21Z
+  Updated: 2026-12-15T14:45:09Z
   Vendor: Nearly Natural
   Product Type: Tree in Planter
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0513/7953/6021/files/artificial-5-olive-tree-in-white-oval-planter-nearly-natural-468988.jpg?v=1768930572
   Price: $404.99 USD
 - [Faux Olive Tree in White Planter](https://vivian-rose.shop/products/faux-olive-tree-in-white-planter): This tall faux olive tree in white planter is a popular artificial olive tree measuring 6' tall.
-  Updated: 2026-12-06T11:49:04Z
+  Updated: 2026-12-15T05:50:28Z
   Vendor: Nearly Natural
   Product Type: Tree in Planter
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0513/7953/6021/files/Tall_Faux_Olive_Tree_in_White_Planter.jpg?v=1769021849
   Price: $103.50 USD
 - [Artificial Fiddle Leaf Tree in White Planter - 7'](https://vivian-rose.shop/products/artificial-fiddle-leaf-tree-in-white-planter-7): Artificial Fiddle Leaf Tree in White Planter - 7' Transform your space with this incredibly realistic faux fiddle leaf fig tree. Add a lush, green touch to any room.
-  Updated: 2026-12-07T05:49:46Z
+  Updated: 2026-12-14T17:52:34Z
   Vendor: Nearly Natural
   Product Type: Tree in Planter
   Availability: Available
@@ -1103,21 +1065,21 @@
   Image: https://cdn.shopify.com/s/files/1/0513/7953/6021/files/Fiddle_Leaf_Artificial_Tree_in_White_Planter_45.jpg?v=1768937202
   Price: $125.99 USD
 - [Artificial Fiddle Leaf Fig Tree in White Planter, 52”](https://vivian-rose.shop/products/artificial-fiddle-leaf-fig-tree-in-white-planter-52): Artificial Fiddle Leaf Fig Tree in White Planter, 52” Transform your space with this incredibly lifelike faux fiddle leaf fig tree.
-  Updated: 2026-11-12T15:59:14Z
+  Updated: 2026-12-15T20:50:05Z
   Vendor: Nearly Natural
-  Product Type: Home & Garden > Decor > Artificial Flora > Artificial Trees
+  Product Type: Tree in Planter
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0513/7953/6021/files/artificial-52-fiddle-leaf-artificial-tree-in-white-planter-nearly-natural-671542.jpg?v=1768930878
-  Price: $249.99 USD
+  Price: $242.99 USD
 - [UV Resistant Artificial Areca Palm Tree (Indoor/Outdoor)](https://vivian-rose.shop/products/artificial-areca-palm-tree-indoor-outdoor): 8ft Artificial Areca Palm Tree, Indoor Outdoor Tree This tall artificial areca palm tree is the perfect piece for those who want the tropical feels without the hassle.
-  Updated: 2026-12-02T05:52:42Z
+  Updated: 2026-12-13T20:50:30Z
   Vendor: Nearly Natural
   Product Type: Tree
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0513/7953/6021/files/8_ft_Artificial_Areca_Palm_Tree_Indoor_Outdoor.jpg?v=1769341424
   Price: $423.99 USD
 - [Artificial Monstera Tree UV Resistant (Indoor/Outdoor) 4’](https://vivian-rose.shop/products/artificial-monstera-tree-uv-resistant-indoor-outdoor-4): Elevate your space with this 4-foot artificial Monstera tree. Known as the "Swiss Cheese Plant," this modern, tropical faux plant is the perfect houseplant.
-  Updated: 2026-11-30T23:51:07Z
+  Updated: 2026-12-15T23:50:27Z
   Vendor: Nearly Natural
   Product Type: 
   Availability: Available
@@ -1131,28 +1093,28 @@
   Image: https://cdn.shopify.com/s/files/1/0513/7953/6021/files/Faux_Ficus_Tree_in_Black_Planter.jpg?v=1769018746
   Price: $225.99 USD
 - [Minimalist Artificial Citrus Tree, 7' Tall Faux Tree](https://vivian-rose.shop/products/minimalist-artificial-citrus-tree-7): This minimalist artificial citrus tree is a 7' tall faux tree. Branches are bendable to customize for your space. Perfect for a home with high ceilings.
-  Updated: 2026-12-07T02:51:52Z
+  Updated: 2026-12-15T23:52:46Z
   Vendor: Nearly Natural
   Product Type: Tree
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0513/7953/6021/files/artificial-7-minimalist-citrus-artificial-tree-tree-nearly-natural-245327.jpg?v=1768931283
   Price: $124.99 USD
 - [Golden Cane Artificial Palm Tree, 10'](https://vivian-rose.shop/products/golden-cane-artificial-palm-tree-10): This 10’ Golden Cane Artificial Palm Tree is designed to mimic nature, this tall faux palm tree features two realistic trunks and lush green leaves.
-  Updated: 2026-12-01T08:49:07Z
+  Updated: 2026-12-15T05:48:46Z
   Vendor: Nearly Natural
   Product Type: Tree
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0513/7953/6021/files/artificial-10-double-stalk-golden-cane-artificial-palm-tree-nearly-natural-246326.jpg?v=1768931511
   Price: $230.39 USD
 - [Artificial Ficus Tree 6.5’  | Tall Artificial Ficus Tree](https://vivian-rose.shop/products/artificial-ficus-tree-6-5): This tall artificial ficus tree is 6.5, expertly designed to mimic the real thing; with vibrant green variegated leaves and a natural wood trunk.
-  Updated: 2026-11-27T14:34:56Z
+  Updated: 2026-12-10T23:50:46Z
   Vendor: Nearly Natural
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0513/7953/6021/files/tall_artificial_ficus_tree.jpg?v=1769015951
   Price: $316.99 USD
 - [Tall Artificial Fiddle Leaf Fig Tree, 13'](https://vivian-rose.shop/products/tall-artificial-fiddle-leaf-fig-tree-13): Tall Artificial Fiddle Leaf Fig Tree, 13' Tall faux fiddle leaf fig tree adds a lush, green touch to any room. Standing at 13' and potted in a nursery planter.
-  Updated: 2026-11-13T04:17:26Z
+  Updated: 2026-12-15T18:19:37Z
   Vendor: Nearly Natural
   Product Type: Tree
   Availability: Available
@@ -1215,7 +1177,7 @@
     Image: https://cdn.shopify.com/s/files/1/0513/7953/6021/files/realtouchpinkorchidingoldvase.jpg?v=1775408176
     Price: $215.00 USD
 - [Faux Vanda Orchid Arrangement 24" | Vivian Rose Shop](https://vivian-rose.shop/products/orchid-arrangement-in-glass-vase-24): Shop our lifelike faux Vanda orchid arrangement — handcrafted in the USA. Available in white, black & glass vases. Maintenance-free luxury floral decor.
-  Updated: 2026-11-22T10:38:24Z
+  Updated: 2026-12-14T23:53:02Z
   Vendor: Vivian Rose Shop
   Product Type: Home & Garden > Decor > Artificial Flora > Artificial Floral Arrangements
   Availability: Available
@@ -1334,7 +1296,7 @@
     Image: https://cdn.shopify.com/s/files/1/0513/7953/6021/files/OP-CYL-GL4-Lifestyle.jpg?v=1775390077
     Price: $215.00 USD
 - [Faux Orchid Centerpiece Arrangement | Table Centerpiece Arrangements](https://vivian-rose.shop/products/faux-orchid-centerpiece-arrangement-24): Shop realistic faux orchid centerpiece arrangements in a white or gold decorative vase. Elegant, low maintenance orchids for luxury home decor. Blooms all year!
-  Updated: 2026-11-22T10:08:39Z
+  Updated: 2026-12-14T23:53:01Z
   Vendor: Vivian Rose Shop
   Product Type: Home & Garden > Decor > Artificial Flora > Artificial Floral Arrangements
   Availability: Available
@@ -1378,21 +1340,21 @@
     Image: https://cdn.shopify.com/s/files/1/0513/7953/6021/files/orchid_centerpiece_in_gold_vase_lifestyle_2.jpg?v=1794995561
     Price: $595.00 USD
 - [8' Olive Tree Potted in White Stone Pot](https://vivian-rose.shop/products/8-olive-tree-potted-in-white-stone-pot): Bring warmth, sophistication, and natural beauty into your home with the lifelike real-looking olive tree – 8FT in White Pot. Expertly designed with premium foliage and authentic trunk detailing, this tall artificial olive tree captures the charm of Mediterranean living—without the maintenance. Its impressive height and sculptural form make it a statement piece for residential and commercial interiors alike. All tree sales are final .
-  Updated: 2026-12-01T11:01:27Z
+  Updated: 2026-12-15T18:10:28Z
   Vendor: CG Hunter
   Product Type: Faux Tree
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0513/7953/6021/files/OLV-25020.jpg?v=1790886404
   Price: $699.99 USD
 - [Realistic Artificial Ficus Tree](https://vivian-rose.shop/products/realistic-artificial-ficus-tree-potted-fake-plant-with-planter-for-indoor-outdoor-home-decor): Add a splash of greenery to your interior space without the need for a green thumb. FICUS TREE: Featuring abundant foliage of glossy leaves and a twisted trunk, our this tall artificial tree captures the look and feel of a refined ficus tree. This weeping fig tree is known for its gracefulness. PRE-POTTED: Our plant comes pre-potted so you can easily place this accessory in your favorite basket or planter pot, making this easy for you to complement any existing decor in your home. DIMENSIONS: Choose an accessory that is the perfect size for you and your furniture. This plant comes in 31.50” W x 31.50” D x 71.00” H. You will love how much your space can transform with the simple addition of this charming artificial plant. All trees are final .
-  Updated: 2026-11-12T15:53:47Z
+  Updated: 2026-12-09T08:36:00Z
   Vendor: Vivalo
-  Product Type: Home & Garden > Decor > Artificial Flora > Artificial Trees
+  Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0513/7953/6021/files/Artificial_ficus_tree.webp?v=1791393825
-  Price: $957.00 USD
+  Price: $957.98 USD
 - [7.5’ Artificial Greco Locust Citrus Tree in Decorative Planter](https://vivian-rose.shop/products/7-5-artificial-greco-locust-citrus-tree-in-decorative-planter): Immerse your space in the verdant embrace of the jungle with the Greco - a testament to nature's allure. Drawing inspiration from the wild, its myriad of delicate leaves converge to form a canopy, exuding lifelike vibrancy and detail. With its roots in superior craftsmanship, the Greco is inspired by seasoned horticulturists using the finest materials. Its versatile design invites you to mold each branch, tailoring its appearance to your unique aesthetic. Rising elegantly to 7.5' and housed in a sophisticated decorative planter, this faux tree stands poised to redefine and elevate any setting. Perfect for a living room, bedroom, or a foyer. This item is final .
-  Updated: 2026-12-05T20:52:32Z
+  Updated: 2026-12-12T20:51:46Z
   Vendor: Nearly Natural
   Product Type: Tree in Planter
   Availability: Available
@@ -1448,35 +1410,35 @@
   Image: https://cdn.shopify.com/s/files/1/0513/7953/6021/files/palo_santo_candle_large_wood_tray_candle.webp?v=1791721087
   Price: $150.00 USD
 - [8' Faux Olive Tree](https://vivian-rose.shop/products/8-faux-olive-tree): Transform rooms with our lifelike 8′ olive tree: natural-looking wood trunk, leaf varieties, hand-tied fruit clusters—Mediterranean luxury, zero maintenance.Plucked from a sun-drenched hillside—then perfected by artisans. A real wood trunk anchors three meticulously color-blended foliar varieties for layered authenticity. Hand-tied baby olives lend a just-harvested vibe, while a weighted moss-topped pot drops straight into your favorite planter. This item is Final .
-  Updated: 2026-12-08T00:20:56Z
+  Updated: 2026-12-14T20:21:49Z
   Vendor: CG Hunter
   Product Type: Faux Tree
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0513/7953/6021/files/Tall_Olive_Tree.jpg?v=1792319408
   Price: $599.99 USD
 - [8' Bird of Paradise Tree in Modern Gray Planter](https://vivian-rose.shop/products/8-bird-of-paradise-tree-in-modern-gray-planter): Elevate your interior decor with the stunning 8' Bird of Paradise, artfully placed in a sleek modern gray planter. This lifelike artificial plant features hand-painted trunks and leaves, meticulously crafted to mimic the natural beauty of the real Bird of Paradise. Perfect for both residential and commercial spaces, it offers a touch of tropical elegance without the need for maintenance.
-  Updated: 2026-12-08T00:20:56Z
+  Updated: 2026-12-14T20:21:47Z
   Vendor: CG Hunter
   Product Type: Faux Tree
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0513/7953/6021/files/Bird-of-Paradise-Tree-8FT-BRD-24011_CAVA_White-Background-Image_Shadow.jpg?v=1792316174
   Price: $549.99 USD
 - [40" Artificial Snake Plant in Black Pot](https://vivian-rose.shop/products/40-artificial-snake-plant-in-black-pot): The 40" Artificial Snake Plant in Black Pot delivers bold, architectural greenery with refined realism. Featuring elongated, upright leaves with natural variegation and subtle tonal depth, this piece captures the strong vertical presence of a living snake plant while maintaining a polished, design-forward aesthetic. The carefully arranged foliage creates structure and movement, offering visual impact from every angle. Set in a sleek black pot, this snake plant provides a modern contrast that grounds the silhouette and enhances contemporary, minimalist, and luxury interiors. Its taller scale makes it ideal for anchoring empty corners, styling beside consoles or sofas, or adding height to living rooms, bedrooms, and offices. Whether used as a standalone focal point or layered with complementary greenery, it brings balance and intention to the space. Completely maintenance-free, this artificial snake plant requires no sunlight, watering, or care, remaining perfectly styled year-round. It’s an ideal solution for busy homes, second residences, and commercial environments where consistency and ease are essential. Strong yet timeless, this snake plant offers effortless sophistication and architectural clarity—an essential finishing touch for thoughtfully curated interiors. Dimensions: 40 inches Weight: 4.5 lb This item is Final .
-  Updated: 2026-12-07T17:51:51Z
+  Updated: 2026-12-15T00:07:04Z
   Vendor: CG Hunter
   Product Type: Faux Plant
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0513/7953/6021/files/SNK-26001_4_1_4c864b4f-5c5c-4972-b33f-8cda2bd296b2.webp?v=1792316196
   Price: $199.99 USD
 - [12" Round Faux Succulent Arrangement in Ceramic Pot](https://vivian-rose.shop/products/12-round-faux-succulent-arrangement-in-ceramic-pot): This handmade 12" faux succulent arrangement in a white ceramic pot offers a maintenance-free, eco-friendly decor option. Lifelike and versatile.
-  Updated: 2026-12-07T20:22:05Z
+  Updated: 2026-12-15T15:37:28Z
   Vendor: CG Hunter
   Product Type: Faux Plant
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0513/7953/6021/files/SpringCollection-57.jpg?v=1792316203
   Price: $119.99 USD
 - [30" Faux Evergreen Cedar Wreath](https://vivian-rose.shop/products/30-faux-evergreen-cedar-wreath): Enhance your festive decor with our lifelike 30-inch faux cedar wreath. This stunning wreath captures the essence of real cedar with incredible realism. Hang it on your door or use it as a centerpiece to infuse your space with the beauty of the outdoors. Enjoy the lasting greenery of this artificial cedar wreath throughout the holiday season and beyond. 30" Cedar Wreath
-  Updated: 2026-12-07T21:37:36Z
+  Updated: 2026-12-16T00:51:52Z
   Vendor: CG Hunter
   Product Type: Wreath
   Availability: Available
@@ -1508,10 +1470,10 @@
 ## Collections
 
 - [Silk Flower Arrangements](https://vivian-rose.shop/collections/silk-flower-arrangements): Shop handcrafted faux orchid arrangements & silk floral centerpieces. Real-touch quality, minimalist luxury. Free shipping on US orders.
-  Updated: 2026-11-28T12:08:21Z
+  Updated: 2026-12-09T12:07:02Z
   Total Products: 50
 - [Faux Orchid Arrangements and Centerpieces](https://vivian-rose.shop/collections/orchid-arrangements-and-centerpieces-faux-floral-arrangements): Stunning silk orchid arrangements and centerpieces that are elegant, timeless quiet luxury. Made from the highest quality, real-touch orchids. Shop now!
-  Updated: 2026-11-28T12:08:21Z
+  Updated: 2026-12-09T12:07:02Z
   Total Products: 40
 - [Faux Peony Flower Arrangements | Faux Floral Arrangements](https://vivian-rose.shop/collections/faux-peony-flower-arrangements): Faux peony flower arrangements by Vivian Rose are made from the highest quality, real-touch peonies and handcrafted for lasting beauty.
   Updated: 2026-10-10T14:26:49Z
@@ -1523,7 +1485,7 @@
   Updated: 2024-11-06T16:06:45Z
   Total Products: 0
 - [Artificial Plants | Faux House Plants](https://vivian-rose.shop/collections/artificial-plants-faux-house-plants): Artificial house plants : artificial sansevieria ( snake plant ), faux olive topiary trees, faux ferns, artificial monstera plants, faux orchids, and succulents
-  Updated: 2026-12-01T11:01:47Z
+  Updated: 2026-12-14T19:07:38Z
   Total Products: 52
 - [Topiaries](https://vivian-rose.shop/collections/topiaries-boxwood-cedar-tea-leaf): Topiaries | Preserved  boxwood, preserved cedar and tea leaf topiaries
   Updated: 2026-12-01T11:01:43Z
@@ -1532,10 +1494,10 @@
   Updated: 2026-11-01T12:05:55Z
   Total Products: 4
 - [Artificial Orchid Plants - Single Stem Faux Orchid in Pot](https://vivian-rose.shop/collections/artificial-orchid-plants-single-stem-faux-orchid-in-pot): Shop real-touch faux phalaenopsis orchid plants in decorative vases. Handcrafted in the USA. Zero maintenance, timeless luxury. Free shipping – Vivian Rose Shop.
-  Updated: 2026-11-28T12:08:21Z
+  Updated: 2026-12-09T12:07:02Z
   Total Products: 14
 - [MARKETPLACE](https://vivian-rose.shop/collections/fabric-marketplace)
-  Updated: 2026-11-28T12:08:21Z
+  Updated: 2026-12-09T12:07:02Z
   Total Products: 61
 - [Artificial Calla Lily Flower Arrangements](https://vivian-rose.shop/collections/artificial-calla-lily-flower-arrangements): Artificial Calla Lily Flower Arrangements Artificial calla lily flower arrangements, perfect faux floral centerpiece arrangements for luxury home decor.
   Updated: 2026-07-08T20:17:05Z
@@ -1547,31 +1509,31 @@
   Updated: 2026-12-01T11:01:13Z
   Total Products: 2
 - [Artificial Trees](https://vivian-rose.shop/collections/artificial-trees): Shop fiddle leaf fig trees, faux olive trees, artificial palm trees, ficus trees. Indoor outdoor high quality artificial trees. 4FT, 5FT, 6FT, 7FT, 10FT >>>
-  Updated: 2026-12-01T18:28:42Z
+  Updated: 2026-12-15T02:49:49Z
   Total Products: 81
 - [Luxury Home Scents](https://vivian-rose.shop/collections/home-scents): Handmade luxury decorative candles, home diffusers, and room sprays
-  Updated: 2026-12-02T20:01:07Z
+  Updated: 2026-12-15T17:56:23Z
   Total Products: 22
 - [Artificial Succulent Plants](https://vivian-rose.shop/collections/artificial-succulent-plants): Shop high-quality artificial succulent plants and realistic faux succulent arrangements. Low-maintenance artificial desert plants: artificial snake plant etc.
-  Updated: 2026-12-01T11:01:47Z
+  Updated: 2026-12-14T19:07:38Z
   Total Products: 14
 - [Faux Olive Trees](https://vivian-rose.shop/collections/faux-olive-trees): Realistic Faux Olive Trees Transform your space with our curated collection of realistic faux olive trees, the ultimate choice for adding a touch of Mediterranean charm and organic, airy beauty to your home. Designed for the modern, busy lifestyle, these artificial olive trees offer the stunning, natural look of live plants with absolutely zero maintenance—no watering, no pruning, and no sunlight required.
   Updated: 2026-12-01T18:28:42Z
   Total Products: 24
 - [Artificial Fiddle Leaf Fig Tree](https://vivian-rose.shop/collections/artificial-fiddle-leaf-fig-tree): Elevate your interior design with our curated collection of artificial fiddle leaf fig trees, the ultimate low-maintenance solution for bringing vibrant greenery into your home.
-  Updated: 2026-12-01T11:01:41Z
+  Updated: 2026-12-15T02:49:49Z
   Total Products: 16
 - [Artificial Palm Trees](https://vivian-rose.shop/collections/artificial-palm-trees): Artificial Palm Trees Bring tropical vibes indoors with this stunning collection of artificial palm trees. These lifelike fake palm trees include Areca Palm Trees, Golden Cane Artificial Palms, Realistic Paradise Palm Trees, Kentia Palm, and Bamboo Palms, Majesty Palms. UV resistant options for indoor outdoor faux tree decor, potted palm trees or drop-in options available.
   Updated: 2026-12-01T18:28:28Z
   Total Products: 10
 - [Artificial Ficus Trees](https://vivian-rose.shop/collections/artificial-ficus-trees): Artificial ficus trees transform your space; lifelike artificial ficus trees, designed to bring timeless, natural beauty indoors without the maintenance.
-  Updated: 2026-12-01T11:01:40Z
+  Updated: 2026-12-08T19:59:31Z
   Total Products: 13
 - [2 FT- 4 FT Artificial Trees ( 24" to 48" )](https://vivian-rose.shop/collections/2-ft-4-ft-trees-24-to-48): 2' trees , 3' trees and 4' artificial trees.
   Updated: 2026-12-01T18:28:42Z
   Total Products: 15
 - [5FT - 6FT Artificial Trees ( 60" to 72" )](https://vivian-rose.shop/collections/5ft-6ft-artificial-trees-60-to-72): Fiddle leaf fig trees, faux olive trees, artificial palm trees, ficus trees, artificial monstera tree, artificial snake plants. artificial trees for modern home decor.
-  Updated: 2026-12-01T18:28:42Z
+  Updated: 2026-12-15T02:49:49Z
   Total Products: 23
 - [7 FT Artificial Trees ( 72" + )](https://vivian-rose.shop/collections/7-ft-artificial-trees): 7 FT Artificial Trees: faux olive trees, fiddle leaf fig trees, artificial palm trees, faux ficus trees and UV resistant indoor outdoor artificial trees.
   Updated: 2026-12-01T18:28:28Z
