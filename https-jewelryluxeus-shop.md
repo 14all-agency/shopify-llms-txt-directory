@@ -6,7 +6,7 @@
 - Timezone: America/Chicago
 - Created At: 2025-04-21T18:24:19Z
 - Contact Email: Jewelryluxeus@gmail.com
-- Updated At: 2026-12-08T00:35:11.675Z
+- Updated At: 2026-12-16T00:37:25.738Z
 
 ## Products
 
@@ -2528,8 +2528,8 @@
   Updated: 2026-11-10T06:51:07Z
   Total Products: 91
 - [Necklaces](https://jewelryluxeus.shop/collections/necklace): Shop personalized necklaces in sterling silver, gold, and rose gold. Memorial pendants, name necklaces, and custom engravings — meaningful jewelry for every moment.
-  Updated: 2026-12-06T09:34:28Z
-  Total Products: 250
+  Updated: 2026-12-14T13:00:57Z
+  Total Products: 258
 - [Rings](https://jewelryluxeus.shop/collections/ring): Shop personalized and memorial rings in gold, silver, and platinum. Engravable bands, gemstone rings, and custom designs for every meaningful occasion.
   Updated: 2026-12-06T09:34:30Z
   Total Products: 2
@@ -2537,8 +2537,8 @@
   Updated: 2026-11-22T18:57:11Z
   Total Products: 7
 - [Custom Gifts](https://jewelryluxeus.shop/collections/custom-gifts): Find the perfect personalized gift — engraved jewelry, memorial keepsakes, and custom pieces for birthdays, anniversaries, and remembrance. Ships ready to gift.
-  Updated: 2026-12-06T09:44:06Z
-  Total Products: 358
+  Updated: 2026-12-13T09:19:44Z
+  Total Products: 361
 - [Keychains](https://jewelryluxeus.shop/collections/keychains): Shop personalized engraved keychains — custom names, dates, and messages. Meaningful memorial keepsakes and unique gifts for every occasion.
   Updated: 2026-11-22T18:57:08Z
   Total Products: 17
@@ -2549,17 +2549,17 @@
   Updated: 2026-11-22T18:58:48Z
   Total Products: 10
 - [All Products](https://jewelryluxeus.shop/collections/all-products-chatgpt-ai-product-description): Bulk Description Generator This hidden collection is created exclusively to help you generate product descriptions for all your products at once—it remains hidden from your storefront. Steps to Generate All Product Descriptions: Start on the Home Screen: Open the app's home screen and follow the easy flow for content generation. Select "Entire Collection" to be redirected to the collection order page and click Start. Select Your Collection: Choose this collection All Products (ChatGPT-AI Product Description) for which you want to generate descriptions. Generate Descriptions: Click the Generate button to automatically create new product descriptions for all the products in the selected collection. This streamlined process lets you update your product details quickly and efficiently, boosting your store's SEO and customer engagement without affecting your live storefront. - JewelryLuxeUS.Shop
-  Updated: 2026-12-06T09:44:06Z
-  Total Products: 1105
+  Updated: 2026-12-14T13:00:57Z
+  Total Products: 1117
 - [Candles](https://jewelryluxeus.shop/collections/candles): Shop hand-poured soy candles in calming and uplifting scents. Meaningful memorial gifts and luxury home accessories — perfect for gifting or personal comfort.
-  Updated: 2026-12-06T09:34:26Z
-  Total Products: 29
+  Updated: 2026-12-12T09:44:44Z
+  Total Products: 31
 - [A Piece of Them, Always With You](https://jewelryluxeus.shop/collections/memorial-jewelry): Shop memorial jewelry and personalized remembrance keepsakes — engraved necklaces, rings, and gifts to honor a loved one. Meaningful pieces crafted with care.
-  Updated: 2026-11-22T18:57:11Z
-  Total Products: 166
+  Updated: 2026-12-14T13:00:57Z
+  Total Products: 174
 - [Christmas](https://jewelryluxeus.shop/collections/seasonal-and-holiday): Shop personalized Christmas gifts — custom jewelry, memorial keepsakes, and engraved pieces. Meaningful holiday gifts for the people you love most.
-  Updated: 2026-12-05T13:11:40Z
-  Total Products: 393
+  Updated: 2026-12-12T09:44:44Z
+  Total Products: 397
 - [Bracelets](https://jewelryluxeus.shop/collections/bracelets): Shop personalized bracelets in sterling silver, gold, and rose gold. Memorial charm bracelets, engraved bangles, and custom designs for every occasion.
   Updated: 2026-11-22T18:57:14Z
   Total Products: 9
@@ -2576,26 +2576,26 @@
   Updated: 2026-11-22T18:57:04Z
   Total Products: 42
 - [Memorial Gifts](https://jewelryluxeus.shop/collections/memorial-gifts): Shop personalized memorial gifts — engraved jewelry, remembrance keepsakes, and sympathy gifts to honor a loved one. Meaningful pieces crafted with care.
-  Updated: 2026-11-21T12:24:02Z
-  Total Products: 120
+  Updated: 2026-12-14T13:00:57Z
+  Total Products: 127
 - [Home Decor](https://jewelryluxeus.shop/collections/home-decor)
   Updated: 2026-11-24T11:20:01Z
   Total Products: 226
 - [Kitchen](https://jewelryluxeus.shop/collections/kitchen)
-  Updated: 2026-12-06T09:44:06Z
-  Total Products: 435
+  Updated: 2026-12-12T09:22:33Z
+  Total Products: 437
 - [Wall Art](https://jewelryluxeus.shop/collections/wall-art)
   Updated: 2026-11-10T06:49:53Z
   Total Products: 107
 - [Jewelry](https://jewelryluxeus.shop/collections/jewelry)
-  Updated: 2026-12-06T09:34:28Z
-  Total Products: 291
+  Updated: 2026-12-14T13:00:57Z
+  Total Products: 299
 - [Napkins, Towels, Table Runners](https://jewelryluxeus.shop/collections/napkins)
   Updated: 2026-11-10T06:51:11Z
   Total Products: 90
 - [Seasonal & Holidays](https://jewelryluxeus.shop/collections/seasonal-holidays)
-  Updated: 2026-12-05T13:11:40Z
-  Total Products: 466
+  Updated: 2026-12-12T09:44:45Z
+  Total Products: 470
 - [Ornaments](https://jewelryluxeus.shop/collections/ornaments)
   Updated: 2026-11-13T09:45:22Z
   Total Products: 47
@@ -2606,8 +2606,8 @@
   Updated: 2026-11-10T06:52:23Z
   Total Products: 5
 - [Digital Prints](https://jewelryluxeus.shop/collections/editable-digital-prints): Explore editable digital prints to customize for your creative projects. Find designs to make your own, with editing and printing details on each product.
-  Updated: 2026-12-05T13:11:40Z
-  Total Products: 5
+  Updated: 2026-12-12T09:22:33Z
+  Total Products: 7
 
 ## Blogs
 
@@ -2652,7 +2652,7 @@
 ## Policies
 
 - [Privacy Policy](https://jewelryluxeus.shop/policies/privacy-policy)
-  Updated: 2026-12-03T09:01:15Z
+  Updated: 2026-12-15T19:56:01Z
 - [Shipping Policy](https://jewelryluxeus.shop/policies/shipping-policy)
   Updated: 2026-08-21T15:10:05Z
 - [Refund Policy](https://jewelryluxeus.shop/policies/refund-policy)
