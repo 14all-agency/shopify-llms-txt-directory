@@ -6,313 +6,313 @@
 - Timezone: America/New_York
 - Created At: 2023-06-08T01:11:35Z
 - Contact Email: orders@lignans.com
-- Updated At: 2026-12-09T00:39:54.924Z
+- Updated At: 2026-12-16T00:42:46.615Z
 
 ## Products
 
 - [K9 Select Probiotic for Dogs with Inulin - Peanut Butter Chewable](https://lignans.com/products/k9-select-probiotic): Peanut butter chewable probiotic for dogs with lactobacillus, bifidobacterium and inulin. Supports healthy digestion, gut balance and immune health.
-  Updated: 2026-12-01T02:22:17Z
+  Updated: 2026-12-14T22:18:43Z
   Vendor: Lignans
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0771/0362/8570/files/Probiotic-GalleryImage1.jpg?v=1729436591
   Price: $17.99 USD
 - [20mg Peanut Butter SDG Lignans for Dogs | No Fiber | K9 Select](https://lignans.com/products/k9-select-sdg-lignan-for-dogs): Peanut butter flavored chewable flaxseed SDG lignans for dogs, 20mg per tablet with no fiber. Great for picky eaters. Supports healthy hormone balance.
-  Updated: 2026-12-08T23:15:26Z
+  Updated: 2026-12-16T00:39:27Z
   Vendor: Lignans
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0771/0362/8570/files/Flaxseed20mg-GalleryImage1.jpg?v=1733488408
   Price: $21.99 USD
 - [20mg Peanut Butter HMR Lignans for Dogs | K9 Select](https://lignans.com/products/k9-select-hmr-lignans): Peanut butter flavored chewable HMR lignans for dogs, 20mg per tablet from Norway spruce. Supports healthy hormone balance and antioxidant defense.
-  Updated: 2026-12-08T10:37:58Z
+  Updated: 2026-12-15T16:37:45Z
   Vendor: Lignans
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0771/0362/8570/files/20mg_PB_HMR_Lignans_out_of_stock.jpg?v=1789054751
   Price: $22.99 USD
 - [Sesamin (Sesame Seed Lignans) | 81mg Sesamin | Lignans for Life](https://lignans.com/products/sesamin-sesame-seed-lignans): Stimulant-free sesame seed lignans: 81mg sesamin plus 27mg sesamolin per serving to support healthy metabolism and weight management. 90 capsules.
-  Updated: 2026-12-04T18:48:07Z
+  Updated: 2026-12-15T17:38:37Z
   Vendor: Lignans
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0771/0362/8570/files/1.1.png?v=1792482012
   Price: $23.99 USD
 - [Multi-Vite 9-in-1 Dog Multivitamin Soft Chews | K9 Select](https://lignans.com/products/k9-select-multivitamin): Complete 9-in-1 daily multivitamin for dogs — probiotics, taurine, colostrum, vitamins & minerals in a duck & tuna soft chew. Immune, skin, coat & gut support.
-  Updated: 2026-11-23T10:31:14Z
+  Updated: 2026-12-09T19:46:56Z
   Vendor: Lignans
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0771/0362/8570/files/Main_Image_7bf5fe2f-def5-4847-b145-b5178d260591.jpg?v=1791384877
   Price: $22.99 USD
 - [CoQ10 30mg for Dogs | Heart & Energy Support | K9 Select](https://lignans.com/products/k9-select-coq10): CoQ10 for dogs, 30 mg per liquid capsule, to support heart health, cellular energy and antioxidant defense, especially in senior dogs. 60 capsules.
-  Updated: 2026-11-30T23:36:06Z
+  Updated: 2026-12-15T18:46:17Z
   Vendor: Lignans
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0771/0362/8570/files/COQ10-GalleryImage1.jpg?v=1729435403
   Price: $17.99 USD
 - [K9 Select SAMe 200mg for Dogs | Liver Support | 60 Tablets](https://lignans.com/products/k9-select-same-200mg): Pharmaceutical-grade SAMe 200mg for medium and large dogs. Enteric-coated, nitrogen-packed tablets for liver health and healthy aging. 60 tablets.
-  Updated: 2026-11-23T10:31:14Z
+  Updated: 2026-12-14T13:10:23Z
   Vendor: Lignans
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0771/0362/8570/files/SAMe200mg-GalleryImage1.jpg?v=1729436456
   Price: $27.99 USD
 - [SAMe 200mg | Liver, Mood & Joint Support | Lignans for Life](https://lignans.com/products/lignans-for-life-same): Pharmaceutical-grade SAMe, 200 mg per enteric-coated tablet, to support liver health, positive mood and joint comfort. Nitrogen packed. 60 tablets.
-  Updated: 2026-11-23T10:31:14Z
+  Updated: 2026-12-15T11:19:51Z
   Vendor: Lignans
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0771/0362/8570/files/LFLSAMe-GalleryImage1.jpg?v=1729436544
   Price: $25.99 USD
 - [K9 Select Milk Thistle for Dogs | 100 mg Liver Support](https://lignans.com/products/k9-choice-milk-thistle): Milk thistle liver support for dogs: 100 mg per vegetarian capsule, standardized to 80% silymarin. No preservatives, gluten free, non-GMO. 60 servings.
-  Updated: 2026-12-09T00:19:26Z
+  Updated: 2026-12-15T18:46:16Z
   Vendor: Lignans
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0771/0362/8570/files/K9MilkThistle-GalleryImage1.jpg?v=1733488388
   Price: $16.99 USD
 - [K9 Select Beef Flavored Milk Thistle Chewables for Dogs](https://lignans.com/products/k9-select-beef-flavored-milk-thistle-for-dogs): Beef-flavored chewable milk thistle for dogs: 100 mg per tablet, 60 servings. Liver support your dog can take as a treat or mixed into food.
-  Updated: 2026-12-08T22:02:06Z
+  Updated: 2026-12-14T21:31:53Z
   Vendor: Lignans
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0771/0362/8570/files/K9MilkThistleBeef-GalleryImage1.jpg?v=1733404431
   Price: $16.99 USD
 - [Milk Thistle 100mg (80% Silymarin) | Lignans for Life](https://lignans.com/products/lignans-for-life-milk-thistle): Lignans for Life Milk Thistle: 100 mg per capsule, standardized to 80% silymarin, to support healthy liver function. 60 vegetarian capsules.
-  Updated: 2026-12-04T00:25:56Z
+  Updated: 2026-12-15T11:55:57Z
   Vendor: Lignans
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0771/0362/8570/files/LFLMilkThistle-GalleryImage1.jpg?v=1732626439
   Price: $16.99 USD
 - [Eggshell Membrane Joint Support for Dogs | K9 Select](https://lignans.com/products/k9-select-egg-shell-membrane-joint-support): Bacon-flavored eggshell membrane tablets for dogs. A natural glucosamine alternative with collagen and elastin to support mobility and a healthy coat.
-  Updated: 2026-12-08T03:44:15Z
+  Updated: 2026-12-14T02:46:57Z
   Vendor: Lignans
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0771/0362/8570/files/1.png?v=1792481607
   Price: $25.99 USD
 - [HMR Lignans 10mg for Dogs | Norway Spruce | Lignans for Life](https://lignans.com/products/hmr-lignans-10-mg): 10mg HMR lignans from Norway spruce knots for dogs and small pets. Supports healthy hormone balance and antioxidant defense. 90 capsules.
-  Updated: 2026-12-08T22:34:11Z
+  Updated: 2026-12-14T14:01:29Z
   Vendor: Lignans
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0771/0362/8570/files/HMRLignans10mg-GalleryImage1-OutofStock.jpg?v=1796726036
   Price: $18.99 USD
 - [HMR Lignans 20mg for Dogs | Norway Spruce | Lignans for Life](https://lignans.com/products/hmr-lignans-20-mg): 20mg HMR lignans from Norway spruce knots for dogs. Supports healthy hormone balance and antioxidant defense. 90 capsules.
-  Updated: 2026-12-03T10:45:31Z
+  Updated: 2026-12-13T02:52:26Z
   Vendor: Lignans
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0771/0362/8570/files/hmr_20mg_out_of_stock.png?v=1781283413
   Price: $22.99 USD
 - [HMR Lignans 40mg | Norway Spruce | Lignans for Life](https://lignans.com/products/hmr-lignans-90-capsules-40-mg): 40mg HMR lignans from Norway spruce knots for people or dogs. Supports healthy hormone balance and antioxidant defense. 90 human-grade capsules.
-  Updated: 2026-12-07T06:53:57Z
+  Updated: 2026-12-13T18:42:17Z
   Vendor: Lignans
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0771/0362/8570/files/hmr_40mg_out_of_stock.png?v=1781283378
   Price: $26.99 USD
 - [HMR Lignans 40mg 2-Pack | Norway Spruce | Lignans for Life](https://lignans.com/products/hmr-lignans-2-pack-40-mg-hmr-lignans): Two bottles of 40mg HMR lignans from Norway spruce knots for people or dogs. Supports healthy hormone balance and antioxidant defense. 180 capsules.
-  Updated: 2026-12-05T09:15:22Z
+  Updated: 2026-12-15T11:55:57Z
   Vendor: Lignans
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0771/0362/8570/files/hmr_40mg_2pack_out_of_stock.png?v=1781283505
   Price: $42.99 USD
 - [Organic Flaxseed Lignans 15mg | 90 Capsules | Lignans for Life](https://lignans.com/products/organic-flaxseed-lignans-15mg): Organic flaxseed SDG lignans, 15mg per vegetarian capsule, for people or dogs. Made only from organic flax hulls. Gluten free, 90 count.
-  Updated: 2026-12-04T15:23:36Z
+  Updated: 2026-12-09T19:46:58Z
   Vendor: Lignans
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0771/0362/8570/files/Flaxseed15mg-GalleryImage1.jpg?v=1729435560
   Price: $18.99 USD
 - [Organic Flaxseed Lignans 15mg 2-Pack | Lignans for Life](https://lignans.com/products/organic-flaxseed-lignans-15mg-2-pack): Two bottles of organic flaxseed SDG lignans, 15mg per vegetarian capsule, for people or dogs. Made only from organic flax hulls. Gluten free.
-  Updated: 2026-11-25T11:25:12Z
+  Updated: 2026-12-13T00:45:36Z
   Vendor: Lignans
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0771/0362/8570/products/Flaxseed-Lignans-15mg-2-pack-600x600-1.png?v=1688703489
   Price: $30.99 USD
 - [Organic Flaxseed Lignans 30mg | 180 Capsules | Lignans for Life](https://lignans.com/products/organic-flaxseed-lignans-30mg): Organic flaxseed SDG lignans, 30mg per 2-capsule serving, for people or dogs. Made only from organic flax hulls. Gluten free, 180 vegetarian capsules.
-  Updated: 2026-12-09T00:19:26Z
+  Updated: 2026-12-14T20:49:57Z
   Vendor: Lignans
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0771/0362/8570/files/Flaxseed30mg-GalleryImage1.jpg?v=1729435635
   Price: $27.99 USD
 - [Organic Flaxseed Lignans 30mg 2-Pack | Lignans for Life](https://lignans.com/products/organic-flaxseed-lignan-30mg-2-pack): Two bottles of organic flaxseed SDG lignans, 30mg per 2-capsule serving, for people or dogs. Made only from organic flax hulls. Gluten free.
-  Updated: 2026-11-25T07:53:19Z
+  Updated: 2026-12-14T21:31:49Z
   Vendor: Lignans
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0771/0362/8570/products/Flaxseed-Lignans-30mg-2-pack-600x600-1.png?v=1688703516
   Price: $49.99 USD
 - [25mg Flaxseed SDG Lignans | 90 Capsules | Lignans for Life](https://lignans.com/products/sdg-lignans-from-flaxseed-25mg): Concentrated flaxseed SDG lignans, 25mg per vegetarian capsule, for people or dogs. Standardized extract with organic flax hulls. Gluten free, 90 count.
-  Updated: 2026-12-08T13:23:26Z
+  Updated: 2026-12-11T04:10:25Z
   Vendor: Lignans
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0771/0362/8570/files/Flaxseed25mg-GalleryImage1.jpg?v=1729434803
   Price: $23.99 USD
 - [25mg Flaxseed SDG Lignans 2-Pack | Lignans for Life](https://lignans.com/products/sdg-lignans-from-flaxseed-25-mg-2-pack): Two bottles of concentrated flaxseed SDG lignans, 25mg per vegetarian capsule, for people or dogs. Standardized extract with organic flax hulls.
-  Updated: 2026-11-30T16:52:27Z
+  Updated: 2026-12-13T13:34:16Z
   Vendor: Lignans
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0771/0362/8570/products/25mg-SDG-Lignans-from-Flaxseed-2-pack-600x600-1.png?v=1688703543
   Price: $35.99 USD
 - [35mg Flaxseed SDG Lignans 2-Pack | Lignans for Life](https://lignans.com/products/sdg-lignans-from-flaxseed-35-mg): Two bottles of concentrated flaxseed SDG lignans, 35mg per vegetarian capsule, for people or dogs. Standardized extract with organic flax hulls.
-  Updated: 2026-12-07T18:48:46Z
+  Updated: 2026-12-15T19:57:54Z
   Vendor: Lignans
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0771/0362/8570/products/35mg-SDG-Lignans-from-Flaxseed-2-pack-600x600-1.png?v=1688703556
   Price: $35.99 USD
 - [35mg Flaxseed SDG Lignans | 90 Capsules | Lignans for Life](https://lignans.com/products/sdg-lignans-from-flaxseed-35-mg-2): Concentrated flaxseed SDG lignans, 35mg per vegetarian capsule, for people or dogs. Standardized extract with organic flax hulls. Gluten free, 90 count.
-  Updated: 2026-12-08T18:00:48Z
+  Updated: 2026-12-12T19:16:27Z
   Vendor: Lignans
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0771/0362/8570/files/Flaxseed35mg-GalleryImage1.jpg?v=1729434887
   Price: $23.49 USD
 - [Organic Flaxseed Hulls Powder | 80mg Lignans | Lignans for Life](https://lignans.com/products/flaxseed-hulls-powder-organic-80-mg-7-6-oz-jar): Organic flaxseed hulls powder with 80mg SDG lignans per scoop for people or dogs. Cold milled, gluten free, nothing added. 7.6 oz  jar, 60 servings.
-  Updated: 2026-12-08T15:56:57Z
+  Updated: 2026-12-14T09:01:21Z
   Vendor: Lignans
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0771/0362/8570/files/FlaxseedBulk-GalleryImage1.jpg?v=1733487569
   Price: $27.99 USD
 - [Organic Flaxseed Hulls Powder 2-Pack | Lignans for Life](https://lignans.com/products/flaxseed-hulls-bulk-powder-organic-2-pack): Two jars of organic flaxseed hulls powder, 80mg SDG lignans per scoop, for people or dogs. Cold milled, gluten free, nothing added.
-  Updated: 2026-11-30T17:53:07Z
+  Updated: 2026-12-13T04:40:47Z
   Vendor: Lignans
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0771/0362/8570/products/Flaxseed-Hulls-Powder-2-pack.png?v=1688703596
   Price: $43.99 USD
 - [1mg Melatonin Capsules for Small Dogs | 180 Count | K9 Select](https://lignans.com/products/melatonin-1mg-180-capsules): Unflavored 1mg melatonin capsules for small dogs and precise dosing. Supports restful sleep, calm and normal hormone balance. 180 capsules.
-  Updated: 2026-11-24T22:15:57Z
+  Updated: 2026-12-15T23:24:22Z
   Vendor: Lignans
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0771/0362/8570/files/1mg-GalleryImage1.jpg?v=1729436236
   Price: $14.49 USD
 - [1mg Beef Melatonin for Small Dogs | 180 Chewables | K9 Select](https://lignans.com/products/k9-select-chewable-1-mg-melatonin-for-dogs-beef-flavor-180-tabs): Beef liver flavored 1mg melatonin chewables for small dogs and precise dosing. Supports restful sleep, calm and normal hormone balance. 180 tablets.
-  Updated: 2026-12-07T06:51:56Z
+  Updated: 2026-12-13T20:58:37Z
   Vendor: Lignans
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0771/0362/8570/files/1mgBeef-GalleryImage1_c3e45523-87a1-4e83-900e-4a698e673df7.jpg?v=1733488463
   Price: $14.99 USD
 - [3mg Unflavored Melatonin for Dogs | 100 Tablets | K9 Select](https://lignans.com/products/melatonin-3-mg-100-tablets-k9-select-brand-for-dogs): Unflavored 3mg melatonin tablets for dogs, ideal for food sensitivities. Supports restful sleep, calm and normal hormone balance. 100 tablets.
-  Updated: 2026-12-08T15:17:15Z
+  Updated: 2026-12-12T02:19:46Z
   Vendor: Lignans
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0771/0362/8570/files/3mg-GalleryImage1.jpg?v=1729436276
   Price: $13.99 USD
 - [3mg Beef Melatonin for Dogs | 120 Chewables | K9 Select](https://lignans.com/products/k9-select-chewable-3-mg-melatonin-for-dogs-beef-flavor-120-tabs): Beef liver flavored 3mg melatonin chewables for small and medium dogs. Supports restful sleep, calm and normal hormone balance. 120 tablets.
-  Updated: 2026-12-08T16:15:00Z
+  Updated: 2026-12-15T05:01:26Z
   Vendor: Lignans
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0771/0362/8570/files/3mgBeef-GalleryImage1.jpg?v=1733488488
   Price: $15.49 USD
 - [3mg Peanut Butter Melatonin for Dogs | 120 Chewables | K9 Select](https://lignans.com/products/k9-choice-chewable-3-mg-melatonin-for-dogs-peanut-butter-flavor-120-tabs): Peanut butter flavored 3mg melatonin chewables for small and medium dogs. Supports restful sleep, calm and normal hormone balance. 120 tablets.
-  Updated: 2026-12-08T14:27:56Z
+  Updated: 2026-12-15T01:01:26Z
   Vendor: Lignans
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0771/0362/8570/files/3mgPeanut-GalleryImage1.jpg?v=1733488435
   Price: $16.49 USD
 - [5mg Melatonin for Dogs | 180 Tablets | K9 Select](https://lignans.com/products/k9-select-melatonin-5-mg-180-tablets): Human-grade 5mg melatonin tablets for dogs. Supports restful sleep, calm and normal hormone balance. 180 tablets, dosed per the UT vet school protocol.
-  Updated: 2026-12-03T08:11:37Z
+  Updated: 2026-12-13T18:42:16Z
   Vendor: Lignans
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0771/0362/8570/files/5mg-GalleryImage1.jpg?v=1729435138
   Price: $18.99 USD
 - [6mg Melatonin Capsules for People & Dogs | Lignans for Life](https://lignans.com/products/lignans-for-life-melatonin-6mg-120-capsules): Human-grade 6mg melatonin capsules for people or dogs. Supports restful sleep, calm and normal hormone balance. Regular release, 120 capsules.
-  Updated: 2026-12-08T21:23:53Z
+  Updated: 2026-12-14T18:26:57Z
   Vendor: Lignans
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0771/0362/8570/files/6mg-GalleryImage1.jpg?v=1729435343
   Price: $15.99 USD
 - [6mg Beef Melatonin for Dogs | 90 Chewables | K9 Select](https://lignans.com/products/6-mg-melatonin-for-dogs-beef-flavor): Beef flavored 6mg melatonin chewables for dogs. Supports restful sleep, calm and normal hormone balance. Dosed per the UT vet school protocol.
-  Updated: 2026-12-08T18:04:26Z
+  Updated: 2026-12-16T00:39:26Z
   Vendor: Lignans
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0771/0362/8570/files/Screenshot2024-10-20at16.11.11.png?v=1729437101
   Price: $19.99 USD
 - [HMR Multi-Formula 10mg for Dogs | Peanut Butter | K9 Select](https://lignans.com/products/hmr-multi-formula-10mg-peanut-butter): HMR lignans, melatonin and milk thistle in one peanut butter tablet for dogs. Supports hormone balance, calm and liver health. 90 tablets.
-  Updated: 2026-12-08T20:19:05Z
+  Updated: 2026-12-15T10:40:16Z
   Vendor: Lignans
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0771/0362/8570/files/10PeanutButter-GalleryImage1.jpg?v=1729435882
   Price: $21.49 USD
 - [K9 Select SAMe 225mg for Dogs | Liver Support | 60 Tablets](https://lignans.com/products/k9select-same-225mg): High-strength SAMe 225mg for medium and large dogs. Enteric-coated, nitrogen-packed tablets for liver health and healthy aging. 60 tablets from K9 Select.
-  Updated: 2026-12-07T19:31:58Z
+  Updated: 2026-12-14T14:15:31Z
   Vendor: Lignans
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0771/0362/8570/files/SAMe225mg-GalleryImage1.jpg?v=1729436493
   Price: $26.99 USD
 - [K9 Select SAMe 90mg for Dogs | Liver Support | 60 Tablets](https://lignans.com/products/k9select-same-90mg): SAMe 90mg for small and medium dogs. Enteric-coated, nitrogen-packed tablets for liver health and healthy aging. 60 tablets from K9 Select.
-  Updated: 2026-12-07T19:31:56Z
+  Updated: 2026-12-14T00:58:55Z
   Vendor: Lignans
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0771/0362/8570/files/SAMe90mg-GalleryImage1.jpg?v=1729436392
   Price: $19.99 USD
 - [6mg Peanut Butter Melatonin for Dogs | 120 Chewables | K9 Select](https://lignans.com/products/6mg-peanut-butter-melatonin-for-dogs): Peanut butter flavored 6mg melatonin chewables for dogs. Supports restful sleep, calm and normal hormone balance. Dosed per the UT vet school protocol.
-  Updated: 2026-12-07T22:11:16Z
+  Updated: 2026-12-15T22:22:37Z
   Vendor: Lignans
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0771/0362/8570/files/6mgPeanut-GalleryImage1.jpg?v=1733488560
   Price: $20.99 USD
 - [K9 Select SAMeThistle - Liver Supplement | Lignans For Life](https://lignans.com/products/k9-select-samethistle-pro): SAMe and milk thistle liver supplement for dogs. K9 Select SAMeThistle Pro delivers 225mg SAMe and 82mg silybin per tablet to support healthy liver function.
-  Updated: 2026-12-08T16:14:57Z
+  Updated: 2026-12-15T21:01:21Z
   Vendor: Lignans
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0771/0362/8570/files/SAMe_Thistle_Pro_3D.png?v=1752659664
   Price: $29.99 USD
 - [All-Natural Cat Melatonin | Lignans for Life](https://lignans.com/products/kitty-cat-select-1mg-beef): Help your cat settle into a calmer nighttime routine with cat melatonin from Lignans for Life. Explore easy-to-administer beef-flavored chewables for felines.
-  Updated: 2026-12-05T17:50:30Z
+  Updated: 2026-12-09T19:47:03Z
   Vendor: Lignans for Life
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0771/0362/8570/files/B0FS26PFVTlisting-01.png?v=1762079454
   Price: $14.99 USD
 - [HMR Lignans for Cats | Lignans for Life](https://lignans.com/products/kitty-cat-select-10mg-hmr-lignans): HMR lignans for cats, made simple. Explore Lignans for Life’s 10mg capsules, a convenient option for adding lignans to your cat’s everyday wellness routine.
-  Updated: 2026-12-01T16:40:08Z
+  Updated: 2026-12-14T18:34:55Z
   Vendor: Lignans for Life
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0771/0362/8570/files/B0FS26D8T8listing-01.png?v=1762080075
   Price: $19.99 USD
 - [Flaxseed (SDG) Lignans 40mg for Dogs | Fiber-Free | K9 Select](https://lignans.com/products/flaxseed-sdg-lignans-40mg): Concentrated, fiber-free flaxseed SDG lignans for dogs in 40mg vegetarian capsules. Supports healthy hormone metabolism. An alternative to HMR lignans.
-  Updated: 2026-12-08T21:23:56Z
+  Updated: 2026-12-15T16:08:06Z
   Vendor: Lignans for Life
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0771/0362/8570/files/FlaxseedSDGLignans_40mg_listing-01.png?v=1779889690
   Price: $21.99 USD
 - [Flaxseed (SDG) Lignans 20mg for Dogs | Fiber-Free | K9 Select](https://lignans.com/products/flaxseed-sdg-lignans-20mg): Fiber-Free flaxseed SDG lignans for dogs in 20mg vegetarian capsules. Supports healthy hormone metabolism and adrenal function. Ideal for smaller dogs.
-  Updated: 2026-12-08T20:11:08Z
+  Updated: 2026-12-15T07:05:19Z
   Vendor: Lignans for Life
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0771/0362/8570/files/FlaxseedSDGLignans_20mglisting_-01.png?v=1779889652
   Price: $18.99 USD
 - [Calming Soft Chews for Dogs - Melatonin Peanut Butter | K9 Select](https://lignans.com/products/k9-select-calming-soft-chews): Peanut butter calming soft chews for dogs with melatonin, L-theanine, chamomile & valerian. Eases stress, hyperactivity & promotes relaxation - 120 treats.
-  Updated: 2026-11-29T14:53:42Z
+  Updated: 2026-12-09T19:47:03Z
   Vendor: Lignans for Life
   Product Type: 
   Availability: Available
@@ -322,92 +322,95 @@
 ## Collections
 
 - [Dog & Human Lignan Supplements | Lignans for Life](https://lignans.com/collections/all): Shop every Lignans for Life and K9 Select supplement: lignans, melatonin, SAMe, milk thistle and more for dogs, cats and people.
-  Updated: 2026-12-08T12:14:04Z
+  Updated: 2026-12-15T12:14:32Z
   Total Products: 49
 - [People Products](https://lignans.com/collections/people-products): Balance your hormonal health, reduce cholesterol, and more with Lignans For Life's Flaxseed Products for People. Call (480) 899-0713 or visit our website to learn more.
-  Updated: 2026-12-08T12:14:04Z
+  Updated: 2026-12-15T12:14:32Z
   Total Products: 19
 - [HMR Lignans](https://lignans.com/collections/hmrlignans): HMR lignans from Norway spruce for dogs, cats and people: capsules and peanut butter or beef chewables in 10 to 40 mg strengths.
-  Updated: 2026-12-08T12:14:04Z
+  Updated: 2026-12-15T12:14:32Z
   Total Products: 11
 - [Dog Products](https://lignans.com/collections/dogs): Improve your dog's overall health and combat Canine Cushing's Disease with our natural remedies here at Lignans For Life. Call (480) 899-0713 or visit our website to learn more.
-  Updated: 2026-12-08T12:14:04Z
+  Updated: 2026-12-15T12:14:32Z
   Total Products: 42
 - [Featured Products](https://lignans.com/collections/featured): Featured K9 Select supplements for dogs: peanut butter lignans, melatonin, SAMe, probiotics, calming chews and a daily multivitamin.
-  Updated: 2026-12-08T12:14:04Z
+  Updated: 2026-12-15T12:14:32Z
   Total Products: 8
 - [Flaxseed](https://lignans.com/collections/flaxseed): Flaxseed (SDG) lignans for people and dogs: capsules, peanut butter chewables and flaxseed hull powder in 15 to 40 mg strengths.
-  Updated: 2026-12-08T12:14:04Z
+  Updated: 2026-12-15T12:14:32Z
   Total Products: 13
 - [SDG/Flaxseed Lignans](https://lignans.com/collections/sdgflaxseedlignans): Browse Lignans For Life's SDG/Flaxseed products and find out how they can improve you and your dog's overall health today. Call (480) 899-0713 or visit our website to learn more.
-  Updated: 2026-12-08T12:14:04Z
+  Updated: 2026-12-15T12:14:32Z
   Total Products: 13
 - [Lignans Health Supplements | Lignans for Life](https://lignans.com/collections/lignans): Lignan supplements for people: flaxseed (SDG) lignans, HMR lignans from Norway spruce, sesamin from sesame seeds and flaxseed hull powder.
-  Updated: 2026-12-08T12:14:04Z
+  Updated: 2026-12-15T12:14:32Z
   Total Products: 15
 - [Sesamin](https://lignans.com/collections/sesamin): Sesamin is the main lignan in sesame seeds. Shop the Lignans for Life sesamin supplement, made from sesame seed lignans.
-  Updated: 2026-12-05T12:14:09Z
+  Updated: 2026-12-09T19:46:55Z
   Total Products: 1
 - [Melatonin For People](https://lignans.com/collections/melatonin-people-products): Lignans for Life 6 mg melatonin for adults, to support a natural sleep-wake cycle and restful sleep.
-  Updated: 2026-12-08T12:14:04Z
+  Updated: 2026-12-15T12:14:32Z
   Total Products: 1
 - [Liver Support For People](https://lignans.com/collections/liver-support): Milk thistle and SAMe supplements for people from Lignans for Life: two of the most widely used ingredients for liver support.
-  Updated: 2026-12-05T12:14:09Z
+  Updated: 2026-12-09T19:46:55Z
   Total Products: 2
 - [All People Products](https://lignans.com/collections/all-products): Give your wellness routine a natural boost with Lignans for Life. Explore flaxseed lignans and health supplements formulated for all people. Shop now!
-  Updated: 2026-12-08T12:14:04Z
+  Updated: 2026-12-15T12:14:32Z
   Total Products: 17
 - [Lignan Supplements for Dogs at Every Stage of Life, Including Those with Cushing’s](https://lignans.com/collections/lignans-dogs): Lignans for dogs in SDG flaxseed and HMR forms: capsules, chewables and powder in 10 to 40 mg strengths, with dosing by weight.
-  Updated: 2026-12-08T12:14:04Z
+  Updated: 2026-12-15T12:14:32Z
   Total Products: 21
 - [Dog Melatonin for Calmer Days and Restful Nights](https://lignans.com/collections/melatonin-dogs): Melatonin for dogs in 1, 3, 5 and 6 mg strengths: beef and peanut butter chewables, tablets and calming soft chews. All xylitol-free.
-  Updated: 2026-12-08T12:14:04Z
+  Updated: 2026-12-15T12:14:32Z
   Total Products: 13
 - [Liver Support For Dogs](https://lignans.com/collections/liver-support-dogs): Liver supplements for dogs: SAMe, milk thistle and SAMeThistle Pro in easy tablets and chewables. Liver support with simple dosing by weight.
-  Updated: 2026-12-08T12:14:04Z
+  Updated: 2026-12-15T12:14:32Z
   Total Products: 11
 - [Joint Support For Dogs | K9 Select](https://lignans.com/collections/joint-support-dogs): Joint supplements for dogs from K9 Select: easy daily joint support for active adults and senior dogs, made for dogs.
-  Updated: 2026-12-08T12:14:04Z
+  Updated: 2026-12-14T12:13:16Z
   Total Products: 1
 - [Dog Health Supplements | Lignans for life & K9 Select](https://lignans.com/collections/all-products-dogs): Dog supplements from Lignans for Life and K9 Select: lignans, melatonin, SAMe, milk thistle, joint and gut support. Made for dogs.
-  Updated: 2026-12-08T12:14:04Z
+  Updated: 2026-12-15T12:14:32Z
   Total Products: 41
 - [Human Health Supplements | Lignans for Life](https://lignans.com/collections/lignans-people-products): Make natural wellness part of your daily routine with Lignans. Shop supplements formulated for the unique needs of people from Lignans for Life.
-  Updated: 2026-12-08T12:14:04Z
+  Updated: 2026-12-15T12:14:32Z
   Total Products: 14
 - [Milk Thistle for Dogs](https://lignans.com/collections/milk-thistle-for-dogs): Milk thistle supplements for dogs in easy chewables, plus SAMe and milk thistle together in one tablet. Liver support with dosing by weight.
-  Updated: 2026-12-08T12:14:04Z
+  Updated: 2026-12-15T12:14:32Z
   Total Products: 3
 - [AVADA - Best Sellers](https://lignans.com/collections/avada-best-sellers)
-  Updated: 2026-12-08T12:14:04Z
+  Updated: 2026-12-15T12:14:32Z
   Total Products: 43
 - [Daily Liver and Wellness Support Starts with SAMe for Dogs](https://lignans.com/collections/same): SAMe for dogs in 90, 200 and 225 mg enteric-coated tablets, plus SAMeThistle Pro with milk thistle. Liver support sized for every dog.
-  Updated: 2026-12-08T12:14:04Z
+  Updated: 2026-12-15T12:14:32Z
   Total Products: 4
 - [Cat Products](https://lignans.com/collections/cat-products): Cat supplements from Lignans for Life: 1 mg beef-flavored melatonin chewables and 10 mg HMR lignans, both sized for cats.
-  Updated: 2026-12-02T12:15:36Z
+  Updated: 2026-12-15T12:14:32Z
   Total Products: 2
 - [Melatonin for Cats](https://lignans.com/collections/melatonin-for-cats): Melatonin for cats in a 1 mg beef-flavored chewable sized for cats. Xylitol-free, with simple dosing. Read our guide to melatonin for cats.
-  Updated: 2026-12-02T12:15:36Z
+  Updated: 2026-12-09T19:46:56Z
   Total Products: 1
 - [Lignans for Cats](https://lignans.com/collections/lignans-for-cats): Kitty Cat Select HMR lignans in a 10 mg strength sized for cats. Check with your vet before starting any supplement.
-  Updated: 2026-12-02T12:15:36Z
+  Updated: 2026-12-15T12:14:32Z
   Total Products: 1
 - [New Products](https://lignans.com/collections/new-products): New from K9 Select: calming soft chews, a 9-in-1 daily multivitamin, SAMeThistle Pro for dogs and 1 mg melatonin for cats.
-  Updated: 2026-12-08T12:14:04Z
+  Updated: 2026-12-15T12:14:32Z
   Total Products: 4
 - [New Products (Copy)](https://lignans.com/collections/new-products-copy): Two new K9 Select soft chews for dogs - 1mg melatonin calming chews and a 9-in1 daily multivitamin. For dogs who won't take a pill. Third-party tested.
-  Updated: 2026-12-08T12:14:04Z
+  Updated: 2026-12-15T12:14:32Z
   Total Products: 6
 - [Dog Melatonin for Calmer Days and Restful Nights v2](https://lignans.com/collections/melatonin-dogs-v2): Every dog has their own rhythm. Some just need a little help finding it. Our melatonin supplements for dogs support healthy hormone balance, encourage a sense of calm, and help promote more consistent sleep. Lab-tested for purity and easy to fold into your pup’s daily wellness routine, even for dogs living with Cushing's.
-  Updated: 2026-12-08T12:14:04Z
+  Updated: 2026-12-15T12:14:32Z
   Total Products: 13
 - [Daily Liver and Wellness Support Starts with SAMe for Dogs](https://lignans.com/collections/same-v2): Shop lab-tested SAMe supplements for dogs, formulated to support liver health, hormone balance, and daily wellness. Order today from Lignans for Life.
-  Updated: 2026-12-08T12:14:04Z
+  Updated: 2026-12-15T12:14:32Z
   Total Products: 4
 - [Cushing's Support for Dogs](https://lignans.com/collections/cushings-support-dogs): Supplements to support dogs with Cushing's: SDG lignans, melatonin and liver support, with dosing charts by weight. All melatonin is xylitol-free.
-  Updated: 2026-12-08T12:14:04Z
+  Updated: 2026-12-15T12:14:32Z
   Total Products: 24
+- [New! Shopify performance sharing is now turned on](https://lignans.com/collections/for-shopify-performance-tracking): This collection was automatically created by Faire as part of the "Performance sharing" feature which shares product performance data from Shopify to optimize your Faire catalog. Please do not modify or delete this collection, as it is used for analytics and sales insights. You can manage the "Performance sharing" feature from the Preferences page within the Faire sales channel.
+  Updated: 2026-12-15T12:14:32Z
+  Total Products: 49
 
 ## Blogs
 
@@ -417,7 +420,7 @@
     Author: admin
     Tags: Blog, Cushings disease, dog health
   - [Diet for Your Pet with Cushing’s Syndrome: Nutrition Guide](https://lignans.com/blogs/articles/diet-for-dogs-with-cushings-disease): Diet for Your Pet with Cushing’s Syndrome: Nutrition Guide
-    Updated: 2026-09-22T08:32:24Z
+    Updated: 2026-12-14T22:26:53Z
     Author: admin
     Tags: Blog, Cushings disease, dog health
   - [Antioxidants Explained: Benefits, Sources & Health Impact](https://lignans.com/blogs/articles/antioxidants): Antioxidants Explained: Benefits, Sources & Health Impact
@@ -513,7 +516,7 @@
     Author: Kenneth Froyalde
     Tags: dog health, men's health, women's health
   - [Your Dog’s Thyroid and the Impact of Cushing’s Syndrome](https://lignans.com/blogs/articles/thyroid-and-cushings)
-    Updated: 2026-06-25T06:43:39Z
+    Updated: 2026-12-14T22:22:36Z
     Author: Tim Osborne
     Tags: Articles, Blog, cushing in dogs, Cushings disease, dog health, dogs with cushings disease, Lignans, lignans for life, Uncategorized
   - [What Is Flaxseed Good For? - Lignans for Life](https://lignans.com/blogs/articles/what-is-flaxseed-good-for): What Is Flaxseed Good For? - Lignans for Life
@@ -521,7 +524,7 @@
     Author: Kenneth Froyalde
     Tags: dog health, men's health, women's health
   - [How is Cushing's Disease Diagnosed in Dogs? Tests & Costs](https://lignans.com/blogs/articles/cushings-test-guide): <meta charset="utf-8"><span data-mce-fragment="1">Read this guide to learn about different dog Cushing’s syndrome tests, understand costs and results, and how to select the right test for accurate .</span>
-    Updated: 2026-11-27T16:26:54Z
+    Updated: 2026-12-14T22:20:41Z
     Author: Tim Osborne
     Tags: Articles, Blog, cushing in dogs, Cushings disease, dog health, dogs with cushings disease, Lignans, Uncategorized
   - [Natural Ways on How to Boost Immune System in Dogs](https://lignans.com/blogs/articles/boost-imune-system): <span style="font-weight: 400;" data-mce-fragment="1" data-mce-style="font-weight: 400;">Learn how to boost immune system in dogs naturally! Explore how nutrition, exercise, and lifestyle changes can contribute to your furry friend's overall health.</span>
@@ -531,7 +534,7 @@
     Updated: 2026-09-22T08:55:44Z
     Author: Kenneth Froyalde
   - [Cushing’s vs. Addison’s Disease: Key Differences in Dogs](https://lignans.com/blogs/articles/cushing-s-vs-addison-s-disease-key-differences-in-dogs): <p class="p1" data-mce-fragment="1">Read this vet guide to explore signs, risks, and  options of Cushing's and Addison's disease in dogs.</p>
-    Updated: 2026-11-27T15:08:39Z
+    Updated: 2026-12-14T22:53:31Z
     Author: Tim Osborne
     Tags: Articles, Blog, cushing in dogs, Cushings disease, dog health, dogs with cushings disease, Lignans, Uncategorized
   - [Cushing's in Dogs Life Expectancy: How Long Can a Dog Live?](https://lignans.com/blogs/articles/how-long-can-a-dog-live-with-cushings-disease): Cushing's in Dogs Life Expectancy: How Long Can a Dog Live?
@@ -557,7 +560,7 @@
     Updated: 2026-11-27T15:07:10Z
     Author: Fi Varotsi
   - [SAMe vs. Milk Thistle: Differences and Which to Choose](https://lignans.com/blogs/articles/milk-thistle-vs-same): SAMe vs. Milk Thistle: Differences and Which to Choose
-    Updated: 2026-10-07T17:53:46Z
+    Updated: 2026-12-09T15:20:40Z
     Author: Tim Osborne
     Tags: Articles, Blog, cushing in dogs, Cushings disease
   - [How CoQ10 Supports Your Dog’s Health: Benefits, Uses, and What to Know](https://lignans.com/blogs/articles/coq10): <p><meta charset="utf-8"><meta charset="utf-8"><span>Is your dog slowing down with age? Discover how CoQ10 can support heart health, boost energy, and promote overall wellness for senior dogs. Learn the science behind this powerful antioxidant and find out if it’s the right supplement for your furry friend.</span><br></p>
@@ -656,20 +659,23 @@
     Updated: 2026-12-01T06:35:43Z
     Author: Tim Goff
     Tags: Articles, Blog, cushing in dogs
-  - [Melatonin for Cats: Safety, Uses, and Dosage](https://lignans.com/blogs/articles/melatonin-for-cats): Melatonin for Cats: Safety, Uses, and Dosage
-    Updated: 2026-11-18T12:00:02Z
+  - [Melatonin for Cats: Safety, Uses & Dosage Guide](https://lignans.com/blogs/articles/melatonin-for-cats): Melatonin for Cats: Safety, Uses & Dosage Guide
+    Updated: 2026-12-11T00:34:11Z
     Author: Ray Ball
     Tags: Blog
-  - [High Liver Enzymes in Dogs: Causes and Next Steps](https://lignans.com/blogs/articles/high-liver-enzymes-in-dogs): High Liver Enzymes in Dogs: Causes and Next Steps
-    Updated: 2026-11-25T12:59:20Z
+  - [High Liver Enzymes in Dogs: Causes, Signs & Next Steps](https://lignans.com/blogs/articles/high-liver-enzymes-in-dogs): High Liver Enzymes in Dogs: Causes, Signs & Next Steps
+    Updated: 2026-12-11T00:33:40Z
     Author: Ray Ball
     Tags: Blog
-  - [Calming Supplements for Dogs: What Actually Works](https://lignans.com/blogs/articles/calming-supplements-for-dogs): Calming Supplements for Dogs: What Actually Works
-    Updated: 2026-11-29T12:56:17Z
+  - [Calming Supplements for Dogs: Ingredients & What Works](https://lignans.com/blogs/articles/calming-supplements-for-dogs): Calming Supplements for Dogs: Ingredients & What Works
+    Updated: 2026-12-11T00:33:14Z
     Author: Tim Goff
     Tags: Articles, Blog
   - [Cat Anxiety: Signs, Causes and How to Help](https://lignans.com/blogs/articles/cat-anxiety): Cat Anxiety: Signs, Causes and How to Help
     Updated: 2026-12-05T14:00:04Z
+    Author: Tim Goff
+  - [Milk Thistle for Dogs: Benefits, Safety and Dosing](https://lignans.com/blogs/articles/milk-thistle-for-dogs): Milk Thistle for Dogs: Benefits, Safety and Dosing
+    Updated: 2026-12-09T14:00:02Z
     Author: Tim Goff
 
 ## Store Pages
