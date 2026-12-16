@@ -6,7 +6,7 @@
 - Timezone: America/New_York
 - Created At: 2026-02-18T08:51:38Z
 - Contact Email: sharjeelsdcsdc@gmail.com
-- Updated At: 2026-12-08T00:42:36.412Z
+- Updated At: 2026-12-16T00:42:47.851Z
 
 ## Products
 
@@ -74,7 +74,7 @@
 ## Policies
 
 - [Privacy Policy](https://aura-studio-8705.myshopify.com/policies/privacy-policy)
-  Updated: 2026-10-30T23:02:23Z
+  Updated: 2026-12-15T18:55:44Z
 
 ## Optional
 
