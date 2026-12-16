@@ -6,7 +6,7 @@
 - Timezone: Europe/Copenhagen
 - Created At: 2026-05-31T11:13:18Z
 - Contact Email: svalcph@hotmail.com
-- Updated At: 2026-12-08T00:40:21.409Z
+- Updated At: 2026-12-16T00:40:25.839Z
 
 ## Products
 
@@ -570,7 +570,7 @@
 ## Policies
 
 - [Privacy Policy](https://svalcph.com/policies/privacy-policy)
-  Updated: 2026-11-05T16:39:34Z
+  Updated: 2026-12-15T23:55:57Z
 - [Shipping Policy](https://svalcph.com/policies/shipping-policy)
   Updated: 2026-06-01T18:50:24Z
 - [Refund Policy](https://svalcph.com/policies/refund-policy)
