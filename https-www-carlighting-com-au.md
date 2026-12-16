@@ -6,7 +6,7 @@
 - Timezone: Australia/Brisbane
 - Created At: 2025-12-12T13:29:26Z
 - Contact Email: info@carlighting.com.au
-- Updated At: 2026-12-08T00:38:37.081Z
+- Updated At: 2026-12-16T00:37:49.834Z
 
 CarLighting.com.au is an Australian supplier of genuine OEM reconditioned headlights, tail lights, modules and automotive lighting components.
 We specialise in Mercedes-Benz, BMW, Audi, Volkswagen, Porsche, Land Rover and other European vehicles.
@@ -177,7 +177,7 @@ Australia-wide shipping is available, with in-store fitment and coding services 
     Image: https://cdn.shopify.com/s/files/1/0713/7352/1046/files/ACHHEADLIGHT_73.png?v=1791392955
     Price: $1,080.00 AUD
 - [Audi A3 S3 RS3 8V LED Headlight 2017-2020 | Reconditioned](https://www.carlighting.com.au/products/audi-a3-s3-rs3-led-headlight): Genuine Audi A3 S3 RS3 8V 2017-2020 LED headlight, reconditioned & tested. OEM 8V0941033C / 8V0941773K. Australian stock, 180-day warranty.
-  Updated: 2026-12-02T18:10:50Z
+  Updated: 2026-12-10T22:55:26Z
   Vendor: Car Headlight Australia
   Product Type: 
   Availability: Available
@@ -275,7 +275,7 @@ Australia-wide shipping is available, with in-store fitment and coding services 
     Image: https://cdn.shopify.com/s/files/1/0713/7352/1046/files/audi-q7-2020-2023-reconditioned-xenon-hid-headlight-rhd-lhd-compatible-2059793.webp?v=1785562459
     Price: $1,180.00 AUD
 - [BMW 3 Series F30 LCI LED Headlight 2015-2018 | Reconditioned](https://www.carlighting.com.au/products/bmw-f30-lci-led-headlight): Genuine BMW 3 Series F30 LCI 2015-2018 LED headlight, reconditioned & tested. OEM 63117338701 / 63117338702. Australian stock, 180-day warranty.
-  Updated: 2026-12-02T18:10:50Z
+  Updated: 2026-12-14T00:05:46Z
   Vendor: Car Headlight Australia
   Product Type: 
   Availability: Available
@@ -527,7 +527,7 @@ Australia-wide shipping is available, with in-store fitment and coding services 
     Image: https://cdn.shopify.com/s/files/1/0713/7352/1046/files/ACHHEADLIGHT_79.png?v=1791393013
     Price: $990.00 AUD
 - [Mercedes GLE W167 Matrix LED Headlight 2019-2023](https://www.carlighting.com.au/products/mercedes-w167-gle-matrix-headlight): Genuine Mercedes-Benz GLE W167 2019-2023 Matrix LED headlight, reconditioned & tested. OEM A1679066504 / A1679061600. Australian stock, 180-day warranty.
-  Updated: 2026-12-02T18:10:06Z
+  Updated: 2026-12-15T01:41:21Z
   Vendor: Car Headlight Australia
   Product Type: 
   Availability: Available
@@ -796,25 +796,25 @@ Australia-wide shipping is available, with in-store fitment and coding services 
 ## Collections
 
 - [All Genuine Reconditioned Headlights](https://www.carlighting.com.au/collections/shop-all-car-headlights-australia): Genuine OEM reconditioned headlights for BMW, Mercedes-Benz, Audi, Porsche & Mazda. Australian stock, tested, fast shipping, 180-day warranty.
-  Updated: 2026-12-07T12:19:44Z
+  Updated: 2026-12-14T12:19:58Z
   Total Products: 53
 - [Genuine Mercedes-Benz Reconditioned Headlights](https://www.carlighting.com.au/collections/mercedes-benz-oem-led-headlights): Genuine reconditioned Mercedes-Benz LED & Matrix headlights for A, C, CLA, E, GLA, GLC, GLE & GLS. Australian stock, 180-day warranty.
   Updated: 2026-12-02T16:13:05Z
   Total Products: 22
 - [Genuine BMW Reconditioned Headlights](https://www.carlighting.com.au/collections/bmw-oem-led-headlights): Genuine reconditioned BMW LED, adaptive LED & laser headlights for 1-5 Series, M3/M4, X1, X3, X5, X7. Australian stock, 180-day warranty.
-  Updated: 2026-12-02T16:13:05Z
+  Updated: 2026-12-14T12:19:58Z
   Total Products: 20
 - [Genuine Audi Reconditioned Headlights](https://www.carlighting.com.au/collections/audi-oem-led-headlights): Genuine reconditioned Audi LED, Matrix & xenon headlights for A3/S3/RS3, A4, A5, Q3, Q5 & Q7. Australian stock, fast shipping, 180-day warranty.
-  Updated: 2026-12-07T12:19:44Z
+  Updated: 2026-12-11T12:21:19Z
   Total Products: 10
 - [Genuine Porsche Reconditioned Headlights](https://www.carlighting.com.au/collections/porsche-oem-led-headlights): Genuine reconditioned Porsche Cayenne and Macan LED headlights, 2019-2023. Australian stock, tested, fast shipping, 180-day warranty.
   Updated: 2026-12-02T16:13:05Z
   Total Products: 2
 - [AVADA - Best Sellers](https://www.carlighting.com.au/collections/avada-best-sellers)
-  Updated: 2026-12-07T12:19:44Z
+  Updated: 2026-12-14T12:19:58Z
   Total Products: 67
 - [All Products (ChatGPT-AI Product Description)](https://www.carlighting.com.au/collections/all-products-chatgpt-ai-product-description): Bulk Description Generator This hidden collection is created exclusively to help you generate product descriptions for all your products at once—it remains hidden from your storefront. Steps to Generate All Product Descriptions: Start on the Home Screen: Open the app's home screen and follow the easy flow for content generation. Select "Entire Collection" to be redirected to the collection order page and click Start. Select Your Collection: Choose this collection All Products (ChatGPT-AI Product Description) for which you want to generate descriptions. Generate Descriptions: Click the Generate button to automatically create new product descriptions for all the products in the selected collection. This streamlined process lets you update your product details quickly and efficiently, boosting your store's SEO and customer engagement without affecting your live storefront.
-  Updated: 2026-12-07T12:19:44Z
+  Updated: 2026-12-14T12:19:58Z
   Total Products: 67
 - [Mandatory Fees](https://www.carlighting.com.au/collections/mandatory-fees)
   Updated: 2026-12-02T16:12:25Z
@@ -975,7 +975,7 @@ Australia-wide shipping is available, with in-store fitment and coding services 
 ## Policies
 
 - [Privacy Policy](https://www.carlighting.com.au/policies/privacy-policy)
-  Updated: 2026-10-30T15:14:10Z
+  Updated: 2026-12-15T18:43:38Z
 - [Shipping Policy](https://www.carlighting.com.au/policies/shipping-policy)
   Updated: 2026-07-29T15:24:40Z
 - [Refund Policy](https://www.carlighting.com.au/policies/refund-policy)
