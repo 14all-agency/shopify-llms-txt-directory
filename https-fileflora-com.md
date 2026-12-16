@@ -6,7 +6,7 @@
 - Timezone: Asia/Kolkata
 - Created At: 2026-10-15T18:04:26Z
 - Contact Email: nitin.sharma1171998@gmail.com
-- Updated At: 2026-12-08T01:16:25.493Z
+- Updated At: 2026-12-16T01:02:02.133Z
 
 ## Products
 
@@ -102,14 +102,14 @@
   Image: https://cdn.shopify.com/s/files/1/0811/1000/8030/files/fileflora-creating-with-claude-original-ebook-cover_6aeb6ca1-d16d-40a2-8d7f-54f82c89341b.png?v=1792326756
   Price: ₹249.00 INR
 - [870+ Flutter Mobile App Source Code Bundle | Fileflora](https://fileflora.com/products/870-flutter-mobile-app-source-code-bundle): Explore 870+ Flutter mobile app source projects, UI concepts and a PDF catalogue across 44 categories. Built for developers, students and app creators.
-  Updated: 2026-12-02T11:13:27Z
+  Updated: 2026-12-14T14:25:09Z
   Vendor: Fileflora
   Product Type: Digital Source Code Bundle
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0811/1000/8030/files/01_flutter_870_bundle.jpg?v=1793012794
   Price: ₹299.00 INR
 - [STL 3D Models Mega Bundle – ₹199 | FileFlora](https://fileflora.com/products/80m-stl-3d-models-mega-bundle-digital-3d-printing-files): Explore STL design collections for 3D printing: planters, flexi dragons, lamps, masks, vases and organizers. Digital access guide from FileFlora. ₹199.
-  Updated: 2026-11-24T19:29:55Z
+  Updated: 2026-12-15T15:23:47Z
   Vendor: File Flora
   Product Type: Digital STL Files
   Availability: Available
@@ -128,7 +128,7 @@
     Availability: Available
     Price: ₹149.00 INR
 - [100,000+ Digital Product Ideas 2026–2027 | FileFlora](https://fileflora.com/products/100000-digital-product-ideas-2026-2027): Discover 100,000+ Digital Product Ideas 2026–2027. Explore PDF idea guides, niche examples and creative bonuses, including Lightroom presets and sample stock photos.
-  Updated: 2026-12-07T15:43:51Z
+  Updated: 2026-12-12T15:14:26Z
   Vendor: FileFlora
   Product Type: Digital Product Ideas & Guides
   Availability: Available
@@ -145,7 +145,7 @@
 ## Collections
 
 - [Home page](https://fileflora.com/collections/frontpage)
-  Updated: 2026-11-25T12:26:45Z
+  Updated: 2026-12-15T12:28:29Z
   Total Products: 10
 - [Automation Templates](https://fileflora.com/collections/automation-templates): Discover n8n automation workflow resources for email, webhooks, APIs and business tools. Explore digital templates and integration ideas.
   Updated: 2026-10-20T18:05:24Z
@@ -166,7 +166,7 @@
   Updated: 2026-10-20T18:05:24Z
   Total Products: 1
 - [All Products](https://fileflora.com/collections/all-products): Shop all Fileflora digital products: Canva designs, AI prompts, MP4 video clips, n8n workflow templates, printable worksheets and eBooks.
-  Updated: 2026-12-03T12:29:32Z
+  Updated: 2026-12-15T12:28:29Z
   Total Products: 21
 - [Education](https://fileflora.com/collections/education)
   Updated: 2026-11-14T10:14:19Z
@@ -245,6 +245,18 @@
   - [AI Image Prompts: Boost Your Creativity Today](https://fileflora.com/blogs/guides/ai-image-prompts-boost-your-creativity-today): AI Image Prompts: Boost Your Creativity Today
     Updated: 2026-12-07T00:40:40Z
     Author: Fileflora Editorial Team
+  - [Short-Form Video Editing: Essential Tips for Beginners](https://fileflora.com/blogs/guides/short-form-video-editing-essential-tips-for-beginners): Short-Form Video Editing: Essential Tips for Beginners
+    Updated: 2026-12-09T00:26:10Z
+    Author: Fileflora Editorial Team
+  - [Leveraging Canva Templates for Stunning Business Visuals](https://fileflora.com/blogs/guides/leveraging-canva-templates-for-stunning-business-visuals): Leveraging Canva Templates for Stunning Business Visuals
+    Updated: 2026-12-11T00:24:09Z
+    Author: Fileflora Editorial Team
+  - [Craft Perfect Social Media Posts with Custom Templates](https://fileflora.com/blogs/guides/craft-perfect-social-media-posts-with-custom-templates): Craft Perfect Social Media Posts with Custom Templates
+    Updated: 2026-12-14T00:30:00Z
+    Author: Fileflora Editorial Team
+  - [Create Compelling Videos with Effective AI Video Prompts](https://fileflora.com/blogs/guides/create-compelling-videos-with-effective-ai-video-prompts): Create Compelling Videos with Effective AI Video Prompts
+    Updated: 2026-12-16T00:24:44Z
+    Author: Fileflora Editorial Team
 
 ## Store Pages
 
@@ -266,7 +278,7 @@
 ## Policies
 
 - [Privacy Policy](https://fileflora.com/policies/privacy-policy)
-  Updated: 2026-10-31T17:23:39Z
+  Updated: 2026-12-15T21:01:00Z
 - [Shipping Policy](https://fileflora.com/policies/shipping-policy)
   Updated: 2026-10-18T19:12:39Z
 - [Refund Policy](https://fileflora.com/policies/refund-policy)
