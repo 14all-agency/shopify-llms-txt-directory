@@ -6,7 +6,7 @@
 - Timezone: America/Halifax
 - Created At: 2023-03-08T15:01:41Z
 - Contact Email: info@cheetals.com
-- Updated At: 2026-12-08T01:15:45.479Z
+- Updated At: 2026-12-16T01:02:16.314Z
 
 ## Products
 
@@ -177,6 +177,18 @@
     Updated: 2026-12-03T12:01:03Z
     Author: CHEETALS
     Tags: build wealth through real estate, first time home buyers, home buyer due-diligence, income,  properties, money, passive income, real estate, real estate opportunities, rental income
+  - [From Inspection to Closing: A Step-by-Step Due Diligence Checklist for New Buyers](https://cheetals.com/blogs/news/from-inspection-to-closing-a-step-by-step-due-diligence-checklist-for-new-buyers): From Inspection to Closing: A Step-by-Step Due Diligence Checklist for New Buyers
+    Updated: 2026-12-08T12:01:04Z
+    Author: CHEETALS
+    Tags: due diligence checklist, financial guidelines for buyers, first time home buyers, home buyer due-diligence, income, money, new buyers, passive income, passive income strategies, property inspection checklist, real estate
+  - [Understanding Finances: How First-Time Buyers Can Explore Real Estate for Passive Income](https://cheetals.com/blogs/news/understanding-finances-how-first-time-buyers-can-explore-real-estate-for-passive-income): Understanding Finances: How First-Time Buyers Can Explore Real Estate for Passive Income
+    Updated: 2026-12-10T12:00:56Z
+    Author: CHEETALS
+    Tags: finance, first time home buyers, first-time buyer, generating passive income, home buyer due-diligence, income, passive income, passive , property management, real estate, real estate strategies for beginners
+  - [10 Proven Strategies for First-Time Buyers to Maximize Property  Returns](https://cheetals.com/blogs/news/10-proven-strategies-for-first-time-buyers-to-maximize-property--returns): 10 Proven Strategies for First-Time Buyers to Maximize Property  Returns
+    Updated: 2026-12-15T12:00:47Z
+    Author: CHEETALS
+    Tags: buyer strategies, first-time home buyers, home buyer due-diligence, income, ,  returns, maximize property investments, passive income, property trends, real estate
 
 ## Store Pages
 
