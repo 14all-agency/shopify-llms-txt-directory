@@ -6,7 +6,7 @@
 - Timezone: America/New_York
 - Created At: 2026-03-10T05:19:51Z
 - Contact Email: prathambrosteam@gmail.com
-- Updated At: 2026-12-08T00:37:57.197Z
+- Updated At: 2026-12-16T00:35:21.153Z
 
 ## Products
 
@@ -321,7 +321,7 @@
 ## Policies
 
 - [Privacy Policy](https://checkouttest-2126.myshopify.com/policies/privacy-policy)
-  Updated: 2026-10-31T04:47:40Z
+  Updated: 2026-12-15T20:24:58Z
 - [Shipping Policy](https://checkouttest-2126.myshopify.com/policies/shipping-policy)
   Updated: 2026-06-10T09:33:39Z
 - [Refund Policy](https://checkouttest-2126.myshopify.com/policies/refund-policy)
