@@ -6,7 +6,7 @@
 - Timezone: America/New_York
 - Created At: 2026-06-09T00:13:32Z
 - Contact Email: pdfdepository.shopify@gmail.com
-- Updated At: 2026-12-08T00:33:34.969Z
+- Updated At: 2026-12-16T00:25:21.779Z
 
 ## Products
 
@@ -555,6 +555,18 @@
     Updated: 2026-12-07T01:01:27Z
     Author: PDF Depository
     Tags: budgeting, budgeting & finance, financial planning, growth, money, parenting & family, personal finance tips, relationship advice, relationships, self-help strategies, wellness, what are career growth strategies, what is the difference between health an, work-life balance techniques
+  - [Parenting and Finance: Exploring Techniques for Family Harmony](https://www.pdfdepository.com/blogs/news/parenting-and-finance-exploring-techniques-for-family-harmony): Parenting and Finance: Exploring Techniques for Family Harmony
+    Updated: 2026-12-09T00:51:49Z
+    Author: PDF Depository
+    Tags: budgeting, budgeting & finance, effective budgeting tips, family finance, financial harmony, money, parenting, parenting & family, parenting and financial well-being, relationships, self-help techniques, wellness, what are career growth strategies, what is the difference between health an
+  - [The Art of Budgeting for Relationship and Career Success](https://www.pdfdepository.com/blogs/news/the-art-of-budgeting-for-relationship-and-career-success): The Art of Budgeting for Relationship and Career Success
+    Updated: 2026-12-11T00:51:12Z
+    Author: PDF Depository
+    Tags: budgeting, budgeting & finance, budgeting for personal growth, career planning, effective budgeting strategies, money, parenting & family, personal finance, relationship goals, relationships, success, well-being, what are career growth strategies, what is the difference between health an
+  - [Wellness vs. Health: Understanding Their Economic Differences](https://www.pdfdepository.com/blogs/news/wellness-vs-health-understanding-their-economic-differences): Wellness vs. Health: Understanding Their Economic Differences
+    Updated: 2026-12-14T00:50:19Z
+    Author: PDF Depository
+    Tags: budgeting, budgeting & finance, economic differences, financial well-being strategies, health, money, parenting & family, personal finance, relationships, self-help tips, understanding wellness economics, wellness, what are career growth strategies, what is the difference between health an
 
 ## Store Pages
 
