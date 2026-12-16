@@ -5,7 +5,7 @@
 - Currency: USD
 - Timezone: America/New_York
 - Created At: 2023-01-10T17:18:42Z
-- Updated At: 2026-12-09T00:22:54.653Z
+- Updated At: 2026-12-16T00:33:07.147Z
 
 ## Products
 
@@ -3112,6 +3112,15 @@
   - [Master Non-Toxic Living with Detoxifying Superfoods for Gut and Sleep Health](https://dumbhealthy.com/blogs/news/master-non-toxic-living-with-detoxifying-superfoods-for-gut-and-sleep-health): Master Non-Toxic Living with Detoxifying Superfoods for Gut and Sleep Health
     Updated: 2026-12-05T07:01:16Z
     Author: A.
+  - [Indoor Air Quality and Superfoods: Their Surprising Connection to Wellness](https://dumbhealthy.com/blogs/news/indoor-air-quality-and-superfoods-their-surprising-connection-to-wellness): Indoor Air Quality and Superfoods: Their Surprising Connection to Wellness
+    Updated: 2026-12-10T07:00:25Z
+    Author: A.
+  - [Understanding Adaptogens: Your Allies for Energy Support in Clean Living](https://dumbhealthy.com/blogs/news/understanding-adaptogens-your-allies-for-energy-support-in-clean-living): Understanding Adaptogens: Your Allies for Energy Support in Clean Living
+    Updated: 2026-12-11T07:02:50Z
+    Author: A.
+  - [How Elderberry and Beetroot Aid in Home and Environmental Wellness](https://dumbhealthy.com/blogs/news/how-elderberry-and-beetroot-aid-in-home-and-environmental-wellness): How Elderberry and Beetroot Aid in Home and Environmental Wellness
+    Updated: 2026-12-12T07:01:16Z
+    Author: A.
 
 ## Store Pages
 
@@ -3141,7 +3150,7 @@
 ## Policies
 
 - [Privacy Policy](https://dumbhealthy.com/policies/privacy-policy)
-  Updated: 2026-10-31T00:51:44Z
+  Updated: 2026-12-15T18:23:00Z
 - [Shipping Policy](https://dumbhealthy.com/policies/shipping-policy)
   Updated: 2025-11-28T21:51:38Z
 - [Refund Policy](https://dumbhealthy.com/policies/refund-policy)
