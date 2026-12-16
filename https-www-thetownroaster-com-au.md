@@ -8,12 +8,12 @@
 - Timezone: Australia/Melbourne
 - Created At: 2021-03-17T00:53:52Z
 - Contact Email: contact@thetownroaster.com.au
-- Updated At: 2026-12-08T00:41:50.661Z
+- Updated At: 2026-12-16T00:41:49.733Z
 
 ## Products
 
 - [Big Easy Espresso Blend coffee beans at The Town Roaster](https://www.thetownroaster.com.au/products/big-easy-espresso-blend): Buy our most popular coffee, Big Easy Espresso Blend coffee beans from The Town Roaster. A rich coffee with a sweet chocolate finish. Free Delivery for orders over $30.
-  Updated: 2026-12-07T21:15:44Z
+  Updated: 2026-12-15T09:21:48Z
   Vendor: The Town Roaster
   Product Type: Coffee
   Availability: Available
@@ -73,7 +73,7 @@
     Availability: Available
     Price: $68.00 AUD
 - [Coffee Espresso Blend Subscription at The Town Roaster](https://www.thetownroaster.com.au/products/espresso-blend-subscription): Never run out of coffee again with Espresso Blend Subscription coffee beans from The Town Roaster. With Free Delivery for all subscriptions.
-  Updated: 2026-12-07T22:26:35Z
+  Updated: 2026-12-15T23:28:07Z
   Vendor: The Town Roaster
   Product Type: Coffee
   Availability: Available
@@ -133,7 +133,7 @@
     Availability: Available
     Price: $62.00 AUD
 - [Coffee Single Origin Espresso Subscription at The Town Roaster](https://www.thetownroaster.com.au/products/single-origin-espresso-subscription): Never run out of coffee again with Single Origin Espresso Roast Subscription coffee beans from The Town Roaster. With Free Delivery for all subscriptions.
-  Updated: 2026-12-04T20:49:16Z
+  Updated: 2026-12-11T23:23:08Z
   Vendor: The Town Roaster
   Product Type: Coffee
   Availability: Available
@@ -214,7 +214,7 @@
   Image: https://cdn.shopify.com/s/files/1/0554/8756/1911/files/Aeropress_Filters.png?v=1774053346
   Price: $16.50 AUD
 - [Colombia Popayan Decaf coffee beans at The Town Roaster](https://www.thetownroaster.com.au/products/colombia-decaf): Buy Colombia Popayan Decaf coffee beans from The Town Roaster. This coffee is nicely balanced with a chocolate sweetness. With Free Delivery for orders over $30.
-  Updated: 2026-12-06T04:55:45Z
+  Updated: 2026-12-10T09:41:03Z
   Vendor: The Town Roaster
   Product Type: Coffee
   Availability: Available
@@ -324,7 +324,7 @@
     Availability: Available
     Price: $22.00 AUD
 - [Gift Cards The Town Roaster Online Gift Card at The Town Roaster](https://www.thetownroaster.com.au/products/the-town-roaster-gift-card): Buy The Town Roaster Online Gift Card from The Town Roaster. Ideal gift idea. With Free Delivery for orders over $30.
-  Updated: 2026-10-30T03:58:44Z
+  Updated: 2026-12-11T04:04:42Z
   Vendor: The Town Roaster
   Product Type: Gift Cards
   Availability: Available
@@ -342,7 +342,7 @@
     Availability: Available
     Price: $60.00 AUD
 - [Espresso Sample Gift Box](https://www.thetownroaster.com.au/products/espresso-sample-gift-box): The Town Roaster Espresso Coffee Sampler Gift Box. Great Christmas gift idea. Free Shipping for orders over $30.
-  Updated: 2026-12-05T04:24:22Z
+  Updated: 2026-12-15T12:10:06Z
   Vendor: The Town Roaster
   Product Type: Coffee
   Availability: Available
@@ -495,7 +495,7 @@
     Availability: Available
     Price: $42.00 AUD
 - [Coffee Coffee Gift Box at The Town Roaster](https://www.thetownroaster.com.au/products/coffee-gift-box-with-mug-and-big-easy): Buy Coffee Gift Box with Mug and Big Easy Espresso Blend coffee beans from The Town Roaster. With Free Delivery for orders over $30.
-  Updated: 2026-10-13T10:35:57Z
+  Updated: 2026-12-14T00:21:17Z
   Vendor: The Town Roaster
   Product Type: Coffee
   Availability: Available
@@ -526,7 +526,7 @@
   Image: https://cdn.shopify.com/s/files/1/0554/8756/1911/files/CamperMugLifeonEasyStreet.png?v=1732062922
   Price: $16.50 AUD
 - [Coffee Single Origin Filter Subscription at The Town Roaster](https://www.thetownroaster.com.au/products/single-origin-filter-subscription): Never run out of coffee again with Single Origin Filter Roast Subscription coffee beans from The Town Roaster. Free Delivery for all subscriptions.
-  Updated: 2026-11-27T22:19:58Z
+  Updated: 2026-12-11T22:20:28Z
   Vendor: The Town Roaster
   Product Type: Coffee
   Availability: Available
@@ -586,7 +586,7 @@
     Availability: Available
     Price: $73.00 AUD
 - [Organic Espresso Blend coffee beans at The Town Roaster](https://www.thetownroaster.com.au/products/organic-blend): Buy Organic Espresso Blend coffee beans from The Town Roaster. Sourced from Fair-Trade & Organic coffee producers. With Free Delivery for orders over $30.
-  Updated: 2026-12-07T07:01:15Z
+  Updated: 2026-12-14T02:11:54Z
   Vendor: The Town Roaster
   Product Type: Coffee
   Availability: Available
@@ -683,8 +683,50 @@
   - [Ground Stovetop](https://www.thetownroaster.com.au/products/am-pm-coffee-kit?variant=44731048427703)
     Availability: Available
     Price: $41.00 AUD
+- [Coffee Colombia Finca Patio Bonito Gesha Filter Roast at The Town Roaster](https://www.thetownroaster.com.au/products/colombia-patio-bonito-gesha): Buy Colombia Finca Patio Bonito Gesha Filter Roast from The Town Roaster. With Free Delivery for orders over $30.
+  Updated: 2026-12-11T05:51:34Z
+  Vendor: The Town Roaster
+  Product Type: Coffee
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0554/8756/1911/files/Patio_Bonito_Gesha.jpg?v=1796881512
+  - [Whole / 250g](https://www.thetownroaster.com.au/products/colombia-patio-bonito-gesha?variant=44960860995767)
+    Availability: Available
+    Price: $30.00 AUD
+  - [Ground Espresso / 250g](https://www.thetownroaster.com.au/products/colombia-patio-bonito-gesha?variant=44960861028535)
+    Availability: Available
+    Price: $30.00 AUD
+  - [Ground Aeropress / 250g](https://www.thetownroaster.com.au/products/colombia-patio-bonito-gesha?variant=44960861061303)
+    Availability: Available
+    Price: $30.00 AUD
+  - [Ground Pour-over / 250g](https://www.thetownroaster.com.au/products/colombia-patio-bonito-gesha?variant=44960861094071)
+    Availability: Available
+    Price: $30.00 AUD
+  - [Ground Plunger / 250g](https://www.thetownroaster.com.au/products/colombia-patio-bonito-gesha?variant=44960861126839)
+    Availability: Available
+    Price: $30.00 AUD
+  - [Ground Stovetop / 250g](https://www.thetownroaster.com.au/products/colombia-patio-bonito-gesha?variant=44960861159607)
+    Availability: Available
+    Price: $30.00 AUD
+  - [Whole / 500g](https://www.thetownroaster.com.au/products/colombia-patio-bonito-gesha?variant=44960861192375)
+    Availability: Available
+    Price: $58.00 AUD
+  - [Ground Espresso / 500g](https://www.thetownroaster.com.au/products/colombia-patio-bonito-gesha?variant=44960861225143)
+    Availability: Available
+    Price: $58.00 AUD
+  - [Ground Aeropress / 500g](https://www.thetownroaster.com.au/products/colombia-patio-bonito-gesha?variant=44960861257911)
+    Availability: Available
+    Price: $58.00 AUD
+  - [Ground Pour-over / 500g](https://www.thetownroaster.com.au/products/colombia-patio-bonito-gesha?variant=44960861290679)
+    Availability: Available
+    Price: $58.00 AUD
+  - [Ground Plunger / 500g](https://www.thetownroaster.com.au/products/colombia-patio-bonito-gesha?variant=44960861323447)
+    Availability: Available
+    Price: $58.00 AUD
+  - [Ground Stovetop / 500g](https://www.thetownroaster.com.au/products/colombia-patio-bonito-gesha?variant=44960861356215)
+    Availability: Available
+    Price: $58.00 AUD
 - [Single Origin Ethiopia Alaka coffee beans at The Town Roaster](https://www.thetownroaster.com.au/products/ethiopia-alaka): Buy Ethiopia Alaka Single Origin coffee beans from The Town Roaster. With Free Delivery for orders over $30.
-  Updated: 2026-12-01T00:13:56Z
+  Updated: 2026-12-13T18:38:48Z
   Vendor: The Town Roaster
   Product Type: Coffee
   Availability: Available
@@ -803,48 +845,6 @@
   - [Ground Stovetop / 1kg](https://www.thetownroaster.com.au/products/colombia-finca-el-mirador?variant=45746382897335)
     Availability: Available
     Price: $91.00 AUD
-- [Coffee beans Costa Rica Finca Principe Azul coffee at The Town Roaster](https://www.thetownroaster.com.au/products/costa-rica-finca-principe-azul): Buy Costa Rica Finca Principe Azul Light Espresso roast Single Origin coffee beans from The Town Roaster. With Free Delivery for orders over $30.
-  Updated: 2026-12-06T11:17:27Z
-  Vendor: The Town Roaster
-  Product Type: Coffee
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0554/8756/1911/files/Costa_Azul_110e4487-563d-4c28-a09d-8b3d92667bad.jpg?v=1782276710
-  - [Whole / 250g](https://www.thetownroaster.com.au/products/costa-rica-finca-principe-azul?variant=47193725141175)
-    Availability: Available
-    Price: $30.00 AUD
-  - [Ground Espresso / 250g](https://www.thetownroaster.com.au/products/costa-rica-finca-principe-azul?variant=47193725173943)
-    Availability: Available
-    Price: $30.00 AUD
-  - [Ground Aeropress / 250g](https://www.thetownroaster.com.au/products/costa-rica-finca-principe-azul?variant=47193725206711)
-    Availability: Available
-    Price: $30.00 AUD
-  - [Ground Pour-over / 250g](https://www.thetownroaster.com.au/products/costa-rica-finca-principe-azul?variant=47193725239479)
-    Availability: Available
-    Price: $30.00 AUD
-  - [Ground Plunger / 250g](https://www.thetownroaster.com.au/products/costa-rica-finca-principe-azul?variant=47193725272247)
-    Availability: Available
-    Price: $30.00 AUD
-  - [Ground Stovetop / 250g](https://www.thetownroaster.com.au/products/costa-rica-finca-principe-azul?variant=47193725305015)
-    Availability: Available
-    Price: $30.00 AUD
-  - [Whole / 500g](https://www.thetownroaster.com.au/products/costa-rica-finca-principe-azul?variant=47193725337783)
-    Availability: Available
-    Price: $58.00 AUD
-  - [Ground Espresso / 500g](https://www.thetownroaster.com.au/products/costa-rica-finca-principe-azul?variant=47193725370551)
-    Availability: Available
-    Price: $58.00 AUD
-  - [Ground Aeropress / 500g](https://www.thetownroaster.com.au/products/costa-rica-finca-principe-azul?variant=47193725403319)
-    Availability: Available
-    Price: $58.00 AUD
-  - [Ground Pour-over / 500g](https://www.thetownroaster.com.au/products/costa-rica-finca-principe-azul?variant=47193725436087)
-    Availability: Available
-    Price: $58.00 AUD
-  - [Ground Plunger / 500g](https://www.thetownroaster.com.au/products/costa-rica-finca-principe-azul?variant=47193725468855)
-    Availability: Available
-    Price: $58.00 AUD
-  - [Ground Stovetop / 500g](https://www.thetownroaster.com.au/products/costa-rica-finca-principe-azul?variant=47193725501623)
-    Availability: Available
-    Price: $58.00 AUD
 - [Huskee Steel 12oz Reusable Cup with The Town Roaster Logo](https://www.thetownroaster.com.au/products/huskee-steel-12oz): Buy Huskee Steel Black or White 12oz Reusable Cup with The Town Roaster Logo. With Free Delivery for orders over $30.
   Updated: 2026-09-22T12:16:52Z
   Vendor: The Town Roaster
@@ -858,21 +858,21 @@
     Availability: Available
     Price: $38.00 AUD
 - [Cascara Tea 100gm](https://www.thetownroaster.com.au/products/cascara-tea): Cascara is the Spanish word used to describe the dried pulp of the coffee cherry once it is removed from the seed, which is used to make a tea-like infusion.
-  Updated: 2026-11-27T22:03:27Z
+  Updated: 2026-12-10T23:31:13Z
   Vendor: The Town Roaster
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0554/8756/1911/files/100g_Cascara.jpg?v=1791497943
   Price: $14.00 AUD
 - [The Town Roaster Keyring](https://www.thetownroaster.com.au/products/the-town-roaster-keyring): Silver metal keychain with The Town Roaster logo in hard enamel. Size: 45mm x 50mm x 3mm Features a swivel split ring.
-  Updated: 2026-10-20T19:59:27Z
+  Updated: 2026-12-13T09:18:37Z
   Vendor: The Town Roaster
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0554/8756/1911/files/Keychain.jpg?v=1792468598
   Price: $15.00 AUD
 - [Single Origin Rwanda filter roast coffee beans at The Town Roaster](https://www.thetownroaster.com.au/products/rwanda-gishamwana-island-filter-roast): Buy Rwanda Gishamwana Island Filter Roast Single Origin coffee beans from The Town Roaster. With Free Delivery for orders over $30.
-  Updated: 2026-12-02T18:45:21Z
+  Updated: 2026-12-15T00:38:36Z
   Vendor: The Town Roaster
   Product Type: Coffee
   Availability: Available
@@ -932,7 +932,7 @@
     Availability: Available
     Price: $83.00 AUD
 - [Single Origin Sumatra Asman Gayo Mill coffee beans at The Town Roaster](https://www.thetownroaster.com.au/products/sumatra-asman-gayo-mill): Buy Single Origin Sumatra Asman Gayo Mill Light Espresso Roast coffee beans from The Town Roaster. With Free Delivery for orders over $30.
-  Updated: 2026-12-06T10:23:15Z
+  Updated: 2026-12-12T06:28:26Z
   Vendor: The Town Roaster
   Product Type: Coffee
   Availability: Available
@@ -992,7 +992,7 @@
     Availability: Available
     Price: $91.00 AUD
 - [Coffee Beans Christmas Espresso Blend at The Town Roaster](https://www.thetownroaster.com.au/products/christmas-blend): Buy Seasonal Christmas Espresso Blend from The Town Roaster. Rich and sweet coffee great with milk or black. With Free Delivery for orders over $30.
-  Updated: 2026-12-05T02:45:36Z
+  Updated: 2026-12-13T21:55:10Z
   Vendor: The Town Roaster
   Product Type: Coffee
   Availability: Available
@@ -1055,16 +1055,16 @@
 ## Collections
 
 - [Coffee Beans](https://www.thetownroaster.com.au/collections/products): Buy coffee beans online from The Town Roaster. Espresso blends, Single Origins and Filter Roast coffee beans available.
-  Updated: 2026-12-07T12:10:03Z
+  Updated: 2026-12-15T12:07:39Z
   Total Products: 45
 - [Coffee Subscriptions](https://www.thetownroaster.com.au/collections/subscriptions): Buy The Town Roaster Coffee Subscription and never run out of coffee
-  Updated: 2026-12-07T12:10:03Z
+  Updated: 2026-12-15T12:07:39Z
   Total Products: 7
 - [Equipment](https://www.thetownroaster.com.au/collections/equipment): Filter papers and reuasble cups for your coffee making needs.
   Updated: 2026-12-01T00:37:52Z
   Total Products: 16
 - [Gifts](https://www.thetownroaster.com.au/collections/gifts): The Town Roaster gift ideas for the coffee lovers in your life
-  Updated: 2026-12-05T12:09:22Z
+  Updated: 2026-12-14T12:09:31Z
   Total Products: 12
 
 ## Blogs
