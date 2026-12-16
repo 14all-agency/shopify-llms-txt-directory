@@ -6,12 +6,12 @@
 - Timezone: America/Chicago
 - Created At: 2023-09-19T18:40:40Z
 - Contact Email: support@merchmadeeasy.com
-- Updated At: 2026-12-09T00:32:09.613Z
+- Updated At: 2026-12-16T00:34:13.464Z
 
 ## Products
 
 - [AM I DREAMING? TEE](https://store.wesghost.com/products/am-i-dreaming-tee): do I want her? or do I just want love instead? 100% heavyweight cotton t-shirt in crystal black
-  Updated: 2026-11-27T19:36:26Z
+  Updated: 2026-12-12T02:29:32Z
   Vendor: WesGhost
   Product Type: T-Shirt
   Availability: Available
@@ -53,14 +53,14 @@
     Availability: Not Available
     Price: $40.00 USD
 - [WESGHOST COLLECTIVE PATCH](https://store.wesghost.com/products/wesghost-collective-patch): Woven patch
-  Updated: 2026-12-08T18:04:06Z
+  Updated: 2026-12-11T10:24:11Z
   Vendor: WesGhost
   Product Type: Patch
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0828/0270/4680/files/WESG_Collective_Patch.png?v=1764020764
   Price: $10.00 USD
 - [WESGHOST COLLECTIVE TEE](https://store.wesghost.com/products/wesghost-collective-tee): 100% heavyweight US cotton t-shirt in charcoal grey
-  Updated: 2026-12-07T09:34:35Z
+  Updated: 2026-12-14T23:34:56Z
   Vendor: WesGhost
   Product Type: T-Shirt
   Availability: Available
@@ -81,7 +81,7 @@
     Availability: Available
     Price: $30.00 USD
 - [NAILS TEE](https://store.wesghost.com/products/nails-tee): 100% heavyweight US cotton t-shirt in black
-  Updated: 2026-11-27T19:02:55Z
+  Updated: 2026-12-14T23:34:56Z
   Vendor: WesGhost
   Product Type: T-Shirt
   Availability: Available
@@ -102,14 +102,14 @@
     Availability: Available
     Price: $40.00 USD
 - [BULLET BALACLAVA](https://store.wesghost.com/products/bullet-balaclava): 100% acrylic braided knit balaclava in red
-  Updated: 2026-12-08T18:04:05Z
+  Updated: 2026-12-11T10:24:07Z
   Vendor: WesGhost
   Product Type: Mask
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0828/0270/4680/files/WESGRedMask.png?v=1776892934
   Price: $45.00 USD
 - [IF IT'S NOT FOREVER TOUR TEE](https://store.wesghost.com/products/if-its-not-forever-tour-tee): 100% heavyweight US cotton t-shirt in black
-  Updated: 2026-12-08T21:59:36Z
+  Updated: 2026-12-14T19:04:34Z
   Vendor: WesGhost
   Product Type: T-Shirt
   Availability: Available
@@ -130,7 +130,7 @@
     Availability: Available
     Price: $40.00 USD
 - [SOUL SCARS TEE](https://store.wesghost.com/products/soul-scars-tee): 100% heavyweight US cotton t-shirt in black
-  Updated: 2026-12-07T21:20:25Z
+  Updated: 2026-12-15T14:16:16Z
   Vendor: WesGhost
   Product Type: T-Shirt
   Availability: Available
@@ -139,7 +139,7 @@
     Availability: Available
     Price: $40.00 USD
   - [M](https://store.wesghost.com/products/soul-scars-tee?variant=52381272113448)
-    Availability: Available
+    Availability: Not Available
     Price: $40.00 USD
   - [L](https://store.wesghost.com/products/soul-scars-tee?variant=52381272146216)
     Availability: Available
@@ -151,7 +151,7 @@
     Availability: Available
     Price: $40.00 USD
 - [GRAVEYARD TEE](https://store.wesghost.com/products/graveyard-tee): 100% heavyweight ringspun cotton t-shirt in mineral wash grey
-  Updated: 2026-12-08T17:01:35Z
+  Updated: 2026-12-15T00:49:57Z
   Vendor: WesGhost
   Product Type: T-Shirt
   Availability: Available
@@ -160,7 +160,7 @@
     Availability: Available
     Price: $40.00 USD
   - [M](https://store.wesghost.com/products/graveyard-tee?variant=52381285024040)
-    Availability: Available
+    Availability: Not Available
     Price: $40.00 USD
   - [L](https://store.wesghost.com/products/graveyard-tee?variant=52381285056808)
     Availability: Not Available
@@ -172,21 +172,21 @@
     Availability: Not Available
     Price: $40.00 USD
 - [CROSSES BALACLAVA](https://store.wesghost.com/products/crosses-balaclava): 100% acrylic braided knit balaclava in black
-  Updated: 2026-12-08T11:56:17Z
+  Updated: 2026-12-13T21:41:22Z
   Vendor: WesGhost
   Product Type: Mask
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0828/0270/4680/files/WESGCrossesBalaclava.png?v=1789157651
   Price: $40.00 USD
 - [GHOST LIGHTER COVER](https://store.wesghost.com/products/ghost-lighter-cover): Metal lighter cover, engraved with WesGhost logo
-  Updated: 2026-12-08T21:59:37Z
+  Updated: 2026-12-12T20:07:46Z
   Vendor: WesGhost
   Product Type: Keychain
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0828/0270/4680/files/WESG_0003_Ghost-Lighter-Case.png?v=1789157651
   Price: $10.00 USD
 - [IF IT'S NOT FOREVER BUMPER STICKER](https://store.wesghost.com/products/if-its-not-forever-bumper-sticker): 10" wide die-cut sticker
-  Updated: 2026-12-08T11:56:17Z
+  Updated: 2026-12-13T01:47:17Z
   Vendor: WesGhost
   Product Type: Sticker
   Availability: Available
@@ -199,13 +199,13 @@
   Updated: 2026-04-14T21:03:14Z
   Total Products: 4
 - [Apparel](https://store.wesghost.com/collections/apparel)
-  Updated: 2026-12-08T12:15:11Z
+  Updated: 2026-12-15T12:17:46Z
   Total Products: 21
 - [Accessories](https://store.wesghost.com/collections/accessories)
-  Updated: 2026-12-08T12:15:11Z
+  Updated: 2026-12-14T12:14:52Z
   Total Products: 22
 - [All](https://store.wesghost.com/collections/all)
-  Updated: 2026-12-08T12:15:11Z
+  Updated: 2026-12-15T12:17:46Z
   Total Products: 49
 - [Don't Worry, I'll Be Fine Tour Merch](https://store.wesghost.com/collections/dont-worry-ill-be-fine-tour-merch)
   Updated: 2026-06-06T15:51:41Z
@@ -220,22 +220,22 @@
   Updated: 2026-11-30T15:39:13Z
   Total Products: 4
 - [Am I Dreaming? Collection](https://store.wesghost.com/collections/am-i-dreaming-collection)
-  Updated: 2026-12-08T12:15:11Z
+  Updated: 2026-12-11T12:19:19Z
   Total Products: 7
 - [2025 Tour](https://store.wesghost.com/collections/2025-tour)
-  Updated: 2026-12-08T12:15:11Z
+  Updated: 2026-12-13T12:18:44Z
   Total Products: 10
 - [Chokehold](https://store.wesghost.com/collections/chokehold)
   Updated: 2026-12-04T17:13:58Z
   Total Products: 4
 - [2026 Tour](https://store.wesghost.com/collections/2026-tour)
-  Updated: 2026-12-08T12:15:11Z
+  Updated: 2026-12-15T12:17:46Z
   Total Products: 14
 - [GHOSTCORE.](https://store.wesghost.com/collections/ghostcore)
-  Updated: 2026-12-08T12:15:11Z
+  Updated: 2026-12-15T12:17:46Z
   Total Products: 10
 - [If It's Not Forever Tour Merch](https://store.wesghost.com/collections/if-its-not-forever-tour-merch)
-  Updated: 2026-12-08T12:15:11Z
+  Updated: 2026-12-15T12:17:46Z
   Total Products: 9
 
 ## Store Pages
