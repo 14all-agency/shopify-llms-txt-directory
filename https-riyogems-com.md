@@ -10,7 +10,7 @@
 - Contact Email: riyogems@gmail.com
 - Contact Phone: +919828300112
 - Address: 50, Mahaveer Nagar, Tonk Road, Jaipur, Rajasthan India
-- Updated At: 2026-12-08T00:27:53.876Z
+- Updated At: 2026-12-16T00:23:58.613Z
 
 ## Products
 
@@ -19,15 +19,15 @@
 ## Policies
 
 - [Privacy Policy](https://riyogems.com/policies/privacy-policy)
-  Updated: 2022-04-19T10:05:37Z
+  Updated: 2026-12-11T16:44:00Z
 - [Shipping Policy](https://riyogems.com/policies/shipping-policy)
-  Updated: 2022-05-03T12:06:49Z
+  Updated: 2026-12-11T16:40:59Z
 - [Refund Policy](https://riyogems.com/policies/refund-policy)
-  Updated: 2022-04-30T12:13:22Z
+  Updated: 2026-12-11T16:44:40Z
 - [Terms of Service](https://riyogems.com/policies/terms-of-service)
-  Updated: 2022-04-30T12:14:19Z
+  Updated: 2026-12-11T16:43:01Z
 - [Contact Information](https://riyogems.com/policies/contact-information)
-  Updated: 2022-08-29T09:27:43Z
+  Updated: 2026-12-11T16:42:04Z
 
 ## Optional
 
