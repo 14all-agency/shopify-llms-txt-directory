@@ -83,7 +83,7 @@ your agent can transact everywhere.
 - Timezone: America/Chicago
 - Created At: 2022-09-27T20:59:19Z
 - Contact Email: support@merchmadeeasy.com
-- Updated At: 2026-12-08T01:35:15.885Z
+- Updated At: 2026-12-16T01:15:52.497Z
 
 ## Products
 
@@ -409,21 +409,21 @@ your agent can transact everywhere.
   Image: https://cdn.shopify.com/s/files/1/0585/4180/1545/files/160163_1_291366_d-5.png?v=1704486393
   Price: $20.00 USD
 - [2 Sweet 2 Salty Tour Poster - SIGNED](https://fortunefeimster.merchmadeeasy.com/products/2-sweet-2-salty-tour-poster-signed): Fortune's 2 Sweet 2 Salty Tour poster - hand-signed by Fortune!
-  Updated: 2026-12-01T16:27:05Z
+  Updated: 2026-12-12T23:28:09Z
   Vendor: Fortune Feimster
   Product Type: Poster
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0585/4180/1545/files/473970471-ff-2-sweet-2-salty-poster_4d003fa4-2121-4781-95c6-ec1a8441f321.png?v=1721918880
   Price: $25.00 USD
 - [Fortune In Canada Poster - SIGNED](https://fortunefeimster.merchmadeeasy.com/products/fortune-in-canada-poster-signed): Get a hand-signed moose-tastic Canada poster today!
-  Updated: 2026-12-01T16:27:05Z
+  Updated: 2026-12-12T23:28:09Z
   Vendor: Fortune Feimster
   Product Type: Poster
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0585/4180/1545/files/FFSignedCanadaPoster.png?v=1739205282
   Price: $20.00 USD
 - [Crushing It Hoodie](https://fortunefeimster.merchmadeeasy.com/products/crushing-it-hoodie): 50/50 cotton/poly fleece hoodie in pink Size Chart Size Body Length (in) Chest Width (in) Sleeve Length (in) S 28 20 34 1/8 M 29 22 35 1/8 L 30 24 36 1/8 XL 31 26 37 1/8 2XL 32 28 37 1/8 3XL 33 30 38 1/8
-  Updated: 2026-12-01T16:27:05Z
+  Updated: 2026-12-09T20:34:42Z
   Vendor: Fortune Feimster
   Product Type: Hoodie
   Availability: Available
@@ -478,14 +478,14 @@ your agent can transact everywhere.
   Image: https://cdn.shopify.com/s/files/1/0585/4180/1545/files/FF_0002_163565_1_299226_d.png?v=1732746090
   Price: $35.00 USD
 - [Biscuits Hat](https://fortunefeimster.merchmadeeasy.com/products/biscuits-hat): 100% cotton, garment wash dad hat in charcoal grey
-  Updated: 2026-12-07T14:36:16Z
+  Updated: 2026-12-14T18:57:07Z
   Vendor: Fortune Feimster
   Product Type: Hat
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0585/4180/1545/files/FF_Biscuits_Hat_Front.png?v=1743625296
   Price: $35.00 USD
 - [Takin' Care of Biscuits Hoodie](https://fortunefeimster.merchmadeeasy.com/products/takin-care-of-biscuits-hoodie): 50/50 cotton/poly fleece hoodie in heather navy Size Chart Size Body Length (in) Chest Width (in) Sleeve Length (in) S 28 20 34 1/8 M 29 22 35 1/8 L 30 24 36 1/8 XL 31 26 37 1/8 2XL 32 28 37 1/8 3XL 33 30 38 1/8
-  Updated: 2026-12-01T16:27:04Z
+  Updated: 2026-12-15T22:37:26Z
   Vendor: Fortune Feimster
   Product Type: Hoodie
   Availability: Available
@@ -503,13 +503,13 @@ your agent can transact everywhere.
     Availability: Available
     Price: $65.00 USD
   - [2X-Large](https://fortunefeimster.merchmadeeasy.com/products/takin-care-of-biscuits-hoodie?variant=54347257905225)
-    Availability: Available
+    Availability: Not Available
     Price: $65.00 USD
   - [3X-Large](https://fortunefeimster.merchmadeeasy.com/products/takin-care-of-biscuits-hoodie?variant=54347257937993)
     Availability: Available
     Price: $65.00 USD
 - [Neon Tour Tee - 2025](https://fortunefeimster.merchmadeeasy.com/products/neon-tee): 100% cotton t-shirt in black
-  Updated: 2026-12-05T10:50:16Z
+  Updated: 2026-12-11T18:59:57Z
   Vendor: Fortune Feimster
   Product Type: T-Shirt
   Availability: Available
@@ -533,7 +533,7 @@ your agent can transact everywhere.
     Availability: Available
     Price: $30.00 USD
 - [Gradient Tour Tee - 2025](https://fortunefeimster.merchmadeeasy.com/products/gradient-tour-tee): 65% polyester/35% ringspun cotton t-shirt in dark heather grey
-  Updated: 2026-12-06T20:14:46Z
+  Updated: 2026-12-10T02:35:33Z
   Vendor: Fortune Feimster
   Product Type: T-Shirt
   Availability: Available
@@ -584,34 +584,34 @@ your agent can transact everywhere.
 ## Collections
 
 - [Home page](https://fortunefeimster.merchmadeeasy.com/collections/frontpage)
-  Updated: 2026-12-07T12:07:15Z
+  Updated: 2026-12-15T12:09:58Z
   Total Products: 28
 - [Apparel](https://fortunefeimster.merchmadeeasy.com/collections/apparel)
-  Updated: 2026-12-07T12:07:15Z
+  Updated: 2026-12-13T12:07:40Z
   Total Products: 20
 - [Accessories](https://fortunefeimster.merchmadeeasy.com/collections/accessories)
-  Updated: 2026-12-01T16:27:19Z
+  Updated: 2026-12-15T12:09:58Z
   Total Products: 18
 - [All](https://fortunefeimster.merchmadeeasy.com/collections/all)
-  Updated: 2026-12-07T12:07:15Z
+  Updated: 2026-12-15T12:09:58Z
   Total Products: 38
 - [Vintage Merch](https://fortunefeimster.merchmadeeasy.com/collections/old-merch)
-  Updated: 2026-12-01T16:27:17Z
+  Updated: 2026-12-12T12:13:38Z
   Total Products: 8
 - [](https://fortunefeimster.merchmadeeasy.com/collections/)
   Updated: 2026-12-01T16:27:50Z
   Total Products: 2
 - [Tees & Tanks](https://fortunefeimster.merchmadeeasy.com/collections/tees-tanks)
-  Updated: 2026-12-07T12:07:15Z
+  Updated: 2026-12-12T12:13:38Z
   Total Products: 16
 - [Ice Cream Collection](https://fortunefeimster.merchmadeeasy.com/collections/ice-cream-collection)
   Updated: 2026-12-01T16:27:17Z
   Total Products: 5
 - [$40](https://fortunefeimster.merchmadeeasy.com/collections/40)
-  Updated: 2026-12-01T16:27:50Z
+  Updated: 2026-12-13T12:07:40Z
   Total Products: 4
 - [$30](https://fortunefeimster.merchmadeeasy.com/collections/30)
-  Updated: 2026-12-07T12:07:15Z
+  Updated: 2026-12-12T12:13:38Z
   Total Products: 7
 - [$20](https://fortunefeimster.merchmadeeasy.com/collections/20)
   Updated: 2026-12-01T16:27:50Z
@@ -620,25 +620,25 @@ your agent can transact everywhere.
   Updated: 2026-12-01T16:27:49Z
   Total Products: 3
 - [Crushing It Collection](https://fortunefeimster.merchmadeeasy.com/collections/crushing-it-collection)
-  Updated: 2026-12-01T16:27:15Z
+  Updated: 2026-12-10T12:08:03Z
   Total Products: 5
 - [$20.24](https://fortunefeimster.merchmadeeasy.com/collections/20-24)
   Updated: 2026-07-13T17:38:11Z
   Total Products: 0
 - [Takin' Care of Biscuits](https://fortunefeimster.merchmadeeasy.com/collections/takin-care-of-biscuits)
-  Updated: 2026-12-07T12:07:15Z
+  Updated: 2026-12-15T12:09:58Z
   Total Products: 7
 - [New Arrivals](https://fortunefeimster.merchmadeeasy.com/collections/new-arrivals)
-  Updated: 2026-12-07T12:07:15Z
+  Updated: 2026-12-15T12:09:58Z
   Total Products: 38
 - [Best Sellers](https://fortunefeimster.merchmadeeasy.com/collections/best-sellers)
-  Updated: 2026-12-07T12:07:15Z
+  Updated: 2026-12-15T12:09:58Z
   Total Products: 38
 - [$5 Treats](https://fortunefeimster.merchmadeeasy.com/collections/5-bin)
   Updated: 2026-12-01T16:27:06Z
   Total Products: 3
 - [EG All Products - DO NOT EDIT](https://fortunefeimster.merchmadeeasy.com/collections/eg-all-products-do-not-edit): Please do not edit this collection, as the  logic requires this to be configured as EG creates it. Veuillez ne pas modifier cette collection, car la logique de remise exige qu'elle soit configurée telle que créée par EG. Bitte bearbeiten Sie diese Kollektion nicht, da die Rabattlogik erfordert, dass sie so konfiguriert bleibt, wie sie von EG erstellt wurde. No edite esta colección, ya que la lógica de descuento requiere que esté configurada tal como la crea EG. Non modificare questa collezione, perché la logica dello sconto richiede che rimanga configurata così come viene creata da EG. Não edite esta coleção, pois a lógica de desconto exige que ela seja configurada exatamente como criada pela EG. Bewerk deze collectie niet, omdat de kortingslogica vereist dat deze zo blijft zoals EG deze aanmaakt. このコレクションは編集しないでください。割引ロジックの都合上、EG が作成した状態のままにしておく必要があります。 请不要编辑此系列，因为折扣逻辑要求其保持由 EG 创建时的配置。 請不要編輯此系列，因為折扣邏輯要求其保持 EG 建立時的設定。 이 컬렉션은 EG가 생성한 구성 그대로 유지해야 하므로 수정하지 마십시오.
-  Updated: 2026-12-07T12:07:15Z
+  Updated: 2026-12-15T12:09:58Z
   Total Products: 38
 
 ## Store Pages
