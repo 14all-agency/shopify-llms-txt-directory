@@ -6,7 +6,7 @@
 - Timezone: America/New_York
 - Created At: 2026-05-28T08:33:03Z
 - Contact Email: help@brillianthsolutions.com
-- Updated At: 2026-12-09T00:32:01.985Z
+- Updated At: 2026-12-16T00:35:12.787Z
 
 ## Collections
 
@@ -67,7 +67,7 @@
 ## Policies
 
 - [Privacy Policy](https://brillianthsolutions.com/policies/privacy-policy)
-  Updated: 2026-10-30T08:51:20Z
+  Updated: 2026-12-15T19:44:22Z
 
 ## Optional
 
