@@ -6,12 +6,12 @@
 - Timezone: Europe/London
 - Created At: 2025-10-08T13:44:36Z
 - Contact Email: runwithfreedom1@gmail.com
-- Updated At: 2026-12-08T00:53:00.559Z
+- Updated At: 2026-12-16T00:49:37.373Z
 
 ## Products
 
-- [Challenger Running Hydration Vest + 500ml Flask | Run With Freedom®](https://runwithfreedom.com/products/challenger-running-vest): Running Vest with Water Bottle – Lightweight, Breathable Designed Reflective Hydration Vest with Pockets. 2-year guarantee. Perfect for UK marathon training.
-  Updated: 2026-12-06T19:57:51Z
+- [Challenger Running Hydration Vest + 500ml Flask | Run With Freedom®](https://runwithfreedom.com/products/challenger-running-vest): Challenger hydration running vest with 500ml flask on your chest, zipped phone pocket, 225g, reflective stripes. £39.99, free UK mainland delivery, 2-year guarantee.
+  Updated: 2026-12-16T00:09:03Z
   Vendor: Run With Freedom
   Product Type: Running Vest
   Availability: Available
@@ -28,8 +28,8 @@
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0971/8995/3866/files/Run_With_Freedom_Challenger_Running_Vest_Product_Photo_1.png?v=1768404658
     Price: £39.99 GBP
-- [Run With Freedom® Digital Gift Card](https://runwithfreedom.com/products/run-with-freedom-digital-gift-card): The perfect gift for runners. Give them the freedom to choose their style. Instant delivery via email. Valid on the Challenger Vest and all future gear.
-  Updated: 2026-10-06T06:01:07Z
+- [Digital Gift Card for Runners | Run With Freedom](https://runwithfreedom.com/products/run-with-freedom-digital-gift-card): Instant digital gift card for runners. Use towards the Challenger Hydration Running Vest (£39.99), socks and running gear. Delivered by email, no sizing guesswork.
+  Updated: 2026-12-16T00:08:56Z
   Vendor: Run With Freedom
   Product Type: Gift Card
   Availability: Available
@@ -51,7 +51,7 @@
     Image: https://cdn.shopify.com/s/files/1/0971/8995/3866/files/Run_With_Freedom_Digital_Gift_Card_60_e59d67e1-3c02-4c0c-b6d7-fcfd62e0a9c7.png?v=1789039511
     Price: £60.00 GBP
 - [Enertor Running Insoles | Shock Absorbing PX1 | Run With Freedom](https://runwithfreedom.com/products/running-insoles): Protect your joints and boost energy return with Enertor Running Insoles. Powered by PX1 technology to absorb impact and reduce injury risk. Shop now!
-  Updated: 2026-12-08T00:14:56Z
+  Updated: 2026-12-15T23:53:38Z
   Vendor: ENERTOR®
   Product Type: Insoles
   Availability: Available
@@ -75,7 +75,7 @@
     Availability: Available
     Price: £37.99 GBP
 - [Lollypop Socks](https://runwithfreedom.com/products/lollypop-socks): Lollypop Socks I mean ... who doesn't like a lollypop? What makes HEXXEE 1.0 Socks unrivalled: SUPREME PROTECTION - Our socks have built-in arch support with plush cloud-like cushioning at the ankle and forefoot to help absorb impact, thus preventing impact bruising. FEEL THE DIFFERENCE - Enhanced airflow across the top of the foot helps allow the foot to breath featuring a snug, secure fit designed specifically to the help 'hug' your foot. ANTI BLISTER - Made with anti-abrasion fibres deep within the sock. Trialled and tested for long-distance running where rubbing is most common. EXPERIENCE THE LUXURY - Enjoy the comfort of our deluxe blend on your feet. HEXXEE 1.0 Socks are designed with four-yarn terry loops to create a supremely soft and supportive athletic sock. CIRCULATION BENEFITS - 15 mmHg compression level socks, which set the standard for healthy circulation to the foot. MATERIAL70% Dry fit Polyester, 20% Cotton and 10% Elastane WASHINGA single pair of HEXXEE socks have the ability to last for two years or longer when looked after and washed correctly. We recommend a machine wash in cold water no warmer than 30 degrees, or most preferred is a hand-wash in cold water to achieve the best results. HEXXEE socks can be pre-treated with fabric softener and stain remover but NOT bleach or boil, as this will damage your 1.0 HEXXEE socks. DRYING HEXXEEWe recommend hang drying HEXXEE socks.
-  Updated: 2026-10-28T01:44:34Z
+  Updated: 2026-12-15T12:47:27Z
   Vendor: HEXXEE
   Product Type: Lollypop Socks
   Availability: Available
@@ -129,7 +129,7 @@
     Availability: Available
     Price: £13.99 GBP
 - [Retro Gamer Socks](https://runwithfreedom.com/products/retro-gamer-socks): Retro Gaming Socks Do you like retro games? Well, these retro gaming socks are the socks for you. What makes HEXXEE 1.0 Socks unrivalled: SUPREME PROTECTION - Our socks have built-in arch support with plush cloud-like cushioning at the ankle and forefoot to help absorb impact, thus preventing impact bruising. FEEL THE DIFFERENCE - Enhanced airflow across the top of the foot helps allow the foot to breath featuring a snug, secure fit designed specifically to the help 'hug' your foot. ANTI BLISTER - Made with anti-abrasion fibres deep within the sock. Trialled and tested for long-distance running where rubbing is most common. EXPERIENCE THE LUXURY - Enjoy the comfort of our deluxe blend on your feet. HEXXEE 1.0 Socks are designed with four-yarn terry loops to create a supremely soft and supportive athletic sock. CIRCULATION BENEFITS - 15 mmHg compression level socks, which set the standard for healthy circulation to the foot. MATERIAL70% Dry fit Polyester, 20% Cotton and 10% Elastane WASHINGA single pair of HEXXEE socks have the ability to last for two years or longer when looked after and washed correctly. We recommend a machine wash in cold water no warmer than 30 degrees, or most preferred is a hand-wash in cold water to achieve the best results. HEXXEE socks can be pre-treated with fabric softener and stain remover but NOT bleach or boil, as this will damage your 1.0 HEXXEE socks. DRYING HEXXEEWe recommend hang drying HEXXEE socks.
-  Updated: 2026-10-28T01:44:35Z
+  Updated: 2026-12-15T12:47:27Z
   Vendor: HEXXEE
   Product Type: Retro Gaming Socks
   Availability: Available
@@ -287,7 +287,7 @@
     Image: https://cdn.shopify.com/s/files/1/0971/8995/3866/files/VioletTri-882382.jpg?v=1789039792
     Price: £13.99 GBP
 - [Smiley Socks](https://runwithfreedom.com/products/smiley-socks): Smiley Socks Smile People :) We've taken a classic smiley face...melted and dripped them across the socks to create a subtle but light-hearted design to put a smile on your face AND your socks. What makes HEXXEE 1.0 Socks unrivalled: SUPREME PROTECTION - Our socks have built-in arch support with plush cloud-like cushioning at the ankle and forefoot to help absorb impact, thus preventing impact bruising. FEEL THE DIFFERENCE - Enhanced airflow across the top of the foot helps allow the foot to breath featuring a snug, secure fit designed specifically to the help 'hug' your foot. ANTI BLISTER - Made with anti-abrasion fibres deep within the sock. Trialled and tested for long-distance running where rubbing is most common. EXPERIENCE THE LUXURY - Enjoy the comfort of our deluxe blend on your feet. HEXXEE 1.0 Socks are designed with four-yarn terry loops to create a supremely soft and supportive athletic sock. CIRCULATION BENEFITS - 15 mmHg compression level socks, which set the standard for healthy circulation to the foot. MATERIAL70% Dry fit Polyester, 20% Cotton and 10% Elastane WASHINGA single pair of HEXXEE socks have the ability to last for two years or longer when looked after and washed correctly. We recommend a machine wash in cold water no warmer than 30 degrees, or most preferred is a hand-wash in cold water to achieve the best results. HEXXEE socks can be pre-treated with fabric softener and stain remover but NOT bleach or boil, as this will damage your 1.0 HEXXEE socks. DRYING HEXXEEWe recommend hang drying HEXXEE socks.
-  Updated: 2026-10-28T01:44:35Z
+  Updated: 2026-12-15T13:02:21Z
   Vendor: HEXXEE
   Product Type: Smiley Socks
   Availability: Available
@@ -373,7 +373,7 @@
     Image: https://cdn.shopify.com/s/files/1/0971/8995/3866/files/MeltedSmlleyPurple-145893.jpg?v=1789039865
     Price: £13.99 GBP
 - [Girl Power](https://runwithfreedom.com/products/girl-power): Girl Power Who Run The World?! Girls. Multiple colourways are now available! What makes HEXXEE 1.0 Socks unrivalled: SUPREME PROTECTION - Our socks have built-in arch support with plush cloud-like cushioning at the ankle and forefoot to help absorb impact, thus preventing impact bruising. FEEL THE DIFFERENCE - Enhanced airflow across the top of the foot helps allow the foot to breathe featuring a snug, secure fit designed specifically to help 'hug' your foot. ANTI BLISTER - Made with anti-abrasion fibres deep within the sock. Trialled and tested for long-distance running where rubbing is most common. EXPERIENCE THE LUXURY - Enjoy the comfort of our deluxe blend on your feet. HEXXEE 1.0 Socks are designed with four-yarn terry loops to create a supremely soft and supportive athletic sock. CIRCULATION BENEFITS - 15 mmHg compression level socks, which set the standard for healthy circulation to the foot. MATERIAL70% Dry fit Polyester, 20% Cotton and 10% Elastane WASHINGA single pair of HEXXEE socks have the ability to last for two years or longer when looked after and washed correctly. We recommend a machine wash in cold water no warmer than 30 degrees, or most preferred is a hand-wash in cold water to achieve the best results. HEXXEE socks can be pre-treated with fabric softener and stain remover but NOT bleach or boil, as this will damage your 1.0 HEXXEE socks. DRYING HEXXEEWe recommend hang drying HEXXEE socks.
-  Updated: 2026-11-27T10:14:27Z
+  Updated: 2026-12-15T12:47:27Z
   Vendor: HEXXEE
   Product Type: Girl Power Socks
   Availability: Available
@@ -507,7 +507,7 @@
     Image: https://cdn.shopify.com/s/files/1/0971/8995/3866/files/Girlpowertiedye2stripe-472195.png?v=1787775649
     Price: £13.99 GBP
 - [Tropical Vibes Socks](https://runwithfreedom.com/products/tropical-vibes-socks): Tropical Vibes Socks A Tropical print combining a geometric print and palm trees in a fresh colour combo. What makes HEXXEE 1.0 Socks unrivalled: SUPREME PROTECTION - Our socks have built-in arch support with plush cloud-like cushioning at the ankle and forefoot to help absorb impact, thus preventing impact bruising. FEEL THE DIFFERENCE - Enhanced airflow across the top of the foot helps allow the foot to breath featuring a snug, secure fit designed specifically to the help 'hug' your foot. ANTI BLISTER - Made with anti-abrasion fibres deep within the sock. Trialled and tested for long-distance running where rubbing is most common. EXPERIENCE THE LUXURY - Enjoy the comfort of our deluxe blend on your feet. HEXXEE 1.0 Socks are designed with four-yarn terry loops to create a supremely soft and supportive athletic sock. CIRCULATION BENEFITS - 15 mmHg compression level socks, which set the standard for healthy circulation to the foot. MATERIAL70% Dry fit Polyester, 20% Cotton and 10% Elastane WASHINGA single pair of HEXXEE socks have the ability to last for two years or longer when looked after and washed correctly. We recommend a machine wash in cold water no warmer than 30 degrees, or most preferred is a hand-wash in cold water to achieve the best results. HEXXEE socks can be pre-treated with fabric softener and stain remover but NOT bleach or boil, as this will damage your 1.0 HEXXEE socks. DRYING HEXXEEWe recommend hang drying HEXXEE socks.
-  Updated: 2026-10-28T01:44:40Z
+  Updated: 2026-12-15T12:47:27Z
   Vendor: HEXXEE
   Product Type: Tropical Vibes Socks
   Availability: Available
@@ -525,7 +525,7 @@
     Availability: Available
     Price: £13.99 GBP
 - [Haze](https://runwithfreedom.com/products/haze): Haze We love playing with textures and have some funky haze colours for you all. What makes HEXXEE 1.0 Socks unrivalled: SUPREME PROTECTION - Our socks have built-in arch support with plush cloud-like cushioning at the ankle and forefoot to help absorb impact, thus preventing impact bruising. FEEL THE DIFFERENCE - Enhanced airflow across the top of the foot helps allow the foot to breath featuring a snug, secure fit designed specifically to the help 'hug' your foot. ANTI BLISTER - Made with anti-abrasion fibres deep within the sock. Trialled and tested for long-distance running where rubbing is most common. EXPERIENCE THE LUXURY - Enjoy the comfort of our deluxe blend on your feet. HEXXEE 1.0 Socks are designed with four-yarn terry loops to create a supremely soft and supportive athletic sock. CIRCULATION BENEFITS - 15 mmHg compression level socks, which set the standard for healthy circulation to the foot. MATERIAL70% Dry fit Polyester, 20% Cotton and 10% Elastane WASHINGA single pair of HEXXEE socks have the ability to last for two years or longer when looked after and washed correctly. We recommend a machine wash in cold water no warmer than 30 degrees, or most preferred is a hand-wash in cold water to achieve the best results. HEXXEE socks can be pre-treated with fabric softener and stain remover but NOT bleach or boil, as this will damage your 1.0 HEXXEE socks. DRYING HEXXEEWe recommend hang drying HEXXEE socks.
-  Updated: 2026-10-30T22:32:15Z
+  Updated: 2026-12-15T13:01:21Z
   Vendor: HEXXEE
   Product Type:  Socks
   Availability: Available
@@ -675,7 +675,7 @@
     Image: https://cdn.shopify.com/s/files/1/0971/8995/3866/files/GreyHaze-244852.jpg?v=1789040012
     Price: £13.99 GBP
 - ['Send It' Socks](https://runwithfreedom.com/products/send-it-socks): Send It Socks We gave them an update with some wild pop art and FRESH WHITE SEND IT socks! Check out the matching headband! What makes HEXXEE 1.0 Socks unrivalled: SUPREME PROTECTION - Our socks have built-in arch support with plush cloud-like cushioning at the ankle and forefoot to help absorb impact, thus preventing impact bruising. FEEL THE DIFFERENCE - Enhanced airflow across the top of the foot helps allow the foot to breath featuring a snug, secure fit designed specifically to the help 'hug' your foot. ANTI BLISTER - Made with anti-abrasion fibres deep within the sock. Trialled and tested for long-distance running where rubbing is most common. EXPERIENCE THE LUXURY - Enjoy the comfort of our deluxe blend on your feet. HEXXEE 1.0 Socks are designed with four-yarn terry loops to create a supremely soft and supportive athletic sock. CIRCULATION BENEFITS - 15 mmHg compression level socks, which set the standard for healthy circulation to the foot. MATERIAL70% Dry fit Polyester, 20% Cotton and 10% Elastane WASHINGA single pair of HEXXEE socks have the ability to last for two years or longer when looked after and washed correctly. We recommend a machine wash in cold water no warmer than 30 degrees, or most preferred is a hand-wash in cold water to achieve the best results. HEXXEE socks can be pre-treated with fabric softener and stain remover but NOT bleach or boil, as this will damage your 1.0 HEXXEE socks. DRYING HEXXEEWe recommend hang drying HEXXEE socks.
-  Updated: 2026-11-25T15:39:23Z
+  Updated: 2026-12-15T12:47:27Z
   Vendor: HEXXEE
   Product Type: Send It Socks
   Availability: Available
@@ -777,7 +777,7 @@
     Image: https://cdn.shopify.com/s/files/1/0971/8995/3866/files/Pink_7473069e-f4bb-42f1-a47c-da54d047f0b5-969763.jpg?v=1789040064
     Price: £13.99 GBP
 - [Tie Dye 2.0 Socks](https://runwithfreedom.com/products/tie-dye-2-0-socks): Tie Dye 2.0 Socks Tie Dyes couldn't be more 'in' this summer, so we've taken our most popular design and given you guys a load more colour variations to go with whatever summer vibe you're feeling! What makes HEXXEE 1.0 Socks unrivalled: SUPREME PROTECTION - Our socks have built-in arch support with plush cloud-like cushioning at the ankle and forefoot to help absorb impact, thus preventing impact bruising. FEEL THE DIFFERENCE - Enhanced airflow across the top of the foot helps allow the foot to breathe featuring a snug, secure fit designed specifically to help 'hug' your foot. ANTI BLISTER - Made with anti-abrasion fibres deep within the sock. Trialled and tested for long-distance running where rubbing is most common. EXPERIENCE THE LUXURY - Enjoy the comfort of our deluxe blend on your feet. HEXXEE 1.0 Socks are designed with four-yarn terry loops to create a supremely soft and supportive athletic sock. CIRCULATION BENEFITS - 15 mmHg compression level socks, which set the standard for healthy circulation to the foot. MATERIAL70% Dry fit Polyester, 20% Cotton and 10% Elastane WASHINGA single pair of HEXXEE socks have the ability to last for two years or longer when looked after and washed correctly. We recommend a machine wash in cold water no warmer than 30 degrees, or most preferred is a hand-wash in cold water to achieve the best results. HEXXEE socks can be pre-treated with fabric softener and stain remover but NOT bleach or boil, as this will damage your 1.0 HEXXEE socks. DRYING HEXXEEWe recommend hang drying HEXXEE socks.
-  Updated: 2026-10-30T08:30:42Z
+  Updated: 2026-12-15T12:47:27Z
   Vendor: HEXXEE
   Product Type: Tie Dye 2.0 Socks
   Availability: Available
@@ -895,7 +895,7 @@
     Image: https://cdn.shopify.com/s/files/1/0971/8995/3866/files/Red_8c01e801-a88b-4ea6-ba76-5f32f62d1575-925601.jpg?v=1789040127
     Price: £13.99 GBP
 - [Graffiti Socks](https://runwithfreedom.com/products/graffiti-socks): Graffiti Socks Who else sees street art in cities around the world and thinks 'THATS SICK'? Well, we've taken that concept and tried to create an incredibly striking sock. Some FRESH colourways and definitely a way to make that sock game of yours even stronger! Fancy a headband? Check out our matching one here What makes HEXXEE 1.0 Socks unrivalled: SUPREME PROTECTION - Our socks have built-in arch support with plush cloud-like cushioning at the ankle and forefoot to help absorb impact, thus preventing impact bruising. FEEL THE DIFFERENCE - Enhanced airflow across the top of the foot helps allow the foot to breath featuring a snug, secure fit designed specifically to the help 'hug' your foot. ANTI BLISTER - Made with anti-abrasion fibres deep within the sock. Trialled and tested for long-distance running where rubbing is most common. EXPERIENCE THE LUXURY - Enjoy the comfort of our deluxe blend on your feet. HEXXEE 1.0 Socks are designed with four-yarn terry loops to create a supremely soft and supportive athletic sock. CIRCULATION BENEFITS - 15 mmHg compression level socks, which set the standard for healthy circulation to the foot. MATERIAL70% Dry fit Polyester, 20% Cotton and 10% Elastane WASHINGA single pair of HEXXEE socks have the ability to last for two years or longer when looked after and washed correctly. We recommend a machine wash in cold water no warmer than 30 degrees, or most preferred is a hand-wash in cold water to achieve the best results. HEXXEE socks can be pre-treated with fabric softener and stain remover but NOT bleach or boil, as this will damage your 1.0 HEXXEE socks. DRYING HEXXEEWe recommend hang drying HEXXEE socks.
-  Updated: 2026-10-30T08:30:35Z
+  Updated: 2026-12-15T12:47:27Z
   Vendor: HEXXEE
   Product Type: Graffiti Socks
   Availability: Available
@@ -965,7 +965,7 @@
     Image: https://cdn.shopify.com/s/files/1/0971/8995/3866/files/BlackandGrey-197806.jpg?v=1789040202
     Price: £13.99 GBP
 - [Pug Life](https://runwithfreedom.com/products/pug-life): Pug Life Pugs & doughnuts, could it get any better? What makes HEXXEE 1.0 Socks unrivalled: SUPREME PROTECTION - Our socks have built-in arch support with plush cloud-like cushioning at the ankle and forefoot to help absorb impact, thus preventing impact bruising. FEEL THE DIFFERENCE - Enhanced airflow across the top of the foot helps allow the foot to breath featuring a snug, secure fit designed specifically to the help 'hug' your foot. ANTI BLISTER - Made with anti-abrasion fibres deep within the sock. Trialled and tested for long-distance running where rubbing is most common. EXPERIENCE THE LUXURY - Enjoy the comfort of our deluxe blend on your feet. HEXXEE 1.0 Socks are designed with four-yarn terry loops to create a supremely soft and supportive athletic sock. CIRCULATION BENEFITS - 15 mmHg compression level socks, which set the standard for healthy circulation to the foot. MATERIAL70% Dry fit Polyester, 20% Cotton and 10% Elastane WASHINGA single pair of HEXXEE socks have the ability to last for two years or longer when looked after and washed correctly. We recommend a machine wash in cold water no warmer than 30 degrees, or most preferred is a hand-wash in cold water to achieve the best results. HEXXEE socks can be pre-treated with fabric softener and stain remover but NOT bleach or boil, as this will damage your 1.0 HEXXEE socks. DRYING HEXXEEWe recommend hang drying HEXXEE socks.
-  Updated: 2026-10-28T01:44:37Z
+  Updated: 2026-12-09T17:38:03Z
   Vendor: HEXXEE
   Product Type: Pug Life Socks
   Availability: Available
@@ -983,7 +983,7 @@
     Availability: Available
     Price: £13.99 GBP
 - [Tribal](https://runwithfreedom.com/products/tribal): Tribal Feel like a true warrior with these Tribal socks. What makes HEXXEE 1.0 Socks unrivalled: SUPREME PROTECTION - Our socks have built-in arch support with plush cloud-like cushioning at the ankle and forefoot to help absorb impact, thus preventing impact bruising. FEEL THE DIFFERENCE - Enhanced airflow across the top of the foot helps allow the foot to breath featuring a snug, secure fit designed specifically to the help 'hug' your foot. ANTI BLISTER - Made with anti-abrasion fibres deep within the sock. Trialled and tested for long-distance running where rubbing is most common. EXPERIENCE THE LUXURY - Enjoy the comfort of our deluxe blend on your feet. HEXXEE 1.0 Socks are designed with four-yarn terry loops to create a supremely soft and supportive athletic sock. CIRCULATION BENEFITS - 15 mmHg compression level socks, which set the standard for healthy circulation to the foot. MATERIAL70% Dry fit Polyester, 20% Cotton and 10% Elastane WASHINGA single pair of HEXXEE socks have the ability to last for two years or longer when looked after and washed correctly. We recommend a machine wash in cold water no warmer than 30 degrees, or most preferred is a hand-wash in cold water to achieve the best results. HEXXEE socks can be pre-treated with fabric softener and stain remover but NOT bleach or boil, as this will damage your 1.0 HEXXEE socks. DRYING HEXXEEWe recommend hang drying HEXXEE socks.
-  Updated: 2026-10-28T01:44:38Z
+  Updated: 2026-12-15T12:47:27Z
   Vendor: HEXXEE
   Product Type: Tribal
   Availability: Available
@@ -1037,7 +1037,7 @@
     Image: https://cdn.shopify.com/s/files/1/0971/8995/3866/files/Yellow_Blue-140192.png?v=1787775651
     Price: £13.99 GBP
 - [Surfing Unicorns](https://runwithfreedom.com/products/surfing-unicorns): Surfing Unicorns Socks Another design for those unicorn lovers. This time cutting waves! What makes HEXXEE 1.0 Socks unrivalled: SUPREME PROTECTION - Our socks have built-in arch support with plush cloud-like cushioning at the ankle and forefoot to help absorb impact, thus preventing impact bruising. FEEL THE DIFFERENCE - Enhanced airflow across the top of the foot helps allow the foot to breath featuring a snug, secure fit designed specifically to the help 'hug' your foot. ANTI BLISTER - Made with anti-abrasion fibres deep within the sock. Trialled and tested for long-distance running where rubbing is most common. EXPERIENCE THE LUXURY - Enjoy the comfort of our deluxe blend on your feet. HEXXEE 1.0 Socks are designed with four-yarn terry loops to create a supremely soft and supportive athletic sock. CIRCULATION BENEFITS - 15 mmHg compression level socks, which set the standard for healthy circulation to the foot. MATERIAL70% Dry fit Polyester, 20% Cotton and 10% Elastane WASHINGA single pair of HEXXEE socks have the ability to last for two years or longer when looked after and washed correctly. We recommend a machine wash in cold water no warmer than 30 degrees, or most preferred is a hand-wash in cold water to achieve the best results. HEXXEE socks can be pre-treated with fabric softener and stain remover but NOT bleach or boil, as this will damage your 1.0 HEXXEE socks. DRYING HEXXEEWe recommend hang drying HEXXEE socks.
-  Updated: 2026-10-28T01:44:38Z
+  Updated: 2026-12-15T12:47:27Z
   Vendor: HEXXEE
   Product Type: Surfing Unicorns Socks
   Availability: Available
@@ -1109,7 +1109,7 @@
     Availability: Available
     Price: £13.99 GBP
 - [Twinkle Stars](https://runwithfreedom.com/products/twinkle-stars): Twinkle Stars Another one of our subtle designs based on a white pair of socks with a super cute star design of varying sizes running throughout. Treat a pair to whoever's your little star! What makes HEXXEE 1.0 Socks unrivalled: SUPREME PROTECTION - Our socks have built-in arch support with plush cloud-like cushioning at the ankle and forefoot to help absorb impact, thus preventing impact bruising. FEEL THE DIFFERENCE - Enhanced airflow across the top of the foot helps allow the foot to breath featuring a snug, secure fit designed specifically to the help 'hug' your foot. ANTI BLISTER - Made with anti-abrasion fibres deep within the sock. Trialled and tested for long-distance running where rubbing is most common. EXPERIENCE THE LUXURY - Enjoy the comfort of our deluxe blend on your feet. HEXXEE 1.0 Socks are designed with four-yarn terry loops to create a supremely soft and supportive athletic sock. CIRCULATION BENEFITS - 15 mmHg compression level socks, which set the standard for healthy circulation to the foot. MATERIAL70% Dry fit Polyester, 20% Cotton and 10% Elastane WASHINGA single pair of HEXXEE socks have the ability to last for two years or longer when looked after and washed correctly. We recommend a machine wash in cold water no warmer than 30 degrees, or most preferred is a hand-wash in cold water to achieve the best results. HEXXEE socks can be pre-treated with fabric softener and stain remover but NOT bleach or boil, as this will damage your 1.0 HEXXEE socks. DRYING HEXXEEWe recommend hang drying HEXXEE socks.
-  Updated: 2026-10-28T01:44:39Z
+  Updated: 2026-12-15T12:47:29Z
   Vendor: HEXXEE
   Product Type: Twinkle Stars
   Availability: Available
@@ -1181,7 +1181,7 @@
     Availability: Available
     Price: £13.99 GBP
 - [Mini Fizzer](https://runwithfreedom.com/products/mini-fizzer): Mini Fizzer Following on from a favourite design, our funky vibrant style embodied in these super comfy socks. What makes HEXXEE 1.0 Socks unrivalled: SUPREME PROTECTION - Our socks have built-in arch support with plush cloud-like cushioning at the ankle and forefoot to help absorb impact, thus preventing impact bruising. FEEL THE DIFFERENCE - Enhanced airflow across the top of the foot helps allow the foot to breath featuring a snug, secure fit designed specifically to the help 'hug' your foot. ANTI BLISTER - Made with anti-abrasion fibres deep within the sock. Trialled and tested for long-distance running where rubbing is most common. EXPERIENCE THE LUXURY - Enjoy the comfort of our deluxe blend on your feet. HEXXEE 1.0 Socks are designed with four-yarn terry loops to create a supremely soft and supportive athletic sock. CIRCULATION BENEFITS - 15 mmHg compression level socks, which set the standard for healthy circulation to the foot. MATERIAL70% Dry fit Polyester, 20% Cotton and 10% Elastane WASHINGA single pair of HEXXEE socks have the ability to last for two years or longer when looked after and washed correctly. We recommend a machine wash in cold water no warmer than 30 degrees, or most preferred is a hand-wash in cold water to achieve the best results. HEXXEE socks can be pre-treated with fabric softener and stain remover but NOT bleach or boil, as this will damage your 1.0 HEXXEE socks. DRYING HEXXEEWe recommend hang drying HEXXEE socks.
-  Updated: 2026-10-28T01:44:39Z
+  Updated: 2026-12-15T12:47:29Z
   Vendor: HEXXEE
   Product Type: Mini Fizzer
   Availability: Available
@@ -1269,7 +1269,7 @@
     Availability: Available
     Price: £13.99 GBP
 - [Native Pattern](https://runwithfreedom.com/products/native-pattern): Native Pattern A vibrant native pattern to add a bit of colour to your style! What makes HEXXEE 1.0 Socks unrivalled: SUPREME PROTECTION - Our socks have built-in arch support with plush cloud-like cushioning at the ankle and forefoot to help absorb impact, thus preventing impact bruising. FEEL THE DIFFERENCE - Enhanced airflow across the top of the foot helps allow the foot to breathe featuring a snug, secure fit designed specifically to help 'hug' your foot. ANTI BLISTER - Made with anti-abrasion fibres deep within the sock. Trialled and tested for long-distance running where rubbing is most common. EXPERIENCE THE LUXURY - Enjoy the comfort of our deluxe blend on your feet. HEXXEE 1.0 Socks are designed with four-yarn terry loops to create a supremely soft and supportive athletic sock. CIRCULATION BENEFITS - 15 mmHg compression level socks, which set the standard for healthy circulation to the foot. MATERIAL70% Dry fit Polyester, 20% Cotton and 10% Elastane WASHINGA single pair of HEXXEE socks have the ability to last for two years or longer when looked after and washed correctly. We recommend a machine wash in cold water no warmer than 30 degrees, or most preferred is a hand-wash in cold water to achieve the best results. HEXXEE socks can be pre-treated with fabric softener and stain remover but NOT bleach or boil, as this will damage your 1.0 HEXXEE socks. DRYING HEXXEEWe recommend hang drying HEXXEE socks.
-  Updated: 2026-10-30T08:30:37Z
+  Updated: 2026-12-15T12:47:29Z
   Vendor: HEXXEE
   Product Type: Native Pattern
   Availability: Available
@@ -1355,7 +1355,7 @@
     Image: https://cdn.shopify.com/s/files/1/0971/8995/3866/files/Pink_467f54ad-2bf5-408f-95ce-b68aa8eb1bed-505899.jpg?v=1789040457
     Price: £13.99 GBP
 - [High Voltage](https://runwithfreedom.com/products/high-voltage): High Voltage Crank up that sock game of yours with these High Voltage socks. An eye-catching design now in black on grey or blue. What makes HEXXEE 1.0 Socks unrivalled: SUPREME PROTECTION - Our socks have built-in arch support with plush cloud-like cushioning at the ankle and forefoot to help absorb impact, thus preventing impact bruising. FEEL THE DIFFERENCE - Enhanced airflow across the top of the foot helps allow the foot to breathe featuring a snug, secure fit designed specifically to help 'hug' your foot. ANTI BLISTER - Made with anti-abrasion fibres deep within the sock. Trialled and tested for long-distance running where rubbing is most common. EXPERIENCE THE LUXURY - Enjoy the comfort of our deluxe blend on your feet. HEXXEE 1.0 Socks are designed with four-yarn terry loops to create a supremely soft and supportive athletic sock. CIRCULATION BENEFITS - 15 mmHg compression level socks, which set the standard for healthy circulation to the foot. MATERIAL70% Dry fit Polyester, 20% Cotton and 10% Elastane WASHINGA single pair of HEXXEE socks have the ability to last for two years or longer when looked after and washed correctly. We recommend a machine wash in cold water no warmer than 30 degrees, or most preferred is a hand-wash in cold water to achieve the best results. HEXXEE socks can be pre-treated with fabric softener and stain remover but NOT bleach or boil, as this will damage your 1.0 HEXXEE socks. DRYING HEXXEEWe recommend hang drying HEXXEE socks.
-  Updated: 2026-10-28T01:44:39Z
+  Updated: 2026-12-15T12:47:29Z
   Vendor: HEXXEE
   Product Type: High Voltage
   Availability: Available
@@ -1393,7 +1393,7 @@
     Image: https://cdn.shopify.com/s/files/1/0971/8995/3866/files/Skulls-801728.jpg?v=1789040484
     Price: £13.99 GBP
 - [Leopard Print](https://runwithfreedom.com/products/leopard-print): Leopard Print A pattern for those who really like to catch the eye. We've adapted and tweaked the print to make it our own and added some FUNKY colourways to go with it. - You can now buy a matching headband in our original leopard print here. What makes HEXXEE 1.0 Socks unrivalled: SUPREME PROTECTION - Our socks have built-in arch support with plush cloud-like cushioning at the ankle and forefoot to help absorb impact, thus preventing impact bruising. FEEL THE DIFFERENCE - Enhanced airflow across the top of the foot helps allow the foot to breathe featuring a snug, secure fit designed specifically to help 'hug' your foot. ANTI BLISTER - Made with anti-abrasion fibres deep within the sock. Trialled and tested for long-distance running where rubbing is most common. EXPERIENCE THE LUXURY - Enjoy the comfort of our deluxe blend on your feet. HEXXEE 1.0 Socks are designed with four-yarn terry loops to create a supremely soft and supportive athletic sock. CIRCULATION BENEFITS - 15 mmHg compression level socks, which set the standard for healthy circulation to the foot. MATERIAL70% Dry fit Polyester, 20% Cotton and 10% Elastane WASHINGA single pair of HEXXEE socks have the ability to last for two years or longer when looked after and washed correctly. We recommend a machine wash in cold water no warmer than 30 degrees, or most preferred is a hand-wash in cold water to achieve the best results. HEXXEE socks can be pre-treated with fabric softener and stain remover but NOT bleach or boil, as this will damage your 1.0 HEXXEE socks. DRYING HEXXEEWe recommend hang drying HEXXEE socks.
-  Updated: 2026-11-25T15:40:19Z
+  Updated: 2026-12-15T13:01:30Z
   Vendor: HEXXEE
   Product Type: Leopard Print Socks
   Availability: Available
@@ -1575,7 +1575,7 @@
     Image: https://cdn.shopify.com/s/files/1/0971/8995/3866/files/LeopardwithWhiteBackground-308918.jpg?v=1789040593
     Price: £13.99 GBP
 - [Lollipop Hearts](https://runwithfreedom.com/products/lollipop-hearts): Lollipop Hearts A 2.0 version of our lollipop socks which were turned out to be very popular. Now you have some with heart-shaped top :) What makes HEXXEE 1.0 Socks unrivalled: SUPREME PROTECTION - Our socks have built-in arch support with plush cloud-like cushioning at the ankle and forefoot to help absorb impact, thus preventing impact bruising. FEEL THE DIFFERENCE - Enhanced airflow across the top of the foot helps allow the foot to breath featuring a snug, secure fit designed specifically to the help 'hug' your foot. ANTI BLISTER - Made with anti-abrasion fibres deep within the sock. Trialled and tested for long-distance running where rubbing is most common. EXPERIENCE THE LUXURY - Enjoy the comfort of our deluxe blend on your feet. HEXXEE 1.0 Socks are designed with four-yarn terry loops to create a supremely soft and supportive athletic sock. CIRCULATION BENEFITS - 15 mmHg compression level socks, which set the standard for healthy circulation to the foot. MATERIAL70% Dry fit Polyester, 20% Cotton and 10% Elastane WASHINGA single pair of HEXXEE socks have the ability to last for two years or longer when looked after and washed correctly. We recommend a machine wash in cold water no warmer than 30 degrees, or most preferred is a hand-wash in cold water to achieve the best results. HEXXEE socks can be pre-treated with fabric softener and stain remover but NOT bleach or boil, as this will damage your 1.0 HEXXEE socks. DRYING HEXXEEWe recommend hang drying HEXXEE socks.
-  Updated: 2026-10-28T01:44:41Z
+  Updated: 2026-12-15T12:47:29Z
   Vendor: HEXXEE
   Product Type: Lollipop Hearts
   Availability: Available
@@ -1593,7 +1593,7 @@
     Availability: Available
     Price: £13.99 GBP
 - [Pizza Glitch](https://runwithfreedom.com/products/pizza-glitch): Pizza Glitch A traditional pizza slice but given a Lil HEXXEE twist! What makes HEXXEE 1.0 Socks unrivalled: SUPREME PROTECTION - Our socks have built-in arch support with plush cloud-like cushioning at the ankle and forefoot to help absorb impact, thus preventing impact bruising. FEEL THE DIFFERENCE - Enhanced airflow across the top of the foot helps allow the foot to breath featuring a snug, secure fit designed specifically to the help 'hug' your foot. ANTI BLISTER - Made with anti-abrasion fibres deep within the sock. Trialled and tested for long-distance running where rubbing is most common. EXPERIENCE THE LUXURY - Enjoy the comfort of our deluxe blend on your feet. HEXXEE 1.0 Socks are designed with four-yarn terry loops to create a supremely soft and supportive athletic sock. CIRCULATION BENEFITS - 15 mmHg compression level socks, which set the standard for healthy circulation to the foot. MATERIAL70% Dry fit Polyester, 20% Cotton and 10% Elastane WASHINGA single pair of HEXXEE socks have the ability to last for two years or longer when looked after and washed correctly. We recommend a machine wash in cold water no warmer than 30 degrees, or most preferred is a hand-wash in cold water to achieve the best results. HEXXEE socks can be pre-treated with fabric softener and stain remover but NOT bleach or boil, as this will damage your 1.0 HEXXEE socks. DRYING HEXXEEWe recommend hang drying HEXXEE socks.
-  Updated: 2026-10-28T01:44:40Z
+  Updated: 2026-12-15T12:47:29Z
   Vendor: HEXXEE
   Product Type: Pizza Glitch
   Availability: Available
@@ -1629,7 +1629,7 @@
     Availability: Available
     Price: £13.99 GBP
 - [Candy Floss Camo](https://runwithfreedom.com/products/candy-floss-camo): Candy Floss Camo A pair of Candy Floss camo socks. Spruce up your workout wardrobe with these unique camouflage socks. These are definitely an eye-catcher for those that like their colour combo's! What makes HEXXEE 1.0 Socks unrivalled: SUPREME PROTECTION - Our socks have built-in arch support with plush cloud-like cushioning at the ankle and forefoot to help absorb impact, thus preventing impact bruising. FEEL THE DIFFERENCE - Enhanced airflow across the top of the foot helps allow the foot to breath featuring a snug, secure fit designed specifically to the help 'hug' your foot. ANTI BLISTER - Made with anti-abrasion fibres deep within the sock. Trialled and tested for long-distance running where rubbing is most common. EXPERIENCE THE LUXURY - Enjoy the comfort of our deluxe blend on your feet. HEXXEE 1.0 Socks are designed with four-yarn terry loops to create a supremely soft and supportive athletic sock. CIRCULATION BENEFITS - 15 mmHg compression level socks, which set the standard for healthy circulation to the foot. MATERIAL70% Dry fit Polyester, 20% Cotton and 10% Elastane WASHINGA single pair of HEXXEE socks have the ability to last for two years or longer when looked after and washed correctly. We recommend a machine wash in cold water no warmer than 30 degrees, or most preferred is a hand-wash in cold water to achieve the best results. HEXXEE socks can be pre-treated with fabric softener and stain remover but NOT bleach or boil, as this will damage your 1.0 HEXXEE socks. DRYING HEXXEEWe recommend hang drying HEXXEE socks.
-  Updated: 2026-10-30T08:30:36Z
+  Updated: 2026-12-15T12:47:29Z
   Vendor: HEXXEE
   Product Type: Baby Blue/Pink Camo Socks
   Availability: Available
@@ -1665,7 +1665,7 @@
     Availability: Available
     Price: £13.99 GBP
 - [Marble Socks](https://runwithfreedom.com/products/marble-socks): Marble Socks These marble socks are one you simply cannot leave out. Possibly one of our coolest designs yet... full of colour and will definitely ensure you have the best socks out of all your friends! What makes HEXXEE 1.0 Socks unrivalled: SUPREME PROTECTION - Our socks have built-in arch support with plush cloud-like cushioning at the ankle and forefoot to help absorb impact, thus preventing impact bruising. FEEL THE DIFFERENCE - Enhanced airflow across the top of the foot helps allow the foot to breathe featuring a snug, secure fit designed specifically to help 'hug' your foot. ANTI BLISTER - Made with anti-abrasion fibres deep within the sock. Trialled and tested for long-distance running where rubbing is most common. EXPERIENCE THE LUXURY - Enjoy the comfort of our deluxe blend on your feet. HEXXEE 1.0 Socks are designed with four-yarn terry loops to create a supremely soft and supportive athletic sock. CIRCULATION BENEFITS - 15 mmHg compression level socks, which set the standard for healthy circulation to the foot. MATERIAL70% Dry fit Polyester, 20% Cotton and 10% Elastane WASHINGA single pair of HEXXEE socks have the ability to last for two years or longer when looked after and washed correctly. We recommend a machine wash in cold water no warmer than 30 degrees, or most preferred is a hand-wash in cold water to achieve the best results. HEXXEE socks can be pre-treated with fabric softener and stain remover but NOT bleach or boil, as this will damage your 1.0 HEXXEE socks. DRYING HEXXEEWe recommend hang drying HEXXEE socks.
-  Updated: 2026-11-25T15:40:09Z
+  Updated: 2026-12-15T13:01:49Z
   Vendor: HEXXEE
   Product Type: Marble Socks
   Availability: Available
@@ -1867,7 +1867,7 @@
     Availability: Available
     Price: £13.99 GBP
 - [Panda Socks](https://runwithfreedom.com/products/panda-socks): Panda Socks That Monday Panda Face. Panda's on a light colour ferny base. CUUUUTE! Fancy a matching headband? We got you covered. Panda headbands available!! What makes HEXXEE 1.0 Socks unrivalled: SUPREME PROTECTION - Our socks have built-in arch support with plush cloud-like cushioning at the ankle and forefoot to help absorb impact, thus preventing impact bruising. FEEL THE DIFFERENCE - Enhanced airflow across the top of the foot helps allow the foot to breathe featuring a snug, secure fit designed specifically to help 'hug' your foot. ANTI BLISTER - Made with anti-abrasion fibres deep within the sock. Trialled and tested for long-distance running where rubbing is most common. EXPERIENCE THE LUXURY - Enjoy the comfort of our deluxe blend on your feet. HEXXEE 1.0 Socks are designed with four-yarn terry loops to create a supremely soft and supportive athletic sock. CIRCULATION BENEFITS - 15 mmHg compression level socks, which set the standard for healthy circulation to the foot. MATERIAL70% Dry fit Polyester, 20% Cotton and 10% Elastane WASHINGA single pair of HEXXEE socks have the ability to last for two years or longer when looked after and washed correctly. We recommend a machine wash in cold water no warmer than 30 degrees, or most preferred is a hand-wash in cold water to achieve the best results. HEXXEE socks can be pre-treated with fabric softener and stain remover but NOT bleach or boil, as this will damage your 1.0 HEXXEE socks. DRYING HEXXEEWe recommend hang drying HEXXEE socks.
-  Updated: 2026-10-30T08:30:39Z
+  Updated: 2026-12-15T12:47:29Z
   Vendor: HEXXEE
   Product Type: Panda Socks
   Availability: Available
@@ -2001,7 +2001,7 @@
     Image: https://cdn.shopify.com/s/files/1/0971/8995/3866/files/Blue_90e58f72-5493-4092-b262-710902e8cbf8-583796.png?v=1787775659
     Price: £13.99 GBP
 - [Turtle Socks](https://runwithfreedom.com/products/turtle-socks): Turtle Socks Gimme some Finn, Noggin'...DUUUUUUDE! What makes HEXXEE 1.0 Socks unrivalled: SUPREME PROTECTION - Our socks have built-in arch support with plush cloud-like cushioning at the ankle and forefoot to help absorb impact, thus preventing impact bruising. FEEL THE DIFFERENCE - Enhanced airflow across the top of the foot helps allow the foot to breath featuring a snug, secure fit designed specifically to the help 'hug' your foot. ANTI BLISTER - Made with anti-abrasion fibres deep within the sock. Trialled and tested for long-distance running where rubbing is most common. EXPERIENCE THE LUXURY - Enjoy the comfort of our deluxe blend on your feet. HEXXEE 1.0 Socks are designed with four-yarn terry loops to create a supremely soft and supportive athletic sock. CIRCULATION BENEFITS - 15 mmHg compression level socks, which set the standard for healthy circulation to the foot. MATERIAL70% Dry fit Polyester, 20% Cotton and 10% Elastane WASHINGA single pair of HEXXEE socks have the ability to last for two years or longer when looked after and washed correctly. We recommend a machine wash in cold water no warmer than 30 degrees, or most preferred is a hand-wash in cold water to achieve the best results. HEXXEE socks can be pre-treated with fabric softener and stain remover but NOT bleach or boil, as this will damage your 1.0 HEXXEE socks. DRYING HEXXEEWe recommend hang drying HEXXEE socks.
-  Updated: 2026-10-28T01:44:42Z
+  Updated: 2026-12-15T12:47:29Z
   Vendor: HEXXEE
   Product Type: Turtle Socks
   Availability: Available
@@ -2039,7 +2039,7 @@
     Image: https://cdn.shopify.com/s/files/1/0971/8995/3866/files/b3414e9f-aa54-411c-8da9-9bc1b2ef039e-517849.jpg?v=1789040900
     Price: £13.99 GBP
 - [Graffiti Animation](https://runwithfreedom.com/products/graffiti-animation): Graffiti Animation Certainly one for those that like a bold and eyecatching design. We've taken inspo from street art, played with some colours and made it our own. These 3 designs are a must-have for both casually AND in the gym. What makes HEXXEE 1.0 Socks unrivalled: SUPREME PROTECTION - Our socks have built-in arch support with plush cloud-like cushioning at the ankle and forefoot to help absorb impact, thus preventing impact bruising. FEEL THE DIFFERENCE - Enhanced airflow across the top of the foot helps allow the foot to breathe featuring a snug, secure fit designed specifically to help 'hug' your foot. ANTI BLISTER - Made with anti-abrasion fibres deep within the sock. Trialled and tested for long-distance running where rubbing is most common. EXPERIENCE THE LUXURY - Enjoy the comfort of our deluxe blend on your feet. HEXXEE 1.0 Socks are designed with four-yarn terry loops to create a supremely soft and supportive athletic sock. CIRCULATION BENEFITS - 15 mmHg compression level socks, which set the standard for healthy circulation to the foot. MATERIAL70% Dry fit Polyester, 20% Cotton and 10% Elastane WASHINGA single pair of HEXXEE socks have the ability to last for two years or longer when looked after and washed correctly. We recommend a machine wash in cold water no warmer than 30 degrees, or most preferred is a hand-wash in cold water to achieve the best results. HEXXEE socks can be pre-treated with fabric softener and stain remover but NOT bleach or boil, as this will damage your 1.0 HEXXEE socks. DRYING HEXXEEWe recommend hang drying HEXXEE socks.
-  Updated: 2026-11-25T15:38:47Z
+  Updated: 2026-12-15T12:47:29Z
   Vendor: HEXXEE
   Product Type: Graffiti Socks
   Availability: Available
@@ -2213,7 +2213,7 @@
     Availability: Available
     Price: £13.99 GBP
 - [Avocado 2.0](https://runwithfreedom.com/products/avocado-2-0): Avocado 2.0 Socks A 2.0 spin on our 'avocuddle' socks... but this time, with MORE avocado! What makes HEXXEE 1.0 Socks unrivalled: SUPREME PROTECTION - Our socks have built-in arch support with plush cloud-like cushioning at the ankle and forefoot to help absorb impact, thus preventing impact bruising. FEEL THE DIFFERENCE - Enhanced airflow across the top of the foot helps allow the foot to breath featuring a snug, secure fit designed specifically to the help 'hug' your foot. ANTI BLISTER - Made with anti-abrasion fibres deep within the sock. Trialled and tested for long-distance running where rubbing is most common. EXPERIENCE THE LUXURY - Enjoy the comfort of our deluxe blend on your feet. HEXXEE 1.0 Socks are designed with four-yarn terry loops to create a supremely soft and supportive athletic sock. CIRCULATION BENEFITS - 15 mmHg compression level socks, which set the standard for healthy circulation to the foot. MATERIAL70% Dry fit Polyester, 20% Cotton and 10% Elastane WASHINGA single pair of HEXXEE socks have the ability to last for two years or longer when looked after and washed correctly. We recommend a machine wash in cold water no warmer than 30 degrees, or most preferred is a hand-wash in cold water to achieve the best results. HEXXEE socks can be pre-treated with fabric softener and stain remover but NOT bleach or boil, as this will damage your 1.0 HEXXEE socks. DRYING HEXXEEWe recommend hang drying HEXXEE socks.
-  Updated: 2026-10-28T01:44:43Z
+  Updated: 2026-12-15T12:47:29Z
   Vendor: HEXXEE
   Product Type: Avocado Socks
   Availability: Available
@@ -2249,7 +2249,7 @@
     Availability: Available
     Price: £13.99 GBP
 - [Flamingo Socks](https://runwithfreedom.com/products/flamingo-socks): Flamingo Socks Embrace your inner Flamingo! What makes HEXXEE 1.0 Socks unrivalled: SUPREME PROTECTION - Our socks have built-in arch support with plush cloud-like cushioning at the ankle and forefoot to help absorb impact, thus preventing impact bruising. FEEL THE DIFFERENCE - Enhanced airflow across the top of the foot helps allow the foot to breathe featuring a snug, secure fit designed specifically to help 'hug' your foot. ANTI BLISTER - Made with anti-abrasion fibres deep within the sock. Trialled and tested for long-distance running where rubbing is most common. EXPERIENCE THE LUXURY - Enjoy the comfort of our deluxe blend on your feet. HEXXEE 1.0 Socks are designed with four-yarn terry loops to create a supremely soft and supportive athletic sock. CIRCULATION BENEFITS - 15 mmHg compression level socks, which set the standard for healthy circulation to the foot. MATERIAL70% Dry fit Polyester, 20% Cotton and 10% Elastane WASHINGA single pair of HEXXEE socks have the ability to last for two years or longer when looked after and washed correctly. We recommend a machine wash in cold water no warmer than 30 degrees, or most preferred is a hand-wash in cold water to achieve the best results. HEXXEE socks can be pre-treated with fabric softener and stain remover but NOT bleach or boil, as this will damage your 1.0 HEXXEE socks. DRYING HEXXEEWe recommend hang drying HEXXEE socks.
-  Updated: 2026-10-28T01:44:44Z
+  Updated: 2026-12-15T12:47:29Z
   Vendor: HEXXEE
   Product Type: Flamingo Socks
   Availability: Available
@@ -2267,7 +2267,7 @@
     Availability: Available
     Price: £13.99 GBP
 - [90's Baby](https://runwithfreedom.com/products/90s-baby): 90's Baby A retro 90's vibe combined with a light blue tie dye background. We're talkin' rollerskates, cassettes, floppy disks, polaroids etc etc. You get the picture! What makes HEXXEE 1.0 Socks unrivalled: SUPREME PROTECTION - Our socks have built-in arch support with plush cloud-like cushioning at the ankle and forefoot to help absorb impact, thus preventing impact bruising. FEEL THE DIFFERENCE - Enhanced airflow across the top of the foot helps allow the foot to breath featuring a snug, secure fit designed specifically to the help 'hug' your foot. ANTI BLISTER - Made with anti-abrasion fibres deep within the sock. Trialled and tested for long-distance running where rubbing is most common. EXPERIENCE THE LUXURY - Enjoy the comfort of our deluxe blend on your feet. HEXXEE 1.0 Socks are designed with four-yarn terry loops to create a supremely soft and supportive athletic sock. CIRCULATION BENEFITS - 15 mmHg compression level socks, which set the standard for healthy circulation to the foot. MATERIAL70% Dry fit Polyester, 20% Cotton and 10% Elastane WASHINGA single pair of HEXXEE socks have the ability to last for two years or longer when looked after and washed correctly. We recommend a machine wash in cold water no warmer than 30 degrees, or most preferred is a hand-wash in cold water to achieve the best results. HEXXEE socks can be pre-treated with fabric softener and stain remover but NOT bleach or boil, as this will damage your 1.0 HEXXEE socks. DRYING HEXXEEWe recommend hang drying HEXXEE socks.
-  Updated: 2026-10-28T01:44:43Z
+  Updated: 2026-12-15T12:47:29Z
   Vendor: HEXXEE
   Product Type: 90's Baby
   Availability: Available
@@ -2321,7 +2321,7 @@
     Availability: Available
     Price: £13.99 GBP
 - [Tropical Funk](https://runwithfreedom.com/products/tropical-funk): Tropical Funk One of our most colourful designs yet, and one NOT to miss out on. Take ALL those summer vibes into winter! What makes HEXXEE 1.0 Socks unrivalled: SUPREME PROTECTION - Our socks have built-in arch support with plush cloud-like cushioning at the ankle and forefoot to help absorb impact, thus preventing impact bruising. FEEL THE DIFFERENCE - Enhanced airflow across the top of the foot helps allow the foot to breath featuring a snug, secure fit designed specifically to the help 'hug' your foot. ANTI BLISTER - Made with anti-abrasion fibres deep within the sock. Trialled and tested for long-distance running where rubbing is most common. EXPERIENCE THE LUXURY - Enjoy the comfort of our deluxe blend on your feet. HEXXEE 1.0 Socks are designed with four-yarn terry loops to create a supremely soft and supportive athletic sock. CIRCULATION BENEFITS - 15 mmHg compression level socks, which set the standard for healthy circulation to the foot. MATERIAL70% Dry fit Polyester, 20% Cotton and 10% Elastane WASHINGA single pair of HEXXEE socks have the ability to last for two years or longer when looked after and washed correctly. We recommend a machine wash in cold water no warmer than 30 degrees, or most preferred is a hand-wash in cold water to achieve the best results. HEXXEE socks can be pre-treated with fabric softener and stain remover but NOT bleach or boil, as this will damage your 1.0 HEXXEE socks. DRYING HEXXEEWe recommend hang drying HEXXEE socks.
-  Updated: 2026-10-28T01:44:45Z
+  Updated: 2026-12-15T12:47:29Z
   Vendor: HEXXEE
   Product Type: Tropical Funk
   Availability: Available
@@ -2397,7 +2397,7 @@
     Availability: Available
     Price: £13.99 GBP
 - [Tropical Palms](https://runwithfreedom.com/products/tropical-palms): Tropical Leaves Add some summer vibes to your style with these funky Tropical palms. What makes HEXXEE 1.0 Socks unrivalled: SUPREME PROTECTION - Our socks have built-in arch support with plush cloud-like cushioning at the ankle and forefoot to help absorb impact, thus preventing impact bruising. FEEL THE DIFFERENCE - Enhanced airflow across the top of the foot helps allow the foot to breath featuring a snug, secure fit designed specifically to the help 'hug' your foot. ANTI BLISTER - Made with anti-abrasion fibres deep within the sock. Trialled and tested for long-distance running where rubbing is most common. EXPERIENCE THE LUXURY - Enjoy the comfort of our deluxe blend on your feet. HEXXEE 1.0 Socks are designed with four-yarn terry loops to create a supremely soft and supportive athletic sock. CIRCULATION BENEFITS - 15 mmHg compression level socks, which set the standard for healthy circulation to the foot. MATERIAL70% Dry fit Polyester, 20% Cotton and 10% Elastane WASHINGA single pair of HEXXEE socks have the ability to last for two years or longer when looked after and washed correctly. We recommend a machine wash in cold water no warmer than 30 degrees, or most preferred is a hand-wash in cold water to achieve the best results. HEXXEE socks can be pre-treated with fabric softener and stain remover but NOT bleach or boil, as this will damage your 1.0 HEXXEE socks. DRYING HEXXEEWe recommend hang drying HEXXEE socks.
-  Updated: 2026-10-28T01:44:46Z
+  Updated: 2026-12-15T12:47:29Z
   Vendor: HEXXEE
   Product Type: Tropical Palms
   Availability: Available
@@ -2414,27 +2414,81 @@
   - [Mens: 9-11.5 UK / 9-12 US](https://runwithfreedom.com/products/tropical-palms?variant=63351076487498)
     Availability: Available
     Price: £13.99 GBP
-[List Continued](https://runwithfreedom.com/a/llms-agent/llms.txt?shop=3j8ask-e5.myshopify.com&type=PRODUCTS&cursor=eyJsYXN0X2lkIjoxNTk5ODUyOTAxMjA0MiwibGFzdF92YWx1ZSI6IjE1OTk4NTI5MDEyMDQyIn0%3D)
+- [Scribble Socks](https://runwithfreedom.com/products/scribble-socks): Scribble Socks We all used to love drawing with pastels as a kid, on tables or even on the pavement outside! We've got the classic HEXXEE logo on these fun pair of socks in a pastel scribble in pink, blue and even a odd-sock variation. What makes HEXXEE 1.0 Socks unrivalled: SUPREME PROTECTION - Our socks have built-in arch support with plush cloud-like cushioning at the ankle and forefoot to help absorb impact, thus preventing impact bruising. FEEL THE DIFFERENCE - Enhanced airflow across the top of the foot helps allow the foot to breath featuring a snug, secure fit designed specifically to the help 'hug' your foot. ANTI BLISTER - Made with anti-abrasion fibres deep within the sock. Trialled and tested for long-distance running where rubbing is most common. EXPERIENCE THE LUXURY - Enjoy the comfort of our deluxe blend on your feet. HEXXEE 1.0 Socks are designed with four-yarn terry loops to create a supremely soft and supportive athletic sock. CIRCULATION BENEFITS - 15 mmHg compression level socks, which set the standard for healthy circulation to the foot. MATERIAL70% Dry fit Polyester, 20% Cotton and 10% Elastane WASHINGA single pair of HEXXEE socks have the ability to last for two years or longer when looked after and washed correctly. We recommend a machine wash in cold water no warmer than 30 degrees, or most preferred is a hand-wash in cold water to achieve the best results. HEXXEE socks can be pre-treated with fabric softener and stain remover but NOT bleach or boil, as this will damage your 1.0 HEXXEE socks. DRYING HEXXEEWe recommend hang drying HEXXEE socks.
+  Updated: 2026-10-28T01:44:47Z
+  Vendor: HEXXEE
+  Product Type: Scribble Socks
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0971/8995/3866/files/ScribbleCollections.png?v=1789041166
+  - [Pink / Womens: 4-7 UK / 6-9 US](https://runwithfreedom.com/products/scribble-socks?variant=63351076520266)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0971/8995/3866/files/writingpink-982819.jpg?v=1789041175
+    Price: £13.99 GBP
+  - [Pink / Womens: 7.5-10 UK / 9.5-12 US](https://runwithfreedom.com/products/scribble-socks?variant=63351076553034)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0971/8995/3866/files/writingpink-982819.jpg?v=1789041175
+    Price: £13.99 GBP
+  - [Pink / Mens: 6-8.5 UK / 6-8.5 US](https://runwithfreedom.com/products/scribble-socks?variant=63351076585802)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0971/8995/3866/files/writingpink-982819.jpg?v=1789041175
+    Price: £13.99 GBP
+  - [Pink / Mens: 9-11.5 UK / 9-12 US](https://runwithfreedom.com/products/scribble-socks?variant=63351076618570)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0971/8995/3866/files/writingpink-982819.jpg?v=1789041175
+    Price: £13.99 GBP
+  - [Blue / Womens: 4-7 UK / 6-9 US](https://runwithfreedom.com/products/scribble-socks?variant=63351076651338)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0971/8995/3866/files/writingblue-623188.jpg?v=1789041183
+    Price: £13.99 GBP
+  - [Blue / Womens: 7.5-10 UK / 9.5-12 US](https://runwithfreedom.com/products/scribble-socks?variant=63351076684106)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0971/8995/3866/files/writingblue-623188.jpg?v=1789041183
+    Price: £13.99 GBP
+  - [Blue / Mens: 6-8.5 UK / 6-8.5 US](https://runwithfreedom.com/products/scribble-socks?variant=63351076716874)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0971/8995/3866/files/writingblue-623188.jpg?v=1789041183
+    Price: £13.99 GBP
+  - [Blue / Mens: 9-11.5 UK / 9-12 US](https://runwithfreedom.com/products/scribble-socks?variant=63351076749642)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0971/8995/3866/files/writingblue-623188.jpg?v=1789041183
+    Price: £13.99 GBP
+  - [Pink & Blue / Womens: 4-7 UK / 6-9 US](https://runwithfreedom.com/products/scribble-socks?variant=63351076782410)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0971/8995/3866/files/writingbluepink-851117.jpg?v=1789041191
+    Price: £13.99 GBP
+  - [Pink & Blue / Womens: 7.5-10 UK / 9.5-12 US](https://runwithfreedom.com/products/scribble-socks?variant=63351076815178)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0971/8995/3866/files/writingbluepink-851117.jpg?v=1789041191
+    Price: £13.99 GBP
+  - [Pink & Blue / Mens: 6-8.5 UK / 6-8.5 US](https://runwithfreedom.com/products/scribble-socks?variant=63351076847946)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0971/8995/3866/files/writingbluepink-851117.jpg?v=1789041191
+    Price: £13.99 GBP
+  - [Pink & Blue / Mens: 9-11.5 UK / 9-12 US](https://runwithfreedom.com/products/scribble-socks?variant=63351076880714)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0971/8995/3866/files/writingbluepink-851117.jpg?v=1789041191
+    Price: £13.99 GBP
+[List Continued](https://runwithfreedom.com/a/llms-agent/llms.txt?shop=3j8ask-e5.myshopify.com&type=PRODUCTS&cursor=eyJsYXN0X2lkIjoxNTk5ODUyOTA0NDgxMCwibGFzdF92YWx1ZSI6IjE1OTk4NTI5MDQ0ODEwIn0%3D)
 
 ## Collections
 
 - [Recommended products (Seguno)](https://runwithfreedom.com/collections/recommended-products-seguno): This collection was generated by the Seguno app for use in email marketing and is not available on any sales channels. By default, it is configured to show your best- products that are in stock and not free.
-  Updated: 2026-12-07T12:31:43Z
-  Total Products: 1262
+  Updated: 2026-12-15T12:34:51Z
+  Total Products: 1257
 - [All Products](https://runwithfreedom.com/collections/all-products): Shop Run With Freedom® premium running gear. Discover our bounce-free hydration vests, insoles, and gift cards. Free UK shipping & 2-Year Guarantee.
-  Updated: 2026-12-07T12:31:43Z
+  Updated: 2026-12-15T12:34:51Z
   Total Products: 893
 - [Enertor®](https://runwithfreedom.com/collections/enertor): Protect your joints and reduce pain with Enertor® insoles. Featuring advanced PX1 technology for maximum shock absorption and energy return. Shop now.
   Updated: 2026-10-27T11:25:33Z
   Total Products: 3
 - [HEXXEE®](https://runwithfreedom.com/collections/hexxee): Upgrade your workout with HEXXEE® performance socks. Made in the UK with DriFIT technology, reinforced impact zones, and unapologetically bold designs.
-  Updated: 2026-12-07T12:31:43Z
+  Updated: 2026-12-15T12:34:51Z
   Total Products: 888
-- [Purendure](https://runwithfreedom.com/collections/purendure)
-  Updated: 2026-09-15T08:52:11Z
+- [Purendure](https://runwithfreedom.com/collections/purendure): Shop Purendure natural energy gels and gel flasks for long runs and marathon training at Run With Freedom, UK.
+  Updated: 2026-12-15T12:46:51Z
   Total Products: 4
-- [Run With Freedom](https://runwithfreedom.com/collections/run-with-freedom): Premium hydration packs, technical vests, and training essentials engineered for endurance athletes. Explore the official Run With Freedom signature collection and find the exact tools you need to stay fueled, light, and focused on the road ahead.
-  Updated: 2026-11-29T12:28:48Z
+- [Run With Freedom](https://runwithfreedom.com/collections/run-with-freedom): Shop the Challenger running hydration vest: 500ml flask on your chest, zipped phone pocket, 225g, reflective. £39.99, free UK mainland delivery, 2-year guarantee.
+  Updated: 2026-12-15T12:23:36Z
   Total Products: 2
 - [KYMIRA Infrared Recovery Apparel](https://runwithfreedom.com/collections/kymira-infrared-recovery-apparel): Boost your recovery with KYMIRA infrared activewear at Run With Freedom. Shop clinically proven gear designed to accelerate muscle recovery for runners and triathletes.
   Updated: 2026-11-07T12:28:19Z
@@ -2446,188 +2500,158 @@
   Updated: 2026-11-19T12:26:21Z
   Total Products: 227
 - [Swole Panda Boxers](https://runwithfreedom.com/collections/swole-panda-boxers): Upgrade your essentials with Swole Panda bamboo boxers at Run With Freedom®. Shop ultra-soft, breathable men's underwear in classic colors and fun, quirky prints.
-  Updated: 2026-12-01T12:59:34Z
+  Updated: 2026-12-15T12:59:25Z
   Total Products: 28
 - [Swole Panda Belts](https://runwithfreedom.com/collections/swole-panda-belts): Shop the complete collection of Swole Panda woven belts at Run With Freedom®. Discover durable, colorful, and eco-friendly stretch belts for everyday style.
-  Updated: 2026-09-20T21:47:33Z
+  Updated: 2026-12-15T12:59:25Z
   Total Products: 48
 - [Swole Panda Beanies](https://runwithfreedom.com/collections/swole-panda-beanies): Shop the complete collection of Swole Panda beanie hats at Run With Freedom®. Discover sustainably crafted, ultra-soft, and warm beanies for everyday cold-weather style.
-  Updated: 2026-09-20T21:53:50Z
+  Updated: 2026-12-15T12:59:25Z
   Total Products: 7
 
 ## Blogs
 
 - [Guides](https://runwithfreedom.com/blogs/guides): Dive into the Run With Freedom® blog for ultimate running guides, training advice, and everything you need to know about our distraction-free running vests.
   - [Ditch the Bottle: The Ultimate Guide to Hands-Free Running & Hydration Vests](https://runwithfreedom.com/blogs/guides/handheld-vs-vest-why-you-should-run-hands-free-runwithfreedom): <p>Still clutching a plastic bottle on your 10k? You might be throwing off your gait. Here is why switching to a running vest is the quickest way to improve your form and comfort.</p>
-    Updated: 2026-09-10T11:22:43Z
+    Updated: 2026-12-15T12:46:56Z
     Author: Nicholas Hughes
-    Tags: Guides
+    Tags: Challenger Running Vest, Guides
   - [The Cockpit Strategy: How to Carry Energy Gels & Fuel | RunWithFreedom](https://runwithfreedom.com/blogs/guides/the-cockpit-strategy-how-to-fuel-your-run-without-breaking-stride): The Cockpit Strategy: How to Carry Energy Gels & Fuel | RunWithFreedom
-    Updated: 2026-09-10T11:22:49Z
+    Updated: 2026-12-15T12:46:57Z
     Author: Nicholas Hughes
-    Tags: BPA Free, Guides, Running Nutrition
-  - [Winter Marathon Training: Why You Need an Adjustable Running Harness (Not a Mesh Vest)](https://runwithfreedom.com/blogs/guides/winter-marathon-training-why-you-need-an-adjustable-running-harness-not-a-mesh-vest): <p>Training for the London, Manchester, or Brighton Marathon? Then you know the reality of UK training blocks: You aren't running in a singlet; you're running in a base layer, a thermal hoodie, and a waterproof shell.</p>
-    Updated: 2026-09-10T11:22:57Z
-    Author: Nicholas Hughes
-    Tags: Guides
+    Tags: BPA Free, Challenger Running Vest, Guides, Running Nutrition
   - [Why Your Next Best Run Might Happen Without a Watch](https://runwithfreedom.com/blogs/guides/why-your-next-best-run-might-happen-without-a-watch): <p>"Tired of data burnout? Discover why 'unplugged running' is the ultimate 2026 fitness hack for mental health and better biofeedback. Reclaim your stride today."</p>
-    Updated: 2026-01-28T17:14:50Z
+    Updated: 2026-12-15T12:47:00Z
     Author: Nicholas Hughes
-    Tags: Guides, Running
+    Tags: Challenger Running Vest, Guides, Running
   - [Run-Commute Guide 2026: Save 5+ Hours a Week & Ditch Traffic](https://runwithfreedom.com/blogs/guides/the-run-commute-revolution-how-to-buy-back-5-hours-of-your-week): Run-Commute Guide 2026: Save 5+ Hours a Week & Ditch Traffic
-    Updated: 2026-01-28T17:18:15Z
+    Updated: 2026-12-15T12:47:02Z
     Author: Nicholas Hughes
-    Tags: Guides, Running
+    Tags: Challenger Running Vest, Guides, Running
   - [The Anti-Burnout Run: How to Use Running for Nervous System Regulation](https://runwithfreedom.com/blogs/guides/the-anti-burnout-run-why-nervous-system-regulation-is-the-new-pr): The Anti-Burnout Run: How to Use Running for Nervous System Regulation
-    Updated: 2026-01-28T17:25:38Z
+    Updated: 2026-12-15T12:47:04Z
     Author: Nicholas Hughes
-    Tags: Guides, health, Running
+    Tags: Challenger Running Vest, Guides, health, Running
   - [Challenger Running Vest Review: Why 500ml Flasks are Best for Runners](https://runwithfreedom.com/blogs/guides/the-ultimate-guide-to-the-challenger-running-vest-why-a-500ml-flask-system-is-a-game-changer-for-every-runner): Challenger Running Vest Review: Why 500ml Flasks are Best for Runners
-    Updated: 2026-01-28T17:31:08Z
+    Updated: 2026-12-15T12:47:06Z
     Author: Nicholas Hughes
-    Tags: Guides, Running
+    Tags: Challenger Running Vest, Guides, Running
   - [You Don't Have to Start with Running – Walking Works Too](https://runwithfreedom.com/blogs/guides/you-dont-have-to-start-with-running-walking-is-the-perfect-first-step-toward-freedom-on-the-trails): You Don't Have to Start with Running – Walking Works Too
-    Updated: 2026-02-22T11:57:06Z
+    Updated: 2026-12-15T12:47:08Z
     Author: Nicholas Hughes
+    Tags: Challenger Running Vest, Guides
   - [How to Find Your "Flow State": Why Minimalist Gear Changes Everything](https://runwithfreedom.com/blogs/guides/how-to-find-your-flow-state-why-minimalist-gear-changes-everything): <p data-path-to-node="4,0">Stop fighting your gear and start finding your flow. Discover why "minimalist" hydration is the secret to a distraction-free run, and how the right vest setup can help your equipment completely disappear on your back. From hands-free tech storage to effortless hydration, it’s time to run with total freedom.</p>
-    Updated: 2026-03-31T19:52:36Z
+    Updated: 2026-12-15T12:47:09Z
     Author: Nicholas Hughes
-    Tags: Guides, Running
+    Tags: Challenger Running Vest, Guides, Running
   - [Soft Flasks vs. Hard Bottles: Which is Best for Long-Distance Running?](https://runwithfreedom.com/blogs/guides/soft-flasks-vs-hard-bottles-which-is-best-for-long-distance-running): <p data-path-to-node="25,0">Rigid bottles or collapsible flasks? Discover why the "soft flask revolution" is changing the game for long-distance runners. We break down the pros and cons of hydration gear and explain why the Challenger Vest uses a soft-flask system to eliminate noise and maximize comfort.</p>
-    Updated: 2026-04-06T21:31:26Z
+    Updated: 2026-12-15T12:47:11Z
     Author: Nicholas Hughes
-    Tags: flask, Guides, Running
+    Tags: Challenger Running Vest, flask, Guides, Running
   - [The 2-Year Rule: Why Most Running Gear Fails (And How to Make Yours Last)](https://runwithfreedom.com/blogs/guides/the-2-year-rule-why-most-running-gear-fails-and-how-to-make-yours-last): <p data-path-to-node="27,0">Tired of running gear that loses its fit after just one season? Discover why most vests fail and learn the simple maintenance tips that can double the life of your kit. Plus, see why we back every Challenger Running Vest with a 2-Year Guarantee—so you can focus on the run, not the replacement.</p>
 <p data-path-to-node="28"> </p>
-    Updated: 2026-04-11T21:42:23Z
+    Updated: 2026-12-15T12:47:13Z
     Author: Nicholas Hughes
     Tags: Challenger Running Vest, Guides, Running
   - [5 Habits to Master Running Consistency | Run With Freedom®](https://runwithfreedom.com/blogs/guides/running-consistency-tips): 5 Habits to Master Running Consistency | Run With Freedom®
-    Updated: 2026-04-21T21:11:01Z
+    Updated: 2026-12-15T12:47:14Z
     Author: Nicholas Hughes
     Tags: Challenger Running Vest, Guides, health, tips
   - [Why 'Easy' Miles Make You Faster: Aerobic Base Training Tips](https://runwithfreedom.com/blogs/guides/easy-miles-aerobic-base-training): Why 'Easy' Miles Make You Faster: Aerobic Base Training Tips
-    Updated: 2026-04-24T22:00:27Z
+    Updated: 2026-12-15T12:47:16Z
     Author: Nicholas Hughes
     Tags: Challenger Running Vest, Guides, health
-  - [The Best Running Vest Guide: Stop the Bounce | Run With Freedom](https://runwithfreedom.com/blogs/guides/running-vest-fit-guide-stop-bounce): The Best Running Vest Guide: Stop the Bounce | Run With Freedom
-    Updated: 2026-04-28T21:23:21Z
-    Author: Nicholas Hughes
-    Tags: BPA Free, Challenger Running Vest, flask, guide, Guides, vest
   - [Why the Best Marathon Training Gear is Minimalist | Run With Freedom®](https://runwithfreedom.com/blogs/guides/marathon-training-vs-race-day-gear): Why the Best Marathon Training Gear is Minimalist | Run With Freedom®
-    Updated: 2026-05-07T21:15:58Z
+    Updated: 2026-12-15T12:47:20Z
     Author: Nicholas Hughes
-    Tags: guide, marathon training, training
+    Tags: Challenger Running Vest, guide, Guides, marathon training, training
   - [How to Stop Your Running Vest from Bouncing & Chafing | Run With Freedom®](https://runwithfreedom.com/blogs/guides/how-to-stop-your-running-vest-from-chafing-and-bouncing-the-ultimate-fit-guide): How to Stop Your Running Vest from Bouncing & Chafing | Run With Freedom®
-    Updated: 2026-07-28T14:58:20Z
+    Updated: 2026-12-15T12:58:58Z
     Author: Nicholas Hughes
     Tags: Challenger Running Vest, guide, Guides
   - [Best Running Vest for iPhone Max & Samsung Ultra | Run With Freedom](https://runwithfreedom.com/blogs/guides/the-best-running-vests-for-oversized-phones-iphone-max-samsung-ultra-foldables-2026-guide): Best Running Vest for iPhone Max & Samsung Ultra | Run With Freedom
-    Updated: 2026-06-08T12:06:14Z
+    Updated: 2026-12-15T12:47:23Z
     Author: Nicholas Hughes
     Tags: Challenger Running Vest, guide, Guides
-  - [Hydration Running Vest Guide | Stay Fresh On Every Run | Run With Freedom®](https://runwithfreedom.com/blogs/guides/hydration-running-vests-fit-capacity-and-features): Hydration Running Vest Guide | Stay Fresh On Every Run | Run With Freedom®
-    Updated: 2026-09-10T11:23:03Z
-    Author: Run With Freedom®
   - [Lightweight Running Gear Guide: Move Freely | Run With Freedom®](https://runwithfreedom.com/blogs/guides/lightweight-running-gear-how-to-choose-faster-kit): Lightweight Running Gear Guide: Move Freely | Run With Freedom®
-    Updated: 2026-07-15T10:30:21Z
-    Author: Run With Freedom®
-  - [Adjustable Fit Running Vest Comfort & Freedom | Run With Freedom®](https://runwithfreedom.com/blogs/guides/how-to-dial-in-the-perfect-adjustable-fit-running-vest): Adjustable Fit Running Vest Comfort & Freedom | Run With Freedom®
-    Updated: 2026-09-10T11:23:10Z
-    Author: Run With Freedom®
-  - [Running Vest Buying Guide: Stop Bounce, Chafing & Bad Fits](https://runwithfreedom.com/blogs/guides/the-ultimate-running-vest-buying-guide-how-to-stop-bouncing-chafing-and-bad-fits): Running Vest Buying Guide: Stop Bounce, Chafing & Bad Fits
-    Updated: 2026-07-21T08:52:21Z
+    Updated: 2026-12-15T12:47:26Z
     Author: Nicholas Hughes
     Tags: Challenger Running Vest, Guides
   - [Long Distance Running Gear Checklist & Hydration Guide | Run With Freedom](https://runwithfreedom.com/blogs/guides/complete-long-distance-running-gear-checklist-half-marathon-to-ultra): Long Distance Running Gear Checklist & Hydration Guide | Run With Freedom
-    Updated: 2026-07-21T09:34:55Z
-    Author: Nicholas Hughes
-    Tags: Guides
-  - [Salomon Running Vest Alternative: Is a £120+ Vest Worth It? | Run With Freedom](https://runwithfreedom.com/blogs/guides/is-a-120-running-vest-really-worth-it-salomon-vs-run-with-freedom-challenger): Salomon Running Vest Alternative: Is a £120+ Vest Worth It? | Run With Freedom
-    Updated: 2026-07-21T09:47:40Z
+    Updated: 2026-12-15T12:47:30Z
     Author: Nicholas Hughes
     Tags: Challenger Running Vest, Guides
-  - [Best Running Hydration Vests UK | Challenger Vest Guide](https://runwithfreedom.com/blogs/guides/best-running-hydration-vests-uk): Best Running Hydration Vests UK | Challenger Vest Guide
-    Updated: 2026-09-07T21:15:31Z
+  - [Salomon Running Vest Alternative: Is a £120+ Vest Worth It? | Run With Freedom](https://runwithfreedom.com/blogs/guides/is-a-120-running-vest-really-worth-it-salomon-vs-run-with-freedom-challenger): Salomon Running Vest Alternative: Is a £120+ Vest Worth It? | Run With Freedom
+    Updated: 2026-12-15T12:47:32Z
     Author: Nicholas Hughes
+    Tags: Challenger Running Vest, Guides
   - [Winter Running Layering Guide & Vest Fit | Run With Freedom®](https://runwithfreedom.com/blogs/guides/cold-weather-running-gear-how-to-layer-up-without-overheating): Winter Running Layering Guide & Vest Fit | Run With Freedom®
-    Updated: 2026-07-21T13:57:50Z
+    Updated: 2026-12-15T12:59:32Z
     Author: Nicholas Hughes
+    Tags: Challenger Running Vest, Guides
   - [September UK Races 2026: Great North Run, Big Half & Gear | Run With Freedom®](https://runwithfreedom.com/blogs/guides/september-uk-running-races-2026-gear-guide): September UK Races 2026: Great North Run, Big Half & Gear | Run With Freedom®
-    Updated: 2026-07-21T14:05:54Z
+    Updated: 2026-12-15T12:47:37Z
     Author: Nicholas Hughes
-    Tags: Guides
+    Tags: Challenger Running Vest, Guides
   - [Best Running Hydration Vest UK Guide | Marathon Training Tips](https://runwithfreedom.com/blogs/guides/running-hydration-vest-marathon-training-guide): Best Running Hydration Vest UK Guide | Marathon Training Tips
-    Updated: 2026-09-10T11:23:17Z
+    Updated: 2026-12-15T12:59:33Z
     Author: Nicholas Hughes
     Tags: Challenger Running Vest, Guides
   - [HEXXEE Socks UK | The Ultimate Performance & Anti-Blister Guide](https://runwithfreedom.com/blogs/guides/the-ultimate-guide-to-hexxee-performance-socks-blister-protection-arch-support-bold-style): HEXXEE Socks UK | The Ultimate Performance & Anti-Blister Guide
-    Updated: 2026-08-31T20:51:27Z
+    Updated: 2026-12-15T12:47:39Z
     Author: Nicholas Hughes
-    Tags: guide, hexxee
-  - [Best Running Vest UK | Zero Bounce Hydration & Gear Guide](https://runwithfreedom.com/blogs/guides/ultimate-running-vest-guide-zero-bounce): Best Running Vest UK | Zero Bounce Hydration & Gear Guide
-    Updated: 2026-08-31T21:01:27Z
-    Author: Nicholas Hughes
-    Tags: Challenger Running Vest, guide
-  - [Race Day Gear Guide: Best Running Vests for Half-Marathons, Marathons & HYROX](https://runwithfreedom.com/blogs/guides/marathon-prep-running-vest-race-gear-guide): Race Day Gear Guide: Best Running Vests for Half-Marathons, Marathons & HYROX
-    Updated: 2026-08-31T21:01:17Z
-    Author: Nicholas Hughes
-    Tags: guide
-  - [Best Running Vest UK (2026) | Zero-Bounce Hydration & Gear Guide](https://runwithfreedom.com/blogs/guides/best-running-vests-uk-guide-challenger-vs-salomon): Best Running Vest UK (2026) | Zero-Bounce Hydration & Gear Guide
-    Updated: 2026-09-07T21:13:47Z
-    Author: Nicholas Hughes
-    Tags: Challenger Running Vest, Guides
-  - [Best Running Vests UK (2026 Guide) | Zero-Bounce & Best Value](https://runwithfreedom.com/blogs/guides/best-running-vests-in-the-uk-2026-buyer-s-guide-comparison): Best Running Vests UK (2026 Guide) | Zero-Bounce & Best Value
-    Updated: 2026-09-04T20:18:50Z
-    Author: Nicholas Hughes
-    Tags: Challenger Running Vest, Guides
+    Tags: Challenger Running Vest, guide, Guides, hexxee
   - [Great North Run Vest: The Challenger | Run With Freedom](https://runwithfreedom.com/blogs/guides/great-north-run-challenger-vest): Great North Run Vest: The Challenger | Run With Freedom
-    Updated: 2026-09-11T11:03:20Z
+    Updated: 2026-12-15T12:47:48Z
     Author: Nicholas Hughes
     Tags: Challenger Running Vest, Guides, Running, The Great North Run
   - [Cardiff Half Marathon Gear Guide: Beat the Course | Run With Freedom](https://runwithfreedom.com/blogs/guides/cardiff-half-marathon-running-gear-guide): <p>Heading to the Welsh capital for the Cardiff Half Marathon? Smash your PB with our complete gear guide featuring the Challenger Vest, HEXXEE anti-blister socks, and high-impact insoles.</p>
-    Updated: 2026-09-11T11:22:34Z
+    Updated: 2026-12-15T12:47:49Z
     Author: Nicholas Hughes
     Tags: Challenger Running Vest, Guides, marathon training, Running
   - [Royal Parks Half Marathon Gear Guide | Run With Freedom](https://runwithfreedom.com/blogs/guides/royal-parks-half-marathon-gear-guide): <p>Running through Hyde Park, Green Park, St James's Park, and Kensington Gardens? Master London's premier autumn half marathon with our complete mile-by-mile course breakdown and Run With Freedom gear guide.</p>
-    Updated: 2026-09-11T11:54:17Z
+    Updated: 2026-12-15T12:47:51Z
     Author: Nicholas Hughes
     Tags: Challenger Running Vest, guide, Guides, marathon training, Running
   - [Great South Run Gear Guide: Portsmouth 10 Mile Course Strategy](https://runwithfreedom.com/blogs/guides/great-south-run-gear-guide): <p>Tackling Europe's premier 10-mile road race through Portsmouth Historic Dockyard and the wind-swept Southsea Seafront? Master the course with our mile-by-mile breakdown and Run With Freedom gear guide.</p>
-    Updated: 2026-09-11T11:55:41Z
+    Updated: 2026-12-15T12:47:54Z
     Author: Nicholas Hughes
     Tags: Challenger Running Vest, Guides, marathon training, Running
   - [The Complete UK Running Race & Marathon Calendar (2026)](https://runwithfreedom.com/blogs/guides/uk-running-races-and-marathons-2026): <p><meta charset="utf-8">Discover the ultimate 2026 UK running calendar featuring the best marathons, half marathons, and trail runs. Plus, our essential race-day gear guide.</p>
-    Updated: 2026-09-27T21:30:29Z
+    Updated: 2026-12-15T12:47:56Z
     Author: Nicholas Hughes
-    Tags: Guides, race events
+    Tags: Challenger Running Vest, Guides, race events
+  - [Christmas Gifts for Runners in the UK Under £50 (2026 Guide) | Run With Freedom](https://runwithfreedom.com/blogs/guides/christmas-gifts-for-runners-uk-under-50): Christmas Gifts for Runners in the UK Under £50 (2026 Guide) | Run With Freedom
+    Updated: 2026-12-15T11:22:24Z
+    Author: Nicholas Hughes
+    Tags: Challenger Running Vest, Christmas gifts for runners, gifts under £50, Guides, hydration vest, marathon training, running gifts UK
 
 ## Store Pages
 
 - [Contact Run With Freedom® | UK Customer Support & Enquiries](https://runwithfreedom.com/pages/contact): 
   Updated: 2026-04-16T21:32:58Z
-- [2-Year Guarantee](https://runwithfreedom.com/pages/2-year-guarantee): The Run With Freedom 2-Year Guarantee Last Updated: 14/01/2026 At Run With Freedom, we build gear to handle the rigours of marathon training and un...
-  Updated: 2026-01-14T13:46:35Z
-- [Pre-Order: Challenger Running Vest + 500ml Flask (Ships May 2026)](https://runwithfreedom.com/pages/pre-order): 
-  Updated: 2026-02-17T12:55:55Z
+- [2-Year Guarantee | Challenger Running Vest | Run With Freedom](https://runwithfreedom.com/pages/2-year-guarantee): The Run With Freedom 2-Year Guarantee Last Updated: 14/01/2026 At Run With Freedom, we build gear to handle the rigours of marathon training and un...
+  Updated: 2026-12-15T12:18:10Z
+- [Challenger Running Vest + 500ml Flask | Run With Freedom](https://runwithfreedom.com/pages/pre-order): 
+  Updated: 2026-12-15T12:22:39Z
 - [Shop now. Pay with Klarna. | Run With Freedom®](https://runwithfreedom.com/pages/klarna): 
   Updated: 2026-03-03T11:43:35Z
 - [About Us | Run With Freedom®](https://runwithfreedom.com/pages/about-us): 
   Updated: 2026-04-15T21:11:42Z
 - [Care & Longevity Guide | Run With Freedom® Hydration Gear](https://runwithfreedom.com/pages/product-care): 
   Updated: 2026-04-16T20:39:18Z
-- [Collabs](https://runwithfreedom.com/pages/collab)
-  Updated: 2026-06-15T20:13:19Z
+- [Collaborate With Run With Freedom | Running Creators & Events](https://runwithfreedom.com/pages/collab): 
+  Updated: 2026-12-15T12:21:59Z
 - [Salomon Running Vest Alternative | Run With Freedom](https://runwithfreedom.com/pages/salomon-running-vest-alternative): 
   Updated: 2026-09-04T15:02:12Z
-- [Harrier Trail Running Vest Alternative | Run With Freedom](https://runwithfreedom.com/pages/harrier-running-vest-alternative): 
-  Updated: 2026-09-04T14:40:07Z
+- [Harrier Running Vest Alternative | Run With Freedom](https://runwithfreedom.com/pages/harrier-running-vest-alternative): 
+  Updated: 2026-12-15T12:22:13Z
 - [CamelBak Running Vest Alternative | Run With Freedom UK](https://runwithfreedom.com/pages/camelbak-running-vest-alternative): 
   Updated: 2026-09-04T14:44:59Z
-- [Best Running Vest for Large Phones (iPhone Pro Max / Ultra) | RWF](https://runwithfreedom.com/pages/best-running-vest-for-large-phones): 
-  Updated: 2026-09-04T14:49:56Z
-- [Best Value Running Vest UK (2026 Guide) | Run With Freedom](https://runwithfreedom.com/pages/best-uk-running-vest-guide): 
-  Updated: 2026-09-04T15:05:40Z
+- [Best Running Vest for Large Phones | Run With Freedom](https://runwithfreedom.com/pages/best-running-vest-for-large-phones): 
+  Updated: 2026-12-15T12:22:19Z
+- [Best Running Vest UK Guide | Run With Freedom](https://runwithfreedom.com/pages/best-uk-running-vest-guide): 
+  Updated: 2026-12-15T12:22:27Z
 
 ## Policies
 
