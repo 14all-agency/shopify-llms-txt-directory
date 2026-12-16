@@ -6,7 +6,7 @@
 - Timezone: America/New_York
 - Created At: 2026-04-29T19:10:10Z
 - Contact Email: info@opelleskin.com
-- Updated At: 2026-12-08T01:35:00.737Z
+- Updated At: 2026-12-16T01:40:16.128Z
 
 ## Products
 
@@ -18,7 +18,7 @@
   Image: https://cdn.shopify.com/s/files/1/0818/5774/1029/files/opelle-vitamin-c-ferulic-serum-2.jpg?v=1792432663
   Price: $95.00 USD
 - [Triple Peptide + Copper Serum | Firming Night Serum | Opélle](https://opelleskin.com/products/triple-peptide-copper-serum): A pharmacist-developed peptide and copper serum for smoother, firmer-looking skin. Use each evening. 30 ml, also available by subscription.
-  Updated: 2026-11-16T13:47:33Z
+  Updated: 2026-12-14T22:29:15Z
   Vendor: Opélle
   Product Type: Serum
   Availability: Available
@@ -46,7 +46,7 @@
     Availability: Available
     Price: $250.00 USD
 - [The Opélle Duo | Vitamin C & Peptide Serum Set](https://opelleskin.com/products/the-opelle-duo): Vitamin C + Ferulic for mornings, Triple Peptide + Copper for evenings. Two pharmacist-developed serums for brighter, firmer-looking skin.
-  Updated: 2026-11-16T13:48:29Z
+  Updated: 2026-12-14T22:29:25Z
   Vendor: Opélle
   Product Type: Serum
   Availability: Available
@@ -56,7 +56,7 @@
 ## Collections
 
 - [Shop All](https://opelleskin.com/collections/all)
-  Updated: 2026-11-16T13:48:30Z
+  Updated: 2026-12-15T12:23:16Z
   Total Products: 4
 
 ## Store Pages
