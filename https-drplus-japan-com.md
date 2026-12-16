@@ -6,7 +6,7 @@
 - Timezone: Asia/Tokyo
 - Created At: 2022-09-30T02:43:56Z
 - Contact Email: help@drplus-usa.com
-- Updated At: 2026-12-08T00:42:13.662Z
+- Updated At: 2026-12-16T00:35:43.797Z
 
 ## Products
 
@@ -292,6 +292,12 @@
     Author: Dr.Plus Formula
   - [ジュース用粉末の選び方と使い方｜カムカムパウダーをダマなくおいしく楽しむコツ](https://drplus-japan.com/blogs/ブログ/ジュース用粉末の選び方と飲み方-成分で失敗しない)
     Updated: 2026-12-05T00:00:04Z
+    Author: Dr.Plus Formula
+  - [リポソームビタミンCカプセル活用法](https://drplus-japan.com/blogs/ブログ/リポソームビタミンcカプセルの効果的な活用法): リポソームビタミンCカプセル活用法
+    Updated: 2026-12-10T00:00:05Z
+    Author: Dr.Plus Formula
+  - [吸収率の高いビタミンCの選び方｜形状・成分表示・摂り方のポイントを解説](https://drplus-japan.com/blogs/ブログ/吸収率を高めるビタミンcの選び方と摂取法)
+    Updated: 2026-12-13T00:30:00Z
     Author: Dr.Plus Formula
 
 ## Store Pages
