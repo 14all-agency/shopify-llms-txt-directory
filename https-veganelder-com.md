@@ -6,12 +6,12 @@
 - Timezone: America/Los_Angeles
 - Created At: 2025-06-09T18:02:34Z
 - Contact Email: beepeewms@gmail.com
-- Updated At: 2026-12-08T01:26:52.040Z
+- Updated At: 2026-12-16T01:08:06.296Z
 
 ## Products
 
 - [Freeze Dried Sour Skittles Candy  | 4oz](https://veganelder.com/products/freeze-dried-sour-skittled-candy): Try the original Sour Skittles but freeze dried! Light, crunchy, and intensely flavored. Perfect vegan treat in resealable 4oz bags. Skittles that melt in your mouth!
-  Updated: 2026-11-27T23:33:46Z
+  Updated: 2026-12-14T08:16:56Z
   Vendor: My Store
   Product Type: 
   Availability: Available
@@ -25,7 +25,7 @@
   Image: https://cdn.shopify.com/s/files/1/0934/2418/9737/files/Holiday_Feast_Protein_Strips_2_servings.jpg?v=1778000075
   Price: $12.50 USD
 - [Taco Style Protein Strips - Vegan Freeze Dried Soy Curls | 2 Servings](https://veganelder.com/products/taco-style-protein-strips): Vegan jerky alternative & plant-based protein snack! Eat dry like jerky or rehydrate in 5 min. Freeze-dried soy curls, taco flavor. Perfect for backpacking, emergency food & quick meals.
-  Updated: 2026-11-23T00:28:25Z
+  Updated: 2026-12-13T06:04:46Z
   Vendor: VeganElder's Freeze Dried Pantry
   Product Type: Plant Protein Strips and Jerky Alternative
   Availability: Available
@@ -66,14 +66,14 @@
   Image: https://cdn.shopify.com/s/files/1/0934/2418/9737/files/BCB400B2-F3FF-4135-854A-66F783095B37.jpg?v=1759618880
   Price: $10.50 USD
 - [Rustic Mashed Potatoes Freeze Dried 2 Servings](https://veganelder.com/products/rustic-mashed-potatoes-freeze-dried): Wholesome Rustic Mashed Potatoes (Freeze-Dried) - just add water for a vegan, no-fat 2-serving side with rustic texture, ideal for camping or emergencies.
-  Updated: 2026-12-06T16:45:01Z
+  Updated: 2026-12-09T16:36:56Z
   Vendor: VeganElder's Freeze Dried Pantry
   Product Type: Side Dishes
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0934/2418/9737/files/E1007FD7-B751-4186-A0E0-33937CF5C018.jpg?v=1763062423
   Price: $8.50 USD
 - [Barbecue Protein Strips - Vegan Freeze Dried Soy Curls | 2 Servings](https://veganelder.com/products/barbecue-protein-strips-2-servings): Vegan jerky alternative & plant-based protein snack! Eat dry like jerky or rehydrate in 5 min. Freeze-dried soy curls, BBQ flavor. Perfect for backpacking, emergency food & quick meals.
-  Updated: 2026-11-20T19:36:58Z
+  Updated: 2026-12-13T06:04:46Z
   Vendor: VeganElder's Freeze Dried Pantry
   Product Type: Plant Protein Strips and Jerky Alternative
   Availability: Available
@@ -87,7 +87,7 @@
   Image: https://cdn.shopify.com/s/files/1/0934/2418/9737/files/DF222FD2-8761-437E-BDAA-0FDD7C1F5F3C.jpg?v=1789403937
   Price: $6.50 USD
 - [VeganElder's Plant-Based Mug - 11oz Ceramic Coffee Mug - VeganElder's Freeze Dried Pantry](https://veganelder.com/products/veganelders-freeze-dried-pantry-mug-11oz-ceramic): Show your plant-based pride with our 11oz ceramic mug featuring the VeganElder's logo. Perfect for coffee, tea, or camping. First item in our new merch collection.
-  Updated: 2026-11-16T23:45:25Z
+  Updated: 2026-12-13T06:04:46Z
   Vendor: VeganElder's Freeze Dried Pantry
   Product Type: Merhandise
   Availability: Available
@@ -122,7 +122,7 @@
   Image: https://cdn.shopify.com/s/files/1/0934/2418/9737/files/Italian_Sausage_Protein_Strips_from_Jar.jpg?v=1778516848
   Price: $7.00 USD
 - [Italian Sausage Protein Strips - Vegan Freeze Dried Soy Curls | 2 Servings](https://veganelder.com/products/italian-sausage-protein-strips-2-servings): Vegan jerky alternative & plant-based protein snack! Eat dry like jerky or rehydrate in 5 min. Freeze-dried soy curls, Italian sausage flavor. Perfect for backpacking & meal prep.
-  Updated: 2026-11-15T03:36:17Z
+  Updated: 2026-12-13T06:04:47Z
   Vendor: VeganElder's Freeze Dried Pantry
   Product Type: Plant Protein Strips and Jerky Alternative
   Availability: Available
@@ -195,31 +195,31 @@
 ## Collections
 
 - [Home Page](https://veganelder.com/collections/frontpage): Shop premium freeze-dried vegan foods, plant-based protein strips, and delicious treats. Perfect for emergency prep, camping, and quick healthy meals.
-  Updated: 2026-11-15T12:25:27Z
+  Updated: 2026-12-13T12:30:13Z
   Total Products: 8
 - [Freeze Dried Ready to Eat](https://veganelder.com/collections/freez-dried-and-ready-to-eat-meals): Instant vegan protein meals ready in 5 minutes! Freeze-dried soy curls perfect for camping, emergency food storage, and busy weeknight dinners.
-  Updated: 2026-11-15T12:25:27Z
+  Updated: 2026-12-13T12:30:13Z
   Total Products: 8
 - [All](https://veganelder.com/collections/all): Shop all freeze-dried vegan products from VeganElder's Freeze Dried Pantry. Browse our complete selection of delicious freeze-dried treats.
-  Updated: 2026-12-07T12:24:45Z
+  Updated: 2026-12-14T12:24:26Z
   Total Products: 42
 - [Veganelder's Freeze Dried Sides](https://veganelder.com/collections/veganelders-freeze-dried-sides): 🍽️ Veganelder's Freeze Dried Sides Welcome to the ultimate collection of pantry staples and quick-prep solutions! Veganelder's Freeze Dried Sides offers wholesome, flavorful side dishes that are perfect for any lifestyle—from busy weeknights to back-country adventures and reliable emergency food storage. Convenience Meets Quality We take simple, clean ingredients and use the advanced technique of freeze drying to lock in the freshest flavor and peak nutritional value. Just add hot water, and in minutes, you have a perfectly prepared, hearty side dish ready to serve. Why Choose Veganelder's Freeze Dried Sides? ⚡ Ready in Minutes: The fastest way to get quality food on the table. 🌱 100% Plant-Based: Every item in this category is naturally vegan and made with clean ingredients. 🚫 No Added Oil or Fat: Focus on healthy, whole-food ingredients. ⏳ Incredible Shelf Life: An essential addition to your emergency food supply or prepper pantry. 🏞️ Trail Ready: Lightweight, nutrient-dense options perfect for camping and backpacking food. Current Favorites (And More to Come!) Explore our current lineup, including the hearty, whole-food Rustic Mashed Potatoes (made with the peel on for texture!) and our essential Fluffy White Rice. Check back often as we expand our selection of wholesome, freeze-dried vegetables, grains, and other quick-prep staples!
-  Updated: 2026-12-07T12:24:45Z
+  Updated: 2026-12-09T12:26:44Z
   Total Products: 7
 - [Freeze Dried Snacks](https://veganelder.com/collections/freeze-dried-snacks): Shop freeze-dried vegan snacks — sweet, savory, and shelf-stable. Perfect for hiking, emergency prep, and everyday plant-based snacking.
-  Updated: 2026-11-30T22:18:53Z
+  Updated: 2026-12-14T12:24:26Z
   Total Products: 14
 - [Merchandise](https://veganelder.com/collections/merchandise): Shop VeganElder's branded merchandise including mugs, apparel, and gear. Show your plant-based pride and support wholesome freeze-dried nutrition for adventurers.
-  Updated: 2026-10-29T17:11:32Z
+  Updated: 2026-12-13T12:30:13Z
   Total Products: 6
 - [Protein Strips](https://veganelder.com/collections/protein-strips): Shop our freeze-dried protein strips made from Butler Foods Soy Curls. Lightweight, shelf-stable, plant-based protein perfect for backpacking, emergency food, and meal prep.
-  Updated: 2026-11-15T12:25:27Z
+  Updated: 2026-12-13T12:30:13Z
   Total Products: 21
 - [Freeze Dried Candy and Sweets](https://veganelder.com/collections/freeze-dried-candy-and-sweets): We've curated a selection of plant based candy and sweets for your enjoyment!
-  Updated: 2026-11-30T22:18:53Z
+  Updated: 2026-12-14T12:24:26Z
   Total Products: 9
 - [Side Dishes](https://veganelder.com/collections/side-dishes): Our plant based side dishes like Rustic Mashed Potatoes and Green beans are all prepared without oil or preservatives. They are shelf stable and ready to eat.
-  Updated: 2026-12-07T12:24:45Z
+  Updated: 2026-12-09T12:26:44Z
   Total Products: 9
 
 ## Blogs
@@ -336,7 +336,7 @@
 ## Policies
 
 - [Privacy Policy](https://veganelder.com/policies/privacy-policy)
-  Updated: 2026-10-30T15:10:54Z
+  Updated: 2026-12-15T17:36:54Z
 - [Shipping Policy](https://veganelder.com/policies/shipping-policy)
   Updated: 2025-11-04T22:40:59Z
 - [Refund Policy](https://veganelder.com/policies/refund-policy)
