@@ -6,7 +6,7 @@
 - Timezone: America/Chicago
 - Created At: 2025-10-22T16:28:59Z
 - Contact Email: ArtDog@ArtDogs.co
-- Updated At: 2026-12-08T01:31:19.971Z
+- Updated At: 2026-12-16T01:13:33.929Z
 
 ## Products
 
@@ -504,11 +504,11 @@
     Availability: Available
     Price: $379.00 USD
 - [Bird House 7](https://artdogs.net/products/bird-house-24): Artwork provenance: This design comes from John Robert Hermann’s Milieu series (2015). Fluid and beautiful draped scarves are the perfect way to dress up any outfit and wear art where you go: very soft on hand, vibrant colors, a perfect mix of durability and beauty.Our fabrics get made in a factory with OEKO-TEX certification for standardized and safe working conditions. All made in North America. Machine wash in cold water with ¼ cup of vinegar and 2 teaspoons of salt. Fill the washing machine with water (no ecocycle). Machine dry delicate or hang to dry. Can be ironed using the silk setting. Do not bleach. Can be drycleaned.About the Art Bird House 7 brings a sense of lift, movement, and open space to this square scarf. Adapted from original fine art by John Robert Hermann, the composition becomes part of the silhouette, allowing details to shift with the drape, shape, and movement of the piece. Created for collectors who believe art should be lived with—not left on the wall, this design reflects ArtDogs’ art-first approach to wearable expression. Cotton/Silk Bandana: Adds a cotton/silk fabric choice to the square scarf range, including a new 21" × 21" size available exclusively in Cotton/Silk Bandana. Existing square scarf fabric and size options remain.
-  Updated: 2026-11-28T06:28:08Z
+  Updated: 2026-12-15T13:53:30Z
   Vendor: ArtDogs LLC
   Product Type: Square Scarf
   Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0626/3242/7623/files/artdogs-bird-house-7-square-scarf-p95063911-image-01-featured.png?v=1787799619
+  Image: https://cdn.shopify.com/s/files/1/0626/3242/7623/files/artdogs-bird-house-7-labrador-garden.png?v=1797300852
   - [Silk Habotai / 16" x 16"](https://artdogs.net/products/bird-house-24?variant=41825875918951)
     Availability: Available
     Price: $99.00 USD
@@ -774,11 +774,11 @@
     Availability: Available
     Price: $109.00 USD
 - [Beauty Behind the Veil](https://artdogs.net/products/beauty-behind-the-veil-2): Artwork provenance: This design comes from John Robert Hermann’s Milieu series (2015). Fluid and beautiful draped scarves are the perfect way to dress up any outfit and wear art where you go: very soft on hand, vibrant colors, a perfect mix of durability and beauty.Our fabrics get made in a factory with OEKO-TEX certification for standardized and safe working conditions. All made in North America. Machine wash in cold water with ¼ cup of vinegar and 2 teaspoons of salt. Fill the washing machine with water (no ecocycle). Machine dry delicate or hang to dry. Can be ironed using the silk setting. Do not bleach. Can be drycleaned.About the Art Beauty Behind the Veil brings depth, mystery, and layered atmosphere to this square scarf. Adapted from original fine art by John Robert Hermann, the composition becomes part of the silhouette, allowing details to shift with the drape, shape, and movement of the piece. Created for collectors who believe art should be lived with—not left on the wall, this design reflects ArtDogs’ art-first approach to wearable expression. Cotton/Silk Bandana: Adds a cotton/silk fabric choice to the square scarf range, including a new 21" × 21" size available exclusively in Cotton/Silk Bandana. Existing square scarf fabric and size options remain.
-  Updated: 2026-11-28T06:28:10Z
+  Updated: 2026-12-11T20:37:11Z
   Vendor: ArtDogs LLC
   Product Type: Square Scarf
   Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0626/3242/7623/files/artdogs-beauty-behind-the-veil-square-scarf-p60010087-image-01-featured.png?v=1787797250
+  Image: https://cdn.shopify.com/s/files/1/0626/3242/7623/files/artdogs-beauty-behind-the-veil-square-scarf-01-dog-cover.png?v=1796968352
   - [Silk Habotai / 16" x 16"](https://artdogs.net/products/beauty-behind-the-veil-2?variant=41825963737191)
     Availability: Available
     Price: $99.00 USD
@@ -1044,11 +1044,11 @@
     Availability: Available
     Price: $109.00 USD
 - [Afterlife](https://artdogs.net/products/afterlife-1): Fluid and beautiful draped scarves are the perfect way to dress up any outfit and wear art where you go: very soft on hand, vibrant colors, a perfect mix of durability and beauty. The light weight sik scarves are the perfect accessory to give your travel wardrobe the trends and styles, adding the extra wearable miles necessary for travel attire! Our fabrics are made in a factory with OEKO-TEX certification for standardized and safe working conditions. All are made in North America. Cotton/Silk Bandana: Adds a cotton/silk fabric choice to the square scarf range, including a new 21" × 21" size available exclusively in Cotton/Silk Bandana. Existing square scarf fabric and size options remain.
-  Updated: 2026-11-28T06:28:11Z
+  Updated: 2026-12-11T09:49:55Z
   Vendor: ArtDogs LLC
   Product Type: Square Scarf
   Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0626/3242/7623/files/archived-incorrect-afterlife-square-scarf-01-2026-08-29.png?v=1787967223
+  Image: https://cdn.shopify.com/s/files/1/0626/3242/7623/files/artdogs-afterlife-square-scarf-dog-companion.png?v=1796939319
   - [Silk Habotai / 16" x 16"](https://artdogs.net/products/afterlife-1?variant=41825967210599)
     Availability: Available
     Price: $99.00 USD
@@ -1179,11 +1179,11 @@
     Availability: Available
     Price: $109.00 USD
 - [Bird House 2](https://artdogs.net/products/bird-house-25): Artwork provenance: This design comes from John Robert Hermann’s Milieu series (2015). Fluid and beautiful draped scarves are the perfect way to dress up any outfit and wear art where you go: very soft on hand, vibrant colors, a perfect mix of durability and beauty. The light weight sik scarves are the perfect accessory to give your travel wardrobe the trends and styles, adding the extra wearable miles necessary for travel attire! Our fabrics are made in a factory with OEKO-TEX certification for standardized and safe working conditions. All are made in North America.About the Art Bird House 2 brings a sense of lift, movement, and open space to this square scarf. Adapted from original fine art by John Robert Hermann, the composition becomes part of the silhouette, allowing details to shift with the drape, shape, and movement of the piece. Created for collectors who believe art should be lived with—not left on the wall, this design reflects ArtDogs’ art-first approach to wearable expression. Cotton/Silk Bandana: Adds a cotton/silk fabric choice to the square scarf range, including a new 21" × 21" size available exclusively in Cotton/Silk Bandana. Existing square scarf fabric and size options remain.
-  Updated: 2026-11-28T06:28:10Z
+  Updated: 2026-12-13T20:24:45Z
   Vendor: ArtDogs LLC
   Product Type: Square Scarf
   Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0626/3242/7623/files/artdogs-bird-house-2-square-scarf-p60894823-image-01-featured.png?v=1787799760
+  Image: https://cdn.shopify.com/s/files/1/0626/3242/7623/files/artdogs-bird-house-2-square-scarf-irish-setter.png?v=1797141124
   - [Silk Habotai / 16" x 16"](https://artdogs.net/products/bird-house-25?variant=41825968291943)
     Availability: Available
     Price: $99.00 USD
@@ -1809,11 +1809,11 @@
     Availability: Available
     Price: $109.00 USD
 - [Bird House 8](https://artdogs.net/products/bird-house-26): Artwork provenance: This design comes from John Robert Hermann’s Milieu series (2015). Fluid and beautiful draped scarves are the perfect way to dress up any outfit and wear art where you go: very soft on hand, vibrant colors, a perfect mix of durability and beauty. Our fabrics get made in a factory with OEKO-TEX certification for standardAbout the Art Bird House 8 brings a sense of lift, movement, and open space to this square scarf. Adapted from original fine art by John Robert Hermann, the composition becomes part of the silhouette, allowing details to shift with the drape, shape, and movement of the piece. Created for collectors who believe art should be lived with—not left on the wall, this design reflects ArtDogs’ art-first approach to wearable expression. Cotton/Silk Bandana: Adds a cotton/silk fabric choice to the square scarf range, including a new 21" × 21" size available exclusively in Cotton/Silk Bandana. Existing square scarf fabric and size options remain.
-  Updated: 2026-11-28T06:28:16Z
+  Updated: 2026-12-16T00:30:09Z
   Vendor: ArtDogs LLC
   Product Type: Square Scarf
   Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0626/3242/7623/files/artdogs-bird-house-8-square-scarf-p62402151-image-01-featured.png?v=1787797547
+  Image: https://cdn.shopify.com/s/files/1/0626/3242/7623/files/artdogs-bird-house-viii-ponytail-fashion.webp?v=1797341075
   - [Silk Habotai / 16" x 16"](https://artdogs.net/products/bird-house-26?variant=41825973207143)
     Availability: Available
     Price: $99.00 USD
@@ -1854,11 +1854,11 @@
     Availability: Available
     Price: $109.00 USD
 - [Bird House 5](https://artdogs.net/products/bird-house-27): Artwork provenance: This design comes from John Robert Hermann’s Milieu series (2015). Fluid and beautiful draped scarves are the perfect way to dress up any outfit and wear art where you go: very soft on hand, vibrant colors, a perfect mix of durability and beauty.Our fabrics get made in a factory with OEKO-TEX certification for standard Machine wash in cold water with ¼ cup of vinegar and 2 teaspoons of salt. Fill the washing machine with water (no ecocycle). Machine dry delicate or hang to dry. Can be ironed using the silk setting. Do not bleach. Can be drycleaned.About the Art Bird House 5 brings a sense of lift, movement, and open space to this square scarf. Adapted from original fine art by John Robert Hermann, the composition becomes part of the silhouette, allowing details to shift with the drape, shape, and movement of the piece. Created for collectors who believe art should be lived with—not left on the wall, this design reflects ArtDogs’ art-first approach to wearable expression. Cotton/Silk Bandana: Adds a cotton/silk fabric choice to the square scarf range, including a new 21" × 21" size available exclusively in Cotton/Silk Bandana. Existing square scarf fabric and size options remain.
-  Updated: 2026-11-28T06:28:11Z
+  Updated: 2026-12-14T15:17:38Z
   Vendor: ArtDogs LLC
   Product Type: Square Scarf
   Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0626/3242/7623/files/artdogs-bird-house-5-square-scarf-p62500455-image-01-featured.png?v=1787799826
+  Image: https://cdn.shopify.com/s/files/1/0626/3242/7623/files/artdogs-bird-house-5-dog-and-model.png?v=1797218865
   - [Silk Habotai / 16" x 16"](https://artdogs.net/products/bird-house-27?variant=41825973534823)
     Availability: Available
     Price: $99.00 USD
@@ -2349,11 +2349,11 @@
     Availability: Available
     Price: $109.00 USD
 - [Bird House 1](https://artdogs.net/products/bird-house-28): Artwork provenance: This design comes from John Robert Hermann’s Milieu series (2015). Fluid and beautiful draped scarves are the perfect way to dress up any outfit and wear art where you go: very soft on hand, vibrant colors, a perfect mix of durability and beauty.Our fabrics get made in a factory with OEKO-TEX certification for standard Machine wash in cold water with ¼ cup of vinegar and 2 teaspoons of salt. Fill the washing machine with water (no ecocycle). Machine dry delicate or hang to dry. Can be ironed using the silk setting. Do not bleach. Can be drycleaned.About the Art Bird House 1 brings a sense of lift, movement, and open space to this square scarf. Adapted from original fine art by John Robert Hermann, the composition becomes part of the silhouette, allowing details to shift with the drape, shape, and movement of the piece. Created for collectors who believe art should be lived with—not left on the wall, this design reflects ArtDogs’ art-first approach to wearable expression. Cotton/Silk Bandana: Adds a cotton/silk fabric choice to the square scarf range, including a new 21" × 21" size available exclusively in Cotton/Silk Bandana. Existing square scarf fabric and size options remain.
-  Updated: 2026-11-28T06:28:16Z
+  Updated: 2026-12-13T12:31:54Z
   Vendor: ArtDogs LLC
   Product Type: Square Scarf
   Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0626/3242/7623/files/artdogs-bird-house-1-square-scarf-dog-companion-scale-composite.png?v=1789955185
+  Image: https://cdn.shopify.com/s/files/1/0626/3242/7623/files/artdogs-bird-house-1-museum-side-tied-wrap.png?v=1797127199
   - [Silk Habotai / 16" x 16"](https://artdogs.net/products/bird-house-28?variant=41825977040999)
     Availability: Available
     Price: $99.00 USD
@@ -2484,11 +2484,11 @@
     Availability: Available
     Price: $109.00 USD
 - [Bird House 4](https://artdogs.net/products/bird-house-29): Artwork provenance: This design comes from John Robert Hermann’s Milieu series (2015). Fluid and beautiful draped scarves are the perfect way to dress up any outfit and wear art where you go: very soft on hand, vibrant colors, a perfect mix of durability and beauty. Our fabrics get made in a factory with OEKO-TEX certification for standardAbout the Art Bird House 4 brings a sense of lift, movement, and open space to this square scarf. Adapted from original fine art by John Robert Hermann, the composition becomes part of the silhouette, allowing details to shift with the drape, shape, and movement of the piece. Created for collectors who believe art should be lived with—not left on the wall, this design reflects ArtDogs’ art-first approach to wearable expression. Cotton/Silk Bandana: Adds a cotton/silk fabric choice to the square scarf range, including a new 21" × 21" size available exclusively in Cotton/Silk Bandana. Existing square scarf fabric and size options remain.
-  Updated: 2026-11-28T06:28:16Z
+  Updated: 2026-12-14T10:20:10Z
   Vendor: ArtDogs LLC
   Product Type: Square Scarf
   Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0626/3242/7623/files/artdogs-bird-house-4-square-scarf-p63712871-image-01-featured.png?v=1787794368
+  Image: https://cdn.shopify.com/s/files/1/0626/3242/7623/files/artdogs-bird-house-4-dog-and-owner.png?v=1797216894
   - [Silk Habotai / 16" x 16"](https://artdogs.net/products/bird-house-29?variant=41825977958503)
     Availability: Available
     Price: $99.00 USD
@@ -2827,7 +2827,7 @@
   Updated: 2026-11-28T04:39:29Z
   Total Products: 7
 - [Unisex & Women’s T-Shirts](https://artdogs.net/collections/unisex-women-s-t-shirts)
-  Updated: 2026-11-28T04:45:55Z
+  Updated: 2026-12-08T12:16:13Z
   Total Products: 74
 - [Pegnoirs](https://artdogs.net/collections/peignoirs): Shop artistic women's peignoirs at ArtDogs. Explore unique designer robes featuring original artwork, creative prints, and elegant styles for comfortable lounging.
   Updated: 2026-11-30T05:45:17Z
@@ -2836,13 +2836,13 @@
   Updated: 2026-11-30T05:51:53Z
   Total Products: 378
 - [Men's Clothing](https://artdogs.net/collections/mens-clothing): Shop men's artistic clothing at ArtDogs. Explore unique T-shirts, hoodies, jackets, and designer apparel featuring original artwork and creative prints.
-  Updated: 2026-11-30T05:41:36Z
+  Updated: 2026-12-08T12:16:13Z
   Total Products: 146
 - [Unisex Clothing](https://artdogs.net/collections/unisex-clothing): Shop unique unisex clothing at ArtDogs. Explore artistic T-shirts, hoodies, and creative apparel featuring original artwork, distinctive prints, and comfortable styles.
-  Updated: 2026-12-07T12:14:25Z
+  Updated: 2026-12-08T12:16:13Z
   Total Products: 243
 - [Accessories](https://artdogs.net/collections/accessories): Shop ArtDogs women’s fashion accessories featuring stylish, unique designs. Discover scarves, apparel, and everyday essentials crafted for comfort and style.
-  Updated: 2026-11-28T04:45:39Z
+  Updated: 2026-12-08T12:16:13Z
   Total Products: 324
 - [Women Bomber Jackets](https://artdogs.net/collections/bomber-jackets): Shop artistic bomber jackets at ArtDogs. Discover unique printed jackets featuring original artwork, creative designs, and distinctive styles for men and women.
   Updated: 2026-11-30T06:04:27Z
@@ -2863,7 +2863,7 @@
   Updated: 2026-11-28T04:45:52Z
   Total Products: 25
 - [Men's Activewear](https://artdogs.net/collections/men-activewear): Shop men's activewear at ArtDogs. Discover unique workout clothing and artistic sportswear featuring original artwork, creative prints, and comfortable styles for everyday movement.
-  Updated: 2026-12-07T12:14:25Z
+  Updated: 2026-12-08T12:16:13Z
   Total Products: 24
 - [Lounge wear](https://artdogs.net/collections/lounge-wear): Shop women’s lounge pants designed for comfort and style. Explore soft, breathable loungewear perfect for relaxing, casual wear, and everyday comfort.
   Updated: 2026-11-28T04:45:34Z
@@ -2905,7 +2905,7 @@
   Updated: 2026-11-30T05:58:54Z
   Total Products: 6
 - [Hoodies](https://artdogs.net/collections/hoodies): Shop artistic hoodies at ArtDogs. Discover unique printed hoodies and stylish sweatshirts featuring original artwork, creative designs, and comfortable fits.
-  Updated: 2026-12-07T12:14:25Z
+  Updated: 2026-12-08T12:16:13Z
   Total Products: 4
 - [Hazmat Suits](https://artdogs.net/collections/hazmat-suits): Explore unique hazmat suits at ArtDogs. Discover artistic protective coveralls featuring creative prints, original artwork, and distinctive designs for standout style.
   Updated: 2026-11-30T05:46:10Z
@@ -2917,13 +2917,13 @@
   Updated: 2026-11-23T21:51:33Z
   Total Products: 6
 - [Men](https://artdogs.net/collections/men): Shop men's clothing at ArtDogs. Explore artistic T-shirts, hoodies, jackets, sweaters, and unique apparel featuring original artwork and creative prints.
-  Updated: 2026-12-07T12:14:25Z
+  Updated: 2026-12-08T12:16:13Z
   Total Products: 146
 - [Women](https://artdogs.net/collections/women): Shop women's artistic clothing at ArtDogs. Discover unique dresses, tops, jackets, kimonos, and wearable art featuring creative designs and distinctive styles.
-  Updated: 2026-11-30T05:38:33Z
+  Updated: 2026-12-08T12:16:13Z
   Total Products: 385
 - [Ties](https://artdogs.net/collections/ties): Shop handmade silk ties at ArtDogs. Discover unique designer neckties featuring original artwork, creative prints, and distinctive styles for a refined look.
-  Updated: 2026-11-30T05:42:29Z
+  Updated: 2026-12-08T12:16:13Z
   Total Products: 5
 - [Espadrilles](https://artdogs.net/collections/espadrailles): Shop artistic men's espadrilles at ArtDogs. Explore unique loafer and high-top espadrilles featuring original artwork, creative prints, and distinctive designs.
   Updated: 2026-11-30T06:01:09Z
@@ -2935,7 +2935,7 @@
   Updated: 2026-11-30T06:02:55Z
   Total Products: 294
 - [Purses](https://artdogs.net/collections/purses): Shop designer purses and artistic handbags at ArtDogs. Explore unique leather bags featuring creative artwork, distinctive designs, and premium materials.
-  Updated: 2026-11-30T05:36:18Z
+  Updated: 2026-12-08T12:16:13Z
   Total Products: 5
 - [Skirts](https://artdogs.net/collections/skirts): Shop floral flounce skirts and long flounce skirts designed for elegant, flowing style. Explore comfortable, trendy skirts perfect for everyday wear.
   Updated: 2026-11-28T04:45:47Z
@@ -2949,11 +2949,8 @@
 - [Women Activewear](https://artdogs.net/collections/women-activewear): Shop women's activewear at ArtDogs. Discover comfortable yoga pants, workout clothing, and art-inspired fitness apparel designed for movement and everyday style.
   Updated: 2026-11-30T05:40:02Z
   Total Products: 13
-- [Women Sweaters](https://artdogs.net/collections/women-sweaters): Shop women's sweaters at ArtDogs. Discover unique artistic knitwear featuring original artwork, creative prints, and distinctive styles for everyday fashion.
-  Updated: 2026-11-30T05:47:38Z
-  Total Products: 14
 - [Men's T-Shirts](https://artdogs.net/collections/mens-t-shirts): Creative Looks Shine Through Cotton Unisex T-shirt Designs A great t-shirt should feel comfortable, fit well, and work effortlessly with everyday style. ArtDogs LLC creates thoughtfully designed Cotton Unisex T-shirt options that combine softness, durability, and a relaxed fit suitable for different body types. Made with high-quality combed and ring-spun cotton, these shirts are designed for daily wear while maintaining a clean and polished look. Whether paired with jeans, layered under a jacket, or worn casually at home, these t-shirts offer dependable comfort without sacrificing style. Comfortable Fabric That Feels Lightweight Each Cotton Unisex T-shirt is made with soft cotton material that feels breathable and easy to wear throughout the day. The lightweight construction helps create a smooth fit while still offering durability for regular use. Key Features ● Soft combed and ring-spun cotton fabric. ● Relaxed unisex fit for versatile styling. ● Comfortable feel for everyday wear. ● Durable printing is designed to maintain appearance. ● Produced with responsible manufacturing practices. A Fit That Works for Different Styles The unisex design makes these t-shirts suitable for a wide range of personal styles and preferences. The balanced fit offers comfort without feeling too loose or too tight, making it easy to wear in casual settings, while traveling, or during everyday activities. ArtDogs LLC focuses on combining wearable comfort with artistic printed designs that help each shirt stand out naturally. Designed for Daily Wear A reliable Cotton Unisex T-shirt should hold up well through repeated use while remaining comfortable over time. These shirts are made from high-quality materials that support long-term wear and help maintain their shape and softness. With versatile styling and easy comfort, they fit naturally into everyday wardrobes for both men and women. FAQs 1. What material is used in the T-shirts? The shirts are made from combed and ring-spun cotton for a soft, comfortable feel. 2. Are the shirts suitable for all body types? Yes, the unisex fit is designed to complement a variety of body shapes and sizes. 3. Can these t-shirts be worn daily? Yes, the lightweight fabric and comfortable fit make them ideal for regular everyday wear. 4. Do the printed designs last after washing? The shirts are made with durable printing methods designed to help maintain the design appearance over time.
-  Updated: 2026-11-28T04:45:55Z
+  Updated: 2026-12-08T12:16:13Z
   Total Products: 47
 
 ## Blogs
@@ -3003,7 +3000,7 @@
 ## Policies
 
 - [Privacy Policy](https://artdogs.net/policies/privacy-policy)
-  Updated: 2026-10-30T11:30:59Z
+  Updated: 2026-12-15T18:25:59Z
 - [Refund Policy](https://artdogs.net/policies/refund-policy)
   Updated: 2026-11-26T16:31:22Z
 
