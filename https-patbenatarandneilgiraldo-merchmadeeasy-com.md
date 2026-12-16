@@ -6,7 +6,7 @@
 - Timezone: America/Chicago
 - Created At: 2022-05-04T17:05:02Z
 - Contact Email: support@merchmadeeasy.com
-- Updated At: 2026-12-08T00:26:31.491Z
+- Updated At: 2026-12-16T00:27:23.186Z
 
 ## Products
 
@@ -173,7 +173,7 @@
     Availability: Available
     Price: $25.00 USD
 - [Neon Photo Tee 2024](https://patbenatarandneilgiraldo.merchmadeeasy.com/products/neon-photo-tee): 2024 dates Pre-shrunk 100% ringspun USA cotton
-  Updated: 2026-12-01T06:00:24Z
+  Updated: 2026-12-11T01:59:56Z
   Vendor: Pat Benatar and Neil Giraldo
   Product Type: T-Shirt
   Availability: Available
@@ -562,22 +562,22 @@
 ## Collections
 
 - [Home page](https://patbenatarandneilgiraldo.merchmadeeasy.com/collections/frontpage)
-  Updated: 2026-12-01T12:11:14Z
+  Updated: 2026-12-11T12:16:58Z
   Total Products: 53
 - [Apparel](https://patbenatarandneilgiraldo.merchmadeeasy.com/collections/apparel)
-  Updated: 2026-12-03T12:13:32Z
+  Updated: 2026-12-11T12:16:58Z
   Total Products: 74
 - [Accessories](https://patbenatarandneilgiraldo.merchmadeeasy.com/collections/accessories)
   Updated: 2026-12-01T06:00:33Z
   Total Products: 31
 - [All](https://patbenatarandneilgiraldo.merchmadeeasy.com/collections/all)
-  Updated: 2026-12-03T12:13:32Z
+  Updated: 2026-12-11T12:16:58Z
   Total Products: 24
 - [Funtastic Tour](https://patbenatarandneilgiraldo.merchmadeeasy.com/collections/funtastic-tour)
-  Updated: 2026-12-01T12:11:14Z
+  Updated: 2026-12-11T12:16:58Z
   Total Products: 19
 - [Vintage Collection](https://patbenatarandneilgiraldo.merchmadeeasy.com/collections/vintage-collection)
-  Updated: 2026-12-01T12:11:14Z
+  Updated: 2026-12-11T12:16:58Z
   Total Products: 9
 - [Vintage Apparel](https://patbenatarandneilgiraldo.merchmadeeasy.com/collections/vintage-apparel)
   Updated: 2026-12-01T06:00:26Z
@@ -592,19 +592,19 @@
   Updated: 2026-12-01T06:00:24Z
   Total Products: 5
 - [](https://patbenatarandneilgiraldo.merchmadeeasy.com/collections/)
-  Updated: 2026-12-01T12:11:14Z
+  Updated: 2026-12-11T12:16:58Z
   Total Products: 35
 - [2024](https://patbenatarandneilgiraldo.merchmadeeasy.com/collections/2024)
-  Updated: 2026-12-01T06:00:25Z
+  Updated: 2026-12-11T12:16:58Z
   Total Products: 8
 - [Tees](https://patbenatarandneilgiraldo.merchmadeeasy.com/collections/tees)
-  Updated: 2026-12-03T12:13:32Z
+  Updated: 2026-12-11T12:16:58Z
   Total Products: 62
 - [BFCM Bundles](https://patbenatarandneilgiraldo.merchmadeeasy.com/collections/bfcm-bundles)
   Updated: 2026-06-30T00:20:22Z
   Total Products: 2
 - [$20.26 Tour Tees](https://patbenatarandneilgiraldo.merchmadeeasy.com/collections/2026-tour-tees)
-  Updated: 2026-12-03T12:13:32Z
+  Updated: 2026-12-11T12:16:58Z
   Total Products: 20
 - [$5 FRENZY](https://patbenatarandneilgiraldo.merchmadeeasy.com/collections/5-frenzy)
   Updated: 2026-12-01T06:00:26Z
@@ -619,16 +619,16 @@
   Updated: 2026-12-01T06:00:26Z
   Total Products: 31
 - [EasyGift All Products](https://patbenatarandneilgiraldo.merchmadeeasy.com/collections/easygift-all-products): EasyGift all products collection
-  Updated: 2026-12-03T12:13:32Z
+  Updated: 2026-12-11T12:16:58Z
   Total Products: 115
 - [$10 and under](https://patbenatarandneilgiraldo.merchmadeeasy.com/collections/10-and-under)
-  Updated: 2026-12-01T06:00:25Z
+  Updated: 2026-12-11T12:16:58Z
   Total Products: 21
 - [Outerwear](https://patbenatarandneilgiraldo.merchmadeeasy.com/collections/outerwear)
   Updated: 2026-12-01T06:00:29Z
   Total Products: 13
 - [Heartbreaker ](https://patbenatarandneilgiraldo.merchmadeeasy.com/collections/heartbreaker-)
-  Updated: 2026-12-03T12:13:32Z
+  Updated: 2026-12-11T12:16:58Z
   Total Products: 26
 - [Last Chance](https://patbenatarandneilgiraldo.merchmadeeasy.com/collections/last-chance)
   Updated: 2026-12-01T06:00:26Z
