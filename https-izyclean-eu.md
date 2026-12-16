@@ -99,7 +99,7 @@ Izyclean provides cleaning products for both residential and professional use an
 - Timezone: Europe/Brussels
 - Created At: 2025-07-10T14:04:57Z
 - Contact Email: info@izyclean.eu
-- Updated At: 2026-12-09T00:28:08.955Z
+- Updated At: 2026-12-16T00:31:22.288Z
 
 # Izyclean
 
@@ -127,7 +127,7 @@ Website: https://izyclean.eu
     Image: https://cdn.shopify.com/s/files/1/0977/1686/3314/files/njord-hammer-professional-alkaline-carpet-upholstery-cleanerizyclean-1618540.png?v=1777317394
     Price: €119.99 EUR
 - [NJORD DREADNJORD Professional Pet Urine Remover For Carpets, Upholstery & Mattresses](https://izyclean.eu/products/njord-dreadnjord-powerful-urine-and-odour-remover-for-carpets-upholstery-and-mattresses): NJORD DREADNJORD is the ultimate all-in-one solution, specifically formulated as an advanced urine, stain, and odor remover.
-  Updated: 2026-12-01T10:50:57Z
+  Updated: 2026-12-15T18:23:26Z
   Vendor: Izyclean
   Product Type: 
   Availability: Available
@@ -140,7 +140,7 @@ Website: https://izyclean.eu
     Image: https://cdn.shopify.com/s/files/1/0977/1686/3314/files/njord-dreadnjord-powerful-urine-and-odour-remover-for-carpets-upholstery-and-mattressesizyclean-8517449.png?v=1777317407
     Price: €129.99 EUR
 - [NJORD HARMONY Acidic Carpet & Upholstery Rinse](https://izyclean.eu/products/njord-harmony-acidic-carpet-upholstery-rinse): NJORD HARMONY is an essential, WoolSafe-, acidic cleaning solution with a fresh scent, preserving the integrity and appearance of your garments.
-  Updated: 2026-12-08T17:58:01Z
+  Updated: 2026-12-09T21:51:26Z
   Vendor: Izyclean
   Product Type: 
   Availability: Available
@@ -153,7 +153,7 @@ Website: https://izyclean.eu
     Image: https://cdn.shopify.com/s/files/1/0977/1686/3314/files/njord-harmony-acidic-carpet-upholstery-rinseizyclean-3439249.webp?v=1777317413
     Price: €119.99 EUR
 - [NJORD DRAUGR Enzyme Carpet & Upholstery Pre-Spray - Izyclean](https://izyclean.eu/products/njord-draugr-enzyme-carpet-upholstery-pre-spray): NJORD DRAUGR MK II is a powerful, enzymatic all-in-one cleaning solution for carpets and furniture. It acts as a pre-spray.
-  Updated: 2026-12-08T17:58:01Z
+  Updated: 2026-12-15T14:36:42Z
   Vendor: Izyclean
   Product Type: 
   Availability: Available
@@ -179,7 +179,7 @@ Website: https://izyclean.eu
     Image: https://cdn.shopify.com/s/files/1/0977/1686/3314/files/njord-fire-powerful-heavy-duty-carpet-pre-spray-spotterizyclean-9820913.png?v=1776624017
     Price: €119.99 EUR
 - [NJORD VALHALLA Citrus Pre-Spray for Delicate Carpets and Upholstery](https://izyclean.eu/products/njord-valhalla-woolsafe-citrus-pre-spray-for-delicate-carpets-and-upholstery-fabrics): NJORD VALHALLA is a powerful yet safe WoolSafe Citrus Pre-Spray for superior cleaning of furniture, carpets, and rugs.
-  Updated: 2026-12-01T10:50:52Z
+  Updated: 2026-12-09T21:51:22Z
   Vendor: Izyclean
   Product Type: 
   Availability: Available
@@ -289,7 +289,7 @@ Website: https://izyclean.eu
     Image: https://cdn.shopify.com/s/files/1/0977/1686/3314/files/njord-lust-odour-remover-for-carpets-and-upholsteryizyclean-2297759.webp?v=1776624020
     Price: €99.99 EUR
 - [Universal pH Test Strips Roll 5 Meters pH Range 1 to 14](https://izyclean.eu/products/universal-ph-test-strips-on-roll-5-meters-ph-range-1-14): Universal pH test strips roll 5 meters pH range 1 to 14 for testing cleaning solutions water and chemicals during professional cleaning processes
-  Updated: 2026-12-01T10:39:27Z
+  Updated: 2026-12-09T21:51:26Z
   Vendor: Izyclean
   Product Type: 
   Availability: Available
@@ -316,15 +316,8 @@ Website: https://izyclean.eu
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0977/1686/3314/files/plastic-measuring-cup-500-mlizyclean-3596292.jpg?v=1776624076
   Price: €8.99 EUR
-- [Pressure Sprayer 1.5L 360 Degree Spray Function](https://izyclean.eu/products/pressure-sprayer-1-5l-360-spray-function): Pressure sprayer 1.5L with 360 degree spray function Ideal for carpet upholstery and surface cleaning with precise and even application
-  Updated: 2026-12-01T10:39:30Z
-  Vendor: Izyclean
-  Product Type: 
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0977/1686/3314/files/pressure-sprayer-15l-360-spray-functionizyclean-8461454.jpg?v=1776623954
-  Price: €36.99 EUR
 - [Blue Shoe Covers 100 Pieces Disposable Protective Covers](https://izyclean.eu/products/blue-shoe-covers-100-pieces): Blue shoe covers 100 pieces disposable protective covers Help keep floors and carpets clean during cleaning maintenance and indoor work
-  Updated: 2026-12-01T10:39:30Z
+  Updated: 2026-12-15T23:44:25Z
   Vendor: Izyclean
   Product Type: 
   Availability: Available
@@ -711,31 +704,31 @@ Website: https://izyclean.eu
 ## Collections
 
 - [Top- Picks for You](https://izyclean.eu/collections/best-sellers): Discover the best  products for carpet and upholstery cleaning Trusted cleaning solutions used by professionals for powerful results
-  Updated: 2026-12-05T12:43:37Z
+  Updated: 2026-12-10T12:27:57Z
   Total Products: 29
 - [Carpet and Upholstery](https://izyclean.eu/collections/carpet-and-upholstery-chemicals): Professional presprays for carpet and upholstery cleaning Powerful presprays that break down dirt grease and stains before extraction cleaning
-  Updated: 2026-12-05T12:43:37Z
+  Updated: 2026-12-10T12:27:57Z
   Total Products: 26
 - [Ultimate Stain Removers](https://izyclean.eu/collections/stain-removers): Effective stain removers for carpet upholstery and interior cleaning Remove tough stains from food drinks pets and daily use surfaces
-  Updated: 2026-12-01T12:54:39Z
+  Updated: 2026-12-10T12:27:57Z
   Total Products: 23
 - [Professional Odor Removers](https://izyclean.eu/collections/odor-removers): Powerful odor removers for carpet upholstery and interior cleaning Eliminate bad smells from pets smoke and spills for a fresh clean result
-  Updated: 2026-12-01T12:54:39Z
+  Updated: 2026-12-10T12:27:57Z
   Total Products: 13
 - [Ultimate Fabric & Upholstery Protectors](https://izyclean.eu/collections/protectors): Protective products for carpet upholstery and interior surfaces Help prevent stains dirt and wear while extending the life of fabrics and materials
   Updated: 2026-12-01T10:40:06Z
   Total Products: 4
 - [Powerful Sprayers](https://izyclean.eu/collections/sprayers): Professional sprayers for carpet upholstery and interior cleaning Durable sprayers for even product application and efficient cleaning results
-  Updated: 2026-12-01T10:39:35Z
+  Updated: 2026-12-10T12:27:57Z
   Total Products: 4
 - [Brushes](https://izyclean.eu/collections/borstels): Professional cleaning brushes for carpet upholstery and interior cleaning Durable brushes for deep cleaning and detailing results
   Updated: 2026-12-01T10:39:35Z
   Total Products: 5
 - [Professional Cleaning Essentials for Carpets & Upholstery](https://izyclean.eu/collections/diverse): Discover cleaning accessories and additional products for carpet upholstery and interior cleaning Quality tools for professionals
-  Updated: 2026-12-01T10:39:35Z
+  Updated: 2026-12-10T12:27:57Z
   Total Products: 6
 - [All in one Cleaners](https://izyclean.eu/collections/all-in-one-cleaners): All in one cleaning products for carpet upholstery and interior cleaning Powerful solutions that clean multiple surfaces with one product
-  Updated: 2026-12-01T12:54:39Z
+  Updated: 2026-12-10T12:27:57Z
   Total Products: 7
 - [Ultimate Dryer Generation Collection](https://izyclean.eu/collections/dryers): Professional dryers for carpet and upholstery cleaning Fast drying solutions for carpets fabrics and interiors after deep cleaning
   Updated: 2026-12-01T10:39:52Z
@@ -1180,9 +1173,17 @@ Website: https://izyclean.eu
     Author: Izyclean Team
     Tags: best practices for carpets, carpet, carpet care, carpet cleaning, carpet cleaning chemicals, cleaning, effective upholstery cleaning techniques, fabric cleaning, odor removal, pet stain removal, professional carpet cleaner, professional cleaning, professional cleaning supplies, stain removal, upholstery, upholstery cleaning, upholstery cleaning products
   - [Simple Steps for Professional Fabric Cleaning Success](https://izyclean.eu/blogs/nieuws/simple-steps-for-professional-fabric-cleaning-success): Simple Steps for Professional Fabric Cleaning Success
-    Updated: 2026-12-08T11:00:31Z
+    Updated: 2026-12-09T12:44:12Z
     Author: Izyclean Team
     Tags: best upholstery cleaners, carpet cleaning, carpet cleaning chemicals, carpets, cleaning, effective cleaning tips, fabric care, fabric cleaning, odor removal, pet stain removal, professional carpet cleaner, professional cleaning, professional cleaning supplies, stain removal, upholstery, upholstery cleaning, upholstery cleaning products
+  - [Professional Odor Removal Techniques for Clean Spaces](https://izyclean.eu/blogs/nieuws/professional-odor-removal-techniques-for-clean-spaces): Professional Odor Removal Techniques for Clean Spaces
+    Updated: 2026-12-11T10:46:18Z
+    Author: Izyclean Team
+    Tags: carpet, carpet cleaning, carpet cleaning chemicals, cleaning, effective odour removal methods, expert techniques, fabric cleaning, odor removal, odour removal, pet stain removal, professional carpet cleaner, professional cleaning, professional cleaning supplies, safe carpet cleaning solutions, stain removal, upholstery, upholstery cleaning, upholstery cleaning products
+  - [Essential Carpet Cleaning Chemicals: A Pro's Guide](https://izyclean.eu/blogs/nieuws/essential-carpet-cleaning-chemicals-a-pros-guide): Essential Carpet Cleaning Chemicals: A Pro's Guide
+    Updated: 2026-12-13T08:48:14Z
+    Author: Izyclean Team
+    Tags: best carpet cleaning products, carpet care, carpet cleaning, carpet cleaning chemicals, chemicals, cleaning, eco-friendly cleaning solutions, fabric cleaning, odor removal, pet stain removal, professional carpet cleaner, professional cleaning, professional cleaning supplies, stain removal, upholstery, upholstery cleaning, upholstery cleaning products
 
 ## Store Pages
 
@@ -1200,7 +1201,7 @@ Website: https://izyclean.eu
 ## Policies
 
 - [Privacy Policy](https://izyclean.eu/policies/privacy-policy)
-  Updated: 2026-12-06T12:00:18Z
+  Updated: 2026-12-14T22:44:56Z
 - [Shipping Policy](https://izyclean.eu/policies/shipping-policy)
   Updated: 2025-12-27T12:51:02Z
 - [Refund Policy](https://izyclean.eu/policies/refund-policy)
