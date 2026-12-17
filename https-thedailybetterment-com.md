@@ -6,7 +6,7 @@
 - Timezone: America/New_York
 - Created At: 2026-09-08T17:39:28Z
 - Contact Email: thedailybetterment@zohomail.com
-- Updated At: 2026-12-09T01:14:44.411Z
+- Updated At: 2026-12-17T00:57:39.300Z
 
 ## Products
 
@@ -140,16 +140,16 @@
 ## Collections
 
 - [Home page](https://thedailybetterment.com/collections/frontpage)
-  Updated: 2026-10-11T02:39:05Z
+  Updated: 2026-12-16T19:48:09Z
   Total Products: 1
 - [Bundles](https://thedailybetterment.com/collections/bundles)
-  Updated: 2026-10-11T02:39:05Z
+  Updated: 2026-12-16T19:48:09Z
   Total Products: 5
 - [Holiday Gift Guide](https://thedailybetterment.com/collections/holiday-gift-guide): Thoughtful gifts that arrive instantly. Every guide is a digital download, delivered to your inbox right after checkout, so it's never too late to give one. Pick a bundle for the couple, the new parents, the nurse in your life, or the reader who wants it all.
-  Updated: 2026-11-11T17:30:25Z
+  Updated: 2026-12-16T19:48:09Z
   Total Products: 4
 - [Vice Stacks: GTA 6 Guides](https://thedailybetterment.com/collections/vice-stacks-gta-6-guides): GTA 6 money, made simple. Unofficial guides and checklists from Vice Stacks (@vicestacks). Not affiliated with or  by Rockstar Games or Take-Two Interactive.
-  Updated: 2026-11-19T09:41:46Z
+  Updated: 2026-12-16T19:48:09Z
   Total Products: 2
 
 ## Blogs
@@ -241,6 +241,15 @@
   - [Discover Top Self Help PDFs for Beginners to Enhance Your Mindset Journey](https://thedailybetterment.com/blogs/the-daily-read/discover-top-self-help-pdfs-for-beginners-to-enhance-your-mindset-journey): Discover Top Self Help PDFs for Beginners to Enhance Your Mindset Journey
     Updated: 2026-12-08T07:01:05Z
     Author: The Daily Betterment
+  - [The Ultimate Guide to Accessing Free Online Self Help Books for a Better Mindset](https://thedailybetterment.com/blogs/the-daily-read/the-ultimate-guide-to-accessing-free-online-self-help-books-for-a-better-mindset): The Ultimate Guide to Accessing Free Online Self Help Books for a Better Mindset
+    Updated: 2026-12-10T07:00:54Z
+    Author: The Daily Betterment
+  - [Why Mindset Books for Beginners Are Essential and Available for Free Download](https://thedailybetterment.com/blogs/the-daily-read/why-mindset-books-for-beginners-are-essential-and-available-for-free-download): Why Mindset Books for Beginners Are Essential and Available for Free Download
+    Updated: 2026-12-13T07:00:19Z
+    Author: The Daily Betterment
+  - [Top 5 Self Help Books to Read Online for Free for a Better Mindset](https://thedailybetterment.com/blogs/the-daily-read/top-5-self-help-books-to-read-online-for-free-for-a-better-mindset): Top 5 Self Help Books to Read Online for Free for a Better Mindset
+    Updated: 2026-12-15T07:01:06Z
+    Author: The Daily Betterment
 
 ## Store Pages
 
@@ -272,7 +281,7 @@
 ## Policies
 
 - [Privacy Policy](https://thedailybetterment.com/policies/privacy-policy)
-  Updated: 2026-11-01T08:37:35Z
+  Updated: 2026-12-15T21:30:26Z
 - [Refund Policy](https://thedailybetterment.com/policies/refund-policy)
   Updated: 2026-09-18T03:02:32Z
 - [Terms of Service](https://thedailybetterment.com/policies/terms-of-service)
