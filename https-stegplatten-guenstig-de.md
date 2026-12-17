@@ -13,7 +13,7 @@ Kurzprofil & Sortiment
 - Contact Email: info@kf-handel.net
 - Contact Phone: +49 5834 9898160
 - Address: Im Rietendorf 6a, 29379 Wittingen (Germany)
-- Updated At: 2026-12-09T11:02:55.198Z
+- Updated At: 2026-12-17T00:21:06.879Z
 
 ## Products
 
@@ -1571,7 +1571,7 @@ Kurzprofil & Sortiment
     Availability: Available
     Price: 266,44 € EUR
 - [Stegplatte aus Polycarbonat Klar 16mm X-Struktur + 3-fach Aktion](https://stegplatten-guenstig.de/products/16mm-stegplatten-x-struktur-klar-aktion): Robuste 16mm X-Stegplatten glaslar aus Polycarbonat: UV-Schutz, bruchfest, wärmedämmend. Perfekt für Terrassen, Carports. Jetzt günstig für Ihre Terrasse.
-  Updated: 2026-12-04T07:41:32Z
+  Updated: 2026-12-16T08:39:08Z
   Vendor: kf-handel.net GmbH
   Product Type: 16mm Stegplatte Polycarbonat KLAR
   Availability: Available
@@ -2552,40 +2552,7 @@ Kurzprofil & Sortiment
   - [7000mm](https://stegplatten-guenstig.de/products/polycarbonat-wellplatten-sinus-bronce-wabe-aktion?variant=51832777179483)
     Availability: Available
     Price: 209,13 € EUR
-- [Polycarbonat-Wellplatten 2,6mm Graphit mit Wabe - Robust & Modern](https://stegplatten-guenstig.de/products/polycarbonat-wellplatten-sinus-graphit-wabe-aktion): Robuste 2,6mm Polycarbonat-Wellplatten in Graphit mit Wabenstruktur auf der Unterseite für Terrassen und Carports. UV-geschützt und leicht zu montieren.
-  Updated: 2026-12-04T07:43:02Z
-  Vendor: Gutta Plastics
-  Product Type: 2,6mm Polycarbonat
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0971/2081/3403/files/2806503_02_Polycarbonat_Profilplatten_Wabe_graphit_frei.jpg?v=1765366236
-  - [2000mm](https://stegplatten-guenstig.de/products/polycarbonat-wellplatten-sinus-graphit-wabe-aktion?variant=51832777245019)
-    Availability: Available
-    Price: 59,75 € EUR
-  - [2500mm](https://stegplatten-guenstig.de/products/polycarbonat-wellplatten-sinus-graphit-wabe-aktion?variant=51832777277787)
-    Availability: Available
-    Price: 74,69 € EUR
-  - [3000mm](https://stegplatten-guenstig.de/products/polycarbonat-wellplatten-sinus-graphit-wabe-aktion?variant=51832777310555)
-    Availability: Available
-    Price: 89,63 € EUR
-  - [3500mm](https://stegplatten-guenstig.de/products/polycarbonat-wellplatten-sinus-graphit-wabe-aktion?variant=51832777343323)
-    Availability: Available
-    Price: 104,57 € EUR
-  - [4000mm](https://stegplatten-guenstig.de/products/polycarbonat-wellplatten-sinus-graphit-wabe-aktion?variant=51832777376091)
-    Availability: Available
-    Price: 119,50 € EUR
-  - [4500mm](https://stegplatten-guenstig.de/products/polycarbonat-wellplatten-sinus-graphit-wabe-aktion?variant=51832777408859)
-    Availability: Available
-    Price: 134,44 € EUR
-  - [5000mm](https://stegplatten-guenstig.de/products/polycarbonat-wellplatten-sinus-graphit-wabe-aktion?variant=51832777441627)
-    Availability: Available
-    Price: 149,38 € EUR
-  - [6000mm](https://stegplatten-guenstig.de/products/polycarbonat-wellplatten-sinus-graphit-wabe-aktion?variant=51832777474395)
-    Availability: Available
-    Price: 179,26 € EUR
-  - [7000mm](https://stegplatten-guenstig.de/products/polycarbonat-wellplatten-sinus-graphit-wabe-aktion?variant=51832777507163)
-    Availability: Available
-    Price: 209,13 € EUR
-[List Continued](https://stegplatten-guenstig.de/a/llms-agent/llms.txt?shop=yfjpd0-0c.myshopify.com&type=PRODUCTS&cursor=eyJsYXN0X2lkIjoxMDIzNDAxNDUzMTkzMSwibGFzdF92YWx1ZSI6IjEwMjM0MDE0NTMxOTMxIn0%3D)
+[List Continued](https://stegplatten-guenstig.de/a/llms-agent/llms.txt?shop=yfjpd0-0c.myshopify.com&type=PRODUCTS&cursor=eyJsYXN0X2lkIjoxMDIzNDAxNDQ5OTE2MywibGFzdF92YWx1ZSI6IjEwMjM0MDE0NDk5MTYzIn0%3D)
 
 ## Collections
 
@@ -2593,13 +2560,13 @@ Kurzprofil & Sortiment
   Updated: 2026-12-04T07:35:00Z
   Total Products: 0
 - [Stegplatten](https://stegplatten-guenstig.de/collections/stegplatten): Stegplatten günstig kaufen: Hochwertige Lösungen für Dächer, Wände & mehr. Passendes Zubehör in unseren günstigen Komplettsets - Doppelstegplatten bestellen
-  Updated: 2026-12-08T12:31:30Z
+  Updated: 2026-12-16T12:37:16Z
   Total Products: 93
 - [Stegplatten Polycarbonat (Makrolon®)](https://stegplatten-guenstig.de/collections/polycarbonat-stegplatten): Kaufe Polycarbonat Doppelstegplatten: robust, lichtdurchlässig, langlebig. Stegplatten für Terrassen & Wintergärten. Top Qualität bei stegplatten-guenstig.de.
-  Updated: 2026-12-04T12:41:52Z
+  Updated: 2026-12-16T12:37:16Z
   Total Products: 26
 - [Stegplatten Polycarbonat (Makrolon®) Klar](https://stegplatten-guenstig.de/collections/stegplatten-polycarbonat-klar): Kaufe hochwertige, klare Polycarbonat Stegplatten online. Ideal für helle Projekte. Doppelstegplatten günstig bei stegplatten-guenstig.de bestellen!
-  Updated: 2026-12-04T07:35:03Z
+  Updated: 2026-12-16T12:37:16Z
   Total Products: 8
 - [Stegplatten Polycarbonat (Makrolon®) opal-weiß](https://stegplatten-guenstig.de/collections/stegplatten-polycarbonat-opal-weiss): 16mm oder 25mm Polycarbonat Stegplatten opal-weiß: Blendfreie Lichtstreuung, robust, UV-beständig. Perfekt für Terrassen, Carports & mehr - günstig bestellen
   Updated: 2026-12-04T12:41:52Z
@@ -2791,7 +2758,7 @@ Kurzprofil & Sortiment
   Updated: 2026-12-04T07:36:22Z
   Total Products: 28
 - [Unsere Bestseller](https://stegplatten-guenstig.de/collections/bestseller): Entdecke Bestseller Doppelstegplatten - langlebig, vielseitig und UV-beständig. Perfekt für dein Projekt. Jetzt auf stegplatten-guenstig.de bestellen!
-  Updated: 2026-12-04T12:41:52Z
+  Updated: 2026-12-16T12:37:16Z
   Total Products: 9
 - [Profile Glas 60mm breite](https://stegplatten-guenstig.de/collections/profile-glas-60mm): Glasprofile 60 mm breit günstig kaufen! Aluminium-Mittelprofile und Randprofile für 8 mm und 10 mm Glas. Ideal für Terrassenüberdachungen und Vordächer.
   Updated: 2026-12-04T07:36:24Z
@@ -3488,7 +3455,24 @@ Kurzprofil & Sortiment
     Updated: 2026-12-04T07:36:50Z
     Author: kf-handel.net GmbH
   - [Die besten Anwendungen für Alu-Komplettsystem Randprofil für 25 mm Stegplatten](https://stegplatten-guenstig.de/blogs/news/die-besten-anwendungen-fur-alu-komplettsystem-randprofil-fur-25-mm-stegplatten): Die besten Anwendungen für Alu-Komplettsystem Randprofil für 25 mm Stegplatten
-    Updated: 2026-12-09T10:40:44Z
+    Updated: 2026-12-09T12:55:01Z
+    Author: kf-handel.net GmbH
+  - [Die Vorteile der 16 mm Stegplatten im Marlon® Premium Komplettset entdecken – Polycarbonat Opal-Weiß mit Alu-Alu-Profil](https://stegplatten-guenstig.de/blogs/news/die-vorteile-der-16-mm-stegplatten-im-marlon®-premium-komplettset-entdecken-polycarbonat-opal-weiss-mit-alu-alu-profil): Die Vorteile der 16 mm Stegplatten im Marlon® Premium Komplettset entdecken – Polycarbonat Opal-Weiß mit Alu-Alu-Profil
+    Updated: 2026-12-11T12:00:36Z
+    Author: kf-handel.net GmbH
+  - [Maximale Stabilität und Eleganz mit dem ALU-Glasprofilsystem RAND A6 für 10mm Glas erleben](https://stegplatten-guenstig.de/blogs/news/maximale-stabilitat-und-eleganz-mit-dem-alu-glasprofilsystem-rand-a6-fur-10mm-glas-erleben): Maximale Stabilität und Eleganz mit dem ALU-Glasprofilsystem RAND A6 für 10mm Glas erleben
+    Updated: 2026-12-14T12:01:04Z
+    Author: kf-handel.net GmbH
+  - [Stegplatten verlegen: Anleitung für die richtige Montage](https://stegplatten-guenstig.de/blogs/news/stegplatten-verlegen-anleitung): Stegplatten verlegen: Anleitung für die richtige Montage
+    Updated: 2026-12-15T09:46:02Z
+    Author: Editorial Team
+    Tags: stegplatten stirnseiten verschließen, stegplatten unterkonstruktion abstand, stegplatten verlegen, stegplatten verlegeprofile montieren, stegplatten zuschneiden, wie verlege ich stegplatten richtig
+  - [Wellplatten Befestigung: Kosten pro Quadratmeter](https://stegplatten-guenstig.de/blogs/news/wellplatten-befestigung-kosten-pro-quadratmeter): Wellplatten Befestigung: Kosten pro Quadratmeter
+    Updated: 2026-12-16T03:52:23Z
+    Author: Editorial Team
+    Tags: wellplatten befestigung, wellplatten befestigung kosten pro quadratmeter, wellplatten befestigungsmaterial, wellplatten montage kosten, wellplatten schrauben abstand
+  - [Polycarbonat Lichtplatten Sinuswelle 7618 im Überblick: Vorteile und Einsatzmöglichkeiten](https://stegplatten-guenstig.de/blogs/news/polycarbonat-lichtplatten-sinuswelle-7618-im-uberblick-vorteile-und-einsatzmoglichkeiten): Polycarbonat Lichtplatten Sinuswelle 7618 im Überblick: Vorteile und Einsatzmöglichkeiten
+    Updated: 2026-12-16T12:00:51Z
     Author: kf-handel.net GmbH
 - [Produktvorstellungen - Stegplatten - Wellplatten - Alu-Profilsysteme](https://stegplatten-guenstig.de/blogs/produktvorstellungen-stegplatten-wellplatten-alu-profilsysteme): Stegplatten, Wellplatten, Alu-Profilsysteme & Glas-Profile im Überblick – Produktvorstellungen, Tipps und Vergleiche für Ihr Projekt - Online bestellen
   - [16mm Stegplatte aus Polycarbonat (klar) mit X-Struktur – Die perfekte Lösung für langlebige Überdachungen](https://stegplatten-guenstig.de/blogs/produktvorstellungen-stegplatten-wellplatten-alu-profilsysteme/16mm-stegplatte-aus-polycarbonat-klar-mit-x-struktur-die-perfekte-losung-fur-langlebige-uberdachungen)
