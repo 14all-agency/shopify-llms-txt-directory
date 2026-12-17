@@ -9,7 +9,7 @@
 - Timezone: America/Los_Angeles
 - Created At: 2025-05-24T23:43:09Z
 - Contact Email: gotommylee0522@gmail.com
-- Updated At: 2026-12-09T00:56:10.286Z
+- Updated At: 2026-12-17T00:54:16.669Z
 
 ## Products
 
@@ -560,12 +560,12 @@
   Image: https://cdn.shopify.com/s/files/1/0751/6671/2038/files/71x-S65x7ZL._AC_SX679.jpg?v=1757429606
   Price: $65.98 USD
 - [Natural Wood 7 Cube Bookshelf - 3 Tier Boho Display Cabinet | MaisonoryHome](https://maisonoryhome.com/products/natural-wood-7-cube-bookshelf-3-tier): Elevate your space with our modern wooden 7-cube bookshelf. Natural finish with legs, perfect for bedroom, living room, or office. Free-standing boho design.
-  Updated: 2026-10-30T05:31:46Z
+  Updated: 2026-12-09T21:09:00Z
   Vendor: LEYAOYAO-Findtheshiningpointofyourideallife%EF%BC%81
   Product Type: Bookcases
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0751/6671/2038/files/71WsSHKjgvL._AC_SX679.jpg?v=1757429607
-  Price: $175.50 USD
+  Price: $239.98 USD
 - [90L Under Bed Storage Containers 8-Pack - Black Foldable Bins | MaisonoryHome](https://maisonoryhome.com/products/under-bed-storage-containers-90l-8pack-black): Organize with our 90L under bed storage bins. 8-pack black foldable containers with clear tops and label holders for clothing, blankets, and pillows.
   Updated: 2026-12-02T19:51:31Z
   Vendor: 홈데코 빈7 진모4월21일
@@ -1519,13 +1519,13 @@
   Updated: 2026-11-01T13:57:48Z
   Total Products: 7
 - [Living Room Decor](https://maisonoryhome.com/collections/living-room-decor): Discover MaisonoryHome’s Living Room Decor — curated furniture, soft textiles, and elegant décor to create a warm, inviting space that feels like home.
-  Updated: 2026-12-01T21:46:50Z
+  Updated: 2026-12-09T21:08:51Z
   Total Products: 1289
 - [Bedroom Decor](https://maisonoryhome.com/collections/bedroom-decor): Shop MaisonoryHome’s Bedroom Decor — soft textiles, modern lighting, and calming wall art to create your perfect sleep sanctuary.
-  Updated: 2026-12-01T21:46:56Z
+  Updated: 2026-12-09T21:09:02Z
   Total Products: 2171
 - [Home Office Vibes](https://maisonoryhome.com/collections/home-office-vibes): Transform your workspace with MaisonoryHome — modern home office decor, desk lighting, and organizers for focus, comfort, and creativity.
-  Updated: 2026-11-16T12:37:35Z
+  Updated: 2026-12-09T21:09:01Z
   Total Products: 344
 - [Outdoor & Patio Decor](https://maisonoryhome.com/collections/outdoor-patio-decor): Shop MaisonoryHome’s Outdoor & Patio Decor — rattan furniture, lanterns, and weatherproof accents that turn any patio into a cozy retreat.
   Updated: 2026-11-17T00:34:33Z
@@ -1546,7 +1546,7 @@
   Updated: 2026-10-26T06:32:43Z
   Total Products: 59
 - [Vases & Planters](https://maisonoryhome.com/collections/vases-planters): Shop MaisonoryHome’s vases and planters — modern, minimal, and artfully designed pieces that bring natural beauty into every space.
-  Updated: 2026-12-01T21:46:50Z
+  Updated: 2026-12-09T21:08:51Z
   Total Products: 718
 - [Candles & Holders](https://maisonoryhome.com/collections/candles-holders): Discover MaisonoryHome’s curated candle and holder collection — soy candles, glass holders, and timeless accents that bring warmth and calm to your home.
   Updated: 2026-12-01T21:46:41Z
@@ -1591,7 +1591,7 @@
   Updated: 2026-11-21T06:21:24Z
   Total Products: 297
 - [Wine Glasses & Barware](https://maisonoryhome.com/collections/wine-glasses-barware): Shop MaisonoryHome’s Wine Glasses & Barware for your next toast. Elegant glassware designed for modern hosting and timeless charm.
-  Updated: 2026-11-11T12:47:32Z
+  Updated: 2026-12-09T21:08:56Z
   Total Products: 75
 - [Coffee & Tea Mugs](https://maisonoryhome.com/collections/coffee-tea-mugs): Explore MaisonoryHome’s Coffee & Tea Mugs—crafted with care to bring warmth, texture, and calm to your morning ritual.
   Updated: 2026-11-21T06:21:24Z
@@ -1639,31 +1639,31 @@
   Updated: 2026-11-11T12:37:44Z
   Total Products: 180
 - [Outdoor & Garden](https://maisonoryhome.com/collections/outdoor-garden): Shop outdoor & garden decor at MaisonoryHome — from rustic farmhouse accents to coastal patio essentials that bring beauty and calm to your outdoor spaces.
-  Updated: 2026-12-03T22:02:26Z
+  Updated: 2026-12-09T21:09:05Z
   Total Products: 2554
 - [price](https://maisonoryhome.com/collections/price)
   Updated: 2026-12-03T22:03:01Z
   Total Products: 1614
 - [Furniture](https://maisonoryhome.com/collections/furniture): Shop quality furniture for every room. Find sofas, sectionals, tables, chairs, bookcases, and storage solutions. Free shipping on select items. Transform your home today.
-  Updated: 2026-12-01T21:47:01Z
+  Updated: 2026-12-09T21:09:01Z
   Total Products: 2150
 - [Sofas & Sectionals](https://maisonoryhome.com/collections/sofas-sectionals): Shop comfortable sofas and modular sectionals. Cloud couches, L-shaped sectionals, sleeper sofas in velvet, corduroy & linen. Free shipping available. Find your perfect couch.
   Updated: 2026-12-01T21:47:01Z
   Total Products: 651
 - [Bookcases & Shelving](https://maisonoryhome.com/collections/bookcases-shelving): Shop bookcases and shelving units. Cube organizers, 3-tier bookshelves, mid-century modern designs. Perfect for home office, bedroom, living room. Free shipping on select items.
-  Updated: 2026-11-16T11:05:35Z
+  Updated: 2026-12-09T21:09:01Z
   Total Products: 304
 - [Nightstands & Bedside Tables](https://maisonoryhome.com/collections/nightstands-bedside-tables): Shop nightstands and bedside tables with drawers, charging stations, and storage. Fluted, mid-century modern, and farmhouse styles. Sets of 2 available. Free shipping on select items.
   Updated: 2026-11-23T23:30:24Z
   Total Products: 95
 - [Storage Solutions](https://maisonoryhome.com/collections/storage-solutions): Shop storage solutions including under-bed containers, fabric bins, closet organizers, and storage baskets. Keep your home organized and clutter-free. Free shipping available.
-  Updated: 2026-12-03T22:02:36Z
+  Updated: 2026-12-09T21:08:40Z
   Total Products: 413
 - [Halloween Decor](https://maisonoryhome.com/collections/halloween-decor): Shop Halloween decorations including table runners, kitchen mats, placemats, and spider web décor. Spooky designs with ghosts, pumpkins, and skeletons. Free shipping available.
   Updated: 2026-12-01T21:46:59Z
   Total Products: 730
 - [Dining Chairs](https://maisonoryhome.com/collections/dining-chairs): Shop dining chairs in sets of 2 and 4. Mid-century modern rattan, farmhouse, and upholstered designs. Comfortable seating for dining rooms and kitchens. Free shipping available.
-  Updated: 2026-12-01T21:45:03Z
+  Updated: 2026-12-09T21:09:00Z
   Total Products: 682
 - [TV Stands & Media Consoles](https://maisonoryhome.com/collections/tv-stands-media-consoles): Shop TV stands and entertainment centers for all TV sizes. Mid-century modern and farmhouse designs with storage. Perfect for living rooms and bedrooms. Free shipping available.
   Updated: 2026-04-20T16:23:19Z
@@ -1672,49 +1672,49 @@
   Updated: 2026-10-28T17:18:02Z
   Total Products: 5
 - [Living Room Essentials](https://maisonoryhome.com/collections/living-room-essentials): Shop our curated living room furniture collection featuring sofas, TV stands, end tables, area rugs, and lighting. Create your perfect living space with premium home decor.
-  Updated: 2026-12-01T21:47:01Z
+  Updated: 2026-12-09T21:08:45Z
   Total Products: 3446
 - [Small Space Solutions](https://maisonoryhome.com/collections/small-space-solutions): Discover space-saving furniture and smart storage solutions for small apartments and compact rooms. Maximize your space with functional, stylish pieces designed for modern living.
-  Updated: 2026-12-03T22:02:36Z
+  Updated: 2026-12-09T21:08:49Z
   Total Products: 4676
 - [Spring Refresh](https://maisonoryhome.com/collections/spring-refresh): Refresh your home for spring with our seasonal decor collection. Light, airy furniture and accessories in fresh colors to brighten your living space this season.
-  Updated: 2026-12-03T22:02:37Z
+  Updated: 2026-12-09T21:09:06Z
   Total Products: 12475
 - [Under $50](https://maisonoryhome.com/collections/under-50): Shop stylish home decor and furniture under $50. Budget-friendly pieces that don't compromise on quality. Transform your space affordably with MaisonoryHome.
-  Updated: 2026-12-07T23:17:50Z
-  Total Products: 8318
+  Updated: 2026-12-09T21:09:39Z
+  Total Products: 8309
 - [Modern Minimalist](https://maisonoryhome.com/collections/modern-minimalist): Discover modern minimalist furniture and decor with clean lines and neutral tones. Create a serene, uncluttered home with our curated minimalist collection.
-  Updated: 2026-11-23T23:30:24Z
+  Updated: 2026-12-09T21:09:01Z
   Total Products: 752
 - [Bohemian & Eclectic](https://maisonoryhome.com/collections/bohemian-eclectic): Shop bohemian and eclectic home decor featuring rattan furniture, vibrant textiles, and artistic pieces. Create a unique, personalized living space with character.
-  Updated: 2026-12-03T22:02:36Z
+  Updated: 2026-12-09T21:09:00Z
   Total Products: 2176
 - [Industrial Chic](https://maisonoryhome.com/collections/industrial-chic): Shop industrial chic furniture with metal accents and reclaimed wood. Create an urban loft aesthetic with our modern industrial home decor collection.
-  Updated: 2026-11-18T09:03:39Z
+  Updated: 2026-12-09T21:09:01Z
   Total Products: 809
 - [Accent Furniture](https://maisonoryhome.com/collections/accent-furniture): Discover unique accent furniture including side tables, benches, and ottomans. Add character and functionality to your home with our statement furniture pieces.
-  Updated: 2026-12-01T21:45:03Z
+  Updated: 2026-12-09T21:09:00Z
   Total Products: 1122
 - [Textiles & Soft Furnishings](https://maisonoryhome.com/collections/textiles-soft-furnishings): Shop home textiles including area rugs, throw pillows, and curtains. Add warmth and comfort to your space with our soft furnishings collection.
-  Updated: 2026-12-03T22:02:36Z
+  Updated: 2026-12-09T21:08:40Z
   Total Products: 1533
 - [Holiday & Christmas](https://maisonoryhome.com/collections/holiday-christmas): Shop Christmas and holiday home decor to create a festive atmosphere. Seasonal decorations, ornaments, and cozy pieces for your holiday celebrations.
-  Updated: 2026-12-03T22:02:33Z
+  Updated: 2026-12-09T21:09:02Z
   Total Products: 1076
 - [Summer Outdoor Living](https://maisonoryhome.com/collections/summer-outdoor-living): Shop summer outdoor furniture and patio decor. Create the perfect outdoor living space with weather-resistant pieces for entertaining and relaxation.
-  Updated: 2026-12-03T22:02:22Z
+  Updated: 2026-12-09T21:09:05Z
   Total Products: 5901
 - [Premium Collection](https://maisonoryhome.com/collections/premium-collection): Explore our premium luxury furniture collection featuring high-end pieces with superior craftsmanship. Elevate your home with timeless, sophisticated design.
-  Updated: 2026-12-03T22:02:36Z
-  Total Products: 10520
+  Updated: 2026-12-09T21:09:38Z
+  Total Products: 10525
 - [Sustainable & Natural Materials](https://maisonoryhome.com/collections/sustainable-natural-materials): Shop sustainable home furniture made from natural, eco-friendly materials. Responsibly sourced pieces that combine environmental consciousness with beautiful design.
-  Updated: 2026-12-03T22:02:32Z
+  Updated: 2026-12-09T21:09:06Z
   Total Products: 7392
 - [Smart Home Accessories](https://maisonoryhome.com/collections/smart-home-accessories): Discover smart home furniture with built-in charging stations and tech features. Modern, functional pieces designed for connected living and convenience.
-  Updated: 2026-12-03T22:02:36Z
+  Updated: 2026-12-09T21:08:45Z
   Total Products: 2083
 - [Wellness & Self-Care](https://maisonoryhome.com/collections/wellness-self-care): Create a wellness sanctuary at home with furniture and decor for meditation, yoga, and relaxation. Peaceful pieces designed to nurture your well-being.
-  Updated: 2026-12-03T22:02:37Z
+  Updated: 2026-12-09T21:09:06Z
   Total Products: 12709
 - [MaisonoryHome Best Sellers](https://maisonoryhome.com/collections/best-sellers-maisonoryhome): Shop MaisonoryHome's best- home decor and furniture. Customer favorites in rugs, sofas, shelving, lighting, and more — all in stock and ready to ship.
   Updated: 2026-10-29T15:07:33Z
@@ -2715,7 +2715,7 @@
 ## Policies
 
 - [Privacy Policy](https://maisonoryhome.com/policies/privacy-policy)
-  Updated: 2026-10-30T08:53:19Z
+  Updated: 2026-12-15T17:38:25Z
 - [Shipping Policy](https://maisonoryhome.com/policies/shipping-policy)
   Updated: 2026-10-13T05:10:49Z
 - [Refund Policy](https://maisonoryhome.com/policies/refund-policy)
