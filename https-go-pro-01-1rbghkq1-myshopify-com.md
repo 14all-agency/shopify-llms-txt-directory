@@ -6,7 +6,7 @@
 - Timezone: America/New_York
 - Created At: 2026-04-20T04:18:55Z
 - Contact Email: gfeed.app@gmail.com
-- Updated At: 2026-12-09T00:29:37.518Z
+- Updated At: 2026-12-17T00:34:06.252Z
 
 ## Products
 
@@ -157,7 +157,7 @@
 ## Policies
 
 - [Privacy Policy](https://go-pro-01-1rbghkq1.myshopify.com/policies/privacy-policy)
-  Updated: 2026-12-04T01:43:01Z
+  Updated: 2026-12-15T19:58:43Z
 
 ## Optional
 
