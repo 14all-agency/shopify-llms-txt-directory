@@ -6,7 +6,7 @@
 - Timezone: Pacific/Auckland
 - Created At: 2026-09-05T01:22:31Z
 - Contact Email: usaautopartsdirect@gmail.com
-- Updated At: 2026-12-09T01:08:01.168Z
+- Updated At: 2026-12-17T01:01:48.861Z
 
 ## Products
 
@@ -1220,14 +1220,7 @@
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0748/5961/0200/files/s-l1600_f6a9148f-432b-4fef-bf71-23104e10bdd1.webp?v=1788996752
   Price: $4,045.00 USD
-- [Replacement Fuel Pump and Filter for Yamaha (6BG-13910-01-00, 6BG-13915-00-00)](https://usaautopartsdirect.com/products/yamaha-replacement-fuel-pump-filter-for-yamaha-6bg-13910-01-00-6bg-13915-00-00-188489698234): Replacement Fuel Pump and Filter for Yamaha (6BG-13910-01-00, 6BG-13915-00-00). Supplied product details follow. Specifications and fitment Includes: - Yamaha Replacement Fuel Pump + Filter Fits Models: - Yamaha Outboard Motors Model Years: - Check fitment before purchase Submodels: - Applies to listed models Engine Options: - Compatible with standard engine options Description: This Yamaha Replacement Fuel Pump and Filter is designed to ensure optimal fuel delivery and filtration for your Yamaha outboard motor. It replaces OEM part numbers 6BG-13910-01-00 and 6BG-13915-00-00, providing reliable performance and longevity. Features: - Direct replacement for specific Yamaha outboard models - Ensures efficient fuel delivery and filtration - High-quality construction for durability - Easy installation with OEM compatibility - Maintains engine performance and reliability
-  Updated: 2026-11-24T10:30:33Z
-  Vendor: Usa Autoparts Direct
-  Product Type: 
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0748/5961/0200/files/s-l1600_4ff23f89-49b8-4037-9f6a-8a57549b2c17.webp?v=1788996750
-  Price: $500.00 USD
-[List Continued](https://usaautopartsdirect.com/a/llms-agent/llms.txt?shop=fg6grr-b1.myshopify.com&type=PRODUCTS&cursor=eyJsYXN0X2lkIjo4OTczMzM0OTA0OTIwLCJsYXN0X3ZhbHVlIjoiODk3MzMzNDkwNDkyMCJ9)
+[List Continued](https://usaautopartsdirect.com/a/llms-agent/llms.txt?shop=fg6grr-b1.myshopify.com&type=PRODUCTS&cursor=eyJsYXN0X2lkIjo4OTczMzM0ODcyMTUyLCJsYXN0X3ZhbHVlIjoiODk3MzMzNDg3MjE1MiJ9)
 
 ## Collections
 
@@ -1235,8 +1228,8 @@
   Updated: 2026-10-02T02:32:46Z
   Total Products: 0
 - [master](https://usaautopartsdirect.com/collections/master)
-  Updated: 2026-12-08T12:25:35Z
-  Total Products: 1859775
+  Updated: 2026-12-16T12:24:37Z
+  Total Products: 1859757
 
 ## Blogs
 
@@ -1390,13 +1383,22 @@
   - [The Insider's Guide to Auto Accessories: Understanding the Categories of Auto Parts](https://usaautopartsdirect.com/blogs/news/the-insiders-guide-to-auto-accessories-understanding-the-categories-of-auto-parts): The Insider's Guide to Auto Accessories: Understanding the Categories of Auto Parts
     Updated: 2026-12-07T01:05:03Z
     Author: USA Auto Parts Direct
+  - [Simplifying the Purchase of Car Parts Online: An Explainer for Beginners](https://usaautopartsdirect.com/blogs/news/simplifying-the-purchase-of-car-parts-online-an-explainer-for-beginners): Simplifying the Purchase of Car Parts Online: An Explainer for Beginners
+    Updated: 2026-12-11T00:03:15Z
+    Author: USA Auto Parts Direct
+  - [Beyond Functionality: Diverse Auto Accessories to Personalize Your Vehicle](https://usaautopartsdirect.com/blogs/news/beyond-functionality-diverse-auto-accessories-to-personalize-your-vehicle): Beyond Functionality: Diverse Auto Accessories to Personalize Your Vehicle
+    Updated: 2026-12-13T00:06:10Z
+    Author: USA Auto Parts Direct
+  - [Essential Auto Accessories for Long-Term Vehicle Maintenance](https://usaautopartsdirect.com/blogs/news/essential-auto-accessories-for-long-term-vehicle-maintenance): Essential Auto Accessories for Long-Term Vehicle Maintenance
+    Updated: 2026-12-14T01:02:55Z
+    Author: USA Auto Parts Direct
 
 ## Store Pages
 
 - [Contact](https://usaautopartsdirect.com/pages/contact): # Contact USA Auto Parts Direct Need help with a product, vehicle fitment, an existing order, shipping or a return? Our customer service team is he...
-  Updated: 2026-09-27T11:39:53Z
+  Updated: 2026-12-15T10:41:15Z
 - [About us](https://usaautopartsdirect.com/pages/about-us): About USA Auto Parts Direct USA Auto Parts Direct was created to make finding and buying automotive parts online simpler. We supply a large range o...
-  Updated: 2026-09-27T11:59:12Z
+  Updated: 2026-12-15T10:43:09Z
 - [FAQ](https://usaautopartsdirect.com/pages/faq): Frequently Asked Questions Find answers to common questions about ordering automotive parts from USA Auto Parts Direct. How do I know if a part wil...
   Updated: 2026-09-11T00:32:42Z
 - [Your Privacy Choices](https://usaautopartsdirect.com/pages/data-sharing-opt-out): As described in our Privacy Policy, we collect personal information from your interactions with us and our website, including through cookies and s...
@@ -1407,7 +1409,7 @@
 ## Policies
 
 - [Privacy Policy](https://usaautopartsdirect.com/policies/privacy-policy)
-  Updated: 2026-10-28T22:11:12Z
+  Updated: 2026-12-15T10:52:02Z
 - [Shipping Policy](https://usaautopartsdirect.com/policies/shipping-policy)
   Updated: 2026-09-24T10:25:51Z
 - [Refund Policy](https://usaautopartsdirect.com/policies/refund-policy)
