@@ -7,40 +7,40 @@
 - Created At: 2017-09-04T21:22:14Z
 - Contact Email: marc@cadeaugourmand.ca
 - Contact Phone: +14506414522
-- Updated At: 2026-12-10T20:46:42.101Z
+- Updated At: 2026-12-17T20:50:34.278Z
 
 ## Products
 
 - [Salsa Tomate & Pêche au Sirop d'Érable | La Grande Gourmandise](https://cadeaugourmand.ca/products/salsa-tomate-peche-erable-quebecoise): Salsa artisanale québécoise tomate et pêche au sirop d'érable — douce, fruitée, légèrement piquante. Parfaite avec nachos, grillades, poisson ou pâtes. 350 ml.
-  Updated: 2026-11-28T21:20:07Z
+  Updated: 2026-12-11T00:25:47Z
   Vendor: La Grande Gourmandise
   Product Type: Condiments et tartinades
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/2332/8537/files/salsa-net.webp?v=1772311146
   Price: 7,95 $ CAD
 - [Confit d'Oignons Caramélisés au Sirop d'Érable | La Grande Gourmandise](https://cadeaugourmand.ca/products/confit-oignons-caramelises-grande-gourmandise): Confit d'oignons caramélisés artisanal au sirop d'érable et fraises. Parfait avec fromages, charcuteries et grillades. Produit gourmand québécois 190ml.
-  Updated: 2026-10-06T19:54:50Z
+  Updated: 2026-12-15T22:25:52Z
   Vendor: La Grande Gourmandise
   Product Type: Condiments et tartinades
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/2332/8537/files/confit.webp?v=1772311062
   Price: 9,95 $ CAD
 - [Caramel Fleur de Sel – La Grande Gourmandise | Artisanal, Québec | 190 ml](https://cadeaugourmand.ca/products/caramel-fleur-de-sel-grande-gourmandise): Caramel onctueux à la fleur de sel, fait au Québec par La Grande Gourmandise. Boisson de soya biologique, sans artifice. Parfait sur crêpes, gâteaux ou à la cuillère. 190 ml.
-  Updated: 2026-11-28T21:20:07Z
+  Updated: 2026-12-14T13:48:46Z
   Vendor: La Grande Gourmandise
   Product Type: Tartinades et caramels
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/2332/8537/files/caramel-gg.webp?v=1772310677
   Price: 10,95 $ CAD
 - [Planche à découper en érable canadien | Cadeau Gourmand](https://cadeaugourmand.ca/products/planche-en-erable-canadien-la-grande-gourmandise-14x7-pouces): Découvrez notre planche à découper en érable dur canadien, fabriquée au Québec. Format de 35 × 17,5 cm, idéale en cuisine ou comme cadeau à offrir.
-  Updated: 2026-10-26T04:45:43Z
+  Updated: 2026-12-12T22:04:19Z
   Vendor: La Grande Gourmandise
   Product Type: Accessoires de cuisine
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/2332/8537/files/planche-bois-gg-1025.webp?v=1772309940
   Price: 20,00 $ CAD
 - [Marmelades Artisanales Les Zempotés – Orange Sanguine & Pamplemousse | Québec](https://cadeaugourmand.ca/products/marmelade-orange-sanguine-zempotes): Marmelades artisanales Les Zempotés de Boucherville : orange sanguine et pamplemousse. Équilibre sucré-acide parfait. 190 ml. Produit du Québec.
-  Updated: 2026-12-02T17:37:47Z
+  Updated: 2026-12-12T22:04:18Z
   Vendor: Les Zempotés
   Product Type: Confitures et marmelades
   Availability: Available
@@ -54,7 +54,7 @@
     Image: https://cdn.shopify.com/s/files/1/2332/8537/files/zempotes-marmelade-pamplemousse-1025.webp?v=1772309597
     Price: 9,75 $ CAD
 - [Ketchup, Confit & Gelées de Légumes Les Zempotés – Condiments Artisanaux | Québec](https://cadeaugourmand.ca/products/confit-doignons): Condiments artisanaux Les Zempotés de Boucherville : confit d’oignon au vin rouge, ketchup aux fruits et gelées de légumes. 190 ml. Parfaits pour fromages, charcuteries et aperos.
-  Updated: 2026-10-06T19:54:51Z
+  Updated: 2026-12-15T22:22:16Z
   Vendor: Les Zempotés
   Product Type: Condiments
   Availability: Available
@@ -80,14 +80,14 @@
     Image: https://cdn.shopify.com/s/files/1/2332/8537/files/zempotes-gelee-poivrons-rouges-1025.webp?v=1772308764
     Price: 9,75 $ CAD
 - [Coffret Sauces Piquantes | La Pimenterie | Cadeau Gourmand](https://cadeaugourmand.ca/products/coffret-sauces-piquantes-pimenterie-montreal): Découvrez 3 sauces piquantes artisanales de La Pimenterie à Montréal : Vertigo, Special Hop et Royal Bourbon. Sans gluten, végétariennes, 3 x 148 ml.
-  Updated: 2026-12-05T21:57:51Z
+  Updated: 2026-12-11T02:11:29Z
   Vendor: La Grande Gourmandise
   Product Type: Condiments et sauces
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/2332/8537/files/trio-sauces-piquantes-0626.webp?v=1781013242
   Price: 30,00 $ CAD
 - [Tartinades & Caramels Artisanaux Les Zempotés – 4 Saveurs | Boucherville, Québec](https://cadeaugourmand.ca/products/tartinades-caramels-artisanaux-quebec): Tartinades et caramels artisanaux Les Zempotés de Boucherville : chocolat-framboise-fleur de sel, caramel érable, café et épices. Goût maison, ingrédients simples. Cadeau gourmand.
-  Updated: 2026-11-13T21:05:06Z
+  Updated: 2026-12-15T22:25:01Z
   Vendor: Les Zempotés
   Product Type: Tartinades et confitures
   Availability: Available
@@ -109,7 +109,7 @@
     Image: https://cdn.shopify.com/s/files/1/2332/8537/files/zempotes-caramel-erable.webp?v=1772306879
     Price: 10,95 $ CAD
 - [Carte-Cadeau Cadeau Gourmand – Coffrets Artisanaux Québécois | Sans Expiration](https://cadeaugourmand.ca/products/carte-cadeau): Offrez une carte-cadeau Cadeau Gourmand et laissez vos proches choisir parmi nos coffrets gourmands artisanaux du Québec. Disponible en 25$, 50$, 75$ et 100$. Sans expiration.
-  Updated: 2026-11-20T18:32:45Z
+  Updated: 2026-12-11T00:42:37Z
   Vendor: La Grande Gourmandise
   Product Type: Carte-cadeau
   Availability: Available
@@ -131,7 +131,7 @@
     Image: https://cdn.shopify.com/s/files/1/2332/8537/files/carte-cadeau-0924.jpg?v=1727477610
     Price: 25,00 $ CAD
 - [Bombes à cocktail 3D Poseidn | Boîte de 6 | Cadeau Gourmand](https://cadeaugourmand.ca/products/bombes-a-cocktail-en-3d): Découvrez les bombes à cocktail 3D Poseidn : Mai Tai, Cosmopolitan ou Gin & Tonic. Boîte de 6, sans alcool et végétaliennes, pour cocktails et mocktails.
-  Updated: 2026-11-27T12:53:25Z
+  Updated: 2026-12-11T00:36:40Z
   Vendor: La Grande Gourmandise
   Product Type: Boissons et cocktails
   Availability: Available
@@ -149,7 +149,7 @@
     Image: https://cdn.shopify.com/s/files/1/2332/8537/files/bombes-poseidn-gintonic-1025.webp?v=1772291583
     Price: 15,95 $ CAD
 - [Trio de terrines | Bœuf ou pintade | Cadeau Gourmand](https://cadeaugourmand.ca/products/trio-terrines-artisanales-quebec): Offrez le Trio de terrines : trois terrines et rillettes artisanales de fermes familiales québécoises. Choisissez le trio bœuf ou pintade pour un apéro gourmand.
-  Updated: 2026-12-07T19:12:26Z
+  Updated: 2026-12-17T13:56:06Z
   Vendor: La Grande Gourmandise
   Product Type: Charcuterie artisanale
   Availability: Available
@@ -163,7 +163,7 @@
     Image: https://cdn.shopify.com/s/files/1/2332/8537/files/trio-pintarade-interieur-0626.webp?v=1781013637
     Price: 42,00 $ CAD
 - [Confitures Artisanales Les Zempotés – 5 Saveurs | Boucherville, Québec](https://cadeaugourmand.ca/products/confitures-les-zempotes): Confitures artisanales Les Zempotés de Boucherville : bleuets, framboises, fraises et cerises de terre mijotés au sirop d'érable. Cuisinées un pot à la fois.
-  Updated: 2026-12-02T17:55:36Z
+  Updated: 2026-12-12T22:04:16Z
   Vendor: Les Zempotés
   Product Type: Confiture artisanale
   Availability: Available
@@ -189,7 +189,7 @@
     Image: https://cdn.shopify.com/s/files/1/2332/8537/files/zempotes-confiture-cdt.webp?v=1772143558
     Price: 9,75 $ CAD
 - [Gelées Artisanales Les Zempotés – 7 Saveurs | Boucherville, Québec](https://cadeaugourmand.ca/products/gelees-les-zempotes): Gelées artisanales Les Zempotés de Boucherville : bleuets-citron, betteraves-pommes, cerises de terre, concombre, framboises et plus. Parfaites avec terrines, fromages et pâtés.
-  Updated: 2026-12-03T21:36:23Z
+  Updated: 2026-12-12T22:04:15Z
   Vendor: Les Zempotés
   Product Type: Gelée artisanale
   Availability: Available
@@ -223,14 +223,14 @@
     Image: https://cdn.shopify.com/s/files/1/2332/8537/files/zempotes-gelee-poivrons-rouges.webp?v=1772143281
     Price: 9,75 $ CAD
 - [Éclats Érable-Chocolat – La Grande Gourmandise | Caramel, Chocolat Noir & Amandes](https://cadeaugourmand.ca/products/eclats-erable-chocolat): Éclats érable-chocolat La Grande Gourmandise : caramel à l'érable québécois enrobé de chocolat noir et brisures d'amandes. 100 g d'addiction garantie.
-  Updated: 2026-12-02T17:37:46Z
+  Updated: 2026-12-12T00:42:55Z
   Vendor: La Grande Gourmandise
   Product Type: Chocolat artisanal
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/2332/8537/files/eclats-planche-bois.webp?v=1772314559
   Price: 9,00 $ CAD
 - [Sous-verre Soif de bonheur](https://cadeaugourmand.ca/products/sous-verre-soif-de-bonheur): Un accessoire de table qui porte bien son nom, parce que le bonheur se savoure mieux autour d'une belle table. 🌳✨ Fabriqué au Québec en bois d'érable canadien, ce sous-verre artisanal « Soif de bonheur » est aussi élégant comme accessoire que comme beau cadeau. Chaleureux, authentique et local — il apporte une touche de caractère à n'importe quelle table. 🛒 Choisissez votre format : 🌳 1 sous-verre — pour commencer ou compléter une collection🌳 Ensemble de 2 — parfait à offrir en duo🌳 Ensemble de 4 — pour habiller une table au complet ✨ Fabriqué artisanalement au Québec en bois d'érable canadien.🎁 Un cadeau élégant et local pour toutes les occasions.💌 Parfait seul ou dans le cadre d'un coffret cadeau personnalisé.
-  Updated: 2026-10-27T11:50:52Z
+  Updated: 2026-12-10T23:15:23Z
   Vendor: La Grande Gourmandise
   Product Type: Accessoires de table
   Availability: Available
@@ -248,14 +248,14 @@
     Image: https://cdn.shopify.com/s/files/1/2332/8537/files/sous-verres-gg-1025.jpg?v=1759951689
     Price: 24,00 $ CAD
 - [Chocolat de Dubaï | Pistaches et knafeh, 190 g | Cadeau Gourmand](https://cadeaugourmand.ca/products/chocolat-de-dubai): Découvrez une tablette de chocolat de Dubaï de 190 g : chocolat noir, pistaches et knafeh croustillant. Faite à la main par un pâtissier de Québec.
-  Updated: 2026-12-04T21:06:26Z
+  Updated: 2026-12-10T23:15:24Z
   Vendor: La Grande Gourmandise
   Product Type: Chocolat artisanal
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/2332/8537/files/dubai-noir-1026.webp?v=1792946204
   Price: 20,00 $ CAD
 - [Panettone traditionnel fait à Montréal | Cadeau Gourmand](https://cadeaugourmand.ca/products/panettone-traditionnel): Offrez un panettone traditionnel fait à Montréal, au levain naturel, à la vanille et aux agrumes confits. Formats 500 g et 1 kg. Précommandez pour Noël.
-  Updated: 2026-11-12T19:25:56Z
+  Updated: 2026-12-10T23:15:24Z
   Vendor: Cadeau Gourmand
   Product Type: Pâtisserie
   Availability: Available
@@ -268,38 +268,8 @@
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/2332/8537/files/panettone-situation-1026.webp?v=1792440549
     Price: 76,00 $ CAD
-- [Trio Caramels | Érable, fleur de sel et café | Cadeau Gourmand](https://cadeaugourmand.ca/products/trio-caramels): Offrez Trio Caramels : trois caramels artisanaux québécois à l’érable, à la fleur de sel et au café. Un coffret gourmand à savourer à la cuillère.
-  Updated: 2026-12-10T12:03:26Z
-  Vendor: La Grande Gourmandise
-  Product Type: Coffret cadeau
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/2332/8537/files/trio-caramels-interieur.webp?v=1772141644
-  - [Manchon rose "Petite dose d'amour"](https://cadeaugourmand.ca/products/trio-caramels?variant=44307565904054)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/2332/8537/files/trio-caramels-rose-0626.webp?v=1781013039
-    Price: 25,00 $ CAD
-  - [Manchon beige "Un instant de bonheur"](https://cadeaugourmand.ca/products/trio-caramels?variant=44307565936822)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/2332/8537/files/trio-caramel-beige-0626.webp?v=1781013039
-    Price: 25,00 $ CAD
-  - [Ruban rouge (sans manchon)](https://cadeaugourmand.ca/products/trio-caramels?variant=44307565969590)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/2332/8537/files/trio-caramels-interieur.webp?v=1772141644
-    Price: 25,00 $ CAD
-  - [Ruban vert forêt (sans manchon)](https://cadeaugourmand.ca/products/trio-caramels?variant=44307566067894)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/2332/8537/files/trio-caramels-interieur.webp?v=1772141644
-    Price: 25,00 $ CAD
-  - [Ruban bleu royal (sans manchon)](https://cadeaugourmand.ca/products/trio-caramels?variant=44307566166198)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/2332/8537/files/trio-caramels-interieur.webp?v=1772141644
-    Price: 25,00 $ CAD
-  - [Ruban noir (sans manchon)](https://cadeaugourmand.ca/products/trio-caramels?variant=44307566231734)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/2332/8537/files/trio-caramels-interieur.webp?v=1772141644
-    Price: 25,00 $ CAD
 - [Trio Gourmet](https://cadeaugourmand.ca/products/trio-gourmet): Coffret cadeau gourmand québécois haut de gamme composé de 3 spécialités artisanales de La Grande Gourmandise, élaborées au Québec, pour toutes les occasions et tous les budgets. Les meilleures choses arrivent en petits pots 🍮✨ 🛒 Ce que contient le coffret : 🍺 Gelée artisanale - Saveur Bière 0,0% – 60 ml | La Grande GourmandiseUne gelée unique et savoureuse, parfaite pour rehausser vos plats ou accompagner un fromage, sans une goutte d'alcool. 🍮 Caramel à la fleur de sel – 60 ml | La Grande GourmandiseVelouté, sucré et légèrement salé, un caramel qu'on ne peut tout simplement pas arrêter de goûter. 🧅 Confit d'oignons caramélisés – 60 ml | La Grande GourmandiseLégèrement sucré et velouté, l'accompagnement idéal pour charcuteries, fromages et burgers. ✨ Tous les produits sont élaborés par La Grande Gourmandise, un artisan québécois d'exception.🎀 Présenté dans sa petite boîte blanche avec manchon en carton ou ruban de la couleur de votre choix.💌 Personnalisation incluse sur demande pour les cadeaux corporatifs.
-  Updated: 2026-12-10T16:30:07Z
+  Updated: 2026-12-17T14:43:42Z
   Vendor: La Grande Gourmandise
   Product Type: Coffret cadeau
   Availability: Available
@@ -325,7 +295,7 @@
     Image: https://cdn.shopify.com/s/files/1/2332/8537/files/trio-gourmet.webp?v=1772140211
     Price: 25,00 $ CAD
 - [Duo gourmet | Coffret de 2 délices artisanaux | Cadeau Gourmand](https://cadeaugourmand.ca/products/duo-gourmet): Offrez Duo gourmet : salsa tomate et pêche avec confit d’oignons, ou foie gras de canard avec gelée de cerise de terre et érable. Deux délices québécois.
-  Updated: 2026-12-07T16:41:03Z
+  Updated: 2026-12-11T00:27:26Z
   Vendor: La Grande Gourmandise
   Product Type: Coffret cadeau
   Availability: Available
@@ -371,7 +341,7 @@
     Image: https://cdn.shopify.com/s/files/1/2332/8537/files/duogourmet-foiegras-confiture-2-1025.webp?v=1772139941
     Price: 69,00 $ CAD
 - [Cadeau naissance et douceurs | Un Petit Bonheur | Cadeau Gourmand](https://cadeaugourmand.ca/products/un-petit-bonheur): Offrez une douce attention aux nouveaux parents : soins LOLO pour bébé, tire éponge à l’érable au chocolat noir et gruau frigo. Un coffret québécois attentionné.
-  Updated: 2026-10-26T21:14:26Z
+  Updated: 2026-12-10T23:15:26Z
   Vendor: La Grande Gourmandise
   Product Type: Coffret cadeau
   Availability: Available
@@ -389,14 +359,14 @@
     Image: https://cdn.shopify.com/s/files/1/2332/8537/files/un-petit-bonheur-1026.webp?v=1792870425
     Price: 75,00 $ CAD
 - [Le Temps des sucres | Coffret cadeau érable | Cadeau Gourmand](https://cadeaugourmand.ca/products/le-temps-des-sucres): Offrez Le Temps des sucres : 6 délices artisanaux, dont cornets chocolat-érable, ponce hivernale, sirop bio, beurre, sucre et fondants à l’érable.
-  Updated: 2026-12-09T19:47:36Z
+  Updated: 2026-12-12T09:24:19Z
   Vendor: La Grande Gourmandise
   Product Type: Coffret cadeau
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/2332/8537/files/le-temps-des-sucres-1025.webp?v=1772135108
   Price: 45,00 $ CAD
 - [Coffret Cocooning - Cadeau Détente Québécois | 6 Produits Artisanaux](https://cadeaugourmand.ca/products/coffret-cocooning): Coffret détente avec bougie, tisane, chocolats et bonbons artisanaux québécois. Le cadeau parfait pour un moment de relaxation!
-  Updated: 2026-12-04T22:01:26Z
+  Updated: 2026-12-12T02:48:11Z
   Vendor: La Grande Gourmandise
   Product Type: Coffret cadeau
   Availability: Available
@@ -418,7 +388,7 @@
     Image: https://cdn.shopify.com/s/files/1/2332/8537/files/cocooning-2025-vendus-2026_floem.webp?v=1792503588
     Price: 65,00 $ CAD
 - [Trio Apéro | Coffret avec option végé | Cadeau Gourmand](https://cadeaugourmand.ca/products/trio-apero): Offrez le Trio Apéro : 3 produits artisanaux québécois, 4 choix dont une version végé avec terrine Les Goulues. Un cadeau savoureux pour vos 5 à 7.
-  Updated: 2026-12-10T12:34:16Z
+  Updated: 2026-12-16T15:13:56Z
   Vendor: La Grande Gourmandise
   Product Type: Coffret cadeau
   Availability: Available
@@ -500,14 +470,14 @@
     Image: https://cdn.shopify.com/s/files/1/2332/8537/files/Tentations-gourmandes.webp?v=1793215977
     Price: 40,00 $ CAD
 - [Bombes à Cocktail 3D | Coffret 8 Saveurs Gin Tonic & Mocktail - Cadeau Gourmand](https://cadeaugourmand.ca/products/bombes-cocktail-gin-tonic-3d-coffret-8-saveurs): Coffret 8 bombes à cocktail 3D pour gin tonic et mocktails. 4 saveurs originales, vegan et sans gluten. Cadeau gourmand idéal, prêt en 3 étapes.
-  Updated: 2026-12-09T22:12:52Z
+  Updated: 2026-12-14T13:17:21Z
   Vendor: La Grande Gourmandise
   Product Type: Boissons et cocktails
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/2332/8537/files/poseidn-gin-tonic-coffret-8-bombes.webp?v=1772315361
   Price: 25,95 $ CAD
 - [Chocolats fins Christophe Morel | Boîtes artisanales québécoises – Cadeau Gourmand](https://cadeaugourmand.ca/products/chocolats-fins-christophe-morel): Offrez les chocolats fins Christophe Morel, maître chocolatier québécois. Sphères caramélisées, ganaches et pralinés faits main. Boîtes de 9, 16 ou 25 pièces. Livraison partout au Canada.
-  Updated: 2026-12-10T20:44:57Z
+  Updated: 2026-12-15T14:25:55Z
   Vendor: La Grande Gourmandise
   Product Type: Chocolats fins
   Availability: Available
@@ -528,221 +498,8 @@
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/2332/8537/files/morel-9chocolats.webp?v=1794065595
     Price: 30,00 $ CAD
-- [Oursons guimauve et chocolat | Cadeau Gourmand](https://cadeaugourmand.ca/products/oursons-guimauve-et-chocolat): Découvrez 6 oursons artisanaux à la guimauve, enrobés de chocolat noir, au lait ou ruby. Une douceur réconfortante, faite à la main à Montréal.
-  Updated: 2026-12-10T18:31:26Z
-  Vendor: La Grande Gourmandise
-  Product Type: 
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/2332/8537/files/3-oursons-inspiration-gourmande.png?v=1789580618
-  Price: 19,95 $ CAD
-- [Duo de Petites Attentions | Coffrets cadeaux | Cadeau Gourmand](https://cadeaugourmand.ca/products/duo-de-petites-attentions): Offrez deux Petites Attentions : caramel fleur de sel, confiture bleuets et érable ou tartinade chocolat-framboise, chacun présenté dans un élégant coffret.
-  Updated: 2026-11-28T20:44:58Z
-  Vendor: La Grande Gourmandise
-  Product Type: Cadeau gourmand
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/2332/8537/files/boite-noire-petite-attention-cara-1026.webp?v=1792612120
-  - [Caramel fleur de sel / Caramel fleur de sel / Ruban rouge](https://cadeaugourmand.ca/products/duo-de-petites-attentions?variant=67565629538486)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/2332/8537/files/boite-noire-petite-attention-cara-1026.webp?v=1792612120
-    Price: 32,00 $ CAD
-  - [Caramel fleur de sel / Caramel fleur de sel / Ruban noir](https://cadeaugourmand.ca/products/duo-de-petites-attentions?variant=67565629571254)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/2332/8537/files/boite-noire-petite-attention-cara-1026.webp?v=1792612120
-    Price: 32,00 $ CAD
-  - [Caramel fleur de sel / Caramel fleur de sel / Ruban vert lime](https://cadeaugourmand.ca/products/duo-de-petites-attentions?variant=67565629604022)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/2332/8537/files/boite-noire-petite-attention-cara-1026.webp?v=1792612120
-    Price: 32,00 $ CAD
-  - [Caramel fleur de sel / Caramel fleur de sel / Ruban bleu royal](https://cadeaugourmand.ca/products/duo-de-petites-attentions?variant=67565629636790)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/2332/8537/files/boite-noire-petite-attention-cara-1026.webp?v=1792612120
-    Price: 32,00 $ CAD
-  - [Caramel fleur de sel / Caramel fleur de sel / Ruban vert émeraude](https://cadeaugourmand.ca/products/duo-de-petites-attentions?variant=67565629669558)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/2332/8537/files/boite-noire-petite-attention-cara-1026.webp?v=1792612120
-    Price: 32,00 $ CAD
-  - [Caramel fleur de sel / Caramel fleur de sel / Ruban argent](https://cadeaugourmand.ca/products/duo-de-petites-attentions?variant=67812239605942)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/2332/8537/files/boite-noire-petite-attention-cara-1026.webp?v=1792612120
-    Price: 32,00 $ CAD
-  - [Caramel fleur de sel / Confiture bleuets et érable / Ruban rouge](https://cadeaugourmand.ca/products/duo-de-petites-attentions?variant=67565629702326)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/2332/8537/files/boite-noire-petite-attention-cara-1026.webp?v=1792612120
-    Price: 32,00 $ CAD
-  - [Caramel fleur de sel / Confiture bleuets et érable / Ruban noir](https://cadeaugourmand.ca/products/duo-de-petites-attentions?variant=67565629735094)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/2332/8537/files/boite-noire-petite-attention-cara-1026.webp?v=1792612120
-    Price: 32,00 $ CAD
-  - [Caramel fleur de sel / Confiture bleuets et érable / Ruban vert lime](https://cadeaugourmand.ca/products/duo-de-petites-attentions?variant=67565629767862)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/2332/8537/files/boite-noire-petite-attention-cara-1026.webp?v=1792612120
-    Price: 32,00 $ CAD
-  - [Caramel fleur de sel / Confiture bleuets et érable / Ruban bleu royal](https://cadeaugourmand.ca/products/duo-de-petites-attentions?variant=67565629800630)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/2332/8537/files/boite-noire-petite-attention-cara-1026.webp?v=1792612120
-    Price: 32,00 $ CAD
-  - [Caramel fleur de sel / Confiture bleuets et érable / Ruban vert émeraude](https://cadeaugourmand.ca/products/duo-de-petites-attentions?variant=67565629833398)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/2332/8537/files/boite-noire-petite-attention-cara-1026.webp?v=1792612120
-    Price: 32,00 $ CAD
-  - [Caramel fleur de sel / Confiture bleuets et érable / Ruban argent](https://cadeaugourmand.ca/products/duo-de-petites-attentions?variant=67812239638710)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/2332/8537/files/boite-noire-petite-attention-cara-1026.webp?v=1792612120
-    Price: 32,00 $ CAD
-  - [Caramel fleur de sel / Tartinade chocolat noir framboise et fleur de sel / Ruban rouge](https://cadeaugourmand.ca/products/duo-de-petites-attentions?variant=67565629866166)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/2332/8537/files/boite-noire-petite-attention-cara-1026.webp?v=1792612120
-    Price: 32,00 $ CAD
-  - [Caramel fleur de sel / Tartinade chocolat noir framboise et fleur de sel / Ruban noir](https://cadeaugourmand.ca/products/duo-de-petites-attentions?variant=67565629898934)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/2332/8537/files/boite-noire-petite-attention-cara-1026.webp?v=1792612120
-    Price: 32,00 $ CAD
-  - [Caramel fleur de sel / Tartinade chocolat noir framboise et fleur de sel / Ruban vert lime](https://cadeaugourmand.ca/products/duo-de-petites-attentions?variant=67565629931702)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/2332/8537/files/boite-noire-petite-attention-cara-1026.webp?v=1792612120
-    Price: 32,00 $ CAD
-  - [Caramel fleur de sel / Tartinade chocolat noir framboise et fleur de sel / Ruban bleu royal](https://cadeaugourmand.ca/products/duo-de-petites-attentions?variant=67565629964470)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/2332/8537/files/boite-noire-petite-attention-cara-1026.webp?v=1792612120
-    Price: 32,00 $ CAD
-  - [Caramel fleur de sel / Tartinade chocolat noir framboise et fleur de sel / Ruban vert émeraude](https://cadeaugourmand.ca/products/duo-de-petites-attentions?variant=67565629997238)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/2332/8537/files/boite-noire-petite-attention-cara-1026.webp?v=1792612120
-    Price: 32,00 $ CAD
-  - [Caramel fleur de sel / Tartinade chocolat noir framboise et fleur de sel / Ruban argent](https://cadeaugourmand.ca/products/duo-de-petites-attentions?variant=67812239671478)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/2332/8537/files/boite-noire-petite-attention-cara-1026.webp?v=1792612120
-    Price: 32,00 $ CAD
-  - [Confiture bleuets et érable / Caramel fleur de sel / Ruban rouge](https://cadeaugourmand.ca/products/duo-de-petites-attentions?variant=67565630030006)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/2332/8537/files/petite-attention-0626.webp?v=1781012450
-    Price: 32,00 $ CAD
-  - [Confiture bleuets et érable / Caramel fleur de sel / Ruban noir](https://cadeaugourmand.ca/products/duo-de-petites-attentions?variant=67565630062774)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/2332/8537/files/petite-attention-0626.webp?v=1781012450
-    Price: 32,00 $ CAD
-  - [Confiture bleuets et érable / Caramel fleur de sel / Ruban vert lime](https://cadeaugourmand.ca/products/duo-de-petites-attentions?variant=67565630095542)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/2332/8537/files/petite-attention-0626.webp?v=1781012450
-    Price: 32,00 $ CAD
-  - [Confiture bleuets et érable / Caramel fleur de sel / Ruban bleu royal](https://cadeaugourmand.ca/products/duo-de-petites-attentions?variant=67565630128310)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/2332/8537/files/petite-attention-0626.webp?v=1781012450
-    Price: 32,00 $ CAD
-  - [Confiture bleuets et érable / Caramel fleur de sel / Ruban vert émeraude](https://cadeaugourmand.ca/products/duo-de-petites-attentions?variant=67565630161078)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/2332/8537/files/petite-attention-0626.webp?v=1781012450
-    Price: 32,00 $ CAD
-  - [Confiture bleuets et érable / Caramel fleur de sel / Ruban argent](https://cadeaugourmand.ca/products/duo-de-petites-attentions?variant=67812239704246)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/2332/8537/files/petite-attention-0626.webp?v=1781012450
-    Price: 32,00 $ CAD
-  - [Confiture bleuets et érable / Confiture bleuets et érable / Ruban rouge](https://cadeaugourmand.ca/products/duo-de-petites-attentions?variant=67565630193846)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/2332/8537/files/petite-attention-0626.webp?v=1781012450
-    Price: 32,00 $ CAD
-  - [Confiture bleuets et érable / Confiture bleuets et érable / Ruban noir](https://cadeaugourmand.ca/products/duo-de-petites-attentions?variant=67565630226614)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/2332/8537/files/petite-attention-0626.webp?v=1781012450
-    Price: 32,00 $ CAD
-  - [Confiture bleuets et érable / Confiture bleuets et érable / Ruban vert lime](https://cadeaugourmand.ca/products/duo-de-petites-attentions?variant=67565630259382)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/2332/8537/files/petite-attention-0626.webp?v=1781012450
-    Price: 32,00 $ CAD
-  - [Confiture bleuets et érable / Confiture bleuets et érable / Ruban bleu royal](https://cadeaugourmand.ca/products/duo-de-petites-attentions?variant=67565630292150)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/2332/8537/files/petite-attention-0626.webp?v=1781012450
-    Price: 32,00 $ CAD
-  - [Confiture bleuets et érable / Confiture bleuets et érable / Ruban vert émeraude](https://cadeaugourmand.ca/products/duo-de-petites-attentions?variant=67565630324918)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/2332/8537/files/petite-attention-0626.webp?v=1781012450
-    Price: 32,00 $ CAD
-  - [Confiture bleuets et érable / Confiture bleuets et érable / Ruban argent](https://cadeaugourmand.ca/products/duo-de-petites-attentions?variant=67812239737014)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/2332/8537/files/petite-attention-0626.webp?v=1781012450
-    Price: 32,00 $ CAD
-  - [Confiture bleuets et érable / Tartinade chocolat noir framboise et fleur de sel / Ruban rouge](https://cadeaugourmand.ca/products/duo-de-petites-attentions?variant=67565630357686)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/2332/8537/files/petite-attention-0626.webp?v=1781012450
-    Price: 32,00 $ CAD
-  - [Confiture bleuets et érable / Tartinade chocolat noir framboise et fleur de sel / Ruban noir](https://cadeaugourmand.ca/products/duo-de-petites-attentions?variant=67565630390454)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/2332/8537/files/petite-attention-0626.webp?v=1781012450
-    Price: 32,00 $ CAD
-  - [Confiture bleuets et érable / Tartinade chocolat noir framboise et fleur de sel / Ruban vert lime](https://cadeaugourmand.ca/products/duo-de-petites-attentions?variant=67565630423222)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/2332/8537/files/petite-attention-0626.webp?v=1781012450
-    Price: 32,00 $ CAD
-  - [Confiture bleuets et érable / Tartinade chocolat noir framboise et fleur de sel / Ruban bleu royal](https://cadeaugourmand.ca/products/duo-de-petites-attentions?variant=67565630455990)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/2332/8537/files/petite-attention-0626.webp?v=1781012450
-    Price: 32,00 $ CAD
-  - [Confiture bleuets et érable / Tartinade chocolat noir framboise et fleur de sel / Ruban vert émeraude](https://cadeaugourmand.ca/products/duo-de-petites-attentions?variant=67565630488758)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/2332/8537/files/petite-attention-0626.webp?v=1781012450
-    Price: 32,00 $ CAD
-  - [Confiture bleuets et érable / Tartinade chocolat noir framboise et fleur de sel / Ruban argent](https://cadeaugourmand.ca/products/duo-de-petites-attentions?variant=67812239769782)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/2332/8537/files/petite-attention-0626.webp?v=1781012450
-    Price: 32,00 $ CAD
-  - [Tartinade chocolat noir framboise et fleur de sel / Caramel fleur de sel / Ruban rouge](https://cadeaugourmand.ca/products/duo-de-petites-attentions?variant=67565630521526)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/2332/8537/files/petite-attention-0626.webp?v=1781012450
-    Price: 32,00 $ CAD
-  - [Tartinade chocolat noir framboise et fleur de sel / Caramel fleur de sel / Ruban noir](https://cadeaugourmand.ca/products/duo-de-petites-attentions?variant=67565630554294)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/2332/8537/files/petite-attention-0626.webp?v=1781012450
-    Price: 32,00 $ CAD
-  - [Tartinade chocolat noir framboise et fleur de sel / Caramel fleur de sel / Ruban vert lime](https://cadeaugourmand.ca/products/duo-de-petites-attentions?variant=67565630587062)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/2332/8537/files/petite-attention-0626.webp?v=1781012450
-    Price: 32,00 $ CAD
-  - [Tartinade chocolat noir framboise et fleur de sel / Caramel fleur de sel / Ruban bleu royal](https://cadeaugourmand.ca/products/duo-de-petites-attentions?variant=67565630619830)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/2332/8537/files/petite-attention-0626.webp?v=1781012450
-    Price: 32,00 $ CAD
-  - [Tartinade chocolat noir framboise et fleur de sel / Caramel fleur de sel / Ruban vert émeraude](https://cadeaugourmand.ca/products/duo-de-petites-attentions?variant=67565630652598)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/2332/8537/files/petite-attention-0626.webp?v=1781012450
-    Price: 32,00 $ CAD
-  - [Tartinade chocolat noir framboise et fleur de sel / Caramel fleur de sel / Ruban argent](https://cadeaugourmand.ca/products/duo-de-petites-attentions?variant=67812239802550)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/2332/8537/files/petite-attention-0626.webp?v=1781012450
-    Price: 32,00 $ CAD
-  - [Tartinade chocolat noir framboise et fleur de sel / Confiture bleuets et érable / Ruban rouge](https://cadeaugourmand.ca/products/duo-de-petites-attentions?variant=67565630685366)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/2332/8537/files/petite-attention-0626.webp?v=1781012450
-    Price: 32,00 $ CAD
-  - [Tartinade chocolat noir framboise et fleur de sel / Confiture bleuets et érable / Ruban noir](https://cadeaugourmand.ca/products/duo-de-petites-attentions?variant=67565630718134)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/2332/8537/files/petite-attention-0626.webp?v=1781012450
-    Price: 32,00 $ CAD
-  - [Tartinade chocolat noir framboise et fleur de sel / Confiture bleuets et érable / Ruban vert lime](https://cadeaugourmand.ca/products/duo-de-petites-attentions?variant=67565630750902)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/2332/8537/files/petite-attention-0626.webp?v=1781012450
-    Price: 32,00 $ CAD
-  - [Tartinade chocolat noir framboise et fleur de sel / Confiture bleuets et érable / Ruban bleu royal](https://cadeaugourmand.ca/products/duo-de-petites-attentions?variant=67565630783670)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/2332/8537/files/petite-attention-0626.webp?v=1781012450
-    Price: 32,00 $ CAD
-  - [Tartinade chocolat noir framboise et fleur de sel / Confiture bleuets et érable / Ruban vert émeraude](https://cadeaugourmand.ca/products/duo-de-petites-attentions?variant=67565630816438)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/2332/8537/files/petite-attention-0626.webp?v=1781012450
-    Price: 32,00 $ CAD
-  - [Tartinade chocolat noir framboise et fleur de sel / Confiture bleuets et érable / Ruban argent](https://cadeaugourmand.ca/products/duo-de-petites-attentions?variant=67812239835318)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/2332/8537/files/petite-attention-0626.webp?v=1781012450
-    Price: 32,00 $ CAD
-  - [Tartinade chocolat noir framboise et fleur de sel / Tartinade chocolat noir framboise et fleur de sel / Ruban rouge](https://cadeaugourmand.ca/products/duo-de-petites-attentions?variant=67565630849206)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/2332/8537/files/petite-attention-0626.webp?v=1781012450
-    Price: 32,00 $ CAD
-  - [Tartinade chocolat noir framboise et fleur de sel / Tartinade chocolat noir framboise et fleur de sel / Ruban noir](https://cadeaugourmand.ca/products/duo-de-petites-attentions?variant=67565630881974)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/2332/8537/files/petite-attention-0626.webp?v=1781012450
-    Price: 32,00 $ CAD
 - [Pause Gourmande | Coffret de 7 délices | Cadeau Gourmand](https://cadeaugourmand.ca/products/pause-gourmande): Offrez Pause Gourmande : 7 délices à savourer, dont chocolat Morel, gelée fraise-gin sans alcool, tartinade chocolat-framboise et collations gourmandes.
-  Updated: 2026-12-09T14:29:16Z
+  Updated: 2026-12-17T13:51:16Z
   Vendor: La Grande Gourmandise
   Product Type: Coffret cadeau
   Availability: Available
@@ -788,7 +545,7 @@
     Image: https://cdn.shopify.com/s/files/1/2332/8537/files/pause-gourmande-1026.webp?v=1792508466
     Price: 55,00 $ CAD
 - [Coffret cadeau déjeuner Délicieux matin | Cadeau Gourmand](https://cadeaugourmand.ca/products/delicieux-matin): Offrez un matin gourmand avec ce coffret cadeau déjeuner : café, gruau, sirop d’érable, marmelade, sirop de bleuet et thés artisanaux du Québec.
-  Updated: 2026-12-09T16:35:34Z
+  Updated: 2026-12-17T14:19:17Z
   Vendor: La Grande Gourmandise
   Product Type: Coffret gourmand
   Availability: Available
@@ -830,7 +587,7 @@
     Image: https://cdn.shopify.com/s/files/1/2332/8537/files/delicieux-matin-1026.webp?v=1792508189
     Price: 49,00 $ CAD
 - [Coffret cadeau québécois Le Réconfortant | Cadeau Gourmand](https://cadeaugourmand.ca/products/le-reconfortant): Offrez Le Réconfortant, un coffret cadeau de 6 douceurs artisanales québécoises : chocolat, érable, confiture et bonbons pour réchauffer le cœur.
-  Updated: 2026-12-09T14:04:07Z
+  Updated: 2026-12-17T13:56:16Z
   Vendor: La Grande Gourmandise
   Product Type: Coffret cadeau
   Availability: Available
@@ -859,8 +616,42 @@
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/2332/8537/files/le-reconfortant-1026.webp?v=1792506631
     Price: 60,00 $ CAD
+- [Tentations gourmandes | Chocolat et caramel | Cadeau Gourmand](https://cadeaugourmand.ca/products/tentations-gourmandes): Offrez Tentations gourmandes : perles de chocolat, caramel à la fleur de sel et éclats érable et chocolat. Trois douceurs artisanales du Québec à partager.
+  Updated: 2026-12-14T04:04:46Z
+  Vendor: La Grande Gourmandise
+  Product Type: Coffret cadeau
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/2332/8537/files/douceurs-savourer-coller.webp?v=1772134321
+  - [Manchon Le bonheur goûte bon](https://cadeaugourmand.ca/products/tentations-gourmandes?variant=67599176073398)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/2332/8537/files/douceurs-savourer-coller.webp?v=1772134321
+    Price: 60,00 $ CAD
+  - [Ruban rouge](https://cadeaugourmand.ca/products/tentations-gourmandes?variant=67599176106166)
+    Availability: Not Available
+    Image: https://cdn.shopify.com/s/files/1/2332/8537/files/douceurs-savourer-coller.webp?v=1772134321
+    Price: 60,00 $ CAD
+  - [Ruban argent](https://cadeaugourmand.ca/products/tentations-gourmandes?variant=67599176138934)
+    Availability: Not Available
+    Image: https://cdn.shopify.com/s/files/1/2332/8537/files/douceurs-savourer-coller.webp?v=1772134321
+    Price: 60,00 $ CAD
+  - [Ruban bleu royal](https://cadeaugourmand.ca/products/tentations-gourmandes?variant=67599176171702)
+    Availability: Not Available
+    Image: https://cdn.shopify.com/s/files/1/2332/8537/files/douceurs-savourer-coller.webp?v=1772134321
+    Price: 60,00 $ CAD
+  - [Ruban noir](https://cadeaugourmand.ca/products/tentations-gourmandes?variant=67599176204470)
+    Availability: Not Available
+    Image: https://cdn.shopify.com/s/files/1/2332/8537/files/douceurs-savourer-coller.webp?v=1772134321
+    Price: 60,00 $ CAD
+  - [Ruban vert émeraude](https://cadeaugourmand.ca/products/tentations-gourmandes?variant=67599176237238)
+    Availability: Not Available
+    Image: https://cdn.shopify.com/s/files/1/2332/8537/files/douceurs-savourer-coller.webp?v=1772134321
+    Price: 60,00 $ CAD
+  - [Ruban vert lime printanier](https://cadeaugourmand.ca/products/tentations-gourmandes?variant=67599176270006)
+    Availability: Not Available
+    Image: https://cdn.shopify.com/s/files/1/2332/8537/files/douceurs-savourer-coller.webp?v=1772134321
+    Price: 60,00 $ CAD
 - [Coffret apéro québécois Festin du Vendredi | Cadeau Gourmand](https://cadeaugourmand.ca/products/festin-du-vendredi): Offrez le Festin du Vendredi : 6 délices artisanaux québécois, terrine, saucisson, craquelins, confit d’oignons, cajous et érable pour un apéro gourmand.
-  Updated: 2026-12-10T18:19:45Z
+  Updated: 2026-12-17T13:56:15Z
   Vendor: La Grande Gourmandise
   Product Type: Coffret cadeau
   Availability: Available
@@ -906,7 +697,7 @@
     Image: https://cdn.shopify.com/s/files/1/2332/8537/files/festin-du-vendredi-1026ok.webp?v=1792608078
     Price: 60,00 $ CAD
 - [Érable Gourmet | Coffret en bois | Cadeau Gourmand](https://cadeaugourmand.ca/products/erable-gourmet): Offrez Érable Gourmet : 6 délices à l'érable, dont les sirops bio Escuminac, beurre et sucre d'érable, réunis dans une élégante boîte en bois.
-  Updated: 2026-12-08T20:48:04Z
+  Updated: 2026-12-11T21:01:19Z
   Vendor: La Grande Gourmandise
   Product Type: Coffret Érable
   Availability: Available
@@ -932,7 +723,7 @@
     Image: https://cdn.shopify.com/s/files/1/2332/8537/files/erable-gourmet-1026-feuilles.webp?v=1792502652
     Price: 80,00 $ CAD
 - [Coffret Trésor Gourmand | Chocolat et érable | Cadeau Gourmand](https://cadeaugourmand.ca/products/tresor-gourmand): Offrez le Trésor Gourmand : oursons à la guimauve, amandes chocolatées, douceurs à l’érable et arachides au miel. Un coffret cadeau québécois à partager.
-  Updated: 2026-12-10T18:31:26Z
+  Updated: 2026-12-15T02:17:16Z
   Vendor: La Grande Gourmandise
   Product Type: Coffret gourmand
   Availability: Available
@@ -962,7 +753,7 @@
     Image: https://cdn.shopify.com/s/files/1/2332/8537/files/tresor-gourmand-1026_f4ad2d79-1f49-44d2-95a9-f6bf2135c5f3.webp?v=1792858406
     Price: 100,00 $ CAD
 - [Coffret Délices de l’érable | Cadeau Gourmand](https://cadeaugourmand.ca/products/delices-de-lerable): Offrez Délices de l’érable : eau d’érable bio, chocolat, bonbons, sirop, beurre et caramel. Un coffret cadeau québécois pour les amoureux de l’érable.
-  Updated: 2026-11-22T22:54:36Z
+  Updated: 2026-12-10T23:15:32Z
   Vendor: La Grande Gourmandise
   Product Type: Coffret Érable
   Availability: Available
@@ -992,7 +783,7 @@
     Image: https://cdn.shopify.com/s/files/1/2332/8537/files/delices-delerable-1026_7d2b5a49-6647-4078-96b5-98bc5a513962.webp?v=1792613127
     Price: 100,00 $ CAD
 - [Coffret cadeau BBQ Pro du Barbecue | Cadeau Gourmand](https://cadeaugourmand.ca/products/pro-du-barbecue): Offrez Pro du Barbecue : sauce BBQ bière et érable, épices, confit d’oignons, sel de mer et lingettes. Un coffret cadeau québécois pour les amateurs de BBQ.
-  Updated: 2026-10-25T10:17:07Z
+  Updated: 2026-12-15T14:34:46Z
   Vendor: La Grande Gourmandise
   Product Type: Coffret gourmand
   Availability: Available
@@ -1022,7 +813,7 @@
     Image: https://cdn.shopify.com/s/files/1/2332/8537/files/pro-du-bbq-1026.webp?v=1792504255
     Price: 110,00 $ CAD
 - [Coffret L’Élégant | Cadeau gourmand québécois haut de gamme](https://cadeaugourmand.ca/products/lelegant): Offrez L’Élégant : sirop d’érable vieilli en fût, rillettes Wagyu, ail noir et douceurs artisanales. Un coffret cadeau québécois raffiné pour épicuriens.
-  Updated: 2026-12-10T13:34:08Z
+  Updated: 2026-12-12T14:33:37Z
   Vendor: La Grande Gourmandise
   Product Type: Coffret gourmand
   Availability: Available
@@ -1044,7 +835,7 @@
     Image: https://cdn.shopify.com/s/files/1/2332/8537/files/lelegant-1026.png?v=1792603883
     Price: 120,00 $ CAD
 - [Coffret brunch La Table Gourmande | Cadeau Gourmand](https://cadeaugourmand.ca/products/la-table-gourmande): Offrez La Table Gourmande : pancakes sucre et cannelle, sirop d’érable bio, tartinade noisette-chocolat au lait et mimosa pamplemousse sans alcool.
-  Updated: 2026-11-23T13:31:17Z
+  Updated: 2026-12-10T23:15:33Z
   Vendor: La Grande Gourmandise
   Product Type: Coffret gourmand
   Availability: Available
@@ -1066,7 +857,7 @@
     Image: https://cdn.shopify.com/s/files/1/2332/8537/files/tablegourmande-interieur-1026copie.webp?v=1792605786
     Price: 120,00 $ CAD
 - [Coffret Boréal | Cadeau gourmand québécois | Cadeau Gourmand](https://cadeaugourmand.ca/products/coffret-boreal): Offrez le Coffret Boréal : tisane, caramel, chocolat au sapin, épices, miel et eau pétillante aux baies sauvages. Six découvertes aux saveurs boréales.
-  Updated: 2026-11-24T01:59:36Z
+  Updated: 2026-12-10T23:15:34Z
   Vendor: La Grande Gourmandise
   Product Type: Coffret gourmand
   Availability: Available
@@ -1088,7 +879,7 @@
     Image: https://cdn.shopify.com/s/files/1/2332/8537/files/coffret-boreal-1026.webp?v=1792851463
     Price: 125,00 $ CAD
 - [Le Gastronome | Coffret gastronomique | Cadeau Gourmand](https://cadeaugourmand.ca/products/le-gastronome): Offrez Le Gastronome : 8 produits artisanaux québécois, dont terrine de pintade, balsamique nordique, amandes au chocolat noir et épices Kanel.
-  Updated: 2026-12-10T14:09:46Z
+  Updated: 2026-12-17T20:23:57Z
   Vendor: La Grande Gourmandise
   Product Type: 
   Availability: Available
@@ -1114,7 +905,7 @@
     Image: https://cdn.shopify.com/s/files/1/2332/8537/files/le-gastronome-1026.webp?v=1792507757
     Price: 145,00 $ CAD
 - [Balade au Québec | Coffret terroir | Cadeau Gourmand](https://cadeaugourmand.ca/products/balade-au-quebec): Offrez Balade au Québec : 10 découvertes artisanales, dont rillettes Wagyu, terrine de canard, sirop Escuminac,... Un voyage gourmand dans 10 régions du Québec.
-  Updated: 2026-12-09T23:54:06Z
+  Updated: 2026-12-17T13:56:16Z
   Vendor: La Grande Gourmandise
   Product Type: Coffret gourmand
   Availability: Available
@@ -1136,7 +927,7 @@
     Image: https://cdn.shopify.com/s/files/1/2332/8537/files/balade-au-quebec-1026.webp?v=1792789171
     Price: 149,00 $ CAD
 - [Douce Évasion | Coffret détente et gourmandises | Cadeau Gourmand](https://cadeaugourmand.ca/products/douce-evasion): Offrez Douce Évasion : infusion de bain Floèm, thés Camellia Sinensis, chocolat Morel, sablés, bouchée à l’érable et fouta. Une pause bien méritée.
-  Updated: 2026-12-02T21:30:56Z
+  Updated: 2026-12-11T16:24:36Z
   Vendor: La Grande Gourmandise
   Product Type: Coffret gourmand
   Availability: Available
@@ -1162,7 +953,7 @@
     Image: https://cdn.shopify.com/s/files/1/2332/8537/files/douce-evasion-1026.webp?v=1792792975
     Price: 135,00 $ CAD
 - [Douceurs à partager | Coffret sucré-salé | Cadeau Gourmand](https://cadeaugourmand.ca/products/douceurs-a-partager): Offrez Douceurs à partager : 8 délices sucrés-salés, dont salsa, maïs soufflé à l’érable, noix, chocolats et croustilles de plantain. À savourer ensemble.
-  Updated: 2026-12-10T17:08:03Z
+  Updated: 2026-12-14T04:05:56Z
   Vendor: La Grande Gourmandise
   Product Type: Coffret Gourmet
   Availability: Available
@@ -1172,27 +963,27 @@
     Image: https://cdn.shopify.com/s/files/1/2332/8537/files/douceursapartager-1026.webp?v=1792506955
     Price: 125,00 $ CAD
   - [Ruban satin rouge](https://cadeaugourmand.ca/products/douceurs-a-partager?variant=67660012060854)
-    Availability: Available
+    Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/2332/8537/files/douceursapartager-1026.webp?v=1792506955
     Price: 125,00 $ CAD
   - [Ruban satin argent](https://cadeaugourmand.ca/products/douceurs-a-partager?variant=67660012093622)
-    Availability: Available
+    Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/2332/8537/files/douceursapartager-1026.webp?v=1792506955
     Price: 125,00 $ CAD
   - [Ruban satin noir](https://cadeaugourmand.ca/products/douceurs-a-partager?variant=67660012126390)
-    Availability: Available
+    Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/2332/8537/files/douceursapartager-1026.webp?v=1792506955
     Price: 125,00 $ CAD
   - [Ruban satin vert émeraude](https://cadeaugourmand.ca/products/douceurs-a-partager?variant=67660012159158)
-    Availability: Available
+    Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/2332/8537/files/douceursapartager-1026.webp?v=1792506955
     Price: 125,00 $ CAD
   - [Ruban satin bleu marin](https://cadeaugourmand.ca/products/douceurs-a-partager?variant=67660012191926)
-    Availability: Available
+    Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/2332/8537/files/douceursapartager-1026.webp?v=1792506955
     Price: 125,00 $ CAD
 - [Gros Câlin | Coffret réconfort de 8 délices | Cadeau Gourmand](https://cadeaugourmand.ca/products/gros-calin): Offrez Gros Câlin : 8 délices sucrés-salés, dont chocolat chaud, guimauve chocolatée, salsa et popcorn à l’érable. Un cadeau qui fait du bien.
-  Updated: 2026-12-10T18:31:26Z
+  Updated: 2026-12-15T17:35:46Z
   Vendor: La Grande Gourmandise
   Product Type: Coffret cadeau
   Availability: Available
@@ -1214,7 +1005,7 @@
     Image: https://cdn.shopify.com/s/files/1/2332/8537/files/groscalin-1026.webp?v=1792507277
     Price: 69,00 $ CAD
 - [La Maison du Bonheur | Coffret maison | Cadeau Gourmand](https://cadeaugourmand.ca/products/la-maison-du-bonheur): Offrez La Maison du Bonheur : huile d’olive au citron, bombes cocktail, épices, confit d’oignons, savon de cuisine et linge à vaisselle. Un cadeau utile et gourmand.
-  Updated: 2026-12-01T02:34:37Z
+  Updated: 2026-12-14T16:24:25Z
   Vendor: La Grande Gourmandise
   Product Type: Coffret gourmand
   Availability: Available
@@ -1244,7 +1035,7 @@
     Image: https://cdn.shopify.com/s/files/1/2332/8537/files/lamaisondubonheur-1026.webp?v=1792507516
     Price: 85,00 $ CAD
 - [Festin Royal | Coffret gourmand prestige | Cadeau Gourmand](https://cadeaugourmand.ca/products/festin-royal): Offrez Festin Royal : rillettes de canard, pepperettes, noix au romarin, sauce Cactus, sel à l’ail noir, confit, gelée et meringues. Huit délices à partager.
-  Updated: 2026-12-10T04:16:56Z
+  Updated: 2026-12-12T00:37:17Z
   Vendor: La Grande Gourmandise
   Product Type: Coffret Prestige
   Availability: Available
@@ -1270,7 +1061,7 @@
     Image: https://cdn.shopify.com/s/files/1/2332/8537/files/festin-royal-1026_295a8450-dab7-4c00-b1aa-67d5c44006dd.webp?v=1792852215
     Price: 129,00 $ CAD
 - [Coffret cadeau de luxe | Le Grand Luxe | Cadeau Gourmand](https://cadeaugourmand.ca/products/le-grand-luxe): Offrez Le Grand Luxe : foie gras, ail noir et saveurs artisanales du Québec dans un coffret raffiné. Un cadeau gourmand pour marquer les grandes occasions.
-  Updated: 2026-12-10T19:42:06Z
+  Updated: 2026-12-14T11:01:00Z
   Vendor: La Grande Gourmandise
   Product Type: Coffret gourmand
   Availability: Available
@@ -1296,7 +1087,7 @@
     Image: https://cdn.shopify.com/s/files/1/2332/8537/files/le-grandluxe-1026.webp?v=1792849567
     Price: 190,00 $ CAD
 - [Coffret cadeau prestige | Le Prestigieux | Cadeau Gourmand](https://cadeaugourmand.ca/products/le-prestigieux): Offrez Le Prestigieux : huiles artisanales, terrine, chocolats et bombes à cocktail dans un coffret québécois raffiné pour les grandes occasions.
-  Updated: 2026-12-09T20:11:11Z
+  Updated: 2026-12-16T17:00:05Z
   Vendor: La Grande Gourmandise
   Product Type: Coffret gourmand
   Availability: Available
@@ -1342,7 +1133,7 @@
     Image: https://cdn.shopify.com/s/files/1/2332/8537/files/le-prestigieux-1026.webp?v=1792868140
     Price: 215,00 $ CAD
 - [Coffret Découverte Végé | Cadeau végétarien | Cadeau Gourmand](https://cadeaugourmand.ca/products/le-coffret-decouverte-vegetale): Offrez le Coffret Découverte Végé : huile de caméline, sel au citron brûlé, terrine végétale et épices. Quatre découvertes artisanales du Québec.
-  Updated: 2026-11-30T16:08:55Z
+  Updated: 2026-12-10T23:15:37Z
   Vendor: La Grande Gourmandise
   Product Type: Coffret gourmand
   Availability: Available
@@ -1368,7 +1159,7 @@
     Image: https://cdn.shopify.com/s/files/1/2332/8537/files/coffret-decouverte-1026.webp?v=1792850286
     Price: 80,00 $ CAD
 - [Coffret sucré Le Gourmand | Cadeau Gourmand](https://cadeaugourmand.ca/products/le-bec-sucre): Offrez Le Gourmand : chocolat Dubaï, tire éponge chocolatée, tartinade chocolat framboise et fudges artisanaux du Québec. Un coffret cadeau pour les dents sucrées.
-  Updated: 2026-12-07T21:40:11Z
+  Updated: 2026-12-15T18:20:56Z
   Vendor: La Grande Gourmandise
   Product Type: Coffret gourmand
   Availability: Available
@@ -1394,7 +1185,7 @@
     Image: https://cdn.shopify.com/s/files/1/2332/8537/files/le-gourmand-1026.webp?v=1792867273
     Price: 75,00 $ CAD
 - [zero](https://cadeaugourmand.ca/products/zero)
-  Updated: 2026-12-09T14:19:06Z
+  Updated: 2026-12-17T12:57:46Z
   Vendor: Cadeau Gourmand
   Product Type: 
   Availability: Available
@@ -1403,88 +1194,88 @@
 ## Collections
 
 - [Nos coups de coeur](https://cadeaugourmand.ca/collections/coups-de-coeur): Ce qu'on aime, on le partage. Notre équipe a sélectionné pour vous les produits qui nous font craquer : des trouvailles artisanales, des saveurs surprenantes et des incontournables qu'on ne se lasse pas de recommander.
-  Updated: 2026-12-10T20:25:47Z
+  Updated: 2026-12-17T12:06:04Z
   Total Products: 4
 - [La Grande Gourmandise](https://cadeaugourmand.ca/collections/la-grande-gourmandise): Notre collection signature. La Grande Gourmandise rassemble nos coffrets et produits les plus généreux et les plus élaborés, pour ceux qui veulent offrir grand, avec goût et sans compromis.
-  Updated: 2026-12-10T20:25:47Z
+  Updated: 2026-12-15T12:07:21Z
   Total Products: 10
 - [Notre sélection](https://cadeaugourmand.ca/collections/cadeaux): Coffrets cadeaux gourmands artisanaux du Québec. Paniers gourmets prêts-à-offrir pour entreprises, clients, famille. Produits du terroir québécois de qualité.
-  Updated: 2026-12-10T20:25:47Z
-  Total Products: 49
+  Updated: 2026-12-17T12:06:04Z
+  Total Products: 47
 - [Cartes de voeux](https://cadeaugourmand.ca/collections/cartes-de-voeux): Candide et coloré, son univers illustré vous fera sourire. Stéphanie Renière fait valser les couleurs et l'eau, offrant des illustrations empreintes de légèreté.Choisissez une de ses magnifiques cartes pour vos voeux.
   Updated: 2026-12-10T20:25:47Z
   Total Products: 0
 - [Don au Fonds Jeune](https://cadeaugourmand.ca/collections/don-au-fonds-jeune): Les dons à notre Fonds Jeune nous permettent de remettre des bourses pour la persévérance scolaire des jeunes de chez nous. Déjà 21 500$ ont été remis à 17 écoles et organismes de partout au Québec.
-  Updated: 2026-12-10T20:25:47Z
+  Updated: 2026-12-17T12:06:04Z
   Total Products: 3
 - [Noël](https://cadeaugourmand.ca/collections/noel): Des coffrets gourmands pensés pour le Temps des Fêtes. Des saveurs chaleureuses, des emballages féeriques et des produits artisanaux pour offrir la magie de la saison.
-  Updated: 2026-12-10T20:25:47Z
-  Total Products: 24
+  Updated: 2026-12-17T12:06:04Z
+  Total Products: 23
 - [Épicurien](https://cadeaugourmand.ca/collections/epicurien): Pour ceux qui aiment bien manger et mieux boire. Des coffrets gourmands qui célèbrent les saveurs fines, les produits artisanaux et le plaisir de déguster sans retenue.
-  Updated: 2026-12-10T20:25:47Z
-  Total Products: 20
+  Updated: 2026-12-17T12:06:04Z
+  Total Products: 19
 - [Réconfortant](https://cadeaugourmand.ca/collections/reconfortant): Des coffrets qui font du bien. Chaleureux, doux et savoureux, ils sont faits pour envelopper ceux qu’on aime dans un moment de pur réconfort.
-  Updated: 2026-12-10T20:25:48Z
-  Total Products: 11
+  Updated: 2026-12-17T12:06:04Z
+  Total Products: 10
 - [Prestigieux](https://cadeaugourmand.ca/collections/prestigieux): Coffrets cadeaux gourmands luxueux à partir de 100$. Pour les grandes occasions et les cadeaux mémorables.
-  Updated: 2026-12-10T20:25:48Z
+  Updated: 2026-12-17T12:06:04Z
   Total Products: 15
 - [À partager](https://cadeaugourmand.ca/collections/a-partager): Des coffrets conçus pour être ouverts ensemble. Parfaits pour animer une tablée, célébrer un moment ou simplement profiter du plaisir de partager de bonnes choses.
-  Updated: 2026-12-10T20:25:48Z
-  Total Products: 22
+  Updated: 2026-12-17T12:06:04Z
+  Total Products: 21
 - [Érable du Québec](https://cadeaugourmand.ca/collections/erable-du-quebec): L’or doux du Québec, à savourer toute l’année. Des coffrets et produits célébrant le sirop d’érable et les saveurs de notre terroir, pour offrir un morceau de chez nous en toute saison.
-  Updated: 2026-12-10T20:25:48Z
+  Updated: 2026-12-17T12:06:04Z
   Total Products: 20
 - [Chocolats & bonbons](https://cadeaugourmand.ca/collections/chocolats-bonbons): Chocolats fins, bonbons artisanaux et confiseries québécoises. Produits locaux de qualité supérieure, parfaits pour vos cadeaux gourmands.
-  Updated: 2026-12-10T20:25:48Z
-  Total Products: 13
+  Updated: 2026-12-17T12:06:04Z
+  Total Products: 11
 - [Cadeau d'entreprise](https://cadeaugourmand.ca/collections/cadeau-dentreprise): Des coffrets gourmands à l’image de votre marque. Idéaux pour vos clients, employés et partenaires d’affaires, disponibles en grande quantité avec livraison partout au Canada.
-  Updated: 2026-12-10T20:25:48Z
+  Updated: 2026-12-17T12:06:04Z
   Total Products: 30
 - [Félicitations](https://cadeaugourmand.ca/collections/felicitations): Pour souligner les belles étapes de la vie. Retraite, , remise de diplôme, naissance, mariage et plus encore : des coffrets gourmands pour célébrer avec goût ceux qui le méritent.
-  Updated: 2026-12-10T20:25:48Z
-  Total Products: 23
+  Updated: 2026-12-17T12:06:04Z
+  Total Products: 21
 - [Cadeau d'hôtesse](https://cadeaugourmand.ca/collections/cadeau-dhotesse): Un merci qui se mange. Des coffrets gourmands élégants pour remercier celle ou celui qui vous reçoit, avec le soin et le goût qu’ils méritent.
-  Updated: 2026-12-10T20:25:48Z
+  Updated: 2026-12-17T12:06:04Z
   Total Products: 24
 - [Je pense à toi](https://cadeaugourmand.ca/collections/je-pense-a-toi): Parce que certaines personnes méritent qu’on leur montre qu’on pense à elles, sans attendre une occasion particulière. Des coffrets gourmands pour dire je t’aime, merci, ou simplement : je suis là.
-  Updated: 2026-12-10T20:25:48Z
-  Total Products: 35
+  Updated: 2026-12-17T12:06:04Z
+  Total Products: 34
 - [Sans gluten](https://cadeaugourmand.ca/collections/sans-gluten): Des coffrets gourmands sans gluten, pour offrir sans compromis. Des produits artisanaux savoureux, sélectionnés avec soin pour ceux qui ont des restrictions alimentaires.
-  Updated: 2026-12-10T20:25:48Z
+  Updated: 2026-12-13T12:05:44Z
   Total Products: 3
 - [Végétarien](https://cadeaugourmand.ca/collections/vegetarien): Des coffrets gourmands 100% végétariens, pour offrir avec attention. Des produits artisanaux savoureux, sans viande, sélectionnés pour plaire à tous les palais.
-  Updated: 2026-12-10T20:25:49Z
-  Total Products: 29
+  Updated: 2026-12-17T12:06:04Z
+  Total Products: 28
 - [Sans taxes](https://cadeaugourmand.ca/collections/sans-taxes): Des produits non taxés
-  Updated: 2026-12-10T20:25:49Z
+  Updated: 2026-12-17T12:06:04Z
   Total Products: 11
 - [](https://cadeaugourmand.ca/collections/): Dernière chance de profiter de ces cadeaux à prix réduit
-  Updated: 2026-12-10T20:25:49Z
-  Total Products: 9
+  Updated: 2026-12-16T12:06:16Z
+  Total Products: 8
 - [Les Zempotés](https://cadeaugourmand.ca/collections/les-zempotes): Découvrez Les Zempotés : confitures, marmelades, gelées et tartinades artisanales de Boucherville. Produits au sirop d'érable, petits lots, saveurs authentiques.
   Updated: 2026-12-10T20:25:49Z
   Total Products: 5
 - [Coffrets Découverte](https://cadeaugourmand.ca/collections/coffrets-decouverte): Coffrets découverte avec assortiments de produits artisanaux québécois : chocolats, confiseries, sirops. Parfait pour découvrir nos spécialités gourmandes.
-  Updated: 2026-12-10T20:25:49Z
+  Updated: 2026-12-17T12:06:04Z
   Total Products: 14
 - [Campagnes de financement](https://cadeaugourmand.ca/collections/campagnes-financement): Produits gourmands pour campagnes de financement scolaire : 30% de marge, chocolats artisanaux québécois, livraison gratuite. Idéal voyage scolaire et projets.
-  Updated: 2026-12-10T20:25:49Z
+  Updated: 2026-12-17T12:06:04Z
   Total Products: 5
 - [Je pense à toi / Fête](https://cadeaugourmand.ca/collections/je-pense-a-toi-fete): Coffrets cadeaux gourmands pour anniversaires, fêtes et petites attentions. Livraison partout au Canada.
-  Updated: 2026-12-10T20:25:49Z
-  Total Products: 40
+  Updated: 2026-12-17T12:06:04Z
+  Total Products: 39
 - [Entreprise / Quantité](https://cadeaugourmand.ca/collections/entreprise-quantite): Coffrets gourmands pour entreprises et commandes en volume. Livraison partout au Canada.
-  Updated: 2026-12-10T20:25:49Z
+  Updated: 2026-12-17T12:06:04Z
   Total Products: 29
 - [Noël / Événement](https://cadeaugourmand.ca/collections/noel-evenement): Coffrets gourmands pour Noël, retraite et fêtes spéciales. Livraison partout au Canada.
-  Updated: 2026-12-10T20:25:49Z
-  Total Products: 39
+  Updated: 2026-12-17T12:06:04Z
+  Total Products: 38
 - [Moins de 50$](https://cadeaugourmand.ca/collections/moins-de-50): Coffrets cadeaux gourmands à moins de 50$. Des idées cadeaux savoureux et accessibles, livrés partout au Canada.
-  Updated: 2026-12-10T20:25:50Z
-  Total Products: 40
+  Updated: 2026-12-17T12:06:04Z
+  Total Products: 38
 - [50$ à 100$](https://cadeaugourmand.ca/collections/50-a-100): Coffrets cadeaux gourmands entre 50$ et 100$. Généreux et savoureux, livrés partout au Canada.
-  Updated: 2026-12-10T20:25:50Z
+  Updated: 2026-12-17T12:06:04Z
   Total Products: 22
 
 ## Blogs
