@@ -6,20 +6,16 @@
 - Timezone: America/New_York
 - Created At: 2026-07-30T15:42:18Z
 - Contact Email: teodorobgarcia@yahoo.com
-- Updated At: 2026-12-09T00:26:41.208Z
+- Updated At: 2026-12-17T00:20:27.408Z
 
 ## Products
 
 - [Heavyweight Hoodie P2016](https://andrea10-store.myshopify.com/products/heavyweight-hoodie-p2016): Your everyday layer for cooler days. This heavyweight pullover hoodie combines warm cotton-blend fleece with a standard fit, pre-shrunk fabric, and reinforced seams. Wear it with jeans for an easy everyday look or layer it up when the temperature drops. Its substantial fleece and structured construction make it a dependable wardrobe staple. Heavyweight cotton/polyester 3-end fleece, approximately 10 oz (330 g) Standard fit for easy everyday wear Pre-shrunk fabric to help maintain a consistent fit Split-stitch double-needle seams for durability Ribbed cuffs and waistband for a snug feel Back neck tape and a tear-away label for added comfort Side-seamed construction for structure and flexibility
-  Updated: 2026-12-09T00:17:58Z
+  Updated: 2026-12-16T22:16:27Z
   Vendor: SpectraUSA
   Product Type: Fleece
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1013/6852/9189/files/P2016_Black.webp?v=1794796031
-  - [BLACK / XS](https://andrea10-store.myshopify.com/products/heavyweight-hoodie-p2016?variant=54521544474917)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/1013/6852/9189/files/P2016_Black.webp?v=1794796031
-    Price: $49.00 USD
   - [BLACK / S](https://andrea10-store.myshopify.com/products/heavyweight-hoodie-p2016?variant=54521544507685)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/1013/6852/9189/files/P2016_Black.webp?v=1794796031
@@ -51,10 +47,6 @@
   - [BLACK / 5XL](https://andrea10-store.myshopify.com/products/heavyweight-hoodie-p2016?variant=54521544737061)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/1013/6852/9189/files/P2016_Black.webp?v=1794796031
-    Price: $49.00 USD
-  - [CHARCOAL / XS](https://andrea10-store.myshopify.com/products/heavyweight-hoodie-p2016?variant=54521544769829)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/1013/6852/9189/files/Prepared-P2016-Mens-Heavyweight-Hooded-Pullover-CHARCOAL-HEATHER.jpg?v=1794796032
     Price: $49.00 USD
   - [CHARCOAL / S](https://andrea10-store.myshopify.com/products/heavyweight-hoodie-p2016?variant=54521544802597)
     Availability: Available
@@ -88,10 +80,6 @@
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/1013/6852/9189/files/Prepared-P2016-Mens-Heavyweight-Hooded-Pullover-CHARCOAL-HEATHER.jpg?v=1794796032
     Price: $49.00 USD
-  - [GUNMETAL HEATHER / XS](https://andrea10-store.myshopify.com/products/heavyweight-hoodie-p2016?variant=54521545064741)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/1013/6852/9189/files/Prepared-P2016-Mens-Heavyweight-Hooded-Pullover-GUNMETAL-HEATHER.jpg?v=1794796032
-    Price: $49.00 USD
   - [GUNMETAL HEATHER / S](https://andrea10-store.myshopify.com/products/heavyweight-hoodie-p2016?variant=54521545097509)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/1013/6852/9189/files/Prepared-P2016-Mens-Heavyweight-Hooded-Pullover-GUNMETAL-HEATHER.jpg?v=1794796032
@@ -123,10 +111,6 @@
   - [GUNMETAL HEATHER / 5XL](https://andrea10-store.myshopify.com/products/heavyweight-hoodie-p2016?variant=54521545326885)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/1013/6852/9189/files/Prepared-P2016-Mens-Heavyweight-Hooded-Pullover-GUNMETAL-HEATHER.jpg?v=1794796032
-    Price: $49.00 USD
-  - [ATHLETIC HEATHER / XS](https://andrea10-store.myshopify.com/products/heavyweight-hoodie-p2016?variant=54521545359653)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/1013/6852/9189/files/Prepared-P2016-Mens-Heavyweight-Hooded-Pullover-ATHLETIC-HEATHER.jpg?v=1794796032
     Price: $49.00 USD
   - [ATHLETIC HEATHER / S](https://andrea10-store.myshopify.com/products/heavyweight-hoodie-p2016?variant=54521545392421)
     Availability: Available
@@ -160,10 +144,6 @@
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/1013/6852/9189/files/Prepared-P2016-Mens-Heavyweight-Hooded-Pullover-ATHLETIC-HEATHER.jpg?v=1794796032
     Price: $49.00 USD
-  - [NAVY / XS](https://andrea10-store.myshopify.com/products/heavyweight-hoodie-p2016?variant=54521545654565)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/1013/6852/9189/files/Prepared-P2016-Mens-Heavyweight-Hooded-Pullover-NAVY.jpg?v=1794796031
-    Price: $49.00 USD
   - [NAVY / S](https://andrea10-store.myshopify.com/products/heavyweight-hoodie-p2016?variant=54521545687333)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/1013/6852/9189/files/Prepared-P2016-Mens-Heavyweight-Hooded-Pullover-NAVY.jpg?v=1794796031
@@ -196,10 +176,6 @@
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/1013/6852/9189/files/Prepared-P2016-Mens-Heavyweight-Hooded-Pullover-NAVY.jpg?v=1794796031
     Price: $49.00 USD
-  - [WHITE / XS](https://andrea10-store.myshopify.com/products/heavyweight-hoodie-p2016?variant=54521545949477)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/1013/6852/9189/files/Prepared-P2016-Mens-Heavyweight-Hooded-Pullover-WHITE-womenbottom06_front-Clara-Studio-01.png?v=1794796032
-    Price: $49.00 USD
   - [WHITE / S](https://andrea10-store.myshopify.com/products/heavyweight-hoodie-p2016?variant=54521545982245)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/1013/6852/9189/files/Prepared-P2016-Mens-Heavyweight-Hooded-Pullover-WHITE-womenbottom06_front-Clara-Studio-01.png?v=1794796032
@@ -216,8 +192,24 @@
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/1013/6852/9189/files/Prepared-P2016-Mens-Heavyweight-Hooded-Pullover-WHITE-womenbottom06_front-Clara-Studio-01.png?v=1794796032
     Price: $49.00 USD
+  - [WHITE / 2XL](https://andrea10-store.myshopify.com/products/heavyweight-hoodie-p2016?variant=54521546113317)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/1013/6852/9189/files/Prepared-P2016-Mens-Heavyweight-Hooded-Pullover-WHITE-womenbottom06_front-Clara-Studio-01.png?v=1794796032
+    Price: $49.00 USD
+  - [WHITE / 3XL](https://andrea10-store.myshopify.com/products/heavyweight-hoodie-p2016?variant=54521546146085)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/1013/6852/9189/files/Prepared-P2016-Mens-Heavyweight-Hooded-Pullover-WHITE-womenbottom06_front-Clara-Studio-01.png?v=1794796032
+    Price: $49.00 USD
+  - [WHITE / 4XL](https://andrea10-store.myshopify.com/products/heavyweight-hoodie-p2016?variant=54521546178853)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/1013/6852/9189/files/Prepared-P2016-Mens-Heavyweight-Hooded-Pullover-WHITE-womenbottom06_front-Clara-Studio-01.png?v=1794796032
+    Price: $49.00 USD
+  - [WHITE / 5XL](https://andrea10-store.myshopify.com/products/heavyweight-hoodie-p2016?variant=54521546211621)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/1013/6852/9189/files/Prepared-P2016-Mens-Heavyweight-Hooded-Pullover-WHITE-womenbottom06_front-Clara-Studio-01.png?v=1794796032
+    Price: $49.00 USD
 - [Men's Plus Size Half-Zip Knitted Pullover Sweater](https://andrea10-store.myshopify.com/products/mens-plus-size-half-zip-knitted-pullover-sweater): Features:Basic style,Ribbed,Zipper Stretch:Slightly stretchy Material composition:95%polyester,5%spandex Care instructions:Machine wash cold. Tumble dry low. Imported Product Measurements (Measurements by inches) & Size Conversion Size Top Length Bust Sleeve Length M 24.4 39.4 23.2 L 25.2 40.9 23.6 XL 26 42.5 24 2XL 26.8 44.1 24.4 3XL 27.6 45.7 24.8
-  Updated: 2026-12-02T23:42:02Z
+  Updated: 2026-12-11T21:25:30Z
   Vendor: Simply Love
   Product Type: 
   Availability: Available
@@ -533,7 +525,7 @@
     Image: https://cdn.shopify.com/s/files/1/1013/6852/9189/files/HTB12TLXXKT2gK0jSZFvq6xnFXXaQ.jpg?v=1794805734
     Price: $44.99 USD
 - [Kitchen Spice Rack Organizer](https://andrea10-store.myshopify.com/products/kitchen-storage-rack-spice-rack-organizer): Give your everyday spices a dedicated place. This kitchen spice rack organizer keeps seasonings together and easy to reach, helping make meal prep feel more organized. Keep spices together: Create a go-to spot for your cooking essentials. Make everyday prep simpler: Keep frequently used seasonings within easy reach. Tidy your kitchen routine: Bring order to your spice storage.
-  Updated: 2026-11-30T19:57:40Z
+  Updated: 2026-12-16T22:19:37Z
   Vendor: SmartPursue™
   Product Type: Storage rack
   Availability: Available
@@ -609,7 +601,7 @@
     Availability: Available
     Price: $26.99 USD
 - [Bamboo Bread Cutting Board with Dip Cup](https://andrea10-store.myshopify.com/products/bamboo-bread-cutting-board-with-dip-cup): The essential piece for those who love to entertain and keep their guests well-fed! Made from bamboo, this long cutting board has divots from end to end so you can slice a baguette with ease and consistency. Complete with a small ceramic cup perfect for any number of dips or oils. Bamboo & stoneware Divots in board Imported 25.6" x 4" x 1.75" Hand wash only; do not use in oven
-  Updated: 2026-12-06T20:57:36Z
+  Updated: 2026-12-15T23:48:07Z
   Vendor: GreaterGood
   Product Type: Measuring & Baking & Food Preparation
   Availability: Available
@@ -630,7 +622,7 @@
   Image: https://cdn.shopify.com/s/files/1/1013/6852/9189/files/8091134-S3.jpg?v=1794808905
   Price: $40.00 USD
 - [5/6/7 Feet Artificial Christmas Tree Hinged Xmas Tree with 7 Lighting Modes](https://andrea10-store.myshopify.com/products/5-6-7-feet-artificial-christmas-tree-hinged-xmas-tree-with-7-lighting-modes): DirectDeals 5/6/7 Feet Artificial Christmas Tree with 7 Lighting ModesCelebrate the holidays with a stunning, lifelike Christmas tree designed for easy assembly and brilliant illumination. This artificial tree captures the classic charm of real pines with the convenience of durable, fireproof materials and customizable lighting to create the perfect festive atmosphere.Features & Benefits 510 to 990 vibrant, high-quality PVC branch tips mimic natural pine needles Fireproof, anti-fading, non-allergic, and odorless leaves ensure safety and longevity Equipped with 400 to 1000 warm white LED lights offering 7 selectable lighting modes Memory function restores your last chosen lighting mode automatically for convenience Includes a light controller and UL  power adapter for safe, easy use Automatically expands branches via hinged connections for quick setup Two or three-section design enables effortless assembly and compact storage Folding metal stand provides sturdy support and protects flooring with foot pads Versatile decoration for family gatherings, holiday parties, and school events Material & BuildThis tree is crafted from premium PVC that is fireproof, resistant to fading, hypoallergenic, and odor-free, ensuring both safety and durability. Its hinged branch design and folding metal stand facilitate easy setup and stable positioning on any floor.Use Cases / ApplicationsIdeal for enhancing holiday décor in your home, office, or event space, this artificial Christmas tree brings festive light and warmth to any gathering. Its multiple sizes (5, 6, and 7 feet) and versatile lighting options suit various room sizes and styles.Care and ShippingAssembly is required but straightforward thanks to the hinged branches and sectional design. Protective foot pads avoid floor scratches. The tree ships securely packaged to ensure it arrives in perfect condition. ⚠️ California Proposition 65 WARNING: This product contains chemicals known to the State of California to cause cancer and birth defects or other reproductive harm. See www.P65Warnings.ca.gov.
-  Updated: 2026-12-08T11:57:50Z
+  Updated: 2026-12-16T12:05:06Z
   Vendor: DirectDeals
   Product Type: 
   Availability: Available
@@ -648,7 +640,7 @@
     Image: https://cdn.shopify.com/s/files/1/1013/6852/9189/files/5_6_7_Feet_Artificia_1760668729394122_194827.jpg?v=1794809017
     Price: $229.83 USD
 - [ECCJ LED String Lights 3*AA Battery Operated Waterproof Fairy Christmas For Holiday Party](https://andrea10-store.myshopify.com/products/eccj-led-string-lights-3-aa-battery-operated-waterproof-fairy-christmas-for-holiday-party): Add a festive glow to windows, doorways, walls, or your Christmas tree with ECCJ LED string lights. Choose the color and length that suit your decorating plans. Brand: ECCJ Colors: Multicolor, White, or Warm White Length and LED options: 1 m with 10 LEDs, 2 m with 20 LEDs, 4 m with 40 LEDs, 10 m with 80 LEDs, or 20 m with 160 LEDs Select your preferred color and length from the product options before adding to cart.
-  Updated: 2026-12-04T00:01:26Z
+  Updated: 2026-12-15T07:21:35Z
   Vendor: Living Perfectly You
   Product Type: 
   Availability: Available
@@ -780,7 +772,7 @@
     Image: https://cdn.shopify.com/s/files/1/1013/6852/9189/files/Goal5_-_Tops_-_Foudy_Longsleeve_-_Black.jpg?v=1794813843
     Price: $82.83 USD
 - [Advance Women's Training Top](https://andrea10-store.myshopify.com/products/advance-womens-training-top): Whether you’re training on the field or in the gym, the Advance Women's Training Top is designed for comfort. Its moisture-wicking, super-soft fabric keeps you dry and feels great against your body when competing with your teammates to reach next level greatness. You won’t want to train (or relax) in anything else.
-  Updated: 2026-12-07T16:23:57Z
+  Updated: 2026-12-14T03:43:40Z
   Vendor: Goal Five
   Product Type: Training
   Availability: Available
@@ -940,7 +932,7 @@
     Image: https://cdn.shopify.com/s/files/1/1013/6852/9189/files/Goal5_-_Tops_-_Everyday_Performance_-_Nectar.jpg?v=1794813870
     Price: $72.34 USD
 - [Sheva Women's High Rise Running Shorts](https://andrea10-store.myshopify.com/products/sheva-womens-high-rise-running-shorts): Whether you’re training with your team or hitting your PR mile time, the Sheva is fit to support you on your road to greatness. This style brings silky soft fabric along with a higher rise, built-in brief liner, and a secure zip side pocket. With a body-skimming fit designed for maximum mobility and comfort, the Sheva women's running short is set to be the go-to running short of the season (and every season).Attention to detail is why the Sheva running short is built different for women. The flattering, pleated construction gives you just enough room to breathe while the knit waistband stays flat in place. Chase your goals in shorts that keep you zeroed in on the road ahead.
-  Updated: 2026-12-08T22:24:46Z
+  Updated: 2026-12-15T23:52:58Z
   Vendor: Goal Five
   Product Type: Training
   Availability: Available
@@ -1438,7 +1430,7 @@
     Image: https://cdn.shopify.com/s/files/1/1013/6852/9189/files/71BppZhE5UL._AC_SY550_4bb58f7f-43c7-42f8-97ed-e1cf7febc27f.jpg?v=1794814948
     Price: $28.78 USD
 - [Compression Packing Cube Set](https://andrea10-store.myshopify.com/products/compression-packing-cube-set): Take your travel game to the next level with the NEW Compression Packing Cube Set. Now with premium YKK Zippers! Skip the extra fees of a checked bag- eliminate the bulk and use a carry-on instead! Compression packing cubes that fit perfectly in the Island Hopper Travel Backpack. The cubes have the option to unzip and open up to 3.5 inches thick, or you can compress them down, zip the sides and reduce the thickness to 2 inches to save space. Dimensions: Medium Compression Packing Cube: 10.5" (L) x 7.5" Large Size Compression Cube:15" (L) x 10" (W) One Large Laundry/Shoe Bag: 17" (L) x 12.5" (W) 3-Pack: 1 Large, 1 Small Compression Packing Cube and 1 Laundry/Shoe Bag 5-Pack: 2 Large, 2 Small Compression Packing Cube and 1 Laundry/Shoe Bag 6-Pack: 2 Large, 2 Small Compression Packing Cube and 1 Laundry/Shoe Bag and 1 Rectangular Packing Cube that does not compress (perfect for socks, underwear and electronics Compression packing cubes help you with packaging your clothes for upcoming trips by compressing the air out of them. These are not your typical vacuum bags-these expandable cubes use a two zipper system to help eliminate the extra bulk when packing your luggage. The zippers literally compress your clothes together and eliminate wasted space. Compression packing cubes help you with packaging your clothes for upcoming trips by compressing the air out of them. These are not your typical vacuum bags-these expandable cubes use a two zipper system to help eliminate the extra bulk when packing your luggage. The zippers literally compress your clothes together and eliminate wasted space. Our ripstop Polyurethane fabric stands up to nonstop travel. It is ultra lightweight and durable and as well as being more reliable than even nylon alternatives for packing cubes. Polyurethane fabric is water resistant to help keep moisture out of your clothes wherever they’re packed. Zipper on the packing cubes all have reinforced zipper stops. Zippers used for expanding/compressing function of bags have been reinforced with double stitching as well. Use our laundry bag as a shoe bag or to pack dirty laundry in and keep your suitcase or backpack organized.
-  Updated: 2026-12-08T01:43:16Z
+  Updated: 2026-12-16T15:43:46Z
   Vendor: COR Surf
   Product Type: Accessories
   Availability: Available
@@ -1456,7 +1448,7 @@
     Image: https://cdn.shopify.com/s/files/1/1013/6852/9189/files/compression-packing-cube-5pack.png?v=1794841057
     Price: $34.99 USD
 - [The Island Hopper Travel Backpack 28L](https://andrea10-store.myshopify.com/products/the-island-hopper-travel-backpack-28l): Meet the Island Hopper 28L Travel Backpack, built to keep your short-trip essentials organized and easy to reach.The suitcase-style opening makes packing straightforward, while a padded compartment holds a laptop up to 16 inches. Dedicated pockets help separate your documents, chargers, and smaller essentials.A water-resistant exterior helps protect against light moisture. Padded shoulder straps and an adjustable chest strap help keep the bag comfortable and secure on the move.With 28 liters of capacity and dimensions of 19 × 11.5 × 9 inches, it’s a practical choice for weekend trips and everyday travel. Check your airline’s baggage limits before flying.Pack with a plan. Spend less time digging through your bag.
-  Updated: 2026-12-08T05:10:17Z
+  Updated: 2026-12-13T18:21:26Z
   Vendor: COR Surf
   Product Type: Backpacks
   Availability: Available
@@ -1478,7 +1470,7 @@
     Image: https://cdn.shopify.com/s/files/1/1013/6852/9189/files/island-hopper-carryon-travel-backpack28L-pink_662b06a1-6ce7-43a4-a6f5-e7f45ca06a9c.png?v=1794841228
     Price: $119.99 USD
 - [Double SUP & Longboard Paddleboard Wall Storage Rack](https://andrea10-store.myshopify.com/products/double-sup-longboard-paddleboard-wall-storage-rack): Maximum weight capacity of 100-pounds and stores any style of Paddleboard, Surfboard, Longboard. The perfect storage rack for the garage, inside or out. Stores up to (2) SUP or surfboards off the ground and out of the way. Will Hold even more if there is room between the space and on top Easy to install, just snap them in place, and you are ready to go! Constructed of durable steel with a black finish, that can be installed inside or out. Mounting Hardware included Height: 20.5” X Length: 28"
-  Updated: 2026-12-04T19:49:56Z
+  Updated: 2026-12-13T04:51:51Z
   Vendor: COR Surf
   Product Type: Surf Racks
   Availability: Available
@@ -1492,7 +1484,7 @@
   Image: https://cdn.shopify.com/s/files/1/1013/6852/9189/files/Photo_-_Kayak_Sling_1.jpg?v=1794843168
   Price: $34.99 USD
 - [Changing Towel Poncho | Solid Colors | Medium and Large](https://andrea10-store.myshopify.com/products/changing-towel-poncho-solid-colors-medium-and-large): COR Surf Changing Towel Ponchos are made from soft and highly absorbent microfiber that dries fast. Unlike Cotton Towels, stays light and soft when wet Remains Odor Free unlike a soggy wet Towel. Unisex Poncho - Anyone can wear it! Now Available in 2 sizes - New Medium Size for Smaller Adults and Big Kids! Warm Front POCKETS Roomy hood allows you to dry your hair and stay warm on windy mornings. Dimensions: Large: 41" x 35" (145 x 80cm) Medium: 36" X 25" (91.5 X 63.5) Small: Check the Kids Page Dimensions: Length: 40" - Width: 32" - Neckline: 11.5" READ MORE about our ponchos!
-  Updated: 2026-12-07T16:51:56Z
+  Updated: 2026-12-16T16:04:37Z
   Vendor: COR Surf
   Product Type: Apparel & Accessories
   Availability: Available
@@ -1530,14 +1522,14 @@
     Image: https://cdn.shopify.com/s/files/1/1013/6852/9189/files/surf_poncho_close_up_towel_961249c8-f6c5-435b-9124-7560619a06c9.jpg?v=1794843168
     Price: $33.99 USD
 - [Retro Sand Changing Towel Poncho -  Large](https://andrea10-store.myshopify.com/products/retro-sand-changing-towel-poncho--large): COR Surf Changing Towel Ponchos are made from soft and highly absorbent microfiber that dries fast. Made from soft and highly absorbent microfiber that dries fast. Unlike Cotton Towels, this stays light and soft when wet. Remains ODOR FREE unlike a soggy wet towel. Unisex - Male or female.. Anyone can wear this towel poncho. ONE SIZE FITS ALL but recommended for anyone 5ft - 6"3 Warm Front pockets! Roomy hood allows you to dry your hair and stay warm on windy mornings. Large Dimensions: 57 x 31.5" (145 x 80cm) READ MORE about our ponchos!
-  Updated: 2026-12-08T23:48:08Z
+  Updated: 2026-12-11T18:28:02Z
   Vendor: COR Surf
   Product Type: Apparel & Accessories
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1013/6852/9189/files/change_poncho_surfer_large_adult_desert_sand_corsurf_cor.jpg?v=1794843168
   Price: $39.99 USD
 - [Aero Roof Rack Pads 19" or 28" - For Large Aero Bars](https://andrea10-store.myshopify.com/products/aero-roof-rack-pads-19-or-28-for-large-aero-bars): Large Size for Wide, Aero Style Cross-Bars COR Surf Roof Car and Truck Rack Pads are the answer to a more aerodynamic foam pad for your existing roof rack crossbars. These rack pads fit most large Aero Style car racks like Thule, Yakima, Rhino and more. Protect your surfboards, paddleboards or kayak while driving out to your spot. Set of two rack pads Durable 600D oxford fabric with PVC coating. With 50+ anti-UV to keep the color from fading in the sun. Only pads on top of bar for sleek fit Fits Wide Aero style bars - Perfect with Thule or Yakima Super strong velcro fastening 5 Year Limited Warranty
-  Updated: 2026-12-06T21:18:16Z
+  Updated: 2026-12-14T00:10:15Z
   Vendor: COR Surf
   Product Type: Accessories
   Availability: Available
@@ -1581,12 +1573,19 @@
     Image: https://cdn.shopify.com/s/files/1/1013/6852/9189/files/Round_Rack_Pad_19_cor_surf.jpg?v=1794843168
     Price: $36.99 USD
 - [Tribal Tech Changing Poncho - Medium (Small Adults/Big Kids)](https://andrea10-store.myshopify.com/products/tribal-tech-changing-poncho-medium-small-adults-big-kids): COR Surf Changing Towel Ponchos are made from soft and highly absorbent microfiber that dries fast. Made from soft and highly absorbent microfiber that dries fast. Unlike Cotton Towels, this stays light and soft when wet. Remains ODOR FREE unlike a soggy wet towel. Unisex - Male or female.. Anyone can wear this towel poncho. ONE SIZE FITS ALL but recommended for anyone 5ft - 6"3 Warm Front pockets! Roomy hood allows you to dry your hair and stay warm on windy mornings. Medium: 47 x 29.5(119 x 75cm) READ MORE about our ponchos!
-  Updated: 2026-12-03T15:24:35Z
+  Updated: 2026-12-15T01:21:17Z
   Vendor: COR Surf
   Product Type: Apparel & Accessories
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1013/6852/9189/files/change_poncho_surfer_large_medium_tribal_corsurf_cor.jpg?v=1794843168
   Price: $17.97 USD
+- [Knight Rider Changing Poncho -  Large](https://andrea10-store.myshopify.com/products/knight-rider-changing-poncho--large): COR Surf Changing Towel Ponchos are made from soft and highly absorbent microfiber that dries fast. New from COR Surf, the Knight-Rider Poncho has that retro look with a hint of 80's style stone-wash mixed-in Made from soft and highly absorbent microfiber that dries fast. Unlike Cotton Towels, this stays light and soft when wet. Remains ODOR FREE unlike a soggy wet towel. Unisex - Male or female.. Anyone can wear this towel poncho. ONE SIZE FITS ALL but recommended for anyone 5ft - 6"3 Warm Front pockets! Roomy hood allows you to dry your hair and stay warm on windy mornings. Large Dimensions: 57 x 31.5" (145 x 80cm) READ MORE about our ponchos!
+  Updated: 2026-12-16T23:30:35Z
+  Vendor: COR Surf
+  Product Type: Apparel & Accessories
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/1013/6852/9189/files/change_poncho_surfer_large_adult_knightrider_corsurf_cor.jpg?v=1794843168
+  Price: $39.99 USD
 - [Straw Lifeguard Sun Hats for Adults](https://andrea10-store.myshopify.com/products/straw-lifeguard-sun-hats-for-adults): Protect your face from the elements and enjoy your day in the Sun with the COR Surf Straw Sun Hat CLOTH PRINTED Under Brim Extends the Life of the Straw Hat and Provides Anti-Glare Under-Visor Adjustable Chin Strap Natural Premium Straw of the Highest Quality Extra wide brim that provides added sun protection and keeps you cool in the heat and warm weather. Size M-L fits head sizes 23" - 24" and L-XL fits head sizes 23 3/4" - 24 1/2"
   Updated: 2026-12-04T21:14:07Z
   Vendor: COR Surf
@@ -1670,21 +1669,21 @@
     Image: https://cdn.shopify.com/s/files/1/1013/6852/9189/files/beach-hat-lightgreen.png?v=1794843171
     Price: $35.99 USD
 - [Changing Towel Poncho by COR Surf - Tribal-Tech (Large)](https://andrea10-store.myshopify.com/products/changing-towel-poncho-by-cor-surf-tribal-tech-large): The COR Surf Changing Towel Poncho is Made from soft and highly absorbent microfiber that dries fast. Unlike Cotton Towels, this stays light and soft when wet. Remains ODOR FREE unlike a soggy wet towel. Unisex - Male or female.. Anyone can wear this towel poncho. ONE SIZE FITS ALL but recommended for anyone 5ft - 6"3 Warm Front pockets! Roomy hood allows you to dry your hair and stay warm on windy mornings. Large Dimensions: 57 x 31.5" (145 x 80cm) Medium: 47 x 29.5(119 x 75cm) READ MORE about our ponchos!
-  Updated: 2026-12-07T19:22:10Z
+  Updated: 2026-12-15T01:21:16Z
   Vendor: COR Surf
   Product Type: Apparel & Accessories
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1013/6852/9189/files/change_poncho_surfer_large_adult_tribal_corsurf_cor.jpg?v=1794843168
   Price: $19.45 USD
 - [Wetsuit Changing Mat](https://andrea10-store.myshopify.com/products/wetsuit-changing-mat): Super tough, perfect for changing out of your wetsuit and leaving in your car. Can be washed down - Won't leak if a damp wetsuit is left inside Doubles as a Bag, Draw String and Barrel Lock Closure Converts to Wet bag. Protects Wetsuit from Sand and Dirt. Built to Last. Strong PVC-Poly Fabric Dimensions: Laying flat, the Changing Mat measures over 38" in diameter.
-  Updated: 2026-12-08T22:47:06Z
+  Updated: 2026-12-16T21:41:07Z
   Vendor: COR Surf
   Product Type: Accessories
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1013/6852/9189/files/wetsuit-changing-bag-mat-surfing-waterproof-corsurf_9eb37507-149b-445c-a1b0-8aec45fdf2c7.jpg?v=1794843168
   Price: $24.99 USD
 - [Dry Bags: 3L, 5L, 10L or 15L](https://andrea10-store.myshopify.com/products/dry-bags-3l-5l-10l-or-15l): NOW AVAILABLE IN 4 SIZES! Lightweight Compact and Durable: Made from ripstop tarpaulin with sturdy welded seam which is designed for years usage, tear, rip and puncture proof. Perfect for almost any extreme adventure you imagine. Shoulder Strap Included with all Dry Bags. Easily removable and adjustable. Waterproof Guarantee: Solid roll-top closure system provides secure watertight seal. Keep your gear dry in any wet situation where the bag is not fully submerged. Protect your valuables from water, snow, mud and sand. Easy Operation and Cleaning: Just put your gear in bag, grab top woven tape and roll down tightly 3 to 5 times and then plug buckle to complete seal, whole process is very quick. Dry sack is easy to wipe clean due to its smooth surface. Versatility: The dry sack can float on water after rolled and buckled, so you can track your gear easily. Perfect for boating, kayaking, paddling, sailing, canoeing, surfing or having fun on the beach. A nice Holiday Gift for families and friends. Dimensions (Not expanded) Length x Width x Depth: 3L: 12.5" x 9" x 5"5L: 16" x 11" x 6.5"10L: 18" x 12.5" x 6"15L: 19.5" x 13.5" x 8"
-  Updated: 2026-12-08T15:06:26Z
+  Updated: 2026-12-16T19:24:16Z
   Vendor: COR Surf
   Product Type: Accessories
   Availability: Available
@@ -1718,11 +1717,11 @@
     Image: https://cdn.shopify.com/s/files/1/1013/6852/9189/files/Blue-Hawaii.png?v=1794843169
     Price: $9.99 USD
   - [15L Hawaiian](https://andrea10-store.myshopify.com/products/dry-bags-3l-5l-10l-or-15l?variant=54535588020517)
-    Availability: Available
+    Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/1013/6852/9189/files/Blue-Hawaii.png?v=1794843169
     Price: $19.45 USD
 - [Quick-Dry  Eco Travel Towels](https://andrea10-store.myshopify.com/products/quick-dry-eco-travel-towels): Exceptional Absorption & Rapid Drying - Absorbs an impressive 4 times its weight in water and dries 2 times as fast as traditional cotton towels, Environmentally Friendly - Crafted from 100% post-consumer waste, mainly recycled plastic bottles. Approximately 13 plastic bottles were repurposed to create this product,  by the Global Recycled Standard. Practical Lightweight Design - Microsuede Material is super soft and wicks-away sand and dirt NEW Larger Size - Over 5 ft., allows you to lay-out on the beach in comfort and wrap yourself dry. Now even lighter and more compact - Comes with a carrying case for easy travel or hiking. Dimensions: 62" x 30" (155 x 75cm)
-  Updated: 2026-12-07T23:14:06Z
+  Updated: 2026-12-14T19:17:46Z
   Vendor: COR Surf
   Product Type: Accessories
   Availability: Available
@@ -1735,22 +1734,8 @@
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/1013/6852/9189/files/eco-travel-beach-towel-sand-resistant-kailua.png?v=1794843169
     Price: $28.88 USD
-- [Triple Surfboard Wall Rack | Bamboo Rack Perfect for Surf, Wakeboards, Snowboards, Skateboards](https://andrea10-store.myshopify.com/products/triple-surfboard-wall-rack-bamboo-rack-perfect-for-surf-wakeboards-snowboards-skateboards): The number one  board rack for over 20 years Fits Any Board: Perfect for surfboards, longboards, wakeboards, snowboards, and kiteboards of all sizes. Flexible Display Options: Use the center arm for a single board, or remove it to display two boards side-by-side. Secure Notch Design: Each arm features notches on the ends that keep your boards firmly in place without slipping. Eco-Friendly & Durable: Crafted from solid, sustainably sourced wood with a protective rubber strip to prevent scratches. Easy Installation: Includes all necessary mounting hardware for quick and hassle-free setup. Dimensions: 23.5" in height. Arms are 14" in length and the distance between each arm is 7" Recommended distance apart is 3-5 ft depending on length of board
-  Updated: 2026-12-04T17:07:36Z
-  Vendor: COR Surf
-  Product Type: Surf Racks
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/1013/6852/9189/files/surfboardwallstoragerackforthreeboardssnowboardwakeboardskateboard.jpg?v=1794843168
-  - [Bamboo](https://andrea10-store.myshopify.com/products/triple-surfboard-wall-rack-bamboo-rack-perfect-for-surf-wakeboards-snowboards-skateboards?variant=54535588118821)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/1013/6852/9189/files/bamboo_multi_board_wall_rack_close_up.jpg?v=1794843169
-    Price: $69.99 USD
-  - [Dark Wood](https://andrea10-store.myshopify.com/products/triple-surfboard-wall-rack-bamboo-rack-perfect-for-surf-wakeboards-snowboards-skateboards?variant=54535588151589)
-    Availability: Not Available
-    Image: https://cdn.shopify.com/s/files/1/1013/6852/9189/files/surfboard_wall_storage_rack_dark_wood.jpg?v=1794843168
-    Price: $79.99 USD
 - [Kids Changing Towel Poncho - Solid Colors](https://andrea10-store.myshopify.com/products/kids-changing-towel-poncho-solid-colors): NEW Medium Size for Bigger Kids and Petite Adults! COR Surf changing poncho towel for kids - a must-have when your little one hits the beach or pool. COR Surf poncho towels make it easy for your little one to dry off when he or she gets out of the water while keeping warm at the same time. The microfiber material is lighter and softer than pure cotton makes changing in and out of your wetsuit easy, comfortable, and warm. Lightweight Microfiber material that dries fast and stays odor free. Kids can easily change into dry clothes Soft front pocket for keeping hands warm. After hundreds of washes the color will be vibrant and the material will be soft and cozy. Sizes: One size fits all (3 to 8 years old) Dimensions: 29 x 19" (73.5 x 48cm) Medium(Teen): 36" X 25" (91.5 X 63.5) - New Medium Size is great for bigger kids, teens and smaller adults! READ MORE about our ponchos! COR SURF is a family run company of Surfers and Paddle Boarders that's been around since 2003. Our products work because we designed them all with our family and friends in mind. We are constantly testing them ourselves. We are so confident that you will like our products, that if you return them within 60 days, we will give you a full refund no questions asked.
-  Updated: 2026-12-04T20:43:15Z
+  Updated: 2026-12-09T11:51:26Z
   Vendor: COR Surf
   Product Type: Apparel & Accessories
   Availability: Available
@@ -1824,7 +1809,7 @@
     Image: https://cdn.shopify.com/s/files/1/1013/6852/9189/files/roundcombo28.png?v=1794843175
     Price: $59.99 USD
 - [Bamboo Surfboard Display Stand | Longboards or Shortboards](https://andrea10-store.myshopify.com/products/bamboo-surfboard-display-stand-longboards-or-shortboards): A beautiful, eco-friendly piece to display your prized possession. Product Highlights Works with ANY Size Board - Longboards and Shortboards Protective rubber base plate will protect the rail Beautiful bamboo polished wood grain Adjustable arms will customize to your boards size Easy to assemble, no additional hardware required Product Dimensions Height - 32” Width - 16" to 26.5” Base - 12” x 18” Show off your board in style!
-  Updated: 2026-12-07T23:58:46Z
+  Updated: 2026-12-16T23:17:22Z
   Vendor: COR Surf
   Product Type: Surf Racks
   Availability: Available
@@ -1856,21 +1841,14 @@
   Image: https://cdn.shopify.com/s/files/1/1013/6852/9189/files/corsurf_surfboard_stand_metal.png?v=1794843179
   Price: $89.99 USD
 - [Kids Changing Towel Poncho - Sarape](https://andrea10-store.myshopify.com/products/kids-changing-towel-poncho-sarape): COR Surf changing poncho towel for kids - a must-have when your little one hits the beach or pool. The microfiber material is lighter and softer than pure cotton makes changing in and out of your wetsuit easy, comfortable, and warm. Lightweight Microfiber material that dries fast and stays odor free. Kids can easily change into dry clothes Soft front pocket for keeping hands warm. After hundreds of washes the color will be vibrant and the material will be soft and cozy Sizes: Small (3 to 8 years old) Medium (Teenagers, Big Kids and Smaller Adults) Small Dimensions: 29 x 19" (73.5 x 48cm) Medium Dimensions: 47 x 29.5" (119 x 75cm) READ MORE about our ponchos!
-  Updated: 2026-12-07T23:14:06Z
+  Updated: 2026-12-09T23:57:56Z
   Vendor: COR Surf
   Product Type: Apparel & Accessories
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1013/6852/9189/files/kids-swim-towel-sarape.jpg?v=1794843179
   Price: $28.99 USD
-- [Changing Towel Poncho (Sarape)  Large](https://andrea10-store.myshopify.com/products/changing-towel-poncho-sarape--large): COR Surf Changing Towel Ponchos are made from soft and highly absorbent microfiber that dries fast. Unlike Cotton Towels, this stays light and soft when wet. Remains ODOR FREE unlike a soggy wet towels. Unisex - Male or female.. anyone can wear this towel poncho. Now Available in 2 sizes - New Medium Size for Smaller Adults and Big Kids! Warm Front pockets! Roomy hood allows you to dry your hair and stay warm on windy mornings. Dimensions: Large 57 x 31.5" (145 x 80cm) READ MORE about our ponchos!
-  Updated: 2026-12-06T01:06:06Z
-  Vendor: COR Surf
-  Product Type: Apparel & Accessories
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/1013/6852/9189/files/change_poncho_surfer_large_adult_sarape_corsurf_cor.jpg?v=1794843180
-  Price: $39.99 USD
 - [Aero Roof Rack Pad with 10' Scratch-Resistant Tie Downs(Wide Aero Bars)](https://andrea10-store.myshopify.com/products/aero-roof-rack-pad-with-10-scratch-resistant-tie-downswide-aero-bars): Everything you need to get your boards to the beach! Wide Size for Aero Bars! Set of two aero rack pads, Durable 600D Oxford fabric with PVC coating With 50+ anti-UV to keep the color from fading in the sun Fits Wide Aero style bars - Perfect with Thule or Yakima, Super strong Velcro fastening The Aero Combo comes with 10' Premium Silicone Scratch-Resistant Tie-down Straps. Ultra Strong Tie-Downs with a protective silicone coating so you never scratch or dent your car! Made with 1.5mm thick dura soft nylon so your boards stay scratch free without sacrificing strength. The oversized stainless steel cam has been designed so large or small fingers can access it easily and we wrapped it in a silicone sleeve to make sure your cars paint job doesn't pick up dings 250 lb. 1" Soft Nylon. WORKING LOAD LIMIT 700 lb. BREAK STRENGTH
-  Updated: 2026-12-04T19:44:15Z
+  Updated: 2026-12-10T17:40:17Z
   Vendor: COR Surf
   Product Type: Surf Racks
   Availability: Available
@@ -1895,34 +1873,8 @@
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/1013/6852/9189/files/aero-combo-green_c92aaab3-46a5-4945-a0b5-9c597c24e941.png?v=1794843182
     Price: $68.99 USD
-- [25L Waterproof Dry Backpack](https://andrea10-store.myshopify.com/products/25l-waterproof-dry-backpack): Made to endure the harshest elements. Have faith that your gear will stay dry when you need it the most. Floats safely if dropped in water Sonic-welded seams, padded ergonomic shoulder straps and roll-top closure Padded Laptop Sleeve compartment to keep laptop or cameras safe [11 x 14"] Mesh side pockets for your water bottles (up to 24 oz) Reflective strip for nighttime riding or walking Top adjustable compression strap to store larger items on top of your pack Chest Buckle for Secure Fit Weight 2.2 lbs Dimensions: 25 Liters. 18 inches tall x 13 inches wide x 7 inches deep. To view our 40L option, please click here READ MORE to find out which travel backpack is right for you. Voted Best Waterproof Backpack for Bike Commuting and Kayaking for 2023
-  Updated: 2026-12-06T21:51:56Z
-  Vendor: COR Surf
-  Product Type: Backpacks
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/1013/6852/9189/files/cor_surf_backpack_25L_green.jpg?v=1794843183
-  - [25L Green](https://andrea10-store.myshopify.com/products/25l-waterproof-dry-backpack?variant=54535594443045)
-    Availability: Not Available
-    Image: https://cdn.shopify.com/s/files/1/1013/6852/9189/files/cor_surf_backpack_25L_green.jpg?v=1794843183
-    Price: $74.99 USD
-  - [25L Gray](https://andrea10-store.myshopify.com/products/25l-waterproof-dry-backpack?variant=54535594475813)
-    Availability: Not Available
-    Image: https://cdn.shopify.com/s/files/1/1013/6852/9189/files/waterproof-backpack-25L-gray-corsurf-drypack-kayak-surf.png?v=1794843183
-    Price: $69.99 USD
-  - [25L Black](https://andrea10-store.myshopify.com/products/25l-waterproof-dry-backpack?variant=54535594508581)
-    Availability: Not Available
-    Image: https://cdn.shopify.com/s/files/1/1013/6852/9189/files/25L_black_corsurf_backpack.png?v=1794843182
-    Price: $74.99 USD
-  - [Camo](https://andrea10-store.myshopify.com/products/25l-waterproof-dry-backpack?variant=54535594541349)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/1013/6852/9189/files/5_1770788758.png?v=1794843183
-    Price: $69.99 USD
-  - [Dark Blue](https://andrea10-store.myshopify.com/products/25l-waterproof-dry-backpack?variant=54535594574117)
-    Availability: Not Available
-    Image: https://cdn.shopify.com/s/files/1/1013/6852/9189/files/dry_bag-backpack-40L-Dark-Blue_89c9e406-4bad-4bf3-a28b-d736ed632de1.png?v=1794843183
-    Price: $69.99 USD
 - [Dry Bags (Hawaiian Print): 3L, 5L, 10L, 15, and 3-Packs](https://andrea10-store.myshopify.com/products/dry-bags-hawaiian-print-3l-5l-10l-15-and-3-packs): NEW HAWAIIAN PRINT! Lightweight Compact and Durable: Made from ripstop tarpaulin with sturdy welded seam which is designed for years usage, tear, rip and puncture proof. Perfect for almost any extreme adventure you imagine. Shoulder Strap Included with all Dry Bags. Easily removable and adjustable. Waterproof Guarantee: Solid roll-top closure system provides secure watertight seal. Keep your gear dry in any wet situation where the bag is not fully submerged. Protect your valuables from water, snow, mud and sand. Easy Operation and Cleaning: Just put your gear in bag, grab top woven tape and roll down tightly 3 to 5 times and then plug buckle to complete seal, whole process is very quick. Dry sack is easy to wipe clean due to its smooth surface. Versatility: The dry sack can float on water after rolled and buckled, so you can track your gear easily. Perfect for boating, kayaking, paddling, sailing, canoeing, surfing or having fun on the beach. A nice Holiday Gift for families and friends. Dimensions (Not Expanded) LxWxD: 3L: 13" X 9.5" X 5.5"5L: 16.5" x 9.5" x 5.5"10L: 17" x12" x 5"
-  Updated: 2026-12-08T05:16:06Z
+  Updated: 2026-12-16T18:33:46Z
   Vendor: COR Surf
   Product Type: Accessories
   Availability: Available
@@ -1940,7 +1892,7 @@
     Image: https://cdn.shopify.com/s/files/1/1013/6852/9189/files/Blue-Hawaii_a60cc494-6d3e-4fef-86c1-400b0a78bc26.png?v=1794843229
     Price: $10.00 USD
   - [15L](https://andrea10-store.myshopify.com/products/dry-bags-hawaiian-print-3l-5l-10l-15-and-3-packs?variant=54535599423781)
-    Availability: Available
+    Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/1013/6852/9189/files/Blue-Hawaii_a60cc494-6d3e-4fef-86c1-400b0a78bc26.png?v=1794843229
     Price: $12.45 USD
   - [3-Pack](https://andrea10-store.myshopify.com/products/dry-bags-hawaiian-print-3l-5l-10l-15-and-3-packs?variant=54535599456549)
@@ -1948,7 +1900,7 @@
     Image: https://cdn.shopify.com/s/files/1/1013/6852/9189/files/3hawaiianbluedrybags.jpg?v=1794843229
     Price: $19.45 USD
 - [The Island Hopper 40L — Carry-On Backpack for 1–2 Week Trips](https://andrea10-store.myshopify.com/products/the-island-hopper-40l-carry-on-backpack-for-1-2-week-trips): Most $250–350 carry-on backpacks are built from the same category of materials you'll find here: weather-resistant TPU-coated fabric, YKK zippers, and a padded, ergonomic harness designed to carry real weight comfortably. The Island Hopper 40L gives you that build quality starting under $140, with enough space for 1–2 weeks of clothes, tech, and gear, sized to stay within most airlines' carry-on limits so you skip the checked-bag fee and the gate-check gamble. Need a smaller travel backpack? Check out our 28L Island Hopper, 34L Hopper 2.0 or the Island Hopper Travel Bundle. NOW With Premium YKK water-resistant zippers, with extra long toggle pulls. Easy access, shock-resistant padded laptop side pocket(up to 17"), makes clearing TSA a breeze, additional pocket for documents, kindle etc next to the laptop sleeve. Clamshell, luggage style opening. Padded waist belt to distribute heavy loads off your shoulders. Waist belt features small zipper pockets on each side Wide, padded, ergonomic shoulder straps with air-vented mesh to wick-away sweat and evenly distribute heavy loads Adjustable chest strap 40L - Well within carry-on size allowance Weather-resistant TPU exterior Two (2) hidden pockets on the back-panel for travel documents. One zipper is hidden under the carry-on luggage handle strap and not visible to the eye. Duffel Bag handle and TPU Coated Top handle for comfortable hand carrying options. Multiple pockets for sunglasses, chargers, snacks etc. Only 3.2 lbs - Super lightweight for all the features Carabiner attachments Dimensions: 19.25h" x 12.25d" x 12.5w" Massive space on the inside for shoes and weeks of travel. READ MORE to find out which travel backpack is right for you. Simply the best carry on backpack for one-bag travelers.
-  Updated: 2026-12-08T04:17:55Z
+  Updated: 2026-12-16T22:09:07Z
   Vendor: COR Surf
   Product Type: Backpacks
   Availability: Available
@@ -1969,15 +1921,8 @@
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/1013/6852/9189/files/40L-Islandhopper-carry-on-travel-backpack-main-pink.png?v=1794843230
     Price: $139.99 USD
-- [Double Bamboo Skateboard Floor Stand](https://andrea10-store.myshopify.com/products/double-bamboo-skateboard-floor-stand): NO MORE TRIPPING OVER BOARDS, OR DIRTY WALLS! Made from sustainable bamboo Holds two boards by the nose or tail No hardware needed, easily assembles like a puzzle Display Your Board in Style! 11.5" (L) x 7"(W) x 4"(H)
-  Updated: 2026-12-03T18:46:08Z
-  Vendor: COR Surf
-  Product Type: Accessories
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/1013/6852/9189/files/doubleskateboardstandwithskateboards.jpg?v=1794843235
-  Price: $34.99 USD
 - [Bamboo Wax Comb and Box Set](https://andrea10-store.myshopify.com/products/bamboo-wax-comb-and-box-set): NEW! Beautiful hand-made bamboo wax comb and box set, with fin key! The perfect holiday gift for any surfer! Wax Comb on one side and scraper on the other with Fin Key uniquely placed for easy access and won't get lost. Wax Box to Keep your surf wax nice and contained so it wont' melt all over your car. Wax box lid also has a scraper and comb. Available as a bundle! Made with sustainable bamboo Comes in nice, gift box. Measurements 3.7" width x 3.5 length x 1.9 depth
-  Updated: 2026-12-06T23:07:36Z
+  Updated: 2026-12-16T19:24:18Z
   Vendor: COR Surf
   Product Type: Accessories
   Availability: Available
@@ -2009,13 +1954,6 @@
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1013/6852/9189/files/paddle-wall-mount.jpg?v=1794843235
   Price: $28.99 USD
-- [Bamboo Bike Mount with Removeable Shelf](https://andrea10-store.myshopify.com/products/bamboo-bike-mount-with-removeable-shelf): Store Your Bike in Style: The bamboo bike mount is the perfect way to store your bike indoors. Made from sustainable bamboo, our bike rack allows you to save space and look classy Doubles as a Shelf: Store your helmet, keys, water bottle and more with our removable shelf. Easily installs on top of the rack. Silicone padded hooks to protect your frame. Hooks have been designed to hold larger, oval shaped bike frames. Holds bikes up to 40lbs. Easy to assemble: Comes with all mounting hardware. Note mounting hardware includes wood screws for installing into a wood stud. Drywall anchors may need to be purchased separately if the location you want to hang your bike doesn't have a stud in the wall.
-  Updated: 2026-12-07T19:28:27Z
-  Vendor: COR Surf
-  Product Type: Accessories
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/1013/6852/9189/files/bike-mount-wall-rack-storage.jpg?v=1794843235
-  Price: $49.97 USD
 - [Bamboo Skate & Snowboard Wall Rack](https://andrea10-store.myshopify.com/products/bamboo-skate-snowboard-wall-rack): NO MORE TRIPPING OVER BOARDS! Simple, minimalist design made from sustainable bamboo Simple and Minimalist design. Holds your board so the artwork is displayed in full view. Additional storage hook for helmet or bag. All Mounting hardware included Display Your Board in Style!
   Updated: 2026-12-08T20:30:48Z
   Vendor: COR Surf
@@ -2024,14 +1962,14 @@
   Image: https://cdn.shopify.com/s/files/1/1013/6852/9189/files/Bambooskateboardwallrackwithhelmet.png?v=1794843235
   Price: $19.99 USD
 - [Changing Towel Poncho (Sarape) Medium Size](https://andrea10-store.myshopify.com/products/changing-towel-poncho-sarape-medium-size): COR Surf Changing Towel Ponchos are made from soft and highly absorbent microfiber that dries fast. Made from soft and highly absorbent microfiber that dries fast. Unlike Cotton Towels, this stays light and soft when wet. Remains ODOR FREE unlike a soggy wet towel. Unisex - Male or female.. Anyone can wear this towel poncho. ONE SIZE FITS ALL but recommended for anyone 5ft - 6"3 Warm Front pockets! Roomy hood allows you to dry your hair and stay warm on windy mornings. Medium: 47 x 29.5(119 x 75cm) READ MORE about our ponchos!
-  Updated: 2026-12-07T23:14:06Z
+  Updated: 2026-12-16T05:26:08Z
   Vendor: COR Surf
   Product Type: Apparel & Accessories
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1013/6852/9189/files/change_poncho_surfer_medium_sarape_corsurf_cor_8e088445-33ff-4e06-a40e-eb864db3e4dd.jpg?v=1794843235
   Price: $37.99 USD
 - [COR Surf Compact Hanging Toiletry Travel Bag](https://andrea10-store.myshopify.com/products/compact-toiletry-travel-bag): Pack light and keep your daily essentials neatly organized with the COR Surf Compact Hanging Toiletry Travel Bag. Its compact design, easy-access compartments, and hanging buckle make it a practical companion for weekends away and carry-on travel. Organized essentials: A clamshell opening, two front mesh pockets, and elastic bands help keep bottles and toiletries in place. Separate dental storage: A dedicated middle compartment keeps your toothbrush and dental items apart from your other essentials. Extra room: A back pocket provides space for shaving supplies, deodorant, shampoo, and other travel necessities. Easy access: Two-way zippers on the front compartment make it simple to reach what you need. Hang it within reach: Use the hanging buckle to attach the bag to a towel rail. Water-resistant construction: Durable water-repellent nylon helps protect against splashes. Dimensions: 10.04 × 3.54 × 5.12 inches (25.5 × 9 × 13 cm).
-  Updated: 2026-12-06T16:57:56Z
+  Updated: 2026-12-16T18:20:45Z
   Vendor: COR Surf
   Product Type: Accessories
   Availability: Available
@@ -2049,14 +1987,14 @@
     Image: https://cdn.shopify.com/s/files/1/1013/6852/9189/files/toiletry-bag-green.png?v=1794843235
     Price: $26.45 USD
 - [Bamboo Guitar Stand](https://andrea10-store.myshopify.com/products/bamboo-guitar-stand): Store your guitar in style with the bamboo guitar stand! Made with Premium Sustainably Sourced Bamboo, our Guitar Stand will hold any type of guitar. Easily holds full size electric guitars and bass, as well as acoustic. Simple to assemble with just three steps! 41" from the Neck to the Base
-  Updated: 2026-12-04T19:44:13Z
+  Updated: 2026-12-13T16:40:46Z
   Vendor: COR Surf
   Product Type: Accessories
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1013/6852/9189/files/bamboo-guitar-stand_600x600px_3000x3000px.png?v=1794843236
   Price: $119.99 USD
 - [Eco Friendly Air Fresheners](https://andrea10-store.myshopify.com/products/eco-friendly-air-fresheners): Air Fresheners made from Recycled Materials! Pina Colada Scent Made From 25% Pre-Consumer Waste Made in USA
-  Updated: 2026-12-04T20:40:05Z
+  Updated: 2026-12-14T22:26:01Z
   Vendor: COR Surf
   Product Type: Accessories
   Availability: Available
@@ -2078,7 +2016,7 @@
     Image: https://cdn.shopify.com/s/files/1/1013/6852/9189/files/air-freshener-wave-surfer-4_pack.png?v=1794843241
     Price: $19.95 USD
 - [Waterproof Swim Parka (Pink)](https://andrea10-store.myshopify.com/products/waterproof-swim-parka-pink): Soft, Absorbent and Warm for Chilly, Windy Days Unlike most swim jackets that have a fleece lining which doesn't absorb water, we added a thick, soft terry-towel lining on the inside to help absorb water. (sizes run big) The COR Surf Swim Jacket has an oversize design so you can wear over your wetsuit or clothes and remain comfortable Large hood for keeping your head dry and protected from the wind Premium YKK Zippers extend the life of your jacket and allow for water and wind to stay out Long, over-size sleeves with heavy-duty velcro sleeve cuffs to trap in the heat. Inside chest pocket for cell phone Two extra large, fleece lined zippered front pockets Whether your are swimmer, surfer, triathlete, water polo, you want to stay warm when you get out of the water. Never be cold again with the COR Surf Swim Jacket! 5 Year Warranty READ MORE about our Swim Parkas! HOW TO WEAR + CARE: How to Wear: 1. Adjust the Fit: The parka is designed to be oversized, making it easy to wear over your wetsuit or clothing. Simply slip it on and adjust the oversized hood and velcro cuffs for a snug and secure fit to keep the wind and water out. 2. Use the Pockets: Take advantage of the inside chest pocket to store your cell phone and the large fleece-lined pockets to carry a water bottle or extra towel. These convenient features help you stay organized while keeping your hands free. 3. Stay Warm and Protected: The long sleeves with adjustable cuffs trap heat, while the large hood provides extra protection from wind and rain, keeping you warm and dry. How to Care: 1. Washing Instructions: - Machine Wash: Wash your swim parka inside out in cold water. Avoid using fabric softeners as they can damage the water-repellent coating. - Air Dry: Do not tumble dry. Lay the parka flat or hang it to dry inside out to preserve its shape and fabric. 2. Avoid Regular Washing: To extend the lifespan of your swim parka, try not to wash it frequently. Regular washing can wear down the fabric and affect the waterproof coating. Note: Because this is a microfiber robe we recommend air drying inside-out after each use. This will ensure the fabric dries before the next use. 3. Protect from the Elements: When not in use, store your swim parka in a cool, dry place away from direct sunlight to prevent any fading or degradation of the material. By following these simple care instructions, your swim parka will stay in excellent condition, ensuring you remain comfortable and dry for many adventures to come!
-  Updated: 2026-12-07T04:53:15Z
+  Updated: 2026-12-16T16:23:45Z
   Vendor: COR Surf
   Product Type: Apparel & Accessories
   Availability: Available
@@ -2092,7 +2030,7 @@
     Image: https://cdn.shopify.com/s/files/1/1013/6852/9189/files/swim-parka-coat-jacket-youth-kids--girls-xs-pink.png?v=1794843235
     Price: $69.99 USD
 - [Dry Bag Sets 3L, 5L, 10L, 15L](https://andrea10-store.myshopify.com/products/dry-bag-sets-3l-5l-10l-15l): Best-in-class waterproof performance. Comes in sets of 3-Pack or 4-Pack 3-Pack Includes: 3L, 5L, 10L 4-Pack Includes: 3L, 5L, 10L, 15L Lightweight, Compact and Durable: Made from ripstop tarpaulin with sturdy welded seam which is designed for years usage, tear, rip and puncture proof. Perfect for almost any extreme adventure you imagine. Waterproof Guarantee: Solid roll-top closure system provides a secure watertight seal. Keep your gear dry in any wet situation where the bag is not fully submerged. Protect your valuables from water, snow, mud and sand. Shoulder Sling Attachment Included: Easy to throw over your shoulder when you need both hands free Easy Operation and Cleaning: Just put your gear in the bag, grab top woven tape and roll down tightly 3 to 5 times and then plug buckle to complete seal, the whole process is very quick. Dry sack is easy to wipe clean due to its smooth surface. Safety Buckle: Push-Button on the buckle ensures there are no accidental openings. Versatility: The dry sack can float on water after rolled and buckled, so you can track your gear easily. Perfect for boating, kayaking, paddling, sailing, canoeing, surfing or having fun on the beach. A nice Holiday Gift for families and friends.
-  Updated: 2026-12-07T22:39:52Z
+  Updated: 2026-12-11T16:52:35Z
   Vendor: COR Surf
   Product Type: Accessories
   Availability: Available
@@ -2109,8 +2047,15 @@
     Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/1013/6852/9189/files/dry-bag-set-4pack-cir-surf-kayak-rafting.png?v=1794843238
     Price: $42.99 USD
+- [Bamboo SUP Wall Mount with Paddle Rack](https://andrea10-store.myshopify.com/products/bamboo-sup-wall-mount-with-paddle-rack): Great for storing Paddleboards, Paddles, Longboards, Shortboards and more! All natural and 100% sustainable sourced. Extra bottom hook to store your paddle, wetsuit, bag etc. Protective rubber strip to protect your rails. Comes with all mounting hardware. Measurements Wood Panel: 8.3" height x 2.5 width7.7" Long arm3.10" Short arm
+  Updated: 2026-12-16T21:24:25Z
+  Vendor: COR Surf
+  Product Type: Surf Racks
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/1013/6852/9189/files/sup-wall-mount-bamboo-4.png?v=1794843235
+  Price: $34.99 USD
 - [Island Hopper Travel Bundle](https://andrea10-store.myshopify.com/products/island-hopper-travel-bundle): Bundle and Save! THE ULTIMATE CARRY ON TRAVEL BACKPACK for the serious traveler. For anyone that likes to travel light, the Island Hopper is for you. The backpack, folds-out like a suitcase so you can carry all your clothes, extra pair of shoes, toiletries, electronics and charges all while staying organized. The perfect backpack for your carry-on luggage or for a weekend trip. EVERYTHING YOU NEED TO MAKE TRAVELING EASY AND PAINLESS: Set includes The Island Hopper Luggage style carry on travel backpack, our new Compact, water resistant toiletry bag, plus our new set of compression packing cubes, plus an additional laundry bag that doubles as a shoe bag. THE ISLAND HOPPER TRAVEL BACKPACK is built for premium comfort: Wide, padded, ergonomic shoulder straps to evenly distribute heavy loads, with adjustable chest strap. Durable: Built Tough with double stitching and a lifetime guarantee COMPACT TOILETRY BAG: Designed for the serious traveler, the COR Surf toiletry bag is a lightweight, compact toiletry kit that will keep all your essentials organized. Made with a water-resistant exterior with premium waterproof zippers, you can keep your COR Surf toiletry bag in any wet bathroom environment. COMPRESSION PACKING CUBES: Compression packing cubes help you with packaging your clothes for upcoming trips by compressing the air out of them. These are not your typical vacuum bags-these expandable cubes use a two zipper system to help eliminate the extra bulk when packing your luggage. The zippers literally compress your clothes together and eliminate wasted space. THE ISLAND HOPPER BACKPACK HAS: Two hidden pockets on the back panel for travel documents, money, credit cards, or whatever you don’t want the pick-pockets to find. One zipper is hidden under the carry-on luggage handle sleeve and not visible to the eye. READ MORE to find out which travel backpack is right for you.
-  Updated: 2026-12-06T19:52:26Z
+  Updated: 2026-12-14T01:25:56Z
   Vendor: COR Surf
   Product Type: Backpacks
   Availability: Available
@@ -2164,7 +2109,7 @@
     Image: https://cdn.shopify.com/s/files/1/1013/6852/9189/files/travel-2nd-genbackpack-bundle-packing-cube-toiletry-kit-bag-dopp-40L-3-pack-pink.png?v=1794843235
     Price: $144.99 USD
 - [Waterproof Swim Parka (COR Green)](https://andrea10-store.myshopify.com/products/waterproof-swim-parka-cor-green): Stay Warm in any condition with our NEW Heavy-Duty Waterproof Surf Parka. The microfiber towel absorbs moisture and allows you to dry fast in harsh conditions. The outer layer is a water and windproof to protect you from the elements. Never be cold again! The COR Surf Swim Jacket has an oversize design so you can wear over your wetsuit or clothes and remain comfortable Large hood with side adjustments to tighten-down when you need to keep the wind out. Premium YKK Zippers extend the life of your jacket and allow for water and wind to stay out Long, over-size sleeves with heavy-duty velcro sleeve cuffs to trap in the heat. Inside chest pocket for cell phone Two extra large, fleece lined zippered front pockets Whether your are swimmer, surfer, triathlete, water polo, you want to stay warm when you get out of the water. Never be cold again with the COR Surf Swim Jacket! 5 Year Warranty READ MORE about our Swim Parkas! HOW TO WEAR + CARE: How to Wear: 1. Adjust the Fit: The parka is designed to be oversized, making it easy to wear over your wetsuit or clothing. Simply slip it on and adjust the oversized hood and velcro cuffs for a snug and secure fit to keep the wind and water out. 2. Use the Pockets: Take advantage of the inside chest pocket to store your cell phone and the large fleece-lined pockets to carry a water bottle or extra towel. These convenient features help you stay organized while keeping your hands free. 3. Stay Warm and Protected: The long sleeves with adjustable cuffs trap heat, while the large hood provides extra protection from wind and rain, keeping you warm and dry. How to Care: 1. Washing Instructions: - Machine Wash: Wash your swim parka inside out in cold water. Avoid using fabric softeners as they can damage the water-repellent coating. - Air Dry: Do not tumble dry. Lay the parka flat or hang it to dry inside out to preserve its shape and fabric. 2. Avoid Regular Washing: To extend the lifespan of your swim parka, try not to wash it frequently. Regular washing can wear down the fabric and affect the waterproof coating. Note: Because this is a microfiber robe we recommend air drying inside-out after each use. This will ensure the fabric dries before the next use. 3. Protect from the Elements: When not in use, store your swim parka in a cool, dry place away from direct sunlight to prevent any fading or degradation of the material. By following these simple care instructions, your swim parka will stay in excellent condition, ensuring you remain comfortable and dry for many adventures to come!
-  Updated: 2026-12-08T18:32:10Z
+  Updated: 2026-12-16T23:51:46Z
   Vendor: COR Surf
   Product Type: Apparel & Accessories
   Availability: Available
@@ -2197,7 +2142,7 @@
   Image: https://cdn.shopify.com/s/files/1/1013/6852/9189/files/fanny-pack-8L-waterproof.png?v=1794843238
   Price: $69.99 USD
 - [Waterproof Swim Parka (Navy Blue)](https://andrea10-store.myshopify.com/products/waterproof-swim-parka-navy-blue): Soft, Absorbent and Warm for Chilly, Windy Days Unlike most swim jackets that have a fleece lining which doesn't absorb water, we added a thick, soft terry-towel lining on the inside to help absorb water. (sizes run big) The COR Surf Swim Jacket has an oversize design so you can wear over your wetsuit or clothes and remain comfortable Large hood for keeping your head dry and protected from the wind Premium YKK Zippers extend the life of your jacket and allow for water and wind to stay out Long, over-size sleeves with heavy-duty velcro sleeve cuffs to trap in the heat. Inside chest pocket for cell phone Two extra large, fleece lined zippered front pockets Whether your are swimmer, surfer, triathlete, water polo, you want to stay warm when you get out of the water. Never be cold again with the COR Surf Swim Jacket! 5 Year Warranty READ MORE about our Swim Parkas! HOW TO WEAR + CARE: How to Wear: 1. Adjust the Fit: The parka is designed to be oversized, making it easy to wear over your wetsuit or clothing. Simply slip it on and adjust the oversized hood and velcro cuffs for a snug and secure fit to keep the wind and water out. 2. Use the Pockets: Take advantage of the inside chest pocket to store your cell phone and the large fleece-lined pockets to carry a water bottle or extra towel. These convenient features help you stay organized while keeping your hands free. 3. Stay Warm and Protected: The long sleeves with adjustable cuffs trap heat, while the large hood provides extra protection from wind and rain, keeping you warm and dry. How to Care: 1. Washing Instructions: - Machine Wash: Wash your swim parka inside out in cold water. Avoid using fabric softeners as they can damage the water-repellent coating. - Air Dry: Do not tumble dry. Lay the parka flat or hang it to dry inside out to preserve its shape and fabric. 2. Avoid Regular Washing: To extend the lifespan of your swim parka, try not to wash it frequently. Regular washing can wear down the fabric and affect the waterproof coating. Note: Because this is a microfiber robe we recommend air drying inside-out after each use. This will ensure the fabric dries before the next use. 3. Protect from the Elements: When not in use, store your swim parka in a cool, dry place away from direct sunlight to prevent any fading or degradation of the material. By following these simple care instructions, your swim parka will stay in excellent condition, ensuring you remain comfortable and dry for many adventures to come!
-  Updated: 2026-12-04T21:20:26Z
+  Updated: 2026-12-16T16:23:45Z
   Vendor: COR Surf
   Product Type: Apparel & Accessories
   Availability: Available
@@ -2219,7 +2164,7 @@
     Image: https://cdn.shopify.com/s/files/1/1013/6852/9189/files/swim-jacket-men-green-large-hood-main_copy_03b29f50-a4ce-4514-8123-d74eab6661dc.jpg?v=1794843235
     Price: $89.99 USD
 - [Stay Covered Trucker Hat](https://andrea10-store.myshopify.com/products/stay-covered-trucker-hat): A poly blend cap features a custom fit, curved brim, adjustable back and the COR Surf Stay Covered patch front and center! 80% Nylon 20% Cotton so it dries fast and is breathable in hot weather Air Mesh Back Adjustable 6-Panel Two-Tone Stay Covered Logo
-  Updated: 2026-11-28T14:23:08Z
+  Updated: 2026-12-14T20:50:52Z
   Vendor: COR Surf
   Product Type: Apparel & Accessories
   Availability: Available
@@ -2237,7 +2182,7 @@
     Image: https://cdn.shopify.com/s/files/1/1013/6852/9189/files/trucker-hat-snapback-baseball-cap-grey.jpg?v=1794843242
     Price: $17.99 USD
 - [Kids and Youth Swim Parka Ages 4-12](https://andrea10-store.myshopify.com/products/kids-and-youth-swim-parka-ages-4-12): Soft, Absorbent and Warm for Chilly, Windy Days Unlike most swim jackets that have a fleece lining which doesn't absorb water, we added a thick, soft terry-towel lining on the inside to help absorb water. The microfiber towel absorbs moisture and allows you to dry fast in harsh conditions. The outer layer is a water and windproof nylon shell that will protect you from the elements. Never be cold again! Now with premium YKK Zippers Oversize design so you can wear over your wetsuit or clothes and remain comfortable Large hood for keeping your head dry and protected from the wind Long, over-size sleeves with heavy-duty velcro sleeve cuffs to trap in the heat. Inside chest pocket. Two extra large, fleece lined zippered front pockets Whether your are swimmer, surfer, triathlete, water polo, you want to stay warm when you get out of the water. Never be cold again with the COR Surf Swim Jacket! READ MORE about our Swim Parkas! HOW TO WEAR + CARE: How to Wear: 1. Adjust the Fit: The parka is designed to be oversized, making it easy to wear over your wetsuit or clothing. Simply slip it on and adjust the oversized hood and velcro cuffs for a snug and secure fit to keep the wind and water out. 2. Use the Pockets: Take advantage of the inside chest pocket to store your cell phone and the large fleece-lined pockets to carry a water bottle or extra towel. These convenient features help you stay organized while keeping your hands free. 3. Stay Warm and Protected: The long sleeves with adjustable cuffs trap heat, while the large hood provides extra protection from wind and rain, keeping you warm and dry. How to Care: 1. Washing Instructions: - Machine Wash: Wash your swim parka inside out in cold water. Avoid using fabric softeners as they can damage the water-repellent coating. - Air Dry: Do not tumble dry. Lay the parka flat or hang it to dry inside out to preserve its shape and fabric. 2. Avoid Regular Washing: To extend the lifespan of your swim parka, try not to wash it frequently. Regular washing can wear down the fabric and affect the waterproof coating. Note: Because this is a microfiber robe we recommend air drying inside-out after each use. This will ensure the fabric dries before the next use. 3. Protect from the Elements: When not in use, store your swim parka in a cool, dry place away from direct sunlight to prevent any fading or degradation of the material. By following these simple care instructions, your swim parka will stay in excellent condition, ensuring you remain comfortable and dry for many adventures to come!
-  Updated: 2026-12-08T18:50:56Z
+  Updated: 2026-12-15T21:35:06Z
   Vendor: COR Surf
   Product Type: Apparel & Accessories
   Availability: Available
@@ -2251,7 +2196,7 @@
     Image: https://cdn.shopify.com/s/files/1/1013/6852/9189/files/kids-swim-parka-jacket-blue.jpg?v=1794843244
     Price: $69.99 USD
   - [Black w/ Pink Lining / Youth Large (8-12)](https://andrea10-store.myshopify.com/products/kids-and-youth-swim-parka-ages-4-12?variant=54535604470053)
-    Availability: Available
+    Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/1013/6852/9189/files/swim-parka-yourh-pink.png?v=1794843244
     Price: $69.99 USD
   - [Black w/ Grey Lining / Youth Large (8-12)](https://andrea10-store.myshopify.com/products/kids-and-youth-swim-parka-ages-4-12?variant=54535604502821)
@@ -2273,7 +2218,7 @@
     Image: https://cdn.shopify.com/s/files/1/1013/6852/9189/files/fanny-pack-hip-belt-bag-green.jpg?v=1794843246
     Price: $18.45 USD
 - [Waterproof Swim Parka | Youth-XL  (Black)](https://andrea10-store.myshopify.com/products/waterproof-swim-parka-youth-xl--black): Stay Warm with our NEW Waterproof Surf Parka. Unlike most swim jackets that have a fleece lining, we added a thick, soft terry towel on the inside, that will absorb moisture and allow you to dry fast. The outer layer is a water and windproof nylon shell that will protect you from the elements. Now with Premium YKK Zippers and 100% Waterproof Shell. Our Swim Robe is Treated with Eco-Friendly Water Repellent Technology for Wind, Rain and Snow! The COR Surf Swim Jacket has an oversize design so you can wear over your wetsuit or clothes and remain comfortable Large adjustable hood for keeping your head dry and protected from the wind Long, over-size sleeves with heavy-duty velcro sleeve cuffs to trap in the heat. Inside chest pocket for cell phone Large inside fleece pocket for water bottle or extra towel Two extra large, fleece lined zippered front pockets Whether your are swimmer, surfer, triathlete, water polo, you want to stay warm when you get out of the water. Never be cold again with the COR Surf Swim Jacket! READ MORE about our Swim Parkas! HOW TO WEAR + CARE: How to Wear: 1. Adjust the Fit: The parka is designed to be oversized, making it easy to wear over your wetsuit or clothing. Simply slip it on and adjust the oversized hood and velcro cuffs for a snug and secure fit to keep the wind and water out. 2. Use the Pockets: Take advantage of the inside chest pocket to store your cell phone and the large fleece-lined pockets to carry a water bottle or extra towel. These convenient features help you stay organized while keeping your hands free. 3. Stay Warm and Protected: The long sleeves with adjustable cuffs trap heat, while the large hood provides extra protection from wind and rain, keeping you warm and dry. How to Care: 1. Washing Instructions: - Machine Wash: Wash your swim parka inside out in cold water. Avoid using fabric softeners as they can damage the water-repellent coating. - Air Dry: Do not tumble dry. Lay the parka flat or hang it to dry inside out to preserve its shape and fabric. 2. Avoid Regular Washing: To extend the lifespan of your swim parka, try not to wash it frequently. Regular washing can wear down the fabric and affect the waterproof coating. Note: Because this is a microfiber robe we recommend air drying inside-out after each use. This will ensure the fabric dries before the next use. 3. Protect from the Elements: When not in use, store your swim parka in a cool, dry place away from direct sunlight to prevent any fading or degradation of the material. By following these simple care instructions, your swim parka will stay in excellent condition, ensuring you remain comfortable and dry for many adventures to come!
-  Updated: 2026-12-08T17:30:46Z
+  Updated: 2026-12-16T00:44:39Z
   Vendor: COR Surf
   Product Type: Apparel & Accessories
   Availability: Available
@@ -2307,7 +2252,7 @@
     Image: https://cdn.shopify.com/s/files/1/1013/6852/9189/files/swim-parka-jacket-men-M.png?v=1794843248
     Price: $98.99 USD
 - [Bamboo Wax Comb and Fin Key](https://andrea10-store.myshopify.com/products/bamboo-wax-comb-and-fin-key): Beautiful hand-made bamboo wax comb and box set, with fin key! Wax Comb on one side and scraper on the other with Fin Key uniquely placed for easy access and won't get lost. Find Key works with both FCS and Futures Fin Systems Comes with an extra lanyard in case yours breaks, you've got a back-up! Available as a bundle! Made with sustainable bamboo
-  Updated: 2026-12-08T12:41:57Z
+  Updated: 2026-12-14T19:17:46Z
   Vendor: COR Surf
   Product Type: Accessories
   Availability: Available
@@ -2363,7 +2308,7 @@
     Image: https://cdn.shopify.com/s/files/1/1013/6852/9189/files/beach-hat-lblue-camo_46730b77-5aee-43de-b6f8-776e2fc09e3d.png?v=1794843292
     Price: $35.99 USD
 - [Changing Towel Poncho (Kona) Medium Size](https://andrea10-store.myshopify.com/products/changing-towel-poncho-kona-medium-size): COR Surf Changing Towel Ponchos are made from soft and highly absorbent microfiber that dries fast. Made from soft and highly absorbent microfiber that dries fast. Unlike Cotton Towels, this stays light and soft when wet. Remains ODOR FREE unlike a soggy wet towel. Unisex - Male or female.. Anyone can wear this towel poncho. Warm Front pockets! Roomy hood allows you to dry your hair and stay warm on windy mornings. Dimensions: 47 x 29.5(119 x 75cm) READ MORE about our ponchos!
-  Updated: 2026-12-07T17:14:46Z
+  Updated: 2026-12-14T15:18:47Z
   Vendor: COR Surf
   Product Type: Apparel & Accessories
   Availability: Available
@@ -2416,60 +2361,88 @@
     Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/1013/6852/9189/files/straw-hat-american-flag-WB_49baac91-12b1-4130-83d7-0fa0cd2fc694.png?v=1794843292
     Price: $34.99 USD
-[List Continued](https://andrea10-store.myshopify.com/a/llms-agent/llms.txt?shop=qm0jcj-pa.myshopify.com&type=PRODUCTS&cursor=eyJsYXN0X2lkIjoxMDc5OTgzMDU5NzkyNSwibGFzdF92YWx1ZSI6IjEwNzk5ODMwNTk3OTI1In0%3D)
+- [Kids Straw Hat Summer Beach Hat for Boys and Girls - Kauai](https://andrea10-store.myshopify.com/products/kids-straw-hat-summer-beach-hat-for-boys-and-girls-kauai): NEW SIZES FOR KIDS 3-5 YEARS OLD! (52CM) Extend your day at the beach and have a cute, stylish sun hat your kids will love! The COR Surf kids straw hat shields your children’s face, neck and ears from the sun. The under-the-brim liner has been given the highest rating of UPF 50+ protection to keep you shady and protected on all of your outdoor adventures. Works great for both boys and girls. Protect their face from harmful UV rays. New Smaller Size for Summer 2024! New 52CM size fits younger kids from 3-5 years old! With Cloth Printed Under Brim that Extends the Life of the Straw Hat and Provides Anti-Gare Under-Visor Flex-fit head-band ensures a snug fit and also helps wick away sweat. The drawstring is adjustable and keeps hat snug and secure while enjoying your outdoor activities. Adjustable Chin Strap
+  Updated: 2026-11-28T14:23:10Z
+  Vendor: COR Surf
+  Product Type: Apparel & Accessories
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/1013/6852/9189/files/straw-sun-beach-hats-kauai-kids.png?v=1794843291
+  - [52CM](https://andrea10-store.myshopify.com/products/kids-straw-hat-summer-beach-hat-for-boys-and-girls-kauai?variant=54535617446181)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/1013/6852/9189/files/straw-sun-hat-men-women-beach-lifeguard-kailua_fc967644-1e5b-47d8-a7be-ffcac563de89.png?v=1794843291
+    Price: $34.99 USD
+  - [54CM](https://andrea10-store.myshopify.com/products/kids-straw-hat-summer-beach-hat-for-boys-and-girls-kauai?variant=54535617478949)
+    Availability: Not Available
+    Image: https://cdn.shopify.com/s/files/1/1013/6852/9189/files/straw-sun-hat-men-women-beach-lifeguard-kailua_fc967644-1e5b-47d8-a7be-ffcac563de89.png?v=1794843291
+    Price: $34.99 USD
+- [Changing Towel Poncho (Kailua) Large Size](https://andrea10-store.myshopify.com/products/changing-towel-poncho-kailua-large-size): COR Surf Changing Towel Ponchos are made from soft and highly absorbent microfiber that dries fast. Made from soft and highly absorbent microfiber that dries fast. Unlike Cotton Towels, this stays light and soft when wet. Remains ODOR FREE unlike a soggy wet towel. Unisex - Male or female.. Anyone can wear this towel poncho. Warm Front pockets! Roomy hood allows you to dry your hair and stay warm on windy mornings. Dimensions: 57 x 31.5" (145 x 80cm) READ MORE about our ponchos!
+  Updated: 2026-12-16T00:41:16Z
+  Vendor: COR Surf
+  Product Type: Apparel & Accessories
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/1013/6852/9189/files/changing-towel-poncho-kailua-large.jpg?v=1794843291
+  Price: $37.99 USD
+- [Changing Towel Poncho (Kailua) Medium Size](https://andrea10-store.myshopify.com/products/changing-towel-poncho-kailua-medium-size): COR Surf Changing Towel Ponchos are made from soft and highly absorbent microfiber that dries fast. Made from soft and highly absorbent microfiber that dries fast. Unlike Cotton Towels, this stays light and soft when wet. Remains ODOR FREE unlike a soggy wet towel. Unisex - Male or female.. Anyone can wear this towel poncho. Warm Front pockets! Roomy hood allows you to dry your hair and stay warm on windy mornings. Dimensions: 47 x 29.5(119 x 75cm) READ MORE about our ponchos!
+  Updated: 2026-12-16T05:26:09Z
+  Vendor: COR Surf
+  Product Type: Apparel & Accessories
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/1013/6852/9189/files/Changing-towel-poncho-kailua-medium.jpg?v=1794843291
+  Price: $35.99 USD
+[List Continued](https://andrea10-store.myshopify.com/a/llms-agent/llms.txt?shop=qm0jcj-pa.myshopify.com&type=PRODUCTS&cursor=eyJsYXN0X2lkIjoxMDc5OTgzMDY5NjIyOSwibGFzdF92YWx1ZSI6IjEwNzk5ODMwNjk2MjI5In0%3D)
 
 ## Collections
 
 - [Home page](https://andrea10-store.myshopify.com/collections/frontpage)
-  Updated: 2026-11-19T17:59:25Z
+  Updated: 2026-12-16T21:40:50Z
   Total Products: 1
 - [Winter Clothing](https://andrea10-store.myshopify.com/collections/winter-favorites): The best is winter
-  Updated: 2026-11-24T01:11:09Z
+  Updated: 2026-12-16T21:40:50Z
   Total Products: 20
 - [Kitchen & Dining](https://andrea10-store.myshopify.com/collections/kitchen-essentials)
-  Updated: 2026-11-19T17:59:25Z
+  Updated: 2026-12-16T21:40:50Z
   Total Products: 8
 - [Holiday Décor](https://andrea10-store.myshopify.com/collections/christmas-home-decor)
-  Updated: 2026-11-19T17:59:26Z
+  Updated: 2026-12-16T21:40:50Z
   Total Products: 4
 - [Clothing & Accessories](https://andrea10-store.myshopify.com/collections/clothing-accessories)
-  Updated: 2026-11-19T17:59:26Z
+  Updated: 2026-12-16T21:40:50Z
   Total Products: 2
 - [Fitness & Activewear](https://andrea10-store.myshopify.com/collections/fitness-activewear)
-  Updated: 2026-11-19T17:59:26Z
+  Updated: 2026-12-16T21:40:50Z
   Total Products: 5
 - [Travel & Bags](https://andrea10-store.myshopify.com/collections/travel-bags)
-  Updated: 2026-11-19T17:59:26Z
+  Updated: 2026-12-16T21:40:50Z
   Total Products: 22
 - [Surf, Beach & Outdoor](https://andrea10-store.myshopify.com/collections/surf-beach-outdoor)
-  Updated: 2026-11-19T17:59:26Z
+  Updated: 2026-12-16T21:40:50Z
   Total Products: 70
 - [Electronics & Accessories](https://andrea10-store.myshopify.com/collections/electronics-accessories)
-  Updated: 2026-11-19T17:59:26Z
+  Updated: 2026-12-16T21:40:51Z
   Total Products: 4
 - [Beauty & Wellness](https://andrea10-store.myshopify.com/collections/beauty-wellness)
-  Updated: 2026-11-19T17:59:26Z
+  Updated: 2026-12-16T21:40:51Z
   Total Products: 6
 - [Workwear & Safety](https://andrea10-store.myshopify.com/collections/workwear-safety)
-  Updated: 2026-11-19T17:59:26Z
+  Updated: 2026-12-16T21:40:51Z
   Total Products: 2
 - [Home & Living](https://andrea10-store.myshopify.com/collections/home-living)
-  Updated: 2026-11-19T17:59:26Z
+  Updated: 2026-12-16T21:40:51Z
   Total Products: 5
 - [Golf](https://andrea10-store.myshopify.com/collections/golf)
-  Updated: 2026-11-19T17:59:26Z
+  Updated: 2026-12-16T21:40:51Z
   Total Products: 3
 - [Automotive & Off-Road](https://andrea10-store.myshopify.com/collections/automotive-off-road)
-  Updated: 2026-11-19T17:59:26Z
+  Updated: 2026-12-16T21:40:51Z
   Total Products: 8
 - [Christmas Gifts](https://andrea10-store.myshopify.com/collections/christmas-gifts)
-  Updated: 2026-11-19T17:59:26Z
+  Updated: 2026-12-16T21:40:51Z
   Total Products: 6
 - [Jewelry](https://andrea10-store.myshopify.com/collections/jewelry)
-  Updated: 2026-11-19T17:59:26Z
+  Updated: 2026-12-16T21:40:51Z
   Total Products: 1
 - [Arts](https://andrea10-store.myshopify.com/collections/arts): Discover wall art and decorative pieces to bring character, color, and inspiration to your space.
-  Updated: 2026-11-19T17:59:26Z
+  Updated: 2026-12-16T21:40:51Z
   Total Products: 7
 
 ## Store Pages
@@ -2482,7 +2455,7 @@
 ## Policies
 
 - [Privacy Policy](https://andrea10-store.myshopify.com/policies/privacy-policy)
-  Updated: 2026-11-01T01:09:20Z
+  Updated: 2026-12-15T20:45:54Z
 - [Shipping Policy](https://andrea10-store.myshopify.com/policies/shipping-policy)
   Updated: 2026-11-16T04:54:28Z
 - [Refund Policy](https://andrea10-store.myshopify.com/policies/refund-policy)
