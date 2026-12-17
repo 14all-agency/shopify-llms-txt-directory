@@ -6,7 +6,7 @@
 - Timezone: America/New_York
 - Created At: 2026-10-19T22:36:24Z
 - Contact Email: contact@toorealent.com
-- Updated At: 2026-12-10T00:15:58.327Z
+- Updated At: 2026-12-17T00:18:41.158Z
 
 ## Products
 
@@ -2934,40 +2934,40 @@
 ## Collections
 
 - [Makeup Brush Sets](https://toorealrealm.com/collections/makeup-brush-sets)
-  Updated: 2026-11-11T13:15:11Z
+  Updated: 2026-12-16T19:24:34Z
   Total Products: 30
 - [LED Makeup Mirrors](https://toorealrealm.com/collections/led-makeup-mirrors)
-  Updated: 2026-11-11T13:15:11Z
+  Updated: 2026-12-16T19:24:34Z
   Total Products: 15
 - [Makeup Organizers](https://toorealrealm.com/collections/makeup-organizers)
-  Updated: 2026-11-11T13:15:11Z
+  Updated: 2026-12-16T19:24:34Z
   Total Products: 11
 - [Facial Cleansing Tools](https://toorealrealm.com/collections/facial-cleansing-tools)
-  Updated: 2026-11-11T13:15:11Z
+  Updated: 2026-12-16T19:24:34Z
   Total Products: 18
 - [Heatless Curling Sets](https://toorealrealm.com/collections/heatless-curling-sets)
-  Updated: 2026-11-11T13:15:11Z
+  Updated: 2026-12-16T19:24:34Z
   Total Products: 14
 - [Makeup Giftset](https://toorealrealm.com/collections/makeup-giftset)
-  Updated: 2026-11-11T13:15:11Z
+  Updated: 2026-12-16T19:24:34Z
   Total Products: 16
 - [Jewelry Sets](https://toorealrealm.com/collections/jewelry-sets)
-  Updated: 2026-10-28T20:12:25Z
+  Updated: 2026-12-16T19:24:34Z
   Total Products: 73
 - [Women's Handbags](https://toorealrealm.com/collections/womens-handbags)
-  Updated: 2026-10-30T09:40:05Z
+  Updated: 2026-12-16T19:24:34Z
   Total Products: 47
 - [Hair Accessories](https://toorealrealm.com/collections/hair-accessories)
-  Updated: 2026-10-30T09:45:47Z
+  Updated: 2026-12-16T19:24:34Z
   Total Products: 29
 - [Dresses](https://toorealrealm.com/collections/dresses)
-  Updated: 2026-10-30T10:11:32Z
+  Updated: 2026-12-16T19:24:34Z
   Total Products: 75
 - [Tops & Blouses](https://toorealrealm.com/collections/tops-blouses)
-  Updated: 2026-10-30T10:28:48Z
+  Updated: 2026-12-16T19:24:35Z
   Total Products: 49
 - [Two-Piece & Co-Ord Sets](https://toorealrealm.com/collections/two-piece-co-ord-sets)
-  Updated: 2026-10-30T10:36:29Z
+  Updated: 2026-12-16T19:24:35Z
   Total Products: 18
 
 ## Store Pages
@@ -2980,7 +2980,7 @@
 ## Policies
 
 - [Privacy Policy](https://toorealrealm.com/policies/privacy-policy)
-  Updated: 2026-12-09T21:46:13Z
+  Updated: 2026-12-15T20:25:35Z
 - [Shipping Policy](https://toorealrealm.com/policies/shipping-policy)
   Updated: 2026-11-05T20:11:06Z
 - [Refund Policy](https://toorealrealm.com/policies/refund-policy)
