@@ -6,12 +6,12 @@
 - Timezone: America/Los_Angeles
 - Created At: 2026-09-21T15:57:18Z
 - Contact Email: kimberlydwain0@gmail.com
-- Updated At: 2026-12-09T01:29:42.012Z
+- Updated At: 2026-12-17T01:18:59.142Z
 
 ## Products
 
 - [Upholstered Barrel Armchair - Solid Wood Detail | Ardelune](https://ardelune.co.uk/products/upholstered-barrel-armchair-with-hardwood-accents): Ardelune upholstered barrel armchair: solid wood detail. Rounded barrel back with classic lines. Shop now with free US shipping.
-  Updated: 2026-11-19T15:27:29Z
+  Updated: 2026-12-16T23:19:18Z
   Vendor: Ardelune
   Product Type: Armchairs
   Availability: Available
@@ -129,7 +129,7 @@
     Image: https://cdn.shopify.com/s/files/1/1026/4877/5022/files/unnamed_abe3b20a-3112-4ca7-af76-2154b39cd8cc.webp?v=1795058843
     Price: $1,427.99 USD
 - [Upholstered Sectional Sofa - Left or Right | Ardelune](https://ardelune.co.uk/products/upholstered-sectional-sofa-left-or-right-configuration): Ardelune upholstered sectional sofa: left or right layout. Left or right sectional configuration. Made in the USA. Shop now with free US shipping.
-  Updated: 2026-11-21T20:14:10Z
+  Updated: 2026-12-16T23:19:19Z
   Vendor: Ardelune
   Product Type: Sectional Sofas
   Availability: Available
@@ -255,7 +255,7 @@
     Image: https://cdn.shopify.com/s/files/1/1026/4877/5022/files/unnamed_b5719c25-4e49-4f69-82ba-6d3c94bc8c94.webp?v=1795058846
     Price: $5,859.99 USD
 - [Upholstered Sofa - 90 or 100 Inch | Ardelune](https://ardelune.co.uk/products/linden-upholstered-sofa): Ardelune upholstered sofa: 90 or 100 inch. Two lengths: 90 inch and 100 inch. Offered in 15 upholstery colors. Shop now with free US shipping.
-  Updated: 2026-11-19T15:27:35Z
+  Updated: 2026-12-16T23:19:19Z
   Vendor: Ardelune
   Product Type: Sofas
   Availability: Available
@@ -461,7 +461,7 @@
     Image: https://cdn.shopify.com/s/files/1/1026/4877/5022/files/unnamed_094e96eb-051e-4393-b734-99305817ce6e.webp?v=1795058849
     Price: $4,650.99 USD
 - [Upholstered Sofa - Two Lengths | Ardelune](https://ardelune.co.uk/products/marlow-upholstered-sofa): Ardelune upholstered sofa: two lengths. Offered in 15 upholstery colors. Two lengths: 90 inch and 100 inch. Shop now with free US shipping.
-  Updated: 2026-11-19T15:27:38Z
+  Updated: 2026-12-16T23:19:19Z
   Vendor: Ardelune
   Product Type: Sofas
   Availability: Available
@@ -667,7 +667,7 @@
     Image: https://cdn.shopify.com/s/files/1/1026/4877/5022/files/unnamed_1918031f-d4a2-4003-bb20-16948d3b257e.webp?v=1795058853
     Price: $4,522.99 USD
 - [Upholstered Sofa - 85 or 95 Inch | Ardelune](https://ardelune.co.uk/products/upholstered-sofa-in-85-or-95-inch-length): Ardelune upholstered sofa: 85 or 95 inch. Two lengths: 85 inch and 95 inch. Offered in 15 upholstery colors. Shop now with free US shipping.
-  Updated: 2026-11-21T20:14:24Z
+  Updated: 2026-12-16T23:19:19Z
   Vendor: Ardelune
   Product Type: Sofas
   Availability: Available
@@ -793,7 +793,7 @@
     Image: https://cdn.shopify.com/s/files/1/1026/4877/5022/files/unnamed_0af3ac26-4ecf-4763-a233-6427848e99c7.webp?v=1795058855
     Price: $3,375.99 USD
 - [Wood Counter Stool - Mindi Wood Frame | Ardelune](https://ardelune.co.uk/products/mindi-wood-counter-stool): Ardelune wood counter stool: mindi wood frame. Solid mindi wood with visible grain. Counter height, not bar height. Shop now with free US shipping.
-  Updated: 2026-11-19T15:27:44Z
+  Updated: 2026-12-16T23:19:20Z
   Vendor: Ardelune
   Product Type: Counter Stools
   Availability: Available
@@ -807,21 +807,21 @@
     Image: https://cdn.shopify.com/s/files/1/1026/4877/5022/files/MERU_STOOL_MINDI_SET.jpg?v=1795058857
     Price: $911.99 USD
 - [Acacia Wood Armchair - Acacia Wood Frame | Ardelune](https://ardelune.co.uk/products/acacia-wood-armchair-with-boucle-cushions): Ardelune acacia wood armchair: acacia wood frame. Solid acacia wood frame. Traditional turned legs. Shop now with free US shipping.
-  Updated: 2026-11-19T15:27:51Z
+  Updated: 2026-12-16T23:19:20Z
   Vendor: Ardelune
   Product Type: Armchairs
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1026/4877/5022/files/TheCitizenry_PrestonHollow_293_Final_2_3222cca5-621f-477e-9a56-9cb87f71fa44.jpg?v=1795058865
   Price: $840.99 USD
 - [Rattan and Cane Lounge Chair - Cocoon Back | Ardelune](https://ardelune.co.uk/products/rattan-and-cane-lounge-chair): Ardelune rattan and cane lounge chair: cocoon back. Handwoven manau rattan and cane. Roomy seat with cocoon style back. Shop now with free US shipping.
-  Updated: 2026-11-21T20:14:36Z
+  Updated: 2026-12-16T23:19:20Z
   Vendor: Ardelune
   Product Type: Lounge Chairs
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1026/4877/5022/files/Lindu_Cane_Lounge_Chair_1.jpg?v=1795058866
   Price: $496.99 USD
 - [Leather and Linen Lounge Armchair - Ash or | Ardelune](https://ardelune.co.uk/products/oversized-leather-and-linen-lounge-armchair): Ardelune leather and linen lounge armchair: ash or walnut frame. Vegetable tanned cow leather or organic linen. Shop now with free US shipping.
-  Updated: 2026-11-19T15:27:55Z
+  Updated: 2026-12-16T23:19:21Z
   Vendor: Ardelune
   Product Type: Armchairs
   Availability: Available
@@ -843,56 +843,56 @@
     Image: https://cdn.shopify.com/s/files/1/1026/4877/5022/files/Santo_Leather_Armchair_7.jpg?v=1795058869
     Price: $1,767.99 USD
 - [Jute Panel Wall Hanging - Natural and Black Jute | Ardelune](https://ardelune.co.uk/products/jute-panel-wall-hanging-with-acacia-rod): Ardelune jute panel wall hanging: natural and black jute. Woven natural and black jute. Handwoven in Panipat, India. Shop now with free US shipping.
-  Updated: 2026-11-19T15:27:57Z
+  Updated: 2026-12-16T23:19:21Z
   Vendor: Ardelune
   Product Type: Wall Hangings
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1026/4877/5022/files/Amala_Jute_Wall_Hanging_1.jpg?v=1795058871
   Price: $164.99 USD
 - [Woven Jute Wall Hanging - Botanical Motif | Ardelune](https://ardelune.co.uk/products/botanical-woven-jute-wall-hanging-horizontal): Ardelune woven jute wall hanging: botanical motif. 100% jute. Horizontal orientation. Acacia rod and wall mounts included. Shop now with free US shipping.
-  Updated: 2026-11-19T15:27:58Z
+  Updated: 2026-12-16T23:19:21Z
   Vendor: Ardelune
   Product Type: Wall Hangings
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1026/4877/5022/files/Pattee_WallHanging_Wide_1.jpg?v=1795058873
   Price: $190.99 USD
 - [Hand Knotted Jute Wall Hanging - Zigzag Pattern | Ardelune](https://ardelune.co.uk/products/zigzag-hand-knotted-jute-wall-hanging): Ardelune hand knotted jute wall hanging: zigzag pattern. Hand knotted black, blonde and natural jute. Acacia wood frame. Shop now with free US shipping.
-  Updated: 2026-11-19T15:28:03Z
+  Updated: 2026-12-16T23:19:21Z
   Vendor: Ardelune
   Product Type: Wall Hangings
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1026/4877/5022/files/TheCitizenry_PrestonHollow_256_1.jpg?v=1795058874
   Price: $190.99 USD
 - [Botanical Woven Jute Wall Hanging - Flowering | Ardelune](https://ardelune.co.uk/products/botanical-woven-jute-wall-hanging-vertical): Ardelune botanical woven jute wall hanging: flowering branch motif. 100% natural jute. Vertical orientation. Shop now with free US shipping.
-  Updated: 2026-11-19T15:28:05Z
+  Updated: 2026-12-16T23:19:22Z
   Vendor: Ardelune
   Product Type: Wall Hangings
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1026/4877/5022/files/Citizenry_Fall_HudsonValley_Aug13-14_9176_Final_square_207d5e48-912f-4a5a-bf91-d54d3adb9dcf.jpg?v=1795058877
   Price: $190.99 USD
 - [Hand Knotted Jute Wall Hanging - Black Geometric | Ardelune](https://ardelune.co.uk/products/geometric-hand-knotted-jute-wall-hanging): Ardelune hand knotted jute wall hanging: black geometric forms. Hand knotted natural and blonde jute. Shop now with free US shipping.
-  Updated: 2026-11-19T15:28:04Z
+  Updated: 2026-12-16T23:19:22Z
   Vendor: Ardelune
   Product Type: Wall Hangings
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1026/4877/5022/files/Shaila_Wall_Hanging_2.jpg?v=1795058879
   Price: $190.99 USD
 - [Geometric Metal Wall Hanging - Minimal Shapes | Ardelune](https://ardelune.co.uk/products/geometric-metal-wall-hanging-bronze-tone): Ardelune geometric metal wall hanging: minimal shapes. Cut metal shapes in a bronze tone. Metal cut in Santiago, Chile. Shop now with free US shipping.
-  Updated: 2026-11-19T15:28:04Z
+  Updated: 2026-12-16T23:19:22Z
   Vendor: Ardelune
   Product Type: Wall Hangings
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1026/4877/5022/files/Citizenry_Jan201819363_Final.jpg?v=1795058879
   Price: $90.99 USD
 - [Cotton Textile Wall Art - Upcycled Thread | Ardelune](https://ardelune.co.uk/products/upcycled-cotton-textile-wall-art-landscape): Ardelune cotton textile wall art: upcycled thread. Made from upcycled cotton thread. Landscape orientation. Shop now with free US shipping.
-  Updated: 2026-11-19T15:28:06Z
+  Updated: 2026-12-16T23:19:23Z
   Vendor: Ardelune
   Product Type: Wall Hangings
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1026/4877/5022/files/Vista_Wall_Hanging_Landscape_1.jpg?v=1795058881
   Price: $1,146.99 USD
 - [Brass Wall Sculpture - Hand Rolled Brass | Ardelune](https://ardelune.co.uk/products/curved-black-patina-brass-wall-sculpture): Ardelune brass wall sculpture: hand rolled brass. Brass with matte black patina. Curved shape rolled by hand. Shop now with free US shipping.
-  Updated: 2026-11-19T15:28:10Z
+  Updated: 2026-12-16T23:19:23Z
   Vendor: Ardelune
   Product Type: Wall Hangings
   Availability: Available
@@ -910,7 +910,7 @@
     Image: https://cdn.shopify.com/s/files/1/1026/4877/5022/files/Costanera_Wall_Hanging_1.jpg?v=1795058883
     Price: $379.99 USD
 - [Papier Mache Wall Hanging - Museum Style Piece | Ardelune](https://ardelune.co.uk/products/raw-cotton-and-papier-mache-wall-hanging): Ardelune papier mache wall hanging: museum style piece. Raw cotton, natural fiber, papier mache and dark wood. Shop now with free US shipping.
-  Updated: 2026-11-19T15:28:10Z
+  Updated: 2026-12-16T23:19:23Z
   Vendor: Ardelune
   Product Type: Wall Hangings
   Availability: Available
@@ -924,35 +924,35 @@
     Image: https://cdn.shopify.com/s/files/1/1026/4877/5022/files/Lomas_Wall_Hanging_Medium_1.jpg?v=1795058885
     Price: $636.99 USD
 - [Fiber Wall Art - Ivory and Ochre Tones | Ardelune](https://ardelune.co.uk/products/ivory-and-ochre-fiber-wall-art-with-wood-rod): Ardelune fiber wall art: ivory and ochre tones. Raw cotton, natural fibers and papier mache. Ivory, clay and ochre tones. Shop now with free US shipping.
-  Updated: 2026-11-19T19:10:57Z
+  Updated: 2026-12-16T23:19:23Z
   Vendor: Ardelune
   Product Type: Wall Hangings
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1026/4877/5022/files/Abaco_Wall_Art_1.jpg?v=1795058887
   Price: $1,975.99 USD
 - [Cotton Wall Hanging - Layered Raw Cotton | Ardelune](https://ardelune.co.uk/products/cascading-clay-cotton-wall-hanging): Ardelune cotton wall hanging: layered raw cotton. Natural raw cotton in clay tones. Hand trimmed cascading layers. Shop now with free US shipping.
-  Updated: 2026-11-19T15:28:15Z
+  Updated: 2026-12-16T23:19:24Z
   Vendor: Ardelune
   Product Type: Wall Hangings
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1026/4877/5022/files/CaballoWallArt_1.jpg?v=1795058889
   Price: $1,325.99 USD
 - [Mahogany Bead Wall Hanging - Oversized Beads | Ardelune](https://ardelune.co.uk/products/mahogany-bead-wall-hanging): Ardelune mahogany bead wall hanging: oversized beads. Carved mahogany beads. Drapes across two wall mounts. Shop now with free US shipping.
-  Updated: 2026-11-19T19:10:54Z
+  Updated: 2026-12-16T23:19:24Z
   Vendor: Ardelune
   Product Type: Wall Hangings
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1026/4877/5022/files/Elena_Wall_Hanging_1.jpg?v=1795058891
   Price: $330.99 USD
 - [Textile Wall Art - Portrait Format | Ardelune](https://ardelune.co.uk/products/upcycled-cotton-textile-wall-art-portrait): Ardelune textile wall art: portrait format. Made from upcycled cotton thread. Portrait orientation. Shop now with free US shipping.
-  Updated: 2026-11-19T15:28:17Z
+  Updated: 2026-12-16T23:19:24Z
   Vendor: Ardelune
   Product Type: Wall Hangings
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1026/4877/5022/files/Vista_Wall_Hanging_Portrait_1_0e4541d9-9c80-48f2-a37f-a407cfb2f842.jpg?v=1795058892
   Price: $1,146.99 USD
 - [Framed Kilim Wall Hanging - Slit Weave Wool | Ardelune](https://ardelune.co.uk/products/framed-kilim-wall-hanging): Ardelune framed kilim wall hanging: slit weave wool. Handwoven slit weave kilim. Ash or walnut poplar frame. Shop now with free US shipping.
-  Updated: 2026-11-19T15:28:20Z
+  Updated: 2026-12-16T23:19:25Z
   Vendor: Ardelune
   Product Type: Wall Hangings
   Availability: Available
@@ -966,7 +966,7 @@
     Image: https://cdn.shopify.com/s/files/1/1026/4877/5022/files/Emir_Kilim_Wall_Hanging_Ash_1.jpg?v=1795058895
     Price: $849.99 USD
 - [Woven Cotton Wall Art - UV Protective Glazing | Ardelune](https://ardelune.co.uk/products/framed-backstrap-woven-cotton-wall-art-in-midnight): Ardelune woven cotton wall art: uv protective glazing. Handwoven cotton on a backstrap loom. Ash or walnut frame. Shop now with free US shipping.
-  Updated: 2026-11-19T15:28:23Z
+  Updated: 2026-12-16T23:19:25Z
   Vendor: Ardelune
   Product Type: Wall Hangings
   Availability: Available
@@ -980,7 +980,7 @@
     Image: https://cdn.shopify.com/s/files/1/1026/4877/5022/files/Mihki_Wall_Hanging_Midnight_Ash_Frame_1.jpg?v=1795058896
     Price: $381.99 USD
 - [Quilted Bed Blanket - Grid Stitch Design | Ardelune](https://ardelune.co.uk/products/organic-cotton-quilted-bed-blanket-with-grid-stitching): Ardelune quilted bed blanket: grid stitch design. 100% organic cotton. Lightweight with tonal grid stitching. Shop now with free US shipping.
-  Updated: 2026-11-19T15:28:26Z
+  Updated: 2026-12-16T23:19:25Z
   Vendor: Ardelune
   Product Type: Bed Blankets
   Availability: Available
@@ -1026,7 +1026,7 @@
     Image: https://cdn.shopify.com/s/files/1/1026/4877/5022/files/Naya_Cotton_Bed_Blanket_Barley_1_54eddb1a-4861-42b6-980c-ac134df265fd.jpg?v=1795058898
     Price: $197.99 USD
 - [Block Print Floral Quilt - Hand Stamped Floral | Ardelune](https://ardelune.co.uk/products/block-print-floral-quilt-organic-cotton-cover): Ardelune block print floral quilt: hand stamped floral. Organic cotton cover with polyester fill. Shop now with free US shipping.
-  Updated: 2026-11-19T19:21:29Z
+  Updated: 2026-12-16T23:19:25Z
   Vendor: Ardelune
   Product Type: Quilts
   Availability: Available
@@ -1056,7 +1056,7 @@
     Image: https://cdn.shopify.com/s/files/1/1026/4877/5022/files/Lianna_Quilt_Sand_1_4753aee6-d673-48b6-9a30-a86f3f91a4e7.jpg?v=1795058900
     Price: $241.99 USD
 - [Cotton Gauze Bed Blanket - 8 Layer Gauze | Ardelune](https://ardelune.co.uk/products/organic-cotton-gauze-bed-blanket-eight-layers): Ardelune cotton gauze bed blanket: 8 layer gauze. Eight layers of cotton gauze. Layers with linen and cotton bedding. Shop now with free US shipping.
-  Updated: 2026-11-19T15:28:33Z
+  Updated: 2026-12-16T23:19:26Z
   Vendor: Ardelune
   Product Type: Bed Blankets
   Availability: Available
@@ -1074,21 +1074,21 @@
     Image: https://cdn.shopify.com/s/files/1/1026/4877/5022/files/Cotton_Gauze_Bed_Blanket_Mulberry_1_9cec0ee3-9d80-4974-b5f8-7ff4f4c5d134.jpg?v=1795058902
     Price: $131.99 USD
 - [Cotton Gauze Throw Blanket - 8 Layer Softness | Ardelune](https://ardelune.co.uk/products/white-cotton-gauze-throw-blanket): Ardelune cotton gauze throw blanket: 8 layer softness. Eight layers of cotton gauze. Throw size for sofas and chairs. Shop now with free US shipping.
-  Updated: 2026-11-19T15:28:28Z
+  Updated: 2026-12-16T23:19:26Z
   Vendor: Ardelune
   Product Type: Throw Blankets
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1026/4877/5022/files/Cotton_Gauze_Throw_Charcoal_2.jpg?v=1795058903
   Price: $114.99 USD
 - [Mohair Throw Blanket - Brushed by Hand | Ardelune](https://ardelune.co.uk/products/striped-mohair-throw-blanket): Ardelune mohair throw blanket: brushed by hand. Mohair and wool blend. Asymmetrical stripe in gray, sage and ecru. Shop now with free US shipping.
-  Updated: 2026-11-19T15:28:32Z
+  Updated: 2026-12-16T23:19:26Z
   Vendor: Ardelune
   Product Type: Throw Blankets
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1026/4877/5022/files/Mullins_Mohair_Throw_1.jpg?v=1795058905
   Price: $181.99 USD
 - [Organic Cotton Quilted Bed Blanket - Classic | Ardelune](https://ardelune.co.uk/products/organic-cotton-quilted-bed-blanket-with-block-pattern): Ardelune organic cotton quilted bed blanket: classic block pattern. 100% organic cotton. Machine washable. Shop now with free US shipping.
-  Updated: 2026-11-19T15:28:33Z
+  Updated: 2026-12-16T23:19:27Z
   Vendor: Ardelune
   Product Type: Bed Blankets
   Availability: Available
@@ -1126,7 +1126,7 @@
     Image: https://cdn.shopify.com/s/files/1/1026/4877/5022/files/Ayla_Cotton_Bed_Blanket_Aubergine_1_4a236239-1f97-4338-9a53-4e22ab92ade3.jpg?v=1795058907
     Price: $197.99 USD
 - [Organic Cotton Bed Blanket - Cloud Soft Texture | Ardelune](https://ardelune.co.uk/products/checkered-organic-cotton-bed-blanket): Ardelune organic cotton bed blanket: cloud soft texture. 100% organic cotton. Block and checker texture. Shop now with free US shipping.
-  Updated: 2026-11-19T15:28:34Z
+  Updated: 2026-12-16T23:19:27Z
   Vendor: Ardelune
   Product Type: Bed Blankets
   Availability: Available
@@ -1164,14 +1164,14 @@
     Image: https://cdn.shopify.com/s/files/1/1026/4877/5022/files/Alegria_Organic_Cotton_Quilted_Bed_Blanket_Oat_3.jpg?v=1795058909
     Price: $260.99 USD
 - [Alpaca Bed Blanket - Hand Loomed Alpaca | Ardelune](https://ardelune.co.uk/products/olive-alpaca-bed-blanket): Ardelune alpaca bed blanket: hand loomed alpaca. Alpaca wool. Hand loomed. Handwoven in the Peruvian Andes. Shop now with free US shipping.
-  Updated: 2026-11-19T15:28:36Z
+  Updated: 2026-12-16T23:19:27Z
   Vendor: Ardelune
   Product Type: Bed Blankets
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1026/4877/5022/files/La_Calle_Alpaca_Bed_Blanket_Olive_1.jpg?v=1795058911
   Price: $243.99 USD
 - [Linen Bed Blanket - Eyelash Fringe | Ardelune](https://ardelune.co.uk/products/linen-bed-blanket-with-eyelash-fringe): Ardelune linen bed blanket: eyelash fringe. Handwoven linen. Eyelash fringe edges. Covers a queen or king bed. Shop now with free US shipping.
-  Updated: 2026-11-19T15:28:37Z
+  Updated: 2026-12-16T23:19:28Z
   Vendor: Ardelune
   Product Type: Bed Blankets
   Availability: Available
@@ -1185,14 +1185,14 @@
     Image: https://cdn.shopify.com/s/files/1/1026/4877/5022/files/Arya_Linen_Bed_Blanket_Clay_1.jpg?v=1795058913
     Price: $124.99 USD
 - [Baby Alpaca Bed Blanket - Soft Fringe Edge | Ardelune](https://ardelune.co.uk/products/baby-alpaca-bed-blanket-in-sand): Ardelune baby alpaca bed blanket: soft fringe edge. 100% baby alpaca. Hand loomed with fringe. Shop now with free US shipping.
-  Updated: 2026-11-21T11:20:16Z
+  Updated: 2026-12-16T23:19:28Z
   Vendor: Ardelune
   Product Type: Bed Blankets
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1026/4877/5022/files/La_Lena_Bed_Blanket_Sand_1_72064ab6-706d-4cee-8c93-4f9c5ebe6d5c.jpg?v=1795058915
   Price: $243.99 USD
 - [Floral Block Print Quilt - Aegean Blue Print | Ardelune](https://ardelune.co.uk/products/aegean-floral-block-print-quilt): Ardelune floral block print quilt: aegean blue print. Organic cotton cover with polyester fill. Shop now with free US shipping.
-  Updated: 2026-11-19T15:28:43Z
+  Updated: 2026-12-16T23:19:28Z
   Vendor: Ardelune
   Product Type: Quilts
   Availability: Available
@@ -1210,7 +1210,7 @@
     Image: https://cdn.shopify.com/s/files/1/1026/4877/5022/files/Amelia_Quilt_Aegean_1.jpg?v=1795058917
     Price: $241.99 USD
 - [Alpaca Throw Blanket - Woven Pattern | Ardelune](https://ardelune.co.uk/products/patterned-alpaca-throw-blanket): Ardelune alpaca throw blanket: woven pattern. Alpaca wool. Hand loomed woven pattern. Handwoven in the Peruvian Andes. Shop now with free US shipping.
-  Updated: 2026-11-19T15:28:44Z
+  Updated: 2026-12-16T23:19:28Z
   Vendor: Ardelune
   Product Type: Throw Blankets
   Availability: Available
@@ -1228,7 +1228,7 @@
     Image: https://cdn.shopify.com/s/files/1/1026/4877/5022/files/La_Calle_Alpaca_Throw_Rust_1.jpg?v=1795058919
     Price: $111.99 USD
 - [Baby Alpaca Throw - Concentric Diamonds | Ardelune](https://ardelune.co.uk/products/diamond-pattern-baby-alpaca-throw-with-fringe): Ardelune baby alpaca throw: concentric diamonds. Baby alpaca. Concentric diamond pattern. Knotted fringe. Shop now with free US shipping.
-  Updated: 2026-11-21T12:47:50Z
+  Updated: 2026-12-16T23:19:29Z
   Vendor: Ardelune
   Product Type: Throw Blankets
   Availability: Available
@@ -1242,7 +1242,7 @@
     Image: https://cdn.shopify.com/s/files/1/1026/4877/5022/files/citizenry-july210022REVISED_21f99ef9-a94e-4a20-a8d7-e9d7722a4896.jpg?v=1795058922
     Price: $112.99 USD
 - [Striped Wool Accent Rug - Thick High Pile | Ardelune](https://ardelune.co.uk/products/striped-wool-accent-rug-high-pile): Ardelune striped wool accent rug: thick high pile. Handwoven sheep wool. Stripe pattern made by hand. Shop now with free US shipping.
-  Updated: 2026-11-21T13:57:51Z
+  Updated: 2026-12-16T23:19:29Z
   Vendor: Ardelune
   Product Type: Accent Rugs
   Availability: Available
@@ -1296,14 +1296,14 @@
     Image: https://cdn.shopify.com/s/files/1/1026/4877/5022/files/Artha_Runner_Mustard_1.jpg?v=1795058924
     Price: $311.99 USD
 - [Hand Knotted Wool Runner - Sunburst Pattern | Ardelune](https://ardelune.co.uk/products/sunburst-hand-knotted-wool-runner): Ardelune hand knotted wool runner: sunburst pattern. Hand knotted wool. Sunburst pattern with layered borders. Shop now with free US shipping.
-  Updated: 2026-11-19T15:28:51Z
+  Updated: 2026-12-16T23:19:29Z
   Vendor: Ardelune
   Product Type: Runner Rugs
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1026/4877/5022/files/Lahar_Hand-Knotted_Accent_Rug_1.jpg?v=1795058926
   Price: $401.99 USD
 - [Jute and Wool Accent Rug - Checkered Stripes | Ardelune](https://ardelune.co.uk/products/striped-jute-and-wool-accent-rug): Ardelune jute and wool accent rug: checkered stripes. Jute with ecru wool stripes. Elongated checkered pattern. Shop now with free US shipping.
-  Updated: 2026-11-19T15:28:53Z
+  Updated: 2026-12-16T23:19:30Z
   Vendor: Ardelune
   Product Type: Accent Rugs
   Availability: Available
@@ -1321,7 +1321,7 @@
     Image: https://cdn.shopify.com/s/files/1/1026/4877/5022/files/Anita_Jute_Accent_Rug_1.jpg?v=1795058928
     Price: $209.99 USD
 - [Jute Accent Rug - Layering Texture | Ardelune](https://ardelune.co.uk/products/intricate-weave-jute-accent-rug): Ardelune jute accent rug: layering texture. Handwoven jute. Intricate textured weave. Works alone or layered. Shop now with free US shipping.
-  Updated: 2026-11-19T15:28:55Z
+  Updated: 2026-12-16T23:19:30Z
   Vendor: Ardelune
   Product Type: Accent Rugs
   Availability: Available
@@ -1351,7 +1351,7 @@
     Image: https://cdn.shopify.com/s/files/1/1026/4877/5022/files/Aditha_Runner_Black_1.jpg?v=1795058930
     Price: $228.99 USD
 - [Wool Accent Rug - Monochrome Texture | Ardelune](https://ardelune.co.uk/products/monochrome-handwoven-wool-accent-rug): Ardelune wool accent rug: monochrome texture. Handwoven sheep wool. Monochrome sandstone tone. Rug pad recommended. Shop now with free US shipping.
-  Updated: 2026-11-21T18:13:10Z
+  Updated: 2026-12-16T23:19:30Z
   Vendor: Ardelune
   Product Type: Accent Rugs
   Availability: Available
@@ -1373,7 +1373,7 @@
     Image: https://cdn.shopify.com/s/files/1/1026/4877/5022/files/Adara_Accent_Rug_Sandstone_1_e2488044-0abf-4b83-97cd-624818482035.jpg?v=1795058932
     Price: $314.99 USD
 - [Braided Jute Accent Rug - Checked Border | Ardelune](https://ardelune.co.uk/products/checked-border-braided-jute-accent-rug): Ardelune braided jute accent rug: checked border. Hand braided natural jute. Irregular checked border. Shop now with free US shipping.
-  Updated: 2026-11-19T15:29:01Z
+  Updated: 2026-12-16T23:19:31Z
   Vendor: Ardelune
   Product Type: Accent Rugs
   Availability: Available
@@ -1403,7 +1403,7 @@
     Image: https://cdn.shopify.com/s/files/1/1026/4877/5022/files/Elora_Jute_Accent_Rug_Dark_Brown_1.jpg?v=1795058935
     Price: $209.99 USD
 - [Hand Knotted Accent Rug - Mulberry and Currant | Ardelune](https://ardelune.co.uk/products/mulberry-medallion-hand-knotted-accent-rug): Ardelune hand knotted accent rug: mulberry and currant. Hand knotted wool. Block stripes with medallions. Shop now with free US shipping.
-  Updated: 2026-11-19T15:29:06Z
+  Updated: 2026-12-16T23:19:31Z
   Vendor: Ardelune
   Product Type: Accent Rugs
   Availability: Available
@@ -1421,7 +1421,7 @@
     Image: https://cdn.shopify.com/s/files/1/1026/4877/5022/files/Vahini_Hand-Knotted_Accent_Rug_1.jpg?v=1795058940
     Price: $401.99 USD
 - [Handwoven Jute Accent Rug - Contrast Braid Grid | Ardelune](https://ardelune.co.uk/products/grid-pattern-handwoven-jute-accent-rug): Ardelune handwoven jute accent rug: contrast braid grid. Handwoven jute. Grid of contrasting braid heights. Shop now with free US shipping.
-  Updated: 2026-11-19T15:29:10Z
+  Updated: 2026-12-16T23:19:31Z
   Vendor: Ardelune
   Product Type: Accent Rugs
   Availability: Available
@@ -1451,7 +1451,7 @@
     Image: https://cdn.shopify.com/s/files/1/1026/4877/5022/files/Sabina_Jute_Runner_Dark_1.jpg?v=1795058943
     Price: $260.99 USD
 - [Wool Runner Rug - Bold Gray Design | Ardelune](https://ardelune.co.uk/products/gray-patterned-wool-runner-rug): Ardelune wool runner rug: bold gray design. Handwoven sheep wool. Bold pattern in soft gray. Two runner lengths. Shop now with free US shipping.
-  Updated: 2026-11-19T15:29:11Z
+  Updated: 2026-12-16T23:19:32Z
   Vendor: Ardelune
   Product Type: Runner Rugs
   Availability: Available
@@ -1465,7 +1465,7 @@
     Image: https://cdn.shopify.com/s/files/1/1026/4877/5022/files/Asha_Runner_1_1f47a09c-7961-4f00-aaa9-56eabe6aa9ec.jpg?v=1795058945
     Price: $385.99 USD
 - [Wool Accent Rug - Thin White Border | Ardelune](https://ardelune.co.uk/products/mushroom-wool-accent-rug-with-white-border): Ardelune wool accent rug: thin white border. Handwoven wool. Mushroom and undyed natural wool. Made in India. Shop now with free US shipping.
-  Updated: 2026-11-19T15:29:13Z
+  Updated: 2026-12-16T23:19:32Z
   Vendor: Ardelune
   Product Type: Accent Rugs
   Availability: Available
@@ -1483,7 +1483,7 @@
     Image: https://cdn.shopify.com/s/files/1/1026/4877/5022/files/Lalli_Hand-Knotted_Runner_Mushroom_1.jpg?v=1795058947
     Price: $279.99 USD
 - [Medallion Hand Knotted Accent Rug - Ornamental | Ardelune](https://ardelune.co.uk/products/olive-medallion-hand-knotted-accent-rug): Ardelune medallion hand knotted accent rug: ornamental borders. Hand knotted wool. Medallions and repeating motifs. Shop now with free US shipping.
-  Updated: 2026-11-19T15:29:15Z
+  Updated: 2026-12-16T23:19:32Z
   Vendor: Ardelune
   Product Type: Accent Rugs
   Availability: Available
@@ -1501,42 +1501,42 @@
     Image: https://cdn.shopify.com/s/files/1/1026/4877/5022/files/Hanita_Hand-Knotted_Runner_1.jpg?v=1795058949
     Price: $381.99 USD
 - [Stripe Wool Runner - Machine Washable | Ardelune](https://ardelune.co.uk/products/washable-rippled-stripe-wool-runner): Ardelune stripe wool runner: machine washable. Machine washable wool. High and low pile stripe. Sand and ecru tones. Shop now with free US shipping.
-  Updated: 2026-11-19T15:29:15Z
+  Updated: 2026-12-16T23:19:32Z
   Vendor: Ardelune
   Product Type: Runner Rugs
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1026/4877/5022/files/Rupa_Washable_Accent_Rug_Sand_3.jpg?v=1795058950
   Price: $195.99 USD
 - [Hand Knotted Runner Rug - Allover Diamonds | Ardelune](https://ardelune.co.uk/products/diamond-pattern-hand-knotted-runner-rug): Ardelune hand knotted runner rug: allover diamonds. Hand knotted wool. Allover diamond pattern. Bold borders. Shop now with free US shipping.
-  Updated: 2026-11-19T15:29:17Z
+  Updated: 2026-12-16T23:19:33Z
   Vendor: Ardelune
   Product Type: Runner Rugs
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1026/4877/5022/files/Danvi_Runner_Rust_1_b1a83d83-9ba3-4933-901d-2aed5de91851.jpg?v=1795058952
   Price: $521.99 USD
 - [Washable Geometric Wool Runner - Soft Geometric | Ardelune](https://ardelune.co.uk/products/washable-geometric-wool-runner-in-ecru): Ardelune washable geometric wool runner: soft geometric pile. Machine washable wool. High and low pile geometric pattern. Shop now with free US shipping.
-  Updated: 2026-11-19T15:29:22Z
+  Updated: 2026-12-16T23:19:33Z
   Vendor: Ardelune
   Product Type: Runner Rugs
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1026/4877/5022/files/Padma_Washable_Accent_Rug_Ecru_1.jpg?v=1795058954
   Price: $209.99 USD
 - [Braided Jute Runner - Detailed Borders | Ardelune](https://ardelune.co.uk/products/bordered-braided-jute-runner): Ardelune braided jute runner: detailed borders. Hand braided natural jute. Dashed and solid line pattern. Shop now with free US shipping.
-  Updated: 2026-11-19T15:29:27Z
+  Updated: 2026-12-16T23:19:33Z
   Vendor: Ardelune
   Product Type: Runner Rugs
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1026/4877/5022/files/Panavi_Jute_Runner_1.jpg?v=1795058955
   Price: $260.99 USD
 - [Jute Runner Rug - Loose Braid Texture | Ardelune](https://ardelune.co.uk/products/relaxed-braid-jute-runner-rug): Ardelune jute runner rug: loose braid texture. Hand braided natural jute. Loose, relaxed braid. Rug pad recommended. Shop now with free US shipping.
-  Updated: 2026-11-19T15:29:23Z
+  Updated: 2026-12-16T23:19:34Z
   Vendor: Ardelune
   Product Type: Runner Rugs
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1026/4877/5022/files/Urvi_Braided_Jute_Runner_Dark_1_8cc0749a-7f89-4221-b03d-175a77237f24.jpg?v=1795058957
   Price: $241.99 USD
 - [Hand Knotted Wool Runner - Raised Diamond | Ardelune](https://ardelune.co.uk/products/raised-diamond-hand-knotted-wool-runner): Ardelune hand knotted wool runner: raised diamond texture. Hand knotted wool. Raised diamond pattern. Cocoa or sand. Shop now with free US shipping.
-  Updated: 2026-11-21T11:57:56Z
+  Updated: 2026-12-16T23:19:34Z
   Vendor: Ardelune
   Product Type: Runner Rugs
   Availability: Available
@@ -1550,7 +1550,7 @@
     Image: https://cdn.shopify.com/s/files/1/1026/4877/5022/files/Sabita_Runner_Sand_1.jpg?v=1795058959
     Price: $326.99 USD
 - [Palm Leaf Bowl - Coiled Palm Texture | Ardelune](https://ardelune.co.uk/products/woven-palm-leaf-bowl): Ardelune palm leaf bowl: coiled palm texture. Woven palm leaves. Coiled ridge texture. Medium or large. Shop now with free US shipping.
-  Updated: 2026-11-19T19:10:52Z
+  Updated: 2026-12-16T23:19:34Z
   Vendor: Ardelune
   Product Type: Decorative Bowls
   Availability: Available
@@ -1564,7 +1564,7 @@
     Image: https://cdn.shopify.com/s/files/1/1026/4877/5022/files/Mawa_Bowl_Large_1.jpg?v=1795058960
     Price: $70.99 USD
 - [Round Wood Serving Board - Beeswax Finish | Ardelune](https://ardelune.co.uk/products/round-wood-serving-board-hand-carved): Ardelune round wood serving board: beeswax finish. Hand carved mahogany. Sealed with beeswax. Handmade in Guatemala. Shop now with free US shipping.
-  Updated: 2026-11-19T15:29:29Z
+  Updated: 2026-12-16T23:19:35Z
   Vendor: Ardelune
   Product Type: Serving Boards
   Availability: Available
@@ -1582,14 +1582,14 @@
     Image: https://cdn.shopify.com/s/files/1/1026/4877/5022/files/Tikal_Wood_Serving_Board_Round_Mahogany_Large_2.jpg?v=1795058962
     Price: $177.99 USD
 - [Ceramic Vase - Glazed Interior | Ardelune](https://ardelune.co.uk/products/slip-cast-ceramic-vase-sculptural): Ardelune ceramic vase: glazed interior. Slip cast ceramic. Textured exterior and glazed interior. Shop now with free US shipping.
-  Updated: 2026-11-19T15:29:30Z
+  Updated: 2026-12-16T23:19:35Z
   Vendor: Ardelune
   Product Type: Vases
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1026/4877/5022/files/Terranova_Vase_Abstract_2.jpg?v=1795058964
   Price: $218.99 USD
 - [Curved Glass Vase - Soft Curved Shape | Ardelune](https://ardelune.co.uk/products/curved-glass-vase): Ardelune curved glass vase: soft curved shape. Glass. Medium, large or a set of 2. Handcrafted near Delhi, India. Shop now with free US shipping.
-  Updated: 2026-11-19T15:29:31Z
+  Updated: 2026-12-16T23:19:35Z
   Vendor: Ardelune
   Product Type: Vases
   Availability: Available
@@ -1607,7 +1607,7 @@
     Image: https://cdn.shopify.com/s/files/1/1026/4877/5022/files/Sitara_Vase_Large_2.jpg?v=1795058966
     Price: $90.99 USD
 - [White Matte Ceramic Vase - Arch Silhouette | Ardelune](https://ardelune.co.uk/products/arched-white-matte-ceramic-vase): Ardelune white matte ceramic vase: arch silhouette. Ceramic with white matte finish. Arched form in tall or wide. Shop now with free US shipping.
-  Updated: 2026-11-19T15:29:32Z
+  Updated: 2026-12-16T23:19:35Z
   Vendor: Ardelune
   Product Type: Vases
   Availability: Available
@@ -1621,35 +1621,35 @@
     Image: https://cdn.shopify.com/s/files/1/1026/4877/5022/files/Vati_Vase_Wide_1.jpg?v=1795058967
     Price: $34.99 USD
 - [Sandstone Coasters - Set of 4 | Ardelune](https://ardelune.co.uk/products/rainbow-sandstone-coasters-set-of-4): Ardelune sandstone coasters: set of 4. Set of 4 coasters. Hand carved rainbow sandstone. Handcrafted in Agra, India. Shop now with free US shipping.
-  Updated: 2026-11-19T15:29:34Z
+  Updated: 2026-12-16T23:19:36Z
   Vendor: Ardelune
   Product Type: Coasters
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1026/4877/5022/files/Eshana_Sandstone_Coasters_Set_1.jpg?v=1795058969
   Price: $51.99 USD
 - [Taper Candle Holders - Set of 2 | Ardelune](https://ardelune.co.uk/products/rainbow-sandstone-taper-candle-holders-set-of-2): Ardelune taper candle holders: set of 2. Set of 2 holders. Fits standard 3/4 inch taper candles. Handcrafted in India. Shop now with free US shipping.
-  Updated: 2026-11-19T15:29:36Z
+  Updated: 2026-12-16T23:19:36Z
   Vendor: Ardelune
   Product Type: Candle Holders
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1026/4877/5022/files/Eshana_Sandstone_Candle_Holders_1.jpg?v=1795058971
   Price: $50.99 USD
 - [Wood Serving Board - Carved Handle | Ardelune](https://ardelune.co.uk/products/wood-serving-board-with-carved-handle): Ardelune wood serving board: carved handle. Manchiche wood. Sealed with beeswax. Handcrafted in Guatemala. Shop now with free US shipping.
-  Updated: 2026-11-19T15:29:37Z
+  Updated: 2026-12-16T23:19:36Z
   Vendor: Ardelune
   Product Type: Serving Boards
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1026/4877/5022/files/vases.003_7f1336f8-0d5f-452e-8082-8cc2a91c3586.jpg?v=1795058973
   Price: $70.99 USD
 - [Recycled Glass Tumblers - Set of 6 | Ardelune](https://ardelune.co.uk/products/recycled-glass-tumblers-11-oz-set-of-6): Ardelune recycled glass tumblers: set of 6. Set of 6 tumblers. 11 oz each. Recycled glass with rounded rim. Shop now with free US shipping.
-  Updated: 2026-11-19T15:29:39Z
+  Updated: 2026-12-16T23:19:37Z
   Vendor: Ardelune
   Product Type: Drinking Glasses
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1026/4877/5022/files/MOROCCOPDP.009.jpg?v=1795058974
   Price: $39.99 USD
 - [Olive Wood Serving Board - Live Edge | Ardelune](https://ardelune.co.uk/products/live-edge-olive-wood-serving-board): Ardelune olive wood serving board: live edge. Natural olive wood. Medium, large or a set of 2. Handcrafted in Morocco. Shop now with free US shipping.
-  Updated: 2026-11-19T19:11:11Z
+  Updated: 2026-12-16T23:19:37Z
   Vendor: Ardelune
   Product Type: Serving Boards
   Availability: Available
@@ -1667,21 +1667,21 @@
     Image: https://cdn.shopify.com/s/files/1/1026/4877/5022/files/Zagora_Wood_Serving_Board_Large_3.jpg?v=1795058977
     Price: $155.99 USD
 - [Wood Napkin Rings - Set of 6 | Ardelune](https://ardelune.co.uk/products/two-tone-wood-napkin-rings-set-of-6): Ardelune wood napkin rings: set of 6. Manchiche and mahogany wood. Hand carved in Guatemala. Shop now with free US shipping.
-  Updated: 2026-11-19T15:29:46Z
+  Updated: 2026-12-16T23:19:37Z
   Vendor: Ardelune
   Product Type: Napkin Rings
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1026/4877/5022/files/holidaycrop2.052.jpg?v=1795058979
   Price: $53.99 USD
 - [Stemless Champagne Flutes - 13.5 oz Set of 6 | Ardelune](https://ardelune.co.uk/products/recycled-glass-stemless-champagne-flutes-set-of-6): Ardelune stemless champagne flutes: 13.5 oz set of 6. Set of 6 flutes. 13.5 oz each. Recycled glass blown by hand. Shop now with free US shipping.
-  Updated: 2026-11-19T15:29:46Z
+  Updated: 2026-12-16T23:19:37Z
   Vendor: Ardelune
   Product Type: Drinking Glasses
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1026/4877/5022/files/holidaycrop2.054.jpg?v=1795058980
   Price: $84.99 USD
 - [Beeswax Taper Candles - About 10 Hour Burn | Ardelune](https://ardelune.co.uk/products/beeswax-taper-candles-12-inch-set-of-2): Ardelune beeswax taper candles: about 10 hour burn. Set of 2 candles. 100% beeswax. 12 inch tall. Six colors. Shop now with free US shipping.
-  Updated: 2026-11-19T15:29:46Z
+  Updated: 2026-12-16T23:19:38Z
   Vendor: Ardelune
   Product Type: Candles
   Availability: Available
@@ -1711,7 +1711,7 @@
     Image: https://cdn.shopify.com/s/files/1/1026/4877/5022/files/holidaycrop2.031.jpg?v=1795058981
     Price: $14.99 USD
 - [Wood Serving Bowl - Pedestal Base | Ardelune](https://ardelune.co.uk/products/pedestal-wood-serving-bowl): Ardelune wood serving bowl: pedestal base. White cedar wood. Small, medium, large or a set. Handmade in Guatemala. Shop now with free US shipping.
-  Updated: 2026-11-19T15:29:49Z
+  Updated: 2026-12-16T23:19:38Z
   Vendor: Ardelune
   Product Type: Serving Bowls
   Availability: Available
@@ -1733,28 +1733,28 @@
     Image: https://cdn.shopify.com/s/files/1/1026/4877/5022/files/Tikal_Wood_Serving_Bowl_White_Teak_Medium_3.jpg?v=1795058983
     Price: $203.99 USD
 - [Rose and Cardamom Soy Candle - 52 Hour Burn | Ardelune](https://ardelune.co.uk/products/rose-and-cardamom-soy-candle-10-oz): Ardelune rose and cardamom soy candle: 52 hour burn. 10 oz candle. 100% soy wax, paraben free. Burns up to 52 hours. Shop now with free US shipping.
-  Updated: 2026-11-21T13:59:55Z
+  Updated: 2026-12-16T23:19:39Z
   Vendor: Ardelune
   Product Type: Candles
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1026/4877/5022/files/2610_CZ_LS_CANDLE_GROUP_SQ01_LORES_76780d03-9a61-4462-b474-6687bfd0eb30.jpg?v=1795058985
   Price: $45.99 USD
 - [Cedarwood Soy Candle - Calm Citrus Scent | Ardelune](https://ardelune.co.uk/products/citrus-and-cedarwood-soy-candle-10-oz): Ardelune cedarwood soy candle: calm citrus scent. 10 oz candle. 100% soy wax, paraben free. Burns up to 52 hours. Shop now with free US shipping.
-  Updated: 2026-11-21T20:17:29Z
+  Updated: 2026-12-16T23:19:39Z
   Vendor: Ardelune
   Product Type: Candles
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1026/4877/5022/files/2610_CZ_LS_CANDLE_GROUP_SQ01_LORES_a0e740c4-a81a-49aa-9f00-0e80379dbf84.jpg?v=1795058986
   Price: $45.99 USD
 - [Blackcurrant and Mint Soy Candle - Green Smoky | Ardelune](https://ardelune.co.uk/products/blackcurrant-and-mint-soy-candle-10-oz): Ardelune blackcurrant and mint soy candle: green smoky scent. 10 oz candle. 100% soy wax, paraben free. Made in the USA. Shop now with free US shipping.
-  Updated: 2026-11-21T20:17:31Z
+  Updated: 2026-12-16T23:19:39Z
   Vendor: Ardelune
   Product Type: Candles
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1026/4877/5022/files/2610_CZ_LS_CANDLE_GROUP_SQ01_LORES.jpg?v=1795058988
   Price: $45.99 USD
 - [Leather Catchall Tray - Made from Leather Scraps | Ardelune](https://ardelune.co.uk/products/leather-catchall-tray): Ardelune leather catchall tray: made from leather scraps. Leather made from workshop scraps. Black or natural. Shop now with free US shipping.
-  Updated: 2026-11-19T15:29:55Z
+  Updated: 2026-12-16T23:19:40Z
   Vendor: Ardelune
   Product Type: Decorative Trays
   Availability: Available
@@ -1784,14 +1784,14 @@
     Image: https://cdn.shopify.com/s/files/1/1026/4877/5022/files/Azad_Leather_Tray_Natural_Large_2.jpg?v=1795058989
     Price: $85.99 USD
 - [Sandstone Tray - Natural Stone | Ardelune](https://ardelune.co.uk/products/oval-rainbow-sandstone-tray): Ardelune sandstone tray: natural stone. Natural rainbow sandstone. Oval shape. No two trays are alike. Shop now with free US shipping.
-  Updated: 2026-11-19T15:29:56Z
+  Updated: 2026-12-16T23:19:40Z
   Vendor: Ardelune
   Product Type: Decorative Trays
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1026/4877/5022/files/Eshana_Sandstone_Tray_Oval_1.jpg?v=1795058991
   Price: $60.99 USD
 - [Volcanic Finish Ceramic Vase - Volcanic Texture | Ardelune](https://ardelune.co.uk/products/textured-volcanic-finish-ceramic-vase): Ardelune volcanic finish ceramic vase: volcanic texture. Ceramic with volcanic style texture. Round, short or tall shape. Shop now with free US shipping.
-  Updated: 2026-11-19T15:29:58Z
+  Updated: 2026-12-16T23:19:40Z
   Vendor: Ardelune
   Product Type: Vases
   Availability: Available
@@ -1821,7 +1821,7 @@
     Image: https://cdn.shopify.com/s/files/1/1026/4877/5022/files/Alameda_Vase_Talll_Ecru_3_27132fba-ccf9-43c9-8c53-2f967a39669c.jpg?v=1795058994
     Price: $139.99 USD
 - [Cream Ceramic Bowl - Sand Texture | Ardelune](https://ardelune.co.uk/products/footed-cream-ceramic-bowl): Ardelune cream ceramic bowl: sand texture. Hand cast, fired and glazed ceramic. Cream color with sand texture. Shop now with free US shipping.
-  Updated: 2026-11-19T15:30:02Z
+  Updated: 2026-12-16T23:19:40Z
   Vendor: Ardelune
   Product Type: Decorative Bowls
   Availability: Available
@@ -1835,14 +1835,14 @@
     Image: https://cdn.shopify.com/s/files/1/1026/4877/5022/files/holidaycrop2.034.jpg?v=1795058995
     Price: $94.99 USD
 - [Marble Sculpture - Dark Emperador Marble | Ardelune](https://ardelune.co.uk/products/dark-emperador-marble-sculpture): Ardelune marble sculpture: dark emperador marble. Natural veining, each piece unique. Handcrafted in India. Shop now with free US shipping.
-  Updated: 2026-11-19T15:30:03Z
+  Updated: 2026-12-16T23:19:41Z
   Vendor: Ardelune
   Product Type: Sculptures
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1026/4877/5022/files/TheCitizenry_PrestonHollow_279_Final_84ca3a00-c8a0-4962-a141-918274fd682b.jpg?v=1795058997
   Price: $101.99 USD
 - [Carved Wood Vase - Mahogany or White Cedar | Ardelune](https://ardelune.co.uk/products/carved-wood-vase): Ardelune carved wood vase: mahogany or white cedar. Medium, large or a set. Handmade in Guatemala. Shop now with free US shipping.
-  Updated: 2026-11-21T21:52:35Z
+  Updated: 2026-12-16T23:19:41Z
   Vendor: Ardelune
   Product Type: Vases
   Availability: Available
@@ -1872,7 +1872,7 @@
     Image: https://cdn.shopify.com/s/files/1/1026/4877/5022/files/Tikal_Wood_Vase_White_Teak_Large_3.jpg?v=1795058998
     Price: $172.99 USD
 - [Clay Table Vase - Marbled Texture | Ardelune](https://ardelune.co.uk/products/marbled-clay-table-vases): Ardelune clay table vase: marbled texture. Hand pigmented, thrown and glazed clay. Open or tapered shape, or a set. Shop now with free US shipping.
-  Updated: 2026-11-19T15:30:05Z
+  Updated: 2026-12-16T23:19:41Z
   Vendor: Ardelune
   Product Type: Vases
   Availability: Available
@@ -1890,7 +1890,7 @@
     Image: https://cdn.shopify.com/s/files/1/1026/4877/5022/files/Loma_Table_Vase_Round_3.jpg?v=1795059000
     Price: $218.99 USD
 - [Sandstone Decorative Bowl - Natural Veining | Ardelune](https://ardelune.co.uk/products/rainbow-sandstone-decorative-bowl): Ardelune sandstone decorative bowl: natural veining. Rainbow sandstone. Small, large or a set of 2. Handcrafted in India. Shop now with free US shipping.
-  Updated: 2026-11-19T15:30:09Z
+  Updated: 2026-12-16T23:19:41Z
   Vendor: Ardelune
   Product Type: Decorative Bowls
   Availability: Available
@@ -1908,7 +1908,7 @@
     Image: https://cdn.shopify.com/s/files/1/1026/4877/5022/files/Eshana_Sandstone_Bowl_Large_3.jpg?v=1795059002
     Price: $141.99 USD
 - [Woven Abaca Storage Baskets - Two Handles | Ardelune](https://ardelune.co.uk/products/chunky-woven-abaca-storage-baskets): Ardelune woven abaca storage baskets: two handles. Hand braided abaca. Medium, large or a set of 2. Shop now with free US shipping.
-  Updated: 2026-11-21T18:14:38Z
+  Updated: 2026-12-16T23:19:42Z
   Vendor: Ardelune
   Product Type: Storage Baskets
   Availability: Available
@@ -1926,42 +1926,42 @@
     Image: https://cdn.shopify.com/s/files/1/1026/4877/5022/files/Sundak_Storage_Basket_Medium_2.jpg?v=1795059004
     Price: $207.99 USD
 - [Marble Bookends - Set of 2 | Ardelune](https://ardelune.co.uk/products/beige-marble-bookends-set-of-2): Ardelune marble bookends: set of 2. Beige marble. Handcrafted in India. Shop now with free US shipping.
-  Updated: 2026-11-19T15:30:12Z
+  Updated: 2026-12-16T23:19:42Z
   Vendor: Ardelune
   Product Type: Bookends
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1026/4877/5022/files/TheCitizenry_PrestonHollow_0210_Final.jpg?v=1795059006
   Price: $45.99 USD
 - [Stone and Wood Sculpture - Marble and Travertine | Ardelune](https://ardelune.co.uk/products/stone-and-wood-sculpture): Ardelune stone and wood sculpture: marble and travertine. Dark emperador marble, acacia wood and beige travertine. Shop now with free US shipping.
-  Updated: 2026-11-19T15:30:13Z
+  Updated: 2026-12-16T23:19:42Z
   Vendor: Ardelune
   Product Type: Sculptures
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1026/4877/5022/files/vases.002_a616ffa5-239d-493e-b286-9b5305a50135.jpg?v=1795059007
   Price: $101.99 USD
 - [Acacia Wood Wall Mirror - Hangs Either Way | Ardelune](https://ardelune.co.uk/products/acacia-wood-wall-mirror-with-turned-details): Ardelune acacia wood wall mirror: hangs either way. Solid acacia wood frame. Hand turned details. Shop now with free US shipping.
-  Updated: 2026-11-19T15:30:14Z
+  Updated: 2026-12-16T23:19:43Z
   Vendor: Ardelune
   Product Type: Mirrors
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1026/4877/5022/files/Kaia_Wood_Mirror_1.jpg?v=1795059009
   Price: $273.99 USD
 - [Leather Coasters - Made from Leather Scraps | Ardelune](https://ardelune.co.uk/products/stamped-leather-coasters): Ardelune leather coasters: made from leather scraps. Leather made from workshop scraps. Handcrafted in Gurgaon, India. Shop now with free US shipping.
-  Updated: 2026-11-19T15:30:19Z
+  Updated: 2026-12-16T23:19:43Z
   Vendor: Ardelune
   Product Type: Coasters
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1026/4877/5022/files/Azad_Leather_Coasters_Natural_2.jpg?v=1795059011
   Price: $38.99 USD
 - [Marble and Alabaster Table Lamp - Alabaster | Ardelune](https://ardelune.co.uk/products/marble-and-alabaster-table-lamp): Ardelune marble and alabaster table lamp: alabaster shade. Beige marble base. Carved alabaster cover. Petite size. Shop now with free US shipping.
-  Updated: 2026-11-19T15:30:17Z
+  Updated: 2026-12-16T23:19:43Z
   Vendor: Ardelune
   Product Type: Table Lamps
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1026/4877/5022/files/TheCitizenry_PrestonHollow_275_Final_10f2b2e2-b422-47b3-a66a-b951eea048ae.jpg?v=1795059012
   Price: $254.99 USD
 - [Brass Incense Holder - Solid Brass | Ardelune](https://ardelune.co.uk/products/solid-brass-incense-holder): Ardelune brass incense holder: solid brass. Holder only or with incense. Handcrafted in Pune, India. Shop now with free US shipping.
-  Updated: 2026-11-19T15:30:19Z
+  Updated: 2026-12-16T23:19:43Z
   Vendor: Ardelune
   Product Type: Incense Holders
   Availability: Available
@@ -1975,7 +1975,7 @@
     Image: https://cdn.shopify.com/s/files/1/1026/4877/5022/files/Dasar_Brass_Incense_Holder_1.jpg?v=1795059014
     Price: $45.99 USD
 - [Hardwood Nightstand - Walnut or Ash | Ardelune](https://ardelune.co.uk/products/solid-hardwood-nightstand-with-drawer): Ardelune hardwood nightstand: walnut or ash. Solid walnut or ash. Vintage inspired pulls. Standard or wide size. Shop now with free US shipping.
-  Updated: 2026-11-21T11:17:00Z
+  Updated: 2026-12-16T23:19:44Z
   Vendor: Ardelune
   Product Type: Nightstands
   Availability: Available
@@ -2005,14 +2005,14 @@
     Image: https://cdn.shopify.com/s/files/1/1026/4877/5022/files/Avon_Nightstand_Wide_Black_Ash_1.jpg?v=1795059017
     Price: $1,038.99 USD
 - [Acacia Coffee Table - Turned Legs | Ardelune](https://ardelune.co.uk/products/turned-leg-acacia-coffee-table): Ardelune acacia coffee table: turned legs. Solid acacia wood. Turned legs and tapered edges. Cocoa finish. Shop now with free US shipping.
-  Updated: 2026-11-19T15:30:27Z
+  Updated: 2026-12-16T23:19:44Z
   Vendor: Ardelune
   Product Type: Coffee Tables
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1026/4877/5022/files/TheCitizenry_PrestonHollow_294_Final.jpg?v=1795059019
   Price: $605.99 USD
 - [Hinoki Cypress Side Table - Half Moon or Round | Ardelune](https://ardelune.co.uk/products/hinoki-cypress-side-table): Ardelune hinoki cypress side table: half moon or round. Hinoki cypress wood. Half moon or round top, or a set. Shop now with free US shipping.
-  Updated: 2026-11-19T15:30:28Z
+  Updated: 2026-12-16T23:19:44Z
   Vendor: Ardelune
   Product Type: Side Tables
   Availability: Available
@@ -2030,28 +2030,28 @@
     Image: https://cdn.shopify.com/s/files/1/1026/4877/5022/files/Hinoki_Wood_Side_Table_Set_Mixed_1_b6b131ce-eea6-482e-873d-a1f1500262b2.jpg?v=1795059020
     Price: $623.99 USD
 - [Acacia Coffee Table - Rounded Edges | Ardelune](https://ardelune.co.uk/products/rounded-acacia-coffee-table-geometric-base): Ardelune acacia coffee table: rounded edges. Acacia wood. Rounded edges with geometric details. Cocoa finish. Shop now with free US shipping.
-  Updated: 2026-11-19T15:30:29Z
+  Updated: 2026-12-16T23:19:45Z
   Vendor: Ardelune
   Product Type: Coffee Tables
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1026/4877/5022/files/Citizenry_Fall_HudsonValley_Aug13-14_9881_Final_square_85900f15-b217-4d7a-b493-e3a38c03c977.jpg?v=1795059023
   Price: $585.99 USD
 - [Jute Drawer Nightstand - Jute Drawer Fronts | Ardelune](https://ardelune.co.uk/products/woven-jute-drawer-nightstand): Ardelune jute drawer nightstand: jute drawer fronts. Acacia wood frame in cocoa. Woven jute drawer fronts. Shop now with free US shipping.
-  Updated: 2026-11-19T15:30:31Z
+  Updated: 2026-12-16T23:19:45Z
   Vendor: Ardelune
   Product Type: Nightstands
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1026/4877/5022/files/Manai_Woven_Nightstand_1.jpg?v=1795059025
   Price: $458.99 USD
 - [Acacia Side Table - Use as Stool or Table | Ardelune](https://ardelune.co.uk/products/sculptural-acacia-side-table-stool): Ardelune acacia side table: use as stool or table. Solid acacia wood. Cocoa finish. Doubles as a stool. Shop now with free US shipping.
-  Updated: 2026-11-19T15:30:30Z
+  Updated: 2026-12-16T23:19:45Z
   Vendor: Ardelune
   Product Type: Side Tables
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1026/4877/5022/files/Citizenry_Fall_HudsonValley_Aug13-14_9319_Final_square_9e7d7b7d-d462-4dd9-8b8d-63c8e39cea60.jpg?v=1795059025
   Price: $260.99 USD
 - [Solid Hardwood Dresser - Solid Hardwood | Ardelune](https://ardelune.co.uk/products/six-drawer-solid-hardwood-dresser): Ardelune solid hardwood dresser: solid hardwood. Six drawers. Solid hardwood in walnut, natural ash or black finished ash. Shop now with free US shipping.
-  Updated: 2026-11-19T15:30:33Z
+  Updated: 2026-12-16T23:19:45Z
   Vendor: Ardelune
   Product Type: Dressers
   Availability: Available
@@ -2069,21 +2069,21 @@
     Image: https://cdn.shopify.com/s/files/1/1026/4877/5022/files/AvonDresser_Black.jpg?v=1795059028
     Price: $2,211.99 USD
 - [Travertine Side Table - Natural Veining | Ardelune](https://ardelune.co.uk/products/travertine-side-table-rounded-edges): Ardelune travertine side table: natural veining. Travertine stone. Rounded edges. Handcrafted in Jodhpur, India. Shop now with free US shipping.
-  Updated: 2026-11-19T15:30:36Z
+  Updated: 2026-12-16T23:19:46Z
   Vendor: Ardelune
   Product Type: Side Tables
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1026/4877/5022/files/Amata_Marble_Side_Table_1.jpg?v=1795059030
   Price: $585.99 USD
 - [Acacia Side Table - Turned Legs | Ardelune](https://ardelune.co.uk/products/turned-leg-acacia-side-table): Ardelune acacia side table: turned legs. Solid acacia wood. Cocoa finish. Handcrafted in Ghaziabad, India. Shop now with free US shipping.
-  Updated: 2026-11-19T15:30:36Z
+  Updated: 2026-12-16T23:19:46Z
   Vendor: Ardelune
   Product Type: Side Tables
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1026/4877/5022/files/TheCitizenry_PrestonHollow_311_Final_2.jpg?v=1795059030
   Price: $260.99 USD
 - [Hinoki Cypress Nightstand - Open or Drawer | Ardelune](https://ardelune.co.uk/products/hinoki-cypress-nightstand): Ardelune hinoki cypress nightstand: open or drawer. Hinoki cypress wood. Open or with drawer. Handcrafted in Okawa, Japan. Shop now with free US shipping.
-  Updated: 2026-11-19T15:30:38Z
+  Updated: 2026-12-16T23:19:46Z
   Vendor: Ardelune
   Product Type: Nightstands
   Availability: Available
@@ -2097,21 +2097,21 @@
     Image: https://cdn.shopify.com/s/files/1/1026/4877/5022/files/Hinoki_Wood_Nightstand_1.jpg?v=1795059032
     Price: $407.99 USD
 - [Tzalam Wood Nightstand - Woven Palm Shelf | Ardelune](https://ardelune.co.uk/products/tzalam-wood-nightstand-with-woven-palm-shelf): Ardelune tzalam wood nightstand: woven palm shelf. Tzalam wood. Handcrafted near Guadalajara, Mexico. Shop now with free US shipping.
-  Updated: 2026-11-19T15:30:39Z
+  Updated: 2026-12-16T23:19:47Z
   Vendor: Ardelune
   Product Type: Nightstands
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1026/4877/5022/files/San_Pedro_Nightstand_1.jpg?v=1795059033
   Price: $840.99 USD
 - [Travertine Coffee Table - Smooth Stone Top | Ardelune](https://ardelune.co.uk/products/travertine-coffee-table-rounded-edges): Ardelune travertine coffee table: smooth stone top. Travertine stone. Rounded edges. Handcrafted in Jodhpur, India. Shop now with free US shipping.
-  Updated: 2026-11-19T15:30:42Z
+  Updated: 2026-12-16T23:19:47Z
   Vendor: Ardelune
   Product Type: Coffee Tables
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1026/4877/5022/files/TheCitizenry_PrestonHollow_279_Final.jpg?v=1795059035
   Price: $840.99 USD
 - [Upholstered Ottoman - Footrest or Seat | Ardelune](https://ardelune.co.uk/products/upholstered-ottoman-medium-and-large): Ardelune upholstered ottoman: footrest or seat. Performance fabric or cotton velvet. Medium or large. Shop now with free US shipping.
-  Updated: 2026-11-21T11:23:23Z
+  Updated: 2026-12-16T23:19:47Z
   Vendor: Ardelune
   Product Type: Ottomans
   Availability: Available
@@ -2245,7 +2245,7 @@
     Image: https://cdn.shopify.com/s/files/1/1026/4877/5022/files/unnamed_fb76b357-7d11-4edd-b66e-a42f6bbc1d65.webp?v=1795059038
     Price: $515.99 USD
 - [Upholstered Ottoman - Curved Lines | Ardelune](https://ardelune.co.uk/products/small-curved-upholstered-ottoman): Ardelune upholstered ottoman: curved lines. Cotton velvet or performance fabric. Small size. Lightweight but sturdy. Shop now with free US shipping.
-  Updated: 2026-11-19T15:30:46Z
+  Updated: 2026-12-16T23:19:47Z
   Vendor: Ardelune
   Product Type: Ottomans
   Availability: Available
@@ -2307,21 +2307,21 @@
     Image: https://cdn.shopify.com/s/files/1/1026/4877/5022/files/unnamed_0929dab6-6578-4f21-9136-46b12f14790c.webp?v=1795059039
     Price: $324.99 USD
 - [Rounded Acacia Coffee Table - Solid Wood | Ardelune](https://ardelune.co.uk/products/rounded-acacia-coffee-table-solid-wood): Ardelune rounded acacia coffee table: solid wood. Solid acacia wood. Rounded edges with geometric details. Cocoa finish. Shop now with free US shipping.
-  Updated: 2026-11-19T15:30:47Z
+  Updated: 2026-12-16T23:19:48Z
   Vendor: Ardelune
   Product Type: Coffee Tables
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1026/4877/5022/files/Nayani_Wood_Coffee_Table_1.jpg?v=1795059041
   Price: $649.99 USD
 - [Marble and Light Oak Side Table - Marble and Oak | Ardelune](https://ardelune.co.uk/products/marble-and-light-oak-side-table): Ardelune marble and light oak side table: marble and oak. Indian marble with light oak. Green, brown and gray veining. Shop now with free US shipping.
-  Updated: 2026-11-19T15:30:49Z
+  Updated: 2026-12-16T23:19:48Z
   Vendor: Ardelune
   Product Type: Side Tables
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1026/4877/5022/files/Mayra_Side_Table_1.jpg?v=1795059043
   Price: $585.99 USD
 - [Leather Storage Ottoman - Hidden Storage | Ardelune](https://ardelune.co.uk/products/leather-storage-ottoman-with-lid-medium-and-large): Ardelune leather storage ottoman: hidden storage. Vegetable tanned cow leather. Removable lid with storage inside. Shop now with free US shipping.
-  Updated: 2026-11-19T15:30:54Z
+  Updated: 2026-12-16T23:19:49Z
   Vendor: Ardelune
   Product Type: Ottomans
   Availability: Available
@@ -2339,7 +2339,7 @@
     Image: https://cdn.shopify.com/s/files/1/1026/4877/5022/files/Torres_Leather_Storage_Ottoman_Medium_6.jpg?v=1795059048
     Price: $1,490.99 USD
 - [Square Leather Ottoman - Padded Wood Frame | Ardelune](https://ardelune.co.uk/products/square-leather-ottoman-medium-and-large): Ardelune square leather ottoman: padded wood frame. Vegetable tanned cow leather. Medium, large or a set. Shop now with free US shipping.
-  Updated: 2026-11-19T15:30:55Z
+  Updated: 2026-12-16T23:19:49Z
   Vendor: Ardelune
   Product Type: Ottomans
   Availability: Available
@@ -2381,7 +2381,7 @@
     Image: https://cdn.shopify.com/s/files/1/1026/4877/5022/files/Torres_Square_Ottoman_Natural_Medium_3.jpg?v=1795059049
     Price: $1,427.99 USD
 - [Round Leather Ottoman - Padded Wood Frame | Ardelune](https://ardelune.co.uk/products/round-leather-ottoman-medium-and-large): Ardelune round leather ottoman: padded wood frame. Vegetable tanned cow leather in caramel. Medium, large or a set. Shop now with free US shipping.
-  Updated: 2026-11-19T15:30:57Z
+  Updated: 2026-12-16T23:19:49Z
   Vendor: Ardelune
   Product Type: Ottomans
   Availability: Available
@@ -2399,21 +2399,21 @@
     Image: https://cdn.shopify.com/s/files/1/1026/4877/5022/files/Torres_Leather_Ottoman_Large_5.jpg?v=1795059051
     Price: $1,299.99 USD
 - [Oak Nightstand - Rounded Handles | Ardelune](https://ardelune.co.uk/products/oak-nightstand-with-chiseled-details): Ardelune oak nightstand: rounded handles. Oak wood. Rounded handles and chiseled details. Handcrafted in Ghaziabad, India. Shop now with free US shipping.
-  Updated: 2026-11-19T15:31:01Z
+  Updated: 2026-12-16T23:19:49Z
   Vendor: Ardelune
   Product Type: Nightstands
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1026/4877/5022/files/Citizenry_Fall_HudsonValley_Aug13-14_9455_Final_square.jpg?v=1795059053
   Price: $649.99 USD
 - [Wood Stool - Hand Turned Legs | Ardelune](https://ardelune.co.uk/products/acacia-wood-stool-with-turned-legs): Ardelune wood stool: hand turned legs. Solid acacia wood. Grain inlays on the seat. Handcrafted in Jodhpur, India. Shop now with free US shipping.
-  Updated: 2026-11-19T15:31:01Z
+  Updated: 2026-12-16T23:19:50Z
   Vendor: Ardelune
   Product Type: Stools
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1026/4877/5022/files/TheCitizenry_PrestonHollow_3069_Final.jpg?v=1795059054
   Price: $248.99 USD
 - [Upholstered Bed with Low Footboard - Low | Ardelune](https://ardelune.co.uk/products/upholstered-bed-with-low-footboard): Ardelune upholstered bed with low footboard: low footboard. Solid maple or walnut details. Twin through California King. Shop now with free US shipping.
-  Updated: 2026-11-19T19:10:56Z
+  Updated: 2026-12-16T23:19:50Z
   Vendor: Ardelune
   Product Type: Beds
   Availability: Available
@@ -2619,7 +2619,7 @@
     Image: https://cdn.shopify.com/s/files/1/1026/4877/5022/files/unnamed_9d32c3ee-1cd1-4d2e-8a3c-41958773451b.webp?v=1795059058
     Price: $2,268.99 USD
 - [Oak Platform Bed - No Box Spring Needed | Ardelune](https://ardelune.co.uk/products/low-oak-platform-bed-with-rounded-edges): Ardelune oak platform bed: no box spring needed. Light oak wood. Low platform frame. No box spring required. Shop now with free US shipping.
-  Updated: 2026-11-19T15:31:07Z
+  Updated: 2026-12-16T23:19:50Z
   Vendor: Ardelune
   Product Type: Beds
   Availability: Available
@@ -2633,7 +2633,7 @@
     Image: https://cdn.shopify.com/s/files/1/1026/4877/5022/files/ravibed.jpg?v=1795059060
     Price: $1,561.99 USD
 - [Two Poster Solid Hardwood Bed - Solid Hardwood | Ardelune](https://ardelune.co.uk/products/two-poster-solid-hardwood-bed): Ardelune two poster solid hardwood bed: solid hardwood. Solid walnut or ash. Hand turned legs. Made in the USA. Shop now with free US shipping.
-  Updated: 2026-11-19T15:31:08Z
+  Updated: 2026-12-16T23:19:51Z
   Vendor: Ardelune
   Product Type: Beds
   Availability: Available
@@ -2699,7 +2699,7 @@
     Image: https://cdn.shopify.com/s/files/1/1026/4877/5022/files/unnamed_44854403-9a54-47da-9ae8-cd639547384a.webp?v=1795059062
     Price: $2,651.99 USD
 - [Upholstered Shelterback Bed - Curved Shelterback | Ardelune](https://ardelune.co.uk/products/upholstered-shelterback-bed): Ardelune upholstered shelterback bed: curved shelterback. Curved shelterback headboard. Twin through California King. Shop now with free US shipping.
-  Updated: 2026-11-19T19:10:51Z
+  Updated: 2026-12-16T23:19:51Z
   Vendor: Ardelune
   Product Type: Beds
   Availability: Available
@@ -2905,7 +2905,7 @@
     Image: https://cdn.shopify.com/s/files/1/1026/4877/5022/files/unnamed_f3c63387-accf-43d7-93d7-1a93334c2d9e.webp?v=1795059065
     Price: $3,122.99 USD
 - [Four Poster Solid Hardwood Bed - Turned Posts | Ardelune](https://ardelune.co.uk/products/four-poster-solid-hardwood-bed): Ardelune four poster solid hardwood bed: turned posts. Solid walnut or ash. Hand turned legs and posts. Made in the USA. Shop now with free US shipping.
-  Updated: 2026-11-19T15:31:13Z
+  Updated: 2026-12-16T23:19:51Z
   Vendor: Ardelune
   Product Type: Beds
   Availability: Available
@@ -2971,7 +2971,7 @@
     Image: https://cdn.shopify.com/s/files/1/1026/4877/5022/files/unnamed_7c99ed61-a9c9-4acd-ae1e-94fa136d1977.webp?v=1795059067
     Price: $2,721.99 USD
 - [Upholstered Bed with Medium Rounded Headboard | Ardelune](https://ardelune.co.uk/products/upholstered-bed-with-medium-rounded-headboard): Ardelune upholstered bed with medium rounded headboard: rounded corners. Medium height headboard with rounded corners. Shop now with free US shipping.
-  Updated: 2026-11-19T19:11:07Z
+  Updated: 2026-12-16T23:19:51Z
   Vendor: Ardelune
   Product Type: Beds
   Availability: Available
@@ -3181,25 +3181,25 @@
 ## Collections
 
 - [Home page](https://ardelune.co.uk/collections/frontpage)
-  Updated: 2026-11-19T03:27:21Z
+  Updated: 2026-12-16T20:18:00Z
   Total Products: 1
 - [Rugs](https://ardelune.co.uk/collections/rugs)
-  Updated: 2026-11-30T12:28:43Z
+  Updated: 2026-12-16T20:18:01Z
   Total Products: 125
 - [Pillows](https://ardelune.co.uk/collections/pillows)
-  Updated: 2026-11-27T12:25:48Z
+  Updated: 2026-12-16T20:18:01Z
   Total Products: 67
 - [Bedding & Bath](https://ardelune.co.uk/collections/bedding-bath)
-  Updated: 2026-11-19T04:08:07Z
+  Updated: 2026-12-16T20:18:01Z
   Total Products: 38
 - [Furniture](https://ardelune.co.uk/collections/furniture)
-  Updated: 2026-11-19T04:09:56Z
+  Updated: 2026-12-16T20:18:01Z
   Total Products: 54
 - [Home Decor](https://ardelune.co.uk/collections/home-decor)
-  Updated: 2026-11-19T04:11:37Z
+  Updated: 2026-12-16T20:18:01Z
   Total Products: 17
 - [Best Sellers](https://ardelune.co.uk/collections/best-sellers)
-  Updated: 2026-11-19T04:16:03Z
+  Updated: 2026-12-16T20:18:01Z
   Total Products: 24
 
 ## Blogs
@@ -3232,6 +3232,18 @@
   - [Exploring the Sophistication of Ardelune Geometric Hand Knotted Wool Pillow in Aegean with a Cohesive Blend of Handmade Rugs and Natural Home Decor](https://ardelune.co.uk/blogs/news/exploring-the-sophistication-of-ardelune-geometric-hand-knotted-wool-pillow-in-aegean-with-a-cohesive-blend-of-handmade-rugs-and-natural-home-decor): Exploring the Sophistication of Ardelune Geometric Hand Knotted Wool Pillow in Aegean with a Cohesive Blend of Handmade Rugs and Natural Home Decor
     Updated: 2026-12-08T11:03:36Z
     Author: Ardelune
+  - [Transform Your Living Space with the Ardelune Braided Highland Wool Lumbar Pillow and Expert Tips on Combined Handmade Rugs and Solid Wood Furniture](https://ardelune.co.uk/blogs/news/transform-your-living-space-with-the-ardelune-braided-highland-wool-lumbar-pillow-and-expert-tips-on-combined-handmade-rugs-and-solid-wood-furniture): Transform Your Living Space with the Ardelune Braided Highland Wool Lumbar Pillow and Expert Tips on Combined Handmade Rugs and Solid Wood Furniture
+    Updated: 2026-12-09T11:05:20Z
+    Author: Ardelune
+  - [Designing a Relaxing Retreat with the Ardelune Rattan and Cane Lounge Chair and Complementary Styles of Handmade Rugs and Solid Wood Furniture](https://ardelune.co.uk/blogs/news/designing-a-relaxing-retreat-with-the-ardelune-rattan-and-cane-lounge-chair-and-complementary-styles-of-handmade-rugs-and-solid-wood-furniture): Designing a Relaxing Retreat with the Ardelune Rattan and Cane Lounge Chair and Complementary Styles of Handmade Rugs and Solid Wood Furniture
+    Updated: 2026-12-14T11:04:27Z
+    Author: Ardelune
+  - [How Ardelune Chunky Pebble Wool Area Rug Complements Your Solid Wood Furniture and Natural Home Decor](https://ardelune.co.uk/blogs/news/how-ardelune-chunky-pebble-wool-area-rug-complements-your-solid-wood-furniture-and-natural-home-decor): How Ardelune Chunky Pebble Wool Area Rug Complements Your Solid Wood Furniture and Natural Home Decor
+    Updated: 2026-12-15T11:03:44Z
+    Author: Ardelune
+  - [Creating Harmony with the Ardelune Upholstered Sofa and Handmade Rugs for a Natural Home Decor Feel](https://ardelune.co.uk/blogs/news/creating-harmony-with-the-ardelune-upholstered-sofa-and-handmade-rugs-for-a-natural-home-decor-feel): Creating Harmony with the Ardelune Upholstered Sofa and Handmade Rugs for a Natural Home Decor Feel
+    Updated: 2026-12-16T11:05:44Z
+    Author: Ardelune
 
 ## Store Pages
 
@@ -3245,7 +3257,7 @@
 ## Policies
 
 - [Privacy Policy](https://ardelune.co.uk/policies/privacy-policy)
-  Updated: 2026-11-01T10:38:59Z
+  Updated: 2026-12-15T22:53:58Z
 - [Shipping Policy](https://ardelune.co.uk/policies/shipping-policy)
   Updated: 2026-11-19T03:49:27Z
 - [Refund Policy](https://ardelune.co.uk/policies/refund-policy)
