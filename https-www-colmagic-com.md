@@ -6,33 +6,33 @@
 - Timezone: America/Los_Angeles
 - Created At: 2026-03-08T12:51:31Z
 - Contact Email: colmagicoffical@gmail.com
-- Updated At: 2026-12-09T00:41:48.727Z
+- Updated At: 2026-12-17T00:41:18.180Z
 
 ## Products
 
 - [Synthetic Lash Extension Kit | ColMagic DIY Mixed Eyelashes](https://www.colmagic.com/products/300pcs-volume-lash-clusters-10-18mm): Achieve stunning natural volume with ColMagic DIY synthetic lash extension kit featuring 300 waterproof clusters from 10-18mm.
-  Updated: 2026-10-19T11:23:03Z
+  Updated: 2026-12-16T23:06:29Z
   Vendor: COLMAGIC
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0802/5128/9837/files/ColMagic_DIY_Mixed_Eyelashes_Kit_10-18ColMagic_DIY_Eyelash_Kit_300_Clusters_10_18mm.png?v=1784165152
   Price: $9.99 USD
 - [DIY Eyelash Extension Kit | ColMagic Mixed Length Lashes](https://www.colmagic.com/products/black-edition-lash-cluster-kit-8-14mm): Get perfect lashes at home with ColMagic DIY eyelash extension kit. Waterproof, gentle, and mixed length 8-14mm for natural volume and style.
-  Updated: 2026-10-19T11:17:23Z
+  Updated: 2026-12-16T23:06:30Z
   Vendor: COLMAGIC
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0802/5128/9837/files/Wispy_Natural_Bunny_Lash_Clusters_Kit_-_Fairy_Individual_Spikes_Cluster_Lashes_D_Curl.jpg?v=1783679388
   Price: $29.99 USD
 - [COLMAGIC Lash Cluster Kit for Fluffy, Spiky Lashes](https://www.colmagic.com/products/beginner-lash-cluster-kit-8-14mm): Discover the COLMAGIC lash cluster kit with 8-14mm fluffy spiky lashes, waterproof formula, and easy application for a long-lasting anime eye effect.
-  Updated: 2026-10-19T11:17:01Z
+  Updated: 2026-12-16T23:06:30Z
   Vendor: COLMAGIC
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0802/5128/9837/files/Wispy_Natural_Bunny_Lash_Clusters_Kit_-_Fairy_Individual_Spikes_Cluster_Lashes_D_Curl_8-14mm.png?v=1784169595
   Price: $29.99 USD
 - [DIY Spiky Lash Clusters for Fluffy Mixed Volume Look](https://www.colmagic.com/products/spiky-fairy-lash-clusters-80d-100d-10-22mm): DIY spiky fairy lash clusters for a fluffy, textured lash look. Build customizable volume and dimension at home for everyday wear or special occasions.
-  Updated: 2026-10-19T11:17:19Z
+  Updated: 2026-12-16T23:06:30Z
   Vendor: COLMAGIC
   Product Type: 
   Availability: Available
@@ -46,28 +46,28 @@
     Image: https://cdn.shopify.com/s/files/1/0802/5128/9837/files/Fairy_80D.webp?v=1782899874
     Price: $14.99 USD
 - [DIY Lash Extension Kit - Lash Clusters with Glue & Tweezers](https://www.colmagic.com/products/natural-wispy-lash-cluster-kit-5-18mm): Discover the ultimate DIY lash extension kit with natural 5-18mm clusters, lash bond & seal glue, tweezers, and remover applicator for professional results.
-  Updated: 2026-10-19T11:17:06Z
+  Updated: 2026-12-16T23:06:30Z
   Vendor: COLMAGIC
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0802/5128/9837/files/Lash_Clusters_Kit_with_Lash_Bond_and_Seal_Glue_5-18mm_Natural_Wispy_Eyelashes_for_Lashes_Cluster.webp?v=1784168810
   Price: $29.99 USD
 - [Wispy Bunny Lash Cluster Kit 5–18mm D Curl | ColMagic](https://www.colmagic.com/products/wispy-bunny-lash-cluster-kit-5-18mm-d-curl-pink): Create natural, wispy or manga-inspired looks with a pink ColMagic D-curl lash kit featuring mixed 5–18mm clusters, bond, seal, remover and tools.
-  Updated: 2026-10-19T11:16:59Z
+  Updated: 2026-12-16T23:06:31Z
   Vendor: COLMAGIC
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0802/5128/9837/files/Lash_Clusters_Kit_148_Clusters_of_Natural_Curly_DIY_Lash_Extensions_Kit_Long-Lasting_Fluff_Weightless_Look_with_Ultra-Thin_Band_Glue_Remover_Tweezer_for_Beginners_D_Curl_Eyelash_Kit_5.jpg?v=1783679594
   Price: $29.99 USD
 - [Wispy Bunny Lash Clusters 8–14mm D Curl | ColMagic](https://www.colmagic.com/products/wispy-bunny-lash-clusters-8-14mm-d-curl): Create wispy, spiky manga-inspired looks with ColMagic D-curl lash clusters in mixed 8–14mm lengths, featuring an invisible band and lightweight synthetic fibers.
-  Updated: 2026-10-19T11:17:21Z
+  Updated: 2026-12-16T23:06:31Z
   Vendor: COLMAGIC
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0802/5128/9837/files/79879dc5_3f53c63a-4f8e-4ec7-8795-8a3475e2c750.jpg?v=1782818250
   Price: $14.99 USD
 - [Natural Wispy Lash Clusters 5–18mm C Curl | ColMagic](https://www.colmagic.com/products/natural-wispy-lash-clusters-5-18mm-c-curl-144-pcs): Create customizable natural or wispy looks with 144 ColMagic C-curl lash clusters in mixed 5–18mm lengths, made with lightweight synthetic fibers.
-  Updated: 2026-10-19T11:17:05Z
+  Updated: 2026-12-16T23:06:31Z
   Vendor: COLMAGIC
   Product Type: 
   Availability: Available
@@ -77,13 +77,13 @@
 ## Collections
 
 - [Miami Hot Dense Lashes](https://www.colmagic.com/collections/miami-hot-dense-lashes): Discover ColMagic diy lash cluster kits for easy, professional-looking lashes at home. Perfect for beauty lovers seeking convenience and style.
-  Updated: 2026-07-28T09:01:53Z
+  Updated: 2026-12-16T17:52:05Z
   Total Products: 2
 - [Chicago Sweet-Wild Lashes](https://www.colmagic.com/collections/chicago-sweet-wild-lashes): Discover essential eye and eyelashes care tips to keep your eyes healthy and lashes strong. Learn expert advice for optimal eye health.
-  Updated: 2026-07-28T09:01:53Z
+  Updated: 2026-12-16T17:52:05Z
   Total Products: 4
 - [COLMAGIC Lash Clusters](https://www.colmagic.com/collections/lash-clusters): Shop COLMAGIC lash clusters, DIY lash extension kits, lash bond and seal, and lash tools for natural, wispy, and salon-inspired lashes at home. Create soft everyday looks or fuller eye makeup styles with easy-to-use cluster lashes.
-  Updated: 2026-07-28T09:01:53Z
+  Updated: 2026-12-16T17:52:05Z
   Total Products: 8
 
 ## Blogs
