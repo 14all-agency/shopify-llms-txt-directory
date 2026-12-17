@@ -6,7 +6,7 @@
 - Timezone: Asia/Kolkata
 - Created At: 2026-01-20T18:12:09Z
 - Contact Email: yugvigyana@gmail.com
-- Updated At: 2026-12-09T00:38:02.612Z
+- Updated At: 2026-12-17T00:43:21.022Z
 
 ## Products
 
@@ -3023,109 +3023,109 @@
 ## Collections
 
 - [Home page](https://mvbyugvigyana.in/collections/frontpage)
-  Updated: 2026-05-26T19:35:54Z
+  Updated: 2026-12-16T17:11:39Z
   Total Products: 0
 - [MVB Fabrics](https://mvbyugvigyana.in/collections/mvb-febrics): Explore MVB YUGVIGYANA cotton fabrics, hand block prints, curtains and home textiles online. For shoppers in Delhi NCR and across India.
-  Updated: 2026-12-02T14:43:08Z
+  Updated: 2026-12-16T17:11:39Z
   Total Products: 247
 - [MVB Handicrafts](https://mvbyugvigyana.in/collections/mvb-handicrafts): Explore handmade Indian home decor and handicrafts at MVB YUGVIGYANA. Browse pieces for your home and gifting in Delhi NCR and across India.
-  Updated: 2026-12-02T14:43:08Z
+  Updated: 2026-12-16T17:11:39Z
   Total Products: 17
 - [MVB Aroma Bliss](https://mvbyugvigyana.in/collections/aroma-bliss): Discover MVB YUGVIGYANA attars, essential oils, scented candles and incense. Explore fragrances online from Delhi NCR and across India.
-  Updated: 2026-12-02T14:43:08Z
+  Updated: 2026-12-16T17:11:39Z
   Total Products: 14
 - [Digital Goods VAT Tax](https://mvbyugvigyana.in/collections/digital-goods-vat-tax)
-  Updated: 2026-01-28T15:54:30Z
+  Updated: 2026-12-16T17:11:40Z
   Total Products: 0
 - [Pure Cotton Dream Bedsheets](https://mvbyugvigyana.in/collections/pure-cotton-dream-bedsheets): Explore MVB YUGVIGYANA pure cotton bedsheets in multiple sizes. Browse bedding online from Delhi NCR and across India.
-  Updated: 2026-12-02T14:43:08Z
+  Updated: 2026-12-16T17:11:40Z
   Total Products: 0
 - [Ethnic Curtains](https://mvbyugvigyana.in/collections/ethnic-curtains): Shop beautiful ethnic curtains online for your living room & bedroom. Traditional Indian prints in quality fabrics. GST invoice included, pan-India delivery.
-  Updated: 2026-10-24T14:06:52Z
+  Updated: 2026-12-16T17:11:40Z
   Total Products: 21
 - [Luxury Double Bed Dohars](https://mvbyugvigyana.in/collections/luxury-double-bed-dohars): Shop luxury double bed dohars at MVB Yugvigyana. Soft, lightweight & breathable. Perfect for AC rooms & summer nights. Pan India delivery!
-  Updated: 2026-06-18T18:24:42Z
+  Updated: 2026-12-16T17:11:40Z
   Total Products: 29
 - [Ethnic Cushion Covers](https://mvbyugvigyana.in/collections/ethnic-cushion-covers): Shop beautiful ethnic cushion covers online to add colour and style to your sofa, bed & living room. GST invoice included, pan-India delivery.
-  Updated: 2026-10-24T14:06:37Z
+  Updated: 2026-12-16T17:11:40Z
   Total Products: 10
 - [Double Bed Comforters](https://mvbyugvigyana.in/collections/double-bed-comforters): Shop premium double bed comforters at MVB Yugvigyana. Soft microfiber, reversible designs, 300 GSM warmth. Pan India delivery. Order now!
-  Updated: 2026-05-26T19:35:55Z
+  Updated: 2026-12-16T17:11:40Z
   Total Products: 14
 - [Single Bed Comforters](https://mvbyugvigyana.in/collections/single-bed-comforters): Shop premium single bed comforters at MVB Yugvigyana. Soft microfiber, reversible designs, perfect warmth. Pan India delivery. Order now!
-  Updated: 2026-06-08T11:25:11Z
+  Updated: 2026-12-16T17:11:40Z
   Total Products: 12
 - [MVB Quilts](https://mvbyugvigyana.in/collections/mvb-quilts): Shop handcrafted MVB quilts with traditional patterns. Premium quality fabrics, artisan craftsmanship. Timeless comfort for your home.
-  Updated: 2026-06-18T18:25:41Z
+  Updated: 2026-12-16T17:11:40Z
   Total Products: 8
 - [Pure Cotton Single Bedsheets](https://mvbyugvigyana.in/collections/pure-cotton-single-bedsheets): Shop soft, breathable pure cotton single bedsheets in vibrant ethnic & modern designs. GST invoice included, easy 7-day returns.
-  Updated: 2026-10-24T13:51:08Z
+  Updated: 2026-12-16T17:11:40Z
   Total Products: 11
 - [Premium Cotton King Size Bedsheets](https://mvbyugvigyana.in/collections/premium-cotton-king-size-bedsheets): Shop spa-grade premium cotton king size bedsheets (108x108). Soft, breathable, machine washable. GST invoice included, easy 7-day returns.
-  Updated: 2026-10-24T13:50:54Z
+  Updated: 2026-12-16T17:11:40Z
   Total Products: 91
 - [Pure Cotton Double Bedsheets](https://mvbyugvigyana.in/collections/pure-cotton-double-bedsheets): Shop soft, breathable pure cotton double bedsheets in ethnic & modern designs. GST invoice included, easy 7-day returns. Trusted by 5000+ customers.
-  Updated: 2026-10-24T13:50:26Z
+  Updated: 2026-12-16T17:11:40Z
   Total Products: 162
 - [Pure Cotton Queen Size Bedsheets](https://mvbyugvigyana.in/collections/pure-cotton-queen-size-bedsheets): Shop pure cotton queen size bedsheets online at MVB YUGVIGYANA. Soft, breathable cotton in ethnic & modern designs. GST invoice included, easy returns.
-  Updated: 2026-10-24T13:49:14Z
+  Updated: 2026-12-16T17:11:40Z
   Total Products: 0
 - [Luxury Single Bed Dohars](https://mvbyugvigyana.in/collections/luxury-single-bed-dohars): Shop luxury single bed dohars at MVB Yugvigyana. Soft, lightweight & breathable. Perfect for AC rooms & summer nights. Pan India delivery!
-  Updated: 2026-05-26T19:35:56Z
+  Updated: 2026-12-16T17:11:40Z
   Total Products: 16
 - [Scented Candles](https://mvbyugvigyana.in/collections/scented-candles): Shop premium scented candles online for home decor, gifting & festivals. Long-lasting fragrances. GST invoice included, pan-India delivery.
-  Updated: 2026-10-24T14:04:46Z
+  Updated: 2026-12-16T17:11:40Z
   Total Products: 14
 - [Essential Oils](https://mvbyugvigyana.in/collections/essential-oils): Shop 100% pure natural essential oils online for aromatherapy, diffusers, skin & hair. GST invoice included, pan-India delivery.
-  Updated: 2026-10-24T14:04:27Z
+  Updated: 2026-12-16T17:11:40Z
   Total Products: 10
 - [Incense & Holders](https://mvbyugvigyana.in/collections/incense-holders): Shop premium incense sticks, dhoop & incense holders online for pooja, meditation & home fragrance. GST invoice included, pan-India delivery.
-  Updated: 2026-10-24T14:04:07Z
+  Updated: 2026-12-16T17:11:40Z
   Total Products: 14
 - [Attar Chemical-Free Fragrances](https://mvbyugvigyana.in/collections/attar-chemical-free-fragrances): Explore MVB YUGVIGYANA attars and roll-on perfumes online. Browse fragrances and enquire with your PIN code in Delhi NCR or elsewhere in India.
-  Updated: 2026-12-02T14:43:08Z
+  Updated: 2026-12-16T17:11:41Z
   Total Products: 10
 - [Premium Velvet Double Bed Blanket](https://mvbyugvigyana.in/collections/premium-velvet-double-bed-blanket): Shop premium velvet double bed blankets at MVB Yugvigyana. Ultra-soft, warm & luxurious. Perfect for winters & gifting. Pan India delivery!
-  Updated: 2026-08-02T13:02:15Z
+  Updated: 2026-12-16T17:11:41Z
   Total Products: 3
 - [Hospital Textiles](https://mvbyugvigyana.in/collections/hospital-textiles): Hygienic, durable hospital bedsheets, pillow covers & blankets for hospitals, clinics &  facilities. Bulk orders with GST invoice.
-  Updated: 2026-10-24T13:52:41Z
+  Updated: 2026-12-16T17:11:41Z
   Total Products: 5
 - [Railways Textiles](https://mvbyugvigyana.in/collections/railways-textiles): Durable, washable bedsheets, blankets, pillow covers & towels for Indian Railways. Bulk orders with GST invoice.
-  Updated: 2026-10-24T13:51:52Z
+  Updated: 2026-12-16T17:11:41Z
   Total Products: 4
 - [Hospitality Textiles](https://mvbyugvigyana.in/collections/hospitality-textiles): Premium hospitality-grade bedsheets, towels & comforters for hotels, resorts & guesthouses. Bulk orders with GST invoice, pan-India delivery.
-  Updated: 2026-10-24T13:51:39Z
+  Updated: 2026-12-16T17:11:41Z
   Total Products: 5
 - [MVB Yugvigyana Collection](https://mvbyugvigyana.in/collections/mvb-yugvigyana-collection): VISIT OUR STORE NOW: www.mvbyugvigyana.in WHATSAPP ORDERS & ENQUIRIES: 099993 82518 MVB YUGVIGYANA – NATURAL LUXURY FOR EVERY LIFESTYLE Experience the perfect blend of tradition, wellness, craftsmanship, and premium quality products from MVB YUGVIGYANA. EXPLORE OUR PREMIUM COLLECTIONS Premium Attars & Natural Fragrances • Rose Attar • Hina Attar • Sandal Attar • Kesar Chandan Attar • Oud Attar • Alcohol-Free & Long-Lasting Fragrances Aromatic Bliss Collection • Luxury Aroma Candles • Soya Wax Candles • Aromatherapy Candles • Premium Home Fragrance Solutions Essential Oils • Pure Natural Essential Oils • Aromatherapy & Wellness Products • Meditation & Relaxation Essentials Aroma Sticks, Incense & Holders • Premium Agarbatti • Incense Sticks • Dhoop & Fragrance Products • Spiritual & Wellness Aromas MVB Fabrics & Textiles • Premium Bedsheets • Comforters • Dohars • Quilts • Blankets • Hospitality Textiles • Hospital Textiles • Railway Textiles Handicrafts & Home Décor • Ethnic Cushion Covers • Designer Curtains • Traditional Handcrafted Décor • Artisan-Made Home Accessories Premium Dry Fruits & Natural Products • Healthy Lifestyle Essentials • Premium Quality Selections PERFECT FOR Daily Use Home Décor Gifting Corporate Orders Hotels & Hospitality Festivals & Celebrations Retail & Wholesale Buyers WHY CHOOSE MVB YUGVIGYANA? Premium Quality Products Made in India with Pride Natural & Authentic Ingredients Elegant Packaging Trusted Manufacturer Wholesale & Bulk Order Facility PAN India Delivery Competitive Retail & Wholesale Pricing Fast Dispatch & Customer Support From Fragrances to Fabrics, Handicrafts to Home Décor, Wellness to Lifestyle Products – Discover Everything You Need Under One Trusted Brand. ORDER DIRECT FROM MANUFACTURER SPECIAL BULK ORDER PRICING AVAILABLE FAST SHIPPING ACROSS INDIA Shop Online: www.mvbyugvigyana.in WhatsApp Orders & Support: 099993 82518 MVB YUGVIGYANA – Pure. Natural. Yours.
-  Updated: 2026-09-02T16:06:37Z
+  Updated: 2026-12-16T17:11:41Z
   Total Products: 223
 - [Jaipuri Silk Hand Block Double Bedsheets](https://mvbyugvigyana.in/collections/jaipuri-silk-hand-block-double-bedsheets): Shop premium hand block print double bedsheets online at MVB YUGVIGYANA. Soft, breathable fabrics in vibrant prints. GST invoice included, easy returns.
-  Updated: 2026-10-24T13:49:00Z
+  Updated: 2026-12-16T17:11:41Z
   Total Products: 51
 - [MVB Poly Cotton Bedsheet Collection](https://mvbyugvigyana.in/collections/mvb-poly-cotton-bedsheet-collection): Shop soft poly cotton bedsheets online at MVB YUGVIGYANA. 160 TC breathable fabric, matching pillow covers, best prices. GST invoice & easy returns.
-  Updated: 2026-10-24T13:48:44Z
+  Updated: 2026-12-16T17:11:41Z
   Total Products: 20
 - [Dry Nuts](https://mvbyugvigyana.in/collections/mvb-dry-nuts): Explore almonds, peanuts, hazelnuts, pine nuts and makhana from MVB YUGVIGYANA for snacking, cooking and baking.
-  Updated: 2026-10-09T15:43:33Z
+  Updated: 2026-12-16T17:11:41Z
   Total Products: 21
 - [Exquisite Health Seeds](https://mvbyugvigyana.in/collections/mvb-exquisite-health-seeds): Explore sunflower, pumpkin, sesame, poppy, melon seeds and anardana from MVB YUGVIGYANA for cooking, baking and toppings.
-  Updated: 2026-10-09T14:56:23Z
+  Updated: 2026-12-16T17:11:41Z
   Total Products: 12
 - [Berries](https://mvbyugvigyana.in/collections/mvb-berries): Explore the MVB YUGVIGYANA Berries collection, including dried amla for snacks and recipes. Contact us for bulk enquiries.
-  Updated: 2026-10-09T15:36:35Z
+  Updated: 2026-12-16T17:11:41Z
   Total Products: 7
 - [Dried Fruits](https://mvbyugvigyana.in/collections/mvb-dried-fruits): Explore MVB YUGVIGYANA Dried Fruits for snacks, breakfast bowls, baking and desserts. Contact us for bulk pack sizes and pricing.
-  Updated: 2026-10-26T14:55:32Z
+  Updated: 2026-12-16T17:11:41Z
   Total Products: 32
 - [Dry Fruits & Nuts](https://mvbyugvigyana.in/collections/mvb-dry-fruits-and-nuts): Explore MVB YUGVIGYANA dry fruits, nuts and seeds. Shopping from Delhi NCR or elsewhere in India? Contact us for retail packs and bulk enquiries.
-  Updated: 2026-12-02T14:43:08Z
+  Updated: 2026-12-16T17:11:41Z
   Total Products: 51
 - [Premium Indian Whole Spices](https://mvbyugvigyana.in/collections/indian-whole-spices): Explore Indian whole spices for everyday cooking, biryanis and spice blends at MVB YUGVIGYANA. For shoppers in Delhi NCR and across India.
-  Updated: 2026-12-02T14:43:08Z
+  Updated: 2026-12-16T17:11:41Z
   Total Products: 21
 - [Agriculture Products](https://mvbyugvigyana.in/collections/agriculture-products): Explore agriculture products from MVB YUGVIGYANA. Browse product specifications and pack sizes for your farming needs. Contact us for bulk enquiries.
-  Updated: 2026-10-09T15:34:22Z
+  Updated: 2026-12-16T17:11:41Z
   Total Products: 4
 
 ## Blogs
@@ -3228,7 +3228,7 @@
 ## Policies
 
 - [Privacy Policy](https://mvbyugvigyana.in/policies/privacy-policy)
-  Updated: 2026-10-31T07:11:11Z
+  Updated: 2026-12-15T19:10:35Z
 - [Shipping Policy](https://mvbyugvigyana.in/policies/shipping-policy)
   Updated: 2026-01-23T18:32:09Z
 - [Refund Policy](https://mvbyugvigyana.in/policies/refund-policy)
