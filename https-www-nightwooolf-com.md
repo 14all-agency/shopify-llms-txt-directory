@@ -6,12 +6,12 @@
 - Timezone: Europe/Dublin
 - Created At: 2026-05-03T14:41:45Z
 - Contact Email: ztopp_gift@outlook.com
-- Updated At: 2026-12-10T00:57:27.584Z
+- Updated At: 2026-12-17T01:06:38.258Z
 
 ## Products
 
 - [Wireless Neckband TV Earbuds for Seniors](https://www.nightwooolf.com/products/nightwooolf-wireless-tv-headphones-for-seniors-hearing-impaired): Neckband wireless TV earbuds for seniors,independent L/R volume, large buttons and voice enhancement for clear TV dialogue.
-  Updated: 2026-12-08T14:14:57Z
+  Updated: 2026-12-15T04:50:49Z
   Vendor: Nightwooolf
   Product Type: 
   Availability: Available
@@ -80,8 +80,8 @@
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0994/6107/1134/files/Wireless_Learning_Headphones.jpg?v=1791732955
     Price: $69.99 USD
-- [Wireless Neckband Hearing Aid TV Earbud – Nightwooolf](https://www.nightwooolf.com/products/wireless-neckband-earbuds): 2.4G and Bluetooth Wireless Neckband Earbud for Watching TV,Hearing Aid Amplifier Support,Balanced L/R Volume for Seniors, Low-Latency Audio and Comfort Design,
-  Updated: 2026-12-09T23:19:30Z
+- [TV Hearing Amplifier Earbuds, 2.4G + Bluetooth Dual Mode | Nightwooolf](https://www.nightwooolf.com/products/wireless-neckband-earbuds): Turn any TV into clear, amplified speech. 2.4G + Bluetooth 6.0 dual mode, transmitter box included, independent L/R volume for hearing loss.
+  Updated: 2026-12-16T00:33:23Z
   Vendor: Nightwooolf
   Product Type: 
   Availability: Available
@@ -98,31 +98,31 @@
 ## Collections
 
 - [Over-Ear TV Headphones](https://www.nightwooolf.com/collections/over-ear-headphones): Over-ear wireless TV headphones for seniors with cushioned cups, padded headbands and up to 30 hours of playback. Comfortable with glasses and hearing aids.
-  Updated: 2026-12-07T12:22:12Z
+  Updated: 2026-12-16T20:38:57Z
   Total Products: 3
 - [TV Speakers for Seniors](https://www.nightwooolf.com/collections/seniors-tv-speakers): Wireless TV speakers built for seniors and hard-of-hearing viewers. One-dial volume, no pairing, no hearing aid needed. Compare models and pick the right one.
-  Updated: 2026-11-24T12:20:28Z
+  Updated: 2026-12-16T20:38:57Z
   Total Products: 1
 - [Bluetooth TV Adapters](https://www.nightwooolf.com/collections/bluetooth-adapters): Add Bluetooth to any TV or stereo in minutes. Transmit TV audio to two wireless headphones at once. No app, no wiring, works with older TVs.
-  Updated: 2026-12-08T14:55:54Z
+  Updated: 2026-12-16T20:38:57Z
   Total Products: 2
 - [Best Sellers](https://www.nightwooolf.com/collections/best-sellers): Shop Nightwooolf's best- wireless TV headphones and speakers for seniors. Top-rated audio devices with clear sound and easy wireless setup.
-  Updated: 2026-12-08T14:13:46Z
+  Updated: 2026-12-16T20:38:57Z
   Total Products: 8
 - [Memory & Language Learning Headsets](https://www.nightwooolf.com/collections/memory-learning-headphones): Echo feedback learning headset with Bluetooth and offline TF card playback. Hear your own voice while reading aloud to correct pronunciation and rhythm.
-  Updated: 2026-12-08T14:13:46Z
+  Updated: 2026-12-16T20:38:57Z
   Total Products: 2
 - [TV Headphones for Seniors](https://www.nightwooolf.com/collections/tv-headphones): Wireless TV headphones for seniors: 20–30 hour battery, 30m range through walls and independent left/right volume. Compare over-ear and neckband models.
-  Updated: 2026-12-07T12:22:12Z
+  Updated: 2026-12-16T20:38:57Z
   Total Products: 4
 - [Dual Wireless TV Headphones](https://www.nightwooolf.com/collections/dual-wireless-headphones): Dual-mode wireless TV headphones: low-latency 2.4GHz for TV and Bluetooth for phone or tablet. Switch sources without re-pairing. Compare both models.
-  Updated: 2026-11-09T14:09:27Z
+  Updated: 2026-12-16T20:38:57Z
   Total Products: 2
 - [Neckband TV Earbuds](https://www.nightwooolf.com/collections/neckband-tv-earbuds): Semi-in-ear neckband TV earbuds for seniors: independent left and right volume, 40ms latency and 20 hours of playback. No deep ear insertion.
-  Updated: 2026-12-04T12:01:50Z
+  Updated: 2026-12-16T20:38:57Z
   Total Products: 2
 - [All products](https://www.nightwooolf.com/collections/all-products): Browse all Nightwooolf wireless headphones, TV speakers, and Bluetooth adapters designed for seniors. Clear sound, easy setup, reliable performance.
-  Updated: 2026-12-08T14:13:46Z
+  Updated: 2026-12-16T20:38:57Z
   Total Products: 10
 
 ## Blogs
@@ -189,7 +189,7 @@
 ## Policies
 
 - [Privacy Policy](https://www.nightwooolf.com/policies/privacy-policy)
-  Updated: 2026-12-08T11:59:30Z
+  Updated: 2026-12-15T19:49:51Z
 - [Shipping Policy](https://www.nightwooolf.com/policies/shipping-policy)
   Updated: 2026-10-06T04:30:49Z
 - [Refund Policy](https://www.nightwooolf.com/policies/refund-policy)
