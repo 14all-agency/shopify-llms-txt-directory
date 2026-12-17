@@ -6,12 +6,12 @@
 - Timezone: America/Los_Angeles
 - Created At: 2026-09-21T16:15:17Z
 - Contact Email: mullenedelman@gmail.com
-- Updated At: 2026-12-09T01:30:42.966Z
+- Updated At: 2026-12-17T01:10:34.530Z
 
 ## Products
 
 - [Halritte Modern Pendant Light - Island Light | Ambrelle](https://ambrelle.co.uk/products/halritte-pendant-light): Modern pendant light in black, natural and green finishes for kitchen islands and dining rooms. Shop the Halritte Pendant Light with free US shipping.
-  Updated: 2026-11-21T16:43:43Z
+  Updated: 2026-12-16T20:35:21Z
   Vendor: Ambrelle
   Product Type: Pendant Lights
   Availability: Available
@@ -29,14 +29,14 @@
     Image: https://cdn.shopify.com/s/files/1/0983/6658/7153/files/Lulu-and-Georgia_HPCK2T-EGGN_OW_Product.jpg?v=1795070356
     Price: $47.99 USD
 - [Raloth Modern Chandelier - Dining Room Glow | Ambrelle](https://ambrelle.co.uk/products/raloth-chandelier): Modern chandelier in natural finish for dining rooms and entryways. Shop the Raloth Chandelier with free US shipping.
-  Updated: 2026-11-19T18:39:38Z
+  Updated: 2026-12-16T20:35:21Z
   Vendor: Ambrelle
   Product Type: Chandeliers
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0983/6658/7153/files/DiningRoom_ScribbleRainbow_11827-UPDATE.jpg?v=1795070359
   Price: $53.99 USD
 - [Caelnel Brass Wall Sconce - Warm Wall Glow | Ambrelle](https://ambrelle.co.uk/products/caelnel-brass-and-bronze-wall-sconce): Brass wall sconce in antique bronze and brass finishes for hallways and bedrooms. Shop the Caelnel Brass and Bronze Wall Sconce with free US shipping.
-  Updated: 2026-11-19T18:39:26Z
+  Updated: 2026-12-16T20:35:21Z
   Vendor: Ambrelle
   Product Type: Wall Sconces
   Availability: Available
@@ -50,7 +50,7 @@
     Image: https://cdn.shopify.com/s/files/1/0983/6658/7153/files/MatthewsSconce_Brass_A0655327-1737.jpg?v=1795070361
     Price: $24.99 USD
 - [Ashnene Wicker Pendant Light - Island Light | Ambrelle](https://ambrelle.co.uk/products/ashnene-wicker-pendant-light): Wicker pendant light in black and natural finishes for kitchen islands and dining rooms. Shop the Ashnene Wicker Pendant Light with free US shipping.
-  Updated: 2026-11-19T18:39:32Z
+  Updated: 2026-12-16T20:35:21Z
   Vendor: Ambrelle
   Product Type: Pendant Lights
   Availability: Available
@@ -72,7 +72,7 @@
     Image: https://cdn.shopify.com/s/files/1/0983/6658/7153/files/KalaniPendantLight-Small_Natural_A0655190_0854.jpg?v=1795070363
     Price: $50.99 USD
 - [Brydoth Modern Semi Flush Mount Light | Ambrelle](https://ambrelle.co.uk/products/brydoth-semi-flush-mount-light): Modern semi flush mount light in black and white finishes for hallways and bedrooms. Shop the Brydoth Semi Flush Mount Light with free US shipping.
-  Updated: 2026-11-19T18:39:50Z
+  Updated: 2026-12-16T20:35:22Z
   Vendor: Ambrelle
   Product Type: Flush Mount Ceiling Lights
   Availability: Available
@@ -102,7 +102,7 @@
     Image: https://cdn.shopify.com/s/files/1/0983/6658/7153/files/quinn_semi-flush_light_white_sm_1.jpg?v=1795070364
     Price: $25.99 USD
 - [Alin Brass Table Lamp - Soft Bedside Glow | Ambrelle](https://ambrelle.co.uk/products/alin-brass-and-bronze-pleated-table-lamp): Brass table lamp for bedrooms and living rooms. Shop the Alin Brass and Bronze Pleated Table Lamp with free US shipping.
-  Updated: 2026-11-19T18:39:33Z
+  Updated: 2026-12-16T20:35:22Z
   Vendor: Ambrelle
   Product Type: Table Lamps
   Availability: Available
@@ -123,7 +123,7 @@
     Availability: Available
     Price: $37.99 USD
 - [Selone Ceramic Table Lamp - Soft Bedside Glow | Ambrelle](https://ambrelle.co.uk/products/selone-ceramic-pleated-table-lamp): Ceramic table lamp in green, latte and brick finishes for bedrooms and living rooms. Shop the Selone Ceramic Pleated Table Lamp with free US shipping.
-  Updated: 2026-11-21T15:25:16Z
+  Updated: 2026-12-16T20:35:22Z
   Vendor: Ambrelle
   Product Type: Table Lamps
   Availability: Available
@@ -145,7 +145,7 @@
     Image: https://cdn.shopify.com/s/files/1/0983/6658/7153/files/LuisTableLamp_Green_Small_A06563762520_Product_1.jpg?v=1795070368
     Price: $24.99 USD
 - [Almir Modern Pendant Light - Warm Overhead Glow | Ambrelle](https://ambrelle.co.uk/products/almir-pendant-light): Modern pendant light in natural and black finishes for kitchen islands and dining rooms. Shop the Almir Pendant Light with free US shipping.
-  Updated: 2026-11-21T21:15:53Z
+  Updated: 2026-12-16T20:35:22Z
   Vendor: Ambrelle
   Product Type: Pendant Lights
   Availability: Available
@@ -159,7 +159,7 @@
     Image: https://cdn.shopify.com/s/files/1/0983/6658/7153/files/beehive_pendant_light_black_0079_led_off_500x650_crop_center.progressive_b4da7f72-a6e9-4fb4-ad8e-7dfaa174fd52.jpg?v=1795070371
     Price: $37.99 USD
 - [Caelnel Brass Wall Sconce - Soft Wall Light | Ambrelle](https://ambrelle.co.uk/products/caelnel-double-brass-and-bronze-wall-sconce): Brass wall sconce for hallways and bedrooms. Shop the Caelnel Double Brass and Bronze Wall Sconce with free US shipping.
-  Updated: 2026-11-21T18:55:17Z
+  Updated: 2026-12-16T20:35:23Z
   Vendor: Ambrelle
   Product Type: Wall Sconces
   Availability: Available
@@ -173,7 +173,7 @@
     Image: https://cdn.shopify.com/s/files/1/0983/6658/7153/files/MatthewsDoubleSconce_AntiqueBronze_A06567622230_Product.jpg?v=1795070372
     Price: $37.99 USD
 - [Alin Brass Floor Lamp - Reading Light | Ambrelle](https://ambrelle.co.uk/products/alin-brass-and-bronze-pleated-floor-lamp): Brass floor lamp for living rooms and reading nooks. Shop the Alin Brass and Bronze Pleated Floor Lamp with free US shipping.
-  Updated: 2026-11-19T18:39:40Z
+  Updated: 2026-12-16T20:35:23Z
   Vendor: Ambrelle
   Product Type: Floor Lamps
   Availability: Available
@@ -194,7 +194,7 @@
     Availability: Available
     Price: $87.99 USD
 - [Norvix Bronze Table Lamp - Soft Bedside Glow | Ambrelle](https://ambrelle.co.uk/products/norvix-bronze-and-stone-table-lamp): Bronze table lamp in cream, stone and bronze finishes for bedrooms and living rooms. Shop the Norvix Bronze and Stone Table Lamp with free US shipping.
-  Updated: 2026-11-19T18:39:52Z
+  Updated: 2026-12-16T20:35:23Z
   Vendor: Ambrelle
   Product Type: Table Lamps
   Availability: Available
@@ -216,14 +216,14 @@
     Image: https://cdn.shopify.com/s/files/1/0983/6658/7153/files/ktlp-010.jpg?v=1795070376
     Price: $16.99 USD
 - [Yartal Jute Pendant Light - Warm Overhead Glow | Ambrelle](https://ambrelle.co.uk/products/yartal-double-tier-jute-pendant-light): Jute pendant light in natural finish for kitchen islands and dining rooms. Shop the Yartal Double Tier Jute Pendant Light with free US shipping.
-  Updated: 2026-11-19T18:39:46Z
+  Updated: 2026-12-16T20:35:23Z
   Vendor: Ambrelle
   Product Type: Pendant Lights
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0983/6658/7153/files/DiningRoomII_23338-4Chairs-OpenDoor-SITECROP_2.jpg?v=1795070379
   Price: $50.99 USD
 - [Valven Brass Flush Mount Light - Soft Glow | Ambrelle](https://ambrelle.co.uk/products/valven-brass-and-glass-flush-mount-light): Brass flush mount light for hallways and bedrooms. Shop the Valven Brass and Glass Flush Mount Light with free US shipping.
-  Updated: 2026-11-19T18:40:05Z
+  Updated: 2026-12-16T20:35:24Z
   Vendor: Ambrelle
   Product Type: Flush Mount Ceiling Lights
   Availability: Available
@@ -242,7 +242,7 @@
     Availability: Available
     Price: $50.99 USD
 - [Temrin Brass Wall Sconce - Warm Wall Glow | Ambrelle](https://ambrelle.co.uk/products/temrin-brass-and-bronze-wall-sconce): Brass wall sconce for hallways and bedrooms. Shop the Temrin Brass and Bronze Wall Sconce with free US shipping.
-  Updated: 2026-11-21T15:53:00Z
+  Updated: 2026-12-16T20:35:24Z
   Vendor: Ambrelle
   Product Type: Wall Sconces
   Availability: Available
@@ -264,7 +264,7 @@
     Image: https://cdn.shopify.com/s/files/1/0983/6658/7153/files/38-H223101-SWH.jpg?v=1795070381
     Price: $31.99 USD
 - [Alin Brass Pendant Light - Warm Overhead Glow | Ambrelle](https://ambrelle.co.uk/products/alin-brass-and-bronze-pleated-pendant-light): Brass pendant light for kitchen islands and dining rooms. Shop the Alin Brass and Bronze Pleated Pendant Light with free US shipping.
-  Updated: 2026-11-19T18:40:07Z
+  Updated: 2026-12-16T20:35:24Z
   Vendor: Ambrelle
   Product Type: Pendant Lights
   Availability: Available
@@ -298,7 +298,7 @@
     Availability: Available
     Price: $75.99 USD
 - [Vernex Ceramic Table Lamp - Soft Bedside Glow | Ambrelle](https://ambrelle.co.uk/products/vernex-ceramic-and-stone-linear-table-lamp): Ceramic table lamp in stone and tan finishes for bedrooms and living rooms. Shop the Vernex Ceramic and Stone Linear Table Lamp with free US shipping.
-  Updated: 2026-11-21T14:01:26Z
+  Updated: 2026-12-16T20:35:24Z
   Vendor: Ambrelle
   Product Type: Table Lamps
   Availability: Available
@@ -312,7 +312,7 @@
     Image: https://cdn.shopify.com/s/files/1/0983/6658/7153/files/vivienne-table-lamp-tan_1564991625_6f98d6cf-ff0c-4f68-ba79-83bdd470ad66.jpg?v=1795070386
     Price: $43.99 USD
 - [Seldos Marble Table Lamp - Soft Bedside Glow | Ambrelle](https://ambrelle.co.uk/products/seldos-marble-and-stone-globe-table-lamp): Marble table lamp for bedrooms and living rooms. Shop the Seldos Marble and Stone Globe Table Lamp with free US shipping.
-  Updated: 2026-11-19T18:39:54Z
+  Updated: 2026-12-16T20:35:25Z
   Vendor: Ambrelle
   Product Type: Table Lamps
   Availability: Available
@@ -329,14 +329,14 @@
     Availability: Available
     Price: $50.99 USD
 - [Raloth Modern Chandelier - Statement Light | Ambrelle](https://ambrelle.co.uk/products/raloth-black-chandelier): Modern chandelier in black finish for dining rooms and entryways. Shop the Raloth Black Chandelier with free US shipping.
-  Updated: 2026-11-19T18:39:57Z
+  Updated: 2026-12-16T20:35:25Z
   Vendor: Ambrelle
   Product Type: Chandeliers
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0983/6658/7153/files/HidaraRugDiningRoom_3819_1_-SITECROP_500x650_crop_center.progressive_81123cee-032c-45e1-b027-52f2aa890427.jpg?v=1795070389
   Price: $26.99 USD
 - [Lanlo Brass Wall Sconce - Warm Wall Glow | Ambrelle](https://ambrelle.co.uk/products/lanlo-brass-and-bronze-orb-wall-sconce): Brass wall sconce in brass and bronze finishes for hallways and bedrooms. Shop the Lanlo Brass and Bronze Orb Wall Sconce with free US shipping.
-  Updated: 2026-11-21T18:35:04Z
+  Updated: 2026-12-16T20:35:25Z
   Vendor: Ambrelle
   Product Type: Wall Sconces
   Availability: Available
@@ -350,7 +350,7 @@
     Image: https://cdn.shopify.com/s/files/1/0983/6658/7153/files/KukkaSconcebySarahShermanSamuel_Bronze_A0656447_4255_Product.jpg?v=1795070391
     Price: $37.99 USD
 - [Saltar Brass Table Lamp - Soft Bedside Glow | Ambrelle](https://ambrelle.co.uk/products/saltar-cordless-brass-table-lamp): Brass table lamp for bedrooms and living rooms. Shop the Saltar Cordless Brass Table Lamp with free US shipping.
-  Updated: 2026-11-19T18:39:59Z
+  Updated: 2026-12-16T20:35:25Z
   Vendor: Ambrelle
   Product Type: Table Lamps
   Availability: Available
@@ -368,7 +368,7 @@
     Image: https://cdn.shopify.com/s/files/1/0983/6658/7153/files/Lulu-and-Georgia_WembleyCordlessTableLamp_Blue_Mini_A0659749_0243_product.jpg?v=1795070393
     Price: $24.99 USD
 - [Linsan Modern Table Lamp - Soft Bedside Glow | Ambrelle](https://ambrelle.co.uk/products/linsan-sculptural-table-lamp): Modern table lamp in blue, toffee and ivory finishes for bedrooms and living rooms. Shop the Linsan Sculptural Table Lamp with free US shipping.
-  Updated: 2026-11-19T18:40:05Z
+  Updated: 2026-12-16T20:35:26Z
   Vendor: Ambrelle
   Product Type: Table Lamps
   Availability: Available
@@ -386,7 +386,7 @@
     Image: https://cdn.shopify.com/s/files/1/0983/6658/7153/files/Lulu-and-Georgia_BemandTableLamp_Ivory__A0661922_401_Product.jpg?v=1795070395
     Price: $37.99 USD
 - [Alin Brass Desk Lamp - Soft Bedside Glow | Ambrelle](https://ambrelle.co.uk/products/alin-brass-and-bronze-pleated-desk-lamp): Brass desk lamp for bedrooms and living rooms. Shop the Alin Brass and Bronze Pleated Desk Lamp with free US shipping.
-  Updated: 2026-11-19T18:40:15Z
+  Updated: 2026-12-16T20:35:26Z
   Vendor: Ambrelle
   Product Type: Table Lamps
   Availability: Available
@@ -405,14 +405,14 @@
     Availability: Available
     Price: $31.99 USD
 - [Cornene Linen Flush Mount Light - Soft Glow | Ambrelle](https://ambrelle.co.uk/products/cornene-linen-sculptural-flush-mount-light): Linen flush mount light in ivory finish for hallways and bedrooms. Shop the Cornene Linen Sculptural Flush Mount Light with free US shipping.
-  Updated: 2026-11-19T18:40:16Z
+  Updated: 2026-12-16T20:35:26Z
   Vendor: Ambrelle
   Product Type: Flush Mount Ceiling Lights
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0983/6658/7153/files/Lulu-and-Georgia_22_FlushMount_1910_Site-crop_Lifestyle.jpg?v=1795070399
   Price: $50.99 USD
 - [Halsatte Glass Table Lamp - Soft Bedside Glow | Ambrelle](https://ambrelle.co.uk/products/halsatte-glass-mushroom-table-lamp): Glass table lamp in amber, sky blue and moss finishes for bedrooms and living rooms. Shop the Halsatte Glass Mushroom Table Lamp with free US shipping.
-  Updated: 2026-11-19T18:40:26Z
+  Updated: 2026-12-16T20:35:26Z
   Vendor: Ambrelle
   Product Type: Table Lamps
   Availability: Available
@@ -430,7 +430,7 @@
     Image: https://cdn.shopify.com/s/files/1/0983/6658/7153/files/BobbinTableLamp_Green__A06606540296.jpg?v=1795070401
     Price: $37.99 USD
 - [Caelmil Modern Table Lamp - Soft Bedside Glow | Ambrelle](https://ambrelle.co.uk/products/caelmil-table-lamp): Modern table lamp in black and ivory finishes for bedrooms and living rooms. Shop the Caelmil Table Lamp with free US shipping.
-  Updated: 2026-11-21T22:34:38Z
+  Updated: 2026-12-16T20:35:27Z
   Vendor: Ambrelle
   Product Type: Table Lamps
   Availability: Available
@@ -444,7 +444,7 @@
     Image: https://cdn.shopify.com/s/files/1/0983/6658/7153/files/coulwood9_1_1_1.jpg?v=1795070403
     Price: $50.99 USD
 - [Sorlal Brass Flush Mount Light - Soft Glow | Ambrelle](https://ambrelle.co.uk/products/sorlal-brass-and-bronze-flush-mount-light): Brass flush mount light for hallways and bedrooms. Shop the Sorlal Brass and Bronze Flush Mount Light with free US shipping.
-  Updated: 2026-11-19T18:40:16Z
+  Updated: 2026-12-16T20:35:27Z
   Vendor: Ambrelle
   Product Type: Flush Mount Ceiling Lights
   Availability: Available
@@ -458,7 +458,7 @@
     Image: https://cdn.shopify.com/s/files/1/0983/6658/7153/files/randy-flush-mount-dark-bronze_1564991625_1.jpg?v=1795070404
     Price: $66.99 USD
 - [Alin Brass Chandelier - Dining Room Glow | Ambrelle](https://ambrelle.co.uk/products/alin-brass-and-bronze-pleated-chandelier): Brass chandelier for dining rooms and entryways. Shop the Alin Brass and Bronze Pleated Chandelier with free US shipping.
-  Updated: 2026-11-19T18:40:28Z
+  Updated: 2026-12-16T20:35:27Z
   Vendor: Ambrelle
   Product Type: Chandeliers
   Availability: Available
@@ -492,7 +492,7 @@
     Availability: Available
     Price: $87.99 USD
 - [Ashmitte Brass Pendant Light - Island Light | Ambrelle](https://ambrelle.co.uk/products/ashmitte-brass-cone-pendant-light): Brass pendant light for kitchen islands and dining rooms. Shop the Ashmitte Brass Cone Pendant Light with free US shipping.
-  Updated: 2026-11-19T18:40:18Z
+  Updated: 2026-12-16T20:35:27Z
   Vendor: Ambrelle
   Product Type: Pendant Lights
   Availability: Available
@@ -506,7 +506,7 @@
     Image: https://cdn.shopify.com/s/files/1/0983/6658/7153/files/kloe-pendant-aged-brass-and-cream_2_1564991625_1.jpg?v=1795070409
     Price: $65.99 USD
 - [Soralle Brass Chandelier - Dining Room Glow | Ambrelle](https://ambrelle.co.uk/products/soralle-brass-dome-chandelier): Brass chandelier in sand and burnished brass finishes for dining rooms and entryways. Shop the Soralle Brass Dome Chandelier with free US shipping.
-  Updated: 2026-11-19T18:40:38Z
+  Updated: 2026-12-16T20:35:27Z
   Vendor: Ambrelle
   Product Type: Chandeliers
   Availability: Available
@@ -520,7 +520,7 @@
     Image: https://cdn.shopify.com/s/files/1/0983/6658/7153/files/Lulu-and-Georgia_TalleyChandelier_BurnishedBrass35_Dia_A0659848_product_0001.jpg?v=1795070410
     Price: $113.99 USD
 - [Orra Brass Chandelier - Dining Room Glow | Ambrelle](https://ambrelle.co.uk/products/orra-brass-chandelier): Brass chandelier in cream and brass and black and brass finishes for dining rooms and entryways. Shop the Orra Brass Chandelier with free US shipping.
-  Updated: 2026-11-19T18:40:23Z
+  Updated: 2026-12-16T20:35:28Z
   Vendor: Ambrelle
   Product Type: Chandeliers
   Availability: Available
@@ -542,14 +542,14 @@
     Image: https://cdn.shopify.com/s/files/1/0983/6658/7153/files/F8163-PBR-SBK.jpg?v=1795070412
     Price: $169.99 USD
 - [Salven Modern Chandelier - Dining Room Glow | Ambrelle](https://ambrelle.co.uk/products/salven-chandelier): Modern chandelier for dining rooms and entryways. Shop the Salven Chandelier with free US shipping.
-  Updated: 2026-11-19T18:40:20Z
+  Updated: 2026-12-16T20:35:28Z
   Vendor: Ambrelle
   Product Type: Chandeliers
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0983/6658/7153/files/minna-three-tiered-chandelier_3_1_1564991625_500x650_crop_center.progressive_c4b89149-dcb2-4f15-90f4-903a3ae6e547.jpg?v=1795070413
   Price: $56.99 USD
 - [Salsane Brass Flush Mount Light - Soft Glow | Ambrelle](https://ambrelle.co.uk/products/salsane-brass-and-steel-dome-flush-mount-light): Brass flush mount light for hallways and bedrooms. Shop the Salsane Brass and Steel Dome Flush Mount Light with free US shipping.
-  Updated: 2026-11-19T18:40:22Z
+  Updated: 2026-12-16T20:35:28Z
   Vendor: Ambrelle
   Product Type: Flush Mount Ceiling Lights
   Availability: Available
@@ -627,7 +627,7 @@
     Image: https://cdn.shopify.com/s/files/1/0983/6658/7153/files/7705401-145_ALT2_Product.jpg?v=1795070416
     Price: $31.99 USD
 - [Jormith Leather Pendant Light - Island Light | Ambrelle](https://ambrelle.co.uk/products/jormith-leather-pendant-light): Leather pendant light in natural finish for kitchen islands and dining rooms. Shop the Jormith Leather Pendant Light with free US shipping.
-  Updated: 2026-11-19T18:40:41Z
+  Updated: 2026-12-16T20:35:28Z
   Vendor: Ambrelle
   Product Type: Pendant Lights
   Availability: Available
@@ -641,7 +641,7 @@
     Image: https://cdn.shopify.com/s/files/1/0983/6658/7153/files/TerrenePendantbyElanByrd_Natural_16_Dia_A0657265_074_Product.jpg?v=1795070419
     Price: $37.99 USD
 - [Haldone Brass Semi Flush Mount Light - Soft Glow | Ambrelle](https://ambrelle.co.uk/products/haldone-brass-and-nickel-semi-flush-mount-light): Brass semi flush mount light for hallways and bedrooms. Shop the Haldone Brass and Nickel Semi Flush Mount Light with free US shipping.
-  Updated: 2026-11-19T18:40:28Z
+  Updated: 2026-12-16T20:35:29Z
   Vendor: Ambrelle
   Product Type: Flush Mount Ceiling Lights
   Availability: Available
@@ -667,7 +667,7 @@
     Image: https://cdn.shopify.com/s/files/1/0983/6658/7153/files/dea-semi-flush-mount-polished-nickel-and-navy_1__1564991625_1.jpg?v=1795070420
     Price: $38.99 USD
 - [Salnex Jute Table Lamp - Soft Bedside Glow | Ambrelle](https://ambrelle.co.uk/products/salnex-jute-table-lamp): Jute table lamp in blue and natural finishes for bedrooms and living rooms. Shop the Salnex Jute Table Lamp with free US shipping.
-  Updated: 2026-11-19T18:40:27Z
+  Updated: 2026-12-16T20:35:29Z
   Vendor: Ambrelle
   Product Type: Table Lamps
   Availability: Available
@@ -681,21 +681,21 @@
     Image: https://cdn.shopify.com/s/files/1/0983/6658/7153/files/LS9TENSIONOW.jpg?v=1795070422
     Price: $39.99 USD
 - [Vervix Amber Glass Table Lamp - Warm Task Light | Ambrelle](https://ambrelle.co.uk/products/vervix-mini-cordless-amber-glass-pleated-table-lamp): Amber glass table lamp in amber finish for bedrooms and living rooms. Shop the Vervix Mini Cordless Amber Glass Pleated Table Lamp with free US shipping.
-  Updated: 2026-11-19T18:40:33Z
+  Updated: 2026-12-16T20:35:29Z
   Vendor: Ambrelle
   Product Type: Table Lamps
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0983/6658/7153/files/Lulu-and-Georgia_DF9061_C_Product.jpg?v=1795070424
   Price: $12.99 USD
 - [Vervene Modern Table Lamp - Soft Bedside Glow | Ambrelle](https://ambrelle.co.uk/products/vervene-table-lamp): Modern table lamp for bedrooms and living rooms. Shop the Vervene Table Lamp with free US shipping.
-  Updated: 2026-11-19T18:40:32Z
+  Updated: 2026-12-16T20:35:30Z
   Vendor: Ambrelle
   Product Type: Table Lamps
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0983/6658/7153/files/LivingRoomI_1033-SITECROP.jpg?v=1795070425
   Price: $69.99 USD
 - [Corsath Brass Pendant Light - Warm Overhead Glow | Ambrelle](https://ambrelle.co.uk/products/corsath-brass-and-glass-pendant-light): Brass pendant light for kitchen islands and dining rooms. Shop the Corsath Brass and Glass Pendant Light with free US shipping.
-  Updated: 2026-11-19T18:40:32Z
+  Updated: 2026-12-16T20:35:30Z
   Vendor: Ambrelle
   Product Type: Pendant Lights
   Availability: Available
@@ -713,7 +713,7 @@
     Image: https://cdn.shopify.com/s/files/1/0983/6658/7153/files/ivy-pendant-by-becki-owens-aged-brass_1564991625_1_500x650_crop_center.progressive_5fe28a8a-01fc-4725-bc11-fe0300484c3e.jpg?v=1795070426
     Price: $64.99 USD
 - [Alin Brass Wall Sconce - Warm Wall Glow | Ambrelle](https://ambrelle.co.uk/products/alin-brass-and-bronze-pleated-wall-sconce): Brass wall sconce for hallways and bedrooms. Shop the Alin Brass and Bronze Pleated Wall Sconce with free US shipping.
-  Updated: 2026-11-19T18:40:44Z
+  Updated: 2026-12-16T20:35:30Z
   Vendor: Ambrelle
   Product Type: Wall Sconces
   Availability: Available
@@ -732,28 +732,28 @@
     Availability: Available
     Price: $37.99 USD
 - [Porcelain I 3w LED Bulb - Warm LED Glow | Ambrelle](https://ambrelle.co.uk/products/porcelain-i-3w-led-bulb-set-of-4): Porcelain i 3w led bulb in white finish for pendants and sconces. Shop the Porcelain I 3W LED Bulb Set of 4 with free US shipping.
-  Updated: 2026-11-19T18:40:38Z
+  Updated: 2026-12-16T20:35:30Z
   Vendor: Ambrelle
   Product Type: LED Light Bulbs
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0983/6658/7153/files/Lulu-and-Georgia_porcelain_I_in_table_lamp_lifestyle_2048x2048_99da3dc2-8ed9-4d96-8193-9061fbc05b5f_Product.jpg?v=1795070431
   Price: $8.99 USD
 - [Sella Fluted Glass Chandelier - Dining Room Glow | Ambrelle](https://ambrelle.co.uk/products/sella-fluted-glass-and-wood-fluted-chandelier): Fluted glass chandelier in chocolate finish for dining rooms and entryways. Shop the Sella Fluted Glass and Wood Fluted Chandelier with free US shipping.
-  Updated: 2026-11-21T16:10:45Z
+  Updated: 2026-12-16T20:35:30Z
   Vendor: Ambrelle
   Product Type: Chandeliers
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0983/6658/7153/files/Lulu-and-Georgia_NaraChandelierbyAimeeSong_Chocolate_42.5_Dia_A0660173_580_Product.jpg?v=1795070432
   Price: $125.99 USD
 - [Calralle Modern Flush Mount Light - Soft Glow | Ambrelle](https://ambrelle.co.uk/products/calralle-flush-mount-light): Modern flush mount light for hallways and bedrooms. Shop the Calralle Flush Mount Light with free US shipping.
-  Updated: 2026-11-19T18:40:40Z
+  Updated: 2026-12-16T20:35:31Z
   Vendor: Ambrelle
   Product Type: Flush Mount Ceiling Lights
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0983/6658/7153/files/cher-ceiling-lamp-white_1564991625_1.jpg?v=1795070433
   Price: $29.99 USD
 - [Linvene Brass Chandelier - Dining Room Glow | Ambrelle](https://ambrelle.co.uk/products/linvene-brass-and-bronze-chandelier): Brass chandelier for dining rooms and entryways. Shop the Linvene Brass and Bronze Chandelier with free US shipping.
-  Updated: 2026-11-19T18:40:41Z
+  Updated: 2026-12-16T20:35:31Z
   Vendor: Ambrelle
   Product Type: Chandeliers
   Availability: Available
@@ -771,28 +771,28 @@
     Image: https://cdn.shopify.com/s/files/1/0983/6658/7153/files/16-1337pn.jpg?v=1795070435
     Price: $97.99 USD
 - [Zelnex Modern Flush Mount Light - Soft Glow | Ambrelle](https://ambrelle.co.uk/products/zelnex-flush-mount-light): Modern flush mount light for hallways and bedrooms. Shop the Zelnex Flush Mount Light with free US shipping.
-  Updated: 2026-11-19T18:40:49Z
+  Updated: 2026-12-16T20:35:31Z
   Vendor: Ambrelle
   Product Type: Flush Mount Ceiling Lights
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0983/6658/7153/files/harissa-flush-mount-opal-glossy-glass-and-aged-brass_9080efa9-414b-4ee0-96f9-b67c8c70e96a.jpg?v=1795070436
   Price: $28.99 USD
 - [Pramine Wishbone Floor Lamp - Reading Light | Ambrelle](https://ambrelle.co.uk/products/pramine-wishbone-floor-lamp): Wishbone floor lamp for living rooms and reading nooks. Shop the Pramine Wishbone Floor Lamp with free US shipping.
-  Updated: 2026-11-19T18:40:44Z
+  Updated: 2026-12-16T20:35:31Z
   Vendor: Ambrelle
   Product Type: Floor Lamps
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0983/6658/7153/files/lewis-wishbone-floor-lamp-linen_1564991625_2_500x650_crop_center.progressive_69b9f44f-8234-45a9-8226-918b2f62a3d4.jpg?v=1795070438
   Price: $87.99 USD
 - [Ralmil Linen Pendant Light - Warm Overhead Glow | Ambrelle](https://ambrelle.co.uk/products/ralmil-linen-pendant-light): Linen pendant light in ivory and toffee finish for kitchen islands and dining rooms. Shop the Ralmil Linen Pendant Light with free US shipping.
-  Updated: 2026-11-19T18:40:46Z
+  Updated: 2026-12-16T20:35:32Z
   Vendor: Ambrelle
   Product Type: Pendant Lights
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0983/6658/7153/files/Lulu-and_Georgia_1_SolariumDiningRoom_3113_LIFESTYLE.jpg?v=1795070440
   Price: $50.99 USD
 - [Verex Brass Ceiling Fan - Quiet Airflow | Ambrelle](https://ambrelle.co.uk/products/verex-brass-and-nickel-ceiling-fan): Brass ceiling fan for bedrooms and living rooms. Shop the Verex Brass and Nickel Ceiling Fan with free US shipping.
-  Updated: 2026-11-19T18:40:48Z
+  Updated: 2026-12-16T20:35:32Z
   Vendor: Ambrelle
   Product Type: Ceiling Fans
   Availability: Available
@@ -822,21 +822,21 @@
     Image: https://cdn.shopify.com/s/files/1/0983/6658/7153/files/fpd8534bl.jpg?v=1795070442
     Price: $62.99 USD
 - [Veldon Modern Pendant Light - Warm Overhead Glow | Ambrelle](https://ambrelle.co.uk/products/veldon-pendant-light): Modern pendant light for kitchen islands and dining rooms. Shop the Veldon Pendant Light with free US shipping.
-  Updated: 2026-11-19T18:40:49Z
+  Updated: 2026-12-16T20:35:32Z
   Vendor: Ambrelle
   Product Type: Pendant Lights
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0983/6658/7153/files/hpcojt-na_1.jpg?v=1795070444
   Price: $40.99 USD
 - [Gervex Modern Flush Mount Light - Soft Glow | Ambrelle](https://ambrelle.co.uk/products/gervex-flush-mount-light): Modern flush mount light in ivory finish for hallways and bedrooms. Shop the Gervex Flush Mount Light with free US shipping.
-  Updated: 2026-11-19T18:40:51Z
+  Updated: 2026-12-16T20:35:32Z
   Vendor: Ambrelle
   Product Type: Flush Mount Ceiling Lights
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0983/6658/7153/files/Lulu-and-Georgia_1_Bedroom_645_2_Site-crop_Lifestyle.jpg?v=1795070445
   Price: $50.99 USD
 - [Gerrol Brass Wall Sconce - Warm Wall Glow | Ambrelle](https://ambrelle.co.uk/products/gerrol-brass-and-bronze-wall-sconce): Brass wall sconce for hallways and bedrooms. Shop the Gerrol Brass and Bronze Wall Sconce with free US shipping.
-  Updated: 2026-11-19T18:40:54Z
+  Updated: 2026-12-16T20:35:33Z
   Vendor: Ambrelle
   Product Type: Wall Sconces
   Availability: Available
@@ -866,7 +866,7 @@
     Image: https://cdn.shopify.com/s/files/1/0983/6658/7153/files/15-1144R-ORB.jpg?v=1795070447
     Price: $56.99 USD
 - [Lanlo Brass Floor Lamp - Reading Light | Ambrelle](https://ambrelle.co.uk/products/lanlo-brass-and-bronze-floor-lamp): Brass floor lamp in brass and bronze finishes for living rooms and reading nooks. Shop the Lanlo Brass and Bronze Floor Lamp with free US shipping.
-  Updated: 2026-11-19T18:40:54Z
+  Updated: 2026-12-16T20:35:33Z
   Vendor: Ambrelle
   Product Type: Floor Lamps
   Availability: Available
@@ -880,7 +880,7 @@
     Image: https://cdn.shopify.com/s/files/1/0983/6658/7153/files/KukkaFloorLampbySarahShermanSamuel_Bronze_A0656451_4203_Product.jpg?v=1795070448
     Price: $113.99 USD
 - [Temmin Travertine Table Lamp - Soft Bedside Glow | Ambrelle](https://ambrelle.co.uk/products/temmin-travertine-and-stone-tapered-table-lamp): Travertine table lamp in travertine finish for bedrooms and living rooms. Shop the Temmin Travertine and Stone Tapered Table Lamp with free US shipping.
-  Updated: 2026-11-19T18:41:04Z
+  Updated: 2026-12-16T20:35:33Z
   Vendor: Ambrelle
   Product Type: Table Lamps
   Availability: Available
@@ -894,14 +894,14 @@
     Image: https://cdn.shopify.com/s/files/1/0983/6658/7153/files/Lulu-and-Georgia_aga-007_product.jpg?v=1795070451
     Price: $31.99 USD
 - [Lanlane Modern Pendant Light - Island Light | Ambrelle](https://ambrelle.co.uk/products/lanlane-pendant-light): Modern pendant light for kitchen islands and dining rooms. Shop the Lanlane Pendant Light with free US shipping.
-  Updated: 2026-11-19T18:40:57Z
+  Updated: 2026-12-16T20:35:33Z
   Vendor: Ambrelle
   Product Type: Pendant Lights
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0983/6658/7153/files/16-1090blk_500x650_crop_center.progressive_8f1316ba-82d4-4c10-bb8f-88c9e35fa731.jpg?v=1795070452
   Price: $49.99 USD
 - [Zeloth Brass Wall Sconce - Warm Wall Glow | Ambrelle](https://ambrelle.co.uk/products/zeloth-brass-and-bronze-wall-sconce): Brass wall sconce in bronze and burnished brass finishes for hallways and bedrooms. Shop the Zeloth Brass and Bronze Wall Sconce with free US shipping.
-  Updated: 2026-11-21T18:24:10Z
+  Updated: 2026-12-16T20:35:34Z
   Vendor: Ambrelle
   Product Type: Wall Sconces
   Availability: Available
@@ -921,7 +921,7 @@
     Availability: Available
     Price: $37.99 USD
 - [Caelnel Brass Chandelier - Dining Room Glow | Ambrelle](https://ambrelle.co.uk/products/caelnel-linear-brass-and-bronze-chandelier): Brass chandelier in brass and bronze finishes for dining rooms and entryways. Shop the Caelnel Linear Brass and Bronze Chandelier with free US shipping.
-  Updated: 2026-11-19T18:41:02Z
+  Updated: 2026-12-16T20:35:34Z
   Vendor: Ambrelle
   Product Type: Chandeliers
   Availability: Available
@@ -935,7 +935,7 @@
     Image: https://cdn.shopify.com/s/files/1/0983/6658/7153/files/MatthewsLinearChandelier-Bronze___A0658291_0139_de29c4b2-b0dc-4798-bc1c-f60de3ff3cd2.jpg?v=1795070455
     Price: $50.99 USD
 - [Caelnel Brass Table Lamp - Soft Bedside Glow | Ambrelle](https://ambrelle.co.uk/products/caelnel-brass-and-bronze-table-lamp): Brass table lamp in brass and bronze finishes for bedrooms and living rooms. Shop the Caelnel Brass and Bronze Table Lamp with free US shipping.
-  Updated: 2026-11-21T14:39:32Z
+  Updated: 2026-12-16T20:35:34Z
   Vendor: Ambrelle
   Product Type: Table Lamps
   Availability: Available
@@ -949,14 +949,14 @@
     Image: https://cdn.shopify.com/s/files/1/0983/6658/7153/files/Lulu-and-Georgia_MatthewsFloorLamp_Bronze__A0659847_0101_product_c9adc7fc-20c3-4ce0-ae76-ee970fb4416c.jpg?v=1795070457
     Price: $18.99 USD
 - [Valsas Brass Chandelier - Dining Room Glow | Ambrelle](https://ambrelle.co.uk/products/valsas-brass-and-glass-pleated-chandelier): Brass chandelier in antique brass finish for dining rooms and entryways. Shop the Valsas Brass and Glass Pleated Chandelier with free US shipping.
-  Updated: 2026-11-19T18:41:07Z
+  Updated: 2026-12-16T20:35:34Z
   Vendor: Ambrelle
   Product Type: Chandeliers
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0983/6658/7153/files/Lulu-and-Georgia_5_SmallSpace-BanquetteDining_346_Site-crop_Lifestyle_a2d3e264-d93f-4eb7-b4d9-6985691a33bb.jpg?v=1795070459
   Price: $87.99 USD
 - [Geran Modern Table Lamp - Soft Bedside Glow | Ambrelle](https://ambrelle.co.uk/products/geran-table-lamp): Modern table lamp in graystone and moonstone finishes for bedrooms and living rooms. Shop the Geran Table Lamp with free US shipping.
-  Updated: 2026-11-19T18:41:06Z
+  Updated: 2026-12-16T20:35:35Z
   Vendor: Ambrelle
   Product Type: Table Lamps
   Availability: Available
@@ -969,7 +969,7 @@
     Image: https://cdn.shopify.com/s/files/1/0983/6658/7153/files/keyana-table-lamp-moonstone_1_4cc9421c-c45d-4043-ac9b-e701f522e829.jpg?v=1795070461
     Price: $67.99 USD
 - [Aldolle Brass Chandelier - Dining Room Glow | Ambrelle](https://ambrelle.co.uk/products/aldolle-brass-globe-chandelier): Brass chandelier in aged brass finish for dining rooms and entryways. Shop the Aldolle Brass Globe Chandelier with free US shipping.
-  Updated: 2026-11-19T18:41:09Z
+  Updated: 2026-12-16T20:35:35Z
   Vendor: Ambrelle
   Product Type: Chandeliers
   Availability: Available
@@ -983,21 +983,21 @@
     Image: https://cdn.shopify.com/s/files/1/0983/6658/7153/files/H772806-AGB-001.jpg?v=1795070462
     Price: $146.99 USD
 - [Torille Brass Flush Mount Light - Soft Glow | Ambrelle](https://ambrelle.co.uk/products/torille-brass-flush-mount-light): Brass flush mount light in burnished brass finish for hallways and bedrooms. Shop the Torille Brass Flush Mount Light with free US shipping.
-  Updated: 2026-11-19T18:41:10Z
+  Updated: 2026-12-16T20:35:35Z
   Vendor: Ambrelle
   Product Type: Flush Mount Ceiling Lights
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0983/6658/7153/files/Lulu-and-Georgia_18_LoungerVignettell_1218_Site-Crop_Lifestyle.jpg?v=1795070464
   Price: $50.99 USD
 - [Porcelain III 6w LED Bulb - Warm LED Glow | Ambrelle](https://ambrelle.co.uk/products/porcelain-iii-6w-led-bulb-set-of-2): Porcelain iii 6w led bulb for pendants and sconces. Shop the Porcelain III 6W LED Bulb Set of 2 with free US shipping.
-  Updated: 2026-11-19T18:41:12Z
+  Updated: 2026-12-16T20:35:35Z
   Vendor: Ambrelle
   Product Type: LED Light Bulbs
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0983/6658/7153/files/porc-iii-set-duo-mp-01-us_lifestyle_3.jpg?v=1795070465
   Price: $9.99 USD
 - [Marnan Wicker Pendant Light - Warm Overhead Glow | Ambrelle](https://ambrelle.co.uk/products/marnan-wicker-pendant-light): Wicker pendant light in natural finish for kitchen islands and dining rooms. Shop the Marnan Wicker Pendant Light with free US shipping.
-  Updated: 2026-11-19T18:41:13Z
+  Updated: 2026-12-16T20:35:36Z
   Vendor: Ambrelle
   Product Type: Pendant Lights
   Availability: Available
@@ -1011,28 +1011,28 @@
     Image: https://cdn.shopify.com/s/files/1/0983/6658/7153/files/OchoaPendantLight_A0655694_0522_1.jpg?v=1795070468
     Price: $25.99 USD
 - [Jormith Rattan Table Lamp - Soft Bedside Glow | Ambrelle](https://ambrelle.co.uk/products/jormith-rattan-and-leather-table-lamp): Rattan table lamp in natural finish for bedrooms and living rooms. Shop the Jormith Rattan and Leather Table Lamp with free US shipping.
-  Updated: 2026-11-19T18:41:18Z
+  Updated: 2026-12-16T20:35:36Z
   Vendor: Ambrelle
   Product Type: Table Lamps
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0983/6658/7153/files/Lulu-and-Georgia_18_BedroomIVignettes37_SITE-CROP_LIFESTYLE.jpg?v=1795070471
   Price: $37.99 USD
 - [Davette Bronze Flush Mount Light - Soft Glow | Ambrelle](https://ambrelle.co.uk/products/davette-bronze-and-frosted-glass-flush-mount-light): Bronze flush mount light in bronze finish for hallways and bedrooms. Shop the Davette Bronze and Frosted Glass Flush Mount Light with free US shipping.
-  Updated: 2026-11-19T18:41:23Z
+  Updated: 2026-12-16T20:35:36Z
   Vendor: Ambrelle
   Product Type: Flush Mount Ceiling Lights
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0983/6658/7153/files/Lulu-and-Georgia_Bedroom-3-311_Site-Crop_LIFESTYLE.jpg?v=1795070473
   Price: $62.99 USD
 - [Rostas Modern Chandelier - Dining Room Glow | Ambrelle](https://ambrelle.co.uk/products/rostas-chandelier): Modern chandelier for dining rooms and entryways. Shop the Rostas Chandelier with free US shipping.
-  Updated: 2026-11-19T18:41:24Z
+  Updated: 2026-12-16T20:35:36Z
   Vendor: Ambrelle
   Product Type: Chandeliers
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0983/6658/7153/files/LivingRoomII_3148-V2FINAL-Coffeetable-SITECROP.jpg?v=1795070476
   Price: $80.99 USD
 - [Verex Brass Ceiling Fan - Air and Light | Ambrelle](https://ambrelle.co.uk/products/verex-brass-and-nickel-ceiling-fan-with-light): Brass ceiling fan for bedrooms and living rooms. Shop the Verex Brass and Nickel Ceiling Fan with Light with free US shipping.
-  Updated: 2026-11-19T18:41:30Z
+  Updated: 2026-12-16T20:35:36Z
   Vendor: Ambrelle
   Product Type: Ceiling Fans
   Availability: Available
@@ -1062,14 +1062,14 @@
     Image: https://cdn.shopify.com/s/files/1/0983/6658/7153/files/fpd8534bs-lk.jpg?v=1795070478
     Price: $87.99 USD
 - [Alrille Brass Floor Lamp - Reading Light | Ambrelle](https://ambrelle.co.uk/products/alrille-brass-floor-lamp): Brass floor lamp in brass finish for living rooms and reading nooks. Shop the Alrille Brass Floor Lamp with free US shipping.
-  Updated: 2026-11-19T18:41:25Z
+  Updated: 2026-12-16T20:35:37Z
   Vendor: Ambrelle
   Product Type: Floor Lamps
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0983/6658/7153/files/Lulu-and-Georgia_ace001-stylesshot_204_product.jpg?v=1795070479
   Price: $24.99 USD
 - [Lanlo Brass Wall Sconce - Soft Wall Light | Ambrelle](https://ambrelle.co.uk/products/lanlo-adjustable-brass-and-bronze-wall-sconce): Brass wall sconce in brass and bronze finishes for hallways and bedrooms. Shop the Lanlo Adjustable Brass and Bronze Wall Sconce with free US shipping.
-  Updated: 2026-11-19T18:41:35Z
+  Updated: 2026-12-16T20:35:37Z
   Vendor: Ambrelle
   Product Type: Wall Sconces
   Availability: Available
@@ -1083,7 +1083,7 @@
     Image: https://cdn.shopify.com/s/files/1/0983/6658/7153/files/KukkaAdjustableSconcebySarahShermanSamuel_Bronze_A0656449_4268_Product.jpg?v=1795070481
     Price: $50.99 USD
 - [Ashmis Brass Wall Sconce - Warm Wall Glow | Ambrelle](https://ambrelle.co.uk/products/ashmis-brass-and-bronze-lantern-wall-sconce): Brass wall sconce for hallways and bedrooms. Shop the Ashmis Brass and Bronze Lantern Wall Sconce with free US shipping.
-  Updated: 2026-11-21T15:28:29Z
+  Updated: 2026-12-16T20:35:37Z
   Vendor: Ambrelle
   Product Type: Wall Sconces
   Availability: Available
@@ -1101,7 +1101,7 @@
     Image: https://cdn.shopify.com/s/files/1/0983/6658/7153/files/h415101b-ob.jpg?v=1795070483
     Price: $38.99 USD
 - [Tornane Modern Table Lamp - Soft Bedside Glow | Ambrelle](https://ambrelle.co.uk/products/tornane-table-lamp): Modern table lamp in natural and gray finishes for bedrooms and living rooms. Shop the Tornane Table Lamp with free US shipping.
-  Updated: 2026-11-19T18:41:32Z
+  Updated: 2026-12-16T20:35:37Z
   Vendor: Ambrelle
   Product Type: Table Lamps
   Availability: Available
@@ -1115,14 +1115,14 @@
     Image: https://cdn.shopify.com/s/files/1/0983/6658/7153/files/studio-table-lamp_2_1564991625_1_c95bf371-bcc0-4623-8b3a-d52590976b9e.jpg?v=1795070485
     Price: $43.99 USD
 - [Bryralle Modern Wall Sconce - Warm Wall Glow | Ambrelle](https://ambrelle.co.uk/products/bryralle-wall-sconce): Modern wall sconce for hallways and bedrooms. Shop the Bryralle Wall Sconce with free US shipping.
-  Updated: 2026-11-19T18:41:34Z
+  Updated: 2026-12-16T20:35:38Z
   Vendor: Ambrelle
   Product Type: Wall Sconces
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0983/6658/7153/files/lilu-wall-sconce-opal-glossy-glass-and-aged-brass-black_1_1_500x650_crop_center.progressive_56ba4ae3-56e7-4360-920c-7a4a239985a4.jpg?v=1795070486
   Price: $23.99 USD
 - [Gervex Modern Pendant Light - Warm Overhead Glow | Ambrelle](https://ambrelle.co.uk/products/gervex-pendant-light): Modern pendant light in ivory finish for kitchen islands and dining rooms. Shop the Gervex Pendant Light with free US shipping.
-  Updated: 2026-11-19T18:41:34Z
+  Updated: 2026-12-16T20:35:38Z
   Vendor: Ambrelle
   Product Type: Pendant Lights
   Availability: Available
@@ -1136,7 +1136,7 @@
     Image: https://cdn.shopify.com/s/files/1/0983/6658/7153/files/Lulu-and-Georgia-SoftPetalDoubleLayerPendantLightbyLollyLolly_Ivory_30W__A06595791199_Product.jpg?v=1795070488
     Price: $75.99 USD
 - [Caelnel Brass Chandelier - Statement Light | Ambrelle](https://ambrelle.co.uk/products/caelnel-brass-and-bronze-chandelier): Brass chandelier in brass and bronze finishes for dining rooms and entryways. Shop the Caelnel Brass and Bronze Chandelier with free US shipping.
-  Updated: 2026-11-19T18:41:36Z
+  Updated: 2026-12-16T20:35:38Z
   Vendor: Ambrelle
   Product Type: Chandeliers
   Availability: Available
@@ -1150,14 +1150,14 @@
     Image: https://cdn.shopify.com/s/files/1/0983/6658/7153/files/MatthewsChandelier-Bronze___A0658289_0108_cfd8c36c-91b1-42e1-be20-67bcd821017e.jpg?v=1795070489
     Price: $62.99 USD
 - [Yartal Jute Pendant Light - Island Light | Ambrelle](https://ambrelle.co.uk/products/yartal-single-tier-jute-pendant-light): Jute pendant light in natural finish for kitchen islands and dining rooms. Shop the Yartal Single Tier Jute Pendant Light with free US shipping.
-  Updated: 2026-11-19T18:41:37Z
+  Updated: 2026-12-16T20:35:38Z
   Vendor: Ambrelle
   Product Type: Pendant Lights
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0983/6658/7153/files/ValarSingleTierPendantLight_A0655692_0528_1.jpg?v=1795070491
   Price: $37.99 USD
 - [Pravex Ceramic Wall Sconce - Warm Wall Glow | Ambrelle](https://ambrelle.co.uk/products/pravex-ceramic-wall-sconce): Ceramic wall sconce in ivory finish for hallways and bedrooms. Shop the Pravex Ceramic Wall Sconce with free US shipping.
-  Updated: 2026-11-19T18:41:42Z
+  Updated: 2026-12-16T20:35:39Z
   Vendor: Ambrelle
   Product Type: Wall Sconces
   Availability: Available
@@ -1171,14 +1171,14 @@
     Image: https://cdn.shopify.com/s/files/1/0983/6658/7153/files/H691102-AGB.jpg?v=1795070492
     Price: $25.99 USD
 - [Fensas Brass Wall Sconce - Warm Wall Glow | Ambrelle](https://ambrelle.co.uk/products/fensas-brass-and-linen-wall-sconce): Brass wall sconce in satin brass finish for hallways and bedrooms. Shop the Fensas Brass and Linen Wall Sconce with free US shipping.
-  Updated: 2026-11-19T18:41:41Z
+  Updated: 2026-12-16T20:35:39Z
   Vendor: Ambrelle
   Product Type: Wall Sconces
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0983/6658/7153/files/Lulu-and-Georgia_18_ConsoleVignette_6706_LIFESTYLE_Site-Crop_LIFESTYLE.jpg?v=1795070495
   Price: $18.99 USD
 - [Islotte Walnut Table Lamp - Soft Bedside Glow | Ambrelle](https://ambrelle.co.uk/products/islotte-cordless-walnut-table-lamp): Walnut table lamp in natural, cream and navy finishes for bedrooms and living rooms. Shop the Islotte Cordless Walnut Table Lamp with free US shipping.
-  Updated: 2026-11-19T18:41:43Z
+  Updated: 2026-12-16T20:35:39Z
   Vendor: Ambrelle
   Product Type: Table Lamps
   Availability: Available
@@ -1200,7 +1200,7 @@
     Image: https://cdn.shopify.com/s/files/1/0983/6658/7153/files/Lulu-and-Georgia_1003091-FRONT01-LIGHTOFF_Product.jpg?v=1795070496
     Price: $24.99 USD
 - [Delvis Concrete Table Lamp - Soft Bedside Glow | Ambrelle](https://ambrelle.co.uk/products/delvis-concrete-table-lamp): Concrete table lamp for bedrooms and living rooms. Shop the Delvis Concrete Table Lamp with free US shipping.
-  Updated: 2026-11-19T18:41:43Z
+  Updated: 2026-12-16T20:35:39Z
   Vendor: Ambrelle
   Product Type: Table Lamps
   Availability: Available
@@ -1230,7 +1230,7 @@
     Image: https://cdn.shopify.com/s/files/1/0983/6658/7153/files/FS-KT1331MMBW1.jpg?v=1795070497
     Price: $37.99 USD
 - [Sornel Brass Chandelier - Dining Room Glow | Ambrelle](https://ambrelle.co.uk/products/sornel-brass-chandelier): Brass chandelier for dining rooms and entryways. Shop the Sornel Brass Chandelier with free US shipping.
-  Updated: 2026-11-19T18:41:46Z
+  Updated: 2026-12-16T20:35:40Z
   Vendor: Ambrelle
   Product Type: Chandeliers
   Availability: Available
@@ -1244,7 +1244,7 @@
     Image: https://cdn.shopify.com/s/files/1/0983/6658/7153/files/alexane-chandelier-aged-brass_1_1564991625_1.jpg?v=1795070499
     Price: $125.99 USD
 - [Soralle Brass Chandelier - Statement Light | Ambrelle](https://ambrelle.co.uk/products/soralle-linear-brass-dome-chandelier): Brass chandelier in sand and burnished brass finishes for dining rooms and entryways. Shop the Soralle Linear Brass Dome Chandelier with free US shipping.
-  Updated: 2026-11-19T18:41:47Z
+  Updated: 2026-12-16T20:35:40Z
   Vendor: Ambrelle
   Product Type: Chandeliers
   Availability: Available
@@ -1258,14 +1258,14 @@
     Image: https://cdn.shopify.com/s/files/1/0983/6658/7153/files/Lulu-and-Georgia_TalleyLinearChandelier_BurnishedBrass57_Dia_A0659849_product_0001.jpg?v=1795070500
     Price: $75.99 USD
 - [Alol Modern Pendant Light - Warm Overhead Glow | Ambrelle](https://ambrelle.co.uk/products/alol-pendant-light): Modern pendant light for kitchen islands and dining rooms. Shop the Alol Pendant Light with free US shipping.
-  Updated: 2026-11-19T18:41:49Z
+  Updated: 2026-12-16T20:35:40Z
   Vendor: Ambrelle
   Product Type: Pendant Lights
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0983/6658/7153/files/hpmajt-na_500x650_crop_center.progressive_135ee2b8-d257-47cc-9015-b2f8401653fc.jpg?v=1795070502
   Price: $44.99 USD
 - [Ashnene Wicker Wall Sconce - Warm Wall Glow | Ambrelle](https://ambrelle.co.uk/products/ashnene-wicker-wall-sconce): Wicker wall sconce in black and natural finishes for hallways and bedrooms. Shop the Ashnene Wicker Wall Sconce with free US shipping.
-  Updated: 2026-11-19T18:41:50Z
+  Updated: 2026-12-16T20:35:40Z
   Vendor: Ambrelle
   Product Type: Wall Sconces
   Availability: Available
@@ -1279,7 +1279,7 @@
     Image: https://cdn.shopify.com/s/files/1/0983/6658/7153/files/KalaniSconce-Natural_A0655192-96.jpg?v=1795070504
     Price: $24.99 USD
 - [Eler Rattan Table Lamp - Soft Bedside Glow | Ambrelle](https://ambrelle.co.uk/products/eler-rattan-drum-table-lamp): Rattan table lamp in natural, brown and black finishes for bedrooms and living rooms. Shop the Eler Rattan Drum Table Lamp with free US shipping.
-  Updated: 2026-11-19T18:41:52Z
+  Updated: 2026-12-16T20:35:41Z
   Vendor: Ambrelle
   Product Type: Table Lamps
   Availability: Available
@@ -1325,21 +1325,21 @@
     Image: https://cdn.shopify.com/s/files/1/0983/6658/7153/files/Lulu-and-Georgia_1005002-FRONT01-LIGHTOFF_Product.jpg?v=1795070506
     Price: $37.99 USD
 - [Lanta Ceramic Table Lamp - Soft Bedside Glow | Ambrelle](https://ambrelle.co.uk/products/lanta-ceramic-and-linen-sculptural-table-lamp): Ceramic table lamp in ivory finish for bedrooms and living rooms. Shop the Lanta Ceramic and Linen Sculptural Table Lamp with free US shipping.
-  Updated: 2026-11-19T18:41:56Z
+  Updated: 2026-12-16T20:35:41Z
   Vendor: Ambrelle
   Product Type: Table Lamps
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0983/6658/7153/files/Lulu-and-Georgia_23_AccentChair_3754_Site-Crop_Lifestyle.jpg?v=1795070509
   Price: $50.99 USD
 - [Belvene Modern Pendant Light - Island Light | Ambrelle](https://ambrelle.co.uk/products/belvene-pendant-light): Modern pendant light in white finish for kitchen islands and dining rooms. Shop the Belvene Pendant Light with free US shipping.
-  Updated: 2026-11-19T18:41:58Z
+  Updated: 2026-12-16T20:35:41Z
   Vendor: Ambrelle
   Product Type: Pendant Lights
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0983/6658/7153/files/Lulu-and-Georgia_DiningII-126_Site-Crops_Lifestyle_2.jpg?v=1795070510
   Price: $87.99 USD
 - [Vellone Brass Desk Lamp - Soft Bedside Glow | Ambrelle](https://ambrelle.co.uk/products/vellone-brass-and-bronze-desk-lamp): Brass desk lamp for bedrooms and living rooms. Shop the Vellone Brass and Bronze Desk Lamp with free US shipping.
-  Updated: 2026-11-19T18:41:57Z
+  Updated: 2026-12-16T20:35:41Z
   Vendor: Ambrelle
   Product Type: Table Lamps
   Availability: Available
@@ -1357,7 +1357,7 @@
     Image: https://cdn.shopify.com/s/files/1/0983/6658/7153/files/13-1451pn_2.jpg?v=1795070511
     Price: $50.99 USD
 - [Velone Alabaster Table Lamp - Soft Bedside Glow | Ambrelle](https://ambrelle.co.uk/products/velone-mini-alabaster-and-marble-table-lamp): Alabaster table lamp for bedrooms and living rooms. Shop the Velone Mini Alabaster and Marble Table Lamp with free US shipping.
-  Updated: 2026-11-21T18:33:43Z
+  Updated: 2026-12-16T20:35:42Z
   Vendor: Ambrelle
   Product Type: Table Lamps
   Availability: Available
@@ -1387,7 +1387,7 @@
     Image: https://cdn.shopify.com/s/files/1/0983/6658/7153/files/Lulu-and-Georgia_6000-1048_7_Product.jpg?v=1795070513
     Price: $36.99 USD
 - [Linros Organic Table Lamp - Soft Bedside Glow | Ambrelle](https://ambrelle.co.uk/products/linros-sculptural-table-lamp): Organic table lamp in rose and clay finishes for bedrooms and living rooms. Shop the Linros Sculptural Table Lamp with free US shipping.
-  Updated: 2026-11-19T18:42:01Z
+  Updated: 2026-12-16T20:35:42Z
   Vendor: Ambrelle
   Product Type: Table Lamps
   Availability: Available
@@ -1401,7 +1401,7 @@
     Image: https://cdn.shopify.com/s/files/1/0983/6658/7153/files/RhodesTableLamp_Terracotta_Small_9x9x19.5_A0657240_Product_0705.jpg?v=1795070514
     Price: $31.99 USD
 - [Bryveth Brass Wall Sconce - Warm Wall Glow | Ambrelle](https://ambrelle.co.uk/products/bryveth-brass-and-chrome-globe-wall-sconce): Brass wall sconce for hallways and bedrooms. Shop the Bryveth Brass and Chrome Globe Wall Sconce with free US shipping.
-  Updated: 2026-11-19T18:42:04Z
+  Updated: 2026-12-16T20:35:42Z
   Vendor: Ambrelle
   Product Type: Wall Sconces
   Availability: Available
@@ -1439,14 +1439,14 @@
     Image: https://cdn.shopify.com/s/files/1/0983/6658/7153/files/9084-PC.jpg?v=1795070517
     Price: $90.99 USD
 - [Falrine Modern Table Lamp - Soft Bedside Glow | Ambrelle](https://ambrelle.co.uk/products/falrine-table-lamp): Modern table lamp for bedrooms and living rooms. Shop the Falrine Table Lamp with free US shipping.
-  Updated: 2026-11-19T18:42:03Z
+  Updated: 2026-12-16T20:35:42Z
   Vendor: Ambrelle
   Product Type: Table Lamps
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0983/6658/7153/files/ayla-table-lamp-reggio_92c27ab6-4ffd-489f-b6a0-9f607cc99f3f.jpg?v=1795070518
   Price: $72.99 USD
 - [Lanlo Brass Chandelier - Dining Room Glow | Ambrelle](https://ambrelle.co.uk/products/lanlo-brass-and-bronze-chandelier): Brass chandelier in brass and bronze finishes for dining rooms and entryways. Shop the Lanlo Brass and Bronze Chandelier with free US shipping.
-  Updated: 2026-11-19T18:42:05Z
+  Updated: 2026-12-16T20:35:43Z
   Vendor: Ambrelle
   Product Type: Chandeliers
   Availability: Available
@@ -1460,14 +1460,14 @@
     Image: https://cdn.shopify.com/s/files/1/0983/6658/7153/files/KukkaChandelierbySarahShermanSamuel_Bronze_A06564541_Product_1.jpg?v=1795070519
     Price: $163.99 USD
 - [Caelnan Brass Wall Sconce - Warm Wall Glow | Ambrelle](https://ambrelle.co.uk/products/caelnan-adjustable-brass-wall-sconce): Brass wall sconce in brass finish for hallways and bedrooms. Shop the Caelnan Adjustable Brass Wall Sconce with free US shipping.
-  Updated: 2026-11-19T18:42:07Z
+  Updated: 2026-12-16T20:35:43Z
   Vendor: Ambrelle
   Product Type: Wall Sconces
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0983/6658/7153/files/Lulu-and-Georgia_10_Bedroom10716_ArroyoSconce_NabihaPlatformBed_CurrentsRug_PadenNightstand_2_SITE-CROP_LIFESTYLE.jpg?v=1795070521
   Price: $37.99 USD
 - [Soralle Brass Wall Sconce - Warm Wall Glow | Ambrelle](https://ambrelle.co.uk/products/soralle-brass-dome-wall-sconce): Brass wall sconce in sand and burnished brass finishes for hallways and bedrooms. Shop the Soralle Brass Dome Wall Sconce with free US shipping.
-  Updated: 2026-11-19T18:42:10Z
+  Updated: 2026-12-16T20:35:43Z
   Vendor: Ambrelle
   Product Type: Wall Sconces
   Availability: Available
@@ -1481,7 +1481,7 @@
     Image: https://cdn.shopify.com/s/files/1/0983/6658/7153/files/Lulu-and-Georgia_TalleySconce_BurnishedBrass_A0659850_product_0042.jpg?v=1795070522
     Price: $31.99 USD
 - [Vervi Brass Wall Sconce - Warm Wall Glow | Ambrelle](https://ambrelle.co.uk/products/vervi-round-brass-and-nickel-globe-wall-sconce): Brass wall sconce for hallways and bedrooms. Shop the Vervi Round Brass and Nickel Globe Wall Sconce with free US shipping.
-  Updated: 2026-11-19T18:42:10Z
+  Updated: 2026-12-16T20:35:43Z
   Vendor: Ambrelle
   Product Type: Wall Sconces
   Availability: Available
@@ -1495,35 +1495,35 @@
     Image: https://cdn.shopify.com/s/files/1/0983/6658/7153/files/1602-PN-002.jpg?v=1795070524
     Price: $54.99 USD
 - [Marro Travertine Table Lamp - Soft Bedside Glow | Ambrelle](https://ambrelle.co.uk/products/marro-travertine-and-stone-table-lamp): Travertine table lamp in travertine finish for bedrooms and living rooms. Shop the Marro Travertine and Stone Table Lamp with free US shipping.
-  Updated: 2026-11-19T18:42:16Z
+  Updated: 2026-12-16T20:35:44Z
   Vendor: Ambrelle
   Product Type: Table Lamps
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0983/6658/7153/files/Lulu-and-Georiga_3_BedroomII_3020_Site-Crop_LIFESTYLE.jpg?v=1795070525
   Price: $50.99 USD
 - [Lanne Modern Wall Sconce - Warm Wall Glow | Ambrelle](https://ambrelle.co.uk/products/lanne-wall-sconce): Modern wall sconce for hallways and bedrooms. Shop the Lanne Wall Sconce with free US shipping.
-  Updated: 2026-11-19T18:42:12Z
+  Updated: 2026-12-16T20:35:44Z
   Vendor: Ambrelle
   Product Type: Wall Sconces
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0983/6658/7153/files/hannahsideboard_zehrarug_tundraplate_zoebios_2.jpg?v=1795070527
   Price: $21.99 USD
 - [Bryralle Modern Wall Sconce - Soft Wall Light | Ambrelle](https://ambrelle.co.uk/products/bryralle-2-wall-sconce): Modern wall sconce for hallways and bedrooms. Shop the Bryralle 2 Wall Sconce with free US shipping.
-  Updated: 2026-11-19T18:42:16Z
+  Updated: 2026-12-16T20:35:44Z
   Vendor: Ambrelle
   Product Type: Wall Sconces
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0983/6658/7153/files/h344102a-agb-bk_1.jpg?v=1795070529
   Price: $35.99 USD
 - [Gernene Bronze Floor Lamp - Reading Light | Ambrelle](https://ambrelle.co.uk/products/gernene-bronze-fluted-floor-lamp): Bronze floor lamp in bronze finish for living rooms and reading nooks. Shop the Gernene Bronze Fluted Floor Lamp with free US shipping.
-  Updated: 2026-11-19T18:42:17Z
+  Updated: 2026-12-16T20:35:44Z
   Vendor: Ambrelle
   Product Type: Floor Lamps
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0983/6658/7153/files/SSSHOTEL_Site-Crops_Lifestyle-17.jpg?v=1795070530
   Price: $113.99 USD
 - [Gerrol Brass Floor Lamp - Reading Light | Ambrelle](https://ambrelle.co.uk/products/gerrol-brass-and-bronze-floor-lamp): Brass floor lamp for living rooms and reading nooks. Shop the Gerrol Brass and Bronze Floor Lamp with free US shipping.
-  Updated: 2026-11-22T00:39:34Z
+  Updated: 2026-12-16T20:35:44Z
   Vendor: Ambrelle
   Product Type: Floor Lamps
   Availability: Available
@@ -1541,7 +1541,7 @@
     Image: https://cdn.shopify.com/s/files/1/0983/6658/7153/files/14-1055pn.jpg?v=1795070531
     Price: $113.99 USD
 - [Caelnel Brass Floor Lamp - Reading Light | Ambrelle](https://ambrelle.co.uk/products/caelnel-brass-and-bronze-floor-lamp): Brass floor lamp in brass and bronze finishes for living rooms and reading nooks. Shop the Caelnel Brass and Bronze Floor Lamp with free US shipping.
-  Updated: 2026-11-21T15:29:56Z
+  Updated: 2026-12-16T20:35:45Z
   Vendor: Ambrelle
   Product Type: Floor Lamps
   Availability: Available
@@ -1555,7 +1555,7 @@
     Image: https://cdn.shopify.com/s/files/1/0983/6658/7153/files/Lulu-and-Georgia_MatthewsFloorLamp_Brass__A0659846_0080_product.jpg?v=1795070534
     Price: $37.99 USD
 - [Salas Bronze Wall Sconce - Warm Wall Glow | Ambrelle](https://ambrelle.co.uk/products/salas-bronze-wall-sconce): Bronze wall sconce in old bronze and white finishes for hallways and bedrooms. Shop the Salas Bronze Wall Sconce with free US shipping.
-  Updated: 2026-11-19T18:42:25Z
+  Updated: 2026-12-16T20:35:45Z
   Vendor: Ambrelle
   Product Type: Wall Sconces
   Availability: Available
@@ -1569,7 +1569,7 @@
     Image: https://cdn.shopify.com/s/files/1/0983/6658/7153/files/paola-sconce-white_1564991625_1_500x650_crop_center.progressive_e9ed4136-b407-49ed-91e0-647913c1feda.jpg?v=1795070536
     Price: $31.99 USD
 - [Sphere I 4w LED Bulb - Warm LED Glow | Ambrelle](https://ambrelle.co.uk/products/sphere-i-4w-led-bulb): Sphere i 4w led bulb in white finish for pendants and sconces. Shop the Sphere I 4W LED Bulb with free US shipping.
-  Updated: 2026-11-21T18:44:39Z
+  Updated: 2026-12-16T20:35:46Z
   Vendor: Ambrelle
   Product Type: LED Light Bulbs
   Availability: Available
@@ -1583,7 +1583,7 @@
     Image: https://cdn.shopify.com/s/files/1/0983/6658/7153/files/Lulu-and-Georgia_Tala-Light-Bulb-SPHR-G50-4W-2000-2800K-E14-MP-4-packshot_Product.jpg?v=1795070537
     Price: $2.99 USD
 - [Lanveth Brass Table Lamp - Soft Bedside Glow | Ambrelle](https://ambrelle.co.uk/products/lanveth-brass-lantern-table-lamp): Brass table lamp in sage, white and black finishes for bedrooms and living rooms. Shop the Lanveth Brass Lantern Table Lamp with free US shipping.
-  Updated: 2026-11-21T23:30:49Z
+  Updated: 2026-12-16T20:35:46Z
   Vendor: Ambrelle
   Product Type: Table Lamps
   Availability: Available
@@ -1617,7 +1617,7 @@
     Image: https://cdn.shopify.com/s/files/1/0983/6658/7153/files/Tala-Muse-Pink-packshot-1_grey_0005_Tala-Muse-Pink-packshot-1_grey.jpg?v=1795070539
     Price: $45.99 USD
 - [Sorras Modern Wall Sconce - Warm Wall Glow | Ambrelle](https://ambrelle.co.uk/products/sorras-outdoor-wall-sconce): Modern wall sconce for hallways and bedrooms. Shop the Sorras Outdoor Wall Sconce with free US shipping.
-  Updated: 2026-11-19T18:42:26Z
+  Updated: 2026-12-16T20:35:46Z
   Vendor: Ambrelle
   Product Type: Wall Sconces
   Availability: Available
@@ -1631,14 +1631,14 @@
     Image: https://cdn.shopify.com/s/files/1/0983/6658/7153/files/b7591_1.jpg?v=1795070540
     Price: $21.99 USD
 - [Malrol Ceramic Table Lamp - Soft Bedside Glow | Ambrelle](https://ambrelle.co.uk/products/malrol-ceramic-and-paper-pleated-table-lamp): Ceramic table lamp in red finish for bedrooms and living rooms. Shop the Malrol Ceramic and Paper Pleated Table Lamp with free US shipping.
-  Updated: 2026-11-19T18:42:30Z
+  Updated: 2026-12-16T20:35:46Z
   Vendor: Ambrelle
   Product Type: Table Lamps
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0983/6658/7153/files/Lulu-and-Georgia_EC1933_F_Product.jpg?v=1795070542
   Price: $22.99 USD
 - [Rossatte Brass Flush Mount Light - Soft Glow | Ambrelle](https://ambrelle.co.uk/products/rossatte-brass-and-nickel-globe-flush-mount-light): Brass flush mount light for hallways and bedrooms. Shop the Rossatte Brass and Nickel Globe Flush Mount Light with free US shipping.
-  Updated: 2026-11-19T18:42:31Z
+  Updated: 2026-12-16T20:35:47Z
   Vendor: Ambrelle
   Product Type: Flush Mount Ceiling Lights
   Availability: Available
@@ -1688,14 +1688,14 @@
     Image: https://cdn.shopify.com/s/files/1/0983/6658/7153/files/KW_Nodes_Flush_PN_PROD1b_KF1021PN.jpg?v=1795070543
     Price: $50.99 USD
 - [Delil Transitional Table Lamp - Warm Task Light | Ambrelle](https://ambrelle.co.uk/products/delil-table-lamp): Transitional table lamp in natural finish for bedrooms and living rooms. Shop the Delil Table Lamp with free US shipping.
-  Updated: 2026-11-19T18:42:33Z
+  Updated: 2026-12-16T20:35:47Z
   Vendor: Ambrelle
   Product Type: Table Lamps
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0983/6658/7153/files/ety001-styleshot_201.jpg?v=1795070544
   Price: $28.99 USD
 - [Talror Modern Wall Sconce - Warm Wall Glow | Ambrelle](https://ambrelle.co.uk/products/talror-double-wall-sconce): Modern wall sconce in white and black trim finishes for hallways and bedrooms. Shop the Talror Double Wall Sconce with free US shipping.
-  Updated: 2026-11-19T18:42:33Z
+  Updated: 2026-12-16T20:35:47Z
   Vendor: Ambrelle
   Product Type: Wall Sconces
   Availability: Available
@@ -1717,14 +1717,14 @@
     Image: https://cdn.shopify.com/s/files/1/0983/6658/7153/files/MagdaleneDoubleSconceBronze_BlackRimShade-12756.jpg?v=1795070546
     Price: $43.99 USD
 - [Porcelain II 6w LED Bulb - Warm LED Glow | Ambrelle](https://ambrelle.co.uk/products/porcelain-ii-6w-led-bulb-set-of-4): Porcelain ii 6w led bulb in white finish for pendants and sconces. Shop the Porcelain II 6W LED Bulb Set of 4 with free US shipping.
-  Updated: 2026-11-19T18:42:33Z
+  Updated: 2026-12-16T20:35:47Z
   Vendor: Ambrelle
   Product Type: LED Light Bulbs
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0983/6658/7153/files/Lulu-and-Georgia_porcelain_II_oak_pendant_home_office_lifestyle_2048x2048_c6b84c29-b518-418a-a301-e2dd1b9be5a3_Product.jpg?v=1795070548
   Price: $13.99 USD
 - [Lorlane Modern Table Lamp - Soft Bedside Glow | Ambrelle](https://ambrelle.co.uk/products/lorlane-table-lamp): Modern table lamp in black, gray and white finishes for bedrooms and living rooms. Shop the Lorlane Table Lamp with free US shipping.
-  Updated: 2026-11-21T17:29:40Z
+  Updated: 2026-12-16T20:35:48Z
   Vendor: Ambrelle
   Product Type: Table Lamps
   Availability: Available
@@ -1742,7 +1742,7 @@
     Image: https://cdn.shopify.com/s/files/1/0983/6658/7153/files/28-l1361-wh.jpg?v=1795070549
     Price: $94.99 USD
 - [Nevsax Brass Ceiling Fan - Quiet Airflow | Ambrelle](https://ambrelle.co.uk/products/nevsax-brass-and-bronze-ceiling-fan-with-light): Brass ceiling fan for bedrooms and living rooms. Shop the Nevsax Brass and Bronze Ceiling Fan with Light with free US shipping.
-  Updated: 2026-11-19T18:42:37Z
+  Updated: 2026-12-16T20:35:48Z
   Vendor: Ambrelle
   Product Type: Ceiling Fans
   Availability: Available
@@ -1769,7 +1769,7 @@
     Availability: Available
     Price: $62.99 USD
 - [Linror Brass Wall Sconce - Warm Wall Glow | Ambrelle](https://ambrelle.co.uk/products/linror-double-brass-and-bronze-wall-sconce): Brass wall sconce in brass and dark bronze finishes for hallways and bedrooms. Shop the Linror Double Brass and Bronze Wall Sconce with free US shipping.
-  Updated: 2026-11-19T18:42:38Z
+  Updated: 2026-12-16T20:35:48Z
   Vendor: Ambrelle
   Product Type: Wall Sconces
   Availability: Available
@@ -1783,7 +1783,7 @@
     Image: https://cdn.shopify.com/s/files/1/0983/6658/7153/files/charlie-double-wall-sconce-dark-bronze_1564991625_1.jpg?v=1795070552
     Price: $72.99 USD
 - [Linsan Modern Pendant Light - Warm Overhead Glow | Ambrelle](https://ambrelle.co.uk/products/linsan-sculptural-pendant-light): Modern pendant light for kitchen islands and dining rooms. Shop the Linsan Sculptural Pendant Light with free US shipping.
-  Updated: 2026-11-19T18:42:38Z
+  Updated: 2026-12-16T20:35:48Z
   Vendor: Ambrelle
   Product Type: Pendant Lights
   Availability: Available
@@ -1800,7 +1800,7 @@
     Image: https://cdn.shopify.com/s/files/1/0983/6658/7153/files/Lulu-and-Georgia_BemandPendant_Ivory__A0661918_881_Product.jpg?v=1795070553
     Price: $62.99 USD
 - [Gerrol Brass Table Lamp - Soft Bedside Glow | Ambrelle](https://ambrelle.co.uk/products/gerrol-brass-and-bronze-table-lamp): Brass table lamp for bedrooms and living rooms. Shop the Gerrol Brass and Bronze Table Lamp with free US shipping.
-  Updated: 2026-11-21T16:15:09Z
+  Updated: 2026-12-16T20:35:49Z
   Vendor: Ambrelle
   Product Type: Table Lamps
   Availability: Available
@@ -1818,14 +1818,14 @@
     Image: https://cdn.shopify.com/s/files/1/0983/6658/7153/files/13-1487pn.jpg?v=1795070554
     Price: $71.99 USD
 - [Sormine Modern Table Lamp - Soft Bedside Glow | Ambrelle](https://ambrelle.co.uk/products/sormine-table-lamp): Modern table lamp for bedrooms and living rooms. Shop the Sormine Table Lamp with free US shipping.
-  Updated: 2026-11-19T18:42:42Z
+  Updated: 2026-12-16T20:35:49Z
   Vendor: Ambrelle
   Product Type: Table Lamps
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0983/6658/7153/files/44-7363_1564991625_1.jpg?v=1795070556
   Price: $46.99 USD
 - [Halvette Brass Wall Sconce - Warm Wall Glow | Ambrelle](https://ambrelle.co.uk/products/halvette-brass-and-nickel-wall-sconce): Brass wall sconce in burnt brass and aged nickel finishes for hallways and bedrooms. Shop the Halvette Brass and Nickel Wall Sconce with free US shipping.
-  Updated: 2026-11-19T18:42:43Z
+  Updated: 2026-12-16T20:35:49Z
   Vendor: Ambrelle
   Product Type: Wall Sconces
   Availability: Available
@@ -1839,7 +1839,7 @@
     Image: https://cdn.shopify.com/s/files/1/0983/6658/7153/files/228503-003_PRM_1.jpg?v=1795070557
     Price: $56.99 USD
 - [Rosoth Brass Wall Sconce - Warm Wall Glow | Ambrelle](https://ambrelle.co.uk/products/rosoth-brass-wall-sconce): Brass wall sconce in black and brass finishes for hallways and bedrooms. Shop the Rosoth Brass Wall Sconce with free US shipping.
-  Updated: 2026-11-19T18:42:45Z
+  Updated: 2026-12-16T20:35:49Z
   Vendor: Ambrelle
   Product Type: Wall Sconces
   Availability: Available
@@ -1853,7 +1853,7 @@
     Image: https://cdn.shopify.com/s/files/1/0983/6658/7153/files/B2502-VGL_1.jpg?v=1795070559
     Price: $39.99 USD
 - [Oran Linen Table Lamp - Soft Bedside Glow | Ambrelle](https://ambrelle.co.uk/products/oran-linen-sculptural-table-lamp): Linen table lamp in beige and black finishes for bedrooms and living rooms. Shop the Oran Linen Sculptural Table Lamp with free US shipping.
-  Updated: 2026-11-19T18:42:46Z
+  Updated: 2026-12-16T20:35:49Z
   Vendor: Ambrelle
   Product Type: Table Lamps
   Availability: Available
@@ -1867,7 +1867,7 @@
     Image: https://cdn.shopify.com/s/files/1/0983/6658/7153/files/tbl-002.jpg?v=1795070560
     Price: $28.99 USD
 - [Vervi Brass Wall Sconce - Soft Wall Light | Ambrelle](https://ambrelle.co.uk/products/vervi-square-brass-and-nickel-globe-wall-sconce): Brass wall sconce for hallways and bedrooms. Shop the Vervi Square Brass and Nickel Globe Wall Sconce with free US shipping.
-  Updated: 2026-11-19T18:42:48Z
+  Updated: 2026-12-16T20:35:50Z
   Vendor: Ambrelle
   Product Type: Wall Sconces
   Availability: Available
@@ -1881,7 +1881,7 @@
     Image: https://cdn.shopify.com/s/files/1/0983/6658/7153/files/RaviSquareSconce2_1.jpg?v=1795070561
     Price: $57.99 USD
 - [Linril Brass Picture Light - Art Display Light | Ambrelle](https://ambrelle.co.uk/products/linril-brass-picture-light): Brass picture light in brass and black finishes for living rooms and hallways. Shop the Linril Brass Picture Light with free US shipping.
-  Updated: 2026-11-19T18:42:50Z
+  Updated: 2026-12-16T20:35:50Z
   Vendor: Ambrelle
   Product Type: Picture Lights
   Availability: Available
@@ -1911,7 +1911,7 @@
     Image: https://cdn.shopify.com/s/files/1/0983/6658/7153/files/47095HB..jpg?v=1795070563
     Price: $56.99 USD
 - [Vellone Brass Floor Lamp - Reading Light | Ambrelle](https://ambrelle.co.uk/products/vellone-brass-and-bronze-floor-lamp): Brass floor lamp for living rooms and reading nooks. Shop the Vellone Brass and Bronze Floor Lamp with free US shipping.
-  Updated: 2026-11-22T00:41:01Z
+  Updated: 2026-12-16T20:35:50Z
   Vendor: Ambrelle
   Product Type: Floor Lamps
   Availability: Available
@@ -1929,7 +1929,7 @@
     Image: https://cdn.shopify.com/s/files/1/0983/6658/7153/files/14-1049_polished-nickel-2.jpg?v=1795070564
     Price: $113.99 USD
 - [Caelnel Brass Pendant Light - Warm Overhead Glow | Ambrelle](https://ambrelle.co.uk/products/caelnel-brass-and-bronze-pendant-light): Brass pendant light for kitchen islands and dining rooms. Shop the Caelnel Brass and Bronze Pendant Light with free US shipping.
-  Updated: 2026-11-21T15:31:02Z
+  Updated: 2026-12-16T20:35:50Z
   Vendor: Ambrelle
   Product Type: Pendant Lights
   Availability: Available
@@ -1943,14 +1943,14 @@
     Image: https://cdn.shopify.com/s/files/1/0983/6658/7153/files/MatthewsPendantLight_Brass_A0655687_0874.jpg?v=1795070566
     Price: $31.99 USD
 - [Ralmil Linen Table Lamp - Soft Bedside Glow | Ambrelle](https://ambrelle.co.uk/products/ralmil-linen-tiered-table-lamp): Linen table lamp in ivory and toffee finish for bedrooms and living rooms. Shop the Ralmil Linen Tiered Table Lamp with free US shipping.
-  Updated: 2026-11-19T18:42:52Z
+  Updated: 2026-12-16T20:35:51Z
   Vendor: Ambrelle
   Product Type: Table Lamps
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0983/6658/7153/files/Lulu-and-Georgia_19_Bedroom3_2259_Lifestyle_8f4da787-3525-4afb-a33d-c668b2dd6898.jpg?v=1795070567
   Price: $37.99 USD
 - [Torro Brass Semi Flush Mount Light - Soft Glow | Ambrelle](https://ambrelle.co.uk/products/torro-brass-and-bronze-semi-flush-mount-light): Brass semi flush mount light for hallways and bedrooms. Shop the Torro Brass and Bronze Semi Flush Mount Light with free US shipping.
-  Updated: 2026-11-22T02:29:47Z
+  Updated: 2026-12-16T20:35:51Z
   Vendor: Ambrelle
   Product Type: Flush Mount Ceiling Lights
   Availability: Available
@@ -1980,14 +1980,14 @@
     Image: https://cdn.shopify.com/s/files/1/0983/6658/7153/files/5559-pn.jpg?v=1795070568
     Price: $251.99 USD
 - [Yarror Linen Table Lamp - Soft Bedside Glow | Ambrelle](https://ambrelle.co.uk/products/yarror-linen-table-lamp): Linen table lamp in black finish for bedrooms and living rooms. Shop the Yarror Linen Table Lamp with free US shipping.
-  Updated: 2026-11-19T18:42:57Z
+  Updated: 2026-12-16T20:35:51Z
   Vendor: Ambrelle
   Product Type: Table Lamps
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0983/6658/7153/files/bst-002.jpg?v=1795070569
   Price: $28.99 USD
 - [Verneth Plaster Wall Sconce - Warm Wall Glow | Ambrelle](https://ambrelle.co.uk/products/verneth-plaster-sculptural-wall-sconce): Plaster wall sconce in white and black finishes for hallways and bedrooms. Shop the Verneth Plaster Sculptural Wall Sconce with free US shipping.
-  Updated: 2026-11-19T18:42:59Z
+  Updated: 2026-12-16T20:35:51Z
   Vendor: Ambrelle
   Product Type: Wall Sconces
   Availability: Available
@@ -2001,7 +2001,7 @@
     Image: https://cdn.shopify.com/s/files/1/0983/6658/7153/files/233289-002_PRM_2.jpg?v=1795070571
     Price: $35.99 USD
 - [Hallatte Linen Floor Lamp - Reading Light | Ambrelle](https://ambrelle.co.uk/products/hallatte-linen-drum-floor-lamp): Linen floor lamp in ebony, natural and white finishes for living rooms and reading nooks. Shop the Hallatte Linen Drum Floor Lamp with free US shipping.
-  Updated: 2026-11-21T18:45:35Z
+  Updated: 2026-12-16T20:35:52Z
   Vendor: Ambrelle
   Product Type: Floor Lamps
   Availability: Available
@@ -2019,14 +2019,14 @@
     Image: https://cdn.shopify.com/s/files/1/0983/6658/7153/files/Lulu-and-Georgia_14-1020WT_1_Product.jpg?v=1795070572
     Price: $132.99 USD
 - [Ashnelle Concrete Table Lamp - Soft Bedside Glow | Ambrelle](https://ambrelle.co.uk/products/ashnelle-concrete-table-lamp): Concrete table lamp in green finish for bedrooms and living rooms. Shop the Ashnelle Concrete Table Lamp with free US shipping.
-  Updated: 2026-11-19T18:43:00Z
+  Updated: 2026-12-16T20:35:52Z
   Vendor: Ambrelle
   Product Type: Table Lamps
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0983/6658/7153/files/frt001-styleshot_202.jpg?v=1795070574
   Price: $31.99 USD
 - [Ashnene Wicker Flush Mount Light - Soft Glow | Ambrelle](https://ambrelle.co.uk/products/ashnene-wicker-flush-mount-light): Wicker flush mount light in black and natural finishes for hallways and bedrooms. Shop the Ashnene Wicker Flush Mount Light with free US shipping.
-  Updated: 2026-11-19T18:43:02Z
+  Updated: 2026-12-16T20:35:52Z
   Vendor: Ambrelle
   Product Type: Flush Mount Ceiling Lights
   Availability: Available
@@ -2040,7 +2040,7 @@
     Image: https://cdn.shopify.com/s/files/1/0983/6658/7153/files/KalaniFlushmount_Natural13_Dia___A0658311_0189.jpg?v=1795070576
     Price: $31.99 USD
 - [Sellatte Modern Wall Sconce - Warm Wall Glow | Ambrelle](https://ambrelle.co.uk/products/sellatte-wall-sconce): Modern wall sconce in white and clear finishes for hallways and bedrooms. Shop the Sellatte Wall Sconce with free US shipping.
-  Updated: 2026-11-21T23:41:57Z
+  Updated: 2026-12-16T20:35:52Z
   Vendor: Ambrelle
   Product Type: Wall Sconces
   Availability: Available
@@ -2070,77 +2070,77 @@
     Image: https://cdn.shopify.com/s/files/1/0983/6658/7153/files/H655102B-PN.jpg?v=1795070577
     Price: $31.99 USD
 - [Isox Ceramic Flush Mount Light - Soft Glow | Ambrelle](https://ambrelle.co.uk/products/isox-ceramic-flush-mount-light): Ceramic flush mount light in white finish for hallways and bedrooms. Shop the Isox Ceramic Flush Mount Light with free US shipping.
-  Updated: 2026-11-19T18:43:07Z
+  Updated: 2026-12-16T20:35:53Z
   Vendor: Ambrelle
   Product Type: Flush Mount Ceiling Lights
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0983/6658/7153/files/Lulu-and-Georgia_18_OttomanGallery_2931_LIFESTYLE.jpg?v=1795070578
   Price: $60.99 USD
 - [Porcelain II 6w LED Bulb - Low Energy Glow | Ambrelle](https://ambrelle.co.uk/products/porcelain-ii-6w-led-bulb-set-of-2): Porcelain ii 6w led bulb for pendants and sconces. Shop the Porcelain II 6W LED Bulb Set of 2 with free US shipping.
-  Updated: 2026-11-19T18:43:05Z
+  Updated: 2026-12-16T20:35:53Z
   Vendor: Ambrelle
   Product Type: LED Light Bulbs
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0983/6658/7153/files/porc-ii-set-duo-mp-01-us_lifestyle_4.jpg?v=1795070579
   Price: $7.99 USD
 - [Galsas Modern Wall Sconce - Warm Wall Glow | Ambrelle](https://ambrelle.co.uk/products/galsas-wall-sconce): Modern wall sconce for hallways and bedrooms. Shop the Galsas Wall Sconce with free US shipping.
-  Updated: 2026-11-19T18:43:07Z
+  Updated: 2026-12-16T20:35:53Z
   Vendor: Ambrelle
   Product Type: Wall Sconces
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0983/6658/7153/files/h382102-agb_bk-alt1_500x650_crop_center.progressive_fcd39285-eb0d-4810-80ac-e888da61237a.jpg?v=1795070581
   Price: $26.99 USD
 - [Galer Wood Table Lamp - Soft Bedside Glow | Ambrelle](https://ambrelle.co.uk/products/galer-wood-and-linen-tapered-table-lamp): Wood table lamp in natural finish for bedrooms and living rooms. Shop the Galer Wood and Linen Tapered Table Lamp with free US shipping.
-  Updated: 2026-11-19T18:43:10Z
+  Updated: 2026-12-16T20:35:53Z
   Vendor: Ambrelle
   Product Type: Table Lamps
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0983/6658/7153/files/Lulu-and-Georgia_NewWomanPortrait_GracelynVase_OdeyaTableLamp_3149_Lifestyle.jpg?v=1795070582
   Price: $22.99 USD
 - [Temron Wicker Flush Mount Light - Soft Glow | Ambrelle](https://ambrelle.co.uk/products/temron-wicker-flush-mount-light): Wicker flush mount light in white finish for hallways and bedrooms. Shop the Temron Wicker Flush Mount Light with free US shipping.
-  Updated: 2026-11-19T18:43:10Z
+  Updated: 2026-12-16T20:35:54Z
   Vendor: Ambrelle
   Product Type: Flush Mount Ceiling Lights
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0983/6658/7153/files/Lulu-and-Georgia_18_BistrotableBathroom_2969_RoundPillows_DoubleSconce_Site-Crop_Lifestyle.jpg?v=1795070583
   Price: $37.99 USD
 - [Ralrix Modern Wall Sconce - Warm Wall Glow | Ambrelle](https://ambrelle.co.uk/products/ralrix-wall-sconce): Modern wall sconce for hallways and bedrooms. Shop the Ralrix Wall Sconce with free US shipping.
-  Updated: 2026-11-21T23:31:59Z
+  Updated: 2026-12-16T20:35:54Z
   Vendor: Ambrelle
   Product Type: Wall Sconces
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0983/6658/7153/files/penrose-dual-wall-sconce-old-bronze_copy_59cee604-fe00-4e58-b3f7-305d1f3a447b.jpg?v=1795070584
   Price: $27.99 USD
 - [Bryix Organic Table Lamp - Soft Bedside Glow | Ambrelle](https://ambrelle.co.uk/products/bryix-sculptural-table-lamp): Organic table lamp in white finish for bedrooms and living rooms. Shop the Bryix Sculptural Table Lamp with free US shipping.
-  Updated: 2026-11-21T23:32:11Z
+  Updated: 2026-12-16T20:35:54Z
   Vendor: Ambrelle
   Product Type: Table Lamps
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0983/6658/7153/files/Lulu-and-Georgia_BedroomIIV2-2368_Site-Crops_Lifestyle_2.jpg?v=1795070586
   Price: $31.99 USD
 - [Velrox Wood Table Lamp - Soft Bedside Glow | Ambrelle](https://ambrelle.co.uk/products/velrox-wood-and-linen-pleated-table-lamp): Wood table lamp in natural finish for bedrooms and living rooms. Shop the Velrox Wood and Linen Pleated Table Lamp with free US shipping.
-  Updated: 2026-11-19T18:43:13Z
+  Updated: 2026-12-16T20:35:54Z
   Vendor: Ambrelle
   Product Type: Table Lamps
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0983/6658/7153/files/Lulu-and-Georgia_Livingl_Site-Crop-2_LIFESTYLE_0af3ba4d-a76f-4143-90d7-602e463bdd60.jpg?v=1795070587
   Price: $22.99 USD
 - [Quini Ceramic Table Lamp - Soft Bedside Glow | Ambrelle](https://ambrelle.co.uk/products/quini-ceramic-and-linen-sculptural-table-lamp): Ceramic table lamp in sage finish for bedrooms and living rooms. Shop the Quini Ceramic and Linen Sculptural Table Lamp with free US shipping.
-  Updated: 2026-11-19T18:43:17Z
+  Updated: 2026-12-16T20:35:55Z
   Vendor: Ambrelle
   Product Type: Table Lamps
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0983/6658/7153/files/Lulu-and-Georgia_10_TableLampVignettes_Saguaro-Table-Lamp_SITE-CROP_LIFESTYLE.jpg?v=1795070589
   Price: $43.99 USD
 - [Dellal Modern Table Lamp - Soft Bedside Glow | Ambrelle](https://ambrelle.co.uk/products/dellal-sculptural-table-lamp): Modern table lamp in cream finish for bedrooms and living rooms. Shop the Dellal Sculptural Table Lamp with free US shipping.
-  Updated: 2026-11-21T14:28:35Z
+  Updated: 2026-12-16T20:35:55Z
   Vendor: Ambrelle
   Product Type: Table Lamps
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0983/6658/7153/files/PTL1222-PBR-CAE.jpg?v=1795070590
   Price: $81.99 USD
 - [A19 LED Filament Bulb - Warm LED Glow | Ambrelle](https://ambrelle.co.uk/products/a19-led-filament-bulb-set-of-4): A19 led filament bulb in clear glass and milk glass finishes for pendants and sconces. Shop the A19 LED Filament Bulb Set of 4 with free US shipping.
-  Updated: 2026-11-19T18:43:22Z
+  Updated: 2026-12-16T20:35:55Z
   Vendor: Ambrelle
   Product Type: LED Light Bulbs
   Availability: Available
@@ -2162,21 +2162,21 @@
     Image: https://cdn.shopify.com/s/files/1/0983/6658/7153/files/862831_8.jpg?v=1795070591
     Price: $8.99 USD
 - [Alen Brass Wall Sconce - Warm Wall Glow | Ambrelle](https://ambrelle.co.uk/products/alen-brass-sculptural-wall-sconce): Brass wall sconce in cream and antique brass finish for hallways and bedrooms. Shop the Alen Brass Sculptural Wall Sconce with free US shipping.
-  Updated: 2026-11-19T18:43:19Z
+  Updated: 2026-12-16T20:35:56Z
   Vendor: Ambrelle
   Product Type: Wall Sconces
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0983/6658/7153/files/Lulu-and-Georgia_5_LivingIV_0019_Site-Crop_Lifestyle_1c90cb5b-66f0-40cb-afbc-f44b48e2039d.jpg?v=1795070592
   Price: $24.99 USD
 - [Pelax Brass Table Lamp - Soft Bedside Glow | Ambrelle](https://ambrelle.co.uk/products/pelax-brass-table-lamp): Brass table lamp in white finish for bedrooms and living rooms. Shop the Pelax Brass Table Lamp with free US shipping.
-  Updated: 2026-11-19T18:43:21Z
+  Updated: 2026-12-16T20:35:56Z
   Vendor: Ambrelle
   Product Type: Table Lamps
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0983/6658/7153/files/Lulu-and-Georgia_BeddingOverhead_0259_Site-Crop_Lifestyle.jpg?v=1795070593
   Price: $57.99 USD
 - [Halotte Fluted Glass Wall Sconce - Wall Glow | Ambrelle](https://ambrelle.co.uk/products/halotte-outdoor-fluted-glass-fluted-wall-sconce): Fluted glass wall sconce in black finish for hallways and bedrooms. Shop the Halotte Outdoor Fluted Glass Fluted Wall Sconce with free US shipping.
-  Updated: 2026-11-19T18:43:23Z
+  Updated: 2026-12-16T20:35:56Z
   Vendor: Ambrelle
   Product Type: Wall Sconces
   Availability: Available
@@ -2194,42 +2194,42 @@
     Image: https://cdn.shopify.com/s/files/1/0983/6658/7153/files/Lulu-and-Georgia_B7393_Product.jpg?v=1795070595
     Price: $46.99 USD
 - [Cornene Linen Wall Sconce - Warm Wall Glow | Ambrelle](https://ambrelle.co.uk/products/cornene-swing-arm-linen-wall-sconce): Linen wall sconce in ivory finish for hallways and bedrooms. Shop the Cornene Swing Arm Linen Wall Sconce with free US shipping.
-  Updated: 2026-11-19T18:43:21Z
+  Updated: 2026-12-16T20:35:56Z
   Vendor: Ambrelle
   Product Type: Wall Sconces
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0983/6658/7153/files/Lulu-and-Georiga_13_SeatingVignette_0330_Site-Crop_LIFESTYLE.jpg?v=1795070596
   Price: $43.99 USD
 - [Ashtar Marble Table Lamp - Soft Bedside Glow | Ambrelle](https://ambrelle.co.uk/products/ashtar-marble-table-lamp): Marble table lamp in brown marble finish for bedrooms and living rooms. Shop the Ashtar Marble Table Lamp with free US shipping.
-  Updated: 2026-11-19T18:43:25Z
+  Updated: 2026-12-16T20:35:57Z
   Vendor: Ambrelle
   Product Type: Table Lamps
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0983/6658/7153/files/Lulu-and-Georiga_12_PDPShootarounds_0257_Site-Crop_LIFESTYLE.jpg?v=1795070597
   Price: $50.99 USD
 - [Linel Modern Table Lamp - Soft Bedside Glow | Ambrelle](https://ambrelle.co.uk/products/linel-table-lamp): Modern table lamp for bedrooms and living rooms. Shop the Linel Table Lamp with free US shipping.
-  Updated: 2026-11-19T18:43:28Z
+  Updated: 2026-12-16T20:35:57Z
   Vendor: Ambrelle
   Product Type: Table Lamps
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0983/6658/7153/files/LS9FELIXAB.jpg?v=1795070599
   Price: $35.99 USD
 - [Velnelle Modern Semi Flush Mount Light | Ambrelle](https://ambrelle.co.uk/products/velnelle-semi-flush-mount-light): Modern semi flush mount light for hallways and bedrooms. Shop the Velnelle Semi Flush Mount Light with free US shipping.
-  Updated: 2026-11-19T18:43:26Z
+  Updated: 2026-12-16T20:35:57Z
   Vendor: Ambrelle
   Product Type: Flush Mount Ceiling Lights
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0983/6658/7153/files/annetta-double-sconce-aged-brass_1_1564991625_1.jpg?v=1795070600
   Price: $63.99 USD
 - [Nertatte Modern Table Lamp - Soft Bedside Glow | Ambrelle](https://ambrelle.co.uk/products/nertatte-table-lamp): Modern table lamp for bedrooms and living rooms. Shop the Nertatte Table Lamp with free US shipping.
-  Updated: 2026-11-19T18:43:29Z
+  Updated: 2026-12-16T20:35:57Z
   Vendor: Ambrelle
   Product Type: Table Lamps
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0983/6658/7153/files/20200219-fad_collection1361-site_crop_04b220a6-6a35-4121-9413-aed6563e0a5c.jpg?v=1795070601
   Price: $66.99 USD
 - [Nerlal Brass Floor Lamp - Reading Light | Ambrelle](https://ambrelle.co.uk/products/nerlal-brass-and-bronze-floor-lamp): Brass floor lamp for living rooms and reading nooks. Shop the Nerlal Brass and Bronze Floor Lamp with free US shipping.
-  Updated: 2026-11-19T18:43:33Z
+  Updated: 2026-12-16T20:35:58Z
   Vendor: Ambrelle
   Product Type: Floor Lamps
   Availability: Available
@@ -2247,28 +2247,28 @@
     Image: https://cdn.shopify.com/s/files/1/0983/6658/7153/files/l1518-pn_1.jpg?v=1795070602
     Price: $105.99 USD
 - [Selta Walnut Floor Lamp - Reading Light | Ambrelle](https://ambrelle.co.uk/products/selta-walnut-sculptural-floor-lamp): Walnut floor lamp in walnut finish for living rooms and reading nooks. Shop the Selta Walnut Sculptural Floor Lamp with free US shipping.
-  Updated: 2026-11-22T00:42:01Z
+  Updated: 2026-12-16T20:35:58Z
   Vendor: Ambrelle
   Product Type: Floor Lamps
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0983/6658/7153/files/Lulu-and-Georgia_17_LivingRoomII_3081_3_Site-Crop_Lifestyle_7f7523be-3607-42c7-85b2-938d29555097.jpg?v=1795070604
   Price: $113.99 USD
 - [Valsa Modern Table Lamp - Soft Bedside Glow | Ambrelle](https://ambrelle.co.uk/products/valsa-mini-table-lamp): Modern table lamp for bedrooms and living rooms. Shop the Valsa Mini Table Lamp with free US shipping.
-  Updated: 2026-11-19T18:43:30Z
+  Updated: 2026-12-16T20:35:58Z
   Vendor: Ambrelle
   Product Type: Table Lamps
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0983/6658/7153/files/edie-table-lamp-white_1564991625_1.jpg?v=1795070605
   Price: $28.99 USD
 - [Caelnan Brass Table Lamp - Soft Bedside Glow | Ambrelle](https://ambrelle.co.uk/products/caelnan-brass-table-lamp): Brass table lamp in brass finish for bedrooms and living rooms. Shop the Caelnan Brass Table Lamp with free US shipping.
-  Updated: 2026-11-21T17:30:23Z
+  Updated: 2026-12-16T20:35:58Z
   Vendor: Ambrelle
   Product Type: Table Lamps
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0983/6658/7153/files/Lulu-and-Georgia_18_BedroomIVignettes20_SITE-CROP_LIFESTYLE.jpg?v=1795070606
   Price: $37.99 USD
 - [Selrix Brass Chandelier - Dining Room Glow | Ambrelle](https://ambrelle.co.uk/products/selrix-linear-brass-drum-chandelier): Brass chandelier in black and brass finishes for dining rooms and entryways. Shop the Selrix Linear Brass Drum Chandelier with free US shipping.
-  Updated: 2026-11-21T22:30:09Z
+  Updated: 2026-12-16T20:35:58Z
   Vendor: Ambrelle
   Product Type: Chandeliers
   Availability: Available
@@ -2282,14 +2282,14 @@
     Image: https://cdn.shopify.com/s/files/1/0983/6658/7153/files/3609306-848_Product.jpg?v=1795070608
     Price: $56.99 USD
 - [Temox Sculptural Table Lamp - Soft Bedside Glow | Ambrelle](https://ambrelle.co.uk/products/temox-sculptural-table-lamp): Sculptural table lamp in sand finish for bedrooms and living rooms. Shop the Temox Sculptural Table Lamp with free US shipping.
-  Updated: 2026-11-19T18:43:41Z
+  Updated: 2026-12-16T20:35:59Z
   Vendor: Ambrelle
   Product Type: Table Lamps
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0983/6658/7153/files/Lulu-and-Georgia_LollyLolly0843_Lifestyle_1.jpg?v=1795070609
   Price: $19.99 USD
 - [Ashnene Wicker Table Lamp - Soft Bedside Glow | Ambrelle](https://ambrelle.co.uk/products/ashnene-mini-wicker-table-lamp): Wicker table lamp in black and natural finishes for bedrooms and living rooms. Shop the Ashnene Mini Wicker Table Lamp with free US shipping.
-  Updated: 2026-11-19T18:43:36Z
+  Updated: 2026-12-16T20:35:59Z
   Vendor: Ambrelle
   Product Type: Table Lamps
   Availability: Available
@@ -2303,14 +2303,14 @@
     Image: https://cdn.shopify.com/s/files/1/0983/6658/7153/files/MatthewsLinearChandelier-Brass___A0658290_0131.jpg?v=1795070611
     Price: $22.99 USD
 - [Delrille Modern Pendant Light - Island Light | Ambrelle](https://ambrelle.co.uk/products/delrille-sculptural-pendant-light): Modern pendant light in white finish for kitchen islands and dining rooms. Shop the Delrille Sculptural Pendant Light with free US shipping.
-  Updated: 2026-11-19T18:43:39Z
+  Updated: 2026-12-16T20:35:59Z
   Vendor: Ambrelle
   Product Type: Pendant Lights
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0983/6658/7153/files/Lulu-and-Georgia_04_Dining1_CanyonBlue_SITE-CROP_LIFESTYLE.jpg?v=1795070612
   Price: $37.99 USD
 - [Belner Brass Pendant Light - Warm Overhead Glow | Ambrelle](https://ambrelle.co.uk/products/belner-brass-and-glass-pendant-light): Brass pendant light for kitchen islands and dining rooms. Shop the Belner Brass and Glass Pendant Light with free US shipping.
-  Updated: 2026-11-21T17:31:46Z
+  Updated: 2026-12-16T20:35:59Z
   Vendor: Ambrelle
   Product Type: Pendant Lights
   Availability: Available
@@ -2324,7 +2324,7 @@
     Image: https://cdn.shopify.com/s/files/1/0983/6658/7153/files/226297-002_FRT_1.jpg?v=1795070613
     Price: $37.99 USD
 - [Marne Brass Wall Sconce - Warm Wall Glow | Ambrelle](https://ambrelle.co.uk/products/marne-brass-and-bronze-wall-sconce): Brass wall sconce in aged brass and old bronze finishes for hallways and bedrooms. Shop the Marne Brass and Bronze Wall Sconce with free US shipping.
-  Updated: 2026-11-19T18:43:40Z
+  Updated: 2026-12-16T20:36:00Z
   Vendor: Ambrelle
   Product Type: Wall Sconces
   Availability: Available
@@ -2338,7 +2338,7 @@
     Image: https://cdn.shopify.com/s/files/1/0983/6658/7153/files/brylynn-scone-aged-bronze_1_1564991625_1.jpg?v=1795070614
     Price: $37.99 USD
 - [Temos Brass Wall Sconce - Warm Wall Glow | Ambrelle](https://ambrelle.co.uk/products/temos-brass-and-bronze-wall-sconce): Brass wall sconce for hallways and bedrooms. Shop the Temos Brass and Bronze Wall Sconce with free US shipping.
-  Updated: 2026-11-21T17:30:28Z
+  Updated: 2026-12-16T20:36:00Z
   Vendor: Ambrelle
   Product Type: Wall Sconces
   Availability: Available
@@ -2356,14 +2356,14 @@
     Image: https://cdn.shopify.com/s/files/1/0983/6658/7153/files/6800-PN.jpg?v=1795070616
     Price: $35.99 USD
 - [Davon Modern Wall Sconce - Warm Wall Glow | Ambrelle](https://ambrelle.co.uk/products/davon-wall-sconce): Modern wall sconce for hallways and bedrooms. Shop the Davon Wall Sconce with free US shipping.
-  Updated: 2026-11-21T19:03:03Z
+  Updated: 2026-12-16T20:36:00Z
   Vendor: Ambrelle
   Product Type: Wall Sconces
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0983/6658/7153/files/55-41-0184_1564991625.jpg?v=1795070617
   Price: $44.99 USD
 - [Temos Brass Chandelier - Dining Room Glow | Ambrelle](https://ambrelle.co.uk/products/temos-brass-and-bronze-chandelier): Brass chandelier for dining rooms and entryways. Shop the Temos Brass and Bronze Chandelier with free US shipping.
-  Updated: 2026-11-19T18:43:44Z
+  Updated: 2026-12-16T20:36:00Z
   Vendor: Ambrelle
   Product Type: Chandeliers
   Availability: Available
@@ -2393,21 +2393,21 @@
     Image: https://cdn.shopify.com/s/files/1/0983/6658/7153/files/6828-PN.jpg?v=1795070619
     Price: $113.99 USD
 - [Calratte Brass Floor Lamp - Reading Light | Ambrelle](https://ambrelle.co.uk/products/calratte-brass-sculptural-floor-lamp): Brass floor lamp for living rooms and reading nooks. Shop the Calratte Brass Sculptural Floor Lamp with free US shipping.
-  Updated: 2026-11-21T18:40:20Z
+  Updated: 2026-12-16T20:36:01Z
   Vendor: Ambrelle
   Product Type: Floor Lamps
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0983/6658/7153/files/Lulu-and-Georgia_4-LivingI-0041_Site-Crop_Lifestyle.jpg?v=1795070620
   Price: $50.99 USD
 - [Yarlo Modern Pendant Light - Warm Overhead Glow | Ambrelle](https://ambrelle.co.uk/products/yarlo-pendant-light): Modern pendant light for kitchen islands and dining rooms. Shop the Yarlo Pendant Light with free US shipping.
-  Updated: 2026-11-19T18:43:50Z
+  Updated: 2026-12-16T20:36:01Z
   Vendor: Ambrelle
   Product Type: Pendant Lights
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0983/6658/7153/files/ari-long-pendant-black_1.jpg?v=1795070621
   Price: $43.99 USD
 - [Falrar Transitional Chandelier - Statement Light | Ambrelle](https://ambrelle.co.uk/products/falrar-chandelier): Transitional chandelier in black finish for dining rooms and entryways. Shop the Falrar Chandelier with free US shipping.
-  Updated: 2026-11-19T18:43:49Z
+  Updated: 2026-12-16T20:36:01Z
   Vendor: Ambrelle
   Product Type: Chandeliers
   Availability: Available
@@ -2421,7 +2421,7 @@
     Image: https://cdn.shopify.com/s/files/1/0983/6658/7153/files/F6305.jpg?v=1795070622
     Price: $76.99 USD
 - [Delvil Glass Wall Sconce - Warm Wall Glow | Ambrelle](https://ambrelle.co.uk/products/delvil-outdoor-glass-lantern-wall-sconce): Glass wall sconce in black and brown finishes for hallways and bedrooms. Shop the Delvil Outdoor Glass Lantern Wall Sconce with free US shipping.
-  Updated: 2026-11-21T18:28:59Z
+  Updated: 2026-12-16T20:36:01Z
   Vendor: Ambrelle
   Product Type: Wall Sconces
   Availability: Available
@@ -2475,14 +2475,14 @@
     Image: https://cdn.shopify.com/s/files/1/0983/6658/7153/files/Lulu-and-Georgia_B6384-TBZ_001_Product.jpg?v=1795070625
     Price: $87.99 USD
 - [Pelsath Travertine Table Lamp - Warm Task Light | Ambrelle](https://ambrelle.co.uk/products/pelsath-travertine-and-brass-tapered-table-lamp): Travertine table lamp in natural finish for bedrooms and living rooms. Shop the Pelsath Travertine and Brass Tapered Table Lamp with free US shipping.
-  Updated: 2026-11-19T18:43:52Z
+  Updated: 2026-12-16T20:36:02Z
   Vendor: Ambrelle
   Product Type: Table Lamps
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0983/6658/7153/files/Lulu-and-Georgia_SITE-CROP-Lulu-and-Georgia-5_Bedroom1-NewberryBed-714_Lifestyle.jpg?v=1795070627
   Price: $41.99 USD
 - [Isrotte Brass Wall Sconce - Warm Wall Glow | Ambrelle](https://ambrelle.co.uk/products/isrotte-brass-and-bronze-tapered-wall-sconce): Brass wall sconce in brass and bronze finishes for hallways and bedrooms. Shop the Isrotte Brass and Bronze Tapered Wall Sconce with free US shipping.
-  Updated: 2026-11-19T18:43:54Z
+  Updated: 2026-12-16T20:36:02Z
   Vendor: Ambrelle
   Product Type: Wall Sconces
   Availability: Available
@@ -2496,7 +2496,7 @@
     Image: https://cdn.shopify.com/s/files/1/0983/6658/7153/files/45000bx.jpg?v=1795070628
     Price: $24.99 USD
 - [Belnette Brass Wall Sconce - Warm Wall Glow | Ambrelle](https://ambrelle.co.uk/products/belnette-brass-and-bronze-cone-wall-sconce): Brass wall sconce for hallways and bedrooms. Shop the Belnette Brass and Bronze Cone Wall Sconce with free US shipping.
-  Updated: 2026-11-19T18:43:57Z
+  Updated: 2026-12-16T20:36:02Z
   Vendor: Ambrelle
   Product Type: Wall Sconces
   Availability: Available
@@ -2522,7 +2522,7 @@
     Image: https://cdn.shopify.com/s/files/1/0983/6658/7153/files/H285101-AGB-SWH.jpg?v=1795070630
     Price: $28.99 USD
 - [Haldone Brass Pendant Light - Warm Overhead Glow | Ambrelle](https://ambrelle.co.uk/products/haldone-brass-pendant-light): Brass pendant light for kitchen islands and dining rooms. Shop the Haldone Brass Pendant Light with free US shipping.
-  Updated: 2026-11-19T18:43:57Z
+  Updated: 2026-12-16T20:36:02Z
   Vendor: Ambrelle
   Product Type: Pendant Lights
   Availability: Available
@@ -2544,7 +2544,7 @@
     Image: https://cdn.shopify.com/s/files/1/0983/6658/7153/files/dea-pendant-aged-brass-and-pink_1_1_1564991625_1.jpg?v=1795070631
     Price: $50.99 USD
 - [Corlas Brass Floor Lamp - Reading Light | Ambrelle](https://ambrelle.co.uk/products/corlas-brass-cylinder-floor-lamp): Brass floor lamp in green and brass finishes for living rooms and reading nooks. Shop the Corlas Brass Cylinder Floor Lamp with free US shipping.
-  Updated: 2026-11-19T18:43:58Z
+  Updated: 2026-12-16T20:36:03Z
   Vendor: Ambrelle
   Product Type: Floor Lamps
   Availability: Available
@@ -2558,28 +2558,28 @@
     Image: https://cdn.shopify.com/s/files/1/0983/6658/7153/files/Lulu-and-Georgia_IVE-004_product.jpg?v=1795070633
     Price: $18.99 USD
 - [Porcelain I 3w LED Bulb - Low Energy Glow | Ambrelle](https://ambrelle.co.uk/products/porcelain-i-3w-led-bulb-set-of-2): Porcelain i 3w led bulb for pendants and sconces. Shop the Porcelain I 3W LED Bulb Set of 2 with free US shipping.
-  Updated: 2026-11-19T18:44:04Z
+  Updated: 2026-12-16T20:36:03Z
   Vendor: Ambrelle
   Product Type: LED Light Bulbs
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0983/6658/7153/files/porc-i-set-duo-mp-01-us_lifestyle_close.jpg?v=1795070638
   Price: $4.99 USD
 - [Rosnene Modern Floor Lamp - Reading Light | Ambrelle](https://ambrelle.co.uk/products/rosnene-floor-lamp): Modern floor lamp for living rooms and reading nooks. Shop the Rosnene Floor Lamp with free US shipping.
-  Updated: 2026-11-19T18:44:04Z
+  Updated: 2026-12-16T20:36:03Z
   Vendor: Ambrelle
   Product Type: Floor Lamps
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0983/6658/7153/files/hl382401-agb_bk_266b45ee-056c-4704-ac7b-7fdec9468018.jpg?v=1795070639
   Price: $76.99 USD
 - [Temron Wicker Pendant Light - Warm Overhead Glow | Ambrelle](https://ambrelle.co.uk/products/temron-wicker-pendant-light): Wicker pendant light in white finish for kitchen islands and dining rooms. Shop the Temron Wicker Pendant Light with free US shipping.
-  Updated: 2026-11-19T18:44:06Z
+  Updated: 2026-12-16T20:36:03Z
   Vendor: Ambrelle
   Product Type: Pendant Lights
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0983/6658/7153/files/Lulu-and-Georgia_4_BedroomIIIAliPatched_568_Site-Crop_Lifestyle.jpg?v=1795070641
   Price: $62.99 USD
 - [Alen Brass Chandelier - Dining Room Glow | Ambrelle](https://ambrelle.co.uk/products/alen-brass-sculptural-chandelier): Brass chandelier in cream and antique brass finish for dining rooms and entryways. Shop the Alen Brass Sculptural Chandelier with free US shipping.
-  Updated: 2026-11-19T18:44:08Z
+  Updated: 2026-12-16T20:36:04Z
   Vendor: Ambrelle
   Product Type: Chandeliers
   Availability: Available
@@ -2593,7 +2593,7 @@
     Image: https://cdn.shopify.com/s/files/1/0983/6658/7153/files/Lulu-and-Georgia_BrevinChandelier__43_Dia_A06606580168_Product.jpg?v=1795070642
     Price: $75.99 USD
 - [Dellar Brass Pendant Light - Warm Overhead Glow | Ambrelle](https://ambrelle.co.uk/products/dellar-brass-and-nickel-pendant-light): Brass pendant light for kitchen islands and dining rooms. Shop the Dellar Brass and Nickel Pendant Light with free US shipping.
-  Updated: 2026-11-19T18:44:09Z
+  Updated: 2026-12-16T20:36:04Z
   Vendor: Ambrelle
   Product Type: Pendant Lights
   Availability: Available
@@ -2615,7 +2615,7 @@
     Image: https://cdn.shopify.com/s/files/1/0983/6658/7153/files/kikki-round-pendant-polished-nickel_1.jpg?v=1795070644
     Price: $101.99 USD
 - [Isis Modern Pendant Light - Warm Overhead Glow | Ambrelle](https://ambrelle.co.uk/products/isis-pendant-light): Modern pendant light in matte black and matte white finishes for kitchen islands and dining rooms. Shop the Isis Pendant Light with free US shipping.
-  Updated: 2026-11-19T18:44:10Z
+  Updated: 2026-12-16T20:36:04Z
   Vendor: Ambrelle
   Product Type: Pendant Lights
   Availability: Available
@@ -2629,7 +2629,7 @@
     Image: https://cdn.shopify.com/s/files/1/0983/6658/7153/files/h339701-agb-mw_500x650_crop_center.progressive_8b082551-31f6-41ea-bb8e-e20c5d7ec8d0.jpg?v=1795070645
     Price: $33.99 USD
 - [Verette Brass Vanity Light - Mirror Light | Ambrelle](https://ambrelle.co.uk/products/verette-brass-and-nickel-vanity-light): Brass vanity light for vanities and dressing areas. Shop the Verette Brass and Nickel Vanity Light with free US shipping.
-  Updated: 2026-11-22T02:32:10Z
+  Updated: 2026-12-16T20:36:04Z
   Vendor: Ambrelle
   Product Type: Vanity Lights
   Availability: Available
@@ -2671,28 +2671,28 @@
     Image: https://cdn.shopify.com/s/files/1/0983/6658/7153/files/AEV1011PN.jpg?v=1795070647
     Price: $22.99 USD
 - [Torille Brass Table Lamp - Soft Bedside Glow | Ambrelle](https://ambrelle.co.uk/products/torille-brass-table-lamp): Brass table lamp in burnished brass finish for bedrooms and living rooms. Shop the Torille Brass Table Lamp with free US shipping.
-  Updated: 2026-11-19T18:44:14Z
+  Updated: 2026-12-16T20:36:04Z
   Vendor: Ambrelle
   Product Type: Table Lamps
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0983/6658/7153/files/Lulu-and-Georgia_11_BedroomII_751_Site-Crop_Lifestyle.jpg?v=1795070648
   Price: $24.99 USD
 - [Fensas Brass Chandelier - Dining Room Glow | Ambrelle](https://ambrelle.co.uk/products/fensas-linear-brass-and-linen-chandelier): Brass chandelier in satin brass finish for dining rooms and entryways. Shop the Fensas Linear Brass and Linen Chandelier with free US shipping.
-  Updated: 2026-11-19T18:44:16Z
+  Updated: 2026-12-16T20:36:05Z
   Vendor: Ambrelle
   Product Type: Chandeliers
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0983/6658/7153/files/Lulu-and-Georgia_16_Dining1_6433_LIFESTYLE_Site-Crop_LIFESTYLE_df6a0261-c8e7-42d4-9fad-aa052f51e7b7.jpg?v=1795070650
   Price: $62.99 USD
 - [Valri Modern Table Lamp - Soft Bedside Glow | Ambrelle](https://ambrelle.co.uk/products/valri-sculptural-table-lamp): Modern table lamp in gray finish for bedrooms and living rooms. Shop the Valri Sculptural Table Lamp with free US shipping.
-  Updated: 2026-11-19T18:44:17Z
+  Updated: 2026-12-16T20:36:05Z
   Vendor: Ambrelle
   Product Type: Table Lamps
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0983/6658/7153/files/LampVignettes_3892-SITECROP.jpg?v=1795070651
   Price: $31.99 USD
 - [Malath Modern Wall Sconce - Warm Wall Glow | Ambrelle](https://ambrelle.co.uk/products/malath-outdoor-wall-sconce): Modern wall sconce for hallways and bedrooms. Shop the Malath Outdoor Wall Sconce with free US shipping.
-  Updated: 2026-11-19T18:44:20Z
+  Updated: 2026-12-16T20:36:05Z
   Vendor: Ambrelle
   Product Type: Wall Sconces
   Availability: Available
@@ -2706,14 +2706,14 @@
     Image: https://cdn.shopify.com/s/files/1/0983/6658/7153/files/b5103.jpg?v=1795070653
     Price: $62.99 USD
 - [Mereth Modern Pendant Light - Warm Overhead Glow | Ambrelle](https://ambrelle.co.uk/products/mereth-pendant-light): Modern pendant light for kitchen islands and dining rooms. Shop the Mereth Pendant Light with free US shipping.
-  Updated: 2026-11-19T18:44:22Z
+  Updated: 2026-12-16T20:36:05Z
   Vendor: Ambrelle
   Product Type: Pendant Lights
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0983/6658/7153/files/HollowayPendantLight.jpg?v=1795070654
   Price: $42.99 USD
 - [Nerves Brass Chandelier - Dining Room Glow | Ambrelle](https://ambrelle.co.uk/products/nerves-brass-and-rattan-chandelier): Brass chandelier in natural and brown finishes for dining rooms and entryways. Shop the Nerves Brass and Rattan Chandelier with free US shipping.
-  Updated: 2026-11-19T18:44:22Z
+  Updated: 2026-12-16T20:36:06Z
   Vendor: Ambrelle
   Product Type: Chandeliers
   Availability: Available
@@ -2731,21 +2731,21 @@
     Image: https://cdn.shopify.com/s/files/1/0983/6658/7153/files/Lulu-and-Georgia_RRHPLG-DB_OW_Product.jpg?v=1795070655
     Price: $116.99 USD
 - [Valvir Modern Semi Flush Mount Light - Soft Glow | Ambrelle](https://ambrelle.co.uk/products/valvir-semi-flush-mount-light): Modern semi flush mount light for hallways and bedrooms. Shop the Valvir Semi Flush Mount Light with free US shipping.
-  Updated: 2026-11-19T18:44:22Z
+  Updated: 2026-12-16T20:36:06Z
   Vendor: Ambrelle
   Product Type: Flush Mount Ceiling Lights
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0983/6658/7153/files/ainsley_semi-flush_mount_light.jpg?v=1795070657
   Price: $61.99 USD
 - [Ornex Brass Semi Flush Mount Light - Soft Glow | Ambrelle](https://ambrelle.co.uk/products/ornex-brass-scalloped-semi-flush-mount-light): Brass semi flush mount light for hallways and bedrooms. Shop the Ornex Brass Scalloped Semi Flush Mount Light with free US shipping.
-  Updated: 2026-11-19T18:44:24Z
+  Updated: 2026-12-16T20:36:07Z
   Vendor: Ambrelle
   Product Type: Flush Mount Ceiling Lights
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0983/6658/7153/files/H676603-AGB.jpg?v=1795070658
   Price: $51.99 USD
 - [Rossatte Brass Semi Flush Mount Light | Ambrelle](https://ambrelle.co.uk/products/rossatte-brass-and-nickel-semi-flush-mount-light): Brass semi flush mount light for hallways and bedrooms. Shop the Rossatte Brass and Nickel Semi Flush Mount Light with free US shipping.
-  Updated: 2026-11-19T18:44:27Z
+  Updated: 2026-12-16T20:36:07Z
   Vendor: Ambrelle
   Product Type: Flush Mount Ceiling Lights
   Availability: Available
@@ -2763,14 +2763,14 @@
     Image: https://cdn.shopify.com/s/files/1/0983/6658/7153/files/KW_Nodes_Flush_PN_PROD1_KF1034PN.jpg?v=1795070659
     Price: $56.99 USD
 - [Wrenner Brass Pendant Light - Warm Overhead Glow | Ambrelle](https://ambrelle.co.uk/products/wrenner-brass-and-linen-pendant-light): Brass pendant light in brass finish for kitchen islands and dining rooms. Shop the Wrenner Brass and Linen Pendant Light with free US shipping.
-  Updated: 2026-11-19T18:44:26Z
+  Updated: 2026-12-16T20:36:07Z
   Vendor: Ambrelle
   Product Type: Pendant Lights
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0983/6658/7153/files/BedroomIILightingVignettes-Pendant-SITECROP.jpg?v=1795070660
   Price: $48.99 USD
 - [Yardone Brass Pendant Light - Warm Overhead Glow | Ambrelle](https://ambrelle.co.uk/products/yardone-brass-and-bronze-pendant-light): Brass pendant light for kitchen islands and dining rooms. Shop the Yardone Brass and Bronze Pendant Light with free US shipping.
-  Updated: 2026-11-21T22:43:06Z
+  Updated: 2026-12-16T20:36:08Z
   Vendor: Ambrelle
   Product Type: Pendant Lights
   Availability: Available
@@ -2784,14 +2784,14 @@
     Image: https://cdn.shopify.com/s/files/1/0983/6658/7153/files/robbie-pendant-old-bronze.jpg?v=1795070662
     Price: $37.99 USD
 - [Vermille Brass Wall Sconce - Warm Wall Glow | Ambrelle](https://ambrelle.co.uk/products/vermille-brass-geometric-wall-sconce): Brass wall sconce in white terrazzo finish for hallways and bedrooms. Shop the Vermille Brass Geometric Wall Sconce with free US shipping.
-  Updated: 2026-11-19T18:44:31Z
+  Updated: 2026-12-16T20:36:08Z
   Vendor: Ambrelle
   Product Type: Wall Sconces
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0983/6658/7153/files/PAOLA_H780102-AGB_001.jpg?v=1795070663
   Price: $29.99 USD
 - [Talnes Modern Table Lamp - Soft Bedside Glow | Ambrelle](https://ambrelle.co.uk/products/talnes-dome-table-lamp): Modern table lamp in white and black finishes for bedrooms and living rooms. Shop the Talnes Dome Table Lamp with free US shipping.
-  Updated: 2026-11-21T18:30:27Z
+  Updated: 2026-12-16T20:36:09Z
   Vendor: Ambrelle
   Product Type: Table Lamps
   Availability: Available
@@ -2805,14 +2805,14 @@
     Image: https://cdn.shopify.com/s/files/1/0983/6658/7153/files/eer-002.jpg?v=1795070665
     Price: $18.99 USD
 - [Fersas Brass Pendant Light - Warm Overhead Glow | Ambrelle](https://ambrelle.co.uk/products/fersas-brass-sculptural-pendant-light): Brass pendant light in white and brass finish for kitchen islands and dining rooms. Shop the Fersas Brass Sculptural Pendant Light with free US shipping.
-  Updated: 2026-11-19T18:44:33Z
+  Updated: 2026-12-16T20:36:09Z
   Vendor: Ambrelle
   Product Type: Pendant Lights
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0983/6658/7153/files/SconceVignettes_4773-SITECROP.jpg?v=1795070666
   Price: $38.99 USD
 - [Nevar Ceramic Table Lamp - Soft Bedside Glow | Ambrelle](https://ambrelle.co.uk/products/nevar-ceramic-tapered-table-lamp): Ceramic table lamp in ivory and jade finishes for bedrooms and living rooms. Shop the Nevar Ceramic Tapered Table Lamp with free US shipping.
-  Updated: 2026-11-19T18:44:35Z
+  Updated: 2026-12-16T20:36:09Z
   Vendor: Ambrelle
   Product Type: Table Lamps
   Availability: Available
@@ -2826,7 +2826,7 @@
     Image: https://cdn.shopify.com/s/files/1/0983/6658/7153/files/Lulu-and-Georgia_SeriTableLamp_Blue_Mini_A0660007_354_Product.jpg?v=1795070668
     Price: $22.99 USD
 - [Sorsa Marble Table Lamp - Soft Bedside Glow | Ambrelle](https://ambrelle.co.uk/products/sorsa-mini-marble-scalloped-table-lamp): Marble table lamp for bedrooms and living rooms. Shop the Sorsa Mini Marble Scalloped Table Lamp with free US shipping.
-  Updated: 2026-11-19T18:44:36Z
+  Updated: 2026-12-16T20:36:10Z
   Vendor: Ambrelle
   Product Type: Table Lamps
   Availability: Available
@@ -2840,56 +2840,56 @@
     Image: https://cdn.shopify.com/s/files/1/0983/6658/7153/files/13-1664BRN_1.jpg?v=1795070669
     Price: $56.99 USD
 - [Ferron Modern Table Lamp - Soft Bedside Glow | Ambrelle](https://ambrelle.co.uk/products/ferron-table-lamp): Modern table lamp for bedrooms and living rooms. Shop the Ferron Table Lamp with free US shipping.
-  Updated: 2026-11-21T18:43:14Z
+  Updated: 2026-12-16T20:36:10Z
   Vendor: Ambrelle
   Product Type: Table Lamps
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0983/6658/7153/files/13-1275_1.jpg?v=1795070670
   Price: $71.99 USD
 - [Taltatte Tapered Floor Lamp - Reading Light | Ambrelle](https://ambrelle.co.uk/products/taltatte-tapered-floor-lamp): Tapered floor lamp in black finish for living rooms and reading nooks. Shop the Taltatte Tapered Floor Lamp with free US shipping.
-  Updated: 2026-11-19T18:44:37Z
+  Updated: 2026-12-16T20:36:10Z
   Vendor: Ambrelle
   Product Type: Floor Lamps
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0983/6658/7153/files/Lulu-and-Georgia_20_ChaiseLounger_3482_V2_2_Site-Crop_Lifestyle.jpg?v=1795070672
   Price: $87.99 USD
 - [Temlas Lantern Chandelier - Dining Room Glow | Ambrelle](https://ambrelle.co.uk/products/temlas-linear-lantern-chandelier): Lantern chandelier in dark pewter finish for dining rooms and entryways. Shop the Temlas Linear Lantern Chandelier with free US shipping.
-  Updated: 2026-11-21T18:48:18Z
+  Updated: 2026-12-16T20:36:11Z
   Vendor: Ambrelle
   Product Type: Chandeliers
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0983/6658/7153/files/Lulu-and-Georgia_16_LivingRoom1_V1_Site-Crop_Lifestyle_1df344e1-d67f-484c-af82-1bd811a9393b.jpg?v=1795070673
   Price: $60.99 USD
 - [Tornelle Linen Flush Mount Light - Soft Glow | Ambrelle](https://ambrelle.co.uk/products/tornelle-linen-flush-mount-light): Linen flush mount light in ivory finish for hallways and bedrooms. Shop the Tornelle Linen Flush Mount Light with free US shipping.
-  Updated: 2026-11-19T18:44:39Z
+  Updated: 2026-12-16T20:36:11Z
   Vendor: Ambrelle
   Product Type: Flush Mount Ceiling Lights
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0983/6658/7153/files/Lulu-and-Georiga_12_PDPShootarounds_0354_Site-Crop_LIFESTYLE.jpg?v=1795070675
   Price: $50.99 USD
 - [Talel Modern Table Lamp - Soft Bedside Glow | Ambrelle](https://ambrelle.co.uk/products/talel-table-lamp): Modern table lamp for bedrooms and living rooms. Shop the Talel Table Lamp with free US shipping.
-  Updated: 2026-11-19T18:44:41Z
+  Updated: 2026-12-16T20:36:12Z
   Vendor: Ambrelle
   Product Type: Table Lamps
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0983/6658/7153/files/55-8206_1_1564991625_1.jpg?v=1795070676
   Price: $59.99 USD
 - [Gervex Modern Wall Sconce - Warm Wall Glow | Ambrelle](https://ambrelle.co.uk/products/gervex-wall-sconce): Modern wall sconce in ivory finish for hallways and bedrooms. Shop the Gervex Wall Sconce with free US shipping.
-  Updated: 2026-11-19T18:44:46Z
+  Updated: 2026-12-16T20:36:12Z
   Vendor: Ambrelle
   Product Type: Wall Sconces
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0983/6658/7153/files/Lulu-and-Georgia_1_Bedroom_617_Site-crop_Lifestyle_dafdade0-25c5-49ab-87f5-b072b690ea00.jpg?v=1795070677
   Price: $37.99 USD
 - [Branette Brass Pendant Light - Island Light | Ambrelle](https://ambrelle.co.uk/products/branette-brass-and-opal-glass-dome-pendant-light): Brass pendant light for kitchen islands and dining rooms. Shop the Branette Brass and Opal Glass Dome Pendant Light with free US shipping.
-  Updated: 2026-11-19T18:44:45Z
+  Updated: 2026-12-16T20:36:13Z
   Vendor: Ambrelle
   Product Type: Pendant Lights
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0983/6658/7153/files/Lulu-and-Georgia_DiningRomIVII_0585_Site-Crop_Lifestyle_9e69b803-1c6c-4668-9c32-da45ab8205ef.jpg?v=1795070679
   Price: $140.99 USD
 - [Lanrotte Modern Wall Sconce - Warm Wall Glow | Ambrelle](https://ambrelle.co.uk/products/lanrotte-wall-sconce): Modern wall sconce for hallways and bedrooms. Shop the Lanrotte Wall Sconce with free US shipping.
-  Updated: 2026-11-19T18:44:51Z
+  Updated: 2026-12-16T20:36:13Z
   Vendor: Ambrelle
   Product Type: Wall Sconces
   Availability: Available
@@ -2903,21 +2903,21 @@
     Image: https://cdn.shopify.com/s/files/1/0983/6658/7153/files/natasha-triple-light-wall-sconce-vintage-brass_copy_1.jpg?v=1795070680
     Price: $181.99 USD
 - [Galis Brass Wall Sconce - Warm Wall Glow | Ambrelle](https://ambrelle.co.uk/products/galis-brass-and-opal-glass-orb-wall-sconce): Brass wall sconce in sand finish for hallways and bedrooms. Shop the Galis Brass and Opal Glass Orb Wall Sconce with free US shipping.
-  Updated: 2026-11-19T18:44:47Z
+  Updated: 2026-12-16T20:36:14Z
   Vendor: Ambrelle
   Product Type: Wall Sconces
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0983/6658/7153/files/Lulu-and-Georgia_Site-Crop_2_ConsoleVignette_9210_LIFESTYLE_1.jpg?v=1795070682
   Price: $56.99 USD
 - [Temvir Iron Pendant Light - Warm Overhead Glow | Ambrelle](https://ambrelle.co.uk/products/temvir-iron-and-ceramic-pendant-light): Iron pendant light in sand finish for kitchen islands and dining rooms. Shop the Temvir Iron and Ceramic Pendant Light with free US shipping.
-  Updated: 2026-11-21T14:46:41Z
+  Updated: 2026-12-16T20:36:14Z
   Vendor: Ambrelle
   Product Type: Pendant Lights
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0983/6658/7153/files/Lulu-and-Georgia_230937-001_ESS_1_Product.jpg?v=1795070683
   Price: $50.99 USD
 - [Nerves Brass Wall Sconce - Warm Wall Glow | Ambrelle](https://ambrelle.co.uk/products/nerves-brass-and-rattan-wall-sconce): Brass wall sconce in natural and brown finishes for hallways and bedrooms. Shop the Nerves Brass and Rattan Wall Sconce with free US shipping.
-  Updated: 2026-11-19T18:44:50Z
+  Updated: 2026-12-16T20:36:15Z
   Vendor: Ambrelle
   Product Type: Wall Sconces
   Availability: Available
@@ -2931,14 +2931,14 @@
     Image: https://cdn.shopify.com/s/files/1/0983/6658/7153/files/Lulu-and-Georgia_RRWS-DB_OW_Product.jpg?v=1795070685
     Price: $49.99 USD
 - [Verlax Rattan Floor Lamp - Reading Light | Ambrelle](https://ambrelle.co.uk/products/verlax-rattan-floor-lamp): Rattan floor lamp in natural finish for living rooms and reading nooks. Shop the Verlax Rattan Floor Lamp with free US shipping.
-  Updated: 2026-11-19T18:44:52Z
+  Updated: 2026-12-16T20:36:15Z
   Vendor: Ambrelle
   Product Type: Floor Lamps
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0983/6658/7153/files/Lulu-and-Georgia_SITE-CROP-Lulu-and-Georgia-13_Living3-NivenSofa-2262_Lifestyle_1_e883d683-e258-405c-bb0d-a4da88863fef.jpg?v=1795070686
   Price: $81.99 USD
 - [Calnes Modern Table Lamp - Soft Bedside Glow | Ambrelle](https://ambrelle.co.uk/products/calnes-table-lamp): Modern table lamp in blush, charcoal and white finishes for bedrooms and living rooms. Shop the Calnes Table Lamp with free US shipping.
-  Updated: 2026-11-19T18:44:53Z
+  Updated: 2026-12-16T20:36:15Z
   Vendor: Ambrelle
   Product Type: Table Lamps
   Availability: Available
@@ -2960,21 +2960,21 @@
     Image: https://cdn.shopify.com/s/files/1/0983/6658/7153/files/alumina_sage_off_white_f3f6bdfd-6185-4330-8207-63b335f12924.jpg?v=1795070688
     Price: $29.99 USD
 - [Sellotte Modern Floor Lamp - Reading Light | Ambrelle](https://ambrelle.co.uk/products/sellotte-floor-lamp): Modern floor lamp for living rooms and reading nooks. Shop the Sellotte Floor Lamp with free US shipping.
-  Updated: 2026-11-19T18:44:53Z
+  Updated: 2026-12-16T20:36:16Z
   Vendor: Ambrelle
   Product Type: Floor Lamps
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0983/6658/7153/files/DaybedVignette_1150-2_withlamp-SITECROP-2.jpg?v=1795070689
   Price: $183.99 USD
 - [Seltas Brass Semi Flush Mount Light - Soft Glow | Ambrelle](https://ambrelle.co.uk/products/seltas-brass-bowl-semi-flush-mount-light): Brass semi flush mount light in cream and brass finish for hallways and bedrooms. Shop the Seltas Brass Bowl Semi Flush Mount Light with free US shipping.
-  Updated: 2026-11-19T18:44:55Z
+  Updated: 2026-12-16T20:36:16Z
   Vendor: Ambrelle
   Product Type: Flush Mount Ceiling Lights
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0983/6658/7153/files/C1441-PBR-SSD_003.jpg?v=1795070690
   Price: $87.99 USD
 - [Brane Bronze Wall Sconce - Warm Wall Glow | Ambrelle](https://ambrelle.co.uk/products/brane-outdoor-bronze-and-seeded-glass-lantern-wall-sconce): Bronze wall sconce for hallways and bedrooms. Shop the Brane Outdoor Bronze and Seeded Glass Lantern Wall Sconce with free US shipping.
-  Updated: 2026-11-21T16:53:29Z
+  Updated: 2026-12-16T20:36:17Z
   Vendor: Ambrelle
   Product Type: Wall Sconces
   Availability: Available
@@ -3004,7 +3004,7 @@
     Image: https://cdn.shopify.com/s/files/1/0983/6658/7153/files/14064BU..jpg?v=1795070692
     Price: $50.99 USD
 - [Yarnes Bronze Wall Sconce - Warm Wall Glow | Ambrelle](https://ambrelle.co.uk/products/yarnes-outdoor-bronze-and-glass-lantern-wall-sconce): Bronze wall sconce for hallways and bedrooms. Shop the Yarnes Outdoor Bronze and Glass Lantern Wall Sconce with free US shipping.
-  Updated: 2026-11-21T18:42:42Z
+  Updated: 2026-12-16T20:36:17Z
   Vendor: Ambrelle
   Product Type: Wall Sconces
   Availability: Available
@@ -3042,21 +3042,21 @@
     Image: https://cdn.shopify.com/s/files/1/0983/6658/7153/files/2598bk-ll.jpg?v=1795070693
     Price: $92.99 USD
 - [Temve Brass Floor Lamp - Reading Light | Ambrelle](https://ambrelle.co.uk/products/temve-brass-and-linen-floor-lamp): Brass floor lamp in brass finish for living rooms and reading nooks. Shop the Temve Brass and Linen Floor Lamp with free US shipping.
-  Updated: 2026-11-19T18:45:00Z
+  Updated: 2026-12-16T20:36:17Z
   Vendor: Ambrelle
   Product Type: Floor Lamps
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0983/6658/7153/files/PFL7764-PBR-003.jpg?v=1795070694
   Price: $87.99 USD
 - [Lorritte Modern Table Lamp - Soft Bedside Glow | Ambrelle](https://ambrelle.co.uk/products/lorritte-table-lamp): Modern table lamp in lava finish for bedrooms and living rooms. Shop the Lorritte Table Lamp with free US shipping.
-  Updated: 2026-11-19T18:45:02Z
+  Updated: 2026-12-16T20:36:18Z
   Vendor: Ambrelle
   Product Type: Table Lamps
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0983/6658/7153/files/payal_table_lamp-l04527778-lava-1_1_076918f4-981e-4a1e-b4f1-86f53a6ca637.jpg?v=1795070695
   Price: $58.99 USD
 - [Jorro Brass Pendant Light - Warm Overhead Glow | Ambrelle](https://ambrelle.co.uk/products/jorro-brass-and-glass-tapered-pendant-light): Brass pendant light for kitchen islands and dining rooms. Shop the Jorro Brass and Glass Tapered Pendant Light with free US shipping.
-  Updated: 2026-11-19T18:45:03Z
+  Updated: 2026-12-16T20:36:18Z
   Vendor: Ambrelle
   Product Type: Pendant Lights
   Availability: Available
@@ -3069,7 +3069,7 @@
     Availability: Available
     Price: $50.99 USD
 - [Halve Modern Table Lamp - Soft Bedside Glow | Ambrelle](https://ambrelle.co.uk/products/halve-table-lamp): Modern table lamp in cream and taupe finishes for bedrooms and living rooms. Shop the Halve Table Lamp with free US shipping.
-  Updated: 2026-11-19T18:45:04Z
+  Updated: 2026-12-16T20:36:18Z
   Vendor: Ambrelle
   Product Type: Table Lamps
   Availability: Available
@@ -3083,21 +3083,21 @@
     Image: https://cdn.shopify.com/s/files/1/0983/6658/7153/files/penna-table-lamp-taupe_1564991625_1296x_751a9c4f-01ec-4604-9930-abbd8bbd9ff7.jpg?v=1795070699
     Price: $50.99 USD
 - [Caelnan Brass Pendant Light - Warm Overhead Glow | Ambrelle](https://ambrelle.co.uk/products/caelnan-brass-pendant-light): Brass pendant light in brass finish for kitchen islands and dining rooms. Shop the Caelnan Brass Pendant Light with free US shipping.
-  Updated: 2026-11-19T18:45:05Z
+  Updated: 2026-12-16T20:36:19Z
   Vendor: Ambrelle
   Product Type: Pendant Lights
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0983/6658/7153/files/Lulu-and-Georgia_02_TempoRug_NycolaTable_DiningRoomII_0275_ArroyoPendant_2_SITE-CROP_LIFESTYLE.jpg?v=1795070700
   Price: $62.99 USD
 - [Zelir Modern Table Lamp - Soft Bedside Glow | Ambrelle](https://ambrelle.co.uk/products/zelir-table-lamp): Modern table lamp for bedrooms and living rooms. Shop the Zelir Table Lamp with free US shipping.
-  Updated: 2026-11-19T18:45:06Z
+  Updated: 2026-12-16T20:36:21Z
   Vendor: Ambrelle
   Product Type: Table Lamps
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0983/6658/7153/files/zori-table-lamp-clear_1564991625_b7d19f88-b106-41df-8769-7944bc66fde0.jpg?v=1795070701
   Price: $37.99 USD
 - [Talnette Jute Pendant Light - Warm Overhead Glow | Ambrelle](https://ambrelle.co.uk/products/talnette-jute-sculptural-pendant-light): Jute pendant light in natural finish for kitchen islands and dining rooms. Shop the Talnette Jute Sculptural Pendant Light with free US shipping.
-  Updated: 2026-11-19T18:45:08Z
+  Updated: 2026-12-16T20:36:21Z
   Vendor: Ambrelle
   Product Type: Pendant Lights
   Availability: Available
@@ -3111,35 +3111,35 @@
     Image: https://cdn.shopify.com/s/files/1/0983/6658/7153/files/Lulu-and-Georgia_MoscaPendantLight_Natural_48_Dia_A0661906_752_Product.jpg?v=1795070703
     Price: $75.99 USD
 - [Jornas Rope Pendant Light - Warm Overhead Glow | Ambrelle](https://ambrelle.co.uk/products/jornas-rope-tiered-pendant-light): Rope pendant light in natural finish for kitchen islands and dining rooms. Shop the Jornas Rope Tiered Pendant Light with free US shipping.
-  Updated: 2026-11-19T18:45:11Z
+  Updated: 2026-12-16T20:36:21Z
   Vendor: Ambrelle
   Product Type: Pendant Lights
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0983/6658/7153/files/LS5FILA-PEOW_4.jpg?v=1795070704
   Price: $46.99 USD
 - [Galrine Modern Pendant Light - Island Light | Ambrelle](https://ambrelle.co.uk/products/galrine-pendant-light): Modern pendant light for kitchen islands and dining rooms. Shop the Galrine Pendant Light with free US shipping.
-  Updated: 2026-11-19T18:45:13Z
+  Updated: 2026-12-16T20:36:21Z
   Vendor: Ambrelle
   Product Type: Pendant Lights
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0983/6658/7153/files/scotlynn-pendant-natural_2_d2ca0b68-4130-45a4-a3ec-5db60ca87421.jpg?v=1795070705
   Price: $28.99 USD
 - [Galil Brass Table Lamp - Soft Bedside Glow | Ambrelle](https://ambrelle.co.uk/products/galil-brass-table-lamp): Brass table lamp in burnt brass finish for bedrooms and living rooms. Shop the Galil Brass Table Lamp with free US shipping.
-  Updated: 2026-11-19T18:45:12Z
+  Updated: 2026-12-16T20:36:21Z
   Vendor: Ambrelle
   Product Type: Table Lamps
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0983/6658/7153/files/Lulu-and-Georgia_SITE-CROP-Lulu-and-Georgia-8_Bedroom2-LockwoodBed_Loden-1384_Lifestyle_1.jpg?v=1795070707
   Price: $88.99 USD
 - [Quinlon Brass Chandelier - Dining Room Glow | Ambrelle](https://ambrelle.co.uk/products/quinlon-brass-and-iron-chandelier): Brass chandelier in burnished brass finish for dining rooms and entryways. Shop the Quinlon Brass and Iron Chandelier with free US shipping.
-  Updated: 2026-11-19T18:45:13Z
+  Updated: 2026-12-16T20:36:22Z
   Vendor: Ambrelle
   Product Type: Chandeliers
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0983/6658/7153/files/Lulu-and-Georgia_2_DiningRoom_0657_V1_Site-Crop_Lifestyle_1.jpg?v=1795070708
   Price: $100.99 USD
 - [Yarmine Modern Wall Sconce - Warm Wall Glow | Ambrelle](https://ambrelle.co.uk/products/yarmine-wall-sconce): Modern wall sconce in sand, bone and graphite finishes for hallways and bedrooms. Shop the Yarmine Wall Sconce with free US shipping.
-  Updated: 2026-11-21T21:27:10Z
+  Updated: 2026-12-16T20:36:22Z
   Vendor: Ambrelle
   Product Type: Wall Sconces
   Availability: Available
@@ -3169,21 +3169,21 @@
     Image: https://cdn.shopify.com/s/files/1/0983/6658/7153/files/Lulu-and-Georgia_LT-SCO-SHAI-GRAPH-RT-2_Product.jpg?v=1795070711
     Price: $75.99 USD
 - [Pravex Ceramic Flush Mount Light - Soft Glow | Ambrelle](https://ambrelle.co.uk/products/pravex-ceramic-flush-mount-light): Ceramic flush mount light in ivory finish for hallways and bedrooms. Shop the Pravex Ceramic Flush Mount Light with free US shipping.
-  Updated: 2026-11-19T18:45:19Z
+  Updated: 2026-12-16T20:36:22Z
   Vendor: Ambrelle
   Product Type: Flush Mount Ceiling Lights
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0983/6658/7153/files/BibiFamily_009-SITECROP.jpg?v=1795070712
   Price: $22.99 USD
 - [Halnette Pleated Table Lamp - Soft Bedside Glow | Ambrelle](https://ambrelle.co.uk/products/halnette-pleated-table-lamp): Pleated table lamp in natural stripe finish for bedrooms and living rooms. Shop the Halnette Pleated Table Lamp with free US shipping.
-  Updated: 2026-11-19T18:45:19Z
+  Updated: 2026-12-16T20:36:22Z
   Vendor: Ambrelle
   Product Type: Table Lamps
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0983/6658/7153/files/Lulu-and-Georgia_EC2055_lifestyle_Product.jpg?v=1795070713
   Price: $16.99 USD
 - [Nerves Brass Table Lamp - Soft Bedside Glow | Ambrelle](https://ambrelle.co.uk/products/nerves-brass-and-rattan-table-lamp): Brass table lamp in natural and brown finishes for bedrooms and living rooms. Shop the Nerves Brass and Rattan Table Lamp with free US shipping.
-  Updated: 2026-11-19T18:45:23Z
+  Updated: 2026-12-16T20:36:23Z
   Vendor: Ambrelle
   Product Type: Table Lamps
   Availability: Available
@@ -3201,28 +3201,28 @@
     Image: https://cdn.shopify.com/s/files/1/0983/6658/7153/files/Lulu-and-Georgia_RRTLSM-DB_OW_Product.jpg?v=1795070716
     Price: $43.99 USD
 - [Peltane Brass Flush Mount Light - Soft Glow | Ambrelle](https://ambrelle.co.uk/products/peltane-brass-and-glass-scalloped-flush-mount-light): Brass flush mount light for hallways and bedrooms. Shop the Peltane Brass and Glass Scalloped Flush Mount Light with free US shipping.
-  Updated: 2026-11-19T18:45:25Z
+  Updated: 2026-12-16T20:36:23Z
   Vendor: Ambrelle
   Product Type: Flush Mount Ceiling Lights
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0983/6658/7153/files/Lulu-and-Georgia_3_DiningNook_8853_Site-Crop_LIFESTYLE.jpg?v=1795070718
   Price: $43.99 USD
 - [Brytan Linen Floor Lamp - Reading Light | Ambrelle](https://ambrelle.co.uk/products/brytan-linen-tapered-floor-lamp): Linen floor lamp in brown finish for living rooms and reading nooks. Shop the Brytan Linen Tapered Floor Lamp with free US shipping.
-  Updated: 2026-11-19T18:45:26Z
+  Updated: 2026-12-16T20:36:23Z
   Vendor: Ambrelle
   Product Type: Floor Lamps
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0983/6658/7153/files/Lulu-and-Georgia_AH3218_B_Product.jpg?v=1795070720
   Price: $50.99 USD
 - [Eline Brass Table Lamp - Soft Bedside Glow | Ambrelle](https://ambrelle.co.uk/products/eline-brass-and-linen-table-lamp): Brass table lamp in brass finish for bedrooms and living rooms. Shop the Eline Brass and Linen Table Lamp with free US shipping.
-  Updated: 2026-11-19T18:45:29Z
+  Updated: 2026-12-16T20:36:23Z
   Vendor: Ambrelle
   Product Type: Table Lamps
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0983/6658/7153/files/Lulu-and-Georgia_20250221_Evergreen0385_Lamp_Lifestyle.jpg?v=1795070722
   Price: $37.99 USD
 - [Tallath Brass Chandelier - Dining Room Glow | Ambrelle](https://ambrelle.co.uk/products/tallath-brass-and-iron-chandelier): Brass chandelier in black, white and brass finishes for dining rooms and entryways. Shop the Tallath Brass and Iron Chandelier with free US shipping.
-  Updated: 2026-11-21T23:36:09Z
+  Updated: 2026-12-16T20:36:24Z
   Vendor: Ambrelle
   Product Type: Chandeliers
   Availability: Available
@@ -3240,14 +3240,14 @@
     Image: https://cdn.shopify.com/s/files/1/0983/6658/7153/files/Lulu-and-Georgia_LoanaLinearChandelier_SatinBrass_55_W_A0660114_604_Product.jpg?v=1795070724
     Price: $182.99 USD
 - [Kelril Modern Desk Lamp - Soft Bedside Glow | Ambrelle](https://ambrelle.co.uk/products/kelril-mini-desk-lamp): Modern desk lamp for bedrooms and living rooms. Shop the Kelril Mini Desk Lamp with free US shipping.
-  Updated: 2026-11-19T18:45:32Z
+  Updated: 2026-12-16T20:36:24Z
   Vendor: Ambrelle
   Product Type: Table Lamps
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0983/6658/7153/files/20210120-soft_deco_product_lifestyle1787-site_crop.jpg?v=1795070726
   Price: $56.99 USD
 - [Linsan Sculptural Floor Lamp - Reading Light | Ambrelle](https://ambrelle.co.uk/products/linsan-sculptural-floor-lamp): Sculptural floor lamp in toffee, blue and ivory finishes for living rooms and reading nooks. Shop the Linsan Sculptural Floor Lamp with free US shipping.
-  Updated: 2026-11-22T02:34:25Z
+  Updated: 2026-12-16T20:36:24Z
   Vendor: Ambrelle
   Product Type: Floor Lamps
   Availability: Available
@@ -3265,7 +3265,7 @@
     Image: https://cdn.shopify.com/s/files/1/0983/6658/7153/files/Lulu-and-Georgia_BemandFloorLamp_Ivory__A0661920_538_Product.jpg?v=1795070728
     Price: $100.99 USD
 - [Ralner Linen Table Lamp - Soft Bedside Glow | Ambrelle](https://ambrelle.co.uk/products/ralner-linen-pleated-table-lamp): Linen table lamp in gray and yellow finishes for bedrooms and living rooms. Shop the Ralner Linen Pleated Table Lamp with free US shipping.
-  Updated: 2026-11-19T18:45:35Z
+  Updated: 2026-12-16T20:36:24Z
   Vendor: Ambrelle
   Product Type: Table Lamps
   Availability: Available
@@ -3279,42 +3279,42 @@
     Image: https://cdn.shopify.com/s/files/1/0983/6658/7153/files/Lulu-and-Georgia_gla-003_product.jpg?v=1795070729
     Price: $8.99 USD
 - [Velmil Modern Table Lamp - Soft Bedside Glow | Ambrelle](https://ambrelle.co.uk/products/velmil-table-lamp): Modern table lamp in ivory finish for bedrooms and living rooms. Shop the Velmil Table Lamp with free US shipping.
-  Updated: 2026-11-19T18:45:38Z
+  Updated: 2026-12-16T20:36:25Z
   Vendor: Ambrelle
   Product Type: Table Lamps
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0983/6658/7153/files/msm001-styleshot_201.jpg?v=1795070731
   Price: $28.99 USD
 - [Velroth Modern Wall Sconce - Warm Wall Glow | Ambrelle](https://ambrelle.co.uk/products/velroth-wall-sconce): Modern wall sconce for hallways and bedrooms. Shop the Velroth Wall Sconce with free US shipping.
-  Updated: 2026-11-19T18:45:39Z
+  Updated: 2026-12-16T20:36:25Z
   Vendor: Ambrelle
   Product Type: Wall Sconces
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0983/6658/7153/files/7.90527-hw.jpg?v=1795070733
   Price: $55.99 USD
 - [Linnar Modern Table Lamp - Soft Bedside Glow | Ambrelle](https://ambrelle.co.uk/products/linnar-table-lamp): Modern table lamp for bedrooms and living rooms. Shop the Linnar Table Lamp with free US shipping.
-  Updated: 2026-11-19T18:45:41Z
+  Updated: 2026-12-16T20:36:25Z
   Vendor: Ambrelle
   Product Type: Table Lamps
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0983/6658/7153/files/satyavati-table-lamp-black_2.jpg?v=1795070735
   Price: $60.99 USD
 - [Corsath Modern Wall Sconce - Warm Wall Glow | Ambrelle](https://ambrelle.co.uk/products/corsath-wall-sconce): Modern wall sconce for hallways and bedrooms. Shop the Corsath Wall Sconce with free US shipping.
-  Updated: 2026-11-19T18:45:41Z
+  Updated: 2026-12-16T20:36:25Z
   Vendor: Ambrelle
   Product Type: Wall Sconces
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0983/6658/7153/files/ivy-wall-sconce-by-becki-owens-aged-brass_1564991625.jpg?v=1795070736
   Price: $55.99 USD
 - [Yarsalle Wicker Floor Lamp - Reading Light | Ambrelle](https://ambrelle.co.uk/products/yarsalle-wicker-sculptural-floor-lamp): Wicker floor lamp in natural finish for living rooms and reading nooks. Shop the Yarsalle Wicker Sculptural Floor Lamp with free US shipping.
-  Updated: 2026-11-19T18:45:43Z
+  Updated: 2026-12-16T20:36:26Z
   Vendor: Ambrelle
   Product Type: Floor Lamps
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0983/6658/7153/files/Lulu-and-Georgia_15b_LivingRoomIIIAngleII_6829_LIFESTYLE_Site-Crop_LIFESTYLE.jpg?v=1795070738
   Price: $100.99 USD
 - [Branes Walnut Desk Lamp - Soft Bedside Glow | Ambrelle](https://ambrelle.co.uk/products/branes-walnut-and-leather-desk-lamp): Walnut desk lamp in natural and black finishes for bedrooms and living rooms. Shop the Branes Walnut and Leather Desk Lamp with free US shipping.
-  Updated: 2026-11-21T15:35:03Z
+  Updated: 2026-12-16T20:36:26Z
   Vendor: Ambrelle
   Product Type: Table Lamps
   Availability: Available
@@ -3328,114 +3328,79 @@
     Image: https://cdn.shopify.com/s/files/1/0983/6658/7153/files/227029-002_SID_1.jpg?v=1795070740
     Price: $43.99 USD
 - [Gerral Modern Table Lamp - Soft Bedside Glow | Ambrelle](https://ambrelle.co.uk/products/gerral-table-lamp): Modern table lamp for bedrooms and living rooms. Shop the Gerral Table Lamp with free US shipping.
-  Updated: 2026-11-19T18:45:49Z
+  Updated: 2026-12-16T20:36:26Z
   Vendor: Ambrelle
   Product Type: Table Lamps
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0983/6658/7153/files/22-13-1350_1_8757dbdc-89dc-4255-afa7-c7a90e193c9b.jpg?v=1795070742
   Price: $79.99 USD
 - [Rosrin Tapered Pendant Light - Island Light | Ambrelle](https://ambrelle.co.uk/products/rosrin-tapered-pendant-light): Tapered pendant light in natural finish for kitchen islands and dining rooms. Shop the Rosrin Tapered Pendant Light with free US shipping.
-  Updated: 2026-11-19T18:45:50Z
+  Updated: 2026-12-16T20:36:26Z
   Vendor: Ambrelle
   Product Type: Pendant Lights
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0983/6658/7153/files/Lulu-and-Georgia_3_DiningScene_0275_Site-Crop_Lifestyle_8e33c4d1-4e74-4847-9f24-458c5a649b5d.jpg?v=1795070743
   Price: $49.99 USD
-- [Vellane Rope Flush Mount Light - Soft Glow | Ambrelle](https://ambrelle.co.uk/products/vellane-rope-flush-mount-light): Rope flush mount light in natural finish for hallways and bedrooms. Shop the Vellane Rope Flush Mount Light with free US shipping.
-  Updated: 2026-11-19T18:45:51Z
-  Vendor: Ambrelle
-  Product Type: Flush Mount Ceiling Lights
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0983/6658/7153/files/C8910-PBR.jpg?v=1795070746
-  - [Natural / 10" Dia](https://ambrelle.co.uk/products/vellane-rope-flush-mount-light?variant=68112450257169)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0983/6658/7153/files/C8910-PBR.jpg?v=1795070746
-    Price: $37.99 USD
-  - [Natural / 16" Dia](https://ambrelle.co.uk/products/vellane-rope-flush-mount-light?variant=68112450289937)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0983/6658/7153/files/C8910-PBR.jpg?v=1795070746
-    Price: $66.99 USD
-- [Ashnene Wicker Floor Lamp - Reading Light | Ambrelle](https://ambrelle.co.uk/products/ashnene-wicker-sculptural-floor-lamp): Wicker floor lamp in black and natural finishes for living rooms and reading nooks. Shop the Ashnene Wicker Sculptural Floor Lamp with free US shipping.
-  Updated: 2026-11-21T21:28:19Z
-  Vendor: Ambrelle
-  Product Type: Floor Lamps
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0983/6658/7153/files/Lulu-and-Georgia_7_LivingII_9395_Site-Crop_LIFESTYLE_e3e17fe5-d178-43df-a8f1-ca7e8a81872d.jpg?v=1795070747
-  - [Black](https://ambrelle.co.uk/products/ashnene-wicker-sculptural-floor-lamp?variant=68112450748689)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0983/6658/7153/files/KalaniFloorLamp_Black___A0658316_0031.jpg?v=1795070747
-    Price: $87.99 USD
-  - [Natural](https://ambrelle.co.uk/products/ashnene-wicker-sculptural-floor-lamp?variant=68112450781457)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0983/6658/7153/files/KalaniFloorLamp_Natural___A0658317_0021.jpg?v=1795070747
-    Price: $87.99 USD
-- [Ferlath I 2w LED Bulb - Warm LED Glow | Ambrelle](https://ambrelle.co.uk/products/ferlath-i-2w-led-bulb): I 2w led bulb in tinted finish for pendants and sconces. Shop the Ferlath I 2W LED Bulb with free US shipping.
-  Updated: 2026-11-21T19:06:50Z
-  Vendor: Ambrelle
-  Product Type: LED Light Bulbs
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0983/6658/7153/files/VORN-I-2W-2200K-E26-T_11.jpg?v=1795070749
-  Price: $11.99 USD
-[List Continued](https://ambrelle.co.uk/a/llms-agent/llms.txt?shop=bv7fev-r8.myshopify.com&type=PRODUCTS&cursor=eyJsYXN0X2lkIjoxNTUyOTk3MzQ4MTc0NSwibGFzdF92YWx1ZSI6IjE1NTI5OTczNDgxNzQ1In0%3D)
+[List Continued](https://ambrelle.co.uk/a/llms-agent/llms.txt?shop=bv7fev-r8.myshopify.com&type=PRODUCTS&cursor=eyJsYXN0X2lkIjoxNTUyOTk3MzAyMjk5MywibGFzdF92YWx1ZSI6IjE1NTI5OTczMDIyOTkzIn0%3D)
 
 ## Collections
 
 - [Home page](https://ambrelle.co.uk/collections/frontpage)
-  Updated: 2026-11-19T06:39:14Z
+  Updated: 2026-12-16T20:34:02Z
   Total Products: 1
 - [Chandeliers](https://ambrelle.co.uk/collections/chandeliers)
-  Updated: 2026-11-19T07:21:00Z
+  Updated: 2026-12-16T20:34:02Z
   Total Products: 207
 - [Pendant Lights](https://ambrelle.co.uk/collections/pendant-lights)
-  Updated: 2026-11-19T07:20:58Z
+  Updated: 2026-12-16T20:34:02Z
   Total Products: 243
 - [Wall Sconces](https://ambrelle.co.uk/collections/wall-sconces)
-  Updated: 2026-11-19T07:21:02Z
+  Updated: 2026-12-16T20:34:02Z
   Total Products: 379
 - [Flush Mount Ceiling Lights](https://ambrelle.co.uk/collections/flush-mount-ceiling-lights)
-  Updated: 2026-11-19T07:20:26Z
+  Updated: 2026-12-16T20:34:03Z
   Total Products: 120
 - [Table Lamps](https://ambrelle.co.uk/collections/table-lamps)
-  Updated: 2026-11-27T12:48:46Z
+  Updated: 2026-12-16T20:34:03Z
   Total Products: 334
 - [Floor Lamps](https://ambrelle.co.uk/collections/floor-lamps)
-  Updated: 2026-11-19T07:19:32Z
+  Updated: 2026-12-16T20:34:03Z
   Total Products: 150
 - [Picture Lights](https://ambrelle.co.uk/collections/picture-lights)
-  Updated: 2026-11-19T07:20:05Z
+  Updated: 2026-12-16T20:34:03Z
   Total Products: 7
 - [Vanity Lights](https://ambrelle.co.uk/collections/vanity-lights)
-  Updated: 2026-11-19T07:21:03Z
+  Updated: 2026-12-16T20:34:03Z
   Total Products: 4
 - [Dining Room](https://ambrelle.co.uk/collections/dining-room)
-  Updated: 2026-11-19T07:26:48Z
+  Updated: 2026-12-16T20:34:03Z
   Total Products: 453
 - [Bed Room](https://ambrelle.co.uk/collections/bed-room)
-  Updated: 2026-11-27T12:48:46Z
+  Updated: 2026-12-16T20:34:03Z
   Total Products: 1002
 - [Living Room](https://ambrelle.co.uk/collections/living-room)
-  Updated: 2026-11-27T12:48:46Z
+  Updated: 2026-12-16T20:34:03Z
   Total Products: 1099
 - [Brass](https://ambrelle.co.uk/collections/brass)
-  Updated: 2026-11-27T12:48:46Z
+  Updated: 2026-12-16T20:34:03Z
   Total Products: 712
 - [Black](https://ambrelle.co.uk/collections/black)
-  Updated: 2026-11-19T07:31:48Z
+  Updated: 2026-12-16T20:34:03Z
   Total Products: 300
 - [Bronze](https://ambrelle.co.uk/collections/bronze)
-  Updated: 2026-11-19T07:32:24Z
+  Updated: 2026-12-16T20:34:03Z
   Total Products: 216
 - [Nickel](https://ambrelle.co.uk/collections/nickel)
-  Updated: 2026-11-19T07:32:58Z
+  Updated: 2026-12-16T20:34:03Z
   Total Products: 131
 - [Natural](https://ambrelle.co.uk/collections/natural)
-  Updated: 2026-11-19T07:33:37Z
+  Updated: 2026-12-16T20:34:03Z
   Total Products: 241
 - [Hallway](https://ambrelle.co.uk/collections/hallway)
-  Updated: 2026-11-19T07:45:46Z
+  Updated: 2026-12-16T20:34:03Z
   Total Products: 506
 - [Best Sellers](https://ambrelle.co.uk/collections/best-sellers)
-  Updated: 2026-11-19T07:48:29Z
+  Updated: 2026-12-16T20:34:03Z
   Total Products: 30
 
 ## Blogs
@@ -3468,6 +3433,18 @@
   - [Transform Your Dining Room Lighting with Ambrelle Neritte: Chandelier Size Guide and Perfect Pendant Heights](https://ambrelle.co.uk/blogs/news/transform-your-dining-room-lighting-with-ambrelle-neritte-chandelier-size-guide-and-perfect-pendant-heights): Transform Your Dining Room Lighting with Ambrelle Neritte: Chandelier Size Guide and Perfect Pendant Heights
     Updated: 2026-12-08T10:02:01Z
     Author: Ambrelle
+  - [Illuminate Your Dining Room with the Ambrelle Hala Travertine Tapered Table Lamp and Perfect Pendant Hanging Heights with Our Chandelier Size Guide](https://ambrelle.co.uk/blogs/news/illuminate-your-dining-room-with-the-ambrelle-hala-travertine-tapered-table-lamp-and-perfect-pendant-hanging-heights-with-our-chandelier-size-guide): Illuminate Your Dining Room with the Ambrelle Hala Travertine Tapered Table Lamp and Perfect Pendant Hanging Heights with Our Chandelier Size Guide
+    Updated: 2026-12-09T10:02:48Z
+    Author: Ambrelle
+  - [Guiding Your Interior Lighting: An In-depth Explore into the Chandelier Size Guide with Tips on How High to Hang Dining Room Pendant Lights and Selecting Wall Sconces for Bedrooms and More with Ambrelle Merlane Desk Lamp](https://ambrelle.co.uk/blogs/news/guiding-your-interior-lighting-an-in-depth-explore-into-the-chandelier-size-guide-with-tips-on-how-high-to-hang-dining-room-pendant-lights-and-selecting-wall-sconces-for-bedrooms-and-more-with-ambrelle-merlane-desk-lamp): Guiding Your Interior Lighting: An In-depth Explore into the Chandelier Size Guide with Tips on How High to Hang Dining Room Pendant Lights and Selecting Wall Sconces for Bedrooms and More with Ambrelle Merlane Desk Lamp
+    Updated: 2026-12-14T10:00:22Z
+    Author: Ambrelle
+  - [Illuminate Your Dining Area with the Ambrelle Brarille Outdoor Glass Pendant Light: Chandelier Size Guide and Hanging Heights Explained with Options Like Wall Sconces and Flush Mount Ceiling Lights](https://ambrelle.co.uk/blogs/news/illuminate-your-dining-area-with-the-ambrelle-brarille-outdoor-glass-pendant-light-chandelier-size-guide-and-hanging-heights-explained-with-options-like-wall-sconces-and-flush-mount-ceiling-lights): Illuminate Your Dining Area with the Ambrelle Brarille Outdoor Glass Pendant Light: Chandelier Size Guide and Hanging Heights Explained with Options Like Wall Sconces and Flush Mount Ceiling Lights
+    Updated: 2026-12-15T10:01:58Z
+    Author: Ambrelle
+  - [Finding the Perfect Brass Necklace: An Invite to the Ambrelle Rossatte Globe Pendant while Navigating the Chandelier Size Guide and Optimal Mounting Heights for Your Dining Room Muse with Wall Sconces and Flush Mount Inspirations](https://ambrelle.co.uk/blogs/news/finding-the-perfect-brass-necklace-an-invite-to-the-ambrelle-rossatte-globe-pendant-while-navigating-the-chandelier-size-guide-and-optimal-mounting-heights-for-your-dining-room-muse-with-wall-sconces-and-flush-mount-inspirations): Finding the Perfect Brass Necklace: An Invite to the Ambrelle Rossatte Globe Pendant while Navigating the Chandelier Size Guide and Optimal Mounting Heights for Your Dining Room Muse with Wall Sconces and Flush Mount Inspirations
+    Updated: 2026-12-16T10:02:45Z
+    Author: Ambrelle
 
 ## Store Pages
 
@@ -3481,7 +3458,7 @@
 ## Policies
 
 - [Privacy Policy](https://ambrelle.co.uk/policies/privacy-policy)
-  Updated: 2026-10-31T13:13:33Z
+  Updated: 2026-12-15T20:31:19Z
 - [Shipping Policy](https://ambrelle.co.uk/policies/shipping-policy)
   Updated: 2026-11-19T06:47:59Z
 - [Refund Policy](https://ambrelle.co.uk/policies/refund-policy)
