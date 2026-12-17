@@ -6,46 +6,46 @@
 - Timezone: Australia/Adelaide
 - Created At: 2025-06-21T06:21:38Z
 - Contact Email: carlos.r.lauthier@gmail.com
-- Updated At: 2026-12-09T01:22:22.678Z
+- Updated At: 2026-12-17T01:06:12.669Z
 
 ## Products
 
 - [Metafisica y Autoconocimiento — ¿Quién Te Crees Que Eres? Libro](https://conscioussoulopreneur.com/products/metafisica-libro-espiritual-autoconocimiento): Metafisica y Autoconocimiento: Un Viaje Hacia Tu Verdad InteriorSi la metafisica te ha enseñado algo, es que la verdad de quién eres va mucho más allá de los
-  Updated: 2026-10-23T17:19:49Z
+  Updated: 2026-12-16T21:50:58Z
   Vendor: CONSCIOUS SOULOPRENEUR
   Product Type: Hardcover
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0764/5256/1139/files/gjzqzzq-front-shortedge-384.jpg?v=1789606883
   Price: $44.00 USD
 - [¿Quién Te Crees Que Eres? — Edición Rústica | Your Self-Discovery](https://conscioussoulopreneur.com/products/quien-te-crees-que-eres-edicion-rustica-your-self-discovery-guide-to-personal-growth): ¿Quién eres realmente, más allá de todo lo que te han dicho que eres?La mayoría de nosotros vivimos con una identidad prestada — formada por la familia, la
-  Updated: 2026-10-23T17:19:14Z
+  Updated: 2026-12-16T21:50:58Z
   Vendor: CONSCIOUS SOULOPRENEUR
   Product Type: Paperback
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0764/5256/1139/files/zmn7nn8-front-shortedge-384.jpg?v=1789606891
   Price: $44.00 USD
 - [Who Do You Think You Are? — Hardcover | Spiritual Self-Discovery](https://conscioussoulopreneur.com/products/spiritual-self-discovery-book-hardcover): Who Do You Think You Are? in hardcover, a spiritual memoir exploring identity, consciousness, purpose, and self-discovery. By Ruben Lauthier Wendt.
-  Updated: 2026-12-04T22:20:27Z
+  Updated: 2026-12-16T21:50:59Z
   Vendor: CONSCIOUS SOULOPRENEUR
   Product Type: Hardcover
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0764/5256/1139/files/2mn4j9w-front-shortedge-384.jpg?v=1789606902
   Price: $44.00 USD
 - [Who Do You Think You Are? – A Self-Discovery Memoir for](https://conscioussoulopreneur.com/products/self-discovery-memoir-paperback-bw): The question that changes everything: Who do you really think you are?Most of us go through life with a borrowed identity — shaped by family, culture, and
-  Updated: 2026-10-23T17:19:34Z
+  Updated: 2026-12-16T21:50:59Z
   Vendor: CONSCIOUS SOULOPRENEUR
   Product Type: Paperback
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0764/5256/1139/files/7kz6q26-front-shortedge-384.jpg?v=1789606909
   Price: $44.00 USD
 - [Who Do You Think You Are? — Shared Consciousness Spiritual eBook](https://conscioussoulopreneur.com/products/shared-spiritual-ebook-i-am-scared-who-do-you-think-you-are): Feeling scared and lost? Who Do You Think You Are? is a transformative spiritual eBook that guides you back to your true self. Instant download. 7-day guarantee.
-  Updated: 2026-10-29T11:31:42Z
+  Updated: 2026-12-16T21:50:59Z
   Vendor: CONSCIOUS SOULOPRENEUR
   Product Type: eBook
   Availability: Available
   Price: $6.00 USD
 - [¿Quién Te Crees Que Eres? eBook de Autodescubrimiento Espiritual](https://conscioussoulopreneur.com/products/quien-te-crees-que-eres-ebook-de-autodescubrimiento-espiritual): Explora tu identidad, conciencia y crecimiento personal con ¿Quién Te Crees Que Eres?, un eBook de autodescubrimiento espiritual en español. Descarga digital.
-  Updated: 2026-10-29T11:31:44Z
+  Updated: 2026-12-16T21:50:59Z
   Vendor: Conscious Soulopreneur
   Product Type: eBook
   Availability: Available
@@ -54,25 +54,25 @@
 ## Collections
 
 - [Home page](https://conscioussoulopreneur.com/collections/frontpage): Explore spiritual memoirs and self-discovery books by Carlos Ruben Lauthier Wendt. Available in hardcover, paperback and eBook in English and Spanish.
-  Updated: 2026-10-23T05:35:17Z
+  Updated: 2026-12-16T17:47:14Z
   Total Products: 6
 - [Spanish Version](https://conscioussoulopreneur.com/collections/spanish-version): books in Spanish books in Spanish books in Spanish books in Spanish books in Spanish
-  Updated: 2026-10-23T05:32:16Z
+  Updated: 2026-12-16T17:47:14Z
   Total Products: 3
 - [English Version](https://conscioussoulopreneur.com/collections/english-version-1): English language books English language books English language books English language books
-  Updated: 2026-10-23T05:35:02Z
+  Updated: 2026-12-16T17:47:14Z
   Total Products: 3
 - [SPANISH](https://conscioussoulopreneur.com/collections/spanish): All books in Spanish
-  Updated: 2026-10-23T05:26:41Z
+  Updated: 2026-12-16T17:47:14Z
   Total Products: 2
 - [SPANISH VERSION](https://conscioussoulopreneur.com/collections/spanish-version-1): books in Spanish books in Spanish books in Spanish books in Spanish books in Spanish
-  Updated: 2026-10-23T05:26:41Z
+  Updated: 2026-12-16T17:47:14Z
   Total Products: 2
 - [Self Discovery Reads](https://conscioussoulopreneur.com/collections/self-discovery-reads): self-discovery-readsself-discovery-readsself-discovery-readsself-discovery-readsself-discovery-reads self-discovery-readsself-discovery-reads
-  Updated: 2026-10-23T05:35:17Z
+  Updated: 2026-12-16T17:47:14Z
   Total Products: 6
 - [Spiritual Growth Books](https://conscioussoulopreneur.com/collections/spiritual-growth-books): spiritual growth booksspiritual growth booksspiritual growth booksspiritual growth booksspiritual growth books
-  Updated: 2026-10-23T05:35:17Z
+  Updated: 2026-12-16T17:47:14Z
   Total Products: 6
 
 ## Blogs
@@ -125,7 +125,7 @@
 ## Policies
 
 - [Privacy Policy](https://conscioussoulopreneur.com/policies/privacy-policy)
-  Updated: 2026-10-30T16:28:52Z
+  Updated: 2026-12-15T18:27:57Z
 - [Shipping Policy](https://conscioussoulopreneur.com/policies/shipping-policy)
   Updated: 2026-10-18T21:38:56Z
 - [Refund Policy](https://conscioussoulopreneur.com/policies/refund-policy)
