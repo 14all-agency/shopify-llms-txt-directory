@@ -6,7 +6,7 @@
 - Timezone: America/Chicago
 - Created At: 2026-11-03T20:31:49Z
 - Contact Email: sapientcapitalventures@gmail.com
-- Updated At: 2026-12-10T00:16:48.020Z
+- Updated At: 2026-12-17T00:17:40.323Z
 
 ## Products
 
@@ -2435,16 +2435,16 @@
 ## Collections
 
 - [Blends](https://shopiheartcoffee.com/collections/blends)
-  Updated: 2026-11-28T16:22:04Z
+  Updated: 2026-12-16T20:55:47Z
   Total Products: 25
 - [Flavored](https://shopiheartcoffee.com/collections/flavored)
-  Updated: 2026-11-26T12:28:31Z
+  Updated: 2026-12-16T20:55:47Z
   Total Products: 9
 - [Sample Packs](https://shopiheartcoffee.com/collections/sample-packs)
-  Updated: 2026-11-19T19:54:45Z
+  Updated: 2026-12-16T20:55:47Z
   Total Products: 3
 - [Single Origin](https://shopiheartcoffee.com/collections/single-origin)
-  Updated: 2026-11-25T01:06:07Z
+  Updated: 2026-12-16T20:55:47Z
   Total Products: 14
 
 ## Store Pages
@@ -2463,7 +2463,7 @@
 ## Policies
 
 - [Privacy Policy](https://shopiheartcoffee.com/policies/privacy-policy)
-  Updated: 2026-12-09T22:40:17Z
+  Updated: 2026-12-15T21:57:37Z
 
 ## Optional
 
