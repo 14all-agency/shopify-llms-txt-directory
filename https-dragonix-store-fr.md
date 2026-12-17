@@ -6,12 +6,12 @@
 - Timezone: Europe/Paris
 - Created At: 2026-11-23T12:48:24Z
 - Contact Email: waykodudesert@gmail.com
-- Updated At: 2026-12-10T00:16:17.954Z
+- Updated At: 2026-12-17T00:17:52.668Z
 
 ## Products
 
 - [Katana dépliable imprimé en 3D](https://dragonix-store.fr/products/katana-depliable-imprime-en-3d): Découvrez notre katana dépliable imprimé en 3D sur demande. Modèle articulé résistant, idéal pour cosplay ou décoration. Livraison rapide !
-  Updated: 2026-11-28T10:49:23Z
+  Updated: 2026-12-12T12:45:45Z
   Vendor: Dragonix Store
   Product Type: 
   Availability: Available
@@ -27,7 +27,7 @@
     Availability: Available
     Price: 22,00 € EUR
 - [Dragon articulé imprimé en 3D | Dragonix Store](https://dragonix-store.fr/products/dragon-articule-3d): Découvrez un dragon articulé imprimé en 3D, disponible en plusieurs coloris. Une figurine originale pour décorer un bureau ou compléter une collection.
-  Updated: 2026-12-02T22:15:57Z
+  Updated: 2026-12-13T00:44:18Z
   Vendor: Dragonix Store
   Product Type: Figurine 3D
   Availability: Available
@@ -48,7 +48,7 @@
     Availability: Not Available
     Price: 22,00 € EUR
 - [T-shirt classique unisexe 100 % coton | Dragonix Store](https://dragonix-store.fr/products/t-shirt-classique-unisexe): Le t-shirt classique unisexe 100 % coton vous aidera à obtenir un look plus structuré. Sa jolie coupe et ses lignes nettes sur les bords en font un vêtement facile à assortir avec les tenues streetwear superposées. De plus, il est extrêmement tendance maintenant ! • 100 % coton • Le gris sport est composé de 90 % de coton et de 10 % de polyester • Le gris cendré est composé de 99 % de coton et de 1 % de polyester • Les couleurs chinées sont 50 % de coton et 50 % de polyester • Poids du tissu : 170-180 g/m² (5,0-5,3 oz/yd²) • Fil ouvert • Tissu tubulaire • Ruban au col et aux épaules • Double couture aux manches et à l'ourlet inférieur • Produit vierge provenant du Honduras, du Nicaragua, d'Haïti, de la République dominicaine, du Bangladesh, du Mexique Avertissements : • En raison des propriétés du tissu, la variante de couleur blanche peut apparaître blanc cassé plutôt que blanc vif. • Des taches de couleur foncée peuvent être observées pour la couleur Natural.Guide des tailles LONGUEUR (cm) LARGEUR (cm) LONGUEUR DE LA MANCHE (cm) S 71.1 45.7 39.7 M 73.7 50.8 43.2 L 76.2 55.9 47 XL 78.7 61 50.8 2XL 81.3 66 54.6 3XL 83.8 71.1 58 4XL 86.4 76.2 61.5 5XL 89 81.3 64.3
-  Updated: 2026-11-29T08:52:42Z
+  Updated: 2026-12-14T02:42:29Z
   Vendor: Dragonix Store 
   Product Type: 
   Availability: Available
@@ -118,7 +118,7 @@
     Image: https://cdn.shopify.com/s/files/1/1074/8415/2156/files/unisex-classic-tee-white-front-6b05947a6f566.jpg?v=1795527816
     Price: 15,00 € EUR
 - [Sweat à Capuche Unisexe de la boutique officielle !](https://dragonix-store.fr/products/sweat-a-capuche-unisexe): Sweat à capuche Unisexe hyper stylé et hyper durable ! Dragonix store • Dragonix corp
-  Updated: 2026-11-29T08:52:56Z
+  Updated: 2026-12-12T12:45:50Z
   Vendor: Dragonix Store 
   Product Type: 
   Availability: Available
@@ -156,7 +156,7 @@
     Image: https://cdn.shopify.com/s/files/1/1074/8415/2156/files/unisex-premium-pullover-hoodie-white-front-6b0598b89009c.png?v=1795528907
     Price: 44,00 € EUR
 - [Support téléphone sous écran PC imprimé en 3D | Dragonix Store](https://dragonix-store.fr/products/support-telephone-sous-ecran): Libérez de la place sur votre bureau avec ce support de téléphone sous écran, imprimé en 3D. Compatible avec la plupart des smartphones et utilisable en portrait ou paysage.
-  Updated: 2026-12-02T22:15:58Z
+  Updated: 2026-12-12T12:45:45Z
   Vendor: Dragonix Store 
   Product Type: Accessoire de bureau
   Availability: Available
@@ -178,7 +178,7 @@
     Image: https://cdn.shopify.com/s/files/1/1074/8415/2156/files/1000009722.jpg?v=1795860781
     Price: 15,99 € EUR
 - [Porte-clés prénom personnalisé effet Bubble 3D | Dragonix Store](https://dragonix-store.fr/products/porte-cles-personnalise-bubble): Créez un porte-clés personnalisé avec un prénom ou un mot en relief effet Bubble. Plusieurs coloris disponibles, imprimé en 3D.
-  Updated: 2026-12-02T22:15:58Z
+  Updated: 2026-12-12T12:45:45Z
   Vendor: Dragonix Store 
   Product Type: Porte-clés personnalisé
   Availability: Available
@@ -202,14 +202,14 @@
     Availability: Available
     Price: 5,00 € EUR
 - [Porte-clés personnalisé à lettres et clics | Dragonix Store](https://dragonix-store.fr/products/porte-cles-personnalisable-avec-nom-mot-a-cliquet): Composez un porte-clés personnalisé avec des lettres et des couleurs au choix. Une petite création originale à accrocher à vos clés ou à votre sac.
-  Updated: 2026-12-02T22:15:57Z
+  Updated: 2026-12-12T12:45:46Z
   Vendor: Dragonix Store 
   Product Type: Porte-clés personnalisé
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1074/8415/2156/files/1000009728.jpg?v=1795869827
   Price: 13,99 € EUR
 - [Dragon Serpent – figurine articulée imprimée en 3D | Dragonix Store](https://dragonix-store.fr/products/dragon-serpent): Découvrez le Dragon Serpent, une figurine imprimée en 3D au design sinueux et détaillé. Disponible en plusieurs coloris pour décorer un bureau ou une étagère.
-  Updated: 2026-12-02T22:15:58Z
+  Updated: 2026-12-12T12:45:45Z
   Vendor: Dragonix Store 
   Product Type: Figurine 3D
   Availability: Available
@@ -230,60 +230,100 @@
     Availability: Available
     Price: 16,99 € EUR
 - [Cœur flottant imprimé en 3D – décoration | Dragonix Store](https://dragonix-store.fr/products/coeur-flottant): Une décoration imprimée en 3D avec un cœur rouge au centre d'une structure ajourée. Vérifiez la disponibilité avant commande.
-  Updated: 2026-12-02T22:16:01Z
+  Updated: 2026-12-13T00:44:14Z
   Vendor: Dragonix Store
   Product Type: Décoration 3D
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1074/8415/2156/files/coeur_flottant_2.webp?v=1796067214
   Price: 32,99 € EUR
 - [Bougeoir design décoratif imprimé en 3D | Dragonix Store](https://dragonix-store.fr/products/bougeoir-design-lumineux): Découvrez un bougeoir design ajouré imprimé en 3D, pensé pour une décoration chaleureuse avec une bougie LED adaptée.
-  Updated: 2026-12-02T22:16:00Z
+  Updated: 2026-12-13T00:44:12Z
   Vendor: Dragonix Store
   Product Type: Décoration 3D
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1074/8415/2156/files/cbc250c2e1a9b955.webp?v=1796066912
   Price: 14,99 € EUR
 - [Vase ondulé moderne imprimé en 3D | Dragonix Store](https://dragonix-store.fr/products/vase-ondule-moderne-3d): Vase décoratif ondulé imprimé en 3D, d'environ 18 cm. Convient à la décoration intérieure et aux fleurs séchées uniquement, pas à l'eau.
-  Updated: 2026-12-02T22:16:01Z
+  Updated: 2026-12-12T23:38:06Z
   Vendor: Dragonix Store 
   Product Type: Décoration 3D
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1074/8415/2156/files/vase_1.webp?v=1796070339
   Price: 19,99 € EUR
 - [Tête de dragon murale imprimée en 3D | Dragonix Store](https://dragonix-store.fr/products/tete-dragon-murale): Décoration murale en forme de tête de dragon, imprimée en 3D. Une pièce originale pour un bureau, une chambre ou un espace gaming.
-  Updated: 2026-12-02T22:16:02Z
+  Updated: 2026-12-12T12:45:45Z
   Vendor: Dragonix Store 
   Product Type: Décoration murale 3D
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1074/8415/2156/files/2025-05-17_a2b76c3069b5d_bf0f33ce-72cb-4dee-b77e-91e430d482b9.webp?v=1796070703
   Price: 24,99 € EUR
+- [Lampe Torche Minecraft – Murale/Sur Pied](https://dragonix-store.fr/products/torche-minecraft): Torche Minecraft imprimée en 3D : illuminez votre setup gaming avec cette lampe iconique, à poser sur un bureau ou à fixer au mur.
+  Updated: 2026-12-12T12:45:45Z
+  Vendor: Dragonix Store 
+  Product Type: 
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/1074/8415/2156/files/1000010302.jpg?v=1797014609
+  - [Mural](https://dragonix-store.fr/products/torche-minecraft?variant=60302033584476)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/1074/8415/2156/files/1000010302.jpg?v=1797014609
+    Price: 51,99 € EUR
+  - [Pied sol](https://dragonix-store.fr/products/torche-minecraft?variant=60302033617244)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/1074/8415/2156/files/1000010303_d0b3fe83-3d75-4e4b-bbb4-75edeb4e1a30.jpg?v=1797019500
+    Price: 51,99 € EUR
+- [Lampe LED imprimée en 3D – Design Moderne et Épuré](https://dragonix-store.fr/products/lampe-led): Lampe d'ambiance LED imprimée en 3D, disponible en 2 designs géométriques modernes. Éclairage doux basse consommation pour bureau ou table de chevet
+  Updated: 2026-12-12T19:39:16Z
+  Vendor: Dragonix Store 
+  Product Type: Décoration 3D
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/1074/8415/2156/files/1000010340.png?v=1797061018
+  - [Modèle A](https://dragonix-store.fr/products/lampe-led?variant=60308667105628)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/1074/8415/2156/files/1000010340.png?v=1797061018
+    Price: 44,90 € EUR
+  - [Modèle B](https://dragonix-store.fr/products/lampe-led?variant=60308667138396)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/1074/8415/2156/files/1000010345.jpg?v=1797061858
+    Price: 44,90 € EUR
 
 ## Collections
 
 - [Page d’accueil](https://dragonix-store.fr/collections/frontpage)
-  Updated: 2026-12-02T10:16:23Z
+  Updated: 2026-12-12T12:44:42Z
   Total Products: 5
 - [Exemples de produits Autre](https://dragonix-store.fr/collections/other-example-products)
-  Updated: 2026-11-28T10:25:59Z
+  Updated: 2026-12-11T13:31:10Z
   Total Products: 1
 - [Dessins](https://dragonix-store.fr/collections/dessins): Découvre mes dessins et trouve la création qui te ressemble.
-  Updated: 2026-11-30T15:44:54Z
+  Updated: 2026-12-11T13:31:10Z
   Total Products: 0
 - [Figurines articulées](https://dragonix-store.fr/collections/articule): Retrouvez les figurines articulées imprimées en 3D de Dragonix Store : des créations originales à manipuler et à exposer.
-  Updated: 2026-12-02T10:16:31Z
+  Updated: 2026-12-12T12:44:42Z
   Total Products: 2
 - [Cadeaux personnalisés](https://dragonix-store.fr/collections/cadeaux-personnalises)
-  Updated: 2026-12-02T10:15:52Z
+  Updated: 2026-12-11T13:31:10Z
   Total Products: 2
 - [Accessoires tech](https://dragonix-store.fr/collections/accessoires-tech): Des accessoires pratiques imprimés en 3D pour améliorer et organiser votre espace de bureau et votre setup.
   Updated: 2026-12-02T10:16:34Z
   Total Products: 1
 - [Figurines 3D](https://dragonix-store.fr/collections/figurines-3d): Découvrez les figurines et créations imprimées en 3D de Dragonix Store, pensées pour décorer votre espace ou offrir un cadeau original.
-  Updated: 2026-12-02T10:16:36Z
+  Updated: 2026-12-12T12:44:42Z
   Total Products: 2
 - [Décorations 3D](https://dragonix-store.fr/collections/decorations-3d): Une sélection d'objets décoratifs imprimés en 3D pour personnaliser votre intérieur.
-  Updated: 2026-12-02T10:16:38Z
-  Total Products: 4
+  Updated: 2026-12-13T12:38:19Z
+  Total Products: 5
+- [All Products (AI Product Description-ChatGPT)](https://dragonix-store.fr/collections/all-products-ai-product-description-chatgpt): Bulk Description Generator This hidden collection is created exclusively to help you generate product descriptions for all your products at once—it remains hidden from your storefront. Steps to Generate All Product Descriptions: Start on the Home Screen: Open the app's home screen and follow the easy flow for content generation. Select "Entire Collection" to be redirected to the collection order page and click Start. Select Your Collection: Choose this collection All Products (AI Product Description-ChatGPT) for which you want to generate descriptions. Generate Descriptions: Click the Generate button to automatically create new product descriptions for all the products in the selected collection. This streamlined process lets you update your product details quickly and efficiently, boosting your store's SEO and customer engagement without affecting your live storefront.
+  Updated: 2026-12-15T16:58:47Z
+  Total Products: 14
+- [Dji](https://dragonix-store.fr/collections/drones-accessoires-dji): Découvrez notre sélection DJI : drones haute précision, stabilisateurs et accessoires indispensables. Captation vidéo 4K fluide et livraison rapide en France
+  Updated: 2026-12-12T14:36:08Z
+  Total Products: 0
+- [Lampes](https://dragonix-store.fr/collections/lampe)
+  Updated: 2026-12-13T10:56:52Z
+  Total Products: 2
+- [Figurines](https://dragonix-store.fr/collections/figurines)
+  Updated: 2026-12-13T10:56:45Z
+  Total Products: 2
 
 ## Blogs
 
@@ -302,6 +342,18 @@
     Updated: 2026-12-02T18:46:04Z
     Author: Dragonix
     Tags: Atelier, Bambu Lab X1 Carbon, Fabrication 3D, Impression 3D, PETG, PLA, Prototype, TPU
+  - [Exploitez l'impression 3D pour inventer des créations originales et branchées à offrir](https://dragonix-store.fr/blogs/actualites/exploitez-limpression-3d-pour-inventer-des-creations-originales-et-branchees-a-offrir): Exploitez l'impression 3D pour inventer des créations originales et branchées à offrir
+    Updated: 2026-12-11T11:19:21Z
+    Author: Dragonix
+  - [Les nouvelles tendances en matière d'accessoires tech imprimés en 3D pour les passionnés de technologie](https://dragonix-store.fr/blogs/actualites/les-nouvelles-tendances-en-matiere-daccessoires-tech-imprimes-en-3d-pour-les-passionnes-de-technologie): Les nouvelles tendances en matière d'accessoires tech imprimés en 3D pour les passionnés de technologie
+    Updated: 2026-12-11T11:19:08Z
+    Author: Dragonix
+  - [FAQ sur l'utilisation d'impression 3D pour des designs d'objets uniques](https://dragonix-store.fr/blogs/actualites/faq-sur-lutilisation-dimpression-3d-pour-des-designs-dobjets-uniques): FAQ sur l'utilisation d'impression 3D pour des designs d'objets uniques
+    Updated: 2026-12-11T11:18:57Z
+    Author: Dragonix
+  - [Quelle impression 3D sur mesure choisir pour sublimer votre décoration?](https://dragonix-store.fr/blogs/actualites/quelle-impression-3d-sur-mesure-choisir-pour-sublimer-votre-decoration): Quelle impression 3D sur mesure choisir pour sublimer votre décoration?
+    Updated: 2026-12-13T12:06:01Z
+    Author: Dragonix
 - [Impression 3D](https://dragonix-store.fr/blogs/impression-3d)
   - [De l'idée au prototype : comment je conçois et j'imprime mes pièces sur X1 Carbon](https://dragonix-store.fr/blogs/impression-3d/x1-carbon): <p>De la sélection du matériau (PLA, PETG, TPU) aux réglages avant impression : découvre comment chaque pièce est préparée sur Bambu Lab X1 Carbon.</p>
 <p> </p>
@@ -321,15 +373,17 @@
   Updated: 2026-11-24T00:20:58Z
 - [Blog](https://dragonix-store.fr/pages/blog): Découvrez le blog Dragonix Store : actualités, inspirations et récits autour de l’art fantasy, des dragons et des créations illustrées.
   Updated: 2026-11-27T22:21:14Z
+- [Le QG | La marque et l’atelier Dragonix](https://dragonix-store.fr/pages/le-qg): Bienvenue au QG de DRAGONIX CORPDragonix réunit l’univers des dragons, les objets décoratifs et les créations personnalisées. Dragons articulés, ac...
+  Updated: 2026-12-13T10:51:55Z
 
 ## Policies
 
 - [Privacy Policy](https://dragonix-store.fr/policies/privacy-policy)
-  Updated: 2026-12-06T15:45:50Z
+  Updated: 2026-12-16T02:06:59Z
 - [Shipping Policy](https://dragonix-store.fr/policies/shipping-policy)
   Updated: 2026-11-24T00:44:29Z
 - [Refund Policy](https://dragonix-store.fr/policies/refund-policy)
-  Updated: 2026-11-24T00:38:18Z
+  Updated: 2026-12-10T16:07:54Z
 - [Terms of Service](https://dragonix-store.fr/policies/terms-of-service)
   Updated: 2026-11-24T00:39:51Z
 - [Contact Information](https://dragonix-store.fr/policies/contact-information)
