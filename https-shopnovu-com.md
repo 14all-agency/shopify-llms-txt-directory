@@ -6,7 +6,7 @@
 - Timezone: America/New_York
 - Created At: 2026-10-02T05:10:58Z
 - Contact Email: kevinhuff1203@icloud.com
-- Updated At: 2026-12-09T01:05:04.231Z
+- Updated At: 2026-12-17T00:58:36.553Z
 
 ## Products
 
@@ -60,7 +60,7 @@
 ## Policies
 
 - [Privacy Policy](https://shopnovu.com/policies/privacy-policy)
-  Updated: 2026-11-01T00:56:45Z
+  Updated: 2026-12-15T20:54:54Z
 - [Refund Policy](https://shopnovu.com/policies/refund-policy)
   Updated: 2026-10-11T18:38:01Z
 - [Terms of Service](https://shopnovu.com/policies/terms-of-service)
