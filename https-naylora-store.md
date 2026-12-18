@@ -6,54 +6,54 @@
 - Timezone: Australia/Melbourne
 - Created At: 2026-06-28T06:45:04Z
 - Contact Email: support@digicollex.com
-- Updated At: 2026-12-10T01:51:02.124Z
+- Updated At: 2026-12-18T01:26:48.616Z
 
 ## Products
 
 - [Restora™ Heart Shaped Memory Foam Pillow](https://naylora.store/products/love-heart-shaped-memory-foam-leg-pillow): Product information: Restora™Size: 25*23 * 13CM Color: dark blue jacquard, gray, blue, white, pink, yellow Material: Memory Foam Details of bedding: memory pillow Applicable object:  Packing list: Foam Leg Pillow x1pc Product Image:
-  Updated: 2026-11-30T10:25:38Z
+  Updated: 2026-12-17T17:16:00Z
   Vendor: Digi Collex
   Product Type: Leg Pillow
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1034/2183/7595/files/532265e3-d325-422f-a480-05775e744b80.png?v=1784890130
   Price: $24.99 USD
 - [Frovia™ Foldable Ice Ball 2in1 Portable Cup](https://naylora.store/products/foldable-ice-ball-cup-2in1-silicone-portable): Overview: Unique design, stylish and beautiful. Good material, High quality. 100% Brand New. Product information: Color: [1-piece set] Lemon Yellow – easy to unmold/smooth, uniform ice cubes; [1-piece set] Sky Blue – easy to unmold/smooth, uniform ice cubes Material: Food-grade silicone Product capacity: 380 mL Unfolded dimensions: 91 × 91 × 152 mm Folded dimensions: 91 × 91 × 81 mm Packing list: 1 * Mold Product Image:
-  Updated: 2026-08-29T03:10:49Z
+  Updated: 2026-12-17T17:16:00Z
   Vendor: Digi Collex
   Product Type: Foldable Silicon Glass
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1034/2183/7595/files/f8397fdc-2e88-4651-9477-92d65870773f.png?v=1785065350
   Price: $17.99 USD
 - [Nuvella Collagen Neck Wrinkle Cream](https://naylora.store/products/collagen-scraping-neck-wrinkle-cream): Product information: 💖 Restore Youthful, Firmer & Smoother Skin in Just Minutes a Day Turn your daily skincare routine into a luxurious anti-aging ritual. Our Collagen Neck Wrinkle Cream™ combines a deeply nourishing collagen formula with an innovative built-in Gua Sha massage applicator Ingredients: water, glycerin, mineral oil, glycerol stearate, 1,2- hexanediol, carbomer, arginine, hydrolyzed collagen, DNA sodium. Packing list: Neck cream *1
-  Updated: 2026-11-30T10:25:35Z
+  Updated: 2026-12-17T17:16:01Z
   Vendor: Digi Collex
   Product Type: Neck Wrinkle Cream
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1034/2183/7595/files/42d7125d-2743-4d08-be3d-b36d6227936b.png?v=1784852807
   Price: $24.99 USD
 - [SwiftChop™ Vegetable Chopper Slicer](https://naylora.store/products/vegetable-slicer): OverviewMultifunctional - Hand-cranked operation for slicing, grating, and grinding vegetables and meatManual Efficiency - No electricity required, suitable for all kitchen environmentsCompact Design - Space-saving and easy to store, ideal for household useDurable Construction - Made from stainless steel and PP materials for long-lasting performanceVersatile Blades - Interchangeable parts for various cutting styles including slicing and shredding SpecificationsProduct Weight: 560gPackage Dimensions: 20cm * 16.5cm * 13cmColor Options: Wine Red, Green, Sky Blue, White, BlackMaterial: Stainless Steel, PPPackage Type: Color Box Packing ListMultifunctional Vegetable Cutter1Interchangeable Blades1 setUser Manual*1 OverviewMultifunctional - Hand-cranked operation for slicing, grating, and grinding vegetables and meatManual Efficiency - No electricity required, suitable for all kitchen environmentsCompact Design - Space-saving and easy to store, ideal for household useDurable Construction - Made from stainless steel and PP materials for long-lasting performanceVersatile Blades - Interchangeable parts for various cutting styles including slicing and shredding SpecificationsProduct Weight: 560gPackage Dimensions: 20cm * 16.5cm * 13cmColor Options: Wine Red, Green, Sky Blue, White, BlackMaterial: Stainless Steel, PPPackage Type: Color Box Packing ListMultifunctional Vegetable Cutter1Interchangeable Blades1 setUser Manual*1 ??????18.5kg Overview Multifunctional - Hand-cranked operation for slicing, grating, and grinding vegetables and meat Manual Efficiency - No electricity required, suitable for all kitchen environments Compact Design - Space-saving and easy to store, ideal for household use Durable Construction - Made from stainless steel and PP materials for long-lasting performance Versatile Blades - Interchangeable parts for various cutting styles including slicing and shredding Specifications Product Weight: 560g Package Dimensions: 20cm * 16.5cm * 13cm Color Options: Wine Red, Green, Sky Blue, White, Black Material: Stainless Steel, PP Package Type: Color Box Packing List Multifunctional Vegetable Cutter1 Interchangeable Blades1 set User Manual*1
-  Updated: 2026-08-29T16:44:06Z
+  Updated: 2026-12-17T17:16:01Z
   Vendor: Digi Collex
   Product Type: kitchen
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1034/2183/7595/files/ChatGPT_Image_Aug_11_2026_10_00_32_PM_4.png?v=1786449690
   Price: $24.99 USD
 - [AbRova™ Pro 4-Wheel Auto Rebound Abs Roller](https://naylora.store/products/abrova™-pro-4-wheel-automatic-rebound-ab-roller): Product information: AbRova™ Pro 4-Wheel Automatic Rebound Ab Roller Applicable scenarios: fitness equipment, fitness body shaping Color: [four-wheel 8-elbow support-Black] Strong rebound no timer mobile phone smart interconnection send hassock, [Four-wheel 8-elbow support-Orange] Strong rebound no timer mobile phone smart interconnection send ha socks, [four-wheel 8-elbow support-Blue] Strong rebound no timer mobile phone smart interconnection get no hassock Packing list: 1* Abdominal Wheel Product Image:
-  Updated: 2026-10-16T05:27:10Z
+  Updated: 2026-12-17T17:16:01Z
   Vendor: Digi Collex
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1034/2183/7595/files/af53afc7-cf1e-4103-83c5-07d55576fcab.png?v=1786963347
   Price: $49.99 USD
 - [Sovane™ Shoe Dryer](https://naylora.store/products/tank-style-shoe-dryer-shoe-sterilizer-household-drying-device): Product information: Color: New drum dryer – white, New drum dryer – gray Rated power: 130 Rated voltage: 220 Rated frequency: 50 Hz Packing list: Shoe drying device *1 set Product Image:
-  Updated: 2026-08-29T16:44:07Z
+  Updated: 2026-12-17T17:16:01Z
   Vendor: Digi Collex
   Product Type: ABRova™ Pro 4-Wheel Automatic Rebound Ab
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1034/2183/7595/files/ChatGPT_Image_Aug_19_2026_08_29_48_AM_1.png?v=1787092517
   Price: $31.99 USD
 - [Sovane™ Pro Portable Quick-drying Shoes Dryer](https://naylora.store/products/portable-foldable-timing-quick-drying-shoes-dryer): Product information: Specification: Shoe dryer Rated Power: 180 Rated Voltage: 220 Rated frequency: 50 Packing list: Shoes Dryer*1pcs 4 arms extendable Product Image:
-  Updated: 2026-08-29T16:44:07Z
+  Updated: 2026-12-17T17:16:02Z
   Vendor: Digi Collex
   Product Type: electric shoe dryer
   Availability: Available
@@ -71,7 +71,7 @@
     Image: https://cdn.shopify.com/s/files/1/1034/2183/7595/files/ChatGPT_Image_Aug_19_2026_07_16_45_PM_1.png?v=1787131041
     Price: $39.99 USD
 - [Pelfix™ Thigh Pelvic Floor Trainer](https://naylora.store/products/pelvic-floor-muscle-trainer-leg-beauty): Product information: Applicable scenarios: running sports, fitness equipment, health massage, fitness and body shaping, others Specifications: not counting pink, not counting Blue Category: Yoga auxiliary products Packing list: Leg clamp * 1 Product Image:
-  Updated: 2026-09-26T01:29:27Z
+  Updated: 2026-12-17T17:16:02Z
   Vendor: Digi Collex
   Product Type: ABRova™ Pro 4-Wheel Automatic Rebound Ab
   Availability: Available
@@ -85,35 +85,35 @@
     Image: https://cdn.shopify.com/s/files/1/1034/2183/7595/files/ChatGPT_Image_Aug_29_2026_07_30_00_AM_8.png?v=1787953308
     Price: $22.99 USD
 - [Mopiq™ 360° Cleaning brush with Long Handle](https://naylora.store/products/long-handle-floor-cleaning-brush-with-cloth-attachment): Overview Mopiq™ Long Handle Design - Extended reach for effortless cleaning without bending Cloth Clamping Mechanism - Secure fabric attachment for efficient scrubbing Multi-Surface Applicability - Effective on bathroom tiles, floor gaps, and ceramic surfaces Durable Construction - Robust materials ensure long-lasting cleaning performance Specifications Weight: 430 grams Net Content: 200ml Color Options: Floor brush crevice brush Packing List floor brush*1 cloth attachment*1
-  Updated: 2026-11-01T12:46:05Z
+  Updated: 2026-12-17T17:16:03Z
   Vendor: DIGICOLLEX
   Product Type: 360 floor brush
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1034/2183/7595/files/ChatGPT_Image_Sep_5_2026_04_27_41_PM_1.png?v=1788589995
   Price: $24.99 USD
 - [Magnova™ Magnesium Complex](https://naylora.store/products/magnesium-capsule-complex-health-products): Product Information： Main raw material: magnesium Net content: 50g Type: Capsule Packing List： Capsule * 1 set
-  Updated: 2026-11-09T00:37:55Z
+  Updated: 2026-12-17T17:16:03Z
   Vendor: Digi Collex
   Product Type: health
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1034/2183/7595/files/ChatGPT_Image_Sep_6_2026_08_40_28_AM_1.png?v=1788671541
   Price: $21.99 USD
 - [RootNova™Hair Growth Cap Set](https://naylora.store/products/red-light-physical-therapy-hair-care-cap-portable-carry-on): Product information: Material:Polyester Style:Fashion Simple Features:Red light hair care Color:black Size Information: Packing list: Hat*1 Microneedle roller *1 1 x Head Massager Essential oil * 1 Product Image:
-  Updated: 2026-09-11T09:40:53Z
+  Updated: 2026-12-17T17:16:03Z
   Vendor: Digi Collex
   Product Type: 1 Hair Growth Cap
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1034/2183/7595/files/ChatGPT_Image_Sep_10_2026_07_29_46_AM_f8a85adf-7005-49b2-9d12-7c41500cc967.png?v=1788993089
   Price: $59.99 USD
 - [Rootiva™ Rosemary Rice Water Hair Growth Spray](https://naylora.store/products/rosemary-rice-water-hair-spray): Product information: Benefits: Moisturizing Suitable Skin Types: All skin types Color Classification: Rosemary & Rice, 200 ml (For export trade only; not available for  in the domestic market. By purchasing this product, you agree to and accept the disclaimer.) Category: Body Care Set Applicable Audience: All users Specifications: Standard size Packing list: Spray x1pc Product Image: Actual Product Photo
-  Updated: 2026-10-31T02:03:06Z
+  Updated: 2026-12-17T17:16:04Z
   Vendor: Digi Collex
   Product Type: 1 Hair Growth Cap
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1034/2183/7595/files/ChatGPT_Image_Sep_14_2026_06_22_01_PM.png?v=1789374154
   Price: $15.00 USD
 - [Matte Translucent iPhone Stand Cover](https://naylora.store/products/matte-translucent-case-for-iphone-18-pro-pro-max-for-magsafe-charge-anti-fingerprint-stand-holder-cover): SPECIFICATIONS Design: Transparent Features: Anti-Fingerprint,Anti-Scratch,With Holder,WIth Kickstand,Matte / Anti-Glare High-concerned chemical: none Main Material: Pc + tpu Origin: Mainland China Type: FULL COVERAGE semi_Choice: yes
-  Updated: 2026-09-18T22:31:39Z
+  Updated: 2026-12-17T17:16:04Z
   Vendor: DIGICOLLEX
   Product Type: 
   Availability: Available
@@ -209,7 +209,7 @@
     Availability: Available
     Price: $24.99 USD
 - [Iphone 18 Pro magsafe case](https://naylora.store/products/iphone-18-pro-magnetic-suction-phone-case): Overview Matte Texture: Provides a non-slip grip and a premium matte feel. 360� Magnetic Stand: Built-in rotating ring for convenient hands-free viewing and comfortable grip. Shockproof & Anti-Fall: Designed with protective edges to absorb impact and protect the phone. Anti-Fingerprint & Anti-Fouling: Surface resists smudges, keeping the case clean. Magnetic Suction: Integrated magnets for secure attachment to magnetic car mounts and accessories. Heat Dissipation: Helps keep the phone cool during use. Slim Fit & Simple Style: Lightweight design that maintains the phone's original profile. Specifications Material: Acrylic Color Options: Black, White, Purple, Pink, Green, Blue, Orange Compatible Models: iPhone17, iPhone17Pro, iPhone17ProMax, iPhone18Pro, iPhone18ProMax Style: All-Inclusive Wrap Surface Finish: Frosted/Matte Functionality: Shockproof, Support Stand, Magnetic, Heat Dissipation, Anti-Wear, Anti-Fall, Anti-Fouling, Anti-Fingerprint Packing List phone case*1
-  Updated: 2026-09-19T00:00:40Z
+  Updated: 2026-12-17T17:16:04Z
   Vendor: Digi Collex
   Product Type: Iphone Case
   Availability: Available
@@ -280,7 +280,7 @@
     Availability: Available
     Price: $19.99 USD
 - [iPhone 18 Airbag Drop Case](https://naylora.store/products/iphone-18-17-pro-max-airbag-drop-protection-case): SPECIFICATIONS Choice: yes Design: Plain Features: Magnetic,Anti-Fingerprint,Anti-Scratch,Non-Slip High-concerned chemical: none Main Material: Pc + tpu Origin: Mainland China semi_Choice: yes
-  Updated: 2026-09-18T12:42:45Z
+  Updated: 2026-12-17T17:16:04Z
   Vendor: Digi Collex
   Product Type: Iphone Case
   Availability: Available
@@ -436,7 +436,7 @@
     Availability: Available
     Price: $39.99 USD
 - [Wrapora™ 3-in-1 Kitchen Wrap Dispenser](https://naylora.store/products/magnetic-suction-refrigerator-no-punching-cutter): Product information: Material: ABS Color: gray, bamboo pattern Style: modern and simple Specification: no film Size: 372x138x82mm Packing list: Cutter X1PCS
-  Updated: 2026-11-01T00:38:04Z
+  Updated: 2026-12-17T17:16:05Z
   Vendor: Digi Collex
   Product Type: kitchen
   Availability: Available
@@ -450,7 +450,7 @@
     Image: https://cdn.shopify.com/s/files/1/1034/2183/7595/files/ChatGPT_Image_Sep_19_2026_03_21_04_PM_1.png?v=1789795328
     Price: $39.99 USD
 - [Ergonomic Cervical Memory Foam Pillow](https://naylora.store/products/hot--slow-rebound-memory-pillow): Product information: Product dimensions: 60*40*12 cm Manufacturing process: Foaming process Material: Memory foam Filler: Polyurethane Packing list: Pillow*1 Product Image:
-  Updated: 2026-12-03T23:43:55Z
+  Updated: 2026-12-17T17:16:05Z
   Vendor: NAYLORA
   Product Type: neck pillow
   Availability: Available
@@ -468,7 +468,7 @@
     Image: https://cdn.shopify.com/s/files/1/1034/2183/7595/files/ChatGPT_Image_Sep_27_2026_02_01_15_PM.png?v=1790481695
     Price: $34.99 USD
 - [Reliva™ Easy-Zip Compression Socks](https://naylora.store/products/mens-and-womens-sports-zipper-elastic-socks): Product information: Pattern: solid color Color: gray, skin color, black, copper skin color, Copper Black, butterfly, stripes Length of socks: Middle calf Size: S/M,L/XL,XXL Thickness: medium Fabric name: Nylon Yarn Main fabric composition: Nylon Inventory Type: entire transaction Function: breathable, shaping, sweat absorption, anti-friction Suitable season: summer, winter, spring, autumn Style: Sports Craft: Jacquard Packing list: Socks*1(Pair) Product Image: Actual Product Photo
-  Updated: 2026-12-08T06:29:27Z
+  Updated: 2026-12-17T17:16:05Z
   Vendor: naylora
   Product Type: zip socks
   Availability: Available
@@ -506,7 +506,7 @@
     Image: https://cdn.shopify.com/s/files/1/1034/2183/7595/files/Beige_Ribbed_Knee-High_Zipper_Socks.png?v=1790939124
     Price: $15.00 USD
 - [Veluna™ Heat & Massage Therapy Belt](https://naylora.store/products/electric-heating-uterus-waist-warmer-therapeutic-heat-pad-waist-support-belt): Product information: Power Source: Rechargeable Function: Timer Specifications: Black Heating Pad, Black Heating Pad + Abdominal Massage, Black Heating Pad + Abdominal and Lumbar Massage Packing list: Belt x1Set Product Image:
-  Updated: 2026-10-10T21:47:12Z
+  Updated: 2026-12-17T17:16:06Z
   Vendor: naylora
   Product Type: electric
   Availability: Available
@@ -544,7 +544,7 @@
     Image: https://cdn.shopify.com/s/files/1/1034/2183/7595/files/ChatGPT_Image_Oct_9_2026_10_05_57_AM.png?v=1791500964
     Price: $43.99 USD
 - [Spiora™ Lower Back Spinal support Belt](https://naylora.store/products/lower-back-spinal-care-support-belt): SIZE（cm) Length(cm） waistline(cm） S 110 75-100 M 110 75-100 L 125 90-113 XL 125 90-113 1. three-level detachable back support, to provide more support at the back. A. It is designed according to the physiological curvature of the spine. B. Consumers can adjust the support force according to their own needs or even remove it. 2. Two detachable magical sized stands that can provide more support for our size. Consumers can adjust the position according to their size and do not need to worry about their body type.
-  Updated: 2026-11-26T12:38:16Z
+  Updated: 2026-12-17T17:16:06Z
   Vendor: naylora
   Product Type: Lower Back Belt Spinal Care
   Availability: Available
@@ -562,7 +562,7 @@
     Image: https://cdn.shopify.com/s/files/1/1034/2183/7595/files/ChatGPT_Image_Oct_16_2026_07_55_50_PM-1_a0451b84-a90e-46ae-a240-b7fe71d8c8a6.png?v=1792142551
     Price: $79.99 USD
 - [Cozyva™ Heated Wearable Blanket](https://naylora.store/products/electric-heated-wearable-blanket-shawl-controller-with-smart-temperature-control): Product information: Heating method: Heating wire Power supply: AC Color: Pink Rated power: 110V Battery life: 1–2 hours Fabric material: Flannel Rated voltage: 110V Packing list: Electric blanket*1 Product Image:
-  Updated: 2026-10-27T21:53:54Z
+  Updated: 2026-12-17T17:16:06Z
   Vendor: naylora
   Product Type: general
   Availability: Available
@@ -580,7 +580,7 @@
     Availability: Available
     Price: $98.99 USD
 - [Travora™ 4-in-1 Travel Toiletry Dispenser](https://naylora.store/products/4-in-1-travel-dispenser-portable-travel-bottles-leak-proof-leakproof-travel-container-for-perfume-shampoo-conditioner-lotion): Overview: 1. [4-in-1 Travel Set] This innovative 4-in-1 travel dispenser offers travel convenience. Its compact design cleverly houses four independent refillable bottles, perfectly suited for your cleanser, shower gel, lotion, and makeup remover, making your travel grooming routine easy and convenient. 2. Leak-proof design: The bottle features a safety screw cap and a foldable pump head, providing double-seal protection to effectively prevent leaks and accidental spills. Travel with peace of mind; your toiletries are safely stored and won't soil your luggage. 3. This tranquil green travel dispenser is made from select premium plastic for durability. Measuring approximately 16.5 cm (6.5 inches) high and 5.5 cm (2.2 inches) wide, it's easy to carry and ideal for travel. 4. Easy filling, moderate capacity. Each individual inner bottle holds 30 ml, meeting the carry-on liquid capacity limits of most airlines. The wide opening and easy disassembly design allow you to quickly and easily refill your bottles without any hassle. 5. Compact and portable, with included label stickers. This travel travel bottle features a stylish and compact design, taking up minimal space in your suitcase or handbag. It's the perfect companion for business trips, vacations, camping, or fitness. Each set also includes a label sticker for easy identification of the contents of each bottle. Product information: Specifications: Green (English sticker), Gray (English sticker), Green and Gray (English sticker) Material: Plastic Capacity: 600 Packing list: Dispensing Bottle*1/*2 Product Image:
-  Updated: 2026-12-09T08:46:58Z
+  Updated: 2026-12-17T17:16:07Z
   Vendor: Digi Collex
   Product Type: 1 Hair Growth Cap
   Availability: Available
@@ -588,20 +588,20 @@
   - [Gray / Sticker English Version](https://naylora.store/products/4-in-1-travel-dispenser-portable-travel-bottles-leak-proof-leakproof-travel-container-for-perfume-shampoo-conditioner-lotion?variant=54456618615067)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/1034/2183/7595/files/ChatGPT_Image_Oct_30_2026_05_20_19_PM-1.png?v=1793341259
-    Price: $19.45 USD
+    Price: $19.99 USD
   - [Green / Sticker English Version](https://naylora.store/products/4-in-1-travel-dispenser-portable-travel-bottles-leak-proof-leakproof-travel-container-for-perfume-shampoo-conditioner-lotion?variant=54456618647835)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/1034/2183/7595/files/ChatGPT_Image_Oct_30_2026_05_20_21_PM-2_ac2d3241-b607-4d35-83f1-c2f045eb7681.png?v=1793341278
-    Price: $19.45 USD
+    Price: $19.99 USD
 - [Smooth Lightweight Hair Care](https://naylora.store/products/smooth-lightweight-hair-care): Product information: Makeup tool category: Other Suitable population: General population Dimensions: 5*5*15 Color classification: 200ML (only for export sales, prohibited domestic sales, purchase equivalent to default disclaimer) Net content: 200mL Packing list: Shampoo x 1pc Product Image:
-  Updated: 2026-11-30T10:36:26Z
+  Updated: 2026-12-17T17:16:07Z
   Vendor: naylora
   Product Type: 1 Hair Growth Cap
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1034/2183/7595/files/7f156ea3-61e7-4697-b129-69d0ba5f977e.jpg?v=1793416694
   Price: $33.00 USD
 - [Sinkova™ Quick-Drain Faucet Mat](https://naylora.store/products/silicone-anti-skid-faucet-drain-pad): Product information: Material: silicone Specifications: off white, dark green, dark gray, light gray, dark green, dark green, dark gray Style: modern and simple Packing list: Silicone drain pad * 1
-  Updated: 2026-11-02T20:42:13Z
+  Updated: 2026-12-17T17:16:07Z
   Vendor: naylora
   Product Type: kitchen
   Availability: Available
@@ -623,49 +623,49 @@
     Image: https://cdn.shopify.com/s/files/1/1034/2183/7595/files/ChatGPT_Image_Nov_1_2026_10_34_08_AM-4_6caee598-237d-4308-88ec-378628b1ed96.png?v=1793489740
     Price: $30.00 USD
 - [Misto™ Cooking Oil Dispenser](https://naylora.store/products/kitchen-glass-oil-dispenser): Product information: Function: automatically enable and disable Material: 304 stainless steel Style: modern simplicity Capacity: straight [100ml] [color box free]] Packing list: Fuel injection bottle+funnel *1 Product Image:
-  Updated: 2026-11-30T10:34:35Z
+  Updated: 2026-12-17T17:16:08Z
   Vendor: NAYLORA
   Product Type: Oil Dispenser
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1034/2183/7595/files/ChatGPT_Image_Nov_1_2026_03_33_14_PM-1.png?v=1793507650
   Price: $14.78 USD
 - [Car Window Cleaner Brush](https://naylora.store/products/car-window-cleaner-brush): Product information： colour ： Sky blue, blue, green name ： Car glass brush type ： Car brush Specifications and dimensions ： 39*13*9CM Packing list: Car brush * 1
-  Updated: 2026-11-12T21:47:56Z
+  Updated: 2026-12-17T17:16:08Z
   Vendor: NAYLORA
   Product Type: 360 floor brush
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1034/2183/7595/files/1623483784522.jpg?v=1794476871
   Price: $15.00 USD
 - [Car Mirror Wiper Retractable](https://naylora.store/products/car-mirror-wiper-retractable): Product information: Application vehicle model: Car Material: stainless steel, rubber Size: black, orange, green, pink, blue Size: Packing list: Wiper x1 Product Image:
-  Updated: 2026-11-15T00:20:31Z
+  Updated: 2026-12-17T17:16:08Z
   Vendor: NAYLORA
   Product Type: Small Wiper
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1034/2183/7595/files/ChatGPT_Image_Nov_13_2026_04_27_57_PM-1.png?v=1794547766
   Price: $15.00 USD
 - [Pimples Cleaning Nose Patches](https://naylora.store/products/pimples-cleaning-nose-patches): Product information: Applicable people: Ladies Specification: Standard specifications Applicable skin type: Universal Net content: 2 Cosmetics for special purposes: no Category: T district nursing Packing list: Nasal Membrane * 1set Product Image:
-  Updated: 2026-11-20T05:05:47Z
+  Updated: 2026-12-17T17:16:09Z
   Vendor: DIGICOLLEX
   Product Type: 1 Hair Growth Cap
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1034/2183/7595/files/d326a20c-60a5-4936-802a-f7c7c8361807.png?v=1794946692
   Price: $7.99 USD
 - [Nasova™ — Soothing Nasal Warmth](https://naylora.store/products/heat-compression-nasal-mask): Product information: Power: USB, battery Color: Black Specifications: 16 LED beads Functions: Infrared therapy, red-light heating Material: Polyester fiber Packing list: Nose mask x1, USB charging cable x1, instruction manual x1 Product Image:
-  Updated: 2026-11-21T09:40:41Z
+  Updated: 2026-12-17T17:16:09Z
   Vendor: NAYLORA
   Product Type: NOSE WARMER
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1034/2183/7595/files/ChatGPTImageNov18_2026_07_19_32PM-1.png?v=1795038547
   Price: $16.99 USD
 - [Snoring Nasal Clip](https://naylora.store/products/snoring-nasal-clip): Product information: Ingredients: acrylic Material: pe Size Information: Size: 3.5*3.5cm Packing list: Snoring nose clip *4pieces
-  Updated: 2026-11-21T01:12:56Z
+  Updated: 2026-12-17T17:16:09Z
   Vendor: NAYLORA
   Product Type: Snoring clip
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1034/2183/7595/files/cf6bb3a5-0627-4a93-9c05-1f1942d25f91.png?v=1794992105
   Price: $13.00 USD
 - [CloudRest™ Reading Pillow](https://naylora.store/products/backrest-reading-pillow): Product information: Color: Dark gray, green, light gray, gray with pineapple pattern Weaving technique: Sewn Dimensions: 49*70*43 Filling material: Sponge Packing list: 1*Pillow Product Image:
-  Updated: 2026-11-28T07:50:35Z
+  Updated: 2026-12-17T17:16:09Z
   Vendor: NAYLORA
   Product Type: Bed Pillow
   Availability: Available
@@ -683,29 +683,25 @@
     Image: https://cdn.shopify.com/s/files/1/1034/2183/7595/files/227b5b14-0d87-4862-ad58-4dfcbc357f13.jpg?v=1795511941
     Price: $89.40 USD
 - [Bluetooth Induction Speaker](https://naylora.store/products/induction-folding-desktop-phone-stand-multifunctional-wireless-speaker-ambient-light): Product information: Color:027 Black, 027 White Style:Universal Packing list: Cellphone Bracket x1pc Product Image: Actual Product Photo
-  Updated: 2026-12-07T08:50:06Z
+  Updated: 2026-12-17T17:16:10Z
   Vendor: NAYLORA
   Product Type: INDUCTION SPEAKER
   Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/1034/2183/7595/files/Screenshot_2026-12-04_083646.png?v=1796334817
+  Image: https://cdn.shopify.com/s/files/1/1034/2183/7595/files/ChatGPT_Image_Dec_11_2026_10_10_16_AM-1.png?v=1796944393
   - [Black / Round](https://naylora.store/products/induction-folding-desktop-phone-stand-multifunctional-wireless-speaker-ambient-light?variant=54961652826395)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/1034/2183/7595/files/3095ff6f-65b1-42ea-b0f3-d1a67706807f.jpg?v=1796334170
     Price: $29.66 USD
   - [Black / Square](https://naylora.store/products/induction-folding-desktop-phone-stand-multifunctional-wireless-speaker-ambient-light?variant=54961652859163)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/1034/2183/7595/files/fb72e6ed-625e-44df-9c24-29a12f0046e2.jpg?v=1796334170
     Price: $29.66 USD
   - [White / Round](https://naylora.store/products/induction-folding-desktop-phone-stand-multifunctional-wireless-speaker-ambient-light?variant=54961652891931)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/1034/2183/7595/files/5d6f0e29-743f-42c6-9aa5-0f6ae5c13970.jpg?v=1796334170
     Price: $29.66 USD
   - [White / Square](https://naylora.store/products/induction-folding-desktop-phone-stand-multifunctional-wireless-speaker-ambient-light?variant=54961652924699)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/1034/2183/7595/files/873e6f45-cd16-4baf-ac34-e8cde39ccd2f.jpg?v=1796334170
     Price: $29.66 USD
 - [Screen Cleaner Set](https://naylora.store/products/screen-cleaner-set): Overview: 1.【All In 1 Multifunctional Screen Cleaner】 Fingerprint-proof Screen Cleaner is a protective shell with a flat surface and a built-in microfiber wipe and internal bottle into one slim and portable item. The microfiber body is washable and a clear cover for the spray is included to keep it clean. Item including a protective shell + microfiber wipe + internal bottle. (Contains cleaning fluid) 2.【Integrated Spray And Wipe Design】Handy all-in-one spray bottle of screen cleaner with a built-in wiping surface on the bottle. Easy to use, just a spray or two cleans your phone screen and leaves it without smudges and fingerprints. The solution seems like it will last for at least a few months. For keeping the screen smudge-free it works! Much better than just wiping with a cloth alone. 3.【Easy To Use And Pocket-sized】 Portable and convenient. Measuring only 3.5 inches. These screen cleaners are exactly what we needed for my tablets and my phone. This small screen cleaning solution can be stored anywhere for quick use - in your purse, the car, a backpack, and easily do a quick touch-up while on the go - the possibilities are endless! 4.【Safe On All Screens】Works on all electronics including all Phones, and TVs of all kinds such as LED, LCD, OLED, etc. Monitors, Laptops, Computers, Tablets, Pads, e-Readers, Car Displays, and more. Product Information: Material: Microfiber flannel + environmentally friendly cleaning fluid Capacity: 10ML Size: 9CM*2.7CM Number of sprays: 200 times Applicable equipment: Notebooks, general purpose, mobile phones, computers, digital cameras Type: Cleaning kit Kit type: All-round cleaning kit Ingredients: Surfactant, etc. Packing list: Screen cleaner*1 Product Image:
-  Updated: 2026-12-10T00:20:42Z
+  Updated: 2026-12-17T17:16:10Z
   Vendor: NAYLORA
   Product Type: MIST SPRAY
   Availability: Available
@@ -715,49 +711,49 @@
 ## Collections
 
 - [Home page](https://naylora.store/collections/frontpage)
-  Updated: 2026-12-09T12:26:02Z
+  Updated: 2026-12-17T12:29:02Z
   Total Products: 16
 - [Quality Products](https://naylora.store/collections/quality-products)
-  Updated: 2026-12-09T12:26:02Z
+  Updated: 2026-12-17T12:29:02Z
   Total Products: 8
 - [Must Buy](https://naylora.store/collections/must-buy): Key Features ✅ Warm Fleece Lining – Soft 230G fleece keeps you warm and comfortable in cold weather. ✅ High-Waist Support – Stretchy, tummy-control waistband for a secure and flattering fit. ✅ Comfortable & Flexible – 4-way stretch fabric moves with you without slipping. ✅ Stylish Winter Essential – Pairs perfectly with dresses, skirts, shorts, boots, or jeans. ✅ Perfect for Any Occasion – Great for work, travel, shopping, outdoor activities, and everyday wear. ✅ Lightweight Warmth – Keeps your legs cozy without adding bulk.
-  Updated: 2026-08-10T23:49:52Z
+  Updated: 2026-12-16T21:40:17Z
   Total Products: 0
 - [LEG COMFORTER](https://naylora.store/collections/leg-comforter)
-  Updated: 2026-07-21T09:35:39Z
+  Updated: 2026-12-16T21:40:17Z
   Total Products: 0
 - [Restora™ Knee Pillow](https://naylora.store/collections/knee-pillow)
-  Updated: 2026-11-09T12:18:31Z
+  Updated: 2026-12-16T21:40:17Z
   Total Products: 1
 - [Waterproof Eyeliner](https://naylora.store/collections/waterproof-eyeliner)
-  Updated: 2026-10-14T07:56:57Z
+  Updated: 2026-12-16T21:40:17Z
   Total Products: 0
 - [Neck relax wheels](https://naylora.store/collections/neck-relax-wheels)
-  Updated: 2026-10-14T07:56:55Z
+  Updated: 2026-12-16T21:40:17Z
   Total Products: 1
 - [Foldable Ice Ball 2 in 1 Cup](https://naylora.store/collections/foldable-ice-ball-2-in-1-cup)
-  Updated: 2026-08-13T11:23:38Z
+  Updated: 2026-12-16T21:40:17Z
   Total Products: 1
 - [Foot Massager](https://naylora.store/collections/foot-massager)
-  Updated: 2026-10-14T07:56:57Z
+  Updated: 2026-12-16T21:40:18Z
   Total Products: 0
 - [AI Smart Auto Power-off adaptor](https://naylora.store/collections/ai-smart-auto-power-off-adaptor)
-  Updated: 2026-10-14T07:56:58Z
+  Updated: 2026-12-16T21:40:18Z
   Total Products: 0
 - [Collagen Neck Wrinkle Cream](https://naylora.store/collections/collagen-scraping-neck-wrinkle-cream)
-  Updated: 2026-08-13T21:08:53Z
+  Updated: 2026-12-16T21:40:18Z
   Total Products: 1
 - [Bone Conduction Bluetooth Earphones](https://naylora.store/collections/bone-conduction-bluetooth-earphones)
-  Updated: 2026-09-11T10:58:10Z
+  Updated: 2026-12-16T21:40:18Z
   Total Products: 1
 - [Pluvio™ Faucet Aerator Removal Wrench](https://naylora.store/collections/faucet-aerator-removal-wrench)
-  Updated: 2026-10-14T07:56:59Z
+  Updated: 2026-12-16T21:40:18Z
   Total Products: 0
 - [Trending Now](https://naylora.store/collections/best-seller)
-  Updated: 2026-12-03T21:45:55Z
+  Updated: 2026-12-16T21:40:18Z
   Total Products: 23
 - [SwiftChop™ Vegetable Chopper](https://naylora.store/collections/swiftchop™-vegetable-chopper)
-  Updated: 2026-08-14T11:29:29Z
+  Updated: 2026-12-16T21:40:18Z
   Total Products: 1
 
 ## Store Pages
