@@ -6,103 +6,103 @@
 - Timezone: Asia/Kolkata
 - Created At: 2024-04-08T22:46:48Z
 - Contact Email: info@saltl.in
-- Updated At: 2026-12-10T19:18:46.981Z
+- Updated At: 2026-12-18T01:47:39.941Z
 
 ## Products
 
 - [Chilli Garlic Seasoning Salt | Premium Garlic & Chilli Blend | SALTL](https://saltl.in/products/chilli-garlic-seasoning-salt): Add bold flavour with SALTL Chilli Garlic Seasoning Salt. Made with real chilli, roasted garlic, and premium sea salt for chicken, noodles, pizza, vegetables, fries, pasta, and more.
-  Updated: 2026-12-08T21:53:53Z
+  Updated: 2026-12-16T16:54:01Z
   Vendor: Saltl
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0697/5261/9243/files/Chilli_Garlic_Seasoning_Salt_Jar.png?v=1794653893
   Price: ₹380.00 INR
 - [Lemon Pepper Seasoning Salt | Premium Citrus Pepper Blend | SALTL](https://saltl.in/products/lemon-pepper-seasoning-salt): Lemon Pepper Seasoning Salt Bright Citrus. Bold Pepper. Bring fresh, vibrant flavour to every meal with SALTL's Lemon Pepper Seasoning Salt, crafted using real lemon, freshly cracked black pepper, and premium sea salt. The lively citrus notes blend perfectly with bold peppery warmth, creating a versatile seasoning that adds freshness and depth to everything from grilled meats to roasted vegetables. Small-batch crafted by SALTL to ensure exceptional freshness, premium quality, and consistently bold flavour. Why You'll Love It Made with real lemon and cracked black pepper Bright citrus with bold peppery flavour Small-batch crafted No artificial additives Perfect for everyday cooking Best UsesChicken, fish, seafood, grilled vegetables, salads, eggs, potatoes, pasta, avocado toast, and marinades. Perfect ForHome cooks • Seafood lovers • BBQ enthusiasts • Healthy eaters • Everyday flavour seekers
-  Updated: 2026-12-08T21:53:32Z
+  Updated: 2026-12-16T16:54:01Z
   Vendor: Saltl
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0697/5261/9243/files/Artisanal_Lemon_Pepper_Salt_Jar.png?v=1794653893
   Price: ₹380.00 INR
 - [Orange Cocktail Salt | Premium Citrus Cocktail Rimming Salt | SALTL](https://saltl.in/products/orange-cocktail-salt): Brighten every sip with SALTL Orange Cocktail Salt. Crafted with real orange and premium sea salt for refreshing cocktails, mocktails, margaritas, mimosas, spritzes, and more.
-  Updated: 2026-12-08T21:53:14Z
+  Updated: 2026-12-16T16:54:01Z
   Vendor: Saltl
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0697/5261/9243/files/Artisanal_Orange_Cocktail_Salt_Jar.png?v=1794653893
   Price: ₹380.00 INR
 - [Black Pepper Seasoning Salt | Premium Pepper Salt Blend | SALTL](https://saltl.in/products/black-pepper-seasoning-salt): Season every meal with SALTL Black Pepper Seasoning Salt. Made with freshly cracked black pepper and premium sea salt for bold flavour in steaks, chicken, eggs, vegetables, pasta, and more.
-  Updated: 2026-12-08T21:52:54Z
+  Updated: 2026-12-16T16:54:01Z
   Vendor: Saltl
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0697/5261/9243/files/Artisanal_Black_Pepper_Salt_Jar.png?v=1794653893
   Price: ₹380.00 INR
 - [Chilli Lime Cocktail Salt | Premium Cocktail Rimming Salt | SALTL](https://saltl.in/products/chilli-lime-cocktail-salt): Add a zesty kick to every drink with SALTL Chilli Lime Cocktail Salt. Crafted with real lime, chilli, and premium sea salt for cocktails, mocktails, margaritas, Palomas, and more.
-  Updated: 2026-12-08T21:52:27Z
+  Updated: 2026-12-16T16:54:02Z
   Vendor: Saltl
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0697/5261/9243/files/Chilli_Lime_Artisanal_Cocktail_Salt_Jar.png?v=1794653893
   Price: ₹380.00 INR
 - [Chilli Tamarind Cocktail Salt | Spicy Cocktail Rimming Salt | SALTL](https://saltl.in/products/chilli-tamarind-cocktail-salt): Rim your drinks with SALTL Chilli Tamarind Cocktail Salt. Crafted with real tamarind, chilli, and premium sea salt for bold, tangy flavour in cocktails, mocktails, margaritas, and more.
-  Updated: 2026-12-08T21:52:08Z
+  Updated: 2026-12-16T16:54:02Z
   Vendor: Saltl
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0697/5261/9243/files/Artisanal_Chilli_Tamarind_Cocktail_Salt.png?v=1794653892
   Price: ₹380.00 INR
 - [Spanish Rosemary Seasoning Salt | Mediterranean Herb Blend | SALTL](https://saltl.in/products/spanish-rosemary-seasoning-salt): Enhance every meal with SALTL Spanish Rosemary Seasoning Salt. Crafted with aromatic rosemary and premium sea salt for meats, potatoes, vegetables, pasta, marinades, and more.
-  Updated: 2026-12-08T21:51:46Z
+  Updated: 2026-12-16T16:54:02Z
   Vendor: Saltl
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0697/5261/9243/files/Artisanal_Spanish_Rosemary_Salt_Jar.png?v=1794653893
   Price: ₹380.00 INR
 - [Black Vanilla Seasoning Salt | Premium Vanilla Salt Blend | SALTL](https://saltl.in/products/black-vanilla-seasoning-salt): Experience the unique taste of SALTL Black Vanilla Seasoning Salt. Crafted with premium black vanilla and sea salt to elevate meats, vegetables, desserts, cocktails, and gourmet recipes.
-  Updated: 2026-12-08T21:51:24Z
+  Updated: 2026-12-16T16:54:03Z
   Vendor: Saltl
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0697/5261/9243/files/Premium_Black_Vanilla_Salt_Jar.png?v=1794653893
   Price: ₹380.00 INR
 - [Naga Chilli Seasoning Salt | Authentic Ghost Pepper Heat | SALTL](https://saltl.in/products/naga-chilli-seasoning-salt): Experience authentic Naga Chilli Seasoning Salt by SALTL. Made with real Naga chillies and sea salt for intense heat, smoky depth, and bold flavor. Perfect for meats, curries, marinades, fries, and spicy snacks
-  Updated: 2026-12-08T21:41:46Z
+  Updated: 2026-12-16T16:54:03Z
   Vendor: Saltl
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0697/5261/9243/files/Artisanal_Naga_Chilli_Salt_Jar.png?v=1794653893
   Price: ₹380.00 INR
 - [Roasted Garlic Seasoning Salt | Premium Garlic Salt Blend | SALTL](https://saltl.in/products/roasted-garlic-seasoning-salt): Elevate every meal with SALTL Roasted Garlic Seasoning Salt. Crafted with real roasted garlic and premium sea salt for rich, savoury flavour in meats, vegetables, pasta, potatoes, and more.
-  Updated: 2026-12-08T21:50:24Z
+  Updated: 2026-12-16T16:54:03Z
   Vendor: Saltl
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0697/5261/9243/files/Roasted_Garlic_Seasoning_Jar.png?v=1794653893
   Price: ₹380.00 INR
 - [Pahadi Loon Seasoning Salt | Authentic Himalayan Spice Blend | SALTL](https://saltl.in/products/pahadi-loon-seasoning-salt): Experience the authentic taste of SALTL Pahadi Loon Seasoning Salt. A traditional Himalayan-inspired spice blend with tangy, savoury flavours for fruits, salads, snacks, parathas, and more.
-  Updated: 2026-12-08T21:49:36Z
+  Updated: 2026-12-16T16:54:04Z
   Vendor: Saltl
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0697/5261/9243/files/Premium_Pahadi_Loon_Seasoning_Salt_Jar.png?v=1794653893
   Price: ₹380.00 INR
 - [Chilli Lime Seasoning Salt | Zesty Citrus & Chilli Blend | SALTL](https://saltl.in/products/chilli-lime-seasoning-salt): Add bold flavour with SALTL Chilli Lime Seasoning Salt. Made with real chilli, zesty lime, and premium sea salt—perfect for chicken, seafood, vegetables, fries, tacos, and more.
-  Updated: 2026-12-08T21:48:30Z
+  Updated: 2026-12-16T16:54:04Z
   Vendor: Saltl
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0697/5261/9243/files/SALTL_Chilli_Lime_Seasoning_Salt.png?v=1794653893
   Price: ₹380.00 INR
 - [Tamarind Cocktail Salt | Premium Cocktail Rimming Salt | SALTL](https://saltl.in/products/tamarind-cocktail-salt): Add a tangy twist to every drink with SALTL Tamarind Cocktail Salt. Crafted with real tamarind and premium sea salt for cocktails, mocktails, margaritas, Micheladas, and more.
-  Updated: 2026-12-08T21:48:04Z
+  Updated: 2026-12-16T16:54:04Z
   Vendor: Saltl
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0697/5261/9243/files/SALTL_Tamarind_Cocktail_Salt_Jar.png?v=1794653893
   Price: ₹380.00 INR
 - [Arctic Mint Cocktail Salt | Premium Cocktail Rimming Salt | SALTL](https://saltl.in/products/arctic-mint-cocktail-salt): Elevate cocktails and mocktails with SALTL Arctic Mint Cocktail Salt. Crafted with real mint and premium sea salt for a crisp, refreshing rim on mojitos, margaritas, lemonade, and more.
-  Updated: 2026-12-08T21:47:27Z
+  Updated: 2026-12-16T16:54:04Z
   Vendor: Saltl
   Product Type: 
   Availability: Available
@@ -112,34 +112,34 @@
 ## Collections
 
 - [THE PURE SALT COLLECTION](https://saltl.in/collections/salts): Shop SALTL's flavoured salts: Roasted Garlic, Naga Chilli, Spanish Rosemary & more. Handcrafted in India, free shipping across the country.
-  Updated: 2026-12-08T12:18:56Z
+  Updated: 2026-12-16T15:48:57Z
   Total Products: 14
 - [THE COCKTAIL COLLECTION](https://saltl.in/collections/cocktail-salts): Handcrafted cocktail rimming salts for margaritas, tequila & mocktails. Restaurant-quality presentation for home bars. Free shipping in India.
-  Updated: 2026-12-06T12:21:26Z
+  Updated: 2026-12-16T15:48:57Z
   Total Products: 5
 - [THE SEASONING COLLECTION](https://saltl.in/collections/seasoning-salts): Premium seasoning salts for daily cooking balanced blends that add depth without overpowering your food. Made in India, shipped nationwide.
-  Updated: 2026-12-08T12:18:56Z
+  Updated: 2026-12-16T15:48:57Z
   Total Products: 9
 - [POP UP PRODUCTS](https://saltl.in/collections/popup_products)
-  Updated: 2026-12-05T12:20:36Z
+  Updated: 2026-12-16T15:48:57Z
   Total Products: 4
 - [CURATED SETS](https://saltl.in/collections/bundles): Shop SALTL's curated salt bundles—the Signature Trio and Cocktail Bar Collection. The easiest way to try our best- salts, gift-ready.
-  Updated: 2026-12-05T17:44:02Z
+  Updated: 2026-12-16T15:48:57Z
   Total Products: 2
 - [THE KITCHEN COLLECTION](https://saltl.in/collections/kitchen): Discover the SALTL Kitchen — thoughtfully chosen culinary knives, grinders and kitchen essentials designed for everyday cooking, seasoning and preparation.
-  Updated: 2026-12-10T18:59:43Z
+  Updated: 2026-12-16T15:48:57Z
   Total Products: 1
 - [BEST SELLERS](https://saltl.in/collections/best-sellers): Discover SALTL’s best sellers premium salts, seasonings and thoughtfully chosen kitchen essentials made to elevate everyday cooking and drinking rituals.
-  Updated: 2026-12-08T12:18:56Z
+  Updated: 2026-12-16T15:48:57Z
   Total Products: 4
 - [NEW ARRIVAL](https://saltl.in/collections/new-arrival): Discover what’s new at SALTL freshly introduced salts, flavours, ingredients and kitchen essentials, thoughtfully chosen for the modern table.
-  Updated: 2026-12-05T12:20:36Z
+  Updated: 2026-12-16T15:48:57Z
   Total Products: 4
 - [ON ](https://saltl.in/collections/on-): Explore selected SALTL products at considered prices, from premium salts and seasonings to kitchen essentials. Discover limited-time offers.
-  Updated: 2026-12-05T12:20:36Z
+  Updated: 2026-12-16T15:48:57Z
   Total Products: 2
 - [The GIFT COLLECTION](https://saltl.in/collections/gifting-collection): Explore the SALTL Gifting Collection. Discover thoughtfully curated gourmet gifts, seasoning salt sets and cocktail essentials for food lovers and thoughtful hosts.
-  Updated: 2026-12-08T22:09:16Z
+  Updated: 2026-12-16T15:48:57Z
   Total Products: 0
 
 ## Blogs
