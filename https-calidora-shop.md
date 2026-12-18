@@ -6,12 +6,12 @@
 - Timezone: America/New_York
 - Created At: 2026-07-28T08:45:38Z
 - Contact Email: lutebuther339@gmail.com
-- Updated At: 2026-12-11T01:22:23.394Z
+- Updated At: 2026-12-18T01:45:19.584Z
 
 ## Products
 
 - [Colette Upholstered Iron Bed Frame | Calidora](https://calidora.shop/products/colette-upholstered-iron-bed-frame): Shop the Calidora Colette Upholstered Iron Bed Frame, a linen and iron bed frame for your bedroom. Designed for everyday living.
-  Updated: 2026-10-17T03:52:57Z
+  Updated: 2026-12-17T18:27:54Z
   Vendor: Calidora
   Product Type: Beds & Bed Frames
   Availability: Available
@@ -25,7 +25,7 @@
     Image: https://cdn.shopify.com/s/files/1/1018/0902/9401/files/225814-002_FRT_1.jpg?v=1791275971
     Price: $1,079.40 USD
 - [Miller Dresser | Calidora](https://calidora.shop/products/miller-dresser): Shop the Calidora Miller Dresser, a wood dresser for your bedroom. Shop home furnishings and decor online.
-  Updated: 2026-10-17T03:52:57Z
+  Updated: 2026-12-17T18:27:55Z
   Vendor: Calidora
   Product Type: Dressers
   Availability: Available
@@ -39,14 +39,14 @@
     Image: https://cdn.shopify.com/s/files/1/1018/0902/9401/files/MCD2550P.jpg?v=1791275974
     Price: $1,498.80 USD
 - [Annette Media Console - Sideboard | Calidora](https://calidora.shop/products/annette-media-console): Shop the Calidora Annette Media Console, a wood sideboard for your dining room. Designed for everyday living.
-  Updated: 2026-10-17T03:52:58Z
+  Updated: 2026-12-17T18:27:55Z
   Vendor: Calidora
   Product Type: Sideboards & Buffets
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1018/0902/9401/files/MCD2570_d59bef98-02c4-4abb-b3ae-2ac5835826e0.jpg?v=1791275975
   Price: $1,378.80 USD
 - [Corinne Queen and King Cream Linen Upholstered Bedroom | Calidora](https://calidora.shop/products/corinne-queen-and-king-cream-linen-upholstered-bedroom-headboard): Shop the Calidora Corinne Queen and King Cream Linen Upholstered Bedroom Headboard, a headboard for your bedroom. Timeless style and lasting quality.
-  Updated: 2026-10-17T03:52:58Z
+  Updated: 2026-12-17T18:27:55Z
   Vendor: Calidora
   Product Type: Headboards
   Availability: Available
@@ -58,21 +58,21 @@
     Availability: Available
     Price: $659.40 USD
 - [Corinne Dresser | Calidora](https://calidora.shop/products/corinne-dresser): Shop the Calidora Corinne Dresser, a dresser for your bedroom. Shop home furnishings and decor online.
-  Updated: 2026-10-17T03:52:58Z
+  Updated: 2026-12-17T18:27:55Z
   Vendor: Calidora
   Product Type: Dressers
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1018/0902/9401/files/MCD1042A_1.png?v=1791275980
   Price: $1,499.40 USD
 - [Antiqued Brass Drink Table - Side Table | Calidora](https://calidora.shop/products/antiqued-brass-drink-table): Shop the Calidora Antiqued Brass Drink Table, a brass and aluminum side table for your living room. Quality materials and easy, everyday style.
-  Updated: 2026-10-17T03:52:58Z
+  Updated: 2026-12-17T18:27:56Z
   Vendor: Calidora
   Product Type: End & Side Tables
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1018/0902/9401/files/M10320040739HW_2.jpg?v=1791275983
   Price: $89.40 USD
 - [Nadia Black Brushed Oak Bed Frame with Notched Headboard | Calidora](https://calidora.shop/products/nadia-black-brushed-oak-bed-frame-with-notched-headboard-detail): Shop the Calidora Nadia Black Brushed Oak Bed Frame with Notched Headboard Detail, an oak bed frame for your bedroom. Designed for everyday living.
-  Updated: 2026-10-17T03:52:58Z
+  Updated: 2026-12-17T18:27:56Z
   Vendor: Calidora
   Product Type: Beds & Bed Frames
   Availability: Available
@@ -86,14 +86,14 @@
     Image: https://cdn.shopify.com/s/files/1/1018/0902/9401/files/232646-004_PRM_1.jpg?v=1791275987
     Price: $899.40 USD
 - [Spencer Turned Leg Coffee Table | Calidora](https://calidora.shop/products/spencer-turned-leg-coffee-table): Shop the Calidora Spencer Turned Leg Coffee Table, an oak veneer and white oak coffee table for your living room. Shop home furnishings and decor online.
-  Updated: 2026-10-17T03:52:59Z
+  Updated: 2026-12-17T18:27:56Z
   Vendor: Calidora
   Product Type: Coffee Tables
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1018/0902/9401/files/MCD2560_1.jpg?v=1791275990
   Price: $658.80 USD
 - [Corinne Mahogany Wood Bed Frame with Headboard | Calidora](https://calidora.shop/products/corinne-mahogany-wood-bed-frame-with-headboard): Shop the Calidora Corinne Mahogany Wood Bed Frame with Headboard, a wood bed frame for your bedroom. Designed for everyday living.
-  Updated: 2026-10-17T03:52:59Z
+  Updated: 2026-12-17T18:27:57Z
   Vendor: Calidora
   Product Type: Beds & Bed Frames
   Availability: Available
@@ -107,7 +107,7 @@
     Image: https://cdn.shopify.com/s/files/1/1018/0902/9401/files/MCD1092KAM_1.jpg?v=1791275992
     Price: $1,319.40 USD
 - [Miller Nightstand | Calidora](https://calidora.shop/products/miller-nightstand): Shop the Calidora Miller Nightstand, a wood nightstand for your bedroom. Quality materials and easy, everyday style.
-  Updated: 2026-10-17T03:52:59Z
+  Updated: 2026-12-17T18:27:57Z
   Vendor: Calidora
   Product Type: Nightstands
   Availability: Available
@@ -121,7 +121,7 @@
     Image: https://cdn.shopify.com/s/files/1/1018/0902/9401/files/MCD2542P.jpg?v=1791275995
     Price: $538.80 USD
 - [Ruby Chaise Lounge - Sectional Sofa | Calidora](https://calidora.shop/products/ruby-chaise-lounge): Shop the Calidora Ruby Chaise Lounge, a sectional sofa for your living room. Designed for everyday living.
-  Updated: 2026-10-17T03:52:59Z
+  Updated: 2026-12-17T18:27:57Z
   Vendor: Calidora
   Product Type: Sectional Sofas
   Availability: Available
@@ -139,14 +139,14 @@
     Image: https://cdn.shopify.com/s/files/1/1018/0902/9401/files/234693-004_PRM_1.jpg?v=1791275997
     Price: $1,079.40 USD
 - [Cunningham Plant Stand | Calidora](https://calidora.shop/products/cunningham-plant-stand): Shop the Calidora Cunningham Plant Stand, a mango wood plant stand for your living room. Timeless style and lasting quality.
-  Updated: 2026-10-17T03:52:59Z
+  Updated: 2026-12-17T18:27:57Z
   Vendor: Calidora
   Product Type: Plant Stands
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1018/0902/9401/files/M02115039008_1.jpg?v=1791275999
   Price: $82.80 USD
 - [Miller Solid Mahogany Four Poster Bed with Hand-Carved | Calidora](https://calidora.shop/products/miller-solid-mahogany-four-poster-bed-with-hand-carved-wood-trim): Shop the Calidora Miller Solid Mahogany Four Poster Bed with Hand-Carved Wood Trim, a wood bed frame for your bedroom. Timeless style and lasting quality.
-  Updated: 2026-10-17T03:53:00Z
+  Updated: 2026-12-17T18:27:58Z
   Vendor: Calidora
   Product Type: Beds & Bed Frames
   Availability: Available
@@ -168,21 +168,21 @@
     Image: https://cdn.shopify.com/s/files/1/1018/0902/9401/files/MCD2540P_1.jpg?v=1791276002
     Price: $1,198.80 USD
 - [Enzo Turned Wood Side Table | Calidora](https://calidora.shop/products/enzo-turned-wood-side-table): Shop the Calidora Enzo Turned Wood Side Table, a mango wood side table for your living room. Quality materials and easy, everyday style.
-  Updated: 2026-10-17T03:53:00Z
+  Updated: 2026-12-17T18:27:58Z
   Vendor: Calidora
   Product Type: End & Side Tables
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1018/0902/9401/files/M02115004084_2.jpg?v=1791276003
   Price: $130.80 USD
 - [Barley Twist Bar Cart - Kitchen Island | Calidora](https://calidora.shop/products/barley-twist-bar-cart): Shop the Calidora Barley Twist Bar Cart, a wood kitchen island for your living room. Quality materials and easy, everyday style.
-  Updated: 2026-10-17T03:53:00Z
+  Updated: 2026-12-17T18:27:58Z
   Vendor: Calidora
   Product Type: Kitchen Islands & Carts
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1018/0902/9401/files/M10320040203-2_1.jpg?v=1791276005
   Price: $358.80 USD
 - [Corinne Nightstand | Calidora](https://calidora.shop/products/corinne-nightstand): Shop the Calidora Corinne Nightstand, a wood nightstand for your bedroom. Quality materials and easy, everyday style.
-  Updated: 2026-10-17T03:53:00Z
+  Updated: 2026-12-17T18:27:59Z
   Vendor: Calidora
   Product Type: Nightstands
   Availability: Available
@@ -196,14 +196,14 @@
     Image: https://cdn.shopify.com/s/files/1/1018/0902/9401/files/MCD1044B_2.jpg?v=1791276008
     Price: $479.40 USD
 - [Freya Display Cabinet with Hutch | Calidora](https://calidora.shop/products/freya-display-cabinet-with-hutch): Shop the Calidora Freya Display Cabinet with Hutch, a storage cabinet for your living room. Designed for everyday living.
-  Updated: 2026-10-17T03:53:00Z
+  Updated: 2026-12-17T18:27:59Z
   Vendor: Calidora
   Product Type: Storage Cabinets
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1018/0902/9401/files/MCD2625_7e7a4d79-af30-47c4-bde8-bd97783056cb.jpg?v=1791276010
   Price: $1,799.40 USD
 - [Corinne Large Nightstand | Calidora](https://calidora.shop/products/corinne-large-nightstand): Shop the Calidora Corinne Large Nightstand, a wood nightstand for your bedroom. Designed for everyday living.
-  Updated: 2026-10-17T03:53:00Z
+  Updated: 2026-12-17T18:27:59Z
   Vendor: Calidora
   Product Type: Nightstands
   Availability: Available
@@ -217,14 +217,14 @@
     Image: https://cdn.shopify.com/s/files/1/1018/0902/9401/files/MCD1046B.jpg?v=1791276012
     Price: $509.40 USD
 - [Barley Twist Accent Table - Side Table | Calidora](https://calidora.shop/products/barley-twist-accent-table): Shop the Calidora Barley Twist Accent Table, a mango wood side table for your living room. Designed for everyday living.
-  Updated: 2026-10-17T03:53:01Z
+  Updated: 2026-12-17T18:28:00Z
   Vendor: Calidora
   Product Type: End & Side Tables
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1018/0902/9401/files/M10320040202_2fbf4063-8867-49d9-a770-fc4d21da5cf6.jpg?v=1791276014
   Price: $118.80 USD
 - [Piper Oval Extension Dining Table | Calidora](https://calidora.shop/products/piper-oval-extension-dining-table): Shop the Calidora Piper Oval Extension Dining Table, an iron and walnut dining table for your dining room. Timeless style and lasting quality.
-  Updated: 2026-10-17T03:53:01Z
+  Updated: 2026-12-17T18:28:00Z
   Vendor: Calidora
   Product Type: Dining Tables
   Availability: Available
@@ -238,21 +238,21 @@
     Image: https://cdn.shopify.com/s/files/1/1018/0902/9401/files/250791-002_PRM_2_1dc56bff-fc83-4972-a002-89f980a3ab5b.jpg?v=1791276017
     Price: $1,019.40 USD
 - [Sadie Scalloped Kitchen Island | Calidora](https://calidora.shop/products/sadie-scalloped-kitchen-island): Shop the Calidora Sadie Scalloped Kitchen Island, a wood and marble kitchen island for your kitchen. Shop home furnishings and decor online.
-  Updated: 2026-10-17T03:53:01Z
+  Updated: 2026-12-17T18:28:00Z
   Vendor: Calidora
   Product Type: Kitchen Islands & Carts
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1018/0902/9401/files/MCD2325.jpg?v=1791276019
   Price: $2,398.80 USD
 - [Bristow 8 Drawer Dresser | Calidora](https://calidora.shop/products/bristow-8-drawer-dresser): Shop the Calidora Bristow 8 Drawer Dresser, a brass and oak veneer dresser for your bedroom. Shop home furnishings and decor online.
-  Updated: 2026-10-17T03:53:01Z
+  Updated: 2026-12-17T18:28:00Z
   Vendor: Calidora
   Product Type: Dressers
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1018/0902/9401/files/MCD2322_1_1.jpg?v=1791276021
   Price: $839.58 USD
 - [Enzo Turned Wood Drink Table - Side Table | Calidora](https://calidora.shop/products/enzo-turned-wood-drink-table): Shop the Calidora Enzo Turned Wood Drink Table, a wood side table for your living room. Shop home furnishings and decor online.
-  Updated: 2026-10-17T03:53:01Z
+  Updated: 2026-12-17T18:28:01Z
   Vendor: Calidora
   Product Type: End & Side Tables
   Availability: Available
@@ -266,21 +266,21 @@
     Image: https://cdn.shopify.com/s/files/1/1018/0902/9401/files/M10320040583HW_1.jpg?v=1791276023
     Price: $77.40 USD
 - [Freya Sideboard | Calidora](https://calidora.shop/products/freya-sideboard): Shop the Calidora Freya Sideboard, a sideboard for your dining room. Shop home furnishings and decor online.
-  Updated: 2026-10-17T03:53:02Z
+  Updated: 2026-12-17T18:28:01Z
   Vendor: Calidora
   Product Type: Sideboards & Buffets
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1018/0902/9401/files/MCD2630_73b7d3dc-567d-4e94-90bd-8fb696a34245.jpg?v=1791276025
   Price: $1,319.40 USD
 - [Winnie Tiered Plant Stand | Calidora](https://calidora.shop/products/winnie-tiered-plant-stand): Shop the Calidora Winnie Tiered Plant Stand, a mango wood plant stand for your living room. Shop home furnishings and decor online.
-  Updated: 2026-10-17T03:53:02Z
+  Updated: 2026-12-17T18:28:01Z
   Vendor: Calidora
   Product Type: Plant Stands
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1018/0902/9401/files/M10320040972_2.jpg?v=1791276026
   Price: $148.80 USD
 - [Jude Plant Stand | Calidora](https://calidora.shop/products/jude-plant-stand): Shop the Calidora Jude Plant Stand, a wood plant stand for your living room. Designed for everyday living.
-  Updated: 2026-10-17T03:53:02Z
+  Updated: 2026-12-17T18:28:01Z
   Vendor: Calidora
   Product Type: Plant Stands
   Availability: Available
@@ -298,7 +298,7 @@
     Image: https://cdn.shopify.com/s/files/1/1018/0902/9401/files/M02115033009NWD_1.jpg?v=1791276029
     Price: $119.40 USD
 - [Lillian Dining Table | Calidora](https://calidora.shop/products/lillian-dining-table): Shop the Calidora Lillian Dining Table, a dining table for your dining room. Designed for everyday living.
-  Updated: 2026-10-17T03:53:02Z
+  Updated: 2026-12-17T18:28:02Z
   Vendor: Calidora
   Product Type: Dining Tables
   Availability: Available
@@ -312,7 +312,7 @@
     Image: https://cdn.shopify.com/s/files/1/1018/0902/9401/files/229906-004_PRM_1.jpg?v=1791276032
     Price: $899.40 USD
 - [Emery Iron Bed Frame with Upholstered Headboard, Queen | Calidora](https://calidora.shop/products/emery-iron-bed-frame-with-upholstered-headboard-queen-and-king): Shop the Calidora Emery Iron Bed Frame with Upholstered Headboard, Queen and King, a bed frame for your bedroom. Timeless style and lasting quality.
-  Updated: 2026-10-17T03:53:03Z
+  Updated: 2026-12-17T18:28:02Z
   Vendor: Calidora
   Product Type: Beds & Bed Frames
   Availability: Available
@@ -340,7 +340,7 @@
     Availability: Available
     Price: $1,559.40 USD
 - [Wren Dining Chair (set of 2) | Calidora](https://calidora.shop/products/wren-dining-chair-set-of-2): Shop the Calidora Wren Dining Chair (set of 2), a dining chair for your dining room. Designed for everyday living.
-  Updated: 2026-10-17T03:53:03Z
+  Updated: 2026-12-17T18:28:02Z
   Vendor: Calidora
   Product Type: Dining Chairs
   Availability: Available
@@ -354,7 +354,7 @@
     Image: https://cdn.shopify.com/s/files/1/1018/0902/9401/files/MCD2328-N.jpg?v=1791276035
     Price: $335.58 USD
 - [Collins Cabinet - Storage Cabinet | Calidora](https://calidora.shop/products/collins-cabinet): Shop the Calidora Collins Cabinet, a brass and glass storage cabinet for your living room. Timeless style and lasting quality.
-  Updated: 2026-10-17T03:53:03Z
+  Updated: 2026-12-17T18:28:03Z
   Vendor: Calidora
   Product Type: Storage Cabinets
   Availability: Available
@@ -368,7 +368,7 @@
     Image: https://cdn.shopify.com/s/files/1/1018/0902/9401/files/225878-002_PRM_1.jpg?v=1791276037
     Price: $2,819.40 USD
 - [Elsie Sofa | Calidora](https://calidora.shop/products/elsie-sofa): Shop the Calidora Elsie Sofa, a sofa for your living room. Shop home furnishings and decor online.
-  Updated: 2026-10-17T03:53:03Z
+  Updated: 2026-12-17T18:28:03Z
   Vendor: Calidora
   Product Type: Sofas
   Availability: Available
@@ -385,21 +385,21 @@
     Image: https://cdn.shopify.com/s/files/1/1018/0902/9401/files/106172-013_PRM_1.20230628222814034.jpg?v=1791276039
     Price: $1,259.40 USD
 - [Annette Turned Leg Cabinet - Storage Cabinet | Calidora](https://calidora.shop/products/annette-turned-leg-cabinet): Shop the Calidora Annette Turned Leg Cabinet, a glass and oak storage cabinet for your living room. Designed for everyday living.
-  Updated: 2026-10-17T03:53:03Z
+  Updated: 2026-12-17T18:28:03Z
   Vendor: Calidora
   Product Type: Storage Cabinets
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1018/0902/9401/files/MCD2302.jpg?v=1791276042
   Price: $1,798.80 USD
 - [Orville Bedroom 7 Drawer Dresser | Calidora](https://calidora.shop/products/orville-bedroom-7-drawer-dresser): Shop the Calidora Orville Bedroom 7 Drawer Dresser, a solid oak dresser for your bedroom. Timeless style and lasting quality.
-  Updated: 2026-10-17T03:53:04Z
+  Updated: 2026-12-17T18:28:03Z
   Vendor: Calidora
   Product Type: Dressers
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1018/0902/9401/files/241055-001_FRT_1.jpg?v=1791276044
   Price: $1,799.40 USD
 - [Serene Sofa | Calidora](https://calidora.shop/products/serene-sofa): Shop the Calidora Serene Sofa, a linen sofa for your living room. Designed for everyday living.
-  Updated: 2026-10-17T03:53:04Z
+  Updated: 2026-12-17T18:28:04Z
   Vendor: Calidora
   Product Type: Sofas
   Availability: Available
@@ -445,7 +445,7 @@
     Image: https://cdn.shopify.com/s/files/1/1018/0902/9401/files/SRLOVECL.1.jpg?v=1791276047
     Price: $2,069.40 USD
 - [Powell Coffee Table | Calidora](https://calidora.shop/products/powell-coffee-table): Shop the Calidora Powell Coffee Table, an oak veneer coffee table for your living room. Timeless style and lasting quality.
-  Updated: 2026-10-17T03:53:04Z
+  Updated: 2026-12-17T18:28:04Z
   Vendor: Calidora
   Product Type: Coffee Tables
   Availability: Available
@@ -458,21 +458,21 @@
     Availability: Available
     Price: $1,499.40 USD
 - [Winslow Coffee Table | Calidora](https://calidora.shop/products/winslow-coffee-table): Shop the Calidora Winslow Coffee Table, an oak coffee table for your living room. Quality materials and easy, everyday style.
-  Updated: 2026-10-17T03:53:04Z
+  Updated: 2026-12-17T18:28:04Z
   Vendor: Calidora
   Product Type: Coffee Tables
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1018/0902/9401/files/242135-002_PRM_1.jpg?v=1791276055
   Price: $2,519.40 USD
 - [Bella Extension Dining Table | Calidora](https://calidora.shop/products/bella-extension-dining-table): Shop the Calidora Bella Extension Dining Table, a dining table for your dining room. Designed for everyday living.
-  Updated: 2026-10-17T03:53:05Z
+  Updated: 2026-12-17T18:28:05Z
   Vendor: Calidora
   Product Type: Dining Tables
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1018/0902/9401/files/244491-001_DET_6.jpg?v=1791276058
   Price: $2,159.40 USD
 - [Potter Cabinet - Storage Cabinet | Calidora](https://calidora.shop/products/potter-cabinet): Shop the Calidora Potter Cabinet, a glass and oak storage cabinet for your living room. Shop home furnishings and decor online.
-  Updated: 2026-10-17T03:53:05Z
+  Updated: 2026-12-17T18:28:05Z
   Vendor: Calidora
   Product Type: Storage Cabinets
   Availability: Available
@@ -486,35 +486,35 @@
     Image: https://cdn.shopify.com/s/files/1/1018/0902/9401/files/241779-001_FRT_1.jpg?v=1791276055
     Price: $2,219.40 USD
 - [Lavinia Turned Leg Stool (tall) - Bar Stool | Calidora](https://calidora.shop/products/lavinia-turned-leg-stool-tall): Shop the Calidora Lavinia Turned Leg Stool (tall), a wood bar stool for your kitchen. Timeless style and lasting quality.
-  Updated: 2026-10-17T03:53:05Z
+  Updated: 2026-12-17T18:28:05Z
   Vendor: Calidora
   Product Type: Bar & Counter Stools
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1018/0902/9401/files/MCD2308_1.jpg?v=1791276059
   Price: $179.40 USD
 - [Lyla Dining Chair (set of 2) | Calidora](https://calidora.shop/products/lyla-dining-chair-set-of-2): Shop the Calidora Lyla Dining Chair (set of 2), a dining chair for your dining room. Shop home furnishings and decor online.
-  Updated: 2026-10-17T03:53:05Z
+  Updated: 2026-12-17T18:28:05Z
   Vendor: Calidora
   Product Type: Dining Chairs
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1018/0902/9401/files/MCD2326-N_1.jpg?v=1791276061
   Price: $335.58 USD
 - [Amaryllis Console Table | Calidora](https://calidora.shop/products/amaryllis-console-table): Shop the Calidora Amaryllis Console Table, a wood console table for your living room. Shop home furnishings and decor online.
-  Updated: 2026-10-17T03:53:05Z
+  Updated: 2026-12-17T18:28:06Z
   Vendor: Calidora
   Product Type: Console Tables
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1018/0902/9401/files/MCD2365_8c3a16f0-c7b7-446e-ad9e-86e259fabcb5.jpg?v=1791276064
   Price: $539.40 USD
 - [Cara Bookcase - Bookshelf | Calidora](https://calidora.shop/products/cara-bookcase): Shop the Calidora Cara Bookcase, a bookcase for your living room. Designed for everyday living.
-  Updated: 2026-10-17T03:53:06Z
+  Updated: 2026-12-17T18:28:06Z
   Vendor: Calidora
   Product Type: Bookcases
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1018/0902/9401/files/250956-001_PRM_1.jpg?v=1791276069
   Price: $2,699.40 USD
 - [Georgia Dining Table | Calidora](https://calidora.shop/products/georgia-dining-table): Shop the Calidora Georgia Dining Table, a dining table for your dining room. Shop home furnishings and decor online.
-  Updated: 2026-10-17T03:53:06Z
+  Updated: 2026-12-17T18:28:06Z
   Vendor: Calidora
   Product Type: Dining Tables
   Availability: Available
@@ -528,7 +528,7 @@
     Image: https://cdn.shopify.com/s/files/1/1018/0902/9401/files/MCD2320-N.jpg?v=1791276070
     Price: $1,018.80 USD
 - [Poppy Ruffle Bench - Entryway Bench | Calidora](https://calidora.shop/products/poppy-ruffle-bench): Shop the Calidora Poppy Ruffle Bench, a bench for your dining room. Quality materials and easy, everyday style.
-  Updated: 2026-10-17T03:53:06Z
+  Updated: 2026-12-17T18:28:07Z
   Vendor: Calidora
   Product Type: Benches
   Availability: Available
@@ -666,21 +666,21 @@
     Image: https://cdn.shopify.com/s/files/1/1018/0902/9401/files/Poppy_Bench-White_Textured_Linen-2.jpg?v=1791276073
     Price: $496.80 USD
 - [Brooke Dining Table | Calidora](https://calidora.shop/products/brooke-dining-table): Shop the Calidora Brooke Dining Table, an oak dining table for your dining room. Quality materials and easy, everyday style.
-  Updated: 2026-10-17T03:53:06Z
+  Updated: 2026-12-17T18:28:07Z
   Vendor: Calidora
   Product Type: Dining Tables
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1018/0902/9401/files/250337-005_DET_3.jpg?v=1791276080
   Price: $1,499.40 USD
 - [Cliff Dining Table | Calidora](https://calidora.shop/products/cliff-dining-table): Shop the Calidora Cliff Dining Table, a mango wood dining table for your dining room. Quality materials and easy, everyday style.
-  Updated: 2026-10-17T03:53:06Z
+  Updated: 2026-12-17T18:28:07Z
   Vendor: Calidora
   Product Type: Dining Tables
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1018/0902/9401/files/51011693_1.jpg?v=1791276079
   Price: $1,139.40 USD
 - [Bates Nesting End Tables - Side Table | Calidora](https://calidora.shop/products/bates-nesting-end-tables): Shop the Calidora Bates Nesting End Tables, an aluminum side table for your living room. Timeless style and lasting quality.
-  Updated: 2026-10-17T03:53:07Z
+  Updated: 2026-12-17T18:28:08Z
   Vendor: Calidora
   Product Type: End & Side Tables
   Availability: Available
@@ -694,7 +694,7 @@
     Image: https://cdn.shopify.com/s/files/1/1018/0902/9401/files/101650-004_PRM_1.jpg?v=1791276081
     Price: $329.40 USD
 - [Marley Chaise - Sectional Sofa | Calidora](https://calidora.shop/products/marley-chaise): Shop the Calidora Marley Chaise, a performance fabric sectional sofa for your living room. Designed for everyday living.
-  Updated: 2026-10-17T03:53:07Z
+  Updated: 2026-12-17T18:28:08Z
   Vendor: Calidora
   Product Type: Sectional Sofas
   Availability: Available
@@ -711,7 +711,7 @@
     Availability: Available
     Price: $1,139.40 USD
 - [Lark Pleated Armchair - Accent Chair | Calidora](https://calidora.shop/products/lark-pleated-armchair): Shop the Calidora Lark Pleated Armchair, an accent chair for your living room. Shop home furnishings and decor online.
-  Updated: 2026-10-17T03:53:07Z
+  Updated: 2026-12-17T18:28:08Z
   Vendor: Calidora
   Product Type: Accent Chairs
   Availability: Available
@@ -817,7 +817,7 @@
     Image: https://cdn.shopify.com/s/files/1/1018/0902/9401/files/Lark_Pleat-White_Textured_Linen-2.jpg?v=1791276087
     Price: $778.80 USD
 - [Lark Armchair - Accent Chair | Calidora](https://calidora.shop/products/lark-armchair): Shop the Calidora Lark Armchair, an accent chair for your living room. Quality materials and easy, everyday style.
-  Updated: 2026-10-17T03:53:07Z
+  Updated: 2026-12-17T18:28:09Z
   Vendor: Calidora
   Product Type: Accent Chairs
   Availability: Available
@@ -959,7 +959,7 @@
     Image: https://cdn.shopify.com/s/files/1/1018/0902/9401/files/Lark_Chair-White_Textured_Linen-1.jpg?v=1791276092
     Price: $676.80 USD
 - [Danielle Bench - Entryway Bench | Calidora](https://calidora.shop/products/danielle-bench): Shop the Calidora Danielle Bench, a steel bench for your bedroom. Shop home furnishings and decor online.
-  Updated: 2026-10-17T03:53:08Z
+  Updated: 2026-12-17T18:28:09Z
   Vendor: Calidora
   Product Type: Benches
   Availability: Available
@@ -977,7 +977,7 @@
     Image: https://cdn.shopify.com/s/files/1/1018/0902/9401/files/108543-006_PRM_2.jpg?v=1791276095
     Price: $809.40 USD
 - [Gerard Chair - Accent Chair | Calidora](https://calidora.shop/products/gerard-chair): Shop the Calidora Gerard Chair, an oak and leather accent chair for your living room. Timeless style and lasting quality.
-  Updated: 2026-10-17T03:53:08Z
+  Updated: 2026-12-17T18:28:09Z
   Vendor: Calidora
   Product Type: Accent Chairs
   Availability: Available
@@ -995,7 +995,7 @@
     Image: https://cdn.shopify.com/s/files/1/1018/0902/9401/files/105583-044_PRM_1.jpg?v=1791276098
     Price: $599.40 USD
 - [Matteo Wood Coffee Table | Calidora](https://calidora.shop/products/matteo-wood-coffee-table): Shop the Calidora Matteo Wood Coffee Table, a wood coffee table for your living room. Quality materials and easy, everyday style.
-  Updated: 2026-10-17T03:53:08Z
+  Updated: 2026-12-17T18:28:09Z
   Vendor: Calidora
   Product Type: Coffee Tables
   Availability: Available
@@ -1013,21 +1013,21 @@
     Image: https://cdn.shopify.com/s/files/1/1018/0902/9401/files/246871-001_BCK_1.jpg?v=1791276100
     Price: $599.40 USD
 - [Lavinia Turned Leg Stool (short) - Bar Stool | Calidora](https://calidora.shop/products/lavinia-turned-leg-stool-short): Shop the Calidora Lavinia Turned Leg Stool (short), a wood bar stool for your bedroom. Designed for everyday living.
-  Updated: 2026-10-17T03:53:08Z
+  Updated: 2026-12-17T18:28:10Z
   Vendor: Calidora
   Product Type: Bar & Counter Stools
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1018/0902/9401/files/MCD2309_1.jpg?v=1791276104
   Price: $149.40 USD
 - [Liam 9 Drawer Dresser | Calidora](https://calidora.shop/products/liam-9-drawer-dresser): Shop the Calidora Liam 9 Drawer Dresser, an oak and resin dresser for your bedroom. Shop home furnishings and decor online.
-  Updated: 2026-10-17T03:53:08Z
+  Updated: 2026-12-17T18:28:10Z
   Vendor: Calidora
   Product Type: Dressers
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1018/0902/9401/files/109283-002_DET_7.jpg?v=1791276108
   Price: $1,319.40 USD
 - [Poppy Ruffle Ottoman | Calidora](https://calidora.shop/products/poppy-ruffle-ottoman): Shop the Calidora Poppy Ruffle Ottoman, an ottoman for your living room. Shop home furnishings and decor online.
-  Updated: 2026-10-17T03:53:09Z
+  Updated: 2026-12-17T18:28:10Z
   Vendor: Calidora
   Product Type: Ottomans
   Availability: Available
@@ -1165,7 +1165,7 @@
     Image: https://cdn.shopify.com/s/files/1/1018/0902/9401/files/Poppy_Ottoman-White_Textured_Linen-1.jpg?v=1791276110
     Price: $334.80 USD
 - [Dawn Sideboard | Calidora](https://calidora.shop/products/dawn-sideboard): Shop the Calidora Dawn Sideboard, a sideboard for your dining room. Designed for everyday living.
-  Updated: 2026-10-17T03:53:09Z
+  Updated: 2026-12-17T18:28:11Z
   Vendor: Calidora
   Product Type: Sideboards & Buffets
   Availability: Available
@@ -1179,7 +1179,7 @@
     Image: https://cdn.shopify.com/s/files/1/1018/0902/9401/files/231265-002_FRT_1.jpg?v=1791276112
     Price: $1,439.40 USD
 - [Constance Skirted Storage Bench - Entryway Bench | Calidora](https://calidora.shop/products/constance-skirted-storage-bench): Shop the Calidora Constance Skirted Storage Bench, a bench for your entryway. Designed for everyday living.
-  Updated: 2026-10-17T03:53:09Z
+  Updated: 2026-12-17T18:28:11Z
   Vendor: Calidora
   Product Type: Benches
   Availability: Available
@@ -1317,7 +1317,7 @@
     Image: https://cdn.shopify.com/s/files/1/1018/0902/9401/files/Constance_Bench-White_Textured_Linen-2.jpg?v=1791276116
     Price: $388.80 USD
 - [Corinne Queen and King Mahogany Wood Bedroom Headboard | Calidora](https://calidora.shop/products/corinne-queen-and-king-mahogany-wood-bedroom-headboard): Shop the Calidora Corinne Queen and King Mahogany Wood Bedroom Headboard, a wood headboard for your bedroom. Shop home furnishings and decor online.
-  Updated: 2026-10-17T03:53:09Z
+  Updated: 2026-12-17T18:28:11Z
   Vendor: Calidora
   Product Type: Headboards
   Availability: Available
@@ -1329,21 +1329,21 @@
     Availability: Available
     Price: $599.40 USD
 - [Carlotta Dining Table | Calidora](https://calidora.shop/products/carlotta-dining-table): Shop the Calidora Carlotta Dining Table, a wood dining table for your dining room. Shop home furnishings and decor online.
-  Updated: 2026-10-17T03:53:10Z
+  Updated: 2026-12-17T18:28:11Z
   Vendor: Calidora
   Product Type: Dining Tables
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1018/0902/9401/files/MCD1020A_1.jpg?v=1791276121
   Price: $1,199.40 USD
 - [Bristow Nightstand | Calidora](https://calidora.shop/products/bristow-nightstand): Shop the Calidora Bristow Nightstand, a brass and oak veneer nightstand for your bedroom. Quality materials and easy, everyday style.
-  Updated: 2026-10-17T03:53:10Z
+  Updated: 2026-12-17T18:28:12Z
   Vendor: Calidora
   Product Type: Nightstands
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1018/0902/9401/files/MCD2323_1.jpg?v=1791276123
   Price: $377.58 USD
 - [Athena Solid Red Oak Four-Poster Wood Bed Frame | Calidora](https://calidora.shop/products/athena-solid-red-oak-four-poster-wood-bed-frame): Shop the Calidora Athena Solid Red Oak Four-Poster Wood Bed Frame, an oak bed frame for your bedroom. Shop home furnishings and decor online.
-  Updated: 2026-10-17T03:53:10Z
+  Updated: 2026-12-17T18:28:12Z
   Vendor: Calidora
   Product Type: Beds & Bed Frames
   Availability: Available
@@ -1357,21 +1357,21 @@
     Image: https://cdn.shopify.com/s/files/1/1018/0902/9401/files/0005_OliviaPoster_Front.png?v=1791276126
     Price: $2,574.00 USD
 - [Andy Desk Chair | Calidora](https://calidora.shop/products/andy-desk-chair): Shop the Calidora Andy Desk Chair, a desk chair for your home office. Quality materials and easy, everyday style.
-  Updated: 2026-10-17T03:53:10Z
+  Updated: 2026-12-17T18:28:12Z
   Vendor: Calidora
   Product Type: Office Chairs
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1018/0902/9401/files/237318-001_FRT_1.jpg?v=1791276129
   Price: $749.40 USD
 - [Blair Accent Chair | Calidora](https://calidora.shop/products/blair-accent-chair): Shop the Calidora Blair Accent Chair, a leather accent chair for your living room. Shop home furnishings and decor online.
-  Updated: 2026-10-17T03:53:10Z
+  Updated: 2026-12-17T18:28:13Z
   Vendor: Calidora
   Product Type: Accent Chairs
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1018/0902/9401/files/106085-026_PRM_1.jpg?v=1791276131
   Price: $689.40 USD
 - [Banks Chair - Accent Chair | Calidora](https://calidora.shop/products/banks-chair): Shop the Calidora Banks Chair, an oak accent chair for your living room. Designed for everyday living.
-  Updated: 2026-10-17T03:53:11Z
+  Updated: 2026-12-17T18:28:13Z
   Vendor: Calidora
   Product Type: Accent Chairs
   Availability: Available
@@ -1397,28 +1397,28 @@
     Availability: Available
     Price: $299.40 USD
 - [Liam Nightstand | Calidora](https://calidora.shop/products/liam-nightstand): Shop the Calidora Liam Nightstand, an oak and resin nightstand for your bedroom. Quality materials and easy, everyday style.
-  Updated: 2026-10-17T03:53:11Z
+  Updated: 2026-12-17T18:28:13Z
   Vendor: Calidora
   Product Type: Nightstands
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1018/0902/9401/files/13-1572BBNB109286-00216499C-3106124-016499C-3STRIPEDSGOATSHAM-ST_0abe22a2-d039-4cd7-a002-a589dd7bd1b7.jpg?v=1791276138
   Price: $449.40 USD
 - [Florence Dining Table | Calidora](https://calidora.shop/products/florence-dining-table): Shop the Calidora Florence Dining Table, a pine dining table for your dining room. Quality materials and easy, everyday style.
-  Updated: 2026-10-17T03:53:11Z
+  Updated: 2026-12-17T18:28:13Z
   Vendor: Calidora
   Product Type: Dining Tables
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1018/0902/9401/files/51011900_2.jpg?v=1791276139
   Price: $929.40 USD
 - [Archie Sideboard | Calidora](https://calidora.shop/products/archie-sideboard): Shop the Calidora Archie Sideboard, a wood sideboard for your dining room. Timeless style and lasting quality.
-  Updated: 2026-10-17T03:53:11Z
+  Updated: 2026-12-17T18:28:14Z
   Vendor: Calidora
   Product Type: Sideboards & Buffets
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1018/0902/9401/files/MCD2552_a3c500a5-7e08-425c-a693-4e7a355e1a24.jpg?v=1791276141
   Price: $1,798.80 USD
 - [Chase Power Recliner - Accent Chair | Calidora](https://calidora.shop/products/chase-power-recliner): Shop the Calidora Chase Power Recliner, a leather accent chair for your living room. Designed for everyday living.
-  Updated: 2026-10-17T03:53:11Z
+  Updated: 2026-12-17T18:28:14Z
   Vendor: Calidora
   Product Type: Accent Chairs
   Availability: Available
@@ -1432,7 +1432,7 @@
     Image: https://cdn.shopify.com/s/files/1/1018/0902/9401/files/246266-003_PRM_1.jpg?v=1791276148
     Price: $1,079.40 USD
 - [Gabrielle Chest - Dresser | Calidora](https://calidora.shop/products/gabrielle-chest): Shop the Calidora Gabrielle Chest, an oak veneer and solid oak dresser for your bedroom. Timeless style and lasting quality.
-  Updated: 2026-10-17T03:53:12Z
+  Updated: 2026-12-17T18:28:14Z
   Vendor: Calidora
   Product Type: Dressers
   Availability: Available
@@ -1446,7 +1446,7 @@
     Image: https://cdn.shopify.com/s/files/1/1018/0902/9401/files/229768-001_FRT_1.jpg?v=1791276147
     Price: $1,139.40 USD
 - [Dahlia Kitchen Island | Calidora](https://calidora.shop/products/dahlia-kitchen-island): Shop the Calidora Dahlia Kitchen Island, an iron and oak kitchen island for your dining room. Quality materials and easy, everyday style.
-  Updated: 2026-10-17T03:53:12Z
+  Updated: 2026-12-17T18:28:15Z
   Vendor: Calidora
   Product Type: Kitchen Islands & Carts
   Availability: Available
@@ -1460,14 +1460,14 @@
     Image: https://cdn.shopify.com/s/files/1/1018/0902/9401/files/238754-003_PRM_1.jpg?v=1791276150
     Price: $4,319.40 USD
 - [Geraldine Ottoman | Calidora](https://calidora.shop/products/geraldine-ottoman): Shop the Calidora Geraldine Ottoman, an ottoman for your living room. Designed for everyday living.
-  Updated: 2026-10-17T03:53:12Z
+  Updated: 2026-12-17T18:28:15Z
   Vendor: Calidora
   Product Type: Ottomans
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1018/0902/9401/files/250469-001_FRT_1.jpg?v=1791276159
   Price: $149.40 USD
 - [Iris Dining Banquette - Sofa | Calidora](https://calidora.shop/products/iris-dining-banquette): Shop the Calidora Iris Dining Banquette, a sofa for your living room. Quality materials and easy, everyday style.
-  Updated: 2026-10-17T03:53:12Z
+  Updated: 2026-12-17T18:28:15Z
   Vendor: Calidora
   Product Type: Sofas
   Availability: Available
@@ -1605,7 +1605,7 @@
     Image: https://cdn.shopify.com/s/files/1/1018/0902/9401/files/Iris_Banquette-White_Textured_Linen-1.jpg?v=1791276157
     Price: $538.80 USD
 - [Kennie Upholstered Bed Frame with Carved Solid Oak and | Calidora](https://calidora.shop/products/kennie-upholstered-bed-frame-with-carved-solid-oak-and-linen-headboard): Shop the Calidora Kennie Upholstered Bed Frame with Carved Solid Oak and Linen Headboard, a bed frame for your bedroom. Timeless style and lasting quality.
-  Updated: 2026-10-17T03:53:13Z
+  Updated: 2026-12-17T18:28:15Z
   Vendor: Calidora
   Product Type: Beds & Bed Frames
   Availability: Available
@@ -1627,7 +1627,7 @@
     Image: https://cdn.shopify.com/s/files/1/1018/0902/9401/files/243216-003_FRT_1.jpg?v=1791276161
     Price: $1,559.40 USD
 - [Carlotta Dining Chairs (Set of 2) | Calidora](https://calidora.shop/products/carlotta-dining-chairs-set-of-2): Shop the Calidora Carlotta Dining Chairs (Set of 2), a dining chair for your dining room. Designed for everyday living.
-  Updated: 2026-10-17T03:53:13Z
+  Updated: 2026-12-17T18:28:16Z
   Vendor: Calidora
   Product Type: Dining Chairs
   Availability: Available
@@ -1640,14 +1640,14 @@
     Image: https://cdn.shopify.com/s/files/1/1018/0902/9401/files/MCD1026B_4.jpg?v=1791276164
     Price: $719.40 USD
 - [Beau Oval Extension Dining Table | Calidora](https://calidora.shop/products/beau-oval-extension-dining-table): Shop the Calidora Beau Oval Extension Dining Table, an oak veneer and solid oak dining table for your dining room. Shop home furnishings and decor online.
-  Updated: 2026-10-17T03:53:13Z
+  Updated: 2026-12-17T18:28:16Z
   Vendor: Calidora
   Product Type: Dining Tables
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1018/0902/9401/files/250792-001_DET_1_5ef4e1fa-eca5-4c37-8677-c2e3e364db65.jpg?v=1791276166
   Price: $1,499.40 USD
 - [Poppy Ruffle Dining Chair | Calidora](https://calidora.shop/products/poppy-ruffle-dining-chair): Shop the Calidora Poppy Ruffle Dining Chair, a dining chair for your dining room. Timeless style and lasting quality.
-  Updated: 2026-10-17T03:53:13Z
+  Updated: 2026-12-17T18:28:16Z
   Vendor: Calidora
   Product Type: Dining Chairs
   Availability: Available
@@ -1785,21 +1785,21 @@
     Image: https://cdn.shopify.com/s/files/1/1018/0902/9401/files/Poppy_Dining_Chair-White_Textured_Linen-1.jpg?v=1791276170
     Price: $358.80 USD
 - [Chandler Dining Table | Calidora](https://calidora.shop/products/chandler-dining-table): Shop the Calidora Chandler Dining Table, an oak and reclaimed wood dining table for your dining room. Shop home furnishings and decor online.
-  Updated: 2026-10-17T03:53:14Z
+  Updated: 2026-12-17T18:28:17Z
   Vendor: Calidora
   Product Type: Dining Tables
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1018/0902/9401/files/CIMP-C52-BO_FRT_1_b3ad8d84-5bfe-4d9b-b96f-10796c5e26af.jpg?v=1791276172
   Price: $2,339.40 USD
 - [Regan Nightstand | Calidora](https://calidora.shop/products/regan-nightstand): Shop the Calidora Regan Nightstand, an iron nightstand for your bedroom. Designed for everyday living.
-  Updated: 2026-10-17T03:53:14Z
+  Updated: 2026-12-17T18:28:17Z
   Vendor: Calidora
   Product Type: Nightstands
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1018/0902/9401/files/238633-001_OPN_1.jpg?v=1791276178
   Price: $659.40 USD
 - [Palmer Nightstand | Calidora](https://calidora.shop/products/palmer-nightstand): Shop the Calidora Palmer Nightstand, a rattan and cane nightstand for your bedroom. Designed for everyday living.
-  Updated: 2026-10-17T03:53:14Z
+  Updated: 2026-12-17T18:28:17Z
   Vendor: Calidora
   Product Type: Nightstands
   Availability: Available
@@ -1821,7 +1821,7 @@
     Image: https://cdn.shopify.com/s/files/1/1018/0902/9401/files/106689-003_PRM_1.jpg?v=1791276178
     Price: $269.40 USD
 - [Cara Sideboard | Calidora](https://calidora.shop/products/cara-sideboard): Shop the Calidora Cara Sideboard, an oak sideboard for your living room. Quality materials and easy, everyday style.
-  Updated: 2026-10-17T03:53:14Z
+  Updated: 2026-12-17T18:28:18Z
   Vendor: Calidora
   Product Type: Sideboards & Buffets
   Availability: Available
@@ -1835,7 +1835,7 @@
     Image: https://cdn.shopify.com/s/files/1/1018/0902/9401/files/245348-005_FRT_1.jpg?v=1791276180
     Price: $1,799.40 USD
 - [Sawyer Swivel Chair - Accent Chair | Calidora](https://calidora.shop/products/sawyer-swivel-chair): Shop the Calidora Sawyer Swivel Chair, an accent chair for your living room. Timeless style and lasting quality.
-  Updated: 2026-10-17T03:53:14Z
+  Updated: 2026-12-17T18:28:18Z
   Vendor: Calidora
   Product Type: Accent Chairs
   Availability: Available
@@ -1885,7 +1885,7 @@
     Image: https://cdn.shopify.com/s/files/1/1018/0902/9401/files/Sawyer_Swivel_Chair-Bayleaf_Velvet-2.jpg?v=1791276184
     Price: $1,756.80 USD
 - [Holland Chair - Accent Chair | Calidora](https://calidora.shop/products/holland-chair): Shop the Calidora Holland Chair, a leather accent chair for your living room. Quality materials and easy, everyday style.
-  Updated: 2026-10-17T03:53:15Z
+  Updated: 2026-12-17T18:28:18Z
   Vendor: Calidora
   Product Type: Accent Chairs
   Availability: Available
@@ -1899,7 +1899,7 @@
     Image: https://cdn.shopify.com/s/files/1/1018/0902/9401/files/53004859.jpg?v=1791276186
     Price: $840.00 USD
 - [Emery Black Iron Canopy Bed with Upholstered Headboard | Calidora](https://calidora.shop/products/emery-black-iron-canopy-bed-with-upholstered-headboard-and-footboard): Shop the Calidora Emery Black Iron Canopy Bed with Upholstered Headboard and Footboard, a bed frame for your bedroom. Timeless style and lasting quality.
-  Updated: 2026-10-17T03:53:15Z
+  Updated: 2026-12-17T18:28:19Z
   Vendor: Calidora
   Product Type: Beds & Bed Frames
   Availability: Available
@@ -1913,14 +1913,14 @@
     Image: https://cdn.shopify.com/s/files/1/1018/0902/9401/files/240884-002_FRT_1.jpg?v=1791276191
     Price: $1,739.40 USD
 - [Timothy Club Chair - Accent Chair | Calidora](https://calidora.shop/products/timothy-club-chair): Shop the Calidora Timothy Club Chair, a brass and leather accent chair for your living room. Quality materials and easy, everyday style.
-  Updated: 2026-10-17T03:53:15Z
+  Updated: 2026-12-17T18:28:19Z
   Vendor: Calidora
   Product Type: Accent Chairs
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1018/0902/9401/files/CCAR-22_FRT_1.jpg?v=1791276194
   Price: $2,219.40 USD
 - [Ruby Swivel Chair - Accent Chair | Calidora](https://calidora.shop/products/ruby-swivel-chair): Shop the Calidora Ruby Swivel Chair, an accent chair for your living room. Quality materials and easy, everyday style.
-  Updated: 2026-10-17T03:53:15Z
+  Updated: 2026-12-17T18:28:19Z
   Vendor: Calidora
   Product Type: Accent Chairs
   Availability: Available
@@ -1938,7 +1938,7 @@
     Image: https://cdn.shopify.com/s/files/1/1018/0902/9401/files/231717-006_PRM_1.jpg?v=1791276198
     Price: $839.40 USD
 - [Maya Large Sideboard | Calidora](https://calidora.shop/products/maya-large-sideboard): Shop the Calidora Maya Large Sideboard, an iron and mango wood sideboard for your dining room. Shop home furnishings and decor online.
-  Updated: 2026-10-17T03:53:15Z
+  Updated: 2026-12-17T18:28:20Z
   Vendor: Calidora
   Product Type: Sideboards & Buffets
   Availability: Available
@@ -1952,7 +1952,7 @@
     Image: https://cdn.shopify.com/s/files/1/1018/0902/9401/files/236163-002_FRT_1_cc9a8d94-49fb-4df3-8581-59654c99c259.jpg?v=1791276201
     Price: $1,979.40 USD
 - [Conrad Dining Table | Calidora](https://calidora.shop/products/conrad-dining-table): Shop the Calidora Conrad Dining Table, a pine dining table for your dining room. Designed for everyday living.
-  Updated: 2026-10-17T03:53:16Z
+  Updated: 2026-12-17T18:28:20Z
   Vendor: Calidora
   Product Type: Dining Tables
   Availability: Available
@@ -1966,14 +1966,14 @@
     Image: https://cdn.shopify.com/s/files/1/1018/0902/9401/files/229887-001_PRM_1.jpg?v=1791276204
     Price: $1,019.40 USD
 - [Ryan Console Table | Calidora](https://calidora.shop/products/ryan-console-table): Shop the Calidora Ryan Console Table, an oak console table for your living room. Quality materials and easy, everyday style.
-  Updated: 2026-10-17T03:53:16Z
+  Updated: 2026-12-17T18:28:20Z
   Vendor: Calidora
   Product Type: Console Tables
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1018/0902/9401/files/246640-001_PRM_1.jpg?v=1791276205
   Price: $569.40 USD
 - [Poppy Ruffle Specialty Upholstered Bed | Calidora](https://calidora.shop/products/poppy-ruffle-specialty-upholstered-bed): Shop the Calidora Poppy Ruffle Specialty Upholstered Bed, a bed frame for your bedroom. Timeless style and lasting quality.
-  Updated: 2026-10-17T03:53:16Z
+  Updated: 2026-12-17T18:28:20Z
   Vendor: Calidora
   Product Type: Beds & Bed Frames
   Availability: Available
@@ -2179,7 +2179,7 @@
     Image: https://cdn.shopify.com/s/files/1/1018/0902/9401/files/Poppy_Bed-Queen-Sandstone_Stripe-1.jpg?v=1791276210
     Price: $1,576.80 USD
 - [Thom Solid Oak Bed Frame with Cream Upholstered Headboard | Calidora](https://calidora.shop/products/thom-solid-oak-bed-frame-with-cream-upholstered-headboard-and-footboard): Shop the Calidora Thom Solid Oak Bed Frame with Cream Upholstered Headboard and Footboard. Timeless style and lasting quality.
-  Updated: 2026-10-17T03:53:16Z
+  Updated: 2026-12-17T18:28:21Z
   Vendor: Calidora
   Product Type: Beds & Bed Frames
   Availability: Available
@@ -2193,14 +2193,14 @@
     Image: https://cdn.shopify.com/s/files/1/1018/0902/9401/files/249199-002_PRM_1.jpg?v=1791276212
     Price: $1,979.40 USD
 - [Belmont Nightstand | Calidora](https://calidora.shop/products/belmont-nightstand): Shop the Calidora Belmont Nightstand, a brass and oak nightstand for your bedroom. Timeless style and lasting quality.
-  Updated: 2026-10-17T03:53:16Z
+  Updated: 2026-12-17T18:28:21Z
   Vendor: Calidora
   Product Type: Nightstands
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1018/0902/9401/files/247928-001_PRM_1.jpg?v=1791276215
   Price: $839.40 USD
 - [Rinna Counter Stool - Bar Stool | Calidora](https://calidora.shop/products/rinna-counter-stool): Shop the Calidora Rinna Counter Stool, an oak and rattan bar stool for your dining room. Designed for everyday living.
-  Updated: 2026-10-17T03:53:17Z
+  Updated: 2026-12-17T18:28:21Z
   Vendor: Calidora
   Product Type: Bar & Counter Stools
   Availability: Available
@@ -2214,14 +2214,14 @@
     Image: https://cdn.shopify.com/s/files/1/1018/0902/9401/files/246663-002_PRM_1.jpg?v=1791276218
     Price: $479.40 USD
 - [Luke Sideboard | Calidora](https://calidora.shop/products/luke-sideboard): Shop the Calidora Luke Sideboard, an oak veneer and solid oak sideboard for your living room. Designed for everyday living.
-  Updated: 2026-10-17T03:53:17Z
+  Updated: 2026-12-17T18:28:22Z
   Vendor: Calidora
   Product Type: Sideboards & Buffets
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1018/0902/9401/files/245738-001_PRM_1.jpg?v=1791276221
   Price: $1,799.40 USD
 - [Elsie Chaise - Sectional Sofa | Calidora](https://calidora.shop/products/elsie-chaise): Shop the Calidora Elsie Chaise, a velvet sectional sofa for your living room. Designed for everyday living.
-  Updated: 2026-10-17T03:53:17Z
+  Updated: 2026-12-17T18:28:22Z
   Vendor: Calidora
   Product Type: Sectional Sofas
   Availability: Available
@@ -2235,7 +2235,7 @@
     Image: https://cdn.shopify.com/s/files/1/1018/0902/9401/files/105997-010_PRM_1.jpg?v=1791276225
     Price: $929.40 USD
 - [Laura Modular Sectional - Sectional Sofa | Calidora](https://calidora.shop/products/laura-modular-sectional): Shop the Calidora Laura Modular Sectional, a linen sectional sofa for your living room. Quality materials and easy, everyday style.
-  Updated: 2026-10-17T03:53:17Z
+  Updated: 2026-12-17T18:28:22Z
   Vendor: Calidora
   Product Type: Sectional Sofas
   Availability: Available
@@ -2265,14 +2265,14 @@
     Image: https://cdn.shopify.com/s/files/1/1018/0902/9401/files/238406-002_PRM_1.jpg?v=1791276231
     Price: $929.40 USD
 - [Vintage Inspired Plant Stand | Calidora](https://calidora.shop/products/vintage-inspired-plant-stand): Shop the Calidora Vintage Inspired Plant Stand, a solid oak plant stand for your living room. Timeless style and lasting quality.
-  Updated: 2026-10-17T03:53:18Z
+  Updated: 2026-12-17T18:28:23Z
   Vendor: Calidora
   Product Type: Plant Stands
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1018/0902/9401/files/MCD2565_2.jpg?v=1791276229
   Price: $268.80 USD
 - [Hamilton Tall Chest - Dresser | Calidora](https://calidora.shop/products/hamilton-tall-chest): Shop the Calidora Hamilton Tall Chest, a solid oak dresser for your bedroom. Designed for everyday living.
-  Updated: 2026-10-17T03:53:18Z
+  Updated: 2026-12-17T18:28:23Z
   Vendor: Calidora
   Product Type: Dressers
   Availability: Available
@@ -2286,21 +2286,21 @@
     Image: https://cdn.shopify.com/s/files/1/1018/0902/9401/files/252496-002_FRT_1.jpg?v=1791276231
     Price: $1,439.40 USD
 - [Freya Nightstand | Calidora](https://calidora.shop/products/freya-nightstand): Shop the Calidora Freya Nightstand, a wood nightstand for your bedroom. Timeless style and lasting quality.
-  Updated: 2026-10-17T03:53:18Z
+  Updated: 2026-12-17T18:28:23Z
   Vendor: Calidora
   Product Type: Nightstands
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1018/0902/9401/files/MCD2620_4cc5d54f-90d9-4755-ac1c-9079241a74e6.jpg?v=1791276233
   Price: $418.80 USD
 - [Delmar Coffee Table | Calidora](https://calidora.shop/products/delmar-coffee-table): Shop the Calidora Delmar Coffee Table, an oak coffee table for your living room. Timeless style and lasting quality.
-  Updated: 2026-10-17T03:53:18Z
+  Updated: 2026-12-17T18:28:23Z
   Vendor: Calidora
   Product Type: Coffee Tables
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1018/0902/9401/files/MicrosoftTeams-image_14.jpg?v=1791276236
   Price: $1,199.40 USD
 - [Daisy Bar Cart - Kitchen Island | Calidora](https://calidora.shop/products/daisy-bar-cart): Shop the Calidora Daisy Bar Cart, a brass and iron kitchen island for your dining room. Designed for everyday living.
-  Updated: 2026-10-17T03:53:19Z
+  Updated: 2026-12-17T18:28:24Z
   Vendor: Calidora
   Product Type: Kitchen Islands & Carts
   Availability: Available
@@ -2314,14 +2314,14 @@
     Image: https://cdn.shopify.com/s/files/1/1018/0902/9401/files/101818-004_PRM_1.jpg?v=1791276237
     Price: $479.40 USD
 - [River Media Console - Sideboard | Calidora](https://calidora.shop/products/river-media-console): Shop the Calidora River Media Console, an oak sideboard for your dining room. Designed for everyday living.
-  Updated: 2026-10-17T03:53:19Z
+  Updated: 2026-12-17T18:28:24Z
   Vendor: Calidora
   Product Type: Sideboards & Buffets
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1018/0902/9401/files/241031-001_FRT_1.jpg?v=1791276240
   Price: $1,259.40 USD
 - [Vivienne Hammered Iron Bed Frame in Antique Brass with | Calidora](https://calidora.shop/products/vivienne-hammered-iron-bed-frame-in-antique-brass-with-sculptural-curved-headboard): Shop the Calidora Vivienne Hammered Iron Bed Frame in Antique Brass with Sculptural Curved Headboard. Timeless style and lasting quality.
-  Updated: 2026-10-17T03:53:19Z
+  Updated: 2026-12-17T18:28:25Z
   Vendor: Calidora
   Product Type: Beds & Bed Frames
   Availability: Available
@@ -2335,7 +2335,7 @@
     Image: https://cdn.shopify.com/s/files/1/1018/0902/9401/files/IELE-91Q_PRM_1.jpg?v=1791276242
     Price: $1,139.40 USD
 - [Rose Swivel Chair - Accent Chair | Calidora](https://calidora.shop/products/rose-swivel-chair): Shop the Calidora Rose Swivel Chair, a boucle accent chair for your living room. Timeless style and lasting quality.
-  Updated: 2026-10-17T03:53:19Z
+  Updated: 2026-12-17T18:28:25Z
   Vendor: Calidora
   Product Type: Accent Chairs
   Availability: Available
@@ -2353,7 +2353,7 @@
     Image: https://cdn.shopify.com/s/files/1/1018/0902/9401/files/106102-043_PRM_1.jpg?v=1791276250
     Price: $689.40 USD
 - [Ruby Chair - Accent Chair | Calidora](https://calidora.shop/products/ruby-chair): Shop the Calidora Ruby Chair, an accent chair for your living room. Timeless style and lasting quality.
-  Updated: 2026-10-17T03:53:20Z
+  Updated: 2026-12-17T18:28:25Z
   Vendor: Calidora
   Product Type: Accent Chairs
   Availability: Available
@@ -2367,14 +2367,14 @@
     Image: https://cdn.shopify.com/s/files/1/1018/0902/9401/files/234818-005_PRM_1_00422701-3d7a-4e69-b514-e19337ae0115.jpg?v=1791276251
     Price: $719.40 USD
 - [Flint Nightstand | Calidora](https://calidora.shop/products/flint-nightstand): Shop the Calidora Flint Nightstand, an oak and bronze nightstand for your bedroom. Designed for everyday living.
-  Updated: 2026-10-17T03:53:20Z
+  Updated: 2026-12-17T18:28:25Z
   Vendor: Calidora
   Product Type: Nightstands
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1018/0902/9401/files/236473-001_FRT_1.jpg?v=1791276251
   Price: $749.40 USD
 - [Riley Black Iron Bed Frame with Geometric Headboard | Calidora](https://calidora.shop/products/riley-black-iron-bed-frame-with-geometric-headboard-vintage-inspired-design): Shop the Calidora Riley Black Iron Bed Frame with Geometric Headboard, Vintage-Inspired Design. Timeless style and lasting quality.
-  Updated: 2026-10-17T03:53:20Z
+  Updated: 2026-12-17T18:28:26Z
   Vendor: Calidora
   Product Type: Beds & Bed Frames
   Availability: Available
@@ -2388,7 +2388,7 @@
     Image: https://cdn.shopify.com/s/files/1/1018/0902/9401/files/caseyblack1_87166751-5aca-4c90-ab52-240d647167d4.jpg?v=1791276254
     Price: $659.40 USD
 - [Paloma Dining Table | Calidora](https://calidora.shop/products/paloma-dining-table): Shop the Calidora Paloma Dining Table, an acacia dining table for your dining room. Quality materials and easy, everyday style.
-  Updated: 2026-10-17T03:53:20Z
+  Updated: 2026-12-17T18:28:26Z
   Vendor: Calidora
   Product Type: Dining Tables
   Availability: Available
@@ -2400,7 +2400,7 @@
     Availability: Available
     Price: $1,499.40 USD
 - [Caesar Swivel Chair - Accent Chair | Calidora](https://calidora.shop/products/caesar-swivel-chair): Shop the Calidora Caesar Swivel Chair, a velvet and leather accent chair for your living room. Shop home furnishings and decor online.
-  Updated: 2026-10-17T03:53:21Z
+  Updated: 2026-12-17T18:28:26Z
   Vendor: Calidora
   Product Type: Accent Chairs
   Availability: Available
@@ -2422,14 +2422,14 @@
     Image: https://cdn.shopify.com/s/files/1/1018/0902/9401/files/239124-014_DET_5.jpg?v=1791276259
     Price: $869.40 USD
 - [Lex Coffee Table | Calidora](https://calidora.shop/products/lex-coffee-table): Shop the Calidora Lex Coffee Table, an aluminum coffee table for your living room. Designed for everyday living.
-  Updated: 2026-10-17T03:53:21Z
+  Updated: 2026-12-17T18:28:27Z
   Vendor: Calidora
   Product Type: Coffee Tables
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1018/0902/9401/files/234351-001M01102002219L.jpg?v=1791276263
   Price: $1,619.40 USD
 - [Poppy Ruffle Velvet Upholstered Bed - Bed Frame | Calidora](https://calidora.shop/products/poppy-ruffle-velvet-upholstered-bed): Shop the Calidora Poppy Ruffle Velvet Upholstered Bed, a velvet bed frame for your bedroom. Timeless style and lasting quality.
-  Updated: 2026-10-17T03:53:21Z
+  Updated: 2026-12-17T18:28:27Z
   Vendor: Calidora
   Product Type: Beds & Bed Frames
   Availability: Available
@@ -2555,7 +2555,7 @@
     Image: https://cdn.shopify.com/s/files/1/1018/0902/9401/files/Poppy_Bed-Queen-Ocean_Velvet-1.jpg?v=1791276264
     Price: $1,576.80 USD
 - [Marley Chair - Accent Chair | Calidora](https://calidora.shop/products/marley-chair): Shop the Calidora Marley Chair, an accent chair for your living room. Shop home furnishings and decor online.
-  Updated: 2026-10-17T03:53:21Z
+  Updated: 2026-12-17T18:28:27Z
   Vendor: Calidora
   Product Type: Accent Chairs
   Availability: Available
@@ -2569,7 +2569,7 @@
     Image: https://cdn.shopify.com/s/files/1/1018/0902/9401/files/239425-001_FRT_1.jpg?v=1791276269
     Price: $839.40 USD
 - [Francis Chair with Brass Casters - Accent Chair | Calidora](https://calidora.shop/products/francis-chair-with-brass-casters): Shop the Calidora Francis Chair with Brass Casters, a brass accent chair for your living room. Designed for everyday living.
-  Updated: 2026-10-17T03:53:21Z
+  Updated: 2026-12-17T18:28:28Z
   Vendor: Calidora
   Product Type: Accent Chairs
   Availability: Available
@@ -2719,14 +2719,14 @@
     Image: https://cdn.shopify.com/s/files/1/1018/0902/9401/files/Francis_Chair-Woodland_Slub-Latte-1.jpg?v=1791276274
     Price: $1,096.80 USD
 - [Maya Sideboard | Calidora](https://calidora.shop/products/maya-sideboard): Shop the Calidora Maya Sideboard, an iron and mango wood sideboard for your dining room. Quality materials and easy, everyday style.
-  Updated: 2026-10-17T03:53:22Z
+  Updated: 2026-12-17T18:28:28Z
   Vendor: Calidora
   Product Type: Sideboards & Buffets
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1018/0902/9401/files/109085-002_FRT_1.jpg?v=1791276279
   Price: $1,379.40 USD
 - [Ford Sofa | Calidora](https://calidora.shop/products/ford-sofa): Shop the Calidora Ford Sofa, a sofa for your living room. Quality materials and easy, everyday style.
-  Updated: 2026-10-17T03:53:22Z
+  Updated: 2026-12-17T18:28:28Z
   Vendor: Calidora
   Product Type: Sofas
   Availability: Available
@@ -2752,14 +2752,14 @@
     Image: https://cdn.shopify.com/s/files/1/1018/0902/9401/files/Ford_95_2.jpg?v=1791276279
     Price: $2,399.40 USD
 - [Oslo Dining Table | Calidora](https://calidora.shop/products/oslo-dining-table): Shop the Calidora Oslo Dining Table, a wood dining table for your dining room. Shop home furnishings and decor online.
-  Updated: 2026-10-17T03:53:22Z
+  Updated: 2026-12-17T18:28:29Z
   Vendor: Calidora
   Product Type: Dining Tables
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1018/0902/9401/files/235824-001_SID_1.jpg?v=1791276281
   Price: $2,039.40 USD
 - [Alfie 87" Bench Sofa with Brass Casters | Calidora](https://calidora.shop/products/alfie-87-bench-sofa-with-brass-casters): Shop the Calidora Alfie 87" Bench Sofa with Brass Casters, a brass sofa for your living room. Shop home furnishings and decor online.
-  Updated: 2026-10-17T03:53:22Z
+  Updated: 2026-12-17T18:28:29Z
   Vendor: Calidora
   Product Type: Sofas
   Availability: Available
@@ -2885,7 +2885,7 @@
     Image: https://cdn.shopify.com/s/files/1/1018/0902/9401/files/Alfie_87_Bench_Sofa-Bayleaf_Velvet-Latte-1.jpg?v=1791276286
     Price: $2,758.80 USD
 - [Simone Linen Slipcover Bed - Bed Frame | Calidora](https://calidora.shop/products/simone-linen-slipcover-bed): Shop the Calidora Simone Linen Slipcover Bed, a linen bed frame for your bedroom. Designed for everyday living.
-  Updated: 2026-10-17T03:53:22Z
+  Updated: 2026-12-17T18:28:29Z
   Vendor: Calidora
   Product Type: Beds & Bed Frames
   Availability: Available
@@ -3091,14 +3091,14 @@
     Image: https://cdn.shopify.com/s/files/1/1018/0902/9401/files/Simone_Slipcover_Bed-Queen-Charcoal_Textured_Linen-1.jpg?v=1791276288
     Price: $1,234.80 USD
 - [Suri Sideboard | Calidora](https://calidora.shop/products/suri-sideboard): Shop the Calidora Suri Sideboard, an oak veneer sideboard for your dining room. Timeless style and lasting quality.
-  Updated: 2026-10-17T03:53:23Z
+  Updated: 2026-12-17T18:28:30Z
   Vendor: Calidora
   Product Type: Sideboards & Buffets
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1018/0902/9401/files/228730-001_FRT_1.jpg?v=1791276291
   Price: $1,559.40 USD
 - [Bristow White Oak and Sungkai Wood Bed Frame | Calidora](https://calidora.shop/products/bristow-white-oak-and-sungkai-wood-bed-frame): Shop the Calidora Bristow White Oak and Sungkai Wood Bed Frame, an oak veneer and white oak bed frame for your bedroom. Timeless style and lasting quality.
-  Updated: 2026-10-17T03:53:23Z
+  Updated: 2026-12-17T18:28:30Z
   Vendor: Calidora
   Product Type: Beds & Bed Frames
   Availability: Available
@@ -3112,7 +3112,7 @@
     Image: https://cdn.shopify.com/s/files/1/1018/0902/9401/files/MCD2340QA_2.jpg?v=1791276292
     Price: $839.58 USD
 - [Serene 2 Piece Sectional - Sectional Sofa | Calidora](https://calidora.shop/products/serene-2-piece-sectional): Shop the Calidora Serene 2 Piece Sectional, a linen sectional sofa for your living room. Shop home furnishings and decor online.
-  Updated: 2026-10-17T03:53:23Z
+  Updated: 2026-12-17T18:28:30Z
   Vendor: Calidora
   Product Type: Sectional Sofas
   Availability: Available
@@ -3158,14 +3158,14 @@
     Image: https://cdn.shopify.com/s/files/1/1018/0902/9401/files/SRSECLFDCL.1left.jpg?v=1791276295
     Price: $3,794.40 USD
 - [Mira End Table - Side Table | Calidora](https://calidora.shop/products/mira-end-table): Shop the Calidora Mira End Table, an aluminum side table for your living room. Quality materials and easy, everyday style.
-  Updated: 2026-10-17T03:53:23Z
+  Updated: 2026-12-17T18:28:31Z
   Vendor: Calidora
   Product Type: End & Side Tables
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1018/0902/9401/files/248285-001_DET_1.jpg?v=1791276297
   Price: $239.40 USD
 - [Foster Dining Chair | Calidora](https://calidora.shop/products/foster-dining-chair): Shop the Calidora Foster Dining Chair, a performance fabric dining chair for your dining room. Timeless style and lasting quality.
-  Updated: 2026-10-17T03:53:24Z
+  Updated: 2026-12-17T18:28:31Z
   Vendor: Calidora
   Product Type: Dining Chairs
   Availability: Available
@@ -3179,14 +3179,14 @@
     Image: https://cdn.shopify.com/s/files/1/1018/0902/9401/files/1_45ed4a76-f86c-4feb-8bd8-8d9ddec3fa2f.jpg?v=1791276300
     Price: $449.40 USD
 - [Belmont Sideboard | Calidora](https://calidora.shop/products/belmont-sideboard): Shop the Calidora Belmont Sideboard, a brass and glass sideboard for your living room. Quality materials and easy, everyday style.
-  Updated: 2026-10-17T03:53:24Z
+  Updated: 2026-12-17T18:28:31Z
   Vendor: Calidora
   Product Type: Sideboards & Buffets
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1018/0902/9401/files/234883-001.jpg?v=1791276303
   Price: $2,639.40 USD
 - [Clara Linen Upholstered Bed - Bed Frame | Calidora](https://calidora.shop/products/clara-linen-upholstered-bed): Shop the Calidora Clara Linen Upholstered Bed, a linen bed frame for your bedroom. Quality materials and easy, everyday style.
-  Updated: 2026-10-17T03:53:24Z
+  Updated: 2026-12-17T18:28:32Z
   Vendor: Calidora
   Product Type: Beds & Bed Frames
   Availability: Available
@@ -3392,14 +3392,14 @@
     Image: https://cdn.shopify.com/s/files/1/1018/0902/9401/files/Clara_Bed-Q-Charcoal_Textured_Linen-1.jpg?v=1791276306
     Price: $1,378.80 USD
 - [Harley Sofa | Calidora](https://calidora.shop/products/harley-sofa): Shop the Calidora Harley Sofa, a brass and oak sofa for your living room. Timeless style and lasting quality.
-  Updated: 2026-10-17T03:53:24Z
+  Updated: 2026-12-17T18:28:32Z
   Vendor: Calidora
   Product Type: Sofas
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1018/0902/9401/files/249189-003_FRT_1.jpg?v=1791276309
   Price: $1,559.40 USD
 - [Lita Dining Chair | Calidora](https://calidora.shop/products/lita-dining-chair): Shop the Calidora Lita Dining Chair, a linen and cane dining chair for your dining room. Shop home furnishings and decor online.
-  Updated: 2026-10-17T03:53:24Z
+  Updated: 2026-12-17T18:28:32Z
   Vendor: Calidora
   Product Type: Dining Chairs
   Availability: Available
@@ -3410,46 +3410,46 @@
 ## Collections
 
 - [Home page](https://calidora.shop/collections/frontpage)
-  Updated: 2026-10-17T03:52:57Z
+  Updated: 2026-12-16T21:33:36Z
   Total Products: 1
 - [Furniture](https://calidora.shop/collections/furniture)
-  Updated: 2026-11-29T12:27:08Z
+  Updated: 2026-12-16T21:33:36Z
   Total Products: 416
 - [Rugs](https://calidora.shop/collections/rugs)
-  Updated: 2026-10-17T03:52:57Z
+  Updated: 2026-12-16T21:33:36Z
   Total Products: 177
 - [Wall Decor](https://calidora.shop/collections/wall-decor)
-  Updated: 2026-12-04T12:39:02Z
+  Updated: 2026-12-16T21:33:36Z
   Total Products: 286
 - [Lighting](https://calidora.shop/collections/lighting)
-  Updated: 2026-12-10T12:24:36Z
+  Updated: 2026-12-16T21:33:36Z
   Total Products: 126
 - [Florals + Vases](https://calidora.shop/collections/florals-vases)
-  Updated: 2026-11-30T12:28:21Z
+  Updated: 2026-12-16T21:33:36Z
   Total Products: 99
 - [Bedding](https://calidora.shop/collections/bedding)
-  Updated: 2026-11-30T12:28:21Z
+  Updated: 2026-12-16T21:33:36Z
   Total Products: 49
 - [Holiday](https://calidora.shop/collections/holiday)
-  Updated: 2026-12-06T12:30:07Z
+  Updated: 2026-12-16T21:33:37Z
   Total Products: 137
 - [Living Room](https://calidora.shop/collections/living-room)
-  Updated: 2026-12-06T12:30:07Z
+  Updated: 2026-12-16T21:33:37Z
   Total Products: 896
 - [Dining Room](https://calidora.shop/collections/dining-room)
-  Updated: 2026-11-30T12:28:21Z
+  Updated: 2026-12-16T21:33:37Z
   Total Products: 290
 - [Bedroom](https://calidora.shop/collections/bedroom)
-  Updated: 2026-11-30T12:28:21Z
+  Updated: 2026-12-16T21:33:37Z
   Total Products: 251
 - [Kitchen](https://calidora.shop/collections/kitchen)
-  Updated: 2026-11-30T12:28:21Z
+  Updated: 2026-12-16T21:33:37Z
   Total Products: 111
 - [New](https://calidora.shop/collections/new)
-  Updated: 2026-10-17T03:52:58Z
+  Updated: 2026-12-16T21:33:37Z
   Total Products: 86
 - [Best Sellers](https://calidora.shop/collections/best-sellers)
-  Updated: 2026-11-30T12:28:21Z
+  Updated: 2026-12-16T21:33:37Z
   Total Products: 125
 
 ## Blogs
@@ -3536,6 +3536,15 @@
   - [Elevate Your Modern Living Room Decor with Timeless Home Styling Ideas Using the Calidora™ Aura Edge Natural Runner](https://calidora.shop/blogs/news/elevate-your-modern-living-room-decor-with-timeless-home-styling-ideas-using-the-calidora™-aura-edge-natural-runner): Elevate Your Modern Living Room Decor with Timeless Home Styling Ideas Using the Calidora™ Aura Edge Natural Runner
     Updated: 2026-12-09T11:02:46Z
     Author: Calidora
+  - [Incorporating the Calidora™ Vintage-Inspired Etched Glass Bottle into Modern Vintage Home Decor for Timeless Living Room Styling Tips](https://calidora.shop/blogs/news/incorporating-the-calidora™-vintage-inspired-etched-glass-bottle-into-modern-vintage-home-decor-for-timeless-living-room-styling-tips): Incorporating the Calidora™ Vintage-Inspired Etched Glass Bottle into Modern Vintage Home Decor for Timeless Living Room Styling Tips
+    Updated: 2026-12-14T11:02:13Z
+    Author: Calidora
+  - [How the Calidora™ Antiqued Wood Tulip Carved Edge Egg Tray Enhances Your Modern Vintage Home Decor with Timeless Elegance from Living Room to Cozy Bedroom Aesthetic](https://calidora.shop/blogs/news/how-the-calidora™-antiqued-wood-tulip-carved-edge-egg-tray-enhances-your-modern-vintage-home-decor-with-timeless-elegance-from-living-room-to-cozy-bedroom-aesthetic): How the Calidora™ Antiqued Wood Tulip Carved Edge Egg Tray Enhances Your Modern Vintage Home Decor with Timeless Elegance from Living Room to Cozy Bedroom Aesthetic
+    Updated: 2026-12-15T11:01:17Z
+    Author: Calidora
+  - [Enhance Modern Vintage Home Decor with Calidora™ Caroline Carved Wood and Brass Hook Rack: Timeless Living Room Ideas and Bedroom Furniture Tips](https://calidora.shop/blogs/news/enhance-modern-vintage-home-decor-with-calidora™-caroline-carved-wood-and-brass-hook-rack-timeless-living-room-ideas-and-bedroom-furniture-tips): Enhance Modern Vintage Home Decor with Calidora™ Caroline Carved Wood and Brass Hook Rack: Timeless Living Room Ideas and Bedroom Furniture Tips
+    Updated: 2026-12-16T11:03:19Z
+    Author: Calidora
 
 ## Store Pages
 
@@ -3549,7 +3558,7 @@
 ## Policies
 
 - [Privacy Policy](https://calidora.shop/policies/privacy-policy)
-  Updated: 2026-12-09T22:04:02Z
+  Updated: 2026-12-15T20:36:53Z
 - [Shipping Policy](https://calidora.shop/policies/shipping-policy)
   Updated: 2026-11-12T17:44:05Z
 - [Refund Policy](https://calidora.shop/policies/refund-policy)
