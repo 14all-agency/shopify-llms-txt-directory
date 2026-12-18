@@ -6,7 +6,7 @@
 - Timezone: America/Los_Angeles
 - Created At: 2025-08-09T10:55:08Z
 - Contact Email: help@indiangoods.shop
-- Updated At: 2026-12-11T09:03:51.503Z
+- Updated At: 2026-12-18T12:48:02.080Z
 
 ## Products
 
@@ -690,8 +690,6 @@
   Price: $8.47 USD — $39.53 USD
 - [Bath & Body Works Perfect In Pink Moisturizing Body Wash](https://www.indiangoods.shop/products/bath-body-works-perfect-in-pink-moisturizing-body-wash)
   Price: $55.02 USD — $256.78 USD
-- [Bath & Body Works Bourbon Body Scrub](https://www.indiangoods.shop/products/bath-body-works-bourbon-body-scrub)
-  Price: $55.99 USD — $261.31 USD
 - [Lotus Herbals Safesun Ultrarx Tinted Sunscreen SPF 50+ PA++++](https://www.indiangoods.shop/products/lotus-herbals-safesun-ultrarx-tinted-sunscreen-spf-50-pa)
   Price: $12.18 USD — $56.84 USD
 - [Chemist at Play 5% AHA Underarm Roll On Lactic Acid Deodrants](https://www.indiangoods.shop/products/chemist-at-play-5-aha-underarm-roll-on-lactic-acid-deodrants)
@@ -702,20 +700,12 @@
   Price: $18.31 USD — $85.45 USD
 - [Chemist At Play Intensely Hydrating Gel Sunscreen SPF 50+](https://www.indiangoods.shop/products/chemist-at-play-intensely-hydrating-gel-sunscreen-spf-50)
   Price: $12.07 USD — $56.33 USD
-- [Bath & Body Works Gingham Gorgeous Body Wash](https://www.indiangoods.shop/products/bath-body-works-gingham-gorgeous-body-wash)
-  Price: $46.01 USD — $214.73 USD
 - [Bath & Body Works Mahogany Teakwood Body Scrub](https://www.indiangoods.shop/products/bath-body-works-mahogany-teakwood-body-scrub)
   Price: $55.99 USD — $261.31 USD
-- [Bath & Body Works Perfect In Pink Body Wash](https://www.indiangoods.shop/products/bath-body-works-perfect-in-pink-body-wash)
-  Price: $49.61 USD — $231.53 USD
-- [Bath & Body Works Woodlands Ultimate Hydration Body Cream](https://www.indiangoods.shop/products/bath-body-works-woodlands-ultimate-hydration-body-cream)
-  Price: $48.78 USD — $227.66 USD
 - [Bath & Body Works Gingham Gorgeous Daily Nourishing Body Lotion](https://www.indiangoods.shop/products/bath-body-works-gingham-gorgeous-daily-nourishing-body-lotion-1)
   Price: $45.18 USD — $210.86 USD
 - [Chemist At Play Peach Lip Jelly Lip Balm With SPF 50 PA++++](https://www.indiangoods.shop/products/chemist-at-play-peach-lip-jelly-lip-balm-with-spf-50-pa)
   Price: $10.26 USD — $47.88 USD
-- [Bath & Body Works Perfect In Pink Body Lotion](https://www.indiangoods.shop/products/bath-body-works-perfect-in-pink-body-lotion)
-  Price: $46.98 USD — $219.26 USD
 - [Chemist At Play 2% Salicylic Acid Face Serum](https://www.indiangoods.shop/products/chemist-at-play-2-salicylic-acid-face-serum)
   Price: $16.45 USD — $76.77 USD
 - [Chemist at Play Deep Cleansing Body Wash](https://www.indiangoods.shop/products/chemist-at-play-deep-cleansing-body-wash)
@@ -1096,8 +1086,6 @@
   Price: $17.11 USD — $32.53 USD
 - [L'Oreal Paris Infaillible Grip Upto 36H Gel Automatic Eye Liner - 001 Intense Black](https://www.indiangoods.shop/products/loreal-paris-infaillible-grip-upto-36h-gel-automatic-eye-liner-001-intense-black)
   Price: $20.18 USD — $94.18 USD
-- [Patanjali Saundarya Gold Face Massage Cream](https://www.indiangoods.shop/products/patanjali-saundarya-gold-face-massage-cream)
-  Price: $8.48 USD — $39.58 USD
 - [Santhigiri Dhathryarishtam](https://www.indiangoods.shop/products/santhigiri-dhathryarishtam)
   Price: $16.95 USD — $47.99 USD
 - [Santhigiri Pathyapunarnavadi Kashayam](https://www.indiangoods.shop/products/santhigiri-pathyapunarnavadi-kashayam)
@@ -1624,10 +1612,6 @@
   Price: $18.32 USD — $143.79 USD
 - [Manetain Multipurpose Hair Conditioner For Curly](https://www.indiangoods.shop/products/manetain-multipurpose-hair-conditioner-for-curly)
   Price: $14.87 USD — $69.40 USD
-- [Bath & Body Works Cranberry & Gala Apple Gentle & Clean Foaming Hand Soap](https://www.indiangoods.shop/products/bath-body-works-cranberry-gala-apple-gentle-clean-foaming-hand-soap)
-  Price: $25.00 USD — $116.67 USD
-- [Bath & Body Works Brambleberry Harvest Gentle & Clean Foaming Hand Soap](https://www.indiangoods.shop/products/bath-body-works-brambleberry-harvest-gentle-clean-foaming-hand-soap)
-  Price: $25.00 USD — $116.67 USD
 - [Swiss Beauty High Shine Finish Smooth Glide Pure Lustre Lipstick - 6 Just Peachy](https://www.indiangoods.shop/products/swiss-beauty-high-shine-finish-smooth-glide-pure-lustre-lipstick-6-just-peachy)
   Price: $8.00 USD — $37.34 USD
 - [Swiss Beauty Select Creme Touch Hydrating Lipstick - 10 Pleasing Plum](https://www.indiangoods.shop/products/swiss-beauty-select-creme-touch-hydrating-lipstick-10-pleasing-plum)
@@ -1648,12 +1632,8 @@
   Price: $19.22 USD — $89.70 USD
 - [Swiss Beauty Craze Snack'N Nourishing Lip Oil - 1. Cinnamon Roll](https://www.indiangoods.shop/products/swiss-beauty-craze-snackn-nourishing-lip-oil-1-cinnamon-roll)
   Price: $8.95 USD — $41.77 USD
-- [Bath & Body Works A Thousand Wishes Travel Size Ultimate Hydration Body Cream](https://www.indiangoods.shop/products/bath-body-works-a-thousand-wishes-travel-size-ultimate-hydration-body-cream)
-  Price: $24.62 USD — $114.90 USD
 - [Swiss Beauty Protect Maxx Sunscreen Air Mist With SPF 50 PA+++](https://www.indiangoods.shop/products/swiss-beauty-protect-maxx-sunscreen-air-mist-with-spf-50-pa)
   Price: $12.02 USD — $56.10 USD
-- [Clinique High Impact Gel Tech Eyeliner - Deep Denim](https://www.indiangoods.shop/products/clinique-high-impact-gel-tech-eyeliner-deep-denim)
-  Price: $45.42 USD — $211.98 USD
 - [Swiss Beauty Select High On Cover Powder Foundation - 2 Light Natural](https://www.indiangoods.shop/products/swiss-beauty-select-high-on-cover-powder-foundation-2-light-natural)
   Price: $17.26 USD — $80.55 USD
 - [Denver Goal Scented Talcum Powder For Men](https://www.indiangoods.shop/products/denver-goal-scented-talcum-powder-for-men)
@@ -1668,8 +1648,6 @@
   Price: $34.48 USD — $160.92 USD
 - [Streax Professional Hue Magic Developer For Hair Colour - 20 Volume 6%](https://www.indiangoods.shop/products/streax-professional-hue-magic-developer-for-hair-colour-20-volume-6)
   Price: $30.00 USD — $140.01 USD
-- [Bath & Body Works Gingham Travel Size Body Wash](https://www.indiangoods.shop/products/bath-body-works-gingham-travel-size-body-wash)
-  Price: $24.62 USD — $114.90 USD
 - [Nourish Mantra Eye Brow Growth Serum with Biotin & Peptides](https://www.indiangoods.shop/products/nourish-mantra-eye-brow-growth-serum-with-biotin-peptides)
   Price: $12.07 USD — $56.33 USD
 - [Swiss Beauty High Shine Finish Smooth Glide Pure Lustre Lipstick - 7 Twisted Caramel](https://www.indiangoods.shop/products/swiss-beauty-high-shine-finish-smooth-glide-pure-lustre-lipstick-7-twisted-caramel)
@@ -1688,14 +1666,10 @@
   Price: $18.34 USD — $85.59 USD
 - [Kaya Regenerist Hair Serum](https://www.indiangoods.shop/products/kaya-regenerist-hair-serum)
   Price: $39.99 USD — $186.63 USD
-- [Bath & Body Works White Coconut Caramel Gentle & Clean Foaming Hand Soap](https://www.indiangoods.shop/products/bath-body-works-white-coconut-caramel-gentle-clean-foaming-hand-soap)
-  Price: $27.15 USD — $126.71 USD
 - [Dermi Cool Her Prickly Heat Powder With Silky Smooth Feel](https://www.indiangoods.shop/products/dermi-cool-her-prickly-heat-powder-with-silky-smooth-feel)
   Price: $14.83 USD — $69.21 USD
 - [Quench Anti Dandruff Conditioner with Tea Tree Extracts](https://www.indiangoods.shop/products/quench-anti-dandruff-conditioner-with-tea-tree-extracts)
   Price: $12.79 USD — $59.69 USD
-- [Clinique Pop Lip + Cheek Oil + Black Honey](https://www.indiangoods.shop/products/clinique-pop-lip-cheek-oil-black-honey)
-  Price: $54.38 USD — $253.79 USD
 - [Dermi Cool Prickly Heat Powder Soothing Lavender](https://www.indiangoods.shop/products/dermi-cool-prickly-heat-powder-soothing-lavender)
   Price: $15.63 USD — $72.95 USD
 - [Kaya AgeDefy Tinted Sunscreen With SPF 50+](https://www.indiangoods.shop/products/kaya-agedefy-tinted-sunscreen-with-spf-50)
@@ -1722,10 +1696,6 @@
   Price: $24.62 USD — $114.90 USD
 - [Ponds Aloe Cooling Talc Powder](https://www.indiangoods.shop/products/ponds-aloe-cooling-talc-powder)
   Price: $15.03 USD — $70.15 USD
-- [Bath & Body Works Pomegranate & Blackberry Cleansing Gel Hand Soap](https://www.indiangoods.shop/products/bath-body-works-pomegranate-blackberry-cleansing-gel-hand-soap)
-  Price: $27.15 USD — $126.71 USD
-- [Bath & Body Works Sweet Tea & Lemonade Gentle & Clean Foaming Hand Soap](https://www.indiangoods.shop/products/bath-body-works-sweet-tea-lemonade-gentle-clean-foaming-hand-soap)
-  Price: $27.15 USD — $126.71 USD
 - [Sri Surya Ayurveda Pinda Thailam](https://www.indiangoods.shop/products/sri-surya-ayurveda-pinda-thailam)
   Price: $6.59 USD
 - [Swiss Beauty Select Creme Touch Hydrating Lipstick - 2 Natural Nude](https://www.indiangoods.shop/products/swiss-beauty-select-creme-touch-hydrating-lipstick-2-natural-nude)
@@ -1738,14 +1708,10 @@
   Price: $12.74 USD — $59.46 USD
 - [Swiss Beauty Select Here To Stay Liquid Liner, 2-Infinite Purple](https://www.indiangoods.shop/products/swiss-beauty-select-here-to-stay-liquid-liner-2-infinite-purple)
   Price: $9.00 USD — $42.00 USD
-- [Bath & Body Works Gingham Daily Nourishing Body Lotion](https://www.indiangoods.shop/products/bath-body-works-gingham-daily-nourishing-body-lotion)
-  Price: $46.98 USD — $219.26 USD
 - [Lakme 9to5 Double Duty Moisturiser + Primer](https://www.indiangoods.shop/products/lakme-9to5-double-duty-moisturiser-primer)
   Price: $12.16 USD — $56.75 USD
 - [Shahnaz Husain Papaya-Saffron Face Wash](https://www.indiangoods.shop/products/shahnaz-husain-papaya-saffron-face-wash)
   Price: $5.42 USD — $25.30 USD
-- [Bath & Body Works Gingham Glow Daily Nourishing Body Lotion](https://www.indiangoods.shop/products/bath-body-works-gingham-glow-daily-nourishing-body-lotion)
-  Price: $46.98 USD — $219.26 USD
 - [Khadi Natural Vitamin C + Hyaluronic Acid Sunscreen SPF 50 PA+++](https://www.indiangoods.shop/products/khadi-natural-vitamin-c-hyaluronic-acid-sunscreen-spf-50-pa)
   Price: $14.00 USD — $65.34 USD
 - [VLCC Specifix Professional Skin Brightening De-Tan Pack](https://www.indiangoods.shop/products/vlcc-specifix-professional-skin-brightening-de-tan-pack)
@@ -1848,12 +1814,12 @@
   Price: $6.94 USD
 - [VLCC Aqua Light Sunscreen Gel SPF 50 PA++++](https://www.indiangoods.shop/products/vlcc-aqua-light-sunscreen-gel-spf-50-pa)
   Price: $16.53 USD — $77.15 USD
-- [Bath & Body Works Beach Bliss Cleansing Gel Hand Soap](https://www.indiangoods.shop/products/bath-body-works-beach-bliss-cleansing-gel-hand-soap)
-  Price: $27.15 USD — $126.71 USD
 - [Dr. Sheth's Ceramide & Vitamin C Oil-Free Sunscreen](https://www.indiangoods.shop/products/dr-sheths-ceramide-vitamin-c-oil-free-sunscreen)
   Price: $8.29 USD — $60.48 USD
 - [Lakme 9 To 5 Hya Matte Liquid Concealer - Beige](https://www.indiangoods.shop/products/lakme-9-to-5-hya-matte-liquid-concealer-beige)
   Price: $14.00 USD — $65.34 USD
+- [Bath & Body Works Eucalyptus + Spearmint Gentle & Clean Foaming Hand Soap](https://www.indiangoods.shop/products/bath-body-works-eucalyptus-spearmint-gentle-clean-foaming-hand-soap)
+  Price: $27.15 USD — $126.71 USD
 - [Swiss Beauty Select Focus Fx Translucent Powder](https://www.indiangoods.shop/products/swiss-beauty-select-focus-fx-translucent-powder)
   Price: $15.45 USD — $72.11 USD
 - [Lakme 9 To 5 Hya Matte Liquid Concealer - Sand](https://www.indiangoods.shop/products/lakme-9-to-5-hya-matte-liquid-concealer-sand)
@@ -1862,10 +1828,6 @@
   Price: $14.00 USD — $65.34 USD
 - [Unjha Nirog Churna](https://www.indiangoods.shop/products/unjha-nirog-churna)
   Price: $11.20 USD
-- [Bath & Body Works Gingham Glow Travel Size Ultimate Hydration Body Cream](https://www.indiangoods.shop/products/bath-body-works-gingham-glow-travel-size-ultimate-hydration-body-cream)
-  Price: $24.62 USD — $114.90 USD
-- [Bath & Body Works Strawberry Pound Cake Gentle & Clean Foaming Hand Soap](https://www.indiangoods.shop/products/bath-body-works-strawberry-pound-cake-gentle-clean-foaming-hand-soap)
-  Price: $27.15 USD — $126.71 USD
 - [Lakme 9to5 Hya Matte Lipstick - Follow Up Fuschia](https://www.indiangoods.shop/products/lakme-9to5-hya-matte-lipstick-follow-up-fuschia)
   Price: $17.42 USD — $81.30 USD
 - [Streax Professional Argan Secrets Permanent Hair Colourant Cream - Dark Brown 3](https://www.indiangoods.shop/products/streax-professional-argan-secrets-permanent-hair-colourant-cream-dark-brown-3)
@@ -2032,8 +1994,6 @@
   Price: $36.94 USD
 - [Kimirica Passionate Fruit Scented Hand Lotion](https://www.indiangoods.shop/products/kimirica-passionate-fruit-scented-hand-lotion)
   Price: $15.38 USD — $71.78 USD
-- [Avon Naturals Sunflower & Neem 3 In 1 Cleanser Scrub Mask](https://www.indiangoods.shop/products/avon-naturals-sunflower-neem-3-in-1-cleanser-scrub-mask)
-  Price: $12.02 USD — $56.10 USD
 - [Inlife Melatonin 5mg Tablets to Promotes Sleep and Relaxation](https://www.indiangoods.shop/products/inlife-melatonin-5mg-tablets-to-promotes-sleep-and-relaxation)
   Price: $22.59 USD
 - [Inlife Green Coffee Bean Extract Veg Capsules](https://www.indiangoods.shop/products/inlife-green-coffee-bean-extract-veg-capsules)
@@ -2088,8 +2048,6 @@
   Price: $22.00 USD — $102.67 USD
 - [Kimirica Vivah Body Lotion Infused With Marigold And Turmeric](https://www.indiangoods.shop/products/kimirica-vivah-body-lotion-infused-with-marigold-and-turmeric)
   Price: $27.99 USD — $130.63 USD
-- [Avon Naturals Herbal Cleanser](https://www.indiangoods.shop/products/avon-naturals-herbal-cleanser)
-  Price: $11.65 USD — $54.37 USD
 - [Kimirica Sweet Almond Oil For Hair & Glowing Skin](https://www.indiangoods.shop/products/kimirica-sweet-almond-oil-for-hair-glowing-skin)
   Price: $22.83 USD — $106.55 USD
 - [Imis Ayurveda Sarasa Syrup](https://www.indiangoods.shop/products/imis-ayurveda-sarasa-syrup)
@@ -2348,26 +2306,80 @@
   Price: $6.00 USD
 - [QOD Professional Max Prime After  Shampoo](https://www.indiangoods.shop/products/qod-professional-max-prime-after--shampoo)
   Price: $35.22 USD — $164.37 USD
-[List Continued](https://www.indiangoods.shop/a/llms-agent/llms.txt?shop=indiangoodsgenie.myshopify.com&type=PRODUCTS&cursor=eyJsYXN0X2lkIjo4NzM5NTk2MDQyNDAyLCJsYXN0X3ZhbHVlIjoiODczOTU5NjA0MjQwMiJ9)
+- [L'Oreal Paris Color Riche Satin Lipstick - 125 Maison Marais](https://www.indiangoods.shop/products/loreal-paris-color-riche-satin-lipstick-125-maison-marais)
+  Price: $18.34 USD — $85.59 USD
+- [L'Oreal Paris Color Riche Satin Lipstick - 601 Worth It](https://www.indiangoods.shop/products/loreal-paris-color-riche-satin-lipstick-601-worth-it)
+  Price: $15.22 USD — $71.03 USD
+- [Santhigiri Hridayasanthi Syrup](https://www.indiangoods.shop/products/santhigiri-hridayasanthi-syrup)
+  Price: $16.72 USD
+- [Santhigiri Solanum Forte Capsules](https://www.indiangoods.shop/products/santhigiri-solanum-forte-capsules)
+  Price: $18.13 USD
+- [Santhigiri Arjun Forte Capsules](https://www.indiangoods.shop/products/santhigiri-arjun-forte-capsules)
+  Price: $16.00 USD
+- [Santhigiri Kaishoragulgulu Gulika](https://www.indiangoods.shop/products/santhigiri-kaishoragulgulu-gulika)
+  Price: $13.29 USD
+- [Santhigiri Vidaryadi Ghritham](https://www.indiangoods.shop/products/santhigiri-vidaryadi-ghritham)
+  Price: $7.54 USD
+- [Santhigiri Avuri Choornam](https://www.indiangoods.shop/products/santhigiri-avuri-choornam)
+  Price: $7.13 USD
+- [SBL Homeopathy Morgan Gaertner Dilution](https://www.indiangoods.shop/products/sbl-homeopathy-morgan-gaertner-dilution)
+  Price: $8.32 USD
+- [Santhigiri Suryaprabha Gulika](https://www.indiangoods.shop/products/santhigiri-suryaprabha-gulika)
+  Price: $10.24 USD
+- [QOD Professional Max Prime After  Hair Mask](https://www.indiangoods.shop/products/qod-professional-max-prime-after--hair-mask)
+  Price: $35.22 USD — $164.37 USD
+- [Santhigiri Nilavaakai Choornam](https://www.indiangoods.shop/products/santhigiri-nilavaakai-choornam)
+  Price: $6.95 USD
+- [Santhigiri Meni Choornam](https://www.indiangoods.shop/products/santhigiri-meni-choornam)
+  Price: $5.21 USD
+- [Santhigiri Suganidrai Choornam](https://www.indiangoods.shop/products/santhigiri-suganidrai-choornam)
+  Price: $6.47 USD
+- [Santhigiri Idivalladi Mezhuku](https://www.indiangoods.shop/products/santhigiri-idivalladi-mezhuku)
+  Price: $3.21 USD — $14.31 USD
+- [Santhigiri Charma Suddhi Soap](https://www.indiangoods.shop/products/santhigiri-charma-suddhi-soap)
+  Price: $5.48 USD — $15.50 USD
+- [Santhigiri Charma Mahima Soap](https://www.indiangoods.shop/products/santhigiri-charma-mahima-soap)
+  Price: $5.48 USD — $15.50 USD
+- [Santhigiri Balasarvangam Mukkoottu](https://www.indiangoods.shop/products/santhigiri-balasarvangam-mukkoottu)
+  Price: $9.35 USD
+- [Laura Mercier Real Flawless Weightless Perfecting Concealer - 2C1](https://www.indiangoods.shop/products/laura-mercier-real-flawless-weightless-perfecting-concealer-2c1)
+  Price: $61.59 USD — $287.44 USD
+- [Laura Mercier Real Flawless Weightless Perfecting Concealer - 2C2](https://www.indiangoods.shop/products/laura-mercier-real-flawless-weightless-perfecting-concealer-2c2)
+  Price: $61.59 USD — $287.44 USD
+- [Laura Mercier Real Flawless Weightless Perfecting Concealer - 2W1](https://www.indiangoods.shop/products/laura-mercier-real-flawless-weightless-perfecting-concealer-2w1)
+  Price: $61.59 USD — $287.44 USD
+- [Santhigiri Dhanwantharam Gulika](https://www.indiangoods.shop/products/santhigiri-dhanwantharam-gulika)
+  Price: $9.00 USD
+- [Santhigiri Hridayamohini Syrup](https://www.indiangoods.shop/products/santhigiri-hridayamohini-syrup)
+  Price: $11.24 USD
+- [Laura Mercier Caviar Stick Eye Color - Raspberry](https://www.indiangoods.shop/products/laura-mercier-caviar-stick-eye-color-raspberry)
+  Price: $67.04 USD — $312.88 USD
+- [Hamdard Hamdogen Capsules](https://www.indiangoods.shop/products/hamdard-hamdogen-capsules)
+  Price: $10.62 USD
+- [Hamdard Arusak](https://www.indiangoods.shop/products/hamdard-arusak-1)
+  Price: $4.85 USD
+- [Hamdard Isabgol ++](https://www.indiangoods.shop/products/hamdard-isabgol)
+  Price: $6.77 USD
+[List Continued](https://www.indiangoods.shop/a/llms-agent/llms.txt?shop=indiangoodsgenie.myshopify.com&type=PRODUCTS&cursor=eyJsYXN0X2lkIjo4NzM5NjAwMTcxMTcwLCJsYXN0X3ZhbHVlIjoiODczOTYwMDE3MTE3MCJ9)
 
 ## Collections
 
 - [Himalaya Herbals](https://www.indiangoods.shop/collections/himalaya-products)
   Total Products: 403
 - [Health & Wellness](https://www.indiangoods.shop/collections/health-wellness)
-  Total Products: 29421
+  Total Products: 29475
 - [Kottakkal Arya Vaidya Sala](https://www.indiangoods.shop/collections/kottakkal-arya-vaidya-sala)
   Total Products: 353
 - [Beauty & Personal Care](https://www.indiangoods.shop/collections/beauty-personal-care)
-  Total Products: 58873
+  Total Products: 58872
 - [Homeopathy Products](https://www.indiangoods.shop/collections/homeopathy-products)
   Total Products: 7084
 - [Ayurvedic Products](https://www.indiangoods.shop/collections/ayurvedic-products)
-  Total Products: 21145
+  Total Products: 21198
 - [Food](https://www.indiangoods.shop/collections/food)
-  Total Products: 31585
+  Total Products: 31647
 - [all](https://www.indiangoods.shop/collections/all)
-  Total Products: 122474
+  Total Products: 123216
 - [Baby & Kids](https://www.indiangoods.shop/collections/baby-kids)
   Total Products: 4214
 - [Dhootapapeswar](https://www.indiangoods.shop/collections/dhootapapeswar)
@@ -2441,7 +2453,7 @@
 - [Ayurvedic Balms](https://www.indiangoods.shop/collections/ayurvedic-balms)
   Total Products: 114
 - [Ayurvedic Capsules](https://www.indiangoods.shop/collections/ayurvedic-capsules)
-  Total Products: 3643
+  Total Products: 3644
 - [Ayurvedic Churna](https://www.indiangoods.shop/collections/ayurvedic-churna)
   Total Products: 1646
 - [Chyawanprash](https://www.indiangoods.shop/collections/chyawanprash)
@@ -2471,7 +2483,7 @@
 - [Ayurvedic Syrups](https://www.indiangoods.shop/collections/ayurvedic-syrups)
   Total Products: 2607
 - [Ayurvedic Tablets](https://www.indiangoods.shop/collections/ayurvedic-tablets)
-  Total Products: 5009
+  Total Products: 5062
 - [Ayurvedic Thailam](https://www.indiangoods.shop/collections/ayurvedic-thailam)
   Total Products: 472
 - [Ayurvedic Bhasma](https://www.indiangoods.shop/collections/ayurvedic-bhasma)
@@ -2533,11 +2545,11 @@
 - [Hair Removal](https://www.indiangoods.shop/collections/hair-removal)
   Total Products: 153
 - [Hair Styling](https://www.indiangoods.shop/collections/hair-styling)
-  Total Products: 1308
+  Total Products: 1309
 - [Gels & Waxes](https://www.indiangoods.shop/collections/gels-waxes)
   Total Products: 230
 - [Hair Colors](https://www.indiangoods.shop/collections/hair-colors)
-  Total Products: 943
+  Total Products: 944
 - [Hair Spray](https://www.indiangoods.shop/collections/hair-spray)
   Total Products: 181
 - [Hair Combs](https://www.indiangoods.shop/collections/hair-combs)
@@ -2559,7 +2571,7 @@
 - [Mascara](https://www.indiangoods.shop/collections/mascara)
   Total Products: 232
 - [Face Care Products](https://www.indiangoods.shop/collections/face-care-products)
-  Total Products: 6781
+  Total Products: 6782
 - [Hand Wash](https://www.indiangoods.shop/collections/hand-wash)
   Total Products: 42
 - [BB and CC Creams](https://www.indiangoods.shop/collections/bb-and-cc-creams)
@@ -2575,7 +2587,7 @@
 - [Contour](https://www.indiangoods.shop/collections/contour)
   Total Products: 95
 - [Setting Spray](https://www.indiangoods.shop/collections/setting-spray)
-  Total Products: 70
+  Total Products: 71
 - [Face Primer](https://www.indiangoods.shop/collections/face-primer)
   Total Products: 375
 - [Foundation](https://www.indiangoods.shop/collections/foundation)
@@ -2747,7 +2759,7 @@
 - [Men Face Scrubs](https://www.indiangoods.shop/collections/men-face-scrubs)
   Total Products: 17
 - [Available Products](https://www.indiangoods.shop/collections/available-products)
-  Total Products: 122474
+  Total Products: 123216
 - [Men Face Wash](https://www.indiangoods.shop/collections/men-face-wash)
   Total Products: 89
 - [Men Hair Color](https://www.indiangoods.shop/collections/men-hair-color)
@@ -2825,11 +2837,11 @@
 - [Face Toner](https://www.indiangoods.shop/collections/face-toner)
   Total Products: 956
 - [Makeup](https://www.indiangoods.shop/collections/makeup)
-  Total Products: 18201
+  Total Products: 18202
 - [Cosmetics](https://www.indiangoods.shop/collections/cosmetics)
-  Total Products: 18201
+  Total Products: 18202
 - [Beauty Care Products](https://www.indiangoods.shop/collections/beauty-care-products)
-  Total Products: 26489
+  Total Products: 26491
 - [Sweets](https://www.indiangoods.shop/collections/sweets)
   Total Products: 3144
 - [Indian Sweets](https://www.indiangoods.shop/collections/indian-sweets)
@@ -2839,13 +2851,13 @@
 - [South Indian Sweets](https://www.indiangoods.shop/collections/south-indian-sweets)
   Total Products: 2458
 - [Snacks](https://www.indiangoods.shop/collections/snacks)
-  Total Products: 2911
+  Total Products: 2936
 - [Indian Snacks](https://www.indiangoods.shop/collections/indian-snacks)
-  Total Products: 2794
+  Total Products: 2819
 - [North Indian Snacks](https://www.indiangoods.shop/collections/north-indian-snacks)
-  Total Products: 2300
+  Total Products: 2322
 - [South Indian Snacks](https://www.indiangoods.shop/collections/south-indian-snacks)
-  Total Products: 2359
+  Total Products: 2381
 - [Pickles](https://www.indiangoods.shop/collections/pickles)
   Total Products: 845
 - [Indian Pickles](https://www.indiangoods.shop/collections/indian-pickles)
@@ -2877,7 +2889,7 @@
 - [Food Essence & Flavors](https://www.indiangoods.shop/collections/food-essence-flavors)
   Total Products: 25
 - [Grocery](https://www.indiangoods.shop/collections/grocery)
-  Total Products: 9225
+  Total Products: 9236
 - [Millets](https://www.indiangoods.shop/collections/millets)
   Total Products: 394
 - [Grains](https://www.indiangoods.shop/collections/grains)
@@ -2903,19 +2915,19 @@
 - [Millet Bars](https://www.indiangoods.shop/collections/millet-bars)
   Total Products: 8
 - [Dry Fruits](https://www.indiangoods.shop/collections/dry-fruits)
-  Total Products: 2516
+  Total Products: 2533
 - [Cashew Nuts](https://www.indiangoods.shop/collections/cashew-nuts)
   Total Products: 281
 - [Almonds](https://www.indiangoods.shop/collections/almonds)
-  Total Products: 295
+  Total Products: 296
 - [Dates](https://www.indiangoods.shop/collections/dates)
   Total Products: 35
 - [Dried Fruits](https://www.indiangoods.shop/collections/dried-fruits)
-  Total Products: 296
+  Total Products: 298
 - [Edible Seeds](https://www.indiangoods.shop/collections/edible-seeds)
   Total Products: 857
 - [Nuts](https://www.indiangoods.shop/collections/nuts)
-  Total Products: 365
+  Total Products: 378
 - [Tea Powders](https://www.indiangoods.shop/collections/tea-powders)
   Total Products: 898
 - [Green Tea](https://www.indiangoods.shop/collections/green-tea)
@@ -2929,9 +2941,9 @@
 - [Coffee Beans](https://www.indiangoods.shop/collections/coffee-beans)
   Total Products: 23
 - [Drinks & Beverages](https://www.indiangoods.shop/collections/drinks-beverages)
-  Total Products: 2006
+  Total Products: 2012
 - [Milk Powders](https://www.indiangoods.shop/collections/milk-powders)
-  Total Products: 75
+  Total Products: 81
 - [Health Drinks](https://www.indiangoods.shop/collections/health-drinks)
   Total Products: 860
 - [Squash](https://www.indiangoods.shop/collections/squash)
@@ -2993,17 +3005,17 @@
 - [Jackfruit Flour](https://www.indiangoods.shop/collections/jackfruit-flour)
   Total Products: 20
 - [Spices](https://www.indiangoods.shop/collections/spices)
-  Total Products: 1492
+  Total Products: 1497
 - [Cumin](https://www.indiangoods.shop/collections/cumin)
-  Total Products: 100
+  Total Products: 101
 - [Fenugreek](https://www.indiangoods.shop/collections/fenugreek)
-  Total Products: 54
+  Total Products: 56
 - [Coriander](https://www.indiangoods.shop/collections/coriander)
-  Total Products: 48
+  Total Products: 49
 - [Black Pepper](https://www.indiangoods.shop/collections/black-pepper)
   Total Products: 138
 - [Mustard](https://www.indiangoods.shop/collections/mustard)
-  Total Products: 74
+  Total Products: 75
 - [Saunf](https://www.indiangoods.shop/collections/saunf)
   Total Products: 50
 - [Cloves](https://www.indiangoods.shop/collections/cloves)
@@ -3023,13 +3035,13 @@
 - [Saffron](https://www.indiangoods.shop/collections/saffron)
   Total Products: 61
 - [Masala Powders](https://www.indiangoods.shop/collections/masala-powders)
-  Total Products: 2374
+  Total Products: 2378
 - [Sambar Powder](https://www.indiangoods.shop/collections/sambar-powder)
   Total Products: 123
 - [Chilli Powder](https://www.indiangoods.shop/collections/chilli-powder)
-  Total Products: 241
+  Total Products: 243
 - [Turmeric Powder](https://www.indiangoods.shop/collections/turmeric-powder)
-  Total Products: 242
+  Total Products: 244
 - [Pepper Powder](https://www.indiangoods.shop/collections/pepper-powder)
   Total Products: 76
 - [Jeera Powder](https://www.indiangoods.shop/collections/jeera-powder)
@@ -3131,7 +3143,7 @@
 - [Fruit Jam](https://www.indiangoods.shop/collections/fruit-jam)
   Total Products: 17
 - [Honey](https://www.indiangoods.shop/collections/honey)
-  Total Products: 544
+  Total Products: 545
 - [Spreads](https://www.indiangoods.shop/collections/spreads)
   Total Products: 890
 - [Vinegar](https://www.indiangoods.shop/collections/vinegar)
@@ -3147,9 +3159,9 @@
 - [Canned Foods](https://www.indiangoods.shop/collections/canned-foods)
   Total Products: 3
 - [Ready Meals](https://www.indiangoods.shop/collections/ready-meals)
-  Total Products: 384
+  Total Products: 386
 - [Mouth Freshener](https://www.indiangoods.shop/collections/mouth-freshener)
-  Total Products: 405
+  Total Products: 406
 - [Instant Mixes](https://www.indiangoods.shop/collections/instant-mixes)
   Total Products: 428
 - [Dosa Mix](https://www.indiangoods.shop/collections/dosa-mix)
@@ -3241,7 +3253,7 @@
 - [Purayati](https://www.indiangoods.shop/collections/purayati)
   Total Products: 21
 - [Pure Nutrition](https://www.indiangoods.shop/collections/pure-nutrition)
-  Total Products: 94
+  Total Products: 143
 - [Purndhenu](https://www.indiangoods.shop/collections/purndhenu)
   Total Products: 42
 - [Rajasthan Herbals](https://www.indiangoods.shop/collections/rajasthan-herbals)
@@ -3273,7 +3285,7 @@
 - [Wagh Bakri](https://www.indiangoods.shop/collections/wagh-bakri)
   Total Products: 16
 - [Face Makeup](https://www.indiangoods.shop/collections/face-makeup)
-  Total Products: 6145
+  Total Products: 6146
 - [Sadar Dawakhana](https://www.indiangoods.shop/collections/sadar-dawakhana)
   Total Products: 24
 - [Sagar Ayurveda](https://www.indiangoods.shop/collections/sagar-ayurveda)
@@ -3409,9 +3421,9 @@
 - [Garnier](https://www.indiangoods.shop/collections/garnier)
   Total Products: 84
 - [Top Picks](https://www.indiangoods.shop/collections/top-picks)
-  Total Products: 122474
+  Total Products: 123216
 - [New Arrivals](https://www.indiangoods.shop/collections/new-arrivals)
-  Total Products: 122474
+  Total Products: 123216
 - [Dhootapapeshwar](https://www.indiangoods.shop/collections/dhootapapeshwar)
   Total Products: 256
 - [Reginald Men](https://www.indiangoods.shop/collections/reginald-men)
@@ -3465,7 +3477,7 @@
 - [Cleansing](https://www.indiangoods.shop/collections/cleansing)
   Total Products: 4281
 - [Skin Brightening](https://www.indiangoods.shop/collections/skin-brightening)
-  Total Products: 143
+  Total Products: 141
 - [Shop By Skin Concern](https://www.indiangoods.shop/collections/shop-by-skin-concern)
   Total Products: 85
 - [Anti Acne](https://www.indiangoods.shop/collections/anti-acne)
@@ -3491,7 +3503,7 @@
 - [Madatha Kaja](https://www.indiangoods.shop/collections/madatha-kaja)
   Total Products: 18
 - [Mango Pickle](https://www.indiangoods.shop/collections/mango-pickle)
-  Total Products: 158
+  Total Products: 159
 - [Chilli Pickle](https://www.indiangoods.shop/collections/chilli-pickle)
   Total Products: 58
 - [Lemon Pickle](https://www.indiangoods.shop/collections/lemon-pickle)
@@ -3515,19 +3527,19 @@
 - [Murukku](https://www.indiangoods.shop/collections/murukku)
   Total Products: 148
 - [Potato Chips](https://www.indiangoods.shop/collections/potato-chips)
-  Total Products: 14
+  Total Products: 16
 - [Kara Boondi | Spicy Boondi](https://www.indiangoods.shop/collections/kara-boondi)
   Total Products: 13
 - [Nirogam](https://www.indiangoods.shop/collections/nirogam)
   Total Products: 7
 - [Amla](https://www.indiangoods.shop/collections/amla)
-  Total Products: 312
+  Total Products: 313
 - [Ashwagandha](https://www.indiangoods.shop/collections/ashwagandha)
-  Total Products: 270
+  Total Products: 271
 - [Triphala](https://www.indiangoods.shop/collections/triphala)
-  Total Products: 219
+  Total Products: 220
 - [Giloy (Guduchi) -](https://www.indiangoods.shop/collections/giloy-guduchi)
-  Total Products: 134
+  Total Products: 135
 - [Neem](https://www.indiangoods.shop/collections/neem)
   Total Products: 160
 - [Brahmi](https://www.indiangoods.shop/collections/brahmi)
@@ -3565,7 +3577,7 @@
 - [Jowar](https://www.indiangoods.shop/collections/jowar)
   Total Products: 212
 - [Bajra / Pearl Millet](https://www.indiangoods.shop/collections/bajra)
-  Total Products: 128
+  Total Products: 131
 - [Foxtail Millet](https://www.indiangoods.shop/collections/foxtail-millet-1)
   Total Products: 54
 - [Little Millet](https://www.indiangoods.shop/collections/little-millet-1)
@@ -3591,35 +3603,39 @@
 - [Fixderma](https://www.indiangoods.shop/collections/fixderma)
   Total Products: 98
 - [Beauty BOGO](https://www.indiangoods.shop/collections/beauty-bogo)
-  Total Products: 564
+  Total Products: 551
 - [Modak-Sweets](https://www.indiangoods.shop/collections/modak-sweets)
   Total Products: 29
 - [God Idols](https://www.indiangoods.shop/collections/god-idols)
-  Total Products: 391
+  Total Products: 393
 - [Blood Sugar Wellness](https://www.indiangoods.shop/collections/blood-sugar-wellness)
   Total Products: 44
 - [Copper Bottle](https://www.indiangoods.shop/collections/copper-bottle)
-  Total Products: 23
+  Total Products: 71
 - [Indian Kitchen](https://www.indiangoods.shop/collections/indian-kitchen)
-  Total Products: 264
+  Total Products: 278
 - [Taste of India](https://www.indiangoods.shop/collections/taste-of-india)
-  Total Products: 3708
+  Total Products: 3772
 - [Diabetic Wellness](https://www.indiangoods.shop/collections/diabetic-wellness)
   Total Products: 21
 - [Immunity Wellness](https://www.indiangoods.shop/collections/immunity-wellness)
-  Total Products: 100
+  Total Products: 99
 - [Womens Wellness](https://www.indiangoods.shop/collections/womens-wellness)
   Total Products: 25
 - [Black Friday Deals](https://www.indiangoods.shop/collections/black-friday-deals)
-  Total Products: 2054
+  Total Products: 2049
 - [Winter Wellness](https://www.indiangoods.shop/collections/winter-wellness)
-  Total Products: 164
+  Total Products: 163
 - [Gifting Supplies](https://www.indiangoods.shop/collections/gifting-supplies)
   Total Products: 110
 - [Gift](https://www.indiangoods.shop/collections/gift)
-  Total Products: 444
+  Total Products: 446
 - [Books](https://www.indiangoods.shop/collections/books)
-  Total Products: 31622
+  Total Products: 31697
+- [Cookware Sets](https://www.indiangoods.shop/collections/cookware-sets)
+  Total Products: 201
+- [Dinner Sets](https://www.indiangoods.shop/collections/dinner-sets)
+  Total Products: 94
 
 ## Blogs
 
