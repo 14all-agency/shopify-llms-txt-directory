@@ -9,7 +9,7 @@
 - Created At: 2026-08-12T15:20:27Z
 - Contact Email: info@nuvelia-nutrition.de
 - Contact Phone: +4991669965182
-- Updated At: 2026-12-10T01:22:55.792Z
+- Updated At: 2026-12-18T01:35:20.499Z
 
 ## Products
 
@@ -21,14 +21,14 @@
   Image: https://cdn.shopify.com/s/files/1/1082/4020/8204/files/Genuss_Sache_Daily.webp?v=1791814078
   Price: 64,95 € EUR
 - [GenussSache Moments](https://nuvelia-nutrition.de/products/genusssache-moments): Für die Momente, in denen der Bauch nach dem Essen spannt und der Hosenknopf aufgehen möchte, oder in denen du schon ahnst, dass es gleich so weit ist. Pizzaabend, Geschäftsessen oder im Urlaub: Moments kommt einfach mit und passt vor, zu oder nach dem Essen. Mit Niacin, das zur Erhaltung normaler Schleimhäute beiträgt, wie beispielsweise der Darmschleimhaut. Besonderer Hinweis: Wegen des Gehaltes an Myrrhe ist dieses Produkt für schwangere Frauen nicht geeignet.
-  Updated: 2026-12-06T10:09:36Z
+  Updated: 2026-12-17T10:39:27Z
   Vendor: Nuvelia Nutrition UG
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1082/4020/8204/files/Genuss_Sache_Moments.webp?v=1791814031
   Price: 74,95 € EUR
 - [GenussSache Duo](https://nuvelia-nutrition.de/products/genusssache-duo): Genuss Sache Duo: Daily für jeden Tag, Moments für besondere Anlässe. Transparent deklariert, glutenfrei, im Set 10% günstiger.
-  Updated: 2026-12-09T13:13:33Z
+  Updated: 2026-12-17T10:39:36Z
   Vendor: Nuvelia Nutrition UG
   Product Type: 
   Availability: Available
@@ -45,10 +45,10 @@
 ## Collections
 
 - [GenussSache](https://nuvelia-nutrition.de/collections/genusssache): Hier findest du alle GenussSache-Produkte von Nuvelia® Nutrition.
-  Updated: 2026-12-06T12:33:41Z
+  Updated: 2026-12-17T12:40:08Z
   Total Products: 3
 - [Guides & E-Books](https://nuvelia-nutrition.de/collections/guides): Entdecke die digitalen Guides von Nuvelia® rund um Ernährung und Wohlbefinden. Wertvolles Wissen und praktische Tipps für mehr Genuss im Alltag.
-  Updated: 2026-12-05T12:33:53Z
+  Updated: 2026-12-17T12:13:46Z
   Total Products: 1
 
 ## Blogs
