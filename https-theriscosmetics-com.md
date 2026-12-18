@@ -10,7 +10,7 @@
 - Contact Email: info@theriscosmetics.com
 - Contact Phone: 081 1964 2765
 - Address: Via Leonardo Bianchi, 680131 Napoli NA
-- Updated At: 2026-12-11T00:22:19.162Z
+- Updated At: 2026-12-18T00:28:32.436Z
 
 ## Products
 
@@ -57,14 +57,14 @@
   Image: https://cdn.shopify.com/s/files/1/0976/2593/2122/files/VITALITE.jpg?v=1773160937
   Price: 35,28 € EUR
 - [Tonico viso acqua di rose senza alcol – Amoré | Theris](https://theriscosmetics.com/products/amore-tonico): Tonico viso all'acqua di rose senza alcol, con pantenolo e allantoina: completa la detersione e prepara la pelle a siero e crema. Mattina e sera.
-  Updated: 2026-12-09T15:55:21Z
+  Updated: 2026-12-16T12:42:27Z
   Vendor: Theris Cosmetics
   Product Type: Tonico Viso
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0976/2593/2122/files/AMORE_TONICO_LIQUIDO_MOD.jpg?v=1773160936
   Price: 15,12 € EUR
 - [Gel detergente viso pelle grassa – Clair | Theris](https://theriscosmetics.com/products/clair-gel-detergente): Gel detergente viso per pelle grassa e mista, con calendula e collagene idrolizzato: rimuove sebo e impurità senza far tirare la pelle. Mattina e sera.
-  Updated: 2026-12-03T14:27:33Z
+  Updated: 2026-12-17T06:30:20Z
   Vendor: Theris Cosmetics
   Product Type: Detergente Viso
   Availability: Available
@@ -92,7 +92,7 @@
   Image: https://cdn.shopify.com/s/files/1/0976/2593/2122/files/BOTOXIL.jpg?v=1773160931
   Price: 40,56 € EUR
 - [Siero esfoliante acido mandelico – Brillance | Theris](https://theriscosmetics.com/products/brillance-siero-esfoliante): Siero esfoliante all'acido mandelico con acido salicilico e niacinamide: leviga la grana, rende i pori meno evidenti e illumina. Uso serale. 30 ml.
-  Updated: 2026-12-04T17:30:56Z
+  Updated: 2026-12-16T12:42:24Z
   Vendor: Theris Cosmetics
   Product Type: Siero Viso
   Availability: Available
@@ -106,7 +106,7 @@
   Image: https://cdn.shopify.com/s/files/1/0976/2593/2122/files/CLARTE.jpg?v=1773160927
   Price: 29,52 € EUR
 - [Siero al collagene viso rimpolpante – Densité | Theris](https://theriscosmetics.com/products/densite-siero-al-collagene): Siero al collagene viso con collagene idrolizzato e acido ialuronico: idrata, rimpolpa visibilmente e rende la pelle più compatta. Senza profumo. 30 ml.
-  Updated: 2026-12-03T14:27:34Z
+  Updated: 2026-12-16T12:42:26Z
   Vendor: Theris Cosmetics
   Product Type: Siero Viso
   Availability: Available
@@ -127,14 +127,14 @@
   Image: https://cdn.shopify.com/s/files/1/0976/2593/2122/files/VITAMINE_C.jpg?v=1773160924
   Price: 25,84 € EUR
 - [Crema notte antirughe con peptidi – Puissance | Theris](https://theriscosmetics.com/products/puissance-crema-notte): Crema notte antirughe con Kigelia africana, peptidi, niacinamide, olio di argan e acido ialuronico: nutre e attenua visibilmente le rughe. Vasetto da 50 ml.
-  Updated: 2026-12-03T14:27:35Z
+  Updated: 2026-12-17T06:30:01Z
   Vendor: Theris Cosmetics
   Product Type: Crema Viso
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0976/2593/2122/files/PUISSANCE_jpg.jpg?v=1773160924
   Price: 45,76 € EUR
 - [Cera sopracciglia effetto laminato – Brow Wax | Theris](https://theriscosmetics.com/products/brow-wax-permanent-make-up): Cera sopracciglia effetto laminato con sorbitolo: modella i peli verso l'alto e li fissa a lungo per sopracciglia piene e ordinate, effetto soap brows.
-  Updated: 2026-12-10T19:38:40Z
+  Updated: 2026-12-17T10:30:27Z
   Vendor: Theris Cosmetics
   Product Type: Make-Up Sopracciglia
   Availability: Available
@@ -193,52 +193,52 @@
 ## Collections
 
 - [Sieri viso](https://theriscosmetics.com/collections/sieri-viso): Sieri viso concentrati Made in Italy: vitamina C illuminante, collagene rassodante, acido salicilico per pelle impura e anti-macchie. INCI completo.
-  Updated: 2026-12-10T12:36:05Z
+  Updated: 2026-12-17T12:35:41Z
   Total Products: 7
 - [Detergenti e struccanti viso](https://theriscosmetics.com/collections/detersione): Burro struccante, acqua micellare e gel detergente viso per la doppia detersione: rimuovono trucco, anche waterproof, e sebo senza seccare la pelle.
-  Updated: 2026-12-03T14:27:41Z
+  Updated: 2026-12-17T02:34:54Z
   Total Products: 3
 - [Tonici viso](https://theriscosmetics.com/collections/tonici): Il tonico viso Theris con acqua di rosa damascena, pantenolo e allantoina: completa la detersione, riequilibra la pelle e la prepara a sieri e creme.
-  Updated: 2026-12-10T12:36:05Z
+  Updated: 2026-12-17T12:35:41Z
   Total Products: 1
 - [Creme viso](https://theriscosmetics.com/collections/creme-viso): Creme viso Made in Italy: crema giorno con vitamina C, crema notte antietà con peptidi e crema idratante con bava di lumaca e acido ialuronico.
-  Updated: 2026-12-10T12:36:05Z
+  Updated: 2026-12-17T02:34:54Z
   Total Products: 3
 - [Crema contorno occhi](https://theriscosmetics.com/collections/contorno-occhi): Intensité, la crema contorno occhi Theris con centella asiatica, escina, ippocastano e rusco: attenua l'aspetto di borse, occhiaie e segni di stanchezza.
-  Updated: 2026-12-03T14:27:34Z
+  Updated: 2026-12-17T02:34:54Z
   Total Products: 1
 - [Creme e trattamenti corpo](https://theriscosmetics.com/collections/corpo): Creme corpo idratanti per pelle normale e molto secca, scrub corpo al  con oli nutrienti e olio illuminante: la routine corpo Theris in tre gesti.
-  Updated: 2026-12-03T14:27:45Z
+  Updated: 2026-12-17T02:34:54Z
   Total Products: 4
 - [Prodotti per pelle spenta](https://theriscosmetics.com/collections/illuminante-pelle-spenta): Sieri e creme illuminanti per pelle spenta e colorito non uniforme: vitamina C stabilizzata, acido mandelico, siero anti-macchie e olio corpo illuminante.
-  Updated: 2026-12-05T12:31:07Z
+  Updated: 2026-12-17T12:35:41Z
   Total Products: 4
 - [Prodotti per pelle impura e pori dilatati](https://theriscosmetics.com/collections/pelle-impura-pori-dilatati): Gel detergente, siero all'acido salicilico e siero esfoliante all'acido mandelico per pelle grassa, punti neri e pori dilatati. La routine in tre step.
-  Updated: 2026-12-10T12:36:05Z
+  Updated: 2026-12-17T12:35:41Z
   Total Products: 6
 - [Prodotti anti-age viso](https://theriscosmetics.com/collections/anti-age-rassodante): Routine anti-age con peptidi, acido ialuronico e collagene: siero liftante, siero rassodante, crema notte, crema giorno e contorno occhi antirughe.
-  Updated: 2026-12-05T12:31:07Z
+  Updated: 2026-12-17T12:35:41Z
   Total Products: 6
 - [Prodotti idratanti viso e corpo](https://theriscosmetics.com/collections/idratazione-intensa): Creme idratanti viso e corpo per pelle secca e disidratata: acido ialuronico, bava di lumaca, aloe vera, burro di karité e oli di mandorle e avocado.
-  Updated: 2026-12-10T12:36:05Z
+  Updated: 2026-12-17T02:34:55Z
   Total Products: 5
 - [Esfolianti viso e corpo](https://theriscosmetics.com/collections/esfoliazione-rinnovo-cellulare): Siero esfoliante viso con acido mandelico e salicilico e scrub corpo al  con oli nutrienti: per una pelle più liscia, uniforme e luminosa ogni giorno.
-  Updated: 2026-12-05T12:31:07Z
+  Updated: 2026-12-17T12:35:41Z
   Total Products: 2
 - [All Products (ChatGPT-AI Product Description)](https://theriscosmetics.com/collections/all-products-chatgpt-ai-product-description): Bulk Description Generator This hidden collection is created exclusively to help you generate product descriptions for all your products at once—it remains hidden from your storefront. Steps to Generate All Product Descriptions: Start on the Home Screen: Open the app's home screen and follow the easy flow for content generation. Select "Entire Collection" to be redirected to the collection order page and click Start. Select Your Collection: Choose this collection All Products (ChatGPT-AI Product Description) for which you want to generate descriptions. Generate Descriptions: Click the Generate button to automatically create new product descriptions for all the products in the selected collection. This streamlined process lets you update your product details quickly and efficiently, boosting your store's SEO and customer engagement without affecting your live storefront.
-  Updated: 2026-12-10T12:36:05Z
+  Updated: 2026-12-17T12:35:41Z
   Total Products: 24
 - [Best seller](https://theriscosmetics.com/collections/best-seller): I prodotti Theris più acquistati: il tonico Amoré, la crema notte Puissance, l'acqua micellare Éclat e il gel sopracciglia trasparente Brow Gel.
-  Updated: 2026-12-10T12:36:05Z
+  Updated: 2026-12-17T12:35:41Z
   Total Products: 4
 - [Prodotti per sopracciglia](https://theriscosmetics.com/collections/make-up): Gel sopracciglia trasparente e cera fissante effetto laminato per sopracciglia ordinate, piene e definite tutto il giorno, senza residui visibili.
-  Updated: 2026-12-10T12:36:05Z
+  Updated: 2026-12-17T12:35:41Z
   Total Products: 2
 - [Kit skincare viso](https://theriscosmetics.com/collections/bundle): Kit skincare viso con routine complete già abbinate per detersione, idratazione, anti-age e pelle impura: prodotti Theris pensati per lavorare insieme.
-  Updated: 2026-12-10T12:36:05Z
+  Updated: 2026-12-17T02:34:56Z
   Total Products: 5
 - [Tutti i prodotti tranne Cera](https://theriscosmetics.com/collections/tutti-i-prodotti-tranne-cera)
-  Updated: 2026-12-10T12:36:05Z
+  Updated: 2026-12-17T12:35:41Z
   Total Products: 24
 
 ## Blogs
@@ -318,7 +318,7 @@
 ## Policies
 
 - [Privacy Policy](https://theriscosmetics.com/policies/privacy-policy)
-  Updated: 2026-12-09T12:57:24Z
+  Updated: 2026-12-15T20:25:21Z
 - [Shipping Policy](https://theriscosmetics.com/policies/shipping-policy)
   Updated: 2026-02-25T15:35:17Z
 - [Refund Policy](https://theriscosmetics.com/policies/refund-policy)
