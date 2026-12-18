@@ -6,54 +6,54 @@
 - Timezone: America/Chicago
 - Created At: 2018-01-16T03:31:48Z
 - Contact Email: help@tcou.online
-- Updated At: 2026-12-10T00:43:34.747Z
+- Updated At: 2026-12-18T00:21:45.869Z
 
 ## Products
 
 - [Necklace -- TCoU Heart Leather Necklace Represents Love & Light](https://tcou.net/products/tcou-heart-leather-necklace-represents-love-light): The leather necklace with small metal charm and message ring is intended to help wearer and those around them be aware of peace that exists within their own hearts. Genuine leather Necklace, Zinc Alloy-Silver Heart with small crystal and TCoU logo, message ring for love & light, with pull tie closure. This necklace may be used as a diffuser of aromatherapy oils or perfume/colognes. Apply a couple of drops or spray the back of the leather heart. Over-saturation will cause leather to darken. Do not wet metal parts. Store in its own velvety TCoU bag.
-  Updated: 2026-10-18T17:04:36Z
+  Updated: 2026-12-17T00:16:28Z
   Vendor: TCoU, Take Care of you, LLC
   Product Type: Jewelry & Watches
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/2779/2954/products/TCoU_Leather_Necklace-2.jpg?v=1572169621
   Price: $25.50 USD
 - [GREETING CARDS—TCoU A Beacon of HOPE Cards -- 4 card Pack](https://tcou.net/products/tcou-a-beacon-of-hope-4-card-pack-with-2-tokens-each-you-can-make-a-difference-in-someones-life): TCoU's Beacon of Hope Card Packets of 4 blank cards. Give TCoU cards to friends and family and pay it forward!
-  Updated: 2026-12-03T21:01:11Z
+  Updated: 2026-12-17T00:16:29Z
   Vendor: TCoU, Take Care of you, LLC
   Product Type: Greeting Cards with Tokens
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/2779/2954/products/new_TCoU_card-A_beacon_of_HOPE-final.jpg?v=1572169621
   Price: $12.00 USD
 - [Bracelet -- TCoU Winged Heart Bracelet, Represents Special Protection!!](https://tcou.net/products/tcou-engraved-metal-leather-bracelet-with-winged-heart-represents-special-protector): Embrace your inner strength with the TCoU Winged Heart Bracelet—a meaningful reminder that self-care is the ultimate act of protection. This beautifully crafted piece features a soft leather strap anchored by an engraved metal charm reading "Take Care of You," designed to keep your wellness journey close to your heart.Each bracelet arrives in a luxe velvet cinched pouch with an accompanying meaning card, making it the perfect gift for yourself or someone you cherish. Whether celebrating a milestone, supporting a loved one through change, or simply honoring your commitment to wellbeing, this bracelet serves as a daily touchstone for prioritizing your mental, emotional, and physical health.Let your winged heart take flight—because you deserve to be your own greatest guardian.
-  Updated: 2026-12-03T21:01:14Z
+  Updated: 2026-12-17T00:16:29Z
   Vendor: TCoU - Take Care of You, LLC
   Product Type: Jewelry & Watches
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/2779/2954/products/TCoU_Protector-Guardian-Bracelet-2.jpg?v=1572169626
   Price: $29.95 USD
 - [Bracelet -- TCoU  Engraved Black Lava Rock Bracelet, Represents Healing Powers!!](https://tcou.net/products/tcou-black-lava-rock-bracelet-represents-healing-powers): Beautiful TCoU Lava Rock Bracelet with charm. Wear it and feel the reassuring energy it brings.
-  Updated: 2026-12-02T16:20:54Z
+  Updated: 2026-12-17T00:16:30Z
   Vendor: TCoU, Take Care of you, LLC
   Product Type: bracelet
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/2779/2954/products/TCoU_Lava_Rock-2.jpg?v=1572169626
   Price: $28.95 USD
 - [Bracelet - Powerful - TCoU Engraved Leather Bracelet, Represents "Strength"](https://tcou.net/products/tcou-engraved-leather-bracelet-represents-strength): This classic looking leather bracelet, with engraved metal plate stating: "Take Care of You", and its simple pull-rope-tie, represents "Strength". Wear it with Pride as a reminder that you can do any thing you set your mind to achieve.
-  Updated: 2026-12-01T18:08:41Z
+  Updated: 2026-12-17T00:16:30Z
   Vendor: TCoU, Take Care of you, LLC
   Product Type: Jewelry & Watches
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/2779/2954/products/TCoU_Leather_Bracelet-2.jpg?v=1572169626
   Price: $28.95 USD
 - [TCoU A Beacon of HOPE Cards -- 4 card Pack with 2 Tokens each](https://tcou.net/products/copy-of-tcou-a-beacon-of-hope-cards-4-card-pack-with-2-tokens-each): TCoU's Beacon of Hope Card Packets of 4 cards with 2 Tokens in each card are about Paying-it-Forward. ​Pull the TCoU tokens inside the Beacon of Hope Cards and pass the hope by sharing the tokens with others. Or give the card to others and challenge them to pass the tokens of HOPE. Tell us about your experience on our blog. You Can also buy the TCoU Card Packets of 4 cards each with tokens inside to give to friends and family and Pay-it-forward!!
-  Updated: 2026-10-03T01:13:07Z
+  Updated: 2026-12-17T00:16:32Z
   Vendor: TCoU, Take Care of you, LLC
   Product Type: Greeting Cards with Tokens
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/2779/2954/products/new_TCoU_card-A_beacon_of_HOPE-final_0574457a-9ab6-429d-85d3-e4a58d2b19d0.jpg?v=1572169638
   Price: $6.50 USD
 - [TCoU--TAKE CARE OF YOU GIFT CARD-ALL OCCASIONS](https://tcou.net/products/tcou-take-care-of-you-gift-card-all-occassions): Give and share the Hope with a GIFT CARD from TCoU-Take Care of You Store TCoU--ALL OCCASIONS--GIFT CARD -- Pick the gift size you want to give to someone special -- $10.00 min (four value options)
-  Updated: 2026-10-03T01:13:09Z
+  Updated: 2026-12-17T00:16:37Z
   Vendor: TCoU - Take Care of You, LLC
   Product Type: GIFT CARD-TCOU
   Availability: Available
@@ -75,7 +75,7 @@
     Image: https://cdn.shopify.com/s/files/1/2779/2954/products/GIFTCARD-TCOU-1.png?v=1680185463
     Price: $100.00 USD
 - [TCoU--Find Your Happy!! Gift Card](https://tcou.net/products/tcou-find-your-happy-gift-card): TCoU-Take Care of You -- Find Your Happy!! Gift Card TCoU--GIFT CARD -- Pick the gift size you want to give to someone special -- --$10.00 min (four value options)
-  Updated: 2026-10-03T01:13:08Z
+  Updated: 2026-12-17T00:16:38Z
   Vendor: TCoU, Take Care of you, LLC
   Product Type: happy
   Availability: Available
@@ -97,7 +97,7 @@
     Image: https://cdn.shopify.com/s/files/1/2779/2954/products/A1.png?v=1680231058
     Price: $100.00 USD
 - [TCoU-Share a Heart--Gift Card](https://tcou.net/products/tcou-share-a-heart-gift-card): TCoU-Share a Heart--Gift Card-$10.00 min (four value options)
-  Updated: 2026-10-03T01:13:09Z
+  Updated: 2026-12-17T00:16:38Z
   Vendor: TCoU, Take Care of you, LLC
   Product Type: GIFT CARD-TCOU
   Availability: Available
@@ -119,7 +119,7 @@
     Image: https://cdn.shopify.com/s/files/1/2779/2954/products/A-TCOU.png?v=1680231510
     Price: $100.00 USD
 - [TCoU--Happy Birthday--Gift Card](https://tcou.net/products/tcou-happy-birthday-gift-card): TCoU--Happy Birthday--Gift Card -- Pick the gift size you want to give to someone special -- $10.00 min (four value options)
-  Updated: 2026-10-03T01:13:08Z
+  Updated: 2026-12-17T00:16:38Z
   Vendor: TCoU, Take Care of you, LLC
   Product Type: GIFT CARD-TCOU
   Availability: Available
@@ -141,7 +141,7 @@
     Image: https://cdn.shopify.com/s/files/1/2779/2954/products/TCOU-HAPPYBIRTHDAY-GIFTCARD.png?v=1680231874
     Price: $100.00 USD
 - [TCoU--YOU ARE NOT ALONE--GIFT CARD](https://tcou.net/products/tcou-you-are-not-alone-gift-card): TCoU--YOU ARE NOT ALONE--GIFT CARD -- Pick the gift size you want to give to someone special -- --$10.00 min (four value options)
-  Updated: 2026-10-03T01:13:08Z
+  Updated: 2026-12-17T00:16:39Z
   Vendor: TCoU, Take Care of you, LLC
   Product Type: GIFT CARD-TCOU
   Availability: Available
@@ -163,7 +163,7 @@
     Image: https://cdn.shopify.com/s/files/1/2779/2954/products/TCOU-hearttogetherhands.png?v=1680232303
     Price: $100.00 USD
 - [Footwear - SLIPPERS--Heart Open Toe Flats Slippers](https://tcou.net/products/heart-open-toe-flats-slippers): Fit: True to size, order usual size. Heel height: Flats Material: PU Leather, Fluff, Rubber Imported Product Measurements (Measurements by inches) & Size Conversion Size Foot length 36-37(US5-6) 9.1 38-39(US7-8) 9.4 40-41(US9-10) 9.8 42-43(US10.5-11) 10.2
-  Updated: 2026-12-09T17:50:23Z
+  Updated: 2026-12-17T00:16:39Z
   Vendor: Trendsi
   Product Type: SLIPPERS
   Availability: Available
@@ -217,7 +217,7 @@
     Image: https://cdn.shopify.com/s/files/1/2779/2954/files/4ee739023eaa47d995a3087212e7495f-Max-Origin.webp?v=1769270888
     Price: $21.50 USD
 - [Footwear-Mesh Point Toe Flat Slip-Ons](https://tcou.net/products/mesh-point-toe-flat-slip-ons): Fit: True to size, order usual size. Includes: Box not included Heel height: Flats Material: Mesh, Rubber Imported Product Measurements (Measurements by inches) & Size Conversion Size Foot length 36(US5) 9 37(US6) 9.2 38(US7) 9.4 39(US8) 9.6 40(US9) 9.8 41(US10) 10 42(US10.5) 10.2 43(US11) 10.4
-  Updated: 2026-10-03T01:13:14Z
+  Updated: 2026-12-17T00:16:39Z
   Vendor: Trendsi
   Product Type: shoes
   Availability: Available
@@ -287,7 +287,7 @@
     Image: https://cdn.shopify.com/s/files/1/2779/2954/files/ecd912c5-6cc0-4210-bfba-e76a47bc7770-Max.webp?v=1769271188
     Price: $28.75 USD
 - [Footwear--Round Toe Lace Up Platform Sneakers](https://tcou.net/products/round-toe-lace-up-platform-sneakers): Fit: True to size, order usual size. Includes: Box not included Heel height: Flats Material: Canvas, Rubber Imported Product Measurements (Measurements by inches) & Size Conversion Size Foot length 35(US4) 8.8 36(US5) 9 37(US6) 9.2 38(US7) 9.4 39(US8) 9.6 40(US9) 9.8 41(US10) 10 42(US10.5) 10.2 43(US11) 10.4 44(US12) 10.6
-  Updated: 2026-11-10T05:19:57Z
+  Updated: 2026-12-17T00:16:40Z
   Vendor: Trendsi
   Product Type: sneakers
   Availability: Available
@@ -373,7 +373,7 @@
     Image: https://cdn.shopify.com/s/files/1/2779/2954/files/00f9e55f-7690-433f-9a4e-47bbacccda32-Max.webp?v=1769271501
     Price: $42.25 USD
 - [Headgear--Fringe Knitted Beanie Hat](https://tcou.net/products/fringe-knitted-beanie-hat): Pieces:1-piece Material:plush Imported Product Measurements (Measurements by inches) & Size Conversion Size Actual Height One Size 9.4
-  Updated: 2026-10-03T01:13:09Z
+  Updated: 2026-12-17T00:16:40Z
   Vendor: Trendsi
   Product Type: BEANIE
   Availability: Available
@@ -399,7 +399,7 @@
     Image: https://cdn.shopify.com/s/files/1/2779/2954/files/58707e8f-01bb-4863-86f6-72ae3809f495-Max-Origin.webp?v=1769271843
     Price: $15.25 USD
 - [Headgear --Plush Pom-pom Hat](https://tcou.net/products/plush-pom-pom-hat): Pieces:1-piece Material:Polyester fiber Imported Product Measurements (Measurements by inches) & Size Conversion Size Actual Height One Size 11.8
-  Updated: 2026-10-03T01:13:08Z
+  Updated: 2026-12-17T00:16:40Z
   Vendor: Trendsi
   Product Type: HAT
   Availability: Available
@@ -413,7 +413,7 @@
     Image: https://cdn.shopify.com/s/files/1/2779/2954/files/fc84a7ff-b9f1-4d3b-aa81-1c2666d4bb2a-Max-Origin.webp?v=1769272010
     Price: $18.00 USD
 - [Headgear - Baseball Cap--Embroidered Heart Washed Cotton](https://tcou.net/products/embroidered-heart-washed-cotton-baseball-cap): Pieces: 1-piece Material: Wash cotton Imported Product measurements: Brim 2.95 inBrim width 6.3 inHeight 5.5 inCircumference 22.04 in - 23.62 in (adjustable)
-  Updated: 2026-11-29T00:34:52Z
+  Updated: 2026-12-17T00:16:41Z
   Vendor: Trendsi
   Product Type: HAT
   Availability: Available
@@ -443,7 +443,7 @@
     Image: https://cdn.shopify.com/s/files/1/2779/2954/files/bf1856b3-a07d-430a-b988-61c08b6665b7-Max.webp?v=1769272473
     Price: $16.75 USD
 - [Several-Fun Patterns of RED Knitted Touchscreen Gloves](https://tcou.net/products/heart-pattern-knitted-touchscreen-gloves): Pieces:1-pair Material: Wool Imported Product Measurements (Measurements by inches) & Size Conversion Size Actual Length One Size 10.2
-  Updated: 2026-10-03T01:13:11Z
+  Updated: 2026-12-17T00:16:41Z
   Vendor: Trendsi
   Product Type: gloves
   Availability: Available
@@ -477,14 +477,14 @@
     Image: https://cdn.shopify.com/s/files/1/2779/2954/files/d4e2e6f7-d0c7-43b2-9af9-90d38b21c91b-Max-Origin.webp?v=1769275967
     Price: $16.25 USD
 - [Bracelet - Heart Charm Bracelet - Gold plated -- 18K](https://tcou.net/products/18k-gold-plated-heart-charm-bracelet): Pieces:1-piece Material:18K Gold-Plated,Stainless Steel Care instructions:Avoid wearing during exercise, as sweat will react with the jewelry to produce silver chloride and copper sulfide, which causes the jewelry to deteriorate and corrode over time. Imported Product Measurements (Measurements by inches) & Size Conversion Size Chain length Extension chain length One Size 6.3 2
-  Updated: 2026-12-02T16:21:23Z
+  Updated: 2026-12-17T00:16:41Z
   Vendor: Trendsi
   Product Type: Jewelry & Watches
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/2779/2954/files/530895ed-9f32-44f6-a786-65166da34815-Max-Origin.webp?v=1769276111
   Price: $16.25 USD
 - [Heart Checkerboard Pattern Round Neck Sweater](https://tcou.net/products/heart-checkerboard-pattern-round-neck-sweater): Features: Basic style Stretch: Slightly stretchy Material composition:100% acrylic Care instructions: Machine wash cold. Tumble dry low. Imported Product Measurements (Measurements by inches) & Size Conversion Size Top Length Bust S 22.8 41.3 M 23.2 42.9 L 23.6 45.3
-  Updated: 2026-12-04T21:55:26Z
+  Updated: 2026-12-17T00:16:42Z
   Vendor: Trendsi
   Product Type: SWEATER
   Availability: Available
@@ -526,7 +526,7 @@
     Image: https://cdn.shopify.com/s/files/1/2779/2954/files/74ce3100bb1049f0840d736297b40f95-Max-Origin.webp?v=1769276503
     Price: $36.75 USD
 - [Sweatshirt - CANDY - Valentine’s Day- Sequin Heart Long Sleeve](https://tcou.net/products/valentine-s-day-sequin-heart-long-sleeve-sweatshirt): Features: Sequin Sheer: Opaque Stretch: Slightly stretchy Material composition: 75% polyester, 20% viscose, 5% elastane Care instructions: Machine wash cold. Tumble dry low. Imported Product Measurements (Measurements by inches) & Size Conversion Size US Top Length Shoulder Bust Sleeve Length Hem S 4 26.6 26 44.9 17.5 42.5 M 6/8 27.4 27.2 47.2 17.7 44.9 L 10/12 28.1 28.3 49.6 17.9 47.2 XL 14/16 28.9 29.9 52.8 17.9 50.4
-  Updated: 2026-11-28T03:30:46Z
+  Updated: 2026-12-17T00:16:42Z
   Vendor: Trendsi
   Product Type: Sweatshirt
   Availability: Available
@@ -548,7 +548,7 @@
     Image: https://cdn.shopify.com/s/files/1/2779/2954/files/e0e75dbb-ddcb-4b9c-ac1d-c9343f091d46-Max.webp?v=1769276664
     Price: $44.00 USD
 - [T-shirt - BE KIND-T-Shirt--Cuffed--T-Shirt](https://tcou.net/products/simply-love-slogan-graphic-cuffed-t-shirt): The Slogan Graphic Cuffed T-Shirt features a kind slogan emblazoned across its front. With its cuffed sleeves, this shirt adds a trendy and stylish flair to your outfit, effectively making a statement and showcasing your personality in a fashionable way. Features: Basic style Sheer: Opaque Stretch: Slightly stretchy Material composition: 95% polyester, 5% spandex Care instructions: Machine wash cold. Tumble dry low. Imported Model information: Curve model-height 5'9", bust 46", waist 37", hip 48", size 1X, jeans size 14WRegular size model-height 5'9", bust 34", waist 25", hip 35", size S, jeans size 3Product measurements:S: bust 39 in, shoulder 16 in, sleeve length 7 in, length 25 inM: bust 41 in, shoulder 16 in, sleeve length 7 in, length 26 inL: bust 43 in, shoulder 17 in, sleeve length 8 in, length 27 inXL: bust 46 in, shoulder 17 in, sleeve length 8 in, length 28 in2XL: bust 49 in, shoulder 18 in, sleeve length 9 in, length 28 in
-  Updated: 2026-12-02T16:36:21Z
+  Updated: 2026-12-17T00:16:42Z
   Vendor: Trendsi
   Product Type: T-SHIRT
   Availability: Available
@@ -574,7 +574,7 @@
     Image: https://cdn.shopify.com/s/files/1/2779/2954/files/60b167c3e38b4c81bcbae09a795b75f8-Max.jpg?v=1769277337
     Price: $25.25 USD
 - [Printed Open Front Cover-Up](https://tcou.net/products/printed-open-front-cover-up): Features: Basic style Sheer: Opaque Stretch: No stretch Material composition: 100% polyester Care instructions: Machine wash cold. Tumble dry low. Imported Product Measurements (Measurements by inches) & Size Conversion Size Bust Top Length One Size 46.5 34.6
-  Updated: 2026-10-03T01:13:08Z
+  Updated: 2026-12-17T00:16:43Z
   Vendor: Trendsi
   Product Type: cover-up
   Availability: Available
@@ -588,21 +588,21 @@
     Image: https://cdn.shopify.com/s/files/1/2779/2954/files/a2300e82-72c6-4b21-978b-d0a47f99f850-Max.webp?v=1769277924
     Price: $24.75 USD
 - [Handbag - Owl Design Leather Crossbody Bag](https://tcou.net/products/owl-design-leather-crossbody-bag): Bag size: Mini Material: PU Leather Imported Product Measurements (Measurements by inches) & Size Conversion Size Actual Length ONESIZE 7.5
-  Updated: 2026-11-30T20:21:50Z
+  Updated: 2026-12-17T00:16:43Z
   Vendor: Trendsi
   Product Type: bag
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/2779/2954/files/d72f487c-8c88-445f-a3d9-edf2f9e24c50-Max-Origin.webp?v=1769281472
   Price: $33.50 USD
 - [Handbag--Crochet Hobo Handbag](https://tcou.net/products/crochet-hobo-handbag): Bag size: Medium Material: Polyester fiber Imported Product Measurements (Measurements by inches) & Size Conversion Size Actual Length ONESIZE 14.2
-  Updated: 2026-10-03T01:13:08Z
+  Updated: 2026-12-17T00:16:43Z
   Vendor: Trendsi
   Product Type: HANDBAG
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/2779/2954/files/62b97234bdff4d95a3dba6edde8e6b84-Max-Origin.webp?v=1769281971
   Price: $32.45 USD
 - [Heart Pattern Warm Scarf](https://tcou.net/products/heart-pattern-warm-scarf): Pieces:1-piece Material:Polyester Imported Product Measurements (Measurements by inches) & Size Conversion Size Actual Length One Size 72.8
-  Updated: 2026-12-05T00:33:27Z
+  Updated: 2026-12-17T00:16:44Z
   Vendor: Trendsi
   Product Type: scarf
   Availability: Available
@@ -620,7 +620,7 @@
     Image: https://cdn.shopify.com/s/files/1/2779/2954/files/325e6a2a9c28491ba3674543737acfc6-Max-Origin.webp?v=1769282759
     Price: $21.45 USD
 - [Handbag--Heart Pattern -- Knitted Handbag](https://tcou.net/products/heart-pattern-knitted-handbag): Bag size: Medium Material: Polyester Imported Product Measurements (Measurements by inches) & Size Conversion Size Actual Length One Size 16.5
-  Updated: 2026-10-26T04:32:18Z
+  Updated: 2026-12-17T00:16:44Z
   Vendor: Trendsi
   Product Type: bag
   Availability: Available
@@ -642,7 +642,7 @@
     Image: https://cdn.shopify.com/s/files/1/2779/2954/files/662573f2f0b8406dba1d253ae834325b-Max-Origin.webp?v=1769283922
     Price: $16.50 USD
 - [Headgear - Thermal Knit Hat with Pompom](https://tcou.net/products/thermal-knit-hat-with-pompom): Pieces: 1-piece Material: Acrylic Imported Product measurements: Circumference 22-22.8 in
-  Updated: 2026-10-03T01:13:10Z
+  Updated: 2026-12-17T00:16:45Z
   Vendor: Trendsi
   Product Type: BEANIE
   Availability: Available
@@ -668,7 +668,7 @@
     Image: https://cdn.shopify.com/s/files/1/2779/2954/files/66bb3718-df9b-4ba4-9924-f3200b866b5b-Max.webp?v=1769285192
     Price: $20.15 USD
 - [Mug -- TCoU--Take Care of You -- Love Heart Sunset Accent Coffee Mug – Perfect to start your Morning choose from 11/15 oz. and many colors](https://tcou.net/products/coffee-mug-sunset-tcou-heart-hands-design-accent-11-15oz): Early-morning gold, warm hands, the slow hush of water with the soft reminder to TCoU-Take Care of You— this ceramic mug carries that quiet moment with you. A silhouetted pair of hands shapes a heart against a glowing sunrise, the image wrapping around a glossy white mug with a bold black interior and handle. It’s for those who collect small rituals: a first sip on a balcony, a pause before the day begins, or a shared laugh over coffee at sunset. The rich, photographic print keeps the scene vivid, while the comfortable C-handle and two size options mean this mug easily slides into weekday routines or relaxed weekend rituals. Dishwasher- and microwave-safe, with a lead- and BPA-free finish, it’s built to brighten everyday moments without fuss.Product features- Microwave-safe ceramic for reheating drinks.- Dishwasher-safe glossy finish that holds vibrant colors.- Available in 11 oz and 15 oz sizes with colored interior and handle.- Comfortable C-shaped handle; lead- and BPA-free material.- High-definition photo print with eye-catching color contrast.Care instructions- Clean in dishwasher or wash by hand with warm water and dish soap
-  Updated: 2026-10-06T09:19:07Z
+  Updated: 2026-12-17T00:16:45Z
   Vendor: Printify
   Product Type: Mug
   Availability: Available
@@ -742,7 +742,7 @@
     Image: https://cdn.shopify.com/s/files/1/2779/2954/files/13896661961049647659_2048.jpg?v=1791234251
     Price: $15.99 USD
 - [Sweatshirt -- "Kindness Is Free"](https://tcou.net/products/kindness-is-free): Material Info: Cotton/Poly fleece blend. Super warm and cozy fleece lining with an adjustable banded cuffs to keep in the heat. The Perfect Cut: Years of experience & research went into crafting the perfect fit. Check out our size chart to see how this fits on real people! The Perfect Weight: Wear your favorite design on a Hoodie that’s not too thick or heavy. Made Fairly: Made in a safe, friendly, fair-wage factory that is Wrap and Fair Labor .
-  Updated: 2026-12-01T18:08:42Z
+  Updated: 2026-12-17T00:16:46Z
   Vendor: Merchmallow
   Product Type: Sweatshirt
   Availability: Available
@@ -820,7 +820,7 @@
     Image: https://cdn.shopify.com/s/files/1/2779/2954/files/kindness-is-free-sweatshirt-light-pink-s-peachy-sunday-t-shirt-36478708875422.png?v=1769778785
     Price: $55.99 USD
 - [Sweatshirt - I Didn't Mean To Push Your Buttons](https://tcou.net/products/i-didnt-mean-to-push-your-buttons): Material Info: Cotton/Poly fleece blend. Super warm and cozy fleece lining with an adjustable banded cuffs to keep in the heat. The Perfect Cut: Years of experience & research went into crafting the perfect fit. Check out our size chart to see how this fits on real people! The Perfect Weight: Wear your favorite design on a Hoodie that’s not too thick or heavy. Made Fairly: Made in a safe, friendly, fair-wage factory that is Wrap and Fair Labor .
-  Updated: 2026-10-20T01:53:55Z
+  Updated: 2026-12-17T00:16:46Z
   Vendor: Merchmallow
   Product Type: Sweatshirt
   Availability: Available
@@ -874,7 +874,7 @@
     Image: https://cdn.shopify.com/s/files/1/2779/2954/files/i-didn-t-mean-to-push-your-buttons-sweatshirt-black-s-peachy-sunday-t-shirt-35745382400158.png?v=1769778784
     Price: $55.99 USD
 - [T-shirt -- Kindness Is Free But So Is Disrespect Watch Your Mouth Tee](https://tcou.net/products/kindness-is-free-but-so-is-disrespect-watch-your-mouth-tee): Unisex Jersey Short Sleeve Tee – Timeless Comfort & Style • Perfect Fit: Crafted to feel like a well-loved favorite with a retail fit that adapts to any wardrobe. • Premium Material: Soft cotton with quality printing ensures lasting comfort and vibrant designs. • High-Quality Material: Made from 100% Airlume combed and ring-spun cotton, offering a soft, breathable, and lightweight feel (4.2 oz/yd²). • Durable & Ethical: Manufactured sustainably by Bella+Canvas in the US and internationally, adhering to no-sweatshop and humane labor practices (Platinum WRAP ). • Enhanced Features: o Ribbed Knit Collar: Elastic and durable, retains shape over time. o Shoulder Tape: Stabilizes the back of the garment and prevents stretching. o Side Seams: Maintain structure and provide long-lasting shape. • Custom Printing Options: o Sleeve Printing: High-quality Direct-to-Film (DTF) or Direct-to-Garment (DTG) methods for crisp, vibrant designs. o Neck Label Printing: Detailed and durable designs using DTF or DTG techniques. This versatile tee is ideal for casual wear, layering, and custom printing, making it a go-to favorite for any occasion!
-  Updated: 2026-12-02T16:23:16Z
+  Updated: 2026-12-17T00:16:46Z
   Vendor: MerchMallow
   Product Type: T-SHIRT
   Availability: Available
@@ -976,7 +976,7 @@
     Image: https://cdn.shopify.com/s/files/1/2779/2954/files/kindness-is-free-but-so-is-disrespect-watch-your-mouth-tee-pink-s-peachy-sunday-t-shirt-35426856173726_b5294e8e-fc23-4cf7-bd8f-bbbca6a5ea1f.png?v=1769778819
     Price: $30.99 USD
 - [T-shirt - Magic Dust T-Shirt](https://tcou.net/products/magic-dust-t-shirt): "Indulge in the beauty of this digitally printed tee, thoughtfully made and printed in the USA. Crafted from 100% soft and ring-spun cotton, it guarantees a smooth and one-of-a-kind experience. Embrace the uniqueness and upgrade your wardrobe with this Magic Dust T-Shirt."
-  Updated: 2026-10-03T01:13:12Z
+  Updated: 2026-12-17T00:16:47Z
   Vendor: MerchMallow
   Product Type: T-SHIRT
   Availability: Available
@@ -1078,7 +1078,7 @@
     Image: https://cdn.shopify.com/s/files/1/2779/2954/files/1631703924_Magicdustmint.png?v=1769778785
     Price: $30.99 USD
 - [T-shirt -- Low Key Boujee T-Shirt](https://tcou.net/products/low-key-boujee-t-shirt): "Unleash the allure of this USA-made digitally printed tee, crafted from 100% soft ring-spun cotton. Experience the comfort and uniqueness as you embrace the adorability of this Low Key Boujee T-Shirt."
-  Updated: 2026-10-03T01:13:17Z
+  Updated: 2026-12-17T00:16:47Z
   Vendor: MerchMallow
   Product Type: T-SHIRT
   Availability: Available
@@ -1180,7 +1180,7 @@
     Image: https://cdn.shopify.com/s/files/1/2779/2954/files/1632724781_Lowkeywhite.png?v=1769778820
     Price: $30.99 USD
 - [T-shirt, Loyalty Is When You Have My Back, Behind My Back!](https://tcou.net/products/loyalty-is-when-you-have-my-back-tee): Unisex Jersey Short Sleeve Tee – Timeless Comfort & Style • Perfect Fit: Crafted to feel like a well-loved favorite with a retail fit that adapts to any wardrobe. • Premium Material: Soft cotton with quality printing ensures lasting comfort and vibrant designs. • High-Quality Material: Made from 100% Airlume combed and ring-spun cotton, offering a soft, breathable, and lightweight feel (4.2 oz/yd²). • Durable & Ethical: Manufactured sustainably by Bella+Canvas in the US and internationally, adhering to no-sweatshop and humane labor practices (Platinum WRAP ). • Enhanced Features: o Ribbed Knit Collar: Elastic and durable, retains shape over time. o Shoulder Tape: Stabilizes the back of the garment and prevents stretching. o Side Seams: Maintain structure and provide long-lasting shape. • Custom Printing Options: o Sleeve Printing: High-quality Direct-to-Film (DTF) or Direct-to-Garment (DTG) methods for crisp, vibrant designs. o Neck Label Printing: Detailed and durable designs using DTF or DTG techniques. This versatile tee is ideal for casual wear, layering, and custom printing, making it a go-to favorite for any occasion!
-  Updated: 2026-10-03T01:13:12Z
+  Updated: 2026-12-17T00:16:47Z
   Vendor: MerchMallow
   Product Type: T-SHIRT
   Availability: Available
@@ -1282,7 +1282,7 @@
     Image: https://cdn.shopify.com/s/files/1/2779/2954/files/loyalty-is-when-you-have-my-back-tee-heather-prism-peach-s-peachy-sunday-t-shirt-35267214213278_09cb62cf-0879-4318-a339-74056a039b45.png?v=1769778806
     Price: $30.99 USD
 - [Headgear - Heart Cotton Baseball Cap](https://tcou.net/products/heart-cotton-baseball-cap): Pieces: 1-piece Material: Cotton Imported Product measurements: Height 5.1 in, Brim 2.8 in, Circumference 22-23.6 in
-  Updated: 2026-10-03T01:13:13Z
+  Updated: 2026-12-17T00:16:48Z
   Vendor: Trendsi
   Product Type: hat
   Availability: Available
@@ -1308,7 +1308,7 @@
     Image: https://cdn.shopify.com/s/files/1/2779/2954/files/97863f67-49bd-4495-bf56-c01e962dd4c8-Max.webp?v=1770225761
     Price: $17.55 USD
 - [Sweater -- Fuzzy Heart Shape, Button-Up Cardigan](https://tcou.net/products/fuzzy-heart-shape-button-up-cardigan): Features: Buttoned Stretch: Slightly stretchy Material composition:100% polyester Care instructions: Machine wash cold. Tumble dry low. Imported Product Measurements (Measurements by inches) & Size Conversion Size Top Length Bust Sleeve Length One Size 17.3 32.3 22.4
-  Updated: 2026-10-03T01:13:14Z
+  Updated: 2026-12-17T00:16:48Z
   Vendor: Trendsi
   Product Type: SWEATER
   Availability: Available
@@ -1334,7 +1334,7 @@
     Image: https://cdn.shopify.com/s/files/1/2779/2954/files/c4002f41c00640fc9758c4a9130ae80f-Max-Origin.webp?v=1770225861
     Price: $33.00 USD
 - [Sweater - Big Sleeve Sweater, red heart contrast Trim and Round Neck](https://tcou.net/products/contrast-trim-round-neck-sweater): Features: Basic style Stretch: Slightly stretchy Material composition:100% acrylic Care instructions: Machine wash cold. Tumble dry low. Imported Product Measurements (Measurements by inches) & Size Conversion Size Top Length Shoulder Bust Sleeve Length S 20.9 23.6 42.5 17.3 M 21.3 24 44.1 17.7 L 21.7 24.6 46.5 18.1
-  Updated: 2026-10-03T01:13:08Z
+  Updated: 2026-12-17T00:16:48Z
   Vendor: Trendsi
   Product Type: SWEATER
   Availability: Available
@@ -1352,7 +1352,7 @@
     Image: https://cdn.shopify.com/s/files/1/2779/2954/files/48750c5f998a4cd6bff670291d9e8f6c-Max-Origin.webp?v=1770225952
     Price: $45.00 USD
 - [Heart Pattern, Button-Up Cardigan](https://tcou.net/products/heart-pattern-button-up-cardigan): Features: Buttoned Stretch: Slightly stretchy Material composition:100% acrylic Care instructions: Machine wash cold. Tumble dry low. Imported Product Measurements (Measurements by inches) & Size Conversion Size Top Length Bust Sleeve Length S 20.5 42.5 20.5 M 21.1 44.1 20.9 L 21.7 45.7 21.3 XL 22.2 48 21.7
-  Updated: 2026-10-03T01:13:12Z
+  Updated: 2026-12-17T00:16:49Z
   Vendor: Trendsi
   Product Type: SWEATER
   Availability: Available
@@ -1390,7 +1390,7 @@
     Image: https://cdn.shopify.com/s/files/1/2779/2954/files/05023cd7-6203-4e1f-8687-4b3913152a17-Max-Origin.webp?v=1770226023
     Price: $49.50 USD
 - [Heart--Long Sleeve Sweater-- Scoop Neck](https://tcou.net/products/heart-scoop-neck-long-sleeve-sweater): Features: Basic style Stretch: Moderate stretch Material composition: 100% acrylic Care instructions: Machine wash cold. Tumble dry low. Imported Product Measurements (Measurements by inches) & Size Conversion Size US Top Length Bust Sleeve Length S 4 26.8 42.5 27.6 M 6/8 27.2 44.1 28 L 10/12 27.6 45.7 28.3 XL 14 28 48 28.7
-  Updated: 2026-10-24T23:52:37Z
+  Updated: 2026-12-17T00:16:49Z
   Vendor: Trendsi
   Product Type: SWEATER
   Availability: Available
@@ -1476,21 +1476,21 @@
     Image: https://cdn.shopify.com/s/files/1/2779/2954/files/c3d069d6-8530-490c-b42d-43487bcce828-Max.webp?v=1770226337
     Price: $40.25 USD
 - [Heart Drop Earrings -- Acrylic](https://tcou.net/products/acrylic-heart-drop-earrings): Pieces:1-pair Material: Alloy, Acrylic Care instructions: Avoid wearing during exercise, as sweat will react with the jewelry to produce silver chloride and copper sulfide, which causes the jewelry to deteriorate and corrode over time. Imported Product Measurements (Measurements by inches) & Size Conversion Size Actual Length onesize 3.1
-  Updated: 2026-10-03T01:13:11Z
+  Updated: 2026-12-17T00:16:50Z
   Vendor: Trendsi
   Product Type: earrings
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/2779/2954/files/4acc002b-1a36-4743-8404-8d736cbc17a8-Max-Origin.webp?v=1770226456
   Price: $11.25 USD
 - [Ring - Heart-Shaped Ring -- 18K Gold-Plated](https://tcou.net/products/18k-gold-plated-heart-shaped-ring): Pieces:1-piece Material:18K Gold-Plated, Zircon Care instructions: Avoid wearing during exercise, as sweat will react with the jewelry to produce silver chloride and copper sulfide, which causes the jewelry to deteriorate and corrode over time. Imported Product Measurements (Measurements by inches) & Size Conversion Size Actual Width One Size 0.7
-  Updated: 2026-10-03T01:13:07Z
+  Updated: 2026-12-17T00:16:50Z
   Vendor: Trendsi
   Product Type: ring
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/2779/2954/files/8ce556fb-4a78-4e73-af2f-7c1f568e6b20-Max-Origin.webp?v=1770226648
   Price: $26.75 USD
 - [Earrings - Artificial Turquoise and Red Stone- Heart Dangle Earrings](https://tcou.net/products/artificial-turquoise-alloy-heart-dangle-earrings): Pieces: 1-pair Material: Alloy, Silver-plated, Artificial Turquoise Care instructions: Avoid wearing during exercise, as sweat will react with the jewelry to produce silver chloride and copper sulfide, which causes the jewelry to deteriorate and corrode over time. Imported Product measurements:One Size: Actual Length 1.6 in, Actual Width 0.9 in, Weight 0.5 oz (14 g)
-  Updated: 2026-10-03T01:13:11Z
+  Updated: 2026-12-17T00:16:50Z
   Vendor: Trendsi
   Product Type: earrings
   Availability: Available
@@ -1504,7 +1504,7 @@
     Image: https://cdn.shopify.com/s/files/1/2779/2954/files/e429e0ce-4a18-428b-93ac-64ba3d5c66eb-Max.webp?v=1770226770
     Price: $12.85 USD
 - [Vest -- Dressy Vest-- Plaid V-Neck Vest Coat](https://tcou.net/products/plaid-v-neck-vest-coat): Features: Buttoned Thickness: Normal Body: Not lined Material composition: 95% polyester, 5% spandex Care instructions: Machine wash cold. Tumble dry low. Imported Product Measurements (Measurements by inches) & Size Conversion Size US Bust Top Length S 4 37 31.1 M 6/8 38.6 31.5 L 10/12 40.9 31.9 XL 14 43.3 32.3
-  Updated: 2026-10-03T01:13:14Z
+  Updated: 2026-12-17T00:16:51Z
   Vendor: Trendsi
   Product Type: vest
   Availability: Available
@@ -1526,7 +1526,7 @@
     Image: https://cdn.shopify.com/s/files/1/2779/2954/files/b1c354fd-0e25-4b3e-9b0e-4ea7071326e2-Max.webp?v=1770227511
     Price: $35.00 USD
 - [Footwear - Round Toe - Block Heels Boots-fun colors](https://tcou.net/products/round-toe-block-heels-boots): Heel height: Low heels Material: Suede, Fluff, Rubber Imported Product Measurements (Measurements by inches) & Size Conversion Size Foot length 35(US4) 8.8 36(US5) 9 37(US6) 9.2 38(US7) 9.4 39(US8) 9.6 40(US9) 9.8 41(US10) 10 42(US10.5) 10.2 43(US11) 10.4
-  Updated: 2026-10-03T01:13:12Z
+  Updated: 2026-12-17T00:16:51Z
   Vendor: Trendsi
   Product Type: boots
   Availability: Available
@@ -1712,7 +1712,7 @@
     Image: https://cdn.shopify.com/s/files/1/2779/2954/files/428750db6f704a0f90530d0277dd505d-Max-Origin.webp?v=1770228286
     Price: $41.25 USD
 - [Necklace - TCoU - 'Love' - Heart Necklace](https://tcou.net/products/tcou-love-heart-necklace): This TCoU small engraved heart necklace is quiet and thoughtful — a sliver of everyday jewelry that carries meaning. The surgical-grade stainless steel heart sits on a delicate cable chain, its laser-etched TCoU logo, holds a private message without shouting. Wear it alone as a subtle reminder to always "Take Care of You", or layer it with textured chains for a richer, personal look. The metal’s polished surface and clean engraving ages well, keeping the sentiment readable through daily wear. Comfortable against skin and unlikely to irritate, it moves easily from morning coffee to late-night walks, holding a small story close to the collarbone.Product features- 316L surgical stainless steel for long-lasting corrosion resistance- Hypoallergenic construction suited for sensitive skin- Laser engraving creates a permanent, crisp design- Compact heart pendant: 16 x 14 mm (0.63" x 0.55")- PVD-coated options available; sourced blank from ChinaCare instructions- Wipe the dust or any dirt off gently with a clean, dry cloth.
-  Updated: 2026-10-05T21:08:50Z
+  Updated: 2026-12-17T00:16:52Z
   Vendor: Printify
   Product Type: Jewelry
   Availability: Available
@@ -1734,7 +1734,7 @@
     Image: https://cdn.shopify.com/s/files/1/2779/2954/files/1129495353449454541_2048.jpg?v=1791234481
     Price: $42.99 USD
 - [T-shirt -- Find Your Happy Tee — Inspirational 'Find Your Happy' Motivational T-Shirt](https://tcou.net/products/find-your-happy-tee-inspirational-find-your-happy-motivational-t-shirt): This lightweight tee quietly encourages a gentler, more intentional day. Soft Airlume cotton sits close to the skin, carrying the simple reminder—Find Your Happy—like a small, steady compass. Wear it on morning walks, between meetings, or curled up with a book; the message nudges you to notice what brings peace and satisfaction and to make space for it. The retail cut keeps the silhouette clean so the words remain the focus. Built to move with you, it pairs naturally with denim, leggings, or a layered cardigan when the light falls late and you need a moment of calm.Product features- 100% Airlume combed and ring-spun cotton for a soft, breathable feel- Retail fit with ribbed knit crew neckline for a clean, versatile silhouette- Side seams and shoulder tape for shape retention and durable wear- Tear-away label to minimize skin irritation; REACH - Sleeve and neck prints applied with DTF/DTG techniques for crisp, vibrant designsCare instructions- Machine wash: cold (max 30C or 90F) -- do not bleach- Tumble dry: low heat- Iron, steam or dry: medium heat- Do not dryclean
-  Updated: 2026-10-03T01:13:12Z
+  Updated: 2026-12-17T00:16:52Z
   Vendor: Printify
   Product Type: T-Shirt
   Availability: Available
@@ -1776,7 +1776,7 @@
     Image: https://cdn.shopify.com/s/files/1/2779/2954/files/1447590032879079304_2048.jpg?v=1771347400
     Price: $55.15 USD
 - [Sweatshirt + - Hoodie - Hi-End - Embroidery - TCoU-Take Care of You, Full Zip Sweatshirt, Unisex Heavy Blend™ (cotton/polyester blend)](https://tcou.net/products/tcou-take-care-of-you-full-zip-sweatshirt-unisex-heavy-blend™-cotton-polyester-blend): A classic sweatshirt, comfy, zip-up, soft fleece, so soft, once you put it on, you will not want to take it off. S M L XL 2XL 3XL Width, in 19.25 21.26 23.23 25.24 27.24 29.25 Length, in 26.97 27.99 28.98 30.00 30.98 31.97 Sleeve length, in 33.98 35.00 35.98 36.97 37.99 37.99 .: 50% cotton, 50% polyester.: Medium-heavy fabric (8 oz/yd² (271 g/m²)).: Classic fit.: Sewn-in label.: Runs true to size
-  Updated: 2026-10-03T01:13:14Z
+  Updated: 2026-12-17T00:16:52Z
   Vendor: Printify
   Product Type: Hoodie
   Availability: Available
@@ -1806,14 +1806,14 @@
     Image: https://cdn.shopify.com/s/files/1/2779/2954/files/10439010056482511218_2048.jpg?v=1771356013
     Price: $105.37 USD
 - [Bracelet - HEART-Crystal Bead Bracelet](https://tcou.net/products/crystal-bead-bracelet): Tip: The patterns and colors of natural stones will not be exactly the same for each piece. Please refer to the actual product for an accurate representation. Material: Natural stone, Crystal Care instructions: 1. Use a soft cloth to wipe. After each wear, you can use a soft cloth to wipe. 2. Avoid contact with water, as prolonged exposure to moisture can cause discoloration. 3. Store properly. If not wearing the jewelry for a long time, it is recommended to store it properly to avoid prolonged exposure to air, which can cause oxidation. Imported Product measurements: Chain length: 19.7 inWeight: 1.6 oz (45 g)
-  Updated: 2026-12-03T21:01:13Z
+  Updated: 2026-12-17T00:16:53Z
   Vendor: Trendsi
   Product Type: Jewelry & Watches
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/2779/2954/files/521aaa25b6e14a0bb9438b798e28d293-Max.jpg?v=1772332011
   Price: $27.00 USD
 - [Men's "LOVE" Letter Print Long Sleeve Shirt](https://tcou.net/products/mens-plus-size-letter-print-long-sleeve-shirt): Features: Buttoned Stretch: No stretch Material composition: 95% cotton, 5% spandex Care instructions: Machine wash cold. Tumble dry low. Product Measurements (Measurements by inches) & Size Conversion Size Top Length Bust Sleeve Length M 27.6 40.2 22.8 L 28.3 41.7 23.2 XL 29.1 43.3 23.6 2XL 29.5 44.9 24 3XL 29.9 46.5 24.4
-  Updated: 2026-10-03T01:13:14Z
+  Updated: 2026-12-17T00:16:55Z
   Vendor: Trendsi
   Product Type: Shirt
   Availability: Available
@@ -1839,7 +1839,7 @@
     Image: https://cdn.shopify.com/s/files/1/2779/2954/files/914554e2a6d84d269f9ec32e4565d714-Max-Origin.webp?v=1773605208
     Price: $76.70 USD
 - [T-shirt - Men's T-Shirt. "Ace of Spades"](https://tcou.net/products/mens-full-size-ace-of-spades-graphic-print-t-shirt-plus-size): Features: Washed Stretch: Slightly stretchy Material composition: 70% cotton, 30% polyester Care instructions: Machine wash cold. Tumble dry low. Product Measurements (Measurements by inches) & Size Conversion Size Top Length Bust Shoulder Sleeve Length S 25.6 36.2 17.3 7.1 M 26.4 37.8 17.7 7.1 L 27.2 40.2 18.1 7.9 XL 28.3 42.5 18.9 7.9 2XL 29.5 44.1 19.3 7.9 3XL 29.9 46.5 20.5 8.7 4XL 30.3 48.8 20.5 8.7 5XL 31.9 50.4 21.3 9.1
-  Updated: 2026-11-01T21:06:49Z
+  Updated: 2026-12-17T00:16:55Z
   Vendor: Trendsi
   Product Type: T-SHIRT
   Availability: Available
@@ -2045,7 +2045,7 @@
     Image: https://cdn.shopify.com/s/files/1/2779/2954/files/69a968746b8645c9a75a59d98744b1da-Max-Origin.webp?v=1773605682
     Price: $19.90 USD
 - [T-shirt - Men's T-Shirt-"Whispering Winds", "do things one day at a time, Graphic Vintage, Round Neck T-Shirt](https://tcou.net/products/mens-whispering-winds-graphic-vintage-round-neck-t-shirt): Features: Washed Stretch: Slightly stretchy Material composition: 95%cotton, 5%spandex Care instructions: Machine wash cold. Tumble dry low. Imported Product Measurements (Measurements by inches) & Size Conversion Size Top Length Bust Shoulder Sleeve Length S 26.4 42.5 18.9 7.5 M 28.3 44.9 19.7 8.3 L 29.5 47.2 20.9 8.7 XL 31.1 48 21.7 9.1 2XL 31.5 50.4 22 9.1
-  Updated: 2026-10-03T01:13:09Z
+  Updated: 2026-12-17T00:16:55Z
   Vendor: Trendsi
   Product Type: T-SHIRT
   Availability: Available
@@ -2071,7 +2071,7 @@
     Image: https://cdn.shopify.com/s/files/1/2779/2954/files/0b0ff39f-4cfa-4ea1-8886-dc89fdfe49d4-Max-Origin.webp?v=1773606024
     Price: $46.50 USD
 - [T-shirt - Fearless Men' s T-Shirt --Round Neck Wash](https://tcou.net/products/men-s-fearless-round-neck-wash-t-shirt): Features: Basic style Stretch: No stretch Material composition: 95% cotton, 5% spandex Care instructions: Machine wash cold. Tumble dry low. Imported Product Measurements (Measurements by inches) & Size Conversion Size Top Length Bust Shoulder Sleeve Length S 27.6 44.1 20.1 8.7 M 28.3 45.7 20.9 9.1 L 29.1 47.2 21.7 9.4 XL 29.9 48.8 22.4 9.8 2XL 30.7 50.4 23.2 10.2
-  Updated: 2026-10-03T01:13:13Z
+  Updated: 2026-12-17T00:16:56Z
   Vendor: Trendsi
   Product Type: T-SHIRT
   Availability: Available
@@ -2137,7 +2137,7 @@
     Image: https://cdn.shopify.com/s/files/1/2779/2954/files/908f8e62-397a-4e37-a518-724779a81e8e-Max-Origin.webp?v=1773606127
     Price: $48.92 USD
 - [T-shirt - Men's T-Shirt--Don't Give up--Letter Graphic Crew Neck](https://tcou.net/products/mens-letter-graphic-crew-neck-t-shirt): Features: Basic style Stretch: No stretch Material composition: 95%cotton,5%spandex Care instructions: Machine wash cold. Tumble dry low. Imported Product Measurements (Measurements by inches) & Size Conversion Size Top Length Bust Shoulder Sleeve Length S 26.8 41.7 20.1 7.5 M 27.6 43.3 20.9 7.9 L 28.7 45.7 22 8.3 XL 29.9 48 23.2 8.7 2XL 31.1 49.6 24 9.1
-  Updated: 2026-10-03T01:13:14Z
+  Updated: 2026-12-17T00:16:56Z
   Vendor: Trendsi
   Product Type: T-SHIRT
   Availability: Available
@@ -2223,7 +2223,7 @@
     Image: https://cdn.shopify.com/s/files/1/2779/2954/files/89f4bd60-7fa1-42af-9fae-83249dde7213-Max-Origin.webp?v=1773606199
     Price: $33.22 USD
 - [Pajamas- Onesies, Fuzzy Heart Zip Up Hooded Lounge Jumpsuit](https://tcou.net/products/fuzzy-heart-zip-up-hooded-lounge-jumpsuit): Features: Basic style Sheer: Opaque Stretch: No stretch Material composition: 100% polyester Care instructions: Machine wash cold. Tumble dry low. Imported Product measurements:S:Bust 40.16 in, Shoulder 15.55 in, Top Length 58.27 inM:Bust 41.73 in, Shoulder 15.94 in, Top Length 59.06 inL:Bust 44.09 in, Shoulder 16.34 in, Top Length 59.84 inXL:Bust 46.46 in, Shoulder 16.73 in, Top Length 60.63 in
-  Updated: 2026-12-07T23:47:27Z
+  Updated: 2026-12-17T15:39:22Z
   Vendor: Trendsi
   Product Type: PAJAMAS-LOUNGE SET
   Availability: Available
@@ -2277,7 +2277,7 @@
     Image: https://cdn.shopify.com/s/files/1/2779/2954/files/a25d74b0-e247-40ac-84db-27032c47cac1-Max.webp?v=1773607602
     Price: $42.25 USD
 - [Headgear - Heart -- Adjustable Baseball Cap](https://tcou.net/products/heart-adjustable-baseball-cap): Pieces: 1-piece Material: cotton Product Measurements (Measurements by inches) & Size Conversion Size Circumference Actual Height Brim Length Actual Width One Size 21.7-23.2 5.1 3 6.7
-  Updated: 2026-10-03T01:13:09Z
+  Updated: 2026-12-17T00:16:57Z
   Vendor: Trendsi
   Product Type: HAT
   Availability: Available
@@ -2307,7 +2307,7 @@
     Image: https://cdn.shopify.com/s/files/1/2779/2954/files/b949f4dc-41c9-4953-81b0-eec66e565ec4-Max-Origin.webp?v=1774113033
     Price: $19.50 USD
 - [T-shirt - Short Sleeve T-Shirt -- Love Yourself -- round neck](https://tcou.net/products/heart-round-neck-short-sleeve-t-shirt): Features: Oversized, Washed Stretch: No stretch Material composition: 100% polyester Care instructions: Machine wash cold. Tumble dry low. Product Measurements (Measurements by inches) & Size Conversion Size Top Length Bust Sleeve Length Shoulder M 28.3 44.1 8.3 20.9 L 29.1 45.7 9.1 21.7 XL 29.9 48 9.4 22.4 2XL 31.1 50.4 9.8 23.6
-  Updated: 2026-10-03T01:13:10Z
+  Updated: 2026-12-17T00:16:58Z
   Vendor: Trendsi
   Product Type: T-SHIRT
   Availability: Available
@@ -2377,7 +2377,7 @@
     Image: https://cdn.shopify.com/s/files/1/2779/2954/files/63175bfe-e028-4183-8775-401195b6c0a9-Max-Origin.webp?v=1774113189
     Price: $40.00 USD
 - [T-shirt - Short Sleeve T-Shirt "Love is Love"](https://tcou.net/products/graphic-round-neck-short-sleeve-t-shirt): Fun "Love is Love" t-shirt Features: Basic style Sheer: Opaque Stretch: Slightly stretchy Material composition: 100% polyester Care instructions: Machine wash cold. Tumble dry low. Product Measurements (Measurements by inches) & Size Conversion Size US Top Length Bust S 4 26.8 38.6 M 6/8 27.6 40.2 L 10/12 28.3 42.5 XL 14 29.1 44.9 2XL 16 29.9 47.2
-  Updated: 2026-10-03T01:13:18Z
+  Updated: 2026-12-17T00:16:58Z
   Vendor: Trendsi
   Product Type: T-Shirt, Hippie, Fun
   Availability: Available
@@ -2443,14 +2443,14 @@
     Image: https://cdn.shopify.com/s/files/1/2779/2954/files/b7480507-13e4-4dbb-b65a-e0218f7d5eef-Max.webp?v=1774113614
     Price: $18.50 USD
 - [Mousepad -- TCoU- Take Care of YOU -MOUSE PAD-- Heart - Hands Mouse Pad with Ergonomic Wrist Rest — ‘TCoU’ Infinity Love Design](https://tcou.net/products/tcou-take-care-of-you-heart-hands-mouse-pad-with-ergonomic-wrist-rest-tcou-infinity-love-design): A soft, supportive mouse pad that brings a little comfort to long desk sessions. The white surface showcases a tender image of hands forming a heart around a faceted red gem and TCoU Logo. The memory foam wrist rest cushions your wrist, reducing strain during focused work or late-night browsing. The neoprene insert sits recessed into a small mound-shaped black plastic base and can be lifted out for easy cleaning or replacement. Use it at your home desk, study nook, or anywhere you want a small, daily reminder of taking care of you and you are not alone to give you hope while you work.Product features- Removable neoprene insert for easy cleaning- Vivid sublimation print for bright, crisp colors- Ergonomic Memory Foam™ wrist support- One-size: 9.17" x 10.15" (25.8 x 23.3 cm)- Foot-shaped semi-opaque black plastic base with recessed insertCare instructions- Use warm water and dish soap to clean spots off your pad. It's not necessary to soak the whole pad. For hard-to-clean spots use a soft-bristled brush.
-  Updated: 2026-12-02T16:21:12Z
+  Updated: 2026-12-17T00:16:59Z
   Vendor: Printify
   Product Type: office accessories
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/2779/2954/files/7433165560068501814_2048.jpg?v=1774118603
   Price: $35.99 USD
 - [Wall decor--On Canva--'Be You' -- Butterfly Hands Inspirational Wall Art--Matte Stretched Canvas](https://tcou.net/products/be-you-butterfly-hands-inspirational-wall-art-matte-stretched-canvas): A matte stretched canvas that brings a quiet, intentional moment into any room. A pair of decorated hands cradles a colorful butterfly whose wings spell out “BE YOU,” surrounded by tiny symbols and words that invite presence and self-acceptance. The matte finish softens glare and keeps the colors rich yet gentle, while the slim 1.25" profile gives a modern, gallery-style presence on the wall. It hangs flush and steady thanks to soft rubber dots and included back hanging hardware, so it settles easily into a bedroom, meditation nook, studio, or living room where reflection is welcome.Product features- Matte, stretched canvas with 1.25" gallery depth- Printed with UL- Greenguard Gold latex inks for vivid, non-toxic color- Stretched on FSC-sourced radiata pine inner frame- Soft rubber dots on back plus included hanging hardware for steady display- Available in multiple orientations and sizes; slight size tolerance +/- 1/8"Care instructions- If the canvas does gather any dust, you may wipe it off gently with a clean, damp cloth.
-  Updated: 2026-10-03T01:13:14Z
+  Updated: 2026-12-17T00:16:59Z
   Vendor: Printify
   Product Type: Canvas
   Availability: Available
@@ -2468,7 +2468,7 @@
     Image: https://cdn.shopify.com/s/files/1/2779/2954/files/20260906003957-1f1a98b7-bfc0-6ad2-9223-36558417367b.png?v=1788655335
     Price: $36.80 USD
 - [Sweatshirt - Crewneck - "Take Care of You" logo and celebrate you back printed sweatshirt](https://tcou.net/products/crewneck-sweatshirt-i-heart-you-take-care-of-you): Soft, cozy, and a reminder to Take Care of You — The front features a delicate set of hands forming a heart with the word “love”. On the back, a the Take Care of You, celebration of life and finding happiness. The sweatshirt settles into everyday wear: lounging with a book, slow weekend walks, or staying close during late-night talks. It’s calm, comforting, and a tiny wearable reminder of self love and care.Product is: - Made from a 50/50 cotton-poly blend (8.0 oz/yd²) for balanced warmth and breathability.- No side seams (tubular knit) and ribbed collar for better fit and reduced fabric waste.- Safety- and eco-conscious: OEKO-TEX dyes, US Cotton Trust Protocol, and compliance with flammability and heavy-metal standards.Care instructions- Machine wash: cold (max 30C or 90F)- Non-chlorine: bleach as needed- Tumble dry: low heat- Do not iron- Do not drycleanEU representative: HONSON VENTURES LIMITED, gpsr@honsonventures.com, 3, Gnaftis House flat 102, Limassol, Mesa Geitonia, 4003, CY Product information: Gildan 18000, 2 year warranty in EU and Northern Ireland as per Directive 1999/44/EC Warnings, Hazard: Made in Nicaragua, For adults Care instructions: Machine wash: cold (max 30C or 90F), Non-chlorine: bleach as needed, Tumble dry: low heat, Do not iron, Do not dryclean
-  Updated: 2026-10-16T20:44:36Z
+  Updated: 2026-12-17T00:16:59Z
   Vendor: Printify
   Product Type: Sweatshirt
   Availability: Available
@@ -2546,40 +2546,40 @@
 ## Collections
 
 - [Books, Electronics, Music, & Art](https://tcou.net/collections/frontpage): This collection celebrates imagination, learning, creativity, and meaningful ways to relax and reconnect. TCoU shares books, art, music, and selected electronics that can help shoppers explore new ideas, spend time creatively, enjoy a story, or simply add a little inspiration to the day. Also, some TCoU books are currently purchased through Amazon and may also appear in the Amazon Best Finds collection. NOTE: Amazon  Notice Products with titles beginning with “x-Amazon Best Finds” are part of our curated Amazon Best Finds selection. As an Amazon Associate, TCoU earns a small  from qualifying purchases for the referral, at no additional cost to you.
-  Updated: 2026-12-06T18:30:10Z
+  Updated: 2026-12-16T15:57:30Z
   Total Products: 30
 - [Jewelry, Bags & Accessories](https://tcou.net/collections/tcou-collection-to-take-care-of-you-fun-accessories): Accessories can carry meaning, express personality and turn an everyday outfit into something personal. TCoU shares jewelry, bags and accessories that range from simple and practical to colorful, symbolic and fun. Many pieces feature hearts, hope, nature and other reminders connected to kindness and caring for yourself and others. NOTE: Amazon  Notice Products with titles beginning with “x-Amazon Best Finds” are part of our curated Amazon Best Finds selection. As an Amazon Associate, TCoU earns a small  from qualifying purchases for the referral, at no additional cost to you.
-  Updated: 2026-12-04T21:55:40Z
-  Total Products: 95
+  Updated: 2026-12-16T15:57:30Z
+  Total Products: 96
 - [Wearing Apparel](https://tcou.net/collections/tcou-take-care-of-you-company-fun-wearing-apparel): What we wear can offer comfort, express personality and carry a message that matters. The TCoU Wearing Apparel collection includes everyday clothing, inspirational designs and fun styles for different ages and preferences. From kindness reminders to comfortable basics and seasonal favorites, these pieces are selected to help shoppers feel comfortable, confident, sometimes a little sassy, and authentically themselves. NOTE: Amazon  Notice Products with titles beginning with “x-Amazon Best Finds” are part of our curated Amazon Best Finds selection. As an Amazon Associate, TCoU earns a small  from qualifying purchases for the referral, at no additional cost to you.
-  Updated: 2026-12-04T21:55:36Z
+  Updated: 2026-12-16T15:57:30Z
   Total Products: 143
 - [x-Amazon Best Finds](https://tcou.net/collections/tcou-x-amazon-best-finds): TCoU Amazon Best Finds features products selected to save shoppers time and make it easier to discover useful, thoughtful and enjoyable items available through Amazon. We look for products that support self-care, simplify everyday tasks, make practical gifts or add a little comfort and fun to life. We try to balance our TCoU collections with some of the Amazon Best Finds we think will support our values.  Disclosure: As an Amazon Associate, TCoU earns from qualifying purchases. TCoU may receive a small  when you purchase through links on this page as a referral, at no additional cost to you. Product prices and availability are determined by Amazon and may change.
-  Updated: 2026-12-06T18:34:54Z
+  Updated: 2026-12-16T15:57:31Z
   Total Products: 90
 - [Gifts, Wellness, Travel, & Fun](https://tcou.net/collections/tcou-take-care-of-you-fun-things-for-kids): This collection brings together products that encourage care, comfort, enjoyment, fitness, and connection. TCoU shares these items to help shoppers find thoughtful gifts, support everyday wellness, make travel a little easier or simply add something useful and fun to life. It is a flexible collection for treating yourself or remembering someone special. NOTE: Amazon  Notice Products with titles beginning with “x-Amazon Best Finds” are part of our curated Amazon Best Finds selection. As an Amazon Associate, TCoU earns a small  from qualifying purchases for the referral, at no additional cost to you.
-  Updated: 2026-12-06T18:32:50Z
+  Updated: 2026-12-16T15:57:31Z
   Total Products: 92
 - [*TCoU Signature Collection](https://tcou.net/collections/tcou-products-unique-limited): The TCoU Signature Collection brings together products created to reflect the heart of Take Care of You. Each piece is meant to serve as a small reminder that kindness includes you, self-care matters, and hope can be carried into everyday life. Whether you are choosing something for yourself or giving encouragement to someone else, these products share messages designed to inspire, comfort and connect.
-  Updated: 2026-12-03T20:32:09Z
+  Updated: 2026-12-16T15:57:31Z
   Total Products: 52
 - [Home, Kitchen, Pet Things, & Decorations](https://tcou.net/collections/tcou-fun-home-decor-items): Home should be a place where you can feel comfortable, cared for, and free to enjoy the small things. This collection includes useful, decorative and lighthearted products for the home, kitchen and the pets who share our lives. TCoU selects these items to help make everyday spaces more welcoming, practical and personal. NOTE: Amazon  Notice Products with titles beginning with “x-Amazon Best Finds” are part of our curated Amazon Best Finds selection. As an Amazon Associate, TCoU earns a small  from qualifying purchases for the referral, at no additional cost to you.
-  Updated: 2026-12-06T18:34:54Z
+  Updated: 2026-12-16T15:57:31Z
   Total Products: 40
 - [SNAP JEWELRY](https://tcou.net/collections/tcou-fun-snap-jewelry): Get your favorite "Snap Button Jewelry" and start your snap button collection.Mix and match your buttons and use them interchangeably across different snap jewelry pieces.Make a statement with your hand-picked snap buttons every day! Snap buttons are sold by the piece or, in some cases, in sets. Make sure you pick a button size that fits your jewelry (12mm (small), 18mm (medium), 2mm (large)). Some jewelry will fit both 18mm and 20mm; check jewelry specs.
-  Updated: 2026-11-25T19:08:47Z
+  Updated: 2026-12-16T15:57:31Z
   Total Products: 38
 - [POS-items](https://tcou.net/collections/pos-items): Live Shows Items
-  Updated: 2026-02-17T21:13:17Z
+  Updated: 2026-12-16T15:57:31Z
   Total Products: 11
 - [Bundles](https://tcou.net/collections/bundles): TCoU Bundles combine complementary products into convenient, thoughtful sets. They are designed to make gifting easier, support a particular self-care or wellness purpose, or bring several related items together in one coordinated package. Bundle products may be selected from different TCoU collections to create a complete experience. We also try to maximize the buyers savings by keeping in mind the TCoU offers and discounts. What you’ll find in this collection: Self-Care Bundles - Kindness and Encouragement Bundles - TCoU Signature Product Bundles - Jewelry and Accessory Sets - Apparel and Gift Combinations - Wellness and Relaxation Sets - Holiday and Special-Occasion Bundles - Limited and Seasonal Bundles
-  Updated: 2026-10-16T20:49:28Z
+  Updated: 2026-12-16T15:57:31Z
   Total Products: 2
 - [Bracelets](https://tcou.net/collections/bracelets): Explore stone, beaded, heart, and signature bracelets at TCoU.
-  Updated: 2026-12-04T13:00:44Z
+  Updated: 2026-12-16T15:57:31Z
   Total Products: 34
 - [Kindness Includes You](https://tcou.net/collections/kindness-includes-you): Celebrate World Kindness Day on November 13 with TCoU kindness mugs and self-care T-shirts. Kindness includes you.
-  Updated: 2026-12-04T21:55:40Z
+  Updated: 2026-12-16T15:57:31Z
   Total Products: 24
 
 ## Blogs
