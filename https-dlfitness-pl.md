@@ -6,7 +6,7 @@
 - Timezone: Europe/Warsaw
 - Created At: 2026-07-25T12:17:20Z
 - Contact Email: rzannywieslaw@interia.pl
-- Updated At: 2026-12-11T01:31:14.413Z
+- Updated At: 2026-12-18T01:43:22.601Z
 
 ## Products
 
@@ -38,13 +38,6 @@
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1056/8050/3124/files/IMG_8805.png?v=1791188876
   Price: 2900,00 zł PLN
-- [Bieżnia ArtSport 22 km/h – Nachylenie 22% | DL Fitness](https://dlfitness.pl/products/bieznia-artsport-22-km-h-22-nachylenia-skladana-do-domu): Bieżnia ArtSport 22 km/h z automatycznym nachyleniem do 22%. Składana konstrukcja do domu, szeroki pas biegowy i komfortowy trening. Sprawdź ofertę!
-  Updated: 2026-12-07T12:04:26Z
-  Vendor: ArtSport
-  Product Type: 
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/1056/8050/3124/files/IMG_8779.jpg?v=1791190015
-  Price: 2800,00 zł PLN
 - [Orbitrek FINNLO Ellypsis E3000 używany | DL Fitness](https://dlfitness.pl/products/orbitrek-finnlo-e3000): Używany orbitrek FINNLO Ellypsis E3000 za 1500 zł. Podświetlany wyświetlacz i czujniki pulsu. Odbiór w Wolsztynie, możliwy dowóz. Sprawdź!
   Updated: 2026-11-19T09:54:46Z
   Vendor: DL
@@ -53,19 +46,19 @@
   Image: https://cdn.shopify.com/s/files/1/1056/8050/3124/files/IMG_9161.png?v=1795081874
   Price: 1700,00 zł PLN
 - [Orbitrek treningowy | DL Fitness](https://dlfitness.pl/products/orbitrek-treningowy): Orbitrek treningowy w bardzo dobrym stanie. Wygodne pedały, ruchome uchwyty i komputer z wyświetlaczem. Idealny do ćwiczeń w domu.
-  Updated: 2026-11-23T10:08:02Z
+  Updated: 2026-12-16T17:08:46Z
   Vendor: DL
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1056/8050/3124/files/xxxxorxxxx.png?v=1795428297
-  Price: 350,00 zł PLN
+  Price: 400,00 zł PLN
 - [Bieżnia elektryczna Christopeit 12 km/h | DL Fitness](https://dlfitness.pl/products/bieznia-elektryczna-christopeit-12-kmh): Bieżnia elektryczna Christopeit 12 km/h z ręczną regulacją nachylenia. Idealna do chodzenia i biegania w domu. Sprawdź ofertę DL Fitness.
-  Updated: 2026-11-27T21:46:51Z
+  Updated: 2026-12-14T08:45:44Z
   Vendor: Christopeit
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1056/8050/3124/files/IMG_9407.png?v=1795772531
-  Price: 750,00 zł PLN
+  Price: 800,00 zł PLN
 - [Bieżnia U.N.O. SpeedMaster 1.8 – 18 km/h, 15% | DL Fitness](https://dlfitness.pl/products/bieznia-uno-speedmaster-18-kmh-15): Bieżnia elektryczna U.N.O. SpeedMaster 1.8, prędkość 18 km/h, automatyczne nachylenie 15% i składana konstrukcja. Sprawdź ofertę DL Fitness.
   Updated: 2026-11-27T09:52:01Z
   Vendor: U.N.O. Fitness
@@ -87,13 +80,6 @@
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1056/8050/3124/files/IMG_9192.png?v=1795774148
   Price: 800,00 zł PLN
-- [INTEY Zestaw do Treningu Oporowego z Taśmami i Gumami Fitness – Taśmy Zawieszeniowe + 4 Mini Bandy](https://dlfitness.pl/products/ntey-zestaw-do-treningu-oporowego-tasmy-i-gumy): Zestaw treningowy INTEY: regulowane taśmy zawieszeniowe z karabińczykami, 4 gumy oporowe mini band oraz woreczek. Trenuj całe ciało w domu i w podróży!
-  Updated: 2026-12-09T18:25:32Z
-  Vendor: DL
-  Product Type: 
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/1056/8050/3124/files/IMG_9532.webp?v=1796839685
-  Price: 120,00 zł PLN
 - [Profesjonalna brama treningowa Power Rack z wyciągiem i drążkiem do podciągania](https://dlfitness.pl/products/power-rack-brama-treningowa): Nowa brama treningowa Power Rack z wyciągiem górnym i dolnym oraz drążkiem do podciągania. Solidna konstrukcja, idealna do domowej siłowni.  Fabrycznie nowy, w kartonie.
   Updated: 2026-12-09T18:33:26Z
   Vendor: DL
@@ -101,38 +87,55 @@
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1056/8050/3124/files/IMG_9500.jpg?v=1796840077
   Price: 1700,00 zł PLN
+- [Hantle żeliwne 2x10 kg – profesjonalny zestaw do treningu siłowego w domu](https://dlfitness.pl/products/hantle-zeliwne-regulowane-2x10-kg): Hantle żeliwne regulowane 2x10 kg (20 kg) z ryflowanymi gryfami i zaciskami gwintowanymi. Idealne do domowej siłowni. Sprawdź ofertę i zamów online!
+  Updated: 2026-12-16T04:32:29Z
+  Vendor: DL
+  Product Type: 
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/1056/8050/3124/files/IMG_9495.jpg?v=1796986162
+  Price: 150,00 zł PLN
+- [Bieżnia elektryczna Domyos 16 km/h | 10% automatyczny skos | Składana, do domu | DL Fitness](https://dlfitness.pl/products/bieznia-elektryczna-domyos-16kmh-skos-10): Bieżnia elektryczna Domyos z prędkością do 16 km/h i automatycznym skosem 10%. Sprawdź ofertę!
+  Updated: 2026-12-17T23:40:39Z
+  Vendor: DL
+  Product Type: 
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/1056/8050/3124/files/IMG_9132.jpg?v=1797506978
+  Price: 1600,00 zł PLN
 
 ## Collections
 
 - [Strona główna](https://dlfitness.pl/collections/frontpage)
-  Updated: 2026-12-09T18:11:42Z
-  Total Products: 10
+  Updated: 2026-12-17T11:40:12Z
+  Total Products: 11
 - [DL Model I](https://dlfitness.pl/collections/dl-model-i)
-  Updated: 2026-08-30T21:35:39Z
+  Updated: 2026-12-17T11:15:52Z
   Total Products: 0
 - [NOWE](https://dlfitness.pl/collections/nowe)
-  Updated: 2026-12-09T18:19:18Z
-  Total Products: 2
+  Updated: 2026-12-17T11:15:52Z
+  Total Products: 3
 - [Używane](https://dlfitness.pl/collections/uzywane)
-  Updated: 2026-12-07T12:04:27Z
-  Total Products: 10
+  Updated: 2026-12-17T11:40:12Z
+  Total Products: 11
 - [Bieżnie do mieszkania](https://dlfitness.pl/collections/bieznie-do-mieszkania): Bieżnie elektryczne do mieszkania – kompaktowe i składane modele do chodzenia i treningu w domu. Sprawdź dostępne bieżnie w DL Fitness.
-  Updated: 2026-11-30T23:57:27Z
-  Total Products: 7
+  Updated: 2026-12-17T11:40:12Z
+  Total Products: 8
 - [Bieżnie do chodzenia](https://dlfitness.pl/collections/bieznie-do-chodzenia): Bieżnie do chodzenia i marszu w domu. Sprawdź kompaktowe i składane bieżnie elektryczne dostępne w DL Fitness i wybierz model dla siebie.
-  Updated: 2026-11-30T23:57:27Z
-  Total Products: 6
+  Updated: 2026-12-17T11:40:12Z
+  Total Products: 7
 - [Bieżnie premium](https://dlfitness.pl/collections/bieznie-premium): Bieżnie premium i profesjonalne do intensywnego treningu. Sprawdź zaawansowane modele AsVIVA i wybierz bieżnię dopasowaną do swoich potrzeb.
-  Updated: 2026-12-07T12:04:27Z
+  Updated: 2026-12-17T11:15:53Z
   Total Products: 3
 - [Orbitreki](https://dlfitness.pl/collections/orbitreki-do-domu): Odkryj orbitreki do domu w DL Fitness! Nowe i używane modele w atrakcyjnych cenach. Popraw kondycję i trenuj całe ciało. Odbiór w Wolsztynie, możliwy dowóz.
-  Updated: 2026-11-23T10:08:00Z
+  Updated: 2026-12-17T11:15:53Z
   Total Products: 2
 - [Zestawy treningowe](https://dlfitness.pl/collections/zestawy-treningowe)
-  Updated: 2026-12-09T18:11:42Z
+  Updated: 2026-12-17T11:15:53Z
   Total Products: 1
 - [Klatki treningowe i bramy siłowe.](https://dlfitness.pl/collections/klatki-treningowe-i-bramy-silowe)
-  Updated: 2026-12-09T18:19:18Z
+  Updated: 2026-12-17T11:15:53Z
+  Total Products: 1
+- [Hantle](https://dlfitness.pl/collections/hantle)
+  Updated: 2026-12-17T11:15:53Z
   Total Products: 1
 
 ## Blogs
@@ -218,6 +221,18 @@
     Updated: 2026-12-09T18:23:32Z
     Author: DL Fitness
     Tags: artsport 22 km/h, bieganie w mieszkaniu, bieżnia, bieżnia elektryczna, opinie o bieżniach, sport, trening, wybór bieżni do mieszkania
+  - [Bieżnia elektryczna do mieszkania CardioStrong TR70i - zalety](https://dlfitness.pl/blogs/aktualnosci/bieznia-elektryczna-do-mieszkania-cardiostrong-tr70i-zalety): Bieżnia elektryczna do mieszkania CardioStrong TR70i - zalety
+    Updated: 2026-12-11T09:01:03Z
+    Author: DL Fitness
+    Tags: bieżnia, bieżnia elektryczna, cardio, opinie cardiostrong tr70i, recenzje sprzętu, trening, trening cardio, zalety bieżni elektrycznej
+  - [Bieżnia elektryczna AsVIVA: najlepsza do mieszkania i biura](https://dlfitness.pl/blogs/aktualnosci/bieznia-elektryczna-asviva-najlepsza-do-mieszkania-i-biura): Bieżnia elektryczna AsVIVA: najlepsza do mieszkania i biura
+    Updated: 2026-12-14T09:01:07Z
+    Author: DL Fitness
+    Tags: bieżnia, bieżnia do biura, bieżnia elektryczna, fitness, najlepsze bieżnie do mieszkania, sprzęt do ćwiczeń, trening, zdrowy styl życia
+  - [Bieżnia do mieszkania U.N.O. Fitness SpeedMaster 1.8 – opinie](https://dlfitness.pl/blogs/aktualnosci/bieznia-do-mieszkania-u-n-o-fitness-speedmaster-1-8-opinie): Bieżnia do mieszkania U.N.O. Fitness SpeedMaster 1.8 – opinie
+    Updated: 2026-12-16T09:40:34Z
+    Author: DL Fitness
+    Tags: bieżnia, bieżnia speedmaster 1.8, fitness, opinie, opinie o bieżni, recenzje bieżni, sprzęt do ćwiczeń, u.n.o. fitness
 
 ## Store Pages
 
@@ -227,7 +242,7 @@
 ## Policies
 
 - [Privacy Policy](https://dlfitness.pl/policies/privacy-policy)
-  Updated: 2026-12-10T06:32:20Z
+  Updated: 2026-12-16T00:26:51Z
 - [Refund Policy](https://dlfitness.pl/policies/refund-policy)
   Updated: 2026-08-27T10:33:32Z
 - [Terms of Service](https://dlfitness.pl/policies/terms-of-service)
