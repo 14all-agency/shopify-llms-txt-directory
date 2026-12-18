@@ -6,12 +6,12 @@
 - Timezone: America/Los_Angeles
 - Created At: 2026-07-23T00:24:20Z
 - Contact Email: youngwilliambrandon15041992@gmail.com
-- Updated At: 2026-12-10T01:53:09.247Z
+- Updated At: 2026-12-18T01:22:21.888Z
 
 ## Products
 
 - [FernPaperCo™ Bristol Armchair - Dahlia | Premium Home & Lifestyle](https://fernpaperco.shop/products/bristol-armchair-dahlia): Shop the authentic FernPaperCo™ Bristol Armchair - Dahlia. Crafted with exceptional quality, timeless design, and unmatched style. Order now from Cloverpap...
-  Updated: 2026-10-03T07:51:28Z
+  Updated: 2026-12-17T07:30:21Z
   Vendor: FernPaperCo™
   Product Type: Furniture > Chairs & Seating
   Availability: Available
@@ -23,7 +23,7 @@
     Availability: Available
     Price: $945.00 USD
 - [FernPaperCo™ Bristol Armchair - Ditsy Dahlia Navy](https://fernpaperco.shop/products/bristol-armchair-ditsy-dahlia-navy): Shop the authentic FernPaperCo™ Bristol Armchair - Ditsy Dahlia Navy. Crafted with exceptional quality, timeless design, and unmatched style. Order now fro...
-  Updated: 2026-10-03T07:51:28Z
+  Updated: 2026-12-17T07:30:21Z
   Vendor: FernPaperCo™
   Product Type: Furniture > Chairs & Seating
   Availability: Available
@@ -35,7 +35,7 @@
     Availability: Available
     Price: $945.00 USD
 - [FernPaperCo™ Bristol Armchair - Climbing Vines](https://fernpaperco.shop/products/bristol-armchair-climbing-vines): Shop the authentic FernPaperCo™ Bristol Armchair - Climbing Vines. Crafted with exceptional quality, timeless design, and unmatched style. Order now from C...
-  Updated: 2026-10-03T07:51:29Z
+  Updated: 2026-12-17T07:30:21Z
   Vendor: FernPaperCo™
   Product Type: Furniture > Chairs & Seating
   Availability: Available
@@ -47,7 +47,7 @@
     Availability: Available
     Price: $945.00 USD
 - [FernPaperCo™ Bristol Armchair - Pomegranate](https://fernpaperco.shop/products/bristol-armchair-pomegranate): Shop the authentic FernPaperCo™ Bristol Armchair - Pomegranate. Crafted with exceptional quality, timeless design, and unmatched style. Order now from Clov...
-  Updated: 2026-10-03T07:51:29Z
+  Updated: 2026-12-17T07:30:22Z
   Vendor: FernPaperCo™
   Product Type: Furniture > Chairs & Seating
   Availability: Available
@@ -59,7 +59,7 @@
     Availability: Available
     Price: $945.00 USD
 - [FernPaperCo™ Bristol Armchair - Ditsy Dahlia Burgundy](https://fernpaperco.shop/products/bristol-armchair-ditsy-dahlia-burgundy): Shop the authentic FernPaperCo™ Bristol Armchair - Ditsy Dahlia Burgundy. Crafted with exceptional quality, timeless design, and unmatched style. Order now...
-  Updated: 2026-10-03T07:51:29Z
+  Updated: 2026-12-17T07:30:22Z
   Vendor: FernPaperCo™
   Product Type: Furniture > Chairs & Seating
   Availability: Available
@@ -71,7 +71,7 @@
     Availability: Available
     Price: $945.00 USD
 - [FernPaperCo™ Bristol Armchair - Garden Party](https://fernpaperco.shop/products/bristol-armchair-garden-party): Shop the authentic FernPaperCo™ Bristol Armchair - Garden Party. Crafted with exceptional quality, timeless design, and unmatched style. Order now from Clo...
-  Updated: 2026-10-03T07:51:29Z
+  Updated: 2026-12-17T07:30:22Z
   Vendor: FernPaperCo™
   Product Type: Furniture > Chairs & Seating
   Availability: Available
@@ -83,7 +83,7 @@
     Availability: Available
     Price: $945.00 USD
 - [FernPaperCo™ Bristol Armchair - Menagerie | Premium Home & Lifestyle](https://fernpaperco.shop/products/bristol-armchair-menagerie): Shop the authentic FernPaperCo™ Bristol Armchair - Menagerie. Crafted with exceptional quality, timeless design, and unmatched style. Order now from Clover...
-  Updated: 2026-10-03T07:51:29Z
+  Updated: 2026-12-17T07:30:23Z
   Vendor: FernPaperCo™
   Product Type: Furniture > Chairs & Seating
   Availability: Available
@@ -95,7 +95,7 @@
     Availability: Available
     Price: $945.00 USD
 - [FernPaperCo™ Bristol Armchair - Willowberry](https://fernpaperco.shop/products/bristol-armchair-willowberry): Shop the authentic FernPaperCo™ Bristol Armchair - Willowberry. Crafted with exceptional quality, timeless design, and unmatched style. Order now from Clov...
-  Updated: 2026-10-03T07:51:29Z
+  Updated: 2026-12-17T07:30:23Z
   Vendor: FernPaperCo™
   Product Type: Furniture > Chairs & Seating
   Availability: Available
@@ -107,7 +107,7 @@
     Availability: Available
     Price: $945.00 USD
 - [FernPaperCo™ Bristol Armchair - Strawberry Fields](https://fernpaperco.shop/products/bristol-armchair-strawberry-fields): Shop the authentic FernPaperCo™ Bristol Armchair - Strawberry Fields. Crafted with exceptional quality, timeless design, and unmatched style. Order now fro...
-  Updated: 2026-10-03T07:51:29Z
+  Updated: 2026-12-17T07:30:23Z
   Vendor: FernPaperCo™
   Product Type: Furniture > Chairs & Seating
   Availability: Available
@@ -119,7 +119,7 @@
     Availability: Available
     Price: $945.00 USD
 - [FernPaperCo™ Bristol Armchair - Delphine | Premium Home & Lifestyle](https://fernpaperco.shop/products/bristol-armchair-delphine): Shop the authentic FernPaperCo™ Bristol Armchair - Delphine. Crafted with exceptional quality, timeless design, and unmatched style. Order now from Cloverp...
-  Updated: 2026-10-03T07:51:30Z
+  Updated: 2026-12-17T07:30:23Z
   Vendor: FernPaperCo™
   Product Type: Furniture > Chairs & Seating
   Availability: Available
@@ -131,7 +131,7 @@
     Availability: Available
     Price: $945.00 USD
 - [FernPaperCo™ Bristol Armchair - Gracie | Premium Home & Lifestyle](https://fernpaperco.shop/products/bristol-armchair-gracie): Shop the authentic FernPaperCo™ Bristol Armchair - Gracie. Crafted with exceptional quality, timeless design, and unmatched style. Order now from Cloverpap...
-  Updated: 2026-10-03T07:51:30Z
+  Updated: 2026-12-17T07:30:24Z
   Vendor: FernPaperCo™
   Product Type: Furniture > Chairs & Seating
   Availability: Available
@@ -143,7 +143,7 @@
     Availability: Available
     Price: $945.00 USD
 - [FernPaperCo™ Bristol Armchair - Aviary | Premium Home & Lifestyle](https://fernpaperco.shop/products/bristol-armchair-aviary): Shop the authentic FernPaperCo™ Bristol Armchair - Aviary. Crafted with exceptional quality, timeless design, and unmatched style. Order now from Cloverpap...
-  Updated: 2026-10-03T07:51:30Z
+  Updated: 2026-12-17T07:30:24Z
   Vendor: FernPaperCo™
   Product Type: Furniture > Chairs & Seating
   Availability: Available
@@ -155,7 +155,7 @@
     Availability: Available
     Price: $945.00 USD
 - [FernPaperCo™ Bristol Armchair - Garden Party Blue](https://fernpaperco.shop/products/bristol-armchair-garden-party-blue): Shop the authentic FernPaperCo™ Bristol Armchair - Garden Party Blue. Crafted with exceptional quality, timeless design, and unmatched style. Order now fro...
-  Updated: 2026-10-03T07:51:30Z
+  Updated: 2026-12-17T07:30:24Z
   Vendor: FernPaperCo™
   Product Type: Furniture > Chairs & Seating
   Availability: Available
@@ -167,14 +167,14 @@
     Availability: Available
     Price: $945.00 USD
 - [FernPaperCo™ Edie Slipper Chair - Gracie | Premium Home & Lifestyle](https://fernpaperco.shop/products/edie-slipper-chair-gracie): Shop the authentic FernPaperCo™ Edie Slipper Chair - Gracie. Crafted with exceptional quality, timeless design, and unmatched style. Order now from Cloverp...
-  Updated: 2026-10-03T07:51:30Z
+  Updated: 2026-12-17T07:30:25Z
   Vendor: FernPaperCo™
   Product Type: Furniture > Chairs & Seating
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0674/8861/2439/files/FRN022-GC-01.jpg?v=1790155783
   Price: $715.50 USD
 - [FernPaperCo™ Bristol Armchair - Hawthorne | Premium Home & Lifestyle](https://fernpaperco.shop/products/bristol-armchair-hawthorne): Shop the authentic FernPaperCo™ Bristol Armchair - Hawthorne. Crafted with exceptional quality, timeless design, and unmatched style. Order now from Clover...
-  Updated: 2026-10-03T07:51:30Z
+  Updated: 2026-12-17T07:30:25Z
   Vendor: FernPaperCo™
   Product Type: Furniture > Chairs & Seating
   Availability: Available
@@ -186,7 +186,7 @@
     Availability: Available
     Price: $945.00 USD
 - [FernPaperCo™ Bristol Armchair - Peacock | Premium Home & Lifestyle](https://fernpaperco.shop/products/bristol-armchair-peacock): Shop the authentic FernPaperCo™ Bristol Armchair - Peacock. Crafted with exceptional quality, timeless design, and unmatched style. Order now from Cloverpa...
-  Updated: 2026-10-03T07:51:30Z
+  Updated: 2026-12-17T07:30:25Z
   Vendor: FernPaperCo™
   Product Type: Furniture > Chairs & Seating
   Availability: Available
@@ -198,49 +198,49 @@
     Availability: Available
     Price: $945.00 USD
 - [FernPaperCo™ Edie Slipper Chair - Climbing Vines](https://fernpaperco.shop/products/edie-slipper-chair-climbing-vines): Shop the authentic FernPaperCo™ Edie Slipper Chair - Climbing Vines. Crafted with exceptional quality, timeless design, and unmatched style. Order now from...
-  Updated: 2026-10-03T07:51:30Z
+  Updated: 2026-12-17T07:30:25Z
   Vendor: FernPaperCo™
   Product Type: Furniture > Chairs & Seating
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0674/8861/2439/files/FRN022-CVG-01.jpg?v=1790155788
   Price: $715.50 USD
 - [FernPaperCo™ Edie Slipper Chair - Peacock | Premium Home & Lifestyle](https://fernpaperco.shop/products/edie-slipper-chair-peacock): Shop the authentic FernPaperCo™ Edie Slipper Chair - Peacock. Crafted with exceptional quality, timeless design, and unmatched style. Order now from Clover...
-  Updated: 2026-10-03T07:51:31Z
+  Updated: 2026-12-17T07:30:26Z
   Vendor: FernPaperCo™
   Product Type: Furniture > Chairs & Seating
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0674/8861/2439/files/FRN022-PBW-01.jpg?v=1790155790
   Price: $715.50 USD
 - [FernPaperCo™ Edie Slipper Chair - Ditsy Dahlia Navy](https://fernpaperco.shop/products/edie-slipper-chair-ditsy-dahlia-navy): Shop the authentic FernPaperCo™ Edie Slipper Chair - Ditsy Dahlia Navy. Crafted with exceptional quality, timeless design, and unmatched style. Order now f...
-  Updated: 2026-10-03T07:51:31Z
+  Updated: 2026-12-17T07:30:26Z
   Vendor: FernPaperCo™
   Product Type: Furniture > Chairs & Seating
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0674/8861/2439/files/FRN022-DDN-01.jpg?v=1790155791
   Price: $715.50 USD
 - [FernPaperCo™ Edie Slipper Chair - Garden Party](https://fernpaperco.shop/products/edie-slipper-chair-garden-party): Shop the authentic FernPaperCo™ Edie Slipper Chair - Garden Party. Crafted with exceptional quality, timeless design, and unmatched style. Order now from C...
-  Updated: 2026-10-03T07:51:31Z
+  Updated: 2026-12-17T07:30:26Z
   Vendor: FernPaperCo™
   Product Type: Furniture > Chairs & Seating
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0674/8861/2439/files/FRN022-GP-01.jpg?v=1790155793
   Price: $715.50 USD
 - [FernPaperCo™ Edie Slipper Chair - Strawberry Fields](https://fernpaperco.shop/products/edie-slipper-chair-strawberry-fields): Shop the authentic FernPaperCo™ Edie Slipper Chair - Strawberry Fields. Crafted with exceptional quality, timeless design, and unmatched style. Order now f...
-  Updated: 2026-10-03T07:51:31Z
+  Updated: 2026-12-17T07:30:26Z
   Vendor: FernPaperCo™
   Product Type: Furniture > Chairs & Seating
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0674/8861/2439/files/FRN022-SFB-01.jpg?v=1790155795
   Price: $715.50 USD
 - [FernPaperCo™ Edie Slipper Chair - Willowberry](https://fernpaperco.shop/products/edie-slipper-chair-willowberry): Shop the authentic FernPaperCo™ Edie Slipper Chair - Willowberry. Crafted with exceptional quality, timeless design, and unmatched style. Order now from Cl...
-  Updated: 2026-10-03T07:51:31Z
+  Updated: 2026-12-17T07:30:27Z
   Vendor: FernPaperCo™
   Product Type: Furniture > Chairs & Seating
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0674/8861/2439/files/FRN022-WN-01.jpg?v=1790155796
   Price: $715.50 USD
 - [FernPaperCo™ Bristol Armchair - Bramble | Premium Home & Lifestyle](https://fernpaperco.shop/products/bristol-armchair-bramble): Shop the authentic FernPaperCo™ Bristol Armchair - Bramble. Crafted with exceptional quality, timeless design, and unmatched style. Order now from Cloverpa...
-  Updated: 2026-10-03T07:51:31Z
+  Updated: 2026-12-17T07:30:27Z
   Vendor: FernPaperCo™
   Product Type: Furniture > Chairs & Seating
   Availability: Available
@@ -252,21 +252,21 @@
     Availability: Available
     Price: $945.00 USD
 - [FernPaperCo™ Edie Slipper Chair - Menagerie](https://fernpaperco.shop/products/edie-slipper-chair-menagerie): Shop the authentic FernPaperCo™ Edie Slipper Chair - Menagerie. Crafted with exceptional quality, timeless design, and unmatched style. Order now from Clov...
-  Updated: 2026-10-03T07:51:31Z
+  Updated: 2026-12-17T07:30:27Z
   Vendor: FernPaperCo™
   Product Type: Furniture > Chairs & Seating
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0674/8861/2439/files/FRN022-MB-01.jpg?v=1790155800
   Price: $715.50 USD
 - [FernPaperCo™ Edie Slipper Chair - Garden Party Blue](https://fernpaperco.shop/products/edie-slipper-chair-garden-party-blue): Shop the authentic FernPaperCo™ Edie Slipper Chair - Garden Party Blue. Crafted with exceptional quality, timeless design, and unmatched style. Order now f...
-  Updated: 2026-10-03T07:51:32Z
+  Updated: 2026-12-17T07:30:28Z
   Vendor: FernPaperCo™
   Product Type: Furniture > Chairs & Seating
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0674/8861/2439/files/FRN022-GPB-01.jpg?v=1790155802
   Price: $715.50 USD
 - [FernPaperCo™ Bristol Armchair - Peonies | Premium Home & Lifestyle](https://fernpaperco.shop/products/bristol-armchair-peonies): Shop the authentic FernPaperCo™ Bristol Armchair - Peonies. Crafted with exceptional quality, timeless design, and unmatched style. Order now from Cloverpa...
-  Updated: 2026-10-03T07:51:32Z
+  Updated: 2026-12-17T07:30:28Z
   Vendor: FernPaperCo™
   Product Type: Furniture > Chairs & Seating
   Availability: Available
@@ -278,175 +278,175 @@
     Availability: Available
     Price: $945.00 USD
 - [FernPaperCo™ Edie Slipper Chair - Bramble | Premium Home & Lifestyle](https://fernpaperco.shop/products/edie-slipper-chair-bramble): Shop the authentic FernPaperCo™ Edie Slipper Chair - Bramble. Crafted with exceptional quality, timeless design, and unmatched style. Order now from Clover...
-  Updated: 2026-10-03T07:51:32Z
+  Updated: 2026-12-17T07:30:28Z
   Vendor: FernPaperCo™
   Product Type: Furniture > Chairs & Seating
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0674/8861/2439/files/FRN022-BE-01.jpg?v=1790155805
   Price: $715.50 USD
 - [FernPaperCo™ Edie Slipper Chair - Dahlia | Premium Home & Lifestyle](https://fernpaperco.shop/products/edie-slipper-chair-dahlia): Shop the authentic FernPaperCo™ Edie Slipper Chair - Dahlia. Crafted with exceptional quality, timeless design, and unmatched style. Order now from Cloverp...
-  Updated: 2026-10-03T07:51:32Z
+  Updated: 2026-12-17T07:30:28Z
   Vendor: FernPaperCo™
   Product Type: Furniture > Chairs & Seating
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0674/8861/2439/files/FRN022-DM-01.jpg?v=1790155807
   Price: $715.50 USD
 - [FernPaperCo™ Edie Slipper Chair - Pomegranate](https://fernpaperco.shop/products/edie-slipper-chair-pomegranate): Shop the authentic FernPaperCo™ Edie Slipper Chair - Pomegranate. Crafted with exceptional quality, timeless design, and unmatched style. Order now from Cl...
-  Updated: 2026-10-03T07:51:32Z
+  Updated: 2026-12-17T07:30:29Z
   Vendor: FernPaperCo™
   Product Type: Furniture > Chairs & Seating
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0674/8861/2439/files/FRN022-PB-01.jpg?v=1790155809
   Price: $715.50 USD
 - [FernPaperCo™ Edie Slipper Chair - Hawthorne](https://fernpaperco.shop/products/edie-slipper-chair-hawthorne): Shop the authentic FernPaperCo™ Edie Slipper Chair - Hawthorne. Crafted with exceptional quality, timeless design, and unmatched style. Order now from Clov...
-  Updated: 2026-10-03T07:51:32Z
+  Updated: 2026-12-17T07:30:29Z
   Vendor: FernPaperCo™
   Product Type: Furniture > Chairs & Seating
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0674/8861/2439/files/FRN022-HM-01.jpg?v=1790155810
   Price: $715.50 USD
 - [FernPaperCo™ Bea Ottoman - Gracie | Premium Home & Lifestyle](https://fernpaperco.shop/products/bea-ottoman-gracie): Shop the authentic FernPaperCo™ Bea Ottoman - Gracie. Crafted with exceptional quality, timeless design, and unmatched style. Order now from FernPaperCo™...
-  Updated: 2026-10-03T07:51:32Z
+  Updated: 2026-12-17T07:30:29Z
   Vendor: FernPaperCo™
   Product Type: Furniture > Chairs & Seating
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0674/8861/2439/files/FRN024-GC-01.jpg?v=1790155812
   Price: $337.50 USD
 - [FernPaperCo™ Bea Ottoman - Home Sweet Home](https://fernpaperco.shop/products/bea-ottoman-home-sweet-home): Shop the authentic FernPaperCo™ Bea Ottoman - Home Sweet Home. Crafted with exceptional quality, timeless design, and unmatched style. Order now from Clove...
-  Updated: 2026-10-03T07:51:33Z
+  Updated: 2026-12-17T07:30:29Z
   Vendor: FernPaperCo™
   Product Type: Furniture > Chairs & Seating
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0674/8861/2439/files/FRN024-HSH-01.jpg?v=1790155814
   Price: $337.50 USD
 - [FernPaperCo™ Edie Slipper Chair - Peonies | Premium Home & Lifestyle](https://fernpaperco.shop/products/edie-slipper-chair-peonies): Shop the authentic FernPaperCo™ Edie Slipper Chair - Peonies. Crafted with exceptional quality, timeless design, and unmatched style. Order now from Clover...
-  Updated: 2026-10-03T07:51:33Z
+  Updated: 2026-12-17T07:30:30Z
   Vendor: FernPaperCo™
   Product Type: Furniture > Chairs & Seating
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0674/8861/2439/files/FRN022-PE-01.jpg?v=1790155816
   Price: $715.50 USD
 - [FernPaperCo™ Bea Ottoman - Lottie | Premium Home & Lifestyle](https://fernpaperco.shop/products/bea-ottoman-lottie): Shop the authentic FernPaperCo™ Bea Ottoman - Lottie. Crafted with exceptional quality, timeless design, and unmatched style. Order now from FernPaperCo™...
-  Updated: 2026-10-03T07:51:33Z
+  Updated: 2026-12-17T07:30:30Z
   Vendor: FernPaperCo™
   Product Type: Furniture > Chairs & Seating
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0674/8861/2439/files/FRN024-LS-01.jpg?v=1790155818
   Price: $337.50 USD
 - [FernPaperCo™ Edie Slipper Chair - Ditsy Dahlia Burgundy](https://fernpaperco.shop/products/edie-slipper-chair-ditsy-dahlia-burgundy): Shop the authentic FernPaperCo™ Edie Slipper Chair - Ditsy Dahlia Burgundy. Crafted with exceptional quality, timeless design, and unmatched style. Order n...
-  Updated: 2026-10-03T07:51:33Z
+  Updated: 2026-12-17T07:30:30Z
   Vendor: FernPaperCo™
   Product Type: Furniture > Chairs & Seating
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0674/8861/2439/files/FRN022-DDB-01.jpg?v=1790155820
   Price: $715.50 USD
 - [FernPaperCo™ Edie Slipper Chair - Delphine](https://fernpaperco.shop/products/edie-slipper-chair-delphine): Shop the authentic FernPaperCo™ Edie Slipper Chair - Delphine. Crafted with exceptional quality, timeless design, and unmatched style. Order now from Clove...
-  Updated: 2026-10-03T07:51:33Z
+  Updated: 2026-12-17T07:30:31Z
   Vendor: FernPaperCo™
   Product Type: Furniture > Chairs & Seating
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0674/8861/2439/files/FRN022-DS-01.jpg?v=1790155822
   Price: $715.50 USD
 - [FernPaperCo™ Surrey Dining Bench - Climbing Vines](https://fernpaperco.shop/products/surrey-dining-bench-climbing-vines): Shop the authentic FernPaperCo™ Surrey Dining Bench - Climbing Vines. Crafted with exceptional quality, timeless design, and unmatched style. Order now fro...
-  Updated: 2026-10-03T07:51:33Z
+  Updated: 2026-12-17T07:30:31Z
   Vendor: FernPaperCo™
   Product Type: Furniture > Chairs & Seating
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0674/8861/2439/files/FRN021-CVG-01.jpg?v=1790155825
   Price: $630.00 USD
 - [FernPaperCo™ Surrey Dining Bench - Dahlia | Premium Home & Lifestyle](https://fernpaperco.shop/products/surrey-dining-bench-dahlia): Shop the authentic FernPaperCo™ Surrey Dining Bench - Dahlia. Crafted with exceptional quality, timeless design, and unmatched style. Order now from Clover...
-  Updated: 2026-10-03T07:51:33Z
+  Updated: 2026-12-17T07:30:31Z
   Vendor: FernPaperCo™
   Product Type: Furniture > Chairs & Seating
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0674/8861/2439/files/FRN021-DM-01.jpg?v=1790155827
   Price: $630.00 USD
 - [FernPaperCo™ Surrey Dining Bench - Ditsy Dahlia Burgundy](https://fernpaperco.shop/products/surrey-dining-bench-ditsy-dahlia-burgundy): Shop the authentic FernPaperCo™ Surrey Dining Bench - Ditsy Dahlia Burgundy. Crafted with exceptional quality, timeless design, and unmatched style. Order ...
-  Updated: 2026-10-03T07:51:34Z
+  Updated: 2026-12-17T07:30:31Z
   Vendor: FernPaperCo™
   Product Type: Furniture > Chairs & Seating
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0674/8861/2439/files/FRN021-DDB-01.jpg?v=1790155828
   Price: $630.00 USD
 - [FernPaperCo™ Surrey Dining Bench - Ditsy Dahlia Navy](https://fernpaperco.shop/products/surrey-dining-bench-ditsy-dahlia-navy): Shop the authentic FernPaperCo™ Surrey Dining Bench - Ditsy Dahlia Navy. Crafted with exceptional quality, timeless design, and unmatched style. Order now ...
-  Updated: 2026-10-03T07:51:34Z
+  Updated: 2026-12-17T07:30:32Z
   Vendor: FernPaperCo™
   Product Type: Furniture > Chairs & Seating
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0674/8861/2439/files/FRN021-DDN-01.jpg?v=1790155830
   Price: $630.00 USD
 - [FernPaperCo™ Surrey Dining Bench - Garden Party](https://fernpaperco.shop/products/surrey-dining-bench-garden-party): Shop the authentic FernPaperCo™ Surrey Dining Bench - Garden Party. Crafted with exceptional quality, timeless design, and unmatched style. Order now from ...
-  Updated: 2026-10-03T07:51:34Z
+  Updated: 2026-12-17T07:30:32Z
   Vendor: FernPaperCo™
   Product Type: Furniture > Chairs & Seating
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0674/8861/2439/files/FRN021-GP-01.jpg?v=1790155832
   Price: $630.00 USD
 - [FernPaperCo™ Surrey Dining Bench - Delphine](https://fernpaperco.shop/products/surrey-dining-bench-delphine): Shop the authentic FernPaperCo™ Surrey Dining Bench - Delphine. Crafted with exceptional quality, timeless design, and unmatched style. Order now from Clov...
-  Updated: 2026-10-03T07:51:34Z
+  Updated: 2026-12-17T07:30:32Z
   Vendor: FernPaperCo™
   Product Type: Furniture > Chairs & Seating
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0674/8861/2439/files/FRN021-DS-01.jpg?v=1790155834
   Price: $630.00 USD
 - [FernPaperCo™ Surrey Dining Bench - Peacock](https://fernpaperco.shop/products/surrey-dining-bench-peacock): Shop the authentic FernPaperCo™ Surrey Dining Bench - Peacock. Crafted with exceptional quality, timeless design, and unmatched style. Order now from Clove...
-  Updated: 2026-10-03T07:51:34Z
+  Updated: 2026-12-17T07:30:32Z
   Vendor: FernPaperCo™
   Product Type: Furniture > Chairs & Seating
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0674/8861/2439/files/FRN021-PBW-01.jpg?v=1790155836
   Price: $630.00 USD
 - [FernPaperCo™ Surrey Dining Bench - Aviary | Premium Home & Lifestyle](https://fernpaperco.shop/products/surrey-dining-bench-aviary): Shop the authentic FernPaperCo™ Surrey Dining Bench - Aviary. Crafted with exceptional quality, timeless design, and unmatched style. Order now from Clover...
-  Updated: 2026-10-03T07:51:34Z
+  Updated: 2026-12-17T07:30:33Z
   Vendor: FernPaperCo™
   Product Type: Furniture > Chairs & Seating
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0674/8861/2439/files/FRN021-ABC-01.jpg?v=1790155838
   Price: $630.00 USD
 - [FernPaperCo™ Surrey Dining Bench - Strawberry Fields](https://fernpaperco.shop/products/surrey-dining-bench-strawberry-fields): Shop the authentic FernPaperCo™ Surrey Dining Bench - Strawberry Fields. Crafted with exceptional quality, timeless design, and unmatched style. Order now ...
-  Updated: 2026-10-03T07:51:34Z
+  Updated: 2026-12-17T07:30:33Z
   Vendor: FernPaperCo™
   Product Type: Furniture > Chairs & Seating
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0674/8861/2439/files/FRN021-SFB-01.jpg?v=1790155840
   Price: $630.00 USD
 - [FernPaperCo™ Surrey Dining Bench - Gracie | Premium Home & Lifestyle](https://fernpaperco.shop/products/surrey-dining-bench-gracie): Shop the authentic FernPaperCo™ Surrey Dining Bench - Gracie. Crafted with exceptional quality, timeless design, and unmatched style. Order now from Clover...
-  Updated: 2026-10-03T07:51:34Z
+  Updated: 2026-12-17T07:30:33Z
   Vendor: FernPaperCo™
   Product Type: Furniture > Chairs & Seating
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0674/8861/2439/files/FRN021-GC-01.jpg?v=1790155841
   Price: $630.00 USD
 - [FernPaperCo™ Surrey Dining Bench - Garden Party Blue](https://fernpaperco.shop/products/surrey-dining-bench-garden-party-blue): Shop the authentic FernPaperCo™ Surrey Dining Bench - Garden Party Blue. Crafted with exceptional quality, timeless design, and unmatched style. Order now ...
-  Updated: 2026-10-03T07:51:35Z
+  Updated: 2026-12-17T07:30:34Z
   Vendor: FernPaperCo™
   Product Type: Furniture > Chairs & Seating
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0674/8861/2439/files/FRN021-GPB-01.jpg?v=1790155843
   Price: $630.00 USD
 - [FernPaperCo™ Surrey Dining Bench - Peonies](https://fernpaperco.shop/products/surrey-dining-bench-peonies): Shop the authentic FernPaperCo™ Surrey Dining Bench - Peonies. Crafted with exceptional quality, timeless design, and unmatched style. Order now from Clove...
-  Updated: 2026-10-03T07:51:35Z
+  Updated: 2026-12-17T07:30:34Z
   Vendor: FernPaperCo™
   Product Type: Furniture > Chairs & Seating
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0674/8861/2439/files/FRN021-PE-01.jpg?v=1790155845
   Price: $630.00 USD
 - [FernPaperCo™ Edie Slipper Chair - Aviary | Premium Home & Lifestyle](https://fernpaperco.shop/products/edie-slipper-chair-aviary): Shop the authentic FernPaperCo™ Edie Slipper Chair - Aviary. Crafted with exceptional quality, timeless design, and unmatched style. Order now from Cloverp...
-  Updated: 2026-10-03T07:51:35Z
+  Updated: 2026-12-17T07:30:34Z
   Vendor: FernPaperCo™
   Product Type: Furniture > Chairs & Seating
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0674/8861/2439/files/FRN022-ABC-01.jpg?v=1790155847
   Price: $715.50 USD
 - [FernPaperCo™ Surrey Dining Bench - Willowberry](https://fernpaperco.shop/products/surrey-dining-bench-willowberry): Shop the authentic FernPaperCo™ Surrey Dining Bench - Willowberry. Crafted with exceptional quality, timeless design, and unmatched style. Order now from C...
-  Updated: 2026-10-03T07:51:35Z
+  Updated: 2026-12-17T07:30:35Z
   Vendor: FernPaperCo™
   Product Type: Furniture > Chairs & Seating
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0674/8861/2439/files/FRN021-WN-01.jpg?v=1790155849
   Price: $630.00 USD
 - [FernPaperCo™ Edith Wool Hooked Rug - Ivory](https://fernpaperco.shop/products/edith-wool-hooked-rug-ivory): Shop the authentic FernPaperCo™ Edith Wool Hooked Rug - Ivory. Crafted with exceptional quality, timeless design, and unmatched style. Order now from Clove...
-  Updated: 2026-10-03T07:51:35Z
+  Updated: 2026-12-17T07:30:35Z
   Vendor: FernPaperCo™
   Product Type: Home Decor > Rugs
   Availability: Available
@@ -476,7 +476,7 @@
     Availability: Available
     Price: $1,179.00 USD
 - [FernPaperCo™ Orchard Lottie Washable Rug - Green](https://fernpaperco.shop/products/orchard-lottie-washable-rug-green): Shop the authentic FernPaperCo™ Orchard Lottie Washable Rug - Green. Crafted with exceptional quality, timeless design, and unmatched style. Order now from...
-  Updated: 2026-10-03T07:51:35Z
+  Updated: 2026-12-17T07:30:35Z
   Vendor: FernPaperCo™
   Product Type: Home Decor > Rugs
   Availability: Available
@@ -509,7 +509,7 @@
     Availability: Available
     Price: $485.10 USD
 - [FernPaperCo™ Orchard Charlotte Washable Rug - Sand](https://fernpaperco.shop/products/orchard-charlotte-washable-rug-sand): Shop the authentic FernPaperCo™ Orchard Charlotte Washable Rug - Sand. Crafted with exceptional quality, timeless design, and unmatched style. Order now fr...
-  Updated: 2026-10-03T07:51:36Z
+  Updated: 2026-12-17T07:30:35Z
   Vendor: FernPaperCo™
   Product Type: Home Decor > Rugs
   Availability: Available
@@ -542,7 +542,7 @@
     Availability: Available
     Price: $485.10 USD
 - [FernPaperCo™ Orchard Charlotte Washable Rug - Forest](https://fernpaperco.shop/products/orchard-charlotte-washable-rug-forest): Shop the authentic FernPaperCo™ Orchard Charlotte Washable Rug - Forest. Crafted with exceptional quality, timeless design, and unmatched style. Order now ...
-  Updated: 2026-10-03T07:51:36Z
+  Updated: 2026-12-17T07:30:36Z
   Vendor: FernPaperCo™
   Product Type: Home Decor > Rugs
   Availability: Available
@@ -575,7 +575,7 @@
     Availability: Available
     Price: $485.10 USD
 - [FernPaperCo™ Orchard Wildwood Vines Washable Rug - Ivory](https://fernpaperco.shop/products/orchard-wildwood-vines-washable-rug-ivory): Shop the authentic FernPaperCo™ Orchard Wildwood Vines Washable Rug - Ivory. Crafted with exceptional quality, timeless design, and unmatched style. Order ...
-  Updated: 2026-10-03T07:51:36Z
+  Updated: 2026-12-17T07:30:36Z
   Vendor: FernPaperCo™
   Product Type: Home Decor > Rugs
   Availability: Available
@@ -608,7 +608,7 @@
     Availability: Available
     Price: $485.10 USD
 - [FernPaperCo™ Thistle Wool Hooked Rug - Forest](https://fernpaperco.shop/products/thistle-wool-hooked-rug-forest): Shop the authentic FernPaperCo™ Thistle Wool Hooked Rug - Forest. Crafted with exceptional quality, timeless design, and unmatched style. Order now from Cl...
-  Updated: 2026-10-03T07:51:36Z
+  Updated: 2026-12-17T07:30:36Z
   Vendor: FernPaperCo™
   Product Type: Home Decor > Rugs
   Availability: Available
@@ -632,7 +632,7 @@
     Availability: Available
     Price: $1,521.00 USD
 - [FernPaperCo™ Orchard Country Farm Washable Rug - Ivory](https://fernpaperco.shop/products/orchard-country-farm-washable-rug-ivory): Shop the authentic FernPaperCo™ Orchard Country Farm Washable Rug - Ivory. Crafted with exceptional quality, timeless design, and unmatched style. Order no...
-  Updated: 2026-10-03T07:51:36Z
+  Updated: 2026-12-17T07:30:36Z
   Vendor: FernPaperCo™
   Product Type: Home Decor > Rugs
   Availability: Available
@@ -665,7 +665,7 @@
     Availability: Available
     Price: $485.10 USD
 - [FernPaperCo™ Edith Wool Hooked Rug - Green](https://fernpaperco.shop/products/edith-wool-hooked-rug-green): Shop the authentic FernPaperCo™ Edith Wool Hooked Rug - Green. Crafted with exceptional quality, timeless design, and unmatched style. Order now from Clove...
-  Updated: 2026-10-03T07:51:36Z
+  Updated: 2026-12-17T07:30:37Z
   Vendor: FernPaperCo™
   Product Type: Home Decor > Rugs
   Availability: Available
@@ -695,7 +695,7 @@
     Availability: Available
     Price: $1,179.00 USD
 - [FernPaperCo™ Thistle Wool Hooked Rug - Neutral](https://fernpaperco.shop/products/thistle-wool-hooked-rug-neutral): Shop the authentic FernPaperCo™ Thistle Wool Hooked Rug - Neutral. Crafted with exceptional quality, timeless design, and unmatched style. Order now from C...
-  Updated: 2026-10-03T07:51:37Z
+  Updated: 2026-12-17T07:30:37Z
   Vendor: FernPaperCo™
   Product Type: Home Decor > Rugs
   Availability: Available
@@ -719,7 +719,7 @@
     Availability: Available
     Price: $1,521.00 USD
 - [FernPaperCo™ Thistle Wool Hooked Rug - Blush](https://fernpaperco.shop/products/thistle-wool-hooked-rug-blush): Shop the authentic FernPaperCo™ Thistle Wool Hooked Rug - Blush. Crafted with exceptional quality, timeless design, and unmatched style. Order now from Clo...
-  Updated: 2026-10-03T07:51:37Z
+  Updated: 2026-12-17T07:30:37Z
   Vendor: FernPaperCo™
   Product Type: Home Decor > Rugs
   Availability: Available
@@ -743,7 +743,7 @@
     Availability: Available
     Price: $1,521.00 USD
 - [FernPaperCo™ Edinburgh Maple Power Loomed Rug - Tan & Olive](https://fernpaperco.shop/products/edinburgh-maple-power-loomed-rug-tan-olive): Shop the authentic FernPaperCo™ Edinburgh Maple Power Loomed Rug - Tan & Olive. Crafted with exceptional quality, timeless design, and unmatched style. Ord...
-  Updated: 2026-10-03T07:51:37Z
+  Updated: 2026-12-17T07:30:38Z
   Vendor: FernPaperCo™
   Product Type: Home Decor > Rugs
   Availability: Available
@@ -779,7 +779,7 @@
     Availability: Available
     Price: $935.10 USD
 - [FernPaperCo™ Edinburgh Maple Power Loomed Rug - Cinnamon](https://fernpaperco.shop/products/edinburgh-maple-power-loomed-rug-cinnamon): Shop the authentic FernPaperCo™ Edinburgh Maple Power Loomed Rug - Cinnamon. Crafted with exceptional quality, timeless design, and unmatched style. Order ...
-  Updated: 2026-10-03T07:51:37Z
+  Updated: 2026-12-17T07:30:38Z
   Vendor: FernPaperCo™
   Product Type: Home Decor > Rugs
   Availability: Available
@@ -815,7 +815,7 @@
     Availability: Available
     Price: $935.10 USD
 - [FernPaperCo™ Orchard Lottie Washable Rug - Natural](https://fernpaperco.shop/products/orchard-lottie-washable-rug-natural): Shop the authentic FernPaperCo™ Orchard Lottie Washable Rug - Natural. Crafted with exceptional quality, timeless design, and unmatched style. Order now fr...
-  Updated: 2026-10-03T07:51:37Z
+  Updated: 2026-12-17T07:30:38Z
   Vendor: FernPaperCo™
   Product Type: Home Decor > Rugs
   Availability: Available
@@ -848,7 +848,7 @@
     Availability: Available
     Price: $485.10 USD
 - [FernPaperCo™ Edinburgh Campbell Power Loomed Rug - Merlot](https://fernpaperco.shop/products/edinburgh-campbell-power-loomed-rug-merlot): Shop the authentic FernPaperCo™ Edinburgh Campbell Power Loomed Rug - Merlot. Crafted with exceptional quality, timeless design, and unmatched style. Order...
-  Updated: 2026-10-03T07:51:37Z
+  Updated: 2026-12-17T07:30:38Z
   Vendor: FernPaperCo™
   Product Type: Home Decor > Rugs
   Availability: Available
@@ -884,7 +884,7 @@
     Availability: Available
     Price: $935.10 USD
 - [FernPaperCo™ Edinburgh Campbell Power Loomed Rug - Cream](https://fernpaperco.shop/products/edinburgh-campbell-power-loomed-rug-cream): Shop the authentic FernPaperCo™ Edinburgh Campbell Power Loomed Rug - Cream. Crafted with exceptional quality, timeless design, and unmatched style. Order ...
-  Updated: 2026-10-03T07:51:37Z
+  Updated: 2026-12-17T07:30:39Z
   Vendor: FernPaperCo™
   Product Type: Home Decor > Rugs
   Availability: Available
@@ -920,7 +920,7 @@
     Availability: Available
     Price: $935.10 USD
 - [FernPaperCo™ Orchard Helena Washable Rug - Beige](https://fernpaperco.shop/products/orchard-helena-washable-rug-beige): Shop the authentic FernPaperCo™ Orchard Helena Washable Rug - Beige. Crafted with exceptional quality, timeless design, and unmatched style. Order now from...
-  Updated: 2026-10-03T07:51:38Z
+  Updated: 2026-12-17T07:30:39Z
   Vendor: FernPaperCo™
   Product Type: Home Decor > Rugs
   Availability: Available
@@ -953,7 +953,7 @@
     Availability: Available
     Price: $485.10 USD
 - [FernPaperCo™ Lisette Wool Hooked Rug - Plum](https://fernpaperco.shop/products/lisette-wool-hooked-rug-plum): Shop the authentic FernPaperCo™ Lisette Wool Hooked Rug - Plum. Crafted with exceptional quality, timeless design, and unmatched style. Order now from Clov...
-  Updated: 2026-10-03T07:51:38Z
+  Updated: 2026-12-17T07:30:39Z
   Vendor: FernPaperCo™
   Product Type: Home Decor > Rugs
   Availability: Available
@@ -980,7 +980,7 @@
     Availability: Available
     Price: $1,268.10 USD
 - [FernPaperCo™ Lisette Wool Hooked Rug - Wheat & Ivory](https://fernpaperco.shop/products/lisette-wool-hooked-rug-wheat-ivory): Shop the authentic FernPaperCo™ Lisette Wool Hooked Rug - Wheat & Ivory. Crafted with exceptional quality, timeless design, and unmatched style. Order now ...
-  Updated: 2026-10-03T07:51:38Z
+  Updated: 2026-12-17T07:30:40Z
   Vendor: FernPaperCo™
   Product Type: Home Decor > Rugs
   Availability: Available
@@ -1007,7 +1007,7 @@
     Availability: Available
     Price: $1,268.10 USD
 - [FernPaperCo™ Lisette Wool Hooked Rug - Ivory & Natural](https://fernpaperco.shop/products/lisette-wool-hooked-rug-ivory-natural): Shop the authentic FernPaperCo™ Lisette Wool Hooked Rug - Ivory & Natural. Crafted with exceptional quality, timeless design, and unmatched style. Order no...
-  Updated: 2026-10-03T07:51:38Z
+  Updated: 2026-12-17T07:30:40Z
   Vendor: FernPaperCo™
   Product Type: Home Decor > Rugs
   Availability: Available
@@ -1034,7 +1034,7 @@
     Availability: Available
     Price: $1,268.10 USD
 - [FernPaperCo™ Lisette Wool Hooked Rug - Forest & Oatmeal](https://fernpaperco.shop/products/lisette-wool-hooked-rug-forest-oatmeal): Shop the authentic FernPaperCo™ Lisette Wool Hooked Rug - Forest & Oatmeal. Crafted with exceptional quality, timeless design, and unmatched style. Order n...
-  Updated: 2026-10-03T07:51:38Z
+  Updated: 2026-12-17T07:30:40Z
   Vendor: FernPaperCo™
   Product Type: Home Decor > Rugs
   Availability: Available
@@ -1061,7 +1061,7 @@
     Availability: Available
     Price: $1,268.10 USD
 - [FernPaperCo™ Menagerie Camont Printed Rug - Cream](https://fernpaperco.shop/products/menagerie-camont-printed-rug-cream): Shop the authentic FernPaperCo™ Menagerie Camont Printed Rug - Cream. Crafted with exceptional quality, timeless design, and unmatched style. Order now fro...
-  Updated: 2026-10-03T07:51:38Z
+  Updated: 2026-12-17T07:30:40Z
   Vendor: FernPaperCo™
   Product Type: Home Decor > Rugs
   Availability: Available
@@ -1088,7 +1088,7 @@
     Availability: Available
     Price: $548.10 USD
 - [FernPaperCo™ Edinburgh Aster Power Loomed Rug - Sand & Green](https://fernpaperco.shop/products/edinburgh-aster-power-loomed-rug-sand-green): Shop the authentic FernPaperCo™ Edinburgh Aster Power Loomed Rug - Sand & Green. Crafted with exceptional quality, timeless design, and unmatched style. Or...
-  Updated: 2026-10-03T07:51:38Z
+  Updated: 2026-12-17T07:30:41Z
   Vendor: FernPaperCo™
   Product Type: Home Decor > Rugs
   Availability: Available
@@ -1124,7 +1124,7 @@
     Availability: Available
     Price: $935.10 USD
 - [FernPaperCo™ Menagerie Wool-Hooked Rug - Black](https://fernpaperco.shop/products/menagerie-wool-hooked-rug-black): Shop the authentic FernPaperCo™ Menagerie Wool-Hooked Rug - Black. Crafted with exceptional quality, timeless design, and unmatched style. Order now from C...
-  Updated: 2026-10-03T07:51:39Z
+  Updated: 2026-12-17T07:30:41Z
   Vendor: FernPaperCo™
   Product Type: Home Decor > Rugs
   Availability: Available
@@ -1148,7 +1148,7 @@
     Availability: Available
     Price: $935.10 USD
 - [FernPaperCo™ Edinburgh Campbell Power Loomed Rug - Navy](https://fernpaperco.shop/products/edinburgh-campbell-power-loomed-rug-navy): Shop the authentic FernPaperCo™ Edinburgh Campbell Power Loomed Rug - Navy. Crafted with exceptional quality, timeless design, and unmatched style. Order n...
-  Updated: 2026-10-03T07:51:39Z
+  Updated: 2026-12-17T07:30:41Z
   Vendor: FernPaperCo™
   Product Type: Home Decor > Rugs
   Availability: Available
@@ -1184,7 +1184,7 @@
     Availability: Available
     Price: $935.10 USD
 - [FernPaperCo™ Edinburgh Aster Power Loomed Rug - Ivory & Spice](https://fernpaperco.shop/products/edinburgh-aster-power-loomed-rug-ivory-spice): Shop the authentic FernPaperCo™ Edinburgh Aster Power Loomed Rug - Ivory & Spice. Crafted with exceptional quality, timeless design, and unmatched style. O...
-  Updated: 2026-10-03T07:51:39Z
+  Updated: 2026-12-17T07:30:41Z
   Vendor: FernPaperCo™
   Product Type: Home Decor > Rugs
   Availability: Available
@@ -1220,7 +1220,7 @@
     Availability: Available
     Price: $935.10 USD
 - [FernPaperCo™ Menagerie Les Fauves Printed Rug - Cream](https://fernpaperco.shop/products/menagerie-les-fauves-printed-rug-cream): Shop the authentic FernPaperCo™ Menagerie Les Fauves Printed Rug - Cream. Crafted with exceptional quality, timeless design, and unmatched style. Order now...
-  Updated: 2026-10-03T07:51:39Z
+  Updated: 2026-12-17T07:30:42Z
   Vendor: FernPaperCo™
   Product Type: Home Decor > Rugs
   Availability: Available
@@ -1247,7 +1247,7 @@
     Availability: Available
     Price: $548.10 USD
 - [FernPaperCo™ Menagerie Les Fauves Printed Rug - Black](https://fernpaperco.shop/products/menagerie-les-fauves-printed-rug-black): Shop the authentic FernPaperCo™ Menagerie Les Fauves Printed Rug - Black. Crafted with exceptional quality, timeless design, and unmatched style. Order now...
-  Updated: 2026-10-03T07:51:39Z
+  Updated: 2026-12-17T07:30:42Z
   Vendor: FernPaperCo™
   Product Type: Home Decor > Rugs
   Availability: Available
@@ -1274,7 +1274,7 @@
     Availability: Available
     Price: $548.10 USD
 - [FernPaperCo™ Menagerie Forest Printed Rug - Black](https://fernpaperco.shop/products/menagerie-forest-printed-rug-black): Shop the authentic FernPaperCo™ Menagerie Forest Printed Rug - Black. Crafted with exceptional quality, timeless design, and unmatched style. Order now fro...
-  Updated: 2026-10-03T07:51:39Z
+  Updated: 2026-12-17T07:30:42Z
   Vendor: FernPaperCo™
   Product Type: Home Decor > Rugs
   Availability: Available
@@ -1301,7 +1301,7 @@
     Availability: Available
     Price: $548.10 USD
 - [FernPaperCo™ Menagerie Forest Printed Rug - Navy](https://fernpaperco.shop/products/menagerie-forest-printed-rug-navy): Shop the authentic FernPaperCo™ Menagerie Forest Printed Rug - Navy. Crafted with exceptional quality, timeless design, and unmatched style. Order now from...
-  Updated: 2026-10-03T07:51:40Z
+  Updated: 2026-12-17T07:30:43Z
   Vendor: FernPaperCo™
   Product Type: Home Decor > Rugs
   Availability: Available
@@ -1328,7 +1328,7 @@
     Availability: Available
     Price: $548.10 USD
 - [FernPaperCo™ Menagerie Forest Printed Rug - Cream](https://fernpaperco.shop/products/menagerie-forest-printed-rug-cream): Shop the authentic FernPaperCo™ Menagerie Forest Printed Rug - Cream. Crafted with exceptional quality, timeless design, and unmatched style. Order now fro...
-  Updated: 2026-10-03T07:51:40Z
+  Updated: 2026-12-17T07:30:43Z
   Vendor: FernPaperCo™
   Product Type: Home Decor > Rugs
   Availability: Available
@@ -1355,7 +1355,7 @@
     Availability: Available
     Price: $548.10 USD
 - [FernPaperCo™ Menagerie Les Fauves Printed Rug - Blush](https://fernpaperco.shop/products/menagerie-les-fauves-printed-rug-blush): Shop the authentic FernPaperCo™ Menagerie Les Fauves Printed Rug - Blush. Crafted with exceptional quality, timeless design, and unmatched style. Order now...
-  Updated: 2026-10-03T07:51:40Z
+  Updated: 2026-12-17T07:30:43Z
   Vendor: FernPaperCo™
   Product Type: Home Decor > Rugs
   Availability: Available
@@ -1382,7 +1382,7 @@
     Availability: Available
     Price: $548.10 USD
 - [FernPaperCo™ Menagerie Camont Printed Rug - Light Blue](https://fernpaperco.shop/products/menagerie-camont-printed-rug-light-blue): Shop the authentic FernPaperCo™ Menagerie Camont Printed Rug - Light Blue. Crafted with exceptional quality, timeless design, and unmatched style. Order no...
-  Updated: 2026-10-03T07:51:40Z
+  Updated: 2026-12-17T07:30:43Z
   Vendor: FernPaperCo™
   Product Type: Home Decor > Rugs
   Availability: Available
@@ -1409,7 +1409,7 @@
     Availability: Available
     Price: $548.10 USD
 - [FernPaperCo™ Maison Grove Power Loomed Rug - Khaki](https://fernpaperco.shop/products/maison-grove-power-loomed-rug-khaki): Shop the authentic FernPaperCo™ Maison Grove Power Loomed Rug - Khaki. Crafted with exceptional quality, timeless design, and unmatched style. Order now fr...
-  Updated: 2026-10-03T07:51:40Z
+  Updated: 2026-12-17T07:30:44Z
   Vendor: FernPaperCo™
   Product Type: Home Decor > Rugs
   Availability: Available
@@ -1448,7 +1448,7 @@
     Availability: Available
     Price: $640.08 USD
 - [FernPaperCo™ Maison Grove Power Loomed Rug - Blue](https://fernpaperco.shop/products/maison-grove-power-loomed-rug-blue): Shop the authentic FernPaperCo™ Maison Grove Power Loomed Rug - Blue. Crafted with exceptional quality, timeless design, and unmatched style. Order now fro...
-  Updated: 2026-10-03T07:51:40Z
+  Updated: 2026-12-17T07:30:44Z
   Vendor: FernPaperCo™
   Product Type: Home Decor > Rugs
   Availability: Available
@@ -1487,7 +1487,7 @@
     Availability: Available
     Price: $640.08 USD
 - [FernPaperCo™ Menagerie Camont Printed Rug - Black](https://fernpaperco.shop/products/menagerie-camont-printed-rug-black): Shop the authentic FernPaperCo™ Menagerie Camont Printed Rug - Black. Crafted with exceptional quality, timeless design, and unmatched style. Order now fro...
-  Updated: 2026-10-03T07:51:40Z
+  Updated: 2026-12-17T07:30:44Z
   Vendor: FernPaperCo™
   Product Type: Home Decor > Rugs
   Availability: Available
@@ -1514,7 +1514,7 @@
     Availability: Available
     Price: $548.10 USD
 - [FernPaperCo™ Maison Frances Power Loomed Rug - Burgundy](https://fernpaperco.shop/products/maison-frances-power-loomed-rug-burgundy): Shop the authentic FernPaperCo™ Maison Frances Power Loomed Rug - Burgundy. Crafted with exceptional quality, timeless design, and unmatched style. Order n...
-  Updated: 2026-10-03T07:51:41Z
+  Updated: 2026-12-17T07:30:44Z
   Vendor: FernPaperCo™
   Product Type: Home Decor > Rugs
   Availability: Available
@@ -1553,7 +1553,7 @@
     Availability: Available
     Price: $640.08 USD
 - [FernPaperCo™ Maison Frances Power Loomed Rug - Blue Multi](https://fernpaperco.shop/products/maison-frances-power-loomed-rug-blue-multi): Shop the authentic FernPaperCo™ Maison Frances Power Loomed Rug - Blue Multi. Crafted with exceptional quality, timeless design, and unmatched style. Order...
-  Updated: 2026-10-03T07:51:41Z
+  Updated: 2026-12-17T07:30:45Z
   Vendor: FernPaperCo™
   Product Type: Home Decor > Rugs
   Availability: Available
@@ -1592,7 +1592,7 @@
     Availability: Available
     Price: $640.08 USD
 - [FernPaperCo™ Orchard Country Farm Washable Rug - Mauve](https://fernpaperco.shop/products/orchard-country-farm-washable-rug-mauve): Shop the authentic FernPaperCo™ Orchard Country Farm Washable Rug - Mauve. Crafted with exceptional quality, timeless design, and unmatched style. Order no...
-  Updated: 2026-10-03T07:51:41Z
+  Updated: 2026-12-17T07:30:45Z
   Vendor: FernPaperCo™
   Product Type: Home Decor > Rugs
   Availability: Available
@@ -1625,7 +1625,7 @@
     Availability: Available
     Price: $485.10 USD
 - [FernPaperCo™ Menagerie Forest Printed Rug - Crimson](https://fernpaperco.shop/products/menagerie-forest-printed-rug-crimson): Shop the authentic FernPaperCo™ Menagerie Forest Printed Rug - Crimson. Crafted with exceptional quality, timeless design, and unmatched style. Order now f...
-  Updated: 2026-10-03T07:51:41Z
+  Updated: 2026-12-17T07:30:45Z
   Vendor: FernPaperCo™
   Product Type: Home Decor > Rugs
   Availability: Available
@@ -1652,7 +1652,7 @@
     Availability: Available
     Price: $548.10 USD
 - [FernPaperCo™ Maison Rosette Power Loomed Rug - Ivory](https://fernpaperco.shop/products/maison-rosette-power-loomed-rug-ivory): Shop the authentic FernPaperCo™ Maison Rosette Power Loomed Rug - Ivory. Crafted with exceptional quality, timeless design, and unmatched style. Order now ...
-  Updated: 2026-10-03T07:51:41Z
+  Updated: 2026-12-17T07:30:46Z
   Vendor: FernPaperCo™
   Product Type: Home Decor > Rugs
   Availability: Available
@@ -1691,7 +1691,7 @@
     Availability: Available
     Price: $640.08 USD
 - [FernPaperCo™ Maison Nightingale Power Loomed Rug - Black](https://fernpaperco.shop/products/maison-nightingale-power-loomed-rug-black): Shop the authentic FernPaperCo™ Maison Nightingale Power Loomed Rug - Black. Crafted with exceptional quality, timeless design, and unmatched style. Order ...
-  Updated: 2026-10-03T07:51:41Z
+  Updated: 2026-12-17T07:30:46Z
   Vendor: FernPaperCo™
   Product Type: Home Decor > Rugs
   Availability: Available
@@ -1730,7 +1730,7 @@
     Availability: Available
     Price: $640.08 USD
 - [FernPaperCo™ Maison Bough Power Loomed Rug - Natural](https://fernpaperco.shop/products/maison-bough-power-loomed-rug-natural): Shop the authentic FernPaperCo™ Maison Bough Power Loomed Rug - Natural. Crafted with exceptional quality, timeless design, and unmatched style. Order now ...
-  Updated: 2026-10-03T07:51:41Z
+  Updated: 2026-12-17T07:30:46Z
   Vendor: FernPaperCo™
   Product Type: Home Decor > Rugs
   Availability: Available
@@ -1769,7 +1769,7 @@
     Availability: Available
     Price: $640.08 USD
 - [FernPaperCo™ Maison Tuileries Power Loomed Rug - Black](https://fernpaperco.shop/products/maison-tuileries-power-loomed-rug-black): Shop the authentic FernPaperCo™ Maison Tuileries Power Loomed Rug - Black. Crafted with exceptional quality, timeless design, and unmatched style. Order no...
-  Updated: 2026-10-03T07:51:41Z
+  Updated: 2026-12-17T07:30:46Z
   Vendor: FernPaperCo™
   Product Type: Home Decor > Rugs
   Availability: Available
@@ -1808,7 +1808,7 @@
     Availability: Available
     Price: $640.08 USD
 - [FernPaperCo™ Edinburgh Campbell Power Loomed Rug - Wheat](https://fernpaperco.shop/products/edinburgh-campbell-power-loomed-rug-wheat): Shop the authentic FernPaperCo™ Edinburgh Campbell Power Loomed Rug - Wheat. Crafted with exceptional quality, timeless design, and unmatched style. Order ...
-  Updated: 2026-10-03T07:51:42Z
+  Updated: 2026-12-17T07:30:47Z
   Vendor: FernPaperCo™
   Product Type: Home Decor > Rugs
   Availability: Available
@@ -1844,7 +1844,7 @@
     Availability: Available
     Price: $935.10 USD
 - [FernPaperCo™ Maison Grove Power Loomed Rug - Charcoal](https://fernpaperco.shop/products/maison-grove-power-loomed-rug-charcoal): Shop the authentic FernPaperCo™ Maison Grove Power Loomed Rug - Charcoal. Crafted with exceptional quality, timeless design, and unmatched style. Order now...
-  Updated: 2026-10-03T07:51:42Z
+  Updated: 2026-12-17T07:30:47Z
   Vendor: FernPaperCo™
   Product Type: Home Decor > Rugs
   Availability: Available
@@ -1883,7 +1883,7 @@
     Availability: Available
     Price: $640.08 USD
 - [FernPaperCo™ Maison Gallerie Power Loomed Rug - Cream](https://fernpaperco.shop/products/maison-gallerie-power-loomed-rug-cream): Shop the authentic FernPaperCo™ Maison Gallerie Power Loomed Rug - Cream. Crafted with exceptional quality, timeless design, and unmatched style. Order now...
-  Updated: 2026-10-03T07:51:42Z
+  Updated: 2026-12-17T07:30:47Z
   Vendor: FernPaperCo™
   Product Type: Home Decor > Rugs
   Availability: Available
@@ -1922,7 +1922,7 @@
     Availability: Available
     Price: $640.08 USD
 - [FernPaperCo™ Maison Rosette Power Loomed Rug - Blue](https://fernpaperco.shop/products/maison-rosette-power-loomed-rug-blue): Shop the authentic FernPaperCo™ Maison Rosette Power Loomed Rug - Blue. Crafted with exceptional quality, timeless design, and unmatched style. Order now f...
-  Updated: 2026-10-03T07:51:42Z
+  Updated: 2026-12-17T07:30:48Z
   Vendor: FernPaperCo™
   Product Type: Home Decor > Rugs
   Availability: Available
@@ -1961,7 +1961,7 @@
     Availability: Available
     Price: $640.08 USD
 - [FernPaperCo™ Maison Wisteria Power Loomed Rug - Cream](https://fernpaperco.shop/products/maison-wisteria-power-loomed-rug-cream): Shop the authentic FernPaperCo™ Maison Wisteria Power Loomed Rug - Cream. Crafted with exceptional quality, timeless design, and unmatched style. Order now...
-  Updated: 2026-10-03T07:51:42Z
+  Updated: 2026-12-17T07:30:48Z
   Vendor: FernPaperCo™
   Product Type: Home Decor > Rugs
   Availability: Available
@@ -2000,7 +2000,7 @@
     Availability: Available
     Price: $640.08 USD
 - [FernPaperCo™ Canopy Woodland Printed Rug - Sage](https://fernpaperco.shop/products/canopy-woodland-printed-rug-sage): Shop the authentic FernPaperCo™ Canopy Woodland Printed Rug - Sage. Crafted with exceptional quality, timeless design, and unmatched style. Order now from ...
-  Updated: 2026-10-03T07:51:42Z
+  Updated: 2026-12-17T07:30:48Z
   Vendor: FernPaperCo™
   Product Type: Home Decor > Rugs
   Availability: Available
@@ -2039,7 +2039,7 @@
     Availability: Available
     Price: $560.88 USD
 - [FernPaperCo™ Edith Wool Hooked Rug - Navy | Premium Home & Lifestyle](https://fernpaperco.shop/products/edith-wool-hooked-rug-navy): Shop the authentic FernPaperCo™ Edith Wool Hooked Rug - Navy. Crafted with exceptional quality, timeless design, and unmatched style. Order now from Clover...
-  Updated: 2026-10-03T07:51:42Z
+  Updated: 2026-12-17T07:30:48Z
   Vendor: FernPaperCo™
   Product Type: Home Decor > Rugs
   Availability: Available
@@ -2069,175 +2069,175 @@
     Availability: Available
     Price: $1,179.00 USD
 - [FernPaperCo™ Embroidered Journal - Spellbound](https://fernpaperco.shop/products/embroidered-journal-spellbound): Shop the authentic FernPaperCo™ Embroidered Journal - Spellbound. Crafted with exceptional quality, timeless design, and unmatched style. Order now from Cl...
-  Updated: 2026-10-03T07:51:43Z
+  Updated: 2026-12-17T07:30:49Z
   Vendor: FernPaperCo™
   Product Type: Stationery & Office > Planners & Stationery
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0674/8861/2439/files/JNE008-01.jpg?v=1790155940
   Price: $30.60 USD
 - [FernPaperCo™ Sticky Notes - Pumpkin | Premium Home & Lifestyle](https://fernpaperco.shop/products/sticky-notes-pumpkin): Shop the authentic FernPaperCo™ Sticky Notes - Pumpkin. Crafted with exceptional quality, timeless design, and unmatched style. Order now from Cloverpaperc...
-  Updated: 2026-10-03T07:51:43Z
+  Updated: 2026-12-17T07:30:49Z
   Vendor: FernPaperCo™
   Product Type: Stationery & Office > Planners & Stationery
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0674/8861/2439/files/NPH008-01.jpg?v=1790155943
   Price: $9.00 USD
 - [FernPaperCo™ Sticker Set - Halloween Parade](https://fernpaperco.shop/products/sticker-set-halloween-parade): Shop the authentic FernPaperCo™ Sticker Set - Halloween Parade. Crafted with exceptional quality, timeless design, and unmatched style. Order now from Clov...
-  Updated: 2026-10-03T07:51:43Z
+  Updated: 2026-12-17T07:30:49Z
   Vendor: FernPaperCo™
   Product Type: Stationery & Office > Planners & Stationery
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0674/8861/2439/files/SLP005-01.jpg?v=1790155944
   Price: $7.20 USD
 - [FernPaperCo™ Checklist Notepad - Halloween Parade](https://fernpaperco.shop/products/checklist-notepad-halloween-parade): Shop the authentic FernPaperCo™ Checklist Notepad - Halloween Parade. Crafted with exceptional quality, timeless design, and unmatched style. Order now fro...
-  Updated: 2026-10-03T07:51:43Z
+  Updated: 2026-12-17T07:30:50Z
   Vendor: FernPaperCo™
   Product Type: Stationery & Office > Planners & Stationery
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0674/8861/2439/files/NPM042-01.jpg?v=1790155946
   Price: $12.60 USD
 - [FernPaperCo™ Haunted House Halloween Card - Single Card](https://fernpaperco.shop/products/haunted-house-halloween-card-single-card): Shop the authentic FernPaperCo™ Haunted House Halloween Card - Single Card. Crafted with exceptional quality, timeless design, and unmatched style. Order n...
-  Updated: 2026-10-03T07:51:44Z
+  Updated: 2026-12-17T07:30:50Z
   Vendor: FernPaperCo™
   Product Type: Stationery & Office > Planners & Stationery
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0674/8861/2439/files/GCHH11-01_88601e1f-4656-4699-b21e-19c0f23b0d3c.jpg?v=1790155948
   Price: $5.85 USD
 - [FernPaperCo™ Witch of the West Halloween Card - Single Card](https://fernpaperco.shop/products/witch-of-the-west-halloween-card-single-card): Shop the authentic FernPaperCo™ Witch of the West Halloween Card - Single Card. Crafted with exceptional quality, timeless design, and unmatched style. Ord...
-  Updated: 2026-10-03T07:51:44Z
+  Updated: 2026-12-17T07:30:50Z
   Vendor: FernPaperCo™
   Product Type: Stationery & Office > Planners & Stationery
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0674/8861/2439/files/gchh01-01.jpg?v=1790155950
   Price: $5.85 USD
 - [FernPaperCo™ Spooky Cat Halloween Card - Single Card](https://fernpaperco.shop/products/spooky-cat-halloween-card-single-card): Shop the authentic FernPaperCo™ Spooky Cat Halloween Card - Single Card. Crafted with exceptional quality, timeless design, and unmatched style. Order now ...
-  Updated: 2026-10-03T07:51:44Z
+  Updated: 2026-12-17T07:30:51Z
   Vendor: FernPaperCo™
   Product Type: Stationery & Office > Planners & Stationery
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0674/8861/2439/files/GCHH10-01_dcc98ef9-fb6a-45c5-bee5-f6cf092ba053.jpg?v=1790155951
   Price: $5.85 USD
 - [FernPaperCo™ Halloween Argyle Halloween Card - Single Card](https://fernpaperco.shop/products/halloween-argyle-halloween-card-single-card): Shop the authentic FernPaperCo™ Halloween Argyle Halloween Card - Single Card. Crafted with exceptional quality, timeless design, and unmatched style. Orde...
-  Updated: 2026-10-03T07:51:44Z
+  Updated: 2026-12-17T07:30:51Z
   Vendor: FernPaperCo™
   Product Type: Stationery & Office > Planners & Stationery
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0674/8861/2439/files/GCHH09-01.jpg?v=1790155953
   Price: $5.85 USD
 - [FernPaperCo™ 2026-2027 17-Month Academic Hardcover Spiral Planner -](https://fernpaperco.shop/products/2026-2027-17-month-academic-hardcover-spiral-planner-schoolhouse): Shop the authentic FernPaperCo™ 2026-2027 17-Month Academic Hardcover Spiral Planner - Schoolhouse. Crafted with exceptional quality, timeless design, and ...
-  Updated: 2026-10-03T07:51:44Z
+  Updated: 2026-12-17T07:30:51Z
   Vendor: FernPaperCo™
   Product Type: Stationery & Office > Planners & Stationery
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0674/8861/2439/files/PLS022-01_3298d276-1bd9-4815-952d-884db8e0059f.jpg?v=1790155955
   Price: $27.36 USD
 - [FernPaperCo™ Halloween Parade Halloween Card - Single Card](https://fernpaperco.shop/products/halloween-parade-halloween-card-single-card): Shop the authentic FernPaperCo™ Halloween Parade Halloween Card - Single Card. Crafted with exceptional quality, timeless design, and unmatched style. Orde...
-  Updated: 2026-10-03T07:51:44Z
+  Updated: 2026-12-17T07:30:51Z
   Vendor: FernPaperCo™
   Product Type: Stationery & Office > Planners & Stationery
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0674/8861/2439/files/GCHH08-01.jpg?v=1790155956
   Price: $5.85 USD
 - [FernPaperCo™ Large Memo Notepad - Ghost | Premium Home & Lifestyle](https://fernpaperco.shop/products/large-memo-notepad-ghost): Shop the authentic FernPaperCo™ Large Memo Notepad - Ghost. Crafted with exceptional quality, timeless design, and unmatched style. Order now from Cloverpa...
-  Updated: 2026-10-03T07:51:44Z
+  Updated: 2026-12-17T07:30:52Z
   Vendor: FernPaperCo™
   Product Type: Stationery & Office > Planners & Stationery
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0674/8861/2439/files/NPB014-01.jpg?v=1790155958
   Price: $13.50 USD
 - [FernPaperCo™ Sticky Notes - Ghost | Premium Home & Lifestyle](https://fernpaperco.shop/products/sticky-notes-ghost): Shop the authentic FernPaperCo™ Sticky Notes - Ghost. Crafted with exceptional quality, timeless design, and unmatched style. Order now from FernPaperCo™...
-  Updated: 2026-10-03T07:51:44Z
+  Updated: 2026-12-17T07:30:52Z
   Vendor: FernPaperCo™
   Product Type: Stationery & Office > Planners & Stationery
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0674/8861/2439/files/NPH004-01.jpg?v=1790155961
   Price: $9.00 USD
 - [FernPaperCo™ Gel Pen Set of 4 - Schoolhouse](https://fernpaperco.shop/products/gel-pen-set-of-4-schoolhouse): Shop the authentic FernPaperCo™ Gel Pen Set of 4 - Schoolhouse. Crafted with exceptional quality, timeless design, and unmatched style. Order now from Clov...
-  Updated: 2026-10-03T07:51:45Z
+  Updated: 2026-12-17T07:30:52Z
   Vendor: FernPaperCo™
   Product Type: Stationery & Office > Planners & Stationery
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0674/8861/2439/files/PAS014-01.jpg?v=1790155962
   Price: $17.10 USD
 - [FernPaperCo™ Enamel Paper Clip Set - Schoolhouse](https://fernpaperco.shop/products/enamel-paper-clip-set-schoolhouse): Shop the authentic FernPaperCo™ Enamel Paper Clip Set - Schoolhouse. Crafted with exceptional quality, timeless design, and unmatched style. Order now from...
-  Updated: 2026-10-03T07:51:45Z
+  Updated: 2026-12-17T07:30:52Z
   Vendor: FernPaperCo™
   Product Type: Stationery & Office > Planners & Stationery
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0674/8861/2439/files/BCS003-01.jpg?v=1790155963
   Price: $16.20 USD
 - [FernPaperCo™ Stitched Notebook Set - Schoolhouse](https://fernpaperco.shop/products/stitched-notebook-set-schoolhouse): Shop the authentic FernPaperCo™ Stitched Notebook Set - Schoolhouse. Crafted with exceptional quality, timeless design, and unmatched style. Order now from...
-  Updated: 2026-10-03T07:51:45Z
+  Updated: 2026-12-17T07:30:53Z
   Vendor: FernPaperCo™
   Product Type: Stationery & Office > Planners & Stationery
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0674/8861/2439/files/J3A023-01_156d6963-1fc2-4aa7-9d8f-c86fb1918982.jpg?v=1790155965
   Price: $17.10 USD
 - [FernPaperCo™ Mini Embroidered Journal - Schoolhouse](https://fernpaperco.shop/products/mini-embroidered-journal-schoolhouse): Shop the authentic FernPaperCo™ Mini Embroidered Journal - Schoolhouse. Crafted with exceptional quality, timeless design, and unmatched style. Order now f...
-  Updated: 2026-10-03T07:51:45Z
+  Updated: 2026-12-17T07:30:53Z
   Vendor: FernPaperCo™
   Product Type: Stationery & Office > Planners & Stationery
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0674/8861/2439/files/JNB015-01_f31ef93b-db13-4033-8abd-86586e368be2.jpg?v=1790155967
   Price: $23.40 USD
 - [FernPaperCo™ Sticky Notes - Apple Gingham | Premium Home & Lifestyle](https://fernpaperco.shop/products/sticky-notes-apple-gingham): Shop the authentic FernPaperCo™ Sticky Notes - Apple Gingham. Crafted with exceptional quality, timeless design, and unmatched style. Order now from Clover...
-  Updated: 2026-10-03T07:51:45Z
+  Updated: 2026-12-17T07:30:53Z
   Vendor: FernPaperCo™
   Product Type: Stationery & Office > Planners & Stationery
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0674/8861/2439/files/NPH011-01_87c005ab-ec1f-441b-88fc-9cc65629c2fa.jpg?v=1790155968
   Price: $9.00 USD
 - [FernPaperCo™ Bookmark - Schoolhouse | Premium Home & Lifestyle](https://fernpaperco.shop/products/bookmark-schoolhouse): Shop the authentic FernPaperCo™ Bookmark - Schoolhouse. Crafted with exceptional quality, timeless design, and unmatched style. Order now from Cloverpaperc...
-  Updated: 2026-10-03T07:51:45Z
+  Updated: 2026-12-17T07:30:54Z
   Vendor: FernPaperCo™
   Product Type: Stationery & Office > Planners & Stationery
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0674/8861/2439/files/BSM025-01_126e6a1a-4b2e-4c72-80e5-33566aeb0350.jpg?v=1790155970
   Price: $9.00 USD
 - [FernPaperCo™ Black Cat Halloween Card - Single Card](https://fernpaperco.shop/products/black-cat-halloween-card-single-card): Shop the authentic FernPaperCo™ Black Cat Halloween Card - Single Card. Crafted with exceptional quality, timeless design, and unmatched style. Order now f...
-  Updated: 2026-10-03T07:51:45Z
+  Updated: 2026-12-17T07:30:54Z
   Vendor: FernPaperCo™
   Product Type: Stationery & Office > Planners & Stationery
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0674/8861/2439/files/gchh07-01.jpg?v=1790155972
   Price: $5.85 USD
 - [FernPaperCo™ Checklist Notepad - Class Notes](https://fernpaperco.shop/products/checklist-notepad-class-notes): Shop the authentic FernPaperCo™ Checklist Notepad - Class Notes. Crafted with exceptional quality, timeless design, and unmatched style. Order now from Clo...
-  Updated: 2026-10-03T07:51:46Z
+  Updated: 2026-12-17T07:30:54Z
   Vendor: FernPaperCo™
   Product Type: Stationery & Office > Planners & Stationery
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0674/8861/2439/files/NPM056-01_826d93ba-837c-45a9-a1f1-0d812569162b.jpg?v=1790155974
   Price: $12.60 USD
 - [FernPaperCo™ Writing Pen - Schoolhouse | Premium Home & Lifestyle](https://fernpaperco.shop/products/writing-pen-schoolhouse): Shop the authentic FernPaperCo™ Writing Pen - Schoolhouse. Crafted with exceptional quality, timeless design, and unmatched style. Order now from Cloverpap...
-  Updated: 2026-10-03T07:51:46Z
+  Updated: 2026-12-17T07:30:54Z
   Vendor: FernPaperCo™
   Product Type: Stationery & Office > Planners & Stationery
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0674/8861/2439/files/PEN020-01_c574f42a-4f9a-4a3c-88f0-395e8c7f4db1.jpg?v=1790155976
   Price: $16.20 USD
 - [FernPaperCo™ Note Writing Set - Schoolhouse](https://fernpaperco.shop/products/note-writing-set-schoolhouse): Shop the authentic FernPaperCo™ Note Writing Set - Schoolhouse. Crafted with exceptional quality, timeless design, and unmatched style. Order now from Clov...
-  Updated: 2026-10-03T07:51:46Z
+  Updated: 2026-12-17T07:30:55Z
   Vendor: FernPaperCo™
   Product Type: Stationery & Office > Planners & Stationery
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0674/8861/2439/files/DNT004-01_e5ef616d-8dc3-48b2-b7af-a0898dca2199.jpg?v=1790155977
   Price: $19.80 USD
 - [FernPaperCo™ Embroidered Book Journal - Book Club](https://fernpaperco.shop/products/embroidered-book-journal-book-club): Shop the authentic FernPaperCo™ Embroidered Book Journal - Book Club. Crafted with exceptional quality, timeless design, and unmatched style. Order now fro...
-  Updated: 2026-10-03T07:51:46Z
+  Updated: 2026-12-17T07:30:55Z
   Vendor: FernPaperCo™
   Product Type: Stationery & Office > Planners & Stationery
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0674/8861/2439/files/JND001-01.jpg?v=1790155979
   Price: $30.60 USD
 - [FernPaperCo™ Apple Thank You Card - Single Card](https://fernpaperco.shop/products/apple-thank-you-card-single-card): Shop the authentic FernPaperCo™ Apple Thank You Card - Single Card. Crafted with exceptional quality, timeless design, and unmatched style. Order now from ...
-  Updated: 2026-10-03T07:51:46Z
+  Updated: 2026-12-17T07:30:55Z
   Vendor: FernPaperCo™
   Product Type: Stationery & Office > Planners & Stationery
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0674/8861/2439/files/GCT076-01.jpg?v=1790155981
   Price: $5.85 USD
 - [FernPaperCo™ Everyday Personalized Stationery - Teacher's Desk](https://fernpaperco.shop/products/everyday-personalized-stationery-teachers-desk): Shop the authentic FernPaperCo™ Everyday Personalized Stationery - Teacher's Desk. Crafted with exceptional quality, timeless design, and unmatched style. ...
-  Updated: 2026-10-03T07:51:46Z
+  Updated: 2026-12-17T07:30:55Z
   Vendor: FernPaperCo™
   Product Type: Stationery & Office > Planners & Stationery
   Availability: Available
@@ -2261,14 +2261,14 @@
     Availability: Available
     Price: $342.00 USD
 - [FernPaperCo™ World's Best Teacher Everyday Card - Single Card](https://fernpaperco.shop/products/worlds-best-teacher-everyday-card-single-card): Shop the authentic FernPaperCo™ World's Best Teacher Everyday Card - Single Card. Crafted with exceptional quality, timeless design, and unmatched style. O...
-  Updated: 2026-10-03T07:51:47Z
+  Updated: 2026-12-17T07:30:56Z
   Vendor: FernPaperCo™
   Product Type: Stationery & Office > Planners & Stationery
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0674/8861/2439/files/gcm181_01-r2.jpg?v=1790155984
   Price: $5.85 USD
 - [FernPaperCo™ Food & Drink Personalized Stationery - Apple](https://fernpaperco.shop/products/food-drink-personalized-stationery-apple): Shop the authentic FernPaperCo™ Food & Drink Personalized Stationery - Apple. Crafted with exceptional quality, timeless design, and unmatched style. Order...
-  Updated: 2026-10-03T07:51:47Z
+  Updated: 2026-12-17T07:30:56Z
   Vendor: FernPaperCo™
   Product Type: Stationery & Office > Planners & Stationery
   Availability: Available
@@ -2292,77 +2292,77 @@
     Availability: Available
     Price: $342.00 USD
 - [FernPaperCo™ Thankful For Teacher Thank You Card - Single Card](https://fernpaperco.shop/products/thankful-for-teacher-thank-you-card-single-card): Shop the authentic FernPaperCo™ Thankful For Teacher Thank You Card - Single Card. Crafted with exceptional quality, timeless design, and unmatched style. ...
-  Updated: 2026-10-03T07:51:47Z
+  Updated: 2026-12-17T07:30:56Z
   Vendor: FernPaperCo™
   Product Type: Stationery & Office > Planners & Stationery
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0674/8861/2439/files/GCT080-01_2f948dd0-afe9-4cde-80c3-0958219c2de1.jpg?v=1790155988
   Price: $5.85 USD
 - [FernPaperCo™ Embroidered Journal - Studious Dogs](https://fernpaperco.shop/products/embroidered-journal-studious-dogs): Shop the authentic FernPaperCo™ Embroidered Journal - Studious Dogs. Crafted with exceptional quality, timeless design, and unmatched style. Order now from...
-  Updated: 2026-10-03T07:51:47Z
+  Updated: 2026-12-17T07:30:57Z
   Vendor: FernPaperCo™
   Product Type: Stationery & Office > Planners & Stationery
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0674/8861/2439/files/JNE007-01_2bcd5a86-c18d-44b2-827a-f8b2fe8d39ae.jpg?v=1790155990
   Price: $30.60 USD
 - [FernPaperCo™ Bookmark - Book Club | Premium Home & Lifestyle](https://fernpaperco.shop/products/bookmark-book-club): Shop the authentic FernPaperCo™ Bookmark - Book Club. Crafted with exceptional quality, timeless design, and unmatched style. Order now from FernPaperCo™...
-  Updated: 2026-10-03T07:51:47Z
+  Updated: 2026-12-17T07:30:57Z
   Vendor: FernPaperCo™
   Product Type: Stationery & Office > Planners & Stationery
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0674/8861/2439/files/BSM001-01.jpg?v=1790155991
   Price: $9.00 USD
 - [FernPaperCo™ Mouse Pad - Bookshelf | Premium Home & Lifestyle](https://fernpaperco.shop/products/mouse-pad-bookshelf): Shop the authentic FernPaperCo™ Mouse Pad - Bookshelf. Crafted with exceptional quality, timeless design, and unmatched style. Order now from FernPaperCo...
-  Updated: 2026-10-03T07:51:47Z
+  Updated: 2026-12-17T07:30:57Z
   Vendor: FernPaperCo™
   Product Type: Stationery & Office > Planners & Stationery
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0674/8861/2439/files/MPM004-01.jpg?v=1790155993
   Price: $16.20 USD
 - [FernPaperCo™ Embroidered Baby Book - Storybook](https://fernpaperco.shop/products/embroidered-baby-book-storybook): Shop the authentic FernPaperCo™ Embroidered Baby Book - Storybook. Crafted with exceptional quality, timeless design, and unmatched style. Order now from C...
-  Updated: 2026-10-03T07:51:48Z
+  Updated: 2026-12-17T07:30:57Z
   Vendor: FernPaperCo™
   Product Type: Stationery & Office > Planners & Stationery
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0674/8861/2439/files/JBB001-01_e2eeabca-7650-42eb-ae18-1c16efe04201.jpg?v=1790155995
   Price: $79.20 USD
 - [FernPaperCo™ Checklist Notepad - To Do or Not To Do](https://fernpaperco.shop/products/checklist-notepad-to-do-or-not-to-do): Shop the authentic FernPaperCo™ Checklist Notepad - To Do or Not To Do. Crafted with exceptional quality, timeless design, and unmatched style. Order now f...
-  Updated: 2026-10-03T07:51:48Z
+  Updated: 2026-12-17T07:30:58Z
   Vendor: FernPaperCo™
   Product Type: Stationery & Office > Planners & Stationery
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0674/8861/2439/files/npm027-01.jpg?v=1790155997
   Price: $12.60 USD
 - [FernPaperCo™ Gel Pen Set of 2 - Halloween Argyle](https://fernpaperco.shop/products/gel-pen-set-of-2-halloween-argyle): Shop the authentic FernPaperCo™ Gel Pen Set of 2 - Halloween Argyle. Crafted with exceptional quality, timeless design, and unmatched style. Order now from...
-  Updated: 2026-10-03T07:51:48Z
+  Updated: 2026-12-17T07:30:58Z
   Vendor: FernPaperCo™
   Product Type: Stationery & Office > Planners & Stationery
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0674/8861/2439/files/PAS009-01.jpg?v=1790155999
   Price: $10.80 USD
 - [FernPaperCo™ Book Stack Birthday Card - Single Card](https://fernpaperco.shop/products/book-stack-birthday-card-single-card): Shop the authentic FernPaperCo™ Book Stack Birthday Card - Single Card. Crafted with exceptional quality, timeless design, and unmatched style. Order now f...
-  Updated: 2026-10-03T07:51:48Z
+  Updated: 2026-12-17T07:30:58Z
   Vendor: FernPaperCo™
   Product Type: Stationery & Office > Planners & Stationery
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0674/8861/2439/files/GCB118-01.jpg?v=1790156000
   Price: $5.85 USD
 - [FernPaperCo™ Embroidered Journal - Studious Cats](https://fernpaperco.shop/products/embroidered-journal-studious-cats): Shop the authentic FernPaperCo™ Embroidered Journal - Studious Cats. Crafted with exceptional quality, timeless design, and unmatched style. Order now from...
-  Updated: 2026-10-03T07:51:48Z
+  Updated: 2026-12-17T07:30:59Z
   Vendor: FernPaperCo™
   Product Type: Stationery & Office > Planners & Stationery
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0674/8861/2439/files/JNE006-01_97730681-2977-42aa-a4df-4cb19bf7b334.jpg?v=1790156002
   Price: $30.60 USD
 - [FernPaperCo™ Keepsake Card Box - Storybook](https://fernpaperco.shop/products/keepsake-card-box-storybook): Shop the authentic FernPaperCo™ Keepsake Card Box - Storybook. Crafted with exceptional quality, timeless design, and unmatched style. Order now from Clove...
-  Updated: 2026-10-03T07:51:48Z
+  Updated: 2026-12-17T07:30:59Z
   Vendor: FernPaperCo™
   Product Type: Stationery & Office > Planners & Stationery
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0674/8861/2439/files/ACB006-02_b81343ca-3d90-4c8f-ad42-5731feaeec44.jpg?v=1790156004
   Price: $28.80 USD
 - [FernPaperCo™ Everyday Personalized Stationery - Book Club](https://fernpaperco.shop/products/everyday-personalized-stationery-book-club): Shop the authentic FernPaperCo™ Everyday Personalized Stationery - Book Club. Crafted with exceptional quality, timeless design, and unmatched style. Order...
-  Updated: 2026-10-03T07:51:48Z
+  Updated: 2026-12-17T07:30:59Z
   Vendor: FernPaperCo™
   Product Type: Stationery & Office > Planners & Stationery
   Availability: Available
@@ -2386,392 +2386,392 @@
     Availability: Available
     Price: $342.00 USD
 - [FernPaperCo™ Best Coach Ever Love & Friendship Card - Single Card](https://fernpaperco.shop/products/best-coach-ever-love-friendship-card-single-card): Shop the authentic FernPaperCo™ Best Coach Ever Love & Friendship Card - Single Card. Crafted with exceptional quality, timeless design, and unmatched styl...
-  Updated: 2026-10-03T07:51:49Z
+  Updated: 2026-12-17T07:30:59Z
   Vendor: FernPaperCo™
   Product Type: Stationery & Office > Planners & Stationery
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0674/8861/2439/files/GCM211-01_01e391e4-303c-4fbc-8d29-e2cc6a2b2c10.jpg?v=1790156007
   Price: $5.85 USD
 - [FernPaperCo™ Writing Pencils - Cats & Dogs](https://fernpaperco.shop/products/writing-pencils-cats-dogs): Shop the authentic FernPaperCo™ Writing Pencils - Cats & Dogs. Crafted with exceptional quality, timeless design, and unmatched style. Order now from Clove...
-  Updated: 2026-10-03T07:51:49Z
+  Updated: 2026-12-17T07:31:00Z
   Vendor: FernPaperCo™
   Product Type: Stationery & Office > Planners & Stationery
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0674/8861/2439/files/bpa006-01.jpg?v=1790156010
   Price: $14.40 USD
 - [FernPaperCo™ Writing Pen - Book Club | Premium Home & Lifestyle](https://fernpaperco.shop/products/writing-pen-book-club): Shop the authentic FernPaperCo™ Writing Pen - Book Club. Crafted with exceptional quality, timeless design, and unmatched style. Order now from Cloverpaper...
-  Updated: 2026-10-03T07:51:49Z
+  Updated: 2026-12-17T07:31:00Z
   Vendor: FernPaperCo™
   Product Type: Stationery & Office > Planners & Stationery
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0674/8861/2439/files/pen010-01.jpg?v=1790156011
   Price: $16.20 USD
 - [FernPaperCo™ Bookmark - Studious Dogs | Premium Home & Lifestyle](https://fernpaperco.shop/products/bookmark-studious-dogs): Shop the authentic FernPaperCo™ Bookmark - Studious Dogs. Crafted with exceptional quality, timeless design, and unmatched style. Order now from Cloverpape...
-  Updated: 2026-10-03T07:51:49Z
+  Updated: 2026-12-17T07:31:00Z
   Vendor: FernPaperCo™
   Product Type: Stationery & Office > Planners & Stationery
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0674/8861/2439/files/BSM007-01.jpg?v=1790156014
   Price: $9.00 USD
 - [FernPaperCo™ First Birthday Bear Birthday Card - Single Card](https://fernpaperco.shop/products/first-birthday-bear-birthday-card-single-card): Shop the authentic FernPaperCo™ First Birthday Bear Birthday Card - Single Card. Crafted with exceptional quality, timeless design, and unmatched style. Or...
-  Updated: 2026-10-03T07:51:49Z
+  Updated: 2026-12-17T07:31:00Z
   Vendor: FernPaperCo™
   Product Type: Stationery & Office > Planners & Stationery
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0674/8861/2439/files/GCB114-01_50aab77a-d4e8-4e4b-889b-62e0fc44041b.jpg?v=1790156015
   Price: $5.85 USD
 - [FernPaperCo™ Checklist Notepad - Cool Cats](https://fernpaperco.shop/products/checklist-notepad-cool-cats): Shop the authentic FernPaperCo™ Checklist Notepad - Cool Cats. Crafted with exceptional quality, timeless design, and unmatched style. Order now from Clove...
-  Updated: 2026-10-03T07:51:49Z
+  Updated: 2026-12-17T07:31:01Z
   Vendor: FernPaperCo™
   Product Type: Stationery & Office > Planners & Stationery
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0674/8861/2439/files/NPM050-01.jpg?v=1790156016
   Price: $12.60 USD
 - [FernPaperCo™ 2026-2027 12-Month Academic Appointment Notebook - Pais](https://fernpaperco.shop/products/2026-2027-12-month-academic-appointment-notebook-paisley): Shop the authentic FernPaperCo™ 2026-2027 12-Month Academic Appointment Notebook - Paisley. Crafted with exceptional quality, timeless design, and unmatche...
-  Updated: 2026-10-03T07:51:49Z
+  Updated: 2026-12-17T18:20:05Z
   Vendor: FernPaperCo™
   Product Type: Stationery & Office > Planners & Stationery
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0674/8861/2439/files/PLD008-01_508cd57a-8ebb-4e8f-8beb-60ae6ec53e60.jpg?v=1790156018
   Price: $10.26 USD
 - [FernPaperCo™ 2026-2027 17-Month Academic Hardcover Spiral Planner -](https://fernpaperco.shop/products/2026-2027-17-month-academic-hardcover-spiral-planner-garden-study): Shop the authentic FernPaperCo™ 2026-2027 17-Month Academic Hardcover Spiral Planner - Garden Study. Crafted with exceptional quality, timeless design, and...
-  Updated: 2026-10-03T07:51:50Z
+  Updated: 2026-12-17T07:31:01Z
   Vendor: FernPaperCo™
   Product Type: Stationery & Office > Planners & Stationery
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0674/8861/2439/files/PLS021-01_6ee594c0-7773-4048-ad40-4ac21e593159.jpg?v=1790156020
   Price: $27.36 USD
 - [FernPaperCo™ Classic Baby Blocks Baby Card - Single Card](https://fernpaperco.shop/products/classic-baby-blocks-baby-card-single-card): Shop the authentic FernPaperCo™ Classic Baby Blocks Baby Card - Single Card. Crafted with exceptional quality, timeless design, and unmatched style. Order ...
-  Updated: 2026-10-03T07:51:50Z
+  Updated: 2026-12-17T07:31:01Z
   Vendor: FernPaperCo™
   Product Type: Stationery & Office > Planners & Stationery
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0674/8861/2439/files/GCK028-01_c64cc587-e4e0-480e-b88f-76ff22a9c6e8.jpg?v=1790156022
   Price: $5.85 USD
 - [FernPaperCo™ 2026-2027 17-Month Academic Covered Spiral Planner - La](https://fernpaperco.shop/products/2026-2027-17-month-academic-covered-spiral-planner-ladies-night-book-club): Shop the authentic FernPaperCo™ 2026-2027 17-Month Academic Covered Spiral Planner - Ladies Night Book Club. Crafted with exceptional quality, timeless des...
-  Updated: 2026-11-26T11:25:36Z
+  Updated: 2026-12-17T07:31:02Z
   Vendor: FernPaperCo™
   Product Type: Stationery & Office > Planners & Stationery
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0674/8861/2439/files/PLM031-01.jpg?v=1790156024
   Price: $27.36 USD
 - [FernPaperCo™ 2027 Desk Calendar - Country Farm](https://fernpaperco.shop/products/2027-desk-calendar-country-farm): Shop the authentic FernPaperCo™ 2027 Desk Calendar - Country Farm. Crafted with exceptional quality, timeless design, and unmatched style. Order now from C...
-  Updated: 2026-10-03T07:51:50Z
+  Updated: 2026-12-17T07:31:02Z
   Vendor: FernPaperCo™
   Product Type: Stationery & Office > Planners & Stationery
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0674/8861/2439/files/CAL109-00_f74cdaff-20d9-4c6b-9ee3-1270c7a047a4.jpg?v=1790156026
   Price: $19.80 USD
 - [FernPaperCo™ 2026-2027 17-Month Academic Covered Spiral Planner - Pa](https://fernpaperco.shop/products/2026-2027-17-month-academic-covered-spiral-planner-paisley): Shop the authentic FernPaperCo™ 2026-2027 17-Month Academic Covered Spiral Planner - Paisley. Crafted with exceptional quality, timeless design, and unmatc...
-  Updated: 2026-10-03T07:51:50Z
+  Updated: 2026-12-17T07:31:02Z
   Vendor: FernPaperCo™
   Product Type: Stationery & Office > Planners & Stationery
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0674/8861/2439/files/PLM032-01.jpg?v=1790156027
   Price: $27.36 USD
 - [FernPaperCo™ Checklist Notepad - To Do | Premium Home & Lifestyle](https://fernpaperco.shop/products/checklist-notepad-to-do): Shop the authentic FernPaperCo™ Checklist Notepad - To Do. Crafted with exceptional quality, timeless design, and unmatched style. Order now from Cloverpap...
-  Updated: 2026-10-03T07:51:50Z
+  Updated: 2026-12-17T07:31:03Z
   Vendor: FernPaperCo™
   Product Type: Stationery & Office > Planners & Stationery
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0674/8861/2439/files/npm033-01.jpg?v=1790156029
   Price: $12.60 USD
 - [FernPaperCo™ Checklist Notepad - Dog Days | Premium Home & Lifestyle](https://fernpaperco.shop/products/checklist-notepad-dog-days): Shop the authentic FernPaperCo™ Checklist Notepad - Dog Days. Crafted with exceptional quality, timeless design, and unmatched style. Order now from Clover...
-  Updated: 2026-10-03T07:51:50Z
+  Updated: 2026-12-17T07:31:03Z
   Vendor: FernPaperCo™
   Product Type: Stationery & Office > Planners & Stationery
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0674/8861/2439/files/NPM049-01.jpg?v=1790156031
   Price: $12.60 USD
 - [FernPaperCo™ Tea Towel - Haunted House | Premium Home & Lifestyle](https://fernpaperco.shop/products/tea-towel-haunted-house): Shop the authentic FernPaperCo™ Tea Towel - Haunted House. Crafted with exceptional quality, timeless design, and unmatched style. Order now from Cloverpap...
-  Updated: 2026-10-03T07:51:51Z
+  Updated: 2026-12-17T07:31:03Z
   Vendor: FernPaperCo™
   Product Type: Kitchen & Dining > Kitchen Linens
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0674/8861/2439/files/TEA026-01_41bda5f5-3726-44f4-a16d-012a59d35b14.jpg?v=1790156033
   Price: $19.80 USD
 - [FernPaperCo™ Porcelain Mug - Halloween Argyle](https://fernpaperco.shop/products/porcelain-mug-halloween-argyle): Shop the authentic FernPaperCo™ Porcelain Mug - Halloween Argyle. Crafted with exceptional quality, timeless design, and unmatched style. Order now from Cl...
-  Updated: 2026-10-03T07:51:51Z
+  Updated: 2026-12-17T07:31:03Z
   Vendor: FernPaperCo™
   Product Type: Kitchen & Dining > Drinkware
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0674/8861/2439/files/MUG025-01.jpg?v=1790156035
   Price: $21.60 USD
 - [FernPaperCo™ Spatula Set - Halloween Parade](https://fernpaperco.shop/products/spatula-set-halloween-parade): Shop the authentic FernPaperCo™ Spatula Set - Halloween Parade. Crafted with exceptional quality, timeless design, and unmatched style. Order now from Clov...
-  Updated: 2026-10-03T07:51:51Z
+  Updated: 2026-12-17T07:31:04Z
   Vendor: FernPaperCo™
   Product Type: Home & Living > Lifestyle Decor
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0674/8861/2439/files/SPA001-01.jpg?v=1790156037
   Price: $16.20 USD
 - [FernPaperCo™ Melamine Serving Platter with Handles - Halloween Parad](https://fernpaperco.shop/products/melamine-serving-platter-with-handles-halloween-parade): Shop the authentic FernPaperCo™ Melamine Serving Platter with Handles - Halloween Parade. Crafted with exceptional quality, timeless design, and unmatched ...
-  Updated: 2026-10-03T07:51:51Z
+  Updated: 2026-12-17T07:31:04Z
   Vendor: FernPaperCo™
   Product Type: Home & Living > Lifestyle Decor
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0674/8861/2439/files/MST003-01.jpg?v=1790156039
   Price: $21.60 USD
 - [FernPaperCo™ Melamine Serving Bowl - Halloween Parade](https://fernpaperco.shop/products/melamine-serving-bowl-halloween-parade): Shop the authentic FernPaperCo™ Melamine Serving Bowl - Halloween Parade. Crafted with exceptional quality, timeless design, and unmatched style. Order now...
-  Updated: 2026-10-03T07:51:51Z
+  Updated: 2026-12-17T07:31:04Z
   Vendor: FernPaperCo™
   Product Type: Home & Living > Lifestyle Decor
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0674/8861/2439/files/MSB002-01.jpg?v=1790156040
   Price: $21.60 USD
 - [FernPaperCo™ Tea Towel - Halloween Argyle | Premium Home & Lifestyle](https://fernpaperco.shop/products/tea-towel-halloween-argyle): Shop the authentic FernPaperCo™ Tea Towel - Halloween Argyle. Crafted with exceptional quality, timeless design, and unmatched style. Order now from Clover...
-  Updated: 2026-10-03T07:51:51Z
+  Updated: 2026-12-17T07:31:05Z
   Vendor: FernPaperCo™
   Product Type: Kitchen & Dining > Kitchen Linens
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0674/8861/2439/files/TEA021-01.jpg?v=1790156042
   Price: $19.80 USD
 - [FernPaperCo™ Melamine Assorted Dessert Plates - Halloween Parade](https://fernpaperco.shop/products/melamine-assorted-dessert-plates-halloween-parade): Shop the authentic FernPaperCo™ Melamine Assorted Dessert Plates - Halloween Parade. Crafted with exceptional quality, timeless design, and unmatched style...
-  Updated: 2026-10-03T07:51:51Z
+  Updated: 2026-12-17T07:31:05Z
   Vendor: FernPaperCo™
   Product Type: Home & Living > Lifestyle Decor
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0674/8861/2439/files/MPS002-01.jpg?v=1790156044
   Price: $30.60 USD
 - [FernPaperCo™ Tea Towel - Halloween Parade | Premium Home & Lifestyle](https://fernpaperco.shop/products/tea-towel-halloween-parade): Shop the authentic FernPaperCo™ Tea Towel - Halloween Parade. Crafted with exceptional quality, timeless design, and unmatched style. Order now from Clover...
-  Updated: 2026-10-03T07:51:52Z
+  Updated: 2026-12-17T07:31:05Z
   Vendor: FernPaperCo™
   Product Type: Kitchen & Dining > Kitchen Linens
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0674/8861/2439/files/TEA015-01.jpg?v=1790156045
   Price: $19.80 USD
 - [FernPaperCo™ 16 oz. Coffee Mug - Halloween Parade](https://fernpaperco.shop/products/16-oz-coffee-mug-halloween-parade): Shop the authentic FernPaperCo™ 16 oz. Coffee Mug - Halloween Parade. Crafted with exceptional quality, timeless design, and unmatched style. Order now fro...
-  Updated: 2026-10-03T07:51:52Z
+  Updated: 2026-12-17T07:31:05Z
   Vendor: FernPaperCo™
   Product Type: Kitchen & Dining > Drinkware
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0674/8861/2439/files/RP2516GHPC-01.jpg?v=1790156047
   Price: $36.00 USD
 - [FernPaperCo™ Porcelain Mug - Halloween Parade](https://fernpaperco.shop/products/porcelain-mug-halloween-parade): Shop the authentic FernPaperCo™ Porcelain Mug - Halloween Parade. Crafted with exceptional quality, timeless design, and unmatched style. Order now from Cl...
-  Updated: 2026-10-03T07:51:52Z
+  Updated: 2026-12-17T07:31:06Z
   Vendor: FernPaperCo™
   Product Type: Kitchen & Dining > Drinkware
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0674/8861/2439/files/MUG019-01.jpg?v=1790156049
   Price: $21.60 USD
 - [FernPaperCo™ Tea Towel - Grateful Harvest | Premium Home & Lifestyle](https://fernpaperco.shop/products/tea-towel-grateful-harvest): Shop the authentic FernPaperCo™ Tea Towel - Grateful Harvest. Crafted with exceptional quality, timeless design, and unmatched style. Order now from Clover...
-  Updated: 2026-10-03T07:51:52Z
+  Updated: 2026-12-17T07:31:06Z
   Vendor: FernPaperCo™
   Product Type: Kitchen & Dining > Kitchen Linens
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0674/8861/2439/files/TEA016-01.jpg?v=1790156051
   Price: $19.80 USD
 - [FernPaperCo™ Porcelain Mug - Pencils | Premium Home & Lifestyle](https://fernpaperco.shop/products/porcelain-mug-pencils): Shop the authentic FernPaperCo™ Porcelain Mug - Pencils. Crafted with exceptional quality, timeless design, and unmatched style. Order now from Cloverpaper...
-  Updated: 2026-10-03T07:51:52Z
+  Updated: 2026-12-17T07:31:06Z
   Vendor: FernPaperCo™
   Product Type: Kitchen & Dining > Drinkware
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0674/8861/2439/files/MUG031-01_40ed3a06-e43f-41fa-a2bd-258365010fe0.jpg?v=1790156052
   Price: $21.60 USD
 - [FernPaperCo™ Porcelain Mug - Haunted House](https://fernpaperco.shop/products/porcelain-mug-haunted-house): Shop the authentic FernPaperCo™ Porcelain Mug - Haunted House. Crafted with exceptional quality, timeless design, and unmatched style. Order now from Clove...
-  Updated: 2026-10-03T07:51:52Z
+  Updated: 2026-12-17T07:31:06Z
   Vendor: FernPaperCo™
   Product Type: Kitchen & Dining > Drinkware
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0674/8861/2439/files/MUG034-01_64abbdfb-8d24-4fa9-8683-f6f51af93372.jpg?v=1790156054
   Price: $21.60 USD
 - [FernPaperCo™ Recipe Binder - Home Sweet Home](https://fernpaperco.shop/products/recipe-binder-home-sweet-home): Shop the authentic FernPaperCo™ Recipe Binder - Home Sweet Home. Crafted with exceptional quality, timeless design, and unmatched style. Order now from Clo...
-  Updated: 2026-10-03T07:51:52Z
+  Updated: 2026-12-17T07:31:07Z
   Vendor: FernPaperCo™
   Product Type: Home & Living > Lifestyle Decor
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0674/8861/2439/files/BMR004-01_b0df9a33-818f-41c4-8082-88d69271c263.jpg?v=1790156056
   Price: $36.00 USD
 - [FernPaperCo™ Tea Towel - Country Farm Gingham](https://fernpaperco.shop/products/tea-towel-country-farm-gingham): Shop the authentic FernPaperCo™ Tea Towel - Country Farm Gingham. Crafted with exceptional quality, timeless design, and unmatched style. Order now from Cl...
-  Updated: 2026-10-03T07:51:53Z
+  Updated: 2026-12-17T07:31:07Z
   Vendor: FernPaperCo™
   Product Type: Kitchen & Dining > Kitchen Linens
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0674/8861/2439/files/TEA024-01_f34f7534-f3ea-4c80-8001-f4945db25765.jpg?v=1790156058
   Price: $23.40 USD
 - [FernPaperCo™ Porcelain Butter Dish - Home Sweet Home](https://fernpaperco.shop/products/porcelain-butter-dish-home-sweet-home): Shop the authentic FernPaperCo™ Porcelain Butter Dish - Home Sweet Home. Crafted with exceptional quality, timeless design, and unmatched style. Order now ...
-  Updated: 2026-10-03T07:51:53Z
+  Updated: 2026-12-17T07:31:07Z
   Vendor: FernPaperCo™
   Product Type: Home & Living > Lifestyle Decor
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0674/8861/2439/files/BTR001-01.jpg?v=1790156059
   Price: $36.00 USD
 - [FernPaperCo™ Porcelain Mug - World's Best Teacher](https://fernpaperco.shop/products/porcelain-mug-worlds-best-teacher): Shop the authentic FernPaperCo™ Porcelain Mug - World's Best Teacher. Crafted with exceptional quality, timeless design, and unmatched style. Order now fro...
-  Updated: 2026-10-03T07:51:53Z
+  Updated: 2026-12-17T07:31:08Z
   Vendor: FernPaperCo™
   Product Type: Kitchen & Dining > Drinkware
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0674/8861/2439/files/mug010-01.jpg?v=1790156061
   Price: $21.60 USD
 - [FernPaperCo™ Recipe Tin - Home Sweet Home | Premium Home & Lifestyle](https://fernpaperco.shop/products/recipe-tin-home-sweet-home): Shop the authentic FernPaperCo™ Recipe Tin - Home Sweet Home. Crafted with exceptional quality, timeless design, and unmatched style. Order now from Clover...
-  Updated: 2026-10-03T07:51:53Z
+  Updated: 2026-12-17T07:31:08Z
   Vendor: FernPaperCo™
   Product Type: Home & Living > Lifestyle Decor
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0674/8861/2439/files/BRC014-01_35322a08-ad80-4aa7-a188-13c1d3a48aff.jpg?v=1790156063
   Price: $34.20 USD
 - [FernPaperCo™ Porcelain Canister - Home Sweet Home](https://fernpaperco.shop/products/porcelain-canister-home-sweet-home): Shop the authentic FernPaperCo™ Porcelain Canister - Home Sweet Home. Crafted with exceptional quality, timeless design, and unmatched style. Order now fro...
-  Updated: 2026-10-03T07:51:53Z
+  Updated: 2026-12-17T07:31:08Z
   Vendor: FernPaperCo™
   Product Type: Home & Living > Lifestyle Decor
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0674/8861/2439/files/KCS001-01_0d76c168-23b4-413c-a222-f13fb102604c.jpg?v=1790156065
   Price: $43.20 USD
 - [FernPaperCo™ Market Pad - Butter Not Forget](https://fernpaperco.shop/products/market-pad-butter-not-forget): Shop the authentic FernPaperCo™ Market Pad - Butter Not Forget. Crafted with exceptional quality, timeless design, and unmatched style. Order now from Clov...
-  Updated: 2026-10-03T07:51:53Z
+  Updated: 2026-12-17T07:31:08Z
   Vendor: FernPaperCo™
   Product Type: Stationery & Office > Planners & Stationery
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0674/8861/2439/files/NPS022-01_3ba2d815-11f7-42d3-a97f-3a4f2364d442.jpg?v=1790156066
   Price: $13.50 USD
 - [FernPaperCo™ 24 oz. Cold Cup - Ghosts | Premium Home & Lifestyle](https://fernpaperco.shop/products/24-oz-cold-cup-ghosts): Shop the authentic FernPaperCo™ 24 oz. Cold Cup - Ghosts. Crafted with exceptional quality, timeless design, and unmatched style. Order now from Cloverpape...
-  Updated: 2026-10-03T07:51:53Z
+  Updated: 2026-12-17T07:31:09Z
   Vendor: FernPaperCo™
   Product Type: Kitchen & Dining > Drinkware
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0674/8861/2439/files/RP2224MBG-01.jpg?v=1790156068
   Price: $36.00 USD
 - [FernPaperCo™ Oven Mitt - Home Sweet Home | Premium Home & Lifestyle](https://fernpaperco.shop/products/oven-mitt-home-sweet-home): Shop the authentic FernPaperCo™ Oven Mitt - Home Sweet Home. Crafted with exceptional quality, timeless design, and unmatched style. Order now from Cloverp...
-  Updated: 2026-10-03T07:51:54Z
+  Updated: 2026-12-17T07:31:09Z
   Vendor: FernPaperCo™
   Product Type: Home & Living > Lifestyle Decor
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0674/8861/2439/files/OMM007-01_dcbd34fd-8656-4015-bb59-df4e3b8d34b4.jpg?v=1790156070
   Price: $16.20 USD
 - [FernPaperCo™ Tea Towel - Helena | Premium Home & Lifestyle](https://fernpaperco.shop/products/tea-towel-helena): Shop the authentic FernPaperCo™ Tea Towel - Helena. Crafted with exceptional quality, timeless design, and unmatched style. Order now from FernPaperCo™ w...
-  Updated: 2026-10-03T07:51:54Z
+  Updated: 2026-12-17T07:31:09Z
   Vendor: FernPaperCo™
   Product Type: Kitchen & Dining > Kitchen Linens
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0674/8861/2439/files/TEA023-01_e3c93aca-9416-4a32-b726-7bed1d8d9090.jpg?v=1790156072
   Price: $19.80 USD
 - [FernPaperCo™ Recipe Cards - Home Sweet Home](https://fernpaperco.shop/products/recipe-cards-home-sweet-home): Shop the authentic FernPaperCo™ Recipe Cards - Home Sweet Home. Crafted with exceptional quality, timeless design, and unmatched style. Order now from Clov...
-  Updated: 2026-10-03T07:51:54Z
+  Updated: 2026-12-17T07:31:09Z
   Vendor: FernPaperCo™
   Product Type: Stationery & Office > Planners & Stationery
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0674/8861/2439/files/RCM011-01_e4b27cfd-52b9-4e11-a3dc-12c05f5b0ecc.jpg?v=1790156074
   Price: $13.50 USD
 - [FernPaperCo™ Pot Holder - Home Sweet Home | Premium Home & Lifestyle](https://fernpaperco.shop/products/pot-holder-home-sweet-home): Shop the authentic FernPaperCo™ Pot Holder - Home Sweet Home. Crafted with exceptional quality, timeless design, and unmatched style. Order now from Clover...
-  Updated: 2026-10-03T07:51:54Z
+  Updated: 2026-12-17T07:31:10Z
   Vendor: FernPaperCo™
   Product Type: Home & Living > Lifestyle Decor
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0674/8861/2439/files/OPH005-01_2674e456-d11f-447f-8a47-68715cf8abee.jpg?v=1790156075
   Price: $14.40 USD
 - [FernPaperCo™ Recipe Cards - Artichoke | Premium Home & Lifestyle](https://fernpaperco.shop/products/recipe-cards-artichoke): Shop the authentic FernPaperCo™ Recipe Cards - Artichoke. Crafted with exceptional quality, timeless design, and unmatched style. Order now from Cloverpape...
-  Updated: 2026-10-03T07:51:54Z
+  Updated: 2026-12-17T07:31:10Z
   Vendor: FernPaperCo™
   Product Type: Stationery & Office > Planners & Stationery
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0674/8861/2439/files/RCM010-01.jpg?v=1790156077
   Price: $13.50 USD
 - [FernPaperCo™ Recipe Tin - Artichoke | Premium Home & Lifestyle](https://fernpaperco.shop/products/recipe-tin-artichoke): Shop the authentic FernPaperCo™ Recipe Tin - Artichoke. Crafted with exceptional quality, timeless design, and unmatched style. Order now from Cloverpaperc...
-  Updated: 2026-10-03T07:51:54Z
+  Updated: 2026-12-17T07:31:10Z
   Vendor: FernPaperCo™
   Product Type: Home & Living > Lifestyle Decor
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0674/8861/2439/files/BRC013-01.jpg?v=1790156078
   Price: $34.20 USD
 - [FernPaperCo™ Market Pad - Grateful Harvest](https://fernpaperco.shop/products/market-pad-grateful-harvest): Shop the authentic FernPaperCo™ Market Pad - Grateful Harvest. Crafted with exceptional quality, timeless design, and unmatched style. Order now from Clove...
-  Updated: 2026-10-03T07:51:54Z
+  Updated: 2026-12-17T07:31:11Z
   Vendor: FernPaperCo™
   Product Type: Stationery & Office > Planners & Stationery
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0674/8861/2439/files/NPS019-01.jpg?v=1790156080
   Price: $13.50 USD
 - [FernPaperCo™ Tea Towel - Home Sweet Home | Premium Home & Lifestyle](https://fernpaperco.shop/products/tea-towel-home-sweet-home): Shop the authentic FernPaperCo™ Tea Towel - Home Sweet Home. Crafted with exceptional quality, timeless design, and unmatched style. Order now from Cloverp...
-  Updated: 2026-10-03T07:51:54Z
+  Updated: 2026-12-17T07:31:11Z
   Vendor: FernPaperCo™
   Product Type: Kitchen & Dining > Kitchen Linens
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0674/8861/2439/files/TEA019-01.jpg?v=1790156082
   Price: $19.80 USD
 - [FernPaperCo™ Tea Towel - Artichoke | Premium Home & Lifestyle](https://fernpaperco.shop/products/tea-towel-artichoke): Shop the authentic FernPaperCo™ Tea Towel - Artichoke. Crafted with exceptional quality, timeless design, and unmatched style. Order now from FernPaperCo...
-  Updated: 2026-10-03T07:51:55Z
+  Updated: 2026-12-17T07:31:11Z
   Vendor: FernPaperCo™
   Product Type: Kitchen & Dining > Kitchen Linens
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0674/8861/2439/files/TEA020-01.jpg?v=1790156084
   Price: $19.80 USD
 - [FernPaperCo™ Porcelain Spoon Rest - Home Sweet Home](https://fernpaperco.shop/products/porcelain-spoon-rest-home-sweet-home): Shop the authentic FernPaperCo™ Porcelain Spoon Rest - Home Sweet Home. Crafted with exceptional quality, timeless design, and unmatched style. Order now f...
-  Updated: 2026-10-03T07:51:55Z
+  Updated: 2026-12-17T07:31:11Z
   Vendor: FernPaperCo™
   Product Type: Home & Living > Lifestyle Decor
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0674/8861/2439/files/SPR003-01_a547aa15-df48-4843-a9f0-009313f21a07.jpg?v=1790156085
   Price: $19.80 USD
 - [FernPaperCo™ Pot Holder - Artichoke | Premium Home & Lifestyle](https://fernpaperco.shop/products/pot-holder-artichoke): Shop the authentic FernPaperCo™ Pot Holder - Artichoke. Crafted with exceptional quality, timeless design, and unmatched style. Order now from Cloverpaperc...
-  Updated: 2026-10-03T07:51:55Z
+  Updated: 2026-12-17T07:31:12Z
   Vendor: FernPaperCo™
   Product Type: Home & Living > Lifestyle Decor
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0674/8861/2439/files/OPH003-01.jpg?v=1790156087
   Price: $14.40 USD
 - [FernPaperCo™ Large Porcelain Serving Platter - Home Sweet Home](https://fernpaperco.shop/products/large-porcelain-serving-platter-home-sweet-home): Shop the authentic FernPaperCo™ Large Porcelain Serving Platter - Home Sweet Home. Crafted with exceptional quality, timeless design, and unmatched style. ...
-  Updated: 2026-10-03T07:51:55Z
+  Updated: 2026-12-17T07:31:12Z
   Vendor: FernPaperCo™
   Product Type: Home & Living > Lifestyle Decor
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0674/8861/2439/files/TST005-01.jpg?v=1790156089
   Price: $61.20 USD
 - [FernPaperCo™ Porcelain Dessert Plate Set - Home Sweet Home](https://fernpaperco.shop/products/porcelain-dessert-plate-set-home-sweet-home): Shop the authentic FernPaperCo™ Porcelain Dessert Plate Set - Home Sweet Home. Crafted with exceptional quality, timeless design, and unmatched style. Orde...
-  Updated: 2026-10-03T07:51:55Z
+  Updated: 2026-12-17T07:31:12Z
   Vendor: FernPaperCo™
   Product Type: Home & Living > Lifestyle Decor
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0674/8861/2439/files/TPS006-01.jpg?v=1790156091
   Price: $70.20 USD
 - [FernPaperCo™ Oven Mitt - Artichoke | Premium Home & Lifestyle](https://fernpaperco.shop/products/oven-mitt-artichoke): Shop the authentic FernPaperCo™ Oven Mitt - Artichoke. Crafted with exceptional quality, timeless design, and unmatched style. Order now from FernPaperCo...
-  Updated: 2026-10-03T07:51:55Z
+  Updated: 2026-12-17T07:31:12Z
   Vendor: FernPaperCo™
   Product Type: Home & Living > Lifestyle Decor
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0674/8861/2439/files/OMM005-01.jpg?v=1790156092
   Price: $16.20 USD
 - [FernPaperCo™ Cotton Napkin Set - Home Sweet Home](https://fernpaperco.shop/products/cotton-napkin-set-home-sweet-home): Shop the authentic FernPaperCo™ Cotton Napkin Set - Home Sweet Home. Crafted with exceptional quality, timeless design, and unmatched style. Order now from...
-  Updated: 2026-10-03T07:51:55Z
+  Updated: 2026-12-17T07:31:13Z
   Vendor: FernPaperCo™
   Product Type: Kitchen & Dining > Kitchen Linens
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0674/8861/2439/files/TLNP10-06.jpg?v=1790156095
   Price: $48.60 USD
 - [FernPaperCo™ Melamine Assorted Dessert Plates - Seaside](https://fernpaperco.shop/products/melamine-assorted-dessert-plates-seaside): Shop the authentic FernPaperCo™ Melamine Assorted Dessert Plates - Seaside. Crafted with exceptional quality, timeless design, and unmatched style. Order n...
-  Updated: 2026-10-03T07:51:56Z
+  Updated: 2026-12-17T07:31:13Z
   Vendor: FernPaperCo™
   Product Type: Home & Living > Lifestyle Decor
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0674/8861/2439/files/MPS008-01_980afa68-335a-4553-99eb-0913334c7a36.jpg?v=1790156096
   Price: $30.60 USD
 - [FernPaperCo™ Tea Towel - Seaside | Premium Home & Lifestyle](https://fernpaperco.shop/products/tea-towel-seaside): Shop the authentic FernPaperCo™ Tea Towel - Seaside. Crafted with exceptional quality, timeless design, and unmatched style. Order now from FernPaperCo™ ...
-  Updated: 2026-10-03T07:51:56Z
+  Updated: 2026-12-17T07:31:13Z
   Vendor: FernPaperCo™
   Product Type: Kitchen & Dining > Kitchen Linens
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0674/8861/2439/files/TEA025-02.jpg?v=1790156098
   Price: $19.80 USD
 - [FernPaperCo™ Place Cards - Home Sweet Home](https://fernpaperco.shop/products/place-cards-home-sweet-home): Shop the authentic FernPaperCo™ Place Cards - Home Sweet Home. Crafted with exceptional quality, timeless design, and unmatched style. Order now from Clove...
-  Updated: 2026-10-03T07:51:56Z
+  Updated: 2026-12-17T07:31:14Z
   Vendor: FernPaperCo™
   Product Type: Kitchen & Dining > Kitchen Linens
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0674/8861/2439/files/KPC004-10.jpg?v=1790156100
   Price: $9.00 USD
 - [FernPaperCo™ Recipe Cards - Seaside | Premium Home & Lifestyle](https://fernpaperco.shop/products/recipe-cards-seaside): Shop the authentic FernPaperCo™ Recipe Cards - Seaside. Crafted with exceptional quality, timeless design, and unmatched style. Order now from Cloverpaperc...
-  Updated: 2026-10-03T07:51:56Z
+  Updated: 2026-12-17T07:31:14Z
   Vendor: FernPaperCo™
   Product Type: Stationery & Office > Planners & Stationery
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0674/8861/2439/files/RCM012-01_594b67af-1033-4833-ab1c-7603c3565533.jpg?v=1790156101
   Price: $13.50 USD
 - [FernPaperCo™ Market Pad - Seaside | Premium Home & Lifestyle](https://fernpaperco.shop/products/market-pad-seaside): Shop the authentic FernPaperCo™ Market Pad - Seaside. Crafted with exceptional quality, timeless design, and unmatched style. Order now from FernPaperCo™...
-  Updated: 2026-10-03T07:51:56Z
+  Updated: 2026-12-17T07:31:14Z
   Vendor: FernPaperCo™
   Product Type: Stationery & Office > Planners & Stationery
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0674/8861/2439/files/NPS023-01_8aff9211-f5b9-4e9e-8c31-ab75ac481d77.jpg?v=1790156103
   Price: $13.50 USD
 - [FernPaperCo™ Cotton Tablecloth - Rosette | Premium Home & Lifestyle](https://fernpaperco.shop/products/cotton-tablecloth-rosette): Shop the authentic FernPaperCo™ Cotton Tablecloth - Rosette. Crafted with exceptional quality, timeless design, and unmatched style. Order now from Cloverp...
-  Updated: 2026-10-03T07:51:56Z
+  Updated: 2026-12-17T07:31:14Z
   Vendor: FernPaperCo™
   Product Type: Kitchen & Dining > Kitchen Linens
   Availability: Available
@@ -2783,420 +2783,420 @@
     Availability: Available
     Price: $107.10 USD
 - [FernPaperCo™ Melamine Serving Platter - Seaside](https://fernpaperco.shop/products/melamine-serving-platter-seaside): Shop the authentic FernPaperCo™ Melamine Serving Platter - Seaside. Crafted with exceptional quality, timeless design, and unmatched style. Order now from ...
-  Updated: 2026-10-03T07:51:56Z
+  Updated: 2026-12-17T07:31:15Z
   Vendor: FernPaperCo™
   Product Type: Home & Living > Lifestyle Decor
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0674/8861/2439/files/MST007-01_97f381be-7b10-4a7a-b897-60f6916bf499.jpg?v=1790156107
   Price: $21.60 USD
 - [FernPaperCo™ Porcelain Mug - Home Sweet Home](https://fernpaperco.shop/products/porcelain-mug-home-sweet-home): Shop the authentic FernPaperCo™ Porcelain Mug - Home Sweet Home. Crafted with exceptional quality, timeless design, and unmatched style. Order now from Clo...
-  Updated: 2026-10-03T07:51:57Z
+  Updated: 2026-12-17T07:31:15Z
   Vendor: FernPaperCo™
   Product Type: Kitchen & Dining > Drinkware
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0674/8861/2439/files/MUG024-01.jpg?v=1790156108
   Price: $21.60 USD
 - [FernPaperCo™ Cotton Napkin Set - Rosette | Premium Home & Lifestyle](https://fernpaperco.shop/products/cotton-napkin-set-rosette): Shop the authentic FernPaperCo™ Cotton Napkin Set - Rosette. Crafted with exceptional quality, timeless design, and unmatched style. Order now from Cloverp...
-  Updated: 2026-10-03T07:51:57Z
+  Updated: 2026-12-17T07:31:15Z
   Vendor: FernPaperCo™
   Product Type: Kitchen & Dining > Kitchen Linens
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0674/8861/2439/files/TLNP09-06.jpg?v=1790156110
   Price: $48.60 USD
 - [FernPaperCo™ Porcelain Measuring Spoons - Home Sweet Home](https://fernpaperco.shop/products/porcelain-measuring-spoons-home-sweet-home): Shop the authentic FernPaperCo™ Porcelain Measuring Spoons - Home Sweet Home. Crafted with exceptional quality, timeless design, and unmatched style. Order...
-  Updated: 2026-10-03T07:51:57Z
+  Updated: 2026-12-17T07:31:15Z
   Vendor: FernPaperCo™
   Product Type: Home & Living > Lifestyle Decor
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0674/8861/2439/files/KMS001-01.jpg?v=1790156112
   Price: $34.20 USD
 - [FernPaperCo™ Cotton Napkins - Garden Party](https://fernpaperco.shop/products/cotton-napkins-garden-party): Shop the authentic FernPaperCo™ Cotton Napkins - Garden Party. Crafted with exceptional quality, timeless design, and unmatched style. Order now from Clove...
-  Updated: 2026-10-03T07:51:57Z
+  Updated: 2026-12-17T07:31:16Z
   Vendor: FernPaperCo™
   Product Type: Kitchen & Dining > Kitchen Linens
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0674/8861/2439/files/TLNP04-01.jpg?v=1790156115
   Price: $39.60 USD
 - [FernPaperCo™ Tea Towel - Country Farm | Premium Home & Lifestyle](https://fernpaperco.shop/products/tea-towel-country-farm): Shop the authentic FernPaperCo™ Tea Towel - Country Farm. Crafted with exceptional quality, timeless design, and unmatched style. Order now from Cloverpape...
-  Updated: 2026-10-03T07:51:57Z
+  Updated: 2026-12-17T07:31:16Z
   Vendor: FernPaperCo™
   Product Type: Kitchen & Dining > Kitchen Linens
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0674/8861/2439/files/TEA014-01.jpg?v=1790156116
   Price: $19.80 USD
 - [FernPaperCo™ Essentials Apron - Artichoke Forest](https://fernpaperco.shop/products/essentials-apron-artichoke-forest): Shop the authentic FernPaperCo™ Essentials Apron - Artichoke Forest. Crafted with exceptional quality, timeless design, and unmatched style. Order now from...
-  Updated: 2026-10-03T07:51:58Z
+  Updated: 2026-12-17T07:31:16Z
   Vendor: FernPaperCo™
   Product Type: Home & Living > Lifestyle Decor
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0674/8861/2439/files/HBRN26-01.jpg?v=1790156119
   Price: $116.10 USD
 - [FernPaperCo™ 16 oz. Coffee Mug - Ghosts | Premium Home & Lifestyle](https://fernpaperco.shop/products/16-oz-coffee-mug-ghosts): Shop the authentic FernPaperCo™ 16 oz. Coffee Mug - Ghosts. Crafted with exceptional quality, timeless design, and unmatched style. Order now from Cloverpa...
-  Updated: 2026-10-03T07:51:58Z
+  Updated: 2026-12-17T07:31:17Z
   Vendor: FernPaperCo™
   Product Type: Kitchen & Dining > Drinkware
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0674/8861/2439/files/RP2516MBG-01.jpg?v=1790156119
   Price: $36.00 USD
 - [FernPaperCo™ Melamine Assorted Dessert Plates - Halloween Argyle](https://fernpaperco.shop/products/melamine-assorted-dessert-plates-halloween-argyle): Shop the authentic FernPaperCo™ Melamine Assorted Dessert Plates - Halloween Argyle. Crafted with exceptional quality, timeless design, and unmatched style...
-  Updated: 2026-10-03T07:51:58Z
+  Updated: 2026-12-17T07:31:17Z
   Vendor: FernPaperCo™
   Product Type: Home & Living > Lifestyle Decor
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0674/8861/2439/files/MPS006-14.jpg?v=1790156121
   Price: $30.60 USD
 - [FernPaperCo™ Peonies Wallpaper - Periwinkle & Sage](https://fernpaperco.shop/products/peonies-wallpaper-periwinkle-sage): Shop the authentic FernPaperCo™ Peonies Wallpaper - Periwinkle & Sage. Crafted with exceptional quality, timeless design, and unmatched style. Order now fr...
-  Updated: 2026-10-03T07:51:58Z
+  Updated: 2026-12-17T07:31:17Z
   Vendor: FernPaperCo™
   Product Type: Home Decor > Wallpaper
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0674/8861/2439/files/wal040-01.jpg?v=1790156123
   Price: $135.00 USD
 - [FernPaperCo™ Peonies Wallpaper - Navy | Premium Home & Lifestyle](https://fernpaperco.shop/products/peonies-wallpaper-navy): Shop the authentic FernPaperCo™ Peonies Wallpaper - Navy. Crafted with exceptional quality, timeless design, and unmatched style. Order now from Cloverpape...
-  Updated: 2026-10-03T07:51:58Z
+  Updated: 2026-12-17T07:31:18Z
   Vendor: FernPaperCo™
   Product Type: Home Decor > Wallpaper
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0674/8861/2439/files/wal041-01.jpg?v=1790156125
   Price: $135.00 USD
 - [FernPaperCo™ Peonies Peel & Stick Wallpaper - Navy](https://fernpaperco.shop/products/peonies-peel-stick-wallpaper-navy): Shop the authentic FernPaperCo™ Peonies Peel & Stick Wallpaper - Navy. Crafted with exceptional quality, timeless design, and unmatched style. Order now fr...
-  Updated: 2026-10-03T07:51:58Z
+  Updated: 2026-12-17T07:31:18Z
   Vendor: FernPaperCo™
   Product Type: Home Decor > Wallpaper
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0674/8861/2439/files/WAS109-01.jpg?v=1790156127
   Price: $63.00 USD
 - [FernPaperCo™ Peonies Wallpaper - Grey | Premium Home & Lifestyle](https://fernpaperco.shop/products/peonies-wallpaper-grey): Shop the authentic FernPaperCo™ Peonies Wallpaper - Grey. Crafted with exceptional quality, timeless design, and unmatched style. Order now from Cloverpape...
-  Updated: 2026-10-03T07:51:59Z
+  Updated: 2026-12-17T07:31:18Z
   Vendor: FernPaperCo™
   Product Type: Home Decor > Wallpaper
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0674/8861/2439/files/wal044-01.jpg?v=1790156129
   Price: $135.00 USD
 - [FernPaperCo™ Peonies Wallpaper - White & Black](https://fernpaperco.shop/products/peonies-wallpaper-white-black): Shop the authentic FernPaperCo™ Peonies Wallpaper - White & Black. Crafted with exceptional quality, timeless design, and unmatched style. Order now from C...
-  Updated: 2026-10-03T07:51:59Z
+  Updated: 2026-12-17T07:31:18Z
   Vendor: FernPaperCo™
   Product Type: Home Decor > Wallpaper
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0674/8861/2439/files/wal042-01.jpg?v=1790156131
   Price: $135.00 USD
 - [FernPaperCo™ Peonies Peel & Stick Wallpaper - White](https://fernpaperco.shop/products/peonies-peel-stick-wallpaper-white): Shop the authentic FernPaperCo™ Peonies Peel & Stick Wallpaper - White. Crafted with exceptional quality, timeless design, and unmatched style. Order now f...
-  Updated: 2026-10-03T07:51:59Z
+  Updated: 2026-12-17T07:31:19Z
   Vendor: FernPaperCo™
   Product Type: Home Decor > Wallpaper
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0674/8861/2439/files/WAS110-01.jpg?v=1790156132
   Price: $63.00 USD
 - [FernPaperCo™ Peonies Peel & Stick Wallpaper - Blush](https://fernpaperco.shop/products/peonies-peel-stick-wallpaper-blush): Shop the authentic FernPaperCo™ Peonies Peel & Stick Wallpaper - Blush. Crafted with exceptional quality, timeless design, and unmatched style. Order now f...
-  Updated: 2026-10-03T07:51:59Z
+  Updated: 2026-12-17T07:31:19Z
   Vendor: FernPaperCo™
   Product Type: Home Decor > Wallpaper
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0674/8861/2439/files/WAS112-01.jpg?v=1790156135
   Price: $63.00 USD
 - [FernPaperCo™ Peonies Wallpaper - Black & Metallic Gold](https://fernpaperco.shop/products/peonies-wallpaper-black-metallic-gold): Shop the authentic FernPaperCo™ Peonies Wallpaper - Black & Metallic Gold. Crafted with exceptional quality, timeless design, and unmatched style. Order no...
-  Updated: 2026-10-03T07:51:59Z
+  Updated: 2026-12-17T07:31:19Z
   Vendor: FernPaperCo™
   Product Type: Home Decor > Wallpaper
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0674/8861/2439/files/wal043-01.jpg?v=1790156135
   Price: $135.00 USD
 - [FernPaperCo™ Elodie Peel & Stick Wallpaper - Light Blue](https://fernpaperco.shop/products/elodie-peel-stick-wallpaper-light-blue): Shop the authentic FernPaperCo™ Elodie Peel & Stick Wallpaper - Light Blue. Crafted with exceptional quality, timeless design, and unmatched style. Order n...
-  Updated: 2026-10-03T07:51:59Z
+  Updated: 2026-12-17T07:31:20Z
   Vendor: FernPaperCo™
   Product Type: Home Decor > Wallpaper
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0674/8861/2439/files/WAS094-01.jpg?v=1790156137
   Price: $63.00 USD
 - [FernPaperCo™ Elodie Peel & Stick Wallpaper - Cream](https://fernpaperco.shop/products/elodie-peel-stick-wallpaper-cream): Shop the authentic FernPaperCo™ Elodie Peel & Stick Wallpaper - Cream. Crafted with exceptional quality, timeless design, and unmatched style. Order now fr...
-  Updated: 2026-10-03T07:51:59Z
+  Updated: 2026-12-17T07:31:20Z
   Vendor: FernPaperCo™
   Product Type: Home Decor > Wallpaper
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0674/8861/2439/files/WAS092-01.jpg?v=1790156140
   Price: $63.00 USD
 - [FernPaperCo™ Elodie Peel & Stick Wallpaper - Gold](https://fernpaperco.shop/products/elodie-peel-stick-wallpaper-gold): Shop the authentic FernPaperCo™ Elodie Peel & Stick Wallpaper - Gold. Crafted with exceptional quality, timeless design, and unmatched style. Order now fro...
-  Updated: 2026-10-03T07:52:00Z
+  Updated: 2026-12-17T07:31:20Z
   Vendor: FernPaperCo™
   Product Type: Home Decor > Wallpaper
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0674/8861/2439/files/WAS095-01.jpg?v=1790156141
   Price: $63.00 USD
 - [FernPaperCo™ Elodie Peel & Stick Wallpaper - Lilac](https://fernpaperco.shop/products/elodie-peel-stick-wallpaper-lilac): Shop the authentic FernPaperCo™ Elodie Peel & Stick Wallpaper - Lilac. Crafted with exceptional quality, timeless design, and unmatched style. Order now fr...
-  Updated: 2026-10-03T07:52:00Z
+  Updated: 2026-12-17T07:31:20Z
   Vendor: FernPaperCo™
   Product Type: Home Decor > Wallpaper
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0674/8861/2439/files/WAS096-01.jpg?v=1790156144
   Price: $63.00 USD
 - [FernPaperCo™ Daisy Gingham Peel & Stick Wallpaper - Green](https://fernpaperco.shop/products/daisy-gingham-peel-stick-wallpaper-green): Shop the authentic FernPaperCo™ Daisy Gingham Peel & Stick Wallpaper - Green. Crafted with exceptional quality, timeless design, and unmatched style. Order...
-  Updated: 2026-10-03T07:52:00Z
+  Updated: 2026-12-17T07:31:21Z
   Vendor: FernPaperCo™
   Product Type: Home Decor > Wallpaper
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0674/8861/2439/files/WAS103-01.jpg?v=1790156145
   Price: $63.00 USD
 - [FernPaperCo™ Daisy Gingham Peel & Stick Wallpaper - Blue](https://fernpaperco.shop/products/daisy-gingham-peel-stick-wallpaper-blue): Shop the authentic FernPaperCo™ Daisy Gingham Peel & Stick Wallpaper - Blue. Crafted with exceptional quality, timeless design, and unmatched style. Order ...
-  Updated: 2026-10-03T07:52:00Z
+  Updated: 2026-12-17T07:31:21Z
   Vendor: FernPaperCo™
   Product Type: Home Decor > Wallpaper
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0674/8861/2439/files/WAS105-01.jpg?v=1790156147
   Price: $63.00 USD
 - [FernPaperCo™ Daisy Gingham Peel & Stick Wallpaper - Gold](https://fernpaperco.shop/products/daisy-gingham-peel-stick-wallpaper-gold): Shop the authentic FernPaperCo™ Daisy Gingham Peel & Stick Wallpaper - Gold. Crafted with exceptional quality, timeless design, and unmatched style. Order ...
-  Updated: 2026-10-03T07:52:00Z
+  Updated: 2026-12-17T07:31:21Z
   Vendor: FernPaperCo™
   Product Type: Home Decor > Wallpaper
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0674/8861/2439/files/WAS102-01.jpg?v=1790156149
   Price: $63.00 USD
 - [FernPaperCo™ Peonies Peel & Stick Wallpaper - Smoke](https://fernpaperco.shop/products/peonies-peel-stick-wallpaper-smoke): Shop the authentic FernPaperCo™ Peonies Peel & Stick Wallpaper - Smoke. Crafted with exceptional quality, timeless design, and unmatched style. Order now f...
-  Updated: 2026-10-03T07:52:00Z
+  Updated: 2026-12-17T07:31:21Z
   Vendor: FernPaperCo™
   Product Type: Home Decor > Wallpaper
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0674/8861/2439/files/WAS111-01.jpg?v=1790156150
   Price: $63.00 USD
 - [FernPaperCo™ Daisy Gingham Peel & Stick Wallpaper - Red](https://fernpaperco.shop/products/daisy-gingham-peel-stick-wallpaper-red): Shop the authentic FernPaperCo™ Daisy Gingham Peel & Stick Wallpaper - Red. Crafted with exceptional quality, timeless design, and unmatched style. Order n...
-  Updated: 2026-10-03T07:52:00Z
+  Updated: 2026-12-17T07:31:22Z
   Vendor: FernPaperCo™
   Product Type: Home Decor > Wallpaper
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0674/8861/2439/files/WAS104-01.jpg?v=1790156152
   Price: $63.00 USD
 - [FernPaperCo™ Elodie Peel & Stick Wallpaper - Emerald](https://fernpaperco.shop/products/elodie-peel-stick-wallpaper-emerald): Shop the authentic FernPaperCo™ Elodie Peel & Stick Wallpaper - Emerald. Crafted with exceptional quality, timeless design, and unmatched style. Order now ...
-  Updated: 2026-10-03T07:52:01Z
+  Updated: 2026-12-17T07:31:22Z
   Vendor: FernPaperCo™
   Product Type: Home Decor > Wallpaper
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0674/8861/2439/files/WAS093-01.jpg?v=1790156155
   Price: $63.00 USD
 - [FernPaperCo™ Hydrangea Wallpaper - Navy | Premium Home & Lifestyle](https://fernpaperco.shop/products/hydrangea-wallpaper-navy): Shop the authentic FernPaperCo™ Hydrangea Wallpaper - Navy. Crafted with exceptional quality, timeless design, and unmatched style. Order now from Cloverpa...
-  Updated: 2026-10-03T07:52:01Z
+  Updated: 2026-12-17T07:31:22Z
   Vendor: FernPaperCo™
   Product Type: Home Decor > Wallpaper
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0674/8861/2439/files/wal035-01.jpg?v=1790156155
   Price: $135.00 USD
 - [FernPaperCo™ Hydrangea Wallpaper - White & Blush](https://fernpaperco.shop/products/hydrangea-wallpaper-white-blush): Shop the authentic FernPaperCo™ Hydrangea Wallpaper - White & Blush. Crafted with exceptional quality, timeless design, and unmatched style. Order now from...
-  Updated: 2026-10-03T07:52:01Z
+  Updated: 2026-12-17T07:31:23Z
   Vendor: FernPaperCo™
   Product Type: Home Decor > Wallpaper
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0674/8861/2439/files/wal144-01.jpg?v=1790156157
   Price: $135.00 USD
 - [FernPaperCo™ Hydrangea Peel & Stick Wallpaper - Pink & White](https://fernpaperco.shop/products/hydrangea-peel-stick-wallpaper-pink-white): Shop the authentic FernPaperCo™ Hydrangea Peel & Stick Wallpaper - Pink & White. Crafted with exceptional quality, timeless design, and unmatched style. Or...
-  Updated: 2026-10-03T07:52:01Z
+  Updated: 2026-12-17T07:31:23Z
   Vendor: FernPaperCo™
   Product Type: Home Decor > Wallpaper
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0674/8861/2439/files/WAS077_01.jpg?v=1790156159
   Price: $63.00 USD
 - [FernPaperCo™ Hydrangea Wallpaper - Linen | Premium Home & Lifestyle](https://fernpaperco.shop/products/hydrangea-wallpaper-linen): Shop the authentic FernPaperCo™ Hydrangea Wallpaper - Linen. Crafted with exceptional quality, timeless design, and unmatched style. Order now from Cloverp...
-  Updated: 2026-10-03T07:52:01Z
+  Updated: 2026-12-17T07:31:23Z
   Vendor: FernPaperCo™
   Product Type: Home Decor > Wallpaper
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0674/8861/2439/files/wal145-01.jpg?v=1790156160
   Price: $135.00 USD
 - [FernPaperCo™ Hydrangea Wallpaper - Jade | Premium Home & Lifestyle](https://fernpaperco.shop/products/hydrangea-wallpaper-jade): Shop the authentic FernPaperCo™ Hydrangea Wallpaper - Jade. Crafted with exceptional quality, timeless design, and unmatched style. Order now from Cloverpa...
-  Updated: 2026-10-03T07:52:01Z
+  Updated: 2026-12-17T07:31:23Z
   Vendor: FernPaperCo™
   Product Type: Home Decor > Wallpaper
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0674/8861/2439/files/wal038-01.jpg?v=1790156164
   Price: $135.00 USD
 - [FernPaperCo™ Daisy Gingham Peel & Stick Wallpaper - Blush](https://fernpaperco.shop/products/daisy-gingham-peel-stick-wallpaper-blush): Shop the authentic FernPaperCo™ Daisy Gingham Peel & Stick Wallpaper - Blush. Crafted with exceptional quality, timeless design, and unmatched style. Order...
-  Updated: 2026-10-03T07:52:01Z
+  Updated: 2026-12-17T07:31:24Z
   Vendor: FernPaperCo™
   Product Type: Home Decor > Wallpaper
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0674/8861/2439/files/WAS101-01.jpg?v=1790156165
   Price: $63.00 USD
 - [FernPaperCo™ Hydrangea Wallpaper - Grey | Premium Home & Lifestyle](https://fernpaperco.shop/products/hydrangea-wallpaper-grey): Shop the authentic FernPaperCo™ Hydrangea Wallpaper - Grey. Crafted with exceptional quality, timeless design, and unmatched style. Order now from Cloverpa...
-  Updated: 2026-10-03T07:52:02Z
+  Updated: 2026-12-17T07:31:24Z
   Vendor: FernPaperCo™
   Product Type: Home Decor > Wallpaper
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0674/8861/2439/files/wal037-01.jpg?v=1790156166
   Price: $135.00 USD
 - [FernPaperCo™ Hydrangea Peel & Stick Wallpaper - Lilac & White](https://fernpaperco.shop/products/hydrangea-peel-stick-wallpaper-lilac-white): Shop the authentic FernPaperCo™ Hydrangea Peel & Stick Wallpaper - Lilac & White. Crafted with exceptional quality, timeless design, and unmatched style. O...
-  Updated: 2026-10-03T07:52:02Z
+  Updated: 2026-12-17T07:31:24Z
   Vendor: FernPaperCo™
   Product Type: Home Decor > Wallpaper
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0674/8861/2439/files/WAS078_01.jpg?v=1790156167
   Price: $63.00 USD
 - [FernPaperCo™ Hydrangea Peel & Stick Wallpaper - Black & White](https://fernpaperco.shop/products/hydrangea-peel-stick-wallpaper-black-white): Shop the authentic FernPaperCo™ Hydrangea Peel & Stick Wallpaper - Black & White. Crafted with exceptional quality, timeless design, and unmatched style. O...
-  Updated: 2026-10-03T07:52:02Z
+  Updated: 2026-12-17T07:31:24Z
   Vendor: FernPaperCo™
   Product Type: Home Decor > Wallpaper
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0674/8861/2439/files/WAS075_01.jpg?v=1790156169
   Price: $63.00 USD
 - [FernPaperCo™ Hydrangea Wallpaper - Black & White](https://fernpaperco.shop/products/hydrangea-wallpaper-black-white): Shop the authentic FernPaperCo™ Hydrangea Wallpaper - Black & White. Crafted with exceptional quality, timeless design, and unmatched style. Order now from...
-  Updated: 2026-10-03T07:52:02Z
+  Updated: 2026-12-17T07:31:25Z
   Vendor: FernPaperCo™
   Product Type: Home Decor > Wallpaper
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0674/8861/2439/files/wal039-01.jpg?v=1790156171
   Price: $135.00 USD
 - [FernPaperCo™ Hydrangea Wallpaper - Teal | Premium Home & Lifestyle](https://fernpaperco.shop/products/hydrangea-wallpaper-teal): Shop the authentic FernPaperCo™ Hydrangea Wallpaper - Teal. Crafted with exceptional quality, timeless design, and unmatched style. Order now from Cloverpa...
-  Updated: 2026-10-03T07:52:02Z
+  Updated: 2026-12-17T07:31:25Z
   Vendor: FernPaperCo™
   Product Type: Home Decor > Wallpaper
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0674/8861/2439/files/wal146-01.jpg?v=1790156174
   Price: $135.00 USD
 - [FernPaperCo™ Garden Party Wallpaper Mural - Rose Multi](https://fernpaperco.shop/products/garden-party-wallpaper-mural-rose-multi): Shop the authentic FernPaperCo™ Garden Party Wallpaper Mural - Rose Multi. Crafted with exceptional quality, timeless design, and unmatched style. Order no...
-  Updated: 2026-10-03T07:52:02Z
+  Updated: 2026-12-17T07:31:25Z
   Vendor: FernPaperCo™
   Product Type: Home Decor > Wallpaper
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0674/8861/2439/files/walm01-01.jpg?v=1790156174
   Price: $180.00 USD
 - [FernPaperCo™ Garden Party Wallpaper - Burgundy Multi](https://fernpaperco.shop/products/garden-party-wallpaper-burgundy-multi): Shop the authentic FernPaperCo™ Garden Party Wallpaper - Burgundy Multi. Crafted with exceptional quality, timeless design, and unmatched style. Order now ...
-  Updated: 2026-10-03T07:52:02Z
+  Updated: 2026-12-17T07:31:26Z
   Vendor: FernPaperCo™
   Product Type: Home Decor > Wallpaper
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0674/8861/2439/files/wal019-01.jpg?v=1790156177
   Price: $135.00 USD
 - [FernPaperCo™ Garden Party Trellis Wallpaper - Rose Multi](https://fernpaperco.shop/products/garden-party-trellis-wallpaper-rose-multi): Shop the authentic FernPaperCo™ Garden Party Trellis Wallpaper - Rose Multi. Crafted with exceptional quality, timeless design, and unmatched style. Order ...
-  Updated: 2026-10-03T07:52:03Z
+  Updated: 2026-12-17T07:31:26Z
   Vendor: FernPaperCo™
   Product Type: Home Decor > Wallpaper
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0674/8861/2439/files/wal081-01.jpg?v=1790156178
   Price: $135.00 USD
 - [FernPaperCo™ Garden Party Peel & Stick Wallpaper - Burgundy Multi](https://fernpaperco.shop/products/garden-party-peel-stick-wallpaper-burgundy-multi): Shop the authentic FernPaperCo™ Garden Party Peel & Stick Wallpaper - Burgundy Multi. Crafted with exceptional quality, timeless design, and unmatched styl...
-  Updated: 2026-10-03T07:52:03Z
+  Updated: 2026-12-17T07:31:26Z
   Vendor: FernPaperCo™
   Product Type: Home Decor > Wallpaper
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0674/8861/2439/files/was005-01.jpg?v=1790156179
   Price: $63.00 USD
 - [FernPaperCo™ Garden Party Wallpaper - Pastel Multi](https://fernpaperco.shop/products/garden-party-wallpaper-pastel-multi): Shop the authentic FernPaperCo™ Garden Party Wallpaper - Pastel Multi. Crafted with exceptional quality, timeless design, and unmatched style. Order now fr...
-  Updated: 2026-10-03T07:52:03Z
+  Updated: 2026-12-17T07:31:26Z
   Vendor: FernPaperCo™
   Product Type: Home Decor > Wallpaper
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0674/8861/2439/files/wal015-01.jpg?v=1790156182
   Price: $135.00 USD
 - [FernPaperCo™ Garden Party Peel & Stick Wallpaper - Pastel Multi](https://fernpaperco.shop/products/garden-party-peel-stick-wallpaper-pastel-multi): Shop the authentic FernPaperCo™ Garden Party Peel & Stick Wallpaper - Pastel Multi. Crafted with exceptional quality, timeless design, and unmatched style....
-  Updated: 2026-10-03T07:52:03Z
+  Updated: 2026-12-17T07:31:27Z
   Vendor: FernPaperCo™
   Product Type: Home Decor > Wallpaper
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0674/8861/2439/files/was001-01.jpg?v=1790156182
   Price: $63.00 USD
 - [FernPaperCo™ Garden Party Wallpaper - Indigo Multi](https://fernpaperco.shop/products/garden-party-wallpaper-indigo-multi): Shop the authentic FernPaperCo™ Garden Party Wallpaper - Indigo Multi. Crafted with exceptional quality, timeless design, and unmatched style. Order now fr...
-  Updated: 2026-10-03T07:52:03Z
+  Updated: 2026-12-17T07:31:27Z
   Vendor: FernPaperCo™
   Product Type: Home Decor > Wallpaper
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0674/8861/2439/files/wal017-01.jpg?v=1790156184
   Price: $135.00 USD
 - [FernPaperCo™ Garden Party Peel & Stick Wallpaper - Blue & Green](https://fernpaperco.shop/products/garden-party-peel-stick-wallpaper-blue-green): Shop the authentic FernPaperCo™ Garden Party Peel & Stick Wallpaper - Blue & Green. Crafted with exceptional quality, timeless design, and unmatched style....
-  Updated: 2026-10-03T07:52:03Z
+  Updated: 2026-12-17T07:31:27Z
   Vendor: FernPaperCo™
   Product Type: Home Decor > Wallpaper
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0674/8861/2439/files/was049-01-r.jpg?v=1790156186
   Price: $63.00 USD
 - [FernPaperCo™ Garden Party Peel & Stick Wallpaper - Indigo Multi](https://fernpaperco.shop/products/garden-party-peel-stick-wallpaper-indigo-multi): Shop the authentic FernPaperCo™ Garden Party Peel & Stick Wallpaper - Indigo Multi. Crafted with exceptional quality, timeless design, and unmatched style....
-  Updated: 2026-10-03T07:52:03Z
+  Updated: 2026-12-17T07:31:27Z
   Vendor: FernPaperCo™
   Product Type: Home Decor > Wallpaper
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0674/8861/2439/files/was003-01.jpg?v=1790156189
   Price: $63.00 USD
 - [FernPaperCo™ Garden Party Wallpaper Mural - Navy](https://fernpaperco.shop/products/garden-party-wallpaper-mural-navy): Shop the authentic FernPaperCo™ Garden Party Wallpaper Mural - Navy. Crafted with exceptional quality, timeless design, and unmatched style. Order now from...
-  Updated: 2026-10-03T07:52:04Z
+  Updated: 2026-12-17T07:31:28Z
   Vendor: FernPaperCo™
   Product Type: Home Decor > Wallpaper
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0674/8861/2439/files/walm02-01.jpg?v=1790156189
   Price: $180.00 USD
 - [FernPaperCo™ Garden Party Wallpaper Mural - Black](https://fernpaperco.shop/products/garden-party-wallpaper-mural-black): Shop the authentic FernPaperCo™ Garden Party Wallpaper Mural - Black. Crafted with exceptional quality, timeless design, and unmatched style. Order now fro...
-  Updated: 2026-10-03T07:52:04Z
+  Updated: 2026-12-17T07:31:28Z
   Vendor: FernPaperCo™
   Product Type: Home Decor > Wallpaper
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0674/8861/2439/files/walm03-01.jpg?v=1790156191
   Price: $180.00 USD
 - [FernPaperCo™ Garden Party Wallpaper - Linen Multi](https://fernpaperco.shop/products/garden-party-wallpaper-linen-multi): Shop the authentic FernPaperCo™ Garden Party Wallpaper - Linen Multi. Crafted with exceptional quality, timeless design, and unmatched style. Order now fro...
-  Updated: 2026-10-03T07:52:04Z
+  Updated: 2026-12-17T07:31:28Z
   Vendor: FernPaperCo™
   Product Type: Home Decor > Wallpaper
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0674/8861/2439/files/wal018-01.jpg?v=1790156192
   Price: $135.00 USD
 - [FernPaperCo™ Garden Party Peel & Stick Wallpaper - Blush Multi](https://fernpaperco.shop/products/garden-party-peel-stick-wallpaper-blush-multi): Shop the authentic FernPaperCo™ Garden Party Peel & Stick Wallpaper - Blush Multi. Crafted with exceptional quality, timeless design, and unmatched style. ...
-  Updated: 2026-10-03T07:52:04Z
+  Updated: 2026-12-17T07:31:28Z
   Vendor: FernPaperCo™
   Product Type: Home Decor > Wallpaper
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0674/8861/2439/files/was048-01-r.jpg?v=1790156194
   Price: $63.00 USD
 - [FernPaperCo™ Herb Garden Peel & Stick Wallpaper - Navy](https://fernpaperco.shop/products/herb-garden-peel-stick-wallpaper-navy): Shop the authentic FernPaperCo™ Herb Garden Peel & Stick Wallpaper - Navy. Crafted with exceptional quality, timeless design, and unmatched style. Order no...
-  Updated: 2026-10-03T07:52:04Z
+  Updated: 2026-12-17T07:31:29Z
   Vendor: FernPaperCo™
   Product Type: Home Decor > Wallpaper
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0674/8861/2439/files/WAS099-01.jpg?v=1790156196
   Price: $63.00 USD
 - [FernPaperCo™ Herb Garden Peel & Stick Wallpaper - Black](https://fernpaperco.shop/products/herb-garden-peel-stick-wallpaper-black): Shop the authentic FernPaperCo™ Herb Garden Peel & Stick Wallpaper - Black. Crafted with exceptional quality, timeless design, and unmatched style. Order n...
-  Updated: 2026-10-03T07:52:04Z
+  Updated: 2026-12-17T07:31:29Z
   Vendor: FernPaperCo™
   Product Type: Home Decor > Wallpaper
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0674/8861/2439/files/WAS100-01.jpg?v=1790156197
   Price: $63.00 USD
 - [FernPaperCo™ Herb Garden Peel & Stick Wallpaper - Sage](https://fernpaperco.shop/products/herb-garden-peel-stick-wallpaper-sage): Shop the authentic FernPaperCo™ Herb Garden Peel & Stick Wallpaper - Sage. Crafted with exceptional quality, timeless design, and unmatched style. Order no...
-  Updated: 2026-10-03T07:52:04Z
+  Updated: 2026-12-17T07:31:29Z
   Vendor: FernPaperCo™
   Product Type: Home Decor > Wallpaper
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0674/8861/2439/files/WAS097-01.jpg?v=1790156199
   Price: $63.00 USD
 - [FernPaperCo™ Herb Garden Peel & Stick Wallpaper - Cream](https://fernpaperco.shop/products/herb-garden-peel-stick-wallpaper-cream): Shop the authentic FernPaperCo™ Herb Garden Peel & Stick Wallpaper - Cream. Crafted with exceptional quality, timeless design, and unmatched style. Order n...
-  Updated: 2026-10-03T07:52:05Z
+  Updated: 2026-12-17T07:31:30Z
   Vendor: FernPaperCo™
   Product Type: Home Decor > Wallpaper
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0674/8861/2439/files/WAS098-01.jpg?v=1790156201
   Price: $63.00 USD
 - [FernPaperCo™ Citrus Grove Peel & Stick Wallpaper - Navy](https://fernpaperco.shop/products/citrus-grove-peel-stick-wallpaper-navy): Shop the authentic FernPaperCo™ Citrus Grove Peel & Stick Wallpaper - Navy. Crafted with exceptional quality, timeless design, and unmatched style. Order n...
-  Updated: 2026-10-03T07:52:05Z
+  Updated: 2026-12-17T07:31:30Z
   Vendor: FernPaperCo™
   Product Type: Home Decor > Wallpaper
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0674/8861/2439/files/was046-01-r.jpg?v=1790156203
   Price: $63.00 USD
 - [FernPaperCo™ Citrus Grove Peel & Stick Wallpaper - White](https://fernpaperco.shop/products/citrus-grove-peel-stick-wallpaper-white): Shop the authentic FernPaperCo™ Citrus Grove Peel & Stick Wallpaper - White. Crafted with exceptional quality, timeless design, and unmatched style. Order ...
-  Updated: 2026-10-03T07:52:05Z
+  Updated: 2026-12-17T07:31:30Z
   Vendor: FernPaperCo™
   Product Type: Home Decor > Wallpaper
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0674/8861/2439/files/was044-01-r.jpg?v=1790156204
   Price: $63.00 USD
 - [FernPaperCo™ Garden Party Peel & Stick Wallpaper - Cobalt Multi](https://fernpaperco.shop/products/garden-party-peel-stick-wallpaper-cobalt-multi): Shop the authentic FernPaperCo™ Garden Party Peel & Stick Wallpaper - Cobalt Multi. Crafted with exceptional quality, timeless design, and unmatched style....
-  Updated: 2026-10-03T07:52:05Z
+  Updated: 2026-12-17T07:31:31Z
   Vendor: FernPaperCo™
   Product Type: Home Decor > Wallpaper
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0674/8861/2439/files/was050-01-r.jpg?v=1790156206
   Price: $63.00 USD
 - [FernPaperCo™ Citrus Grove Peel & Stick Wallpaper - Mint](https://fernpaperco.shop/products/citrus-grove-peel-stick-wallpaper-mint): Shop the authentic FernPaperCo™ Citrus Grove Peel & Stick Wallpaper - Mint. Crafted with exceptional quality, timeless design, and unmatched style. Order n...
-  Updated: 2026-10-03T07:52:05Z
+  Updated: 2026-12-17T07:31:31Z
   Vendor: FernPaperCo™
   Product Type: Home Decor > Wallpaper
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0674/8861/2439/files/was045-01-r.jpg?v=1790156208
   Price: $63.00 USD
 - [FernPaperCo™ Cotton Quilt - Helena | Premium Home & Lifestyle](https://fernpaperco.shop/products/cotton-quilt-helena): Shop the authentic FernPaperCo™ Cotton Quilt - Helena. Crafted with exceptional quality, timeless design, and unmatched style. Order now from FernPaperCo...
-  Updated: 2026-10-03T07:52:05Z
+  Updated: 2026-12-17T07:31:31Z
   Vendor: FernPaperCo™
   Product Type: Bedding & Bath > Blankets & Throws
   Availability: Available
@@ -3208,14 +3208,14 @@
     Availability: Available
     Price: $368.10 USD
 - [FernPaperCo™ Embroidered Pillow Cover - Amelia](https://fernpaperco.shop/products/embroidered-pillow-cover-amelia): Shop the authentic FernPaperCo™ Embroidered Pillow Cover - Amelia. Crafted with exceptional quality, timeless design, and unmatched style. Order now from C...
-  Updated: 2026-10-03T07:52:05Z
+  Updated: 2026-12-17T07:31:31Z
   Vendor: FernPaperCo™
   Product Type: Home Decor > Throw Pillows
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0674/8861/2439/files/PIL236-01.jpg?v=1790156211
   Price: $102.60 USD
 - [FernPaperCo™ Cotton Quilted Sham - Helena | Premium Home & Lifestyle](https://fernpaperco.shop/products/cotton-quilted-sham-helena): Shop the authentic FernPaperCo™ Cotton Quilted Sham - Helena. Crafted with exceptional quality, timeless design, and unmatched style. Order now from Clover...
-  Updated: 2026-10-03T07:52:06Z
+  Updated: 2026-12-17T07:31:32Z
   Vendor: FernPaperCo™
   Product Type: Home Decor > Throw Pillows
   Availability: Available
@@ -3227,14 +3227,14 @@
     Availability: Available
     Price: $80.10 USD
 - [FernPaperCo™ Embroidered Lumbar Pillow Cover - Helena](https://fernpaperco.shop/products/embroidered-lumbar-pillow-cover-helena): Shop the authentic FernPaperCo™ Embroidered Lumbar Pillow Cover - Helena. Crafted with exceptional quality, timeless design, and unmatched style. Order now...
-  Updated: 2026-10-03T07:52:06Z
+  Updated: 2026-12-17T07:31:32Z
   Vendor: FernPaperCo™
   Product Type: Home Decor > Throw Pillows
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0674/8861/2439/files/PIL237-01.jpg?v=1790156215
   Price: $93.60 USD
 - [FernPaperCo™ Percale Fitted Sheet - Garden Party Lilac](https://fernpaperco.shop/products/percale-fitted-sheet-garden-party-lilac): Shop the authentic FernPaperCo™ Percale Fitted Sheet - Garden Party Lilac. Crafted with exceptional quality, timeless design, and unmatched style. Order no...
-  Updated: 2026-10-03T07:52:06Z
+  Updated: 2026-12-17T07:31:32Z
   Vendor: FernPaperCo™
   Product Type: Bedding & Bath > Blankets & Throws
   Availability: Available
@@ -3252,14 +3252,14 @@
     Availability: Available
     Price: $75.60 USD
 - [FernPaperCo™ Embroidered Lumbar Pillow Cover - Garden Party Ivory](https://fernpaperco.shop/products/embroidered-lumbar-pillow-cover-garden-party-ivory): Shop the authentic FernPaperCo™ Embroidered Lumbar Pillow Cover - Garden Party Ivory. Crafted with exceptional quality, timeless design, and unmatched styl...
-  Updated: 2026-10-03T07:52:06Z
+  Updated: 2026-12-17T07:31:32Z
   Vendor: FernPaperCo™
   Product Type: Home Decor > Throw Pillows
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0674/8861/2439/files/PIL234-01.jpg?v=1790156218
   Price: $102.60 USD
 - [FernPaperCo™ Sateen Sham - Peacock Blush | Premium Home & Lifestyle](https://fernpaperco.shop/products/sateen-sham-peacock-blush): Shop the authentic FernPaperCo™ Sateen Sham - Peacock Blush. Crafted with exceptional quality, timeless design, and unmatched style. Order now from Cloverp...
-  Updated: 2026-10-03T07:52:06Z
+  Updated: 2026-12-17T07:31:33Z
   Vendor: FernPaperCo™
   Product Type: Home Decor > Throw Pillows
   Availability: Available
@@ -3274,14 +3274,14 @@
     Availability: Available
     Price: $48.60 USD
 - [FernPaperCo™ Embroidered Pillow Cover - Peacock Ivory](https://fernpaperco.shop/products/embroidered-pillow-cover-peacock-ivory): Shop the authentic FernPaperCo™ Embroidered Pillow Cover - Peacock Ivory. Crafted with exceptional quality, timeless design, and unmatched style. Order now...
-  Updated: 2026-10-03T07:52:06Z
+  Updated: 2026-12-17T07:31:33Z
   Vendor: FernPaperCo™
   Product Type: Home Decor > Throw Pillows
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0674/8861/2439/files/PIL233-01.jpg?v=1790156222
   Price: $125.10 USD
 - [FernPaperCo™ Sateen Pillowcases - Estee Stripe](https://fernpaperco.shop/products/sateen-pillowcases-estee-stripe): Shop the authentic FernPaperCo™ Sateen Pillowcases - Estee Stripe. Crafted with exceptional quality, timeless design, and unmatched style. Order now from C...
-  Updated: 2026-10-03T07:52:06Z
+  Updated: 2026-12-17T07:31:33Z
   Vendor: FernPaperCo™
   Product Type: Home Decor > Throw Pillows
   Availability: Available
@@ -3293,7 +3293,7 @@
     Availability: Available
     Price: $53.10 USD
 - [FernPaperCo™ Sateen Sheet Set - Estee Stripe](https://fernpaperco.shop/products/sateen-sheet-set-estee-stripe): Shop the authentic FernPaperCo™ Sateen Sheet Set - Estee Stripe. Crafted with exceptional quality, timeless design, and unmatched style. Order now from Clo...
-  Updated: 2026-10-03T07:52:07Z
+  Updated: 2026-12-17T07:31:33Z
   Vendor: FernPaperCo™
   Product Type: Bedding & Bath > Blankets & Throws
   Availability: Available
@@ -3311,7 +3311,7 @@
     Availability: Available
     Price: $210.60 USD
 - [FernPaperCo™ Sateen Comforter - Peacock Blush](https://fernpaperco.shop/products/sateen-comforter-peacock-blush): Shop the authentic FernPaperCo™ Sateen Comforter - Peacock Blush. Crafted with exceptional quality, timeless design, and unmatched style. Order now from Cl...
-  Updated: 2026-10-03T07:52:07Z
+  Updated: 2026-12-17T07:31:34Z
   Vendor: FernPaperCo™
   Product Type: Bedding & Bath > Blankets & Throws
   Availability: Available
@@ -3326,7 +3326,7 @@
     Availability: Available
     Price: $219.60 USD
 - [FernPaperCo™ Sateen Sheet Set - Peacock Blush](https://fernpaperco.shop/products/sateen-sheet-set-peacock-blush): Shop the authentic FernPaperCo™ Sateen Sheet Set - Peacock Blush. Crafted with exceptional quality, timeless design, and unmatched style. Order now from Cl...
-  Updated: 2026-10-03T07:52:07Z
+  Updated: 2026-12-17T07:31:34Z
   Vendor: FernPaperCo™
   Product Type: Bedding & Bath > Blankets & Throws
   Availability: Available
@@ -3344,7 +3344,7 @@
     Availability: Available
     Price: $210.60 USD
 - [FernPaperCo™ Sateen Fitted Sheet - Peacock Blush](https://fernpaperco.shop/products/sateen-fitted-sheet-peacock-blush): Shop the authentic FernPaperCo™ Sateen Fitted Sheet - Peacock Blush. Crafted with exceptional quality, timeless design, and unmatched style. Order now from...
-  Updated: 2026-10-03T07:52:07Z
+  Updated: 2026-12-17T07:31:34Z
   Vendor: FernPaperCo™
   Product Type: Bedding & Bath > Blankets & Throws
   Availability: Available
@@ -3362,21 +3362,21 @@
     Availability: Available
     Price: $80.10 USD
 - [FernPaperCo™ Embroidered Pillow Cover - Garden Party Ivory](https://fernpaperco.shop/products/embroidered-pillow-cover-garden-party-ivory): Shop the authentic FernPaperCo™ Embroidered Pillow Cover - Garden Party Ivory. Crafted with exceptional quality, timeless design, and unmatched style. Orde...
-  Updated: 2026-10-03T07:52:07Z
+  Updated: 2026-12-17T07:31:35Z
   Vendor: FernPaperCo™
   Product Type: Home Decor > Throw Pillows
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0674/8861/2439/files/PIL235-01.jpg?v=1790156232
   Price: $125.10 USD
 - [FernPaperCo™ Embroidered Pillow Cover - Strawberry Fields Green](https://fernpaperco.shop/products/embroidered-pillow-cover-strawberry-fields-green): Shop the authentic FernPaperCo™ Embroidered Pillow Cover - Strawberry Fields Green. Crafted with exceptional quality, timeless design, and unmatched style....
-  Updated: 2026-10-03T07:52:07Z
+  Updated: 2026-12-17T07:31:35Z
   Vendor: FernPaperCo™
   Product Type: Home Decor > Throw Pillows
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0674/8861/2439/files/PIL231-01.jpg?v=1790156234
   Price: $125.10 USD
 - [FernPaperCo™ Percale Fitted Sheet - Strawberry Fields Beige](https://fernpaperco.shop/products/percale-fitted-sheet-strawberry-fields-beige): Shop the authentic FernPaperCo™ Percale Fitted Sheet - Strawberry Fields Beige. Crafted with exceptional quality, timeless design, and unmatched style. Ord...
-  Updated: 2026-10-03T07:52:07Z
+  Updated: 2026-12-17T07:31:35Z
   Vendor: FernPaperCo™
   Product Type: Bedding & Bath > Blankets & Throws
   Availability: Available
@@ -3394,7 +3394,7 @@
     Availability: Available
     Price: $75.60 USD
 - [FernPaperCo™ Cotton Quilt - Lottie | Premium Home & Lifestyle](https://fernpaperco.shop/products/cotton-quilt-lottie): Shop the authentic FernPaperCo™ Cotton Quilt - Lottie. Crafted with exceptional quality, timeless design, and unmatched style. Order now from FernPaperCo...
-  Updated: 2026-10-03T07:52:08Z
+  Updated: 2026-12-17T07:31:35Z
   Vendor: FernPaperCo™
   Product Type: Bedding & Bath > Blankets & Throws
   Availability: Available
@@ -3406,69 +3406,33 @@
     Availability: Available
     Price: $332.10 USD
 - [FernPaperCo™ Embroidered Lumbar Pillow Cover - Strawberry Fields](https://fernpaperco.shop/products/embroidered-lumbar-pillow-cover-strawberry-fields): Shop the authentic FernPaperCo™ Embroidered Lumbar Pillow Cover - Strawberry Fields. Crafted with exceptional quality, timeless design, and unmatched style...
-  Updated: 2026-10-03T07:52:08Z
+  Updated: 2026-12-17T07:31:36Z
   Vendor: FernPaperCo™
   Product Type: Home Decor > Throw Pillows
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0674/8861/2439/files/PIL230-01.jpg?v=1790156239
   Price: $102.60 USD
-- [FernPaperCo™ Percale Comforter - Lottie | Premium Home & Lifestyle](https://fernpaperco.shop/products/percale-comforter-lottie): Shop the authentic FernPaperCo™ Percale Comforter - Lottie. Crafted with exceptional quality, timeless design, and unmatched style. Order now from Cloverpa...
-  Updated: 2026-10-03T07:52:08Z
-  Vendor: FernPaperCo™
-  Product Type: Bedding & Bath > Blankets & Throws
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0674/8861/2439/files/BDCM22-01.jpg?v=1790156241
-  - [Lottie / Twin/Twin XL](https://fernpaperco.shop/products/percale-comforter-lottie?variant=44332463521879)
-    Availability: Available
-    Price: $120.60 USD
-  - [Lottie / Full](https://fernpaperco.shop/products/percale-comforter-lottie?variant=44332463554647)
-    Availability: Available
-    Price: $152.10 USD
-  - [Lottie / Full/Queen](https://fernpaperco.shop/products/percale-comforter-lottie?variant=44332463587415)
-    Availability: Available
-    Price: $170.10 USD
-  - [Lottie / King/Cal. King](https://fernpaperco.shop/products/percale-comforter-lottie?variant=44332463620183)
-    Availability: Available
-    Price: $201.60 USD
-- [FernPaperCo™ Percale Fitted Sheet - Strawberry Fields Slate](https://fernpaperco.shop/products/percale-fitted-sheet-strawberry-fields-slate): Shop the authentic FernPaperCo™ Percale Fitted Sheet - Strawberry Fields Slate. Crafted with exceptional quality, timeless design, and unmatched style. Ord...
-  Updated: 2026-10-03T07:52:08Z
-  Vendor: FernPaperCo™
-  Product Type: Bedding & Bath > Blankets & Throws
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0674/8861/2439/files/BDFL31-01.jpg?v=1790156243
-  - [Strawberry Fields Slate / Twin](https://fernpaperco.shop/products/percale-fitted-sheet-strawberry-fields-slate?variant=44332463652951)
-    Availability: Available
-    Price: $48.60 USD
-  - [Strawberry Fields Slate / Full](https://fernpaperco.shop/products/percale-fitted-sheet-strawberry-fields-slate?variant=44332463685719)
-    Availability: Available
-    Price: $57.60 USD
-  - [Strawberry Fields Slate / Queen](https://fernpaperco.shop/products/percale-fitted-sheet-strawberry-fields-slate?variant=44332463718487)
-    Availability: Available
-    Price: $66.60 USD
-  - [Strawberry Fields Slate / King](https://fernpaperco.shop/products/percale-fitted-sheet-strawberry-fields-slate?variant=44332463751255)
-    Availability: Available
-    Price: $75.60 USD
-[List Continued](https://fernpaperco.shop/a/llms-agent/llms.txt?shop=p6u0g9-gm.myshopify.com&type=PRODUCTS&cursor=eyJsYXN0X2lkIjo3NzkxMTc0OTEwMDM5LCJsYXN0X3ZhbHVlIjoiNzc5MTE3NDkxMDAzOSJ9)
+[List Continued](https://fernpaperco.shop/a/llms-agent/llms.txt?shop=p6u0g9-gm.myshopify.com&type=PRODUCTS&cursor=eyJsYXN0X2lkIjo3NzkxMTc0ODExNzM1LCJsYXN0X3ZhbHVlIjoiNzc5MTE3NDgxMTczNSJ9)
 
 ## Collections
 
 - [Desk & Stationery](https://fernpaperco.shop/collections/desk-stationery): Browse desk and stationery essentials for notes, planning, and everyday organization at Rug2Racks.
-  Updated: 2026-11-26T12:23:40Z
+  Updated: 2026-12-16T18:47:23Z
   Total Products: 74
 - [Calendars & Planners](https://fernpaperco.shop/collections/calendars-planners): Shop calendars and planners for your desk, wall, and daily schedule at Rug2Racks.
-  Updated: 2026-11-26T12:23:40Z
+  Updated: 2026-12-16T18:47:23Z
   Total Products: 26
 - [Home Decor](https://fernpaperco.shop/collections/home-decor): Explore rugs, wallpaper, pillows, furniture, throws, and more home decor at Rug2Racks.
-  Updated: 2026-10-03T07:51:28Z
+  Updated: 2026-12-16T18:47:23Z
   Total Products: 317
 - [Apparel & Accessories](https://fernpaperco.shop/collections/apparel-accessories): Explore apparel, bags, cases, and everyday accessories at Rug2Racks.
-  Updated: 2026-10-03T07:51:28Z
+  Updated: 2026-12-16T18:47:23Z
   Total Products: 50
 - [Best Sellers](https://fernpaperco.shop/collections/best-sellers)
-  Updated: 2026-10-03T07:51:28Z
+  Updated: 2026-12-16T18:47:23Z
   Total Products: 72
 - [Halloween](https://fernpaperco.shop/collections/halloween)
-  Updated: 2026-10-03T07:51:28Z
+  Updated: 2026-12-16T18:47:23Z
   Total Products: 23
 
 ## Blogs
@@ -3561,6 +3525,15 @@
   - [Immerse in Floral Splendor: FernPaperCo™ Percale Sheet Set - Garden Party Blue and Its Role in Your Cozy Home Decor Ventures](https://fernpaperco.shop/blogs/news/immerse-in-floral-splendor-fernpaperco™-percale-sheet-set-garden-party-blue-and-its-role-in-your-cozy-home-decor-ventures): Immerse in Floral Splendor: FernPaperCo™ Percale Sheet Set - Garden Party Blue and Its Role in Your Cozy Home Decor Ventures
     Updated: 2026-12-09T11:02:34Z
     Author: Fern Paper Co
+  - [Exploring the Allure of Aesthetic Planners with FernPaperCo's Botanical Stationery and Illustrated Paper Goods for a Floral Lifestyle](https://fernpaperco.shop/blogs/news/exploring-the-allure-of-aesthetic-planners-with-fernpapercos-botanical-stationery-and-illustrated-paper-goods-for-a-floral-lifestyle): Exploring the Allure of Aesthetic Planners with FernPaperCo's Botanical Stationery and Illustrated Paper Goods for a Floral Lifestyle
+    Updated: 2026-12-14T11:02:02Z
+    Author: Fern Paper Co
+  - [Embrace a Year of Botanical Bliss: Exploring FernPaperCo™ 2026 Wall Calendar and Its Role in Transcending Botanical Stationery Aesthetic Planners and Cozy Home Decor Elegance](https://fernpaperco.shop/blogs/news/embrace-a-year-of-botanical-bliss-exploring-fernpaperco™-2026-wall-calendar-and-its-role-in-transcending-botanical-stationery-aesthetic-planners-and-cozy-home-decor-elegance): Embrace a Year of Botanical Bliss: Exploring FernPaperCo™ 2026 Wall Calendar and Its Role in Transcending Botanical Stationery Aesthetic Planners and Cozy Home Decor Elegance
+    Updated: 2026-12-15T11:01:05Z
+    Author: Fern Paper Co
+  - [How FernPaperCo™ Cross Stitch Letters Cotton Fabric - Linen Embodies Botanical Stationery and Floral Lifestyle Gifts in Artistic Home Decor](https://fernpaperco.shop/blogs/news/how-fernpaperco™-cross-stitch-letters-cotton-fabric-linen-embodies-botanical-stationery-and-floral-lifestyle-gifts-in-artistic-home-decor): How FernPaperCo™ Cross Stitch Letters Cotton Fabric - Linen Embodies Botanical Stationery and Floral Lifestyle Gifts in Artistic Home Decor
+    Updated: 2026-12-16T11:03:10Z
+    Author: Fern Paper Co
 
 ## Store Pages
 
@@ -3574,7 +3547,7 @@
 ## Policies
 
 - [Privacy Policy](https://fernpaperco.shop/policies/privacy-policy)
-  Updated: 2026-12-09T09:08:32Z
+  Updated: 2026-12-15T19:38:18Z
 - [Shipping Policy](https://fernpaperco.shop/policies/shipping-policy)
   Updated: 2026-11-14T07:45:28Z
 - [Refund Policy](https://fernpaperco.shop/policies/refund-policy)
