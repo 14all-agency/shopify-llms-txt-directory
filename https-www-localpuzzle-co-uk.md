@@ -6,7 +6,7 @@
 - Timezone: Europe/London
 - Created At: 2024-01-21T23:25:32Z
 - Contact Email: info@localpuzzle.co.uk
-- Updated At: 2026-12-11T01:05:11.662Z
+- Updated At: 2026-12-18T01:17:20.244Z
 
 Local Puzzle is a UK-based jigsaw puzzle brand creating distinctive illustrated puzzles celebrating places, landmarks and communities people know and love. Our puzzles are designed to create an emotional connection with familiar places, making them more than a traditional jigsaw puzzle.
 
@@ -23,245 +23,245 @@ The brand's core idea is simple: reconnect people with the places they love, pie
 ## Products
 
 - [Hitchin Town Centre Jigsaw Puzzle | 1000-Piece Hitchin Jigsaw Puzzle for Adults | Hertfordshire Puzzles](https://www.localpuzzle.co.uk/products/hitchin-town-centre-jigsaw-puzzle): Hitchin Town Centre Jigsaw Puzzle Step into the charm of historic England with our "Hitchin Town Centre" Jigsaw Puzzle. This beautifully illustrated 1,000-piece jigsaw puzzle captures the essence of Hitchin, Hertfordshire, where cobbled streets and unique old buildings create a picturesque British townscape.
-  Updated: 2026-12-09T14:16:41Z
+  Updated: 2026-12-16T19:30:18Z
   Vendor: Local Puzzle
   Product Type: Jigsaw Puzzle
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0807/2111/7522/files/Hitchin-Town-Centre-Hertfordshire-Jigsaw-Puzzle-Product-Mockup-With-Box-Angle-Wooden-Background.jpg?v=1788452734
   Price: £34.99 GBP
 - [Hitchin St Mary's Church Jigsaw Puzzle | 1000-Piece Hitchin Jigsaw Puzzle for Adults | Hertfordshire Puzzles](https://www.localpuzzle.co.uk/products/hitchin-st-marys-church-jigsaw-puzzle): Hitchin St Mary's Church Jigsaw Puzzle Experience the serene beauty of Hertfordshire with our "Hitchin St Mary's Church" Jigsaw Puzzle. This charming scene captures the peaceful atmosphere surrounding St Mary’s Church, an iconic landmark nestled in the heart of Hitchin, Hertfordshire.
-  Updated: 2026-12-05T07:59:06Z
+  Updated: 2026-12-16T19:30:18Z
   Vendor: Local Puzzle
   Product Type: Jigsaw Puzzle
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0807/2111/7522/files/Hitchin-St-Mary_s-Church-Hertfordshire-Jigsaw-Puzzle-Product-Mockup-With-Box-Angle-Wooden-Background.jpg?v=1787962351
   Price: £34.99 GBP
 - [Hitchin Town Hall Jigsaw Puzzle | 1000-Piece Hitchin Jigsaw Puzzle for Adults | Hertfordshire Puzzles](https://www.localpuzzle.co.uk/products/hitchin-town-hall-jigsaw-puzzle): Discover the historic heart of Hertfordshire with our "Hitchin Town Hall" Jigsaw Puzzle. This beautifully illustrated scene showcases the grandeur of Hitchin’s iconic Town Hall, a stunning example of classic architecture nestled in the vibrant town centre. Surrounded by charming streets, bustling markets, and the warmth of community life, this puzzle captures the timeless appeal of a beloved local landmark.
-  Updated: 2026-09-14T16:40:19Z
+  Updated: 2026-12-16T19:30:19Z
   Vendor: Local Puzzle
   Product Type: Jigsaw Puzzle
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0807/2111/7522/files/Hitchin-Town-Hall-Hertfordshire-Jigsaw-Puzzle-Product-Mockup-With-Box-Angle-Wooden-Background.jpg?v=1787962354
   Price: £34.99 GBP
 - [Letchworth Broadway Cinema Jigsaw Puzzle | 1000-Piece Letchworth Jigsaw Puzzles for Adults | Hertfordshire Puzzles](https://www.localpuzzle.co.uk/products/letchworth-broadway-cinema-jigsaw-puzzle): Step back in time with our "Letchworth Broadway Cinema" Jigsaw Puzzle, capturing the charm and nostalgia of one of Britain’s oldest and most iconic cinemas. Set in the heart of Letchworth Garden City, this beautifully illustrated scene brings to life the historic Broadway Cinema, with its striking Art Deco façade and welcoming glow. Surrounded by quaint streets and bustling with local life, this puzzle invites you to piece together a beloved landmark that has been entertaining generations.
-  Updated: 2026-12-10T20:50:21Z
+  Updated: 2026-12-16T19:30:19Z
   Vendor: Local Puzzle
   Product Type: Jigsaw Puzzle
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0807/2111/7522/files/Letchworth-Broadway-Cinema-Hertfordshire-Jigsaw-Puzzle-Product-Mockup-With-Box-Angle-Wooden-Background.jpg?v=1788452866
   Price: £34.99 GBP
 - [St Albans Town Centre Jigsaw Puzzle | 1000-Piece St Albans Jigsaw Puzzles for Adults | Hertfordshire Puzzles](https://www.localpuzzle.co.uk/products/st-albans-town-centre-jigsaw-puzzle): St Albans Town Centre Jigsaw Puzzle Step into the heart of Hertfordshire with our "St Albans Town Centre" Jigsaw Puzzle, featuring the beloved Boot pub nestled among charming historic buildings and bustling local life. This beautifully illustrated scene captures the essence of St Albans’ unique character—where cobbled streets, cosy pubs, and timeless architecture come together to create a picturesque British townscape.
-  Updated: 2026-12-08T08:45:25Z
+  Updated: 2026-12-16T19:30:19Z
   Vendor: Local Puzzle
   Product Type: Jigsaw Puzzle
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0807/2111/7522/files/St-Albans-Town-Centre-Hertfordshire-Jigsaw-Puzzle-Product-Mockup-With-Box-Angle-Wooden-Background.jpg?v=1787962354
   Price: £34.99 GBP
 - [St Albans Clock Tower Jigsaw Puzzle | 1000-Piece St Albans Jigsaw Puzzles for Adults | Hertfordshire Puzzles](https://www.localpuzzle.co.uk/products/st-albans-clock-tower-jigsaw-puzzle): Step into the heart of Hertfordshire with our "St Albans Clock Town Centre" Jigsaw Puzzle, featuring the timeless gaze of the iconic Roman Clock Tower. This beautifully illustrated scene captures the charm and character of St Albans’ bustling town centre—where historic buildings meet the warmth of everyday life, and local landmarks tell centuries-old stories with every brick.
-  Updated: 2026-11-26T09:27:04Z
+  Updated: 2026-12-16T19:30:20Z
   Vendor: Local Puzzle
   Product Type: Jigsaw Puzzle
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0807/2111/7522/files/St-Albans-Clock-Tower-Hertfordshire-Jigsaw-Puzzle-Product-Mockup-With-Box-Angle-Wooden-Background.jpg?v=1787962354
   Price: £34.99 GBP
 - [St Albans Odyssey Cinema Jigsaw Puzzle | 1000-Piece St Albans Jigsaw Puzzles for Adults | Hertfordshire Puzzles](https://www.localpuzzle.co.uk/products/st-albans-odyssey-cinema-jigsaw-puzzle): Take a nostalgic stroll through St Albans with our "St Albans Odyssey Cinema" Jigsaw Puzzle, capturing the timeless beauty of this iconic local treasure. Nestled within the city’s historic heart, the Odyssey stands as a glowing beacon of vintage charm and community spirit, surrounded by the soft glow of streetlights and the buzz of evening life.
-  Updated: 2026-12-08T13:36:57Z
+  Updated: 2026-12-16T19:30:20Z
   Vendor: Local Puzzle
   Product Type: Jigsaw Puzzle
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0807/2111/7522/files/St-Albans-Odyssey-Cinema-Hertfordshire-Jigsaw-Puzzle-Product-Mockup-With-Box-Angle-Wooden-Background.jpg?v=1787962354
   Price: £34.99 GBP
 - [Letchworth Leys Square Jigsaw Puzzle | 1000-Piece Letchworth Jigsaw Puzzle for Adults | Hertfordshire Puzzles](https://www.localpuzzle.co.uk/products/letchworth-leys-square-jigsaw-puzzle): Take a stroll through the heart of Letchworth with our "Letchworth Leys Square" Jigsaw Puzzle — a vibrant celebration of community, heritage, and everyday charm. Set in the town centre of the world’s first Garden City, this beautifully illustrated design brings to life the atmosphere of Leys Square, where locals gather, shop, and soak in the town’s unmistakable character. From the iconic art sculptures to the timeless architecture and greenery, every detail reflects the spirit of Letchworth’s bustling town centre.
-  Updated: 2026-09-14T16:45:27Z
+  Updated: 2026-12-16T19:30:21Z
   Vendor: Local Puzzle
   Product Type: Jigsaw Puzzle
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0807/2111/7522/files/Letchworth-Leys-Square-Hertfordshire-Jigsaw-Puzzle-Product-Mockup-With-Box-Angle-Wooden-Background.jpg?v=1787962354
   Price: £34.99 GBP
 - [Waltham Cross Town Centre Jigsaw Puzzle | 1000-Piece Waltham Cross Jigsaw Puzzle for Adults | Hertfordshire Puzzles](https://www.localpuzzle.co.uk/products/waltham-cross-town-centre-jigsaw-puzzle): Step into the vibrant heart of Waltham Cross with our "Waltham Cross Town Centre" Jigsaw Puzzle, a colourful celebration of local life and heritage. This beautifully illustrated scene captures a sunny day in the town centre, where the iconic Eleanor Cross monument stands proudly among historic buildings, high street shops, and the warm energy of a bustling community. From friendly faces and curious pups to street chatter and familiar sights, this puzzle brings to life the charm and rhythm of a much-loved Hertfordshire town.
-  Updated: 2026-09-14T16:41:28Z
+  Updated: 2026-12-16T19:30:21Z
   Vendor: Local Puzzle
   Product Type: Jigsaw Puzzle
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0807/2111/7522/files/Waltham-Cross-Town-Centre-Hertfordshire-Jigsaw-Puzzle-Product-Mockup-With-Box-Angle-Wooden-Background.jpg?v=1787962353
   Price: £34.99 GBP
 - [Stevenage Town Centre Jigsaw Puzzle | 1000-Piece Stevenage Jigsaw Puzzle for Adults | Hertfordshire Puzzles](https://www.localpuzzle.co.uk/products/stevenage-town-centre-jigsaw-puzzle): Step into the modern heart of Stevenage with our “Stevenage Town Centre” Jigsaw Puzzle, a vibrant tribute to the town’s unique character. This beautifully illustrated scene captures the iconic clock tower rising above the fountains and bustling pedestrian streets, surrounded by the energy of shoppers, families, and everyday life. From striking architecture to the lively spirit of the square, this puzzle celebrates Stevenage’s proud history as one of the UK’s first new towns.
-  Updated: 2026-12-01T16:35:58Z
+  Updated: 2026-12-16T19:30:21Z
   Vendor: Local Puzzle
   Product Type: Jigsaw Puzzle
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0807/2111/7522/files/Stevenage-Town-Centre-Hertfordshire-Jigsaw-Puzzle-Product-Mockup-With-Box-Angle-Wooden-Background.jpg?v=1787962355
   Price: £34.99 GBP
 - [Hertford Parliament Square Jigsaw Puzzle | 1000-Piece Hertford Jigsaw Puzzle for Adults | Hertfordshire Puzzles](https://www.localpuzzle.co.uk/products/hertford-parliament-square-jigsaw-puzzle): Step into the historic heart of Hertford with our "Hertford Parliament Square" Jigsaw Puzzle, a charming celebration of local heritage, architecture, and community spirit. This beautifully illustrated design captures a sunny day in Parliament Square — where the iconic war memorial crowned with a proud stag stands watch over bustling cafés, independent shops, and the easy rhythm of everyday town life. It’s a warm and nostalgic tribute to one of Hertford’s most recognisable and well-loved landmarks.
-  Updated: 2026-11-28T17:40:15Z
+  Updated: 2026-12-16T19:30:22Z
   Vendor: Local Puzzle
   Product Type: Jigsaw Puzzle
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0807/2111/7522/files/Hertford-Parliament-Square-Hertfordshire-Jigsaw-Puzzle-Product-Mockup-With-Box-Angle-Wooden-Background.jpg?v=1787962353
   Price: £34.99 GBP
 - [Bedford Town Centre Jigsaw Puzzle | 1000-Piece Bedford Jigsaw Puzzle for Adults | Bedfordshire Puzzles](https://www.localpuzzle.co.uk/products/bedford-town-centre-jigsaw-puzzle): Step into the heart of Bedford with our “Bedford Town Centre” Jigsaw Puzzle — a nostalgic tribute to one of the town’s most loved landmarks. This beautifully illustrated piece captures the familiar charm of Harpur Square...
-  Updated: 2026-11-30T20:43:56Z
+  Updated: 2026-12-16T19:30:22Z
   Vendor: Local Puzzle
   Product Type: Jigsaw Puzzle
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0807/2111/7522/files/Bedford-Town-Centre-Bedfordshire-Jigsaw-Puzzle-Product-Mockup-With-Box-Angle-Wooden-Background.jpg?v=1787962353
   Price: £34.99 GBP
 - [Watford Town Centre Jigsaw Puzzle | 1000-Piece Watford Jigsaw Puzzle for Adults | Hertfordshire Puzzles](https://www.localpuzzle.co.uk/products/watford-town-centre-jigsaw-puzzle): Step into the bustling energy of Watford with our "Watford Town Centre" Jigsaw Puzzle, a colourful celebration of modern town life and local pride. This beautifully illustrated design captures the lively streets around the iconic intu Watford building and nearby shops — sunlit pavements filled with shoppers, dog-walkers, café chatter, and the little moments that make Watford feel like home.
-  Updated: 2026-09-14T16:44:19Z
+  Updated: 2026-12-16T19:30:23Z
   Vendor: Local Puzzle
   Product Type: Jigsaw Puzzle
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0807/2111/7522/files/Watford-Town-Centre-Hertfordshire-Jigsaw-Puzzle-Product-Mockup-With-Box-Angle.jpg?v=1787962354
   Price: £34.99 GBP
 - [Luton Town Centre Jigsaw Puzzle | 1000-Piece Luton Jigsaw Puzzle for Adults | Bedfordshire Puzzles](https://www.localpuzzle.co.uk/products/luton-town-centre-jigsaw-puzzle): Step into the vibrant heart of Luton with our “Luton Town Centre” Jigsaw Puzzle, a colourful celebration of community, culture, and everyday life. This lively illustration captures a sunny day in the town’s most recognisable public space — where families gather by the fountains, shoppers wander between local landmarks, and the town’s modern architecture frames a scene full of movement, pride, and connection. It’s a joyful tribute to a place that brings people together.
-  Updated: 2026-11-16T17:14:13Z
+  Updated: 2026-12-16T19:30:23Z
   Vendor: Local Puzzle
   Product Type: Jigsaw Puzzle
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0807/2111/7522/files/Luton-Town-Centre-Bedfordshire-Jigsaw-Puzzle-Product-Mockup-With-Box-Angle-Wooden-Background.jpg?v=1787962354
   Price: £34.99 GBP
 - [Ware High Street Jigsaw Puzzle | 1000-Piece Ware Jigsaw Puzzle for Adults | Hertfordshire Puzzles](https://www.localpuzzle.co.uk/products/ware-high-street-jigsaw-puzzle): Step into the vibrant heart of East Hertfordshire with our “Ware High Street” Jigsaw Puzzle, a warm tribute to one of the county’s most characterful and cherished streets. This beautifully illustrated scene captures Ware’s mix of Tudor timber frames, red-brick shopfronts, and independent businesses...
-  Updated: 2026-09-14T16:41:49Z
+  Updated: 2026-12-16T19:30:23Z
   Vendor: Local Puzzle
   Product Type: Jigsaw Puzzle
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0807/2111/7522/files/Ware-High-Street-Hertfordshire-Jigsaw-Puzzle-Product-Mockup-With-Box-Angle-Wooden-Background.jpg?v=1787962354
   Price: £34.99 GBP
 - [Berkhamsted Grand Union Canal Jigsaw Puzzle | 1000-Piece Berkhamsted Jigsaw Puzzle for Adults | Hertfordshire Puzzles](https://www.localpuzzle.co.uk/products/berkhamsted-grand-union-canal-jigsaw-puzzle): Step into the calm, unhurried charm of Berkhamsted with our “Berkhamsted Grand Union Canal” jigsaw puzzle design — a heartfelt celebration of waterside life, local heritage, and the gentle rhythm of one of Hertfordshire’s most treasured waterways.
-  Updated: 2026-11-30T14:01:38Z
+  Updated: 2026-12-16T19:30:24Z
   Vendor: Local Puzzle
   Product Type: Jigsaw Puzzle
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0807/2111/7522/files/Berkhamsted-Grand-Union-Canal-Hertfordshire-Jigsaw-Puzzle-Product-Mockup-With-Box-Angle-Wooden-Background.jpg?v=1787962354
   Price: £34.99 GBP
 - [Baldock Town Centre Jigsaw Puzzle | 1000-Piece Baldock Jigsaw Puzzle for Adults | Hertfordshire Puzzles](https://www.localpuzzle.co.uk/products/baldock-town-centre-jigsaw-puzzle): Step into the heart of Baldock with our Baldock Town Centre design — a warm and characterful celebration of one of Hertfordshire’s oldest market towns. This detailed illustrated scene captures the familiar rhythm of everyday life in Baldock, where historic red-brick buildings, open skies, and well-worn pathways form the backdrop to moments shared by locals and visitors alike. It’s a nostalgic portrait of a town shaped by centuries of history and held together by community spirit
-  Updated: 2026-09-14T16:37:11Z
+  Updated: 2026-12-16T19:30:24Z
   Vendor: Local Puzzle
   Product Type: Jigsaw Puzzle
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0807/2111/7522/files/Baldock-Town-Centre-Hertfordshire-Jigsaw-Puzzle-Product-Mockup-With-Box-Angle-Wooden-Background.jpg?v=1787962352
   Price: £34.99 GBP
 - [Leighton Buzzard Town Centre Jigsaw Puzzle | 1000-Piece Leighton Buzzard Jigsaw Puzzle for Adults | Bedfordshire Puzzles](https://www.localpuzzle.co.uk/products/leighton-buzzard-town-centre-jigsaw-puzzle): Step into the vibrant heart of Bedfordshire with our “Leighton Buzzard Town Centre” Jigsaw Puzzle, a warm and characterful celebration of one of the county’s most recognisable market towns.
-  Updated: 2026-12-07T10:27:00Z
+  Updated: 2026-12-16T19:30:25Z
   Vendor: Local Puzzle
   Product Type: Jigsaw Puzzle
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0807/2111/7522/files/Leighton-Buzzard-Town-Centre-Bedfordshire-Jigsaw-Puzzle-Product-Mockup-With-Box-Angle-Wooden-Background.jpg?v=1787964543
   Price: £34.99 GBP
 - [Shefford High Street Jigsaw Puzzle | 1000-Piece Shefford Jigsaw Puzzle for Adults | Bedfordshire Puzzles](https://www.localpuzzle.co.uk/products/shefford-high-street-jigsaw-puzzle): Step into the welcoming heart of Bedfordshire with our “Shefford High Street” Jigsaw Puzzle, a heartfelt celebration of village heritage, community spirit, and everyday connection. This beautifully illustrated scene captures a bright day along Shefford’s historic high street, where the characterful stone church stands proudly among independent shops and familiar red-brick buildings.
-  Updated: 2026-09-14T16:36:18Z
+  Updated: 2026-12-16T19:30:25Z
   Vendor: Local Puzzle
   Product Type: Jigsaw Puzzle
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0807/2111/7522/files/Shefford-High-Street-Bedfordshire-Jigsaw-Puzzle-Product-Mockup-With-Box-Angle-Wooden-Background.jpg?v=1787962353
   Price: £34.99 GBP
 - [Harpenden High Street Jigsaw Puzzle | 1000-Piece Harpenden Jigsaw Puzzles for Adults | Hertfordshire Puzzles](https://www.localpuzzle.co.uk/products/harpenden-high-street-jigsaw-puzzle): Step into the lively heart of Hertfordshire with our “Harpenden High Street” Jigsaw Puzzle, a warm and characterful celebration of community, heritage, and everyday town life. This beautifully illustrated scene captures a bright day at one of Harpenden’s most recognisable junctions, where elegant buildings line the bustling high street and the iconic Harpenden Arms pub stands proudly on the corner.
-  Updated: 2026-12-06T13:29:15Z
+  Updated: 2026-12-16T19:30:25Z
   Vendor: Local Puzzle
   Product Type: Jigsaw Puzzle
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0807/2111/7522/files/Harpenden-High-Street-Hertfordshire-Jigsaw-Puzzle-Product-Mockup-With-Box-Angle-Wooden-Background.jpg?v=1787962353
   Price: £34.99 GBP
 - [Shuttleworth House Jigsaw Puzzle | 1000-Piece Biggleswade Jigsaw Puzzles for Adults | Bedfordshire Puzzles](https://www.localpuzzle.co.uk/products/biggleswade-shuttleworth-house-jigsaw-puzzle): Step into a living celebration of heritage with our “Biggleswade Shuttleworth House” Jigsaw Puzzle, a powerful tribute to history, community, and timeless British engineering. This beautifully illustrated scene captures a bright day at Shuttleworth House, where elegant grounds play host to a remarkable display of vintage aircraft and classic vehicles.
-  Updated: 2026-09-14T16:37:47Z
+  Updated: 2026-12-16T19:30:26Z
   Vendor: Local Puzzle
   Product Type: Jigsaw Puzzle
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0807/2111/7522/files/Biggleswade-Shuttleworth-House-Bedfordshire-Jigsaw-Puzzle-Product-Mockup-With-Box-Angle-Wooden-Background.jpg?v=1787962353
   Price: £34.99 GBP
 - [Welwyn High Street Jigsaw Puzzle | 1000-Piece Welwyn Jigsaw Puzzle for Adults | Hertfordshire Puzzles](https://www.localpuzzle.co.uk/products/welwyn-high-street-jigsaw-puzzle): Step into the welcoming charm of Hertfordshire village life with our “Welwyn High Street” Jigsaw Puzzle, a heartfelt celebration of heritage, community, and everyday connection. This beautifully illustrated scene captures a familiar moment along Welwyn’s much-loved high street, where the historic church stands proudly above a row of independent shops, cosy pubs, and passing neighbours. From friendly greetings on the pavement to the gentle rhythm of daily life, it’s a warm tribute to a place where everything feels close-knit and quietly special.
-  Updated: 2026-11-19T19:11:02Z
+  Updated: 2026-12-16T19:30:26Z
   Vendor: Local Puzzle
   Product Type: Jigsaw Puzzle
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0807/2111/7522/files/Welwyn-High-Street-Jigsaw-Puzzle-Product-Mockup-With-Box-Angle1-Wooden-Background.jpg?v=1787962219
   Price: £34.99 GBP
 - [Ampthill Town Centre Jigsaw Puzzle | 1000-Piece Ampthill Jigsaw Puzzle for Adults | Bedfordshire Puzzles](https://www.localpuzzle.co.uk/products/ampthill-town-centre-jigsaw-puzzle): Step into the welcoming heart of Bedfordshire with our “Ampthill Town Centre” Jigsaw Puzzle, a charming celebration of heritage, community, and everyday town life. This beautifully illustrated scene captures the lively atmosphere of Ampthill’s historic square, where colourful bunting hangs overhead and the iconic clock tower rises proudly above the surrounding streets.
-  Updated: 2026-09-14T16:36:01Z
+  Updated: 2026-12-16T19:30:27Z
   Vendor: Local Puzzle
   Product Type: Jigsaw Puzzle
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0807/2111/7522/files/Ampthill-Town-Centre-Bedfordshire-Jigsaw-Puzzle-Product-Mockup-With-Box-Angle-Wooden-Background.jpg?v=1787962352
   Price: £34.99 GBP
 - [Hatfield The Old Palace Jigsaw Puzzle | 1000-Piece Hatfield Jigsaw Puzzle for Adults | Hertfordshire Puzzles](https://www.localpuzzle.co.uk/products/hatfield-the-old-palace-jigsaw-puzzle): Step into one of Hertfordshire’s most treasured historic landmarks with our “Hatfield Old Palace” Jigsaw Puzzle, a stunning celebration of heritage, history, and local pride. This beautifully illustrated scene captures the grandeur of Hatfield Old Palace, a remarkable Tudor building whose walls have witnessed centuries of royal history. Experience the charm of Hatfield, Hertfordfshire, piece by piece with this beautifully illustrated 1,000-piece jigsaw puzzle.
-  Updated: 2026-11-19T19:11:07Z
+  Updated: 2026-12-16T19:30:27Z
   Vendor: Local Puzzle
   Product Type: Jigsaw Puzzle
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0807/2111/7522/files/Hatfield-Old-Palace-Hertfordshire-Jigsaw-Puzzle-Product-Mockup-With-Box-Angle-Wooden-Background.jpg?v=1787962353
   Price: £34.99 GBP
 - [Tring Town Centre Jigsaw Puzzle | 1000-Piece Tring Jigsaw Puzzle for Adults | Hertfordshire Puzzles](https://www.localpuzzle.co.uk/products/tring-town-centre-jigsaw-puzzle): Bring one of Hertfordshire's most characterful market towns into your home with our beautifully illustrated Tring Town Centre jigsaw puzzle. Featuring the iconic Grade II* listed Market House at the centre of the scene, this exclusive artwork captures the charm, heritage and welcoming atmosphere that makes Tring such a special place.
-  Updated: 2026-11-30T16:18:57Z
+  Updated: 2026-12-16T19:30:27Z
   Vendor: Local Puzzle
   Product Type: Jigsaw Puzzle
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0807/2111/7522/files/Tring-Town-Centre-Hertfordshire-Jigsaw-Puzzle-Product-Mockup-With-Box-Angle-Wooden-Background.jpg?v=1787962354
   Price: £34.99 GBP
 - [St Albans Cathedral Jigsaw Puzzle | 1000-Piece St Albans Jigsaw Puzzles for Adults | Hertfordshire Puzzles](https://www.localpuzzle.co.uk/products/st-albans-cathedral-jigsaw-puzzle): Step into the historic heart of one of Britain’s most remarkable cathedral cities with our “St Albans Cathedral” Jigsaw Puzzle, a timeless celebration of heritage, faith, and community. This beautifully illustrated scene captures the magnificent Cathedral standing proudly above the city, its soaring Norman architecture surrounded by vibrant gardens, ancient walls, and visitors enjoying a peaceful day in the sunshine.
-  Updated: 2026-11-29T18:59:35Z
+  Updated: 2026-12-16T19:30:28Z
   Vendor: Local Puzzle
   Product Type: Jigsaw Puzzle
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0807/2111/7522/files/St-Albans-Cathedral-Hertfordshire-Jigsaw-Puzzle-Product-Mockup-With-Box-Angle-Wooden-Background.jpg?v=1787962354
   Price: £34.99 GBP
 - [Welwyn Garden City Town Centre Jigsaw Puzzle | 1000-Piece Welwyn Garden City Jigsaw Puzzles for Adults | Hertfordshire Puzzles](https://www.localpuzzle.co.uk/products/welwyn-garden-city-town-centre-jigsaw-puzzle): Welwyn Garden City Town Centre Jigsaw Puzzle Experience the charm of Welwyn Garden City piece by piece with this beautifully illustrated 1,000-piece jigsaw puzzle. This detailed design captures the character, atmosphere, and local landmarks that make Welwyn Garden City, Hertfordshire, so special.
-  Updated: 2026-09-14T16:49:33Z
+  Updated: 2026-12-16T19:30:28Z
   Vendor: Local Puzzle
   Product Type: Jigsaw Puzzle
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0807/2111/7522/files/Welwyn-Garden-City-Town-Centre-Hertfordshire-Jigsaw-Puzzle-Product-Mockup-With-Box-Angle-Wooden-Background-2.jpg?v=1788715183
   Price: £34.99 GBP
 - [Battersea Power Station Jigsaw Puzzle | London Battersea Power Station Souvenir](https://www.localpuzzle.co.uk/products/london-battersea-power-station-jigsaw-puzzle): Our London Battersea Power Station jigsaw puzzle celebrates the character, history and unmistakable presence of this much-loved London landmark. It's a snapshot of a place where the industrial heritage of the capital meets its modern, vibrant spirit — making it a meaningful keepsake for anyone with a connection to London.
-  Updated: 2026-11-22T18:38:49Z
+  Updated: 2026-12-16T19:30:29Z
   Vendor: Local Puzzle
   Product Type: Jigsaw Puzzle
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0807/2111/7522/files/London-Battersea-Power-Station-Jigsaw-Puzzle-Product-Mockup-With-Box-Angle-Wooden-Background.jpg?v=1787962354
   Price: £34.99 GBP
 - [Camden Market Jigsaw Puzzle | London Camden Market Souvenir](https://www.localpuzzle.co.uk/products/london-camden-market-jigsaw-puzzle): Bring the unmistakable energy of Camden Market home, piece by piece. Step into the heart of one of London's most vibrant and recognisable destinations. Our London Camden Market jigsaw puzzle captures the character of this much-loved part of the capital, from its distinctive architecture and iconic market entrance to the colourful people and everyday moments that give Camden its unmistakable energy.
-  Updated: 2026-11-24T06:48:05Z
+  Updated: 2026-12-16T19:30:29Z
   Vendor: Local Puzzle
   Product Type: Jigsaw Puzzle
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0807/2111/7522/files/London-Camden-Market-Jigsaw-Puzzle-Product-Mockup-With-Box-Angle-Wooden-Background.jpg?v=1787962353
   Price: £34.99 GBP
 - [London Millennium Bridge Jigsaw Puzzle | Millennium Bridge Souvenir](https://www.localpuzzle.co.uk/products/london-millennium-bridge-jigsaw-puzzle): Bring one of London's most memorable views home, piece by piece. Walk across the Thames with our London Millennium Bridge jigsaw puzzle, capturing the iconic pedestrian bridge stretching towards the magnificent dome of St Paul’s Cathedral.
-  Updated: 2026-11-22T18:37:28Z
+  Updated: 2026-12-16T19:30:30Z
   Vendor: Local Puzzle
   Product Type: Jigsaw Puzzle
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0807/2111/7522/files/London-Millennium-Bridge-Jigsaw-Puzzle-Product-Mockup-With-Box-Angle-Wooden-Background.jpg?v=1787962858
   Price: £34.99 GBP
 - [London Natural History Museum Jigsaw Puzzle | Natural History Museum Souvenir](https://www.localpuzzle.co.uk/products/london-natural-history-museum-jigsaw-puzzle): Bring one of London’s most iconic landmarks to life, piece by piece. From its magnificent terracotta architecture to the prehistoric wonder waiting inside, the Natural History Museum is a place filled with memories, discovery and childhood nostalgia.
-  Updated: 2026-11-26T18:15:56Z
+  Updated: 2026-12-16T19:30:30Z
   Vendor: Local Puzzle
   Product Type: Jigsaw Puzzle
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0807/2111/7522/files/London-Natural-History-Museum-Jigsaw-Puzzle-Product-Mockup-With-Box-Angle1-Wooden-Background.jpg?v=1788396774
   Price: £34.99 GBP
 - [Borough Market Jigsaw Puzzle | London Borough Market Souvenir](https://www.localpuzzle.co.uk/products/london-borough-market-jigsaw-puzzle): Bring one of London’s most vibrant meeting places to life, piece by piece. There’s something wonderfully familiar about Borough Market. The bustle of people browsing food stalls, the smell of something delicious cooking, the historic market roof overhead and the Shard rising dramatically into the London skyline all come together to create a scene that feels unmistakably London.
-  Updated: 2026-11-22T18:36:01Z
+  Updated: 2026-12-16T19:30:30Z
   Vendor: Local Puzzle
   Product Type: Jigsaw Puzzle
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0807/2111/7522/files/London-Borough-Market-Jigsaw-Puzzle-Product-Mockup-With-Box-Angle-Wooden-Background.jpg?v=1790297187
   Price: £34.99 GBP
 - [Leadenhall Market Jigsaw Puzzle | London Leadenhall Market Souvenir](https://www.localpuzzle.co.uk/products/london-leadenhall-market-jigsaw-puzzle): Bring our London Leadenhall market jigsaw puzzle to life, piece by piece. Beneath its spectacular glass roof, ornate details, colourful shopfronts and bustling walkways create a setting that feels unmistakably London....
-  Updated: 2026-11-12T01:00:37Z
+  Updated: 2026-12-16T19:30:31Z
   Vendor: Local Puzzle
   Product Type: Jigsaw Puzzle
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0807/2111/7522/files/London-Leadenhall-Market-Jigsaw-Puzzle-Product-Mockup-With-Box-Angle-Wooden-Background.jpg?v=1790988320
   Price: £34.99 GBP
 - [Covent Garden Piazza Jigsaw Puzzle | London Covent Garden Market Souvenir](https://www.localpuzzle.co.uk/products/london-covent-garden-piazza-jigsaw-puzzle): Bring one of London’s most beautiful historic areas to life, piece by piece. Step into the lively heart of London with our London Covent Garden Piazza Jigsaw Puzzle, a beautifully illustrated celebration of one of the capital’s most iconic and treasured destinations.
-  Updated: 2026-11-22T18:34:32Z
+  Updated: 2026-12-16T19:30:31Z
   Vendor: Local Puzzle
   Product Type: Jigsaw Puzzle
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0807/2111/7522/files/London-Covent-Garden-Piazza-Jigsaw-Puzzle-Product-Mockup-With-Box-Angle-wooden-background_d35a84ec-c67e-42d6-a3b5-ba73cb41e3d1.jpg?v=1792429488
   Price: £34.99 GBP
 - [Neal's Yard Jigsaw Puzzle | London Covent Garden Neal's Yard Souvenir](https://www.localpuzzle.co.uk/products/london-neals-yard-jigsaw-puzzle): Discover one of London's most colourful hidden gems with our London Neal's Yard Jigsaw Puzzle, a beautifully illustrated celebration of the charming courtyard tucked away in the heart of Covent Garden....
-  Updated: 2026-11-22T18:35:01Z
+  Updated: 2026-12-16T19:30:31Z
   Vendor: Local Puzzle
   Product Type: Jigsaw Puzzle
   Availability: Available
@@ -271,175 +271,175 @@ The brand's core idea is simple: reconnect people with the places they love, pie
 ## Collections
 
 - [Best Sellers](https://www.localpuzzle.co.uk/collections/best-sellers)
-  Updated: 2026-12-10T12:19:00Z
+  Updated: 2026-12-16T19:27:17Z
   Total Products: 13
 - [Local Puzzles](https://www.localpuzzle.co.uk/collections/local-jigsaw-puzzles): Explore the Local Puzzle collection – a charming range of jigsaw puzzles celebrating beloved towns, landmarks, and hidden gems across the UK. Perfect for adults who cherish nostalgia, local pride, and thoughtful gifting.
-  Updated: 2026-12-10T12:19:00Z
+  Updated: 2026-12-16T19:27:17Z
   Total Products: 35
 - [Hertfordshire Puzzles](https://www.localpuzzle.co.uk/collections/hertfordshire-jigsaw-puzzles): Discover and explore our Hertfordshire jigsaw puzzle collection, featuring beautifully illustrated scenes from Hitchin, St Albans, Letchworth, and more. Celebrate local landmarks and British charm with every piece.
-  Updated: 2026-12-10T12:19:00Z
+  Updated: 2026-12-16T19:27:17Z
   Total Products: 21
 - [Hitchin Puzzles](https://www.localpuzzle.co.uk/collections/hitchin-jigsaw-puzzles): Explore our Hitchin jigsaw puzzle collection, capturing the charm of this historic Hertfordshire town. Featuring St Mary’s Church, the River Hiz, Town Hall, and more—perfect for locals and puzzle lovers alike.
-  Updated: 2026-12-10T12:19:00Z
+  Updated: 2026-12-16T19:27:18Z
   Total Products: 3
 - [St Albans Puzzles](https://www.localpuzzle.co.uk/collections/st-albans-jigsaw-puzzles): Discover our St Albans Jigsaw Puzzles collection, featuring beautifully illustrated scenes of historic landmarks, charming streets, and local icons. Perfect for adults who love local heritage and mindful puzzling.
-  Updated: 2026-12-09T12:22:27Z
+  Updated: 2026-12-16T19:27:18Z
   Total Products: 4
 - [Letchworth Puzzles](https://www.localpuzzle.co.uk/collections/letchworth-jigsaw-puzzles): Discover our charming Letchworth Jigsaw Puzzles collection, celebrating the world’s first garden city. Featuring iconic landmarks like Broadway Cinema, these beautifully illustrated puzzles capture the heart and heritage of Letchworth for puzzle lovers and local pride alike.
-  Updated: 2026-11-09T12:19:32Z
+  Updated: 2026-12-16T19:27:18Z
   Total Products: 2
 - [Local Hertfordshire Gifts](https://www.localpuzzle.co.uk/collections/local-hertfordshire-gifts): Our local jigsaw puzzle collection make the perfect Hertfordshire gifts for any occasion — they spark memories, connection, and pride in the places we call home.
-  Updated: 2026-12-10T12:19:00Z
+  Updated: 2026-12-16T19:27:18Z
   Total Products: 21
 - [Bedfordshire Puzzles](https://www.localpuzzle.co.uk/collections/bedfordshire-jigsaw-puzzles): Discover our Bedfordshire towns jigsaw puzzle collection, featuring beautifully illustrated scenes from Bedford, Luton, Leighton Buzzard, and more. Celebrate local landmarks and British charm with every piece.
-  Updated: 2026-12-07T12:20:00Z
+  Updated: 2026-12-16T19:27:18Z
   Total Products: 6
 - [London Puzzles](https://www.localpuzzle.co.uk/collections/london-jigsaw-puzzles): Experience our London jigsaw puzzles through beautifully illustrated scenes inspired by iconic locations & landmarks such as Battersea Power Station, Borough Market, Natural History Museum and more...
-  Updated: 2026-11-27T12:26:46Z
+  Updated: 2026-12-16T19:27:18Z
   Total Products: 8
 - [London Gifts](https://www.localpuzzle.co.uk/collections/unique-london-gifts): Looking for a London gift that feels more personal than a typical souvenir? Discover our collection of beautifully illustrated London jigsaw puzzles, each inspired by the iconic landmarks, streets and places that make the capital so memorable. From Battersea Power Station and Camden Market to the Millennium Bridge and beyond, every design captures a different side of London and the memories connected to it.
-  Updated: 2026-11-27T12:26:46Z
+  Updated: 2026-12-16T19:27:19Z
   Total Products: 8
 - [London souvenirs](https://www.localpuzzle.co.uk/collections/unique-london-souvenirs): Take home more than a traditional keepsake with our collection of unique London souvenirs, celebrating the places, landmarks and moments that make the capital unforgettable. Each beautifully illustrated design captures a distinctive London scene, creating a lasting reminder of a favourite visit, a beloved neighbourhood or a city full of memories.
-  Updated: 2026-11-27T12:26:46Z
+  Updated: 2026-12-16T19:27:19Z
   Total Products: 8
 - [Town Centre Puzzles](https://www.localpuzzle.co.uk/collections/town-centre-jigsaw-puzzles): Step into the charm of Britain's town centres with our collection of whimsical town centre puzzles, bringing familiar streets, historic buildings, independent shops and everyday moments to life in a playful illustrated style. Each scene is filled with character and little details to discover, capturing the warmth and personality that makes every town feel unique.
-  Updated: 2026-12-10T12:19:00Z
+  Updated: 2026-12-16T19:27:19Z
   Total Products: 19
 - [St Albans Housewarming Gifts](https://www.localpuzzle.co.uk/collections/housewarming-gifts-st-albans): Celebrate a new St Albans home with a 1000-piece illustrated jigsaw featuring familiar local landmarks. A thoughtful housewarming gift for friends, family or new neighbours that brings a piece of St Albans into their home.
-  Updated: 2026-12-09T12:22:27Z
+  Updated: 2026-12-16T19:27:19Z
   Total Products: 4
 - [Hitchin Housewarming Gifts](https://www.localpuzzle.co.uk/collections/hitchin-housewarming-gifts): Celebrate a new Hitchin home with a 1000-piece illustrated local jigsaw. Thoughtful Hitchin housewarming gifts featuring familiar places including St Mary’s Church, Hitchin Town Hall and the town centre.
-  Updated: 2026-12-10T12:19:00Z
+  Updated: 2026-12-16T19:27:19Z
   Total Products: 3
 - [Letchworth Housewarming Gifts](https://www.localpuzzle.co.uk/collections/letchworth-housewarming-gifts): Celebrate a new home with a 1000-piece illustrated Letchworth jigsaw. These thoughtful housewarming gifts capture familiar places including Letchworth Broadway Cinema and Leys Square, bringing a little piece of Garden City life indoors.
-  Updated: 2026-11-09T12:19:32Z
+  Updated: 2026-12-16T19:27:19Z
   Total Products: 2
 - [London Housewarming Gifts](https://www.localpuzzle.co.uk/collections/london-housewarming-gifts): Discover 1000-piece illustrated London jigsaws celebrating iconic landmarks and neighbourhoods. These London housewarming gifts bring familiar places such as Battersea Power Station, Camden Market and Borough Market into a new home.
-  Updated: 2026-11-27T12:26:46Z
+  Updated: 2026-12-16T19:27:19Z
   Total Products: 8
 - [London Leaving Gifts](https://www.localpuzzle.co.uk/collections/london-leaving-gifts): Give them something to remember London by with a 1000-piece illustrated jigsaw featuring iconic landmarks and familiar city scenes. Thoughtful London leaving gifts for anyone moving away, starting a new chapter or saying farewell.
-  Updated: 2026-11-27T12:26:46Z
+  Updated: 2026-12-16T19:27:20Z
   Total Products: 8
 - [Battersea Power Station Gifts](https://www.localpuzzle.co.uk/collections/battersea-power-station-gifts-art): Celebrate one of London’s most recognisable landmarks with 1000-piece illustrated jigsaws featuring Battersea Power Station. Thoughtful Battersea Power Station gifts for London lovers, architecture enthusiasts and anyone with a connection to this iconic riverside landmark.
-  Updated: 2026-10-03T17:04:32Z
+  Updated: 2026-12-16T19:27:20Z
   Total Products: 1
 - [London Landmark Gifts](https://www.localpuzzle.co.uk/collections/london-landmark-gifts-art): Discover 1000-piece illustrated London jigsaws featuring iconic landmarks and architecture. These London landmark gifts bring familiar city scenes into your home as a relaxing activity and distinctive piece of wall art.
-  Updated: 2026-11-27T12:26:46Z
+  Updated: 2026-12-16T19:27:20Z
   Total Products: 8
 - [Hertfordshire Housewarming Gifts](https://www.localpuzzle.co.uk/collections/hertfordshire-housewarming-gifts): Discover 1000-piece illustrated Hertfordshire jigsaws celebrating familiar towns and places. Thoughtful housewarming gifts for new homeowners, friends, family or neighbours, bringing a little piece of Hertfordshire into their new home.
-  Updated: 2026-12-10T12:19:00Z
+  Updated: 2026-12-16T19:27:20Z
   Total Products: 21
 - [Hertfordshire Paper Anniversary Gifts](https://www.localpuzzle.co.uk/collections/paper-wedding-anniversary-gifts-hertfordshire): Celebrate your first wedding anniversary with a paper anniversary gift featuring a Hertfordshire place that means something to you — where you met, married, bought your first home or began your story together
-  Updated: 2026-12-10T12:19:00Z
+  Updated: 2026-12-16T19:27:20Z
   Total Products: 21
 - [London Paper Wedding Anniversary Gifts](https://www.localpuzzle.co.uk/collections/paper-wedding-anniversary-gifts-london): Celebrate your first wedding anniversary with a paper anniversary gift featuring a London place that means something to you — where you met, married, lived together or began your life as a couple.
-  Updated: 2026-11-27T12:26:46Z
+  Updated: 2026-12-16T19:27:20Z
   Total Products: 8
 - [St Albans Paper Anniversary Gifts](https://www.localpuzzle.co.uk/collections/paper-wedding-anniversary-gifts-st-albans): Celebrate your first wedding anniversary with a paper anniversary gift featuring St Albans — a familiar place connected to where you met, married, lived together or began your life as a couple.
-  Updated: 2026-12-09T12:22:27Z
+  Updated: 2026-12-16T19:27:21Z
   Total Products: 4
 - [Hitchin Paper 1st Wedding Anniversary Gifts](https://www.localpuzzle.co.uk/collections/paper-wedding-anniversary-gifts-hitchin): Celebrate your first wedding anniversary with a paper anniversary gift featuring Hitchin — a familiar place connected to where you met, married, lived together or began your life as a couple.
-  Updated: 2026-12-10T12:19:00Z
+  Updated: 2026-12-16T19:27:21Z
   Total Products: 3
 - [Letchworth Paper 1st Wedding Anniversary Gifts](https://www.localpuzzle.co.uk/collections/paper-wedding-anniversary-gifts-letchworth): Celebrate your first wedding anniversary with a paper anniversary gift featuring Letchworth — a familiar place connected to where you met, married, lived together or began your life as a couple.
-  Updated: 2026-11-09T12:19:32Z
+  Updated: 2026-12-16T19:27:21Z
   Total Products: 2
 - [Bedfordshire Housewarming Gifts](https://www.localpuzzle.co.uk/collections/bedfordshire-housewarming-gifts): Discover our Bedfordshire towns jigsaw puzzle collection, featuring beautifully illustrated scenes from Bedford, Luton, Leighton Buzzard, and more. Celebrate local landmarks and British charm with every piece.
-  Updated: 2026-12-07T12:20:00Z
+  Updated: 2026-12-16T19:27:21Z
   Total Products: 6
 - [Bedfordshire Paper Anniversary Gifts](https://www.localpuzzle.co.uk/collections/paper-wedding-anniversary-gifts-bedfordshire): Discover our Bedfordshire towns jigsaw puzzle collection, featuring beautifully illustrated scenes from Bedford, Luton, Leighton Buzzard, and more. Celebrate local landmarks and British charm with every piece.
-  Updated: 2026-12-07T12:20:00Z
+  Updated: 2026-12-16T19:27:21Z
   Total Products: 6
 - [Hertfordshire Retirement Gifts](https://www.localpuzzle.co.uk/collections/unique-retirement-gifts-hertfordshire): Celebrate a career spent in Hertfordshire with a retirement gift featuring familiar towns and landmarks. These illustrated 1000-piece jigsaws make thoughtful retirement gift ideas for colleagues, bosses, friends and family with memories tied to the county.
-  Updated: 2026-12-10T12:19:00Z
+  Updated: 2026-12-16T19:27:21Z
   Total Products: 21
 - [Bedfordshire Retirement Gifts](https://www.localpuzzle.co.uk/collections/unique-retirement-gifts-bedfordshire): Discover our Bedfordshire towns jigsaw puzzle collection, featuring beautifully illustrated scenes from Bedford, Luton, Leighton Buzzard, and more. Celebrate local landmarks and British charm with every piece.
-  Updated: 2026-12-07T12:20:00Z
+  Updated: 2026-12-16T19:27:22Z
   Total Products: 6
 - [London Retirement Gifts](https://www.localpuzzle.co.uk/collections/unique-retirement-gifts-london): Celebrate a career spent in London with a retirement gift featuring iconic landmarks and familiar city scenes. These illustrated 1000-piece jigsaws offer thoughtful retirement gift ideas for colleagues, bosses, friends and family.
-  Updated: 2026-11-27T12:26:46Z
+  Updated: 2026-12-16T19:27:22Z
   Total Products: 8
 - [St Albans Retirement Gifts](https://www.localpuzzle.co.uk/collections/unique-retirement-gifts-st-albans): Celebrate a career spent in St Albans with a retirement gift featuring familiar landmarks and town-centre scenes. These illustrated 1000-piece jigsaws offer thoughtful retirement gift ideas for colleagues, bosses, friends and family.
-  Updated: 2026-12-09T12:22:27Z
+  Updated: 2026-12-16T19:27:22Z
   Total Products: 4
 - [Letchworth Retirement Gifts](https://www.localpuzzle.co.uk/collections/unique-retirement-gifts-letchworth): Celebrate a career spent in Letchworth with a retirement gift featuring familiar landmarks and town-centre scenes. These illustrated 1000-piece jigsaws offer thoughtful retirement gift ideas for colleagues, bosses, friends and family.
-  Updated: 2026-11-09T12:19:32Z
+  Updated: 2026-12-16T19:27:22Z
   Total Products: 2
 - [Hitchin Retirement Gifts](https://www.localpuzzle.co.uk/collections/unique-retirement-gifts-hitchin): Celebrate a career spent in Hitchin with a retirement gift featuring familiar landmarks and town-centre scenes. These illustrated 1000-piece jigsaws offer thoughtful retirement gift ideas for colleagues, bosses, friends and family.
-  Updated: 2026-12-10T12:19:00Z
+  Updated: 2026-12-16T19:27:22Z
   Total Products: 3
 - [St Albans Christmas Gifts](https://www.localpuzzle.co.uk/collections/unique-christmas-gifts-st-albans): Discover St Albans Christmas gifts featuring familiar landmarks, streets and town-centre scenes. These illustrated 1000-piece jigsaws make thoughtful Christmas presents for residents, loved ones who have moved away and anyone with memories of St Albans.
-  Updated: 2026-12-09T12:22:27Z
+  Updated: 2026-12-16T19:27:22Z
   Total Products: 4
 - [Hertfordshire Christmas Gifts](https://www.localpuzzle.co.uk/collections/unique-christmas-gifts-hertfordshire): Discover Hertfordshire Christmas gifts featuring familiar towns, landmarks and everyday scenes. These illustrated 1000-piece jigsaws make thoughtful Christmas presents for residents, loved ones who have moved away and anyone with cherished memories of the county.
-  Updated: 2026-12-10T12:19:00Z
+  Updated: 2026-12-16T19:27:23Z
   Total Products: 21
 - [Bedfordshire Christmas Gifts](https://www.localpuzzle.co.uk/collections/unique-christmas-gifts-bedfordshire): Discover our Bedfordshire towns jigsaw puzzle collection, featuring beautifully illustrated scenes from Bedford, Luton, Leighton Buzzard, and more. Celebrate local landmarks and British charm with every piece.
-  Updated: 2026-12-07T12:20:00Z
+  Updated: 2026-12-16T19:27:23Z
   Total Products: 6
 - [Letchworth Christmas Gifts](https://www.localpuzzle.co.uk/collections/unique-christmas-gifts-letchworth): Discover Letchworth Christmas gifts featuring familiar landmarks, streets and town-centre scenes. These illustrated 1000-piece jigsaws make thoughtful Christmas presents for residents, loved ones who have moved away and anyone with cherished memories of Letchworth Garden City.
-  Updated: 2026-11-09T12:19:32Z
+  Updated: 2026-12-16T19:27:23Z
   Total Products: 2
 - [London Christmas Gifts](https://www.localpuzzle.co.uk/collections/unique-christmas-gifts-london): Discover London Christmas gifts featuring iconic landmarks, streets and familiar city scenes. These illustrated 1000-piece jigsaws make thoughtful Christmas presents for Londoners, loved ones who have moved away and anyone with cherished memories of the capital.
-  Updated: 2026-11-27T12:26:46Z
+  Updated: 2026-12-16T19:27:23Z
   Total Products: 8
 - [Hitchin Christmas Gifts](https://www.localpuzzle.co.uk/collections/unique-christmas-gifts-hitchin): Discover Hitchin Christmas gifts featuring familiar streets, landmarks and town-centre scenes. These illustrated 1000-piece jigsaws make thoughtful Christmas presents for residents, loved ones who have moved away and anyone with cherished memories of Hitchin.
-  Updated: 2026-12-10T12:19:00Z
+  Updated: 2026-12-16T19:27:23Z
   Total Products: 3
 - [Hertfordshire Milestone Birthday Gifts](https://www.localpuzzle.co.uk/collections/sentimental-milestone-birthday-gifts-hertfordshire): Celebrate a 50th, 60th or 70th birthday with Hertfordshire milestone birthday gifts featuring familiar towns, streets and landmarks. These illustrated 1000-piece jigsaws turn decades of memories into a deeply personal keepsake.
-  Updated: 2026-12-10T12:19:00Z
+  Updated: 2026-12-16T19:27:23Z
   Total Products: 21
 - [St Albans Birthday gifts](https://www.localpuzzle.co.uk/collections/unique-birthday-gifts-st-albans): Discover St Albans birthday gifts featuring familiar landmarks, streets and town-centre scenes. These illustrated 1000-piece jigsaws make thoughtful birthday presents for family, friends and partners with cherished memories of St Albans.
-  Updated: 2026-12-09T12:22:27Z
+  Updated: 2026-12-16T19:27:23Z
   Total Products: 4
 - [Letchworth Birthday Gifts](https://www.localpuzzle.co.uk/collections/unique-birthday-gifts-letchworth): Discover Letchworth birthday gifts featuring familiar streets, landmarks and Garden City scenes. These illustrated 1000-piece jigsaws make thoughtful birthday presents for family, friends and partners with cherished memories of Letchworth Garden City.
-  Updated: 2026-11-09T12:19:32Z
+  Updated: 2026-12-16T19:27:24Z
   Total Products: 2
 - [Hitchin Birthday Gifts](https://www.localpuzzle.co.uk/collections/unique-birthday-gifts-hitchin): Discover Hitchin birthday gifts featuring familiar streets, landmarks and town-centre scenes. These illustrated 1000-piece jigsaws make thoughtful birthday presents for family, friends and partners who have a special connection to Hitchin.
-  Updated: 2026-12-10T12:19:00Z
+  Updated: 2026-12-16T19:27:24Z
   Total Products: 3
 - [London Birthday Gifts](https://www.localpuzzle.co.uk/collections/unique-birthday-gifts-london): Discover London birthday gifts featuring iconic landmarks, streets and familiar city scenes. These illustrated 1000-piece jigsaws make thoughtful birthday presents for family, friends and partners with a special connection to the capital.
-  Updated: 2026-11-27T12:26:46Z
+  Updated: 2026-12-16T19:27:24Z
   Total Products: 8
 - [Bedfordshire Birthday Gifts](https://www.localpuzzle.co.uk/collections/unique-birthday-gifts-bedfordshire): Discover our Bedfordshire towns jigsaw puzzle collection, featuring beautifully illustrated scenes from Bedford, Luton, Leighton Buzzard, and more. Celebrate local landmarks and British charm with every piece.
-  Updated: 2026-12-07T12:20:00Z
+  Updated: 2026-12-16T19:27:24Z
   Total Products: 6
 - [Hertfordshire Birthday Gifts](https://www.localpuzzle.co.uk/collections/unique-birthday-gifts-hertfordshire): Discover Hertfordshire birthday gifts featuring familiar towns, landmarks and streets. These illustrated 1000-piece jigsaws make thoughtful birthday presents for family, friends and partners who have a special connection to Hertfordshire.
-  Updated: 2026-12-10T12:19:00Z
+  Updated: 2026-12-16T19:27:24Z
   Total Products: 21
 - [Bedfordshire Milestone Birthday Gifts](https://www.localpuzzle.co.uk/collections/sentimental-milestone-birthday-gifts-bedfordshire): Discover our Bedfordshire towns jigsaw puzzle collection, featuring beautifully illustrated scenes from Bedford, Luton, Leighton Buzzard, and more. Celebrate local landmarks and British charm with every piece.
-  Updated: 2026-12-07T12:20:00Z
+  Updated: 2026-12-16T19:27:24Z
   Total Products: 6
 - [London Milestone Birthday Gifts](https://www.localpuzzle.co.uk/collections/sentimental-milestone-birthday-gifts-london): Discover thoughtful London milestone birthday gifts for 50th, 60th and 70th celebrations. These illustrated 1000-piece jigsaws turn iconic London landmarks into nostalgic keepsakes for parents, grandparents and loved ones.
-  Updated: 2026-11-27T12:26:46Z
+  Updated: 2026-12-16T19:27:25Z
   Total Products: 8
 - [Hitchin Milestone Birthday Gifts](https://www.localpuzzle.co.uk/collections/sentimental-milestone-birthday-gifts-hitchin): Discover thoughtful Hitchin milestone birthday gifts for 50th, 60th and 70th celebrations. These illustrated 1000-piece jigsaws turn familiar Hitchin streets and landmarks into nostalgic keepsakes for parents, grandparents and loved ones.
-  Updated: 2026-12-10T12:19:00Z
+  Updated: 2026-12-16T19:27:25Z
   Total Products: 3
 - [Letchworth Milestone Birthday Gifts](https://www.localpuzzle.co.uk/collections/sentimental-milestone-birthday-gifts-letchworth): Discover thoughtful Letchworth milestone birthday gifts for 50th, 60th and 70th celebrations. These illustrated 1000-piece jigsaws turn familiar Garden City places into nostalgic keepsakes for parents, grandparents and loved ones.
-  Updated: 2026-11-09T12:19:32Z
+  Updated: 2026-12-16T19:27:25Z
   Total Products: 2
 - [St Albans Milestone Birthday gifts](https://www.localpuzzle.co.uk/collections/sentimental-milestone-birthday-gifts-st-albans): Discover thoughtful St Albans milestone birthday gifts for 50th, 60th and 70th celebrations. These illustrated 1000-piece jigsaws turn familiar St Albans landmarks into nostalgic keepsakes for parents, grandparents and loved ones.
-  Updated: 2026-12-09T12:22:27Z
+  Updated: 2026-12-16T19:27:25Z
   Total Products: 4
 - [Hertfordshire Gifts for Grandparents](https://www.localpuzzle.co.uk/collections/sentimental-gifts-for-grandparents-hertfordshire): Discover thoughtful Hertfordshire gifts for grandparents, featuring familiar towns, landmarks and streets. These illustrated 1000-piece jigsaws make sentimental gifts for grandma and granddad, celebrating the places they have known and loved for years.
-  Updated: 2026-12-10T12:19:00Z
+  Updated: 2026-12-16T19:27:25Z
   Total Products: 21
 - [Bedfordshire Gifts for Grandparents](https://www.localpuzzle.co.uk/collections/sentimental-gifts-for-grandparents-bedfordshire): Discover our Bedfordshire towns jigsaw puzzle collection, featuring beautifully illustrated scenes from Bedford, Luton, Leighton Buzzard, and more. Celebrate local landmarks and British charm with every piece.
-  Updated: 2026-12-07T12:20:00Z
+  Updated: 2026-12-16T19:27:25Z
   Total Products: 6
 - [London Gifts for Grandparents](https://www.localpuzzle.co.uk/collections/sentimental-gifts-for-grandparents-london): Discover thoughtful London gifts for grandparents, featuring iconic landmarks and familiar city scenes. These illustrated 1000-piece jigsaws make sentimental gifts for grandma and granddad, celebrating the places, memories and moments that have made London special over the years.
-  Updated: 2026-11-27T12:26:46Z
+  Updated: 2026-12-16T19:27:25Z
   Total Products: 8
 - [Hitchin Gifts for Grandparents](https://www.localpuzzle.co.uk/collections/sentimental-gifts-for-grandparents-hitchin): Discover thoughtful Hitchin gifts for grandparents, featuring familiar streets, landmarks and town-centre scenes. These illustrated 1000-piece jigsaws make sentimental gifts for grandma and granddad, celebrating the Hitchin places they have known, visited and loved over the years.
-  Updated: 2026-12-10T12:19:00Z
+  Updated: 2026-12-16T19:27:26Z
   Total Products: 3
 - [Letchworth Gifts for Grandparents](https://www.localpuzzle.co.uk/collections/sentimental-gifts-for-grandparents-letchworth): Discover thoughtful Letchworth gifts for grandparents, featuring familiar Garden City streets, landmarks and gathering places. These illustrated 1000-piece jigsaws make sentimental gifts for grandma and granddad, celebrating the Letchworth places they have known and loved for years.
-  Updated: 2026-11-09T12:19:32Z
+  Updated: 2026-12-16T19:27:26Z
   Total Products: 2
 - [St Albans Gifts for Grandparents](https://www.localpuzzle.co.uk/collections/sentimental-gifts-for-grandparents-st-albans): Discover thoughtful St Albans gifts for grandparents, featuring familiar landmarks, streets and town-centre scenes. These illustrated 1000-piece jigsaws make sentimental gifts for grandma and granddad, celebrating the places they have known, visited and loved over the years.
-  Updated: 2026-12-09T12:22:27Z
+  Updated: 2026-12-16T19:27:26Z
   Total Products: 4
 
 ## Blogs
@@ -487,7 +487,7 @@ The brand's core idea is simple: reconnect people with the places they love, pie
 ## Policies
 
 - [Privacy Policy](https://www.localpuzzle.co.uk/policies/privacy-policy)
-  Updated: 2026-12-09T05:03:19Z
+  Updated: 2026-12-15T18:37:57Z
 - [Shipping Policy](https://www.localpuzzle.co.uk/policies/shipping-policy)
   Updated: 2025-05-20T23:53:59Z
 - [Refund Policy](https://www.localpuzzle.co.uk/policies/refund-policy)
