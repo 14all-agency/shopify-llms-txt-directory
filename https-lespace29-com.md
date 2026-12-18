@@ -6,7 +6,7 @@
 - Timezone: Europe/Bucharest
 - Created At: 2026-10-26T08:43:10Z
 - Contact Email: info@lespace29.com
-- Updated At: 2026-12-10T01:54:12.808Z
+- Updated At: 2026-12-18T00:16:03.661Z
 
 ## Products
 
@@ -91,8 +91,8 @@
   - [Pink](https://lespace29.com/products/days-nights-tablou-abstract-unicat-20x20-cm?variant=55528266924369)
     Availability: Available
     Price: 160,00 lei RON
-- [Confidence - tablou abstract original, unicat, 40 × 40 cm](https://lespace29.com/products/confidence-tablou-original-unicat-40-x-40-cm): Confidence este o lucrare abstractă unicat, realizată în acrilic pe pânză canvas fixată pe cadru de lemn. Dimensiuni: 40 × 40 cm. Un accent artistic pentru spațiul de expunere.Lucrarea a fost prezentată la Cărturești Verona, București, în aprilie 2025, și invitată la competiția Premio Brera, Milano, în 2026.Se livrează fără ramă, în ambalaj protector, cu certificat de autenticitate și critică de specialitate. Poate fi înrămată după preferințe. Se predă curierului în maximum 24 de ore de la comandă.
-  Updated: 2026-11-16T10:46:03Z
+- [Confidence - tablou abstract original, unicat, 40 × 40 cm](https://lespace29.com/products/confidence-tablou-original-unicat-40-x-40-cm): Confidence este un tablou original unicat, pentru un accent de culoare în spațiul de expunere.Confidence este o lucrare abstractă unicat, realizată în acrilic pe pânză canvas fixată pe cadru de lemn. Dimensiuni: 40 × 40 cm. Un accent artistic pentru spațiul de expunere.Lucrarea a fost prezentată la Cărturești Verona, București, în aprilie 2025, și invitată la competiția Premio Brera, Milano, în 2026.Se livrează fără ramă, în ambalaj protector, cu certificat de autenticitate și critică de specialitate. Poate fi înrămată după preferințe. Se predă curierului în maximum 24 de ore de la comandă.
+  Updated: 2026-12-14T18:34:58Z
   Vendor: LEspace29
   Product Type: tablou original unicat
   Availability: Available
@@ -126,8 +126,8 @@
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1094/5694/9585/files/779816516_1647563070263857_7593324464985699028_n.webp?v=1793537580
   Price: 48,00 lei RON
-- [Rochie din bumbac pictată manual, unicat, mărimea M](https://lespace29.com/products/rochie-bumbac-pictata-unicat-m): Rochie din bumbac, unicat, vopsită manual în nuanțe de salvie și apus de soare. Croiala oversized este lejeră și confortabilă, potrivită pentru ținute casual cu accente boho.Mărime: M. Lungimea rochiei: 86 cm. Poate fi purtată cu cizme și o jachetă de piele.Îngrijire: spală la 30 °C, pe dos, cu culori similare și fără înălbitor. Calcă pe dos.
-  Updated: 2026-12-07T12:57:27Z
+- [Rochie din bumbac pictată manual, oversized, mărimea M](https://lespace29.com/products/rochie-bumbac-pictata-unicat-m): Rochie din bumbac, unicat, vopsită manual în nuanțe de salvie și apus de soare. Croiala oversized este lejeră și confortabilă, potrivită pentru ținute casual cu accente boho.Mărime: M. Lungimea rochiei: 86 cm. Poate fi purtată cu cizme și o jachetă de piele.Îngrijire: spală la 30 °C, pe dos, cu culori similare și fără înălbitor. Calcă pe dos.
+  Updated: 2026-12-14T06:34:57Z
   Vendor: LEspace29
   Product Type: textile
   Availability: Available
@@ -181,8 +181,8 @@
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1094/5694/9585/files/Boldness5.jpg?v=1793623544
   Price: 396,00 lei RON
-- [Crimson Swirl - tablou original unicat](https://lespace29.com/products/crimson-swirl-tablou-original-30-x-30-cm): Crimson Swirl combină purpuriul profund cu roșul vibrant într-o compoziție dinamică. Suprafața texturată și detaliile de culoare creează un accent artistic pentru spațiul de expunere.Fiecare piesă este unicat. Consultă dimensiunea indicată la varianta selectată înainte de comandă.
-  Updated: 2026-11-16T10:46:04Z
+- [Crimson Swirl - tablou original unicat](https://lespace29.com/products/crimson-swirl-tablou-original-30-x-30-cm): Crimson Swirl este un tablou original unicat, pentru un accent de culoare în spațiul de expunere.Crimson Swirl combină purpuriul profund cu roșul vibrant într-o compoziție dinamică. Suprafața texturată și detaliile de culoare creează un accent artistic pentru spațiul de expunere.Fiecare piesă este unicat. Consultă dimensiunea indicată la varianta selectată înainte de comandă.
+  Updated: 2026-12-14T18:34:59Z
   Vendor: LEspace29
   Product Type: tablou original unicat
   Availability: Available
@@ -195,22 +195,22 @@
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1094/5694/9585/files/1.PLU42.30.40.p.jpg?v=1793963559
   Price: 282,00 lei RON
-- [Autumn - tablou abstract original, unicat, 40 × 40 cm](https://lespace29.com/products/autumn-tablou-original-unicat-40-x-40-cm): Autumn este o lucrare abstractă unicat, cu straturi vibrante de culoare și o suprafață texturată ce include particule fine de sticlă de Murano. Dimensiuni: 40 × 40 cm. Compoziția sugerează mișcare și profunzime.Lucrare selecționată pentru expoziția colectivă Premio Artista del Regno Unito, Espacio Gallery, Londra, august-septembrie 2025.Se livrează fără ramă, împreună cu certificatul de autenticitate și recenzia critică a competiției. Poate fi înrămată după preferințe.
-  Updated: 2026-11-16T10:46:05Z
+- [Autumn - tablou abstract original, unicat, 40 × 40 cm](https://lespace29.com/products/autumn-tablou-original-unicat-40-x-40-cm): Autumn este un tablou original unicat, pentru un accent de culoare în spațiul de expunere.Autumn este o lucrare abstractă unicat, cu straturi vibrante de culoare și o suprafață texturată ce include particule fine de sticlă de Murano. Dimensiuni: 40 × 40 cm. Compoziția sugerează mișcare și profunzime.Lucrare selecționată pentru expoziția colectivă Premio Artista del Regno Unito, Espacio Gallery, Londra, august-septembrie 2025.Se livrează fără ramă, împreună cu certificatul de autenticitate și recenzia critică a competiției. Poate fi înrămată după preferințe.
+  Updated: 2026-12-14T18:35:01Z
   Vendor: LEspace29
   Product Type: tablou original unicat
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1094/5694/9585/files/Download_68.jpg?v=1793965431
   Price: 792,00 lei RON
-- [Abstract Harmony - tablou original 30 x 30 cm](https://lespace29.com/products/abstract-harmony-tablou-original-30-x-30-cm): Acrilic pe panză, lucrarea luminează orice interior, nu doar un design interior simplu si aerisit, dar chiar si unul traditionalist, pentru care poate deveni un accent de culoare. Tehnica mixta permite realizarea texturii care dă profunzime lucrarii. Două variante disponibile, fiecare dintre acestea fiind unicat, se livrează fără ramă, ambalat corespunzător și cu certificat de autenticitate. Disponibil si ca print (poster) - https://artsyfartsy.gallery/products/summer-maria-tia?ref=maria-tia
-  Updated: 2026-11-16T10:46:05Z
+- [Abstract Harmony - tablou original 30 x 30 cm](https://lespace29.com/products/abstract-harmony-tablou-original-30-x-30-cm): Abstract Harmony este un tablou original unicat, pentru un accent de culoare în spațiul de expunere.Acrilic pe panză, lucrarea luminează orice interior, nu doar un design interior simplu si aerisit, dar chiar si unul traditionalist, pentru care poate deveni un accent de culoare. Tehnica mixta permite realizarea texturii care dă profunzime lucrarii. Două variante disponibile, fiecare dintre acestea fiind unicat, se livrează fără ramă, ambalat corespunzător și cu certificat de autenticitate. Disponibil si ca print (poster) - https://artsyfartsy.gallery/products/summer-maria-tia?ref=maria-tia
+  Updated: 2026-12-14T18:35:00Z
   Vendor: LEspace29
   Product Type: tablou original unicat
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1094/5694/9585/files/Download-2025-10-19T125237.223.jpg?v=1794069993
   Price: 318,00 lei RON
-- [Golden Dream - tablou original, unicat, 30 cm](https://lespace29.com/products/golden-dream-tablou-original-unicat-30-cm): Efectul estetic al lucrării e dat de paleta coloristică îndrăzneață și compoziția dinamică. Nuanțele vibrante de auriu contrastante cu albastrul profund și negru generează vibrația și sentimentul viu al lucrării. Textura sporește interesul vizual invitând accesul tactil. Lucrarea evocă energie și transformare - un punct de maxim interes pentru orice spațiu. Fără ramă, poate fi inrămat conform cerințelor designului interior al spațiului de expunere (locuință/office). Se livreaza in 24 ore de la comanda, in ambalaj protector si cu certificat de autenticitate
-  Updated: 2026-11-16T10:46:05Z
+- [Golden Dream - tablou original, unicat, 30 cm](https://lespace29.com/products/golden-dream-tablou-original-unicat-30-cm): Golden Dream este un tablou original unicat, pentru un accent de culoare în spațiul de expunere.Efectul estetic al lucrării e dat de paleta coloristică îndrăzneață și compoziția dinamică. Nuanțele vibrante de auriu contrastante cu albastrul profund și negru generează vibrația și sentimentul viu al lucrării. Textura sporește interesul vizual invitând accesul tactil. Lucrarea evocă energie și transformare - un punct de maxim interes pentru orice spațiu. Fără ramă, poate fi inrămat conform cerințelor designului interior al spațiului de expunere (locuință/office). Se livreaza in 24 ore de la comanda, in ambalaj protector si cu certificat de autenticitate
+  Updated: 2026-12-14T18:35:11Z
   Vendor: LEspace29
   Product Type: tablou original unicat
   Availability: Available
@@ -253,15 +253,15 @@
   - [Pink](https://lespace29.com/products/circle-of-life-serie-original-abstract-30-x-40-cm?variant=55734521168209)
     Availability: Available
     Price: 374,00 lei RON
-- [Whispers of Blue - tablou original unicat 40 x 40 cm](https://lespace29.com/products/whispers-of-blue-tablou-original-unicat-40-x-40-cm): Acrilic pe pânză - tehnica impasto pentru o suprafață tactilă, texturată, expresivă. Tușele puternice de albastru și verde accentuate de note subtile de stacojiu creează o compoziție dinamică dar totuși armonioasă. Această abordare realizează o punte între abstractul pur și motive naturale ușor de recunoscut, astfel lucrarea devine accesibilă, chiar dacă pare sofisticată. Aranjamentul ritmic al formelor și echilibrul între mișcare și liniște face ca această lucrare să fie o prezență calmă în interiorul în care este plasată, în ciuda dinamismului său. Se livrează ]n 24 ore de la comanda, fără ramă, ambalaj protector, certificat de autenticitate
-  Updated: 2026-11-16T10:46:05Z
+- [Whispers of Blue - tablou original unicat 40 x 40 cm](https://lespace29.com/products/whispers-of-blue-tablou-original-unicat-40-x-40-cm): Whispers of Blue este un tablou original unicat, pentru un accent de culoare în spațiul de expunere.Acrilic pe pânză - tehnica impasto pentru o suprafață tactilă, texturată, expresivă. Tușele puternice de albastru și verde accentuate de note subtile de stacojiu creează o compoziție dinamică dar totuși armonioasă. Această abordare realizează o punte între abstractul pur și motive naturale ușor de recunoscut, astfel lucrarea devine accesibilă, chiar dacă pare sofisticată. Aranjamentul ritmic al formelor și echilibrul între mișcare și liniște face ca această lucrare să fie o prezență calmă în interiorul în care este plasată, în ciuda dinamismului său. Se livrează ]n 24 ore de la comanda, fără ramă, ambalaj protector, certificat de autenticitate
+  Updated: 2026-12-14T18:35:12Z
   Vendor: LEspace29
   Product Type: tablou original unicat
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1094/5694/9585/files/5.PLU11.a.jpg?v=1794219960
   Price: 594,00 lei RON
-- [Snow - tablou original, unicat, 20 x 20 cm](https://lespace29.com/products/snow-tablou-original-unicat-20-x-20-cm): Miniatura texturată, tehnică mixtă, culori acrilice pe panză de bumbac, fără ramă, cadru de lemn, poate fi însă înrămată așa cum o cere design-ul interior al spațiului de expunere, lucrare unicat. Se livrează in ambalaj protector, cu cerificat de autenticitate, in maxim 24 ore de la comanda.
-  Updated: 2026-11-16T10:46:06Z
+- [Snow - tablou original, unicat, 20 x 20 cm](https://lespace29.com/products/snow-tablou-original-unicat-20-x-20-cm): Snow este un tablou original unicat, pentru un accent de culoare în spațiul de expunere.Miniatura texturată, tehnică mixtă, culori acrilice pe panză de bumbac, fără ramă, cadru de lemn, poate fi însă înrămată așa cum o cere design-ul interior al spațiului de expunere, lucrare unicat. Se livrează in ambalaj protector, cu cerificat de autenticitate, in maxim 24 ore de la comanda.
+  Updated: 2026-12-14T18:35:11Z
   Vendor: LEspace29
   Product Type: tablou original unicat
   Availability: Available
@@ -281,15 +281,15 @@
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1094/5694/9585/files/IMG_1448.jpg?v=1794222167
   Price: 79,00 lei RON
-- [Cosmic Drift - tablou original, unicat, 33x46 cm](https://lespace29.com/products/cosmic-drift-tablou-original-unicat-33x46-cm): O explozie de culoare, îmbogățită de o nota optimistă și tonica de auriu - o lucrare abstractă în care se simte mișcarea imperceptibilă a Universului. Realizată în culori acrilice pe pânză de bumbac fixată pe cadru de lemn. Se livrează fără ramă, aceasta ar trebui adaptată interiorului în care va fi expusă, deși poate fi expus și neînrămat. Se livrează cu certificat de autenticitate, in maxim 24 ore de la confirmarea comenzii
-  Updated: 2026-11-16T10:46:06Z
+- [Cosmic Drift - tablou original, unicat, 33x46 cm](https://lespace29.com/products/cosmic-drift-tablou-original-unicat-33x46-cm): Cosmic Drift este un tablou original unicat, pentru un accent de culoare în spațiul de expunere.O explozie de culoare, îmbogățită de o nota optimistă și tonica de auriu - o lucrare abstractă în care se simte mișcarea imperceptibilă a Universului. Realizată în culori acrilice pe pânză de bumbac fixată pe cadru de lemn. Se livrează fără ramă, aceasta ar trebui adaptată interiorului în care va fi expusă, deși poate fi expus și neînrămat. Se livrează cu certificat de autenticitate, in maxim 24 ore de la confirmarea comenzii
+  Updated: 2026-12-14T18:35:02Z
   Vendor: LEspace29
   Product Type: tablou original unicat
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1094/5694/9585/files/IMG_1454.jpg?v=1794302879
   Price: 475,00 lei RON
-- [Rio Carnival - tablou original, 30 x 30 cm](https://lespace29.com/products/rio-carnival-tablou-original-30-x-30-cm): O lucrare dinamică, în straturi de acrilic care generează mișcare și energie. Bucuria și dinamismul atmosferei de carnaval au inspirat această lucrare. Tușele texturate contribuie consistent la acest dinamism, iar auriul discret aduce lumină unui fundal contrastant. Realizată în culori acrilice pe pânză canvas fixată pe cadru de lemn, se livrează fără ramă (dar poate fi înrămată pentru încadrarea în designul interior al spațiului de expunere), cu certificat de autenticitate. Disponibilă în două variante dimensionale, fiecare dintre acestea fiind unicat. Livrare in ambalaj protector, în maxim o zi (lucrătoare) de la confirmarea comenzii Nu uitati selectarea variantei de dimensiune inainte de a adăuga in cos...
-  Updated: 2026-11-24T22:44:38Z
+- [Rio Carnival - tablou original, 30 x 30 cm](https://lespace29.com/products/rio-carnival-tablou-original-30-x-30-cm): Rio Carnival este un tablou original unicat, pentru un accent de culoare în spațiul de expunere.O lucrare dinamică, în straturi de acrilic care generează mișcare și energie. Bucuria și dinamismul atmosferei de carnaval au inspirat această lucrare. Tușele texturate contribuie consistent la acest dinamism, iar auriul discret aduce lumină unui fundal contrastant. Realizată în culori acrilice pe pânză canvas fixată pe cadru de lemn, se livrează fără ramă (dar poate fi înrămată pentru încadrarea în designul interior al spațiului de expunere), cu certificat de autenticitate. Disponibilă în două variante dimensionale, fiecare dintre acestea fiind unicat. Livrare in ambalaj protector, în maxim o zi (lucrătoare) de la confirmarea comenzii Nu uitati selectarea variantei de dimensiune inainte de a adăuga in cos...
+  Updated: 2026-12-14T18:35:14Z
   Vendor: LEspace29
   Product Type: tablou original unicat
   Availability: Available
@@ -300,29 +300,29 @@
   - [30x30](https://lespace29.com/products/rio-carnival-tablou-original-30-x-30-cm?variant=55751531561297)
     Availability: Available
     Price: 374,00 lei RON
-- [Adolescence - tablou original, unicat, 70 x 140 cm](https://lespace29.com/products/adolescence-tablou-original-unicat-70-x-140-cm): Lucrarea abstractă oferă o tapiserie vibrantă de tușe de culoare, roșu intens, albastru profund și galben timid, nuanțe telurice, toate atingându-se într-un dans expresiv. Tușele texturate de culoare crează mișcare, invitând privitorul la explorarea acestei compoziții aparent haotice, totuși armonioasă. Inspirată de izbucnirea tumultuoasă a vieții pe care adolescența o scoate la lumină. Fiecare zonă a lucrării relevă o nouă fațetă, încurajând o contemplare activă. Lucrarea aduce o notă accent puternică unui spațiu amplu și luminos, adresându-se celor care apreciază expresionismul și energia culorii. Se livrează fără ramă, (dar poate fi inrămat dacă interiorul o cere) cu certificat de autenticitate, in max 2 zile lucratoare de la confirmarea comenzii
-  Updated: 2026-11-16T10:46:07Z
+- [Adolescence - tablou original, unicat, 70 x 140 cm](https://lespace29.com/products/adolescence-tablou-original-unicat-70-x-140-cm): Adolescence este un tablou original unicat, pentru un accent de culoare în spațiul de expunere.Lucrarea abstractă oferă o tapiserie vibrantă de tușe de culoare, roșu intens, albastru profund și galben timid, nuanțe telurice, toate atingându-se într-un dans expresiv. Tușele texturate de culoare crează mișcare, invitând privitorul la explorarea acestei compoziții aparent haotice, totuși armonioasă. Inspirată de izbucnirea tumultuoasă a vieții pe care adolescența o scoate la lumină. Fiecare zonă a lucrării relevă o nouă fațetă, încurajând o contemplare activă. Lucrarea aduce o notă accent puternică unui spațiu amplu și luminos, adresându-se celor care apreciază expresionismul și energia culorii. Se livrează fără ramă, (dar poate fi inrămat dacă interiorul o cere) cu certificat de autenticitate, in max 2 zile lucratoare de la confirmarea comenzii
+  Updated: 2026-12-14T18:35:08Z
   Vendor: LEspace29
   Product Type: tablou original unicat
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1094/5694/9585/files/Download-2026-02-22T104527.128.jpg?v=1794304514
   Price: 1.815,00 lei RON
-- [Star Dust - tablou original, unicat, 33 x 46 cm](https://lespace29.com/products/star-dust-tablou-original-unicat-33-x-46-cm): O lume nouă se naște din praf cosmic... Nu o vedem, nu ne-o putem imagina. Dar este acolo, așteptând să se nască și să fie numită. Lucrare realizată în culori acrilice, pe pînză canvas fixată pe cadru de lemn. Fără ramă, poate fi expusă ca atare, sau încadrată de rama potrivită spațiului de expunere. Se livrează cu certificat de autenticitate, în ambalaj protector, (expediere următoarea zi lucratoare de la data confirmarii comenzii)
-  Updated: 2026-11-16T10:46:07Z
+- [Star Dust - tablou original, unicat, 33 x 46 cm](https://lespace29.com/products/star-dust-tablou-original-unicat-33-x-46-cm): Star Dust este un tablou original unicat, pentru un accent de culoare în spațiul de expunere.O lume nouă se naște din praf cosmic... Nu o vedem, nu ne-o putem imagina. Dar este acolo, așteptând să se nască și să fie numită. Lucrare realizată în culori acrilice, pe pînză canvas fixată pe cadru de lemn. Fără ramă, poate fi expusă ca atare, sau încadrată de rama potrivită spațiului de expunere. Se livrează cu certificat de autenticitate, în ambalaj protector, (expediere următoarea zi lucratoare de la data confirmarii comenzii)
+  Updated: 2026-12-14T18:34:58Z
   Vendor: LEspace29
   Product Type: tablou original unicat
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1094/5694/9585/files/Download-2026-02-22T110808.554.jpg?v=1794305236
   Price: 483,00 lei RON
-- [A Drop of Light - tablou original, unicat, 40 x 40 cm](https://lespace29.com/products/a-drop-of-light-tablou-original-unicat-40-x-40-cm): Lumina nu este absența întunericului, iar nuanțele  sunt atât de diferite, de la un moment la altul, de la o privire la alta, de la un loc la altul... Lucrare abstractă, unicat, realizată în culori acrilice pe pânză (canvas) fixată pe cadru lemn, cu dispozitiv prindere pe perete. Se livrează fără ramă (dar poate fi înrămat), cu certificat de autenticitate, in aambalaj protector, in urmatoarea zi lucratoare de la confirmarea comenzii.
-  Updated: 2026-11-16T10:46:07Z
+- [A Drop of Light - tablou original, unicat, 40 x 40 cm](https://lespace29.com/products/a-drop-of-light-tablou-original-unicat-40-x-40-cm): A Drop of Light este un tablou original unicat, pentru un accent de culoare în spațiul de expunere.Lumina nu este absența întunericului, iar nuanțele  sunt atât de diferite, de la un moment la altul, de la o privire la alta, de la un loc la altul... Lucrare abstractă, unicat, realizată în culori acrilice pe pânză (canvas) fixată pe cadru lemn, cu dispozitiv prindere pe perete. Se livrează fără ramă (dar poate fi înrămat), cu certificat de autenticitate, in aambalaj protector, in urmatoarea zi lucratoare de la confirmarea comenzii.
+  Updated: 2026-12-14T18:35:08Z
   Vendor: LEspace29
   Product Type: tablou original unicat
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1094/5694/9585/files/Download_88.jpg?v=1794306522
   Price: 495,00 lei RON
-- [Expression in Motion - tablou original, unicat, 30 x 40 cm](https://lespace29.com/products/expression-in-motion-tablou-original-unicat-30-x-40-cm): Lucrare unicat, acrilic pe panza montata pe cadru de lemn, selectata pentru prezentare in Top Selection Barcelona- Museu Picasso, Barcelona, 10-17 iulie 2026. O cascadă de nuanțe profunde – în roșu, albastru și verde – intercalate cu stropi jucăuși aurii, generând mișcare și energie. Nu este inramata, poate fi personalizata prin inramare, se livreaza cu certificat de autenticitate, in ambalaj protector, in urmatoarea zi lucratoare după confirmarea comenzii
-  Updated: 2026-11-16T10:46:07Z
+- [Expression in Motion - tablou original, unicat, 30 x 40 cm](https://lespace29.com/products/expression-in-motion-tablou-original-unicat-30-x-40-cm): Expression in Motion este un tablou original unicat, pentru un accent de culoare în spațiul de expunere.Lucrare unicat, acrilic pe panza montata pe cadru de lemn, selectata pentru prezentare in Top Selection Barcelona- Museu Picasso, Barcelona, 10-17 iulie 2026. O cascadă de nuanțe profunde – în roșu, albastru și verde – intercalate cu stropi jucăuși aurii, generând mișcare și energie. Nu este inramata, poate fi personalizata prin inramare, se livreaza cu certificat de autenticitate, in ambalaj protector, in urmatoarea zi lucratoare după confirmarea comenzii
+  Updated: 2026-12-14T18:35:11Z
   Vendor: LEspace29
   Product Type: tablou original unicat
   Availability: Available
@@ -340,8 +340,8 @@
   - [Green](https://lespace29.com/products/night-flower-tablou-original-unicat-18x24-cm?variant=55762661867857)
     Availability: Available
     Price: 246,00 lei RON
-- [Tricou bumbac pictat, unicat](https://lespace29.com/products/tricou-bumbac-pictat-unicat): Tricou pictat, maneci largi, material bumbac, pictura manuala cu pensula direct pe panza, culori textile rezistente, cu conditia spalarii la 30 grade si calcare pe dos (sau peste o hartie de copt). Poteivit pentru marimea M - culoarea alba, sau pentru marimea S - negru. Culori durabile, vii. Se spala la 30 grade, se calca pe dos Se predă curierului in termen de 24 ore (lucrătoare) de la confirmarea comenzii. Nu uitati selectarea variantei de culoare inainte de a adăuga in cos...
-  Updated: 2026-11-26T13:56:09Z
+- [Tricou din bumbac pictat manual, unicat, mărimi S și M](https://lespace29.com/products/tricou-bumbac-pictat-unicat): Tricou pictat, maneci largi, material bumbac, pictura manuala cu pensula direct pe panza, culori textile rezistente, cu conditia spalarii la 30 grade si calcare pe dos (sau peste o hartie de copt). Poteivit pentru marimea M - culoarea alba, sau pentru marimea S - negru. Culori durabile, vii. Se spala la 30 grade, se calca pe dos Se predă curierului in termen de 24 ore (lucrătoare) de la confirmarea comenzii. Nu uitati selectarea variantei de culoare inainte de a adăuga in cos...
+  Updated: 2026-12-14T06:34:51Z
   Vendor: LEspace29
   Product Type: textile
   Availability: Available
@@ -364,8 +364,8 @@
   - [Purple](https://lespace29.com/products/spring-dream-tablou-original-unicat-40-x-40-cm?variant=55774602494289)
     Availability: Available
     Price: 726,00 lei RON
-- [Dream- tablou original unicat, 40 x 40 cm](https://lespace29.com/products/dream-tablou-original-unicat-40-x-40-cm): Un vortex dinamic de roșu intens și auriu viu, texturat prin tușe bogate ce generează mișcare și intensitate.Jocul tonurilor vibrante relevă o energie puternică în centrul compoziției. Lucrarea abstractă propune afirmare puternică și sensul mișcării fluide - un plus pentru orice spațiu modern.
-  Updated: 2026-11-16T10:46:08Z
+- [Dream- tablou original unicat, 40 x 40 cm](https://lespace29.com/products/dream-tablou-original-unicat-40-x-40-cm): Dream este un tablou original unicat, pentru un accent de culoare în spațiul de expunere.Un vortex dinamic de roșu intens și auriu viu, texturat prin tușe bogate ce generează mișcare și intensitate.Jocul tonurilor vibrante relevă o energie puternică în centrul compoziției. Lucrarea abstractă propune afirmare puternică și sensul mișcării fluide - un plus pentru orice spațiu modern.
+  Updated: 2026-12-14T18:35:09Z
   Vendor: LEspace29
   Product Type: tablou original unicat
   Availability: Available
@@ -390,29 +390,29 @@
   - [Red](https://lespace29.com/products/happiness-miniatura?variant=55775381750097)
     Availability: Available
     Price: 120,00 lei RON
-- [Confidence #2- tablou original, 40 x 40 cm](https://lespace29.com/products/confidence-2-tablou-original-40-x-40-cm): Bucuria de a picta si simțul culorii nu sunt suficiente – pentru a urca, e nevoie de muncă și de a te simți îmbrățișat de încrederea celor din jur. Acrilic pe pânză, cadru lemn, tehnică mixtă, fără ramă (poate fi înrămat), se expediază în ziua lucrătoarer următoare confirmării comenzii, în ambalaj protector si cu certificat de autenticitate
-  Updated: 2026-11-16T10:46:08Z
+- [Confidence #2- tablou original, 40 x 40 cm](https://lespace29.com/products/confidence-2-tablou-original-40-x-40-cm): Confidence #2 este un tablou original unicat, pentru un accent de culoare în spațiul de expunere.Bucuria de a picta si simțul culorii nu sunt suficiente – pentru a urca, e nevoie de muncă și de a te simți îmbrățișat de încrederea celor din jur. Acrilic pe pânză, cadru lemn, tehnică mixtă, fără ramă (poate fi înrămat), se expediază în ziua lucrătoarer următoare confirmării comenzii, în ambalaj protector si cu certificat de autenticitate
+  Updated: 2026-12-14T18:35:13Z
   Vendor: LEspace29
   Product Type: tablou original unicat
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1094/5694/9585/files/Download-2026-03-06T085824.827.jpg?v=1794471210
   Price: 726,00 lei RON
-- [Blue - tablou original, unicat, 30 x 30 cm](https://lespace29.com/products/blue-tablou-original-unicat-30-x-30-cm): O floare de un albastru puternic, petalele radiind prin tușe puternice un ritm al mișcării și vitalității. Pe un fond viu de verde, captează esența frumuseții naturii, invitând privitorul la aprecierea detaliilor și vibrației. Tonurile puternice de albastru contrastează cu fundalul verde-crud, generând un echilibru armonios care atrage privirea. Lucrarea este o notă de accent pentru orice spațiu în care aduce o tușă a eleganței naturii în interior. Culori acrilice pe pânză canvas fixata pe cadru lemn, fără ramă (dar poate fi înramată, dacă design-ul interior o cere), certificat de autenticitate. Livrare în ambalaj protector, in 24 ore (lucrătoare) de la confirmarea comenzii
-  Updated: 2026-11-17T06:33:36Z
+- [Blue - tablou original, unicat, 30 x 30 cm](https://lespace29.com/products/blue-tablou-original-unicat-30-x-30-cm): Blue este un tablou original unicat, pentru un accent de culoare în spațiul de expunere.O floare de un albastru puternic, petalele radiind prin tușe puternice un ritm al mișcării și vitalității. Pe un fond viu de verde, captează esența frumuseții naturii, invitând privitorul la aprecierea detaliilor și vibrației. Tonurile puternice de albastru contrastează cu fundalul verde-crud, generând un echilibru armonios care atrage privirea. Lucrarea este o notă de accent pentru orice spațiu în care aduce o tușă a eleganței naturii în interior. Culori acrilice pe pânză canvas fixata pe cadru lemn, fără ramă (dar poate fi înramată, dacă design-ul interior o cere), certificat de autenticitate. Livrare în ambalaj protector, in 24 ore (lucrătoare) de la confirmarea comenzii
+  Updated: 2026-12-14T18:35:04Z
   Vendor: LEspace29
   Product Type: tablou original unicat
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1094/5694/9585/files/Download_78.jpg?v=1794558885
   Price: 211,00 lei RON
-- [Cosmic Dream #2, tablou original 30x50 cm, unicat](https://lespace29.com/products/cosmic-dream-2-tablou-original-30x50-cm-unicat): Un joc îndrăzneț de culoare evocând mișcarea celestă pe fondul unui vast cer nocturn. Suspendare între două lumi, stropi aurii subtili evocând aștrii îndepărtați…Tonurile întunecate contrastante cu accentele vibrante crează o tensiune dinamică ce invită la contemplare. Puternică, această lucrare poate adăuga o notă dinamică unui spațiu modern. Se livrează în ambalaj protector, in max 24 ore (lucratoare) de la confirmarea comenzii, cu certificat de autenticitate fără ramă, poate fi expus ca atare.
-  Updated: 2026-11-16T10:46:08Z
+- [Cosmic Dream #2, tablou original 30x50 cm, unicat](https://lespace29.com/products/cosmic-dream-2-tablou-original-30x50-cm-unicat): Cosmic Dream #2, tablou original 30x50 cm, unicat este un tablou original unicat, pentru un accent de culoare în spațiul de expunere.Un joc îndrăzneț de culoare evocând mișcarea celestă pe fondul unui vast cer nocturn. Suspendare între două lumi, stropi aurii subtili evocând aștrii îndepărtați…Tonurile întunecate contrastante cu accentele vibrante crează o tensiune dinamică ce invită la contemplare. Puternică, această lucrare poate adăuga o notă dinamică unui spațiu modern. Se livrează în ambalaj protector, in max 24 ore (lucratoare) de la confirmarea comenzii, cu certificat de autenticitate fără ramă, poate fi expus ca atare.
+  Updated: 2026-12-14T18:35:09Z
   Vendor: LEspace29
   Product Type: tablou original unicat
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1094/5694/9585/files/Download-2026-02-26T173920.527.jpg?v=1794567466
   Price: 440,00 lei RON
-- [Lava drops - tablou original, 30x30cm](https://lespace29.com/products/lava-drops-tablou-original-30x30cm): Un joc puternic de culoare, roșu și galben contrastând cu negrul pânzei evocă intensitatea lavei izbucnind prin rănile pământului. Suprafața texturată accentuează mișcarea haotică, adăugând profunzime și dinamică. Această lucrare abstractă convertește o tensiune dinamică ce poate energiza orice spațiu - va fi o puternică notă de accent pentru un spațiu contemporan, prin contrastul viu. Se livrează cu certificat autenticitate, fără ramă (dar poate fi înrămat așa cum o cere designul interior al spațiului de expunere), în ambalaj protector, în maxim 24 ore (lucrătoare) de la confirmarea comenzii
-  Updated: 2026-11-16T10:46:09Z
+- [Lava drops - tablou original, 30x30cm](https://lespace29.com/products/lava-drops-tablou-original-30x30cm): Lava drops este un tablou original unicat, pentru un accent de culoare în spațiul de expunere.Un joc puternic de culoare, roșu și galben contrastând cu negrul pânzei evocă intensitatea lavei izbucnind prin rănile pământului. Suprafața texturată accentuează mișcarea haotică, adăugând profunzime și dinamică. Această lucrare abstractă convertește o tensiune dinamică ce poate energiza orice spațiu - va fi o puternică notă de accent pentru un spațiu contemporan, prin contrastul viu. Se livrează cu certificat autenticitate, fără ramă (dar poate fi înrămat așa cum o cere designul interior al spațiului de expunere), în ambalaj protector, în maxim 24 ore (lucrătoare) de la confirmarea comenzii
+  Updated: 2026-12-14T18:35:12Z
   Vendor: LEspace29
   Product Type: tablou original unicat
   Availability: Available
@@ -425,15 +425,15 @@
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1094/5694/9585/files/Download-2026-02-28T103306.879.jpg?v=1794569780
   Price: 492,00 lei RON
-- [Flowers of the Night - tablou original, 20x30 cm](https://lespace29.com/products/flowers-of-the-night-tablou-original-20x30-cm): Acrilic pe pânză neagră - contraste optimiste în tehnică mixtă, texturat, 20x30 cm, fără ramă (poate fi, însă, înrămat dacă spațiul de expunere o cere), se expediază în ambalaj protector, cu certificat de autenticitate, în maxim 24 ore (lucratoare) de la confirmarea comenzii.
-  Updated: 2026-11-16T10:46:09Z
+- [Flowers of the Night - tablou original, 20x30 cm](https://lespace29.com/products/flowers-of-the-night-tablou-original-20x30-cm): Flowers of the Night este un tablou original unicat, pentru un accent de culoare în spațiul de expunere.Acrilic pe pânză neagră - contraste optimiste în tehnică mixtă, texturat, 20x30 cm, fără ramă (poate fi, însă, înrămat dacă spațiul de expunere o cere), se expediază în ambalaj protector, cu certificat de autenticitate, în maxim 24 ore (lucratoare) de la confirmarea comenzii.
+  Updated: 2026-12-14T06:35:14Z
   Vendor: LEspace29
   Product Type: tablou original unicat
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1094/5694/9585/files/Download_43.jpg?v=1794571230
   Price: 180,00 lei RON
-- [Fantasy- tablou original, 30x50 cm, unicat](https://lespace29.com/products/fantasy-tablou-original-30x50-cm-unicat): O reprezentare vie și texturată, utilizînd roșu bogat și accente aurii a unei fantezii plină de energie. Suprafața texturată adaugă adâncime și complexitate, invitând la explorarea nuanțelor subtile. Compoziție bogată, prezență dinamică, lucrarea oferă un punct focal puternic pentru un spațiu contemporan. Lucrare realizata in acrilic pe pânză, texturat, cadru lemn, 30x50 cm, fără ramă, certificat autenticitate, se expediaza in 24 ore (lucratoare) de confirmarea comenzii, in ambalaj protector.
-  Updated: 2026-11-17T06:33:01Z
+- [Fantasy- tablou original, 30x50 cm, unicat](https://lespace29.com/products/fantasy-tablou-original-30x50-cm-unicat): Fantasy este un tablou original unicat, pentru un accent de culoare în spațiul de expunere.O reprezentare vie și texturată, utilizînd roșu bogat și accente aurii a unei fantezii plină de energie. Suprafața texturată adaugă adâncime și complexitate, invitând la explorarea nuanțelor subtile. Compoziție bogată, prezență dinamică, lucrarea oferă un punct focal puternic pentru un spațiu contemporan. Lucrare realizata in acrilic pe pânză, texturat, cadru lemn, 30x50 cm, fără ramă, certificat autenticitate, se expediaza in 24 ore (lucratoare) de confirmarea comenzii, in ambalaj protector.
+  Updated: 2026-12-14T18:35:05Z
   Vendor: LEspace29
   Product Type: tablou original unicat
   Availability: Available
@@ -453,8 +453,8 @@
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1094/5694/9585/files/IMG_1594.jpg?v=1794917364
   Price: 72,00 lei RON
-- [Tender Energy - tablou original 30x50 cm, unicat](https://lespace29.com/products/tender-energy-tablou-original-30x50-cm-unicat): Un evantai de culori ce cad in cascadă peste un fundal pe care se combina subtil culorile telurice cu albastrul senin. Jocul nuantelor vibrante de rosu, roz, auriu si verde creaza ritmul ce evoca spontaneitatea si mișcarea. Lucrarea aduce un haos vesel in care culorile si formele interacționează liber. Un adaos viu pentru orice spațiu. Se expediază în max.24 ore (lucrătoare) de la confirmarea comenzii, în ambalaj protector, cu certificat de autenticitate. Fără ramă, poate fi expus ca atare sau se poate adapta interiorului prin înrămare
-  Updated: 2026-11-22T08:52:45Z
+- [Tender Energy - tablou original 30x50 cm, unicat](https://lespace29.com/products/tender-energy-tablou-original-30x50-cm-unicat): Tender Energy este un tablou original unicat, pentru un accent de culoare în spațiul de expunere.Un evantai de culori ce cad in cascadă peste un fundal pe care se combina subtil culorile telurice cu albastrul senin. Jocul nuantelor vibrante de rosu, roz, auriu si verde creaza ritmul ce evoca spontaneitatea si mișcarea. Lucrarea aduce un haos vesel in care culorile si formele interacționează liber. Un adaos viu pentru orice spațiu. Se expediază în max.24 ore (lucrătoare) de la confirmarea comenzii, în ambalaj protector, cu certificat de autenticitate. Fără ramă, poate fi expus ca atare sau se poate adapta interiorului prin înrămare
+  Updated: 2026-12-14T18:35:13Z
   Vendor: LEspace29
   Product Type: tablou original unicat
   Availability: Available
@@ -748,8 +748,8 @@
   - [Negru](https://lespace29.com/products/print-arta-50-x-50-cm?variant=55974019760465)
     Availability: Available
     Price: 258,00 lei RON
-- [Friendship- print artă](https://lespace29.com/products/friendship-print-arta): Print arta de inalta calitate, disponibil in 3 variante dimensionale, pe hartie de inalta calitate, sau pe canvas, cu optiune suplimentara de inramare la comanda. Se poate livra direct de la print studio, in varianta aleasa, aici https://artsyfartsy.gallery/collections/maria-tia?ref=teodora-maria-andron Pentru livrarea directa termenul de livrare se prelungeste cu o saptamana, restul conditiilor de livrare raman neschimbate Optiunile de print pe canvas si/sau inramare sunt posibile exclusiv la print shop.
-  Updated: 2026-11-27T13:32:20Z
+- [Print de artă Friendship, pe hârtie, 3 dimensiuni](https://lespace29.com/products/friendship-print-arta): Print arta de inalta calitate, disponibil in 3 variante dimensionale, pe hartie de inalta calitate, sau pe canvas, cu optiune suplimentara de inramare la comanda. Se poate livra direct de la print studio, in varianta aleasa, aici https://artsyfartsy.gallery/collections/maria-tia?ref=teodora-maria-andron Pentru livrarea directa termenul de livrare se prelungeste cu o saptamana, restul conditiilor de livrare raman neschimbate Optiunile de print pe canvas si/sau inramare sunt posibile exclusiv la print shop.
+  Updated: 2026-12-14T06:35:01Z
   Vendor: LEspace29
   Product Type: print arta
   Availability: Available
@@ -812,29 +812,29 @@
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1094/5694/9585/files/Download-2026-10-17T102246.194.jpg?v=1795868827
   Price: 792,00 lei RON
-- [Autumn Garden - tablou original, unicat, 40x40 cm](https://lespace29.com/products/autumn-garden-tablou-original-unicat-40x40-cm): Autumn Garden propune formele rotunjite ale fructelor si pe cele ale ramurilor intr-o compozitie abstracta organică. Ocru, ruginiu si nisipiu - nuante neutre contopite cu tuse vii, straturi texturate care ofera suprafetei adancime și dinamica. Paleta coloristica telurica aduce o nota artistica calda unui perete dintr-o zona linistita a ambientului Dumneavoastra. Nu este inramat, dar daca interiorul o cere accepta inramare. Costurile de livrare incluse, se accepta plata ramburs pe teritoriul Romaniei. Se expediază în 24 ore de la confirmarea comenzii, în ambalaj protector si cu certificat de autenticitate
-  Updated: 2026-11-28T14:13:51Z
+- [Autumn Garden - tablou original, unicat, 40x40 cm](https://lespace29.com/products/autumn-garden-tablou-original-unicat-40x40-cm): Autumn Garden este un tablou original unicat, pentru un accent de culoare în spațiul de expunere.Autumn Garden propune formele rotunjite ale fructelor si pe cele ale ramurilor intr-o compozitie abstracta organică. Ocru, ruginiu si nisipiu - nuante neutre contopite cu tuse vii, straturi texturate care ofera suprafetei adancime și dinamica. Paleta coloristica telurica aduce o nota artistica calda unui perete dintr-o zona linistita a ambientului Dumneavoastra. Nu este inramat, dar daca interiorul o cere accepta inramare. Costurile de livrare incluse, se accepta plata ramburs pe teritoriul Romaniei. Se expediază în 24 ore de la confirmarea comenzii, în ambalaj protector si cu certificat de autenticitate
+  Updated: 2026-12-14T18:35:15Z
   Vendor: LEspace29
   Product Type: tablou original unicat
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1094/5694/9585/files/Download-2026-10-18T091359.994.jpg?v=1795869512
   Price: 696,00 lei RON
-- [Gold Dust - tablou original, unicat, 40x40 cm](https://lespace29.com/products/gold-dust-tablou-original-unicat-40x40-cm): Un peisaj de un albastru cobalt profund este fundalul difuziei discrete de auriu, tuselor texturate si micilor explozii de culoare. Compozitia abstracta sugereaza scanteieri discrete de lumina pe un vast cer de noapte, cu suprafata expresiva ce atrage privirea. Contrastul puternic aduce o nota distinctiva interiorului in care e plasat. Nu este inramat, dar permite inramarea daca interiorul o cere. Se expediază în 24 ore de la confirmarea comenzii, în ambalaj protector si cu certificat de autenticitate
-  Updated: 2026-11-28T14:13:47Z
+- [Gold Dust - tablou original, unicat, 40x40 cm](https://lespace29.com/products/gold-dust-tablou-original-unicat-40x40-cm): Gold Dust este un tablou original unicat, pentru un accent de culoare în spațiul de expunere.Un peisaj de un albastru cobalt profund este fundalul difuziei discrete de auriu, tuselor texturate si micilor explozii de culoare. Compozitia abstracta sugereaza scanteieri discrete de lumina pe un vast cer de noapte, cu suprafata expresiva ce atrage privirea. Contrastul puternic aduce o nota distinctiva interiorului in care e plasat. Nu este inramat, dar permite inramarea daca interiorul o cere. Se expediază în 24 ore de la confirmarea comenzii, în ambalaj protector si cu certificat de autenticitate
+  Updated: 2026-12-14T18:35:17Z
   Vendor: LEspace29
   Product Type: tablou original unicat
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1094/5694/9585/files/Download-2026-10-18T094423.373.jpg?v=1795872191
   Price: 636,00 lei RON
-- [Sweet Autumn - tablou original, unicat, 40 x 40 cm](https://lespace29.com/products/sweet-autumn-tablou-original-unicat-40-x-40-cm): Roz, verde, auriu, un dans pe panză, genereaza miscare si bucuria jocului....Aplicarea straturilor de culoare, textura lor, adauga profunzime in timp ce elementele contrastante evoca spontaneitatea. Lucrarea transmite energie, tușele de culoare vii aduc intentie si lumineaza panza. Nu este inramat (nu necesita inramare), dar poate fi adaptat interiorului prin inramare. Se expediază în 24 ore de la confirmarea comenzii, în ambalaj protector și cu certificat de autenticitate. Costul de livrare inclus.
-  Updated: 2026-11-29T01:36:54Z
+- [Sweet Autumn - tablou original, unicat, 40 x 40 cm](https://lespace29.com/products/sweet-autumn-tablou-original-unicat-40-x-40-cm): Sweet Autumn este un tablou original unicat, pentru un accent de culoare în spațiul de expunere.Roz, verde, auriu, un dans pe panză, genereaza miscare si bucuria jocului....Aplicarea straturilor de culoare, textura lor, adauga profunzime in timp ce elementele contrastante evoca spontaneitatea. Lucrarea transmite energie, tușele de culoare vii aduc intentie si lumineaza panza. Nu este inramat (nu necesita inramare), dar poate fi adaptat interiorului prin inramare. Se expediază în 24 ore de la confirmarea comenzii, în ambalaj protector și cu certificat de autenticitate. Costul de livrare inclus.
+  Updated: 2026-12-14T18:35:17Z
   Vendor: LEspace29
   Product Type: tablou original unicat
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1094/5694/9585/files/Download-2026-10-26T082413.340.jpg?v=1795872665
   Price: 696,00 lei RON
-- [Ferestrele sufletului - tablou original, unicat, 40x40 cm](https://lespace29.com/products/ferestrele-sufletului-tablou-original-unicat-40x40-cm): Blocuri stratificate de culoare - albastru cobalt, galben-muștar, piersică, gri - generează o compoziție abstractă vie pe un fond in culoarea lavandei. Tușele de culoare texturată și formele ce glisează crează mișcarea păstrând o paletă coloristică echilibrată. Design-ul jucăuș și culoarea aduc o tușă de personalitate unui living sau unui spațiu de lucru sau de creație. Două variante - lavanda sau albastru - alegerea variantei este deci necesara... Se expediază a doua zi (lucrătoare) după confirmarea comenzii, în ambalaj protector si cu certificat de autenticitate.
-  Updated: 2026-12-02T11:31:28Z
+- [Ferestrele sufletului - tablou original, unicat, 40x40 cm](https://lespace29.com/products/ferestrele-sufletului-tablou-original-unicat-40x40-cm): Ferestrele sufletului este un tablou original unicat, pentru un accent de culoare în spațiul de expunere.Blocuri stratificate de culoare - albastru cobalt, galben-muștar, piersică, gri - generează o compoziție abstractă vie pe un fond in culoarea lavandei. Tușele de culoare texturată și formele ce glisează crează mișcarea păstrând o paletă coloristică echilibrată. Design-ul jucăuș și culoarea aduc o tușă de personalitate unui living sau unui spațiu de lucru sau de creație. Două variante - lavanda sau albastru - alegerea variantei este deci necesara... Se expediază a doua zi (lucrătoare) după confirmarea comenzii, în ambalaj protector si cu certificat de autenticitate.
+  Updated: 2026-12-14T18:35:20Z
   Vendor: LEspace29
   Product Type: tablou original unicat
   Availability: Available
@@ -845,36 +845,36 @@
   - [Purple](https://lespace29.com/products/ferestrele-sufletului-tablou-original-unicat-40x40-cm?variant=56049811947857)
     Availability: Available
     Price: 528,00 lei RON
-- [Studiu in albastru - tablou original, unicat, 40x40 cm](https://lespace29.com/products/studiu-in-albastru-tablou-original-unicat-40x40-cm): Fundalul albastru viu evidențiază mișcarea culorilor și accentelor de roșu, ocru, piersică și maro adânc. Compoziția abstractă echilibrează mișcarea puternică si spațiul liber al liniștii, aducând culoare vie și ritm vizual unei camere. Poate fi un adaos distinctiv, jucaus, pentru o cameră de zi, un spațiu de birou sau unul creativ. Nu este înrămată, dar acceptă înrămare daca interiorul o cere. Se expediaza a doua zi (lucrătoare) după confirmarea comenzii, în ambalaj protector și cu certificat de autenticitate.
-  Updated: 2026-12-02T11:31:31Z
+- [Studiu in albastru - tablou original, unicat, 40x40 cm](https://lespace29.com/products/studiu-in-albastru-tablou-original-unicat-40x40-cm): Studiu in albastru este un tablou original unicat, pentru un accent de culoare în spațiul de expunere.Fundalul albastru viu evidențiază mișcarea culorilor și accentelor de roșu, ocru, piersică și maro adânc. Compoziția abstractă echilibrează mișcarea puternică si spațiul liber al liniștii, aducând culoare vie și ritm vizual unei camere. Poate fi un adaos distinctiv, jucaus, pentru o cameră de zi, un spațiu de birou sau unul creativ. Nu este înrămată, dar acceptă înrămare daca interiorul o cere. Se expediaza a doua zi (lucrătoare) după confirmarea comenzii, în ambalaj protector și cu certificat de autenticitate.
+  Updated: 2026-12-14T18:35:17Z
   Vendor: LEspace29
   Product Type: tablou original unicat
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1094/5694/9585/files/Download_22_8c09376a-fa89-462a-b798-0d1590a30fda.jpg?v=1796207059
   Price: 480,00 lei RON
-- [August - tablou original, unicat, 40x60 cm](https://lespace29.com/products/august-tablou-original-unicat-40x60-cm): Straturi de ocru auriu, turcoaz, albastru adânc și crem blând se întrepatrund peste o suprafață texturată. Culorile contrastante și formele orizontale frânte oferă compoziției abstracte mișcare și adâncime. Paleta coloristică telurică aduce căldură și poate genera interes vizual unui perete de expunere. Nu este înrămat, dar poate fi înrămat daca interiorul o cere Se expediaza a doua zi (lucrătoare) după confirmarea comenzii, în ambalaj protector.
-  Updated: 2026-12-02T11:48:21Z
+- [August - tablou original, unicat, 40x60 cm](https://lespace29.com/products/august-tablou-original-unicat-40x60-cm): August este un tablou original unicat, pentru un accent de culoare în spațiul de expunere.Straturi de ocru auriu, turcoaz, albastru adânc și crem blând se întrepatrund peste o suprafață texturată. Culorile contrastante și formele orizontale frânte oferă compoziției abstracte mișcare și adâncime. Paleta coloristică telurică aduce căldură și poate genera interes vizual unui perete de expunere. Nu este înrămat, dar poate fi înrămat daca interiorul o cere Se expediaza a doua zi (lucrătoare) după confirmarea comenzii, în ambalaj protector.
+  Updated: 2026-12-14T18:35:16Z
   Vendor: LEspace29
   Product Type: tablou original unicat
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1094/5694/9585/files/Download_28.jpg?v=1796208757
   Price: 572,00 lei RON
-- [Furtuna - tablou original, unicat, 40x60 cm](https://lespace29.com/products/furtuna-tablou-original-unicat-40x60-cm): Furtuna oferă un joc abstract de nuanțe bogate de albastru, verde adânc și auriu texturat. Tușele inegale si petele creaza sensul unei mișcari unduitoare pe suprafata texturată, iar auriul adaugă căldură și contrast. Culoarea puternică și detaliile tactile aduc o puternica notă de accent unui living, unui spațiu de birou sau unui perete tip galerie. Se expediaza a doua zi (lucrătoare) după confirmarea comenzii, în ambalaj protector si cu certificat de autenticitate.
-  Updated: 2026-12-02T12:06:33Z
+- [Furtuna - tablou original, unicat, 40x60 cm](https://lespace29.com/products/furtuna-tablou-original-unicat-40x60-cm): Furtuna este un tablou original unicat, pentru un accent de culoare în spațiul de expunere.Furtuna oferă un joc abstract de nuanțe bogate de albastru, verde adânc și auriu texturat. Tușele inegale si petele creaza sensul unei mișcari unduitoare pe suprafata texturată, iar auriul adaugă căldură și contrast. Culoarea puternică și detaliile tactile aduc o puternica notă de accent unui living, unui spațiu de birou sau unui perete tip galerie. Se expediaza a doua zi (lucrătoare) după confirmarea comenzii, în ambalaj protector si cu certificat de autenticitate.
+  Updated: 2026-12-14T18:35:25Z
   Vendor: LEspace29
   Product Type: tablou original unicat
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1094/5694/9585/files/Download_44.jpg?v=1796209668
   Price: 762,00 lei RON
-- [Big Bang- miniatura, original, unicat, 18x24 cm](https://lespace29.com/products/big-bang): Ordinea haosului - haosul primordial, explozie de culori într-o miniatură de efect. Acrilic pe panză fixata pe cadru de lemn. Se expediază a doua zi (lucrătoare) după finalizarea comenzii, în ambalaj protector, cu certificat de autenticitate
-  Updated: 2026-12-04T22:34:47Z
+- [Tablou în miniatură Big Bang, acrilic, unicat, 18 × 24 cm](https://lespace29.com/products/big-bang): Big Bang este un tablou original unicat, pentru un accent de culoare în spațiul de expunere.Ordinea haosului - haosul primordial, explozie de culori într-o miniatură de efect. Acrilic pe panză fixata pe cadru de lemn. Se expediază a doua zi (lucrătoare) după finalizarea comenzii, în ambalaj protector, cu certificat de autenticitate
+  Updated: 2026-12-14T18:35:21Z
   Vendor: LEspace29
   Product Type: tablou original unicat
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1094/5694/9585/files/5.1.18x24.c.jpg?v=1796379599
   Price: 167,00 lei RON
-- [Miniatura înrămată, acrilic pe carton](https://lespace29.com/products/miniatura-inramata-acrilic-pe-carton): Imagini ale Sibiului istoric, pictură în acrilic pe carton, miniaturi înrămate sub sticlă, variantele se diferențiază prin dimensiunea lucrării si tipul de rama -18x24 cm, sub rama neagra, respectiv 13x18 cm, rama beige-alb Se expediaza a doua zi (lucrătoare) dupa confirmarea comenzii, în ambalaj protector
-  Updated: 2026-12-07T02:03:37Z
+- [Miniatură cu Sibiul vechi, acrilic pe carton, înrămată](https://lespace29.com/products/miniatura-inramata-acrilic-pe-carton): Miniatura înrămată, acrilic pe carton este un tablou original unicat, pentru un accent de culoare în spațiul de expunere.Imagini ale Sibiului istoric, pictură în acrilic pe carton, miniaturi înrămate sub sticlă, variantele se diferențiază prin dimensiunea lucrării si tipul de rama -18x24 cm, sub rama neagra, respectiv 13x18 cm, rama beige-alb Se expediaza a doua zi (lucrătoare) dupa confirmarea comenzii, în ambalaj protector
+  Updated: 2026-12-14T18:35:20Z
   Vendor: LEspace29
   Product Type: tablou original unicat
   Availability: Available
@@ -888,8 +888,8 @@
   - [Lemn / Alb](https://lespace29.com/products/miniatura-inramata-acrilic-pe-carton?variant=56137871982929)
     Availability: Not Available
     Price: 59,00 lei RON
-- [Miniatura acrilic pe carton, 18x24 cm](https://lespace29.com/products/miniatura-acrilic-pe-carton-18x24-cm): Lucrări delicate în acrilic pe carton, reprezentând imagini capturate din Sibiul vechi, în suport cu dispozitiv de prindere pe perete, sub sticla. Se expediază a doua zi (lucrătoare) de la confirmarea comenzii, în ambalaj protector.
-  Updated: 2026-12-06T15:18:50Z
+- [Miniatură cu Sibiul vechi, acrilic pe carton, 18 × 24 cm](https://lespace29.com/products/miniatura-acrilic-pe-carton-18x24-cm): Miniatura acrilic pe carton, 18x24 cm este un tablou original unicat, pentru un accent de culoare în spațiul de expunere.Lucrări delicate în acrilic pe carton, reprezentând imagini capturate din Sibiul vechi, în suport cu dispozitiv de prindere pe perete, sub sticla. Se expediază a doua zi (lucrătoare) de la confirmarea comenzii, în ambalaj protector.
+  Updated: 2026-12-14T18:35:23Z
   Vendor: LEspace29
   Product Type: tablou original unicat
   Availability: Available
@@ -900,8 +900,8 @@
   - [Orizontal](https://lespace29.com/products/miniatura-acrilic-pe-carton-18x24-cm?variant=56138464985425)
     Availability: Available
     Price: 92,00 lei RON
-- [Eșarfă mătase naturală, pictată](https://lespace29.com/products/eșarfa-matase-naturala-pictata): Eșarfe mătase naturală, 80x100 cm, pictate, fiecare produs este unicat. Pe esarfa de mătase (magenta sau roșu) au fost adăugate irizații festive in auriu si/sau argintiu, cu culori textile durabile, de calitate înaltă. Idei pentru un cadou unic... Se spală de preferința manual, la 30 grade, se calca peste o hartie de copt. Se expediază a doua zi (lucrătoare) după confirmarea comenzii,
-  Updated: 2026-12-06T15:27:15Z
+- [Eșarfă din mătase naturală pictată, unicat, 80 × 100 cm](https://lespace29.com/products/eșarfa-matase-naturala-pictata): Eșarfe mătase naturală, 80x100 cm, pictate, fiecare produs este unicat. Pe esarfa de mătase (magenta sau roșu) au fost adăugate irizații festive in auriu si/sau argintiu, cu culori textile durabile, de calitate înaltă. Idei pentru un cadou unic... Se spală de preferința manual, la 30 grade, se calca peste o hartie de copt. Se expediază a doua zi (lucrătoare) după confirmarea comenzii,
+  Updated: 2026-12-14T06:35:16Z
   Vendor: LEspace29
   Product Type: accesorii pictate
   Availability: Available
@@ -912,57 +912,80 @@
   - [Roșu](https://lespace29.com/products/eșarfa-matase-naturala-pictata?variant=56138771661137)
     Availability: Available
     Price: 106,00 lei RON
-- [Only a Dream - tablou original, unicat, 80x80 cm](https://lespace29.com/products/only-a-dream-tablou-original-unicat-80x80-cm): O lucrare originala, în acrilic pe pânză fixată pe cadru de lemn, prezentată în selecția Premio Artista dEuropa 2025, Venezia, Decembrie 2025. Lucrarea este de mari dimensiuni (80x80cm), necesită deci un spațiu de expunere generos, preferabil luminos, pentru a pune în valoare tonurile obținute prin aplicare cu pensula și cutitul. Lucrarea reprezintă metaforic zborul frânt al lui Icar spre idealul imposibil de atins. Se expediaza a doua zi (lucrătoare) dupa plata comenzii, în ambalaj protector, cu certificat de autenticitate si atestatul selecției de premiere.
-  Updated: 2026-12-07T12:44:21Z
+- [Only a Dream - tablou original, unicat, 80x80 cm](https://lespace29.com/products/only-a-dream-tablou-original-unicat-80x80-cm): Only a Dream este un tablou original unicat, pentru un accent de culoare în spațiul de expunere.O lucrare originala, în acrilic pe pânză fixată pe cadru de lemn, prezentată în selecția Premio Artista dEuropa 2025, Venezia, Decembrie 2025. Lucrarea este de mari dimensiuni (80x80cm), necesită deci un spațiu de expunere generos, preferabil luminos, pentru a pune în valoare tonurile obținute prin aplicare cu pensula și cutitul. Lucrarea reprezintă metaforic zborul frânt al lui Icar spre idealul imposibil de atins. Se expediaza a doua zi (lucrătoare) dupa plata comenzii, în ambalaj protector, cu certificat de autenticitate si atestatul selecției de premiere.
+  Updated: 2026-12-14T18:35:23Z
   Vendor: LEspace29
   Product Type: tablou original unicat
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1094/5694/9585/files/LS2_INDESIGN7_336de34f-4141-4180-86a3-8ccb6754ca02.jpg?v=1796646221
   Price: 1.760,00 lei RON
-- [Calendar 2027](https://lespace29.com/products/calendar-2027): Un calendar de birou care reproduce lucrări realizate in atelier - hartie lucioasa, prin arta de inalta calitate, un memento pentru ideea de a aduce culoare in viata noastra in anul ce incepe. Este oferit in dar pentru toate comenzile lansate pana la sfarsitul acestui an.
-  Updated: 2026-12-07T17:18:05Z
+- [Calendar de birou 2027 cu reproduceri de artă](https://lespace29.com/products/calendar-2027): Un calendar de birou care reproduce lucrări realizate in atelier - hartie lucioasa, prin arta de inalta calitate, un memento pentru ideea de a aduce culoare in viata noastra in anul ce incepe. Este oferit in dar pentru toate comenzile lansate pana la sfarsitul acestui an, în limita stocului disponibil
+  Updated: 2026-12-14T06:35:11Z
   Vendor: LEspace29
   Product Type: print arta
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1094/5694/9585/files/IMG_2775.jpg?v=1796663254
-  Price: 17,00 lei RON
-- [Rochie scurta pictată](https://lespace29.com/products/rochie-scurta-pictata): Rochie din bumbac, material dens, călduros și confortabil, mânecă lungă, poate fi purtată ca atare sau ca o bluză lungă, peste pantaloni tip burlan sau colanți groși și cu cizme înalte. Este pictată în culori pentru textile de înaltă calitate și durabile. Sunt disponibile variante, fiecare piesă fiind unicat. Este potrivită pentru mărimea M, se poate spăla și la mașina de spălat, însă doar la 30 grade și se calcă doar pe dos (sau peste o hârtie de copt...)
-  Updated: 2026-12-09T11:30:05Z
+  Price: 20,00 lei RON
+- [Rochie scurtă din bumbac pictată, mânecă lungă, M](https://lespace29.com/products/rochie-scurta-pictata): Rochie din bumbac, material dens, călduros și confortabil, mânecă lungă, poate fi purtată ca atare sau ca o bluză lungă, peste pantaloni tip burlan sau colanți groși și cu cizme înalte. Este pictată în culori pentru textile de înaltă calitate și durabile. Sunt disponibile variante, fiecare piesă fiind unicat, alegerea variantei de pictură e necesară deci pentru finalizarea comenzii Este potrivită pentru mărimea M, se poate spăla și la mașina de spălat, însă doar la 30 grade și se calcă doar pe dos (sau peste o hârtie de copt...)
+  Updated: 2026-12-14T06:35:13Z
   Vendor: LEspace29
   Product Type: textile
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1094/5694/9585/files/IMG_2822.jpg?v=1796813027
-  Price: 90,00 lei RON
+  - [Green](https://lespace29.com/products/rochie-scurta-pictata?variant=56254046536017)
+    Availability: Available
+    Price: 108,00 lei RON
+  - [Geometric](https://lespace29.com/products/rochie-scurta-pictata?variant=56254046568785)
+    Availability: Available
+    Price: 108,00 lei RON
+  - [Multicolor](https://lespace29.com/products/rochie-scurta-pictata?variant=56254046601553)
+    Availability: Available
+    Price: 108,00 lei RON
+- [Summer - tablou original, unicat, 20x20 cm](https://lespace29.com/products/summer-tablou-original-unicat-20x20-cm): Realizate în acrilic pe pânză nature (netratată), lucrările din seria Summer aduc căldura și puterea soarelui în mici bijuterii cromatice care pot aduce o nota de accent cald unui interior care va purta o amprentă de personalitate unică. Poate fi expus ca atare, dar dacă interiorul o cere, acceptă și înrămare. Lucrările au participat la expoziția colectivă Între vis și realitate a galeriei Art4 All, Bucuresti, 10-25 noiembrie 2026. Se expediază a doua zi (lucrătoare) după finalizarea comenzii, în ambalaj protector și cu certificat de autenticitate.
+  Updated: 2026-12-14T12:21:24Z
+  Vendor: LEspace29
+  Product Type: tablou original unicat
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/1094/5694/9585/files/IMG_2870.jpg?v=1797238449
+  - [Auriu](https://lespace29.com/products/summer-tablou-original-unicat-20x20-cm?variant=56294031491409)
+    Availability: Available
+    Price: 275,00 lei RON
+  - [Bronz](https://lespace29.com/products/summer-tablou-original-unicat-20x20-cm?variant=56294031524177)
+    Availability: Available
+    Price: 275,00 lei RON
+  - [Maro](https://lespace29.com/products/summer-tablou-original-unicat-20x20-cm?variant=56294031556945)
+    Availability: Available
+    Price: 275,00 lei RON
 
 ## Collections
 
 - [Home page](https://lespace29.com/collections/frontpage): Atelier personal de pictura Maria-Tia Andron Sibiu, Str. Gen.Magheru 29
-  Updated: 2026-11-28T14:07:22Z
+  Updated: 2026-12-17T21:31:47Z
   Total Products: 8
 - [Tablouri originale, unicat](https://lespace29.com/collections/tablouri-originale-unicat)
-  Updated: 2026-12-07T12:41:51Z
-  Total Products: 74
+  Updated: 2026-12-17T21:31:48Z
+  Total Products: 75
 - [Miniaturi](https://lespace29.com/collections/miniaturi): Lucrari de mici dimensiuni
-  Updated: 2026-12-06T15:18:55Z
-  Total Products: 21
+  Updated: 2026-12-17T21:31:48Z
+  Total Products: 22
 - [Alte produse pictate](https://lespace29.com/collections/alte-produse-pictate): Pictura pe textile, accesorii pictate
-  Updated: 2026-12-09T10:52:04Z
+  Updated: 2026-12-17T21:31:48Z
   Total Products: 16
 - [Expozitii, premii](https://lespace29.com/collections/expozitii-premii): Lucrari expuse in expozitii internationale si/sau premiate
-  Updated: 2026-12-07T12:41:51Z
-  Total Products: 10
+  Updated: 2026-12-17T21:31:48Z
+  Total Products: 11
 - [Accesorii pictate](https://lespace29.com/collections/accesorii-pictate)
-  Updated: 2026-12-06T15:18:43Z
+  Updated: 2026-12-17T21:31:48Z
   Total Products: 3
 - [Rochii pictate, unicat](https://lespace29.com/collections/rochii-pictate-unicat): Rochii pictate in atelier. Fiecare pesa este unicat
-  Updated: 2026-12-09T10:52:04Z
+  Updated: 2026-12-17T21:31:49Z
   Total Products: 6
 - [Print arta](https://lespace29.com/collections/print-arta): Serii scurte print arta, copii ale lucrarilor originale realizate in atelier
-  Updated: 2026-12-07T17:15:55Z
+  Updated: 2026-12-17T21:31:49Z
   Total Products: 9
 - [Craciun](https://lespace29.com/collections/craciun): Un cadou cu personalitate, pentru oameni cu personalitate.De Crăciun, dăruiește artă aleasă cu gândul la omul care o primește. Descoperă selecția L espace29: tablouri originale unicat, printuri de artă în serie limitată și obiecte pictate manual, pentru cei care iubesc culoarea și lucrurile cu poveste.Alege un print înrămat pentru un colț drag al casei, o lucrare originală pentru cineva special sau un obiect pictat care aduce arta în viața de zi cu zi. Fiecare pagină de produs precizează dimensiunile și ce este inclus, ca să poți alege cadoul potrivit.Din atelierul nostru din Sibiu, pentru bucuria de a dărui ceva diferit.
-  Updated: 2026-12-09T10:52:04Z
-  Total Products: 52
+  Updated: 2026-12-17T21:31:49Z
+  Total Products: 53
 
 ## Blogs
 
@@ -972,15 +995,16 @@
     Author: Daniela Andron
     Tags: Andron, Art studio, Maria-Tia
   - [Portofoliu](https://lespace29.com/blogs/jurnal-de-atelier/portofoliu): <p>Portofoliu virtual</p>
-    Updated: 2026-11-18T10:50:19Z
+    Updated: 2026-12-10T11:01:01Z
     Author: Daniela Andron
     Tags: Art studio, portofoliu
   - [Expoziție colectiva](https://lespace29.com/blogs/jurnal-de-atelier/expoziție-colectiva): <p>Expozitie colectiva</p>
     Updated: 2026-11-01T13:34:03Z
     Author: Daniela Andron
-  - [„Trucuri pentru a crea un ambient primitor în sufrageria ta”](https://lespace29.com/blogs/jurnal-de-atelier/trucuri-pentru-a-crea-un-ambient-primitor-in-sufrageria-ta): „Trucuri pentru a crea un ambient primitor în sufrageria ta”
-    Updated: 2026-12-04T12:03:41Z
-    Author: L Espace29
+  - [Select.art](https://lespace29.com/blogs/jurnal-de-atelier/select-art): <p><span> </span><a href="https://link.email.singulart.com/e/c/eyJlbWFpbF9pZCI6ImRnU0wyUW9EQU03eEU4M3hFd0dpVzY0bk9PcEs0Y0tTVEtLaUlQUT0iLCJocmVmIjoiaHR0cHM6Ly9zZWxlY3QuYXJ0L2VuL2FydGlzdC94eHgtODM4NTIiLCJpbnRlcm5hbCI6IjhiZDkwYTBhZWRjOTAxY2VmMTEzIiwibGlua19pZCI6MjUwMH0/ab37765c5eca4374c39941a6fe71b6f2f760ce4605443b3b50147c456497212b" data-saferedirecturl="https://www.google.com/url?q=https://link.email.singulart.com/e/c/eyJlbWFpbF9pZCI6ImRnU0wyUW9EQU03eEU4M3hFd0dpVzY0bk9PcEs0Y0tTVEtLaUlQUT0iLCJocmVmIjoiaHR0cHM6Ly9zZWxlY3QuYXJ0L2VuL2FydGlzdC94eHgtODM4NTIiLCJpbnRlcm5hbCI6IjhiZDkwYTBhZWRjOTAxY2VmMTEzIiwibGlua19pZCI6MjUwMH0/ab37765c5eca4374c39941a6fe71b6f2f760ce4605443b3b50147c456497212b&amp;source=gmail&amp;ust=1796977387158000&amp;usg=AOvVaw32gTbbaVQaZPp8DlWFHn8q" target="_blank">https://select.art/en/artist/<wbr>-83852</wbr></a></p>
+    Updated: 2026-12-10T10:58:06Z
+    Author: Daniela Andron
+    Tags: Art studio, Maria-Tia
 - [Idei utile](https://lespace29.com/blogs/idei-utile)
   - [„10 trenduri de design interior care îți transformă locuința”](https://lespace29.com/blogs/idei-utile/10-trenduri-de-design-interior-care-iți-transforma-locuința): „10 trenduri de design interior care îți transformă locuința”
     Updated: 2026-11-18T10:52:30Z
@@ -990,6 +1014,9 @@
     Updated: 2026-11-18T10:49:37Z
     Author: L Espace29
     Tags: decoratiuni interioare
+  - [„Cele mai frecvente greșeli în amenajarea interiorului și cum să le eviți”](https://lespace29.com/blogs/idei-utile/cele-mai-frecvente-greșeli-in-amenajarea-interiorului-și-cum-sa-le-eviți): „Cele mai frecvente greșeli în amenajarea interiorului și cum să le eviți”
+    Updated: 2026-12-17T07:45:56Z
+    Author: L Espace29
   - [„Cum alegi paleta de culori potrivită pentru locuința ta”](https://lespace29.com/blogs/idei-utile/cum-alegi-paleta-de-culori-potrivita-pentru-locuința-ta): „Cum alegi paleta de culori potrivită pentru locuința ta”
     Updated: 2026-11-18T10:38:41Z
     Author: L Espace29
@@ -1007,14 +1034,28 @@
   - [„Istoria designului interior de la renaștere la modernitate”](https://lespace29.com/blogs/idei-utile/istoria-designului-interior-de-la-renaștere-la-modernitate): „Istoria designului interior de la renaștere la modernitate”
     Updated: 2026-11-18T10:30:14Z
     Author: L Espace29
+  - [„Tehnici de iluminare care transformă spațiul tău de locuit”](https://lespace29.com/blogs/idei-utile/tehnici-de-iluminare-care-transforma-spațiul-tau-de-locuit): „Tehnici de iluminare care transformă spațiul tău de locuit”
+    Updated: 2026-12-12T07:48:10Z
+    Author: L Espace29
   - [„10 greșeli frecvente în designul interior și cum să le eviți”](https://lespace29.com/blogs/idei-utile/10-greșeli-frecvente-in-designul-interior-și-cum-sa-le-eviți): „10 greșeli frecvente în designul interior și cum să le eviți”
     Updated: 2026-11-21T05:51:37Z
     Author: LEspace29
   - [„Cinci tendințe inovative în designul interior pe care trebuie să le cunoști”](https://lespace29.com/blogs/idei-utile/cinci-tendințe-inovative-in-designul-interior-pe-care-trebuie-sa-le-cunoști): „Cinci tendințe inovative în designul interior pe care trebuie să le cunoști”
     Updated: 2026-12-02T11:37:23Z
     Author: LEspace29
+  - [„Comparație între stilurile scandinav și industrial în designul interior”](https://lespace29.com/blogs/idei-utile/comparație-intre-stilurile-scandinav-și-industrial-in-designul-interior): „Comparație între stilurile scandinav și industrial în designul interior”
+    Updated: 2026-12-14T15:56:11Z
+    Author: L Espace29
+    Tags: decoratiuni interioare, industrial, scandinav
   - [„Cum să transformi complet un spațiu cu buget redus”](https://lespace29.com/blogs/idei-utile/cum-sa-transformi-complet-un-spațiu-cu-buget-redus): „Cum să transformi complet un spațiu cu buget redus”
     Updated: 2026-11-27T13:44:16Z
+    Author: L Espace29
+  - [„Cum să îți transformi locuința cu un buget redus ghid pas cu pas”](https://lespace29.com/blogs/idei-utile/cum-sa-iți-transformi-locuința-cu-un-buget-redus-ghid-pas-cu-pas): „Cum să îți transformi locuința cu un buget redus ghid pas cu pas”
+    Updated: 2026-12-16T12:30:02Z
+    Author: LEspace29
+    Tags: alegere culorii, ambianță, decoratiuni interioare, design interior, tendinte
+  - [„Trucuri pentru a crea un ambient primitor în sufrageria ta”](https://lespace29.com/blogs/idei-utile/trucuri-pentru-a-crea-un-ambient-primitor-in-sufrageria-ta): „Trucuri pentru a crea un ambient primitor în sufrageria ta”
+    Updated: 2026-12-17T07:45:04Z
     Author: L Espace29
   - [„Cum să îți optimizezi spațiul pentru a maximiza confortul”](https://lespace29.com/blogs/idei-utile/cum-sa-iți-optimizezi-spațiul-pentru-a-maximiza-confortul): „Cum să îți optimizezi spațiul pentru a maximiza confortul”
     Updated: 2026-12-09T08:30:03Z
