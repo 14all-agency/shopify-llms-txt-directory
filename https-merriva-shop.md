@@ -6,54 +6,54 @@
 - Timezone: America/Los_Angeles
 - Created At: 2026-07-23T00:25:43Z
 - Contact Email: gomezroseronald20012001@gmail.com
-- Updated At: 2026-12-11T01:43:55.225Z
+- Updated At: 2026-12-18T01:44:08.453Z
 
 ## Products
 
 - [Merriva™ 16" Tall Ornate Letters for Santa - Holiday Collection](https://merriva.shop/products/16-tall-ornate-letters-for-santa-christmas-mailbox-decoration): Shop the 16" Tall Ornate Letters for Santa Christmas Mailbo by Merriva™. Elevate your seasonal celebration with premium craftsmanship, festive charm, and tim...
-  Updated: 2026-10-03T12:10:52Z
+  Updated: 2026-12-16T19:42:17Z
   Vendor: Merriva™
   Product Type: Holiday Tabletop & Figurines
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0783/5539/8796/files/16-Tall-Ornate-Letters-for-Santa-Christmas-Mailbox-Decoration_4adde38a-ea3b-47af-baed-418590734101.275e2eb67d26953f3b82006f89acc7bb.jpg?v=1790357412
   Price: $79.95 USD
 - [Merriva™ 18 in. Silver Holiday Ornament Cone - Holiday Collection](https://merriva.shop/products/18-in-silver-holiday-ornament-cone-tree-christmas-dcor): Shop the 18 in. Silver Holiday Ornament Cone Tree Christmas by Merriva™. Elevate your seasonal celebration with premium craftsmanship, festive charm, and tim...
-  Updated: 2026-10-03T12:10:52Z
+  Updated: 2026-12-16T19:42:17Z
   Vendor: Merriva™
   Product Type: Christmas Ornaments
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0783/5539/8796/files/The-Gerson-Company-18-in-Tall-Silver-Christmas-Holiday-Ornament-Cone-Tree-N-A_c5b549e8-c730-426a-a6ff-0fcde4cb1e8f.f9d642a28be11c4d7627958175da8785.jpg?v=1790357414
   Price: $71.99 USD
 - [Merriva™ 1993 Raiding the Fridge (Light Magic)](https://merriva.shop/products/1993-raiding-the-fridge-light-magic-hallmark-keepsake-christmas-tree-ornament-qlx718-5): Shop the 1993 Raiding the Fridge (Light Magic) Keepsake Chr by Merriva™. Elevate your seasonal celebration with premium craftsmanship, festive charm, and tim...
-  Updated: 2026-10-03T12:10:53Z
+  Updated: 2026-12-16T19:42:18Z
   Vendor: Merriva™
   Product Type: Christmas Trees
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0783/5539/8796/files/1993-Raiding-the-Fridge-Light-Magic-Hallmark-Keepsake-Christmas-Tree-Ornament-QLX718-5_86a4c940-57d4-4c51-bf6c-9d4a6d2ecaf5.64818a605e29b00d8234e76d99ece51e.jpg?v=1790357416
   Price: $35.99 USD
 - [Merriva™ 2005 Speak! (Scooby-Doo) Keepsake Christmas Tree](https://merriva.shop/products/2005-speak-scooby-doo-hallmark-keepsake-christmas-tree-ornament-qxi8905): Shop the 2005 Speak! (Scooby-Doo) Keepsake Christmas Tree O by Merriva™. Elevate your seasonal celebration with premium craftsmanship, festive charm, and tim...
-  Updated: 2026-10-03T12:10:53Z
+  Updated: 2026-12-16T19:42:18Z
   Vendor: Merriva™
   Product Type: Christmas Ornaments
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0783/5539/8796/files/2005-Speak-Scooby-Doo-Hallmark-Keepsake-Christmas-Tree-Ornament-QXI8905_d355a2fb-aa69-4e27-9a27-7fac40913e48.49db6861be8bb2e70053b7e96764caa2.jpg?v=1790357417
   Price: $39.99 USD
 - [Merriva™ 2005 Tree-Napper at Work (How the - Holiday Collection](https://merriva.shop/products/2005-tree-napper-at-work-how-the-grinch-stole-christmas-hallmark-keepsake-christmas-tree-ornaments-qxi6162): Shop the 2005 Tree-Napper at Work (How the Grinch Stole Chr by Merriva™. Elevate your seasonal celebration with premium craftsmanship, festive charm, and tim...
-  Updated: 2026-10-03T12:10:53Z
+  Updated: 2026-12-16T19:42:18Z
   Vendor: Merriva™
   Product Type: Christmas Ornaments
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0783/5539/8796/files/2005-Tree-Napper-at-Work-How-the-Grinch-Stole-Christmas-Hallmark-Keepsake-Christmas-Tree-Ornaments-QXI6162_0898486c-9d0a-462c-8b9d-312bba0a8595.a6e19fe556489426bddf9a94c6f9c34a.jpg?v=1790357418
   Price: $31.99 USD
 - [Merriva™ 200FT Permanent Outdoor RGB Lights, IP67](https://merriva.shop/products/200ft-permanent-outdoor-rgb-lights-ip67-waterproof-eaves-lights-with-smart-app-remote-control-diy-scene-modes-music-sync-color-changing-string-lights-for-garden-patio-deck-christmas-holiday): Shop the 200FT Permanent Outdoor RGB Lights, IP67 Waterproo by Merriva™. Elevate your seasonal celebration with premium craftsmanship, festive charm, and tim...
-  Updated: 2026-10-03T12:10:53Z
+  Updated: 2026-12-16T19:42:18Z
   Vendor: Merriva™
   Product Type: Holiday Lights & Displays
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0783/5539/8796/files/200FT-Permanent-Outdoor-RGB-Lights-IP67-Waterproof-Eaves-Lights-Smart-App-Remote-Control-DIY-Scene-Modes-Music-Sync-Color-Changing-String-Lights-Gard_b62bda19-5fe2-4cdc-ac1e-f81b1a76c.jpg?v=1790357420
   Price: $66.65 USD
 - [Merriva™ 200Pcs Christmas Balls Ornaments for Christmas](https://merriva.shop/products/200pcs-christmas-balls-ornaments-for-christmas-tree-shatterproof-xmas-decors-hanging-ball-decorations): Shop the 200Pcs Christmas Balls Ornaments for Christmas Tre by Merriva™. Elevate your seasonal celebration with premium craftsmanship, festive charm, and tim...
-  Updated: 2026-10-03T12:10:53Z
+  Updated: 2026-12-16T19:42:19Z
   Vendor: Merriva™
   Product Type: Christmas Ornaments
   Availability: Available
@@ -80,28 +80,28 @@
     Availability: Available
     Price: $59.86 USD
 - [Merriva™ 2010 Happiness Is a Warm Cookie - Holiday Collection](https://merriva.shop/products/2010-happiness-is-a-warm-cookie-the-peanuts-gang-hallmark-keepsake-christmas-tree-ornament-qk5007): Shop the 2010 Happiness Is a Warm Cookie (The Gang) Keepsak by Merriva™. Elevate your seasonal celebration with premium craftsmanship, festive charm, and tim...
-  Updated: 2026-10-03T12:10:53Z
+  Updated: 2026-12-16T19:42:19Z
   Vendor: Merriva™
   Product Type: Christmas Ornaments
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0783/5539/8796/files/2010-Happiness-Is-a-Warm-Cookie-The-Peanuts-Gang-Hallmark-Keepsake-Christmas-Tree-Ornament-QK5007_045abee5-f4ff-446b-8977-976669d4ffa1.eb07e5b2ffe7dc25cd996e8e70a7d4e8.jpg?v=1790357424
   Price: $30.90 USD
 - [Merriva™ 2010 Smarter Than the Average Bear - Holiday Collection](https://merriva.shop/products/2010-smarter-than-the-average-bear-yogi-and-boo-boo-hallmark-keepsake-christmas-tree-ornament-qxi2036): Shop the 2010 Smarter Than the Average Bear (Yogi and Boo B by Merriva™. Elevate your seasonal celebration with premium craftsmanship, festive charm, and tim...
-  Updated: 2026-10-03T12:10:53Z
+  Updated: 2026-12-16T19:42:19Z
   Vendor: Merriva™
   Product Type: Christmas Ornaments
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0783/5539/8796/files/2010-Smarter-Than-the-Average-Bear-Yogi-and-Boo-Boo-Hallmark-Keepsake-Christmas-Tree-Ornament-QXI2036_3a0f6830-545d-4776-a93e-bec3e33519a0.0e8aa56479cb6d14e6d3d09b5637f7de.jpg?v=1790357426
   Price: $52.75 USD
 - [Merriva™ 28 Pack Christmas Picture Frame Craft](https://merriva.shop/products/28-pack-christmas-picture-frame-craft-kits-for-kids-xmas-diy-gingerbread-house-candy-photo-craft-christmas-hanging-frame-ornaments-for-xmas-tree-holiday-art-decorations-home-class-game-activities): Shop the 28 Pack Christmas Picture Frame Craft Kits for Kid by Merriva™. Elevate your seasonal celebration with premium craftsmanship, festive charm, and tim...
-  Updated: 2026-10-03T12:10:54Z
+  Updated: 2026-12-16T19:42:20Z
   Vendor: Merriva™
   Product Type: Christmas Trees
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0783/5539/8796/files/28-Pack-Christmas-Picture-Frame-Craft-Kits-Kids-Xmas-DIY-Gingerbread-House-Candy-Photo-Craft-Christmas-Hanging-Frame-Ornaments-Xmas-Tree-Holiday-Art_fc848cdf-71aa-463c-80fc-c22929ad94.png?v=1790357428
   Price: $78.38 USD
 - [Merriva™ 2 IN 1 Solar Christmas Lights - Holiday Collection](https://merriva.shop/products/2-in-1-solar-christmas-lights-c9-led-33ft-25-led-with-ground-stakes-hanging-design-warm-white-multicolor-8-modes-waterproof-for-garden-walkway-patio-christmas-decor): Shop the 2 IN 1 Solar Christmas Lights C9 LED 33FT 25 LED w by Merriva™. Elevate your seasonal celebration with premium craftsmanship, festive charm, and tim...
-  Updated: 2026-10-03T12:10:54Z
+  Updated: 2026-12-16T19:42:20Z
   Vendor: Merriva™
   Product Type: Holiday Lights & Displays
   Availability: Available
@@ -113,7 +113,7 @@
     Availability: Available
     Price: $39.59 USD
 - [Merriva™ 2 Pack 3FT Faux Frost Christmas - Holiday Collection](https://merriva.shop/products/2-pack-3ft-faux-frost-christmas-tree-with-snowflake-light-box-base-with-70pcs-ul-listed-8-mode-warm-white-light-beads-red-berry-for-front-door-porch-entryway-fireside-christmas-decoration): Shop the 2 Pack 3FT Faux Frost Christmas Tree with Snowflak by Merriva™. Elevate your seasonal celebration with premium craftsmanship, festive charm, and tim...
-  Updated: 2026-10-03T12:10:54Z
+  Updated: 2026-12-16T19:42:20Z
   Vendor: Merriva™
   Product Type: Christmas Trees
   Availability: Available
@@ -143,28 +143,28 @@
     Image: https://cdn.shopify.com/s/files/1/0783/5539/8796/files/3FT-Prelit-Artificial-Christmas-Tree-Elk-Light-Box-Base-78-Warm-Lights-Red-Berry-Front-Door-Porch-Entryway-Fireside-Christmas-Decoration-Set-2_64b0cffc-cc1c-4aa3-9237-d4bbf286a0e3.0fd.jpg?v=1790357431
     Price: $93.99 USD
 - [Merriva™ 2 Pack Lighted Christmas Tree and - Holiday Collection](https://merriva.shop/products/2-pack-lighted-christmas-tree-and-bells-christmas-window-silhouette-lights-decorations-window-sculpture-decoration-for-christmas-party-home-patio-lawn-garden): Shop the 2 Pack Lighted Christmas Tree and Bells Christmas by Merriva™. Elevate your seasonal celebration with premium craftsmanship, festive charm, and time...
-  Updated: 2026-10-03T12:10:54Z
+  Updated: 2026-12-16T19:42:20Z
   Vendor: Merriva™
   Product Type: Christmas Trees
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0783/5539/8796/files/2-Pack-Lighted-Christmas-Tree-Bells-Christmas-Window-Silhouette-Lights-Decorations-Window-Sculpture-Decoration-Christmas-Party-Home-Patio-Lawn-Garden_ab7807d6-d2fb-44da-b7b4-d846bed0c.jpg?v=1790357433
   Price: $33.99 USD
 - [Merriva™ 2PACK Lighted Poinsettia Flower and Xmas](https://merriva.shop/products/2pack-lighted-poinsettia-flower-and-xmas-gift-christmas-window-silhouette-decoration-lights-for-christmas-party-home-patio-lawn-garden): Shop the 2PACK Lighted Poinsettia Flower and Xmas Gift Chri by Merriva™. Elevate your seasonal celebration with premium craftsmanship, festive charm, and tim...
-  Updated: 2026-10-03T12:10:54Z
+  Updated: 2026-12-16T19:42:21Z
   Vendor: Merriva™
   Product Type: Christmas Trees
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0783/5539/8796/files/2PACK-Lighted-Poinsettia-Flower-and-Xmas-Gift-Christmas-Window-Silhouette-Decoration-Lights-for-Christmas-Party-Home-Patio-Lawn-Garden_9d3c4b91-2f97-47fb-afd1-e66c3d11f44d.b487df5488f.jpg?v=1790357434
   Price: $31.99 USD
 - [Merriva™ 2-Pack Lighted Snowman Christmas Decorations, 80](https://merriva.shop/products/2-pack-lighted-snowman-christmas-decorations-80-warm-white-leds-sparkling-tinsel-fabric-collapsible-for-indoor-or-outdoor-use): Shop the 2-Pack Lighted Snowman Christmas Decorations, 80 W by Merriva™. Elevate your seasonal celebration with premium craftsmanship, festive charm, and tim...
-  Updated: 2026-10-03T12:10:54Z
+  Updated: 2026-12-16T19:42:21Z
   Vendor: Merriva™
   Product Type: Christmas Trees
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0783/5539/8796/files/2-Pack-Lighted-Snowman-Christmas-Decorations-80-Warm-White-LEDs-Sparkling-Tinsel-Fabric-Collapsible-for-Indoor-or-Outdoor-Use_46d676df-e36a-4e84-92ee-bd516dce5568.a88ec89277b8d9f588ea.jpg?v=1790357436
   Price: $76.05 USD
 - [Merriva™ 2 Pack Snowman Topiary Christmas Decoration,](https://merriva.shop/products/2-pack-snowman-topiary-christmas-decoration-artificial-boxwood-snowman-tree-christmas-decor-indoor-outdoor-32): Shop the 2 Pack Snowman Topiary Christmas Decoration, Artif by Merriva™. Elevate your seasonal celebration with premium craftsmanship, festive charm, and tim...
-  Updated: 2026-10-03T12:10:54Z
+  Updated: 2026-12-16T19:42:21Z
   Vendor: Merriva™
   Product Type: Christmas Trees
   Availability: Available
@@ -178,7 +178,7 @@
     Image: https://cdn.shopify.com/s/files/1/0783/5539/8796/files/2-Pack-Snowman-Topiary-Christmas-Decoration-Artificial-Boxwood-Snowman-Tree-Christmas-Decor-Indoor-Outdoor-32_552103e2-6014-4d58-ad05-b929bd4758a4.d1143c89d5b52e050e1dee255eafdce7.jpg?v=1790357438
     Price: $69.99 USD
 - [Merriva™ 2Pcs 8.0" Extra Large Christmas Ornaments](https://merriva.shop/products/2pcs-8-0-extra-large-christmas-ornaments-christmas-tree-decoration-balls-for-birthday-holiday-wedding-decorations-blue): Shop the 2Pcs 8.0" Extra Large Christmas Ornaments - Christ by Merriva™. Elevate your seasonal celebration with premium craftsmanship, festive charm, and tim...
-  Updated: 2026-10-03T12:10:55Z
+  Updated: 2026-12-16T19:42:22Z
   Vendor: Merriva™
   Product Type: Christmas Ornaments
   Availability: Available
@@ -214,21 +214,21 @@
     Availability: Available
     Price: $35.86 USD
 - [Merriva™ 36 Pcs Clear Fillable Christmas Ornaments](https://merriva.shop/products/36-pcs-clear-fillable-christmas-ornaments-2-36-inch-plastic-hanging-ornament-balls-transparent-shatterproof-xmas-decorative-balls-removable-top-round-balls-for-christmas-tree-wedding-decor-60-mm): Shop the 36 Pcs Clear Fillable Christmas Ornaments 2.36 inc by Merriva™. Elevate your seasonal celebration with premium craftsmanship, festive charm, and tim...
-  Updated: 2026-10-03T12:10:55Z
+  Updated: 2026-12-16T19:42:22Z
   Vendor: Merriva™
   Product Type: Christmas Ornaments
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0783/5539/8796/files/36-Pcs-Clear-Fillable-Christmas-Ornaments-2-36-inch-Plastic-Hanging-Ornament-Balls-Transparent-Shatterproof-Xmas-Decorative-Balls-Removable-Top-Round_3e7873a2-2164-457f-a013-4c04fb04f.jpg?v=1790357441
   Price: $33.99 USD
 - [Merriva™ 5-Piece Resin Otter Band Figurines Animal](https://merriva.shop/products/5-piece-resin-otter-band-figurines-animal-musician-christmas-decorations-for-tabletop-shelf-mantel-home-decor): Shop the 5-Piece Resin Otter Band Figurines Animal Musician by Merriva™. Elevate your seasonal celebration with premium craftsmanship, festive charm, and tim...
-  Updated: 2026-10-03T12:10:55Z
+  Updated: 2026-12-16T19:42:22Z
   Vendor: Merriva™
   Product Type: Christmas Ornaments
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0783/5539/8796/files/Emmett-Otters-Jug-Band-Resin-Emmet-Otter-Figurine-Christmas-Decoration-for-Home-Desktop-Shelf-Ornament_b5f481a4-c9b6-4f87-819e-f97d7ecc333b.ca3d7f9618ab1ca38fb7b25d2e3f9f3b.jpg?v=1790357443
   Price: $36.99 USD
 - [Merriva™ 6FT Black Spruce Artificial Holiday Christmas](https://merriva.shop/products/6ft-black-spruce-artificial-holiday-christmas-tree-with-sturdy-metal-stand): Shop the 6FT Black Spruce Artificial Holiday Christmas Tree by Merriva™. Elevate your seasonal celebration with premium craftsmanship, festive charm, and tim...
-  Updated: 2026-10-03T12:10:55Z
+  Updated: 2026-12-16T19:42:22Z
   Vendor: Merriva™
   Product Type: Christmas Trees
   Availability: Available
@@ -254,21 +254,21 @@
     Image: https://cdn.shopify.com/s/files/1/0783/5539/8796/files/Casafield-6FT-White-Spruce-Artificial-Holiday-Christmas-Tree-with-Sturdy-Metal-Stand_452f93ae-d691-4d2b-8308-05a3e1f88168.1da092df3b5e4716dc7bb73f2ee0ee75.jpg?v=1790357445
     Price: $79.99 USD
 - [Merriva™ 6FT Outdoor Christmas Decorations Decor Lighted](https://merriva.shop/products/6ft-outdoor-christmas-decorations-decor-lighted-palm-tree): Shop the 6FT Outdoor Christmas Decorations Decor Lighted Pa by Merriva™. Elevate your seasonal celebration with premium craftsmanship, festive charm, and tim...
-  Updated: 2026-10-03T12:10:55Z
+  Updated: 2026-12-16T19:42:23Z
   Vendor: Merriva™
   Product Type: Seasonal & Holiday Decorations
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0783/5539/8796/files/6FT-Outdoor-Christmas-Decorations-Decor-Lighted-Palm-Tree_65dcd4ed-53f7-435e-bf36-c248e929c6ca.5ae8f897628d755f586a83e572233fa6.jpg?v=1790357447
   Price: $45.49 USD
 - [Merriva™ 9ft Artificial Cedar Garland with Lights,](https://merriva.shop/products/9ft-artificial-cedar-garland-with-lights-norfolk-pine-christmas-garland-for-holiday-winter-mantle-wall-fireplace-staircase-indoor-outdoor-decor): Shop the 9ft Artificial Cedar Garland with Lights, Norfolk by Merriva™. Elevate your seasonal celebration with premium craftsmanship, festive charm, and time...
-  Updated: 2026-10-03T12:10:55Z
+  Updated: 2026-12-16T19:42:23Z
   Vendor: Merriva™
   Product Type: Wreaths & Garlands
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0783/5539/8796/files/9Ft-Realistic-Artificial-Cedar-Pine-Garland-Light-Thick-Lush-Full-Faux-Greenery-Garland-Fireplace-Mantle-Indoor-Outdoor-Christmas-Holiday-Home-Party_72d44911-d41b-41b2-9999-759c9b0b14.jpg?v=1790357449
   Price: $32.99 USD
 - [Merriva™ 9 ft Artificial Norfolk Pine Garland](https://merriva.shop/products/9-ft-artificial-norfolk-pine-garland-with-led-lights-dense-faux-greenery-garland-for-holiday-mantle-table-wall-indoor-outdoor-decor): Shop the 9 ft Artificial Norfolk Pine Garland with LED Ligh by Merriva™. Elevate your seasonal celebration with premium craftsmanship, festive charm, and tim...
-  Updated: 2026-10-03T12:10:55Z
+  Updated: 2026-12-16T19:42:23Z
   Vendor: Merriva™
   Product Type: Wreaths & Garlands
   Availability: Available
@@ -280,7 +280,7 @@
     Availability: Available
     Price: $59.99 USD
 - [Merriva™ 100 Pack Sublimation Ornament Blanks 3"](https://merriva.shop/products/agh-100-pack-sublimation-ornament-blanks-3-ceramic-two-sided-printed-sublimation-christmas-ornaments-bulk-round-white-ornaments-for-personalized-xmas-tree-ornament-home-decor-heat-transfer-diy-craft): Shop the 100 Pack Sublimation Ornament Blanks 3" Ceramic Tw by Merriva™. Elevate your seasonal celebration with premium craftsmanship, festive charm, and tim...
-  Updated: 2026-10-03T12:10:56Z
+  Updated: 2026-12-16T19:42:24Z
   Vendor: Merriva™
   Product Type: Christmas Trees
   Availability: Available
@@ -292,14 +292,14 @@
     Availability: Available
     Price: $79.90 USD
 - [Merriva™ Ajuny Handmade Multicolor Paper Mache Balls](https://merriva.shop/products/ajuny-handmade-multicolor-paper-mache-balls-party-decoration-hanging-ornaments-decorative-christmas-home-office-3-inches-set-of-18): Shop the Ajuny Handmade Multicolor Paper Mache Balls Party by Merriva™. Elevate your seasonal celebration with premium craftsmanship, festive charm, and time...
-  Updated: 2026-10-03T12:10:56Z
+  Updated: 2026-12-16T19:42:24Z
   Vendor: Merriva™
   Product Type: Christmas Ornaments
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0783/5539/8796/files/Ajuny-Handmade-Multicolor-Paper-Mache-Balls-Party-Decoration-Hanging-Ornaments-Decorative-Christmas-Home-Office-3-inches-Set-of-18_f99467c3-12bc-4bc7-a8af-3230d8f0fc2b.de0ba6a2bf046ff.jpg?v=1790357454
   Price: $30.99 USD
 - [Merriva™ 5PCS Tree and Reindeer Decoration, Christmas](https://merriva.shop/products/ayieyill-5pcs-tree-and-reindeer-decoration-christmas-tree-reindeer-figurines-christmas-decortion-indoor-rose-gold): Shop the 5PCS Tree and Reindeer Decoration, Christmas Tree by Merriva™. Elevate your seasonal celebration with premium craftsmanship, festive charm, and time...
-  Updated: 2026-10-03T12:10:56Z
+  Updated: 2026-12-16T19:42:24Z
   Vendor: Merriva™
   Product Type: Holiday Tabletop & Figurines
   Availability: Available
@@ -313,14 +313,14 @@
     Image: https://cdn.shopify.com/s/files/1/0783/5539/8796/files/Ayieyill-5PCS-Tree-and-Reindeer-Decortion-Christmas-Tree-Reindeer-Figurines-Christmas-Decortion-Indoor-Rose-Gold_d575a1bf-bce3-4d80-8df9-7ff51c7c0144.b1486426c29f3d93b8ca5e3da4d15e5d.jpg?v=1790357456
     Price: $32.99 USD
 - [Merriva™ Bag of Money Polish Mouth Blown - Holiday Collection](https://merriva.shop/products/bag-of-money-polish-mouth-blown-glass-christmas-ornament-tree-decoration): Shop the Bag of Money Polish Mouth Blown Glass Christmas Or by Merriva™. Elevate your seasonal celebration with premium craftsmanship, festive charm, and tim...
-  Updated: 2026-10-03T12:10:56Z
+  Updated: 2026-12-16T19:42:25Z
   Vendor: Merriva™
   Product Type: Christmas Ornaments
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0783/5539/8796/files/Bag-of-Money-Polish-Mouth-Blown-Glass-Christmas-Ornament-Tree-Decoration_ca52923f-bc76-4788-87ff-4d5b436d850f.007f0d73aedcc01c632f60ada5ab2eec.jpg?v=1790357458
   Price: $42.95 USD
 - [Merriva™ Barton Wrought Iron Christmas Tree Ornament](https://merriva.shop/products/barton-wrought-iron-christmas-tree-ornament-display-stand-6-4-metal-holder-with-138-hooks-black): Shop the Barton Wrought Iron Christmas Tree Ornament Displa by Merriva™. Elevate your seasonal celebration with premium craftsmanship, festive charm, and tim...
-  Updated: 2026-10-03T12:10:56Z
+  Updated: 2026-12-16T19:42:25Z
   Vendor: Merriva™
   Product Type: Christmas Ornaments
   Availability: Available
@@ -332,7 +332,7 @@
     Availability: Not Available
     Price: $69.95 USD
 - [Merriva™ 2pc Lighted Pop-Up Christmas Ornaments Outdoor](https://merriva.shop/products/best-choice-products-2pc-lighted-pop-up-christmas-ornaments-outdoor-holiday-decoration-w-180-led-lights-redgreen): Shop the 2pc Lighted Pop-Up Christmas Ornaments Outdoor Hol by Merriva™. Elevate your seasonal celebration with premium craftsmanship, festive charm, and tim...
-  Updated: 2026-10-03T12:10:56Z
+  Updated: 2026-12-16T19:42:25Z
   Vendor: Merriva™
   Product Type: Christmas Ornaments
   Availability: Available
@@ -354,7 +354,7 @@
     Image: https://cdn.shopify.com/s/files/1/0783/5539/8796/files/Best-Choice-Products-2pc-Lighted-Pop-Up-Christmas-Ornaments-Outdoor-Holiday-Decoration-w-180-LED-Lights-Red-White_76307cf5-329a-49fb-b45a-1bf1f364287f.77524b3d12e521aa54b9ee56a05d9a6e.jpg?v=1790357461
     Price: $119.99 USD
 - [Merriva™ 4.5ft Premium Artificial Pink Pampas Christmas](https://merriva.shop/products/best-choice-products-4-5ft-premium-artificial-pink-pampas-christmas-tree-holiday-decor-w-foldable-metal-base): Shop the 4.5ft Premium Artificial Pink Pampas Christmas Tre by Merriva™. Elevate your seasonal celebration with premium craftsmanship, festive charm, and tim...
-  Updated: 2026-10-03T12:10:56Z
+  Updated: 2026-12-16T19:42:25Z
   Vendor: Merriva™
   Product Type: Christmas Trees
   Availability: Available
@@ -372,7 +372,7 @@
     Availability: Available
     Price: $269.99 USD
 - [Merriva™ 4.5ft Premium Artificial White Pampas Christmas](https://merriva.shop/products/best-choice-products-4-5ft-premium-artificial-white-pampas-christmas-tree-holiday-decor-w-foldable-metal-base): Shop the 4.5ft Premium Artificial White Pampas Christmas Tr by Merriva™. Elevate your seasonal celebration with premium craftsmanship, festive charm, and tim...
-  Updated: 2026-10-03T12:10:57Z
+  Updated: 2026-12-16T19:42:26Z
   Vendor: Merriva™
   Product Type: Christmas Trees
   Availability: Available
@@ -390,14 +390,14 @@
     Availability: Available
     Price: $249.99 USD
 - [Merriva™ 4-Piece Lighted 3ft Pop-Up Penguin Family](https://merriva.shop/products/best-choice-products-4-piece-lighted-3ft-pop-up-penguin-family-outdoor-christmas-decoration-w-300-led-lights-red): Shop the 4-Piece Lighted 3ft Pop-Up Penguin Family Outdoor by Merriva™. Elevate your seasonal celebration with premium craftsmanship, festive charm, and time...
-  Updated: 2026-10-03T12:10:57Z
+  Updated: 2026-12-16T19:42:26Z
   Vendor: Merriva™
   Product Type: Holiday Lights & Displays
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0783/5539/8796/files/Best-Choice-Products-4-Piece-Lighted-3ft-Pop-Up-Penguin-Family-Outdoor-Christmas-Decoration-w-300-LED-Lights-Red_a527b2cd-7153-4efa-8fb6-96a9b56fb77a.675dcad0c708023ae2d788fb33d8a67b.jpg?v=1790357467
   Price: $159.99 USD
 - [Merriva™ 6ft Wrought Iron Ornament Display Christmas](https://merriva.shop/products/best-choice-products-6ft-wrought-iron-ornament-display-christmas-tree-w-easy-assembly-stand-black): Shop the 6ft Wrought Iron Ornament Display Christmas Tree w by Merriva™. Elevate your seasonal celebration with premium craftsmanship, festive charm, and tim...
-  Updated: 2026-10-03T12:10:57Z
+  Updated: 2026-12-16T19:42:26Z
   Vendor: Merriva™
   Product Type: Christmas Ornaments
   Availability: Available
@@ -411,28 +411,28 @@
     Image: https://cdn.shopify.com/s/files/1/0783/5539/8796/files/Best-Choice-Products-6ft-Wrought-Iron-Ornament-Display-Christmas-Tree-w-Easy-Assembly-Stand-Gold_ce223bea-c973-4bf5-8661-a0152ae874a4.872146f623c14d9998ac90ea3e9613fa.jpg?v=1790357468
     Price: $119.99 USD
 - [Merriva™ Big Dot of Happiness Hanging Ornaments](https://merriva.shop/products/big-dot-of-happiness-hanging-ornaments-outdoor-holiday-and-christmas-hanging-porch-tree-yard-decorations-10-pieces): Shop the Big Dot of Happiness Hanging Ornaments - Outdoor H by Merriva™. Elevate your seasonal celebration with premium craftsmanship, festive charm, and tim...
-  Updated: 2026-10-03T12:10:57Z
+  Updated: 2026-12-16T19:42:27Z
   Vendor: Merriva™
   Product Type: Christmas Ornaments
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0783/5539/8796/files/Big-Dot-of-Happiness-Hanging-Ornaments-Outdoor-Holiday-and-Christmas-Hanging-Porch-Tree-Yard-Decorations-10-Pieces_23d84e4a-9aa0-4d3b-b2db-29db4169005b.c8d18c1ab39a5f191984dc6eb6e493c.jpg?v=1790357470
   Price: $39.99 USD
 - [Merriva™ Bloody Mary Polish Glass Christmas Tree](https://merriva.shop/products/bloody-mary-polish-glass-christmas-tree-ornament-drinks-alcohol-decoration): Shop the Bloody Mary Polish Glass Christmas Tree Ornament D by Merriva™. Elevate your seasonal celebration with premium craftsmanship, festive charm, and tim...
-  Updated: 2026-10-03T12:10:57Z
+  Updated: 2026-12-16T19:42:27Z
   Vendor: Merriva™
   Product Type: Christmas Ornaments
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0783/5539/8796/files/Bloody-Mary-Polish-Glass-Christmas-Tree-Ornament-Drinks-Alcohol-Decoration_5dd46583-9a67-469f-914d-42c851064546_1.bcd6992de0fe5effab7921437c45058a.jpg?v=1790357472
   Price: $44.95 USD
 - [Merriva™ Blow Mold Stacked Drums Christmas Decoration,](https://merriva.shop/products/blow-mold-stacked-drums-christmas-decoration-redgreengold-33-by-holiday-time): Shop the Blow Mold Stacked Drums Christmas Decoration, Red/ by Merriva™. Elevate your seasonal celebration with premium craftsmanship, festive charm, and tim...
-  Updated: 2026-10-03T12:10:57Z
+  Updated: 2026-12-16T19:42:27Z
   Vendor: Merriva™
   Product Type: Wreaths & Garlands
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0783/5539/8796/files/33IN-BM-STACK-DRUM_516869d2-a5ae-44f8-afc3-d77b1e4d14f1.939de2eab2c0f0b348ec0129fcf1fc92.jpg?v=1790357473
   Price: $52.96 USD
 - [Merriva™ Blue Rose Polish Pottery Cherry Red - Holiday Collection](https://merriva.shop/products/blue-rose-polish-pottery-cherry-red-bouquet-christmas-tree-luminary): Shop the Blue Rose Polish Pottery Cherry Red Bouquet Christ by Merriva™. Elevate your seasonal celebration with premium craftsmanship, festive charm, and tim...
-  Updated: 2026-10-03T12:10:58Z
+  Updated: 2026-12-16T19:42:27Z
   Vendor: Merriva™
   Product Type: Christmas Trees
   Availability: Available
@@ -466,7 +466,7 @@
     Image: https://cdn.shopify.com/s/files/1/0783/5539/8796/files/Blue-Rose-Polish-Pottery-Pinecone-Christmas-Tree-Luminary_b91d8e7f-b114-465e-9cfa-2832a6301edc.a45eae18aaa7b8a59f9a7645f5e3170d.jpg?v=1790357475
     Price: $51.50 USD
 - [Merriva™ Blue Rose Polish Pottery Green Christmas](https://merriva.shop/products/blue-rose-polish-pottery-green-christmas-tree-luminary): Shop the Blue Rose Polish Pottery Green Christmas Tree Lumi by Merriva™. Elevate your seasonal celebration with premium craftsmanship, festive charm, and tim...
-  Updated: 2026-10-03T12:10:58Z
+  Updated: 2026-12-16T19:42:28Z
   Vendor: Merriva™
   Product Type: Christmas Trees
   Availability: Available
@@ -481,56 +481,56 @@
     Availability: Available
     Price: $89.50 USD
 - [Merriva™ Boston Terrier Sitting Dog Blown Glass](https://merriva.shop/products/boston-terrier-sitting-dog-blown-glass-polish-christmas-ornament-tree-decoration): Shop the Boston Terrier Sitting Dog Blown Glass Polish Chri by Merriva™. Elevate your seasonal celebration with premium craftsmanship, festive charm, and tim...
-  Updated: 2026-10-03T12:10:58Z
+  Updated: 2026-12-16T19:42:28Z
   Vendor: Merriva™
   Product Type: Christmas Ornaments
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0783/5539/8796/files/Boston-Terrier-Sitting-Dog-Blown-Glass-Polish-Christmas-Ornament-Tree-Decoration_e8b033e3-5214-4f2f-b3c5-356abf5b26b9.cac37d22d9147fc736c78141151284f0.jpg?v=1790357479
   Price: $50.72 USD
 - [Merriva™ Brown and White Bulldog Dog Polish - Holiday Collection](https://merriva.shop/products/brown-and-white-bulldog-dog-polish-blown-glass-christmas-ornament-decoration): Shop the Brown and White Bulldog Dog Polish Blown Glass Chr by Merriva™. Elevate your seasonal celebration with premium craftsmanship, festive charm, and tim...
-  Updated: 2026-10-03T12:10:58Z
+  Updated: 2026-12-16T19:42:28Z
   Vendor: Merriva™
   Product Type: Christmas Ornaments
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0783/5539/8796/files/Brown-and-White-Bulldog-Dog-Polish-Blown-Glass-Christmas-Ornament-Decoration_c536e70b-49d6-4778-a32b-963c9f9d98a5.d4947f6e386ee28ce201abc7f12756ef.jpg?v=1790357481
   Price: $57.40 USD
 - [Merriva™ Cairn Terrier Standing Dog Blown Glass](https://merriva.shop/products/cairn-terrier-standing-dog-blown-glass-polish-christmas-ornament-decoration): Shop the Cairn Terrier Standing Dog Blown Glass Polish Chri by Merriva™. Elevate your seasonal celebration with premium craftsmanship, festive charm, and tim...
-  Updated: 2026-10-03T12:10:58Z
+  Updated: 2026-12-16T19:42:28Z
   Vendor: Merriva™
   Product Type: Christmas Ornaments
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0783/5539/8796/files/Cairn-Terrier-Standing-Dog-Blown-Glass-Polish-Christmas-Ornament-Decoration_2b8e519a-4cbc-4654-9a96-f04edadaf5f6.0b0340202a8454ade0787ea4639515f9.jpg?v=1790357482
   Price: $49.10 USD
 - [Merriva™ Carnival Pendulum Ride Display Animated Musical](https://merriva.shop/products/carnival-pendulum-ride-display-animated-musical-christmas-village-perfect-addition-to-your-christmas-indoor-decorations-holiday-collections): Shop the Carnival Pendulum Ride Display Animated Musical Ch by Merriva™. Elevate your seasonal celebration with premium craftsmanship, festive charm, and tim...
-  Updated: 2026-10-03T12:10:58Z
+  Updated: 2026-12-16T19:42:29Z
   Vendor: Merriva™
   Product Type: Holiday Tabletop & Figurines
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0783/5539/8796/files/Carnival-Pendulum-Ride-Display-Animated-Musical-Christmas-Village-Perfect-Addition-to-Your-Christmas-Indoor-Decorations-Holiday-Collections_7ef21cdc-c958-4212-b135-d6f8a2648614.b9a1e0.jpg?v=1790357484
   Price: $129.99 USD
 - [Merriva™ Cavalier King Charles Tri Color Dog - Holiday Collection](https://merriva.shop/products/cavalier-king-charles-tri-color-dog-polish-glass-christmas-ornament-decoration): Shop the Cavalier King Charles Tri Color Dog Polish Glass C by Merriva™. Elevate your seasonal celebration with premium craftsmanship, festive charm, and tim...
-  Updated: 2026-10-03T12:10:58Z
+  Updated: 2026-12-16T19:42:29Z
   Vendor: Merriva™
   Product Type: Christmas Ornaments
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0783/5539/8796/files/Cavalier-King-Charles-Tri-Color-Dog-Polish-Glass-Christmas-Ornament-Decoration_24847aa4-e5e4-43d9-b9b3-cccb05ca0b78.badfb58a1cf63f2cc4a998a35f20226a.jpg?v=1790357485
   Price: $54.95 USD
 - [Merriva™ Chanana 2026New Pre-Lit Artificial Christmas Hanging](https://merriva.shop/products/chanana-2026new-pre-lit-artificial-christmas-hanging-basket-outdoor-decoration-with-pine-red-berries-pinecones-festive-planter-led-lights-for-porch-front-door-home-garden-patio-lawn-2pc): Shop the Chanana 2026New Pre-Lit Artificial Christmas Hangi by Merriva™. Elevate your seasonal celebration with premium craftsmanship, festive charm, and tim...
-  Updated: 2026-10-03T12:10:59Z
+  Updated: 2026-12-16T19:42:29Z
   Vendor: Merriva™
   Product Type: Wreaths & Garlands
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0783/5539/8796/files/Chanana-2026New-Pre-Lit-Artificial-Christmas-Hanging-Basket-Outdoor-Decoration-Pine-Red-Berries-Pinecones-Festive-Planter-LED-Lights-Porch-Front-Door_2bb4165b-51a1-444e-b1d7-eef9bb1b0.jpg?v=1790357487
   Price: $31.99 USD
 - [Merriva™ Charlie Brown, Snoopy & The Lonely - Holiday Collection](https://merriva.shop/products/charlie-brown-snoopy-the-lonely-tree-lighted-outdoor-christmas-decoration-3pc-set): Shop the Charlie Brown, Snoopy & The Lonely Tree Lighted Ou by Merriva™. Elevate your seasonal celebration with premium craftsmanship, festive charm, and tim...
-  Updated: 2026-10-03T12:10:59Z
+  Updated: 2026-12-16T19:42:30Z
   Vendor: Merriva™
   Product Type: Christmas Ornaments
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0783/5539/8796/files/Charlie-Brown-Snoopy-The-Lonely-Tree-Lighted-Outdoor-Christmas-Decoration-3pc-Set_fbca8eb0-26ca-40e6-aeec-04ccf522a044.ea2604327113a51eaa7949ade0cf0f36.jpg?v=1790357489
   Price: $139.99 USD
 - [Merriva™ Christmas 3D Wine Glass Collection Gift](https://merriva.shop/products/christmas-3d-wine-glass-collection-gift-box-set-3d-santa-christmas-wine-glass-raised-holiday-goblet-with-snowflake-decor-festive-glassware-for-wine-cocktails-holiday-party-table-decor): Shop the Christmas 3D Wine Glass Collection Gift Box Set, 3 by Merriva™. Elevate your seasonal celebration with premium craftsmanship, festive charm, and tim...
-  Updated: 2026-10-03T12:10:59Z
+  Updated: 2026-12-16T19:42:30Z
   Vendor: Merriva™
   Product Type: Wreaths & Garlands
   Availability: Available
@@ -557,14 +557,14 @@
     Availability: Available
     Price: $69.99 USD
 - [Merriva™ Christmas Angel Tinsel Outdoor Lighted Holiday](https://merriva.shop/products/christmas-angel-tinsel-outdoor-lighted-holiday-display-lighted-angle-decoration-pre-lit-light-up-with-warm-led-light-embracing-angels-plug-in-christmas-decoration-for-indoor-outdoor): Shop the Christmas Angel Tinsel Outdoor Lighted Holiday Dis by Merriva™. Elevate your seasonal celebration with premium craftsmanship, festive charm, and tim...
-  Updated: 2026-10-03T12:10:59Z
+  Updated: 2026-12-16T19:42:30Z
   Vendor: Merriva™
   Product Type: Seasonal & Holiday Decorations
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0783/5539/8796/files/Christmas-Angel-Tinsel-Outdoor-Lighted-Holiday-Display-Lighted-Angle-Decoration-Pre-lit-Light-Warm-LED-Light-Embracing-Angels-Plug-in-Christmas-Decor_edc0138f-5cb2-49d3-b59a-daaef6c89.jpg?v=1790357493
   Price: $59.99 USD
 - [Merriva™ Christmas By Krebs 8" (200mm) Candy - Holiday Collection](https://merriva.shop/products/christmas-by-krebs-8-200mm-candy-red-ornament-commercial-shatterproof-uv-resistant-plastic-christmas-ball-decoration-candy-blue-12-inch-300mm): Shop the Christmas By Krebs 8" (200mm) Candy Red Ornament by Merriva™. Elevate your seasonal celebration with premium craftsmanship, festive charm, and timel...
-  Updated: 2026-10-03T12:10:59Z
+  Updated: 2026-12-16T19:42:30Z
   Vendor: Merriva™
   Product Type: Christmas Ornaments
   Availability: Available
@@ -654,7 +654,7 @@
     Image: https://cdn.shopify.com/s/files/1/0783/5539/8796/files/Christmas-By-Krebs-8-200mm-Candy-Red-Ornament-Commercial-Shatterproof-UV-Resistant-Plastic-Christmas-Ball-Decoration-Candy-Red-4-inch-100mm_3e2bf659-6d5f-4916-bbc4-ad4dc72cf313.d714bf.jpg?v=1790357495
     Price: $44.99 USD
 - [Merriva™ Christmas By Krebs Blown Glass Collectible](https://merriva.shop/products/christmas-by-krebs-blown-glass-collectible-tree-ornaments-4-34-rawhide-bone): Shop the Christmas By Krebs Blown Glass Collectible Tree Or by Merriva™. Elevate your seasonal celebration with premium craftsmanship, festive charm, and tim...
-  Updated: 2026-10-03T12:10:59Z
+  Updated: 2026-12-16T19:42:31Z
   Vendor: Merriva™
   Product Type: Christmas Trees
   Availability: Available
@@ -732,7 +732,7 @@
     Image: https://cdn.shopify.com/s/files/1/0783/5539/8796/files/Christmas-By-Krebs-Blown-Glass-Collectible-Tree-Ornaments-4-5-Hot-Sauce-Bottle_0d79c1a2-9484-46d8-bbf3-fab8af2b826a.233652649675f89cd9cefdba2b2f0cc5.jpg?v=1790357498
     Price: $17.99 USD
 - [Merriva™ Christmas By Krebs Made in The - Holiday Collection](https://merriva.shop/products/christmas-by-krebs-made-in-the-usa-designer-seamless-glass-christmas-ball-ornaments-2-58-67mm-8-pieces): Shop the Christmas By Krebs Made in The USA Designer Seamle by Merriva™. Elevate your seasonal celebration with premium craftsmanship, festive charm, and tim...
-  Updated: 2026-10-03T12:11:00Z
+  Updated: 2026-12-16T19:42:31Z
   Vendor: Merriva™
   Product Type: Christmas Ornaments
   Availability: Available
@@ -759,7 +759,7 @@
     Availability: Not Available
     Price: $136.56 USD
 - [Merriva™ Christmas By Krebs Ornament, Commercial Grade](https://merriva.shop/products/christmas-by-krebs-ornament-commercial-grade-indoor-and-outdoor-shatterproof-plastic-water-resistant-ball-ornament-decorations-gold-glitter-10-inch-250mm): Shop the Christmas By Krebs Ornament, Commercial Grade Indo by Merriva™. Elevate your seasonal celebration with premium craftsmanship, festive charm, and tim...
-  Updated: 2026-10-03T12:11:00Z
+  Updated: 2026-12-16T19:42:31Z
   Vendor: Merriva™
   Product Type: Christmas Ornaments
   Availability: Available
@@ -929,7 +929,7 @@
     Image: https://cdn.shopify.com/s/files/1/0783/5539/8796/files/Christmas-Krebs-Ornament-Commercial-Grade-Indoor-Outdoor-Shatterproof-Plastic-Water-Resistant-Ball-Ornament-Decorations-Gold-Glitter-10-inch-250mm_3b9a22f7-f812-473f-bf02-3c220f783c3f.jpg?v=1790357503
     Price: $44.99 USD
 - [Merriva™ Christmas By Krebs Ornament, Large Commercial](https://merriva.shop/products/christmas-by-krebs-ornament-large-commercial-grade-indoor-and-outdoor-shatterproof-plastic-uv-and-water-resistant-ball-ornament-decorations-shiny-azure-blue-10-inch-250mm): Shop the Christmas By Krebs Ornament, Large Commercial Grad by Merriva™. Elevate your seasonal celebration with premium craftsmanship, festive charm, and tim...
-  Updated: 2026-10-03T12:11:00Z
+  Updated: 2026-12-16T19:42:32Z
   Vendor: Merriva™
   Product Type: Christmas Ornaments
   Availability: Available
@@ -1135,42 +1135,42 @@
     Image: https://cdn.shopify.com/s/files/1/0783/5539/8796/files/Christmas-Krebs-Ornament-Large-Commercial-Grade-Indoor-Outdoor-Shatterproof-Plastic-UV-Water-Resistant-Ball-Ornament-Decorations-Velvet-Glamour-Pink_2590240e-5241-4448-ab03-7729bca93b.jpg?v=1790357507
     Price: $18.99 USD
 - [Merriva™ Christmas By Krebs Ornament, Large Commercial](https://merriva.shop/products/christmas-by-krebs-ornament-large-commercial-grade-indoor-and-outdoor-shatterproof-plastic-uv-and-water-resistant-ball-ornament-decorations-shiny-blarney-green-10-inch-250mm): Shop the Christmas By Krebs Ornament, Large Commercial Grad by Merriva™. Elevate your seasonal celebration with premium craftsmanship, festive charm, and tim...
-  Updated: 2026-10-03T12:11:00Z
+  Updated: 2026-12-16T19:42:32Z
   Vendor: Merriva™
   Product Type: Christmas Ornaments
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0783/5539/8796/files/Christmas-Krebs-Ornament-Large-Commercial-Grade-Indoor-Outdoor-Shatterproof-Plastic-UV-Water-Resistant-Ball-Ornament-Decorations-Shiny-Blarney-Green_86fd8314-f54d-4d32-ade9-083e25430b.jpg?v=1790357509
   Price: $34.99 USD
 - [Merriva™ Christmas Decoration for Outdoor, Golden Lighted](https://merriva.shop/products/christmas-decoration-for-outdoor-golden-lighted-christmas-deer-reindeer-family-set-3-pcs-christmas-ornament-with-280-warm-lights-for-yard-patio-garden-party-home-decor): Shop the Christmas Decoration for Outdoor, Golden Lighted C by Merriva™. Elevate your seasonal celebration with premium craftsmanship, festive charm, and tim...
-  Updated: 2026-10-03T12:11:00Z
+  Updated: 2026-12-16T19:42:32Z
   Vendor: Merriva™
   Product Type: Christmas Trees
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0783/5539/8796/files/Christmas-Decoration-for-Outdoor-Golden-Lighted-Christmas-Deer-Elk-Set-with-180-Warm-Lights-and-Red-Sleigh-for-Yard-Patio-Garden-Party-Decor_0954acfa-e44f-4074-ab84-fc31d00176e1.a24a9.jpg?v=1790357511
   Price: $99.99 USD
 - [Merriva™ Christmas Decorative Lantern with LED Flameless](https://merriva.shop/products/christmas-decorative-lantern-with-led-flameless-candle-holiday-greenery-black-metal-lantern-with-led-candle-lit-decorations-christmas-decor): Shop the Christmas Decorative Lantern with LED Flameless Ca by Merriva™. Elevate your seasonal celebration with premium craftsmanship, festive charm, and tim...
-  Updated: 2026-10-03T12:11:01Z
+  Updated: 2026-12-16T19:42:32Z
   Vendor: Merriva™
   Product Type: Seasonal & Holiday Decorations
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0783/5539/8796/files/Christmas-Decorative-Lantern-with-LED-Flameless-Candle-Holiday-Greenery-Black-Metal-Lantern-with-LED-Candle-Lit-Decorations-Christmas-Decor_5cf80ff6-6b55-4eb1-b62b-a39125291422.89270f.jpg?v=1790357512
   Price: $36.32 USD
 - [Merriva™ Christmas Digital Decoration on USB Includes](https://merriva.shop/products/christmas-digital-decoration-on-usb-includes-7-atmosfx-video-effects-for-christmas): Shop the Christmas Digital Decoration on USB Includes 7 Atm by Merriva™. Elevate your seasonal celebration with premium craftsmanship, festive charm, and tim...
-  Updated: 2026-10-03T12:11:01Z
+  Updated: 2026-12-16T19:42:33Z
   Vendor: Merriva™
   Product Type: Seasonal & Holiday Decorations
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0783/5539/8796/files/Christmas-Digital-Decoration-on-USB-Includes-7-AtmosFX-Video-Effects-for-Christmas_634d12e8-f7a8-44b7-b41c-3d9b0536f916.bb60571b40df433bafe5956332d746df.jpg?v=1790357514
   Price: $39.99 USD
 - [Merriva™ Christmas Dog Park Tabletop Display LED](https://merriva.shop/products/christmas-dog-park-tabletop-display-led-lighted-christmas-village-perfect-addition-to-your-christmas-indoor-decorations-holiday-collections): Shop the Christmas Dog Park Tabletop Display LED Lighted Ch by Merriva™. Elevate your seasonal celebration with premium craftsmanship, festive charm, and tim...
-  Updated: 2026-10-03T12:11:01Z
+  Updated: 2026-12-16T19:42:33Z
   Vendor: Merriva™
   Product Type: Holiday Tabletop & Figurines
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0783/5539/8796/files/Christmas-Dog-Park-Tabletop-Display-LED-Lighted-Christmas-Village-Perfect-Addition-to-Your-Christmas-Indoor-Decorations-Holiday-Collections_a72d161f-c434-4b13-b807-4504d5108cda.0fb076.jpg?v=1790357516
   Price: $39.99 USD
 - [Merriva™ Christmas Electric Climbing Santa with Music](https://merriva.shop/products/christmas-electric-climbing-santa-with-music-led-light-electric-climbing-ladder-santa-claus-doll-for-xmas-tree-decorations-hanging-christmas-ornaments-tree-decor-holiday-party-gift): Shop the Christmas Electric Climbing Santa with Music & LED by Merriva™. Elevate your seasonal celebration with premium craftsmanship, festive charm, and tim...
-  Updated: 2026-10-03T12:11:01Z
+  Updated: 2026-12-16T19:42:33Z
   Vendor: Merriva™
   Product Type: Christmas Trees
   Availability: Available
@@ -1188,105 +1188,105 @@
     Image: https://cdn.shopify.com/s/files/1/0783/5539/8796/files/Christmas-Electric-Climbing-Santa-Music-LED-Light-Electric-Climbing-Ladder-Santa-Claus-Doll-Xmas-Tree-Decorations-Hanging-Christmas-Ornaments-Tree-De_8755e095-fe2d-4f8d-b850-48e64534d.jpg?v=1790357517
     Price: $20.10 USD
 - [Merriva™ Christmas Ferris Wheel Animated Pre-lit Musical](https://merriva.shop/products/christmas-ferris-wheel-animated-pre-lit-musical-christmas-village-perfect-addition-to-your-carnival-christmas-decorations-snow-village-displays-11-in): Shop the Christmas Ferris Wheel Animated Pre-lit Musical Ch by Merriva™. Elevate your seasonal celebration with premium craftsmanship, festive charm, and tim...
-  Updated: 2026-10-03T12:11:01Z
+  Updated: 2026-12-16T19:42:33Z
   Vendor: Merriva™
   Product Type: Holiday Tabletop & Figurines
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0783/5539/8796/files/Christmas-Ferris-Wheel-Animated-Pre-lit-Musical-Christmas-Village-Perfect-addition-Carnival-Christmas-Decorations-Snow-Village-Displays-11_2292bd69-5dcd-4de5-a6d4-3524ae8b4c3f.3d289f7.jpg?v=1790357520
   Price: $104.99 USD
 - [Merriva™ Christmas Gnomes Decorations, Christmas Table Home](https://merriva.shop/products/christmas-gnomes-decorations-christmas-table-home-ornaments-for-holiday-party-gifts): Shop the Christmas Gnomes Decorations, Christmas Table Home by Merriva™. Elevate your seasonal celebration with premium craftsmanship, festive charm, and tim...
-  Updated: 2026-10-03T12:11:02Z
+  Updated: 2026-12-16T19:42:34Z
   Vendor: Merriva™
   Product Type: Christmas Ornaments
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0783/5539/8796/files/Christmas-Gnomes-Decorations-Christmas-Table-Home-Ornaments-for-Holiday-Party-Gifts_acf9f9f6-1d85-4cf1-9da0-13a4b0ffd818.bb7f9e33b4b26c34c42b26818c4a8caf.jpg?v=1790357521
   Price: $42.52 USD
 - [Merriva™ Christmas Gnomes Plush, 2 Pack Handmade](https://merriva.shop/products/christmas-gnomes-plush-2-pack-handmade-elf-santa-tomte-swedish-gnome-scandinavian-figurine-nordic-gnomes-plush-christmas-elf-doll-christmas-decoration-ornaments-for-home-decor-gift): Shop the Christmas Gnomes Plush, 2 Pack Handmade Elf Santa by Merriva™. Elevate your seasonal celebration with premium craftsmanship, festive charm, and time...
-  Updated: 2026-10-03T12:11:02Z
+  Updated: 2026-12-16T19:42:34Z
   Vendor: Merriva™
   Product Type: Wreaths & Garlands
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0783/5539/8796/files/Christmas-Gnomes-Plush-2-Pack-Handmade-Elf-Santa-Tomte-Swedish-Gnome-Scandinavian-Figurine-Nordic-Gnomes-Plush-Christmas-Elf-Doll-Christmas-Decoratio_2482f590-1f7c-428e-9d66-0ed51c47c.jpg?v=1790357523
   Price: $53.99 USD
 - [Merriva™ Christmas Nutcracker 5ft Pop upLighted Large](https://merriva.shop/products/christmas-nutcracker-5ft-pop-uplighted-large-holiday-decoration-w150-pre-lit-twinkling-led-lights-for-outdoor-indoor-redblack): Shop the Christmas Nutcracker 5ft Pop upLighted Large Holid by Merriva™. Elevate your seasonal celebration with premium craftsmanship, festive charm, and tim...
-  Updated: 2026-10-03T12:11:02Z
+  Updated: 2026-12-16T19:42:34Z
   Vendor: Merriva™
   Product Type: Holiday Tabletop & Figurines
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0783/5539/8796/files/Christmas-Nutcracker-5ft-Pop-upLighted-Large-Holiday-Decoration-w-150-Pre-Lit-Twinkling-LED-lights-for-Outdoor-Indoor-Red-Black_ddcb1846-9147-45e2-86f8-85da0449c786.ba77565b7922719bb2.jpg?v=1790357525
   Price: $109.99 USD
 - [Merriva™ Christmas Outdoor Lighted Holiday Display Tinsel](https://merriva.shop/products/christmas-outdoor-lighted-holiday-display-tinsel-puppy-dog-yard-decoration-pre-lit-led-warm-light-cute-puppy-with-christmas-hat-christmas-decoration-for-indoor-outdoor-holiday-decor): Shop the Christmas Outdoor Lighted Holiday Display Tinsel P by Merriva™. Elevate your seasonal celebration with premium craftsmanship, festive charm, and tim...
-  Updated: 2026-10-03T12:11:02Z
+  Updated: 2026-12-16T19:42:35Z
   Vendor: Merriva™
   Product Type: Seasonal & Holiday Decorations
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0783/5539/8796/files/Christmas-Outdoor-Lighted-Holiday-Display-Tinsel-Puppy-Dog-Yard-Decoration-Pre-lit-LED-Warm-Light-Cute-puppy-Christmas-Hat-Christmas-Decoration-Indoo_670fd029-8c8d-4502-ad74-d3619ba3b.jpg?v=1790357527
   Price: $32.99 USD
 - [Merriva™ Christmas Paradise Ornament Bundle Mega Set,](https://merriva.shop/products/christmas-paradise-ornament-bundle-mega-set-155-red-and-white-baubles-with-many-themes): Shop the Christmas Paradise Ornament Bundle Mega Set, 155 R by Merriva™. Elevate your seasonal celebration with premium craftsmanship, festive charm, and tim...
-  Updated: 2026-10-03T12:11:02Z
+  Updated: 2026-12-16T19:42:35Z
   Vendor: Merriva™
   Product Type: Christmas Ornaments
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0783/5539/8796/files/Christmas-Paradise-Ornament-Bundle-Mega-Set-155-Red-and-White-Baubles-with-Many-Themes_39bcc191-e4c6-4619-b69c-49366341d727.00282d97083b5c3de0d6f72d20c8cd73.jpg?v=1790357529
   Price: $63.20 USD
 - [Merriva™ Christmas Stockings GEX 21" 2025 Embroidered](https://merriva.shop/products/christmas-stockings-gex-21-2025-embroidered-linen-applique-burlap-fireplace-hanging-christmas-ornament-for-family-decorations-holiday-xmas-gift-new-6-pack): Shop the Christmas Stockings GEX 21" 2025 Embroidered Linen by Merriva™. Elevate your seasonal celebration with premium craftsmanship, festive charm, and tim...
-  Updated: 2026-10-03T12:11:02Z
+  Updated: 2026-12-16T19:42:35Z
   Vendor: Merriva™
   Product Type: Christmas Trees
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0783/5539/8796/files/Christmas-Stockings-GEX-21-2024-Embroidered-Linen-Applique-Burlap-Fireplace-Hanging-Christmas-Ornament-Family-Decorations-Holiday-Xmas-Gift-New-6-Pac_8cd64c4c-e8f8-4aed-8b9d-6a610d6fd.jpg?v=1790357534
   Price: $32.99 USD
 - [Merriva™ Christmas Tree Decoration Hat, Big Red](https://merriva.shop/products/christmas-tree-decoration-hat-big-red-hat-decoration-hat-family-christmas-holiday-winter-decoration-with-lights): Shop the Christmas Tree Decoration Hat, Big Red Hat Decorat by Merriva™. Elevate your seasonal celebration with premium craftsmanship, festive charm, and tim...
-  Updated: 2026-10-03T12:11:03Z
+  Updated: 2026-12-16T19:42:36Z
   Vendor: Merriva™
   Product Type: Christmas Trees
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0783/5539/8796/files/Christmas-Tree-Decoration-Hat-Big-Red-Hat-Decoration-Hat-Family-Christmas-Holiday-Winter-Decoration-With-Lights_e541fd9b-5b68-4e77-a1a8-ebc27142c7c7.24a871d452360b3120590bb5c21ab7b2.jpg?v=1790357536
   Price: $35.99 USD
 - [Merriva™ Christmas Tree - Ornaments Cardinal - Holiday Collection](https://merriva.shop/products/christmas-tree-ornaments-cardinal): Shop the Christmas Tree - Ornaments Cardinal by Merriva™. Elevate your seasonal celebration with premium craftsmanship, festive charm, and timeless holiday s...
-  Updated: 2026-10-03T12:11:03Z
+  Updated: 2026-12-16T19:42:36Z
   Vendor: Merriva™
   Product Type: Christmas Ornaments
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0783/5539/8796/files/Spode-Cardinal-Ceramic-Christmas-Ornament_c6025957-bd06-438f-a487-5767101d49f2.eaff13a01b5852f6ce5f084b285031d3.png?v=1790357538
   Price: $45.00 USD
 - [Merriva™ Christmas Village-Christmas Village Ice Skating Scene](https://merriva.shop/products/christmas-village-christmas-village-ice-skating-scene-decor-with-led-lights-festive-tabletop-decoration-featuring-skaters-snowman-trees-ideal-for-indoor-holiday-decor-christmas-electric-decor): Shop the Christmas Village-Christmas Village Ice Skating Sc by Merriva™. Elevate your seasonal celebration with premium craftsmanship, festive charm, and tim...
-  Updated: 2026-10-03T12:11:03Z
+  Updated: 2026-12-16T19:42:36Z
   Vendor: Merriva™
   Product Type: Holiday Tabletop & Figurines
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0783/5539/8796/files/Christmas-Village-Ice-Skating-Scene-Decor-LED-Lights-Festive-Tabletop-Decoration-Featuring-Skaters-Snowman-Trees-Ideal-Indoor-Holiday-Decor-Christmas_b9dcaefd-b28b-4898-80d5-d74af5e30.jpg?v=1790357540
   Price: $52.99 USD
 - [Merriva™ Christmas Village-Christmas Village Skating House Figuri](https://merriva.shop/products/christmas-village-christmas-village-skating-house-figurines-christmas-skiing-decor-christmas-home-decoration-snow-globe-multicolor-lighted-with-music-x-large): Shop the Christmas Village-Christmas Village Skating House by Merriva™. Elevate your seasonal celebration with premium craftsmanship, festive charm, and time...
-  Updated: 2026-10-03T12:11:03Z
+  Updated: 2026-12-16T19:42:36Z
   Vendor: Merriva™
   Product Type: Holiday Tabletop & Figurines
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0783/5539/8796/files/Christmas-Village-Christmas-Village-Skating-House-Figurines-Christmas-Skiing-Decor-Christmas-Home-Decoration-Snow-Globe-Multicolor-Lighted-Music-X-La_ef98c0ba-1553-4d59-afe4-4d94a8d82.jpg?v=1790357541
   Price: $42.55 USD
 - [Merriva™ Christmas Village Decor with Rotating Santa](https://merriva.shop/products/christmas-village-decor-with-rotating-santa-reindeer-led-lighting-house-crafts-decoration-for-home-holiday-christmas-decoration): Shop the Christmas Village Decor with Rotating Santa & Rein by Merriva™. Elevate your seasonal celebration with premium craftsmanship, festive charm, and tim...
-  Updated: 2026-10-03T12:11:03Z
+  Updated: 2026-12-16T19:42:37Z
   Vendor: Merriva™
   Product Type: Holiday Tabletop & Figurines
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0783/5539/8796/files/Christmas-Village-Decor-with-Rotating-Santa-Reindeer-LED-Lighting-House-Crafts-Decoration-for-Home-Holiday-Christmas-Decoration_4dab6a55-df41-464b-b755-82187333f75a.acded1e0c5735e2132.jpg?v=1790357543
   Price: $49.99 USD
 - [Merriva™ Christmas Village Log Cabin Tabletop Display](https://merriva.shop/products/christmas-village-log-cabin-tabletop-display-pre-lit-led-musical-snow-village-perfect-addition-to-your-christmas-indoor-decorations-holiday-collections): Shop the Christmas Village Log Cabin Tabletop Display Pre-l by Merriva™. Elevate your seasonal celebration with premium craftsmanship, festive charm, and tim...
-  Updated: 2026-10-03T12:11:03Z
+  Updated: 2026-12-16T19:42:37Z
   Vendor: Merriva™
   Product Type: Holiday Tabletop & Figurines
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0783/5539/8796/files/Christmas-Village-Log-Cabin-Tabletop-Display-Pre-lit-LED-Musical-Snow-Village-Perfect-Addition-Christmas-Indoor-Decorations-Holiday-Collections_43744c14-3c4c-43c9-8057-b310e6bc29a9.25.jpg?v=1790357545
   Price: $99.99 USD
 - [Merriva™ Christmas Village Tabletop RV Camper Pre-lit](https://merriva.shop/products/christmas-village-tabletop-rv-camper-pre-lit-winter-snow-village-perfect-addition-to-your-christmas-indoor-home-decorations-great-centerpiece-for-your-collection): Shop the Christmas Village Tabletop RV Camper Pre-lit Winte by Merriva™. Elevate your seasonal celebration with premium craftsmanship, festive charm, and tim...
-  Updated: 2026-10-03T12:11:03Z
+  Updated: 2026-12-16T19:42:37Z
   Vendor: Merriva™
   Product Type: Holiday Tabletop & Figurines
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0783/5539/8796/files/Christmas-Village-Tabletop-RV-Camper-Pre-lit-Winter-Snow-Village-Perfect-Addition-Christmas-Indoor-Home-Decorations-Great-Centerpiece-Collection_435c870a-9b38-4b6e-94a3-fa8ccc837c01.f.jpg?v=1790357546
   Price: $34.99 USD
 - [Merriva™ ! 8" Christmas Blow Molds Santa - Holiday Collection](https://merriva.shop/products/-8-christmas-blow-molds-santa-candy-bowl-christmas-decorations-indoor-outdoor-santa-claus-figurines): Shop the ! 8" Christmas Blow Molds Santa Candy Bowl, Christ by Merriva™. Elevate your seasonal celebration with premium craftsmanship, festive charm, and tim...
-  Updated: 2026-10-03T12:11:04Z
+  Updated: 2026-12-16T19:42:38Z
   Vendor: Merriva™
   Product Type: Holiday Lights & Displays
   Availability: Available
@@ -1352,7 +1352,7 @@
     Image: https://cdn.shopify.com/s/files/1/0783/5539/8796/files/-10-Santa-Bust-Christmas-Decoration-Indoor-Outdoor-Christmas-Decorations-Red-an-White-Holiday-Statue-for-Xmas-Gift_e0e9510f-09db-46f7-8ae8-263db446690e.e613d0f8252c2d928ed06c.jpg?v=1790357548
     Price: $22.99 USD
 - [Merriva™ ! Christmas Rattan Snowman with Bow,](https://merriva.shop/products/-christmas-rattan-snowman-with-bow-christmas-winter-farmhouse-decor-gift-14): Shop the ! Christmas Rattan Snowman with Bow, Christmas Win by Merriva™. Elevate your seasonal celebration with premium craftsmanship, festive charm, and tim...
-  Updated: 2026-10-03T12:11:04Z
+  Updated: 2026-12-16T19:42:38Z
   Vendor: Merriva™
   Product Type: Wreaths & Garlands
   Availability: Available
@@ -1366,7 +1366,7 @@
     Image: https://cdn.shopify.com/s/files/1/0783/5539/8796/files/-Christmas-Rattan-Snowman-with-Bow-Christmas-Winter-Farmhouse-Decor-Gift-14_ffddd6f8-6b71-42b8-be91-953b5dce819d.d5922b69a436cfcde2dec83467c0bcd0.jpg?v=1790357551
     Price: $31.44 USD
 - [Merriva™ 2 Pack Lighted Artificial Christmas Urn](https://merriva.shop/products/coollooc-2-pack-lighted-artificial-christmas-urn-filler-battery-operated-pre-lit-xmas-pine-trees-tripod-stake-and-20-led-lights-holiday-porch-decorations-for-porch-yard-gardenb): Shop the 2 Pack Lighted Artificial Christmas Urn Filler, Ba by Merriva™. Elevate your seasonal celebration with premium craftsmanship, festive charm, and tim...
-  Updated: 2026-11-03T12:39:52Z
+  Updated: 2026-12-16T19:42:38Z
   Vendor: Merriva™
   Product Type: Christmas Trees
   Availability: Available
@@ -1380,7 +1380,7 @@
     Image: https://cdn.shopify.com/s/files/1/0783/5539/8796/files/Coollooc-2-Pack-Lighted-Artificial-Christmas-Urn-Filler-Battery-Operated-Pre-lit-Xmas-Pine-Trees-Tripod-Stake-20-LED-Lights-Holiday-Porch-Decorations_363d66e9-6be4-42b8-a126-15f346888.jpg?v=1790357552
     Price: $28.88 USD
 - [Merriva™ 1 PCS 5 FT Lighted Nutcracker - Holiday Collection](https://merriva.shop/products/costway-1-pcs-5-ft-lighted-nutcracker-soldier-outdoor-christmas-decoration-with-glitter-sword): Shop the 1 PCS 5 FT Lighted Nutcracker Soldier Outdoor Chri by Merriva™. Elevate your seasonal celebration with premium craftsmanship, festive charm, and tim...
-  Updated: 2026-10-03T12:11:04Z
+  Updated: 2026-12-16T19:42:38Z
   Vendor: Merriva™
   Product Type: Holiday Tabletop & Figurines
   Availability: Available
@@ -1392,42 +1392,42 @@
     Availability: Available
     Price: $209.99 USD
 - [Merriva™ 4.2 FT Pre-Lit Snowman & Redbirds - Holiday Collection](https://merriva.shop/products/costway-4-2-ft-pre-lit-snowman-redbirds-christmas-decoration-with-led-lights-holiday): Shop the 4.2 FT Pre-Lit Snowman & Redbirds Christmas Decora by Merriva™. Elevate your seasonal celebration with premium craftsmanship, festive charm, and tim...
-  Updated: 2026-10-03T12:11:04Z
+  Updated: 2026-12-16T19:42:39Z
   Vendor: Merriva™
   Product Type: Christmas Ornaments
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0783/5539/8796/files/Costway-4-2-FT-Pre-Lit-Snowman-Redbirds-Christmas-Decoration-with-LED-Lights-Holiday_3ed42235-de78-4ab3-acbc-540a9d849c2c.f99709e2ab4ced3c0be2fc96433b75a4.jpg?v=1790357556
   Price: $75.99 USD
 - [Merriva™ 4pcs Pre-lit Christmas Decoration Set w/](https://merriva.shop/products/costway-4pcs-pre-lit-christmas-decoration-set-w-garland-wreath-entrance-trees): Shop the 4pcs Pre-lit Christmas Decoration Set w/ Garland W by Merriva™. Elevate your seasonal celebration with premium craftsmanship, festive charm, and tim...
-  Updated: 2026-10-03T12:11:04Z
+  Updated: 2026-12-16T19:42:39Z
   Vendor: Merriva™
   Product Type: Christmas Trees
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0783/5539/8796/files/Costway-4pcs-Pre-lit-Christmas-Decoration-Set-w-Garland-Wreath-Entrance-Trees_ef24705e-a336-422a-ba3c-f907a8ee08e5.7ace4615680db1730ceb90035ee9dbfd.jpg?v=1790357558
   Price: $94.99 USD
 - [Merriva™ 7 ft Pre-Lit Decoration Tree for - Holiday Collection](https://merriva.shop/products/costway-7-ft-pre-lit-decoration-tree-for-christmas-halloween-hinged-black): Shop the 7 ft Pre-Lit Decoration Tree for Christmas Hallowe by Merriva™. Elevate your seasonal celebration with premium craftsmanship, festive charm, and tim...
-  Updated: 2026-10-03T12:11:05Z
+  Updated: 2026-12-16T19:42:39Z
   Vendor: Merriva™
   Product Type: Christmas Trees
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0783/5539/8796/files/Costway-7ft-Pre-lit-PVC-Christmas-Tree-Black-w-500-Purple-LED-Lights_9d7e73be-eca8-46f5-99cb-76bd44ee2be0.b8adf2c9c9b715aa520a5eec920d053e.jpg?v=1790357560
   Price: $119.99 USD
 - [Merriva™ Lighted Christmas Decoration Penguins Igloo 170](https://merriva.shop/products/costway-lighted-christmas-decoration-penguins-igloo-170-white-led-lights-for-home-lawn): Shop the Lighted Christmas Decoration Penguins Igloo 170 Wh by Merriva™. Elevate your seasonal celebration with premium craftsmanship, festive charm, and tim...
-  Updated: 2026-10-03T12:11:05Z
+  Updated: 2026-12-16T19:42:40Z
   Vendor: Merriva™
   Product Type: Wreaths & Garlands
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0783/5539/8796/files/Costway-Lighted-Christmas-Decoration-Penguins-Igloo-170-White-LED-Lights-for-Home-Lawn_40d1c4c8-464f-4566-9ca0-56e50dbce8ad.7a8ed7a92644150e859fd96cbc1b35d0.jpg?v=1790357562
   Price: $129.99 USD
 - [Merriva™ Creative Co-Op Embossed Beige and Cream](https://merriva.shop/products/creative-co-op-embossed-beige-and-cream-ball-72-inch-mercury-glass-christmas-ornament-garland): Shop the Creative Co-Op Embossed Beige and Cream Ball 72 in by Merriva™. Elevate your seasonal celebration with premium craftsmanship, festive charm, and tim...
-  Updated: 2026-10-03T12:11:05Z
+  Updated: 2026-12-16T19:42:40Z
   Vendor: Merriva™
   Product Type: Christmas Trees
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0783/5539/8796/files/Creative-Co-Op-Embossed-Beige-and-Cream-Ball-72-inch-Mercury-Glass-Christmas-Ornament-Garland_dd9302d6-107c-4f8b-9db3-6f9bbec07444.15d48a0aa1aa173c87132870019aab7a.jpg?v=1790357564
   Price: $40.95 USD
 - [Merriva™ Crystal Christmas Ornaments, 24 Pcs Glass](https://merriva.shop/products/crystal-christmas-ornaments-24-pcs-glass-prism-ball-crystal-xmas-tree-ornaments-hanging-ornament-ball-for-xmas-tree-bridal-wedding-birthday-party-decor12-white-12-multi-color): Shop the Crystal Christmas Ornaments, 24 Pcs Glass Prism Ba by Merriva™. Elevate your seasonal celebration with premium craftsmanship, festive charm, and tim...
-  Updated: 2026-10-03T12:11:05Z
+  Updated: 2026-12-16T19:42:40Z
   Vendor: Merriva™
   Product Type: Christmas Trees
   Availability: Available
@@ -1445,7 +1445,7 @@
     Image: https://cdn.shopify.com/s/files/1/0783/5539/8796/files/12-Pcs-Christmas-Crystal-Ball-Ornaments-Mini-Colorful-Glass-Prism-Balls-Hanging-Crystal-Balls-Xmas-Tree-Decorations-Crystal-Ornament-Balls-Christmas_3b22d60b-fb09-4447-b6dd-472e6a98ae.jpg?v=1790357566
     Price: $16.99 USD
 - [Merriva™ CZBZ Outdoor Christmas Yard Decorations, 3PCS](https://merriva.shop/products/czbz-outdoor-christmas-yard-decorations-3pcs-square-abs-plastic-rack-garden-festive-decoration-led-60-light-warm-light-cotton-thread-powder-gift-box-for-xmas-outdoor-holiday-indoor-decor): Shop the CZBZ Outdoor Christmas Yard Decorations, 3PCS Squa by Merriva™. Elevate your seasonal celebration with premium craftsmanship, festive charm, and tim...
-  Updated: 2026-10-03T12:11:05Z
+  Updated: 2026-12-16T19:42:41Z
   Vendor: Merriva™
   Product Type: Wreaths & Garlands
   Availability: Available
@@ -1601,21 +1601,21 @@
     Availability: Available
     Price: $88.99 USD
 - [Merriva™ Java Joe Merman Christmas Holiday Ornament](https://merriva.shop/products/december-diamonds-java-joe-merman-christmas-holiday-ornament): Shop the Java Joe Merman Christmas Holiday Ornament by Merriva™. Elevate your seasonal celebration with premium craftsmanship, festive charm, and timeless ho...
-  Updated: 2026-10-03T12:11:06Z
+  Updated: 2026-12-16T19:42:41Z
   Vendor: Merriva™
   Product Type: Christmas Ornaments
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0783/5539/8796/files/December-Diamonds-Java-Joe-Merman-Coffee-Barista-Christmas-Ornament-5555077-New_7e7303d6-4fc5-44ef-939d-e4b1e84d3da8.d883abad38fdbc330fb7a8fcf336e232.jpg?v=1790357571
   Price: $38.99 USD
 - [Merriva™ Whos Your Daddy Merman Christmas Holiday](https://merriva.shop/products/december-diamonds-whos-your-daddy-merman-christmas-holiday-ornament): Shop the Whos Your Daddy Merman Christmas Holiday Ornament by Merriva™. Elevate your seasonal celebration with premium craftsmanship, festive charm, and time...
-  Updated: 2026-10-03T12:11:06Z
+  Updated: 2026-12-16T19:42:41Z
   Vendor: Merriva™
   Product Type: Christmas Ornaments
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0783/5539/8796/files/December-Diamonds-Whos-Your-Daddy-Merman-Christmas-Holiday-Ornament_a5c8874c-ec32-4a6c-8843-7de25e3a07c3.6b2b223255b8a1d3bc672049b8687b80.jpg?v=1790357572
   Price: $38.99 USD
 - [Merriva™ DEORAB Outdoor Christmas Lighted Snowman Decorations](https://merriva.shop/products/deorab-outdoor-christmas-lighted-snowman-decorations-2d-3-piece-holiday-garden-lawn-yard-light-up-xmas-decor-70led-lights): Shop the DEORAB Outdoor Christmas Lighted Snowman Decoratio by Merriva™. Elevate your seasonal celebration with premium craftsmanship, festive charm, and tim...
-  Updated: 2026-10-03T12:11:06Z
+  Updated: 2026-12-16T19:42:41Z
   Vendor: Merriva™
   Product Type: Seasonal & Holiday Decorations
   Availability: Available
@@ -1633,49 +1633,49 @@
     Image: https://cdn.shopify.com/s/files/1/0783/5539/8796/files/DEORAB-Outdoor-Christmas-Snowman-Decorations-2D-3-Piece-Holiday-Garden-Lawn-Yard-Lighted-Decor-70LED-Lights_2923d128-ebd0-4cec-a429-b2882cdc599b.61b1c4ef995cfd7e2e7cd72174212691.jpg?v=1790357574
     Price: $47.69 USD
 - [Merriva™ Dextrus 6ft Pre-Lit Flocked Natural Drooping](https://merriva.shop/products/dextrus-6ft-pre-lit-flocked-natural-drooping-pampas-christmas-tree-with-30-feathers-holiday-decoration-christmas-tree-with-355-branch-tips-and-400-lights-for-home-office-and-party-decor): Shop the Dextrus 6ft Pre-Lit Flocked Natural Drooping Pampa by Merriva™. Elevate your seasonal celebration with premium craftsmanship, festive charm, and tim...
-  Updated: 2026-10-03T12:11:06Z
+  Updated: 2026-12-16T19:42:42Z
   Vendor: Merriva™
   Product Type: Christmas Trees
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0783/5539/8796/files/Dextrus-6ft-Pre-Lit-Flocked-Natural-Drooping-Pampas-Christmas-Tree-30-Feathers-Holiday-Decoration-Christmas-Tree-355-Branch-Tips-400-Lights-Home-Offi_9453dc3c-ffcd-48d1-8e2f-7308d0eee.jpg?v=1790357576
   Price: $79.99 USD
 - [Merriva™ D-FantiX Gnome Christmas Tree Topper, Large](https://merriva.shop/products/d-fantix-gnome-christmas-tree-topper-large-swedish-tomte-gnome-christmas-ornaments-santa-gnomes-plush-scandinavian-christmas-decorations-holiday-home-decor): Shop the D-FantiX Gnome Christmas Tree Topper, Large Swedis by Merriva™. Elevate your seasonal celebration with premium craftsmanship, festive charm, and tim...
-  Updated: 2026-10-03T12:11:06Z
+  Updated: 2026-12-16T19:42:42Z
   Vendor: Merriva™
   Product Type: Christmas Ornaments
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0783/5539/8796/files/D-FantiX-Gnome-Christmas-Tree-Topper-Large-Swedish-Tomte-Gnome-Christmas-Ornaments-Santa-Gnomes-Plush-Scandinavian-Christmas-Decorations-Holiday-Home_af96c93c-8ce2-4d5a-a542-cae238d54.jpg?v=1790357578
   Price: $32.99 USD
 - [Merriva™ Avengers Christmas Ornament 8pc Custom Set](https://merriva.shop/products/disney-avengers-christmas-ornament-8pc-custom-set-marvel-holiday): Shop the Avengers Christmas Ornament 8pc Custom Set - Marve by Merriva™. Elevate your seasonal celebration with premium craftsmanship, festive charm, and tim...
-  Updated: 2026-10-03T12:11:06Z
+  Updated: 2026-12-16T19:42:42Z
   Vendor: Merriva™
   Product Type: Christmas Ornaments
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0783/5539/8796/files/Disney-Avengers-Christmas-Ornament-8pc-Custom-Set-Marvel-Holiday_6f263b41-7640-479e-a890-c21c971a6a5a.e0fa5fc220cdc651f6f545a93f1b20cb.jpg?v=1790357580
   Price: $46.71 USD
 - [Merriva™ Parks Cheshire Cat Christmas Card Sketchbook](https://merriva.shop/products/disney-parks-cheshire-cat-christmas-card-sketchbook-christmas-ornament-new-w-tag): Shop the Parks Cheshire Cat Christmas Card Sketchbook Chris by Merriva™. Elevate your seasonal celebration with premium craftsmanship, festive charm, and tim...
-  Updated: 2026-10-03T12:11:07Z
+  Updated: 2026-12-16T19:42:43Z
   Vendor: Merriva™
   Product Type: Christmas Ornaments
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0783/5539/8796/files/Disney-Parks-Cheshire-Cat-Christmas-Card-Sketchbook-Christmas-Ornament-New-w-Tag_90b91a35-7fe4-4712-8fc4-6ca92eb4cdca.b562bf297ee710c576d0e882813f653b.jpg?v=1790357582
   Price: $32.23 USD
 - [Merriva™ Parks Tinker Bell Living Magic Sketchbook](https://merriva.shop/products/disney-parks-tinker-bell-living-magic-sketchbook-christmas-ornament-peter-pan): Shop the Parks Tinker Bell Living Magic Sketchbook Christma by Merriva™. Elevate your seasonal celebration with premium craftsmanship, festive charm, and tim...
-  Updated: 2026-10-03T12:11:07Z
+  Updated: 2026-12-16T19:42:43Z
   Vendor: Merriva™
   Product Type: Christmas Ornaments
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0783/5539/8796/files/Disney-Parks-Tinker-Bell-Living-Magic-Sketchbook-Christmas-Ornament-Peter-Pan_93a0b0c3-b24a-4ac0-8623-a474faedaa1a.17e045fefb3b97786b0a587ffd376334.jpg?v=1790357584
   Price: $42.23 USD
 - [Merriva™ Sketchbook Woody Buzz Toy Story Singing](https://merriva.shop/products/disney-sketchbook-woody-buzz-toy-story-singing-christmas-ornament-new-with-tag): Shop the Sketchbook Woody Buzz Toy Story Singing Christmas by Merriva™. Elevate your seasonal celebration with premium craftsmanship, festive charm, and time...
-  Updated: 2026-10-03T12:11:07Z
+  Updated: 2026-12-16T19:42:43Z
   Vendor: Merriva™
   Product Type: Christmas Ornaments
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0783/5539/8796/files/Disney-Sketchbook-Woody-Buzz-Toy-Story-Singing-Christmas-Ornament-New-With-Tag_180cc0fe-3ff8-4c20-a6f9-4e647b062ea2.04baefc1689e7f005aec6a8fef1ef0fc.jpg?v=1790357586
   Price: $44.99 USD
 - [Merriva™ 6' Green Cypress Artificial Christmas Tree,](https://merriva.shop/products/dr-planzen-6-green-cypress-artificial-christmas-tree-pencil-xmas-tree-with-foldable-metal-stand-easy-assembly-indoor-large-room-holiday-decor): Shop the 6' Green Cypress Artificial Christmas Tree, Pencil by Merriva™. Elevate your seasonal celebration with premium craftsmanship, festive charm, and tim...
-  Updated: 2026-10-03T12:11:07Z
+  Updated: 2026-12-16T19:42:44Z
   Vendor: Merriva™
   Product Type: Christmas Trees
   Availability: Available
@@ -1699,7 +1699,7 @@
     Availability: Available
     Price: $76.00 USD
 - [Merriva™ 7.5' Pre-Lit Green Cypress Artificial Christmas](https://merriva.shop/products/dr-planzen-7-5-pre-lit-green-cypress-artificial-christmas-tree-with-500-warm-white-twinkle-led-lights-full-bodied-xmas-tree-with-metal-stand-indoor-holiday-decoration): Shop the 7.5' Pre-Lit Green Cypress Artificial Christmas Tr by Merriva™. Elevate your seasonal celebration with premium craftsmanship, festive charm, and tim...
-  Updated: 2026-10-03T12:11:07Z
+  Updated: 2026-12-16T19:42:44Z
   Vendor: Merriva™
   Product Type: Christmas Tree Accessories
   Availability: Available
@@ -1720,49 +1720,49 @@
     Availability: Not Available
     Price: $69.99 USD
 - [Merriva™ Elf On The Shelf Boy with - Holiday Collection](https://merriva.shop/products/elf-on-the-shelf-boy-with-customizable-christmas-sweater-set-blue-eyed-boy-elf-w-book-sweater-and-five-festive-holiday-outfit-decorations): Shop the Elf On The Shelf Boy with Customizable Christmas S by Merriva™. Elevate your seasonal celebration with premium craftsmanship, festive charm, and tim...
-  Updated: 2026-10-03T12:11:07Z
+  Updated: 2026-12-16T19:42:44Z
   Vendor: Merriva™
   Product Type: Holiday Stockings
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0783/5539/8796/files/Elf-On-The-Shelf-Boy-with-Customizable-Christmas-Sweater-Set-Blue-Eyed-Boy-Elf-w-Book-Sweater-and-Five-Festive-Holiday-Outfit-Decorations_63e6eca0-2d95-44f3-8a0c-ebd78e17412e.2be865c2.jpg?v=1790357592
   Price: $47.95 USD
 - [Merriva™ Extendable Santa Claus Doll, Christmas Decoration,](https://merriva.shop/products/extendable-santa-claus-doll-christmas-decoration-holiday-atmosphere-ornament-christmas-scene-decor-prop): Shop the Extendable Santa Claus Doll, Christmas Decoration by Merriva™. Elevate your seasonal celebration with premium craftsmanship, festive charm, and time...
-  Updated: 2026-10-03T12:11:08Z
+  Updated: 2026-12-16T19:42:44Z
   Vendor: Merriva™
   Product Type: Christmas Ornaments
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0783/5539/8796/files/Extendable-Santa-Claus-Doll-Christmas-Decoration-Holiday-Atmosphere-Ornament-Christmas-Scene-Decor-Prop_3c43b9e6-5c1a-4485-9e2f-248525304332.dd699a946761bfc93c0b2dd8c14a9fbc.jpg?v=1790357593
   Price: $36.99 USD
 - [Merriva™ Fair Grand Ferris Wheel Musical Christmas](https://merriva.shop/products/fair-grand-ferris-wheel-musical-christmas-decoration-with-led-lights-christmas-gifts-glowing-music-ferris-wheel-15-inch): Shop the Fair Grand Ferris Wheel Musical Christmas Decorati by Merriva™. Elevate your seasonal celebration with premium craftsmanship, festive charm, and tim...
-  Updated: 2026-10-03T12:11:08Z
+  Updated: 2026-12-16T19:42:45Z
   Vendor: Merriva™
   Product Type: Seasonal & Holiday Decorations
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0783/5539/8796/files/Fair-Grand-Ferris-Wheel-Musical-Christmas-Decoration-with-LED-Lights-Christmas-Gifts-Glowing-Music-Ferris-Wheel-15-Inch_a1687ae7-fd6e-4e1d-bc9b-3c0d65026c7d.8231e58cc10fafd97b92a74270.jpg?v=1790357595
   Price: $52.79 USD
 - [Merriva™ 2Pcs 9 FT Artificial Cedar Garlands,](https://merriva.shop/products/fakcoji-2pcs-9-ft-artificial-cedar-garlands-real-touch-winter-cedar-pine-garland-green-artificial-greenery-garland-for-table-mantle-wall-indoor-outdoor-christmas-decorations): Shop the 2Pcs 9 FT Artificial Cedar Garlands, Real Touch Wi by Merriva™. Elevate your seasonal celebration with premium craftsmanship, festive charm, and tim...
-  Updated: 2026-10-03T12:11:08Z
+  Updated: 2026-12-16T19:42:45Z
   Vendor: Merriva™
   Product Type: Christmas Trees
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0783/5539/8796/files/2Pcs-9-FT-Artificial-Cedar-Garlands-Real-Touch-Winter-Cedar-Pine-Garland-Green-Artificial-Greenery-Garland-Table-Mantle-Wall-Indoor-Outdoor-Christmas_265e9d9b-ede1-4b8d-9d31-b2164d81d.jpg?v=1790357596
   Price: $59.39 USD
 - [Merriva™ Fennel Polish Glass Christmas Ornament Food](https://merriva.shop/products/fennel-polish-glass-christmas-ornament-food-herb-vegetable-decoration-set-of-2): Shop the Fennel Polish Glass Christmas Ornament Food Herb V by Merriva™. Elevate your seasonal celebration with premium craftsmanship, festive charm, and tim...
-  Updated: 2026-10-03T12:11:08Z
+  Updated: 2026-12-16T19:42:45Z
   Vendor: Merriva™
   Product Type: Christmas Ornaments
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0783/5539/8796/files/Fennel-Polish-Glass-Christmas-Ornament-Food-Herb-Vegetable-Decoration-Set-of-2_38e45da2-b909-482e-ac6c-4c66d9be6c2c.ab4a060ca2d6a3d608558b6ec08cbae4.jpg?v=1790357598
   Price: $41.20 USD
 - [Merriva™ Flying Pig Polish Blown Glass Christmas](https://merriva.shop/products/flying-pig-polish-blown-glass-christmas-ornament-decoration-made-in-poland): Shop the Flying Pig Polish Blown Glass Christmas Ornament D by Merriva™. Elevate your seasonal celebration with premium craftsmanship, festive charm, and tim...
-  Updated: 2026-10-03T12:11:08Z
+  Updated: 2026-12-16T19:42:46Z
   Vendor: Merriva™
   Product Type: Christmas Ornaments
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0783/5539/8796/files/Flying-Pig-Polish-Blown-Glass-Christmas-Ornament-Decoration-Made-in-Poland_24c62ac7-0030-4a85-9f8e-ab78a880be66.e7c6bd01a2fa0ab40b3c2dfe113bdb6b.jpg?v=1790357599
   Price: $42.95 USD
 - [Merriva™ FOOWIN 3pcs Lighted Pop-Up Outdoor Christmas](https://merriva.shop/products/foowin-3pcs-lighted-pop-up-outdoor-christmas-ornament-set-holiday-decoration-with-270-led-lights-for-yard-outdoor-christmas-decor): Shop the FOOWIN 3pcs Lighted Pop-Up Outdoor Christmas Ornam by Merriva™. Elevate your seasonal celebration with premium craftsmanship, festive charm, and tim...
-  Updated: 2026-10-03T12:11:08Z
+  Updated: 2026-12-16T19:42:46Z
   Vendor: Merriva™
   Product Type: Christmas Trees
   Availability: Available
@@ -1774,14 +1774,14 @@
     Availability: Available
     Price: $109.99 USD
 - [Merriva™ Fuchsun LED Acrylic Santa Claus with](https://merriva.shop/products/fuchsun-led-acrylic-santa-claus-with-parachute-led-hanging-lights-with-timer-for-window-living-room-garden-christmas-decoration-indoor-outdoor-holiday-display): Shop the Fuchsun LED Acrylic Santa Claus with Parachute LED by Merriva™. Elevate your seasonal celebration with premium craftsmanship, festive charm, and tim...
-  Updated: 2026-10-03T12:11:09Z
+  Updated: 2026-12-16T19:42:47Z
   Vendor: Merriva™
   Product Type: Seasonal & Holiday Decorations
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0783/5539/8796/files/Fuchsun-LED-Acrylic-Santa-Claus-Parachute-LED-Hanging-Lights-Timer-Window-Living-Room-Garden-Christmas-Decoration-Indoor-Outdoor-Holiday-Display_316f087b-403b-4e0e-9a30-14488c338ce8.7.jpg?v=1790357603
   Price: $36.49 USD
 - [Merriva™ FUNDAZE 6FT Pre-Lit Snow Flocked Slim](https://merriva.shop/products/fundaze-6ft-pre-lit-snow-flocked-slim-artificial-christmas-tree-550-tips-200-dual-color-led-lights-11-modes-for-home-party-garden): Shop the FUNDAZE 6FT Pre-Lit Snow Flocked Slim Artificial C by Merriva™. Elevate your seasonal celebration with premium craftsmanship, festive charm, and tim...
-  Updated: 2026-10-03T12:11:09Z
+  Updated: 2026-12-16T19:42:47Z
   Vendor: Merriva™
   Product Type: Christmas Trees
   Availability: Available
@@ -1793,63 +1793,63 @@
     Availability: Available
     Price: $77.99 USD
 - [Merriva™ Gemmy Lighted Blow Mold Outdoor Decor](https://merriva.shop/products/gemmy-lighted-blow-mold-outdoor-decor-rudolph-wchristmas-tree-24-rudolph-multicolored): Shop the Gemmy Lighted Blow Mold Outdoor Decor Rudolph w/Ch by Merriva™. Elevate your seasonal celebration with premium craftsmanship, festive charm, and tim...
-  Updated: 2026-10-03T12:11:09Z
+  Updated: 2026-12-16T19:42:47Z
   Vendor: Merriva™
   Product Type: Holiday Lights & Displays
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0783/5539/8796/files/Gemmy-Lighted-Blow-Mold-Outdoor-Decor-Rudolph-w-Christmas-Tree-24-Rudolph-Multicolored_116b1136-1de3-4c3c-b6fc-8359a900d0bf.3454c82c461aabfe16585431b2cc4991.jpg?v=1790357605
   Price: $79.99 USD
 - [Merriva™ GEX 2025 21" Luxury Velvet Embroidery](https://merriva.shop/products/gex-2025-21-luxury-velvet-embroidery-pattern-christmas-stockings-for-family-classic-fireplace-decorations-hanging-ornament-for-xmas-holiday-party-set-of-6): Shop the GEX 2025 21" Luxury Velvet Embroidery Pattern Chri by Merriva™. Elevate your seasonal celebration with premium craftsmanship, festive charm, and tim...
-  Updated: 2026-10-03T12:11:09Z
+  Updated: 2026-12-16T19:42:48Z
   Vendor: Merriva™
   Product Type: Christmas Ornaments
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0783/5539/8796/files/GEX-2024-21-Luxury-Velvet-Embroidery-Pattern-Christmas-Stockings-Family-Classic-Fireplace-Decorations-Hanging-Ornament-Xmas-Holiday-Party-Set-6_4213b621-47aa-4950-8d79-e7744e23de0d.cb.jpg?v=1790357607
   Price: $39.99 USD
 - [Merriva™ Giant Paint-it-Yourself Light-Up LED Nutcracker Christma](https://merriva.shop/products/giant-paint-it-yourself-light-up-led-nutcracker-christmas-decoration-white-5-by-holiday-time): Shop the Giant Paint-it-Yourself Light-Up LED Nutcracker Ch by Merriva™. Elevate your seasonal celebration with premium craftsmanship, festive charm, and tim...
-  Updated: 2026-10-03T12:11:09Z
+  Updated: 2026-12-16T19:42:48Z
   Vendor: Merriva™
   Product Type: Holiday Tabletop & Figurines
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0783/5539/8796/files/15482b04-fa2b-48bf-a3ae-f24fce942cc6.9fe94d71fba1b28b635400a50994f1dd.jpg?v=1790357609
   Price: $100.00 USD
 - [Merriva™ Giant Paint-it-Yourself Light-Up LED Nutcracker Christma](https://merriva.shop/products/giant-paint-it-yourself-light-up-led-nutcracker-christmas-decoration-white-6-25-by-holiday-time): Shop the Giant Paint-it-Yourself Light-Up LED Nutcracker Ch by Merriva™. Elevate your seasonal celebration with premium craftsmanship, festive charm, and tim...
-  Updated: 2026-10-03T12:11:09Z
+  Updated: 2026-12-16T19:42:48Z
   Vendor: Merriva™
   Product Type: Holiday Tabletop & Figurines
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0783/5539/8796/files/75IN-DIY-NUTCRACKER_ff532f4b-12d6-463c-b865-6e70a6a8fc8c.92fa3dacb985a524781f80e91e970033.jpg?v=1790357610
   Price: $129.00 USD
 - [Merriva™ Costa Rica Santa Polish Glass Christmas](https://merriva.shop/products/glitterazzi-costa-rica-santa-polish-glass-christmas-tree-ornament-decoration-new): Shop the Costa Rica Santa Polish Glass Christmas Tree Ornam by Merriva™. Elevate your seasonal celebration with premium craftsmanship, festive charm, and tim...
-  Updated: 2026-10-03T12:11:10Z
+  Updated: 2026-12-16T19:42:48Z
   Vendor: Merriva™
   Product Type: Christmas Ornaments
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0783/5539/8796/files/Glitterazzi-Costa-Rica-Santa-Polish-Glass-Christmas-Tree-Ornament-Decoration-New_6267df7d-c2f3-42cb-ae74-088b63dbce5b.bc9c5559bf1ed0a6bafaa8b5622eeefd.jpg?v=1790357611
   Price: $80.39 USD
 - [Merriva™ Cuba Cuban Santa Polish Glass Christmas](https://merriva.shop/products/glitterazzi-cuba-cuban-santa-polish-glass-christmas-tree-ornament-decoration-new): Shop the Cuba Cuban Santa Polish Glass Christmas Tree Ornam by Merriva™. Elevate your seasonal celebration with premium craftsmanship, festive charm, and tim...
-  Updated: 2026-10-03T12:11:10Z
+  Updated: 2026-12-16T19:42:49Z
   Vendor: Merriva™
   Product Type: Christmas Ornaments
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0783/5539/8796/files/Glitterazzi-Cuba-Cuban-Santa-Polish-Glass-Christmas-Tree-Ornament-Decoration-New_7e34c1cf-2cd0-416a-b531-579422697298.ab44f6a4d67b77eaf2a71d53b664661b.jpg?v=1790357613
   Price: $79.95 USD
 - [Merriva™ Iceland Santa Polish Glass Christmas Ornament](https://merriva.shop/products/glitterazzi-iceland-santa-polish-glass-christmas-ornament-decoration-one-santa): Shop the Iceland Santa Polish Glass Christmas Ornament Deco by Merriva™. Elevate your seasonal celebration with premium craftsmanship, festive charm, and tim...
-  Updated: 2026-10-03T12:11:10Z
+  Updated: 2026-12-16T19:42:49Z
   Vendor: Merriva™
   Product Type: Christmas Ornaments
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0783/5539/8796/files/Glitterazzi-Iceland-Santa-Polish-Glass-Christmas-Ornament-Decoration-ONE-Santa_07bed417-fa06-49ad-8c5f-5cad156cf153.36072be5ac1dbb98dd0cbbd8446541a8.jpg?v=1790357614
   Price: $80.39 USD
 - [Merriva™ Nautical Santa Polish Glass Christmas Ornament](https://merriva.shop/products/glitterazzi-nautical-santa-polish-glass-christmas-ornament-santa-decoration): Shop the Nautical Santa Polish Glass Christmas Ornament San by Merriva™. Elevate your seasonal celebration with premium craftsmanship, festive charm, and tim...
-  Updated: 2026-10-03T12:11:10Z
+  Updated: 2026-12-16T19:42:49Z
   Vendor: Merriva™
   Product Type: Christmas Ornaments
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0783/5539/8796/files/Glitterazzi-Nautical-Santa-Polish-Glass-Christmas-Ornament-Santa-Decoration_9bb01936-d59b-42b0-938c-57e5dba6ee5d.30dea811f714a1ae83fd44ed496b744b.jpg?v=1790357615
   Price: $80.39 USD
 - [Merriva™ GnFlus 6Ft Christmas Ball Garland Ornaments](https://merriva.shop/products/gnflus-6ft-christmas-ball-garland-ornaments-shatterproof-xmas-hanging-balls-holiday-party-wedding-christmas-tree-home-decor-white-gold): Shop the GnFlus 6Ft Christmas Ball Garland Ornaments Shatte by Merriva™. Elevate your seasonal celebration with premium craftsmanship, festive charm, and tim...
-  Updated: 2026-10-03T12:11:10Z
+  Updated: 2026-12-16T19:42:50Z
   Vendor: Merriva™
   Product Type: Christmas Trees
   Availability: Available
@@ -1861,14 +1861,14 @@
     Availability: Available
     Price: $39.99 USD
 - [Merriva™ Goldendoodle Polish Blown Glass Christmas Ornament](https://merriva.shop/products/goldendoodle-polish-blown-glass-christmas-ornament-dog-decoration-made-in-poland): Shop the Goldendoodle Polish Blown Glass Christmas Ornament by Merriva™. Elevate your seasonal celebration with premium craftsmanship, festive charm, and tim...
-  Updated: 2026-10-03T12:11:10Z
+  Updated: 2026-12-16T19:42:50Z
   Vendor: Merriva™
   Product Type: Christmas Ornaments
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0783/5539/8796/files/Goldendoodle-Polish-Blown-Glass-Christmas-Ornament-Dog-Decoration-Made-in-Poland_883baa76-27c7-4d67-966f-d7fac13a8c75.106e538ac20617f7b68d9aa75ac74d33.jpg?v=1790357618
   Price: $52.61 USD
 - [Merriva™ GUPUP 100ft Permanent Outdoor Lights for](https://merriva.shop/products/gupup-100ft-permanent-outdoor-lights-for-house-50-rgb-waterproof-led-string-lights-remoteapp-control-eave-lights-for-roof-patio-party-decor): Shop the GUPUP 100ft Permanent Outdoor Lights for House, 50 by Merriva™. Elevate your seasonal celebration with premium craftsmanship, festive charm, and tim...
-  Updated: 2026-10-03T12:11:11Z
+  Updated: 2026-12-16T19:42:50Z
   Vendor: Merriva™
   Product Type: Holiday Lights & Displays
   Availability: Available
@@ -1880,161 +1880,161 @@
     Availability: Available
     Price: $79.99 USD
 - [Merriva™ 3D Lighted Angel Christmas Decoration w/Pigeon](https://merriva.shop/products/gymax-3d-lighted-angel-christmas-decoration-wpigeon-golden-wings-150-led-lights-white-gold): Shop the 3D Lighted Angel Christmas Decoration w/Pigeon Gol by Merriva™. Elevate your seasonal celebration with premium craftsmanship, festive charm, and tim...
-  Updated: 2026-10-03T12:11:11Z
+  Updated: 2026-12-16T19:42:50Z
   Vendor: Merriva™
   Product Type: Seasonal & Holiday Decorations
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0783/5539/8796/files/Gymax-3D-Lighted-Angel-Christmas-Decoration-w-Pigeon-Golden-Wings-150-LED-Lights-White-Gold_8ba4ea2f-4c58-48a3-ba6a-65500fbf5fcc.8e83b182954f77437e413d73bc1ebba3.jpg?v=1790357621
   Price: $95.99 USD
 - [Merriva™ 4PCS Pre-Lit Artificial Christmas Decoration Set](https://merriva.shop/products/gymax-4pcs-pre-lit-artificial-christmas-decoration-set-holiday-decor-w-led-lights): Shop the 4PCS Pre-Lit Artificial Christmas Decoration Set H by Merriva™. Elevate your seasonal celebration with premium craftsmanship, festive charm, and tim...
-  Updated: 2026-10-03T12:11:11Z
+  Updated: 2026-12-16T19:42:51Z
   Vendor: Merriva™
   Product Type: Christmas Trees
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0783/5539/8796/files/Gymax-4PCS-Pre-Lit-Artificial-Christmas-Decoration-Set-Holiday-Decor-w-LED-Lights_b793121d-a43c-4f7a-baab-c75abc48d1be.5d9398a5d0f9167e11b20bb3763a06d1.jpg?v=1790357622
   Price: $94.99 USD
 - [Merriva™ Christmas Metal Sleigh Large Red Santa](https://merriva.shop/products/gymax-christmas-metal-sleigh-large-red-santa-sleigh-decoration-w-big-loading-area-for-gifts): Shop the Christmas Metal Sleigh Large Red Santa Sleigh Deco by Merriva™. Elevate your seasonal celebration with premium craftsmanship, festive charm, and tim...
-  Updated: 2026-10-03T12:11:11Z
+  Updated: 2026-12-16T19:42:51Z
   Vendor: Merriva™
   Product Type: Christmas Ornaments
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0783/5539/8796/files/Gymax-Christmas-Metal-Sleigh-Large-Red-Santa-Sleigh-Decoration-w-Big-Loading-Area-for-Gifts_ce1b7c0b-8ad8-4274-8ce2-ea01c53a9d50.e6bc0cf62f1d376687e5fe7ee883092a.jpg?v=1790357623
   Price: $68.99 USD
 - [Merriva™ 2023 Keepsake Harry Potter Headless Nick](https://merriva.shop/products/hallmark-2023-keepsake-harry-potter-headless-nick-christmas-ornament-new-box): Shop the 2023 Keepsake Harry Potter Headless Nick Christmas by Merriva™. Elevate your seasonal celebration with premium craftsmanship, festive charm, and tim...
-  Updated: 2026-10-03T12:11:11Z
+  Updated: 2026-12-16T19:42:51Z
   Vendor: Merriva™
   Product Type: Christmas Trees
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0783/5539/8796/files/Hallmark-2023-Keepsake-Harry-Potter-Headless-Nick-Christmas-Ornament-New-Box_5eee76eb-5512-4f83-9d7b-70e9f83e2428.598392e57bc72647100e83569950000c.jpg?v=1790357625
   Price: $31.99 USD
 - [Merriva™ 2023 Keepsake Look at Frosty Go - Holiday Collection](https://merriva.shop/products/hallmark-2023-keepsake-look-at-frosty-go-sound-christmas-ornament-new-with-box): Shop the 2023 Keepsake Look at Frosty Go Sound Christmas Or by Merriva™. Elevate your seasonal celebration with premium craftsmanship, festive charm, and tim...
-  Updated: 2026-10-03T12:11:11Z
+  Updated: 2026-12-16T19:42:52Z
   Vendor: Merriva™
   Product Type: Christmas Ornaments
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0783/5539/8796/files/Hallmark-2023-Keepsake-Look-at-Frosty-Go-Sound-Christmas-Ornament-New-with-Box_cccb4f12-e573-4258-9ac6-b3101c214aed.7644d453a8147bd5d2fecb1b9a80cae6.png?v=1790357626
   Price: $35.00 USD
 - [Merriva™ 2025 Keepsake Black Father Christmas Ornament](https://merriva.shop/products/hallmark-2025-keepsake-black-father-christmas-ornament-new-with-box): Shop the 2025 Keepsake Black Father Christmas Ornament New by Merriva™. Elevate your seasonal celebration with premium craftsmanship, festive charm, and time...
-  Updated: 2026-10-03T12:11:12Z
+  Updated: 2026-12-16T19:42:52Z
   Vendor: Merriva™
   Product Type: Christmas Trees
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0783/5539/8796/files/Hallmark-2025-Keepsake-Black-Father-Christmas-Ornament-New-with-Box_1056c534-fa40-4da7-acd6-4235befaa518.aec05b5e35f351457cb3b0cc79f0526d.png?v=1790357627
   Price: $39.99 USD
 - [Merriva™ Harry Potter and Dobby Funko POP! - Holiday Collection](https://merriva.shop/products/hallmark-harry-potter-and-dobby-funko-pop-christmas-ornaments-set-of-2): Shop the Harry Potter and Dobby Funko POP! Christmas Orname by Merriva™. Elevate your seasonal celebration with premium craftsmanship, festive charm, and tim...
-  Updated: 2026-10-03T12:11:12Z
+  Updated: 2026-12-16T19:42:52Z
   Vendor: Merriva™
   Product Type: Christmas Ornaments
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0783/5539/8796/files/Hallmark-Harry-Potter-and-Dobby-Funko-POP-Christmas-Ornaments-Set-of-2_33ce5193-471c-4cc3-91e1-163f4f4d0be6.e46b250c006ba1fd1389457c18b8f454.jpg?v=1790357628
   Price: $31.99 USD
 - [Merriva™ Keepsake 2026 Baby's First Christmas Rocking](https://merriva.shop/products/hallmark-keepsake-2026-babys-first-christmas-rocking-horse-porcelain-ornament): Shop the Keepsake 2026 Baby's First Christmas Rocking Horse by Merriva™. Elevate your seasonal celebration with premium craftsmanship, festive charm, and tim...
-  Updated: 2026-10-03T12:11:12Z
+  Updated: 2026-12-16T19:42:53Z
   Vendor: Merriva™
   Product Type: Christmas Trees
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0783/5539/8796/files/Hallmark-Keepsake-2026-Baby-s-First-Christmas-Rocking-Horse-Porcelain-Ornament_ddaf4866-a7bc-4110-bd0a-a304d43e3865.77cdecd31419aa4e0d9b5bd98d7f303b.jpg?v=1790357660
   Price: $31.99 USD
 - [Merriva™ Keepsake Christmas Ornament 2020, The Haunted](https://merriva.shop/products/hallmark-keepsake-christmas-ornament-2020-disney-the-haunted-mansion-hitchhiking-ghosts-musical-with-light): Shop the Keepsake Christmas Ornament 2020, The Haunted Mans by Merriva™. Elevate your seasonal celebration with premium craftsmanship, festive charm, and tim...
-  Updated: 2026-10-03T12:11:12Z
+  Updated: 2026-12-16T19:42:53Z
   Vendor: Merriva™
   Product Type: Christmas Ornaments
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0783/5539/8796/files/Hallmark-Disney-The-Haunted-Mansion-Hitchhiking-Ghosts-Keepsake-Blue-Plastic-Christmas-Decorative-Accent-Ornament-4-5_9fb7938e-d119-4b63-b021-e17ef8413e72.efefdef340aad4de92de99c16bb9.jpg?v=1790357631
   Price: $49.99 USD
 - [Merriva™ Keepsake Christmas Ornament 2023, House of](https://merriva.shop/products/hallmark-keepsake-christmas-ornament-2023-house-of-the-dragon-syrax-game-of-thrones-gifts-12-lbs): Shop the Keepsake Christmas Ornament 2023, House of the Dra by Merriva™. Elevate your seasonal celebration with premium craftsmanship, festive charm, and tim...
-  Updated: 2026-10-03T12:11:12Z
+  Updated: 2026-12-16T19:42:53Z
   Vendor: Merriva™
   Product Type: Christmas Trees
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0783/5539/8796/files/Hallmark-Keepsake-Christmas-Ornament-House-of-the-Dragon-Syrax_23434361-ac29-4fe4-b4c0-aec985c5c200.90b47c0596cb96223641dac089127d7c.jpg?v=1790357633
   Price: $35.00 USD
 - [Merriva™ Kool-Aid Man Christmas Ornament, 1 Count](https://merriva.shop/products/hallmark-kool-aid-man-christmas-ornament-1-count): Shop the Kool-Aid Man Christmas Ornament, 1 Count by Merriva™. Elevate your seasonal celebration with premium craftsmanship, festive charm, and timeless holi...
-  Updated: 2026-10-03T12:11:13Z
+  Updated: 2026-12-16T19:42:54Z
   Vendor: Merriva™
   Product Type: Christmas Ornaments
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0783/5539/8796/files/Hallmark-Kool-Aid-Man-Christmas-Ornament-Shatterproof_d8e80e82-ca5f-4615-a6bb-db3feb4cd94d.f4d4ab37d528c26898e2a6efde5673a2.jpg?v=1790357634
   Price: $31.99 USD
 - [Merriva™ Nintendo Entertainment System Musical Christmas Ornament](https://merriva.shop/products/hallmark-nintendo-entertainment-system-musical-christmas-ornament-new-with-box): Shop the Nintendo Entertainment System Musical Christmas Or by Merriva™. Elevate your seasonal celebration with premium craftsmanship, festive charm, and tim...
-  Updated: 2026-10-03T12:11:13Z
+  Updated: 2026-12-16T19:42:54Z
   Vendor: Merriva™
   Product Type: Christmas Ornaments
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0783/5539/8796/files/Hallmark-Nintendo-Entertainment-System-Musical-Christmas-Ornament-New-with-Box_3274c0bc-24db-401e-9280-1373c53ce746.bfea47b8d852713618a6b7091f47a328.png?v=1790357636
   Price: $39.99 USD
 - [Merriva™ Ornament 2012 Countdown to Christmas -](https://merriva.shop/products/hallmark-ornament-2012-countdown-to-christmas-music-real-countdown-clock): Shop the Ornament 2012 Countdown to Christmas - Music & Rea by Merriva™. Elevate your seasonal celebration with premium craftsmanship, festive charm, and tim...
-  Updated: 2026-10-03T12:11:13Z
+  Updated: 2026-12-16T19:42:54Z
   Vendor: Merriva™
   Product Type: Christmas Ornaments
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0783/5539/8796/files/Hallmark-Ornament-2012-Countdown-to-Christmas-Music-Real-Countdown-Clock_aabce184-d788-49b4-8d48-12609ca163b6.08acb029aa6d84b4c033174a0aced0ac.jpg?v=1790357638
   Price: $48.25 USD
 - [Merriva™ Ornament 2020 Father Christmas Reindeer -](https://merriva.shop/products/hallmark-ornament-2020-father-christmas-reindeer-limited-edition): Shop the Ornament 2020 Father Christmas Reindeer - LIMITED by Merriva™. Elevate your seasonal celebration with premium craftsmanship, festive charm, and time...
-  Updated: 2026-10-03T12:11:13Z
+  Updated: 2026-12-16T19:42:54Z
   Vendor: Merriva™
   Product Type: Christmas Trees
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0783/5539/8796/files/Hallmark-Ornament-2020-Father-Christmas-Reindeer-LIMITED-EDITION_18d7bb8d-8dcd-4115-83ac-6c3f06cab75c.bf3b78d95830c6ced8671f4fbab15267.jpg?v=1790357641
   Price: $54.95 USD
 - [Merriva™ Star Wars: The Mandalorian and Grogu](https://merriva.shop/products/hallmark-star-wars-the-mandalorian-and-grogu-christmas-ornaments-2): Shop the Star Wars: The Mandalorian and Grogu Christmas Orn by Merriva™. Elevate your seasonal celebration with premium craftsmanship, festive charm, and tim...
-  Updated: 2026-10-03T12:11:13Z
+  Updated: 2026-12-16T19:42:55Z
   Vendor: Merriva™
   Product Type: Christmas Trees
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0783/5539/8796/files/Hallmark-Star-Wars-The-Mandalorian-and-Grogu-Christmas-Ornaments-2-0-12lbs_452b4b31-365f-4853-8349-e4fa5a4f0f9c.984e316b43ea2543818cf8641ab3fbdc.jpg?v=1790357643
   Price: $43.99 USD
 - [Merriva™ 28 Inch Pre-Lit Christmas Hanging Wall](https://merriva.shop/products/haute-decor-28-inch-pre-lit-christmas-hanging-wall-tree-dcwd0001): Shop the 28 Inch Pre-Lit Christmas Hanging Wall Tree (DCWD0 by Merriva™. Elevate your seasonal celebration with premium craftsmanship, festive charm, and tim...
-  Updated: 2026-10-03T12:11:13Z
+  Updated: 2026-12-16T19:42:55Z
   Vendor: Merriva™
   Product Type: Christmas Trees
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0783/5539/8796/files/Haute-Decor-28-Inch-Pre-Lit-Easy-Hang-Christmas-Wall-Tree-Battery-Operated_ccceedc4-9561-472b-87fe-d4971190b4c7.ee90e4b7af37598e21f15c554774b982.jpg?v=1790357645
   Price: $64.99 USD
 - [Merriva™ 48 inch tall LED Outdoor Lamppost - Holiday Collection](https://merriva.shop/products/haute-decor-48-inch-tall-led-outdoor-lamppost-christmas-decoration-with-50-white-led-lights-lighted-christmas-decoration-for-outside-lawn-decor): Shop the 48 inch tall LED Outdoor Lamppost Christmas Decora by Merriva™. Elevate your seasonal celebration with premium craftsmanship, festive charm, and tim...
-  Updated: 2026-10-03T12:11:14Z
+  Updated: 2026-12-16T19:42:55Z
   Vendor: Merriva™
   Product Type: Seasonal & Holiday Decorations
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0783/5539/8796/files/Haute-Decor-48-in-Christmas-LED-Lamppost-Christmas-Decoration_c4eac3ae-0599-4398-b79a-56390a04074b.f45f226174287847106298806a73fbf9.jpg?v=1790357646
   Price: $99.99 USD
 - [Merriva™ Ornament Display Tree Stand Metal Christmas](https://merriva.shop/products/hohiya-ornament-display-tree-stand-metal-christmas-rotating-tabletop-24-inch-black): Shop the Ornament Display Tree Stand Metal Christmas Rotati by Merriva™. Elevate your seasonal celebration with premium craftsmanship, festive charm, and tim...
-  Updated: 2026-10-03T12:11:14Z
+  Updated: 2026-12-16T19:42:55Z
   Vendor: Merriva™
   Product Type: Christmas Tree Accessories
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0783/5539/8796/files/HOHIYA-Ornament-Display-Tree-Stand-Metal-Christmas-Rotating-Tabletop-24-Inch-Black_1eb00ebd-9dbe-4297-baab-c0dd3150b798.64879751ca587bb1d1b568951fc8877e.jpg?v=1790357647
   Price: $39.99 USD
 - [Merriva™ Ornament Display Tree Stand Rotating For](https://merriva.shop/products/hohiya-ornament-display-tree-stand-rotating-for-swarovski-2023-ornament-christmas-annual-gift-16-75-inch-silver): Shop the Ornament Display Tree Stand Rotating For Swarovski by Merriva™. Elevate your seasonal celebration with premium craftsmanship, festive charm, and tim...
-  Updated: 2026-10-03T12:11:14Z
+  Updated: 2026-12-16T19:42:56Z
   Vendor: Merriva™
   Product Type: Christmas Tree Accessories
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0783/5539/8796/files/HOHIYA-Ornament-Display-Tree-Stand-Rotating-For-Swarovski-2023-Ornament-Christmas-Annual-Gift-16-75-Inch-Silver_f9a19a9c-909c-4a71-8ec4-46f753104cc8.d24c6f66ffaa724e65449cb679400bfc.jpg?v=1790357648
   Price: $39.99 USD
 - [Merriva™ Black Metal Reindeer Decor, 26 in - Holiday Collection](https://merriva.shop/products/holiday-time-black-metal-reindeer-decor-26-in): Shop the Black Metal Reindeer Decor, 26 in by Merriva™. Elevate your seasonal celebration with premium craftsmanship, festive charm, and timeless holiday style.
-  Updated: 2026-10-03T12:11:14Z
+  Updated: 2026-12-16T19:42:56Z
   Vendor: Merriva™
   Product Type: Wreaths & Garlands
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0783/5539/8796/files/BLK-MTL-DEER-DCR-XLG_1d61f665-af3f-42b2-aea3-75e80c039b7f.ac01dc4ba1117603f56001788161272a.jpg?v=1790357650
   Price: $35.97 USD
 - [Merriva™ Inadays Christmas Decorations Indoor Holiday Decor](https://merriva.shop/products/inadays-christmas-decorations-indoor-holiday-decor-xmas-christmas-tree-decorations-hanging-ornaments-decor-santa-swing): Shop the Inadays Christmas Decorations Indoor Holiday Decor by Merriva™. Elevate your seasonal celebration with premium craftsmanship, festive charm, and tim...
-  Updated: 2026-10-03T12:11:14Z
+  Updated: 2026-12-16T19:42:56Z
   Vendor: Merriva™
   Product Type: Christmas Trees
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0783/5539/8796/files/Inadays-Christmas-Decorations-Indoor-Holiday-Decor-XMas-Christmas-Tree-Decorations-Hanging-Ornaments-Decor-Santa-Swing_15690d85-8791-49ed-bb68-4be3c492bf1a.be797c9093b1d4752f981f14c57.jpg?v=1790357651
   Price: $39.99 USD
 - [Merriva™ Indian Elephant Polish Glass Christmas Ornament](https://merriva.shop/products/indian-elephant-polish-glass-christmas-ornament-made-in-poland-decoration): Shop the Indian Elephant Polish Glass Christmas Ornament Ma by Merriva™. Elevate your seasonal celebration with premium craftsmanship, festive charm, and tim...
-  Updated: 2026-10-03T12:11:14Z
+  Updated: 2026-12-16T19:42:57Z
   Vendor: Merriva™
   Product Type: Christmas Ornaments
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0783/5539/8796/files/Indian-Elephant-Polish-Glass-Christmas-Ornament-Made-in-Poland-Decoration_03158362-ece7-4f0b-836b-8ad941814820.e23834e4463c7af940d2f7a6a49c6d66.jpg?v=1790357653
   Price: $49.95 USD
 - [Merriva™ Indoor Christmas Decoration Classic Iron Nutcracker](https://merriva.shop/products/indoor-christmas-decoration-classic-iron-nutcracker-ornament): Shop the Indoor Christmas Decoration Classic Iron Nutcracke by Merriva™. Elevate your seasonal celebration with premium craftsmanship, festive charm, and tim...
-  Updated: 2026-10-03T12:11:14Z
+  Updated: 2026-12-16T19:42:57Z
   Vendor: Merriva™
   Product Type: Christmas Ornaments
   Availability: Available
@@ -2046,58 +2046,39 @@
     Availability: Available
     Price: $243.98 USD
 - [Merriva™ Inge Glas Peach Fruit Food German - Holiday Collection](https://merriva.shop/products/inge-glas-peach-fruit-food-german-glass-christmas-ornament-decoration-free-box): Shop the Inge Glas Peach Fruit Food German Glass Christmas by Merriva™. Elevate your seasonal celebration with premium craftsmanship, festive charm, and time...
-  Updated: 2026-10-03T12:11:15Z
+  Updated: 2026-12-16T19:42:57Z
   Vendor: Merriva™
   Product Type: Christmas Ornaments
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0783/5539/8796/files/Inge-Glas-Peach-Fruit-Food-German-Glass-Christmas-Ornament-Decoration-FREE-BOX_a9ecf032-be10-4000-aa36-da36ab008c60.c8bc9aeffce77ecfc736b8fd46fcc24f.jpg?v=1790357655
   Price: $35.95 USD
-- [Merriva™ Inspired Indigo Handmade Ornaments for Christmas](https://merriva.shop/products/inspired-indigo-handmade-ornaments-for-christmas-tree-with-motion-santa-and-reindeer-spin-around-town-winter-holiday-hanging-decor-wood-and-metal-unique-magical-gift-fun-for-kids-and-grandkids): Shop the Inspired Indigo Handmade Ornaments for Christmas T by Merriva™. Elevate your seasonal celebration with premium craftsmanship, festive charm, and tim...
-  Updated: 2026-10-03T12:11:15Z
-  Vendor: Merriva™
-  Product Type: Christmas Trees
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0783/5539/8796/files/Inspired-Indigo-Handmade-Ornaments-Christmas-Tree-Motion-Santa-Reindeer-Spin-Around-Town-Winter-Holiday-Hanging-Decor-Wood-Metal-Unique-Magical-Gift_731bd68a-b230-490e-9f7e-4f6bca3f25.png?v=1790357657
-  - [Snowflake - Silver](https://merriva.shop/products/inspired-indigo-handmade-ornaments-for-christmas-tree-with-motion-santa-and-reindeer-spin-around-town-winter-holiday-hanging-decor-wood-and-metal-unique-magical-gift-fun-for-kids-and-grandkids?variant=61493877244044)
-    Availability: Available
-    Price: $24.99 USD
-  - [Spinning Santa](https://merriva.shop/products/inspired-indigo-handmade-ornaments-for-christmas-tree-with-motion-santa-and-reindeer-spin-around-town-winter-holiday-hanging-decor-wood-and-metal-unique-magical-gift-fun-for-kids-and-grandkids?variant=61493877276812)
-    Availability: Available
-    Price: $37.99 USD
-- [Merriva™ Irish Hanging Christmas Tree Ornaments Velvet](https://merriva.shop/products/irish-hanging-christmas-tree-ornaments-velvet-decoration-set-4pcs-gold-thread-celtic-interlacing-christmas-luxurious-collection): Shop the Irish Hanging Christmas Tree Ornaments Velvet Deco by Merriva™. Elevate your seasonal celebration with premium craftsmanship, festive charm, and tim...
-  Updated: 2026-10-03T12:11:15Z
-  Vendor: Merriva™
-  Product Type: Christmas Ornaments
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0783/5539/8796/files/Irish-Hanging-Christmas-Tree-Ornaments-Velvet-Decoration-Set-4pcs-Gold-Thread-Celtic-Interlacing-Christmas-Luxurious-Collection_25e894c9-1a4d-4dd4-922c-ed110c59d199.85d6e026979f5d2050.jpg?v=1790357658
-  Price: $77.61 USD
-[List Continued](https://merriva.shop/a/llms-agent/llms.txt?shop=b1zdm7-3k.myshopify.com&type=PRODUCTS&cursor=eyJsYXN0X2lkIjoxMDYyNDc0NjE2MDI2OCwibGFzdF92YWx1ZSI6IjEwNjI0NzQ2MTYwMjY4In0%3D)
+[List Continued](https://merriva.shop/a/llms-agent/llms.txt?shop=b1zdm7-3k.myshopify.com&type=PRODUCTS&cursor=eyJsYXN0X2lkIjoxMDYyNDc0NjA2MTk2NCwibGFzdF92YWx1ZSI6IjEwNjI0NzQ2MDYxOTY0In0%3D)
 
 ## Collections
 
 - [Home page](https://merriva.shop/collections/frontpage)
-  Updated: 2026-10-03T12:10:52Z
+  Updated: 2026-12-16T19:41:01Z
   Total Products: 1
 - [Christmas Trees](https://merriva.shop/collections/christmas-trees)
-  Updated: 2026-10-29T11:14:09Z
+  Updated: 2026-12-16T19:41:01Z
   Total Products: 79
 - [Holiday Lights & Displays](https://merriva.shop/collections/holiday-lights-displays)
-  Updated: 2026-10-03T12:10:52Z
+  Updated: 2026-12-16T19:41:01Z
   Total Products: 27
 - [Wreaths & Garlands](https://merriva.shop/collections/wreaths-garlands)
-  Updated: 2026-10-03T12:10:52Z
+  Updated: 2026-12-16T19:41:01Z
   Total Products: 26
 - [Ornaments & Baubles](https://merriva.shop/collections/ornaments-baubles)
-  Updated: 2026-12-01T12:26:39Z
+  Updated: 2026-12-16T19:41:01Z
   Total Products: 141
 - [Holiday Tabletop & Accents](https://merriva.shop/collections/holiday-tabletop-accents)
-  Updated: 2026-10-03T12:10:52Z
+  Updated: 2026-12-16T19:41:01Z
   Total Products: 23
 - [Tree Accessories](https://merriva.shop/collections/tree-accessories)
-  Updated: 2026-10-03T12:10:52Z
+  Updated: 2026-12-16T19:41:02Z
   Total Products: 9
 - [Best Sellers](https://merriva.shop/collections/best-sellers)
-  Updated: 2026-10-03T12:10:53Z
+  Updated: 2026-12-16T19:41:02Z
   Total Products: 64
 
 ## Blogs
@@ -2202,6 +2183,15 @@
   - [Master the Art of Holiday Decor with the DIY LED Nutcracker: A Unique Highlight Among Pre Lit Christmas Trees and Outdoor Holiday Lights](https://merriva.shop/blogs/news/master-the-art-of-holiday-decor-with-the-diy-led-nutcracker-a-unique-highlight-among-pre-lit-christmas-trees-and-outdoor-holiday-lights): Master the Art of Holiday Decor with the DIY LED Nutcracker: A Unique Highlight Among Pre Lit Christmas Trees and Outdoor Holiday Lights
     Updated: 2026-12-09T11:03:18Z
     Author: Merriva
+  - [Perfecting Your Holiday Home Decor with Merriva™ Sinkoo Shatterproof Christmas Ornaments and Pre Lit Christmas Trees](https://merriva.shop/blogs/news/perfecting-your-holiday-home-decor-with-merriva™-sinkoo-shatterproof-christmas-ornaments-and-pre-lit-christmas-trees): Perfecting Your Holiday Home Decor with Merriva™ Sinkoo Shatterproof Christmas Ornaments and Pre Lit Christmas Trees
+    Updated: 2026-12-14T11:02:42Z
+    Author: Merriva
+  - [Creating a Festive Wonderland: How the Merriva™ 12FT Christmas Inflatable Train Enhances Christmas Decorations and Outdoor Holiday Lights](https://merriva.shop/blogs/news/creating-a-festive-wonderland-how-the-merriva™-12ft-christmas-inflatable-train-enhances-christmas-decorations-and-outdoor-holiday-lights): Creating a Festive Wonderland: How the Merriva™ 12FT Christmas Inflatable Train Enhances Christmas Decorations and Outdoor Holiday Lights
+    Updated: 2026-12-15T11:01:50Z
+    Author: Merriva
+  - [Merriva Shatterproof Christmas Ornaments: Elevate Holiday Tree Decor with Waterproof Outdoor Lights and Realistic Artificial Christmas Trees](https://merriva.shop/blogs/news/merriva-shatterproof-christmas-ornaments-elevate-holiday-tree-decor-with-waterproof-outdoor-lights-and-realistic-artificial-christmas-trees): Merriva Shatterproof Christmas Ornaments: Elevate Holiday Tree Decor with Waterproof Outdoor Lights and Realistic Artificial Christmas Trees
+    Updated: 2026-12-16T11:03:53Z
+    Author: Merriva
 
 ## Store Pages
 
@@ -2215,7 +2205,7 @@
 ## Policies
 
 - [Privacy Policy](https://merriva.shop/policies/privacy-policy)
-  Updated: 2026-12-09T17:16:17Z
+  Updated: 2026-12-15T20:06:22Z
 - [Shipping Policy](https://merriva.shop/policies/shipping-policy)
   Updated: 2026-11-12T09:58:54Z
 - [Refund Policy](https://merriva.shop/policies/refund-policy)
