@@ -6,82 +6,82 @@
 - Timezone: Australia/Brisbane
 - Created At: 2026-08-16T12:41:22Z
 - Contact Email: alexmichaelrichards1995@gmail.com
-- Updated At: 2026-12-10T01:47:34.044Z
+- Updated At: 2026-12-18T01:28:34.734Z
 
 Richo Systems is an Australian digital products company specialising in AI workflow automation tools for small and medium businesses. Our product range includes structured AI workflow templates, QA and review toolkits, operations bundles, and pilot programs designed to help business operators implement reliable, auditable AI systems at scale. All products are digital downloads, built for practical deployment without requiring deep technical expertise.
 
 ## Products
 
 - [AI Workflow Assessment for Australian Small Businesses](https://httpsrichosystems.com/products/r-i-c-h-o-ai-operations-pilot-workflow-assessment-onboarding): Identify automation opportunities, workflow risks and practical next steps with a human-reviewed assessment and local software demo. A$199.
-  Updated: 2026-12-02T12:50:16Z
+  Updated: 2026-12-17T05:07:45Z
   Vendor: R.I.C.H.O. Systems
   Product Type: Pilot Service
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0677/9191/3023/files/richo-ai-operations-pilot_4627eb89-1e90-4277-bdb4-318470ba2297.png?v=1786890521
   Price: $199.00 AUD
 - [AI Workflow Templates for Small Business | RICHO](https://httpsrichosystems.com/products/r-i-c-h-o-ai-workflow-starter-pack): Build repeatable AI workflows with prompt templates, human review checklists and an offline software demo for Windows and Mac. A$49 digital pack.
-  Updated: 2026-12-01T11:43:47Z
+  Updated: 2026-12-17T05:07:45Z
   Vendor: R.I.C.H.O. Systems
   Product Type: Digital Workflow Pack
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0677/9191/3023/files/richo-ai-workflow-starter-pack_8ed8084b-e198-4eed-83d9-d6e6ca8c8762.png?v=1786892108
   Price: $49.00 AUD
 - [Advanced AI Workflow Design Toolkit | RICHO](https://httpsrichosystems.com/products/r-i-c-h-o-ai-workflow-pro-pack): Design multi-step AI workflows with governance, risk registers, QA gates and an offline workflow modelling demo. A$99 digital download.
-  Updated: 2026-12-01T11:43:48Z
+  Updated: 2026-12-17T05:07:45Z
   Vendor: R.I.C.H.O. Systems
   Product Type: Digital Workflow Pack
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0677/9191/3023/files/richo-ai-workflow-pro-pack_8bda36f8-04e5-4cc2-a5b2-0e53e8b26e55.png?v=1786892117
   Price: $99.00 AUD
 - [AI Quality Assurance & Output Review Toolkit | RICHO](https://httpsrichosystems.com/products/r-i-c-h-o-ai-review-qa-toolkit): Review AI outputs using fact-checking protocols, defect logs, test templates and an offline QA console demo. A$79 digital toolkit.
-  Updated: 2026-12-01T11:43:48Z
+  Updated: 2026-12-17T05:07:46Z
   Vendor: R.I.C.H.O. Systems
   Product Type: Digital AI Tool
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0677/9191/3023/files/richo-ai-review-qa-toolkit_5d3fe351-7a67-4827-8018-56e5d4ab98ab.png?v=1786892124
   Price: $79.00 AUD
 - [Small Business SOP & Operations Templates | RICHO](https://httpsrichosystems.com/products/r-i-c-h-o-operations-template-bundle): Organise projects, SOPs, risks, decisions and KPIs with editable operations templates and an offline software demo. A$129 digital bundle.
-  Updated: 2026-12-01T11:43:48Z
+  Updated: 2026-12-17T05:07:46Z
   Vendor: R.I.C.H.O. Systems
   Product Type: Digital AI Tool
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0677/9191/3023/files/richo-operations-template-bundle_e232f846-9727-4e6c-8470-4a1d5fd30366.png?v=1786892133
   Price: $129.00 AUD
 - [Starter AI Workflow Membership | RICHO Australia](https://httpsrichosystems.com/products/r-i-c-h-o-membership-starter): Access the Starter Pack, monthly workflow templates, member resources, offline demos and priority email support with RICHO Starter membership.
-  Updated: 2026-12-01T15:01:53Z
+  Updated: 2026-12-17T05:07:46Z
   Vendor: Richo Systems
   Product Type: Membership
   Availability: Available
   Price: $29.00 AUD
 - [Pro AI Workflow & QA Membership | RICHO Australia](https://httpsrichosystems.com/products/r-i-c-h-o-membership-pro): Access advanced AI workflow templates, QA resources, offline software demos and two new workflow templates each month with RICHO Pro.
-  Updated: 2026-12-01T15:02:57Z
+  Updated: 2026-12-17T05:07:46Z
   Vendor: Richo Systems
   Product Type: Membership
   Availability: Available
   Price: $59.00 AUD
 - [Operator AI Workflow Membership | RICHO Australia](https://httpsrichosystems.com/products/r-i-c-h-o-membership-operator): Explore the full current RICHO workflow library, offline demos, three monthly templates, live Q&A and annual workflow architecture review.
-  Updated: 2026-12-01T15:04:25Z
+  Updated: 2026-12-17T05:07:47Z
   Vendor: Richo Systems
   Product Type: Membership
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0677/9191/3023/files/01_member_dashboard.png?v=1787138315
   Price: $99.00 AUD
 - [Android Bitcoin Mining App for Learning | RICHO](https://httpsrichosystems.com/products/richo-phone-miner-for-android): Explore Bitcoin mining on Android 10+. Track hash rate, pool shares and connection history with RICHO Phone Miner. Earnings are negligible. A$5.
-  Updated: 2026-12-01T11:43:47Z
+  Updated: 2026-12-17T05:07:47Z
   Vendor: Richo Systems
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0677/9191/3023/files/richo-phone-miner-android.png?v=1795854102
   Price: $5.00 AUD
 - [Contractor Quotes & Shift Docket Software Australia | RICHO](https://httpsrichosystems.com/products/crew-quote-shift-docket-kit): Create crew quotes, record shift hours and prepare customer dockets with RICHO Fieldwork Kit. Offline browser toolkit for Australian contractors. A$39.
-  Updated: 2026-12-02T12:50:15Z
+  Updated: 2026-12-17T05:07:48Z
   Vendor: Richo Systems
   Product Type: Digital software
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0677/9191/3023/files/RICHO-Fieldwork-Cover.png?v=1795869963
   Price: $39.00 AUD
 - [Bond Cleaning Photo Report Software | PhotoProof](https://httpsrichosystems.com/products/photoproof): Create before-and-after PDF photo reports for cleaning and detailing jobs. Offline desktop software with crew workflows and sample reports. A$9 per copy.
-  Updated: 2026-12-02T12:50:16Z
+  Updated: 2026-12-17T05:07:48Z
   Vendor: Richo Systems
   Product Type: Digital software
   Availability: Available
@@ -91,52 +91,52 @@ Richo Systems is an Australian digital products company specialising in AI workf
 ## Collections
 
 - [Home page](https://httpsrichosystems.com/collections/frontpage): Explore R.I.C.H.O. Systems AI workflow packs, QA toolkits, operations templates and AI assessment services. Built for Australian founders and operators. From A$49.
-  Updated: 2026-08-18T15:31:50Z
+  Updated: 2026-12-16T18:35:53Z
   Total Products: 5
 - [AI Tools](https://httpsrichosystems.com/collections/ai-tools): Practical AI tools built for structured, evidence-aware workflows. QA toolkits, workflow packs and operations templates for Australian businesses. From A$49.
-  Updated: 2026-08-18T15:31:50Z
+  Updated: 2026-12-16T18:35:53Z
   Total Products: 2
 - [AI Workflow Packs](https://httpsrichosystems.com/collections/ai-workflow-packs): Ready-to-use AI workflow packs for structured, repeatable business operations. Templates for prompts, QA, handoffs and improvement. Australian small business.
-  Updated: 2026-08-18T15:31:50Z
+  Updated: 2026-12-16T18:35:54Z
   Total Products: 2
 - [R.I.C.H.O. Pilots & Services](https://httpsrichosystems.com/collections/r-i-c-h-o-pilots-services): Structured AI operations pilots and workflow assessment services for Australian businesses evaluating AI-assisted operations. Start with one workflow for A$199.
-  Updated: 2026-08-18T15:31:50Z
+  Updated: 2026-12-16T18:35:54Z
   Total Products: 1
 - [R.I.C.H.O. Digital Products](https://httpsrichosystems.com/collections/r-i-c-h-o-digital-products): Start immediately with practical AI workflow digital products. Workflow packs, QA toolkits and operations templates for Australian founders. From A$49. Use RICHO15.
-  Updated: 2026-11-28T10:46:25Z
+  Updated: 2026-12-16T18:35:54Z
   Total Products: 6
 - [Pilots & Services](https://httpsrichosystems.com/collections/pilots-services): Practical AI workflow pilots and automation services for Australian organisations. Structured engagements for controlled AI implementation and workflow improvement.
-  Updated: 2026-08-18T15:31:50Z
+  Updated: 2026-12-16T18:35:54Z
   Total Products: 1
 - [AI Workflow Resources](https://httpsrichosystems.com/collections/ai-workflow-resources): Practical AI workflow resources and templates from R.I.C.H.O. Systems. Built for Australian small businesses. From A$49.
-  Updated: 2026-08-18T22:05:14Z
+  Updated: 2026-12-16T18:35:54Z
   Total Products: 3
 - [AI Review & QA Tools](https://httpsrichosystems.com/collections/ai-review-qa-tools): AI output verification and QA frameworks from R.I.C.H.O. Systems. Catch errors before they cost you. Built for Australian businesses.
-  Updated: 2026-08-18T22:10:29Z
+  Updated: 2026-12-16T18:35:54Z
   Total Products: 1
 - [All Products](https://httpsrichosystems.com/collections/all-products): Browse our complete range of R.I.C.H.O. AI products, workflow tools, and enterprise solutions.
-  Updated: 2026-08-18T15:31:51Z
+  Updated: 2026-12-16T18:35:54Z
   Total Products: 5
 - [AI & Automation](https://httpsrichosystems.com/collections/ai-and-automation): AI integration and workflow automation solutions for Australian businesses. Transform manual processes into intelligent, automated workflows.
-  Updated: 2026-08-18T15:31:51Z
+  Updated: 2026-12-16T18:35:54Z
   Total Products: 4
 - [Digital Products](https://httpsrichosystems.com/collections/digital-products): Browse AI workflow templates, automation toolkits and operations resources. Practical digital products for Australian businesses. From AU$49.
-  Updated: 2026-12-01T15:04:26Z
+  Updated: 2026-12-16T18:35:54Z
   Total Products: 7
 - [Assessments](https://httpsrichosystems.com/collections/assessments): Get a structured AI operations assessment for your business. Understand your readiness, identify opportunities and get a clear action plan. AU$199.
-  Updated: 2026-08-18T15:31:51Z
+  Updated: 2026-12-16T18:35:54Z
   Total Products: 1
 - [Professional Services](https://httpsrichosystems.com/collections/professional-services): Professional AI integration, workflow automation and custom software development for Australian businesses. Clear scope, transparent pricing. R.I.C.H.O. Systems.
-  Updated: 2026-08-18T15:31:51Z
+  Updated: 2026-12-16T18:35:54Z
   Total Products: 1
 - [AI Operations Pilots](https://httpsrichosystems.com/collections/ai-operations-pilots): AI operations pilot programs and workflow assessments from R.I.C.H.O. Systems. Get a personalised automation action plan for your Australian business.
-  Updated: 2026-08-18T22:26:02Z
+  Updated: 2026-12-16T18:35:54Z
   Total Products: 1
 - [R.I.C.H.O. AI Solutions — Start, Verify, Scale & Optimise](https://httpsrichosystems.com/collections/r-i-c-h-o-ai-solutions-start-verify-scale-optimise): Compare R.I.C.H.O. Systems AI workflow tools, QA kits, operations templates and the A$199 AI Operations Pilot. Start at A$49 AUD.
-  Updated: 2026-08-18T15:31:51Z
+  Updated: 2026-12-16T18:35:55Z
   Total Products: 5
 - [R.I.C.H.O. Memberships](https://httpsrichosystems.com/collections/r-i-c-h-o-memberships): Monthly AI workflow memberships for Australian small businesses. Starter, Pro, and Operator tiers. Cancel anytime. From A$29/month — R.I.C.H.O. Systems.
-  Updated: 2026-12-01T15:04:26Z
+  Updated: 2026-12-16T18:35:55Z
   Total Products: 3
 
 ## Blogs
@@ -253,7 +253,7 @@ Richo Systems is an Australian digital products company specialising in AI workf
 ## Policies
 
 - [Privacy Policy](https://httpsrichosystems.com/policies/privacy-policy)
-  Updated: 2026-12-09T14:08:25Z
+  Updated: 2026-12-15T19:44:59Z
 - [Refund Policy](https://httpsrichosystems.com/policies/refund-policy)
   Updated: 2026-08-16T17:42:44Z
 - [Terms of Service](https://httpsrichosystems.com/policies/terms-of-service)
