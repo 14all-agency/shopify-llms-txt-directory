@@ -6,7 +6,7 @@
 - Timezone: America/Chicago
 - Created At: 2020-01-07T22:02:26Z
 - Contact Email: support@merchmadeeasy.com
-- Updated At: 2026-12-12T01:35:59.797Z
+- Updated At: 2026-12-19T01:43:07.489Z
 
 ## Products
 
@@ -82,7 +82,7 @@
   Price: $12.98 USD
 - [Roses Hide Thorns Tee](https://shop.carlypearce.com/products/29-rose-tee): White t-shirt with red rose and the lyrics "Roses hide thorns & devils hide horns' on the back Vintage white tee
 Unisex
-  Updated: 2026-12-10T23:26:54Z
+  Updated: 2026-12-13T23:09:35Z
   Vendor: Carly Pearce
   Product Type: Apparel
   Availability: Available
@@ -103,7 +103,7 @@ Unisex
     Availability: Not Available
     Price: $30.00 USD
 - [29 Tour Tee](https://shop.carlypearce.com/products/29-tour-tee): Carly Pearce photo tee with tour dates on the back 100% Cotton Unisex
-  Updated: 2026-12-10T23:26:50Z
+  Updated: 2026-12-17T15:56:20Z
   Vendor: Carly Pearce Official Merchandise
   Product Type: Apparel
   Availability: Available
@@ -221,7 +221,7 @@ Unisex
   Image: https://cdn.shopify.com/s/files/1/0293/1363/0252/products/CYP_WEB_29WIS_LiveFromMusicCity_ProductMockup_CD_2023.01.12_FNL.png?v=1675281499
   Price: $12.98 USD
 - [2023 Live On Tour Tee](https://shop.carlypearce.com/products/black-photo-tour-tee-2023): This vintage black tee is an officially item of the 2023 Carly Pearce Live on Tour. It features the dates and cities for the shows that take will take place on Carly's tour this year. This black unisex tee is made from a durable, 100% cotton fabric that is soft & pre-shrunk.
-  Updated: 2026-12-10T21:39:38Z
+  Updated: 2026-12-14T19:42:19Z
   Vendor: Carly Pearce
   Product Type: Apparel
   Availability: Available
@@ -273,7 +273,7 @@ Unisex
   Image: https://cdn.shopify.com/s/files/1/0293/1363/0252/products/cp.png?v=1680272743
   Price: $10.00 USD
 - [Country Music Tour Tee](https://shop.carlypearce.com/products/cmmmdi-tour-tee): Country Music Made Me Do It chest hit on the front 2023 Tour dates on the back 100% Cotton Unisex
-  Updated: 2026-12-10T23:26:53Z
+  Updated: 2026-12-14T19:42:19Z
   Vendor: Carly Pearce
   Product Type: Apparel
   Availability: Available
@@ -487,7 +487,7 @@ Unisex
   Image: https://cdn.shopify.com/s/files/1/0293/1363/0252/files/CP-STicker.png?v=1771365006
   Price: $12.00 USD
 - [2026 Live On Tour Tee](https://shop.carlypearce.com/products/2026-live-on-tour-tee): Carly Pearce typeface on the front chest 2026 tour dates and photo of Carly on the back 100% Cotton tee in Black Unisex
-  Updated: 2026-12-10T21:39:57Z
+  Updated: 2026-12-14T19:42:20Z
   Vendor: Carly Pearce
   Product Type: T-Shirt
   Availability: Available
@@ -508,7 +508,7 @@ Unisex
     Availability: Available
     Price: $35.00 USD
 - [Country Music Crewneck](https://shop.carlypearce.com/products/country-music-crewneck): Country Music Crewneck in Forest Green 50/50 cotton/polyester Front and back print Size Chart Size Body Length (in) Chest Width (Laid Flat) S 27 20 M 28 22 L 29 24 XL 30 26 2XL 31 28
-  Updated: 2026-12-10T21:39:57Z
+  Updated: 2026-12-13T18:40:15Z
   Vendor: Carly Pearce
   Product Type: Crewneck
   Availability: Available
@@ -529,7 +529,7 @@ Unisex
     Availability: Available
     Price: $60.00 USD
 - [Floral Photo Tee](https://shop.carlypearce.com/products/floral-photo-tee): Carly Pearce photo on the front chest framed by flowers 100% Cotton tee in Sand Unisex
-  Updated: 2026-12-10T21:39:58Z
+  Updated: 2026-12-13T23:09:37Z
   Vendor: Carly Pearce
   Product Type: T-Shirt
   Availability: Available
@@ -550,7 +550,7 @@ Unisex
     Availability: Available
     Price: $35.00 USD
 - [Choose Love Tee](https://shop.carlypearce.com/products/choose-love-tee): Choose Love on the front chest Carly Pearce on the sleeve 100% Cotton tee in muted green Unisex
-  Updated: 2026-12-10T23:26:58Z
+  Updated: 2026-12-14T19:42:20Z
   Vendor: Carly Pearce
   Product Type: T-Shirt
   Availability: Available
@@ -585,14 +585,14 @@ Unisex
   Image: https://cdn.shopify.com/s/files/1/0293/1363/0252/files/HONESTWOMANSIGNEDARTCARD_04d0e837-e3fe-405a-8960-e77d04e37cb7_EDIT.png?v=1785939919
   Price: $19.98 USD
 - [Columbus Event Poster](https://shop.carlypearce.com/products/columbus-event-poster): Official Poster from the Columbus show in 2023 11x17" *There may be slight indentations from travel
-  Updated: 2026-12-10T23:26:55Z
+  Updated: 2026-12-18T23:01:16Z
   Vendor: Carly Pearce Official Merchandise
   Product Type: Poster
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0293/1363/0252/files/760288169-columbus-poster-signed.png?v=1752780499
   Price: $10.00 USD
 - [Honest Woman Vinyl - Signed](https://shop.carlypearce.com/products/honest-woman-vinyl-signed): Cover SIGNED by Carly, limited quantity available Pre-order Carly's latest album, Honest Woman, on this special edition white vinyl
-  Updated: 2026-12-11T15:50:36Z
+  Updated: 2026-12-18T04:21:07Z
   Vendor: Carly Pearce
   Product Type: Vinyl
   Availability: Available
@@ -662,7 +662,7 @@ Unisex
   Image: https://cdn.shopify.com/s/files/1/0293/1363/0252/files/CP_0005_Circus-Sticker.png?v=1787880023
   Price: $5.00 USD
 - [Daisy Tour Tee](https://shop.carlypearce.com/products/daisy-tour-tee): Photo of Carly with daisies on the front Honest Woman Live On Tour cities on the back Short sleeve tee in Black Unisex
-  Updated: 2026-12-10T21:40:02Z
+  Updated: 2026-12-14T19:42:20Z
   Vendor: Carly Pearce
   Product Type: T-Shirt
   Availability: Available
@@ -683,7 +683,7 @@ Unisex
     Availability: Available
     Price: $35.00 USD
 - [Country Music Tee](https://shop.carlypearce.com/products/country-music-tee): Country Music Made Me Do It text on the front Short sleeve tee in Black Unisex
-  Updated: 2026-12-10T21:40:03Z
+  Updated: 2026-12-14T19:42:21Z
   Vendor: Carly Pearce
   Product Type: T-Shirt
   Availability: Available
@@ -704,7 +704,7 @@ Unisex
     Availability: Not Available
     Price: $35.00 USD
 - [Polaroid](https://shop.carlypearce.com/products/polaroid): only 27 available one-of-a-kind polaroid of Carly
-  Updated: 2026-12-11T18:53:51Z
+  Updated: 2026-12-14T19:22:35Z
   Vendor: Carly Pearce
   Product Type: Polaroid
   Availability: Available
@@ -714,86 +714,86 @@ Unisex
 ## Collections
 
 - [apparel](https://shop.carlypearce.com/collections/apparel)
-  Updated: 2026-12-10T21:03:03Z
+  Updated: 2026-12-18T12:04:01Z
   Total Products: 46
 - [accessories](https://shop.carlypearce.com/collections/accessories)
-  Updated: 2026-12-10T21:03:03Z
+  Updated: 2026-12-12T12:05:42Z
   Total Products: 23
 - [music](https://shop.carlypearce.com/collections/music)
-  Updated: 2026-12-11T12:06:51Z
+  Updated: 2026-12-18T12:04:01Z
   Total Products: 21
 - [BEST SELLERS](https://shop.carlypearce.com/collections/hummingbird-collection)
-  Updated: 2026-12-11T12:06:51Z
+  Updated: 2026-12-18T12:04:01Z
   Total Products: 21
 - [CP ARCHIVES](https://shop.carlypearce.com/collections/cp-archives)
-  Updated: 2026-12-10T21:03:04Z
+  Updated: 2026-12-18T12:04:01Z
   Total Products: 24
 - [Hummingbird Collection](https://shop.carlypearce.com/collections/hummingbird-tour-collection)
-  Updated: 2026-12-11T12:06:51Z
+  Updated: 2026-12-14T12:03:22Z
   Total Products: 22
-- [Valentine's Free Gift](https://shop.carlypearce.com/collections/valentines-free-gift)
-  Updated: 2026-12-10T21:03:04Z
-  Total Products: 7
 - [Classics](https://shop.carlypearce.com/collections/classics)
-  Updated: 2026-12-11T12:06:51Z
+  Updated: 2026-12-18T12:04:01Z
   Total Products: 11
 - [All](https://shop.carlypearce.com/collections/all)
-  Updated: 2026-12-11T12:06:51Z
-  Total Products: 60
+  Updated: 2026-12-18T12:04:01Z
+  Total Products: 59
 - [](https://shop.carlypearce.com/collections/)
-  Updated: 2026-12-10T21:03:04Z
+  Updated: 2026-12-18T12:04:01Z
   Total Products: 49
 - [New Arrivals](https://shop.carlypearce.com/collections/new-arrivals)
-  Updated: 2026-12-11T12:06:51Z
+  Updated: 2026-12-18T12:04:01Z
   Total Products: 19
 - [Under $10](https://shop.carlypearce.com/collections/under-10)
-  Updated: 2026-12-10T21:03:04Z
+  Updated: 2026-12-12T12:05:42Z
   Total Products: 14
 - [EasyGift All Products](https://shop.carlypearce.com/collections/easygift-all-products): EasyGift all products collection
-  Updated: 2026-12-11T12:06:51Z
+  Updated: 2026-12-18T12:04:01Z
   Total Products: 140
 - [Country Music Made Me Do It](https://shop.carlypearce.com/collections/country-music-made-me-do-it)
-  Updated: 2026-12-10T21:03:04Z
+  Updated: 2026-12-12T12:05:42Z
   Total Products: 13
 - [Signed From the Archives](https://shop.carlypearce.com/collections/posters)
   Updated: 2026-12-10T21:03:05Z
   Total Products: 13
 - [$5 and Under](https://shop.carlypearce.com/collections/5-and-under)
-  Updated: 2026-12-10T21:03:05Z
+  Updated: 2026-12-12T12:05:42Z
   Total Products: 23
 - [National Vinyl Day](https://shop.carlypearce.com/collections/national-vinyl-day)
-  Updated: 2026-12-11T12:06:51Z
+  Updated: 2026-12-12T12:05:42Z
   Total Products: 5
 - [Black Friday: 10 and Under](https://shop.carlypearce.com/collections/black-friday-10-and-under)
-  Updated: 2026-12-10T21:03:05Z
+  Updated: 2026-12-18T12:04:01Z
   Total Products: 26
 - [Black Friday: $20](https://shop.carlypearce.com/collections/black-friday-20)
-  Updated: 2026-12-11T12:06:51Z
+  Updated: 2026-12-12T12:05:42Z
   Total Products: 11
 - [Black Friday: 30 & Above](https://shop.carlypearce.com/collections/black-friday-30-and-above)
-  Updated: 2026-12-11T12:06:51Z
+  Updated: 2026-12-18T12:04:01Z
   Total Products: 54
 - [Sticker ](https://shop.carlypearce.com/collections/sticker-)
-  Updated: 2026-12-11T12:06:51Z
+  Updated: 2026-12-18T12:04:01Z
   Total Products: 44
 - [Live on Tour](https://shop.carlypearce.com/collections/live-on-tour)
-  Updated: 2026-12-10T21:03:05Z
+  Updated: 2026-12-14T12:03:22Z
   Total Products: 12
 - [Members Only](https://shop.carlypearce.com/collections/memcp32586)
   Updated: 2026-12-10T21:03:05Z
   Total Products: 0
 - [Honest Woman](https://shop.carlypearce.com/collections/honest-woman)
-  Updated: 2026-12-11T12:06:51Z
+  Updated: 2026-12-18T12:04:01Z
   Total Products: 11
 - [Honest Woman Live on Tour](https://shop.carlypearce.com/collections/honest-woman-live-on-tour)
-  Updated: 2026-12-11T12:06:51Z
+  Updated: 2026-12-18T12:04:01Z
   Total Products: 11
 - [Stocking Stuffers](https://shop.carlypearce.com/collections/stocking-stuffers)
-  Updated: 2026-12-10T21:03:06Z
+  Updated: 2026-12-18T12:04:01Z
   Total Products: 49
 - [Black Friday ](https://shop.carlypearce.com/collections/black-friday-)
-  Updated: 2026-12-11T12:06:51Z
+  Updated: 2026-12-18T12:04:01Z
   Total Products: 31
+- [$20.26 Tees](https://shop.carlypearce.com/collections/20-26-tees)
+  Updated: 2026-12-14T19:43:03Z
+  Total Products: 6
 
 ## Blogs
 
@@ -833,7 +833,7 @@ Unisex
 - [Shipping Policy](https://shop.carlypearce.com/policies/shipping-policy)
   Updated: 2024-02-22T19:26:35Z
 - [Refund Policy](https://shop.carlypearce.com/policies/refund-policy)
-  Updated: 2026-06-18T17:19:00Z
+  Updated: 2026-12-14T19:25:17Z
 - [Terms of Service](https://shop.carlypearce.com/policies/terms-of-service)
   Updated: 2024-02-22T19:26:35Z
 - [Contact Information](https://shop.carlypearce.com/policies/contact-information)
