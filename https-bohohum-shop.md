@@ -6,12 +6,12 @@
 - Timezone: America/New_York
 - Created At: 2025-10-03T21:41:59Z
 - Contact Email: contact@greenwich-emporium.com
-- Updated At: 2026-12-12T01:26:59.884Z
+- Updated At: 2026-12-19T01:27:08.540Z
 
 ## Products
 
 - [Boho Off-Shoulder Maxi Dress with Side Slit](https://bohohum.shop/products/boho-off-shoulder-maxi-dress-with-side-slit): Features:Belted,Slit Stretch:Slightly stretchy Body:Not lined Material composition:100% polyester Care instructions:Machine wash cold. Tumble dry low. Imported Product Measurements (Measurements by inches) & Size Conversion Size Length Bust Sleeve Length XS 50.8 40.6 17.3 S 51.2 42.5 17.7 M 51.6 44.5 18.1 L 52 46.5 18.5 XL 52.4 48.4 18.9 XXL 52.8 50.4 19.3
-  Updated: 2026-12-02T14:06:45Z
+  Updated: 2026-12-16T17:23:06Z
   Vendor: Trendsi
   Product Type: 
   Availability: Available
@@ -89,7 +89,7 @@
     Image: https://cdn.shopify.com/s/files/1/0689/8765/0183/files/e65f6864-d620-4f02-bddb-d7d8c7711e7b-Max-Origin.webp?v=1794478043
     Price: $47.40 USD
 - [Boho Print Ruffle Sleeve Slit Dress](https://bohohum.shop/products/boho-print-ruffle-sleeve-slit-dress): Features:Slit,Ruffled Stretch:No stretch Body:Not lined Material composition:100% polyester Care instructions:Machine wash cold. Tumble dry low. Imported Product Measurements (Measurements by inches) & Size Conversion Size Length Waist Bust S 53.9 25.2 35.4-38.2 M 54.3 26.8 37-39.8 L 54.7 29.1 39.4-42.1 XL 55.1 31.5 41.7-44.5
-  Updated: 2026-12-02T14:06:43Z
+  Updated: 2026-12-16T17:23:06Z
   Vendor: Trendsi
   Product Type: 
   Availability: Available
@@ -143,7 +143,7 @@
     Image: https://cdn.shopify.com/s/files/1/0689/8765/0183/files/e1be408ec20f4a45baaadecf4acd58fe-Max-Origin.webp?v=1794484448
     Price: $41.30 USD
 - [Boho Floral Print V-Neck Mini Dress with Pockets](https://bohohum.shop/products/boho-floral-print-v-neck-mini-dress-with-pockets): Features:Pocketed Stretch:Slightly stretchy Body:Not lined Material composition:100% polyester Care instructions:Machine wash cold. Tumble dry low. Imported Product Measurements (Measurements by inches) & Size Conversion Size Length Bust Sleeve Length S 35.4 37.8 24.4 M 36.2 40.2 24.8 L 37 42.5 25.2 XL 37.8 45.7 25.6
-  Updated: 2026-12-02T14:06:42Z
+  Updated: 2026-12-16T17:23:07Z
   Vendor: Trendsi
   Product Type: 
   Availability: Available
@@ -165,7 +165,7 @@
     Image: https://cdn.shopify.com/s/files/1/0689/8765/0183/files/b808eb94-d367-417e-aee8-5995b2237222-Max-Origin.webp?v=1794484527
     Price: $79.63 USD
 - [Boho Chic Button-Down Ruffled High-Low Maxi Dress](https://bohohum.shop/products/boho-chic-button-down-ruffled-high-low-maxi-dress): Features:Buttoned,Ruffled Stretch:No stretch Body:Not lined Material composition:100% polyester Care instructions:Machine wash cold. Tumble dry low. Imported Product Measurements (Measurements by inches) & Size Conversion Size Length Waist Hip Bust S 45.3 31.5 38.6 37 M 45.3 33.1 40.2 38.6 L 45.3 35.4 42.5 40.9 XL 45.3 37.8 44.9 43.3 XXL 45.3 40.2 47.2 45.7
-  Updated: 2026-12-02T14:06:42Z
+  Updated: 2026-12-16T17:23:07Z
   Vendor: Trendsi
   Product Type: 
   Availability: Available
@@ -211,7 +211,7 @@
     Image: https://cdn.shopify.com/s/files/1/0689/8765/0183/files/612c16df62984502979faef1608165bf-Max-Origin.webp?v=1794484585
     Price: $70.45 USD
 - [Boho Geometric Print Ruched Drawstring Mini Dress](https://bohohum.shop/products/boho-geometric-print-ruched-drawstring-mini-dress): Features:Drawstring,Tied,Ruffled,Backless Fit type:Bodycon Stretch:Moderate stretch Material composition:Polyester ≥95% Care instructions:Hand wash cold. Do not tumble dry. Imported Product Measurements (Measurements by inches) & Size Conversion Size Length Bust S 31.5 31.5 M 31.9 33.1 L 32.3 35.4 XL 32.7 37.8 2XL 33.1 40.2
-  Updated: 2026-12-02T14:06:41Z
+  Updated: 2026-12-16T17:23:08Z
   Vendor: Trendsi
   Product Type: 
   Availability: Available
@@ -277,7 +277,7 @@
     Image: https://cdn.shopify.com/s/files/1/0689/8765/0183/files/1a154da5aa6fcb2bd59faebb94f68bf0-aa0667fc-v3-Max-Origin.webp?v=1794484620
     Price: $36.43 USD
 - [Boho Chic Suede Wrap Dress with Ruffled High-Low Hem](https://bohohum.shop/products/boho-chic-suede-wrap-dress-with-ruffled-high-low-hem): Features:Ruched,Ruffled Stretch:Slightly stretchy Body:Not lined Material composition:100% polyester Care instructions:Machine wash cold. Tumble dry low. Imported Product Measurements (Measurements by inches) & Size Conversion Size Length Waist Bust S 53.9 26.8 34.6 M 54.3 28.7 36.2 L 54.7 30.7 38.6 XL 55.1 32.7 40.9
-  Updated: 2026-12-02T14:06:40Z
+  Updated: 2026-12-16T17:23:08Z
   Vendor: Trendsi
   Product Type: 
   Availability: Available
@@ -298,86 +298,8 @@
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0689/8765/0183/files/416aa73642764105a58af0be41e8e8a8-Max-Origin.webp?v=1794484646
     Price: $80.78 USD
-- [Boho Chic Lace Halter Neck Fringe Mini Dress with Intricate Crochet Detailing](https://bohohum.shop/products/boho-chic-lace-halter-neck-fringe-mini-dress-with-intricate-crochet-detailing): Features:Lace,Fringe Stretch:Slightly stretchy Body:Lined Material composition:100% polyester Care instructions:Machine wash cold. Tumble dry low. Imported Product Measurements (Measurements by inches) & Size Conversion Size Length Bust XS 31.9 33.5 S 32.9 35.4 M 33.5 37.4 L 34.1 39.4 XL 34.6 41.3 2XL 35.2 43.3
-  Updated: 2026-12-11T04:19:17Z
-  Vendor: Trendsi
-  Product Type: 
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0689/8765/0183/files/6192b376200243e9b6a115ded217552e-Max-Origin.webp?v=1794484678
-  - [White / XS](https://bohohum.shop/products/boho-chic-lace-halter-neck-fringe-mini-dress-with-intricate-crochet-detailing?variant=46508860080263)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0689/8765/0183/files/6192b376200243e9b6a115ded217552e-Max-Origin.webp?v=1794484678
-    Price: $71.71 USD
-  - [White / S](https://bohohum.shop/products/boho-chic-lace-halter-neck-fringe-mini-dress-with-intricate-crochet-detailing?variant=46508860113031)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0689/8765/0183/files/6192b376200243e9b6a115ded217552e-Max-Origin.webp?v=1794484678
-    Price: $71.71 USD
-  - [White / M](https://bohohum.shop/products/boho-chic-lace-halter-neck-fringe-mini-dress-with-intricate-crochet-detailing?variant=46508860145799)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0689/8765/0183/files/6192b376200243e9b6a115ded217552e-Max-Origin.webp?v=1794484678
-    Price: $71.71 USD
-  - [White / L](https://bohohum.shop/products/boho-chic-lace-halter-neck-fringe-mini-dress-with-intricate-crochet-detailing?variant=46508860178567)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0689/8765/0183/files/6192b376200243e9b6a115ded217552e-Max-Origin.webp?v=1794484678
-    Price: $71.71 USD
-  - [White / XL](https://bohohum.shop/products/boho-chic-lace-halter-neck-fringe-mini-dress-with-intricate-crochet-detailing?variant=46508860211335)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0689/8765/0183/files/6192b376200243e9b6a115ded217552e-Max-Origin.webp?v=1794484678
-    Price: $71.71 USD
-  - [White / 2XL](https://bohohum.shop/products/boho-chic-lace-halter-neck-fringe-mini-dress-with-intricate-crochet-detailing?variant=46508860244103)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0689/8765/0183/files/6192b376200243e9b6a115ded217552e-Max-Origin.webp?v=1794484678
-    Price: $71.71 USD
-  - [Black / XS](https://bohohum.shop/products/boho-chic-lace-halter-neck-fringe-mini-dress-with-intricate-crochet-detailing?variant=46508860276871)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0689/8765/0183/files/a59908c2e97243e1998257cbf4462dec-Max-Origin.webp?v=1794484678
-    Price: $71.71 USD
-  - [Black / S](https://bohohum.shop/products/boho-chic-lace-halter-neck-fringe-mini-dress-with-intricate-crochet-detailing?variant=46508860309639)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0689/8765/0183/files/a59908c2e97243e1998257cbf4462dec-Max-Origin.webp?v=1794484678
-    Price: $71.71 USD
-  - [Black / M](https://bohohum.shop/products/boho-chic-lace-halter-neck-fringe-mini-dress-with-intricate-crochet-detailing?variant=46508860342407)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0689/8765/0183/files/a59908c2e97243e1998257cbf4462dec-Max-Origin.webp?v=1794484678
-    Price: $71.71 USD
-  - [Black / L](https://bohohum.shop/products/boho-chic-lace-halter-neck-fringe-mini-dress-with-intricate-crochet-detailing?variant=46508860375175)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0689/8765/0183/files/a59908c2e97243e1998257cbf4462dec-Max-Origin.webp?v=1794484678
-    Price: $71.71 USD
-  - [Black / XL](https://bohohum.shop/products/boho-chic-lace-halter-neck-fringe-mini-dress-with-intricate-crochet-detailing?variant=46508860407943)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0689/8765/0183/files/a59908c2e97243e1998257cbf4462dec-Max-Origin.webp?v=1794484678
-    Price: $71.71 USD
-  - [Black / 2XL](https://bohohum.shop/products/boho-chic-lace-halter-neck-fringe-mini-dress-with-intricate-crochet-detailing?variant=46508860440711)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0689/8765/0183/files/a59908c2e97243e1998257cbf4462dec-Max-Origin.webp?v=1794484678
-    Price: $71.71 USD
-  - [Pink / XS](https://bohohum.shop/products/boho-chic-lace-halter-neck-fringe-mini-dress-with-intricate-crochet-detailing?variant=46508860473479)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0689/8765/0183/files/0e77b222d37741cdb965dfa43367e7be-Max-Origin.webp?v=1794484678
-    Price: $71.71 USD
-  - [Pink / S](https://bohohum.shop/products/boho-chic-lace-halter-neck-fringe-mini-dress-with-intricate-crochet-detailing?variant=46508860506247)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0689/8765/0183/files/0e77b222d37741cdb965dfa43367e7be-Max-Origin.webp?v=1794484678
-    Price: $71.71 USD
-  - [Pink / M](https://bohohum.shop/products/boho-chic-lace-halter-neck-fringe-mini-dress-with-intricate-crochet-detailing?variant=46508860539015)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0689/8765/0183/files/0e77b222d37741cdb965dfa43367e7be-Max-Origin.webp?v=1794484678
-    Price: $71.71 USD
-  - [Pink / L](https://bohohum.shop/products/boho-chic-lace-halter-neck-fringe-mini-dress-with-intricate-crochet-detailing?variant=46508860571783)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0689/8765/0183/files/0e77b222d37741cdb965dfa43367e7be-Max-Origin.webp?v=1794484678
-    Price: $71.71 USD
-  - [Pink / XL](https://bohohum.shop/products/boho-chic-lace-halter-neck-fringe-mini-dress-with-intricate-crochet-detailing?variant=46508860604551)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0689/8765/0183/files/0e77b222d37741cdb965dfa43367e7be-Max-Origin.webp?v=1794484678
-    Price: $71.71 USD
-  - [Pink / 2XL](https://bohohum.shop/products/boho-chic-lace-halter-neck-fringe-mini-dress-with-intricate-crochet-detailing?variant=46508860637319)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0689/8765/0183/files/0e77b222d37741cdb965dfa43367e7be-Max-Origin.webp?v=1794484678
-    Price: $71.71 USD
 - [Printed Sleeveless Maxi Dress](https://bohohum.shop/products/printed-sleeveless-maxi-dress): Features:Slit Stretch:Stretchy Body:Not lined Material composition:100% polyester Care instructions:Machine wash cold. Tumble dry low. Imported Product Measurements (Measurements by inches) & Size Conversion Size Length Bust S 55.1 37.8 M 55.5 39.4 L 55.9 41.7 XL 56.3 44.1 XXL 56.7 46.5
-  Updated: 2026-12-02T14:06:39Z
+  Updated: 2026-12-16T17:23:09Z
   Vendor: Trendsi
   Product Type: 
   Availability: Available
@@ -463,7 +385,7 @@
     Image: https://cdn.shopify.com/s/files/1/0689/8765/0183/files/25471dc2251a4a0189bb79de4f3671d2-Max-Origin.webp?v=1794484710
     Price: $44.94 USD
 - [Printed Halter Neck Maxi Dress](https://bohohum.shop/products/printed-halter-neck-maxi-dress): Features:Slit Stretch:Slightly stretchy Body:Not lined Material composition:100% polyester Care instructions:Machine wash cold. Tumble dry low. Imported Product Measurements (Measurements by inches) & Size Conversion Size Length Bust S 52.6 35.4 M 53.5 37.4 L 54.5 39.4 XL 55.5 41.3 2XL 56.5 43.3
-  Updated: 2026-12-02T14:06:38Z
+  Updated: 2026-12-16T17:23:09Z
   Vendor: Trendsi
   Product Type: 
   Availability: Available
@@ -489,7 +411,7 @@
     Image: https://cdn.shopify.com/s/files/1/0689/8765/0183/files/a3655b2f96124adbbf9616f234a56bc0-Max-Origin.webp?v=1794484743
     Price: $94.75 USD
 - [Floral Print Halter Neck Maxi Dress](https://bohohum.shop/products/floral-print-halter-neck-maxi-dress): Features:Basic style Stretch:No stretch Body:Not lined Material composition:100% polyester Care instructions:Machine wash cold. Tumble dry low. Imported Product Measurements (Measurements by inches) & Size Conversion Size Length Waist Bust Waist Stretch Amount S 55.1 27.6 35.4 35.4 M 55.5 29.5 37.4 37.4 L 55.9 31.5 39.4 39.4 XL 56.3 33.5 41.3 41.3 XXL 56.7 35.4 43.3 43.3
-  Updated: 2026-12-02T14:06:37Z
+  Updated: 2026-12-16T17:23:10Z
   Vendor: Trendsi
   Product Type: 
   Availability: Available
@@ -515,7 +437,7 @@
     Image: https://cdn.shopify.com/s/files/1/0689/8765/0183/files/b3011156d4814305aa0801a10b15fc44-Max-Origin.webp?v=1794484862
     Price: $70.45 USD
 - [Leopard Print V-Neck Maxi Dress](https://bohohum.shop/products/leopard-print-v-neck-maxi-dress): Features:Twisted Stretch:Slightly stretchy Body:Not lined Material composition:100% polyester Care instructions:Machine wash cold. Tumble dry low. Imported Product Measurements (Measurements by inches) & Size Conversion Size Length Bust S 54.3 38.6 M 54.7 40.2 L 55.1 42.5 XL 55.5 44.9 XXL 55.9 47.2
-  Updated: 2026-12-06T21:49:05Z
+  Updated: 2026-12-16T17:23:10Z
   Vendor: Trendsi
   Product Type: 
   Availability: Available
@@ -541,7 +463,7 @@
     Image: https://cdn.shopify.com/s/files/1/0689/8765/0183/files/287a6198-c8b0-498d-82a3-fa22aa5ff64a-Max-Origin.webp?v=1794484878
     Price: $54.68 USD
 - [Two-Tone Sleeveless Maxi Dress](https://bohohum.shop/products/two-tone-sleeveless-maxi-dress): Features:Pocketed Stretch:No stretch Body:Not lined Material composition:100% polyester Care instructions:Machine wash cold. Tumble dry low. Imported Product Measurements (Measurements by inches) & Size Conversion Size Length Waist Bust S 52.8 37.8 37.8 M 53.1 39.4 39.4 L 53.5 41.7 41.7 XL 53.9 44.1 44.1
-  Updated: 2026-12-02T14:06:36Z
+  Updated: 2026-12-16T17:23:11Z
   Vendor: Trendsi
   Product Type: 
   Availability: Available
@@ -595,21 +517,21 @@
     Image: https://cdn.shopify.com/s/files/1/0689/8765/0183/files/4a3becf7-c7e6-4ed7-9749-aa9a93577bb0-Max-Origin.webp?v=1794485143
     Price: $49.81 USD
 - [Contrast Crochet Shoulder Bag](https://bohohum.shop/products/contrast-crochet-shoulder-bag): Bag size:Medium Material:straw weaving Imported Product Measurements (Measurements by inches) & Size Conversion Size Actual Length Actual Height One Size 13.8 13.8
-  Updated: 2026-12-02T14:06:35Z
+  Updated: 2026-12-16T17:23:11Z
   Vendor: Trendsi
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0689/8765/0183/files/bb2dddb7aa264666a70219cb298ab0e2-Max-Origin.webp?v=1794485465
   Price: $42.25 USD
 - [Crochet Knit Shoulder Bag](https://bohohum.shop/products/crochet-knit-shoulder-bag): Bag size:Medium Material:Polyester Imported Product Measurements (Measurements by inches) & Size Conversion Size Actual Length Actual Height onesize 12.2 12.6
-  Updated: 2026-12-02T14:06:35Z
+  Updated: 2026-12-16T17:23:12Z
   Vendor: Trendsi
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0689/8765/0183/files/55c159db-fde3-4aac-9f9b-b483d2fc1b04-Max-Origin.webp?v=1794485588
   Price: $51.60 USD
 - [Woven Bucket Crossbody Bag](https://bohohum.shop/products/woven-bucket-crossbody-bag): Bag size:Small Material:PU Leather Imported Product Measurements (Measurements by inches) & Size Conversion Size Actual Length onesize 6.7
-  Updated: 2026-12-02T14:06:34Z
+  Updated: 2026-12-16T17:23:12Z
   Vendor: Trendsi
   Product Type: 
   Availability: Available
@@ -623,7 +545,7 @@
     Image: https://cdn.shopify.com/s/files/1/0689/8765/0183/files/592f363f-c58d-408a-9962-c605f1378910-Max-Origin.webp?v=1794485900
     Price: $40.12 USD
 - [Decorative Button Longline Coat](https://bohohum.shop/products/decorative-button-longline-coat): Features:Pocketed,Decorative Button,Double-breasted Thickness:Thick Body:Lined Material composition:100% polyester Care instructions:Machine wash cold. Tumble dry low. Imported Product Measurements (Measurements by inches) & Size Conversion Size Top Length Bust Sleeve Length S 49.6 40.2 24 M 50 41.7 24.4 L 50.4 44.1 24.8 XL 50.8 46.5 25.2 XXL 51.2 48.8 25.6
-  Updated: 2026-12-04T21:50:26Z
+  Updated: 2026-12-16T17:23:12Z
   Vendor: Trendsi
   Product Type: 
   Availability: Available
@@ -709,7 +631,7 @@
     Image: https://cdn.shopify.com/s/files/1/0689/8765/0183/files/284bd8d9-9bc1-4784-9ccd-4ee81793577e-Max-Origin.webp?v=1794485993
     Price: $83.47 USD
 - [Button Down Cape Coat with Belted Waist](https://bohohum.shop/products/button-down-cape-coat-with-belted-waist): Features:Tied,Belted,Buttoned Thickness:Normal Body:Not lined Material composition:100% polyester Care instructions:Machine wash cold. Tumble dry low. Imported Product Measurements (Measurements by inches) & Size Conversion Size Top Length Bust Sleeve Length S 24.8 39.4 23.6 M 25.2 40.9 24 L 25.6 43.3 24.4 XL 26 45.7 24.8 2XL 26.4 48 25.2
-  Updated: 2026-12-09T12:44:46Z
+  Updated: 2026-12-16T17:23:13Z
   Vendor: Trendsi
   Product Type: 
   Availability: Available
@@ -795,7 +717,7 @@
     Image: https://cdn.shopify.com/s/files/1/0689/8765/0183/files/d54d7e6004624bfc928641c76adaf4b0-Max-Origin.webp?v=1794486034
     Price: $70.45 USD
 - [Vintage Faux Leather Zip-Up Jacket](https://bohohum.shop/products/vintage-faux-leather-zip-up-jacket): Features:Zipper,Seam detail,Contrast Stitching Fit type:Relaxed fit Closure type:Zip up Thickness:Normal Body:Lined Material composition:Faux leather; Polyester ≤30%. Care instructions:Hand wash. Do not dry clean. Imported a复制成功 Product Measurements (Measurements by inches) & Size Conversion Size Top Length Bust Shoulder Sleeve Length S 25.2 47.2 19.5 21.5 M 25.6 48.8 19.9 21.9 L 26 50.4 20.3 22.2 XL 26.4 52 20.7 22.6 2XL 26.8 53.5 21.1 23
-  Updated: 2026-12-02T14:06:31Z
+  Updated: 2026-12-16T17:23:13Z
   Vendor: Trendsi
   Product Type: 
   Availability: Available
@@ -881,7 +803,7 @@
     Image: https://cdn.shopify.com/s/files/1/0689/8765/0183/files/5fe28d192685111b235c9a3f96aec709-a576c79d-v3-Max-Origin.webp?v=1794486078
     Price: $60.62 USD
 - [Classic Houndstooth Double-Breasted Blazer](https://bohohum.shop/products/classic-houndstooth-double-breasted-blazer): Features:Buttoned Thickness:Normal Body:Not lined Material composition:100%polyester Care instructions:Machine wash cold. Tumble dry low. Imported Product Measurements (Measurements by inches) & Size Conversion Size Top Length Bust Sleeve Length S 29.1 34.6 22 M 29.5 36.2 22.4 L 29.9 37.8 22.8 XL 30.3 39.4 23.2 2XL 30.7 40.9 23.6
-  Updated: 2026-12-02T14:06:31Z
+  Updated: 2026-12-16T17:23:14Z
   Vendor: Trendsi
   Product Type: 
   Availability: Available
@@ -927,7 +849,7 @@
     Image: https://cdn.shopify.com/s/files/1/0689/8765/0183/files/92a21d78-73f4-4340-a0a1-1ce531e78cec-Max-Origin.webp?v=1794486091
     Price: $44.13 USD
 - [Zip Up Printed Jacket](https://bohohum.shop/products/zip-up-printed-jacket): Features:Pocketed,Zipper Thickness:Normal Body:Lined Material composition:100% polyester Care instructions:Machine wash cold. Tumble dry low. Imported Product Measurements (Measurements by inches) & Size Conversion Size Top Length Bust Sleeve Length S 23.6 37.8 22.8 M 24 39.4 23.2 L 24.4 41.7 23.6 XL 24.8 44.1 24 2XL 25.2 46.5 24.4
-  Updated: 2026-12-02T14:06:30Z
+  Updated: 2026-12-16T17:23:14Z
   Vendor: Trendsi
   Product Type: 
   Availability: Available
@@ -993,7 +915,7 @@
     Image: https://cdn.shopify.com/s/files/1/0689/8765/0183/files/b876f81444ab4601b163087f118249c8-Max-Origin.webp?v=1794486138
     Price: $47.15 USD
 - [Perfee Leopard Open Front Long Sleeve Jacket](https://bohohum.shop/products/perfee-leopard-open-front-long-sleeve-jacket): Features: Pocketed Thickness: Normal Body: Not lined Material composition: 100% polyester Care instructions: Machine wash cold. Tumble dry low. Imported Product Measurements (Measurements by inches) & Size Conversion Size US Top Length Bust Shoulder Sleeve Length S 4 22.8 43.3 24.4 19.7 M 6/8 23.2 44.9 25.2 19.9 L 10/12 23.8 47.2 26.4 20.2
-  Updated: 2026-12-02T14:06:29Z
+  Updated: 2026-12-16T17:23:14Z
   Vendor: Trendsi
   Product Type: 
   Availability: Available
@@ -1023,7 +945,7 @@
     Image: https://cdn.shopify.com/s/files/1/0689/8765/0183/files/272f463b-438b-4ead-ab97-70f1b3bec182-Max.webp?v=1794486197
     Price: $45.98 USD
 - [Asymmetrical Neck Long Sleeve Sweater](https://bohohum.shop/products/asymmetrical-neck-long-sleeve-sweater): Features: Asymmetrical Stretch: Moderate stretch Material composition: 100% acrylic Care instructions: Machine wash cold. Tumble dry low. Imported Product measurements: S: bust 41 in, shoulder 21.8 in, sleeve length 20.3 in, length 24.2 inM: bust 42.5 in, shoulder 22.6 in, sleeve length 20.7 in, length 24.6 inL: bust 44.9 in, shoulder 23.4 in, sleeve length 21.1 in, length 25 in
-  Updated: 2026-12-02T14:06:28Z
+  Updated: 2026-12-16T17:23:15Z
   Vendor: Trendsi
   Product Type: 
   Availability: Available
@@ -1089,7 +1011,7 @@
     Image: https://cdn.shopify.com/s/files/1/0689/8765/0183/files/e64d65380ca24cc896275e1565012076-Max.webp?v=1794486694
     Price: $39.20 USD
 - [Ribbed Scoop Neck Long Sleeve Pullover Sweater](https://bohohum.shop/products/ribbed-scoop-neck-long-sleeve-pullover-sweater): Pattern type: Solid Style: Casual Features: Ribbed Neckline: Scoop neck Length: Regular Sleeve length: Long sleeves Sleeve type: Dropped shoulders Material composition: 100% acrylic Stretch: Slightly stretchy Care instructions: Machine wash cold. Tumble dry low. Imported Product measurements: S: bust 39 in, shoulder 18.7 in, sleeve length 23.4 in, length 23 inM: bust 40.6 in, shoulder 19.5 in, sleeve length 23.8 in, length 23.4 inL: bust 42.9 in, shoulder 20.3 in, sleeve length 24.2 in, length 23.8 in
-  Updated: 2026-12-02T14:06:27Z
+  Updated: 2026-12-16T17:23:16Z
   Vendor: Trendsi
   Product Type: 
   Availability: Available
@@ -1131,7 +1053,7 @@
     Image: https://cdn.shopify.com/s/files/1/0689/8765/0183/files/cbd5054d9d194765bd257f2fc1d30dba-Max.jpg?v=1794486755
     Price: $40.60 USD
 - [Surplice Long Sleeve Cropped Sweater](https://bohohum.shop/products/surplice-long-sleeve-cropped-sweater): Features: Basic style Stretch: Slightly stretchy Material composition: 50% acrylic, 50% nylon Care instructions: Machine wash cold. Tumble dry low. Imported Product measurements: S：front length 15.2 in, shoulder 12.9 in, bust 22.6 in, sleeve length 21.8 inM：front length 15.6 in, shoulder 13.7 in, bust 24.2 in, sleeve length 22.2 inL：front length 16 in, shoulder 14.4 in, bust 25.7 in, sleeve length 22.6 in
-  Updated: 2026-11-13T00:33:34Z
+  Updated: 2026-12-18T18:22:20Z
   Vendor: Trendsi
   Product Type: 
   Availability: Available
@@ -1197,7 +1119,7 @@
     Image: https://cdn.shopify.com/s/files/1/0689/8765/0183/files/bfa055b256b144f599e4d03936896647-Max.webp?v=1794486809
     Price: $29.00 USD
 - [Tassel Knit Tank](https://bohohum.shop/products/tassel-knit-tank): Features:Tassel,Openwork Stretch:Slightly stretchy Material composition:100% Acrylic Care instructions:Machine wash cold. Tumble dry low. Imported Product Measurements (Measurements by inches) & Size Conversion Size Top Length Bust S 22.8 34.6 M 23.4 36.2 L 24 37.8 XL 24.6 40.2
-  Updated: 2026-12-02T14:06:27Z
+  Updated: 2026-12-16T17:23:21Z
   Vendor: Trendsi
   Product Type: 
   Availability: Available
@@ -1251,7 +1173,7 @@
     Image: https://cdn.shopify.com/s/files/1/0689/8765/0183/files/f7b77446-58ea-4ead-9ce4-0ad4f7e23774-Max-Origin.webp?v=1794486993
     Price: $54.94 USD
 - [Polka Dot Halter Neck Cami](https://bohohum.shop/products/polka-dot-halter-neck-cami): Features:Tied Stretch:Slightly stretchy Material composition:100% polyester Care instructions:Machine wash cold. Tumble dry low. Imported Product Measurements (Measurements by inches) & Size Conversion Size Top Length Bust S 23.2 29.9 M 23.6 31.5 L 24 33.9 XL 24.4 36.2
-  Updated: 2026-12-02T14:06:26Z
+  Updated: 2026-12-16T17:23:22Z
   Vendor: Trendsi
   Product Type: 
   Availability: Available
@@ -1273,7 +1195,7 @@
     Image: https://cdn.shopify.com/s/files/1/0689/8765/0183/files/ee4d0a99-5242-4845-b996-906b62514c35-Max-Origin.webp?v=1794487134
     Price: $41.75 USD
 - [Side Drawstring Ruched Cami](https://bohohum.shop/products/side-drawstring-ruched-cami): Features:Ruched Stretch:Slightly stretchy Material composition:95% polyester, 5% spandex Care instructions:Machine wash cold. Tumble dry low. Imported Product Measurements (Measurements by inches) & Size Conversion Size Top Length Bust S 19.3 26.8 M 19.7 28.3 L 20.1 29.9 XL 20.5 31.5 2XL 20.9 33.9
-  Updated: 2026-12-02T14:06:25Z
+  Updated: 2026-12-16T17:23:22Z
   Vendor: Trendsi
   Product Type: 
   Availability: Available
@@ -1399,7 +1321,7 @@
     Image: https://cdn.shopify.com/s/files/1/0689/8765/0183/files/975eee87ac5d44b3bc488e01ac6ba1f4-Max-Origin.webp?v=1794487172
     Price: $29.48 USD
 - [Abstract Print Halter Neck Cami](https://bohohum.shop/products/abstract-print-halter-neck-cami): Features:Backless,Tied Stretch:Slightly stretchy Material composition:100% polyester Care instructions:Machine wash cold. Tumble dry low. Imported Product Measurements (Measurements by inches) & Size Conversion Size Top Length Bust S 17.3 29.9 M 17.7 31.5 L 18.1 33.9
-  Updated: 2026-12-02T14:06:24Z
+  Updated: 2026-12-16T17:23:22Z
   Vendor: Trendsi
   Product Type: 
   Availability: Available
@@ -1417,7 +1339,7 @@
     Image: https://cdn.shopify.com/s/files/1/0689/8765/0183/files/3505c9e3-8ef7-4ea3-a9a7-990737452d25-Max-Origin.webp?v=1794487197
     Price: $46.23 USD
 - [One-Shoulder Ruffled Wide-Leg Jumpsuit](https://bohohum.shop/products/one-shoulder-ruffled-wide-leg-jumpsuit): Features:Frill,Belted Material composition:100% polyester Care instructions:Machine wash cold. Tumble dry low. Imported Product Measurements (Measurements by inches) & Size Conversion Size Inseam Waist Bust Hip Top Length S 29.1 26 30.3 34.6 55.9 M 29.9 27.6 31.9 36.2 56.6 L 30.7 29.1 33.5 37.8 57.2 XL 31.5 30.7 35 39.4 57.9 2XL 32.3 32.3 36.6 40.9 58.6
-  Updated: 2026-12-02T14:06:24Z
+  Updated: 2026-12-16T17:23:23Z
   Vendor: Trendsi
   Product Type: 
   Availability: Available
@@ -1463,7 +1385,7 @@
     Image: https://cdn.shopify.com/s/files/1/0689/8765/0183/files/fe780af0-3871-44ba-86d5-a96e8aa69ee6-Max-Origin.webp?v=1794487431
     Price: $82.18 USD
 - [Printed Collared Neck Half Sleeve Romper](https://bohohum.shop/products/printed-collared-neck-half-sleeve-romper): Features: Buttoned, Drawstring Material composition: 100% polyester Care instructions: Machine wash cold. Tumble dry low. Imported Product Measurements (Measurements by inches) & Size Conversion Size US Top Length Bust Waist S 4 41.3 38.6 25.2 M 6/8 41.7 40.2 26.8 L 10/12 42.1 42.5 29.1 XL 14 42.5 44.9 31.5
-  Updated: 2026-12-02T14:06:23Z
+  Updated: 2026-12-16T17:23:23Z
   Vendor: Trendsi
   Product Type: 
   Availability: Available
@@ -1485,7 +1407,7 @@
     Image: https://cdn.shopify.com/s/files/1/0689/8765/0183/files/86b4ef8f-e08c-43e3-a6f5-a1e7d3858436-Max-Origin.webp?v=1794487695
     Price: $58.04 USD
 - [Printed Ruffled V-Neck Balloon Sleeve Jumpsuit](https://bohohum.shop/products/printed-ruffled-v-neck-balloon-sleeve-jumpsuit): Features: Basic style Sheer: Opaque Material composition: 100% polyester Care instructions: Machine wash cold. Tumble dry low. Imported Product measurements:S:Top Length 57.87 in, Shoulder 14.57 in, Bust 37.40 in, Waist 25.98 in, Waist Stretch Amount 43.50 in, Sleeve Length 23.23 in, HIP 45.67 inM:Top Length 58.50 in, Shoulder 14.96 in, Bust 38.98 in, Waist 27.56 in, Waist Stretch Amount 45.08 in, Sleeve Length 23.62 in, HIP 47.24 inL:Top Length 59.45 in, Shoulder 15.55 in, Bust 41.34 in, Waist 29.92 in, Waist Stretch Amount 47.44 in, Sleeve Length 24.09 in, HIP 49.61 inXL:Top Length 60.39 in, Shoulder 16.14 in, Bust 43.70 in, Waist 32.28 in, Waist Stretch Amount 49.80 in, Sleeve Length 24.57 in, HIP 51.97 in
-  Updated: 2026-12-02T14:06:23Z
+  Updated: 2026-12-16T17:23:24Z
   Vendor: Trendsi
   Product Type: 
   Availability: Available
@@ -1507,7 +1429,7 @@
     Image: https://cdn.shopify.com/s/files/1/0689/8765/0183/files/4f11927a-96d6-4183-a306-9a0ef9011cf1-Max.webp?v=1794487811
     Price: $46.20 USD
 - [Solid Color Cap Sleeve Knot Waist Shift Jumpsuit](https://bohohum.shop/products/solid-color-cap-sleeve-knot-waist-shift-jumpsuit): Features:Tied Material composition:95% polyester, 5% elastane Care instructions:Machine wash cold. Tumble dry low. Imported Product Measurements (Measurements by inches) & Size Conversion Size Inseam Waist Bust Hip Top Length Sleeve Length S 29.3 28.3 38.2 40.9 40.9 9.2 M 29.3 30.7 40.6 43.3 41.3 9.6 L 29.4 33.1 42.9 45.7 41.7 10.1 XL 29.4 36.2 46.1 48.8 42.1 10.8
-  Updated: 2026-12-02T14:06:22Z
+  Updated: 2026-12-16T17:23:24Z
   Vendor: Trendsi
   Product Type: 
   Availability: Available
@@ -1529,7 +1451,7 @@
     Image: https://cdn.shopify.com/s/files/1/0689/8765/0183/files/b53e2aa5-eb47-40e7-9279-6bf21d1c5c34-Max.jpg?v=1794487855
     Price: $71.85 USD
 - [Halter Neck Wide Leg Jumpsuit](https://bohohum.shop/products/halter-neck-wide-leg-jumpsuit): Features:Buttoned Material composition:95% polyester, 5% elastane Care instructions:Machine wash cold. Tumble dry low. Imported Product Measurements (Measurements by inches) & Size Conversion Size Waist Bust Top Length Hip S 23.6-38.6 26-35.4 57.9 42.9 M 25.2-40.2 27.6-37 58.3 44.5 L 27.6-42.5 29.9-39.4 59.3 46.9 XL 29.9-44.9 32.3-41.7 60 49.2
-  Updated: 2026-12-02T14:06:21Z
+  Updated: 2026-12-16T17:23:24Z
   Vendor: Trendsi
   Product Type: 
   Availability: Available
@@ -1551,7 +1473,7 @@
     Image: https://cdn.shopify.com/s/files/1/0689/8765/0183/files/d531fa20-f98a-47ee-9688-a386540cce34-Max.jpg?v=1794487891
     Price: $44.13 USD
 - [Printed Wide Leg Tube Jumpsuit](https://bohohum.shop/products/printed-wide-leg-tube-jumpsuit): Features: Pocketed, Tied Material composition: 88% viscose, 12% polyamide Care instructions: Machine wash cold. Tumble dry low. Imported Product Measurements (Measurements by inches) & Size Conversion Size US Top Length Bust Waist Stretch Amount Waist Hip S 4 49.2 25.2 34.6 29.1 43.3 M 6/8 49.8 26.8 36.2 30.7 44.9 L 10/12 50.4 29.1 38.6 33.1 47.2 XL 14 50.9 31.5 40.9 35.4 49.6
-  Updated: 2026-12-02T14:06:21Z
+  Updated: 2026-12-17T09:01:27Z
   Vendor: Trendsi
   Product Type: 
   Availability: Available
@@ -1573,7 +1495,7 @@
     Image: https://cdn.shopify.com/s/files/1/0689/8765/0183/files/7f2c5f02-87af-4475-924d-e0fefa933831-Max-Origin.webp?v=1794487995
     Price: $52.05 USD
 - [Full Size Drawstring V-Neck Short Sleeve Romper](https://bohohum.shop/products/full-size-drawstring-v-neck-short-sleeve-romper): Features: Drawstring Sheer: Opaque Material composition: 95% polyester, 5% spandex Care instructions: Machine wash cold. Tumble dry low. Imported Product Measurements (Measurements by inches) & Size Conversion Size US Bust Waist Top Length S 2/4 35.4 32.3 32.3 M 6/8 37.4 34.3 32.7 L 10 39.4 36.2 33.1 XL 12 41.3 38.2 33.5 2XL 14 43.3 40.2 33.9 3XL 16 45.3 42.1 34.3
-  Updated: 2026-12-02T14:06:20Z
+  Updated: 2026-12-16T17:23:25Z
   Vendor: Trendsi
   Product Type: 
   Availability: Available
@@ -1675,7 +1597,7 @@
     Image: https://cdn.shopify.com/s/files/1/0689/8765/0183/files/cd5083e9-68b8-41de-849e-c03f6c6011fa-Max.webp?v=1794488082
     Price: $30.02 USD
 - [Tie Strap Wide Leg Jumpsuit](https://bohohum.shop/products/tie-strap-wide-leg-jumpsuit): Features:Tied,Smocked Material composition:85% viscose, 15% polyamide Care instructions:Machine wash cold. Tumble dry low. Imported Product Measurements (Measurements by inches) & Size Conversion Size Top Length Bust Waist Hip Inseam S 52.6 34.3 25.6 41.7 30.7 M 53.1 40.2 27.2 43.3 30.9 L 54.1 42.5 29.5 45.7 31.2 XL 55.1 44.9 31.9 48 31.5
-  Updated: 2026-12-02T14:06:19Z
+  Updated: 2026-12-16T17:23:26Z
   Vendor: Trendsi
   Product Type: 
   Availability: Available
@@ -1697,7 +1619,7 @@
     Image: https://cdn.shopify.com/s/files/1/0689/8765/0183/files/c15e4cae-473b-40f7-90b4-453912e8c9bd-Max-Origin.webp?v=1794488106
     Price: $61.99 USD
 - [Printed Surplice Half Sleeve Romper](https://bohohum.shop/products/printed-surplice-half-sleeve-romper): Features: Tied Sheer: Opaque Material composition: 100% polyester Care instructions: Machine wash cold. Tumble dry low. Imported Product Measurements (Measurements by inches) & Size Conversion Size US Top Length Bust Sleeve Length S 4 32.3 37.8 17.3 M 6/8 32.7 39.4 17.3 L 10/12 33.1 41.7 17.7 XL 14 33.5 44.1 17.7 2XL 16 33.9 45.7 18.1
-  Updated: 2026-12-02T14:06:19Z
+  Updated: 2026-12-16T17:23:26Z
   Vendor: Trendsi
   Product Type: 
   Availability: Available
@@ -1743,7 +1665,7 @@
     Image: https://cdn.shopify.com/s/files/1/0689/8765/0183/files/6961be71-ccdb-471c-bdf3-064a0e7427f1-Max.webp?v=1794488126
     Price: $39.06 USD
 - [Printed Split Wide Leg Long Pants](https://bohohum.shop/products/printed-split-wide-leg-long-pants): Pattern type: Printed Style: Vacation Features: Split Length: Long Material composition: 95% polyester, 5% spandex Care instructions: Machine wash cold. Tumble dry low. Imported Product measurements: S: length 40.4 in, inseam 28.5 in, waist 25.7 in, hip 41.3 inM: length 40.8 in, inseam 28.7 in, waist 27.3 in, hip 42.9 inL: length 41.3 in, inseam 29 in, waist 29.6 in, hip 45.2 inXL: length 41.9 in, inseam 29.3 in, waist 32 in, hip 47.6 in2XL: length 42.5 in, inseam 29.6 in, waist 34.3 in, hip 49.9 in
-  Updated: 2026-12-02T14:06:18Z
+  Updated: 2026-12-16T17:23:26Z
   Vendor: Trendsi
   Product Type: 
   Availability: Available
@@ -1769,7 +1691,7 @@
     Image: https://cdn.shopify.com/s/files/1/0689/8765/0183/files/fb80c1708edb4adb87385142ae1760af-Max.jpg?v=1794488340
     Price: $36.40 USD
 - [Floral Layered Ruffle Mini Skirt](https://bohohum.shop/products/floral-layered-ruffle-mini-skirt): Features:Ruffled,Layered Body:Not lined Material composition:95% polyester, 5% spandex Care instructions:Machine wash cold. Tumble dry low. Imported Product Measurements (Measurements by inches) & Size Conversion Size Length Waist XS 16.5 21.7 S 16.9 23.6 M 17.3 25.6 L 17.7 27.6 XL 18.1 29.5 2XL 18.5 31.5
-  Updated: 2026-12-02T14:06:18Z
+  Updated: 2026-12-16T17:23:27Z
   Vendor: Trendsi
   Product Type: 
   Availability: Available
@@ -1799,7 +1721,7 @@
     Image: https://cdn.shopify.com/s/files/1/0689/8765/0183/files/f32bdb0d-a4c5-43ce-95fa-760090b2883d-Max-Origin.webp?v=1794488443
     Price: $63.78 USD
 - [Printed Maxi Skirt with Pockets](https://bohohum.shop/products/printed-maxi-skirt-with-pockets): Features: Pocketed, Drawstring Sheer: Opaque Body: Not lined Material composition: 100% polyester Care instructions: Machine wash cold. Tumble dry low. Imported Product Measurements (Measurements by inches) & Size Conversion Size US Length Waist S 4 40.6 24.4 M 6/8 40.9 26 L 10/12 41.3 27.6 XL 14 41.7 29.9 2XL 16 42.1 32.3
-  Updated: 2026-12-02T14:06:17Z
+  Updated: 2026-12-16T17:23:27Z
   Vendor: Trendsi
   Product Type: 
   Availability: Available
@@ -1825,14 +1747,14 @@
     Image: https://cdn.shopify.com/s/files/1/0689/8765/0183/files/38422b5a-cf82-4615-a3b9-6565eb2dda5b-Max.webp?v=1794488494
     Price: $37.41 USD
 - [Embroidered Baseball Cap](https://bohohum.shop/products/embroidered-baseball-cap): Pieces:1-piece Material:cotton Imported Product Measurements (Measurements by inches) & Size Conversion Size Actual Height One Size 5.1
-  Updated: 2026-12-02T14:06:16Z
+  Updated: 2026-12-16T17:23:27Z
   Vendor: Trendsi
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0689/8765/0183/files/e721454ce1fa47f3b7e0dd05b806673b-Max-Origin.webp?v=1794488660
   Price: $19.24 USD
 - [Floral Embroidered Adjustable Baseball Cap](https://bohohum.shop/products/floral-embroidered-adjustable-baseball-cap): Pieces:1-piece Material:cotton Imported Product Measurements (Measurements by inches) & Size Conversion Size Actual Height One Size 5.1
-  Updated: 2026-12-02T14:06:16Z
+  Updated: 2026-12-16T17:23:28Z
   Vendor: Trendsi
   Product Type: 
   Availability: Available
@@ -1850,7 +1772,7 @@
     Image: https://cdn.shopify.com/s/files/1/0689/8765/0183/files/8abb4a1ab37e49299ce05f0734aab3f8-Max-Origin.webp?v=1794488686
     Price: $16.77 USD
 - [Contrast Stitch Baseball Cap](https://bohohum.shop/products/contrast-stitch-baseball-cap): Pieces:1-piece Material:cotton Imported Product Measurements (Measurements by inches) & Size Conversion Size Actual Height One Size 5.1
-  Updated: 2026-12-02T14:06:15Z
+  Updated: 2026-12-16T17:23:28Z
   Vendor: Trendsi
   Product Type: 
   Availability: Available
@@ -1872,7 +1794,7 @@
     Image: https://cdn.shopify.com/s/files/1/0689/8765/0183/files/a7f79910-ba41-45be-a109-85c7f7712c2f-Max-Origin.webp?v=1794488728
     Price: $22.34 USD
 - [Alloy Buckle Elastic Belt](https://bohohum.shop/products/alloy-buckle-elastic-belt): Material: PU, alloy Imported Product measurements: Size: 25.6*0.7 inBuckle: 2.8 in
-  Updated: 2026-12-02T14:06:14Z
+  Updated: 2026-12-16T17:23:29Z
   Vendor: Trendsi
   Product Type: 
   Availability: Available
@@ -1894,7 +1816,7 @@
     Image: https://cdn.shopify.com/s/files/1/0689/8765/0183/files/5c9e1e43944441079373ad86e1b22dcc-Max.jpg?v=1794488755
     Price: $11.20 USD
 - [Golden Buckle Leather Belt](https://bohohum.shop/products/golden-buckle-leather-belt): Pieces:1-piece Material:Cowhide Leather Imported Product Measurements (Measurements by inches) & Size Conversion Size Actual Length One Size 39.4
-  Updated: 2026-12-02T14:06:13Z
+  Updated: 2026-12-16T17:23:29Z
   Vendor: Trendsi
   Product Type: 
   Availability: Available
@@ -1916,7 +1838,7 @@
     Image: https://cdn.shopify.com/s/files/1/0689/8765/0183/files/6ce5bdaa-eac9-4dcf-89d7-92d2ad500d07-Max.jpg?v=1794488791
     Price: $74.98 USD
 - [Golden Buckle Belt](https://bohohum.shop/products/golden-buckle-belt): Pieces:1-piece Material:Cowhide Leather Imported Product Measurements (Measurements by inches) & Size Conversion Size Actual Length ONESIZE 39.4
-  Updated: 2026-12-02T14:06:13Z
+  Updated: 2026-12-16T17:23:29Z
   Vendor: Trendsi
   Product Type: 
   Availability: Available
@@ -1930,7 +1852,7 @@
     Image: https://cdn.shopify.com/s/files/1/0689/8765/0183/files/a2057859-00d1-41a9-a4ee-0be70af7d101-Max.jpg?v=1794488897
     Price: $97.38 USD
 - [Fringe Trim Knit Scarf](https://bohohum.shop/products/fringe-trim-knit-scarf): Pieces:1-piece Material:Polyester fiber Imported Product Measurements (Measurements by inches) & Size Conversion Size Actual Length ONESIZE 70.9
-  Updated: 2026-12-02T14:06:12Z
+  Updated: 2026-12-16T17:23:30Z
   Vendor: Trendsi
   Product Type: 
   Availability: Available
@@ -1948,7 +1870,7 @@
     Image: https://cdn.shopify.com/s/files/1/0689/8765/0183/files/5fcc8e640a1442d3a86479524e8aea1c-Max-Origin.webp?v=1794488966
     Price: $38.44 USD
 - [Contrast Raw Hem Scarf](https://bohohum.shop/products/contrast-raw-hem-scarf): Pieces:1-piece Material:Polyester Imported Product Measurements (Measurements by inches) & Size Conversion Size Actual Length One Size 74.8
-  Updated: 2026-12-02T14:06:11Z
+  Updated: 2026-12-16T17:23:30Z
   Vendor: Trendsi
   Product Type: 
   Availability: Available
@@ -1974,7 +1896,7 @@
     Image: https://cdn.shopify.com/s/files/1/0689/8765/0183/files/8f9f1128df2e48099a8ea3e41a691c55-Max-Origin.webp?v=1794488989
     Price: $42.31 USD
 - [Floral Print Lightweight Scarf](https://bohohum.shop/products/floral-print-lightweight-scarf): Pieces:1-piece Material:Numb Imported Product Measurements (Measurements by inches) & Size Conversion Size Actual Length ONESIZE 72.8
-  Updated: 2026-11-13T01:11:26Z
+  Updated: 2026-12-16T17:23:30Z
   Vendor: Trendsi
   Product Type: 
   Availability: Available
@@ -1996,35 +1918,35 @@
     Image: https://cdn.shopify.com/s/files/1/0689/8765/0183/files/c22d194a71bb452cb2ec4851f9127b69-Max-Origin.webp?v=1794489081
     Price: $15.78 USD
 - [18K Gold-Plated Five Layered Necklace](https://bohohum.shop/products/18k-gold-plated-five-layered-necklace): Pieces:1-piece Material:18K Gold-Plated,Alloy Care instructions:Avoid wearing during exercise, as sweat will react with the jewelry to produce silver chloride and copper sulfide, which causes the jewelry to deteriorate and corrode over time. Imported Product Measurements (Measurements by inches) & Size Conversion Size Chain length Extension chain length onesize 14.6 2
-  Updated: 2026-12-02T14:06:11Z
+  Updated: 2026-12-18T01:26:45Z
   Vendor: Trendsi
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0689/8765/0183/files/ed68a8894b1744edaf94355c3e93575f-Max-Origin.webp?v=1794489195
   Price: $11.87 USD
 - [925 Sterling Silver 10.4 Carat Moissanite Bracelet](https://bohohum.shop/products/925-sterling-silver-10-4-carat-moissanite-bracelet): Picture style: Ghost mannequin Style: Minimalist Appearance: Minimalist design Material: 925 sterling silver, moissanite, zircon (accent stones), rhodium-plated, there are three kinds of moissanites: 1 ct (3 pieces), 0.5 ct (12 pieces), 0.1 ct (14 pieces), and the total is 10.4 ct. Craft: Polished Care: Avoid wearing during exercise, as sweat will react with the jewelry to produce silver chloride and copper sulfide. Imported Including: Moissanite jewelry over 0.3 carats includes a certificate of stone properties. Limited warranty included, please contact us for any issues related to your purchase.A matching box.Product measurements:Length: 6.5 inMoissanite: 10.4 caratWeight: 0.5 oz (15.3 g)
-  Updated: 2026-12-02T14:06:10Z
+  Updated: 2026-12-16T17:23:31Z
   Vendor: Trendsi
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0689/8765/0183/files/434d208095b34be3a108587d1b6bd9c4-Max.jpg?v=1794489213
   Price: $758.80 USD
 - [Bohemian Starfish Pendant Collarbone Necklace](https://bohohum.shop/products/bohemian-starfish-pendant-collarbone-necklace): Pieces:1-piece Material:18K Gold-Plated,Alloy,Natural stone Care instructions:Avoid wearing during exercise, as sweat will react with the jewelry to produce silver chloride and copper sulfide, which causes the jewelry to deteriorate and corrode over time. Imported Product Measurements (Measurements by inches) & Size Conversion Size Chain length Extension chain length onesize 17.7 2
-  Updated: 2026-12-02T14:06:10Z
+  Updated: 2026-12-16T17:23:32Z
   Vendor: Trendsi
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0689/8765/0183/files/1bea3ff0-db13-415a-ac10-5e9ce743212a-Max-Origin.webp?v=1794489272
   Price: $12.71 USD
 - [Tassel Star‑Moon Synthetic Pearl Pendant Choker](https://bohohum.shop/products/tassel-star-moon-synthetic-pearl-pendant-choker): Pieces:1-piece Material:Synthetic Pearl,Alloy Care instructions:Avoid wearing during exercise, as sweat will react with the jewelry to produce silver chloride and copper sulfide, which causes the jewelry to deteriorate and corrode over time. Imported Product Measurements (Measurements by inches) & Size Conversion Size Chain length Extension chain length onesize 15.4 3.9
-  Updated: 2026-12-02T14:06:09Z
+  Updated: 2026-12-16T17:23:32Z
   Vendor: Trendsi
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0689/8765/0183/files/5dd1b255-4237-48bc-84e5-c6e49125f68b-Max-Origin.webp?v=1794489314
   Price: $13.58 USD
 - [Elegant Gold Chain Hand Bracelet with Rhinestone Accents](https://bohohum.shop/products/elegant-gold-chain-hand-bracelet-with-rhinestone-accents): Pieces:1-piece Material:18K Gold-Plated,Alloy,Rhinestone,Silver-plated Care instructions:Avoid wearing during exercise, as sweat will react with the jewelry to produce silver chloride and copper sulfide, which causes the jewelry to deteriorate and corrode over time. Imported Product Measurements (Measurements by inches) & Size Conversion Size Chain length onesize 6.3
-  Updated: 2026-12-02T14:06:09Z
+  Updated: 2026-12-16T17:23:32Z
   Vendor: Trendsi
   Product Type: 
   Availability: Available
@@ -2038,14 +1960,14 @@
     Image: https://cdn.shopify.com/s/files/1/0689/8765/0183/files/f884a6d3-ccce-4be3-a59e-ae47252d7682-Max-Origin.webp?v=1794489344
     Price: $15.15 USD
 - [Heart Layered Bracelet](https://bohohum.shop/products/heart-layered-bracelet): Tip: The patterns and colors of natural stones will not be exactly the same for each piece. Please refer to the actual product for an accurate representation. Style: Modern Material: Opal, Imperial jasper, Crystal, Natural stone Care: 1. Use a soft cloth to wipe. After each wear, you can use a soft cloth to wipe.2. Avoid contact with water, as prolonged exposure to moisture can cause discoloration.3. Store properly. If not wearing the jewelry for a long time, it is recommended to store it properly to avoid prolonged exposure to air, which can cause oxidation. Imported Product measurements: Chain length: 19.7 inWeight: 1 oz
-  Updated: 2026-12-02T14:06:08Z
+  Updated: 2026-12-16T17:23:33Z
   Vendor: Trendsi
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0689/8765/0183/files/b34fea95cc7e465b850ecd9a196ec00b-Max.jpg?v=1794489394
   Price: $39.20 USD
 - [Boho Lace Trim V-Neck Mini Dress](https://bohohum.shop/products/boho-lace-trim-v-neck-mini-dress): Features:Lace Detail Stretch:No stretch Body:Not lined Material composition:100% polyetser Care instructions:Machine wash cold. Tumble dry low. Imported Product Measurements (Measurements by inches) & Size Conversion Size US Length Bust S 4 35 35.4 M 6/8 35.4 37 L 10/12 35.8 43.3 XL 14 36.2 45.7
-  Updated: 2026-12-02T14:06:08Z
+  Updated: 2026-12-16T17:23:33Z
   Vendor: Trendsi
   Product Type: 
   Availability: Available
@@ -2067,7 +1989,7 @@
     Image: https://cdn.shopify.com/s/files/1/0689/8765/0183/files/2cf392db266a4da185bfee84607bcadb-Max-Origin.webp?v=1794552593
     Price: $38.89 USD
 - [Openwork Tassel Open Front Knit Cover Up](https://bohohum.shop/products/openwork-tassel-open-front-knit-cover-up): Features: Openwork, Sheer Stretch: No stretch Material composition: 100% polyester Care instructions: Hand wash. Do not dry clean. Imported Product Measurements (Measurements by inches) & Size Conversion Size Top Length One-size 25.6
-  Updated: 2026-12-02T14:06:07Z
+  Updated: 2026-12-16T17:23:34Z
   Vendor: Trendsi
   Product Type: 
   Availability: Available
@@ -2081,7 +2003,7 @@
     Image: https://cdn.shopify.com/s/files/1/0689/8765/0183/files/5f0c6d53-7b77-4dcf-812f-71d912608fd8-Max-Origin.webp?v=1795439196
     Price: $30.66 USD
 - [Umgee Solid Tiered Midi Dress](https://bohohum.shop/products/umgee-solid-tiered-midi-dress): Clean solid hue offers effortless minimalist elegance, while layered tiered construction lends soft flowing movement with every step. The modest midi length balances casual comfort and subtle sophistication, made from smooth lightweight fabric suitable for all-day wear. It easily matches sandals, sneakers or layered jackets to adapt to daily outings and casual events. Features:Basic style,Frill,Tiered,Ruched,Ruffled Stretch:No stretch Body:Not lined Material composition:90% Viscose 10% Nylon Care instructions:Machine wash cold. Tumble dry low. Imported Product Measurements (Measurements by inches) & Size Conversion Size Bust Waist Hip S 35-36 27-28 35-37 M 37-38 29-30 38-39 L 39-40 31-32 40-41
-  Updated: 2026-12-10T22:26:13Z
+  Updated: 2026-12-16T17:23:34Z
   Vendor: Trendsi
   Product Type: 
   Availability: Available
@@ -2099,7 +2021,7 @@
     Image: https://cdn.shopify.com/s/files/1/0689/8765/0183/files/7c79063a-f41d-41d1-9b77-b3f11c6bb127-Max-Origin.webp?v=1796935017
     Price: $60.10 USD
 - [Cable-Knit Batwing Sleeve Sweater](https://bohohum.shop/products/cable-knit-batwing-sleeve-sweater): Features:Basic style Stretch:Slightly stretchy Material composition:100% polyester Care instructions:Machine wash cold. Tumble dry low. Imported Product Measurements (Measurements by inches) & Size Conversion Size Bust Top Length Sleeve Length S 45.7 23.6 12.6 M 47.2 24 12.8 L 49.6 24.4 13 XL 52 24.8 13.2
-  Updated: 2026-12-10T22:30:07Z
+  Updated: 2026-12-16T17:23:34Z
   Vendor: Trendsi
   Product Type: 
   Availability: Available
@@ -2185,7 +2107,7 @@
     Image: https://cdn.shopify.com/s/files/1/0689/8765/0183/files/b5d6110b88b9f51dcf07b976d17bbe52-14797a58-v3-Max-Origin.webp?v=1796935332
     Price: $40.92 USD
 - [Full Size Fuzzy V-Neck Button-Side Sweater Dress Plus Size](https://bohohum.shop/products/full-size-fuzzy-v-neck-button-side-sweater-dress-plus-size): Features:Slit,Decorative Button Fit type:Relaxed fit Includes:Accessories not included Stretch:Slightly stretchy Material composition:100% Polyester Care instructions:Hand wash cold. Do not tumble dry. Imported Product Measurements (Measurements by inches) & Size Conversion Size Bust Shoulder Sleeve Length S 36.2 15.4 24.8 M 38.2 15.9 25.2 L 44.1 16.5 25.6 XL 46.1 17.1 26 2XL 47.2 17.7 26.4 3XL 49.2 18.3 26.8
-  Updated: 2026-12-10T22:30:01Z
+  Updated: 2026-12-16T17:23:35Z
   Vendor: Trendsi
   Product Type: 
   Availability: Available
@@ -2263,7 +2185,7 @@
     Image: https://cdn.shopify.com/s/files/1/0689/8765/0183/files/85356dfed1597b72920585ec5498d102-e4e80d96-v3-erase-Max-Origin.webp?v=1796935363
     Price: $52.52 USD
 - [V-Neck Leopard Print Sweater](https://bohohum.shop/products/v-neck-leopard-print-sweater): Features:Asymmetrical,Ribbed,Oversized Fit type:Oversized Stretch:Slightly stretchy Material composition:100% acrylic Care instructions:Hand wash cold. Do not tumble dry. Imported Product Measurements (Measurements by inches) & Size Conversion Size Bust Top Length S 44.1 26.8 M 45.7 27.2 L 48 27.6 XL 50.4 28
-  Updated: 2026-12-10T22:22:03Z
+  Updated: 2026-12-16T17:23:35Z
   Vendor: Trendsi
   Product Type: 
   Availability: Available
@@ -2380,35 +2302,924 @@
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0689/8765/0183/files/5c83a7c1-5233-46f1-b2a6-252487e0a2dd-Max-Origin.webp?v=1796935431
     Price: $44.50 USD
+- [Multi-Color Striped Short Sleeve Pullover Sweater](https://bohohum.shop/products/multi-color-striped-short-sleeve-pullover-sweater): Features:Basic style Stretch:Stretchy Material composition:100% acrylic Care instructions:Machine wash cold. Tumble dry low. Imported Product Measurements (Measurements by inches) & Size Conversion Size Top Length Bust Sleeve Length S 22.8 42.1 7.5 M 23.6 44.5 7.5 L 24.4 46.9 7.5 XL 25.2 50 7.5
+  Updated: 2026-12-17T23:40:56Z
+  Vendor: Trendsi
+  Product Type: 
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0689/8765/0183/files/d09b0462-be27-4136-a3da-a35eb41e4f04-Max-Origin.webp?v=1797269800
+  - [Multicolor / S](https://bohohum.shop/products/multi-color-striped-short-sleeve-pullover-sweater?variant=47137595228295)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0689/8765/0183/files/d09b0462-be27-4136-a3da-a35eb41e4f04-Max-Origin.webp?v=1797269800
+    Price: $56.02 USD
+  - [Multicolor / M](https://bohohum.shop/products/multi-color-striped-short-sleeve-pullover-sweater?variant=47137595261063)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0689/8765/0183/files/d09b0462-be27-4136-a3da-a35eb41e4f04-Max-Origin.webp?v=1797269800
+    Price: $56.02 USD
+  - [Multicolor / L](https://bohohum.shop/products/multi-color-striped-short-sleeve-pullover-sweater?variant=47137595293831)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0689/8765/0183/files/d09b0462-be27-4136-a3da-a35eb41e4f04-Max-Origin.webp?v=1797269800
+    Price: $56.02 USD
+  - [Multicolor / XL](https://bohohum.shop/products/multi-color-striped-short-sleeve-pullover-sweater?variant=47137595326599)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0689/8765/0183/files/d09b0462-be27-4136-a3da-a35eb41e4f04-Max-Origin.webp?v=1797269800
+    Price: $56.02 USD
+- [Full Size Boho Chic Leopard Print Fringe Trim Cardigan Plus Size](https://bohohum.shop/products/full-size-boho-chic-leopard-print-fringe-trim-cardigan-plus-size): Features:Fringe,Tassel Fit type:Relaxed fit Includes:Accessories not included Stretch:No stretch Material composition:100% Polyester Care instructions:Hand wash cold. Do not tumble dry. Imported Product Measurements (Measurements by inches) & Size Conversion Size Bust Top Length Sleeve Length S 38.6 26 23.6 M 40.2 26.8 24 L 41.7 27.6 24.4 XL 43.3 28.3 24.8 2XL 44.9 29.1 25.2 3XL 46.5 29.9 25.6
+  Updated: 2026-12-16T17:23:36Z
+  Vendor: Trendsi
+  Product Type: 
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0689/8765/0183/files/9e289dd7082a697cf56b86d77f662486-3622e716-v3-Max-Origin.webp?v=1797269949
+  - [Red Leopard Print / S](https://bohohum.shop/products/full-size-boho-chic-leopard-print-fringe-trim-cardigan-plus-size?variant=47137686847623)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0689/8765/0183/files/9e289dd7082a697cf56b86d77f662486-3622e716-v3-Max-Origin.webp?v=1797269949
+    Price: $47.50 USD
+  - [Red Leopard Print / M](https://bohohum.shop/products/full-size-boho-chic-leopard-print-fringe-trim-cardigan-plus-size?variant=47137686880391)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0689/8765/0183/files/9e289dd7082a697cf56b86d77f662486-3622e716-v3-Max-Origin.webp?v=1797269949
+    Price: $47.50 USD
+  - [Red Leopard Print / L](https://bohohum.shop/products/full-size-boho-chic-leopard-print-fringe-trim-cardigan-plus-size?variant=47137686913159)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0689/8765/0183/files/9e289dd7082a697cf56b86d77f662486-3622e716-v3-Max-Origin.webp?v=1797269949
+    Price: $47.50 USD
+  - [Red Leopard Print / XL](https://bohohum.shop/products/full-size-boho-chic-leopard-print-fringe-trim-cardigan-plus-size?variant=47137686945927)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0689/8765/0183/files/9e289dd7082a697cf56b86d77f662486-3622e716-v3-Max-Origin.webp?v=1797269949
+    Price: $47.50 USD
+  - [Red Leopard Print / 2XL](https://bohohum.shop/products/full-size-boho-chic-leopard-print-fringe-trim-cardigan-plus-size?variant=47137686978695)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0689/8765/0183/files/9e289dd7082a697cf56b86d77f662486-3622e716-v3-Max-Origin.webp?v=1797269949
+    Price: $47.50 USD
+  - [Red Leopard Print / 3XL](https://bohohum.shop/products/full-size-boho-chic-leopard-print-fringe-trim-cardigan-plus-size?variant=47137687011463)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0689/8765/0183/files/9e289dd7082a697cf56b86d77f662486-3622e716-v3-Max-Origin.webp?v=1797269949
+    Price: $47.50 USD
+- [Floral Embroidered Ruffle Sleeve Blouse](https://bohohum.shop/products/floral-embroidered-ruffle-sleeve-blouse): Features:Ruffled,Embroidered Fit type:Regular type Closure type:Pullover Stretch:No stretch Material composition:100% Polyester Care instructions:Hand wash cold. Do not tumble dry. Imported Product Measurements (Measurements by inches) & Size Conversion Size Top Length Shoulder Bust Sleeve Length S 24.8 15.4 38.6 7.9 M 25.2 15.7 40.2 8.1 L 25.8 16.1 42.5 8.4 XL 26.4 16.5 44.9 8.7
+  Updated: 2026-12-16T17:23:36Z
+  Vendor: Trendsi
+  Product Type: 
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0689/8765/0183/files/fde8a51162d2e95584a51a7a7458b3d6-2ef93f87-v3-Max-Origin.webp?v=1797270042
+  - [Green 13528 / S](https://bohohum.shop/products/floral-embroidered-ruffle-sleeve-blouse?variant=47137742749831)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0689/8765/0183/files/fde8a51162d2e95584a51a7a7458b3d6-2ef93f87-v3-Max-Origin.webp?v=1797270042
+    Price: $33.82 USD
+  - [Green 13528 / M](https://bohohum.shop/products/floral-embroidered-ruffle-sleeve-blouse?variant=47137742782599)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0689/8765/0183/files/fde8a51162d2e95584a51a7a7458b3d6-2ef93f87-v3-Max-Origin.webp?v=1797270042
+    Price: $33.82 USD
+  - [Green 13528 / L](https://bohohum.shop/products/floral-embroidered-ruffle-sleeve-blouse?variant=47137742815367)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0689/8765/0183/files/fde8a51162d2e95584a51a7a7458b3d6-2ef93f87-v3-Max-Origin.webp?v=1797270042
+    Price: $33.82 USD
+  - [Green 13528 / XL](https://bohohum.shop/products/floral-embroidered-ruffle-sleeve-blouse?variant=47137742848135)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0689/8765/0183/files/fde8a51162d2e95584a51a7a7458b3d6-2ef93f87-v3-Max-Origin.webp?v=1797270042
+    Price: $33.82 USD
+- [Full Size Leopard Sleeveless Wide Leg Jumpsuit Plus Size](https://bohohum.shop/products/full-size-leopard-sleeveless-wide-leg-jumpsuit-plus-size): Features:Pocketed,Backless,Ruched,Belted Fit type:Relaxed fit Waist line:High waist Material composition:100% Cotton Care instructions:Hand wash cold. Do not tumble dry. Imported Product Measurements (Measurements by inches) & Size Conversion Size Top Length Waist Bust Hip S 48.8 40.2 33.9 40.9 M 49.2 42.5 35.4 43.3 L 49.6 44.9 37 45.7 XL 50 47.2 38.6 48 2XL 50 51.2 40.2 52 3XL 50 55.1 41.7 55.9 4XL 50.2 59.1 43.3 59.8
+  Updated: 2026-12-16T17:23:37Z
+  Vendor: Trendsi
+  Product Type: 
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0689/8765/0183/files/6cac7e484e2ca28ca2e07bc4d6fe4273-f632bd43-v3-Max-Origin.webp?v=1797270163
+  - [Leopard Print / S](https://bohohum.shop/products/full-size-leopard-sleeveless-wide-leg-jumpsuit-plus-size?variant=47137883455623)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0689/8765/0183/files/6cac7e484e2ca28ca2e07bc4d6fe4273-f632bd43-v3-Max-Origin.webp?v=1797270163
+    Price: $51.10 USD
+  - [Leopard Print / M](https://bohohum.shop/products/full-size-leopard-sleeveless-wide-leg-jumpsuit-plus-size?variant=47137883488391)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0689/8765/0183/files/6cac7e484e2ca28ca2e07bc4d6fe4273-f632bd43-v3-Max-Origin.webp?v=1797270163
+    Price: $51.10 USD
+  - [Leopard Print / L](https://bohohum.shop/products/full-size-leopard-sleeveless-wide-leg-jumpsuit-plus-size?variant=47137883521159)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0689/8765/0183/files/6cac7e484e2ca28ca2e07bc4d6fe4273-f632bd43-v3-Max-Origin.webp?v=1797270163
+    Price: $51.10 USD
+  - [Leopard Print / XL](https://bohohum.shop/products/full-size-leopard-sleeveless-wide-leg-jumpsuit-plus-size?variant=47137883553927)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0689/8765/0183/files/6cac7e484e2ca28ca2e07bc4d6fe4273-f632bd43-v3-Max-Origin.webp?v=1797270163
+    Price: $51.10 USD
+  - [Leopard Print / 2XL](https://bohohum.shop/products/full-size-leopard-sleeveless-wide-leg-jumpsuit-plus-size?variant=47137883586695)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0689/8765/0183/files/6cac7e484e2ca28ca2e07bc4d6fe4273-f632bd43-v3-Max-Origin.webp?v=1797270163
+    Price: $51.10 USD
+  - [Leopard Print / 3XL](https://bohohum.shop/products/full-size-leopard-sleeveless-wide-leg-jumpsuit-plus-size?variant=47137883619463)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0689/8765/0183/files/6cac7e484e2ca28ca2e07bc4d6fe4273-f632bd43-v3-Max-Origin.webp?v=1797270163
+    Price: $51.10 USD
+  - [Leopard Print / 4XL](https://bohohum.shop/products/full-size-leopard-sleeveless-wide-leg-jumpsuit-plus-size?variant=47137883652231)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0689/8765/0183/files/6cac7e484e2ca28ca2e07bc4d6fe4273-f632bd43-v3-Max-Origin.webp?v=1797270163
+    Price: $51.10 USD
+- [Floral Applique Distressed Denim Jacket](https://bohohum.shop/products/floral-applique-distressed-denim-jacket): Features:Washed,Applique,Zipper,Embroidered Fit type:Regular type Closure type:Zip up Stretch:No stretch Material composition:100% Polyester Care instructions:Hand wash cold. Do not tumble dry. Imported Product Measurements (Measurements by inches) & Size Conversion Size Top Length Bust Sleeve Length S 20.5 39.4 24 M 20.9 40.9 24.4 L 21.3 43.3 24.8 XL 21.7 45.7 25.2
+  Updated: 2026-12-16T17:23:37Z
+  Vendor: Trendsi
+  Product Type: 
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0689/8765/0183/files/87e1f716ff581fee82c3eeb3f27609e9-035a8d43-v3-Max-Origin.webp?v=1797270211
+  - [Blue / S](https://bohohum.shop/products/floral-applique-distressed-denim-jacket?variant=47137888993415)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0689/8765/0183/files/87e1f716ff581fee82c3eeb3f27609e9-035a8d43-v3-Max-Origin.webp?v=1797270211
+    Price: $55.24 USD
+  - [Blue / M](https://bohohum.shop/products/floral-applique-distressed-denim-jacket?variant=47137889026183)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0689/8765/0183/files/87e1f716ff581fee82c3eeb3f27609e9-035a8d43-v3-Max-Origin.webp?v=1797270211
+    Price: $55.24 USD
+  - [Blue / L](https://bohohum.shop/products/floral-applique-distressed-denim-jacket?variant=47137889058951)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0689/8765/0183/files/87e1f716ff581fee82c3eeb3f27609e9-035a8d43-v3-Max-Origin.webp?v=1797270211
+    Price: $55.24 USD
+  - [Blue / XL](https://bohohum.shop/products/floral-applique-distressed-denim-jacket?variant=47137889091719)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0689/8765/0183/files/87e1f716ff581fee82c3eeb3f27609e9-035a8d43-v3-Max-Origin.webp?v=1797270211
+    Price: $55.24 USD
+- [Vintage Washed Denim Jacket with Lace Ruffle Hem](https://bohohum.shop/products/vintage-washed-denim-jacket-with-lace-ruffle-hem): Features:Buttoned,Lace Detail Stretch:Slightly stretchy Material composition:95%cotton,5%spandex Care instructions:Machine wash cold. Tumble dry low. Imported Product Measurements (Measurements by inches) & Size Conversion Size Top Length Bust Sleeve Length S 24.8 36.2 25.2 M 25.2 37.8 25.6 L 25.6 39.4 26 XL 26 41.7 26.4 2XL 26.4 44.1 26.8
+  Updated: 2026-12-16T17:23:38Z
+  Vendor: Trendsi
+  Product Type: 
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0689/8765/0183/files/a24c79039fe24faf83908c1eef9f4000-Max-Origin.webp?v=1797270244
+  - [Light Blue / S](https://bohohum.shop/products/vintage-washed-denim-jacket-with-lace-ruffle-hem?variant=47137892892807)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0689/8765/0183/files/a24c79039fe24faf83908c1eef9f4000-Max-Origin.webp?v=1797270244
+    Price: $51.94 USD
+  - [Light Blue / M](https://bohohum.shop/products/vintage-washed-denim-jacket-with-lace-ruffle-hem?variant=47137892925575)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0689/8765/0183/files/a24c79039fe24faf83908c1eef9f4000-Max-Origin.webp?v=1797270244
+    Price: $51.94 USD
+  - [Light Blue / L](https://bohohum.shop/products/vintage-washed-denim-jacket-with-lace-ruffle-hem?variant=47137892958343)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0689/8765/0183/files/a24c79039fe24faf83908c1eef9f4000-Max-Origin.webp?v=1797270244
+    Price: $51.94 USD
+  - [Light Blue / XL](https://bohohum.shop/products/vintage-washed-denim-jacket-with-lace-ruffle-hem?variant=47137892991111)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0689/8765/0183/files/a24c79039fe24faf83908c1eef9f4000-Max-Origin.webp?v=1797270244
+    Price: $51.94 USD
+  - [Light Blue / 2XL](https://bohohum.shop/products/vintage-washed-denim-jacket-with-lace-ruffle-hem?variant=47137893023879)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0689/8765/0183/files/a24c79039fe24faf83908c1eef9f4000-Max-Origin.webp?v=1797270244
+    Price: $51.94 USD
+- [Vintage Washed Slim-Fit Denim Jacket](https://bohohum.shop/products/vintage-washed-slim-fit-denim-jacket): Features:Basic style,Buttoned Stretch:No stretch Material composition:95%cotton,5%spandex Care instructions:Machine wash cold. Tumble dry low. Imported Product Measurements (Measurements by inches) & Size Conversion Size Top Length Bust Sleeve Length S 22 37.4 23.6 M 22.8 39.4 24 L 23.6 41.3 24.4 XL 24.4 43.3 24.8 2XL 25.2 45.3 25.2
+  Updated: 2026-12-16T17:23:38Z
+  Vendor: Trendsi
+  Product Type: 
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0689/8765/0183/files/15a4d827ea0e4eff9c7af6a2a573648e-Max-Origin.webp?v=1797270261
+  - [Sea Blue / S](https://bohohum.shop/products/vintage-washed-slim-fit-denim-jacket?variant=47137893875847)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0689/8765/0183/files/15a4d827ea0e4eff9c7af6a2a573648e-Max-Origin.webp?v=1797270261
+    Price: $52.18 USD
+  - [Sea Blue / M](https://bohohum.shop/products/vintage-washed-slim-fit-denim-jacket?variant=47137893908615)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0689/8765/0183/files/15a4d827ea0e4eff9c7af6a2a573648e-Max-Origin.webp?v=1797270261
+    Price: $52.18 USD
+  - [Sea Blue / L](https://bohohum.shop/products/vintage-washed-slim-fit-denim-jacket?variant=47137893941383)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0689/8765/0183/files/15a4d827ea0e4eff9c7af6a2a573648e-Max-Origin.webp?v=1797270261
+    Price: $52.18 USD
+  - [Sea Blue / XL](https://bohohum.shop/products/vintage-washed-slim-fit-denim-jacket?variant=47137893974151)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0689/8765/0183/files/15a4d827ea0e4eff9c7af6a2a573648e-Max-Origin.webp?v=1797270261
+    Price: $52.18 USD
+  - [Sea Blue / 2XL](https://bohohum.shop/products/vintage-washed-slim-fit-denim-jacket?variant=47137894006919)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0689/8765/0183/files/15a4d827ea0e4eff9c7af6a2a573648e-Max-Origin.webp?v=1797270261
+    Price: $52.18 USD
+- [Vintage Washed Western Denim Jacket](https://bohohum.shop/products/vintage-washed-western-denim-jacket): Features:Buttoned,Washed Thickness:Normal Body:Not lined Material composition:100% polyester Care instructions:Machine wash cold. Tumble dry low. Imported Product Measurements (Measurements by inches) & Size Conversion Size Top Length Bust Sleeve Length S 22.8 37.4 23.8 M 23.6 39.4 24.2 L 24.4 41.3 24.6 XL 25.2 43.3 25 2XL 26.8 45.3 25.4
+  Updated: 2026-12-16T17:23:38Z
+  Vendor: Trendsi
+  Product Type: 
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0689/8765/0183/files/a98dbb94541f498d8d966826745509ee-Max-Origin.webp?v=1797270285
+  - [Caramel / S](https://bohohum.shop/products/vintage-washed-western-denim-jacket?variant=47137896202375)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0689/8765/0183/files/a98dbb94541f498d8d966826745509ee-Max-Origin.webp?v=1797270285
+    Price: $52.18 USD
+  - [Caramel / M](https://bohohum.shop/products/vintage-washed-western-denim-jacket?variant=47137896235143)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0689/8765/0183/files/a98dbb94541f498d8d966826745509ee-Max-Origin.webp?v=1797270285
+    Price: $52.18 USD
+  - [Caramel / L](https://bohohum.shop/products/vintage-washed-western-denim-jacket?variant=47137896267911)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0689/8765/0183/files/a98dbb94541f498d8d966826745509ee-Max-Origin.webp?v=1797270285
+    Price: $52.18 USD
+  - [Caramel / XL](https://bohohum.shop/products/vintage-washed-western-denim-jacket?variant=47137896300679)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0689/8765/0183/files/a98dbb94541f498d8d966826745509ee-Max-Origin.webp?v=1797270285
+    Price: $52.18 USD
+  - [Caramel / 2XL](https://bohohum.shop/products/vintage-washed-western-denim-jacket?variant=47137896333447)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0689/8765/0183/files/a98dbb94541f498d8d966826745509ee-Max-Origin.webp?v=1797270285
+    Price: $52.18 USD
+- [Double-Breasted Ruffle Hem Jacket](https://bohohum.shop/products/double-breasted-ruffle-hem-jacket): Features:Double-breasted,Ruffled,Seam detail,Buttoned Fit type:Regular type Includes:Accessories not included Closure type:Double-breasted Thickness:Normal Body:Not lined Material composition:100% Polyester Care instructions:Hand wash cold. Do not tumble dry. Imported Product Measurements (Measurements by inches) & Size Conversion Size Bust Top Length Sleeve Length Shoulder S 37.8 26 22.8 15.7 M 39.4 26.4 23.2 16.1 L 41.7 26.8 23.6 16.5 XL 44.1 27.2 24 16.9 2XL 46.5 27.6 24.4 17.3
+  Updated: 2026-12-16T17:23:39Z
+  Vendor: Trendsi
+  Product Type: 
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0689/8765/0183/files/17866694a826c4aef70378061ad098bc-d992802e-v3-Max-Origin.webp?v=1797270319
+  - [White / S](https://bohohum.shop/products/double-breasted-ruffle-hem-jacket?variant=47137898102919)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0689/8765/0183/files/17866694a826c4aef70378061ad098bc-d992802e-v3-Max-Origin.webp?v=1797270319
+    Price: $49.86 USD
+  - [White / M](https://bohohum.shop/products/double-breasted-ruffle-hem-jacket?variant=47137898135687)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0689/8765/0183/files/17866694a826c4aef70378061ad098bc-d992802e-v3-Max-Origin.webp?v=1797270319
+    Price: $49.86 USD
+  - [White / L](https://bohohum.shop/products/double-breasted-ruffle-hem-jacket?variant=47137898168455)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0689/8765/0183/files/17866694a826c4aef70378061ad098bc-d992802e-v3-Max-Origin.webp?v=1797270319
+    Price: $49.86 USD
+  - [White / XL](https://bohohum.shop/products/double-breasted-ruffle-hem-jacket?variant=47137898201223)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0689/8765/0183/files/17866694a826c4aef70378061ad098bc-d992802e-v3-Max-Origin.webp?v=1797270319
+    Price: $49.86 USD
+  - [White / 2XL](https://bohohum.shop/products/double-breasted-ruffle-hem-jacket?variant=47137898233991)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0689/8765/0183/files/17866694a826c4aef70378061ad098bc-d992802e-v3-Max-Origin.webp?v=1797270319
+    Price: $49.86 USD
+  - [Black / S](https://bohohum.shop/products/double-breasted-ruffle-hem-jacket?variant=47137898266759)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0689/8765/0183/files/1164fc285fee88222bf05b4b219a5c3f-750b4e70-v3-Max-Origin.webp?v=1797270319
+    Price: $49.86 USD
+  - [Black / M](https://bohohum.shop/products/double-breasted-ruffle-hem-jacket?variant=47137898299527)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0689/8765/0183/files/1164fc285fee88222bf05b4b219a5c3f-750b4e70-v3-Max-Origin.webp?v=1797270319
+    Price: $49.86 USD
+  - [Black / L](https://bohohum.shop/products/double-breasted-ruffle-hem-jacket?variant=47137898332295)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0689/8765/0183/files/1164fc285fee88222bf05b4b219a5c3f-750b4e70-v3-Max-Origin.webp?v=1797270319
+    Price: $49.86 USD
+  - [Black / XL](https://bohohum.shop/products/double-breasted-ruffle-hem-jacket?variant=47137898365063)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0689/8765/0183/files/1164fc285fee88222bf05b4b219a5c3f-750b4e70-v3-Max-Origin.webp?v=1797270319
+    Price: $49.86 USD
+  - [Black / 2XL](https://bohohum.shop/products/double-breasted-ruffle-hem-jacket?variant=47137898397831)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0689/8765/0183/files/1164fc285fee88222bf05b4b219a5c3f-750b4e70-v3-Max-Origin.webp?v=1797270319
+    Price: $49.86 USD
+  - [Burgundy / S](https://bohohum.shop/products/double-breasted-ruffle-hem-jacket?variant=47137898430599)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0689/8765/0183/files/fbc67e0eb57efc05e1623e9b0e827332-43ab683c-v3-Max-Origin.webp?v=1797270320
+    Price: $49.86 USD
+  - [Burgundy / M](https://bohohum.shop/products/double-breasted-ruffle-hem-jacket?variant=47137898463367)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0689/8765/0183/files/fbc67e0eb57efc05e1623e9b0e827332-43ab683c-v3-Max-Origin.webp?v=1797270320
+    Price: $49.86 USD
+  - [Burgundy / L](https://bohohum.shop/products/double-breasted-ruffle-hem-jacket?variant=47137898496135)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0689/8765/0183/files/fbc67e0eb57efc05e1623e9b0e827332-43ab683c-v3-Max-Origin.webp?v=1797270320
+    Price: $49.86 USD
+  - [Burgundy / XL](https://bohohum.shop/products/double-breasted-ruffle-hem-jacket?variant=47137898528903)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0689/8765/0183/files/fbc67e0eb57efc05e1623e9b0e827332-43ab683c-v3-Max-Origin.webp?v=1797270320
+    Price: $49.86 USD
+  - [Burgundy / 2XL](https://bohohum.shop/products/double-breasted-ruffle-hem-jacket?variant=47137898561671)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0689/8765/0183/files/fbc67e0eb57efc05e1623e9b0e827332-43ab683c-v3-Max-Origin.webp?v=1797270320
+    Price: $49.86 USD
+  - [Light Green / S](https://bohohum.shop/products/double-breasted-ruffle-hem-jacket?variant=47137898594439)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0689/8765/0183/files/2bb593fc042ecbd69c1f34e7c42a8da4-a7b924b0-v3-Max-Origin.webp?v=1797270320
+    Price: $49.86 USD
+  - [Light Green / M](https://bohohum.shop/products/double-breasted-ruffle-hem-jacket?variant=47137898627207)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0689/8765/0183/files/2bb593fc042ecbd69c1f34e7c42a8da4-a7b924b0-v3-Max-Origin.webp?v=1797270320
+    Price: $49.86 USD
+  - [Light Green / L](https://bohohum.shop/products/double-breasted-ruffle-hem-jacket?variant=47137898659975)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0689/8765/0183/files/2bb593fc042ecbd69c1f34e7c42a8da4-a7b924b0-v3-Max-Origin.webp?v=1797270320
+    Price: $49.86 USD
+  - [Light Green / XL](https://bohohum.shop/products/double-breasted-ruffle-hem-jacket?variant=47137898692743)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0689/8765/0183/files/2bb593fc042ecbd69c1f34e7c42a8da4-a7b924b0-v3-Max-Origin.webp?v=1797270320
+    Price: $49.86 USD
+  - [Light Green / 2XL](https://bohohum.shop/products/double-breasted-ruffle-hem-jacket?variant=47137898725511)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0689/8765/0183/files/2bb593fc042ecbd69c1f34e7c42a8da4-a7b924b0-v3-Max-Origin.webp?v=1797270320
+    Price: $49.86 USD
+  - [Navy / S](https://bohohum.shop/products/double-breasted-ruffle-hem-jacket?variant=47137898758279)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0689/8765/0183/files/fa8f1061743215261945109e7a476364-292f1b26-v3-Max-Origin.webp?v=1797270319
+    Price: $49.86 USD
+  - [Navy / M](https://bohohum.shop/products/double-breasted-ruffle-hem-jacket?variant=47137898791047)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0689/8765/0183/files/fa8f1061743215261945109e7a476364-292f1b26-v3-Max-Origin.webp?v=1797270319
+    Price: $49.86 USD
+  - [Navy / L](https://bohohum.shop/products/double-breasted-ruffle-hem-jacket?variant=47137898823815)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0689/8765/0183/files/fa8f1061743215261945109e7a476364-292f1b26-v3-Max-Origin.webp?v=1797270319
+    Price: $49.86 USD
+  - [Navy / XL](https://bohohum.shop/products/double-breasted-ruffle-hem-jacket?variant=47137898856583)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0689/8765/0183/files/fa8f1061743215261945109e7a476364-292f1b26-v3-Max-Origin.webp?v=1797270319
+    Price: $49.86 USD
+  - [Navy / 2XL](https://bohohum.shop/products/double-breasted-ruffle-hem-jacket?variant=47137898889351)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0689/8765/0183/files/fa8f1061743215261945109e7a476364-292f1b26-v3-Max-Origin.webp?v=1797270319
+    Price: $49.86 USD
+  - [Gray / S](https://bohohum.shop/products/double-breasted-ruffle-hem-jacket?variant=47137898922119)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0689/8765/0183/files/bbc6a1c127501f6e9898813a734f1ecc-98322991-v3-Max-Origin.webp?v=1797270320
+    Price: $49.86 USD
+  - [Gray / M](https://bohohum.shop/products/double-breasted-ruffle-hem-jacket?variant=47137898954887)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0689/8765/0183/files/bbc6a1c127501f6e9898813a734f1ecc-98322991-v3-Max-Origin.webp?v=1797270320
+    Price: $49.86 USD
+  - [Gray / L](https://bohohum.shop/products/double-breasted-ruffle-hem-jacket?variant=47137898987655)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0689/8765/0183/files/bbc6a1c127501f6e9898813a734f1ecc-98322991-v3-Max-Origin.webp?v=1797270320
+    Price: $49.86 USD
+  - [Gray / XL](https://bohohum.shop/products/double-breasted-ruffle-hem-jacket?variant=47137899020423)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0689/8765/0183/files/bbc6a1c127501f6e9898813a734f1ecc-98322991-v3-Max-Origin.webp?v=1797270320
+    Price: $49.86 USD
+  - [Gray / 2XL](https://bohohum.shop/products/double-breasted-ruffle-hem-jacket?variant=47137899053191)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0689/8765/0183/files/bbc6a1c127501f6e9898813a734f1ecc-98322991-v3-Max-Origin.webp?v=1797270320
+    Price: $49.86 USD
+  - [Khaki / S](https://bohohum.shop/products/double-breasted-ruffle-hem-jacket?variant=47137899085959)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0689/8765/0183/files/28b98954bf84f2204eff8dbf26590eef-e3b0370d-v3-Max-Origin.webp?v=1797270320
+    Price: $49.86 USD
+  - [Khaki / M](https://bohohum.shop/products/double-breasted-ruffle-hem-jacket?variant=47137899118727)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0689/8765/0183/files/28b98954bf84f2204eff8dbf26590eef-e3b0370d-v3-Max-Origin.webp?v=1797270320
+    Price: $49.86 USD
+  - [Khaki / L](https://bohohum.shop/products/double-breasted-ruffle-hem-jacket?variant=47137899151495)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0689/8765/0183/files/28b98954bf84f2204eff8dbf26590eef-e3b0370d-v3-Max-Origin.webp?v=1797270320
+    Price: $49.86 USD
+  - [Khaki / XL](https://bohohum.shop/products/double-breasted-ruffle-hem-jacket?variant=47137899184263)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0689/8765/0183/files/28b98954bf84f2204eff8dbf26590eef-e3b0370d-v3-Max-Origin.webp?v=1797270320
+    Price: $49.86 USD
+  - [Khaki / 2XL](https://bohohum.shop/products/double-breasted-ruffle-hem-jacket?variant=47137899217031)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0689/8765/0183/files/28b98954bf84f2204eff8dbf26590eef-e3b0370d-v3-Max-Origin.webp?v=1797270320
+    Price: $49.86 USD
+  - [Coffee / S](https://bohohum.shop/products/double-breasted-ruffle-hem-jacket?variant=47137899249799)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0689/8765/0183/files/f15d825ec8dd4b2fc3bce08523500c34-8d1ff445-v3-Max-Origin.webp?v=1797270320
+    Price: $49.86 USD
+  - [Coffee / M](https://bohohum.shop/products/double-breasted-ruffle-hem-jacket?variant=47137899282567)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0689/8765/0183/files/f15d825ec8dd4b2fc3bce08523500c34-8d1ff445-v3-Max-Origin.webp?v=1797270320
+    Price: $49.86 USD
+  - [Coffee / L](https://bohohum.shop/products/double-breasted-ruffle-hem-jacket?variant=47137899315335)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0689/8765/0183/files/f15d825ec8dd4b2fc3bce08523500c34-8d1ff445-v3-Max-Origin.webp?v=1797270320
+    Price: $49.86 USD
+  - [Coffee / XL](https://bohohum.shop/products/double-breasted-ruffle-hem-jacket?variant=47137899348103)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0689/8765/0183/files/f15d825ec8dd4b2fc3bce08523500c34-8d1ff445-v3-Max-Origin.webp?v=1797270320
+    Price: $49.86 USD
+  - [Coffee / 2XL](https://bohohum.shop/products/double-breasted-ruffle-hem-jacket?variant=47137899380871)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0689/8765/0183/files/f15d825ec8dd4b2fc3bce08523500c34-8d1ff445-v3-Max-Origin.webp?v=1797270320
+    Price: $49.86 USD
+  - [Orange Red / S](https://bohohum.shop/products/double-breasted-ruffle-hem-jacket?variant=47137899413639)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0689/8765/0183/files/3229e84ac49b43d571dadfcc2a8ad1b3-c85fae23-v3-Max-Origin.webp?v=1797270319
+    Price: $49.86 USD
+  - [Orange Red / M](https://bohohum.shop/products/double-breasted-ruffle-hem-jacket?variant=47137899446407)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0689/8765/0183/files/3229e84ac49b43d571dadfcc2a8ad1b3-c85fae23-v3-Max-Origin.webp?v=1797270319
+    Price: $49.86 USD
+  - [Orange Red / L](https://bohohum.shop/products/double-breasted-ruffle-hem-jacket?variant=47137899479175)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0689/8765/0183/files/3229e84ac49b43d571dadfcc2a8ad1b3-c85fae23-v3-Max-Origin.webp?v=1797270319
+    Price: $49.86 USD
+  - [Orange Red / XL](https://bohohum.shop/products/double-breasted-ruffle-hem-jacket?variant=47137899511943)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0689/8765/0183/files/3229e84ac49b43d571dadfcc2a8ad1b3-c85fae23-v3-Max-Origin.webp?v=1797270319
+    Price: $49.86 USD
+  - [Orange Red / 2XL](https://bohohum.shop/products/double-breasted-ruffle-hem-jacket?variant=47137899544711)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0689/8765/0183/files/3229e84ac49b43d571dadfcc2a8ad1b3-c85fae23-v3-Max-Origin.webp?v=1797270319
+    Price: $49.86 USD
+- [Full Size Cozy Button-Down Knit Cardigan Plus Size](https://bohohum.shop/products/full-size-cozy-button-down-knit-cardigan-plus-size): Features:Ribbed,Buttoned Stretch:Stretchy Material composition:100% polyester Care instructions:Machine wash cold. Tumble dry low. Imported Product Measurements (Measurements by inches) & Size Conversion Size Top Length Bust Sleeve Length S 28 43.3 23.2 M 28.3 45.3 23.6 L 28.7 47.2 24 XL 29.1 49.2 24.4 2XL 29.5 51.2 24.8 3XL 29.9 53.1 25.2 4XL 30.3 55.1 25.6 5XL 30.7 57.1 26
+  Updated: 2026-12-16T17:23:39Z
+  Vendor: Trendsi
+  Product Type: 
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0689/8765/0183/files/d4bce6f6c6d04b399f9f609410a763cb-Max-Origin.webp?v=1797270363
+  - [B33KS251107004 / S](https://bohohum.shop/products/full-size-cozy-button-down-knit-cardigan-plus-size?variant=47137900757127)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0689/8765/0183/files/d4bce6f6c6d04b399f9f609410a763cb-Max-Origin.webp?v=1797270363
+    Price: $43.52 USD
+  - [B33KS251107004 / M](https://bohohum.shop/products/full-size-cozy-button-down-knit-cardigan-plus-size?variant=47137900789895)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0689/8765/0183/files/d4bce6f6c6d04b399f9f609410a763cb-Max-Origin.webp?v=1797270363
+    Price: $43.52 USD
+  - [B33KS251107004 / L](https://bohohum.shop/products/full-size-cozy-button-down-knit-cardigan-plus-size?variant=47137900822663)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0689/8765/0183/files/d4bce6f6c6d04b399f9f609410a763cb-Max-Origin.webp?v=1797270363
+    Price: $43.52 USD
+  - [B33KS251107004 / XL](https://bohohum.shop/products/full-size-cozy-button-down-knit-cardigan-plus-size?variant=47137900855431)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0689/8765/0183/files/d4bce6f6c6d04b399f9f609410a763cb-Max-Origin.webp?v=1797270363
+    Price: $43.52 USD
+  - [B33KS251107004 / 2XL](https://bohohum.shop/products/full-size-cozy-button-down-knit-cardigan-plus-size?variant=47137900888199)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0689/8765/0183/files/d4bce6f6c6d04b399f9f609410a763cb-Max-Origin.webp?v=1797270363
+    Price: $43.52 USD
+  - [B33KS251107004 / 3XL](https://bohohum.shop/products/full-size-cozy-button-down-knit-cardigan-plus-size?variant=47137900920967)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0689/8765/0183/files/d4bce6f6c6d04b399f9f609410a763cb-Max-Origin.webp?v=1797270363
+    Price: $43.52 USD
+  - [B33KS251107004 / 4XL](https://bohohum.shop/products/full-size-cozy-button-down-knit-cardigan-plus-size?variant=47137900953735)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0689/8765/0183/files/d4bce6f6c6d04b399f9f609410a763cb-Max-Origin.webp?v=1797270363
+    Price: $43.52 USD
+  - [B33KS251107004 / 5XL](https://bohohum.shop/products/full-size-cozy-button-down-knit-cardigan-plus-size?variant=47137900986503)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0689/8765/0183/files/d4bce6f6c6d04b399f9f609410a763cb-Max-Origin.webp?v=1797270363
+    Price: $43.52 USD
+  - [B30WY251101003 / S](https://bohohum.shop/products/full-size-cozy-button-down-knit-cardigan-plus-size?variant=47137901019271)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0689/8765/0183/files/14d35fe6960f4daaaf53425ca001362f-Max-Origin.webp?v=1797270363
+    Price: $43.52 USD
+  - [B30WY251101003 / M](https://bohohum.shop/products/full-size-cozy-button-down-knit-cardigan-plus-size?variant=47137901052039)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0689/8765/0183/files/14d35fe6960f4daaaf53425ca001362f-Max-Origin.webp?v=1797270363
+    Price: $43.52 USD
+  - [B30WY251101003 / L](https://bohohum.shop/products/full-size-cozy-button-down-knit-cardigan-plus-size?variant=47137901084807)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0689/8765/0183/files/14d35fe6960f4daaaf53425ca001362f-Max-Origin.webp?v=1797270363
+    Price: $43.52 USD
+  - [B30WY251101003 / XL](https://bohohum.shop/products/full-size-cozy-button-down-knit-cardigan-plus-size?variant=47137901117575)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0689/8765/0183/files/14d35fe6960f4daaaf53425ca001362f-Max-Origin.webp?v=1797270363
+    Price: $43.52 USD
+  - [B30WY251101003 / 2XL](https://bohohum.shop/products/full-size-cozy-button-down-knit-cardigan-plus-size?variant=47137901150343)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0689/8765/0183/files/14d35fe6960f4daaaf53425ca001362f-Max-Origin.webp?v=1797270363
+    Price: $43.52 USD
+  - [B30WY251101003 / 3XL](https://bohohum.shop/products/full-size-cozy-button-down-knit-cardigan-plus-size?variant=47137901183111)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0689/8765/0183/files/14d35fe6960f4daaaf53425ca001362f-Max-Origin.webp?v=1797270363
+    Price: $43.52 USD
+  - [B30WY251101003 / 4XL](https://bohohum.shop/products/full-size-cozy-button-down-knit-cardigan-plus-size?variant=47137901215879)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0689/8765/0183/files/14d35fe6960f4daaaf53425ca001362f-Max-Origin.webp?v=1797270363
+    Price: $43.52 USD
+  - [B30WY251101003 / 5XL](https://bohohum.shop/products/full-size-cozy-button-down-knit-cardigan-plus-size?variant=47137901248647)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0689/8765/0183/files/14d35fe6960f4daaaf53425ca001362f-Max-Origin.webp?v=1797270363
+    Price: $43.52 USD
+  - [B33KS251107006 / S](https://bohohum.shop/products/full-size-cozy-button-down-knit-cardigan-plus-size?variant=47137901281415)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0689/8765/0183/files/cfcb2c53-2351-407b-b7b5-18ec8291e7aa-Max-Origin.webp?v=1797270363
+    Price: $43.52 USD
+  - [B33KS251107006 / M](https://bohohum.shop/products/full-size-cozy-button-down-knit-cardigan-plus-size?variant=47137901314183)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0689/8765/0183/files/cfcb2c53-2351-407b-b7b5-18ec8291e7aa-Max-Origin.webp?v=1797270363
+    Price: $43.52 USD
+  - [B33KS251107006 / L](https://bohohum.shop/products/full-size-cozy-button-down-knit-cardigan-plus-size?variant=47137901346951)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0689/8765/0183/files/cfcb2c53-2351-407b-b7b5-18ec8291e7aa-Max-Origin.webp?v=1797270363
+    Price: $43.52 USD
+  - [B33KS251107006 / XL](https://bohohum.shop/products/full-size-cozy-button-down-knit-cardigan-plus-size?variant=47137901379719)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0689/8765/0183/files/cfcb2c53-2351-407b-b7b5-18ec8291e7aa-Max-Origin.webp?v=1797270363
+    Price: $43.52 USD
+  - [B33KS251107006 / 2XL](https://bohohum.shop/products/full-size-cozy-button-down-knit-cardigan-plus-size?variant=47137901412487)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0689/8765/0183/files/cfcb2c53-2351-407b-b7b5-18ec8291e7aa-Max-Origin.webp?v=1797270363
+    Price: $43.52 USD
+  - [B33KS251107006 / 3XL](https://bohohum.shop/products/full-size-cozy-button-down-knit-cardigan-plus-size?variant=47137901445255)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0689/8765/0183/files/cfcb2c53-2351-407b-b7b5-18ec8291e7aa-Max-Origin.webp?v=1797270363
+    Price: $43.52 USD
+  - [B33KS251107006 / 4XL](https://bohohum.shop/products/full-size-cozy-button-down-knit-cardigan-plus-size?variant=47137901478023)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0689/8765/0183/files/cfcb2c53-2351-407b-b7b5-18ec8291e7aa-Max-Origin.webp?v=1797270363
+    Price: $43.52 USD
+  - [B33KS251107006 / 5XL](https://bohohum.shop/products/full-size-cozy-button-down-knit-cardigan-plus-size?variant=47137901510791)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0689/8765/0183/files/cfcb2c53-2351-407b-b7b5-18ec8291e7aa-Max-Origin.webp?v=1797270363
+    Price: $43.52 USD
+  - [B30WY25112001 / S](https://bohohum.shop/products/full-size-cozy-button-down-knit-cardigan-plus-size?variant=47137901543559)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0689/8765/0183/files/7a40d315bb964653bed559a36b0155f8-Max-Origin.webp?v=1797270363
+    Price: $43.52 USD
+  - [B30WY25112001 / M](https://bohohum.shop/products/full-size-cozy-button-down-knit-cardigan-plus-size?variant=47137901576327)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0689/8765/0183/files/7a40d315bb964653bed559a36b0155f8-Max-Origin.webp?v=1797270363
+    Price: $43.52 USD
+  - [B30WY25112001 / L](https://bohohum.shop/products/full-size-cozy-button-down-knit-cardigan-plus-size?variant=47137901609095)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0689/8765/0183/files/7a40d315bb964653bed559a36b0155f8-Max-Origin.webp?v=1797270363
+    Price: $43.52 USD
+  - [B30WY25112001 / XL](https://bohohum.shop/products/full-size-cozy-button-down-knit-cardigan-plus-size?variant=47137901641863)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0689/8765/0183/files/7a40d315bb964653bed559a36b0155f8-Max-Origin.webp?v=1797270363
+    Price: $43.52 USD
+  - [B30WY25112001 / 2XL](https://bohohum.shop/products/full-size-cozy-button-down-knit-cardigan-plus-size?variant=47137901674631)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0689/8765/0183/files/7a40d315bb964653bed559a36b0155f8-Max-Origin.webp?v=1797270363
+    Price: $43.52 USD
+  - [B30WY25112001 / 3XL](https://bohohum.shop/products/full-size-cozy-button-down-knit-cardigan-plus-size?variant=47137901707399)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0689/8765/0183/files/7a40d315bb964653bed559a36b0155f8-Max-Origin.webp?v=1797270363
+    Price: $43.52 USD
+  - [B30WY25112001 / 4XL](https://bohohum.shop/products/full-size-cozy-button-down-knit-cardigan-plus-size?variant=47137901740167)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0689/8765/0183/files/7a40d315bb964653bed559a36b0155f8-Max-Origin.webp?v=1797270363
+    Price: $43.52 USD
+  - [B30WY25112001 / 5XL](https://bohohum.shop/products/full-size-cozy-button-down-knit-cardigan-plus-size?variant=47137901772935)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0689/8765/0183/files/7a40d315bb964653bed559a36b0155f8-Max-Origin.webp?v=1797270363
+    Price: $43.52 USD
+  - [B33KS251121003 / S](https://bohohum.shop/products/full-size-cozy-button-down-knit-cardigan-plus-size?variant=47137901805703)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0689/8765/0183/files/8455107a91b8430cb2d875a6a93b7219-Max-Origin.webp?v=1797270362
+    Price: $43.52 USD
+  - [B33KS251121003 / M](https://bohohum.shop/products/full-size-cozy-button-down-knit-cardigan-plus-size?variant=47137901838471)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0689/8765/0183/files/8455107a91b8430cb2d875a6a93b7219-Max-Origin.webp?v=1797270362
+    Price: $43.52 USD
+  - [B33KS251121003 / L](https://bohohum.shop/products/full-size-cozy-button-down-knit-cardigan-plus-size?variant=47137901871239)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0689/8765/0183/files/8455107a91b8430cb2d875a6a93b7219-Max-Origin.webp?v=1797270362
+    Price: $43.52 USD
+  - [B33KS251121003 / XL](https://bohohum.shop/products/full-size-cozy-button-down-knit-cardigan-plus-size?variant=47137901904007)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0689/8765/0183/files/8455107a91b8430cb2d875a6a93b7219-Max-Origin.webp?v=1797270362
+    Price: $43.52 USD
+  - [B33KS251121003 / 2XL](https://bohohum.shop/products/full-size-cozy-button-down-knit-cardigan-plus-size?variant=47137901936775)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0689/8765/0183/files/8455107a91b8430cb2d875a6a93b7219-Max-Origin.webp?v=1797270362
+    Price: $43.52 USD
+  - [B33KS251121003 / 3XL](https://bohohum.shop/products/full-size-cozy-button-down-knit-cardigan-plus-size?variant=47137901969543)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0689/8765/0183/files/8455107a91b8430cb2d875a6a93b7219-Max-Origin.webp?v=1797270362
+    Price: $43.52 USD
+  - [B33KS251121003 / 4XL](https://bohohum.shop/products/full-size-cozy-button-down-knit-cardigan-plus-size?variant=47137902002311)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0689/8765/0183/files/8455107a91b8430cb2d875a6a93b7219-Max-Origin.webp?v=1797270362
+    Price: $43.52 USD
+  - [B33KS251121003 / 5XL](https://bohohum.shop/products/full-size-cozy-button-down-knit-cardigan-plus-size?variant=47137902035079)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0689/8765/0183/files/8455107a91b8430cb2d875a6a93b7219-Max-Origin.webp?v=1797270362
+    Price: $43.52 USD
+  - [B33KS251107001 / S](https://bohohum.shop/products/full-size-cozy-button-down-knit-cardigan-plus-size?variant=47137902067847)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0689/8765/0183/files/7e5cfae4-6408-4ff4-98ca-66719e14cbe9-Max-Origin.webp?v=1797270362
+    Price: $43.52 USD
+  - [B33KS251107001 / M](https://bohohum.shop/products/full-size-cozy-button-down-knit-cardigan-plus-size?variant=47137902100615)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0689/8765/0183/files/7e5cfae4-6408-4ff4-98ca-66719e14cbe9-Max-Origin.webp?v=1797270362
+    Price: $43.52 USD
+  - [B33KS251107001 / L](https://bohohum.shop/products/full-size-cozy-button-down-knit-cardigan-plus-size?variant=47137902133383)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0689/8765/0183/files/7e5cfae4-6408-4ff4-98ca-66719e14cbe9-Max-Origin.webp?v=1797270362
+    Price: $43.52 USD
+  - [B33KS251107001 / XL](https://bohohum.shop/products/full-size-cozy-button-down-knit-cardigan-plus-size?variant=47137902166151)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0689/8765/0183/files/7e5cfae4-6408-4ff4-98ca-66719e14cbe9-Max-Origin.webp?v=1797270362
+    Price: $43.52 USD
+  - [B33KS251107001 / 2XL](https://bohohum.shop/products/full-size-cozy-button-down-knit-cardigan-plus-size?variant=47137902198919)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0689/8765/0183/files/7e5cfae4-6408-4ff4-98ca-66719e14cbe9-Max-Origin.webp?v=1797270362
+    Price: $43.52 USD
+  - [B33KS251107001 / 3XL](https://bohohum.shop/products/full-size-cozy-button-down-knit-cardigan-plus-size?variant=47137902231687)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0689/8765/0183/files/7e5cfae4-6408-4ff4-98ca-66719e14cbe9-Max-Origin.webp?v=1797270362
+    Price: $43.52 USD
+  - [B33KS251107001 / 4XL](https://bohohum.shop/products/full-size-cozy-button-down-knit-cardigan-plus-size?variant=47137902264455)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0689/8765/0183/files/7e5cfae4-6408-4ff4-98ca-66719e14cbe9-Max-Origin.webp?v=1797270362
+    Price: $43.52 USD
+  - [B33KS251107001 / 5XL](https://bohohum.shop/products/full-size-cozy-button-down-knit-cardigan-plus-size?variant=47137902297223)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0689/8765/0183/files/7e5cfae4-6408-4ff4-98ca-66719e14cbe9-Max-Origin.webp?v=1797270362
+    Price: $43.52 USD
+- [Leopard Print Fuzzy Knit Cardigan](https://bohohum.shop/products/leopard-print-fuzzy-knit-cardigan): Features:Buttoned,Ribbed Fit type:Relaxed fit Includes:Accessories not included Stretch:Slightly stretchy Material composition:100% Polyester Care instructions:Hand wash cold. Do not tumble dry. Imported Product Measurements (Measurements by inches) & Size Conversion Size Top Length Bust Sleeve Length One Size 24.8 45.7 28
+  Updated: 2026-12-16T17:23:40Z
+  Vendor: Trendsi
+  Product Type: 
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0689/8765/0183/files/328b719f8c3391ce067b2c2d704ddc52-17a9ae30-v3-Max-Origin.webp?v=1797270446
+  - [Gray / One Size](https://bohohum.shop/products/leopard-print-fuzzy-knit-cardigan?variant=47137909473415)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0689/8765/0183/files/328b719f8c3391ce067b2c2d704ddc52-17a9ae30-v3-Max-Origin.webp?v=1797270446
+    Price: $41.66 USD
+  - [Yellow / One Size](https://bohohum.shop/products/leopard-print-fuzzy-knit-cardigan?variant=47137909506183)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0689/8765/0183/files/9a7eb91803bd3f898b9f2c01fa75f903-de3a7f13-v3-Max-Origin.webp?v=1797270446
+    Price: $41.66 USD
+- [Leopard Print Fuzzy Longline Outerwear](https://bohohum.shop/products/leopard-print-fuzzy-longline-outerwear): Features:Thermal Fit type:Regular type Closure type:Open front Thickness:Thick Body:Lined Material composition:100% Polyester Care instructions:Hand wash cold. Do not tumble dry. Imported Product Measurements (Measurements by inches) & Size Conversion Size Bust Sleeve Length Top Length S 39.4 22.4 31.5 M 40.9 22.8 31.9 L 43.3 23.2 32.3 XL 45.7 23.6 32.7 2XL 48 24 33.1
+  Updated: 2026-12-16T17:23:40Z
+  Vendor: Trendsi
+  Product Type: 
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0689/8765/0183/files/10420757f160dd41c93ef49f34d85118-aba91c4a-v3-Max-Origin.webp?v=1797270472
+  - [Leopard Print / S](https://bohohum.shop/products/leopard-print-fuzzy-longline-outerwear?variant=47137909833863)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0689/8765/0183/files/10420757f160dd41c93ef49f34d85118-aba91c4a-v3-Max-Origin.webp?v=1797270472
+    Price: $36.90 USD
+  - [Leopard Print / M](https://bohohum.shop/products/leopard-print-fuzzy-longline-outerwear?variant=47137909866631)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0689/8765/0183/files/10420757f160dd41c93ef49f34d85118-aba91c4a-v3-Max-Origin.webp?v=1797270472
+    Price: $36.90 USD
+  - [Leopard Print / L](https://bohohum.shop/products/leopard-print-fuzzy-longline-outerwear?variant=47137909899399)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0689/8765/0183/files/10420757f160dd41c93ef49f34d85118-aba91c4a-v3-Max-Origin.webp?v=1797270472
+    Price: $36.90 USD
+  - [Leopard Print / XL](https://bohohum.shop/products/leopard-print-fuzzy-longline-outerwear?variant=47137909932167)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0689/8765/0183/files/10420757f160dd41c93ef49f34d85118-aba91c4a-v3-Max-Origin.webp?v=1797270472
+    Price: $36.90 USD
+  - [Leopard Print / 2XL](https://bohohum.shop/products/leopard-print-fuzzy-longline-outerwear?variant=47137909964935)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0689/8765/0183/files/10420757f160dd41c93ef49f34d85118-aba91c4a-v3-Max-Origin.webp?v=1797270472
+    Price: $36.90 USD
+  - [Ivory / S](https://bohohum.shop/products/leopard-print-fuzzy-longline-outerwear?variant=47137909997703)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0689/8765/0183/files/ad99ebd3fed5003e9cb03c0936cee7aa-v3-gen-Max-Origin.webp?v=1797270472
+    Price: $36.90 USD
+  - [Ivory / M](https://bohohum.shop/products/leopard-print-fuzzy-longline-outerwear?variant=47137910030471)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0689/8765/0183/files/ad99ebd3fed5003e9cb03c0936cee7aa-v3-gen-Max-Origin.webp?v=1797270472
+    Price: $36.90 USD
+  - [Ivory / L](https://bohohum.shop/products/leopard-print-fuzzy-longline-outerwear?variant=47137910063239)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0689/8765/0183/files/ad99ebd3fed5003e9cb03c0936cee7aa-v3-gen-Max-Origin.webp?v=1797270472
+    Price: $36.90 USD
+  - [Ivory / XL](https://bohohum.shop/products/leopard-print-fuzzy-longline-outerwear?variant=47137910096007)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0689/8765/0183/files/ad99ebd3fed5003e9cb03c0936cee7aa-v3-gen-Max-Origin.webp?v=1797270472
+    Price: $36.90 USD
+  - [Ivory / 2XL](https://bohohum.shop/products/leopard-print-fuzzy-longline-outerwear?variant=47137910128775)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0689/8765/0183/files/ad99ebd3fed5003e9cb03c0936cee7aa-v3-gen-Max-Origin.webp?v=1797270472
+    Price: $36.90 USD
+- [Double Breasted Longline Coat](https://bohohum.shop/products/double-breasted-longline-coat): Features:Double-breasted,Seam detail,Belted Fit type:Relaxed fit Includes:Belted Closure type:Double-breasted Thickness:Normal Body:Not lined Material composition:100% Polyester Care instructions:Hand wash cold. Do not tumble dry. Imported Product Measurements (Measurements by inches) & Size Conversion Size Top Length Bust Sleeve Length S 43.7 45.7 25.6 M 44.1 47.2 26 L 44.5 48.8 26.4
+  Updated: 2026-12-16T17:23:41Z
+  Vendor: Trendsi
+  Product Type: 
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0689/8765/0183/files/d570760bad7efd8ff96b5b2ae2c3e3fd-5a1c43b2-v3-Max-Origin.webp?v=1797270502
+  - [Coffee / S](https://bohohum.shop/products/double-breasted-longline-coat?variant=47137910194311)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0689/8765/0183/files/d570760bad7efd8ff96b5b2ae2c3e3fd-5a1c43b2-v3-Max-Origin.webp?v=1797270502
+    Price: $85.02 USD
+  - [Coffee / M](https://bohohum.shop/products/double-breasted-longline-coat?variant=47137910227079)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0689/8765/0183/files/d570760bad7efd8ff96b5b2ae2c3e3fd-5a1c43b2-v3-Max-Origin.webp?v=1797270502
+    Price: $85.02 USD
+  - [Coffee / L](https://bohohum.shop/products/double-breasted-longline-coat?variant=47137910259847)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0689/8765/0183/files/d570760bad7efd8ff96b5b2ae2c3e3fd-5a1c43b2-v3-Max-Origin.webp?v=1797270502
+    Price: $85.02 USD
+  - [Dark Brown / S](https://bohohum.shop/products/double-breasted-longline-coat?variant=47137910292615)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0689/8765/0183/files/bc03de11686649c93a4ff1fc78f54816-2bbeb7ba-v3-Max-Origin.webp?v=1797270502
+    Price: $90.34 USD
+  - [Dark Brown / M](https://bohohum.shop/products/double-breasted-longline-coat?variant=47137910325383)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0689/8765/0183/files/bc03de11686649c93a4ff1fc78f54816-2bbeb7ba-v3-Max-Origin.webp?v=1797270502
+    Price: $90.34 USD
+  - [Dark Brown / L](https://bohohum.shop/products/double-breasted-longline-coat?variant=47137910358151)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0689/8765/0183/files/bc03de11686649c93a4ff1fc78f54816-2bbeb7ba-v3-Max-Origin.webp?v=1797270502
+    Price: $90.34 USD
+- [Full Size Argyle Pattern Hooded Button-Down Knit Cardigan Plus Size](https://bohohum.shop/products/full-size-argyle-pattern-hooded-button-down-knit-cardigan-plus-size): Features:Thermal,Drawstring,Buttoned,Ribbed Fit type:Relaxed fit Stretch:Slightly stretchy Material composition:100% Polyester Care instructions:Machine wash. Do not dry clean. Imported Product Measurements (Measurements by inches) & Size Conversion Size Bust Sleeve Length Top Length S 43.3 22.8 26.4 M 45.3 23.2 26.8 L 47.2 23.6 27.2 XL 49.2 24 27.6 2XL 51.2 24.4 28 3XL 53.1 24.8 28.3 4XL 55.1 25.2 28.7 5XL 57.1 25.6 29.1
+  Updated: 2026-12-16T17:23:41Z
+  Vendor: Trendsi
+  Product Type: 
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0689/8765/0183/files/a27fac8095363d6cab208a9583200d6d-d9d9a533-v3-Max-Origin.webp?v=1797270526
+  - [Black / S](https://bohohum.shop/products/full-size-argyle-pattern-hooded-button-down-knit-cardigan-plus-size?variant=47137911177351)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0689/8765/0183/files/6eb37554ffd78326a249be864ac6172a-ea7a4f2d-v3-Max-Origin.webp?v=1797270526
+    Price: $47.62 USD
+  - [Black / M](https://bohohum.shop/products/full-size-argyle-pattern-hooded-button-down-knit-cardigan-plus-size?variant=47137911210119)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0689/8765/0183/files/6eb37554ffd78326a249be864ac6172a-ea7a4f2d-v3-Max-Origin.webp?v=1797270526
+    Price: $47.62 USD
+  - [Black / L](https://bohohum.shop/products/full-size-argyle-pattern-hooded-button-down-knit-cardigan-plus-size?variant=47137911242887)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0689/8765/0183/files/6eb37554ffd78326a249be864ac6172a-ea7a4f2d-v3-Max-Origin.webp?v=1797270526
+    Price: $47.62 USD
+  - [Black / XL](https://bohohum.shop/products/full-size-argyle-pattern-hooded-button-down-knit-cardigan-plus-size?variant=47137911275655)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0689/8765/0183/files/6eb37554ffd78326a249be864ac6172a-ea7a4f2d-v3-Max-Origin.webp?v=1797270526
+    Price: $47.62 USD
+  - [Black / 2XL](https://bohohum.shop/products/full-size-argyle-pattern-hooded-button-down-knit-cardigan-plus-size?variant=47137911308423)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0689/8765/0183/files/6eb37554ffd78326a249be864ac6172a-ea7a4f2d-v3-Max-Origin.webp?v=1797270526
+    Price: $47.62 USD
+  - [Black / 3XL](https://bohohum.shop/products/full-size-argyle-pattern-hooded-button-down-knit-cardigan-plus-size?variant=47137911341191)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0689/8765/0183/files/6eb37554ffd78326a249be864ac6172a-ea7a4f2d-v3-Max-Origin.webp?v=1797270526
+    Price: $47.62 USD
+  - [Black / 4XL](https://bohohum.shop/products/full-size-argyle-pattern-hooded-button-down-knit-cardigan-plus-size?variant=47137911373959)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0689/8765/0183/files/6eb37554ffd78326a249be864ac6172a-ea7a4f2d-v3-Max-Origin.webp?v=1797270526
+    Price: $47.62 USD
+  - [Black / 5XL](https://bohohum.shop/products/full-size-argyle-pattern-hooded-button-down-knit-cardigan-plus-size?variant=47137911406727)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0689/8765/0183/files/6eb37554ffd78326a249be864ac6172a-ea7a4f2d-v3-Max-Origin.webp?v=1797270526
+    Price: $47.62 USD
+  - [Blue / S](https://bohohum.shop/products/full-size-argyle-pattern-hooded-button-down-knit-cardigan-plus-size?variant=47137911439495)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0689/8765/0183/files/a27fac8095363d6cab208a9583200d6d-d9d9a533-v3-Max-Origin.webp?v=1797270526
+    Price: $47.62 USD
+  - [Blue / M](https://bohohum.shop/products/full-size-argyle-pattern-hooded-button-down-knit-cardigan-plus-size?variant=47137911472263)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0689/8765/0183/files/a27fac8095363d6cab208a9583200d6d-d9d9a533-v3-Max-Origin.webp?v=1797270526
+    Price: $47.62 USD
+  - [Blue / L](https://bohohum.shop/products/full-size-argyle-pattern-hooded-button-down-knit-cardigan-plus-size?variant=47137911505031)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0689/8765/0183/files/a27fac8095363d6cab208a9583200d6d-d9d9a533-v3-Max-Origin.webp?v=1797270526
+    Price: $47.62 USD
+  - [Blue / XL](https://bohohum.shop/products/full-size-argyle-pattern-hooded-button-down-knit-cardigan-plus-size?variant=47137911537799)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0689/8765/0183/files/a27fac8095363d6cab208a9583200d6d-d9d9a533-v3-Max-Origin.webp?v=1797270526
+    Price: $47.62 USD
+  - [Blue / 2XL](https://bohohum.shop/products/full-size-argyle-pattern-hooded-button-down-knit-cardigan-plus-size?variant=47137911570567)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0689/8765/0183/files/a27fac8095363d6cab208a9583200d6d-d9d9a533-v3-Max-Origin.webp?v=1797270526
+    Price: $47.62 USD
+  - [Blue / 3XL](https://bohohum.shop/products/full-size-argyle-pattern-hooded-button-down-knit-cardigan-plus-size?variant=47137911603335)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0689/8765/0183/files/a27fac8095363d6cab208a9583200d6d-d9d9a533-v3-Max-Origin.webp?v=1797270526
+    Price: $47.62 USD
+  - [Blue / 4XL](https://bohohum.shop/products/full-size-argyle-pattern-hooded-button-down-knit-cardigan-plus-size?variant=47137911636103)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0689/8765/0183/files/a27fac8095363d6cab208a9583200d6d-d9d9a533-v3-Max-Origin.webp?v=1797270526
+    Price: $47.62 USD
+  - [Blue / 5XL](https://bohohum.shop/products/full-size-argyle-pattern-hooded-button-down-knit-cardigan-plus-size?variant=47137911668871)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0689/8765/0183/files/a27fac8095363d6cab208a9583200d6d-d9d9a533-v3-Max-Origin.webp?v=1797270526
+    Price: $47.62 USD
+  - [Green / S](https://bohohum.shop/products/full-size-argyle-pattern-hooded-button-down-knit-cardigan-plus-size?variant=47137911701639)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0689/8765/0183/files/37c80665626683620716b2722c90e586-d9d9a533-v3-Max-Origin.webp?v=1797270526
+    Price: $47.62 USD
+  - [Green / M](https://bohohum.shop/products/full-size-argyle-pattern-hooded-button-down-knit-cardigan-plus-size?variant=47137911734407)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0689/8765/0183/files/37c80665626683620716b2722c90e586-d9d9a533-v3-Max-Origin.webp?v=1797270526
+    Price: $47.62 USD
+  - [Green / L](https://bohohum.shop/products/full-size-argyle-pattern-hooded-button-down-knit-cardigan-plus-size?variant=47137911767175)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0689/8765/0183/files/37c80665626683620716b2722c90e586-d9d9a533-v3-Max-Origin.webp?v=1797270526
+    Price: $47.62 USD
+  - [Green / XL](https://bohohum.shop/products/full-size-argyle-pattern-hooded-button-down-knit-cardigan-plus-size?variant=47137911799943)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0689/8765/0183/files/37c80665626683620716b2722c90e586-d9d9a533-v3-Max-Origin.webp?v=1797270526
+    Price: $47.62 USD
+  - [Green / 2XL](https://bohohum.shop/products/full-size-argyle-pattern-hooded-button-down-knit-cardigan-plus-size?variant=47137911832711)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0689/8765/0183/files/37c80665626683620716b2722c90e586-d9d9a533-v3-Max-Origin.webp?v=1797270526
+    Price: $47.62 USD
+  - [Green / 3XL](https://bohohum.shop/products/full-size-argyle-pattern-hooded-button-down-knit-cardigan-plus-size?variant=47137911865479)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0689/8765/0183/files/37c80665626683620716b2722c90e586-d9d9a533-v3-Max-Origin.webp?v=1797270526
+    Price: $47.62 USD
+  - [Green / 4XL](https://bohohum.shop/products/full-size-argyle-pattern-hooded-button-down-knit-cardigan-plus-size?variant=47137911898247)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0689/8765/0183/files/37c80665626683620716b2722c90e586-d9d9a533-v3-Max-Origin.webp?v=1797270526
+    Price: $47.62 USD
+  - [Green / 5XL](https://bohohum.shop/products/full-size-argyle-pattern-hooded-button-down-knit-cardigan-plus-size?variant=47137911931015)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0689/8765/0183/files/37c80665626683620716b2722c90e586-d9d9a533-v3-Max-Origin.webp?v=1797270526
+    Price: $47.62 USD
+  - [Red / S](https://bohohum.shop/products/full-size-argyle-pattern-hooded-button-down-knit-cardigan-plus-size?variant=47137911963783)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0689/8765/0183/files/2e2d2938f943882e10f986be845356ac-a140e330-v3-Max-Origin.webp?v=1797270526
+    Price: $47.62 USD
+  - [Red / M](https://bohohum.shop/products/full-size-argyle-pattern-hooded-button-down-knit-cardigan-plus-size?variant=47137911996551)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0689/8765/0183/files/2e2d2938f943882e10f986be845356ac-a140e330-v3-Max-Origin.webp?v=1797270526
+    Price: $47.62 USD
+  - [Red / L](https://bohohum.shop/products/full-size-argyle-pattern-hooded-button-down-knit-cardigan-plus-size?variant=47137912029319)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0689/8765/0183/files/2e2d2938f943882e10f986be845356ac-a140e330-v3-Max-Origin.webp?v=1797270526
+    Price: $47.62 USD
+  - [Red / XL](https://bohohum.shop/products/full-size-argyle-pattern-hooded-button-down-knit-cardigan-plus-size?variant=47137912062087)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0689/8765/0183/files/2e2d2938f943882e10f986be845356ac-a140e330-v3-Max-Origin.webp?v=1797270526
+    Price: $47.62 USD
+  - [Red / 2XL](https://bohohum.shop/products/full-size-argyle-pattern-hooded-button-down-knit-cardigan-plus-size?variant=47137912094855)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0689/8765/0183/files/2e2d2938f943882e10f986be845356ac-a140e330-v3-Max-Origin.webp?v=1797270526
+    Price: $47.62 USD
+  - [Red / 3XL](https://bohohum.shop/products/full-size-argyle-pattern-hooded-button-down-knit-cardigan-plus-size?variant=47137912127623)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0689/8765/0183/files/2e2d2938f943882e10f986be845356ac-a140e330-v3-Max-Origin.webp?v=1797270526
+    Price: $47.62 USD
+  - [Red / 4XL](https://bohohum.shop/products/full-size-argyle-pattern-hooded-button-down-knit-cardigan-plus-size?variant=47137912160391)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0689/8765/0183/files/2e2d2938f943882e10f986be845356ac-a140e330-v3-Max-Origin.webp?v=1797270526
+    Price: $47.62 USD
+  - [Red / 5XL](https://bohohum.shop/products/full-size-argyle-pattern-hooded-button-down-knit-cardigan-plus-size?variant=47137912193159)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0689/8765/0183/files/2e2d2938f943882e10f986be845356ac-a140e330-v3-Max-Origin.webp?v=1797270526
+    Price: $47.62 USD
+  - [Gray / S](https://bohohum.shop/products/full-size-argyle-pattern-hooded-button-down-knit-cardigan-plus-size?variant=47137912225927)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0689/8765/0183/files/2c3681401fd74ead22c8c0308a3ec9e1-cddd96ac-v3-Max-Origin.webp?v=1797270525
+    Price: $47.62 USD
+  - [Gray / M](https://bohohum.shop/products/full-size-argyle-pattern-hooded-button-down-knit-cardigan-plus-size?variant=47137912258695)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0689/8765/0183/files/2c3681401fd74ead22c8c0308a3ec9e1-cddd96ac-v3-Max-Origin.webp?v=1797270525
+    Price: $47.62 USD
+  - [Gray / L](https://bohohum.shop/products/full-size-argyle-pattern-hooded-button-down-knit-cardigan-plus-size?variant=47137912291463)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0689/8765/0183/files/2c3681401fd74ead22c8c0308a3ec9e1-cddd96ac-v3-Max-Origin.webp?v=1797270525
+    Price: $47.62 USD
+  - [Gray / XL](https://bohohum.shop/products/full-size-argyle-pattern-hooded-button-down-knit-cardigan-plus-size?variant=47137912324231)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0689/8765/0183/files/2c3681401fd74ead22c8c0308a3ec9e1-cddd96ac-v3-Max-Origin.webp?v=1797270525
+    Price: $47.62 USD
+  - [Gray / 2XL](https://bohohum.shop/products/full-size-argyle-pattern-hooded-button-down-knit-cardigan-plus-size?variant=47137912356999)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0689/8765/0183/files/2c3681401fd74ead22c8c0308a3ec9e1-cddd96ac-v3-Max-Origin.webp?v=1797270525
+    Price: $47.62 USD
+  - [Gray / 3XL](https://bohohum.shop/products/full-size-argyle-pattern-hooded-button-down-knit-cardigan-plus-size?variant=47137912389767)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0689/8765/0183/files/2c3681401fd74ead22c8c0308a3ec9e1-cddd96ac-v3-Max-Origin.webp?v=1797270525
+    Price: $47.62 USD
+  - [Gray / 4XL](https://bohohum.shop/products/full-size-argyle-pattern-hooded-button-down-knit-cardigan-plus-size?variant=47137912422535)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0689/8765/0183/files/2c3681401fd74ead22c8c0308a3ec9e1-cddd96ac-v3-Max-Origin.webp?v=1797270525
+    Price: $47.62 USD
+  - [Gray / 5XL](https://bohohum.shop/products/full-size-argyle-pattern-hooded-button-down-knit-cardigan-plus-size?variant=47137912455303)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0689/8765/0183/files/2c3681401fd74ead22c8c0308a3ec9e1-cddd96ac-v3-Max-Origin.webp?v=1797270525
+    Price: $47.62 USD
+  - [Dark Blue / S](https://bohohum.shop/products/full-size-argyle-pattern-hooded-button-down-knit-cardigan-plus-size?variant=47137912488071)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0689/8765/0183/files/e8946f60d03bef8adc7500ffb06dfb4e-179d690a-v3-Max-Origin.webp?v=1797270526
+    Price: $47.62 USD
+  - [Dark Blue / M](https://bohohum.shop/products/full-size-argyle-pattern-hooded-button-down-knit-cardigan-plus-size?variant=47137912520839)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0689/8765/0183/files/e8946f60d03bef8adc7500ffb06dfb4e-179d690a-v3-Max-Origin.webp?v=1797270526
+    Price: $47.62 USD
+  - [Dark Blue / L](https://bohohum.shop/products/full-size-argyle-pattern-hooded-button-down-knit-cardigan-plus-size?variant=47137912553607)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0689/8765/0183/files/e8946f60d03bef8adc7500ffb06dfb4e-179d690a-v3-Max-Origin.webp?v=1797270526
+    Price: $47.62 USD
+  - [Dark Blue / XL](https://bohohum.shop/products/full-size-argyle-pattern-hooded-button-down-knit-cardigan-plus-size?variant=47137912586375)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0689/8765/0183/files/e8946f60d03bef8adc7500ffb06dfb4e-179d690a-v3-Max-Origin.webp?v=1797270526
+    Price: $47.62 USD
+  - [Dark Blue / 2XL](https://bohohum.shop/products/full-size-argyle-pattern-hooded-button-down-knit-cardigan-plus-size?variant=47137912619143)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0689/8765/0183/files/e8946f60d03bef8adc7500ffb06dfb4e-179d690a-v3-Max-Origin.webp?v=1797270526
+    Price: $47.62 USD
+  - [Dark Blue / 3XL](https://bohohum.shop/products/full-size-argyle-pattern-hooded-button-down-knit-cardigan-plus-size?variant=47137912651911)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0689/8765/0183/files/e8946f60d03bef8adc7500ffb06dfb4e-179d690a-v3-Max-Origin.webp?v=1797270526
+    Price: $47.62 USD
+  - [Dark Blue / 4XL](https://bohohum.shop/products/full-size-argyle-pattern-hooded-button-down-knit-cardigan-plus-size?variant=47137912684679)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0689/8765/0183/files/e8946f60d03bef8adc7500ffb06dfb4e-179d690a-v3-Max-Origin.webp?v=1797270526
+    Price: $47.62 USD
+  - [Dark Blue / 5XL](https://bohohum.shop/products/full-size-argyle-pattern-hooded-button-down-knit-cardigan-plus-size?variant=47137912717447)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0689/8765/0183/files/e8946f60d03bef8adc7500ffb06dfb4e-179d690a-v3-Max-Origin.webp?v=1797270526
+    Price: $47.62 USD
+  - [Dark Gray / S](https://bohohum.shop/products/full-size-argyle-pattern-hooded-button-down-knit-cardigan-plus-size?variant=47137912750215)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0689/8765/0183/files/8af98e757c192bb8475759a608ba84a9-65e215ba-v3-Max-Origin.webp?v=1797270526
+    Price: $47.62 USD
+  - [Dark Gray / M](https://bohohum.shop/products/full-size-argyle-pattern-hooded-button-down-knit-cardigan-plus-size?variant=47137912782983)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0689/8765/0183/files/8af98e757c192bb8475759a608ba84a9-65e215ba-v3-Max-Origin.webp?v=1797270526
+    Price: $47.62 USD
+[List Continued](https://bohohum.shop/a/llms-agent/llms.txt?shop=6quyks-mj.myshopify.com&type=PRODUCTS&cursor=eyJsYXN0X2lkIjo5MTQzNjQzODk3OTkxLCJsYXN0X3ZhbHVlIjoiOTE0MzY0Mzg5Nzk5MSJ9)
 
 ## Collections
 
 - [Outerwear](https://bohohum.shop/collections/outerwear)
-  Updated: 2026-12-02T14:06:35Z
+  Updated: 2026-12-16T17:23:06Z
   Total Products: 6
 - [Sweaters](https://bohohum.shop/collections/sweaters)
-  Updated: 2026-12-10T20:42:44Z
+  Updated: 2026-12-16T17:23:06Z
   Total Products: 4
 - [Tops](https://bohohum.shop/collections/tops)
-  Updated: 2026-12-02T14:06:28Z
+  Updated: 2026-12-16T17:23:06Z
   Total Products: 5
 - [Dresses](https://bohohum.shop/collections/dresses)
-  Updated: 2026-12-10T20:43:53Z
-  Total Products: 17
+  Updated: 2026-12-16T17:23:06Z
+  Total Products: 18
 - [Jumpsuits & Rompers](https://bohohum.shop/collections/jumpsuits-rompers)
-  Updated: 2026-12-02T14:06:25Z
+  Updated: 2026-12-16T17:23:06Z
   Total Products: 10
 - [Bottoms](https://bohohum.shop/collections/bottoms)
-  Updated: 2026-12-02T14:06:19Z
+  Updated: 2026-12-16T17:23:06Z
   Total Products: 3
 - [Accessories](https://bohohum.shop/collections/accessories)
-  Updated: 2026-12-02T14:06:17Z
+  Updated: 2026-12-16T17:23:06Z
   Total Products: 9
 - [jewelry](https://bohohum.shop/collections/jewellery)
-  Updated: 2026-12-02T14:06:12Z
+  Updated: 2026-12-16T17:23:06Z
   Total Products: 6
 - [Bags](https://bohohum.shop/collections/bags)
-  Updated: 2026-12-02T14:06:36Z
+  Updated: 2026-12-16T17:23:06Z
   Total Products: 3
 
 ## Store Pages
