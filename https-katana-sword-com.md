@@ -6,12 +6,12 @@
 - Timezone: Europe/Malta
 - Created At: 2021-06-23T15:38:54Z
 - Contact Email: info@katana-sword.com
-- Updated At: 2026-12-12T08:49:02.291Z
+- Updated At: 2026-12-19T12:49:17.456Z
 
 ## Products
 
 - [Chikara Katana 力 | Katana Sword](https://katana-sword.com/products/katana-chikara): Experience the Katana Chikara, a powerful sword embodying strength and mastery in traditional Japanese craftsmanship.
-  Updated: 2026-11-22T11:28:25Z
+  Updated: 2026-12-17T10:21:20Z
   Vendor: Katana Sword
   Product Type: Katana
   Availability: Available
@@ -29,7 +29,7 @@
     Availability: Available
     Price: $370.00 USD
 - [Dentō Katana 伝統 | Katana Sword](https://katana-sword.com/products/katana-dento): Discover the Katana Dento, a traditional Japanese sword representing the timeless art of Samurai craftsmanship and mastery.
-  Updated: 2026-11-22T11:28:25Z
+  Updated: 2026-12-17T10:21:21Z
   Vendor: Katana Sword
   Product Type: Katana
   Availability: Available
@@ -47,7 +47,7 @@
     Availability: Available
     Price: $860.00 USD
 - [Fuyu Katana 冬 | Katana Sword](https://katana-sword.com/products/katana-fuyu): Experience the Katana Fuyu, a serene winter-inspired blade, crafted with impeccable balance and attention to detail, embodying tranquility and precision.
-  Updated: 2026-12-12T08:44:00Z
+  Updated: 2026-12-19T04:24:55Z
   Vendor: Katana Sword
   Product Type: Katana
   Availability: Available
@@ -65,7 +65,7 @@
     Availability: Available
     Price: $220.00 USD
 - [Geiko Katana 芸子 | Katana Sword](https://katana-sword.com/products/katana-geiko): Experience the Katana Geiko, a blade symbolizing refined elegance and precision, crafted for enthusiasts of Japanese artistry.
-  Updated: 2026-12-08T21:11:07Z
+  Updated: 2026-12-17T10:21:21Z
   Vendor: Katana Sword
   Product Type: Katana
   Availability: Available
@@ -83,7 +83,7 @@
     Availability: Available
     Price: $330.00 USD
 - [Geisha Katana 芸者 | Katana Sword](https://katana-sword.com/products/katana-geisha): Discover the Katana Geisha, a sword combining grace and power, reflecting the beauty of tradition and expert craftsmanship.
-  Updated: 2026-11-23T02:59:41Z
+  Updated: 2026-12-17T10:21:21Z
   Vendor: Katana Sword
   Product Type: Katana
   Availability: Available
@@ -101,7 +101,7 @@
     Availability: Available
     Price: $410.00 USD
 - [Ha Katana 葉 | Katana Sword](https://katana-sword.com/products/katana-ha): Explore the Katana Ha, a sword with a flawless cutting edge, representing the pinnacle of Japanese sword-making mastery and detail.
-  Updated: 2026-11-22T11:28:39Z
+  Updated: 2026-12-17T10:21:21Z
   Vendor: Katana Sword
   Product Type: Katana
   Availability: Available
@@ -119,7 +119,7 @@
     Availability: Available
     Price: $1,130.00 USD
 - [Hana Katana 花 | Katana Sword](https://katana-sword.com/products/katana-hana): Discover the Katana Hana, a stunning sword inspired by the elegance of flowers, blending beauty and craftsmanship in perfect harmony.
-  Updated: 2026-11-22T11:28:39Z
+  Updated: 2026-12-17T10:21:21Z
   Vendor: Katana Sword
   Product Type: Katana
   Availability: Available
@@ -137,7 +137,7 @@
     Availability: Available
     Price: $435.00 USD
 - [Hasunohana Katana 蓮の花 | Katana Sword](https://katana-sword.com/products/katana-hasunohana): Admire the Katana Hasunohana, a sword inspired by the purity and elegance of the lotus flower, masterfully crafted to reflect exceptional artistry.
-  Updated: 2026-11-29T20:15:36Z
+  Updated: 2026-12-17T10:21:21Z
   Vendor: Katana Sword
   Product Type: Katana
   Availability: Available
@@ -155,7 +155,7 @@
     Availability: Available
     Price: $560.00 USD
 - [Heiwa Katana 平和 | Katana Sword](https://katana-sword.com/products/katana-heiwa): Showcase your swords with the Heiwa Sword Stand, a perfect blend of functionality and Japanese aesthetic elegance, allowing you to display your collection with pride.
-  Updated: 2026-11-22T11:28:41Z
+  Updated: 2026-12-17T10:21:21Z
   Vendor: Katana Sword
   Product Type: Katana
   Availability: Available
@@ -173,7 +173,7 @@
     Availability: Available
     Price: $355.00 USD
 - [Hyō Katana ヒョウ | Katana Sword](https://katana-sword.com/products/katana-hyo): Own the Katana Hyo, a sleek and elegant blade inspired by the purity and strength of ice, masterfully designed for collectors and true enthusiasts.
-  Updated: 2026-11-23T02:59:42Z
+  Updated: 2026-12-17T10:21:18Z
   Vendor: Katana Sword
   Product Type: Katana
   Availability: Available
@@ -191,7 +191,7 @@
     Availability: Available
     Price: $320.00 USD
 - [Inazuma Katana 稲妻 | Katana Sword](https://katana-sword.com/products/katana-inazuma): Experience the Katana Inazuma, a powerful sword infused with the energy of lightning, crafted with precision and designed for unmatched perfection.
-  Updated: 2026-11-22T11:28:42Z
+  Updated: 2026-12-17T10:21:21Z
   Vendor: Katana Sword
   Product Type: Katana
   Availability: Available
@@ -209,7 +209,7 @@
     Availability: Available
     Price: $320.00 USD
 - [Jin Katana 寺院 | Katana Sword](https://katana-sword.com/products/katana-jin): Discover the Katana Jin, a sword representing compassion and justice, blending timeless beauty and expert craftsmanship in every exquisite detail.
-  Updated: 2026-12-11T21:57:41Z
+  Updated: 2026-12-18T23:45:06Z
   Vendor: Katana Sword
   Product Type: Katana
   Availability: Available
@@ -227,7 +227,7 @@
     Availability: Available
     Price: $255.00 USD
 - [Jundo Katana 純度 | Katana Sword](https://katana-sword.com/products/katana-jundo): Admire the Katana Jundo, a blade symbolizing purity and integrity, crafted with exceptional attention to detail and steeped in Japanese tradition.
-  Updated: 2026-11-23T02:59:43Z
+  Updated: 2026-12-17T10:21:20Z
   Vendor: Katana Sword
   Product Type: Katana
   Availability: Available
@@ -245,7 +245,7 @@
     Availability: Available
     Price: $390.00 USD
 - [Kaeru Katana カエル | Katana Sword](https://katana-sword.com/products/katana-kaeru): Own the Katana Kaeru, a unique and artful blade inspired by the agility and spirit of the frog, beautifully crafted to grace any display or collection.
-  Updated: 2026-11-30T19:27:21Z
+  Updated: 2026-12-17T10:21:21Z
   Vendor: Katana Sword
   Product Type: Katana
   Availability: Available
@@ -263,7 +263,7 @@
     Availability: Available
     Price: $290.00 USD
 - [Kangeki Katana 感激 | Katana Sword](https://katana-sword.com/products/katana-kangeki): Experience the Katana Kangeki, a sword symbolizing profound emotions, meticulously crafted with unmatched detail and passion for true collectors.
-  Updated: 2026-11-22T11:28:44Z
+  Updated: 2026-12-17T10:21:19Z
   Vendor: Katana Sword
   Product Type: Katana
   Availability: Available
@@ -281,7 +281,7 @@
     Availability: Available
     Price: $320.00 USD
 - [Kengen Katana  権限 | Katana Sword](https://katana-sword.com/products/katana-kengen): The Kengen Katana 権限 is made from a San-Mai forge with a 3-piece blade. This provides uncommon rigidity and strength on the outside and a unique flexibility in the core of the blade. Thus, the blade is not brittle and has an extremely honed edge. The visual composition is also very interesting with contrasting colors and details such as Tsuba or Kashira which are unique. SPECIFICATIONS Blade color Grey Blade Composed of a refined T10 Steel on the inside and DAMAS Hamon on the outside.Cross honing and hand polishing Guard (Tsuba 鍔) Pure copper and carved golden silver Scabbard (Saya 鞘) Magnolia wood green lacquered stingray style Handle (tsuka 柄) Authentic stingray leather DIMENSIONS Length with scabbard 40.5(in) Length of the blade 29.5(in) Blade thickness 0.30(in) Length of the handle 10.2(in) Width of the blade 1.2(in)
-  Updated: 2026-11-22T11:28:45Z
+  Updated: 2026-12-17T10:21:21Z
   Vendor: Katana Sword
   Product Type: Katana
   Availability: Available
@@ -299,7 +299,7 @@
     Availability: Available
     Price: $950.00 USD
 - [Kuro Katana 黒 | Katana Sword](https://katana-sword.com/products/katana-kuro): This Maru Forge Katana is made of 1095 steel. This steel is part of the high Maru range. The blade is very hard and hand-honed, and this Katana is best suited for serious beginners. SPECIFICATIONS Blade color Grey Material 1095 Steel Guard (Tsuba 鍔) Finely carved solid brass Scabbard (Saya 鞘) Lacquered magnolia wood Handle (tsuka 柄) Shagreen Leather DIMENSIONS Length with scabbard 40.5(in) Length of the blade 29.5(in) Blade thickness 0.30(in) Length of the handle 10.2(in) Width of the blade 1.2(in) Blade (刀身): The 1095 steel blade is renowned for its carbon-rich composition, giving it exceptional hardness and long-lasting edge retention. This steel is favored for its edge retention and strength, making it a wise choice for serious beginners who want to train with a quality blade. Guard (Tsuba 鍔): The solid brass guard is more than just an ornament. Brass is a sturdy, corrosion-resistant material, guaranteeing increased longevity and effective hand protection. The finely sculpted details on the brass add to the aesthetics without compromising functionality. Sheath (Saya 鞘): Crafted from magnolia wood, the Saya is chosen for its lightness and sturdiness. Magnolia wood resists moisture well, helping to preserve the steel blade from corrosion. Its lacquered finish provides a smooth finish and extra resistance to scratches and impacts, while offering timeless elegance. Handle (Tsuka 柄): The handle's solid wood provides strength and stability for a secure grip, while shagreen (stingray skin) offers a unique texture that enhances grip. This combination of materials guarantees safe, comfortable handling, a crucial element for precise katana handling.
-  Updated: 2026-12-10T21:19:15Z
+  Updated: 2026-12-17T10:21:20Z
   Vendor: Katana Sword
   Product Type: Katana
   Availability: Available
@@ -317,7 +317,7 @@
     Availability: Available
     Price: $355.00 USD
 - [Midori no yoru Katana  緑の夜 | Katana Sword](https://katana-sword.com/products/katana-midori-no-yoru): Discover the Katana Midori no Yoru, a sword inspired by the serenity of green nights, blending elegance and tradition in perfect harmony.
-  Updated: 2026-11-22T11:28:46Z
+  Updated: 2026-12-17T10:21:21Z
   Vendor: Katana Sword
   Product Type: Katana
   Availability: Available
@@ -335,7 +335,7 @@
     Availability: Available
     Price: $320.00 USD
 - [Murasaki Katana 紫 | Katana Sword](https://katana-sword.com/products/katana-murasaki): Own the Katana Murasaki, a stunning blade inspired by the regal elegance of purple, symbolizing royalty, refinement, and exceptional craftsmanship.
-  Updated: 2026-12-05T13:51:11Z
+  Updated: 2026-12-17T15:14:05Z
   Vendor: Katana Sword
   Product Type: Katana
   Availability: Available
@@ -353,7 +353,7 @@
     Availability: Available
     Price: $240.00 USD
 - [Nozomu Katana 望む | Katana Sword](https://katana-sword.com/products/katana-nozomu): Admire the Katana Nozomu, a sword symbolizing hope and renewal, crafted with unmatched precision and dedication to tradition.
-  Updated: 2026-11-23T02:59:42Z
+  Updated: 2026-12-17T10:21:21Z
   Vendor: Katana Sword
   Product Type: Katana
   Availability: Available
@@ -371,7 +371,7 @@
     Availability: Available
     Price: $375.00 USD
 - [Ōchō Katana 王朝 | Katana Sword](https://katana-sword.com/products/katana-ocho): Discover the Katana Ocho, a sword inspired by the elegance and grace of the butterfly, crafted with unmatched precision and artistry.
-  Updated: 2026-12-11T06:43:16Z
+  Updated: 2026-12-17T10:21:21Z
   Vendor: Katana Sword
   Product Type: Katana
   Availability: Available
@@ -389,7 +389,7 @@
     Availability: Available
     Price: $320.00 USD
 - [Ōku Katana オーク | Katana Sword](https://katana-sword.com/products/katana-oku): This entry-level Katana is made of refined 608 steel and a lacquered solid wood sheath. Its details like the Tsuba, Kashira or Habaki are made of carved brass. It is perfect for martial arts practice without risking breaking the blade or to decorate an interior with an Edo style. SPECIFICATIONS Blade color Grey Material 608 Steel Guard (Tsuba 鍔) Finely carved brass Scabbard (Saya 鞘) Solid lacquered wood Handle (tsuka 柄) Shagreen Leather DIMENSIONS Length with scabbard 40.5(in) Length of the blade 29.5(in) Blade thickness 0.30(in) Length of the handle 10.2(in) Width of the blade 1.2(in)
-  Updated: 2026-11-30T01:14:56Z
+  Updated: 2026-12-17T10:21:20Z
   Vendor: Katana Sword
   Product Type: Katana
   Availability: Available
@@ -407,7 +407,7 @@
     Availability: Available
     Price: $345.00 USD
 - [Ryujin Katana 龍神 | Katana Sword](https://katana-sword.com/products/katana-ryujin): Discover the Tanto Ryujin, a compact and elegant sword symbolizing the spirit and power of the legendary dragon, crafted with care.
-  Updated: 2026-12-03T01:03:42Z
+  Updated: 2026-12-17T10:21:21Z
   Vendor: Katana Sword
   Product Type: Katana
   Availability: Available
@@ -425,7 +425,7 @@
     Availability: Available
     Price: $930.00 USD
 - [Sakana Katana 魚 | Katana Sword](https://katana-sword.com/products/katana-sakana): Explore the Katana Sakana, a sleek sword inspired by the fluidity and elegance of fish, a perfect blend of beauty and functionality.
-  Updated: 2026-11-22T11:28:50Z
+  Updated: 2026-12-17T10:21:21Z
   Vendor: Katana Sword
   Product Type: Katana
   Availability: Available
@@ -443,7 +443,7 @@
     Availability: Available
     Price: $600.00 USD
 - [Shiroi ki Katana 白い木 | Katana Sword](https://katana-sword.com/products/katana-shiroi-ki): Discover the Katana Shiroi Ki, symbolizing purity and strength, inspired by the white spirit and crafted with exceptional precision and care.
-  Updated: 2026-11-23T02:59:44Z
+  Updated: 2026-12-17T10:21:21Z
   Vendor: Katana Sword
   Product Type: Katana
   Availability: Available
@@ -461,7 +461,7 @@
     Availability: Available
     Price: $400.00 USD
 - [Shizen Katana 自然 | Katana Sword](https://katana-sword.com/products/katana-shizen): Admire the Katana Shizen, a sword inspired by the beauty of nature, blending tradition and craftsmanship for a timeless addition to any collection.
-  Updated: 2026-11-22T11:28:51Z
+  Updated: 2026-12-17T10:21:21Z
   Vendor: Katana Sword
   Product Type: Katana
   Availability: Available
@@ -479,7 +479,7 @@
     Availability: Available
     Price: $345.00 USD
 - [Shōgun Katana 将軍 | Katana Sword](https://katana-sword.com/products/katana-shogun): Own the Katana Shogun, a powerful sword symbolizing leadership and strength, inspired by Japan’s legendary warlords, crafted with care.
-  Updated: 2026-11-22T11:28:52Z
+  Updated: 2026-12-17T10:21:21Z
   Vendor: Katana Sword
   Product Type: Katana
   Availability: Available
@@ -497,7 +497,7 @@
     Availability: Available
     Price: $680.00 USD
 - [Shujin Katana 主人 | Katana Sword](https://katana-sword.com/products/katana-shujin): Explore the Katana Shujin, a blade representing mastery and tradition, crafted with exceptional artistry for true enthusiasts of Japanese swords.
-  Updated: 2026-11-22T11:28:52Z
+  Updated: 2026-12-17T10:21:20Z
   Vendor: Katana Sword
   Product Type: Katana
   Availability: Available
@@ -515,7 +515,7 @@
     Availability: Available
     Price: $1,130.00 USD
 - [Take Katana 竹 | Katana Sword](https://katana-sword.com/products/katana-take): Admire the Katana Take, a sword inspired by the strength and flexibility of bamboo, crafted with exceptional skill and precision.
-  Updated: 2026-11-22T11:28:53Z
+  Updated: 2026-12-17T10:21:20Z
   Vendor: Katana Sword
   Product Type: Katana
   Availability: Available
@@ -533,7 +533,7 @@
     Availability: Available
     Price: $330.00 USD
 - [Tatsu Katana 竜 | Katana Sword](https://katana-sword.com/products/katana-tatsu): Admire the Watatsumi Katana, inspired by the Japanese ocean deity, exuding mystic power and craftsmanship.
-  Updated: 2026-11-23T19:55:56Z
+  Updated: 2026-12-17T23:05:46Z
   Vendor: Katana Sword
   Product Type: Katana
   Availability: Available
@@ -551,7 +551,7 @@
     Availability: Available
     Price: $490.00 USD
 - [Tokugawa Katana 徳川 | Katana Sword](https://katana-sword.com/products/katana-tokugawa): Own the Katana Tokugawa, a blade that pays tribute to Japan’s Tokugawa shogunate, crafted with historical reverence and expert artistry.
-  Updated: 2026-11-23T02:59:44Z
+  Updated: 2026-12-17T10:21:21Z
   Vendor: Katana Sword
   Product Type: Katana
   Availability: Available
@@ -569,7 +569,7 @@
     Availability: Available
     Price: $335.00 USD
 - [Tsuyo Katana 強 | Katana Sword](https://katana-sword.com/products/katana-tsuyo): Admire the Katana Tsuyo, a powerful sword representing strength and resilience, crafted for collectors seeking elegance and precision.
-  Updated: 2026-12-06T17:22:35Z
+  Updated: 2026-12-17T10:21:21Z
   Vendor: Katana Sword
   Product Type: Katana
   Availability: Available
@@ -587,7 +587,7 @@
     Availability: Available
     Price: $480.00 USD
 - [Yami Katana 闇 | Katana Sword](https://katana-sword.com/products/katana-yami): Discover the Katana Yami, a mysterious and elegant sword inspired by the shadows, blending beauty and tradition in its impeccable design.
-  Updated: 2026-11-28T08:15:21Z
+  Updated: 2026-12-17T10:21:20Z
   Vendor: Katana Sword
   Product Type: Katana
   Availability: Available
@@ -605,7 +605,7 @@
     Availability: Available
     Price: $500.00 USD
 - [Yoru Katana 夜 | Katana Sword](https://katana-sword.com/products/katana-yoru): Discover the Katana Yoru, a sleek and elegant sword inspired by the mystery of the night, crafted with precision for collectors.
-  Updated: 2026-11-23T13:35:26Z
+  Updated: 2026-12-17T10:21:21Z
   Vendor: Katana Sword
   Product Type: Katana
   Availability: Available
@@ -623,7 +623,7 @@
     Availability: Available
     Price: $265.00 USD
 - [Yūga Katana 優雅 | Katana Sword](https://katana-sword.com/products/katana-yuga): Explore the Katana Yuga, a sword symbolizing serenity and balance, crafted with unmatched attention to detail for collectors of fine blades.
-  Updated: 2026-11-22T11:28:57Z
+  Updated: 2026-12-17T10:21:21Z
   Vendor: Katana Sword
   Product Type: Katana
   Availability: Available
@@ -641,7 +641,7 @@
     Availability: Available
     Price: $420.00 USD
 - [Yūkan'na Katana 勇敢な | Katana Sword](https://katana-sword.com/products/katana-yukanna): Own the Katana Yukanna, a masterpiece of elegance and tradition, crafted with precision for those who appreciate the art of Japanese swords.
-  Updated: 2026-11-27T15:08:46Z
+  Updated: 2026-12-17T10:21:21Z
   Vendor: Katana Sword
   Product Type: Katana
   Availability: Available
@@ -659,7 +659,7 @@
     Availability: Available
     Price: $930.00 USD
 - [Gin Katana 銀 | Katana Sword](https://katana-sword.com/products/gin-katana): Discover the elegance of the Gin Katana, a silver-inspired blade combining beauty and precision craftsmanship, perfect for collectors seeking exquisite craftsmanship.
-  Updated: 2026-11-22T11:28:58Z
+  Updated: 2026-12-17T10:21:21Z
   Vendor: Katana Sword
   Product Type: Katana
   Availability: Available
@@ -677,7 +677,7 @@
     Availability: Available
     Price: $535.00 USD
 - [Chinmoku Katana 沈黙 | Katana Sword](https://katana-sword.com/products/chinmoku-katana): Discover the Chinmoku Katana, a blade inspired by silence and stealth, offering unmatched elegance and performance for any collector.
-  Updated: 2026-11-22T11:28:58Z
+  Updated: 2026-12-17T10:21:21Z
   Vendor: Katana Sword
   Product Type: Katana
   Availability: Available
@@ -695,7 +695,7 @@
     Availability: Available
     Price: $815.00 USD
 - [Densetsu Katana 伝説 | Katana Sword](https://katana-sword.com/products/densetsu-katana): Discover the legendary Densetsu Katana, a masterpiece embodying centuries of Samurai tradition and excellence, a must-have for serious collectors and sword enthusiasts.
-  Updated: 2026-12-10T13:54:07Z
+  Updated: 2026-12-17T10:21:21Z
   Vendor: Katana Sword
   Product Type: Katana
   Availability: Available
@@ -713,7 +713,7 @@
     Availability: Available
     Price: $895.00 USD
 - [Kangaeruhito Katana 考える人 | Katana Sword](https://katana-sword.com/products/kangaeruhito-katana): Admire the Kangaeruhito Katana, a sword symbolizing wisdom and thought, designed for collectors of fine Japanese blades.
-  Updated: 2026-11-22T11:29:00Z
+  Updated: 2026-12-17T10:21:21Z
   Vendor: Katana Sword
   Product Type: Katana
   Availability: Available
@@ -731,7 +731,7 @@
     Availability: Available
     Price: $795.00 USD
 - [Ginga Katana 銀河 | Katana Sword](https://katana-sword.com/products/ginga-katana): Own the Ginga Katana, a masterpiece inspired by the galaxy, crafted with unmatched skill and artistry, a stunning collector's piece for lovers of both beauty and history.
-  Updated: 2026-12-02T00:53:55Z
+  Updated: 2026-12-17T10:21:21Z
   Vendor: Katana Sword
   Product Type: Katana
   Availability: Available
@@ -749,7 +749,7 @@
     Availability: Available
     Price: $990.00 USD
 - [Tonbo Katana トンボ | Katana Sword](https://katana-sword.com/products/tonbo-katana): Experience the Tonbo Katana, a sleek and elegant sword inspired by the precision and grace of the dragonfly.
-  Updated: 2026-12-04T13:27:50Z
+  Updated: 2026-12-18T13:41:01Z
   Vendor: Katana Sword
   Product Type: Katana
   Availability: Available
@@ -767,7 +767,7 @@
     Availability: Available
     Price: $570.00 USD
 - [Hebi Katana ヘビ](https://katana-sword.com/products/hebi-katana): Discover the Hebi Katana, a sleek and striking sword inspired by the elegance and agility of a snake, offering collectors an exceptional piece of traditional craftsmanship.
-  Updated: 2026-11-28T04:26:45Z
+  Updated: 2026-12-17T10:21:21Z
   Vendor: Katana Sword
   Product Type: Katana
   Availability: Available
@@ -785,7 +785,7 @@
     Availability: Available
     Price: $445.00 USD
 - [Igen Katana 威厳 | Katana Sword](https://katana-sword.com/products/igen-katana): Explore the resilience of the Igen Katana, a sword crafted to endure and inspire strength, showcasing traditional Japanese techniques and unwavering craftsmanship.
-  Updated: 2026-11-22T11:29:02Z
+  Updated: 2026-12-17T10:21:21Z
   Vendor: Katana Sword
   Product Type: Katana
   Availability: Available
@@ -803,7 +803,7 @@
     Availability: Available
     Price: $620.00 USD
 - [Sakura Katana 櫻花 | Katana Sword](https://katana-sword.com/products/sakura-katana): SPECIFICATIONS Blade Damascus blade with HamonPolished entirely by hand Guard (Tsuba 鍔)& Fittings Finely carved and polished copper Scabbar (Saya 鞘) Lacquered wood with leather frame and sageo Handle (tsuka 柄) Premium shagreen leather DIMENSIONS Length with scabbard 40.5(in) Length of the blade 29.5(in) Blade thickness 0.30(in) Length of the handle 10.2(in) Width of the blade 1.2(in) Blade (刀身): The Damascus steel blade with Hamon is not only aesthetically pleasing with its wavy pattern, but also offers increased resistance to bending and superior edge retention thanks to its multiple layers of steel forged together. Guard (Tsuba 鍔) & Fittings: The finely sculpted and polished copper fittings are not just ornaments; their weight and balance contribute to the overall handling of the katana, as well as adding a touch of elegance with their detailed patterns. Scabbard (Saya 鞘): The scabbard's lacquered wood provides robust protection for the blade, while the leather mount and sageo (cord) offer both an aesthetic touch and enhanced functionality when carrying the katana. Handle (Tsuka 柄): The premium shagreen leather used for the handle provides a textured surface for a better grip, which is essential for precise and safe use of the sword. This piece isn't just a collector's item; its Damascus steel construction, thoughtful balancing and hand-finishing make the Katana Sakura an ideal choice for kenjutsu or iaido practice, as well as a beautiful piece of art to display. With a total weight of 1.88 kg with scabbard and 1.22 kg without, it skilfully combines traditional aesthetics with modern performance.
-  Updated: 2026-12-03T06:45:15Z
+  Updated: 2026-12-17T10:21:20Z
   Vendor: Katana Sword
   Product Type: Katana
   Availability: Available
@@ -821,7 +821,7 @@
     Availability: Available
     Price: $590.00 USD
 - [Katana Ōkami 狼 | Katana Sword](https://katana-sword.com/products/okami-katana): Discover the Okami Katana, a powerful and elegant sword inspired by the strength and agility of the wolf, crafted with precision.
-  Updated: 2026-11-22T11:29:03Z
+  Updated: 2026-12-17T10:21:21Z
   Vendor: Katana Sword
   Product Type: Katana
   Availability: Available
@@ -839,7 +839,7 @@
     Availability: Available
     Price: $445.00 USD
 - [Ketsueki Katana 血液 | Katana Sword](https://katana-sword.com/products/ketsueki-katana): Admire the Ketsueki Katana, a striking sword symbolizing the spirit of battle, crafted with unmatched detail and perfect for collectors.
-  Updated: 2026-11-27T01:25:06Z
+  Updated: 2026-12-17T10:21:21Z
   Vendor: Katana Sword
   Product Type: Katana
   Availability: Available
@@ -857,7 +857,7 @@
     Availability: Available
     Price: $365.00 USD
 - [Rōtasu Katana ロータス | Katana Sword](https://katana-sword.com/products/rotasu-katana): Admire the Rotasu Katana, a serene and elegant sword inspired by the purity and beauty of the lotus flower, crafted with care.
-  Updated: 2026-11-23T02:59:49Z
+  Updated: 2026-12-17T10:21:20Z
   Vendor: Katana Sword
   Product Type: Katana
   Availability: Available
@@ -875,7 +875,7 @@
     Availability: Available
     Price: $370.00 USD
 - [Doragon Katana ドラゴン | Katana Sword](https://katana-sword.com/products/doragon-katana): Embrace the power of the Doragon Katana, a stunning blade inspired by the majesty of the dragon in Japanese culture, offering strength, beauty, and exceptional craftsmanship.
-  Updated: 2026-11-30T10:36:28Z
+  Updated: 2026-12-17T10:21:21Z
   Vendor: Katana Sword
   Product Type: Katana
   Availability: Available
@@ -893,7 +893,7 @@
     Availability: Available
     Price: $320.00 USD
 - [Watatsumi Katana 海神 | Katana Sword](https://katana-sword.com/products/watatsumi-katana): Discover the Watatsumi Katana, a sword inspired by the legendary ocean god, crafted with exceptional skill and attention to detail.
-  Updated: 2026-11-22T11:29:06Z
+  Updated: 2026-12-17T10:21:21Z
   Vendor: Katana Sword
   Product Type: Katana
   Availability: Available
@@ -911,14 +911,14 @@
     Availability: Available
     Price: $350.00 USD
 - [Sword Stand & Silk Bag | Katana Sword](https://katana-sword.com/products/sword-stand-silk-bag): Protect and display your sword with this elegant stand, complete with a luxurious silk bag for added refinement.
-  Updated: 2026-10-02T20:43:38Z
+  Updated: 2026-12-17T10:21:21Z
   Vendor: Katana Sword
   Product Type: Accessories
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0578/4567/8248/products/Sanstitre_62.png?v=1651078287
   Price: $39.90 USD
 - [Ōkami Tanto 狼 | Katana Sword](https://katana-sword.com/products/tanto-okami): Explore the Tanto Okami, a sleek and powerful blade inspired by the agility and strength of the wolf, perfect for collectors.
-  Updated: 2026-12-08T21:11:16Z
+  Updated: 2026-12-17T10:21:21Z
   Vendor: Katana Sword
   Product Type: Tanto
   Availability: Available
@@ -936,7 +936,7 @@
     Availability: Available
     Price: $230.00 USD
 - [Ryūjin Tanto 龍神 | Katana Sword](https://katana-sword.com/products/tanto-ryujin): Discover the Tanto Ryujin, a compact and elegant sword symbolizing the spirit and power of the legendary dragon, crafted with care.
-  Updated: 2026-12-11T21:20:12Z
+  Updated: 2026-12-17T10:21:21Z
   Vendor: Katana Sword
   Product Type: Tanto
   Availability: Available
@@ -954,7 +954,7 @@
     Availability: Available
     Price: $230.00 USD
 - [Yoake Tanto 夜明け | Katana Sword](https://katana-sword.com/products/tanto-yoake): Admire the Tanto Yoake, a sword inspired by the serene light of dawn, blending artistry and tradition.
-  Updated: 2026-11-24T01:07:36Z
+  Updated: 2026-12-17T10:21:21Z
   Vendor: Katana Sword
   Product Type: Tanto
   Availability: Available
@@ -972,7 +972,7 @@
     Availability: Available
     Price: $265.00 USD
 - [Kaiyō Wakizashi 海洋 | Katana Sword](https://katana-sword.com/products/wakizashi-kaiyo): The Wakizashi Kaiyo, with a precise blade and ocean-inspired design, reflects the power, fluidity, and elegance of Japanese culture.
-  Updated: 2026-11-30T16:39:11Z
+  Updated: 2026-12-17T10:21:21Z
   Vendor: Katana Sword
   Product Type: Katana
   Availability: Available
@@ -990,7 +990,7 @@
     Availability: Available
     Price: $255.00 USD
 - [Akuma Wakizashi 悪魔 | Katana Sword](https://katana-sword.com/products/wakizashi-akuma): The Wakizashi Akuma, featuring a bold design and a short blade, represents the power and mastery of traditional Japanese craftsmanship.
-  Updated: 2026-11-22T11:29:09Z
+  Updated: 2026-12-17T10:21:26Z
   Vendor: Katana Sword
   Product Type: Wakizashi
   Availability: Available
@@ -1008,7 +1008,7 @@
     Availability: Available
     Price: $345.00 USD
 - [Kiku Wakizashi 菊 | Katana Sword](https://katana-sword.com/products/wakizashi-kiku): The Wakizashi Kiku, adorned with chrysanthemum patterns symbolizing longevity in Japan, features a precise blade and exceptional elegance.
-  Updated: 2026-11-22T11:29:10Z
+  Updated: 2026-12-17T10:21:21Z
   Vendor: Katana Sword
   Product Type: Katana
   Availability: Available
@@ -1026,42 +1026,42 @@
     Availability: Available
     Price: $510.00 USD
 - [Akai Oni Samurai Armor | Katana Sword](https://katana-sword.com/products/akai-oni-samurai-armor): Explore the Akai Oni Samurai Armor, a masterpiece of Japanese craftsmanship. Perfect for collectors or display, featuring traditional design and superior quality.
-  Updated: 2026-11-22T11:29:10Z
+  Updated: 2026-12-17T10:21:21Z
   Vendor: Katana Sword
   Product Type: Armor
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0578/4567/8248/files/Akai-Oni-Samurai-Armor-Katana-Sword-2659.png?v=1706107677
   Price: $2,600.00 USD
 - [Ii Gashira Tosei Samurai Armor | Katana Sword](https://katana-sword.com/products/ii-gashira-tosei-samurai-armor): Explore the Ii Gashira Tosei Samurai Armor, an exquisite Edo period replica showcasing Samurai heritage and artistry.
-  Updated: 2026-11-22T11:29:11Z
+  Updated: 2026-12-17T10:21:21Z
   Vendor: Katana Sword
   Product Type: Armor
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0578/4567/8248/products/armure-samourai-li-gashira-tosei_9.png?v=1654507517
   Price: $2,700.00 USD
 - [Samurai Aka armor | Katana Sword](https://katana-sword.com/products/samurai-aka-armor): Explore the Samurai Aka Armor, a bold and vibrant replica symbolizing the power and honor of the red Samurai warrior.
-  Updated: 2026-11-22T11:29:11Z
+  Updated: 2026-12-17T10:21:21Z
   Vendor: Katana Sword
   Product Type: Armor
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0578/4567/8248/products/armure-samourai-aka_2.png?v=1654507573
   Price: $2,750.00 USD
 - [Uesugi Kenshin Samurai Armor | Katana Sword](https://katana-sword.com/products/uesugi-kenshin-samurai-armor): Discover the Uesugi Kenshin Samurai Armor, a tribute to the iconic gear of Japan’s legendary warlord.
-  Updated: 2026-11-22T11:29:12Z
+  Updated: 2026-12-17T10:21:26Z
   Vendor: Katana Sword
   Product Type: Armor
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0578/4567/8248/products/armure-samourai-uesugi-kenshin_2.png?v=1654507609
   Price: $2,500.00 USD
 - [Kogane no ō Samurai Armor | Katana Sword](https://katana-sword.com/products/kogane-no-o-samurai-armor): Own the Kogane no O Samurai Armor, a majestic replica that embodies the power and elegance of the legendary Golden King.
-  Updated: 2026-11-22T11:29:13Z
+  Updated: 2026-12-17T10:21:21Z
   Vendor: Katana Sword
   Product Type: Armor
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0578/4567/8248/products/armure-samourai-kogane-no-o_2.png?v=1654507671
   Price: $3,500.00 USD
 - [Emerarudo Katana エメラルド | Katana Sword](https://katana-sword.com/products/katana-emerarudo): Own the Katana Emerarudo, a dazzling sword with emerald-inspired designs, blending beauty and Japanese craftsmanship into a collector's masterpiece.
-  Updated: 2026-11-22T11:29:13Z
+  Updated: 2026-12-17T10:21:22Z
   Vendor: Katana Sword
   Product Type: Katana
   Availability: Available
@@ -1079,7 +1079,7 @@
     Availability: Available
     Price: $410.00 USD
 - [Nami Katana 波 | Katana Sword](https://katana-sword.com/products/katana-nami): Nami Ninjato – Admire the Wave Blade, a sleek sword inspired by ocean waves, blending beauty and strength for enthusiasts.
-  Updated: 2026-12-12T03:13:55Z
+  Updated: 2026-12-19T01:36:56Z
   Vendor: Katana Sword
   Product Type: Katana
   Availability: Available
@@ -1097,7 +1097,7 @@
     Availability: Available
     Price: $290.00 USD
 - [Kamon Katana 家紋 | Katana Sword](https://katana-sword.com/products/katana-kamon): Admire the Katana Kamon, a sword featuring intricate family crest designs, blending cultural heritage with expert craftsmanship.
-  Updated: 2026-12-11T23:29:10Z
+  Updated: 2026-12-19T12:30:16Z
   Vendor: Katana Sword
   Product Type: Katana
   Availability: Available
@@ -1115,7 +1115,7 @@
     Availability: Available
     Price: $240.00 USD
 - [Dairiseki Katana 大理石 | Katana Sword](https://katana-sword.com/products/katana-dairiseki): Admire the Katana Dairiseki, a stunning blade with a marble-inspired design, showcasing unique aesthetics and artistry for discerning collectors.
-  Updated: 2026-11-22T11:29:15Z
+  Updated: 2026-12-17T10:21:21Z
   Vendor: Katana Sword
   Product Type: Katana
   Availability: Available
@@ -1133,7 +1133,7 @@
     Availability: Available
     Price: $230.00 USD
 - [Toyotomi Katana 豊臣氏 | Katana Sword](https://katana-sword.com/products/katana-toyotomi): Discover the Katana Toyotomi, a sword paying tribute to the legacy of Toyotomi, crafted with precision and steeped in tradition.
-  Updated: 2026-12-09T04:27:05Z
+  Updated: 2026-12-17T10:21:22Z
   Vendor: Katana Sword
   Product Type: Katana
   Availability: Available
@@ -1151,7 +1151,7 @@
     Availability: Available
     Price: $380.00 USD
 - [Yonaguni Katana 与那国 | Katana Sword](https://katana-sword.com/products/katana-yonaguni): Discover the Katana Yonaguni, inspired by the mystique of the Yonaguni ruins, blending historical intrigue with expert craftsmanship.
-  Updated: 2026-12-09T22:21:56Z
+  Updated: 2026-12-17T23:58:02Z
   Vendor: Katana Sword
   Product Type: Katana
   Availability: Available
@@ -1169,7 +1169,7 @@
     Availability: Available
     Price: $410.00 USD
 - [Hinode Katana 日の出 | Katana Sword](https://katana-sword.com/products/katana-hinode): Own the Katana Hinode, a sword inspired by the rising sun, representing hope and renewal, crafted with exceptional attention to detail.
-  Updated: 2026-11-22T11:29:17Z
+  Updated: 2026-12-17T10:21:25Z
   Vendor: Katana Sword
   Product Type: Katana
   Availability: Available
@@ -1187,7 +1187,7 @@
     Availability: Available
     Price: $1,130.00 USD
 - [Numachi Katana 沼地 | Katana Sword](https://katana-sword.com/products/katana-numachi): SPECIFICATIONS Blade Damas Hamon With mirror polish Guard (Tsuba 鍔) Pure Copper and Carved Gold Silver Scabbard (Saya 鞘) Ebony wood & bullhorn Kurigata Handle (tsuka 柄) Authentic stingray leatherGold-plated copper Menuki kit2 Bamboo Mekugi DIMENSIONS Length with scabbard 40.5(in) Length of the blade 29.5(in) Blade thickness 0.30(in) Length of the handle 10.2(in) Width of the blade 1.2(in)
-  Updated: 2026-11-22T11:29:17Z
+  Updated: 2026-12-17T10:21:26Z
   Vendor: Katana Sword
   Product Type: Katana
   Availability: Available
@@ -1205,7 +1205,7 @@
     Availability: Available
     Price: $830.00 USD
 - [Suhama Giri Katana 家紋 | Katana Sword](https://katana-sword.com/products/katana-suhama-giri): Discover the Katana Suhama Giri, crafted for precision cutting, blending traditional Japanese design with exceptional functionality and artistry.
-  Updated: 2026-11-24T19:39:46Z
+  Updated: 2026-12-17T10:21:21Z
   Vendor: Katana Sword
   Product Type: Katana
   Availability: Available
@@ -1223,7 +1223,7 @@
     Availability: Available
     Price: $420.00 USD
 - [Kikumon Katana 菊紋 | Katana Sword](https://katana-sword.com/products/katana-kikumon): Discover the Katana Kikumon, a sword adorned with chrysanthemum motifs, symbolizing honor, tradition, and Japanese cultural heritage.
-  Updated: 2026-11-23T02:59:46Z
+  Updated: 2026-12-17T10:21:22Z
   Vendor: Katana Sword
   Product Type: Katana
   Availability: Available
@@ -1241,7 +1241,7 @@
     Availability: Available
     Price: $420.00 USD
 - [Custom-Made Katana | Katana Sword](https://katana-sword.com/products/custom-katana): Create your own Custom Katana, tailored to your preferences with traditional craftsmanship, perfect for enthusiasts and collectors.
-  Updated: 2026-12-12T01:16:36Z
+  Updated: 2026-12-18T22:02:11Z
   Vendor: Katana Sword
   Product Type: Katana
   Availability: Available
@@ -1397,14 +1397,14 @@
     Availability: Available
     Price: $770.00 USD
 - [Premium Polish - Made by a Master | Katana Sword](https://katana-sword.com/products/premium-polish-made-by-a-master): Experience masterful hand polishing by skilled experts, ensuring your blade achieves the finest traditional finish.
-  Updated: 2026-12-11T07:49:12Z
+  Updated: 2026-12-19T07:05:46Z
   Vendor: Katana Sword
   Product Type: Accessories
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0578/4567/8248/products/JapaneseForgeon.png?v=1695551733
   Price: $90.00 USD
 - [Sabaku Katana 砂漠 | Katana Sword](https://katana-sword.com/products/sabaku-katana): Experience the Sabaku Katana, a blade inspired by the vastness and resilience of the desert, crafted with exceptional artistry.
-  Updated: 2026-11-23T02:59:45Z
+  Updated: 2026-12-17T10:21:22Z
   Vendor: Katana Sword
   Product Type: Katana
   Availability: Available
@@ -1422,7 +1422,7 @@
     Availability: Available
     Price: $255.00 USD
 - [Koi Katana 濃い | Katana Sword](https://katana-sword.com/products/koi-katana): Embrace the elegance of the Koi Katana, a sword reflecting the grace and serenity of the koi fish, crafted for true connoisseurs.
-  Updated: 2026-12-11T02:24:25Z
+  Updated: 2026-12-17T10:21:22Z
   Vendor: Katana Sword
   Product Type: Katana
   Availability: Available
@@ -1440,7 +1440,7 @@
     Availability: Available
     Price: $265.00 USD
 - [Tengu Katana 天狗 | Katana Sword](https://katana-sword.com/products/tengu-katana): SPECIFICATIONS Blade Brown Manganese Steel Guard (Tsuba 鍔) Sculpted Copper Scabbard (Saya 鞘) Ebony wood & bullhorn Kurigata Handle (tsuka 柄) Imitation stingray leatherSculpted Copper Menuki kit2 Bamboo Mekugi DIMENSIONS Length with scabbard 40.5(in) Length of the blade 29.5(in) Blade thickness 0.30(in) Length of the handle 10.2(in) Width of the blade 1.2(in) The Katana Tengu 天狗 embodies a fusion of robustness and finesse, with a manganese steel blade that guarantees strength and durability. Manganese steel is renowned for its hardness and shock resistance, making it an ideal choice for a katana blade designed for handling training and repeated tatami practice.The brown-colored blade has an earthy aesthetic, symbolizing strength and stability, while the guard (Tsuba 鍔), finely sculpted in copper, adds a touch of antique elegance and corrosion resistance.The scabbard (Saya 鞘), made of sturdy ebony wood, offers solid protection for the blade, and its bull horn Kurigata with strong cording underscores a commitment to high-quality, durable materials.The handle (Tsuka 柄) in genuine stingray leather ensures a comfortable and secure grip, stingray being renowned for its unique texture and resistance to moisture and wear.The copper Menuki kit completes the design with a touch of refinement and a historical connection, copper being traditionally prized for its antibacterial properties and beautiful patina that develops over time.With two bamboo Mekugi, the Katana Tengu is secure and reliable, bamboo offering natural strength and flexibility that maintains the handle structure even under stress.
-  Updated: 2026-11-22T11:29:20Z
+  Updated: 2026-12-17T10:21:26Z
   Vendor: Katana Sword
   Product Type: Katana
   Availability: Available
@@ -1458,7 +1458,7 @@
     Availability: Available
     Price: $275.00 USD
 - [Rei Katana 霊](https://katana-sword.com/products/rei-katana): Own the Rei Katana, a sword symbolizing Samurai spirit and tradition, crafted for collectors of fine Japanese swords.
-  Updated: 2026-11-23T02:59:47Z
+  Updated: 2026-12-17T10:21:22Z
   Vendor: Katana Sword
   Product Type: Katana
   Availability: Available
@@ -1476,7 +1476,7 @@
     Availability: Available
     Price: $250.00 USD
 - [Nobunaga Katana 信長 | Katana Sword](https://katana-sword.com/products/nobunaga-katana): Nobunaga Katana – Own the Warlord’s Blade, symbolizing power and legacy, crafted with artistry and care.
-  Updated: 2026-11-22T11:29:22Z
+  Updated: 2026-12-17T10:21:25Z
   Vendor: Katana Sword
   Product Type: Katana
   Availability: Available
@@ -1494,7 +1494,7 @@
     Availability: Available
     Price: $280.00 USD
 - [Yasuke Katana 弥助 | Katana Sword](https://katana-sword.com/products/yasuke-katana): Discover the Yasuke Katana, honoring the first African Samurai and his legendary story with a stunning tribute blade.
-  Updated: 2026-12-05T14:19:59Z
+  Updated: 2026-12-17T10:21:22Z
   Vendor: Katana Sword
   Product Type: Katana
   Availability: Available
@@ -1512,7 +1512,7 @@
     Availability: Available
     Price: $265.00 USD
 - [Koori Katana 氷 | Katana Sword](https://katana-sword.com/products/koori-katana): Experience the Koori Katana, a sleek and elegant sword inspired by the purity and resilience of ice, crafted for collectors of fine blades.
-  Updated: 2026-12-09T02:35:46Z
+  Updated: 2026-12-17T10:21:22Z
   Vendor: Katana Sword
   Product Type: Katana
   Availability: Available
@@ -1530,7 +1530,7 @@
     Availability: Available
     Price: $265.00 USD
 - [Tanjiro Sword — Black Nichirin Katana Replica (Demon Slayer)](https://katana-sword.com/products/tanjiro-katana): Tanjiro Kamado's black nichirin katana from Demon Slayer, hand-forged in high-carbon steel with the black blade and diamond-pattern tsuka. Free shipping.
-  Updated: 2026-12-07T02:32:43Z
+  Updated: 2026-12-17T10:21:22Z
   Vendor: Katana Sword
   Product Type: Katana
   Availability: Available
@@ -1548,7 +1548,7 @@
     Availability: Available
     Price: $219.00 USD
 - [Rengoku Sword — Flame Nichirin Katana Replica (Demon Slayer)](https://katana-sword.com/products/rengoku-katana): This Katana is a replica of Rengoku sword from Demon Slayer, it was created by our smiths from the anime and faithfully represents his legendary Katana. It has been handcrafted in quality materials for the most passionate who wish to treat themselves to a real collector's item. SPECIFICATIONS Blade 1060 Carbon Steel Guard (Tsuba 鍔) Sculpted Iron Scabbard (Saya 鞘) Lacquered wood Handle (tsuka 柄) Imitation stingray leatherIron Menuki Kit2 Bamboo Mekugi DIMENSIONS Length with scabbard 40.5(in) Length of the blade 29.5(in) Blade thickness 0.30(in) Length of the handle 10.2(in) Width of the blade 1.2(in)
-  Updated: 2026-12-11T22:52:55Z
+  Updated: 2026-12-18T15:56:36Z
   Vendor: Katana Sword
   Product Type: Katana
   Availability: Available
@@ -1566,7 +1566,7 @@
     Availability: Available
     Price: $219.00 USD
 - [Zenitsu Sword — Lightning Katana Replica (Demon Slayer)](https://katana-sword.com/products/zenitsu-katana): This Katana is a replica of Zenitsu sword from Demon Slayer, it was created by our smiths from the anime and faithfully represents his legendary Katana. It has been handcrafted in quality materials for the most passionate who wish to treat themselves to a real collector's item. SPECIFICATIONS Blade 1060 Carbon Steel Guard (Tsuba 鍔) Sculpted Iron Scabbard (Saya 鞘) Lacquered wood Handle (tsuka 柄) Imitation stingray leatherIron Menuki Kit2 Bamboo Mekugi DIMENSIONS Length with scabbard 40.5(in) Length of the blade 29.5(in) Blade thickness 0.30(in) Length of the handle 10.2(in) Width of the blade 1.2(in)
-  Updated: 2026-12-10T09:21:06Z
+  Updated: 2026-12-18T13:27:57Z
   Vendor: Katana Sword
   Product Type: Katana
   Availability: Available
@@ -1584,7 +1584,7 @@
     Availability: Available
     Price: $219.00 USD
 - [Katana Giyu Tomioka | Katana Sword](https://katana-sword.com/products/giyu-tomioka-katana): Discover this 25cm mini sword inspired by Tanjiro and Zenitsu from Demon Slayer, crafted for anime fans and collectors of fine replicas.
-  Updated: 2026-11-29T20:15:37Z
+  Updated: 2026-12-17T10:21:22Z
   Vendor: Katana Sword
   Product Type: Katana
   Availability: Available
@@ -1602,7 +1602,7 @@
     Availability: Available
     Price: $219.00 USD
 - [Muichiro Sword — White Mist Katana Replica (Demon Slayer)](https://katana-sword.com/products/tokito-muichiro-katana): This Katana is a replica of Tokito Muichiro sword from Demon Slayer, it was created by our smiths from the anime and faithfully represents his legendary Katana. It has been handcrafted in quality materials for the most passionate who wish to treat themselves to a real collector's item. SPECIFICATIONS Blade 1060 Carbon Steel Guard (Tsuba 鍔) Sculpted Iron Scabbard (Saya 鞘) Lacquered wood Handle (tsuka 柄) Imitation stingray leatherIron Menuki Kit2 Bamboo Mekugi DIMENSIONS Length with scabbard 40.5(in) Length of the blade 29.5(in) Blade thickness 0.30(in) Length of the handle 10.2(in) Width of the blade 1.2(in)
-  Updated: 2026-12-09T04:26:45Z
+  Updated: 2026-12-17T10:21:26Z
   Vendor: Katana Sword
   Product Type: Katana
   Availability: Available
@@ -1620,7 +1620,7 @@
     Availability: Available
     Price: $219.00 USD
 - [Michikatsu Tsugikuni Katana | Katana Sword](https://katana-sword.com/products/michikatsu-tsugikuni-katana): Michikatsu Tsugikuni Katana – Own this legendary blade, inspired by Michikatsu Tsugikuni, crafted to perfection for enthusiasts.
-  Updated: 2026-12-10T14:02:37Z
+  Updated: 2026-12-17T10:21:23Z
   Vendor: Katana Sword
   Product Type: Katana
   Availability: Available
@@ -1638,7 +1638,7 @@
     Availability: Available
     Price: $219.00 USD
 - [Tanjiro V2 Katana | Katana Sword](https://katana-sword.com/products/tanjiro-v2-katana): Own the upgraded Tanjiro V2 Katana, inspired by Demon Slayer, featuring refined craftsmanship and intricate detail.
-  Updated: 2026-12-12T03:42:15Z
+  Updated: 2026-12-19T03:16:55Z
   Vendor: Katana Sword
   Product Type: Katana
   Availability: Available
@@ -1656,7 +1656,7 @@
     Availability: Available
     Price: $219.00 USD
 - [Enma Sword — Zoro's Katana Replica (One Piece)](https://katana-sword.com/products/enma-katana): This Katana is a replica of Emma sword from One Piece, it was created by our smiths from the anime and faithfully represents his legendary Katana. It has been handcrafted in quality materials for the most passionate who wish to treat themselves to a real collector's item. SPECIFICATIONS Blade 1060 Carbon Steel Guard (Tsuba 鍔) Sculpted Iron Scabbard (Saya 鞘) Lacquered wood Handle (tsuka 柄) Imitation stingray leatherIron Menuki Kit2 Bamboo Mekugi DIMENSIONS Length with scabbard 40.5(in) Length of the blade 29.5(in) Blade thickness 0.30(in) Length of the handle 10.2(in) Width of the blade 1.2(in)
-  Updated: 2026-12-11T19:17:21Z
+  Updated: 2026-12-18T19:34:11Z
   Vendor: Katana Sword
   Product Type: Katana
   Availability: Available
@@ -1674,7 +1674,7 @@
     Availability: Available
     Price: $219.00 USD
 - [Yubashiri Zoro Katana | Katana Sword](https://katana-sword.com/products/yubashiri-zoro-katana): Discover the Yubashiri Zoro Katana, one of Zoro’s iconic swords from One Piece, a stunning replica crafted for fans and collectors.
-  Updated: 2026-12-11T00:44:20Z
+  Updated: 2026-12-17T10:21:26Z
   Vendor: Katana Sword
   Product Type: Katana
   Availability: Available
@@ -1692,7 +1692,7 @@
     Availability: Available
     Price: $219.00 USD
 - [Trafalgar Law Katana | Katana Sword](https://katana-sword.com/products/trafalgar-law-katana): Own the Trafalgar Law Katana, a stunning and authentic replica from One Piece, perfect for fans and collectors of the anime series.
-  Updated: 2026-12-10T13:28:15Z
+  Updated: 2026-12-17T10:21:22Z
   Vendor: Katana Sword
   Product Type: Katana
   Availability: Available
@@ -1710,7 +1710,7 @@
     Availability: Available
     Price: $219.00 USD
 - [Zoro Katana | Katana Sword](https://katana-sword.com/products/zoro-katana): Experience the Zoro Katana, a sword inspired by the legendary swordsman from One Piece, blending power and artistry.
-  Updated: 2026-12-10T19:51:36Z
+  Updated: 2026-12-17T10:21:23Z
   Vendor: Katana Sword
   Product Type: Katana
   Availability: Available
@@ -1728,7 +1728,7 @@
     Availability: Available
     Price: $219.00 USD
 - [Sasuke Sword — Kusanagi Katana Replica (Naruto)](https://katana-sword.com/products/sasuke-katana): This Katana is a replica of Sasuke's sword from Naruto, it was created by our smiths from the anime and faithfully represents his legendary Katana. It has been handcrafted in quality materials for the most passionate who wish to treat themselves to a real collector's item. SPECIFICATIONS Blade 1060 Carbon Steel Guard (Tsuba 鍔) Sculpted Iron Scabbard (Saya 鞘) Lacquered wood Handle (tsuka 柄) Imitation stingray leatherIron Menuki Kit2 Bamboo Mekugi DIMENSIONS Length with scabbard 40.5(in) Length of the blade 29.5(in) Blade thickness 0.30(in) Length of the handle 10.2(in) Width of the blade 1.2(in)
-  Updated: 2026-12-11T17:54:55Z
+  Updated: 2026-12-18T16:36:15Z
   Vendor: Katana Sword
   Product Type: Katana
   Availability: Available
@@ -1746,7 +1746,7 @@
     Availability: Available
     Price: $219.00 USD
 - [Genki Kana 元気 | Katana Sword](https://katana-sword.com/products/genki-kana): Embrace the energy of the Genki Kana, a vibrant Japanese sword designed to inspire strength and vitality, featuring masterful craftsmanship and traditional design.
-  Updated: 2026-12-07T20:44:42Z
+  Updated: 2026-12-17T10:21:22Z
   Vendor: Katana Sword
   Product Type: Katana
   Availability: Available
@@ -1764,7 +1764,7 @@
     Availability: Available
     Price: $410.00 USD
 - [Hideyoshi Katana 秀吉 | Katana Sword](https://katana-sword.com/products/hideyoshi-katana): Own the Hideyoshi Katana, a sword that pays homage to the legendary Samurai of Japan’s feudal era, showcasing superb craftsmanship and historical significance.
-  Updated: 2026-11-22T11:29:33Z
+  Updated: 2026-12-17T10:21:26Z
   Vendor: Katana Sword
   Product Type: Katana
   Availability: Available
@@ -1782,7 +1782,7 @@
     Availability: Available
     Price: $480.00 USD
 - [Oda Katana 織田 | Katana Sword](https://katana-sword.com/products/oda-katana): Oda Katana – Discover the blade honoring the great shogun, blending tradition, power, and exquisite craftsmanship.
-  Updated: 2026-11-22T11:29:33Z
+  Updated: 2026-12-17T10:21:26Z
   Vendor: Katana Sword
   Product Type: Katana
   Availability: Available
@@ -1800,7 +1800,7 @@
     Availability: Available
     Price: $410.00 USD
 - [Owari Katana 尾張国 | Katana Sword](https://katana-sword.com/products/owari-katana): Explore the Owari Katana, a sword symbolizing finality and precision, crafted with exceptional attention to detail for collectors.
-  Updated: 2026-12-11T03:49:17Z
+  Updated: 2026-12-17T10:21:26Z
   Vendor: Katana Sword
   Product Type: Katana
   Availability: Available
@@ -1818,7 +1818,7 @@
     Availability: Available
     Price: $365.00 USD
 - [Saku Katana 咲く | Katana Sword](https://katana-sword.com/products/saku-katana): Discover the Sakura Katana, a sword embodying the elegance and beauty of cherry blossoms, crafted with unmatched attention to detail.
-  Updated: 2026-11-27T22:48:26Z
+  Updated: 2026-12-17T10:21:25Z
   Vendor: Katana Sword
   Product Type: Katana
   Availability: Available
@@ -1836,7 +1836,7 @@
     Availability: Available
     Price: $630.00 USD
 - [Chie Katana 知恵 | Katana Sword](https://katana-sword.com/products/chie-katana): Admire the Chie Katana, a sword symbolizing wisdom and precision, crafted with impeccable attention to detail for all enthusiasts.
-  Updated: 2026-12-08T16:53:56Z
+  Updated: 2026-12-17T10:21:25Z
   Vendor: Katana Sword
   Product Type: Katana
   Availability: Available
@@ -1854,7 +1854,7 @@
     Availability: Available
     Price: $250.00 USD
 - [Eien Katana 永遠 | Katana Sword](https://katana-sword.com/products/eien-katana): Admire the Eien Katana, a timeless masterpiece representing the eternal strength and grace of traditional Japanese swords.
-  Updated: 2026-12-06T19:11:48Z
+  Updated: 2026-12-17T10:21:26Z
   Vendor: Katana Sword
   Product Type: Katana
   Availability: Available
@@ -1872,7 +1872,7 @@
     Availability: Available
     Price: $345.00 USD
 - [Gaiyo Katana 概要 | Katana Sword](https://katana-sword.com/products/gaiyo-katana): Discover the Gaiyo Katana, a blade inspired by the power and mystery of the ocean, crafted with expert precision and artistry, embodying the beauty of the sea.
-  Updated: 2026-11-23T02:59:47Z
+  Updated: 2026-12-17T10:21:26Z
   Vendor: Katana Sword
   Product Type: Katana
   Availability: Available
@@ -1890,7 +1890,7 @@
     Availability: Available
     Price: $375.00 USD
 - [Gouka Katana 豪華 | Katana Sword](https://katana-sword.com/products/gouka-katana): Experience the Gouka Katana, a fiery blade that embodies strength and passion, crafted with expert Japanese techniques, perfect for collectors seeking power and elegance.
-  Updated: 2026-12-04T20:02:56Z
+  Updated: 2026-12-17T10:21:26Z
   Vendor: Katana Sword
   Product Type: Katana
   Availability: Available
@@ -1908,7 +1908,7 @@
     Availability: Available
     Price: $250.00 USD
 - [Katana Sword Gift Card | Katana Sword](https://katana-sword.com/products/katana-sword-gift-card): Gift the Katana Sword Gift Card, perfect for enthusiasts and collectors seeking to own or design an authentic Japanese sword.
-  Updated: 2026-11-13T01:34:05Z
+  Updated: 2026-12-17T10:21:23Z
   Vendor: Katana Sword
   Product Type: Gift Card
   Availability: Available
@@ -1934,7 +1934,7 @@
     Image: https://cdn.shopify.com/s/files/1/0578/4567/8248/files/6_950e5a57-c6ba-4182-80cc-baf169d2b134.png?v=1762570947
     Price: $1,000.00 USD
 - [Fuyu Ninjato  冬 | Katana Sword](https://katana-sword.com/products/fuyu-ninjato): Own the Fuyu Ninjato, a sleek and stealthy blade inspired by the stillness of winter, perfect for collectors of unique Japanese swords seeking an exceptional piece.
-  Updated: 2026-11-22T21:49:06Z
+  Updated: 2026-12-17T10:21:26Z
   Vendor: Katana Sword
   Product Type: Ninjato
   Availability: Available
@@ -1952,7 +1952,7 @@
     Availability: Available
     Price: $240.00 USD
 - [Nami Ninjato 波 | Katana Sword](https://katana-sword.com/products/nami-ninjato): SPECIFICATIONS Blade Damascus steel with red / blue highlights Guard (Tsuba 鍔) High quality copper Scabbard (Saya 鞘) Black lacquered wood scabbard. Handle (tsuka 柄) Authentic stingray leatherCopper Menuki Kit2 Bamboo Mekugi DIMENSIONS Length with scabbard 40.5(in) Length of the blade 29.5(in) Blade thickness 0.30(in) Length of the handle 10.2(in) Width of the blade 1.2(in)
-  Updated: 2026-11-22T11:29:39Z
+  Updated: 2026-12-17T10:21:26Z
   Vendor: Katana Sword
   Product Type: Ninjato
   Availability: Available
@@ -1964,7 +1964,7 @@
     Availability: Available
     Price: $345.00 USD
 - [Ki Ninjato 木 | Katana Sword](https://katana-sword.com/products/ki-ninjato): Discover the Ki Ninjato, a stealthy sword inspired by the hidden spirit of the ninja, designed for precision and traditional elegance.
-  Updated: 2026-11-22T11:29:39Z
+  Updated: 2026-12-17T10:21:26Z
   Vendor: Katana Sword
   Product Type: Ninjato
   Availability: Available
@@ -1976,7 +1976,7 @@
     Availability: Available
     Price: $345.00 USD
 - [Ame no Habakiri Katana | Katana Sword](https://katana-sword.com/products/ame-no-habakiri-katana): Own the iconic Ame no Habakiri Katana, a stunning replica inspired by Japanese legends. Perfect for collectors, cosplay, or as a display piece.
-  Updated: 2026-12-07T17:28:55Z
+  Updated: 2026-12-17T10:21:23Z
   Vendor: Katana Sword
   Product Type: Katana
   Availability: Available
@@ -1994,7 +1994,7 @@
     Availability: Available
     Price: $219.00 USD
 - [Giyu Tomioka Katana V2 | Katana Sword](https://katana-sword.com/products/giyu-tomioka-katana-1): Explore this authentic Giyu Tomioka Katana, meticulously crafted for fans of Demon Slayer and Japanese sword culture, a collector's item that blends tradition and fantasy.
-  Updated: 2026-12-12T01:23:25Z
+  Updated: 2026-12-18T21:49:50Z
   Vendor: Katana Sword
   Product Type: Katana
   Availability: Available
@@ -2012,7 +2012,7 @@
     Availability: Available
     Price: $219.00 USD
 - [Sanemi Shinazugawa Katana | Katana Sword](https://katana-sword.com/products/sanemi-shinazugawa-katana): Own the Sanemi Shinazugawa Katana, inspired by the Wind Pillar from Demon Slayer, crafted with precision and rich in detail.
-  Updated: 2026-12-11T22:52:56Z
+  Updated: 2026-12-17T10:21:24Z
   Vendor: Katana Sword
   Product Type: Katana
   Availability: Available
@@ -2030,7 +2030,7 @@
     Availability: Available
     Price: $219.00 USD
 - [Wado Ichimonji Katana | Katana Sword](https://katana-sword.com/products/wado-ichimonji-katana): Own the Wado Ichimonji Katana, an iconic sword from One Piece, valued for its elegance, power, and historical allure.
-  Updated: 2026-12-10T19:57:06Z
+  Updated: 2026-12-17T10:21:26Z
   Vendor: Katana Sword
   Product Type: Katana
   Availability: Available
@@ -2048,7 +2048,7 @@
     Availability: Available
     Price: $219.00 USD
 - [Yoriichi Tsugikuni Katana | Katana Sword](https://katana-sword.com/products/yoriichi-tsugikuni-katana): Experience the Yoriichi Tsugikuni Katana, inspired by the legendary swordsman from Demon Slayer, crafted with precision for collectors.
-  Updated: 2026-12-09T19:13:16Z
+  Updated: 2026-12-17T10:21:25Z
   Vendor: Katana Sword
   Product Type: Katana
   Availability: Available
@@ -2066,7 +2066,7 @@
     Availability: Available
     Price: $219.00 USD
 - [Tsuyuri Kanao Katana | Katana Sword](https://katana-sword.com/products/tsuyuri-kanao-katana): Admire the Tsuyuri Kanao Katana, a delicate and precise blade inspired by the Butterfly Hashira from Demon Slayer.
-  Updated: 2026-12-08T03:56:31Z
+  Updated: 2026-12-17T10:21:26Z
   Vendor: Katana Sword
   Product Type: Katana
   Availability: Available
@@ -2084,7 +2084,7 @@
     Availability: Available
     Price: $219.00 USD
 - [Sword Stand | Katana Sword](https://katana-sword.com/products/sword-stand): Range of Katana holders for one, two or three swords.It is not possible to order a stand alone without a sword.
-  Updated: 2026-12-12T08:34:07Z
+  Updated: 2026-12-19T07:05:02Z
   Vendor: Katana Sword
   Product Type: Accessories
   Availability: Available
@@ -2102,7 +2102,7 @@
     Image: https://cdn.shopify.com/s/files/1/0578/4567/8248/products/support-pour-trois-armes.jpg?v=1695552075
     Price: $12.90 USD
 - [Kakki Katana 活気 | Katana Sword](https://katana-sword.com/products/kakki-katana): Admire the Kakki Katana, a blade inspired by the energy of fire sparks, blending beauty with traditional craftsmanship, embodying the passion of the Samurai spirit.
-  Updated: 2026-12-03T17:13:36Z
+  Updated: 2026-12-17T10:21:25Z
   Vendor: Katana Sword
   Product Type: Katana
   Availability: Available
@@ -2120,7 +2120,7 @@
     Availability: Available
     Price: $230.00 USD
 - [Kouji Katana 王子 | Katana Sword](https://katana-sword.com/products/kouji-katana): Admire the Kouji Katana, a masterpiece crafted with the precision and creativity of a true artisan, perfect for sword enthusiasts.
-  Updated: 2026-12-10T00:46:51Z
+  Updated: 2026-12-17T10:21:23Z
   Vendor: Katana Sword
   Product Type: Katana
   Availability: Available
@@ -2138,7 +2138,7 @@
     Availability: Available
     Price: $240.00 USD
 - [Oni Katana 鬼 | Katana Sword](https://katana-sword.com/products/oni-katana): The Oni Katana combines a robust blade with details inspired by Japanese demons, embodying power, elegance, and exceptional ancestral craftsmanship.
-  Updated: 2026-12-11T23:05:06Z
+  Updated: 2026-12-17T10:21:24Z
   Vendor: Katana Sword
   Product Type: Katana
   Availability: Available
@@ -2156,7 +2156,7 @@
     Availability: Available
     Price: $250.00 USD
 - [Katana Hai 灰 | Katana Sword](https://katana-sword.com/products/hai-katana): Own the antique katana by Bizen Masamitsu, featuring NBTHK Kicho certification and sayagaki. A true collector’s treasure, showcasing exquisite craftsmanship and historical value.
-  Updated: 2026-12-08T13:49:27Z
+  Updated: 2026-12-17T10:21:26Z
   Vendor: Katana Sword
   Product Type: Katana
   Availability: Available
@@ -2174,7 +2174,7 @@
     Availability: Available
     Price: $230.00 USD
 - [Arashi Katana 嵐 | Katana Sword](https://katana-sword.com/products/arashi-katana): Own the Arashi Katana, a storm-inspired Japanese sword that combines beauty, power, and exceptional craftsmanship, perfect for collectors and enthusiasts of fine swords.
-  Updated: 2026-11-22T11:29:46Z
+  Updated: 2026-12-17T10:21:26Z
   Vendor: Katana Sword
   Product Type: Katana
   Availability: Available
@@ -2192,7 +2192,7 @@
     Availability: Available
     Price: $290.00 USD
 - [Moonveil Katana Replica — Hand-Forged (Elden Ring, Limited)](https://katana-sword.com/products/elden-ring-moonveil-katana): SPECIFICATIONS Blade T10 Hamon with Elden Ring moonveil pattern Guard (Tsuba 鍔) Carved copper Scabbard (Saya 鞘) Light wood lacquered and painted Handle (tsuka 柄) Authentic stingray leatherBamboo shaped copper Menuki kit2 Bamboo Mekugi DIMENSIONS Length with scabbard 40.5(in) Length of the blade 29.5(in) Blade thickness 0.30(in) Length of the handle 10.2(in) Width of the blade 1.2(in) The Moonveil Katana, inspired by the fantastic world of Elden Ring, embodies a fusion of mythology and master craftsmanship. Blade (刀身): Made of T10 steel, this blade features a well-defined Hamon that is not only a guarantee of quality but also a symbol of the smith's precision. T10 steel, known for its resilience and ability to maintain a keen edge, is an optimal choice for a replica requiring finesse and durability. Guard (Tsuba 鍔): The sculpted copper guard is the intersection of art and function. Copper, a material traditionally used for its suppleness and strength, is ideal for absorbing impact and protecting the user's hands. Scabbard (Saya 鞘): The lightweight wooden scabbard is lacquered and painted, offering effective protection for the blade while being easy to carry. The paint adds a striking visual element, true to the dramatic aesthetic of the Elden Ring game. Handle (Tsuka 柄): Stingray leather, prized for its sturdiness and distinctive texture, wraps around the handle, ensuring a firm grip and increased control during use. Bamboo-shaped Menuki and Mekugi ensure the handle's structural integrity while accentuating its elegant design. Every element of the Katana Moonveil has been carefully chosen and crafted to reflect quality and majesty, paying homage to Elden Ring's famous katana with meticulous attention to detail.
-  Updated: 2026-12-09T00:38:55Z
+  Updated: 2026-12-17T10:21:25Z
   Vendor: Katana Sword
   Product Type: Katana
   Availability: Available
@@ -2210,7 +2210,7 @@
     Availability: Available
     Price: $390.00 USD
 - [Ghost of Tsushima Swords Kit - Katana & Tanto | Katana Sword](https://katana-sword.com/products/ghost-of-tsushima-swords-kit-katana-tanto): Get the Ghost of Tsushima Sword Kit featuring Katana and Tanto, a must-have for fans of the iconic game and traditional Japanese swords, a perfect collector’s set.
-  Updated: 2026-12-11T22:03:46Z
+  Updated: 2026-12-18T05:13:32Z
   Vendor: Katana Sword
   Product Type: Fantasy & Gaming
   Availability: Available
@@ -2228,7 +2228,7 @@
     Availability: Available
     Price: $290.00 USD
 - [Ozayaka Katana 鮮やか | Katana Sword](https://katana-sword.com/products/ozayaka-katana): Admire the Ozayaka Katana, a sword exuding grace and beauty, crafted with unmatched skill for enthusiasts of fine Japanese swords.
-  Updated: 2026-11-22T11:29:47Z
+  Updated: 2026-12-17T10:21:26Z
   Vendor: Katana Sword
   Product Type: Katana
   Availability: Available
@@ -2246,7 +2246,7 @@
     Availability: Available
     Price: $630.00 USD
 - [Tora Katana 虎 | Katana Sword](https://katana-sword.com/products/tora-katana): Own the Tora Katana, a powerful blade symbolizing the strength and courage of the tiger, crafted for collectors.
-  Updated: 2026-11-22T11:29:48Z
+  Updated: 2026-12-17T10:21:26Z
   Vendor: Katana Sword
   Product Type: Katana
   Availability: Available
@@ -2264,7 +2264,7 @@
     Availability: Available
     Price: $570.00 USD
 - [Umi Katana 海 | Katana Sword](https://katana-sword.com/products/umi-katana): Experience the Umi Katana, a sword inspired by the power and mystery of the ocean, crafted with expert precision.
-  Updated: 2026-12-06T23:26:36Z
+  Updated: 2026-12-17T10:21:26Z
   Vendor: Katana Sword
   Product Type: Katana
   Availability: Available
@@ -2282,7 +2282,7 @@
     Availability: Available
     Price: $490.00 USD
 - [Akuma Katana 悪魔 | Katana Sword](https://katana-sword.com/products/akuma-katana): Experience the beauty of the Ame Hana Katana, crafted with precision and elegance. Perfect for collectors and enthusiasts seeking authentic Japanese design.
-  Updated: 2026-11-22T11:29:49Z
+  Updated: 2026-12-17T10:21:25Z
   Vendor: Katana Sword
   Product Type: Katana
   Availability: Available
@@ -2300,7 +2300,7 @@
     Availability: Available
     Price: $460.00 USD
 - [Kurao Katana 淤加 | Katana Sword](https://katana-sword.com/products/kurao-katana): Own the Kurao Katana, a mysterious and powerful sword crafted to embody the elegance and enigma of the dark, perfect for any collection.
-  Updated: 2026-11-22T11:29:50Z
+  Updated: 2026-12-17T10:21:25Z
   Vendor: Katana Sword
   Product Type: Katana
   Availability: Available
@@ -2318,7 +2318,7 @@
     Availability: Available
     Price: $330.00 USD
 - [Kusa Katana 草 | Katana Sword](https://katana-sword.com/products/kusa-katana): Kusa Katana – Admire the Grass Blade, symbolizing simplicity and beauty, blending tradition with sleek craftsmanship.
-  Updated: 2026-11-23T02:59:48Z
+  Updated: 2026-12-17T10:21:26Z
   Vendor: Katana Sword
   Product Type: Katana
   Availability: Available
@@ -2330,7 +2330,7 @@
     Availability: Available
     Price: $580.00 USD
 - [Fukkatsu Katana 復活 | Katana Sword](https://katana-sword.com/products/fukkatsu-katana): Own the Fukkatsu Katana, a remarkable sword symbolizing revival and resilience, crafted with the finest Japanese techniques.
-  Updated: 2026-11-22T11:29:51Z
+  Updated: 2026-12-17T10:21:25Z
   Vendor: Katana Sword
   Product Type: Katana
   Availability: Available
@@ -2342,7 +2342,7 @@
     Availability: Available
     Price: $780.00 USD
 - [Tori Katana 鳥 | Katana Sword](https://katana-sword.com/products/tori-katana): SPECIFICATIONS Blade T10 Hamon steel with mirror polishing by a master. Guard (Tsuba 鍔) Carved, gilded and silvered copper with flora motifs. Scabbard (Saya 鞘) Black lacquered wood with tree branch design. Black Sageo. Handle (tsuka 柄) Genuine white shagreen.Copper Menuki Kit2 Bamboo Mekugi DIMENSIONS Length with scabbard 40.5(in) Length of the blade 29.5(in) Blade thickness 0.30(in) Length of the handle 10.2(in) Width of the blade 1.2(in)
-  Updated: 2026-12-06T19:13:26Z
+  Updated: 2026-12-17T10:21:26Z
   Vendor: Katana Sword
   Product Type: Katana
   Availability: Available
@@ -2354,7 +2354,7 @@
     Availability: Available
     Price: $430.00 USD
 - [Yougan Katana 溶岩 | Katana Sword](https://katana-sword.com/products/yougan-katana): Experience the Yougan Katana, a fiery blade symbolizing the unstoppable force and beauty of lava.
-  Updated: 2026-11-23T02:59:46Z
+  Updated: 2026-12-17T10:21:26Z
   Vendor: Katana Sword
   Product Type: Katana
   Availability: Available
@@ -2366,7 +2366,7 @@
     Availability: Available
     Price: $320.00 USD
 - [Tame Katana 亀 | Katana Sword](https://katana-sword.com/products/tame-katana): Discover the Tame Katana, a blade representing discipline and precision, crafted with unparalleled attention to detail.
-  Updated: 2026-11-23T02:59:48Z
+  Updated: 2026-12-17T10:21:26Z
   Vendor: Katana Sword
   Product Type: Katana
   Availability: Available
@@ -2378,7 +2378,7 @@
     Availability: Available
     Price: $420.00 USD
 - [Musashi Katana 武蔵 | Katana Sword](https://katana-sword.com/products/musashi-katana): Musashi Katana – Discover the blade honoring Musashi, the legendary samurai, crafted with unmatched skill and tradition.
-  Updated: 2026-11-23T02:29:45Z
+  Updated: 2026-12-17T10:21:25Z
   Vendor: Katana Sword
   Product Type: Katana
   Availability: Available
@@ -2390,7 +2390,7 @@
     Availability: Available
     Price: $240.00 USD
 - [Sabana Katana サバンナ | Katana Sword](https://katana-sword.com/products/katana-sabana): Own the Katana Sabana, a unique sword inspired by the vastness and serenity of the savannah, crafted for enthusiasts of fine blades.
-  Updated: 2026-11-23T02:59:48Z
+  Updated: 2026-12-17T10:21:26Z
   Vendor: Katana Sword
   Product Type: Katana
   Availability: Available
@@ -2402,7 +2402,7 @@
     Availability: Available
     Price: $450.00 USD
 - [Katana Murasaki no Akuma 紫の悪魔 | Katana Sword](https://katana-sword.com/products/katana-murasaki-no-akuma): Experience the Katana Murasaki no Akuma, a powerful and enigmatic blade inspired by the mystique of the purple demon, meticulously crafted for discerning collectors.
-  Updated: 2026-11-22T11:29:54Z
+  Updated: 2026-12-17T10:21:26Z
   Vendor: Katana Sword
   Product Type: Katana
   Availability: Available
@@ -2414,7 +2414,7 @@
     Availability: Available
     Price: $400.00 USD
 - [Suigyoku Katana 翠玉 | Katana Sword](https://katana-sword.com/products/suigyoku-katana): Explore the Suigyoku Katana, a serene and elegant sword inspired by the beauty and purity of jade, crafted for true enthusiasts.
-  Updated: 2026-11-29T20:34:07Z
+  Updated: 2026-12-17T10:21:26Z
   Vendor: Katana Sword
   Product Type: Katana
   Availability: Available
@@ -2426,7 +2426,7 @@
     Availability: Available
     Price: $265.00 USD
 - [Ryousei Katana 流星 | Katana Sword](https://katana-sword.com/products/ryousei-katana): Explore the Ryousei Katana, a sword inspired by the brilliance of twin stars, crafted with exceptional precision and design.
-  Updated: 2026-12-03T16:48:05Z
+  Updated: 2026-12-17T10:21:25Z
   Vendor: Katana Sword
   Product Type: Katana
   Availability: Available
@@ -2438,7 +2438,7 @@
     Availability: Available
     Price: $410.00 USD
 - [Kaji Katana 火事 | Katana Sword](https://katana-sword.com/products/katana-kaji): Discover the Katana Kaji, a sword that showcases the pinnacle of Japanese forging techniques, exquisitely crafted to embody tradition and artistry.
-  Updated: 2026-11-23T02:59:49Z
+  Updated: 2026-12-17T10:21:26Z
   Vendor: Katana Sword
   Product Type: Katana
   Availability: Available
@@ -2450,7 +2450,7 @@
     Availability: Available
     Price: $460.00 USD
 - [Katana Edo 江戸 | Katana Sword](https://katana-sword.com/products/katana-edo): SPECIFICATIONS Blade T10 steel with high-end Hamon Hitatsura.Honed blade Guard (Tsuba 鍔) Carved copper, gilded and silvered Scabbard (Saya 鞘) Lacquered wood painted with sageo bicolor Handle (tsuka 柄) Genuine white shagreen.Copper Menuki kit2 Bamboo Mekugi DIMENSIONS Length with scabbard 40.5(in) Length of the blade 29.5(in) Blade thickness 0.30(in) Length of the handle 10.2(in) Width of the blade 1.2(in)
-  Updated: 2026-11-22T11:29:57Z
+  Updated: 2026-12-17T10:21:26Z
   Vendor: Katana Sword
   Product Type: Katana
   Availability: Available
@@ -2462,7 +2462,7 @@
     Availability: Available
     Price: $820.00 USD
 - [Katana Enyou 炎陽 | Katana Sword](https://katana-sword.com/products/katana-enyou): Admire the Katana Enyou, a robust sword symbolizing endurance and passion, crafted meticulously to combine functionality and exceptional artistry.
-  Updated: 2026-11-22T11:29:57Z
+  Updated: 2026-12-17T10:21:26Z
   Vendor: Katana Sword
   Product Type: Katana
   Availability: Available
@@ -2474,7 +2474,7 @@
     Availability: Available
     Price: $820.00 USD
 - [Katana Nihon 日本 | Katana Sword](https://katana-sword.com/products/katana-nihon): Experience the Katana Nihon, a traditional Japanese sword symbolizing the rich culture and artistry of the Samurai era.
-  Updated: 2026-11-22T11:29:58Z
+  Updated: 2026-12-17T10:21:26Z
   Vendor: Katana Sword
   Product Type: Katana
   Availability: Available
@@ -2486,7 +2486,7 @@
     Availability: Available
     Price: $590.00 USD
 - [Katana Pikokku ピーコック | Katana Sword](https://katana-sword.com/products/katana-pikokku): Discover the Katana Pikokku, a stunning sword inspired by the vibrant beauty of peacocks, crafted for collectors of elegant designs.
-  Updated: 2026-11-22T11:29:58Z
+  Updated: 2026-12-17T10:21:26Z
   Vendor: Katana Sword
   Product Type: Katana
   Availability: Available
@@ -2498,7 +2498,7 @@
     Availability: Available
     Price: $800.00 USD
 - [Katana Ryuza 竜座 | Katana Sword](https://katana-sword.com/products/katana-ryuza): Explore the Katana Ryuza, a blade inspired by the journey of the dragon, blending beauty and power with traditional craftsmanship.
-  Updated: 2026-11-22T11:29:59Z
+  Updated: 2026-12-17T10:21:24Z
   Vendor: Katana Sword
   Product Type: Katana
   Availability: Available
@@ -2510,21 +2510,21 @@
     Availability: Available
     Price: $900.00 USD
 - [Otera Stand お寺 | Katana Sword](https://katana-sword.com/products/otera-stand-お寺): The Otera Stand offers a stable and aesthetic solution for displaying a katana, combining simplicity, tradition, and great elegance.
-  Updated: 2026-10-02T20:44:13Z
+  Updated: 2026-12-17T10:21:26Z
   Vendor: Katana Sword
   Product Type: Accessories
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0578/4567/8248/files/psc_nbm8.jpg?v=1693471172
   Price: $75.00 USD
 - [Hishi Toji Muromachi Samurai armor | Katana Sword](https://katana-sword.com/products/hishi-toji-muromachi-samurai-armor): Admire the Hishi-Toji Muromachi Samurai Armor, a stunning historical replica crafted with traditional Japanese techniques.
-  Updated: 2026-11-22T11:29:59Z
+  Updated: 2026-12-17T10:21:26Z
   Vendor: Katana Sword
   Product Type: Armor
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0578/4567/8248/files/Hishi-Toji-Muromachi-Samurai-armor-Katana-Sword-4254.png?v=1706109992
   Price: $3,100.00 USD
 - [Ten Katana 天 | Katana Sword](https://katana-sword.com/products/ten-katana): SPECIFICATIONS Part Description Blade Damascus steel with BO-HI; Hand-honed blade Guard (Tsuba 鍔) Carved copper with Japanese writing Scabbard (Saya 鞘) Beige lacquered wood; Brown Sageo Handle (tsuka 柄) Authentic white Galuchat; Copper Menuki kit; 2 Bamboo Mekugi DIMENSIONS Detail Measurement Length with scabbard 40.6 inches Blade length 28.3 inches Handle length 10.6 inches Blade width 1.26 inches Blade thickness 0.28 inches Weight 2.65 lbs with scabbard
-  Updated: 2026-11-22T11:30:00Z
+  Updated: 2026-12-17T10:21:26Z
   Vendor: Katana Sword
   Product Type: Katana
   Availability: Available
@@ -2536,7 +2536,7 @@
     Availability: Available
     Price: $280.00 USD
 - [Saru Katana サル | Katana Sword](https://katana-sword.com/products/saru-katana): Discover the Saru Katana, a sword inspired by the agility and spirit of the monkey, crafted for collectors and martial artists alike.
-  Updated: 2026-11-22T11:30:01Z
+  Updated: 2026-12-17T10:21:26Z
   Vendor: Katana Sword
   Product Type: Katana
   Availability: Available
@@ -2548,7 +2548,7 @@
     Availability: Available
     Price: $260.00 USD
 - [Seppaku Katana 雪白 | Katana Sword](https://katana-sword.com/products/katana-seppaku-雪白): Explore the Katana Seppaku (雪白), a stunning blade inspired by the purity of snow, combining elegance and craftsmanship for true collectors.
-  Updated: 2026-11-22T11:30:01Z
+  Updated: 2026-12-17T10:21:26Z
   Vendor: Katana Sword
   Product Type: Katana
   Availability: Available
@@ -2560,7 +2560,7 @@
     Availability: Available
     Price: $255.00 USD
 - [Ray Katana 鱝 | Katana Sword](https://katana-sword.com/products/ray-katana): Discover the Ray Katana, a sleek and radiant sword crafted with precision and artistry, perfect for collectors and martial artists.
-  Updated: 2026-11-30T15:07:35Z
+  Updated: 2026-12-17T10:21:26Z
   Vendor: Katana Sword
   Product Type: Katana
   Availability: Available
@@ -2572,7 +2572,7 @@
     Availability: Available
     Price: $430.00 USD
 - [Katana Muromachi 室町 | Katana Sword](https://katana-sword.com/products/katana-muromachi-室町): Discover the Katana Muromachi (室町), a sword crafted to honor the rich history and artistry of Japan’s Muromachi period.
-  Updated: 2026-11-22T11:30:03Z
+  Updated: 2026-12-17T10:21:26Z
   Vendor: Katana Sword
   Product Type: Katana
   Availability: Available
@@ -2584,7 +2584,7 @@
     Availability: Available
     Price: $380.00 USD
 - [Katana Murasaki Ryuu 紫竜 | Katana Sword](https://katana-sword.com/products/katana-murasaki-ryuu-紫竜): Admire the Katana Murasaki Ryuu, a breathtaking sword inspired by the majestic purple dragon (紫竜), showcasing exquisite artistry and unrivaled attention to detail.
-  Updated: 2026-12-11T05:32:38Z
+  Updated: 2026-12-17T23:07:07Z
   Vendor: Katana Sword
   Product Type: Katana
   Availability: Available
@@ -2600,175 +2600,175 @@
 ## Collections
 
 - [Katana](https://katana-sword.com/collections/katana-for-): Discover our collection of hand-forged Japanese Katanas. +150 unique Katanas in different steels and forges. Brand #1 on Katanas.
-  Updated: 2026-12-11T12:11:43Z
+  Updated: 2026-12-19T12:09:29Z
   Total Products: 204
 - [Tanto](https://katana-sword.com/collections/tanto): Hand-forged Japanese tanto for : 8 models with 13-inch blades in T10, manganese or Damascus steel and lacquered scabbards. Free shipping.
-  Updated: 2026-12-11T12:11:43Z
+  Updated: 2026-12-18T12:10:25Z
   Total Products: 8
 - [Wakizashi](https://katana-sword.com/collections/wakizashi): Looking for an authentic wakizashi? Discover our premium selection of the best Japanese short blades. Quality and history at your fingertips.
-  Updated: 2026-12-07T12:08:34Z
+  Updated: 2026-12-18T12:10:25Z
   Total Products: 7
 - [Samurai Armor](https://katana-sword.com/collections/samurai-armor): Discover our exceptional samurai armor! Wear the history and majesty of legendary warriors. Premium selections for enthusiasts. Limited offers
-  Updated: 2026-10-02T08:44:04Z
+  Updated: 2026-12-16T18:43:13Z
   Total Products: 6
 - [Anime Katana](https://katana-sword.com/collections/anime-katana)
-  Updated: 2026-12-11T12:11:43Z
+  Updated: 2026-12-19T12:09:29Z
   Total Products: 5
 - [Entry Range Katana](https://katana-sword.com/collections/entry-range-katana)
-  Updated: 2026-12-11T12:11:43Z
+  Updated: 2026-12-19T12:09:29Z
   Total Products: 99
 - [Mid-Range Katana](https://katana-sword.com/collections/mid-range-katana)
-  Updated: 2026-12-11T12:11:43Z
+  Updated: 2026-12-19T12:09:29Z
   Total Products: 79
 - [High End Katana](https://katana-sword.com/collections/high-end-katana)
-  Updated: 2026-12-11T12:11:43Z
+  Updated: 2026-12-19T12:09:29Z
   Total Products: 49
 - [New Pieces](https://katana-sword.com/collections/new-pieces)
-  Updated: 2026-12-11T12:11:43Z
+  Updated: 2026-12-19T12:09:29Z
   Total Products: 13
 - [Manga Katana](https://katana-sword.com/collections/manga-katana): Dive into the world of manga katanas! Discover the legendary swords from your favorite series and the story behind each blade. Discover now!
-  Updated: 2026-12-11T12:11:43Z
+  Updated: 2026-12-19T12:09:29Z
   Total Products: 23
 - [Demon Slayer Katana](https://katana-sword.com/collections/demon-slayer-katana): Explore the katanas of Demon Slayer! Swords inspired by Tanjiro, Rengoku and more. Discover their power and meaning. Find out now!
-  Updated: 2026-12-11T12:11:43Z
+  Updated: 2026-12-19T12:09:29Z
   Total Products: 13
 - [One Piece Katana](https://katana-sword.com/collections/one-piece-katana): Discover the katanas of Zoro, One Piece's master swordsman! Immerse yourself in the history of his legendary blades and their meaning. Get a handmade replica.
-  Updated: 2026-12-11T12:11:43Z
+  Updated: 2026-12-19T12:09:29Z
   Total Products: 7
 - [Naruto Katana](https://katana-sword.com/collections/naruto-katana): Immerse yourself in the Naruto universe with our exclusive katanas! From Seven Ninja Swordsmen to Sasuke, quality . Join the world of ninjas
-  Updated: 2026-12-10T12:09:28Z
+  Updated: 2026-12-19T12:09:29Z
   Total Products: 1
 - [Bleach Katana](https://katana-sword.com/collections/bleach-katana): Bleach fan? Find the katana of your favorite heroes! Exclusive offers on authentic Zanpakuto. Embody the Shinigami force.
-  Updated: 2026-12-11T12:11:43Z
+  Updated: 2026-12-19T12:09:29Z
   Total Products: 3
 - [Best Sellers](https://katana-sword.com/collections/best-sellers)
-  Updated: 2026-12-11T12:11:43Z
+  Updated: 2026-12-19T12:09:29Z
   Total Products: 299
 - [Ninjato Sword](https://katana-sword.com/collections/ninjato-sword): Looking for the perfect ninjato? Explore our range of ninja swords. Combine discretion and power. Exclusive offers to discover.
-  Updated: 2026-11-30T12:11:25Z
+  Updated: 2026-12-16T18:43:15Z
   Total Products: 4
 - [Authentic Japanese Sword](https://katana-sword.com/collections/authentic-japanese-sword): Discover our collection of Authentic Japanese Sword, forged by Japanese masters. From Katanas to Tanto, each piece bears witness to the heritage of the Rising Sun. Find your masterpiece
-  Updated: 2026-10-02T08:45:23Z
+  Updated: 2026-12-16T18:43:15Z
   Total Products: 101
 - [Antique Japanese Katana — Authentic  Blades](https://katana-sword.com/collections/authentic-japanese-katana): Genuine antique Japanese katanas: NBTHK- blades, signed tsuba, original koshirae. Shipped directly from Japan with authenticity papers.
-  Updated: 2026-10-02T08:45:23Z
+  Updated: 2026-12-16T18:43:15Z
   Total Products: 90
 - [Authentic Japanese Wakizashi](https://katana-sword.com/collections/authentic-japanese-wakizashi): Authentic Japanese Wakizashi Collection Dive into the heart of the Samurai heritage with our collection of authentic Japanese Wakizashi. These blades, marked by surgical precision and a deep connection with the warrior, are not mere swords. They are witnesses of a bygone era. Discover the exceptional craftsmanship and the history of the Wakizashi, a true reflection of the Samurai's soul. The Wakizashi: Symbol of Honor and Versatility Although the Wakizashi often stands in the shadow of the longer Katana, it occupies a unique place in Japanese martial history and culture. This shorter sword, with its iconic curve, was for the Samurai much more than a secondary sword; it was a symbol of their honor and a tool for rituals. Origin and Evolution Emerging in the 15th century, the Wakizashi has undergone many transformations, often in tune with Japan's sociopolitical context. From a mere secondary sword on the battlefield, it became an integral part of the Samurai's Daisho - the combination of a long and a short sword. Craftsmanship and Artistry The creation of a Wakizashi is an act of complete dedication. Like other Japanese swords, it is forged from several layers of steel, folded to achieve both strength and beauty. Each Wakizashi tells a story, reflecting not just the blacksmith's talent but also a piece of his soul. Specifications and Details Period: Mainly from the Muromachi to Edo periods (15th to 19th century). Style: Traditionally single-edged with a curve, often resembling the style of the Katana, but shorter. Dimensions: Generally between 30 and 60 cm (12 to 24 inches), although there can be variations depending on the era or the blacksmith. Mountings: Often associated with beautiful saya (scabbards) and finely detailed tsuka (handles). Significance in Rituals and Ceremonies Beyond its martial use, the Wakizashi held ceremonial value. It played a key role in "seppuku", the ritual suicide of Samurai to restore honor. This profound symbolism makes each sword in our collection a treasure, an integral part of the Japanese soul. Choosing an Authentic Wakizashi When searching for a genuine Wakizashi, it's essential to consider: Documentation: An authentic Wakizashi will often come with certification from recognized institutions. Inscriptions on the Tang: Look for markings on the tang; they can provide insights about the blacksmith or the blade's origin. Overall Quality: From the blade's polish to the handle's wrap, every detail should be a testament to mastery and tradition. The Wakizashi in the Modern Era Today, the Wakizashi is valued not only for its martial prowess but also for its aesthetic appeal. Collectors and enthusiasts revere it as a piece of art, and it holds a cherished place in many households, serving as a connection to Japan's illustrious past.
-  Updated: 2026-07-15T11:25:45Z
+  Updated: 2026-12-16T18:43:15Z
   Total Products: 8
 - [Authentic Japanese Tanto](https://katana-sword.com/collections/authentic-japanese-tanto): Looking for an authentic Japanese Tanto? Discover our collection of Tanto hand-forged in Japan by renowned blacksmiths. Japanese art pieces.
-  Updated: 2026-07-15T11:25:45Z
+  Updated: 2026-12-16T18:43:16Z
   Total Products: 1
 - [Black Katana](https://katana-sword.com/collections/black-katana): Welcome to our realm dedicated to enthusiasts of Black Katanas, a range meticulously crafted for connoisseurs of martial arts and Japanese culture. Our collection of Black Katanas is not just a selection of items; it's an invitation to experience the beauty and power of these iconic sword, refined over centuries. The Elegance and Might of the Black Katana The Black Katana, a symbol of strength and elegance, stands as a centerpiece in the arsenal of any martial artist or sword collector. Its unique appearance, marked by a blackened blade and often ornately decorated scabbard (Saya), makes it a coveted item for many. Each piece in our collection is chosen for its exceptional quality, craftsmanship, and authenticity. Superior Quality and Traditional Craftsmanship Our Black Katanas are the product of ancient expertise, upheld by master smiths. They employ traditional forging techniques to craft each blade, ensuring unmatched quality and durability. The specific tempering of the blade bestows our Black Katanas with unparalleled sharpness and resilience, perfect for martial arts practice or display. A Wide Selection for All Enthusiasts Whether you're a martial artist, a collector, or simply an admirer of Japanese culture, our range of Black Katanas offers something for everyone. From traditional designs to more contemporary interpretations, every Black Katana in our collection has a story. Discover unique pieces, limited editions, and faithful reproductions of historic Katanas. Customization and Accessories Understanding the importance of personalization in owning a Black Katana, we also offer a variety of accessories and customization options. Choose from different Tsuba (guards), Tsuka (handles), and Saya (scabbards) to create a Black Katana that perfectly aligns with your preferences and needs. Responsible Acquisition and Expert Advice Acquiring a Black Katana is a significant commitment. We ensure responsible and ethical sourcing of our Katanas, adhering to all relevant regulations. Moreover, our team of experts is available to provide guidance and advice, ensuring you make an informed decision that aligns with your passion and collection goals. An  in History and Craftsmanship Investing in a Black Katana from our collection is not just a purchase; it's an  in history and craftsmanship. These Katanas are not only striking in appearance but also represent a rich cultural heritage. Owning one is a way to connect with the historical significance and artistry of Japanese sword-making. For Practitioners and Collectors Alike Our Black Katanas are ideal for both practitioners and collectors. For those engaged in martial arts, these Katanas offer balance, precision, and durability required for training. For collectors, they provide an exquisite addition to any collection, showcasing the elegance and mystery of Japanese swords. Safe and Secure Online Shopping Experience We understand the importance of a safe and secure shopping experience. Our online platform for Black Katanas is designed with your security in mind, offering secure payment options and ensuring the privacy of your transactions. You can shop with confidence, knowing that your purchase is protected. Join the Community of Black Katana Enthusiasts By choosing a Black Katana from our collection, you join a community of enthusiasts who appreciate the finer aspects of Japanese swords. We offer forums, articles, and events to connect with fellow collectors and practitioners, sharing knowledge and experiences.
-  Updated: 2026-11-19T12:10:08Z
+  Updated: 2026-12-16T18:43:16Z
   Total Products: 1
 - [Red Katana](https://katana-sword.com/collections/red-katana)
-  Updated: 2026-07-10T13:58:45Z
+  Updated: 2026-12-16T18:43:16Z
   Total Products: 0
 - [White Katana](https://katana-sword.com/collections/white-katana): Step into the world of White Katanas, where elegance meets martial tradition. Our exclusive collection of White Katanas is a tribute to the sophistication and mystique of these remarkable swords, a must-have for enthusiasts of Japanese culture and martial arts. The Ethereal Beauty of the White Katana The White Katana stands as a rare gem in the world of Japanese swords. Its pristine, white blade and delicately crafted fittings offer a stunning contrast to the traditional dark hues of classic Katanas. Each White Katana in our collection is an epitome of purity and grace, symbolizing a blend of fierce strength and serene elegance. Exquisite Craftsmanship and Unmatched Quality Our White Katanas are crafted with meticulous attention to detail, honoring centuries-old sword-making traditions. The blades are forged with high-grade steel, ensuring strength, durability, and a finely polished edge. The unique white finish is achieved through a special process, making each Katana not only visually striking but also a testament to superior craftsmanship. A Diverse Array for Enthusiasts and Collectors Whether you are an avid collector, a martial arts practitioner, or an admirer of refined artistry, our White Katana collection offers a diverse selection to suit all tastes. From historically inspired designs to modern interpretations, each piece is a work of art, ready to captivate the discerning eye. Personalization and Exclusive Accessories We believe that a White Katana is not just a sword but a personal statement. Thus, we offer a range of customization options and exclusive accessories. Tailor your Katana with various choices of Tsuka-ito (handle wrap), Tsuba (hand guard), and Saya (scabbard) to reflect your unique style and preferences. Ethical Acquisition and Professional Guidance Purchasing a White Katana from us is a journey of ethical acquisition and expertise. We source our Katanas responsibly, adhering to all international and local regulations. Our team of seasoned experts is always ready to assist you, offering insights and advice to help you choose the perfect White Katana for your needs.  in a Piece of Martial Artistry Owning a White Katana from our collection is more than just acquiring a sword; it's an  in martial artistry and history. These Katanas serve as a symbol of the rich cultural heritage of Japan and the art of sword-making, making them invaluable to both practitioners and collectors. Ideal for Practice and Display Our White Katanas are designed for both functionality and display. They provide the perfect balance and precision required for martial arts training, while their striking appearance makes them ideal showpieces, adding a touch of elegance and history to any room or collection. Secure and Easy Online Shopping We prioritize your security and convenience in our online shopping experience. Our platform for White Katanas is secure, user-friendly, and offers various payment options to ensure a seamless transaction. Shop with peace of mind, knowing that your purchase is safe with us. Connect with a Community of White Katana Aficionados By choosing a White Katana from our collection, you become part of an exclusive community. We offer forums, blogs, and events where you can connect with fellow White Katana enthusiasts, share experiences, and deepen your knowledge and appreciation for these exquisite swords. Conclusion: A Symphony of Art and Function In conclusion, our White Katana collection is where art meets function in a symphony of beauty and strength. These Katanas are not merely tools but are artifacts of cultural significance and artistic mastery. Explore our collection and find the White Katana that resonates with your spirit and elevates your collection.
-  Updated: 2026-07-15T11:25:57Z
+  Updated: 2026-12-16T18:43:16Z
   Total Products: 0
 - [Blue Katana](https://katana-sword.com/collections/blue-katana): Welcome to the enchanting world of Blue Katanas, a collection where tradition blends with a touch of modern elegance. Our exclusive assortment of Blue Katanas is a tribute to the artistic beauty and historical significance of these pieces, perfect for enthusiasts of Japanese culture and the art of swordsmanship. The Mesmerizing Allure of the Blue Katana The Blue Katana stands out as a symbol of tranquility and depth in the realm of Japanese swords. Its captivating blue blade, complemented by beautifully crafted fittings, offers a refreshing contrast to more traditional designs. Each Blue Katana in our collection is an emblem of serenity and grace, reflecting the profound spiritual and cultural values embedded in its craftsmanship. Excellence in Craftsmanship and Quality Our collection of Blue Katanas is born from a fusion of traditional techniques and contemporary artistry. Forged with premium quality steel, these pieces promise lasting durability and a keen edge. The unique blue hue of each blade is a result of meticulous craftsmanship, ensuring that every piece is not only visually stunning but also a testament to expert sword-making. A Collection for Diverse Tastes and Interests Whether you're a collector, a martial arts enthusiast, or an admirer of fine craftsmanship, our Blue Katana collection offers a variety of choices. From designs that echo historical swords to those with a modern twist, each Blue Katana is a distinctive work of art, ready to captivate and inspire. Personalization and Distinctive Accessories We recognize that owning a Blue Katana is a personal and reflective choice. Therefore, we provide a range of customization options and distinctive accessories. Select from various styles of Tsuka-ito (handle wrap), Tsuba (hand guard), and Saya (scabbard) to create a Blue Katana that resonates with your aesthetic and preferences. Responsible Sourcing and Expert Consultation Acquiring a Blue Katana from our collection is an experience marked by ethical sourcing and expertise. We adhere to strict sourcing standards, ensuring the ethical acquisition of our pieces. Our team of specialists is available to guide you, offering insights and advice to help you select the Blue Katana that best suits your interest and appreciation for the art. A Piece of Cultural Heritage and Artistry Choosing a Blue Katana from our collection is an  in cultural heritage and artistic expression. These pieces represent more than just their physical beauty; they embody the rich cultural history of Japan and the exquisite art of sword craftsmanship, making them invaluable to practitioners and collectors alike. Ideal for Display and Cultural Appreciation Our Blue Katanas are designed for both aesthetic appreciation and cultural engagement. Their striking appearance makes them perfect for display, adding an element of elegance and historical significance to any setting.
-  Updated: 2026-07-10T13:58:45Z
+  Updated: 2026-12-16T18:43:16Z
   Total Products: 0
 - [Gold Katana](https://katana-sword.com/collections/gold-katana)
-  Updated: 2026-07-10T13:58:45Z
+  Updated: 2026-12-16T18:43:16Z
   Total Products: 0
 - [Green Katana](https://katana-sword.com/collections/green-katana)
-  Updated: 2026-07-10T13:58:46Z
+  Updated: 2026-12-16T18:43:17Z
   Total Products: 0
 - [Mini Katana](https://katana-sword.com/collections/mini-katana)
-  Updated: 2026-12-11T12:11:43Z
+  Updated: 2026-12-19T12:09:29Z
   Total Products: 19
 - [test](https://katana-sword.com/collections/test)
-  Updated: 2026-12-11T12:11:43Z
+  Updated: 2026-12-19T12:09:29Z
   Total Products: 342
 - [Black Friday 2024](https://katana-sword.com/collections/black-friday-2024)
-  Updated: 2026-12-11T12:11:43Z
+  Updated: 2026-12-19T12:09:29Z
   Total Products: 349
 - [FLASH SALES](https://katana-sword.com/collections/flash-sales)
-  Updated: 2026-12-11T12:11:43Z
+  Updated: 2026-12-19T12:09:29Z
   Total Products: 15
 - [Katana Stands](https://katana-sword.com/collections/katana-stands)
-  Updated: 2026-12-11T12:11:43Z
+  Updated: 2026-12-19T12:09:29Z
   Total Products: 9
 - [Odachi Sword](https://katana-sword.com/collections/odachi-sword): Odachi Sword Collection – Hand-Forged Japanese Great Swords (Ōdachi / Nodachi) Discover the awe-inspiring Odachi sword (also written Ōdachi or Nodachi) – the legendary “great sword” of feudal Japan. With blades exceeding 90 cm (35 in) in length, these long katana were the samurai’s answer to open-field engagements during the Nanboku-chō (1336-1392) and early Sengoku periods. Their imposing reach cut through pikes, cavalry and armour, earning a fearsome battlefield reputation. What Makes an Odachi Unique? Extreme Size & Reach – Historic examples like the Norimitsu Ōdachi measure 3.77 m / 12.4 ft and weigh 14.5 kg, illustrating the ultimate expression of the form. Battlefield Specialist – Wielded two-handed on foot for sweeping cuts that broke enemy lines. Some were also offered to Shintō shrines as symbols of martial devotion. Swordsmith Mastery – Forging, differential hardening and polishing a blade of this length requires rare skill; every piece in our range is full-tang, clay-tempered high-carbon or folded steel. Hand-Forged Excellence by Katana-Sword.com Each Odachi in our collection is crafted by seasoned smiths who marry shinogi-zukuri geometry with modern heat- to deliver optimum balance and bite. Choose from: 1095 / T10 tool-steel or 15-fold Damascus billets Genuine samegawa (ray-skin) & tight tsuka-maki Iron, brass or copper tsuba in dragon, wave, or mon motifs Lacquered magnolia saya with buffalo-horn fittings Optional personal engraving for a one-of-a-kind heirloom Historical Timeline at a Glance Period Role of the Odachi Nanboku-chō (1336-1392) Infantry great-sword for anti-cavalry strikes Muromachi (1336-1573) Continued field use; ceremonial offerings emerge Edo (1603-1868) Primarily display pieces demonstrating smith prowess Modern Era Collectors, martial artists & shrine dedications Who Buys an Odachi Today? Whether you’re a collector seeking a centre-piece, an iaido / kenjutsu practitioner building grip strength, or a history enthusiast captivated by samurai warfare, our Odachi range delivers impeccable presence and performance. Leading competitors like TrueKatana and Swords-for- feature similar swords, but we back ours with a 30-day money-back guarantee and fast worldwide shipping. Complete Your Samurai Arsenal Strengthen your training set and internal site architecture by pairing an Odachi with our Katana, or wakizashi. This semantic interlinking helps Google recognise Katana-Sword.com as an authority on Japanese blades. Order With Confidence Secure checkout & multiple currencies Free, tracked global delivery 30-day satisfaction guarantee – love it or send it back Claim your piece of samurai history now – add an Odachi to your cart and feel the power of Japan’s greatest sword. { "@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [ { "@type": "Question", "name": "What is an Odachi sword?", "acceptedAnswer": { "@type": "Answer", "text": "An Odachi (also called Ōdachi or Nodachi) is an exceptionally long Japanese great sword with a blade typically over 90 cm. It was designed for sweeping battlefield strikes during the 14th–16th centuries." } }, { "@type": "Question", "name": "How long is a traditional Odachi?", "acceptedAnswer": { "@type": "Answer", "text": "Historic blades vary, but many Odachi range from 120 cm to over 200 cm overall. The famous Norimitsu Ōdachi measures an extraordinary 377 cm (148 in)." } }, { "@type": "Question", "name": "Are Odachi swords legal to own?", "acceptedAnswer": { "@type": "Answer", "text": "Ownership is legal in most countries, but local regulations on blade length may apply. Always check the laws in your area before ordering." } }, { "@type": "Question", "name": "Can I use an Odachi for martial arts practice?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. Our hand-forged Odachi are full-tang, tempered and balanced for controlled cutting or solo forms, though their size suits experienced practitioners." } } ] }
-  Updated: 2026-11-06T12:12:42Z
+  Updated: 2026-12-16T18:43:17Z
   Total Products: 2
 - [Manganese](https://katana-sword.com/collections/manganese)
-  Updated: 2026-12-11T12:11:43Z
+  Updated: 2026-12-19T12:09:29Z
   Total Products: 26
 - [SANMAI](https://katana-sword.com/collections/sanmai)
-  Updated: 2026-12-11T12:11:43Z
+  Updated: 2026-12-16T18:43:18Z
   Total Products: 8
 - [T10](https://katana-sword.com/collections/t10)
-  Updated: 2026-12-11T12:11:43Z
+  Updated: 2026-12-19T12:09:29Z
   Total Products: 54
 - [Kobuse](https://katana-sword.com/collections/kobuse)
-  Updated: 2026-11-28T12:10:53Z
+  Updated: 2026-12-16T18:43:18Z
   Total Products: 2
 - [Honsanmai](https://katana-sword.com/collections/honsanmai)
-  Updated: 2026-08-24T11:05:55Z
+  Updated: 2026-12-16T18:43:18Z
   Total Products: 1
 - [Damascus](https://katana-sword.com/collections/damascus)
-  Updated: 2026-12-11T12:11:43Z
+  Updated: 2026-12-17T12:09:30Z
   Total Products: 42
 - [1060](https://katana-sword.com/collections/1060)
-  Updated: 2026-12-11T12:11:43Z
+  Updated: 2026-12-19T12:09:29Z
   Total Products: 23
 - [1095](https://katana-sword.com/collections/1095)
-  Updated: 2026-12-11T12:11:43Z
+  Updated: 2026-12-16T18:43:19Z
   Total Products: 4
 - [Medieval Sword](https://katana-sword.com/collections/medieval-sword): Discover our Medieval Swords Collection: authentic longswords, bastard swords, claymores, Viking swords, arming swords, greatswords, falchions, messers, estocs and more. Perfect for collectors, HEMA practitioners, and history enthusiasts.
-  Updated: 2026-12-11T12:11:43Z
+  Updated: 2026-12-19T12:09:29Z
   Total Products: 38
 - [Japanese Handmade Swords](https://katana-sword.com/collections/japanese-handmade-swords)
-  Updated: 2026-12-11T12:11:43Z
+  Updated: 2026-12-19T12:09:29Z
   Total Products: 237
 - [Limited Edition Pieces](https://katana-sword.com/collections/limited-edition-pieces)
-  Updated: 2026-12-11T12:11:43Z
+  Updated: 2026-12-19T12:09:29Z
   Total Products: 21
 - [Naginata Swords](https://katana-sword.com/collections/naginata-swords)
-  Updated: 2026-07-15T11:06:11Z
+  Updated: 2026-12-16T18:43:19Z
   Total Products: 1
 - [Tactical Kydex Swords](https://katana-sword.com/collections/tactical-kydex-swords)
-  Updated: 2026-12-11T12:11:43Z
+  Updated: 2026-12-16T18:43:20Z
   Total Products: 13
 - [Tactical Swords](https://katana-sword.com/collections/tactical-swords): Tactical Swords: Modern Blades Built to Perform Blacked-out, full-tang, and forged for real performance — our tactical swords trade traditional fittings for modern, mission-ready hardware. Each blade pairs a stealth stonewashed finish with genuine functional performance, making them a favorite of collectors, cutting enthusiasts, and anyone who wants a katana that looks as hard as it hits. What makes a tactical blade different 60Si2CrVA spring steel — a premium alloy prized for flexibility and shock resistance, hand-finished to a refined edge. Full-tang construction — one continuous piece of steel from tip to pommel for real durability. G10 composite grip — high-pressure fiberglass laminate with an extended two-hand hold, grippy in any condition. Kydex 2.0 tactical sheath — precision-molded thermoplastic with reinforced retention and multiple mounting points. Blackout stonewashed finish — matte, low-reflection coating with titanium plating and copper fittings. Find your blade The collection spans tactical katanas, tachi, gladius, kukri, dao, machetes, short swords, broadswords and falchions — including exclusive Limited and DLC Edition releases like the Titanium Ronin, Obsidian Kensei, Phantom Shinobi and Black Leviathan. Every piece is fully functional, not a wall-hanger. Who they're for Whether you're building a modern blade collection, training for backyard cutting, kitting out an EDC/outdoor setup, or after a striking display piece, these swords deliver both looks and capability. Frequently asked questions Are these tactical swords full-tang? Yes — all blades are full-tang, forged from 60Si2CrVA spring steel and hand-sharpened, so they're built for real cutting, not just display. What steel are they made from? 60Si2CrVA spring steel, a tough, flexible alloy that resists chipping and impact. Do they come with a sheath? Yes — each sword ships with a molded Kydex 2.0 tactical sheath with multiple mounting points. What's the difference between Limited and DLC editions? Both are exclusive small-batch designs; DLC editions feature specialized coatings and finishes for extra durability and a unique look. Do you ship to the US for free? Yes — fast, free US shipping on every tactical sword.
-  Updated: 2026-12-11T12:11:43Z
+  Updated: 2026-12-19T12:09:29Z
   Total Products: 35
 - [Greatswords & Two-Handed Swords](https://katana-sword.com/collections/greatsword): Hand-forged greatswords and two-handed swords in high-carbon steel. Zweihander and claymore-style blades with full-length tang, crafted for collectors. Free worldwide shipping.
-  Updated: 2026-12-07T12:08:34Z
+  Updated: 2026-12-16T18:43:20Z
   Total Products: 3
 - [Zoro Katana — All Roronoa Zoro Swords (One Piece)](https://katana-sword.com/collections/zoro-katana): All of Roronoa Zoro's katanas as hand-forged replicas: Wado Ichimonji, Enma, Nidai Kitetsu, Yubashiri. The Three Sword Style, free worldwide shipping.
-  Updated: 2026-12-11T12:11:43Z
+  Updated: 2026-12-19T12:09:29Z
   Total Products: 5
 - [ — Eligible products](https://katana-sword.com/collections/-eligible-products): Collection technique : sert de cible au code promo . Exclut tout produit portant le tag no- (antiquites + armures).
-  Updated: 2026-12-11T12:11:43Z
+  Updated: 2026-12-19T12:09:29Z
   Total Products: 349
 - [Kingdom Come: Deliverance Replicas](https://katana-sword.com/collections/kingdom-come-deliverance-replicas)
-  Updated: 2026-12-10T12:09:28Z
+  Updated: 2026-12-19T12:09:29Z
   Total Products: 4
 - [The Lord of the Rings Replicas](https://katana-sword.com/collections/lord-of-the-rings-replicas)
-  Updated: 2026-12-11T12:11:43Z
+  Updated: 2026-12-19T12:09:29Z
   Total Products: 6
 - [The Witcher Replicas](https://katana-sword.com/collections/witcher-replicas)
-  Updated: 2026-12-06T12:07:51Z
+  Updated: 2026-12-16T18:43:21Z
   Total Products: 3
 - [Game of Thrones Replicas](https://katana-sword.com/collections/game-of-thrones-replicas)
-  Updated: 2026-12-03T12:10:10Z
+  Updated: 2026-12-16T18:43:21Z
   Total Products: 1
 - [Promo HALLOWEEN10 (hors antiques)](https://katana-sword.com/collections/promo-halloween10): Collection technique du code HALLOWEEN10 : tous les produits sauf les antiques (Tokyo Nihonto). Non publiée.
-  Updated: 2026-12-11T12:11:43Z
+  Updated: 2026-12-19T12:09:29Z
   Total Products: 353
 - [Promo KATANA30 (katanas hors antiques)](https://katana-sword.com/collections/promo-katanas)
-  Updated: 2026-12-11T12:11:43Z
+  Updated: 2026-12-19T12:09:29Z
   Total Products: 207
 - [Promo KATANA30 (médiévales hors antiques)](https://katana-sword.com/collections/promo-medieval)
-  Updated: 2026-12-11T12:11:43Z
+  Updated: 2026-12-19T12:09:29Z
   Total Products: 38
 - [Promo KATANA30 (épées tactiques hors antiques)](https://katana-sword.com/collections/promo-modern)
-  Updated: 2026-12-11T12:11:43Z
+  Updated: 2026-12-19T12:09:29Z
   Total Products: 35
 
 ## Blogs
@@ -3352,7 +3352,7 @@
 ## Policies
 
 - [Privacy Policy](https://katana-sword.com/policies/privacy-policy)
-  Updated: 2026-12-08T19:56:50Z
+  Updated: 2026-12-15T16:55:55Z
 - [Shipping Policy](https://katana-sword.com/policies/shipping-policy)
   Updated: 2022-05-09T19:58:27Z
 - [Refund Policy](https://katana-sword.com/policies/refund-policy)
