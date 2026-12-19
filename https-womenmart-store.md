@@ -6,12 +6,12 @@
 - Timezone: America/Los_Angeles
 - Created At: 2026-08-05T05:49:24Z
 - Contact Email: dominickgherardi259@gmail.com
-- Updated At: 2026-12-11T01:36:15.327Z
+- Updated At: 2026-12-19T01:19:46.973Z
 
 ## Products
 
 - [Ceramics Spoon Rest - Free US Shipping | Womenmart](https://womenmart.store/products/ceramics-spoon-rest): Ceramics Spoon Rest from Womenmart. Kitchen and dining finds. Free shipping on every US order. Order yours today.
-  Updated: 2026-10-23T08:33:29Z
+  Updated: 2026-12-11T16:29:08Z
   Vendor: Womenmart
   Product Type: Spoon Rests
   Availability: Available
@@ -114,7 +114,7 @@
   Image: https://cdn.shopify.com/s/files/1/0704/8075/6787/files/1527956107.jpg?v=1792084707
   Price: $23.99 USD
 - [Valentine's Day Hazelnut Chunky | Womenmart](https://womenmart.store/products/valentines-day-hazelnut-chunky): Valentine's Day Hazelnut Chunky from Womenmart. Gourmet pantry find. Free shipping on every US order. Order yours today.
-  Updated: 2026-10-23T08:33:31Z
+  Updated: 2026-12-13T00:35:50Z
   Vendor: Womenmart
   Product Type: Spreads and Sweets
   Availability: Available
@@ -195,7 +195,7 @@
     Image: https://cdn.shopify.com/s/files/1/0704/8075/6787/files/IMG_7898.jpg?v=1792084721
     Price: $64.99 USD
 - [Garlic Bottle Stopper - Free US Shipping | Womenmart](https://womenmart.store/products/garlic-bottle-stopper): Garlic Bottle Stopper from Womenmart. Kitchen and dining finds. Free shipping on every US order. Order yours today.
-  Updated: 2026-10-23T08:33:33Z
+  Updated: 2026-12-13T00:35:51Z
   Vendor: Womenmart
   Product Type: Bottle Stoppers
   Availability: Available
@@ -209,7 +209,7 @@
   Image: https://cdn.shopify.com/s/files/1/0704/8075/6787/files/1527955635.jpg?v=1792084724
   Price: $23.99 USD
 - [Ceramic Lattice Soap Dish - Free US Shipping | Womenmart](https://womenmart.store/products/ceramic-lattice-soap-dish): Ceramic Lattice Soap Dish from Womenmart. Kitchen and dining finds. Free shipping on every US order. Order yours today.
-  Updated: 2026-10-23T08:33:33Z
+  Updated: 2026-12-13T00:35:53Z
   Vendor: Womenmart
   Product Type: Soap Dishes
   Availability: Available
@@ -297,7 +297,7 @@
     Availability: Available
     Price: $59.99 USD
 - [Dry Cookie Mix Starter Kit - Free US Shipping | Womenmart](https://womenmart.store/products/dry-cookie-mix-starter-kit): Dry Cookie Mix Starter Kit from Womenmart. Gourmet pantry find. Free shipping on every US order. Order yours today.
-  Updated: 2026-10-23T08:33:35Z
+  Updated: 2026-12-13T00:35:53Z
   Vendor: Womenmart
   Product Type: Baking Kits
   Availability: Available
@@ -326,7 +326,7 @@
     Image: https://cdn.shopify.com/s/files/1/0704/8075/6787/files/IMG_0637.jpg?v=1792084738
     Price: $29.99 USD
 - [New York Pizza Dough Kit - Free US Shipping | Womenmart](https://womenmart.store/products/new-york-pizza-dough-kit): New York Pizza Dough Kit from Womenmart. Gourmet pantry find. Free shipping on every US order. Order yours today.
-  Updated: 2026-10-23T08:33:35Z
+  Updated: 2026-12-11T21:17:17Z
   Vendor: Womenmart
   Product Type: Baking Kits
   Availability: Available
@@ -504,7 +504,7 @@
   Image: https://cdn.shopify.com/s/files/1/0704/8075/6787/files/wool-felt-coaster-set-blau-duo-olga-joan-774984.jpg?v=1792084759
   Price: $35.99 USD
 - [Strawberry Balsamic Vinegar - Free US Shipping | Womenmart](https://womenmart.store/products/strawberry-balsamic-vinegar): Strawberry Balsamic Vinegar from Womenmart. Gourmet pantry find. Free shipping on every US order. Order yours today.
-  Updated: 2026-10-23T08:33:38Z
+  Updated: 2026-12-13T00:35:53Z
   Vendor: Womenmart
   Product Type: Vinegars
   Availability: Available
@@ -611,7 +611,7 @@
   Image: https://cdn.shopify.com/s/files/1/0704/8075/6787/files/IMG_2801.jpg?v=1792084777
   Price: $19.99 USD
 - [Crossback Linen Apron - Free US Shipping | Womenmart](https://womenmart.store/products/crossback-linen-apron): Crossback Linen Apron from Womenmart. Kitchen and dining finds. Free shipping on every US order. Order yours today.
-  Updated: 2026-10-23T08:33:40Z
+  Updated: 2026-12-13T00:35:54Z
   Vendor: Womenmart
   Product Type: Aprons
   Availability: Available
@@ -687,7 +687,7 @@
   Image: https://cdn.shopify.com/s/files/1/0704/8075/6787/files/IMG_1878.jpg?v=1792084789
   Price: $47.99 USD
 - [Carved Mug - Free US Shipping | Womenmart](https://womenmart.store/products/carved-mug): Carved Mug from Womenmart. Kitchen and dining finds. Free shipping on every US order. Order yours today.
-  Updated: 2026-10-23T08:33:41Z
+  Updated: 2026-12-13T00:35:55Z
   Vendor: Womenmart
   Product Type: Mugs and Cups
   Availability: Available
@@ -757,7 +757,7 @@
   Image: https://cdn.shopify.com/s/files/1/0704/8075/6787/files/IMG_6589.jpg?v=1792084808
   Price: $69.99 USD
 - [Signature Bread Dip Seasoning | Womenmart](https://womenmart.store/products/signature-bread-dip-seasoning): Signature Bread Dip Seasoning from Womenmart. Gourmet pantry find. Free shipping on every US order. Order yours today.
-  Updated: 2026-10-23T08:33:44Z
+  Updated: 2026-12-13T00:35:55Z
   Vendor: Womenmart
   Product Type: Seasonings
   Availability: Available
@@ -778,7 +778,7 @@
   Image: https://cdn.shopify.com/s/files/1/0704/8075/6787/files/IMG_6590.jpg?v=1792084813
   Price: $69.99 USD
 - [Face Mug No. 2 - Free US Shipping | Womenmart](https://womenmart.store/products/face-mug-no-2): Face Mug No. 2 from Womenmart. Kitchen and dining finds. Free shipping on every US order. Order yours today.
-  Updated: 2026-10-23T08:33:44Z
+  Updated: 2026-12-13T00:35:56Z
   Vendor: Womenmart
   Product Type: Mugs and Cups
   Availability: Available
@@ -832,7 +832,7 @@
     Image: https://cdn.shopify.com/s/files/1/0704/8075/6787/files/IMG_0700_2.jpg?v=1792084824
     Price: $33.99 USD
 - [Face Cup No. 1 - Free US Shipping | Womenmart](https://womenmart.store/products/face-cup-no-1): Face Cup No. 1 from Womenmart. Kitchen and dining finds. Free shipping on every US order. Order yours today.
-  Updated: 2026-10-23T08:33:45Z
+  Updated: 2026-12-13T00:35:56Z
   Vendor: Womenmart
   Product Type: Mugs and Cups
   Availability: Available
@@ -1065,7 +1065,7 @@
   Image: https://cdn.shopify.com/s/files/1/0704/8075/6787/files/pine-island-cup-mary-sunken-orchard-ceramics-240273.png?v=1792084880
   Price: $25.99 USD
 - [Bow Checkerboard Glass Coaster Pink | Womenmart](https://womenmart.store/products/bow-checkerboard-glass-coaster-pink): Bow Checkerboard Glass Coaster Pink from Womenmart. Kitchen and dining finds. Free shipping on every US order. Order yours today.
-  Updated: 2026-10-23T08:33:52Z
+  Updated: 2026-12-13T00:35:56Z
   Vendor: Womenmart
   Product Type: Coasters
   Availability: Available
@@ -1153,7 +1153,7 @@
   Image: https://cdn.shopify.com/s/files/1/0704/8075/6787/files/abyss-fish-demi-spoon-sacha-raps-307803.png?v=1792084902
   Price: $34.99 USD
 - [Leaf Mug - Free US Shipping | Womenmart](https://womenmart.store/products/leaf-mug): Leaf Mug from Womenmart. Kitchen and dining finds. Free shipping on every US order. Order yours today.
-  Updated: 2026-10-23T08:33:54Z
+  Updated: 2026-12-13T00:35:56Z
   Vendor: Womenmart
   Product Type: Mugs and Cups
   Availability: Available
@@ -1507,7 +1507,7 @@
   Image: https://cdn.shopify.com/s/files/1/0704/8075/6787/files/palo-santo-incense-cones-ozemi-beauty-963778.png?v=1792084990
   Price: $27.99 USD
 - [French Citrus Candle - Free US Shipping | Womenmart](https://womenmart.store/products/french-citrus-candle): French Citrus Candle from Womenmart. Home fragrance gift. Free shipping on every US order. Order yours today.
-  Updated: 2026-10-23T08:34:05Z
+  Updated: 2026-12-13T00:35:57Z
   Vendor: Womenmart
   Product Type: Candles
   Availability: Available
@@ -1535,14 +1535,14 @@
   Image: https://cdn.shopify.com/s/files/1/0704/8075/6787/files/49f4ca3640a5d9bc6eba16a5ff83d0c3e4670296849a4fb2424d6a836c582efc.jpg?v=1792084997
   Price: $27.99 USD
 - [Rooftop Soiree Candle - Free US Shipping | Womenmart](https://womenmart.store/products/rooftop-soiree-candle): Rooftop Soiree Candle from Womenmart. Home fragrance gift. Free shipping on every US order. Order yours today.
-  Updated: 2026-10-23T08:34:06Z
+  Updated: 2026-12-13T00:35:57Z
   Vendor: Womenmart
   Product Type: Candles
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0704/8075/6787/files/f87143852b9009b0b5957ea20ed0da296e4d1c445f65c5790794eb0a0a377b3e.png?v=1792084999
   Price: $27.99 USD
 - [Golden Hour Candle - Free US Shipping | Womenmart](https://womenmart.store/products/golden-hour-candle): Golden Hour Candle from Womenmart. Home fragrance gift. Free shipping on every US order. Order yours today.
-  Updated: 2026-10-23T08:34:06Z
+  Updated: 2026-12-13T00:35:57Z
   Vendor: Womenmart
   Product Type: Candles
   Availability: Available
@@ -1627,14 +1627,14 @@
   Image: https://cdn.shopify.com/s/files/1/0704/8075/6787/files/limited-edition-noir-plum-candle-tribe-oak-601000.png?v=1792085012
   Price: $41.99 USD
 - [Evermore Candle - Free US Shipping | Womenmart](https://womenmart.store/products/evermore-candle): Evermore Candle from Womenmart. Home fragrance gift. Free shipping on every US order. Order yours today.
-  Updated: 2026-10-23T08:34:08Z
+  Updated: 2026-12-13T00:35:58Z
   Vendor: Womenmart
   Product Type: Candles
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0704/8075/6787/files/0e957a1695507a46f56bc5d190d417f7a0288d02c679196500e2af7169f1754e.jpg?v=1792085014
   Price: $29.99 USD
 - [Beeswax Tealights Set - Free US Shipping | Womenmart](https://womenmart.store/products/beeswax-tealights-set): Beeswax Tealights Set from Womenmart. Home fragrance gift. Free shipping on every US order. Order yours today.
-  Updated: 2026-10-23T08:34:09Z
+  Updated: 2026-12-13T00:35:57Z
   Vendor: Womenmart
   Product Type: Candles
   Availability: Available
@@ -1704,7 +1704,7 @@
   Image: https://cdn.shopify.com/s/files/1/0704/8075/6787/files/IMG_0050.jpg?v=1792085029
   Price: $26.99 USD
 - [Lavanda Smoke Candle - Free US Shipping | Womenmart](https://womenmart.store/products/lavanda-smoke-candle): Lavanda Smoke Candle from Womenmart. Home fragrance gift. Free shipping on every US order. Order yours today.
-  Updated: 2026-10-23T08:34:11Z
+  Updated: 2026-12-13T00:35:58Z
   Vendor: Womenmart
   Product Type: Candles
   Availability: Available
@@ -1732,14 +1732,14 @@
   Image: https://cdn.shopify.com/s/files/1/0704/8075/6787/files/04a25808ad9239e133e40ae616ab6bb4e8c3345e9365d732842ee9207e7323e2.jpg?v=1792085035
   Price: $10.99 USD
 - [The Dunes Candle - Free US Shipping | Womenmart](https://womenmart.store/products/the-dunes-candle): The Dunes Candle from Womenmart. Home fragrance gift. Free shipping on every US order. Order yours today.
-  Updated: 2026-10-23T08:34:12Z
+  Updated: 2026-12-13T00:35:59Z
   Vendor: Womenmart
   Product Type: Candles
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0704/8075/6787/files/87359eb8fd957c190e6ac8d9f0597c275756310116edcef2098808cc8bf5b1af.jpg?v=1792085037
   Price: $29.99 USD
 - [Alfresco Aperitifs Candle - Free US Shipping | Womenmart](https://womenmart.store/products/alfresco-aperitifs-candle): Alfresco Aperitifs Candle from Womenmart. Home fragrance gift. Free shipping on every US order. Order yours today.
-  Updated: 2026-10-23T08:34:12Z
+  Updated: 2026-12-13T00:36:00Z
   Vendor: Womenmart
   Product Type: Candles
   Availability: Available
@@ -1827,7 +1827,7 @@
   Image: https://cdn.shopify.com/s/files/1/0704/8075/6787/files/birch-amber-coffee-candle-project-coax-296983.png?v=1792085058
   Price: $39.99 USD
 - [Beach Linen Grip Cup Candle - Free US Shipping | Womenmart](https://womenmart.store/products/beach-linen-grip-cup-candle): Beach Linen Grip Cup Candle from Womenmart. Home fragrance gift. Free shipping on every US order. Order yours today.
-  Updated: 2026-10-23T08:34:15Z
+  Updated: 2026-12-13T00:35:59Z
   Vendor: Womenmart
   Product Type: Candles
   Availability: Available
@@ -2004,7 +2004,7 @@
   Image: https://cdn.shopify.com/s/files/1/0704/8075/6787/files/stick-em-up-3d-printed-earrings-rd-designs-443450.png?v=1792085095
   Price: $11.99 USD
 - [Ginkgoing My Way 3D Printed Earrings | Womenmart](https://womenmart.store/products/ginkgoing-my-way-3d-printed-earrings): Ginkgoing My Way 3D Printed Earrings from Womenmart. Jewelry for everyday wear. Free shipping on every US order. Order yours today.
-  Updated: 2026-10-23T08:34:21Z
+  Updated: 2026-12-11T05:09:08Z
   Vendor: Womenmart
   Product Type: Earrings
   Availability: Available
@@ -2235,7 +2235,7 @@
   Image: https://cdn.shopify.com/s/files/1/0704/8075/6787/files/IMG_6982.jpg?v=1792085141
   Price: $64.99 USD
 - [Disco Squiggle Earrings - Free US Shipping | Womenmart](https://womenmart.store/products/disco-squiggle-earrings): Disco Squiggle Earrings from Womenmart. Jewelry for everyday wear. Free shipping on every US order. Order yours today.
-  Updated: 2026-10-23T08:34:26Z
+  Updated: 2026-12-13T00:35:59Z
   Vendor: Womenmart
   Product Type: Earrings
   Availability: Available
@@ -2403,7 +2403,7 @@
   Image: https://cdn.shopify.com/s/files/1/0704/8075/6787/files/IMG_6087.jpg?v=1792085173
   Price: $34.99 USD
 - [Hand Painted Vintage Tack Studs Tulip | Womenmart](https://womenmart.store/products/hand-painted-vintage-tack-studs-tulip): Hand Painted Vintage Tack Studs Tulip from Womenmart. Jewelry for everyday wear. Free shipping on every US order. Order yours today.
-  Updated: 2026-10-23T08:34:30Z
+  Updated: 2026-12-13T00:36:00Z
   Vendor: Womenmart
   Product Type: Earrings
   Availability: Available
@@ -2674,7 +2674,7 @@
   Image: https://cdn.shopify.com/s/files/1/0704/8075/6787/files/Screenshot_2025-12-14_at_5.58.40_PM.png?v=1792085237
   Price: $39.99 USD
 - [The Blakey Journal A5 - Free US Shipping | Womenmart](https://womenmart.store/products/the-blakey-journal-a5): The Blakey Journal A5 from Womenmart. Stationery for your desk. Free shipping on every US order. Order yours today.
-  Updated: 2026-10-23T08:34:38Z
+  Updated: 2026-12-13T00:35:59Z
   Vendor: Womenmart
   Product Type: Journals
   Availability: Available
@@ -2751,14 +2751,14 @@
   Image: https://cdn.shopify.com/s/files/1/0704/8075/6787/files/217f233b1517aa01b2b32b99d5f6ed3434228df30a0b55823dcc388b84f8fb1f.jpg?v=1792085263
   Price: $5.99 USD
 - [Farmers Market Washi Tape - Free US Shipping | Womenmart](https://womenmart.store/products/farmers-market-washi-tape): Farmers Market Washi Tape from Womenmart. Stationery for your desk. Free shipping on every US order. Order yours today.
-  Updated: 2026-10-23T08:34:41Z
+  Updated: 2026-12-13T00:35:59Z
   Vendor: Womenmart
   Product Type: Washi Tape
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0704/8075/6787/files/543ad99fa37d65cd161cc4152a9c91a1ba93e690149f289e992bc136323762fa.jpg?v=1792085267
   Price: $5.99 USD
 - [Cheese Please Washi Tape - Free US Shipping | Womenmart](https://womenmart.store/products/cheese-please-washi-tape): Cheese Please Washi Tape from Womenmart. Stationery for your desk. Free shipping on every US order. Order yours today.
-  Updated: 2026-10-23T08:34:41Z
+  Updated: 2026-12-13T00:36:00Z
   Vendor: Womenmart
   Product Type: Washi Tape
   Availability: Available
@@ -2779,7 +2779,7 @@
   Image: https://cdn.shopify.com/s/files/1/0704/8075/6787/files/207ba7b07b2b02c194f96fba8b194794e5342a0faa112735f95b3b3f14743f5a.jpg?v=1792085279
   Price: $5.99 USD
 - [House Plants Washi Tape - Free US Shipping | Womenmart](https://womenmart.store/products/house-plants-washi-tape): House Plants Washi Tape from Womenmart. Stationery for your desk. Free shipping on every US order. Order yours today.
-  Updated: 2026-10-23T08:34:41Z
+  Updated: 2026-12-13T00:36:00Z
   Vendor: Womenmart
   Product Type: Washi Tape
   Availability: Available
@@ -2807,7 +2807,7 @@
   Image: https://cdn.shopify.com/s/files/1/0704/8075/6787/files/f722def673465f6ace6d0cbe6ec34a73a79ec3989a09a6ee1963ad1f3afca669.jpg?v=1792085286
   Price: $7.99 USD
 - [The Blakey Journal B5 - Free US Shipping | Womenmart](https://womenmart.store/products/the-blakey-journal-b5): The Blakey Journal B5 from Womenmart. Stationery for your desk. Free shipping on every US order. Order yours today.
-  Updated: 2026-10-23T08:34:42Z
+  Updated: 2026-12-13T00:36:01Z
   Vendor: Womenmart
   Product Type: Journals
   Availability: Available
@@ -2821,7 +2821,7 @@
   Image: https://cdn.shopify.com/s/files/1/0704/8075/6787/files/febdec6878831e6e72c2dc24de2fc4138e8d1215ed72d2c044b386d76272ac02.jpg?v=1792085290
   Price: $27.99 USD
 - [The Fanta Journal - Free US Shipping | Womenmart](https://womenmart.store/products/the-fanta-journal): The Fanta Journal from Womenmart. Stationery for your desk. Free shipping on every US order. Order yours today.
-  Updated: 2026-10-23T08:34:43Z
+  Updated: 2026-12-13T00:36:01Z
   Vendor: Womenmart
   Product Type: Journals
   Availability: Available
@@ -2940,14 +2940,14 @@
   Image: https://cdn.shopify.com/s/files/1/0704/8075/6787/files/peony-spiral-notebook-talfoto-626489.jpg?v=1792085312
   Price: $14.99 USD
 - [Everything Bagel Dog Magnetic Notepad | Womenmart](https://womenmart.store/products/everything-bagel-dog-magnetic-notepad): Everything Bagel Dog Magnetic Notepad from Womenmart. Stationery for your desk. Free shipping on every US order. Order yours today.
-  Updated: 2026-10-23T08:34:45Z
+  Updated: 2026-12-13T00:36:01Z
   Vendor: Womenmart
   Product Type: Notepads
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0704/8075/6787/files/ea888a1ca01b82999e69910f553f30aafbc5414085c1d7feb7b1e9c166df3264.jpg?v=1792085314
   Price: $16.99 USD
 - [G Train Magnet - Free US Shipping | Womenmart](https://womenmart.store/products/g-train-magnet): G Train Magnet from Womenmart. Fridge magnet gift. Free shipping on every US order. Order yours today.
-  Updated: 2026-10-23T08:34:45Z
+  Updated: 2026-12-13T00:36:01Z
   Vendor: Womenmart
   Product Type: Magnets
   Availability: Available
@@ -2982,7 +2982,7 @@
   Image: https://cdn.shopify.com/s/files/1/0704/8075/6787/files/Screenshot2025-08-31at5.35.01PM.png?v=1792085325
   Price: $3.99 USD
 - [I Am The Night Sky Sticker - Free US Shipping | Womenmart](https://womenmart.store/products/i-am-the-night-sky-sticker): I Am The Night Sky Sticker from Womenmart. Stickers for everyday use. Free shipping on every US order. Order yours today.
-  Updated: 2026-10-23T08:34:46Z
+  Updated: 2026-12-13T00:36:01Z
   Vendor: Womenmart
   Product Type: Stickers
   Availability: Available
@@ -3155,7 +3155,7 @@
   Image: https://cdn.shopify.com/s/files/1/0704/8075/6787/files/be-gentle-with-yourself-magnet-alyssa-rose-patrick-278934.png?v=1792085371
   Price: $3.99 USD
 - [Curved Castle Panel Sticker - Free US Shipping | Womenmart](https://womenmart.store/products/curved-castle-panel-sticker): Curved Castle Panel Sticker from Womenmart. Stickers for everyday use. Free shipping on every US order. Order yours today.
-  Updated: 2026-10-23T08:34:51Z
+  Updated: 2026-12-13T00:36:01Z
   Vendor: Womenmart
   Product Type: Stickers
   Availability: Available
@@ -3211,7 +3211,7 @@
   Image: https://cdn.shopify.com/s/files/1/0704/8075/6787/files/9a13c8a8b099886fd12222d7097c0326d05c2238f8287b484a20c33ef1a02eff.png?v=1792085385
   Price: $5.99 USD
 - [Castle Panel Sticker - Free US Shipping | Womenmart](https://womenmart.store/products/castle-panel-sticker): Castle Panel Sticker from Womenmart. Stickers for everyday use. Free shipping on every US order. Order yours today.
-  Updated: 2026-10-23T08:34:53Z
+  Updated: 2026-12-13T00:36:01Z
   Vendor: Womenmart
   Product Type: Stickers
   Availability: Available
@@ -3310,7 +3310,7 @@
   Image: https://cdn.shopify.com/s/files/1/0704/8075/6787/files/IMG_81932_90377c1e-4984-4141-8056-e7769855cc32.jpg?v=1792085407
   Price: $4.99 USD
 - [Cherry Trio Sticker - Free US Shipping | Womenmart](https://womenmart.store/products/cherry-trio-sticker): Cherry Trio Sticker from Womenmart. Stickers for everyday use. Free shipping on every US order. Order yours today.
-  Updated: 2026-10-23T08:34:56Z
+  Updated: 2026-12-13T00:36:01Z
   Vendor: Womenmart
   Product Type: Stickers
   Availability: Available
@@ -3345,7 +3345,7 @@
   Image: https://cdn.shopify.com/s/files/1/0704/8075/6787/files/circus-sticker-sheet-raniban-co-692949.jpg?v=1792085418
   Price: $5.99 USD
 - [Silly Rainbow Sticker - Free US Shipping | Womenmart](https://womenmart.store/products/silly-rainbow-sticker): Silly Rainbow Sticker from Womenmart. Stickers for everyday use. Free shipping on every US order. Order yours today.
-  Updated: 2026-10-23T08:34:57Z
+  Updated: 2026-12-13T00:36:01Z
   Vendor: Womenmart
   Product Type: Stickers
   Availability: Available
@@ -3394,7 +3394,7 @@
   Image: https://cdn.shopify.com/s/files/1/0704/8075/6787/files/6c91f2ca5b02d9ece4e690786c8ef7b62ad2bb042d390a57c4f09f3d6928c49e.jpg?v=1792085432
   Price: $5.99 USD
 - [Perfect Pairogi Sticker - Free US Shipping | Womenmart](https://womenmart.store/products/perfect-pairogi-sticker): Perfect Pairogi Sticker from Womenmart. Stickers for everyday use. Free shipping on every US order. Order yours today.
-  Updated: 2026-10-23T08:34:58Z
+  Updated: 2026-12-13T00:36:01Z
   Vendor: Womenmart
   Product Type: Stickers
   Availability: Available
@@ -3408,7 +3408,7 @@
   Image: https://cdn.shopify.com/s/files/1/0704/8075/6787/files/1e43cd46392fe5aaf65d4ca2b216c18df0a4f08f8be7ee77e25e01b37773085c.jpg?v=1792085435
   Price: $5.99 USD
 - [Protect Your Joy Vinyl Sticker | Womenmart](https://womenmart.store/products/protect-your-joy-vinyl-sticker): Protect Your Joy Vinyl Sticker from Womenmart. Stickers for everyday use. Free shipping on every US order. Order yours today.
-  Updated: 2026-10-23T08:34:58Z
+  Updated: 2026-12-13T00:36:01Z
   Vendor: Womenmart
   Product Type: Stickers
   Availability: Available
@@ -3429,28 +3429,28 @@
   Image: https://cdn.shopify.com/s/files/1/0704/8075/6787/files/elephant-with-backpack-sticker-a-duck-amuck-867859.jpg?v=1792085440
   Price: $1.99 USD
 - [Survived Another Year Sticker | Womenmart](https://womenmart.store/products/survived-another-year-sticker): Survived Another Year Sticker from Womenmart. Stickers for everyday use. Free shipping on every US order. Order yours today.
-  Updated: 2026-10-23T08:34:59Z
+  Updated: 2026-12-13T00:36:01Z
   Vendor: Womenmart
   Product Type: Stickers
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0704/8075/6787/files/fa655b792def72a241b0d51f24eb14c8fc7d605bcc5885c1b516795914b0985a.png?v=1792085442
   Price: $4.99 USD
 - [Sticker Patches Picnic - Free US Shipping | Womenmart](https://womenmart.store/products/sticker-patches-picnic): Sticker Patches Picnic from Womenmart. Stickers for everyday use. Free shipping on every US order. Order yours today.
-  Updated: 2026-10-23T08:34:59Z
+  Updated: 2026-12-13T00:36:02Z
   Vendor: Womenmart
   Product Type: Sticker Patches
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0704/8075/6787/files/Screenshot2026-08-23at3.57.50PM.png?v=1792085444
   Price: $21.99 USD
 - [Earth Day Is Every Day Sticker | Womenmart](https://womenmart.store/products/earth-day-is-every-day-sticker): Earth Day Is Every Day Sticker from Womenmart. Stickers for everyday use. Free shipping on every US order. Order yours today.
-  Updated: 2026-10-23T08:35:00Z
+  Updated: 2026-12-13T00:36:03Z
   Vendor: Womenmart
   Product Type: Stickers
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0704/8075/6787/files/IMG_8699.jpg?v=1792085445
   Price: $6.99 USD
 - [Frog's Mandolin Sticker - Free US Shipping | Womenmart](https://womenmart.store/products/frogs-mandolin-sticker): Frog's Mandolin Sticker from Womenmart. Stickers for everyday use. Free shipping on every US order. Order yours today.
-  Updated: 2026-10-23T08:35:00Z
+  Updated: 2026-12-13T00:36:02Z
   Vendor: Womenmart
   Product Type: Stickers
   Availability: Available
@@ -3520,7 +3520,7 @@
   Image: https://cdn.shopify.com/s/files/1/0704/8075/6787/files/cutie-clem-sticker-alyssa-rose-patrick-899892.png?v=1792085464
   Price: $3.99 USD
 - [Trans Rights or I Bite Sticker | Womenmart](https://womenmart.store/products/trans-rights-or-i-bite-sticker): Trans Rights or I Bite Sticker from Womenmart. Stickers for everyday use. Free shipping on every US order. Order yours today.
-  Updated: 2026-10-23T08:35:02Z
+  Updated: 2026-12-13T00:36:03Z
   Vendor: Womenmart
   Product Type: Stickers
   Availability: Available
@@ -3632,7 +3632,7 @@
   Image: https://cdn.shopify.com/s/files/1/0704/8075/6787/files/bevvies-sticker-sheet-pancake-press-679482.jpg?v=1792085495
   Price: $11.99 USD
 - [Love Yourself First Sticker - Free US Shipping | Womenmart](https://womenmart.store/products/love-yourself-first-sticker): Love Yourself First Sticker from Womenmart. Stickers for everyday use. Free shipping on every US order. Order yours today.
-  Updated: 2026-10-23T08:35:06Z
+  Updated: 2026-12-13T00:36:03Z
   Vendor: Womenmart
   Product Type: Stickers
   Availability: Available
@@ -3688,7 +3688,7 @@
 ## Collections
 
 - [Home page](https://womenmart.store/collections/frontpage)
-  Updated: 2026-10-23T08:38:25Z
+  Updated: 2026-12-12T12:18:27Z
   Total Products: 1
 - [Candles, Incense & Diffusers](https://womenmart.store/collections/candles-incense-diffusers)
   Updated: 2026-10-23T08:38:25Z
@@ -3703,16 +3703,16 @@
   Updated: 2026-10-23T08:38:26Z
   Total Products: 187
 - [Kitchen & Dining](https://womenmart.store/collections/kitchen-dining)
-  Updated: 2026-10-23T08:38:26Z
+  Updated: 2026-12-12T12:18:27Z
   Total Products: 126
 - [Pantry Essentials](https://womenmart.store/collections/pantry-essentials)
-  Updated: 2026-10-23T08:38:26Z
+  Updated: 2026-12-12T12:18:27Z
   Total Products: 34
 - [Craft Kits](https://womenmart.store/collections/craft-kits)
   Updated: 2026-10-23T08:38:26Z
   Total Products: 12
 - [Baking Kits](https://womenmart.store/collections/baking-kits)
-  Updated: 2026-10-23T08:38:26Z
+  Updated: 2026-12-12T12:18:27Z
   Total Products: 5
 - [Games, Puzzles & Tarot](https://womenmart.store/collections/games-puzzles-tarot)
   Updated: 2026-10-23T08:38:26Z
@@ -3806,7 +3806,7 @@
 ## Policies
 
 - [Privacy Policy](https://womenmart.store/policies/privacy-policy)
-  Updated: 2026-12-09T03:28:29Z
+  Updated: 2026-12-14T12:53:18Z
 - [Shipping Policy](https://womenmart.store/policies/shipping-policy)
   Updated: 2026-10-31T05:53:24Z
 - [Refund Policy](https://womenmart.store/policies/refund-policy)
