@@ -6,7 +6,7 @@
 - Timezone: America/New_York
 - Created At: 2025-04-29T18:34:08Z
 - Contact Email: customercare@affinatiliving.com
-- Updated At: 2026-12-12T05:07:18.514Z
+- Updated At: 2026-12-19T08:54:14.795Z
 
 ## Products
 
@@ -15,7 +15,7 @@
 ## Policies
 
 - [Privacy Policy](https://affinatiliving.com/policies/privacy-policy)
-  Updated: 2026-12-10T22:35:02Z
+  Updated: 2026-12-15T18:06:40Z
 - [Shipping Policy](https://affinatiliving.com/policies/shipping-policy)
   Updated: 2026-06-10T11:14:00Z
 - [Refund Policy](https://affinatiliving.com/policies/refund-policy)
