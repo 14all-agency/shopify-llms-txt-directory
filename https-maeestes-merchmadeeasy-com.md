@@ -83,19 +83,19 @@ your agent can transact everywhere.
 - Timezone: America/Chicago
 - Created At: 2026-09-04T16:30:11Z
 - Contact Email: support@merchmadeeasy.com
-- Updated At: 2026-12-11T01:01:46.047Z
+- Updated At: 2026-12-19T01:01:07.372Z
 
 ## Products
 
 - [The 90s Called - Signed CD](https://maeestes.merchmadeeasy.com/products/the-90s-called-signed-cd): SIGNED CD OF MAE ESTES' THE 90S CALLED ALBUM The 90s Called She's Not The Cheatin' Kind Moon Over Georgia (ft. Shenandoah) You Can Feel Bad The Fool Do Ya
-  Updated: 2026-12-09T16:37:07Z
+  Updated: 2026-12-17T02:39:52Z
   Vendor: Mae Estes
   Product Type: CD
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0805/4616/9029/files/MAEFSO90sCalledSignedCD.png?v=1791559002
   Price: $15.00 USD
 - [Cassette Tee](https://maeestes.merchmadeeasy.com/products/cassette-tee): 60 combed ring-spun cotton, 40% polyester t-shirt with Mae Estes cassette design printed on front.
-  Updated: 2026-11-30T03:00:48Z
+  Updated: 2026-12-17T02:39:52Z
   Vendor: Mae Estes
   Product Type: T-Shirt
   Availability: Available
@@ -110,7 +110,7 @@ your agent can transact everywhere.
     Availability: Available
     Price: $30.00 USD
 - [Embroidered Signature Hat](https://maeestes.merchmadeeasy.com/products/embroidered-signature-hat): Embroidered logo hat in white
-  Updated: 2026-11-25T19:51:55Z
+  Updated: 2026-12-17T02:39:53Z
   Vendor: Mae Estes
   Product Type: Hat
   Availability: Available
@@ -120,25 +120,25 @@ your agent can transact everywhere.
 ## Collections
 
 - [Home page](https://maeestes.merchmadeeasy.com/collections/frontpage)
-  Updated: 2026-12-10T12:24:57Z
+  Updated: 2026-12-16T20:11:56Z
   Total Products: 1
 - [Apparel](https://maeestes.merchmadeeasy.com/collections/apparel)
-  Updated: 2026-12-01T12:29:24Z
+  Updated: 2026-12-16T20:11:56Z
   Total Products: 1
 - [Accessories](https://maeestes.merchmadeeasy.com/collections/accessories)
-  Updated: 2026-11-26T12:24:39Z
+  Updated: 2026-12-16T20:11:56Z
   Total Products: 1
 - [Hats](https://maeestes.merchmadeeasy.com/collections/hats)
-  Updated: 2026-11-26T12:24:39Z
+  Updated: 2026-12-16T20:11:56Z
   Total Products: 1
 - [Music](https://maeestes.merchmadeeasy.com/collections/music)
-  Updated: 2026-12-10T12:24:57Z
+  Updated: 2026-12-16T20:11:56Z
   Total Products: 1
 - [All](https://maeestes.merchmadeeasy.com/collections/all)
-  Updated: 2026-12-10T12:24:57Z
+  Updated: 2026-12-16T20:11:57Z
   Total Products: 3
 - [Merch](https://maeestes.merchmadeeasy.com/collections/merch)
-  Updated: 2026-12-01T12:29:24Z
+  Updated: 2026-12-16T20:11:57Z
   Total Products: 2
 
 ## Store Pages
