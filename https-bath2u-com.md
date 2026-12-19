@@ -6,7 +6,7 @@
 - Timezone: Asia/Kuala_Lumpur
 - Created At: 2022-10-06T05:47:12Z
 - Contact Email: sales@bath2u.com
-- Updated At: 2026-12-11T01:06:58.311Z
+- Updated At: 2026-12-19T01:00:16.732Z
 
 ## Products
 
@@ -81,14 +81,14 @@
   Image: https://cdn.shopify.com/s/files/1/0555/1859/3108/files/Screenshot2026-06-25122055.png?v=1782364357
   Price: RM 600.00 MYR
 - [DOCASA SQ02 410mm Squatting Pan White come with Integral Tread Plates](https://bath2u.com/products/docasa-squatting-pan-come-with-integral-tread-plates): Material: Ceramic Length: 525mm Width: 410mm Height: 210mm Type: Squatting Pan come with direct trap and back inlet
-  Updated: 2026-10-27T04:11:52Z
+  Updated: 2026-12-12T23:11:56Z
   Vendor: DOCASA
   Product Type: Squatting Pan
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0555/1859/3108/files/Screenshot2026-06-25132124.png?v=1782365349
   Price: RM 216.00 MYR
 - [DOCASA SQ03 415mm Squatting Pan White come with Integral Tread Plates](https://bath2u.com/products/docasa-squatting-pan-come-with-integral-tread-plates-1): Material: Ceramic Length: 530mm Width: 415mm Height: 200mm Type: Squatting Pan come with direct trap and back inlet
-  Updated: 2026-10-27T04:11:52Z
+  Updated: 2026-12-12T23:11:53Z
   Vendor: DOCASA
   Product Type: Squatting Pan
   Availability: Available
@@ -102,7 +102,7 @@
   Image: https://cdn.shopify.com/s/files/1/0555/1859/3108/files/Screenshot2026-06-25120916.png?v=1782363314
   Price: RM 336.00 MYR
 - [DOCASA SC-BS-V 365mm White Round Manual Bidet Seat and Cover](https://bath2u.com/products/docasa-white-round-manual-bidet-seat-and-cover): Material: Plastic Dimension: 365 (W) x 495 (L) x 85 (H) mm Colour: White
-  Updated: 2026-10-27T04:11:52Z
+  Updated: 2026-12-15T23:43:34Z
   Vendor: DOCASA
   Product Type: Bidet Seat & Cover
   Availability: Available
@@ -214,7 +214,7 @@
   Image: https://cdn.shopify.com/s/files/1/0555/1859/3108/files/Screenshot2026-06-26102024.png?v=1782445512
   Price: RM 232.00 MYR
 - [DOCASA CSP01 310mm Children Squatting Pan White come with Integral Tread Plates](https://bath2u.com/products/docasa-children-squatting-pan-come-with-integral-tread-plates): Material: Ceramic Length: 405mm Width: 310mm Height: 190mm Type: Squatting Pan come with direct trap and back inlet
-  Updated: 2026-10-27T04:11:53Z
+  Updated: 2026-12-12T23:11:55Z
   Vendor: DOCASA
   Product Type: Children WC
   Availability: Available
@@ -283,8 +283,8 @@
   Updated: 2026-11-06T04:26:30Z
   Total Products: 12
 - [Wall Hung Basin](https://bath2u.com/collections/wall-hung-basin): Sleek & Minimalist Wall-Hung Basins Maximize your bathroom’s physical floor space and achieve a clean, floating aesthetic with our premium collection of wall-hung basins. Mounted directly to the wall framework without the need for a countertop or vanity cabinet, wall-mounted sinks are the ultimate design choice for compact powder rooms, minimalist en-suites, or commercial restrooms where easy floor maintenance is an absolute priority. Wall-Hung Basin Buying Guide: Installation Essentials Because a wall-hung basin lacks support underneath, planning your structural anchoring and pipe routing accurately ensures a lifetime of safe, dependable use: Wall Structure & Load Bearing: Wall-mounted ceramic sinks can be heavy, especially when completely filled with water. They must be securely anchored into a solid concrete/brick wall or a reinforced internal wall stud framework. Avoid mounting heavy basins directly to hollow plasterboard or unsupported drywall panels. Exposed Plumbing Aesthetics: Since the underside of a wall-hung sink is fully visible, your choice of waste pipe matters. Upgrade your setup from a standard flexible plastic hose to a beautiful solid brass or matte black Bottle Trap to transform necessary plumbing drainage into a sleek, intentional design feature. Optional Full or Semi-Pedestals: If you prefer to completely hide your hot/cold inlet valves and waste plumbing traps altogether, consider pairing your sink with a matching ceramic semi-pedestal (shroud) or full floor-standing pedestal for a completely flushed, seamless look. Authorized Premium Brands with Ready Stock Structural mounting integrity and durable vitrified glaze formulas are essential for wall-hung fixtures. We carry ready stock and provide authorized distribution in Malaysia for these top-tier plumbing brands: Sorento & Docasa: Renowned for commercial-grade structural engineering, delivering robust wall-hung models with precision-molded anchor points and thick, scratch-resistant vitrified glazes built for heavy daily use. Alfred Victoria & Asher: Highly acclaimed for contemporary design flair, offering ultra-sleek, thin-walled compact sinks and geometric mini-basins engineered beautifully for modern powder rooms. Itto & Felice: Outstanding choices providing practical everyday utility, featuring built-in soap decks, integrated tap holes, and deep-bowl anti-splash curves that fit budget-friendly and high-end layouts alike. Unsure if your bathroom wall can safely support a wall-hung layout? Let our technical team take a look. Contact our BATH2U experts via WhatsApp today for a free structural assessment, hardware compatibility checks, or an installation service quote!
-  Updated: 2026-12-10T04:42:25Z
-  Total Products: 53
+  Updated: 2026-12-16T08:11:41Z
+  Total Products: 54
 - [Freestanding Basin](https://bath2u.com/collections/freestanding-basin): Freestanding sinks, also referred to as pedestal sinks, has been increasing. These unique sinks stand out in any bathroom. These sinks are comprised of two pieces, the leg, or pedestal, and the sink basin. They are connected to the wall behind the basin. Unlike standard vanity sinks, the drain and supply pipes must enter the sink from the wall instead of the floor.
   Updated: 2026-11-25T06:18:22Z
   Total Products: 9
@@ -298,10 +298,10 @@
   Updated: 2026-11-06T04:26:31Z
   Total Products: 22
 - [Close Coupled WC](https://bath2u.com/collections/close-coupled-wc): A close coupled toilet is the most common toilet design, where the cistern sits directly behind the bowl instead of being mounted high up like traditional styles. Our range of close coupled WC toilets from trusted brands like Johnson Suisse, Docasa, Sorento, and Saniware offers a practical, modern, and space-saving solution for any bathroom. Easy to install and maintain, these toilets also deliver strong flushing performance, water-saving efficiency, and everyday comfort, making them a reliable choice for homes, offices, and commercial spaces.
-  Updated: 2026-11-25T08:26:56Z
+  Updated: 2026-12-13T12:10:57Z
   Total Products: 32
 - [Full Pedestal Basin](https://bath2u.com/collections/pedestal-basin): Shop our range of full pedestal basins, ideal for homes, apartments, hotels, offices and commercial washrooms. Designed with a full-length pedestal to neatly conceal pipework, these basins provide a clean, practical and stylish bathroom finish. Available in different sizes and designs, our full pedestal bathroom basins are suitable for both modern and traditional bathrooms. Whether you are renovating your bathroom, replacing an old basin or working on a new property project, find a reliable basin to suit your space and budget. Browse our collection of full pedestal basins, bathroom sinks and wash basins in Malaysia for quality designs at competitive prices.
-  Updated: 2026-11-06T04:26:19Z
+  Updated: 2026-12-17T12:09:39Z
   Total Products: 6
 - [Wall Hung WC](https://bath2u.com/collections/wall-hung-water-closet): A Wall Hung WC is fixed to the wall with no contact with the floor. The cistern and pipes are concealed inside the wall, giving a clean, modern look and making it easier to clean. Its space-saving design is ideal for small bathrooms and cloakrooms. Our range from Johnson Suisse, Docasa, Sorento, and Saniware offers reliable flushing performance, water efficiency, and everyday durability.
   Updated: 2026-11-27T04:56:26Z
@@ -470,10 +470,10 @@ Meta description: Shop LED mirrors in Malaysia for homes, apartments, hotels and
   Updated: 2026-11-20T09:24:00Z
   Total Products: 5
 - [Outdoor Water Filter](https://bath2u.com/collections/water-filter): An outdoor water filter is a master point-of-entry filtration system installed directly at your home's main water inlet to purify all incoming municipal water before it enters your internal plumbing. Designed to act as the first line of defense for the entire household, this system traps suspended solids, rust particles, mud, silt, and organic sediment right at the main gate or service boundary. By clearing harsh particulate matter out of the main supply line, it prevents unsightly pipe staining, eliminates murky water from daily kitchen and shower use, and protects expensive downstream appliances—such as instant water heaters, washing machines, and booster pumps—from internal clogging and premature wear. Featuring easy backwashing mechanisms, multi-port control valves, and high-flow rate designs that maintain strong line pressure throughout the house, this collection offers a low-maintenance, high-capacity water purification infrastructure built for landed homes, townhouses, and commercial properties across Malaysia.
-  Updated: 2026-11-08T14:25:17Z
+  Updated: 2026-12-14T12:18:48Z
   Total Products: 2
 - [Storage Water Heater Tank](https://bath2u.com/collections/water-heater): A water heater is an appliance that is used to heat water for various uses such as showering, washing dishes, and laundry. Water heaters come in a variety of types, including storage tank water heaters and tankless water heaters. Storage tank water heaters are the most common type and they keep a certain amount of hot water in a storage tank, ready for use. Tankless water heaters, on the other hand, heat water as it flows through the device, providing hot water on demand. Storage tank water heaters can be powered by electricity, gas, propane, or oil, and are available in different sizes to fit different household needs. Tankless water heaters are also available in electric and gas-powered models. Water heaters are a practical and essential part of any home, as they provide hot water for daily use. They are available in different types, sizes, and designs to fit different needs and budgets. They are relatively easy to install and maintain, and most of them have a lifespan of about 8-12 years before needing replacement. They are also energy efficient and can help to lower energy costs.
-  Updated: 2026-11-06T04:26:29Z
+  Updated: 2026-12-18T08:22:10Z
   Total Products: 31
 - [Booster Water Pump](https://bath2u.com/collections/booster-water-pump): A booster water pump is a compact pressure-boosting fixture installed downstream from overhead storage tanks or main supply lines to guarantee strong, reliable water volume at every point of use. By bridging the gap between low municipal supply pressure and high-demand household appliances, this unit forces water through internal impellers to feed instant water heaters, thermostatic shower mixers, and high-capacity laundry setups without loss of pressure. The compact overall footprint allows clean installation within narrow utility yards, pump enclosures, or under-stair storage spaces, while built-in check valves prevent backflow and preserve line priming between operational cycles. Perfect for home upgrades, multi-bathroom properties, and space-constrained service areas across Peninsular Malaysia, this collection turns weak water flow into a dependable, high-pressure daily washing experience.
   Updated: 2026-11-06T04:26:15Z
@@ -539,7 +539,7 @@ Meta description: Shop LED mirrors in Malaysia for homes, apartments, hotels and
   Updated: 2026-11-06T17:25:54Z
   Total Products: 14
 - [Bath2u](https://bath2u.com/collections/brand-bath2u)
-  Updated: 2026-11-26T12:27:38Z
+  Updated: 2026-12-17T12:09:39Z
   Total Products: 151
 - [GLOREX](https://bath2u.com/collections/brand-glorex): Glorex Mirrors & LED Mirrors Premium Illuminated Mirrors & Modern Vanity Reflections in Malaysia Transform your daily grooming routine into a luxurious, well-lit experience with Glorex Mirrors and LED Mirrors. Recognizing that perfect lighting and a crystal-clear reflection are the cornerstones of any functional bathroom, Glorex offers a premium collection of standard and illuminated vanity mirrors designed to enhance spatial perception, amplify ambient light, and add an unmistakable touch of sophistication to Malaysian homes. Whether you are completing a sleek, warm minimalist basin setup or adding a brilliant focal point to a contemporary powder room, Glorex mirrors seamlessly integrate into your carefully curated aesthetic. Their cutting-edge LED mirrors are equipped with smart touch controls and integrated anti-fog technology, ensuring flawless visibility in wet environments while acting as a stunning, modern centerpiece above your vanity unit. Why Choose Glorex LED Mirrors? Smart LED Technology Equipped with intuitive, waterproof touch sensors and adjustable color temperatures, allowing you to easily switch between warm, relaxing ambient glows and bright, natural task lighting. Integrated Demister Pads Engineered specifically for the demanding moisture levels of tropical bathrooms, the built-in anti-fog technology ensures a perfectly clear reflection even after the hottest, steamiest showers. Copper-Free HD Glass Manufactured using premium copper-free and lead-free backing materials that aggressively resist edge corrosion and black spotting, ensuring exceptional longevity and a flawless, high-definition reflection. Minimalist Aesthetics Designed with clean, unobtrusive silhouettes—featuring elegant frameless floating looks or ultra-slim metallic profiles that effortlessly complement modern and contemporary interior styling. As an authorised distributor, we have ready stock available in Malaysia—reach out to our BATH2U experts today to discuss your vanity dimensions and receive a customized quote!
   Updated: 2026-11-26T12:27:38Z
@@ -596,8 +596,8 @@ Meta description: Shop LED mirrors in Malaysia for homes, apartments, hotels and
   Updated: 2026-11-27T04:56:31Z
   Total Products: 116
 - [One Piece WC](https://bath2u.com/collections/one-piece-wc): Discover our range of one piece water closets from trusted brands like Johnson Suisse, Docasa, Sorento, and Saniware, designed to upgrade your bathroom with a modern and elegant look. Featuring a seamless design that is easy to clean and more hygienic, these toilets also deliver strong flushing performance and water-saving efficiency. Perfect for homes, offices, and commercial spaces, our collection offers reliable quality, comfort, and long-lasting durability at competitive prices.
-  Updated: 2026-11-26T12:27:38Z
-  Total Products: 76
+  Updated: 2026-12-18T06:22:18Z
+  Total Products: 77
 - [Back To Wall WC](https://bath2u.com/collections/back-to-wall-wc): A back to wall WC is a modern toilet where the bowl sits flush against the wall, helping to hide pipes for a clean and neat bathroom look. Our range from Johnson Suisse, Docasa, Sorento, and Saniware offers a stylish, space-saving, and easy-to-clean solution for any bathroom. Designed for strong flushing performance, water efficiency, and everyday durability, it’s a practical choice for homes, offices, and commercial spaces.
   Updated: 2026-11-06T04:26:13Z
   Total Products: 3
@@ -620,14 +620,14 @@ Meta description: Shop LED mirrors in Malaysia for homes, apartments, hotels and
   Updated: 2026-11-06T04:26:19Z
   Total Products: 0
 - [Floorstanding Basin](https://bath2u.com/collections/floorstanding-basins-malaysia-freestanding-ceramic-basins): Shop stylish floorstanding basins in Malaysia — freestanding ceramic basins with fast KL delivery, optional installation and warranty.
-  Updated: 2026-11-25T06:18:22Z
+  Updated: 2026-12-17T12:09:39Z
   Total Products: 17
 - [Low Level WC](https://bath2u.com/collections/low-level-wc): Like the idea of a low level toilet but have space for something taller? Our range of low level WC toilets from trusted brands like Johnson Suisse, Docasa, Sorento, and Saniware offers a classic design with reliable performance and a neat, traditional look. Featuring a cistern mounted just above the bowl with a short flush pipe, it provides strong flushing power, water efficiency, and easy installation, making it a practical choice for homes, offices, and commercial bathrooms.
   Updated: 2026-11-06T04:26:24Z
   Total Products: 0
 - [Sanitaryware](https://bath2u.com/collections/sanitaryware)
-  Updated: 2026-12-10T04:42:25Z
-  Total Products: 296
+  Updated: 2026-12-16T08:11:41Z
+  Total Products: 297
 - [Flush Button](https://bath2u.com/collections/flush-button): A flush button is the user interface on modern toilet cisterns that activates the flush fitting inside the tank. It replaces the traditional lever handle and is commonly used in water-saving, dual-flush toilet systems. Flush buttons are designed for smooth operation, better water control, and improved efficiency in everyday use, helping to reduce water consumption while maintaining strong flushing performance. This collection features trusted brands such as Docasa, Sorento, Johnson Suisse, and Saniware, offering durable and reliable flush button systems suitable for both residential and commercial bathrooms.
   Updated: 2026-11-06T04:26:18Z
   Total Products: 0
@@ -644,16 +644,16 @@ Meta description: Shop LED mirrors in Malaysia for homes, apartments, hotels and
   Updated: 2026-11-06T04:26:13Z
   Total Products: 48
 - [JOHNSON SUISSE](https://bath2u.com/collections/johnson-suisse): Johnson Suisse Premium Sanitary Ware & Modern Bathroom Solutions in Malaysia Operating in Malaysia since 1964, Johnson Suisse is a leading name in the sanitary ware industry, providing homes and commercial spaces with complete, premium bathroom solutions. Acquired by Spain's Roca Group in 2006, the brand combines cutting-edge global expertise with a deep understanding of local market needs. Whether you are outfitting a high-end commercial project or sourcing fixtures that perfectly complement a modern, contemporary, and warm minimalist interior design aesthetic, Johnson Suisse delivers unparalleled elegance and functionality. Their products are meticulously crafted from durable, scratch-resistant vitreous china and polished with high-quality glaze for a flawless finish. Why Choose Johnson Suisse? Lifetime Warranty Their premium vitreous china products carry a lifetime warranty against manufacturing defects, ensuring your bathroom retains its sparkling functionality for generations. Global Standards, Local Presence As a recognized market leader with local manufacturing in Malaysia, they offer rapid local supply while maintaining rigorous international quality benchmarks. Comprehensive Range From sleek water closets featuring seamless wrapover seat designs to exactingly proportioned basins, bathtubs, and accessories, they offer a complete solution for any bathroom layout. Durable & Scratch-Resistant Expertly crafted ceramics are polished with high-quality glaze, specifically designed to resist daily wear and tear while retaining a clean, hygienic surface. As an authorised distributor, we have ready stock available in Malaysia—reach out to our BATH2U experts today to discuss your requirements and receive a customized quote!
-  Updated: 2026-12-10T04:42:25Z
-  Total Products: 230
+  Updated: 2026-12-16T08:11:41Z
+  Total Products: 231
 - [DOCASA](https://bath2u.com/collections/brand-docasa): Docasa Premium Sanitary Ware, Kitchen Appliances & Bathroom Fittings in Malaysia Elevate your home with Docasa Malaysia, your trusted brand for premium sanitary ware, kitchen appliances, and bathroom fittings. Combining contemporary design with reliable, everyday functionality, Docasa is dedicated to meeting the demanding styling and durability needs of the modern Malaysian household. Why Choose Docasa? Contemporary Aesthetics Perfectly suited for modern and warm minimalist interiors, offering sleek, clean-lined designs that effortlessly elevate the visual appeal of any kitchen or bathroom. Comprehensive Range From luxurious bathtubs and one-piece water closets featuring seamless designs to high-quality faucets and accessories, Docasa offers a complete styling solution. Durable Construction Expertly crafted from premium materials, including heavy-duty stainless steel for kitchen sinks and scratch-resistant ceramics, ensuring long-lasting performance. Precision Engineering Designed with exacting technical accuracy in mind, ensuring components seamlessly integrate into your designated vanity and basin measurements for a perfect fit. As an authorised distributor, we have ready stock available in Malaysia—reach out to our BATH2U experts today to discuss your requirements and receive a customized quote!
-  Updated: 2026-11-20T06:54:32Z
+  Updated: 2026-12-17T12:09:39Z
   Total Products: 209
 - [EltaTrade](https://bath2u.com/collections/brand-eltatrade): Elta Trade Premium Ventilation Solutions & Bathroom Exhaust Fans in Malaysia As a specialized residential and commercial division of the globally renowned Elta Group, Elta Trade brings over 50 years of British fan engineering expertise directly to the Asian market. With a strong local presence in Malaysia, they are the trusted ventilation specialists dedicated to improving indoor air quality and eliminating damaging condensation in modern homes. Whether you are upgrading a warm, contemporary minimalist bathroom or outfitting a high-end commercial washroom, Elta Trade’s high-performance exhaust fans seamlessly integrate into your space. Their advanced range—from the whisper-quiet Silent Response series to ultra-powerful ducted solutions—effectively extracts moisture while maintaining a sleek, unobtrusive aesthetic that complements your carefully curated interior design. Why Choose Elta Trade? Apex Air Science Engineering Every product is designed, developed, and optimized by true fan engineers to ensure maximum airflow, energy efficiency, and reliable performance in demanding wet environments. Ultra-Quiet & Powerful Experience industry-leading extraction rates without the disruptive noise. Their compact, silent exhaust models are perfectly engineered for modern residential bathrooms and powder rooms. Sleek, Unobtrusive Design Offering a range of low-profile, contemporary grilles—including stylish integrated LED options—that sit flush against ceilings and walls to blend flawlessly with minimalist decors. Global Standards, Local Support Backed by rigorous international manufacturing quality benchmarks, Elta Trade provides the distinct advantage of comprehensive local support and rapid supply right here in Malaysia. As an authorised distributor, we have ready stock available in Malaysia—reach out to our BATH2U experts today to discuss your ventilation requirements and receive a customized quote!
   Updated: 2026-11-06T04:26:17Z
   Total Products: 0
 - [Elton](https://bath2u.com/collections/brand-elton): Elton Storage Tanks High-Capacity, Multi-Point Storage Water Heaters in Malaysia When designing a luxurious, spa-like bathroom, consistent water pressure and temperature are non-negotiable. Elton Storage Tanks are engineered to deliver a seamless, high-volume hot water supply, making them the ultimate choice for powering premium rain shower sets, deep soaking bathtubs, and multiple washbasin outlets simultaneously. By opting for a centralized Elton storage water heater, you can keep the heating unit completely concealed within the ceiling. This hidden installation approach perfectly complements a modern, warm minimalist interior design aesthetic—ensuring your clean lines, pristine tiles, and carefully curated bathroom fixtures remain the undisputed focal point of the space without visual clutter. Why Choose Elton Storage Tanks? Heavy-Duty Stainless Steel The inner tanks are manufactured using premium 1.2mm thick Grade 304 stainless steel, ensuring exceptional durability, hygiene, and long-term resistance to high pressure and water corrosion. Multi-Point Delivery Engineered for high-demand environments. A single storage tank can efficiently supply consistent hot water to your vanity basin, shower kit, and bathtub without sudden pressure or temperature drops. Energy-Efficient Insulation Encased in high-density polyurethane (PU) foam insulation, which drastically reduces thermal heat loss. This keeps water hotter for longer periods, optimizing your daily energy consumption. Uncompromising Safety Fully SIRIM and Suruhanjaya Tenaga , featuring a built-in pressure relief valve (PRV) and dual thermal cut-outs to prevent overheating and guarantee safe, worry-free operation. As an authorised distributor, we have ready stock available in Malaysia—reach out to our BATH2U experts today to help you calculate the exact capacity needed for your requirements and receive a customized quote!
-  Updated: 2026-11-06T04:26:18Z
+  Updated: 2026-12-18T08:22:10Z
   Total Products: 22
 - [EURANO](https://bath2u.com/collections/brand-eurano): Eurano Premium Sanitary Ware & Bathroom Cabinets in Malaysia Recognized for combining practical functionality with sleek aesthetics, Eurano is a highly trusted brand in Malaysia, offering a comprehensive range of sanitary ware, bathroom cabinetry, and kitchen accessories. Dedicated to enhancing the modern home, Eurano provides reliable, high-quality solutions that perfectly balance everyday utility with exceptional value. Whether you are outfitting a compact urban powder room or designing a spacious, warm minimalist bathroom, Eurano’s versatile product lineup fits seamlessly into your vision. From highly durable, water-resistant vanity cabinets to rust-proof stainless steel fixtures and fittings, their designs are specifically engineered to withstand the demanding conditions of Malaysian wet bathrooms while maintaining a pristine, contemporary look. Why Choose Eurano? Moisture-Resistant Cabinetry Engineered specifically for tropical wet environments, Eurano’s bathroom vanity cabinets utilize highly durable, water-resistant materials to prevent warping and ensure long-lasting structural integrity. Rust-Proof Durability Their extensive range of bathroom and kitchen accessories is crafted from high-grade stainless steel, providing superior resistance to rust, corrosion, and daily wear and tear. Contemporary Aesthetics Featuring clean lines, seamless finishes, and smart storage solutions, Eurano products effortlessly complement a modern, warm minimalist interior design aesthetic. Everyday Reliability Focused on user-centric functionality, their sanitary wares and water closets are rigorously designed to deliver consistent, water-efficient performance and easy maintenance for the modern household. As an authorised distributor, we have ready stock available in Malaysia—reach out to our BATH2U experts today to discuss your requirements and receive a customized quote!
   Updated: 2026-11-06T04:26:17Z
@@ -686,7 +686,7 @@ Meta description: Shop LED mirrors in Malaysia for homes, apartments, hotels and
   Updated: 2026-12-10T08:06:17Z
   Total Products: 21
 - [ONEWAVE SOLAR AND WATER FILTER](https://bath2u.com/collections/brand-onewave-solar-and-water-filter): Onewave Premium Solar Water Heaters & Outdoor Water Filters in Malaysia Dedicated to harnessing green energy and delivering absolute water purity, Onewave is a premier provider of advanced solar water heating systems and whole-house outdoor water filters in Malaysia. By combining innovative eco-friendly technology with heavy-duty construction, Onewave ensures your home enjoys a continuous, cost-effective supply of pristine, high-pressure hot and cold water. While installed completely out of sight on your roof or utility yard, Onewave systems are the essential, invisible foundation for any luxurious, warm minimalist interior. Their high-capacity solar heaters effortlessly power premium, high-flow rain shower setups and multiple en-suites simultaneously, while their robust filtration systems guarantee that your carefully curated bathroom and kitchen fixtures are protected from sediment, rust, and damaging impurities. Why Choose Onewave? Eco-Friendly Solar Heating Expertly designed to maximize the absorption of Malaysia’s abundant sunlight, drastically reducing your monthly electricity bills while providing a highly reliable, high-volume hot water supply. Advanced Whole-House Filtration Their multi-stage outdoor water filters utilize high-grade media to aggressively remove chlorine, sediment, rust, and odor, ensuring crystal-clear water flows to every tap and showerhead in your home. Heavy-Duty Weather Resistance Constructed using premium stainless steel and highly durable, UV-resistant materials designed specifically to withstand intense tropical heat and heavy monsoons without degrading. Optimized for Luxury Fixtures Engineered to maintain excellent water pressure and volume across multi-point setups, making them the perfect companion for demanding modern bathroom layouts and deep soaking bathtubs. As an authorised distributor, we have ready stock available in Malaysia—reach out to our BATH2U experts today to discuss your household capacity requirements and receive a customized quote! We provide installation, upgrade and repair services for all OneWave products.
-  Updated: 2026-11-10T05:52:04Z
+  Updated: 2026-12-14T12:18:48Z
   Total Products: 4
 - [MOCHA](https://bath2u.com/collections/brand-mocha): MOCHA Trend-Forward Bathroom Fittings & Modern Tapware in Malaysia Recognized as one of Malaysia’s most dynamic and stylish sanitary fitting brands, Mocha is dedicated to transforming everyday bathrooms into highly functional, modern sanctuaries. By perfectly balancing accessible luxury with robust engineering, Mocha offers a comprehensive portfolio of premium faucets, rain shower systems, and essential bathroom accessories designed for the contemporary homeowner. Whether you are outfitting an edgy, industrial-inspired powder room or creating a serene, warm minimalist master bath, Mocha’s versatile fixtures serve as the ultimate design accents. Renowned for their sleek architectural lines and stunning designer finishes—including sophisticated matte black, brushed gunmetal, and polished chrome—their products effortlessly unify your interior styling while delivering a consistently flawless water experience. Why Choose Mocha? Trend-Forward Aesthetics Offering a striking selection of modern profiles and premium color finishes that instantly elevate the visual appeal of warm minimalist, contemporary, and modern interior layouts. Robust Construction Expertly forged from high-quality brass and premium stainless steel, ensuring their tapware and accessories provide exceptional, long-lasting resistance to rust and tropical humidity. Precision Flow Control All Mocha mixers and faucets are equipped with highly durable internal ceramic disc cartridges, guaranteeing a drip-free lifespan and effortlessly smooth temperature adjustments. Coordinated Collections Designed as complete suites, allowing you to seamlessly match your basin taps, bidet sprays, shower columns, and towel racks for a perfectly cohesive, high-end designer look. As an authorised distributor, we have ready stock available in Malaysia—reach out to our BATH2U experts today to discuss your requirements and receive a customized quote!
   Updated: 2026-12-02T05:06:10Z
@@ -710,10 +710,10 @@ Meta description: Shop LED mirrors in Malaysia for homes, apartments, hotels and
   Updated: 2026-11-06T17:25:50Z
   Total Products: 9
 - [Basin](https://bath2u.com/collections/basin): Premium Washbasins & Designer Bathroom Sinks Upgrade your daily grooming routine with our extensive collection of premium washbasins. Serving as the functional centerpiece of any bathroom, a well-chosen basin harmonizes look and utility. From sleek minimalist vessels to classic undermount designs, our basins are engineered from high-density, stain-resistant vitreous china and fireclay ceramics to deliver high durability and a brilliant, easy-to-clean gloss finish. Basin Buying Guide: Finding the Right Match Selecting the perfect basin requires matching your aesthetic preferences with your countertop layout and tap configuration. Keep these technical factors in mind: Mounting Styles: Choose Counter-top / Vessel Basins to sit proudly on top of your vanity for a bold, modern look. Opt for Under-counter or Drop-in Basins if you prefer a seamless, flush countertop surface that makes wiping away water spills effortless. For tight layouts without a cabinet, a structural Wall-Hung Basin is the perfect space-saving alternative. Tap-Hole Configurations: Check if your preferred basin comes with a pre-drilled tap hole. If it does not, you will need to pair it with an elegant extended tall basin tap mounted to the countertop, or a sleek wall-mounted basin mixer. Overflow System vs. Free-Flowing: Ensure you note whether the basin features an integrated overflow hole. Basins with overflows require a matching slotted basin waste system to safely prevent accidental bathroom flooding. Authorized Premium Brands with Ready Stock Glaze quality and anti-bacterial coatings are critical for long-term sanitation. We are proud to offer authorized distributions and ready stock in Malaysia for these top-tier sanitaryware brands: Alfred Victoria: Highly acclaimed for luxury design-forward statements, featuring artistic matte-finish colored ceramics, thin-rimmed profiles, and stunning geometric counter-top vessel configurations. Sorento, Asher & Docasa: Renowned for precision engineering, bringing heavy-duty vitrified glazing that resists scratches, yellowing, and chemical staining over years of heavy family use. Itto & Felice: Outstanding choices providing excellent architectural variety, from compact cloakroom washbasins to deeply recessed under-mount units optimized for high-traffic commercial or residential setups. Unsure if your chosen tap height matches your basin depth? Avoid the splash! Contact our BATH2U specialists via WhatsApp today. We can help you check dimensions, verify stock availability, and match the perfect basin waste and bottle trap for a hassle-free setup.
-  Updated: 2026-12-10T04:42:25Z
-  Total Products: 207
-- [12.12 Sales](https://bath2u.com/collections/sales-2026): Up to 90% OFF selected Bathroom, Kitchen & Water SolutionsLimited-time offers • While stocks last • Terms & Condition Applied
-  Updated: 2026-12-10T04:29:41Z
+  Updated: 2026-12-16T08:11:41Z
+  Total Products: 208
+- [Year End Sales](https://bath2u.com/collections/sales-2026): Up to 90% OFF selected Bathroom, Kitchen & Water SolutionsLimited-time offers • While stocks last • Terms & Condition Applied
+  Updated: 2026-12-16T07:30:16Z
   Total Products: 41
 - [Inset Basin](https://bath2u.com/collections/inset-basin): Inset Basin
   Updated: 2026-11-06T04:26:21Z
@@ -854,7 +854,7 @@ Meta description: Shop LED mirrors in Malaysia for homes, apartments, hotels and
   Updated: 2026-11-06T04:26:29Z
   Total Products: 0
 - [Shipping - Large](https://bath2u.com/collections/shipping-large)
-  Updated: 2026-11-25T08:27:02Z
+  Updated: 2026-12-13T12:10:57Z
   Total Products: 40
 - [Shipping - Small](https://bath2u.com/collections/shipping-small)
   Updated: 2026-11-11T02:03:34Z
@@ -869,8 +869,8 @@ Meta description: Shop LED mirrors in Malaysia for homes, apartments, hotels and
   Updated: 2026-11-11T02:07:11Z
   Total Products: 9
 - [BATH2U BLACK FRIDAY SALES](https://bath2u.com/collections/black-friday-sales): BATH2U BLACK FRIDAY IS HERE 🖤 Score up to 50% OFF on selected top brands, PLUS enjoy an EXTRA 10% OFF automatically at checkout! 🛒✨ Don't sleep on these deals—tap the link in bio to shop now before your favorites  out. T&Cs apply. Valid on selected brands only.
-  Updated: 2026-12-10T08:06:23Z
-  Total Products: 965
+  Updated: 2026-12-17T12:09:39Z
+  Total Products: 966
 
 ## Blogs
 
