@@ -7,12 +7,12 @@
 - Created At: 2026-09-02T13:56:49Z
 - Contact Email: info@creativetopsinc.com
 - Contact Phone: 888-702-8281
-- Updated At: 2026-12-12T01:15:40.712Z
+- Updated At: 2026-12-20T00:54:29.952Z
 
 ## Products
 
 - [Tiseco Togo Double-Sided Placemats, Set of 4](https://creative-tops-home.myshopify.com/products/togo-double-sided-placemat-rectangular): Tiseco Togo rectangular placemats in faux leather, double sided, 13 x 18 in, set of 4. Waterproof and wipe clean. Designed in Belgium. Eight colours.
-  Updated: 2026-12-10T08:59:51Z
+  Updated: 2026-12-17T18:52:58Z
   Vendor: Tiseco
   Product Type: Placemats
   Availability: Available
@@ -50,7 +50,7 @@
     Image: https://cdn.shopify.com/s/files/1/0852/3173/0930/files/ZZ0435_CARAMEL.png?v=1790185829
     Price: $72.00 USD
 - [Tiseco Togo Double-Sided Oval Placemats, Set of 4](https://creative-tops-home.myshopify.com/products/togo-double-sided-placemat-oval): Tiseco Togo oval placemats in faux leather, double sided, 13 x 18 in, set of 4. Waterproof, stain repellent, wipe clean. Designed in Belgium. Eight colours.
-  Updated: 2026-11-06T01:46:11Z
+  Updated: 2026-12-17T18:52:58Z
   Vendor: Tiseco
   Product Type: Placemats
   Availability: Available
@@ -88,7 +88,7 @@
     Image: https://cdn.shopify.com/s/files/1/0852/3173/0930/files/ZZ0436CARAMEL.jpg?v=1790185819
     Price: $72.00 USD
 - [Tiseco Arbin Woven Vegan Leather Placemats, Set of 4](https://creative-tops-home.myshopify.com/products/arbin-woven-vegan-leather-placemat-rectangular): Tiseco Arbin textured vegan leather placemats with a woven grain, 13 x 18 in, set of 4. Waterproof and wipe clean. Designed in Belgium. Four colours.
-  Updated: 2026-12-10T08:59:31Z
+  Updated: 2026-12-17T18:52:59Z
   Vendor: Tiseco
   Product Type: Placemats
   Availability: Available
@@ -110,7 +110,7 @@
     Image: https://cdn.shopify.com/s/files/1/0852/3173/0930/files/ZZ0590_TAUPE.jpg?v=1790185789
     Price: $72.00 USD
 - [Tiseco Purus Antibacterial Placemats, Set of 4](https://creative-tops-home.myshopify.com/products/purus-microban-antibacterial-placemat-rectangular): Tiseco Purus rectangular placemats with Microban antibacterial protection, 13 x 18 in, set of 4. Phthalate free, made for family tables. Designed in Belgium.
-  Updated: 2026-12-10T08:59:46Z
+  Updated: 2026-12-17T18:52:59Z
   Vendor: Tiseco
   Product Type: Placemats
   Availability: Available
@@ -136,7 +136,7 @@
     Image: https://cdn.shopify.com/s/files/1/0852/3173/0930/files/ZZ0625_SAND.jpg?v=1790185762
     Price: $48.00 USD
 - [Tiseco Purus Antibacterial Oval Placemats, Set of 4](https://creative-tops-home.myshopify.com/products/purus-microban-antibacterial-placemat-oval): Tiseco Purus oval placemats with Microban antibacterial protection, 13 x 18 in, set of 4. Phthalate free and easy to clean. Designed in Belgium.
-  Updated: 2026-11-06T01:46:13Z
+  Updated: 2026-12-17T18:52:59Z
   Vendor: Tiseco
   Product Type: Placemats
   Availability: Available
@@ -162,7 +162,7 @@
     Image: https://cdn.shopify.com/s/files/1/0852/3173/0930/files/ZZ0626SAND.png?v=1790185751
     Price: $48.00 USD
 - [Tiseco Trudo Vegan Leather Placemats, Set of 4](https://creative-tops-home.myshopify.com/products/trudo-stitched-vegan-leather-placemat-rectangular): Tiseco Trudo stitched vegan leather placemats, 13 x 18 in, set of 4. Double sided, waterproof and wipe clean. Designed in Belgium. Six colours.
-  Updated: 2026-11-06T01:46:14Z
+  Updated: 2026-12-17T18:53:00Z
   Vendor: Tiseco
   Product Type: Placemats
   Availability: Available
@@ -192,7 +192,7 @@
     Image: https://cdn.shopify.com/s/files/1/0852/3173/0930/files/ZZ0602_TAUPE.jpg?v=1790185562
     Price: $72.00 USD
 - [Tiseco Silo Cotton Oven Mitts, Left & Right Pair](https://creative-tops-home.myshopify.com/products/silo-oven-gloves-set-of-2): Tiseco Silo cotton oven mitts with silicone grip, sold as a left and right pair. Heat resistant, with hanging loop. Designed in Belgium. Five colours.
-  Updated: 2026-11-06T01:46:12Z
+  Updated: 2026-12-17T18:53:00Z
   Vendor: Tiseco
   Product Type: Oven Mitts
   Availability: Available
@@ -218,7 +218,7 @@
     Image: https://cdn.shopify.com/s/files/1/0852/3173/0930/files/ZZ0630TERRACOTTA.jpg?v=1790185536
     Price: $35.00 USD
 - [Tiseco Silo Cotton Pot Holders, Set of 2](https://creative-tops-home.myshopify.com/products/silo-grippers-set-of-2): Tiseco Silo cotton pot holders with silicone grip panel, 5.5 x 8.5 in, set of 2. Heat resistant, with hanging loops. Designed in Belgium. Five colours.
-  Updated: 2026-11-06T01:46:36Z
+  Updated: 2026-12-17T18:53:00Z
   Vendor: Tiseco
   Product Type: Pot Holders
   Availability: Available
@@ -244,7 +244,7 @@
     Image: https://cdn.shopify.com/s/files/1/0852/3173/0930/files/ZZ0629TERRACOTTA.jpg?v=1790185538
     Price: $25.00 USD
 - [Tiseco Silo Cotton Kitchen Towels, Set of 2](https://creative-tops-home.myshopify.com/products/silo-kitchen-towels-set-of-2): Tiseco Silo 100% cotton kitchen towels, 15.7 x 23.6 in, set of 2. Absorbent from the first wash, with hanging loops. Designed in Belgium. Five colours.
-  Updated: 2026-11-06T01:46:36Z
+  Updated: 2026-12-17T18:53:00Z
   Vendor: Tiseco
   Product Type: Kitchen Towels
   Availability: Available
@@ -270,7 +270,7 @@
     Image: https://cdn.shopify.com/s/files/1/0852/3173/0930/files/ZZ0631TERRACOTTA.jpg?v=1790185454
     Price: $18.00 USD
 - [Tiseco Silo Silicone Kitchen Sponges, Set of 2](https://creative-tops-home.myshopify.com/products/silo-reusable-silicone-kitchen-sponges-set-of-2): Tiseco Silo reusable silicone sponges, set of 2. Scratch free on glass and non-stick, no sour smell, dishwasher safe. Designed in Belgium. Five colours.
-  Updated: 2026-11-06T01:46:37Z
+  Updated: 2026-12-17T18:53:01Z
   Vendor: Tiseco
   Product Type: Cleaning Sponges
   Availability: Available
@@ -296,7 +296,7 @@
     Image: https://cdn.shopify.com/s/files/1/0852/3173/0930/files/ZZ0633TERRACOTTA.jpg?v=1790185439
     Price: $6.00 USD
 - [Tiseco Velmar Quilted Cotton Apron](https://creative-tops-home.myshopify.com/products/velmar-quilted-apron): Tiseco Velmar diamond-quilted apron in 80% cotton velour rib, 27.5 x 33.5 in, with adjustable neck strap and front pocket. Designed in Belgium. Three colours.
-  Updated: 2026-12-10T09:17:45Z
+  Updated: 2026-12-17T18:53:01Z
   Vendor: Tiseco
   Product Type: Aprons
   Availability: Available
@@ -314,7 +314,7 @@
     Image: https://cdn.shopify.com/s/files/1/0852/3173/0930/files/9677TAUPE.jpg?v=1790185420
     Price: $40.00 USD
 - [Tiseco Velmar Quilted Oven Mitts, Set of 2](https://creative-tops-home.myshopify.com/products/velmar-quilted-oven-gloves-set-of-2): Tiseco Velmar quilted oven mitts in cotton velour rib with silicone grip, 13 in long, set of 2. Heat resistant, designed in Belgium. Three colours.
-  Updated: 2026-11-06T01:46:36Z
+  Updated: 2026-12-17T18:53:01Z
   Vendor: Tiseco
   Product Type: Oven Mitts
   Availability: Available
@@ -332,7 +332,7 @@
     Image: https://cdn.shopify.com/s/files/1/0852/3173/0930/files/9679TAUPE.jpg?v=1790185421
     Price: $40.00 USD
 - [Tiseco Velmar Quilted Pot Holders, Set of 2](https://creative-tops-home.myshopify.com/products/velmar-quilted-grippers-set-of-2): Tiseco Velmar quilted pot holders in cotton velour rib with silicone grip, 5.5 x 7 in, set of 2. Heat resistant, designed in Belgium. Three colours.
-  Updated: 2026-11-05T13:46:38Z
+  Updated: 2026-12-17T18:53:02Z
   Vendor: Tiseco
   Product Type: Pot Holders
   Availability: Available
@@ -350,35 +350,35 @@
     Image: https://cdn.shopify.com/s/files/1/0852/3173/0930/files/9680TAUPE.jpg?v=1790185420
     Price: $35.00 USD
 - [Amalfi Glass Espresso Mugs, Set of 6](https://creative-tops-home.myshopify.com/products/duralex-amalfi-espresso-mug-set-of-6): Amalfi espresso mugs in clear tempered glass, 6 oz, set of 6. A sculpted design made in France, for espresso, cortado or tea.
-  Updated: 2026-11-13T07:59:47Z
+  Updated: 2026-12-17T18:53:02Z
   Vendor: Duralex
   Product Type: Mugs
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0852/3173/0930/files/4001A.jpg?v=1789993920
   Price: $36.00 USD
 - [Caprice Glass Espresso Mugs, Set of 6](https://creative-tops-home.myshopify.com/products/caprice-espresso-mug): Caprice espresso mugs in clear tempered glass, 3 oz, set of 6. Stackable and dishwasher safe, made in France for the daily espresso. Final .
-  Updated: 2026-11-13T07:59:45Z
+  Updated: 2026-12-17T18:53:02Z
   Vendor: Duralex
   Product Type: Mugs
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0852/3173/0930/files/4026A.jpg?v=1789993928
   Price: $30.00 USD
 - [Cosy Large Glass Mugs 11.75 oz, Set of 6](https://creative-tops-home.myshopify.com/products/cosy-mug): Cosy large mugs in clear tempered glass, 11.75 oz, set of 6. Made in France, microwave safe, for lattes, tea and hot chocolate. Final .
-  Updated: 2026-11-13T07:59:50Z
+  Updated: 2026-12-17T18:53:02Z
   Vendor: Duralex
   Product Type: Mugs
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0852/3173/0930/files/4029A.jpg?v=1789993934
   Price: $50.00 USD
 - [Lys Clear Glass Mugs 10.38 oz, Set of 6](https://creative-tops-home.myshopify.com/products/duralex-lys-clear-stackable-mug-10-ounce-set-of-6): Lys stackable mugs in clear tempered glass, 10.375 oz, set of 6. Made in France, microwave safe, for coffee, tea and hot chocolate.
-  Updated: 2026-11-13T07:59:45Z
+  Updated: 2026-12-17T18:53:03Z
   Vendor: Duralex
   Product Type: Mugs
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0852/3173/0930/files/4018A.jpg?v=1789993940
   Price: $45.00 USD
 - [Empilable Stackable Glass Tumblers, Set of 6](https://creative-tops-home.myshopify.com/products/duralex-empilable-stackable-tumblers-set-of-6): Empilable clear tempered glass tumblers, 5.375 or 6.75 oz, set of 6. A fluted base that stacks neatly, made in France for small kitchens.
-  Updated: 2026-11-13T07:59:46Z
+  Updated: 2026-12-17T18:53:03Z
   Vendor: Duralex
   Product Type: Tumblers
   Availability: Available
@@ -392,7 +392,7 @@
     Image: https://cdn.shopify.com/s/files/1/0852/3173/0930/files/1014A.jpg?v=1789993947
     Price: $24.00 USD
 - [Le Gigogne Glass Tumblers, Set of 6](https://creative-tops-home.myshopify.com/products/duralex-le-gigogne-tumbler-set-of-6): Le Gigogne clear tempered glass tumblers, 3 to 12.125 oz, set of 6. Gigogne means nested: they stack neatly. Made in France.
-  Updated: 2026-11-13T07:59:45Z
+  Updated: 2026-12-17T18:53:03Z
   Vendor: Duralex
   Product Type: Tumblers
   Availability: Available
@@ -414,14 +414,14 @@
     Image: https://cdn.shopify.com/s/files/1/0852/3173/0930/files/unpacked_gigogne_tumbler_36cl_uncoloured_1.jpg?v=1789993956
     Price: $36.00 USD
 - [Le Gigogne Glass Mugs, Set of 6](https://creative-tops-home.myshopify.com/products/gigogne-mug): Le Gigogne clear tempered glass mugs, 7.375 oz, set of 6. Stackable and microwave safe, made in France for coffee, tea and espresso.
-  Updated: 2026-11-13T07:59:48Z
+  Updated: 2026-12-17T18:53:04Z
   Vendor: Duralex
   Product Type: Mugs
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0852/3173/0930/files/4006A.jpg?v=1789993964
   Price: $36.00 USD
 - [Le Picardie Clear Glass Tumblers, Set of 6](https://creative-tops-home.myshopify.com/products/duralex-le-picardie-clear-tumbler): Le Picardie, the original French tumbler since 1954, in clear tempered glass. Nine sizes from 3 to 19.5 oz, set of 6, made in France.
-  Updated: 2026-11-13T07:59:47Z
+  Updated: 2026-12-17T18:53:04Z
   Vendor: Duralex
   Product Type: Tumblers
   Availability: Available
@@ -463,7 +463,7 @@
     Image: https://cdn.shopify.com/s/files/1/0852/3173/0930/files/1085ATB6_unpacked_picardie_tumbler_58cl_uncoloured_front_b06.png?v=1789993976
     Price: $65.00 USD
 - [Le Picardie Marine Glass Tumblers, Set of 6](https://creative-tops-home.myshopify.com/products/duralex-le-picardie-tumbler-marine-set-of-6): Le Picardie tumblers in marine blue tempered glass, 6.75 to 12.125 oz, set of 6. Made in France, a coastal colour for hot or cold drinks.
-  Updated: 2026-11-13T07:59:45Z
+  Updated: 2026-12-17T18:53:04Z
   Vendor: Duralex
   Product Type: Tumblers
   Availability: Available
@@ -485,14 +485,14 @@
     Image: https://cdn.shopify.com/s/files/1/0852/3173/0930/files/1026B_db1bb23e-1b1d-4d9a-b767-434c740a2907.jpg?v=1789993993
     Price: $30.00 USD
 - [Le Picardie Turquoise Glass Tumblers, Set of 6](https://creative-tops-home.myshopify.com/products/le-picardie-r-turquoise-glass-tumbler-set-of-6): Le Picardie tumblers in turquoise tempered glass, 8.375 oz, set of 6. Made in France, a bright colour for summer tables and cocktails.
-  Updated: 2026-11-13T07:54:51Z
+  Updated: 2026-12-17T18:53:05Z
   Vendor: Duralex
   Product Type: Tumblers
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0852/3173/0930/files/1027Q_unpacked_picardie_tumbler_25cl_turquoise_4.jpg?v=1789994006
   Price: $32.00 USD
 - [Le Picardie Black Glass Tumblers, Set of 6](https://creative-tops-home.myshopify.com/products/le-picardie-r-black-glass-tumbler-set-of-6): Limited edition Le Picardie tumblers in black tempered glass, 3 or 8.375 oz, set of 6. Made in France, for espresso, cocktails and cold brew.
-  Updated: 2026-11-13T07:59:47Z
+  Updated: 2026-12-17T18:53:05Z
   Vendor: Duralex
   Product Type: Tumblers
   Availability: Available
@@ -506,14 +506,14 @@
     Image: https://cdn.shopify.com/s/files/1/0852/3173/0930/files/1027K_unpacked_picardie_tumbler_25cl_black_3.jpg?v=1789994023
     Price: $50.00 USD
 - [Lys Marine Glass Mugs 10.38 oz, Set of 6](https://creative-tops-home.myshopify.com/products/lys-marine-stackable-glass-mug-10-38-oz-set-of-6): Lys stackable mugs in marine blue tempered glass, 10.375 oz, set of 6. Made in France, microwave safe, for coffee, tea and hot chocolate.
-  Updated: 2026-11-13T07:59:45Z
+  Updated: 2026-12-17T18:53:06Z
   Vendor: Duralex
   Product Type: Mugs
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0852/3173/0930/files/4018B_unpacked_louise_mug_31cl_marine.jpg?v=1789994031
   Price: $45.00 USD
 - [Prisme Clear Glass Tumblers, Set of 6](https://creative-tops-home.myshopify.com/products/prisme-clear-tumbler-set-of-6): Prisme clear tempered glass tumblers with an embossed chequered pattern, 7.375 to 16.875 oz, set of 6. Made in France, dishwasher safe.
-  Updated: 2026-11-13T07:54:51Z
+  Updated: 2026-12-17T18:53:06Z
   Vendor: Duralex
   Product Type: Tumblers
   Availability: Available
@@ -535,7 +535,7 @@
     Image: https://cdn.shopify.com/s/files/1/0852/3173/0930/files/1062A.jpg?v=1789994048
     Price: $49.00 USD
 - [Prisme Marine Glass Tumblers, Set of 4 or 6](https://creative-tops-home.myshopify.com/products/prisme-marine-tumbler): Prisme tumblers in marine blue tempered glass with an embossed chequered pattern, 5.625 to 9.25 oz. Made in France for juice and cocktails.
-  Updated: 2026-11-13T07:54:50Z
+  Updated: 2026-12-17T18:53:06Z
   Vendor: Duralex
   Product Type: Tumblers
   Availability: Available
@@ -557,7 +557,7 @@
     Image: https://cdn.shopify.com/s/files/1/0852/3173/0930/files/1033B.jpg?v=1789994058
     Price: $34.00 USD
 - [Unie Glass Tumblers, Set of 6](https://creative-tops-home.myshopify.com/products/duralex-unie-tumbler-set-of-6): Unie clear tempered glass tumblers in five sizes, 6.75 to 18.875 oz, set of 6. A simple classic made in France for water, beer and cocktails.
-  Updated: 2026-11-13T07:59:46Z
+  Updated: 2026-12-17T18:53:07Z
   Vendor: Duralex
   Product Type: Tumblers
   Availability: Available
@@ -583,7 +583,7 @@
     Image: https://cdn.shopify.com/s/files/1/0852/3173/0930/files/1045A_04718f7d-1605-4d91-b7b1-44d4b847eae5.jpg?v=1789994068
     Price: $52.00 USD
 - [Provence Glass Tumblers, Set of 6](https://creative-tops-home.myshopify.com/products/provence-tumbler): Provence clear tempered glass tumblers in five sizes, 3 to 8.375 oz, set of 6. A pattern inspired by Provençal fabrics, made in France.
-  Updated: 2026-11-13T07:59:46Z
+  Updated: 2026-12-17T18:53:07Z
   Vendor: Duralex
   Product Type: Tumblers
   Availability: Available
@@ -609,7 +609,7 @@
     Image: https://cdn.shopify.com/s/files/1/0852/3173/0930/files/1040A.jpg?v=1789994078
     Price: $26.00 USD
 - [Amalfi Glass Tumblers, Set of 4](https://creative-tops-home.myshopify.com/products/duralex-amalfi-tumbler-set-of-4): Amalfi clear tempered glass tumblers in five sizes, 2.25 to 6.75 oz, set of 4. A sculpted design made in France, from espresso to juice.
-  Updated: 2026-11-13T07:59:47Z
+  Updated: 2026-12-17T18:53:07Z
   Vendor: Duralex
   Product Type: Tumblers
   Availability: Available
@@ -635,7 +635,7 @@
     Image: https://cdn.shopify.com/s/files/1/0852/3173/0930/files/1005A.jpg?v=1789994089
     Price: $17.00 USD
 - [Le Picardie Grey Glass Tumblers, Set of 6](https://creative-tops-home.myshopify.com/products/duralex-le-picardie-grey-tumbler-set-of-6): Le Picardie tumblers in smoke grey tempered glass, 8.375 to 12.125 oz, set of 6. Colour is in the glass itself. Made in France.
-  Updated: 2026-11-13T07:59:44Z
+  Updated: 2026-12-17T18:53:08Z
   Vendor: Duralex
   Product Type: Tumblers
   Availability: Available
@@ -653,7 +653,7 @@
     Image: https://cdn.shopify.com/s/files/1/0852/3173/0930/files/1029H.jpg?v=1789994106
     Price: $42.00 USD
 - [Le Picardie Green Glass Tumblers, Set of 6](https://creative-tops-home.myshopify.com/products/duralex-le-picardie-green-tumbler-set-of-6): Le Picardie tumblers in green tempered glass, 8.375 or 10.375 oz, set of 6. Made in France, stackable and suited to hot or cold drinks.
-  Updated: 2026-11-13T07:59:45Z
+  Updated: 2026-12-17T18:53:08Z
   Vendor: Duralex
   Product Type: Tumblers
   Availability: Available
@@ -667,7 +667,7 @@
     Image: https://cdn.shopify.com/s/files/1/0852/3173/0930/files/1028G.jpg?v=1789994122
     Price: $38.00 USD
 - [Lys Clear Glass Tumblers, Set of 4 or 6](https://creative-tops-home.myshopify.com/products/lys-clear-tumbler): Lys clear tempered glass tumblers in 5.375, 7 and 9.375 oz. Flared, stackable and made in France, an easy everyday glass for any table.
-  Updated: 2026-11-13T07:59:46Z
+  Updated: 2026-12-17T18:53:09Z
   Vendor: Duralex
   Product Type: Tumblers
   Availability: Available
@@ -689,7 +689,7 @@
     Image: https://cdn.shopify.com/s/files/1/0852/3173/0930/files/1012A.jpg?v=1789994132
     Price: $40.00 USD
 - [Le Picardie 18-Piece Glass Drinkware Set](https://creative-tops-home.myshopify.com/products/duralex-le-picardie-18-piece-drinkware-set): Le Picardie 18-piece set in clear, amber and marine tempered glass, three tumbler sizes. Made in France, a complete start for any table.
-  Updated: 2026-11-13T07:59:47Z
+  Updated: 2026-12-17T18:53:09Z
   Vendor: Duralex
   Product Type: Tumblers
   Availability: Available
@@ -707,28 +707,28 @@
     Image: https://cdn.shopify.com/s/files/1/0852/3173/0930/files/3550190504873_02.jpg?v=1789994169
     Price: $100.00 USD
 - [Le Picardie Blush Pink Glass Tumblers, Set of 4](https://creative-tops-home.myshopify.com/products/duralex-le-picardie-blush-pink-tumbler-set-of-4): Le Picardie tumblers in blush pink tempered glass, 8.375 oz, set of 4. Made in France, a soft colour for brunch tables and everyday use.
-  Updated: 2026-11-13T07:59:45Z
+  Updated: 2026-12-17T18:53:09Z
   Vendor: Duralex
   Product Type: Tumblers
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0852/3173/0930/files/1027E.jpg?v=1789994177
   Price: $22.00 USD
 - [Le Picardie Plum Glass Tumblers, Set of 4](https://creative-tops-home.myshopify.com/products/le-picardie-r-plum-tumbler-set-of-4): Le Picardie tumblers in deep plum tempered glass, 8.375 oz, set of 4. The iconic French faceted glass, made in France, for hot or cold drinks.
-  Updated: 2026-11-13T07:59:45Z
+  Updated: 2026-12-17T18:53:09Z
   Vendor: Duralex
   Product Type: Tumblers
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0852/3173/0930/files/1027J_800x1000_c23198aa-303d-41f7-969b-8b19b82a9575.jpg?v=1789994184
   Price: $22.00 USD
 - [Lys Sepia Glass Tumblers 7 oz, Set of 6](https://creative-tops-home.myshopify.com/products/lys-sepia-tumbler): Lys tumblers in warm sepia tempered glass, 7 oz, set of 6. Stackable and made in France, a soft neutral for earthy table settings.
-  Updated: 2026-11-13T07:59:49Z
+  Updated: 2026-12-17T18:53:10Z
   Vendor: Duralex
   Product Type: Tumblers
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0852/3173/0930/files/1011C.jpg?v=1789994192
   Price: $25.00 USD
 - [Lys Amber Glass Tumblers, Set of 4 or 6](https://creative-tops-home.myshopify.com/products/lys-amber-tumbler): Lys amber tempered glass tumblers in three sizes, from 5.375 to 9.375 oz. Stackable, chip resistant and made in France for warm-toned tables.
-  Updated: 2026-11-13T07:59:46Z
+  Updated: 2026-12-17T18:53:10Z
   Vendor: Duralex
   Product Type: Tumblers
   Availability: Available
@@ -746,28 +746,28 @@
     Image: https://cdn.shopify.com/s/files/1/0852/3173/0930/files/1011D.jpg?v=1789994199
     Price: $29.00 USD
 - [Lys Sapphire Glass Tumblers 7 oz, Set of 6](https://creative-tops-home.myshopify.com/products/lys-sapphire-tumbler-7-oz-set-of-6): Lys tumblers in sapphire blue tempered glass, 7 oz, set of 6. A flared, stackable shape made in France for everyday drinks and table settings.
-  Updated: 2026-11-13T07:59:47Z
+  Updated: 2026-12-17T18:53:10Z
   Vendor: Duralex
   Product Type: Tumblers
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0852/3173/0930/files/1011F.jpg?v=1789994207
   Price: $30.00 USD
 - [Picardie 80th Anniversary Glass Tumblers, Set of 4](https://creative-tops-home.myshopify.com/products/le-picardie-r-plum-glass-tumbler-set-of-4-copy): Le Picardie 80th anniversary edition in clear tempered glass, 8.375 oz, set of 4. The original French tumbler, made in France since 1954.
-  Updated: 2026-11-13T07:59:45Z
+  Updated: 2026-12-17T18:53:11Z
   Vendor: Duralex
   Product Type: Tumblers
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0852/3173/0930/files/DURALEX80ANSPACK4-FLEXREALISATION-3_1.jpg?v=1789994216
   Price: $25.00 USD
 - [Le Gigogne Black Glass Tumblers 3 oz, Set of 6](https://creative-tops-home.myshopify.com/products/le-gigogne-r-black-glass-tumbler-set-of-6): Limited edition Le Gigogne tumblers in black tempered glass, 3 oz, set of 6. Stackable, made in France, ideal for espresso and cocktails.
-  Updated: 2026-11-13T07:59:45Z
+  Updated: 2026-12-17T18:53:11Z
   Vendor: Duralex
   Product Type: Tumblers
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0852/3173/0930/files/1015K_unpacked_gigogne_tumbler_9cl_black__3.jpg?v=1789994240
   Price: $27.00 USD
 - [Coastal Table Set | Marine Blue Picardie Tumblers & Placemat](https://creative-tops-home.myshopify.com/products/coastal-table): Le Picardie Marine blue tumblers in four sizes with a double-sided Togo placemat in Bluestone or Blue. Tempered, stackable glass and a wipe-clean mat.
-  Updated: 2026-11-10T22:09:57Z
+  Updated: 2026-12-17T18:53:12Z
   Vendor: Creative Tops Home
   Product Type: Gift Set
   Availability: Available
@@ -797,7 +797,7 @@
     Availability: Available
     Price: $102.00 USD
 - [Warm Neutrals Dinner Set | Amber Glasses & Vegan Leather Mat](https://creative-tops-home.myshopify.com/products/warm-neutrals-dinner): Duralex Lys amber tumblers with a stitched Trudo vegan leather placemat in six warm neutrals. Dishwasher-safe glass and a wipe-clean, double-sided mat.
-  Updated: 2026-11-10T21:28:46Z
+  Updated: 2026-12-17T18:53:12Z
   Vendor: Creative Tops Home
   Product Type: Gift Set
   Availability: Available
@@ -857,7 +857,7 @@
     Availability: Available
     Price: $101.00 USD
 - [Noir Limited Edition | Black Duralex Glasses & Woven Placemat](https://creative-tops-home.myshopify.com/products/noir-limited-edition): Limited-edition black Le Picardie and Le Gigogne tumblers by Duralex, made in France, with a textured Arbin vegan leather placemat. Colour that never fades.
-  Updated: 2026-11-10T21:28:51Z
+  Updated: 2026-12-17T18:53:12Z
   Vendor: Creative Tops Home
   Product Type: Gift Set
   Availability: Available
@@ -887,7 +887,7 @@
     Availability: Available
     Price: $149.00 USD
 - [Coffee Morning Set | Glass Espresso Mugs & Oval Placemat](https://creative-tops-home.myshopify.com/products/coffee-morning): Six tempered glass espresso mugs with a Microban-treated oval Purus placemat in five café neutrals. Microwave, dishwasher and freezer safe.
-  Updated: 2026-11-10T21:50:37Z
+  Updated: 2026-12-17T18:53:13Z
   Vendor: Creative Tops Home
   Product Type: Gift Set
   Availability: Available
@@ -908,7 +908,7 @@
     Availability: Available
     Price: $84.00 USD
 - [Green Kitchen Kit | Picardie Tumblers & Silo Textiles](https://creative-tops-home.myshopify.com/products/green-kitchen-kit): Six Le Picardie green tumblers plus Silo oven gloves, grippers, towels and silicone sponges in matching Green Tea. A complete kitchen refresh or housewarming gift.
-  Updated: 2026-11-10T21:28:46Z
+  Updated: 2026-12-17T18:53:13Z
   Vendor: Creative Tops Home
   Product Type: Gift Set
   Availability: Available
@@ -923,97 +923,97 @@
 ## Collections
 
 - [Home page](https://creative-tops-home.myshopify.com/collections/frontpage)
-  Updated: 2026-10-07T12:41:52Z
+  Updated: 2026-12-16T19:42:56Z
   Total Products: 1
 - [Duralex](https://creative-tops-home.myshopify.com/collections/duralex): Duralex tempered glass tumblers and mugs, made in France since 1945. Le Picardie, Gigogne, Lys and more, curated for everyday tables. Free US shipping.
-  Updated: 2026-10-29T12:06:55Z
+  Updated: 2026-12-16T19:42:56Z
   Total Products: 28
 - [Tiseco](https://creative-tops-home.myshopify.com/collections/tiseco): Tiseco home textiles from Belgium, since 1946: vegan leather placemats, cotton kitchen towels, oven mitts and aprons. OEKO-TEX . Free US shipping.
-  Updated: 2026-10-29T12:06:59Z
+  Updated: 2026-12-16T19:42:56Z
   Total Products: 13
 - [Kitchen](https://creative-tops-home.myshopify.com/collections/kitchen): Cotton kitchen towels, quilted oven mitts, pot holders, aprons and silicone sponges designed in Belgium. Built for daily cooking. Free US shipping over $150.
-  Updated: 2026-11-05T13:46:43Z
+  Updated: 2026-12-16T19:42:56Z
   Total Products: 7
 - [New in](https://creative-tops-home.myshopify.com/collections/new-in): The latest additions to Creative Tops Home: limited edition glass tumblers, new colors and table essentials. Free US shipping over $150.
-  Updated: 2026-11-10T10:35:30Z
+  Updated: 2026-12-16T19:42:56Z
   Total Products: 46
 - [Gifting & Sets](https://creative-tops-home.myshopify.com/collections/gifting-sets): Ready-to-give sets of glass tumblers, mugs and table textiles. Thoughtful gifts for hosts, coffee lovers and new homes. Free US shipping over $150.
-  Updated: 2026-11-10T10:35:30Z
+  Updated: 2026-12-16T19:42:56Z
   Total Products: 5
 - [Gigogne](https://creative-tops-home.myshopify.com/collections/gigogne): The Gigogne collection: stackable tempered glass tumblers and mugs, from 3 oz espresso glasses to 12 oz tumblers. Made in France.
-  Updated: 2026-10-29T12:06:58Z
+  Updated: 2026-12-16T19:42:56Z
   Total Products: 3
 - [Tumblers](https://creative-tops-home.myshopify.com/collections/tumblers): Tempered glass tumblers and drinking glasses in clear and color, from 3 oz to 19.5 oz. Stackable, chip resistant and dishwasher safe.
-  Updated: 2026-10-29T12:07:00Z
+  Updated: 2026-12-16T19:42:56Z
   Total Products: 25
 - [Mugs](https://creative-tops-home.myshopify.com/collections/mugs): Tempered glass mugs and espresso cups for coffee, tea and hot chocolate. Stackable, microwave and dishwasher safe, made in France.
-  Updated: 2026-10-29T12:06:58Z
+  Updated: 2026-12-16T19:42:56Z
   Total Products: 7
 - [Storage Containers](https://creative-tops-home.myshopify.com/collections/storage-containers): Leakproof tempered glass food storage containers with locking lids. Microwave and dishwasher safe, for lunches, leftovers and meal prep.
-  Updated: 2026-10-29T12:06:59Z
+  Updated: 2026-12-16T19:42:56Z
   Total Products: 2
 - [Pot Holders](https://creative-tops-home.myshopify.com/collections/pot-holders): Cotton and quilted pot holders with silicone grip, set of 2. Compact, heat resistant and ready to hang by the stove. Designed in Belgium.
-  Updated: 2026-11-05T13:46:43Z
+  Updated: 2026-12-16T19:42:56Z
   Total Products: 2
 - [Placemats](https://creative-tops-home.myshopify.com/collections/placemats-1): Placemats in vegan leather, faux leather and antibacterial weaves. Rectangular and oval, 13 x 18 in, waterproof and wipe clean.
-  Updated: 2026-10-29T12:06:59Z
+  Updated: 2026-12-16T19:42:56Z
   Total Products: 6
 - [Oven Mitts](https://creative-tops-home.myshopify.com/collections/oven-mitts): Cotton and quilted oven mitts with silicone grip, sold in pairs. Heat resistant with hanging loops, designed in Belgium. Several colors.
-  Updated: 2026-11-05T13:46:43Z
+  Updated: 2026-12-16T19:42:56Z
   Total Products: 2
 - [Kitchen Towels](https://creative-tops-home.myshopify.com/collections/kitchen-towels): 100% cotton kitchen towels, set of 2, absorbent from the first wash with hanging loops. Designed in Belgium in easy-to-match colors.
-  Updated: 2026-11-05T13:46:43Z
+  Updated: 2026-12-16T19:42:56Z
   Total Products: 1
 - [Cleaning Sponges](https://creative-tops-home.myshopify.com/collections/cleaning-sponges): Reusable silicone kitchen sponges that clean without scratching glass or non-stick pans. No sour smell, dishwasher safe, designed in Belgium.
-  Updated: 2026-11-05T13:46:43Z
+  Updated: 2026-12-16T19:42:56Z
   Total Products: 1
 - [Aprons](https://creative-tops-home.myshopify.com/collections/aprons): Quilted cotton kitchen aprons with adjustable neck strap and front pocket, designed in Belgium. Soft, structured and built for daily cooking. Free US shipping.
-  Updated: 2026-11-05T13:46:43Z
+  Updated: 2026-12-16T19:42:56Z
   Total Products: 1
 - [Bestsellers](https://creative-tops-home.myshopify.com/collections/bestsellers): Our most loved pieces: French glass tumblers, stackable mugs and everyday table essentials. Free US shipping over $150 and easy 30-day returns.
-  Updated: 2026-11-10T10:35:30Z
+  Updated: 2026-12-16T19:42:56Z
   Total Products: 46
 - [Glassware](https://creative-tops-home.myshopify.com/collections/glassware): French tempered glass tumblers and mugs, stackable, chip resistant and dishwasher safe. Classic café designs in clear and color. Free US shipping over $150.
-  Updated: 2026-11-05T12:54:40Z
+  Updated: 2026-12-16T19:42:56Z
   Total Products: 34
 - [Tableware](https://creative-tops-home.myshopify.com/collections/tableware): Shop tableware for everyday dining: tempered glass tumblers, mugs, vegan leather placemats and fine porcelain. Free US shipping over $150.
-  Updated: 2026-11-05T12:54:40Z
+  Updated: 2026-12-16T19:42:57Z
   Total Products: 38
 - [Bakeware](https://creative-tops-home.myshopify.com/collections/bakeware)
-  Updated: 2026-10-27T15:07:42Z
+  Updated: 2026-12-16T19:42:57Z
   Total Products: 7
 - [Porland](https://creative-tops-home.myshopify.com/collections/porland): Porland fine porcelain since 1976: chip resistant Alumilite and Superior Bone dinnerware with reactive glazes, made for daily use. Free US shipping.
-  Updated: 2026-10-29T12:06:59Z
+  Updated: 2026-12-16T19:42:57Z
   Total Products: 0
 - [All Brands](https://creative-tops-home.myshopify.com/collections/all-brands)
-  Updated: 2026-10-15T11:37:56Z
+  Updated: 2026-12-16T19:42:57Z
   Total Products: 47
 - [Duralex Tumblers](https://creative-tops-home.myshopify.com/collections/duralex-tumblers): The original French café tumblers in tempered glass: Le Picardie, Gigogne, Lys and more. Stackable, chip resistant and dishwasher safe.
-  Updated: 2026-10-29T12:06:57Z
+  Updated: 2026-12-16T19:42:57Z
   Total Products: 25
 - [Duralex Mugs & Espresso Cups](https://creative-tops-home.myshopify.com/collections/duralex-mugs): Stackable French glass mugs and espresso cups in tempered glass, from 3 oz to 16 oz. Microwave and dishwasher safe, for every coffee ritual.
-  Updated: 2026-10-29T12:06:56Z
+  Updated: 2026-12-16T19:42:57Z
   Total Products: 7
 - [Duralex Glass Food Storage](https://creative-tops-home.myshopify.com/collections/duralex-glass-food-storage): Tempered glass food storage containers with leakproof locking lids, 0.8 and 1.1 qt. Microwave and dishwasher safe, made in France.
-  Updated: 2026-10-29T12:06:55Z
+  Updated: 2026-12-16T19:42:57Z
   Total Products: 2
 - [Tiseco Placemats](https://creative-tops-home.myshopify.com/collections/tiseco-placemats): Tiseco placemats in vegan leather, faux leather and antibacterial weaves. Rectangular and oval, 13 x 18 in, waterproof and wipe clean. Designed in Belgium.
-  Updated: 2026-11-05T13:46:43Z
+  Updated: 2026-12-16T19:42:57Z
   Total Products: 6
 - [Tiseco Oven Gloves & Grippers](https://creative-tops-home.myshopify.com/collections/tiseco-oven-gloves-grippers): Cotton and quilted oven mitts and pot holders from Tiseco, with silicone grip for a secure hold on hot pans. Heat resistant, designed in Belgium.
-  Updated: 2026-11-05T13:46:43Z
+  Updated: 2026-12-16T19:42:57Z
   Total Products: 4
 - [Tiseco Kitchen Towels & Aprons](https://creative-tops-home.myshopify.com/collections/tiseco-kitchen-towels-aprons): 100% cotton kitchen towels and quilted cotton aprons from Tiseco Belgium. Absorbent, durable and available in easy-to-match colors.
-  Updated: 2026-10-29T12:07:00Z
+  Updated: 2026-12-16T19:42:57Z
   Total Products: 3
 - [Gifts Under $30](https://creative-tops-home.myshopify.com/collections/gifts-under-30): Small gifts under $30: glass tumbler sets, kitchen towels, pot holders and silicone sponges. Easy stocking stuffers and host gifts.
-  Updated: 2026-10-29T12:06:57Z
+  Updated: 2026-12-16T19:42:57Z
   Total Products: 18
 - [Gifts Under $50](https://creative-tops-home.myshopify.com/collections/gifts-under-50): Gifts under $50: glass tumbler and mug sets, oven mitts, aprons and kitchen towels. Well-made everyday pieces that are easy to give.
-  Updated: 2026-10-29T12:06:57Z
+  Updated: 2026-12-16T19:42:57Z
   Total Products: 35
 - [Gifts Under $100](https://creative-tops-home.myshopify.com/collections/gifts-under-100): Premium home gifts under $100: glass drinkware sets, vegan leather placemats and quilted kitchen textiles. Free US shipping over $150.
-  Updated: 2026-11-10T10:35:30Z
+  Updated: 2026-12-16T19:42:57Z
   Total Products: 42
 
 ## Store Pages
