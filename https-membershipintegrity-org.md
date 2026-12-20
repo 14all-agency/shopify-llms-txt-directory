@@ -6,15 +6,15 @@
 - Timezone: America/New_York
 - Created At: 2026-06-26T10:06:58Z
 - Contact Email: larolyn.young@gmail.com
-- Updated At: 2026-12-13T00:33:15.152Z
+- Updated At: 2026-12-20T00:36:52.169Z
 
 ## Collections
 
 - [Home page](https://membershipintegrity.org/collections/frontpage)
-  Updated: 2026-06-26T19:54:00Z
+  Updated: 2026-12-16T21:25:33Z
   Total Products: 0
 - [Services example products](https://membershipintegrity.org/collections/services-example-products)
-  Updated: 2026-06-26T19:54:01Z
+  Updated: 2026-12-16T21:25:33Z
   Total Products: 0
 
 ## Blogs
@@ -258,7 +258,16 @@
     Updated: 2026-12-10T14:13:09Z
     Author: Membership Integrity
   - [Essential Tips for Background Checks Nonprofits Need](https://membershipintegrity.org/blogs/news/essential-tips-for-background-checks-nonprofits-need): Essential Tips for Background Checks Nonprofits Need
-    Updated: 2026-12-13T00:09:05Z
+    Updated: 2026-12-13T11:16:08Z
+    Author: Membership Integrity
+  - [Reducing Risk Through Effective Volunteer Screening](https://membershipintegrity.org/blogs/news/reducing-risk-through-effective-volunteer-screening): Reducing Risk Through Effective Volunteer Screening
+    Updated: 2026-12-15T09:18:11Z
+    Author: Membership Integrity
+  - [Strengthening Fraternal Governance For Integrity](https://membershipintegrity.org/blogs/news/strengthening-fraternal-governance-for-integrity): Strengthening Fraternal Governance For Integrity
+    Updated: 2026-12-17T07:20:16Z
+    Author: Membership Integrity
+  - [Nonprofit Background Checks Demystified](https://membershipintegrity.org/blogs/news/nonprofit-background-checks-demystified): Nonprofit Background Checks Demystified
+    Updated: 2026-12-20T00:09:08Z
     Author: Membership Integrity
 
 ## Store Pages
@@ -363,7 +372,7 @@
 ## Policies
 
 - [Privacy Policy](https://membershipintegrity.org/policies/privacy-policy)
-  Updated: 2026-12-10T01:27:13Z
+  Updated: 2026-12-15T21:56:14Z
 
 ## Optional
 
