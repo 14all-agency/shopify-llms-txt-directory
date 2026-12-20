@@ -6,452 +6,439 @@
 - Timezone: Europe/Amsterdam
 - Created At: 2024-12-12T19:05:59Z
 - Contact Email: info@geurfris.nl
-- Updated At: 2026-12-13T00:29:02.793Z
+- Updated At: 2026-12-20T00:34:17.107Z
 
 ## Products
 
 - [Stopcontact geurverspreider voor ontspanning thuis | GeurFris](https://geurfris.nl/products/elektrische-stopcontact-geurverspreider): Ontdek deze stopcontact geurverspreider met ontspannende geur. Stil, navulbaar en geschikt voor ruimtes tot 400 m³, tot 30 dagen fris.
-  Updated: 2026-11-30T22:58:45Z
+  Updated: 2026-12-17T20:08:03Z
   Vendor: Ambielectric
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0905/8841/4299/files/relax-sfeer_d3cd0b4d-b82c-4db7-b4d6-756c484c6e70.webp?v=1791659884
   Price: € 59,95 EUR
 - [Geurstokjes Zeebries | Brisa Azul Fris Aroma](https://geurfris.nl/products/geurstokjes-zeebries): Ontdek geurstokjes zeebries van Ambielectric Brisa Azul: een fris, licht en langdurig aroma dat elke ruimte schoon en ontspannen laat aanvoelen.
-  Updated: 2026-12-04T01:00:23Z
+  Updated: 2026-12-17T20:08:04Z
   Vendor: Ambielectric
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0905/8841/4299/files/Geurstokjes_Verpakking_61f33709-f528-442c-ab1d-4cd048389478.jpg?v=1782786936
   Price: € 29,95 EUR
 - [Dierengeur verwijderaar Navulling - Frisse Sfeer | Neutrale Geuren](https://geurfris.nl/products/dierengeur-verwijderaar-navulling): Effectieve dierengeur verwijderaar navulling. Geniet van een frisse sfeer tenminste 30 dagen. Geschikt voor Ambielectric Plus geurverspreiders.
-  Updated: 2026-12-03T01:57:26Z
+  Updated: 2026-12-19T08:27:16Z
   Vendor: Ambielectric
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0905/8841/4299/files/dierengeur-neutraliseren-2.webp?v=1788943599
   Price: € 29,95 EUR
 - [Dierengeur Neutraliseren Starterset | Langdurig Fris](https://geurfris.nl/products/dierengeur-neutraliseren): Dierengeur Neutraliseren? Neutraliseer huisdierengeur met de Citrusgeur Starterset. Verwijdert effectief ongewenste dierenluchtjes met langdurige werking.
-  Updated: 2026-11-30T22:58:51Z
+  Updated: 2026-12-17T20:08:05Z
   Vendor: Ambielectric
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0905/8841/4299/files/dierengeur-verwijderaar-citrus-2.webp?v=1788943601
   Price: € 59,95 EUR
 - [Elektrische diffuser Respir | Frisse geurervaring](https://geurfris.nl/products/elektrische-aroma-diffuser): Elektrische diffuser van Respir met plug & play gebruik, constante geurverspreiding en navulling voor minimaal 30 dagen geur in huis.
-  Updated: 2026-11-27T16:03:10Z
+  Updated: 2026-12-17T20:08:06Z
   Vendor: Ambielectric
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0905/8841/4299/files/CAJA_CONJUNTO_NL-2.jpg?v=1788106150
   Price: € 59,95 EUR
 - [Ambielectric Plus diffuser Bruin voor huisparfums met sfeer](https://geurfris.nl/products/ambielectric-plus-diffuser-bruin): Ambielectric Plus diffuser Bruin brengt rust, stijl en geur samen. Elegant design, sfeervolle verlichting en gebruiksgemak voor elk interieur.
-  Updated: 2026-11-29T09:31:57Z
+  Updated: 2026-12-17T20:08:06Z
   Vendor: Ambielectric
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0905/8841/4299/files/ambielectric-bruin.webp?v=1782786620
   Price: € 59,95 EUR
 - [Ambielectric Plus Diffuser Grijs voor thuis, kantoor of winkel](https://geurfris.nl/products/ambielectric-plus-diffuser-grijs): Ontdek de Ambielectric Plus Diffuser Grijs: een stijlvolle geurverspreider voor een frisse, aangename sfeer in huis of op kantoor.
-  Updated: 2026-11-22T17:06:13Z
+  Updated: 2026-12-17T20:08:07Z
   Vendor: Ambielectric
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0905/8841/4299/files/ambielectric-grijs.webp?v=1782786623
   Price: € 59,95 EUR
 - [Ambielectric Plus Diffuser Wit voor stijlvol aroma](https://geurfris.nl/products/ambielectric-plus-diffuser-wit): Ontdek de Ambielectric Plus Diffuser Wit: een elegante geurverspreider voor een frisse sfeer, subtiele aromaverdeling en modern gebruiksgemak.
-  Updated: 2026-12-10T18:25:45Z
+  Updated: 2026-12-19T09:35:53Z
   Vendor: Ambielectric
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0905/8841/4299/files/diffusor_white.jpg?v=1785427449
   Price: € 59,95 EUR
 - [Rookgeur verwijderen met Ambielectric Plus Navulling](https://geurfris.nl/products/rookgeur-verwijderen): Rookgeur verwijderen in huis of auto? De Tabac Navulling voor Ambielectric Plus neutraliseert geurtjes en zorgt voor een frisse, subtiele geur.
-  Updated: 2026-12-10T23:36:32Z
+  Updated: 2026-12-17T20:08:08Z
   Vendor: Ambielectric
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0905/8841/4299/files/sfeer-tabac-neutral-plus.webp?v=1788943603
   Price: € 29,95 EUR
 - [Huisparfum voor Ambielectric Plus Navulling - Ambielectric](https://geurfris.nl/products/huisparfum): Ontdek huisparfum voor de Ambielectric Plus geurverspreider. Frisse, langdurige geur voor een aangename sfeer in elke ruimte.
-  Updated: 2026-12-06T18:40:36Z
+  Updated: 2026-12-17T20:08:11Z
   Vendor: Ambielectric
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0905/8841/4299/files/aire-limpio-sfeer.webp?v=1788106736
   Price: € 29,95 EUR
 - [Kokos huisparfum voor een warme tropische sfeer - Ambielectric Plus](https://geurfris.nl/products/kokos-huisparfum): Ontdek kokos huisparfum voor een frisse, warme en tropische geur in huis. Ideaal voor woonkamer, slaapkamer en badkamer.
-  Updated: 2026-11-29T21:30:27Z
+  Updated: 2026-12-17T20:08:11Z
   Vendor: Ambielectric
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0905/8841/4299/files/kokosnoot.jpg?v=1782786654
   Price: € 29,95 EUR
 - [Huisparfum met aangename geur DES Ambielectric Plus](https://geurfris.nl/products/huisparfum-aangename-geur): Ontdek Ambielectric Plus navulling: een huisparfum met aangename geur voor een frisse, comfortabele sfeer in elke ruimte.
-  Updated: 2026-11-29T21:29:50Z
+  Updated: 2026-12-19T09:34:40Z
   Vendor: Ambielectric
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0905/8841/4299/files/des-sfeer-2.webp?v=1788943604
   Price: € 29,95 EUR
 - [Huisgeur rode vruchten voor frisse sfeer in huis](https://geurfris.nl/products/huisgeur-rode-vruchten): Geef je interieur een fruitige boost met huisgeur rode vruchten. Ambielectric Plus navulling zorgt voor een frisse, warme geurervaring.
-  Updated: 2026-11-29T21:29:32Z
+  Updated: 2026-12-17T20:08:12Z
   Vendor: Ambielectric
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0905/8841/4299/files/rood_fruit.jpg?v=1782786660
   Price: € 29,95 EUR
 - [Huisparfum appel: Ambielectric Plus Manzana - Ambielectric](https://geurfris.nl/products/huisparfum-appel): Ontdek huisparfum appel Ambielectric Plus - Manzana. Een frisse, zoete geur die je huis een schoon, fruitig en uitnodigend gevoel geeft.
-  Updated: 2026-12-06T18:40:36Z
+  Updated: 2026-12-17T20:08:13Z
   Vendor: Ambielectric
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0905/8841/4299/files/manzana-sfeer.webp?v=1788943607
   Price: € 29,95 EUR
 - [Sinaasappel & Kaneel Huisparfum Navulling | Ambielectric Plus](https://geurfris.nl/products/sinaasappel-kaneel-huisparfum): Ambielectric Plus Sinaasappel & Kaneel navulling met frisse citrus, warme kaneel, oranjebloesem, vanille en amber. Minimaal 30 dagen geurbeleving.
-  Updated: 2026-12-01T20:41:21Z
+  Updated: 2026-12-17T20:08:13Z
   Vendor: Ambielectric
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0905/8841/4299/files/naranja-canel-sfeer.webp?v=1788943607
   Price: € 29,95 EUR
 - [Sinaasappel huisgeur voor een frisse ruimte - Ambielectric Plus](https://geurfris.nl/products/sinaasappel-huisgeur): Geniet van een warme sinaasappel huisgeur met de Ambielectric navulling. Zorgt voor een frisse, aangename sfeer in elke ruimte.
-  Updated: 2026-12-01T20:41:31Z
+  Updated: 2026-12-17T20:08:13Z
   Vendor: Ambielectric
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0905/8841/4299/files/orange-sfeer.webp?v=1788943609
   Price: € 29,95 EUR
 - [Huisparfum met schone, frisse geur voor thuis - Ambielectric](https://geurfris.nl/products/huisparfum-schone-frisse-geur): Ontdek Ambielectric Plus navulling: een huisparfum met schone, frisse geur voor een aangename sfeer in elke ruimte. Fris, subtiel en langdurig.
-  Updated: 2026-12-01T20:41:21Z
+  Updated: 2026-12-17T20:08:14Z
   Vendor: Ambielectric
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0905/8841/4299/files/septic-sfeer.webp?v=1788943610
   Price: € 29,95 EUR
 - [Huisgeur Vanille Navulling - Ambielectric Plus - Frisse geur](https://geurfris.nl/products/huisgeur-vanille): Frisse huisgeur vanille navulling voor Ambielectric Plus. Geniet langdurig van een warme, zachte vanillegeur in huis.
-  Updated: 2026-12-06T18:45:51Z
+  Updated: 2026-12-17T20:08:14Z
   Vendor: Ambielectric
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0905/8841/4299/files/vainilla-sfeer.webp?v=1788943612
   Price: € 29,95 EUR
 - [Citrus huisparfum Ambielectric Plus Citronella Navulling](https://geurfris.nl/products/citrus-huisparfum): Ontdek citrus huisparfum met Ambielectric Plus Citronella Navulling. Verfrissend, gebruiksvriendelijk en ideaal voor een aangename geurbeleving.
-  Updated: 2026-12-01T20:41:11Z
+  Updated: 2026-12-17T20:08:15Z
   Vendor: Ambielectric
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0905/8841/4299/files/citronella-sfeer.webp?v=1788943614
   Price: € 29,95 EUR
 - [Huisparfum Relax voor Rustgevende Sfeer en Comfort](https://geurfris.nl/products/huisparfum-relax): Ontdek huisparfum relax van Ambielectric Plus: een navulling voor een rustgevende sfeer, ideaal voor dagelijks comfort en een warm thuisgevoel.
-  Updated: 2026-12-01T20:41:20Z
+  Updated: 2026-12-17T20:08:15Z
   Vendor: Ambielectric
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0905/8841/4299/files/relax-sfeer.webp?v=1788943614
   Price: € 29,95 EUR
 - [Dierengeur verwijderen – Ambielectric Plus Citrus Navulling](https://geurfris.nl/products/ambielectric-plus-navulling-dierengeur-verwijderen-citrus): Dierengeur verwijderen met de Ambielectric Plus Citrus navulling. Neutraliseert geuren, werkt tot 30 dagen en is geschikt voor ruimtes tot 400 m³.
-  Updated: 2026-12-01T20:41:18Z
+  Updated: 2026-12-17T20:08:16Z
   Vendor: Ambielectric
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0905/8841/4299/files/dierengeur-verwijderaar-citrus-2.webp?v=1788943601
   Price: € 29,95 EUR
 - [Geurverwijderaar voor huisdieren starterset | Fris huis](https://geurfris.nl/products/geurverwijderaar-voor-huisdieren): Geurverwijderaar voor huisdieren starterset voor het neutraliseren van dierengeuren in huis. Eenvoudig in gebruik en ideaal voor een fris, schoon huis.
-  Updated: 2026-12-10T21:42:11Z
+  Updated: 2026-12-17T20:08:18Z
   Vendor: Ambielectric
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0905/8841/4299/files/dierengeur-neutraliseren-2.webp?v=1788943599
   Price: € 59,95 EUR
 - [Geurverspreider Ambielectric Diffuser voor Elke Ruimte](https://geurfris.nl/products/geurverspreider): Ontdek de geurverspreider Ambielectric Diffuser: stijlvol, krachtig en geschikt voor elke ruimte. Voor een frisse, aangename sfeer thuis.
-  Updated: 2026-12-06T18:40:40Z
+  Updated: 2026-12-17T20:08:19Z
   Vendor: Ambielectric
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0905/8841/4299/files/ambielectric-star2_800.webp?v=1782786916
   Price: € 39,95 EUR
-- [Nare geuren verwijderen met Star Magic Navulling - Ambielectric](https://geurfris.nl/products/nare-geuren-verwijderen): Verwijder nare geuren eenvoudig met Ambielectric Navulling Star Magic. Frisse geur, langdurige werking en ideaal voor een aangename ruimte.
-  Updated: 2026-12-02T20:40:48Z
-  Vendor: Ambielectric
-  Product Type: 
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0905/8841/4299/files/Magic-sfeer-star.webp?v=1794252734
-  Price: € 19,95 EUR
 - [Huisparfum zomergeur voor Ambielectric Star - min 30 dagen](https://geurfris.nl/products/huisparfum-zomergeur): Ontdek de huisparfum zomergeur van Ambielectric Star Brisa Azul navulling voor een frisse, lichte en langdurige zomerse sfeer in huis.
-  Updated: 2026-11-30T22:59:24Z
+  Updated: 2026-12-17T20:08:21Z
   Vendor: Ambielectric
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0905/8841/4299/files/sfeer-brisa-azul-star.webp?v=1788943622
   Price: € 19,95 EUR
 - [Geurverwijderaar navulling | Ambielectric Plus](https://geurfris.nl/products/geurverwijderaar): Ontdek de geurverwijderaar navulling Ambielectric Plus: natuurlijk, effectief en langdurig tegen ongewenste geuren in huis.
-  Updated: 2026-12-01T20:41:20Z
+  Updated: 2026-12-17T20:08:22Z
   Vendor: Ambielectric
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0905/8841/4299/files/MAGIC-SFEER.webp?v=1788943625
   Price: € 29,95 EUR
 - [Schone frisse geur met Ambielectric geurverspreider](https://geurfris.nl/products/schone-frisse-geur): Ervaar een schone frisse geur in huis met de elektrische geurverspreider Ambielectric. Slim, stijlvol en eenvoudig voor elke ruimte.
-  Updated: 2026-12-06T18:40:41Z
+  Updated: 2026-12-17T20:08:22Z
   Vendor: Ambielectric
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0905/8841/4299/files/aire-limpio-sfeer.webp?v=1788106736
   Price: € 59,95 EUR
 - [Elektrische geurverwijderaar | Ambielectric Plus](https://geurfris.nl/products/elektrische-geurverwijderaar-vieze-geuren): Ontdek de Ambielectric Magic Kit: een elektrische geurverwijderaar voor vieze geuren die zorgt voor frisse lucht, comfort en gemak in huis.
-  Updated: 2026-11-30T22:58:37Z
+  Updated: 2026-12-17T20:08:23Z
   Vendor: Ambielectric
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0905/8841/4299/files/MAGIC-SFEER.webp?v=1788943625
   Price: € 59,95 EUR
 - [Karamel huisparfum? Ambielectric Caramelo Navulling | Warme en Zoete Geur](https://geurfris.nl/products/karamel-huisparfum): Karamel Huisparfum? Ervaar de Ambielectric Caramelo navulling: een warme, zoete geur van karamel en vanille. Ideaal voor winkels en woonkamers. Bezoek de shop!
-  Updated: 2026-12-01T20:41:12Z
+  Updated: 2026-12-17T20:08:23Z
   Vendor: Ambielectric
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0905/8841/4299/files/caramelo-sfeer.webp?v=1788943625
   Price: € 29,95 EUR
 - [Warme Luxe Huisgeur voor Diffuser](https://geurfris.nl/products/warme-luxe-huisgeur): Ontdek Warme Luxe Huisgeur met Arabian geurnavulling voor diffuser. Creëer een elegante, langdurige en verfijnde sfeer in huis.
-  Updated: 2026-12-01T20:41:16Z
+  Updated: 2026-12-17T20:08:24Z
   Vendor: Ambielectric
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0905/8841/4299/files/arabian-sfeer.webp?v=1788943628
   Price: € 29,95 EUR
 - [Huisgeur fris en elegant voor Ambielectric Plus](https://geurfris.nl/products/huisgeur-fris-elegant): Ontdek huisgeur fris en elegant met deze blauwe navulling voor Ambielectric Plus. Een frisse, stijlvolle geur voor elke ruimte.
-  Updated: 2026-12-12T08:46:06Z
+  Updated: 2026-12-19T09:35:46Z
   Vendor: Ambielectric
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0905/8841/4299/files/blue-sfeer-2.webp?v=1788943629
   Price: € 29,95 EUR
 - [Huisgeur aloë vera voor frisse balans thuis - Ambielectric Plus](https://geurfris.nl/products/huisgeur-aloe-vera): Ontdek huisgeur aloë vera met een frisse, rustgevende geurverspreider navulling voor een gebalanceerde en aangename sfeer in huis.
-  Updated: 2026-12-01T20:41:11Z
+  Updated: 2026-12-17T20:08:25Z
   Vendor: Ambielectric
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0905/8841/4299/files/aloe-vera-sfeer.webp?v=1788943630
   Price: € 29,95 EUR
 - [Frisse huisgeur met COR Navulling voor Ambielectric](https://geurfris.nl/products/frisse-huisgeur): Ontdek COR Navulling voor Ambielectric: een zachte, verzorgende geur voor een frisse huisgeur en een aangename sfeer in elke ruimte.
-  Updated: 2026-12-01T20:41:16Z
+  Updated: 2026-12-17T20:08:25Z
   Vendor: Ambielectric
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0905/8841/4299/files/COR-sfeer.webp?v=1788943631
   Price: € 29,95 EUR
 - [Maritieme huisparfum navulling Brisa Azul Ambielectric](https://geurfris.nl/products/maritieme-huisparfum): Ontdek Brisa Azul navulling: een maritieme huisparfum voor Ambielectric met frisse, elegante geurnoten voor een zuivere, ontspannen sfeer thuis.
-  Updated: 2026-12-01T20:41:20Z
+  Updated: 2026-12-19T09:34:40Z
   Vendor: Ambielectric
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0905/8841/4299/files/sfeer-brisa-azul-plus.webp?v=1788943634
   Price: € 29,95 EUR
 - [Luxe Huisparfum CKO voor Ambielectric Plus Navulling](https://geurfris.nl/products/luxe-huisparfum-cko): Ontdek Luxe Huisparfum CKO voor Ambielectric: een verfijnde geur navulling die elke ruimte vult met luxe sfeer, warmte en elegantie.
-  Updated: 2026-12-01T20:41:15Z
+  Updated: 2026-12-17T20:08:27Z
   Vendor: Ambielectric
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0905/8841/4299/files/cko-sfeer.webp?v=1788943635
   Price: € 29,95 EUR
 - [Limoen huisparfum navulling – Ambielectric Plus](https://geurfris.nl/products/huisparfum-limoen-groen): Ontdek huisparfum limoen met Verde Limón navulling voor Ambielectric Plus. Frisse citrusgeur voor een schoon en energiek interieur.
-  Updated: 2026-12-01T20:41:26Z
+  Updated: 2026-12-17T20:08:27Z
   Vendor: Ambielectric
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0905/8841/4299/files/verde-limon-sfeer.webp?v=1788943636
   Price: € 29,95 EUR
 - [Huisparfum Lotus Bamboe Navulling voor Rust in Huis-Ambielectric Plus](https://geurfris.nl/products/huisparfum-lotus-bamboe): Ontdek huisparfum Lotus van Ambielectric: een frisse, bloemige navulling met bamboe voor een rustige, elegante geur in elke ruimte.
-  Updated: 2026-12-01T20:41:16Z
+  Updated: 2026-12-17T20:08:28Z
   Vendor: Ambielectric
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0905/8841/4299/files/bambu-loto-sfeer.webp?v=1788943638
   Price: € 29,95 EUR
 - [Huisparfum kaneelgeur voor warme, sfeervolle ruimtes](https://geurfris.nl/products/huisparfum-kaneelgeur): Geef je interieur een warme boost met huisparfum kaneelgeur. De Canela navulling zorgt voor een gezellige, langdurige geur in elke ruimte.
-  Updated: 2026-12-03T13:54:11Z
+  Updated: 2026-12-19T09:34:46Z
   Vendor: Ambielectric
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0905/8841/4299/files/canela-sfeer.webp?v=1788943640
   Price: € 29,95 EUR
 - [Bloemige huisparfum Gardenia Navulling - Ambielectric Plus](https://geurfris.nl/products/bloemige-huisparfum): Ontdek de bloemige huisparfum Gardenia Navulling voor Ambielectric: fris, elegant en langdurig voor een verfijnde geurbeleving thuis.
-  Updated: 2026-12-01T20:41:31Z
+  Updated: 2026-12-17T20:08:29Z
   Vendor: Ambielectric
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0905/8841/4299/files/gardenia-sfeer.webp?v=1788943640
   Price: € 29,95 EUR
 - [Huisparfum Jasmijn voor Elegante Bloemige Geur - Stijlvol](https://geurfris.nl/products/huisparfum-jasmijn-ambielectric): Huisparfum Jasmijn geeft je interieur een elegante, bloemige geur. Ideaal als navulling voor geurverspreiders met langdurige frisheid.
-  Updated: 2026-12-01T20:41:18Z
+  Updated: 2026-12-17T20:08:29Z
   Vendor: Ambielectric
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0905/8841/4299/files/jazmin-sfeer.webp?v=1788943643
   Price: € 29,95 EUR
 - [Huisparfum rozengeur voor Ambielectric Plus navulling](https://geurfris.nl/products/huisparfum-rozengeur): Geniet van huisparfum rozengeur met deze navulling voor Ambielectric. Een zachte, elegante geur voor een frisse en warme sfeer in huis.
-  Updated: 2026-12-01T20:41:20Z
+  Updated: 2026-12-17T20:08:30Z
   Vendor: Ambielectric
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0905/8841/4299/files/rozen-sfeer.webp?v=1788943645
   Price: € 29,95 EUR
 - [Oosterse huisparfum Orient Navulling – Kruidige Geur | Oosterse Sfeer](https://geurfris.nl/products/oosterse-huisparfum-ambielectric): Ontdek de Oosterse huisparfum Orient Navulling Kruidige Geur met oosterse tonen van amber, patchouli en vanille. Perfect voor sfeervolle interieurs. Ervaar het!
-  Updated: 2026-12-09T17:59:17Z
+  Updated: 2026-12-17T20:08:31Z
   Vendor: Ambielectric
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0905/8841/4299/files/orient-sfeer-2.webp?v=1788943646
   Price: € 29,95 EUR
 - [Jasmijn geurstokjes voor een frisse natuurlijke bloemige geur](https://geurfris.nl/products/jasmijn-geurstokjes): Ontdek jasmijn geurstokjes van Ambielectric Aroma voor een langdurige, bloemige geur die elke ruimte sfeervol en ontspannend maakt.
-  Updated: 2026-12-01T22:17:52Z
+  Updated: 2026-12-17T20:08:32Z
   Vendor: Ambielectric
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0905/8841/4299/files/Geurstokjes.jpg?v=1782786936
   Price: € 29,95 EUR
 - [Verleidelijke huisparfum: Affair Navulling - Zachte, elegante Geur](https://geurfris.nl/products/verleidelijke-huisparfum): Affair: een verleidelijke huisparfum met zachte muskus en poederige noten. Stijlvol en subtiel. Voor Ambielectric geurverspreider. Verkrijgbaar bij GeurFris.
-  Updated: 2026-12-01T20:41:26Z
+  Updated: 2026-12-17T20:08:32Z
   Vendor: Ambielectric
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0905/8841/4299/files/affair-sfeer-2.webp?v=1788943649
   Price: € 29,95 EUR
 - [Rookgeur Verwijderaar - Elektrische Geurdiffuser-Tabac Neutral](https://geurfris.nl/products/rookgeur-verwijderaar-complete-kit): Rookgeur verwijderaar? :Effectief rook- en tabaksluchten met de Ambielectric Geurdiffuser en Tabac Neutral navulling. Creëer een frisse en zuivere omgeving.
-  Updated: 2026-12-10T23:36:33Z
+  Updated: 2026-12-17T20:08:33Z
   Vendor: Ambielectric
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0905/8841/4299/files/sfeer-tabac-neutral-plus_1.webp?v=1791801164
   Price: € 59,95 EUR
 - [Huisparfum Geurdiffuser – Complete Starterset | GeurFris](https://geurfris.nl/products/huisparfum-geurdiffuser): Ontdek de Ambielectric huisparfum geurdiffuser voor continue geur in huis. Complete starterset, tot 400 m³ en minimaal 30 dagen geurbeleving.
-  Updated: 2026-11-30T22:58:45Z
+  Updated: 2026-12-19T09:35:46Z
   Vendor: Ambielectric
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0905/8841/4299/files/brisa-azul-geurverspreider.webp?v=1788943651
   Price: € 59,95 EUR
-- [Elektrische geurverspreider Blue – navulbaar, tot 400 m³](https://geurfris.nl/products/elektrische-geurverspreider): Elektrische geurverspreider met Blue-geur, zonder water of vlammen. Compact, navulbaar en geschikt voor ruimtes tot 400 m³.
-  Updated: 2026-12-12T08:46:01Z
+- [Elektrische geurverspreider Blue – navulbaar, tot 400 m³](https://geurfris.nl/products/elektrische-geurverspreider): Elektrische geurverspreider met Blue-geur, zonder water of vlammen. Compact, navulbaar en geschikt voor ruimtes tot 400 m³. Bekijk het bij GeurFris.
+  Updated: 2026-12-19T09:34:36Z
   Vendor: Ambielectric
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0905/8841/4299/files/blue-sfeer-2.webp?v=1788943629
   Price: € 59,95 EUR
-- [Geurverspreider stopcontact | Ambielectric Star starterkit](https://geurfris.nl/products/geurverwijderaar-stopcontact): Ambielectric Star geurverspreider stopcontact met Magic Neutralizer. Compact, stil en effectief tegen nare geurtjes in ruimtes tot 200 m³.
-  Updated: 2026-12-06T18:40:37Z
-  Vendor: Ambielectric
-  Product Type: Ambielectric Star
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0905/8841/4299/files/Magic-sfeer-star.webp?v=1794252734
-  Price: € 49,90 EUR
 - [Ontspannende huisparfum? Navulling voor Ambielectric Star - SPA](https://geurfris.nl/products/ontspannende-huisparfum): Ervaar rust en klasse met de ontspannende huisparfum van Ambielectric. Fris, bloemig en ontspannend aroma, ideaal voor salons tot thuis. Eenvoudig te vervangen.
-  Updated: 2026-11-30T22:59:24Z
+  Updated: 2026-12-17T20:08:35Z
   Vendor: Ambielectric
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0905/8841/4299/files/spa-geur.webp?v=1782786919
   Price: € 19,95 EUR
 - [Rookgeur verwijderen | Ambielectric Tabac Neutral navulling](https://geurfris.nl/products/rookgeur-verwijderen-ambielectric-navulling): Rookgeur verwijderen? Neutraliseer rook- en tabaksgeuren met Ambielectric Tabac Neutral voor de Ambielectric Plus diffuser. Tot 30 dagen fris.
-  Updated: 2026-12-06T18:35:36Z
+  Updated: 2026-12-17T20:08:36Z
   Vendor: Ambielectric
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0905/8841/4299/files/sfeer-tabac-neutral-star.webp?v=1788943698
   Price: € 19,95 EUR
 - [Frisse huisparfum: Navulling voor Ambielectric Star - Langdurige Geur](https://geurfris.nl/products/frisse-huisparfum-ambielectric): Ontdek de Frisse huisparfum van Ambielectric Star navulling: combineer citrus, bloemig en warme geuren. Geschikt voor winkels en thuisgebruik. Bezoek de shop!
-  Updated: 2026-11-30T22:59:24Z
+  Updated: 2026-12-17T20:08:36Z
   Vendor: Ambielectric
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0905/8841/4299/files/sfeer-des-star.webp?v=1788943698
   Price: € 19,95 EUR
 - [Huisparfum Navulling voor Ambielectric Star | Continu aroma](https://geurfris.nl/products/huisparfum-ambielectric-star-blue-navulling): Huisparfumnavulling voor een frisse, eigentijdse geur. Bevat citrus, bloemig en houtige tonen voor retail, salons en thuis.
-  Updated: 2026-11-30T22:59:24Z
+  Updated: 2026-12-17T20:08:37Z
   Vendor: Ambielectric
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0905/8841/4299/files/blue-sfeer-star.webp?v=1788943700
   Price: € 19,95 EUR
 - [Oosterse huisparfum - Ambielectric Star Orient - Geur Navulling](https://geurfris.nl/products/oosterse-huisparfum): Deze oosterse huisparfum brengt elegantie in elke ruimte met de Ambielectric Star Orient Geur Navulling. Geniet van bloemige, kruidige en houtige tonen.
-  Updated: 2026-11-29T18:08:19Z
+  Updated: 2026-12-17T20:08:37Z
   Vendor: Ambielectric
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0905/8841/4299/files/sfeer-orient-star.webp?v=1788943701
   Price: € 19,95 EUR
 - [Zwarte elektrische diffuser huisparfum | Ambieletric](https://geurfris.nl/products/zwarte-elektrische-diffuser-huisparfum): Ontdek de zwarte elektrische diffuser huisparfum van Ambieletric voor een constante geurverdeling en een stijlvolle sfeer in huis.
-  Updated: 2026-11-29T18:07:14Z
+  Updated: 2026-12-18T11:55:50Z
   Vendor: Ambielectric
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0905/8841/4299/files/ambielectric-zwart-star_b5337897-54d7-4ef9-a755-f330261c1fad.webp?v=1782786932
   Price: € 39,95 EUR
 - [Stopcontact geurverwijderaar tegen rookgeuren | Ambielectric Star](https://geurfris.nl/products/stopcontact-geurverwijderaar-rookgeuren): Stopcontact geurverwijderaar met Tabac Neutral voor rookgeuren tot 200 m³. Stil, navulbaar en continu in gebruik, zonder sprays of water.
-  Updated: 2026-12-06T18:40:36Z
+  Updated: 2026-12-17T20:08:38Z
   Vendor: Ambielectric
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0905/8841/4299/files/sfeer-tabac-neutral-star_1.webp?v=1791800913
   Price: € 49,90 EUR
 - [Muggen Verjagen Navulling | MuggenStop Ambielectric](https://geurfris.nl/products/muggen-verjagen-navulling): Muggen verjagen? Geniet van de Ambielectric MuggenStop Navulling. Frisse geur voor binnen , langdurige werking van 30 dagen. Ideaal voor vakantiewoningen.
-  Updated: 2026-12-01T20:41:15Z
+  Updated: 2026-12-17T20:08:39Z
   Vendor: Ambielectric
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0905/8841/4299/files/OPTIMIZE_BACKUP_PRODUCT_sfeer-muggenstop.webp?v=1794329932
   Price: € 29,95 EUR
 - [Mango Huisparfum Navulling | Ambielectric Plus | GeurFris](https://geurfris.nl/products/mango-huisparfum-navulling-ambielectric-plus): Ambielectric Plus Mango navulling met tropische mango, grapefruit, rood fruit en zachte vanille. Een frisse, fruitige huisgeur voor minimaal 30 dagen.
-  Updated: 2026-12-01T20:41:26Z
+  Updated: 2026-12-17T20:08:40Z
   Vendor: Ambielectric
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0905/8841/4299/files/mango-sfeer.webp?v=1788943705
   Price: € 29,95 EUR
 - [Appel & Kaneel Huisparfum Navulling | Ambielectric Plus](https://geurfris.nl/products/appel-kaneel-huisparfum-navulling-ambielectric-plus): Ambielectric Plus Appel & Kaneel navulling met frisse appel, aardbei, warme kaneel en zachte vanille. Een fruitige, warme huisgeur voor minimaal 30 dagen.
-  Updated: 2026-12-01T20:41:26Z
+  Updated: 2026-12-17T20:08:40Z
   Vendor: Ambielectric
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0905/8841/4299/files/manzana-canela-sfeer.webp?v=1788943706
   Price: € 29,95 EUR
 - [Rattenstop Navulling | Ratten en Muizen Weren Zonder Gif | GeurFris](https://geurfris.nl/products/rattenstop-navulling): Ratten weren met geur? RattenStop helpt een continue geurbarrière tegen knaagdieren te creëren. Navulling voor de Ambielectric Plus diffuser.
-  Updated: 2026-12-01T20:41:16Z
+  Updated: 2026-12-17T20:08:40Z
   Vendor: Ambielectric
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0905/8841/4299/files/rattenstop-sfeer.webp?v=1794235086
   Price: € 34,95 EUR
 - [RattenStop Complete Kit | Muizen en Ratten weren met geur | GeurFris](https://geurfris.nl/products/rattenstop-kit): Muizen en Ratten weren met geur? RattenStop creëert continu een olfactorische barrière tegen knaagdieren. Complete kit met Ambielectric Plus diffuser en navulling.
-  Updated: 2026-12-01T20:41:20Z
+  Updated: 2026-12-17T20:08:41Z
   Vendor: Ambielectric
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0905/8841/4299/files/rattenstop-sfeer.webp?v=1794235086
   Price: € 59,95 EUR
 - [Muggen weren navulling met Ambielectric Plus | 30 dagen](https://geurfris.nl/products/muggen-verjagen-complete-kit): Muggen weren met navulling met de Ambielectric Plus: frisse citronellageur, tot 30 dagen werkzaam en geschikt voor ruimtes tot 400 m³.
-  Updated: 2026-12-01T20:41:17Z
+  Updated: 2026-12-17T20:08:41Z
   Vendor: Ambielectric
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0905/8841/4299/files/sfeer-muggenstop.webp?v=1794329081
   Price: € 59,95 EUR
 - [GeurFris herbruikbare shopper | Naturelkleur, lange hengsels](https://geurfris.nl/products/geurfris-shopper): Ontdek de herbruikbare shopper GeurFris met jute onderzijde en lange hengsels. Perfect voor boodschappen en onderweg, altijd stijlvol en praktisch.
-  Updated: 2026-11-09T19:32:31Z
+  Updated: 2026-12-17T20:08:42Z
   Vendor: GeurFris.nl
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0905/8841/4299/files/GeurFrisTas_84732c09-814e-4448-bd4a-bc89bbfc87cf.webp?v=1792918616
   Price: € 7,50 EUR
 - [Abeto Huisparfum – Frisse Dennengeur | GeurFris](https://geurfris.nl/products/dennengeur-huisparfum-abeto): Haal het bos in huis met Abeto huisparfum. Dennen, eucalyptus en rozemarijn met warme houttonen. Ontdek de navulling voor Ambielectric Plus.
-  Updated: 2026-12-09T18:13:16Z
+  Updated: 2026-12-19T09:35:51Z
   Vendor: Ambielectric
   Product Type: 
   Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0905/8841/4299/files/abeto-sfeer.webp?v=1797195839
   Price: € 29,95 EUR
 - [Digitale cadeaubon online | Direct versturen](https://geurfris.nl/products/digital-gift-card): Koop een digitale cadeaubon online en verstuur deze eenvoudig als cadeau. Een praktische cadeaubon om digitaal te geven en door de ontvanger te gebruiken.
-  Updated: 2026-12-04T23:02:21Z
+  Updated: 2026-12-17T20:08:44Z
   Vendor: 99minds
   Product Type: 
   Availability: Available
@@ -475,229 +462,229 @@
 ## Collections
 
 - [Geurstokjes – Subtiele geur, stijlvolle uitstraling](https://geurfris.nl/collections/geurstokjes): Ontdek luxe geurstokjes van GeurFris. Langdurige geurverspreiding voor woonkamer, badkamer, slaapkamer, kantoor en andere ruimtes. Verkrijgbaar in diverse geure
-  Updated: 2026-10-20T06:35:46Z
+  Updated: 2026-12-16T23:45:01Z
   Total Products: 7
 - [Vanille geurverspreiders – Warm, zacht en onweerstaanbaar](https://geurfris.nl/collections/vanille): De geur van vanille is tijdloos en geliefd. Zacht, zoet en licht romig – perfect om een warme en huiselijke sfeer te creëren. Onze vanille  - GeurFris.nl
-  Updated: 2026-12-01T20:41:18Z
+  Updated: 2026-12-16T23:45:01Z
   Total Products: 5
 - [Elektrische geurdiffuser: Ambielectric Star – Krachtige Geurverspreiding tot 200m³](https://geurfris.nl/collections/elektrische-geurdiffuser): Ontdek de elektrische geurdiffuser Ambielectric Star: krachtige geurverspreiding tot 200m³ voor een frisse, luxe sfeer in elke ruimte.
-  Updated: 2026-11-29T12:27:24Z
+  Updated: 2026-12-17T12:31:03Z
   Total Products: 13
 - [Elektrische geurdiffuser: Ambielectric Plus – Krachtige Geurverspreiding tot 400 m³](https://geurfris.nl/collections/elektrische-geurdiffuser-1): Elektrische geurdiffuser Ambielectric Plus verspreidt geur krachtig tot 400 m³. Ideaal voor een frisse, professionele geurbeleving.
-  Updated: 2026-12-11T12:33:57Z
+  Updated: 2026-12-19T12:23:55Z
   Total Products: 18
 - [Navullingen voor Huisparfums | Ontdek Onze Professionele Geuren | Creëer de Perfecte Sfeer](https://geurfris.nl/collections/navullingen-huisparfums): Ontdek navullingen voor huisparfums met verfijnde geuren, langdurige frisheid en een stijlvolle sfeer voor elke ruimte in huis.
-  Updated: 2026-12-10T12:25:03Z
+  Updated: 2026-12-17T12:31:03Z
   Total Products: 24
 - [Complete geurverspreider kits – Alles-in-één voor een frisse start](https://geurfris.nl/collections/complete-kits): Ontdek de complete kits van GeurFris met Ambielectric diffuser en navulling. Direct klaar voor gebruik voor geurverwijdering of een luxe geurbeleving.
-  Updated: 2026-12-11T12:33:57Z
+  Updated: 2026-12-19T12:23:55Z
   Total Products: 10
 - [Ontspannende geuren: Een oase van rust voor lichaam en geest](https://geurfris.nl/collections/ontspannende-geuren): Ontspannende geuren helpen je lichaam en geest tot rust te brengen. Ontdek hoe je met sfeer, verzorging en eenvoud meer balans ervaart.
-  Updated: 2026-12-10T12:25:03Z
+  Updated: 2026-12-19T12:23:55Z
   Total Products: 26
 - [Huisdierengeur Verwijderaars–Fris Huis Tegen Hondengeuren of Kattengeuren](https://geurfris.nl/collections/dierengeur-verwijderaar): Dierengeur verwijderaar tegen hondengeur en kattengeur – pakt hardnekkige geurtjes écht aan, blijft langdurig werken en houdt je huis fris en aangenaam
-  Updated: 2026-12-11T12:33:57Z
+  Updated: 2026-12-16T23:45:02Z
   Total Products: 4
 - [Ambielectric Plus Navullingen – Duurzaam en langdurig genieten van geur](https://geurfris.nl/collections/amibielectric-plus-navullingen): Bestel Ambielectric Plus navullingen voor geurverwijderaars en luxe huisparfums. Minimaal 30 dagen werking. Geschikt voor ruimtes tot 400 m³.
-  Updated: 2026-12-10T12:25:03Z
+  Updated: 2026-12-19T12:23:55Z
   Total Products: 36
 - [Losse Diffusers](https://geurfris.nl/collections/elektrische-geurdiffusers): Ontdek de elektrische geurdiffusers van Ambielectric. Kies de diffuser die past bij jouw ruimte en combineer deze met een geurverwijderaar of luxe huisparfum.
-  Updated: 2026-11-22T22:26:51Z
+  Updated: 2026-12-16T23:45:02Z
   Total Products: 5
 - [Ambielectric Navullingen – Altijd een Frisse Sfeer in Huis](https://geurfris.nl/collections/navullingen): Bestel Ambielectric Plus en Star navullingen. Kies uit geurverwijderaars en luxe huisparfums. Minimaal 30 dagen werking en eenvoudig te vervangen.
-  Updated: 2026-12-10T12:25:03Z
+  Updated: 2026-12-19T12:23:55Z
   Total Products: 43
 - [Vanilla huisparfum: Een romige vanillegeur met fruitige gourmand-tonen en een zachte, warme basis](https://geurfris.nl/collections/huisparfum-vanille): Ontdek Vanille huisparfum van Ambielectric. Een warme gourmand-geur met romige vanille, fruitige accenten en een zachte fougèrebasis voor een luxe geurbeleving.
-  Updated: 2026-12-01T20:41:18Z
+  Updated: 2026-12-16T23:45:03Z
   Total Products: 2
 - [Huisparfum Manzana: Een frisse appelgeur met citrus en een zachte perzikbasis](https://geurfris.nl/collections/huisparfum-appel): Ontdek Appel huisparfum van Ambielectric. Een frisse geur met citroen, appel, waterfruiten en zachte perzik voor een natuurlijke en langdurige geurbeleving.
-  Updated: 2026-12-01T20:41:19Z
+  Updated: 2026-12-16T23:45:03Z
   Total Products: 1
 - [Aire Limpio: Een frisse ozonische geur met mariene accenten en warme houtnoten](https://geurfris.nl/collections/huisparfum-aire-limpio): Ontdek Aire Limpio huisparfum van Ambielectric. Een frisse geur met ozonische, mariene en fruitige noten, verfijnd met hout en specerijen voor een schone en lux
-  Updated: 2026-10-01T22:24:58Z
+  Updated: 2026-12-16T23:45:03Z
   Total Products: 0
 - [Huisparfum DES: Een elegante geur met frisse citrus, aromatische lavendel en warme houtnoten](https://geurfris.nl/collections/huisparfum-des): Ontdek DES huisparfum van Ambielectric. Een elegante geur met citrus, lavendel, sandelhout, cederhout, amber en musk voor een luxe en langdurige geurbeleving.
-  Updated: 2026-10-01T22:24:58Z
+  Updated: 2026-12-16T23:45:03Z
   Total Products: 1
 - [Kokos – Een tropische geur vol warmte en ontspanning](https://geurfris.nl/collections/kokos): Kokos: romig en tropisch met kokos, perzik en vanille. Fruitige top met amandel en banaan. Een zachte geur die voelt als zon op je huid.
-  Updated: 2026-10-01T22:24:58Z
+  Updated: 2026-12-16T23:45:03Z
   Total Products: 0
 - [Geur neutralizer Magic met limoen, lavendel en amber](https://geurfris.nl/collections/geur-neutralizer): Geur neutralizer Magic verwijdert effectief ongewenste geuren. Geniet van limoen, lavendel, nootmuskaat en kruidnagel, met een warme basis van amberhout en oud.
-  Updated: 2026-12-01T20:41:21Z
+  Updated: 2026-12-17T12:31:03Z
   Total Products: 3
 - [Huisparfum Septic: Een elegante bloemengeur met roos, jasmijn en frisse citrusaccenten](https://geurfris.nl/collections/huisparfum-septic): Ontdek Septic huisparfum van Ambielectric. Een elegante geur met bergamot, roos, neroli, jasmijn en muguet voor een frisse en verfijnde geurbeleving.
-  Updated: 2026-12-01T20:41:20Z
+  Updated: 2026-12-16T23:45:04Z
   Total Products: 1
 - [Orange huisparfum: Een frisse citrusgeur met mariene elegantie en een natuurlijke mosbasis](https://geurfris.nl/collections/huisparfum-orange): Ontdek Orange huisparfum van Ambielectric. Een frisse geur met sinaasappel, mariene noten, iris en mos voor een elegante en langdurige geurbeleving.
-  Updated: 2026-10-01T22:24:58Z
+  Updated: 2026-12-16T23:45:04Z
   Total Products: 0
 - [Sinaasappel Kaneel Huisparfum: Een warme citrusgeur met sinaasappel, kaneel en zachte vanille](https://geurfris.nl/collections/huisparfum-sinaasappel-kaneel): Ontdek Sinaasappel & Kaneel huisparfum van Ambielectric. Een warme geur met sinaasappel, kaneel, oranjebloesem, vanille en amber voor een luxe en gezellige sfee
-  Updated: 2026-12-01T20:41:22Z
+  Updated: 2026-12-16T23:45:04Z
   Total Products: 2
 - [Tabac Neutral: Neutraliseert rookgeur en laat een frisse, luxe geur achter](https://geurfris.nl/collections/rookgeur-neutraliseren-tabac-neutral): Verwijder hardnekkige rookgeur met Tabac Neutral van Ambielectric. Neutraliseert rooklucht en verspreidt een frisse, luxe geur die minimaal 30 dagen aanhoudt.
-  Updated: 2026-12-11T12:33:57Z
+  Updated: 2026-12-16T23:45:04Z
   Total Products: 3
 - [Frutos Rojos huisparfum: Een sappige fruitgeur met rode vruchten, tropische accenten en zachte vanille](https://geurfris.nl/collections/huisparfum-rode-vruchten): Ontdek Frutos Rojos huisparfum van Ambielectric. Een fruitige geur met aardbei, framboos, ananas, kokos, vanille en perzik voor een frisse en zomerse sfeer.
-  Updated: 2026-10-01T22:24:58Z
+  Updated: 2026-12-16T23:45:04Z
   Total Products: 0
 - [Citronella – Fris, bloemig en sprankelend zonnig](https://geurfris.nl/collections/huisparfum-citronella): Ontdek Citronella huisparfum van Ambielectric. Een frisse geur met bergamot, citronella, oranjebloesem, jasmijn en amber voor een luxe zomerse geurbeleving.
-  Updated: 2026-11-29T10:57:22Z
+  Updated: 2026-12-16T23:45:04Z
   Total Products: 1
 - [Speciaal tegen dierengeuren](https://geurfris.nl/collections/speciaal-tegen-dierengeuren): Ontdek onze professionele oplossingen om hardnekkige dierengeuren snel en effectief te verwijderen. Onze geurdiffusers en navullingen neutraliseren  - GeurFris.nl
-  Updated: 2026-12-11T12:33:57Z
+  Updated: 2026-12-16T23:45:05Z
   Total Products: 4
 - [CKO – Frisgroen, kruidig en vol karakter](https://geurfris.nl/collections/cko): CKO: frisgroen met citrus, bloemen en fougère. Afgerond met amber, musk en hout. Natuurlijk, karaktervol en elegant – een geur met persoonlijkheid.
-  Updated: 2026-12-01T20:41:15Z
+  Updated: 2026-12-16T23:45:05Z
   Total Products: 3
 - [Active - Verfrissend en Energiegevend](https://geurfris.nl/collections/active): Ervaar de opwekkende kracht van Active: een frisse geur met appel, ananas en watermeloen. Breng energie en positiviteit in elke ruimte met GeurFris.
-  Updated: 2026-11-22T15:07:36Z
+  Updated: 2026-12-16T23:45:05Z
   Total Products: 0
 - [Caramelo – Warme, Zoete Geur met Romige Vanilletonen voor een Gastvrije Sfeer](https://geurfris.nl/collections/caramelo-warme-zoete-geur-met-romige-vanilletonen-voor-een-gastvrije-sfeer): Ontdek Caramelo: een warme, zoete geur met romige melktonen, gourmand hartnoten en zachte vanillebasis. Perfect voor een uitnodigende en gezellige sfeer.
-  Updated: 2026-12-01T20:41:13Z
+  Updated: 2026-12-16T23:45:05Z
   Total Products: 1
 - [Arabian – Houtachtige, Kruidige Geur met Bloemige Accenten voor een Warme en Luxueuze Sfeer](https://geurfris.nl/collections/arabian): Ontdek Arabian: een houtachtige geur met bloemige en kruidige hartnoten, afgerond met een warme gourmand basis. Perfect voor een elegante en uitnodigende sfeer.
-  Updated: 2026-10-01T22:24:58Z
+  Updated: 2026-12-16T23:45:05Z
   Total Products: 0
 - [Een frisse, zachte geur met de vertrouwde charme van Baby Cologne](https://geurfris.nl/collections/huisparfum-baby-cologne): Ontdek Baby Cologne huisparfum van Ambielectric. Een frisse geur met citroen, oranjebloesem, muguet en witte musk voor een schone en verzorgde sfeer.
-  Updated: 2026-10-01T22:24:58Z
+  Updated: 2026-12-16T23:45:05Z
   Total Products: 0
 - [Huisparfum COR: Een elegante geur met frisse citrus, poederige iris en een warme houtachtige basis](https://geurfris.nl/collections/huisparfum-cor): Ontdek Cor huisparfum van Ambielectric. Een elegante geur met bergamot, sinaasappel, iris, patchouli, amber en vanille voor een warme en luxe geurbeleving.
-  Updated: 2026-12-01T20:41:17Z
+  Updated: 2026-12-16T23:45:06Z
   Total Products: 1
 - [Huisparfum Affair: Elegante frisheid met een warm bloemig karakter](https://geurfris.nl/collections/affair): Ontdek Affair: een frisse geur met munt, zeeakkoord en amber. Voor een moderne, energieke sfeer. Professionele navulling bij GeurFris
-  Updated: 2026-12-01T20:41:22Z
+  Updated: 2026-12-16T23:45:06Z
   Total Products: 1
 - [White Tea & Ginger – Verfijnd aromatisch met een kruidige, schone frisheid](https://geurfris.nl/collections/white-tea-ginger): White Tea &amp; Ginger (Witte Thee &amp; Gember) is een frisse, kruidige geur met witte thee, gember en cederhout. Voor rust, frisheid en stijl. GeurFris.nl
-  Updated: 2026-12-10T12:25:03Z
+  Updated: 2026-12-16T23:45:06Z
   Total Products: 1
 - [Bambú – Flor de Loto – De rust van een luxe wellnessomgeving](https://geurfris.nl/collections/frisse-bloemengeur): Bambú – Flor de Loto (Bamboe – Lotusbloem) is een frisse geur met lavendel, lotus en amber. Bloemig, licht kruidig en ontspannend. GeurFris.nl
-  Updated: 2026-10-01T22:24:59Z
+  Updated: 2026-12-16T23:45:06Z
   Total Products: 0
 - [Huisparfum Lavendel Een rustgevende lavendelgeur met frisse kruiden en warme houtnoten](https://geurfris.nl/collections/huisparfum-lavendel): Ontdek huisparfum Lavendel van Ambielectric. Een aromatische geur met lavendel, eucalyptus, rozemarijn, mos en sandelhout voor een rustgevende sfeer.
-  Updated: 2026-11-29T13:00:30Z
+  Updated: 2026-12-16T23:45:06Z
   Total Products: 0
 - [Gardenia – Een elegante bloemengeur met frisse en houtachtige accenten](https://geurfris.nl/collections/huisparfum-gardenia): Ontdek Gardenia huisparfum van Ambielectric. Een elegante geur met gardenia, jasmijn, roos, grapefruit en warme houtnoten voor een luxe geurbeleving.
-  Updated: 2026-10-01T22:24:59Z
+  Updated: 2026-12-16T23:45:06Z
   Total Products: 0
 - [Fresa – Een sappige fruitgeur met een speels zoet karakter](https://geurfris.nl/collections/aardbei-fresa-fruitig): Fresa is een vrolijke geur met aardbei, munt en karamel. Fris, fruitig en speels. Ideaal voor kinderruimtes en winkels. Verkrijgbaar bij GeurFris.
-  Updated: 2026-12-01T20:41:27Z
+  Updated: 2026-12-16T23:45:07Z
   Total Products: 2
 - [Flor – Een elegante bloemengeur met een warme, verfijnde basis](https://geurfris.nl/collections/flor-zacht-bloemig): Flor is een zachte geur met ylang, perzik en vanille. Bloemig en romig met een warme houtbasis. Elegant en tijdloos. Verkrijgbaar bij GeurFris.
-  Updated: 2026-10-01T22:24:59Z
+  Updated: 2026-12-16T23:45:07Z
   Total Products: 0
 - [Pétalos de Rosa huisparfum: Een romantische rozengeur met dauwfrisse bloemen en warm cederhout](https://geurfris.nl/collections/huisparfum-rozengeur): Ontdek Pétalos de Rosa huisparfum van Ambielectric. Een elegante rozengeur met jasmijn, frisse groene noten en warm cederhout voor een romantische sfeer.
-  Updated: 2026-10-01T22:24:59Z
+  Updated: 2026-12-16T23:45:07Z
   Total Products: 0
 - [Huisparfum Blue: Een frisse citrusgeur met elegante bloemen en warme witte musk](https://geurfris.nl/collections/huisparfum-blue): Ontdek Blue huisparfum van Ambielectric. Een frisse geur met mandarijn, citroen, cassis, roos, jasmijn, cederhout en witte musk voor een luxe geurbeleving.
-  Updated: 2026-11-29T12:48:46Z
+  Updated: 2026-12-16T23:45:07Z
   Total Products: 1
 - [Huisparfum Aloë Vera: Puur, fris en in balans](https://geurfris.nl/collections/huisparfum-aloe-vera-rustgevend): Ontdek onze huisparfum aloë vera rustgevend: zacht, fris en kalmerend. Breng een ontspannen sfeer in huis met een natuurlijke geurbeleving.
-  Updated: 2026-10-01T22:24:59Z
+  Updated: 2026-12-16T23:45:07Z
   Total Products: 0
 - [Spa huisparfum: Een frisse wellnessgeur met bloemige elegantie en warme houtnoten](https://geurfris.nl/collections/huisparfum-spa-ontspanning): Ontdek Spa huisparfum van Ambielectric. Een frisse wellnessgeur met appel, lavendel, roos, aquatische noten en warme houtsoorten voor een ontspannen sfeer.
-  Updated: 2026-12-01T20:41:27Z
+  Updated: 2026-12-16T23:45:07Z
   Total Products: 2
 - [Frisse zeelucht voor ieder interieur](https://geurfris.nl/collections/huisparfum-frisse-zeebries): Ontdek huisparfum frisse zeebries met mariene frisheid en krachtige geuraccenten. Creëer een schoon, rustgevend en stijlvol thuisgevoel.
-  Updated: 2026-12-01T20:41:20Z
+  Updated: 2026-12-19T12:23:55Z
   Total Products: 3
 - [Huisgeur Relax – kruidig, rustgevend en warm](https://geurfris.nl/collections/huisgeur-relax): Ontdek huisgeur relax: kruidig, rustgevend en warm. Creëer thuis direct meer sfeer, ontspanning en comfort met deze unieke geur.
-  Updated: 2026-10-01T22:24:59Z
+  Updated: 2026-12-16T23:45:08Z
   Total Products: 0
 - [Verde Limon huisparfum: Een frisse citrusgeur met aromatische kruiden en warme amber](https://geurfris.nl/collections/huisparfum-groene-limoen): Ontdek Verde Limón huisparfum van Ambielectric. Een frisse geur met citrus, citroenverbena, salie, litsea cubeba en amber voor natuurlijke en luxe geurbeleving.
-  Updated: 2026-10-01T22:24:59Z
+  Updated: 2026-12-16T23:45:08Z
   Total Products: 0
 - [Huisparfum kaneelgeur? Warme elegantie met een vleugje kaneel](https://geurfris.nl/collections/huisparfum-kaneelgeur): Ontdek huisparfum kaneelgeur met Canela: warm, kruidig en verleidelijk. Creëer direct een sfeervol en uitnodigend interieur.
-  Updated: 2026-10-01T22:24:59Z
+  Updated: 2026-12-16T23:45:08Z
   Total Products: 0
 - [Een elegante jasmijngeur met zachte witte bloemen en een warme, sensuele basis](https://geurfris.nl/collections/huisparfum-jasmijn): Ontdek Jasmijn huisparfum van Ambielectric. Een elegante bloemengeur met jasmijn, honing, witte musk en sandelhout voor een luxe en langdurige geurbeleving.
-  Updated: 2026-10-01T22:24:59Z
+  Updated: 2026-12-16T23:45:08Z
   Total Products: 0
 - [Neutraliserende geuren – Weg met nare luchtjes, welkom frisse sfeer](https://geurfris.nl/collections/neutraliserende-geuren): Neutraliserende geuren helpen nare luchtjes snel weg te nemen en zorgen voor een frisse, aangename sfeer in huis, op kantoor of in elke ruimte.
-  Updated: 2026-12-11T12:33:57Z
+  Updated: 2026-12-16T23:45:08Z
   Total Products: 5
 - [Ambielectric navullingen voor Star diffuser – Compacte kracht voor kleinere ruimtes](https://geurfris.nl/collections/ambielectric-star-navullingen): Bestel Ambielectric Star navullingen voor geurverwijderaars en luxe huisparfums. Minimaal 30 dagen werking. Geschikt voor ruimtes tot 200 m³.
-  Updated: 2026-11-29T12:27:24Z
+  Updated: 2026-12-16T23:45:09Z
   Total Products: 4
 - [Geurmarketing is Geen Kostenpost, Maar een Directe ROI-Strategie. Verhoog Uw Verkoop tot 30%.](https://geurfris.nl/collections/geurmarketing): Ontdek hoe professionele geurmarketing uw omzet kan verhogen. Ervaar de kracht van Ambielectric en verleng de verblijfstijd door strategisch geurgebruik.
-  Updated: 2026-12-11T12:33:57Z
+  Updated: 2026-12-19T12:23:55Z
   Total Products: 4
 - [Frisse Geuren voor Thuis en Werk - GeurFris](https://geurfris.nl/collections/frisse-geuren): Ontdek frisse geuren voor thuis en werk! Frisse geuren voor schoon, luchtig gevoel. Ideaal voor elke ruimte en geurverspreiders.
-  Updated: 2026-12-10T12:25:03Z
+  Updated: 2026-12-19T12:23:55Z
   Total Products: 17
 - [Fruitige Geuren voor Elke Ruimte - Energiek & Fris](https://geurfris.nl/collections/fruitige-geuren): Ontdek fruitige geuren die elke ruimte fris, energiek en uitnodigend maken. Perfect voor een vrolijke sfeer in huis.
-  Updated: 2026-12-10T12:25:03Z
+  Updated: 2026-12-19T12:23:55Z
   Total Products: 10
 - [Kalmerende Geuren voor Ontspanning en Rust](https://geurfris.nl/collections/kalmerende-geuren): Ontdek kalmerende geuren die helpen bij ontspanning, stress verminderen en een rustige sfeer creëren in huis, slaapkamer of werkruimte.
-  Updated: 2026-12-10T12:25:03Z
+  Updated: 2026-12-19T12:23:55Z
   Total Products: 13
 - [Bloemige Stopcontact Geuren voor een Elegante Sfeer](https://geurfris.nl/collections/bloemige-stopcontact-geuren): Ontdek bloemige stopcontact geuren voor een frisse, elegante sfeer in huis. Kies de juiste bloemige geur voor elke ruimte en stemming.
-  Updated: 2026-12-10T12:25:03Z
+  Updated: 2026-12-19T12:23:55Z
   Total Products: 13
 - [Houtachtige en Warme Geuren voor Luxe en Comfort](https://geurfris.nl/collections/houtachtige-warme-geuren): Ontdek houtachtige en warme geuren die luxe, rust en comfort brengen. Ideaal voor een sfeervolle, elegante en gezellige uitstraling.
-  Updated: 2026-12-11T12:33:57Z
+  Updated: 2026-12-16T23:45:10Z
   Total Products: 6
 - [Geurmarketing proefplaatsing? Verwelkom je klanten en medewerkers met de juiste geurbeleving](https://geurfris.nl/collections/geurmarketing-proefplaatsing-zakelijk): Ontdek hoe geurmarketing proefplaatsing klanten en medewerkers verwelkomt met een passende geurbeleving die merk, sfeer en comfort versterkt.
-  Updated: 2026-12-11T12:33:57Z
+  Updated: 2026-12-16T23:45:10Z
   Total Products: 1
 - [Effectieve dierengeurverwijderaars voor een fris huishouden](https://geurfris.nl/collections/segment-dierengeur-verwijderaars): Ontdek effectieve dierengeurverwijderaars voor een fris huishouden. Verwijder hardnekkige geuren snel en houd je woning aangenaam schoon.
-  Updated: 2026-12-11T12:33:57Z
+  Updated: 2026-12-16T23:45:10Z
   Total Products: 4
 - [Effectieve oplossingen voor rookgeur verwijderen](https://geurfris.nl/collections/rookgeur-verwijderen): Ontdek effectieve methodes om rookgeur verwijderen van textiel en stoffen. Verfris uw meubels en kleding vandaag nog met onze tips en producten.
-  Updated: 2026-12-11T12:33:57Z
+  Updated: 2026-12-16T23:45:10Z
   Total Products: 4
 - [Effectieve technieken om toiletgeur volledig te verwijderen](https://geurfris.nl/collections/toiletgeur-verwijderen): Houd je toilet langdurig fris met geurstokjes en elektrische diffusers van GeurFris. Kies uit luxe huisparfums of geurverwijderaars voor elke toiletruimte.
-  Updated: 2026-11-29T12:27:24Z
+  Updated: 2026-12-17T12:31:03Z
   Total Products: 8
 - [Keukengeur verwijderen zonder geuren te maskeren](https://geurfris.nl/collections/keukengeur-verwijderen): Verwijder hardnekkige keukengeuren van vis, ui, knoflook en frituren. Ontdek geurstokjes en elektrische diffusers voor een langdurig frisse keuken.
-  Updated: 2026-11-29T12:27:24Z
+  Updated: 2026-12-17T12:31:03Z
   Total Products: 8
 - [Geurverwijderaars voor bedrijfsruimtes - Altijd fris](https://geurfris.nl/collections/bedrijfsruimte-geurverwijderaars): Houd kantoren, winkels en andere bedrijfsruimtes langdurig fris. Ontdek geurverwijderaars en luxe huisparfums voor een professionele geurbeleving.
-  Updated: 2026-12-11T12:33:57Z
+  Updated: 2026-12-19T12:23:55Z
   Total Products: 5
 - [Complete geurverspreider Ambielectric Plus kits – Alles-in-één voor een frisse start](https://geurfris.nl/collections/complete-geurverspreider-ambielectric-plus): Creëer een fijne geurbeleving met complete geurverspreider kits. Bevat een hoogwaardige diffuser en navulling voor langdurig frisse resultaten.
-  Updated: 2026-12-11T12:33:57Z
+  Updated: 2026-12-19T12:23:55Z
   Total Products: 9
 - [Complete geurverspreider kits voor kleinere ruimtes](https://geurfris.nl/collections/complete-geurverspreider-ambielectric-star-kits): Ontdek complete geurverspreider kits voor kleinere ruimtes. Inclusief hoogwaardige diffuser en navulling, creëer een langdurig frisse geurbeleving.
-  Updated: 2026-11-29T12:27:24Z
+  Updated: 2026-12-17T12:31:03Z
   Total Products: 2
 - [Fuji huisparfum: Een frisse bloemengeur met mariene elegantie](https://geurfris.nl/collections/huisparfum-fuji): Ontdek Fuji huisparfum van Ambielectric. Een frisse geur met witte rozen, mariene noten, iris en warme houtaccenten. Voor een elegante geurbeleving in huis.
-  Updated: 2026-10-01T22:25:00Z
+  Updated: 2026-12-16T23:45:11Z
   Total Products: 0
 - [Mango huisparfum: Een tropische fruitgeur vol zonnige frisheid en zachte vanille](https://geurfris.nl/collections/huisparfum-mango): Ontdek Mango huisparfum van Ambielectric. Een tropische geur met mango, meloen, grapefruit, aardbei, framboos en zachte vanille voor een frisse zomerse sfeer.
-  Updated: 2026-12-01T20:41:24Z
+  Updated: 2026-12-16T23:45:11Z
   Total Products: 1
 - [Manzana Canela: Een warme fruitgeur met frisse appel, zoete aardbei en zachte kaneel](https://geurfris.nl/collections/huisparfum-appel-kaneel): Ontdek Appel & Kaneel huisparfum van Ambielectric. Een warme geur met appel, aardbei, kaneel en vanille voor een gezellige en luxe sfeer in huis.
-  Updated: 2026-12-10T12:25:03Z
+  Updated: 2026-12-19T12:23:55Z
   Total Products: 2
 - [Huisparfum Narciso: Een elegante bloemengeur met frisse citrus, Bulgaarse roos en zachte witte musk](https://geurfris.nl/collections/huisparfum-narciso): Ontdek Narciso huisparfum van Ambielectric. Een elegante geur met Bulgaarse roos, tuberoos, witte musk, patchouli en frisse citrus voor een luxe geurbeleving.
-  Updated: 2026-10-01T22:25:00Z
+  Updated: 2026-12-16T23:45:12Z
   Total Products: 0
 - [Huisparfum Orient: Een warme oriëntaalse geur met vanille, witte bloemen en een verfijnde gourmand-basis](https://geurfris.nl/collections/huisparfum-orient): Ontdek Orient huisparfum van Ambielectric. Een luxe geur met vanille, karamel, jasmijn, oranjebloesem, amber en sandelhout voor een warme en verfijnde geurbelev
-  Updated: 2026-10-01T22:25:00Z
+  Updated: 2026-12-16T23:45:12Z
   Total Products: 0
 - [Victoria huisparfum: Een frisse maritieme geur met aromatische kruiden en een warme houtbasis](https://geurfris.nl/collections/huisparfum-victoria): Ontdek Victoria huisparfum van Ambielectric. Een frisse geur met grapefruit, lavendel, mariene noten, sandelhout en witte musk voor een luxe geurbeleving.
-  Updated: 2026-10-01T22:25:00Z
+  Updated: 2026-12-16T23:45:12Z
   Total Products: 0
 - [AnimalFresh Neutralizer – Neutraliseert dierengeuren en laat een frisse, neutrale geur achter](https://geurfris.nl/collections/dierengeur-neutraliseren-animalfresh-neutralizer): Neutraliseer hardnekkige geuren van honden, katten en andere huisdieren met AnimalFresh Neutralizer. Werkt minimaal 30 dagen. Bezoek de shop: GeurFris.nl
-  Updated: 2026-10-01T22:25:00Z
+  Updated: 2026-12-16T23:45:12Z
   Total Products: 0
 - [AnimalFresh Citrus – Neutraliseert dierengeuren met een frisse citrusgeur](https://geurfris.nl/collections/dierengeur-verwijderen-citrus): Neutraliseer hardnekkige geuren van honden en katten met AnimalFresh Citrus. Frisse citrusgeur, minimaal 30 dagen werking, verwijder nu huisdier geur.
-  Updated: 2026-11-21T19:25:51Z
+  Updated: 2026-12-16T23:45:12Z
   Total Products: 0
 - [Huisparfum Brisa Azul: Brisa Azul – Een frisse maritieme geur met de kracht van de oceaan](https://geurfris.nl/collections/brisa-azul-huisparfum): Brisa Azul is een luxe huisparfum met frisse citrus, maritieme noten en warme houtaccenten. Geniet minimaal 30 dagen van een frisse en ontspannen geurbeleving.
-  Updated: 2026-12-01T20:41:20Z
+  Updated: 2026-12-19T12:23:55Z
   Total Products: 3
 - [Geurkompas voor het perfect kiezen van geuren](https://geurfris.nl/collections/geurkompas): Ontdek het geurkompas kopen om de perfecte geur voor elke gelegenheid te ontdekken. Vind jouw ideale geur met ons unieke geurkompas.
-  Updated: 2026-10-01T22:25:01Z
+  Updated: 2026-12-16T23:45:13Z
   Total Products: 0
 - [Geurkompas voor het perfect kiezen van geuren voor bedrijven en kantoren](https://geurfris.nl/collections/geur-kompas-zakelijk): Ontdek de ideale geurbeleving voor thuis en kantoor. Met het GeurFris GeurKompas vindt u eenvoudig de geur die past bij uw ruimte, sfeer en uitstraling.
-  Updated: 2026-11-26T21:41:49Z
+  Updated: 2026-12-16T23:45:13Z
   Total Products: 0
 - [Rattenstop](https://geurfris.nl/collections/fresa-een-sappige-fruitgeur-met-een-speels-zoet-karakter-kopie): Ervaar de sappige fruitgeur Aardbei parfum met frisse citrus, die elke ruimte verfrist. Fresa biedt een zomerse, uitnodigende sfeer voor iedere gelegenheid.
-  Updated: 2026-08-30T16:09:28Z
+  Updated: 2026-12-16T23:45:13Z
   Total Products: 0
 - [Abeto – Een frisse bosgeur met aromatische kruiden en warme houttonen](https://geurfris.nl/collections/abeto-dennengeur): Ontdek Abeto: een frisse dennengeur met eucalyptus, rozemarijn en warme houttonen. Bekijk de geurcompositie en kies een passende navulling.
-  Updated: 2026-12-03T20:56:08Z
+  Updated: 2026-12-16T23:45:13Z
   Total Products: 0
 
 ## Blogs
@@ -878,11 +865,11 @@
     Author: Claudia van GeurFris
     Tags: automatische geurverspreider, woonkamer
   - [Discover Ambielectric White Tea & Ginger Refill - GeurFris.nl](https://geurfris.nl/blogs/nieuws/ambielectric-geur-navulling-white-tea-gember): Discover Ambielectric White Tea & Ginger Refill - GeurFris.nl
-    Updated: 2026-11-29T12:53:13Z
-    Author: FirstClick
+    Updated: 2026-12-13T11:54:20Z
+    Author: Claudia van GeurFris
   - [Ambielectric Geur Navulling: White Tea & Gember - GeurFris.nl](https://geurfris.nl/blogs/nieuws/ambielectric-geur-navulling-white-tea-gember-38oh): Ambielectric Geur Navulling: White Tea & Gember - GeurFris.nl
-    Updated: 2026-11-29T12:51:39Z
-    Author: FirstClick
+    Updated: 2026-12-13T11:54:36Z
+    Author: Claudia van GeurFris
   - [Hondengeur verwijderen? 10 praktische tips | GeurFris](https://geurfris.nl/blogs/nieuws/hondengeur-verwijderen-tips): Hondengeur verwijderen? 10 praktische tips | GeurFris
     Updated: 2026-11-27T12:26:17Z
     Author: Claudia van GeurFris
@@ -1012,6 +999,22 @@
   - [Een vaste huisgeur kiezen met een geurverspreider | GeurFris](https://geurfris.nl/blogs/nieuws/vaste-huisgeur-kiezen-met-geurverspreider): Een vaste huisgeur kiezen met een geurverspreider | GeurFris
     Updated: 2026-11-26T21:17:49Z
     Author: Claudia van GeurFris
+  - [Hoe verwijder je nare geuren in huis effectief?](https://geurfris.nl/blogs/nieuws/nare-geuren-verwijderen-in-huis): Hoe verwijder je nare geuren in huis effectief?
+    Updated: 2026-12-17T17:01:57Z
+    Author: Claudia van GeurFris
+    Tags: geurverspreider veilig voor huisdieren, hoe nare geuren in huis verwijderen, huisdiergeur uit huis verwijderen, kooklucht verwijderen, muffe geur in huis verwijderen, nare geuren verwijderen
+  - [Professionele geurverspreider 400 m³ kopen | GeurFris](https://geurfris.nl/blogs/nieuws/professionele-geurverspreider-tot-400-m3-aankoopgids): Professionele geurverspreider 400 m³ kopen | GeurFris
+    Updated: 2026-12-17T17:01:51Z
+    Author: Claudia van GeurFris
+    Tags: geurverspreider 400 m3, geurverspreider navulling, geurverspreider onderhoud, geurverspreider voor 400 m³, professionele geurverspreider 400 m3 kopen
+  - [Geurmarketing in winkels: meet de klantbeleving](https://geurfris.nl/blogs/nieuws/geurmarketing-in-winkels-zo-test-je-het-effect): Geurmarketing in winkels: meet de klantbeleving
+    Updated: 2026-12-17T17:01:44Z
+    Author: Claudia van GeurFris
+    Tags: geurmarketing klanten
+  - [Aurelian alternatief: waterloos vergeleken](https://geurfris.nl/blogs/nieuws/aurelian-alternatief-geurverspreiding): Aurelian alternatief: waterloos vergeleken
+    Updated: 2026-12-18T09:11:58Z
+    Author: Claudia van GeurFris
+    Tags: aurelian alternatief, aurelian alternatief voor geurverspreiding, geurverspreider die nare geuren neutraliseert, geurverspreider voor grote ruimte, geurverspreider voor huisdieren, waterloze geurverspreider
 
 ## Store Pages
 
@@ -1227,8 +1230,8 @@
   Updated: 2026-11-22T09:07:27Z
 - [Smart Home Geurmanagement: Automatisch Dierengeur Neutraliseren](https://geurfris.nl/pages/smart-home-geur-automatiseren-neutraliseren): Introductie: De Onzichtbare Automatisering van Comfort In het tijdperk van de slimme woning zijn thermostaten, verlichting en beveiliging al volled...
   Updated: 2025-12-09T22:27:01Z
-- [Geur neutraliseren in huis | Bron aanpakken en ventileren](https://geurfris.nl/pages/de-kunst-van-geur-verwijderen-van-maskeren-naar-neutraliseren): /* BASIS */ .gf-odor { --gf-navy: #101d46; --gf-cyan: #21a9c2; --gf-cyan-dark: #178fa8; --gf-text: #536476; --gf-soft: #f5f9fa; --gf-border: #dceae...
-  Updated: 2026-11-26T21:25:50Z
+- [Geur neutraliseren en verwijderen in huis | Bron aanpakken en ventileren](https://geurfris.nl/pages/de-kunst-van-geur-verwijderen-van-maskeren-naar-neutraliseren): /* BASIS */ .gf-odor { --gf-navy: #101d46; --gf-cyan: #21a9c2; --gf-cyan-dark: #178fa8; --gf-text: #536476; --gf-soft: #f5f9fa; --gf-border: #dceae...
+  Updated: 2026-12-15T07:13:03Z
 - [Geur Neutraliseren of Maskeren? Nare Geuren Aanpakken | GeurFris](https://geurfris.nl/pages/geur-neutraliseren-permanent): .gf-neutralize-science { --gf-navy: #101d46; --gf-navy-2: #172b50; --gf-cyan: #23bfce; --gf-cyan-dark: #1594aa; --gf-text: #5d6b7c; --gf-soft: #f4f...
   Updated: 2026-11-08T21:17:45Z
 - [Muffe Geur Bestrijden: Schimmel & Vochtlucht Permanent Weg](https://geurfris.nl/pages/muffe-geur-bestrijden): De geur van vocht, kelders en stilstaande lucht, beter bekend als de muffe geur, is een van de meest hardnekkige en ongezonde geurproblemen die een...
@@ -1306,7 +1309,7 @@
 - [Geurverspreider voor in Huis: Welke Past bij Jou? | GeurFris](https://geurfris.nl/pages/geurverspreider-voor-in-huis): .gf-content { line-height: 1.7; } .gf-content h2 { margin-top: 42px; margin-bottom: 16px; } .gf-content h3 { margin-top: 30px; margin-bottom: 12px;...
   Updated: 2026-09-22T21:45:03Z
 - [Elektrische geurverspreider voor thuis | GeurFris](https://geurfris.nl/pages/elektrische-geurverspreider-zonder-water): /* ========================================================= GEURFRIS – ELEKTRISCHE GEURVERSPREIDER ZONDER WATER ==================================...
-  Updated: 2026-11-13T12:11:40Z
+  Updated: 2026-12-13T23:08:33Z
 - [Geurdiffuser of Geurverspreider: Wat is het Verschil? | GeurFris](https://geurfris.nl/pages/geurdiffuser-of-geurverspreider): .gf-content { line-height: 1.7; } .gf-content h2 { margin-top: 42px; margin-bottom: 16px; } .gf-content h3 { margin-top: 30px; margin-bottom: 12px;...
   Updated: 2026-09-12T21:58:29Z
 - [Geurverspreider voor Grote Ruimte tot 400 m³ | GeurFris](https://geurfris.nl/pages/geurverspreider-grote-ruimte): .gf-content { line-height: 1.7; } .gf-content h2 { margin-top: 42px; margin-bottom: 16px; } .gf-content h3 { margin-top: 30px; margin-bottom: 12px;...
@@ -1371,7 +1374,7 @@
 ## Policies
 
 - [Privacy Policy](https://geurfris.nl/policies/privacy-policy)
-  Updated: 2026-12-10T23:33:04Z
+  Updated: 2026-12-15T17:21:36Z
 - [Refund Policy](https://geurfris.nl/policies/refund-policy)
   Updated: 2025-05-21T16:19:48Z
 - [Terms of Service](https://geurfris.nl/policies/terms-of-service)
