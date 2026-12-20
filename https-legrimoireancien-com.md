@@ -6,7 +6,7 @@
 - Timezone: Europe/Paris
 - Created At: 2025-11-30T11:10:10Z
 - Contact Email: contact@legrimoireancien.com
-- Updated At: 2026-12-12T01:46:20.157Z
+- Updated At: 2026-12-20T01:19:05.621Z
 
 ## Products
 
@@ -445,7 +445,7 @@
   Image: https://cdn.shopify.com/s/files/1/1007/1333/3061/files/rendez-vous-8392692.webp?v=1793544911
   Price: 50,00 € EUR
 - [Carte-cadeau Le Grimoire Ancien - © 2026 Le Grimoire Ancien](https://legrimoireancien.com/products/carte-cadeau-le-grimoire-ancien): Buy Carte-cadeau Le Grimoire Ancien for only €10.00 at © 2026 Le Grimoire Ancien!
-  Updated: 2026-11-01T15:00:12Z
+  Updated: 2026-12-15T03:43:21Z
   Vendor: Le Grimoire Ancien
   Product Type: Carte-cadeau
   Availability: Available
@@ -859,7 +859,7 @@
   Image: https://cdn.shopify.com/s/files/1/1007/1333/3061/files/loracle-des-contrats-dames-comprendre-et-debloquer-vos-relations-amoureuses-3736942.webp?v=1793545192
   Price: 29,90 € EUR
 - [Le Grand Oracle des réponses célestes – Oracle divinatoire français de 110 cartes - © 2026 Le Grimoire Ancien](https://legrimoireancien.com/products/le-grand-oracle-des-reponses-celestes-oracle-divinatoire-francais-de-110-cartes-pour-des-reponses-simples-immediates-et-precises-carte-au-petit-format): Buy Le Grand Oracle des réponses célestes – Oracle divinatoire français de 110 cartes for only €29.90 at © 2026 Le Grimoire Ancien!
-  Updated: 2026-11-23T16:08:31Z
+  Updated: 2026-12-18T18:05:25Z
   Vendor: Le Grimoire Ancien
   Product Type: Coffret Divinatoire
   Availability: Available
@@ -1789,7 +1789,7 @@
   Updated: 2026-11-25T12:36:27Z
   Total Products: 136
 - [Savoirs anciens : découvrez la richesse des connaissances oubliées](https://legrimoireancien.com/collections/savoirs-anciens): Découvrez l'univers fascinant des savoirs anciens , où se rencontrent les traditions millénaires et la sagesse des ancêtres. Nos produits mettent en lumière la richesse de ces connaissances oubliées, redonnant vie à des pratiques et philosophies qui ont façonné nos civilisations. Chaque article de cette collection est soigneusement sélectionné pour sa valeur culturelle et historique, offrant à la fois un esthétisme unique et une pertinence dans notre monde moderne. Une immersion dans l'histoire Les savoirs anciens ne se limitent pas à des objets : ils racontent des histoires. Chaque pièce de notre collection est une porte d'entrée vers le passé. En adoptant ces produits, vous ne faites pas seulement un achat ; vous devenez le gardien d'un héritage riche qui mérite d'être célébré et partagé. - © 2026 Le Grimoire Ancien
-  Updated: 2026-12-09T16:50:19Z
+  Updated: 2026-12-16T12:41:23Z
   Total Products: 212
 - [Tarots et Oracles : éveillez votre intuition avec des outils de divination uniques](https://legrimoireancien.com/collections/oracles): Bienvenue dans notre collection exclusive de Tarots et oracles , une sélection soigneusement choisie pour éveiller votre intuition. Que vous soyez novice ou expert en divination, ces outils uniques vous accompagneront dans votre cheminement spirituel, enrichissant votre compréhension de vous-même et de l'univers qui vous entoure. Ne manquez pas l'occasion d'éveiller votre intuition et de transformer votre vie avec nos Tarots et oracles . Explorez notre collection dès maintenant et trouvez le jeu qui résonne en vous. Chaque jeu est une porte ouverte à un monde de possibilités et de compréhension. Alors n'attendez plus, faites le premier pas sur le chemin de la découverte personnelle ! - © 2026 Le Grimoire Ancien
   Updated: 2026-11-24T12:36:54Z
@@ -1816,13 +1816,13 @@
   Updated: 2026-11-02T14:07:16Z
   Total Products: 96
 - [APPPlaza - Best Sellers](https://legrimoireancien.com/collections/appplaza-best-sellers): - © 2026 Le Grimoire Ancien
-  Updated: 2026-12-09T17:02:47Z
+  Updated: 2026-12-16T12:41:23Z
   Total Products: 1431
 - [AVADA - Best Sellers](https://legrimoireancien.com/collections/avada-best-sellers): - © 2026 Le Grimoire Ancien
-  Updated: 2026-12-09T17:02:47Z
+  Updated: 2026-12-16T12:41:23Z
   Total Products: 1431
 - [Tous les livres de la Boutique](https://legrimoireancien.com/collections/all): Tout notre catalogue : grimoires anciens, tarots, oracles, philosophie orientale et développement personnel. Des livres choisis avec soin pour chaque chemin.
-  Updated: 2026-12-09T16:53:13Z
+  Updated: 2026-12-16T12:41:23Z
   Total Products: 1405
 - [Accessoires de la Librairie](https://legrimoireancien.com/collections/accessoires-esoteriques): Chaque rituel mérite ses instruments. Découvrez notre sélection d'accessoires  soigneusement choisis pour accompagner votre pratique divinatoire et spirituelle &amp; autres. Bougies rituelles, supports de tirage, pochettes de protection, cristaux et objets symboliques — chaque pièce est sélectionnée pour sa qualité, son authenticité et sa résonance énergétique. Des outils pensés pour sublimer vos séances de cartomancie, de méditation ou de travail intérieur. Le Grimoire Ancien vous invite à composer votre espace sacré avec intention. - © 2026 Le Grimoire Ancien
   Updated: 2026-11-02T14:07:17Z
@@ -2069,6 +2069,12 @@
     Author: Myriam Chamand - Le Grimoire Ancien
   - [Mystères du surnaturel une exploration captivante](https://legrimoireancien.com/blogs/infos/mysteres-du-surnaturel-une-exploration-captivante): Mystères du surnaturel une exploration captivante
     Updated: 2026-12-09T00:08:47Z
+    Author: Myriam Chamand - Le Grimoire Ancien
+  - [Les cristaux incontournables pour améliorer votre énergie personnelle](https://legrimoireancien.com/blogs/infos/les-cristaux-incontournables-pour-ameliorer-votre-energie-personnelle): Les cristaux incontournables pour améliorer votre énergie personnelle
+    Updated: 2026-12-14T00:07:29Z
+    Author: Myriam Chamand - Le Grimoire Ancien
+  - [Dossier complet pour débutants en alchimie cérémonielle](https://legrimoireancien.com/blogs/infos/dossier-complet-pour-debutants-en-alchimie-ceremonielle): Dossier complet pour débutants en alchimie cérémonielle
+    Updated: 2026-12-16T00:08:01Z
     Author: Myriam Chamand - Le Grimoire Ancien
 
 ## Store Pages
