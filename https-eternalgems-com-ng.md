@@ -6,7 +6,7 @@
 - Timezone: Africa/Algiers
 - Created At: 2018-10-08T16:46:06Z
 - Contact Email: Helpdesk.eternalgems@gmail.com
-- Updated At: 2026-12-13T00:15:55.242Z
+- Updated At: 2026-12-20T00:16:17.156Z
 
 ## Products
 
@@ -1486,34 +1486,7 @@
   - [10](https://eternalgems.com.ng/products/new-20?variant=43685084528729)
     Availability: Available
     Price: ₦115,000.00 NGN
-- [The Ashton Titanium Wedding Band | Brushed Silver Comfort Fit Ring](https://eternalgems.com.ng/products/new-21): Shop The Ashton Titanium Wedding Band featuring a satin-brushed finish, polished triple groove detailing, comfort-fit interior, complimentary engraving, luxury gift box, 7-day size exchange, and one-year warranty.
-  Updated: 2026-08-28T18:05:12Z
-  Vendor: Eternal Gems
-  Product Type: 
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0059/0505/5833/files/ChatGPT_Image_Jul_22_2026_09_17_13_PM.png?v=1784751558
-  - [6](https://eternalgems.com.ng/products/new-21?variant=43685081153625)
-    Availability: Available
-    Price: ₦50,000.00 NGN
-  - [7](https://eternalgems.com.ng/products/new-21?variant=43685081186393)
-    Availability: Available
-    Price: ₦50,000.00 NGN
-  - [8](https://eternalgems.com.ng/products/new-21?variant=43685081219161)
-    Availability: Available
-    Price: ₦50,000.00 NGN
-  - [9](https://eternalgems.com.ng/products/new-21?variant=43685081251929)
-    Availability: Available
-    Price: ₦50,000.00 NGN
-  - [10](https://eternalgems.com.ng/products/new-21?variant=43685081284697)
-    Availability: Available
-    Price: ₦50,000.00 NGN
-  - [11](https://eternalgems.com.ng/products/new-21?variant=43685081317465)
-    Availability: Available
-    Price: ₦50,000.00 NGN
-  - [12](https://eternalgems.com.ng/products/new-21?variant=43685081350233)
-    Availability: Available
-    Price: ₦50,000.00 NGN
-[List Continued](https://eternalgems.com.ng/a/llms-agent/llms.txt?shop=eternalgems.myshopify.com&type=PRODUCTS&cursor=eyJsYXN0X2lkIjo4MjgxOTI2MjM4Mjk3LCJsYXN0X3ZhbHVlIjoiODI4MTkyNjIzODI5NyJ9)
+[List Continued](https://eternalgems.com.ng/a/llms-agent/llms.txt?shop=eternalgems.myshopify.com&type=PRODUCTS&cursor=eyJsYXN0X2lkIjo4MjgxOTI0Nzk2NTA1LCJsYXN0X3ZhbHVlIjoiODI4MTkyNDc5NjUwNSJ9)
 
 ## Collections
 
@@ -3695,6 +3668,27 @@ Shop engagement rings, proposal rings, and wedding rings at our stores in Lagos,
   - [Unraveling Diamond Wedding Rings: An Essential Guide to Enduring Excellence](https://eternalgems.com.ng/blogs/know-your-rings/unraveling-diamond-wedding-rings-an-essential-guide-to-enduring-excellence): Unraveling Diamond Wedding Rings: An Essential Guide to Enduring Excellence
     Updated: 2026-12-12T00:42:55Z
     Author: Eternal Gems
+  - [Exploring Sterling Silver Engagement Rings: A Classic Choice for Proposals](https://eternalgems.com.ng/blogs/know-your-rings/exploring-sterling-silver-engagement-rings-a-classic-choice-for-proposals): Exploring Sterling Silver Engagement Rings: A Classic Choice for Proposals
+    Updated: 2026-12-13T00:32:11Z
+    Author: Eternal Gems
+  - [How to Decide Between Moissanite Proposal Rings and Diamond Engagement Rings](https://eternalgems.com.ng/blogs/know-your-rings/how-to-decide-between-moissanite-proposal-rings-and-diamond-engagement-rings): How to Decide Between Moissanite Proposal Rings and Diamond Engagement Rings
+    Updated: 2026-12-14T00:44:37Z
+    Author: Eternal Gems
+  - [5 Reasons Why Moissanite Engagement Rings Are Captivating Couples Today](https://eternalgems.com.ng/blogs/know-your-rings/5-reasons-why-moissanite-engagement-rings-are-captivating-couples-today): 5 Reasons Why Moissanite Engagement Rings Are Captivating Couples Today
+    Updated: 2026-12-15T00:44:09Z
+    Author: Eternal Gems
+  - [The Allure of 18k Gold Wedding Rings: A Timeless  for Love](https://eternalgems.com.ng/blogs/know-your-rings/the-allure-of-18k-gold-wedding-rings-a-timeless--for-love): The Allure of 18k Gold Wedding Rings: A Timeless  for Love
+    Updated: 2026-12-16T00:48:20Z
+    Author: Eternal Gems
+  - [Complete Guide to Choosing Your Dream Sterling Silver Engagement Rings](https://eternalgems.com.ng/blogs/know-your-rings/complete-guide-to-choosing-your-dream-sterling-silver-engagement-rings): Complete Guide to Choosing Your Dream Sterling Silver Engagement Rings
+    Updated: 2026-12-17T00:45:52Z
+    Author: Eternal Gems
+  - [Eternal Gems in Lagos: The Go-To Place for Top Wedding Rings](https://eternalgems.com.ng/blogs/know-your-rings/eternal-gems-in-lagos-the-go-to-place-for-top-wedding-rings): Eternal Gems in Lagos: The Go-To Place for Top Wedding Rings
+    Updated: 2026-12-18T00:46:03Z
+    Author: Eternal Gems
+  - [The Elegance of Titanium Rings and Tungsten Wedding Bands for the Modern Couple](https://eternalgems.com.ng/blogs/know-your-rings/the-elegance-of-titanium-rings-and-tungsten-wedding-bands-for-the-modern-couple): The Elegance of Titanium Rings and Tungsten Wedding Bands for the Modern Couple
+    Updated: 2026-12-19T00:44:25Z
+    Author: Eternal Gems
 - [Care & Tips](https://eternalgems.com.ng/blogs/care-tips): Read about taking care of your rings and how to retain their brilliance always. Find a variety of steps on maintaining sterling silver rings, gold plated rings, diamond rings, gold rings and much more.
 Visit Eternal Gems stores in Lagos, Abuja, Owerri, Ibadan | Nigeria for more info.
   - [How do you keep a silver ring from tarnishing?](https://eternalgems.com.ng/blogs/care-tips/how-do-you-keep-a-silver-ring-from-tarnishing)
@@ -3765,8 +3759,6 @@ How you should keep your engagement ring shiny?<br> <br> <br> Clean Your Ring. T
   Updated: 2026-07-14T22:23:05Z
 - [Contact us](https://eternalgems.com.ng/pages/get-in-touch): Whether you're planning a proposal, ordering a custom ring, or just have a question — our team is ready to help you 24/7. 3 Allen Avenue, Ikeja, la...
   Updated: 2026-06-01T01:31:00Z
-- [Why Choose Moissanite](https://eternalgems.com.ng/pages/why-choose-moissanite): Discover the Brilliance of Moissanite Rings At Eternal Gems, we believe every love story deserves a ring that captures its beauty, commitment, and ...
-  Updated: 2026-07-15T00:20:48Z
 - [Buying Guide](https://eternalgems.com.ng/pages/buying-guide): Buying the Perfect Ring Selecting an engagement ring is a deeply personal decision. Consider your partner's style, preferred metal, and lifestyle b...
   Updated: 2026-07-15T00:22:14Z
 - [Ring Care](https://eternalgems.com.ng/pages/ring-care): Ring Care Tips To keep your engagement ring looking its best: Clean it regularly using warm water and mild soap. Dry with a soft lint-free cloth. A...
