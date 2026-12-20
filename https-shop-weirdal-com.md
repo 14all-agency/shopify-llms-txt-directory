@@ -6,12 +6,12 @@
 - Timezone: America/Chicago
 - Created At: 2026-04-16T15:39:04Z
 - Contact Email: support@merchmadeeasy.com
-- Updated At: 2026-12-12T00:49:37.668Z
+- Updated At: 2026-12-20T00:31:38.873Z
 
 ## Products
 
 - [Script Logo Ladies Tee](https://shop.weirdal.com/products/script-logo-ladies-tee): Women's t-shirt featuring Weird Al Yankovic script printed on the front.
-  Updated: 2026-12-10T20:45:56Z
+  Updated: 2026-12-17T21:20:21Z
   Vendor: "Weird Al" Yankovic
   Product Type: T-Shirt
   Availability: Available
@@ -32,7 +32,7 @@
     Availability: Available
     Price: $30.00 USD
 - [In 3-D Ladies Tee](https://shop.weirdal.com/products/in-3-d-ladies-tee): Women's t-shirt in blue featuring Weird Al Yankovic "In 3-D" artwork printed on the front. As seen on Stranger Things.
-  Updated: 2026-12-05T01:45:41Z
+  Updated: 2026-12-16T18:02:59Z
   Vendor: "Weird Al" Yankovic
   Product Type: T-Shirt
   Availability: Available
@@ -53,7 +53,7 @@
     Availability: Available
     Price: $35.00 USD
 - [Dare to Be Stupid Logo Ladies Tee](https://shop.weirdal.com/products/dare-to-be-stupid-ladies-tee): Ladies' t-Shirt in black featuring Weird Al Yankovic "Dare To Be Stupid" artwork printed on the front and back.
-  Updated: 2026-12-04T22:02:32Z
+  Updated: 2026-12-17T21:20:16Z
   Vendor: "Weird Al" Yankovic
   Product Type: T-Shirt
   Availability: Available
@@ -68,10 +68,10 @@
     Availability: Available
     Price: $25.00 USD
   - [XL](https://shop.weirdal.com/products/dare-to-be-stupid-ladies-tee?variant=53681880367317)
-    Availability: Not Available
+    Availability: Available
     Price: $25.00 USD
 - [Dare to Be Stupid Logo Tee](https://shop.weirdal.com/products/dare-to-be-stupid-logo-tee): 100% cotton t-Shirt in black featuring Weird Al Yankovic "Dare To Be Stupid" artwork printed on the front and back.
-  Updated: 2026-12-12T00:35:21Z
+  Updated: 2026-12-16T18:02:59Z
   Vendor: "Weird Al" Yankovic
   Product Type: T-Shirt
   Availability: Available
@@ -95,7 +95,7 @@
     Availability: Available
     Price: $35.00 USD
 - [Big Roy's Plumbing Tee](https://shop.weirdal.com/products/big-roys-plumbing-t-shirt): 100% cotton t-shirt in natural with front and sleeve print
-  Updated: 2026-12-08T20:47:56Z
+  Updated: 2026-12-16T18:03:00Z
   Vendor: "Weird Al" Yankovic
   Product Type: T-Shirt
   Availability: Available
@@ -119,7 +119,7 @@
     Availability: Not Available
     Price: $35.00 USD
 - [Mad Magazine Tee](https://shop.weirdal.com/products/mad-magazine-tee): Licensed and Official. Don't waste your money on a knockoff, buy the 100% Authentic, Weird Al Magazine T-Shirt! 100% cotton t-shirt in white
-  Updated: 2026-12-10T19:27:56Z
+  Updated: 2026-12-17T21:45:05Z
   Vendor: "Weird Al" Yankovic
   Product Type: T-Shirt
   Availability: Available
@@ -143,28 +143,28 @@
     Availability: Available
     Price: $35.00 USD
 - [Hang A Salami & Craigslist Shoelaces](https://shop.weirdal.com/products/hang-a-salami-craigslist-shoelaces): Didn't you see me put up my index finger? Set of shoelaces
-  Updated: 2026-12-11T21:07:47Z
+  Updated: 2026-12-16T18:03:01Z
   Vendor: "Weird Al" Yankovic
   Product Type: Shoe Accessories
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0804/1191/8549/files/WAY_Shoelace_Bundle.webp?v=1776354257
   Price: $20.00 USD
 - [Dare to Be Stupid Epoxy Pin](https://shop.weirdal.com/products/dare-to-be-stupid-epoxy-pin): 1.25" wide epoxy pin featuring Dare to Be Stupid album art
-  Updated: 2026-12-10T12:33:38Z
+  Updated: 2026-12-18T14:19:11Z
   Vendor: "Weird Al" Yankovic
   Product Type: Pin
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0804/1191/8549/files/WAY_Dare_to_Be_Pin.png?v=1776449075
   Price: $10.00 USD
 - [Groovy Bucket Hat](https://shop.weirdal.com/products/groovy-bucket-hat): 100% cotton bucket hat in black with "Weird Al" Yankovic logo embroidery
-  Updated: 2026-12-08T20:48:26Z
+  Updated: 2026-12-16T18:03:01Z
   Vendor: "Weird Al" Yankovic
   Product Type: Hat
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0804/1191/8549/files/WAY_Groovy_Bucket_Hat.webp?v=1776354258
   Price: $35.00 USD
 - [Accordion Tee](https://shop.weirdal.com/products/accordion-t-shirt): 100% cotton t-shirt in black featuring "Weird Al" Yankovic Accordion artwork printed on the front.
-  Updated: 2026-12-11T06:57:02Z
+  Updated: 2026-12-19T17:14:25Z
   Vendor: "Weird Al" Yankovic
   Product Type: T-Shirt
   Availability: Available
@@ -188,7 +188,7 @@
     Availability: Available
     Price: $35.00 USD
 - ["Weird Al" Polka Tee](https://shop.weirdal.com/products/weird-al-polka-tee): 100% cotton t-shirt in jade featuring "Weird Al" Polka artwork printed on the front.
-  Updated: 2026-12-10T05:49:47Z
+  Updated: 2026-12-18T01:59:51Z
   Vendor: "Weird Al" Yankovic
   Product Type: T-Shirt
   Availability: Available
@@ -212,7 +212,7 @@
     Availability: Not Available
     Price: $35.00 USD
 - [Jerry's Bait Shop Tee](https://shop.weirdal.com/products/jerrys-bait-shop-tee): You know the place... 100% cotton t-shirt in light blue featuring Jerry's Bait Shop artwork printed on the front
-  Updated: 2026-12-11T14:33:55Z
+  Updated: 2026-12-19T17:10:11Z
   Vendor: "Weird Al" Yankovic
   Product Type: T-Shirt
   Availability: Available
@@ -236,7 +236,7 @@
     Availability: Available
     Price: $35.00 USD
 - [White & Nerdy Ladies Tee](https://shop.weirdal.com/products/white-nerdy-ladies-tee): Women's t-shirt in black featuring "White & Nerdy" printed on the front.
-  Updated: 2026-12-09T19:22:12Z
+  Updated: 2026-12-19T15:45:27Z
   Vendor: "Weird Al" Yankovic
   Product Type: T-Shirt
   Availability: Available
@@ -257,7 +257,7 @@
     Availability: Not Available
     Price: $25.00 USD
 - [White & Nerdy Tee](https://shop.weirdal.com/products/white-nerdy-tee): 100% cotton t-shirt in black featuring "White & Nerdy" printed on the front.
-  Updated: 2026-12-01T15:41:11Z
+  Updated: 2026-12-16T20:55:18Z
   Vendor: "Weird Al" Yankovic
   Product Type: T-Shirt
   Availability: Available
@@ -281,7 +281,7 @@
     Availability: Not Available
     Price: $35.00 USD
 - [Modern Accordion Hoodie](https://shop.weirdal.com/products/modern-accordion-hoodie): 50% cotton / 50% polyester pre-shrunk fleece hoodie in black featuring a front pouch pocket
-  Updated: 2026-12-09T06:36:16Z
+  Updated: 2026-12-16T18:03:03Z
   Vendor: "Weird Al" Yankovic
   Product Type: Hoodie
   Availability: Available
@@ -305,7 +305,7 @@
     Availability: Not Available
     Price: $65.00 USD
 - [Rocky Road Tee](https://shop.weirdal.com/products/rocky-road-tee): 100% ringspun cotton t-shirt in black featuring I Love Rocky Road artwork
-  Updated: 2026-12-10T23:21:29Z
+  Updated: 2026-12-18T15:48:51Z
   Vendor: "Weird Al" Yankovic
   Product Type: T-Shirt
   Availability: Available
@@ -329,7 +329,7 @@
     Availability: Available
     Price: $40.00 USD
 - [Dare to Be Stupid Tee](https://shop.weirdal.com/products/dare-to-be-stupid-tee): 100% ringspun cotton t-shirt in black featuring Dare to Be Stupid artwork
-  Updated: 2026-12-10T03:24:16Z
+  Updated: 2026-12-18T20:59:52Z
   Vendor: "Weird Al" Yankovic
   Product Type: T-Shirt
   Availability: Available
@@ -353,7 +353,7 @@
     Availability: Available
     Price: $40.00 USD
 - [Accordion on Fire Tee](https://shop.weirdal.com/products/accordion-on-fire-tee): 100% ringspun cotton t-shirt in black featuring "Weird Al" and a flaming accordion
-  Updated: 2026-12-10T23:21:18Z
+  Updated: 2026-12-19T15:45:26Z
   Vendor: "Weird Al" Yankovic
   Product Type: T-Shirt
   Availability: Available
@@ -377,7 +377,7 @@
     Availability: Available
     Price: $40.00 USD
 - [The Extremely Up Close & Personal Tee](https://shop.weirdal.com/products/the-extremely-up-close-personal-tee): 100% ringspun cotton t-shirt in white featuring an extremely up close & personal photo of Al
-  Updated: 2026-12-01T15:41:14Z
+  Updated: 2026-12-16T18:03:04Z
   Vendor: "Weird Al" Yankovic
   Product Type: T-Shirt
   Availability: Available
@@ -401,7 +401,7 @@
     Availability: Available
     Price: $40.00 USD
 - [Bigger & Weirder 2025 Tour Tee](https://shop.weirdal.com/products/bigger-weirder-tour-tee): 100% ringspun cotton t-shirt in black featuring Bigger & Weirder design and 2025 tour dates on the back
-  Updated: 2026-12-11T20:08:15Z
+  Updated: 2026-12-19T16:22:22Z
   Vendor: "Weird Al" Yankovic
   Product Type: T-Shirt
   Availability: Available
@@ -425,7 +425,7 @@
     Availability: Not Available
     Price: $40.00 USD
 - [Bigger & Weirder Camp Ringer Tee](https://shop.weirdal.com/products/bigger-weirder-camp-ringer-tee): Cotton tee featuring Bigger and Weirder design Please note: M & 2XL sizes feature 2025-2026 in the design
-  Updated: 2026-12-11T14:54:35Z
+  Updated: 2026-12-19T15:45:27Z
   Vendor: "Weird Al" Yankovic
   Product Type: T-Shirt
   Availability: Available
@@ -447,7 +447,7 @@
     Image: https://cdn.shopify.com/s/files/1/0804/1191/8549/files/WAY_Camp_Tee_25_26.png?v=1794601896
     Price: $45.00 USD
 - [Bigger & Weirder Tour Crewneck](https://shop.weirdal.com/products/bigger-weirder-tour-crewneck): Cotton/polyester crewneck sweatshirt in dark grey featuring a collegiate "Weird Al" design
-  Updated: 2026-12-10T21:02:01Z
+  Updated: 2026-12-17T02:59:37Z
   Vendor: "Weird Al" Yankovic
   Product Type: Crewneck
   Availability: Available
@@ -471,7 +471,7 @@
     Availability: Not Available
     Price: $65.00 USD
 - [Accordion Hawaiian Shirt](https://shop.weirdal.com/products/accordion-hawaiian-shirt): 100% viscose button-up Hawaiian-style shirt featuring a unique accordion print
-  Updated: 2026-12-11T16:40:25Z
+  Updated: 2026-12-19T23:11:48Z
   Vendor: "Weird Al" Yankovic
   Product Type: Shirt
   Availability: Available
@@ -489,7 +489,7 @@
     Availability: Available
     Price: $50.00 USD
 - [Wrapped Up Tee](https://shop.weirdal.com/products/wrapped-up-tee): 100% ringspun cotton t-shirt in black featuring an all over print
-  Updated: 2026-12-11T21:07:42Z
+  Updated: 2026-12-16T18:03:06Z
   Vendor: "Weird Al" Yankovic
   Product Type: T-Shirt
   Availability: Available
@@ -501,7 +501,7 @@
     Availability: Available
     Price: $40.00 USD
 - [Logo Bucket Hat](https://shop.weirdal.com/products/logo-bucket-hat): 100% cotton bucket hat in navy or royal blue with "Weird Al" Yankovic logo embroidery
-  Updated: 2026-12-01T15:41:18Z
+  Updated: 2026-12-16T18:03:06Z
   Vendor: "Weird Al" Yankovic
   Product Type: Hat
   Availability: Available
@@ -515,7 +515,7 @@
     Image: https://cdn.shopify.com/s/files/1/0804/1191/8549/files/WAY_Royal_Blue_Bucket_Hat.png?v=1794600669
     Price: $35.00 USD
 - [In 3-D Tee](https://shop.weirdal.com/products/in-3-d-tee): 100% cotton unisex t-shirt in blue featuring Weird Al Yankovic "In 3-D" artwork printed on the front. As seen on Stranger Things.
-  Updated: 2026-12-01T16:12:12Z
+  Updated: 2026-12-19T23:14:46Z
   Vendor: "Weird Al" Yankovic
   Product Type: T-Shirt
   Availability: Available
@@ -539,14 +539,14 @@
     Availability: Not Available
     Price: $35.00 USD
 - [Neon Instrument Pop Socket](https://shop.weirdal.com/products/neon-instrument-pop-socket): Adhesive pop grip with neon instrument print
-  Updated: 2026-12-04T22:09:19Z
+  Updated: 2026-12-16T18:03:08Z
   Vendor: "Weird Al" Yankovic
   Product Type: Phone Accessories
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0804/1191/8549/files/WAY_Neon_Instrument_Pop_Socket.png?v=1778789554
   Price: $15.00 USD
 - [White and Nerdy Photo Tee](https://shop.weirdal.com/products/white-and-nerdy-photo-tee): 50/50 cotton/polyester unisex t-shirt in black featuring "Weird Al" White and Nerdy artwork printed on the front.
-  Updated: 2026-12-06T13:43:16Z
+  Updated: 2026-12-16T18:03:10Z
   Vendor: "Weird Al" Yankovic
   Product Type: T-Shirt
   Availability: Available
@@ -570,14 +570,14 @@
     Availability: Not Available
     Price: $35.00 USD
 - [Hawaiian Shirt Acrylic Ornament](https://shop.weirdal.com/products/hawaiian-shirt-acrylic-ornament): Acrylic ornament featuring a Weird Al Hawaiian shirt design, tied with black string
-  Updated: 2026-12-11T05:33:16Z
+  Updated: 2026-12-19T02:16:15Z
   Vendor: "Weird Al" Yankovic
   Product Type: Phone Accessories
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0804/1191/8549/files/WAYShirtOrnament.png?v=1790888115
   Price: $15.00 USD
 - [Big Edna's Tee](https://shop.weirdal.com/products/big-ednas-tee): This job stinks! 100% US cotton heavyweight t-shirt in yellow haze, featuring a Big Edna's Burger World design.
-  Updated: 2026-12-10T18:48:46Z
+  Updated: 2026-12-19T22:12:26Z
   Vendor: "Weird Al" Yankovic
   Product Type: T-Shirt
   Availability: Available
@@ -601,7 +601,7 @@
     Availability: Available
     Price: $35.00 USD
 - [George Newman Hawaiian Shirt](https://shop.weirdal.com/products/george-newman-hawaiian-shirt): 100% rayon, button-down short sleeve Hawaiian shirt. Replica of the shirt worn by George Newman in UHF.
-  Updated: 2026-12-11T22:23:07Z
+  Updated: 2026-12-19T19:17:16Z
   Vendor: "Weird Al" Yankovic
   Product Type: T-Shirt
   Availability: Available
@@ -625,21 +625,21 @@
     Availability: Not Available
     Price: $70.00 USD
 - [UHF Bucket Hat](https://shop.weirdal.com/products/uhf-bucket-hat): 100% cotton bucket hat in medium denim with UHF logo embroidery
-  Updated: 2026-12-09T22:34:29Z
+  Updated: 2026-12-16T18:03:11Z
   Vendor: "Weird Al" Yankovic
   Product Type: Hat
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0804/1191/8549/files/WAY_0001_UHF-Bucket-Hat.png?v=1791909419
   Price: $40.00 USD
 - [Big Edna's Mug](https://shop.weirdal.com/products/big-ednas-mug): Ceramic 10oz mug featuring Big Edna's Burger World design.
-  Updated: 2026-12-11T19:13:45Z
+  Updated: 2026-12-16T18:03:12Z
   Vendor: "Weird Al" Yankovic
   Product Type: Mug
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0804/1191/8549/files/WAY_0006_Big-Edna-Mug.png?v=1791909419
   Price: $25.00 USD
 - [UHF Event Tee](https://shop.weirdal.com/products/uhf-event-tee): Exclusive t-shirt from the special UHF 37th Anniversary event in Los Angeles – few units remain! 100% US cotton heavyweight t-shirt in black, featuring a UHF event design.
-  Updated: 2026-12-12T00:38:51Z
+  Updated: 2026-12-17T23:13:38Z
   Vendor: "Weird Al" Yankovic
   Product Type: T-Shirt
   Availability: Available
@@ -663,21 +663,21 @@
     Availability: Not Available
     Price: $40.00 USD
 - [Weird Album Cup Set](https://shop.weirdal.com/products/weird-album-cup-set): Plastic 16oz novelty cup set, featuring Mandatory Fun, Straight Outta Lynwood, Bad Hair Day, and Dare to Be Stupid album art. Set of 4.
-  Updated: 2026-12-11T19:43:40Z
+  Updated: 2026-12-19T03:06:02Z
   Vendor: "Weird Al" Yankovic
   Product Type: Cups
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0804/1191/8549/files/WAYCupSet.png?v=1794604018
   Price: $15.00 USD
 - [Weird Al  Cards](https://shop.weirdal.com/products/weird-al--cards): Inside this highly collectible box are 10  CARDS featuring gloriously illustrated tributes to some of Al's greatest hits, parodies, and career decisions that somehow worked out. No repeats. No chasing. You get the whole weird collection in one glorious rip. Collecting has never been this easy! WARNING: Viewing may lead to quoting lyrics in public. Proceed at your own risk.
-  Updated: 2026-12-11T05:33:16Z
+  Updated: 2026-12-19T22:12:26Z
   Vendor: "Weird Al" Yankovic
   Product Type:  Cards
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0804/1191/8549/files/WAYTradingCards.png?v=1794604160
   Price: $10.00 USD
 - [UHF - Original Motion Picture Score on CD](https://shop.weirdal.com/products/official-uhf-score-soundtrack-37th-anniversary-cd): Music Composed and Arranged by John Du Prez Available now on CD for the first time since the original release of the movie! John Du Prez’s brilliant score, featuring big, symphonic sounds of major motion picture action sequences to the home-made TV jingles of Spatula City and Plots ‘R Us! Includes 15-page booklet Track Listing UHF Main Title The Big Ball Big Edna / Mash Potato Mountain / Harvey's Party Drive to U62 / Into The Studio / Philo's Atmospherics Day at U62 / Channel 8 / Finger Sting / The Janitor / My Mop Ray Of Hope / Noodles Fanfare / The Executives / Special Bulletin / Noodles Boot / Town Talk Spatula City Nutzy's Clubhouse Nutzy's Clubhouse #2 / Calliope Yums / Special Bulletin #2 Road Runner / Wheel Of Fish Philo's TV Show / Badgers / Conan The Librarian / U62's Success Promo Reel / Big Louie Sting / Harvey #1 / Philo Listens / Harvey #2 U62 Telethon / Telethon Band I / Fletcher Snaps / Telethon Band II / Teri's Kitchen / Telethon Band III / Stanley's Pizza Ghandi II / Teri & R.J. / Channel 8 Night / Thug's Fist The Fight Rambo Gun Sting / Supplies / Sam On Stilts / Stanley's Return Thrashed Thugs / Evil Fletcher Celebration Stanley's Trophy
-  Updated: 2026-12-12T00:38:56Z
+  Updated: 2026-12-19T20:54:56Z
   Vendor: "Weird Al" Yankovic
   Product Type: CD
   Availability: Available
@@ -687,64 +687,64 @@
 ## Collections
 
 - [Home page](https://shop.weirdal.com/collections/frontpage)
-  Updated: 2026-12-11T16:40:26Z
+  Updated: 2026-12-19T12:30:40Z
   Total Products: 39
 - [Apparel](https://shop.weirdal.com/collections/apparel)
-  Updated: 2026-12-11T16:40:26Z
+  Updated: 2026-12-19T12:30:40Z
   Total Products: 39
 - [Accessories](https://shop.weirdal.com/collections/accessories)
-  Updated: 2026-12-11T12:46:19Z
+  Updated: 2026-12-19T12:30:40Z
   Total Products: 21
 - [All](https://shop.weirdal.com/collections/all)
-  Updated: 2026-12-11T16:40:26Z
+  Updated: 2026-12-19T12:30:40Z
   Total Products: 64
 - [The Back Room](https://shop.weirdal.com/collections/the-back-room)
-  Updated: 2026-12-11T12:46:19Z
+  Updated: 2026-12-19T12:30:40Z
   Total Products: 15
 - [The Dare to Be Stupid Collection](https://shop.weirdal.com/collections/the-dare-to-be-stupid-collection)
-  Updated: 2026-12-11T12:46:19Z
+  Updated: 2026-12-19T12:30:40Z
   Total Products: 4
 - [The Accordion Collection](https://shop.weirdal.com/collections/the-accordion-collection)
-  Updated: 2026-12-11T16:40:26Z
+  Updated: 2026-12-19T12:30:40Z
   Total Products: 6
 - [The Ladies Collection](https://shop.weirdal.com/collections/the-ladies-collection)
-  Updated: 2026-12-11T12:46:19Z
+  Updated: 2026-12-16T18:02:49Z
   Total Products: 4
 - [The Bigger & Weirder Collection](https://shop.weirdal.com/collections/the-bigger-weirder-collection)
-  Updated: 2026-12-11T16:40:26Z
+  Updated: 2026-12-19T12:30:40Z
   Total Products: 17
 - [Featured](https://shop.weirdal.com/collections/featured)
-  Updated: 2026-12-11T17:19:42Z
+  Updated: 2026-12-19T12:30:40Z
   Total Products: 49
 - [UHF](https://shop.weirdal.com/collections/uhf)
-  Updated: 2026-12-11T12:46:19Z
+  Updated: 2026-12-19T12:30:40Z
   Total Products: 10
 - [World's Weirdest - Variant Covers](https://shop.weirdal.com/collections/variant-covers)
-  Updated: 2026-11-16T18:50:18Z
+  Updated: 2026-12-16T18:02:49Z
   Total Products: 4
 - [World's Weirdest - Main Cover](https://shop.weirdal.com/collections/worlds-weirdest-main-cover)
-  Updated: 2026-12-03T15:54:35Z
+  Updated: 2026-12-16T18:02:49Z
   Total Products: 1
 - [World's Weirdest - Collector's Bundle](https://shop.weirdal.com/collections/worlds-weirdest-variant-covers-copy)
-  Updated: 2026-11-16T18:50:19Z
+  Updated: 2026-12-16T18:02:49Z
   Total Products: 1
 - [Straight Outta Lynwood](https://shop.weirdal.com/collections/straight-outta-lynwood)
-  Updated: 2026-12-07T12:25:27Z
+  Updated: 2026-12-18T12:27:42Z
   Total Products: 5
 - [Straight Outta Lynwood 20th Anniversary](https://shop.weirdal.com/collections/straight-outta-lynwood-20th-anniversary)
-  Updated: 2026-12-07T12:25:27Z
+  Updated: 2026-12-16T18:02:49Z
   Total Products: 2
 - [World's Weirdest - All Comics](https://shop.weirdal.com/collections/worlds-weirdest-all-comics)
-  Updated: 2026-12-03T15:54:35Z
+  Updated: 2026-12-16T18:02:49Z
   Total Products: 6
 - [Back in Stock](https://shop.weirdal.com/collections/back-in-stock)
-  Updated: 2026-12-11T12:46:19Z
+  Updated: 2026-12-19T12:30:40Z
   Total Products: 10
 - [More Merch](https://shop.weirdal.com/collections/featured-copy)
-  Updated: 2026-12-11T16:40:26Z
+  Updated: 2026-12-19T12:30:40Z
   Total Products: 49
 - [Bigger & Weirder Tour Merch](https://shop.weirdal.com/collections/bigger-weirder-tour-merch)
-  Updated: 2026-12-11T16:40:26Z
+  Updated: 2026-12-19T12:30:40Z
   Total Products: 17
 
 ## Store Pages
