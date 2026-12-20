@@ -9,7 +9,7 @@
 - Created At: 2014-06-06T22:31:25Z
 - Contact Email: info@shopqbyqs.com
 - Contact Phone: 18883188144
-- Updated At: 2026-12-12T01:01:51.625Z
+- Updated At: 2026-12-20T01:04:04.523Z
 
 Que Shebley is an independent artisan brand specializing in handcrafted footwear. We provide a human-connected alternative to mass-market luxury, offering superior craftsmanship and a unique rationale for Millennial and Gen X shoppers who value quality over brand names. Our heritage is rooted in Lebanese craftsmanship, moving to the beat of our own drum to provide truly unique dress shoes and boots.
 
@@ -121,7 +121,7 @@ Que Shebley is an independent artisan brand specializing in handcrafted footwear
   Image: https://cdn.shopify.com/s/files/1/0528/4177/files/bourdin-full-brogue-shoes-men-dress-brown-leather-wingtip-778.webp?v=1741883791
   Price: $450.00 USD
 - [Avidon Loafers for Comfortable Stylish Footwear](https://qshebley.com/products/avidon-loafers): Avidon Loafers feature a classic design with a rounded toe, crafted from cognac box calf and beige calf leather for exceptional comfort and style. Shipping may vary.
-  Updated: 2026-12-10T10:48:55Z
+  Updated: 2026-12-15T21:56:40Z
   Vendor: Que Shebley
   Product Type: Men Dress Shoes
   Availability: Available
@@ -142,7 +142,7 @@ Que Shebley is an independent artisan brand specializing in handcrafted footwear
   Image: https://cdn.shopify.com/s/files/1/0528/4177/files/bardot-belgian-sneaker-men-casual-shoes-beige-tassel-loafers-white-856.webp?v=1760112060
   Price: $350.00 USD
 - [Lloyd Wholecut Patina Shoes for Elegant Men](https://qshebley.com/products/lloyd-wholecut-patina-shoes): Lloyd Wholecut Patina shoes feature a sleek design in Cognac Crust Patina brown calf leather, offering elegance and sophistication for formal occasions.
-  Updated: 2026-12-10T10:34:46Z
+  Updated: 2026-12-14T22:16:25Z
   Vendor: Que Shebley
   Product Type: Men Dress Shoes
   Availability: Available
@@ -233,7 +233,7 @@ Que Shebley is an independent artisan brand specializing in handcrafted footwear
   Image: https://cdn.shopify.com/s/files/1/0528/4177/files/wt-full-brogue-patina-men-dress-shoes-two-tone-leather-wingtip-641.webp?v=1760146687
   Price: $550.00 USD
 - [NY Full Brogue Patina Dress Shoes for Men](https://qshebley.com/products/ny-full-brogue): NY Full Brogue Patina dress shoes feature a classic wingtip design in dark brown painted calf and cognac crust patina, ideal for any sophisticated wardrobe.
-  Updated: 2026-12-10T10:44:47Z
+  Updated: 2026-12-15T21:56:40Z
   Vendor: Que Shebley
   Product Type: Men Dress Shoes
   Availability: Available
@@ -275,7 +275,7 @@ Que Shebley is an independent artisan brand specializing in handcrafted footwear
   Image: https://cdn.shopify.com/s/files/1/0528/4177/files/ineffable-double-monk-men-dress-shoes-pair-mens-strap-562.webp?v=1760147303
   Price: $450.00 USD
 - [LH Double Monk Shoes in Elegant Monk Patina Finish](https://qshebley.com/products/lh-double-monk): LH Double Monk shoes feature a sleek design with a denim crust patina or black calf leather, offering a modern twist on classic elegance for stylish men.
-  Updated: 2026-12-10T10:33:18Z
+  Updated: 2026-12-15T21:56:43Z
   Vendor: Que Shebley
   Product Type: Men Dress Shoes
   Availability: Available
@@ -401,7 +401,7 @@ Que Shebley is an independent artisan brand specializing in handcrafted footwear
   Image: https://cdn.shopify.com/s/files/1/0528/4177/files/gina-women-double-monk-dress-shoes-tan-tweed-strap-379.webp?v=1760150367
   Price: $450.00 USD
 - [Z Ladies Military Brogue Boot for Stylish Comfort](https://qshebley.com/products/z-women-military-brogue): Z Ladies Military Brogue combines a beautiful brogue pattern with a classic silhouette, offering a rugged yet refined look in every wardrobe.
-  Updated: 2026-12-10T10:36:48Z
+  Updated: 2026-12-15T21:57:21Z
   Vendor: Que Shebley
   Product Type: women dress boots
   Availability: Available
@@ -415,7 +415,7 @@ Que Shebley is an independent artisan brand specializing in handcrafted footwear
   Image: https://cdn.shopify.com/s/files/1/0528/4177/files/al-capone-patina-balmoral-boots-men-dress-brown-leather-black-suede-690.webp?v=1760150491
   Price: $650.00 USD
 - [Boss Belgian Patina Sneaker for Men Casual Style](https://qshebley.com/products/boss-belgian-patina-sneaker): Boss Belgian Patina sneaker features classic Belgian loafer design with comfortable cupsole, crafted in cognac crust patina brown calf leather for timeless style.
-  Updated: 2026-12-10T10:36:22Z
+  Updated: 2026-12-15T21:56:43Z
   Vendor: Que Shebley
   Product Type: Men Casual Shoes
   Availability: Available
@@ -492,7 +492,7 @@ Que Shebley is an independent artisan brand specializing in handcrafted footwear
   Image: https://cdn.shopify.com/s/files/1/0528/4177/files/battle-patina-chukkas-men-dress-boots-camouflage-leather-chukka-122.webp?v=1760152271
   Price: $550.00 USD
 - [Star Chelsea Suede Boot for Stylish Men’s Footwear](https://qshebley.com/products/star-chelsea-suede-boot): Star Chelsea Suede Boot offers timeless elegance with its navy lux suede and red calf leather. A versatile choice for both formal and casual attire.
-  Updated: 2026-12-10T10:48:32Z
+  Updated: 2026-12-15T21:57:03Z
   Vendor: Que Shebley
   Product Type: Men Dress Boots
   Availability: Available
@@ -506,7 +506,7 @@ Que Shebley is an independent artisan brand specializing in handcrafted footwear
   Image: https://cdn.shopify.com/s/files/1/0528/4177/files/drew-octavian-boots-men-dress-black-leather-suede-monk-strap-840.webp?v=1760152384
   Price: $450.00 USD
 - [Johndow Double Monk Casual Shoes for Men](https://qshebley.com/products/johndow-double-monk): Johndow Double Monk shoes feature an elegant design with sand lux suede and beige calf leather, offering a modern twist on classic men’s fashion.
-  Updated: 2026-12-10T10:41:28Z
+  Updated: 2026-12-15T21:56:43Z
   Vendor: Que Shebley
   Product Type: Men Casual Shoes
   Availability: Available
@@ -809,7 +809,7 @@ Que Shebley is an independent artisan brand specializing in handcrafted footwear
   Image: https://cdn.shopify.com/s/files/1/0528/4177/files/glimco-double-monk-men-dress-shoes-mens-plaid-crocodile-strap-328.webp?v=1741886746
   Price: $450.00 USD
 - [Shapiro Saddle Golf Shoes for Stylish Performance](https://qshebley.com/products/shapiro-golf-shoes): Shapiro Saddle Golf shoes feature a stylish two-tone design with premium leather, offering versatility for both casual and formal occasions in comfortable footwear.
-  Updated: 2026-12-10T10:43:02Z
+  Updated: 2026-12-15T21:56:46Z
   Vendor: Que Shebley
   Product Type: Men Golf Shoes
   Availability: Available
@@ -900,7 +900,7 @@ Que Shebley is an independent artisan brand specializing in handcrafted footwear
   Image: https://cdn.shopify.com/s/files/1/0528/4177/files/asafa-belgian-monk-slipper-men-dress-shoes-pair-black-leather-strap-302.webp?v=1741887445
   Price: $350.00 USD
 - [Mo Ladies Captoe Boots Brown Leather Leopard Print](https://qshebley.com/products/mo-ladies-captoe-boots): Mo Ladies Captoe boots feature a unique blend of brown leather and leopard print. Stylish captoe boots perfect for adding flair to any wardrobe.
-  Updated: 2026-12-10T10:40:14Z
+  Updated: 2026-12-15T21:56:46Z
   Vendor: Que Shebley
   Product Type: women dress boots
   Availability: Available
@@ -1110,7 +1110,7 @@ Que Shebley is an independent artisan brand specializing in handcrafted footwear
   Image: https://cdn.shopify.com/s/files/1/0528/4177/files/anza-venice-belt-belts-navy-white-striped-leather-443.webp?v=1741888867
   Price: $250.00 USD
 - [Leonidas Patina Wholecut Black Leather Dress Shoe](https://qshebley.com/products/leonidas-patina-wholecut): The Leonidas Patina Wholecut is a black leather dress shoe featuring a sleek, seamless design that exemplifies elegance and sophistication for formal occasions.
-  Updated: 2026-12-10T10:37:05Z
+  Updated: 2026-12-14T22:16:25Z
   Vendor: Que Shebley
   Product Type: Men Shoes Limited Edition
   Availability: Available
@@ -1526,8 +1526,8 @@ Que Shebley is an independent artisan brand specializing in handcrafted footwear
   Updated: 2026-08-12T23:02:13Z
   Total Products: 44
 - [New Releases](https://qshebley.com/collections/new-releases): Explore our New Releases collection featuring luxury bespoke shoes for men, including Jorgo Double Monk Shoes and Gall Chelsea Boots. Enjoy exclusive styles and rush shipping.
-  Updated: 2026-12-07T06:06:37Z
-  Total Products: 13
+  Updated: 2026-12-14T05:28:03Z
+  Total Products: 12
 - [The Culture Collection](https://qshebley.com/collections/the-culture-collection): The Culture Collection offers limited-edition, award-winning patina wholecut shoes, including Script 2, Quswa 2, Egyptian, and Lapis designs, starting at $625.
   Updated: 2026-08-12T23:05:38Z
   Total Products: 20
@@ -1649,7 +1649,7 @@ Que Shebley is an independent artisan brand specializing in handcrafted footwear
   Updated: 2026-07-22T02:18:38Z
   Total Products: 9
 - [Shop All Collection](https://qshebley.com/collections/shop-all-collection): The Shop All Collection offers premium leather items like Q Lux Leather Care Kit, Anza Venice Belt, and 1955 Loafers with free shipping on $500+ orders.
-  Updated: 2026-12-08T12:00:49Z
+  Updated: 2026-12-16T12:00:34Z
   Total Products: 865
 - [Event Collection](https://qshebley.com/collections/event-collection)
   Updated: 2026-07-26T02:00:42Z
@@ -1673,7 +1673,7 @@ Que Shebley is an independent artisan brand specializing in handcrafted footwear
   Updated: 2026-07-22T02:18:39Z
   Total Products: 24
 - [Golf Collection](https://qshebley.com/collections/golf-collection): Discover the Golf Collection at Que Shebley, where brogue and blucher golf shoes define luxury bespoke shoes for men seeking timeless artistry and prestige.
-  Updated: 2026-12-08T12:00:49Z
+  Updated: 2026-12-16T12:00:34Z
   Total Products: 33
 - [Penny Loafers](https://qshebley.com/collections/penny-loafers): Discover Shebley Penny Loafers, luxury bespoke shoes for men that unite artisanal heritage with modern precision and hand-painted patina mastery.
   Updated: 2026-07-22T02:18:39Z
@@ -1688,13 +1688,13 @@ Que Shebley is an independent artisan brand specializing in handcrafted footwear
   Updated: 2026-07-22T02:18:39Z
   Total Products: 6
 - [New! Shopify performance sharing is now turned on](https://qshebley.com/collections/for-shopify-performance-tracking): This collection was automatically created by Faire as part of the "Performance sharing" feature which shares product performance data from Shopify to optimize your Faire catalog. Please do not modify or delete this collection, as it is used for analytics and sales insights. You can manage the "Performance sharing" feature from the Preferences page within the Faire sales channel.
-  Updated: 2026-12-08T12:00:49Z
-  Total Products: 2884
+  Updated: 2026-12-17T12:39:30Z
+  Total Products: 2885
 - [Spring/Summer 2026](https://qshebley.com/collections/spring-summer-2026): Discover Que Shebley Spring Summer 2026, a refined fusion of artistry and comfort showcasing luxury bespoke shoes for men and hand-painted patina styles.
   Updated: 2026-07-22T02:18:39Z
   Total Products: 41
 - [Wholesale](https://qshebley.com/collections/wholesale)
-  Updated: 2026-12-08T12:00:49Z
+  Updated: 2026-12-16T12:00:34Z
   Total Products: 991
 - [Q Couture](https://qshebley.com/collections/q-couture): Q Couture holds our occasion-ready heels — pieces built for evenings that ask for more than quiet elegance. Every silhouette in the collection takes its name from Al-Andalus, the centuries when Arab and Iberian art shared the same rooftops — the pointed arches of Córdoba, the bow and strap born of Sevilla's flamenco tradition. It's a lineage that echoes our own: a house shaped by a father's eye for fine leather across the Middle East, now speaking in a new register — sculptural, considered, unmistakably Que Shebley.
   Updated: 2026-08-12T02:56:54Z
@@ -2822,7 +2822,7 @@ Que Shebley is an independent artisan brand specializing in handcrafted footwear
 ## Policies
 
 - [Privacy Policy](https://qshebley.com/policies/privacy-policy)
-  Updated: 2026-12-08T19:55:02Z
+  Updated: 2026-12-15T16:54:02Z
 - [Shipping Policy](https://qshebley.com/policies/shipping-policy)
   Updated: 2026-03-22T16:28:54Z
 - [Refund Policy](https://qshebley.com/policies/refund-policy)
