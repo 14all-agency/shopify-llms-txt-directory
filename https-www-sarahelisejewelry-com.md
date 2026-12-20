@@ -8,12 +8,12 @@
 - Contact Email: info@sarahelisejewelry.com
 - Contact Phone: +1 212-871-0787
 - Address: 243 W 30th St Ste 400, New York, NY 10001
-- Updated At: 2026-12-13T04:57:24.756Z
+- Updated At: 2026-12-20T05:17:42.690Z
 
 ## Products
 
 - [Handcrafted In Solid Gold Diamond Chain Ring](https://www.sarahelisejewelry.com/products/diamond-chain-link-ring-millie): Add a touch of elegance with our Diamond Chain Link Ring, crafted from 14k solid gold. This dainty yet striking ring features a unique chain link design adorned with sparkling diamonds, offering a timeless blend of sophistication and modern style.
-  Updated: 2026-12-12T17:49:36Z
+  Updated: 2026-12-16T06:43:42Z
   Vendor: SARAH ELISE
   Product Type: Natural Diamond
   Availability: Available
@@ -219,7 +219,7 @@
     Image: https://cdn.shopify.com/s/files/1/0549/2647/5519/products/White_Gold_Diamond_Link_Ring.jpg?v=1726668731
     Price: $519.00 USD
 - [Studs of Elegance: Kimberly Natural Diamond Earrings](https://www.sarahelisejewelry.com/products/natural-diamond-studs-kimberly-1): Jewels are moments of luxury. Our solitaire 3-prong Natural Diamond studs are handcrafted with care and are the perfect classic addition to your everyday wear.
-  Updated: 2026-12-05T00:37:08Z
+  Updated: 2026-12-17T17:24:44Z
   Vendor: SARAH ELISE
   Product Type: Natural Diamond
   Availability: Available
@@ -417,7 +417,7 @@
     Image: https://cdn.shopify.com/s/files/1/0549/2647/5519/files/Rose_Gold_and_Diamond_Cuff_Earrings.jpg?v=1726669781
     Price: $1,111.00 USD
 - [Solid Gold Diamond Butterfly Stud Earrings | Handmade Jewelry](https://www.sarahelisejewelry.com/products/diamond-butterfly-studs-rachel): Soar up high with the beauty and grace of a butterfly! Our dainty Phoebe studs are handcrafted in with care and are perfect for everyday wear. Featuring Natural Diamonds, choose your favorite from our selection of 14k or 18k Solid Yellow, White or Rose Gold to match your style!
-  Updated: 2026-12-09T01:03:59Z
+  Updated: 2026-12-15T04:03:42Z
   Vendor: SARAH ELISE
   Product Type: Natural Diamond
   Availability: Available
@@ -825,7 +825,7 @@
     Image: https://cdn.shopify.com/s/files/1/0549/2647/5519/products/Rose_Gold_Four_Diamond_Marquise_Flower_Studs.jpg?v=1726765322
     Price: $2,094.00 USD
 - [Solid Gold Natural Diamond Lightning Bolt Studs | Handmade Jewelry](https://www.sarahelisejewelry.com/products/bold-diamond-lightning-bolt-studs-electra): BE THE STORM! These lightning bolt stud earrings are a stylish way to make a powerful statement. Handcrafted with care, these large studs feature Natural Diamonds.
-  Updated: 2026-11-26T16:03:49Z
+  Updated: 2026-12-16T23:45:13Z
   Vendor: SARAH ELISE
   Product Type: Natural Diamond
   Availability: Available
@@ -903,7 +903,7 @@
     Image: https://cdn.shopify.com/s/files/1/0549/2647/5519/products/Solid_Rose_Gold_Natural_Diamond_Studs.jpg?v=1726759511
     Price: $428.00 USD
 - [Solid Gold Natural Diamond Moon Stud Earrings | Handmade Jewelry](https://www.sarahelisejewelry.com/products/diamond-moon-studs-luna): The world is a brighter place with these dainty Natural Diamond moon studs! A celestial addition to any jewelry collection these studs are the perfect addition to any jewelry collection.
-  Updated: 2026-12-12T21:51:36Z
+  Updated: 2026-12-17T17:10:40Z
   Vendor: SARAH ELISE
   Product Type: Natural Diamond
   Availability: Available
@@ -981,7 +981,7 @@
     Image: https://cdn.shopify.com/s/files/1/0549/2647/5519/files/Rose_Gold_Diamond_Crescent_Earrings.jpg?v=1726759044
     Price: $344.00 USD
 - [Solid Gold Paved Diamond Rose Stud Earrings | Handmade Jewelry](https://www.sarahelisejewelry.com/products/diamond-rose-studs-magnolia): Wake up and smell the roses! This diamond flower stud is a stylish way to make a powerful statement. Handcrafted with Natural Diamonds, these can make the perfect gift for Her for any occasion. Choose your favorite from our selection of 14k Solid Yellow, White or Rose Gold!
-  Updated: 2026-12-07T13:52:36Z
+  Updated: 2026-12-15T23:19:05Z
   Vendor: SARAH ELISE
   Product Type: Natural Diamond
   Availability: Available
@@ -1143,7 +1143,7 @@
     Image: https://cdn.shopify.com/s/files/1/0549/2647/5519/files/E66WDR.jpg?v=1725702483
     Price: $597.00 USD
 - [14k Solid Gold Diamond Capital Letter Studs | Handmade Jewelry](https://www.sarahelisejewelry.com/products/capital-letter-diamond-studs-shonda): Elevate your style with Capital Letter Diamond Studs. Personalized in 14k gold and set with diamonds, they celebrate your unique identity!
-  Updated: 2026-12-07T16:29:27Z
+  Updated: 2026-12-13T22:45:27Z
   Vendor: SARAH ELISE
   Product Type: Natural Diamond
   Availability: Available
@@ -1221,7 +1221,7 @@
     Image: https://cdn.shopify.com/s/files/1/0549/2647/5519/products/Rose-1_5e122195-b96a-4501-81aa-d333f52cc473.jpg?v=1709768229
     Price: $489.00 USD
 - [Solid Gold Long Paved Diamond Heart Studs | Handmade Jewelry](https://www.sarahelisejewelry.com/products/long-diamond-heart-studs-natalie): We only have heart eyes for these gorgeous studs, which feature stunning Natural paved Diamonds for an elegant look. Wear these dainty earrings for yourself or gift them to someone you love. Choose from our selection of Solid Yellow, White or Rose Gold to best suit your style!
-  Updated: 2026-11-30T03:26:06Z
+  Updated: 2026-12-19T23:44:36Z
   Vendor: SARAH ELISE
   Product Type: Natural Diamond
   Availability: Available
@@ -1873,352 +1873,352 @@
 ## Collections
 
 - [Diamond Rings](https://www.sarahelisejewelry.com/collections/diamond-ring): Explore our exquisite collection of Diamond Rings, featuring timeless designs perfect for any occasion.
-  Updated: 2026-12-12T12:18:59Z
+  Updated: 2026-12-19T12:13:29Z
   Total Products: 137
 - [Diamond Bracelets](https://www.sarahelisejewelry.com/collections/diamond-bracelets): Explore our exquisite collection of Diamond Bracelets, featuring stunning designs that elevate any outfit and occasion.
-  Updated: 2026-12-12T12:18:59Z
+  Updated: 2026-12-19T12:13:30Z
   Total Products: 254
 - [Gold Rings](https://www.sarahelisejewelry.com/collections/gold-rings): Discover our stunning collection of gold rings, perfect for any occasion. Explore unique designs that elevate your style.
-  Updated: 2026-12-12T12:18:59Z
-  Total Products: 54
+  Updated: 2026-12-18T12:12:39Z
+  Total Products: 55
 - [Plain Gold Bracelets](https://www.sarahelisejewelry.com/collections/gold-bracelets): Explore our exquisite collection of plain gold bracelets, perfect for any occasion. Discover timeless elegance and style today!
-  Updated: 2026-12-12T12:18:59Z
+  Updated: 2026-12-19T12:13:30Z
   Total Products: 92
 - [Gemstone Bracelets](https://www.sarahelisejewelry.com/collections/gemstone-bracelets): Gemstone bracelets in solid gold. Vibrant stones add color and elegance to any style.
-  Updated: 2026-12-12T12:18:59Z
+  Updated: 2026-12-19T12:13:30Z
   Total Products: 102
 - [All Gold Products](https://www.sarahelisejewelry.com/collections/all-gold-products): Discover exquisite All Gold Products designed to elevate your style. Shop our luxurious collection now and enjoy timeless elegance.
-  Updated: 2026-12-12T12:18:59Z
+  Updated: 2026-12-19T12:13:29Z
   Total Products: 214
 - [Shop All](https://www.sarahelisejewelry.com/collections/shop-all)
-  Updated: 2026-12-12T12:18:59Z
-  Total Products: 3060
+  Updated: 2026-12-19T12:13:30Z
+  Total Products: 3072
 - [Earrings](https://www.sarahelisejewelry.com/collections/earrings): Explore our stunning collection of earrings that add elegance and charm to any outfit. Find your perfect pair today!
-  Updated: 2026-12-12T12:18:59Z
+  Updated: 2026-12-19T12:13:30Z
   Total Products: 712
 - [Necklaces](https://www.sarahelisejewelry.com/collections/necklaces): Explore our exquisite collection of necklaces, perfect for every occasion and style. Find your ideal piece today!
-  Updated: 2026-12-12T12:18:59Z
+  Updated: 2026-12-19T12:13:30Z
   Total Products: 724
 - [Rings](https://www.sarahelisejewelry.com/collections/rings)
-  Updated: 2026-12-12T12:18:59Z
-  Total Products: 1107
+  Updated: 2026-12-19T12:13:30Z
+  Total Products: 1119
 - [Ready to Ship](https://www.sarahelisejewelry.com/collections/ready-to-ship)
-  Updated: 2026-12-12T12:18:59Z
+  Updated: 2026-12-19T12:13:30Z
   Total Products: 327
 - [Bracelets](https://www.sarahelisejewelry.com/collections/bracelets)
-  Updated: 2026-12-12T12:18:59Z
+  Updated: 2026-12-19T12:13:30Z
   Total Products: 408
 - [Necklace Chains](https://www.sarahelisejewelry.com/collections/chains): Necklace chains crafted in solid gold offer timeless versatility, perfect for layering or showcasing your favorite pendants.
-  Updated: 2026-12-12T12:18:59Z
+  Updated: 2026-12-19T12:13:29Z
   Total Products: 49
 - [Studs](https://www.sarahelisejewelry.com/collections/studs)
-  Updated: 2026-12-10T12:12:23Z
+  Updated: 2026-12-19T12:13:30Z
   Total Products: 26
 - [Dangly and Chain Earrings](https://www.sarahelisejewelry.com/collections/dangly-and-chain-earrings): Dangly and chain earrings crafted in solid gold feature delicate diamonds or gemstones, adding movement, sparkle, and elegance to any look.
-  Updated: 2026-12-12T12:18:59Z
+  Updated: 2026-12-19T12:13:29Z
   Total Products: 103
 - [Stud Earrings](https://www.sarahelisejewelry.com/collections/stud-earrings): Stud earrings crafted in solid gold offer timeless elegance and everyday versatility, featuring diamonds or gemstones for a refined touch.
-  Updated: 2026-12-12T12:18:59Z
+  Updated: 2026-12-19T12:13:30Z
   Total Products: 316
 - [Huggies & Hoops](https://www.sarahelisejewelry.com/collections/huggies-hoops): Discover the charm of Huggies & Hoops collection featuring quality products for comfort and style for every adventure.
-  Updated: 2026-12-12T12:18:59Z
+  Updated: 2026-12-19T12:13:30Z
   Total Products: 289
 - [Eternity Rings](https://www.sarahelisejewelry.com/collections/eternity-rings): Eternity rings symbolize endless love, featuring a continuous band of diamonds or gemstones in solid gold.
-  Updated: 2026-12-12T12:18:59Z
-  Total Products: 95
+  Updated: 2026-12-19T12:13:30Z
+  Total Products: 96
 - [Stacking Rings](https://www.sarahelisejewelry.com/collections/stackable-rings): Stacking rings let you mix, match, and layer solid gold bands with diamonds or gemstones for a personalized, timeless look.
-  Updated: 2026-12-12T12:18:59Z
-  Total Products: 614
+  Updated: 2026-12-19T12:13:30Z
+  Total Products: 618
 - [Signet Rings](https://www.sarahelisejewelry.com/collections/signet-rings): Signet rings combine timeless style and meaning, crafted in solid gold and perfect for personalization or everyday elegance.
-  Updated: 2026-12-12T12:18:59Z
-  Total Products: 52
+  Updated: 2026-12-19T12:13:30Z
+  Total Products: 55
 - [Chain Rings](https://www.sarahelisejewelry.com/collections/chain-rings): Chain rings offer a modern, flexible design crafted in solid gold, combining comfort, movement, and effortless elegance.
-  Updated: 2026-12-12T12:18:59Z
-  Total Products: 39
+  Updated: 2026-12-19T12:13:29Z
+  Total Products: 43
 - [Pendant Necklaces](https://www.sarahelisejewelry.com/collections/pendant-necklaces): Dainty pendant necklaces crafted in solid gold. timeless designs featuring diamonds and gemstones for effortless, everyday elegance.
-  Updated: 2026-12-12T12:18:59Z
+  Updated: 2026-12-19T12:13:30Z
   Total Products: 395
 - [Layering Necklaces](https://www.sarahelisejewelry.com/collections/layering-necklaces): Discover exquisite necklaces in solid gold, designed for effortless layering with diamonds and gemstones for timeless luxury.
-  Updated: 2026-12-12T12:18:59Z
+  Updated: 2026-12-19T12:13:29Z
   Total Products: 109
 - [Lariat Necklaces](https://www.sarahelisejewelry.com/collections/lariat-necklaces): Elegant lariat necklaces crafted in solid gold. Designed with delicate chains and diamond or gemstone accents for a sophisticated, modern look.
-  Updated: 2026-12-12T12:18:59Z
+  Updated: 2026-12-18T12:12:39Z
   Total Products: 18
 - [Charms](https://www.sarahelisejewelry.com/collections/charms): Discover beautiful charms to elevate your style. Shop unique charms that express your personality.
-  Updated: 2026-12-12T12:18:59Z
+  Updated: 2026-12-18T12:12:39Z
   Total Products: 174
 - [Wedding Jewelry](https://www.sarahelisejewelry.com/collections/wedding-jewelry): Explore our elegant jewelry collection for weddings, featuring stunning pieces for every bride.
-  Updated: 2026-12-12T12:18:59Z
+  Updated: 2026-12-19T12:13:30Z
   Total Products: 666
 - [Wedding Rings](https://www.sarahelisejewelry.com/collections/wedding-rings): Discover an unparalleled selection of rings, including beautiful wedding bands in gold and platinum. Shop now for the perfect wedding ring!
-  Updated: 2026-12-12T12:18:59Z
-  Total Products: 281
+  Updated: 2026-12-19T12:13:30Z
+  Total Products: 282
 - [Bridal Jewelry](https://www.sarahelisejewelry.com/collections/bridal-jewelry): Explore our exquisite bridal jewelry selection, perfect for your special day. Find stunning pieces that complete your bridal look.
-  Updated: 2026-12-12T12:18:59Z
+  Updated: 2026-12-19T12:13:30Z
   Total Products: 344
 - [Personalized Jewelry](https://www.sarahelisejewelry.com/collections/personalized-jewelry): Personalized jewelry in solid 10K, 14K or 18K gold: name necklaces, initial pendants, engravable signet rings and ID bracelets.
-  Updated: 2026-12-12T12:18:59Z
+  Updated: 2026-12-19T12:13:30Z
   Total Products: 108
 - [Personalized Earrings](https://www.sarahelisejewelry.com/collections/personalized-earrings): Explore our stunning personalized earrings collection. Custom initials, timeless gold designs, and diamonds make these earrings special.
-  Updated: 2026-12-10T12:12:23Z
+  Updated: 2026-12-19T12:13:29Z
   Total Products: 5
 - [Personalized Rings](https://www.sarahelisejewelry.com/collections/personalized-rings): Explore our stunning collection of Personalized Rings, perfect for showcasing your unique style and creating meaningful connections.
-  Updated: 2026-12-12T12:18:59Z
+  Updated: 2026-12-18T12:12:39Z
   Total Products: 22
 - [Personalized Necklaces](https://www.sarahelisejewelry.com/collections/personalized-necklaces): Personalized necklaces in solid gold. Custom names, initials, or symbols make each piece uniquely yours.
-  Updated: 2026-12-11T12:15:02Z
+  Updated: 2026-12-19T12:13:30Z
   Total Products: 42
 - [Personalized Bracelets](https://www.sarahelisejewelry.com/collections/personalized-bracelets): Personalized bracelets in solid gold. Custom names or initials make each piece uniquely yours.
-  Updated: 2026-12-12T12:18:59Z
+  Updated: 2026-12-19T12:13:29Z
   Total Products: 14
 - [Birthstone Jewelry](https://www.sarahelisejewelry.com/collections/birthstone-jewelry): Explore our stunning collection of Birthstone Jewelry, perfect for adding a personal touch to any outfit or occasion.
-  Updated: 2026-12-12T12:18:59Z
-  Total Products: 746
+  Updated: 2026-12-19T12:13:30Z
+  Total Products: 747
 - [Garnet Jewelry](https://www.sarahelisejewelry.com/collections/garnet-jewelry): Explore our stunning collection of Garnet Jewelry, featuring exquisite designs that enhance your style and elevate your elegance.
-  Updated: 2026-12-12T12:18:57Z
+  Updated: 2026-12-18T12:12:39Z
   Total Products: 30
 - [Amethyst Jewelry](https://www.sarahelisejewelry.com/collections/amethyst-jewelry): Explore our stunning collection of Amethyst Jewelry, featuring unique designs that capture the beauty of this precious gemstone.
-  Updated: 2026-12-12T12:18:59Z
+  Updated: 2026-12-19T12:13:29Z
   Total Products: 35
 - [Aquamarine Jewelry](https://www.sarahelisejewelry.com/collections/aquamarine-jewelry): Explore our stunning collection of Aquamarine Jewelry that captures the beauty of the ocean, perfect for enhancing any outfit.
-  Updated: 2026-12-12T12:18:57Z
+  Updated: 2026-12-19T12:13:29Z
   Total Products: 26
 - [Diamond Jewelry](https://www.sarahelisejewelry.com/collections/diamond-jewelry): Discover our exquisite range of Diamond Jewelry, perfect for every occasion. Elegance and sparkle await you in every piece.
-  Updated: 2026-12-12T12:18:59Z
+  Updated: 2026-12-19T12:13:29Z
   Total Products: 117
 - [Emerald Jewelry](https://www.sarahelisejewelry.com/collections/emerald-jewelry-1): Discover exquisite Emerald Jewelry that showcases stunning green gems, perfect for any elegant occasion. Shop our unique collection today!
-  Updated: 2026-12-12T12:18:59Z
-  Total Products: 233
+  Updated: 2026-12-19T12:13:30Z
+  Total Products: 234
 - [Moonstone Jewelry](https://www.sarahelisejewelry.com/collections/moonstone-jewelry): Explore our exquisite collection of Moonstone Jewelry, featuring unique designs that capture the beauty and mystique of this stunning gemstone.
-  Updated: 2026-12-12T12:18:57Z
+  Updated: 2026-12-15T12:13:20Z
   Total Products: 11
 - [Ruby Jewelry](https://www.sarahelisejewelry.com/collections/ruby-jewelry): Explore our exquisite Ruby Jewelry collection, featuring stunning pieces that embody elegance and style. Perfect for any occasion.
-  Updated: 2026-12-12T12:18:59Z
+  Updated: 2026-12-19T12:13:29Z
   Total Products: 90
 - [Peridot Jewelry](https://www.sarahelisejewelry.com/collections/peridot-jewelry): Discover our stunning collection of Peridot Jewelry, featuring exquisite designs perfect for any occasion. Elevate your style with unique pieces!
-  Updated: 2026-12-12T12:18:59Z
+  Updated: 2026-12-19T12:13:30Z
   Total Products: 60
 - [Sapphire Jewelry](https://www.sarahelisejewelry.com/collections/blue-sapphire-jewelry): Explore our exquisite Sapphire Jewelry collection, featuring stunning designs that elevate your style and celebrate elegance.
-  Updated: 2026-12-12T12:18:59Z
+  Updated: 2026-12-19T12:13:30Z
   Total Products: 172
 - [Opal Jewelry](https://www.sarahelisejewelry.com/collections/opal-jewelry): Discover stunning Opal Jewelry that embodies elegance and unique beauty. Shop our exclusive collection today and find your perfect piece!
-  Updated: 2026-12-12T12:18:59Z
+  Updated: 2026-12-19T12:13:29Z
   Total Products: 18
 - [Citrine Jewelry](https://www.sarahelisejewelry.com/collections/citrine-jewelry): Discover stunning Citrine Jewelry handcrafted to elevate your style and bring warmth to any outfit. Perfect for every occasion!
-  Updated: 2026-12-12T12:18:59Z
+  Updated: 2026-12-19T12:13:30Z
   Total Products: 75
 - [Blue Topaz Jewelry](https://www.sarahelisejewelry.com/collections/blue-topaz-jewelry): Discover exquisite Blue Topaz Jewelry that adds elegance and charm to any outfit. Shop our unique collection today!
-  Updated: 2026-12-12T12:18:57Z
+  Updated: 2026-12-19T12:13:29Z
   Total Products: 53
 - [New Arrivals](https://www.sarahelisejewelry.com/collections/new-arrivals): New Arrivals are here! Discover the latest styles and trends that will elevate your wardrobe and make a statement.
-  Updated: 2026-12-12T12:18:59Z
-  Total Products: 497
+  Updated: 2026-12-19T12:13:30Z
+  Total Products: 500
 - [Best Sellers](https://www.sarahelisejewelry.com/collections/best-sellers-1): Explore our Best Sellers collection featuring top-rated products that our customers love. Find your favorites today!
-  Updated: 2026-12-12T12:18:59Z
-  Total Products: 183
+  Updated: 2026-12-19T12:13:30Z
+  Total Products: 184
 - [Tanzanite Jewelry](https://www.sarahelisejewelry.com/collections/tanzanite-jewelry): Explore our exquisite Tanzanite Jewelry collection, featuring stunning pieces that enhance your elegance and style. Shop now!
-  Updated: 2026-12-12T12:18:57Z
+  Updated: 2026-12-14T12:13:30Z
   Total Products: 9
 - [Tourmaline Jewelry](https://www.sarahelisejewelry.com/collections/tourmaline-jewelry): Discover our stunning collection of Tourmaline Jewelry, featuring vibrant colors and unique designs that elevate any style.
-  Updated: 2026-12-12T12:18:59Z
+  Updated: 2026-12-17T12:09:17Z
   Total Products: 8
 - [Religious & Symbolic Jewelry Gifts](https://www.sarahelisejewelry.com/collections/rligious-and-symbolic): Meaningful pieces to hold close. Explore fine gold jewelry featuring timeless symbols of faith, love, luck, and protection, thoughtfully chosen for gifting and everyday wear.
-  Updated: 2026-12-12T12:18:59Z
+  Updated: 2026-12-19T12:13:30Z
   Total Products: 144
 - [Gifts Under $250](https://www.sarahelisejewelry.com/collections/under-250)
-  Updated: 2026-12-12T12:18:59Z
+  Updated: 2026-12-19T12:13:29Z
   Total Products: 133
 - [Gifts Under $500](https://www.sarahelisejewelry.com/collections/gifts-under-500)
-  Updated: 2026-12-12T12:18:59Z
-  Total Products: 887
+  Updated: 2026-12-19T12:13:30Z
+  Total Products: 889
 - [Gifts Under $1000](https://www.sarahelisejewelry.com/collections/gifts-between-500-and-1000)
-  Updated: 2026-12-12T12:18:59Z
-  Total Products: 870
+  Updated: 2026-12-19T12:13:30Z
+  Total Products: 878
 - [Over $1000](https://www.sarahelisejewelry.com/collections/over-1000): Discover our exclusive collection over $1000 featuring top-quality items that elevate your lifestyle. Shop now and find the perfect addition!
-  Updated: 2026-12-12T12:18:59Z
+  Updated: 2026-12-19T12:13:30Z
   Total Products: 307
 - [Most Gifted](https://www.sarahelisejewelry.com/collections/most-gifted): Most Gifted: Explore our curated collection featuring the top-rated and most sought-after items that everyone loves!
-  Updated: 2026-12-12T12:18:59Z
+  Updated: 2026-12-19T12:13:30Z
   Total Products: 213
 - [Most Gifted Necklaces](https://www.sarahelisejewelry.com/collections/most-gifted-necklace): Discover our Most Gifted Necklaces collection, featuring stunning designs that make perfect gifts for any occasion.
-  Updated: 2026-12-12T12:18:59Z
+  Updated: 2026-12-19T12:13:30Z
   Total Products: 51
 - [Most Gifted Rings](https://www.sarahelisejewelry.com/collections/most-gifted-rings): Discover stunning pieces in our collection of the Most Gifted Rings, perfect for any occasion and loved by many.
-  Updated: 2026-12-12T12:18:59Z
+  Updated: 2026-12-17T12:09:17Z
   Total Products: 25
 - [ALL](https://www.sarahelisejewelry.com/collections/all)
-  Updated: 2026-12-12T12:18:59Z
-  Total Products: 3207
+  Updated: 2026-12-19T16:08:44Z
+  Total Products: 3220
 - [Engravable Jewelry](https://www.sarahelisejewelry.com/collections/engravable_jewelry): Tell your story with engravable jewelry: personalize necklaces, bracelets, and more with names, dates, and messages.
-  Updated: 2026-12-12T12:18:59Z
+  Updated: 2026-12-19T12:13:30Z
   Total Products: 47
 - [names & initials](https://www.sarahelisejewelry.com/collections/names-initials): Discover our exclusive collection of names & initials, perfect for personalizing gifts and celebrating individuality. Shop now for unique designs!
-  Updated: 2026-12-12T12:18:59Z
+  Updated: 2026-12-18T12:12:39Z
   Total Products: 54
 - [personalized birthstones](https://www.sarahelisejewelry.com/collections/personalized-birthstone): Explore unique and stunning birthstones personalized just for you. Celebrate special moments with our exquisite birthstone collection.
-  Updated: 2026-12-12T12:18:59Z
-  Total Products: 705
+  Updated: 2026-12-19T12:13:30Z
+  Total Products: 706
 - [Nesting Rings](https://www.sarahelisejewelry.com/collections/nesting-rings): Discover stunning Nesting Rings, handcrafted in solid gold with diamonds. Perfect for stacking, as wedding bands, or unique enhancers.
-  Updated: 2026-12-12T12:18:57Z
-  Total Products: 28
+  Updated: 2026-12-17T12:09:19Z
+  Total Products: 30
 - [OrderlyEmails - Recommended Products](https://www.sarahelisejewelry.com/collections/orderlyemails-recommended-products): This collection is used by the OrderlyEmails app, to make product recommendations in your notification emails, which automatically update over time. This service is currenty provided for FREE, with any theme purchase. Recommended products shown in your email are automatically updated every 4 hours, to match this collection. By default, your Best- products (that are in stock & not already purchased) will be recommended. You can modify the rules below to change which products are recommended. Products at the top of the list are more likely to be shown. To enable/disable recommendations in your emails, login to the OrderlyEmails app (Shopify Admin -> Apps) and add the "Recommended products" section to an email in the editor. Note: This collection is "hidden", it is not be visible on your website.
-  Updated: 2026-12-12T12:18:59Z
-  Total Products: 3168
+  Updated: 2026-12-20T01:14:56Z
+  Total Products: 3176
 - [New products](https://www.sarahelisejewelry.com/collections/new-collection)
-  Updated: 2026-12-12T12:18:59Z
-  Total Products: 3208
+  Updated: 2026-12-19T16:08:44Z
+  Total Products: 3222
 - [Best  products](https://www.sarahelisejewelry.com/collections/best--collection): Discover our collection of best  products that everyone is raving about. Shop now to find the hottest items in one place!
-  Updated: 2026-12-12T12:18:59Z
-  Total Products: 3020
+  Updated: 2026-12-19T16:08:44Z
+  Total Products: 3034
 - [All Products](https://www.sarahelisejewelry.com/collections/all-products): Discover our wide range of products, carefully curated to meet your needs and preferences. Shop the best products today!
-  Updated: 2026-12-12T12:18:59Z
-  Total Products: 3209
+  Updated: 2026-12-19T16:08:44Z
+  Total Products: 3222
 - [Personalized Bracelets](https://www.sarahelisejewelry.com/collections/personalized-bracelets-2): Explore our stunning collection of personalized bracelets. Find the perfect accessory to express your unique style and make a meaningful statement!
   Updated: 2026-10-30T17:45:30Z
   Total Products: 2
 - [Best Sellers](https://www.sarahelisejewelry.com/collections/best-sellers): Discover our best seller collection featuring top products you love. Shop now to find what's trending and in demand!
-  Updated: 2026-12-12T12:18:59Z
+  Updated: 2026-12-19T12:13:29Z
   Total Products: 99
 - [ Collection](https://www.sarahelisejewelry.com/collections/-collection): Discover exciting offers in our  Collection, featuring discounts and deals on select products.
-  Updated: 2026-12-12T12:18:59Z
-  Total Products: 2554
+  Updated: 2026-12-19T12:13:30Z
+  Total Products: 2565
 - [Matching Gifts](https://www.sarahelisejewelry.com/collections/matching-gifts): Discover thoughtful matching jewelry perfect for Valentine's Day. Celebrate your love with matching gifts that express connection.
-  Updated: 2026-12-12T12:18:59Z
+  Updated: 2026-12-19T12:13:30Z
   Total Products: 92
 - [Ready To Ship Necklaces](https://www.sarahelisejewelry.com/collections/ready-to-ship-necklace): Explore our stunning collection of necklaces, ready to ship and perfect for elevating your style. Find your favorite today!
-  Updated: 2026-12-12T12:18:59Z
+  Updated: 2026-12-19T12:13:30Z
   Total Products: 88
 - [Ready To Ship Bracelets](https://www.sarahelisejewelry.com/collections/ready-to-ship-bracelet): Discover a stunning selection of bracelets that are ready to ship, perfect for gifting or treating yourself!
-  Updated: 2026-12-12T12:18:59Z
+  Updated: 2026-12-19T12:13:30Z
   Total Products: 55
 - [Ready To Ship Earrings](https://www.sarahelisejewelry.com/collections/ready-to-ship-earrings): Shop our stunning collection of earrings ready to ship. Find unique styles that suit any occasion.
-  Updated: 2026-12-12T12:18:59Z
+  Updated: 2026-12-19T12:13:29Z
   Total Products: 156
 - [Ready To Ship Rings](https://www.sarahelisejewelry.com/collections/ready-to-ship-rings): Discover our collection of ready to ship rings for all occasions. Shop now and find the perfect fit!
-  Updated: 2026-12-12T12:18:59Z
+  Updated: 2026-12-19T12:13:30Z
   Total Products: 11
 - [Bangles](https://www.sarahelisejewelry.com/collections/bangles): Bangles crafted in solid gold. Sleek, refined designs that add effortless elegance to any stack or solo look.
-  Updated: 2026-12-12T12:18:59Z
+  Updated: 2026-12-19T12:13:29Z
   Total Products: 47
 - [Chain Bracelets](https://www.sarahelisejewelry.com/collections/chain-bracelets): Modern chain bracelets in genuine gold. A sleek essential for any jewelry collection.
-  Updated: 2026-12-12T12:18:59Z
+  Updated: 2026-12-19T12:13:30Z
   Total Products: 93
 - [Tennis Bracelets](https://www.sarahelisejewelry.com/collections/tennis-bracelets): Tennis bracelets crafted in solid gold. Featuring a continuous line of sparkling diamonds and gemstones for timeless sophistication.
-  Updated: 2026-12-12T12:18:59Z
+  Updated: 2026-12-19T12:13:30Z
   Total Products: 52
 - [Earring Charms](https://www.sarahelisejewelry.com/collections/earring-charms): Earring charms in solid gold with diamonds or gemstones let you personalize and elevate your favorite hoops or huggies.
-  Updated: 2026-12-12T12:18:57Z
+  Updated: 2026-12-18T12:12:39Z
   Total Products: 40
 - [Necklace Charms](https://www.sarahelisejewelry.com/collections/necklace-charms): Delicate necklace charms crafted in solid gold. Designed to mix, match, and personalize your look with diamonds, gemstones, and meaningful symbols.
-  Updated: 2026-12-12T12:18:59Z
+  Updated: 2026-12-19T12:13:30Z
   Total Products: 152
 - [Signature Engagement Rings](https://www.sarahelisejewelry.com/collections/our-signature-engagement-rings): Explore our stunning collection of Engagement Rings designed to make your special moments unforgettable.
-  Updated: 2026-12-12T12:18:59Z
+  Updated: 2026-12-19T12:13:29Z
   Total Products: 115
 - [Claw & Open Rings](https://www.sarahelisejewelry.com/collections/claw-open-rings): Explore our exquisite collection of rings, featuring claw & open designs that redefine elegance.
-  Updated: 2026-12-12T12:18:59Z
+  Updated: 2026-12-18T12:12:39Z
   Total Products: 47
 - [All Wedding Jewelry](https://www.sarahelisejewelry.com/collections/all-wedding-jewelry): Explore our exquisite collection of All Wedding Jewelry to make your big day unforgettable with stunning designs and affordable prices.
-  Updated: 2026-12-12T12:18:59Z
+  Updated: 2026-12-19T12:13:29Z
   Total Products: 178
 - [Sapphire Rings](https://www.sarahelisejewelry.com/collections/sapphire-rings): Sapphire rings crafted in solid gold. Symbolize wisdom, harmony, and timeless elegance.
-  Updated: 2026-12-12T12:18:59Z
+  Updated: 2026-12-19T12:13:29Z
   Total Products: 70
 - [Emerald Rings](https://www.sarahelisejewelry.com/collections/emerald-rings): Emerald rings showcase vibrant green gemstones set in solid gold, symbolizing renewal, elegance, and timeless beauty.
-  Updated: 2026-12-12T12:18:59Z
-  Total Products: 101
+  Updated: 2026-12-19T12:13:30Z
+  Total Products: 102
 - [Ruby Rings](https://www.sarahelisejewelry.com/collections/ruby-rings): Ruby rings feature rich red gemstones set in solid gold, symbolizing passion, strength, and timeless romance.
-  Updated: 2026-12-12T12:18:59Z
+  Updated: 2026-12-19T12:13:29Z
   Total Products: 42
 - [Gold Wedding Bands](https://www.sarahelisejewelry.com/collections/wedding-bands): Gold wedding bands crafted in solid gold. Timeless designs symbolizing love and commitment.
-  Updated: 2026-12-12T12:18:59Z
+  Updated: 2026-12-19T12:13:30Z
   Total Products: 65
 - [Mother's Day Fine Jewelry Gift](https://www.sarahelisejewelry.com/collections/mothers-day-fine-jewelry-gift): Explore our Mother's Day Fine Jewelry Gift collection featuring stunning personalized pieces, mommy & me sets, and birthstones for the perfect gift.
-  Updated: 2026-12-12T12:18:59Z
+  Updated: 2026-12-19T12:13:30Z
   Total Products: 302
 - [Personalized Mother's Day Gift](https://www.sarahelisejewelry.com/collections/personalized-mothers-day-gift): Celebrate Mother's Day with a unique personalized jewelry gift that shows your love and appreciation. Make this day unforgettable!
-  Updated: 2026-12-12T12:18:59Z
+  Updated: 2026-12-19T12:13:30Z
   Total Products: 69
 - [Mommy and Me Jewelry Sets](https://www.sarahelisejewelry.com/collections/mommy-and-me-jewelry-sets): Discover heartwarming Mommy and Me Jewelry Sets that celebrate your unique bond with matching pieces and personalized designs to cherish forever.
-  Updated: 2026-12-12T12:18:59Z
+  Updated: 2026-12-19T12:13:30Z
   Total Products: 71
 - [mothers day necklace](https://www.sarahelisejewelry.com/collections/mothers-day-necklace): Explore our stunning mothers day necklace collection, perfect for your loved ones.
-  Updated: 2026-12-12T12:18:59Z
+  Updated: 2026-12-19T12:13:30Z
   Total Products: 60
 - [mothers day bracelet](https://www.sarahelisejewelry.com/collections/mothers-day-bracelet): Explore our exquisite bracelet collection perfect for Mother's Day gifts.
-  Updated: 2026-12-12T12:18:57Z
+  Updated: 2026-12-19T12:13:29Z
   Total Products: 36
 - [mothers day earring](https://www.sarahelisejewelry.com/collections/mothers-day-earring): Explore our exquisite earring collection perfect for Mother's Day gifts. Unique styles await!
-  Updated: 2026-12-12T12:18:59Z
+  Updated: 2026-12-19T12:13:30Z
   Total Products: 71
 - [mothers day charm](https://www.sarahelisejewelry.com/collections/mothers-day-charm): Explore our charm collection for Mother's Day, perfect gifts to celebrate mom.
-  Updated: 2026-12-12T12:18:57Z
+  Updated: 2026-12-16T12:10:48Z
   Total Products: 21
 - [mothers day ring](https://www.sarahelisejewelry.com/collections/mothers-day-ring): Celebrate Mother's Day with our exquisite ring collection. Perfect for gifting!
-  Updated: 2026-12-12T12:18:59Z
+  Updated: 2026-12-19T12:13:29Z
   Total Products: 114
 - [Ready To Ship Charms](https://www.sarahelisejewelry.com/collections/ready-to-ship-charm): Discover our beautiful charms collection, featuring ready to ship charms perfect for your jewelry needs.
-  Updated: 2026-12-12T12:18:57Z
+  Updated: 2026-12-17T12:09:17Z
   Total Products: 16
 - [Summer Collection](https://www.sarahelisejewelry.com/collections/summer-collection): Explore our vibrant Summer Collection, featuring stylish outfits perfect for sunny days and warm nights. Shop now for your summer essentials!
-  Updated: 2026-12-12T12:18:59Z
+  Updated: 2026-12-19T12:13:30Z
   Total Products: 228
 - [Summer Earrings](https://www.sarahelisejewelry.com/collections/summer-earring): Discover our stunning collection of Summer Earrings, perfect for adding a touch of elegance to your summer wardrobe.
-  Updated: 2026-12-12T12:18:59Z
+  Updated: 2026-12-19T12:13:29Z
   Total Products: 50
 - [Summer Rings](https://www.sarahelisejewelry.com/collections/summer-rings): Explore our stunning collection of Summer Rings, perfect for adding a touch of sparkle to your sunny days.
-  Updated: 2026-12-12T12:18:59Z
+  Updated: 2026-12-19T12:13:30Z
   Total Products: 69
 - [Summer Necklaces](https://www.sarahelisejewelry.com/collections/summer-necklaces): Explore our stunning array of Summer Necklaces that will elevate your warm-weather style. Find the perfect piece for any summer occasion!
-  Updated: 2026-12-12T12:18:57Z
+  Updated: 2026-12-19T12:13:29Z
   Total Products: 83
 - [Summer Bracelets](https://www.sarahelisejewelry.com/collections/summer-bracelets): Discover our stunning collection of Summer Bracelets, perfect for adding a touch of elegance to your seasonal outfits.
-  Updated: 2026-12-12T12:18:59Z
+  Updated: 2026-12-19T12:13:30Z
   Total Products: 40
 - [Chunky Rings](https://www.sarahelisejewelry.com/collections/chuunky): Explore our stunning collection of Chunky Rings, designed to make a bold statement and elevate your jewelry collection.
   Updated: 2026-10-30T17:19:07Z
   Total Products: 8
 - [Toi Et Moi Rings](https://www.sarahelisejewelry.com/collections/toi-et-moi-rings): Discover the enchanting beauty of Toi Et Moi Rings, perfect for symbolizing love and connection. Shop our exclusive collection today!
-  Updated: 2026-12-11T12:15:02Z
+  Updated: 2026-12-18T12:12:37Z
   Total Products: 12
 - [East West Rings](https://www.sarahelisejewelry.com/collections/east-west-rings): Explore our stunning collection of East West Rings, featuring unique designs that elevate your jewelry style. Find your perfect ring today!
-  Updated: 2026-12-12T12:18:59Z
+  Updated: 2026-12-19T12:13:30Z
   Total Products: 60
 - [gift](https://www.sarahelisejewelry.com/collections/gift-1): Discover unique gifts for every occasion in our collection. Find the perfect gift today!
-  Updated: 2026-12-12T12:18:59Z
+  Updated: 2026-12-19T12:13:30Z
   Total Products: 485
 - [birthday gift](https://www.sarahelisejewelry.com/collections/birthday-gift): Explore unique birthday gift ideas that will delight your loved ones on their special day. Discover the perfect birthday gift now!
-  Updated: 2026-12-12T12:18:59Z
+  Updated: 2026-12-19T12:13:29Z
   Total Products: 140
 - [anniversary gift](https://www.sarahelisejewelry.com/collections/anniversary-gift): Discover a wide range of anniversary gift ideas to celebrate your love.
-  Updated: 2026-12-12T12:18:59Z
+  Updated: 2026-12-19T12:13:30Z
   Total Products: 239
 - [wedding gift](https://www.sarahelisejewelry.com/collections/wedding-gift): Explore unique wedding gift ideas perfect for celebrating love and companionship. Find the ideal present to cherish special moments.
-  Updated: 2026-12-12T12:18:59Z
+  Updated: 2026-12-19T12:13:29Z
   Total Products: 99
 - [Bridesmaids' gift](https://www.sarahelisejewelry.com/collections/bridesmaids-gift): Gift your bridesmaids with our unique collection of thoughtful presents. Perfect for showing appreciation on your special day!
-  Updated: 2026-12-12T12:18:59Z
+  Updated: 2026-12-19T12:13:30Z
   Total Products: 94
 - [Birthstone Necklace](https://www.sarahelisejewelry.com/collections/birthstone-necklace): Celebrate their birth month with a dazzling birthstone necklace from Sarah Elise Jewelry. Thoughtful gifts that shimmer with meaning.
-  Updated: 2026-12-12T12:18:59Z
+  Updated: 2026-12-19T12:13:30Z
   Total Products: 135
 - [Lab Grown Jewelry](https://www.sarahelisejewelry.com/collections/lab-grown-diamond): Lab Grown Diamond offers a stunning selection of eco-friendly and ethically sourced diamonds for every occasion. Elevate your style today!
-  Updated: 2026-12-12T12:18:59Z
-  Total Products: 500
+  Updated: 2026-12-19T12:13:30Z
+  Total Products: 501
 - [Lab Grown Necklace](https://www.sarahelisejewelry.com/collections/lab-grown-necklace): Discover our stunning Lab Grown Necklace collection, featuring unique designs that elevate your style and expression.
-  Updated: 2026-12-12T12:18:57Z
+  Updated: 2026-12-19T12:13:29Z
   Total Products: 76
 - [Lab Grown Earrings](https://www.sarahelisejewelry.com/collections/lab-grown-earring): Explore stunning Lab Grown Earrings that combine elegance and sustainability for a perfect accessory choice.
-  Updated: 2026-12-12T12:18:59Z
+  Updated: 2026-12-19T12:13:30Z
   Total Products: 153
 - [Lab Grown Ring](https://www.sarahelisejewelry.com/collections/lab-grown-ring): Explore our stunning collection of Lab Grown Rings, combining elegance and sustainability for the perfect jewelry choice.
-  Updated: 2026-12-12T12:18:59Z
-  Total Products: 172
+  Updated: 2026-12-19T12:13:30Z
+  Total Products: 181
 - [Lab Grown Bracelet](https://www.sarahelisejewelry.com/collections/lab-grown-bracelet): Discover stunning Lab Grown Bracelet designs that combine elegance and sustainability, perfect for any occasion.
-  Updated: 2026-12-12T12:18:59Z
+  Updated: 2026-12-19T12:13:30Z
   Total Products: 79
 - [Lab Grown Charm](https://www.sarahelisejewelry.com/collections/lab-grown-charm): Explore our stunning lab grown charm collection, where elegance meets sustainability in every unique piece. Perfect for any occasion!
-  Updated: 2026-12-11T12:15:02Z
+  Updated: 2026-12-16T12:10:48Z
   Total Products: 54
 - [Nivoda Diamonds](https://www.sarahelisejewelry.com/collections/nivoda-diamonds): Explore our automated collection of diamonds, featuring exquisite designs and unmatched quality for every occasion.
   Updated: 2026-12-02T12:14:19Z
@@ -2227,76 +2227,76 @@
   Updated: 2026-12-02T12:14:19Z
   Total Products: 46
 - [Statement Ring](https://www.sarahelisejewelry.com/collections/statement-ring): Bold statement rings handcrafted in solid gold. Featuring distinctive designs and eye-catching details that make every piece a true expression of personal style.
-  Updated: 2026-12-12T12:18:59Z
-  Total Products: 124
+  Updated: 2026-12-19T12:13:29Z
+  Total Products: 125
 - [Cocktail Rings](https://www.sarahelisejewelry.com/collections/cocktail-rings): Explore our stunning collection of Cocktail Rings, perfect for adding a touch of elegance to any outfit.
-  Updated: 2026-12-12T12:18:59Z
-  Total Products: 200
+  Updated: 2026-12-19T12:13:30Z
+  Total Products: 201
 - [Cocktail Rings](https://www.sarahelisejewelry.com/collections/cocktail-rings-1): Explore stunning Cocktail Rings that captivate with vibrant gemstones and unique designs, perfect for every occasion.
-  Updated: 2026-12-12T12:18:59Z
+  Updated: 2026-12-18T12:12:37Z
   Total Products: 68
 - [Hanukkah Gift guide for kids](https://www.sarahelisejewelry.com/collections/hanukkah-gift-guide-for-kids): Explore our Hanukkah Gift Guide for kids and find the perfect gift for everyone on your list this Festival of Lights!
-  Updated: 2026-12-12T12:18:57Z
+  Updated: 2026-12-19T12:13:29Z
   Total Products: 43
 - [Hanukkah Gift Guide for Her](https://www.sarahelisejewelry.com/collections/hanukkah-gift-guide-for-her): Hanukkah Gift Guide for Her: Discover unique gifts for every woman this holiday season. Make her smile with thoughtful presents she'll cherish!
-  Updated: 2026-12-12T12:18:59Z
+  Updated: 2026-12-19T12:13:30Z
   Total Products: 102
 - [Hanukkah Luxury Picks](https://www.sarahelisejewelry.com/collections/hanukkah-luxury-picks): Discover our Hanukkah Luxury Picks! Find perfect gifts from fun finds to meaningful treasures for everyone in your life.
-  Updated: 2026-12-12T12:18:59Z
+  Updated: 2026-12-19T12:13:30Z
   Total Products: 51
 - [Gemstone Engagement Rings](https://www.sarahelisejewelry.com/collections/gemstone-engagement-rings): Discover extraordinary gemstone engagement rings. Vibrant colors, unique designs, and ethically sourced gems for a ring as individual as your love.
-  Updated: 2026-12-12T12:18:59Z
+  Updated: 2026-12-18T12:12:37Z
   Total Products: 55
 - [Bold & Minimalist Earrings](https://www.sarahelisejewelry.com/collections/bold-minimalist-earrings): Explore our collection of bold & minimalist earrings, perfect for pairing with simple gold pieces for a sophisticated look.
-  Updated: 2026-12-12T12:18:59Z
+  Updated: 2026-12-19T12:13:29Z
   Total Products: 44
 - [Playful & Personalized Earrings](https://www.sarahelisejewelry.com/collections/playful-personalized-earrings): Discover our playful & personalized earrings collection, featuring mix-and-match charms that showcase your unique style and interests.
-  Updated: 2026-12-12T12:18:57Z
+  Updated: 2026-12-19T12:13:30Z
   Total Products: 54
 - [Gemstone Earrings](https://www.sarahelisejewelry.com/collections/colored-stone-earrings): Embrace vibrant hues by mixing and matching earrings with different colored gemstones. Think turquoise, amethyst, garnet, and more!
-  Updated: 2026-12-12T12:18:59Z
+  Updated: 2026-12-19T12:13:29Z
   Total Products: 217
 - [Baguette Cut Engagement Rings](https://www.sarahelisejewelry.com/collections/baguette-cut-engagement-rings): Explore our exquisite collection of baguette cut engagement rings. Discover the perfect rings to celebrate your love.
-  Updated: 2026-12-11T12:14:57Z
+  Updated: 2026-12-13T12:17:51Z
   Total Products: 2
 - [10SALE](https://www.sarahelisejewelry.com/collections/10sale): Discover exclusive deals with our 10SALE collection! Buy now and save on top products.
-  Updated: 2026-12-12T12:18:59Z
+  Updated: 2026-12-19T12:13:29Z
   Total Products: 10
 - [Initial Necklace Charms](https://www.sarahelisejewelry.com/collections/initial-necklace-charms): Shop our selection of initial charms to create your personalized necklace. Perfect for layering or wearing solo.
-  Updated: 2026-12-12T12:18:59Z
+  Updated: 2026-12-19T12:13:30Z
   Total Products: 18
 - [Coral Jewelry](https://www.sarahelisejewelry.com/collections/coral-jewelry): Discover stunning Coral Jewelry pieces that reflect the beauty of the ocean. Shop now and elevate your style with our exclusive collection.
   Updated: 2026-10-30T17:43:38Z
   Total Products: 2
 - [Heirloom pieces](https://www.sarahelisejewelry.com/collections/heirloom-pieces): Explore heirloom pieces crafted to be cherished forever, designed with exceptional materials and artistry for timeless beauty.
-  Updated: 2026-12-12T12:18:57Z
+  Updated: 2026-12-19T12:13:30Z
   Total Products: 44
 - [Turquoise Jewelry](https://www.sarahelisejewelry.com/collections/turquoise-jewelry): Discover the vibrant allure of turquoise jewelry, meticulously crafted with 10k, 14k, and 18k solid gold. Explore our exquisite collection, celebrating nature's captivating blue-green hues.
-  Updated: 2026-12-12T12:18:59Z
+  Updated: 2026-12-19T12:13:30Z
   Total Products: 65
 - [Father's Day Gift Guide](https://www.sarahelisejewelry.com/collections/fathers-day-gift-guide): Explore our Father's Day Gift Guide for personalized gifts and solid gold jewelry. Perfect for showing appreciation.
-  Updated: 2026-12-12T12:18:59Z
+  Updated: 2026-12-19T12:13:30Z
   Total Products: 31
 - [Father's Day Chains](https://www.sarahelisejewelry.com/collections/fathers-day-chains): Explore our stunning collection of chains for Father's Day. Find the perfect piece to celebrate your dad in style!
-  Updated: 2026-12-10T12:12:23Z
+  Updated: 2026-12-19T12:13:29Z
   Total Products: 14
 - [Father's Day Unisex Bands](https://www.sarahelisejewelry.com/collections/fathers-day-unisex-bands): Discover unique Father's Day Unisex Bands in our collection, perfect for celebrating the special dads in your life.
-  Updated: 2026-12-11T12:15:02Z
+  Updated: 2026-12-19T12:13:30Z
   Total Products: 17
 - [IG REEL - Blue Topaz & Teal Sapphire Ring Stack](https://www.sarahelisejewelry.com/collections/blue-topaz-teal-sapphire-ring-stack): Explore our exquisite Blue Topaz & Teal Sapphire Ring Stack collection, perfect for adding a touch of elegance.
-  Updated: 2026-12-10T12:12:23Z
+  Updated: 2026-12-19T12:13:30Z
   Total Products: 6
 - [IG REEL - Bracelet Stack 8/2025](https://www.sarahelisejewelry.com/collections/ig-reel-bracelet-stack-8-2025): Explore our stunning bracelet collection featuring unique stack designs. Discover the beauty of our bracelet styles today!
   Updated: 2026-12-06T12:14:02Z
   Total Products: 6
 - [Charm Necklace Reel](https://www.sarahelisejewelry.com/collections/charm-necklace-reel): Explore our stunning collection of Charm Necklace Reel. Perfectly crafted necklace designs that add elegance to any outfit!
-  Updated: 2026-12-07T12:13:12Z
+  Updated: 2026-12-14T12:13:32Z
   Total Products: 4
 - [Cuff Rings](https://www.sarahelisejewelry.com/collections/cuff-rings): Designed to mix, match, and layer — cuff rings are the effortless way to complete your look.
-  Updated: 2026-12-12T12:18:57Z
+  Updated: 2026-12-18T12:12:39Z
   Total Products: 37
 - [SOCIAL FAVORITES  SMS CAMPAIGN](https://www.sarahelisejewelry.com/collections/social-favorites-sms-campaign): Discover our SOCIAL FAVORITES SMS CAMPAIGN collection, perfect for enhancing your messaging strategy with engaging content.
-  Updated: 2026-12-06T12:14:05Z
+  Updated: 2026-12-19T12:13:29Z
   Total Products: 16
 - [Engagement Rings | Sarah Elise Jewelry](https://www.sarahelisejewelry.com/collections/engagement-rings): Your engagement ring is more than just jewelry; it's the ultimate symbol of your commitment and a piece of wearable art you'll cherish forever. At Sarah Elise Jewelry, we specialize in crafting exceptional solitaire and diamond accent rings that are built to last a lifetime.
   Updated: 2026-12-02T15:52:26Z
@@ -2320,139 +2320,139 @@
   Updated: 2026-10-30T17:52:17Z
   Total Products: 3
 - [Tiktok Products](https://www.sarahelisejewelry.com/collections/tiktok-products): Discover the latest tiktok products curated just for you! Explore trending items that are making waves on TikTok for all your needs.
-  Updated: 2026-12-12T12:18:59Z
+  Updated: 2026-12-19T12:13:30Z
   Total Products: 104
 - [Most Loved Engagement Rings](https://www.sarahelisejewelry.com/collections/most-loved-engagement-rings): Shop Our Most Loved Engagement Rings. Discover the top-rated diamond rings featuring classic and modern designs, from Round Solitaires to trending Oval and Hidden Halo settings. Find the best- engagement rings in 14k gold, 18k gold, and platinum, all featuring ethically sourced or lab-grown diamonds. The most popular styles, chosen by couples like you.
-  Updated: 2026-12-10T12:12:26Z
+  Updated: 2026-12-19T12:13:29Z
   Total Products: 20
 - [Bat Mitzvah Gifts](https://www.sarahelisejewelry.com/collections/bat-mitzvah-gifts): Explore our unique selection of Bat Mitzvah Gifts that celebrate this special milestone with joy and style.
-  Updated: 2026-12-12T12:18:59Z
+  Updated: 2026-12-19T12:13:29Z
   Total Products: 58
 - [Gemstone Rings](https://www.sarahelisejewelry.com/collections/gemstone-rings): Discover gemstone rings handcrafted in solid gold. Each piece highlights vivid natural or lab-grown stones, bringing a unique touch of color and character to your collection.
-  Updated: 2026-12-12T12:18:59Z
-  Total Products: 412
+  Updated: 2026-12-19T12:13:30Z
+  Total Products: 413
 - [Tennis Necklaces](https://www.sarahelisejewelry.com/collections/tennis-necklaces): Tennis necklaces crafted in solid gold. A timeless row of sparkling diamonds and gemstones for an elegant, refined look.
-  Updated: 2026-12-11T12:15:02Z
+  Updated: 2026-12-19T12:13:30Z
   Total Products: 7
 - [Bridal Earrings](https://www.sarahelisejewelry.com/collections/bridal-earrings): Bridal earrings in solid gold with diamonds and gems. Timeless sparkle to find your something blue.
-  Updated: 2026-12-12T12:18:57Z
+  Updated: 2026-12-19T12:13:30Z
   Total Products: 192
 - [Bridal Necklaces](https://www.sarahelisejewelry.com/collections/bridal-necklaces): Bridal necklaces in solid gold with diamonds and gems. Elegant pieces to complete your look and find your something blue.
-  Updated: 2026-12-12T12:18:59Z
+  Updated: 2026-12-19T12:13:30Z
   Total Products: 136
 - [Bridal Bracelets](https://www.sarahelisejewelry.com/collections/bridal-bracelets): Bridal bracelets in solid gold with diamonds and gems. Elegant pieces that add timeless sparkle to your special day.
-  Updated: 2026-12-12T12:18:59Z
+  Updated: 2026-12-19T12:13:30Z
   Total Products: 81
 - [Ready To Ship Earrings (Copy)](https://www.sarahelisejewelry.com/collections/ready-to-ship-earrings-copy): Discover unique Ready To Ship Earrings (Copy) that are perfect for any occasion. Shop now for quick delivery and stunning styles!
-  Updated: 2026-12-12T12:18:59Z
+  Updated: 2026-12-19T12:13:29Z
   Total Products: 154
 - [GIONNA](https://www.sarahelisejewelry.com/collections/gionna): Discover the stunning GIONNA collection, featuring unique designs that elevate your style. Explore the latest trends with gionna today!
-  Updated: 2026-12-04T12:30:50Z
+  Updated: 2026-12-15T12:13:17Z
   Total Products: 3
 - [String Bracelet Collection](https://www.sarahelisejewelry.com/collections/string-bracelet-collection): Explore our stunning bracelet collection of solid gold string bracelets, ideal for any occasion!
-  Updated: 2026-12-12T12:18:57Z
+  Updated: 2026-12-19T12:13:29Z
   Total Products: 25
 - [Amethyst Ring Stack](https://www.sarahelisejewelry.com/collections/amethyst-ring-stack): Discover the elegance of our Amethyst Ring Stack collection, featuring stunning rings that elevate your style and shine with luxury.
-  Updated: 2026-12-12T12:18:59Z
+  Updated: 2026-12-18T12:12:37Z
   Total Products: 8
 - [Aquamarine Ring Stack - Pinterest](https://www.sarahelisejewelry.com/collections/aquamarine-ring-stack-pinterest): Explore the exquisite Aquamarine Ring Stack - Pinterest collection, featuring unique and stunning designs perfect for your jewelry collection.
-  Updated: 2026-12-09T12:16:18Z
+  Updated: 2026-12-19T12:13:29Z
   Total Products: 5
 - [Lab Grown Wedding Bands](https://www.sarahelisejewelry.com/collections/lab-grown-wedding-bands): Explore our stunning collection of lab grown wedding bands that combine elegance and sustainability. Perfect for your special day.
-  Updated: 2026-12-12T12:18:59Z
-  Total Products: 78
+  Updated: 2026-12-19T12:13:30Z
+  Total Products: 79
 - [Huggies and Charms](https://www.sarahelisejewelry.com/collections/huggies-and-charms): Explore our exclusive collection of Huggies and Charms. Discover unique styles and designs of charms that add a personal touch to any outfit.
-  Updated: 2026-12-12T12:18:59Z
+  Updated: 2026-12-19T12:13:30Z
   Total Products: 230
 - [Summer of Colors Gemstone Rings](https://www.sarahelisejewelry.com/collections/summer-of-colors-gemstone-rings): Discover exquisite Gemstone Rings that add elegance to any occasion. Explore our unique designs and find your perfect piece today!
-  Updated: 2026-12-12T12:18:59Z
-  Total Products: 321
+  Updated: 2026-12-19T12:13:30Z
+  Total Products: 322
 - [Plain Gold Rings](https://www.sarahelisejewelry.com/collections/plain-gold-rings)
-  Updated: 2026-12-12T12:18:59Z
-  Total Products: 20
+  Updated: 2026-12-18T12:12:39Z
+  Total Products: 21
 - [Mother's Day Landing Page](https://www.sarahelisejewelry.com/collections/mothers-day-fine-jewelry-gift_main): Explore our Mother's Day Fine Jewelry Gift collection featuring stunning personalized pieces, mommy & me sets, and birthstones for the perfect gift.
-  Updated: 2026-12-12T12:18:59Z
+  Updated: 2026-12-19T12:13:30Z
   Total Products: 300
 - [Mother's Day Gemstone Jewelry](https://www.sarahelisejewelry.com/collections/mothers-day-gemstone-jewelry)
-  Updated: 2026-12-12T12:18:59Z
+  Updated: 2026-12-19T12:13:30Z
   Total Products: 148
 - [Mother's Day Bracelets](https://www.sarahelisejewelry.com/collections/mothers-day-bracelets)
   Updated: 2026-12-12T12:18:57Z
   Total Products: 7
 - [Shop Now Email](https://www.sarahelisejewelry.com/collections/shop-now-email)
-  Updated: 2026-12-12T12:18:57Z
+  Updated: 2026-12-19T12:13:30Z
   Total Products: 19
 - [Plain Gold Earrings](https://www.sarahelisejewelry.com/collections/plain-gold-earrings)
   Updated: 2026-10-30T18:08:48Z
   Total Products: 1
 - [Pinterest Ad - Engagement Rings](https://www.sarahelisejewelry.com/collections/pinterest-ad-engagement-rings)
-  Updated: 2026-12-12T12:18:59Z
-  Total Products: 88
+  Updated: 2026-12-19T12:13:29Z
+  Total Products: 89
 - [Arielle Collection](https://www.sarahelisejewelry.com/collections/arielle-collection)
-  Updated: 2026-12-06T12:14:05Z
+  Updated: 2026-12-13T12:17:51Z
   Total Products: 7
 - [STILL ROOM COLLECTION](https://www.sarahelisejewelry.com/collections/still-room-collection)
-  Updated: 2026-12-12T12:18:57Z
-  Total Products: 52
+  Updated: 2026-12-18T12:12:39Z
+  Total Products: 53
 - [Bracelet Stack Edit](https://www.sarahelisejewelry.com/collections/bracelet-stack-edit)
-  Updated: 2026-12-12T12:18:57Z
+  Updated: 2026-12-19T12:13:30Z
   Total Products: 69
 - [Graduation Gifts Under $500](https://www.sarahelisejewelry.com/collections/graduation-gifts-under-500)
-  Updated: 2026-12-12T12:18:59Z
+  Updated: 2026-12-19T12:13:30Z
   Total Products: 275
 - [Heirloom Graduation Gifts](https://www.sarahelisejewelry.com/collections/heirloom-graduation-gifts)
-  Updated: 2026-12-12T12:18:59Z
+  Updated: 2026-12-19T12:13:30Z
   Total Products: 122
 - [Gemstone Jewelry](https://www.sarahelisejewelry.com/collections/gemstone-jewelry-in-solid-gold): Gemstone jewelry in solid 10K, 14K or 18K gold: rings, earrings, necklaces and bracelets with emerald, sapphire, ruby and citrine.
-  Updated: 2026-12-12T12:18:59Z
+  Updated: 2026-12-19T12:13:30Z
   Total Products: 360
 - [Turquoise Campaign 1](https://www.sarahelisejewelry.com/collections/turquoise-campaign-1)
-  Updated: 2026-12-12T12:18:59Z
+  Updated: 2026-12-19T12:13:30Z
   Total Products: 69
 - [Turquoise Campaign 2](https://www.sarahelisejewelry.com/collections/turquoise-campaign-2)
-  Updated: 2026-12-12T12:18:59Z
+  Updated: 2026-12-19T12:13:30Z
   Total Products: 69
 - [Turquoise Campaign 3](https://www.sarahelisejewelry.com/collections/turquoise-campaign-2-copy)
-  Updated: 2026-12-12T12:18:59Z
+  Updated: 2026-12-19T12:13:30Z
   Total Products: 69
 - [Summer Personality - The main character](https://www.sarahelisejewelry.com/collections/summer-personality-the-main-character)
-  Updated: 2026-12-12T12:18:59Z
+  Updated: 2026-12-19T12:13:29Z
   Total Products: 41
 - [Summer Personality - The minimalist](https://www.sarahelisejewelry.com/collections/summer-personality-the-minimalist)
-  Updated: 2026-12-12T12:18:59Z
+  Updated: 2026-12-19T12:13:29Z
   Total Products: 39
 - [Summer Personality - The golden girl](https://www.sarahelisejewelry.com/collections/summer-personality-the-golden-girl)
-  Updated: 2026-12-12T12:18:59Z
+  Updated: 2026-12-19T12:13:29Z
   Total Products: 41
 - [Pearl Jewelry](https://www.sarahelisejewelry.com/collections/pearl-jewelry)
-  Updated: 2026-12-11T12:15:02Z
+  Updated: 2026-12-18T12:12:37Z
   Total Products: 27
 - [The Dolce Collection](https://www.sarahelisejewelry.com/collections/the-dolce-collection)
   Updated: 2026-11-22T12:12:28Z
   Total Products: 13
 - [Golden Stack](https://www.sarahelisejewelry.com/collections/golden-stack)
-  Updated: 2026-12-12T12:18:57Z
+  Updated: 2026-12-19T12:13:30Z
   Total Products: 49
 - [Dainty Rings](https://www.sarahelisejewelry.com/collections/dainty-rings): A slim gold band adds a fine line of shine, while an open diamond ring leaves a little space between the stones. Explore dainty rings in solid gold, from polished bands to delicate Cuban links. Wear one on its own or layer a few textures into your everyday stack.
-  Updated: 2026-12-12T12:18:59Z
-  Total Products: 188
+  Updated: 2026-12-19T12:13:30Z
+  Total Products: 189
 - [Sitewide  Emerald Jewelry](https://www.sarahelisejewelry.com/collections/sitewide--emerald-jewelry): Discover exquisite Emerald Jewelry that showcases stunning green gems, perfect for any elegant occasion. Shop our unique collection today!
-  Updated: 2026-12-12T12:18:59Z
-  Total Products: 239
+  Updated: 2026-12-19T12:13:30Z
+  Total Products: 240
 - [Huggies & Hoops Sitewide ](https://www.sarahelisejewelry.com/collections/huggies-hoops-sitewide-): Discover the charm of Huggies & Hoops collection featuring quality products for comfort and style for every adventure.
-  Updated: 2026-12-12T12:18:59Z
+  Updated: 2026-12-19T12:13:30Z
   Total Products: 253
 - [Black Diamond Collection](https://www.sarahelisejewelry.com/collections/black-diamond-collection)
-  Updated: 2026-12-12T12:18:59Z
+  Updated: 2026-12-17T12:09:17Z
   Total Products: 79
 - [Bridesmaids' gift Gemstone](https://www.sarahelisejewelry.com/collections/bridesmaids-gift-gemstone): Gift your bridesmaids with our unique collection of thoughtful presents. Perfect for showing appreciation on your special day!
-  Updated: 2026-12-12T12:18:59Z
+  Updated: 2026-12-19T12:13:30Z
   Total Products: 122
 - [Colors of Summer Emerald & Diamond](https://www.sarahelisejewelry.com/collections/colors-of-summer-emerald-diamond)
-  Updated: 2026-12-12T12:18:59Z
+  Updated: 2026-12-19T12:13:30Z
   Total Products: 75
 - [Peridot Pinterest Ad](https://www.sarahelisejewelry.com/collections/peridot-pinterest-ad)
-  Updated: 2026-12-12T12:18:59Z
+  Updated: 2026-12-18T12:12:39Z
   Total Products: 57
 - [Marquise Cut Diamond](https://www.sarahelisejewelry.com/collections/marquise-diamond-shape)
   Updated: 2026-10-30T17:52:45Z
@@ -2470,127 +2470,127 @@
   Updated: 2026-10-30T18:10:28Z
   Total Products: 17
 - [EMAIL 3 DAYS](https://www.sarahelisejewelry.com/collections/email-3-days)
-  Updated: 2026-12-12T12:18:57Z
+  Updated: 2026-12-19T12:13:29Z
   Total Products: 15
 - [Diamond Wedding Rings](https://www.sarahelisejewelry.com/collections/diamond-wedding-rings)
-  Updated: 2026-12-12T12:18:59Z
-  Total Products: 146
+  Updated: 2026-12-19T12:13:30Z
+  Total Products: 147
 - [Diamond Tennis Bracelets](https://www.sarahelisejewelry.com/collections/diamond-tennis-bracelets): Diamond tennis bracelets crafted in solid gold. Featuring a continuous line of sparkling diamonds and gemstones for timeless sophistication.
-  Updated: 2026-12-12T12:18:59Z
+  Updated: 2026-12-19T12:13:30Z
   Total Products: 23
 - [Opal and Pink Tourmaline Gemstone Jewelry](https://www.sarahelisejewelry.com/collections/october-birthstone-opal-and-pink-tourmaline)
-  Updated: 2026-12-12T12:18:59Z
+  Updated: 2026-12-19T12:13:29Z
   Total Products: 27
 - [October Birthstone Jewelry: Opal & Pink Tourmaline](https://www.sarahelisejewelry.com/collections/october-birthstones): Shop October birthstone jewelry in solid gold. Opal and pink tourmaline rings, earrings and necklaces, the perfect gift for an October birthday.
-  Updated: 2026-12-12T12:18:59Z
+  Updated: 2026-12-19T12:13:29Z
   Total Products: 25
 - [June Birthstone Jewelry: Moonstone & Pearl](https://www.sarahelisejewelry.com/collections/june-birthstones): Shop June birthstone jewelry in solid gold. Moonstone and pearl rings, earrings, and necklaces- the perfect gift for a June birthday.
-  Updated: 2026-12-11T12:15:02Z
+  Updated: 2026-12-18T12:12:37Z
   Total Products: 36
 - [December Birthstone Jewelry: Blue Topaz & Turquoise](https://www.sarahelisejewelry.com/collections/december-birthstones): Shop December birthstone jewelry in solid gold. Blue topaz and turquoise rings, earrings and necklaces, a perfect gift for December birthdays.
-  Updated: 2026-12-12T12:18:59Z
+  Updated: 2026-12-19T12:13:30Z
   Total Products: 121
 - [Chains For Charms](https://www.sarahelisejewelry.com/collections/cross--chains-for-charms)
-  Updated: 2026-12-12T12:18:59Z
+  Updated: 2026-12-19T12:13:29Z
   Total Products: 34
 - [Gift Guide under $250](https://www.sarahelisejewelry.com/collections/gift-guide-under-250)
-  Updated: 2026-12-12T12:18:59Z
-  Total Products: 218
+  Updated: 2026-12-19T12:13:30Z
+  Total Products: 220
 - [Gifts between $250 and $500](https://www.sarahelisejewelry.com/collections/gifts-between-250-and-500)
-  Updated: 2026-12-12T12:18:59Z
-  Total Products: 1693
+  Updated: 2026-12-19T12:13:30Z
+  Total Products: 1700
 - [Gifts For Her](https://www.sarahelisejewelry.com/collections/gift-for-her): Shop jewelry gifts for her at Sarah Elise Jewelry. Discover solid gold necklaces, earrings, bracelets, and rings for birthdays, holidays, and anniversaries.
-  Updated: 2026-12-12T12:18:59Z
+  Updated: 2026-12-19T12:13:30Z
   Total Products: 261
 - [Gifts For Him](https://www.sarahelisejewelry.com/collections/gift-for-him): Shop jewelry gifts for him at Sarah Elise Jewelry. Explore solid gold chains, bracelets, rings, and pendants for birthdays, anniversaries, and holidays.
-  Updated: 2026-12-12T12:18:59Z
+  Updated: 2026-12-19T12:13:30Z
   Total Products: 38
 - [Wishlist Favorites](https://www.sarahelisejewelry.com/collections/wishlist-favorites)
-  Updated: 2026-12-12T12:18:59Z
-  Total Products: 54
+  Updated: 2026-12-19T12:13:30Z
+  Total Products: 55
 - [Gifts for the Younger Ones](https://www.sarahelisejewelry.com/collections/gifts-for-the-younger-ones): Shop jewelry gifts for kids and teens at Sarah Elise Jewelry. Discover solid gold earrings, necklaces, bracelets, and timeless keepsakes for every occasion.
-  Updated: 2026-12-12T12:18:59Z
+  Updated: 2026-12-19T12:13:29Z
   Total Products: 97
 - [Gifts between $500 and $1000](https://www.sarahelisejewelry.com/collections/gifts-between-500-1000)
-  Updated: 2026-12-12T12:18:59Z
-  Total Products: 2262
+  Updated: 2026-12-19T16:08:39Z
+  Total Products: 2273
 - [Gifts $1000 & Up](https://www.sarahelisejewelry.com/collections/gifts-1000-up)
-  Updated: 2026-12-12T12:18:59Z
-  Total Products: 1022
+  Updated: 2026-12-19T16:08:44Z
+  Total Products: 1027
 - [Hoops for Earring Charms](https://www.sarahelisejewelry.com/collections/hoops-for-earring-charms)
-  Updated: 2026-12-12T12:18:59Z
+  Updated: 2026-12-19T12:13:29Z
   Total Products: 43
 - [Gemstone Necklaces](https://www.sarahelisejewelry.com/collections/gemstone-necklaces): Shop solid gold gemstone necklaces featuring emeralds, sapphires, opals, aquamarines, and birthstones. Discover handcrafted fine jewelry at Sarah Elise Jewelry.
-  Updated: 2026-12-12T12:18:59Z
+  Updated: 2026-12-19T12:13:30Z
   Total Products: 221
 - [Gemstone Wedding Bands](https://www.sarahelisejewelry.com/collections/gemstone-wedding-bands)
-  Updated: 2026-12-12T12:18:59Z
+  Updated: 2026-12-19T12:13:30Z
   Total Products: 73
 - [Gold and Diamond Jewelry](https://www.sarahelisejewelry.com/collections/gold-and-diamond-jewelry): Gold and diamond jewelry in solid 10K, 14K or 18K gold: rings, earrings, necklaces and charms set with natural and lab-grown diamonds. NYC-based brand.
-  Updated: 2026-12-12T12:18:59Z
+  Updated: 2026-12-19T12:13:29Z
   Total Products: 145
 - [SAPPHIRE RING STACK HOLIDAY NOV 26](https://www.sarahelisejewelry.com/collections/sapphire-ring-stack-holiday-nov-26)
-  Updated: 2026-12-12T12:18:57Z
+  Updated: 2026-12-14T12:13:30Z
   Total Products: 7
 - [BLUE SAPPHIRE RING STACK HOLIDAY CAMPAIGN](https://www.sarahelisejewelry.com/collections/blue-sapphire-ring-stack-holiday-campaign)
   Updated: 2026-12-12T12:18:57Z
   Total Products: 5
 - [HOLIDAY 26 STACK](https://www.sarahelisejewelry.com/collections/holiday-26-stack)
-  Updated: 2026-12-12T12:18:59Z
+  Updated: 2026-12-19T12:13:29Z
   Total Products: 3
 - [BRACELET STACK HOLIDAY 26](https://www.sarahelisejewelry.com/collections/bracelet-stack-holiday-26)
-  Updated: 2026-12-12T12:18:59Z
+  Updated: 2026-12-17T12:09:17Z
   Total Products: 4
 - [DIAMOND BRACELET STACK HOLIDAY 26](https://www.sarahelisejewelry.com/collections/diamond-bracelet-stack-holiday-26)
-  Updated: 2026-12-11T12:15:02Z
+  Updated: 2026-12-17T12:09:19Z
   Total Products: 5
 - [HOLIDAY NECKLACE STACK 26](https://www.sarahelisejewelry.com/collections/holiday-necklace-stack-26)
-  Updated: 2026-12-07T12:13:12Z
+  Updated: 2026-12-19T12:13:29Z
   Total Products: 9
 - [HOLIDAY STACK 26](https://www.sarahelisejewelry.com/collections/holiday-stack-26)
-  Updated: 2026-12-12T12:18:59Z
+  Updated: 2026-12-19T12:13:29Z
   Total Products: 7
 - [HOLIDAY DIAMOND RING STACK 26](https://www.sarahelisejewelry.com/collections/holiday-diamond-ring-stack-26)
-  Updated: 2026-12-05T12:12:13Z
+  Updated: 2026-12-19T12:13:29Z
   Total Products: 5
 - [AMETHYST RING STACK HOLIDAY 26](https://www.sarahelisejewelry.com/collections/amethyst-ring-stack-holiday-26)
-  Updated: 2026-12-12T12:18:59Z
+  Updated: 2026-12-18T12:12:37Z
   Total Products: 6
 - [HOLIDAY BRACELET STACK 26](https://www.sarahelisejewelry.com/collections/holiday-bracelet-stack-26)
-  Updated: 2026-12-12T12:18:57Z
+  Updated: 2026-12-18T12:12:37Z
   Total Products: 5
 - [EVIL EYE RING STACK HOLIDAY 26](https://www.sarahelisejewelry.com/collections/evil-eye-ring-stack-holiday-26)
-  Updated: 2026-12-11T12:15:02Z
+  Updated: 2026-12-19T12:13:29Z
   Total Products: 6
 - [HOLIDAY BRACELET STACK 26](https://www.sarahelisejewelry.com/collections/holiday-bracelet-stack-27)
-  Updated: 2026-12-12T12:18:59Z
+  Updated: 2026-12-19T12:13:29Z
   Total Products: 5
 - [Solid Gold Gifts That Last a Lifetime](https://www.sarahelisejewelry.com/collections/solid-gold-gemstone-rings): Solid gold gemstone rings, made to be worn every day and treasured for a lifetime. From vivid emeralds to sapphires and rubies, each stone is set by hand in 10k, 14k or 18k gold. Stack them, mix them or let one shine on its own. A gift she’ll never take off.
-  Updated: 2026-12-12T12:18:59Z
-  Total Products: 392
+  Updated: 2026-12-19T12:13:30Z
+  Total Products: 393
 - [Sapphire and Diamond Rings](https://www.sarahelisejewelry.com/collections/sapphire-and-diamond-rings): Shop solid gold sapphire and diamond rings made to stack: rainbow sapphires, pink sapphires and diamond bands in 10k, 14k or 18k gold. Free US shipping.
-  Updated: 2026-12-12T12:18:57Z
+  Updated: 2026-12-19T12:13:29Z
   Total Products: 86
 - [Emerald Ring Stack](https://www.sarahelisejewelry.com/collections/emerald-ring-stack): Shop solid gold emerald stacking rings: bezel-set emeralds, diamond bands and textured gold, handcrafted in 10k, 14k or 18k gold. Free US shipping.
-  Updated: 2026-12-12T12:18:59Z
-  Total Products: 118
+  Updated: 2026-12-19T12:13:30Z
+  Total Products: 119
 - [Duo Ring Stacks](https://www.sarahelisejewelry.com/collections/duo-ring-stacks): Create your own duo ring stack with solid gold stacking rings from Sarah Elise Jewelry. Pair curved bands, beaded details, and diamond accents for everyday wear.
-  Updated: 2026-12-12T12:18:59Z
-  Total Products: 136
+  Updated: 2026-12-19T12:13:30Z
+  Total Products: 137
 - [Trio Ring Stacks](https://www.sarahelisejewelry.com/collections/trio-ring-stacks): Build your own three-ring stack with solid gold stacking rings from Sarah Elise Jewelry. Layer polished gold bands with bezel-set diamonds for everyday wear.
-  Updated: 2026-12-12T12:18:59Z
-  Total Products: 171
+  Updated: 2026-12-19T12:13:30Z
+  Total Products: 172
 - [The Multi Ring Stack](https://www.sarahelisejewelry.com/collections/multi-ring-stacks): Build your own multi-ring stack with solid gold stacking rings from Sarah Elise Jewelry. Layer braided bands, milgrain edges, and diamond starburst details.
-  Updated: 2026-12-12T12:18:59Z
-  Total Products: 191
+  Updated: 2026-12-19T12:13:30Z
+  Total Products: 192
 - [Signature Favorite Rings](https://www.sarahelisejewelry.com/collections/best--rings): Shop signature solid gold and diamond rings from Sarah Elise Jewelry. Discover Cuban link rings, slim eternity bands, and flush-set diamonds to wear solo or stack.
-  Updated: 2026-12-12T12:18:59Z
+  Updated: 2026-12-19T12:13:30Z
   Total Products: 105
 - [Heavy Stacking Rings](https://www.sarahelisejewelry.com/collections/heavy-stacking-rings): Shop chunky solid gold stacking rings from Sarah Elise Jewelry. Explore wide gold bands, sculptural twists, and diamond rings to wear solo or stack.
-  Updated: 2026-12-12T12:18:59Z
+  Updated: 2026-12-19T12:13:29Z
   Total Products: 66
 - [Double Diamond Jewelry](https://www.sarahelisejewelry.com/collections/double-diamond-jewelry)
-  Updated: 2026-12-12T12:18:57Z
+  Updated: 2026-12-19T12:13:29Z
   Total Products: 20
 
 ## Blogs
@@ -3119,7 +3119,7 @@
 - [Sparkle Rewards](https://www.sarahelisejewelry.com/pages/sparkle-rewards): A little more sparkle with every purchase. Join Sparkle Rewards for free and earn points toward your next Sarah Elise piece. HOW TO EARN • Welcome ...
   Updated: 2026-09-11T21:02:27Z
 - [Complimentary Diamond Studs ](https://www.sarahelisejewelry.com/pages/complimentary-diamond-studs-): Gift With Purchase — Terms & Conditions Receive a complimentary pair of lab-grown diamond stud earrings with a qualifying purchase of $1,000 or mor...
-  Updated: 2026-10-30T14:03:01Z
+  Updated: 2026-12-17T18:21:54Z
 - [Our Mission](https://www.sarahelisejewelry.com/pages/our-mission)
   Updated: 2026-11-23T14:40:02Z
 - [Ring Styling](https://www.sarahelisejewelry.com/pages/ring-styling)
