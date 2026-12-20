@@ -6,7 +6,7 @@
 - Timezone: Europe/Istanbul
 - Created At: 2024-09-12T13:08:00Z
 - Contact Email: mmeziad@trefir.com
-- Updated At: 2026-12-12T01:04:08.041Z
+- Updated At: 2026-12-20T00:47:55.465Z
 
 Trefir Wholesale is a Turkish manufacturer and exporter of footwear, supplying clogs, sandals, slippers, and casual shoes in bulk to retailers worldwide, with no minimum order quantity. Based in Istanbul, Türkiye, with 12+ years of manufacturing experience and 6 million+ pairs shipped to buyers in 30+ countries. Trefir is also the factory behind the Dr. Klompa® and Dr. Mez® brands.
 
@@ -885,7 +885,7 @@ Trefir Wholesale is a Turkish manufacturer and exporter of footwear, supplying c
     Image: https://cdn.shopify.com/s/files/1/0864/0079/4948/files/999.DK1YZE.SW001.02.00013.png?v=1761047333
     Price: $52.00 USD
 - [Women's Printed Sabo Clogs Wholesale | Synthetic Pranetta](https://wholesale.trefir.com/products/womens-sabo-1541015): Shop women's printed sabo clogs wholesale from Trefir Wholesale in Türkiye. Synthetic pranetta material. Pu (polyurethane) outsole. Contact us for bulk orders.
-  Updated: 2026-12-10T16:26:40Z
+  Updated: 2026-12-15T17:48:01Z
   Vendor: tigerline
   Product Type: 
   Availability: Available
@@ -896,6 +896,7 @@ Trefir Wholesale is a Turkish manufacturer and exporter of footwear, supplying c
     Price: $55.20 USD
   - [Print : Synthetic Pranetta / 38-42 (22211)](https://wholesale.trefir.com/products/womens-sabo-1541015?variant=57950732386628)
     Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0864/0079/4948/files/Womens_Sabo_1541015_Print--Synthetic-Pranetta_1.jpg?v=1751008973
     Price: $55.20 USD
 - [Women's Slippers Wholesale | Synthetic Nubuck](https://wholesale.trefir.com/products/womens-slippers-1541020): Shop women's slippers wholesale from Trefir Wholesale in Türkiye. Synthetic nubuck material. Pu (polyurethane) outsole. Contact us for bulk orders.
   Updated: 2026-11-19T08:33:11Z
@@ -959,7 +960,7 @@ Trefir Wholesale is a Turkish manufacturer and exporter of footwear, supplying c
   Image: https://cdn.shopify.com/s/files/1/0864/0079/4948/files/Womens_Sabo_1541026_Print--Synthetic-Pranetta_1.jpg?v=1751008968
   Price: $55.20 USD
 - [Women's Printed Sabo Clogs Wholesale | Synthetic Pranetta](https://wholesale.trefir.com/products/womens-sabo-1541027): Shop women's printed sabo clogs wholesale from Trefir Wholesale in Türkiye. Synthetic pranetta material. Pu (polyurethane) outsole. Contact us for bulk orders.
-  Updated: 2026-12-10T16:27:31Z
+  Updated: 2026-12-15T17:48:30Z
   Vendor: drklompa
   Product Type: 
   Availability: Available
@@ -970,6 +971,7 @@ Trefir Wholesale is a Turkish manufacturer and exporter of footwear, supplying c
     Price: $58.00 USD
   - [Print : Synthetic Pranetta / 38-42 (22211)](https://wholesale.trefir.com/products/womens-sabo-1541027?variant=57950737170756)
     Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0864/0079/4948/files/PHOTO-2025-04-16-08-48-30.jpg?v=1765213865
     Price: $58.00 USD
 - [Women's Printed Sabo Clogs Wholesale | Synthetic Pranetta](https://wholesale.trefir.com/products/womens-sabo-1541028): Shop women's printed sabo clogs wholesale from Trefir Wholesale in Türkiye. Synthetic pranetta material. Pu (polyurethane) outsole. Contact us for bulk orders.
   Updated: 2026-11-19T08:33:06Z
@@ -1385,7 +1387,7 @@ Trefir Wholesale is a Turkish manufacturer and exporter of footwear, supplying c
   Image: https://cdn.shopify.com/s/files/1/0864/0079/4948/files/Womens_Sabo_1541085_Print--Synthetic-Pranetta_1.jpg?v=1751008926
   Price: $55.20 USD
 - [Women's Printed Sabo Clogs Wholesale | Synthetic Pranetta](https://wholesale.trefir.com/products/womens-sabo-1541086): Shop women's printed sabo clogs wholesale from Trefir Wholesale in Türkiye. Synthetic pranetta material. Pu (polyurethane) outsole. Contact us for bulk orders.
-  Updated: 2026-11-23T13:13:10Z
+  Updated: 2026-12-18T12:34:51Z
   Vendor: tigerline
   Product Type: 
   Availability: Available
@@ -1664,7 +1666,7 @@ Trefir Wholesale is a Turkish manufacturer and exporter of footwear, supplying c
     Image: https://cdn.shopify.com/s/files/1/0864/0079/4948/files/Mens_Slippers_154133_Brown--Synthetic-Nubuck_1.jpg?v=1751008920
     Price: $66.00 USD
 - [Men's Sandals Wholesale | Synthetic Nubuck](https://wholesale.trefir.com/products/mens-sandals-154134): Shop men's sandals wholesale from Trefir Wholesale in Türkiye. Synthetic nubuck material. Pu (polyurethane) outsole. Contact us for bulk orders.
-  Updated: 2026-11-19T08:32:45Z
+  Updated: 2026-12-15T07:42:35Z
   Vendor: drklompa
   Product Type: 
   Availability: Available
@@ -1806,7 +1808,7 @@ Trefir Wholesale is a Turkish manufacturer and exporter of footwear, supplying c
     Image: https://cdn.shopify.com/s/files/1/0864/0079/4948/files/PHOTO-2025-05-09-16-18-16.jpg?v=1751008914
     Price: $52.00 USD
 - [Men's Slippers Wholesale | Synthetic Nubuck](https://wholesale.trefir.com/products/mens-slippers-154143): Shop men's slippers wholesale from Trefir Wholesale in Türkiye. Synthetic nubuck material. Pu (polyurethane) outsole. Contact us for bulk orders.
-  Updated: 2026-12-07T06:33:21Z
+  Updated: 2026-12-19T09:01:08Z
   Vendor: tigerline
   Product Type: 
   Availability: Available
@@ -1946,7 +1948,7 @@ Trefir Wholesale is a Turkish manufacturer and exporter of footwear, supplying c
     Image: https://cdn.shopify.com/s/files/1/0864/0079/4948/files/PHOTO-2025-05-09-16-24-03.jpg?v=1751008910
     Price: $52.00 USD
 - [Women's Sandals Wholesale | Synthetic Fanetta](https://wholesale.trefir.com/products/womens-sandals-154148): Shop women's sandals wholesale from Trefir Wholesale in Türkiye. Synthetic fanetta material. Pu (polyurethane) outsole. Contact us for bulk orders.
-  Updated: 2026-12-10T16:11:55Z
+  Updated: 2026-12-14T07:15:16Z
   Vendor: drklompa
   Product Type: 
   Availability: Available
@@ -2242,7 +2244,7 @@ Trefir Wholesale is a Turkish manufacturer and exporter of footwear, supplying c
     Image: https://cdn.shopify.com/s/files/1/0864/0079/4948/files/PHOTO-2025-05-09-16-25-03.jpg?v=1751008901
     Price: $52.00 USD
 - [Men's Sandals Wholesale | Synthetic Nubuck](https://wholesale.trefir.com/products/mens-sandals-154164): Shop men's sandals wholesale from Trefir Wholesale in Türkiye. Synthetic nubuck material. Pu (polyurethane) outsole. Contact us for bulk orders.
-  Updated: 2026-11-19T08:32:33Z
+  Updated: 2026-12-15T07:42:32Z
   Vendor: drklompa
   Product Type: 
   Availability: Available
@@ -2444,7 +2446,7 @@ Trefir Wholesale is a Turkish manufacturer and exporter of footwear, supplying c
     Image: https://cdn.shopify.com/s/files/1/0864/0079/4948/files/5870596432908630174.jpg?v=1764842841
     Price: $58.00 USD
 - [Men's Sandals Wholesale | Synthetic Nubuck](https://wholesale.trefir.com/products/mens-sandals-154181): Shop men's sandals wholesale from Trefir Wholesale in Türkiye. Synthetic nubuck material. Pu (polyurethane) outsole. Contact us for bulk orders.
-  Updated: 2026-12-07T10:18:42Z
+  Updated: 2026-12-15T07:42:36Z
   Vendor: drklompa
   Product Type: 
   Availability: Available
@@ -2649,217 +2651,12 @@ Trefir Wholesale is a Turkish manufacturer and exporter of footwear, supplying c
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0864/0079/4948/files/Mens_Sandals_154181_Navy--Synthetic-Nubuck-3_1.jpg?v=1778761008
     Price: $68.00 USD
-- [Women's Sabo Clogs Wholesale | Synthetic Nubuck Fanetta](https://wholesale.trefir.com/products/womens-sabo-154182): Shop women's sabo clogs wholesale from Trefir Wholesale in Türkiye. Synthetic nubuck fanetta material. Pu (polyurethane) outsole. Contact us for bulk orders.
-  Updated: 2026-12-10T15:44:56Z
-  Vendor: drklompa
-  Product Type: 
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0864/0079/4948/files/Womens_Sabo_154182_Navy-White--Synthetic-Nubuck-Fanetta_1.jpg?v=1751008891
-  - [Navy-White : Synthetic Nubuck-Fanetta / 37-41 (12221)](https://wholesale.trefir.com/products/womens-sabo-154182?variant=54507761697092)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0864/0079/4948/files/Womens_Sabo_154182_Navy-White--Synthetic-Nubuck-Fanetta_1.jpg?v=1751008891
-    Price: $60.00 USD
-  - [White-Blue : Synthetic Simli / 37-41 (12221)](https://wholesale.trefir.com/products/womens-sabo-154182?variant=54507761566020)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0864/0079/4948/files/Womens_Sabo_154182_White-Blue--Synthetic-Simli_2.jpg?v=1751008892
-    Price: $60.00 USD
-  - [Beige-Green : Synthetic Fanetta / 36-41 (112211)](https://wholesale.trefir.com/products/womens-sabo-154182?variant=54507761729860)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0864/0079/4948/files/Womens_Sabo_154182_Beige-Green--Synthetic-Fanetta_1.jpg?v=1751008890
-    Price: $62.00 USD
-  - [Black : Synthetic Fanetta / 37-41 (12221)](https://wholesale.trefir.com/products/womens-sabo-154182?variant=54507761828164)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0864/0079/4948/files/Womens_Sabo_154182_Black--Synthetic-Fanetta_1.jpg?v=1751008890
-    Price: $62.00 USD
-  - [Brown : Synthetic Fanetta / 37-41 (12221)](https://wholesale.trefir.com/products/womens-sabo-154182?variant=54507761762628)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0864/0079/4948/files/Womens_Sabo_154182_Brown--Synthetic-Fanetta_1.jpg?v=1751008891
-    Price: $62.00 USD
-  - [Grey : Synthetic Rugan-Nubuck / 37-41 (12221)](https://wholesale.trefir.com/products/womens-sabo-154182?variant=54507761860932)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0864/0079/4948/files/Womens_Sabo_154182_Grey-Green--Synthetic-Rugan-Nubuck_1.jpg?v=1751008891
-    Price: $62.00 USD
-  - [Navy-White : Synthetic Nubuck / 37-41 (12221)](https://wholesale.trefir.com/products/womens-sabo-154182?variant=54507761664324)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0864/0079/4948/files/Womens_Sabo_154182_Navy-White--Synthetic-Nubuck_1.jpg?v=1751008893
-    Price: $62.00 USD
-  - [Red-White : Synthetic Nubuck / 37-41 (12221)](https://wholesale.trefir.com/products/womens-sabo-154182?variant=54507761631556)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0864/0079/4948/files/Womens_Sabo_154182_Red-White--Synthetic-Nubuck_1.jpg?v=1751008892
-    Price: $62.00 USD
-  - [White : Synthetic Fanetta / 37-41 (12221)](https://wholesale.trefir.com/products/womens-sabo-154182?variant=54507761795396)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0864/0079/4948/files/Womens_Sabo_154182_White--Synthetic-Fanetta_1.jpg?v=1751008892
-    Price: $62.00 USD
-  - [White Mix : Synthetic Nubuck / 37-41 (12221)](https://wholesale.trefir.com/products/womens-sabo-154182?variant=54644442562884)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0864/0079/4948/files/Womens_Sabo_154182_White-Mix--Synthetic-Rugan_1.jpg?v=1751008893
-    Price: $62.00 USD
-  - [Black : Synthetic Mozaik / 37-41 (12221)](https://wholesale.trefir.com/products/womens-sabo-154182?variant=54826567565636)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0864/0079/4948/files/PHOTO-2025-05-09-16-38-49.jpg?v=1751008893
-    Price: $62.00 USD
-  - [Beige : Synthetic Mozaik / 37-41 (12221)](https://wholesale.trefir.com/products/womens-sabo-154182?variant=54826567598404)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0864/0079/4948/files/PHOTO-2025-05-09-16-39-12.jpg?v=1751008893
-    Price: $62.00 USD
-  - [Beige : Synthetic Mozaik-Fanetta / 37-41 (12221)](https://wholesale.trefir.com/products/womens-sabo-154182?variant=54826567631172)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0864/0079/4948/files/PHOTO-2025-05-09-16-39-25.jpg?v=1751008893
-    Price: $62.00 USD
-  - [White-Black : Synthetic Simli / 37-41 (12221)](https://wholesale.trefir.com/products/womens-sabo-154182?variant=54826567663940)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0864/0079/4948/files/PHOTO-2025-05-09-16-39-39.jpg?v=1751008893
-    Price: $62.00 USD
-  - [Black-White : Synthetic Simli / 36-41 (112211)](https://wholesale.trefir.com/products/womens-sabo-154182?variant=54826567696708)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0864/0079/4948/files/PHOTO-2025-05-09-16-39-53.jpg?v=1751008893
-    Price: $62.00 USD
-  - [White-Navy-Red : Synthetic Fanetta / 37-41 (12221)](https://wholesale.trefir.com/products/womens-sabo-154182?variant=54826567729476)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0864/0079/4948/files/PHOTO-2025-05-09-16-40-07.jpg?v=1751008893
-    Price: $62.00 USD
-  - [Navy : Synthetic Mozaik / 37-41 (12221)](https://wholesale.trefir.com/products/womens-sabo-154182?variant=54826567762244)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0864/0079/4948/files/PHOTO-2025-05-09-16-40-23.jpg?v=1751008893
-    Price: $62.00 USD
-  - [Bordeaux : Synthetic Rugan / 37-41 (12221)](https://wholesale.trefir.com/products/womens-sabo-154182?variant=54826567795012)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0864/0079/4948/files/PHOTO-2025-05-09-16-40-36.jpg?v=1751008893
-    Price: $62.00 USD
-  - [White : Action Leather / 36-41 (112211)](https://wholesale.trefir.com/products/womens-sabo-154182?variant=55036995862852)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0864/0079/4948/files/999.DS1MZE.SC002.02.00837.jpg?v=1751008893
-    Price: $62.00 USD
-  - [Navy : Action Leather / 36-41 (112211)](https://wholesale.trefir.com/products/womens-sabo-154182?variant=55036995895620)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0864/0079/4948/files/999.DS1MZE.SC003.02.00837.jpg?v=1751008893
-    Price: $62.00 USD
-  - [Navy-White : Synthetic Nubuck-Fanetta / 36-41 (112211)](https://wholesale.trefir.com/products/womens-sabo-154182?variant=55708315320644)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0864/0079/4948/files/Womens_Sabo_154182_Navy-White--Synthetic-Nubuck-Fanetta_1.jpg?v=1751008891
-    Price: $60.00 USD
-  - [White-Blue : Synthetic Simli / 36-41 (112211)](https://wholesale.trefir.com/products/womens-sabo-154182?variant=55708315353412)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0864/0079/4948/files/Womens_Sabo_154182_White-Blue--Synthetic-Simli_2.jpg?v=1751008892
-    Price: $60.00 USD
-  - [Beige-Green : Synthetic Fanetta / 37-41 (12221)](https://wholesale.trefir.com/products/womens-sabo-154182?variant=55708315386180)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0864/0079/4948/files/Womens_Sabo_154182_Beige-Green--Synthetic-Fanetta_1.jpg?v=1751008890
-    Price: $62.00 USD
-  - [Black : Synthetic Fanetta / 36-41 (112211)](https://wholesale.trefir.com/products/womens-sabo-154182?variant=55708315418948)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0864/0079/4948/files/Womens_Sabo_154182_Black--Synthetic-Fanetta_1.jpg?v=1751008890
-    Price: $62.00 USD
-  - [Black : Synthetic Simli / 36-41 (112211)](https://wholesale.trefir.com/products/womens-sabo-154182?variant=55708315451716)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0864/0079/4948/files/Womens_Sabo_154182_Black--Synthetic-Simli_1.jpg?v=1751008891
-    Price: $62.00 USD
-  - [Brown : Synthetic Fanetta / 36-41 (112211)](https://wholesale.trefir.com/products/womens-sabo-154182?variant=55708315484484)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0864/0079/4948/files/Womens_Sabo_154182_Brown--Synthetic-Fanetta_1.jpg?v=1751008891
-    Price: $62.00 USD
-  - [Grey : Synthetic Rugan-Nubuck / 36-41 (112211)](https://wholesale.trefir.com/products/womens-sabo-154182?variant=55708315517252)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0864/0079/4948/files/Womens_Sabo_154182_Grey-Green--Synthetic-Rugan-Nubuck_1.jpg?v=1751008891
-    Price: $62.00 USD
-  - [Navy-White : Synthetic Nubuck / 36-41 (112211)](https://wholesale.trefir.com/products/womens-sabo-154182?variant=55708315550020)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0864/0079/4948/files/Womens_Sabo_154182_Navy-White--Synthetic-Nubuck_1.jpg?v=1751008893
-    Price: $62.00 USD
-  - [Red-White : Synthetic Nubuck / 36-41 (112211)](https://wholesale.trefir.com/products/womens-sabo-154182?variant=55708315582788)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0864/0079/4948/files/Womens_Sabo_154182_Red-White--Synthetic-Nubuck_1.jpg?v=1751008892
-    Price: $62.00 USD
-  - [White : Synthetic Fanetta / 36-41 (112211)](https://wholesale.trefir.com/products/womens-sabo-154182?variant=55708315615556)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0864/0079/4948/files/Womens_Sabo_154182_White--Synthetic-Fanetta_1.jpg?v=1751008892
-    Price: $62.00 USD
-  - [White Mix : Synthetic Nubuck / 36-41 (112211)](https://wholesale.trefir.com/products/womens-sabo-154182?variant=55708315648324)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0864/0079/4948/files/Womens_Sabo_154182_White-Mix--Synthetic-Rugan_1.jpg?v=1751008893
-    Price: $62.00 USD
-  - [Tomy : Synthetic Fanetta / 36-41 (112211)](https://wholesale.trefir.com/products/womens-sabo-154182?variant=55708315681092)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0864/0079/4948/files/Womens_Sabo_154182_Tomy--Synthetic-Fanetta_1.jpg?v=1751008893
-    Price: $62.00 USD
-  - [Black : Synthetic Mozaik / 36-41 (112211)](https://wholesale.trefir.com/products/womens-sabo-154182?variant=55708315713860)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0864/0079/4948/files/PHOTO-2025-05-09-16-38-49.jpg?v=1751008893
-    Price: $62.00 USD
-  - [Beige : Synthetic Mozaik / 36-41 (112211)](https://wholesale.trefir.com/products/womens-sabo-154182?variant=55708315746628)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0864/0079/4948/files/PHOTO-2025-05-09-16-39-12.jpg?v=1751008893
-    Price: $62.00 USD
-  - [Beige : Synthetic Mozaik-Fanetta / 36-41 (112211)](https://wholesale.trefir.com/products/womens-sabo-154182?variant=55708315779396)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0864/0079/4948/files/PHOTO-2025-05-09-16-39-25.jpg?v=1751008893
-    Price: $62.00 USD
-  - [White-Black : Synthetic Simli / 36-41 (112211)](https://wholesale.trefir.com/products/womens-sabo-154182?variant=55708315812164)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0864/0079/4948/files/PHOTO-2025-05-09-16-39-39.jpg?v=1751008893
-    Price: $62.00 USD
-  - [Black-White : Synthetic Simli / 37-41 (12221)](https://wholesale.trefir.com/products/womens-sabo-154182?variant=55708315844932)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0864/0079/4948/files/PHOTO-2025-05-09-16-39-53.jpg?v=1751008893
-    Price: $62.00 USD
-  - [White-Navy-Red : Synthetic Fanetta / 36-41 (112211)](https://wholesale.trefir.com/products/womens-sabo-154182?variant=55708315877700)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0864/0079/4948/files/PHOTO-2025-05-09-16-40-07.jpg?v=1751008893
-    Price: $62.00 USD
-  - [Navy : Synthetic Mozaik / 36-41 (112211)](https://wholesale.trefir.com/products/womens-sabo-154182?variant=55708315910468)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0864/0079/4948/files/PHOTO-2025-05-09-16-40-23.jpg?v=1751008893
-    Price: $62.00 USD
-  - [Bordeaux : Synthetic Rugan / 36-41 (112211)](https://wholesale.trefir.com/products/womens-sabo-154182?variant=55708315943236)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0864/0079/4948/files/PHOTO-2025-05-09-16-40-36.jpg?v=1751008893
-    Price: $62.00 USD
-  - [White : Action Leather / 37-41 (12221)](https://wholesale.trefir.com/products/womens-sabo-154182?variant=55708315976004)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0864/0079/4948/files/999.DS1MZE.SC002.02.00837.jpg?v=1751008893
-    Price: $62.00 USD
-  - [Navy : Action Leather / 37-41 (12221)](https://wholesale.trefir.com/products/womens-sabo-154182?variant=55708316008772)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0864/0079/4948/files/999.DS1MZE.SC003.02.00837.jpg?v=1751008893
-    Price: $62.00 USD
-  - [Navy : Synthetic Felt / 37-41 (12221)](https://wholesale.trefir.com/products/womens-sabo-154182?variant=55751233929540)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0864/0079/4948/files/999.DS1KZE.KK003.01.00837.png?v=1761046358
-    Price: $62.00 USD
-  - [Tomy : Synthetic Fanetta / 37-41 (12221)](https://wholesale.trefir.com/products/womens-sabo-154182?variant=54644442595652)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0864/0079/4948/files/Womens_Sabo_154182_Tomy--Synthetic-Fanetta_1.jpg?v=1751008893
-    Price: $62.00 USD
-  - [Black : Synthetic Pisa / 37-41 (12221)](https://wholesale.trefir.com/products/womens-sabo-154182?variant=55751233962308)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0864/0079/4948/files/999.DS1MZE.SP001.00.00837.png?v=1761046384
-    Price: $62.00 USD
-  - [Navy Grey : Synthetic Pisa Rugan / 37-41 (12221)](https://wholesale.trefir.com/products/womens-sabo-154182?variant=55751233995076)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0864/0079/4948/files/999.DS1MZE.SP130.00.00837.png?v=1761046417
-    Price: $62.00 USD
-  - [Navy-Aqua : Synthetic Pisa-Fanetta / 37-41 (12221)](https://wholesale.trefir.com/products/womens-sabo-154182?variant=55751234027844)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0864/0079/4948/files/999.DS1MZE.SP402.00.00837.jpg?v=1796916457
-    Price: $62.00 USD
-  - [Red : Synthetic Maran / 37-41 (12221)](https://wholesale.trefir.com/products/womens-sabo-154182?variant=55751234060612)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0864/0079/4948/files/999.DS1MZE.SR006.04.00837.jpg?v=1796916464
-    Price: $62.00 USD
-  - [Gold : Synthetic Maran / 37-41 (12221)](https://wholesale.trefir.com/products/womens-sabo-154182?variant=55751234093380)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0864/0079/4948/files/999.DS1MZE.SR016.04.00837.jpg?v=1796916471
-    Price: $62.00 USD
-  - [Silver : Synthetic Maran / 37-41 (12221)](https://wholesale.trefir.com/products/womens-sabo-154182?variant=55751234126148)
-    Availability: Available
-    Price: $62.00 USD
-[List Continued](https://wholesale.trefir.com/a/llms-agent/llms.txt?shop=a2f363-e4.myshopify.com&type=PRODUCTS&cursor=eyJsYXN0X2lkIjoxNTAyNTg2MzcyMTI4NCwibGFzdF92YWx1ZSI6IjE1MDI1ODYzNzIxMjg0In0%3D)
+[List Continued](https://wholesale.trefir.com/a/llms-agent/llms.txt?shop=a2f363-e4.myshopify.com&type=PRODUCTS&cursor=eyJsYXN0X2lkIjoxNTAyNTg2MzQ1OTE0MCwibGFzdF92YWx1ZSI6IjE1MDI1ODYzNDU5MTQwIn0%3D)
 
 ## Collections
 
 - [Featured Wholesale Footwear – Men's & Women's Styles](https://wholesale.trefir.com/collections/frontpage): Explore featured wholesale footwear from Turkey. Browse men's and women's sabo clogs, slippers, sandals and shoes for retailers and distributors.
-  Updated: 2026-12-05T12:20:28Z
+  Updated: 2026-12-16T12:53:19Z
   Total Products: 25
 - [Slippers Wholesale – Men's & Women's Slippers from Turkey](https://wholesale.trefir.com/collections/slippers-wholesale): Source men's and women's slippers wholesale from Turkey. Explore synthetic and genuine leather styles in bulk for retailers, wholesalers and distributors at Trefir.
   Updated: 2026-12-05T12:20:28Z
@@ -2871,10 +2668,10 @@ Trefir Wholesale is a Turkish manufacturer and exporter of footwear, supplying c
   Updated: 2026-12-05T12:20:28Z
   Total Products: 200
 - [Wholesale Footwear Catalog – Shoes, Slippers, Clogs & Sandals](https://wholesale.trefir.com/collections/full-catalog-wholesale-footwear): Explore Trefir's wholesale footwear catalog from Turkey. Browse men's and women's clogs, slippers, sandals and shoes for retailers and distributors.
-  Updated: 2026-12-10T16:41:51Z
+  Updated: 2026-12-16T12:53:19Z
   Total Products: 1310
 - [Women's Footwear Wholesale – Slippers, Clogs, Sandals & Shoes](https://wholesale.trefir.com/collections/womens-footwear-wholesale): Source women's footwear wholesale from Turkey. Explore sabo clogs, slippers, sandals and casual shoes for retailers, wholesalers and distributors at Trefir.
-  Updated: 2026-12-10T16:41:51Z
+  Updated: 2026-12-16T12:53:19Z
   Total Products: 865
 - [Men's Sandals Wholesale – Leather & Casual Sandals from Turkey](https://wholesale.trefir.com/collections/mens-sandals-wholesale): Source men's sandals wholesale from Turkey. Explore genuine leather and synthetic sandals in bulk for retailers, wholesalers and distributors at Trefir.
   Updated: 2026-11-18T20:32:39Z
@@ -2883,13 +2680,13 @@ Trefir Wholesale is a Turkish manufacturer and exporter of footwear, supplying c
   Updated: 2026-11-18T20:33:08Z
   Total Products: 177
 - [Men's Footwear Wholesale – Slippers, Clogs, Sandals & Shoes](https://wholesale.trefir.com/collections/mens-footwear-wholesale): Explore men's footwear wholesale from Turkey. Source slippers, sabo clogs, sandals and casual shoes in bulk for retailers, wholesalers and distributors at Trefir.
-  Updated: 2026-11-30T15:59:00Z
+  Updated: 2026-12-16T12:53:19Z
   Total Products: 445
 - [Clogs & Sabo Wholesale – Men's & Women's Clogs from Turkey](https://wholesale.trefir.com/collections/clogs-sabo-wholesale): Explore men's and women's clogs and sabo wholesale from Turkey. Source classic, printed and seasonal styles in bulk for retailers and distributors at Trefir.
-  Updated: 2026-12-10T16:41:51Z
+  Updated: 2026-12-16T12:53:19Z
   Total Products: 516
 - [Women's Clogs & Sabo Wholesale – Manufacturer in Turkey](https://wholesale.trefir.com/collections/omens-clogs-sabo-wholesale): Explore women's sabo clogs wholesale from Turkey. Source printed, classic and winter clogs in bulk for retailers, wholesalers and distributors at Trefir.
-  Updated: 2026-12-10T16:41:51Z
+  Updated: 2026-12-16T12:53:19Z
   Total Products: 473
 - [Women's Winter Slippers Wholesale – Sabo Styles from Turkey](https://wholesale.trefir.com/collections/womens-winter-slippers-wholesale): Shop women's winter slippers and sabo clogs wholesale from Turkey. Explore felt and synthetic styles in bulk for retailers and distributors at Trefir.
   Updated: 2026-11-18T20:33:18Z
@@ -2910,19 +2707,19 @@ Trefir Wholesale is a Turkish manufacturer and exporter of footwear, supplying c
   Updated: 2026-11-24T19:13:54Z
   Total Products: 258
 - [Men's Clogs & Sabo Wholesale – Manufacturer in Turkey](https://wholesale.trefir.com/collections/mens-clogs-sabo-wholesale): Explore men's sabo clogs wholesale from Turkey. Source classic and seasonal styles in different materials and EU sizes for retailers and distributors.
-  Updated: 2026-11-19T13:48:13Z
+  Updated: 2026-12-16T12:53:19Z
   Total Products: 43
 - [Men's Slippers Wholesale – Manufacturer & Supplier in Turkey](https://wholesale.trefir.com/collections/mens-slippers-wholesale): Explore men's slippers wholesale from Turkey. Source synthetic nubuck, leather and casual slipper styles in bulk for retailers, wholesalers and distributors.
   Updated: 2026-11-19T13:49:36Z
   Total Products: 157
 - [Best- Wholesale Footwear – Clogs, Slippers & Sandals](https://wholesale.trefir.com/collections/best--wholesale-footwear): Explore Trefir's best- wholesale footwear from Turkey. Browse men's and women's sabo clogs, slippers and sandals for retailers and distributors.
-  Updated: 2026-12-05T12:20:28Z
+  Updated: 2026-12-16T12:53:19Z
   Total Products: 53
 - [Women's Sandals Best Sellers – Stylish & Durable Footwear | Trefir Wholesale](https://wholesale.trefir.com/collections/womens-sandals-best-sellers-wholesale): Shop Trefir's best- women's sandals wholesale. Stylish, durable & proven retail performers made in Istanbul. Bulk pricing for retailers & B2B buyers.
   Updated: 2026-11-18T20:33:08Z
   Total Products: 13
 - [Women's Best- Wholesale Footwear – Made in Turkey](https://wholesale.trefir.com/collections/womens-best-sellers-wholesale-footwear): Explore women's best- wholesale footwear from Turkey. Shop selected sabo clogs, sandals and slippers in bulk for retailers and distributors at Trefir.
-  Updated: 2026-12-05T12:20:28Z
+  Updated: 2026-12-16T12:53:19Z
   Total Products: 13
 - [Best- Women's Clogs Wholesale – Made in Turkey](https://wholesale.trefir.com/collections/womens-clogs-best-sellers-wholesale): Explore best- women's clogs wholesale from Turkey. Discover sabo clogs in different colors and materials for retailers and distributors at Trefir.
   Updated: 2026-12-05T12:20:28Z
@@ -2934,10 +2731,10 @@ Trefir Wholesale is a Turkish manufacturer and exporter of footwear, supplying c
   Updated: 2026-11-18T20:33:18Z
   Total Products: 25
 - [Faire Smart Collection (Do Not Edit)](https://wholesale.trefir.com/collections/for-shopify-performance-tracking): This collection was automatically created by Faire to support product performance reporting on Shopify. Please do not modify or delete this collection, as it is used for analytics and sales insights.
-  Updated: 2026-12-10T16:41:51Z
+  Updated: 2026-12-16T12:53:19Z
   Total Products: 1311
 - [Men's Best- Wholesale Footwear – Slippers, Clogs & Sandals](https://wholesale.trefir.com/collections/mens-best-sellers-wholesale-footwear): Explore men's best- wholesale footwear from Turkey. Browse selected slippers, sabo clogs, sandals and casual shoes for retailers and distributors.
-  Updated: 2026-11-18T20:33:13Z
+  Updated: 2026-12-16T12:53:19Z
   Total Products: 20
 - [Women's Sabo Collection – Printed & Classic Wholesale Clogs](https://wholesale.trefir.com/collections/womens-sabo-wholesale): Explore women's sabo clogs wholesale from Turkey. Discover printed and classic styles in synthetic Pranetta, nubuck and other materials at Trefir.
   Updated: 2026-11-18T20:26:58Z
@@ -2946,16 +2743,16 @@ Trefir Wholesale is a Turkish manufacturer and exporter of footwear, supplying c
   Updated: 2026-11-19T13:48:07Z
   Total Products: 11
 - [New Arrivals – Latest Wholesale Footwear from Turkey](https://wholesale.trefir.com/collections/new-arrivals-wholesale-footwear): Discover new arrivals in wholesale footwear from Turkey. Explore the latest men's and women's clogs, slippers, sandals and shoes for retailers and distributors.
-  Updated: 2026-12-05T12:20:28Z
+  Updated: 2026-12-16T12:53:19Z
   Total Products: 447
 - [Women's Casual Shoes Wholesale – Made in Turkey](https://wholesale.trefir.com/collections/womens-casual-shoes-wholesale): Source women's casual shoes wholesale from Turkey. Explore everyday footwear for retailers and distributors with factory-direct B2B supply from Trefir.
   Updated: 2026-11-18T20:21:39Z
   Total Products: 0
 - [Tigerline Wholesale Footwear – Clogs, Slippers, Sandals & Shoes](https://wholesale.trefir.com/collections/tigerline-wholesale-footwear): Explore Tigerline wholesale footwear from Turkey. Browse men's and women's sabo clogs, slippers, sandals and shoes for retailers, wholesalers and distributors.
-  Updated: 2026-12-10T16:41:51Z
+  Updated: 2026-12-16T12:53:19Z
   Total Products: 301
 - [Dr. Klompa Wholesale Footwear – Sabo Clogs, Slippers & Sandals](https://wholesale.trefir.com/collections/dr-klompa-wholesale-footwear): Explore Dr. Klompa wholesale footwear from Turkey. Discover men's and women's sabo clogs, slippers and sandals in bulk for retailers and distributors.
-  Updated: 2026-12-05T12:20:28Z
+  Updated: 2026-12-16T12:53:19Z
   Total Products: 698
 - [Dr. Mez Wholesale Footwear – Men's Leather Shoes & Loafers](https://wholesale.trefir.com/collections/dr-mez-wholesale-footwear): Shop Dr. Mez wholesale footwear from Turkey. Explore men's genuine leather loafers and casual shoes for retailers, wholesalers and distributors at Trefir.
   Updated: 2026-11-18T20:25:07Z
@@ -2964,7 +2761,7 @@ Trefir Wholesale is a Turkish manufacturer and exporter of footwear, supplying c
   Updated: 2026-11-18T20:25:17Z
   Total Products: 237
 - [Premium Leather Footwear Wholesale – Shoes, Slippers & Sandals](https://wholesale.trefir.com/collections/premium-leather-wholesale-footwear): Explore genuine leather footwear wholesale from Turkey. Source men's and women's leather shoes, slippers, sabo clogs and sandals in bulk at Trefir.
-  Updated: 2026-11-18T20:32:21Z
+  Updated: 2026-12-16T12:53:19Z
   Total Products: 428
 - [Women's Printed Sabo Clogs Wholesale – Made in Turkey](https://wholesale.trefir.com/collections/womens-printed-sabo-clogs-wholesale): Source women's printed sabo clogs wholesale from Turkey. Explore colorful patterns, polyurethane soles and bulk footwear options for retailers at Trefir.
   Updated: 2026-12-10T16:41:51Z
@@ -2979,25 +2776,25 @@ Trefir Wholesale is a Turkish manufacturer and exporter of footwear, supplying c
   Updated: 2026-12-10T16:41:51Z
   Total Products: 276
 - [Regional Wholesale Footwear – Explore Collections by Market](https://wholesale.trefir.com/collections/regional-top-sellers-wholesale): Explore regional wholesale footwear collections from Turkey. Browse slippers, sabo clogs, sandals and shoes selected for different markets at Trefir.
-  Updated: 2026-12-10T16:41:51Z
+  Updated: 2026-12-16T12:53:19Z
   Total Products: 1311
 - [Wholesale Footwear for Africa – Clogs, Slippers & Sandals](https://wholesale.trefir.com/collections/africa-top-sellers-wholesale): Explore wholesale footwear for African retailers and distributors. Source men's and women's sabo clogs, slippers and sandals in bulk from Trefir in Turkey.
-  Updated: 2026-11-18T20:33:13Z
+  Updated: 2026-12-16T12:53:19Z
   Total Products: 32
 - [Balkan Top Sellers – Wholesale Slippers, Clogs & Sandals](https://wholesale.trefir.com/collections/balkan-top-sellers-wholesale): Explore wholesale footwear for Balkan retailers and distributors. Source men's and women's slippers, sabo clogs and sandals from Trefir in Turkey.
-  Updated: 2026-12-05T12:20:28Z
+  Updated: 2026-12-16T12:53:19Z
   Total Products: 42
 - [Gulf Wholesale Footwear – Slippers, Clogs & Sandals](https://wholesale.trefir.com/collections/gulf-region-top-sellers-wholesale): Explore wholesale footwear for Gulf retailers and distributors. Source men's and women's slippers, sabo clogs and sandals in bulk from Trefir in Turkey.
   Updated: 2026-12-05T12:20:28Z
   Total Products: 23
 - [Middle East Wholesale Footwear – Slippers, Clogs & Sandals](https://wholesale.trefir.com/collections/middle-east-top-sellers-wholesale): Explore wholesale footwear for Middle Eastern retailers and distributors. Source men's and women's slippers, sabo clogs and sandals in bulk from Turkey.
-  Updated: 2026-11-18T20:33:11Z
+  Updated: 2026-12-16T12:53:19Z
   Total Products: 53
 - [Wholesale Footwear for Europe – Clogs, Slippers & Sandals](https://wholesale.trefir.com/collections/europe-top-sellers-wholesale): Explore wholesale footwear for European retailers and distributors. Source men's and women's sabo clogs, slippers and sandals in bulk from Turkey.
-  Updated: 2026-11-18T20:33:13Z
+  Updated: 2026-12-16T12:53:19Z
   Total Products: 36
 - [Wholesale Footwear in Turkey – Slippers, Clogs & Sandals](https://wholesale.trefir.com/collections/turkey-top-sellers-wholesale): Explore wholesale footwear for retailers in Turkey. Source men's and women's slippers, sabo clogs and sandals from Trefir's Istanbul-based wholesale business.
-  Updated: 2026-12-05T12:20:28Z
+  Updated: 2026-12-16T12:53:19Z
   Total Products: 40
 - [Men's Summer Footwear Wholesale – Slippers, Sandals & Clogs](https://wholesale.trefir.com/collections/mens-summer-footwear-wholesale): Explore men's summer footwear wholesale from Turkey. Source slippers, sandals and sabo clogs in bulk for retailers, wholesalers and distributors at Trefir.
   Updated: 2026-11-18T20:33:54Z
@@ -3006,7 +2803,7 @@ Trefir Wholesale is a Turkish manufacturer and exporter of footwear, supplying c
   Updated: 2026-12-10T16:41:51Z
   Total Products: 276
 - [Men's Featured Sabo Clogs Wholesale – Selected Styles](https://wholesale.trefir.com/collections/mens-clogs-best-sellers-wholesale): Explore selected men's sabo clogs wholesale from Turkey. Browse classic and printed styles in different materials and EU sizes for retailers and distributors.
-  Updated: 2026-11-18T20:32:57Z
+  Updated: 2026-12-16T12:53:19Z
   Total Products: 16
 - [Best- Men's Sandals Wholesale – Made in Turkey](https://wholesale.trefir.com/collections/mens-sandals-best-sellers-wholesale): Explore best- men's sandals wholesale from Turkey. Discover synthetic nubuck styles, bulk footwear options and factory-direct B2B supply at Trefir.
   Updated: 2026-11-18T20:32:39Z
@@ -3018,19 +2815,19 @@ Trefir Wholesale is a Turkish manufacturer and exporter of footwear, supplying c
   Updated: 2026-12-05T12:20:28Z
   Total Products: 35
 - [Ultimate Search - Do not delete](https://wholesale.trefir.com/collections/ultimate-search-do-not-delete): Ultimate Search app uses this temporary collection to fetch best  items.Please do not delete this collection.If you have removed the app, it is safe to remove this collection.
-  Updated: 2026-12-10T16:41:51Z
+  Updated: 2026-12-16T12:53:19Z
   Total Products: 894
 - [Kernazi - Womens Sandals](https://wholesale.trefir.com/collections/kernazi-womens-sandals)
   Updated: 2026-11-18T20:25:44Z
   Total Products: 0
 - [Kernazi - Womens Sabo](https://wholesale.trefir.com/collections/kernazi-womens-sabo)
-  Updated: 2026-12-10T16:41:51Z
+  Updated: 2026-12-16T12:53:19Z
   Total Products: 473
 - [Kernazi - Womens  Slippers](https://wholesale.trefir.com/collections/kernazi-womens-slippers)
   Updated: 2026-12-05T12:20:28Z
   Total Products: 200
 - [Kernazi - Men Sabo](https://wholesale.trefir.com/collections/kernazi-men-sabo)
-  Updated: 2026-11-19T13:48:13Z
+  Updated: 2026-12-16T12:53:19Z
   Total Products: 43
 - [Kernazi - Men Slippers](https://wholesale.trefir.com/collections/kernazi-men-slippers)
   Updated: 2026-11-18T20:26:44Z
@@ -3042,10 +2839,10 @@ Trefir Wholesale is a Turkish manufacturer and exporter of footwear, supplying c
   Updated: 2026-11-24T19:13:54Z
   Total Products: 56
 - [Catalog - Womens sabo](https://wholesale.trefir.com/collections/catalog-womens-sabo)
-  Updated: 2026-12-10T16:41:51Z
+  Updated: 2026-12-16T12:53:19Z
   Total Products: 473
 - [Catalog - sabo mens](https://wholesale.trefir.com/collections/catalog-sabo-mens)
-  Updated: 2026-11-19T13:48:13Z
+  Updated: 2026-12-16T12:53:19Z
   Total Products: 43
 - [Discounted Wholesale Footwear – Special Offers](https://wholesale.trefir.com/collections/discounted-wholesale-footwear): Shop discounted wholesale footwear from Türkiye. Discover factory-direct deals on clogs, sandals, slippers, and shoes for retailers and distributors.
   Updated: 2026-12-01T12:00:50Z
