@@ -6,12 +6,12 @@
 - Timezone: America/New_York
 - Created At: 2022-12-27T15:49:36Z
 - Contact Email: Bigpawmastiffs@gmail.com
-- Updated At: 2026-12-12T01:47:06.467Z
+- Updated At: 2026-12-20T01:14:45.933Z
 
 ## Products
 
 - [Got Mastiff? T-Shirt (2 Colors)](https://bigpawmastiffs.com/products/got-mastiff-t-shirt): Step up your style with the Got Mastiff T-Shirt. This classic crew neck t-shirt is the perfect way to show off your love for this beloved breed. Featuring a soft and comfortable cotton construction for all-day wear, this shirt is available in two colors to match any style. Custom T-shirt, English Mastiff, Big Paw Mastiffs, Got Mastiff
-  Updated: 2026-07-17T11:09:01Z
+  Updated: 2026-12-17T11:28:30Z
   Vendor: Big Paws
   Product Type: T-Shirt
   Availability: Available
@@ -47,7 +47,7 @@
     Availability: Available
     Price: $23.00 USD
 - [Mastiff Mom Leopard T-Shirt](https://bigpawmastiffs.com/products/mastiff-mama-leopard-t-shirt): Custom T-shirt, English Mastiff, Big Paw Mastiffs, Mastiff Mom Tshirt
-  Updated: 2026-07-16T14:35:18Z
+  Updated: 2026-12-17T11:28:30Z
   Vendor: Big Paws
   Product Type: T-Shirt
   Availability: Available
@@ -68,7 +68,7 @@
     Availability: Available
     Price: $23.00 USD
 - [Men's Dog Dad T-Shirt](https://bigpawmastiffs.com/products/mens-dog-dad-t-shirt): Custom T-shirt, Dog Dad English Mastiff, Big Paw Mastiffs
-  Updated: 2026-07-16T21:46:56Z
+  Updated: 2026-12-17T11:28:30Z
   Vendor: Big Paws
   Product Type: T-Shirt
   Availability: Available
@@ -89,7 +89,7 @@
     Availability: Available
     Price: $13.00 USD
 - [Mastiff Patriotic T-Shirt (Sand/White Option)](https://bigpawmastiffs.com/products/mastiff-patriotic-t-shirt-sand-white-option): Experience comfort and freedom with the Mastiff Patriotic T-Shirt in sand or white. Crafted with a blend of premium cotton and polyester, it offers a lightweight fit and breathable construction. Show your patriotism with the detailed American flag graphic, perfect for any event! Custom T-shirt, English Mastiff, Big Paw Mastiffs
-  Updated: 2026-07-16T06:14:25Z
+  Updated: 2026-12-17T11:28:31Z
   Vendor: Big Paws
   Product Type: T-Shirt
   Availability: Available
@@ -125,7 +125,7 @@
     Availability: Available
     Price: $23.00 USD
 - [Merica Mastiff T-Shirt](https://bigpawmastiffs.com/products/copy-of-bpm-blue-splash-t-shirt): Combine style and patriotism with this Merica Mastiff T-Shirt. Crafted from quality materials, this shirt celebrates America with the iconic Merica Mastiff logo. Show your pride wherever you go with this stylish top! Custom T-shirt, English Mastiff, Big Paw Mastiffs
-  Updated: 2026-07-17T13:00:34Z
+  Updated: 2026-12-17T11:28:31Z
   Vendor: Big Paws
   Product Type: T-Shirt
   Availability: Available
@@ -146,7 +146,7 @@
     Availability: Available
     Price: $23.00 USD
 - [BPM Flag Paw T-Shirt](https://bigpawmastiffs.com/products/copy-of-bpm-blue-splash-t-shirt-2): Rep Big Paw Mastiffs in style with the BPM Flag Paw T-Shirt. Crafted of comfortable fabric and featuring the bold flag design, this t-shirt is perfect for showing off your love of your favorite dog breed. Look and feel great anywhere you go. Custom T-shirt, English Mastiff, Big Paw Mastiffs
-  Updated: 2026-07-18T10:52:11Z
+  Updated: 2026-12-17T11:28:31Z
   Vendor: Big Paws
   Product Type: T-Shirt
   Availability: Available
@@ -197,7 +197,7 @@
     Availability: Available
     Price: $22.00 USD
 - [Best Dog Dad (Mastiff) T-Shirt](https://bigpawmastiffs.com/products/copy-of-bpm-blue-splash-t-shirt-5): Look your best when you're playing with your pup with this stylish Best Dog Dad (Mastiff) T-Shirt. Crafted from a comfortable, breathable cotton blend, this shirt is the perfect combination of style and comfort. Custom T-shirt, English Mastiff, Big Paw Mastiffs
-  Updated: 2026-07-16T13:08:49Z
+  Updated: 2026-12-17T11:28:32Z
   Vendor: Big Paws
   Product Type: T-Shirt
   Availability: Available
@@ -218,7 +218,7 @@
     Availability: Available
     Price: $23.50 USD
 - [I'll Be Watching You T-Shirt](https://bigpawmastiffs.com/products/copy-of-always-salty-t-shirt-3-options-2): This I'll Be Watching You T-Shirt is made from cotton/poly blend, making it comfortable to wear all day. Featuring a design of an English Mastiff, the t-shirt is perfect for canine lovers. The "I'll Be Watching You" phrase adds an extra layer of style. Custom T-shirt, English Mastiff, Big Paw Mastiffs
-  Updated: 2026-11-20T13:10:09Z
+  Updated: 2026-12-17T11:28:32Z
   Vendor: Big Paws
   Product Type: T-Shirt
   Availability: Available
@@ -254,7 +254,7 @@
     Availability: Available
     Price: $22.00 USD
 - [Best A$$hole Husband T-Shirt (3 Options)](https://bigpawmastiffs.com/products/copy-of-always-salty-t-shirt-3-options-3): Look your best and show off your title of "Best A$$hole Husband" with this t-shirt! Available in three different colors and made of a breathable cotton/poly blend, this soft and comfortable tee is the perfect addition to any wardrobe. Custom T-shirt, English Mastiff, Big Paw Mastiffs, Fathers Day
-  Updated: 2026-07-15T20:29:41Z
+  Updated: 2026-12-17T11:28:32Z
   Vendor: Big Paws
   Product Type: T-Shirt
   Availability: Available
@@ -305,14 +305,14 @@
     Availability: Available
     Price: $25.00 USD
 - [Custom Dog Christmas Ornament](https://bigpawmastiffs.com/products/hope-you-like-big-ass-dogs-velveteen-plush-blanket): Create a cozy and warm atmosphere at home with this plush velveteen blanket. It is soft to touch and perfect for any home. Customize with a one-sided print to add your personal touch or create a gift for your friends and family. Available in three sizes: 30x40", 50x60", 60x80".NB! Due to variations in the production process, blankets may arrive up to 3" shorter than their listed size..: 100% Polyester.: NB! Thickness of fabric may vary.: One sided print.: 3 sizes
-  Updated: 2026-11-12T12:52:28Z
+  Updated: 2026-12-17T11:28:32Z
   Vendor: Printify
   Product Type: All Over Prints
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0700/6876/4984/files/11929120928207894651_2048.jpg?v=1689805027
   Price: $31.00 USD
 - [Fifth Grade T Shirt **Msg for other grades**](https://bigpawmastiffs.com/products/fifth-grade): This fifth grade t shirt is perfect for any child entering the fifth grade. It is made of a lightweight and comfortable material to ensure ease of wear, suitable for year round use. Its classic design and vibrant colors will show off your child's enthusiasm for their new grade. **MSG FOR OTHER GRADES***
-  Updated: 2026-07-17T09:20:10Z
+  Updated: 2026-12-17T11:28:33Z
   Vendor: Big Paws
   Product Type: T-Shirt
   Availability: Available
@@ -354,7 +354,7 @@
     Availability: Available
     Price: $12.00 USD
 - [Big Pride Small Town](https://bigpawmastiffs.com/products/big-pride-small-town-t-shirt-options): Show off your pride for your small town with this Big Pride Small Town T-Shirt. Crafted with soft cotton/polyester fabric for comfortable wear, the t-shirt is printed with bold and vibrant colors to make a statement. With four options to choose from, you're sure to find the perfect fit for you. Custom T-shirt, English Mastiff, Big Paw Mastiffs
-  Updated: 2026-08-28T12:35:39Z
+  Updated: 2026-12-17T14:34:35Z
   Vendor: Big Paws
   Product Type: T-Shirt
   Availability: Available
@@ -450,7 +450,7 @@
     Availability: Available
     Price: $39.00 USD
 - [Custom Dog Christmas Ornament 🎄🐾🎅](https://bigpawmastiffs.com/products/mastiff-country-garden-flag): Celebrate your favorite four-legged family member with a custom dog Christmas ornament. A festive keepsake for your tree and a thoughtful gift for dog lovers, it adds a personal touch to holiday decorating and makes every Christmas a little more paw-some. .: Material: 100% White ceramic.: Print on both sides.: Matte print on one or both sides.: Golden string included.: UV decoration method.: The height of the hole can slightly deviate.: Please note: Each pack contains a single ornament
-  Updated: 2026-11-12T12:52:29Z
+  Updated: 2026-12-17T11:28:33Z
   Vendor: Big Paws
   Product Type: Home Decor
   Availability: Available
@@ -468,7 +468,7 @@
     Availability: Available
     Price: $32.00 USD
 - [Football Mom Hobbton T Shirt](https://bigpawmastiffs.com/products/football-mom-hobbton): Show your team spirit for Hobbton with this Football Mom. This classic style is designed to be the perfect accessory for any football mom. Be sure to represent your team and show your pride on game day! Unisex cotton/poly blend Custom T-shirt, English Mastiff, Big Paw Mastiffs
-  Updated: 2026-08-28T12:53:35Z
+  Updated: 2026-12-17T11:28:34Z
   Vendor: Big Paws
   Product Type: T-Shirt
   Availability: Available
@@ -564,7 +564,7 @@
     Availability: Available
     Price: $39.00 USD
 - [Personalized English Mastiff Sweatshirt & T Shirt - Big Paw Mastiffs](https://bigpawmastiffs.com/products/mastiff-ears-custom-sweatshirt): Shop personalized English Mastiff sweatshirts and T-shirts featuring custom dog names. A unique gift for Mastiff moms, dads and giant dog lovers!
-  Updated: 2026-12-06T13:39:36Z
+  Updated: 2026-12-17T11:28:34Z
   Vendor: Big Paws
   Product Type: Sweatshirt
   Availability: Available
@@ -660,7 +660,7 @@
     Availability: Available
     Price: $23.00 USD
 - [Mastiff Hello Fall  T Shirt / Sweatshirt](https://bigpawmastiffs.com/products/mastiff-hello-fall-sweatshirt): Sand will be Gildan Stay warm and cozy this fall with the Hello Fall Design. Crafted from high-quality materials, its comfortably soft design and classic fit make it an ideal choice for outdoor adventures or a day of errands. Custom T-shirt, English Mastiff, Big Paw Mastiffs
-  Updated: 2026-12-11T14:12:46Z
+  Updated: 2026-12-19T14:39:07Z
   Vendor: Big Paws
   Product Type: T-Shirt
   Availability: Available
@@ -816,7 +816,7 @@
     Availability: Available
     Price: $23.00 USD
 - [Hallothanksmas Mastiff T Shirt/Sweatshirt](https://bigpawmastiffs.com/products/mastiff-hallothanksmas-t-shirt-sweatshirt): This Hallothanksmas T-shirt with English Mastiffs is the perfect way to show your festive spirit. It's designed with a humorous graphic to spread holiday cheer while celebrating all three of your favorite holidays: Halloween, Thanksgiving, and Christmas. Show your festive side in style! Custom T-shirt, English Mastiff, Big Paw Mastiffs
-  Updated: 2026-09-26T10:38:44Z
+  Updated: 2026-12-17T11:28:35Z
   Vendor: Big Paws
   Product Type: T-Shirt
   Availability: Available
@@ -867,7 +867,7 @@
     Availability: Available
     Price: $23.00 USD
 - [Mastiff Mother & Coffee Lover T Shirt/Sweatshirt](https://bigpawmastiffs.com/products/mastiff-mother-coffee-lover-t-shirt-sweatshirt): This Mastiff Mother & Coffee Lover T Shirt/Sweatshirt features a stylish, cute fall design that's perfect for any Mastiff-loving coffee lover. The durable fabric is both comfortable and long-lasting, making it suitable for everyday wear. Get ready for the season in style with this must-have shirt! \ Custom T-shirt, English Mastiff, Big Paw Mastiffs
-  Updated: 2026-11-25T00:37:05Z
+  Updated: 2026-12-17T11:28:35Z
   Vendor: Big Paws
   Product Type: T-Shirt
   Availability: Available
@@ -1023,7 +1023,7 @@
     Availability: Available
     Price: $22.00 USD
 - [Mastiff Mummy & Ghost](https://bigpawmastiffs.com/products/mast-mummy-ghost-t-shirt-sweatshirt): Sand color will be Gildan.... others Comfort Colors Our Mastiff Mummy & Ghost design is the perfect way to show your pup-loving side this Halloween! This fun and cute piece features a mastiff amidst a spooky holiday scene, making it the perfect combination of cute and spooky. \ Custom T-shirt, English Mastiff, Big Paw Mastiffs
-  Updated: 2026-09-26T10:38:44Z
+  Updated: 2026-12-17T11:28:35Z
   Vendor: Big Paws
   Product Type: T-Shirt
   Availability: Available
@@ -1134,7 +1134,7 @@
     Availability: Available
     Price: $33.00 USD
 - [My Mastiff Rides Shotgun T Shirt/Sweatshirt](https://bigpawmastiffs.com/products/my-mastiff-rides-shotgun-t-shirt-sweatshirt): Our Mastiff T Shirt/Sweatshirt design is the perfect way to show your pup-loving side this Halloween! This fun and cute piece features a mastiff amidst a spooky holiday scene, making it the perfect combination of cute and spooky. \ Custom T-shirt, English Mastiff, Big Paw Mastiffs
-  Updated: 2026-07-18T10:07:34Z
+  Updated: 2026-12-17T11:28:36Z
   Vendor: Big Paws
   Product Type: T-Shirt
   Availability: Available
@@ -1185,7 +1185,7 @@
     Availability: Available
     Price: $38.00 USD
 - [All you need Mastiff (sitting) T Shirt/Sweatshirt](https://bigpawmastiffs.com/products/better-w-mastiff-sitting-t-shirt-sweatshirt): Life is more fun when you have a big, cuddly mastiff by your side. Show off your pup pride with this stylish T-shirt or Sweatshirt that features a comfy fit and a cute illustration. Woof! \ Custom T-shirt, English Mastiff, Big Paw Mastiffs
-  Updated: 2026-07-18T02:30:05Z
+  Updated: 2026-12-17T11:28:36Z
   Vendor: Big Paws
   Product Type: T-Shirt
   Availability: Available
@@ -1251,7 +1251,7 @@
     Availability: Available
     Price: $29.00 USD
 - [Grunge Dolphins T Shirt/Sweatshirt](https://bigpawmastiffs.com/products/grunge-dolphins-t-shirt-sweatshirt): 👀Looking for another team? Just message me!! You can now rep your home team with this cute Dolphins T Shirt/Sweatshirt! Show your true colors with its bold miami dolphins fan design - no flipper-floppin' around here! Go fins up! Custom T-shirt, English Mastiff, Big Paw Mastiffs
-  Updated: 2026-08-28T13:23:31Z
+  Updated: 2026-12-19T14:39:26Z
   Vendor: Big Paws
   Product Type: T-Shirt
   Availability: Available
@@ -1287,7 +1287,7 @@
     Availability: Available
     Price: $31.00 USD
 - [Dolphins  Football  T Shirt /Sweatshirt](https://bigpawmastiffs.com/products/dolphins-helmet-t-shirt-sweatshirt): This custom Dolphins T shirt/sweatshirt is your perfect way to rep your favorite NFL team. Made of a durable cotton/poly blend and tailored for a comfortable fit, you'll cheer on Miami in comfort and style. Custom T-shirt, English Mastiff, Big Paw Mastiffs
-  Updated: 2026-08-28T13:24:41Z
+  Updated: 2026-12-17T11:28:36Z
   Vendor: Big Paws
   Product Type: T-Shirt
   Availability: Available
@@ -1353,21 +1353,21 @@
     Availability: Available
     Price: $29.00 USD
 - [Mastiff Ceramic Ornament, 4 Shapes](https://bigpawmastiffs.com/products/mastiff-ceramic-ornament-4-shapes): Design your own set of Christmas decorations to make your tree hip, traditional, or funky to suit your unique style. These custom-made Christmas ornaments can be the perfect heirloom to use year after year, generation after generation. The ceramic ornaments are available in heart, star, snowflake, and round shapes for you to choose from..: 0.125" (3mm) thick high-quality ceramic.: Glossy finish.: Available in 4 shapes - Snowflake, Star, Heart and Circle.: One-sided print.: Hole and gold-toned hanging string included.: The height of the hole can slightly deviate.: NB! Each pack contains a single ornament.: NB! For better printing results, please avoid intricate designs. Due to the small scale of the ornament, small texts and high-detail designs may turn out blurry
-  Updated: 2026-07-28T10:40:05Z
+  Updated: 2026-12-17T11:28:38Z
   Vendor: Printify
   Product Type: Home Decor
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0700/6876/4984/files/11089916486933522479_2048.jpg?v=1701351197
   Price: $5.76 USD
 - [Custom Mastiff Ceramic Ornament, 4 Shapes](https://bigpawmastiffs.com/products/custom-mastiff-ceramic-ornament-4-shapes): Design your own set of Christmas decorations to make your tree hip, traditional, or funky to suit your unique style. These custom-made Christmas ornaments can be the perfect heirloom to use year after year, generation after generation. The ceramic ornaments are available in heart, star, snowflake, and round shapes for you to choose from..: 0.125" (3mm) thick high-quality ceramic.: Glossy finish.: Available in 4 shapes - Snowflake, Star, Heart and Circle.: One-sided print.: Hole and gold-toned hanging string included.: The height of the hole can slightly deviate.: NB! Each pack contains a single ornament.: NB! For better printing results, please avoid intricate designs. Due to the small scale of the ornament, small texts and high-detail designs may turn out blurry
-  Updated: 2026-07-28T10:40:05Z
+  Updated: 2026-12-17T11:28:38Z
   Vendor: Printify
   Product Type: Home Decor
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0700/6876/4984/files/2752874950800835654_2048.jpg?v=1702341964
   Price: $9.60 USD
 - [Mastiff Love Sweatshirt/T Shirt](https://bigpawmastiffs.com/products/mastiff-love-sweatshirt-t-shirt): Get ready for Valentine's Day with our English Mastiff inspired sweatshirt and t-shirt! This cute design is perfect for dog lovers and will make a playful addition to your wardrobe. Snuggle up with your furry friend or make a statement on the go. Don't miss out on this unique and quirky Valentine's Day delivery! Custom T-shirt, English Mastiff, Big Paw Mastiffs
-  Updated: 2026-07-18T04:50:04Z
+  Updated: 2026-12-17T11:28:38Z
   Vendor: Big Paws
   Product Type: Sweatshirt
   Availability: Available
@@ -1433,7 +1433,7 @@
     Availability: Available
     Price: $32.00 USD
 - [Mastiff Mom Checkered Heart Sweatshirt/T Shirt](https://bigpawmastiffs.com/products/mastiff-mom-checkered-heart-sweatshirt-t-shirt): Get ready for Valentine's Day with our English Mastiff inspired sweatshirt and t-shirt! This cute design is perfect for dog lovers and will make a playful addition to your wardrobe. Snuggle up with your furry friend or make a statement on the go. Don't miss out on this unique and quirky Valentine's Day delivery! Custom T-shirt, English Mastiff, Big Paw Mastiffs
-  Updated: 2026-07-15T21:47:34Z
+  Updated: 2026-12-17T11:28:39Z
   Vendor: Big Paws
   Product Type: Sweatshirt
   Availability: Available
@@ -1529,7 +1529,7 @@
     Availability: Available
     Price: $32.00 USD
 - [Single, Taken, Dogs Sweatshirt/T Shirt](https://bigpawmastiffs.com/products/single-taken-dogs-sweatshirt-t-shirt): Get ready for Valentine's Day with our Dog Lover inspired sweatshirt and t-shirt! This cute design is perfect for dog lovers and will make a playful addition to your wardrobe. Snuggle up with your furry friend or make a statement on the go. Don't miss out on this unique and quirky Valentine's Day delivery! Custom T-shirt, English Mastiff, Big Paw Mastiffs
-  Updated: 2026-07-15T22:07:24Z
+  Updated: 2026-12-17T11:28:39Z
   Vendor: Big Paws
   Product Type: Sweatshirt
   Availability: Available
@@ -1625,7 +1625,7 @@
     Availability: Available
     Price: $30.00 USD
 - [Single, Taken, Mastiffs Sweatshirt/T Shirt](https://bigpawmastiffs.com/products/single-taken-mastiffs-sweatshirt-t-shirt): Mastiffs lovers his sweatshirt/T-shirt will show off your sense of humor and make the perfect gift for Valentine's Day. Whether you're looking for a quirky outfit or a unique way to express your current relationship status, this item has got you covered Custom T-shirt, English Mastiff, Big Paw Mastiffs
-  Updated: 2026-07-15T23:06:48Z
+  Updated: 2026-12-17T11:28:39Z
   Vendor: Big Paws
   Product Type: Sweatshirt
   Availability: Available
@@ -1721,7 +1721,7 @@
     Availability: Available
     Price: $30.00 USD
 - [My Mastiff Is My Valentine Sweatshirt/T Shirt](https://bigpawmastiffs.com/products/my-mastiff-is-my-valentine-sweatshirt-t-shirt): "Unleash your playful side with our Mastiff Valentine sweatshirt/ t-shirt! Show off your love for mastiffs with this cute and quirky design. Perfect for any mastiff lover, it's the ultimate addition to your wardrobe. (Warning: may induce excessive smiling and tail-wagging!)" Custom T-shirt, English Mastiff, Big Paw Mastiffs
-  Updated: 2026-07-18T04:05:07Z
+  Updated: 2026-12-17T11:28:40Z
   Vendor: Big Paws
   Product Type: Sweatshirt
   Availability: Available
@@ -1787,7 +1787,7 @@
     Availability: Available
     Price: $32.00 USD
 - [Brown Mastiff Mom Checkered Sweatshirt/T Shirt](https://bigpawmastiffs.com/products/brown-mastiff-mom-checkered-sweatshirt-t-shirt): Get ready to be the most stylish mom on the block with our Mastiff Mom Checkered Sweatshirt/T Shirt! With a cute and trendy design, you'll be sure to turn heads and show off your love for your furry friend. Perfect for everyday wear, this versatile top is a must-have for any dog mom. Custom T-shirt, English Mastiff, Big Paw Mastiffs
-  Updated: 2026-07-15T17:32:44Z
+  Updated: 2026-12-17T11:28:40Z
   Vendor: Big Paws
   Product Type: Sweatshirt
   Availability: Available
@@ -1853,7 +1853,7 @@
     Availability: Available
     Price: $30.00 USD
 - [All I Need.... Sweatshirt/T Shirt](https://bigpawmastiffs.com/products/all-i-need-sweatshirt-t-shirt): Get ready to be the most stylish mom on the block with our Mastiff Sweatshirt/T Shirt! With a cute and trendy design, you'll be sure to turn heads and show off your love for your furry friend. Perfect for everyday wear, this versatile top is a must-have for any dog mom. Custom T-shirt, English Mastiff, Big Paw Mastiffs
-  Updated: 2026-07-17T08:20:17Z
+  Updated: 2026-12-17T11:28:40Z
   Vendor: Big Paws
   Product Type: Sweatshirt
   Availability: Available
@@ -1919,7 +1919,7 @@
     Availability: Available
     Price: $30.00 USD
 - [Brown Checkered Mastiff Mom Sweatshirt/T Shirt](https://bigpawmastiffs.com/products/brown-checkered-mastiff-mom-sweatshirt-t-shirt): Get ready to be the most stylish mom on the block with our Mastiff Mom Checkered Sweatshirt/T Shirt! With a cute and trendy design, you'll be sure to turn heads and show off your love for your furry friend. Perfect for everyday wear, this versatile top is a must-have for any dog mom. Custom T-shirt, English Mastiff, Big Paw Mastiffs
-  Updated: 2026-07-17T07:12:10Z
+  Updated: 2026-12-17T11:28:40Z
   Vendor: Big Paws
   Product Type: Sweatshirt
   Availability: Available
@@ -1985,7 +1985,7 @@
     Availability: Available
     Price: $30.00 USD
 - [Mastiff Mama Heart Checkered Sweatshirt/T Shirt](https://bigpawmastiffs.com/products/mastiff-mama-heart-checkered-sweatshirt-t-shirt): Get ready to be the most stylish mom on the block with our Mastiff Mom Checkered Sweatshirt/T Shirt! With a cute and trendy design, you'll be sure to turn heads and show off your love for your furry friend. Perfect for everyday wear, this versatile top is a must-have for any dog mom. Custom T-shirt, English Mastiff, Big Paw Mastiffs
-  Updated: 2026-07-18T09:09:11Z
+  Updated: 2026-12-17T11:28:41Z
   Vendor: Big Paws
   Product Type: Sweatshirt
   Availability: Available
@@ -2111,21 +2111,21 @@
     Availability: Available
     Price: $30.00 USD
 - [Lucky Vibes Mastiff Garden Flag](https://bigpawmastiffs.com/products/lucky-vibes-mastiff-garden-flag): Help anyone transform their homestead or garden with a simple addition - the personalized banner. Made with lightweight yet highly durable poly poplin-canvas fabric. features a top sleeve for easy placement on poles. Your design goes in crisp detail and color on both sides of the flag. .: 100% Poly poplin-canvas fabric.: Same design printed on both sides, flag flipped over long edge.: Black inside lining.: Features sleeve at top .: Pole, hooks, or fasteners are not included
-  Updated: 2026-07-08T21:11:10Z
+  Updated: 2026-12-17T11:28:41Z
   Vendor: Printify
   Product Type: Home Decor
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0700/6876/4984/files/7919889917533024473_2048.jpg?v=1707183460
   Price: $22.00 USD
 - [Mastiff Clover Garden Flag](https://bigpawmastiffs.com/products/mastiff-clover-garden-flag): Help anyone transform their homestead or garden with a simple addition - the personalized banner. Made with lightweight yet highly durable poly poplin-canvas fabric and feature a top sleeve for easy placement on poles. Your design goes in crisp detail and color on both sides of the flag. .: 100% Poly poplin-canvas fabric.: Same design printed on both sides, flag flipped over long edge.: Black inside lining.: Features sleeve at top .: Pole, hooks, or fasteners are not included
-  Updated: 2026-07-08T21:11:11Z
+  Updated: 2026-12-17T11:28:41Z
   Vendor: Printify
   Product Type: Home Decor
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0700/6876/4984/files/14111889625240864294_2048.jpg?v=1707184125
   Price: $22.00 USD
 - [Mastiff St Patrick's Day T Shirt](https://bigpawmastiffs.com/products/st-patricks-day-t-shirt): Get ready to celebrate St. Patrick's Day in style with our Mastiff t-shirt! With a cute design, this shirt is perfect for any dog lover looking to add some fun to their wardrobe. Show off your festive spirit and love for your furry friend with this playful and quirky tee. Custom T-shirt, English Mastiff, Big Paw Mastiffs
-  Updated: 2026-07-17T20:13:28Z
+  Updated: 2026-12-17T11:28:42Z
   Vendor: Big Paws
   Product Type: Sweatshirt
   Availability: Available
@@ -2221,7 +2221,7 @@
     Availability: Available
     Price: $23.00 USD
 - [Mastiff Mom Dalmatian Print T Shirt](https://bigpawmastiffs.com/products/mastiff-mom-dalmatian-t-shirt): Show off your inner Mastiff Mom with this colorful stylish Design! You can rock it with jeans or dress it up, all while showing your stylish, fun doggie pride! Treat yourself to the comfort and coolness of this cute and unique design. Woof! \ Custom T-shirt, English Mastiff, Big Paw Mastiffs
-  Updated: 2026-07-16T13:52:56Z
+  Updated: 2026-12-17T11:28:42Z
   Vendor: Big Paws
   Product Type: T-Shirt
   Availability: Available
@@ -2332,7 +2332,7 @@
     Availability: Available
     Price: $23.50 USD
 - [Dog Mom Vibes T Shirt](https://bigpawmastiffs.com/products/dog-mom-vibes-t-shirt): Show off your inner Dog Mom with this colorful stylish Design! You can rock it with jeans or dress it up, all while showing your stylish, fun doggie pride! Treat yourself to the comfort and coolness of this cute and unique design. Woof! \ Custom T-shirt, English Mastiff, Big Paw Mastiffs
-  Updated: 2026-07-15T12:41:09Z
+  Updated: 2026-12-17T11:28:42Z
   Vendor: Big Paws
   Product Type: T-Shirt
   Availability: Available
@@ -2413,7 +2413,7 @@
     Availability: Available
     Price: $23.50 USD
 - [Mastiffs Stacked w/ Leopard Paw T Shirt](https://bigpawmastiffs.com/products/mastiffs-stacked-w-leopard-paw-t-shirt): Show off your love for Mastiffs with this stylish Design! You can rock it with jeans or dress it up, all while showing your stylish, fun doggie pride! Treat yourself to the comfort and coolness of this cute and unique design. Woof! \ Custom T-shirt, English Mastiff, Big Paw Mastiffs
-  Updated: 2026-07-17T09:21:12Z
+  Updated: 2026-12-17T11:28:43Z
   Vendor: Big Paws
   Product Type: T-Shirt
   Availability: Available
@@ -2494,7 +2494,7 @@
     Availability: Available
     Price: $23.00 USD
 - [Miami  T Shirt/Sweatshirt Option](https://bigpawmastiffs.com/products/miami-t-shirt-sweatshirt-option): Show off your love for the Miami Dolphins while staying trendy and comfortable. Perfect for game days! Custom T-shirt, English Mastiff, Big Paw Mastiffs
-  Updated: 2026-08-28T13:27:22Z
+  Updated: 2026-12-17T11:28:43Z
   Vendor: Big Paws
   Product Type: T-Shirt
   Availability: Available
@@ -2530,7 +2530,7 @@
     Availability: Available
     Price: $31.50 USD
 - [BPM   Snapback Trucker Cap](https://bigpawmastiffs.com/products/bpm-snapback-trucker-cap): Add a sleek yet casual appeal to any outfit with the snapback trucker cap. Featuring a classic 6-panel construction with a mid-profile fit, this cap delivers both comfort and style. The precurved visor adds a touch of classic low-key charm, while the cotton sweatband ensures a comfortable wear, keeping you cool and dry. Crafted from a blend of cotton-poly and nylon mesh fabric, this cap strikes the perfect balance between durability and breathability. With a composition of 60% cotton and 40% polyester, it offers a soft feel and a structured shape that maintains its form wear after wear..: Front and visor: 60% cotton, 40% polyester.: Back: 100% polyester mesh.: Brand sticker on the visor.: Sweatband: 100% cotton.: Adjustable plastic snap closure.: Sewn-in label
-  Updated: 2026-07-28T10:40:05Z
+  Updated: 2026-12-17T11:28:43Z
   Vendor: Printify
   Product Type: Hats
   Availability: Available
@@ -2556,7 +2556,7 @@
     Image: https://cdn.shopify.com/s/files/1/0700/6876/4984/files/5446991073824413607_2048.jpg?v=1728863271
     Price: $29.82 USD
 - [Mastiff Mom Hand Drawn T Shirt/Sweatshirt](https://bigpawmastiffs.com/products/mastiff-mom-hand-drawn-t-shirt-sweatshirt): This Mastiff Mom T-Shirt/Sweatshirt features a cute hand-drawn mastiff, perfect for any proud Mastiff mom! Show off your love for your furry friend in a playful and quirky way with this unique design. Available in both t-shirt and sweatshirt options. Woof woof! \ Custom T-shirt, English Mastiff, Big Paw Mastiffs
-  Updated: 2026-07-18T19:48:50Z
+  Updated: 2026-12-17T11:28:43Z
   Vendor: Big Paws
   Product Type: T-Shirt
   Availability: Available
@@ -2592,7 +2592,7 @@
     Availability: Available
     Price: $31.50 USD
 - [Hand Drawn Mastiff Mom Unisex Heavy Blend™ Crewneck Sweatshirt](https://bigpawmastiffs.com/products/hand-drawn-mastiff-mom-unisex-heavy-blend™-crewneck-sweatshirt): Ideal for any situation, a unisex heavy blend crewneck sweatshirt is pure comfort. These garments are made from polyester and cotton. This combination helps designs come out looking fresh and beautiful. The collar is ribbed knit, so it retains its shape even after washing. There are no itchy side seams on these sweaters. .: Made with a medium-heavy fabric blend of 50% cotton and 50% polyester (8.0 oz/yd² (271.25 g/m²)), this sweatshirt feels cozy and is the perfect choice for those colder months..: The classic fit along with the crew neckline deliver a comfy wearing experience with a clean-cut style. Meanwhile, the double-needle stitching at the shoulder, armhole, neck, waistband, and cuff seams add top-tier durability. .: Say goodbye to itchiness thanks to the gray, pearlized tear-away label. .: Made using 100% ethically grown US cotton. Gildan is also a proud member of the US Cotton Trust Protocol ensuring ethical and sustainable means of production. The blank shirt's dyes are OEKO-TEX- dyes with low environmental impact..: Fabric blends: Heather Sport colors - 60% polyester, 40% cotton.: Embroidery decoration method available on left chest or center chest
-  Updated: 2026-07-28T10:40:06Z
+  Updated: 2026-12-17T11:28:44Z
   Vendor: Printify
   Product Type: Sweatshirt
   Availability: Available
@@ -2654,7 +2654,7 @@
     Image: https://cdn.shopify.com/s/files/1/0700/6876/4984/files/1457646868169093035_2048.jpg?v=1737581109
     Price: $41.30 USD
 - [Big Paw Mastiffs T Shirt/ Sweatshirt](https://bigpawmastiffs.com/products/big-paw-mastiffs-t-shirt-sweatshirt): Show off your love for Big Paw Mastiffs with this must-have design! Perfect for any dog lover and featuring your favorite breeder, you'll be the talk of the dog park. (Woof!) UNISEX \ Custom T-shirt, English Mastiff, Big Paw Mastiffs
-  Updated: 2026-07-18T19:48:50Z
+  Updated: 2026-12-17T11:28:44Z
   Vendor: Big Paws
   Product Type: T-Shirt
   Availability: Available
@@ -2810,7 +2810,7 @@
     Availability: Available
     Price: $39.00 USD
 - [Mastiff Mom Leopard Doodle](https://bigpawmastiffs.com/products/mastiff-mom-leopard-doodle): Be a trendy Mastiff Mom with our Design! Stand out in style and showcase your love for your furry companion. \ Custom T-shirt, English Mastiff, Big Paw Mastiffs
-  Updated: 2026-07-18T19:48:50Z
+  Updated: 2026-12-17T11:28:44Z
   Vendor: Big Paws
   Product Type: T-Shirt
   Availability: Available
@@ -2951,7 +2951,7 @@
     Availability: Available
     Price: $45.00 USD
 - [Life Is Better w/ a Mastiff or Two...](https://bigpawmastiffs.com/products/life-is-better-w-a-mastiff-or-two): Show off your love for Mastiffs with this must-have design! Perfect for any dog lover and featuring your favorite breed, you'll be the talk of the dog park. (Woof!) UNISEX \ Custom T-shirt, English Mastiff, Big Paw Mastiffs
-  Updated: 2026-08-24T04:02:52Z
+  Updated: 2026-12-19T14:39:05Z
   Vendor: Big Paws
   Product Type: T-Shirt
   Availability: Available
@@ -3047,7 +3047,7 @@
     Availability: Available
     Price: $39.00 USD
 - [Professional Overthinker T Shirt/Sweatshirt](https://bigpawmastiffs.com/products/professional-overthinker-t-shirt-sweatshirt): Unleash your inner overthinker with our "Professional Overthinker" T Shirt. Not just funny, but also a great conversation starter for the quirky and playful individual. Add some humor to your wardrobe today! \ Custom T-shirt, English Mastiff, Big Paw Mastiffs
-  Updated: 2026-07-18T19:48:50Z
+  Updated: 2026-12-17T11:28:45Z
   Vendor: Big Paws
   Product Type: T-Shirt
   Availability: Available
@@ -3113,7 +3113,7 @@
     Availability: Available
     Price: $26.50 USD
 - [New Mastiff Mom T Shirt/Sweatshirt](https://bigpawmastiffs.com/products/new-mastiff-mom-t-shirt-sweatshirt): Show off your love for your furry friend with our Latest Design. This trendy design is perfect for any stylish dog mom. (Fur real!) \ Custom T-shirt, English Mastiff, Big Paw Mastiffs
-  Updated: 2026-11-20T13:00:35Z
+  Updated: 2026-12-17T11:28:45Z
   Vendor: Big Paws
   Product Type: T-Shirt
   Availability: Available
@@ -3149,7 +3149,7 @@
     Availability: Available
     Price: $30.00 USD
 - [Doggie Kisses Shamrock T Shirt/ Sweatshirt](https://bigpawmastiffs.com/products/doggie-kisses-shamrock-t-shirt-sweatshirt): Get ready for some puppy love with our Doggie Kisses Shamrock T Shirt/ Sweatshirt! This adorable top not only boasts a charming design, but also provides ultimate comfort for your furry friend. Perfect for any occasion, this shirt adds a playful touch to your dog's wardrobe. \ Custom T-shirt, English Mastiff, Big Paw Mastiffs
-  Updated: 2026-09-13T17:43:52Z
+  Updated: 2026-12-17T11:28:45Z
   Vendor: Big Paws
   Product Type: T-Shirt
   Availability: Available
@@ -3185,7 +3185,7 @@
     Availability: Available
     Price: $30.00 USD
 - [Unisex Softstyle T-Shirt](https://bigpawmastiffs.com/products/unisex-softstyle-t-shirt-1): The unisex soft-style t-shirt puts a new spin on casual comfort. Made from very soft materials, this tee is 100% cotton for solid colors. Heather colors and sports grey include polyester. The shoulders have twill tape for improved durability. There are no side seams. The collar is made with ribbed knitting to prevent curling damage. .: Made with 100% ring-spun cotton, a lightweight fabric (4.5 oz/yd² (153 g/m²)), this unisex t-shirt feels like a bliss to wear all year round. .: The classic fit with the crew neckline deliver a clean, versatile style that can match any occasion, whether it's formal or semi-formal. .: All shirts feature a pearlized, tear-away label for total wearing comfort. .: Made using ethically grown and harvested US cotton. Gildan is also a proud member of the US Cotton Trust Protocol ensuring ethical and sustainable means of production. This blank tee is  by Oeko-Tex for safety and quality assurance..: Fabric blends: Heather colors - 35% ring-spun cotton, 65% polyester; Sport Grey and Antique colors - 90% cotton, 10% polyester, Graphite Heather - 50% ring-spun cotton, 50% polyester
-  Updated: 2026-07-28T10:40:06Z
+  Updated: 2026-12-17T11:28:46Z
   Vendor: Printify
   Product Type: T-Shirt
   Availability: Available
@@ -3263,7 +3263,7 @@
     Image: https://cdn.shopify.com/s/files/1/0700/6876/4984/files/15897206125442303361_2048.jpg?v=1739486913
     Price: $33.63 USD
 - [Mastiffs Typography T Shirt/Sweatshirt](https://bigpawmastiffs.com/products/mastiff-typography-t-shirt-sweatshirt): Looking for a unique gift? Check out this Mastiffs T Shirt! With customizable options, this shirt will make any mastiff mom feel special. Custom T-shirt
-  Updated: 2026-09-05T23:35:36Z
+  Updated: 2026-12-19T14:39:04Z
   Vendor: Big Paws
   Product Type: T-Shirt
   Availability: Available
@@ -3299,7 +3299,7 @@
     Availability: Available
     Price: $30.00 USD
 - [Dog Mom Typography T Shirt/Sweatshirt](https://bigpawmastiffs.com/products/dog-mom-typography-t-shirt-sweatshirt): Looking for a unique gift? Check out this Dog Mom T Shirt! With customizable options, this shirt will make any dog mom feel special. Custom T-shirt
-  Updated: 2026-08-24T04:02:51Z
+  Updated: 2026-12-19T14:39:04Z
   Vendor: Big Paws
   Product Type: T-Shirt
   Availability: Available
@@ -3335,7 +3335,7 @@
     Availability: Available
     Price: $30.00 USD
 - [Mastiff Mom Typography T Shirt/Sweatshirt](https://bigpawmastiffs.com/products/mastiff-mom-typography-t-shirt-sweatshirt): Looking for a unique gift? Check out this Mastiff Mom T Shirt! With customizable options, this shirt will make any Mastiff mom feel special. Custom T-shirt
-  Updated: 2026-08-24T04:02:51Z
+  Updated: 2026-12-19T14:39:04Z
   Vendor: Big Paws
   Product Type: T-Shirt
   Availability: Available
@@ -3371,21 +3371,21 @@
     Availability: Available
     Price: $32.00 USD
 - [Magnets mastiff](https://bigpawmastiffs.com/products/magnets-mastiff): Want to get your message across? Great ideas deserve to be spread, and what easier way than using custom magnets anywhere where there is a metallic surface? These strong, fast holding magnets boldly broadcast your message for all to see, get yours today!.: Material: White vinyl with black magnetic backing.: Three sizes to choose from.: Matte finish.: For indoor use.: Thin and lightweight
-  Updated: 2026-07-28T10:40:06Z
+  Updated: 2026-12-17T11:28:47Z
   Vendor: Printify
   Product Type: Paper products
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0700/6876/4984/files/3931869887012326029_1200.jpg?v=1740011709
   Price: $6.05 USD
 - [Magnets3](https://bigpawmastiffs.com/products/magnets3): Want to get your message across? Great ideas deserve to be spread, and what easier way than using custom magnets anywhere where there is a metallic surface? These strong, fast holding magnets boldly broadcast your message for all to see, get yours today!.: Material: White vinyl with black magnetic backing.: Three sizes to choose from.: Matte finish.: For indoor use.: Thin and lightweight
-  Updated: 2026-07-28T10:40:06Z
+  Updated: 2026-12-17T11:28:47Z
   Vendor: Printify
   Product Type: Paper products
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0700/6876/4984/files/11871102306778476127_1200.jpg?v=1740012360
   Price: $6.05 USD
 - [Heavy Cotton™ Toddler T-shirt](https://bigpawmastiffs.com/products/heavy-cotton™-toddler-t-shirt): The Gildan 5100P Heavy Cotton™ tee for toddlers brings incredible style and ecologic sensibility to the table. Made with 100% cotton (Sport Grey is 90/10 cotton/polyester), each tee offers top-tier softness to the touch. Meanwhile, the classic width and rib collar add a nice touch of style and all-day comfort. Gildan is a proud member of the US Cotton Trust Protocol and each tee is printed with OEKO-TEX , low-impact dyes. .: 100% Cotton (fiber content may vary for different colors).: Medium fabric (5.3 oz/yd² (180 g/m²)).: Classic fit.: Tear-away label
-  Updated: 2026-07-28T10:40:06Z
+  Updated: 2026-12-17T11:28:47Z
   Vendor: Printify
   Product Type: Kids clothes
   Availability: Available
@@ -3411,7 +3411,7 @@
     Image: https://cdn.shopify.com/s/files/1/0700/6876/4984/files/7001237919876062590_2048.jpg?v=1740102053
     Price: $19.92 USD
 - [Nose Print Mastiff Mama T Shirt/Sweatshirt](https://bigpawmastiffs.com/products/nose-print-mastiff-mama-t-shirt-sweatshirt): Show off your love for your furry friend with our Latest Design. This trendy design is perfect for any stylish dog mom. (Fur real!) \ Custom T-shirt, English Mastiff, Big Paw Mastiffs
-  Updated: 2026-07-18T19:48:50Z
+  Updated: 2026-12-17T11:28:48Z
   Vendor: Big Paws
   Product Type: T-Shirt
   Availability: Available
@@ -3477,7 +3477,7 @@
     Availability: Available
     Price: $32.00 USD
 - [doggie kisses Unisex Heavy Blend™ Crewneck Sweatshirt](https://bigpawmastiffs.com/products/doggie-kisses-unisex-heavy-blend™-crewneck-sweatshirt): Ideal for any situation, a unisex heavy blend crewneck sweatshirt is pure comfort. These garments are made from polyester and cotton. This combination helps designs come out looking fresh and beautiful. The collar is ribbed knit, so it retains its shape even after washing. There are no itchy side seams on these sweaters. .: Made with a medium-heavy fabric blend of 50% cotton and 50% polyester (8.0 oz/yd² (271.25 g/m²)), this sweatshirt feels cozy and is the perfect choice for those colder months..: The classic fit along with the crew neckline deliver a comfy wearing experience with a clean-cut style. Meanwhile, the double-needle stitching at the shoulder, armhole, neck, waistband, and cuff seams add top-tier durability. .: Say goodbye to itchiness thanks to the gray, pearlized tear-away label. .: Made using 100% ethically grown US cotton. Gildan is also a proud member of the US Cotton Trust Protocol ensuring ethical and sustainable means of production. The blank shirt's dyes are OEKO-TEX- dyes with low environmental impact..: Fabric blends: Heather Sport colors - 60% polyester, 40% cotton.: Embroidery decoration method available on left chest or center chest
-  Updated: 2026-07-28T10:40:06Z
+  Updated: 2026-12-17T11:28:48Z
   Vendor: Printify
   Product Type: Sweatshirt
   Availability: Available
@@ -3539,7 +3539,7 @@
     Image: https://cdn.shopify.com/s/files/1/0700/6876/4984/files/14651597023242237471_2048.jpg?v=1740429758
     Price: $41.30 USD
 - [Mastiff Kisses Shamrock T Shirt/ Sweatshirt](https://bigpawmastiffs.com/products/mastiff-kisses-shamrock-t-shirt-sweatshirt): Get ready for some puppy love with our Mastiff Kisses Shamrock T Shirt/ Sweatshirt! This adorable top not only boasts a charming design, but also provides ultimate comfort for your furry friend. Perfect for any occasion, this shirt adds a playful touch to your dog's wardrobe. \ Custom T-shirt, English Mastiff, Big Paw Mastiffs
-  Updated: 2026-07-18T19:48:50Z
+  Updated: 2026-12-17T11:28:48Z
   Vendor: Big Paws
   Product Type: T-Shirt
   Availability: Available
@@ -3575,7 +3575,7 @@
     Availability: Available
     Price: $30.00 USD
 - [Mastiff Dad Flag Snapback Trucker Cap](https://bigpawmastiffs.com/products/mastiff-dad-flag-snapback-trucker-cap): Add a sleek yet casual appeal to any outfit with the snapback trucker cap. Featuring a classic 6-panel construction with a mid-profile fit, this cap delivers both comfort and style. The pre-curved visor adds a touch of classic low-key charm, while the cotton sweatband ensures a comfortable wear, keeping you cool and dry. Crafted from a blend of cotton-poly and polyester mesh fabric, this cap strikes the perfect balance between durability and breathability. With a composition of 60% cotton and 40% polyester, it offers a soft feel and a structured shape that maintains its form wear after wear..: Front and visor: 60% cotton, 40% polyester.: Back: 100% polyester mesh.: Brand sticker on the visor.: Sweatband: 100% cotton.: Adjustable plastic snap closure.: Sewn-in label
-  Updated: 2026-07-17T01:20:23Z
+  Updated: 2026-12-17T11:28:48Z
   Vendor: Printify
   Product Type: Hats
   Availability: Available
@@ -3605,7 +3605,7 @@
     Image: https://cdn.shopify.com/s/files/1/0700/6876/4984/files/16757058999921950453_2048.jpg?v=1740867531
     Price: $30.00 USD
 - [Big Paw Mastiffs  T Shirt/ Sweatshirt #3](https://bigpawmastiffs.com/products/big-paw-mastiffs-t-shirt-sweatshirt-3): Show off your love for Big Paw Mastiffs with our T Shirt, Perfect for any mastiff lover! \ Custom T-shirt, English Mastiff, Big Paw Mastiffs
-  Updated: 2026-07-18T19:48:50Z
+  Updated: 2026-12-17T11:28:49Z
   Vendor: Big Paws
   Product Type: T-Shirt
   Availability: Available
@@ -3656,7 +3656,7 @@
     Availability: Available
     Price: $32.00 USD
 - [Mastiff Mom Wraparound T Shirt/Sweatshirt](https://bigpawmastiffs.com/products/mastiff-mom-wraparound-t-shirt-sweatshirt): Show off your love for your furry friend with our Latest Design. This trendy design is perfect for any stylish dog mom. (Fur real!) \ Custom T-shirt, English Mastiff, Big Paw Mastiffs
-  Updated: 2026-07-18T19:48:50Z
+  Updated: 2026-12-17T11:28:49Z
   Vendor: Big Paws
   Product Type: T-Shirt
   Availability: Available
@@ -3722,7 +3722,7 @@
     Availability: Available
     Price: $32.00 USD
 - [Mastiff  Coquette Bows T Shirt/Sweatshirt](https://bigpawmastiffs.com/products/mastiff-mom-coquette-bows-t-shirt-sweatshirt): Show off your love for your furry friend with our Latest Design. This trendy design is perfect for any stylish dog mom. (Fur real!) \ Custom T-shirt, English Mastiff, Big Paw Mastiffs
-  Updated: 2026-07-18T19:48:50Z
+  Updated: 2026-12-17T11:28:50Z
   Vendor: Big Paws
   Product Type: T-Shirt
   Availability: Available
@@ -3788,7 +3788,7 @@
     Availability: Available
     Price: $30.00 USD
 - [Mastiff Mom Easter Doodle T Shirt](https://bigpawmastiffs.com/products/mastiff-mama-easter-doodle-t-shirt): Show off your love for your furry friend with our Latest Easter Design. This trendy design is perfect for any stylish dog mom. (Fur real!) \ Custom T-shirt, English Mastiff, Big Paw Mastiffs
-  Updated: 2026-07-18T19:48:50Z
+  Updated: 2026-12-17T11:28:50Z
   Vendor: Big Paws
   Product Type: T-Shirt
   Availability: Available
@@ -3824,7 +3824,7 @@
     Availability: Available
     Price: $22.00 USD
 - [Mastiffs are Essential...](https://bigpawmastiffs.com/products/mastiffs-are-essential): Stand out from the pack with the Mastiff T Shirt! This trendy shirt will make you the center of attention with its unique design and bold colors. Perfect for any occasion, this shirt is a must-have for any fashion-forward individual. (Bark loud and be proud!) \ Custom T-shirt, English Mastiff, Big Paw Mastiffs
-  Updated: 2026-08-24T04:02:52Z
+  Updated: 2026-12-19T14:39:05Z
   Vendor: Big Paws
   Product Type: T-Shirt
   Availability: Available
@@ -3894,28 +3894,28 @@
 ## Collections
 
 - [Home page](https://bigpawmastiffs.com/collections/frontpage): Custom T-shirts, Dog Mom, English Mastiff, Dog
-  Updated: 2026-07-08T20:43:40Z
+  Updated: 2026-12-16T15:43:27Z
   Total Products: 0
 - [Jessica](https://bigpawmastiffs.com/collections/jessica): Everything is made to order with an approximate turn around time of 10 to 21 days. Thanks for supporting my small business.
-  Updated: 2026-09-13T17:42:27Z
+  Updated: 2026-12-16T15:43:28Z
   Total Products: 2
 - [Best  Mastiff Designs](https://bigpawmastiffs.com/collections/featured): Shop English Mastiff shirts, Mastiff Mom sweatshirts and unique dog lover apparel. Find exclusive designs at Big Paw Mastiffs.
-  Updated: 2026-12-09T12:10:15Z
+  Updated: 2026-12-18T12:10:29Z
   Total Products: 67
 - [All Things Mastiff](https://bigpawmastiffs.com/collections/mastiff): Shop English Mastiff shirts, sweatshirts, custom apparel and unique gifts at Big Paw Mastiffs. Fun designs for Mastiff moms, dads and giant dog lovers!
-  Updated: 2026-12-09T12:10:15Z
+  Updated: 2026-12-16T15:43:28Z
   Total Products: 102
 - [Halloween / Fall](https://bigpawmastiffs.com/collections/halloween): Everything is made to order with an approximate turn around time of 5 to 12 days. Thanks for supporting my small business.
-  Updated: 2026-12-09T12:10:15Z
+  Updated: 2026-12-16T15:43:28Z
   Total Products: 56
 - [Team Spirit](https://bigpawmastiffs.com/collections/team-spirit): Want another Team or Design? Just send me a message! Everything is made to order with an approximate turn around time of 5 to 10 days. Thanks for supporting my small business.
-  Updated: 2026-12-03T12:13:22Z
+  Updated: 2026-12-16T15:43:28Z
   Total Products: 60
 - [DOG LOVER](https://bigpawmastiffs.com/collections/dog-lover): Everything is made to order with an approximate turn around time of 5 to 9 days. Thanks for supporting my small business.
-  Updated: 2026-12-04T22:02:56Z
+  Updated: 2026-12-16T15:43:28Z
   Total Products: 10
 - [Christmas](https://bigpawmastiffs.com/collections/christmas): 🎄🐾 Christmas is looking BIG this year! ❤️ Festive designs, cozy vibes, and a whole lot of Mastiff love! From funny oversized-dog humor to adorable Christmas favorites, our holiday collection was made for the ones who believe Christmas is better with big paws, extra drool, and a whole lot of love. 🎅🐶 Everything is made to order with an approximate turn around time of 5 to 8 days. Thanks for supporting my small business.
-  Updated: 2026-12-09T12:10:15Z
+  Updated: 2026-12-18T12:10:29Z
   Total Products: 44
 
 ## Blogs
