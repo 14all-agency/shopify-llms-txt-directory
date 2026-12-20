@@ -6,12 +6,12 @@
 - Timezone: America/Los_Angeles
 - Created At: 2026-10-07T08:08:26Z
 - Contact Email: wych200@outlook.com
-- Updated At: 2026-12-12T01:13:55.932Z
+- Updated At: 2026-12-20T00:56:39.973Z
 
 ## Products
 
 - [Custom Leather Flower Bag Charms | OEM & Private Label](https://mlleather.com/products/custom-leather-flower-bag-charms-oem): Explore four floral leather bag charm directions. Discuss OEM leather options, colors, sizing, branding and packaging for your accessory collection.
-  Updated: 2026-11-19T15:02:46Z
+  Updated: 2026-12-17T00:39:01Z
   Vendor: Minglun
   Product Type: Leather Bag Charms
   Availability: Available
@@ -21,13 +21,13 @@
 ## Collections
 
 - [主页](https://mlleather.com/collections/frontpage)
-  Updated: 2026-10-23T14:42:28Z
+  Updated: 2026-12-16T20:14:16Z
   Total Products: 1
 - [Minglun B2B Pouches](https://mlleather.com/collections/minglun-b2b-pouches): Explore coin pouches and an SN005 leather pencil case with product images and supplied dimensions. Send your private-label or bulk sourcing requirements.
-  Updated: 2026-11-02T15:52:20Z
+  Updated: 2026-12-16T20:14:16Z
   Total Products: 18
 - [Leather Handbag Manufacturer Catalogue | MINGLUN](https://mlleather.com/collections/minglun-b2b-handbags): Explore MINGLUN handbags by material and shape. Private label and small-batch manufacturing in Guangzhou, China: catalogue 20+/style; your design 50+.
-  Updated: 2026-11-23T13:09:23Z
+  Updated: 2026-12-16T20:14:16Z
   Total Products: 12
 
 ## Blogs
@@ -58,6 +58,9 @@
     Updated: 2026-12-10T15:31:19Z
     Author: MINGLUN Leather, Guangzhou
     Tags: cross-border e-commerce, Guangzhou, handbag OEM, leather handbag manufacturer, private label handbags
+  - [Structured Leather Handbags: Can You Achieve Both a Sculpted Silhouette and a Luxurious Soft Touch?](https://mlleather.com/blogs/buyer-guides/structured-leather-handbags-structure-and-softness)
+    Updated: 2026-12-14T14:30:56Z
+    Author: MINGLUN Leather
 
 ## Store Pages
 
@@ -89,7 +92,7 @@
 ## Policies
 
 - [Privacy Policy](https://mlleather.com/policies/privacy-policy)
-  Updated: 2026-12-09T21:28:28Z
+  Updated: 2026-12-15T14:21:04Z
 
 ## Optional
 
