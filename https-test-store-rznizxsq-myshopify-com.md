@@ -10,7 +10,7 @@
 - Contact Email: vinaychilveri143@gmail.com
 - Contact Phone: 4343
 - Address: 12, baner pune
-- Updated At: 2026-12-13T00:36:51.982Z
+- Updated At: 2026-12-20T00:39:34.169Z
 
 custom information 
 for testing
@@ -168,7 +168,7 @@ for testing
 ## Policies
 
 - [Privacy Policy](https://test-store-rznizxsq.myshopify.com/policies/privacy-policy)
-  Updated: 2026-12-09T11:52:32Z
+  Updated: 2026-12-15T19:05:18Z
 
 https://facebook.com
 
