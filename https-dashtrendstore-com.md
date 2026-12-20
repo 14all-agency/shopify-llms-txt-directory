@@ -6,7 +6,7 @@
 - Timezone: America/Chicago
 - Created At: 2018-08-11T23:07:15Z
 - Contact Email: Dashtrendevent@gmail.com
-- Updated At: 2026-12-12T01:13:47.922Z
+- Updated At: 2026-12-20T01:01:39.992Z
 
 ## Products
 
@@ -543,7 +543,7 @@
     Image: https://cdn.shopify.com/s/files/1/0024/8542/0102/files/206478dacfc14c629fc47ae0e497e089-Max-Origin.webp?v=1779724407
     Price: $59.99 USD
 - [Floral Embroidered Mesh Off-Shoulder Top](https://dashtrendstore.com/products/floral-embroidered-mesh-off-shoulder-top): Features:Embroidered,Mesh,Sheer Stretch:No stretch Material composition:100% Polyester Care instructions:Machine wash cold. Tumble dry low. Imported Product Measurements (Measurements by inches) & Size Conversion Size Top Length Bust Sleeve Length One Size 15 47.2 19.7
-  Updated: 2026-12-10T21:59:05Z
+  Updated: 2026-12-14T16:00:47Z
   Vendor: Trendsi
   Product Type: 
   Availability: Available
@@ -1683,7 +1683,7 @@
     Image: https://cdn.shopify.com/s/files/1/0024/8542/0102/files/6de9e8845b41452d8935f7842813c3aa-Max.jpg?v=1780415219
     Price: $142.99 USD
 - [Raw Hem Maxi Denim Skirt](https://dashtrendstore.com/products/raw-hem-maxi-denim-skirt): Features:Buttoned Stretch:No stretch Material composition:85% cotton, 15% polyester Care instructions:Machine wash cold. Tumble dry low. Imported Product Measurements (Measurements by inches) & Size Conversion Size Length Waist Hip S 39 27.6 37.8 M 39.4 29.1 39.4 L 39.8 30.7 40.9 XL 40.2 32.3 41.7
-  Updated: 2026-12-10T21:59:13Z
+  Updated: 2026-12-15T19:55:39Z
   Vendor: Trendsi
   Product Type: 
   Availability: Available
@@ -2559,7 +2559,7 @@
     Image: https://cdn.shopify.com/s/files/1/0024/8542/0102/files/c558d98c-3e68-4d86-8278-24f5943bbe82-Max-Origin.webp?v=1780516034
     Price: $94.99 USD
 - [Open Toe Wedge Sandals](https://dashtrendstore.com/products/open-toe-wedge-sandals-2): Includes:Box not included Heel height:Mid heels Material:PU Leather,Rubber Imported Product Measurements (Measurements by inches) & Size Conversion Size Foot length 36(US5) 9 37(US6) 9.2 38(US7) 9.4 39(US8) 9.6 40(US9) 9.8 41(US10) 10 42(US10.5) 10.2 43(US11) 10.4
-  Updated: 2026-12-10T21:59:19Z
+  Updated: 2026-12-13T17:43:26Z
   Vendor: Trendsi
   Product Type: 
   Availability: Available
@@ -2739,7 +2739,7 @@
     Image: https://cdn.shopify.com/s/files/1/0024/8542/0102/files/5d3125aa-74d9-41ef-9c9e-36c62319c1a7-Max-Origin.webp?v=1780516066
     Price: $84.99 USD
 - [Top model 228695](https://dashtrendstore.com/products/top-model-228695): Women's casual tank top with thin straps, with a simple and universal character. Made of high-quality cotton and elastane blend in a ribbed structure, which provides flexibility, comfort and a good fit to the silhouette. The model of standard length has a smooth pattern, which emphasizes its minimalist style and makes the tank top a perfect base for many everyday stylizations. The V-neck subtly slims the neck and adds a feminine character to the whole. The lightweight and comfortable construction makes the tank top perfect for casual outfits, especially on warmer days. It can be easily combined with jeans, shorts or skirts, creating simple and fashionable stylizations. Cotton 90 % Spandex 10 % Size Lenght Hips Chest EU L/XL | US L/XL 60 cm 86 cm 76 cm EU S/M | US S/M 58 cm 82 cm 72 cm
-  Updated: 2026-12-10T21:59:20Z
+  Updated: 2026-12-14T04:18:21Z
   Vendor: Rue Paris
   Product Type: 
   Availability: Available
@@ -2924,35 +2924,13 @@
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0024/8542/0102/files/E29B6E680ABD249D746A8E8B7F65F60A.jpg?v=1780520776
     Price: $64.41 USD
-- [Hanging neck hollow hip skirt](https://dashtrendstore.com/products/hanging-neck-hollow-hip-skirt): Color: GreenStyle: Strap StyleDress Length: Mid-length DressNeckline: U-neckSleeve Length: SleevelessWaist Type: High WaistMain Fabric Composition: Polyester (Polyester Fiber)Main Fabric Composition 2: SpandexSize: S, M, L, XLSize:unit：cm Size Back Length (cm) Bust (cm) Waist (cm) Hip (cm) S 53.5 64 64 82 M 54.5 68 68 86 L 56 74 74 92 XL 57.5 80 80 98
-  Updated: 2026-12-10T21:59:23Z
-  Vendor: eprolo
-  Product Type: 
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0024/8542/0102/files/7DACF1BD97697427A57E80B943727F40.jpg?v=1780520785
-  - [Green / S](https://dashtrendstore.com/products/hanging-neck-hollow-hip-skirt?variant=48706146074859)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0024/8542/0102/files/3451F7C61186FB88537860F7EEFD5A01.jpg?v=1780520796
-    Price: $32.37 USD
-  - [Green / M](https://dashtrendstore.com/products/hanging-neck-hollow-hip-skirt?variant=48706146107627)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0024/8542/0102/files/3451F7C61186FB88537860F7EEFD5A01.jpg?v=1780520796
-    Price: $32.37 USD
-  - [Green / L](https://dashtrendstore.com/products/hanging-neck-hollow-hip-skirt?variant=48706146140395)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0024/8542/0102/files/3451F7C61186FB88537860F7EEFD5A01.jpg?v=1780520796
-    Price: $32.37 USD
-  - [Green / XL](https://dashtrendstore.com/products/hanging-neck-hollow-hip-skirt?variant=48706146173163)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0024/8542/0102/files/3451F7C61186FB88537860F7EEFD5A01.jpg?v=1780520796
-    Price: $32.37 USD
-[List Continued](https://dashtrendstore.com/a/llms-agent/llms.txt?shop=hair-frenzy-now.myshopify.com&type=PRODUCTS&cursor=eyJsYXN0X2lkIjo5NjE2Mjc4NzgyMTg3LCJsYXN0X3ZhbHVlIjoiOTYxNjI3ODc4MjE4NyJ9)
+[List Continued](https://dashtrendstore.com/a/llms-agent/llms.txt?shop=hair-frenzy-now.myshopify.com&type=PRODUCTS&cursor=eyJsYXN0X2lkIjo5NjE2Mjc3OTYyOTg3LCJsYXN0X3ZhbHVlIjoiOTYxNjI3Nzk2Mjk4NyJ9)
 
 ## Collections
 
 - [OrderlyEmails - Recommended Products](https://dashtrendstore.com/collections/orderlyemails-recommended-products): Enhance your emails with free recommended products that update every 4 hours. Boost sales with OrderlyEmails while enjoying seamless integration.
-  Updated: 2026-12-11T12:08:28Z
-  Total Products: 222
+  Updated: 2026-12-19T02:18:47Z
+  Total Products: 219
 - [Women Sport](https://dashtrendstore.com/collections/women-sport): Discover premium Women's Sport gear designed for performance and style. Shop now for the latest apparel and accessories to boost your workouts.
   Updated: 2026-12-10T20:14:27Z
   Total Products: 0
@@ -2963,14 +2941,14 @@
   Updated: 2026-12-10T20:14:27Z
   Total Products: 0
 - [Best  Products](https://dashtrendstore.com/collections/best--products): Discover our best  products that customers love. Shop now for top-rated items that deliver true value and exceptional quality.
-  Updated: 2026-12-11T12:08:28Z
+  Updated: 2026-12-19T08:00:31Z
   Total Products: 252
 - [Newest Products](https://dashtrendstore.com/collections/newest-products): Explore the latest additions to our collection. Find cutting-edge designs, innovative features, and must-have items to elevate your lifestyle now.
-  Updated: 2026-12-11T12:08:28Z
+  Updated: 2026-12-19T08:00:31Z
   Total Products: 252
 - [Recommended products (Seguno)](https://dashtrendstore.com/collections/recommended-products-seguno): Explore top- products in stock from our Top collection
-  Updated: 2026-12-11T12:08:28Z
-  Total Products: 222
+  Updated: 2026-12-19T02:18:47Z
+  Total Products: 219
 - [Women Jewelry](https://dashtrendstore.com/collections/women-jewelry-accessories): Discover our stunning Women Jewelry collection featuring elegant designs that enhance any outfit. Perfect for any occasion and style!
   Updated: 2026-12-10T20:14:27Z
   Total Products: 2
@@ -2978,13 +2956,13 @@
   Updated: 2026-12-10T20:14:27Z
   Total Products: 0
 - [Jumpsuits and Rompers](https://dashtrendstore.com/collections/jumpsuits-and-rompers)
-  Updated: 2026-12-11T12:08:28Z
+  Updated: 2026-12-12T08:00:08Z
   Total Products: 33
 - [Dresses](https://dashtrendstore.com/collections/dresses)
   Updated: 2026-12-10T20:14:28Z
   Total Products: 100
 - [Women Tops](https://dashtrendstore.com/collections/women-blouses)
-  Updated: 2026-12-10T20:14:28Z
+  Updated: 2026-12-16T08:00:43Z
   Total Products: 11
 - [Women Pants/Jeans](https://dashtrendstore.com/collections/women-pants-jeans): . Our product is a type of pants designed for the modern woman who wants to be comfortable and fashionable at the same time. There is no need to choose between style or comfort anymore!
   Updated: 2026-12-10T20:14:28Z
@@ -2999,7 +2977,7 @@
   Updated: 2026-12-10T20:14:28Z
   Total Products: 16
 - [Women Clothing Sets](https://dashtrendstore.com/collections/women-clothing-sets)
-  Updated: 2026-12-10T20:14:28Z
+  Updated: 2026-12-19T08:00:31Z
   Total Products: 18
 - [Christmas Themed - Women Apparel](https://dashtrendstore.com/collections/christmas-themed-women-apparel)
   Updated: 2026-12-10T20:14:28Z
@@ -3014,7 +2992,7 @@
   Updated: 2026-12-10T20:14:28Z
   Total Products: 0
 - [All](https://dashtrendstore.com/collections/all)
-  Updated: 2026-12-11T12:08:28Z
+  Updated: 2026-12-19T08:00:31Z
   Total Products: 252
 - [Women shorts](https://dashtrendstore.com/collections/women-shorts)
   Updated: 2026-12-10T20:14:28Z
@@ -3233,6 +3211,15 @@
     Author: Dash Trend
   - [Shortlists to Perfect the Best Fashion Styles Today](https://dashtrendstore.com/blogs/dash-trend-blogs/shortlists-to-perfect-the-best-fashion-styles-today): Shortlists to Perfect the Best Fashion Styles Today
     Updated: 2026-12-11T00:24:29Z
+    Author: Dash Trend
+  - [Effective Solutions to Common Fashion Trend Stumbles](https://dashtrendstore.com/blogs/dash-trend-blogs/effective-solutions-to-common-fashion-trend-stumbles): Effective Solutions to Common Fashion Trend Stumbles
+    Updated: 2026-12-14T00:30:19Z
+    Author: Dash Trend
+  - [Anticipated Fashion Trends and How to Prepare for Them](https://dashtrendstore.com/blogs/dash-trend-blogs/anticipated-fashion-trends-and-how-to-prepare-for-them): Anticipated Fashion Trends and How to Prepare for Them
+    Updated: 2026-12-16T00:25:06Z
+    Author: Dash Trend
+  - [Demystifying the Latest Haute Couture Moments](https://dashtrendstore.com/blogs/dash-trend-blogs/demystifying-the-latest-haute-couture-moments): Demystifying the Latest Haute Couture Moments
+    Updated: 2026-12-18T00:22:16Z
     Author: Dash Trend
 
 ## Store Pages
