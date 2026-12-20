@@ -6,12 +6,12 @@
 - Timezone: America/Bogota
 - Created At: 2026-05-28T21:11:21Z
 - Contact Email: creativita.110@gmail.com
-- Updated At: 2026-12-13T00:21:47.835Z
+- Updated At: 2026-12-20T00:25:36.476Z
 
 ## Products
 
 - [Tyrus Full | Equilibrio Hormonal Femenino – Creativita](https://shopcreativita.com/products/tyrus-full-suplemento-hormonal-femenino-500g): Alivia la menopausia y regula tus hormonas con Tyrus Full. Superalimentos, proteína vegetal y Omega-3. 500g. Envío gratis a Colombia.
-  Updated: 2026-09-12T04:52:01Z
+  Updated: 2026-12-17T07:43:57Z
   Vendor: Creativita Shop
   Product Type: Suplementos
   Availability: Available
@@ -33,7 +33,7 @@
     Image: https://cdn.shopify.com/s/files/1/0693/1533/0115/files/productMastershop.png?v=1785471486
     Price: 269.700,00 $ COP
 - [RtaFull | Depurativo Hepático y Digestivo Natural – Creativita](https://shopcreativita.com/products/rtafull-suplemento-depurativo-natural-500ml): Depura hígado, riñones e intestinos con RtaFull. Suplemento líquido con té verde, alcachofa y flor de Jamaica. 500ml. Envío gratis.
-  Updated: 2026-10-22T00:23:18Z
+  Updated: 2026-12-17T07:43:58Z
   Vendor: Creativita Shop
   Product Type: Suplementos
   Availability: Available
@@ -55,7 +55,7 @@
     Image: https://cdn.shopify.com/s/files/1/0693/1533/0115/files/D_NQ_NP_2X_827805-MCO111921166917_052026-F.webp?v=1784561965
     Price: 239.700,00 $ COP
 - [Fibra Coliplus | Suplemento Digestivo | Creativita Shop](https://shopcreativita.com/products/fibra-coliplus-suplemento-digestivo-natural): Regula tu tránsito intestinal y elimina la inflamación con Fibra Coliplus. Psyllium, flor de Jamaica y té verde. 30 dosis. Envío gratis.
-  Updated: 2026-12-09T07:05:25Z
+  Updated: 2026-12-17T07:43:58Z
   Vendor: Creativita Shop
   Product Type: Suplementos
   Availability: Available
@@ -77,7 +77,7 @@
     Image: https://cdn.shopify.com/s/files/1/0693/1533/0115/files/Gemini_Generated_Image_e8a8q2e8a8q2e8a8.png?v=1784646227
     Price: 227.700,00 $ COP
 - [Calostro Bovino RESVISFACTOR | Inmunológico Natural – Creativita](https://shopcreativita.com/products/calostro-bovino-resvisfactor-suplemento-inmunologico): Refuerza tus defensas con Calostro Bovino RESVISFACTOR. Inmunoglobulinas IgG, factores de crecimiento y nutrientes bioactivos. Envío gratis Colombia.
-  Updated: 2026-09-12T05:19:38Z
+  Updated: 2026-12-17T07:43:59Z
   Vendor: Creativita Shop
   Product Type: Suplementos
   Availability: Available
@@ -98,22 +98,22 @@
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0693/1533/0115/files/Gemini_Generated_Image_vnk3lnvnk3lnvnk3.png?v=1784819524
     Price: 269.700,00 $ COP
-- [Creatina Platinum Monohidratada | Suplemento Deportivo – Creativita](https://shopcreativita.com/products/creatina-platinum-monohidratada-suplemento-deportivo): Aumenta tu fuerza y rendimiento con Creatina Platinum Monohidratada Micronizada. 80 porciones, alta pureza, Registro INVIMA. Envío a todo Colombia.
-  Updated: 2026-09-12T05:23:36Z
+- [Creatina Platinum Monohidratada | Creativita Shop](https://shopcreativita.com/products/creatina-platinum-monohidratada-suplemento-deportivo): Creatina Platinum monohidratada micronizada para complementar tu rutina deportiva. Conoce la presentación y las opciones de compra en Creativita Shop.
+  Updated: 2026-12-17T15:25:41Z
   Vendor: Creativita Shop
   Product Type: Suplementos
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0693/1533/0115/files/Gemini_Generated_Image_u05didu05didu05d.png?v=1784999647
-  Price: 173.900,00 $ COP
+  Price: 197.900,00 $ COP
 - [Autobronceador Canelita Hollywood | Creativita](https://shopcreativita.com/products/autobronceador-intenso-canelita-hollywood-bronceado-natural): Autobronceador intenso Canelita Hollywood para piel morena. Logra un acabado cálido y uniforme con aplicación progresiva. Envío gratis en Colombia.
-  Updated: 2026-09-18T02:30:09Z
+  Updated: 2026-12-17T07:43:59Z
   Vendor: Creativita Shop
   Product Type: Cosméticos
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0693/1533/0115/files/Gemini_Generated_Image_g5s4r9g5s4r9g5s4.png?v=1784818669
   Price: 69.900,00 $ COP
 - [Gorra NY Unisex Ajustable | Creativita](https://shopcreativita.com/products/gorra-ny-unisex-urbana-ajustable): Gorra NY unisex de talla única ajustable, visera curva y cinco colores. Estilo urbano para combinar a diario. Envío gratis en Colombia.
-  Updated: 2026-09-18T02:34:27Z
+  Updated: 2026-12-17T07:43:59Z
   Vendor: Creativita Shop
   Product Type: Accesorios
   Availability: Available
@@ -139,7 +139,7 @@
     Image: https://cdn.shopify.com/s/files/1/0693/1533/0115/files/productImage-1720572983358.jpg?v=1784760417
     Price: 65.900,00 $ COP
 - [Colágeno Hidrolizado Unmerco con Magnesio | Creativita](https://shopcreativita.com/products/colageno-hidrolizado-citrato-magnesio-suplemento): Colágeno hidrolizado Unmerco con citrato de magnesio en polvo. Toma una cucharada en la mañana y en la noche. Envío gratis en Colombia.
-  Updated: 2026-09-18T02:02:32Z
+  Updated: 2026-12-17T07:44:00Z
   Vendor: Creativita Shop
   Product Type: Suplementos
   Availability: Available
@@ -161,7 +161,7 @@
     Image: https://cdn.shopify.com/s/files/1/0693/1533/0115/files/productMastershop_093d5617-27c3-4a11-83a2-bde3e987f795.png?v=1785472432
     Price: 255.000,00 $ COP
 - [Pantaloneta Playera Hombre | Antifluido Secado Rápido – Creativita](https://shopcreativita.com/products/pantaloneta-playera-hombre-antifluido): Pantaloneta playera para hombre con tela antifluido, secado rápido, malla interna, bolsillos y cordón ajustable. Tallas S a 2XL.
-  Updated: 2026-09-18T02:43:46Z
+  Updated: 2026-12-17T07:44:00Z
   Vendor: Creativita Shop
   Product Type: Ropa
   Availability: Available
@@ -307,7 +307,7 @@
     Image: https://cdn.shopify.com/s/files/1/0693/1533/0115/files/productImage-1720572797760.jpg?v=1784755600
     Price: 75.000,00 $ COP
 - [Parlante Bluetooth Tipo Xtreme 3 100W | Creativita Shop](https://shopcreativita.com/products/parlante-bluetooth-tipo-xtreme-3-resistente-agua): Parlante Bluetooth 5.1 tipo Xtreme 3 con 100W RMS, batería de hasta 15 horas, resistencia a salpicaduras y cuatro colores. Envío en Colombia.
-  Updated: 2026-09-18T03:14:13Z
+  Updated: 2026-12-17T07:44:00Z
   Vendor: Creativita Shop
   Product Type: Electrónicos
   Availability: Available
@@ -329,14 +329,14 @@
     Image: https://cdn.shopify.com/s/files/1/0693/1533/0115/files/productImage-1713807127392.jpg?v=1784670867
     Price: 158.900,00 $ COP
 - [Kit Antera 2 Tónicos Capilares + Shampoo Anticaída – Creativita](https://shopcreativita.com/products/kit-antera-2-tonicos-capilares-shampoo-anticaida): Kit Antera: 2 tónicos capilares + shampoo anticaída 200ml. Fortalece, reduce la caída y aporta brillo. Unisex, todo tipo de cabello. Envío a Colombia.
-  Updated: 2026-09-12T05:56:04Z
+  Updated: 2026-12-17T07:44:01Z
   Vendor: Creativita Shop
   Product Type: Cosméticos
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0693/1533/0115/files/Gemini_Generated_Image_sgf0uosgf0uosgf0.png?v=1784670114
   Price: 129.900,00 $ COP
 - [Adidas Tresc Run Unisex | Tenis Retro Running – Creativita](https://shopcreativita.com/products/adidas-tresc-run-unisex-tenis-retro-running): Tenis Adidas Tresc Run unisex. Gamuza micro-perforada, EVA inyectada, suela caucho vulcanizado. 6 colores. Tallas 37-43. Envío gratis Colombia.
-  Updated: 2026-09-12T05:58:15Z
+  Updated: 2026-12-17T07:44:01Z
   Vendor: Creativita Shop
   Product Type: Calzado
   Availability: Available
@@ -510,7 +510,7 @@
     Image: https://cdn.shopify.com/s/files/1/0693/1533/0115/files/productImage-1772728421712_2b4d1641-1195-4b7b-9203-491eb4bb15e4.jpg?v=1780967460
     Price: 149.900,00 $ COP
 - [Puma Malla Dama | Tenis Deportivo Ligero – Creativita](https://shopcreativita.com/products/puma-malla-dama-tenis-deportivo-ligero): Tenis Puma Malla dama. Malla transpirable, suela flexible, cordones. Colores: Blanco Negro, Blanco Rosa, Blanco Amarillo, Negro Fucsia. Tallas 35-40.
-  Updated: 2026-12-08T06:18:46Z
+  Updated: 2026-12-17T07:44:01Z
   Vendor: Creativita Shop
   Product Type: Calzado
   Availability: Available
@@ -612,7 +612,7 @@
     Image: https://cdn.shopify.com/s/files/1/0693/1533/0115/files/520053f3-e50f-407c-bf6e-363c4313ca9f.jpg?v=1781895879
     Price: 109.900,00 $ COP
 - [Cubrecanas 5 en 1 + Activador | Cobertura Total – Creativita](https://shopcreativita.com/products/cubrecanas-5-en-1-activador-60ml-cobertura-canas): Cubre tus canas al instante con el Kit Andross 5 en 1. Activador 60ml incluido, cobertura total desde la primera aplicación. Envío gratis Colombia.
-  Updated: 2026-12-08T06:18:48Z
+  Updated: 2026-12-17T07:44:02Z
   Vendor: Creativita Shop
   Product Type: Cosméticos Capilares
   Availability: Available
@@ -639,28 +639,28 @@
     Availability: Available
     Price: 79.900,00 $ COP
 - [Kit Antera 3 Tónicos Capilares + Shampoo Anticaída – Creativita](https://shopcreativita.com/products/kit-antera-3-tonicos-capilares-shampoo-fortalecedor): Kit Antera: 3 tónicos capilares + shampoo fortalecedor sin parabenos. Cabello más fuerte y brillante. Unisex. Envío rápido a Colombia.
-  Updated: 2026-09-10T04:13:50Z
+  Updated: 2026-12-17T07:44:02Z
   Vendor: Creativita Shop
   Product Type: Cosméticos
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0693/1533/0115/files/Gemini_Generated_Image_3xyz8o3xyz8o3xyz.png?v=1784669122
   Price: 149.900,00 $ COP
 - [Kit Choco Shampoo + Mascarilla Cacao | Capilar – Creativita](https://shopcreativita.com/products/kit-choco-shampoo-mascarilla-cacao-capilar): Kit capilar con Shampoo Revitalizante 50ml y Mascarilla de Cacao 200ml. Repara, hidrata y controla el frizz desde la primera aplicación. Envío gratis.
-  Updated: 2026-09-11T01:54:35Z
+  Updated: 2026-12-17T07:44:02Z
   Vendor: Creativita Shop
   Product Type: Cosméticos Capilares
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0693/1533/0115/files/productMastershop_4674da66-b637-4229-804e-6a856b24051c.jpg?v=1785472434
   Price: 79.900,00 $ COP
 - [Kit Antera Tónico x3 + Shampoo Anticaída | Capilar – Creativita](https://shopcreativita.com/products/kit-antera-3-tonicos-capilares-shampoo-anticaida): Kit Antera: 3 Tónicos Capilares + Shampoo Anticaída. Fortalece la fibra, limpia el cuero cabelludo y reduce la caída. Apto hombres y mujeres. Envío gratis.
-  Updated: 2026-12-08T06:18:47Z
+  Updated: 2026-12-17T07:44:03Z
   Vendor: Creativita Shop
   Product Type: Cosméticos Capilares
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0693/1533/0115/files/Gemini_Generated_Image_6mhpbx6mhpbx6mhp.png?v=1784669595
   Price: 89.900,00 $ COP
 - [Shampoo Antera Cebolla Roja | Fortalecedor Capilar – Creativita](https://shopcreativita.com/products/shampoo-antera-fortalecedor-capilar-cebolla-roja): Shampoo Antera con cebolla roja, jengibre y glucógeno marino. Limpieza profunda, cabello más fuerte y saludable. Apto hombres y mujeres. Envío gratis Colombia.
-  Updated: 2026-12-08T06:18:48Z
+  Updated: 2026-12-17T07:44:03Z
   Vendor: Creativita Shop
   Product Type: Cosméticos Capilares
   Availability: Available
@@ -678,35 +678,35 @@
     Image: https://cdn.shopify.com/s/files/1/0693/1533/0115/files/Gemini_Generated_Image_g5ushig5ushig5us.png?v=1784670374
     Price: 139.800,00 $ COP
 - [Loción Sense & Seduction Hombre | Creativita Shop](https://shopcreativita.com/products/locion-sense-and-seduction-hombre): Loción masculina Sense & Seduction en frasco negro con detalles dorados. Conoce su presentación, uso y opciones de pago y envío en Colombia.
-  Updated: 2026-09-25T05:28:15Z
+  Updated: 2026-12-17T07:44:03Z
   Vendor: Creativita Shop
   Product Type: Perfumes
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0693/1533/0115/files/productMastershop_d568480e-e208-4cc8-98d8-1ab1ec83ce66.jpg?v=1785472434
   Price: 59.900,00 $ COP
 - [Gorra Adidas Unisex | Algodón Precurvada – Creativita](https://shopcreativita.com/products/gorra-adidas-unisex-algodon-precurvada): Gorra Adidas unisex 100% algodón precurvada. Trifolio bordado, cierre mágico ajustable, talla única. Diseño deportivo clásico. Envío a toda Colombia.
-  Updated: 2026-09-11T14:08:05Z
+  Updated: 2026-12-17T07:44:04Z
   Vendor: Creativita Shop
   Product Type: Accesorios
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0693/1533/0115/files/Gemini_Generated_Image_fs8qsffs8qsffs8q_1.png?v=1781584311
   Price: 69.900,00 $ COP
 - [Cepillo Alisador Iónico 2 en 1 | Antifrizz 80-230°C – Creativita](https://shopcreativita.com/products/cepillo-alisador-ionico-2-en-1-antifrizz): Cepillo Alisador Iónico 2 en 1: alisa y peina en un paso. Tecnología iónica, 80-230°C, calentamiento rápido, 45W. Cabello liso y brillante. Envío gratis.
-  Updated: 2026-12-08T06:18:48Z
+  Updated: 2026-12-17T07:44:04Z
   Vendor: Creativita Shop
   Product Type: Electrodomésticos para el Cabello
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0693/1533/0115/files/productMastershop_15f8e76c-b841-462f-bbd2-214d24333a4d.jpg?v=1785472435
   Price: 79.900,00 $ COP
 - [Reloj G-Force Smart GS-80 | AMOLED 3 Pulsos – Creativita](https://shopcreativita.com/products/reloj-inteligente-g-force-smart-gs80-amoled): Smartwatch G-Force GS-80 pantalla AMOLED, 3 pulsos intercambiables, Bluetooth, FitCloudPro. Monitor cardíaco, SpO2, sueño. Envío a toda Colombia.
-  Updated: 2026-12-08T06:18:48Z
+  Updated: 2026-12-17T07:44:04Z
   Vendor: Creativita Shop
   Product Type: Electrónicos
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0693/1533/0115/files/Gemini_Generated_Image_lo3bc9lo3bc9lo3b_1.png?v=1785086180
   Price: 259.900,00 $ COP
 - [Adidas Adizero Boston Unisex | Tenis Running Ligero – Creativita](https://shopcreativita.com/products/adidas-adizero-boston-unisex-tenis-running): Tenis Adidas Adizero Boston unisex. Capellada transpirable, suela antideslizante, amortiguación premium. Color Azul. Tallas 35-43. Envío Colombia.
-  Updated: 2026-09-11T14:21:40Z
+  Updated: 2026-12-17T07:44:05Z
   Vendor: Creativita Shop
   Product Type: Calzado
   Availability: Available
@@ -748,7 +748,7 @@
     Image: https://cdn.shopify.com/s/files/1/0693/1533/0115/files/productMastershop_e8ba3052-9ce1-4f2a-820a-72f8c3dbb527.jpg?v=1785472437
     Price: 139.900,00 $ COP
 - [Combo Camiseta Colombia + Gorra Adidas | Centenario – Creativita](https://shopcreativita.com/products/combo-camiseta-colombia-gorra-adidas-centenario): Combo camiseta Selección Colombia Centenario AEROREADY + gorra Adidas algodón. Dama y caballero, tallas S-XXL. Envío rápido a toda Colombia.
-  Updated: 2026-09-11T14:27:28Z
+  Updated: 2026-12-17T07:44:05Z
   Vendor: Creativita Shop
   Product Type: Ropa y Accesorios
   Availability: Available
@@ -794,7 +794,7 @@
     Image: https://cdn.shopify.com/s/files/1/0693/1533/0115/files/productMastershop_7fa72a1b-513c-471f-8331-75fc51853e4b.jpg?v=1785472437
     Price: 129.900,00 $ COP
 - [Adidas Superstar André Saraiva Unisex | Tenis Urbano – Creativita](https://shopcreativita.com/products/adidas-superstar-andre-saraiva-unisex-tenis-urbano): Tenis Adidas Superstar André Saraiva unisex. Cuero sintético, puntera concha, suela goma. Incluye caja. Tallas 35-40. Envío rápido a toda Colombia.
-  Updated: 2026-09-11T14:32:24Z
+  Updated: 2026-12-17T07:44:05Z
   Vendor: Creativita Shop
   Product Type: Calzado
   Availability: Available
@@ -802,29 +802,29 @@
   - [35](https://shopcreativita.com/products/adidas-superstar-andre-saraiva-unisex-tenis-urbano?variant=43356877324355)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0693/1533/0115/files/productMastershop_0b78cd51-35d4-445c-b4c9-a0c356ef66ef.png?v=1785472438
-    Price: 159.900,00 $ COP
+    Price: 149.900,00 $ COP
   - [36](https://shopcreativita.com/products/adidas-superstar-andre-saraiva-unisex-tenis-urbano?variant=43356877357123)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0693/1533/0115/files/productMastershop_0b78cd51-35d4-445c-b4c9-a0c356ef66ef.png?v=1785472438
-    Price: 159.900,00 $ COP
+    Price: 149.900,00 $ COP
   - [37](https://shopcreativita.com/products/adidas-superstar-andre-saraiva-unisex-tenis-urbano?variant=43356877389891)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0693/1533/0115/files/productMastershop_0b78cd51-35d4-445c-b4c9-a0c356ef66ef.png?v=1785472438
-    Price: 159.900,00 $ COP
+    Price: 149.900,00 $ COP
   - [38](https://shopcreativita.com/products/adidas-superstar-andre-saraiva-unisex-tenis-urbano?variant=43356877422659)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0693/1533/0115/files/productMastershop_0b78cd51-35d4-445c-b4c9-a0c356ef66ef.png?v=1785472438
-    Price: 159.900,00 $ COP
+    Price: 149.900,00 $ COP
   - [39](https://shopcreativita.com/products/adidas-superstar-andre-saraiva-unisex-tenis-urbano?variant=43356877455427)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0693/1533/0115/files/productMastershop_0b78cd51-35d4-445c-b4c9-a0c356ef66ef.png?v=1785472438
-    Price: 159.900,00 $ COP
+    Price: 149.900,00 $ COP
   - [40](https://shopcreativita.com/products/adidas-superstar-andre-saraiva-unisex-tenis-urbano?variant=43356877488195)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0693/1533/0115/files/productMastershop_0b78cd51-35d4-445c-b4c9-a0c356ef66ef.png?v=1785472438
-    Price: 159.900,00 $ COP
+    Price: 149.900,00 $ COP
 - [Adidas Gazelle Y44 Unisex | Tenis Retro Urbano – Creativita](https://shopcreativita.com/products/adidas-gazelle-y44-unisex-tenis-retro-urbano): Tenis Adidas Gazelle Y44 unisex. Silueta vintage retro, materiales premium, suela antideslizante. Color Amarillo. Tallas 35-43. Envío a Colombia.
-  Updated: 2026-09-11T14:36:57Z
+  Updated: 2026-12-17T07:44:06Z
   Vendor: Creativita Shop
   Product Type: Calzado
   Availability: Available
@@ -832,41 +832,41 @@
   - [AMARILLO / 35](https://shopcreativita.com/products/adidas-gazelle-y44-unisex-tenis-retro-urbano?variant=43356879028291)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0693/1533/0115/files/productMastershop_0a8b6f9b-efd3-4983-9cd1-29b6021afcb4.jpg?v=1785472437
-    Price: 127.900,00 $ COP
+    Price: 139.900,00 $ COP
   - [AMARILLO / 36](https://shopcreativita.com/products/adidas-gazelle-y44-unisex-tenis-retro-urbano?variant=43356879061059)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0693/1533/0115/files/productMastershop_0a8b6f9b-efd3-4983-9cd1-29b6021afcb4.jpg?v=1785472437
-    Price: 127.900,00 $ COP
+    Price: 139.900,00 $ COP
   - [AMARILLO / 37](https://shopcreativita.com/products/adidas-gazelle-y44-unisex-tenis-retro-urbano?variant=43356879093827)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0693/1533/0115/files/productMastershop_0a8b6f9b-efd3-4983-9cd1-29b6021afcb4.jpg?v=1785472437
-    Price: 127.900,00 $ COP
+    Price: 139.900,00 $ COP
   - [AMARILLO / 38](https://shopcreativita.com/products/adidas-gazelle-y44-unisex-tenis-retro-urbano?variant=43356879126595)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0693/1533/0115/files/productMastershop_0a8b6f9b-efd3-4983-9cd1-29b6021afcb4.jpg?v=1785472437
-    Price: 127.900,00 $ COP
+    Price: 139.900,00 $ COP
   - [AMARILLO / 39](https://shopcreativita.com/products/adidas-gazelle-y44-unisex-tenis-retro-urbano?variant=43356879159363)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0693/1533/0115/files/productMastershop_0a8b6f9b-efd3-4983-9cd1-29b6021afcb4.jpg?v=1785472437
-    Price: 127.900,00 $ COP
+    Price: 139.900,00 $ COP
   - [AMARILLO / 40](https://shopcreativita.com/products/adidas-gazelle-y44-unisex-tenis-retro-urbano?variant=43356879192131)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0693/1533/0115/files/productMastershop_0a8b6f9b-efd3-4983-9cd1-29b6021afcb4.jpg?v=1785472437
-    Price: 127.900,00 $ COP
+    Price: 139.900,00 $ COP
   - [AMARILLO / 41](https://shopcreativita.com/products/adidas-gazelle-y44-unisex-tenis-retro-urbano?variant=43356879224899)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0693/1533/0115/files/productMastershop_0a8b6f9b-efd3-4983-9cd1-29b6021afcb4.jpg?v=1785472437
-    Price: 127.900,00 $ COP
+    Price: 139.900,00 $ COP
   - [AMARILLO / 42](https://shopcreativita.com/products/adidas-gazelle-y44-unisex-tenis-retro-urbano?variant=43356879257667)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0693/1533/0115/files/productMastershop_0a8b6f9b-efd3-4983-9cd1-29b6021afcb4.jpg?v=1785472437
-    Price: 127.900,00 $ COP
+    Price: 139.900,00 $ COP
   - [AMARILLO / 43](https://shopcreativita.com/products/adidas-gazelle-y44-unisex-tenis-retro-urbano?variant=43356879290435)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0693/1533/0115/files/productMastershop_0a8b6f9b-efd3-4983-9cd1-29b6021afcb4.jpg?v=1785472437
-    Price: 127.900,00 $ COP
+    Price: 139.900,00 $ COP
 - [Adidas Taekwondo Y43 Unisex | Tenis Urbano + Obsequio – Creativita](https://shopcreativita.com/products/adidas-taekwondo-y43-unisex-tenis-urbano): Tenis Adidas Taekwondo Y43 unisex. Suela flexible, diseño urbano ligero. Incluye obsequio. Tallas 35-40. Envío rápido a toda Colombia.
-  Updated: 2026-09-11T14:45:07Z
+  Updated: 2026-12-17T07:44:06Z
   Vendor: Creativita Shop
   Product Type: Calzado
   Availability: Available
@@ -992,7 +992,7 @@
     Image: https://cdn.shopify.com/s/files/1/0693/1533/0115/files/c6fd9989-3b64-4a34-8e58-cb0c893aa456_c44bbca6-4c3f-4e01-b6e3-4aa7fda8d90b.jpg?v=1784511543
     Price: 139.900,00 $ COP
 - [Adidas Japan Y45 Dama | Tenis Retro + Obsequio + Charms – Creativita](https://shopcreativita.com/products/adidas-japan-y45-dama-tenis-retro-urbano): Adidas Japan Y45 dama. Tenis retro urbano, suela goma, interior acolchado. Incluye obsequio y charms. 6 colores. Tallas 35-40. Envío Colombia.
-  Updated: 2026-12-08T06:18:50Z
+  Updated: 2026-12-17T07:44:06Z
   Vendor: Creativita Shop
   Product Type: Calzado
   Availability: Available
@@ -1118,7 +1118,7 @@
     Image: https://cdn.shopify.com/s/files/1/0693/1533/0115/files/3125aa75-bcd1-4c27-843c-a634e2496041.jpg?v=1787680712
     Price: 149.900,00 $ COP
 - [Adidas Dragon Dama | Tenis Retro Urbano – Creativita](https://shopcreativita.com/products/adidas-dragon-dama-tenis-retro-urbano): Tenis Adidas Dragon dama. Diseño retro urbano, suela antideslizante. Colores: Café Vino, Negro Print, Gris Blanco. Tallas 35-40. Envío Colombia.
-  Updated: 2026-09-11T15:08:00Z
+  Updated: 2026-12-17T07:44:07Z
   Vendor: Creativita Shop
   Product Type: Calzado
   Availability: Available
@@ -1126,101 +1126,101 @@
   - [CAFE CON VINO / 35](https://shopcreativita.com/products/adidas-dragon-dama-tenis-retro-urbano?variant=43356905373763)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0693/1533/0115/files/8649758c-29c8-42c9-8604-60738254b148.jpg?v=1783186993
-    Price: 159.900,00 $ COP
+    Price: 148.900,00 $ COP
   - [CAFE CON VINO / 36](https://shopcreativita.com/products/adidas-dragon-dama-tenis-retro-urbano?variant=43356905406531)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0693/1533/0115/files/8649758c-29c8-42c9-8604-60738254b148.jpg?v=1783186993
-    Price: 159.900,00 $ COP
+    Price: 148.900,00 $ COP
   - [CAFE CON VINO / 37](https://shopcreativita.com/products/adidas-dragon-dama-tenis-retro-urbano?variant=43356905439299)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0693/1533/0115/files/8649758c-29c8-42c9-8604-60738254b148.jpg?v=1783186993
-    Price: 159.900,00 $ COP
+    Price: 148.900,00 $ COP
   - [CAFE CON VINO / 38](https://shopcreativita.com/products/adidas-dragon-dama-tenis-retro-urbano?variant=43356905472067)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0693/1533/0115/files/8649758c-29c8-42c9-8604-60738254b148.jpg?v=1783186993
-    Price: 159.900,00 $ COP
+    Price: 148.900,00 $ COP
   - [CAFE CON VINO / 39](https://shopcreativita.com/products/adidas-dragon-dama-tenis-retro-urbano?variant=43356905504835)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0693/1533/0115/files/8649758c-29c8-42c9-8604-60738254b148.jpg?v=1783186993
-    Price: 159.900,00 $ COP
+    Price: 148.900,00 $ COP
   - [CAFE CON VINO / 40](https://shopcreativita.com/products/adidas-dragon-dama-tenis-retro-urbano?variant=43356905537603)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0693/1533/0115/files/8649758c-29c8-42c9-8604-60738254b148.jpg?v=1783186993
-    Price: 159.900,00 $ COP
+    Price: 148.900,00 $ COP
   - [NEGRO CON PRINT / 35](https://shopcreativita.com/products/adidas-dragon-dama-tenis-retro-urbano?variant=43356905570371)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0693/1533/0115/files/c8cc66d4-37a3-4803-b0d2-ca2239214d72_50e62f1e-724a-408b-86d5-fd8c35040a31.jpg?v=1783187056
-    Price: 159.900,00 $ COP
+    Price: 148.900,00 $ COP
   - [NEGRO CON PRINT / 36](https://shopcreativita.com/products/adidas-dragon-dama-tenis-retro-urbano?variant=43356905603139)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0693/1533/0115/files/c8cc66d4-37a3-4803-b0d2-ca2239214d72_50e62f1e-724a-408b-86d5-fd8c35040a31.jpg?v=1783187056
-    Price: 159.900,00 $ COP
+    Price: 148.900,00 $ COP
   - [NEGRO CON PRINT / 37](https://shopcreativita.com/products/adidas-dragon-dama-tenis-retro-urbano?variant=43356905635907)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0693/1533/0115/files/c8cc66d4-37a3-4803-b0d2-ca2239214d72_50e62f1e-724a-408b-86d5-fd8c35040a31.jpg?v=1783187056
-    Price: 159.900,00 $ COP
+    Price: 148.900,00 $ COP
   - [NEGRO CON PRINT / 38](https://shopcreativita.com/products/adidas-dragon-dama-tenis-retro-urbano?variant=43356905668675)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0693/1533/0115/files/c8cc66d4-37a3-4803-b0d2-ca2239214d72_50e62f1e-724a-408b-86d5-fd8c35040a31.jpg?v=1783187056
-    Price: 159.900,00 $ COP
+    Price: 148.900,00 $ COP
   - [NEGRO CON PRINT / 39](https://shopcreativita.com/products/adidas-dragon-dama-tenis-retro-urbano?variant=43356905701443)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0693/1533/0115/files/c8cc66d4-37a3-4803-b0d2-ca2239214d72_50e62f1e-724a-408b-86d5-fd8c35040a31.jpg?v=1783187056
-    Price: 159.900,00 $ COP
+    Price: 148.900,00 $ COP
   - [NEGRO CON PRINT / 40](https://shopcreativita.com/products/adidas-dragon-dama-tenis-retro-urbano?variant=43356905734211)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0693/1533/0115/files/c8cc66d4-37a3-4803-b0d2-ca2239214d72_50e62f1e-724a-408b-86d5-fd8c35040a31.jpg?v=1783187056
-    Price: 159.900,00 $ COP
+    Price: 148.900,00 $ COP
   - [GRIS CON BLANCO / 35](https://shopcreativita.com/products/adidas-dragon-dama-tenis-retro-urbano?variant=43356905766979)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0693/1533/0115/files/a977887f-66a4-437e-9af6-157288ecff83_3a43d191-2750-41e9-9079-6295c0820494.jpg?v=1783187076
-    Price: 159.900,00 $ COP
+    Price: 148.900,00 $ COP
   - [GRIS CON BLANCO / 36](https://shopcreativita.com/products/adidas-dragon-dama-tenis-retro-urbano?variant=43356905799747)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0693/1533/0115/files/a977887f-66a4-437e-9af6-157288ecff83_3a43d191-2750-41e9-9079-6295c0820494.jpg?v=1783187076
-    Price: 159.900,00 $ COP
+    Price: 148.900,00 $ COP
   - [GRIS CON BLANCO / 37](https://shopcreativita.com/products/adidas-dragon-dama-tenis-retro-urbano?variant=43356905832515)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0693/1533/0115/files/a977887f-66a4-437e-9af6-157288ecff83_3a43d191-2750-41e9-9079-6295c0820494.jpg?v=1783187076
-    Price: 159.900,00 $ COP
+    Price: 148.900,00 $ COP
   - [GRIS CON BLANCO / 38](https://shopcreativita.com/products/adidas-dragon-dama-tenis-retro-urbano?variant=43356905865283)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0693/1533/0115/files/a977887f-66a4-437e-9af6-157288ecff83_3a43d191-2750-41e9-9079-6295c0820494.jpg?v=1783187076
-    Price: 159.900,00 $ COP
+    Price: 148.900,00 $ COP
   - [GRIS CON BLANCO / 39](https://shopcreativita.com/products/adidas-dragon-dama-tenis-retro-urbano?variant=43356905898051)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0693/1533/0115/files/a977887f-66a4-437e-9af6-157288ecff83_3a43d191-2750-41e9-9079-6295c0820494.jpg?v=1783187076
-    Price: 159.900,00 $ COP
+    Price: 148.900,00 $ COP
   - [GRIS CON BLANCO / 40](https://shopcreativita.com/products/adidas-dragon-dama-tenis-retro-urbano?variant=43356905930819)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0693/1533/0115/files/a977887f-66a4-437e-9af6-157288ecff83_3a43d191-2750-41e9-9079-6295c0820494.jpg?v=1783187076
-    Price: 159.900,00 $ COP
+    Price: 148.900,00 $ COP
   - [BLANCO CON CAFE / 35](https://shopcreativita.com/products/adidas-dragon-dama-tenis-retro-urbano?variant=43356905963587)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0693/1533/0115/files/productMastershop_1717390c-0349-4500-9159-71cf166ef85e.jpg?v=1785472438
-    Price: 159.900,00 $ COP
+    Price: 148.900,00 $ COP
   - [BLANCO CON CAFE / 36](https://shopcreativita.com/products/adidas-dragon-dama-tenis-retro-urbano?variant=43356905996355)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0693/1533/0115/files/productMastershop_1717390c-0349-4500-9159-71cf166ef85e.jpg?v=1785472438
-    Price: 159.900,00 $ COP
+    Price: 148.900,00 $ COP
   - [BLANCO CON CAFE / 37](https://shopcreativita.com/products/adidas-dragon-dama-tenis-retro-urbano?variant=43356906029123)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0693/1533/0115/files/productMastershop_1717390c-0349-4500-9159-71cf166ef85e.jpg?v=1785472438
-    Price: 159.900,00 $ COP
+    Price: 148.900,00 $ COP
   - [BLANCO CON CAFE / 38](https://shopcreativita.com/products/adidas-dragon-dama-tenis-retro-urbano?variant=43356906061891)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0693/1533/0115/files/productMastershop_1717390c-0349-4500-9159-71cf166ef85e.jpg?v=1785472438
-    Price: 159.900,00 $ COP
+    Price: 148.900,00 $ COP
   - [BLANCO CON CAFE / 39](https://shopcreativita.com/products/adidas-dragon-dama-tenis-retro-urbano?variant=43356906094659)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0693/1533/0115/files/productMastershop_1717390c-0349-4500-9159-71cf166ef85e.jpg?v=1785472438
-    Price: 159.900,00 $ COP
+    Price: 148.900,00 $ COP
   - [BLANCO CON CAFE / 40](https://shopcreativita.com/products/adidas-dragon-dama-tenis-retro-urbano?variant=43356906127427)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0693/1533/0115/files/productMastershop_1717390c-0349-4500-9159-71cf166ef85e.jpg?v=1785472438
-    Price: 159.900,00 $ COP
+    Price: 148.900,00 $ COP
 - [Adidas Country Y30 Unisex | Tenis Retro Urbano – Creativita](https://shopcreativita.com/products/adidas-country-y30-unisex-tenis-retro-urbano): Tenis Adidas Country Y30 unisex. Diseño retro clásico, suela antideslizante. Colores: Azul, Verde, Blanco/Negro. Tallas 35-43. Envío Colombia.
-  Updated: 2026-09-11T15:12:45Z
+  Updated: 2026-12-17T07:44:07Z
   Vendor: Creativita Shop
   Product Type: Calzado
   Availability: Available
@@ -1370,7 +1370,7 @@
     Image: https://cdn.shopify.com/s/files/1/0693/1533/0115/files/productImage-1757001742105_7bc8c465-90a7-40a7-9153-b78de190828f.jpg?v=1783182817
     Price: 144.900,00 $ COP
 - [Adidas Samba Unisex + Caja | Tenis Clásico Urbano – Creativita](https://shopcreativita.com/products/adidas-samba-unisex-tenis-clasico-urbano-caja): Tenis Adidas Samba unisex. Cuero granulado, gamuza, suela Cupsole goma, mediasuela caramel. Blanco y Negro. Tallas 35-43. Incluye caja. Envío Colombia.
-  Updated: 2026-09-11T15:16:47Z
+  Updated: 2026-12-17T07:44:07Z
   Vendor: Creativita Shop
   Product Type: Calzado
   Availability: Available
@@ -1378,77 +1378,77 @@
   - [Blanco / 35](https://shopcreativita.com/products/adidas-samba-unisex-tenis-clasico-urbano-caja?variant=43356925788227)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0693/1533/0115/files/productMastershop_977e9955-d159-4b07-a155-63dd53f3229f.jpg?v=1785472439
-    Price: 149.900,00 $ COP
+    Price: 129.900,00 $ COP
   - [Blanco / 36](https://shopcreativita.com/products/adidas-samba-unisex-tenis-clasico-urbano-caja?variant=43356925820995)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0693/1533/0115/files/productMastershop_977e9955-d159-4b07-a155-63dd53f3229f.jpg?v=1785472439
-    Price: 149.900,00 $ COP
+    Price: 129.900,00 $ COP
   - [Blanco / 37](https://shopcreativita.com/products/adidas-samba-unisex-tenis-clasico-urbano-caja?variant=43356925853763)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0693/1533/0115/files/productMastershop_977e9955-d159-4b07-a155-63dd53f3229f.jpg?v=1785472439
-    Price: 149.900,00 $ COP
+    Price: 129.900,00 $ COP
   - [Blanco / 38](https://shopcreativita.com/products/adidas-samba-unisex-tenis-clasico-urbano-caja?variant=43356925886531)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0693/1533/0115/files/productMastershop_977e9955-d159-4b07-a155-63dd53f3229f.jpg?v=1785472439
-    Price: 149.900,00 $ COP
+    Price: 129.900,00 $ COP
   - [Blanco / 39](https://shopcreativita.com/products/adidas-samba-unisex-tenis-clasico-urbano-caja?variant=43356925919299)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0693/1533/0115/files/productMastershop_977e9955-d159-4b07-a155-63dd53f3229f.jpg?v=1785472439
-    Price: 149.900,00 $ COP
+    Price: 129.900,00 $ COP
   - [Blanco / 40](https://shopcreativita.com/products/adidas-samba-unisex-tenis-clasico-urbano-caja?variant=43356925952067)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0693/1533/0115/files/productMastershop_977e9955-d159-4b07-a155-63dd53f3229f.jpg?v=1785472439
-    Price: 149.900,00 $ COP
+    Price: 129.900,00 $ COP
   - [Blanco / 41](https://shopcreativita.com/products/adidas-samba-unisex-tenis-clasico-urbano-caja?variant=43356925984835)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0693/1533/0115/files/productMastershop_977e9955-d159-4b07-a155-63dd53f3229f.jpg?v=1785472439
-    Price: 149.900,00 $ COP
+    Price: 129.900,00 $ COP
   - [Blanco / 42](https://shopcreativita.com/products/adidas-samba-unisex-tenis-clasico-urbano-caja?variant=43356926017603)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0693/1533/0115/files/productMastershop_977e9955-d159-4b07-a155-63dd53f3229f.jpg?v=1785472439
-    Price: 149.900,00 $ COP
+    Price: 129.900,00 $ COP
   - [Blanco / 43](https://shopcreativita.com/products/adidas-samba-unisex-tenis-clasico-urbano-caja?variant=43356926050371)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0693/1533/0115/files/productMastershop_977e9955-d159-4b07-a155-63dd53f3229f.jpg?v=1785472439
-    Price: 149.900,00 $ COP
+    Price: 129.900,00 $ COP
   - [Negro / 35](https://shopcreativita.com/products/adidas-samba-unisex-tenis-clasico-urbano-caja?variant=43356926083139)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0693/1533/0115/files/Gemini_Generated_Image_ce8h7yce8h7yce8h_1_eda72dc8-6a6c-4571-83e8-5ca16fedab09.png?v=1784479458
-    Price: 149.900,00 $ COP
+    Price: 129.900,00 $ COP
   - [Negro / 36](https://shopcreativita.com/products/adidas-samba-unisex-tenis-clasico-urbano-caja?variant=43356926115907)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0693/1533/0115/files/Gemini_Generated_Image_ce8h7yce8h7yce8h_1_eda72dc8-6a6c-4571-83e8-5ca16fedab09.png?v=1784479458
-    Price: 149.900,00 $ COP
+    Price: 129.900,00 $ COP
   - [Negro / 37](https://shopcreativita.com/products/adidas-samba-unisex-tenis-clasico-urbano-caja?variant=43356926148675)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0693/1533/0115/files/Gemini_Generated_Image_ce8h7yce8h7yce8h_1_eda72dc8-6a6c-4571-83e8-5ca16fedab09.png?v=1784479458
-    Price: 149.900,00 $ COP
+    Price: 129.900,00 $ COP
   - [Negro / 38](https://shopcreativita.com/products/adidas-samba-unisex-tenis-clasico-urbano-caja?variant=43356926181443)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0693/1533/0115/files/Gemini_Generated_Image_ce8h7yce8h7yce8h_1_eda72dc8-6a6c-4571-83e8-5ca16fedab09.png?v=1784479458
-    Price: 149.900,00 $ COP
+    Price: 129.900,00 $ COP
   - [Negro / 39](https://shopcreativita.com/products/adidas-samba-unisex-tenis-clasico-urbano-caja?variant=43356926214211)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0693/1533/0115/files/Gemini_Generated_Image_ce8h7yce8h7yce8h_1_eda72dc8-6a6c-4571-83e8-5ca16fedab09.png?v=1784479458
-    Price: 149.900,00 $ COP
+    Price: 129.900,00 $ COP
   - [Negro / 40](https://shopcreativita.com/products/adidas-samba-unisex-tenis-clasico-urbano-caja?variant=43356926246979)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0693/1533/0115/files/Gemini_Generated_Image_ce8h7yce8h7yce8h_1_eda72dc8-6a6c-4571-83e8-5ca16fedab09.png?v=1784479458
-    Price: 149.900,00 $ COP
+    Price: 129.900,00 $ COP
   - [Negro / 41](https://shopcreativita.com/products/adidas-samba-unisex-tenis-clasico-urbano-caja?variant=43356926279747)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0693/1533/0115/files/Gemini_Generated_Image_ce8h7yce8h7yce8h_1_eda72dc8-6a6c-4571-83e8-5ca16fedab09.png?v=1784479458
-    Price: 149.900,00 $ COP
+    Price: 129.900,00 $ COP
   - [Negro / 42](https://shopcreativita.com/products/adidas-samba-unisex-tenis-clasico-urbano-caja?variant=43356926312515)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0693/1533/0115/files/Gemini_Generated_Image_ce8h7yce8h7yce8h_1_eda72dc8-6a6c-4571-83e8-5ca16fedab09.png?v=1784479458
-    Price: 149.900,00 $ COP
+    Price: 129.900,00 $ COP
   - [Negro / 43](https://shopcreativita.com/products/adidas-samba-unisex-tenis-clasico-urbano-caja?variant=43356926345283)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0693/1533/0115/files/Gemini_Generated_Image_ce8h7yce8h7yce8h_1_eda72dc8-6a6c-4571-83e8-5ca16fedab09.png?v=1784479458
-    Price: 149.900,00 $ COP
+    Price: 129.900,00 $ COP
 - [Adidas SL 72 Retro Dama | Tenis Vintage Urbano – Creativita](https://shopcreativita.com/products/adidas-sl-72-retro-dama-tenis-vintage-urbano): Tenis Adidas SL 72 Retro para dama. Diseño vintage, suela antideslizante, tallas 35-40. Colores café, negro, gris. Envío Colombia.
-  Updated: 2026-12-08T06:18:51Z
+  Updated: 2026-12-17T07:44:08Z
   Vendor: Creativita Shop
   Product Type: Calzado
   Availability: Available
@@ -1550,7 +1550,7 @@
     Image: https://cdn.shopify.com/s/files/1/0693/1533/0115/files/4a69318a-1179-4a08-a03b-c46da6fc1821_aa33022d-b72e-4d57-bcae-eb770f3d382a.jpg?v=1784492341
     Price: 149.900,00 $ COP
 - [Adidas Y45 Dama | Tenis Retro Urbano Vintage – Creativita](https://shopcreativita.com/products/adidas-y45-dama): Adidas Y45 Dama: diseño retro, interior acolchado, suela goma vintage. Colores Talco. Tallas 35-40. Envío gratis a toda Colombia.
-  Updated: 2026-12-08T06:18:52Z
+  Updated: 2026-12-17T07:44:08Z
   Vendor: Creativita Shop
   Product Type: Calzado
   Availability: Available
@@ -1652,14 +1652,14 @@
     Image: https://cdn.shopify.com/s/files/1/0693/1533/0115/files/productImage-1769199401418_76c94b32-383c-4672-bdec-bedc1a7127b0.jpg?v=1784491943
     Price: 139.900,00 $ COP
 - [Medias Adidas Originals | Media Pantorrilla – Creativita](https://shopcreativita.com/products/medias-adidas-originals-media-pantorrilla): Medias Adidas Originals a media pantorrilla. Tejido premium, puño elástico, diseño blanco clásico con tres rayas. Complemento ideal para tus tenis.
-  Updated: 2026-09-11T15:30:59Z
+  Updated: 2026-12-17T07:44:08Z
   Vendor: Creativita Shop
   Product Type: Ropa y Accesorios
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0693/1533/0115/files/productMastershop_c9d2a117-423d-4dfe-8348-d50cb225ced1.jpg?v=1785472440
   Price: 15.000,00 $ COP
 - [Adidas Run Falcon 721 Unisex | Tenis Running Ligero – Creativita](https://shopcreativita.com/products/adidas-run-falcon-721-unisex-tenis-running): Tenis Adidas Run Falcon 721 unisex. Malla transpirable, suela PVC bicolor, plantilla microporosa. 4 colores. Tallas 35-40. Envío Colombia.
-  Updated: 2026-09-11T15:36:32Z
+  Updated: 2026-12-17T07:44:09Z
   Vendor: Creativita Shop
   Product Type: Calzado
   Availability: Available
@@ -1761,7 +1761,7 @@
     Image: https://cdn.shopify.com/s/files/1/0693/1533/0115/files/productImage-1750268258368.jpg?v=1785085343
     Price: 139.900,00 $ COP
 - [Adidas Nova Flow Dama | Tenis Deportivo Suela Alta – Creativita](https://shopcreativita.com/products/adidas-nova-flow-dama-tenis-suela-alta): Tenis Adidas Nova Flow dama. Suela alta ultraligera, interior acolchado, diseño moderno. 4 colores. Tallas 35-40. Envío rápido Colombia.
-  Updated: 2026-12-08T06:18:52Z
+  Updated: 2026-12-17T07:44:09Z
   Vendor: Creativita Shop
   Product Type: Calzado
   Availability: Available
@@ -1769,101 +1769,101 @@
   - [BLANCO / 35](https://shopcreativita.com/products/adidas-nova-flow-dama-tenis-suela-alta?variant=43356962226243)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0693/1533/0115/files/314249e4-b1c5-45b3-bac9-93dd7855a60a.jpg?v=1783183305
-    Price: 159.900,00 $ COP
+    Price: 149.900,00 $ COP
   - [BLANCO / 36](https://shopcreativita.com/products/adidas-nova-flow-dama-tenis-suela-alta?variant=43356962259011)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0693/1533/0115/files/314249e4-b1c5-45b3-bac9-93dd7855a60a.jpg?v=1783183305
-    Price: 159.900,00 $ COP
+    Price: 149.900,00 $ COP
   - [BLANCO / 37](https://shopcreativita.com/products/adidas-nova-flow-dama-tenis-suela-alta?variant=43356962291779)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0693/1533/0115/files/314249e4-b1c5-45b3-bac9-93dd7855a60a.jpg?v=1783183305
-    Price: 159.900,00 $ COP
+    Price: 149.900,00 $ COP
   - [BLANCO / 38](https://shopcreativita.com/products/adidas-nova-flow-dama-tenis-suela-alta?variant=43356962324547)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0693/1533/0115/files/314249e4-b1c5-45b3-bac9-93dd7855a60a.jpg?v=1783183305
-    Price: 159.900,00 $ COP
+    Price: 149.900,00 $ COP
   - [BLANCO / 39](https://shopcreativita.com/products/adidas-nova-flow-dama-tenis-suela-alta?variant=43356962357315)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0693/1533/0115/files/314249e4-b1c5-45b3-bac9-93dd7855a60a.jpg?v=1783183305
-    Price: 159.900,00 $ COP
+    Price: 149.900,00 $ COP
   - [BLANCO / 40](https://shopcreativita.com/products/adidas-nova-flow-dama-tenis-suela-alta?variant=43356962390083)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0693/1533/0115/files/314249e4-b1c5-45b3-bac9-93dd7855a60a.jpg?v=1783183305
-    Price: 159.900,00 $ COP
+    Price: 149.900,00 $ COP
   - [NEGRO / 35](https://shopcreativita.com/products/adidas-nova-flow-dama-tenis-suela-alta?variant=43356962422851)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0693/1533/0115/files/productMastershop_efa7b2c7-9b4f-4f7e-9a2d-25d0abd50713.jpg?v=1785472441
-    Price: 159.900,00 $ COP
+    Price: 149.900,00 $ COP
   - [NEGRO / 36](https://shopcreativita.com/products/adidas-nova-flow-dama-tenis-suela-alta?variant=43356962455619)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0693/1533/0115/files/productMastershop_efa7b2c7-9b4f-4f7e-9a2d-25d0abd50713.jpg?v=1785472441
-    Price: 159.900,00 $ COP
+    Price: 149.900,00 $ COP
   - [NEGRO / 37](https://shopcreativita.com/products/adidas-nova-flow-dama-tenis-suela-alta?variant=43356962488387)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0693/1533/0115/files/productMastershop_efa7b2c7-9b4f-4f7e-9a2d-25d0abd50713.jpg?v=1785472441
-    Price: 159.900,00 $ COP
+    Price: 149.900,00 $ COP
   - [NEGRO / 38](https://shopcreativita.com/products/adidas-nova-flow-dama-tenis-suela-alta?variant=43356962521155)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0693/1533/0115/files/productMastershop_efa7b2c7-9b4f-4f7e-9a2d-25d0abd50713.jpg?v=1785472441
-    Price: 159.900,00 $ COP
+    Price: 149.900,00 $ COP
   - [NEGRO / 39](https://shopcreativita.com/products/adidas-nova-flow-dama-tenis-suela-alta?variant=43356962553923)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0693/1533/0115/files/productMastershop_efa7b2c7-9b4f-4f7e-9a2d-25d0abd50713.jpg?v=1785472441
-    Price: 159.900,00 $ COP
+    Price: 149.900,00 $ COP
   - [NEGRO / 40](https://shopcreativita.com/products/adidas-nova-flow-dama-tenis-suela-alta?variant=43356962586691)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0693/1533/0115/files/productMastershop_efa7b2c7-9b4f-4f7e-9a2d-25d0abd50713.jpg?v=1785472441
-    Price: 159.900,00 $ COP
+    Price: 149.900,00 $ COP
   - [GRIS / 35](https://shopcreativita.com/products/adidas-nova-flow-dama-tenis-suela-alta?variant=43356962619459)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0693/1533/0115/files/413f2298-82ca-4d2a-9755-3f70a1978e59_3758fda6-f693-4a65-8d8e-aa3e62b7fb1a.jpg?v=1783183336
-    Price: 159.900,00 $ COP
+    Price: 149.900,00 $ COP
   - [GRIS / 36](https://shopcreativita.com/products/adidas-nova-flow-dama-tenis-suela-alta?variant=43356962652227)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0693/1533/0115/files/413f2298-82ca-4d2a-9755-3f70a1978e59_3758fda6-f693-4a65-8d8e-aa3e62b7fb1a.jpg?v=1783183336
-    Price: 159.900,00 $ COP
+    Price: 149.900,00 $ COP
   - [GRIS / 37](https://shopcreativita.com/products/adidas-nova-flow-dama-tenis-suela-alta?variant=43356962684995)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0693/1533/0115/files/413f2298-82ca-4d2a-9755-3f70a1978e59_3758fda6-f693-4a65-8d8e-aa3e62b7fb1a.jpg?v=1783183336
-    Price: 159.900,00 $ COP
+    Price: 149.900,00 $ COP
   - [GRIS / 38](https://shopcreativita.com/products/adidas-nova-flow-dama-tenis-suela-alta?variant=43356962717763)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0693/1533/0115/files/413f2298-82ca-4d2a-9755-3f70a1978e59_3758fda6-f693-4a65-8d8e-aa3e62b7fb1a.jpg?v=1783183336
-    Price: 159.900,00 $ COP
+    Price: 149.900,00 $ COP
   - [GRIS / 39](https://shopcreativita.com/products/adidas-nova-flow-dama-tenis-suela-alta?variant=43356962750531)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0693/1533/0115/files/413f2298-82ca-4d2a-9755-3f70a1978e59_3758fda6-f693-4a65-8d8e-aa3e62b7fb1a.jpg?v=1783183336
-    Price: 159.900,00 $ COP
+    Price: 149.900,00 $ COP
   - [GRIS / 40](https://shopcreativita.com/products/adidas-nova-flow-dama-tenis-suela-alta?variant=43356962783299)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0693/1533/0115/files/413f2298-82ca-4d2a-9755-3f70a1978e59_3758fda6-f693-4a65-8d8e-aa3e62b7fb1a.jpg?v=1783183336
-    Price: 159.900,00 $ COP
+    Price: 149.900,00 $ COP
   - [AZUL / 35](https://shopcreativita.com/products/adidas-nova-flow-dama-tenis-suela-alta?variant=43356962816067)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0693/1533/0115/files/b732052b-4174-4ea3-92c2-4c2fa83eebd5_7340d25d-3625-4390-97b4-1815975f36fe.jpg?v=1783183383
-    Price: 159.900,00 $ COP
+    Price: 149.900,00 $ COP
   - [AZUL / 36](https://shopcreativita.com/products/adidas-nova-flow-dama-tenis-suela-alta?variant=43356962848835)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0693/1533/0115/files/b732052b-4174-4ea3-92c2-4c2fa83eebd5_7340d25d-3625-4390-97b4-1815975f36fe.jpg?v=1783183383
-    Price: 159.900,00 $ COP
+    Price: 149.900,00 $ COP
   - [AZUL / 37](https://shopcreativita.com/products/adidas-nova-flow-dama-tenis-suela-alta?variant=43356962881603)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0693/1533/0115/files/b732052b-4174-4ea3-92c2-4c2fa83eebd5_7340d25d-3625-4390-97b4-1815975f36fe.jpg?v=1783183383
-    Price: 159.900,00 $ COP
+    Price: 149.900,00 $ COP
   - [AZUL / 38](https://shopcreativita.com/products/adidas-nova-flow-dama-tenis-suela-alta?variant=43356962914371)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0693/1533/0115/files/b732052b-4174-4ea3-92c2-4c2fa83eebd5_7340d25d-3625-4390-97b4-1815975f36fe.jpg?v=1783183383
-    Price: 159.900,00 $ COP
+    Price: 149.900,00 $ COP
   - [AZUL / 39](https://shopcreativita.com/products/adidas-nova-flow-dama-tenis-suela-alta?variant=43356962947139)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0693/1533/0115/files/b732052b-4174-4ea3-92c2-4c2fa83eebd5_7340d25d-3625-4390-97b4-1815975f36fe.jpg?v=1783183383
-    Price: 159.900,00 $ COP
+    Price: 149.900,00 $ COP
   - [AZUL / 40](https://shopcreativita.com/products/adidas-nova-flow-dama-tenis-suela-alta?variant=43356962979907)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0693/1533/0115/files/b732052b-4174-4ea3-92c2-4c2fa83eebd5_7340d25d-3625-4390-97b4-1815975f36fe.jpg?v=1783183383
-    Price: 159.900,00 $ COP
+    Price: 149.900,00 $ COP
 - [Mafalda Adidas Retro Dama | Calzado Vintage Mary Jane – Creativita](https://shopcreativita.com/products/mafalda-adidas-retro-dama-calzado-vintage-mary-jane): Mafalda Adidas Retro dama estilo Mary Jane. Cuero premium, correa ajustable, suela antideslizante. 5 colores. Tallas 35-40. Envío Colombia.
-  Updated: 2026-12-08T06:18:52Z
+  Updated: 2026-12-17T07:44:09Z
   Vendor: Creativita Shop
   Product Type: Calzado
   Availability: Available
@@ -1989,7 +1989,7 @@
     Image: https://cdn.shopify.com/s/files/1/0693/1533/0115/files/productImage-1770829637103.jpg?v=1782925546
     Price: 129.900,00 $ COP
 - [Adidas Japan Unisex + Caja | Tenis Retro Minimalista – Creativita](https://shopcreativita.com/products/adidas-japan-unisex-caja-tenis-retro-minimalista): Tenis Adidas Japan unisex con caja. Silueta minimalista retro, suela durable. Colores: Café, Blanco Gris, Blanco Beige. Tallas 37-43. Envío Colombia.
-  Updated: 2026-09-11T15:50:27Z
+  Updated: 2026-12-17T07:44:10Z
   Vendor: Creativita Shop
   Product Type: Calzado
   Availability: Available
@@ -2079,7 +2079,7 @@
     Image: https://cdn.shopify.com/s/files/1/0693/1533/0115/files/productImage-1774908167036_c505a614-cd26-40cb-9713-8703a0948bbc.jpg?v=1782673110
     Price: 149.900,00 $ COP
 - [Baleta Adidas Dama | Calzado Urbano Ligero – Creativita](https://shopcreativita.com/products/baleta-adidas-dama-calzado-urbano-ligero): Baleta Adidas dama. Diseño minimalista, interior acolchado, suela antideslizante. Colores: Rojo, Blanco Negro, Negro Blanco. Tallas 35-40. Envío Colombia.
-  Updated: 2026-12-08T06:18:53Z
+  Updated: 2026-12-17T07:44:10Z
   Vendor: Creativita Shop
   Product Type: Calzado
   Availability: Available
@@ -2087,77 +2087,77 @@
   - [ROJO / 35](https://shopcreativita.com/products/baleta-adidas-dama-calzado-urbano-ligero?variant=43356974940227)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0693/1533/0115/files/productImage-1771967146436_71049cdd-d3a2-4b6e-8086-e9a4dc1ca164.jpg?v=1784514801
-    Price: 139.900,00 $ COP
+    Price: 119.900,00 $ COP
   - [ROJO / 36](https://shopcreativita.com/products/baleta-adidas-dama-calzado-urbano-ligero?variant=43356974972995)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0693/1533/0115/files/productImage-1771967146436_71049cdd-d3a2-4b6e-8086-e9a4dc1ca164.jpg?v=1784514801
-    Price: 139.900,00 $ COP
+    Price: 119.900,00 $ COP
   - [ROJO / 37](https://shopcreativita.com/products/baleta-adidas-dama-calzado-urbano-ligero?variant=43356975005763)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0693/1533/0115/files/productImage-1771967146436_71049cdd-d3a2-4b6e-8086-e9a4dc1ca164.jpg?v=1784514801
-    Price: 139.900,00 $ COP
+    Price: 119.900,00 $ COP
   - [ROJO / 38](https://shopcreativita.com/products/baleta-adidas-dama-calzado-urbano-ligero?variant=43356975038531)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0693/1533/0115/files/productImage-1771967146436_71049cdd-d3a2-4b6e-8086-e9a4dc1ca164.jpg?v=1784514801
-    Price: 139.900,00 $ COP
+    Price: 119.900,00 $ COP
   - [ROJO / 39](https://shopcreativita.com/products/baleta-adidas-dama-calzado-urbano-ligero?variant=43356975071299)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0693/1533/0115/files/productImage-1771967146436_71049cdd-d3a2-4b6e-8086-e9a4dc1ca164.jpg?v=1784514801
-    Price: 139.900,00 $ COP
+    Price: 119.900,00 $ COP
   - [ROJO / 40](https://shopcreativita.com/products/baleta-adidas-dama-calzado-urbano-ligero?variant=43356975104067)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0693/1533/0115/files/productImage-1771967146436_71049cdd-d3a2-4b6e-8086-e9a4dc1ca164.jpg?v=1784514801
-    Price: 139.900,00 $ COP
+    Price: 119.900,00 $ COP
   - [BLANCO CON NEGRO / 35](https://shopcreativita.com/products/baleta-adidas-dama-calzado-urbano-ligero?variant=43356975136835)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0693/1533/0115/files/productImage-1771967144188_68af22f7-ffaa-467f-94e4-d38087ef540b.jpg?v=1783264848
-    Price: 139.900,00 $ COP
+    Price: 119.900,00 $ COP
   - [BLANCO CON NEGRO / 36](https://shopcreativita.com/products/baleta-adidas-dama-calzado-urbano-ligero?variant=43356975169603)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0693/1533/0115/files/productImage-1771967144188_68af22f7-ffaa-467f-94e4-d38087ef540b.jpg?v=1783264848
-    Price: 139.900,00 $ COP
+    Price: 119.900,00 $ COP
   - [BLANCO CON NEGRO / 37](https://shopcreativita.com/products/baleta-adidas-dama-calzado-urbano-ligero?variant=43356975202371)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0693/1533/0115/files/productImage-1771967144188_68af22f7-ffaa-467f-94e4-d38087ef540b.jpg?v=1783264848
-    Price: 139.900,00 $ COP
+    Price: 119.900,00 $ COP
   - [BLANCO CON NEGRO / 38](https://shopcreativita.com/products/baleta-adidas-dama-calzado-urbano-ligero?variant=43356975235139)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0693/1533/0115/files/productImage-1771967144188_68af22f7-ffaa-467f-94e4-d38087ef540b.jpg?v=1783264848
-    Price: 139.900,00 $ COP
+    Price: 119.900,00 $ COP
   - [BLANCO CON NEGRO / 39](https://shopcreativita.com/products/baleta-adidas-dama-calzado-urbano-ligero?variant=43356975267907)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0693/1533/0115/files/productImage-1771967144188_68af22f7-ffaa-467f-94e4-d38087ef540b.jpg?v=1783264848
-    Price: 139.900,00 $ COP
+    Price: 119.900,00 $ COP
   - [BLANCO CON NEGRO / 40](https://shopcreativita.com/products/baleta-adidas-dama-calzado-urbano-ligero?variant=43356975300675)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0693/1533/0115/files/productImage-1771967144188_68af22f7-ffaa-467f-94e4-d38087ef540b.jpg?v=1783264848
-    Price: 139.900,00 $ COP
+    Price: 119.900,00 $ COP
   - [NEGRO CON BLANCO / 35](https://shopcreativita.com/products/baleta-adidas-dama-calzado-urbano-ligero?variant=43356975333443)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0693/1533/0115/files/productImage-1771967143581_23f8b2c5-fa68-41dd-b6a9-9caf26180094.jpg?v=1783264867
-    Price: 139.900,00 $ COP
+    Price: 119.900,00 $ COP
   - [NEGRO CON BLANCO / 36](https://shopcreativita.com/products/baleta-adidas-dama-calzado-urbano-ligero?variant=43356975366211)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0693/1533/0115/files/productImage-1771967143581_23f8b2c5-fa68-41dd-b6a9-9caf26180094.jpg?v=1783264867
-    Price: 139.900,00 $ COP
+    Price: 119.900,00 $ COP
   - [NEGRO CON BLANCO / 37](https://shopcreativita.com/products/baleta-adidas-dama-calzado-urbano-ligero?variant=43356975398979)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0693/1533/0115/files/productImage-1771967143581_23f8b2c5-fa68-41dd-b6a9-9caf26180094.jpg?v=1783264867
-    Price: 139.900,00 $ COP
+    Price: 119.900,00 $ COP
   - [NEGRO CON BLANCO / 38](https://shopcreativita.com/products/baleta-adidas-dama-calzado-urbano-ligero?variant=43356975431747)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0693/1533/0115/files/productImage-1771967143581_23f8b2c5-fa68-41dd-b6a9-9caf26180094.jpg?v=1783264867
-    Price: 139.900,00 $ COP
+    Price: 119.900,00 $ COP
   - [NEGRO CON BLANCO / 39](https://shopcreativita.com/products/baleta-adidas-dama-calzado-urbano-ligero?variant=43356975464515)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0693/1533/0115/files/productImage-1771967143581_23f8b2c5-fa68-41dd-b6a9-9caf26180094.jpg?v=1783264867
-    Price: 139.900,00 $ COP
+    Price: 119.900,00 $ COP
   - [NEGRO CON BLANCO / 40](https://shopcreativita.com/products/baleta-adidas-dama-calzado-urbano-ligero?variant=43356975497283)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0693/1533/0115/files/productImage-1771967143581_23f8b2c5-fa68-41dd-b6a9-9caf26180094.jpg?v=1783264867
-    Price: 139.900,00 $ COP
+    Price: 119.900,00 $ COP
 - [Adidas Cloud Dama | Tenis Deportivo Amortiguación Ligera – Creativita](https://shopcreativita.com/products/adidas-cloud-dama-tenis-deportivo-amortiguacion): Tenis Adidas Cloud dama. Amortiguación ligera, diseño vanguardista. Colores: Negro y Blanco. Tallas 35-40. Envío rápido a toda Colombia.
-  Updated: 2026-09-11T16:01:48Z
+  Updated: 2026-12-17T07:44:10Z
   Vendor: Creativita Shop
   Product Type: Calzado
   Availability: Available
@@ -2165,53 +2165,53 @@
   - [Negro / 35](https://shopcreativita.com/products/adidas-cloud-dama-tenis-deportivo-amortiguacion?variant=43356998369347)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0693/1533/0115/files/a8aea159-1837-41a4-9933-d95eb1e04345.jpg?v=1781715339
-    Price: 139.900,00 $ COP
+    Price: 149.900,00 $ COP
   - [Negro / 36](https://shopcreativita.com/products/adidas-cloud-dama-tenis-deportivo-amortiguacion?variant=43356998402115)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0693/1533/0115/files/a8aea159-1837-41a4-9933-d95eb1e04345.jpg?v=1781715339
-    Price: 139.900,00 $ COP
+    Price: 149.900,00 $ COP
   - [Negro / 37](https://shopcreativita.com/products/adidas-cloud-dama-tenis-deportivo-amortiguacion?variant=43356998434883)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0693/1533/0115/files/a8aea159-1837-41a4-9933-d95eb1e04345.jpg?v=1781715339
-    Price: 139.900,00 $ COP
+    Price: 149.900,00 $ COP
   - [Negro / 38](https://shopcreativita.com/products/adidas-cloud-dama-tenis-deportivo-amortiguacion?variant=43356998467651)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0693/1533/0115/files/a8aea159-1837-41a4-9933-d95eb1e04345.jpg?v=1781715339
-    Price: 139.900,00 $ COP
+    Price: 149.900,00 $ COP
   - [Negro / 39](https://shopcreativita.com/products/adidas-cloud-dama-tenis-deportivo-amortiguacion?variant=43356998500419)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0693/1533/0115/files/a8aea159-1837-41a4-9933-d95eb1e04345.jpg?v=1781715339
-    Price: 139.900,00 $ COP
+    Price: 149.900,00 $ COP
   - [Negro / 40](https://shopcreativita.com/products/adidas-cloud-dama-tenis-deportivo-amortiguacion?variant=43356998533187)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0693/1533/0115/files/a8aea159-1837-41a4-9933-d95eb1e04345.jpg?v=1781715339
-    Price: 139.900,00 $ COP
+    Price: 149.900,00 $ COP
   - [Blanco / 35](https://shopcreativita.com/products/adidas-cloud-dama-tenis-deportivo-amortiguacion?variant=43356998565955)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0693/1533/0115/files/productMastershop_2c7908b4-aaca-4119-98f8-631173ed1b14.jpg?v=1785472442
-    Price: 139.900,00 $ COP
+    Price: 149.900,00 $ COP
   - [Blanco / 36](https://shopcreativita.com/products/adidas-cloud-dama-tenis-deportivo-amortiguacion?variant=43356998598723)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0693/1533/0115/files/productMastershop_2c7908b4-aaca-4119-98f8-631173ed1b14.jpg?v=1785472442
-    Price: 139.900,00 $ COP
+    Price: 149.900,00 $ COP
   - [Blanco / 37](https://shopcreativita.com/products/adidas-cloud-dama-tenis-deportivo-amortiguacion?variant=43356998631491)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0693/1533/0115/files/productMastershop_2c7908b4-aaca-4119-98f8-631173ed1b14.jpg?v=1785472442
-    Price: 139.900,00 $ COP
+    Price: 149.900,00 $ COP
   - [Blanco / 38](https://shopcreativita.com/products/adidas-cloud-dama-tenis-deportivo-amortiguacion?variant=43356998664259)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0693/1533/0115/files/productMastershop_2c7908b4-aaca-4119-98f8-631173ed1b14.jpg?v=1785472442
-    Price: 139.900,00 $ COP
+    Price: 149.900,00 $ COP
   - [Blanco / 39](https://shopcreativita.com/products/adidas-cloud-dama-tenis-deportivo-amortiguacion?variant=43356998697027)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0693/1533/0115/files/productMastershop_2c7908b4-aaca-4119-98f8-631173ed1b14.jpg?v=1785472442
-    Price: 139.900,00 $ COP
+    Price: 149.900,00 $ COP
   - [Blanco / 40](https://shopcreativita.com/products/adidas-cloud-dama-tenis-deportivo-amortiguacion?variant=43356998729795)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0693/1533/0115/files/productMastershop_2c7908b4-aaca-4119-98f8-631173ed1b14.jpg?v=1785472442
-    Price: 139.900,00 $ COP
+    Price: 149.900,00 $ COP
 - [Adidas Star Dama | Tenis Urbano Juvenil Estampados – Creativita](https://shopcreativita.com/products/adidas-star-dama-tenis-urbano-estampados): Adidas Star Dama: diseño juvenil con figuras, interior acolchado, suela antideslizante. Tallas 35-40. Varios colores. Envío gratis a Colombia.
-  Updated: 2026-09-11T16:05:32Z
+  Updated: 2026-12-17T07:44:11Z
   Vendor: Creativita Shop
   Product Type: Calzado
   Availability: Available
@@ -2313,7 +2313,7 @@
     Image: https://cdn.shopify.com/s/files/1/0693/1533/0115/files/productImage-1768400775226.jpg?v=1781735354
     Price: 129.900,00 $ COP
 - [Adidas SL-72 Dama | Tenis Retro Urbano Streetwear – Creativita](https://shopcreativita.com/products/adidas-sl-72-dama-tenis-retro-urbano): Adidas SL-72 Dama: diseño retro urbano, silueta atemporal. Colores Negro, Plateado y Animal Print. Tallas 35-40. Suela de caucho ligera. Envío gratis.
-  Updated: 2026-09-11T16:10:53Z
+  Updated: 2026-12-17T07:44:11Z
   Vendor: Creativita Shop
   Product Type: Calzado
   Availability: Available
@@ -2391,7 +2391,7 @@
     Image: https://cdn.shopify.com/s/files/1/0693/1533/0115/files/bbe5a3b4-6a80-4683-9b4e-42347f399339.png?v=1781580262
     Price: 139.900,00 $ COP
 - [Vestido Largo Deportivo Adidas Dama | Licra Energy – Creativita](https://shopcreativita.com/products/vestido-largo-deportivo-adidas-dama-licra-energy): Vestido largo deportivo Adidas para dama en licra energy. Talla única 6-10, colores Blanco y Negro. Silueta ajustada, estilo urbano. Envío gratis Colombia.
-  Updated: 2026-09-11T16:18:41Z
+  Updated: 2026-12-17T07:44:11Z
   Vendor: Creativita Shop
   Product Type: Ropa Deportiva
   Availability: Available
@@ -2405,7 +2405,7 @@
     Image: https://cdn.shopify.com/s/files/1/0693/1533/0115/files/6539e0a6-6770-4314-a7a7-a59a6d236b40.jpg?v=1781579546
     Price: 118.900,00 $ COP
 - [Adidas Retro Urban | Tenis Chunky Unisex – Creativita](https://shopcreativita.com/products/adidas-retro-urban-unisex): Adidas Retro Urban unisex: diseño chunky retro, malla técnica transpirable, suela ergonómica. 5 colores, tallas 35-43. Envío gratis Colombia.
-  Updated: 2026-09-11T16:23:05Z
+  Updated: 2026-12-17T07:44:12Z
   Vendor: Creativita Shop
   Product Type: Calzado
   Availability: Available
@@ -2413,185 +2413,185 @@
   - [Blanco rojo / 35](https://shopcreativita.com/products/adidas-retro-urban-unisex?variant=43357020553283)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0693/1533/0115/files/cb8fcff9-1337-491a-9d98-118df2fec1f8.jpg?v=1781578402
-    Price: 142.900,00 $ COP
+    Price: 145.900,00 $ COP
   - [Blanco rojo / 36](https://shopcreativita.com/products/adidas-retro-urban-unisex?variant=43357020586051)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0693/1533/0115/files/cb8fcff9-1337-491a-9d98-118df2fec1f8.jpg?v=1781578402
-    Price: 142.900,00 $ COP
+    Price: 145.900,00 $ COP
   - [Blanco rojo / 37](https://shopcreativita.com/products/adidas-retro-urban-unisex?variant=43357020618819)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0693/1533/0115/files/cb8fcff9-1337-491a-9d98-118df2fec1f8.jpg?v=1781578402
-    Price: 142.900,00 $ COP
+    Price: 145.900,00 $ COP
   - [Blanco rojo / 38](https://shopcreativita.com/products/adidas-retro-urban-unisex?variant=43357020651587)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0693/1533/0115/files/cb8fcff9-1337-491a-9d98-118df2fec1f8.jpg?v=1781578402
-    Price: 142.900,00 $ COP
+    Price: 145.900,00 $ COP
   - [Blanco rojo / 39](https://shopcreativita.com/products/adidas-retro-urban-unisex?variant=43357020684355)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0693/1533/0115/files/cb8fcff9-1337-491a-9d98-118df2fec1f8.jpg?v=1781578402
-    Price: 142.900,00 $ COP
+    Price: 145.900,00 $ COP
   - [Blanco rojo / 40](https://shopcreativita.com/products/adidas-retro-urban-unisex?variant=43357020717123)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0693/1533/0115/files/cb8fcff9-1337-491a-9d98-118df2fec1f8.jpg?v=1781578402
-    Price: 142.900,00 $ COP
+    Price: 145.900,00 $ COP
   - [Blanco rojo / 41](https://shopcreativita.com/products/adidas-retro-urban-unisex?variant=43357020749891)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0693/1533/0115/files/cb8fcff9-1337-491a-9d98-118df2fec1f8.jpg?v=1781578402
-    Price: 142.900,00 $ COP
+    Price: 145.900,00 $ COP
   - [Blanco rojo / 42](https://shopcreativita.com/products/adidas-retro-urban-unisex?variant=43357020782659)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0693/1533/0115/files/cb8fcff9-1337-491a-9d98-118df2fec1f8.jpg?v=1781578402
-    Price: 142.900,00 $ COP
+    Price: 145.900,00 $ COP
   - [Blanco rojo / 43](https://shopcreativita.com/products/adidas-retro-urban-unisex?variant=43357020815427)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0693/1533/0115/files/cb8fcff9-1337-491a-9d98-118df2fec1f8.jpg?v=1781578402
-    Price: 142.900,00 $ COP
+    Price: 145.900,00 $ COP
   - [Blanco morado / 35](https://shopcreativita.com/products/adidas-retro-urban-unisex?variant=43357020848195)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0693/1533/0115/files/8216b1bc-702f-484a-a8be-5c7aaafd5df2.jpg?v=1781578402
-    Price: 142.900,00 $ COP
+    Price: 145.900,00 $ COP
   - [Blanco morado / 36](https://shopcreativita.com/products/adidas-retro-urban-unisex?variant=43357020880963)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0693/1533/0115/files/8216b1bc-702f-484a-a8be-5c7aaafd5df2.jpg?v=1781578402
-    Price: 142.900,00 $ COP
+    Price: 145.900,00 $ COP
   - [Blanco morado / 37](https://shopcreativita.com/products/adidas-retro-urban-unisex?variant=43357020913731)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0693/1533/0115/files/8216b1bc-702f-484a-a8be-5c7aaafd5df2.jpg?v=1781578402
-    Price: 142.900,00 $ COP
+    Price: 145.900,00 $ COP
   - [Blanco morado / 38](https://shopcreativita.com/products/adidas-retro-urban-unisex?variant=43357020946499)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0693/1533/0115/files/8216b1bc-702f-484a-a8be-5c7aaafd5df2.jpg?v=1781578402
-    Price: 142.900,00 $ COP
+    Price: 145.900,00 $ COP
   - [Blanco morado / 39](https://shopcreativita.com/products/adidas-retro-urban-unisex?variant=43357020979267)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0693/1533/0115/files/8216b1bc-702f-484a-a8be-5c7aaafd5df2.jpg?v=1781578402
-    Price: 142.900,00 $ COP
+    Price: 145.900,00 $ COP
   - [Blanco morado / 40](https://shopcreativita.com/products/adidas-retro-urban-unisex?variant=43357021012035)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0693/1533/0115/files/8216b1bc-702f-484a-a8be-5c7aaafd5df2.jpg?v=1781578402
-    Price: 142.900,00 $ COP
+    Price: 145.900,00 $ COP
   - [Blanco morado / 41](https://shopcreativita.com/products/adidas-retro-urban-unisex?variant=43357021044803)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0693/1533/0115/files/8216b1bc-702f-484a-a8be-5c7aaafd5df2.jpg?v=1781578402
-    Price: 142.900,00 $ COP
+    Price: 145.900,00 $ COP
   - [Blanco morado / 42](https://shopcreativita.com/products/adidas-retro-urban-unisex?variant=43357021077571)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0693/1533/0115/files/8216b1bc-702f-484a-a8be-5c7aaafd5df2.jpg?v=1781578402
-    Price: 142.900,00 $ COP
+    Price: 145.900,00 $ COP
   - [Blanco morado / 43](https://shopcreativita.com/products/adidas-retro-urban-unisex?variant=43357021110339)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0693/1533/0115/files/8216b1bc-702f-484a-a8be-5c7aaafd5df2.jpg?v=1781578402
-    Price: 142.900,00 $ COP
+    Price: 145.900,00 $ COP
   - [Negro rojo / 35](https://shopcreativita.com/products/adidas-retro-urban-unisex?variant=43357021143107)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0693/1533/0115/files/19cd64ba-08d7-42ef-a875-3ebfb2e90a3f.jpg?v=1781578403
-    Price: 142.900,00 $ COP
+    Price: 145.900,00 $ COP
   - [Negro rojo / 36](https://shopcreativita.com/products/adidas-retro-urban-unisex?variant=43357021175875)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0693/1533/0115/files/19cd64ba-08d7-42ef-a875-3ebfb2e90a3f.jpg?v=1781578403
-    Price: 142.900,00 $ COP
+    Price: 145.900,00 $ COP
   - [Negro rojo / 37](https://shopcreativita.com/products/adidas-retro-urban-unisex?variant=43357021208643)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0693/1533/0115/files/19cd64ba-08d7-42ef-a875-3ebfb2e90a3f.jpg?v=1781578403
-    Price: 142.900,00 $ COP
+    Price: 145.900,00 $ COP
   - [Negro rojo / 38](https://shopcreativita.com/products/adidas-retro-urban-unisex?variant=43357021241411)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0693/1533/0115/files/19cd64ba-08d7-42ef-a875-3ebfb2e90a3f.jpg?v=1781578403
-    Price: 142.900,00 $ COP
+    Price: 145.900,00 $ COP
   - [Negro rojo / 39](https://shopcreativita.com/products/adidas-retro-urban-unisex?variant=43357021274179)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0693/1533/0115/files/19cd64ba-08d7-42ef-a875-3ebfb2e90a3f.jpg?v=1781578403
-    Price: 142.900,00 $ COP
+    Price: 145.900,00 $ COP
   - [Negro rojo / 40](https://shopcreativita.com/products/adidas-retro-urban-unisex?variant=43357021306947)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0693/1533/0115/files/19cd64ba-08d7-42ef-a875-3ebfb2e90a3f.jpg?v=1781578403
-    Price: 142.900,00 $ COP
+    Price: 145.900,00 $ COP
   - [Negro rojo / 41](https://shopcreativita.com/products/adidas-retro-urban-unisex?variant=43357021339715)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0693/1533/0115/files/19cd64ba-08d7-42ef-a875-3ebfb2e90a3f.jpg?v=1781578403
-    Price: 142.900,00 $ COP
+    Price: 145.900,00 $ COP
   - [Negro rojo / 42](https://shopcreativita.com/products/adidas-retro-urban-unisex?variant=43357021372483)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0693/1533/0115/files/19cd64ba-08d7-42ef-a875-3ebfb2e90a3f.jpg?v=1781578403
-    Price: 142.900,00 $ COP
+    Price: 145.900,00 $ COP
   - [Negro rojo / 43](https://shopcreativita.com/products/adidas-retro-urban-unisex?variant=43357021405251)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0693/1533/0115/files/19cd64ba-08d7-42ef-a875-3ebfb2e90a3f.jpg?v=1781578403
-    Price: 142.900,00 $ COP
+    Price: 145.900,00 $ COP
   - [Blanco verde menta / 35](https://shopcreativita.com/products/adidas-retro-urban-unisex?variant=43357021438019)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0693/1533/0115/files/productMastershop_f8e48025-72cd-4f50-92fc-787cda8bb640.jpg?v=1785472443
-    Price: 142.900,00 $ COP
+    Price: 145.900,00 $ COP
   - [Blanco verde menta / 36](https://shopcreativita.com/products/adidas-retro-urban-unisex?variant=43357021470787)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0693/1533/0115/files/productMastershop_f8e48025-72cd-4f50-92fc-787cda8bb640.jpg?v=1785472443
-    Price: 142.900,00 $ COP
+    Price: 145.900,00 $ COP
   - [Blanco verde menta / 37](https://shopcreativita.com/products/adidas-retro-urban-unisex?variant=43357021503555)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0693/1533/0115/files/productMastershop_f8e48025-72cd-4f50-92fc-787cda8bb640.jpg?v=1785472443
-    Price: 142.900,00 $ COP
+    Price: 145.900,00 $ COP
   - [Blanco verde menta / 38](https://shopcreativita.com/products/adidas-retro-urban-unisex?variant=43357021536323)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0693/1533/0115/files/productMastershop_f8e48025-72cd-4f50-92fc-787cda8bb640.jpg?v=1785472443
-    Price: 142.900,00 $ COP
+    Price: 145.900,00 $ COP
   - [Blanco verde menta / 39](https://shopcreativita.com/products/adidas-retro-urban-unisex?variant=43357021569091)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0693/1533/0115/files/productMastershop_f8e48025-72cd-4f50-92fc-787cda8bb640.jpg?v=1785472443
-    Price: 142.900,00 $ COP
+    Price: 145.900,00 $ COP
   - [Blanco verde menta / 40](https://shopcreativita.com/products/adidas-retro-urban-unisex?variant=43357021601859)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0693/1533/0115/files/productMastershop_f8e48025-72cd-4f50-92fc-787cda8bb640.jpg?v=1785472443
-    Price: 142.900,00 $ COP
+    Price: 145.900,00 $ COP
   - [Blanco verde menta / 41](https://shopcreativita.com/products/adidas-retro-urban-unisex?variant=43357021634627)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0693/1533/0115/files/productMastershop_f8e48025-72cd-4f50-92fc-787cda8bb640.jpg?v=1785472443
-    Price: 142.900,00 $ COP
+    Price: 145.900,00 $ COP
   - [Blanco verde menta / 42](https://shopcreativita.com/products/adidas-retro-urban-unisex?variant=43357021667395)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0693/1533/0115/files/productMastershop_f8e48025-72cd-4f50-92fc-787cda8bb640.jpg?v=1785472443
-    Price: 142.900,00 $ COP
+    Price: 145.900,00 $ COP
   - [Blanco verde menta / 43](https://shopcreativita.com/products/adidas-retro-urban-unisex?variant=43357021700163)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0693/1533/0115/files/productMastershop_f8e48025-72cd-4f50-92fc-787cda8bb640.jpg?v=1785472443
-    Price: 142.900,00 $ COP
+    Price: 145.900,00 $ COP
   - [Blanco verde / 35](https://shopcreativita.com/products/adidas-retro-urban-unisex?variant=43357021732931)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0693/1533/0115/files/7355a78b-ed67-4534-99c7-594fc376ba75.jpg?v=1781578402
-    Price: 142.900,00 $ COP
+    Price: 145.900,00 $ COP
   - [Blanco verde / 36](https://shopcreativita.com/products/adidas-retro-urban-unisex?variant=43357021765699)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0693/1533/0115/files/7355a78b-ed67-4534-99c7-594fc376ba75.jpg?v=1781578402
-    Price: 142.900,00 $ COP
+    Price: 145.900,00 $ COP
   - [Blanco verde / 37](https://shopcreativita.com/products/adidas-retro-urban-unisex?variant=43357021798467)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0693/1533/0115/files/7355a78b-ed67-4534-99c7-594fc376ba75.jpg?v=1781578402
-    Price: 142.900,00 $ COP
+    Price: 145.900,00 $ COP
   - [Blanco verde / 38](https://shopcreativita.com/products/adidas-retro-urban-unisex?variant=43357021831235)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0693/1533/0115/files/7355a78b-ed67-4534-99c7-594fc376ba75.jpg?v=1781578402
-    Price: 142.900,00 $ COP
+    Price: 145.900,00 $ COP
   - [Blanco verde / 39](https://shopcreativita.com/products/adidas-retro-urban-unisex?variant=43357021864003)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0693/1533/0115/files/7355a78b-ed67-4534-99c7-594fc376ba75.jpg?v=1781578402
-    Price: 142.900,00 $ COP
+    Price: 145.900,00 $ COP
   - [Blanco verde / 40](https://shopcreativita.com/products/adidas-retro-urban-unisex?variant=43357021896771)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0693/1533/0115/files/7355a78b-ed67-4534-99c7-594fc376ba75.jpg?v=1781578402
-    Price: 142.900,00 $ COP
+    Price: 145.900,00 $ COP
   - [Blanco verde / 41](https://shopcreativita.com/products/adidas-retro-urban-unisex?variant=43357021929539)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0693/1533/0115/files/7355a78b-ed67-4534-99c7-594fc376ba75.jpg?v=1781578402
-    Price: 142.900,00 $ COP
+    Price: 145.900,00 $ COP
   - [Blanco verde / 42](https://shopcreativita.com/products/adidas-retro-urban-unisex?variant=43357021962307)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0693/1533/0115/files/7355a78b-ed67-4534-99c7-594fc376ba75.jpg?v=1781578402
-    Price: 142.900,00 $ COP
+    Price: 145.900,00 $ COP
   - [Blanco verde / 43](https://shopcreativita.com/products/adidas-retro-urban-unisex?variant=43357021995075)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0693/1533/0115/files/7355a78b-ed67-4534-99c7-594fc376ba75.jpg?v=1781578402
-    Price: 142.900,00 $ COP
+    Price: 145.900,00 $ COP
 - [Adidas Bill Sport Dama | Tenis Deportivo Urbano – Creativita](https://shopcreativita.com/products/adidas-bill-sport-dama-tenis-deportivo-urbano): Adidas Bill Sport para dama: malla transpirable, suela antideslizante, 4 colores, tallas 35-40. Ideal para entrenamiento y uso diario. Envío gratis Colombia.
-  Updated: 2026-09-11T16:30:10Z
+  Updated: 2026-12-17T07:44:12Z
   Vendor: Creativita Shop
   Product Type: Calzado
   Availability: Available
@@ -2693,7 +2693,7 @@
     Image: https://cdn.shopify.com/s/files/1/0693/1533/0115/files/productImage-1772635136560.jpg?v=1781550851
     Price: 139.900,00 $ COP
 - [Adidas Urban Glow Dama | Tenis Urbano Atrevido – Creativita](https://shopcreativita.com/products/adidas-urban-glow-dama-tenis-urbano): Adidas Urban Glow Dama: diseño vanguardista, 4 colores vibrantes, tallas 35-40. Estructura ergónomica, suela resistente. Ideal para el día a día. Envío gratis.
-  Updated: 2026-09-11T16:35:18Z
+  Updated: 2026-12-17T07:44:12Z
   Vendor: Creativita Shop
   Product Type: Calzado
   Availability: Available
@@ -2799,79 +2799,79 @@
 ## Collections
 
 - [TENIS Y CALZADO](https://shopcreativita.com/collections/tenis-y-calzado): Explora tenis, botas y calzado casual en Creativita Shop. Compara modelos, colores y tallas para tu estilo urbano. Envíos en Colombia.
-  Updated: 2026-12-12T20:52:05Z
-  Total Products: 290
+  Updated: 2026-12-18T13:53:55Z
+  Total Products: 300
 - [MODA Y ACCESORIOS](https://shopcreativita.com/collections/moda-y-accesorios): Descubre ropa, bolsos, gorras y accesorios en Creativita Shop. Combina prendas y complementos a tu manera, con envíos dentro de Colombia.
-  Updated: 2026-12-12T17:33:18Z
-  Total Products: 68
+  Updated: 2026-12-19T22:32:37Z
+  Total Products: 78
 - [TECNOLOGÍA](https://shopcreativita.com/collections/tecnologia): Encuentra audífonos Bluetooth, parlantes y combos con reloj inteligente en Creativita Shop. Compara funciones y conexiones. Envíos en Colombia.
-  Updated: 2026-12-12T17:33:23Z
-  Total Products: 26
+  Updated: 2026-12-17T23:53:27Z
+  Total Products: 37
 - [SALUD Y BELLEZA](https://shopcreativita.com/collections/salud-y-bienestar): Explora cuidado capilar, productos corporales y suplementos en Creativita Shop. Consulta presentación y modo de uso de cada referencia en Colombia.
-  Updated: 2026-12-12T17:33:22Z
+  Updated: 2026-12-19T22:51:59Z
   Total Products: 148
 - [OFERTAS Y DESCUENTOS](https://shopcreativita.com/collections/ofertas-y-descuentos): Explora las ofertas de Creativita Shop en perfumes, calzado y otros artículos del catálogo. Compara precios y condiciones de cada referencia.
-  Updated: 2026-12-12T17:33:23Z
-  Total Products: 33
+  Updated: 2026-12-17T16:22:30Z
+  Total Products: 45
 - [Nike: tenis, ropa y accesorios](https://shopcreativita.com/collections/nike-rendimiento-y-maestria): Explora tenis Nike de estilo urbano, casual y deportivo en Creativita Shop. Compara referencias, colores y tallas. Envíos dentro de Colombia.
-  Updated: 2026-12-12T17:33:20Z
+  Updated: 2026-12-16T19:08:19Z
   Total Products: 78
 - [Adidas Collection: Rendimiento y Estilo Técnico](https://shopcreativita.com/collections/adidas-precision-y-vanguardia): Descubre tenis Adidas para mujer y opciones unisex en Creativita Shop. Compara modelos, colores y tallas para tus conjuntos diarios en Colombia.
-  Updated: 2026-12-12T17:33:21Z
+  Updated: 2026-12-16T19:08:19Z
   Total Products: 107
 - [PERFUMERÍA](https://shopcreativita.com/collections/perfumeria): Encuentra perfumes para mujer, hombre y unisex en Creativita Shop. Compara presentación, concentración y perfil aromático. Envíos en Colombia.
-  Updated: 2026-12-12T20:26:32Z
+  Updated: 2026-12-16T19:08:19Z
   Total Products: 125
 - [UNIVERSO FEMENINO: Moda y Accesorios](https://shopcreativita.com/collections/universo-femenino-moda-y-accesorios): Explora jeans, bolsos, accesorios y conjuntos para mujer en Creativita Shop. Descubre combinaciones para tu estilo. Envíos dentro de Colombia.
-  Updated: 2026-12-12T17:33:20Z
-  Total Products: 41
+  Updated: 2026-12-19T22:19:41Z
+  Total Products: 99
 - [UNIVERSO MASCULINO: Moda y Accesorios](https://shopcreativita.com/collections/universo-masculino-moda-y-accesorios): Descubre carrieles, billeteras, gorras y conjuntos de accesorios para hombre en Creativita Shop. Compara sus detalles y compra en Colombia.
-  Updated: 2026-12-12T17:33:23Z
-  Total Products: 36
+  Updated: 2026-12-19T22:32:37Z
+  Total Products: 134
 - [Puma Collection: Dinamismo y Vanguardia Urbana](https://shopcreativita.com/collections/puma-collection-dinamismo-y-vanguardia-urbana): Explora tenis Puma para mujer, hombre y opciones unisex en Creativita Shop. Compara diseños casuales y deportivos, colores y tallas en Colombia.
-  Updated: 2026-12-12T17:33:21Z
+  Updated: 2026-12-16T19:08:19Z
   Total Products: 39
 - [New Balance: Equilibrio entre Tecnología y Estilo](https://shopcreativita.com/collections/new-balance-equilibrio-entre-tecnologia-y-estilo): Descubre tenis New Balance para mujer y opciones unisex en Creativita Shop. Explora modelos 530 y combinaciones de color. Envíos en Colombia.
-  Updated: 2026-12-12T17:33:19Z
-  Total Products: 34
+  Updated: 2026-12-19T12:14:20Z
+  Total Products: 38
 - [Reebok: Legado de Rendimiento y Estilo Retro](https://shopcreativita.com/collections/reebok-legado-de-rendimiento-y-estilo-retro): Explora tenis Reebok casuales, escolares e infantiles en Creativita Shop. Compara modelos con cordones o velcro y tallas. Envíos en Colombia.
-  Updated: 2026-12-12T17:33:18Z
+  Updated: 2026-12-16T19:08:19Z
   Total Products: 8
 - [All Star: El Ícono de la Identidad Urbana](https://shopcreativita.com/collections/all-star-el-icono-de-la-identidad-urbana): All Star en Creativita Shop: inspiración para combinar calzado de estilo urbano con jeans, camisetas y prendas relajadas. Dale tu sello a cada conjunto.
-  Updated: 2026-12-12T17:33:22Z
+  Updated: 2026-12-16T19:08:19Z
   Total Products: 0
-- [ASICS: Domina el Terreno con Soporte Inteligente](https://shopcreativita.com/collections/asics-domina-el-terreno-con-soporte-inteligente): Descubre tenis ASICS Novablast 5 y Gel-Kinetic Fluent en Creativita Shop. Compara sus características, diseños y tallas para comprar en Colombia.
-  Updated: 2026-12-12T17:33:19Z
+- [ASICS: tenis casuales y de estilo deportivo](https://shopcreativita.com/collections/asics-domina-el-terreno-con-soporte-inteligente): Descubre tenis ASICS Novablast 5 y Gel-Kinetic Fluent en Creativita Shop. Compara sus características, diseños y tallas para comprar en Colombia.
+  Updated: 2026-12-17T15:21:00Z
   Total Products: 3
 - [On Cloud: Desafía la Gravedad en Cada Paso](https://shopcreativita.com/collections/on-cloud-desafia-la-gravedad-en-cada-paso): Explora tenis On Cloud para mujer, hombre y opciones unisex en Creativita Shop. Compara modelos, materiales y colores. Envíos dentro de Colombia.
-  Updated: 2026-12-12T17:33:22Z
+  Updated: 2026-12-16T19:08:20Z
   Total Products: 27
 - [Vélez: Maestría en Cuero y Estilo Atemporal](https://shopcreativita.com/collections/velez-maestria-en-cuero-y-estilo-atemporal): Descubre bolsos, carrieles, billeteras, gorras y combos Vélez en Creativita Shop. Consulta materiales y contenido de cada conjunto. Envíos en Colombia.
-  Updated: 2026-12-12T17:33:19Z
-  Total Products: 17
+  Updated: 2026-12-19T22:32:37Z
+  Total Products: 31
 - [FILA: Maestría en Estilo Urbano y Rendimiento Deportivo](https://shopcreativita.com/collections/fila-maestria-en-estilo-urbano-y-rendimiento-deportivo): Explora tenis FILA para mujer y hombre en Creativita Shop. Compara modelos de malla y material sintético, tallas y detalles. Envíos en Colombia.
-  Updated: 2026-12-12T17:33:24Z
+  Updated: 2026-12-16T19:08:20Z
   Total Products: 3
 - [LE COQ SPORTIF: Herencia Francesa y Estilo Auténtico](https://shopcreativita.com/collections/le-coq-sportif-herencia-francesa-y-estilo-autentico): Le Coq Sportif en Creativita Shop: inspiración deportiva para conjuntos casuales, combinaciones limpias y detalles de color en tu estilo diario.
-  Updated: 2026-12-12T20:52:05Z
-  Total Products: 1
+  Updated: 2026-12-16T19:08:20Z
+  Total Products: 6
 - [DIESEL: Audacia Urbana y Estilo Rebelde](https://shopcreativita.com/collections/diesel-audacia-urbana-y-estilo-rebelde): Diesel en Creativita Shop: inspiración urbana, contrastes y combinaciones con denim para expresar tu personalidad en tus conjuntos de todos los días.
-  Updated: 2026-12-12T17:33:24Z
+  Updated: 2026-12-16T19:08:20Z
   Total Products: 0
 - [HUGO BOSS: Precisión y Estilo Ejecutivo Premium](https://shopcreativita.com/collections/hugo-boss-precision-y-estilo-ejecutivo-premium): Descubre tenis Hugo Boss para hombre en Creativita Shop. Explora diseños casuales, colores y materiales de cada modelo. Envíos dentro de Colombia.
-  Updated: 2026-12-12T17:33:25Z
+  Updated: 2026-12-16T19:08:20Z
   Total Products: 18
 - [BRAHMA: Botas, tenis y combos de estilo casual](https://shopcreativita.com/collections/brahma-resistencia-extrema-y-aventura-urbana): Explora botas, tenis y combos Brahma en Creativita Shop. Compara tallas, colores y accesorios incluidos para tu estilo casual. Envíos en Colombia.
-  Updated: 2026-12-12T20:15:55Z
-  Total Products: 21
+  Updated: 2026-12-16T19:08:20Z
+  Total Products: 19
 - [BOSI: Elegancia Artesanal y Estilo en Cuero](https://shopcreativita.com/collections/bosi-elegancia-artesanal-y-estilo-en-cuero): Bosi en Creativita Shop: inspiración para combinar calzado de estilo casual y elegante con jeans, pantalones y detalles que completan tu imagen.
-  Updated: 2026-12-12T17:33:25Z
+  Updated: 2026-12-16T19:08:20Z
   Total Products: 0
 - [CATERPILLAR: Poder Industrial y Durabilidad Extrema](https://shopcreativita.com/collections/caterpillar-poder-industrial-y-durabilidad-extrema): Caterpillar en Creativita Shop: inspiración de calzado con carácter robusto para combinar con denim, prendas casuales y una estética urbana definida.
-  Updated: 2026-12-12T17:33:26Z
+  Updated: 2026-12-16T19:08:20Z
   Total Products: 0
 - [Tommy Hilfiger: Elegancia Clásica y Estilo Urbano](https://shopcreativita.com/collections/tommy-hilfiger-elegancia-clasica-y-estilo-urbano): Explora tenis, jeans, bolsos y conjuntos Tommy Hilfiger en Creativita Shop. Compara referencias y piezas incluidas. Envíos dentro de Colombia.
-  Updated: 2026-12-12T17:33:26Z
+  Updated: 2026-12-16T19:08:21Z
   Total Products: 11
 
 ## Blogs
@@ -3025,10 +3025,22 @@
     Updated: 2026-12-10T18:19:20Z
     Author: CREATIVITA SHOP
     Tags: comercio electrónico, compras, compras en Colombia, compras online, estilo de vida, evolución del comercio digital, experiencia de compra, guía de compra, hábitos de consumo, moda y tecnología, nuevas tecnologías en compras, ofertas y descuentos, okk, online, perfumería, salud y belleza, tendencias, tenis y calzado
-  - [Innovaciones en tecnología que transforman tu estilo de vida online](https://shopcreativita.com/blogs/estilo-bienestar-y-tendencias/innovaciones-en-tecnologia-que-transforman-tu-estilo-de-vida-online): Innovaciones en tecnología que transforman tu estilo de vida online
-    Updated: 2026-12-11T00:28:43Z
+  - [Compras online con criterio | Creativita Shop](https://shopcreativita.com/blogs/estilo-bienestar-y-tendencias/innovaciones-en-tecnologia-que-transforman-tu-estilo-de-vida-online): Compras online con criterio | Creativita Shop
+    Updated: 2026-12-14T15:32:39Z
+    Author: Creativita Shop
+    Tags: compras, compras online, estilo de vida, innovaciones tecnológicas, moda y tecnologia, nuevas tendencias en compras, ofertas y descuentos, okk, perfumería, salud y belleza, tecnología, tendencias, tenis y calzado, transformaciones en la experiencia de co
+  - [Belleza a tu ritmo y rituales personales | Creativita Shop](https://shopcreativita.com/blogs/estilo-bienestar-y-tendencias/encuentra-las-mejores-tendencias-en-salud-y-belleza-para-mejorar-tu-ano): Belleza a tu ritmo y rituales personales | Creativita Shop
+    Updated: 2026-12-14T15:38:21Z
+    Author: Creativita Shop
+    Tags: belleza, compras en línea, compras online, estilo de vida, mejores tendencias en salud, moda y tecnologia, ofertas y descuentos, okk, perfumería, productos de belleza, salud, salud y belleza, salud y bienestar, tendencias, tendencias de compra 2026, tenis y calzado
+  - [Jóvenes y la revolución de moda y tecnología en sus compras online](https://shopcreativita.com/blogs/estilo-bienestar-y-tendencias/jovenes-y-la-revolucion-de-moda-y-tecnologia-en-sus-compras-online): Jóvenes y la revolución de moda y tecnología en sus compras online
+    Updated: 2026-12-16T00:29:09Z
     Author: CREATIVITA SHOP
-    Tags: compras, compras online, estilo de vida, innovaciones tecnológicas, moda y tecnologia, nuevas tendencias en compras, ofertas y descuentos, perfumería, salud y belleza, tecnología, tendencias, tenis y calzado, transformaciones en la experiencia de co
+    Tags: compra en línea julio, compras, compras online, estilo de vida, hábitos de compra, jóvenes online, moda, moda y tecnologia, ofertas y descuentos, perfumería, revolución en compras, salud y belleza, tecnología, tendencias, tendencias moda, tenis y calzado
+  - [Gana confianza al elegir productos perfumería con pasos precisos de tendencia](https://shopcreativita.com/blogs/estilo-bienestar-y-tendencias/gana-confianza-al-elegir-productos-perfumeria-con-pasos-precisos-de-tendencia): Gana confianza al elegir productos perfumería con pasos precisos de tendencia
+    Updated: 2026-12-18T00:26:03Z
+    Author: CREATIVITA SHOP
+    Tags: como elegir perfumes, compras, compras online, confianza en productos de perfumería, consejos de compra, elección de fragancias, estilo de vida, moda y tecnologia, ofertas y descuentos, perfumería, productos de belleza, salud y belleza, tendencias, tenis y calzado
 
 ## Store Pages
 
@@ -3040,7 +3052,7 @@
 ## Policies
 
 - [Privacy Policy](https://shopcreativita.com/policies/privacy-policy)
-  Updated: 2026-12-10T17:13:16Z
+  Updated: 2026-12-15T20:13:43Z
 - [Shipping Policy](https://shopcreativita.com/policies/shipping-policy)
   Updated: 2026-09-16T03:19:10Z
 - [Refund Policy](https://shopcreativita.com/policies/refund-policy)
