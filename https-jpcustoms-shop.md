@@ -6,7 +6,7 @@
 - Timezone: Europe/London
 - Created At: 2025-07-23T20:15:53Z
 - Contact Email: jpcustoms.store@gmail.com
-- Updated At: 2026-12-12T00:57:19.753Z
+- Updated At: 2026-12-20T00:51:38.157Z
 
 JP Customs offers premium automotive parts, exterior upgrades, interior accessories, and lighting solutions for car enthusiasts in the UK and internationally at a lower price point than most automotive online stores. Specializing in show-quality finishes and durable engineering, we provide professional-grade automotive upgrades with fast UK delivery and worldwide shipping.
 
@@ -14,7 +14,7 @@ JP Customs offers premium automotive parts, exterior upgrades, interior accessor
 ## Products
 
 - [T5 LED Dashboard Bulbs W3W 12V Interior Lights 10 Pack](https://jpcustoms.shop/products/10pcs-t5-led-bulb-w3w-w1-2w-led-canbus-car-interior-lights-dashboard-colorful-indicator-wedge-auto-instrument-lamp-12v-110327267653-ivanr): Premium T5 LED dashboard bulbs (W3W/W1.2W) for instrument panel lighting. 12V, 10-pack. Add vibrance to your dashboard. UK stock.
-  Updated: 2026-08-29T04:24:27Z
+  Updated: 2026-12-18T03:28:55Z
   Vendor: JP Customs
   Product Type: LED lights
   Availability: Available
@@ -40,14 +40,14 @@ JP Customs offers premium automotive parts, exterior upgrades, interior accessor
     Image: https://cdn.shopify.com/s/files/1/0967/1812/7429/files/S5cf480db0a574bdbad9eb93a5e6d94a4w_73274319-9711-4b36-b5bd-b64b9a055fed.webp?v=1769022468
     Price: £8.00 GBP
 - [BMW LED Side Indicators E36 E46 E60 E90 X1 X3 Amber](https://jpcustoms.shop/products/x-autohaux-full-led-side-turn-signals-for-bmw-1-3-5-series-e36-e46-e60-e87-e90-e92-x1-x3-63133418447-63133418448-fender-side-marker-amber-light-assemblies-front-flowing-led-lamps-lights-2pcs-110327267653-xhle0): BMW LED side indicators for E36 E46 E60 E87 E90 E92 X1 X3. Flowing amber fender markers with sequential flashing. Direct replacement for OEM turn signals.
-  Updated: 2026-08-29T04:24:27Z
+  Updated: 2026-12-18T03:28:56Z
   Vendor: JP Customs
   Product Type: LED lights
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0967/1812/7429/files/61X60hOx_bL_d64cf700-c194-4540-b637-06b45e2666ab.jpg?v=1769027981
   Price: £25.00 GBP
 - [Philips LED H1 H3 H4 H7 H11 Ultinon Pro3101 6000K 12V/24V](https://jpcustoms.shop/products/philips-led-h1-h3-h4-h7-h11-ultinon-pro3101-12v-24v-6000k-bright-white-hb3-9005-hb4-9006-hir2-9012-auto-headlight-led-lamps-2x-110327267653-x8xpo): Philips LED H1 H3 H4 H7 H11 Ultinon Pro3101 auto headlight LED lamps. 6000K bright white, 12V/24V. HB3/HB4/HIR2 fitments. Premium 2-pack. UK stock.
-  Updated: 2026-08-29T04:24:28Z
+  Updated: 2026-12-18T03:28:56Z
   Vendor: JP Customs
   Product Type: LED lights
   Availability: Available
@@ -81,7 +81,7 @@ JP Customs offers premium automotive parts, exterior upgrades, interior accessor
     Image: https://cdn.shopify.com/s/files/1/0967/1812/7429/files/Sf5d70d17d26140ebb14aae8606636a92u_76bf2bbd-f521-474d-baf1-48fc3ab4d90f.webp?v=1769020706
     Price: £34.00 GBP
 - [Scorpion Ascari Carbon Fibre Tips](https://jpcustoms.shop/products/scorpion-ascari-carbon-fibre-tips): Hand-crafted carbon fibre exhaust tips with matt finish and 304 stainless steel internals. Premium Scorpion Ascari quality for performance enthusiasts.
-  Updated: 2026-10-31T15:58:49Z
+  Updated: 2026-12-18T03:28:57Z
   Vendor: Diversion Automotive
   Product Type: Exhausts
   Availability: Available
@@ -111,7 +111,7 @@ JP Customs offers premium automotive parts, exterior upgrades, interior accessor
     Image: https://cdn.shopify.com/s/files/1/0967/1812/7429/files/lrgscale17546-90ASC4-Scorpion-Car-Exhaus-Upgrade-Kit-90mm-Carbon-Ascari-All-Makes-and-Models-1498-0.jpg?v=1757275185
     Price: £510.00 GBP
 - [Magnetic Numberplate Kit SWIFTMAG Removable License](https://jpcustoms.shop/products/swiftmag-magnetic-removable-numberplate-kit): SWIFTMAG magnetic numberplate kit - install or remove in seconds. No screws, no tape, no damage. Strong magnets ensure secure, reliable fitting.
-  Updated: 2026-12-09T13:37:08Z
+  Updated: 2026-12-18T03:28:57Z
   Vendor: Diversion Automotive
   Product Type: Numberplate Holder
   Availability: Available
@@ -128,7 +128,7 @@ JP Customs offers premium automotive parts, exterior upgrades, interior accessor
     Image: https://cdn.shopify.com/s/files/1/0967/1812/7429/files/double_sided_tape_for_plate_holder.webp?v=1772401786
     Price: £7.50 GBP
 - [Midnight Madness Hoodie - Premium Automotive Streetwear](https://jpcustoms.shop/products/midnight-madness-hoodie): Midnight Madness hoodie by Late Brake. Premium unisex automotive apparel with bold graphics. Perfect for car enthusiasts and JDM culture. Sizes S-3XL. UK stock.
-  Updated: 2026-11-16T09:42:27Z
+  Updated: 2026-12-18T03:28:57Z
   Vendor: Late Brake
   Product Type: Hoodie
   Availability: Available
@@ -155,10 +155,10 @@ JP Customs offers premium automotive parts, exterior upgrades, interior accessor
     Availability: Available
     Price: £49.99 GBP
   - [Black / 5XL](https://jpcustoms.shop/products/midnight-madness-hoodie?variant=59992792924485)
-    Availability: Not Available
+    Availability: Available
     Price: £49.99 GBP
 - [Subaru Impreza Hoodie - Premium Automotive Apparel](https://jpcustoms.shop/products/impreza-hoodie): Subaru Impreza hoodie premium automotive apparel. High-quality streetwear for enthusiasts. Comfortable fit, bold design. UK stock.
-  Updated: 2026-11-27T21:03:46Z
+  Updated: 2026-12-18T03:28:58Z
   Vendor: Late Brake
   Product Type: Hoodie
   Availability: Available
@@ -185,10 +185,10 @@ JP Customs offers premium automotive parts, exterior upgrades, interior accessor
     Availability: Available
     Price: £49.99 GBP
   - [Black / 5XL](https://jpcustoms.shop/products/impreza-hoodie?variant=59992792957253)
-    Availability: Not Available
+    Availability: Available
     Price: £49.99 GBP
 - [Dream Chaser Hoodie - Premium Automotive Streetwear](https://jpcustoms.shop/products/dream-chaser-hoodie): Dream Chaser hoodie by Late Brake. Premium unisex automotive apparel with bold motivational graphics. Perfect for car enthusiasts. Sizes S-3XL. UK stock.
-  Updated: 2026-10-30T14:09:51Z
+  Updated: 2026-12-18T03:28:58Z
   Vendor: Late Brake
   Product Type: Hoodie
   Availability: Available
@@ -215,10 +215,10 @@ JP Customs offers premium automotive parts, exterior upgrades, interior accessor
     Availability: Available
     Price: £49.99 GBP
   - [Black / 5XL](https://jpcustoms.shop/products/dream-chaser-hoodie?variant=59992793055557)
-    Availability: Not Available
+    Availability: Available
     Price: £49.99 GBP
 - [Future Design Hoodie - Premium Automotive Streetwear](https://jpcustoms.shop/products/future-hoodie): Future Design hoodie by Late Brake. Premium unisex automotive apparel with modern progressive graphics. Perfect for car enthusiasts. Sizes S-3XL. UK stock.
-  Updated: 2026-11-24T14:16:42Z
+  Updated: 2026-12-18T03:28:59Z
   Vendor: Late Brake
   Product Type: Hoodie
   Availability: Available
@@ -245,17 +245,17 @@ JP Customs offers premium automotive parts, exterior upgrades, interior accessor
     Availability: Available
     Price: £49.99 GBP
   - [Black / 5XL](https://jpcustoms.shop/products/future-hoodie?variant=59992793514309)
-    Availability: Not Available
+    Availability: Available
     Price: £49.99 GBP
 - [Auto Finesse Aqua Deluxe Drying Towel 1200GSM XL](https://jpcustoms.shop/products/auto-finesse-aqua-deluxe-drying-towel-xl): Auto Finesse Aqua Deluxe drying towel 1200GSM XL. Professional microfiber, ultra-absorbent. Scratch-free finish, premium quality. UK stock.
-  Updated: 2026-10-08T19:04:27Z
+  Updated: 2026-12-18T03:29:04Z
   Vendor: Diversion Automotive
   Product Type: Detailing
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0967/1812/7429/files/Aqua-Deluxe-Microfibre-Drying-Towel_2048x2048_96b9f849-924f-45bb-bd08-ee74d2fb6cd3.jpg?v=1767109943
   Price: £22.00 GBP
 - [Faraday Pouch for Car Keys - BOGO](https://jpcustoms.shop/products/faraday-pouch-for-car-keys-buy-one-get-one-free): Faraday pouch for car keys BOGO. Signal-blocking protection, prevents relay theft. Premium quality, compact design. Buy one get one free. UK stock.
-  Updated: 2026-12-02T14:35:09Z
+  Updated: 2026-12-18T03:29:05Z
   Vendor: P1 Autocare
   Product Type: 
   Availability: Available
@@ -270,14 +270,14 @@ JP Customs offers premium automotive parts, exterior upgrades, interior accessor
     Availability: Available
     Price: £12.00 GBP
 - [600g Car Fire Extinguisher | BSI  | 5 Year Warranty](https://jpcustoms.shop/products/600g-car-fire-extinguisher): BSI  600g dry powder car fire extinguisher. Safe for electrical fires, 21B rating, 5-year warranty. Essential safety equipment for every vehicle.
-  Updated: 2026-12-03T10:06:41Z
+  Updated: 2026-12-18T03:29:06Z
   Vendor: P1 Autocare
   Product Type: Fire Extinguishers
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0967/1812/7429/files/600g-car-fire-extinguisher-svbip1firex600g-649377.png?v=1767199438
   Price: £12.30 GBP
 - [K-Brace Ford Fiesta ST150 MK6 Rear Strut Bar | Interior Brace 2004–2008](https://jpcustoms.shop/products/k-brace®-ford-fiesta-mk6-st150-be256-rear-strut-brace): K-Brace Ford Fiesta MK6 ST150 rear strut brace improves chassis rigidity and handling. Fits BE256 models 2002–2008. Includes fitting kit. UK made.
-  Updated: 2026-11-11T11:20:49Z
+  Updated: 2026-12-18T03:29:06Z
   Vendor: BAF Motorsport
   Product Type: K-Brace®
   Availability: Available
@@ -339,7 +339,7 @@ JP Customs offers premium automotive parts, exterior upgrades, interior accessor
     Availability: Available
     Price: £175.00 GBP
 - [K-Brace SEAT Leon Cupra FR MK3 5F Rear Strut Bar | Interior Brace 2012–2020](https://jpcustoms.shop/products/k-brace®-seat-leon-cupra-fr-mk3-5f-strut-brace): K-Brace SEAT Leon Cupra FR MK3 5F rear strut brace improves stability and handling. Fits 2012–2021 models. Includes fitting kit. UK made by BAF Motorsport.
-  Updated: 2026-11-16T16:04:39Z
+  Updated: 2026-12-18T03:29:07Z
   Vendor: BAF Motorsport
   Product Type: K-Brace®
   Availability: Available
@@ -400,7 +400,7 @@ JP Customs offers premium automotive parts, exterior upgrades, interior accessor
     Availability: Available
     Price: £169.99 GBP
 - [K-Brace Ford Focus RS ST MK3 Rear Strut Bar | Interior Brace 2012–2018](https://jpcustoms.shop/products/k-brace®-ford-focus-rs-st-mk3-rear-strut-brace): K-Brace Ford Focus RS ST MK3 rear strut brace improves chassis rigidity and control. Fits 2010–2019 models. Includes fitting kit. UK made by BAF Motorsport.
-  Updated: 2026-11-16T16:06:21Z
+  Updated: 2026-12-18T03:29:07Z
   Vendor: BAF Motorsport
   Product Type: K-Brace®
   Availability: Available
@@ -462,7 +462,7 @@ JP Customs offers premium automotive parts, exterior upgrades, interior accessor
     Availability: Available
     Price: £175.00 GBP
 - [K-Brace Abarth 500 595 695 Rear Strut Bar | Interior Brace 2008–Present](https://jpcustoms.shop/products/k-brace®-abarth-500-595-695-rear-strut-brace): K-Brace Abarth 500 595 695 rear strut brace improves chassis rigidity and control. Fits 2007+ models. Includes full fitting kit. UK made by BAF Motorsport.
-  Updated: 2026-11-16T16:07:09Z
+  Updated: 2026-12-18T03:29:08Z
   Vendor: BAF Motorsport
   Product Type: K-Brace®
   Availability: Available
@@ -524,7 +524,7 @@ JP Customs offers premium automotive parts, exterior upgrades, interior accessor
     Availability: Available
     Price: £175.00 GBP
 - [K-Brace BMW 1 Series M140i M135i F20 F21 Strut Brace](https://jpcustoms.shop/products/k-brace®-bmw-1-series-m140i-m135i-f20-f21-rear-strut-brace): K-Brace BMW 1 Series M140i M135i F20 F21 rear strut brace improves stability and control. Fits 2011-2020 models. Includes fitting kit. UK made quality.
-  Updated: 2026-11-07T14:37:16Z
+  Updated: 2026-12-18T03:29:08Z
   Vendor: BAF Motorsport
   Product Type: K-Brace®
   Availability: Available
@@ -586,7 +586,7 @@ JP Customs offers premium automotive parts, exterior upgrades, interior accessor
     Availability: Available
     Price: £175.00 GBP
 - [K-Brace Ford Fiesta ST MK7 MK7.5 Rear Strut Bar | Interior Brace 2008–2017](https://jpcustoms.shop/products/k-brace®-ford-fiesta-st-mk7-mk7-5-rear-strut-brace): K-Brace Ford Fiesta ST MK7 MK7.5 rear strut brace improves chassis rigidity and control. Fits 2013–2018 models. Includes fitting kit. UK made by BAF Motorsport.
-  Updated: 2026-10-29T22:46:47Z
+  Updated: 2026-12-18T03:29:08Z
   Vendor: BAF Motorsport
   Product Type: K-Brace®
   Availability: Available
@@ -648,7 +648,7 @@ JP Customs offers premium automotive parts, exterior upgrades, interior accessor
     Availability: Available
     Price: £175.00 GBP
 - [K-Brace Honda Civic Type R EP3 Rear Strut Bar | Interior Brace 2001–2005](https://jpcustoms.shop/products/k-brace®-honda-civic-type-r-ep3-strut-brace): K-Brace Honda Civic Type-R EP3 rear strut brace improves chassis rigidity and control. Fits 2001–2005 models. Includes fitting kit. UK made by BAF Motorsport.
-  Updated: 2026-11-16T16:05:29Z
+  Updated: 2026-12-18T03:29:09Z
   Vendor: BAF Motorsport
   Product Type: K-Brace®
   Availability: Available
@@ -710,14 +710,14 @@ JP Customs offers premium automotive parts, exterior upgrades, interior accessor
     Availability: Available
     Price: £175.00 GBP
 - [Auto Finesse Avalanche Snow Foam 5L | Pre-Wash Car Shampoo](https://jpcustoms.shop/products/auto-finesse-avalanche-snow-foam-5-litre): Auto Finesse Avalanche snow foam 5L pre-wash car shampoo. Professional-grade cleaning, thick foam coverage. Safe on all finishes. UK stock.
-  Updated: 2026-09-16T16:06:12Z
+  Updated: 2026-12-18T03:29:09Z
   Vendor: Diversion Automotive
   Product Type: Detailing
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0967/1812/7429/files/Avalance-Snow-Foam-5L-packshot-white__78601.jpg?v=1768138189
   Price: £56.20 GBP
 - [K-Brace Honda Civic Type R FN2 Rear Strut Bar | Interior Brace 2006–2012](https://jpcustoms.shop/products/k-brace®-honda-civic-type-r-fn2-rear-strut-brace): K-Brace Honda Civic Type-R FN2 rear strut brace improves chassis rigidity and control. Fits 2006–2011 models. Includes fitting kit. UK made by BAF Motorsport.
-  Updated: 2026-11-16T16:10:57Z
+  Updated: 2026-12-18T03:29:10Z
   Vendor: BAF Motorsport
   Product Type: K-Brace®
   Availability: Available
@@ -779,7 +779,7 @@ JP Customs offers premium automotive parts, exterior upgrades, interior accessor
     Availability: Available
     Price: £175.00 GBP
 - [K-Brace Skoda Fabia vRS MK1 6Y Rear Strut Bar | Interior Brace 1999–2007](https://jpcustoms.shop/products/k-brace®-skoda-fabia-vrs-mk1-6y-rear-strut-brace): K-Brace Skoda Fabia vRS MK1 6Y rear strut brace improves chassis rigidity and control. Fits 1999–2007 models. Includes fitting kit. UK made by BAF Motorsport.
-  Updated: 2026-11-16T15:40:45Z
+  Updated: 2026-12-18T03:29:10Z
   Vendor: BAF Motorsport
   Product Type: K-Brace®
   Availability: Available
@@ -841,7 +841,7 @@ JP Customs offers premium automotive parts, exterior upgrades, interior accessor
     Availability: Available
     Price: £175.00 GBP
 - [K-Brace® - Mini Cooper S R53 Rear Strut Brace](https://jpcustoms.shop/products/k-brace®-mini-cooper-s-r53-rear-strut-brace): K-Brace Mini Cooper S R53 rear strut brace improves stability and control. Fits 2001-2007 R50 R53 models. Includes fitting kit. UK made by BAF Motorsport.
-  Updated: 2026-11-03T15:20:19Z
+  Updated: 2026-12-18T03:29:11Z
   Vendor: BAF Motorsport
   Product Type: K-Brace®
   Availability: Available
@@ -930,7 +930,7 @@ JP Customs offers premium automotive parts, exterior upgrades, interior accessor
     Availability: Available
     Price: £175.00 GBP
 - [K-Brace Ford Fiesta ST MK8 MK8.5 Rear Strut Bar | Interior Brace 2017–2024](https://jpcustoms.shop/products/k-brace®-ford-fiesta-st-mk8-mk8-5-rear-strut-brace): K-Brace Ford Fiesta ST MK8 MK8.5 rear strut brace improves chassis rigidity and control. Fits 2017–2024 models. Includes fitting kit. UK made by BAF Motorsport.
-  Updated: 2026-11-16T15:40:43Z
+  Updated: 2026-12-18T03:29:11Z
   Vendor: BAF Motorsport
   Product Type: K-Brace®
   Availability: Available
@@ -992,21 +992,21 @@ JP Customs offers premium automotive parts, exterior upgrades, interior accessor
     Availability: Available
     Price: £175.00 GBP
 - [Scorpion Exhaust Valve Delete Module - Twin Pack](https://jpcustoms.shop/products/scorpion-exhaust-valve-delete-module-twin-pack-scexvdm2): Scorpion exhaust valve delete module twin pack. Unlock full exhaust sound, eliminate valve restrictions. Premium performance upgrade. UK stock.
-  Updated: 2026-10-31T16:08:42Z
+  Updated: 2026-12-18T03:29:12Z
   Vendor: Diversion Automotive
   Product Type: Exhausts
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0967/1812/7429/files/SCEXVDM2_BAG-900x900.jpg?v=1769013668
   Price: £45.00 GBP
 - [Draper Storm Force Pressure Washer - High Power Cleaning](https://jpcustoms.shop/products/draper-storm-force-pressure-washer-105bar-1400w-jet-power-washer-snow-foam-gun-1522psi-patio-and-car-cleaner-98674-blue): Draper Storm Force pressure washer high power cleaning. Professional-grade performance for vehicles and exteriors. Durable build, UK stock.
-  Updated: 2026-12-03T22:18:06Z
+  Updated: 2026-12-18T03:29:12Z
   Vendor: Jolof Store
   Product Type: Pressure Washers
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0967/1812/7429/files/71Os6HhrR9L_194b7e1e-a1ef-4061-a884-46ff87b536e3.jpg?v=1769023430
   Price: £95.00 GBP
 - [P21W BA15S Red LED Brake Light - Tail Light Bulb 16.5W💡](https://jpcustoms.shop/products/2pcs-1156-ba15s-16-5w-1155lm-630-660nm-33-led-smd-5630-red-light-car-brake-light-lamp-bulb-for-vehicles-dc12v): P21W BA15S red LED brake light tail light bulb 16.5W. Bright, energy-efficient upgrade for enhanced visibility and safety. Easy fit. UK stock.
-  Updated: 2026-09-15T17:19:46Z
+  Updated: 2026-12-18T03:29:13Z
   Vendor: Mira Sales
   Product Type: In Car
   Availability: Available
@@ -1020,7 +1020,7 @@ JP Customs offers premium automotive parts, exterior upgrades, interior accessor
     Image: https://cdn.shopify.com/s/files/1/0967/1812/7429/files/S-CMS-1011Y.jpg?v=1769270932
     Price: £6.00 GBP
 - [T10 LED Bulb W5W SMD-3030 Side Light Interior Marker](https://jpcustoms.shop/products/2-pcs-t10-2w-2-smd-3030-led-car--lights-lamp-dc-12v): T10 LED bulb W5W SMD-3030 for side lights, interior markers. Bright, energy-efficient upgrade. 12V DC. Direct replacement for halogen bulbs.
-  Updated: 2026-11-27T05:29:37Z
+  Updated: 2026-12-18T03:29:14Z
   Vendor: Mira Sales
   Product Type: In Car
   Availability: Available
@@ -1049,14 +1049,14 @@ JP Customs offers premium automotive parts, exterior upgrades, interior accessor
     Image: https://cdn.shopify.com/s/files/1/0967/1812/7429/files/CMS5067WL.jpg?v=1769270208
     Price: £3.00 GBP
 - [T10 RGB LED Bulb W5W Remote Control Car Interior Light](https://jpcustoms.shop/products/2-pcs-w5w-194-t10-multi-colors-10-smd-3535-led-car--light-marker-light-with-remote-control-dc-12v): T10 RGB LED bulb W5W with remote control for car interior lights. Multi-color wireless control. 12V DC. Perfect for side markers and ambient lighting.
-  Updated: 2026-09-15T17:19:46Z
+  Updated: 2026-12-18T03:29:14Z
   Vendor: Mira Sales
   Product Type: In Car
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0967/1812/7429/files/CMS5682.jpg?v=1769267097
   Price: £10.00 GBP
 - [LED Interior Lighting Kit App Control RGB Ambient Car](https://jpcustoms.shop/products/led-interior-ambient-mood-lighting-kit-multi-colour-usb-powered-app-controlled-all-cars): LED interior lighting kit with app control, RGB ambient car lighting. Multi-colour wireless control via smartphone. USB-powered, universal fit for all vehicles.
-  Updated: 2026-11-06T14:37:54Z
+  Updated: 2026-12-18T03:29:15Z
   Vendor: Diversion Automotive
   Product Type: Interior Styling
   Availability: Available
@@ -1068,14 +1068,14 @@ JP Customs offers premium automotive parts, exterior upgrades, interior accessor
     Availability: Available
     Price: £57.00 GBP
 - [LED Cup Holders Universal RGB Car Interior Lighting](https://jpcustoms.shop/products/led-light-up-universal-cup-holders): LED cup holders universal RGB car interior lighting. Multi-colour ambient illumination with button control. USB-C rechargeable. Fits most vehicles.
-  Updated: 2026-11-06T14:36:06Z
+  Updated: 2026-12-18T03:29:15Z
   Vendor: Diversion Automotive
   Product Type: Cup Holder
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0967/1812/7429/files/Screenshot2025-07-03131439.png?v=1769366075
   Price: £8.30 GBP
 - [Mercedes CLA Air Vent Trim Rings C118 W118 2020+](https://jpcustoms.shop/products/mercedes-benz-cla-air-conditioning-vent-trims-c118-w118-2020-models): Mercedes CLA air vent trim rings C118 W118 2020+. Premium billet aluminium upgrade for show-ready interiors. Perfect fit, easy install. UK stock.
-  Updated: 2026-11-06T14:55:28Z
+  Updated: 2026-12-18T03:29:16Z
   Vendor: Diversion Automotive
   Product Type: Interior Styling
   Availability: Available
@@ -1088,7 +1088,7 @@ JP Customs offers premium automotive parts, exterior upgrades, interior accessor
     Availability: Available
     Price: £29.00 GBP
 - [BMW F Series Grille Strut Brace Covers Billet Aluminium](https://jpcustoms.shop/products/bmw-grille-strut-brace-crash-bar-covers-multiple-models): BMW F Series grille strut brace covers billet aluminium. Premium caps go over existing crash bars for appearance enhancement. UK stock.
-  Updated: 2026-11-06T14:47:39Z
+  Updated: 2026-12-18T03:29:17Z
   Vendor: Diversion Automotive
   Product Type: Exterior Styling
   Availability: Available
@@ -1118,7 +1118,7 @@ JP Customs offers premium automotive parts, exterior upgrades, interior accessor
     Image: https://cdn.shopify.com/s/files/1/0967/1812/7429/files/f1be1ab19a2c39117e7b6ed2a6a2e323.png?v=1769366451
     Price: £34.00 GBP
 - [BMW E36 Rear Strut Brace | K-Brace® Billet Aluminium | UK](https://jpcustoms.shop/products/k-brace®-bmw-3-series-coupe-e36-rear-strut-brace): BMW E36 rear strut brace engineered for precision handling. CNC-machined billet aluminium reduces chassis flex. UK-made by K-Brace®. 14-day dispatch.
-  Updated: 2026-10-28T14:12:36Z
+  Updated: 2026-12-18T03:29:20Z
   Vendor: BAF Motorsport
   Product Type: K-Brace®
   Availability: Available
@@ -1180,7 +1180,7 @@ JP Customs offers premium automotive parts, exterior upgrades, interior accessor
     Availability: Available
     Price: £175.00 GBP
 - [BMW E82 Rear Strut Brace | K-Brace® Billet Aluminium | UK](https://jpcustoms.shop/products/k-brace®-bmw-1-series-e82-saloon-rear-strut-brace): BMW E82 rear strut brace engineered for precision handling. CNC-machined billet aluminium reduces chassis flex. UK-made by K-Brace®. 14-day dispatch.
-  Updated: 2026-11-16T16:10:59Z
+  Updated: 2026-12-18T03:29:20Z
   Vendor: BAF Motorsport
   Product Type: K-Brace®
   Availability: Available
@@ -1242,7 +1242,7 @@ JP Customs offers premium automotive parts, exterior upgrades, interior accessor
     Availability: Available
     Price: £175.00 GBP
 - [Renault Clio RS Strut Brace | K-Brace® Billet Aluminium | UK](https://jpcustoms.shop/products/k-brace®-renault-clio-rs-197-200-mk3-strut-brace): Renault Clio RS strut brace engineered for precision handling. CNC-machined billet aluminium reduces chassis flex. UK-made by K-Brace®. 14-day dispatch.
-  Updated: 2026-11-16T16:05:25Z
+  Updated: 2026-12-18T03:29:21Z
   Vendor: BAF Motorsport
   Product Type: K-Brace®
   Availability: Available
@@ -1304,7 +1304,7 @@ JP Customs offers premium automotive parts, exterior upgrades, interior accessor
     Availability: Available
     Price: £175.00 GBP
 - [Renault Megane RS Strut Brace | K-Brace® Billet Aluminium](https://jpcustoms.shop/products/k-brace®-renault-megane-rs-mk3-rear-strut-brace): Renault Megane RS strut brace engineered for precision handling. CNC-machined billet aluminium reduces chassis flex. UK-made by K-Brace®. 14-day dispatch.
-  Updated: 2026-11-04T17:12:05Z
+  Updated: 2026-12-18T03:29:21Z
   Vendor: BAF Motorsport
   Product Type: K-Brace®
   Availability: Available
@@ -1366,7 +1366,7 @@ JP Customs offers premium automotive parts, exterior upgrades, interior accessor
     Availability: Available
     Price: £175.00 GBP
 - [BMW F22 Rear Strut Brace | K-Brace® Billet Aluminium | UK](https://jpcustoms.shop/products/k-brace®-bmw-2-series-m235i-m240i-f22-rear-strut-brace): BMW F22 rear strut brace engineered for precision handling. CNC-machined billet aluminium reduces chassis flex. UK-made by K-Brace®. 14-day dispatch.
-  Updated: 2026-11-16T16:07:54Z
+  Updated: 2026-12-18T03:29:21Z
   Vendor: BAF Motorsport
   Product Type: K-Brace®
   Availability: Available
@@ -1426,7 +1426,7 @@ JP Customs offers premium automotive parts, exterior upgrades, interior accessor
     Availability: Available
     Price: £174.99 GBP
 - [BMW M2 F87 Rear Strut Brace | K-Brace® Billet Aluminium](https://jpcustoms.shop/products/k-brace®-bmw-m2-f87-rear-strut-brace): BMW M2 F87 rear strut brace engineered for precision handling. CNC-machined billet aluminium reduces chassis flex. UK-made by K-Brace®. 14-day dispatch.
-  Updated: 2026-11-16T16:13:14Z
+  Updated: 2026-12-18T03:29:22Z
   Vendor: BAF Motorsport
   Product Type: K-Brace®
   Availability: Available
@@ -1486,14 +1486,14 @@ JP Customs offers premium automotive parts, exterior upgrades, interior accessor
     Availability: Available
     Price: £174.99 GBP
 - [Invisible Number Plate Holder | PlexiClick Frameless Clip UK](https://jpcustoms.shop/products/plexiclick®-invisible-number-plate-holder-clip): Invisible number plate holder with frameless PlexiClick clips. No drilling, quick install, easy removal for shows. UK plates only. Weather-resistant design.
-  Updated: 2026-12-10T11:59:31Z
+  Updated: 2026-12-18T03:29:22Z
   Vendor: Car Enhancements UK
   Product Type: Number Plate Holder
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0967/1812/7429/files/3_2755384e-fe2f-4f92-bf7b-2e1e9967b65f.webp?v=1770556172
   Price: £12.00 GBP
 - [Universal Footwell Light Kit | Plug & Play LED Ambient Set](https://jpcustoms.shop/products/universal-permanent-footwell-light-kit-ceuk-plug-play-ambient-upgrade): Universal footwell light kit with plug & play installation. Ultra-bright 12SMD LEDs, 6 colours, auto on/off with ignition. Fits any vehicle in 10 minutes.
-  Updated: 2026-12-04T10:06:57Z
+  Updated: 2026-12-18T03:29:24Z
   Vendor: Car Enhancements UK
   Product Type: Ambient Lighting Kit
   Availability: Available
@@ -1571,7 +1571,7 @@ JP Customs offers premium automotive parts, exterior upgrades, interior accessor
     Availability: Available
     Price: £31.00 GBP
 - [Ford Focus RS Mk2 Silicone Hose Kit | 4-Piece Ancillary](https://jpcustoms.shop/products/ford-focus-rs-mk2-ancillary-silicone-hose-kit-enhanced-performance): Upgrade your Ford Focus RS Mk2 silicone hose kit with our 4-piece ancillary set. Premium heat resistance, precision fit & 12 colour options available.
-  Updated: 2026-09-01T08:45:56Z
+  Updated: 2026-12-18T03:29:24Z
   Vendor: Car Enhancements UK
   Product Type: CEUK Silicone Hose
   Availability: Available
@@ -1613,35 +1613,35 @@ JP Customs offers premium automotive parts, exterior upgrades, interior accessor
     Availability: Available
     Price: £60.00 GBP
 - [Ford Fiesta ST Front Splitter | Maxton Design V.5 Mk7](https://jpcustoms.shop/products/maxton-design-front-splitter-v-5-ford-fiesta-st-mk7-facelift): Ford Fiesta ST front splitter by Maxton Design V.5. Gloss black ABS for Mk7 facelift models. Aggressive styling. UK stock.
-  Updated: 2026-09-18T09:06:14Z
+  Updated: 2026-12-18T03:29:27Z
   Vendor: Car Enhancements UK
   Product Type: Splitter
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0967/1812/7429/files/20240326204140_6603330419d32-1000x750.jpg?v=1771083610
   Price: £165.00 GBP
 - [Mercedes Sprinter Front Splitter | Maxton Design Mk3](https://jpcustoms.shop/products/maxton-design-front-splitter-mercedes-benz-sprinter-mk3): Mercedes Sprinter front splitter by Maxton Design. Gloss black ABS for Mk3 models. Aggressive styling upgrade. UK stock.
-  Updated: 2026-09-18T09:04:54Z
+  Updated: 2026-12-18T03:29:28Z
   Vendor: Car Enhancements UK
   Product Type: Splitters
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0967/1812/7429/files/20250224211000_67bce0288b904-1000x750.jpg?v=1771083729
   Price: £165.00 GBP
 - [Mazda MX5 NB Front Splitter | Maxton Design Gloss Black](https://jpcustoms.shop/products/maxton-design-front-splitter-mazda-mx5-nb-facelift-model): Mazda MX5 NB front splitter by Maxton Design. Gloss black ABS plastic for 2001-2005 facelift models. Aggressive styling. UK stock.
-  Updated: 2026-10-05T15:36:43Z
+  Updated: 2026-12-18T03:29:28Z
   Vendor: Car Enhancements UK
   Product Type: Splitter
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0967/1812/7429/files/647-mx-5-splitter-1280x720.jpg?v=1771083793
   Price: £165.00 GBP
 - [Mazda MX5 NC Spoiler Cap | Maxton Design Gloss Black ABS](https://jpcustoms.shop/products/maxton-design-spoiler-cap-mazda-mx5-hardtop-nc-mk3): Mazda MX5 NC spoiler cap by Maxton Design. Gloss black ABS, 3D-scanned fitment for Mk3 hardtop (2005-2009). TÜV . UK stock
-  Updated: 2026-10-05T15:36:53Z
+  Updated: 2026-12-18T03:29:29Z
   Vendor: Car Enhancements UK
   Product Type: Splitter
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0967/1812/7429/files/20240220223802_65d529ca05787-1000x750.jpg?v=1771083792
   Price: £120.00 GBP
 - [M6 Dress Up Washers – Anodised Aluminium & Stainless Steel](https://jpcustoms.shop/products/universal-engine-bay-dress-up-kit-m6-fitment): Premium M6 dress up washers in anodised aluminium and stainless steel. Precision-engineered washer kit for show-quality engine bay detailing. Shop JP Customs.
-  Updated: 2026-11-18T21:23:49Z
+  Updated: 2026-12-18T03:29:29Z
   Vendor: Car Enhancements UK
   Product Type: dress up kit
   Availability: Available
@@ -1691,7 +1691,7 @@ JP Customs offers premium automotive parts, exterior upgrades, interior accessor
     Image: https://cdn.shopify.com/s/files/1/0967/1812/7429/files/dressupkitwashersmulti.jpg?v=1771260309
     Price: £12.00 GBP
 - [RGB Angel Eyes – Bluetooth Halo Kit with IP65 Waterproofing](https://jpcustoms.shop/products/v2-chaser-halo-bluetooth-rgb-halo-kit): Premium RGB angel eyes halo kit with Bluetooth control and IP65 waterproofing. CEUK V2 Chaser lighting for show-quality headlight upgrades. Shop JP Customs now.
-  Updated: 2026-10-12T09:26:01Z
+  Updated: 2026-12-18T03:29:29Z
   Vendor: Car Enhancements UK
   Product Type: halos
   Availability: Available
@@ -1703,119 +1703,119 @@ JP Customs offers premium automotive parts, exterior upgrades, interior accessor
     Availability: Available
     Price: £70.00 GBP
 - [Electronic Essential Oil Diffuser - AIRED. PRO1 Black Car](https://jpcustoms.shop/products/pro1-in-car-home-mini-luxury-electronic-rechargeable-essential-oils-diffuser-by-aired-black): Premium electronic essential oil diffuser by AIRED. Machined aluminium body, USB-C rechargeable, whisper-quiet diffusion. Perfect for cars & home. PRO1 Black.
-  Updated: 2026-12-05T13:38:04Z
+  Updated: 2026-12-18T03:29:30Z
   Vendor: AIRED.
   Product Type: Electronic Diffuser
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0967/1812/7429/files/50672B23-D067-4E26-A670-CBEDE6782130.jpg?v=1771367581
   Price: £55.00 GBP
 - [Electronic Essential Oil Diffuser - AIRED. PRO1 Silver Car](https://jpcustoms.shop/products/pro1-in-car-home-mini-luxury-electronic-rechargeable-essential-oils-diffuser-by-aired-silver): Premium electronic essential oil diffuser by AIRED. Machined aluminium body, USB-C rechargeable, whisper-quiet diffusion. Perfect for cars & home. PRO1 Silver.
-  Updated: 2026-11-27T21:22:03Z
+  Updated: 2026-12-18T03:29:30Z
   Vendor: AIRED.
   Product Type: Electronic Diffuser
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0967/1812/7429/files/B5911E78-35F1-4852-A8CE-E1DD4BAD7566.jpg?v=1771367581
   Price: £55.00 GBP
 - [Electronic Essential Oil Diffuser - AIRED. PRO1 Rose Gold](https://jpcustoms.shop/products/pro1-in-car-home-mini-luxury-electronic-rechargeable-essential-oils-diffuser-by-aired-rose-gold): Premium electronic essential oil diffuser by AIRED. Machined aluminium body, USB-C rechargeable, whisper-quiet diffusion. Perfect for cars & home. PRO1 Rose.
-  Updated: 2026-08-29T04:24:56Z
+  Updated: 2026-12-18T03:29:31Z
   Vendor: AIRED.
   Product Type: Electronic Diffuser
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0967/1812/7429/files/0661E33B-170B-4306-BCC2-3D35E19202B6.jpg?v=1771367580
   Price: £55.00 GBP
 - [Lavender Essential Oil - AIRED. 10ml Pure Natural Diffuser](https://jpcustoms.shop/products/aired-lavender-scented-essential-oil-aromatherapy-oil-10ml): Pure lavender essential oil by AIRED. 100% natural, promotes relaxation & stress relief. Perfect for diffusers, cars, home & aromatherapy. 10ml bottle.
-  Updated: 2026-08-29T04:24:56Z
+  Updated: 2026-12-18T03:29:31Z
   Vendor: AIRED.
   Product Type: Diffuser Oil
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0967/1812/7429/files/ChatGPTImageJan2_2026_02_42_47PM.png?v=1771367695
   Price: £8.00 GBP
 - [Invictus Diffuser Oil 10ml | AIRED. Premium Essential](https://jpcustoms.shop/products/aired-ventos-scented-essential-oil-aromatherapy-oil-10ml): Invictus diffuser oil by AIRED. 100% natural essential oil delivers bold, invigorating fragrance for vehicles & living spaces. 10ml concentrated.
-  Updated: 2026-08-29T04:24:57Z
+  Updated: 2026-12-18T03:29:32Z
   Vendor: AIRED.
   Product Type: Diffuser Oil
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0967/1812/7429/files/ChatGPTImageJan2_2026_03_06_26PM.png?v=1771367695
   Price: £8.00 GBP
 - [AIRED Invictus Car Diffuser Oil 10ml | Fresh Marine & Citrus Scent](https://jpcustoms.shop/products/aired-invictus-scented-essential-oil-aromatherapy-oil-10ml): AIRED Invictus diffuser oil 10ml. Fresh marine, citrus and light wood scent. Compatible with AIRED diffuser units and most diffuser systems. Dispatched in 1–2 days.
-  Updated: 2026-12-05T13:38:07Z
+  Updated: 2026-12-19T15:19:35Z
   Vendor: AIRED.
   Product Type: Diffuser Oil
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0967/1812/7429/files/ChatGPT_Image_Jan_2_2026_02_24_49_PM.png?v=1771367695
   Price: £8.00 GBP
 - [Linen Essential Oil - AIRED. 10ml Fresh Clean Aromatherapy](https://jpcustoms.shop/products/aired-city-linen-scented-essential-oil-aromatherapy-oil-10ml): City linen essential oil by AIRED. Fresh, clean fragrance for a crisp atmosphere. 100% natural aromatherapy oil. Perfect for diffusers, home & cars. 10ml.
-  Updated: 2026-08-29T04:24:58Z
+  Updated: 2026-12-18T03:29:33Z
   Vendor: AIRED.
   Product Type: Diffuser Oil
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0967/1812/7429/files/ChatGPTImageJan2_2026_03_00_25PM.png?v=1771367694
   Price: £8.00 GBP
 - [Mystery Essential Oil - AIRED. 10ml Random Scent Surprise](https://jpcustoms.shop/products/aired-mystery-scent-scented-essential-oil-aromatherapy-10ml-random-scent): Mystery essential oil by AIRED. Random premium scent from our collection, including unreleased exclusives. 100% natural. Perfect for diffusers & discovery.
-  Updated: 2026-08-29T04:24:58Z
+  Updated: 2026-12-18T03:29:33Z
   Vendor: AIRED.
   Product Type: Diffuser Oil
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0967/1812/7429/files/ChatGPTImageJan17_2026_01_39_42PM.png?v=1771367694
   Price: £8.00 GBP
 - [AIRED. New Car Diffuser Oil 10ml | Aromatherapy | JP Customs](https://jpcustoms.shop/products/aired-new-car-scented-essential-oil-aromatherapy-oil-10ml): AIRED. New Car aromatherapy diffuser oil — 100% natural, authentic new car scent. Perfect for car interiors, home & caravans. Compact 10ml bottle.
-  Updated: 2026-09-17T16:18:27Z
+  Updated: 2026-12-18T03:29:34Z
   Vendor: AIRED.
   Product Type: Diffuser Oil
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0967/1812/7429/files/ChatGPT_Image_Jan_2_2026_03_09_35_PM.png?v=1771367695
   Price: £8.00 GBP
 - [AIRED. Cherry Diffuser Oil 10ml | Aromatherapy | JP Customs](https://jpcustoms.shop/products/aired-cherry-scented-essential-oil-aromatherapy-oil-10ml): AIRED. Cherry aromatherapy diffuser oil — 100% natural, sweet & fruity scent. Perfect for cars, home & caravans. Uplifting cherry fragrance in a 10ml bottle.
-  Updated: 2026-12-05T13:38:06Z
+  Updated: 2026-12-18T03:29:34Z
   Vendor: AIRED.
   Product Type: Diffuser Oil
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0967/1812/7429/files/ChatGPT_Image_Jan_2_2026_03_19_56_PM.png?v=1771367694
   Price: £8.00 GBP
 - [Pumpkin Spice Diffuser Oil 10ml | AIRED. Premium](https://jpcustoms.shop/products/aired-pumpkin-spice-scented-essential-oil-aromatherapy-oil-10ml): Pumpkin spice diffuser oil by AIRED. 100% natural essential oil delivers warm, seasonal fragrance for cars & homes. 10ml concentrated formula.
-  Updated: 2026-08-29T04:24:59Z
+  Updated: 2026-12-18T03:29:35Z
   Vendor: AIRED.
   Product Type: Diffuser Oil
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0967/1812/7429/files/ChatGPT_Image_Jan_2_2026_01_59_56_PM.png?v=1771367693
   Price: £8.00 GBP
 - [One Million Essential Oil - AIRED. 10ml Bold Spicy Fragrance](https://jpcustoms.shop/products/aired-one-million-scented-essential-oil-aromatherapy-oil-10ml): One Million essential oil by AIRED. Bold spicy-sweet fragrance with citrus & amber notes. 100% natural, energizing scent. Perfect for diffusers & cars. 10ml.
-  Updated: 2026-11-27T21:22:00Z
+  Updated: 2026-12-18T03:29:35Z
   Vendor: AIRED.
   Product Type: Diffuser Oil
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0967/1812/7429/files/ChatGPT_Image_Jan_2_2026_02_21_09_PM.png?v=1771367694
   Price: £8.00 GBP
 - [Amber Oud Essential Oil - AIRED. 10ml Luxury Warm Fragrance](https://jpcustoms.shop/products/aired-amber-oud-scented-essential-oil-aromatherapy-oil-10ml): Amber oud essential oil by AIRED. Rich, warm luxury fragrance with deep resinous notes. 100% natural. Perfect for diffusers, relaxation & cars. 10ml bottle.
-  Updated: 2026-12-03T13:24:06Z
+  Updated: 2026-12-18T03:29:35Z
   Vendor: AIRED.
   Product Type: Diffuser Oil
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0967/1812/7429/files/ChatGPT_Image_Jan_2_2026_03_11_52_PM.png?v=1771367695
   Price: £8.00 GBP
 - [Savage Blue Diffuser Oil 10ml | AIRED. Premium Essential](https://jpcustoms.shop/products/aired-savage-blue-scented-essential-oil-aromatherapy-oil-10ml): Savage blue diffuser oil by AIRED. 100% natural essential oil delivers refined, masculine fragrance for vehicles & living spaces. 10ml concentrated.
-  Updated: 2026-10-16T16:45:27Z
+  Updated: 2026-12-18T03:29:36Z
   Vendor: AIRED.
   Product Type: Diffuser Oil
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0967/1812/7429/files/ChatGPTImageJan2_2026_02_34_14PM_6da50688-3ea9-4f16-a8ca-2e98b3c99dca.png?v=1771367697
   Price: £8.00 GBP
 - [BMW M140i Rear Diffuser F20 | Maxton Racing V4 10mm](https://jpcustoms.shop/products/maxton-design-street-pro-durability-rear-diffuser-v4-bmw-m140i-2016-2019): BMW M140i rear diffuser by Maxton Racing. 10mm thick ABS V4 for F20 (2016-2019). Enhanced durability, matte black finish. Track-proven strength. UK stock.
-  Updated: 2026-09-28T10:38:29Z
+  Updated: 2026-12-18T03:29:36Z
   Vendor: Car Enhancements UK
   Product Type: Splitters
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0967/1812/7429/files/20210319173139_6054dffb68d32-1280x720.jpg?v=1771536954
   Price: £146.00 GBP
 - [BMW 1 Series Carbon Mirror Caps V Style F20 F21 | 2011-19](https://jpcustoms.shop/products/v-style-pre-preg-carbon-fibre-replacement-mirror-covers-for-bmw-1-series-f20-f21-11-19): BMW 1 Series carbon mirror caps in V Style. Premium pre-preg carbon fibre for F20 F21 (2011-19). UV-protected high-gloss finish. UK engineered quality.
-  Updated: 2026-09-23T09:48:24Z
+  Updated: 2026-12-18T03:29:39Z
   Vendor: Carbon Factory
   Product Type: Mirror Covers
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0967/1812/7429/files/pre-preg-carbon-mirror-covers-default-title-v-style-pre-preg-carbon-fibre-replacement-mirror-covers-for-bmw-1-series-f20-f21-11-19-66183091388799.jpg?v=1772663895
   Price: £200.00 GBP
 - [BMW F06 Carbon Fibre Exhaust Tip 92mm F12 F13 640D | UK](https://jpcustoms.shop/products/carbon-fibre-exhaust-tip-for-bmw-f06-f12-f13-bmw-6-series-640d): BMW F06 carbon fibre exhaust tip with 92mm outlet. Premium UV-protected finish for F12 F13 640D. Perforated inner wall. 70mm inlet. UK engineered quality.
-  Updated: 2026-11-18T19:02:21Z
+  Updated: 2026-12-18T03:29:39Z
   Vendor: Carbon Factory
   Product Type: Exhaust Tips
   Availability: Available
@@ -1837,7 +1837,7 @@ JP Customs offers premium automotive parts, exterior upgrades, interior accessor
     Image: https://cdn.shopify.com/s/files/1/0967/1812/7429/files/carbon-fibre-exhaust-tips-chrome-carbon-fibre-exhaust-tip-for-bmw-f06-f12-f13-bmw-6-series-640d-65255204946303.jpg?v=1772663923
     Price: £50.00 GBP
 - [BMW F20 Rear Side Splitters | Maxton Racing V3 | M-Pack](https://jpcustoms.shop/products/maxton-design-street-pro-durability-rear-side-splitters-v3-bmw-1-f20-m-pack-facelift-m140i-2015-2019): BMW F20 rear side splitters by Maxton Racing. 10mm ABS, TÜV , UV resistant. Perfect for M-Pack & M140i 2015-2019. Track-proven durability. UK stock.
-  Updated: 2026-09-28T10:38:28Z
+  Updated: 2026-12-18T03:29:40Z
   Vendor: Car Enhancements UK
   Product Type: Splitters
   Availability: Available
@@ -1849,119 +1849,119 @@ JP Customs offers premium automotive parts, exterior upgrades, interior accessor
     Availability: Available
     Price: £86.00 GBP
 - [Audi A1 8X Front Splitter | Maxton Design | JP Customs](https://jpcustoms.shop/products/maxton-design-front-splitter-audi-a1-preface-model): Audi A1 8X front splitter by Maxton Design. Preface fitment, ABS plastic, UV resistant. Precision styled for a sharper, aggressive look. UK stock.
-  Updated: 2026-09-18T12:50:44Z
+  Updated: 2026-12-18T03:29:40Z
   Vendor: Car Enhancements UK
   Product Type: Splitter
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0967/1812/7429/files/809-audi-a1-dyfuzory-002wm-1280x720.jpg?v=1776794383
   Price: £160.00 GBP
 - [Diffuser Oil Aromatherapy | AIRED Tutti Frutti 10ml](https://jpcustoms.shop/products/aired-tutti-fruitti-scented-essential-oil-aromatherapy-oil-10ml): Diffuser oil aromatherapy by AIRED. Tutti Frutti 10ml blend for uplifting, fruity fragrance. Perfect for home & car diffusers. Natural scent, premium quality.
-  Updated: 2026-08-29T04:25:06Z
+  Updated: 2026-12-18T03:29:41Z
   Vendor: AIRED.
   Product Type: Diffuser Oil
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0967/1812/7429/files/BABEDABA-1109-40C9-9C11-B622FE04E363.jpg?v=1776798782
   Price: £8.00 GBP
 - [Diffuser Oil Aromatherapy | AIRED Baby Powder 10ml](https://jpcustoms.shop/products/aired-baby-powder-scented-essential-oil-aromatherapy-oil-10ml): Diffuser oil aromatherapy by AIRED. Baby Powder 10ml blend for a soft, comforting fragrance. Perfect for home & car diffusers. Natural scent, premium quality.
-  Updated: 2026-08-29T04:25:06Z
+  Updated: 2026-12-18T03:29:41Z
   Vendor: AIRED.
   Product Type: Diffuser Oil
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0967/1812/7429/files/6596DCD1-61DB-4967-97BC-3326F2BD12D0.jpg?v=1776798781
   Price: £8.00 GBP
 - [Diffuser Oil Aromatherapy | AIRED Lime Basil Mandarin 10ml](https://jpcustoms.shop/products/aired-lime-basil-mandarin-scented-essential-oil-aromatherapy-oil-10ml): Diffuser oil aromatherapy by AIRED. Lime Basil & Mandarin 10ml — fresh, zesty scent perfect for home & car diffusers. Natural fragrance, premium quality.
-  Updated: 2026-08-29T04:25:06Z
+  Updated: 2026-12-18T03:29:42Z
   Vendor: AIRED.
   Product Type: Diffuser Oil
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0967/1812/7429/files/64071616-8EC1-43E6-BA83-A4619BF9D87B.jpg?v=1776798782
   Price: £8.00 GBP
 - [Diffuser Oil Aromatherapy | AIRED Parma Violets 10ml](https://jpcustoms.shop/products/aired-parma-violets-scented-essential-oil-aromatherapy-oil-10ml): Diffuser oil aromatherapy by AIRED. Parma Violets 10ml blend for a sweet, floral fragrance. Perfect for home & car diffusers. Natural scent, premium quality.
-  Updated: 2026-09-17T16:18:26Z
+  Updated: 2026-12-18T03:29:42Z
   Vendor: AIRED.
   Product Type: Diffuser Oil
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0967/1812/7429/files/3CC66198-3949-4178-9711-E9277BE95B2C.jpg?v=1776798781
   Price: £8.00 GBP
 - [Diffuser Oil Aromatherapy | AIRED Rhubarb & Custard 10ml](https://jpcustoms.shop/products/aired-rhubarb-custard-scented-essential-oil-aromatherapy-oil-10ml): Diffuser oil aromatherapy by AIRED. Rhubarb & Custard 10ml, a sweet nostalgic scent perfect for home & car diffusers. Natural fragrance, premium quality.
-  Updated: 2026-08-29T04:25:07Z
+  Updated: 2026-12-18T03:29:42Z
   Vendor: AIRED.
   Product Type: Diffuser Oil
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0967/1812/7429/files/28DADB27-123E-4D84-905B-1F81D60F1462.jpg?v=1776798782
   Price: £8.00 GBP
 - [Diffuser Oil Aromatherapy | AIRED Watermelon 10ml](https://jpcustoms.shop/products/aired-watermelon-scented-essential-oil-aromatherapy-oil-10ml): Diffuser oil aromatherapy by AIRED. Watermelon 10ml blend for a fresh, fruity fragrance. Perfect for home & car diffusers. Natural scent, premium quality.
-  Updated: 2026-08-29T04:25:08Z
+  Updated: 2026-12-18T03:29:43Z
   Vendor: AIRED.
   Product Type: Diffuser Oil
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0967/1812/7429/files/5A067F7E-0F51-4CAF-AE60-5649F017BFF2.jpg?v=1776798781
   Price: £8.00 GBP
 - [Diffuser Oil Aromatherapy | AIRED Watermelon 10ml](https://jpcustoms.shop/products/aired-banana-scented-essential-oil-aromatherapy-oil-10ml): Diffuser oil aromatherapy by AIRED. Watermelon 10ml blend for a fresh, fruity fragrance. Perfect for home & car diffusers. Natural scent, premium quality.
-  Updated: 2026-08-29T04:25:08Z
+  Updated: 2026-12-18T03:29:43Z
   Vendor: AIRED.
   Product Type: Diffuser Oil
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0967/1812/7429/files/6CD48042-974E-4201-BF1E-DEAB5AE7CFC4.jpg?v=1776798787
   Price: £8.00 GBP
 - [Diffuser Oil Aromatherapy | AIRED Rainbow Drops 10ml](https://jpcustoms.shop/products/aired-rainbow-drops-scented-essential-oil-aromatherapy-oil-10ml): Diffuser oil aromatherapy by AIRED. Rainbow Drops 10ml blend for a sweet, fruity fragrance. Perfect for home & car diffusers. Natural scent, premium quality.
-  Updated: 2026-08-29T04:25:08Z
+  Updated: 2026-12-18T03:29:44Z
   Vendor: AIRED.
   Product Type: Diffuser Oil
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0967/1812/7429/files/96C013BF-1310-4281-9B7B-D5114870CEBF.jpg?v=1776798787
   Price: £8.00 GBP
 - [Diffuser Oil Aromatherapy | AIRED Snow Angel 10ml](https://jpcustoms.shop/products/aired-snow-angel-scented-essential-oil-aromatherapy-oil-10ml): Diffuser oil aromatherapy by AIRED. Snow Angel 10ml blend for a soft, powdery fragrance. Perfect for home & car diffusers. Natural scent, premium quality.
-  Updated: 2026-08-29T04:25:09Z
+  Updated: 2026-12-18T03:29:44Z
   Vendor: AIRED.
   Product Type: Diffuser Oil
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0967/1812/7429/files/C0A3CBEB-F156-4C59-81C5-5B13D3EA9AD0.jpg?v=1776798787
   Price: £8.00 GBP
 - [Diffuser Oil Aromatherapy | AIRED Vanilla 10ml](https://jpcustoms.shop/products/aired-vanilla-scented-essential-oil-aromatherapy-oil-10ml): Diffuser oil aromatherapy by AIRED. Vanilla 10ml for a warm, sweet & comforting fragrance. Perfect for home & car diffusers. Natural scent, premium quality.
-  Updated: 2026-08-29T04:25:10Z
+  Updated: 2026-12-18T03:29:44Z
   Vendor: AIRED.
   Product Type: Diffuser Oil
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0967/1812/7429/files/FB67701D-7AD8-4A2F-BCC4-90A9B811C78A.jpg?v=1776798787
   Price: £8.00 GBP
 - [Diffuser Oil Aromatherapy | AIRED Coconut 10ml](https://jpcustoms.shop/products/aired-coconut-scented-essential-oil-aromatherapy-oil-10ml): Diffuser oil aromatherapy by AIRED. Coconut 10ml for a warm, tropical & exotic fragrance. Perfect for home & car diffusers. Natural scent, premium quality.
-  Updated: 2026-08-29T04:25:10Z
+  Updated: 2026-12-18T03:29:45Z
   Vendor: AIRED.
   Product Type: Diffuser Oil
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0967/1812/7429/files/83A66F53-34B4-44D2-B522-033CE7EE2804.jpg?v=1776798787
   Price: £8.00 GBP
 - [Diffuser Oil Aromatherapy | AIRED Ocean Drift 10ml](https://jpcustoms.shop/products/aired-ocean-drift-scented-essential-oil-aromatherapy-oil-10ml): Diffuser oil aromatherapy by AIRED. Ocean Drift 10ml blend for a fresh, aquatic fragrance. Perfect for home & car diffusers. Natural scent, premium quality.
-  Updated: 2026-12-05T13:38:11Z
+  Updated: 2026-12-18T03:29:45Z
   Vendor: AIRED.
   Product Type: Diffuser Oil
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0967/1812/7429/files/9AB029D8-2DD4-4F6B-8F9D-F3E912CC32D6.jpg?v=1776798786
   Price: £8.00 GBP
 - [Diffuser Oil Aromatherapy | AIRED Coco & Sandalwood 10ml](https://jpcustoms.shop/products/aired-coco-sandalwood-scented-essential-oil-aromatherapy-oil-10ml): Diffuser oil aromatherapy by AIRED. Coco & Sandalwood 10ml blend for a rich, woody fragrance. Perfect for home & car diffusers. Natural scent, premium quality.
-  Updated: 2026-08-29T04:25:11Z
+  Updated: 2026-12-18T03:29:46Z
   Vendor: AIRED.
   Product Type: Diffuser Oil
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0967/1812/7429/files/2CA3E4A2-2AA6-4567-9420-4E2E4E7FED78.jpg?v=1776798787
   Price: £8.00 GBP
 - [Diffuser Oil Aromatherapy | AIRED Cookie Dough 10ml](https://jpcustoms.shop/products/aired-cookie-dough-scented-essential-oil-aromatherapy-oil-10ml): Diffuser oil aromatherapy by AIRED. Cookie Dough 10ml for a warm, sweet & indulgent scent. Perfect for home & car diffusers. Natural fragrance, premium quality.
-  Updated: 2026-08-29T04:25:11Z
+  Updated: 2026-12-18T03:29:46Z
   Vendor: AIRED.
   Product Type: Diffuser Oil
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0967/1812/7429/files/60040CD7-970B-485A-8233-00FBF0FD56B6.jpg?v=1776798787
   Price: £8.00 GBP
 - [Ultra Bright 4 LED Micro R65 Strobe Grille Lamp | IP67 Amber 9–30V](https://jpcustoms.shop/products/ultra-bright-4-led-micro-r65-strobe-grille-lamp): Compact 4 LED micro R65 strobe grille lamp. 26 flash patterns, IP67, 9–30V DC. ECE R65 & R10 . Ideal for recovery, utility and emergency vehicles.
-  Updated: 2026-12-03T19:51:47Z
+  Updated: 2026-12-18T03:29:47Z
   Vendor: Lightbar UK Limited
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0967/1812/7429/files/1st-scaled.jpg?v=1778959012
   Price: £19.00 GBP
 - [Lightbar UK HALO Series LED Strobe Grille Lamp | Marker Light IP67/IP69K](https://jpcustoms.shop/products/lightbar-uk-halo-series-led-strobe-grille-lamp-with-marker-lamp-function): HALO Series dual-function strobe and marker lamp. 21 flash patterns, IP67/IP69K, 12–24V. ECE R65 & R10 . Reduces wiring for professional installs.
-  Updated: 2026-11-06T23:19:06Z
+  Updated: 2026-12-18T03:29:47Z
   Vendor: Lightbar UK Limited
   Product Type: 
   Availability: Available
@@ -1982,7 +1982,7 @@ JP Customs offers premium automotive parts, exterior upgrades, interior accessor
     Availability: Available
     Price: £25.00 GBP
 - [Mazda MX5 Mk1 NA Uprated Polyurethane Suspension Bush Kit (1991-1998) | Godflex](https://jpcustoms.shop/products/mazda-mx5-mk1-1991-1998-na-front-rear-suspension-arm-bushes): Upgrade your Mazda MX5 Mk1 NA (1991-1998) with Godflex uprated polyurethane front & rear suspension arm bushes. Shore A85, CNC aluminium sleeves & custom colours.
-  Updated: 2026-09-01T15:29:27Z
+  Updated: 2026-12-18T03:29:48Z
   Vendor: My Store
   Product Type: Performance Bushing
   Availability: Available
@@ -1994,7 +1994,7 @@ JP Customs offers premium automotive parts, exterior upgrades, interior accessor
     Availability: Available
     Price: £263.99 GBP
 - [Honda Civic Type R EP3 Uprated Polyurethane Suspension Bush Kit (2001-2005) | Godflex](https://jpcustoms.shop/products/honda-civic-type-r-ep3-2001-2005-front-rear-suspension-arm-anti-roll-bar-bushes): Upgrade your Honda Civic Type R EP3 (2001-2005) with Godflex uprated polyurethane front & rear arm and ARB bushes. Better handling & custom colours available.
-  Updated: 2026-11-26T13:29:07Z
+  Updated: 2026-12-18T03:29:49Z
   Vendor: My Store
   Product Type: Performance Bushing
   Availability: Available
@@ -2006,7 +2006,7 @@ JP Customs offers premium automotive parts, exterior upgrades, interior accessor
     Availability: Available
     Price: £179.99 GBP
 - [VW Golf Mk4 GTi Uprated Polyurethane Suspension Bush Kit (1997-2004) | Godflex](https://jpcustoms.shop/products/vw-golf-mk4-incl-gti-1997-2004-front-suspension-arm-rear-beam-mounting-bushes): Upgrade your VW Golf Mk4 or GTi (1997-2004) with Godflex uprated polyurethane front arm & rear beam bushes. Improved handling, durability & custom colours available.
-  Updated: 2026-08-29T04:25:14Z
+  Updated: 2026-12-18T03:29:50Z
   Vendor: My Store
   Product Type: Performance Bushing
   Availability: Available
@@ -2024,7 +2024,7 @@ JP Customs offers premium automotive parts, exterior upgrades, interior accessor
     Availability: Available
     Price: £120.00 GBP
 - [Ford Focus ST & RS Mk2 Uprated Polyurethane Full Bush Kit (2005-2010) | Godflex](https://jpcustoms.shop/products/ford-focus-st-mk2-2005-2010-full-bush-kit): Upgrade your Ford Focus ST or RS Mk2 (2005-2010) with Godflex uprated polyurethane full bush kit. Front & rear arms, ARB bushes & custom colours available.
-  Updated: 2026-11-10T11:04:07Z
+  Updated: 2026-12-18T03:29:51Z
   Vendor: My Store
   Product Type: Performance Bushing
   Availability: Available
@@ -2042,7 +2042,7 @@ JP Customs offers premium automotive parts, exterior upgrades, interior accessor
     Availability: Available
     Price: £170.00 GBP
 - [Ford Fiesta Mk7 ST Polyurethane Suspension Bush Kit (2008-2017) | Godflex](https://jpcustoms.shop/products/ford-fiesta-mk7-st-2008-2017-front-suspension-arms-rear-axle-beam-anti-roll-bar-bushes): Godflex® Front Suspension Arms, Rear Axle Beam & Front Anti Roll Bar Bushes For Ford Fiesta Mk7 ST (2008-2017) 🚗 PRODUCT OVERVIEW: Upgrade your Ford Fiesta ST's suspension performance with this complete Godflex® polyurethane bush kit. Designed to replace the factory rubber bushes in the front suspension arms, rear axle beam, and front anti-roll bar, these uprated bushes deliver improved handling precision, reduced unwanted movement, and enhanced vehicle stability. Manufactured from high-performance Shore A85 polyurethane, Godflex bushes are built to withstand the demands of fast road, track day, and performance driving while offering significantly greater durability than standard rubber alternatives. ⚙️ KEY FEATURES: Improves suspension precision and steering response Reduces unwanted suspension movement and flex Enhances vehicle stability and cornering confidence Manufactured from Shore A85 high-performance polyurethane Resistant to oil, fuel, road salt, and environmental contaminants Grease-retaining design helps minimise squeaking and maintenance Long-lasting upgrade over OEM rubber bushes 📏 VEHICLE FITMENT: Ford Fiesta Mk7 ST Years: 2008–2017 Application: Front Wishbone Bushes Rear Axle Beam Bushes Front Anti Roll Bar Bushes (19mm) OEM Reference Numbers: Rear Axle Beam: 1805815 Front Arm: 1796132 / C1BC-3042-AA / 1737305 / 8V51-3051-BH Front Arm: 1796133 / C1BC-3051-AA / 1737309 / 8V51-3042-BH Front Anti Roll Bar Bushes: 2002588 🔩 SPECIFICATIONS: Material: Shore A85 Performance Polyurethane Anti Roll Bar Size: 19mm Precision CNC Machined Sleeves Included Suitable for fast road and performance applications 📦 WHAT'S INCLUDED: 2 × Polyurethane Front Wishbone Rear Bushes 2 × Polyurethane Front Wishbone Front Bushes 2 × Polyurethane Rear Axle Beam Mounting Bushes 2 × Polyurethane Front Anti Roll Bar Bushes (19mm) 6 × CNC Machined Inner Sleeves High-Performance Bushing Grease 🎨 COLOUR OPTIONS: Choose from our signature Godflex® finishes: Deep Space Blue Aztec Yellow Gold Vortex Red Violet Flip Cosmic Green Want something unique? Select "Custom Colour" and leave a note at checkout. We can manufacture bushes in virtually any colour on request. 🛠️ INSTALLATION: Direct replacement for factory bushes Professional installation recommended Suitable for performance road and track applications 📦 PRODUCTION & DELIVERY: Manufactured to order Individual items: Up to 2 working days handling time Full transformation kits: 3–4 working days handling time 🌍 SHIPPING: UK and international delivery available 🔒 WHY BUY FROM US: Premium-quality performance polyurethane bushes Custom colour options available Precision-engineered for performance and durability Fast, reliable customer support
-  Updated: 2026-08-29T04:25:15Z
+  Updated: 2026-12-18T03:29:51Z
   Vendor: My Store
   Product Type: Performance Bushing
   Availability: Available
@@ -2060,14 +2060,14 @@ JP Customs offers premium automotive parts, exterior upgrades, interior accessor
     Availability: Available
     Price: £150.00 GBP
 - [32-Piece Car Detailing Brush & Microfibre Towel Cleaning Kit | Interior & Exterior](https://jpcustoms.shop/products/car-cleaning-kit-car-wash-supplies-including-towel-sponge-brush-32pcs-set): Complete 32-piece car detailing kit with soft brushes & microfibre drying towel. Safely cleans vents, trim, wheels & more. Ideal for home & professional use.
-  Updated: 2026-09-15T17:19:46Z
+  Updated: 2026-12-18T03:29:53Z
   Vendor: Mira Sales
   Product Type: In Car
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0967/1812/7429/files/TBD0606717201.jpg?v=1780857079
   Price: £16.00 GBP
 - [AXISDefender Covert R65 Dual Colour LED Warning Lamp 12/24V | IP69K | JP Customs](https://jpcustoms.shop/products/axisdefender™-covert-r65-ta2-dual-colour-led-fend-off-lamp-12-24v): AXISDefender Covert R65- dual colour LED warning lamp. 8×5W LEDs, IP69K, 13 flash patterns, 12/24V. Ideal for emergency, recovery & utility vehicles.
-  Updated: 2026-11-30T10:31:05Z
+  Updated: 2026-12-18T03:29:53Z
   Vendor: Lightbar UK Limited
   Product Type: 
   Availability: Available
@@ -2085,7 +2085,7 @@ JP Customs offers premium automotive parts, exterior upgrades, interior accessor
     Availability: Available
     Price: £38.00 GBP
 - [501 LED Interior Bulb T10 W5W | Ultra Bright Ambient Light | 5 Colours | Car Enhancements UK](https://jpcustoms.shop/products/britevue-501-interior-led-bulb-ultra-bright-ambient-light-t10-w5w): Upgrade your interior with the CEUK 501 T10 W5W LED bulb. Plug-and-play, 500k+ hour lifespan, 5 colours. Fits dome, map, footwell & glove box lights.
-  Updated: 2026-12-05T23:21:01Z
+  Updated: 2026-12-18T03:29:55Z
   Vendor: Car Enhancements UK
   Product Type: 
   Availability: Available
@@ -2115,40 +2115,40 @@ JP Customs offers premium automotive parts, exterior upgrades, interior accessor
 ## Collections
 
 - [🔧Vehicle upgrades🔧](https://jpcustoms.shop/collections/vehicle-upgrades): Vehicle upgrades. Premium automotive parts, exterior styling, lighting, and accessories. Show-ready finishes, precise engineering. UK stock.
-  Updated: 2026-11-08T12:24:16Z
+  Updated: 2026-12-17T00:54:10Z
   Total Products: 29
 - [🧴Air Fresheners🧴](https://jpcustoms.shop/collections/air-fresheners): Car air fresheners premium. Luxury vehicle fragrances, long-lasting scents. Refillable designs, 8-week duration. Bold, elegant options. UK stock.
-  Updated: 2026-06-06T03:59:42Z
+  Updated: 2026-12-17T00:54:10Z
   Total Products: 28
 - [⭐Exterior Asthetics⭐](https://jpcustoms.shop/collections/exterior-aesthetics): Exterior car accessories. Premium styling parts, light guards, sunstrips, and upgrades. Show-ready finishes, precise fit. UK stock.
-  Updated: 2026-09-26T11:26:48Z
+  Updated: 2026-12-17T00:54:10Z
   Total Products: 31
 - [💡Lighting Upgrades💡](https://jpcustoms.shop/collections/lighting-upgrades): Car LED lighting. Premium upgrades for headlights, interior, and exterior. Bright, energy-efficient, precise fit. Show-ready quality. UK stock.
-  Updated: 2026-07-28T11:35:23Z
+  Updated: 2026-12-17T00:54:10Z
   Total Products: 20
 - [Interior Upgrades😎](https://jpcustoms.shop/collections/interior-upgrades): Premium car interior parts. Luxury upgrades, billet aluminium trim, lighting, and accessories. Show-ready finishes, precise fit. UK stock.
-  Updated: 2026-08-05T11:34:11Z
+  Updated: 2026-12-17T00:54:10Z
   Total Products: 20
 - [🫧Car Care🫧](https://jpcustoms.shop/collections/car-care): Car detailing products. Premium snow foam, polish, ceramic spray, and wax. Professional-grade formulas, show-ready results. UK stock.
-  Updated: 2026-06-07T18:54:30Z
+  Updated: 2026-12-17T00:54:10Z
   Total Products: 7
 - [🔒Vehicle Protection🔒](https://jpcustoms.shop/collections/vehicle-protection): Vehicle protection accessories. Fire extinguishers, Faraday pouches, and security essentials. Premium quality, reliable protection. UK stock.
-  Updated: 2026-08-01T11:30:41Z
+  Updated: 2026-12-17T00:54:11Z
   Total Products: 2
 - [🛍️Merch🛍️](https://jpcustoms.shop/collections/merch): Car enthusiast clothing. Premium hoodies, t-shirts, and automotive apparel. Quality fabrics, bold designs. Show your passion. UK stock.
-  Updated: 2026-06-06T03:59:42Z
+  Updated: 2026-12-17T00:54:11Z
   Total Products: 4
 - [🪛Plate Fixing Kits🪛](https://jpcustoms.shop/collections/plate-fixing-kits): Plate fixing kits, number plate holders & mounts for all vehicles. Premium quality fittings for a secure, clean finish. Shop the full range at JP Customs.
-  Updated: 2026-09-26T11:26:48Z
+  Updated: 2026-12-17T00:54:11Z
   Total Products: 2
 - [Suspension Upgrades](https://jpcustoms.shop/collections/suspension-upgrades): Shop GodFlex uprated suspension bushes at JP Customs. Polyurethane bush kits for sharper handling, better geometry, and longer service life.
-  Updated: 2026-11-26T13:29:04Z
+  Updated: 2026-12-17T00:54:11Z
   Total Products: 5
 - [K-Braces 🏁](https://jpcustoms.shop/collections/k-braces): Shop premium K-Braces at JP Customs. Titanium or steel construction, bolt-on fitment, improved steering response and chassis stiffness.
-  Updated: 2026-11-08T12:24:16Z
+  Updated: 2026-12-17T00:54:11Z
   Total Products: 17
 - [Cargo Nets 🥅](https://jpcustoms.shop/collections/cargo-nets): Shop heavy-duty cargo nets at JP Customs. Secure your boot load with universal and vehicle-specific fitments. Durable, flexible, and easy to fit.
-  Updated: 2026-08-05T11:34:11Z
+  Updated: 2026-12-17T00:54:11Z
   Total Products: 10
 
 ## Blogs
@@ -2532,6 +2532,18 @@ JP Customs offers premium automotive parts, exterior upgrades, interior accessor
     Tags: automotive products, car accessories, car care, car mods
   - [Demystifying Car Mods: Solutions for Common Car Challenges](https://jpcustoms.shop/blogs/product-insights/demystifying-car-mods-solutions-for-common-car-challenges): Demystifying Car Mods: Solutions for Common Car Challenges
     Updated: 2026-12-11T18:02:24Z
+    Author: Jamie, JP Customs
+    Tags: automotive products, car accessories, car care, car mods
+  - [Essential Car Accessories for Every Season to Protect Your Vehicle](https://jpcustoms.shop/blogs/product-insights/essential-car-accessories-for-every-season-to-protect-your-vehicle): Essential Car Accessories for Every Season to Protect Your Vehicle
+    Updated: 2026-12-16T18:00:27Z
+    Author: Jamie, JP Customs
+    Tags: automotive products, car accessories, car care, car mods
+  - [Learn How Top Car Mods Can Improve Your Driving Efficiency](https://jpcustoms.shop/blogs/product-insights/learn-how-top-car-mods-can-improve-your-driving-efficiency): Learn How Top Car Mods Can Improve Your Driving Efficiency
+    Updated: 2026-12-17T18:02:21Z
+    Author: Jamie, JP Customs
+    Tags: automotive products, car accessories, car care, car mods
+  - [The Ultimate How-to Guide for Customising Your Ride with Car Mods](https://jpcustoms.shop/blogs/product-insights/the-ultimate-how-to-guide-for-customising-your-ride-with-car-mods): The Ultimate How-to Guide for Customising Your Ride with Car Mods
+    Updated: 2026-12-18T18:02:23Z
     Author: Jamie, JP Customs
     Tags: automotive products, car accessories, car care, car mods
 
