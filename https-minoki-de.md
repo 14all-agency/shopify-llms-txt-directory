@@ -6,12 +6,12 @@
 - Timezone: Europe/Berlin
 - Created At: 2026-02-12T12:33:32Z
 - Contact Email: info@minoki.de
-- Updated At: 2026-12-13T00:37:49.029Z
+- Updated At: 2026-12-20T00:43:01.577Z
 
 ## Products
 
 - [Teddybär Poster Kinderzimmer: Bär mit Bienen](https://minoki.de/products/teddybaer-mit-bienen): Teddybär-Poster fürs Kinderzimmer: ein neugieriger Bärenwelpe und seine Bienen-Freunde in zarten Aquarellfarben. Warmes Motiv, in A4 bis A1.
-  Updated: 2026-12-12T12:17:56Z
+  Updated: 2026-12-19T05:36:19Z
   Vendor: minoki
   Product Type: Poster
   Availability: Available
@@ -29,7 +29,7 @@
     Availability: Available
     Price: 39,90 € EUR
 - [Sonne Kinderzimmer Poster: Lachende Sonne](https://minoki.de/products/lachende-sonne): Sonne fürs Kinderzimmer: Das Poster mit lachender Sonne in warmen Gelb- und Naturtönen bringt ruhige, fröhliche Stimmung ins Baby- und Kinderzimmer.
-  Updated: 2026-11-26T08:16:20Z
+  Updated: 2026-12-19T05:36:34Z
   Vendor: minoki
   Product Type: Poster
   Availability: Available
@@ -47,7 +47,7 @@
     Availability: Available
     Price: 39,90 € EUR
 - [Bär auf dem Mond: Poster fürs Kinderzimmer](https://minoki.de/products/schlafender-baer-auf-dem-mond): Bär auf dem Mond: ein schlafender Teddybär auf einer pastellblauen Mondsichel zwischen Sternen. Das Poster schenkt dem Kinderzimmer Ruhe, in A4 bis A1.
-  Updated: 2026-11-26T08:16:20Z
+  Updated: 2026-12-19T05:36:38Z
   Vendor: minoki
   Product Type: Poster
   Availability: Available
@@ -65,7 +65,7 @@
     Availability: Available
     Price: 39,90 € EUR
 - [Maus auf dem Käsemond: Poster fürs Kinderzimmer](https://minoki.de/products/schlummernde-maus-auf-dem-kasemond): Schlummernde Maus auf dem Käsemond: ein verträumtes Kinderzimmer Poster in warmen Gelbtönen. Sanftes Aquarell fürs Babyzimmer, in A4 bis A1.
-  Updated: 2026-11-26T08:16:20Z
+  Updated: 2026-12-19T05:36:38Z
   Vendor: minoki
   Product Type: Poster
   Availability: Available
@@ -83,7 +83,7 @@
     Availability: Available
     Price: 39,90 € EUR
 - [Fuchs Poster Kinderzimmer: Fuchs im Blumenmeer](https://minoki.de/products/kleiner-fuchs-im-blumenmeer): Fuchs fürs Kinderzimmer: ein kleiner Fuchs zwischen zarten Blumen und Farn in warmen Beigetönen. Sanftes Aquarell-Poster, in A4 bis A1 erhältlich.
-  Updated: 2026-11-26T08:16:20Z
+  Updated: 2026-12-19T05:36:21Z
   Vendor: minoki
   Product Type: Poster
   Availability: Available
@@ -101,7 +101,7 @@
     Availability: Available
     Price: 39,90 € EUR
 - [Hasen Poster Kinderzimmer: Kleiner Hase im Gras](https://minoki.de/products/kleiner-hase-im-gras): Hasen-Poster fürs Kinderzimmer: ein kleiner Hase mit rosa Wangen im Gras, zart in Aquarell gemalt. Ruhiges Motiv fürs Babyzimmer, in A4 bis A1.
-  Updated: 2026-11-26T08:16:20Z
+  Updated: 2026-12-19T05:36:21Z
   Vendor: minoki
   Product Type: Poster
   Availability: Available
@@ -119,7 +119,7 @@
     Availability: Available
     Price: 39,90 € EUR
 - [Ziegen Poster Kinderzimmer: Baby-Ziege auf Wiese](https://minoki.de/products/kleine-baby-ziege-auf-der-wiese-kinderzimmer-poster): Ziegen-Poster fürs Kinderzimmer: eine sitzende Baby-Ziege auf der Blumenwiese in sanften Aquarelltönen. Freundliches Motiv fürs Babyzimmer, A4 bis A1.
-  Updated: 2026-12-12T12:17:46Z
+  Updated: 2026-12-19T05:36:17Z
   Vendor: minoki
   Product Type: Poster
   Availability: Available
@@ -137,7 +137,7 @@
     Availability: Available
     Price: 39,90 € EUR
 - [Rehkitz Poster Kinderzimmer: Rehkitz in Blumenwiese](https://minoki.de/products/kleines-rehkitz-in-der-blumenwiese-kinderzimmer-poster): Rehkitz-Poster fürs Kinderzimmer: ein Rehkitz zwischen Wildblumen und Gräsern in zarten Aquarellfarben. Ruhiges Waldtier-Motiv, in A4 bis A1.
-  Updated: 2026-11-26T08:16:20Z
+  Updated: 2026-12-19T05:36:33Z
   Vendor: minoki
   Product Type: Poster
   Availability: Available
@@ -155,7 +155,7 @@
     Availability: Available
     Price: 39,90 € EUR
 - [Reh Poster fürs Kinderzimmer: Lächelndes Reh](https://minoki.de/products/laechelndes-reh-kinderzimmer-poster): Reh-Poster fürs Kinderzimmer: ein lächelndes Reh mit rosa Wangen und weißen Flecken im Aquarellstil. Freundliches Motiv fürs Babyzimmer, A4 bis A1.
-  Updated: 2026-11-26T08:16:20Z
+  Updated: 2026-12-19T05:36:34Z
   Vendor: minoki
   Product Type: Poster
   Availability: Available
@@ -173,7 +173,7 @@
     Availability: Available
     Price: 39,90 € EUR
 - [Kleiner Biber in der Blumenwiese](https://minoki.de/products/kleiner-biber-in-der-blumenwiese-kinderzimmer-poster): Kinderzimmer Poster mit kleinem Biber in der Blumenwiese. Warme Braun- und Beigetöne im Aquarellstil sorgen für eine ruhige, natürliche Atmosphäre.
-  Updated: 2026-11-26T08:16:20Z
+  Updated: 2026-12-19T05:36:20Z
   Vendor: minoki
   Product Type: Poster
   Availability: Available
@@ -191,7 +191,7 @@
     Availability: Available
     Price: 39,90 € EUR
 - [Elefant Poster fürs Kinderzimmer: Kleiner Elefant](https://minoki.de/products/kleiner-elefant-kinderzimmer-poster): Elefanten-Poster fürs Kinderzimmer: ein kleiner grauer Elefant im Aquarellstil, in warmen Erdtönen. Ruhiges Safari-Motiv fürs Babyzimmer, in A4 bis A1.
-  Updated: 2026-11-27T12:56:18Z
+  Updated: 2026-12-19T05:36:21Z
   Vendor: minoki
   Product Type: Poster
   Availability: Available
@@ -209,7 +209,7 @@
     Availability: Available
     Price: 39,90 € EUR
 - [Waldtiere Poster Set: Hase, Bär und Fuchs](https://minoki.de/products/waldtiere-trio-hase-bar-fuchs-kinderzimmer-poster): Waldtiere Poster-Set fürs Kinderzimmer: Hase, Bär und Fuchs in sanften Aquarellfarben. Drei Motive, die an der Wand gut zusammenpassen, in A4 bis A1.
-  Updated: 2026-11-25T08:11:32Z
+  Updated: 2026-12-19T05:36:41Z
   Vendor: minoki
   Product Type: Poster
   Availability: Available
@@ -227,7 +227,7 @@
     Availability: Available
     Price: 89,90 € EUR
 - [Wolf Poster Kinderzimmer: Kleiner Wolfswelpe](https://minoki.de/products/kleiner-wolfswelpe-kinderzimmer-poster): Wolfswelpen-Poster fürs Kinderzimmer: ein kleiner Wolfswelpe in sanften Grau- und Beigetönen im Aquarellstil. Ruhiges Motiv fürs Babyzimmer, A4 bis A1.
-  Updated: 2026-11-18T00:36:18Z
+  Updated: 2026-12-19T05:36:30Z
   Vendor: minoki
   Product Type: Poster
   Availability: Available
@@ -245,7 +245,7 @@
     Availability: Available
     Price: 39,90 € EUR
 - [Dream Big Little One Poster fürs Kinderzimmer](https://minoki.de/products/dream-big-little-one-kinderzimmer-poster): „Dream big little one“ (Träum groß, Kleines) als Kinderzimmer Poster: moderne Typografie in sanften Naturtönen. Der Spruch fürs Babyzimmer, A4 bis A1.
-  Updated: 2026-11-26T08:16:20Z
+  Updated: 2026-12-19T05:36:13Z
   Vendor: minoki
   Product Type: Poster
   Availability: Available
@@ -263,7 +263,7 @@
     Availability: Available
     Price: 39,90 € EUR
 - [Faultier Poster Kinderzimmer: Little Dreamer](https://minoki.de/products/schlafendes-faultier-little-dreamer-kinderzimmer-poster): Faultier-Poster fürs Kinderzimmer: Little Dreamer, ein schlafendes Faultier auf dem Ast in sanftem Aquarell. Ruhiges Motiv fürs Babyzimmer, in A4 bis A1.
-  Updated: 2026-11-26T08:16:20Z
+  Updated: 2026-12-19T05:36:38Z
   Vendor: minoki
   Product Type: Poster
   Availability: Available
@@ -281,7 +281,7 @@
     Availability: Available
     Price: 39,90 € EUR
 - [Maus Poster Kinderzimmer: Tanzende Maus](https://minoki.de/products/tanzende-maus-mit-ganseblumchen-kinderzimmer-poster): Maus-Poster fürs Kinderzimmer: eine tanzende Maus mit Gänseblümchen in zarten Grau- und Weißtönen. Fröhliches, ruhiges Motiv fürs Babyzimmer, A4 bis A1.
-  Updated: 2026-11-26T08:16:19Z
+  Updated: 2026-12-19T05:36:40Z
   Vendor: minoki
   Product Type: Poster
   Availability: Available
@@ -299,7 +299,7 @@
     Availability: Available
     Price: 39,90 € EUR
 - [Bär und Biene im Heißluftballon: Poster](https://minoki.de/products/bar-und-biene-im-ganseblumchen-heissluftballon-kinderzimmer-poster): Bär und Biene im Gänseblümchen-Heißluftballon: ein verträumtes Kinderzimmer Poster in warmen Aquarelltönen. Fürs Baby- und Kinderzimmer, A4 bis A1.
-  Updated: 2026-11-26T08:16:20Z
+  Updated: 2026-12-19T05:36:12Z
   Vendor: minoki
   Product Type: Poster
   Availability: Available
@@ -317,7 +317,7 @@
     Availability: Available
     Price: 39,90 € EUR
 - [Heißluftballon Poster Kinderzimmer: Fuchs und Igel](https://minoki.de/products/fuchs-und-igel-im-heissluftballon-kinderzimmer-poster): Heißluftballon-Poster fürs Kinderzimmer: Fuchs und Igel im Korb eines blau-gelben Ballons, in Aquarell gemalt. Ein freundliches Motiv, in A4 bis A1.
-  Updated: 2026-11-18T00:36:21Z
+  Updated: 2026-12-19T05:36:15Z
   Vendor: minoki
   Product Type: Poster
   Availability: Available
@@ -335,7 +335,7 @@
     Availability: Available
     Price: 39,90 € EUR
 - [Naschbär mit Honig: Poster fürs Kinderzimmer](https://minoki.de/products/kleiner-naschbar-mit-honig-kinderzimmer-poster): Bär-Poster fürs Kinderzimmer: ein kleiner Naschbär mit Honigtopf, Bienen und Blumen in warmen Aquarelltönen. Fröhliches Motiv fürs Babyzimmer, A4 bis A1.
-  Updated: 2026-11-26T08:16:20Z
+  Updated: 2026-12-19T05:36:23Z
   Vendor: minoki
   Product Type: Poster
   Availability: Available
@@ -353,7 +353,7 @@
     Availability: Available
     Price: 39,90 € EUR
 - [Lamm Poster Kinderzimmer: Das kleine Lämmchen](https://minoki.de/products/das-kleine-lammchen-kinderzimmer-poster): Lamm-Poster fürs Kinderzimmer: ein Lämmchen-Porträt im Aquarellstil mit rosa Ohren und freundlichem Blick. Ruhiges Motiv fürs Babyzimmer, in A4 bis A1.
-  Updated: 2026-11-18T00:36:19Z
+  Updated: 2026-12-19T05:36:12Z
   Vendor: minoki
   Product Type: Poster
   Availability: Available
@@ -371,7 +371,7 @@
     Availability: Available
     Price: 39,90 € EUR
 - [Kälbchen Poster Kinderzimmer auf der Blumenwiese](https://minoki.de/products/kleines-kalbchen-auf-der-blumenwiese-kinderzimmer-poster): Kälbchen-Poster fürs Kinderzimmer: ein Kälbchen zwischen Blumen und Schmetterlingen in zarten Aquarellfarben. Freundliches Bauernhof-Motiv, in A4 bis A1.
-  Updated: 2026-11-26T08:16:20Z
+  Updated: 2026-12-19T05:36:32Z
   Vendor: minoki
   Product Type: Poster
   Availability: Available
@@ -389,7 +389,7 @@
     Availability: Available
     Price: 39,90 € EUR
 - [Bär Poster Kinderzimmer: Kleiner sitzender Bär](https://minoki.de/products/kleiner-sitzender-bar-kinderzimmer-poster): Bär-Poster fürs Kinderzimmer: ein kleiner sitzender Bär im Aquarellstil, in warmen Brauntönen. Gemütliches Motiv fürs Babyzimmer, in A4 bis A1 erhältlich.
-  Updated: 2026-11-26T08:16:21Z
+  Updated: 2026-12-19T05:36:24Z
   Vendor: minoki
   Product Type: Poster
   Availability: Available
@@ -407,7 +407,7 @@
     Availability: Available
     Price: 39,90 € EUR
 - [Nilpferd Poster Kinderzimmer: Kleines Nilpferd](https://minoki.de/products/kleines-nilpferd-kinderzimmer-poster): Nilpferd-Poster fürs Kinderzimmer: ein kleines Nilpferd in Grau und Rosa mit rosa Wangen im Aquarellstil. Freundliches Safari-Motiv, in A4 bis A1.
-  Updated: 2026-11-18T00:36:17Z
+  Updated: 2026-12-19T05:36:33Z
   Vendor: minoki
   Product Type: Poster
   Availability: Available
@@ -425,7 +425,7 @@
     Availability: Available
     Price: 39,90 € EUR
 - [Nashorn Poster Kinderzimmer: Kleines Nashorn](https://minoki.de/products/kleines-nashorn-kinderzimmer-poster): Nashorn-Poster fürs Kinderzimmer: ein kleines sitzendes Nashorn mit rosa Wangen im Aquarellstil. Sanftes Safari-Motiv fürs Babyzimmer, in A4 bis A1.
-  Updated: 2026-11-18T00:36:24Z
+  Updated: 2026-12-19T05:36:32Z
   Vendor: minoki
   Product Type: Poster
   Availability: Available
@@ -443,7 +443,7 @@
     Availability: Available
     Price: 39,90 € EUR
 - [Löwen Poster Kinderzimmer: Kleiner Löwenkönig](https://minoki.de/products/kleiner-lowenkonig-kinderzimmer-poster): Löwen-Poster fürs Kinderzimmer: ein kleiner Löwe mit Mähne und rosa Wangen im Aquarellstil. Warmes Safari-Motiv fürs Babyzimmer, in A4 bis A1.
-  Updated: 2026-11-18T00:36:17Z
+  Updated: 2026-12-19T05:36:23Z
   Vendor: minoki
   Product Type: Poster
   Availability: Available
@@ -461,7 +461,7 @@
     Availability: Available
     Price: 39,90 € EUR
 - [Enten Poster Kinderzimmer: Kleines Entlein](https://minoki.de/products/kleines-entlein-kinderzimmer-poster): Entlein-Poster fürs Kinderzimmer: ein kleines weißes Entlein mit orangefarbenem Schnabel im Aquarellstil. Sanftes Bauernhof-Motiv, in A4 bis A1.
-  Updated: 2026-11-24T12:08:05Z
+  Updated: 2026-12-19T05:36:31Z
   Vendor: minoki
   Product Type: Poster
   Availability: Available
@@ -479,7 +479,7 @@
     Availability: Available
     Price: 39,90 € EUR
 - [Waldfuchs Poster Kinderzimmer mit Pilzen und Farn](https://minoki.de/products/kleiner-waldfuchs-kinderzimmer-poster): Waldfuchs-Poster fürs Kinderzimmer: ein kleiner Fuchs zwischen Pilzen, Farn und Schmetterlingen im Aquarellstil. Warmes Motiv fürs Babyzimmer, A4 bis A1.
-  Updated: 2026-11-18T00:36:19Z
+  Updated: 2026-12-19T05:36:29Z
   Vendor: minoki
   Product Type: Poster
   Availability: Available
@@ -497,7 +497,7 @@
     Availability: Available
     Price: 39,90 € EUR
 - [Elefant mit Blume Poster fürs Kinderzimmer](https://minoki.de/products/kleiner-elefant-mit-blume-kinderzimmer-poster): Elefant mit Blume: ein freundliches Kinderzimmer Poster, auf dem ein kleiner Elefant eine blaue Blume hält. Sanfte Aquarellfarben, in A4 bis A1.
-  Updated: 2026-11-26T08:16:20Z
+  Updated: 2026-12-19T05:36:20Z
   Vendor: minoki
   Product Type: Poster
   Availability: Available
@@ -515,7 +515,7 @@
     Availability: Available
     Price: 39,90 € EUR
 - [Zebra Poster Kinderzimmer im Boho-Stil](https://minoki.de/products/kleines-zebra-im-boho-stil-kinderzimmer-poster): Zebra-Poster im Boho-Stil fürs Kinderzimmer: ein kleines Zebra mit zarten Blättern in Beigetönen. Ruhige Safari-Deko fürs Babyzimmer, in A4 bis A1.
-  Updated: 2026-11-22T17:12:58Z
+  Updated: 2026-12-19T05:36:34Z
   Vendor: minoki
   Product Type: Poster
   Availability: Available
@@ -533,7 +533,7 @@
     Availability: Available
     Price: 39,90 € EUR
 - [Bär mit blauer Blume: Poster fürs Kinderzimmer](https://minoki.de/products/kleiner-bar-mit-blauer-blume-kinderzimmer-poster): Bär-Poster fürs Kinderzimmer: ein kleiner Bär hält eine blaue Blume. Sanftes Aquarell in warmen Brauntönen für das Babyzimmer, in A4 bis A1.
-  Updated: 2026-11-26T08:16:17Z
+  Updated: 2026-12-19T05:36:19Z
   Vendor: minoki
   Product Type: Poster
   Availability: Available
@@ -551,7 +551,7 @@
     Availability: Available
     Price: 39,90 € EUR
 - [Giraffe Kinderzimmer Poster: Kleine Giraffe](https://minoki.de/products/kleine-giraffe-kinderzimmer-poster): Giraffe fürs Kinderzimmer: Das Poster „Kleine Giraffe“ im sanften Aquarellstil bringt warme Safari-Ruhe ins Babyzimmer, auch als Geschenk zur Geburt.
-  Updated: 2026-11-27T12:56:12Z
+  Updated: 2026-12-19T05:36:17Z
   Vendor: minoki
   Product Type: Poster
   Availability: Available
@@ -569,7 +569,7 @@
     Availability: Available
     Price: 39,90 € EUR
 - [Alpaka mit Schmetterling | Kinderzimmer Poster](https://minoki.de/products/kleines-alpaka-kinderzimmer-poster): Sanftes Alpaka Poster fürs Kinderzimmer: ein kleines Alpaka mit Schmetterling im Boho-Aquarellstil. Ruhige Naturtöne, erhältlich in A4 bis A1.
-  Updated: 2026-11-27T12:56:18Z
+  Updated: 2026-12-19T05:36:30Z
   Vendor: minoki
   Product Type: Poster
   Availability: Available
@@ -587,7 +587,7 @@
     Availability: Available
     Price: 39,90 € EUR
 - [Leuchtturm Poster Kinderzimmer: Ruhe am Meer](https://minoki.de/products/kleiner-leuchtturm-am-morgen-kinderzimmer-poster-16030078140746): Kinderzimmer-Poster Leuchtturm für eine ruhige Küstenstimmung. Eine schöne Geschenkidee zur Geburt oder Taufe – jetzt fürs Kinderzimmer auswählen.
-  Updated: 2026-11-09T11:02:10Z
+  Updated: 2026-12-19T05:36:22Z
   Vendor: minoki
   Product Type: Poster
   Availability: Available
@@ -605,7 +605,7 @@
     Availability: Available
     Price: 39,90 € EUR
 - [Meer Poster Kinderzimmer: Dünenweg zum Meer](https://minoki.de/products/duenenweg-zum-meer-kinderzimmer-poster): Kinderzimmer-Poster Meer bringt ruhige Küstenstimmung ins Babyzimmer. Eine schöne Geschenkidee zur Geburt oder Taufe – jetzt Lieblingsplatz gestalten.
-  Updated: 2026-11-09T11:02:11Z
+  Updated: 2026-12-19T05:36:14Z
   Vendor: minoki
   Product Type: Kinderzimmer-Poster
   Availability: Available
@@ -623,7 +623,7 @@
     Availability: Available
     Price: 39,90 € EUR
 - [Rehkitz & Häschen Poster fürs Kinderzimmer](https://minoki.de/products/rehkitz-haeschen-kinderzimmer-poster): Kinderzimmer-Poster Rehkitz & Häschen für eine ruhige, geborgene Atmosphäre. Eine liebevolle Geschenkidee zur Geburt oder Taufe. Jetzt entdecken.
-  Updated: 2026-11-09T11:02:11Z
+  Updated: 2026-12-19T05:36:37Z
   Vendor: minoki
   Product Type: Poster
   Availability: Available
@@ -641,7 +641,7 @@
     Availability: Available
     Price: 39,90 € EUR
 - [Fuchs auf Wolkenreise: Poster fürs Kinderzimmer](https://minoki.de/products/fuchs-auf-wolkenreise-kinderzimmer-poster): Das Kinderzimmer-Poster Fuchs schenkt dem Raum Ruhe und Fantasie. Eine schöne Geschenkidee zur Geburt oder Taufe – jetzt fürs Babyzimmer entdecken.
-  Updated: 2026-11-09T11:02:12Z
+  Updated: 2026-12-19T05:36:15Z
   Vendor: minoki
   Product Type: Poster
   Availability: Available
@@ -659,7 +659,7 @@
     Availability: Available
     Price: 39,90 € EUR
 - [Safari Poster Kinderzimmer: Giraffe & Elefant](https://minoki.de/products/kleine-safari-freunde-kinderzimmer-poster): Kinderzimmer-Poster Giraffe und Elefant in sanften Naturtönen für eine geborgene Raumatmosphäre. Als Geschenk zur Geburt oder Taufe entdecken.
-  Updated: 2026-11-09T11:02:13Z
+  Updated: 2026-12-19T05:36:18Z
   Vendor: minoki
   Product Type: Poster
   Availability: Available
@@ -677,7 +677,7 @@
     Availability: Available
     Price: 39,90 € EUR
 - [Kinderzimmer-Poster Rakete für kleine Weltraumfans](https://minoki.de/products/rakete-im-sternenhimmel-kinderzimmer-poster): Das Kinderzimmer-Poster Rakete bringt sanfte Weltraumstimmung ins Babyzimmer. Eine schöne Geschenkidee zur Geburt oder Taufe – jetzt entdecken.
-  Updated: 2026-10-14T21:41:55Z
+  Updated: 2026-12-19T05:36:36Z
   Vendor: minoki
   Product Type: Poster
   Availability: Available
@@ -695,7 +695,7 @@
     Availability: Available
     Price: 39,90 € EUR
 - [Kinderzimmer-Poster Hase – liebevolle Geschenkidee](https://minoki.de/products/kleines-haeschen-mit-schmetterling-kinderzimmer-poster): Kinderzimmer-Poster Hase für eine warme, ruhige Atmosphäre. Eine schöne Geschenkidee zur Geburt oder Taufe. Entdecke das zarte Tiermotiv.
-  Updated: 2026-10-14T21:41:51Z
+  Updated: 2026-12-19T05:36:32Z
   Vendor: minoki
   Product Type: Poster
   Availability: Available
@@ -713,7 +713,7 @@
     Availability: Available
     Price: 39,90 € EUR
 - [Kinderzimmer-Poster Bär – maritime Ruhe zum Träumen](https://minoki.de/products/baer-auf-segelfahrt-kinderzimmer-poster): Kinderzimmer-Poster Bär für eine ruhige, maritime Atmosphäre. Eine schöne Geschenkidee zur Geburt oder Taufe – jetzt fürs Kinderzimmer entdecken.
-  Updated: 2026-10-14T21:41:54Z
+  Updated: 2026-12-19T05:36:11Z
   Vendor: minoki
   Product Type: Poster
   Availability: Available
@@ -731,7 +731,7 @@
     Availability: Available
     Price: 39,90 € EUR
 - [Segelboot Poster Kinderzimmer unter der Sonne](https://minoki.de/products/kleines-segelboot-unter-der-sonne-kinderzimmer-poster): Kinderzimmer-Poster Segelboot in sanften Aquarelltönen für eine ruhige, maritime Atmosphäre. Als Geschenk entdecken und Meeresgefühl einziehen lassen.
-  Updated: 2026-11-09T11:02:14Z
+  Updated: 2026-12-19T05:36:33Z
   Vendor: minoki
   Product Type: Poster
   Availability: Available
@@ -749,7 +749,7 @@
     Availability: Available
     Price: 39,90 € EUR
 - [Fischerboot Poster fürs Kinderzimmer im Abendlicht](https://minoki.de/products/fischerboot-im-abendlicht-kinderzimmer-poster): Das Kinderzimmer-Poster Fischerboot bringt ruhige Meeresstimmung ins kleine Reich. Eine schöne Geschenkidee zur Geburt – jetzt Lieblingsplatz gestalten.
-  Updated: 2026-11-09T11:02:14Z
+  Updated: 2026-12-19T05:36:14Z
   Vendor: minoki
   Product Type: Poster
   Availability: Available
@@ -767,7 +767,7 @@
     Availability: Available
     Price: 39,90 € EUR
 - [Teddys Segelfahrt: Maritimes Kinderzimmer Poster](https://minoki.de/products/teddys-segelfahrt-kinderzimmer-poster): Das Kinderzimmer-Poster Teddybär bringt Ruhe und Fantasie ins Babyzimmer. Eine liebevolle Geschenkidee zur Geburt, Taufe oder zum Geburtstag.
-  Updated: 2026-11-09T11:02:15Z
+  Updated: 2026-12-19T05:36:40Z
   Vendor: minoki
   Product Type: Poster
   Availability: Available
@@ -785,7 +785,7 @@
     Availability: Available
     Price: 39,90 € EUR
 - [Kinderzimmer-Poster Segelboot – Ruhe und Fernweh](https://minoki.de/products/segelboot-im-abendlicht-kinderzimmer-poster): Das Kinderzimmer-Poster Segelboot schenkt dem Raum Ruhe und Weite. Eine schöne Geschenkidee zur Geburt oder Taufe – jetzt fürs Kinderzimmer entdecken.
-  Updated: 2026-10-14T21:41:52Z
+  Updated: 2026-12-19T05:36:39Z
   Vendor: minoki
   Product Type: Poster
   Availability: Available
@@ -803,7 +803,7 @@
     Availability: Available
     Price: 39,90 € EUR
 - [Häschen Poster Kinderzimmer auf der Blumenwiese](https://minoki.de/products/kleines-haeschen-blumenwiese-kinderzimmer-poster): Das Kinderzimmer-Poster Häschen bringt Wärme ins Babyzimmer und ist eine schöne Geschenkidee zur Geburt oder Taufe. Entdecke das sanfte Motiv.
-  Updated: 2026-11-09T11:02:16Z
+  Updated: 2026-12-19T05:36:31Z
   Vendor: minoki
   Product Type: Kinderzimmer Poster
   Availability: Available
@@ -821,7 +821,7 @@
     Availability: Available
     Price: 39,90 € EUR
 - [Kinderzimmer-Poster Elefant – Ruhe fürs Babyzimmer](https://minoki.de/products/elefantenfreunde-unterm-sternenhimmel-kinderzimmer-poster): Das Kinderzimmer-Poster Elefant schafft eine geborgene Atmosphäre und ist eine schöne Geschenkidee zur Geburt oder Taufe. Entdecke das sanfte Motiv.
-  Updated: 2026-11-22T17:12:58Z
+  Updated: 2026-12-19T05:36:14Z
   Vendor: minoki
   Product Type: Poster
   Availability: Available
@@ -839,7 +839,7 @@
     Availability: Available
     Price: 39,90 € EUR
 - [Löwen Poster Kinderzimmer: Löwe im Sonnenschein](https://minoki.de/products/kleiner-loewe-im-sonnenschein-kinderzimmer-poster): Das Kinderzimmer-Poster Löwe bringt Wärme und Geborgenheit ins Babyzimmer. Eine liebevolle Geschenkidee zur Geburt oder Taufe – jetzt entdecken.
-  Updated: 2026-11-22T17:12:52Z
+  Updated: 2026-12-19T05:36:22Z
   Vendor: minoki
   Product Type: Poster
   Availability: Available
@@ -857,7 +857,7 @@
     Availability: Available
     Price: 39,90 € EUR
 - [Eisbär Poster fürs Kinderzimmer: Neugieriger Eisbär](https://minoki.de/products/neugieriger-eisbaer-kinderzimmer-poster): Kinderzimmer-Poster Eisbär für eine warme, ruhige Atmosphäre. Eine schöne Geschenkidee zur Geburt oder Taufe. Entdecke das sanfte Tiermotiv.
-  Updated: 2026-11-09T11:02:17Z
+  Updated: 2026-12-19T05:36:36Z
   Vendor: minoki
   Product Type: Poster
   Availability: Available
@@ -875,7 +875,7 @@
     Availability: Available
     Price: 39,90 € EUR
 - [Fohlen Poster fürs Kinderzimmer: Kleines Fohlen](https://minoki.de/products/kleines-fohlen-kinderzimmer-poster): Das Kinderzimmer-Poster Fohlen schenkt dem Raum ruhige Wärme und ist eine schöne Geschenkidee zur Geburt oder Taufe. Entdecke das sanfte Motiv.
-  Updated: 2026-11-09T11:02:18Z
+  Updated: 2026-12-19T05:36:31Z
   Vendor: minoki
   Product Type: Poster
   Availability: Available
@@ -893,7 +893,7 @@
     Availability: Available
     Price: 39,90 € EUR
 - [Waschbär Poster fürs Kinderzimmer: Kleiner Waschbär](https://minoki.de/products/kleiner-waschbaer-kinderzimmer-poster): Das Kinderzimmer-Poster Waschbär schafft eine warme Atmosphäre und ist eine schöne Geschenkidee zur Geburt oder Taufe. Entdecke das sanfte Waldtier.
-  Updated: 2026-11-09T11:02:19Z
+  Updated: 2026-12-19T05:36:29Z
   Vendor: minoki
   Product Type: Poster
   Availability: Available
@@ -911,7 +911,7 @@
     Availability: Available
     Price: 39,90 € EUR
 - [Eichhörnchen Poster fürs Kinderzimmer, Waldtiere](https://minoki.de/products/kleines-eichhoernchen-kinderzimmer-poster): Das Kinderzimmer-Poster Eichhörnchen schafft eine ruhige Atmosphäre und ist eine schöne Geschenkidee zur Geburt oder Taufe. Entdecke das sanfte Tiermotiv.
-  Updated: 2026-11-09T11:02:19Z
+  Updated: 2026-12-19T05:36:30Z
   Vendor: minoki
   Product Type: Poster
   Availability: Available
@@ -929,7 +929,7 @@
     Availability: Available
     Price: 39,90 € EUR
 - [Kinderzimmer-Poster Igel – ruhiges Waldtiermotiv](https://minoki.de/products/kleiner-igel-kinderzimmer-poster): Kinderzimmer-Poster Igel in sanften Naturtönen für eine ruhige Wandgestaltung. Als Geschenk zur Geburt oder Taufe entdecken.
-  Updated: 2026-10-14T20:40:05Z
+  Updated: 2026-12-19T05:36:22Z
   Vendor: minoki
   Product Type: Poster
   Availability: Available
@@ -947,7 +947,7 @@
     Availability: Available
     Price: 39,90 € EUR
 - [Kinderzimmer-Poster Lämmchen – sanfte Wanddeko](https://minoki.de/products/kleines-laemmchen-kinderzimmer-poster): Das Kinderzimmer-Poster Lämmchen schenkt dem Raum Wärme und Ruhe. Eine liebevolle Geschenkidee zur Geburt oder Taufe – entdecke das Motiv.
-  Updated: 2026-10-14T21:41:40Z
+  Updated: 2026-12-19T05:36:32Z
   Vendor: minoki
   Product Type: Poster
   Availability: Available
@@ -965,7 +965,7 @@
     Availability: Available
     Price: 39,90 € EUR
 - [Kinderzimmer-Poster Löwe – Wärme für kleine Räume](https://minoki.de/products/neugieriges-loewenkind-kinderzimmer-poster): Das Kinderzimmer-Poster Löwe schafft eine sanfte Atmosphäre und ist eine schöne Geschenkidee zur Geburt oder Taufe. Entdecke das neugierige Löwenkind.
-  Updated: 2026-10-14T21:41:44Z
+  Updated: 2026-12-19T05:36:36Z
   Vendor: minoki
   Product Type: Poster
   Availability: Available
@@ -983,7 +983,7 @@
     Availability: Available
     Price: 39,90 € EUR
 - [Kinderzimmer-Poster Koala – sanfte Deko zur Geburt](https://minoki.de/products/kleiner-koala-kinderzimmer-poster): Kinderzimmer-Poster Koala in sanften Naturtönen für eine geborgene Atmosphäre. Schön zur Geburt oder fürs erste eigene Zimmer – jetzt entdecken.
-  Updated: 2026-10-14T21:41:41Z
+  Updated: 2026-12-19T05:36:22Z
   Vendor: minoki
   Product Type: Poster
   Availability: Available
@@ -1001,7 +1001,7 @@
     Availability: Available
     Price: 39,90 € EUR
 - [Eulen Poster Kinderzimmer: Neugierige Eule](https://minoki.de/products/neugierige-eule-kinderzimmer-poster): Kinderzimmer-Poster Eule für eine ruhige, geborgene Atmosphäre. Eine schöne Geschenkidee zur Geburt oder Taufe – jetzt fürs Kinderzimmer entdecken.
-  Updated: 2026-11-09T11:02:20Z
+  Updated: 2026-12-19T05:36:35Z
   Vendor: minoki
   Product Type: Poster
   Availability: Available
@@ -1019,7 +1019,7 @@
     Availability: Available
     Price: 39,90 € EUR
 - [Wal Poster fürs Kinderzimmer: Sanfter Wal](https://minoki.de/products/sanfter-wal-kinderzimmer-poster): Kinderzimmer-Poster Wal für eine ruhige, geborgene Atmosphäre. Eine schöne Geschenkidee zur Geburt oder Taufe – entdecke das sanfte Meeresmotiv.
-  Updated: 2026-11-09T11:02:21Z
+  Updated: 2026-12-19T05:36:37Z
   Vendor: minoki
   Product Type: Poster
   Availability: Available
@@ -1037,7 +1037,7 @@
     Availability: Available
     Price: 39,90 € EUR
 - [Robben Poster fürs Kinderzimmer: Kleine Robbe](https://minoki.de/products/kleine-robbe-kinderzimmer-poster): Kinderzimmer-Poster Robbe für eine ruhige, geborgene Atmosphäre. Eine schöne Geschenkidee zur Geburt oder Taufe – entdecke das sanfte Tiermotiv.
-  Updated: 2026-11-09T11:02:21Z
+  Updated: 2026-12-19T05:36:18Z
   Vendor: minoki
   Product Type: Poster
   Availability: Available
@@ -1055,7 +1055,7 @@
     Availability: Available
     Price: 39,90 € EUR
 - [Pinguin Poster fürs Kinderzimmer: Kleiner Pinguin](https://minoki.de/products/kleiner-pinguin-kinderzimmer-poster): Das Kinderzimmer-Poster Pinguin bringt Ruhe und Wärme ins Babyzimmer. Eine liebevolle Geschenkidee zur Geburt oder Taufe. Jetzt Motiv entdecken.
-  Updated: 2026-11-09T11:02:22Z
+  Updated: 2026-12-19T05:36:24Z
   Vendor: minoki
   Product Type: Poster
   Availability: Available
@@ -1073,7 +1073,7 @@
     Availability: Available
     Price: 39,90 € EUR
 - [Rehkitz Poster fürs Kinderzimmer: Sanft & geborgen](https://minoki.de/products/kleines-rehkitz-kinderzimmer-poster): Rehkitz-Poster fürs Kinderzimmer: ein kleines Rehkitz in sanften Farben, das Wärme und Geborgenheit schenkt. Schöne Geschenkidee zur Geburt oder Taufe.
-  Updated: 2026-11-09T11:02:23Z
+  Updated: 2026-12-19T05:36:33Z
   Vendor: minoki
   Product Type: Poster
   Availability: Available
@@ -1091,7 +1091,7 @@
     Availability: Available
     Price: 39,90 € EUR
 - [Elefantenbaby Poster Kinderzimmer mit Blume](https://minoki.de/products/kleiner-elefant-mit-blume-kinderzimmer-poster-16036959584586): Das Kinderzimmer-Poster Elefant schafft eine ruhige Atmosphäre und ist eine liebevolle Geschenkidee zur Geburt oder Taufe. Entdecke das sanfte Motiv.
-  Updated: 2026-11-09T11:02:23Z
+  Updated: 2026-12-19T05:36:14Z
   Vendor: minoki
   Product Type: Poster
   Availability: Available
@@ -1109,7 +1109,7 @@
     Availability: Available
     Price: 39,90 € EUR
 - [Bär Poster Kinderzimmer: Bär mit Gänseblümchen](https://minoki.de/products/kleiner-baer-mit-gaensebluemchen-kinderzimmer-poster): Kinderzimmer-Poster Bär in sanften Naturtönen für eine geborgene Atmosphäre. Als Geschenk zur Geburt oder Taufe auswählen und Freude schenken.
-  Updated: 2026-11-09T11:02:24Z
+  Updated: 2026-12-19T05:36:19Z
   Vendor: minoki
   Product Type: Poster
   Availability: Available
@@ -1127,7 +1127,7 @@
     Availability: Available
     Price: 39,90 € EUR
 - [Fuchs Poster Kinderzimmer: Neugieriger Fuchs](https://minoki.de/products/neugieriger-fuchs-kinderzimmer-poster): Kinderzimmer-Poster Fuchs für eine warme, ruhige Atmosphäre. Eine schöne Geschenkidee zur Geburt oder Taufe – entdecke das Motiv fürs erste Zimmer.
-  Updated: 2026-11-09T11:02:25Z
+  Updated: 2026-12-19T05:36:36Z
   Vendor: minoki
   Product Type: Poster
   Availability: Available
@@ -1145,7 +1145,7 @@
     Availability: Available
     Price: 39,90 € EUR
 - [Kinderzimmer-Poster Dinosaurier – sanfte Naturtöne](https://minoki.de/products/kleiner-dino-im-gruenen-kinderzimmer-poster): Das Kinderzimmer-Poster Dinosaurier schafft eine warme Atmosphäre und ist eine schöne Geschenkidee zur Geburt oder Taufe. Entdecke den kleinen Dino.
-  Updated: 2026-10-14T21:41:50Z
+  Updated: 2026-12-19T05:36:20Z
   Vendor: minoki
   Product Type: Poster
   Availability: Available
@@ -1163,7 +1163,7 @@
     Availability: Available
     Price: 39,90 € EUR
 - [Eichhörnchen mit Eichel: Poster fürs Kinderzimmer](https://minoki.de/products/kleines-eichhoernchen-mit-eichel-kinderzimmer-poster): Kinderzimmer-Poster Eichhörnchen in warmen Naturtönen – eine liebevolle Geschenkidee zur Geburt oder Taufe. Schenke dem Kinderzimmer Geborgenheit.
-  Updated: 2026-11-09T11:02:26Z
+  Updated: 2026-12-19T05:36:30Z
   Vendor: minoki
   Product Type: Poster
   Availability: Available
@@ -1181,7 +1181,7 @@
     Availability: Available
     Price: 39,90 € EUR
 - [Füchse Poster Kinderzimmer: Kuschelige Füchse](https://minoki.de/products/kuschelige-fuechse-kinderzimmer-poster): Füchse-Poster fürs Kinderzimmer: zwei kuschelige Füchse schenken dem Raum Ruhe und Geborgenheit. Liebevolle Geschenkidee zur Geburt oder Taufe.
-  Updated: 2026-11-09T11:02:27Z
+  Updated: 2026-12-19T05:36:34Z
   Vendor: minoki
   Product Type: Poster
   Availability: Available
@@ -1199,7 +1199,7 @@
     Availability: Available
     Price: 39,90 € EUR
 - [Eule im Mond: Poster fürs Kinderzimmer](https://minoki.de/products/schlafende-eule-im-mond-kinderzimmer-poster): Das Kinderzimmer-Poster Eule bringt Wärme und Ruhe ins Babyzimmer. Eine liebevolle Geschenkidee zur Geburt oder Taufe – entdecke das Mondmotiv.
-  Updated: 2026-11-09T11:02:27Z
+  Updated: 2026-12-19T05:36:38Z
   Vendor: minoki
   Product Type: Poster
   Availability: Available
@@ -1217,7 +1217,7 @@
     Availability: Available
     Price: 39,90 € EUR
 - [Möwe Poster fürs Kinderzimmer: Segelfahrt am Meer](https://minoki.de/products/moewe-auf-segelfahrt-kinderzimmer-poster): Kinderzimmer-Poster Segelboot in sanften Aquarellfarben, ideal zur Geburt oder Taufe. Entdecke das maritime Motiv für Baby- und Kinderzimmer.
-  Updated: 2026-11-09T11:02:28Z
+  Updated: 2026-12-19T05:36:35Z
   Vendor: minoki
   Product Type: Poster
   Availability: Available
@@ -1235,7 +1235,7 @@
     Availability: Available
     Price: 39,90 € EUR
 - [Heißluftballon Poster Kinderzimmer: Ballonfahrt](https://minoki.de/products/froehliche-ballonfahrt-kinderzimmer-poster): Das Kinderzimmer-Poster Heißluftballon schenkt dem Raum ruhige Leichtigkeit. Eine schöne Geschenkidee zur Geburt oder Taufe – entdecke das sanfte Motiv.
-  Updated: 2026-11-09T11:02:29Z
+  Updated: 2026-12-19T05:36:15Z
   Vendor: minoki
   Product Type: Poster
   Availability: Available
@@ -1253,7 +1253,7 @@
     Availability: Available
     Price: 39,90 € EUR
 - [Kinderzimmer-Poster Rehkitz – sanfte Waldtier-Deko](https://minoki.de/products/kleines-rehkitz-auf-blumenwiese-kinderzimmer-poster): Kinderzimmer-Poster Rehkitz für eine ruhige, natürliche Atmosphäre. Eine schöne Geschenkidee zur Geburt oder Taufe – entdecke das sanfte Aquarellmotiv.
-  Updated: 2026-10-25T19:21:31Z
+  Updated: 2026-12-19T05:36:33Z
   Vendor: minoki
   Product Type: Poster
   Availability: Available
@@ -1271,7 +1271,7 @@
     Availability: Available
     Price: 39,90 € EUR
 - [Dino Poster Kinderzimmer: Freundlicher Langhals](https://minoki.de/products/freundlicher-langhals-kinderzimmer-poster): Das Kinderzimmer-Poster Dinosaurier bringt sanfte Farben und Entdeckerfreude an die Wand. Eine schöne Geschenkidee zur Geburt, Taufe oder zum Geburtstag.
-  Updated: 2026-11-09T11:02:30Z
+  Updated: 2026-12-19T05:36:15Z
   Vendor: minoki
   Product Type: Poster
   Availability: Available
@@ -1289,7 +1289,7 @@
     Availability: Available
     Price: 39,90 € EUR
 - [Schnecken Poster Kinderzimmer auf Blumenwiese](https://minoki.de/products/kleine-schnecke-auf-blumenwiese-kinderzimmer-poster): Das Kinderzimmer-Poster Schnecke schafft eine ruhige Atmosphäre und ist eine schöne Geschenkidee zur Geburt oder Taufe. Entdecke das sanfte Wiesenmotiv.
-  Updated: 2026-12-12T12:17:56Z
+  Updated: 2026-12-19T05:36:18Z
   Vendor: minoki
   Product Type: Poster
   Availability: Available
@@ -1307,7 +1307,7 @@
     Availability: Available
     Price: 39,90 € EUR
 - [Wiesenblumen Poster Kinderzimmer: Stiefel & Blumen](https://minoki.de/products/stiefel-voller-wiesenblumen-kinderzimmer-poster): Wiesenblumen-Poster fürs Kinderzimmer: gelbe und blaue Kinderstiefel voller Blumen, dazu ein Marienkäfer. Sanfte Naturfarben fürs Babyzimmer, in A4 bis A1.
-  Updated: 2026-11-09T11:02:31Z
+  Updated: 2026-12-19T05:36:39Z
   Vendor: minoki
   Product Type: Poster
   Availability: Available
@@ -1325,7 +1325,7 @@
     Availability: Available
     Price: 39,90 € EUR
 - [Eisenbahn Poster Kinderzimmer: Kleine Pflanzenreise](https://minoki.de/products/kleine-pflanzenreise-kinderzimmer-poster): Kinderzimmer-Poster Eisenbahn für eine ruhige, warme Atmosphäre. Eine schöne Geschenkidee zur Geburt oder Taufe – jetzt fürs Kinderzimmer auswählen.
-  Updated: 2026-11-09T11:02:32Z
+  Updated: 2026-12-19T05:36:18Z
   Vendor: minoki
   Product Type: Poster
   Availability: Available
@@ -1343,7 +1343,7 @@
     Availability: Available
     Price: 39,90 € EUR
 - [Kinderzimmer-Poster Schwan – Nähe und Geborgenheit](https://minoki.de/products/schwan-mit-kueken-kinderzimmer-poster): Das Kinderzimmer-Poster Schwan bringt Ruhe und Geborgenheit ins Zimmer. Ein liebevolles Geschenk zur Geburt – entdecke das sanfte Aquarellmotiv.
-  Updated: 2026-10-14T21:41:38Z
+  Updated: 2026-12-19T05:36:39Z
   Vendor: minoki
   Product Type: Poster
   Availability: Available
@@ -1361,7 +1361,7 @@
     Availability: Available
     Price: 39,90 € EUR
 - [Raketen Poster Kinderzimmer: Rakete & Planeten](https://minoki.de/products/rakete-zwischen-planeten-kinderzimmer-poster): Kinderzimmer-Poster Rakete für ruhige Räume und große Träume. Ein Geschenk zur Geburt oder zum ersten Geburtstag. Entdecke das Weltraummotiv.
-  Updated: 2026-11-09T11:02:32Z
+  Updated: 2026-12-19T05:36:37Z
   Vendor: minoki
   Product Type: Poster
   Availability: Available
@@ -1379,7 +1379,7 @@
     Availability: Available
     Price: 39,90 € EUR
 - [Geburtsposter Bär mit Luftballons, personalisiert](https://minoki.de/products/geburtsposter-baer-luftballons-personalisiert): Geburtsposter Bär mit Luftballons: Wärme fürs Babyzimmer und eine schöne Erinnerung zur Geburt. Gestalte dein Andenken mit Name und Geburtsdaten.
-  Updated: 2026-11-09T11:02:33Z
+  Updated: 2026-12-19T05:36:16Z
   Vendor: minoki
   Product Type: Personalisiertes Geburtsposter
   Availability: Available
@@ -1397,7 +1397,7 @@
     Availability: Available
     Price: 49,99 € EUR
 - [Bär im Weltall: Poster fürs Kinderzimmer](https://minoki.de/products/baer-im-weltall-kinderzimmer-poster): Bär im Weltall: ein Kinderzimmer Poster in sanften Aquarelltönen fürs Babyzimmer. Ein Geschenk zur Geburt, das Fantasie weckt. Jetzt Motiv entdecken.
-  Updated: 2026-11-09T11:02:34Z
+  Updated: 2026-12-19T05:36:12Z
   Vendor: minoki
   Product Type: Kinderzimmer-Poster
   Availability: Available
@@ -1415,7 +1415,7 @@
     Availability: Available
     Price: 39,90 € EUR
 - [Dino Poster Kinderzimmer: Langhals im Grünen](https://minoki.de/products/langhals-dino-im-gruenen-kinderzimmer-poster): Kinderzimmer-Poster Langhals-Dino in sanftem Grün für eine ruhige Atmosphäre. Ein liebevolles Geschenk zur Geburt. Entdecke das Motiv für dein Kind.
-  Updated: 2026-11-18T00:36:18Z
+  Updated: 2026-12-19T05:36:35Z
   Vendor: minoki
   Product Type: Poster
   Availability: Available
@@ -1433,7 +1433,7 @@
     Availability: Available
     Price: 39,90 € EUR
 - [Dino Poster Kinderzimmer: Dino auf der Blumenwiese](https://minoki.de/products/dino-auf-der-blumenwiese-kinderzimmer-poster): Kinderzimmer-Poster Dino bringt Wärme und Fantasie ins Zimmer. Ein liebevolles Geschenk zur Geburt oder Taufe. Entdecke den Dino auf der Blumenwiese.
-  Updated: 2026-11-09T11:07:00Z
+  Updated: 2026-12-19T05:36:13Z
   Vendor: minoki
   Product Type: Poster
   Availability: Available
@@ -1451,7 +1451,7 @@
     Availability: Available
     Price: 39,90 € EUR
 - [Dino-Duo Poster fürs Kinderzimmer: Zwei Langhälse](https://minoki.de/products/dino-duo-kinderzimmer-poster): Das Kinderzimmer-Poster Dino-Duo bringt Ruhe und Nähe ins Zimmer. Ein Geschenk zur Geburt oder Taufe – entdecke die beiden Langhals-Dinosaurier.
-  Updated: 2026-11-09T11:12:07Z
+  Updated: 2026-12-19T05:36:13Z
   Vendor: minoki
   Product Type: Poster
   Availability: Available
@@ -1469,7 +1469,7 @@
     Availability: Available
     Price: 39,90 € EUR
 - [Dino Poster Kinderzimmer mit Schmetterling](https://minoki.de/products/dino-mit-schmetterling-kinderzimmer-poster): Kinderzimmer-Poster Dino für eine ruhige, freundliche Atmosphäre. Ein liebevolles Geschenk zur Geburt oder Taufe. Entdecke das Motiv mit Schmetterling.
-  Updated: 2026-11-09T11:02:46Z
+  Updated: 2026-12-19T05:36:13Z
   Vendor: minoki
   Product Type: Poster
   Availability: Available
@@ -1487,7 +1487,7 @@
     Availability: Available
     Price: 39,90 € EUR
 - [Dino im Ei Poster fürs Kinderzimmer: Baby-Dino](https://minoki.de/products/kleiner-dino-im-ei-kinderzimmer-poster): Dino im Ei: ein Kinderzimmer Poster mit einem Dino-Baby in sanften Grüntönen, das Ruhe und Wärme bringt. Geschenk zur Geburt oder Taufe. Jetzt entdecken.
-  Updated: 2026-11-09T11:02:36Z
+  Updated: 2026-12-19T05:36:20Z
   Vendor: minoki
   Product Type: Poster
   Availability: Available
@@ -1505,7 +1505,7 @@
     Availability: Available
     Price: 39,90 € EUR
 - [Bär mit gelber Blume und Bienen: Poster](https://minoki.de/products/kleiner-baer-und-bienen-kinderzimmer-poster): Bär mit gelber Blume und Bienen: Ein kleiner Bär betrachtet eine gelbe Blume, drei Bienen summen um ihn. Warmes Aquarell-Poster als Geschenk zur Geburt.
-  Updated: 2026-11-09T23:02:42Z
+  Updated: 2026-12-19T05:36:20Z
   Vendor: minoki
   Product Type: Poster
   Availability: Available
@@ -1523,7 +1523,7 @@
     Availability: Available
     Price: 39,90 € EUR
 - [Astronaut Poster Kinderzimmer: Zwischen den Sternen](https://minoki.de/products/kleiner-astronaut-zwischen-sternen-kinderzimmer-poster): Das Kinderzimmer-Poster Astronaut bringt Ruhe und Fantasie ins Zimmer. Ein Geschenk zur Geburt oder Taufe. Entdecke das sanfte Weltraummotiv.
-  Updated: 2026-11-09T11:02:38Z
+  Updated: 2026-12-19T05:36:18Z
   Vendor: minoki
   Product Type: Poster
   Availability: Available
@@ -1541,7 +1541,7 @@
     Availability: Available
     Price: 39,90 € EUR
 - [Weltraum Poster Kinderzimmer: Kleiner Bär im All](https://minoki.de/products/kleiner-baer-im-weltall-kinderzimmer-poster): Kleiner Bär im Weltall: Das Kinderzimmer Poster bringt Wärme und Entdeckerfreude ins Zimmer. Ein liebevolles Geschenk zur Geburt. Jetzt Motiv entdecken.
-  Updated: 2026-11-09T11:02:39Z
+  Updated: 2026-12-19T05:36:19Z
   Vendor: minoki
   Product Type: Poster
   Availability: Available
@@ -1559,7 +1559,7 @@
     Availability: Available
     Price: 39,90 € EUR
 - [Stehender Bär im Blumenfeld mit Bienen: Poster](https://minoki.de/products/kleiner-baer-und-bienen-kinderzimmer-poster-16106804609354): Stehender Bär im Blumenfeld: ein freundlicher Bär und drei fliegende Bienen in warmem Honiggelb. Aquarell-Poster für ein ruhiges Kinderzimmer.
-  Updated: 2026-11-09T23:02:44Z
+  Updated: 2026-12-19T05:36:39Z
   Vendor: minoki
   Product Type: Poster
   Availability: Available
@@ -1577,7 +1577,7 @@
     Availability: Available
     Price: 39,90 € EUR
 - [Igel Poster Kinderzimmer: Igel und Bienen](https://minoki.de/products/igel-und-bienen-auf-der-blumenwiese-kinderzimmer-poster): Kinderzimmer-Poster Igel und Bienen bringt sanfte Natur ins Zimmer. Ein liebevolles Geschenk zur Geburt oder Taufe. Entdecke deinen kleinen Wiesenmoment.
-  Updated: 2026-11-09T11:02:40Z
+  Updated: 2026-12-19T05:36:17Z
   Vendor: minoki
   Product Type: Poster
   Availability: Available
@@ -1595,7 +1595,7 @@
     Availability: Available
     Price: 39,90 € EUR
 - [Geburtsposter Otter, personalisiert fürs Babyzimmer](https://minoki.de/products/geburtsposter-otter-mit-schlafendem-jungtier-personalisiert): Geburtsposter Otter mit schlafendem Jungtier: Ruhe fürs Babyzimmer und ein persönliches Andenken zur Geburt, mit Name und Geburtsdaten gestaltet.
-  Updated: 2026-11-09T11:02:41Z
+  Updated: 2026-12-19T05:36:16Z
   Vendor: minoki
   Product Type: Personalisiertes Geburtsposter
   Availability: Available
@@ -1613,7 +1613,7 @@
     Availability: Available
     Price: 49,99 € EUR
 - [Meeresschildkröten Poster fürs Kinderzimmer](https://minoki.de/products/meeresschildkroeten-im-seegras-kinderzimmer-poster): Meeresschildkröten im Seegras: ein Kinderzimmer Poster, das Ruhe ins Babyzimmer bringt. Sanftes Aquarellmotiv, schön als Geschenk zur Geburt oder Taufe.
-  Updated: 2026-11-09T11:02:41Z
+  Updated: 2026-12-19T05:36:35Z
   Vendor: minoki
   Product Type: Poster
   Availability: Available
@@ -1631,7 +1631,7 @@
     Availability: Available
     Price: 39,90 € EUR
 - [Bär Poster Kinderzimmer: Bär mit blauem Luftballon](https://minoki.de/products/baer-mit-blauem-luftballon-kinderzimmer-poster): Bär mit blauem Luftballon: Das Kinderzimmer Poster bringt sanfte Farben und Geborgenheit ins Babyzimmer. Ein liebevolles Geschenk zur Geburt.
-  Updated: 2026-11-09T11:02:42Z
+  Updated: 2026-12-19T05:36:12Z
   Vendor: minoki
   Product Type: Poster
   Availability: Available
@@ -1649,7 +1649,7 @@
     Availability: Available
     Price: 39,90 € EUR
 - [Teddybär Poster mit gelbem Ballon fürs Kinderzimmer](https://minoki.de/products/teddybaer-mit-gelbem-ballon-kinderzimmer-poster): Das Kinderzimmer-Poster Teddybär bringt sanfte Wärme ins erste Zimmer. Ein liebevolles Geschenk zur Geburt – entdecke das Motiv mit gelbem Ballon.
-  Updated: 2026-11-09T11:02:43Z
+  Updated: 2026-12-19T05:36:40Z
   Vendor: minoki
   Product Type: Poster
   Availability: Available
@@ -1667,7 +1667,7 @@
     Availability: Available
     Price: 39,90 € EUR
 - [Kinderzimmer-Poster Ferkel – Geschenk zur Geburt](https://minoki.de/products/kleines-ferkel-im-gruenen-kinderzimmer-poster): Das Kinderzimmer-Poster Ferkel bringt sanfte Farben ins Zimmer. Ein liebevolles Geschenk zur Geburt oder Taufe. Entdecke das kleine Schweinchen.
-  Updated: 2026-11-04T07:58:31Z
+  Updated: 2026-12-19T05:36:31Z
   Vendor: minoki
   Product Type: Kinderzimmer-Poster
   Availability: Available
@@ -1685,7 +1685,7 @@
     Availability: Available
     Price: 39,90 € EUR
 - [Fohlen Poster Kinderzimmer: Auf der Blumenwiese](https://minoki.de/products/fohlen-auf-der-blumenwiese-kinderzimmer-poster): Fohlen auf der Blumenwiese: Das Kinderzimmer Poster bringt sanfte Wiesenruhe in den Raum. Ein bleibendes Geschenk zur Geburt, im Aquarellstil gemalt.
-  Updated: 2026-11-09T11:02:44Z
+  Updated: 2026-12-19T05:36:14Z
   Vendor: minoki
   Product Type: Poster
   Availability: Available
@@ -1703,7 +1703,7 @@
     Availability: Available
     Price: 39,90 € EUR
 - [Esel Poster fürs Kinderzimmer auf der Blumenwiese](https://minoki.de/products/kleiner-esel-auf-der-blumenwiese-kinderzimmer-poster): Esel-Poster fürs Kinderzimmer: Der kleine Esel bringt sanfte Wiesenruhe ins Babyzimmer. Als Geschenk zur Geburt oder Taufe: Entdecke das Motiv.
-  Updated: 2026-11-09T11:02:44Z
+  Updated: 2026-12-19T05:36:21Z
   Vendor: minoki
   Product Type: Poster
   Availability: Available
@@ -1721,7 +1721,7 @@
     Availability: Available
     Price: 39,90 € EUR
 - [Kinderzimmer-Poster Saturn – sanfte Aquarelltöne fürs Babyzimmer](https://minoki.de/products/saturn-und-kleine-sterne-kinderzimmer-poster): Das Kinderzimmer-Poster Saturn bringt Ruhe und Weltraumneugier ins Babyzimmer. Eine liebevolle Geschenkidee zur Geburt – jetzt entdecken.
-  Updated: 2026-11-18T00:36:21Z
+  Updated: 2026-12-19T05:36:37Z
   Vendor: minoki
   Product Type: Poster
   Availability: Available
@@ -1739,7 +1739,7 @@
     Availability: Available
     Price: 39,90 € EUR
 - [Geburtsposter Rehkitz mit Blumenkranz – persönliches Andenken](https://minoki.de/products/geburtsposter-rehkitz-mit-blumenkranz-personalisiert): Das Geburtsposter Rehkitz mit Blumenkranz bewahrt eure ersten Erinnerungen. Als Geschenk zur Geburt mit Name und Geburtsdaten personalisieren.
-  Updated: 2026-11-12T22:35:51Z
+  Updated: 2026-12-19T05:36:17Z
   Vendor: minoki
   Product Type: Personalisiertes Geburtsposter
   Availability: Available
@@ -1757,7 +1757,7 @@
     Availability: Available
     Price: 49,99 € EUR
 - [Geburtsposter Häschen mit Blumen – Erinnerung zur Geburt](https://minoki.de/products/geburtsposter-kleines-haeschen-mit-blumen-personalisiert): Das personalisierte Geburtsposter Häschen mit Blumen bewahrt eure ersten Erinnerungen. Zur Geburt oder Taufe: Gestalte dein persönliches Andenken.
-  Updated: 2026-11-12T11:24:31Z
+  Updated: 2026-12-19T05:36:16Z
   Vendor: minoki
   Product Type: Personalisiertes Geburtsposter
   Availability: Available
@@ -1775,7 +1775,7 @@
     Availability: Available
     Price: 49,99 € EUR
 - [Geburtsposter Maus mit Pastellballon – Erinnerung zur Geburt](https://minoki.de/products/geburtsposter-maus-mit-pastellballon-personalisiert): Das personalisierte Geburtsposter Maus mit Pastellballon bewahrt die ersten Lebensdaten. Ein persönliches Geschenk zur Geburt – jetzt für dein Kind gestalten.
-  Updated: 2026-11-12T11:49:40Z
+  Updated: 2026-12-19T05:36:16Z
   Vendor: minoki
   Product Type: Personalisiertes Geburtsposter
   Availability: Available
@@ -1796,49 +1796,49 @@
 ## Collections
 
 - [Startseite](https://minoki.de/collections/frontpage): Liebevolle Kinderzimmer Poster und Babyzimmer Bilder mit sanften Tiermotiven. Entdecke Waldtiere, Safari Tiere und Bauernhof Poster in A4 bis A1 – modern, ruhig und kindgerecht.
-  Updated: 2026-11-28T12:39:18Z
+  Updated: 2026-12-19T12:31:48Z
   Total Products: 100
 - [Tiere](https://minoki.de/collections/tiere): Tierposter fürs Kinderzimmer: Waldtiere, Safari- und Bauernhoftiere in sanften Farben. Einzeln oder als Set, A4 bis A1. Findet euer Lieblingstier!
-  Updated: 2026-11-28T12:39:18Z
+  Updated: 2026-12-19T12:31:48Z
   Total Products: 63
 - [Sommer](https://minoki.de/collections/sommer): Sommer-Poster fürs Kinderzimmer: lachende Sonne und Bär mit Biene im Gänseblümchen-Ballon. Sanftes Aquarell in warmen Farben, einzeln in A4 bis A1.
-  Updated: 2026-11-11T12:31:28Z
+  Updated: 2026-12-17T06:15:13Z
   Total Products: 2
 - [Sprüche](https://minoki.de/collections/sprueche): Sprüche Poster fürs Kinderzimmer: „Dream big little one“ mit moderner Typografie in sanften Naturtönen. Der Spruch fürs Babyzimmer, in A4 bis A1.
-  Updated: 2026-11-09T11:02:52Z
+  Updated: 2026-12-17T06:15:14Z
   Total Products: 1
 - [Waldtiere Poster fürs Kinderzimmer](https://minoki.de/collections/waldtiere-kinderzimmer-poster): Waldtiere fürs Kinderzimmer: Poster mit Fuchs, Reh, Bär und Hase in sanften Aquarellfarben. Einzeln oder als Set, A4 bis A1, ab 16,90 €. Jetzt stöbern!
-  Updated: 2026-11-25T12:38:11Z
+  Updated: 2026-12-17T06:15:14Z
   Total Products: 38
 - [Safari Poster für das Kinderzimmer](https://minoki.de/collections/safari-kinderzimmer-poster): Safari fürs Kinderzimmer: Poster mit Elefant, Giraffe, Löwe und Zebra in sanftem Aquarell. Einzeln oder als Set in vier DIN-Größen ab 16,90 €.
-  Updated: 2026-11-28T12:39:18Z
+  Updated: 2026-12-19T12:31:48Z
   Total Products: 13
 - [Bauernhof Poster für das Kinderzimmer](https://minoki.de/collections/bauernhof-kinderzimmer-poster): Bauernhof Poster fürs Kinderzimmer: Kuh, Schaf, Ziege, Ente & weitere Tiere in sanften Farben. Einzeln oder als Set, in A4 bis A1 erhältlich.
-  Updated: 2026-11-25T12:38:11Z
+  Updated: 2026-12-17T06:15:14Z
   Total Products: 14
 - [Meer & Küste](https://minoki.de/collections/meer-kuste): Maritime Kinderzimmer Poster mit Segelboot, Leuchtturm, Wal und Robbe in Blau- und Sandtönen. Einzeln oder kombiniert, A4 bis A1, ab 16,90 €.
-  Updated: 2026-11-09T11:02:50Z
+  Updated: 2026-12-17T06:15:14Z
   Total Products: 13
 - [Himmel & Weltraum](https://minoki.de/collections/himmel-weltraum): Weltraum Poster fürs Kinderzimmer: Raketen, Astronaut, Bär im Weltall und Ballonfahrt in sanften Farben. Motive für kleine Träumer, in A4 bis A1.
-  Updated: 2026-11-10T15:11:09Z
+  Updated: 2026-12-17T06:15:14Z
   Total Products: 7
 - [Dinosaurier](https://minoki.de/collections/dinosaurier): Dino Poster fürs Kinderzimmer: freundliche Dinosaurier in sanften Grün- und Beigetönen. Ruhige Motive statt wilder Optik, in A4 bis A1, ab 16,90 €.
-  Updated: 2026-11-09T11:02:49Z
+  Updated: 2026-12-17T06:15:15Z
   Total Products: 7
 - [Fahrzeuge](https://minoki.de/collections/fahrzeuge): Fahrzeuge Poster fürs Kinderzimmer: eine kleine Holzeisenbahn mit bepflanzten Wagen in sanften Naturtönen. Ruhige Deko fürs Babyzimmer, in A4 bis A1.
-  Updated: 2026-11-09T11:02:53Z
+  Updated: 2026-12-17T06:15:15Z
   Total Products: 1
 - [Neu im Shop](https://minoki.de/collections/neu-im-shop): Frisch illustriert: unsere neuesten Kinderzimmer Poster, immer automatisch nach Erscheinungsdatum sortiert.
-  Updated: 2026-11-28T12:39:18Z
+  Updated: 2026-12-19T12:31:48Z
   Total Products: 100
 - [Babyzimmer Poster & Bilder](https://minoki.de/collections/babyzimmer-poster): Babyzimmer Poster und Bilder in ruhigen Naturtönen: Waldtiere, Safari, Meer und Mondmotive im Aquarellstil. Als Einzelposter oder Set, A4 bis A1.
-  Updated: 2026-11-23T15:40:10Z
+  Updated: 2026-12-19T12:31:48Z
   Total Products: 35
 - [Heißluftballon Poster](https://minoki.de/collections/heissluftballon-kinderzimmer-poster): Heißluftballon Poster fürs Kinderzimmer: Fuchs, Bär und Igel auf Ballonfahrt über Wolken und Wiesen, gemalt in sanften Aquarellfarben. A4 bis A1.
-  Updated: 2026-11-02T16:12:01Z
+  Updated: 2026-12-17T06:15:15Z
   Total Products: 4
 - [Geburtsposter](https://minoki.de/collections/geburtsposter): Geburtsposter mit Name und Geburtsdaten: ruhige Aquarell-Tiere in Naturtönen für das Babyzimmer, als Andenken und Geschenk zur Geburt. In A4 bis A1.
-  Updated: 2026-11-26T08:08:57Z
+  Updated: 2026-12-17T06:15:15Z
   Total Products: 5
 
 ## Store Pages
@@ -1853,7 +1853,7 @@
 ## Policies
 
 - [Privacy Policy](https://minoki.de/policies/privacy-policy)
-  Updated: 2026-12-09T22:35:05Z
+  Updated: 2026-12-15T22:50:20Z
 - [Refund Policy](https://minoki.de/policies/refund-policy)
   Updated: 2026-03-24T08:27:20Z
 - [Terms of Service](https://minoki.de/policies/terms-of-service)
