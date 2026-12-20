@@ -19,7 +19,7 @@ Customer support: support@movebaby.eu
 - Timezone: Europe/Amsterdam
 - Created At: 2024-10-12T12:16:22Z
 - Contact Email: support@movebaby.eu
-- Updated At: 2026-12-12T21:19:11.346Z
+- Updated At: 2026-12-20T00:56:25.655Z
 
 Movebaby | Baby Strollers & Baby Essentials
 
@@ -52,9 +52,9 @@ Movebaby serves customers across multiple European markets. Product availability
 ## Products
 
 - [Movebaby™ 3-in-1 Kinderwagen met Landau – Vanaf Geboorte tot 4 Jaar | 20 KG](https://movebaby.eu/products/movebaby™-hr-t-kinderwagen-3-in-1-vierwielige-kinderwagen-voor-baby-s): Luxe 3-in-1 kinderwagen met landau en schokdempende wielen. Ligstand tot 10 kg, zitstand tot 20 kg en 4 jaar. Ademende bekleding en compact opvouwbaar. Bestel nu bij MoveBaby.
-  Updated: 2026-12-11T07:56:05Z
+  Updated: 2026-12-17T20:05:05Z
   Vendor: Movebaby
-  Product Type: 
+  Product Type: Kinderwagen
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0881/6063/3167/files/Movebaby_-HR-T-Kinderwagen-3-in-1-_-Vierwielige-Kinderwagen-voor-Baby_s-Movebaby-6338216.jpg?v=1748771945
   - [Oranje](https://movebaby.eu/products/movebaby™-hr-t-kinderwagen-3-in-1-vierwielige-kinderwagen-voor-baby-s?variant=49864333984079)
@@ -74,9 +74,9 @@ Movebaby serves customers across multiple European markets. Product availability
     Image: https://cdn.shopify.com/s/files/1/0881/6063/3167/files/Movebaby_-HR-T-Kinderwagen-3-in-1-_-Vierwielige-Kinderwagen-voor-Baby_s-Movebaby-6339089.jpg?v=1748771960
     Price: € 649,95 EUR
 - [Movebaby™ 3-in-1 Kinderwagen – 4 Accessoires Inbegrepen | Vanaf Geboorte](https://movebaby.eu/products/movebaby™-588-kinderwagen-3-in-1-lichtgewicht-vierwielige-kinderwagen): Lichtgewichte 3-in-1 kinderwagen met 4 accessoires, verstelbare zonnekap en anti-kantelsysteem. Geschikt vanaf geboorte tot 36 maanden, CE gecertificeerd. Bestel nu bij MoveBaby.
-  Updated: 2026-12-11T07:56:05Z
+  Updated: 2026-12-16T23:20:29Z
   Vendor: Movebaby
-  Product Type: 
+  Product Type: Kinderwagen
   Availability: Not Available
   Image: https://cdn.shopify.com/s/files/1/0881/6063/3167/files/Movebaby_-588-Kinderwagen-3-in-1-_-Lichtgewicht-Vierwielige-Kinderwagen-Movebaby-6339269.jpg?v=1748771961
   - [Khaki](https://movebaby.eu/products/movebaby™-588-kinderwagen-3-in-1-lichtgewicht-vierwielige-kinderwagen?variant=49864354857295)
@@ -88,9 +88,9 @@ Movebaby serves customers across multiple European markets. Product availability
     Image: https://cdn.shopify.com/s/files/1/0881/6063/3167/files/Movebaby_-588-Kinderwagen-3-in-1-_-Lichtgewicht-Vierwielige-Kinderwagen-Movebaby-6339543.jpg?v=1748771972
     Price: € 229,95 EUR
 - [Movebaby™ Luxe 3-in-1 Kinderwagen – Hoog Zitje & Aluminium Frame | 0-36 Maanden](https://movebaby.eu/products/movebaby™-xr-luxe-kinderwagen-3-in-1-draagbaar-en-opvouwbaar-met-aluminium-frame): Luxe 3-in-1 kinderwagen met verhoogd zitje, aluminium frame en schokabsorberende wielen. Geschikt vanaf geboorte tot 36 maanden, EN 1888 gecertificeerd. Bestel nu bij MoveBaby.
-  Updated: 2026-12-11T07:56:05Z
+  Updated: 2026-12-16T23:20:29Z
   Vendor: Movebaby
-  Product Type: 
+  Product Type: Kinderwagen
   Availability: Not Available
   Image: https://cdn.shopify.com/s/files/1/0881/6063/3167/files/Movebaby_-Xr-Luxe-Kinderwagen-3-in-1-_-Draagbaar-en-Opvouwbaar-met-Aluminium-Frame-Movebaby-6340120.jpg?v=1748771978
   - [Rood](https://movebaby.eu/products/movebaby™-xr-luxe-kinderwagen-3-in-1-draagbaar-en-opvouwbaar-met-aluminium-frame?variant=49864356987215)
@@ -113,98 +113,98 @@ Movebaby serves customers across multiple European markets. Product availability
     Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/0881/6063/3167/files/Movebaby_-Xr-Luxe-Kinderwagen-3-in-1-_-Draagbaar-en-Opvouwbaar-met-Aluminium-Frame-Movebaby-6340566.jpg?v=1748771998
     Price: € 219,95 EUR
-- [Movebaby™ 3-in-1 Kinderwagen – Aluminium Frame & EVA Wielen | Vanaf Geboorte](https://movebaby.eu/products/movebaby™-518-kinderwagen-3-in-1-lichtgewicht-vierwielige-kinderwagen-voor-pasgeborenen): Lichtgewichte 3-in-1 kinderwagen met aluminium frame, EVA wielen en leren accenten. Geschikt vanaf geboorte, compact opvouwbaar en CE gecertificeerd. Bestel nu bij MoveBaby.
-  Updated: 2026-12-11T07:56:05Z
+- [Movebaby™ 3-in-1 Kinderwagen – Aluminium Frame & EVA Wielen | Vanaf Geboorte](https://movebaby.eu/products/movebaby-518-kinderwagen-3-in-1-lichtgewicht-vierwielige-kinderwagen-voor-pasgeborenen): Lichtgewichte 3-in-1 kinderwagen met aluminium frame, EVA wielen en leren accenten. Geschikt vanaf geboorte, compact opvouwbaar en CE gecertificeerd. Bestel nu bij MoveBaby.
+  Updated: 2026-12-16T23:20:30Z
   Vendor: Movebaby
-  Product Type: 
+  Product Type: Kinderwagen
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0881/6063/3167/files/Movebaby_-518-Kinderwagen-3-in-1-_-Lichtgewicht-Vierwielige-Kinderwagen-voor-Pasgeborenen-Movebaby-6340799.jpg?v=1765303438
-  - [Grijs](https://movebaby.eu/products/movebaby™-518-kinderwagen-3-in-1-lichtgewicht-vierwielige-kinderwagen-voor-pasgeborenen?variant=49864368652623)
+  - [Grijs](https://movebaby.eu/products/movebaby-518-kinderwagen-3-in-1-lichtgewicht-vierwielige-kinderwagen-voor-pasgeborenen?variant=49864368652623)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0881/6063/3167/files/MovebabyTM-518-Kinderwagen-3-in-1-_-Lichtgewicht-Vierwielige-Kinderwagen-voor-Pasgeborenen-Movebaby-197642372.jpg?v=1772467322
     Price: € 274,95 EUR
-  - [Wit](https://movebaby.eu/products/movebaby™-518-kinderwagen-3-in-1-lichtgewicht-vierwielige-kinderwagen-voor-pasgeborenen?variant=49864368718159)
+  - [Wit](https://movebaby.eu/products/movebaby-518-kinderwagen-3-in-1-lichtgewicht-vierwielige-kinderwagen-voor-pasgeborenen?variant=49864368718159)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0881/6063/3167/files/MovebabyTM-518-Kinderwagen-3-in-1-_-Lichtgewicht-Vierwielige-Kinderwagen-voor-Pasgeborenen-Movebaby-197642153.jpg?v=1772467308
     Price: € 274,95 EUR
-  - [Khaki](https://movebaby.eu/products/movebaby™-518-kinderwagen-3-in-1-lichtgewicht-vierwielige-kinderwagen-voor-pasgeborenen?variant=49864368750927)
+  - [Khaki](https://movebaby.eu/products/movebaby-518-kinderwagen-3-in-1-lichtgewicht-vierwielige-kinderwagen-voor-pasgeborenen?variant=49864368750927)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0881/6063/3167/files/MovebabyTM-518-Kinderwagen-3-in-1-_-Lichtgewicht-Vierwielige-Kinderwagen-voor-Pasgeborenen-Movebaby-197642261.jpg?v=1772467317
     Price: € 274,95 EUR
-  - [Zwart](https://movebaby.eu/products/movebaby™-518-kinderwagen-3-in-1-lichtgewicht-vierwielige-kinderwagen-voor-pasgeborenen?variant=49864368783695)
+  - [Zwart](https://movebaby.eu/products/movebaby-518-kinderwagen-3-in-1-lichtgewicht-vierwielige-kinderwagen-voor-pasgeborenen?variant=49864368783695)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0881/6063/3167/files/Movebaby_-518-Kinderwagen-3-in-1-_-Lichtgewicht-Vierwielige-Kinderwagen-voor-Pasgeborenen-Movebaby-6340799.jpg?v=1765303438
     Price: € 274,95 EUR
-- [Movebaby™ 3-in-1 Kinderwagen – Lichtgewicht & Opvouwbaar | 0-36 Maanden](https://movebaby.eu/products/movebaby™-v9-kinderwagen-3-in-1-lichtgewicht-vierwielige-kinderwagen-voor-pasgeborenen): Lichtgewichte 3-in-1 kinderwagen met schokdempende wielen en ruime opbergmand. Geschikt vanaf geboorte tot 36 maanden, EN 1888 gecertificeerd. Bestel nu bij MoveBaby.
-  Updated: 2026-12-11T07:56:05Z
+- [Movebaby™ 3-in-1 Kinderwagen – Lichtgewicht & Opvouwbaar | 0-36 Maanden](https://movebaby.eu/products/movebaby-v9-kinderwagen-3-in-1-lichtgewicht-vierwielige-kinderwagen-voor-pasgeborenen): Lichtgewichte 3-in-1 kinderwagen met schokdempende wielen en ruime opbergmand. Geschikt vanaf geboorte tot 36 maanden, EN 1888 gecertificeerd. Bestel nu bij MoveBaby.
+  Updated: 2026-12-17T20:02:55Z
   Vendor: Movebaby
-  Product Type: 
+  Product Type: Kinderwagen
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0881/6063/3167/files/MovebabyTM-3-in-1-Kinderwagen-_-Lichtgewicht-_-Opvouwbaar-_-Geschikt-vanaf-Geboorte-Movebaby-206470137.png?v=1781182391
-  - [Khaki](https://movebaby.eu/products/movebaby™-v9-kinderwagen-3-in-1-lichtgewicht-vierwielige-kinderwagen-voor-pasgeborenen?variant=49864373764431)
+  - [Khaki](https://movebaby.eu/products/movebaby-v9-kinderwagen-3-in-1-lichtgewicht-vierwielige-kinderwagen-voor-pasgeborenen?variant=49864373764431)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0881/6063/3167/files/MovebabyTM-3-in-1-Kinderwagen-_-Lichtgewicht-_-Opvouwbaar-_-Geschikt-vanaf-Geboorte-Movebaby-206469842.png?v=1781182390
     Price: € 219,95 EUR
-  - [Wit](https://movebaby.eu/products/movebaby™-v9-kinderwagen-3-in-1-lichtgewicht-vierwielige-kinderwagen-voor-pasgeborenen?variant=49864373797199)
+  - [Wit](https://movebaby.eu/products/movebaby-v9-kinderwagen-3-in-1-lichtgewicht-vierwielige-kinderwagen-voor-pasgeborenen?variant=49864373797199)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0881/6063/3167/files/MovebabyTM-3-in-1-Kinderwagen-_-Lichtgewicht-_-Opvouwbaar-_-Geschikt-vanaf-Geboorte-Movebaby-206469766.png?v=1781182389
     Price: € 219,95 EUR
-  - [Zwart](https://movebaby.eu/products/movebaby™-v9-kinderwagen-3-in-1-lichtgewicht-vierwielige-kinderwagen-voor-pasgeborenen?variant=49864373829967)
+  - [Zwart](https://movebaby.eu/products/movebaby-v9-kinderwagen-3-in-1-lichtgewicht-vierwielige-kinderwagen-voor-pasgeborenen?variant=49864373829967)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0881/6063/3167/files/MovebabyTM-3-in-1-Kinderwagen-_-Lichtgewicht-_-Opvouwbaar-_-Geschikt-vanaf-Geboorte-Movebaby-206470035.png?v=1781182391
     Price: € 219,95 EUR
-  - [Bruin](https://movebaby.eu/products/movebaby™-v9-kinderwagen-3-in-1-lichtgewicht-vierwielige-kinderwagen-voor-pasgeborenen?variant=49864373862735)
+  - [Bruin](https://movebaby.eu/products/movebaby-v9-kinderwagen-3-in-1-lichtgewicht-vierwielige-kinderwagen-voor-pasgeborenen?variant=49864373862735)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0881/6063/3167/files/MovebabyTM-3-in-1-Kinderwagen-_-Lichtgewicht-_-Opvouwbaar-_-Geschikt-vanaf-Geboorte-Movebaby-206470434.png?v=1781182398
     Price: € 219,95 EUR
-  - [Blauw](https://movebaby.eu/products/movebaby™-v9-kinderwagen-3-in-1-lichtgewicht-vierwielige-kinderwagen-voor-pasgeborenen?variant=49864373895503)
-    Availability: Not Available
+  - [Blauw](https://movebaby.eu/products/movebaby-v9-kinderwagen-3-in-1-lichtgewicht-vierwielige-kinderwagen-voor-pasgeborenen?variant=49864373895503)
+    Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0881/6063/3167/files/MovebabyTM-3-in-1-Kinderwagen-_-Lichtgewicht-_-Opvouwbaar-_-Geschikt-vanaf-Geboorte-Movebaby-206470137.png?v=1781182391
     Price: € 219,95 EUR
-  - [Lichtgrijs](https://movebaby.eu/products/movebaby™-v9-kinderwagen-3-in-1-lichtgewicht-vierwielige-kinderwagen-voor-pasgeborenen?variant=49864373928271)
-    Availability: Available
+  - [Lichtgrijs](https://movebaby.eu/products/movebaby-v9-kinderwagen-3-in-1-lichtgewicht-vierwielige-kinderwagen-voor-pasgeborenen?variant=49864373928271)
+    Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/0881/6063/3167/files/MovebabyTM-3-in-1-Kinderwagen-_-Lichtgewicht-_-Opvouwbaar-_-Geschikt-vanaf-Geboorte-Movebaby-206469936.png?v=1781182391
     Price: € 219,95 EUR
-  - [Donkergrijs](https://movebaby.eu/products/movebaby™-v9-kinderwagen-3-in-1-lichtgewicht-vierwielige-kinderwagen-voor-pasgeborenen?variant=49864373961039)
+  - [Donkergrijs](https://movebaby.eu/products/movebaby-v9-kinderwagen-3-in-1-lichtgewicht-vierwielige-kinderwagen-voor-pasgeborenen?variant=49864373961039)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0881/6063/3167/files/MovebabyTM-3-in-1-Kinderwagen-_-Lichtgewicht-_-Opvouwbaar-_-Geschikt-vanaf-Geboorte-Movebaby-206470397.png?v=1781182397
     Price: € 219,95 EUR
-  - [Grijs](https://movebaby.eu/products/movebaby™-v9-kinderwagen-3-in-1-lichtgewicht-vierwielige-kinderwagen-voor-pasgeborenen?variant=49864373993807)
+  - [Grijs](https://movebaby.eu/products/movebaby-v9-kinderwagen-3-in-1-lichtgewicht-vierwielige-kinderwagen-voor-pasgeborenen?variant=49864373993807)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0881/6063/3167/files/MovebabyTM-3-in-1-Kinderwagen-_-Lichtgewicht-_-Opvouwbaar-_-Geschikt-vanaf-Geboorte-Movebaby-206470244.png?v=1781182396
     Price: € 219,95 EUR
-- [Movebaby™ Schommelbed met Klamboe – Verstelbare Wieg & Speelbed | Tot 80 KG](https://movebaby.eu/products/movebaby™-schommelbed-met-klamboe-wieg-speelbed-voor-pasgeborenen): Verstelbaar schommelbed met klamboe voor pasgeborenen. Draagvermogen tot 80 kg, CE gecertificeerd en verkrijgbaar in 6 kleuren. Wieg én speelbed in één. Bestel nu bij MoveBaby.
-  Updated: 2026-12-11T12:19:36Z
+- [Movebaby™ Schommelbed met Klamboe – Verstelbare Wieg & Speelbed | Tot 80 KG](https://movebaby.eu/products/movebaby-schommelbed-met-klamboe-wieg-speelbed-voor-pasgeborenen): Verstelbaar schommelbed met klamboe voor pasgeborenen. Draagvermogen tot 80 kg, CE gecertificeerd en verkrijgbaar in 6 kleuren. Wieg én speelbed in één. Bestel nu bij MoveBaby.
+  Updated: 2026-12-16T23:20:31Z
   Vendor: Movebaby
   Product Type: Baby Schommelbed
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0881/6063/3167/files/Movebaby_-Schommelbed-met-Klamboe-_-Wieg-_-Speelbed-voor-Pasgeborenen-Movebaby-154465886.jpg?v=1748772040
-  - [Grijs](https://movebaby.eu/products/movebaby™-schommelbed-met-klamboe-wieg-speelbed-voor-pasgeborenen?variant=53630384963919)
+  - [Grijs](https://movebaby.eu/products/movebaby-schommelbed-met-klamboe-wieg-speelbed-voor-pasgeborenen?variant=53630384963919)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0881/6063/3167/files/Movebaby_-Schommelbed-met-Klamboe-_-Wieg-_-Speelbed-voor-Pasgeborenen-Movebaby-154465886.jpg?v=1748772040
     Price: € 206,95 EUR
-  - [Khaki](https://movebaby.eu/products/movebaby™-schommelbed-met-klamboe-wieg-speelbed-voor-pasgeborenen?variant=53630384996687)
+  - [Khaki](https://movebaby.eu/products/movebaby-schommelbed-met-klamboe-wieg-speelbed-voor-pasgeborenen?variant=53630384996687)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0881/6063/3167/files/MovebabyTM-Schommelbed-met-Klamboe-_-Wieg-_-Speelbed-voor-Pasgeborenen-Movebaby-181252254.jpg?v=1772467330
     Price: € 206,95 EUR
-  - [Bruin](https://movebaby.eu/products/movebaby™-schommelbed-met-klamboe-wieg-speelbed-voor-pasgeborenen?variant=54647653138767)
+  - [Bruin](https://movebaby.eu/products/movebaby-schommelbed-met-klamboe-wieg-speelbed-voor-pasgeborenen?variant=54647653138767)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0881/6063/3167/files/MovebabyTM-Schommelbed-met-Klamboe-_-Wieg-_-Speelbed-voor-Pasgeborenen-Movebaby-181252197.jpg?v=1772467325
     Price: € 206,95 EUR
-  - [Lichtgrijs](https://movebaby.eu/products/movebaby™-schommelbed-met-klamboe-wieg-speelbed-voor-pasgeborenen?variant=54647659987279)
+  - [Lichtgrijs](https://movebaby.eu/products/movebaby-schommelbed-met-klamboe-wieg-speelbed-voor-pasgeborenen?variant=54647659987279)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0881/6063/3167/files/MovebabyTM-Schommelbed-met-Klamboe-_-Wieg-_-Speelbed-voor-Pasgeborenen-Movebaby-181252599.jpg?v=1772467343
     Price: € 206,95 EUR
-  - [Midgrijs](https://movebaby.eu/products/movebaby™-schommelbed-met-klamboe-wieg-speelbed-voor-pasgeborenen?variant=54647660020047)
+  - [Midgrijs](https://movebaby.eu/products/movebaby-schommelbed-met-klamboe-wieg-speelbed-voor-pasgeborenen?variant=54647660020047)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0881/6063/3167/files/MovebabyTM-Schommelbed-met-Klamboe-_-Wieg-_-Speelbed-voor-Pasgeborenen-Movebaby-181252369.jpg?v=1772467334
     Price: € 206,95 EUR
-  - [Beige](https://movebaby.eu/products/movebaby™-schommelbed-met-klamboe-wieg-speelbed-voor-pasgeborenen?variant=54647660052815)
+  - [Beige](https://movebaby.eu/products/movebaby-schommelbed-met-klamboe-wieg-speelbed-voor-pasgeborenen?variant=54647660052815)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0881/6063/3167/files/MovebabyTM-Schommelbed-met-Klamboe-_-Wieg-_-Speelbed-voor-Pasgeborenen-Movebaby-181252457.jpg?v=1772467339
     Price: € 206,95 EUR
 - [Movebaby™ Glij- & Klimspeelset met Schommel – Binnen & Buiten | Baby &](https://movebaby.eu/products/movebaby™-glij-klimspeelgoed-binnen-buiten-babyglijbaan-met-schommel): Speelset met glijbaan en schommel voor baby's en peuters. Geschikt voor binnen en buiten, CE gecertificeerd en makkelijk te demonteren. Bestel nu bij MoveBaby.
-  Updated: 2026-12-11T07:56:05Z
+  Updated: 2026-12-16T23:20:31Z
   Vendor: Movebaby
   Product Type: 
   Availability: Not Available
@@ -233,96 +233,96 @@ Movebaby serves customers across multiple European markets. Product availability
     Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/0881/6063/3167/files/Movebaby_-Glij-_-Klimspeelgoed-_-Binnen-_-Buiten-Babyglijbaan-met-Schommel-Movebaby-154468592.jpg?v=1748772078
     Price: € 175,95 EUR
-- [Movebaby™ Luxe 3-in-1 Kinderwagen – Compleet met Accessoires](https://movebaby.eu/products/le-plus-recent-bebe-poussette-3-en-1-portable-luxe-voyage-landau-pli-landau-haute-paysage-cadre-en-aluminium-nouveau-ne-infantile-poussette): De Movebaby™ Luxe 3-in-1 Kinderwagen is de perfecte keuze voor ouders die stijl, veiligheid en comfort willen combineren.
-  Updated: 2026-12-12T19:35:42Z
+- [Movebaby™ Luxe 3-in-1 Kinderwagen – Compleet met Accessoires](https://movebaby.eu/products/luxe-3-in-1-kinderwagen): De Movebaby™ Luxe 3-in-1 Kinderwagen is de perfecte keuze voor ouders die stijl, veiligheid en comfort willen combineren.
+  Updated: 2026-12-19T21:46:46Z
   Vendor: Movebaby
   Product Type: Kinderwagen
-  Availability: Not Available
-  Image: https://cdn.shopify.com/s/files/1/0881/6063/3167/files/MovebabyTM-Luxe-3-in-1-Kinderwagen-_-Compleet-met-9-Accessoires-_-Verstelbaar_-Inklapbaar-_-Geschikt-vanaf-Geboorte-Movebaby-203594820.jpg?v=1777651329
-  - [Grijs](https://movebaby.eu/products/le-plus-recent-bebe-poussette-3-en-1-portable-luxe-voyage-landau-pli-landau-haute-paysage-cadre-en-aluminium-nouveau-ne-infantile-poussette?variant=54672597811535)
-    Availability: Not Available
-    Image: https://cdn.shopify.com/s/files/1/0881/6063/3167/files/MovebabyTM-Luxe-3-in-1-Kinderwagen-_-Compleet-met-9-Accessoires-_-Verstelbaar_-Inklapbaar-_-Geschikt-vanaf-Geboorte-Movebaby-203594820.jpg?v=1777651329
-    Price: € 179,95 EUR
-  - [Khaki](https://movebaby.eu/products/le-plus-recent-bebe-poussette-3-en-1-portable-luxe-voyage-landau-pli-landau-haute-paysage-cadre-en-aluminium-nouveau-ne-infantile-poussette?variant=54672597647695)
-    Availability: Not Available
-    Image: https://cdn.shopify.com/s/files/1/0881/6063/3167/files/MovebabyTM-Luxe-3-in-1-Kinderwagen-_-Compleet-met-9-Accessoires-_-Verstelbaar_-Inklapbaar-_-Geschikt-vanaf-Geboorte-Movebaby-203594761.jpg?v=1777651325
-    Price: € 179,95 EUR
-  - [Zwart](https://movebaby.eu/products/le-plus-recent-bebe-poussette-3-en-1-portable-luxe-voyage-landau-pli-landau-haute-paysage-cadre-en-aluminium-nouveau-ne-infantile-poussette?variant=54672597844303)
-    Availability: Not Available
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0881/6063/3167/files/MovebabyTM-Luxe-3-in-1-Kinderwagen-_-Compleet-met-9-Accessoires-_-Verstelbaar_-Inklapbaar-_-Geschikt-vanaf-Geboorte-Movebaby-203594481.jpg?v=1774350346
+  - [Zwart](https://movebaby.eu/products/luxe-3-in-1-kinderwagen?variant=54672597844303)
+    Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0881/6063/3167/files/MovebabyTM-Luxe-3-in-1-Kinderwagen-_-Compleet-met-9-Accessoires-_-Verstelbaar_-Inklapbaar-_-Geschikt-vanaf-Geboorte-Movebaby-203594481.jpg?v=1774350346
     Price: € 179,95 EUR
-  - [Groen](https://movebaby.eu/products/le-plus-recent-bebe-poussette-3-en-1-portable-luxe-voyage-landau-pli-landau-haute-paysage-cadre-en-aluminium-nouveau-ne-infantile-poussette?variant=54672597614927)
-    Availability: Not Available
+  - [Grijs](https://movebaby.eu/products/luxe-3-in-1-kinderwagen?variant=54672597811535)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0881/6063/3167/files/MovebabyTM-Luxe-3-in-1-Kinderwagen-_-Compleet-met-9-Accessoires-_-Verstelbaar_-Inklapbaar-_-Geschikt-vanaf-Geboorte-Movebaby-203594820.jpg?v=1777651329
+    Price: € 179,95 EUR
+  - [Groen](https://movebaby.eu/products/luxe-3-in-1-kinderwagen?variant=54672597614927)
+    Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0881/6063/3167/files/MovebabyTM-Luxe-3-in-1-Kinderwagen-_-Compleet-met-9-Accessoires-_-Verstelbaar_-Inklapbaar-_-Geschikt-vanaf-Geboorte-Movebaby-203594513.jpg?v=1777651317
     Price: € 179,95 EUR
-  - [Roze](https://movebaby.eu/products/le-plus-recent-bebe-poussette-3-en-1-portable-luxe-voyage-landau-pli-landau-haute-paysage-cadre-en-aluminium-nouveau-ne-infantile-poussette?variant=54672597582159)
-    Availability: Not Available
+  - [Roze](https://movebaby.eu/products/luxe-3-in-1-kinderwagen?variant=54672597582159)
+    Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0881/6063/3167/files/MovebabyTM-Luxe-3-in-1-Kinderwagen-_-Compleet-met-9-Accessoires-_-Verstelbaar_-Inklapbaar-_-Geschikt-vanaf-Geboorte-Movebaby-203594627.jpg?v=1777651321
     Price: € 179,95 EUR
-- [Movebaby™ Luxe Baby Wieg | Aluminium Frame & Comfort](https://movebaby.eu/products/berceau-bebe-3-en-1-lit-de-chevet-parc-bebe-0-3-ans-multifonction-pliable-et-relevable-avec-moustiquaire-et-roue): Ontdek de Movebaby™ Luxe Baby Wieg met lichtgewicht aluminium frame, comfortabele stoffen bekleding en stijlvol design. Verkrijgbaar in 3 kleuren. Bestel online!
-  Updated: 2026-12-12T11:49:36Z
+  - [Khaki](https://movebaby.eu/products/luxe-3-in-1-kinderwagen?variant=54672597647695)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0881/6063/3167/files/MovebabyTM-Luxe-3-in-1-Kinderwagen-_-Compleet-met-9-Accessoires-_-Verstelbaar_-Inklapbaar-_-Geschikt-vanaf-Geboorte-Movebaby-203594761.jpg?v=1777651325
+    Price: € 179,95 EUR
+- [Movebaby™ Luxe Baby Wieg | Aluminium Frame & Comfort](https://movebaby.eu/products/3-in-1-babywieg-co-sleeper): Ontdek de Movebaby™ Luxe Baby Wieg met lichtgewicht aluminium frame, comfortabele stoffen bekleding en stijlvol design. Verkrijgbaar in 3 kleuren. Bestel online!
+  Updated: 2026-12-19T11:33:07Z
   Vendor: Movebaby
   Product Type: Baby Schommelbed
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0881/6063/3167/files/Luxe-Baby-Wieg-_-Verstelbaar-_-Comfortabel-_-Geschikt-voor-0-36-Maanden-_-Aluminium-Frame-_-Zachte-Bekleding-Movebaby-203580476.jpg?v=1775059315
-  - [Grijs](https://movebaby.eu/products/berceau-bebe-3-en-1-lit-de-chevet-parc-bebe-0-3-ans-multifonction-pliable-et-relevable-avec-moustiquaire-et-roue?variant=54677728067919)
+  - [Grijs](https://movebaby.eu/products/3-in-1-babywieg-co-sleeper?variant=54677728067919)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0881/6063/3167/files/Luxe-Baby-Wieg-_-Verstelbaar-_-Comfortabel-_-Geschikt-voor-0-36-Maanden-_-Aluminium-Frame-_-Zachte-Bekleding-Movebaby-203580476.jpg?v=1775059315
     Price: € 114,95 EUR
-  - [Goud/Grijs](https://movebaby.eu/products/berceau-bebe-3-en-1-lit-de-chevet-parc-bebe-0-3-ans-multifonction-pliable-et-relevable-avec-moustiquaire-et-roue?variant=54677728133455)
+  - [Goud/Grijs](https://movebaby.eu/products/3-in-1-babywieg-co-sleeper?variant=54677728133455)
     Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/0881/6063/3167/files/Luxe-Baby-Wieg-_-Verstelbaar-_-Comfortabel-_-Geschikt-voor-0-36-Maanden-_-Aluminium-Frame-_-Zachte-Bekleding-Movebaby-203580545.jpg?v=1774304826
     Price: € 119,95 EUR
-  - [Roze](https://movebaby.eu/products/berceau-bebe-3-en-1-lit-de-chevet-parc-bebe-0-3-ans-multifonction-pliable-et-relevable-avec-moustiquaire-et-roue?variant=54677728231759)
+  - [Roze](https://movebaby.eu/products/3-in-1-babywieg-co-sleeper?variant=54677728231759)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0881/6063/3167/files/Luxe-Baby-Wieg-_-Verstelbaar-_-Comfortabel-_-Geschikt-voor-0-36-Maanden-_-Aluminium-Frame-_-Zachte-Bekleding-Movebaby-203580685.jpg?v=1774304826
     Price: € 119,95 EUR
-- [Movebaby™ 3-in-1 Kinderwagen met Autostoel – 9 Accessoires Inbegrepen](https://movebaby.eu/products/movebaby™-3-in-1-kinderwagen-met-autostoel-luxe-verstelbaar-inclusief-accessoires): Luxe 3-in-1 kinderwagen met autostoel en 9 accessoires. Geschikt vanaf geboorte, compact opvouwbaar en volledig uitgerust. Bestel nu bij MoveBaby.
-  Updated: 2026-12-12T19:35:34Z
+- [Movebaby™ 3-in-1 Kinderwagen met Autostoel – 9 Accessoires Inbegrepen](https://movebaby.eu/products/movebaby-3-in-1-kinderwagen-met-autostoel-luxe-verstelbaar-inclusief-accessoires): Luxe 3-in-1 kinderwagen met autostoel en 9 accessoires. Geschikt vanaf geboorte, compact opvouwbaar en volledig uitgerust. Bestel nu bij MoveBaby.
+  Updated: 2026-12-19T11:33:16Z
   Vendor: Movebaby
-  Product Type: 
+  Product Type: Kinderwagen
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0881/6063/3167/files/MovebabyTM-3-in-1-Kinderwagen-met-Autostoel-_-Luxe-_-Verstelbaar-_-Inclusief-9-Accessoires-Movebaby-203594389.jpg?v=1775059383
-  - [Zwart](https://movebaby.eu/products/movebaby™-3-in-1-kinderwagen-met-autostoel-luxe-verstelbaar-inclusief-accessoires?variant=55008202064207)
+  - [Zwart](https://movebaby.eu/products/movebaby-3-in-1-kinderwagen-met-autostoel-luxe-verstelbaar-inclusief-accessoires?variant=55008202064207)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0881/6063/3167/files/MovebabyTM-3-in-1-Kinderwagen-met-Autostoel-_-Luxe-_-Verstelbaar-_-Inclusief-9-Accessoires-Movebaby-203594389.jpg?v=1775059383
     Price: € 179,95 EUR
-  - [Rood](https://movebaby.eu/products/movebaby™-3-in-1-kinderwagen-met-autostoel-luxe-verstelbaar-inclusief-accessoires?variant=55008202162511)
+  - [Rood](https://movebaby.eu/products/movebaby-3-in-1-kinderwagen-met-autostoel-luxe-verstelbaar-inclusief-accessoires?variant=55008202162511)
     Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/0881/6063/3167/files/MovebabyTM-3-in-1-Kinderwagen-met-Autostoel-_-Luxe-_-Verstelbaar-_-Inclusief-9-Accessoires-Movebaby-203593863.jpg?v=1774350252
     Price: € 179,95 EUR
-  - [Khaki](https://movebaby.eu/products/movebaby™-3-in-1-kinderwagen-met-autostoel-luxe-verstelbaar-inclusief-accessoires?variant=55008202096975)
+  - [Khaki](https://movebaby.eu/products/movebaby-3-in-1-kinderwagen-met-autostoel-luxe-verstelbaar-inclusief-accessoires?variant=55008202096975)
     Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/0881/6063/3167/files/MovebabyTM-3-in-1-Kinderwagen-met-Autostoel-_-Luxe-_-Verstelbaar-_-Inclusief-9-Accessoires-Movebaby-203593926.jpg?v=1775059356
     Price: € 179,95 EUR
-  - [Grijs](https://movebaby.eu/products/movebaby™-3-in-1-kinderwagen-met-autostoel-luxe-verstelbaar-inclusief-accessoires?variant=55008202129743)
+  - [Grijs](https://movebaby.eu/products/movebaby-3-in-1-kinderwagen-met-autostoel-luxe-verstelbaar-inclusief-accessoires?variant=55008202129743)
     Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/0881/6063/3167/files/MovebabyTM-3-in-1-Kinderwagen-met-Autostoel-_-Luxe-_-Verstelbaar-_-Inclusief-9-Accessoires-Movebaby-203594217.jpg?v=1775059377
     Price: € 179,95 EUR
-  - [Roze](https://movebaby.eu/products/movebaby™-3-in-1-kinderwagen-met-autostoel-luxe-verstelbaar-inclusief-accessoires?variant=55008202195279)
+  - [Roze](https://movebaby.eu/products/movebaby-3-in-1-kinderwagen-met-autostoel-luxe-verstelbaar-inclusief-accessoires?variant=55008202195279)
     Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/0881/6063/3167/files/MovebabyTM-3-in-1-Kinderwagen-met-Autostoel-_-Luxe-_-Verstelbaar-_-Inclusief-9-Accessoires-Movebaby-203594162.jpg?v=1775059370
     Price: € 179,95 EUR
-  - [Groen](https://movebaby.eu/products/movebaby™-3-in-1-kinderwagen-met-autostoel-luxe-verstelbaar-inclusief-accessoires?variant=55008202228047)
+  - [Groen](https://movebaby.eu/products/movebaby-3-in-1-kinderwagen-met-autostoel-luxe-verstelbaar-inclusief-accessoires?variant=55008202228047)
     Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/0881/6063/3167/files/MovebabyTM-3-in-1-Kinderwagen-met-Autostoel-_-Luxe-_-Verstelbaar-_-Inclusief-9-Accessoires-Movebaby-203594026.jpg?v=1775059363
     Price: € 179,95 EUR
-- [Movebaby™ Elektrische Baby Schommelstoel met Afstandsbediening – Tot 9 KG](https://movebaby.eu/products/movebaby™-elektrische-baby-schommelstoel-met-afstandsbediening-en-muziekfunctie-tot-15kg): Elektrische baby schommelstoel met stille motor, afstandsbediening en klamboe. Geschikt vanaf geboorte tot 9 kg. Alles inbegrepen. Bestel nu bij MoveBaby.
-  Updated: 2026-12-12T19:46:35Z
+- [Movebaby™ Elektrische Baby Schommelstoel met Afstandsbediening – Tot 9 KG](https://movebaby.eu/products/movebaby-elektrische-baby-schommelstoel-met-afstandsbediening-en-muziekfunctie-tot-15kg): Elektrische baby schommelstoel met stille motor, afstandsbediening en klamboe. Geschikt vanaf geboorte tot 9 kg. Alles inbegrepen. Bestel nu bij MoveBaby.
+  Updated: 2026-12-19T11:33:15Z
   Vendor: Movebaby
   Product Type: babywipstoeltjes
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0881/6063/3167/files/MovebabyTM-Elektrische-Baby-Schommelstoel-met-Afstandsbediening-_-Vanaf-Geboorte-tot-15-KG-Movebaby-206304868.png?v=1780783370
-  - [Roze](https://movebaby.eu/products/movebaby™-elektrische-baby-schommelstoel-met-afstandsbediening-en-muziekfunctie-tot-15kg?variant=57288405287247)
+  - [Roze](https://movebaby.eu/products/movebaby-elektrische-baby-schommelstoel-met-afstandsbediening-en-muziekfunctie-tot-15kg?variant=57288405287247)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0881/6063/3167/files/MovebabyTM-Elektrische-Baby-Schommelstoel-met-Afstandsbediening-_-Vanaf-Geboorte-tot-15-KG-Movebaby-206304868.png?v=1780783370
     Price: € 99,95 EUR
-  - [Grijs](https://movebaby.eu/products/movebaby™-elektrische-baby-schommelstoel-met-afstandsbediening-en-muziekfunctie-tot-15kg?variant=57288405320015)
+  - [Grijs](https://movebaby.eu/products/movebaby-elektrische-baby-schommelstoel-met-afstandsbediening-en-muziekfunctie-tot-15kg?variant=57288405320015)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0881/6063/3167/files/MovebabyTM-Elektrische-Baby-Schommelstoel-met-Afstandsbediening-_-Vanaf-Geboorte-tot-15-KG-Movebaby-206304964.png?v=1780783377
     Price: € 99,95 EUR
 - [Movebaby™ 360° Draaibare Autostoel ISOFIX – ECE R129 – 0 tot 12 Jaar](https://movebaby.eu/products/movebaby™-360-draaibare-autostoel-met-isofix-ece-r129-0-36kg-0-12-jaar): Draaibare autostoel met ISOFIX en ECE R129 certificering. Geschikt van 0 tot 12 jaar en 36 kg. Rugvriendelijk instappen, maximale veiligheid. Bestel nu bij MoveBaby.
-  Updated: 2026-12-11T07:56:05Z
+  Updated: 2026-12-16T23:20:34Z
   Vendor: Movebaby
   Product Type: 
   Availability: Not Available
@@ -335,36 +335,36 @@ Movebaby serves customers across multiple European markets. Product availability
     Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/0881/6063/3167/files/MovebabyTM-360o-Draaibare-Autostoel-met-ISOFIX-_-ECE-R129-_-0-36KG-_0-12-Jaar_-Movebaby-203524527.jpg?v=1774128414
     Price: € 159,95 EUR
-- [Movebaby™ 3-in-1 Kinderwagen Set met ISOFIX Base | Vanaf Geboorte](https://movebaby.eu/products/movebaby™-3-in-1-kinderwagen-set-met-isofix-base-compact-opvouwbaar-met-autostoel-geschikt-vanaf-geboorte): Complete 3-in-1 kinderwagen set met autostoel en ISOFIX base. Geschikt vanaf geboorte, één-hand opvouwbaar en veilig gecertificeerd. Bestel nu bij MoveBaby.
-  Updated: 2026-12-12T19:37:45Z
+- [Movebaby™ 3-in-1 Kinderwagen Set met ISOFIX Base | Vanaf Geboorte](https://movebaby.eu/products/3-in-1-kinderwagen-met-isofix-base): Complete 3-in-1 kinderwagen set met autostoel en ISOFIX base. Geschikt vanaf geboorte, één-hand opvouwbaar en veilig gecertificeerd. Bestel nu bij MoveBaby.
+  Updated: 2026-12-19T11:01:51Z
   Vendor: Movebaby
-  Product Type: 
+  Product Type: Kinderwagen
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0881/6063/3167/files/MovebabyTM-3-in-1-Kinderwagen-Set-met-ISOFIX-Base-_-Compact-Opvouwbaar-met-Autostoel-_-Geschikt-vanaf-Geboorte-Movebaby-203813131.jpg?v=1774724746
-  - [Beige](https://movebaby.eu/products/movebaby™-3-in-1-kinderwagen-set-met-isofix-base-compact-opvouwbaar-met-autostoel-geschikt-vanaf-geboorte?variant=57292895584591)
+  - [Beige](https://movebaby.eu/products/3-in-1-kinderwagen-met-isofix-base?variant=57292895584591)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0881/6063/3167/files/MovebabyTM-3-in-1-Kinderwagen-Set-met-ISOFIX-Base-_-Compact-Opvouwbaar-met-Autostoel-_-Geschikt-vanaf-Geboorte-Movebaby-203813131.jpg?v=1774724746
-    Price: € 289,47 EUR
-  - [Groen](https://movebaby.eu/products/movebaby™-3-in-1-kinderwagen-set-met-isofix-base-compact-opvouwbaar-met-autostoel-geschikt-vanaf-geboorte?variant=57292895453519)
+    Price: € 299,47 EUR
+  - [Groen](https://movebaby.eu/products/3-in-1-kinderwagen-met-isofix-base?variant=57292895453519)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0881/6063/3167/files/MovebabyTM-3-in-1-Kinderwagen-Set-met-ISOFIX-Base-_-Compact-Opvouwbaar-met-Autostoel-_-Geschikt-vanaf-Geboorte-Movebaby-203813594.jpg?v=1777651347
-    Price: € 289,47 EUR
-  - [Blauw](https://movebaby.eu/products/movebaby™-3-in-1-kinderwagen-set-met-isofix-base-compact-opvouwbaar-met-autostoel-geschikt-vanaf-geboorte?variant=57292895486287)
+    Price: € 299,47 EUR
+  - [Blauw](https://movebaby.eu/products/3-in-1-kinderwagen-met-isofix-base?variant=57292895486287)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0881/6063/3167/files/MovebabyTM-3-in-1-Kinderwagen-Set-met-ISOFIX-Base-_-Compact-Opvouwbaar-met-Autostoel-_-Geschikt-vanaf-Geboorte-Movebaby-203813361.jpg?v=1777651340
-    Price: € 289,47 EUR
-  - [Zwart/goud](https://movebaby.eu/products/movebaby™-3-in-1-kinderwagen-set-met-isofix-base-compact-opvouwbaar-met-autostoel-geschikt-vanaf-geboorte?variant=57292895519055)
+    Price: € 299,47 EUR
+  - [Zwart/goud](https://movebaby.eu/products/3-in-1-kinderwagen-met-isofix-base?variant=57292895519055)
     Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/0881/6063/3167/files/MovebabyTM-3-in-1-Kinderwagen-Set-met-ISOFIX-Base-_-Compact-Opvouwbaar-met-Autostoel-_-Geschikt-vanaf-Geboorte-Movebaby-203813224.jpg?v=1777651336
-    Price: € 289,47 EUR
-  - [Zwart](https://movebaby.eu/products/movebaby™-3-in-1-kinderwagen-set-met-isofix-base-compact-opvouwbaar-met-autostoel-geschikt-vanaf-geboorte?variant=57292895551823)
+    Price: € 299,47 EUR
+  - [Zwart](https://movebaby.eu/products/3-in-1-kinderwagen-met-isofix-base?variant=57292895551823)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0881/6063/3167/files/MovebabyTM-3-in-1-Kinderwagen-Set-met-ISOFIX-Base-_-Compact-Opvouwbaar-met-Autostoel-_-Geschikt-vanaf-Geboorte-Movebaby-203813448.jpg?v=1777651343
-    Price: € 289,47 EUR
+    Price: € 299,47 EUR
 - [Movebaby™ 3-in-1 Kinderwagen met Autostoel – Tot 20 KG | 3 Accessoires Inbegrepen](https://movebaby.eu/products/movebaby™-3-in-1-kinderwagen-met-autostoel-tot-20-kg-compleet-met-accessoires): Complete 3-in-1 kinderwagen met autostoel, regenhoes, mamatas en bekerhouder. Geschikt vanaf geboorte tot 20 kg, EN 1888 gecertificeerd. Bestel nu bij MoveBaby.
-  Updated: 2026-12-11T07:56:05Z
+  Updated: 2026-12-17T20:34:40Z
   Vendor: Movebaby
-  Product Type: 
+  Product Type: Kinderwagen
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0881/6063/3167/files/MovebabyTM-3-in-1-Kinderwagen-met-Autostoel-_-Tot-20-KG-_-Compleet-met-Accessoires-Movebaby-206384330.png?v=1781105597
   - [Beige](https://movebaby.eu/products/movebaby™-3-in-1-kinderwagen-met-autostoel-tot-20-kg-compleet-met-accessoires?variant=57889294090575)
@@ -383,68 +383,68 @@ Movebaby serves customers across multiple European markets. Product availability
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0881/6063/3167/files/MovebabyTM-3-in-1-Kinderwagen-met-Autostoel-_-Tot-20-KG-_-Compleet-met-Accessoires-Movebaby-206384624.png?v=1781105596
     Price: € 369,95 EUR
-- [3 in 1 Kinderwagen met Autostoel en Reiswieg | Movebaby™ - Movebaby](https://movebaby.eu/products/3-in-1-kinderwagen-met-autostoel): Luxe 3 in 1 kinderwagen met autostoel, reiswieg en accessoires. Lichtgewicht, compact opvouwbaar en geschikt vanaf de geboorte.
-  Updated: 2026-12-12T20:14:40Z
+- [Luxe 3 in 1 Kinderwagen met Autostoel en Reiswieg | Movebaby™](https://movebaby.eu/products/3-in-1-kinderwagen-met-autostoel): Luxe 3 in 1 kinderwagen met autostoel, reiswieg en accessoires. Lichtgewicht, compact opvouwbaar en geschikt vanaf de geboorte.
+  Updated: 2026-12-19T11:01:35Z
   Vendor: Movebaby
-  Product Type: 
+  Product Type: Kinderwagen
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0881/6063/3167/files/MovebabyTM-3-in-1-Kinderwagen-met-Autostoel-_-Luxe-Opvouwbare-Kinderwagen-vanaf-Geboorte-_-Lichtgewicht-Aluminium-Frame-Movebaby-211747841.png?v=1794335932
   - [Zwart](https://movebaby.eu/products/3-in-1-kinderwagen-met-autostoel?variant=58399350227279)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0881/6063/3167/files/MovebabyTM-3-in-1-Kinderwagen-met-Autostoel-_-Luxe-Opvouwbare-Kinderwagen-vanaf-Geboorte-_-Lichtgewicht-Aluminium-Frame-Movebaby-211747841.png?v=1794335932
-    Price: € 179,47 EUR
+    Price: € 179,46 EUR
   - [Bruin](https://movebaby.eu/products/3-in-1-kinderwagen-met-autostoel?variant=58399350292815)
     Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/0881/6063/3167/files/MovebabyTM-3-in-1-Kinderwagen-met-Autostoel-_-Luxe-Opvouwbare-Kinderwagen-vanaf-Geboorte-_-Lichtgewicht-Aluminium-Frame-Movebaby-211748215.png?v=1794335990
-    Price: € 179,47 EUR
+    Price: € 179,46 EUR
   - [Groen](https://movebaby.eu/products/3-in-1-kinderwagen-met-autostoel?variant=58399350260047)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0881/6063/3167/files/MovebabyTM-3-in-1-Kinderwagen-met-Autostoel-_-Luxe-Opvouwbare-Kinderwagen-vanaf-Geboorte-_-Lichtgewicht-Aluminium-Frame-Movebaby-211748526.png?v=1794336251
-    Price: € 179,47 EUR
+    Price: € 179,46 EUR
   - [Roze](https://movebaby.eu/products/3-in-1-kinderwagen-met-autostoel?variant=58399350161743)
-    Availability: Available
+    Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/0881/6063/3167/files/MovebabyTM-3-in-1-Kinderwagen-met-Autostoel-_-Luxe-Opvouwbare-Kinderwagen-vanaf-Geboorte-_-Lichtgewicht-Aluminium-Frame-Movebaby-211748329.png?v=1794335990
-    Price: € 179,47 EUR
+    Price: € 179,46 EUR
   - [Wit](https://movebaby.eu/products/3-in-1-kinderwagen-met-autostoel?variant=58399350128975)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0881/6063/3167/files/MovebabyTM-3-in-1-Kinderwagen-met-Autostoel-_-Luxe-Opvouwbare-Kinderwagen-vanaf-Geboorte-_-Lichtgewicht-Aluminium-Frame-Movebaby-211748445.png?v=1794336228
-    Price: € 179,47 EUR
+    Price: € 179,46 EUR
   - [Grijs](https://movebaby.eu/products/3-in-1-kinderwagen-met-autostoel?variant=58399350194511)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0881/6063/3167/files/MovebabyTM-3-in-1-Kinderwagen-met-Autostoel-_-Luxe-Opvouwbare-Kinderwagen-vanaf-Geboorte-_-Lichtgewicht-Aluminium-Frame-Movebaby-211748146.png?v=1794335989
-    Price: € 179,47 EUR
-- [3 in 1 Kinderwagen met Autostoel & ISOFIX Base | Movebaby™](https://movebaby.eu/products/movebaby™-3-in-1-kinderwagen-met-autostoel-isofix-base): Movebaby™ 3 in 1 kinderwagen met autostoel en ISOFIX base. Voor 0 tot 36 maanden, tot 15 kg. Met reiswieg, zitfunctie en opvouwbaar frame.
-  Updated: 2026-12-12T19:37:53Z
+    Price: € 179,46 EUR
+- [3 in 1 Kinderwagen met Autostoel & ISOFIX Base | Movebaby™](https://movebaby.eu/products/movebaby-3-in-1-kinderwagen-met-autostoel-isofix-base): Movebaby™ 3 in 1 kinderwagen met autostoel en ISOFIX base. Voor 0 tot 36 maanden, tot 15 kg. Met reiswieg, zitfunctie en opvouwbaar frame.
+  Updated: 2026-12-16T23:20:36Z
   Vendor: Movebaby
-  Product Type: 
+  Product Type: Kinderwagen
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0881/6063/3167/files/MovebabyTM-3-in-1-Kinderwagen-met-Autostoel-_-ISOFIX-Base-Movebaby-210334872.png?v=1790660299
-  - [Zwart](https://movebaby.eu/products/movebaby™-3-in-1-kinderwagen-met-autostoel-isofix-base?variant=58795642224975)
+  - [Zwart](https://movebaby.eu/products/movebaby-3-in-1-kinderwagen-met-autostoel-isofix-base?variant=58795642224975)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0881/6063/3167/files/MovebabyTM-3-in-1-Kinderwagen-met-Autostoel-_-ISOFIX-Base-Movebaby-210334872.png?v=1790660299
     Price: € 289,47 EUR
-  - [Khaki](https://movebaby.eu/products/movebaby™-3-in-1-kinderwagen-met-autostoel-isofix-base?variant=58795642323279)
+  - [Khaki](https://movebaby.eu/products/movebaby-3-in-1-kinderwagen-met-autostoel-isofix-base?variant=58795642323279)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0881/6063/3167/files/MovebabyTM-3-in-1-Kinderwagen-met-Autostoel-_-ISOFIX-Base-Movebaby-210334933.png?v=1790660301
     Price: € 289,47 EUR
-  - [Grijs](https://movebaby.eu/products/movebaby™-3-in-1-kinderwagen-met-autostoel-isofix-base?variant=58795642356047)
+  - [Grijs](https://movebaby.eu/products/movebaby-3-in-1-kinderwagen-met-autostoel-isofix-base?variant=58795642356047)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0881/6063/3167/files/MovebabyTM-3-in-1-Kinderwagen-met-Autostoel-_-ISOFIX-Base-Movebaby-210335233.png?v=1790660306
     Price: € 289,47 EUR
-  - [Blauw](https://movebaby.eu/products/movebaby™-3-in-1-kinderwagen-met-autostoel-isofix-base?variant=58795642257743)
+  - [Blauw](https://movebaby.eu/products/movebaby-3-in-1-kinderwagen-met-autostoel-isofix-base?variant=58795642257743)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0881/6063/3167/files/MovebabyTM-3-in-1-Kinderwagen-met-Autostoel-_-ISOFIX-Base-Movebaby-210335025.png?v=1790660303
     Price: € 289,47 EUR
-  - [Wit](https://movebaby.eu/products/movebaby™-3-in-1-kinderwagen-met-autostoel-isofix-base?variant=58795642290511)
+  - [Wit](https://movebaby.eu/products/movebaby-3-in-1-kinderwagen-met-autostoel-isofix-base?variant=58795642290511)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0881/6063/3167/files/MovebabyTM-3-in-1-Kinderwagen-met-Autostoel-_-ISOFIX-Base-Movebaby-210334795.png?v=1790660297
     Price: € 289,47 EUR
-  - [Roze](https://movebaby.eu/products/movebaby™-3-in-1-kinderwagen-met-autostoel-isofix-base?variant=58795642192207)
+  - [Roze](https://movebaby.eu/products/movebaby-3-in-1-kinderwagen-met-autostoel-isofix-base?variant=58795642192207)
     Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/0881/6063/3167/files/MovebabyTM-3-in-1-Kinderwagen-met-Autostoel-_-ISOFIX-Base-Movebaby-210335191.png?v=1790660304
     Price: € 289,47 EUR
 - [Loopfiets Kind 18 Maanden tot 5 Jaar | Verstelbaar | Movebaby™](https://movebaby.eu/products/movebaby™-loopfiets-kind-18-maanden-tot-5-jaar-verstelbaar): Lichtgewicht loopfiets voor kinderen van 18 maanden tot 5 jaar. Zonder pedalen, met verstelbaar zadel en stuur. Voor binnen en buiten.
-  Updated: 2026-12-11T07:56:05Z
+  Updated: 2026-12-16T23:20:36Z
   Vendor: Movebaby
   Product Type: loopfietsen
   Availability: Available
@@ -466,58 +466,58 @@ Movebaby serves customers across multiple European markets. Product availability
     Image: https://cdn.shopify.com/s/files/1/0881/6063/3167/files/MovebabyTM-Loopfiets-Kind-18-Maanden-tot-5-Jaar-_-Verstelbaar-Movebaby-210336348.jpg?v=1790667649
     Price: € 64,95 EUR
 - [3 in 1 Kinderwagen met Autostoel & Reiswieg | Movebaby™](https://movebaby.eu/products/luxe-3-in-1-kinderwagen-autostoel-dubbele-vering): Luxe 3 in 1 kinderwagen met autostoel, reiswieg en 9 accessoires. Aluminium frame, dubbele vering, omkeerbare zitting en compact inklapbaar.
-  Updated: 2026-12-12T20:10:46Z
+  Updated: 2026-12-19T11:01:19Z
   Vendor: Movebaby
-  Product Type: 
+  Product Type: Kinderwagen
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0881/6063/3167/files/MovebabyTM-Luxe-3-in-1-Kinderwagen-met-Autostoel_-Reiswieg_-Aluminium-Frame_-Dubbele-Vering-en-9-Accessoires-Movebaby-212339156.webp?v=1796911941
   - [Rood](https://movebaby.eu/products/luxe-3-in-1-kinderwagen-autostoel-dubbele-vering?variant=59834404143439)
-    Availability: Available
+    Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/0881/6063/3167/files/MovebabyTM-Luxe-3-in-1-Kinderwagen-met-Autostoel_-Reiswieg_-Aluminium-Frame_-Dubbele-Vering-en-9-Accessoires-Movebaby-212339156.webp?v=1796911941
-    Price: € 189,96 EUR
+    Price: € 179,96 EUR
   - [Khaki](https://movebaby.eu/products/luxe-3-in-1-kinderwagen-autostoel-dubbele-vering?variant=59834404208975)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0881/6063/3167/files/MovebabyTM-Luxe-3-in-1-Kinderwagen-met-Autostoel_-Reiswieg_-Aluminium-Frame_-Dubbele-Vering-en-9-Accessoires-Movebaby-212339385.webp?v=1796911943
-    Price: € 189,96 EUR
+    Price: € 179,96 EUR
   - [Zwart](https://movebaby.eu/products/luxe-3-in-1-kinderwagen-autostoel-dubbele-vering?variant=59834404241743)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0881/6063/3167/files/MovebabyTM-Luxe-3-in-1-Kinderwagen-met-Autostoel_-Reiswieg_-Aluminium-Frame_-Dubbele-Vering-en-9-Accessoires-Movebaby-212339431.webp?v=1796911945
-    Price: € 189,96 EUR
+    Price: € 179,96 EUR
   - [Groen](https://movebaby.eu/products/luxe-3-in-1-kinderwagen-autostoel-dubbele-vering?variant=59834404274511)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0881/6063/3167/files/MovebabyTM-Luxe-3-in-1-Kinderwagen-met-Autostoel_-Reiswieg_-Aluminium-Frame_-Dubbele-Vering-en-9-Accessoires-Movebaby-212339559.webp?v=1796911947
-    Price: € 189,96 EUR
+    Price: € 179,96 EUR
   - [Roze](https://movebaby.eu/products/luxe-3-in-1-kinderwagen-autostoel-dubbele-vering?variant=59834404307279)
     Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/0881/6063/3167/files/MovebabyTM-Luxe-3-in-1-Kinderwagen-met-Autostoel_-Reiswieg_-Aluminium-Frame_-Dubbele-Vering-en-9-Accessoires-Movebaby-212339611.webp?v=1796911947
-    Price: € 189,96 EUR
+    Price: € 179,96 EUR
   - [Grijs](https://movebaby.eu/products/luxe-3-in-1-kinderwagen-autostoel-dubbele-vering?variant=59834404176207)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0881/6063/3167/files/MovebabyTM-Luxe-3-in-1-Kinderwagen-met-Autostoel_-Reiswieg_-Aluminium-Frame_-Dubbele-Vering-en-9-Accessoires-Movebaby-212339250.webp?v=1796911943
-    Price: € 189,96 EUR
+    Price: € 179,96 EUR
 
 ## Collections
 
 - [Kinderwagens](https://movebaby.eu/collections/kinderwagens): Bekijk de collectie kinderwagens bij Movebaby. Veilig, betaalbaar en compleet met accessoires voor dagelijks gebruik vanaf geboorte.
-  Updated: 2026-12-12T19:37:54Z
+  Updated: 2026-12-19T12:17:49Z
   Total Products: 13
 - [Babybedjes & Wiegjes](https://movebaby.eu/collections/babybedjes-wiegjes): Bekijk veilige en betaalbare babybedjes en wiegjes bij Movebaby. Comfortabele en praktische modellen voor pasgeborenen en jonge baby’s.
-  Updated: 2026-12-12T12:27:01Z
+  Updated: 2026-12-19T12:17:49Z
   Total Products: 2
 - [Babyspeelgoed](https://movebaby.eu/collections/babyspeelgoed): Ontdek babyspeelgoed bij Movebaby. Geselecteerd op veiligheid en ontwikkelingswaarde. Speelgoed dat plezier en groei stimuleert.
-  Updated: 2026-11-08T14:11:16Z
+  Updated: 2026-12-16T22:40:08Z
   Total Products: 1
 - [Isofix-systemen](https://movebaby.eu/collections/isofix-systemen): - Movebaby
-  Updated: 2026-11-08T14:11:16Z
+  Updated: 2026-12-16T22:40:08Z
   Total Products: 1
 - [Schommelstoelen](https://movebaby.eu/collections/schommelstoelen): - Movebaby
-  Updated: 2026-12-12T12:27:01Z
+  Updated: 2026-12-19T12:17:49Z
   Total Products: 1
 - [Best-sellers](https://movebaby.eu/collections/best-sellers): - Movebaby
-  Updated: 2026-12-12T19:37:46Z
+  Updated: 2026-12-19T12:17:49Z
   Total Products: 5
 - [Loopfietsen](https://movebaby.eu/collections/loopfietsen): - Movebaby
-  Updated: 2026-12-10T14:13:02Z
+  Updated: 2026-12-16T22:40:09Z
   Total Products: 1
 
 ## Blogs
@@ -967,6 +967,18 @@ Movebaby serves customers across multiple European markets. Product availability
   - [Alles Wat Je Moet Weten over Het Plaatsen van een Schommelwieg](https://movebaby.eu/blogs/nieuws/alles-wat-je-moet-weten-over-het-plaatsen-van-een-schommelwieg): Alles Wat Je Moet Weten over Het Plaatsen van een Schommelwieg
     Updated: 2026-12-12T13:02:07Z
     Author: Movebaby
+  - [Tips voor het Uitkiezen van een Goedkope Luxe Kinderwagen](https://movebaby.eu/blogs/nieuws/tips-voor-het-uitkiezen-van-een-goedkope-luxe-kinderwagen): Tips voor het Uitkiezen van een Goedkope Luxe Kinderwagen
+    Updated: 2026-12-15T14:25:07Z
+    Author: Movebaby
+  - [Kinderwagens kopen: soorten, tips en vergelijk](https://movebaby.eu/blogs/nieuws/kinderwagens-kopen-soorten-keuzes-koopadvies): Kinderwagens kopen: soorten, tips en vergelijk
+    Updated: 2026-12-16T12:26:22Z
+    Author: Zohair El Hadia
+  - [Probleemoplossingen bij het Vinden van een Betrouwbare Kinderwagen](https://movebaby.eu/blogs/nieuws/probleemoplossingen-bij-het-vinden-van-een-betrouwbare-kinderwagen): Probleemoplossingen bij het Vinden van een Betrouwbare Kinderwagen
+    Updated: 2026-12-17T16:52:49Z
+    Author: Movebaby
+  - [10 Onmisbare Tips voor een Succesvolle Aankoop van een Schommelbed](https://movebaby.eu/blogs/nieuws/10-onmisbare-tips-voor-een-succesvolle-aankoop-van-een-schommelbed): 10 Onmisbare Tips voor een Succesvolle Aankoop van een Schommelbed
+    Updated: 2026-12-19T18:05:41Z
+    Author: Movebaby
 
 ## Store Pages
 
@@ -988,6 +1000,8 @@ Movebaby serves customers across multiple European markets. Product availability
   Updated: 2026-08-12T10:51:16Z
 - [html sitemap](https://movebaby.eu/pages/html-sitemap): Products Movebaby™ 3-in-1 Kinderwagen m... Movebaby™ 3-in-1 Kinderwagen –... Movebaby™ Luxe 3-in-1 Kinderwa... Movebaby™ 3-in-1 Kinderwagen –... Mo...
   Updated: 2026-08-12T10:51:18Z
+- [Veelgestelde vragen | Klantenservice | Movebaby](https://movebaby.eu/pages/faq): Heb je een vraag over Movebaby? Hier vind je antwoorden op veelgestelde vragen over onze babyproducten, bestellingen, betalingen, leveringen, retou...
+  Updated: 2026-12-14T21:08:34Z
 - [Wenslijst](https://movebaby.eu/pages/wenslijst)
   Updated: 2026-06-06T22:47:50Z
 - [Vergelijken](https://movebaby.eu/pages/vergelijken)
@@ -1000,7 +1014,7 @@ Movebaby serves customers across multiple European markets. Product availability
 ## Policies
 
 - [Privacy Policy](https://movebaby.eu/policies/privacy-policy)
-  Updated: 2026-12-11T10:36:50Z
+  Updated: 2026-12-14T20:03:01Z
 - [Shipping Policy](https://movebaby.eu/policies/shipping-policy)
   Updated: 2026-10-29T13:56:51Z
 - [Refund Policy](https://movebaby.eu/policies/refund-policy)
