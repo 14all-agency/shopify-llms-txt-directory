@@ -6,12 +6,12 @@
 - Timezone: Asia/Kolkata
 - Created At: 2026-02-02T05:40:43Z
 - Contact Email: kavya.aaradhya@gmail.com
-- Updated At: 2026-12-12T01:35:32.009Z
+- Updated At: 2026-12-20T01:20:23.454Z
 
 ## Products
 
 - [Black and White Pure Cotton Poplin Ambika Dress for Women](https://singaarabykavya.com/products/black-white-pure-cotton-poplin-ambika-dress): Shop Black and White Pure Cotton Poplin Ambika Dress for Women for breathable comfort, timeless style & handcrafted elegance. Order today!
-  Updated: 2026-08-21T02:33:12Z
+  Updated: 2026-12-17T09:05:30Z
   Vendor: Singaarabykavya
   Product Type: 
   Availability: Available
@@ -32,7 +32,7 @@
     Availability: Not Available
     Price: ₹3,200.00 INR
 - [Black Cotton Poplin Poorna Midi Dress For Women](https://singaarabykavya.com/products/black-cotton-poplin-poorna-midi-dress): Shop Black Cotton Poplin Poorna Midi Dress For Women featuring breathable poplin fabric, elegant comfort & timeless style. Order today now!
-  Updated: 2026-08-08T07:38:02Z
+  Updated: 2026-12-17T09:05:30Z
   Vendor: Singaarabykavya
   Product Type: 
   Availability: Available
@@ -58,7 +58,7 @@
     Image: https://cdn.shopify.com/s/files/1/0810/0105/4429/files/DSC06643.jpg?v=1770633298
     Price: ₹2,499.00 INR
 - [Blue Cotton Sharadha Dress For Women](https://singaarabykavya.com/products/blue-cotton-sharadha-dress): Shop Blue Cotton Sharadha Dress For Women crafted from soft cotton for breathable comfort, timeless style & effortless elegance. Buy today!
-  Updated: 2026-08-08T07:41:36Z
+  Updated: 2026-12-17T09:05:30Z
   Vendor: Singaarabykavya
   Product Type: 
   Availability: Available
@@ -79,7 +79,7 @@
     Availability: Available
     Price: ₹1,900.00 INR
 - [Black and White Cotton Seersucker Neelambari Maxi Dress For Women](https://singaarabykavya.com/products/black-white-cotton-seersucker-neelambari-maxi-dress): Discover Black and White Cotton Seersucker Neelambari Maxi Dress For Women for breathable comfort & timeless elegance. Shop now today!
-  Updated: 2026-10-11T14:16:47Z
+  Updated: 2026-12-17T09:05:31Z
   Vendor: Singaarabykavya
   Product Type: 
   Availability: Available
@@ -100,7 +100,7 @@
     Availability: Not Available
     Price: ₹2,200.00 INR
 - [Green Cotton Sadhana Midi Dress For Women](https://singaarabykavya.com/products/green-cotton-sadhana-midi-dress): Buy Green Cotton Sadhana Midi Dress For Women crafted for breathable comfort, relaxed elegance & versatile everyday wear. Shop today online!
-  Updated: 2026-08-08T07:55:37Z
+  Updated: 2026-12-17T09:05:31Z
   Vendor: Singaarabykavya
   Product Type: 
   Availability: Available
@@ -121,7 +121,7 @@
     Availability: Available
     Price: ₹2,100.00 INR
 - [Green Handloom Khadi Cotton Pakshi Midi Dress For Women](https://singaarabykavya.com/products/green-handloom-khadi-cotton-pakshi-midi-dress): Buy Green Handloom Khadi Cotton Pakshi Midi Dress For Women handcrafted from premium Khadi cotton. Shop today for timeless comfort & style!
-  Updated: 2026-08-08T07:50:46Z
+  Updated: 2026-12-17T09:05:31Z
   Vendor: Singaarabykavya
   Product Type: 
   Availability: Available
@@ -142,7 +142,7 @@
     Availability: Not Available
     Price: ₹3,500.00 INR
 - [Purple Handloom Khadi Cotton Nimbe Dress For Women](https://singaarabykavya.com/products/purple-handloom-khadi-cotton-nimbe-dress): Buy Purple Handloom Khadi Cotton Nimbe Dress for Women crafted with breathable Khadi cotton & artisan detailing. Order yours today online!
-  Updated: 2026-08-08T09:14:18Z
+  Updated: 2026-12-17T09:05:31Z
   Vendor: Singaarabykavya
   Product Type: 
   Availability: Available
@@ -163,7 +163,7 @@
     Availability: Not Available
     Price: ₹3,500.00 INR
 - [Black Cotton Mul Kasthuri Jamdani Dress For Women](https://singaarabykavya.com/products/black-cotton-mul-kasthuri-jamdani-dress): Shop Black Cotton Mul Kasthuri Jamdani Dress For Women handcrafted with breathable cotton mul & authentic Jamdani artistry. Buy today!
-  Updated: 2026-08-10T03:11:03Z
+  Updated: 2026-12-17T09:05:32Z
   Vendor: Singaarabykavya
   Product Type: 
   Availability: Available
@@ -184,7 +184,7 @@
     Availability: Not Available
     Price: ₹3,900.00 INR
 - [Black Cotton Mul Krishna Jamdani Dress For Women](https://singaarabykavya.com/products/black-cotton-mul-krishna-jamdani-dress): Discover Black Cotton Mul Krishna Jamdani Dress For Women with handcrafted Jamdani weaving, breathable comfort & timeless elegance. Shop now!
-  Updated: 2026-08-09T20:38:54Z
+  Updated: 2026-12-17T09:05:32Z
   Vendor: Singaarabykavya
   Product Type: 
   Availability: Available
@@ -205,7 +205,7 @@
     Availability: Not Available
     Price: ₹3,900.00 INR
 - [Orange Cotton Seersucker Vandana Midi Dress For Women](https://singaarabykavya.com/products/orange-cotton-seersucker-vandana-midi-dress): Buy Orange Cotton Seersucker Vandana Midi Dress for Women crafted for breathable comfort, classic charm & everyday elegance. Shop now today!
-  Updated: 2026-10-10T12:01:22Z
+  Updated: 2026-12-17T09:05:32Z
   Vendor: Singaarabykavya
   Product Type: 
   Availability: Available
@@ -231,7 +231,7 @@
     Image: https://cdn.shopify.com/s/files/1/0810/0105/4429/files/DSC06859.jpg?v=1770637620
     Price: ₹2,200.00 INR
 - [Brick Red Cotton Medha Dress For Women](https://singaarabykavya.com/products/brick-red-cotton-medha-dress): Buy Brick Red Cotton Medha Dress For Women for breathable cotton comfort, relaxed elegance & handcrafted style. Shop your favourite today!
-  Updated: 2026-09-20T11:19:37Z
+  Updated: 2026-12-17T09:05:33Z
   Vendor: Singaarabykavya
   Product Type: 
   Availability: Available
@@ -257,7 +257,7 @@
     Image: https://cdn.shopify.com/s/files/1/0810/0105/4429/files/DSC06392.jpg?v=1770634501
     Price: ₹1,900.00 INR
 - [Orange Cotton Padma Midi Dress For Women](https://singaarabykavya.com/products/orange-cotton-padma-midi-dress): Discover Orange Cotton Padma Midi Dress For Women crafted from breathable cotton for effortless elegance. Shop yours before it sells out!
-  Updated: 2026-08-10T02:51:33Z
+  Updated: 2026-12-17T09:05:33Z
   Vendor: Singaarabykavya
   Product Type: 
   Availability: Available
@@ -278,7 +278,7 @@
     Availability: Available
     Price: ₹2,499.00 INR
 - [Green Cotton Varsha Scallop Skirt For Women](https://singaarabykavya.com/products/green-cotton-varsha-scallop-skirt): Shop Green Cotton Varsha Scallop Skirt For Women with vibrant prints, scalloped detailing, soft cotton comfort & pockets. Order today now!
-  Updated: 2026-10-10T11:56:48Z
+  Updated: 2026-12-17T09:05:33Z
   Vendor: Singaarabykavya
   Product Type: 
   Availability: Available
@@ -299,7 +299,7 @@
     Availability: Available
     Price: ₹1,900.00 INR
 - [Off White Cotton Kamana Scallop Skirt For Women](https://singaarabykavya.com/products/off-white-cotton-kamana-scallop-skirt): Buy Off White Cotton Kamana Scallop Skirt For Women featuring breathable cotton, elegant scallops & all-day comfort. Shop yours today!
-  Updated: 2026-10-10T11:56:08Z
+  Updated: 2026-12-17T09:05:34Z
   Vendor: Singaarabykavya
   Product Type: 
   Availability: Available
@@ -320,7 +320,7 @@
     Availability: Available
     Price: ₹1,900.00 INR
 - [Sage Green Cotton Seersucker Midi Length Pacche Skirt For Women](https://singaarabykavya.com/products/sage-green-cotton-seersucker-midi-length-pacche-skirt): Shop Sage Green Cotton Seersucker Midi-Length Pacche Skirt for Women with breathable seersucker cotton for everyday comfort. Order today online!
-  Updated: 2026-12-01T00:54:17Z
+  Updated: 2026-12-17T09:05:34Z
   Vendor: Singaarabykavya
   Product Type: 
   Availability: Available
@@ -341,7 +341,7 @@
     Availability: Available
     Price: ₹1,700.00 INR
 - [Blue Handwoven Kala Cotton Jala Midi Skirt For Women](https://singaarabykavya.com/products/blue-handwoven-kala-cotton-jala-midi-skirt): Shop Blue Handwoven Kala Cotton Jala Midi Skirt For Women made with sustainable Kala cotton. Order today for timeless handcrafted style!
-  Updated: 2026-10-11T06:40:26Z
+  Updated: 2026-12-17T09:05:34Z
   Vendor: Singaarabykavya
   Product Type: 
   Availability: Available
@@ -362,7 +362,7 @@
     Availability: Not Available
     Price: ₹2,200.00 INR
 - [Mustard Handwoven Kala Cotton Ganga Midi Skirt For Women](https://singaarabykavya.com/products/mustard-handwoven-kala-cotton-ganga-midi-skirt): Buy Mustard Handwoven Kala Cotton Ganga Midi Skirt for Women for breathable comfort, artisan craftsmanship & effortless everyday style today!
-  Updated: 2026-11-30T21:22:59Z
+  Updated: 2026-12-17T09:05:35Z
   Vendor: Singaarabykavya
   Product Type: 
   Availability: Available
@@ -383,19 +383,19 @@
     Availability: Available
     Price: ₹2,200.00 INR
 - [Multi Color Handloom Cotton Gowri Halter Top For Women](https://singaarabykavya.com/products/multi-color-handloom-cotton-gowri-halter-top): Discover Multi Color Handloom Cotton Gowri Halter Top For Women with breathable handloom cotton. Shop now for effortless everyday elegance!
-  Updated: 2026-11-30T23:45:48Z
+  Updated: 2026-12-17T09:05:35Z
   Vendor: Singaarabykavya
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0810/0105/4429/files/IMG_4292.jpg?v=1795793933
   - [S](https://singaarabykavya.com/products/multi-color-handloom-cotton-gowri-halter-top?variant=47380347355357)
-    Availability: Available
+    Availability: Not Available
     Price: ₹1,600.00 INR
   - [M](https://singaarabykavya.com/products/multi-color-handloom-cotton-gowri-halter-top?variant=47380347388125)
     Availability: Available
     Price: ₹1,600.00 INR
   - [L](https://singaarabykavya.com/products/multi-color-handloom-cotton-gowri-halter-top?variant=47380347420893)
-    Availability: Available
+    Availability: Not Available
     Price: ₹1,600.00 INR
   - [XL](https://singaarabykavya.com/products/multi-color-handloom-cotton-gowri-halter-top?variant=47380347453661)
     Availability: Available
@@ -404,7 +404,7 @@
     Availability: Available
     Price: ₹1,600.00 INR
 - [Green Handloom Cotton Girija Halter Top For Women](https://singaarabykavya.com/products/green-handloom-cotton-girija-halter-top): Shop Green Handloom Cotton Girija Halter Top for Women crafted for breathable comfort, versatile styling & handcrafted elegance. Buy now!
-  Updated: 2026-11-30T23:27:41Z
+  Updated: 2026-12-17T09:05:35Z
   Vendor: Singaarabykavya
   Product Type: 
   Availability: Available
@@ -425,7 +425,7 @@
     Availability: Available
     Price: ₹1,600.00 INR
 - [White & Indigo Handloom Kora Cotton Avani Shibori Top For Women](https://singaarabykavya.com/products/white-indigo-handloom-kora-cotton-avani-shibori-top): Buy White & Indigo Handloom Kora Cotton Avani Shibori Top For Women for handcrafted comfort, breathable fabric & timeless style. Shop now!
-  Updated: 2026-08-07T07:03:42Z
+  Updated: 2026-12-17T09:05:36Z
   Vendor: Singaarabykavya
   Product Type: 
   Availability: Available
@@ -446,7 +446,7 @@
     Availability: Available
     Price: ₹1,800.00 INR
 - [Multicolor Cotton Chowka Scallop Skirt For Women](https://singaarabykavya.com/products/multicolor-cotton-chowka-scallop-skirt): Shop Multicolor Cotton Chowka Scallop Skirt for Women with soft cotton, scalloped detailing & pockets. Order yours before it sells out!
-  Updated: 2026-08-07T07:08:47Z
+  Updated: 2026-12-17T09:05:36Z
   Vendor: Singaarabykavya
   Product Type: 
   Availability: Available
@@ -467,7 +467,7 @@
     Availability: Not Available
     Price: ₹1,900.00 INR
 - [Black Cotton Linen Mythili Crop Top For Women](https://singaarabykavya.com/products/black-cotton-linen-mythili-crop-top): The crop top is crafted for effortless comfort and easy style. Made from cotton linen fabric, it features a relaxed to semi- fitted silhouette with a high neckline in the front & deeper at the back. The subtle back button detail adds a touch of understated charm. Mythili top is perfect for days when you want to feel light, comfortable, and effortlessly stylish. Pair it with Singaara skirts for a relaxed or casual look.
-  Updated: 2026-08-07T07:13:32Z
+  Updated: 2026-12-17T09:05:36Z
   Vendor: Singaarabykavya
   Product Type: 
   Availability: Available
@@ -488,7 +488,7 @@
     Availability: Available
     Price: ₹1,600.00 INR
 - [Purple Handloom Cotton Jaanki Crop Top For Women](https://singaarabykavya.com/products/purple-handloom-cotton-jaanki-crop-top): Buy Purple Handloom Cotton Jaanki Crop Top For Women crafted from breathable handloom cotton for comfort, style & everyday elegance today!
-  Updated: 2026-10-11T10:26:07Z
+  Updated: 2026-12-17T09:05:36Z
   Vendor: Singaarabykavya
   Product Type: 
   Availability: Available
@@ -509,7 +509,7 @@
     Availability: Available
     Price: ₹1,600.00 INR
 - [Beige Cotton Linen Sita Crop Top For Women](https://singaarabykavya.com/products/beige-cotton-linen-sita-crop-top): Buy Beige Cotton Linen Sita Crop Top For Women crafted from breathable cotton linen for everyday comfort & effortless style. Shop now!
-  Updated: 2026-08-07T07:00:46Z
+  Updated: 2026-12-17T09:05:37Z
   Vendor: Singaarabykavya
   Product Type: 
   Availability: Available
@@ -530,7 +530,7 @@
     Availability: Available
     Price: ₹1,600.00 INR
 - [Brown Cotton Linen Urvi Crop Top For Women](https://singaarabykavya.com/products/brown-cotton-linen-urvi-crop-top): Shop Brown Cotton Linen Urvi Crop Top For Women featuring breathable cotton linen, relaxed comfort & timeless elegance. Order today online!
-  Updated: 2026-10-10T12:04:06Z
+  Updated: 2026-12-17T09:05:37Z
   Vendor: Singaarabykavya
   Product Type: 
   Availability: Available
@@ -551,7 +551,7 @@
     Availability: Available
     Price: ₹1,600.00 INR
 - [Blue Mul Jamdani Navilu Dress For Women](https://singaarabykavya.com/products/blue-mul-jamdani-navilu-dress): Shop Blue Mul Jamdani Navilu Dress For Women crafted with breathable mul cotton & elegant Jamdani artistry. Order yours before it's gone!
-  Updated: 2026-08-09T14:30:02Z
+  Updated: 2026-12-17T09:05:37Z
   Vendor: Singaarabykavya
   Product Type: 
   Availability: Available
@@ -572,7 +572,7 @@
     Availability: Not Available
     Price: ₹3,900.00 INR
 - [Blue Mul Cotton Neeli Chowka Jamdani Dress For Women](https://singaarabykavya.com/products/blue-mul-cotton-neeli-chowka-jamdani-dress): Shop Blue Mul Cotton Neeli Chowka Jamdani Dress For Women handcrafted with breathable mul cotton & timeless Jamdani elegance. Buy now!
-  Updated: 2026-08-10T02:13:57Z
+  Updated: 2026-12-17T09:05:38Z
   Vendor: Singaarabykavya
   Product Type: 
   Availability: Available
@@ -593,7 +593,7 @@
     Availability: Not Available
     Price: ₹3,900.00 INR
 - [White Cotton Mul Jamdani Dhavala Chowka Dress For Women](https://singaarabykavya.com/products/white-cotton-mul-jamdani-dhavala-chowka-dress): Discover White Cotton Mul Jamdani Dhavala Chowka Dress for Women crafted with authentic Jamdani artistry. Shop today for timeless elegance!
-  Updated: 2026-08-10T02:21:37Z
+  Updated: 2026-12-17T09:05:38Z
   Vendor: Singaarabykavya
   Product Type: 
   Availability: Available
@@ -614,7 +614,7 @@
     Availability: Not Available
     Price: ₹3,900.00 INR
 - [White Cotton Mul Jamdani Shubra Dress For Women](https://singaarabykavya.com/products/white-cotton-mul-jamdani-shubra-dress): Discover White Cotton Mul Jamdani Shubra Dress For Women handcrafted with authentic Jamdani weaving. Order yours before it's gone today!
-  Updated: 2026-08-09T14:34:35Z
+  Updated: 2026-12-17T09:05:38Z
   Vendor: Singaarabykavya
   Product Type: 
   Availability: Available
@@ -635,7 +635,7 @@
     Availability: Not Available
     Price: ₹3,900.00 INR
 - [Multicolor Cotton Poplin Yaana Dress for Women](https://singaarabykavya.com/products/multicolor-cotton-poplin-yaana-dress-for-women): Shop Multicolor Cotton Poplin Yaana Dress for Women for breathable comfort, timeless style & handcrafted elegance. Order today!
-  Updated: 2026-08-10T03:43:29Z
+  Updated: 2026-12-17T09:05:38Z
   Vendor: Singaara By Kavya
   Product Type: 
   Availability: Available
@@ -656,7 +656,7 @@
     Availability: Not Available
     Price: ₹3,200.00 INR
 - [Beige and Black Cotton Poplin Payana Dress for Women](https://singaarabykavya.com/products/beige-and-black-cotton-poplin-payana-dress-for-women): Shop Beige and Black Cotton Poplin Payana Dress for Women for breathable comfort, timeless style & handcrafted elegance. Order today!
-  Updated: 2026-08-10T11:51:35Z
+  Updated: 2026-12-17T09:05:39Z
   Vendor: Singaara By Kavya
   Product Type: 
   Availability: Available
@@ -677,7 +677,7 @@
     Availability: Not Available
     Price: ₹3,200.00 INR
 - [Blue Handloom Cotton Hakki Midi Dress For Women](https://singaarabykavya.com/products/blue-handloom-cotton-hakki-midi-dress-for-women): Buy Blue Handloom Cotton Hakki Midi Dress For Women handcrafted from premium cotton. Shop today for timeless comfort & style!
-  Updated: 2026-11-30T23:30:02Z
+  Updated: 2026-12-17T09:05:39Z
   Vendor: Singaarabykavya
   Product Type: 
   Availability: Available
@@ -698,7 +698,7 @@
     Availability: Not Available
     Price: ₹3,500.00 INR
 - [Brown Cotton Khaga Midi Dress For Women](https://singaarabykavya.com/products/brown-cotton-khaga-midi-dress-for-women): Buy Blue Handloom Cotton Hakki Midi Dress For Women handcrafted from premium cotton. Shop today for timeless comfort & style!
-  Updated: 2026-12-01T00:10:19Z
+  Updated: 2026-12-17T09:05:39Z
   Vendor: Singaarabykavya
   Product Type: 
   Availability: Available
@@ -722,25 +722,25 @@
 ## Collections
 
 - [Handcrafted Tops](https://singaarabykavya.com/collections/handcrafted-tops-for-women): Discover handcrafted tops for women by Singaara By Kavya, made with natural fabrics, comfortable fits, thoughtful details, and timeless everyday style.
-  Updated: 2026-08-17T14:02:34Z
+  Updated: 2026-12-16T17:57:16Z
   Total Products: 7
 - [Handcrafted Bottom Wear](https://singaarabykavya.com/collections/handcrafted-bottom-wear-for-women): Discover handcrafted bottom wear for women by Singaara By Kavya, featuring comfortable skirts and versatile styles made with natural fabrics and timeless silhouettes.
-  Updated: 2026-08-17T14:03:23Z
+  Updated: 2026-12-16T17:57:16Z
   Total Products: 6
 - [Handcrafted Dresses for Women](https://singaarabykavya.com/collections/handcrafted-dresses-for-women): Discover handcrafted dresses for women by Singaara By Kavya, made with natural fabrics, comfortable silhouettes, thoughtful details, and timeless style.
-  Updated: 2026-11-27T15:06:35Z
+  Updated: 2026-12-16T17:57:16Z
   Total Products: 20
 - [Featured Clothing for Women](https://singaarabykavya.com/collections/featured-clothing-for-women): Explore featured clothing for women from Singaara By Kavya, thoughtfully crafted with natural fabrics, elegant silhouettes, and distinctive handcrafted details.
-  Updated: 2026-08-17T14:05:17Z
+  Updated: 2026-12-16T17:57:16Z
   Total Products: 6
 - [Top  Garments for Women](https://singaarabykavya.com/collections/top--garments-for-women): Shop Top  Garments for women by Singaara By Kavya, featuring handcrafted designs, natural fabrics, comfortable fits, and timeless everyday style.
-  Updated: 2026-11-27T15:06:35Z
+  Updated: 2026-12-16T17:57:16Z
   Total Products: 33
 - [Clothing for Women Under ₹2499](https://singaarabykavya.com/collections/clothing-for-women-under-2499): Shop clothing for women under ₹2499 from Singaara By Kavya, featuring handcrafted tops, dresses, and skirts made for comfort and effortless style.
-  Updated: 2026-08-17T14:04:08Z
+  Updated: 2026-12-16T17:57:16Z
   Total Products: 20
 - [New Arrival Dresses for Women](https://singaarabykavya.com/collections/new-arrival-dresses-for-women): Discover new arrival dresses for women by Singaara By Kavya, featuring handcrafted styles made with natural fabrics, thoughtful details, and timeless elegance.
-  Updated: 2026-08-17T14:09:00Z
+  Updated: 2026-12-16T17:57:16Z
   Total Products: 5
 
 ## Blogs
