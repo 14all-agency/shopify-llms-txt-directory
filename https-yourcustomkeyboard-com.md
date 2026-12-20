@@ -6,26 +6,26 @@
 - Timezone: Europe/Amsterdam
 - Created At: 2025-12-04T08:40:28Z
 - Contact Email: info@yourcustomkeyboard.com
-- Updated At: 2026-12-12T00:48:06.606Z
+- Updated At: 2026-12-20T00:23:22.274Z
 
 ## Products
 
 - [gmk67 keyboard - Geavanceerd Mechanisch Toetsenbord voor Gamen & Typen](https://yourcustomkeyboard.com/products/gmk67-keyboard): Ervaar ongeëvenaarde prestaties met het GMK67 Keyboard! Dit geavanceerde mechanische toetsenbord is perfect voor gaming en typen, met aanpasbare functies en een stijlvolle uitstraling.
-  Updated: 2026-11-10T00:44:00Z
+  Updated: 2026-12-18T20:59:58Z
   Vendor: YourCustomKeyboard
   Product Type: keyboard
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1017/7940/7187/files/Zonder_titel_1200_x_800_px_1.png?v=1780162658
   Price: € 60,00 EUR
 - [gmk 87 keyboard - RGB verlichting voor optimaal typcomfort en stijl](https://yourcustomkeyboard.com/products/gmk-87-keyboard): Ontdek de GMK 87 keyboard met RGB verlichting voor een unieke typervaring. Perfect voor gamers en schrijvers die stijl en functionaliteit willen combineren!
-  Updated: 2026-11-23T22:20:26Z
+  Updated: 2026-12-18T20:59:59Z
   Vendor: your custom keyboard
   Product Type: keyboard
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1017/7940/7187/files/Zonder_titel_1200_x_800_px.png?v=1780161973
   Price: € 60,00 EUR
 - [Holy Panda Switches voor de Ultieme Typervaring - Ervaar het Verschil](https://yourcustomkeyboard.com/products/holy-panda-switches): Ervaar de ultieme typervaring met onze Holy Panda Switches. Perfect voor gamers en schrijvers. Verbeter je toetsenbord met deze populaire switches en typ sneller en nauwkeuriger!
-  Updated: 2026-11-23T22:20:27Z
+  Updated: 2026-12-18T20:59:59Z
   Vendor: your custom keyboard
   Product Type: switch
   Availability: Available
@@ -40,7 +40,7 @@
     Availability: Available
     Price: € 19,00 EUR
 - [Gateron Oil King: Premium Mechanische Toetsels voor Perfect Typen](https://yourcustomkeyboard.com/products/gateron-oil-king): Ervaar de ultieme typervaring met de Gateron Oil King. Deze premium mechanische toetsen bieden superieure prestaties en comfort. Perfect voor gamers en schrijvers!
-  Updated: 2026-11-23T23:52:45Z
+  Updated: 2026-12-18T21:00:00Z
   Vendor: your custom keyboard
   Product Type: switch
   Availability: Available
@@ -55,7 +55,7 @@
     Availability: Available
     Price: € 74,95 EUR
 - [Ktt Kang White V3 - Premium Switches voor een Betaalbare Prijs](https://yourcustomkeyboard.com/products/ktt-kang-white-v3): Ontdek de Ktt Kang White V3 - Premium kwaliteit switches voor een betaalbare prijs. Perfect voor gamers en typisten die prestaties en stijl waarderen. Bestel nu!
-  Updated: 2026-11-23T22:20:28Z
+  Updated: 2026-12-18T21:00:00Z
   Vendor: your custom keyboard
   Product Type: switch
   Availability: Available
@@ -70,7 +70,7 @@
     Availability: Available
     Price: € 24,00 EUR
 - [Outemu Cream Pro schakelaars voor top prestaties in jouw toetsenbord](https://yourcustomkeyboard.com/products/outemu-cream-pro): Maximaliseer de prestaties van jouw toetsenbord met Outemu Cream Pro schakelaars. Ervaar ongeëvenaard comfort en responsiviteit. Upgrade vandaag nog voor optimale gaming!
-  Updated: 2026-11-23T22:20:28Z
+  Updated: 2026-12-18T21:00:01Z
   Vendor: your custom keyboard
   Product Type: switch
   Availability: Available
@@ -85,7 +85,7 @@
     Availability: Available
     Price: € 29,95 EUR
 - [Gateron Milky Yellow Switches - Superieure Snelheid en Reactiviteit](https://yourcustomkeyboard.com/products/gateron-milky-yellow): Ervaar de ultieme typervaring met Gateron Milky Yellow Switches. Deze switches bieden een soepele actie en uitstekende respons. Upgrade je toetsenbord vandaag nog!
-  Updated: 2026-11-23T22:20:29Z
+  Updated: 2026-12-18T21:00:01Z
   Vendor: your custom keyboard
   Product Type: switch
   Availability: Available
@@ -100,28 +100,28 @@
     Availability: Available
     Price: € 27,95 EUR
 - [JSJT Inkt Lotus PBT Keycaps - Perfecte Upgrade voor Jouw Toetsenbord](https://yourcustomkeyboard.com/products/jsjt-inkt-lotus-pbt-keycaps): Meta description: Ontdek de JSJT inkt lotus PBT keycaps voor een unieke typervaring. Verbeter je toetsenbord met deze stijlvolle en duurzame keycaps. Perfect voor gamers en typisten!
-  Updated: 2026-12-02T21:12:46Z
+  Updated: 2026-12-18T21:00:02Z
   Vendor: your custom keyboard
   Product Type: keycap
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1017/7940/7187/files/Schermafbeelding2025-12-18175515.png?v=1766076932
   Price: € 50,00 EUR
 - [JakeTsai flow keycaps - Unieke toetsen voor een verbeterd typ ervaring](https://yourcustomkeyboard.com/products/jaketsai-flow-keycaps): Ervaar de unieke stijl van JakeTsai flow keycaps. Perfect voor gamers en typisten die op zoek zijn naar comfort en esthetiek. Upgrade je toetsenbord vandaag nog!
-  Updated: 2026-12-02T20:53:02Z
+  Updated: 2026-12-18T21:00:02Z
   Vendor: your custom keyboard
   Product Type: keycap
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1017/7940/7187/files/Schermafbeelding2025-12-18175127.png?v=1779374255
   Price: € 50,00 EUR
 - [Black & Gold Marble Keycaps - Luxe toetsenborden voor gamers](https://yourcustomkeyboard.com/products/black-gold-marble-keycaps): Ontdek onze unieke black & gold marble keycaps! Perfect voor gamers en typeliefhebbers die stijl en functionaliteit willen combineren. Upgrade je toetsenbord vandaag nog!
-  Updated: 2026-12-01T22:47:31Z
+  Updated: 2026-12-18T21:00:03Z
   Vendor: your custom keyboard
   Product Type: keycap
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1017/7940/7187/files/Schermafbeelding2025-12-18215552.png?v=1779374318
   Price: € 50,00 EUR
 - [Gradient Lined Keycaps - Verbeter de stijl van uw toetsenbord](https://yourcustomkeyboard.com/products/gradient-lined-keycaps): Ontdek onze gradient lined keycaps voor een unieke en stijlvolle uitstraling van je toetsenbord. Verander je typervaring met kleur en karakter. Koop nu!
-  Updated: 2026-12-01T22:47:36Z
+  Updated: 2026-12-18T21:00:03Z
   Vendor: your custom keyboard
   Product Type: keycap
   Availability: Available
@@ -136,14 +136,14 @@
     Availability: Not Available
     Price: € 25,00 EUR
 - [Pink love](https://yourcustomkeyboard.com/products/pink-love)
-  Updated: 2026-11-09T20:54:50Z
+  Updated: 2026-12-18T21:00:05Z
   Vendor: your custom keyboard
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1017/7940/7187/files/FullSizeRender.jpg?v=1790101263
   Price: € 40,00 EUR
 - [Gold Black Marble Keyboard Set – 65% Compact GMK67 Bundel](https://yourcustomkeyboard.com/products/gold-black-marble-keyboard-set): Ontdek de Gold Black Marble Keyboard Set van Your Custom Keyboard. Luxe 65%-toetsenbord met goudaderring en unieke keycaps; 67 toetsen, losse pijltjestoetsen, compacte bureau-ruimte en stijlvolle, eigenzinnige look.
-  Updated: 2026-11-23T22:20:31Z
+  Updated: 2026-12-18T21:00:06Z
   Vendor: your custom keyboard
   Product Type: Bundel
   Availability: Available
@@ -158,22 +158,22 @@
 ## Collections
 
 - [ Producten - Ontdek Onze Topselectie voor jou](https://yourcustomkeyboard.com/collections/-producten): Meta description: Ontdek onze  producten en verwen jezelf met zorgvuldig geselecteerde artikelen. Shop nu de beste deals uit onze topselectie voor jou!
-  Updated: 2026-09-30T18:18:48Z
+  Updated: 2026-12-17T04:27:29Z
   Total Products: 3
 - [keyboards](https://yourcustomkeyboard.com/collections/keyboards): - Your custom keyboard
-  Updated: 2026-09-23T11:28:49Z
+  Updated: 2026-12-17T04:27:29Z
   Total Products: 3
 - [kk](https://yourcustomkeyboard.com/collections/kk): - Your custom keyboard
-  Updated: 2026-11-23T23:52:46Z
+  Updated: 2026-12-17T04:27:30Z
   Total Products: 11
 - [pro](https://yourcustomkeyboard.com/collections/pro): - Your custom keyboard
-  Updated: 2026-11-23T23:52:46Z
+  Updated: 2026-12-17T04:27:30Z
   Total Products: 4
 - [Campagne](https://yourcustomkeyboard.com/collections/campagne): - Your custom keyboard
-  Updated: 2026-11-23T23:52:46Z
+  Updated: 2026-12-17T04:27:30Z
   Total Products: 11
 - [Kant-en-klare Builds](https://yourcustomkeyboard.com/collections/kant-en-klare-builds): Geen zin om zelf switches en keycaps uit te zoeken? Kies een van onze kant-en-klare builds — wij hebben de beste combinatie al voor je samengesteld en gebouwd. - Your custom keyboard
-  Updated: 2026-10-26T16:07:26Z
+  Updated: 2026-12-17T04:27:30Z
   Total Products: 2
 
 ## Blogs
@@ -446,6 +446,18 @@
     Updated: 2026-12-12T00:24:46Z
     Author: your custom keyboard
     Tags: comfortabele gaming ervaring, custom keyboard, ergonomie, ergonomische bureaus, games, gaming, gaming rugpositie verbeteren, gaming setup, maatwerk toetsenborden, mechanisch toetsenbord, toetsenborden
+  - [Complete Gids voor Gaming-instelling met Meesterlijke Custom Keyboards](https://yourcustomkeyboard.com/blogs/nieuws/complete-gids-voor-gaming-instelling-met-meesterlijke-custom-keyboards): Complete Gids voor Gaming-instelling met Meesterlijke Custom Keyboards
+    Updated: 2026-12-16T00:04:56Z
+    Author: your custom keyboard
+    Tags: beste gaming setup advies, custom keyboard, custom toetsenborden, games, gaming, gaming accessoires, gaming keyboard tips, gaming setup, mechanisch toetsenbord, mechanische toetsen, setup, toetsenborden
+  - [Uitblinken in Gaming: Tips voor Setup en Keyboard Layouts](https://yourcustomkeyboard.com/blogs/nieuws/uitblinken-in-gaming-tips-voor-setup-en-keyboard-layouts): Uitblinken in Gaming: Tips voor Setup en Keyboard Layouts
+    Updated: 2026-12-18T00:05:30Z
+    Author: your custom keyboard
+    Tags: aanpasbare toetsenborden, custom keyboard, gamen, gamen apparatuur, games, gaming, gaming setup, gaming setup tips, gaming toetsenbord, hiệu suất gaming verbeteren, mechanisch toetsenbord, setup, toetsenbord
+  - [Waarom Elk Spel Baat Heeft Bij Een Unieke Gaming Setup](https://yourcustomkeyboard.com/blogs/nieuws/waarom-elk-spel-baat-heeft-bij-een-unieke-gaming-setup): Waarom Elk Spel Baat Heeft Bij Een Unieke Gaming Setup
+    Updated: 2026-12-19T00:25:10Z
+    Author: your custom keyboard
+    Tags: custom keyboard, custom toetsenborden, games, gaming, gaming setup, gaming setup tips, gaming toetsenbord, gepersonaliseerde gaming ervaring, mechanisch toetsenbord, setup, toetsenborden, unieke gaming
 
 ## Store Pages
 
@@ -465,7 +477,7 @@
 ## Policies
 
 - [Privacy Policy](https://yourcustomkeyboard.com/policies/privacy-policy)
-  Updated: 2026-12-10T09:36:11Z
+  Updated: 2026-12-15T21:32:26Z
 - [Shipping Policy](https://yourcustomkeyboard.com/policies/shipping-policy)
   Updated: 2026-09-30T18:47:14Z
 - [Refund Policy](https://yourcustomkeyboard.com/policies/refund-policy)
