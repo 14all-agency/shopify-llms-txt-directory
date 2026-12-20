@@ -6,7 +6,7 @@
 - Timezone: America/Detroit
 - Created At: 2026-12-05T07:49:22Z
 - Contact Email: marco.brown@marcorpinc.com
-- Updated At: 2026-12-13T00:16:30.584Z
+- Updated At: 2026-12-20T00:20:30.540Z
 
 ## Products
 
@@ -2588,6 +2588,30 @@
   Updated: 2026-12-06T08:49:29Z
   Total Products: 2
 
+## Blogs
+
+- [News](https://deadsnowman.store/blogs/news)
+  - [How to Style a Graphic Tee: 5 Outfits | Dead Snowman](https://deadsnowman.store/blogs/news/how-to-style-a-graphic-tee-5-easy-streetwear-outfits): How to Style a Graphic Tee: 5 Outfits | Dead Snowman
+    Updated: 2026-12-15T06:47:28Z
+    Author: marco brown
+    Tags: Everyday Style, Graphic Tees, Layering Outfits, Outfit Ideas, Streetwear Styling
+  - [How to Style a Hoodie: Outfits & Fit Tips | Dead Snowman](https://deadsnowman.store/blogs/news/how-to-style-a-hoodie-everyday-outfits-and-fit-tips): How to Style a Hoodie: Outfits & Fit Tips | Dead Snowman
+    Updated: 2026-12-15T06:47:28Z
+    Author: marco brown
+    Tags: Casual Outfits, Hoodie Fit Guide, Hoodie Outfits, Layering Tips, Streetwear Styling
+  - [How to Style Joggers: 5 Everyday Outfits | Dead Snowman](https://deadsnowman.store/blogs/news/how-to-style-joggers-5-everyday-outfits-beyond-the-gym): How to Style Joggers: 5 Everyday Outfits | Dead Snowman
+    Updated: 2026-12-15T06:47:30Z
+    Author: marco brown
+    Tags: Casual Outfit Ideas, Everyday Streetwear, How to Style Joggers, Jogger Fit Tips, Jogger Outfits
+  - [How to Style a Letterman Jacket: 5 Outfits | Dead Snowman](https://deadsnowman.store/blogs/news/how-to-style-a-letterman-jacket-5-easy-outfit-ideas): How to Style a Letterman Jacket: 5 Outfits | Dead Snowman
+    Updated: 2026-12-15T06:47:29Z
+    Author: marco brown
+    Tags: Casual Outfit Ideas, Layering Tips, Letterman Jacket Outfits, Streetwear Styling, Varsity Jacket Styling
+  - [How to Style a Windbreaker: Outfit Guide | Dead Snowman](https://deadsnowman.store/blogs/news/how-to-style-a-windbreaker-everyday-layering-made-easy): How to Style a Windbreaker: Outfit Guide | Dead Snowman
+    Updated: 2026-12-15T06:47:29Z
+    Author: marco brown
+    Tags: Casual Outfit Ideas, Jacket Fit Tips, Lightweight Layering, Streetwear Styling, Windbreaker Outfits
+
 ## Store Pages
 
 - [Contact](https://deadsnowman.store/pages/contact)
@@ -2598,7 +2622,7 @@
 ## Policies
 
 - [Privacy Policy](https://deadsnowman.store/policies/privacy-policy)
-  Updated: 2026-12-12T06:01:35Z
+  Updated: 2026-12-15T22:25:57Z
 
 ## Optional
 
