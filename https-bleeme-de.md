@@ -8,12 +8,12 @@
 - Timezone: Europe/Berlin
 - Created At: 2025-06-12T13:00:41Z
 - Contact Email: hallo@bleeme.de
-- Updated At: 2026-12-13T00:21:47.161Z
+- Updated At: 2026-12-20T06:43:27.705Z
 
 ## Products
 
 - [Vitamin B Komplex hochdosiert + Eisen & Q10 – Energie Komplex](https://bleeme.de/products/energie-komplex-vitamin-b-coenzym-q10): Gegen Müdigkeit und Nachmittagstief: alle 8 B-Vitamine hochdosiert, 12mg Eisen-Bisglycinat, Magnesium & Q10 in 1 Kapsel. Koffeinfrei, ab 0,63 € am Tag.
-  Updated: 2026-12-08T17:22:27Z
+  Updated: 2026-12-17T05:39:53Z
   Vendor: bleeme.
   Product Type: Nahrungsergänzungsmittel
   Availability: Available
@@ -31,7 +31,7 @@
     Image: https://cdn.shopify.com/s/files/1/0922/8720/5719/files/ENERGY_BOOST-MULTIPACK-3er.jpg?v=1771003974
     Price: 113,86 € EUR
 - [Vitamin D3 K2 hochdosiert + Zink & Vitamin C – Immun Komplex](https://bleeme.de/products/immun-komplex-vitamin-d3-k2-vitamin-c): Fit durch die Erkältungszeit: 2.500 IE Vitamin D3, K2 als MK-7, 300mg Vitamin C, Zink & Selen in 1 Kapsel. 90 Tage Vorrat, ab 0,37 € am Tag.
-  Updated: 2026-12-08T17:22:29Z
+  Updated: 2026-12-17T05:39:54Z
   Vendor: bleeme.
   Product Type: Nahrungsergänzungsmittel
   Availability: Available
@@ -49,7 +49,7 @@
     Image: https://cdn.shopify.com/s/files/1/0922/8720/5719/files/IMMUN_STARK-MULTIPACK-3er.jpg?v=1771003975
     Price: 99,61 € EUR
 - [Hormon Komplex: Mönchspfeffer, Eisen & Vitamin B6](https://bleeme.de/products/frauen-hormone-komplex-moenchspfeffer-eisen): Sanft durch PMS-Tage und Wechseljahre: pflanzlicher Mönchspfeffer & Yamswurzel, Eisen & B6 – hormonfrei, wenn du keine Hormontherapie möchtest.
-  Updated: 2026-12-04T15:20:22Z
+  Updated: 2026-12-17T05:39:54Z
   Vendor: bleeme.
   Product Type: Nahrungsergänzungsmittel
   Availability: Available
@@ -67,7 +67,7 @@
     Image: https://cdn.shopify.com/s/files/1/0922/8720/5719/files/FRAUEN_BALANCE-MULTIPACK-3er.jpg?v=1770655428
     Price: 113,86 € EUR
 - [Magnesium + Melatonin Kapseln – Schlaf Komplex](https://bleeme.de/products/schlaf-komplex-magnesium-melatonin): Natürlich gegen Einschlafprobleme: 1mg Melatonin, Magnesium-Bisglycinat, Baldrian, Passionsblume & L-Theanin – anders als Schlaftabletten ohne Gewöhnung.
-  Updated: 2026-12-04T15:20:21Z
+  Updated: 2026-12-17T12:36:54Z
   Vendor: bleeme.
   Product Type: Nahrungsergänzungsmittel
   Availability: Available
@@ -85,7 +85,7 @@
     Image: https://cdn.shopify.com/s/files/1/0922/8720/5719/files/SCHLAF_GUT-MULTIPACK-3er.jpg?v=1769040881
     Price: 113,86 € EUR
 - [Ashwagandha Kapseln KSM-66® hochdosiert – Stress Komplex](https://bleeme.de/products/stress-komplex-ashwagandha-ksm-66-l-theanin): Gegen Stress und innere Unruhe, ohne müde zu werden: 400mg Ashwagandha KSM-66® mit 20mg Withanoliden, 200mg L-Theanin & Schisandra. Vegan.
-  Updated: 2026-12-04T15:20:21Z
+  Updated: 2026-12-17T05:39:55Z
   Vendor: bleeme.
   Product Type: Nahrungsergänzungsmittel
   Availability: Available
@@ -103,7 +103,7 @@
     Image: https://cdn.shopify.com/s/files/1/0922/8720/5719/files/STRESS_BALANCE-MULTIPACK-3er.jpg?v=1771003976
     Price: 99,61 € EUR
 - [Curcuma & Weihrauch Kapseln hochdosiert – Entzündungs Komplex](https://bleeme.de/products/entzuendung-komplex-curcuma-boswellia): Für bewegliche Gelenke, auch wenn sie morgens steif sind: 570mg Curcumin, 150mg Boswelliasäuren aus Weihrauch, Quercetin, Piperin & Vitamin C.
-  Updated: 2026-12-04T15:20:22Z
+  Updated: 2026-12-17T05:39:56Z
   Vendor: bleeme.
   Product Type: Nahrungsergänzungsmittel
   Availability: Available
@@ -121,7 +121,7 @@
     Image: https://cdn.shopify.com/s/files/1/0922/8720/5719/files/KORPER_BALANCE-MULTIPACK-3er.jpg?v=1771003975
     Price: 113,86 € EUR
 - [OPC Kapseln hochdosiert mit Resveratrol – Zellschutz Komplex](https://bleeme.de/products/zellschutz-komplex-opc-vitamin-c): Für starke Gefäße, auch bei schweren Beinen: 400mg OPC aus Traubenkernextrakt (95 %), 100mg Resveratrol, Vitamin C & E für den Zellschutz.
-  Updated: 2026-12-04T15:20:22Z
+  Updated: 2026-12-17T05:39:56Z
   Vendor: bleeme.
   Product Type: Nahrungsergänzungsmittel
   Availability: Available
@@ -139,7 +139,7 @@
     Image: https://cdn.shopify.com/s/files/1/0922/8720/5719/files/ANTIOX_POWER-MULTIPACK-3er.jpg?v=1771003974
     Price: 99,61 € EUR
 - [Darm Komplex: 13 benannte Stämme, 30 Mrd. KbE & L-Glutamin](https://bleeme.de/products/darm-flora-probiotika-komplex-30-milliarden): Gegen Blähungen und Verdauungsbeschwerden, auch nach Antibiotika: 13 benannte Stämme, 30 Mrd. KbE, magensaftresistent, mit L-Glutamin & Zink. Vegan.
-  Updated: 2026-12-06T16:15:33Z
+  Updated: 2026-12-17T05:39:57Z
   Vendor: bleeme.
   Product Type: Nahrungsergänzungsmittel
   Availability: Available
@@ -157,7 +157,7 @@
     Image: https://cdn.shopify.com/s/files/1/0922/8720/5719/files/DARM_FLORA-MULTIPACK-3er.jpg?v=1771003974
     Price: 113,86 € EUR
 - [Astaxanthin Kapseln mit Q10 & Lycopin – Anti-Aging Komplex](https://bleeme.de/products/anti-aging-komplex-astaxanthin-coenzym-q10): Gegen erste Falten und müde Haut: 12mg Astaxanthin, 100mg Q10, Lycopin & Zink – Zink trägt zur Erhaltung normaler Haut bei. Ab 0,63 € am Tag.
-  Updated: 2026-12-04T15:20:22Z
+  Updated: 2026-12-17T05:39:57Z
   Vendor: bleeme.
   Product Type: Nahrungsergänzungsmittel
   Availability: Available
@@ -175,7 +175,7 @@
     Image: https://cdn.shopify.com/s/files/1/0922/8720/5719/files/HAUT_GLOW-MULTIPACK-3er.jpg?v=1771003975
     Price: 113,86 € EUR
 - [Haar Vitamine: Biotin hochdosiert + Zink – Haar & Nägel Komplex](https://bleeme.de/products/haar-naegel-komplex-hyaluron-biotin-msm): Bei Haarausfall und brüchigen Nägeln: 10mg Biotin, Zink, Hyaluron, 240mg Vitamin C für normale Kollagenbildung der Haut & Kupfer für normales Bindegewebe.
-  Updated: 2026-12-07T07:34:25Z
+  Updated: 2026-12-17T05:39:58Z
   Vendor: bleeme.
   Product Type: Nahrungsergänzungsmittel
   Availability: Available
@@ -193,7 +193,7 @@
     Image: https://cdn.shopify.com/s/files/1/0922/8720/5719/files/BEAUTY_GLOW-MULTIPACK-3er.jpg?v=1769040880
     Price: 113,86 € EUR
 - [Maca Kapseln + Ashwagandha KSM-66® & Zink – Männer Komplex](https://bleeme.de/products/maenner-komplex-maca-ashwagandha-ksm-66): Unterstützt einen normalen Testosteronspiegel mit 15mg Zink, Muskelfunktion mit D3 & Hormontätigkeit mit B6 – plus 540mg Maca 20:1 & 600mg KSM-66®.
-  Updated: 2026-12-04T15:20:21Z
+  Updated: 2026-12-20T02:41:15Z
   Vendor: bleeme.
   Product Type: Nahrungsergänzungsmittel
   Availability: Available
@@ -211,7 +211,7 @@
     Image: https://cdn.shopify.com/s/files/1/0922/8720/5719/files/MANNER_KRAFT-MULTIPACK-3er.jpg?v=1771003975
     Price: 99,61 € EUR
 - [Bacopa + Ginkgo Kapseln mit Citicolin – Konzentration Komplex](https://bleeme.de/products/gedaechtnis-komplex-ginkgo-bacopa): Gegen Konzentrationsschwäche und Brain Fog, ohne zugesetztes Koffein: 300mg Bacopa (20 % Bacoside), 240mg Ginkgo 50:1, 200mg Citicolin & L-Theanin. Vegan.
-  Updated: 2026-12-04T21:10:38Z
+  Updated: 2026-12-17T05:39:59Z
   Vendor: bleeme.
   Product Type: Nahrungsergänzungsmittel
   Availability: Available
@@ -229,7 +229,7 @@
     Image: https://cdn.shopify.com/s/files/1/0922/8720/5719/files/FOKUS_KLAR-MULTIPACK-3er.jpg?v=1771003975
     Price: 113,86 € EUR
 - [Abnehm Kapseln mit Chrom & Mango-Extrakt – Abnehm Komplex](https://bleeme.de/products/abnehm-komplex-mango-extrakt-chrom): Gegen Heißhunger, ohne zugesetztes Koffein: 6 Pflanzenextrakte + 450µg Chrom in 3 Kapseln. Chrom für einen normalen Blutzuckerspiegel.
-  Updated: 2026-12-06T16:15:32Z
+  Updated: 2026-12-17T05:39:59Z
   Vendor: bleeme.
   Product Type: Nahrungsergänzungsmittel
   Availability: Available
@@ -250,163 +250,163 @@
 ## Collections
 
 - [Alle Produkte](https://bleeme.de/collections/alle-produkte): Nahrungsergänzungsmittel kaufen: alle bleeme. Komplexe gegen Müdigkeit, Stress, Einschlafprobleme & mehr. Kombi statt Einzelpräparate, laborgeprüft.
-  Updated: 2026-12-07T12:30:39Z
+  Updated: 2026-12-18T12:36:06Z
   Total Products: 15
 - [Für die Frau](https://bleeme.de/collections/nahrungsergaenzungsmittel-frauen): Vitamine für Frauen nach Lebensphase: hormonfreier Hormon Komplex mit Mönchspfeffer bei PMS, Biotin gegen Haarausfall – laborgeprüft, ab 0,37 € am Tag.
-  Updated: 2026-12-07T12:30:39Z
+  Updated: 2026-12-18T12:36:06Z
   Total Products: 10
 - [Für den Mann](https://bleeme.de/collections/maennergesundheit): Vitamine für Männer: 15mg Zink für einen normalen Testosteronspiegel, D3 für die Muskelfunktion, B6, Selen, KSM-66® & Maca. Laborgeprüft, ab 1,66 €/Tag.
-  Updated: 2026-12-07T12:30:39Z
+  Updated: 2026-12-18T12:36:06Z
   Total Products: 6
 - [Wirkung & Bedarf](https://bleeme.de/collections/wirkung-bedarf): Nahrungsergänzung nach Bedarf: dein bleeme. Komplex gegen Müdigkeit, Stress, Einschlafprobleme – oder für Immunsystem, Darm, Haut, Zyklus, Abnehmen.
-  Updated: 2026-12-07T12:30:39Z
+  Updated: 2026-12-18T12:36:06Z
   Total Products: 15
 - [Immunsystem & Abwehr](https://bleeme.de/collections/immunsystem-abwehr): Nahrungsergänzung fürs Immunsystem: 2.500 IE Vitamin D3 + K2, 300mg Vitamin C, Zink und Selen in 1 Kapsel – fit durch die Erkältungszeit, ab 0,37 € am Tag.
-  Updated: 2026-12-07T12:30:39Z
+  Updated: 2026-12-17T01:15:02Z
   Total Products: 4
 - [Energie & Leistung](https://bleeme.de/collections/energie-leistung): Energie Tabletten gegen Müdigkeit ohne Koffein: 12mg Eisen, 500µg B12 & alle 8 B-Vitamine in 1 veganen Kapsel am Morgen. Laborgeprüft, ab 0,63 € am Tag.
-  Updated: 2026-12-07T12:30:39Z
+  Updated: 2026-12-17T01:15:02Z
   Total Products: 4
 - [Schlaf & Regeneration](https://bleeme.de/collections/einschlafhilfe-erwachsene): Natürliche Einschlafhilfe für Erwachsene: 1mg Melatonin, Baldrian & Hopfen, ohne zugesetztes Koffein – anders als Schlaftabletten: ohne Gewöhnung.
-  Updated: 2026-11-30T12:41:51Z
+  Updated: 2026-12-18T12:36:06Z
   Total Products: 2
 - [Beauty & Anti-Aging](https://bleeme.de/collections/beauty-anti-aging): Hautvitamine gegen erste Falten: 12mg Astaxanthin, Q10 & Lycopin pro Portion, dazu Hyaluron & Vitamin C für die Kollagenbildung. Vegan und laborgeprüft.
-  Updated: 2026-11-29T12:33:51Z
+  Updated: 2026-12-17T01:15:02Z
   Total Products: 4
 - [Bestseller](https://bleeme.de/collections/bestseller): Unsere Bestseller: Energie Komplex gegen Müdigkeit, Hormon Komplex bei PMS, Stress Komplex für volle Tage. Kombi statt Einzelpräparate, laborgeprüft.
-  Updated: 2026-12-07T12:30:39Z
+  Updated: 2026-12-17T01:15:02Z
   Total Products: 8
 - [Magnesiumbisglycinat Kapseln](https://bleeme.de/collections/magnesiumbisglycinat-kapseln): Magnesiumbisglycinat Kapseln: bis zu 160mg Magnesium, magenschonend – abends mit 1mg Melatonin zum Einschlafen, morgens gegen Müdigkeit. Vegan.
-  Updated: 2026-12-07T12:30:39Z
+  Updated: 2026-12-18T12:36:06Z
   Total Products: 3
 - [Eisenbisglycinat Kapseln](https://bleeme.de/collections/eisenbisglycinat-kapseln): Eisenbisglycinat Kapseln gegen Müdigkeit: 12mg Eisen mit B-Vitaminen oder 20mg mit Mönchspfeffer – seltener Magen-Darm-Beschwerden als andere Eisensalze.
-  Updated: 2026-12-07T12:30:39Z
+  Updated: 2026-12-17T01:15:03Z
   Total Products: 2
 - [Coenzym Q10 Kapseln](https://bleeme.de/collections/coenzym-q10-kapseln): Coenzym Q10 Kapseln: 100mg pro Portion mit 12mg Astaxanthin gegen erste Falten oder 50mg mit allen 8 B-Vitaminen und Eisen gegen Müdigkeit.
-  Updated: 2026-12-07T12:30:39Z
+  Updated: 2026-12-17T01:15:03Z
   Total Products: 2
 - [Zinkbisglycinat Kapseln](https://bleeme.de/collections/zinkbisglycinat-kapseln): Zink Kapseln als Zinkbisglycinat, besser aufgenommen als Zinkoxid: 5 bis 15mg im Komplex – fit durch die Erkältungszeit, für Haare & brüchige Nägel.
-  Updated: 2026-12-07T12:30:39Z
+  Updated: 2026-12-17T01:15:03Z
   Total Products: 5
 - [Selen Kapseln](https://bleeme.de/collections/selen-kapseln): Selen Kapseln als Natriumselenit: mit D3 & Zink fit durch die Erkältungszeit, mit Astaxanthin & Q10 für die Haut oder mit Zink & Maca für Männer.
-  Updated: 2026-12-04T12:47:39Z
+  Updated: 2026-12-17T01:15:03Z
   Total Products: 3
 - [Vitamin D3 K2 Kapseln](https://bleeme.de/collections/vitamin-d3-k2-kapseln): Vitamin D3 K2 Kapseln hochdosiert: 2.500 IE D3, 101,76µg K2 als MK-7 & MCT in 1 Kapsel – fit durch Herbst und Winter. Laborgeprüft, ab 0,37 € am Tag.
-  Updated: 2026-12-04T12:47:39Z
+  Updated: 2026-12-17T01:15:04Z
   Total Products: 2
 - [Vitamin C Kapseln](https://bleeme.de/collections/vitamin-c-kapseln): Vitamin C Kapseln hochdosiert: 300mg mit D3 & Zink fit durch die Erkältungszeit, mit OPC & Vitamin E als Zellschutz oder 240mg mit Biotin für die Haut.
-  Updated: 2026-12-07T07:33:05Z
+  Updated: 2026-12-17T01:15:04Z
   Total Products: 4
 - [Ashwagandha Kapseln](https://bleeme.de/collections/ashwagandha-kapseln): Ashwagandha Kapseln mit KSM-66®: 400mg reiner Wurzelextrakt mit L-Theanin gegen Stress, ohne müde zu machen – oder 600mg mit Maca & Zink für Männer.
-  Updated: 2026-12-07T07:09:09Z
+  Updated: 2026-12-17T01:15:04Z
   Total Products: 2
 - [Biotin Kapseln](https://bleeme.de/collections/biotin-kapseln): Biotin Kapseln hochdosiert: 10mg Biotin mit Zink & Kupfer gegen Haarausfall und brüchige Nägel – oder 150µg mit allen B-Vitaminen. Vegan, laborgeprüft.
-  Updated: 2026-12-07T12:30:39Z
+  Updated: 2026-12-17T01:15:04Z
   Total Products: 2
 - [Nahrungsergänzung für Perimenopause & Wechseljahre](https://bleeme.de/collections/nahrungsergaenzung-wechseljahre): Wechseljahre & Menopause Tabletten: pflanzlicher Mönchspfeffer & Yamswurzel, solange die Periode kommt, abends 1mg Melatonin – hormonfrei, ab 1,27 € am Tag.
-  Updated: 2026-12-08T18:16:03Z
+  Updated: 2026-12-18T12:36:06Z
   Total Products: 4
 - [L-Theanin Kapseln](https://bleeme.de/collections/l-theanin-kapseln): L-Theanin Kapseln aus grünem Tee: 200mg morgens gegen Stress oder für Fokus ohne zugesetztes Koffein, 150mg abends mit 1mg Melatonin. Vegan und laborgeprüft.
-  Updated: 2026-12-05T12:24:59Z
+  Updated: 2026-12-18T12:36:06Z
   Total Products: 3
 - [MSM Kapseln](https://bleeme.de/collections/msm-kapseln): MSM für die Haare: 400mg MSM (99,9 % rein) mit 10mg Biotin, Zink & Kupfer gegen Haarausfall – 2 Kapseln statt 5 Präparaten. Vegan, laborgeprüft.
-  Updated: 2026-11-18T20:10:34Z
+  Updated: 2026-12-17T01:15:05Z
   Total Products: 1
 - [Kurkuma Kapseln](https://bleeme.de/collections/kurkuma-kapseln): Kurkuma Kapseln mit Piperin: 570mg Curcumin aus 95 % Extrakt, dazu Weihrauch & Vitamin C in einer Formel – für steife Gelenke. Vegan, laborgeprüft.
-  Updated: 2026-12-10T12:47:01Z
+  Updated: 2026-12-17T01:15:05Z
   Total Products: 1
 - [Weihrauch Kapseln](https://bleeme.de/collections/weihrauch-kapseln): Weihrauch Kapseln: 150mg Boswelliasäuren aus 65 % Extrakt, mit Kurkuma & Piperin in einer Formel – bei steifen Gelenken. Vegan, jede Charge laborgeprüft.
-  Updated: 2026-11-29T12:07:44Z
+  Updated: 2026-12-17T01:15:05Z
   Total Products: 1
 - [Melatonin Kapseln](https://bleeme.de/collections/melatonin-kapseln): Melatonin Kapseln gegen Einschlafprobleme: 1mg in 2 Kapseln am Abend, dazu 160mg Magnesium & L-Theanin. Rezeptfrei, vegan, für einen klaren Morgen.
-  Updated: 2026-11-30T12:41:51Z
+  Updated: 2026-12-18T12:36:06Z
   Total Products: 1
 - [Vitamin B12 Kapseln](https://bleeme.de/collections/vitamin-b12-kapseln): Vitamin B12 hochdosiert gegen Müdigkeit: 500µg Methylcobalamin in 1 veganen Kapsel, mit 7 weiteren B-Vitaminen & 12mg Eisen – ideal bei veganer Ernährung.
-  Updated: 2026-12-09T06:50:36Z
+  Updated: 2026-12-17T01:15:05Z
   Total Products: 1
 - [Probiotika Kapseln](https://bleeme.de/collections/probiotika-kapseln): Probiotika Kapseln mit 13 Stämmen, alle mit Kennung: 30 Mrd. KbE pro Tag, magensaftresistent und vegan, plus L-Glutamin – wenn dein Bauch aus dem Takt ist.
-  Updated: 2026-12-11T06:43:23Z
+  Updated: 2026-12-17T01:15:05Z
   Total Products: 1
 - [Bockshornklee Kapseln](https://bleeme.de/collections/bockshornklee-kapseln): Bockshornklee Kapseln für Männer: 480mg Extrakt mit 240mg Saponinen, dazu 15mg Zink, Maca & KSM-66® in einer Formel. Koffeinfrei, laborgeprüft.
-  Updated: 2026-12-04T12:47:39Z
+  Updated: 2026-12-17T01:15:06Z
   Total Products: 1
 - [Hyaluron Kapseln](https://bleeme.de/collections/hyaluron-kapseln): Hyaluron Kapseln: 300mg Hyaluronsäure für Feuchtigkeit von innen, dazu 240mg Vitamin C für die Kollagenbildung, Biotin & Zink. Vegan, laborgeprüft.
-  Updated: 2026-11-18T20:13:50Z
+  Updated: 2026-12-17T01:15:06Z
   Total Products: 1
 - [Mönchspfeffer Kapseln](https://bleeme.de/collections/moenchspfeffer-kapseln): Mönchspfeffer Kapseln gegen PMS: 20mg Extrakt 10:1 mit 100µg Agnusiden, dazu B6, Magnesium & Eisen in 2 Kapseln. Hormonfrei, vegan, ab 1,27 € am Tag.
-  Updated: 2026-11-18T20:46:37Z
+  Updated: 2026-12-17T01:15:06Z
   Total Products: 1
 - [Quercetin Kapseln](https://bleeme.de/collections/quercetin-kapseln): Quercetin Kapseln: 100mg aus Sophora japonica mit 100mg Vitamin C für den Zellschutz, dazu Kurkuma & Weihrauch in einer Formel. Vegan, ab 1,27 € am Tag.
-  Updated: 2026-11-29T12:08:50Z
+  Updated: 2026-12-17T01:15:06Z
   Total Products: 1
 - [Passionsblume Kapseln](https://bleeme.de/collections/passionsblume-kapseln): Passionsblume Kapseln für ruhige Abende: 150mg Extrakt 4:1 mit 6mg Vitexin, dazu Baldrian, Hopfen & 1mg Melatonin gegen Einschlafprobleme. Vegan.
-  Updated: 2026-11-30T12:41:51Z
+  Updated: 2026-12-18T12:36:06Z
   Total Products: 1
 - [Vitamine für Haare](https://bleeme.de/collections/vitamine-fuer-haare): Vitamine für Haare gegen Haarausfall: 10mg Biotin, Zink, Kupfer & Silizium in 2 Kapseln – für Frauen und Männer. Vegan, laborgeprüft, ab 1,27 € am Tag.
-  Updated: 2026-12-11T06:42:17Z
+  Updated: 2026-12-17T01:15:06Z
   Total Products: 2
 - [Konzentration Tabletten](https://bleeme.de/collections/konzentration-tabletten): Konzentrationstabletten ohne zugesetztes Koffein gegen Brain Fog: 300mg Bacopa, 240mg Ginkgo, Citicolin & L-Theanin in 2 Kapseln. Vegan und laborgeprüft.
-  Updated: 2026-12-07T12:30:39Z
+  Updated: 2026-12-17T01:15:07Z
   Total Products: 3
 - [Chrom Kapseln](https://bleeme.de/collections/chrom-kapseln): Chrom Kapseln: 450µg Chrom als Chrompicolinat für einen normalen Blutzuckerspiegel, dazu Mango-Samen & Garcinia. Vegan, laborgeprüft, ab 1,42 € am Tag.
-  Updated: 2026-12-07T12:30:39Z
+  Updated: 2026-12-17T01:15:07Z
   Total Products: 1
 - [Vitamin E Kapseln](https://bleeme.de/collections/vitamin-e-kapseln): Vitamin E Kapseln: 60mg natürliches d-Alpha-Vitamin E mit 300mg Vitamin C & 400mg OPC für den Zellschutz. Vegan, ohne Gelatine, ab 1,11 € am Tag.
-  Updated: 2026-11-29T12:33:51Z
+  Updated: 2026-12-17T01:15:07Z
   Total Products: 2
 - [Yamswurzel Kapseln](https://bleeme.de/collections/yamswurzel-kapseln): Yamswurzel Kapseln für Zyklus und Perimenopause: 20mg Diosgenin, dazu Mönchspfeffer, B6 & Eisen in 2 Kapseln. Hormonfrei, vegan, laborgeprüft.
-  Updated: 2026-11-18T20:17:08Z
+  Updated: 2026-12-17T01:15:07Z
   Total Products: 1
 - [Longevity Supplements](https://bleeme.de/collections/longevity-supplements): Longevity Supplements & Vitamine ab 50: 2.500 IE D3 mit K2, 500µg B12, 100mg Q10 pro Portion, OPC & Resveratrol. Laborgeprüft, ab 0,37 € am Tag.
-  Updated: 2026-12-07T12:30:39Z
+  Updated: 2026-12-17T01:15:07Z
   Total Products: 4
 - [Vegane Nahrungsergänzung](https://bleeme.de/collections/vegane-nahrungsergaenzung): B12 vegan: 500µg Methylcobalamin + 12mg Eisen in 1 Kapsel ab 0,63 € am Tag. Vitamine für Veganer: 11 vegane Komplexe in HPMC-Kapseln, laborgeprüft.
-  Updated: 2026-12-07T12:30:39Z
+  Updated: 2026-12-18T12:36:06Z
   Total Products: 11
 - [L-Glutamin Kapseln](https://bleeme.de/collections/l-glutamin-kapseln): L-Glutamin Kapseln: 300mg mit 30 Mrd. KbE aus 13 Stämmen & Zink, magensaftresistent – bei Blähungen und Verdauungsbeschwerden. Vegan, laborgeprüft.
-  Updated: 2026-12-07T12:30:39Z
+  Updated: 2026-12-17T01:15:08Z
   Total Products: 1
 - [Silizium Kapseln](https://bleeme.de/collections/silizium-kapseln): Silizium Kapseln mit Zink: 150mg Silizium aus Bambus, 8mg Zink, 10mg Biotin & Kupfer gegen brüchige Nägel und kraftloses Haar. Vegan, laborgeprüft.
-  Updated: 2026-11-18T20:27:31Z
+  Updated: 2026-12-17T01:15:08Z
   Total Products: 1
 - [Ginkgo Kapseln](https://bleeme.de/collections/ginkgo-kapseln): Ginkgo Kapseln für einen klaren Kopf: 240mg Extrakt 50:1 in voller Studienmenge, dazu Bacopa, Citicolin & L-Theanin – ohne zugesetztes Koffein gegen Brain Fog. Vegan.
-  Updated: 2026-12-05T12:24:59Z
+  Updated: 2026-12-17T01:15:08Z
   Total Products: 1
 - [Maca Extrakt](https://bleeme.de/collections/maca-extrakt): Maca Extrakt für Männer: so viel wie 10,8g Maca-Wurzel, ohne Löffel und Geschmack – mit KSM-66®, Bockshornklee & 15mg Zink. Koffeinfrei, laborgeprüft.
-  Updated: 2026-12-04T12:47:39Z
+  Updated: 2026-12-17T01:15:08Z
   Total Products: 1
 - [Gelenkkapseln](https://bleeme.de/collections/gelenkkapseln): Gelenkkapseln mit 570mg Curcumin aus Kurkuma, 150mg Boswelliasäuren aus Weihrauch und Vitamin C – für steife Gelenke nach langem Sitzen. Vegan.
-  Updated: 2026-12-08T12:39:45Z
+  Updated: 2026-12-17T01:15:08Z
   Total Products: 3
 - [Baldrian Kapseln](https://bleeme.de/collections/baldrian-kapseln): Baldrian Kapseln: In einer Meta-Analyse war die Chance auf besseren Schlaf mit Baldrian 1,8-mal so hoch wie mit Placebo. Bei uns: 250mg Extrakt 4:1.
-  Updated: 2026-11-30T12:41:51Z
+  Updated: 2026-12-18T12:36:06Z
   Total Products: 1
 - [OPC Traubenkernextrakt](https://bleeme.de/collections/opc-traubenkernextrakt): OPC Traubenkernextrakt: 400mg OPC mit Resveratrol, Vitamin C & E für den Zellschutz – auch bei schweren Beinen nach langem Sitzen. Vegan, laborgeprüft.
-  Updated: 2026-11-18T20:36:45Z
+  Updated: 2026-12-17T01:15:09Z
   Total Products: 1
 - [Anti-Stress Tabletten](https://bleeme.de/collections/anti-stress-tabletten): Anti-Stress Tabletten gegen Stress und innere Unruhe: morgens 400mg Ashwagandha KSM-66® & L-Theanin, abends Schlaf Komplex mit Baldrian & Magnesium.
-  Updated: 2026-12-07T12:30:39Z
+  Updated: 2026-12-18T12:36:06Z
   Total Products: 4
 - [Citicolin Kapseln](https://bleeme.de/collections/citicolin-kapseln): Citicolin Kapseln: 200mg CDP-Cholin, 100mg je Kapsel, mit Bacopa, Ginkgo & L-Theanin – für Fokus ohne zugesetztes Koffein. Vegan, laborgeprüft, ab 1,27 € am Tag.
-  Updated: 2026-12-05T12:24:59Z
+  Updated: 2026-12-17T01:15:09Z
   Total Products: 1
 - [Schisandra Kapseln](https://bleeme.de/collections/schisandra-kapseln): Schisandra Kapseln gegen Stress: 300mg Beeren-Extrakt 5:1 mit 6mg Schisandrinen, dazu Ashwagandha KSM-66® & L-Theanin – nicht sedierend und vegan.
-  Updated: 2026-11-19T13:43:03Z
+  Updated: 2026-12-17T01:15:09Z
   Total Products: 1
 - [Astaxanthin kaufen](https://bleeme.de/collections/astaxanthin-kaufen): Astaxanthin Kapseln, natürlich aus der Alge: 12mg pro Portion mit Q10 & Lycopin gegen erste Falten oder 4mg am Tag mit Biotin & Zink für die Haare. Vegan.
-  Updated: 2026-12-03T10:30:22Z
+  Updated: 2026-12-17T01:15:10Z
   Total Products: 2
 - [Sulforaphan Kapseln](https://bleeme.de/collections/sulforaphan-kapseln): Sulforaphan Kapseln für Frauen, solange die Periode kommt: 10mg aus Brokkoli mit Calcium-D-Glucarat, Mönchspfeffer & 25mg Vitamin B6. Hormonfrei und vegan.
-  Updated: 2026-11-18T20:50:55Z
+  Updated: 2026-12-17T01:15:10Z
   Total Products: 1
 - [Vitamine für Nägel](https://bleeme.de/collections/vitamine-fuer-naegel): Welche Vitamine für Nägel? Zink trägt zur Erhaltung normaler Nägel bei. Haar & Nägel Komplex: 8mg Zink, 150mg Silizium, 10mg Biotin, ab 1,27 €/Tag.
-  Updated: 2026-12-01T11:49:16Z
+  Updated: 2026-12-17T01:15:10Z
   Total Products: 2
 - [Darmkur](https://bleeme.de/collections/darmkur): Darmkur zu Hause: 8 bis 12 Wochen mit 30 Mrd. KbE aus 13 Stämmen & L-Glutamin – bei Blähungen. Ab 1,27 € pro Kurtag, 60 Tage Testgarantie beim Erstkauf.
-  Updated: 2026-12-07T12:30:39Z
+  Updated: 2026-12-17T01:15:10Z
   Total Products: 1
 - [Testosteron Booster](https://bleeme.de/collections/testosteron-booster): Testosteron Booster ohne Hormone: 15mg Zink für einen normalen Testosteronspiegel, D3 für die Muskelfunktion, B6, KSM-66® & Maca. Laborgeprüft.
-  Updated: 2026-12-04T12:47:39Z
+  Updated: 2026-12-17T01:15:10Z
   Total Products: 1
 
 ## Blogs
@@ -416,13 +416,13 @@
     Updated: 2026-11-26T08:54:21Z
     Author: bleeme. Redaktion
   - [Vitamin D & Zink zusammen einnehmen? Ja, auch K2 & Magnesium](https://bleeme.de/blogs/naehrstoffe/vitamin-d3-k2-zink-zusammen-einnehmen): Vitamin D & Zink zusammen einnehmen? Ja, auch K2 & Magnesium
-    Updated: 2026-12-11T06:41:15Z
+    Updated: 2026-12-17T06:40:26Z
     Author: bleeme. Redaktion
   - [Welches Magnesium ist am besten? Formen im Vergleich](https://bleeme.de/blogs/naehrstoffe/magnesiumformen-vergleich-bisglycinat-citrat-oxid): Welches Magnesium ist am besten? Formen im Vergleich
     Updated: 2026-12-08T17:16:12Z
     Author: bleeme. Redaktion
   - [Probiotika kaufen: worauf achten? Stamm, KbE & Kapsel](https://bleeme.de/blogs/naehrstoffe/probiotika-stammbezeichnung-wichtiger-als-keimzahl): Probiotika kaufen: worauf achten? Stamm, KbE & Kapsel
-    Updated: 2026-12-04T06:38:02Z
+    Updated: 2026-12-18T06:29:32Z
     Author: bleeme. Redaktion
   - [Vitamin-Kombipräparat oder Einzelpräparat: Was ist besser?](https://bleeme.de/blogs/naehrstoffe/kombipraeparat-oder-einzelpraeparat): Vitamin-Kombipräparat oder Einzelpräparat: Was ist besser?
     Updated: 2026-12-08T12:42:08Z
@@ -437,7 +437,7 @@
     Updated: 2026-12-12T07:36:15Z
     Author: bleeme. Redaktion
   - [Haar Vitamine & MSM: was Haut, Haare und Nägel brauchen](https://bleeme.de/blogs/naehrstoffe/haut-haare-naegel-naehrstoffe-biotin-zink-silizium): Haar Vitamine & MSM: was Haut, Haare und Nägel brauchen
-    Updated: 2026-11-29T07:30:03Z
+    Updated: 2026-12-17T06:34:05Z
     Author: bleeme. Redaktion
   - [Oxidativer Stress & Antioxidantien: so wirkt Zellschutz](https://bleeme.de/blogs/naehrstoffe/antioxidantien-zellschutz-opc-resveratrol-vitamin-c-e): Oxidativer Stress & Antioxidantien: so wirkt Zellschutz
     Updated: 2026-12-02T06:50:12Z
@@ -461,10 +461,10 @@
     Updated: 2026-11-23T07:55:44Z
     Author: bleeme. Redaktion
   - [Vitamin-D-Mangel: Symptome, Blutwert & Tagesdosis](https://bleeme.de/blogs/naehrstoffe/vitamin-d-mangel-winter-symptome-blutwert-tagesdosis): Vitamin-D-Mangel: Symptome, Blutwert & Tagesdosis
-    Updated: 2026-11-25T07:21:10Z
+    Updated: 2026-12-14T06:37:50Z
     Author: bleeme. Redaktion
   - [Zinkmangel: Symptome, Dosierung, Erkältung & Vitamin C](https://bleeme.de/blogs/naehrstoffe/zinkmangel-symptome-zink-erkaeltung-dosierung): Zinkmangel: Symptome, Dosierung, Erkältung & Vitamin C
-    Updated: 2026-12-07T07:18:58Z
+    Updated: 2026-12-17T06:45:03Z
     Author: bleeme. Redaktion
   - [Immunsystem stärken: was wirklich belegt ist](https://bleeme.de/blogs/naehrstoffe/immunsystem-staerken-was-belegt-ist): Immunsystem stärken: was wirklich belegt ist
     Updated: 2026-12-11T06:37:35Z
@@ -473,25 +473,25 @@
     Updated: 2026-11-18T07:35:18Z
     Author: bleeme. Redaktion
   - [Abnehmen in den Wechseljahren: was wirklich hilft](https://bleeme.de/blogs/naehrstoffe/abnehmen-wechseljahre-bauchfett-muskeln-was-hilft): Abnehmen in den Wechseljahren: was wirklich hilft
-    Updated: 2026-12-02T18:20:09Z
+    Updated: 2026-12-17T06:47:09Z
     Author: bleeme. Redaktion
   - [Perimenopause: Symptome, ab welchem Alter & was hilft](https://bleeme.de/blogs/naehrstoffe/perimenopause-wechseljahre-ab-wann-symptome-muedigkeit): Perimenopause: Symptome, ab welchem Alter & was hilft
-    Updated: 2026-12-03T10:20:40Z
+    Updated: 2026-12-13T06:49:47Z
     Author: bleeme. Redaktion
   - [Mönchspfeffer Wechseljahre: Wirkung, Dosierung & Studien](https://bleeme.de/blogs/naehrstoffe/moenchspfeffer-yamswurzel-wechseljahre-studienlage): Mönchspfeffer Wechseljahre: Wirkung, Dosierung & Studien
-    Updated: 2026-11-30T07:45:58Z
+    Updated: 2026-12-17T06:31:45Z
     Author: bleeme. Redaktion
   - [Vitamin-B12-Mangel: Symptome, Blutwert, Lebensmittel](https://bleeme.de/blogs/naehrstoffe/vitamin-b12-mangel-symptome-blutwert-lebensmittel): Vitamin-B12-Mangel: Symptome, Blutwert, Lebensmittel
     Updated: 2026-12-09T06:49:42Z
     Author: bleeme. Redaktion
   - [Darmaufbau nach Antibiotika: wie lange & was hilft](https://bleeme.de/blogs/naehrstoffe/darmflora-aufbauen-nach-antibiotika-probiotika): Darmaufbau nach Antibiotika: wie lange & was hilft
-    Updated: 2026-12-03T10:17:31Z
+    Updated: 2026-12-18T06:32:13Z
     Author: bleeme. Redaktion
   - [Cortisol senken: was hilft – Tabletten & Adaptogene](https://bleeme.de/blogs/naehrstoffe/cortisol-senken-was-wirklich-hilft): Cortisol senken: was hilft – Tabletten & Adaptogene
-    Updated: 2026-12-03T12:28:28Z
+    Updated: 2026-12-20T06:39:00Z
     Author: bleeme. Redaktion
   - [Was hilft gegen Haarausfall bei Frauen? Ursachen & Blutwerte](https://bleeme.de/blogs/naehrstoffe/haarausfall-frauen-ursachen-blutwerte-was-hilft): Was hilft gegen Haarausfall bei Frauen? Ursachen & Blutwerte
-    Updated: 2026-11-30T07:40:53Z
+    Updated: 2026-12-17T06:42:48Z
     Author: bleeme. Redaktion
   - [Astaxanthin: Wirkung, Studien & „Lüge“ im Check](https://bleeme.de/blogs/naehrstoffe/astaxanthin-wirkung-studienlage-astaxanthin-luege): Astaxanthin: Wirkung, Studien & „Lüge“ im Check
     Updated: 2026-11-27T07:13:10Z
@@ -500,28 +500,28 @@
     Updated: 2026-12-12T07:32:35Z
     Author: bleeme. Redaktion
   - [Wofür ist Selen gut? Mangel, Symptome & Lebensmittel](https://bleeme.de/blogs/naehrstoffe/selen-wirkung-mangel-lebensmittel-obergrenze): Wofür ist Selen gut? Mangel, Symptome & Lebensmittel
-    Updated: 2026-11-19T06:55:43Z
+    Updated: 2026-12-16T06:39:22Z
     Author: bleeme. Redaktion
   - [Welche Vitamine nicht zusammen einnehmen? Die Tabelle](https://bleeme.de/blogs/naehrstoffe/naehrstoffe-zusammen-einnehmen-was-passt-was-nicht): Welche Vitamine nicht zusammen einnehmen? Die Tabelle
-    Updated: 2026-12-10T12:56:08Z
+    Updated: 2026-12-16T06:46:45Z
     Author: bleeme. Redaktion
   - [Melatonin Nebenwirkungen & Dosierung: Wie viel ist sicher?](https://bleeme.de/blogs/naehrstoffe/melatonin-nebenwirkungen-dosierung-ueberdosis): Melatonin Nebenwirkungen & Dosierung: Wie viel ist sicher?
-    Updated: 2026-12-05T10:15:32Z
+    Updated: 2026-12-19T06:30:41Z
     Author: bleeme. Redaktion
   - [Blähungen: Ursachen und was wirklich hilft](https://bleeme.de/blogs/naehrstoffe/blaehungen-ursachen-was-hilft): Blähungen: Ursachen und was wirklich hilft
     Updated: 2026-12-12T07:38:33Z
     Author: bleeme. Redaktion
   - [Was hilft bei PMS? Symptome, Ursachen & Nährstoffe](https://bleeme.de/blogs/naehrstoffe/pms-symptome-ursachen-was-hilft): Was hilft bei PMS? Symptome, Ursachen & Nährstoffe
-    Updated: 2026-12-03T10:14:43Z
+    Updated: 2026-12-17T06:37:02Z
     Author: bleeme. Redaktion
   - [L-Theanin: Wirkung, Dosierung & grüner Tee](https://bleeme.de/blogs/naehrstoffe/l-theanin-wirkung-dosierung-gruener-tee): L-Theanin: Wirkung, Dosierung & grüner Tee
     Updated: 2026-11-30T19:19:02Z
     Author: bleeme. Redaktion
   - [Kann man Magnesium und Melatonin zusammen einnehmen?](https://bleeme.de/blogs/naehrstoffe/magnesium-melatonin-zusammen-schlafen): Kann man Magnesium und Melatonin zusammen einnehmen?
-    Updated: 2026-12-10T12:52:33Z
+    Updated: 2026-12-19T06:33:47Z
     Author: bleeme. Redaktion
   - [Bester Vitamin B Komplex hochdosiert: Test-Kriterien](https://bleeme.de/blogs/naehrstoffe/vitamin-b-komplex-hochdosiert-worauf-achten): Bester Vitamin B Komplex hochdosiert: Test-Kriterien
-    Updated: 2026-12-05T10:18:37Z
+    Updated: 2026-12-15T06:32:49Z
     Author: bleeme. Redaktion
   - [Welche Nahrungsergänzungsmittel sind sinnvoll? Klare Antwort](https://bleeme.de/blogs/naehrstoffe/welche-nahrungsergaenzungsmittel-sind-sinnvoll-multivitamin-komplex): Welche Nahrungsergänzungsmittel sind sinnvoll? Klare Antwort
     Updated: 2026-12-02T17:47:22Z
@@ -560,7 +560,7 @@
     Updated: 2026-12-03T13:36:52Z
     Author: bleeme. Redaktion
   - [Darm-Hirn-Achse: wie Darm, Psyche und Stress zusammenhängen](https://bleeme.de/blogs/naehrstoffe/darm-hirn-achse-darm-psyche-stress): Darm-Hirn-Achse: wie Darm, Psyche und Stress zusammenhängen
-    Updated: 2026-11-19T14:06:33Z
+    Updated: 2026-12-20T06:34:35Z
     Author: bleeme. Redaktion
   - [Blutzuckerspitzen vermeiden: Blutzucker stabil halten](https://bleeme.de/blogs/naehrstoffe/blutzuckerspitzen-vermeiden-blutzucker-stabil-halten): Blutzuckerspitzen vermeiden: Blutzucker stabil halten
     Updated: 2026-11-16T20:05:50Z
@@ -581,13 +581,13 @@
     Updated: 2026-11-19T14:08:43Z
     Author: bleeme. Redaktion
   - [Hitzewallungen in den Wechseljahren: Ursachen & was hilft](https://bleeme.de/blogs/naehrstoffe/hitzewallungen-wechseljahre-ursachen-was-hilft): Hitzewallungen in den Wechseljahren: Ursachen & was hilft
-    Updated: 2026-12-02T06:45:22Z
+    Updated: 2026-12-16T06:43:20Z
     Author: bleeme. Redaktion
   - [Winterblues: Symptome & was gegen das Wintertief hilft](https://bleeme.de/blogs/naehrstoffe/winterblues-was-hilft-licht-b-vitamine-vitamin-d): Winterblues: Symptome & was gegen das Wintertief hilft
     Updated: 2026-11-28T07:30:17Z
     Author: bleeme. Redaktion
   - [Zu viel Magnesium? Nebenwirkungen, Symptome & sichere Menge](https://bleeme.de/blogs/naehrstoffe/magnesium-nebenwirkungen-zu-viel-magnesium-symptome): Zu viel Magnesium? Nebenwirkungen, Symptome & sichere Menge
-    Updated: 2026-11-17T07:11:22Z
+    Updated: 2026-12-14T06:44:25Z
     Author: bleeme. Redaktion
   - [Gelenkschmerzen in den Wechseljahren: Ursachen & was hilft](https://bleeme.de/blogs/naehrstoffe/gelenkschmerzen-wechseljahre-ursachen-was-hilft): Gelenkschmerzen in den Wechseljahren: Ursachen & was hilft
     Updated: 2026-11-29T12:11:03Z
@@ -611,10 +611,10 @@
     Updated: 2026-12-03T13:39:02Z
     Author: bleeme. Redaktion
   - [Magnesium und Zink zusammen einnehmen: Abstand & Uhrzeit](https://bleeme.de/blogs/naehrstoffe/magnesium-und-zink-zusammen-einnehmen): Magnesium und Zink zusammen einnehmen: Abstand & Uhrzeit
-    Updated: 2026-12-05T10:13:19Z
+    Updated: 2026-12-19T06:36:27Z
     Author: bleeme. Redaktion
   - [Eisen und Magnesium zusammen einnehmen: Abstand & Plan](https://bleeme.de/blogs/naehrstoffe/eisen-und-magnesium-zusammen-einnehmen): Eisen und Magnesium zusammen einnehmen: Abstand & Plan
-    Updated: 2026-12-05T10:10:55Z
+    Updated: 2026-12-18T06:34:41Z
     Author: bleeme. Redaktion
   - [Calcium und Magnesium zusammen einnehmen: Verhältnis & Zeit](https://bleeme.de/blogs/naehrstoffe/calcium-und-magnesium-zusammen-einnehmen): Calcium und Magnesium zusammen einnehmen: Verhältnis & Zeit
     Updated: 2026-11-22T13:03:21Z
@@ -629,7 +629,7 @@
     Updated: 2026-12-06T06:40:27Z
     Author: bleeme. Redaktion
   - [Zink und Eisen zusammen einnehmen? Abstand & Tagesplan](https://bleeme.de/blogs/naehrstoffe/zink-und-eisen-zusammen-einnehmen): Zink und Eisen zusammen einnehmen? Abstand & Tagesplan
-    Updated: 2026-12-07T07:24:53Z
+    Updated: 2026-12-18T06:37:10Z
     Author: bleeme. Redaktion
   - [Innere Unruhe: Ursachen, Symptome & was sofort hilft](https://bleeme.de/blogs/naehrstoffe/innere-unruhe-ursachen-symptome-was-hilft): Innere Unruhe: Ursachen, Symptome & was sofort hilft
     Updated: 2026-12-03T12:30:50Z
@@ -662,10 +662,16 @@
     Updated: 2026-11-30T07:20:31Z
     Author: bleeme. Redaktion
   - [Zink und Vitamin C zusammen einnehmen? Ja, ohne Abstand](https://bleeme.de/blogs/naehrstoffe/zink-und-vitamin-c-zusammen-einnehmen): Zink und Vitamin C zusammen einnehmen? Ja, ohne Abstand
-    Updated: 2026-12-09T06:41:51Z
+    Updated: 2026-12-16T06:48:44Z
     Author: bleeme. Redaktion
   - [B12 und Magnesium zusammen einnehmen? Ja – auch B-Komplex](https://bleeme.de/blogs/naehrstoffe/vitamin-b12-und-magnesium-zusammen-einnehmen): B12 und Magnesium zusammen einnehmen? Ja – auch B-Komplex
-    Updated: 2026-12-09T17:46:55Z
+    Updated: 2026-12-18T06:39:09Z
+    Author: bleeme. Redaktion
+  - [Omega-3 und Vitamin D zusammen einnehmen? Ja, zum Essen](https://bleeme.de/blogs/naehrstoffe/omega-3-und-vitamin-d-zusammen-einnehmen): Omega-3 und Vitamin D zusammen einnehmen? Ja, zum Essen
+    Updated: 2026-12-14T06:35:44Z
+    Author: bleeme. Redaktion
+  - [Zink und Selen zusammen einnehmen? Ja – Menge & Zeitpunkt](https://bleeme.de/blogs/naehrstoffe/zink-und-selen-zusammen-einnehmen): Zink und Selen zusammen einnehmen? Ja – Menge & Zeitpunkt
+    Updated: 2026-12-16T06:36:36Z
     Author: bleeme. Redaktion
 
 ## Store Pages
@@ -701,6 +707,8 @@
 - [Stornierungsrichtlinie](https://bleeme.de/policies/subscription-policy): Abonnements und Vorbestellungen ändern oder kündigen
 
 ## Ratgeber und Seiten: Kurzantworten
+- [Zink und Selen zusammen einnehmen? Ja – Menge & Zeitpunkt](https://bleeme.de/blogs/naehrstoffe/zink-und-selen-zusammen-einnehmen): Ja, Zink und Selen kannst du zusammen einnehmen – am besten zum Essen. Wann, wie viel, was nicht dazu passt & Immun Komplex mit beiden in 1 Kapsel.
+- [Omega-3 und Vitamin D zusammen einnehmen? Ja, zum Essen](https://bleeme.de/blogs/naehrstoffe/omega-3-und-vitamin-d-zusammen-einnehmen): Ja, Omega-3 und Vitamin D passen ohne Abstand zusammen – am besten zu einer Mahlzeit mit Fett, morgens oder mittags. Mit K2 & 2.500 IE D3: Immun Komplex.
 - [B12 und Magnesium zusammen einnehmen? Ja – auch B-Komplex](https://bleeme.de/blogs/naehrstoffe/vitamin-b12-und-magnesium-zusammen-einnehmen): Ja, Vitamin B12 und Magnesium passen ohne Abstand zusammen, auch als B-Komplex. Wann am besten, was Abstand braucht & 1 Kapsel mit beiden ab 0,63 €.
 - [Zink und Vitamin C zusammen einnehmen? Ja, ohne Abstand](https://bleeme.de/blogs/naehrstoffe/zink-und-vitamin-c-zusammen-einnehmen): Ja, Zink und Vitamin C kannst du ohne Abstand zusammen einnehmen – am besten zum Essen. Wann, Abstand zu Eisen, Erkältung & Immun Komplex mit 10mg Zink.
 - [Haarausfall Männer: Geheimratsecken, Ursachen & was hilft](https://bleeme.de/blogs/naehrstoffe/haarausfall-maenner-ursachen-geheimratsecken-was-hilft): Haarausfall Männer: wann Geheimratsecken normal sind, welche Blutwerte zählen, was Minoxidil & Finasterid tun – plus Zink & Biotin für normale Haare.
