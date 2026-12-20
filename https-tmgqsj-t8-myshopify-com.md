@@ -6,41 +6,19 @@
 - Timezone: America/Denver
 - Created At: 2026-10-10T21:21:23Z
 - Contact Email: krystalheady6@gmail.com
-- Updated At: 2026-12-12T00:32:14.153Z
+- Updated At: 2026-12-20T00:20:14.521Z
 
 ## Products
 
-- [Momfann 2-Seater Stroller Wagon for Kids, All-Terrain Design](https://tmgqsj-t8.myshopify.com/products/momfann-2-seater-all-terrain-stroller-wagon-for-kids): Momfann 2-Seater All-Terrain Stroller Wagons for kids, available in Gray, Brown, Purple, and Dark Blue.
-  Updated: 2026-12-12T00:19:10Z
-  Vendor: Momfann
-  Product Type: Stroller Wagons
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0727/2713/4305/files/momfann-2-seater-all-terrain-stroller-wagon-kids.jpg?v=1794498537
-  - [Gray](https://tmgqsj-t8.myshopify.com/products/momfann-2-seater-all-terrain-stroller-wagon-for-kids?variant=49245859217505)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0727/2713/4305/files/momfann-2-seater-all-terrain-stroller-wagon-black-8.jpg?v=1794498549
-    Price: $149.99 USD
-  - [Brown](https://tmgqsj-t8.myshopify.com/products/momfann-2-seater-all-terrain-stroller-wagon-for-kids?variant=49245859250273)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0727/2713/4305/files/momfann-2-seater-all-terrain-stroller-wagon-brown-17.jpg?v=1794498555
-    Price: $149.99 USD
-  - [Purple](https://tmgqsj-t8.myshopify.com/products/momfann-2-seater-all-terrain-stroller-wagon-for-kids?variant=49245859283041)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0727/2713/4305/files/momfann-2-seater-all-terrain-stroller-wagon-kids-burgundy-51.jpg?v=1794498558
-    Price: $149.99 USD
-  - [Dark Blue](https://tmgqsj-t8.myshopify.com/products/momfann-2-seater-all-terrain-stroller-wagon-for-kids?variant=49245859315809)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0727/2713/4305/files/momfann-2-seater-all-terrain-stroller-wagon-kids.jpg?v=1794498537
-    Price: $149.99 USD
 - [Sunset Dock Pier Spiral Bound Journal | 150 Lined Pages](https://tmgqsj-t8.myshopify.com/products/sunset-dock-pier-spiral-bound-journal-lakeside-sunset-photography): Sunset Dock spiral-bound journal with a lakeside sunset photography cover. It has 150 lined pages of 90gsm paper and a removable metal spiral binding.
-  Updated: 2026-12-08T03:31:21Z
+  Updated: 2026-12-16T18:55:49Z
   Vendor: Printify
   Product Type: Paper products
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0727/2713/4305/files/sunset-dock-pier-spiral-bound-journal-lake-sunset-cover.jpg?v=1794499280
   Price: $19.60 USD
 - [Sunset Pier Ocean Scene Velveteen Plush Throw Blanket](https://tmgqsj-t8.myshopify.com/products/sunset-pier-ocean-scene-velveteen-plush-blanket): This sunset pier Ocean Scene velveteen plush throw blanket features an ocean scene and soft fabric, available in three sizes for daily comfort.
-  Updated: 2026-12-01T03:29:29Z
+  Updated: 2026-12-16T18:55:49Z
   Vendor: Printify
   Product Type: Throw Blankets
   Availability: Available
@@ -58,7 +36,7 @@
     Image: https://cdn.shopify.com/s/files/1/0727/2713/4305/files/sunset-pier-ocean-scene-velveteen-plush-throw-blanket.jpg?v=1794500346
     Price: $51.20 USD
 - [Autumn Maple Leaves Velveteen Plush Blanket –Fall Throw](https://tmgqsj-t8.myshopify.com/products/autumn-maple-leaves-velveteen-plush-blanket-fall-foliage-throw): Autumn Maple Leaves Velveteen Plush Blanket features a  single-side print,  medium-weight drape, and double-needle seams. Machine wash cold; tumble dry low.
-  Updated: 2026-12-01T03:46:02Z
+  Updated: 2026-12-16T18:55:49Z
   Vendor: Printify
   Product Type: Throw Blankets
   Availability: Available
@@ -76,7 +54,7 @@
     Image: https://cdn.shopify.com/s/files/1/0727/2713/4305/files/autumn-maple-leaves-velveteen-plush-blanket-fall-foliage-1.jpg?v=1794501024
     Price: $40.00 USD
 - [Cute Halloween Ghosts Pumpkins Cats Velveteen Plush Blanket](https://tmgqsj-t8.myshopify.com/products/cute-halloween-ghosts-pumpkins-cats-velveteen-plush-blanket-pink-spooky-pattern): Cute Halloween Ghosts Pumpkins Cats plush blanket featuring pastel ghosts, pumpkins, and cats on a blush background for cozy autumn relaxation.
-  Updated: 2026-12-01T03:40:55Z
+  Updated: 2026-12-16T18:55:50Z
   Vendor: Printify
   Product Type: Throw Blankets
   Availability: Available
@@ -94,7 +72,7 @@
     Image: https://cdn.shopify.com/s/files/1/0727/2713/4305/files/cute-halloween-ghosts-pumpkins-cats-plush-throw-blanket.jpg?v=1794503174
     Price: $51.20 USD
 - [Ocean Wave Beach Scene - Velveteen Plush Blanket for Home](https://tmgqsj-t8.myshopify.com/products/ocean-wave-beach-scene-velveteen-plush-blanket): Velveteen plush blanket shows a sunlit shoreline with turquoise waves and soft foam. The fabric has a gentle, velvety touch that holds the print’s vivid colors.
-  Updated: 2026-12-08T03:31:17Z
+  Updated: 2026-12-16T18:55:50Z
   Vendor: Printify
   Product Type: Throw Blankets
   Availability: Available
@@ -112,7 +90,7 @@
     Image: https://cdn.shopify.com/s/files/1/0727/2713/4305/files/ocean-wave-beach-scene-sunlit-turquoise-shoreline-1.jpg?v=1794503343
     Price: $51.20 USD
 - [Pumpkins Ghosts And Bows Velveteen Plush Blanket](https://tmgqsj-t8.myshopify.com/products/pumpkins-ghosts-and-bows-velveteen-plush-blanket): Krystals Boutique offers a velveteen plush blanket featuring pumpkins ghosts and bows on a cream polyester weave for autumn warmth.
-  Updated: 2026-12-01T03:34:22Z
+  Updated: 2026-12-16T18:55:50Z
   Vendor: Printify
   Product Type: All Over Prints
   Availability: Available
@@ -130,21 +108,21 @@
     Image: https://cdn.shopify.com/s/files/1/0727/2713/4305/files/2874166299311492949_2048.jpg?v=1793041215
     Price: $30.72 USD
 - [Sunlit Ocean Waves Spiral Bound Journal](https://tmgqsj-t8.myshopify.com/products/sunlit-ocean-waves-spiral-bound-journal-beach-seascape-notebook): This spiral bound journal features a glossy laminated cover displaying ocean waves, 90gsm lined paper, and a metal binding.
-  Updated: 2026-12-01T03:31:20Z
+  Updated: 2026-12-16T18:55:50Z
   Vendor: Printify
   Product Type: Paper products
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0727/2713/4305/files/15683155715154767759_2048.jpg?v=1793041255
   Price: $19.60 USD
 - [Cute Ghost Journal Glossy Laminated 90gsm Paper](https://tmgqsj-t8.myshopify.com/products/cute-halloween-ghosts-and-pumpkins-spiral-journal-autumn-bow-pattern): Krystal's Boutique offers a journal featuring a glossy laminated cover with ghosts and pumpkins, 150 lined pages, and 90gsm paper.
-  Updated: 2026-12-01T03:41:09Z
+  Updated: 2026-12-16T18:55:51Z
   Vendor: Printify
   Product Type: Paper products
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0727/2713/4305/files/halloween-notebook-19da155c.png?v=1793976408
   Price: $19.60 USD
 - [First Day of School Teacher Shirt Off to Learn](https://tmgqsj-t8.myshopify.com/products/off-to-learn-first-day-of-school-t-shirt): Teachers wear this playful Off to Learn first day of school t shirt featuring bright classroom energy for the new year.
-  Updated: 2026-12-01T15:29:21Z
+  Updated: 2026-12-16T18:55:51Z
   Vendor: Printify
   Product Type: T-Shirt
   Availability: Available
@@ -342,7 +320,7 @@
     Image: https://cdn.shopify.com/s/files/1/0727/2713/4305/files/1216961138624579722_2048.jpg?v=1793041329
     Price: $24.06 USD
 - [Bright Minds Rise First Day School Shirt](https://tmgqsj-t8.myshopify.com/products/bright-minds-rise-first-day-of-school-t-shirt): Teachers and students wear this bright minds rise tee for first day photos and school events to show bold classroom energy.
-  Updated: 2026-12-01T15:29:25Z
+  Updated: 2026-12-16T18:55:51Z
   Vendor: Printify
   Product Type: T-Shirt
   Availability: Available
@@ -548,7 +526,7 @@
     Image: https://cdn.shopify.com/s/files/1/0727/2713/4305/files/20261012153657-1f1c652c-23e0-6642-bba1-ee3b92f38167.jpg?v=1793041349
     Price: $24.06 USD
 - [Fifth Grade Here I Come Back To School T-Shirt](https://tmgqsj-t8.myshopify.com/products/happy-fifth-grade-here-i-come-t-shirt): This fifth grade tshirt features school icons for the first day of class.
-  Updated: 2026-12-01T15:29:27Z
+  Updated: 2026-12-16T18:55:52Z
   Vendor: Printify
   Product Type: T-Shirt
   Availability: Available
@@ -746,7 +724,7 @@
     Image: https://cdn.shopify.com/s/files/1/0727/2713/4305/files/14406675986150530098_2048.jpg?v=1793041370
     Price: $24.06 USD
 - [Lunch Is the Plan Back to School T-Shirt | Krystal's Boutique](https://tmgqsj-t8.myshopify.com/products/lunch-is-the-plan-back-to-school-t-shirt): Make back-to-school fun with this Lunch Is the Plan T-shirt! A playful school-themed shirt for students who love lunchtime and showing their personality.
-  Updated: 2026-12-03T05:16:56Z
+  Updated: 2026-12-16T18:55:52Z
   Vendor: Printify
   Product Type: T-Shirt
   Availability: Available
@@ -944,14 +922,14 @@
     Image: https://cdn.shopify.com/s/files/1/0727/2713/4305/files/17227663163830425511_2048.jpg?v=1793041393
     Price: $24.06 USD
 - [Cute Ghost Pumpkin Pillowcase Beige Gingham](https://tmgqsj-t8.myshopify.com/products/cute-ghost-pumpkin-halloween-pillowcase): This cute ghost pumpkin pillowcase features a beige gingham background and double-sided design for autumn seasonal decor.
-  Updated: 2026-12-01T03:42:43Z
+  Updated: 2026-12-16T18:55:52Z
   Vendor: Printify
   Product Type: Home Decor
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0727/2713/4305/files/10192908520495581541_2048.jpg?v=1793047348
   Price: $19.47 USD
 - [Happy Fall Pumpkin Fox Infant Tee](https://tmgqsj-t8.myshopify.com/products/happy-fall-pumpkin-fox-infant-tee): This cotton infant tee brings autumn joy with a fox and pumpkin graphic, featuring shoulder tape for easy wear during seasonal adventures.
-  Updated: 2026-12-01T15:28:04Z
+  Updated: 2026-12-16T18:55:53Z
   Vendor: Printify
   Product Type: Kids clothes
   Availability: Available
@@ -1069,21 +1047,21 @@
     Image: https://cdn.shopify.com/s/files/1/0727/2713/4305/files/10320859935089276629_2048.jpg?v=1793052353
     Price: $17.18 USD
 - [Cute Ghost Pumpkin Square Pillowcase](https://tmgqsj-t8.myshopify.com/products/cute-halloween-ghosts-pumpkin-square-pillowcase): This pumpkin square pillowcase features ghosts stars and moons on soft beige fabric with a double-sided autumn design for seasonal home decor.
-  Updated: 2026-12-01T03:41:37Z
+  Updated: 2026-12-16T18:55:53Z
   Vendor: Printify
   Product Type: Home Decor
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0727/2713/4305/files/3708759177787003225_2048.jpg?v=1793052441
   Price: $19.47 USD
 - [Cute Pink Ghost Bow Ceramic Mug](https://tmgqsj-t8.myshopify.com/products/cute-pink-ghost-bow-ceramic-mug): Krystal's Boutique offers a ceramic mug featuring a ghost design with a pink bow and hearts. This glossy drinkware includes a comfortable c-handle.
-  Updated: 2026-12-01T03:41:17Z
+  Updated: 2026-12-16T18:55:53Z
   Vendor: Printify
   Product Type: Mug
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0727/2713/4305/files/1227507946812041783_2048.jpg?v=1793052454
   Price: $15.00 USD
 - [Spooky Cute Black Cat Tote Bag](https://tmgqsj-t8.myshopify.com/products/cute-halloween-ghost-pumpkin-black-cat-tote-bag): This cute black cat tote bag features a ghost, pumpkins, and bats for fall festivals, trick-or-treating, and errands.
-  Updated: 2026-12-08T15:33:08Z
+  Updated: 2026-12-16T18:55:53Z
   Vendor: Printify
   Product Type: Bags
   Availability: Available
@@ -1109,14 +1087,14 @@
     Image: https://cdn.shopify.com/s/files/1/0727/2713/4305/files/17766310044191436146_2048.jpg?v=1793055069
     Price: $21.00 USD
 - [October Harvest Plush Blanket](https://tmgqsj-t8.myshopify.com/products/october-harvest-pumpkin-leaves-velveteen-plush-blanket): October harvest velveteen plush blanket features autumn pumpkins and leaves on soft medium heavy fabric for cozy seasonal home decor.
-  Updated: 2026-12-01T03:36:42Z
+  Updated: 2026-12-16T18:55:54Z
   Vendor: Printify
   Product Type: All Over Prints
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0727/2713/4305/files/4976616865202672510_2048.jpg?v=1793059606
   Price: $34.85 USD
 - [Pumpkin Spice Velveteen Blanket Medium Heavy Fabric](https://tmgqsj-t8.myshopify.com/products/cozy-fall-pumpkin-spice-velveteen-plush-blanket): Pumpkin spice velveteen plush blanket delivers warmth via medium-heavy fabric featuring autumn leaves, coffee cups, and pumpkins for fall.
-  Updated: 2026-12-01T03:42:20Z
+  Updated: 2026-12-16T18:55:54Z
   Vendor: Printify
   Product Type: All Over Prints
   Availability: Available
@@ -1134,7 +1112,7 @@
     Image: https://cdn.shopify.com/s/files/1/0727/2713/4305/files/3049706821274691941_2048.jpg?v=1793059746
     Price: $40.00 USD
 - [Autumn Pumpkin Spice Velveteen Blanket](https://tmgqsj-t8.myshopify.com/products/autumn-pumpkin-spice-velveteen-plush-blanket): Krystals Boutique brings autumn pumpkin spice velveteen plush blanket features botanical details and bows for seasonal home decor warmth.
-  Updated: 2026-12-08T03:32:04Z
+  Updated: 2026-12-16T18:55:54Z
   Vendor: Printify
   Product Type: All Over Prints
   Availability: Available
@@ -1152,7 +1130,7 @@
     Image: https://cdn.shopify.com/s/files/1/0727/2713/4305/files/13836748481961058291_2048.jpg?v=1793061579
     Price: $40.00 USD
 - [Merry Bright Velveteen Plush Blanket](https://tmgqsj-t8.myshopify.com/products/merry-bright-christmas-velveteen-plush-blanket): Merry Bright velveteen plush blanket brings holiday cheer featuring gingerbread people and candy canes on soft blue fabric for winter warmth.
-  Updated: 2026-12-01T03:36:21Z
+  Updated: 2026-12-16T18:55:55Z
   Vendor: Printify
   Product Type: All Over Prints
   Availability: Available
@@ -1170,7 +1148,7 @@
     Image: https://cdn.shopify.com/s/files/1/0727/2713/4305/files/14543017781714346281_2048.jpg?v=1793067283
     Price: $40.00 USD
 - [Christmas Reindeer Velveteen Plush Blanket Krystals](https://tmgqsj-t8.myshopify.com/products/christmas-reindeer-and-santa-velveteen-plush-blanket): KrystalaEURs Boutique offers a Christmas reindeer velveteen plush blanket featuring holiday designs and double stitched seams for winter warmth.
-  Updated: 2026-12-01T04:30:51Z
+  Updated: 2026-12-16T18:55:55Z
   Vendor: Printify
   Product Type: All Over Prints
   Availability: Available
@@ -1188,7 +1166,7 @@
     Image: https://cdn.shopify.com/s/files/1/0727/2713/4305/files/9785985550010980146_2048.jpg?v=1793067394
     Price: $40.00 USD
 - [Christmas Gingerbread Plush Blanket | Krystal's Boutique](https://tmgqsj-t8.myshopify.com/products/christmas-gingerbread-velveteen-plush-blanket): Cozy up with this Christmas gingerbread plush blanket, featuring festive holiday treats on a cream background. A sweet accent for winter nights.
-  Updated: 2026-12-03T04:36:08Z
+  Updated: 2026-12-16T18:55:55Z
   Vendor: Printify
   Product Type: All Over Prints
   Availability: Available
@@ -1206,7 +1184,7 @@
     Image: https://cdn.shopify.com/s/files/1/0727/2713/4305/files/17422081301001862847_2048.jpg?v=1793067510
     Price: $40.00 USD
 - [Sunrise Wildflower Meadow Plush Blanket](https://tmgqsj-t8.myshopify.com/products/sunrise-wildflower-meadow-velveteen-plush-blanket): Sunrise wildflower meadow velveteen plush blanket brings botanical warmth home with a vibrant floral print and extra soft medium heavy fabric.
-  Updated: 2026-12-01T03:30:24Z
+  Updated: 2026-12-16T18:55:55Z
   Vendor: Printify
   Product Type: All Over Prints
   Availability: Available
@@ -1224,7 +1202,7 @@
     Image: https://cdn.shopify.com/s/files/1/0727/2713/4305/files/5781706260204147366_2048.jpg?v=1793067626
     Price: $40.00 USD
 - [Cozy Coffee Velveteen Plush Blanket](https://tmgqsj-t8.myshopify.com/products/cozy-coffee-and-hot-cocoa-velveteen-plush-blanket): Krystals Boutique offers a velveteen plush blanket featuring coffee illustrations and a medium heavy feel for home comfort.
-  Updated: 2026-12-01T03:42:01Z
+  Updated: 2026-12-16T18:55:56Z
   Vendor: Printify
   Product Type: All Over Prints
   Availability: Available
@@ -1242,7 +1220,7 @@
     Image: https://cdn.shopify.com/s/files/1/0727/2713/4305/files/4190460199179228819_2048.jpg?v=1793296866
     Price: $40.00 USD
 - [Autumn Tree Velveteen Plush Blanket](https://tmgqsj-t8.myshopify.com/products/autumn-tree-velveteen-plush-blanket): This autumn tree velveteen plush blanket brings woodland warmth indoors with a vibrant forest print, soft texture, and medium-heavy feel.
-  Updated: 2026-12-01T03:45:42Z
+  Updated: 2026-12-16T18:55:56Z
   Vendor: Printify
   Product Type: All Over Prints
   Availability: Available
@@ -1260,7 +1238,7 @@
     Image: https://cdn.shopify.com/s/files/1/0727/2713/4305/files/9092651201543987426_2048.jpg?v=1793296701
     Price: $40.00 USD
 - [Autumn Harvest Pumpkin Plush Blanket | Krystal's Boutique](https://tmgqsj-t8.myshopify.com/products/autumn-harvest-pumpkin-checkered-velveteen-plush-blanket): Bring fall charm home with this pumpkin checkered plush blanket, featuring cozy autumn colors and seasonal details. Perfect for chilly fall evenings.
-  Updated: 2026-12-03T04:49:04Z
+  Updated: 2026-12-16T18:55:56Z
   Vendor: Printify
   Product Type: All Over Prints
   Availability: Available
@@ -1278,7 +1256,7 @@
     Image: https://cdn.shopify.com/s/files/1/0727/2713/4305/files/3625794743856529632_2048.jpg?v=1793068566
     Price: $40.00 USD
 - [Velveteen Plush Blanket – Autumn Halloween Cats and Pumpkins](https://tmgqsj-t8.myshopify.com/products/velveteen-plush-blanket-adorable-autumn-halloween-cats-with-pumpkins): This velveteen plush blanket features cats in costumes, pumpkins, and leaves on medium-heavy fabric for autumn warmth and Halloween comfort.
-  Updated: 2026-12-01T03:29:10Z
+  Updated: 2026-12-16T18:55:57Z
   Vendor: Printify
   Product Type: All Over Prints
   Availability: Available
@@ -1296,7 +1274,7 @@
     Image: https://cdn.shopify.com/s/files/1/0727/2713/4305/files/velveteen-plush-blanket-halloween-cats-pumpkins.jpg?v=1794497969
     Price: $40.00 USD
 - [Fall Harvest Pumpkin Blanket | Plush Rustic Football Design](https://tmgqsj-t8.myshopify.com/products/fall-harvest-pumpkin-football-velveteen-plush-blanket): Velveteen plush blanket with pumpkins, footballs, cowboy boots, and autumn accents in a soft rustic pattern, with a warm harvest feeling for cozy evenings.
-  Updated: 2026-12-08T03:31:22Z
+  Updated: 2026-12-16T18:55:57Z
   Vendor: Printify
   Product Type: All Over Prints
   Availability: Available
@@ -1314,7 +1292,7 @@
     Image: https://cdn.shopify.com/s/files/1/0727/2713/4305/files/fall-harvest-pumpkin-velveteen-blanket-pumpkin-football-print.jpg?v=1794496332
     Price: $40.00 USD
 - [Autumn Fall Leaves Blanket - Velveteen Plush for Cozy Evenings](https://tmgqsj-t8.myshopify.com/products/autumn-fall-leaves-velveteen-plush-blanket): Velveteen plush blanket with a richly layered pattern of fallen maple leaves in amber, rust, gold, and woodland brown.
-  Updated: 2026-12-08T03:31:20Z
+  Updated: 2026-12-16T18:55:57Z
   Vendor: Printify
   Product Type: All Over Prints
   Availability: Available
@@ -1332,7 +1310,7 @@
     Image: https://cdn.shopify.com/s/files/1/0727/2713/4305/files/autumn-fall-leaves-velveteen-plush-blanket-autumn-print.jpg?v=1793856795
     Price: $40.00 USD
 - [Pink Halloween Ghosts and Pumpkins Blanket | Krystal's Boutique](https://tmgqsj-t8.myshopify.com/products/pink-halloween-ghosts-and-pumpkins-velveteen-plush-blanket): Add a cozy touch to spooky season with this pink Halloween ghosts and pumpkins plush blanket. A cute, festive accent for relaxing or decorating.
-  Updated: 2026-12-03T05:17:30Z
+  Updated: 2026-12-16T18:55:57Z
   Vendor: Printify
   Product Type: All Over Prints
   Availability: Available
@@ -1350,7 +1328,7 @@
     Image: https://cdn.shopify.com/s/files/1/0727/2713/4305/files/pink-halloween-ghosts-pink-pumpkins-bow-blanket.jpg?v=1793982305
     Price: $40.00 USD
 - [Plush Teddy Bear Pumpkin Fall | Soft Autumn Print Blanket](https://tmgqsj-t8.myshopify.com/products/plush-teddy-bear-pumpkin-fall-baby-blanket): Plush Teddy Bear Pumpkin Fall blanket features a cuddling teddy bear, pumpkin, stars, and bows on a blush background with soft, medium-heavy fabric.
-  Updated: 2026-12-01T03:33:38Z
+  Updated: 2026-12-16T18:55:58Z
   Vendor: Printify
   Product Type: All Over Prints
   Availability: Available
@@ -1368,7 +1346,7 @@
     Image: https://cdn.shopify.com/s/files/1/0727/2713/4305/files/plush-teddy-bear-pumpkin-fall-blanket-autumn-leaves-bows.jpg?v=1794325563
     Price: $51.20 USD
 - [Autumn Forest Path – Velveteen Plush Blanket for Fall Décor](https://tmgqsj-t8.myshopify.com/products/autumn-forest-path-velveteen-plush-blanket): Bring the quiet beauty of an autumn Forest Path indoors with this plush blanket, featuring a winding forest path beneath fiery red, orange, and golden leaves
-  Updated: 2026-12-01T03:45:12Z
+  Updated: 2026-12-16T18:55:58Z
   Vendor: Printify
   Product Type: All Over Prints
   Availability: Available
@@ -1386,7 +1364,7 @@
     Image: https://cdn.shopify.com/s/files/1/0727/2713/4305/files/autumn-forest-path-velveteen-plush-blanket.jpg?v=1794326661
     Price: $40.00 USD
 - [Autumn Pumpkin & Sunflower Blanket | Plush Harvest Print](https://tmgqsj-t8.myshopify.com/products/autumn-pumpkin-sunflower-velveteen-plush-blanket): Bring autumn Pumpkin & Sunflower harvest indoors with this velveteen plush blanket, featuring cheerful pumpkins, golden blooms, and deep navy foliage in a cozy
-  Updated: 2026-12-01T03:46:01Z
+  Updated: 2026-12-16T18:55:58Z
   Vendor: Printify
   Product Type: All Over Prints
   Availability: Available
@@ -1404,7 +1382,7 @@
     Image: https://cdn.shopify.com/s/files/1/0727/2713/4305/files/autumn-pumpkin-sunflower-plaid-harvest-blanket.jpg?v=1794327326
     Price: $40.00 USD
 - [Autumn Leaves Velveteen Plush Blanket - Soft Fall Leaf Print](https://tmgqsj-t8.myshopify.com/products/autumn-leaves-velveteen-plush-blanket): Velveteen plush blanket in 100% polyester with a richly detailed collage of amber, crimson, plum, and russet leaves.
-  Updated: 2026-12-08T03:31:20Z
+  Updated: 2026-12-16T18:55:59Z
   Vendor: Printify
   Product Type: All Over Prints
   Availability: Available
@@ -1422,7 +1400,7 @@
     Image: https://cdn.shopify.com/s/files/1/0727/2713/4305/files/autumn-leaves-velveteen-plush-blanket-colorful-foliage-print.jpg?v=1794331168
     Price: $40.00 USD
 - [Cozy Autumn Forest – Velveteen Plush Blanket Reading Nook](https://tmgqsj-t8.myshopify.com/products/cozy-autumn-forest-reading-nook-velveteen-plush-blanket): With this Cozy Autumn Forest blanket you can settle into a quiet autumn evening, featuring a glowing woodland path framed by russet leaves, lantern light
-  Updated: 2026-12-01T03:42:00Z
+  Updated: 2026-12-16T18:55:59Z
   Vendor: Printify
   Product Type: All Over Prints
   Availability: Available
@@ -1440,7 +1418,7 @@
     Image: https://cdn.shopify.com/s/files/1/0727/2713/4305/files/cozy-autumn-forest-reading-nook-plush-blanket.jpg?v=1794331561
     Price: $40.00 USD
 - [First Grade Friend T-Shirt – Camo Graphic First-Day School Tee](https://tmgqsj-t8.myshopify.com/products/first-grade-friend-t-shirt): Wear the First Grade Friend T-Shirt for school drop-off, class parties, and milestone photos. It features a camo-inspired graphic  on lightweight cotton.
-  Updated: 2026-12-01T15:29:22Z
+  Updated: 2026-12-16T18:55:59Z
   Vendor: Printify
   Product Type: T-Shirt
   Availability: Available
@@ -1642,14 +1620,14 @@
     Image: https://cdn.shopify.com/s/files/1/0727/2713/4305/files/first-grade-friend-t-shirt-white-camo-graphic.jpg?v=1793856092
     Price: $24.06 USD
 - [Baby Swaddle Blanket with pastel gingerbread](https://tmgqsj-t8.myshopify.com/products/baby-swaddle-blanket-pastel-gingerbread-christmas-candy-pattern): This baby swaddle blanket features a pastel gingerbread Christmas candy pattern on soft jersey polyester fabric for cozy winter naps.
-  Updated: 2026-12-01T03:47:06Z
+  Updated: 2026-12-16T18:56:00Z
   Vendor: Printify
   Product Type: Home Decor
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0727/2713/4305/files/baby-swaddle-blanket-pastel-gingerbread-christmas-candy-pattern.jpg?v=1794329617
   Price: $29.00 USD
 - [Mommy’s Little Reindeer Toddler Long Sleeve Tee for Christmas](https://tmgqsj-t8.myshopify.com/products/mommys-little-reindeer-toddler-long-sleeve-tee): Sweet little layer for the tiniest member of your holiday herd. This long sleeve tee features the heartfelt “Mommy’s Little Reindeer” design.
-  Updated: 2026-12-01T15:25:59Z
+  Updated: 2026-12-16T18:56:00Z
   Vendor: Printify
   Product Type: Kids clothes
   Availability: Available
@@ -1703,7 +1681,7 @@
     Image: https://cdn.shopify.com/s/files/1/0727/2713/4305/files/mommy-s-little-reindeer-toddler-long-sleeve-tee.jpg?v=1794330612
     Price: $30.57 USD
 - [Grinch-themed Long Sleeve Tee - Christmas Mischief Classic Fit](https://tmgqsj-t8.myshopify.com/products/grinch-themed-mode-activated-christmas-long-sleeve-tee): Playful Grinch-themed Long Sleeve Tee in 100% cotton with the colorful front design “Grinch Mode Activated”. It has a substantial cotton feel and a classic fit.
-  Updated: 2026-12-01T15:25:58Z
+  Updated: 2026-12-16T18:56:00Z
   Vendor: Printify
   Product Type: Long-sleeve
   Availability: Available
@@ -1857,7 +1835,7 @@
     Image: https://cdn.shopify.com/s/files/1/0727/2713/4305/files/grinch-themed-long-sleeve-tee-black-christmas-graphic-1.jpg?v=1794328556
     Price: $20.00 USD
 - [Christmas Tree & Candy Cane Sherpa Fleece Blanket.](https://tmgqsj-t8.myshopify.com/products/christmas-tree-candy-cane-sherpa-fleece-blanket): Christmas Tree & Candy Cane Sherpa Fleece Blanket will bring cheer to cozy winter evenings with this Sherpa Fleece Blanket
-  Updated: 2026-12-01T04:30:51Z
+  Updated: 2026-12-16T18:56:01Z
   Vendor: Printify
   Product Type: Home Decor
   Availability: Available
@@ -1875,7 +1853,7 @@
     Image: https://cdn.shopify.com/s/files/1/0727/2713/4305/files/christmas-tree-candy-cane-sherpa-fleece-blanket-holiday-print-1.jpg?v=1794326076
     Price: $60.00 USD
 - [Candy Cane Christmas Tree Plush Blanket for Cozy Holiday Nights](https://tmgqsj-t8.myshopify.com/products/candy-cane-christmas-tree-velveteen-plush-blanket): Velveteen plush blanket with a cheerful holiday pattern of candy canes, peppermint swirls, and a decorated Christmas tree.
-  Updated: 2026-12-08T03:31:23Z
+  Updated: 2026-12-16T18:56:01Z
   Vendor: Printify
   Product Type: All Over Prints
   Availability: Available
@@ -1893,14 +1871,14 @@
     Image: https://cdn.shopify.com/s/files/1/0727/2713/4305/files/candy-cane-christmas-tree-throw-blanket-peppermint-print.jpg?v=1793741774
     Price: $40.00 USD
 - [Pumpkin Harvest 16oz – Sipper Glass with Cheerful Pumpkin Design](https://tmgqsj-t8.myshopify.com/products/pumpkin-harvest-16oz-sipper-glass): Pumpkin Harvest 16oz Sipper Glass features cheerful pumpkins in warm orange and soft peach tones, bringing the feeling of a crisp harvest
-  Updated: 2026-12-01T03:37:04Z
+  Updated: 2026-12-16T18:56:01Z
   Vendor: Printify
   Product Type: Mug
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0727/2713/4305/files/pumpkin-harvest-16oz-sipper-glass-bamboo-lid-straw.jpg?v=1794324770
   Price: $28.43 USD
 - [Sherpa Fleece Blanket – Red Construction Trucks for Kids](https://tmgqsj-t8.myshopify.com/products/sherpa-fleece-blanket-red-construction-trucks-holiday-blanket-for-kids): Red Sherpa fleece blanket in 100% polyester with fire trucks, dump trucks, hard hats, and construction details.
-  Updated: 2026-12-08T03:31:23Z
+  Updated: 2026-12-16T18:56:01Z
   Vendor: Printify
   Product Type: Home Decor
   Availability: Available
@@ -1918,21 +1896,21 @@
     Image: https://cdn.shopify.com/s/files/1/0727/2713/4305/files/sherpa-fleece-blanket-red-holiday-construction-trucks-2.jpg?v=1794301020
     Price: $60.00 USD
 - [Festive Christmas Bow | 16 oz Holiday Sipper Glass](https://tmgqsj-t8.myshopify.com/products/festive-christmas-bow-gift-sipper-glass): Clear glass sipper with delicate seasonal details and a cheerful red bow. This mug is 16oz for your favorite festive drink.
-  Updated: 2026-12-01T03:39:21Z
+  Updated: 2026-12-16T18:56:02Z
   Vendor: Printify
   Product Type: Mug
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0727/2713/4305/files/festive-christmas-bow-glass-sipper-bamboo-lid.jpg?v=1794300768
   Price: $28.43 USD
 - [Halloween Ghosts & Candy – 16oz Sipper Glass with Lid and Straw](https://tmgqsj-t8.myshopify.com/products/halloween-ghosts-candy-16oz-sipper-glass): Halloween Ghosts & Candy 16oz Sipper Glass features playful printed icons on clear tempered glass, with an optional bamboo lid and Tritan straw. Hand wash only.
-  Updated: 2026-12-01T03:39:40Z
+  Updated: 2026-12-16T18:56:02Z
   Vendor: Printify
   Product Type: Mug
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0727/2713/4305/files/halloween-ghosts-candy-clear-glass-sipper-bamboo-lid.jpg?v=1793854896
   Price: $28.43 USD
 - [Construction Trucks Velveteen Plush Blanket | Colorful Truck Print](https://tmgqsj-t8.myshopify.com/products/construction-trucks-velveteen-plush-blanket): Velveteen plush throw blanket with a colorful, one-sided truck print, with a medium-heavy fabric and an extra-soft feel for relaxed reading and story time.
-  Updated: 2026-12-08T03:31:26Z
+  Updated: 2026-12-16T18:56:02Z
   Vendor: Printify
   Product Type: All Over Prints
   Availability: Available
@@ -1950,7 +1928,7 @@
     Image: https://cdn.shopify.com/s/files/1/0727/2713/4305/files/construction-trucks-velveteen-plush-blanket-red-dump-trucks.jpg?v=1793726633
     Price: $40.00 USD
 - [Thanksgiving Turkey Hoodie | Cozy Oh Snap Holiday Design](https://tmgqsj-t8.myshopify.com/products/oh-snap-thanksgiving-turkey-hoodie): Celebrate the season in a Thanksgiving Turkey Hoodie with three cheerful turkeys and a playful “OH SNAP!” design, a kangaroo pocket, and adjustable drawcord.
-  Updated: 2026-12-01T15:29:27Z
+  Updated: 2026-12-16T18:56:03Z
   Vendor: Printify
   Product Type: Hoodie
   Availability: Available
@@ -2032,7 +2010,7 @@
     Image: https://cdn.shopify.com/s/files/1/0727/2713/4305/files/thanksgiving-turkey-hoodie-black-oh-snap-three-turkeys-2.jpg?v=1793672347
     Price: $42.77 USD
 - [Thanksgiving Sweatshirt Classic Crewneck](https://tmgqsj-t8.myshopify.com/products/thankful-for-my-little-turkeys-thanksgiving-sweatshirt): Krystal's Boutique offers a thanksgiving sweatshirt featuring a large center chest design, a classic crewneck, and embroidery accents.
-  Updated: 2026-12-01T15:29:25Z
+  Updated: 2026-12-16T18:56:03Z
   Vendor: Printify
   Product Type: Sweatshirt
   Availability: Available
@@ -2154,7 +2132,7 @@
     Image: https://cdn.shopify.com/s/files/1/0727/2713/4305/files/12009177053343296574_2048.jpg?v=1793287401
     Price: $36.72 USD
 - [Thanksgiving Football Long Sleeve Tee Krystal](https://tmgqsj-t8.myshopify.com/products/touchdowns-turkey-oh-my-thanksgiving-football-long-sleeve-tee): This thanksgiving football long sleeve tee features a playful design with autumn tones for game day and holiday dinner traditions.
-  Updated: 2026-12-01T15:30:02Z
+  Updated: 2026-12-16T18:56:03Z
   Vendor: Printify
   Product Type: Long-sleeve
   Availability: Available
@@ -2360,7 +2338,7 @@
     Image: https://cdn.shopify.com/s/files/1/0727/2713/4305/files/9034209345242695520_2048.jpg?v=1793139710
     Price: $20.00 USD
 - [Forever Thankful Grateful Blessed Shirt | Krystal's Boutique](https://tmgqsj-t8.myshopify.com/products/forever-thankful-grateful-blessed-long-sleeve-tee): Celebrate gratitude with this Forever Thankful Grateful Blessed long sleeve shirt. A meaningful faith-inspired tee for Thanksgiving, fall gatherings, and everyday wear.
-  Updated: 2026-12-03T05:25:14Z
+  Updated: 2026-12-16T18:56:04Z
   Vendor: Printify
   Product Type: Long-sleeve
   Availability: Available
@@ -2558,7 +2536,7 @@
     Image: https://cdn.shopify.com/s/files/1/0727/2713/4305/files/2870650585699799192_2048.jpg?v=1793140146
     Price: $20.00 USD
 - [My 1st Thanksgiving Infant Bodysuit Krystal's Boutique](https://tmgqsj-t8.myshopify.com/products/my-1st-thanksgiving-infant-long-sleeve-bodysuit): Baby will celebrate a 1st thanksgiving infant holiday in this long-sleeve cotton bodysuit featuring soft ribbed binding and a three-snap closure.
-  Updated: 2026-12-01T03:31:40Z
+  Updated: 2026-12-16T18:56:04Z
   Vendor: Printify
   Product Type: Kids clothes
   Availability: Available
@@ -2628,7 +2606,7 @@
     Image: https://cdn.shopify.com/s/files/1/0727/2713/4305/files/18414926859807676681_2048.jpg?v=1793209169
     Price: $27.63 USD
 - [Little Turkey Toddler Long Sleeve Tee Low Heat](https://tmgqsj-t8.myshopify.com/products/little-turkey-toddler-long-sleeve-tee): Toddlers wear this cotton turkey toddler long sleeve tee for Thanksgiving festivities featuring autumn colors and festive turkey details.
-  Updated: 2026-12-01T03:31:43Z
+  Updated: 2026-12-16T18:56:04Z
   Vendor: Printify
   Product Type: Kids clothes
   Availability: Available
@@ -2650,7 +2628,7 @@
     Image: https://cdn.shopify.com/s/files/1/0727/2713/4305/files/5108401180048581870_2048.jpg?v=1793141124
     Price: $25.00 USD
 - [Turkey Toddler Long Sleeve Tee Thanksgiving Shirt](https://tmgqsj-t8.myshopify.com/products/too-cute-to-gobble-turkey-thanksgiving-toddler-long-sleeve-tee): Krystal's Boutique offers a toddler unisex fit long sleeve tee featuring a pilgrim turkey graphic for Thanksgiving celebrations.
-  Updated: 2026-12-01T15:30:00Z
+  Updated: 2026-12-16T18:56:05Z
   Vendor: Printify
   Product Type: Kids clothes
   Availability: Available
@@ -2768,154 +2746,154 @@
     Image: https://cdn.shopify.com/s/files/1/0727/2713/4305/files/9708591414633689884_2048.jpg?v=1793141284
     Price: $20.00 USD
 - [Autumn Harvest 20oz Tumbler Fall Leaves Drinkware](https://tmgqsj-t8.myshopify.com/products/20oz-pumpkin-harvest-tumbler-autumn-fall-leaves-design): This 20oz tumbler from Krystal's Boutique features an autumn harvest design with fall leaves for seasonal daily routines.
-  Updated: 2026-12-01T04:34:26Z
+  Updated: 2026-12-16T18:56:05Z
   Vendor: Printify
   Product Type: Mug
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0727/2713/4305/files/fall-three-views-f1ad0da6-49b4-429d-b970-cd31b7433b8b.png?v=1794081972
   Price: $29.00 USD
 - [Cute Highland Cow on Pumpkin 20oz Tumbler Full Color Print](https://tmgqsj-t8.myshopify.com/products/20oz-cute-highland-cow-on-pumpkin-tumbler): This 20oz tumbler features a cute highland cow design with a full-color print and includes a lid for daily coffee use.
-  Updated: 2026-12-01T04:36:11Z
+  Updated: 2026-12-16T18:56:05Z
   Vendor: Printify
   Product Type: Mug
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0727/2713/4305/files/fall-three-views-d3507778-176f-4b82-97ce-14478cb2b77f.png?v=1794081972
   Price: $29.00 USD
 - [Autumn Pumpkin 20oz Tumbler for Fall Mornings](https://tmgqsj-t8.myshopify.com/products/20oz-autumn-pumpkin-tumbler): Krystal's Boutique offers a 20oz tumbler featuring stainless steel construction for fall mornings with warm autumn pumpkin tones.
-  Updated: 2026-12-01T04:36:12Z
+  Updated: 2026-12-16T18:56:05Z
   Vendor: Printify
   Product Type: Mug
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0727/2713/4305/files/fall-three-views-d65772e8-72b9-4624-9a3f-e76032828139.png?v=1794081972
   Price: $29.00 USD
 - [Pink Floral 20oz Tumbler with Lid](https://tmgqsj-t8.myshopify.com/products/20oz-pink-floral-tumbler-with-lid): This 20oz pink floral tumbler features a wraparound design in warm tones, a lid, and a capacity for daily beverages.
-  Updated: 2026-12-01T03:28:34Z
+  Updated: 2026-12-16T18:56:06Z
   Vendor: Printify
   Product Type: Mug
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0727/2713/4305/files/fall-three-views-789df9ba-a939-4df2-ac0f-f90a0f7ce4d3.png?v=1794081948
   Price: $29.00 USD
 - [Stainless Steel 20oz Gobble Tumbler](https://tmgqsj-t8.myshopify.com/products/20oz-monogram-letter-pattern-tumbler): Krystal's Boutique offers a 20oz gobble tumbler featuring stainless steel construction and modern lettering.
-  Updated: 2026-11-16T15:41:16Z
+  Updated: 2026-12-16T18:56:06Z
   Vendor: Printify
   Product Type: Mug
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0727/2713/4305/files/fall-three-views-87368283-c08a-41d4-a4f5-69f746037387.png?v=1794081948
   Price: $29.00 USD
 - [Autumn Harvest 20oz Tumbler with Wraparound Design](https://tmgqsj-t8.myshopify.com/products/autumn-harvest-20oz-tumbler-pumpkin-leaves-pinecone-design): This autumn harvest 20oz tumbler features pumpkins and pinecones for hot drinks. Each 20oz tumbler includes a lid.
-  Updated: 2026-12-01T03:45:23Z
+  Updated: 2026-12-16T18:56:06Z
   Vendor: Printify
   Product Type: Mug
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0727/2713/4305/files/fall-three-views-03e17b44-008d-4b93-8d79-b8d7cefade56.png?v=1794081970
   Price: $29.00 USD
 - [Kawaii Autumn Chick 20oz Tumbler](https://tmgqsj-t8.myshopify.com/products/cute-kawaii-autumn-chick-20oz-tumbler): Krystal's Boutique offers a kawaii autumn chick 20oz tumbler featuring a lid, peachy tones, pumpkins, leaves, and sparkle for seasonal daily hydration.
-  Updated: 2026-12-01T03:43:22Z
+  Updated: 2026-12-16T18:56:07Z
   Vendor: Printify
   Product Type: Mug
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0727/2713/4305/files/fall-three-views-1b0c6e53-59bd-4f91-a828-cc6a5cd05014.png?v=1794081948
   Price: $29.00 USD
 - [Turkey Pumpkin Harvest 20oz Stainless Steel Tumbler](https://tmgqsj-t8.myshopify.com/products/20oz-thanksgiving-turkey-tumbler-with-pumpkin-harvest-design): This 20oz tumbler features a pilgrim turkey and pumpkin harvest design, bringing autumn color to coffee.
-  Updated: 2026-12-01T03:44:21Z
+  Updated: 2026-12-16T18:56:07Z
   Vendor: Printify
   Product Type: Mug
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0727/2713/4305/files/fall-three-views-ea714710-ac71-44fe-9df6-58600781ff4b.png?v=1794081948
   Price: $29.00 USD
 - [Pumpkin Harvest Stainless Steel 20oz Tumbler](https://tmgqsj-t8.myshopify.com/products/20oz-fall-pumpkin-harvest-tumbler): This pumpkin harvest 20oz tumbler features a full-color print with autumn leaves. Enjoy your beverage in this stainless steel drinkware.
-  Updated: 2026-12-01T04:32:21Z
+  Updated: 2026-12-16T18:56:07Z
   Vendor: Printify
   Product Type: Mug
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0727/2713/4305/files/fall-three-views-6dae316e-92b9-48a2-8ba2-e0b2071cec76.png?v=1794081945
   Price: $29.00 USD
 - [20oz Autumn Leaves Vacuum Insulation Tumbler](https://tmgqsj-t8.myshopify.com/products/20oz-autumn-leaves-and-pumpkin-tumbler): Krystals Boutique offers a 20oz autumn leaves tumbler featuring vacuum insulation and a stainless steel body for hot or cold drinks.
-  Updated: 2026-12-01T04:35:52Z
+  Updated: 2026-12-16T18:56:07Z
   Vendor: Printify
   Product Type: Mug
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0727/2713/4305/files/fall-three-views-145a2e9b-6f18-47c8-a34d-2e6051d68439.png?v=1794081945
   Price: $29.00 USD
 - [Cute Fall Turkey 20oz Tumbler](https://tmgqsj-t8.myshopify.com/products/20oz-cute-thanksgiving-turkey-and-fall-leaves-tumbler): This 20oz tumbler features an autumn design with woodland creatures. The drinkware holds liquids and includes a lid for daily use.
-  Updated: 2026-12-01T04:32:21Z
+  Updated: 2026-12-16T18:56:08Z
   Vendor: Printify
   Product Type: Mug
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0727/2713/4305/files/fall-three-views-41b233ed-5047-41f3-842c-2c786e419959.png?v=1794081944
   Price: $29.00 USD
 - [Autumn Leaves 20oz Turkey Tumbler](https://tmgqsj-t8.myshopify.com/products/20oz-thanksgiving-turkey-and-autumn-leaves-tumbler): Krystals Boutique offers a 20oz tumbler featuring autumn leaves, a turkey, pumpkins, and a lid for harvest season beverages.
-  Updated: 2026-12-01T03:44:01Z
+  Updated: 2026-12-16T18:56:08Z
   Vendor: Printify
   Product Type: Mug
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0727/2713/4305/files/fall-three-views-09c448a2-a48a-4d1b-9a54-8bf490e72915.png?v=1794081943
   Price: $29.00 USD
 - [Cozy Autumn Cafe 20oz Tumbler Pumpkin Spice Cup](https://tmgqsj-t8.myshopify.com/products/20oz-cozy-fall-pumpkin-spice-tumbler): Pumpkin spice 20oz tumbler brings cozy autumn warmth with cinnamon swirls and maple leaves. Includes lid for seasonal drinks.
-  Updated: 2026-12-01T04:35:09Z
+  Updated: 2026-12-16T18:56:08Z
   Vendor: Printify
   Product Type: Mug
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0727/2713/4305/files/fall-three-views-f77bc2f4-89bb-44ef-88e9-ae7b9db4012f.png?v=1794081944
   Price: $29.00 USD
 - [20oz Stainless Steel Autumn Leaves Tumbler](https://tmgqsj-t8.myshopify.com/products/20oz-autumn-leaves-and-pumpkin-tumbler-1): This 20oz tumbler features a stainless steel body with autumn leaves artwork, keeping hot coffee or cold drinks insulated for travel.
-  Updated: 2026-12-01T04:34:50Z
+  Updated: 2026-12-16T18:56:09Z
   Vendor: Printify
   Product Type: Mug
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0727/2713/4305/files/fall-three-views-d8fc35fa-da60-4fc4-bbca-fc3478090f35.png?v=1794081944
   Price: $29.00 USD
 - [Fall Pumpkin and Leaves 20oz Tumbler](https://tmgqsj-t8.myshopify.com/products/20oz-fall-pumpkin-and-leaves-tumbler): This 20oz fall pumpkin tumbler includes a lid and features an autumn design with pumpkins and leaves for hot or cold drinks.
-  Updated: 2026-12-01T04:33:05Z
+  Updated: 2026-12-16T18:56:09Z
   Vendor: Printify
   Product Type: Mug
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0727/2713/4305/files/fall-three-views-b6ca44e4-d30a-49b3-99bb-c91d17116ab2.png?v=1794081944
   Price: $29.00 USD
 - [Harvest Sunflowers 20oz Tumbler Autumn Drinkware](https://tmgqsj-t8.myshopify.com/products/20oz-fall-pumpkin-harvest-tumbler-with-sunflowers-and-autumn-leaves): Krystals Boutique offers a 20oz tumbler featuring pumpkins, sunflowers, and autumn leaves with a lid for daily coffee.
-  Updated: 2026-12-01T04:32:45Z
+  Updated: 2026-12-16T18:56:09Z
   Vendor: Printify
   Product Type: Mug
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0727/2713/4305/files/autumn-main-41120907886689-nov01.png?v=1793550418
   Price: $29.00 USD
 - [Fall Retro Truck 20oz Tumbler Drinkware](https://tmgqsj-t8.myshopify.com/products/20oz-tumbler-with-retro-truck-and-pumpkin-fall-pattern): Krystals Boutique offers a 20oz tumbler featuring a retro truck and pumpkin fall pattern with a lid for autumn coffee.
-  Updated: 2026-12-01T03:44:22Z
+  Updated: 2026-12-16T18:56:09Z
   Vendor: Printify
   Product Type: Mug
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0727/2713/4305/files/fall-three-views-5e9b33b1-1402-4bc4-abab-067515a82aec.png?v=1794081944
   Price: $29.00 USD
 - [Cozy Autumn Desserts 20oz Tumbler](https://tmgqsj-t8.myshopify.com/products/20oz-cozy-autumn-desserts-tumbler): This 20oz tumbler features a cozy autumn desserts pattern against a chocolate brown background, including a lid for coffee runs and desk days.
-  Updated: 2026-12-01T04:23:21Z
+  Updated: 2026-12-16T18:56:10Z
   Vendor: Printify
   Product Type: Mug
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0727/2713/4305/files/fall-three-views-53cb9f80-5d6c-4c30-bbd9-32374022d237.png?v=1794081944
   Price: $29.00 USD
 - [Autumn 20oz Tumbler Fall Football Drinkware](https://tmgqsj-t8.myshopify.com/products/20oz-fall-football-tumbler-autumn-sports-drinkware): Krystals Boutique offers a 20oz fall football tumbler featuring a lid, sports design, autumn leaves, and game day spirit for drinks.
-  Updated: 2026-12-01T04:34:25Z
+  Updated: 2026-12-16T18:56:10Z
   Vendor: Printify
   Product Type: Mug
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0727/2713/4305/files/fall-three-views-56181baa-0aa9-45b6-b721-1967e744a53e.png?v=1794081940
   Price: $29.00 USD
 - [Autumn Rainbow 20oz Tumbler](https://tmgqsj-t8.myshopify.com/products/20oz-autumn-rainbow-pumpkin-tumbler): This 20oz autumn rainbow pumpkin tumbler features a lid and a harvest design for daily coffee and travel.
-  Updated: 2026-12-01T04:35:52Z
+  Updated: 2026-12-16T18:56:10Z
   Vendor: Printify
   Product Type: Mug
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0727/2713/4305/files/fall-three-views-ac9de183-346d-4d10-be3e-1bd7e5940026.png?v=1794081940
   Price: $29.00 USD
 - [Soft Blue Pumpkin Leaf 20oz Tumbler](https://tmgqsj-t8.myshopify.com/products/20oz-blue-pumpkin-botanical-leaf-tumbler): This 20oz tumbler features a soft blue pumpkin design with botanical leaves, a lid, and a wraparound pattern for daily drinks.
-  Updated: 2026-12-01T04:34:50Z
+  Updated: 2026-12-16T18:56:11Z
   Vendor: Printify
   Product Type: Mug
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0727/2713/4305/files/fall-three-views-6b5de695-7b5b-48b3-b291-6966a081eeaf.png?v=1794081939
   Price: $29.00 USD
 - [Baby 1st Christmas Bodysuit Classic Fit](https://tmgqsj-t8.myshopify.com/products/my-1st-christmas-infant-long-sleeve-bodysuit): Krystals Boutique offers this 1st christmas infant long sleeve bodysuit featuring santa print soft fabric three snap closure and classic fit.
-  Updated: 2026-12-01T03:31:41Z
+  Updated: 2026-12-16T18:56:11Z
   Vendor: Printify
   Product Type: Kids clothes
   Availability: Available
@@ -2989,149 +2967,155 @@
 ## Collections
 
 - [Fleece Blankets](https://tmgqsj-t8.myshopify.com/collections/fleece-blankets-soft-cozy-warm-designs): Explore Fleece Blankets featuring a variety of different style designs. Find soft, cozy, warm fleece blankets all in one spot and browse the collection's styles.
-  Updated: 2026-12-02T17:31:01Z
+  Updated: 2026-12-16T18:55:48Z
   Total Products: 6
 - [Fall and Thanksgiving Tumblers](https://tmgqsj-t8.myshopify.com/collections/fall-and-thanksgiving-tumblers): Shop Fall and Thanksgiving Tumblers featuring autumn designs for crisp mornings, and thankful moments. Find a favorite for yourself or share a little fall joy.
-  Updated: 2026-12-02T17:24:40Z
+  Updated: 2026-12-16T18:55:48Z
   Total Products: 29
 - [Kids and Baby clothing and apparel](https://tmgqsj-t8.myshopify.com/collections/kids-and-baby-clothing-and-apparel): Shop Kids and Baby clothing and apparel, featuring a collection for little ones. Browse the styles and options available for children and babies
-  Updated: 2026-12-02T17:20:56Z
+  Updated: 2026-12-16T18:55:48Z
   Total Products: 13
 - [Velveteen Plush Blankets](https://tmgqsj-t8.myshopify.com/collections/velveteen-plush-blankets): Find all your favorite Velveteen Plush Blankets in one place. Explore this collection of plush blankets and choose favorites from a dedicated selection made easy
-  Updated: 2026-12-02T17:32:02Z
+  Updated: 2026-12-16T18:55:48Z
   Total Products: 9
 - [Spiral notebooks](https://tmgqsj-t8.myshopify.com/collections/spiral-notebooks-and-journals): Explore spiral notebooks featuring a mixture of designs for all year round. Browse the collection to find varied designs gathered together for every season.
-  Updated: 2026-12-02T17:34:12Z
+  Updated: 2026-12-16T18:55:49Z
   Total Products: 16
 - [Autumn Arrivals](https://tmgqsj-t8.myshopify.com/collections/autumn-arrivals-cozy-seasonal-designs-fall-moments): Explore Autumn Arrivals for cozy seasonal designs inspired by golden leaves, pumpkin-patch days and relaxing evenings—find your new fall favorite today.
-  Updated: 2026-12-02T17:27:04Z
+  Updated: 2026-12-16T18:55:49Z
   Total Products: 9
 - [Spiral Journals for Writing, Gratitude & Memories](https://tmgqsj-t8.myshopify.com/collections/spiral-journals-variety-designed-all-seasons): Shop writing Spiral journals, gratitude journals, spiral notebooks, and holiday journals at Krystal's Boutique. Perfect for memories, and thoughtful gifts.
-  Updated: 2026-12-02T17:36:32Z
+  Updated: 2026-12-16T18:55:49Z
   Total Products: 2
 - [Fall and Thanksgiving Spiral Notebooks](https://tmgqsj-t8.myshopify.com/collections/fall-and-thanksgiving-spiral-notebooks-seasonal-notes): Fall and Thanksgiving spiral notebooks bring seasonal charm to gratitude lists, holiday plans, journal entries, and everyday notes.
-  Updated: 2026-12-02T17:29:52Z
+  Updated: 2026-12-16T18:55:49Z
   Total Products: 8
 - [Everyday Tumblers](https://tmgqsj-t8.myshopify.com/collections/everyday-tumblers): Explore Everyday Tumblers in different designs for any vibe you're feeling. Browse the collection to find a tumbler design that matches your mood and personal style.
-  Updated: 2026-12-10T15:47:01Z
+  Updated: 2026-12-16T18:55:49Z
   Total Products: 17
 - [Halloween Spiral Notebooks](https://tmgqsj-t8.myshopify.com/collections/halloween-spiral-notebooks): Explore Halloween Spiral Notebooks featuring all your favorite designs. Browse the collection to find notebooks with Halloween designs for your writing, notes, and everyday use.
-  Updated: 2026-12-02T17:28:16Z
+  Updated: 2026-12-16T18:55:49Z
   Total Products: 8
 - [Christmas apparel-holiday sweaters](https://tmgqsj-t8.myshopify.com/collections/christmas-arrivals-holiday-sweaters-festive-designs): Shop Christmas apparel at Krystal’s Boutique! Discover festive long sleeve shirts, cozy holiday hoodies, and Christmas sweatshirts for the season.
-  Updated: 2026-12-04T19:45:12Z
+  Updated: 2026-12-16T18:55:49Z
   Total Products: 26
 - [Christmas Notebooks](https://tmgqsj-t8.myshopify.com/collections/christmas-notebooks): Shop Christmas notebooks for holiday memories, gift lists, and cozy inspiration. Find festive stocking stuffers and thoughtful gifts at Krystal’s Boutique.
-  Updated: 2026-12-02T17:52:09Z
+  Updated: 2026-12-16T18:55:49Z
   Total Products: 16
 - [Christmas Tumblers](https://tmgqsj-t8.myshopify.com/collections/christmas-tumblers): Shop Christmas tumblers at Krystal’s Boutique for cozy holiday moments, thoughtful gifts, and festive cheer. Find a merry favorite for someone special or you.
-  Updated: 2026-12-02T18:05:22Z
+  Updated: 2026-12-16T18:55:49Z
   Total Products: 21
 - [All Products (AI Product Description-ChatGPT)](https://tmgqsj-t8.myshopify.com/collections/all-products-ai-product-description-chatgpt): Explore All Products (AI Product Description-ChatGPT) to create SEO-friendly product descriptions in bulk and boost your store's visibility with ease.
-  Updated: 2026-12-10T16:55:22Z
-  Total Products: 301
+  Updated: 2026-12-16T18:55:49Z
+  Total Products: 300
 - [Christmas Fleece Blankets](https://tmgqsj-t8.myshopify.com/collections/christmas-fleece-blankets): Bring home a little Christmas fleece blankets magic  from Krystal’s Boutique. From snowy scenes and cheerful snowmen to glowing fireplaces and classic holiday
-  Updated: 2026-12-06T21:20:58Z
+  Updated: 2026-12-16T18:55:49Z
   Total Products: 13
 - [Little Favorites](https://tmgqsj-t8.myshopify.com/collections/little-favorites): Explore Little Favorites, Browse the collection to discover items selected for this range and find the products that suit your preferences.
-  Updated: 2026-11-29T21:26:01Z
+  Updated: 2026-12-16T18:55:49Z
   Total Products: 4
 - [Valentine's Fleece Blankets](https://tmgqsj-t8.myshopify.com/collections/valentines-fleece-blankets): Wrap your favorite moments in a little love with Valentine’s fleece blankets from Krystal’s Boutique. This collection brings a cozy touch to movie nights, quiet mornings, and thoughtful Valentine’s Day gifting.Find a blanket for your sweetheart, a close friend, or yourself. Whether you’re planning a relaxed night in or adding a romantic accent to your favorite space, choose a Valentine’s-inspired design to enjoy well beyond February.
-  Updated: 2026-11-13T05:56:55Z
+  Updated: 2026-12-16T18:55:49Z
   Total Products: 0
 - [Valentine's Tumblers](https://tmgqsj-t8.myshopify.com/collections/valentines-day-tumblers): Shop Valentine's Day tumblers at Krystal's Boutique! Discover romantic heart designs and sweet drinkware, perfect for Valentine's Day gifts.
-  Updated: 2026-12-10T16:29:54Z
+  Updated: 2026-12-16T18:55:50Z
   Total Products: 6
 - [Valentine's Notebooks](https://tmgqsj-t8.myshopify.com/collections/valentines-notebooks): Shop Valentine's Day notebooks at Krystal's Boutique! Discover sweet heart designs and romantic journals perfect for writing, journaling, planning, and gifting.
-  Updated: 2026-12-10T16:47:31Z
+  Updated: 2026-12-16T18:55:50Z
   Total Products: 5
 - [Valentine's Apparel](https://tmgqsj-t8.myshopify.com/collections/valentines-apparel)
-  Updated: 2026-11-13T08:16:28Z
+  Updated: 2026-12-16T18:55:50Z
   Total Products: 0
 - [Notebooks](https://tmgqsj-t8.myshopify.com/collections/notebooks-all-seasons)
-  Updated: 2026-12-10T16:55:22Z
+  Updated: 2026-12-16T18:55:50Z
   Total Products: 61
 - [Tumblers](https://tmgqsj-t8.myshopify.com/collections/tumblers-all-seasons)
-  Updated: 2026-12-10T16:29:54Z
+  Updated: 2026-12-16T18:55:50Z
   Total Products: 84
 - [Hoodies](https://tmgqsj-t8.myshopify.com/collections/hoodies-all-seasons)
-  Updated: 2026-11-14T20:29:42Z
+  Updated: 2026-12-16T18:55:50Z
   Total Products: 7
 - [Blankets](https://tmgqsj-t8.myshopify.com/collections/blankets-all-seasons): Discover cozy blankets for every season at Krystal’s Boutique. Shop soft fleece blankets, scenic designs, seasonal prints, and thoughtful gifts.
-  Updated: 2026-12-06T21:21:34Z
+  Updated: 2026-12-16T18:55:50Z
   Total Products: 58
 - [Children’s](https://tmgqsj-t8.myshopify.com/collections/childrens-all-seasons)
-  Updated: 2026-12-03T17:14:22Z
-  Total Products: 18
+  Updated: 2026-12-16T18:55:50Z
+  Total Products: 17
 - [T-Shirts](https://tmgqsj-t8.myshopify.com/collections/t-shirts-all-seasons)
-  Updated: 2026-11-24T17:23:29Z
+  Updated: 2026-12-16T18:55:50Z
   Total Products: 38
 - [Christmas Plush Blankets](https://tmgqsj-t8.myshopify.com/collections/christmas-plush-blankets): Christmas Plush Blankets at Krystal’s Boutique Bring a little Christmas magic to your coziest moments! Our Christmas plush blankets add a festive touch to quiet evenings, holiday movie nights, and your favorite spot to curl up as the season settles in. Featuring cheerful holiday-inspired designs, these cozy blankets bring warmth and Christmas charm to your home. Whether you're relaxing on the couch, adding a festive accent to your bedroom, enjoying a chilly winter evening, or searching for a thoughtful holiday gift, you'll find a cozy favorite to make the season feel extra special. Our Christmas blankets make wonderful gifts for family, friends, and anyone who loves staying warm and celebrating the holidays in comfort. At Krystal’s Boutique, we're all about the little comforts that make the season special. Bring home a little holiday warmth, one cozy moment at a time!
-  Updated: 2026-12-02T17:22:02Z
+  Updated: 2026-12-16T18:55:50Z
   Total Products: 5
 - [Fall Plush Blankets](https://tmgqsj-t8.myshopify.com/collections/fall-plush-blankets): Fall Plush Blankets at Krystal’s Boutique Cooler days, a favorite warm drink, and a cozy place to unwind. Our Fall Plush Blankets collection brings the feeling of autumn home, adding a seasonal touch to slow mornings, movie nights, and afternoons spent with a good book. Discover cozy autumn plush blankets featuring seasonal designs inspired by the beauty of fall. Whether you're adding a warm accent to your sofa, making your bedroom feel extra inviting, or creating the perfect spot to relax, these fall blankets bring comfort and seasonal charm to your everyday moments. Looking for a thoughtful fall gift? A cozy plush blanket makes a lovely surprise for friends, family, or anyone who loves sweater weather and the little comforts of home. At Krystal’s Boutique, we celebrate the simple things that make everyday moments feel special. Find your new favorite and settle into the cozy side of autumn, one blanket at a time!
-  Updated: 2026-12-02T17:25:32Z
+  Updated: 2026-12-16T18:55:50Z
   Total Products: 16
 - [Christmas Favorites](https://tmgqsj-t8.myshopify.com/collections/christmas-favorites): Bring a little Christmas cheer to everyday moments with cozy blankets, a festive notebook, and a holiday tumbler. From snuggling up for a Christmas movie to jotting down holiday wishes or sipping your favorite drink, these seasonal favorites make thoughtful gifts and cheerful treats for yourself.
-  Updated: 2026-11-29T18:14:51Z
+  Updated: 2026-12-16T18:55:50Z
   Total Products: 4
 - [ Apparel](https://tmgqsj-t8.myshopify.com/collections/-apparel)
-  Updated: 2026-11-24T17:23:29Z
+  Updated: 2026-12-16T18:55:51Z
   Total Products: 29
 - [Christmas Gift Wrap](https://tmgqsj-t8.myshopify.com/collections/christmas-gift-wrap): Shop festive Christmas gift wrap and holiday wrapping paper at Krystal's Boutique. Make every present extra special with cheerful seasonal designs.
-  Updated: 2026-12-02T21:40:59Z
+  Updated: 2026-12-16T18:55:51Z
   Total Products: 8
 - [Wedding Gift Wrap](https://tmgqsj-t8.myshopify.com/collections/wedding-gift-wrap): Shop beautiful wedding wrapping paper for weddings, bridal showers, engagements, and anniversaries. Add a special touch to every gift at Krystal's Boutique.
-  Updated: 2026-12-03T17:52:19Z
+  Updated: 2026-12-16T18:55:51Z
   Total Products: 5
 - [Birthday Gift Wrap](https://tmgqsj-t8.myshopify.com/collections/birthday-gift-wrap): Shop fun birthday wrapping paper for kids, friends, and loved ones. Find cheerful gift wrap to make every birthday celebration extra special.
-  Updated: 2026-12-03T17:33:40Z
-  Total Products: 6
+  Updated: 2026-12-16T18:55:51Z
+  Total Products: 5
 - [New Baby Gift Wrap](https://tmgqsj-t8.myshopify.com/collections/new-baby-gift-wrap): Shop sweet new baby gift wrap for baby showers, newborn gifts, and welcoming a little one. Make every gift extra special at Krystal's Boutique.
-  Updated: 2026-12-03T17:14:22Z
+  Updated: 2026-12-16T18:55:51Z
   Total Products: 2
 - [Every Day Tote Bags](https://tmgqsj-t8.myshopify.com/collections/every-day-tote-bags): Shop everyday tote bags at Krystal’s Boutique! Discover stylish, practical tote bags with charming designs for carrying your essentials wherever you go.
-  Updated: 2026-12-06T21:19:42Z
+  Updated: 2026-12-16T18:55:51Z
   Total Products: 1
 - [Mugs For All Seasons](https://tmgqsj-t8.myshopify.com/collections/everyday-mugs): Shop mugs for all seasons at Krystal’s Boutique! Discover charming everyday and seasonal mug designs, perfect for your favorite drinks and thoughtful gifts. ❤️
-  Updated: 2026-12-06T20:43:03Z
+  Updated: 2026-12-16T18:55:51Z
   Total Products: 2
 - [Halloween Tote Bags](https://tmgqsj-t8.myshopify.com/collections/halloween-tote-bags): Shop Halloween tote bags at Krystal’s Boutique! Discover fun, spooky, and festive tote bag designs perfect for trick-or-treating and everyday use
-  Updated: 2026-12-06T20:21:44Z
+  Updated: 2026-12-16T18:55:51Z
   Total Products: 1
 - [Pillow Cases](https://tmgqsj-t8.myshopify.com/collections/pillow-cases): Shop pillowcases at Krystal’s Boutique! Discover charming designs and cozy pillow covers to add comfort, personality, and style to your bedroom. ❤️
-  Updated: 2026-12-06T20:44:32Z
+  Updated: 2026-12-16T18:55:51Z
   Total Products: 2
 - [Wedding Gifts](https://tmgqsj-t8.myshopify.com/collections/wedding-gifts): Discover wedding gifts and keepsakes at Krystal’s Boutique. Shop thoughtful mugs, phone cases, tote bags, and accessory bags to celebrate love and new beginnings.
-  Updated: 2026-12-06T20:53:11Z
+  Updated: 2026-12-16T18:55:51Z
   Total Products: 7
 - [Everyday Beach Towels](https://tmgqsj-t8.myshopify.com/collections/everyday-beach-towels): Shop everyday beach towels at Krystal’s Boutique! Discover fun, colorful designs perfect for beach days, poolside lounging, vacations, and sunny adventures. ☀️
-  Updated: 2026-12-06T21:10:42Z
+  Updated: 2026-12-16T18:55:51Z
   Total Products: 5
 - [Summer Phone Cases](https://tmgqsj-t8.myshopify.com/collections/summer-phone-cases): Shop summer phone cases at Krystal’s Boutique! Discover fun, colorful seasonal designs that add personality to your phone for sunny days and summer adventures. ❤️
-  Updated: 2026-12-06T21:17:43Z
+  Updated: 2026-12-16T18:55:51Z
   Total Products: 2
 - [Summer Tumblers](https://tmgqsj-t8.myshopify.com/collections/summer-tumblers): Shop summer tumblers at Krystal's Boutique! Discover colorful summer drinkware with fun seasonal designs, perfect for everyday use and gifting.
-  Updated: 2026-12-10T16:14:51Z
+  Updated: 2026-12-16T18:55:52Z
   Total Products: 5
 - [Summer Notebooks](https://tmgqsj-t8.myshopify.com/collections/summer-notebooks)
-  Updated: 2026-12-06T21:33:49Z
+  Updated: 2026-12-16T18:55:52Z
   Total Products: 0
 - [Easter & Spring Notebooks](https://tmgqsj-t8.myshopify.com/collections/easter-spring-notebooks): Shop Easter & Spring Notebooks at Krystal's Boutique! Discover cheerful seasonal designs, pretty florals, and charming notebooks for writing, planning, and gifting.
-  Updated: 2026-12-10T16:55:22Z
+  Updated: 2026-12-16T18:55:52Z
   Total Products: 3
 - [Easter/ Spring Tumblers](https://tmgqsj-t8.myshopify.com/collections/easter-spring-tumblers): Shop Easter and spring tumblers at Krystal's Boutique! Discover cheerful seasonal designs featuring spring colors, Easter favorites, and thoughtful gift ideas.
-  Updated: 2026-12-10T15:51:04Z
+  Updated: 2026-12-16T18:55:52Z
   Total Products: 4
 - [Easter/ Spring Fleece Blankets](https://tmgqsj-t8.myshopify.com/collections/easter-spring-fleece-blankets)
-  Updated: 2026-12-06T21:37:17Z
+  Updated: 2026-12-16T18:55:52Z
   Total Products: 0
 - [Spring Phone Cases](https://tmgqsj-t8.myshopify.com/collections/spring-phone-cases): Shop spring phone cases at Krystal's Boutique! Discover cheerful seasonal designs, fresh colors, floral patterns, and stylish phone accessories.
-  Updated: 2026-12-07T16:34:57Z
+  Updated: 2026-12-16T18:55:52Z
   Total Products: 1
 - [Everyday Phone Cases](https://tmgqsj-t8.myshopify.com/collections/everyday-phone-cases): Shop everyday phone cases at Krystal's Boutique. Find stylish designs that add personality to your phone and complement your everyday style.
-  Updated: 2026-12-08T16:44:17Z
+  Updated: 2026-12-16T18:55:52Z
   Total Products: 0
+- [Kids Gift Wrap](https://tmgqsj-t8.myshopify.com/collections/kids-gift-wrap): Shop kids gift wrapping paper at Krystal's Boutique! Discover fun, colorful designs for birthdays, holidays, and special celebrations.
+  Updated: 2026-12-16T18:55:52Z
+  Total Products: 0
+- [All Gift Wrap](https://tmgqsj-t8.myshopify.com/collections/all-gift-wrap): Wrapping paper for every occasion in one place: Christmas, weddings, birthdays, new babies and more. Find the perfect paper to make any gift feel special.
+  Updated: 2026-12-16T18:55:52Z
+  Total Products: 22
 
 ## Blogs
 
@@ -3175,6 +3159,15 @@
   - [Sustainable Touring Tips for Eco-friendly Celebrations](https://tmgqsj-t8.myshopify.com/blogs/news/sustainable-touring-tips-for-eco-friendly-celebrations): Sustainable Touring Tips for Eco-friendly Celebrations
     Updated: 2026-12-10T08:01:06Z
     Author: Krystal's Boutique
+  - [Frequently Asked Questions About Holiday Safety](https://tmgqsj-t8.myshopify.com/blogs/news/frequently-asked-questions-about-holiday-safety): Frequently Asked Questions About Holiday Safety
+    Updated: 2026-12-13T08:00:42Z
+    Author: Krystal's Boutique
+  - [Spotlight on Lesser-Known Holiday Destinations](https://tmgqsj-t8.myshopify.com/blogs/news/spotlight-on-lesser-known-holiday-destinations): Spotlight on Lesser-Known Holiday Destinations
+    Updated: 2026-12-15T08:02:17Z
+    Author: Krystal's Boutique
+  - [A Comparative Study of Holidays in Different Cultures](https://tmgqsj-t8.myshopify.com/blogs/news/a-comparative-study-of-holidays-in-different-cultures): A Comparative Study of Holidays in Different Cultures
+    Updated: 2026-12-17T08:01:19Z
+    Author: Krystal's Boutique
 
 ## Store Pages
 
@@ -3212,7 +3205,7 @@
 ## Policies
 
 - [Privacy Policy](https://tmgqsj-t8.myshopify.com/policies/privacy-policy)
-  Updated: 2026-12-09T18:41:54Z
+  Updated: 2026-12-15T20:00:18Z
 - [Shipping Policy](https://tmgqsj-t8.myshopify.com/policies/shipping-policy)
   Updated: 2026-11-02T04:44:02Z
 - [Refund Policy](https://tmgqsj-t8.myshopify.com/policies/refund-policy)
