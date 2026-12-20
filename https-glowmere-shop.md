@@ -6,12 +6,12 @@
 - Timezone: America/Los_Angeles
 - Created At: 2026-08-08T11:39:53Z
 - Contact Email: gilebrooks@gmail.com
-- Updated At: 2026-12-13T00:19:57.822Z
+- Updated At: 2026-12-20T00:22:38.739Z
 
 ## Products
 
 - [Sky Torchiere LED Floor Lamp - Adjustable Light | Glowmere](https://glowmere.shop/products/sky-torchiere-led-floor-lamp): Slim torchiere floor lamp with an adjustable head. Free shipping on every US order. Shop now at Glowmere.
-  Updated: 2026-10-25T23:09:03Z
+  Updated: 2026-12-17T02:31:42Z
   Vendor: Glowmere
   Product Type: Floor Lamps
   Availability: Available
@@ -49,7 +49,7 @@
     Image: https://cdn.shopify.com/s/files/1/0778/8799/6069/files/03_Sky_Pink.jpg?v=1792926539
     Price: $108.99 USD
 - [Libra Minimalist LED Table Lamp | Glowmere](https://glowmere.shop/products/libra-minimalist-led-table-lamp): Minimalist LED table lamp with adjustable brightness and warmth. Free shipping on every US order. Shop now at Glowmere.
-  Updated: 2026-10-25T23:09:07Z
+  Updated: 2026-12-17T02:31:42Z
   Vendor: Glowmere
   Product Type: Table Lamps
   Availability: Available
@@ -71,7 +71,7 @@
     Image: https://cdn.shopify.com/s/files/1/0778/8799/6069/files/Brightech_LibraTableLamp_Metal_SatinNickel3.jpg?v=1792926542
     Price: $108.99 USD
 - [Edison LED Plug In String Lights - Weatherproof | Glowmere](https://glowmere.shop/products/ambience-pro-edison-bulb-led-plug-in-string-lights): Edison bulb LED plug in string lights, 24 ft or 48 ft. Free shipping on every US order. Shop now at Glowmere.
-  Updated: 2026-10-25T23:09:08Z
+  Updated: 2026-12-17T02:31:43Z
   Vendor: Glowmere
   Product Type: String Lights
   Availability: Available
@@ -95,7 +95,7 @@
     Availability: Available
     Price: $63.99 USD
 - [Zeno Rechargeable Touch Dimming Portable Lamp | Glowmere](https://glowmere.shop/products/zeno-rechargeable-touch-dimming-portable-lamp): Cordless portable lamp with touch dimming and three color temperatures. Free shipping on every US order. Shop now at Glowmere.
-  Updated: 2026-10-25T23:09:11Z
+  Updated: 2026-12-17T02:31:43Z
   Vendor: Glowmere
   Product Type: Portable Lamps
   Availability: Available
@@ -109,14 +109,14 @@
     Image: https://cdn.shopify.com/s/files/1/0778/8799/6069/files/ZenoBlackPedestal.png?v=1792926546
     Price: $58.99 USD
 - [Addison Frosted Glass Mushroom Table Lamp | Glowmere](https://glowmere.shop/products/addison-frosted-glass-mushroom-table-lamp): Frosted glass mushroom table lamp with polished chrome base. Free shipping on every US order. Shop now at Glowmere.
-  Updated: 2026-10-25T23:09:15Z
+  Updated: 2026-12-17T02:31:43Z
   Vendor: Glowmere
   Product Type: Table Lamps
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0778/8799/6069/files/Brightech_AddisonTableLamp_Metal_Chrome.png?v=1792926550
   Price: $93.99 USD
 - [Montage Modern LED Floor Lamp | Glowmere](https://glowmere.shop/products/montage-modern-led-floor-lamp): Modern LED floor lamp with clean lines. Free shipping on every US order. Shop now at Glowmere.
-  Updated: 2026-10-25T23:09:16Z
+  Updated: 2026-12-17T02:31:43Z
   Vendor: Glowmere
   Product Type: Floor Lamps
   Availability: Available
@@ -142,7 +142,7 @@
     Image: https://cdn.shopify.com/s/files/1/0778/8799/6069/files/Brightech_Montage_Modern_Floor_Lamp_Metal_Cream_with_Gold.png?v=1792926552
     Price: $118.99 USD
 - [Sphere Two Globe Frosted Glass Floor Lamp | Glowmere](https://glowmere.shop/products/sphere-two-globe-frosted-glass-floor-lamp): Two light floor lamp with frosted glass globes. Free shipping on every US order. Shop now at Glowmere.
-  Updated: 2026-10-25T23:09:18Z
+  Updated: 2026-12-17T02:31:44Z
   Vendor: Glowmere
   Product Type: Floor Lamps
   Availability: Available
@@ -156,14 +156,14 @@
     Image: https://cdn.shopify.com/s/files/1/0778/8799/6069/files/01SphereBlackFL-SPHR-BLK.jpg?v=1792926554
     Price: $118.99 USD
 - [Luna Brass Globe LED Floor Lamp - Diffused Glow | Glowmere](https://glowmere.shop/products/luna-brass-globe-led-floor-lamp): Brass globe LED floor lamp with frosted glass shade. Free shipping on every US order. Shop now at Glowmere.
-  Updated: 2026-10-25T23:09:19Z
+  Updated: 2026-12-17T02:31:44Z
   Vendor: Glowmere
   Product Type: Floor Lamps
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0778/8799/6069/files/Luna-OFF2low20191126_DBaum_Brightech_7397.jpg?v=1792926556
   Price: $118.99 USD
 - [Leaf Reading LED Floor Lamp with Touch Dimmer | Glowmere](https://glowmere.shop/products/leaf-reading-led-floor-lamp-with-touch-dimmer): Leaf inspired LED reading floor lamp with touch dimmer. Free shipping on every US order. Shop now at Glowmere.
-  Updated: 2026-10-25T23:09:23Z
+  Updated: 2026-12-17T02:31:44Z
   Vendor: Glowmere
   Product Type: Floor Lamps
   Availability: Available
@@ -197,7 +197,7 @@
     Image: https://cdn.shopify.com/s/files/1/0778/8799/6069/files/Brightech_Leaf_Floor_Lamp_Metal_Red_3.jpg?v=1792926559
     Price: $108.99 USD
 - [Logan Marble Base Arc Floor Lamp with Footswitch | Glowmere](https://glowmere.shop/products/logan-marble-base-arc-floor-lamp-with-footswitch): Modern arc floor lamp with natural marble base and footswitch. Free shipping on every US order. Shop now at Glowmere.
-  Updated: 2026-10-25T23:09:27Z
+  Updated: 2026-12-17T02:31:45Z
   Vendor: Glowmere
   Product Type: Floor Lamps
   Availability: Available
@@ -215,7 +215,7 @@
     Image: https://cdn.shopify.com/s/files/1/0778/8799/6069/files/Logan_Pleated_Shade_Brass_web_OFF.jpg?v=1792926562
     Price: $198.99 USD
 - [Eden Wooden Tripod LED Floor Lamp | Glowmere](https://glowmere.shop/products/eden-wooden-tripod-led-floor-lamp): Wooden tripod LED floor lamp with neutral fabric shade. Free shipping on every US order. Shop now at Glowmere.
-  Updated: 2026-10-25T23:09:29Z
+  Updated: 2026-12-17T02:31:45Z
   Vendor: Glowmere
   Product Type: Floor Lamps
   Availability: Available
@@ -229,7 +229,7 @@
     Image: https://cdn.shopify.com/s/files/1/0778/8799/6069/files/01_Eden_Black.jpg?v=1792926564
     Price: $108.99 USD
 - [Saturn Three Ring Pedal Switch Floor Lamp | Glowmere](https://glowmere.shop/products/saturn-three-ring-pedal-switch-floor-lamp): Ring floor lamp with three detachable lights and pedal switch. Free shipping on every US order. Shop now at Glowmere.
-  Updated: 2026-10-25T23:09:30Z
+  Updated: 2026-12-17T02:31:45Z
   Vendor: Glowmere
   Product Type: Floor Lamps
   Availability: Available
@@ -247,7 +247,7 @@
     Image: https://cdn.shopify.com/s/files/1/0778/8799/6069/files/06SaturnSilverFL-SATRN-SVR.jpg?v=1792926567
     Price: $128.99 USD
 - [Elizabeth Brass Hanging Glass Shade Floor Lamp | Glowmere](https://glowmere.shop/products/elizabeth-brass-hanging-glass-shade-floor-lamp): Minimalist floor lamp with brass finish and hanging glass shade. Free shipping on every US order. Shop now at Glowmere.
-  Updated: 2026-10-25T23:09:34Z
+  Updated: 2026-12-17T02:31:46Z
   Vendor: Glowmere
   Product Type: Floor Lamps
   Availability: Available
@@ -261,14 +261,14 @@
     Image: https://cdn.shopify.com/s/files/1/0778/8799/6069/files/Brightech_ElizabethFloorLamp_Metal_Bronze.png?v=1792926569
     Price: $108.99 USD
 - [Luna Drop Marble Base Glass Globe Floor Lamp | Glowmere](https://glowmere.shop/products/luna-drop-marble-base-glass-globe-floor-lamp): Floor lamp with marble base, curved stem and glass globe. Free shipping on every US order. Shop now at Glowmere.
-  Updated: 2026-10-25T23:09:35Z
+  Updated: 2026-12-17T02:31:46Z
   Vendor: Glowmere
   Product Type: Floor Lamps
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0778/8799/6069/files/03_Luna_Drop_Brass_8723d270-dc56-4d6f-a5aa-a4907df377c4.jpg?v=1792926571
   Price: $138.99 USD
 - [Swoop Asymmetrical Pivoting Head Floor Lamp | Glowmere](https://glowmere.shop/products/swoop-asymmetrical-pivoting-head-floor-lamp): Asymmetrical floor lamp with pivoting head. Free shipping on every US order. Shop now at Glowmere.
-  Updated: 2026-10-25T23:09:38Z
+  Updated: 2026-12-17T02:31:46Z
   Vendor: Glowmere
   Product Type: Floor Lamps
   Availability: Available
@@ -282,7 +282,7 @@
     Image: https://cdn.shopify.com/s/files/1/0778/8799/6069/files/01_Swoop_Black_443e47ea-a22a-4bc3-a5f6-cc426e2a1704.jpg?v=1792926574
     Price: $118.99 USD
 - [Olivia Arc LED Floor Lamp with Marble Base | Glowmere](https://glowmere.shop/products/olivia-arc-led-floor-lamp-with-marble-base): LED arc floor lamp with marble base. Free shipping on every US order. Shop now at Glowmere.
-  Updated: 2026-10-25T23:09:41Z
+  Updated: 2026-12-17T02:31:47Z
   Vendor: Glowmere
   Product Type: Floor Lamps
   Availability: Available
@@ -299,7 +299,7 @@
     Availability: Available
     Price: $198.99 USD
 - [Jacob Mid Century Three Head Floor Lamp | Glowmere](https://glowmere.shop/products/jacob-mid-century-three-head-floor-lamp): Mid century floor lamp with three moveable heads. Free shipping on every US order. Shop now at Glowmere.
-  Updated: 2026-10-25T23:09:43Z
+  Updated: 2026-12-17T02:31:47Z
   Vendor: Glowmere
   Product Type: Floor Lamps
   Availability: Available
@@ -317,7 +317,7 @@
     Image: https://cdn.shopify.com/s/files/1/0778/8799/6069/files/03_Jacob_Nickel.jpg?v=1792926579
     Price: $108.99 USD
 - [Lark Arc Floor Lamp with Wicker Hanging Shade | Glowmere](https://glowmere.shop/products/lark-arc-floor-lamp-with-wicker-hanging-shade): Brass arc floor lamp with wicker hanging shade. Free shipping on every US order. Shop now at Glowmere.
-  Updated: 2026-10-25T23:09:46Z
+  Updated: 2026-12-17T02:31:47Z
   Vendor: Glowmere
   Product Type: Floor Lamps
   Availability: Available
@@ -331,7 +331,7 @@
     Image: https://cdn.shopify.com/s/files/1/0778/8799/6069/files/01_V1_1.png?v=1792926581
     Price: $138.99 USD
 - [3 Ring Arc LED Floor Lamp with Touch Dimmer | Glowmere](https://glowmere.shop/products/3-ring-arc-led-floor-lamp-with-touch-dimmer): Arc floor lamp with three hanging light rings. Free shipping on every US order. Shop now at Glowmere.
-  Updated: 2026-10-25T23:09:48Z
+  Updated: 2026-12-17T02:31:48Z
   Vendor: Glowmere
   Product Type: Floor Lamps
   Availability: Available
@@ -352,7 +352,7 @@
     Image: https://cdn.shopify.com/s/files/1/0778/8799/6069/files/Nova_Green_1.jpg?v=1792926584
     Price: $138.99 USD
 - [Mason Arc LED Floor Lamp with Double Linen Shade | Glowmere](https://glowmere.shop/products/mason-arc-led-floor-lamp-with-double-linen-shade): LED arc floor lamp with marble base and double linen shade. Free shipping on every US order. Shop now at Glowmere.
-  Updated: 2026-10-25T23:09:52Z
+  Updated: 2026-12-17T02:31:48Z
   Vendor: Glowmere
   Product Type: Floor Lamps
   Availability: Available
@@ -366,7 +366,7 @@
     Image: https://cdn.shopify.com/s/files/1/0778/8799/6069/files/Brightech_MasonFloorLamp_Metal_Silver.png?v=1792926588
     Price: $248.99 USD
 - [Trilage Three Light Adjustable Arm Floor Lamp | Glowmere](https://glowmere.shop/products/trilage-three-light-adjustable-arm-floor-lamp): Three light floor lamp with adjustable arms. Free shipping on every US order. Shop now at Glowmere.
-  Updated: 2026-10-25T23:09:54Z
+  Updated: 2026-12-17T02:31:48Z
   Vendor: Glowmere
   Product Type: Floor Lamps
   Availability: Available
@@ -383,7 +383,7 @@
     Availability: Available
     Price: $198.99 USD
 - [Gemini Touch Stem Floor Lamp - Tap to Switch | Glowmere](https://glowmere.shop/products/gemini-touch-stem-floor-lamp): Floor lamp with tap to switch stem and multiple light settings. Free shipping on every US order. Shop now at Glowmere.
-  Updated: 2026-10-25T23:09:56Z
+  Updated: 2026-12-17T02:31:49Z
   Vendor: Glowmere
   Product Type: Floor Lamps
   Availability: Available
@@ -397,7 +397,7 @@
     Image: https://cdn.shopify.com/s/files/1/0778/8799/6069/files/Brightech_Gemini_Floor_Lamp_Metal_Satin_Nickel3.jpg?v=1792926592
     Price: $118.99 USD
 - [Jaxon Crisscross Base Tripod LED Floor Lamp | Glowmere](https://glowmere.shop/products/jaxon-crisscross-base-tripod-led-floor-lamp): LED tripod floor lamp with crisscross metal base. Free shipping on every US order. Shop now at Glowmere.
-  Updated: 2026-10-25T23:09:59Z
+  Updated: 2026-12-17T02:31:49Z
   Vendor: Glowmere
   Product Type: Floor Lamps
   Availability: Available
@@ -415,14 +415,14 @@
     Image: https://cdn.shopify.com/s/files/1/0778/8799/6069/files/black-20191126_DBaum_Brightech_7417.jpg?v=1792926594
     Price: $108.99 USD
 - [Carter Walnut Finish Linen Shade Floor Lamp | Glowmere](https://glowmere.shop/products/carter-walnut-finish-linen-shade-floor-lamp): Floor lamp with walnut eucalyptus wood finish and linen shade. Free shipping on every US order. Shop now at Glowmere.
-  Updated: 2026-10-25T23:10:02Z
+  Updated: 2026-12-17T02:31:49Z
   Vendor: Glowmere
   Product Type: Floor Lamps
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0778/8799/6069/files/Brightech_CarterFloorLamp_Wood_Brown.png?v=1792926598
   Price: $128.99 USD
 - [Emma Wooden Tripod Floor Lamp with Linen Shade | Glowmere](https://glowmere.shop/products/emma-wooden-tripod-floor-lamp-with-linen-shade): Minimalist wooden tripod floor lamp with linen shade. Free shipping on every US order. Shop now at Glowmere.
-  Updated: 2026-10-25T23:10:04Z
+  Updated: 2026-12-17T02:31:50Z
   Vendor: Glowmere
   Product Type: Floor Lamps
   Availability: Available
@@ -436,7 +436,7 @@
     Image: https://cdn.shopify.com/s/files/1/0778/8799/6069/files/01_Emma_Walnut_Brown.jpg?v=1792926599
     Price: $128.99 USD
 - [Aria Tower Shelf Floor Lamp with Phone Charging | Glowmere](https://glowmere.shop/products/aria-tower-shelf-floor-lamp-with-phone-charging): Free standing floor lamp with shelves and phone charging. Free shipping on every US order. Shop now at Glowmere.
-  Updated: 2026-10-25T23:10:06Z
+  Updated: 2026-12-17T02:31:50Z
   Vendor: Glowmere
   Product Type: Floor Lamps
   Availability: Available
@@ -450,7 +450,7 @@
     Image: https://cdn.shopify.com/s/files/1/0778/8799/6069/files/Aria1.jpg?v=1792926602
     Price: $128.99 USD
 - [Regent Apothecary Gooseneck Floor Lamp | Glowmere](https://glowmere.shop/products/regent-apothecary-gooseneck-floor-lamp): Apothecary style floor lamp with flexible gooseneck. Free shipping on every US order. Shop now at Glowmere.
-  Updated: 2026-10-25T23:10:09Z
+  Updated: 2026-12-17T02:31:50Z
   Vendor: Glowmere
   Product Type: Floor Lamps
   Availability: Available
@@ -464,7 +464,7 @@
     Image: https://cdn.shopify.com/s/files/1/0778/8799/6069/files/01_Regent.jpg?v=1792926604
     Price: $78.99 USD
 - [Squiggle Curved Stem Floor Lamp | Glowmere](https://glowmere.shop/products/squiggle-curved-stem-floor-lamp-with-fabric-shade): Floor lamp with curvy stem and white fabric shade. Free shipping on every US order. Shop now at Glowmere.
-  Updated: 2026-10-25T23:10:11Z
+  Updated: 2026-12-17T02:31:50Z
   Vendor: Glowmere
   Product Type: Floor Lamps
   Availability: Available
@@ -478,7 +478,7 @@
     Image: https://cdn.shopify.com/s/files/1/0778/8799/6069/files/11_1.png?v=1792926608
     Price: $168.99 USD
 - [Libra Three Brightness LED Floor Lamp | Glowmere](https://glowmere.shop/products/libra-three-brightness-led-floor-lamp): LED floor lamp with three brightness settings. Free shipping on every US order. Shop now at Glowmere.
-  Updated: 2026-10-25T23:10:13Z
+  Updated: 2026-12-17T02:31:51Z
   Vendor: Glowmere
   Product Type: Floor Lamps
   Availability: Available
@@ -496,21 +496,21 @@
     Image: https://cdn.shopify.com/s/files/1/0778/8799/6069/files/Brightech_Libra_Floor_Lamp_Metal_Satin2.png?v=1792926609
     Price: $118.99 USD
 - [Nola Twisted Brass Three Globe Floor Lamp | Glowmere](https://glowmere.shop/products/nola-twisted-brass-three-globe-floor-lamp): Three light floor lamp with twisted brass stalk and globes. Free shipping on every US order. Shop now at Glowmere.
-  Updated: 2026-10-25T23:10:16Z
+  Updated: 2026-12-17T02:31:51Z
   Vendor: Glowmere
   Product Type: Floor Lamps
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0778/8799/6069/files/20221121_DBaum_Brightech_15755.jpg?v=1792926612
   Price: $128.99 USD
 - [Rowan Woven Shade Brass Pole Floor Lamp | Glowmere](https://glowmere.shop/products/rowan-woven-shade-brass-pole-floor-lamp): Floor lamp with woven thread shade and slim brass pole. Free shipping on every US order. Shop now at Glowmere.
-  Updated: 2026-10-25T23:10:18Z
+  Updated: 2026-12-17T02:31:51Z
   Vendor: Glowmere
   Product Type: Floor Lamps
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0778/8799/6069/files/20221121_DBaum_Brightech_15317.jpg?v=1792926614
   Price: $138.99 USD
 - [Tree Spotlight LED Floor Lamp with 3 Step Dimmer | Glowmere](https://glowmere.shop/products/tree-spotlight-led-floor-lamp-with-3-step-dimmer): LED floor lamp with 2,300 lumens and 3 step dimmer. Free shipping on every US order. Shop now at Glowmere.
-  Updated: 2026-10-25T23:10:21Z
+  Updated: 2026-12-17T02:31:52Z
   Vendor: Glowmere
   Product Type: Floor Lamps
   Availability: Available
@@ -540,7 +540,7 @@
     Image: https://cdn.shopify.com/s/files/1/0778/8799/6069/files/TreeNickelwebsitelightsoff.jpg?v=1792926617
     Price: $98.99 USD
 - [Levi Tripod Floor Lamp with Linen Drum Shade | Glowmere](https://glowmere.shop/products/levi-tripod-floor-lamp-with-linen-drum-shade): Black and gold tripod floor lamp with linen drum shade. Free shipping on every US order. Shop now at Glowmere.
-  Updated: 2026-10-25T23:10:25Z
+  Updated: 2026-12-17T02:31:52Z
   Vendor: Glowmere
   Product Type: Floor Lamps
   Availability: Available
@@ -554,7 +554,7 @@
     Image: https://cdn.shopify.com/s/files/1/0778/8799/6069/files/20200715_DBaum_Brightech9338.jpg?v=1792926621
     Price: $118.99 USD
 - [Oren Walnut Base Fabric Drum Shade Floor Lamp | Glowmere](https://glowmere.shop/products/oren-walnut-base-fabric-drum-shade-floor-lamp): Floor lamp with walnut base and fabric drum shade. Free shipping on every US order. Shop now at Glowmere.
-  Updated: 2026-10-25T23:10:27Z
+  Updated: 2026-12-17T02:31:52Z
   Vendor: Glowmere
   Product Type: Floor Lamps
   Availability: Available
@@ -568,42 +568,42 @@
     Image: https://cdn.shopify.com/s/files/1/0778/8799/6069/files/Brightech_Oren_Floor_Lamp_Wood_Pleated_1.jpg?v=1792926623
     Price: $138.99 USD
 - [Estelle Brass Pleated Cotton Shade Floor Lamp | Glowmere](https://glowmere.shop/products/estelle-brass-pleated-cotton-shade-floor-lamp): Floor lamp with weighted brass base and pleated cotton shade. Free shipping on every US order. Shop now at Glowmere.
-  Updated: 2026-10-25T23:10:30Z
+  Updated: 2026-12-17T02:31:53Z
   Vendor: Glowmere
   Product Type: Floor Lamps
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0778/8799/6069/files/Estelle_Brightech_Floor_Lamp.png?v=1792926625
   Price: $98.99 USD
 - [Saturn RGB Color Changing Three Ring Floor Lamp | Glowmere](https://glowmere.shop/products/saturn-rgb-color-changing-three-ring-floor-lamp): Floor lamp with three detachable rings and RGB color options. Free shipping on every US order. Shop now at Glowmere.
-  Updated: 2026-10-25T23:10:32Z
+  Updated: 2026-12-17T02:31:53Z
   Vendor: Glowmere
   Product Type: Floor Lamps
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0778/8799/6069/files/20221121_DBaum_Brightech_14929.jpg?v=1792926627
   Price: $138.99 USD
 - [3 Ring RGB Color Changing Arc Floor Lamp | Glowmere](https://glowmere.shop/products/3-ring-rgb-color-changing-arc-floor-lamp): Arc floor lamp with three rings and RGB color options. Free shipping on every US order. Shop now at Glowmere.
-  Updated: 2026-10-25T23:10:32Z
+  Updated: 2026-12-17T02:31:53Z
   Vendor: Glowmere
   Product Type: Floor Lamps
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0778/8799/6069/files/20221121_DBaum_Brightech_15864.jpg?v=1792926629
   Price: $148.99 USD
 - [Sienna Pleated Linen Empire Shade Floor Lamp | Glowmere](https://glowmere.shop/products/sienna-pleated-linen-empire-shade-floor-lamp): Floor lamp with pleated linen empire shade and brass stem. Free shipping on every US order. Shop now at Glowmere.
-  Updated: 2026-10-25T23:10:35Z
+  Updated: 2026-12-17T02:31:53Z
   Vendor: Glowmere
   Product Type: Floor Lamps
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0778/8799/6069/files/Brightech_SiennaFloorLamp_Metal_Brass.png?v=1792926631
   Price: $118.99 USD
 - [Athena Curved Stem Marble Base Floor Lamp | Glowmere](https://glowmere.shop/products/athena-curved-stem-marble-base-floor-lamp): Scandinavian floor lamp with curved stem and marble base. Free shipping on every US order. Shop now at Glowmere.
-  Updated: 2026-10-25T23:10:37Z
+  Updated: 2026-12-17T02:31:54Z
   Vendor: Glowmere
   Product Type: Floor Lamps
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0778/8799/6069/files/Brightech_AthenaFloorLamp_Metal_Brass.png?v=1792926633
   Price: $108.99 USD
 - [Ono Metal Floor Lamp with Color Changing Bulb | Glowmere](https://glowmere.shop/products/ono-metal-floor-lamp-with-color-changing-bulb): All metal floor lamp with color changing bulb. Free shipping on every US order. Shop now at Glowmere.
-  Updated: 2026-10-25T23:10:39Z
+  Updated: 2026-12-17T02:31:54Z
   Vendor: Glowmere
   Product Type: Floor Lamps
   Availability: Available
@@ -617,42 +617,42 @@
     Image: https://cdn.shopify.com/s/files/1/0778/8799/6069/files/b2fFRLGAZ6NaBVGTEl-OXZ.png?v=1792926634
     Price: $118.99 USD
 - [Lea Fluted Shade Floor Lamp | Glowmere](https://glowmere.shop/products/lea-fluted-shade-floor-lamp-with-color-changing-bulb): Floor lamp with bold fluted shade and color changing bulb. Free shipping on every US order. Shop now at Glowmere.
-  Updated: 2026-10-25T23:10:42Z
+  Updated: 2026-12-17T02:31:54Z
   Vendor: Glowmere
   Product Type: Floor Lamps
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0778/8799/6069/files/21_2d53061e-d2b0-4efd-9904-b21135d6e358.png?v=1792926637
   Price: $103.99 USD
 - [Leo Black Arc Floor Lamp with Marble Base | Glowmere](https://glowmere.shop/products/leo-black-arc-floor-lamp-with-marble-base): Black arc floor lamp with drum shade and marble base. Free shipping on every US order. Shop now at Glowmere.
-  Updated: 2026-10-25T23:10:41Z
+  Updated: 2026-12-17T02:31:55Z
   Vendor: Glowmere
   Product Type: Floor Lamps
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0778/8799/6069/files/03_Leo_Black.jpg?v=1792926637
   Price: $94.99 USD
 - [Ivo Six Shade Vintage Floor Lamp with Maple Stem | Glowmere](https://glowmere.shop/products/ivo-six-shade-vintage-floor-lamp-with-maple-stem): Vintage inspired floor lamp with six curved shades. Free shipping on every US order. Shop now at Glowmere.
-  Updated: 2026-10-25T23:10:43Z
+  Updated: 2026-12-17T02:31:55Z
   Vendor: Glowmere
   Product Type: Floor Lamps
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0778/8799/6069/files/Untitled_design_56.png?v=1792926639
   Price: $213.99 USD
 - [Linden Pharmacy Style Pivoting Shade Floor Lamp | Glowmere](https://glowmere.shop/products/linden-pharmacy-style-pivoting-shade-floor-lamp): Pharmacy style task floor lamp with pivoting shade. Free shipping on every US order. Shop now at Glowmere.
-  Updated: 2026-10-25T23:10:45Z
+  Updated: 2026-12-17T02:31:55Z
   Vendor: Glowmere
   Product Type: Floor Lamps
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0778/8799/6069/files/Brightech_LindenFloorLamp_Metal_Black13.png?v=1792926641
   Price: $108.99 USD
 - [Austin Vintage Black Floor Lamp | Glowmere](https://glowmere.shop/products/austin-vintage-black-floor-lamp-with-hanging-glass-shade): Vintage black floor lamp with hanging glass shade. Free shipping on every US order. Shop now at Glowmere.
-  Updated: 2026-10-25T23:10:45Z
+  Updated: 2026-12-17T02:31:56Z
   Vendor: Glowmere
   Product Type: Floor Lamps
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0778/8799/6069/files/03_Austin_Black.jpg?v=1792926641
   Price: $118.99 USD
 - [Avery Adjustable Height Reading Floor Lamp | Glowmere](https://glowmere.shop/products/avery-adjustable-height-reading-floor-lamp): Adjustable height reading floor lamp over a chair. Free shipping on every US order. Shop now at Glowmere.
-  Updated: 2026-10-25T23:10:49Z
+  Updated: 2026-12-17T02:31:56Z
   Vendor: Glowmere
   Product Type: Floor Lamps
   Availability: Available
@@ -666,21 +666,21 @@
     Image: https://cdn.shopify.com/s/files/1/0778/8799/6069/files/IMG004_Black_OFF_V2_1.jpg?v=1792926644
     Price: $109.99 USD
 - [Forge Tripod Floor Lamp | Glowmere](https://glowmere.shop/products/forge-tripod-floor-lamp-with-oversized-fabric-shade): Tripod floor lamp with oversized fabric shade. Free shipping on every US order. Shop now at Glowmere.
-  Updated: 2026-10-25T23:10:50Z
+  Updated: 2026-12-17T02:31:56Z
   Vendor: Glowmere
   Product Type: Floor Lamps
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0778/8799/6069/files/Brightech_ForgeFloorLamp_Metal_Black.png?v=1792926646
   Price: $98.99 USD
 - [Quinn Linen Shade Floor Lamp - Linen Shade | Glowmere](https://glowmere.shop/products/quinn-linen-shade-floor-lamp): Floor lamp with neutral linen shade. Free shipping on every US order. Shop now at Glowmere.
-  Updated: 2026-10-25T23:10:51Z
+  Updated: 2026-12-17T02:31:57Z
   Vendor: Glowmere
   Product Type: Floor Lamps
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0778/8799/6069/files/IMG002_OFF.jpg?v=1792926647
   Price: $119.99 USD
 - [Wyatt Adjustable Arm Drafting Style Floor Lamp | Glowmere](https://glowmere.shop/products/wyatt-adjustable-arm-drafting-style-floor-lamp): Drafting style floor lamp with adjustable arm and domed shade. Free shipping on every US order. Shop now at Glowmere.
-  Updated: 2026-10-25T23:10:55Z
+  Updated: 2026-12-17T02:31:57Z
   Vendor: Glowmere
   Product Type: Floor Lamps
   Availability: Available
@@ -694,21 +694,21 @@
     Image: https://cdn.shopify.com/s/files/1/0778/8799/6069/files/Brightech_WyattFloorLamp_Metal_Black2.png?v=1792926650
     Price: $78.99 USD
 - [Sophia Bronze Floor Lamp with Tan Lamp Shade | Glowmere](https://glowmere.shop/products/sophia-bronze-floor-lamp-with-tan-lamp-shade): Bronze floor lamp with tan lamp shade. Free shipping on every US order. Shop now at Glowmere.
-  Updated: 2026-10-25T23:10:56Z
+  Updated: 2026-12-17T02:31:57Z
   Vendor: Glowmere
   Product Type: Floor Lamps
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0778/8799/6069/files/Brightech_Sophia_Floor_Lamp_Metal_Bronze_3.png?v=1792926652
   Price: $88.99 USD
 - [Zion Brass Arc Floor Lamp with Double Drum Shade | Glowmere](https://glowmere.shop/products/zion-brass-arc-floor-lamp-with-double-drum-shade): Brass arc floor lamp with double drum shade and 800 lumen bulb. Free shipping on every US order. Shop now at Glowmere.
-  Updated: 2026-10-25T23:10:57Z
+  Updated: 2026-12-17T02:31:58Z
   Vendor: Glowmere
   Product Type: Floor Lamps
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0778/8799/6069/files/Brightech_ZionFloorLamp_Metal_Brass.png?v=1792926653
   Price: $118.99 USD
 - [Solar Edison String Lights - Solar Powered | Glowmere](https://glowmere.shop/products/ambience-pro-solar-non-hanging-edison-string-lights): Solar powered Edison bulb string lights for patios and outdoor spaces. Free shipping on every US order. Shop now at Glowmere.
-  Updated: 2026-10-25T23:10:57Z
+  Updated: 2026-12-17T02:31:58Z
   Vendor: Glowmere
   Product Type: String Lights
   Availability: Available
@@ -726,21 +726,21 @@
     Availability: Available
     Price: $58.99 USD
 - [Glow Solar Oversized Bulb String Lights | Glowmere](https://glowmere.shop/products/glow-solar-oversized-bulb-string-lights-with-brass): Solar string lights with oversized bulbs and brass detailing. Free shipping on every US order. Shop now at Glowmere.
-  Updated: 2026-10-25T23:11:00Z
+  Updated: 2026-12-17T02:31:58Z
   Vendor: Glowmere
   Product Type: String Lights
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0778/8799/6069/files/Copyof20200127_DBaum_Brightech_Editorial10035.jpg?v=1792926656
   Price: $78.99 USD
 - [Glow Heavy Duty LED Plug In String Lights | Glowmere](https://glowmere.shop/products/glow-heavy-duty-led-plug-in-string-lights): Heavy duty LED plug in string lights with brass color sockets. Free shipping on every US order. Shop now at Glowmere.
-  Updated: 2026-10-25T23:11:04Z
+  Updated: 2026-12-17T02:31:59Z
   Vendor: Glowmere
   Product Type: String Lights
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0778/8799/6069/files/Copyof20200127_DBaum_Brightech_Editorial10048.jpg?v=1792926659
   Price: $88.99 USD
 - [Ambience Pro Solar Hanging Edison String Lights | Glowmere](https://glowmere.shop/products/ambience-pro-solar-hanging-edison-string-lights): Solar hanging Edison string lights with dusk sensor. Free shipping on every US order. Shop now at Glowmere.
-  Updated: 2026-10-25T23:11:02Z
+  Updated: 2026-12-17T02:31:59Z
   Vendor: Glowmere
   Product Type: String Lights
   Availability: Available
@@ -758,14 +758,14 @@
     Availability: Available
     Price: $73.99 USD
 - [Solar LED Hanging String Lights | Glowmere](https://glowmere.shop/products/solar-led-hanging-string-lights-with-brass-sockets): 28 ft solar LED hanging string lights with 12 brass sockets. Free shipping on every US order. Shop now at Glowmere.
-  Updated: 2026-10-25T23:11:05Z
+  Updated: 2026-12-17T02:32:00Z
   Vendor: Glowmere
   Product Type: String Lights
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0778/8799/6069/files/Copyof20200127_DBaum_Brightech_Editorial10045.jpg?v=1792926660
   Price: $78.99 USD
 - [Incandescent Edison String Lights | Glowmere](https://glowmere.shop/products/ambience-incandescent-edison-plug-in-string-lights): Incandescent Edison plug in string lights in 24 ft or 48 ft. Free shipping on every US order. Shop now at Glowmere.
-  Updated: 2026-10-25T23:11:05Z
+  Updated: 2026-12-17T02:32:00Z
   Vendor: Glowmere
   Product Type: String Lights
   Availability: Available
@@ -777,21 +777,21 @@
     Availability: Available
     Price: $78.99 USD
 - [Glow Globe LED Plug In String Lights | Glowmere](https://glowmere.shop/products/glow-globe-led-plug-in-string-lights): LED globe plug in string lights with Edison style flair. Free shipping on every US order. Shop now at Glowmere.
-  Updated: 2026-10-25T23:11:09Z
+  Updated: 2026-12-17T02:32:00Z
   Vendor: Glowmere
   Product Type: String Lights
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0778/8799/6069/files/Copyof20200127_DBaum_Brightech_Editorial10038.jpg?v=1792926665
   Price: $58.99 USD
 - [Outdoor Dimmer for String Lights - 100 ft Range | Glowmere](https://glowmere.shop/products/outdoor-dimmer-for-string-lights): Outdoor dimmer for string lights with a 100 ft range. Free shipping on every US order. Shop now at Glowmere.
-  Updated: 2026-10-25T23:11:09Z
+  Updated: 2026-12-17T02:32:00Z
   Vendor: Glowmere
   Product Type: Lighting Accessories
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0778/8799/6069/files/Dimmer_Remote_1.jpg?v=1792926665
   Price: $43.99 USD
 - [Spiral Solar String Lights with Remote | Glowmere](https://glowmere.shop/products/spiral-solar-string-lights-with-remote): Spiral solar string lights with remote and 4W panel. Free shipping on every US order. Shop now at Glowmere.
-  Updated: 2026-10-25T23:11:10Z
+  Updated: 2026-12-17T02:32:01Z
   Vendor: Glowmere
   Product Type: String Lights
   Availability: Available
@@ -803,14 +803,14 @@
     Availability: Available
     Price: $88.99 USD
 - [Orb Spherical Plug In String Lights | Glowmere](https://glowmere.shop/products/orb-spherical-plug-in-string-lights): Spherical plug in string lights with durable orbs. Free shipping on every US order. Shop now at Glowmere.
-  Updated: 2026-10-25T23:11:12Z
+  Updated: 2026-12-17T02:32:01Z
   Vendor: Glowmere
   Product Type: String Lights
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0778/8799/6069/files/OrbOn_1.png?v=1792926668
   Price: $88.99 USD
 - [Ambience Pro 1W LED Edison Plug In String Lights | Glowmere](https://glowmere.shop/products/ambience-pro-1w-led-edison-plug-in-string-lights): 1W LED Edison plug in string lights in 24 ft or 48 ft. Free shipping on every US order. Shop now at Glowmere.
-  Updated: 2026-10-25T23:11:13Z
+  Updated: 2026-12-17T02:32:01Z
   Vendor: Glowmere
   Product Type: String Lights
   Availability: Available
@@ -822,7 +822,7 @@
     Availability: Available
     Price: $58.99 USD
 - [Soft White LED String Lights - Weatherproof | Glowmere](https://glowmere.shop/products/ambience-globe-soft-white-led-plug-in-string-lights): Soft white LED globe plug in string lights with white cable. Free shipping on every US order. Shop now at Glowmere.
-  Updated: 2026-10-25T23:11:16Z
+  Updated: 2026-12-17T02:32:02Z
   Vendor: Glowmere
   Product Type: String Lights
   Availability: Available
@@ -836,7 +836,7 @@
     Image: https://cdn.shopify.com/s/files/1/0778/8799/6069/files/Black_Untitled_design_62.jpg?v=1792926671
     Price: $38.99 USD
 - [Ambience Pro Solar Hanging String Lights | Glowmere](https://glowmere.shop/products/ambience-pro-solar-hanging-string-lights-with-remote): Solar hanging string lights with remote control. Free shipping on every US order. Shop now at Glowmere.
-  Updated: 2026-10-25T23:11:17Z
+  Updated: 2026-12-17T02:32:02Z
   Vendor: Glowmere
   Product Type: String Lights
   Availability: Available
@@ -848,7 +848,7 @@
     Availability: Available
     Price: $73.99 USD
 - [RGB Hybrid Plug In and Solar String Lights | Glowmere](https://glowmere.shop/products/rgb-hybrid-plug-in-and-solar-string-lights-with-remote): RGB hybrid string lights that run on solar or plug in power. Free shipping on every US order. Shop now at Glowmere.
-  Updated: 2026-10-25T23:11:19Z
+  Updated: 2026-12-17T02:32:02Z
   Vendor: Glowmere
   Product Type: String Lights
   Availability: Available
@@ -866,28 +866,28 @@
     Image: https://cdn.shopify.com/s/files/1/0778/8799/6069/files/Hybrid_RGB_String_Lights_7.png?v=1792926675
     Price: $113.99 USD
 - [Spiral Hanging Edison Plug In String Lights | Glowmere](https://glowmere.shop/products/spiral-hanging-edison-plug-in-string-lights): Spiral hanging Edison plug in string lights. Free shipping on every US order. Shop now at Glowmere.
-  Updated: 2026-10-25T23:11:21Z
+  Updated: 2026-12-17T02:32:03Z
   Vendor: Glowmere
   Product Type: String Lights
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0778/8799/6069/files/SpiralStringLightsOff_1.jpg?v=1792926676
   Price: $78.99 USD
 - [Elizabeth Brass USB Charging Table Lamp | Glowmere](https://glowmere.shop/products/elizabeth-brass-usb-charging-table-lamp-with-glass-shade): Brass table lamp with hanging glass shade and device charging. Free shipping on every US order. Shop now at Glowmere.
-  Updated: 2026-10-25T23:11:23Z
+  Updated: 2026-12-17T02:32:03Z
   Vendor: Glowmere
   Product Type: Table Lamps
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0778/8799/6069/files/02_Elizabeth_Brass_8e544967-0206-47b8-8202-0b431b7ba3fc.jpg?v=1792926679
   Price: $83.99 USD
 - [Brass Globe Table Lamp - Three Touch Dimmer | Glowmere](https://glowmere.shop/products/kai-brass-cylinder-frosted-glass-globe-table-lamp): Minimalist brass table lamp with frosted glass globe. Free shipping on every US order. Shop now at Glowmere.
-  Updated: 2026-10-25T23:11:24Z
+  Updated: 2026-12-17T02:32:03Z
   Vendor: Glowmere
   Product Type: Table Lamps
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0778/8799/6069/files/Brightech_KaiTableLamp_Metal_Brass.png?v=1792926680
   Price: $78.99 USD
 - [Serena Ceramic Globe Base Table Lamp | Glowmere](https://glowmere.shop/products/serena-ceramic-globe-base-table-lamp-with-pleated-shade): Table lamp with ceramic globe base and pleated A line shade. Free shipping on every US order. Shop now at Glowmere.
-  Updated: 2026-12-09T22:03:36Z
+  Updated: 2026-12-17T02:32:04Z
   Vendor: Glowmere
   Product Type: Table Lamps
   Availability: Available
@@ -909,7 +909,7 @@
     Image: https://cdn.shopify.com/s/files/1/0778/8799/6069/files/Brightech_Serena_Table_Lamp_Ceramic_Pink3.png?v=1792926683
     Price: $58.99 USD
 - [Aspen Marble Base USB Table Lamp | Glowmere](https://glowmere.shop/products/aspen-marble-base-usb-table-lamp-with-glass-globe): Marble base USB table lamp with glazed glass globe. Free shipping on every US order. Shop now at Glowmere.
-  Updated: 2026-10-25T23:11:29Z
+  Updated: 2026-12-17T02:32:04Z
   Vendor: Glowmere
   Product Type: Table Lamps
   Availability: Available
@@ -923,14 +923,14 @@
     Image: https://cdn.shopify.com/s/files/1/0778/8799/6069/files/Copyof20210804_dbaum_brightech30326106.jpg?v=1792926684
     Price: $98.99 USD
 - [Mushroom Swirl Frosted Glass LED Table Lamp | Glowmere](https://glowmere.shop/products/mushroom-swirl-frosted-glass-led-table-lamp): Frosted glass LED table lamp with subtle swirls. Free shipping on every US order. Shop now at Glowmere.
-  Updated: 2026-10-25T23:11:34Z
+  Updated: 2026-12-17T02:32:04Z
   Vendor: Glowmere
   Product Type: Table Lamps
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0778/8799/6069/files/11Mushroom.png?v=1792926686
   Price: $98.99 USD
 - [Celia Rechargeable Mushroom Portable Table Lamp | Glowmere](https://glowmere.shop/products/celia-rechargeable-mushroom-portable-table-lamp): Rechargeable cordless mushroom lamp with up to 30 hours of battery. Free shipping on every US order. Shop now at Glowmere.
-  Updated: 2026-10-25T23:11:35Z
+  Updated: 2026-12-17T02:32:04Z
   Vendor: Glowmere
   Product Type: Portable Lamps
   Availability: Available
@@ -964,7 +964,7 @@
     Image: https://cdn.shopify.com/s/files/1/0778/8799/6069/files/Brightech_CeliaPortableLamp_BabyBlue2.png?v=1792926688
     Price: $69.99 USD
 - [Arden Marble USB Table Lamp with White Shade | Glowmere](https://glowmere.shop/products/arden-marble-usb-table-lamp-with-white-shade): White marble USB table lamp with brass details. Free shipping on every US order. Shop now at Glowmere.
-  Updated: 2026-10-25T23:11:36Z
+  Updated: 2026-12-17T02:32:05Z
   Vendor: Glowmere
   Product Type: Table Lamps
   Availability: Available
@@ -978,7 +978,7 @@
     Image: https://cdn.shopify.com/s/files/1/0778/8799/6069/files/01_Arden.jpg?v=1792926690
     Price: $98.99 USD
 - [Mila Marble Globe Table Lamp - Marble Globe | Glowmere](https://glowmere.shop/products/mila-marble-globe-table-lamp): Modern marble globe table lamp. Free shipping on every US order. Shop now at Glowmere.
-  Updated: 2026-10-25T23:11:37Z
+  Updated: 2026-12-17T02:32:05Z
   Vendor: Glowmere
   Product Type: Table Lamps
   Availability: Available
@@ -992,14 +992,14 @@
     Image: https://cdn.shopify.com/s/files/1/0778/8799/6069/files/17MilaBlack.png?v=1792926693
     Price: $78.99 USD
 - [Artemis Cream Ceramic USB C Table Lamp | Glowmere](https://glowmere.shop/products/artemis-cream-ceramic-usb-c-table-lamp): Cream ceramic table lamp with cotton shade and USB C port. Free shipping on every US order. Shop now at Glowmere.
-  Updated: 2026-10-25T23:11:38Z
+  Updated: 2026-12-17T02:32:05Z
   Vendor: Glowmere
   Product Type: Table Lamps
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0778/8799/6069/files/NOWINNEWCOLORS_1.png?v=1792926694
   Price: $108.99 USD
 - [Kai Minimalist Three Touch Dimmer Table Lamp | Glowmere](https://glowmere.shop/products/kai-minimalist-three-touch-dimmer-table-lamp): Minimalist bedside table lamp with three touch dimmer. Free shipping on every US order. Shop now at Glowmere.
-  Updated: 2026-10-25T23:11:40Z
+  Updated: 2026-12-17T02:32:06Z
   Vendor: Glowmere
   Product Type: Table Lamps
   Availability: Available
@@ -1017,7 +1017,7 @@
     Image: https://cdn.shopify.com/s/files/1/0778/8799/6069/files/Brightech_KaiTableLamp_Travertine_Cream.png?v=1792926696
     Price: $78.99 USD
 - [Squiggle Zig Zag Base Table Lamp | Glowmere](https://glowmere.shop/products/squiggle-zig-zag-base-table-lamp-with-fabric-shade): Table lamp with zig zag base and white fabric shade. Free shipping on every US order. Shop now at Glowmere.
-  Updated: 2026-10-25T23:11:42Z
+  Updated: 2026-12-17T02:32:06Z
   Vendor: Glowmere
   Product Type: Table Lamps
   Availability: Available
@@ -1031,7 +1031,7 @@
     Image: https://cdn.shopify.com/s/files/1/0778/8799/6069/files/SquiggleBlack_1.png?v=1792926697
     Price: $118.99 USD
 - [Circle Ringlet LED Nightstand Table Lamp | Glowmere](https://glowmere.shop/products/circle-ringlet-led-nightstand-table-lamp-with-usb-port): Ringlet LED nightstand lamp, 15 in tall, with built in USB port. Free shipping on every US order. Shop now at Glowmere.
-  Updated: 2026-10-25T23:11:46Z
+  Updated: 2026-12-17T02:32:06Z
   Vendor: Glowmere
   Product Type: Table Lamps
   Availability: Available
@@ -1049,7 +1049,7 @@
     Image: https://cdn.shopify.com/s/files/1/0778/8799/6069/files/Untitleddesign_82_66112656-742e-4fc5-9afa-da18700ad177.png?v=1792926700
     Price: $73.99 USD
 - [Mila Tall Marble Globe Table Lamp | Glowmere](https://glowmere.shop/products/mila-tall-marble-globe-table-lamp): Tall marble globe table lamp. Free shipping on every US order. Shop now at Glowmere.
-  Updated: 2026-10-25T23:11:46Z
+  Updated: 2026-12-17T02:32:07Z
   Vendor: Glowmere
   Product Type: Table Lamps
   Availability: Available
@@ -1071,7 +1071,7 @@
     Image: https://cdn.shopify.com/s/files/1/0778/8799/6069/files/Brightech_MilaTallTableLamp_Travertine.png?v=1792926702
     Price: $98.99 USD
 - [Venus Geometric Downlight Table Lamp | Glowmere](https://glowmere.shop/products/venus-geometric-downlight-table-lamp): Geometric table lamp that casts light downward. Free shipping on every US order. Shop now at Glowmere.
-  Updated: 2026-10-25T23:11:47Z
+  Updated: 2026-12-17T02:32:07Z
   Vendor: Glowmere
   Product Type: Table Lamps
   Availability: Available
@@ -1093,14 +1093,14 @@
     Image: https://cdn.shopify.com/s/files/1/0778/8799/6069/files/Brightech_VenusTableLamp_Metal_Chrome.png?v=1792926705
     Price: $98.99 USD
 - [2 Ring Integrated LED Table Lamp | Glowmere](https://glowmere.shop/products/2-ring-integrated-led-table-lamp-with-touch-dimmer): Integrated LED ring table lamp with touch dimmer. Free shipping on every US order. Shop now at Glowmere.
-  Updated: 2026-10-25T23:11:48Z
+  Updated: 2026-12-17T02:32:07Z
   Vendor: Glowmere
   Product Type: Table Lamps
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0778/8799/6069/files/20221121_DBaum_Brightech_15674.jpg?v=1792926704
   Price: $98.99 USD
 - [Ezra LED Desk Lamp with Wireless Charging | Glowmere](https://glowmere.shop/products/ezra-led-desk-lamp-with-wireless-charging): LED desk lamp with built in wireless charging station. Free shipping on every US order. Shop now at Glowmere.
-  Updated: 2026-10-25T23:11:53Z
+  Updated: 2026-12-17T02:32:08Z
   Vendor: Glowmere
   Product Type: Table Lamps
   Availability: Available
@@ -1121,42 +1121,42 @@
     Image: https://cdn.shopify.com/s/files/1/0778/8799/6069/files/Brightech_EzraTableLamp_Metal_SatinNickel4.jpg?v=1792926708
     Price: $88.99 USD
 - [Sphere Twin Globe Table Lamp with USB C Charging | Glowmere](https://glowmere.shop/products/sphere-twin-globe-table-lamp-with-usb-c-charging): Brass table lamp with twin frosted globes and USB C port. Free shipping on every US order. Shop now at Glowmere.
-  Updated: 2026-10-25T23:11:52Z
+  Updated: 2026-12-17T02:32:08Z
   Vendor: Glowmere
   Product Type: Table Lamps
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0778/8799/6069/files/20221121_DBaum_Brightech_15767.jpg?v=1792926708
   Price: $98.99 USD
 - [Bruce Cement Base Textured Glass Table Lamp | Glowmere](https://glowmere.shop/products/bruce-cement-base-textured-glass-table-lamp): Table lamp with heavy cement base and textured glass shade. Free shipping on every US order. Shop now at Glowmere.
-  Updated: 2026-10-25T23:11:54Z
+  Updated: 2026-12-17T02:32:08Z
   Vendor: Glowmere
   Product Type: Table Lamps
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0778/8799/6069/files/Bruce_Table_Lamp_Brightech.png?v=1792926709
   Price: $108.99 USD
 - [Nathaniel Cement Base Tower Table Lamp | Glowmere](https://glowmere.shop/products/nathaniel-cement-base-tower-table-lamp): Tower table lamp with cement base and simple lines. Free shipping on every US order. Shop now at Glowmere.
-  Updated: 2026-10-25T23:11:57Z
+  Updated: 2026-12-17T02:32:08Z
   Vendor: Glowmere
   Product Type: Table Lamps
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0778/8799/6069/files/Brightech_NathanielTableLamp_Cement_Beige.png?v=1792926713
   Price: $123.99 USD
 - [Enoki Rechargeable Cordless Portable Lamp | Glowmere](https://glowmere.shop/products/enoki-rechargeable-cordless-portable-lamp): Rechargeable cordless table lamp inspired by the enoki mushroom. Free shipping on every US order. Shop now at Glowmere.
-  Updated: 2026-10-25T23:11:58Z
+  Updated: 2026-12-17T02:32:09Z
   Vendor: Glowmere
   Product Type: Portable Lamps
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0778/8799/6069/files/Brightech_EnokiPortableLamp_Metal_Black.png?v=1792926714
   Price: $48.99 USD
 - [Becca Fluted Ceramic Base Table Lamp | Glowmere](https://glowmere.shop/products/becca-fluted-ceramic-base-table-lamp-with-cotton-shade): Fluted ceramic table lamp with textured cotton shade. Free shipping on every US order. Shop now at Glowmere.
-  Updated: 2026-10-25T23:12:00Z
+  Updated: 2026-12-17T02:32:09Z
   Vendor: Glowmere
   Product Type: Table Lamps
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0778/8799/6069/files/Brightech_BeccaTableLamp_Ceramic_Cream2.png?v=1792926716
   Price: $108.99 USD
 - [Leaf Swing Arm Table Lamp with Wireless Charger | Glowmere](https://glowmere.shop/products/leaf-swing-arm-table-lamp-with-wireless-charger): Miniature swing arm table lamp with wireless charger. Free shipping on every US order. Shop now at Glowmere.
-  Updated: 2026-10-25T23:12:02Z
+  Updated: 2026-12-17T02:32:09Z
   Vendor: Glowmere
   Product Type: Table Lamps
   Availability: Available
@@ -1174,14 +1174,14 @@
     Image: https://cdn.shopify.com/s/files/1/0778/8799/6069/files/Brightech_LeafTableLamp_Metal_Brass2.jpg?v=1792926717
     Price: $88.99 USD
 - [Carter Walnut Finish Side Table and Desk Lamp | Glowmere](https://glowmere.shop/products/carter-walnut-finish-side-table-and-desk-lamp): Side table and desk lamp with linen shade and walnut eucalyptus stem. Free shipping on every US order. Shop now at Glowmere.
-  Updated: 2026-10-25T23:12:05Z
+  Updated: 2026-12-17T02:32:10Z
   Vendor: Glowmere
   Product Type: Table Lamps
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0778/8799/6069/files/Brightech_CarterTableLamp_Wood_Brown2.png?v=1792926720
   Price: $78.99 USD
 - [Ren Rechargeable Touch Dimming Portable Lamp | Glowmere](https://glowmere.shop/products/ren-rechargeable-touch-dimming-portable-lamp): Rechargeable cordless lamp with up to 12 hours of battery. Free shipping on every US order. Shop now at Glowmere.
-  Updated: 2026-10-25T23:12:07Z
+  Updated: 2026-12-17T02:32:10Z
   Vendor: Glowmere
   Product Type: Portable Lamps
   Availability: Available
@@ -1199,7 +1199,7 @@
     Image: https://cdn.shopify.com/s/files/1/0778/8799/6069/files/28_32cd6a40-6775-4e13-9bbc-a8b2b9985319.png?v=1792926721
     Price: $73.99 USD
 - [Runo Natural Stone Table Lamp with Cotton Shade | Glowmere](https://glowmere.shop/products/runo-natural-stone-table-lamp-with-cotton-shade): Natural stone table lamp with cotton A line shade. Free shipping on every US order. Shop now at Glowmere.
-  Updated: 2026-10-25T23:12:08Z
+  Updated: 2026-12-17T02:32:10Z
   Vendor: Glowmere
   Product Type: Table Lamps
   Availability: Available
@@ -1213,7 +1213,7 @@
     Image: https://cdn.shopify.com/s/files/1/0778/8799/6069/files/RunoTravertineweboff.jpg?v=1792926723
     Price: $98.99 USD
 - [Fiona Glossy Ceramic Base Table Lamp | Glowmere](https://glowmere.shop/products/fiona-glossy-ceramic-base-table-lamp-with-empire-shade): Table lamp with glossy spherical ceramic base and cotton empire shade. Free shipping on every US order. Shop now at Glowmere.
-  Updated: 2026-10-25T23:12:12Z
+  Updated: 2026-12-17T02:32:11Z
   Vendor: Glowmere
   Product Type: Table Lamps
   Availability: Available
@@ -1231,84 +1231,84 @@
     Image: https://cdn.shopify.com/s/files/1/0778/8799/6069/files/FIONAS_OFF.jpg?v=1792926726
     Price: $88.99 USD
 - [Walnut Base Linen Shade Table Lamp - Walnut Base | Glowmere](https://glowmere.shop/products/oliver-walnut-base-cylinder-linen-shade-table-lamp): Table lamp with sculpted walnut base and cylindrical linen shade. Free shipping on every US order. Shop now at Glowmere.
-  Updated: 2026-11-24T02:26:05Z
+  Updated: 2026-12-17T02:32:11Z
   Vendor: Glowmere
   Product Type: Table Lamps
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0778/8799/6069/files/Brightech_OliverTableLamp_Wood_Brown.png?v=1792926729
   Price: $93.99 USD
 - [Saturn Detachable Ring Light Table Lamp | Glowmere](https://glowmere.shop/products/saturn-detachable-ring-light-table-lamp): Table lamp with detachable LED ring lights and three brightness settings. Free shipping on every US order. Shop now at Glowmere.
-  Updated: 2026-10-25T23:12:14Z
+  Updated: 2026-12-17T02:32:11Z
   Vendor: Glowmere
   Product Type: Table Lamps
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0778/8799/6069/files/20221121_DBaum_Brightech_15776.jpg?v=1792926730
   Price: $98.99 USD
 - [Kelsey Textured Ceramic Table Lamp | Glowmere](https://glowmere.shop/products/kelsey-textured-ceramic-table-lamp-with-fluted-linen-shade): Ceramic table lamp with fluted linen shade. Free shipping on every US order. Shop now at Glowmere.
-  Updated: 2026-10-25T23:12:17Z
+  Updated: 2026-12-17T02:32:12Z
   Vendor: Glowmere
   Product Type: Table Lamps
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0778/8799/6069/files/Brightech_KelseyTablelamp_Ceramic_Cream.png?v=1792926733
   Price: $118.99 USD
 - [Saturn RGB Two Ring Color Changing Table Lamp | Glowmere](https://glowmere.shop/products/saturn-rgb-two-ring-color-changing-table-lamp): Table lamp with two detachable rings and RGB color options. Free shipping on every US order. Shop now at Glowmere.
-  Updated: 2026-10-25T23:12:19Z
+  Updated: 2026-12-17T02:32:12Z
   Vendor: Glowmere
   Product Type: Table Lamps
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0778/8799/6069/files/20221121_DBaum_Brightech_15666.jpg?v=1792926735
   Price: $98.99 USD
 - [Resin Dimmable Table Lamp - Resin Body | Glowmere](https://glowmere.shop/products/celeste-resin-and-metal-frame-dimmable-table-lamp): Dimmable table lamp with resin body and metal frame. Free shipping on every US order. Shop now at Glowmere.
-  Updated: 2026-10-25T23:12:21Z
+  Updated: 2026-12-17T02:32:12Z
   Vendor: Glowmere
   Product Type: Table Lamps
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0778/8799/6069/files/Brightech_CelesteTableLamp_Resin_White.png?v=1792926737
   Price: $103.99 USD
 - [Marble Base Frosted Glass Table Lamp | Glowmere](https://glowmere.shop/products/krystal-tilted-frosted-glass-shade-marble-base-table-lamp): Table lamp with tilted frosted glass shade and marble base. Free shipping on every US order. Shop now at Glowmere.
-  Updated: 2026-10-25T23:12:24Z
+  Updated: 2026-12-17T02:32:12Z
   Vendor: Glowmere
   Product Type: Table Lamps
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0778/8799/6069/files/4_1_1.png?v=1792926740
   Price: $78.99 USD
 - [Chloe Donut Ceramic Base Table Lamp - Donut Base | Glowmere](https://glowmere.shop/products/chloe-donut-ceramic-base-table-lamp): Table lamp with donut shaped ceramic base and white shade. Free shipping on every US order. Shop now at Glowmere.
-  Updated: 2026-10-25T23:12:26Z
+  Updated: 2026-12-17T02:32:13Z
   Vendor: Glowmere
   Product Type: Table Lamps
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0778/8799/6069/files/9_6.png?v=1792926741
   Price: $78.99 USD
 - [Mini Alabaster Portable Lamp - Natural Alabaster | Glowmere](https://glowmere.shop/products/rhea-mini-alabaster-battery-powered-portable-lamp): Mini alabaster lamp powered by three AAA batteries. Free shipping on every US order. Shop now at Glowmere.
-  Updated: 2026-10-25T23:12:28Z
+  Updated: 2026-12-17T02:32:13Z
   Vendor: Glowmere
   Product Type: Portable Lamps
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0778/8799/6069/files/Rhea_Lamp_on_Books.png?v=1792926744
   Price: $48.99 USD
 - [Fluted Travertine Table Lamp - Fluted Travertine | Glowmere](https://glowmere.shop/products/atticus-fluted-travertine-base-linen-shade-table-lamp): Table lamp with fluted travertine base and linen shade. Free shipping on every US order. Shop now at Glowmere.
-  Updated: 2026-10-25T23:12:30Z
+  Updated: 2026-12-17T02:32:14Z
   Vendor: Glowmere
   Product Type: Table Lamps
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0778/8799/6069/files/Brightech_AtticusTableLamp_Limestone_Cream.png?v=1792926746
   Price: $108.99 USD
 - [Marlow Mini Walnut Base Glass Globe Table Lamp | Glowmere](https://glowmere.shop/products/marlow-mini-walnut-base-glass-globe-table-lamp): Mini table lamp with walnut base and frosted glass globe. Free shipping on every US order. Shop now at Glowmere.
-  Updated: 2026-10-25T23:12:32Z
+  Updated: 2026-12-17T02:32:14Z
   Vendor: Glowmere
   Product Type: Table Lamps
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0778/8799/6069/files/Marlow5.png?v=1792926748
   Price: $123.99 USD
 - [Mia Poplar Wood Cylinder Table Lamp | Glowmere](https://glowmere.shop/products/mia-poplar-wood-cylinder-table-lamp-with-oval-shade): Wooden table lamp with poplar cylinder base and oval shade. Free shipping on every US order. Shop now at Glowmere.
-  Updated: 2026-10-25T23:12:34Z
+  Updated: 2026-12-17T02:32:14Z
   Vendor: Glowmere
   Product Type: Table Lamps
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0778/8799/6069/files/12_5ab912c6-1cd5-42da-b8a6-c2ae62d4985a.png?v=1792926750
   Price: $98.99 USD
 - [Sansa Natural Stone Base A Line Shade Table Lamp | Glowmere](https://glowmere.shop/products/sansa-natural-stone-base-a-line-shade-table-lamp): Table lamp with natural stone base and A line fabric shade. Free shipping on every US order. Shop now at Glowmere.
-  Updated: 2026-10-25T23:12:38Z
+  Updated: 2026-12-17T02:32:14Z
   Vendor: Glowmere
   Product Type: Table Lamps
   Availability: Available
@@ -1322,14 +1322,14 @@
     Image: https://cdn.shopify.com/s/files/1/0778/8799/6069/files/SansaTravertineweboff.jpg?v=1792926752
     Price: $88.99 USD
 - [Kylie Compact Fluted Shade Ceramic Table Lamp | Glowmere](https://glowmere.shop/products/kylie-compact-fluted-shade-ceramic-table-lamp): Compact table lamp with fluted shade and ceramic base. Free shipping on every US order. Shop now at Glowmere.
-  Updated: 2026-10-25T23:12:41Z
+  Updated: 2026-12-17T02:32:15Z
   Vendor: Glowmere
   Product Type: Table Lamps
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0778/8799/6069/files/Brightech_KylieTableLamp_Ceramic_Cream.png?v=1792926757
   Price: $53.99 USD
 - [Ivy Frosted Oval Globe Minimalist Table Lamp | Glowmere](https://glowmere.shop/products/ivy-frosted-oval-globe-minimalist-table-lamp): Minimalist table lamp with frosted oval globe. Free shipping on every US order. Shop now at Glowmere.
-  Updated: 2026-10-25T23:12:41Z
+  Updated: 2026-12-17T02:32:15Z
   Vendor: Glowmere
   Product Type: Table Lamps
   Availability: Available
@@ -1351,7 +1351,7 @@
     Image: https://cdn.shopify.com/s/files/1/0778/8799/6069/files/SUBCONSCIOUS_Lamp_8_12_Cream.jpg?v=1792926757
     Price: $98.99 USD
 - [Portobello Cordless Portable Lamp | Glowmere](https://glowmere.shop/products/portobello-cordless-portable-lamp-with-usb-c-charging): Cordless portable lamp with USB C charger and up to 8 hours of light. Free shipping on every US order. Shop now at Glowmere.
-  Updated: 2026-10-25T23:12:44Z
+  Updated: 2026-12-17T02:32:15Z
   Vendor: Glowmere
   Product Type: Portable Lamps
   Availability: Available
@@ -1369,84 +1369,84 @@
     Image: https://cdn.shopify.com/s/files/1/0778/8799/6069/files/15.png?v=1792926759
     Price: $68.99 USD
 - [Oakley Solid Wood Column Table Lamp | Glowmere](https://glowmere.shop/products/oakley-solid-wood-column-table-lamp-with-fabric-shade): Table lamp with solid wood column and conical fabric shade. Free shipping on every US order. Shop now at Glowmere.
-  Updated: 2026-10-25T23:12:47Z
+  Updated: 2026-12-17T02:32:16Z
   Vendor: Glowmere
   Product Type: Table Lamps
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0778/8799/6069/files/Brightech_OakleyTableLamp_Wood_Brown.png?v=1792926762
   Price: $98.99 USD
 - [ZigZag Opal Glass Shade Marble Base Table Lamp | Glowmere](https://glowmere.shop/products/zigzag-opal-glass-shade-marble-base-table-lamp): Table lamp with opal glass shade and natural marble base. Free shipping on every US order. Shop now at Glowmere.
-  Updated: 2026-10-25T23:12:49Z
+  Updated: 2026-12-17T02:32:16Z
   Vendor: Glowmere
   Product Type: Table Lamps
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0778/8799/6069/files/Brightech_ZigzagTablelamp_Marble_Black.png?v=1792926765
   Price: $68.99 USD
 - [Arthur Oak Stem Black Steel Base Table Lamp | Glowmere](https://glowmere.shop/products/arthur-oak-stem-black-steel-base-table-lamp): Wooden table lamp with oak stem, steel base and linen shade. Free shipping on every US order. Shop now at Glowmere.
-  Updated: 2026-10-25T23:12:51Z
+  Updated: 2026-12-17T02:32:16Z
   Vendor: Glowmere
   Product Type: Table Lamps
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0778/8799/6069/files/Brightech_ArthurTableLamp_Wood_Cream.png?v=1792926766
   Price: $78.99 USD
 - [Travertine Base Glass Shade Table Lamp | Glowmere](https://glowmere.shop/products/neptune-travertine-base-round-glass-shade-table-lamp): Table lamp with weathered travertine base and round glass shade. Free shipping on every US order. Shop now at Glowmere.
-  Updated: 2026-10-25T23:12:55Z
+  Updated: 2026-12-17T02:32:17Z
   Vendor: Glowmere
   Product Type: Table Lamps
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0778/8799/6069/files/Brightech_NeptuneTableLamp_Travertine_Cream.png?v=1792926768
   Price: $138.99 USD
 - [2 Ring RGB Color Changing Table Lamp | Glowmere](https://glowmere.shop/products/2-ring-rgb-color-changing-table-lamp): Table lamp with two rings and three built in RGB colors. Free shipping on every US order. Shop now at Glowmere.
-  Updated: 2026-10-25T23:12:55Z
+  Updated: 2026-12-17T02:32:17Z
   Vendor: Glowmere
   Product Type: Table Lamps
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0778/8799/6069/files/20221121_DBaum_Brightech_15693.jpg?v=1792926770
   Price: $98.99 USD
 - [Alora Natural Alabaster Table Lamp | Glowmere](https://glowmere.shop/products/alora-natural-alabaster-table-lamp): Table lamp made from natural alabaster. Free shipping on every US order. Shop now at Glowmere.
-  Updated: 2026-10-25T23:12:59Z
+  Updated: 2026-12-17T02:32:17Z
   Vendor: Glowmere
   Product Type: Table Lamps
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0778/8799/6069/files/Brightech_AloraTableLamp_Alabaster_White.png?v=1792926775
   Price: $178.99 USD
 - [Cleo Travertine Base Cream Drum Shade Table Lamp | Glowmere](https://glowmere.shop/products/cleo-travertine-base-cream-drum-shade-table-lamp): Petite table lamp with travertine base and cream drum shade. Free shipping on every US order. Shop now at Glowmere.
-  Updated: 2026-10-25T23:13:00Z
+  Updated: 2026-12-17T02:32:18Z
   Vendor: Glowmere
   Product Type: Table Lamps
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0778/8799/6069/files/Cleo3.png?v=1792926775
   Price: $88.99 USD
 - [Fluted Shade Black Marble Table Lamp | Glowmere](https://glowmere.shop/products/blair-petite-fluted-shade-black-marble-table-lamp): Petite table lamp with fluted shade and black marble base. Free shipping on every US order. Shop now at Glowmere.
-  Updated: 2026-10-25T23:13:01Z
+  Updated: 2026-12-17T02:32:18Z
   Vendor: Glowmere
   Product Type: Table Lamps
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0778/8799/6069/files/Brightech_BlairTableLamp_Marble_Black.png?v=1792926777
   Price: $98.99 USD
 - [Dawn Green Glass Table Lamp with Brass Accents | Glowmere](https://glowmere.shop/products/dawn-green-glass-table-lamp-with-brass-accents): Green glass table lamp with brass accents and white fabric shade. Free shipping on every US order. Shop now at Glowmere.
-  Updated: 2026-10-25T23:13:07Z
+  Updated: 2026-12-17T02:32:18Z
   Vendor: Glowmere
   Product Type: Table Lamps
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0778/8799/6069/files/38_c4ef27fd-c799-4dde-8bbb-b4915f08caaf.png?v=1792926780
   Price: $88.99 USD
 - [Ayla Vintage Style Adjustable Head Table Lamp | Glowmere](https://glowmere.shop/products/ayla-vintage-style-adjustable-head-table-lamp): Vintage inspired table lamp with adjustable head and slider dimmer. Free shipping on every US order. Shop now at Glowmere.
-  Updated: 2026-10-25T23:13:14Z
+  Updated: 2026-12-17T02:32:19Z
   Vendor: Glowmere
   Product Type: Table Lamps
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0778/8799/6069/files/40.png?v=1792926782
   Price: $98.99 USD
 - [Gwen Pleated Linen Shade Ceramic Base Table Lamp | Glowmere](https://glowmere.shop/products/gwen-pleated-linen-shade-ceramic-base-table-lamp): Table lamp with pleated linen shade and ceramic base. Free shipping on every US order. Shop now at Glowmere.
-  Updated: 2026-10-25T23:13:08Z
+  Updated: 2026-12-17T02:32:19Z
   Vendor: Glowmere
   Product Type: Table Lamps
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0778/8799/6069/files/Brightech_GwenTableLamp_Ceramic_Cream1.jpg?v=1792926783
   Price: $128.99 USD
 - [Anita Mushroom Metal Shade Table Lamp | Glowmere](https://glowmere.shop/products/anita-mushroom-metal-shade-table-lamp-with-rotary-dimmer): Mushroom table lamp with metal shade and gold rotary dimmer knob. Free shipping on every US order. Shop now at Glowmere.
-  Updated: 2026-10-25T23:13:33Z
+  Updated: 2026-12-17T02:32:19Z
   Vendor: Glowmere
   Product Type: Table Lamps
   Availability: Available
@@ -1460,14 +1460,14 @@
     Image: https://cdn.shopify.com/s/files/1/0778/8799/6069/files/Brightech_AnitaTableLamp_Metal_Black.png?v=1792926787
     Price: $118.99 USD
 - [Dan Black Ceramic Base Cotton Shade Table Lamp | Glowmere](https://glowmere.shop/products/dan-black-ceramic-base-cotton-shade-table-lamp): Table lamp with black ceramic base and cotton shade. Free shipping on every US order. Shop now at Glowmere.
-  Updated: 2026-10-25T23:13:14Z
+  Updated: 2026-12-17T02:32:19Z
   Vendor: Glowmere
   Product Type: Table Lamps
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0778/8799/6069/files/Brightech_DanTableLamp_Ceramic_Black.png?v=1792926789
   Price: $78.99 USD
 - [Axel Adjustable LED Desk Lamp with Touch Dimming | Glowmere](https://glowmere.shop/products/axel-adjustable-led-desk-lamp-with-touch-dimming): Adjustable LED desk lamp with touch dimming and three color temperatures. Free shipping on every US order. Shop now at Glowmere.
-  Updated: 2026-10-25T23:13:15Z
+  Updated: 2026-12-17T02:32:20Z
   Vendor: Glowmere
   Product Type: Table Lamps
   Availability: Available
@@ -1485,35 +1485,35 @@
     Image: https://cdn.shopify.com/s/files/1/0778/8799/6069/files/Axel_TL-AXL-CRME_web_Off.jpg?v=1792926791
     Price: $98.99 USD
 - [Leon Rattan Woven Table Lamp - Fully Rattan | Glowmere](https://glowmere.shop/products/leon-rattan-woven-table-lamp): Fully rattan table lamp with woven shade and base. Free shipping on every US order. Shop now at Glowmere.
-  Updated: 2026-10-25T23:13:17Z
+  Updated: 2026-12-17T02:32:20Z
   Vendor: Glowmere
   Product Type: Table Lamps
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0778/8799/6069/files/Brightech_LeonTableLamp_Rattan_Brown.png?v=1792926793
   Price: $98.99 USD
 - [Kingpin Transparent Disk Black Marble Table Lamp | Glowmere](https://glowmere.shop/products/kingpin-transparent-disk-black-marble-table-lamp): Table lamp with transparent disk and black marble base. Free shipping on every US order. Shop now at Glowmere.
-  Updated: 2026-10-25T23:13:23Z
+  Updated: 2026-12-17T02:32:20Z
   Vendor: Glowmere
   Product Type: Table Lamps
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0778/8799/6069/files/Brightech_KingpinTableLamp_Marble_Black.png?v=1792926797
   Price: $98.99 USD
 - [Alba Matte Ceramic Mushroom Table Lamp | Glowmere](https://glowmere.shop/products/alba-matte-ceramic-mushroom-table-lamp): Matte ceramic mushroom table lamp with dome shade. Free shipping on every US order. Shop now at Glowmere.
-  Updated: 2026-10-25T23:13:23Z
+  Updated: 2026-12-17T02:32:21Z
   Vendor: Glowmere
   Product Type: Table Lamps
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0778/8799/6069/files/NOWINNEWCOLORS.png?v=1792926798
   Price: $83.99 USD
 - [Frosted Globe Glass Base Table Lamp | Glowmere](https://glowmere.shop/products/callisto-translucent-glass-base-frosted-globe-table-lamp): Table lamp with translucent glass base and oval frosted globe. Free shipping on every US order. Shop now at Glowmere.
-  Updated: 2026-10-25T23:13:25Z
+  Updated: 2026-12-17T02:32:21Z
   Vendor: Glowmere
   Product Type: Table Lamps
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0778/8799/6069/files/Brightech_CallistoTableLamp_Glass.png?v=1792926800
   Price: $188.99 USD
 - [Vino Curved Body Glass Globe Table Lamp | Glowmere](https://glowmere.shop/products/vino-curved-body-glass-globe-table-lamp-with-usb-c): Playful table lamp with curved body, round glass globe and USB C. Free shipping on every US order. Shop now at Glowmere.
-  Updated: 2026-10-25T23:13:29Z
+  Updated: 2026-12-17T02:32:21Z
   Vendor: Glowmere
   Product Type: Table Lamps
   Availability: Available
@@ -1531,49 +1531,49 @@
     Image: https://cdn.shopify.com/s/files/1/0778/8799/6069/files/SUBCONSCIOUS_Lamp_5_43_Teal.jpg?v=1792926802
     Price: $98.99 USD
 - [Gavin Terrazzo Base Frosted Dome Table Lamp | Glowmere](https://glowmere.shop/products/gavin-terrazzo-base-frosted-dome-table-lamp): Table lamp with terrazzo base and frosted dome glass shade. Free shipping on every US order. Shop now at Glowmere.
-  Updated: 2026-10-25T23:13:28Z
+  Updated: 2026-12-17T02:32:22Z
   Vendor: Glowmere
   Product Type: Table Lamps
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0778/8799/6069/files/Brightech_GavinTableLamp_Cement.png?v=1792926804
   Price: $108.99 USD
 - [Lamina Double Dome Brass Table Lamp with Dimmer | Glowmere](https://glowmere.shop/products/lamina-double-dome-brass-table-lamp-with-dimmer): Small brass table lamp with double dome frosted glass. Free shipping on every US order. Shop now at Glowmere.
-  Updated: 2026-10-25T23:13:30Z
+  Updated: 2026-12-17T02:32:22Z
   Vendor: Glowmere
   Product Type: Table Lamps
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0778/8799/6069/files/Brightech_LaminaTableLamp_Metal_Brass.png?v=1792926806
   Price: $98.99 USD
 - [Nimbus Pleated Shade Hot Air Balloon Table Lamp | Glowmere](https://glowmere.shop/products/nimbus-pleated-shade-hot-air-balloon-table-lamp): Table lamp with pleated shade inspired by a hot air balloon. Free shipping on every US order. Shop now at Glowmere.
-  Updated: 2026-10-25T23:13:33Z
+  Updated: 2026-12-17T02:32:22Z
   Vendor: Glowmere
   Product Type: Table Lamps
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0778/8799/6069/files/Brightech_NimbusTableLamp_Resin_Black.png?v=1792926809
   Price: $98.99 USD
 - [Koa Wood Cotton Shade Table Lamp | Glowmere](https://glowmere.shop/products/koa-wood-column-triangular-cotton-shade-table-lamp): Table lamp with koa wood column and triangular cotton shade. Free shipping on every US order. Shop now at Glowmere.
-  Updated: 2026-10-25T23:13:37Z
+  Updated: 2026-12-17T02:32:23Z
   Vendor: Glowmere
   Product Type: Table Lamps
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0778/8799/6069/files/Brightech_KoaTableLamp_Wood_Brown1.jpg?v=1792926811
   Price: $118.99 USD
 - [Duke Glossy Black Base Frosted Glass Table Lamp | Glowmere](https://glowmere.shop/products/duke-glossy-black-base-frosted-glass-table-lamp): Compact table lamp with glossy black base and frosted glass shade. Free shipping on every US order. Shop now at Glowmere.
-  Updated: 2026-10-25T23:13:38Z
+  Updated: 2026-12-17T02:32:23Z
   Vendor: Glowmere
   Product Type: Table Lamps
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0778/8799/6069/files/Brightech_DukeTableLamp_Glass_Black.png?v=1792926812
   Price: $84.99 USD
 - [Phoebe Arch Ceramic Base Empire Shade Table Lamp | Glowmere](https://glowmere.shop/products/phoebe-arch-ceramic-base-empire-shade-table-lamp): Table lamp with arch shaped ceramic base and wide empire shade. Free shipping on every US order. Shop now at Glowmere.
-  Updated: 2026-10-25T23:13:48Z
+  Updated: 2026-12-17T02:32:23Z
   Vendor: Glowmere
   Product Type: Table Lamps
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0778/8799/6069/files/Brightech_PhoebeTableLamp_Ceramic_Green2.png?v=1792926814
   Price: $78.99 USD
 - [Lumi Pleated Frosted Glass Table Lamp | Glowmere](https://glowmere.shop/products/lumi-pleated-frosted-glass-table-lamp-with-chrome-base): Table lamp with pleated frosted glass shade and chrome base. Free shipping on every US order. Shop now at Glowmere.
-  Updated: 2026-10-25T23:13:48Z
+  Updated: 2026-12-17T02:32:23Z
   Vendor: Glowmere
   Product Type: Table Lamps
   Availability: Available
@@ -1583,49 +1583,49 @@
 ## Collections
 
 - [Home page](https://glowmere.shop/collections/frontpage)
-  Updated: 2026-10-29T16:59:34Z
+  Updated: 2026-12-16T20:58:31Z
   Total Products: 1
 - [Floor Lamps](https://glowmere.shop/collections/floor-lamps): Shop floor lamps in arc, torchiere and tripod styles. Free shipping on every order and 30-day returns. Find your lamp at Glowmere.
-  Updated: 2026-10-29T16:58:45Z
+  Updated: 2026-12-16T20:58:31Z
   Total Products: 47
 - [Table Lamps](https://glowmere.shop/collections/table-lamps): Shop table lamps for nightstands, desks and shelves. Free shipping on every order and 30-day returns. Browse the collection at Glowmere.
-  Updated: 2026-12-10T12:16:55Z
+  Updated: 2026-12-16T20:58:31Z
   Total Products: 64
 - [Portable Lamps](https://glowmere.shop/collections/portable-lamps): Shop portable cordless lamps for tables, shelves and patios. Free shipping on every order and 30-day returns. Shop Glowmere today.
-  Updated: 2026-10-29T16:54:16Z
+  Updated: 2026-12-16T20:58:31Z
   Total Products: 6
 - [String Lights](https://glowmere.shop/collections/string-lights): Shop string lights for patios, porches and bedrooms. Free shipping on every order and 30-day returns. Find your lights at Glowmere.
-  Updated: 2026-10-29T16:54:32Z
+  Updated: 2026-12-16T20:58:31Z
   Total Products: 15
 - [Outdoor Lighting](https://glowmere.shop/collections/outdoor-lighting): Shop outdoor lamps and string lights for patios, decks and gardens. Free shipping on every order and 30-day returns. Shop now.
-  Updated: 2026-10-29T16:54:52Z
+  Updated: 2026-12-16T20:58:31Z
   Total Products: 16
 - [Bedroom Lighting](https://glowmere.shop/collections/bedroom-lighting): Shop bedroom lamps, bedside lights and string lights. Free shipping on every order and 30-day returns. Find your bedroom lighting.
-  Updated: 2026-12-10T12:16:55Z
+  Updated: 2026-12-16T20:58:31Z
   Total Products: 100
 - [Living Room Lighting](https://glowmere.shop/collections/living-room-lighting): Shop living room floor lamps, table lamps and accent lights. Free shipping on every order and 30-day returns. Shop Glowmere.
-  Updated: 2026-11-24T12:14:44Z
+  Updated: 2026-12-16T20:58:31Z
   Total Products: 90
 - [Home Office Lighting](https://glowmere.shop/collections/home-office-lighting): Shop desk lamps and floor lamps for your home office. Free shipping on every order and 30-day returns. Find your lamp today.
-  Updated: 2026-10-29T16:55:59Z
+  Updated: 2026-12-16T20:58:31Z
   Total Products: 29
 - [Best Sellers](https://glowmere.shop/collections/best-sellers): Shop our best  floor lamps, table lamps and string lights. Free shipping on every order and 30-day returns. Shop now.
-  Updated: 2026-10-29T16:59:09Z
+  Updated: 2026-12-16T20:58:31Z
   Total Products: 10
 - [Outdoor String Lights](https://glowmere.shop/collections/outdoor-string-lights): Shop outdoor string lights for patios, decks and yards. Free shipping on every order and 30-day returns. Shop Glowmere today.
-  Updated: 2026-10-29T16:56:23Z
+  Updated: 2026-12-16T20:58:32Z
   Total Products: 15
 - [Patio Lighting](https://glowmere.shop/collections/patio-lighting): Shop patio lamps and string lights for outdoor seating. Free shipping on every order and 30-day returns. Find your lights.
-  Updated: 2026-10-29T16:56:40Z
+  Updated: 2026-12-16T20:58:32Z
   Total Products: 19
 - [Black Lamps](https://glowmere.shop/collections/black-lamps): Shop black floor lamps and table lamps. Free shipping on every order and 30-day returns. Find your black lamp at Glowmere.
-  Updated: 2026-10-29T16:57:11Z
+  Updated: 2026-12-16T20:58:32Z
   Total Products: 35
 - [Brass Lamps](https://glowmere.shop/collections/brass-lamps): Shop brass floor lamps and table lamps. Free shipping on every order and 30-day returns. Find your brass lamp at Glowmere.
-  Updated: 2026-10-29T16:57:36Z
+  Updated: 2026-12-16T20:58:32Z
   Total Products: 44
 - [Marble Base Lamps](https://glowmere.shop/collections/marble-base-lamps): Shop lamps with marble bases for tables and floors. Free shipping on every order and 30-day returns. Shop Glowmere today.
-  Updated: 2026-10-29T16:58:18Z
+  Updated: 2026-12-16T20:58:32Z
   Total Products: 17
 
 ## Blogs
@@ -1688,6 +1688,15 @@
   - [Enhance Your Living Spaces: A Guide to Integrating Glowmere™ Squiggle Curved Stem Floor Lamp with Contemporary and Aesthetic Lighting for Small Spaces and Beyond](https://glowmere.shop/blogs/news/enhance-your-living-spaces-a-guide-to-integrating-glowmere™-squiggle-curved-stem-floor-lamp-with-contemporary-and-aesthetic-lighting-for-small-spaces-and-beyond): Enhance Your Living Spaces: A Guide to Integrating Glowmere™ Squiggle Curved Stem Floor Lamp with Contemporary and Aesthetic Lighting for Small Spaces and Beyond
     Updated: 2026-12-09T11:04:00Z
     Author: Glowmere
+  - [A Comprehensive Guide to Modern Floor Lamps for Living Room and the Glowmere™ Oren Walnut Base as Mid-Century Beacon](https://glowmere.shop/blogs/news/a-comprehensive-guide-to-modern-floor-lamps-for-living-room-and-the-glowmere™-oren-walnut-base-as-mid-century-beacon): A Comprehensive Guide to Modern Floor Lamps for Living Room and the Glowmere™ Oren Walnut Base as Mid-Century Beacon
+    Updated: 2026-12-14T11:03:23Z
+    Author: Glowmere
+  - [Layering Light with Glowmere™: Mid-Century Modern Floor Lamps and Ideal Lighting for Cozy Bedrooms](https://glowmere.shop/blogs/news/layering-light-with-glowmere™-mid-century-modern-floor-lamps-and-ideal-lighting-for-cozy-bedrooms): Layering Light with Glowmere™: Mid-Century Modern Floor Lamps and Ideal Lighting for Cozy Bedrooms
+    Updated: 2026-12-15T11:02:35Z
+    Author: Glowmere
+  - [Illuminate Modern Living: The Glowmere™ Artemis Cream Table Lamp With Creative Layering Tips for Cozy Bedrooms and Small Spaces](https://glowmere.shop/blogs/news/illuminate-modern-living-the-glowmere™-artemis-cream-table-lamp-with-creative-layering-tips-for-cozy-bedrooms-and-small-spaces): Illuminate Modern Living: The Glowmere™ Artemis Cream Table Lamp With Creative Layering Tips for Cozy Bedrooms and Small Spaces
+    Updated: 2026-12-16T11:04:35Z
+    Author: Glowmere
 
 ## Store Pages
 
@@ -1705,7 +1714,7 @@
 ## Policies
 
 - [Privacy Policy](https://glowmere.shop/policies/privacy-policy)
-  Updated: 2026-12-09T03:49:23Z
+  Updated: 2026-12-15T20:28:22Z
 - [Shipping Policy](https://glowmere.shop/policies/shipping-policy)
   Updated: 2026-10-25T14:00:10Z
 - [Refund Policy](https://glowmere.shop/policies/refund-policy)
