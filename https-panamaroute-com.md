@@ -6,12 +6,12 @@
 - Timezone: Europe/Rome
 - Created At: 2025-04-23T15:52:29Z
 - Contact Email: stefano@panamaroute.com
-- Updated At: 2026-12-12T01:31:47.124Z
+- Updated At: 2026-12-20T01:02:24.079Z
 
 ## Products
 
 - [Tomas](https://panamaroute.com/products/polo)
-  Updated: 2026-07-15T13:29:52Z
+  Updated: 2026-12-18T18:46:41Z
   Vendor: Panama Route
   Product Type: 
   Availability: Available
@@ -35,21 +35,21 @@
     Availability: Available
     Price: 115,00 € EUR
 - [Pantalone Etienne 24](https://panamaroute.com/products/pantalone-boh-verde): Descrizione
-  Updated: 2026-07-15T19:46:01Z
+  Updated: 2026-12-18T18:46:38Z
   Vendor: Panama Route
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0954/6737/2808/files/Pan_Route_boh100001B.jpg?v=1748359149
   Price: 230,00 € EUR
 - [Gary](https://panamaroute.com/products/cardigan): Cardigan felpa
-  Updated: 2026-07-17T00:08:50Z
+  Updated: 2026-12-18T18:46:34Z
   Vendor: Panama Route
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0954/6737/2808/files/Pan_Route_gary06_tp06_grigiome00000B.jpg?v=1748359012
   Price: 239,00 € EUR
 - [Pantalone Etienne Bianco](https://panamaroute.com/products/pantaloni-etienne-bianco): Descrizione dei pantaloni Elemento lista 1 Elemento lista 2 Elemento lista 3
-  Updated: 2026-07-17T18:15:26Z
+  Updated: 2026-12-18T18:46:38Z
   Vendor: Panama Route
   Product Type: 
   Availability: Available
@@ -76,7 +76,7 @@
     Availability: Available
     Price: 189,00 € EUR
 - [Paul/R](https://panamaroute.com/products/t-shirt)
-  Updated: 2026-07-16T12:13:09Z
+  Updated: 2026-12-18T18:46:38Z
   Vendor: Panama Route
   Product Type: 
   Availability: Available
@@ -100,7 +100,7 @@
     Availability: Available
     Price: 119,00 € EUR
 - [Humpry/s](https://panamaroute.com/products/t-shirt-2)
-  Updated: 2026-07-16T06:23:00Z
+  Updated: 2026-12-18T18:46:36Z
   Vendor: Panama Route
   Product Type: 
   Availability: Available
@@ -178,7 +178,7 @@
     Availability: Available
     Price: 119,00 € EUR
 - [Danny](https://panamaroute.com/products/t-shirt-3)
-  Updated: 2026-07-18T06:29:10Z
+  Updated: 2026-12-18T18:46:31Z
   Vendor: Panama Route
   Product Type: 
   Availability: Available
@@ -256,7 +256,7 @@
     Availability: Available
     Price: 119,00 € EUR
 - [Dan/s](https://panamaroute.com/products/t-shirt-4)
-  Updated: 2026-07-14T21:31:18Z
+  Updated: 2026-12-18T18:46:31Z
   Vendor: Panama Route
   Product Type: 
   Availability: Available
@@ -334,14 +334,14 @@
     Availability: Available
     Price: 119,00 € EUR
 - [Pantalone Etienne 24](https://panamaroute.com/products/pantalone-boh-marrone): Descrizione
-  Updated: 2026-07-15T22:18:52Z
+  Updated: 2026-12-18T18:46:38Z
   Vendor: Panama Route
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0954/6737/2808/files/Pan_boh200000B.jpg?v=1748359214
   Price: 230,00 € EUR
 - [Pantalone Etienne Blu](https://panamaroute.com/products/pantalone-etienne-blu): Descrizione dei pantaloni Elemento lista 1 Elemento lista 2 Elemento lista 3
-  Updated: 2026-07-17T11:25:42Z
+  Updated: 2026-12-18T18:46:38Z
   Vendor: Panama Route
   Product Type: 
   Availability: Available
@@ -368,7 +368,7 @@
     Availability: Available
     Price: 189,00 € EUR
 - [Pantalone Etienne Righe](https://panamaroute.com/products/pantalone-etienne-righe): Descrizione dei pantaloni Elemento lista 1 Elemento lista 2 Elemento lista 3
-  Updated: 2026-07-17T17:23:12Z
+  Updated: 2026-12-18T18:46:38Z
   Vendor: Panama Route
   Product Type: 
   Availability: Available
@@ -395,21 +395,21 @@
     Availability: Available
     Price: 189,00 € EUR
 - [Banus 17](https://panamaroute.com/products/sneakers-bassa-marrone): Sneaker in felpa e pelle
-  Updated: 2026-07-16T18:59:21Z
+  Updated: 2026-12-18T18:46:30Z
   Vendor: Panama Route
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0954/6737/2808/files/DSC5851.jpg?v=1748359571
   Price: 219,00 € EUR
 - [Banus 17](https://panamaroute.com/products/sneakers-bassa-verde): Sneaker in felpa e pelle
-  Updated: 2026-07-16T03:57:48Z
+  Updated: 2026-12-18T18:46:30Z
   Vendor: Panama Route
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0954/6737/2808/files/DSC5860.jpg?v=1748359630
   Price: 219,00 € EUR
 - [Arnold](https://panamaroute.com/products/arnold): Felpa mezza zip
-  Updated: 2026-07-17T04:03:26Z
+  Updated: 2026-12-18T18:46:29Z
   Vendor: Panama Route
   Product Type: 
   Availability: Available
@@ -457,7 +457,7 @@
     Image: https://cdn.shopify.com/s/files/1/0954/6737/2808/files/arnold02_tp02_blu_00003_copia_0ede90bb-d1f1-42f7-8bd9-e06088ce966c.jpg?v=1756311662
     Price: 150,00 € EUR
 - [Charles](https://panamaroute.com/products/charles): Jogger in felpa
-  Updated: 2026-07-17T23:16:36Z
+  Updated: 2026-12-18T18:46:30Z
   Vendor: Panama Route
   Product Type: 
   Availability: Available
@@ -481,7 +481,7 @@
     Availability: Available
     Price: 120,00 € EUR
 - [Dove Unica - T-shirt](https://panamaroute.com/products/dove-unica-t-shirt): T-shirt manica corta
-  Updated: 2026-07-17T17:22:24Z
+  Updated: 2026-12-18T18:46:31Z
   Vendor: Panama Route
   Product Type: 
   Availability: Available
@@ -505,7 +505,7 @@
     Availability: Available
     Price: 80,00 € EUR
 - [Duke Unica - T-shirt](https://panamaroute.com/products/duke-unica-t-shirt): T-shirt manica lunga
-  Updated: 2026-07-15T02:54:47Z
+  Updated: 2026-12-18T18:46:32Z
   Vendor: Panama Route
   Product Type: 
   Availability: Available
@@ -529,7 +529,7 @@
     Availability: Available
     Price: 80,00 € EUR
 - [Erik Unica - T-shirt](https://panamaroute.com/products/erik-unica-t-shirt): Felpa girocollo con manica raglan
-  Updated: 2026-07-15T02:17:05Z
+  Updated: 2026-12-18T18:46:32Z
   Vendor: Panama Route
   Product Type: 
   Availability: Available
@@ -553,14 +553,14 @@
     Availability: Available
     Price: 80,00 € EUR
 - [Ernest](https://panamaroute.com/products/ernest): Felpa manica lunga con zip
-  Updated: 2026-07-16T03:31:15Z
+  Updated: 2026-12-18T18:46:33Z
   Vendor: Panama Route
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0954/6737/2808/files/ernest02_tp02_blu_00003_copia.jpg?v=1756311999
   Price: 150,00 € EUR
 - [Etienne](https://panamaroute.com/products/etienne): Pantaloni 4 tasche
-  Updated: 2026-07-16T04:41:47Z
+  Updated: 2026-12-18T18:46:33Z
   Vendor: Panama Route
   Product Type: 
   Availability: Available
@@ -638,7 +638,7 @@
     Availability: Available
     Price: 120,00 € EUR
 - [Gary](https://panamaroute.com/products/gary): Cardigan in felpa
-  Updated: 2026-07-17T14:49:34Z
+  Updated: 2026-12-18T18:46:34Z
   Vendor: Panama Route
   Product Type: 
   Availability: Available
@@ -662,7 +662,7 @@
     Availability: Available
     Price: 150,00 € EUR
 - [Hoodye](https://panamaroute.com/products/hoodye): Felpa cappuccio
-  Updated: 2026-07-14T19:02:13Z
+  Updated: 2026-12-18T18:46:35Z
   Vendor: Panama Route
   Product Type: 
   Availability: Available
@@ -698,7 +698,7 @@
     Availability: Available
     Price: 150,00 € EUR
 - [Jeff](https://panamaroute.com/products/jeff)
-  Updated: 2026-07-15T11:24:15Z
+  Updated: 2026-12-18T18:46:36Z
   Vendor: Panama Route
   Product Type: 
   Availability: Available
@@ -734,7 +734,7 @@
     Availability: Available
     Price: 150,00 € EUR
 - [Mettw](https://panamaroute.com/products/mettw)
-  Updated: 2026-07-17T17:03:16Z
+  Updated: 2026-12-18T18:46:37Z
   Vendor: Panama Route
   Product Type: 
   Availability: Available
@@ -758,7 +758,7 @@
     Availability: Available
     Price: 150,00 € EUR
 - [Steve con scritta](https://panamaroute.com/products/steve): Felpa girocollo con scritta ricamata
-  Updated: 2026-07-16T05:07:52Z
+  Updated: 2026-12-18T18:46:41Z
   Vendor: Panama Route
   Product Type: 
   Availability: Available
@@ -782,7 +782,7 @@
     Availability: Available
     Price: 150,00 € EUR
 - [Tony](https://panamaroute.com/products/tony): Pantalone in felpa
-  Updated: 2026-07-18T05:36:22Z
+  Updated: 2026-12-18T18:46:42Z
   Vendor: Panama Route
   Product Type: 
   Availability: Available
@@ -806,7 +806,7 @@
     Availability: Available
     Price: 120,00 € EUR
 - [Victor - Pantaloni](https://panamaroute.com/products/victor): Pantalone pinces
-  Updated: 2026-07-15T20:59:13Z
+  Updated: 2026-12-18T18:46:42Z
   Vendor: Panama Route
   Product Type: 
   Availability: Available
@@ -830,21 +830,21 @@
     Availability: Available
     Price: 120,00 € EUR
 - [Victor - Scarpe](https://panamaroute.com/products/victor-scarpe): Sneaker in felpa e pelle
-  Updated: 2026-07-15T11:47:09Z
+  Updated: 2026-12-18T18:46:42Z
   Vendor: Panama Route
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0954/6737/2808/files/victor26-tp26-latte-00007.jpg?v=1752834427
   Price: 219,00 € EUR
 - [Victor - Sneakers alte](https://panamaroute.com/products/victor-sneakers-alte): Sneaker in felpa e pelle
-  Updated: 2026-07-17T18:15:27Z
+  Updated: 2026-12-18T18:46:43Z
   Vendor: Panama Route
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0954/6737/2808/files/victor26-tp26-latte-00011_a5bc3407-69a7-498c-9b60-0a43a768cf72.jpg?v=1752834503
   Price: 219,00 € EUR
 - [Steve](https://panamaroute.com/products/steve-1): Felpa girocollo
-  Updated: 2026-07-16T04:10:01Z
+  Updated: 2026-12-18T18:46:39Z
   Vendor: Panama Route
   Product Type: 
   Availability: Available
@@ -886,7 +886,7 @@
     Availability: Available
     Price: 150,00 € EUR
 - [TEX](https://panamaroute.com/products/tex): Cintura pelle rovesciata
-  Updated: 2026-10-16T17:30:28Z
+  Updated: 2026-12-18T18:46:41Z
   Vendor: Panama Route
   Product Type: 
   Availability: Available
@@ -901,21 +901,21 @@
     Availability: Available
     Price: 98,00 € EUR
 - [CHARLOT](https://panamaroute.com/products/charlot): Portamonete pelle rovesciata. 9,5cm x 7,0 cm
-  Updated: 2026-10-16T17:30:28Z
+  Updated: 2026-12-18T18:46:30Z
   Vendor: Panama Route
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0954/6737/2808/files/CHARLOT.jpg?v=1785231250
   Price: 45,00 € EUR
 - [RAY](https://panamaroute.com/products/ray-1): Custodia occhiali pelle rovesciata.
-  Updated: 2026-10-16T17:30:28Z
+  Updated: 2026-12-18T18:46:39Z
   Vendor: Panama Route
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0954/6737/2808/files/RAY.jpg?v=1785231472
   Price: 28,00 € EUR
 - [ARNOLD 02 Blu](https://panamaroute.com/products/arnold-02-blu-copia): felpa collo mezza zip
-  Updated: 2026-09-14T16:06:10Z
+  Updated: 2026-12-18T18:46:29Z
   Vendor: Panama Route
   Product Type: 
   Availability: Available
@@ -939,7 +939,7 @@
     Availability: Not Available
     Price: 256,00 € EUR
 - [ARNOLD 02 tabacco](https://panamaroute.com/products/arnold-02-tabacco): felpa collo mezza zip
-  Updated: 2026-09-14T16:06:10Z
+  Updated: 2026-12-18T18:46:29Z
   Vendor: Panama Route
   Product Type: 
   Availability: Available
@@ -963,7 +963,7 @@
     Availability: Not Available
     Price: 256,00 € EUR
 - [BUD latte](https://panamaroute.com/products/bud-latte): T-shirt manica lunga collo Serafino
-  Updated: 2026-09-14T15:52:44Z
+  Updated: 2026-12-18T18:46:30Z
   Vendor: Panama Route
   Product Type: 
   Availability: Available
@@ -987,7 +987,7 @@
     Availability: Not Available
     Price: 86,00 € EUR
 - [BUD blu](https://panamaroute.com/products/bud-blu): T-shirt manica lunga collo Serafino
-  Updated: 2026-09-14T15:52:43Z
+  Updated: 2026-12-18T18:46:30Z
   Vendor: Panama Route
   Product Type: 
   Availability: Available
@@ -1011,7 +1011,7 @@
     Availability: Not Available
     Price: 86,00 € EUR
 - [DUKE latte](https://panamaroute.com/products/duke-latte-1): T-shirt manica lunga
-  Updated: 2026-12-10T20:59:05Z
+  Updated: 2026-12-18T18:46:32Z
   Vendor: Panama Route
   Product Type: 
   Availability: Available
@@ -1035,7 +1035,7 @@
     Availability: Not Available
     Price: 75,00 € EUR
 - [DUKE charcoal](https://panamaroute.com/products/duke-charcoal-1): T-shirt manica lunga
-  Updated: 2026-12-10T20:59:06Z
+  Updated: 2026-12-18T18:46:32Z
   Vendor: Panama Route
   Product Type: 
   Availability: Available
@@ -1059,7 +1059,7 @@
     Availability: Available
     Price: 75,00 € EUR
 - [DUKE blu](https://panamaroute.com/products/duke-blu-copia): T-shirt manica lunga
-  Updated: 2026-12-10T20:59:15Z
+  Updated: 2026-12-18T18:46:32Z
   Vendor: Panama Route
   Product Type: 
   Availability: Available
@@ -1083,7 +1083,7 @@
     Availability: Available
     Price: 75,00 € EUR
 - [HOODY 02 Blu](https://panamaroute.com/products/hoody-02-blu-1): felpa cappuccio
-  Updated: 2026-10-16T17:30:28Z
+  Updated: 2026-12-18T18:46:35Z
   Vendor: Panama Route
   Product Type: 
   Availability: Available
@@ -1107,7 +1107,7 @@
     Availability: Not Available
     Price: 240,00 € EUR
 - [HOODY 02 Asfalto](https://panamaroute.com/products/hoody-02-asfalto): felpa cappuccio
-  Updated: 2026-10-16T17:30:28Z
+  Updated: 2026-12-18T18:46:35Z
   Vendor: Panama Route
   Product Type: 
   Availability: Available
@@ -1131,7 +1131,7 @@
     Availability: Not Available
     Price: 240,00 € EUR
 - [HOODY 06 Grigio melange](https://panamaroute.com/products/hoody-06-grigio-melange): felpa cappuccio
-  Updated: 2026-10-16T17:30:28Z
+  Updated: 2026-12-18T18:46:35Z
   Vendor: Panama Route
   Product Type: 
   Availability: Available
@@ -1155,7 +1155,7 @@
     Availability: Not Available
     Price: 172,00 € EUR
 - [DOV asfalto](https://panamaroute.com/products/dove-asfalto): T-shirt manica corta
-  Updated: 2026-09-15T21:11:51Z
+  Updated: 2026-12-18T18:46:31Z
   Vendor: Panama Route
   Product Type: 
   Availability: Available
@@ -1179,7 +1179,7 @@
     Availability: Not Available
     Price: 67,00 € EUR
 - [DOV bosco](https://panamaroute.com/products/dove-bosco): T-shirt manica corta
-  Updated: 2026-09-15T21:11:25Z
+  Updated: 2026-12-18T18:46:31Z
   Vendor: Panama Route
   Product Type: 
   Availability: Available
@@ -1203,7 +1203,7 @@
     Availability: Not Available
     Price: 67,00 € EUR
 - [GARY 06 Grigio melange](https://panamaroute.com/products/gary-06-grigio-melange-copia): Cardigan con tasche
-  Updated: 2026-10-16T17:30:28Z
+  Updated: 2026-12-18T18:46:34Z
   Vendor: Panama Route
   Product Type: 
   Availability: Available
@@ -1227,7 +1227,7 @@
     Availability: Not Available
     Price: 192,00 € EUR
 - [JEFF 02 cammello](https://panamaroute.com/products/jeff-02-cammello): Felpa girocollo raglan
-  Updated: 2026-10-16T17:30:28Z
+  Updated: 2026-12-18T18:46:36Z
   Vendor: Panama Route
   Product Type: 
   Availability: Available
@@ -1251,7 +1251,7 @@
     Availability: Not Available
     Price: 220,00 € EUR
 - [JEFF 02 ocra](https://panamaroute.com/products/jeff-02-ocra): Felpa girocollo raglan
-  Updated: 2026-10-16T17:30:28Z
+  Updated: 2026-12-18T18:46:36Z
   Vendor: Panama Route
   Product Type: 
   Availability: Available
@@ -1275,7 +1275,7 @@
     Availability: Not Available
     Price: 220,00 € EUR
 - [JEFF 06 Grigio melange](https://panamaroute.com/products/jeff-06-grigio-melange-copia): Felpa girocollo con maniche raglan
-  Updated: 2026-11-16T18:17:15Z
+  Updated: 2026-12-18T18:46:37Z
   Vendor: Panama Route
   Product Type: 
   Availability: Available
@@ -1299,7 +1299,7 @@
     Availability: Not Available
     Price: 176,00 € EUR
 - [JEFF 06T Gardenia](https://panamaroute.com/products/jeff-06t-gardenia): Felpa girocollo con maniche raglan
-  Updated: 2026-11-21T10:27:35Z
+  Updated: 2026-12-18T18:46:37Z
   Vendor: Panama Route
   Product Type: 
   Availability: Available
@@ -1323,7 +1323,7 @@
     Availability: Not Available
     Price: 159,00 € EUR
 - [JEFF 06T Prugna](https://panamaroute.com/products/jeff-06t-prugna): Felpa girocollo con maniche raglan
-  Updated: 2026-10-16T17:30:28Z
+  Updated: 2026-12-18T18:46:37Z
   Vendor: Panama Route
   Product Type: 
   Availability: Available
@@ -1347,7 +1347,7 @@
     Availability: Not Available
     Price: 159,00 € EUR
 - [STEVE 01 Blu](https://panamaroute.com/products/steve-01-blu-2): Felpa girocollo con costine in lana
-  Updated: 2026-10-21T18:54:16Z
+  Updated: 2026-12-18T18:46:40Z
   Vendor: Panama Route
   Product Type: 
   Availability: Available
@@ -1371,7 +1371,7 @@
     Availability: Not Available
     Price: 156,00 € EUR
 - [STEVE 01 Mango](https://panamaroute.com/products/steve-01-mango): Felpa girocollo con costine in lana
-  Updated: 2026-09-15T21:16:45Z
+  Updated: 2026-12-18T18:46:40Z
   Vendor: Panama Route
   Product Type: 
   Availability: Available
@@ -1395,7 +1395,7 @@
     Availability: Not Available
     Price: 156,00 € EUR
 - [STEVE 01 Panna](https://panamaroute.com/products/steve-01-panna): Felpa girocollo
-  Updated: 2026-09-14T15:52:41Z
+  Updated: 2026-12-18T18:46:40Z
   Vendor: Panama Route
   Product Type: 
   Availability: Available
@@ -1419,7 +1419,7 @@
     Availability: Not Available
     Price: 156,00 € EUR
 - [STEVE 01 Bosco](https://panamaroute.com/products/steve-01-bosco): Felpa girocollo con costine in lana
-  Updated: 2026-09-15T21:15:28Z
+  Updated: 2026-12-18T18:46:40Z
   Vendor: Panama Route
   Product Type: 
   Availability: Available
@@ -1443,7 +1443,7 @@
     Availability: Not Available
     Price: 156,00 € EUR
 - [TONY 02 Tabacco](https://panamaroute.com/products/tony-02-tabacco): Jogger in lana con tasca laterale
-  Updated: 2026-09-14T16:06:08Z
+  Updated: 2026-12-18T18:46:42Z
   Vendor: Panama Route
   Product Type: 
   Availability: Available
@@ -1467,7 +1467,7 @@
     Availability: Not Available
     Price: 335,00 € EUR
 - [HENRY 06 Grigio melange](https://panamaroute.com/products/henry-06-grigio-melange-1): Jogger in felpa
-  Updated: 2026-09-14T16:06:08Z
+  Updated: 2026-12-18T18:46:35Z
   Vendor: Panama Route
   Product Type: 
   Availability: Available
@@ -1491,7 +1491,7 @@
     Availability: Not Available
     Price: 195,00 € EUR
 - [JOHN blu](https://panamaroute.com/products/john-blu-copia): Polo camicia jersey
-  Updated: 2026-10-16T17:30:28Z
+  Updated: 2026-12-18T18:46:37Z
   Vendor: Panama Route
   Product Type: 
   Availability: Available
@@ -1515,7 +1515,7 @@
     Availability: Not Available
     Price: 110,00 € EUR
 - [JOHN Celeste](https://panamaroute.com/products/john-celeste): Polo camicia jersey
-  Updated: 2026-10-16T17:30:28Z
+  Updated: 2026-12-18T18:46:37Z
   Vendor: Panama Route
   Product Type: 
   Availability: Available
@@ -1539,7 +1539,7 @@
     Availability: Not Available
     Price: 110,00 € EUR
 - [ROSS 06 Grigio melange](https://panamaroute.com/products/ross-06-grigio-melange): Pantalone in felpa
-  Updated: 2026-09-14T22:52:45Z
+  Updated: 2026-12-18T18:46:39Z
   Vendor: Panama Route
   Product Type: 
   Availability: Available
@@ -1563,7 +1563,7 @@
     Availability: Not Available
     Price: 155,00 € EUR
 - [TOMMY 02 Blu](https://panamaroute.com/products/tommy-02-blu): Bomber con bottoni
-  Updated: 2026-11-06T21:55:26Z
+  Updated: 2026-12-18T18:46:41Z
   Vendor: Panama Route
   Product Type: 
   Availability: Available
@@ -1587,7 +1587,7 @@
     Availability: Not Available
     Price: 335,00 € EUR
 - [ROBERT Cloud](https://panamaroute.com/products/robert-cloud): Camicia jersey
-  Updated: 2026-09-15T02:53:48Z
+  Updated: 2026-12-18T18:46:39Z
   Vendor: Panama Route
   Product Type: 
   Availability: Available
@@ -1611,7 +1611,7 @@
     Availability: Not Available
     Price: 119,00 € EUR
 - [ROBERT Stripe](https://panamaroute.com/products/robert-stripe): Camicia jersey
-  Updated: 2026-09-14T15:41:35Z
+  Updated: 2026-12-18T18:46:39Z
   Vendor: Panama Route
   Product Type: 
   Availability: Available
@@ -1635,7 +1635,7 @@
     Availability: Not Available
     Price: 119,00 € EUR
 - [STEVE 07 Blu marmato](https://panamaroute.com/products/steve-07-blu-marmato): Felpa girocollo con costine in lana
-  Updated: 2026-09-15T21:19:22Z
+  Updated: 2026-12-18T18:46:40Z
   Vendor: Panama Route
   Product Type: 
   Availability: Available
@@ -1659,7 +1659,7 @@
     Availability: Not Available
     Price: 259,00 € EUR
 - [STEVE 07 Forest/Blu (orange stitches)](https://panamaroute.com/products/steve-07-forest-blu): Felpa girocollo con costine in lana
-  Updated: 2026-09-15T21:14:56Z
+  Updated: 2026-12-18T18:46:41Z
   Vendor: Panama Route
   Product Type: 
   Availability: Available
@@ -1683,7 +1683,7 @@
     Availability: Not Available
     Price: 259,00 € EUR
 - [STEVE 07 Forest marmato](https://panamaroute.com/products/steve-07-forest-marmato): Felpa girocollo con costine in lana
-  Updated: 2026-09-15T21:14:16Z
+  Updated: 2026-12-18T18:46:41Z
   Vendor: Panama Route
   Product Type: 
   Availability: Available
@@ -1707,7 +1707,7 @@
     Availability: Not Available
     Price: 259,00 € EUR
 - [GARY 02 Grigio melange](https://panamaroute.com/products/gary-02-grigio-melange): Cardigan con tasche
-  Updated: 2026-09-14T16:06:07Z
+  Updated: 2026-12-18T18:46:34Z
   Vendor: Panama Route
   Product Type: 
   Availability: Available
@@ -1731,7 +1731,7 @@
     Availability: Not Available
     Price: 191,00 € EUR
 - [JEFF 02 Nero](https://panamaroute.com/products/jeff-02-nero-copia): Felpa girocollo raglan
-  Updated: 2026-09-15T03:40:27Z
+  Updated: 2026-12-18T18:46:36Z
   Vendor: Panama Route
   Product Type: 
   Availability: Available
@@ -1755,7 +1755,7 @@
     Availability: Available
     Price: 220,00 € EUR
 - [ETIENNE 25 Stone Wash](https://panamaroute.com/products/etienne-25-stone-wash): Pantaloni con laccio e tasconi in denim
-  Updated: 2026-10-26T11:48:32Z
+  Updated: 2026-12-18T18:46:33Z
   Vendor: Panama Route
   Product Type: 
   Availability: Available
@@ -1779,7 +1779,7 @@
     Availability: Not Available
     Price: 156,00 € EUR
 - [ETIENNE 25T Blu](https://panamaroute.com/products/etienne-25t-blu): Pantaloni con laccio e tasconi in denim sovratinto.
-  Updated: 2026-10-26T11:48:32Z
+  Updated: 2026-12-18T18:46:33Z
   Vendor: Panama Route
   Product Type: 
   Availability: Available
@@ -1803,7 +1803,7 @@
     Availability: Not Available
     Price: 156,00 € EUR
 - [ETIENNE 25T Bosco](https://panamaroute.com/products/etienne-25t-bosco): Pantaloni con laccio e tasconi in denim sovratinto.
-  Updated: 2026-10-26T11:48:32Z
+  Updated: 2026-12-18T18:46:33Z
   Vendor: Panama Route
   Product Type: 
   Availability: Available
@@ -1827,7 +1827,7 @@
     Availability: Not Available
     Price: 156,00 € EUR
 - [ETIENNE 25T Ocra](https://panamaroute.com/products/etienne-25t-bosco-copia): Pantaloni con laccio e tasconi in denim sovratinto.
-  Updated: 2026-10-26T11:48:32Z
+  Updated: 2026-12-18T18:46:33Z
   Vendor: Panama Route
   Product Type: 
   Availability: Available
@@ -1851,7 +1851,7 @@
     Availability: Not Available
     Price: 156,00 € EUR
 - [ETIENNE 26 Latte](https://panamaroute.com/products/etienne-26-latte): Pantaloni con laccio e tasconi in cotone pesante
-  Updated: 2026-11-01T16:45:50Z
+  Updated: 2026-12-18T18:46:34Z
   Vendor: Panama Route
   Product Type: 
   Availability: Available
@@ -1875,7 +1875,7 @@
     Availability: Not Available
     Price: 159,00 € EUR
 - [ETIENNE 26 Tabacco](https://panamaroute.com/products/etienne-26-latte-copia): Pantaloni con laccio e tasconi in cotone pesante
-  Updated: 2026-10-26T11:48:32Z
+  Updated: 2026-12-18T18:46:34Z
   Vendor: Panama Route
   Product Type: 
   Availability: Available
@@ -1899,7 +1899,7 @@
     Availability: Not Available
     Price: 159,00 € EUR
 - [TOMMY 02 Tabacco](https://panamaroute.com/products/tommy-02-tabacco): Bomber con bottoni
-  Updated: 2026-12-11T22:35:20Z
+  Updated: 2026-12-18T18:46:42Z
   Vendor: Panama Route
   Product Type: 
   Availability: Available
@@ -1926,40 +1926,40 @@
 ## Collections
 
 - [Home page](https://panamaroute.com/collections/frontpage)
-  Updated: 2026-07-18T09:00:26Z
+  Updated: 2026-12-17T04:29:27Z
   Total Products: 15
 - [T-shirt](https://panamaroute.com/collections/t-shirt)
-  Updated: 2026-02-24T10:07:49Z
+  Updated: 2026-12-17T04:29:28Z
   Total Products: 0
 - [Scarpe](https://panamaroute.com/collections/scarpe)
-  Updated: 2026-07-18T00:26:04Z
+  Updated: 2026-12-17T04:29:28Z
   Total Products: 4
 - [Maglie](https://panamaroute.com/collections/maglie)
-  Updated: 2026-02-24T10:07:50Z
+  Updated: 2026-12-17T04:29:28Z
   Total Products: 0
 - [Pantaloni](https://panamaroute.com/collections/pantaloni)
-  Updated: 2026-10-23T11:35:57Z
+  Updated: 2026-12-19T03:27:32Z
   Total Products: 30
 - [Cardigan](https://panamaroute.com/collections/cardigan)
-  Updated: 2026-11-21T12:30:02Z
+  Updated: 2026-12-19T03:27:32Z
   Total Products: 10
 - [Accessori](https://panamaroute.com/collections/accessori)
-  Updated: 2026-02-24T10:07:50Z
+  Updated: 2026-12-17T04:29:28Z
   Total Products: 0
 - [SS 25](https://panamaroute.com/collections/ss-25)
-  Updated: 2026-07-18T09:00:26Z
+  Updated: 2026-12-17T04:29:29Z
   Total Products: 12
 - [FW25/26](https://panamaroute.com/collections/fw25-26)
-  Updated: 2026-07-18T08:57:00Z
+  Updated: 2026-12-17T04:29:29Z
   Total Products: 17
 - [Shop](https://panamaroute.com/collections/shop)
-  Updated: 2026-12-11T22:35:14Z
+  Updated: 2026-12-19T03:27:32Z
   Total Products: 116
 - [SS 26](https://panamaroute.com/collections/spring-summer-26)
-  Updated: 2026-12-11T12:44:54Z
+  Updated: 2026-12-17T04:29:29Z
   Total Products: 55
 - [FW26/27](https://panamaroute.com/collections/fw26-27)
-  Updated: 2026-12-11T22:35:14Z
+  Updated: 2026-12-17T04:29:29Z
   Total Products: 24
 
 ## Store Pages
@@ -1978,7 +1978,7 @@
 ## Policies
 
 - [Privacy Policy](https://panamaroute.com/policies/privacy-policy)
-  Updated: 2026-12-09T07:17:21Z
+  Updated: 2026-12-15T19:59:46Z
 - [Shipping Policy](https://panamaroute.com/policies/shipping-policy)
   Updated: 2026-11-05T04:44:36Z
 - [Refund Policy](https://panamaroute.com/policies/refund-policy)
