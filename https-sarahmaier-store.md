@@ -9,13 +9,13 @@
 - Created At: 2020-11-02T16:08:42Z
 - Contact Email: claudiamadaleno@sarahmaier.store
 - Contact Phone: +351913522163
-- Updated At: 2026-12-13T00:46:10.127Z
+- Updated At: 2026-12-20T00:48:05.733Z
 
 ## Products
 
 - [Paris 01 Black | Women's shoes | High heel black shoes](https://sarahmaier.store/products/paris-01-black): Paris 01 black
 Have you ever dreamed with a classic high heel shoe both irreverent and bold? If so,  this is the model you are looking for.
-  Updated: 2026-11-30T20:51:31Z
+  Updated: 2026-12-17T13:52:11Z
   Vendor: Sarah Maier
   Product Type: PUMPS
   Availability: Available
@@ -40,7 +40,7 @@ Have you ever dreamed with a classic high heel shoe both irreverent and bold? If
     Price: €370.00 EUR
 - [Paris 01 Beige High heel. In leather. Made in Portugal](https://sarahmaier.store/products/paris-01-beige): paris 01 beige
 Inspired by a classic high heel shoe by Sarah Maier. So, this is the model you are looking for, a classic beige high-heeled shoe mounted.
-  Updated: 2026-11-30T20:51:29Z
+  Updated: 2026-12-17T13:52:12Z
   Vendor: Sarah Maier
   Product Type: PUMPS
   Availability: Available
@@ -64,7 +64,7 @@ Inspired by a classic high heel shoe by Sarah Maier. So, this is the model you a
     Availability: Available
     Price: €370.00 EUR
 - [PARIS SAPPHIRE - Blue Leather Pumps with Sculptural Metal Heel](https://sarahmaier.store/products/paris-01-blue): Handcrafted in Italy using vegetable-tanned blue leather, the Paris Sapphire pumps feature a stunning 9cm sculptural metal heel. We designed this bold stiletto to blend classic elegance with modern irreverence.
-  Updated: 2026-10-09T01:08:51Z
+  Updated: 2026-12-17T13:52:12Z
   Vendor: Sarah Maier
   Product Type: PUMPS
   Availability: Available
@@ -88,7 +88,7 @@ Inspired by a classic high heel shoe by Sarah Maier. So, this is the model you a
     Availability: Available
     Price: €370.00 EUR
 - [Milan 01 Black | Women's shoes | High heel black sandals](https://sarahmaier.store/products/milan-01-black): When less is more! The lines may be simple but the leather with snake patterns and the high heel in black metal stylized with the brand's logo transform this sandal
-  Updated: 2026-11-26T02:38:53Z
+  Updated: 2026-12-17T13:52:12Z
   Vendor: Sarah Maier
   Product Type: SANDALS
   Availability: Available
@@ -112,7 +112,7 @@ Inspired by a classic high heel shoe by Sarah Maier. So, this is the model you a
     Availability: Available
     Price: €375.00 EUR
 - [Huambo 01 black | Women's shoes | Flat black sandals](https://sarahmaier.store/products/huambo-01-black): Simple and beautiful! The straps are embellished by the fabric patterns and blend perfectly with the simple lines of these flat sandals. Ideal to make perfect even t
-  Updated: 2026-12-02T18:13:01Z
+  Updated: 2026-12-17T13:52:13Z
   Vendor: Sarah Maier
   Product Type: SANDALS
   Availability: Available
@@ -136,7 +136,7 @@ Inspired by a classic high heel shoe by Sarah Maier. So, this is the model you a
     Availability: Available
     Price: €150.00 EUR
 - [HUAMBO IVORY - Patterned Fabric & Suede Flat Sandals](https://sarahmaier.store/products/huambo-01-white): Handcrafted in Italy using patterned fabric and soft suede, the Huambo Ivory sandals feature a simple, elegant flat silhouette. We designed this comfortable summer shoe to elevate your everyday look.
-  Updated: 2026-12-02T17:33:36Z
+  Updated: 2026-12-17T13:52:13Z
   Vendor: Sarah Maier
   Product Type: SANDALS
   Availability: Available
@@ -160,7 +160,7 @@ Inspired by a classic high heel shoe by Sarah Maier. So, this is the model you a
     Availability: Available
     Price: €150.00 EUR
 - [HUAMBO CAMEL - Handcrafted Suede & Fabric Flat Sandals](https://sarahmaier.store/products/huambo-01-camel): Handcrafted in Portugal, the Huambo Camel sandals blend soft suede with unique patterned fabric. We designed these flats for effortless summer style and all-day comfort.
-  Updated: 2026-12-01T19:21:33Z
+  Updated: 2026-12-17T13:52:14Z
   Vendor: Sarah Maier
   Product Type: SANDALS
   Availability: Available
@@ -184,7 +184,7 @@ Inspired by a classic high heel shoe by Sarah Maier. So, this is the model you a
     Availability: Available
     Price: €150.00 EUR
 - [PRETORIA NOIR - Minimalist Black Leather Sneakers | Sarah Maier](https://sarahmaier.store/products/pretoria-01-black): Handcrafted in Italy from premium calf leather, the Volt Horizon sneakers feature a timeless grey finish with a comfortable 25mm rubber sole. We designed this pair for versatile, everyday elegance.
-  Updated: 2026-12-03T22:05:36Z
+  Updated: 2026-12-17T13:52:14Z
   Vendor: Sarah Maier
   Product Type: SNEAKERS
   Availability: Available
@@ -209,7 +209,7 @@ Inspired by a classic high heel shoe by Sarah Maier. So, this is the model you a
     Price: €320.00 EUR
 - [Pretoria white | Women's shoes | White and gold sneaker](https://sarahmaier.store/products/pretoria-white): Pretoria white
 Simple and elegant lines, the white color combined with the white sole, are the elements that stand out in these comfortable. Made in Italy. Leather.
-  Updated: 2026-12-03T22:05:36Z
+  Updated: 2026-12-17T13:52:15Z
   Vendor: Sarah Maier
   Product Type: SNEAKERS
   Availability: Available
@@ -233,7 +233,7 @@ Simple and elegant lines, the white color combined with the white sole, are the
     Availability: Available
     Price: €320.00 EUR
 - [Pretória 02 white | Women's shoes | White ankle sneaker](https://sarahmaier.store/products/pretoria-02-white): Style, shine and comfort! Those words define this ankle sneakers covered in swarovski crystals on both sides and will make you the center of attention wherever you g
-  Updated: 2026-12-03T22:05:38Z
+  Updated: 2026-12-17T13:52:15Z
   Vendor: Sarah Maier
   Product Type: SNEAKERS
   Availability: Available
@@ -257,7 +257,7 @@ Simple and elegant lines, the white color combined with the white sole, are the
     Availability: Available
     Price: €510.00 EUR
 - [PRETORIA CRYSTAL - Black Crystal Embellished Sneakers](https://sarahmaier.store/products/pretoria-02-black): Handcrafted in Italy using black calf leather and Swarovski crystals, the Pretoria Crystal high-top sneakers blend luxury with street style. We designed this statement pair for everyday comfort and undeniable shine.
-  Updated: 2026-12-03T22:05:39Z
+  Updated: 2026-12-17T13:52:15Z
   Vendor: Sarah Maier
   Product Type: SNEAKERS
   Availability: Available
@@ -281,7 +281,7 @@ Simple and elegant lines, the white color combined with the white sole, are the
     Availability: Available
     Price: €510.00 EUR
 - [MILAN DESERT - Camel Snake-Embossed Pumps | Sarah Maier](https://sarahmaier.store/products/milan-01-camel): Handcrafted in Italy using suede and snake-engraved goat leather, the Milan Desert pumps feature a stunning 9cm golden metal heel. We designed this camel-toned stiletto for timeless, versatile elegance.
-  Updated: 2026-11-26T02:38:55Z
+  Updated: 2026-12-17T13:52:16Z
   Vendor: Sarah Maier
   Product Type: SANDALS
   Availability: Available
@@ -305,7 +305,7 @@ Simple and elegant lines, the white color combined with the white sole, are the
     Availability: Available
     Price: €375.00 EUR
 - [MILAN SERPENTINE - Petrol Snake-Embossed Pumps](https://sarahmaier.store/products/milan-petrol-and-metallic): Handcrafted in Italy using suede and snake-engraved goat leather, the Milan Serpentine pumps feature a striking 9cm sculptural metal heel. We designed this petrol-hued stiletto to blend bold texture with modern artistry.
-  Updated: 2026-11-26T02:38:57Z
+  Updated: 2026-12-17T13:52:16Z
   Vendor: Sarah Maier
   Product Type: SANDALS
   Availability: Available
@@ -329,7 +329,7 @@ Simple and elegant lines, the white color combined with the white sole, are the
     Availability: Available
     Price: €375.00 EUR
 - [London 01 black | Women's shoes | Black high heel ankle boots](https://sarahmaier.store/products/london-01-black): An elegant and original heel makes all the difference! Sarah Maier's black ankle boots has simple lines but the 9 cm high heel in black metal transform this pair of shoes into an irreverent, unique and original ones.
-  Updated: 2026-11-29T18:53:41Z
+  Updated: 2026-12-17T13:52:17Z
   Vendor: Sarah Maier
   Product Type: BOOTS
   Availability: Available
@@ -353,7 +353,7 @@ Simple and elegant lines, the white color combined with the white sole, are the
     Availability: Available
     Price: €435.00 EUR
 - [London 01 taupe | Women's shoes | High heel ankle boots](https://sarahmaier.store/products/london-01-taupe): An elegant and original heel makes all the difference! Sarah Maier's taupe ankle boots has simple lines but the 9 cm high heel in golden metal transform this pair of
-  Updated: 2026-12-03T22:05:34Z
+  Updated: 2026-12-17T13:52:17Z
   Vendor: Sarah Maier
   Product Type: BOOTS
   Availability: Available
@@ -377,7 +377,7 @@ Simple and elegant lines, the white color combined with the white sole, are the
     Availability: Available
     Price: €435.00 EUR
 - [LISBON TAUPE - Elegant Vegetable-Tanned Leather Flats](https://sarahmaier.store/products/london-01-petrol-and-metallic): Handcrafted using eco-friendly vegetable-tanned leather, the Lisbon Taupe flats feature a sophisticated pointed toe and a jeweled ankle strap. We designed these for effortless style and all-day comfort.
-  Updated: 2026-12-03T22:05:32Z
+  Updated: 2026-12-17T13:52:18Z
   Vendor: Sarah Maier
   Product Type: BOOTS
   Availability: Available
@@ -401,7 +401,7 @@ Simple and elegant lines, the white color combined with the white sole, are the
     Availability: Available
     Price: €435.00 EUR
 - [Lisbon 01 black | Women's shoes | Flat elegant black shoes](https://sarahmaier.store/products/lisbon-01-black): Discover the Lisbon Black Women's Shoes – flat, elegant, and perfect for any occasion. These versatile black shoes combine style and comfort effortlessly.
-  Updated: 2026-10-28T01:11:41Z
+  Updated: 2026-12-17T13:52:18Z
   Vendor: Sarah Maier
   Product Type: 
   Availability: Available
@@ -425,7 +425,7 @@ Simple and elegant lines, the white color combined with the white sole, are the
     Availability: Available
     Price: €270.00 EUR
 - [Lisbon 01 beige | Women's shoes | Flat leather beige shoes](https://sarahmaier.store/products/lisbon-01-beige): Style and elegance even on your busiest days! For women who need flat and comfortable shoes but do not abdicate of an elegant and glamorous style these are your per
-  Updated: 2026-10-28T01:11:41Z
+  Updated: 2026-12-17T13:52:19Z
   Vendor: Sarah Maier
   Product Type: 
   Availability: Available
@@ -449,7 +449,7 @@ Simple and elegant lines, the white color combined with the white sole, are the
     Availability: Available
     Price: €270.00 EUR
 - [LISBON TAUPE - Elegant Leather Flats with Embellished Ankle Strap](https://sarahmaier.store/products/lisbon-01-taupe): Handcrafted in Portugal from vegetable-tanned taupe leather, the Lisbon flats feature a pointed toe and a jeweled ankle strap. We designed these elegant shoes to offer all-day comfort without sacrificing style.
-  Updated: 2026-10-05T01:15:21Z
+  Updated: 2026-12-17T13:52:19Z
   Vendor: Sarah Maier
   Product Type: 
   Availability: Available
@@ -473,7 +473,7 @@ Simple and elegant lines, the white color combined with the white sole, are the
     Availability: Available
     Price: €270.00 EUR
 - [CUBA 01 Raffia Hat by Sarah Maier made in France](https://sarahmaier.store/products/cuba-01-raffia): Summer escapes are the best time to add some spice to your outfits. CUBA 01 will do the job for you and make all men's heads turn! Made of extra-fine ivory raffia th
-  Updated: 2026-10-05T01:15:20Z
+  Updated: 2026-12-17T13:52:19Z
   Vendor: Sarah Maier
   Product Type: ACCESSORIES
   Availability: Available
@@ -488,7 +488,7 @@ Simple and elegant lines, the white color combined with the white sole, are the
     Availability: Available
     Price: €190.00 EUR
 - [CUBA RAFFIA GIVES SPICE TO OUTFITS FOR SUMMER ESCAPES](https://sarahmaier.store/products/cuba-raffia): Summer escapes are the best time to add some spice to your outfits. CUBA 02 will do the job for you and make all men's heads turn! Made of extra-fine ivory raffia.
-  Updated: 2026-10-05T01:15:20Z
+  Updated: 2026-12-17T13:52:20Z
   Vendor: Sarah Maier
   Product Type: ACCESSORIES
   Availability: Available
@@ -507,7 +507,7 @@ Leather lining.
 One buttoned coin compartment, three card slots (two in the back and one on top)
 Color: Pink
 Sarah Maier gold-press
-  Updated: 2026-10-05T01:15:21Z
+  Updated: 2026-12-17T13:52:20Z
   Vendor: Sarah Maier
   Product Type: ACCESSORIES - WOMAN
   Availability: Available
@@ -519,7 +519,7 @@ Leather lining
 One buttoned coin compartment, three card slots (two in the back and one on top)
 Color: Green
 Sarah Maier gold-
-  Updated: 2026-10-05T01:15:21Z
+  Updated: 2026-12-17T13:52:21Z
   Vendor: Sarah Maier
   Product Type: ACCESSORIES - WOMAN
   Availability: Available
@@ -531,7 +531,7 @@ Five card slots (two in front, two in the back, and one on top)
 Color: Black
 Sarah Maier gold-pressed brand
 Mad
-  Updated: 2026-10-05T01:15:21Z
+  Updated: 2026-12-17T13:52:21Z
   Vendor: SarahMaier
   Product Type: ACCESSORIES - MAN
   Availability: Available
@@ -543,7 +543,7 @@ Five card slots (two in front, two in the back, and one on top)
 Color: Blue
 Sarah Maier gold-pressed brand
 Made
-  Updated: 2026-10-05T01:15:21Z
+  Updated: 2026-12-17T13:52:21Z
   Vendor: Sarah Maier
   Product Type: ACCESSORIES - MAN
   Availability: Available
@@ -551,14 +551,14 @@ Made
   Price: €400.00 EUR
 - [Buenos Aires a elegant and sophisticated shinny pouch.](https://sarahmaier.store/products/buenos-aires): Buenos Aires.
 An elegant and shophisticated pouch in shiny leather.One buttoned compartment.We only make this model by order in any color/material. Made in Italy.
-  Updated: 2026-10-05T01:15:21Z
+  Updated: 2026-12-17T13:52:22Z
   Vendor: Sarah Maier
   Product Type: ACCESSORIES - WOMAN
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0510/3173/6470/files/139A6387.jpg?v=1712083660
   Price: €2,600.00 EUR
 - [AURIGA VERDANT - Green Laminated Leather Caged Mules](https://sarahmaier.store/products/auriga-green-sandals): Handcrafted in Italy using high-shine laminated leather, the Auriga Verdant mules feature a retro cage design and a comfortable block heel. We designed this green slip-on sandal to add a fresh, metallic pop to your wardrobe.
-  Updated: 2026-11-24T03:15:46Z
+  Updated: 2026-12-17T13:52:22Z
   Vendor: Sarah Maier
   Product Type: SANDALS
   Availability: Available
@@ -588,7 +588,7 @@ An elegant and shophisticated pouch in shiny leather.One buttoned compartment.We
     Availability: Available
     Price: €335.00 EUR
 - [VELA ARGENT - Silver Laminated Leather Sandals | Sarah Maier](https://sarahmaier.store/products/silver-sandals): Handcrafted in Italy from high-shine laminated leather, the Vela Argent sandals feature a retro cage design and a comfortable block heel. We designed this pair to add a timeless metallic touch to any outfit.
-  Updated: 2026-11-25T01:39:02Z
+  Updated: 2026-12-17T13:52:23Z
   Vendor: Sarah Maier
   Product Type: SANDALS
   Availability: Available
@@ -618,7 +618,7 @@ An elegant and shophisticated pouch in shiny leather.One buttoned compartment.We
     Availability: Available
     Price: €335.00 EUR
 - [FUCHSIA VIVID - Pink Laminated Leather Mules | Sarah Maier](https://sarahmaier.store/products/fuchsia-sandals): Handcrafted in Italy using high-shine laminated leather, the Fuchsia Vivid mules feature a retro cage design and a comfortable block heel. We designed this vibrant pink sandal to add a joyful pop of color to your summer wardrobe.
-  Updated: 2026-11-24T03:15:49Z
+  Updated: 2026-12-17T13:52:23Z
   Vendor: Sarah Maier
   Product Type: SANDALS
   Availability: Available
@@ -649,7 +649,7 @@ An elegant and shophisticated pouch in shiny leather.One buttoned compartment.We
     Price: €335.00 EUR
 - [TURQUOISE SANDALS made in Italy by Sarah Maier](https://sarahmaier.store/products/turquoise-sandals): SANDAL S2 Turquoise
 Sarah Maier's sandals are topped with the label's 'Ʌ' plaque. They've been crafted in Italy from textured-leather that gets softer over time, so
-  Updated: 2026-11-25T01:39:03Z
+  Updated: 2026-12-17T13:52:24Z
   Vendor: Sarah Maier
   Product Type: SANDALS
   Availability: Available
@@ -679,7 +679,7 @@ Sarah Maier's sandals are topped with the label's 'Ʌ' plaque. They've been craf
     Availability: Available
     Price: €335.00 EUR
 - [TIBESTI NEUTRAL - Beige Textured Leather Sandals](https://sarahmaier.store/products/tibesti-neutral-sandals): Handcrafted in Italy from soft textured leather, the Tibesti Neutral sandals feature Sarah Maier's signature 'Ʌ' plaque. We designed these flats for versatile summer elegance and all-day comfort.
-  Updated: 2026-11-25T01:39:02Z
+  Updated: 2026-12-17T13:52:24Z
   Vendor: Sarah Maier
   Product Type: SANDALS
   Availability: Available
@@ -709,7 +709,7 @@ Sarah Maier's sandals are topped with the label's 'Ʌ' plaque. They've been craf
     Availability: Available
     Price: €335.00 EUR
 - [TRITONE BLUE - Italian Laminated Leather Mules | Sarah Maier](https://sarahmaier.store/products/tritone-blue-sandals): Handcrafted in Italy, these Tritone Blue sandals feature a retro cage design in shiny laminated leather. We designed them to look unique and feel comfortable, whether you wear them with jeans or a dress.
-  Updated: 2026-11-25T01:39:04Z
+  Updated: 2026-12-17T13:52:24Z
   Vendor: Sarah Maier
   Product Type: SANDALS
   Availability: Available
@@ -739,7 +739,7 @@ Sarah Maier's sandals are topped with the label's 'Ʌ' plaque. They've been craf
     Availability: Available
     Price: €345.00 EUR
 - [ERIS FUCHSIA WAVE Women's Leather Mule Heels | Sarah Maier](https://sarahmaier.store/products/eris-fuchsia-sandals): Handcrafted Italian leather mule heels in metallic fuchsia. Mid-height block heel, sculptural design, premium comfort. Made in Italy. Shop now.
-  Updated: 2026-11-24T03:15:45Z
+  Updated: 2026-12-17T13:52:25Z
   Vendor: Sarah Maier
   Product Type: SANDALS
   Availability: Available
@@ -769,7 +769,7 @@ Sarah Maier's sandals are topped with the label's 'Ʌ' plaque. They've been craf
     Availability: Available
     Price: €345.00 EUR
 - [RADIANT MULE - Metallic Italian Leather Sandals | Sarah Maier](https://sarahmaier.store/products/radiant-sandals): Handcrafted in Italy, the Radiant Mule features a retro cage design in galvanized metallic leather. We designed these block-heel sandals to stay comfortable all night, from dinner to the dance floor.
-  Updated: 2026-11-25T01:39:00Z
+  Updated: 2026-12-17T13:52:25Z
   Vendor: Sarah Maier
   Product Type: SANDALS
   Availability: Available
@@ -799,7 +799,7 @@ Sarah Maier's sandals are topped with the label's 'Ʌ' plaque. They've been craf
     Availability: Not Available
     Price: €345.00 EUR
 - [CETUS ORANGE - Italian Laminated Leather Sandals | Sarah Maier](https://sarahmaier.store/products/cetus-orange-sandals): We handcrafted the Cetus Orange sandals in Italy using bright laminated leather. With a square toe and stable block heel, they offer all-day comfort and a pop of color for your summer outfits.
-  Updated: 2026-11-24T03:15:47Z
+  Updated: 2026-12-17T13:52:26Z
   Vendor: Sarah Maier
   Product Type: SANDALS
   Availability: Available
@@ -829,7 +829,7 @@ Sarah Maier's sandals are topped with the label's 'Ʌ' plaque. They've been craf
     Availability: Available
     Price: €385.00 EUR
 - [VELA VERDANT - Green Laminated Leather Sandal](https://sarahmaier.store/products/vela-green-sandals): Handcrafted in Italy using high-shine laminated leather, the Vela Verdant sandals feature a chic square toe and comfortable block heel. We designed this pair to bring a fresh, vibrant pop of color to your wardrobe.
-  Updated: 2026-11-25T01:39:05Z
+  Updated: 2026-12-17T13:52:26Z
   Vendor: Sarah Maier
   Product Type: SANDALS
   Availability: Available
@@ -859,7 +859,7 @@ Sarah Maier's sandals are topped with the label's 'Ʌ' plaque. They've been craf
     Availability: Available
     Price: €385.00 EUR
 - [LAVENDER HAZE - Embellished Suede Block Heel Sandals](https://sarahmaier.store/products/lavander-sandals): Handcrafted in Italy, the Lavender Haze sandals feature soft suede embellished with sparkling rhinestones. We designed these block-heel sandals to add a touch of glamour to your eveningwear while keeping you comfortable.
-  Updated: 2026-11-25T01:39:00Z
+  Updated: 2026-12-17T13:52:27Z
   Vendor: Sarah Maier
   Product Type: SANDALS
   Availability: Available
@@ -889,7 +889,7 @@ Sarah Maier's sandals are topped with the label's 'Ʌ' plaque. They've been craf
     Availability: Available
     Price: €410.00 EUR
 - [ERIS VIVID - Pink & Green Laminated Leather Sneakers](https://sarahmaier.store/products/pink-green-sneakers): Handcrafted in Italy, the Eris Vivid sneakers combine white calf leather with bold pink laminated and green accents. We designed this playful, colorful pair to brighten up your everyday style.
-  Updated: 2026-11-30T20:51:25Z
+  Updated: 2026-12-17T13:52:27Z
   Vendor: Sarah Maier
   Product Type: SNEAKERS
   Availability: Available
@@ -916,7 +916,7 @@ Sarah Maier's sandals are topped with the label's 'Ʌ' plaque. They've been craf
     Availability: Available
     Price: €335.00 EUR
 - [PULSE AZURE - Men's Blue Leather Sneakers | Sarah Maier](https://sarahmaier.store/products/blue-sneakers): Handcrafted in Italy from smooth calf leather, the Pulse Azure sneakers feature a vibrant blue finish. We designed this low-profile sneaker to bring a sophisticated pop of color to your everyday wardrobe.
-  Updated: 2026-12-01T19:21:34Z
+  Updated: 2026-12-17T13:52:27Z
   Vendor: Sarah Maier
   Product Type: SNEAKERS MAN
   Availability: Available
@@ -943,7 +943,7 @@ Sarah Maier's sandals are topped with the label's 'Ʌ' plaque. They've been craf
     Availability: Available
     Price: €345.00 EUR
 - [RAINBOW PRISM - Women's White Leather Sneakers | Sarah Maier](https://sarahmaier.store/products/rainbow-sneakers-woman): Handcrafted in Italy using premium white calf leather, the Rainbow Prism sneakers feature a vibrant, hand-embroidered rainbow detail. We designed this pair to bring a joyful pop of color to your daily stride.
-  Updated: 2026-11-26T02:38:53Z
+  Updated: 2026-12-17T13:52:28Z
   Vendor: Sarah Maier
   Product Type: SNEAKERS
   Availability: Available
@@ -984,7 +984,7 @@ Sarah Maier's sandals are topped with the label's 'Ʌ' plaque. They've been craf
 - [BARBIE PLATFORMS - Inspired in 90's platforms and Barbie film](https://sarahmaier.store/products/barbie-platforms): Barbie Platforms are inspired in the 90's and fits normal take normal size
 Italian size,Heel measures approximately 110 mm /1.5 inches platform
 Pink leather calf
-  Updated: 2026-11-24T03:15:42Z
+  Updated: 2026-12-17T13:52:28Z
   Vendor: Sarah Maier
   Product Type: SANDALS
   Availability: Available
@@ -1014,7 +1014,7 @@ Pink leather calf
     Availability: Available
     Price: €475.00 EUR
 - [VOLT EMBER - Women's Grey & Orange Leather Sneakers](https://sarahmaier.store/products/grey-and-orange): Handcrafted in Italy, the Volt Ember sneakers combine premium grey calf leather with a vibrant orange signature. We designed this pair to add a modern, energetic touch to your everyday wardrobe.
-  Updated: 2026-11-26T02:38:52Z
+  Updated: 2026-12-17T13:52:29Z
   Vendor: Sarah Maier
   Product Type: SNEAKERS
   Availability: Available
@@ -1043,7 +1043,7 @@ Pink leather calf
 - [Grey Sneakers by Sarah Maier. Made in Italy. 100% Leather](https://sarahmaier.store/products/grey-sneakers): Grey Sneakers
 Rubber sole measures approximately 25mm/ 1 inch. GREY leather(Calf). 
 Lace-up front. Brand’s logo impressed in both sneaker tongue.
-  Updated: 2026-11-30T20:51:24Z
+  Updated: 2026-12-17T13:52:29Z
   Vendor: Sarah Maier
   Product Type: SNEAKERS
   Availability: Available
@@ -1070,7 +1070,7 @@ Lace-up front. Brand’s logo impressed in both sneaker tongue.
     Availability: Available
     Price: €345.00 EUR
 - [AMARANTO LUXE - Wine Red Textured Leather Sandals | Sarah Maier](https://sarahmaier.store/products/amaranto-sandals): Handcrafted in Italy from soft textured leather, the Amaranto Luxe sandals feature Sarah Maier's signature 'Ʌ' plaque. We designed these flats for effortless elegance and all-day walking comfort.
-  Updated: 2026-11-24T03:15:44Z
+  Updated: 2026-12-17T13:52:30Z
   Vendor: Sarah Maier
   Product Type: SANDALS
   Availability: Available
@@ -1104,7 +1104,7 @@ Thanks to the block heels and squared toes SM pumps feel playful and retro.
 Laminated-leather. 
 Fits true (normal size).
 Heel measures +/- 110mm
-  Updated: 2026-11-25T01:38:57Z
+  Updated: 2026-12-17T13:52:30Z
   Vendor: Sarah Maier
   Product Type: PUMPS
   Availability: Available
@@ -1139,7 +1139,7 @@ Italian size
 Heel measures approximately 110 mm
 Neutral patant-leather (calf)
 Classic and elegant
-  Updated: 2026-11-26T02:39:43Z
+  Updated: 2026-12-17T13:52:30Z
   Vendor: Sarah Maier
   Product Type: PUMPS
   Availability: Available
@@ -1169,7 +1169,7 @@ Classic and elegant
     Availability: Available
     Price: €450.00 EUR
 - [CUBANITA VERDE - Green Laminated Platform Sandals](https://sarahmaier.store/products/cubanita-sandals): Handcrafted in Italy from green laminated leather, the Cubanita Verde sandals feature a 110mm heel and 1.5-inch platform. We designed these bold platforms for vibrant style and confident height.
-  Updated: 2026-11-24T03:15:50Z
+  Updated: 2026-12-17T13:52:31Z
   Vendor: Sarah Maier
   Product Type: SANDALS
   Availability: Available
@@ -1202,7 +1202,7 @@ Classic and elegant
 Denim Boots heel measures 110 mm
 Denim light blue with rhinestones
 Zip fastening along side...
-  Updated: 2026-11-24T03:15:43Z
+  Updated: 2026-12-17T13:52:31Z
   Vendor: Sarah Maier
   Product Type: BOOTS
   Availability: Available
@@ -1232,7 +1232,7 @@ Zip fastening along side...
     Availability: Available
     Price: €560.00 EUR
 - [SIENNA KNEE-HIGH - Light Brown Leather Heeled Boots](https://sarahmaier.store/products/knee-boots): Handcrafted in Italy from smooth light brown leather, the Sienna Knee-High boots feature a 110mm heel and a perfect glove-like fit. We designed these elegant boots for timeless sophistication and comfort.
-  Updated: 2026-11-25T01:38:57Z
+  Updated: 2026-12-17T13:52:32Z
   Vendor: Sarah Maier
   Product Type: BOOTS
   Availability: Available
@@ -1262,7 +1262,7 @@ Zip fastening along side...
     Availability: Available
     Price: €625.00 EUR
 - [SM Gift Card: for Every Occasion | Grab Now!!...](https://sarahmaier.store/products/sm-gift-card): Still have a gift card to spend? Get in touch with us and we'll help you place your order. Don't forgot any existing boxed and SM GIFT CARD are valid 12 months....
-  Updated: 2026-10-05T01:15:22Z
+  Updated: 2026-12-17T13:52:32Z
   Vendor: Sarah Maier
   Product Type: GIFTCARDS
   Availability: Available
@@ -1280,7 +1280,7 @@ Zip fastening along side...
     Availability: Available
     Price: €50.00 EUR
 - [VOLT EMBER - Grey & Orange Leather Sneakers | Sarah Maier](https://sarahmaier.store/products/grey-orange-sneakers-man): Handcrafted in Italy, the Volt Ember sneakers combine premium grey calf leather with a bold orange signature accent. We designed this pair to add a spark of energy to your minimalist wardrobe.
-  Updated: 2026-11-30T20:51:34Z
+  Updated: 2026-12-17T13:52:33Z
   Vendor: Sarah Maier
   Product Type: SNEAKERS MAN
   Availability: Available
@@ -1305,7 +1305,7 @@ Zip fastening along side...
     Price: €345.00 EUR
 - [VOLT HORIZON - Men's Grey Leather Sneakers | Sarah Maier](https://sarahmaier.store/products/grey-sneakers-man): Grey Sneakers Man
 Rubber sole measures approximately 25mm/ 1 inch. GREY leather(Calf). Lace-up front. Brand’s logo impressed in both sneaker tongue and on the back.
-  Updated: 2026-12-01T19:21:33Z
+  Updated: 2026-12-17T13:52:33Z
   Vendor: Sarah Maier
   Product Type: SNEAKERS MAN
   Availability: Available
@@ -1334,7 +1334,7 @@ Rubber sole measures approximately 25mm/ 1 inch. GREY leather(Calf). Lace-up fro
 - [RAINBOW SNEAKERS - LUXURY WHITE LEATHER COMFORT ALL GENDERS](https://sarahmaier.store/products/rainbow-sneakers): Rainbow Sneakers Rubber sole measures approximately 25mm/ 1 inch. White leather (Calf).  
 Lace-up front. Rainbow embroidery at side. 
 Brand’s logo impressed.
-  Updated: 2026-12-02T17:34:48Z
+  Updated: 2026-12-17T13:52:33Z
   Vendor: Sarah Maier
   Product Type: SNEAKERS MAN
   Availability: Available
@@ -1358,7 +1358,7 @@ Brand’s logo impressed.
     Availability: Available
     Price: €335.00 EUR
 - [NIX CRIMSON - Red Croco Leather Mules | Sarah Maier](https://sarahmaier.store/products/nix-rd-croco-sandals): Handcrafted in Italy using faux crocodile-embossed leather, the Nix Crimson mules feature a bold square toe and a 60mm heel. We designed this vibrant red sandal to add a daring pop of color to any outfit.
-  Updated: 2026-10-05T01:15:21Z
+  Updated: 2026-12-17T13:52:34Z
   Vendor: Sarah Maier
   Product Type: SANDALS
   Availability: Available
@@ -1389,7 +1389,7 @@ Brand’s logo impressed.
     Price: €370.00 EUR
 - [Victoria](https://sarahmaier.store/products/victoria): If you're thinking to investing in ballet flats, Sarah Maier ' Victoria' is the ultimate choice. They're crafted by expert artisans from nappa leather with tull bow and and Double Bow' pair is topped with glistening crystals.The flat  is between glamour and comfort.
 Fits true, take your normal size.
-  Updated: 2026-10-16T14:37:06Z
+  Updated: 2026-12-17T13:52:34Z
   Vendor: Sarah Maier
   Product Type: 
   Availability: Available
@@ -1419,7 +1419,7 @@ Fits true, take your normal size.
     Availability: Available
     Price: €350.00 EUR
 - [COCO SARAH - Black Nappa Leather Slingback Pumps](https://sarahmaier.store/products/coco-sarah-black): Handcrafted in Italy from ultra-soft black Nappa leather, the Coco Sarah slingbacks feature a practical low stiletto heel. We designed this classic pump for effortless everyday elegance.
-  Updated: 2026-12-01T19:21:39Z
+  Updated: 2026-12-17T13:52:35Z
   Vendor: Sarah Maier
   Product Type: PUMPS
   Availability: Available
@@ -1449,7 +1449,7 @@ Fits true, take your normal size.
     Availability: Available
     Price: €400.00 EUR
 - [COCO SARAH - Elegant Nappa Slingback Pumps](https://sarahmaier.store/products/coco-sarah): Handcrafted in Italy from soft Nappa leather, the Coco Sarah slingback pumps feature a practical low stiletto heel. We designed this elegant pair for timeless, comfortable sophistication.
-  Updated: 2026-12-01T19:21:38Z
+  Updated: 2026-12-17T13:52:35Z
   Vendor: Sarah Maier
   Product Type: PUMPS
   Availability: Available
@@ -1483,7 +1483,7 @@ They're crafted in Italy from  nappa-leather in pistacho green  and gold mirror 
 Fits true, take your normal size.
 Heel measures approximately 110mm.
 Wear them with an equally pretty fresh or fluttery skirt.
-  Updated: 2026-10-05T01:15:21Z
+  Updated: 2026-12-17T13:52:36Z
   Vendor: Sarah Maier
   Product Type: PUMPS
   Availability: Available
@@ -1516,7 +1516,7 @@ They're crafted in Italy from  glossory-leather  in pastel yellow and gold mirro
 Fits true, take your normal size.
 Heel measures approximately 110mm.
 Wear them with an equally pretty fresh or fluttery skirt.
-  Updated: 2026-10-05T01:15:21Z
+  Updated: 2026-12-17T13:52:36Z
   Vendor: Sarah Maier
   Product Type: PUMPS
   Availability: Available
@@ -1549,7 +1549,7 @@ Wear them with an equally pretty fresh or fluttery skirt.
 They're made from blue suede-leather and with topped crystals and with ajustable ankle straps for a secure fit and thanks to the block heels you you wil be between glamour and comfort.
 Fits true, take your normal size.
 Heel measures approximately 110mm,
-  Updated: 2026-10-05T01:15:21Z
+  Updated: 2026-12-17T13:52:36Z
   Vendor: Sarah Maier
   Product Type: PUMPS
   Availability: Available
@@ -1583,7 +1583,7 @@ They're made from purple suede-leather and with crystal details.
 Fits true, take your normal size.
 Heel measures approximately 110mm,
 Buckle-fastening ankle strap.Wear them with an equally pretty fresh or fluttery skirt.
-  Updated: 2026-10-23T01:11:41Z
+  Updated: 2026-12-17T13:52:37Z
   Vendor: Sarah Maier
   Product Type: PUMPS
   Availability: Available
@@ -1617,7 +1617,7 @@ They're made from turquoise nappa-leather.
 Fits true, take your normal size.
 Heel measures approximately 110mm.
 Wear them with an equally pretty fresh or fluttery or Denim
-  Updated: 2026-10-23T01:11:40Z
+  Updated: 2026-12-17T13:52:37Z
   Vendor: Sarah Maier
   Product Type: PUMPS
   Availability: Available
@@ -1647,7 +1647,7 @@ Wear them with an equally pretty fresh or fluttery or Denim
     Availability: Available
     Price: €390.75 EUR
 - [MARGOT CRYSTALS - Black Glossy Leather Embellished Pumps](https://sarahmaier.store/products/margot-crystals): Handcrafted in Italy from black glossy leather, the Margot Crystals pumps feature a dazzling crystal strap and 110mm heel. We designed this elegant stiletto for a playful yet sophisticated evening look.
-  Updated: 2026-10-05T01:15:21Z
+  Updated: 2026-12-17T13:52:38Z
   Vendor: Sarah Maier
   Product Type: PUMPS
   Availability: Available
@@ -1677,7 +1677,7 @@ Wear them with an equally pretty fresh or fluttery or Denim
     Availability: Available
     Price: €400.00 EUR
 - [Grey Sandals](https://sarahmaier.store/products/grey-sandals): Sarah Maier's Grey Sandals, are crafted in Italy from textured leather. They feature our'Ʌ' plaque and soften over time for lasting comfort on long strolls
-  Updated: 2026-12-03T22:05:39Z
+  Updated: 2026-12-17T13:52:38Z
   Vendor: Sarah Maier
   Product Type: SANDALS
   Availability: Available
@@ -1707,7 +1707,7 @@ Wear them with an equally pretty fresh or fluttery or Denim
     Availability: Available
     Price: €325.00 EUR
 - [Amal Sandals](https://sarahmaier.store/products/amal-sandals): Sarah Maier's sandals feature the signature 'Ʌ' plaque and are crafted in Italy from textured leather that softens over time for all-day comfort
-  Updated: 2026-12-01T19:21:46Z
+  Updated: 2026-12-17T13:52:39Z
   Vendor: Sarah Maier
   Product Type: SANDALS
   Availability: Available
@@ -1737,7 +1737,7 @@ Wear them with an equally pretty fresh or fluttery or Denim
     Availability: Available
     Price: €325.00 EUR
 - [Sand Sandals](https://sarahmaier.store/products/sand-sandals): Sand Sandals Sarah Maier's sandals are topped with the label's 'Ʌ' plaque. They've been crafted in Italy from textured-leather that gets softer over time, so you can comfortably wear them for hours as you wander the local piazzas.
-  Updated: 2026-10-05T01:15:21Z
+  Updated: 2026-12-17T13:52:39Z
   Vendor: Sarah Maier
   Product Type: SANDALS
   Availability: Available
@@ -1767,7 +1767,7 @@ Wear them with an equally pretty fresh or fluttery or Denim
     Availability: Available
     Price: €325.00 EUR
 - [PORTO RICO - Silver Platform Sandals](https://sarahmaier.store/products/porto-rico): Elevate your evening look with the Porto Rico sandals. Handcrafted in Italy from silver laminated leather, these platforms feature a 110mm heel and secure ankle strap for confident glamour.
-  Updated: 2026-12-02T17:46:37Z
+  Updated: 2026-12-17T13:52:39Z
   Vendor: Sarah Maier
   Product Type: SANDALS
   Availability: Available
@@ -1800,7 +1800,7 @@ Wear them with an equally pretty fresh or fluttery or Denim
 They're made from camel suede-leather.
 Fits true, take your normal size.
 Heel measures approximately 110mm.
-  Updated: 2026-10-05T01:15:21Z
+  Updated: 2026-12-17T13:52:40Z
   Vendor: Sarah Maier
   Product Type: PUMPS
   Availability: Available
@@ -1832,7 +1832,7 @@ Heel measures approximately 110mm.
 - [Denim Dark Boots](https://sarahmaier.store/products/denim-dark-boots): Denim dark blue with rhinestones. Zip fastening along side the boots.                                                               Fits true to size, take your normal size Italian sizing.
 Heel measures of  DENIM BOOTS are approximately 110 mm
 They are a good investement because of comfort and elegance.
-  Updated: 2026-12-01T19:21:41Z
+  Updated: 2026-12-17T13:52:40Z
   Vendor: Sarah Maier
   Product Type: BOOTS
   Availability: Available
@@ -1862,7 +1862,7 @@ They are a good investement because of comfort and elegance.
     Availability: Available
     Price: €472.00 EUR
 - [Brown Knee Boots](https://sarahmaier.store/products/brown-knee-boots): Our Knee boots guarantee 'elegance, sophistication and comfort' . Made in Italy from soft and smooth drak brown suede-leather. They fit like a glove and reach the knee. Fits true to size, take your normal size, Italian size. The heels measures approximately 110mm.
-  Updated: 2026-12-01T19:21:36Z
+  Updated: 2026-12-17T13:52:41Z
   Vendor: Sarah Maier
   Product Type: BOOTS
   Availability: Available
@@ -1892,7 +1892,7 @@ They are a good investement because of comfort and elegance.
     Availability: Available
     Price: €625.00 EUR
 - [Garnet Knee Boots](https://sarahmaier.store/products/garnet-knee-boots): Our Knee boots guarantee 'elegance, sophistication and comfort' . Made in Italy from soft and smooth garnet suede-leather. They fit like a glove and reach the knee. Fits true to size, take your normal size, Italian size. The heels measures approximately 110mm.
-  Updated: 2026-12-01T19:21:40Z
+  Updated: 2026-12-17T13:52:41Z
   Vendor: Sarah Maier
   Product Type: BOOTS
   Availability: Available
@@ -1922,7 +1922,7 @@ They are a good investement because of comfort and elegance.
     Availability: Available
     Price: €625.00 EUR
 - [GIO TIMELESS - Italian Nappa Leather Pumps | Sarah Maier](https://sarahmaier.store/products/gio): Handcrafted in Italy from ultra-soft Nappa leather, the Gio pumps feature a sophisticated silhouette and a beautiful heel. We designed this timeless pair to be the undisputed treasure of your wardrobe.
-  Updated: 2026-12-03T22:05:40Z
+  Updated: 2026-12-17T13:52:42Z
   Vendor: Sarah Maier
   Product Type: PUMPS
   Availability: Available
@@ -1952,7 +1952,7 @@ They are a good investement because of comfort and elegance.
     Availability: Available
     Price: €400.00 EUR
 - [CHARLOTTE LUMIERE - Rhinestone Mesh Mules | Sarah Maier](https://sarahmaier.store/products/charlotte): Handcrafted in Italy using soft leather and delicate mesh, the Charlotte Lumiere mules feature sparkling rhinestones and an elegant bow. We designed these flats for effortless, radiant summer style.
-  Updated: 2026-10-05T01:15:21Z
+  Updated: 2026-12-17T13:52:42Z
   Vendor: Sarah Maier
   Product Type: FLATS
   Availability: Available
@@ -1982,7 +1982,7 @@ They are a good investement because of comfort and elegance.
     Availability: Available
     Price: €350.00 EUR
 - [Taupe Knee Boots](https://sarahmaier.store/products/taupe-knee-boots): Our Knee boots guarantee 'elegance, sophistication and comfort' . Made in Italy from soft and smooth taupe suede-leather. They fit like a glove and reach the knee. Fits true to size, take your normal size, Italian size. The heels measures approximately 110mm.
-  Updated: 2026-10-16T14:37:06Z
+  Updated: 2026-12-17T13:52:43Z
   Vendor: Sarah Maier
   Product Type: BOOTS
   Availability: Available
@@ -2015,151 +2015,151 @@ They are a good investement because of comfort and elegance.
 ## Collections
 
 - [All products](https://sarahmaier.store/collections/todos-os-modelos): Discover our Products at Sarah Maier, where luxury meets sustainability. Handmade in Italy with 100% leather and eco-friendly techniques
-  Updated: 2026-09-15T11:11:51Z
+  Updated: 2026-12-16T15:18:11Z
   Total Products: 61
 - [Pumps](https://sarahmaier.store/collections/sapatos): Discover our Pumps at Sarah Maier, where luxury meets sustainability. Handmade in Italy with 100% leather and eco-friendly techniques
-  Updated: 2026-08-31T18:34:16Z
+  Updated: 2026-12-16T15:18:11Z
   Total Products: 15
 - [Smart Products Filter Index - Do not delete](https://sarahmaier.store/collections/globofilter-best--products-index)
-  Updated: 2026-09-15T11:11:51Z
+  Updated: 2026-12-16T15:18:11Z
   Total Products: 77
 - [Sandals](https://sarahmaier.store/collections/sandaliass): Discover our Sandals at Sarah Maier, where luxury meets sustainability. Handmade in Italy with 100% leather and eco-friendly techniques
-  Updated: 2026-09-15T11:11:51Z
+  Updated: 2026-12-16T15:18:12Z
   Total Products: 29
 - [Boots](https://sarahmaier.store/collections/botas): Discover our Boots at Sarah Maier, where luxury meets sustainability. Handmade in Italy with 100% leather and eco-friendly techniques
-  Updated: 2026-08-31T18:32:44Z
+  Updated: 2026-12-16T15:18:12Z
   Total Products: 9
 - [Sneakers](https://sarahmaier.store/collections/sneakers): Discover our Sneakers at Sarah Maier, where luxury meets sustainability. Handmade in Italy with 100% leather and eco-friendly techniques
-  Updated: 2026-08-31T18:35:11Z
+  Updated: 2026-12-16T15:18:12Z
   Total Products: 8
 - [Summer accessories](https://sarahmaier.store/collections/accessories): Discover our Summer accessories at Sarah Maier, where luxury meets sustainability. Handmade in Italy with 100% leather and eco-friendly techniques
-  Updated: 2026-07-18T07:55:04Z
+  Updated: 2026-12-16T15:18:12Z
   Total Products: 2
 - [Flats](https://sarahmaier.store/collections/flats): Discover our Flats at Sarah Maier, where luxury meets sustainability. Handmade in Italy with 100% leather and eco-friendly techniques
-  Updated: 2026-09-04T11:12:24Z
+  Updated: 2026-12-16T15:18:12Z
   Total Products: 5
 - [Shoes](https://sarahmaier.store/collections/shoes): Sarah Maier luxury women’s shoes. 100% leather, handcrafted in Italy. From elegant pumps to premium boots. Worldwide shipping.
-  Updated: 2026-09-15T11:11:51Z
+  Updated: 2026-12-16T15:18:13Z
   Total Products: 69
 - [Recommended products (Seguno)](https://sarahmaier.store/collections/recommended-products-seguno): This collection was generated by the Seguno app for use in email marketing and is not available on any sales channels. By default, it is configured to show your best- products that are in stock and not free.
-  Updated: 2026-09-17T14:06:20Z
+  Updated: 2026-12-16T15:18:13Z
   Total Products: 65
 - [Small leather goods](https://sarahmaier.store/collections/pouch-bags): Discover our Small leather goods at Sarah Maier, where luxury meets sustainability. Handmade in Italy with 100% leather and eco-friendly techniques
-  Updated: 2026-07-20T22:15:09Z
+  Updated: 2026-12-16T15:18:13Z
   Total Products: 5
 - [Colorful Collection](https://sarahmaier.store/collections/new-products): Discover our Colorful Collection at Sarah Maier, where luxury meets sustainability. Handmade in Italy with 100% leather and eco-friendly techniques
-  Updated: 2026-09-15T11:11:51Z
+  Updated: 2026-12-16T15:18:13Z
   Total Products: 41
 - [New arrivals](https://sarahmaier.store/collections/new-arrivals): Discover our New arrivals at Sarah Maier, where luxury meets sustainability. Handmade in Italy with 100% leather and eco-friendly techniques
-  Updated: 2026-09-15T11:11:51Z
+  Updated: 2026-12-16T15:18:13Z
   Total Products: 44
 - [Gift Cards](https://sarahmaier.store/collections/gift-cards): Our Sarah Maier Digital Gift Cards are the perfect gifting ritual for those who loves Shoes. We can email the Digital Gift Card to the email address you provide, or you can choose to send directly to the person you are gifting. Our gift card features has a QR code, so if you would like to print it for a loved one they can easily redeem the value on the card. If you do not spend the full value on the card in one transaction, the remaining amount will stay on the gift card for when you're ready to make your next purchase. Simply enter the code on the card in the 'Gift Card' box at checkout. With a spending range of €50 to €200.
-  Updated: 2026-07-20T22:15:09Z
+  Updated: 2026-12-16T15:18:13Z
   Total Products: 1
 - [FIRST COLLECTION](https://sarahmaier.store/collections/first-collection): Discover our FIRST COLLECTION at Sarah Maier, where luxury meets sustainability. Handmade in Italy with 100% leather and eco-friendly techniques
-  Updated: 2026-09-04T11:12:24Z
+  Updated: 2026-12-16T15:18:14Z
   Total Products: 28
 - [WOMEN SHOES - BOOTS](https://sarahmaier.store/collections/women-shoes-boots): Discover our WOMEN SHOES - BOOTS at Sarah Maier, where luxury meets sustainability. Handmade in Italy with 100% leather and eco-friendly techniques
-  Updated: 2026-07-20T22:15:11Z
+  Updated: 2026-12-16T15:18:14Z
   Total Products: 9
 - [WOMEN SHOES - PUMPS](https://sarahmaier.store/collections/women-shoes-pumps): Discover our WOMEN SHOES - PUMPS at Sarah Maier, where luxury meets sustainability. Handmade in Italy with 100% leather and eco-friendly techniques
-  Updated: 2026-07-20T22:15:09Z
+  Updated: 2026-12-16T15:18:14Z
   Total Products: 15
 - [WOMEN SHOES - SANDALS](https://sarahmaier.store/collections/women-shoes-sandals): Discover our WOMEN SHOES - SANDALS at Sarah Maier, where luxury meets sustainability. Handmade in Italy with 100% leather and eco-friendly techniques
-  Updated: 2026-09-15T11:11:51Z
+  Updated: 2026-12-16T15:18:14Z
   Total Products: 29
 - [WOMEN SHOES - SNEAKERS](https://sarahmaier.store/collections/women-shoes-sneakers): Discover our WOMEN SHOES - SNEAKERS at Sarah Maier, where luxury meets sustainability. Handmade in Italy with 100% leather and eco-friendly techniques
-  Updated: 2026-07-20T22:15:09Z
+  Updated: 2026-12-16T15:18:14Z
   Total Products: 7
 - [WOMEN BAGS](https://sarahmaier.store/collections/women-bags): Discover our WOMEN BAGS at Sarah Maier, where luxury meets sustainability. Handmade in Italy with 100% leather and eco-friendly techniques
-  Updated: 2026-07-20T22:15:09Z
+  Updated: 2026-12-16T15:18:15Z
   Total Products: 1
 - [WOMEN ACCESSORIES - HATS](https://sarahmaier.store/collections/women-accessories-hats): Discover our WOMEN ACCESSORIES - HATS at Sarah Maier, where luxury meets sustainability. Handmade in Italy with 100% leather and eco-friendly techniques
-  Updated: 2026-07-18T07:55:04Z
+  Updated: 2026-12-16T15:18:15Z
   Total Products: 2
 - [WOMEN ACCESSORIES -SMALL LEATHER OBJECTS](https://sarahmaier.store/collections/women-accessories-small-leather-objects): Discover our WOMEN ACCESSORIES -SMALL LEATHER OBJECTS at Sarah Maier, where luxury meets sustainability. Handmade in Italy with 100% leather and eco-friendly techniques
-  Updated: 2026-07-20T22:15:09Z
+  Updated: 2026-12-16T15:18:15Z
   Total Products: 4
 - [MEN ACCESSORIES -SMALL LEATHER OBJECTS](https://sarahmaier.store/collections/men-accessories-small-leather-objects): Discover our MEN ACCESSORIES -SMALL LEATHER OBJECTS at Sarah Maier, where luxury meets sustainability. Handmade in Italy with 100% leather and eco-friendly techniques
-  Updated: 2026-07-20T22:15:09Z
+  Updated: 2026-12-16T15:18:15Z
   Total Products: 2
 - [MEN - SNEAKERS](https://sarahmaier.store/collections/men-sneakers): Discover our MEN - SNEAKERS at Sarah Maier, where luxury meets sustainability. Handmade in Italy with 100% leather and eco-friendly techniques
-  Updated: 2026-09-01T15:49:36Z
+  Updated: 2026-12-16T15:18:15Z
   Total Products: 4
 - [ALL PRODUCTS MAN](https://sarahmaier.store/collections/all-products-man): Sarah Maier’s men’s collection. Handcrafted Italian leather sneakers and designer cardholders. Luxury 'Power Shoes' with worldwide shipping.
-  Updated: 2026-07-20T22:15:09Z
+  Updated: 2026-12-16T15:18:16Z
   Total Products: 6
 - [Shoes Men](https://sarahmaier.store/collections/shoes-men): Sarah Maier’s luxury men’s sneakers. Handcrafted in Italy from 100% premium leather. The Chromatic Pulse collection. Worldwide shipping.
-  Updated: 2026-07-19T12:12:47Z
+  Updated: 2026-12-16T15:18:16Z
   Total Products: 4
 - [ACCESSORIES - MEN](https://sarahmaier.store/collections/accessories-men): Sarah Maier’s collection of luxury men’s accessories. Handcrafted Italian leather cardholders & small goods for the modern man. Worldwide shipping.
-  Updated: 2026-07-20T22:15:09Z
+  Updated: 2026-12-16T15:18:16Z
   Total Products: 2
 - [AVADA Email Marketing - Newest Products](https://sarahmaier.store/collections/avada-email-marketing-newest-products)
-  Updated: 2026-09-17T14:06:20Z
+  Updated: 2026-12-16T15:18:16Z
   Total Products: 65
 - [AVADA Email Marketing - Best Sellers](https://sarahmaier.store/collections/avada-email-marketing-best-sellers)
-  Updated: 2026-09-17T14:06:20Z
+  Updated: 2026-12-16T15:18:16Z
   Total Products: 65
 - [ALL PRODUCTS WOMAN](https://sarahmaier.store/collections/all-products-woman): Sarah Maier women's collection. Handcrafted in Italy from 100% leather. Shop luxury sandals, boots, and pumps. Get 10% off your first order!
-  Updated: 2026-09-15T11:11:51Z
+  Updated: 2026-12-16T15:18:16Z
   Total Products: 66
 - [ACCESSORIES - WOMAN](https://sarahmaier.store/collections/accessories-woman): Sarah Maier luxury women’s accessories. From handcrafted leather handbags to designer cardholders and raffia hats. Worldwide shipping.
-  Updated: 2026-08-29T00:47:21Z
+  Updated: 2026-12-16T15:18:17Z
   Total Products: 5
 - [](https://sarahmaier.store/collections/)
-  Updated: 2026-08-29T00:47:21Z
+  Updated: 2026-12-16T15:18:17Z
   Total Products: 3
 - [Black Friday ](https://sarahmaier.store/collections/black-friday): Explore Sarah Maier’s Black Friday page for exclusive offers on luxury footwear and accessories. While supplies last
-  Updated: 2026-09-15T11:11:51Z
+  Updated: 2026-12-16T15:18:17Z
   Total Products: 44
 - [Accessories](https://sarahmaier.store/collections/accessories-1): Elegant accessories by Sarah Maier, including pouches and card holders—crafted in Italy to elevate your everyday essentials.
-  Updated: 2026-08-29T00:47:21Z
+  Updated: 2026-12-16T15:18:17Z
   Total Products: 5
 - [Gifts for her](https://sarahmaier.store/collections/gifts-for-her): Find the perfect gift for her—luxury shoes, elegant bags, and timeless accessories she'll love, crafted in Italy.
-  Updated: 2026-08-29T00:47:22Z
+  Updated: 2026-12-16T15:18:17Z
   Total Products: 16
 - [Gifts for him](https://sarahmaier.store/collections/gifts-for-him): Discover refined gifts for him—Italian-made leather goods, sleek accessories, and timeless pieces for any occasion.
-  Updated: 2026-08-29T00:47:22Z
+  Updated: 2026-12-16T15:18:18Z
   Total Products: 4
 - [SPO-filter-3f960fec865dab23adfdf47ad0079f8a](https://sarahmaier.store/collections/spo-filter-3f960fec865dab23adfdf47ad0079f8a)
-  Updated: 2026-09-15T11:11:51Z
+  Updated: 2026-12-16T15:18:18Z
   Total Products: 74
 - [SPO-filter-cee5b992b0d8b661e96cfd7c427e3b13](https://sarahmaier.store/collections/spo-filter-cee5b992b0d8b661e96cfd7c427e3b13)
-  Updated: 2026-09-08T11:11:04Z
+  Updated: 2026-12-16T15:18:18Z
   Total Products: 3
 - [SPO-filter-fd8645fa4fd10ea35ad1b10fbacf6db5](https://sarahmaier.store/collections/spo-filter-fd8645fa4fd10ea35ad1b10fbacf6db5)
-  Updated: 2026-09-15T11:11:51Z
+  Updated: 2026-12-16T15:18:18Z
   Total Products: 49
 - [SPO-filter-f78a082e17fd92e047af41c2e706f058](https://sarahmaier.store/collections/spo-filter-f78a082e17fd92e047af41c2e706f058)
-  Updated: 2026-09-08T11:11:04Z
+  Updated: 2026-12-16T15:18:18Z
   Total Products: 28
 - [SPO-filter-7448a0939a918baf34c4a6fe281f6b2d](https://sarahmaier.store/collections/spo-filter-7448a0939a918baf34c4a6fe281f6b2d)
-  Updated: 2024-11-28T04:21:25Z
+  Updated: 2026-12-16T15:18:19Z
   Total Products: 0
 - [SPO-filter-227d57669c8149072fef0de7c60c537a](https://sarahmaier.store/collections/spo-filter-227d57669c8149072fef0de7c60c537a)
-  Updated: 2026-09-15T11:11:51Z
+  Updated: 2026-12-16T15:18:19Z
   Total Products: 77
 - [SPO-filter-e66bea59b38a1afa2b4ae66f40e9e909](https://sarahmaier.store/collections/spo-filter-e66bea59b38a1afa2b4ae66f40e9e909)
-  Updated: 2025-05-30T18:06:22Z
+  Updated: 2026-12-16T15:18:19Z
   Total Products: 0
 - [SPO-filter-eb4e4ad52867b6f4d95f01cd2a8f1c8a](https://sarahmaier.store/collections/spo-filter-eb4e4ad52867b6f4d95f01cd2a8f1c8a)
-  Updated: 2026-09-15T11:11:51Z
+  Updated: 2026-12-16T15:18:19Z
   Total Products: 77
 - [SPO-filter-6ec8a1279ccc31530b0b977d71164fc6](https://sarahmaier.store/collections/spo-filter-6ec8a1279ccc31530b0b977d71164fc6)
-  Updated: 2024-11-28T04:21:27Z
+  Updated: 2026-12-16T15:18:19Z
   Total Products: 0
 - [SPO-filter-58023b4490e956be1bb742816f000278](https://sarahmaier.store/collections/spo-filter-58023b4490e956be1bb742816f000278)
-  Updated: 2025-05-30T18:06:22Z
+  Updated: 2026-12-16T15:18:20Z
   Total Products: 0
 - [ collection](https://sarahmaier.store/collections/-collection): Enjoy limited-time discounts on Sarah Maier styles. Shop elegant shoes and accessories while they last.
-  Updated: 2026-08-29T00:47:22Z
+  Updated: 2026-12-16T15:18:20Z
   Total Products: 1
 - [Price grater than 0](https://sarahmaier.store/collections/price-grater-than-0)
-  Updated: 2026-08-29T00:47:22Z
+  Updated: 2026-12-16T15:18:20Z
   Total Products: 1
 - [Best Sellers](https://sarahmaier.store/collections/best-sellers)
-  Updated: 2026-09-15T11:11:51Z
+  Updated: 2026-12-16T15:18:20Z
   Total Products: 4
 
 ## Blogs
