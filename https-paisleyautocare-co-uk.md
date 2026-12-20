@@ -6,12 +6,12 @@
 - Timezone: Europe/London
 - Created At: 2020-02-25T10:19:46Z
 - Contact Email: support@paisleyautocare.com
-- Updated At: 2026-12-13T01:16:51.036Z
+- Updated At: 2026-12-20T01:31:37.495Z
 
 ## Products
 
 - [Major Car Service](https://paisleyautocare.co.uk/products/major-service): A major service is the highest level in terms of car servicing packages, some garages also call a major service a master service or a gold service. The overall check which is necessary after 24k miles of driving is important at this point because certain parts of the car will have experienced wear and tear over time.
-  Updated: 2026-12-11T01:18:06Z
+  Updated: 2026-12-17T14:31:53Z
   Vendor: Paisley Autocare LTD
   Product Type: 
   Availability: Available
@@ -29,35 +29,35 @@
     Availability: Available
     Price: £329.99 GBP
 - [Headlamp Alignment Service | Per Headlamp](https://paisleyautocare.co.uk/products/headlamp-alignment-per-headlamp): Headlamp Alignment is a key feature in any vehicle for safe and efficient night driving. Ensure better visibility and orientation at night with proper headlamp alignment. Stay safe on the road with our reliable headlamp alignment solutions now.
-  Updated: 2026-11-09T13:32:23Z
+  Updated: 2026-12-17T14:31:52Z
   Vendor: Paisley Autocare LTD
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0336/7403/5338/products/Headlamp-Alignment---Per-headlamp-Paisley-Autocare-LTD-1655382525.jpg?v=1736271422
   Price: £29.99 GBP
 - [Coolant and Antifreeze Change Service](https://paisleyautocare.co.uk/products/coolant-antifreeze-change): Discover the importance of antifreeze changes, how often to do it, and expert tips for maintaining your vehicle's cooling system.
-  Updated: 2026-11-09T13:32:23Z
+  Updated: 2026-12-17T14:31:51Z
   Vendor: Paisley Autocare LTD
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0336/7403/5338/products/Coolant-Antifreeze-Change-Paisley-Autocare-LTD-1655382544.jpg?v=1736271421
   Price: £49.99 GBP
 - [Expert ADAS Calibration Services for Reliable Performance](https://paisleyautocare.co.uk/products/adas-calibration): Ensure your vehicle's safety with expert ADAS calibration. Get precise calibration for optimal performance and safety features.
-  Updated: 2026-11-15T10:58:18Z
+  Updated: 2026-12-17T14:31:48Z
   Vendor: Paisley Autocare LTD
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0336/7403/5338/products/ADAS-Camera-Calibration-CSC-Paisley-Autocare-LTD-1655382567.jpg?v=1736271421
   Price: £399.99 GBP
 - [Motorcycle MOT Test in Paisley](https://paisleyautocare.co.uk/products/motorcycle-mot): Learn all about Motorcycle MOT requirements, benefits, and procedures to keep your ride safe and legal on the road.
-  Updated: 2026-12-11T09:22:46Z
+  Updated: 2026-12-17T14:31:53Z
   Vendor: Paisley Autocare LTD
   Product Type: MOT
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0336/7403/5338/files/Motorcycle-MOT-Paisley-Autocare-LTD-305114066.png?v=1780400687
   Price: £29.65 GBP
 - [Car Diagnostics | Engine and Electrical Fault Checks](https://paisleyautocare.co.uk/products/vehicle-diagnostics): Learn everything there is to know about car diagnostics, including what it is, how it works, and what tools are needed. Read on for more information!
-  Updated: 2026-11-15T12:08:10Z
+  Updated: 2026-12-19T13:50:35Z
   Vendor: Paisley Autocare LTD
   Product Type: 
   Availability: Available
@@ -75,7 +75,7 @@
     Availability: Available
     Price: £92.00 GBP
 - [Class 4 MOT in Paisley | £39.99 | Paisley Autocare](https://paisleyautocare.co.uk/products/mot): Book a Class 4 MOT in Paisley for £39.99. VOSA- testing, qualified technicians, and a free retest subject to T&amp;Cs.
-  Updated: 2026-12-10T13:20:38Z
+  Updated: 2026-12-19T13:32:14Z
   Vendor: Paisley Autocare
   Product Type: MOT
   Availability: Available
@@ -93,7 +93,7 @@
     Availability: Available
     Price: £59.99 GBP
 - [Standard Service | Car Service Every 12,000 Miles](https://paisleyautocare.co.uk/products/full-service): Book a Standard Service with OEM-spec parts and oil. Includes 12,000-mile checks, fluid top-ups, brakes, tyres, suspension and more.
-  Updated: 2026-12-11T15:01:46Z
+  Updated: 2026-12-17T14:31:53Z
   Vendor: Paisley Autocare LTD
   Product Type: Car Service
   Availability: Available
@@ -111,7 +111,7 @@
     Availability: Available
     Price: £204.99 GBP
 - [Air Con Regas (R134A) - Paisley Autocare](https://paisleyautocare.co.uk/products/air-con-regas-r134a): Air Con Regas If you're like most people, you rely on your car to get you where you need to go. But what happens when your car's air conditioning stops working? It can be a major inconvenience, especially in the middle of summer. That's why it's important to keep your air con recharged and operating at peak efficiency.Car Air Con Regas offers a convenient online booking system
-  Updated: 2026-12-11T01:18:06Z
+  Updated: 2026-12-17T14:31:49Z
   Vendor: Cars up to 2017
   Product Type: 
   Availability: Available
@@ -123,7 +123,7 @@
     Availability: Available
     Price: £69.99 GBP
 - [Air Con Service R134A | Regas, Filter and Clean](https://paisleyautocare.co.uk/products/air-con-service-r134a): Get the best Air with Service for your vehicle with our comprehensive Air Con Service (R134A). Ensure optimal performance of your car's air conditioning system.
-  Updated: 2026-11-10T01:32:35Z
+  Updated: 2026-12-17T14:31:49Z
   Vendor: Cars up to 2017
   Product Type: 
   Availability: Available
@@ -135,7 +135,7 @@
     Availability: Available
     Price: £114.98 GBP
 - [Air Con Regas (R1234YF) - Paisley Autocare](https://paisleyautocare.co.uk/products/air-con-regas-r1234yf): Air Con Regas If you're like most people, you rely on your car to get you where you need to go. But what happens when your car's air - Paisley Autocare
-  Updated: 2026-10-11T04:30:31Z
+  Updated: 2026-12-17T14:31:49Z
   Vendor: Paisley Autocare
   Product Type: 
   Availability: Available
@@ -147,7 +147,7 @@
     Availability: Available
     Price: £129.99 GBP
 - [Air Con Service R1234YF | Regas, Filter and Clean](https://paisleyautocare.co.uk/products/air-con-service-r1234yf): Get top-notch air with service for your vehicle's air conditioning system (R1234YF). Ensure optimal performance and comfort. Book today!
-  Updated: 2026-11-10T01:32:41Z
+  Updated: 2026-12-17T14:31:49Z
   Vendor: Paisley Autocare
   Product Type: 
   Availability: Available
@@ -159,7 +159,7 @@
     Availability: Available
     Price: £174.98 GBP
 - [DPF Clean Service | Diesel Particulate Filter Cleaning](https://paisleyautocare.co.uk/products/dpf-cleaning): Professional DPF Clean service from Paisley Autocare to help restore performance, improve MPG and reduce emissions from blocked diesel particulate filters.
-  Updated: 2026-11-23T04:28:55Z
+  Updated: 2026-12-17T14:31:52Z
   Vendor: Paisley Autocare
   Product Type: 
   Availability: Available
@@ -171,7 +171,7 @@
     Availability: Available
     Price: £389.99 GBP
 - [Interim Service | Oil Change & Safety Checks | Paisley Autocare](https://paisleyautocare.co.uk/products/interim-service-1): Interim Service in Paisley with oil and filter replacement, coolant top-up and essential safety checks. Ideal between major service intervals.
-  Updated: 2026-11-22T14:53:56Z
+  Updated: 2026-12-17T14:31:53Z
   Vendor: Paisley Autocare
   Product Type: 
   Availability: Available
@@ -189,7 +189,7 @@
     Availability: Available
     Price: £184.99 GBP
 - [Standard Service And MOT  - Save £20 Now!](https://paisleyautocare.co.uk/products/std-service-mot-): Save £20 on Standard Service And MOT . Was £239.99, now only £219.99. Get your car serviced and MOT done at an unbeatable price. Book today!
-  Updated: 2026-12-11T20:20:45Z
+  Updated: 2026-12-18T07:28:35Z
   Vendor: Paisley Autocare LTD
   Product Type: Car Service
   Availability: Available
@@ -207,21 +207,21 @@
     Availability: Available
     Price: £239.99 GBP
 - [Brake Fluid Change - Paisley Autocare](https://paisleyautocare.co.uk/products/brake-fluid-change-service): Paisley Autocare: Brake Fluid Change Service At Paisley Autocare, we understand the critical role  - Paisley Autocare
-  Updated: 2026-10-16T14:51:51Z
+  Updated: 2026-12-17T14:31:50Z
   Vendor: Paisley Autocare
   Product Type: Car Service
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0336/7403/5338/files/Brake-Fluid-Change-Paisley-Autocare-116481333.jpg?v=1736271423
   Price: £49.99 GBP
 - [Comprehensive Exhaust Check for Your Vehicle](https://paisleyautocare.co.uk/products/exhaust-check): Ensure your vehicle's safety with a thorough exhaust check. Learn why it's essential for performance and emissions control.
-  Updated: 2026-08-28T19:16:09Z
+  Updated: 2026-12-17T14:31:52Z
   Vendor: Paisley Autocare
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0336/7403/5338/files/Exhaust-System-Check-Paisley-Autocare-200223810.jpg?v=1745488919
   Price: £72.00 GBP
 - [Brake Check in Paisley | Paisley Autocare](https://paisleyautocare.co.uk/products/brake-check): Brake check in Paisley for £59.99, including qualified labour, brake inspection, fluid checks and safe stopping performance testing.
-  Updated: 2026-11-06T11:01:35Z
+  Updated: 2026-12-17T14:31:50Z
   Vendor: Paisley Autocare
   Product Type: 
   Availability: Available
@@ -239,21 +239,21 @@
     Availability: Available
     Price: £91.99 GBP
 - [Suspension and Steering Check | Paisley Autocare £59.99](https://paisleyautocare.co.uk/products/suspension-and-steering-check): Suspension and Steering Check for £59.99, with up to 1 hour of diagnostic labour, full component inspection and a detailed report.
-  Updated: 2026-11-15T12:08:08Z
+  Updated: 2026-12-17T14:31:54Z
   Vendor: Paisley Autocare
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0336/7403/5338/files/Suspension-and-Steering-Check-Paisley-Autocare-306192414.png?v=1783090268
   Price: £72.00 GBP
 - [Coolant Leak Check | Paisley Autocare £72](https://paisleyautocare.co.uk/products/coolant-leak-check): Coolant Leak Check from Paisley Autocare for £72. Identify coolant leaks, low coolant and overheating risks with expert cooling system diagnostics.
-  Updated: 2026-11-16T20:16:56Z
+  Updated: 2026-12-17T14:31:51Z
   Vendor: Paisley Autocare
   Product Type: Car Service
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0336/7403/5338/files/Coolant-Leak-Check-Paisley-Autocare-305245880.png?v=1780644451
   Price: £72.00 GBP
 - [Van Servicing in Paisley | Standard & Major Service Packages](https://paisleyautocare.co.uk/products/van-servicing): Professional van servicing in Paisley for vans up to 3.5 tonnes. Choose standard or major service packages with health checks and diagnostics.
-  Updated: 2026-10-12T22:26:58Z
+  Updated: 2026-12-17T14:31:54Z
   Vendor: Paisley Autocare
   Product Type: 
   Availability: Available
@@ -274,34 +274,34 @@
 ## Collections
 
 - [Car Servicing Paisley](https://paisleyautocare.co.uk/collections/car-servicing-paisley): Get top-quality car servicing paisley. Our experienced team ensures your vehicle runs smoothly and safely.
-  Updated: 2026-12-12T12:23:56Z
+  Updated: 2026-12-18T12:17:56Z
   Total Products: 15
 - [Car Brakes](https://paisleyautocare.co.uk/collections/car-brakes): Want to know more about car brakes? This guide covers everything you need to know about car brakes, from types to maintenance.
-  Updated: 2026-10-12T10:27:41Z
+  Updated: 2026-12-16T15:43:13Z
   Total Products: 2
 - [Car Battery](https://paisleyautocare.co.uk/collections/battery): Discover top-quality car batteries with reliable performance and best prices. Ensure your vehicle's longevity with our trusted car battery selection.
-  Updated: 2026-10-20T14:06:18Z
+  Updated: 2026-12-16T15:43:14Z
   Total Products: 0
 - [Car Servicing](https://paisleyautocare.co.uk/collections/service): Discover the essential aspects of car servicing. Learn how regular car servicing enhances performance and extends your vehicle's lifespan.
-  Updated: 2026-12-12T12:23:56Z
+  Updated: 2026-12-18T12:17:56Z
   Total Products: 4
 - [Tyres](https://paisleyautocare.co.uk/collections/tyres): Looking for new car tyres? Find a wide range of tyres at unbeatable prices. Get free delivery & fitting. Order now online or visit us in-store.
-  Updated: 2026-04-20T16:41:01Z
+  Updated: 2026-12-16T15:43:14Z
   Total Products: 0
 - [Suspension parts](https://paisleyautocare.co.uk/collections/suspension): Explore our range of suspension parts to improve your vehicle's handling and comfort. Find the best components that fit your needs and ensure a smooth ride.
-  Updated: 2026-07-03T17:17:41Z
+  Updated: 2026-12-16T15:43:14Z
   Total Products: 1
 - [Consumables](https://paisleyautocare.co.uk/collections/consumables): Discover a wide range of consumables essential for various industries. Shop now to ensure you have the necessary supplies to keep your operations running smoothly.
-  Updated: 2026-04-20T16:41:02Z
+  Updated: 2026-12-16T15:43:14Z
   Total Products: 0
 - [Auto parts](https://paisleyautocare.co.uk/collections/parts): Explore our exclusive range of Auto Parts, engineered with precision and available at affordable prices. Bring home reliability, durability, and performance with our spare parts.
-  Updated: 2026-04-20T16:41:02Z
+  Updated: 2026-12-16T15:43:14Z
   Total Products: 0
 - [Car Valeting at Paisley Autocare](https://paisleyautocare.co.uk/collections/valet-centre): Experience premium Car Valeting at Valet Centre for brilliantly clean cars, inside and out. Expert care ensuring a pristine finish every time.
-  Updated: 2026-01-05T16:44:37Z
+  Updated: 2026-12-16T15:43:15Z
   Total Products: 0
 - [car repair near me](https://paisleyautocare.co.uk/collections/car-repair-near-me): Find the best car repair near me with our reliable services. Get quick and affordable repairs for your vehicle today!
-  Updated: 2026-11-15T12:15:19Z
+  Updated: 2026-12-16T15:43:15Z
   Total Products: 4
 
 ## Blogs
@@ -1301,7 +1301,7 @@
 ## Policies
 
 - [Privacy Policy](https://paisleyautocare.co.uk/policies/privacy-policy)
-  Updated: 2026-12-08T19:26:05Z
+  Updated: 2026-12-15T16:24:53Z
 - [Shipping Policy](https://paisleyautocare.co.uk/policies/shipping-policy)
   Updated: 2024-05-15T10:11:56Z
 - [Refund Policy](https://paisleyautocare.co.uk/policies/refund-policy)
