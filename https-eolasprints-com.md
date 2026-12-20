@@ -10,7 +10,7 @@
 - Contact Email: support@eolasprints.com
 - Contact Phone: +34-942735955
 - Address: Parque Empresarial Besaya D14, Reocín 39538, Cantabria, Spain
-- Updated At: 2026-12-12T01:10:49.985Z
+- Updated At: 2026-12-20T01:00:35.862Z
 
 Welcome to Eolas Prints - Your Trusted 3D Printing & Digital Fabrication Partner
 
@@ -37,7 +37,7 @@ Explore our comprehensive range of digital fabrication solutions, from high-perf
 ## Products
 
 - [PLA Ingeo 850 Filament - Heat-Resistant](https://eolasprints.com/products/pla-ingeo-850-filament): PLA Ingeo 850 filament reaches 85°C+ heat resistance after annealing - an ABS alternative with PLA ease of printing. Made in Spain under ISO standards.
-  Updated: 2026-12-11T06:21:44Z
+  Updated: 2026-12-18T00:55:15Z
   Vendor: Eolas Prints
   Product Type: 3D Printer Filament
   Availability: Available
@@ -67,7 +67,7 @@ Explore our comprehensive range of digital fabrication solutions, from high-perf
     Image: https://cdn.shopify.com/s/files/1/0617/1852/8259/files/pla-ingeo-850-filament-teardrop-shaped-object-textured-1-75-mm-1-kg-850.webp?v=1782995407
     Price: €25.50 EUR
 - [PLA Ingeo 870 Filament - Heat-Resistant](https://eolasprints.com/products/pla-ingeo-870-filament): PLA Ingeo 870 filament for heat-resistant functional parts, reaching 85°C+ after annealing. Tougher than standard PLA. Made in Spain under ISO standards.
-  Updated: 2026-12-11T06:21:43Z
+  Updated: 2026-12-18T00:55:15Z
   Vendor: Eolas Prints
   Product Type: 3D Printer Filament
   Availability: Available
@@ -97,7 +97,7 @@ Explore our comprehensive range of digital fabrication solutions, from high-perf
     Image: https://cdn.shopify.com/s/files/1/0617/1852/8259/files/pla-ingeo-870-filament-white-football-helmet-1-75-mm-1-kg-372.webp?v=1782995466
     Price: €30.50 EUR
 - [PLA Filament 1.75 mm, Made in Spain](https://eolasprints.com/products/pla-filament-1-75-mm): PLA filament 1.75 mm made in Cantabria, Spain, from Ingeo PLA: 20+ colours, ±0.05 mm tolerance, ISO 9001 and a food-contact declaration for the material.
-  Updated: 2026-12-11T15:18:35Z
+  Updated: 2026-12-19T15:03:14Z
   Vendor: Eolas Prints
   Product Type: 3D Printer Filament
   Availability: Available
@@ -119,7 +119,7 @@ Explore our comprehensive range of digital fabrication solutions, from high-perf
     Image: https://cdn.shopify.com/s/files/1/0617/1852/8259/files/pla-filament-1-75-mm-3d-printed-black-boot-1-kg-843.webp?v=1782976339
     Price: €19.90 EUR
   - [1.75 mm / 1 Kg / Blue](https://eolasprints.com/products/pla-filament-1-75-mm?variant=42324104478979)
-    Availability: Available
+    Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/0617/1852/8259/files/pla-filament-1-75-mm-blue-3d-printed-orthopedic-1-kg-718.webp?v=1782976372
     Price: €19.90 EUR
   - [1.75 mm / 1 Kg / Orange](https://eolasprints.com/products/pla-filament-1-75-mm?variant=42329911984387)
@@ -147,7 +147,7 @@ Explore our comprehensive range of digital fabrication solutions, from high-perf
     Image: https://cdn.shopify.com/s/files/1/0617/1852/8259/files/pla-filament-1-75-mm-3d-printed-black-orthopedic-1-kg-dark-grey-544.webp?v=1782976404
     Price: €19.90 EUR
   - [1.75 mm / 1 Kg / Yellow](https://eolasprints.com/products/pla-filament-1-75-mm?variant=42329913065731)
-    Availability: Available
+    Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/0617/1852/8259/files/pla-filament-1-75-mm-yellow-3d-printed-object-1-kg-873.webp?v=1782976582
     Price: €19.90 EUR
   - [1.75 mm / 1 Kg / Green](https://eolasprints.com/products/pla-filament-1-75-mm?variant=42329913196803)
@@ -187,7 +187,7 @@ Explore our comprehensive range of digital fabrication solutions, from high-perf
     Image: https://cdn.shopify.com/s/files/1/0617/1852/8259/files/pla-filament-1-75-mm-pink-3d-printer-1-kg-skin-304.webp?v=1782976508
     Price: €19.90 EUR
   - [1.75 mm / 1 Kg / Brown](https://eolasprints.com/products/pla-filament-1-75-mm?variant=52769767031111)
-    Availability: Available
+    Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/0617/1852/8259/files/pla-filament-1-75-mm-tan-colored-3d-1-kg-brown-324.webp?v=1782976641
     Price: €19.90 EUR
   - [1.75 mm / 1 Kg / Dark Brown](https://eolasprints.com/products/pla-filament-1-75-mm?variant=52769767063879)
@@ -227,7 +227,7 @@ Explore our comprehensive range of digital fabrication solutions, from high-perf
     Image: https://cdn.shopify.com/s/files/1/0617/1852/8259/files/pla-filament-1-75-mm-spool-white-3d-1-kg-531.webp?v=1782976596
     Price: €117.50 EUR
 - [PLA 2.85 mm Filament, Made in Spain](https://eolasprints.com/products/pla-filament-2-85-mm): PLA 2.85 mm filament for Ultimaker, LulzBot and other 2.85 mm printers: 20+ colours, ±0.05 mm, ISO 9001, food-contact declaration on the material.
-  Updated: 2026-12-11T11:56:58Z
+  Updated: 2026-12-18T00:55:15Z
   Vendor: Eolas Prints
   Product Type: 3D Printer Filament
   Availability: Available
@@ -317,7 +317,7 @@ Explore our comprehensive range of digital fabrication solutions, from high-perf
     Image: https://cdn.shopify.com/s/files/1/0617/1852/8259/files/pla-filament-2-85-mm-pink-3d-printer-1-kg-skin-352.webp?v=1782995641
     Price: €19.90 EUR
   - [2.85 mm / 2.5 Kg / Black](https://eolasprints.com/products/pla-filament-2-85-mm?variant=42330042761475)
-    Availability: Not Available
+    Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0617/1852/8259/files/pla-filament-2-85-mm-3d-printed-black-boot-1-kg-941.webp?v=1782995455
     Price: €49.75 EUR
   - [2.85 mm / 2.5 Kg / Blue](https://eolasprints.com/products/pla-filament-2-85-mm?variant=42330042827011)
@@ -376,7 +376,7 @@ Explore our comprehensive range of digital fabrication solutions, from high-perf
     Availability: Available
     Price: €117.50 EUR
 - [Transition PLA Filament - Gradient Effect](https://eolasprints.com/products/pla-transition-filament): Transition PLA filament with a unique gradient colour effect - no two spools alike. Productively made from colour-change material. Made in Spain.
-  Updated: 2026-12-11T06:20:52Z
+  Updated: 2026-12-18T00:55:15Z
   Vendor: Eolas Prints
   Product Type: 3D Printer Filament
   Availability: Available
@@ -389,8 +389,8 @@ Explore our comprehensive range of digital fabrication solutions, from high-perf
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0617/1852/8259/files/pla-transition-filament-pair-3d-printed-boots-1-75-mm-1-kg-960.webp?v=1782995524
     Price: €13.90 EUR
-- [Food-Contact PETG Filament, Made in Spain](https://eolasprints.com/products/petg-filament): Food safe PETG? Our PETG filament has a food-contact declaration for the material (aqueous foods); test your printed part. ±0.05 mm, made in Spain.
-  Updated: 2026-12-11T06:22:43Z
+- [Food-Contact PETG Filament, Made in Spain](https://eolasprints.com/products/petg-filament): Food-contact PETG? Our PETG filament has a food-contact declaration for the material (aqueous foods); test your printed part. ±0.05 mm, made in Spain.
+  Updated: 2026-12-18T01:01:49Z
   Vendor: Eolas Prints
   Product Type: 3D Printer Filament
   Availability: Available
@@ -416,7 +416,7 @@ Explore our comprehensive range of digital fabrication solutions, from high-perf
     Image: https://cdn.shopify.com/s/files/1/0617/1852/8259/files/petg-filament-spool-3d-printer-1-75-mm-1-kg-natural-618.webp?v=1782976360
     Price: €25.50 EUR
   - [1.75 mm / 1 Kg / Cyan](https://eolasprints.com/products/petg-filament?variant=42324525809923)
-    Availability: Not Available
+    Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0617/1852/8259/files/petg-filament-spool-blue-3d-1-75-mm-1-kg-cyan-495.webp?v=1782976289
     Price: €25.50 EUR
   - [1.75 mm / 1 Kg / Green](https://eolasprints.com/products/petg-filament?variant=48672674709831)
@@ -516,7 +516,7 @@ Explore our comprehensive range of digital fabrication solutions, from high-perf
     Image: https://cdn.shopify.com/s/files/1/0617/1852/8259/files/petg-filament-spool-3d-printer-1-75-mm-1-kg-natural-618.webp?v=1782976360
     Price: €147.02 EUR
 - [TPU Flexible Filament - Shore 93A](https://eolasprints.com/products/tpu-filament): Flexible TPU filament, Shore 93A, for gaskets, grips, phone cases and wearables. Tough and elastic. Food-contact declared material, made in Spain.
-  Updated: 2026-12-11T06:23:58Z
+  Updated: 2026-12-18T00:55:15Z
   Vendor: Eolas Prints
   Product Type: 3D Printer Filament
   Availability: Available
@@ -682,7 +682,7 @@ Explore our comprehensive range of digital fabrication solutions, from high-perf
     Image: https://cdn.shopify.com/s/files/1/0617/1852/8259/files/tpu-flex-filament-93a-spool-bright-red-1-75-mm-1-kg-547.webp?v=1782976358
     Price: €39.99 EUR
 - [Transition TPU Filament - Flexible Gradient](https://eolasprints.com/products/tpu-transition-filament): Flexible Transition TPU filament with a unique gradient colour effect. Soft, elastic and durable for creative flexible prints. Made in Spain.
-  Updated: 2026-12-11T06:23:59Z
+  Updated: 2026-12-18T00:55:15Z
   Vendor: Eolas Prints
   Product Type: 3D Printer Filament
   Availability: Available
@@ -699,8 +699,8 @@ Explore our comprehensive range of digital fabrication solutions, from high-perf
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0617/1852/8259/files/tpu-transition-filament-spool-3d-printer-1-75-mm-250-g-710.webp?v=1782995300
     Price: €22.50 EUR
-- [Transition PETG Filament - Gradient Effect](https://eolasprints.com/products/petg-transition-filament): Transition PETG filament with a unique gradient colour effect plus PETG strength and durability. Made in Spain from colour-change material.
-  Updated: 2026-12-11T06:22:44Z
+- [Transition PETG Filament - Gradient Effect](https://eolasprints.com/products/petg-transition-filament): Transition PETG filament with a gradient colour effect plus PETG strength and durability. Made in Spain from colour-change material, ships worldwide.
+  Updated: 2026-12-18T00:55:15Z
   Vendor: Eolas Prints
   Product Type: 3D Printer Filament
   Availability: Available
@@ -717,29 +717,29 @@ Explore our comprehensive range of digital fabrication solutions, from high-perf
     Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/0617/1852/8259/files/petg-transition-filament-spool-blue-3d-1-75-mm-250-g-329.webp?v=1782995491
     Price: €17.40 EUR
-- [PLA Pellets for 3D Printing | Virgin, Bulk Supply](https://eolasprints.com/products/pla-pellets): Virgin PLA pellets for pellet-fed 3D printers, FGF and moulding. Food-contact-safe raw material in bulk, shipped worldwide from Spain.
-  Updated: 2026-12-08T21:34:45Z
+- [PLA Pellets – Virgin, Bulk for 3D Printing](https://eolasprints.com/products/pla-pellets): Virgin PLA pellets for pellet-fed 3D printers, FGF and moulding. Food-contact material (DoC) supplied in bulk and shipped worldwide from Spain by UPS.
+  Updated: 2026-12-18T00:55:15Z
   Vendor: Eolas Prints
   Product Type: Pellets
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0617/1852/8259/files/pla-pellets-white-sphere-subtle-500-g-628.webp?v=1783474664
   Price: €10.99 EUR
-- [TPU Pellets for 3D Printing | Virgin 93A, Bulk](https://eolasprints.com/products/tpu-pellets): Virgin flexible TPU pellets (Shore 93A) for pellet-fed 3D printers and bulk flexible parts. Skin-safe raw material, shipped worldwide from Spain.
-  Updated: 2026-12-08T22:55:19Z
+- [TPU Pellets – Virgin 93A for 3D Printing](https://eolasprints.com/products/tpu-pellets): Virgin flexible TPU pellets (Shore 93A) for pellet-fed 3D printers and bulk flexible parts. Skin-safe raw material, shipped worldwide from Spain.
+  Updated: 2026-12-18T00:55:15Z
   Vendor: Eolas Prints
   Product Type: Pellets
   Availability: Not Available
   Image: https://cdn.shopify.com/s/files/1/0617/1852/8259/files/tpu-pellets-white-circular-disc-500-g-182.webp?v=1783474671
   Price: €18.90 EUR
-- [PETG Pellets for 3D Printing | Virgin, Bulk Supply](https://eolasprints.com/products/petg-pellets): Virgin PETG pellets for pellet-fed 3D printers, FGF and moulding. Strong, clear, food-contact-safe raw material in bulk, shipped worldwide from Spain.
-  Updated: 2026-12-08T21:36:57Z
+- [PETG Pellets – Virgin, Bulk for 3D Printing](https://eolasprints.com/products/petg-pellets): Virgin PETG pellets for pellet-fed 3D printers, FGF and moulding. Strong, clear food-contact material (DoC) in bulk, shipped worldwide from Spain by UPS.
+  Updated: 2026-12-18T00:55:16Z
   Vendor: Eolas Prints
   Product Type: Pellets
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0617/1852/8259/files/petg-pellets-white-round-slightly-500-g-880.webp?v=1782995340
   Price: €18.90 EUR
-- [Matte PLA Filament - Non-Reflective Finish](https://eolasprints.com/products/pla-matte-filament): Matte PLA filament with a smooth, non-reflective finish that hides layer lines for clean display models. ISO-, made in Spain.
-  Updated: 2026-12-11T06:19:56Z
+- [Matte PLA Filament - Non-Reflective Finish](https://eolasprints.com/products/pla-matte-filament): Matte PLA filament with a smooth, non-reflective finish that hides layer lines for clean display models. ISO-, made in Spain, ships worldwide.
+  Updated: 2026-12-18T00:55:16Z
   Vendor: Eolas Prints
   Product Type: 3D Printer Filament
   Availability: Available
@@ -785,7 +785,7 @@ Explore our comprehensive range of digital fabrication solutions, from high-perf
     Image: https://cdn.shopify.com/s/files/1/0617/1852/8259/files/pla-matte-filament-bright-yellow-vase-1-75-mm-1-kg-484.webp?v=1782995610
     Price: €25.50 EUR
 - [3D Printer Filament Sample Pack](https://eolasprints.com/products/sample-3d-printer-filaments): Filament sample pack to test our PLA, PETG, TPU and more before buying full spools. Try colours and materials. Made in Spain, ships worldwide.
-  Updated: 2026-12-11T00:40:48Z
+  Updated: 2026-12-18T00:55:15Z
   Vendor: Eolas Prints
   Product Type: 3D Printer Filament
   Availability: Available
@@ -797,7 +797,7 @@ Explore our comprehensive range of digital fabrication solutions, from high-perf
     Availability: Available
     Price: €4.99 EUR
 - [PETG UV Resistance: Up to 5 Years Outdoors](https://eolasprints.com/products/petg-filament--uv-resistant): How UV resistant is PETG? Standard PETG is moderate; our  PETG UV Resistant filament is UV resistant for up to 5 years outdoors. Made in Spain.
-  Updated: 2026-12-11T06:22:42Z
+  Updated: 2026-12-18T00:55:16Z
   Vendor: Eolas Prints
   Product Type: 3D Printer Filament
   Availability: Available
@@ -818,8 +818,8 @@ Explore our comprehensive range of digital fabrication solutions, from high-perf
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0617/1852/8259/files/petg-filament--uv-resistant-wind-speed-direction-1-75-mm-1-468.webp?v=1782995539
     Price: €30.50 EUR
-- [ABS Filament - High-Impact, Heat-Resistant](https://eolasprints.com/products/abs-filament): ABS filament with 83°C heat resistance and acetone-smoothing for tough functional parts. ISO & REACH , made in Spain.
-  Updated: 2026-12-11T00:40:46Z
+- [ABS Filament - High-Impact, Heat-Resistant](https://eolasprints.com/products/abs-filament): ABS filament with 83°C heat resistance and acetone smoothing for tough functional parts. ISO and REACH , made in Spain, ships worldwide.
+  Updated: 2026-12-18T00:55:16Z
   Vendor: Eolas Prints
   Product Type: 3D Printer Filament
   Availability: Available
@@ -912,43 +912,43 @@ Explore our comprehensive range of digital fabrication solutions, from high-perf
     Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/0617/1852/8259/files/abs-filament-spool-3d-printer-1-75-mm-900-g-grey-262.webp?v=1782995675
     Price: €105.00 EUR
-- [rPET Pellets - Recycled PETG for LFAM & FGF](https://eolasprints.com/products/rpet-pellets): Recycled rPET / rPETG pellets for large-format (LFAM) and FGF 3D printing. 100% post-consumer, food-contact-safe raw material in big bags. Shipped from Spain.
-  Updated: 2026-12-08T21:39:10Z
+- [rPET Pellets - Recycled PETG for LFAM & FGF](https://eolasprints.com/products/rpet-pellets): Recycled rPET / rPETG pellets for large-format (LFAM) and FGF 3D printing. 100% post-consumer food-contact material (DoC) in big bags, shipped from Spain.
+  Updated: 2026-12-19T15:30:14Z
   Vendor: Eolas Prints
   Product Type: Pellets
   Availability: Not Available
   Image: https://cdn.shopify.com/s/files/1/0617/1852/8259/files/recycled-pet-pellets-pale-blue-egg-shaped-970.webp?v=1783474685
   Price: €15.99 EUR
 - [Original Prusa MK4S 3D Printer](https://eolasprints.com/products/original-prusa-mk4s-fully-assembled): Prusa MK4S: 360° cooling, Nextruder auto-levelling, Input Shaper. 250×210×220mm, 290°C nozzle, assembled. Official Prusa reseller, manufacturer warranty.
-  Updated: 2026-12-11T08:07:36Z
+  Updated: 2026-12-18T00:56:01Z
   Vendor: Prusa Research
   Product Type: 3D Printer
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0617/1852/8259/files/original-prusa-mk4s-fully-assembled-3d-printer-orange-396.webp?v=1782995509
   Price: €999.00 EUR
-- [ABS Pellets - Bulk 3D Printing & Moulding](https://eolasprints.com/products/abs-pellets): ABS pellets for pellet-fed printers, FGF and bulk production. Tough, heat-resistant (106°C VICAT), acetone-smoothable. Shipped from Spain.
-  Updated: 2026-12-01T13:20:06Z
+- [ABS Pellets - Bulk 3D Printing & Moulding](https://eolasprints.com/products/abs-pellets): ABS pellets for pellet-fed printers, FGF and bulk production. Tough, heat-resistant (106°C VICAT), acetone-smoothable. Shipped worldwide from Spain by UPS.
+  Updated: 2026-12-18T00:55:16Z
   Vendor: Eolas Prints
   Product Type: Pellets
   Availability: Not Available
   Image: https://cdn.shopify.com/s/files/1/0617/1852/8259/files/abs-pellets-white-rounded-cube-shaped-344.webp?v=1783474686
   Price: €10.99 EUR
 - [Magigoo Pro Kit - 3D Print Adhesives](https://eolasprints.com/products/magigoo-pro-kit): Magigoo Pro Kit: adhesive pens for PP, PA, PC and engineering materials. Reliable first-layer adhesion and easy part release. Ships from Spain.
-  Updated: 2026-11-14T07:48:45Z
+  Updated: 2026-12-18T00:55:15Z
   Vendor: Thought3D
   Product Type: 3D Printer Accessories
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0617/1852/8259/files/magigoo-pro-kit-cardboard-box-five-548.webp?v=1783474693
   Price: €83.49 EUR
 - [Magigoo Original 3D Printing Adhesive](https://eolasprints.com/products/magigoo-original-3d-printing-adhesive): Magigoo Original adhesive pen for strong first-layer adhesion and easy release on PLA, PETG, ABS and more. No warping, no mess. Ships from Spain.
-  Updated: 2026-12-11T00:40:49Z
+  Updated: 2026-12-18T00:55:16Z
   Vendor: Thought3D
   Product Type: 3D Printer Accessories
   Availability: Not Available
   Image: https://cdn.shopify.com/s/files/1/0617/1852/8259/files/magigoo-original-3d-printing-adhesive-red-purple-gradient-280.webp?v=1782995614
   Price: €18.15 EUR
-- [Silk PLA Filament - Metallic Gloss](https://eolasprints.com/products/pla-silk-filament): Silk PLA filament with a high-gloss metallic finish in gold, silver, bronze and copper. For decorative and display prints. Made in Spain.
-  Updated: 2026-12-11T06:20:01Z
+- [Silk PLA Filament - Metallic Gloss](https://eolasprints.com/products/pla-silk-filament): Silk PLA filament with a high-gloss metallic finish in gold, silver, bronze and copper. For decorative and display prints. Made in Spain, ships worldwide.
+  Updated: 2026-12-18T12:36:14Z
   Vendor: Eolas Prints
   Product Type: 3D Printer Filament
   Availability: Available
@@ -986,13 +986,13 @@ Explore our comprehensive range of digital fabrication solutions, from high-perf
     Image: https://cdn.shopify.com/s/files/1/0617/1852/8259/files/pla-silk-filament-spool-copper-colored-3d-1-75-mm-1-kg-928.webp?v=1782995681
     Price: €25.50 EUR
 - [High-Speed PLA Filament - Up to 300mm/s](https://eolasprints.com/products/pla-high-speed-filament): High-Speed PLA filament for printing up to 300mm/s, with 71 MPa tensile strength (standard PLA: 51 MPa). Made in Spain for print farms and fast jobs.
-  Updated: 2026-12-11T06:20:52Z
+  Updated: 2026-12-18T00:55:15Z
   Vendor: Eolas Prints
   Product Type: 3D Printer Filament
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0617/1852/8259/files/high-speed-pla-filament-spool-blue-3d-1-75-mm-1-kg-736.webp?v=1782995624
   - [1.75 mm / 1 Kg / Blue](https://eolasprints.com/products/pla-high-speed-filament?variant=48980628341063)
-    Availability: Available
+    Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/0617/1852/8259/files/high-speed-pla-filament-spool-blue-3d-1-75-mm-1-kg-736.webp?v=1782995624
     Price: €25.50 EUR
   - [1.75 mm / 1 Kg / Red](https://eolasprints.com/products/pla-high-speed-filament?variant=48980628275527)
@@ -1012,7 +1012,7 @@ Explore our comprehensive range of digital fabrication solutions, from high-perf
     Image: https://cdn.shopify.com/s/files/1/0617/1852/8259/files/high-speed-pla-filament-spool-3d-printer-1-75-mm-1-kg-grey-678.webp?v=1782995651
     Price: €25.50 EUR
 - [UV Resistant TPU Filament, Shore D60 (60D)](https://eolasprints.com/products/tpu-flex-filament-shore-d60-uv-resistant): Is TPU UV resistant? Ours is: TPU Flex D60 has  UV stabilisation and hydrolysis resistance for outdoor flexible parts. Shore D60, made in Spain.
-  Updated: 2026-12-11T06:23:58Z
+  Updated: 2026-12-18T00:55:16Z
   Vendor: Eolas Prints
   Product Type: 3D Printer Filament
   Availability: Available
@@ -1034,7 +1034,7 @@ Explore our comprehensive range of digital fabrication solutions, from high-perf
     Image: https://cdn.shopify.com/s/files/1/0617/1852/8259/files/tpu-flex-filament-d60-uv-resistant-white-spool-3d-1-75-m-1-kg-812.webp?v=1782995494
     Price: €38.50 EUR
 - [ASA Filament - UV-Resistant & Weatherproof](https://eolasprints.com/products/asa-filament): ASA filament: UV-stable and weatherproof with 78°C HDT (96°C annealed) for outdoor, automotive and marine parts. ISO-, made in Spain.
-  Updated: 2026-12-11T00:40:43Z
+  Updated: 2026-12-18T00:55:15Z
   Vendor: Eolas Prints
   Product Type: 3D Printer Filament
   Availability: Available
@@ -1127,15 +1127,15 @@ Explore our comprehensive range of digital fabrication solutions, from high-perf
     Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/0617/1852/8259/files/asa-filament-spool-gray-3d-1-75-mm-900-g-grey-765.webp?v=1782995578
     Price: €120.00 EUR
-- [Flashforge Adventurer 5M 3D Printer](https://eolasprints.com/products/flashforge-adventurer-5m): Flashforge Adventurer 5M: 600mm/s, direct drive, auto-levelling, dual-sided PEI plate. 220³mm build volume. Fast, affordable FDM. Ships from Spain.
-  Updated: 2026-12-11T14:58:14Z
+- [Flashforge Adventurer 5M 3D Printer](https://eolasprints.com/products/flashforge-adventurer-5m): Flashforge Adventurer 5M: 600mm/s, direct drive, auto-levelling, dual-sided PEI plate. 220³mm build volume. Fast, reliable FDM printer. Ships from Spain.
+  Updated: 2026-12-18T00:56:01Z
   Vendor: Flashforge
   Product Type: 3D Printer
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0617/1852/8259/files/flashforge-adventurer-5m-3d-printer-digital-379.webp?v=1783474876
   Price: €299.00 EUR
 - [TPU Flexible Filament - Shore D53](https://eolasprints.com/products/tpu-flex-filament-shore-d53): Semi-rigid TPU filament, Shore D53, for parts needing flexibility plus structural strength - hinges, clips and functional prototypes. Made in Spain.
-  Updated: 2026-12-11T06:24:00Z
+  Updated: 2026-12-18T00:55:15Z
   Vendor: Eolas Prints
   Product Type: 3D Printer Filament
   Availability: Available
@@ -1156,8 +1156,8 @@ Explore our comprehensive range of digital fabrication solutions, from high-perf
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0617/1852/8259/files/tpu-flex-filament-d53-spool-black-3d-1-75-mm-1-kg-928.webp?v=1782995582
     Price: €38.50 EUR
-- [Antibacterial PLA Filament - ISO 22196](https://eolasprints.com/products/pla-antibacterial-filament): Antibacterial PLA filament, ISO 22196: over 99.98% E. coli and 99.46% S. aureus reduction. For handles, , toys and food aids. Made in Spain.
-  Updated: 2026-12-11T06:21:44Z
+- [Antibacterial PLA Filament - ISO 22196](https://eolasprints.com/products/pla-antibacterial-filament): Antibacterial PLA filament, ISO 22196: >99.98% E. coli and 99.46% S. aureus reduction. For handles,  and toys. Made in Spain, ships worldwide.
+  Updated: 2026-12-18T21:18:26Z
   Vendor: Eolas Prints
   Product Type: 3D Printer Filament
   Availability: Available
@@ -1170,15 +1170,15 @@ Explore our comprehensive range of digital fabrication solutions, from high-perf
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0617/1852/8259/files/pla-antibacterial-filament-white-3d-printer-1-75-mm-1-kg-463.webp?v=1783474884
     Price: €30.50 EUR
-- [Flashforge Adventurer 5M Pro Enclosed Printer](https://eolasprints.com/products/flashforge-adventurer-5m-pro): Flashforge Adventurer 5M Pro: enclosed, 600mm/s, HEPA + carbon filtration, 280°C nozzle, direct drive. For ABS and ASA. Ships from Spain.
-  Updated: 2026-12-11T08:02:50Z
+- [Flashforge Adventurer 5M Pro Enclosed Printer](https://eolasprints.com/products/flashforge-adventurer-5m-pro): Flashforge Adventurer 5M Pro: enclosed, 600 mm/s, HEPA + carbon filtration, 280 °C nozzle, direct drive. For ABS and ASA. Ships worldwide from Spain.
+  Updated: 2026-12-18T00:56:01Z
   Vendor: Flashforge
   Product Type: 3D Printer
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0617/1852/8259/files/flashforge-adventurer-5m-pro-3d-printer-digital-848.webp?v=1783474894
   Price: €499.00 EUR
 - [Prusa XL+ Tool-Changer 3D Printer](https://eolasprints.com/products/original-prusa-xl-fully-assembled): Prusa XL+: large-format CoreXY toolchanger with up to 5 toolheads, auto tool-offset sensor and nozzle wiper. 360×360×360mm. Official Prusa reseller.
-  Updated: 2026-12-11T08:04:17Z
+  Updated: 2026-12-18T00:56:01Z
   Vendor: Prusa Research
   Product Type: 3D Printer
   Availability: Available
@@ -1195,22 +1195,22 @@ Explore our comprehensive range of digital fabrication solutions, from high-perf
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0617/1852/8259/files/original-prusa-xl-fully-assembled-multi-extruder-3d-printer-5-677.webp?v=1783474920
     Price: €4,099.00 EUR
-- [Magigoo Pro Flex - Adhesive for Flexibles](https://eolasprints.com/products/magigoo-pro-flex-the-3d-printing-adhesive-for-flexible-materials): Magigoo Pro Flex: adhesive pen for flexible filaments like TPU. Strong first-layer grip and clean release. Ships from Spain.
-  Updated: 2026-11-30T22:15:54Z
+- [Magigoo Pro Flex - Adhesive for Flexibles](https://eolasprints.com/products/magigoo-pro-flex-the-3d-printing-adhesive-for-flexible-materials): Magigoo Pro Flex: adhesive pen for flexible filaments like TPU. Strong first-layer grip and clean release. Ships worldwide from Spain by UPS.
+  Updated: 2026-12-18T00:55:16Z
   Vendor: Thought3D
   Product Type: 3D Printer Accessories
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0617/1852/8259/files/magigoo-pro-flex-the-3d-printing-adhesive-for-flexible-materials-670.webp?v=1783474902
   Price: €25.41 EUR
 - [Bambu Lab P1S Combo: Enclosed Printer + AMS](https://eolasprints.com/products/bambu-lab-p1s-combo): Bambu Lab P1S Combo: enclosed CoreXY 3D printer with AMS included, 256×256×256 mm, 500 mm/s, 300 °C nozzle, up to 16 colours. Ships worldwide from Spain.
-  Updated: 2026-12-11T06:20:13Z
+  Updated: 2026-12-18T00:56:01Z
   Vendor: Bambu Lab
   Product Type: 3D Printer
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0617/1852/8259/files/bambu-lab-p1s-combo-3d-printer-colorful-279.webp?v=1783474917
   Price: €645.99 EUR
-- [Prusa CORE One+ (Gen 2) Enclosed CoreXY 3D Printer](https://eolasprints.com/products/prusa-core-one): Prusa CORE One+ (Gen 2): enclosed CoreXY with 55°C active chamber, 250×220×270mm, Nextruder auto-levelling. For ASA, PC, PA-CF. Official Prusa reseller.
-  Updated: 2026-12-11T08:05:12Z
+- [Prusa CORE One+ (Gen 2) Enclosed 3D Printer](https://eolasprints.com/products/prusa-core-one): Prusa CORE One+ (Gen 2): enclosed CoreXY with 55°C active chamber, 250×220×270mm, Nextruder auto-levelling. For ASA, PC, PA-CF. Official Prusa reseller.
+  Updated: 2026-12-18T00:56:00Z
   Vendor: Prusa Research
   Product Type: 3D Printer
   Availability: Available
@@ -1222,28 +1222,28 @@ Explore our comprehensive range of digital fabrication solutions, from high-perf
     Availability: Available
     Price: €1,099.00 EUR
 - [Prusa Pro HT90 High-Temp 3D Printer](https://eolasprints.com/products/prusa-pro-ht90): Prusa Pro HT90: 90°C heated chamber for high-temp engineering polymers like PEEK, PEI and PA-CF. Industrial FDM. Official Prusa reseller, ships from Spain.
-  Updated: 2026-12-08T12:25:29Z
+  Updated: 2026-12-18T00:56:01Z
   Vendor: Prusa Research
   Product Type: 3D Printer
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0617/1852/8259/files/prusa-pro-ht90-delta-style-3d-printer-461.webp?v=1783474923
   Price: €12,599.00 EUR
 - [Original Prusa MINI+ with Enclosure Bundle](https://eolasprints.com/products/original-prusa-mini-semi-assembled): Original Prusa MINI+ with official enclosure: 180×180×180mm, 280°C nozzle, Input Shaper, Prusa Connect. Compact FDM printer. Official reseller, from Spain.
-  Updated: 2026-12-11T06:37:20Z
+  Updated: 2026-12-18T00:56:01Z
   Vendor: Prusa Research
   Product Type: 3D Printer
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0617/1852/8259/files/original-prusa-mini-semi-assembled-enclosure-bundle-black-orange-661.webp?v=1783474926
   Price: €549.00 EUR
-- [Original Prusa SL1S SPEED + CW1S Bundle | MSLA Resin Printer](https://eolasprints.com/products/original-prusa-sl1s-speed-3d-printer-cw1s-bundle): Original Prusa SL1S SPEED resin 3D printer with CW1S wash &  station. Fast MSLA, 0.025 mm detail,  industrial resins. Official reseller.
-  Updated: 2026-12-02T09:18:09Z
+- [Prusa SL1S SPEED + CW1S Bundle Resin Printer](https://eolasprints.com/products/original-prusa-sl1s-speed-3d-printer-cw1s-bundle): Original Prusa SL1S SPEED resin 3D printer with CW1S wash &  station. Fast MSLA, 0.025 mm detail,  industrial resins. Official reseller.
+  Updated: 2026-12-18T00:56:01Z
   Vendor: Prusa Research
   Product Type: 3D Printer
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0617/1852/8259/files/original-prusa-sl1s-speed-cw1s-bundle-msla-resin-3d-printer-black-253.webp?v=1783475046
   Price: €2,599.00 EUR
-- [Neon PLA Filament - Fluorescent Colours](https://eolasprints.com/products/pla-neon-filament): Neon PLA filament in intense fluorescent colours for high-visibility and decorative prints. Easy to print, ISO-, made in Spain.
-  Updated: 2026-12-11T06:20:50Z
+- [Neon PLA Filament - Fluorescent Colours](https://eolasprints.com/products/pla-neon-filament): Neon PLA filament in intense fluorescent colours for high-visibility and decorative prints. Easy to print, ISO-, made in Spain, ships worldwide.
+  Updated: 2026-12-19T09:17:03Z
   Vendor: Eolas Prints
   Product Type: 3D Printer Filament
   Availability: Available
@@ -1265,14 +1265,14 @@ Explore our comprehensive range of digital fabrication solutions, from high-perf
     Image: https://cdn.shopify.com/s/files/1/0617/1852/8259/files/pla-neon-filament-pink-polylactic-acid-1-75-mm-1-kg-566.webp?v=1783474959
     Price: €25.50 EUR
 - [Support Carbon Removal - Climate Contribution](https://eolasprints.com/products/support-for-groundbreaking-carbon-removal-technologies): Add a contribution to groundbreaking carbon removal technologies to your order and support climate action alongside your 3D printing supplies.
-  Updated: 2026-10-16T08:03:35Z
+  Updated: 2026-12-18T00:55:16Z
   Vendor: Eolas Prints
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0617/1852/8259/files/support-for-groundbreaking-carbon-removal-technologies-abstract-158.webp?v=1787943823
   Price: €0.50 EUR
 - [Bambu Lab A1 Combo & A1: 4-Colour AMS Lite](https://eolasprints.com/products/bambu-lab-a1): Bambu Lab A1 Combo: 256 × 256 × 256 mm, up to 500 mm/s, full auto-calibration and the AMS Lite for 4-colour prints. Ships worldwide from Spain.
-  Updated: 2026-12-10T17:40:21Z
+  Updated: 2026-12-18T00:56:01Z
   Vendor: Bambu Lab
   Product Type: 3D Printer
   Availability: Available
@@ -1285,8 +1285,8 @@ Explore our comprehensive range of digital fabrication solutions, from high-perf
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0617/1852/8259/files/bambu-lab-a1-silver-3d-printer-192.webp?v=1783474931
     Price: €316.99 EUR
-- [Flashforge 5M & 5M Pro Nozzles](https://eolasprints.com/products/flashforge-5m-5m-pro-nozzles): Replacement nozzles for Flashforge Adventurer 5M and 5M Pro. Keep print quality sharp with genuine spare nozzles. Ships from Spain.
-  Updated: 2026-12-11T00:40:48Z
+- [Flashforge Adventurer 5M & 5M Pro Nozzles](https://eolasprints.com/products/flashforge-5m-5m-pro-nozzles): Replacement nozzles for Flashforge Adventurer 5M and 5M Pro. Keep print quality sharp with fresh spare nozzles. Ships worldwide from Spain by UPS.
+  Updated: 2026-12-18T01:01:18Z
   Vendor: Flashforge
   Product Type: 3D Printer Accessories
   Availability: Available
@@ -1303,15 +1303,15 @@ Explore our comprehensive range of digital fabrication solutions, from high-perf
   - [0.8 mm](https://eolasprints.com/products/flashforge-5m-5m-pro-nozzles?variant=51818453860679)
     Availability: Available
     Price: €36.90 EUR
-- [Flashforge Guider 3 Ultra Large-Format Printer](https://eolasprints.com/products/flashforge-guider-3-ultra): Flashforge Guider 3 Ultra: 330×330×600 mm, dual extruders, 500 mm/s CoreXY, 350°C nozzle, HEPA 13 filtration. For industrial production. Ships from Spain.
-  Updated: 2026-12-11T06:17:44Z
+- [Flashforge Guider 3 Ultra: Large Format](https://eolasprints.com/products/flashforge-guider-3-ultra): Flashforge Guider 3 Ultra: 330×330×600 mm, dual extruders, 500 mm/s CoreXY, 350°C nozzle, HEPA 13 filtration. For industrial production. Ships from Spain.
+  Updated: 2026-12-18T00:55:16Z
   Vendor: Flashforge
   Product Type: 3D Printer
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0617/1852/8259/files/flashforge-guider-3-ultra-black-enclosed-3d-983.webp?v=1783475078
   Price: €4,199.00 EUR
 - [Bambu Lab H2D Dual-Nozzle 3D Printer](https://eolasprints.com/products/bambu-lab-h2d): Bambu Lab H2D: dual-nozzle large-format printer, 350×320×325mm, 350°C nozzle, 65°C chamber, AMS 2 Pro Combo. Ships from Spain with setup support.
-  Updated: 2026-12-02T11:19:26Z
+  Updated: 2026-12-18T00:56:01Z
   Vendor: Bambu Lab
   Product Type: 3D Printer
   Availability: Available
@@ -1325,14 +1325,14 @@ Explore our comprehensive range of digital fabrication solutions, from high-perf
     Image: https://cdn.shopify.com/s/files/1/0617/1852/8259/files/bambu-lab-h2d-enclosed-gray-3d-156.webp?v=1783475093
     Price: €1,890.99 EUR
 - [Flashforge AD5X Multi-Colour 3D Printer](https://eolasprints.com/products/flashforge-ad5x-multi-colour): Flashforge AD5X: open-frame 4-colour 3D printer with IFS automatic filament switching, 300°C nozzle, 110°C bed, 600 mm/s travel. From Spain.
-  Updated: 2026-12-11T08:05:24Z
+  Updated: 2026-12-18T00:56:01Z
   Vendor: Flashforge
   Product Type: 3D Printer
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0617/1852/8259/files/flashforge-ad5x-multi-colour-3d-printer-two-439.webp?v=1782995772
   Price: €399.00 EUR
-- [xTool F1 Ultra 20W Dual Laser Engraver](https://eolasprints.com/products/xtool-f1-ultra-20w-fiber-diode-dual-laser-engraver): xTool F1 Ultra: 20W fibre + 20W diode galvo laser at 10,000 mm/s. Colour-engrave steel, mark metals, process wood and leather on a 220 × 220 mm area. Spain.
-  Updated: 2026-12-11T08:02:44Z
+- [xTool F1 Ultra 20W Dual Laser Engraver](https://eolasprints.com/products/xtool-f1-ultra-20w-fiber-diode-dual-laser-engraver): xTool F1 Ultra: 20W fibre + 20W diode galvo laser at 10,000 mm/s. Colour-engrave steel, mark metals, process wood and leather on a 220 × 220 mm area.
+  Updated: 2026-12-18T00:56:01Z
   Vendor: xTool
   Product Type: Laser Engravers and Cutters
   Availability: Available
@@ -1350,7 +1350,7 @@ Explore our comprehensive range of digital fabrication solutions, from high-perf
     Image: https://cdn.shopify.com/s/files/1/0617/1852/8259/files/xtool-f1-ultra-20w-fiber-diode-dual-laser-engraver-green-deluxe-860.webp?v=1783475134
     Price: €4,436.00 EUR
 - [xTool F2 Ultra Dual Laser: Official Reseller](https://eolasprints.com/products/xtool-f2-ultra-60w-mopa-40w-diode-dual-laser-engraver): From an official xTool reseller: the xTool F2 Ultra pairs a 60W MOPA fibre laser with a 40W diode, 15,000 mm/s, 220 × 220 mm area. Ships worldwide by UPS.
-  Updated: 2026-12-11T08:08:19Z
+  Updated: 2026-12-18T00:56:01Z
   Vendor: xTool
   Product Type: Laser Engravers and Cutters
   Availability: Available
@@ -1379,8 +1379,8 @@ Explore our comprehensive range of digital fabrication solutions, from high-perf
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0617/1852/8259/files/xtool-f2-ultra-60w-mopa-40w-diode-dual-laser-engraver-machine-250.webp?v=1783357113
     Price: €6,685.00 EUR
-- [Prusa CORE One+ (Gen 2) Ultimate Edition 3D Printer](https://eolasprints.com/products/prusa-core-one-ultimate-edition): Prusa CORE One+ (Gen 2) Ultimate Edition with Advanced Filtration (carbon + HEPA) for office and lab. Enclosed CoreXY, 55°C chamber. Official reseller.
-  Updated: 2026-12-11T15:45:54Z
+- [Prusa CORE One+ Gen 2 Ultimate Edition](https://eolasprints.com/products/prusa-core-one-ultimate-edition): Prusa CORE One+ (Gen 2) Ultimate Edition with Advanced Filtration (carbon + HEPA) for office and lab. Enclosed CoreXY, 55°C chamber. Official reseller.
+  Updated: 2026-12-18T00:56:01Z
   Vendor: Prusa Research
   Product Type: 3D Printer
   Availability: Available
@@ -1391,8 +1391,8 @@ Explore our comprehensive range of digital fabrication solutions, from high-perf
   - [Kit](https://eolasprints.com/products/prusa-core-one-ultimate-edition?variant=52470903013703)
     Availability: Available
     Price: €1,499.00 EUR
-- [Bambu Lab P2S Combo & P2S: Enclosed CoreXY](https://eolasprints.com/products/bambu-lab-p2s): Bambu Lab P2S Combo adds the AMS 2 Pro with filament drying to the enclosed 256 × 256 × 256 mm, 600 mm/s P2S. Ships worldwide from Spain, EN/ES support.
-  Updated: 2026-12-11T00:40:52Z
+- [Bambu Lab P2S & P2S Combo with AMS 2 Pro](https://eolasprints.com/products/bambu-lab-p2s): Bambu Lab P2S: enclosed CoreXY 3D printer, 256 mm build volume, 600 mm/s. The P2S Combo adds the AMS 2 Pro for multicolour with drying. Bambu Lab reseller.
+  Updated: 2026-12-18T20:59:11Z
   Vendor: Bambu Lab
   Product Type: 3D Printer
   Availability: Available
@@ -1405,8 +1405,8 @@ Explore our comprehensive range of digital fabrication solutions, from high-perf
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0617/1852/8259/files/bambu-lab-p2s-3d-printer-black-907.webp?v=1783475136
     Price: €633.99 EUR
-- [Bambu Lab H2S Large-Format 3D Printer](https://eolasprints.com/products/bambu-lab-h2s): Bambu Lab H2S: large-format CoreXY, 340×320×340mm, 1000mm/s, 350°C nozzle, 65°C chamber. AMS 2 Pro Combo available. Ships from Spain with setup support.
-  Updated: 2026-12-11T00:40:52Z
+- [Bambu Lab H2S Large-Format 3D Printer](https://eolasprints.com/products/bambu-lab-h2s): Bambu Lab H2S: large-format CoreXY, 340×320×340mm, 1000mm/s, 350°C nozzle, 65°C chamber, optional AMS 2 Pro Combo. Ships from Spain with setup support.
+  Updated: 2026-12-18T00:56:01Z
   Vendor: Bambu Lab
   Product Type: 3D Printer
   Availability: Available
@@ -1420,7 +1420,7 @@ Explore our comprehensive range of digital fabrication solutions, from high-perf
     Image: https://cdn.shopify.com/s/files/1/0617/1852/8259/files/bambu-lab-h2s-sleek-gray-3d-733.webp?v=1783475141
     Price: €1,340.99 EUR
 - [xTool P3: 80W CO2 Laser Cutter, 915×458 mm](https://eolasprints.com/products/xtool-p3-80w-flagship-co2-laser-cutter-with-intelligent-automation): xTool P3 80W CO2 laser cutter with a 915×458 mm work area. Cuts basswood to 20 mm, acrylic to 25 mm; AI fire detection, CO2 suppression. Ships worldwide.
-  Updated: 2026-12-11T08:19:38Z
+  Updated: 2026-12-18T00:55:16Z
   Vendor: xTool
   Product Type: Laser Engravers and Cutters
   Availability: Available
@@ -1438,42 +1438,42 @@ Explore our comprehensive range of digital fabrication solutions, from high-perf
     Image: https://cdn.shopify.com/s/files/1/0617/1852/8259/files/xtool-p3-80w-flagship-co2-laser-cutter-with-intelligent-automation-667.webp?v=1783475170
     Price: €10,678.00 EUR
 - [Prusa CORE One L+ Large-Format 3D Printer](https://eolasprints.com/products/prusa-core-one-l): Prusa CORE One L+: 300×300×330mm build volume, 60°C active AC chamber, Nextruder, CoreXY. For large engineering parts and batch runs. Official reseller.
-  Updated: 2026-12-11T08:07:02Z
+  Updated: 2026-12-18T00:56:01Z
   Vendor: Prusa Research
   Product Type: 3D Printer
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0617/1852/8259/files/prusa-core-one-l-3d-printer-orange-677.webp?v=1783475146
   Price: €1,899.00 EUR
 - [Original Prusa XL Silicone Printing Toolhead](https://eolasprints.com/products/original-prusa-xl-silicone-printing-toolhead): Original Prusa XL silicone printing toolhead: plug-and-play, precision mixing nozzle for two-part liquid silicone. Genuine Prusa part. Ships from Spain.
-  Updated: 2026-12-07T09:07:18Z
+  Updated: 2026-12-18T00:56:01Z
   Vendor: Prusa Research
   Product Type: 3D Printer Accessories
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0617/1852/8259/files/original-prusa-xl-silicone-printing-toolhead-3d-printer-extruder-284.webp?v=1783475136
   Price: €999.00 EUR
-- [Prusa HT Hotend Upgrade for CORE One & CORE One L](https://eolasprints.com/products/ht-hotend-upgrade-for-core-one-and-core-one-l): Genuine Prusa HT hotend upgrade for the CORE One, CORE One+ and CORE One L: higher nozzle temperatures for engineering and high-temp filaments.
-  Updated: 2026-12-01T22:59:36Z
+- [Prusa HT Hotend Upgrade for CORE One](https://eolasprints.com/products/ht-hotend-upgrade-for-core-one-and-core-one-l): Genuine Prusa HT hotend upgrade for the CORE One, CORE One+ and CORE One L: higher nozzle temperatures for engineering and high-temp filaments.
+  Updated: 2026-12-18T00:56:01Z
   Vendor: Prusa Research
   Product Type: 3D Printer Accessories
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0617/1852/8259/files/ht-hotend-upgrade-for-core-one-and-one-l-3d-printer-nozzle-662.webp?v=1783475159
   Price: €269.00 EUR
-- [Prusa Pro SLX Industrial MSLA Resin Printer](https://eolasprints.com/products/prusa-pro-slx-msla-3d-printer): Prusa Pro SLX industrial MSLA resin system: SLX printer, WX washer, CX . Heated chamber, 30 µm, full traceability. Dental, , engineering. Worldwide.
-  Updated: 2026-12-10T17:38:50Z
+- [Prusa Pro SLX Industrial MSLA Resin Printer](https://eolasprints.com/products/prusa-pro-slx-msla-3d-printer): Prusa Pro SLX industrial MSLA resin system: SLX printer, WX washer, CX . Heated chamber, 30 µm, full traceability. Dental, , engineering.
+  Updated: 2026-12-18T00:55:15Z
   Vendor: Prusa Research
   Product Type: 3D Printer
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0617/1852/8259/files/prusa-pro-slx-msla-3d-printer-industrial-resin-black-617.webp?v=1783475158
   Price: €30,999.00 EUR
 - [Prusa USS Drybox - Filament Storage](https://eolasprints.com/products/prusa-uss-drybox): Prusa USS Drybox keeps filament dry during storage and printing - prevents moisture defects in PA, PETG and TPU. Genuine Prusa part, ships from Spain.
-  Updated: 2026-11-24T04:08:45Z
+  Updated: 2026-12-18T00:56:01Z
   Vendor: Prusa Research
   Product Type: 3D Printer Accessories
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0617/1852/8259/files/prusa-uss-drybox-filament-spool-186.webp?v=1783475161
   Price: €39.99 EUR
-- [xTool F2 Dual Laser Engraver - 15W + 5W IR](https://eolasprints.com/products/xtool-f2-5w-ir-15w-diode-portable-dual-laser-engraver): xTool F2: 15W diode + 5W IR galvo laser at 6,000 mm/s. Engrave metals with IR; cut wood, leather and acrylic with diode. 115×115 mm area.
-  Updated: 2026-12-11T07:58:35Z
+- [xTool F2 Dual Laser Engraver - 15W + 5W IR](https://eolasprints.com/products/xtool-f2-5w-ir-15w-diode-portable-dual-laser-engraver): xTool F2: 15W diode + 5W IR galvo laser at 6,000 mm/s. Engrave metals with IR; cut wood, leather and acrylic with diode. 115×115 mm area. Ships worldwide.
+  Updated: 2026-12-18T00:56:01Z
   Vendor: xTool
   Product Type: Laser Engravers and Cutters
   Availability: Available
@@ -1491,7 +1491,7 @@ Explore our comprehensive range of digital fabrication solutions, from high-perf
     Image: https://cdn.shopify.com/s/files/1/0617/1852/8259/files/xtool-f2-5w-ir-15w-diode-portable-dual-laser-engraver-orange-3d-477.webp?v=1783475187
     Price: €2,440.00 EUR
 - [3DMakerPro Toucan Compact 3D Scanner](https://eolasprints.com/products/3dmakerpro-toucan-3d-scanner): 3DMakerPro Toucan: compact 3D scanner with 0.03mm accuracy and full-colour texture capture. For 15 mm–4 m objects. Official distributor, ships from Spain.
-  Updated: 2026-12-11T08:04:12Z
+  Updated: 2026-12-18T00:56:01Z
   Vendor: 3DMakerPro
   Product Type: 3D Scanner
   Availability: Available
@@ -1504,8 +1504,8 @@ Explore our comprehensive range of digital fabrication solutions, from high-perf
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0617/1852/8259/files/3dmakerpro-toucan-3d-scanner-silver-geomagic-lite-premium-750.webp?v=1783475189
     Price: €2,661.00 EUR
-- [3DMakerPro Moose 3D Scanner](https://eolasprints.com/products/3dmakerpro-moose-3d-scanner): 3DMakerPro Moose: 0.03mm accuracy 3D scanner for faces, bodies and medium objects. Full colour. Official distributor, ships from Spain.
-  Updated: 2026-12-11T08:01:17Z
+- [3DMakerPro Moose 3D Scanner](https://eolasprints.com/products/3dmakerpro-moose-3d-scanner): 3DMakerPro Moose: 0.03mm accuracy 3D scanner for faces, bodies and medium objects. Full colour. Official distributor, ships worldwide from Spain.
+  Updated: 2026-12-18T00:56:01Z
   Vendor: 3DMakerPro
   Product Type: 3D Scanner
   Availability: Available
@@ -1523,7 +1523,7 @@ Explore our comprehensive range of digital fabrication solutions, from high-perf
     Image: https://cdn.shopify.com/s/files/1/0617/1852/8259/files/3dmakerpro-moose-3d-scanner-sennheiser-maker-luxury-498.webp?v=1783475215
     Price: €1,127.00 EUR
 - [3DMakerPro Moose Lite 3D Scanner](https://eolasprints.com/products/3dmakerpro-moose-lite-3d-scanner): 3DMakerPro Moose Lite: affordable entry 3D scanner with 0.05mm accuracy for makers and hobbyists. Easy to use. Official distributor, ships from Spain.
-  Updated: 2026-12-11T07:56:06Z
+  Updated: 2026-12-18T00:56:01Z
   Vendor: 3DMakerPro
   Product Type: 3D Scanner
   Availability: Available
@@ -1540,22 +1540,22 @@ Explore our comprehensive range of digital fabrication solutions, from high-perf
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0617/1852/8259/files/3dmakerpro-moose-lite-3d-scanner-sennheiser-maker-luxury-408.webp?v=1783475214
     Price: €793.00 EUR
-- [3DMakerPro Seal Precision 3D Scanner](https://eolasprints.com/products/3dmakerpro-seal-3d-scanner): 3DMakerPro Seal: 0.01mm accuracy blue-light 3D scanner with full-colour capture. For engineering, dental and reverse engineering. Official distributor, Spain.
-  Updated: 2026-12-11T08:01:45Z
+- [3DMakerPro Seal Precision 3D Scanner](https://eolasprints.com/products/3dmakerpro-seal-3d-scanner): 3DMakerPro Seal: 0.01mm accuracy blue-light 3D scanner with full-colour capture. For engineering, dental and reverse engineering. Official distributor.
+  Updated: 2026-12-18T00:56:01Z
   Vendor: 3DMakerPro
   Product Type: 3D Scanner
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0617/1852/8259/files/3dmakerpro-seal-3d-scanner-sleek-matte-black-375.webp?v=1768174213
   Price: €791.00 EUR
-- [3DMakerPro Seal Lite 3D Scanner](https://eolasprints.com/products/3dmakerpro-seal-lite-3d-scanner): 3DMakerPro Seal Lite: 0.02mm accuracy blue-light 3D scanner for fine detail on small objects. Official distributor, ships from Spain.
-  Updated: 2026-12-11T07:59:04Z
+- [3DMakerPro Seal Lite 3D Scanner](https://eolasprints.com/products/3dmakerpro-seal-lite-3d-scanner): 3DMakerPro Seal Lite: 0.02mm accuracy blue-light 3D scanner for fine detail on small objects. Official distributor, ships worldwide from Spain.
+  Updated: 2026-12-18T00:56:01Z
   Vendor: 3DMakerPro
   Product Type: 3D Scanner
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0617/1852/8259/files/3dmakerpro-seal-lite-3d-scanner-gray-maker-154.webp?v=1783475229
   Price: €409.00 EUR
 - [3DMakerPro Eagle LIDAR 3D Scanner with RTK](https://eolasprints.com/products/3dmakerpro-eagle-lidar-3d-scanner): 3DMakerPro Eagle: LIDAR 3D scanner with RTK for survey-grade mapping of buildings, sites and large spaces. Official distributor, ships from Spain.
-  Updated: 2026-12-07T23:52:54Z
+  Updated: 2026-12-18T00:56:01Z
   Vendor: 3DMakerPro
   Product Type: 3D Scanner
   Availability: Available
@@ -1568,8 +1568,8 @@ Explore our comprehensive range of digital fabrication solutions, from high-perf
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0617/1852/8259/files/3dmakerpro-eagle-lidar-3d-scanner-gray-black-handheld-max-4-cameras-402.webp?v=1783475238
     Price: €5,927.00 EUR
-- [3DMakerPro Lynx Portable 3D Scanner](https://eolasprints.com/products/3dmakerpro-lynx-3d-scanner): 3DMakerPro Lynx: portable 3D scanner for large objects, people and furniture. Markerless tracking. Official distributor, ships from Spain.
-  Updated: 2026-12-11T08:01:58Z
+- [3DMakerPro Lynx Portable 3D Scanner](https://eolasprints.com/products/3dmakerpro-lynx-3d-scanner): 3DMakerPro Lynx: portable 3D scanner for large objects, people and furniture with markerless tracking. Official distributor, ships worldwide from Spain.
+  Updated: 2026-12-18T00:56:01Z
   Vendor: 3DMakerPro
   Product Type: 3D Scanner
   Availability: Available
@@ -1587,7 +1587,7 @@ Explore our comprehensive range of digital fabrication solutions, from high-perf
     Image: https://cdn.shopify.com/s/files/1/0617/1852/8259/files/3dmakerpro-lynx-3d-scanner-cream-colored-luxury-725.webp?v=1783475250
     Price: €725.00 EUR
 - [3DMakerPro Whale Large-Object 3D Scanner](https://eolasprints.com/products/3dmakerpro-whale-3d-scanner): 3DMakerPro Whale: 3D scanner built for large objects - vehicles, furniture and sculptures. Wide field of view. Official distributor, from Spain.
-  Updated: 2026-12-11T08:05:49Z
+  Updated: 2026-12-18T00:56:01Z
   Vendor: 3DMakerPro
   Product Type: 3D Scanner
   Availability: Available
@@ -1604,8 +1604,8 @@ Explore our comprehensive range of digital fabrication solutions, from high-perf
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0617/1852/8259/files/3dmakerpro-whale-3d-scanner-black-360-degree-luxury-420.webp?v=1783475241
     Price: €8,268.00 EUR
-- [xTool F2 Ultra UV 5W Laser Engraver](https://eolasprints.com/products/xtool-f2-ultra-uv-5w-uv-laser-engraver): xTool F2 Ultra UV: first desktop UV laser with 3D inner glass engraving. Cold-process marking on glass, crystal, ceramics and sensitive plastics. From Spain.
-  Updated: 2026-12-11T08:03:34Z
+- [xTool F2 Ultra UV 5W Laser Engraver](https://eolasprints.com/products/xtool-f2-ultra-uv-5w-uv-laser-engraver): xTool F2 Ultra UV: first desktop UV laser with 3D inner glass engraving. Cold marking on glass, crystal, ceramics and sensitive plastics. From Spain.
+  Updated: 2026-12-18T00:56:01Z
   Vendor: xTool
   Product Type: Laser Engravers and Cutters
   Availability: Available
@@ -1622,8 +1622,8 @@ Explore our comprehensive range of digital fabrication solutions, from high-perf
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0617/1852/8259/files/xtool-f2-ultra-uv-5w-laser-engraver-orange-silver-deluxe-bundle-580.webp?v=1783475245
     Price: €6,080.00 EUR
-- [Bambu Lab X2D Dual-Nozzle 3D Printer](https://eolasprints.com/products/bambu-lab-x2d): Buy the Bambu Lab X2D: dual-nozzle enclosed printer with 65 °C chamber for ABS, ASA and nylon, 256×256×260 mm. Ships from Spain with setup support.
-  Updated: 2026-12-11T05:59:21Z
+- [Bambu Lab X2D Dual-Nozzle 3D Printer](https://eolasprints.com/products/bambu-lab-x2d): Bambu Lab X2D: dual-nozzle enclosed printer with 65 °C chamber for ABS, ASA and nylon, 256×256×260 mm. Reseller in Spain, ships worldwide with setup help.
+  Updated: 2026-12-18T00:56:01Z
   Vendor: Bambu Lab
   Product Type: 3D Printer
   Availability: Available
@@ -1637,14 +1637,14 @@ Explore our comprehensive range of digital fabrication solutions, from high-perf
     Image: https://cdn.shopify.com/s/files/1/0617/1852/8259/files/bambu-lab-x2d-sleek-black-3d-815.webp?v=1783475237
     Price: €767.99 EUR
 - [3DMakerpro Fox 3D Scanner: 0.07mm Handheld](https://eolasprints.com/products/3dmakerpro-fox-3d-scanner): 3DMakerpro Fox 3D scanner: handheld, 0.07mm accuracy, 210g, markerless AI tracking, JMStudio included. Official distributor, ships worldwide from Spain.
-  Updated: 2026-12-08T01:53:57Z
+  Updated: 2026-12-18T00:56:01Z
   Vendor: 3DMakerPro
   Product Type: 3D Scanner
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0617/1852/8259/files/3dmakerpro-fox-3d-scanner-orange-black-349.webp?v=1783475245
   Price: €289.00 EUR
-- [Raven LiDAR 3D Scanner for Architecture | 3DMakerPro](https://eolasprints.com/products/3dmakerpro-raven-lidar-3d-scanner): 3DMakerPro Raven LiDAR scanner for architecture, surveying and heritage: scans rooms, buildings and sites up to 100 m. Official distributor, ships worldwide.
-  Updated: 2026-12-07T23:51:35Z
+- [3DMakerPro Raven LiDAR 3D Scanner](https://eolasprints.com/products/3dmakerpro-raven-lidar-3d-scanner): Raven LiDAR scanner for architecture, surveying and heritage: scans rooms, buildings and sites up to 100 m. Official 3DMakerPro distributor, worldwide.
+  Updated: 2026-12-18T00:56:01Z
   Vendor: 3DMakerPro
   Product Type: 3D Scanner
   Availability: Available
@@ -1661,8 +1661,8 @@ Explore our comprehensive range of digital fabrication solutions, from high-perf
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0617/1852/8259/files/3dmakerpro-raven-lidar-3d-scanner-gray-dji-optiscan-max-2-cameras-547.webp?v=1783475275
     Price: €3,992.00 EUR
-- [Bambu Lab A2L Large-Format 3D Printer](https://eolasprints.com/products/bambu-lab-a2l): Buy the Bambu Lab A2L: large-format open-frame 3D printer, 330×320×325 mm, multi-tool blade cutting, full auto-calibration. Ships from Spain with setup support.
-  Updated: 2026-12-11T05:55:21Z
+- [Bambu Lab A2L Large-Format 3D Printer](https://eolasprints.com/products/bambu-lab-a2l): Bambu Lab A2L: large-format open-frame 3D printer, 330×320×325 mm, multi-tool blade cutting, full auto-calibration. Ships from Spain with setup support.
+  Updated: 2026-12-18T00:56:00Z
   Vendor: Bambu Lab
   Product Type: 3D Printer
   Availability: Available
@@ -1676,7 +1676,7 @@ Explore our comprehensive range of digital fabrication solutions, from high-perf
     Image: https://cdn.shopify.com/s/files/1/0617/1852/8259/files/bambu-lab-a2l-silver-gray-metal-548.webp?v=1783475252
     Price: €462.99 EUR
 - [xTool M2: Laser Cutter, Engraver & Printer](https://eolasprints.com/products/xtool-m2-color-craft-laser-cutter-engraver): xTool M2 Color Craft: 10W or 20W laser cutting and engraving plus CMYK inkjet printing for full-colour crafts. Compare specs and bundles. Ships worldwide.
-  Updated: 2026-12-07T23:07:33Z
+  Updated: 2026-12-18T00:56:01Z
   Vendor: xTool
   Product Type: Laser Engravers and Cutters
   Availability: Available
@@ -1705,22 +1705,22 @@ Explore our comprehensive range of digital fabrication solutions, from high-perf
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0617/1852/8259/files/xtool-m2-color-craft-laser-cutter-engraver-white-orange-20w-252.webp?v=1783475282
     Price: €1,451.00 EUR
-- [Flashforge Creator 5 Multi-Colour Printer](https://eolasprints.com/products/flashforge-creator-5-high-speed-multi-colour-3d-printer): Flashforge Creator 5: four independent toolheads for multi-colour, multi-material printing with near-zero purge waste. Authorised Flashforge distributor.
-  Updated: 2026-12-11T05:58:48Z
+- [Flashforge Creator 5: 4-Toolhead 3D Printer](https://eolasprints.com/products/flashforge-creator-5-high-speed-multi-colour-3d-printer): Flashforge Creator 5: four independent toolheads for multi-colour, multi-material printing with near-zero purge waste. Authorised Flashforge distributor.
+  Updated: 2026-12-18T20:59:11Z
   Vendor: Flashforge
   Product Type: 3D Printer
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0617/1852/8259/files/flashforge-creator-5-high-speed-multi-colour-3d-printer-gray-981.webp?v=1783475258
   Price: €899.00 EUR
-- [Flashforge Creator 5 Pro – 4-Toolhead Enclosed 3D Printer](https://eolasprints.com/products/flashforge-creator-5-pro-enclosed-industrial-3d-printer): Flashforge Creator 5 Pro: 4 FlashSwap toolheads, 65 °C heated chamber, HEPA 13 + carbon filter, 256×256×256 mm. Authorised Flashforge distributor in Spain.
-  Updated: 2026-12-11T05:59:22Z
+- [Flashforge Creator 5 Pro: Enclosed 4-Toolhead](https://eolasprints.com/products/flashforge-creator-5-pro-enclosed-industrial-3d-printer): Flashforge Creator 5 Pro enclosed 3D printer: 4 FlashSwap toolheads, 65 °C heated chamber, HEPA 13 + carbon filter. Authorised Flashforge distributor.
+  Updated: 2026-12-18T20:59:12Z
   Vendor: Flashforge
   Product Type: 3D Printer
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0617/1852/8259/files/flashforge-creator-5-pro-enclosed-industrial-3d-printer-silver-black-855.webp?v=1783475262
   Price: €1,049.00 EUR
 - [3D Printing Training for Business & Education](https://eolasprints.com/products/3d-printing-training): Live, expert-led 3D printing training tailored to your team's level and machines. Online or on-site worldwide. Half-day or full-day sessions.
-  Updated: 2026-12-10T17:38:50Z
+  Updated: 2026-12-18T00:55:16Z
   Vendor: Eolas Prints
   Product Type: Service
   Availability: Available
@@ -1731,8 +1731,8 @@ Explore our comprehensive range of digital fabrication solutions, from high-perf
   - [Full day (~8h)](https://eolasprints.com/products/3d-printing-training?variant=54221806600519)
     Availability: Available
     Price: €1,149.50 EUR
-- [3D Printer Support & Maintenance Contracts](https://eolasprints.com/products/3d-printing-support-contract): Annual 3D printer support & maintenance, per machine. Online-first worldwide. Remote and Priority tiers, or Enterprise with on-site SLA.
-  Updated: 2026-12-10T17:38:50Z
+- [3D Printer Support & Maintenance Contracts](https://eolasprints.com/products/3d-printing-support-contract): Annual 3D printer support & maintenance, per machine. Online-first worldwide. Remote and Priority tiers, or Enterprise with on-site SLA. English/Spanish.
+  Updated: 2026-12-18T00:55:16Z
   Vendor: Eolas Prints
   Product Type: Service
   Availability: Available
@@ -1747,21 +1747,21 @@ Explore our comprehensive range of digital fabrication solutions, from high-perf
     Availability: Available
     Price: €1,331.00 EUR
 - [Flashforge WJ51C Wax 3D Printer for Jewellery](https://eolasprints.com/products/flashforge-wj51c-desktop-wax-3d-printer): Flashforge WJ51C desktop wax 3D printer for jewellery casting. Industrial MJP, 2900 DPI, 15 µm, 100% castable wax. Installed & supported worldwide.
-  Updated: 2026-12-10T17:38:50Z
+  Updated: 2026-12-18T00:55:16Z
   Vendor: Flashforge
   Product Type: 3D Printer
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0617/1852/8259/files/flashforge-wj51c-desktop-wax-3d-printer-for-jewellery-casting-black-829.webp?v=1783475272
   Price: €44,649.00 EUR
-- [Original Prusa  One Dental 3D Printer](https://eolasprints.com/products/original-prusa--one-dental-3d-printer): Prusa  One:  dental SLA 3D printer for biocompatible resins. Models, surgical guides, crowns, bridges. Exocad-integrated. With  CW One.
-  Updated: 2026-12-10T17:38:50Z
+- [Original Prusa  One Dental 3D Printer](https://eolasprints.com/products/original-prusa--one-dental-3d-printer): Prusa  One:  dental SLA 3D printer for biocompatible resins. Models, surgical guides, crowns, bridges. Exocad-integrated, with CW One.
+  Updated: 2026-12-18T00:56:01Z
   Vendor: Prusa Research
   Product Type: 3D Printer
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0617/1852/8259/files/original-prusa--one-dental-sla-3d-printer-black-white-940.webp?v=1783475274
   Price: €3,950.00 EUR
 - [xTool O1 Omni UV Printer: 4-in-1, 3 Editions](https://eolasprints.com/products/xtool-o1-omni-uv-printer): xTool O1 Omni 4-in-1 printer: UV, UV DTF, DTG and DTF with 7 mm 3D texture. Compare Single UV, Dual-Head UV and Fabric editions. Official xTool reseller.
-  Updated: 2026-12-11T00:40:52Z
+  Updated: 2026-12-18T00:56:01Z
   Vendor: xTool
   Product Type: UV Printer
   Availability: Available
@@ -1798,396 +1798,294 @@ Explore our comprehensive range of digital fabrication solutions, from high-perf
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0617/1852/8259/files/xtool-o1-omni-uv-printer-desktop-dtf-fabric-edition-versatile-677.webp?v=1784574307
     Price: €4,507.00 EUR
-- [Snapmaker U1 Tool-Changer 3D Printer](https://eolasprints.com/products/snapmaker-u1): Buy the Snapmaker U1: 4-toolhead tool-changing 3D printer for fast, low-waste multi-colour and multi-material prints. Official reseller, ships from Spain.
-  Updated: 2026-12-10T17:38:50Z
+- [Snapmaker U1: 4-Toolhead Tool Changer Printer](https://eolasprints.com/products/snapmaker-u1): Snapmaker U1 tool-changer 3D printer: four toolheads for fast, low-waste multi-colour and multi-material printing. Ships worldwide from Spain by UPS.
+  Updated: 2026-12-19T09:00:37Z
   Vendor: Snapmaker
   Product Type: 3D Printer
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0617/1852/8259/files/snapmaker-u1-tool-changer-3d-printer-4-colour-multi-material-white-132.webp?v=1783117694
-  Price: €999.00 EUR
-- [ELEGOO Saturn 4 Ultra 16K Resin 3D Printer](https://eolasprints.com/products/elegoo-saturn-4-ultra-16k-resin-3d-printer): ELEGOO Saturn 4 Ultra 16K: 10" 16K LCD, 14×19 µm XY, tilt release and heated vat for miniatures, jewellery and dental. Ships worldwide.
-  Updated: 2026-12-11T06:21:49Z
+  Price: €799.00 EUR
+- [xTool MetalFab Laser Welder & CNC Cutter](https://eolasprints.com/products/xtool-metalfab-laser-welder-cnc-cutter): xTool MetalFab handheld laser welder with CNC cutter for metal shops: weld, cut, clean and engrave. Official xTool reseller. Quotes for businesses.
+  Updated: 2026-12-19T20:10:08Z
+  Vendor: xTool
+  Product Type: Laser Welder
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0617/1852/8259/files/xtool-metalfab-laser-welder-unit_8d3ed21a-c3ed-466d-8841-c00ad9c9eb45.webp?v=1797711006
+  - [800W Welder](https://eolasprints.com/products/xtool-metalfab-laser-welder-cnc-cutter?variant=54458978566471)
+    Availability: Available
+    Price: €5,161.65 EUR
+  - [800W Welder + CNC Cutter](https://eolasprints.com/products/xtool-metalfab-laser-welder-cnc-cutter?variant=56502531457351)
+    Availability: Available
+    Price: €14,156.00 EUR
+  - [800W SafetyPro Bundle](https://eolasprints.com/products/xtool-metalfab-laser-welder-cnc-cutter?variant=56502531490119)
+    Availability: Available
+    Price: €16,455.00 EUR
+  - [1200W Welder](https://eolasprints.com/products/xtool-metalfab-laser-welder-cnc-cutter?variant=56502531522887)
+    Availability: Available
+    Price: €8,963.08 EUR
+  - [1200W Welder + CNC Cutter](https://eolasprints.com/products/xtool-metalfab-laser-welder-cnc-cutter?variant=56502531555655)
+    Availability: Available
+    Price: €17,158.80 EUR
+  - [1200W SafetyPro Bundle](https://eolasprints.com/products/xtool-metalfab-laser-welder-cnc-cutter?variant=56502531588423)
+    Availability: Available
+    Price: €19,264.20 EUR
+  - [CNC Cutter (welder required)](https://eolasprints.com/products/xtool-metalfab-laser-welder-cnc-cutter?variant=56502531621191)
+    Availability: Available
+    Price: €9,850.40 EUR
+- [ELEGOO Saturn 4 Ultra 16K Resin 3D Printer](https://eolasprints.com/products/elegoo-saturn-4-ultra-16k-resin-3d-printer): ELEGOO Saturn 4 Ultra 16K: 10" 16K LCD, 14×19 µm XY, tilt release and heated vat for miniatures, jewellery and dental. Ships worldwide from Spain.
+  Updated: 2026-12-18T00:56:01Z
   Vendor: Elegoo
   Product Type: 3D Printer
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0617/1852/8259/files/elegoo-saturn-4-ultra-16k-msla-resin-3d-printer-black-silver-231.webp?v=1785839177
   Price: €499.00 EUR
-- [ELEGOO Jupiter 2 Large Resin 3D Printer](https://eolasprints.com/products/elegoo-jupiter-2-large-format-resin-3d-printer): ELEGOO Jupiter 2: 14" 16K LCD, 302×162×300 mm build and automatic resin feeding for large resin parts. Ships worldwide.
-  Updated: 2026-12-10T17:38:50Z
+- [ELEGOO Jupiter 2 Large Resin 3D Printer](https://eolasprints.com/products/elegoo-jupiter-2-large-format-resin-3d-printer): ELEGOO Jupiter 2: 14" 16K LCD, 302×162×300 mm build volume and automatic resin feeding for large resin parts. Ships worldwide from Spain by UPS.
+  Updated: 2026-12-18T00:56:01Z
   Vendor: Elegoo
   Product Type: 3D Printer
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0617/1852/8259/files/elegoo-jupiter-2-large-format-msla-resin-3d-printer-sleek-black-812.webp?v=1785839206
   Price: €929.00 EUR
-- [ELEGOO Mars 5 4K Resin 3D Printer](https://eolasprints.com/products/elegoo-mars-5-resin-3d-printer): ELEGOO Mars 5 MSLA resin 3D printer: 6.6-inch 4K mono LCD, 143×90×150 mm build volume, COB light source. Miniatures, jewellery, prototypes. Ships from Spain.
-  Updated: 2026-12-10T17:38:50Z
+- [ELEGOO Mars 5 4K Resin 3D Printer](https://eolasprints.com/products/elegoo-mars-5-resin-3d-printer): ELEGOO Mars 5 MSLA resin 3D printer: 6.6-inch 4K mono LCD, 143×90×150 mm build volume, COB light source. Miniatures, jewellery, models. Ships from Spain.
+  Updated: 2026-12-18T00:56:01Z
   Vendor: Elegoo
   Product Type: 3D Printer
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0617/1852/8259/files/elegoo-mars-5-msla-resin-3d-printer-05-706.webp?v=1785839416
   Price: €229.00 EUR
-- [ELEGOO Mars 5 Ultra 9K Resin 3D Printer](https://eolasprints.com/products/elegoo-mars-5-ultra-resin-3d-printer): ELEGOO Mars 5 Ultra: 7" 9K mono LCD, 150 mm/h, auto-levelling. The compact resin printer for miniatures and detail parts. Ships worldwide.
-  Updated: 2026-12-10T17:38:50Z
+- [ELEGOO Mars 5 Ultra 9K Resin 3D Printer](https://eolasprints.com/products/elegoo-mars-5-ultra-resin-3d-printer): ELEGOO Mars 5 Ultra: 7" 9K mono LCD, 150 mm/h, auto-levelling. The compact resin printer for miniatures and detail parts. Ships worldwide from Spain.
+  Updated: 2026-12-18T00:56:01Z
   Vendor: Elegoo
   Product Type: 3D Printer
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0617/1852/8259/files/elegoo-mars-5-ultra-msla-resin-3d-printer-sleek-black-silver-141.webp?v=1785840748
   Price: €319.00 EUR
 - [ELEGOO Saturn 4 12K Resin 3D Printer](https://eolasprints.com/products/elegoo-saturn-4-resin-3d-printer): ELEGOO Saturn 4 MSLA resin 3D printer. 10-inch 12K mono LCD, 219×123×220 mm, COB + Fresnel optics. Miniatures, jewellery, prototypes. Ships from Spain.
-  Updated: 2026-12-11T06:03:40Z
+  Updated: 2026-12-18T00:56:01Z
   Vendor: Elegoo
   Product Type: 3D Printer
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0617/1852/8259/files/elegoo-saturn-4-msla-resin-3d-printer-green-transparent-acrylic-735.webp?v=1785840780
   Price: €359.00 EUR
-- [ELEGOO Saturn 4 Ultra 12K Resin 3D Printer](https://eolasprints.com/products/elegoo-saturn-4-ultra-resin-3d-printer): ELEGOO Saturn 4 Ultra MSLA resin 3D printer. 10-inch 12K LCD, Tilt Release, AI camera and 150 mm/h. Shipped worldwide from Spain.
-  Updated: 2026-12-11T06:17:34Z
+- [ELEGOO Saturn 4 Ultra 12K Resin 3D Printer](https://eolasprints.com/products/elegoo-saturn-4-ultra-resin-3d-printer): ELEGOO Saturn 4 Ultra MSLA resin 3D printer: 10-inch 12K mono LCD, Tilt Release, AI camera and 150 mm/h printing speed. Shipped worldwide from Spain.
+  Updated: 2026-12-18T00:56:01Z
   Vendor: Elegoo
   Product Type: 3D Printer
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0617/1852/8259/files/elegoo-saturn-4-ultra-msla-resin-3d-printer-black-gray-556.webp?v=1785840975
   Price: €429.00 EUR
-- [ELEGOO Mercury Plus V3.0 Wash &  Station](https://eolasprints.com/products/elegoo-mercury-plus-v3-wash-and--station): ELEGOO Mercury Plus V3.0 2-in-1 wash and  station: 7.5 L wash capacity, ø250×290 mm curing, 24 × 405 nm UV LEDs, plates up to 10 inches. Ships from Spain.
-  Updated: 2026-12-10T17:39:10Z
+- [ELEGOO Mercury Plus V3.0 Wash &  Station](https://eolasprints.com/products/elegoo-mercury-plus-v3-wash-and--station): ELEGOO Mercury Plus V3.0 2-in-1 wash and  station: 7.5 L wash capacity, ø250×290 mm curing, 24 × 405 nm UV LEDs, 10-inch plates. Ships from Spain.
+  Updated: 2026-12-18T00:56:01Z
   Vendor: Elegoo
   Product Type: 3D Printer Accessories
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0617/1852/8259/files/elegoo-mercury-plus-v3-0-wash--station-orange-tinted-resin-819.webp?v=1785843642
   Price: €154.00 EUR
 - [ELEGOO Mercury XS Bundle Wash &  Station](https://eolasprints.com/products/elegoo-mercury-xs-bundle-wash-and--station): ELEGOO Mercury XS Bundle: separate wash and  stations plus handheld 405 nm UV lamp. 7 L sealed tank, ø200×260 mm curing. Ships worldwide from Spain.
-  Updated: 2026-12-10T17:39:10Z
+  Updated: 2026-12-18T00:56:01Z
   Vendor: Elegoo
   Product Type: 3D Printer Accessories
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0617/1852/8259/files/elegoo-mercury-xs-bundle-wash--stations-yellow-transparent-948.webp?v=1785843858
   Price: €159.00 EUR
-- [3DMakerpro Turtle Modular 3D Scanner, 0.01 mm](https://eolasprints.com/products/3dmakerpro-turtle-modular-3d-scanner): 3DMakerpro Turtle modular 3D scanner with swappable S, M and L optical modules. 0.01 mm accuracy, up to 30 fps. Jewellery, dental, reverse engineering.
-  Updated: 2026-12-10T17:39:10Z
-  Vendor: 3DMakerPro
-  Product Type: 3D Scanner
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0617/1852/8259/files/3dmakerpro-turtle-modular-3d-scanner-white-rectangular-418.webp?v=1787070875
-  - [S Module](https://eolasprints.com/products/3dmakerpro-turtle-modular-3d-scanner?variant=54665696444743)
-    Availability: Available
-    Price: €791.34 EUR
-  - [M Module](https://eolasprints.com/products/3dmakerpro-turtle-modular-3d-scanner?variant=54665707979079)
-    Availability: Available
-    Price: €791.34 EUR
-  - [L Module](https://eolasprints.com/products/3dmakerpro-turtle-modular-3d-scanner?variant=54665708011847)
-    Availability: Available
-    Price: €791.34 EUR
-  - [S + M Modules](https://eolasprints.com/products/3dmakerpro-turtle-modular-3d-scanner?variant=55457968750919)
-    Availability: Available
-    Price: €1,582.68 EUR
-  - [S + L Modules](https://eolasprints.com/products/3dmakerpro-turtle-modular-3d-scanner?variant=55457968783687)
-    Availability: Available
-    Price: €1,582.68 EUR
-  - [M + L Modules](https://eolasprints.com/products/3dmakerpro-turtle-modular-3d-scanner?variant=55457968816455)
-    Availability: Available
-    Price: €1,582.68 EUR
-  - [S + M + L Modules](https://eolasprints.com/products/3dmakerpro-turtle-modular-3d-scanner?variant=55457968849223)
-    Availability: Available
-    Price: €2,374.02 EUR
-  - [Control Pad only](https://eolasprints.com/products/3dmakerpro-turtle-modular-3d-scanner?variant=54665708044615)
-    Availability: Available
-    Price: €1,450.79 EUR
-  - [Control Pad + S](https://eolasprints.com/products/3dmakerpro-turtle-modular-3d-scanner?variant=55457968881991)
-    Availability: Available
-    Price: €2,176.79 EUR
-  - [Starter Kit — Control Pad + M](https://eolasprints.com/products/3dmakerpro-turtle-modular-3d-scanner?variant=54665708077383)
-    Availability: Available
-    Price: €2,176.79 EUR
-  - [Control Pad + L](https://eolasprints.com/products/3dmakerpro-turtle-modular-3d-scanner?variant=55457968914759)
-    Availability: Available
-    Price: €2,176.79 EUR
-  - [Control Pad + S + L](https://eolasprints.com/products/3dmakerpro-turtle-modular-3d-scanner?variant=55457968947527)
-    Availability: Available
-    Price: €3,023.79 EUR
-  - [Desktop Studio — Control Pad + S + M](https://eolasprints.com/products/3dmakerpro-turtle-modular-3d-scanner?variant=54665708110151)
-    Availability: Available
-    Price: €3,023.79 EUR
-  - [Large-Format — Control Pad + M + L](https://eolasprints.com/products/3dmakerpro-turtle-modular-3d-scanner?variant=54665743860039)
-    Availability: Available
-    Price: €3,023.79 EUR
-  - [Complete Set — Control Pad + S + M + L](https://eolasprints.com/products/3dmakerpro-turtle-modular-3d-scanner?variant=54665708142919)
-    Availability: Available
-    Price: €3,870.79 EUR
-- [Flashforge CJ270: Full-Colour 3D Printer](https://eolasprints.com/products/flashforge-cj270-full-colour-3d-printer): Flashforge CJ270 desktop full-colour 3D printer: material jetting with UV curing, 10M+ colours, 7 µm layers, water-soluble supports. Ships from Spain.
-  Updated: 2026-12-07T10:11:13Z
-  Vendor: Flashforge
-  Product Type: 3D Printer
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0617/1852/8259/files/c3cd8a3256649d5a85b5464f26d0c018.png?v=1789987495
-  Price: €4,499.00 EUR
-- [Bambu Lab R1 55W CO2 Laser Cutter](https://eolasprints.com/products/bambu-lab-r1-55w-co2-laser-cutter): Bambu Lab R1 55W CO2 laser cutter and engraver. 600x300 mm work area, 1000 mm/s, cuts 20 mm acrylic, auto alignment, Class 1 safety. Ships from Spain.
-  Updated: 2026-12-10T17:39:10Z
-  Vendor: Bambu Lab
-  Product Type: Laser Engravers and Cutters
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0617/1852/8259/files/chu-chuang-tu-compressed.jpg?v=1790089535
-  - [R1](https://eolasprints.com/products/bambu-lab-r1-55w-co2-laser-cutter?variant=55123583271239)
-    Availability: Available
-    Price: €3,049.99 EUR
-  - [R1 Long Material Bundle](https://eolasprints.com/products/bambu-lab-r1-55w-co2-laser-cutter?variant=55123583500615)
-    Availability: Available
-    Price: €4,061.99 EUR
-  - [R1 Long Material & Rotary Bundle](https://eolasprints.com/products/bambu-lab-r1-55w-co2-laser-cutter?variant=55123583533383)
-    Availability: Available
-    Price: €4,342.99 EUR
-- [eufyMake E1 3D-Texture UV Printer](https://eolasprints.com/products/eufymake-e1-3d-texture-uv-printer): Buy the eufyMake E1 UV printer: raised 3D texture up to 5 mm, 1440 DPI, 330×420 mm bed, every bundle with ink included. Official reseller, ships from Spain.
-  Updated: 2026-12-10T17:39:10Z
-  Vendor: eufyMake
-  Product Type: UV Printer
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0617/1852/8259/files/eufyMake_E1_Basic_Bundle_3840x_1690f2a1-b628-40df-954f-fb257d70ab65.png?v=1790152713
-  - [Basic Bundle](https://eolasprints.com/products/eufymake-e1-3d-texture-uv-printer?variant=55135766053191)
-    Availability: Available
-    Price: €2,399.00 EUR
-  - [Rotary Bundle](https://eolasprints.com/products/eufymake-e1-3d-texture-uv-printer?variant=55135766085959)
-    Availability: Available
-    Price: €2,799.00 EUR
-  - [UV DTF Laminator Bundle](https://eolasprints.com/products/eufymake-e1-3d-texture-uv-printer?variant=55135766118727)
-    Availability: Available
-    Price: €2,799.00 EUR
-  - [Deluxe Plus Bundle](https://eolasprints.com/products/eufymake-e1-3d-texture-uv-printer?variant=55135766184263)
-    Availability: Available
-    Price: €3,699.00 EUR
-  - [Roll-to-Film Bundle](https://eolasprints.com/products/eufymake-e1-3d-texture-uv-printer?variant=55457762181447)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0617/1852/8259/files/eufymake-e1-roll-to-film-bundle.png?v=1792253204
-    Price: €2,899.00 EUR
-- [Prusa CORE One+ INDX: 8-Tool Multi-Material 3D Printer](https://eolasprints.com/products/prusa-core-one-plus-gen-2-indx): Prusa CORE One+ (Gen 2) INDX: up to 8 tools, ~12 s tool changes, 0.013 g waste, no wipe tower. 55°C chamber, assembled or kit. Official Prusa reseller in Spain.
-  Updated: 2026-12-10T10:51:56Z
-  Vendor: Prusa Research
-  Product Type: 3D Printer
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0617/1852/8259/files/prusa-core-one-plus-gen-2-indx-8-tool-3d-printer.jpg?v=1792238922
-  - [Assembled / 8 Tools](https://eolasprints.com/products/prusa-core-one-plus-gen-2-indx?variant=55455206539591)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0617/1852/8259/files/prusa-core-one-plus-gen-2-indx-8-tool-3d-printer.jpg?v=1792238922
-    Price: €2,209.00 EUR
-  - [Assembled / 4 Tools](https://eolasprints.com/products/prusa-core-one-plus-gen-2-indx?variant=55455206572359)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0617/1852/8259/files/prusa-core-one-plus-gen-2-indx-4-tool-3d-printer.jpg?v=1792238922
-    Price: €1,979.00 EUR
-  - [Kit / 8 Tools](https://eolasprints.com/products/prusa-core-one-plus-gen-2-indx?variant=55455206605127)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0617/1852/8259/files/prusa-core-one-plus-gen-2-indx-8-tool-kit.jpg?v=1792238922
-    Price: €1,909.00 EUR
-  - [Kit / 4 Tools](https://eolasprints.com/products/prusa-core-one-plus-gen-2-indx?variant=55455206637895)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0617/1852/8259/files/prusa-core-one-plus-gen-2-indx-4-tool-kit.jpg?v=1792238922
-    Price: €1,679.00 EUR
-- [Prusa CORE One L+ INDX: 8-Tool 3D Printer](https://eolasprints.com/products/prusa-core-one-l-plus-indx): Prusa CORE One L+ INDX: 298×275×330 mm, 60°C chamber, up to 8 tools, ~12 s changes, no wipe tower. Assembled, camera included. Official Prusa reseller in Spain.
-  Updated: 2026-12-08T17:46:31Z
-  Vendor: Prusa Research
-  Product Type: 3D Printer
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0617/1852/8259/files/prusa-core-one-l-plus-indx-8-tool-3d-printer.jpg?v=1792238923
-  - [8 Tools](https://eolasprints.com/products/prusa-core-one-l-plus-indx?variant=55455206703431)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0617/1852/8259/files/prusa-core-one-l-plus-indx-8-tool-3d-printer.jpg?v=1792238923
-    Price: €2,779.00 EUR
-  - [4 Tools](https://eolasprints.com/products/prusa-core-one-l-plus-indx?variant=55455206736199)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0617/1852/8259/files/prusa-core-one-l-plus-indx-4-tool-3d-printer.jpg?v=1792238923
-    Price: €2,529.00 EUR
-- [eufyMake Purifier P1 – Fume Purifier for E1 UV Printer](https://eolasprints.com/products/eufymake-purifier-p1): eufyMake Purifier P1 for the E1 UV printer: HEPA 13 + 2.4 kg carbon, 99.54% TVOC removal, 45 dB silent mode, auto Wi-Fi control. Official reseller in Spain.
-  Updated: 2026-12-11T07:51:41Z
-  Vendor: eufyMake
-  Product Type: UV Printer Accessories
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0617/1852/8259/files/eufymake-purifier-p1-with-duct-kit-and-filter.png?v=1792253204
-  Price: €699.99 EUR
-[List Continued](https://eolasprints.com/a/llms-agent/llms.txt?shop=eolas-prints.myshopify.com&type=PRODUCTS&cursor=eyJsYXN0X2lkIjoxMTM0OTMwNDQxMDQzOSwibGFzdF92YWx1ZSI6IjExMzQ5MzA0NDEwNDM5In0%3D)
+[List Continued](https://eolasprints.com/a/llms-agent/llms.txt?shop=eolas-prints.myshopify.com&type=PRODUCTS&cursor=eyJsYXN0X2lkIjoxMDk2MTQ5NTIyODc0MywibGFzdF92YWx1ZSI6IjEwOTYxNDk1MjI4NzQzIn0%3D)
 
 ## Collections
 
-- [PLA](https://eolasprints.com/collections/pla): Premium PLA filament in 20+ colours - matte, silk, neon, high-speed and transition. Food-contact compliant, easy to print. ISO-, made in Spain.
-  Updated: 2026-12-10T12:17:17Z
+- [PLA](https://eolasprints.com/collections/pla): Premium PLA filament in 20+ colours - matte, silk, neon, high-speed and transition. Food-contact declaration on the material. ISO-, made in Spain.
+  Updated: 2026-12-19T12:15:51Z
   Total Products: 13
-- [PETG](https://eolasprints.com/collections/petg): Strong, chemical-resistant PETG filament for functional and outdoor parts. UV-resistant and food-safe grades. ISO & REACH , made in Spain.
-  Updated: 2026-12-11T12:22:43Z
+- [PETG](https://eolasprints.com/collections/petg): Strong, chemical-resistant PETG filament for functional and outdoor parts. UV-resistant grade, food-contact declaration for the material. Made in Spain.
+  Updated: 2026-12-18T21:03:36Z
   Total Products: 8
-- [TPU](https://eolasprints.com/collections/tpu): Flexible TPU filament in Shore 93A, D53 and UV-resistant D60. For gaskets, grips and wearables. Food-safe grades, made in Spain.
-  Updated: 2026-12-05T12:13:40Z
+- [TPU](https://eolasprints.com/collections/tpu): TPU filament made in Spain in Shore 93A, D53 and UV-resistant D60 for gaskets, grips and wearables. Worldwide UPS shipping, support in English and Spanish.
+  Updated: 2026-12-18T21:03:12Z
   Total Products: 6
-- [OrderlyEmails - Recommended Products](https://eolasprints.com/collections/orderlyemails-recommended-products): This collection features recommended products for the OrderlyEmails app. It is automatically updated with our best- Eolas Prints for notification emails.
-  Updated: 2026-12-11T12:22:43Z
+- [OrderlyEmails - Recommended Products](https://eolasprints.com/collections/orderlyemails-recommended-products): Recommended products collection used by the OrderlyEmails app in notification emails, updated automatically with best- 3D printing items.
+  Updated: 2026-12-19T12:15:51Z
   Total Products: 23
 - [Pellets](https://eolasprints.com/collections/pellets): 3D printing pellets for pellet-fed, FGF and large-format (LFAM) systems: PLA, PETG, TPU, ABS and recycled rPET. REACH on file, shipped from Spain.
-  Updated: 2026-11-30T18:26:19Z
+  Updated: 2026-12-18T21:03:13Z
   Total Products: 5
-- [3D Filament Offers](https://eolasprints.com/collections/3d-filament-offers): Current offers on PLA, PETG and TPU filament. ISO & REACH , food-safe and made in Spain. Stock up on premium filament for less.
-  Updated: 2026-12-09T12:19:03Z
+- [3D Filament Offers](https://eolasprints.com/collections/3d-filament-offers): 3D filament offers on PLA, PETG and TPU spools made in Spain. Worldwide shipping with UPS, with support in English and Spanish for your prints.
+  Updated: 2026-12-18T21:02:42Z
   Total Products: 3
-- [ABS](https://eolasprints.com/collections/abs): Tough ABS filament with 83°C heat resistance and acetone smoothing for functional parts. ISO & REACH , made in Spain.
-  Updated: 2026-12-07T16:35:44Z
+- [ABS](https://eolasprints.com/collections/abs): ABS filament made in Spain with 83°C heat resistance and acetone smoothing for functional parts. Worldwide UPS shipping, support in English and Spanish.
+  Updated: 2026-12-18T01:26:00Z
   Total Products: 1
 - [Accessories](https://eolasprints.com/collections/3d-printers-accessories): 3D printing accessories from Magigoo, Prusa, Bambu Lab and Flashforge: nozzles, hotends, dryboxes, AMS units and adhesives. Ships from Spain.
-  Updated: 2026-12-11T12:22:43Z
+  Updated: 2026-12-19T15:19:26Z
   Total Products: 20
-- [3D Printer Filament](https://eolasprints.com/collections/3d-printer-filament): 3D printer filament made in Spain: PLA, PETG, TPU, ABS and ASA in 1.75mm and 2.85mm. ISO & REACH , food-safe. Ships worldwide.
-  Updated: 2026-12-11T12:22:43Z
+- [3D Printer Filament](https://eolasprints.com/collections/3d-printer-filament): 3D printer filament made in Spain: PLA, PETG, TPU, ABS and ASA in 1.75 mm and 2.85 mm. Worldwide shipping with UPS, support in English and Spanish.
+  Updated: 2026-12-19T12:15:51Z
   Total Products: 25
 - [ASA](https://eolasprints.com/collections/asa): Weatherproof ASA filament with 78°C HDT (96°C annealed) and UV stability for outdoor, automotive and marine parts. ISO-, made in Spain.
-  Updated: 2026-12-10T12:17:17Z
+  Updated: 2026-12-16T16:23:18Z
   Total Products: 1
-- [Codigo Escuela 4.0](https://eolasprints.com/collections/codigo-escuela-4-0): 3D printers and equipment for the Codigo Escuela 4.0 programme - Bambu Lab and more for modern education and digital literacy in Spain.
-  Updated: 2026-12-10T12:17:17Z
-  Total Products: 8
-- [Craft Machines](https://eolasprints.com/collections/craft-machines): Buy xTool laser cutters and engravers: diode, CO2, MOPA fibre and UV for craft, signage, metal marking and glass. Authorised xTool reseller, Spain.
-  Updated: 2026-12-07T16:25:12Z
-  Total Products: 16
-- [3D Printers](https://eolasprints.com/collections/3d-printers): Buy 3D printers from Bambu Lab, Prusa and Flashforge. FDM, multi-material and enclosed engineering machines. Ships from Spain.
-  Updated: 2026-12-10T12:17:17Z
+- [Código Escuela 4.0](https://eolasprints.com/collections/codigo-escuela-4-0): 3D printers, desktop CNC machines and supplies for the Código Escuela 4.0 programme in Spain. Quotes for schools, support in English and Spanish.
+  Updated: 2026-12-19T15:19:26Z
+  Total Products: 10
+- [Craft Machines](https://eolasprints.com/collections/craft-machines): Craft machines for makers: xTool C1 colour cutter, xTool M2 and F-series lasers, PooLin embroidery machines and desktop vacuum formers. Ships from Spain.
+  Updated: 2026-12-19T15:18:33Z
+  Total Products: 21
+- [3D Printers](https://eolasprints.com/collections/3d-printers): 3D printers from Bambu Lab, Prusa and Flashforge: FDM, multi-material and enclosed machines. Worldwide UPS shipping, support in English and Spanish.
+  Updated: 2026-12-19T15:20:26Z
   Total Products: 56
-- [3D Scanners](https://eolasprints.com/collections/3d-scanners): Handheld, all-in-one, desktop, metrology and LIDAR 3D scanners from Shining 3D, Revopoint and 3DMakerpro. Authorised reseller in Spain, ships worldwide.
-  Updated: 2026-12-10T20:24:46Z
+- [3D Scanners](https://eolasprints.com/collections/3d-scanners): Handheld, all-in-one, desktop, metrology and LIDAR 3D scanners from Shining 3D, Revopoint and 3DMakerpro. Advice and support from Spain, ships worldwide.
+  Updated: 2026-12-19T15:19:56Z
   Total Products: 22
-- [Laser Cutters & Engravers](https://eolasprints.com/collections/laser-cutters-engravers): Full xTool laser range: diode, CO2, MOPA fibre and UV cutters and engravers for craft, signage, metal and glass. Authorised reseller, ships worldwide.
-  Updated: 2026-12-07T16:25:31Z
+- [Laser Cutters & Engravers](https://eolasprints.com/collections/laser-cutters-engravers): Laser cutters and engravers from xTool and Bambu Lab: diode, CO2, MOPA fibre and UV for craft, signage, metal and glass. Official xTool reseller.
+  Updated: 2026-12-19T15:36:55Z
   Total Products: 14
 - [LIDAR 3D Scanners](https://eolasprints.com/collections/lidar-3d-scanners): LIDAR 3D scanners from 3DMakerPro: Eagle with RTK for survey-grade mapping, Raven for large spaces to 100m. Official distributor, ships from Spain.
-  Updated: 2026-12-07T15:54:47Z
+  Updated: 2026-12-16T16:23:20Z
   Total Products: 3
-- [Bambu Lab 3D Printers](https://eolasprints.com/collections/bambu-lab): Buy genuine Bambu Lab 3D printers: A1, A2L, P1S, P2S, X2D, H2S and H2D with AMS multi-colour. Ships worldwide from Spain.
-  Updated: 2026-12-11T12:22:43Z
+- [Bambu Lab 3D Printers](https://eolasprints.com/collections/bambu-lab): Bambu Lab 3D printers: A1, A2L, P1S, P2S, X2D, H2S and H2D with AMS multicolour. Bambu Lab reseller, UPS worldwide, support in English and Spanish.
+  Updated: 2026-12-18T20:59:16Z
   Total Products: 29
 - [Prusa 3D Printers](https://eolasprints.com/collections/prusa): Buy Original Prusa 3D printers: MINI+, MK4S, Core One, Core One L, XL and Pro HT90. Official Prusa reseller with warranty, ships from Spain.
-  Updated: 2026-12-10T19:48:41Z
+  Updated: 2026-12-16T16:23:20Z
   Total Products: 27
 - [Flashforge 3D Printers](https://eolasprints.com/collections/flashforge): Buy Flashforge 3D printers: Adventurer 5M, 5M Pro, AD5X, Creator 5, Creator 5 Pro and Guider 3 Ultra. Authorised distributor, ships from Spain.
-  Updated: 2026-12-10T19:52:42Z
+  Updated: 2026-12-16T16:23:20Z
   Total Products: 9
 - [Beginner 3D Printers](https://eolasprints.com/collections/beginner-3d-printers): Beginner 3D printers with auto-levelling and easy setup - print your first model the same day. Official Prusa reseller, authorised Flashforge distributor.
-  Updated: 2026-12-11T14:57:23Z
+  Updated: 2026-12-17T12:20:14Z
   Total Products: 6
 - [Multicolor & Multi-Material 3D Printers](https://eolasprints.com/collections/multicolor-multi-material-3d-printers): Multicolour and multi-material 3D printers with AMS and tool changers: many colours in one print. Official Prusa reseller, Flashforge distributor.
-  Updated: 2026-12-10T12:17:17Z
+  Updated: 2026-12-17T12:20:14Z
   Total Products: 18
 - [Resin 3D Printers](https://eolasprints.com/collections/resin-3d-printers): Resin 3D printers compared: ELEGOO Mars, Saturn and Jupiter MSLA from 4K to 16K, plus Prusa SL1S,  One and Pro SLX. Ships worldwide by UPS.
-  Updated: 2026-12-11T14:41:32Z
+  Updated: 2026-12-16T16:23:21Z
   Total Products: 9
 - [Large-Format 3D Printers](https://eolasprints.com/collections/large-format-3d-printers): Large-format 3D printers with build volumes up to 1200 × 1000 × 1000 mm. Official Prusa reseller and authorised Flashforge distributor, shipping worldwide.
-  Updated: 2026-12-11T14:42:37Z
+  Updated: 2026-12-16T16:23:21Z
   Total Products: 19
-- [Professional & Production 3D Printers](https://eolasprints.com/collections/professional-production-3d-printers): Professional and production 3D printers for workshops and print farms. Reliable enclosed machines for engineering materials. Authorised dealer, Spain.
-  Updated: 2026-12-10T12:17:17Z
+- [Professional & Production 3D Printers](https://eolasprints.com/collections/professional-production-3d-printers): Professional and production 3D printers for workshops and print farms. Reliable enclosed machines for engineering materials. Ships worldwide by UPS.
+  Updated: 2026-12-19T15:19:25Z
   Total Products: 33
 - [Outdoor & UV-Resistant Filament](https://eolasprints.com/collections/outdoor-uv-resistant-filament): Outdoor UV-resistant filament - ASA, UV-stable PETG and TPU for garden, automotive and signage. Won't fade or go brittle in sun. Made in Spain.
-  Updated: 2026-12-11T12:22:43Z
+  Updated: 2026-12-16T16:23:21Z
   Total Products: 5
-- [Flexible Filament](https://eolasprints.com/collections/flexible-filament): Flexible TPU filament in Shore 93A, D53 and D60 for gaskets, grips, wearables and phone cases. Soft to firm options. Made in Spain.
-  Updated: 2026-12-05T12:13:40Z
+- [Flexible Filament](https://eolasprints.com/collections/flexible-filament): Flexible filament made in Spain: TPU in Shore 93A, D53 and D60 for gaskets, grips, wearables and phone cases, soft to firm. Worldwide UPS shipping.
+  Updated: 2026-12-18T21:02:54Z
   Total Products: 7
-- [Antibacterial Filament](https://eolasprints.com/collections/antibacterial-filament): Antibacterial PLA filament, ISO 22196  - 99.9% more hygienic surfaces for handles, , toys and food aids. Made in Spain.
-  Updated: 2026-12-01T01:11:20Z
+- [Antibacterial Filament](https://eolasprints.com/collections/antibacterial-filament): Antibacterial PLA filament made in Spain, ISO 22196 , for handles,  and toys. Worldwide UPS shipping, English and Spanish support.
+  Updated: 2026-12-18T01:26:00Z
   Total Products: 1
-- [Recycled & Sustainable Filament](https://eolasprints.com/collections/recycled-sustainable-filament): Recycled, sustainable 3D printing materials - rPET pellets for large-format printing. Circular, lower-impact, ISO-. Made in Spain.
-  Updated: 2026-12-07T11:16:04Z
+- [Recycled & Sustainable Filament](https://eolasprints.com/collections/recycled-sustainable-filament): Recycled, sustainable 3D printing materials made in Spain, incl. rPET pellets for large format. Worldwide UPS shipping, support in English and Spanish.
+  Updated: 2026-12-18T21:02:54Z
   Total Products: 1
 - [Functional Parts Filament](https://eolasprints.com/collections/functional-parts-filament): Functional 3D printing filament - PETG, ABS and ASA for strong, durable working parts: brackets, enclosures, clips and tools. Made in Spain.
-  Updated: 2026-12-11T12:22:43Z
+  Updated: 2026-12-18T12:15:32Z
   Total Products: 14
-- [Decorative & Display Filament](https://eolasprints.com/collections/decorative-display-filament): Decorative filament - silk, matte and neon PLA for décor, cosplay, gifts and display models. Premium finishes. Made in Spain.
-  Updated: 2026-12-10T12:17:17Z
+- [Decorative & Display Filament](https://eolasprints.com/collections/decorative-display-filament): Decorative 3D printer filament made in Spain: silk, matte and neon PLA for decor, cosplay, gifts and display models. Worldwide shipping with UPS.
+  Updated: 2026-12-19T12:15:51Z
   Total Products: 10
-- [Food-Safe Filament](https://eolasprints.com/collections/food-safe-filament): Antibacterial PLA made from raw material  to EU food-contact standards, for kitchen aids and food-prep tools, with the right nozzle and sealing.
-  Updated: 2026-12-01T03:35:01Z
+- [Food-Safe Filament](https://eolasprints.com/collections/food-safe-filament): Antibacterial PLA made from raw material  to EU food-contact standards. Validate the printed part for food use; nozzle and sealing matter.
+  Updated: 2026-12-18T21:04:09Z
   Total Products: 3
 - [High-Temperature Filament](https://eolasprints.com/collections/high-temperature-filament): Heat-resistant ABS filament (HDT 83°C) for automotive parts, electronics housings and tooling. Holds its shape where PLA softens. Made in Spain.
-  Updated: 2026-12-01T01:11:21Z
+  Updated: 2026-12-16T16:23:23Z
   Total Products: 2
 - [Engineering Filament](https://eolasprints.com/collections/engineering-composite-filament): Engineering filament - ABS and ASA for brackets, jigs, housings and functional parts that need impact, heat and UV resistance. Made in Spain.
-  Updated: 2026-12-10T12:17:17Z
+  Updated: 2026-12-16T16:23:23Z
   Total Products: 3
 - [Metal Marking Lasers](https://eolasprints.com/collections/metal-marking-lasers): Fibre and MOPA laser engravers for permanent metal marking - steel, aluminium, brass, titanium. Serialisation, jewellery, tools. xTool, ships from Spain.
-  Updated: 2026-12-07T16:18:48Z
-  Total Products: 5
+  Updated: 2026-12-19T00:32:51Z
+  Total Products: 6
 - [Wood & Leather Laser Engravers](https://eolasprints.com/collections/wood-leather-laser-engravers): Diode laser engravers for wood, leather, bamboo and cork - dark, detailed marks for gifts and small-batch products. xTool M2, ships from Spain.
-  Updated: 2026-12-07T11:17:40Z
+  Updated: 2026-12-19T15:19:25Z
   Total Products: 8
-- [CO2 Laser Cutters](https://eolasprints.com/collections/co2-laser-cutters): CO2 laser cutters for acrylic, plywood, leather and signage - clean cuts through thick stock. xTool X1 & P3. Authorised stockist, ships from Spain.
-  Updated: 2026-12-07T11:17:11Z
+- [CO2 Laser Cutters](https://eolasprints.com/collections/co2-laser-cutters): CO2 laser cutters for acrylic, plywood, leather and signage - clean cuts through thick stock. xTool X1 & P3. Official xTool reseller, ships from Spain.
+  Updated: 2026-12-19T15:18:54Z
   Total Products: 5
-- [Color Marking Lasers](https://eolasprints.com/collections/color-marking-lasers): Colour laser marking machines - MOPA fibre and UV lasers for vivid marks on steel, titanium and anodised metal. xTool, authorised stockist.
-  Updated: 2026-12-07T15:52:46Z
+- [Color Marking Lasers](https://eolasprints.com/collections/color-marking-lasers): Colour laser marking machines: MOPA fibre and UV lasers for vivid marks on steel, titanium and anodised metal. Official xTool reseller, UPS worldwide.
+  Updated: 2026-12-18T01:23:46Z
   Total Products: 2
 - [Reverse Engineering 3D Scanners](https://eolasprints.com/collections/reverse-engineering-3d-scanners): 3D scanners for reverse engineering: digitise parts into CAD to rebuild, modify or reproduce them. Shining 3D, Revopoint and 3DMakerpro. Ships worldwide.
-  Updated: 2026-12-11T14:55:27Z
+  Updated: 2026-12-19T15:19:57Z
   Total Products: 20
 - [Large-Object 3D Scanners](https://eolasprints.com/collections/large-object-3d-scanners): Large-object 3D scanners for cars, furniture, machinery and rooms: infrared handhelds, optical tracking and LIDAR from Shining 3D, Revopoint & 3DMakerpro.
-  Updated: 2026-12-10T21:29:07Z
+  Updated: 2026-12-18T20:59:46Z
   Total Products: 13
 - [Quality Inspection 3D Scanners](https://eolasprints.com/collections/quality-inspection-3d-scanners): 3D scanners for quality inspection: compare parts to CAD, check tolerances and report deviations. Revopoint Trackit, Bambu Lab S1 and 3DMakerpro scanners.
-  Updated: 2026-12-11T14:55:28Z
+  Updated: 2026-12-18T20:58:37Z
   Total Products: 7
 - [ & Dental 3D Scanners](https://eolasprints.com/collections/-dental-3d-scanners):  and dental 3D scanners: high-precision blue light for dental models and a hybrid body scanner for orthotics and prosthetics. Ships worldwide.
-  Updated: 2026-12-10T20:23:48Z
+  Updated: 2026-12-18T01:11:09Z
   Total Products: 4
 - [Training & Support](https://eolasprints.com/collections/training-and-support): Expert-led 3D printing training and annual support and maintenance contracts. Online-first, on-site available. Tailored to your team and your machines.
-  Updated: 2026-12-07T11:19:46Z
+  Updated: 2026-12-16T16:23:24Z
   Total Products: 2
-- [Snapmaker 3D Printers](https://eolasprints.com/collections/snapmaker-3d-printers): Snapmaker U1 tool-changing 3D printer: four toolheads for fast, low-waste multi-colour and multi-material printing. Official reseller, ships from Spain.
-  Updated: 2026-12-07T16:42:49Z
+- [Snapmaker 3D Printers](https://eolasprints.com/collections/snapmaker-3d-printers): Snapmaker U1 tool-changing 3D printer: four toolheads for fast, low-waste multi-colour and multi-material printing. Ships worldwide from Spain by UPS.
+  Updated: 2026-12-18T01:11:09Z
   Total Products: 1
 - [UV & DTF Printers](https://eolasprints.com/collections/uv-printers): Desktop UV and DTF printers: eufyMake E1 3D-texture UV printer, xTool O1 Omni, xTool Apparel Printer Plus and WonderPress heat press. Official reseller.
-  Updated: 2026-12-07T11:12:38Z
+  Updated: 2026-12-16T16:23:25Z
   Total Products: 4
 - [Elegoo 3D Printers](https://eolasprints.com/collections/elegoo): ELEGOO 3D printers: Mars 5, Saturn 4 Ultra 16K, Jupiter 2 resin, Mercury wash &  and the OrangeStorm Giga large-format FDM. Ships worldwide from Spain.
-  Updated: 2026-12-01T20:07:37Z
+  Updated: 2026-12-16T16:23:25Z
   Total Products: 9
 - [Laser & UV Accessories](https://eolasprints.com/collections/laser-uv-accessories): Rotaries, honeycomb panels, conveyors, laser modules, fume purifiers and laminators for xTool lasers and eufyMake and xTool UV printers. Ships from Spain.
-  Updated: 2026-12-08T14:51:42Z
+  Updated: 2026-12-19T15:20:26Z
   Total Products: 48
-- [Laser Accessories](https://eolasprints.com/collections/laser-accessories): Genuine xTool laser accessories: RA3 and RA2 Pro rotaries, honeycomb panels, conveyors, laser modules, fume purifiers and duct fans. Ships from Spain.
-  Updated: 2026-12-08T14:51:42Z
+- [Laser Accessories](https://eolasprints.com/collections/laser-accessories): xTool and Bambu Lab laser accessories: RA3 and RA2 Pro rotaries, honeycomb panels, conveyors, laser modules, fume purifiers and fans. Ships from Spain.
+  Updated: 2026-12-19T15:36:55Z
   Total Products: 29
 - [UV Printer Accessories](https://eolasprints.com/collections/uv-printer-accessories): Rotary attachment, UV DTF laminators, roll-to-film feeder and fume purifier for the eufyMake E1 and xTool O1 Omni UV printers. Official reseller in Spain.
-  Updated: 2026-12-01T23:12:13Z
+  Updated: 2026-12-16T16:23:25Z
   Total Products: 19
 - [eufyMake E1 Accessories & Ink](https://eolasprints.com/collections/eufymake-e1-accessories): Genuine eufyMake E1 accessories: UV DTF laminator, roll-to-film attachment and Purifier P1. Ink and spares on request. Official reseller in Spain.
-  Updated: 2026-12-07T11:09:22Z
+  Updated: 2026-12-16T16:23:26Z
   Total Products: 17
 - [xTool O1 Omni Accessories](https://eolasprints.com/collections/xtool-o1-omni-accessories): Official accessories for the xTool O1 Omni UV printer: OR1 rotary attachment for drinkware and LM1 laminator for UV DTF stickers. Ships from Spain.
-  Updated: 2026-12-07T11:09:22Z
+  Updated: 2026-12-16T16:23:26Z
   Total Products: 2
 - [xTool Laser Engravers & UV Printers](https://eolasprints.com/collections/xtool): Buy xTool in Spain: M2, F2 Ultra, P3 and X1 lasers, O1 Omni UV printer, DTF printer, heat press and genuine accessories. Official xTool reseller.
-  Updated: 2026-12-08T14:51:42Z
-  Total Products: 44
-- [3DMakerpro 3D Scanners](https://eolasprints.com/collections/3dmakerpro): 3DMakerpro 3D scanners in Spain: Seal, Moose, Lynx, Whale, Toucan, Turtle and Eagle and Raven LIDAR scanners. Official reseller with advice and support.
-  Updated: 2026-12-07T16:20:15Z
+  Updated: 2026-12-19T00:32:51Z
+  Total Products: 45
+- [3DMakerpro 3D Scanners](https://eolasprints.com/collections/3dmakerpro): 3DMakerpro 3D scanners in Spain: Seal, Moose, Lynx, Whale, Toucan, Turtle, Eagle and Raven LIDAR. Official 3DMakerPro distributor and authorised reseller.
+  Updated: 2026-12-18T21:18:39Z
   Total Products: 12
 - [Vacuum Forming](https://eolasprints.com/collections/vacuum-forming): MY YARD FORMART desktop vacuum formers plus PET, HIPS, LDPE and TPU sheets. Turn 3D-printed masters into moulds, packaging and props. Ships worldwide.
-  Updated: 2026-12-01T23:12:16Z
+  Updated: 2026-12-18T21:04:09Z
   Total Products: 9
 - [Pellet 3D Printers](https://eolasprints.com/collections/pellet-3d-printers): PioCreat FGF pellet 3D printers – G5 Ultra, MS01, G12 – plus PLA, PETG, ABS, TPU and rPET pellets. Compare specs and costs. Ships worldwide.
-  Updated: 2026-11-30T16:42:35Z
+  Updated: 2026-12-16T16:23:26Z
   Total Products: 3
 - [Metrology & Tracking 3D Scanners](https://eolasprints.com/collections/metrology-tracking-3d-scanners): Metrology 3D scanners with marker-free optical tracking: 0.02 mm accuracy, volumetric accuracy to VDI/VDE 2634-3, wireless option. For QC and inspection.
-  Updated: 2026-12-01T01:04:43Z
+  Updated: 2026-12-16T16:23:27Z
   Total Products: 2
 - [Shining 3D Scanners](https://eolasprints.com/collections/shining-3d): Shining 3D scanners from an authorised reseller in Spain: Einstar 2, Rockit, Vega, EinScan Rigil Lite, H2, SE V2, SP V2. Advice, training, global shipping.
-  Updated: 2026-12-01T01:04:43Z
+  Updated: 2026-12-16T16:23:27Z
   Total Products: 7
-- [Revopoint 3D Scanners](https://eolasprints.com/collections/revopoint): Revopoint Trackit SR and Trackit optical tracking 3D scanners: marker-free metrology, 0.02 mm accuracy, up to 11 m³. Authorised reseller, ships worldwide.
-  Updated: 2026-12-01T23:02:20Z
+- [Revopoint 3D Scanners](https://eolasprints.com/collections/revopoint): Revopoint Trackit SR and Trackit optical tracking 3D scanners: marker-free metrology, 0.02 mm accuracy, up to 11 m³. Supplied from Spain, ships worldwide.
+  Updated: 2026-12-18T20:58:03Z
   Total Products: 2
 - [CreatBot 3D Printers](https://eolasprints.com/collections/creatbot): CreatBot industrial 3D printers with 420 °C dual nozzles and heated chambers: D400 HS, D600 Pro 2 HS, D600 Pro3 HS and D1000 Pro HS. Ships worldwide.
-  Updated: 2026-12-01T23:12:18Z
+  Updated: 2026-12-16T16:23:27Z
   Total Products: 4
 - [Mingda 3D Printers](https://eolasprints.com/collections/mingda): Mingda large-format 3D printers: MD-400D IDEX, MD-600D (600 mm) and MD-1000D (1 metre cube), enclosed with 350 °C extruders. Ships worldwide from Spain.
-  Updated: 2026-12-01T23:12:20Z
+  Updated: 2026-12-16T16:23:27Z
   Total Products: 3
+- [Desktop CNC Machines](https://eolasprints.com/collections/desktop-cnc-machines): Desktop CNC machines from Makera and Twotrees: enclosed Carvera Air, Carvera and Z1 for aluminium and brass, and large TTC routers for wood and acrylic.
+  Updated: 2026-12-16T16:23:27Z
+  Total Products: 6
+- [Embroidery Machines](https://eolasprints.com/collections/embroidery-machines): Compact computerised embroidery machines for caps, shirts, bags and custom apparel. Compare hoop sizes and Wi-Fi models, shipped worldwide by UPS.
+  Updated: 2026-12-17T01:31:37Z
+  Total Products: 4
+- [PooLin](https://eolasprints.com/collections/poolin): Browse PooLin computerised embroidery machines, from beginner-friendly models to large-hoop machines for custom apparel. Shipped worldwide by UPS.
+  Updated: 2026-12-17T01:31:55Z
+  Total Products: 4
 
 ## Blogs
 
-- [3D Printing Technology](https://eolasprints.com/blogs/3d-printing-technology): Learn about the latest 3D printing technology from Eolas Prints. We offer tips and advice for using 3D printers, as well as news and information on the latest 3D printing technology.
+- [3D Printing Technology](https://eolasprints.com/blogs/3d-printing-technology): 3D printing technology guides and news from Eolas Prints: tips and advice on using 3D printers, materials and the latest industry developments.
   - [Halloween 3D Printing Ideas & Filaments](https://eolasprints.com/blogs/3d-printing-technology/halloween-3d-tips-and-ideas): Halloween 3D Printing Ideas & Filaments
-    Updated: 2026-12-01T22:59:54Z
+    Updated: 2026-12-19T15:36:09Z
     Author: Sergio Peciña
-    Tags: PETG, PLA, Tips, TPU
+    Tags: PLA, TPU
   - [Best 3D Printer Slicers Compared](https://eolasprints.com/blogs/3d-printing-technology/best-3d-printer-software): Best 3D Printer Slicers Compared
     Updated: 2026-12-07T09:12:08Z
     Author: Sergio Peciña
@@ -2201,34 +2099,34 @@ Explore our comprehensive range of digital fabrication solutions, from high-perf
     Author: Tanuj Goswami
     Tags: TPU
   - [European 3D Printer Filament Made in Spain](https://eolasprints.com/blogs/3d-printing-technology/european-3d-printer-filament-made-in-spain): European 3D Printer Filament Made in Spain
-    Updated: 2026-12-08T09:33:06Z
+    Updated: 2026-12-16T22:25:53Z
     Author: Sergio Peciña
-    Tags: Eolas Prints, European filament, filament manufacturer, made in Spain
-- [3D Printing Guides](https://eolasprints.com/blogs/3d-printing-guides): Eolas Prints provides 3D printing guides for different materials. Learn how to print with different filaments with our helpful guides.
-  - [How to Print with PLA - Settings, Tips & Variants](https://eolasprints.com/blogs/3d-printing-guides/how-to-print-with-pla): How to Print with PLA - Settings, Tips & Variants
-    Updated: 2026-12-01T23:49:07Z
+    Tags: Eolas Prints
+- [3D Printing Guides](https://eolasprints.com/blogs/3d-printing-guides): Filament guides from a filament maker: how to print PLA, PETG, TPU, ASA and ABS, drying and storage, food-safe printing and choosing the right material.
+  - [How to Print with PLA: Settings & Tips](https://eolasprints.com/blogs/3d-printing-guides/how-to-print-with-pla): How to Print with PLA: Settings & Tips
+    Updated: 2026-12-19T15:35:45Z
     Author: Sergio Peciña
     Tags: FDM, Guides, PLA
-  - [How to Print Flexible TPU - Shore Hardness & Tips](https://eolasprints.com/blogs/3d-printing-guides/how-to-print-with-tpu): How to Print Flexible TPU - Shore Hardness & Tips
-    Updated: 2026-12-08T04:54:08Z
+  - [How to Print Flexible TPU: Settings & Tips](https://eolasprints.com/blogs/3d-printing-guides/how-to-print-with-tpu): How to Print Flexible TPU: Settings & Tips
+    Updated: 2026-12-19T15:36:09Z
     Author: Sergio Peciña
     Tags: FDM, Guides, TPU
-  - [How to Print PETG: Temperature, Bed, Fan & Adhesion](https://eolasprints.com/blogs/3d-printing-guides/how-to-print-with-petg): How to Print PETG: Temperature, Bed, Fan & Adhesion
-    Updated: 2026-12-01T23:50:08Z
+  - [How to Print PETG: Temp, Bed & Fan](https://eolasprints.com/blogs/3d-printing-guides/how-to-print-with-petg): How to Print PETG: Temp, Bed & Fan
+    Updated: 2026-12-19T15:35:47Z
     Author: Sergio Peciña
     Tags: FDM, Guides, PETG
   - [How to Anneal PLA - Ingeo 850 & 870 Guide](https://eolasprints.com/blogs/3d-printing-guides/how-to-print-with-natureworks-ingeo-pla-filament): How to Anneal PLA - Ingeo 850 & 870 Guide
-    Updated: 2026-12-01T23:53:18Z
+    Updated: 2026-12-19T15:20:14Z
     Author: Sergio Peciña
-    Tags: Annealing, FDM, Guides, PLA
-  - [How to Print ABS - Enclosure, Settings & Smoothing](https://eolasprints.com/blogs/3d-printing-guides/how-to-print-with-abs): How to Print ABS - Enclosure, Settings & Smoothing
-    Updated: 2026-12-07T16:13:31Z
+    Tags: FDM, Guides, PLA
+  - [How to Print ABS: Enclosure & Settings](https://eolasprints.com/blogs/3d-printing-guides/how-to-print-with-abs): How to Print ABS: Enclosure & Settings
+    Updated: 2026-12-15T00:39:11Z
     Author: Sergio Peciña
     Tags: ABS, FDM, Guides
   - [ASA Print Settings: Nozzle Temp, Bed, Speed](https://eolasprints.com/blogs/3d-printing-guides/how-to-print-with-asa-filament): ASA Print Settings: Nozzle Temp, Bed, Speed
-    Updated: 2026-12-10T20:05:57Z
+    Updated: 2026-12-19T15:24:56Z
     Author: Sergio Peciña
-    Tags: ASA, FDM, Guides, Outdoor
+    Tags: ASA, FDM, Guides
   - [PETG vs PLA: Strength, Heat & Which to Use](https://eolasprints.com/blogs/3d-printing-guides/petg-vs-pla-the-ultimate-strength-comparison-guide-for-3d-printing): PETG vs PLA: Strength, Heat & Which to Use
     Updated: 2026-12-08T04:50:02Z
     Author: Sergio Peciña
@@ -2238,54 +2136,66 @@ Explore our comprehensive range of digital fabrication solutions, from high-perf
     Author: Eolas Prints
     Tags: Filament Guide, Outdoor 3D Printing, PETG, PETG UV, UV Resistant
   - [PETG Drying Temperature Chart (+TPU, PLA)](https://eolasprints.com/blogs/3d-printing-guides/filament-drying-storage-guide): PETG Drying Temperature Chart (+TPU, PLA)
-    Updated: 2026-12-08T04:50:02Z
+    Updated: 2026-12-16T22:25:53Z
     Author: Sergio Peciña
-    Tags: ABS, ASA, Eolas Prints, filament drying, filament storage, PETG, PLA, TPU
-  - [TPU 93A vs D53 vs D60: Which Flexible Filament?](https://eolasprints.com/blogs/3d-printing-guides/tpu-93a-vs-d53-vs-d60-which-flexible-filament): TPU 93A vs D53 vs D60: Which Flexible Filament?
-    Updated: 2026-12-07T09:12:33Z
+    Tags: ABS, ASA, Eolas Prints, PETG, PLA, TPU
+  - [TPU 93A vs D53 vs D60: Which to Use?](https://eolasprints.com/blogs/3d-printing-guides/tpu-93a-vs-d53-vs-d60-which-flexible-filament): TPU 93A vs D53 vs D60: Which to Use?
+    Updated: 2026-12-16T22:25:53Z
     Author: Sergio Peciña
-    Tags: Eolas Prints, flexible filament, Shore hardness, TPU, TPU 93A, TPU D53, TPU D60
-  - [Is PETG UV Resistant? PETG vs ASA vs TPU Outdoors](https://eolasprints.com/blogs/3d-printing-guides/best-filament-outdoor-3d-prints-asa-vs-petg-uv-vs-tpu): Is PETG UV Resistant? PETG vs ASA vs TPU Outdoors
-    Updated: 2026-12-10T21:27:59Z
+    Tags: Eolas Prints, TPU, TPU D60
+  - [Is PETG UV Resistant? PETG vs ASA vs TPU](https://eolasprints.com/blogs/3d-printing-guides/best-filament-outdoor-3d-prints-asa-vs-petg-uv-vs-tpu): Is PETG UV Resistant? PETG vs ASA vs TPU
+    Updated: 2026-12-16T22:25:53Z
     Author: Sergio Peciña
-    Tags: ABS, ASA, Eolas Prints, heat resistant filament, outdoor 3D printing, PETG, PETG UV, PLA, TPU, TPU D60, UV resistant
+    Tags: ABS, ASA, Eolas Prints, PETG, PETG UV, PLA, TPU, TPU D60
   - [Food Safe 3D Printer Filament: PLA, PETG, TPU](https://eolasprints.com/blogs/3d-printing-guides/food-safe-3d-printer-filament-guide): Food Safe 3D Printer Filament: PLA, PETG, TPU
-    Updated: 2026-12-08T04:50:02Z
+    Updated: 2026-12-16T22:25:54Z
     Author: Sergio Peciña
-    Tags: Eolas Prints, food contact, food-safe filament, PETG, PLA, TPU
+    Tags: Eolas Prints, PETG, PLA, TPU
   - [ASA vs ABS Filament: Which to Use?](https://eolasprints.com/blogs/3d-printing-guides/asa-vs-abs-filament): ASA vs ABS Filament: Which to Use?
-    Updated: 2026-12-08T05:37:00Z
+    Updated: 2026-12-16T22:25:54Z
     Author: Eolas Prints
-    Tags: ABS, ASA, Comparison, Engineering Materials, Guides, Outdoor 3D Printing, UV Resistant
+    Tags: ABS, ASA, Comparison, Guides, Outdoor 3D Printing, UV Resistant
   - [PLA Filament Types Explained: Which to Use](https://eolasprints.com/blogs/3d-printing-guides/pla-filament-types-explained): PLA Filament Types Explained: Which to Use
-    Updated: 2026-12-08T04:47:32Z
+    Updated: 2026-12-16T22:25:54Z
     Author: Eolas Prints
-    Tags: Antibacterial PLA, Eolas Prints, Filament Guide, High Speed PLA, Ingeo, Matte PLA, PLA, PLA filament, Silk PLA
-- [Getting started with 3D printing](https://eolasprints.com/blogs/getting-started-with-3d-printing): This blog will show you how to get started with 3D printing, from choosing the right 3D printer to understanding the basics of 3D printing technology.
+    Tags: Eolas Prints, Filament Guide, PLA
+  - [Third-Party Filament in the Bambu AMS](https://eolasprints.com/blogs/3d-printing-guides/third-party-filament-bambu-ams): Third-Party Filament in the Bambu AMS
+    Updated: 2026-12-16T22:25:54Z
+    Author: Eolas Prints
+    Tags: Bambu Lab, Filament, Guides
+  - [Best Filament for Bambu Lab Printers](https://eolasprints.com/blogs/3d-printing-guides/best-filament-for-bambu-lab-printers-bambu-vs-third-party): Best Filament for Bambu Lab Printers
+    Updated: 2026-12-16T22:25:54Z
+    Author: Eolas Prints
+    Tags: Bambu Lab, Comparison, Filament, Guides
+- [Getting Started with 3D Printing](https://eolasprints.com/blogs/getting-started-with-3d-printing): This blog will show you how to get started with 3D printing, from choosing the right 3D printer to understanding the basics of 3D printing technology.
   - [What is 3D Printing? A Beginner's Guide](https://eolasprints.com/blogs/getting-started-with-3d-printing/what-is-3d-printing): What is 3D Printing? A Beginner's Guide
     Updated: 2026-12-01T23:29:42Z
     Author: Sergio Peciña
     Tags: FDM, Getting Started
   - [FDM 3D Printing Dictionary - A-Z Glossary](https://eolasprints.com/blogs/getting-started-with-3d-printing/the-ultimate-fdm-3d-printing-dictionary-your-complete-guide-to-fdm-printing-terms): FDM 3D Printing Dictionary - A-Z Glossary
-    Updated: 2026-12-07T09:21:13Z
+    Updated: 2026-12-19T15:31:21Z
     Author: Sergio Peciña
-    Tags: FDM, Getting Started, Glossary
-  - [How to Choose Your First 3D Printer: Buyer's Guide](https://eolasprints.com/blogs/getting-started-with-3d-printing/how-to-choose-your-first-3d-printer-a-complete-buyers-guide): How to Choose Your First 3D Printer: Buyer's Guide
-    Updated: 2026-12-08T05:28:27Z
+    Tags: FDM, Getting Started
+  - [How to Choose Your First 3D Printer](https://eolasprints.com/blogs/getting-started-with-3d-printing/how-to-choose-your-first-3d-printer-a-complete-buyers-guide): How to Choose Your First 3D Printer
+    Updated: 2026-12-15T00:39:11Z
     Author: Eolas Prints
     Tags: 3D Printers, Buyer's Guide, FDM, Getting Started
   - [Your First 3D Print: Fixing Common Problems](https://eolasprints.com/blogs/getting-started-with-3d-printing/your-first-print-what-went-wrong-and-how-to-fix-it): Your First 3D Print: Fixing Common Problems
-    Updated: 2026-12-08T00:41:20Z
+    Updated: 2026-12-16T22:25:53Z
     Author: Eolas Prints
-    Tags: FDM, Getting Started, Troubleshooting
+    Tags: FDM, Getting Started
   - [Best 3D Printer for Beginners: Buying Guide](https://eolasprints.com/blogs/getting-started-with-3d-printing/beginner-3d-printer-guide): Best 3D Printer for Beginners: Buying Guide
-    Updated: 2026-12-08T05:38:36Z
+    Updated: 2026-12-16T22:25:53Z
     Author: Eolas Prints
-    Tags: 3D Printer Comparison, 3D Printers, Bambu Lab, Buyer's Guide, FDM, Flashforge, Getting Started, Prusa
+    Tags: 3D Printers, Bambu Lab, Buyer's Guide, FDM, Flashforge, Getting Started, Prusa
   - [Best 3D Printer for Kids & Schools](https://eolasprints.com/blogs/getting-started-with-3d-printing/best-3d-printer-for-kids-and-schools): Best 3D Printer for Kids & Schools
-    Updated: 2026-12-11T14:52:30Z
+    Updated: 2026-12-16T22:25:53Z
     Author: Eolas Prints
-    Tags: 3D Printers, Bambu Lab, Buyer's Guide, Education, Flashforge, Getting Started, PLA, Prusa
+    Tags: 3D Printers, Bambu Lab, Buyer's Guide, Flashforge, Getting Started, Prusa
+  - [Best 3D Printer 2026: One Pick per Use](https://eolasprints.com/blogs/getting-started-with-3d-printing/best-3d-printer-2026-the-right-printer-for-each-use): Best 3D Printer 2026: One Pick per Use
+    Updated: 2026-12-16T22:25:53Z
+    Author: Eolas Prints
+    Tags: 3D Printers, Bambu Lab, Buyer's Guide, Flashforge
 - [Advanced 3D Printing](https://eolasprints.com/blogs/advanced-3d-printing): Our range of Advanced 3D Printing guides will show you how to get the most from your 3D printer, from improving print quality to using different filaments.
   - [Flow Test - Calibrate Extrusion Multiplier](https://eolasprints.com/blogs/advanced-3d-printing/3d-print-flow-test): Flow Test - Calibrate Extrusion Multiplier
     Updated: 2026-12-01T23:29:42Z
@@ -2323,12 +2233,12 @@ Explore our comprehensive range of digital fabrication solutions, from high-perf
     Updated: 2026-12-08T01:42:06Z
     Author: Eolas Prints
     Tags: Comparison, Engineering Materials
-  - [Bambu Lab Printer Guide: A1 to H2D](https://eolasprints.com/blogs/advanced-3d-printing/bambu-lab-printer-guide-which-to-buy): Bambu Lab Printer Guide: A1 to H2D
-    Updated: 2026-12-07T23:14:02Z
+  - [Best Bambu Lab Printer 2026: A1 to H2D](https://eolasprints.com/blogs/advanced-3d-printing/bambu-lab-printer-guide-which-to-buy): Best Bambu Lab Printer 2026: A1 to H2D
+    Updated: 2026-12-19T15:35:57Z
     Author: Eolas Prints
     Tags: Bambu Lab, Buyer's Guide
-  - [Bambu A1 vs A2L vs A1 mini: Which to Buy?](https://eolasprints.com/blogs/advanced-3d-printing/bambu-lab-a1-vs-a2l-comparison): Bambu A1 vs A2L vs A1 mini: Which to Buy?
-    Updated: 2026-12-08T05:35:26Z
+  - [Bambu A1 vs A2L: Differences & Which to Pick](https://eolasprints.com/blogs/advanced-3d-printing/bambu-lab-a1-vs-a2l-comparison): Bambu A1 vs A2L: Differences & Which to Pick
+    Updated: 2026-12-12T15:54:43Z
     Author: Eolas Prints
     Tags: Bambu Lab, Comparison, Getting Started
   - [P2S vs X2D vs P1S: Which Bambu Lab to Buy?](https://eolasprints.com/blogs/advanced-3d-printing/bambu-lab-p1s-vs-p2s-vs-x2d-enclosed-comparison): P2S vs X2D vs P1S: Which Bambu Lab to Buy?
@@ -2336,23 +2246,23 @@ Explore our comprehensive range of digital fabrication solutions, from high-perf
     Author: Eolas Prints
     Tags: Bambu Lab, Comparison, Engineering Materials, Materials
   - [H2D vs H2S: Dual or Single Nozzle? Verdict](https://eolasprints.com/blogs/advanced-3d-printing/bambu-lab-h2d-vs-h2s-large-format-comparison): H2D vs H2S: Dual or Single Nozzle? Verdict
-    Updated: 2026-12-10T19:40:30Z
+    Updated: 2026-12-19T15:22:26Z
     Author: Eolas Prints
     Tags: Bambu Lab, Comparison, Engineering Materials
   - [What Is an AMS in 3D Printing? Bambu Lab AMS](https://eolasprints.com/blogs/advanced-3d-printing/bambu-lab-ams-multi-colour-explained): What Is an AMS in 3D Printing? Bambu Lab AMS
-    Updated: 2026-12-10T19:41:16Z
+    Updated: 2026-12-19T15:20:13Z
     Author: Eolas Prints
     Tags: Bambu Lab
   - [Prusa Buyer's Guide: MINI+ to XL & Pro HT90](https://eolasprints.com/blogs/advanced-3d-printing/prusa-printer-buyers-guide): Prusa Buyer's Guide: MINI+ to XL & Pro HT90
     Updated: 2026-12-08T00:00:12Z
     Author: Eolas Prints
     Tags: Buyer's Guide, Prusa
-  - [Prusa MK4S vs Core One Plus: Which Should You Buy?](https://eolasprints.com/blogs/advanced-3d-printing/prusa-mk4s-vs-core-one): Prusa MK4S vs Core One Plus: Which Should You Buy?
-    Updated: 2026-12-10T20:32:32Z
+  - [Prusa MK4S vs Core One: Which to Pick?](https://eolasprints.com/blogs/advanced-3d-printing/prusa-mk4s-vs-core-one): Prusa MK4S vs Core One: Which to Pick?
+    Updated: 2026-12-15T00:39:11Z
     Author: Eolas Prints
     Tags: Comparison, Prusa
   - [Prusa Core One vs Bambu P1S & P2S](https://eolasprints.com/blogs/advanced-3d-printing/prusa-core-one-vs-bambu-p1s-p2s): Prusa Core One vs Bambu P1S & P2S
-    Updated: 2026-12-07T22:51:46Z
+    Updated: 2026-12-19T15:35:49Z
     Author: Eolas Prints
     Tags: Bambu Lab, Comparison, Prusa
   - [Prusa Core One vs Core One L vs XL](https://eolasprints.com/blogs/advanced-3d-printing/prusa-core-one-vs-core-one-l-vs-xl): Prusa Core One vs Core One L vs XL
@@ -2379,16 +2289,16 @@ Explore our comprehensive range of digital fabrication solutions, from high-perf
     Updated: 2026-12-10T19:40:30Z
     Author: Eolas Prints
     Tags: Comparison, Flashforge
-  - [Flashforge for Business: Creator 5 Pro vs Guider 3 Ultra](https://eolasprints.com/blogs/advanced-3d-printing/flashforge-for-business-guider-creator-5-pro): Flashforge for Business: Creator 5 Pro vs Guider 3 Ultra
-    Updated: 2026-12-10T18:54:27Z
+  - [Flashforge Guider 3 Ultra vs Creator 5 Pro](https://eolasprints.com/blogs/advanced-3d-printing/flashforge-for-business-guider-creator-5-pro): Flashforge Guider 3 Ultra vs Creator 5 Pro
+    Updated: 2026-12-15T00:39:11Z
     Author: Eolas Prints
     Tags: Engineering Materials, Flashforge
   - [Flashforge vs Bambu Lab vs Prusa: Which Wins?](https://eolasprints.com/blogs/advanced-3d-printing/flashforge-vs-bambu-vs-prusa): Flashforge vs Bambu Lab vs Prusa: Which Wins?
-    Updated: 2026-12-07T23:07:05Z
+    Updated: 2026-12-19T15:20:32Z
     Author: Eolas Prints
     Tags: Bambu Lab, Comparison, Flashforge, Prusa
-  - [Buy Flashforge from an Authorised Distributor](https://eolasprints.com/blogs/advanced-3d-printing/why-buy-flashforge-authorised-distributor): Buy Flashforge from an Authorised Distributor
-    Updated: 2026-12-08T01:32:57Z
+  - [Flashforge Authorised Distributor Guide](https://eolasprints.com/blogs/advanced-3d-printing/why-buy-flashforge-authorised-distributor): Flashforge Authorised Distributor Guide
+    Updated: 2026-12-15T00:39:12Z
     Author: Eolas Prints
     Tags: Buyer's Guide, Flashforge
   - [Best Print Settings for PETG, TPU & ASA](https://eolasprints.com/blogs/advanced-3d-printing/best-print-settings-petg-tpu-asa): Best Print Settings for PETG, TPU & ASA
@@ -2436,85 +2346,85 @@ Explore our comprehensive range of digital fabrication solutions, from high-perf
     Author: Eolas Prints
     Tags: Materials, Pellets
   - [Castable Resin vs Casting Wax for Jewellery](https://eolasprints.com/blogs/advanced-3d-printing/castable-resin-vs-casting-wax-3d-printing-jewellery): Castable Resin vs Casting Wax for Jewellery
-    Updated: 2026-12-08T04:54:52Z
+    Updated: 2026-12-16T22:25:54Z
     Author: Eolas Prints
-    Tags: Buyer's Guide, Flashforge, Jewellery, Resin
+    Tags: Buyer's Guide, Flashforge, Resin
   - [How to Choose a Dental 3D Printer](https://eolasprints.com/blogs/advanced-3d-printing/how-to-choose-dental-3d-printer-buyers-guide): How to Choose a Dental 3D Printer
-    Updated: 2026-12-08T04:54:52Z
+    Updated: 2026-12-16T22:25:54Z
     Author: Eolas Prints
-    Tags: Buyer's Guide, Dental, Prusa, Resin
+    Tags: Buyer's Guide, Prusa, Resin
   - [Industrial Resin 3D Printer Buyer's Guide](https://eolasprints.com/blogs/advanced-3d-printing/how-to-choose-industrial-resin-3d-printer-msla-buyers-guide): Industrial Resin 3D Printer Buyer's Guide
     Updated: 2026-12-08T04:54:52Z
     Author: Eolas Prints
     Tags: Buyer's Guide, Comparison, Engineering Materials, Prusa, Resin
-  - [What Is a Desktop UV Printer? xTool O1 Omni Explained](https://eolasprints.com/blogs/advanced-3d-printing/what-is-a-desktop-uv-printer-xtool-o1-omni): What Is a Desktop UV Printer? xTool O1 Omni Explained
-    Updated: 2026-12-08T05:35:37Z
+  - [Desktop UV Printer Explained: xTool O1 Omni](https://eolasprints.com/blogs/advanced-3d-printing/what-is-a-desktop-uv-printer-xtool-o1-omni): Desktop UV Printer Explained: xTool O1 Omni
+    Updated: 2026-12-16T22:25:55Z
     Author: Eolas Prints
-    Tags: Buyer's Guide, Getting Started, Personalisation, UV DTF, UV Printer, xTool
-  - [Snapmaker U1 vs Bambu AMS: Is a Tool Changer Worth It?](https://eolasprints.com/blogs/advanced-3d-printing/snapmaker-u1-tool-changer-vs-bambu-multicolour): Snapmaker U1 vs Bambu AMS: Is a Tool Changer Worth It?
-    Updated: 2026-12-07T16:46:37Z
+    Tags: Buyer's Guide, Getting Started
+  - [Snapmaker U1 vs Bambu AMS: Worth It?](https://eolasprints.com/blogs/advanced-3d-printing/snapmaker-u1-tool-changer-vs-bambu-multicolour): Snapmaker U1 vs Bambu AMS: Worth It?
+    Updated: 2026-12-15T00:39:12Z
     Author: Eolas Prints
     Tags: 3D Printer Comparison, Bambu Lab, Multicolour 3D Printing, Snapmaker U1, Tool Changer
-  - [Eolas Filament in AMS, IFS, CANVAS & MMU3 Multi-Colour](https://eolasprints.com/blogs/advanced-3d-printing/multi-colour-3d-printing-eolas-filament-ams-ifs-canvas-mmu3): Eolas Filament in AMS, IFS, CANVAS & MMU3 Multi-Colour
-    Updated: 2026-12-07T09:12:33Z
+  - [AMS, IFS, CANVAS & MMU3 Filament Guide](https://eolasprints.com/blogs/advanced-3d-printing/multi-colour-3d-printing-eolas-filament-ams-ifs-canvas-mmu3): AMS, IFS, CANVAS & MMU3 Filament Guide
+    Updated: 2026-12-16T22:25:55Z
     Author: Sergio Peciña
-    Tags: Bambu Lab AMS, Elegoo, Eolas Prints, Flashforge, multi-colour, Prusa
+    Tags: Bambu Lab AMS, Elegoo, Flashforge, Prusa
   - [Bambu Lab H3C Explained: 9 Tools, 6 s Swaps](https://eolasprints.com/blogs/advanced-3d-printing/bambu-lab-h3c-tool-changer-explained): Bambu Lab H3C Explained: 9 Tools, 6 s Swaps
     Updated: 2026-12-10T21:55:39Z
     Author: Eolas Prints
     Tags: 3D Printer Comparison, Bambu Lab, Bambu Lab H3C, Buyer's Guide, Multicolour 3D Printing, Tool Changer
-  - [3D Printing Pellets Guide: PLA, PETG, TPU, ABS & rPET](https://eolasprints.com/blogs/advanced-3d-printing/pellets-3d-printing-buying-guide): 3D Printing Pellets Guide: PLA, PETG, TPU, ABS & rPET
-    Updated: 2026-12-07T09:12:33Z
+  - [3D Printing Pellets Guide: PLA, PETG, rPET](https://eolasprints.com/blogs/advanced-3d-printing/pellets-3d-printing-buying-guide): 3D Printing Pellets Guide: PLA, PETG, rPET
+    Updated: 2026-12-16T22:25:55Z
     Author: Eolas Prints
-    Tags: ABS, Buyer's Guide, FGF, LFAM, Materials, Pellets, PETG, PLA, rPET, TPU
+    Tags: ABS, Buyer's Guide, FGF, LFAM, Materials, Pellets, PETG, PLA, TPU
   - [3D Printed Vacuum Forming Molds: Guide](https://eolasprints.com/blogs/advanced-3d-printing/vacuum-forming-3d-printed-moulds-guide): 3D Printed Vacuum Forming Molds: Guide
-    Updated: 2026-12-08T05:35:31Z
+    Updated: 2026-12-16T22:25:55Z
     Author: Eolas Prints
-    Tags: 3D Printed Moulds, FORMART, Guide, Mould Making, MY YARD, PETG, PLA, Thermoforming, Vacuum Forming
-  - [FORMART S vs SE vs FORMART 2: Which Vacuum Former to Buy?](https://eolasprints.com/blogs/advanced-3d-printing/formart-s-vs-se-vs-formart-2-vacuum-former-guide): FORMART S vs SE vs FORMART 2: Which Vacuum Former to Buy?
-    Updated: 2026-12-07T09:12:33Z
+    Tags: 3D Printed Moulds, FORMART, Guide, MY YARD, PETG, PLA, Vacuum Forming
+  - [FORMART S vs SE vs FORMART 2 Vacuum Former](https://eolasprints.com/blogs/advanced-3d-printing/formart-s-vs-se-vs-formart-2-vacuum-former-guide): FORMART S vs SE vs FORMART 2 Vacuum Former
+    Updated: 2026-12-16T22:25:55Z
     Author: Eolas Prints
-    Tags: Buyer's Guide, Comparison, FORMART, HIPS, LDPE, MY YARD, PET, TPU, Vacuum Forming, Vacuum Forming Sheets
-  - [Chocolate Moulds with a 3D Printer and Vacuum Former](https://eolasprints.com/blogs/advanced-3d-printing/chocolate-moulds-3d-printer-vacuum-former): Chocolate Moulds with a 3D Printer and Vacuum Former
-    Updated: 2026-12-07T09:12:33Z
+    Tags: Buyer's Guide, Comparison, FORMART, MY YARD, PET, TPU, Vacuum Forming
+  - [Chocolate Moulds: 3D Printer & Vacuum Former](https://eolasprints.com/blogs/advanced-3d-printing/chocolate-moulds-3d-printer-vacuum-former): Chocolate Moulds: 3D Printer & Vacuum Former
+    Updated: 2026-12-16T22:25:55Z
     Author: Eolas Prints
-    Tags: 3D Printed Moulds, Chocolate Moulds, Food, FORMART, MY YARD, PET, PLA, Vacuum Forming
-  - [Pellet 3D Printer Buying Guide: Cost & Payback](https://eolasprints.com/blogs/advanced-3d-printing/pellet-3d-printer-buying-guide): Pellet 3D Printer Buying Guide: Cost & Payback
-    Updated: 2026-12-07T09:12:33Z
+    Tags: 3D Printed Moulds, FORMART, MY YARD, PET, PLA, Vacuum Forming
+  - [Pellet 3D Printer Guide: Cost & Payback](https://eolasprints.com/blogs/advanced-3d-printing/pellet-3d-printer-buying-guide): Pellet 3D Printer Guide: Cost & Payback
+    Updated: 2026-12-15T00:42:33Z
     Author: Eolas Prints
     Tags: Buyer's Guide, Comparison, FGF, LFAM, Pellet 3D Printers, Pellets, PioCreat, PioCreat G12, PioCreat G5 Ultra, PioCreat MS01
-  - [Importing a 3D Printer from Spain: DAP, HS Code, Duties](https://eolasprints.com/blogs/advanced-3d-printing/import-3d-printer-from-spain-hs-code-dap): Importing a 3D Printer from Spain: DAP, HS Code, Duties
-    Updated: 2026-12-01T01:59:14Z
+  - [Importing a 3D Printer from Spain: DAP Guide](https://eolasprints.com/blogs/advanced-3d-printing/import-3d-printer-from-spain-hs-code-dap): Importing a 3D Printer from Spain: DAP Guide
+    Updated: 2026-12-16T22:25:55Z
     Author: Eolas Prints
-    Tags: Buyer's Guide, CreatBot, DAP, Elegoo, HS Code 8485.20, Import & Export, Incoterms, large-format, Mingda, Prusa
-  - [IDEX vs Dual Nozzle vs Toolchanger: Large 3D Printers](https://eolasprints.com/blogs/advanced-3d-printing/idex-vs-dual-nozzle-vs-toolchanger): IDEX vs Dual Nozzle vs Toolchanger: Large 3D Printers
-    Updated: 2026-12-01T02:10:16Z
+    Tags: Buyer's Guide, CreatBot, Elegoo, large-format, Mingda, Prusa
+  - [IDEX vs Dual Nozzle vs Toolchanger Printers](https://eolasprints.com/blogs/advanced-3d-printing/idex-vs-dual-nozzle-vs-toolchanger): IDEX vs Dual Nozzle vs Toolchanger Printers
+    Updated: 2026-12-16T22:25:55Z
     Author: Eolas Prints
-    Tags: Bambu Lab, Bambu Lab H2D, Buyer's Guide, Comparison, CreatBot, Elegoo, Elegoo OrangeStorm Giga, IDEX, large-format, Large-Format 3D Printers, Mingda, Mingda MD-400D, Multi-Material 3D Printing, Prusa, Prusa CORE One L+ INDX, Prusa XL, Tool Changer
-  - [Printing 1-Metre Parts in One Piece: Moulds and Models](https://eolasprints.com/blogs/advanced-3d-printing/print-1-metre-parts-in-one-piece): Printing 1-Metre Parts in One Piece: Moulds and Models
-    Updated: 2026-12-01T01:49:40Z
+    Tags: Bambu Lab, Buyer's Guide, Comparison, CreatBot, Elegoo, Elegoo OrangeStorm Giga, IDEX, large-format, Large-Format 3D Printers, Mingda, Multi-Material 3D Printing, Prusa, Prusa CORE One L+ INDX, Tool Changer
+  - [Printing 1-Metre Parts in One Piece](https://eolasprints.com/blogs/advanced-3d-printing/print-1-metre-parts-in-one-piece): Printing 1-Metre Parts in One Piece
+    Updated: 2026-12-16T22:25:55Z
     Author: Eolas Prints
-    Tags: Architectural Models, CreatBot, Elegoo OrangeStorm Giga, Foundry Patterns, Guide, large-format, Large-Format 3D Printers, Mingda, Moulds, PioCreat G12
-  - [Open vs Enclosed vs Heated Chamber: Large 3D Printers](https://eolasprints.com/blogs/advanced-3d-printing/open-frame-vs-enclosed-vs-heated-chamber-3d-printer): Open vs Enclosed vs Heated Chamber: Large 3D Printers
-    Updated: 2026-12-10T18:52:15Z
+    Tags: CreatBot, Elegoo OrangeStorm Giga, Guide, large-format, Large-Format 3D Printers, Mingda, PioCreat G12
+  - [Open vs Enclosed vs Heated Chamber Printers](https://eolasprints.com/blogs/advanced-3d-printing/open-frame-vs-enclosed-vs-heated-chamber-3d-printer): Open vs Enclosed vs Heated Chamber Printers
+    Updated: 2026-12-16T22:25:55Z
     Author: Eolas Prints
-    Tags: ABS, ASA, Bambu Lab, Buyer's Guide, Carbon Fibre, Comparison, CreatBot, Elegoo, Flashforge, Heated Chamber, large-format, Large-Format 3D Printers, Mingda, Nylon, Prusa
-  - [Buying a 3D Printer for a University or Public Lab Abroad](https://eolasprints.com/blogs/advanced-3d-printing/3d-printer-for-university-public-procurement): Buying a 3D Printer for a University or Public Lab Abroad
-    Updated: 2026-12-10T18:33:49Z
+    Tags: ABS, Bambu Lab, Buyer's Guide, Comparison, CreatBot, Elegoo, Flashforge, large-format, Large-Format 3D Printers, Mingda, Prusa
+  - [3D Printer for a University or Public Lab](https://eolasprints.com/blogs/advanced-3d-printing/3d-printer-for-university-public-procurement): 3D Printer for a University or Public Lab
+    Updated: 2026-12-16T22:25:55Z
     Author: Eolas Prints
-    Tags: Bambu Lab, Buyer's Guide, CreatBot, Education, Elegoo, Flashforge, large-format, Mingda, Prusa, Public Procurement, Universities
+    Tags: Bambu Lab, Buyer's Guide, CreatBot, Elegoo, Flashforge, large-format, Mingda, Prusa
   - [Best Large Format 3D Printers Compared](https://eolasprints.com/blogs/advanced-3d-printing/large-format-3d-printer-buying-guide): Best Large Format 3D Printers Compared
-    Updated: 2026-12-11T14:48:41Z
+    Updated: 2026-12-16T22:25:55Z
     Author: Eolas Prints
-    Tags: Bambu Lab, Buyer's Guide, Comparison, CreatBot, Elegoo, Flashforge, Industrial 3D Printers, large-format, Large-Format 3D Printers, Mingda, Prusa
-  - [True Cost of a Large-Format 3D Printer: Full Breakdown](https://eolasprints.com/blogs/advanced-3d-printing/large-format-3d-printer-true-cost): True Cost of a Large-Format 3D Printer: Full Breakdown
-    Updated: 2026-12-10T18:55:31Z
+    Tags: Bambu Lab, Buyer's Guide, Comparison, CreatBot, Elegoo, Flashforge, large-format, Large-Format 3D Printers, Mingda, Prusa
+  - [Large-Format 3D Printer Running Costs](https://eolasprints.com/blogs/advanced-3d-printing/large-format-3d-printer-true-cost): Large-Format 3D Printer Running Costs
+    Updated: 2026-12-16T22:25:55Z
     Author: Eolas Prints
-    Tags: Bambu Lab, Buyer's Guide, Cost Guide, CreatBot, Elegoo, Flashforge, large-format, Large-Format 3D Printers, Mingda, Prusa
-  - [How to Use a Pellet 3D Printer: Setup to First Print](https://eolasprints.com/blogs/advanced-3d-printing/how-to-use-pellet-3d-printer-piocreat): How to Use a Pellet 3D Printer: Setup to First Print
-    Updated: 2026-12-08T05:29:08Z
+    Tags: Bambu Lab, Buyer's Guide, CreatBot, Elegoo, Flashforge, large-format, Large-Format 3D Printers, Mingda, Prusa
+  - [How to Use a Pellet 3D Printer](https://eolasprints.com/blogs/advanced-3d-printing/how-to-use-pellet-3d-printer-piocreat): How to Use a Pellet 3D Printer
+    Updated: 2026-12-16T22:25:55Z
     Author: Eolas Prints
-    Tags: FGF, Guides, How-To, Pellet 3D Printers, Pellets, PioCreat, PioCreat G12, PioCreat G5 Ultra, PioCreat MS01
+    Tags: FGF, Guides, Pellet 3D Printers, Pellets, PioCreat, PioCreat G12, PioCreat G5 Ultra, PioCreat MS01
   - [H2C vs H3C: Laser or 9-Tool Changer? Verdict](https://eolasprints.com/blogs/advanced-3d-printing/bambu-lab-h2c-vs-h3c): H2C vs H3C: Laser or 9-Tool Changer? Verdict
     Updated: 2026-12-08T05:43:01Z
     Author: Eolas Prints
@@ -2523,16 +2433,16 @@ Explore our comprehensive range of digital fabrication solutions, from high-perf
     Updated: 2026-12-10T17:53:34Z
     Author: Eolas Prints
     Tags: 3D Printer Comparison, Bambu Lab, Bambu Lab P2S, Buyer's Guide, Multicolour 3D Printing
-  - [Flashforge CJ270 Buyer's Guide: Full-Colour 3D Printer](https://eolasprints.com/blogs/advanced-3d-printing/flashforge-cj270-buyers-guide): Flashforge CJ270 Buyer's Guide: Full-Colour 3D Printer
-    Updated: 2026-12-08T05:44:50Z
+  - [Flashforge CJ270: Full-Colour 3D Printer](https://eolasprints.com/blogs/advanced-3d-printing/flashforge-cj270-buyers-guide): Flashforge CJ270: Full-Colour 3D Printer
+    Updated: 2026-12-16T22:25:55Z
     Author: Eolas Prints
-    Tags: Buyer's Guide, Flashforge, Flashforge CJ270, Multicolour 3D Printing
-  - [Elegoo Resin 3D Printers: Mars 5 vs Saturn 4 vs Jupiter 2](https://eolasprints.com/blogs/advanced-3d-printing/elegoo-resin-3d-printer-buyers-guide): Elegoo Resin 3D Printers: Mars 5 vs Saturn 4 vs Jupiter 2
-    Updated: 2026-12-08T05:45:50Z
+    Tags: Buyer's Guide, Flashforge, Multicolour 3D Printing
+  - [Elegoo Resin Printers: Mars 5 vs Saturn 4](https://eolasprints.com/blogs/advanced-3d-printing/elegoo-resin-3d-printer-buyers-guide): Elegoo Resin Printers: Mars 5 vs Saturn 4
+    Updated: 2026-12-15T00:42:33Z
     Author: Eolas Prints
     Tags: Buyer's Guide, Comparison, Elegoo, MSLA, Resin
-  - [Prusa INDX: CORE One+ vs L+ INDX, and INDX vs Bambu H3C](https://eolasprints.com/blogs/advanced-3d-printing/prusa-indx-buyers-guide): Prusa INDX: CORE One+ vs L+ INDX, and INDX vs Bambu H3C
-    Updated: 2026-12-08T05:55:16Z
+  - [Prusa INDX: CORE One+ vs CORE One L+](https://eolasprints.com/blogs/advanced-3d-printing/prusa-indx-buyers-guide): Prusa INDX: CORE One+ vs CORE One L+
+    Updated: 2026-12-15T00:42:33Z
     Author: Eolas Prints
     Tags: Buyer's Guide, Comparison, Multi-Material 3D Printing, Multicolour 3D Printing, Prusa, Prusa CORE One L+ INDX, Tool Changer
   - [P3C vs H3C: 7 or 9 Tools? Which Bambu to Buy](https://eolasprints.com/blogs/advanced-3d-printing/bambu-lab-p3c-buyers-guide): P3C vs H3C: 7 or 9 Tools? Which Bambu to Buy
@@ -2552,33 +2462,41 @@ Explore our comprehensive range of digital fabrication solutions, from high-perf
     Author: Eolas Prints
     Tags: Bambu Lab, Bambu Lab AMS, Buyer's Guide, Flashforge, IDEX, Multi-Material 3D Printing, Multicolour 3D Printing, Prusa, Snapmaker U1, Tool Changer
   - [Snapmaker U1 vs Bambu Lab: Which to Buy?](https://eolasprints.com/blogs/advanced-3d-printing/snapmaker-u1-vs-bambu-lab): Snapmaker U1 vs Bambu Lab: Which to Buy?
-    Updated: 2026-12-08T05:36:35Z
+    Updated: 2026-12-19T15:23:29Z
     Author: Eolas Prints
     Tags: 3D Printer Comparison, Bambu Lab, Bambu Lab H2C, Bambu Lab H3C, Bambu Lab P2S, Bambu Lab P3C, Buyer's Guide, Multicolour 3D Printing, Snapmaker U1, Tool Changer
   - [Flashforge Creator 5 vs Creator 5 Pro](https://eolasprints.com/blogs/advanced-3d-printing/flashforge-creator-5-vs-creator-5-pro): Flashforge Creator 5 vs Creator 5 Pro
-    Updated: 2026-12-10T17:57:26Z
+    Updated: 2026-12-16T22:25:55Z
     Author: Eolas Prints
-    Tags: 3D Printer Comparison, Buyer's Guide, Comparison, Flashforge, Flashforge Creator 5, Multi-Material 3D Printing, Multicolour 3D Printing, Tool Changer
+    Tags: 3D Printer Comparison, Buyer's Guide, Comparison, Flashforge, Multi-Material 3D Printing, Multicolour 3D Printing, Tool Changer
   - [Elegoo Saturn 4 Ultra vs 16K vs Saturn 4](https://eolasprints.com/blogs/advanced-3d-printing/elegoo-saturn-4-vs-saturn-4-ultra-vs-16k): Elegoo Saturn 4 Ultra vs 16K vs Saturn 4
-    Updated: 2026-12-10T18:01:35Z
+    Updated: 2026-12-16T22:25:55Z
     Author: Eolas Prints
-    Tags: Buyer's Guide, Comparison, Elegoo, MSLA, Resin, Saturn 4
-- [3D printing in schools](https://eolasprints.com/blogs/3d-printing-in-schools): 3D printing is becoming an increasingly popular tool in schools. Here's what you need to know to get started with 3D printing in your school.
+    Tags: Buyer's Guide, Comparison, Elegoo, MSLA, Resin
+  - [Bambu Lab vs Creality vs Elegoo: Which Brand?](https://eolasprints.com/blogs/advanced-3d-printing/bambu-lab-vs-creality-vs-elegoo-which-3d-printer-brand): Bambu Lab vs Creality vs Elegoo: Which Brand?
+    Updated: 2026-12-16T22:22:00Z
+    Author: Eolas Prints
+    Tags: Bambu Lab, Buyer's Guide, Comparison, Elegoo, Guides, Prusa
+  - [Resin vs FDM 3D Printer: Which to Buy?](https://eolasprints.com/blogs/advanced-3d-printing/resin-vs-fdm-3d-printer-which-should-you-buy): Resin vs FDM 3D Printer: Which to Buy?
+    Updated: 2026-12-16T22:22:00Z
+    Author: Eolas Prints
+    Tags: Bambu Lab, Buyer's Guide, Comparison, Elegoo, FDM, Guides, Prusa, Resin
+- [3D Printing in Schools](https://eolasprints.com/blogs/3d-printing-in-schools): 3D printing is becoming an increasingly popular tool in schools. Here's what you need to know to get started with 3D printing in your school.
   - [Getting Started with Tinkercad - Teachers](https://eolasprints.com/blogs/3d-printing-in-schools/getting-started-with-tinkercad): Getting Started with Tinkercad - Teachers
-    Updated: 2026-12-01T23:29:20Z
+    Updated: 2026-12-16T22:25:56Z
     Author: Sergio Peciña
-    Tags: Education, Getting Started, TinkerCAD
-- [3d filament print profiles](https://eolasprints.com/blogs/3d-filament-print-profiles): Get the perfect prints for your Eolas filaments with these top print profiles for Ultimaker Cura, Prusa Slicer, and IdeaMaker
-  - [Eolas Prints Profiles for Ultimaker Cura](https://eolasprints.com/blogs/3d-filament-print-profiles/ultimaker-material-alliance-program-partner): Eolas Prints Profiles for Ultimaker Cura
-    Updated: 2026-12-01T19:30:10Z
+    Tags: Education
+- [3D Filament Print Profiles](https://eolasprints.com/blogs/3d-filament-print-profiles): Free print profiles for Eolas Prints filaments in Bambu Studio, OrcaSlicer, Orca-Flashforge, ElegooSlicer and PrusaSlicer, ready to import and print.
+  - [Filament Profiles for Ultimaker Cura](https://eolasprints.com/blogs/3d-filament-print-profiles/ultimaker-material-alliance-program-partner): Filament Profiles for Ultimaker Cura
+    Updated: 2026-12-15T00:29:36Z
     Author: Sergio Peciña
     Tags: Material Alliance Partner
   - [PrusaSlicer Filament Profiles (Built In)](https://eolasprints.com/blogs/3d-filament-print-profiles/prusaslicer-filament-profile-eolas-prints): PrusaSlicer Filament Profiles (Built In)
     Updated: 2026-12-08T04:54:52Z
     Author: Sergio Peciña
     Tags: Material Alliance Partner
-  - [Eolas Prints Profiles for ideaMaker](https://eolasprints.com/blogs/3d-filament-print-profiles/ideamaker-open-filament-program-partner): Eolas Prints Profiles for ideaMaker
-    Updated: 2026-12-01T19:30:10Z
+  - [Filament Profiles for ideaMaker](https://eolasprints.com/blogs/3d-filament-print-profiles/ideamaker-open-filament-program-partner): Filament Profiles for ideaMaker
+    Updated: 2026-12-15T00:29:36Z
     Author: Sergio Peciña
     Tags: Material Alliance Partner
   - [Bambu Studio Filament Profiles (Free)](https://eolasprints.com/blogs/3d-filament-print-profiles/bambu-studio-filament-profiles-for-eolas-prints-filaments): Bambu Studio Filament Profiles (Free)
@@ -2590,17 +2508,17 @@ Explore our comprehensive range of digital fabrication solutions, from high-perf
     Author: Sergio Peciña
     Tags: Material Alliance Partner, OrcaSlicer
   - [Orca-Flashforge Filament Profiles (Free)](https://eolasprints.com/blogs/3d-filament-print-profiles/orca-flashforge-flash-studio-filament-profiles-eolas-prints): Orca-Flashforge Filament Profiles (Free)
-    Updated: 2026-12-08T04:54:52Z
+    Updated: 2026-12-16T22:25:56Z
     Author: Sergio Peciña
-    Tags: Flash Studio, Flashforge, Material Alliance Partner, Orca-Flashforge
+    Tags: Material Alliance Partner, Orca-Flashforge
   - [ElegooSlicer Filament Profiles (Built In)](https://eolasprints.com/blogs/3d-filament-print-profiles/elegooslicer-filament-profiles-eolas-prints): ElegooSlicer Filament Profiles (Built In)
-    Updated: 2026-12-08T04:54:52Z
+    Updated: 2026-12-16T22:25:56Z
     Author: Sergio Peciña
-    Tags: Elegoo, ElegooSlicer, Material Alliance Partner
-  - [Eolas Prints Filament Profiles for Every Slicer](https://eolasprints.com/blogs/3d-filament-print-profiles/eolas-prints-filament-profiles-every-slicer): Eolas Prints Filament Profiles for Every Slicer
-    Updated: 2026-12-07T09:21:27Z
+    Tags: ElegooSlicer, Material Alliance Partner
+  - [Filament Profiles for Every Slicer](https://eolasprints.com/blogs/3d-filament-print-profiles/eolas-prints-filament-profiles-every-slicer): Filament Profiles for Every Slicer
+    Updated: 2026-12-16T22:25:56Z
     Author: Sergio Peciña
-    Tags: Bambu Studio, ElegooSlicer, Material Alliance Partner, Orca-Flashforge, OrcaSlicer, PrusaSlicer
+    Tags: ElegooSlicer, Material Alliance Partner, Orca-Flashforge, OrcaSlicer
 - [Tinkercad Complete Guide Series](https://eolasprints.com/blogs/tinkercad-complete-guide-series): Tinkercad tutorials from your first project to advanced designs: shapes, holes, text, imported models, export and slicing, finishing and quality control.
   - [Why Tinkercad? Benefits for Schools](https://eolasprints.com/blogs/tinkercad-complete-guide-series/why-tinkercad-educational-benefits-comparison-tables-real-world-case-study): Why Tinkercad? Benefits for Schools
     Updated: 2026-12-08T06:07:12Z
@@ -2634,57 +2552,57 @@ Explore our comprehensive range of digital fabrication solutions, from high-perf
     Updated: 2026-12-08T06:09:07Z
     Author: Tanuj Goswami
     Tags: Education, Guides, TinkerCAD Guide
-- [LIDAR & 3D Scanning](https://eolasprints.com/blogs/lidar-3d-scanning): LIDAR and 3D scanning guides: technology comparisons, BIM workflows, heritage documentation and scanner choice for architects, surveyors and engineers.
+- [LiDAR & 3D Scanning](https://eolasprints.com/blogs/lidar-3d-scanning): LiDAR and 3D scanning guides: technology comparisons, BIM workflows, heritage documentation and scanner choice for architects, surveyors and engineers.
   - [LIDAR vs Structured Light vs Photogrammetry](https://eolasprints.com/blogs/lidar-3d-scanning/lidar-vs-structured-light-vs-photogrammetry-which-3d-scanning-technology-is-right-for-you): LIDAR vs Structured Light vs Photogrammetry
-    Updated: 2026-12-08T00:02:35Z
+    Updated: 2026-12-19T15:17:50Z
     Author: Eolas Prints
     Tags: 3D Scanning, Guides, LIDAR, Professional Tools
-  - [3DMakerpro Eagle vs Raven vs Owl LiDAR Scanners](https://eolasprints.com/blogs/lidar-3d-scanning/3dmakerpro-eagle-vs-raven-lidar-which-professional-scanner-do-you-need): 3DMakerpro Eagle vs Raven vs Owl LiDAR Scanners
-    Updated: 2026-12-07T09:12:08Z
+  - [3DMakerpro Eagle vs Raven vs Owl LiDAR](https://eolasprints.com/blogs/lidar-3d-scanning/3dmakerpro-eagle-vs-raven-lidar-which-professional-scanner-do-you-need): 3DMakerpro Eagle vs Raven vs Owl LiDAR
+    Updated: 2026-12-15T00:39:11Z
     Author: Eolas Prints
     Tags: 3D Scanning, Comparison, Guides, LIDAR, Professional Tools
   - [LIDAR Scanning for Construction & BIM](https://eolasprints.com/blogs/lidar-3d-scanning/lidar-scanning-for-construction-and-bim-a-practical-guide-for-aec-professionals): LIDAR Scanning for Construction & BIM
-    Updated: 2026-12-07T23:41:26Z
+    Updated: 2026-12-16T22:25:56Z
     Author: Eolas Prints
-    Tags: 3D Scanning, Architecture, BIM, Construction, LIDAR, Professional Tools
+    Tags: 3D Scanning, Architecture, BIM, LIDAR, Professional Tools
   - [LIDAR for Architecture & Heritage](https://eolasprints.com/blogs/lidar-3d-scanning/lidar-scanning-for-architecture-and-heritage-preservation-a-complete-guide): LIDAR for Architecture & Heritage
-    Updated: 2026-12-07T23:08:02Z
+    Updated: 2026-12-16T22:25:56Z
     Author: Eolas Prints
-    Tags: 3D Scanning, Architecture, Guides, Heritage, LIDAR, Professional Tools
+    Tags: 3D Scanning, Architecture, Guides, LIDAR, Professional Tools
   - [3D Scanner for 3D Printing: How to Choose](https://eolasprints.com/blogs/lidar-3d-scanning/best-3d-scanner-for-3d-printing-einstar-2-rockit-3dmakerpro): 3D Scanner for 3D Printing: How to Choose
-    Updated: 2026-12-01T23:30:03Z
+    Updated: 2026-12-16T22:25:56Z
     Author: Eolas Prints
-    Tags: 3D Printing, 3D Scanning, 3DMakerpro, Comparison, Guides, Shining 3D
+    Tags: 3D Scanning, 3DMakerpro, Comparison, Guides, Shining 3D
   - [Metrology 3D Scanners: Trackit SR vs Trackit](https://eolasprints.com/blogs/lidar-3d-scanning/metrology-3d-scanners-explained-revopoint-trackit-sr-vs-trackit): Metrology 3D Scanners: Trackit SR vs Trackit
-    Updated: 2026-12-10T20:31:32Z
+    Updated: 2026-12-16T22:25:56Z
     Author: Eolas Prints
-    Tags: 3D Scanning, Comparison, Guides, Metrology, Quality Inspection, Revopoint
-  - [3D Scanner Without a PC: Einstar Vega vs Rigil Lite](https://eolasprints.com/blogs/lidar-3d-scanning/3d-scanner-without-pc-einstar-vega-vs-einscan-rigil-lite): 3D Scanner Without a PC: Einstar Vega vs Rigil Lite
-    Updated: 2026-12-10T20:31:10Z
+    Tags: 3D Scanning, Comparison, Guides, Quality Inspection, Revopoint
+  - [3D Scanner Without a PC: Vega vs Rigil Lite](https://eolasprints.com/blogs/lidar-3d-scanning/3d-scanner-without-pc-einstar-vega-vs-einscan-rigil-lite): 3D Scanner Without a PC: Vega vs Rigil Lite
+    Updated: 2026-12-16T22:25:56Z
     Author: Eolas Prints
-    Tags: 3D Scanning, All-in-One Scanner, Comparison, Guides, Shining 3D
-  - [3DMakerpro Owl LiDAR Scanner: Sample Scans and Price](https://eolasprints.com/blogs/lidar-3d-scanning/3dmakerpro-owl-lidar-scanner-sample-scans-price): 3DMakerpro Owl LiDAR Scanner: Sample Scans and Price
-    Updated: 2026-12-08T05:35:30Z
+    Tags: 3D Scanning, Comparison, Guides, Shining 3D
+  - [3DMakerpro Owl LiDAR Scanner: Sample Scans](https://eolasprints.com/blogs/lidar-3d-scanning/3dmakerpro-owl-lidar-scanner-sample-scans-price): 3DMakerpro Owl LiDAR Scanner: Sample Scans
+    Updated: 2026-12-15T00:42:33Z
     Author: Eolas Prints
     Tags: 3D Scanning, 3DMakerpro, Architecture, Guides, LIDAR, Owl, Professional Tools
-  - [How to Use the 3DMakerpro Owl: Scan to Floor Plan Guide](https://eolasprints.com/blogs/lidar-3d-scanning/how-to-use-3dmakerpro-owl-lidar-scanner): How to Use the 3DMakerpro Owl: Scan to Floor Plan Guide
-    Updated: 2026-12-08T05:36:21Z
+  - [How to Use the 3DMakerpro Owl LiDAR Scanner](https://eolasprints.com/blogs/lidar-3d-scanning/how-to-use-3dmakerpro-owl-lidar-scanner): How to Use the 3DMakerpro Owl LiDAR Scanner
+    Updated: 2026-12-16T22:25:56Z
     Author: Eolas Prints
-    Tags: 3D Scanning, 3DMakerpro, Guides, How-To, LIDAR, Owl, Professional Tools
-  - [Which 3DMakerpro Scanner? Seal vs Moose, Fox, Lynx & More](https://eolasprints.com/blogs/lidar-3d-scanning/which-3dmakerpro-3d-scanner-buyers-guide): Which 3DMakerpro Scanner? Seal vs Moose, Fox, Lynx & More
-    Updated: 2026-12-08T05:29:08Z
+    Tags: 3D Scanning, 3DMakerpro, Guides, LIDAR, Owl, Professional Tools
+  - [Which 3DMakerpro Scanner? Seal vs Moose](https://eolasprints.com/blogs/lidar-3d-scanning/which-3dmakerpro-3d-scanner-buyers-guide): Which 3DMakerpro Scanner? Seal vs Moose
+    Updated: 2026-12-15T00:42:33Z
     Author: Eolas Prints
     Tags: 3D Scanning, 3DMakerpro, Buyer's Guide, Comparison, Guides, Handheld Scanner, Professional Tools
-  - [Which Shining 3D EinScan? SP V2 vs SE V2, H2, Rigil Lite](https://eolasprints.com/blogs/lidar-3d-scanning/which-shining-3d-einscan-3d-scanner-buyers-guide): Which Shining 3D EinScan? SP V2 vs SE V2, H2, Rigil Lite
-    Updated: 2026-12-08T05:48:13Z
+  - [Which Shining 3D EinScan? SP V2 vs SE V2](https://eolasprints.com/blogs/lidar-3d-scanning/which-shining-3d-einscan-3d-scanner-buyers-guide): Which Shining 3D EinScan? SP V2 vs SE V2
+    Updated: 2026-12-16T22:25:56Z
     Author: Eolas Prints
-    Tags: 3D Scanning, Buyer's Guide, Comparison, Desktop Scanner, Guides, Handheld Scanner, Professional Tools, Shining 3D
-  - [Bambu Lab S1 3D Scanner: Buyer's Guide, Specs & PC Needs](https://eolasprints.com/blogs/lidar-3d-scanning/bambu-lab-s1-3d-scanner-buyers-guide): Bambu Lab S1 3D Scanner: Buyer's Guide, Specs & PC Needs
-    Updated: 2026-12-08T05:49:10Z
+    Tags: 3D Scanning, Buyer's Guide, Comparison, Guides, Handheld Scanner, Professional Tools, Shining 3D
+  - [Bambu Lab S1 3D Scanner: Specs & PC Needs](https://eolasprints.com/blogs/lidar-3d-scanning/bambu-lab-s1-3d-scanner-buyers-guide): Bambu Lab S1 3D Scanner: Specs & PC Needs
+    Updated: 2026-12-16T22:25:56Z
     Author: Eolas Prints
-    Tags: 3D Scanning, Bambu Lab, Buyer's Guide, Guides, Handheld Scanner, Professional Tools, S1
-  - [3D Scanners Explained: How to Choose the Best 3D Scanner](https://eolasprints.com/blogs/lidar-3d-scanning/3d-scanners-explained-how-to-choose): 3D Scanners Explained: How to Choose the Best 3D Scanner
-    Updated: 2026-12-11T15:00:56Z
+    Tags: 3D Scanning, Buyer's Guide, Guides, Handheld Scanner, Professional Tools
+  - [3D Scanners Explained: How to Choose](https://eolasprints.com/blogs/lidar-3d-scanning/3d-scanners-explained-how-to-choose): 3D Scanners Explained: How to Choose
+    Updated: 2026-12-15T00:42:33Z
     Author: Eolas Prints
     Tags: 3D Scanning, Buyer's Guide, Comparison, Guides, Handheld Scanner, LIDAR, Professional Tools
   - [LiDAR Scanner for Architecture & Scan to BIM](https://eolasprints.com/blogs/lidar-3d-scanning/lidar-scanner-architecture-scan-to-bim): LiDAR Scanner for Architecture & Scan to BIM
@@ -2692,114 +2610,170 @@ Explore our comprehensive range of digital fabrication solutions, from high-perf
     Author: Eolas Prints
     Tags: 3D Scanning, 3DMakerpro, Architecture, BIM, Buyer's Guide, Guides, LIDAR, Professional Tools
   - [3D Scanner for Large Objects: How to Choose](https://eolasprints.com/blogs/lidar-3d-scanning/3d-scanner-for-large-objects): 3D Scanner for Large Objects: How to Choose
-    Updated: 2026-12-08T05:37:27Z
+    Updated: 2026-12-16T22:25:56Z
     Author: Eolas Prints
-    Tags: 3D Scanning, 3DMakerpro, Buyer's Guide, Guides, Large Objects, LIDAR, Professional Tools, Revopoint
+    Tags: 3D Scanning, 3DMakerpro, Buyer's Guide, Guides, LIDAR, Professional Tools, Revopoint
   - [3D Scanner for Reverse Engineering & QC](https://eolasprints.com/blogs/lidar-3d-scanning/3d-scanner-reverse-engineering-quality-inspection): 3D Scanner for Reverse Engineering & QC
-    Updated: 2026-12-11T14:51:08Z
+    Updated: 2026-12-16T22:25:56Z
     Author: Eolas Prints
-    Tags: 3D Scanning, 3DMakerpro, Buyer's Guide, Guides, Professional Tools, Quality Inspection, Reverse Engineering, Revopoint, Shining 3D
-- [Laser Cutting & Engraving](https://eolasprints.com/blogs/laser-cutting-engraving): Laser cutting and engraving guides: diode, CO2, fiber and UV compared, xTool buyer's guides, material settings, metal and glass engraving, business tips.
-  - [Which xTool Laser Do You Need? Buyer's Guide](https://eolasprints.com/blogs/laser-cutting-engraving/xtool-laser-buyer-guide): Which xTool Laser Do You Need? Buyer's Guide
-    Updated: 2026-12-08T00:36:17Z
+    Tags: 3D Scanning, 3DMakerpro, Buyer's Guide, Guides, Professional Tools, Quality Inspection, Revopoint, Shining 3D
+  - [3D Scanner App vs Real 3D Scanner](https://eolasprints.com/blogs/lidar-3d-scanning/3d-scanner-app-vs-real-3d-scanner-is-your-phone-enough): 3D Scanner App vs Real 3D Scanner
+    Updated: 2026-12-16T22:25:56Z
+    Author: Eolas Prints
+    Tags: 3D Scanning, 3DMakerpro, Buyer's Guide, Guides, Shining 3D
+- [Laser, CNC & Craft Cutting](https://eolasprints.com/blogs/laser-cutting-engraving): Laser, desktop CNC and craft cutting guides: diode, CO2, fibre and UV lasers compared, xTool buyer's guides, material settings and the xTool C1 cutter.
+  - [Best xTool Laser 2026: Which to Buy?](https://eolasprints.com/blogs/laser-cutting-engraving/xtool-laser-buyer-guide): Best xTool Laser 2026: Which to Buy?
+    Updated: 2026-12-19T15:36:15Z
     Author: Eolas Prints
     Tags: Buyer's Guide, CO2, Diode, Fiber, Guides, UV
   - [Diode vs CO2 vs Fiber vs UV Lasers](https://eolasprints.com/blogs/laser-cutting-engraving/diode-vs-co2-vs-fiber-vs-uv-laser-technology-guide): Diode vs CO2 vs Fiber vs UV Lasers
-    Updated: 2026-12-08T00:17:34Z
+    Updated: 2026-12-19T15:36:14Z
     Author: Eolas Prints
     Tags: Buyer's Guide, CO2, Diode, Fiber, Guides, UV
-  - [Laser Engraving Metal: Steel, Stainless & Aluminium Guide](https://eolasprints.com/blogs/laser-cutting-engraving/laser-engraving-metal-xtool-guide): Laser Engraving Metal: Steel, Stainless & Aluminium Guide
-    Updated: 2026-12-08T05:35:47Z
+  - [Laser Engraving on Metal: Steel & Aluminium](https://eolasprints.com/blogs/laser-cutting-engraving/laser-engraving-metal-xtool-guide): Laser Engraving on Metal: Steel & Aluminium
+    Updated: 2026-12-19T04:52:14Z
     Author: Eolas Prints
     Tags: Fiber, Guides, Metal, MOPA
   - [CO2 Laser Cutting: xTool X1 & P3 Materials](https://eolasprints.com/blogs/laser-cutting-engraving/co2-laser-cutting-xtool-x1-p3-material-guide): CO2 Laser Cutting: xTool X1 & P3 Materials
-    Updated: 2026-12-07T23:38:29Z
+    Updated: 2026-12-19T15:36:12Z
     Author: Eolas Prints
-    Tags: CO2, Cutting, Guides
+    Tags: CO2, Guides
   - [3D Inner Glass Engraving & UV Lasers](https://eolasprints.com/blogs/laser-cutting-engraving/uv-laser-3d-glass-engraving-xtool-f2-ultra-uv): 3D Inner Glass Engraving & UV Lasers
-    Updated: 2026-12-08T00:39:50Z
+    Updated: 2026-12-19T15:36:11Z
     Author: Eolas Prints
     Tags: Glass, Guides, UV
   - [Laser Engraving Business with xTool](https://eolasprints.com/blogs/laser-cutting-engraving/laser-engraving-business-xtool-guide): Laser Engraving Business with xTool
-    Updated: 2026-12-08T01:30:59Z
+    Updated: 2026-12-19T15:36:17Z
     Author: Eolas Prints
-    Tags: Business, Guides
+    Tags: Guides
   - [xTool Material Settings: Power, Speed, Passes](https://eolasprints.com/blogs/laser-cutting-engraving/xtool-laser-settings-guide-power-speed-materials): xTool Material Settings: Power, Speed, Passes
-    Updated: 2026-12-10T17:53:13Z
+    Updated: 2026-12-19T04:43:46Z
     Author: Eolas Prints
-    Tags: Getting Started, Guides
-  - [xTool F2 Ultra 60W MOPA Guide: Metal Marking & Cutting](https://eolasprints.com/blogs/laser-cutting-engraving/xtool-f2-ultra-60w-mopa-metal-production-guide): xTool F2 Ultra 60W MOPA Guide: Metal Marking & Cutting
-    Updated: 2026-12-07T23:57:25Z
+    Tags: Guides
+  - [xTool F2 Ultra 60W MOPA: Metal Guide](https://eolasprints.com/blogs/laser-cutting-engraving/xtool-f2-ultra-60w-mopa-metal-production-guide): xTool F2 Ultra 60W MOPA: Metal Guide
+    Updated: 2026-12-19T15:36:25Z
     Author: Eolas Prints
     Tags: Fiber, Guides, Metal, MOPA
   - [xTool M2 10W vs 20W: Specs & Working Area](https://eolasprints.com/blogs/laser-cutting-engraving/xtool-m2-buyers-guide): xTool M2 10W vs 20W: Specs & Working Area
-    Updated: 2026-12-10T17:52:14Z
+    Updated: 2026-12-16T22:25:57Z
     Author: Eolas Prints
-    Tags: Buyer's Guide, Diode, Guides, xTool M2
-  - [xTool X1 vs P3 vs Bambu Lab R1: Which CO2 Laser to Buy?](https://eolasprints.com/blogs/laser-cutting-engraving/xtool-x1-vs-p3-vs-bambu-lab-r1-co2-laser-comparison): xTool X1 vs P3 vs Bambu Lab R1: Which CO2 Laser to Buy?
-    Updated: 2026-12-08T05:50:33Z
+    Tags: Buyer's Guide, Diode, Guides
+  - [xTool X1 vs P3 vs Bambu Lab R1 CO2 Lasers](https://eolasprints.com/blogs/laser-cutting-engraving/xtool-x1-vs-p3-vs-bambu-lab-r1-co2-laser-comparison): xTool X1 vs P3 vs Bambu Lab R1 CO2 Lasers
+    Updated: 2026-12-19T15:37:41Z
     Author: Eolas Prints
-    Tags: Bambu Lab, Buyer's Guide, CO2, Comparison, Guides, R1, xTool P3, xTool X1
+    Tags: Bambu Lab, Buyer's Guide, CO2, Comparison, Guides
   - [Best Laser Cutter for Wood and Leather](https://eolasprints.com/blogs/laser-cutting-engraving/best-laser-cutter-for-wood-and-leather): Best Laser Cutter for Wood and Leather
-    Updated: 2026-12-08T05:28:06Z
+    Updated: 2026-12-19T15:28:04Z
     Author: Eolas Prints
-    Tags: Bambu Lab, Buyer's Guide, CO2, Diode, Guides, Leather, Wood
+    Tags: Bambu Lab, Buyer's Guide, CO2, Diode, Guides
   - [xTool F2 Ultra vs F2 vs F1: Which to Buy?](https://eolasprints.com/blogs/laser-cutting-engraving/xtool-f2-ultra-vs-f2-vs-f1-ultra-vs-f1): xTool F2 Ultra vs F2 vs F1: Which to Buy?
-    Updated: 2026-12-08T05:37:21Z
+    Updated: 2026-12-19T15:36:51Z
     Author: Eolas Prints
-    Tags: Buyer's Guide, Comparison, Diode, Fiber, Guides, MOPA, xTool F1, xTool F2
+    Tags: Buyer's Guide, Comparison, Diode, Fiber, Guides, MOPA
+  - [Desktop CNC vs Laser Cutter vs 3D Printer](https://eolasprints.com/blogs/laser-cutting-engraving/desktop-cnc-vs-laser-cutter-vs-3d-printer): Desktop CNC vs Laser Cutter vs 3D Printer
+    Updated: 2026-12-16T22:25:57Z
+    Author: Eolas Prints
+    Tags: Buyer's Guide, Comparison, Desktop CNC, Guides, Laser
+  - [Best Desktop CNC for Schools and Workshops](https://eolasprints.com/blogs/laser-cutting-engraving/best-desktop-cnc-schools-makers-workshops): Best Desktop CNC for Schools and Workshops
+    Updated: 2026-12-19T00:50:04Z
+    Author: Eolas Prints
+    Tags: Buyer's Guide, Desktop CNC, Guides, Makera, Twotrees
+  - [What Can a Desktop CNC Cut? Materials Guide](https://eolasprints.com/blogs/laser-cutting-engraving/what-can-a-desktop-cnc-cut): What Can a Desktop CNC Cut? Materials Guide
+    Updated: 2026-12-16T22:25:57Z
+    Author: Eolas Prints
+    Tags: Buyer's Guide, Desktop CNC, Guides, Makera, Twotrees
+  - [Carvera vs Carvera Air vs Z1: Which Makera?](https://eolasprints.com/blogs/laser-cutting-engraving/carvera-vs-carvera-air-vs-z1): Carvera vs Carvera Air vs Z1: Which Makera?
+    Updated: 2026-12-14T13:32:05Z
+    Author: Eolas Prints
+    Tags: Buyer's Guide, Comparison, Desktop CNC, Guides, Makera
+  - [Does Cricut Maker 3 Print? xTool C1 vs Cricut](https://eolasprints.com/blogs/laser-cutting-engraving/does-cricut-maker-3-print-xtool-c1-vs-cricut-silhouette): Does Cricut Maker 3 Print? xTool C1 vs Cricut
+    Updated: 2026-12-16T22:21:46Z
+    Author: Eolas Prints
+    Tags: Buyer's Guide, Comparison, Guides, Print and Cut, xTool
+  - [How to Make Stickers: xTool C1 Print and Cut](https://eolasprints.com/blogs/laser-cutting-engraving/how-to-make-stickers-xtool-c1-print-and-cut): How to Make Stickers: xTool C1 Print and Cut
+    Updated: 2026-12-16T22:25:57Z
+    Author: Eolas Prints
+    Tags: Guides, Print and Cut, xTool
+  - [Twotrees TTC450 vs TTC6050 vs H40 Compared](https://eolasprints.com/blogs/laser-cutting-engraving/twotrees-ttc450-ultra-vs-ttc6050-vs-ttc-h40): Twotrees TTC450 vs TTC6050 vs H40 Compared
+    Updated: 2026-12-16T22:21:52Z
+    Author: Eolas Prints
+    Tags: Buyer's Guide, Comparison, Desktop CNC, Guides, Twotrees
+  - [Desktop CNC for Aluminium: What Works](https://eolasprints.com/blogs/laser-cutting-engraving/desktop-cnc-for-aluminium-what-works): Desktop CNC for Aluminium: What Works
+    Updated: 2026-12-16T22:25:57Z
+    Author: Eolas Prints
+    Tags: Buyer's Guide, Desktop CNC, Guides, Makera
+  - [Bambu Lab H2D Laser: Cut and Engrave Guide](https://eolasprints.com/blogs/laser-cutting-engraving/bambu-lab-h2d-laser-what-the-laser-upgrade-kit-can-cut-and-engrave): Bambu Lab H2D Laser: Cut and Engrave Guide
+    Updated: 2026-12-16T22:25:57Z
+    Author: Eolas Prints
+    Tags: Bambu Lab, Buyer's Guide, Guides, Laser
+  - [xTool vs Creality Falcon, Sculpfun, Glowforge](https://eolasprints.com/blogs/laser-cutting-engraving/xtool-vs-creality-falcon-vs-sculpfun-vs-glowforge): xTool vs Creality Falcon, Sculpfun, Glowforge
+    Updated: 2026-12-16T22:21:58Z
+    Author: Eolas Prints
+    Tags: Buyer's Guide, CO2, Comparison, Diode, Fiber, Guides, xTool
+  - [Laser Engraving Glass, Tumblers & Fabric](https://eolasprints.com/blogs/laser-cutting-engraving/laser-engraving-glass-tumblers-fabric-plastic-what-works): Laser Engraving Glass, Tumblers & Fabric
+    Updated: 2026-12-16T22:25:57Z
+    Author: Eolas Prints
+    Tags: Buyer's Guide, Glass, Guides, Laser, xTool
+  - [Handheld Laser Welder vs MIG vs TIG](https://eolasprints.com/blogs/laser-cutting-engraving/handheld-laser-welder-vs-mig-vs-tig): Handheld Laser Welder vs MIG vs TIG
+    Updated: 2026-12-19T01:02:59Z
+    Author: Eolas Prints
+    Tags: Buyer's Guide, Comparison, Fiber, Guides, Metal, xTool
+  - [xTool MetalFab 800W vs 1200W: Which One?](https://eolasprints.com/blogs/laser-cutting-engraving/xtool-metalfab-800w-vs-1200w): xTool MetalFab 800W vs 1200W: Which One?
+    Updated: 2026-12-19T01:02:59Z
+    Author: Eolas Prints
+    Tags: Buyer's Guide, Comparison, Guides, Metal, xTool
 - [Architectural 3D Printing](https://eolasprints.com/blogs/architectural-3d-printing): Architectural 3D printing guides: exporting from Revit, ArchiCAD, SketchUp and Rhino, choosing model scale and finish, plus masterplan and massing models.
   - [Revit to 3D Print - Model Export Guide](https://eolasprints.com/blogs/architectural-3d-printing/revit-to-3d-print-architectural-model-export-guide): Revit to 3D Print - Model Export Guide
-    Updated: 2026-12-07T22:46:21Z
+    Updated: 2026-12-16T22:25:57Z
     Author: Eolas Prints
-    Tags: Architectural 3D Printing, BIM, Revit, Scale Models, Workflow
-  - [Architectural Model Scales: 1:50, 1:100, 1:200 & 1:500](https://eolasprints.com/blogs/architectural-3d-printing/architectural-model-scale-guide): Architectural Model Scales: 1:50, 1:100, 1:200 & 1:500
-    Updated: 2026-12-07T22:34:25Z
+    Tags: Architectural 3D Printing, Scale Models, Workflow
+  - [Architectural Model Scale Guide: 1:50-1:500](https://eolasprints.com/blogs/architectural-3d-printing/architectural-model-scale-guide): Architectural Model Scale Guide: 1:50-1:500
+    Updated: 2026-12-15T00:39:12Z
     Author: Eolas Prints
     Tags: Architectural 3D Printing, Masterplan, Scale Models, Workflow
   - [3D Printing Housing & Masterplan Models](https://eolasprints.com/blogs/architectural-3d-printing/3d-printing-housing-developments-masterplans): 3D Printing Housing & Masterplan Models
-    Updated: 2026-12-08T01:27:53Z
+    Updated: 2026-12-16T22:25:57Z
     Author: Eolas Prints
-    Tags: Architectural 3D Printing, Housing Development, Large Format, Masterplan, Scale Models
+    Tags: Architectural 3D Printing, Masterplan, Scale Models
   - [Massing Models for Planning & Zoning](https://eolasprints.com/blogs/architectural-3d-printing/massing-models-planning-zoning-submissions): Massing Models for Planning & Zoning
-    Updated: 2026-12-08T01:54:25Z
+    Updated: 2026-12-16T22:25:57Z
     Author: Eolas Prints
-    Tags: Architectural 3D Printing, Massing Model, Planning, Scale Models
+    Tags: Architectural 3D Printing, Scale Models
   - [ArchiCAD, SketchUp & Rhino to 3D Print](https://eolasprints.com/blogs/architectural-3d-printing/archicad-sketchup-rhino-to-3d-print): ArchiCAD, SketchUp & Rhino to 3D Print
-    Updated: 2026-12-07T23:56:15Z
+    Updated: 2026-12-16T22:25:57Z
     Author: Eolas Prints
-    Tags: ArchiCAD, Architectural 3D Printing, Rhino, Scale Models, SketchUp, Workflow
+    Tags: Architectural 3D Printing, Scale Models, Workflow
   - [Architectural Model Finishes: Colour vs Paint](https://eolasprints.com/blogs/architectural-3d-printing/architectural-model-finishing-painted-single-colour-multi-material): Architectural Model Finishes: Colour vs Paint
-    Updated: 2026-12-08T01:58:40Z
+    Updated: 2026-12-16T22:25:58Z
     Author: Eolas Prints
-    Tags: Architectural 3D Printing, Finishing, Presentation Model, Scale Models
-- [UV & DTF Printing](https://eolasprints.com/blogs/uv-dtf-printing): UV and DTF printing guides: how UV, UV DTF and DTG work, choosing a UV printer, what you can print on, running costs and starting a personalisation business.
-  - [What Is a UV Printer? UV, UV DTF, DTG & DTF Explained](https://eolasprints.com/blogs/uv-dtf-printing/what-is-a-uv-printer-uv-dtf-dtg-explained): What Is a UV Printer? UV, UV DTF, DTG & DTF Explained
-    Updated: 2026-12-08T06:11:32Z
+    Tags: Architectural 3D Printing, Scale Models
+- [UV, DTF & Embroidery](https://eolasprints.com/blogs/uv-dtf-printing): UV, DTF and embroidery guides: how UV DTF and DTG work, choosing a UV printer or embroidery machine, running costs and starting a custom apparel business.
+  - [UV Printer Explained: UV DTF, DTG & DTF](https://eolasprints.com/blogs/uv-dtf-printing/what-is-a-uv-printer-uv-dtf-dtg-explained): UV Printer Explained: UV DTF, DTG & DTF
+    Updated: 2026-12-15T00:39:12Z
     Author: Eolas Prints
     Tags: DTF, DTG, Getting Started, Guides, Personalisation, UV, UV DTF
-  - [xTool O1 Omni Buyer's Guide: Which Edition to Choose](https://eolasprints.com/blogs/uv-dtf-printing/xtool-o1-omni-buyers-guide): xTool O1 Omni Buyer's Guide: Which Edition to Choose
-    Updated: 2026-12-01T23:12:42Z
+  - [xTool O1 Omni Guide: Which Edition to Pick](https://eolasprints.com/blogs/uv-dtf-printing/xtool-o1-omni-buyers-guide): xTool O1 Omni Guide: Which Edition to Pick
+    Updated: 2026-12-15T00:39:12Z
     Author: Eolas Prints
     Tags: Buyer's Guide, DTF, DTG, Guides, Personalisation, UV, UV DTF
-  - [UV DTF vs DTG vs Sublimation vs Screen Printing vs Laser](https://eolasprints.com/blogs/uv-dtf-printing/uv-dtf-vs-dtg-vs-sublimation-vs-screen-printing): UV DTF vs DTG vs Sublimation vs Screen Printing vs Laser
-    Updated: 2026-12-08T07:05:49Z
+  - [UV DTF vs DTG vs Sublimation vs Screen Print](https://eolasprints.com/blogs/uv-dtf-printing/uv-dtf-vs-dtg-vs-sublimation-vs-screen-printing): UV DTF vs DTG vs Sublimation vs Screen Print
+    Updated: 2026-12-15T00:39:12Z
     Author: Eolas Prints
     Tags: Comparison, DTF, DTG, Guides, Personalisation, UV DTF
-  - [Start a UV Printer Personalisation Business](https://eolasprints.com/blogs/uv-dtf-printing/starting-a-personalisation-business-uv-printer): Start a UV Printer Personalisation Business
-    Updated: 2026-12-08T04:44:59Z
+  - [UV Printer Personalisation Business](https://eolasprints.com/blogs/uv-dtf-printing/starting-a-personalisation-business-uv-printer): UV Printer Personalisation Business
+    Updated: 2026-12-15T00:39:12Z
     Author: Eolas Prints
     Tags: Business, Guides, Personalisation, UV DTF
-  - [What Can You Print on a UV Printer? Materials & Ideas](https://eolasprints.com/blogs/uv-dtf-printing/what-can-you-print-on-a-uv-printer): What Can You Print on a UV Printer? Materials & Ideas
-    Updated: 2026-12-08T00:14:17Z
+  - [What Can a UV Printer Print? Materials](https://eolasprints.com/blogs/uv-dtf-printing/what-can-you-print-on-a-uv-printer): What Can a UV Printer Print? Materials
+    Updated: 2026-12-15T00:39:12Z
     Author: Eolas Prints
     Tags: Guides, Personalisation, UV, UV DTF
-  - [UV Printer Running Costs & Margins: Cost Per Print](https://eolasprints.com/blogs/uv-dtf-printing/uv-printer-running-costs-margins): UV Printer Running Costs & Margins: Cost Per Print
-    Updated: 2026-12-07T09:12:21Z
+  - [UV Printer Running Costs & Margins](https://eolasprints.com/blogs/uv-dtf-printing/uv-printer-running-costs-margins): UV Printer Running Costs & Margins
+    Updated: 2026-12-15T00:39:12Z
     Author: Eolas Prints
     Tags: Business, Guides, Personalisation, UV DTF
-  - [eufyMake E1 Tutorial: Setup, First Print & UV DTF](https://eolasprints.com/blogs/uv-dtf-printing/how-to-use-eufymake-e1-uv-printer): eufyMake E1 Tutorial: Setup, First Print & UV DTF
-    Updated: 2026-12-08T06:11:49Z
+  - [eufyMake E1 Tutorial: Setup & First Print](https://eolasprints.com/blogs/uv-dtf-printing/how-to-use-eufymake-e1-uv-printer): eufyMake E1 Tutorial: Setup & First Print
+    Updated: 2026-12-15T00:42:33Z
     Author: Eolas Prints
     Tags: eufyMake, Getting Started, Guides, How-To, UV, UV DTF, UV Printer
   - [eufyMake E1 vs xTool O1 Omni: Which to Buy?](https://eolasprints.com/blogs/uv-dtf-printing/eufymake-e1-vs-xtool-o1-omni): eufyMake E1 vs xTool O1 Omni: Which to Buy?
@@ -2810,77 +2784,105 @@ Explore our comprehensive range of digital fabrication solutions, from high-perf
     Updated: 2026-12-08T08:29:08Z
     Author: Eolas Prints
     Tags: Getting Started, Guides, How-To, UV, UV DTF, UV Printer, xTool
-  - [DTF Printer Guide: T-Shirt Printing & Heat Press Setup](https://eolasprints.com/blogs/uv-dtf-printing/dtf-printer-buying-guide-t-shirt-printing): DTF Printer Guide: T-Shirt Printing & Heat Press Setup
-    Updated: 2026-12-08T05:49:17Z
+  - [DTF Printer Guide: T-Shirt Printing Setup](https://eolasprints.com/blogs/uv-dtf-printing/dtf-printer-buying-guide-t-shirt-printing): DTF Printer Guide: T-Shirt Printing Setup
+    Updated: 2026-12-15T00:42:33Z
     Author: Eolas Prints
     Tags: Buyer's Guide, DTF, DTG, Guides, Heat Press, Personalisation, xTool
-- [News](https://eolasprints.com/blogs/news): 3D printing news from Eolas Prints, a filament manufacturer and equipment reseller in Cantabria, Spain.
-  - [Shining 3D & Revopoint 3D Scanners Now at Eolas Prints](https://eolasprints.com/blogs/news/shining-3d-revopoint-3d-scanners-now-available): Shining 3D & Revopoint 3D Scanners Now at Eolas Prints
-    Updated: 2026-12-10T20:32:00Z
+  - [PooLin EOC03 vs EOC05 vs EOC06 vs EOC07](https://eolasprints.com/blogs/uv-dtf-printing/poolin-eoc03-vs-eoc05-vs-eoc06-vs-eoc07-which-embroidery-machine): PooLin EOC03 vs EOC05 vs EOC06 vs EOC07
+    Updated: 2026-12-16T22:21:45Z
     Author: Eolas Prints
-    Tags: 3D Scanners, News, Revopoint, Shining 3D
-  - [PioCreat Pellet 3D Printers Now at Eolas Prints](https://eolasprints.com/blogs/news/piocreat-pellet-3d-printers-now-available): PioCreat Pellet 3D Printers Now at Eolas Prints
-    Updated: 2026-12-01T22:59:55Z
+    Tags: Buyer's Guide, Comparison, Embroidery, Guides, Personalisation, PooLin
+  - [Embroidery vs DTF vs Screen Printing Guide](https://eolasprints.com/blogs/uv-dtf-printing/custom-apparel-business-embroidery-vs-dtf-vs-screen-printing): Embroidery vs DTF vs Screen Printing Guide
+    Updated: 2026-12-16T22:25:58Z
     Author: Eolas Prints
-    Tags: News, Pellet 3D Printers, Pellets, PioCreat
+    Tags: Business, Buyer's Guide, DTF, Embroidery, Guides, Heat Press, xTool
+  - [PooLin EOC06 Tutorial: Setup to First Stitch](https://eolasprints.com/blogs/uv-dtf-printing/how-to-use-poolin-eoc06-embroidery-machine): PooLin EOC06 Tutorial: Setup to First Stitch
+    Updated: 2026-12-16T22:25:58Z
+    Author: Eolas Prints
+    Tags: Embroidery, Getting Started, Guides, How-To, PooLin
+  - [Embroidery Machine for Beginners: Guide](https://eolasprints.com/blogs/uv-dtf-printing/embroidery-machine-for-beginners-how-to-choose-and-start): Embroidery Machine for Beginners: Guide
+    Updated: 2026-12-16T22:21:48Z
+    Author: Eolas Prints
+    Tags: Buyer's Guide, Embroidery, Guides, PooLin
+  - [Embroidery File Formats: DST, PES Guide](https://eolasprints.com/blogs/uv-dtf-printing/embroidery-file-formats-dst-pes-and-where-to-get-designs): Embroidery File Formats: DST, PES Guide
+    Updated: 2026-12-16T22:25:58Z
+    Author: Eolas Prints
+    Tags: Embroidery, Guides, PooLin
+  - [UV Printer vs Laser Engraver: Which to Buy?](https://eolasprints.com/blogs/uv-dtf-printing/uv-printer-vs-laser-engraver-personalisation-business): UV Printer vs Laser Engraver: Which to Buy?
+    Updated: 2026-12-16T22:25:58Z
+    Author: Eolas Prints
+    Tags: Buyer's Guide, Comparison, eufyMake, Guides, Personalisation, UV Printer, xTool
+  - [Start an Embroidery Business from Home](https://eolasprints.com/blogs/uv-dtf-printing/start-an-embroidery-business-from-home): Start an Embroidery Business from Home
+    Updated: 2026-12-16T22:22:02Z
+    Author: Eolas Prints
+    Tags: Business, Embroidery, Guides, PooLin
+- [News](https://eolasprints.com/blogs/news): 3D printing news from Eolas Prints: new printers, scanners, lasers and filament, plus partner updates. Filament manufacturer and reseller based in Spain.
+  - [New: Shining 3D & Revopoint 3D Scanners](https://eolasprints.com/blogs/news/shining-3d-revopoint-3d-scanners-now-available): New: Shining 3D & Revopoint 3D Scanners
+    Updated: 2026-12-16T22:25:53Z
+    Author: Eolas Prints
+    Tags: News
+  - [New: PioCreat Pellet 3D Printers](https://eolasprints.com/blogs/news/piocreat-pellet-3d-printers-now-available): New: PioCreat Pellet 3D Printers
+    Updated: 2026-12-16T22:25:53Z
+    Author: Eolas Prints
+    Tags: News
 
 ## Store Pages
 
-- [Contact Eolas Prints | 3D Printing & Filament Support](https://eolasprints.com/pages/contact-us): We provide comprehensive support for all inquiries regarding our products and services. Our dedication to customer assistance reflects our high sta...
-  Updated: 2026-06-17T19:13:47Z
-- [3D Printing & PLA Filament in Cantabria, Spain](https://eolasprints.com/pages/company): Eolas Prints, based in Cantabria, Spain, provides professional 3D printing services dedicated to transforming digital concepts into physical realit...
-  Updated: 2026-06-22T10:41:32Z
-- [Find Us — Eolas Prints, Cantabria, Spain](https://eolasprints.com/pages/find-us): Eolas Prints operates its main offices and advanced manufacturing facility from the Cantabria region of Northern Spain. This integrated location se...
-  Updated: 2026-06-17T19:13:47Z
-- [Custom Colour Filament — RAL & Pantone Matched](https://eolasprints.com/pages/colour-on-request): Need a 3D printing filament in an exact colour that no standard range offers? Eolas Prints manufactures custom-colour PLA and other filaments match...
-  Updated: 2026-12-08T07:09:51Z
-- [How PLA & 3D Printer Filament Is Made | Eolas Prints](https://eolasprints.com/pages/making-3d-printer-filament): The creation of premium printer filament is a meticulous manufacturing process, critical for achieving dependable and high-resolution 3D prints. Eo...
-  Updated: 2026-06-17T19:13:47Z
-- [FAQs — Shipping, Filament & Orders | Eolas Prints](https://eolasprints.com/pages/faqs): .ep-faq-page{max-width:1100px;margin:0 auto;font-size:16px;line-height:1.7;color:#1a1a1a;} .ep-faq-page h2{font-size:26px;font-weight:700;margin:38...
-  Updated: 2026-12-01T23:35:14Z
-- [Bulk & Industrial 3D Printer Filament | Made in Spain](https://eolasprints.com/pages/large-3d-printer-filament-spool-for-industries): .ep-industrial{max-width:1100px;margin:0 auto;font-size:16px;line-height:1.7;color:#1a1a1a;} .ep-industrial h2{font-size:26px;font-weight:700;margi...
-  Updated: 2026-12-08T09:38:04Z
-- [Our Team | Eolas Prints](https://eolasprints.com/pages/team): Our team is guided by the combined business and technical leadership of Tanuj Goswami, our CEO and CTO. This integrated approach ensures our strate...
-  Updated: 2026-06-17T19:13:47Z
-- [Customer Reviews — PLA & TPU Filament | Eolas Prints](https://eolasprints.com/pages/reviews): Our customers consistently report high satisfaction, with 95% positive feedback across more than 150 reviews. Users from across Europe, including S...
-  Updated: 2026-06-17T19:13:47Z
-- [3D Printing Materials Catalogue — PLA, PETG, ABS, ASA, TPU](https://eolasprints.com/pages/materials-catalogue): Welcome to the Eolas Prints materials catalogue — a complete guide to our 3D printing filaments and pellets. Our filament is manufactured in-house ...
-  Updated: 2026-12-01T23:30:27Z
-- [Shipping Policy — UPS Express & Worldwide | Eolas Prints](https://eolasprints.com/pages/shipping-policy): When do you ship? We ship Monday to Friday from our warehouse in Cantabria, Spain. In-stock orders placed before the cut-off time ship the same bus...
-  Updated: 2026-12-07T14:09:27Z
-- [ 3D Printing — Anatomical Models & Orthotics](https://eolasprints.com/pages/3d-printing-in-): Eolas Prints works with hospitals, clinics, orthopaedic and podiatry practices, universities and -device developers to produce anatomical mo...
-  Updated: 2026-12-08T07:13:09Z
-- [Architectural 3D Printing: Scale Models from BIM & CAD](https://eolasprints.com/pages/architectural-3d-printing): Eolas Prints turns architectural designs into precise, presentation-ready physical scale models. We work with architects, property developers and p...
-  Updated: 2026-12-08T06:18:53Z
-- [Get Started with 3D Printing & PLA Filament | Eolas Prints](https://eolasprints.com/pages/get-started-with-3d-printing): Get started with 3D printingGetting started with 3D printing, a key technology in additive manufacturing, is an exciting venture. This innovative p...
-  Updated: 2026-12-01T23:28:43Z
-- [3D Models — STL & G-code Files | Eolas Prints](https://eolasprints.com/pages/3d-models): 3D ModelsDiscover a collection of high quality 3D models designed for enthusiasts and professionals. The collection features unique items like the ...
-  Updated: 2026-12-01T23:10:51Z
-- [3D Printing Service — Prototypes & Custom Parts](https://eolasprints.com/pages/3d-printing-service): Eolas Prints is a professional 3D printing service based in Cantabria, Spain. We turn your CAD files into accurate, ready-to-use parts — from one-o...
-  Updated: 2026-12-08T09:40:23Z
-- [Your Privacy Choices | Eolas Prints](https://eolasprints.com/pages/data-sharing-opt-out): As described in our Privacy Policy, we collect personal information from your interactions with us and our website, including through cookies and s...
-  Updated: 2026-06-17T19:14:05Z
-- [Filament Spool Dimensions: Size Chart 1–20 kg](https://eolasprints.com/pages/size-guide-3d-printer-filament-spool): Our spools are compatible with all major 3D printer brands including Prusa, Bambu Lab (AMS & AMS Lite), Flashforge, and more. The standardised axle...
-  Updated: 2026-12-08T04:50:02Z
-- [Print Profiles for Eolas Prints Filaments | Eolas Prints](https://eolasprints.com/pages/print-profiles-for-eolas-prints-filaments): Achieve superior 3D printing results with our custom print profiles, expertly calibrated for Eolas Prints filaments. These profiles are meticulousl...
-  Updated: 2026-12-01T23:10:51Z
-- [Free Expert Consultation for Printing Projects](https://eolasprints.com/pages/free-consultation): Eolas Prints provides a complimentary, no-obligation consultation to deliver expert guidance for digital manufacturing projects. This service is de...
-  Updated: 2026-01-03T09:08:07Z
-- [Compare 3D Printers — Bambu Lab, Prusa & Flashforge](https://eolasprints.com/pages/compare-3d-printers): Choosing a 3D printer? This guide compares every 3D printer we supply — from Bambu Lab, Prusa, Flashforge and Snapmaker — side by side, so you can ...
-  Updated: 2026-12-08T05:46:20Z
-- [3D Printing Training & Support Contracts | Eolas Prints](https://eolasprints.com/pages/3d-printing-training-and-support): .ep-ts{max-width:1100px;margin:0 auto;font-size:16px;line-height:1.7;color:#1a1a1a;} .ep-ts h2{font-size:26px;font-weight:700;margin:38px 0 14px;} ...
-  Updated: 2026-12-08T08:26:09Z
-- [International Delivery & Import Duties (DAP) | Eolas Prints](https://eolasprints.com/pages/international-delivery): .ep-intl{font-family:Raleway,system-ui,sans-serif;color:#2F3437;line-height:1.7;max-width:860px;margin:0 auto;font-size:16px;} .ep-intl h2{color:#3...
-  Updated: 2026-12-08T05:41:44Z
-- [Buy 3D Printers & Lasers in the UAE & Gulf](https://eolasprints.com/pages/buy-3d-printers-lasers-uae-saudi-arabia-gulf): .ep-intl{font-family:Raleway,system-ui,sans-serif;color:#2F3437;line-height:1.7;max-width:860px;margin:0 auto;font-size:16px;} .ep-intl h2{color:#3...
-  Updated: 2026-12-08T05:41:54Z
-- [Buy 3D Printers & Lasers in Latin America](https://eolasprints.com/pages/buy-3d-printers-lasers-mexico-chile-colombia-latin-america): .ep-intl{font-family:Raleway,system-ui,sans-serif;color:#2F3437;line-height:1.7;max-width:860px;margin:0 auto;font-size:16px;} .ep-intl h2{color:#3...
-  Updated: 2026-12-08T05:42:09Z
+- [Contact & Support: Filament, 3D Printers](https://eolasprints.com/pages/contact-us): We provide comprehensive support for all inquiries regarding our products and services. Our dedication to customer assistance reflects our high sta...
+  Updated: 2026-12-15T00:28:05Z
+- [3D Printing & PLA Filament, Cantabria](https://eolasprints.com/pages/company): Eolas Prints, based in Cantabria, Spain, provides professional 3D printing services dedicated to transforming digital concepts into physical realit...
+  Updated: 2026-12-15T00:38:15Z
+- [Find Us: Cantabria, Spain](https://eolasprints.com/pages/find-us): Eolas Prints operates its main offices and advanced manufacturing facility from the Cantabria region of Northern Spain. This integrated location se...
+  Updated: 2026-12-15T00:28:05Z
+- [Custom Colour Filament, RAL & Pantone](https://eolasprints.com/pages/colour-on-request): Need a 3D printing filament in an exact colour that no standard range offers? Eolas Prints manufactures custom-colour PLA and other filaments match...
+  Updated: 2026-12-15T00:40:34Z
+- [How PLA & 3D Printer Filament Is Made](https://eolasprints.com/pages/making-3d-printer-filament): The creation of premium printer filament is a meticulous manufacturing process, critical for achieving dependable and high-resolution 3D prints. Eo...
+  Updated: 2026-12-15T00:28:05Z
+- [FAQs: Shipping, Filament & Orders](https://eolasprints.com/pages/faqs): .ep-faq-page{max-width:1100px;margin:0 auto;font-size:16px;line-height:1.7;color:#1a1a1a;} .ep-faq-page h2{font-size:26px;font-weight:700;margin:38...
+  Updated: 2026-12-15T00:38:25Z
+- [Bulk & Industrial 3D Printer Filament](https://eolasprints.com/pages/large-3d-printer-filament-spool-for-industries): .ep-industrial{max-width:1100px;margin:0 auto;font-size:16px;line-height:1.7;color:#1a1a1a;} .ep-industrial h2{font-size:26px;font-weight:700;margi...
+  Updated: 2026-12-15T00:38:15Z
+- [Our Team](https://eolasprints.com/pages/team): Our team is guided by the combined business and technical leadership of Tanuj Goswami, our CEO and CTO. This integrated approach ensures our strate...
+  Updated: 2026-12-15T00:28:05Z
+- [Customer Reviews: PLA & TPU Filament](https://eolasprints.com/pages/reviews): Our customers consistently report high satisfaction, with 95% positive feedback across more than 150 reviews. Users from across Europe, including S...
+  Updated: 2026-12-15T00:28:05Z
+- [3D Printing Materials Catalogue](https://eolasprints.com/pages/materials-catalogue): Welcome to the Eolas Prints materials catalogue — a complete guide to our 3D printing filaments and pellets. Our filament is manufactured in-house ...
+  Updated: 2026-12-15T00:38:26Z
+- [Shipping Policy: UPS Express & Worldwide](https://eolasprints.com/pages/shipping-policy): When do you ship? We ship Monday to Friday from our warehouse in Cantabria, Spain. In-stock orders placed before the cut-off time ship the same bus...
+  Updated: 2026-12-15T00:28:05Z
+- [ 3D Printing & Anatomical Models](https://eolasprints.com/pages/3d-printing-in-): Eolas Prints works with hospitals, clinics, orthopaedic and podiatry practices, universities and -device developers to produce anatomical mo...
+  Updated: 2026-12-15T00:38:15Z
+- [Architectural 3D Printing & Scale Models](https://eolasprints.com/pages/architectural-3d-printing): Eolas Prints turns architectural designs into precise, presentation-ready physical scale models. We work with architects, property developers and p...
+  Updated: 2026-12-15T00:38:15Z
+- [Get Started with 3D Printing & PLA](https://eolasprints.com/pages/get-started-with-3d-printing): Get started with 3D printingGetting started with 3D printing, a key technology in additive manufacturing, is an exciting venture. This innovative p...
+  Updated: 2026-12-15T00:28:28Z
+- [3D Models: STL & G-code Files](https://eolasprints.com/pages/3d-models): 3D ModelsDiscover a collection of high quality 3D models designed for enthusiasts and professionals. The collection features unique items like the ...
+  Updated: 2026-12-15T00:28:28Z
+- [3D Printing Service: Prototypes & Parts](https://eolasprints.com/pages/3d-printing-service): Eolas Prints is a professional 3D printing service based in Cantabria, Spain. We turn your CAD files into accurate, ready-to-use parts — from one-o...
+  Updated: 2026-12-15T00:38:15Z
+- [Your Privacy Choices](https://eolasprints.com/pages/data-sharing-opt-out): As described in our Privacy Policy, we collect personal information from your interactions with us and our website, including through cookies and s...
+  Updated: 2026-12-15T00:28:28Z
+- [Filament Spool Size Guide, 1–20 kg](https://eolasprints.com/pages/size-guide-3d-printer-filament-spool): Our spools are compatible with all major 3D printer brands including Prusa, Bambu Lab and Flashforge. Our 1 kg spools fit the Bambu Lab AMS and AMS...
+  Updated: 2026-12-16T12:17:35Z
+- [Print Profiles for Our Filaments](https://eolasprints.com/pages/print-profiles-for-eolas-prints-filaments): Achieve superior 3D printing results with our custom print profiles, expertly calibrated for Eolas Prints filaments. These profiles are meticulousl...
+  Updated: 2026-12-15T00:28:28Z
+- [Free 3D Printing Consultation](https://eolasprints.com/pages/free-consultation): Eolas Prints provides a complimentary, no-obligation consultation to deliver expert guidance for digital manufacturing projects. This service is de...
+  Updated: 2026-12-15T00:38:15Z
+- [Compare 3D Printers: Bambu Lab, Prusa](https://eolasprints.com/pages/compare-3d-printers): Choosing a 3D printer? This guide compares every 3D printer we supply — from Bambu Lab, Prusa, Flashforge and Snapmaker — side by side, so you can ...
+  Updated: 2026-12-19T15:19:50Z
+- [3D Printing Training & Support](https://eolasprints.com/pages/3d-printing-training-and-support): .ep-ts{max-width:1100px;margin:0 auto;font-size:16px;line-height:1.7;color:#1a1a1a;} .ep-ts h2{font-size:26px;font-weight:700;margin:38px 0 14px;} ...
+  Updated: 2026-12-15T00:28:28Z
+- [International Delivery & Import Duties (DAP)](https://eolasprints.com/pages/international-delivery): .ep-intl{font-family:Raleway,system-ui,sans-serif;color:#2F3437;line-height:1.7;max-width:860px;margin:0 auto;font-size:16px;} .ep-intl h2{color:#3...
+  Updated: 2026-12-15T00:28:28Z
+- [3D Printers & Lasers in the UAE & Gulf](https://eolasprints.com/pages/buy-3d-printers-lasers-uae-saudi-arabia-gulf): .ep-intl{font-family:Raleway,system-ui,sans-serif;color:#2F3437;line-height:1.7;max-width:860px;margin:0 auto;font-size:16px;} .ep-intl h2{color:#3...
+  Updated: 2026-12-19T15:20:14Z
+- [3D Printers & Lasers in Latin America](https://eolasprints.com/pages/buy-3d-printers-lasers-mexico-chile-colombia-latin-america): .ep-intl{font-family:Raleway,system-ui,sans-serif;color:#2F3437;line-height:1.7;max-width:860px;margin:0 auto;font-size:16px;} .ep-intl h2{color:#3...
+  Updated: 2026-12-19T15:35:58Z
 
 ## Policies
 
 - [Privacy Policy](https://eolasprints.com/policies/privacy-policy)
-  Updated: 2026-12-08T19:12:27Z
+  Updated: 2026-12-15T16:11:27Z
 - [Shipping Policy](https://eolasprints.com/policies/shipping-policy)
   Updated: 2026-05-04T13:17:48Z
 - [Refund Policy](https://eolasprints.com/policies/refund-policy)
