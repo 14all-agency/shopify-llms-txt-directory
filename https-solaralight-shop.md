@@ -6,12 +6,12 @@
 - Timezone: America/Los_Angeles
 - Created At: 2026-08-28T09:17:14Z
 - Contact Email: aztekbhn@gmail.com
-- Updated At: 2026-12-12T01:39:10.377Z
+- Updated At: 2026-12-20T01:07:53.938Z
 
 ## Products
 
 - [Solara™ 3D Dragon Night Light – Fire Breathing LED Desk Ambient Lamp](https://solaralight.shop/products/dragon-lamp): Illuminate your sanctuary with the Solara™ 3D Dragon Night Light. Featuring realistic glowing flame effects, eco-friendly PLA design, and soothing USB-powered ambient glow.
-  Updated: 2026-10-08T08:07:18Z
+  Updated: 2026-12-17T11:58:47Z
   Vendor: Solara™
   Product Type: Ambient Night Light
   Availability: Available
@@ -25,7 +25,7 @@
     Image: https://cdn.shopify.com/s/files/1/1035/1309/6486/files/exec-d1600618-d6ba-42c3-a63e-005f5482baf5.png?v=1791180182
     Price: $59.99 USD
 - [Solara™ Dune Sand Art Lamp – Moving Sandscape Light & 15W Charger](https://solaralight.shop/products/dune-lamp): Relax with the Solara™ Dune Sand Art Lamp. Combines dynamic moving 3D sandscapes, dual-tone touch LED night light, and fast 15W wireless phone charging base.
-  Updated: 2026-10-08T08:07:19Z
+  Updated: 2026-12-17T11:58:47Z
   Vendor: Solara™
   Product Type: Sand Art Lamp
   Availability: Available
@@ -55,7 +55,7 @@
     Image: https://cdn.shopify.com/s/files/1/1035/1309/6486/files/8c835e99-36b0-4725-ba51-c275e4982404.webp?v=1791180183
     Price: $139.99 USD
 - [Solara™ Hypercube Infinity Night Light – Geometric LED Ambient Lamp](https://solaralight.shop/products/infinity-cube): Step into infinite dimensions with the Solara™ Hypercube Infinity Night Light. Dichroic acrylic glass creates endless geometric optical reflections for modern spaces.
-  Updated: 2026-10-08T08:07:19Z
+  Updated: 2026-12-17T11:58:48Z
   Vendor: Solara™
   Product Type: Ambient Art Lamp
   Availability: Available
@@ -109,7 +109,7 @@
     Image: https://cdn.shopify.com/s/files/1/1035/1309/6486/files/CleanShot_2026-06-18_at_23.33.59_2x_cbd9d3ce-74d1-45fc-9353-4b0f4cb570d9.png?v=1791180187
     Price: $154.99 USD
 - [Solara™ Lumea Cordless Touch Table Lamp – Rechargeable LED Light](https://solaralight.shop/products/lumea-lamp): Discover cordless elegance with the Solara™ Lumea Touch Table Lamp. Stepless dimmable warm LED glow, long-lasting battery, and waterproof metal construction.
-  Updated: 2026-10-08T08:07:19Z
+  Updated: 2026-12-17T11:58:48Z
   Vendor: Solara™
   Product Type: Cordless Table Lamp
   Availability: Available
@@ -131,7 +131,7 @@
     Image: https://cdn.shopify.com/s/files/1/1035/1309/6486/files/CleanShot2026-05-04at15.46.22_2x_9b2a29e5-d585-4241-a1c6-14925be21c34.png?v=1791180188
     Price: $179.99 USD
 - [Solara™ Lumi Flat Page Book Light – Glare-Free LED Night Lamp](https://solaralight.shop/products/lumi-page-reader): Read anywhere without disturbing your partner with the Solara™ Lumi Flat Page Light. Ultra-thin transparent optical panel projects light strictly onto your page.
-  Updated: 2026-10-08T08:07:19Z
+  Updated: 2026-12-17T11:58:48Z
   Vendor: Solara™
   Product Type: LED Book Light
   Availability: Available
@@ -149,21 +149,21 @@
     Image: https://cdn.shopify.com/s/files/1/1035/1309/6486/files/CleanShot2026-06-11at23.40.33_2x_f77e09b8-1b7a-4346-ad40-10b6f53be8cd.png?v=1791180191
     Price: $99.99 USD
 - [Solara™ Galaxy Nebula Star Projector – 120° Ceiling Ambient Light](https://solaralight.shop/products/nebula-projector): Transform any room into an awe-inspiring cosmos with the Solara™ Galaxy Nebula Projector. Ultra-wide 120° lens, ultra-quiet motor, and multi-color celestial clouds.
-  Updated: 2026-10-08T08:07:19Z
+  Updated: 2026-12-17T11:58:49Z
   Vendor: Solara™
   Product Type: Galaxy Projector
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1035/1309/6486/files/ChatGPTImage24deabr.de2026_19_36_19.png?v=1791180192
   Price: $39.99 USD
 - [Solara™ Solea Sunset Aura Lamp – Aesthetic Warm Ambient Projection](https://solaralight.shop/products/solea-lamp): Capture eternal golden hour with the Solara™ Solea Sunset Aura Lamp. High-clarity optical crystal lens projects rich, romantic sunset gradients across any wall.
-  Updated: 2026-10-08T08:07:19Z
+  Updated: 2026-12-17T11:58:49Z
   Vendor: Solara™
   Product Type: Sunset Aura Lamp
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1035/1309/6486/files/ChatGPTImage6demai.de2026_13_35_27.png?v=1791180195
   Price: $39.99 USD
 - [Solara™ Lunara Magnetic Levitation Moon Lamp – Floating Luxury Light](https://solaralight.shop/products/lunara-lamp): Defy gravity with the Solara™ Lunara Magnetic Levitation Moon Lamp. Suspended in mid-air, it spins silently while radiating 3D textured lunar moonlight.
-  Updated: 2026-10-08T08:07:19Z
+  Updated: 2026-12-17T11:58:49Z
   Vendor: Solara™
   Product Type: Magnetic Levitation Lamp
   Availability: Available
@@ -184,13 +184,13 @@
 ## Collections
 
 - [Home page](https://solaralight.shop/collections/frontpage)
-  Updated: 2026-10-08T08:07:18Z
+  Updated: 2026-12-16T22:08:07Z
   Total Products: 1
 - [All](https://solaralight.shop/collections/all)
-  Updated: 2026-10-08T08:07:18Z
+  Updated: 2026-12-16T22:08:07Z
   Total Products: 8
 - [Best Seller](https://solaralight.shop/collections/best-seller)
-  Updated: 2026-10-08T08:07:19Z
+  Updated: 2026-12-16T22:08:07Z
   Total Products: 4
 
 ## Blogs
@@ -280,6 +280,15 @@
   - [Elevate Your Bedroom's Ambiance with Solara™ 3D Dragon Night Light: A Journey Through Modern Desk Setup Aesthetics and Unique Home Decor Gifts Featuring Galaxy Star Projector and More](https://solaralight.shop/blogs/news/elevate-your-bedrooms-ambiance-with-solara™-3d-dragon-night-light-a-journey-through-modern-desk-setup-aesthetics-and-unique-home-decor-gifts-featuring-galaxy-star-projector-and-more): Elevate Your Bedroom's Ambiance with Solara™ 3D Dragon Night Light: A Journey Through Modern Desk Setup Aesthetics and Unique Home Decor Gifts Featuring Galaxy Star Projector and More
     Updated: 2026-12-09T11:02:57Z
     Author: Solara™
+  - [SolarGlow: Transforming Bedtime with the Solara™ Lumea Cordless Table Lamp and Inspiring Ambient Lighting for Aesthetic Room Decor](https://solaralight.shop/blogs/news/solarglow-transforming-bedtime-with-the-solara™-lumea-cordless-table-lamp-and-inspiring-ambient-lighting-for-aesthetic-room-decor): SolarGlow: Transforming Bedtime with the Solara™ Lumea Cordless Table Lamp and Inspiring Ambient Lighting for Aesthetic Room Decor
+    Updated: 2026-12-14T11:02:22Z
+    Author: Solara™
+  - [10 Ways Solara™ Galaxy Nebula Star Projector Transforms Ambient Bedroom Lighting and Aesthetic Room Decor](https://solaralight.shop/blogs/news/10-ways-solara™-galaxy-nebula-star-projector-transforms-ambient-bedroom-lighting-and-aesthetic-room-decor): 10 Ways Solara™ Galaxy Nebula Star Projector Transforms Ambient Bedroom Lighting and Aesthetic Room Decor
+    Updated: 2026-12-15T11:01:27Z
+    Author: Solara™
+  - [Brighten Up Your Room with Solara™ Galaxy Nebula Star Projector: A Guide to Aesthetic Room Decor and Relaxing Bedroom Lights Using Unique Home Decor Gifts and Ambient Mood Lighting](https://solaralight.shop/blogs/news/brighten-up-your-room-with-solara™-galaxy-nebula-star-projector-a-guide-to-aesthetic-room-decor-and-relaxing-bedroom-lights-using-unique-home-decor-gifts-and-ambient-mood-lighting): Brighten Up Your Room with Solara™ Galaxy Nebula Star Projector: A Guide to Aesthetic Room Decor and Relaxing Bedroom Lights Using Unique Home Decor Gifts and Ambient Mood Lighting
+    Updated: 2026-12-16T11:03:31Z
+    Author: Solara™
 
 ## Store Pages
 
@@ -293,7 +302,7 @@
 ## Policies
 
 - [Privacy Policy](https://solaralight.shop/policies/privacy-policy)
-  Updated: 2026-12-09T20:26:08Z
+  Updated: 2026-12-14T15:22:43Z
 - [Shipping Policy](https://solaralight.shop/policies/shipping-policy)
   Updated: 2026-11-12T17:34:35Z
 - [Refund Policy](https://solaralight.shop/policies/refund-policy)
