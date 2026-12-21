@@ -6,17 +6,10 @@
 - Timezone: Australia/Adelaide
 - Created At: 2024-12-26T06:33:10Z
 - Contact Email: cerberuscoins@proton.me
-- Updated At: 2026-12-13T00:25:52.275Z
+- Updated At: 2026-12-21T00:26:07.208Z
 
 ## Products
 
-- [Ancient Seleucid coin of Seleukos I - Winged Medusa and Bull - countermarked](https://www.cerberuscoins.com/products/2469): Seleukos I- flan crack from antiquityObverse: Winged head of Medusa rightReverse: Bull butting right - countermarked
-  Updated: 2026-08-28T19:39:49Z
-  Vendor: Cerberus Coins
-  Product Type: Greek Coins
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0693/2319/4547/files/Wd6s99iXCn2k7YqGoES5RC4kEmH3z8.jpg?v=1787551679
-  Price: $55.00 USD
 - [Ancient Roman coin of the Emperor Nero - Antioch](https://www.cerberuscoins.com/products/2467): NeroObverse: CAESAR.... Laureate head right Reverse: Large SC within laurel wreath.
   Updated: 2026-08-28T19:39:49Z
   Vendor: Cerberus Coins
@@ -241,13 +234,6 @@
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0693/2319/4547/files/5xCJEx8mp2WZYyL7sQ3KGwo6oy9HKN.jpg?v=1787553257
   Price: $155.00 USD
-- [Roman coin of Septimius Severus AR silver denarius - RESTITVTOR VRBIS](https://www.cerberuscoins.com/products/2394): Septimius Severus Size: 18mm Weight: 3.08 grams Obverse: SEVERVS PIVS AVG laureate head right. Reverse: RESTITVTOR VRBIS Roma seated left on shield holding palladium and spear
-  Updated: 2026-08-28T19:40:06Z
-  Vendor: Cerberus Coins
-  Product Type: Roman Imperial Coins
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0693/2319/4547/files/gPC6Q7GqcE2B3XKzJy9mxrS55L8e4B.jpg?v=1787553311
-  Price: $110.00 USD
 - [Roman coin of Elagabalus - AR silver denarius - FORTVNAE REDVCI](https://www.cerberuscoins.com/products/2392): Elagabalus Size: 19mm Weight: 3.00 grams Obverse: IMP ANTONINVS AVG - Laureate and draped bust right. Reverse: FORTVNAE REDVCI - Fortuna standing left holding rudder and cornucopiae.
   Updated: 2026-08-28T19:40:07Z
   Vendor: Cerberus Coins
@@ -2440,12 +2426,12 @@
   Image: https://cdn.shopify.com/s/files/1/0693/2319/4547/files/6p4PW2qbPcH8A9zt7CQgGXm34oEJi5.jpg?v=1787565542
   Price: $30.00 USD
 - [Roman coin of Antoninus Pius, Philadelphia, Arabia AE19](https://www.cerberuscoins.com/products/402): Antoninus Pius Philadelphia ArabiaSize: 19mm Weight: 4.3 gramsObverse: AYT KAICAP ANTWNEINOC CEB laureate draped bust rightReverse: TYXH FILADELFEAS Tyche standing right holding sceptre and cornucopiae resting left foot on uncertain object. SNG ANS 1388 cf BMC 7-8.
-  Updated: 2026-08-28T20:38:49Z
+  Updated: 2026-12-13T22:47:56Z
   Vendor: Cerberus Coins
   Product Type: Roman Imperial Coins
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0693/2319/4547/files/Yt5owqA86Lf4o9iM3JdTm7tPFC2xpP.jpg?v=1787565567
-  Price: $195.00 USD
+  Price: $45.00 USD
 - [Elagabalus - Philadelphia, Arabia-Petraea AE16](https://www.cerberuscoins.com/products/394): ElagabalusSize: 16mm Weight: 3.1 gramsObverse: AVK E CAR ANTWNINOC laureate head rightReverse: FILKO ICVP veiled and draped bust of Astaria right four-pointed star above head. SNG ANS 1399-1401 BMC Arabia 21.
   Updated: 2026-08-28T20:38:50Z
   Vendor: Cerberus Coins
@@ -2502,70 +2488,7 @@
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0693/2319/4547/files/2Hc3Ns5x9rHWpxX8A4mRZc3drfK6w7_65dde6d1-649b-4620-9ec3-e39a38b31238.jpg?v=1787565820
   Price: $34.99 USD
-- [Seleucid Kingdom Antiochus VIII Grypos 121-96 BC](https://www.cerberuscoins.com/products/336): Antiochus VIIISize: 18mm Weight: 5.1 gramsObverse: Diademed head of Antiochus rightReverse: BAΣІΛEΩΣ ANTIOXOY EΠIΦANOYΣ Eagle standing left on thunderbolt
-  Updated: 2026-08-28T20:38:52Z
-  Vendor: Cerberus Coins
-  Product Type: Greek Coins
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0693/2319/4547/files/Arr86Zens3WyDHo9b87Y5Pm4aY2R5p.jpg?v=1787565848
-  Price: $29.00 USD
-- [Seleucid Kingdom Seleucis IV 187-175 BC - Apollo](https://www.cerberuscoins.com/products/379): Seleucis IV Size: 23mm Weight: 9.5 gramsObverse: Archiastic head Apollo rightReverse: Apollo leaning on Tripod
-  Updated: 2026-08-28T20:38:52Z
-  Vendor: Cerberus Coins
-  Product Type: Greek Coins
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0693/2319/4547/files/7LjpSb26G3kXMw5az2EsYM4dAtT9nK.jpg?v=1787565876
-  Price: $34.99 USD
-- [Seleucid Kingdom Antiochus VII - Eros and Isis](https://www.cerberuscoins.com/products/358): Antiochus VIISize: 19mm Weight: 5.5 gramsObverse: Winged bust of Eros rightReverse: Head-dress of Isis
-  Updated: 2026-08-28T20:38:52Z
-  Vendor: Cerberus Coins
-  Product Type: Greek Coins
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0693/2319/4547/files/Ry9FgYP29C6zDoj34oLaSp8BiM65H7.jpg?v=1787565902
-  Price: $25.00 USD
-- [Anicnet Seleucid Kingdom coin of Demetrius I 162-150 BC](https://www.cerberuscoins.com/products/328): Demetrius ISize: 15mm Weight: 3.8gramsObverse: bridled horse head leftReverse: BASILEWS DHMHTRIOU Elephant head right
-  Updated: 2026-08-28T20:38:53Z
-  Vendor: Cerberus Coins
-  Product Type: Greek Coins
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0693/2319/4547/files/3zrWbNk6J84oiFd4Me9Xd7An2PbyTx.jpg?v=1787565959
-  Price: $39.00 USD
-- [Probus Antoninianus - RESTITVT ORBIS - Antioch Mint](https://www.cerberuscoins.com/products/247): ProbusSize: 21mm Weight: 3.7 gramsObverse: IMP C MAVR PROBVS PF AVG Radiate draped and cuirassed bust rightReverse: RESTITVT ORBIS Emperor standing left holding globe and scepter receiving wreath from Orbis Terrarum standing left. H in field
-  Updated: 2026-08-28T20:38:53Z
-  Vendor: Cerberus Coins
-  Product Type: Roman Imperial Coins
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0693/2319/4547/files/2Nnow5XPJG3e9mjZHW7bRxd8eK4o6c.jpg?v=1787565986
-  Price: $39.00 USD
-- [Victorinus 268-270AD antoninianus -  PAX AVG](https://www.cerberuscoins.com/products/227): VictorinusSize: 19mm Weight: 2.5 gramsObverse: IMP C VICTORINVS P F AVG Radiate and cuirassed bust right.Reverse: PAX AVG -V * in field Pax standing left holding branch and sceptre branch in right lower field
-  Updated: 2026-08-28T20:38:54Z
-  Vendor: Cerberus Coins
-  Product Type: Roman Imperial Coins
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0693/2319/4547/files/Pf2z9dtB9cF48Mrke5rA7Hqbn3N76C.jpg?v=1787566042
-  Price: $34.00 USD
-- [Tetricus I Antoninianus - LAETITIA AVG N](https://www.cerberuscoins.com/products/213): Tetricus I Size: 18mm Weight: 2.4 gramsObverse: IMP TETRICVS AVG radiate cuirassed bust rightReverse: LAETITIA AVG N Laetitia standing left holding wreath and baton
-  Updated: 2026-08-28T20:38:54Z
-  Vendor: Cerberus Coins
-  Product Type: Roman Imperial Coins
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0693/2319/4547/files/Kyw3Fq2TaXC4Yj8nk6zJctC59FpoMx.jpg?v=1787566070
-  Price: $16.99 USD
-- [Romano Gallic Emperor Victorinus 268-270AD - INVICTVS](https://www.cerberuscoins.com/products/226): VictorinusSize: 20mm Weight: 2.1 gramsObverse: IMP C VICTORINVS P F AVG Radiate and cuirassed bust right.Reverse: INVICTVS Sol advancing left hand raised holding whip
-  Updated: 2026-08-28T20:38:55Z
-  Vendor: Cerberus Coins
-  Product Type: Roman Imperial Coins
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0693/2319/4547/files/6mEZfJc28yADnZB79GtQir3A4cWzq5.jpg?v=1787566097
-  Price: $41.00 USD
-- [Probus Antoninianus - CLEMENTIA TEMP - Tripolis Mint](https://www.cerberuscoins.com/products/246): ProbusSize: 21mm Weight: 4.0 gramsObverse: IMP C M AVR PROBVS P F AVG radiate draped bust rightReverse: CLEMENTIA TEMP emperor standing right holding sceptre receiving globe from Jupiter wreath above XXI in ex
-  Updated: 2026-08-28T20:38:55Z
-  Vendor: Cerberus Coins
-  Product Type: Roman Imperial Coins
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0693/2319/4547/files/3jKPfZw7C4Hf9imWH6Sc5oYwx2bG8z.jpg?v=1787566155
-  Price: $39.00 USD
-[List Continued](https://www.cerberuscoins.com/a/llms-agent/llms.txt?shop=c1iuxf-2w.myshopify.com&type=PRODUCTS&cursor=eyJsYXN0X2lkIjo4MTQxODE5OTA0MTc5LCJsYXN0X3ZhbHVlIjoiODE0MTgxOTkwNDE3OSJ9)
+[List Continued](https://www.cerberuscoins.com/a/llms-agent/llms.txt?shop=c1iuxf-2w.myshopify.com&type=PRODUCTS&cursor=eyJsYXN0X2lkIjo4MTQxODE5MTE3NzQ3LCJsYXN0X3ZhbHVlIjoiODE0MTgxOTExNzc0NyJ9)
 
 ## Collections
 
@@ -2573,17 +2496,17 @@
   Updated: 2026-04-20T18:34:22Z
   Total Products: 0
 - [Other items from this store](https://www.cerberuscoins.com/collections/best--products)
-  Updated: 2026-12-12T22:33:19Z
-  Total Products: 3674
+  Updated: 2026-12-19T23:20:33Z
+  Total Products: 3718
 - [Newest Products](https://www.cerberuscoins.com/collections/newest-products): Cerberus Coins, Cerberuscoins, Vcoins, Newest, Latest, New Stock, Ancient, Coins, Roman, Greek, Persian, Byzantine, Islamic, Silver, gold, bronze
-  Updated: 2026-12-12T22:33:19Z
-  Total Products: 3674
+  Updated: 2026-12-19T23:20:33Z
+  Total Products: 3718
 - [Augustus](https://www.cerberuscoins.com/collections/augustus): Explore coins of Augustus at Cerberus Coins, including ancient Roman provincial issues. Discover portraits and designs from the era of Rome's first emperor.
-  Updated: 2026-12-11T09:09:16Z
+  Updated: 2026-12-18T12:18:40Z
   Total Products: 99
 - [Featured Ancient Coins & Antiquities](https://www.cerberuscoins.com/collections/featured-products): A selection of our finest Ancient Roman, Greek, Byzantine, Archaemenid and Celtic coins available for .
-  Updated: 2026-12-12T09:32:54Z
-  Total Products: 88
+  Updated: 2026-12-19T12:18:58Z
+  Total Products: 94
 - [Tiberius](https://www.cerberuscoins.com/collections/tiberius)
   Updated: 2026-11-30T12:22:53Z
   Total Products: 46
@@ -2594,14 +2517,14 @@
   Updated: 2026-11-27T12:18:48Z
   Total Products: 45
 - [Gallienus](https://www.cerberuscoins.com/collections/gallienus)
-  Updated: 2026-12-09T12:19:35Z
-  Total Products: 78
+  Updated: 2026-12-17T04:38:35Z
+  Total Products: 79
 - [Salonina](https://www.cerberuscoins.com/collections/salonina)
   Updated: 2026-10-10T02:41:45Z
   Total Products: 15
 - [Aurelian](https://www.cerberuscoins.com/collections/aurelian)
-  Updated: 2026-12-11T04:03:35Z
-  Total Products: 23
+  Updated: 2026-12-18T04:20:13Z
+  Total Products: 26
 - [Vabalathus](https://www.cerberuscoins.com/collections/vabalathus)
   Updated: 2026-09-28T11:18:54Z
   Total Products: 1
@@ -2615,8 +2538,8 @@
   Updated: 2026-10-23T04:53:10Z
   Total Products: 12
 - [Postumus](https://www.cerberuscoins.com/collections/postumus)
-  Updated: 2026-08-29T16:05:54Z
-  Total Products: 13
+  Updated: 2026-12-17T04:45:03Z
+  Total Products: 14
 - [Victorinus](https://www.cerberuscoins.com/collections/victorinus)
   Updated: 2026-08-29T16:06:08Z
   Total Products: 30
@@ -2645,14 +2568,14 @@
   Updated: 2026-10-03T01:09:37Z
   Total Products: 15
 - [Maximian](https://www.cerberuscoins.com/collections/maximian)
-  Updated: 2026-11-30T18:58:37Z
+  Updated: 2026-12-13T12:18:55Z
   Total Products: 31
 - [Diocletian](https://www.cerberuscoins.com/collections/diocletian)
-  Updated: 2026-12-09T12:19:35Z
+  Updated: 2026-12-17T12:15:08Z
   Total Products: 35
 - [Constantine I](https://www.cerberuscoins.com/collections/constantine-i)
-  Updated: 2026-12-11T05:50:47Z
-  Total Products: 339
+  Updated: 2026-12-18T12:18:40Z
+  Total Products: 342
 - [Helena](https://www.cerberuscoins.com/collections/helena)
   Updated: 2026-11-04T12:15:13Z
   Total Products: 8
@@ -2660,17 +2583,17 @@
   Updated: 2026-08-29T16:06:13Z
   Total Products: 21
 - [Constantine II](https://www.cerberuscoins.com/collections/constantine-ii)
-  Updated: 2026-11-24T12:19:35Z
-  Total Products: 140
+  Updated: 2026-12-18T12:18:40Z
+  Total Products: 143
 - [Constantius II](https://www.cerberuscoins.com/collections/constantius-ii)
-  Updated: 2026-12-11T12:22:59Z
-  Total Products: 176
+  Updated: 2026-12-18T12:18:40Z
+  Total Products: 177
 - [Constans](https://www.cerberuscoins.com/collections/constans)
-  Updated: 2026-11-29T08:49:37Z
-  Total Products: 105
+  Updated: 2026-12-18T12:18:40Z
+  Total Products: 106
 - [Constantius Gallus](https://www.cerberuscoins.com/collections/constantius-gallus)
-  Updated: 2026-08-29T16:06:06Z
-  Total Products: 5
+  Updated: 2026-12-14T10:16:50Z
+  Total Products: 6
 - [Decentius](https://www.cerberuscoins.com/collections/decentius)
   Updated: 2026-06-21T21:12:32Z
   Total Products: 2
@@ -2702,7 +2625,7 @@
   Updated: 2026-08-29T16:06:13Z
   Total Products: 26
 - [Arcadius](https://www.cerberuscoins.com/collections/arcadius)
-  Updated: 2026-12-11T05:56:01Z
+  Updated: 2026-12-13T12:18:55Z
   Total Products: 31
 - [Honorius](https://www.cerberuscoins.com/collections/honorius)
   Updated: 2026-11-28T12:19:27Z
@@ -2711,20 +2634,20 @@
   Updated: 2026-11-28T12:19:27Z
   Total Products: 7
 - [Greek](https://www.cerberuscoins.com/collections/greek)
-  Updated: 2026-12-11T22:25:49Z
-  Total Products: 595
+  Updated: 2026-12-17T02:03:04Z
+  Total Products: 599
 - [Byzantine](https://www.cerberuscoins.com/collections/ancient-byzantine-coins)
-  Updated: 2026-12-12T22:33:19Z
-  Total Products: 168
+  Updated: 2026-12-18T04:55:53Z
+  Total Products: 171
 - [Egyptian](https://www.cerberuscoins.com/collections/ancient-egyptian-coins)
-  Updated: 2026-12-01T12:22:16Z
-  Total Products: 32
+  Updated: 2026-12-17T00:49:12Z
+  Total Products: 33
 - [Celtic](https://www.cerberuscoins.com/collections/ancient-celtic-coins)
   Updated: 2026-08-29T16:06:11Z
   Total Products: 24
 - [Judaean](https://www.cerberuscoins.com/collections/ancient-judean-coins)
-  Updated: 2026-12-08T06:17:29Z
-  Total Products: 66
+  Updated: 2026-12-17T02:21:48Z
+  Total Products: 70
 - [Herennia Etruscilla](https://www.cerberuscoins.com/collections/herennia-etruscilla)
   Updated: 2026-09-24T01:14:06Z
   Total Products: 8
@@ -2732,8 +2655,8 @@
   Updated: 2026-11-20T12:16:40Z
   Total Products: 5
 - [Gordian III](https://www.cerberuscoins.com/collections/gordian-iii)
-  Updated: 2026-11-07T12:16:51Z
-  Total Products: 98
+  Updated: 2026-12-17T02:25:59Z
+  Total Products: 99
 - [Trajan Decius](https://www.cerberuscoins.com/collections/trajan-decius)
   Updated: 2026-08-29T16:05:52Z
   Total Products: 24
@@ -2762,17 +2685,17 @@
   Updated: 2026-11-07T05:20:35Z
   Total Products: 57
 - [Geta](https://www.cerberuscoins.com/collections/geta)
-  Updated: 2026-11-27T23:49:13Z
+  Updated: 2026-12-14T09:42:04Z
   Total Products: 14
 - [Julia Domna](https://www.cerberuscoins.com/collections/julia-domna)
   Updated: 2026-10-03T00:22:49Z
   Total Products: 22
 - [Caracalla](https://www.cerberuscoins.com/collections/caracalla)
-  Updated: 2026-12-12T09:36:47Z
-  Total Products: 66
+  Updated: 2026-12-19T12:18:58Z
+  Total Products: 67
 - [Commodus](https://www.cerberuscoins.com/collections/commodus)
-  Updated: 2026-12-03T00:45:01Z
-  Total Products: 48
+  Updated: 2026-12-19T23:08:37Z
+  Total Products: 49
 - [Lucius Verus](https://www.cerberuscoins.com/collections/lucius-verus)
   Updated: 2026-11-12T12:17:52Z
   Total Products: 22
@@ -2780,20 +2703,20 @@
   Updated: 2026-12-07T12:21:22Z
   Total Products: 11
 - [Marcus Aurelius](https://www.cerberuscoins.com/collections/marcus-aurelius)
-  Updated: 2026-12-01T04:00:25Z
-  Total Products: 74
+  Updated: 2026-12-20T00:14:47Z
+  Total Products: 77
 - [Faustina I](https://www.cerberuscoins.com/collections/faustina-i)
   Updated: 2026-09-20T20:41:30Z
   Total Products: 15
 - [Antoninus Pius](https://www.cerberuscoins.com/collections/antoninus-pius)
-  Updated: 2026-11-13T02:06:11Z
+  Updated: 2026-12-13T22:57:21Z
   Total Products: 79
 - [Hadrian](https://www.cerberuscoins.com/collections/hadrian)
   Updated: 2026-12-03T00:38:57Z
   Total Products: 75
 - [Claudius](https://www.cerberuscoins.com/collections/claudius)
-  Updated: 2026-11-01T07:21:03Z
-  Total Products: 57
+  Updated: 2026-12-19T23:13:57Z
+  Total Products: 58
 - [Trajan](https://www.cerberuscoins.com/collections/trajan)
   Updated: 2026-11-20T06:09:27Z
   Total Products: 89
@@ -2834,7 +2757,7 @@
   Updated: 2026-09-08T00:45:20Z
   Total Products: 1
 - [Septimius Severus](https://www.cerberuscoins.com/collections/septimius-severus)
-  Updated: 2026-12-10T12:18:29Z
+  Updated: 2026-12-17T12:15:08Z
   Total Products: 98
 - [Carausius](https://www.cerberuscoins.com/collections/carausius)
   Updated: 2026-05-14T13:41:34Z
@@ -2843,8 +2766,8 @@
   Updated: 2026-08-06T08:16:44Z
   Total Products: 2
 - [Lucilla](https://www.cerberuscoins.com/collections/lucilla)
-  Updated: 2026-09-10T01:16:53Z
-  Total Products: 6
+  Updated: 2026-12-19T23:20:33Z
+  Total Products: 7
 - [Zeno](https://www.cerberuscoins.com/collections/zeno)
   Updated: 2026-05-14T13:40:53Z
   Total Products: 1
@@ -2885,7 +2808,7 @@
   Updated: 2026-08-29T16:06:11Z
   Total Products: 10
 - [Volusian](https://www.cerberuscoins.com/collections/volusian)
-  Updated: 2026-12-12T21:18:25Z
+  Updated: 2026-12-13T06:41:54Z
   Total Products: 12
 - [Aelia Flaccilla](https://www.cerberuscoins.com/collections/aelia-flaccilla)
   Updated: 2026-08-29T16:06:08Z
@@ -2903,7 +2826,7 @@
   Updated: 2026-05-14T13:47:53Z
   Total Products: 1
 - [Crusader Coins](https://www.cerberuscoins.com/collections/crusader-coins)
-  Updated: 2026-10-23T22:12:04Z
+  Updated: 2026-12-13T12:18:55Z
   Total Products: 7
 - [Gaius](https://www.cerberuscoins.com/collections/gauis)
   Updated: 2026-11-24T12:19:35Z
@@ -2930,8 +2853,8 @@
   Updated: 2026-09-22T23:03:45Z
   Total Products: 8
 - [Valerian II](https://www.cerberuscoins.com/collections/valerian-ii)
-  Updated: 2026-10-23T04:48:36Z
-  Total Products: 2
+  Updated: 2026-12-17T04:41:39Z
+  Total Products: 3
 - [Delmatius](https://www.cerberuscoins.com/collections/delmatius)
   Updated: 2026-10-03T03:38:46Z
   Total Products: 4
@@ -2957,22 +2880,22 @@
   Updated: 2026-11-08T07:11:07Z
   Total Products: 4
 - [Coin Flip](https://www.cerberuscoins.com/collections/coin-flip): 2 inch × 2 inch SAFLIP Coin Flips SAFLIP brand Mylar flips by E.T. Kointainer are the standard in archival safe flips suitable for long-term protection. They contain no oils or other additives and will not corrode or cloud your coins like other flips can.
-  Updated: 2026-12-11T12:22:59Z
+  Updated: 2026-12-18T12:18:40Z
   Total Products: 2
 - [Claudia Octavia](https://www.cerberuscoins.com/collections/claudia-octavia)
   Updated: 2026-05-14T13:39:26Z
   Total Products: 1
 - [Sold Products](https://www.cerberuscoins.com/collections/sold-products)
-  Updated: 2026-12-12T22:31:05Z
-  Total Products: 1482
+  Updated: 2026-12-20T04:06:35Z
+  Total Products: 1513
 - [Sold Products - Automatic DO NOT PUBLISH](https://www.cerberuscoins.com/collections/sold-products-automatic-do-not-publish): DO NOT PUBLISH This collection is used by a shopify flow automation as a list of products to generate a custom sorted of sold-out products stored by date of when the sold out happened and to store JSON in this collections metafield `Out of stock products sorted by inventoryLevels updateAt timestamp`
-  Updated: 2026-12-12T22:31:05Z
-  Total Products: 1482
+  Updated: 2026-12-20T04:06:35Z
+  Total Products: 1513
 - [Agrippina I](https://www.cerberuscoins.com/collections/agrippina-i)
   Updated: 2026-09-17T11:23:50Z
   Total Products: 3
 - [SoldOutDev](https://www.cerberuscoins.com/collections/soldoutdev)
-  Updated: 2026-12-12T21:54:03Z
+  Updated: 2026-12-20T21:54:07Z
   Total Products: 746
 - [Nabatean](https://www.cerberuscoins.com/collections/nabatean)
   Updated: 2026-08-29T16:06:11Z
@@ -3011,8 +2934,8 @@
   Updated: 2026-07-26T11:20:05Z
   Total Products: 1
 - [Italian](https://www.cerberuscoins.com/collections/italian)
-  Updated: 2026-06-11T02:52:26Z
-  Total Products: 0
+  Updated: 2026-12-18T05:01:02Z
+  Total Products: 1
 - [Ancient Italian](https://www.cerberuscoins.com/collections/ancient-italian)
   Updated: 2026-06-11T02:52:26Z
   Total Products: 2
@@ -3020,8 +2943,8 @@
   Updated: 2026-06-25T04:33:56Z
   Total Products: 1
 - [Archaemenid](https://www.cerberuscoins.com/collections/archaemenid)
-  Updated: 2026-11-24T12:19:35Z
-  Total Products: 52
+  Updated: 2026-12-17T00:43:00Z
+  Total Products: 59
 - [Opals](https://www.cerberuscoins.com/collections/opals): - Cerberus Ancient Coins and Antiquities
   Updated: 2026-09-15T02:14:41Z
   Total Products: 1
@@ -3043,6 +2966,15 @@
 - [Annia Faustina](https://www.cerberuscoins.com/collections/annia-faustina)
   Updated: 2026-11-30T12:22:53Z
   Total Products: 1
+- [Julia Maesa](https://www.cerberuscoins.com/collections/julia-maesa): - Cerberus Ancient Coins and Antiquities
+  Updated: 2026-12-17T04:32:37Z
+  Total Products: 1
+- [Certificate of Authenticity](https://www.cerberuscoins.com/collections/certificates-of-authenticity): - Cerberus Ancient Coins and Antiquities
+  Updated: 2026-12-17T09:26:13Z
+  Total Products: 1
+- [Gift Cards](https://www.cerberuscoins.com/collections/gift-cards): Gift Cards - Cerberus Ancient Coins and Antiquities
+  Updated: 2026-12-18T04:10:16Z
+  Total Products: 2
 
 ## Blogs
 
@@ -3125,42 +3057,63 @@
   - [Innovations of Roman Emperor Constantine I in Warfare](https://www.cerberuscoins.com/blogs/news/the-military-innovations-of-roman-emperor-constantine-i): Innovations of Roman Emperor Constantine I in Warfare
     Updated: 2026-08-27T12:03:05Z
     Author: Cerberus Ancient Coins and Antiquities
+  - [Journey Through Time: A Beginner’s Guide to Ancient Roman Coins](https://www.cerberuscoins.com/blogs/news/journey-through-time-a-beginner-s-guide-to-ancient-roman-coins): Journey Through Time: A Beginner’s Guide to Ancient Roman Coins
+    Updated: 2026-12-17T09:11:19Z
+    Author: Cerberus Ancient Coins & Antiquities
   - [How To Start A Roman Coin Collection and Discover Their Historical Meaning](https://www.cerberuscoins.com/blogs/news/how-to-start-a-roman-coin-collection-and-discover-their-historical-meaning): How To Start A Roman Coin Collection and Discover Their Historical Meaning
     Updated: 2026-09-03T00:07:56Z
     Author: Cerberus Ancient Coins and Antiquities
   - [Understanding the Military Might and Strategies of Emperor Gordian III](https://www.cerberuscoins.com/blogs/news/understanding-the-military-might-and-strategies-of-emperor-gordian-iii): Understanding the Military Might and Strategies of Emperor Gordian III
     Updated: 2026-09-03T00:08:16Z
     Author: Cerberus Ancient Coins and Antiquities
+  - [Unlock the Secrets of Ancient Roman Coins: Tips for New Collectors](https://www.cerberuscoins.com/blogs/news/unlock-the-secrets-of-ancient-roman-coins-tips-for-new-collectors): Unlock the Secrets of Ancient Roman Coins: Tips for New Collectors
+    Updated: 2026-12-17T09:11:03Z
+    Author: Cerberus Ancient Coins & Antiquities
   - [Roman Coins FAQ: Common Questions About Their History and Collecting Tips](https://www.cerberuscoins.com/blogs/news/roman-coins-faq-common-questions-about-their-history-and-collecting-tips): Roman Coins FAQ: Common Questions About Their History and Collecting Tips
     Updated: 2026-09-10T00:06:58Z
     Author: Cerberus Ancient Coins and Antiquities
   - [Discovering the Rich History Through the Coins of Emperor Gordian III](https://www.cerberuscoins.com/blogs/news/discovering-the-rich-history-through-the-coins-of-emperor-gordian-iii): Discovering the Rich History Through the Coins of Emperor Gordian III
     Updated: 2026-09-10T00:07:17Z
     Author: Cerberus Ancient Coins and Antiquities
+  - [Essential Ancient Roman Coins Every New Collector Should Know](https://www.cerberuscoins.com/blogs/news/essential-ancient-roman-coins-every-new-collector-should-know): Essential Ancient Roman Coins Every New Collector Should Know
+    Updated: 2026-12-17T09:10:47Z
+    Author: Cerberus Ancient Coins & Antiquities
   - [Coins Through Centuries: What Makes Roman Coins Central to History and Collectors](https://www.cerberuscoins.com/blogs/news/coins-through-centuries-what-makes-roman-coins-central-to-history-and-collectors): Coins Through Centuries: What Makes Roman Coins Central to History and Collectors
     Updated: 2026-09-17T00:06:59Z
     Author: Cerberus Ancient Coins and Antiquities
   - [Analyzing the Sudden Death of Gordian III and Its Impact on Roman History](https://www.cerberuscoins.com/blogs/news/analyzing-the-sudden-death-of-gordian-iii-and-its-impact-on-roman-history): Analyzing the Sudden Death of Gordian III and Its Impact on Roman History
     Updated: 2026-09-17T00:07:17Z
     Author: Cerberus Ancient Coins and Antiquities
+  - [Exploring Roman Numismatics: A How-to Guide for Beginners](https://www.cerberuscoins.com/blogs/news/exploring-roman-numismatics-a-how-to-guide-for-beginners): Exploring Roman Numismatics: A How-to Guide for Beginners
+    Updated: 2026-12-17T09:10:28Z
+    Author: Cerberus Ancient Coins & Antiquities
   - [The Story Hidden in Metal: Historical Significance of Coins from Rome](https://www.cerberuscoins.com/blogs/news/the-story-hidden-in-metal-historical-significance-of-coins-from-rome): The Story Hidden in Metal: Historical Significance of Coins from Rome
     Updated: 2026-09-24T00:06:30Z
     Author: Cerberus Ancient Coins and Antiquities
   - [How Emperor Gordian III's Short Reign Left a Lasting Legacy in the Roman Empire](https://www.cerberuscoins.com/blogs/news/how-emperor-gordian-iiis-short-reign-left-a-lasting-legacy-in-the-roman-empire): How Emperor Gordian III's Short Reign Left a Lasting Legacy in the Roman Empire
     Updated: 2026-09-24T00:06:48Z
     Author: Cerberus Ancient Coins and Antiquities
+  - [Solving Common Challenges in Ancient Roman Coin Collecting](https://www.cerberuscoins.com/blogs/news/solving-common-challenges-in-ancient-roman-coin-collecting): Solving Common Challenges in Ancient Roman Coin Collecting
+    Updated: 2026-12-17T09:10:14Z
+    Author: Cerberus Ancient Coins & Antiquities
   - [Are Roman Coins Worth Collecting? A Persuasive Look at History and Value](https://www.cerberuscoins.com/blogs/news/are-roman-coins-worth-collecting-a-persuasive-look-at-history-and-value): Are Roman Coins Worth Collecting? A Persuasive Look at History and Value
     Updated: 2026-10-01T00:06:58Z
     Author: Cerberus Ancient Coins and Antiquities
   - [Exploring the Legacy of Emperor Marcus Aurelius Through His Coins](https://www.cerberuscoins.com/blogs/news/exploring-the-legacy-of-emperor-marcus-aurelius-through-his-coins): Exploring the Legacy of Emperor Marcus Aurelius Through His Coins
     Updated: 2026-10-01T00:07:17Z
     Author: Cerberus Ancient Coins and Antiquities
+  - [Key Considerations When Starting Your Roman Coin Collection](https://www.cerberuscoins.com/blogs/news/key-considerations-when-starting-your-roman-coin-collection): Key Considerations When Starting Your Roman Coin Collection
+    Updated: 2026-12-17T09:09:59Z
+    Author: Cerberus Ancient Coins & Antiquities
   - [Roman Coins Explained: Their Historical Role and Why They Fascinate Collectors](https://www.cerberuscoins.com/blogs/news/roman-coins-explained-their-historical-role-and-why-they-fascinate-collectors): Roman Coins Explained: Their Historical Role and Why They Fascinate Collectors
     Updated: 2026-10-08T00:09:23Z
     Author: Cerberus Ancient Coins and Antiquities
   - [How History Shaped the Military Decisions of Emperor Marcus Aurelius](https://www.cerberuscoins.com/blogs/news/how-history-shaped-the-military-decisions-of-emperor-marcus-aurelius): How History Shaped the Military Decisions of Emperor Marcus Aurelius
     Updated: 2026-10-08T00:09:42Z
     Author: Cerberus Ancient Coins and Antiquities
+  - [Navigating the Ancient Roman Coin Market: An Educational Insight](https://www.cerberuscoins.com/blogs/news/navigating-the-ancient-roman-coin-market-an-educational-insight): Navigating the Ancient Roman Coin Market: An Educational Insight
+    Updated: 2026-12-17T09:09:43Z
+    Author: Cerberus Ancient Coins & Antiquities
   - [The Historical Journey: Detailed Comparisons of Different Eras of Roman Coins](https://www.cerberuscoins.com/blogs/news/the-historical-journey-detailed-comparisons-of-different-eras-of-roman-coins): The Historical Journey: Detailed Comparisons of Different Eras of Roman Coins
     Updated: 2026-10-15T00:00:58Z
     Author: Cerberus Ancient Coins and Antiquities
@@ -3173,47 +3126,77 @@
   - [Top 10 Fascinating Military Achievements of Emperor Marcus Aurelius](https://www.cerberuscoins.com/blogs/news/top-10-fascinating-military-achievements-of-emperor-marcus-aurelius): Top 10 Fascinating Military Achievements of Emperor Marcus Aurelius
     Updated: 2026-10-22T00:01:17Z
     Author: Cerberus Ancient Coins and Antiquities
+  - [A Historian’s Insight on Building a Roman Coin Collection](https://www.cerberuscoins.com/blogs/news/a-historian-s-insight-on-building-a-roman-coin-collection): A Historian’s Insight on Building a Roman Coin Collection
+    Updated: 2026-12-17T09:09:04Z
+    Author: Cerberus Ancient Coins & Antiquities
   - [How to Delve into the Meaning of Roman Coins Without Missing Key Historical Aspects](https://www.cerberuscoins.com/blogs/news/how-to-delve-into-the-meaning-of-roman-coins-without-missing-key-historical-aspects): How to Delve into the Meaning of Roman Coins Without Missing Key Historical Aspects
     Updated: 2026-10-29T00:01:00Z
     Author: Cerberus Ancient Coins and Antiquities
   - [Discover the Hidden History of Ancient Judean Coins and Their War Impacts](https://www.cerberuscoins.com/blogs/news/discover-the-hidden-history-of-ancient-judean-coins-and-their-war-impacts): Discover the Hidden History of Ancient Judean Coins and Their War Impacts
     Updated: 2026-10-29T00:01:14Z
     Author: Cerberus Ancient Coins and Antiquities
+  - [Why You Should Start Your Roman Coin Collection Today](https://www.cerberuscoins.com/blogs/news/why-you-should-start-your-roman-coin-collection-today): Why You Should Start Your Roman Coin Collection Today
+    Updated: 2026-12-17T09:08:42Z
+    Author: Cerberus Ancient Coins & Antiquities
   - [Educating History Buffs on The Intricate Designs of Roman Coins and Their Statements](https://www.cerberuscoins.com/blogs/news/educating-history-buffs-on-the-intricate-designs-of-roman-coins-and-their-statements): Educating History Buffs on The Intricate Designs of Roman Coins and Their Statements
     Updated: 2026-11-05T00:01:09Z
     Author: Cerberus Ancient Coins and Antiquities
   - [Exploring the Impact of Ancient Judean Coins on Jesus and Early Christianity](https://www.cerberuscoins.com/blogs/news/exploring-the-impact-of-ancient-judean-coins-on-jesus-and-early-christianity): Exploring the Impact of Ancient Judean Coins on Jesus and Early Christianity
     Updated: 2026-11-05T00:01:23Z
     Author: Cerberus Ancient Coins and Antiquities
+  - [10 Essential Tips for Starting Your Ancient Roman Coin Collection](https://www.cerberuscoins.com/blogs/news/10-essential-tips-for-starting-your-ancient-roman-coin-collection): 10 Essential Tips for Starting Your Ancient Roman Coin Collection
+    Updated: 2026-12-17T09:07:03Z
+    Author: Cerberus Ancient Coins & Antiquities
   - [Troubleshooting Common Issues in Roman Coin Collecting with Historical Insights](https://www.cerberuscoins.com/blogs/news/troubleshooting-common-issues-in-roman-coin-collecting-with-historical-insights): Troubleshooting Common Issues in Roman Coin Collecting with Historical Insights
     Updated: 2026-11-12T00:01:08Z
     Author: Cerberus Ancient Coins and Antiquities
   - [Unveiling the Mysteries of the Widows Mite in Ancient Judean History](https://www.cerberuscoins.com/blogs/news/unveiling-the-mysteries-of-the-widows-mite-in-ancient-judean-history): Unveiling the Mysteries of the Widows Mite in Ancient Judean History
     Updated: 2026-11-12T00:01:22Z
     Author: Cerberus Ancient Coins and Antiquities
+  - [The Fascinating Reign of Antoninus Pius and Its Impact on Roman Society](https://www.cerberuscoins.com/blogs/news/the-fascinating-reign-of-antoninus-pius-and-its-impact-on-roman-society): The Fascinating Reign of Antoninus Pius and Its Impact on Roman Society
+    Updated: 2026-12-17T09:08:19Z
+    Author: Cerberus Ancient Coins & Antiquities
   - [Your Historical Companion: Exploring How Roman Coins Reflect the Empire's Story](https://www.cerberuscoins.com/blogs/news/your-historical-companion-exploring-how-roman-coins-reflect-the-empires-story): Your Historical Companion: Exploring How Roman Coins Reflect the Empire's Story
     Updated: 2026-11-19T00:01:06Z
     Author: Cerberus Ancient Coins and Antiquities
   - [How Ancient Judean Coins Reflect the Region's Turbulent War History](https://www.cerberuscoins.com/blogs/news/how-ancient-judean-coins-reflect-the-regions-turbulent-war-history): How Ancient Judean Coins Reflect the Region's Turbulent War History
     Updated: 2026-11-19T00:01:25Z
     Author: Cerberus Ancient Coins and Antiquities
+  - [Why Antoninus Pius Coins Are a Must-Have for History Enthusiasts](https://www.cerberuscoins.com/blogs/news/why-antoninus-pius-coins-are-a-must-have-for-history-enthusiasts): Why Antoninus Pius Coins Are a Must-Have for History Enthusiasts
+    Updated: 2026-12-17T09:08:05Z
+    Author: Cerberus Ancient Coins & Antiquities
   - [Discover the Artistry and History Layered in Roman Coins Like Never Before](https://www.cerberuscoins.com/blogs/news/discover-the-artistry-and-history-layered-in-roman-coins-like-never-before): Discover the Artistry and History Layered in Roman Coins Like Never Before
     Updated: 2026-11-26T00:01:00Z
     Author: Cerberus Ancient Coins and Antiquities
   - [Ancient Judean Coins: A Window into the Historical Context of the Widows Mite](https://www.cerberuscoins.com/blogs/news/ancient-judean-coins-a-window-into-the-historical-context-of-the-widows-mite): Ancient Judean Coins: A Window into the Historical Context of the Widows Mite
     Updated: 2026-11-26T00:01:14Z
     Author: Cerberus Ancient Coins and Antiquities
+  - [From Senate to Respected Emperor: Antoninus Pius's Journey](https://www.cerberuscoins.com/blogs/news/from-senate-to-respected-emperor-antoninus-piuss-journey): From Senate to Respected Emperor: Antoninus Pius's Journey
+    Updated: 2026-12-17T09:07:44Z
+    Author: Cerberus Ancient Coins & Antiquities
   - [Roman Coins for History Lovers: A Rundown of Fascinating Interpretations](https://www.cerberuscoins.com/blogs/news/roman-coins-for-history-lovers-a-rundown-of-fascinating-interpretations): Roman Coins for History Lovers: A Rundown of Fascinating Interpretations
     Updated: 2026-12-03T00:00:52Z
     Author: Cerberus Ancient Coins and Antiquities
   - [Understanding Ancient Judean Coinage: Jesus' Time in Context](https://www.cerberuscoins.com/blogs/news/understanding-ancient-judean-coinage-jesus-time-in-context): Understanding Ancient Judean Coinage: Jesus' Time in Context
     Updated: 2026-12-03T00:01:03Z
     Author: Cerberus Ancient Coins and Antiquities
+  - [The Judean Kings and their Coins](https://www.cerberuscoins.com/blogs/news/the-judean-kings-and-their-coins): The Judean Kings and their Coins
+    Updated: 2026-12-17T09:07:30Z
+    Author: Cerberus Ancient Coins & Antiquities
   - [Exploring the Empire's Timeline: Roman Coins and Their Connection to Past Events](https://www.cerberuscoins.com/blogs/news/exploring-the-empires-timeline-roman-coins-and-their-connection-to-past-events): Exploring the Empire's Timeline: Roman Coins and Their Connection to Past Events
     Updated: 2026-12-10T00:00:58Z
     Author: Cerberus Ancient Coins and Antiquities
   - [Ancient Judean Coins: A Checklist for Understanding Their Role in Biblical History](https://www.cerberuscoins.com/blogs/news/ancient-judean-coins-a-checklist-for-understanding-their-role-in-biblical-history): Ancient Judean Coins: A Checklist for Understanding Their Role in Biblical History
     Updated: 2026-12-10T00:01:10Z
+    Author: Cerberus Ancient Coins and Antiquities
+  - [A Beginner's Guide to Collecting Coins of Antoninus Pius](https://www.cerberuscoins.com/blogs/news/a-beginners-guide-to-collecting-coins-of-antoninus-pius): A Beginner's Guide to Collecting Coins of Antoninus Pius
+    Updated: 2026-12-17T09:07:18Z
+    Author: Cerberus Ancient Coins & Antiquities
+  - [Trending in Numismatics: The Growing Fascination with Collecting Roman Coins](https://www.cerberuscoins.com/blogs/news/trending-in-numismatics-the-growing-fascination-with-collecting-roman-coins): Trending in Numismatics: The Growing Fascination with Collecting Roman Coins
+    Updated: 2026-12-17T00:01:06Z
+    Author: Cerberus Ancient Coins and Antiquities
+  - [The War Stories Told by Ancient Judean Coins and Their Historical Significance](https://www.cerberuscoins.com/blogs/news/the-war-stories-told-by-ancient-judean-coins-and-their-historical-significance): The War Stories Told by Ancient Judean Coins and Their Historical Significance
+    Updated: 2026-12-17T00:01:24Z
     Author: Cerberus Ancient Coins and Antiquities
 
 ## Store Pages
@@ -3232,7 +3215,7 @@
 - [Privacy Policy](https://www.cerberuscoins.com/policies/privacy-policy)
   Updated: 2025-01-31T11:09:59Z
 - [Shipping Policy](https://www.cerberuscoins.com/policies/shipping-policy)
-  Updated: 2025-12-27T21:57:02Z
+  Updated: 2026-12-18T16:05:51Z
 - [Refund Policy](https://www.cerberuscoins.com/policies/refund-policy)
   Updated: 2025-12-25T23:18:34Z
 - [Terms of Service](https://www.cerberuscoins.com/policies/terms-of-service)
