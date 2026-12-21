@@ -6,7 +6,7 @@
 - Timezone: America/Phoenix
 - Created At: 2024-10-04T05:46:06Z
 - Contact Email: lk@christianvigilant.com
-- Updated At: 2026-12-14T01:08:52.643Z
+- Updated At: 2026-12-21T01:12:49.516Z
 
 ## Products
 
@@ -117,7 +117,7 @@
   Image: https://cdn.shopify.com/s/files/1/0659/2813/4793/files/WhiteonBlack.png?v=1730835093
   Price: $9.99 USD
 - [Christian Vigilant IAM Membership](https://christianvigilant.com/products/basic-armory--9): An  That Pays for Itself Year-Round The IAM Membership is designed for those who are passionate about outdoor activities, firearm ownership, and long-term preparedness. Whether you're purchasing , stocking up on ammunition, upgrading your optics, or exploring outdoor gear, this membership delivers unmatched value and exclusive access to savings. With benefits tailored to adventurers, preppers, and outdoor enthusiasts, the Adventurer Membership ensures you're always equipped and ready for any challenge. What You Get: No CommitmentEnjoy exclusive access to CVA’s member-only pricing, discounts, and resources to support your armory-building journey. Member Pricing Off-The-Shelf : Save 15-25% off MSRP, making firearm purchases incredibly cost-effective. Off-The-Shelf Ammo: Get Ammo at our cost + $.01, keeping you stocked for regular shooting or training. - Coming Soon Off-The-Shelf Optics: Access discounts of 15-45% on optics, enhancing your shooting experience and accuracy. 1 Extreme Purchase Per Year COMING SOONMake one major purchase annually at our cost plus $0.01, with no cap on potential savings. Perfect for high-value investments like hunting rifles, premium optics, or outdoor gear upgrades. Save $120 on CVA Gun PackagesMembers receive a $120  on each CVA gun package, reducing the  needed for high-quality, custom-built . Option to Buy Gun Packages Without a Case Save $130Opt for a streamlined gun package without the case for an additional $170 in savings, maximizing value without sacrificing quality. Expanded Gear AccessAs CVA expands into outdoor and hunting gear, your membership will offer discounts on everything from clothing and camping supplies to holiday gifts and special-occasion purchases—saving you many times the cost of your membership throughout the year. Why Choose the IAM Membership? The IAM Membership goes beyond savings—it’s a commitment to preparedness, skill-building, and financial freedom. Whether you're gearing up for hunting season, expanding your outdoor toolkit, or preparing for emergencies, this plan offers a wide range of benefits to support your lifestyle. With discounts that cover everything from  and ammo to outdoor gear and clothing, your membership will pay for itself many times over, making it an essential  for those who prioritize safety, adventure, and community.
-  Updated: 2026-12-07T07:49:26Z
+  Updated: 2026-12-20T01:01:58Z
   Vendor: Christian Vigilant Arms
   Product Type: 
   Availability: Available
@@ -190,7 +190,7 @@
     Availability: Available
     Price: $69.22 USD
 - [2.9 %  Fee](https://christianvigilant.com/products/cc-processing-fee): 2.9 %  Processing Fee
-  Updated: 2026-12-12T22:28:04Z
+  Updated: 2026-12-20T16:33:16Z
   Vendor: Christian Vigilant Arms
   Product Type: Fee
   Availability: Available
@@ -225,23 +225,8 @@
   - [Premium Member](https://christianvigilant.com/products/streamlight-sl-b50-lithium-batteries?variant=44450843394185)
     Availability: Available
     Price: $49.39 USD
-- [Streamlight SL-B26 Lithium Battery](https://christianvigilant.com/products/streamlight-sl-b26-lithium-battery): SL-B26 LITHIUM BATTERY
-  Updated: 2026-12-08T22:33:17Z
-  Vendor: Streamlight
-  Product Type: Accessory-Batteries
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0659/2813/4793/files/22101aa2b.jpg?v=1747828378
-  - [Retail](https://christianvigilant.com/products/streamlight-sl-b26-lithium-battery?variant=44450712518793)
-    Availability: Available
-    Price: $25.11 USD
-  - [Member](https://christianvigilant.com/products/streamlight-sl-b26-lithium-battery?variant=44450843426953)
-    Availability: Available
-    Price: $15.44 USD
-  - [Premium Member](https://christianvigilant.com/products/streamlight-sl-b26-lithium-battery?variant=44450843459721)
-    Availability: Available
-    Price: $14.05 USD
 - [Streamlight SL-B26 Lithium Battery](https://christianvigilant.com/products/streamlight-sl-b26-lithium-battery-1): SL-B26 LITHIUM BATTERY 8PK
-  Updated: 2026-12-11T17:11:16Z
+  Updated: 2026-12-15T19:17:56Z
   Vendor: Streamlight
   Product Type: Accessory-Batteries
   Availability: Available
@@ -256,7 +241,7 @@
     Availability: Available
     Price: $142.62 USD
 - [Streamlight ProTac HL 5-X Flashlight](https://christianvigilant.com/products/streamlight-protac-hl-5-x-flashlight): PROTAC HL 5-X 3500LM BLACKMULTI-FUEL TACTICAL FLASHLIGHT
-  Updated: 2026-12-09T01:27:58Z
+  Updated: 2026-12-15T19:12:43Z
   Vendor: Streamlight
   Product Type: Accessory-Lights
   Availability: Available
@@ -271,7 +256,7 @@
     Availability: Available
     Price: $87.45 USD
 - [Streamlight ClipMate USB Clip Light](https://christianvigilant.com/products/streamlight-clipmate-usb-clip-light): CLIPMATE USB RECHARGE BLACKWHITE AND RED LEDS
-  Updated: 2026-12-08T22:32:49Z
+  Updated: 2026-12-17T21:08:56Z
   Vendor: Streamlight
   Product Type: Accessory-Lights
   Availability: Available
@@ -285,23 +270,8 @@
   - [Premium Member](https://christianvigilant.com/products/streamlight-clipmate-usb-clip-light?variant=44450843820169)
     Availability: Available
     Price: $41.86 USD
-- [Streamlight Stylus Penlight](https://christianvigilant.com/products/streamlight-stylus-penlight): STYLUS PENLIGHT WHITE LED BLUEAAAA BATTERY
-  Updated: 2026-12-08T22:32:42Z
-  Vendor: Streamlight
-  Product Type: Accessory-Lights
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0659/2813/4793/files/sylusbluee814.jpg?v=1747828395
-  - [Retail](https://christianvigilant.com/products/streamlight-stylus-penlight?variant=44450712715401)
-    Availability: Available
-    Price: $30.78 USD
-  - [Member](https://christianvigilant.com/products/streamlight-stylus-penlight?variant=44450843852937)
-    Availability: Available
-    Price: $17.04 USD
-  - [Premium Member](https://christianvigilant.com/products/streamlight-stylus-penlight?variant=44450843885705)
-    Availability: Available
-    Price: $15.50 USD
 - [Streamlight ProTac HL-X Flashlight](https://christianvigilant.com/products/streamlight-protac-hl-x-flashlight): PROTAC HL-X USB 1000LM BLACKMULTI-FUEL TACTICAL FLASHLIGHT
-  Updated: 2026-12-12T15:58:16Z
+  Updated: 2026-12-18T16:19:12Z
   Vendor: Streamlight
   Product Type: Accessory-Lights
   Availability: Available
@@ -316,7 +286,7 @@
     Availability: Available
     Price: $89.46 USD
 - [Streamlight PolyTac Flashlight](https://christianvigilant.com/products/streamlight-polytac-flashlight): POLYTAC 600LM EDC COYOTESURE GRIP FLASHLIGHT
-  Updated: 2026-12-07T07:49:29Z
+  Updated: 2026-12-15T20:02:59Z
   Vendor: Streamlight
   Product Type: Accessory-Lights
   Availability: Available
@@ -331,7 +301,7 @@
     Availability: Available
     Price: $46.28 USD
 - [Streamlight TL-RACKER](https://christianvigilant.com/products/streamlight-tl-racker): TL-RACKER 1000LM 590 SHOCKWAVEBLACK | SHOTGUN LIGHT
-  Updated: 2026-12-13T08:07:45Z
+  Updated: 2026-12-18T17:09:16Z
   Vendor: Streamlight
   Product Type: Accessory-Lights
   Availability: Available
@@ -346,7 +316,7 @@
     Availability: Available
     Price: $127.78 USD
 - [Streamlight PolyTac 90X Flashlight](https://christianvigilant.com/products/streamlight-polytac-90x-flashlight): POLYTAC 90X 500LM BLACKRIGHT-ANGLE FLASHLIGHT
-  Updated: 2026-12-07T07:49:30Z
+  Updated: 2026-12-15T19:19:45Z
   Vendor: Streamlight
   Product Type: Accessory-Lights
   Availability: Available
@@ -376,7 +346,7 @@
     Availability: Available
     Price: $55.52 USD
 - [Streamlight TLR-1 HPL Gun Light](https://christianvigilant.com/products/streamlight-tlr-1-hpl-gun-light): TLR-1 HPL 1000LM BLK LG KITLONG GUN KIT
-  Updated: 2026-12-11T23:51:33Z
+  Updated: 2026-12-17T00:01:43Z
   Vendor: Streamlight
   Product Type: Accessory-Lights
   Availability: Available
@@ -391,7 +361,7 @@
     Availability: Available
     Price: $174.24 USD
 - [Streamlight TLR-8G Sub](https://christianvigilant.com/products/streamlight-tlr-8g-sub): TLR-8G SUB 500LM G43X LGT/LSRRAIL MOUNTED LIGHT|GREEN LASER
-  Updated: 2026-12-07T20:59:01Z
+  Updated: 2026-12-15T19:13:01Z
   Vendor: Streamlight
   Product Type: Accessory-Lights
   Availability: Available
@@ -406,7 +376,7 @@
     Availability: Available
     Price: $235.85 USD
 - [Streamlight SL-B9 Battery Pack](https://christianvigilant.com/products/streamlight-sl-b9-battery-pack): SL-B9 BATTERY PACK - 8PK
-  Updated: 2026-12-07T07:49:31Z
+  Updated: 2026-12-19T09:16:33Z
   Vendor: Streamlight
   Product Type: Accessory-Batteries
   Availability: Available
@@ -420,8 +390,23 @@
   - [Premium Member](https://christianvigilant.com/products/streamlight-sl-b9-battery-pack?variant=44450844541065)
     Availability: Available
     Price: $68.15 USD
+- [Weatherby Mark V Backcountry Guide 300 WBY Mag](https://christianvigilant.com/products/weatherby-mark-v-backcountry-guide-300-wby-mag): MARK V BC GUIDE 300WBY 24"300 WBY Mag
+  Updated: 2026-12-17T18:32:10Z
+  Vendor: Weatherby
+  Product Type: Rifle
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0659/2813/4793/files/bcguide815d.jpg?v=1747828427
+  - [Retail](https://christianvigilant.com/products/weatherby-mark-v-backcountry-guide-300-wby-mag?variant=44450713108617)
+    Availability: Available
+    Price: $3,134.05 USD
+  - [Member](https://christianvigilant.com/products/weatherby-mark-v-backcountry-guide-300-wby-mag?variant=44450844573833)
+    Availability: Available
+    Price: $2,872.42 USD
+  - [Premium Member](https://christianvigilant.com/products/weatherby-mark-v-backcountry-guide-300-wby-mag?variant=44450844606601)
+    Availability: Available
+    Price: $2,741.85 USD
 - [Weatherby Mark V Backcountry Guide Ti 6.5-300 WBY Mag](https://christianvigilant.com/products/weatherby-mark-v-backcountry-guide-ti-6-5-300-wby-mag): MARK V BC GUIDE TI 6.5-300 26"6.5-300 WBY Mag
-  Updated: 2026-12-07T07:49:31Z
+  Updated: 2026-12-15T20:02:28Z
   Vendor: Weatherby
   Product Type: Rifle
   Availability: Available
@@ -436,7 +421,7 @@
     Availability: Available
     Price: $3,157.40 USD
 - [Weatherby Mark V Backcountry Guide 6.5 WBY RPM](https://christianvigilant.com/products/weatherby-mark-v-backcountry-guide-6-5-wby-rpm): MARK V BC GUIDE 6.5RPM 22" LH6.5 WBY RPM
-  Updated: 2026-12-07T07:49:32Z
+  Updated: 2026-12-17T13:22:04Z
   Vendor: Weatherby
   Product Type: Rifle
   Availability: Available
@@ -450,8 +435,38 @@
   - [Premium Member](https://christianvigilant.com/products/weatherby-mark-v-backcountry-guide-6-5-wby-rpm?variant=44450844934281)
     Availability: Available
     Price: $2,741.85 USD
+- [Weatherby Mark V Backcountry Guide Ti 280 ACKLY](https://christianvigilant.com/products/weatherby-mark-v-backcountry-guide-ti-280-ackly): MARK V BC GUIDE TI 280AI 22"280 ACKLY
+  Updated: 2026-12-20T03:02:35Z
+  Vendor: Weatherby
+  Product Type: Rifle
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0659/2813/4793/files/bcguideti3cde_311742e1-1359-49af-8bfc-daf020955dc3.jpg?v=1747828445
+  - [Retail](https://christianvigilant.com/products/weatherby-mark-v-backcountry-guide-ti-280-ackly?variant=44450713337993)
+    Availability: Available
+    Price: $3,609.05 USD
+  - [Member](https://christianvigilant.com/products/weatherby-mark-v-backcountry-guide-ti-280-ackly?variant=44450845032585)
+    Availability: Available
+    Price: $3,307.76 USD
+  - [Premium Member](https://christianvigilant.com/products/weatherby-mark-v-backcountry-guide-ti-280-ackly?variant=44450845065353)
+    Availability: Available
+    Price: $3,157.40 USD
+- [Weatherby Mark V Backcountry Guide Ti 300 Win Mag](https://christianvigilant.com/products/weatherby-mark-v-backcountry-guide-ti-300-win-mag): MARK V BC GUIDE TI 300WIN 22"300 Win Mag
+  Updated: 2026-12-18T13:49:06Z
+  Vendor: Weatherby
+  Product Type: Rifle
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0659/2813/4793/files/bcguideti3cde_60971aa6-fed0-4df8-a355-75a602059a1a.jpg?v=1747828454
+  - [Retail](https://christianvigilant.com/products/weatherby-mark-v-backcountry-guide-ti-300-win-mag?variant=44450713600137)
+    Availability: Available
+    Price: $3,609.05 USD
+  - [Member](https://christianvigilant.com/products/weatherby-mark-v-backcountry-guide-ti-300-win-mag?variant=44450846441609)
+    Availability: Available
+    Price: $3,307.76 USD
+  - [Premium Member](https://christianvigilant.com/products/weatherby-mark-v-backcountry-guide-ti-300-win-mag?variant=44450846474377)
+    Availability: Available
+    Price: $3,157.40 USD
 - [Streamlight Lithium Battery Pack](https://christianvigilant.com/products/streamlight-lithium-battery-pack): LITHIUM BATTERY PACK PT 2AA-XPROTAC 2AA-X USB
-  Updated: 2026-12-09T23:48:52Z
+  Updated: 2026-12-15T01:47:05Z
   Vendor: Streamlight
   Product Type: Accessory-Batteries
   Availability: Available
@@ -466,7 +481,7 @@
     Availability: Available
     Price: $13.28 USD
 - [Savage Arms Axis 2 Pro Woodland 25-06](https://christianvigilant.com/products/savage-arms-axis-2-pro-woodland-25-06): AXIS 2 PRO WDLD 25-06 20" LH3229825-06
-  Updated: 2026-12-09T18:11:30Z
+  Updated: 2026-12-18T04:42:58Z
   Vendor: Savage Arms
   Product Type: Rifle
   Availability: Available
@@ -496,7 +511,7 @@
     Availability: Available
     Price: $1,486.45 USD
 - [Weatherby Mark V Backcountry Guide 300 PRC](https://christianvigilant.com/products/weatherby-mark-v-backcountry-guide-300-prc): MARK V BC GUIDE 300PRC 22"300 PRC
-  Updated: 2026-12-13T08:07:26Z
+  Updated: 2026-12-15T19:12:56Z
   Vendor: Weatherby
   Product Type: Rifle
   Availability: Available
@@ -511,7 +526,7 @@
     Availability: Available
     Price: $2,741.85 USD
 - [Wilson Combat Barrel Bushing Wrench Poly](https://christianvigilant.com/products/wilson-combat-1911-bushing-wrench): This super tough bushing wrench is perfect for removing barrel bushings on Government and Officers style 1911&rsquo;s without scratching the gun. Fits: All
-  Updated: 2026-12-12T18:39:23Z
+  Updated: 2026-12-19T05:28:08Z
   Vendor: Wilson Combat
   Product Type: Tools
   Availability: Available
@@ -526,7 +541,7 @@
     Availability: Available
     Price: $4.07 USD
 - [EO Tech EOTech Magnifier](https://christianvigilant.com/products/eo-tech-eotech-magnifier): EOTECH 3X MAGNIF TAN W/STS MNTSHIFT TO SIDE MOUNT
-  Updated: 2026-12-13T08:02:36Z
+  Updated: 2026-12-17T20:18:03Z
   Vendor: EO Tech
   Product Type: Accessory-Lasers and Sights
   Availability: Available
@@ -541,7 +556,7 @@
     Availability: Available
     Price: $524.77 USD
 - [Radian Weapons Forward Assist](https://christianvigilant.com/products/radian-weapons-forward-assist): FORWARD ASSIST AR15 ALUM BLK
-  Updated: 2026-12-13T08:05:31Z
+  Updated: 2026-12-16T15:59:07Z
   Vendor: Radian Weapons
   Product Type: Accessory-Parts
   Availability: Available
@@ -556,7 +571,7 @@
     Availability: Available
     Price: $37.76 USD
 - [Wilson Combat Whisper Muzzle Brake](https://christianvigilant.com/products/wilson-combat-whisper-muzzle-brake): RAPID THREAD MOUNT 9MMSP-RTMB-5/8-24-9MM
-  Updated: 2026-12-07T07:49:37Z
+  Updated: 2026-12-17T13:22:24Z
   Vendor: Wilson Combat
   Product Type: Accessory-Parts
   Availability: Available
@@ -601,7 +616,7 @@
     Availability: Available
     Price: $97.99 USD
 - [Tapco Compensator](https://christianvigilant.com/products/tapco-compensator-1): COMPENSATOR GLOCK 19 BLACKFOR GLOCK 19 GEN 3 W/RAIL
-  Updated: 2026-12-12T02:56:18Z
+  Updated: 2026-12-15T04:26:05Z
   Vendor: Tapco
   Product Type: Accessory-Parts
   Availability: Available
@@ -616,7 +631,7 @@
     Availability: Available
     Price: $97.99 USD
 - [Wilson Combat Whisper Muzzle Brake](https://christianvigilant.com/products/wilson-combat-whisper-muzzle-brake-1): RAPID THREAD MOUNT .30CALSP-RTMBFB-30
-  Updated: 2026-12-07T07:49:39Z
+  Updated: 2026-12-17T13:22:01Z
   Vendor: Wilson Combat
   Product Type: Accessory-Parts
   Availability: Available
@@ -630,23 +645,8 @@
   - [Premium Member](https://christianvigilant.com/products/wilson-combat-whisper-muzzle-brake-1?variant=44451604365449)
     Availability: Available
     Price: $89.30 USD
-- [Wilson Combat Whisper Muzzle Brake](https://christianvigilant.com/products/wilson-combat-whisper-muzzle-brake-3): RAPID THREAD MOUNT .458SP-RTMBFB-458
-  Updated: 2026-12-11T17:05:28Z
-  Vendor: Wilson Combat
-  Product Type: Accessory-Parts
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0659/2813/4793/files/muzzlee813_1c72bb2a-c7d2-4968-a0d8-d7aace44b0ad.jpg?v=1747909386
-  - [Retail](https://christianvigilant.com/products/wilson-combat-whisper-muzzle-brake-3?variant=44010217799817)
-    Availability: Available
-    Price: $108.95 USD
-  - [Member](https://christianvigilant.com/products/wilson-combat-whisper-muzzle-brake-3?variant=44449147158665)
-    Availability: Available
-    Price: $93.56 USD
-  - [Premium Member](https://christianvigilant.com/products/wilson-combat-whisper-muzzle-brake-3?variant=44449147191433)
-    Availability: Available
-    Price: $89.30 USD
 - [Streamlight TLR-8G Sub](https://christianvigilant.com/products/streamlight-tlr-8g-sub-1): TLR-8G SUB 500LM HELLCAT LT/LSRAIL MOUNTED LIGHT|GREEN LASER
-  Updated: 2026-12-13T19:18:17Z
+  Updated: 2026-12-14T14:59:16Z
   Vendor: Streamlight
   Product Type: Accessory-Lights
   Availability: Available
@@ -676,7 +676,7 @@
     Availability: Available
     Price: $141.52 USD
 - [Streamlight TLR-6 HLG Gun Light](https://christianvigilant.com/products/streamlight-tlr-6-hlg-gun-light-1): TLR-6HLG GLK RAIL 300LM BLK GNTACTICAL LIGHT W/GREEN LASER
-  Updated: 2026-12-11T17:11:21Z
+  Updated: 2026-12-17T02:48:56Z
   Vendor: Streamlight
   Product Type: Accessory-Lights
   Availability: Available
@@ -706,7 +706,7 @@
     Availability: Available
     Price: $116.93 USD
 - [Streamlight MicroStream USB Pocket Light](https://christianvigilant.com/products/streamlight-microstream-usb-pocket-light): MICROSTREAM USB 250LM BLUEPOCKET FLASHLIGHT
-  Updated: 2026-12-13T16:18:06Z
+  Updated: 2026-12-15T19:13:18Z
   Vendor: Streamlight
   Product Type: Accessory-Lights
   Availability: Available
@@ -721,7 +721,7 @@
     Availability: Available
     Price: $31.57 USD
 - [Streamlight Super Siege](https://christianvigilant.com/products/streamlight-super-siege): SUPER SIEGE LANT 1100LM YELLOW120V AC | USB CHARGER
-  Updated: 2026-12-09T11:40:21Z
+  Updated: 2026-12-15T19:17:59Z
   Vendor: Streamlight
   Product Type: Accessory-Lights
   Availability: Available
@@ -736,7 +736,7 @@
     Availability: Available
     Price: $119.26 USD
 - [Fierce  Twisted Rogue 7MM PRC](https://christianvigilant.com/products/fierce--twisted-rogue-7mm-prc-1): TWISTED ROGUE 7PRC BLK/FRT 24"TWROG7PRC24BF7MM PRC
-  Updated: 2026-12-07T07:49:45Z
+  Updated: 2026-12-14T15:19:27Z
   Vendor: Fierce 
   Product Type: Rifle
   Availability: Available
@@ -795,23 +795,8 @@
   - [Premium Member](https://christianvigilant.com/products/mossberg-patriot-rifle-400-legend?variant=44450877735049)
     Availability: Available
     Price: $410.73 USD
-- [SIG SAUER Alpha6 Scope Ring Set](https://christianvigilant.com/products/sig-sauer-alpha6-scope-ring-set): ALPHA6 SCOPE RINGS 34MM HIGHSOA64003|ALUMINUM|MATTE BLACK
-  Updated: 2026-12-11T15:19:17Z
-  Vendor: SIG SAUER
-  Product Type: Accessory-Rings/Mounts/Bases
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0659/2813/4793/files/alpha6ring343c5f.jpg?v=1748529075
-  - [Retail](https://christianvigilant.com/products/sig-sauer-alpha6-scope-ring-set?variant=44450716221577)
-    Availability: Available
-    Price: $99.99 USD
-  - [Member](https://christianvigilant.com/products/sig-sauer-alpha6-scope-ring-set?variant=44450877800585)
-    Availability: Available
-    Price: $99.99 USD
-  - [Premium Member](https://christianvigilant.com/products/sig-sauer-alpha6-scope-ring-set?variant=44450877833353)
-    Availability: Available
-    Price: $99.99 USD
 - [SIG SAUER Alpha6 Scope Ring Set](https://christianvigilant.com/products/sig-sauer-alpha6-scope-ring-set-1): ALPHA6 SCOPE RINGS 34MM X-HIGHSOA64004|ALUMINUM|MATTE BLACK
-  Updated: 2026-12-11T15:19:56Z
+  Updated: 2026-12-15T20:03:01Z
   Vendor: SIG SAUER
   Product Type: Accessory-Rings/Mounts/Bases
   Availability: Available
@@ -841,7 +826,7 @@
     Availability: Available
     Price: $99.99 USD
 - [Weatherby 307 Range XP2 6.5 WBY RPM](https://christianvigilant.com/products/weatherby-307-range-xp2-6-5-wby-rpm): 307 RANGE XP2 6.5RPM 24" ADJMAGPUL AICS | SKIP FLUTED BBL6.5 WBY RPM
-  Updated: 2026-12-11T23:36:41Z
+  Updated: 2026-12-15T19:13:16Z
   Vendor: Weatherby
   Product Type: Rifle
   Availability: Available
@@ -871,7 +856,7 @@
     Availability: Available
     Price: $1,786.07 USD
 - [Rizzini BR110 Sporter 12 Gauge](https://christianvigilant.com/products/rizzini-br110-sporter-12-gauge): BR110 SPORTER 12/30 BL/WD12 Gauge
-  Updated: 2026-12-10T20:55:28Z
+  Updated: 2026-12-15T01:05:28Z
   Vendor: Rizzini
   Product Type: Shotgun
   Availability: Available
@@ -900,23 +885,8 @@
   - [Premium Member](https://christianvigilant.com/products/rizzini-br110-light-luxe-12-gauge?variant=44450878718089)
     Availability: Available
     Price: $2,484.30 USD
-- [Wilson Combat 1911 Magazine 9mm](https://christianvigilant.com/products/wilson-combat-1911-magazine-9mm): MAG 1911 9MM 10RD BL ETM BASEFULL-SIZE | ELITE TAC BASE9mm
-  Updated: 2026-12-11T23:35:37Z
-  Vendor: Wilson Combat
-  Product Type: Accessory-Magazines
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0659/2813/4793/files/wc5009b8697.jpg?v=1748529117
-  - [Retail](https://christianvigilant.com/products/wilson-combat-1911-magazine-9mm?variant=44450716713097)
-    Availability: Available
-    Price: $53.95 USD
-  - [Member](https://christianvigilant.com/products/wilson-combat-1911-magazine-9mm?variant=44450878750857)
-    Availability: Available
-    Price: $46.32 USD
-  - [Premium Member](https://christianvigilant.com/products/wilson-combat-1911-magazine-9mm?variant=44450878783625)
-    Availability: Available
-    Price: $44.22 USD
 - [Wilson Combat Full Size 1911 Handgun Magazine .45 ACP 8/rd](https://christianvigilant.com/products/wilson-combat-1911-magazine-45-acp): The low-profile steel base pad on this Full-Size .45 ACP 8 round 47D series magazine increases concealability and drop resistance during hard use.Features:
-  Updated: 2026-12-13T17:39:36Z
+  Updated: 2026-12-19T23:39:27Z
   Vendor: Wilson Combat
   Product Type: Handgun Magazines
   Availability: Available
@@ -931,7 +901,7 @@
     Availability: Available
     Price: $40.12 USD
 - [Wilson Combat Handgun Magazine Series 47 for 1911 .45 OM (Officers Model) 7/rd w/.250 Basepad](https://christianvigilant.com/products/wilson-combat-1911-magazine-45-acp-1): Wilson-Rogers series 47 advanced Pistol Magazines for 1911 style Autos are the choice of experienced competitors and the U.S. Military Elite Special Forces
-  Updated: 2026-12-07T07:49:49Z
+  Updated: 2026-12-17T21:09:31Z
   Vendor: Wilson Combat
   Product Type: Handgun Magazines
   Availability: Available
@@ -946,7 +916,7 @@
     Availability: Available
     Price: $34.38 USD
 - [Franklin Armory G-S193 Binary Firing System Multi](https://christianvigilant.com/products/franklin-armory-g-s193-binary-firing-system-multi): G-S193 G19 G3 BINARY SLIDE BLKCOMPLETE BINARY SLIDEMulti
-  Updated: 2026-12-07T07:49:49Z
+  Updated: 2026-12-15T19:13:30Z
   Vendor: Franklin Armory
   Product Type: Accessory-Slide Assemblies
   Availability: Available
@@ -961,7 +931,7 @@
     Availability: Available
     Price: $661.49 USD
 - [Rizzini BR220 Light 20 Gauge](https://christianvigilant.com/products/rizzini-br220-light-20-gauge): BR220 LIGHT 20/28 BL/WD20 Gauge
-  Updated: 2026-12-07T07:49:50Z
+  Updated: 2026-12-15T20:50:23Z
   Vendor: Rizzini
   Product Type: Shotgun
   Availability: Available
@@ -976,7 +946,7 @@
     Availability: Available
     Price: $4,580.94 USD
 - [Rizzini BR110 Sporter X 12 Gauge](https://christianvigilant.com/products/rizzini-br110-sporter-x-12-gauge): BR110 SPORTER X 12/30 BL/WD12 Gauge
-  Updated: 2026-12-07T07:49:51Z
+  Updated: 2026-12-18T17:57:19Z
   Vendor: Rizzini
   Product Type: Shotgun
   Availability: Available
@@ -991,7 +961,7 @@
     Availability: Available
     Price: $3,221.40 USD
 - [Bergara Premier Series Barreled Action 300 Win Mag](https://christianvigilant.com/products/bergara-premier-series-barreled-action-300-win-mag): BARRELED ACTION 300WIN #6 CUREBPBA34-300WM300 Win Mag
-  Updated: 2026-12-11T23:36:16Z
+  Updated: 2026-12-15T20:01:58Z
   Vendor: Bergara
   Product Type: Accessory-Actions
   Availability: Available
@@ -1020,21 +990,6 @@
   - [Premium Member](https://christianvigilant.com/products/magnum-research-desert-eagle-l5-357-magnum?variant=44450903163017)
     Availability: Available
     Price: $2,176.02 USD
-- [Magnum Research Desert Eagle L5 357 Magnum](https://christianvigilant.com/products/magnum-research-desert-eagle-l5-357-magnum-1): DESERT EAGLE L5 357MAG GRN 5"IMB / MIL-SPEC GREEN CERAKOTE357 Magnum
-  Updated: 2026-12-07T07:49:51Z
-  Vendor: Magnum Research
-  Product Type: Semi-Auto Pistol
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0659/2813/4793/files/mrdel5msggreenbcba.jpg?v=1748529169
-  - [Retail](https://christianvigilant.com/products/magnum-research-desert-eagle-l5-357-magnum-1?variant=44450717433993)
-    Availability: Available
-    Price: $2,797.67 USD
-  - [Member](https://christianvigilant.com/products/magnum-research-desert-eagle-l5-357-magnum-1?variant=44450903851145)
-    Availability: Available
-    Price: $2,582.14 USD
-  - [Premium Member](https://christianvigilant.com/products/magnum-research-desert-eagle-l5-357-magnum-1?variant=44450903883913)
-    Availability: Available
-    Price: $2,464.77 USD
 - [Rizzini Artemis 28 Gauge](https://christianvigilant.com/products/rizzini-artemis-28-gauge-1): BR552 28/29 BL/WD28 Gauge
   Updated: 2026-12-07T07:49:53Z
   Vendor: Rizzini
@@ -1066,7 +1021,7 @@
     Availability: Available
     Price: $12,852.84 USD
 - [Rizzini BR110 Sporter IPS 12 Gauge](https://christianvigilant.com/products/rizzini-br110-sporter-ips-12-gauge): BR110 SPORTER IPS 12/30 BL/WD12 Gauge
-  Updated: 2026-12-07T07:49:53Z
+  Updated: 2026-12-15T19:13:16Z
   Vendor: Rizzini
   Product Type: Shotgun
   Availability: Available
@@ -1096,7 +1051,7 @@
     Availability: Available
     Price: $3,157.40 USD
 - [Savage Arms Axis 2 Pro Woodland 223 Rem](https://christianvigilant.com/products/savage-arms-axis-2-pro-woodland-223-rem-1): AXIS 2 CPT PRO WDLD 223REM LH32308223 Rem
-  Updated: 2026-12-07T07:49:54Z
+  Updated: 2026-12-17T16:58:28Z
   Vendor: Savage Arms
   Product Type: Rifle
   Availability: Available
@@ -1110,23 +1065,8 @@
   - [Premium Member](https://christianvigilant.com/products/savage-arms-axis-2-pro-woodland-223-rem-1?variant=44450907390089)
     Availability: Available
     Price: $500.57 USD
-- [Savage Arms Axis 2 Pro Woodland 223 Rem](https://christianvigilant.com/products/savage-arms-axis-2-pro-woodland-223-rem-2): AXIS 2 PRO WDLD 223REM 20" LH32290223 Rem
-  Updated: 2026-12-07T07:49:57Z
-  Vendor: Savage Arms
-  Product Type: Rifle
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0659/2813/4793/files/axis2prowoodlandlc752_afb65ba1-8d36-4769-b259-c9a1095a00ca.jpg?v=1748529261
-  - [Retail](https://christianvigilant.com/products/savage-arms-axis-2-pro-woodland-223-rem-2?variant=44450722218121)
-    Availability: Available
-    Price: $626.05 USD
-  - [Member](https://christianvigilant.com/products/savage-arms-axis-2-pro-woodland-223-rem-2?variant=44450909749385)
-    Availability: Available
-    Price: $524.40 USD
-  - [Premium Member](https://christianvigilant.com/products/savage-arms-axis-2-pro-woodland-223-rem-2?variant=44450909782153)
-    Availability: Available
-    Price: $500.57 USD
 - [Savage Arms Axis 2 Pro Woodland 350 Legend](https://christianvigilant.com/products/savage-arms-axis-2-pro-woodland-350-legend): AXIS 2 CPT PRO WDLD 350LEG LH32313350 Legend
-  Updated: 2026-12-12T13:17:02Z
+  Updated: 2026-12-18T21:02:55Z
   Vendor: Savage Arms
   Product Type: Rifle
   Availability: Available
@@ -1140,23 +1080,23 @@
   - [Premium Member](https://christianvigilant.com/products/savage-arms-axis-2-pro-woodland-350-legend?variant=44450910044297)
     Availability: Available
     Price: $500.57 USD
-- [Savage Arms 110 Pro Pursuit Rifle 7MM PRC](https://christianvigilant.com/products/savage-arms-110-pro-pursuit-rifle-7mm-prc): 110 PRO PURSUIT 7PRC CAMO58164 | PROOF RESEARCH BARREL7MM PRC
-  Updated: 2026-12-13T07:49:01Z
-  Vendor: Savage Arms
+- [Weatherby 307 Hush 6.5 Creedmoor](https://christianvigilant.com/products/weatherby-307-hush-6-5-creedmoor): 307 HUSH 6.5CR 22" ADJMAGPUL BOTTOM METAL/MAGAZINE6.5 Creedmoor
+  Updated: 2026-12-14T16:58:56Z
+  Vendor: Weatherby
   Product Type: Rifle
   Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0659/2813/4793/files/110ppr48a8_ecd28adc-7ca5-412c-9c59-15a9b5c8ba62.jpg?v=1748529284
-  - [Retail](https://christianvigilant.com/products/savage-arms-110-pro-pursuit-rifle-7mm-prc?variant=44450723201161)
+  Image: https://cdn.shopify.com/s/files/1/0659/2813/4793/files/307hush65ca_0b2c7aec-5ad0-41ab-82ae-ff54dea9e58c.jpg?v=1748529278
+  - [Retail](https://christianvigilant.com/products/weatherby-307-hush-6-5-creedmoor?variant=44450723070089)
     Availability: Available
-    Price: $2,374.05 USD
-  - [Member](https://christianvigilant.com/products/savage-arms-110-pro-pursuit-rifle-7mm-prc?variant=44450910503049)
+    Price: $1,281.55 USD
+  - [Member](https://christianvigilant.com/products/weatherby-307-hush-6-5-creedmoor?variant=44450910339209)
     Availability: Available
-    Price: $2,014.12 USD
-  - [Premium Member](https://christianvigilant.com/products/savage-arms-110-pro-pursuit-rifle-7mm-prc?variant=44450910535817)
+    Price: $1,174.57 USD
+  - [Premium Member](https://christianvigilant.com/products/weatherby-307-hush-6-5-creedmoor?variant=44450910371977)
     Availability: Available
-    Price: $1,922.57 USD
+    Price: $1,121.18 USD
 - [Weatherby Mark V Backcountry Guide 240 WBY Mag](https://christianvigilant.com/products/weatherby-mark-v-backcountry-guide-240-wby-mag): MARK V BC GUIDE 240WBY 22"240 WBY Mag
-  Updated: 2026-12-10T01:12:03Z
+  Updated: 2026-12-15T19:17:40Z
   Vendor: Weatherby
   Product Type: Rifle
   Availability: Available
@@ -1171,7 +1111,7 @@
     Availability: Available
     Price: $2,741.85 USD
 - [Weatherby Mark V Backcountry Guide 257 WBY Mag](https://christianvigilant.com/products/weatherby-mark-v-backcountry-guide-257-wby-mag): MARK V BC GUIDE 257WBY 24"257 WBY Mag
-  Updated: 2026-12-07T13:10:10Z
+  Updated: 2026-12-15T20:02:23Z
   Vendor: Weatherby
   Product Type: Rifle
   Availability: Available
@@ -1186,7 +1126,7 @@
     Availability: Available
     Price: $2,741.85 USD
 - [Savage Arms Axis 2 XP 223 Rem](https://christianvigilant.com/products/savage-arms-axis-2-xp-223-rem-1): AXIS 2 223REM WOOD 22" PKG LH32268223 Rem
-  Updated: 2026-12-11T23:51:26Z
+  Updated: 2026-12-18T16:54:23Z
   Vendor: Savage Arms
   Product Type: Rifle
   Availability: Available
@@ -1200,38 +1140,38 @@
   - [Premium Member](https://christianvigilant.com/products/savage-arms-axis-2-xp-223-rem-1?variant=44450911027337)
     Availability: Available
     Price: $571.78 USD
-- [Savage Arms Axis 2 XP 7mm-08](https://christianvigilant.com/products/savage-arms-axis-2-xp-7mm-08): AXIS 2 7MM08 BL/GRY PKG LH322087mm-08
-  Updated: 2026-12-07T14:58:38Z
+- [Savage Arms Axis 2 XP 25-06](https://christianvigilant.com/products/savage-arms-axis-2-xp-25-6): AXIS 2 25-06 BL/GRY PKG LH3221225-06
+  Updated: 2026-12-16T23:48:38Z
   Vendor: Savage Arms
   Product Type: Rifle
   Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0659/2813/4793/files/axis2xpgrayl1645.jpg?v=1748529316
-  - [Retail](https://christianvigilant.com/products/savage-arms-axis-2-xp-7mm-08?variant=44450724675721)
+  Image: https://cdn.shopify.com/s/files/1/0659/2813/4793/files/axis2xpgrayl1645_b50e15c7-ad86-4020-8de4-4e0c603d117a.jpg?v=1748529322
+  - [Retail](https://christianvigilant.com/products/savage-arms-axis-2-xp-25-6?variant=44450726412425)
     Availability: Available
     Price: $569.05 USD
-  - [Member](https://christianvigilant.com/products/savage-arms-axis-2-xp-7mm-08?variant=44450911256713)
+  - [Member](https://christianvigilant.com/products/savage-arms-axis-2-xp-25-6?variant=44450911387785)
     Availability: Available
     Price: $476.53 USD
-  - [Premium Member](https://christianvigilant.com/products/savage-arms-axis-2-xp-7mm-08?variant=44450911289481)
+  - [Premium Member](https://christianvigilant.com/products/savage-arms-axis-2-xp-25-6?variant=44450911420553)
     Availability: Available
     Price: $454.87 USD
-- [Savage Arms Axis 2 XP 7mm-08](https://christianvigilant.com/products/savage-arms-axis-2-xp-7mm-9): AXIS 2 7MM08 WOOD 22" PKG LH322727mm-08
-  Updated: 2026-12-12T21:17:41Z
+- [Savage Arms Axis 2 Compact XP 400 Legend](https://christianvigilant.com/products/savage-arms-axis-2-compact-xp-400-legend): AXIS 2 CPT 400LEG GRY PKG LH32256400 Legend
+  Updated: 2026-12-19T03:12:28Z
   Vendor: Savage Arms
   Product Type: Rifle
   Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0659/2813/4793/files/axisxphardwoodlcee3_b009737c-6c0f-4192-a26e-bbffd1f44b8e.jpg?v=1748529327
-  - [Retail](https://christianvigilant.com/products/savage-arms-axis-2-xp-7mm-9?variant=44450726805641)
+  Image: https://cdn.shopify.com/s/files/1/0659/2813/4793/files/axis2compactgraylh8328.jpg?v=1748529342
+  - [Retail](https://christianvigilant.com/products/savage-arms-axis-2-compact-xp-400-legend?variant=44450727690377)
     Availability: Available
-    Price: $711.55 USD
-  - [Member](https://christianvigilant.com/products/savage-arms-axis-2-xp-7mm-9?variant=44450912272521)
+    Price: $569.05 USD
+  - [Member](https://christianvigilant.com/products/savage-arms-axis-2-compact-xp-400-legend?variant=44450912895113)
     Availability: Available
-    Price: $599.01 USD
-  - [Premium Member](https://christianvigilant.com/products/savage-arms-axis-2-xp-7mm-9?variant=44450912305289)
+    Price: $476.53 USD
+  - [Premium Member](https://christianvigilant.com/products/savage-arms-axis-2-compact-xp-400-legend?variant=44450912927881)
     Availability: Available
-    Price: $571.78 USD
+    Price: $454.87 USD
 - [Savage Arms Axis 2 Compact XP 400 Legend](https://christianvigilant.com/products/savage-arms-axis-2-compact-xp-400-legend-2): AXIS 2 CPT 400LEG GRN PKG LH32242400 Legend
-  Updated: 2026-12-09T05:22:39Z
+  Updated: 2026-12-19T07:56:14Z
   Vendor: Savage Arms
   Product Type: Rifle
   Availability: Available
@@ -1245,31 +1185,16 @@
   - [Premium Member](https://christianvigilant.com/products/savage-arms-axis-2-compact-xp-400-legend-2?variant=44450913943689)
     Availability: Available
     Price: $454.87 USD
-- [Christensen Arms Mesa Long Range 6.5 PRC](https://christianvigilant.com/products/christensen-arms-mesa-long-range-6-5-prc): MESA LR 6.5PRC TUNG/BLK 26"801-02011-006.5 PRC
-  Updated: 2026-12-07T07:50:07Z
-  Vendor: Christensen Arms
-  Product Type: Rifle
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0659/2813/4793/files/MESALR_e71c378b-843d-40c2-bd91-d09e7745c44b.jpg?v=1748529427
-  - [Retail](https://christianvigilant.com/products/christensen-arms-mesa-long-range-6-5-prc?variant=44430454227081)
-    Availability: Available
-    Price: $1,599.99 USD
-  - [Member](https://christianvigilant.com/products/christensen-arms-mesa-long-range-6-5-prc?variant=44448930955401)
-    Availability: Available
-    Price: $1,505.23 USD
-  - [Premium Member](https://christianvigilant.com/products/christensen-arms-mesa-long-range-6-5-prc?variant=44448930988169)
-    Availability: Available
-    Price: $1,436.81 USD
 [List Continued](https://christianvigilant.com/a/llms-agent/llms.txt?shop=christian-vigilant-arms.myshopify.com&type=PRODUCTS&cursor=eyJsYXN0X2lkIjo4MTMxMjA2MDIxMjU3LCJsYXN0X3ZhbHVlIjoiODEzMTIwNjAyMTI1NyJ9)
 
 ## Collections
 
 - [Latest Collections](https://christianvigilant.com/collections/latest-collections)
-  Updated: 2026-12-07T07:49:24Z
+  Updated: 2026-12-20T12:17:42Z
   Total Products: 18
 - [All](https://christianvigilant.com/collections/all)
-  Updated: 2026-12-14T00:47:34Z
-  Total Products: 87966
+  Updated: 2026-12-20T12:17:42Z
+  Total Products: 79418
 - [Armory Packages](https://christianvigilant.com/collections/curated-armory-packages): blah blah blah
   Updated: 2026-12-07T07:49:24Z
   Total Products: 4
@@ -1280,155 +1205,155 @@
   Updated: 2026-12-12T23:17:44Z
   Total Products: 14
 - [Become A Christian Vigilant](https://christianvigilant.com/collections/memberships)
-  Updated: 2026-12-07T07:49:25Z
+  Updated: 2026-12-20T12:17:42Z
   Total Products: 4
 - [Special Allocation Products](https://christianvigilant.com/collections/special-allocation-products)
-  Updated: 2026-12-14T00:47:34Z
-  Total Products: 2928
+  Updated: 2026-12-19T07:15:09Z
+  Total Products: 2544
 - [On  Products](https://christianvigilant.com/collections/on--products)
-  Updated: 2026-12-14T00:47:34Z
-  Total Products: 18757
+  Updated: 2026-12-20T08:08:22Z
+  Total Products: 18398
 - [Shotguns for Home Defense](https://christianvigilant.com/collections/shotguns): Equip your armory with a high-quality shotgun for home defense. Discover reliable models built for safety and performance. Shop the collection now.
-  Updated: 2026-12-13T23:47:40Z
-  Total Products: 9046
+  Updated: 2026-12-19T11:35:04Z
+  Total Products: 3834
 - [Muzzleloader](https://christianvigilant.com/collections/muzzleloader)
-  Updated: 2026-12-13T14:41:07Z
+  Updated: 2026-12-18T10:51:49Z
   Total Products: 101
 - [Revolver](https://christianvigilant.com/collections/revolver)
-  Updated: 2026-12-14T00:47:34Z
-  Total Products: 1248
+  Updated: 2026-12-19T07:15:06Z
+  Total Products: 1309
 - [Rifle](https://christianvigilant.com/collections/rifle)
-  Updated: 2026-12-14T00:47:33Z
-  Total Products: 10195
+  Updated: 2026-12-19T09:12:05Z
+  Total Products: 8808
 - [Semi-Auto Pistol](https://christianvigilant.com/collections/semi-auto-pistol)
-  Updated: 2026-12-14T00:47:31Z
-  Total Products: 5696
+  Updated: 2026-12-19T08:30:07Z
+  Total Products: 4588
 - [Specialty Handgun](https://christianvigilant.com/collections/specialty-handgun)
-  Updated: 2026-12-13T14:41:20Z
-  Total Products: 184
+  Updated: 2026-12-19T07:26:52Z
+  Total Products: 190
 - [Lights](https://christianvigilant.com/collections/lights)
-  Updated: 2026-12-14T00:07:36Z
-  Total Products: 332
+  Updated: 2026-12-18T02:56:51Z
+  Total Products: 335
 - [Magazines](https://christianvigilant.com/collections/magazines)
-  Updated: 2026-12-14T00:17:37Z
-  Total Products: 3791
+  Updated: 2026-12-20T08:08:14Z
+  Total Products: 3717
 - [Field Glasses](https://christianvigilant.com/collections/field-glasses)
-  Updated: 2026-12-13T14:00:10Z
-  Total Products: 94
+  Updated: 2026-12-18T10:52:57Z
+  Total Products: 97
 - [Gun Parts](https://christianvigilant.com/collections/gun-parts)
-  Updated: 2026-12-14T00:37:39Z
-  Total Products: 1760
+  Updated: 2026-12-20T08:08:06Z
+  Total Products: 1808
 - [Miscellaneous Accessories](https://christianvigilant.com/collections/miscellaneous-accessories)
-  Updated: 2026-12-13T20:07:42Z
-  Total Products: 632
+  Updated: 2026-12-18T10:35:56Z
+  Total Products: 666
 - [Knives](https://christianvigilant.com/collections/knives)
   Updated: 2026-12-07T07:49:25Z
   Total Products: 3
 - [Parts](https://christianvigilant.com/collections/parts)
-  Updated: 2026-12-13T14:16:08Z
-  Total Products: 172
+  Updated: 2026-12-17T13:22:28Z
+  Total Products: 180
 - [Scope Parts](https://christianvigilant.com/collections/scope-parts)
-  Updated: 2026-12-13T02:47:24Z
+  Updated: 2026-12-18T02:55:53Z
   Total Products: 133
 - [Accessories](https://christianvigilant.com/collections/accessories)
-  Updated: 2026-12-14T00:37:39Z
-  Total Products: 49369
+  Updated: 2026-12-20T12:17:42Z
+  Total Products: 48225
 - [Optics](https://christianvigilant.com/collections/optics)
-  Updated: 2026-12-14T00:17:34Z
-  Total Products: 1244
+  Updated: 2026-12-19T08:22:08Z
+  Total Products: 1344
 - [Trick It Out](https://christianvigilant.com/collections/trick-it-out)
-  Updated: 2026-12-12T23:17:44Z
+  Updated: 2026-12-17T00:52:41Z
   Total Products: 34
 - [Gun](https://christianvigilant.com/collections/gun): test
-  Updated: 2026-12-13T12:17:37Z
+  Updated: 2026-12-20T12:17:42Z
   Total Products: 1
 - [](https://christianvigilant.com/collections/-new)
-  Updated: 2026-12-14T00:47:34Z
-  Total Products: 35306
+  Updated: 2026-12-20T08:08:25Z
+  Total Products: 29499
 - [Smart Products Filter Index - Do not delete](https://christianvigilant.com/collections/globofilter-best--products-index)
-  Updated: 2026-12-14T00:47:34Z
-  Total Products: 91281
+  Updated: 2026-12-20T12:17:42Z
+  Total Products: 79423
 - [Optic](https://christianvigilant.com/collections/optic)
-  Updated: 2026-12-12T10:17:07Z
+  Updated: 2026-12-17T13:22:25Z
   Total Products: 17
 - [Default Member](https://christianvigilant.com/collections/default-member)
-  Updated: 2026-12-14T00:47:34Z
-  Total Products: 91199
+  Updated: 2026-12-20T12:17:42Z
+  Total Products: 79341
 - [Pre-Built AR-15 Packages](https://christianvigilant.com/collections/ready-to-ship-ar-15-builds)
   Updated: 2026-12-07T07:49:26Z
   Total Products: 7
 - [Mandatory Fees](https://christianvigilant.com/collections/mandatory-fees)
-  Updated: 2026-12-13T12:17:37Z
+  Updated: 2026-12-20T12:17:42Z
   Total Products: 2
 - [Actions](https://christianvigilant.com/collections/actions)
-  Updated: 2026-12-12T00:57:06Z
+  Updated: 2026-12-15T22:26:49Z
   Total Products: 29
 - [Combo](https://christianvigilant.com/collections/combo)
-  Updated: 2026-12-12T03:57:24Z
+  Updated: 2026-12-14T22:37:23Z
   Total Products: 16
 - [Fire Control Unit](https://christianvigilant.com/collections/fire-control-unit)
-  Updated: 2026-12-07T07:49:26Z
-  Total Products: 4
+  Updated: 2026-12-16T16:35:23Z
+  Total Products: 5
 - [Frames](https://christianvigilant.com/collections/frames)
-  Updated: 2026-12-09T23:05:07Z
+  Updated: 2026-12-18T00:27:25Z
   Total Products: 4
 - [Lowers](https://christianvigilant.com/collections/lowers)
-  Updated: 2026-12-13T14:37:59Z
-  Total Products: 113
+  Updated: 2026-12-19T08:41:37Z
+  Total Products: 107
 - [Other Firearm](https://christianvigilant.com/collections/other-firearm)
-  Updated: 2026-12-13T05:17:27Z
+  Updated: 2026-12-16T07:37:34Z
   Total Products: 16
 - [Receiver Sets](https://christianvigilant.com/collections/receiver-sets)
-  Updated: 2026-12-13T14:36:44Z
+  Updated: 2026-12-16T05:56:52Z
   Total Products: 23
 - [Ammunition](https://christianvigilant.com/collections/ammunition)
-  Updated: 2026-12-12T08:08:32Z
-  Total Products: 5960
+  Updated: 2026-12-20T08:08:21Z
+  Total Products: 5728
 - [Barrels](https://christianvigilant.com/collections/barrels)
-  Updated: 2026-12-13T21:17:33Z
-  Total Products: 271
+  Updated: 2026-12-19T05:36:52Z
+  Total Products: 272
 - [Batteries](https://christianvigilant.com/collections/batteries)
-  Updated: 2026-12-12T22:17:34Z
-  Total Products: 18
+  Updated: 2026-12-16T18:05:49Z
+  Total Products: 21
 - [Binoculars](https://christianvigilant.com/collections/binoculars)
-  Updated: 2026-12-13T14:00:10Z
-  Total Products: 74
+  Updated: 2026-12-18T10:52:57Z
+  Total Products: 77
 - [Bipods](https://christianvigilant.com/collections/bipods)
-  Updated: 2026-12-13T13:25:57Z
-  Total Products: 35
+  Updated: 2026-12-17T00:26:21Z
+  Total Products: 34
 - [Bolts](https://christianvigilant.com/collections/bolts)
-  Updated: 2026-12-10T22:07:16Z
+  Updated: 2026-12-17T00:52:40Z
   Total Products: 6
 - [Braces](https://christianvigilant.com/collections/braces)
-  Updated: 2026-12-11T21:31:35Z
+  Updated: 2026-12-16T01:40:46Z
   Total Products: 8
 - [Cases](https://christianvigilant.com/collections/cases)
-  Updated: 2026-12-10T04:05:18Z
-  Total Products: 23
+  Updated: 2026-12-16T15:40:13Z
+  Total Products: 24
 - [Charging Handles](https://christianvigilant.com/collections/charging-handles): Shop AR-15 and AR-10 charging handles, including ambidextrous, extended-latch and gas-reducing options for 5.56 and .308 rifle platforms and builds today.
-  Updated: 2026-12-13T14:16:53Z
+  Updated: 2026-12-19T08:47:38Z
   Total Products: 66
 - [Cleaning](https://christianvigilant.com/collections/cleaning)
-  Updated: 2026-12-12T02:56:34Z
+  Updated: 2026-12-16T01:02:24Z
   Total Products: 14
 - [Flash Hiders](https://christianvigilant.com/collections/flash-hiders)
-  Updated: 2026-12-13T14:18:29Z
-  Total Products: 64
+  Updated: 2026-12-17T00:52:43Z
+  Total Products: 67
 - [Grips](https://christianvigilant.com/collections/grips)
-  Updated: 2026-12-13T14:22:23Z
-  Total Products: 150
+  Updated: 2026-12-19T05:36:06Z
+  Total Products: 178
 - [Handguards](https://christianvigilant.com/collections/handguards)
-  Updated: 2026-12-13T13:25:54Z
+  Updated: 2026-12-16T21:35:47Z
   Total Products: 44
 - [Holsters](https://christianvigilant.com/collections/holsters)
-  Updated: 2026-12-13T14:27:30Z
+  Updated: 2026-12-18T01:18:11Z
   Total Products: 29
 - [Kits](https://christianvigilant.com/collections/kits)
-  Updated: 2026-12-13T14:27:17Z
-  Total Products: 72
+  Updated: 2026-12-18T01:17:58Z
+  Total Products: 79
 - [Lasers and Sights](https://christianvigilant.com/collections/lasers-and-sights)
-  Updated: 2026-12-13T20:07:42Z
-  Total Products: 712
+  Updated: 2026-12-19T08:50:13Z
+  Total Products: 725
 - [Lights and Lasers](https://christianvigilant.com/collections/lights-and-lasers)
   Updated: 2026-12-09T01:55:24Z
   Total Products: 2
@@ -1445,143 +1370,143 @@
   Updated: 2026-12-07T07:49:27Z
   Total Products: 1
 - [Muzzle Brakes](https://christianvigilant.com/collections/muzzle-brakes)
-  Updated: 2026-12-13T14:22:04Z
+  Updated: 2026-12-19T05:36:08Z
   Total Products: 110
 - [Rails](https://christianvigilant.com/collections/rails)
-  Updated: 2026-12-13T06:47:10Z
+  Updated: 2026-12-18T17:11:03Z
   Total Products: 52
 - [Range Finders](https://christianvigilant.com/collections/range-finders)
-  Updated: 2026-12-11T11:25:27Z
+  Updated: 2026-12-15T21:52:13Z
   Total Products: 18
 - [Range Finding Bino](https://christianvigilant.com/collections/range-finding-bino)
   Updated: 2026-12-07T07:49:27Z
   Total Products: 13
 - [Rings/Mounts/Bases](https://christianvigilant.com/collections/rings-mounts-bases)
-  Updated: 2026-12-13T02:47:24Z
+  Updated: 2026-12-18T02:55:53Z
   Total Products: 133
 - [Safeties](https://christianvigilant.com/collections/safeties)
   Updated: 2026-12-09T12:12:11Z
   Total Products: 7
 - [Scopes](https://christianvigilant.com/collections/scopes)
-  Updated: 2026-12-14T00:17:34Z
-  Total Products: 447
+  Updated: 2026-12-18T10:53:39Z
+  Total Products: 520
 - [Silencer Accessories](https://christianvigilant.com/collections/silencer-accessories)
-  Updated: 2026-12-13T14:26:54Z
-  Total Products: 469
+  Updated: 2026-12-18T10:52:20Z
+  Total Products: 478
 - [Slide Assemblies](https://christianvigilant.com/collections/slide-assemblies)
-  Updated: 2026-12-10T22:27:05Z
-  Total Products: 13
+  Updated: 2026-12-17T13:22:23Z
+  Total Products: 15
 - [Slides](https://christianvigilant.com/collections/slides)
   Updated: 2026-12-07T07:49:28Z
   Total Products: 3
 - [Slings and Swivels](https://christianvigilant.com/collections/slings-and-swivels)
-  Updated: 2026-12-13T13:26:02Z
-  Total Products: 53
+  Updated: 2026-12-16T21:35:43Z
+  Total Products: 52
 - [Spotting Scopes](https://christianvigilant.com/collections/spotting-scopes)
-  Updated: 2026-12-12T02:47:38Z
-  Total Products: 112
+  Updated: 2026-12-19T08:38:27Z
+  Total Products: 97
 - [Stocks](https://christianvigilant.com/collections/stocks)
-  Updated: 2026-12-13T20:07:40Z
-  Total Products: 190
+  Updated: 2026-12-16T21:45:43Z
+  Total Products: 192
 - [Tools](https://christianvigilant.com/collections/tools-1)
   Updated: 2026-12-11T01:37:24Z
   Total Products: 11
 - [Triggers](https://christianvigilant.com/collections/triggers)
-  Updated: 2026-12-14T00:37:39Z
-  Total Products: 37
+  Updated: 2026-12-18T02:57:27Z
+  Total Products: 38
 - [Uppers](https://christianvigilant.com/collections/uppers)
-  Updated: 2026-12-13T14:40:50Z
-  Total Products: 53
+  Updated: 2026-12-18T17:11:20Z
+  Total Products: 60
 - [Rifles for Hunting, Tactical & Home Defense](https://christianvigilant.com/collections/rifles): Shop rifles for  for hunting, sport shooting, and responsible home defense. Browse tactical, semi-automatic, and AR-style rifles at Christian Vigilant.
-  Updated: 2026-12-14T00:17:42Z
-  Total Products: 5233
+  Updated: 2026-12-20T08:08:20Z
+  Total Products: 4372
 - [CVA Weapons](https://christianvigilant.com/collections/cva-weapons)
   Updated: 2026-12-07T07:49:28Z
   Total Products: 12
 - [](https://christianvigilant.com/collections/)
-  Updated: 2026-12-14T00:47:34Z
-  Total Products: 17372
+  Updated: 2026-12-19T11:35:04Z
+  Total Products: 18217
 - [Short Barreled Rifles](https://christianvigilant.com/collections/short-barreled-rifles)
-  Updated: 2026-12-11T13:42:13Z
-  Total Products: 56
+  Updated: 2026-12-20T04:47:04Z
+  Total Products: 59
 - [Used ](https://christianvigilant.com/collections/used-)
-  Updated: 2026-12-11T21:16:28Z
-  Total Products: 443
+  Updated: 2026-12-19T08:43:55Z
+  Total Products: 420
 - [CA Compliant](https://christianvigilant.com/collections/ca-compliant)
-  Updated: 2026-12-13T13:52:45Z
-  Total Products: 401
+  Updated: 2026-12-19T08:47:01Z
+  Total Products: 376
 - [Suppressors](https://christianvigilant.com/collections/suppressors): Shop suppressors for 9mm, 22LR, 5.56, .223, .308, .30 cal and 300 Blackout. Explore rifle, pistol and rimfire suppressors for hunting and range use.
-  Updated: 2026-12-12T08:08:17Z
-  Total Products: 570
+  Updated: 2026-12-20T08:08:06Z
+  Total Products: 526
 - [Suppressors Accessories](https://christianvigilant.com/collections/suppressors-accessories)
-  Updated: 2026-12-12T03:36:27Z
-  Total Products: 334
+  Updated: 2026-12-19T08:49:58Z
+  Total Products: 309
 - [Suppressors & Parts](https://christianvigilant.com/collections/suppressors-parts)
-  Updated: 2026-12-12T08:08:17Z
-  Total Products: 904
+  Updated: 2026-12-20T08:08:06Z
+  Total Products: 835
 - [Reliable Handgun Ammunition](https://christianvigilant.com/collections/handgun-ammunition): Find affordable handgun ammunition without compromising on quality. Explore top brands, compare options and grab the best deals today!
-  Updated: 2026-12-12T08:08:20Z
-  Total Products: 1479
+  Updated: 2026-12-20T04:47:03Z
+  Total Products: 1428
 - [High-Quality Rifle Ammunition](https://christianvigilant.com/collections/rifle-ammunition): Shop premium rifle ammunition, including rifle cartridges, rifle bullets, and rifle ammo. Reliable, accurate, and affordable options. Order now!
-  Updated: 2026-12-12T08:08:32Z
-  Total Products: 2327
+  Updated: 2026-12-19T08:51:34Z
+  Total Products: 2187
 - [Shotgun Ammunition](https://christianvigilant.com/collections/shotgun-ammunition): Upgrade your shooting with premium shotgun ammunition. Enjoy reliable performance, top quality and great prices. Browse now!
-  Updated: 2026-12-12T08:08:11Z
-  Total Products: 1918
+  Updated: 2026-12-20T08:08:21Z
+  Total Products: 1888
 - [Rimfire Ammunition](https://christianvigilant.com/collections/rimfire-ammunition)
-  Updated: 2026-12-11T19:35:37Z
-  Total Products: 271
+  Updated: 2026-12-19T08:27:25Z
+  Total Products: 260
 - [Rifle Scopes](https://christianvigilant.com/collections/rifle-scopes): Rifle scopes help hunters and responsible firearm owners get a clearer sight picture, identify targets with greater confidence, and match an optic to the distances and conditions they actually face. The right hunting scope is not simply the model with the highest magnification. Glass quality, reticle design, eye relief, field of view, tube size, weight, parallax control, and low-light performance can matter just as much. Christian Vigilant’s rifle scopes collection covers a wide range of optics, from conventional variable-power scopes to thermal rifle scopes and digital day/night models. That makes it useful for shoppers comparing hunting rifle scopes, tactical scopes, predator-hunting optics, and specialized scopes for low-light field use. What Should You Look for When Choosing a Rifle Scope? A good rifle scope should match the firearm, intended use, and normal engagement distance. Hunters working in timber often value a wider field of view and lower starting magnification, while open-country hunters may prefer additional top-end magnification for clearer observation at distance. How Much Magnification Does a Hunting Scope Need? Common variable-power formats such as 3-9x, 4-12x, 4-16x, and 3-18x cover many hunting situations. Lower magnification helps with a wider field of view, while higher magnification can help when confirming detail farther away. A long-range rifle scope may also include side-focus parallax adjustment and more detailed elevation and windage controls. The current collection includes examples such as the Riton X1 Primal 4-16x44 SFP and Riton 7 Conquer 3-18x50 FFP, alongside digital and thermal models. These options show why the best rifle scope depends on how and where it will be used rather than a single magnification number. Why Do Objective Lens Size, Eye Relief, and Field of View Matter? The objective lens is the front lens of the riflescope. Larger objectives can support a brighter image, but they may also require taller scope rings and add weight. Eye relief is the distance between the shooter’s eye and ocular lens where a full sight picture is visible. Adequate eye relief is especially important on heavier-recoiling hunting rifles. Which Rifle Scopes Are Best for Hunting? The best rifle scopes for hunting balance usable magnification, clear glass, dependable adjustments, manageable weight, and a reticle that remains easy to read in changing light. Hunters should choose around actual conditions rather than buying by magnification alone. What Makes a Good Deer Hunting Scope? Search phrases such as best rifle scopes for deer hunting and rifle scopes for hunting often lead shoppers toward 3-9x, 2.5-10x, 4-12x, or similar configurations. A reticle with adjustable lighting may help in dim conditions, while a simple non-lighted reticle can keep the sight picture clean. Look closely at lens coatings, scope weight, turret style, reticle pattern, and whether the scope uses a 1-inch, 30mm, or 34mm main tube. Mounts and rings must match the tube diameter and firearm platform. When Do Thermal and Night Vision Rifle Scopes Make Sense? Thermal rifle scopes and night vision rifle scopes serve a different role from standard daytime glass. The live collection currently features ATN ThOR 6 thermal scopes, Pulsar Trail and Thermion models, AGM Spectrum and Secutor optics, Nocpix RICO and BOLT scopes, plus other digital options. Thermal optics detect heat signatures, while digital night vision depends on available or supplemental infrared light. For legal predator or coyote hunting where permitted, compare sensor resolution, base magnification, objective size, battery runtime, recording features, and whether an LRF, or laser rangefinder, is built in. Always check local hunting rules before using thermal or night vision equipment in the field. Should You Choose a First Focal Plane or Second Focal Plane Scope? First focal plane, or FFP, scopes change the apparent reticle size as magnification changes, keeping reticle subtensions consistent through the zoom range. Second focal plane, or SFP, reticles stay visually the same size as magnification changes. Both designs have a place in hunting rifle scopes. FFP rifle scopes are often preferred by users who rely on reticle-based holds at different magnifications. SFP scopes remain popular for hunting because the reticle stays easy to see. The right choice depends on how much you use holdover references and how simple you want the sight picture to remain. What Do MOA, MRAD, BDC, and Reticle Lighting Mean? MOA and MRAD are angular measurement systems used for reticle markings and turret adjustments. A BDC reticle uses reference points intended to help account for bullet drop at longer distances. Reticle lighting adds a visible aiming point or reticle section for dark backgrounds or fading light. Before buying, confirm that the turret system and reticle use matching units whenever possible. Also check whether the optic has capped or exposed turrets, a zero-stop feature, and adjustable parallax. What Should Shoppers Comparing Vortex Rifle Scopes Look For? Vortex rifle scopes are a high-interest search category, and shoppers using that phrase are often comparing the same features that matter across other hunting optics: magnification range, glass clarity, reticle type, eye relief, durability, weight, and warranty support. If your search began with Vortex rifle scopes, compare those specifications against the available Riton, Burris, ATN, Pulsar, AGM, Nocpix, and other rifle scope options in the collection. Rather than treating one brand name as the answer, focus on whether the optic suits your rifle, hunting environment, mounting system, and expected distance. That approach is more useful when comparing the best rifle scopes across different price ranges. Can One Rifle Scope Work for Hunting and Preparedness? Some rifle scopes can serve more than one lawful sporting or preparedness role, but setup should always begin with safe handling, training, secure storage, positive target identification, and knowledge of local law. For general field use, a lower-power variable scope can offer a useful mix of field of view and magnification. Higher-magnification tactical scopes and precision optics are better suited to users who actually need their added adjustment range and reticle detail. For hunting, choose the scope around terrain, game, light conditions, rifle weight, and expected distance. For preparedness, reliability, simple controls, battery planning for electronic optics, and familiarity through regular training matter more than adding features that will rarely be used. How Do You Match a Rifle Scope to Your Rifle? Start with the firearm and mounting system. Confirm rail compatibility, ring diameter, objective , eye relief, and the amount of mounting space available on the scope tube. Then compare magnification, reticle, focal plane, parallax, adjustment units, total weight, and weather resistance. A shotgun scope, rimfire scope, centerfire hunting scope, LPVO, thermal scope, and night vision scope may look similar on a product grid, but they are built around different use cases. Reading manufacturer specifications before purchase helps prevent fit problems and makes it easier to choose a rifle scope for the intended role. Christian Vigilant’s Rifle Scopes collection gives hunters and responsible owners access to conventional, thermal, and digital optics across a wide price range. Whether you are searching for a hunting scope, tactical scope, deer hunting scope, long-range rifle scope, thermal rifle scope, or night vision rifle scope, compare the features that affect real field use and choose the optic that best matches your equipment, training, and legal application.
-  Updated: 2026-12-13T05:38:08Z
-  Total Products: 237
+  Updated: 2026-12-19T08:40:57Z
+  Total Products: 203
 - [Red Dot Sights](https://christianvigilant.com/collections/red-dot-sights): Shop red dot sights for pistols, rifles and shotguns. Compare compact reflex optics, reticle sizes, mounting options and trusted brands for varied platforms.
-  Updated: 2026-12-12T08:08:07Z
+  Updated: 2026-12-19T08:26:01Z
   Total Products: 210
 - [Pistol Scopes](https://christianvigilant.com/collections/pistol-scopes)
-  Updated: 2026-12-09T18:41:07Z
-  Total Products: 48
+  Updated: 2026-12-17T08:57:39Z
+  Total Products: 33
 - [Shotgun Scopes](https://christianvigilant.com/collections/shotgun-scopes)
   Updated: 2026-12-09T02:45:04Z
   Total Products: 7
 - [Archery Scopes](https://christianvigilant.com/collections/archery-scopes)
-  Updated: 2026-12-11T18:46:12Z
-  Total Products: 30
+  Updated: 2026-12-18T17:10:06Z
+  Total Products: 20
 - [Night Vision](https://christianvigilant.com/collections/night-vision)
-  Updated: 2026-12-07T07:49:29Z
-  Total Products: 84
+  Updated: 2026-12-19T08:40:57Z
+  Total Products: 71
 - [Thermal Imaging](https://christianvigilant.com/collections/thermal-imaging)
-  Updated: 2026-12-11T09:05:42Z
+  Updated: 2026-12-20T04:47:06Z
   Total Products: 10
 - [Scope Mounting](https://christianvigilant.com/collections/scope-mounting)
   Updated: 2026-12-07T07:49:29Z
   Total Products: 0
 - [Scope Accessories](https://christianvigilant.com/collections/scope-accessories)
-  Updated: 2026-12-07T07:49:29Z
-  Total Products: 15
+  Updated: 2026-12-19T07:59:58Z
+  Total Products: 12
 - [Binoculars & Monoculars](https://christianvigilant.com/collections/binoculars-monoculars)
-  Updated: 2026-12-07T07:49:29Z
-  Total Products: 3
+  Updated: 2026-12-17T08:46:01Z
+  Total Products: 1
 - [Rangefinders](https://christianvigilant.com/collections/rangefinders)
-  Updated: 2026-12-10T01:26:09Z
-  Total Products: 75
+  Updated: 2026-12-19T08:32:55Z
+  Total Products: 60
 - [Firearm Sights](https://christianvigilant.com/collections/firearm-sights)
   Updated: 2026-12-07T07:49:29Z
   Total Products: 0
 - [High-Performance  Lights](https://christianvigilant.com/collections/-lights): Looking for a reliable  light? Get powerful illumination and tactical performance you can trust. Don’t wait, upgrade your gear!
-  Updated: 2026-12-11T20:41:00Z
-  Total Products: 302
+  Updated: 2026-12-19T08:32:54Z
+  Total Products: 288
 - [Reloading](https://christianvigilant.com/collections/reloading)
-  Updated: 2026-12-11T16:08:26Z
-  Total Products: 185
+  Updated: 2026-12-20T08:08:18Z
+  Total Products: 184
 - [Presses & Kits](https://christianvigilant.com/collections/presses-kits)
   Updated: 2026-12-07T07:49:29Z
   Total Products: 0
 - [Primers](https://christianvigilant.com/collections/primers)
-  Updated: 2026-12-11T19:26:55Z
-  Total Products: 98
+  Updated: 2026-12-19T07:23:54Z
+  Total Products: 78
 - [Powder](https://christianvigilant.com/collections/powder)
-  Updated: 2026-12-13T13:57:00Z
-  Total Products: 892
+  Updated: 2026-12-19T08:50:46Z
+  Total Products: 868
 - [Tools & Gauges](https://christianvigilant.com/collections/tools-gauges)
   Updated: 2026-12-07T07:49:29Z
   Total Products: 0
@@ -1589,14 +1514,14 @@
   Updated: 2026-12-07T07:49:29Z
   Total Products: 0
 - [Brass](https://christianvigilant.com/collections/brass)
-  Updated: 2026-12-11T16:11:55Z
-  Total Products: 526
+  Updated: 2026-12-19T08:42:46Z
+  Total Products: 518
 - [Shotgun Reloading](https://christianvigilant.com/collections/shotgun-reloading)
   Updated: 2026-12-07T07:49:29Z
   Total Products: 0
 - [Dies](https://christianvigilant.com/collections/dies)
-  Updated: 2026-12-12T08:08:15Z
-  Total Products: 2153
+  Updated: 2026-12-20T08:08:18Z
+  Total Products: 2119
 - [Manuals & Software](https://christianvigilant.com/collections/manuals-software)
   Updated: 2026-12-07T07:49:29Z
   Total Products: 0
@@ -1610,8 +1535,8 @@
   Updated: 2026-12-07T07:49:30Z
   Total Products: 2
 - [Handgun Parts](https://christianvigilant.com/collections/handgun-parts)
-  Updated: 2026-12-07T07:49:30Z
-  Total Products: 2
+  Updated: 2026-12-17T08:26:36Z
+  Total Products: 1
 - [Rifle Parts](https://christianvigilant.com/collections/rifle-parts)
   Updated: 2026-12-07T07:49:30Z
   Total Products: 3
@@ -1628,8 +1553,8 @@
   Updated: 2026-12-07T07:49:30Z
   Total Products: 0
 - [Shooting](https://christianvigilant.com/collections/shooting)
-  Updated: 2026-12-13T08:08:25Z
-  Total Products: 624
+  Updated: 2026-12-19T08:39:46Z
+  Total Products: 595
 - [Holsters & Belts](https://christianvigilant.com/collections/holsters-belts)
   Updated: 2026-12-07T07:49:30Z
   Total Products: 0
@@ -1640,11 +1565,11 @@
   Updated: 2026-12-07T07:49:30Z
   Total Products: 0
 - [ & Ammo Storage](https://christianvigilant.com/collections/-ammo-storage)
-  Updated: 2026-12-07T07:49:30Z
+  Updated: 2026-12-15T05:38:19Z
   Total Products: 6
 - [Targets](https://christianvigilant.com/collections/targets)
-  Updated: 2026-12-12T08:08:06Z
-  Total Products: 572
+  Updated: 2026-12-19T08:25:23Z
+  Total Products: 550
 - [Tactical Gear](https://christianvigilant.com/collections/tactical-gear)
   Updated: 2026-12-07T07:49:30Z
   Total Products: 1
@@ -1658,26 +1583,26 @@
   Updated: 2026-12-07T07:49:30Z
   Total Products: 0
 - [Airguns](https://christianvigilant.com/collections/airguns)
-  Updated: 2026-12-11T16:51:10Z
-  Total Products: 33
+  Updated: 2026-12-19T07:31:10Z
+  Total Products: 30
 - [Airgun Handguns](https://christianvigilant.com/collections/airgun-handguns)
-  Updated: 2026-12-11T18:41:52Z
-  Total Products: 47
+  Updated: 2026-12-19T08:43:09Z
+  Total Products: 44
 - [Airgun Rifles](https://christianvigilant.com/collections/airgun-rifles)
-  Updated: 2026-12-11T16:51:30Z
-  Total Products: 127
+  Updated: 2026-12-19T08:29:20Z
+  Total Products: 106
 - [Pellets & BBs](https://christianvigilant.com/collections/pellets-bbs)
-  Updated: 2026-12-12T08:08:34Z
-  Total Products: 136
+  Updated: 2026-12-19T07:52:47Z
+  Total Products: 135
 - [Airgun Accessories](https://christianvigilant.com/collections/airgun-accessories)
-  Updated: 2026-12-11T18:41:56Z
-  Total Products: 62
+  Updated: 2026-12-19T07:52:46Z
+  Total Products: 61
 - [Muzzleloaders](https://christianvigilant.com/collections/muzzleloaders)
   Updated: 2026-12-07T07:49:30Z
   Total Products: 1
 - [Black Powder Rifles](https://christianvigilant.com/collections/black-powder-rifles)
-  Updated: 2026-12-13T13:57:00Z
-  Total Products: 45
+  Updated: 2026-12-19T08:49:38Z
+  Total Products: 35
 - [Black Powder Pistols](https://christianvigilant.com/collections/black-powder-pistols)
   Updated: 2026-12-07T07:49:31Z
   Total Products: 4
@@ -1685,32 +1610,32 @@
   Updated: 2026-12-07T07:49:31Z
   Total Products: 2
 - [Muzzleloader Bullets & Sabots](https://christianvigilant.com/collections/muzzleloader-bullets-sabots)
-  Updated: 2026-12-11T16:55:13Z
-  Total Products: 181
+  Updated: 2026-12-19T08:43:58Z
+  Total Products: 170
 - [Muzzleloader Cleaning & Accessories](https://christianvigilant.com/collections/muzzleloader-cleaning-accessories)
-  Updated: 2026-12-11T17:30:55Z
-  Total Products: 95
+  Updated: 2026-12-19T08:16:47Z
+  Total Products: 87
 - [Percussion Caps & Primers](https://christianvigilant.com/collections/percussion-caps-primers)
-  Updated: 2026-12-08T20:30:43Z
-  Total Products: 25
+  Updated: 2026-12-19T07:23:54Z
+  Total Products: 20
 - [Black Powder Substitutes](https://christianvigilant.com/collections/black-powder-substitutes)
-  Updated: 2026-12-11T16:08:35Z
+  Updated: 2026-12-19T07:37:44Z
   Total Products: 19
 - [Muzzleloader Ramrods](https://christianvigilant.com/collections/muzzleloader-ramrods)
-  Updated: 2026-12-08T22:30:59Z
-  Total Products: 23
+  Updated: 2026-12-19T07:38:59Z
+  Total Products: 22
 - [Breech & Wrenches](https://christianvigilant.com/collections/breech-wrenches)
-  Updated: 2026-12-11T17:30:58Z
+  Updated: 2026-12-19T08:12:30Z
   Total Products: 27
 - [Powder Measures](https://christianvigilant.com/collections/powder-measures)
-  Updated: 2026-12-11T18:11:08Z
-  Total Products: 420
+  Updated: 2026-12-19T08:42:56Z
+  Total Products: 411
 - [Shooting Patches & Wads](https://christianvigilant.com/collections/shooting-patches-wads)
-  Updated: 2026-12-09T05:02:54Z
-  Total Products: 12
+  Updated: 2026-12-19T07:37:24Z
+  Total Products: 9
 - [Muzzleloader Cappers & Speed Loaders](https://christianvigilant.com/collections/muzzleloader-cappers-speed-loaders)
-  Updated: 2026-12-11T16:08:35Z
-  Total Products: 27
+  Updated: 2026-12-19T08:43:57Z
+  Total Products: 23
 - [Clothing & Footwear](https://christianvigilant.com/collections/clothing-footwear)
   Updated: 2026-12-07T07:49:31Z
   Total Products: 0
@@ -1739,29 +1664,29 @@
   Updated: 2026-12-07T07:49:31Z
   Total Products: 0
 - [Hunting Pants](https://christianvigilant.com/collections/hunting-pants)
-  Updated: 2026-12-11T12:45:58Z
-  Total Products: 304
+  Updated: 2026-12-19T08:33:08Z
+  Total Products: 244
 - [Hunting Footwear](https://christianvigilant.com/collections/hunting-footwear)
   Updated: 2026-12-07T07:49:31Z
   Total Products: 0
 - [Hunting Eyewear](https://christianvigilant.com/collections/hunting-eyewear)
-  Updated: 2026-12-08T19:32:28Z
+  Updated: 2026-12-19T07:59:53Z
   Total Products: 51
 - [Hunting Accessories](https://christianvigilant.com/collections/hunting-accessories): Shop hunting accessories including camouflage makeup, camo remover and hand-warming gear designed to support comfort and concealment in the field.
-  Updated: 2026-12-07T07:49:32Z
-  Total Products: 5
+  Updated: 2026-12-17T08:48:08Z
+  Total Products: 4
 - [Closeouts](https://christianvigilant.com/collections/closeouts)
   Updated: 2026-12-07T07:49:32Z
   Total Products: 0
 - [Gun Parts & Tools](https://christianvigilant.com/collections/gun-parts-tools)
-  Updated: 2026-12-09T09:31:16Z
+  Updated: 2026-12-19T07:33:05Z
   Total Products: 15
 - [Hunting](https://christianvigilant.com/collections/hunting)
-  Updated: 2026-12-11T16:08:31Z
-  Total Products: 419
+  Updated: 2026-12-19T08:33:43Z
+  Total Products: 351
 - [Bow Hunting Gear and Archery Accessories](https://christianvigilant.com/collections/archery): Explore bow hunting gear, compound bows, crossbows, carbon arrows, bow sights and archery accessories. Compare equipment for hunting and target practice.
-  Updated: 2026-12-13T08:08:19Z
-  Total Products: 527
+  Updated: 2026-12-19T08:34:46Z
+  Total Products: 505
 - [Outdoors](https://christianvigilant.com/collections/outdoors)
   Updated: 2026-12-07T07:49:32Z
   Total Products: 3
@@ -1769,13 +1694,13 @@
   Updated: 2026-12-07T07:49:32Z
   Total Products: 46
 - [CSSI Exclusive Shop](https://christianvigilant.com/collections/cssi-exclusive-shop)
-  Updated: 2026-12-11T21:38:09Z
-  Total Products: 640
+  Updated: 2026-12-19T08:50:41Z
+  Total Products: 579
 - [Special Deals](https://christianvigilant.com/collections/special-deals)
   Updated: 2026-12-07T07:49:32Z
   Total Products: 0
-- [Treestands](https://christianvigilant.com/collections/treestands)
-  Updated: 2026-12-08T10:15:08Z
+- [Ladder Tree Stands and Ladder Stands](https://christianvigilant.com/collections/treestands): Shop ladder tree stands and two-person ladder stands from Rivers Edge, Millennium and Ol’Man. Compare seating, platform sizes and weight capacities for deer hunting.
+  Updated: 2026-12-19T08:44:16Z
   Total Products: 57
 - [Hunting Blinds](https://christianvigilant.com/collections/hunting-blinds)
   Updated: 2026-12-07T07:49:32Z
@@ -1787,10 +1712,10 @@
   Updated: 2026-12-07T07:49:32Z
   Total Products: 0
 - [Decoys](https://christianvigilant.com/collections/decoys)
-  Updated: 2026-12-11T16:21:21Z
-  Total Products: 221
+  Updated: 2026-12-19T08:33:51Z
+  Total Products: 186
 - [Game Calls](https://christianvigilant.com/collections/game-calls)
-  Updated: 2026-12-07T07:49:32Z
+  Updated: 2026-12-19T07:54:10Z
   Total Products: 14
 - [Scents & Scent Eliminators](https://christianvigilant.com/collections/scents-scent-eliminators)
   Updated: 2026-12-07T07:49:32Z
@@ -1823,14 +1748,14 @@
   Updated: 2026-12-07T07:49:33Z
   Total Products: 0
 - [Knives & Edged Tools](https://christianvigilant.com/collections/knives-edged-tools)
-  Updated: 2026-12-13T08:08:12Z
-  Total Products: 450
+  Updated: 2026-12-19T08:41:50Z
+  Total Products: 447
 - [Axes, Hatchets & Machetes](https://christianvigilant.com/collections/axes-hatchets-machetes)
   Updated: 2026-12-07T07:49:33Z
   Total Products: 0
 - [Bows](https://christianvigilant.com/collections/bows)
-  Updated: 2026-12-10T01:31:38Z
-  Total Products: 192
+  Updated: 2026-12-19T08:34:46Z
+  Total Products: 191
 - [Rebates](https://christianvigilant.com/collections/rebates)
   Updated: 2026-12-07T07:49:33Z
   Total Products: 0
@@ -1841,20 +1766,20 @@
   Updated: 2026-12-07T07:49:33Z
   Total Products: 0
 - [Bow Accessories](https://christianvigilant.com/collections/bow-accessories)
-  Updated: 2026-12-11T15:26:19Z
-  Total Products: 20
+  Updated: 2026-12-19T08:07:23Z
+  Total Products: 18
 - [Archery Accessories](https://christianvigilant.com/collections/archery-accessories)
-  Updated: 2026-12-12T08:08:12Z
-  Total Products: 114
+  Updated: 2026-12-19T07:55:34Z
+  Total Products: 105
 - [Multi-Tools](https://christianvigilant.com/collections/multi-tools)
-  Updated: 2026-12-11T12:16:31Z
+  Updated: 2026-12-19T07:54:08Z
   Total Products: 42
 - [Sharpeners & Maintenance](https://christianvigilant.com/collections/sharpeners-maintenance)
   Updated: 2026-12-07T07:49:33Z
   Total Products: 15
 - [Water](https://christianvigilant.com/collections/water)
-  Updated: 2026-12-11T16:21:52Z
-  Total Products: 93
+  Updated: 2026-12-19T08:33:42Z
+  Total Products: 90
 - [Lighting](https://christianvigilant.com/collections/lighting)
   Updated: 2026-12-07T07:49:33Z
   Total Products: 0
@@ -1868,8 +1793,8 @@
   Updated: 2026-12-07T07:49:33Z
   Total Products: 9
 - [Parts, Ammo & Optics](https://christianvigilant.com/collections/parts-ammo-optics)
-  Updated: 2026-12-12T00:51:47Z
-  Total Products: 144
+  Updated: 2026-12-19T08:41:44Z
+  Total Products: 139
 - [Training & Safety](https://christianvigilant.com/collections/training-safety)
   Updated: 2026-12-07T07:49:33Z
   Total Products: 0
@@ -1877,26 +1802,26 @@
   Updated: 2026-12-07T07:49:33Z
   Total Products: 0
 - [Household Secure Storage (non-firearm)](https://christianvigilant.com/collections/household-secure-storage-non-firearm)
-  Updated: 2026-12-07T07:49:33Z
+  Updated: 2026-12-15T05:44:09Z
   Total Products: 38
 - [Lighting & Basic Power](https://christianvigilant.com/collections/lighting-basic-power): Find top basic lighting and power products for safety and convenience. Upgrade your setup with trusted, reliable gear and stay prepared. Order now!
-  Updated: 2026-12-14T00:07:36Z
-  Total Products: 435
+  Updated: 2026-12-19T08:18:07Z
+  Total Products: 439
 - [ & First Aid](https://christianvigilant.com/collections/-first-aid): Shop compact  first aid kits for travel and outdoor safety. Stay prepared for emergencies—browse now and get reliable protection on every trip!
-  Updated: 2026-12-13T08:08:14Z
-  Total Products: 25
+  Updated: 2026-12-19T07:53:52Z
+  Total Products: 23
 - [Water Readiness](https://christianvigilant.com/collections/water-readiness)
   Updated: 2026-12-09T02:16:45Z
   Total Products: 11
 - [April - Food Storage & Pantry](https://christianvigilant.com/collections/april-food-storage-pantry): Explore top food storage and pantry organization essentials for a clutter-free kitchen. Shop now for smart, space-saving storage upgrades today!
-  Updated: 2026-12-13T08:08:23Z
+  Updated: 2026-12-19T08:38:20Z
   Total Products: 161
 - [May - Tools & Household Capability](https://christianvigilant.com/collections/may-tools-household-capability)
-  Updated: 2026-12-12T10:17:07Z
+  Updated: 2026-12-20T05:38:09Z
   Total Products: 98
 - [Outdoor Cooking & Fire](https://christianvigilant.com/collections/outdoor-cooking-fire)
-  Updated: 2026-12-07T07:49:34Z
-  Total Products: 23
+  Updated: 2026-12-17T09:03:23Z
+  Total Products: 22
 - [Travel & Navigation](https://christianvigilant.com/collections/travel-navigation)
   Updated: 2026-12-07T07:49:34Z
   Total Products: 0
@@ -1907,8 +1832,8 @@
   Updated: 2026-12-07T07:49:34Z
   Total Products: 0
 - [Home Awareness & Visibility](https://christianvigilant.com/collections/home-awareness-visibility)
-  Updated: 2026-12-14T00:07:36Z
-  Total Products: 332
+  Updated: 2026-12-18T02:56:51Z
+  Total Products: 335
 - [Seasonal & Environmental Readiness](https://christianvigilant.com/collections/seasonal-environmental-readiness)
   Updated: 2026-12-07T07:49:34Z
   Total Products: 0
@@ -1916,68 +1841,68 @@
   Updated: 2026-12-07T07:49:34Z
   Total Products: 0
 - [Off-The-Shelf ](https://christianvigilant.com/collections/off-the-shelf-)
-  Updated: 2026-12-14T00:47:33Z
-  Total Products: 29093
+  Updated: 2026-12-20T08:08:25Z
+  Total Products: 21173
 - [Handguns for ](https://christianvigilant.com/collections/handguns): Browse handguns for  at Christian Vigilant, including 9mm pistols, revolvers and concealed carry options for responsible home defense and preparedness.
-  Updated: 2026-12-14T00:47:34Z
-  Total Products: 13792
+  Updated: 2026-12-20T08:08:25Z
+  Total Products: 12101
 - [Firearm Parts & Components (CVA only)](https://christianvigilant.com/collections/firearm-parts-components-cva-only)
-  Updated: 2026-12-14T00:37:39Z
-  Total Products: 1338
+  Updated: 2026-12-19T08:47:52Z
+  Total Products: 1313
 - [Optics](https://christianvigilant.com/collections/optics-1)
-  Updated: 2026-12-14T00:17:34Z
-  Total Products: 999
+  Updated: 2026-12-19T08:26:07Z
+  Total Products: 1086
 - [Firearm Maintenance & Cleaning](https://christianvigilant.com/collections/firearm-maintenance-cleaning)
-  Updated: 2026-12-12T10:17:07Z
-  Total Products: 352
+  Updated: 2026-12-20T05:38:09Z
+  Total Products: 351
 - [Firearm Storage & Security](https://christianvigilant.com/collections/firearm-storage-security)
-  Updated: 2026-12-10T04:05:18Z
+  Updated: 2026-12-19T07:58:23Z
   Total Products: 47
 - [Range Gear & Shooting Accessories](https://christianvigilant.com/collections/range-gear-shooting-accessories)
-  Updated: 2026-12-13T13:35:27Z
-  Total Products: 322
+  Updated: 2026-12-19T08:21:05Z
+  Total Products: 314
 - [Ammunition](https://christianvigilant.com/collections/ammunition-1)
-  Updated: 2026-12-12T08:08:32Z
-  Total Products: 5462
+  Updated: 2026-12-20T08:08:21Z
+  Total Products: 5253
 - [Ammo Storage](https://christianvigilant.com/collections/ammo-storage)
   Updated: 2026-12-07T07:49:34Z
   Total Products: 0
 - [Reloading Equipment](https://christianvigilant.com/collections/reloading-equipment): Shop a complete reloading equipment kit with all essentials. Perfect for precision and control. Upgrade your reloading setup today!
-  Updated: 2026-12-13T08:08:09Z
-  Total Products: 2712
+  Updated: 2026-12-20T08:08:18Z
+  Total Products: 2688
 - [Dies, Shell Holders & Tooling](https://christianvigilant.com/collections/dies-shell-holders-tooling)
-  Updated: 2026-12-11T16:17:07Z
-  Total Products: 47
+  Updated: 2026-12-19T08:14:11Z
+  Total Products: 44
 - [Powders, Primers & Components](https://christianvigilant.com/collections/powders-primers-components)
-  Updated: 2026-12-07T07:49:35Z
-  Total Products: 4
+  Updated: 2026-12-17T08:20:33Z
+  Total Products: 2
 - [Brass, Bullets & Projectiles](https://christianvigilant.com/collections/brass-bullets-projectiles)
-  Updated: 2026-12-07T07:49:35Z
-  Total Products: 8
+  Updated: 2026-12-18T10:02:57Z
+  Total Products: 5
 - [Reloading Accessories & Measurement Tools](https://christianvigilant.com/collections/reloading-accessories-measurement-tools)
-  Updated: 2026-12-13T08:08:09Z
-  Total Products: 693
+  Updated: 2026-12-19T08:42:54Z
+  Total Products: 687
 - [Knives & Edged Tools](https://christianvigilant.com/collections/knives-edged-tools-1)
-  Updated: 2026-12-11T21:19:46Z
-  Total Products: 416
+  Updated: 2026-12-19T08:44:13Z
+  Total Products: 346
 - [Axes, Hatchets & Machetes](https://christianvigilant.com/collections/axes-hatchets-machetes-1)
   Updated: 2026-12-07T07:49:35Z
   Total Products: 0
 - [Multi-Tools & Field Tools](https://christianvigilant.com/collections/multi-tools-field-tools)
-  Updated: 2026-12-11T01:37:24Z
+  Updated: 2026-12-17T05:44:11Z
   Total Products: 27
 - [Hunting  & Accessories](https://christianvigilant.com/collections/hunting--accessories)
-  Updated: 2026-12-14T00:47:33Z
-  Total Products: 17862
+  Updated: 2026-12-19T11:35:04Z
+  Total Products: 11318
 - [Hunting Optics](https://christianvigilant.com/collections/hunting-optics)
-  Updated: 2026-12-13T14:00:10Z
-  Total Products: 244
+  Updated: 2026-12-19T08:32:55Z
+  Total Products: 218
 - [Decoys, Calls & Attractants](https://christianvigilant.com/collections/decoys-calls-attractants)
   Updated: 2026-12-07T07:49:35Z
   Total Products: 0
 - [Blinds, Stands & Saddles](https://christianvigilant.com/collections/blinds-stands-saddles)
-  Updated: 2026-12-11T12:00:40Z
-  Total Products: 100
+  Updated: 2026-12-19T08:40:24Z
+  Total Products: 89
 - [Hunting Apparel & Packs](https://christianvigilant.com/collections/hunting-apparel-packs)
   Updated: 2026-12-07T07:49:35Z
   Total Products: 46
@@ -1985,32 +1910,32 @@
   Updated: 2026-12-07T07:49:35Z
   Total Products: 10
 - [Camping Shelters & Sleep Systems](https://christianvigilant.com/collections/camping-shelters-sleep-systems)
-  Updated: 2026-12-11T09:15:21Z
-  Total Products: 29
+  Updated: 2026-12-17T08:56:56Z
+  Total Products: 26
 - [Camp Furniture & Comfort](https://christianvigilant.com/collections/camp-furniture-comfort)
-  Updated: 2026-12-07T07:49:35Z
-  Total Products: 20
+  Updated: 2026-12-19T07:44:03Z
+  Total Products: 10
 - [Camp Cooking & Food Prep](https://christianvigilant.com/collections/camp-cooking-food-prep)
-  Updated: 2026-12-07T07:49:35Z
-  Total Products: 23
+  Updated: 2026-12-17T09:03:23Z
+  Total Products: 22
 - [Hydration & Water ](https://christianvigilant.com/collections/hydration-water-)
   Updated: 2026-12-09T02:16:45Z
   Total Products: 11
 - [Backpacks, Bags & Storage](https://christianvigilant.com/collections/backpacks-bags-storage)
-  Updated: 2026-12-08T20:46:04Z
-  Total Products: 90
+  Updated: 2026-12-19T08:49:40Z
+  Total Products: 84
 - [Outdoor Tools & Survival Gear](https://christianvigilant.com/collections/outdoor-tools-survival-gear)
-  Updated: 2026-12-07T07:49:35Z
-  Total Products: 2
+  Updated: 2026-12-17T09:02:19Z
+  Total Products: 0
 - [Training & Safety Gear](https://christianvigilant.com/collections/training-safety-gear)
   Updated: 2026-12-07T07:49:35Z
   Total Products: 0
 - [Personal Defense & Non-Lethal](https://christianvigilant.com/collections/personal-defense-non-lethal)
-  Updated: 2026-12-13T14:01:06Z
+  Updated: 2026-12-16T22:11:04Z
   Total Products: 51
 - [Emergency & Survival Supplies](https://christianvigilant.com/collections/emergency-survival-supplies)
-  Updated: 2026-12-07T07:49:35Z
-  Total Products: 2
+  Updated: 2026-12-17T09:02:19Z
+  Total Products: 0
 - [Programs & Guides](https://christianvigilant.com/collections/programs-guides)
   Updated: 2026-12-07T07:49:36Z
   Total Products: 0
@@ -2149,12 +2074,12 @@
     Updated: 2026-11-03T11:33:33Z
     Author: Lyndall Kirkes
     Tags: flood, preparedness checklist
-  - [30-Day Emergency Preparedness Plan with 90 Day Extension](https://christianvigilant.com/blogs/news/30-day-emergency-preparedness-with-a-90-day-extension): 30-Day Emergency Preparedness Plan with 90 Day Extension
-    Updated: 2026-11-24T13:46:31Z
+  - [30-Day Emergency Preparedness Plan with 90 Day Extension: Free PDF](https://christianvigilant.com/blogs/news/30-day-emergency-preparedness-with-a-90-day-extension): 30-Day Emergency Preparedness Plan with 90 Day Extension: Free PDF
+    Updated: 2026-12-18T13:17:59Z
     Author: Lyndall Kirkes
     Tags: preparedness checklist
-  - [Winter Car Emergency Kit Checklist: What to Keep in Your Vehicle](https://christianvigilant.com/blogs/news/winter-car-emergency-kit-checklist)
-    Updated: 2026-11-24T14:02:14Z
+  - [Winter Car Emergency Kit Checklist: Free PDF Download](https://christianvigilant.com/blogs/news/winter-car-emergency-kit-checklist)
+    Updated: 2026-12-18T13:27:57Z
     Author: Lyndall Kirkes
     Tags: preparedness checklist
   - [Emergency Food Supply List: What to Store & How to Rotate](https://christianvigilant.com/blogs/news/emergency-food-supply-list): Emergency Food Supply List: What to Store & How to Rotate
@@ -2162,7 +2087,7 @@
     Author: Lyndall Kirkes
     Tags: emegency supplies, preparedness checklist
   - [Winter Storm Preparedness Checklist: Home & Family](https://christianvigilant.com/blogs/news/winter-storm-preparedness-checklist): Winter Storm Preparedness Checklist: Home & Family
-    Updated: 2026-11-30T11:57:10Z
+    Updated: 2026-12-17T08:47:39Z
     Author: Lyndall Kirkes
     Tags: preparedness checklist
   - [Power Outage Preparedness: A Home Checklist for Any Season](https://christianvigilant.com/blogs/news/power-outage-preparedness-a-home-checklist)
