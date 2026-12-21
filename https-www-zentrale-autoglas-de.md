@@ -6,14 +6,14 @@
 - Timezone: Europe/Berlin
 - Created At: 2023-12-08T07:33:19Z
 - Contact Email: post@zentrale-autoglas.de
-- Updated At: 2026-12-14T00:39:00.759Z
+- Updated At: 2026-12-21T00:40:59.275Z
 
 ## Collections
 
 - [Scheiben](https://www.zentrale-autoglas.de/collections/scheiben)
-  Updated: 2024-08-21T08:08:11Z
+  Updated: 2026-12-18T11:37:57Z
 - [multiAnker](https://www.zentrale-autoglas.de/collections/multianker)
-  Updated: 2024-11-22T05:09:19Z
+  Updated: 2026-12-18T11:37:57Z
 
 ## Blogs
 
