@@ -6,12 +6,12 @@
 - Timezone: America/New_York
 - Created At: 2025-02-06T23:04:14Z
 - Contact Email: info@thetableclothstore.com
-- Updated At: 2026-12-14T00:56:38.633Z
+- Updated At: 2026-12-21T00:57:25.011Z
 
 ## Products
 
 - [Chenille Begonia Velvet Tablecloth | Buy Online](https://clothandlinen.com/products/chenille-crushed-velvet-tablecloth-begonia): Chenille Begonia Velvet Tablecloth in polyester velvet with soft plush pile. Designed for weddings, receptions, and elegant dining. Made to order.
-  Updated: 2026-12-13T23:22:45Z
+  Updated: 2026-12-19T15:20:15Z
   Vendor: Cloth & Linen
   Product Type: Chenille Velvet Tablecloth
   Availability: Available
@@ -137,7 +137,7 @@
     Availability: Available
     Price: $0.75 USD
 - [Chenille Blush Velvet Tablecloth | Buy Online](https://clothandlinen.com/products/chenille-crushed-velvet-tablecloth-blush): Chenille Blush Velvet Tablecloth in polyester velvet with soft plush pile. Designed for weddings, receptions, and elegant dining. Made to order.
-  Updated: 2026-12-13T23:22:38Z
+  Updated: 2026-12-17T16:02:29Z
   Vendor: Cloth & Linen
   Product Type: Chenille Velvet Tablecloth
   Availability: Available
@@ -263,7 +263,7 @@
     Availability: Available
     Price: $0.75 USD
 - [Chenille Burgundy Velvet Tablecloth | Buy Online](https://clothandlinen.com/products/chenille-crushed-velvet-tablecloth-burgundy): Chenille Burgundy Velvet Tablecloth in polyester velvet with soft plush pile. Designed for weddings, receptions, and elegant dining. Made to order.
-  Updated: 2026-12-13T23:22:36Z
+  Updated: 2026-12-17T16:02:22Z
   Vendor: Cloth & Linen
   Product Type: Chenille Velvet Tablecloth
   Availability: Available
@@ -389,7 +389,7 @@
     Availability: Available
     Price: $0.75 USD
 - [Chenille Forest Velvet Tablecloth | Buy Online](https://clothandlinen.com/products/chenille-crushed-velvet-tablecloth-forest): Chenille Forest Velvet Tablecloth in polyester velvet with soft plush pile. Designed for weddings, receptions, and elegant dining. Made to order.
-  Updated: 2026-12-13T23:22:42Z
+  Updated: 2026-12-17T16:02:24Z
   Vendor: Cloth & Linen
   Product Type: Chenille Velvet Tablecloth
   Availability: Available
@@ -515,7 +515,7 @@
     Availability: Available
     Price: $0.75 USD
 - [Chenille Gold Velvet Tablecloth | Buy Online](https://clothandlinen.com/products/chenille-crushed-velvet-tablecloth-gold): Chenille Gold Velvet Tablecloth in polyester velvet with soft plush pile. Designed for weddings, receptions, and elegant dining. Made to order.
-  Updated: 2026-12-13T23:51:07Z
+  Updated: 2026-12-17T16:03:24Z
   Vendor: Cloth & Linen
   Product Type: Chenille Velvet Tablecloth
   Availability: Available
@@ -641,7 +641,7 @@
     Availability: Available
     Price: $0.75 USD
 - [Chenille Ivory Velvet Tablecloth | Buy Online](https://clothandlinen.com/products/chenille-crushed-velvet-tablecloth-ivory): Chenille Ivory Velvet Tablecloth in polyester velvet with soft plush pile. Designed for weddings, receptions, and elegant dining. Made to order.
-  Updated: 2026-12-13T23:22:33Z
+  Updated: 2026-12-17T16:03:21Z
   Vendor: Cloth & Linen
   Product Type: Chenille Velvet Tablecloth
   Availability: Available
@@ -767,7 +767,7 @@
     Availability: Available
     Price: $0.75 USD
 - [Chenille Mauve Velvet Tablecloth | Buy Online](https://clothandlinen.com/products/chenille-crushed-velvet-tablecloth-mauve): Chenille Mauve Velvet Tablecloth in polyester velvet with soft plush pile. Designed for weddings, receptions, and elegant dining. Made to order.
-  Updated: 2026-12-13T23:22:41Z
+  Updated: 2026-12-17T16:03:26Z
   Vendor: Cloth & Linen
   Product Type: Chenille Velvet Tablecloth
   Availability: Available
@@ -893,7 +893,7 @@
     Availability: Available
     Price: $0.75 USD
 - [Chenille Silver Velvet Tablecloth | Buy Online](https://clothandlinen.com/products/chenille-crushed-velvet-tablecloth-silver): Chenille Silver Velvet Tablecloth in polyester velvet with soft plush pile. Designed for weddings, receptions, and elegant dining. Made to order.
-  Updated: 2026-12-13T23:22:40Z
+  Updated: 2026-12-17T16:03:25Z
   Vendor: Cloth & Linen
   Product Type: Chenille Velvet Tablecloth
   Availability: Available
@@ -1019,7 +1019,7 @@
     Availability: Available
     Price: $0.75 USD
 - [Dover Celadon Floral Digital Print Tablecloth | Buy Online](https://clothandlinen.com/products/dover-floral-digital-print-tablecloth-celadon): Dover Celadon Floral Digital Print Tablecloth in polyester with painterly digital print. Designed for weddings, receptions, and elegant dining. Made to order.
-  Updated: 2026-12-13T23:51:08Z
+  Updated: 2026-12-17T16:03:28Z
   Vendor: Cloth & Linen
   Product Type: Floral Digital Print Tablecloth
   Availability: Available
@@ -1145,7 +1145,7 @@
     Availability: Available
     Price: $0.75 USD
 - [Dover Pink Floral Digital Print Tablecloth | Buy Online](https://clothandlinen.com/products/dover-floral-digital-print-tablecloth-pink): Dover Pink Floral Digital Print Tablecloth in polyester with painterly digital print. Designed for weddings, receptions, and elegant dining. Made to order.
-  Updated: 2026-12-13T23:22:47Z
+  Updated: 2026-12-17T16:03:25Z
   Vendor: Cloth & Linen
   Product Type: Floral Digital Print Tablecloth
   Availability: Available
@@ -1271,7 +1271,7 @@
     Availability: Available
     Price: $0.75 USD
 - [Dover Wedgwood Floral Digital Print Tablecloth | Buy Online](https://clothandlinen.com/products/dover-floral-digital-print-tablecloth-wedgwood): Dover Wedgwood Floral Digital Print Tablecloth in polyester with painterly digital print. Designed for weddings, receptions, and elegant dining. Made to order.
-  Updated: 2026-12-13T23:22:46Z
+  Updated: 2026-12-17T16:03:17Z
   Vendor: Cloth & Linen
   Product Type: Floral Digital Print Tablecloth
   Availability: Available
@@ -1397,7 +1397,7 @@
     Availability: Available
     Price: $0.75 USD
 - [Derby Pink Floral Digital Print Tablecloth | Buy Online](https://clothandlinen.com/products/derby-floral-digital-print-tablecloth-pink): Derby Pink Floral Digital Print Tablecloth in polyester with painterly digital print. Designed for weddings, receptions, and elegant dining. Made to order.
-  Updated: 2026-12-13T23:22:49Z
+  Updated: 2026-12-17T16:03:28Z
   Vendor: Cloth & Linen
   Product Type: Floral Digital Print Tablecloth
   Availability: Available
@@ -1523,7 +1523,7 @@
     Availability: Available
     Price: $0.75 USD
 - [Derby Wedgwood Floral Digital Print Tablecloth | Buy Online](https://clothandlinen.com/products/derby-floral-digital-print-tablecloth-wedgwood): Derby Wedgwood Floral Digital Print Tablecloth in polyester with painterly digital print. Designed for weddings, receptions, and elegant dining. Made to order.
-  Updated: 2026-12-13T23:51:09Z
+  Updated: 2026-12-17T16:03:28Z
   Vendor: Cloth & Linen
   Product Type: Floral Digital Print Tablecloth
   Availability: Available
@@ -1649,7 +1649,7 @@
     Availability: Available
     Price: $0.75 USD
 - [Derby Celadon Floral Digital Print Tablecloth | Buy Online](https://clothandlinen.com/products/derby-floral-digital-print-tablecloth-celadon): Derby Celadon Floral Digital Print Tablecloth in polyester with painterly digital print. Designed for weddings, receptions, and elegant dining. Made to order.
-  Updated: 2026-12-13T23:22:49Z
+  Updated: 2026-12-17T16:03:35Z
   Vendor: Cloth & Linen
   Product Type: Floral Digital Print Tablecloth
   Availability: Available
@@ -1779,14 +1779,14 @@
 ## Collections
 
 - [APPPlaza - Best Sellers](https://clothandlinen.com/collections/appplaza-best-sellers): Shop APPPlaza - Best Sellers at Cloth & Linen — premium tablecloths and fabric by the yard, made to order in New York.
-  Updated: 2026-12-13T12:21:44Z
-  Total Products: 2853
+  Updated: 2026-12-20T12:17:40Z
+  Total Products: 2852
 - [All Products (ChatGPT-AI Product Description)](https://clothandlinen.com/collections/all-products-chatgpt-ai-product-description): Bulk Description Generator This hidden collection is created exclusively to help you generate product descriptions for all your products at once—it remains hidd
-  Updated: 2026-12-13T12:21:44Z
-  Total Products: 2856
+  Updated: 2026-12-20T12:17:40Z
+  Total Products: 2855
 - [New! Shopify performance sharing is now turned on](https://clothandlinen.com/collections/for-shopify-performance-tracking): This collection was automatically created by Faire as part of the "Performance sharing" feature which shares product performance data from Shopify to optimize y
-  Updated: 2026-12-13T12:21:44Z
-  Total Products: 2856
+  Updated: 2026-12-20T12:17:40Z
+  Total Products: 2855
 - [Allendale Collection](https://clothandlinen.com/collections/allendale-collection): Shop Allendale tablecloths at Cloth & Linen — made to order in New York in custom sizes. Premium fabric for weddings, events & home decor.
   Updated: 2026-12-06T16:04:14Z
   Total Products: 19
@@ -1839,7 +1839,7 @@
   Updated: 2026-12-06T16:05:24Z
   Total Products: 4
 - [Celeste Collection](https://clothandlinen.com/collections/celeste-collection): Shop Celeste tablecloths at Cloth & Linen — made to order in New York in custom sizes. Premium fabric for weddings, events & home decor.
-  Updated: 2026-12-06T16:04:23Z
+  Updated: 2026-12-14T12:18:09Z
   Total Products: 9
 - [Chenille Collection](https://clothandlinen.com/collections/chenille-collection): Shop Chenille tablecloths at Cloth & Linen — made to order in New York in custom sizes. Premium fabric for weddings, events & home decor.
   Updated: 2026-12-06T16:02:41Z
@@ -2123,56 +2123,56 @@
 - [York Collection](https://clothandlinen.com/collections/york-collection): Shop York tablecloths at Cloth & Linen — made to order in New York in custom sizes. Premium fabric for weddings, events & home decor.
   Updated: 2026-12-06T16:03:57Z
   Total Products: 5
-- [Full Catalog](https://clothandlinen.com/collections/full-catalog): Shop Full Catalog at Cloth & Linen — premium tablecloths and fabric by the yard, made to order in New York.
-  Updated: 2026-12-07T20:01:50Z
-  Total Products: 1027
+- [Custom Tablecloths](https://clothandlinen.com/collections/full-catalog): Shop Custom Tablecloths at Cloth & Linen — premium tablecloths and fabric by the yard, made to order in New York.
+  Updated: 2026-12-16T21:18:41Z
+  Total Products: 874
 - [Wedding Tablecloths](https://clothandlinen.com/collections/wedding-tablecloths): Shop wedding tablecloths in velvet, jacquard, sequin & lace — made to order in New York in any size and color. Free true-color swatches. Ships nationwide.
-  Updated: 2026-12-13T12:21:44Z
-  Total Products: 646
+  Updated: 2026-12-19T12:20:38Z
+  Total Products: 504
 - [Holiday Tablecloths](https://clothandlinen.com/collections/holiday-tablecloths): Holiday tablecloths for Thanksgiving, Christmas, Hanukkah & every celebration — premium fabrics, custom sizes, made to order in New York. Free swatches. Ships nat
-  Updated: 2026-12-13T12:21:44Z
-  Total Products: 628
+  Updated: 2026-12-15T12:19:39Z
+  Total Products: 239
 - [Restaurant & Daily Use](https://clothandlinen.com/collections/restaurant-tablecloths): Restaurant and hospitality tablecloths made to order in New York — durable premium fabrics in custom sizes for daily use, with consistent color and quality. Shi
-  Updated: 2026-12-08T12:19:48Z
-  Total Products: 577
+  Updated: 2026-12-20T12:17:40Z
+  Total Products: 447
 - [Banquet & Corporate Events](https://clothandlinen.com/collections/banquet-tablecloths): Banquet and corporate-event tablecloths made to order in New York — floor-length, custom sizes for round & rectangular tables, with consistent color across ever
-  Updated: 2026-12-13T12:21:44Z
-  Total Products: 628
+  Updated: 2026-12-20T12:17:40Z
+  Total Products: 396
 - [Outdoor & Garden Parties](https://clothandlinen.com/collections/outdoor-garden-tablecloths): Fresh, nature-inspired colors for outdoor weddings, garden parties, and backyard gatherings.
-  Updated: 2026-12-07T20:00:34Z
-  Total Products: 100
+  Updated: 2026-12-16T12:19:00Z
+  Total Products: 72
 - [Christmas Tablecloths](https://clothandlinen.com/collections/christmas-tablecloths): Classic Christmas colors — rich reds, deep greens, and elegant gold tones for your holiday celebrations.
-  Updated: 2026-12-13T12:21:44Z
-  Total Products: 612
+  Updated: 2026-12-15T12:19:39Z
+  Total Products: 224
 - [Easter & Spring Tablecloths](https://clothandlinen.com/collections/easter-spring-tablecloths): Soft pastels and fresh spring tones perfect for Easter brunches, baby showers, and springtime celebrations.
-  Updated: 2026-12-13T12:21:44Z
-  Total Products: 150
+  Updated: 2026-12-16T12:19:00Z
+  Total Products: 139
 - [Whites & Ivory](https://clothandlinen.com/collections/whites-ivory): Shop whites & ivory tablecloths and fabric by the yard — made to order in New York in custom sizes. Premium velvet, jacquard, sequin & lace. Free swatches.
-  Updated: 2026-12-08T12:19:48Z
+  Updated: 2026-12-18T12:20:41Z
   Total Products: 366
 - [Beige & Tan](https://clothandlinen.com/collections/beige-tan): Shop beige & tan tablecloths and fabric by the yard — made to order in New York in custom sizes. Premium velvet, jacquard, sequin & lace. Free swatches.
-  Updated: 2026-12-08T12:19:48Z
+  Updated: 2026-12-16T12:19:00Z
   Total Products: 127
 - [Blush & Pink](https://clothandlinen.com/collections/blush-pink): Shop blush & pink tablecloths and fabric by the yard — made to order in New York in custom sizes. Premium velvet, jacquard, sequin & lace. Free swatches.
   Updated: 2026-12-13T12:21:44Z
   Total Products: 165
 - [Reds & Burgundy](https://clothandlinen.com/collections/reds-burgundy): Shop reds & burgundy tablecloths and fabric by the yard — made to order in New York in custom sizes. Premium velvet, jacquard, sequin & lace. Free swatches.
-  Updated: 2026-12-10T12:21:07Z
+  Updated: 2026-12-15T12:19:39Z
   Total Products: 94
 - [Orange & Rust](https://clothandlinen.com/collections/orange-rust): Shop orange & rust tablecloths and fabric by the yard — made to order in New York in custom sizes. Premium velvet, jacquard, sequin & lace. Free swatches.
   Updated: 2026-12-07T19:51:32Z
   Total Products: 31
 - [Brown & Mocha](https://clothandlinen.com/collections/brown-mocha): Shop brown & mocha tablecloths and fabric by the yard — made to order in New York in custom sizes. Premium velvet, jacquard, sequin & lace. Free swatches.
-  Updated: 2026-12-08T12:19:48Z
+  Updated: 2026-12-16T12:19:00Z
   Total Products: 95
 - [Gold & Yellow](https://clothandlinen.com/collections/gold-yellow): Shop gold & yellow tablecloths and fabric by the yard — made to order in New York in custom sizes. Premium velvet, jacquard, sequin & lace. Free swatches.
   Updated: 2026-12-08T12:19:48Z
   Total Products: 146
 - [Champagne & Metallic](https://clothandlinen.com/collections/champagne-metallic): Shop champagne & metallic tablecloths and fabric by the yard — made to order in New York in custom sizes. Premium velvet, jacquard, sequin & lace. Free swatches.
-  Updated: 2026-12-08T12:19:48Z
+  Updated: 2026-12-19T12:20:38Z
   Total Products: 40
 - [Greens](https://clothandlinen.com/collections/greens): Shop greens tablecloths and fabric by the yard — made to order in New York in custom sizes. Premium velvet, jacquard, sequin & lace. Free swatches.
-  Updated: 2026-12-08T12:19:48Z
+  Updated: 2026-12-16T12:19:00Z
   Total Products: 188
 - [Blues](https://clothandlinen.com/collections/blues): Shop blues tablecloths and fabric by the yard — made to order in New York in custom sizes. Premium velvet, jacquard, sequin & lace. Free swatches.
   Updated: 2026-12-07T20:02:04Z
@@ -2187,25 +2187,25 @@
   Updated: 2026-12-13T12:21:44Z
   Total Products: 117
 - [Black & Charcoal](https://clothandlinen.com/collections/black-charcoal): Shop black & charcoal tablecloths and fabric by the yard — made to order in New York in custom sizes. Premium velvet, jacquard, sequin & lace. Free swatches.
-  Updated: 2026-12-08T12:19:48Z
+  Updated: 2026-12-20T12:17:40Z
   Total Products: 173
 - [Grey & Silver](https://clothandlinen.com/collections/grey-silver): Shop grey & silver tablecloths and fabric by the yard — made to order in New York in custom sizes. Premium velvet, jacquard, sequin & lace. Free swatches.
   Updated: 2026-12-08T12:19:48Z
   Total Products: 175
 - [Multi & Combo](https://clothandlinen.com/collections/multi-combo): Shop multi & combo tablecloths and fabric by the yard — made to order in New York in custom sizes. Premium velvet, jacquard, sequin & lace. Free swatches.
-  Updated: 2026-12-06T16:10:15Z
-  Total Products: 12
+  Updated: 2026-12-15T17:17:27Z
+  Total Products: 11
 - [Bestsellers](https://clothandlinen.com/collections/bestsellers): Shop Bestsellers at Cloth & Linen — premium tablecloths and fabric by the yard, made to order in New York.
   Updated: 2026-06-21T19:05:12Z
   Total Products: 0
 - [Fabric by the Yard](https://clothandlinen.com/collections/fabric-by-the-yard): Premium fabrics sold by the continuous yard — cut to your length, with a Fabric Sample available before you commit. Velvet, jacquard, sequin, lace, digital prin
-  Updated: 2026-12-13T12:21:44Z
-  Total Products: 1247
+  Updated: 2026-12-20T12:17:40Z
+  Total Products: 1246
 - [Velvet by the Yard](https://clothandlinen.com/collections/velvet-by-the-yard): Shop velvet fabric by the yard — cut to length, made to order in New York. Premium quality for tablecloths, events, drapery & decor. Order a free swatch.
-  Updated: 2026-12-13T12:21:44Z
+  Updated: 2026-12-20T12:17:40Z
   Total Products: 325
 - [Jacquard by the Yard](https://clothandlinen.com/collections/jacquard-by-the-yard): Shop jacquard fabric by the yard — cut to length, made to order in New York. Premium quality for tablecloths, events, drapery & decor. Order a free swatch.
-  Updated: 2026-12-08T12:19:48Z
+  Updated: 2026-12-16T12:19:00Z
   Total Products: 453
 - [Sequin by the Yard](https://clothandlinen.com/collections/sequin-by-the-yard): Shop sequin fabric by the yard — cut to length, made to order in New York. Premium quality for tablecloths, events, drapery & decor. Order a free swatch.
   Updated: 2026-12-08T12:19:48Z
@@ -2214,8 +2214,8 @@
   Updated: 2026-12-07T19:51:11Z
   Total Products: 57
 - [Digital Print by the Yard](https://clothandlinen.com/collections/digital-print-by-the-yard): Shop digital print fabric by the yard — cut to length, made to order in New York. Premium quality for tablecloths, events, drapery & decor. Order a free swatch.
-  Updated: 2026-12-06T16:09:14Z
-  Total Products: 82
+  Updated: 2026-12-15T17:17:27Z
+  Total Products: 81
 - [Mesh by the Yard](https://clothandlinen.com/collections/mesh-by-the-yard): Shop mesh fabric by the yard — cut to length, made to order in New York. Premium quality for tablecloths, events, drapery & decor. Order a free swatch.
   Updated: 2026-12-07T20:02:11Z
   Total Products: 26
@@ -2241,28 +2241,28 @@
   Updated: 2026-12-06T16:09:45Z
   Total Products: 3
 - [Newport118 by the Yard](https://clothandlinen.com/collections/newport118-by-the-yard): Newport118 fabric by the yard from Cloth & Linen — cut to length, made to order in New York. Premium quality for tablecloths, events & decor.
-  Updated: 2026-12-06T16:10:33Z
+  Updated: 2026-12-20T12:17:40Z
   Total Products: 52
 - [Hunter by the Yard](https://clothandlinen.com/collections/hunter-by-the-yard): Hunter fabric by the yard from Cloth & Linen — cut to length, made to order in New York. Premium quality for tablecloths, events & decor.
   Updated: 2026-12-06T16:06:16Z
   Total Products: 6
 - [Allendale by the Yard](https://clothandlinen.com/collections/allendale-by-the-yard): Allendale fabric by the yard from Cloth & Linen — cut to length, made to order in New York. Premium quality for tablecloths, events & decor.
-  Updated: 2026-12-06T16:10:27Z
+  Updated: 2026-12-16T12:19:00Z
   Total Products: 32
 - [Lobby by the Yard](https://clothandlinen.com/collections/lobby-by-the-yard): Lobby fabric by the yard from Cloth & Linen — cut to length, made to order in New York. Premium quality for tablecloths, events & decor.
   Updated: 2026-12-10T12:21:07Z
   Total Products: 23
 - [Hobby by the Yard](https://clothandlinen.com/collections/hobby-by-the-yard): Hobby fabric by the yard from Cloth & Linen — cut to length, made to order in New York. Premium quality for tablecloths, events & decor.
-  Updated: 2026-12-06T16:10:29Z
+  Updated: 2026-12-16T12:19:00Z
   Total Products: 21
 - [Huntsville by the Yard](https://clothandlinen.com/collections/huntsville-by-the-yard): Huntsville fabric by the yard from Cloth & Linen — cut to length, made to order in New York. Premium quality for tablecloths, events & decor.
-  Updated: 2026-12-06T16:06:20Z
+  Updated: 2026-12-16T12:19:00Z
   Total Products: 20
 - [Riverdale by the Yard](https://clothandlinen.com/collections/riverdale-by-the-yard): Riverdale fabric by the yard from Cloth & Linen — cut to length, made to order in New York. Premium quality for tablecloths, events & decor.
-  Updated: 2026-12-08T12:19:48Z
+  Updated: 2026-12-15T12:19:39Z
   Total Products: 13
 - [Chenille by the Yard](https://clothandlinen.com/collections/chenille-by-the-yard): Chenille fabric by the yard from Cloth & Linen — cut to length, made to order in New York. Premium quality for tablecloths, events & decor.
-  Updated: 2026-12-06T16:06:26Z
+  Updated: 2026-12-19T12:20:38Z
   Total Products: 13
 - [Selectra Waves by the Yard](https://clothandlinen.com/collections/selectra-waves-by-the-yard): Selectra Waves fabric by the yard from Cloth & Linen — cut to length, made to order in New York. Premium quality for tablecloths, events & decor.
   Updated: 2026-12-06T16:06:28Z
@@ -2322,7 +2322,7 @@
   Updated: 2026-12-06T16:07:14Z
   Total Products: 9
 - [Gate by the Yard](https://clothandlinen.com/collections/gate-by-the-yard): Gate fabric by the yard from Cloth & Linen — cut to length, made to order in New York. Premium quality for tablecloths, events & decor.
-  Updated: 2026-12-06T16:07:19Z
+  Updated: 2026-12-16T12:19:00Z
   Total Products: 7
 - [Derby by the Yard](https://clothandlinen.com/collections/derby-by-the-yard): Derby fabric by the yard from Cloth & Linen — cut to length, made to order in New York. Premium quality for tablecloths, events & decor.
   Updated: 2026-12-06T16:07:21Z
@@ -2424,10 +2424,10 @@
   Updated: 2026-12-06T16:08:24Z
   Total Products: 5
 - [Marble by the Yard](https://clothandlinen.com/collections/marble-by-the-yard): Marble fabric by the yard from Cloth & Linen — cut to length, made to order in New York. Premium quality for tablecloths, events & decor.
-  Updated: 2026-12-08T12:19:48Z
+  Updated: 2026-12-15T12:19:39Z
   Total Products: 4
 - [Marisol by the Yard](https://clothandlinen.com/collections/marisol-by-the-yard): Marisol fabric by the yard from Cloth & Linen — cut to length, made to order in New York. Premium quality for tablecloths, events & decor.
-  Updated: 2026-12-08T12:19:48Z
+  Updated: 2026-12-16T12:19:00Z
   Total Products: 9
 - [Highlight by the Yard](https://clothandlinen.com/collections/highlight-by-the-yard): Highlight fabric by the yard from Cloth & Linen — cut to length, made to order in New York. Premium quality for tablecloths, events & decor.
   Updated: 2026-12-06T16:08:29Z
@@ -2535,8 +2535,8 @@
   Updated: 2026-12-06T16:09:13Z
   Total Products: 3
 - [Graceful by the Yard](https://clothandlinen.com/collections/graceful-by-the-yard): Graceful fabric by the yard from Cloth & Linen — cut to length, made to order in New York. Premium quality for tablecloths, events & decor.
-  Updated: 2026-12-06T16:09:14Z
-  Total Products: 3
+  Updated: 2026-12-15T17:17:27Z
+  Total Products: 2
 - [Rhonda by the Yard](https://clothandlinen.com/collections/rhonda-by-the-yard): Rhonda fabric by the yard from Cloth & Linen — cut to length, made to order in New York. Premium quality for tablecloths, events & decor.
   Updated: 2026-12-06T16:09:17Z
   Total Products: 13
@@ -2571,7 +2571,7 @@
   Updated: 2026-12-07T19:49:36Z
   Total Products: 3
 - [Luxury by the Yard](https://clothandlinen.com/collections/luxury-by-the-yard): Luxury fabric by the yard from Cloth & Linen — cut to length, made to order in New York. Premium quality for tablecloths, events & decor.
-  Updated: 2026-12-06T16:09:32Z
+  Updated: 2026-12-15T12:19:39Z
   Total Products: 17
 - [Liberty by the Yard](https://clothandlinen.com/collections/liberty-by-the-yard): Liberty fabric by the yard from Cloth & Linen — cut to length, made to order in New York. Premium quality for tablecloths, events & decor.
   Updated: 2026-12-06T16:09:33Z
@@ -2700,7 +2700,7 @@
   Updated: 2026-12-07T19:51:27Z
   Total Products: 2
 - [Veluxe by the Yard](https://clothandlinen.com/collections/veluxe-by-the-yard): Veluxe fabric by the yard from Cloth & Linen — cut to length, made to order in New York. Premium quality for tablecloths, events & decor.
-  Updated: 2026-12-06T16:10:33Z
+  Updated: 2026-12-20T12:17:40Z
   Total Products: 22
 - [Fern Lace by the Yard](https://clothandlinen.com/collections/fern-lace-by-the-yard): Fern Lace fabric by the yard from Cloth & Linen — cut to length, made to order in New York. Premium quality for tablecloths, events & decor.
   Updated: 2026-12-07T20:02:11Z
@@ -2721,7 +2721,7 @@
   Updated: 2026-12-06T16:05:59Z
   Total Products: 21
 - [Velveteen by the Yard](https://clothandlinen.com/collections/velveteen-by-the-yard): Velveteen fabric by the yard from Cloth & Linen — cut to length, made to order in New York. Premium quality for tablecloths, events & decor.
-  Updated: 2026-12-13T12:21:44Z
+  Updated: 2026-12-20T12:17:40Z
   Total Products: 34
 - [Mumbai by the Yard](https://clothandlinen.com/collections/mumbai-by-the-yard): Mumbai fabric by the yard from Cloth & Linen — cut to length, made to order in New York. Premium quality for tablecloths, events & decor.
   Updated: 2026-12-06T16:06:45Z
@@ -2730,13 +2730,13 @@
   Updated: 2026-12-06T16:09:42Z
   Total Products: 2
 - [Home & Bath](https://clothandlinen.com/collections/home-and-bath): Ready-to-ship home linens in standard sizes: lace and damask tablecloths, table runners, duvet cover sets, throw pillows, window valances and towels.
-  Updated: 2026-12-13T12:21:44Z
+  Updated: 2026-12-16T12:19:00Z
   Total Products: 668
 - [Window](https://clothandlinen.com/collections/home-window): Window valances and kitchen curtain sets in lace, embroidered sheer and tapestry styles, in everyday and Christmas designs, ready to hang.
   Updated: 2026-12-07T20:00:49Z
   Total Products: 70
 - [Table](https://clothandlinen.com/collections/home-table): Ready-to-use table linens: lace, damask and embroidered tablecloths in round and oblong sizes, plus runners, place mats, toppers and Christmas designs.
-  Updated: 2026-12-07T20:02:14Z
+  Updated: 2026-12-16T12:19:00Z
   Total Products: 186
 - [Bedding](https://clothandlinen.com/collections/home-bedding): Cotton and sateen duvet cover sets, quilt sets, pillowcase pairs, fitted sheets and bed skirts. Twin and Full sets are for two beds; Queen is for one bed.
   Updated: 2026-12-07T20:02:09Z
@@ -2745,7 +2745,7 @@
   Updated: 2026-12-13T12:21:44Z
   Total Products: 248
 - [Bath](https://clothandlinen.com/collections/home-bath): Cotton terry hand towels in sets of two, washcloths in packs of 12, a bath mat set, shower curtains and a waterproof shower curtain liner.
-  Updated: 2026-12-07T20:00:36Z
+  Updated: 2026-12-14T12:18:09Z
   Total Products: 24
 - [Kitchen](https://clothandlinen.com/collections/home-kitchen): Kitchen bib aprons with pockets, striped cotton dish towels in packs of three, and Passover matzah covers with three pockets.
   Updated: 2026-12-07T15:29:06Z
@@ -2754,17 +2754,29 @@
   Updated: 2026-07-29T19:17:53Z
   Total Products: 0
 - [Final  - Custom Tablecloths](https://clothandlinen.com/collections/final--custom-tablecloths): Internal use only. This collection feeds the Final  items list in Settings > Policies > Return and cancellation rules. Custom tablecloths are cut and finished to order and cannot be returned. Do not publish to the online store and do not add to navigation.
-  Updated: 2026-12-07T20:01:50Z
+  Updated: 2026-12-14T12:18:09Z
   Total Products: 792
 - [Samples only (for the 10 free samples )](https://clothandlinen.com/collections/samples-only-)
-  Updated: 2026-12-13T12:21:44Z
-  Total Products: 2186
+  Updated: 2026-12-20T12:17:40Z
+  Total Products: 2185
 - [Fabric families (site browse)](https://clothandlinen.com/collections/fabric-families-browse): Site browse helper. Not for search.
-  Updated: 2026-12-13T23:50:31Z
-  Total Products: 377
+  Updated: 2026-12-19T12:20:38Z
+  Total Products: 376
 - [Tablecloth families (site browse)](https://clothandlinen.com/collections/tablecloth-families-browse): Site browse helper. Not for search.
-  Updated: 2026-12-13T23:50:32Z
-  Total Products: 390
+  Updated: 2026-12-16T21:18:46Z
+  Total Products: 237
+- [Fabric by the Yard: price low to high](https://clothandlinen.com/collections/fabric-by-the-yard-price-low)
+  Updated: 2026-12-20T12:17:40Z
+  Total Products: 1246
+- [Fabric by the Yard: price high to low](https://clothandlinen.com/collections/fabric-by-the-yard-price-high)
+  Updated: 2026-12-20T12:17:40Z
+  Total Products: 1246
+- [Full Catalog: price low to high](https://clothandlinen.com/collections/full-catalog-price-low)
+  Updated: 2026-12-16T21:18:43Z
+  Total Products: 874
+- [Full Catalog: price high to low](https://clothandlinen.com/collections/full-catalog-price-high)
+  Updated: 2026-12-16T21:18:45Z
+  Total Products: 874
 
 ## Blogs
 
@@ -3357,6 +3369,15 @@
   - [A Historical Journey Through Linen Production and Its Global Influence](https://clothandlinen.com/blogs/news/a-historical-journey-through-linen-production-and-its-global-influence): A Historical Journey Through Linen Production and Its Global Influence
     Updated: 2026-12-14T00:25:49Z
     Author: User
+  - [A Guide to Mixing and Matching Fabrics for Beautiful Table Settings](https://clothandlinen.com/blogs/news/a-guide-to-mixing-and-matching-fabrics-for-beautiful-table-settings): A Guide to Mixing and Matching Fabrics for Beautiful Table Settings
+    Updated: 2026-12-15T00:28:21Z
+    Author: User
+  - [Comparing Modern and Vintage Lace Table Linens: Which is Right for You](https://clothandlinen.com/blogs/news/comparing-modern-and-vintage-lace-table-linens-which-is-right-for-you): Comparing Modern and Vintage Lace Table Linens: Which is Right for You
+    Updated: 2026-12-17T00:29:00Z
+    Author: User
+  - [Top X Timeless Table Linen Ideas for Every Occasion](https://clothandlinen.com/blogs/news/top-x-timeless-table-linen-ideas-for-every-occasion): Top X Timeless Table Linen Ideas for Every Occasion
+    Updated: 2026-12-21T00:24:56Z
+    Author: User
 
 ## Store Pages
 
@@ -3378,8 +3399,6 @@
   Updated: 2026-08-21T22:34:44Z
 - [Tablecloth Size Guide](https://clothandlinen.com/pages/size-guide): Tablecloth Size Guide Choosing the right tablecloth size starts with measuring your table and deciding how much overhang ("drop") you want. Use thi...
   Updated: 2026-07-29T19:16:19Z
-- [Fabric Calculator](https://clothandlinen.com/pages/fabric-calculator): Custom Tablecloth Calculator Need a custom size? Use our fabric calculator to get an instant quote, or email us at info@clothandlinen.com with your...
-  Updated: 2026-10-11T20:22:05Z
 - [Tablecloth Care Instructions](https://clothandlinen.com/pages/care-instructions): Tablecloth Care Instructions Most of our tablecloths are machine washable. For best results follow the general guidance below, and the fabric-speci...
   Updated: 2026-07-29T19:16:19Z
 - [Contact Us](https://clothandlinen.com/pages/contact): Get in Touch We're here to help with questions about sizing, custom orders, bulk pricing, or anything else. Email info@clothandlinen.comCopy email ...
@@ -3410,11 +3429,13 @@
   Updated: 2026-07-29T19:16:19Z
 - [Accessibility Statement](https://clothandlinen.com/pages/accessibility): We want this shop to work for everyone, including people using a keyboard, a screen reader, or a magnified display.If anything on this site is hard...
   Updated: 2026-07-29T19:16:19Z
+- [My list](https://clothandlinen.com/pages/my-list)
+  Updated: 2026-12-15T19:44:35Z
 
 ## Policies
 
 - [Privacy Policy](https://clothandlinen.com/policies/privacy-policy)
-  Updated: 2026-12-08T23:26:21Z
+  Updated: 2026-12-15T17:08:55Z
 - [Shipping Policy](https://clothandlinen.com/policies/shipping-policy)
   Updated: 2026-11-03T16:43:03Z
 - [Refund Policy](https://clothandlinen.com/policies/refund-policy)
