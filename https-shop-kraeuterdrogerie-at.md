@@ -6,7 +6,7 @@
 - Timezone: Europe/Vienna
 - Created At: 2024-02-22T10:59:22Z
 - Contact Email: shop@kraeuterdrogerie.at
-- Updated At: 2026-12-14T01:00:15.434Z
+- Updated At: 2026-12-21T01:05:31.318Z
 
 ## Products
 
@@ -39,7 +39,7 @@
   Image: https://cdn.shopify.com/s/files/1/0815/1705/2242/files/Oxymel-Heidelbeere-Wiener-Bezirksimkerei-Die-Kraeuterdrogerie.webp?v=1753207516
   Price: 11,50 € EUR
 - [Wiener Bezirks Oxymel - Wüde Mischung 100ml](https://shop.kraeuterdrogerie.at/products/wiener-bezirks-oxymel-wuede-mischung-100ml): Oxymel - eine uralte Rezeptur Überlieferungen zu Oxymel und seiner Verwendung findet man schon in antiken Medizin- und Heilschriften, wie zum Beispiel von Galenus von Pergamon (129-199) oder auch im Mittelalter von Hildegard von Bingen. Honig und Essig - jedes für sich ein kraftvolles Hausmittel mit unzähligen positiven Eigenschaften - werden vermengt und als Draufgabe kann man dieses starke Gemisch auch noch mit (Heil-)Kräutern versetzen. Lange, lange Zeit hatte der sogenannte Sauerhonig seinen fixen Platz als Arzneiform bei Heiler:innen und Ärzt:innen. Tatsächlich ist der Trunk vielfältig einsetzbar: 1-2 Esslöffel pur eine halbe Stunde vor der ersten Mahlzeit, 1:10 verdünnt mit warmem oder kaltem Wasser oder - für noch mehr Erfrischung - mit kaltem Mineralwasser. Aber auch der Einsatz in der Küche lädt zum kreativen Experimentieren ein. Honig enthält über 180 verschiedene Inhaltsstoffe. Neben verschiedenen Zuckerarten kommen Vitamine, Mineralstoffe, Flavonoide und Polyphenole (wirken als Antioxidantien) sowie Enzyme der Biene vor. Letztere sind unter anderem für die entzündungshemmende Wirkung von Honig verantwortlich. Die Kraft der Bienen, Mikroorganismen und Pflanzen Essig ist ein Fermentationsprodukt wobei der Alkohol eines Obstweines mithilfe von Mikroorganismen in Säure umgewandelt wird. Wegen seiner diätischen Wirkung wurde Essig schon von Hippokrates (Begründer der modernen Medizin) hoch gelobt. Sowohl Essig als auch Honig verfügen über eine starke Extraktionskraft. Gibt man also Kräuter oder Gewürze hinzu, werden die wertvollen ätherischen Öle sowie sekundäre Pflanzenstoffe schonend gelöst und im Honig-Essig-Trunk bestens konserviert. Für unsere Oxymele verwenden wir neben unserem Bio-Honig auch für die anderen Zutaten nur Produkte in kontrolliert biologischer Qualität von österreichischen Manufakturen, wie z.B. Sonnentor und Gölles.
-  Updated: 2026-10-12T10:57:56Z
+  Updated: 2026-12-18T17:05:56Z
   Vendor: Wiener Bezirksimkerei
   Product Type: Lebensmittel
   Availability: Available
@@ -53,7 +53,7 @@
   Image: https://cdn.shopify.com/s/files/1/0815/1705/2242/files/230601_PILLOW_SPRAY_Montage_1_d9d3e2d9-aa88-4f26-bb3e-7af84503db8a.jpg?v=1748587166
   Price: 23,00 € EUR
 - [Sommersonne Räuchermischung 15g](https://shop.kraeuterdrogerie.at/products/sommersonne-raeuchermischung-15g): Zutaten: Myrrhe, Alant, Opopanax,Johanniskraut, Beifuß, Königskerze, Ringelblume Lagerung: Kühl, trocken und lichtgeschützt lagern. Für Kinder unerreichbar aufbewahren. weitere Informationen: Mehr Info über das Räuchern findest Du auf unserer Website www.kräuterdrogerie.at
-  Updated: 2026-12-10T14:00:38Z
+  Updated: 2026-12-17T19:15:16Z
   Vendor: Die Kräuterdrogerie
   Product Type: Räucherwerk & Räuchermischungen
   Availability: Available
@@ -81,7 +81,7 @@
   Image: https://cdn.shopify.com/s/files/1/0815/1705/2242/files/Franzoesisches-Eisenkraut-ganz_Copyright-Christoph-Moser_Die-Kraeuterdrogerie.webp?v=1796138940
   Price: 3,20 € EUR
 - [Ut Öl 30ml](https://shop.kraeuterdrogerie.at/products/ut-oel-30ml)
-  Updated: 2026-11-27T16:07:35Z
+  Updated: 2026-12-19T15:37:02Z
   Vendor: Bahnhof-Apotheke / Stadelmann
   Product Type: Rund um die Geburt
   Availability: Available
@@ -130,7 +130,7 @@
     Availability: Available
     Price: 70,00 € EUR
 - [Zitronenverbene / Eisenkraut französisch](https://shop.kraeuterdrogerie.at/products/eisenkraut-franzoesisch)
-  Updated: 2026-12-02T19:05:12Z
+  Updated: 2026-12-19T00:21:38Z
   Vendor: Die Kräuterdrogerie
   Product Type: Kräuter
   Availability: Available
@@ -154,7 +154,7 @@
     Availability: Available
     Price: 28,50 € EUR
 - [Berberitzenfrucht](https://shop.kraeuterdrogerie.at/products/berberitzenfrucht): Fructus Berberidis Bei leichten Verdauungsbeschwerden. Für eine Tasse Tee 2 Teelöffel voll mit kochendem Wasser übergießen und nach 10 Minuten abseihen. Nach Entnahme wieder gut verschließen. Für Kinder unerreichbar aufbewahren.
-  Updated: 2026-12-13T16:13:36Z
+  Updated: 2026-12-16T14:23:17Z
   Vendor: Die Kräuterdrogerie
   Product Type: Kräuter
   Availability: Available
@@ -217,7 +217,7 @@
     Availability: Available
     Price: 19,00 € EUR
 - [Frauenmantel](https://shop.kraeuterdrogerie.at/products/frauenmantel)
-  Updated: 2026-12-01T19:12:07Z
+  Updated: 2026-12-19T00:22:57Z
   Vendor: Die Kräuterdrogerie
   Product Type: Kräuter
   Availability: Available
@@ -238,7 +238,7 @@
     Availability: Available
     Price: 14,30 € EUR
 - [Orangenschale süß](https://shop.kraeuterdrogerie.at/products/orangenschale-suess)
-  Updated: 2026-12-02T18:30:35Z
+  Updated: 2026-12-19T00:21:47Z
   Vendor: Die Kräuterdrogerie
   Product Type: Kräuter
   Availability: Available
@@ -322,7 +322,7 @@
     Availability: Available
     Price: 14,30 € EUR
 - [Orange Love – Fruchtige Genussmischung](https://shop.kraeuterdrogerie.at/products/orange-love-60g): Der Duft von Orange und feinen Gewürzen in einer Tasse. Ein Tee für alle Sinne, der Wärme und Freude spendet. Ideal für Genießer.
-  Updated: 2026-12-01T17:23:25Z
+  Updated: 2026-12-16T07:42:56Z
   Vendor: Die Kräuterdrogerie
   Product Type: Teemischungen
   Availability: Available
@@ -374,7 +374,7 @@
     Availability: Available
     Price: 2,70 € EUR
 - [Stoffwechsel-Power Tee – Für die Figur | Die Kräuterdrogerie](https://shop.kraeuterdrogerie.at/products/stoffwechsel-power-tee-120g): Unterstützt den Stoffwechsel und die Fettverbrennung. Ideal als Begleiter während einer Diät oder Entschlackungskur.
-  Updated: 2026-11-29T14:51:55Z
+  Updated: 2026-12-15T02:33:40Z
   Vendor: Die Kräuterdrogerie
   Product Type: Teemischungen
   Availability: Available
@@ -388,7 +388,7 @@
   Image: https://cdn.shopify.com/s/files/1/0815/1705/2242/files/Sanfte-Tage-tm_Copyright-Christoph-Moser_Die-Kraeuterdrogerie.webp?v=1761303757
   Price: 7,50 € EUR
 - [Magenstimmung – Sanft zu Bauch & Darm | Die Kräuterdrogerie](https://shop.kraeuterdrogerie.at/products/magenstimmung-120g): Wenn der Bauch grummelt: Unsere milde Kräutermischung beruhigt Magen und Verdauung. Mit Kamille und Fenchel. Ihre natürliche Hilfe aus der Josefstadt.
-  Updated: 2026-11-15T11:41:51Z
+  Updated: 2026-12-15T02:36:28Z
   Vendor: Die Kräuterdrogerie
   Product Type: Teemischungen
   Availability: Available
@@ -402,14 +402,14 @@
   Image: https://cdn.shopify.com/s/files/1/0815/1705/2242/files/Hanftee-krt_Copyright-Christoph-Moser_Die-Kraeuterdrogerie.webp?v=1796139428
   Price: 6,20 € EUR
 - [Stilltee – Unterstützt die Milchbildung sanft](https://shop.kraeuterdrogerie.at/products/stilltee-100g): Hochwertige, milchbildungsfördernde Kräuter für eine entspannte Stillzeit. Die bewährte Mischung aus der Kräuterdrogerie.
-  Updated: 2026-10-14T19:20:56Z
+  Updated: 2026-12-15T02:43:18Z
   Vendor: Die Kräuterdrogerie
   Product Type: Teemischungen
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0815/1705/2242/files/Stilltee-tm_Copyright-Christoph-Moser_Die-Kraeuterdrogerie.webp?v=1761222562
   Price: 6,90 € EUR
 - [Haferplätzchen mit Rosinen 5 Stück](https://shop.kraeuterdrogerie.at/products/haferplaetzchen-mit-rosinen-5-stuck): Das ultimative Haferplätzchen! Köstliche Haferplätzchen mit Rosinen. Packungsgröße: 5 Stück
-  Updated: 2026-09-05T15:22:36Z
+  Updated: 2026-12-15T02:34:37Z
   Vendor: Die Kräuterdrogerie
   Product Type: Lebensmittel
   Availability: Available
@@ -430,7 +430,7 @@
   Image: https://cdn.shopify.com/s/files/1/0815/1705/2242/files/Curry-Paste-170g_Curcama.jpg?v=1748587492
   Price: 12,90 € EUR
 - [Curcama Bio GOLD Paste 170g](https://shop.kraeuterdrogerie.at/products/curcama-bio-gold-paste-170g): Fünf Elemente Gewürzpaste Für süße und pikante Speisen Für Kurkuma Latte Bio Curcama GOLD -Die frische Fünf Elemente Gewürz Paste. Zum verfeinern von süßen und pikanten Speisen. Für Kurkuma Latte & Goldene Milch, Smoothies und anderen Getränken. Idee ist es durch Curcama Gold Harmonie, Ausgewogenheit und eine besondere Note ihn eure Speisen und Getränke zu bringen. Durch die Zusammensetzung der Einzelnen frischen Lebensmittel erfahrt ihr ein ganz besonderes Geschmackserlebnis. Zutaten: Kurkuma, Apfel, Ingwer, Langer Pfeffer, Salz, Zitrone, Enzianwurzel, Löwenzahnwurzel, Sanddorn, Zimt Acerola uvm. Goldene Milch Kurkuma Latte Zutaten: 200ml. Bio Hafer Drink 1 TL Bio Curcama Gold 1 TL Bio Agaven Saft oder Bio Reis Malz oder Bio Honig ooooder Bio Curcama Biene für den extra kick Optional, 1 TL Bio Rohkakao Pulver Zubereitung: 1 TL Curcama Gold mit 200ml Hafermilch in einem Topf erhitzen und mit einem Schneebesen schaumig einrühren, süßen nach Bedarf und lächeln nicht vergessen. (Temperatur Empfehlung 40-45C.) RÜHREN – TRINKEN - LÄCHELN
-  Updated: 2026-10-30T15:46:26Z
+  Updated: 2026-12-15T02:41:31Z
   Vendor: Curcama
   Product Type: Lebensmittel
   Availability: Available
@@ -465,7 +465,7 @@
   Image: https://cdn.shopify.com/s/files/1/0815/1705/2242/files/Sonnenpflegeoel-150ml_bioemsan.png?v=1748587551
   Price: 49,90 € EUR
 - [Divine Conditionerbar](https://shop.kraeuterdrogerie.at/products/divine-conditionerbar): Fester Conditioner – nährt und pflegt das Haar. Mit BIO Arganöl und Panthenol für intensive Pflege und geschmeidiges, wunderschönes Haar. Conditionerbar Divine Mit Bio Arganöl und extra Panthenol für göttlich schönes Haar. Luxus Verwöhnpflege aus der Natur. Vegan, plastikfrei und hochergiebig! Hochwertige Bio-Öle sorgen für ein Extra an Pflege. Bio-Arganöl, Brokkolisamenöl, Avocado-Öl und Rizinusöl nähren und pflegen das Haar. Zusammen mit Bio-Sheabutter und Weizenprotein, sowie Pflanzenkeratin und extra D-Panthenol sorgt dieser Conditioner Bar für extra geschmeidige, weiche und gesunde, glänzende Haare. Der Conditionerbar von Hautsinn ist nachhaltig, sparsam in der Anwendung (ergiebig wie 2 Flaschen Balsam), leicht und auslaufsicher und sehr praktisch wenn man unterwegs ist (Reisen, Schwimmbad, Sport…). Anwendung: Ganz einfach zu dosieren. Kann je nach Bedarf ins ganze Haar oder nur in die trockeneren Spitzen verteilt werden. Ins feuchte Haar reiben, kurz einwirken lassen und ausspülen. Danach gut an der Luft trocknen und nicht im Wasser stehen lassen. Am besten eignet sich dafür ein Luffa Pad. So hat man lange Freude damit. Für unterwegs eignet sich für die Aufbewahrung eine praktische Metalldose.
-  Updated: 2026-11-02T17:05:16Z
+  Updated: 2026-12-15T02:33:41Z
   Vendor: Hautsinn
   Product Type: Naturkosmetik – Haarpflege
   Availability: Available
@@ -493,7 +493,7 @@
   Image: https://cdn.shopify.com/s/files/1/0815/1705/2242/files/caveman-deostick_hautsinn_kraeuterdrogerie.jpg?v=1748587619
   Price: 11,99 € EUR
 - [Abwehrer Mundspray Dr. Neuburger 10ml](https://shop.kraeuterdrogerie.at/products/abwehrer-mundspray-dr-neuburger-10ml): Der Abwehrer ist ein antimikrobieller Mundspray für frischen Atem, der ein angenehm sauberes Mundgefühl erzeugt. Anwendung: 2 Sprühstöße in den Rachen und bei Bedarf wiederholen. Beruhigt Bisse und Stiche von Insekten bei lokaler Anwendung auf der Haut. Inhaltsstoffe: Der Abwehrer arbeitet mit Lärchenharz aus nachhaltiger Wildsammlung und wertvollem Propolis Extrakt.
-  Updated: 2026-12-09T13:24:15Z
+  Updated: 2026-12-16T07:41:26Z
   Vendor: Dr. Neuburger
   Product Type: Gesundheit
   Availability: Available
@@ -542,7 +542,7 @@
   Image: https://cdn.shopify.com/s/files/1/0815/1705/2242/files/aquarius-one4all-hairbody-bar.jpg?v=1748587668
   Price: 14,90 € EUR
 - [Rajani Duftlampe & Weihrauchbrenner DUO](https://shop.kraeuterdrogerie.at/products/rajani-duftlampe-weihrauchbrenner-duo): Duftlampe und Weihrauchbrenner in Einem Schale und Sieb zum Wechseln Fair Trade Duftlampe & Weihrauchbrenner RAJANI DUO schilfgrün FAIR TRADE Traditionelle Duftlampe aus Nepal. Glasierte Keramik in zylindrischer Form mit separater Schale. Das dekorative Streifen-Design und auch die farbige Glasur werden liebevoll von Hand gearbeitet. Somit entstehen Unregelmäßigkeiten im Dekor und in der Glasur, die aus jedem Stück ein Unikat machen! Fügen Sie 3-5 Tropfen eines 100% naturreinen, ätherischen Öles dem Wasser zu und genießen Sie herrlichen Duft in Ihren Wohnräumen. Die Schale ist abnehmbar und lässt sich dadurch leicht reinigen. Keramik 2teilig. Abmessungen: Ø 8,5 cm, H 11,5 cm, Edelstahlsieb Ø 9 cm
-  Updated: 2026-11-27T16:50:45Z
+  Updated: 2026-12-15T02:33:23Z
   Vendor: Bitto
   Product Type: Aromatherapie
   Availability: Available
@@ -570,7 +570,7 @@
   Image: https://cdn.shopify.com/s/files/1/0815/1705/2242/files/zimt-und-sterne-bio-pdp_jpg.webp?v=1748587707
   Price: 10,90 € EUR
 - [Oh Tannenbaum, Aromamischung 5ml](https://shop.kraeuterdrogerie.at/products/oh-tannenbaum-aromamischung-5ml): Oh Tannenbaum, oh Nadeltraum, wie fein sind deine Düfte. Dein Duft tut Geist und Seele gut, entspannt, schenkt Kraft und frischen Mut. Oh Tannenbaum, oh Weihnachtstraum, wie fein sind deine Düfte! Aromamischung mit 100% naturreinen ätherischen Ölen (Fichte, Weisstanne, Zirbelkiefer u.a.).
-  Updated: 2026-12-01T12:09:38Z
+  Updated: 2026-12-19T11:00:02Z
   Vendor: Farfalla
   Product Type: Aromatherapie
   Availability: Available
@@ -584,7 +584,7 @@
   Image: https://cdn.shopify.com/s/files/1/0815/1705/2242/files/todverko-web-Vernebler_Kopenhagen_1.png.1220x1040_q100.png?v=1748587727
   Price: 74,90 € EUR
 - [Kyoto grau Duftlampe](https://shop.kraeuterdrogerie.at/products/kyoto-grau-duftlampe): Zen und Duft. Im Einklang sein, im Moment verweilen. Puristische Teelicht-Duftlampe zur Verdunstung ätherischer Öle in die Raumluft. Ober- und Unterteil aus Keramik. Enthält keine Kerze; bitte verwenden Sie für diese Duftlampe ausschliesslich ein herkömmliches Teelicht. BxTxH 9.5 x 9.5 x 12.5cm, Farbe: grau. Anwendung: Schale mit Wasser füllen, 1-3 Tropfen ätherisches Öl ins Wasser geben und das Teelicht anzünden. Maximal 60 Minuten verdampfen lassen. Es muss immer genügend Wasser in der Schale sein. Kein kaltes Wasser in die heisse Schale nachgiessen (Bruchgefahr)! Nie unbesichtigt brennen lassen. Duftlampenschale nach Gebrauch gut reinigen. Ablagerungen können mit dem Duftlampenreiniger entfernt werden.
-  Updated: 2026-11-18T14:17:55Z
+  Updated: 2026-12-15T21:17:24Z
   Vendor: Farfalla
   Product Type: Aromatherapie
   Availability: Available
@@ -598,7 +598,7 @@
   Image: https://cdn.shopify.com/s/files/1/0815/1705/2242/files/todkybe-web-Duftlampe_Kyoto_beige.png.1220x1040_q100.png?v=1748587747
   Price: 39,90 € EUR
 - [Glühwein Seife](https://shop.kraeuterdrogerie.at/products/gluhwein-seife): Weihnachtsmarkt to go… reinigt sanft und pflegt intensiv mit hochwertigen Zutaten Alle Christkindlmärkte sind NOCH geschlossen? Dann besorg dir die cremig pflegende Glühweinseife von Hautsinn! Ein weihnachtlich sinnlicher Duft - wie ein frischer Glühwein am Weihnachtsmarkt. Nur saisonal verfügbar. Für die Aufbewahrung eignen sich diese wunderbaren handgefertigten Seifenschalen.
-  Updated: 2026-11-25T12:36:16Z
+  Updated: 2026-12-18T11:05:51Z
   Vendor: Hautsinn
   Product Type: Naturkosmetik – Körperpflege
   Availability: Available
@@ -612,7 +612,7 @@
   Image: https://cdn.shopify.com/s/files/1/0815/1705/2242/files/DesignohneTitel-2023-01-05T212752_412_1080x_jpg.webp?v=1748587766
   Price: 29,00 € EUR
 - [Vulva Fresh Intim-Pflegeöl 30ml](https://shop.kraeuterdrogerie.at/products/vulva-fresh-intim-pflegeoel-30ml): harmonisiert die Vaginalflora * stärkt die Schutzfunktion * antimikrobiell Vulva Fresh verleiht deiner Vulva einen vorbeugenden und begleitendenden Hautschutz gegen äußere Einflüsse wie beispielsweise Sauna, Schwimmbad oder dem Liebesakt. Naturreines Mandelöl mit beruhigendem Lavendel schenken rasche Linderung bei gereizten Vulvalippen. Schafgarbe und Niaouli sind bekannt für ihre reinigenden Eigenschaften und verleihen ein wohltuendes und regenerierendes Gefühl auf der Haut. Thymian Linalool ist stark und sanft zugleich und wirkt in Kombination mit hautberuhigendem Majoran geruchsbindend. Der heiter-erfrischende Duft der Grapefruit setzt Endorphine frei und regt den Hautstoffwechsel an. Eine wahre Wohltat für empfindliche Yonis. Inhalt: Natives süßes Mandelöl, äth. Öle aus: Lavendel fein, Palmarosa, Thymian Linalool, Niaouli, Grapefruit, Schafgarben, Jasmin, Absolue, Vitamin E
-  Updated: 2026-12-04T00:31:13Z
+  Updated: 2026-12-18T16:53:00Z
   Vendor: Wilde Urnatur
   Product Type: Naturkosmetik – Intimpflege
   Availability: Available
@@ -661,14 +661,14 @@
   Image: https://cdn.shopify.com/s/files/1/0815/1705/2242/files/rosmarinhydrolat_100ml_Stadelmann_Die-KraeuterdrogerieKopie_5db9b7bf-56aa-4af1-88a4-bcb5eccd56f1.webp?v=1748587845
   Price: 8,50 € EUR
 - [Ringelblumensalbe 120ml](https://shop.kraeuterdrogerie.at/products/ringelblumensalbe-120ml): Zur Pflege von wunder, irritierter Haut, nicht nur für den empfindlichen BabypoRingelblumen in Mandelöl; Wollwachs; Ringelblumentinktur, Bienenwachs
-  Updated: 2026-12-01T13:34:56Z
+  Updated: 2026-12-18T12:48:51Z
   Vendor: Bahnhof-Apotheke / Stadelmann
   Product Type: Rund um die Geburt
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0815/1705/2242/files/Bahnhof-Apotheke_Ringelblumensalbe_120ml_Die-Kraeuterdrogerie.webp?v=1751581265
   Price: 19,50 € EUR
 - [Hamamelis-Myrte Balsam 50ml](https://shop.kraeuterdrogerie.at/products/hamamelis-myrte-balsam-50ml): Wohltuend bei äußeren Hämorrhoiden. Zusammenziehend bei gestauten Gefäßen, pflegt irritierte und gereizte Haut, auch bei Rhagaden und Schürfwunden.Wollwachs; Hamamelishydrolat; Sheabutter; Johanniskraut in Olivenöl; Myrte, Zypresse, Lavendel, Meersalz
-  Updated: 2026-11-29T09:08:15Z
+  Updated: 2026-12-18T10:47:17Z
   Vendor: Bahnhof-Apotheke / Stadelmann
   Product Type: Rund um die Geburt
   Availability: Available
@@ -689,19 +689,12 @@
   Image: https://cdn.shopify.com/s/files/1/0815/1705/2242/files/Jacobs_Vitamin_D3K2-1_Die-Kraeuterdrogerie.webp?v=1748587884
   Price: 23,90 € EUR
 - [Zink](https://shop.kraeuterdrogerie.at/products/zink-50-kapseln): – für die Immunabwehr – für die Fruchtbarkeit bei Männern – für gesunde Haut, Nägel und Haare 50 Kapseln - für die Immunabwehr - für die Fruchtbarkeit bei Männern - für gesunde Haut, Nägel und Haare Dieser wichtige Mineralstoff befindet sich in allen Organen, Geweben und Körperflüssigkeiten. Es wird für die Funktion von mehr als 70 Enzymen aller Enzymklassen benötigt. Die Form Bisglycinat sorgt für die effektive Absorption. Einen negativen Einfluss haben Phytinsäure aus Getreide, Oxalsäure (Spinat, Schokolade, Tee) und Calcium (Milchprodukte). Die Spirulina Alge ist reich an Zink und der seltenen SuperoxidDismutase, einem Enzym, das für den Schutz der Zellen vor schädlichen Superoxid-Radikalen verantwortlich ist. Kürbiskerne und Acaibeeren liefern Zink und Kupfer, die in einem gesunden Organismus immer im entsprechenden Gleichgewicht sein müssen. Verzehrempfehlung 1-2 Kapseln täglich zu den Mahlzeiten.
-  Updated: 2026-11-30T17:05:57Z
+  Updated: 2026-12-19T13:59:06Z
   Vendor: Terra Nova
   Product Type: Nahrungsergänzung
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0815/1705/2242/files/Zink-Terranova.jpg?v=1748587923
   Price: 16,70 € EUR
-- [Wiener Bezirks Oxymel - Heidelbeere 200ml](https://shop.kraeuterdrogerie.at/products/wiener-bezirks-oxymel-heidelbeere-200ml): Oxymel - eine uralte Rezeptur Überlieferungen zu Oxymel und seiner Verwendung findet man schon in antiken Medizin- und Heilschriften, wie zum Beispiel von Galenus von Pergamon (129-199) oder auch im Mittelalter von Hildegard von Bingen. Honig und Essig - jedes für sich ein kraftvolles Hausmittel mit unzähligen positiven Eigenschaften - werden vermengt und als Draufgabe kann man dieses starke Gemisch auch noch mit (Heil-)Kräutern versetzen. Lange, lange Zeit hatte der sogenannte Sauerhonig seinen fixen Platz als Arzneiform bei Heiler:innen und Ärzt:innen. Tatsächlich ist der Trunk vielfältig einsetzbar: 1-2 Esslöffel pur eine halbe Stunde vor der ersten Mahlzeit, 1:10 verdünnt mit warmem oder kaltem Wasser oder - für noch mehr Erfrischung - mit kaltem Mineralwasser. Aber auch der Einsatz in der Küche lädt zum kreativen Experimentieren ein. Honig enthält über 180 verschiedene Inhaltsstoffe. Neben verschiedenen Zuckerarten kommen Vitamine, Mineralstoffe, Flavonoide und Polyphenole (wirken als Antioxidantien) sowie Enzyme der Biene vor. Letztere sind unter anderem für die entzündungshemmende Wirkung von Honig verantwortlich. Die Kraft der Bienen, Mikroorganismen und Pflanzen Essig ist ein Fermentationsprodukt wobei der Alkohol eines Obstweines mithilfe von Mikroorganismen in Säure umgewandelt wird. Wegen seiner diätischen Wirkung wurde Essig schon von Hippokrates (Begründer der modernen Medizin) hoch gelobt. Sowohl Essig als auch Honig verfügen über eine starke Extraktionskraft. Gibt man also Kräuter oder Gewürze hinzu, werden die wertvollen ätherischen Öle sowie sekundäre Pflanzenstoffe schonend gelöst und im Honig-Essig-Trunk bestens konserviert. Für unsere Oxymele verwenden wir neben unserem Bio-Honig auch für die anderen Zutaten nur Produkte in kontrolliert biologischer Qualität von österreichischen Manufakturen, wie z.B. Sonnentor und Gölles.
-  Updated: 2026-11-30T16:55:37Z
-  Vendor: Wiener Bezirksimkerei
-  Product Type: Lebensmittel
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0815/1705/2242/files/Oxymel-Heidelbeere-Wiener-Bezirksimkerei-Die-Kraeuterdrogerie.webp?v=1753207516
-  Price: 17,50 € EUR
 - [Wiener Bezirks Oxymel - Ingwer-Kurkuma 200ml](https://shop.kraeuterdrogerie.at/products/wiener-bezirks-oxymel-ingwer-kurkuma-200ml): Oxymel - eine uralte Rezeptur Überlieferungen zu Oxymel und seiner Verwendung findet man schon in antiken Medizin- und Heilschriften, wie zum Beispiel von Galenus von Pergamon (129-199) oder auch im Mittelalter von Hildegard von Bingen. Honig und Essig - jedes für sich ein kraftvolles Hausmittel mit unzähligen positiven Eigenschaften - werden vermengt und als Draufgabe kann man dieses starke Gemisch auch noch mit (Heil-)Kräutern versetzen. Lange, lange Zeit hatte der sogenannte Sauerhonig seinen fixen Platz als Arzneiform bei Heiler:innen und Ärzt:innen. Tatsächlich ist der Trunk vielfältig einsetzbar: 1-2 Esslöffel pur eine halbe Stunde vor der ersten Mahlzeit, 1:10 verdünnt mit warmem oder kaltem Wasser oder - für noch mehr Erfrischung - mit kaltem Mineralwasser. Aber auch der Einsatz in der Küche lädt zum kreativen Experimentieren ein. Honig enthält über 180 verschiedene Inhaltsstoffe. Neben verschiedenen Zuckerarten kommen Vitamine, Mineralstoffe, Flavonoide und Polyphenole (wirken als Antioxidantien) sowie Enzyme der Biene vor. Letztere sind unter anderem für die entzündungshemmende Wirkung von Honig verantwortlich. Die Kraft der Bienen, Mikroorganismen und Pflanzen Essig ist ein Fermentationsprodukt wobei der Alkohol eines Obstweines mithilfe von Mikroorganismen in Säure umgewandelt wird. Wegen seiner diätischen Wirkung wurde Essig schon von Hippokrates (Begründer der modernen Medizin) hoch gelobt. Sowohl Essig als auch Honig verfügen über eine starke Extraktionskraft. Gibt man also Kräuter oder Gewürze hinzu, werden die wertvollen ätherischen Öle sowie sekundäre Pflanzenstoffe schonend gelöst und im Honig-Essig-Trunk bestens konserviert. Für unsere Oxymele verwenden wir neben unserem Bio-Honig auch für die anderen Zutaten nur Produkte in kontrolliert biologischer Qualität von österreichischen Manufakturen, wie z.B. Sonnentor und Gölles.
   Updated: 2025-08-28T06:07:16Z
   Vendor: Wiener Bezirksimkerei
@@ -737,8 +730,15 @@
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0815/1705/2242/files/Kiefernsprossen.webp?v=1760181823
   Price: 3,50 € EUR
+- [Verbundenheit](https://shop.kraeuterdrogerie.at/products/verbundenheit): Der Heilige Hain Ob bewusst oder unbewusst: Wir alle sehnen uns nach tiefer Verbundenheit. Nicht nur mit anderen Menschen, sondern mit allem, was uns umgibt: Einer höheren Wirklichkeit, die alles durchdringt und die wir als Gott, Liebe oder Licht bezeichnen können. Eigentlich sind wir immer verbunden, denn es ist unsere wahre Natur. Wir sind ein Teil des großen Ganzen. Erfahren wir dieses Einssein in der Meditation, bei einem Spaziergang oder in einer intensiven Begegnung, ist es ein Geschenk, das uns tief im Herzen bewegt. Doch oft kommt uns dieses Gefühl im Alltag abhanden und wir leben in der Illusion der Trennung. In diesem Licht haben wir die Essenzen unserer Heilkräuterkerzen „Geist der Bäume“ miteinander verbunden, um einen Heiligen Hain zu schaffen. Es gab und gibt solche Haine in vielen Kulturen und Religionen auf der Welt. Erhabene Baumriesen stehen als starke Gemeinschaft zusammen und bilden einen Tempel, in dem diese Verbundenheit mit dem großen Ganzen schwingt. So ein göttlicher Wald ist eine Brücke zum unendlichen Raum, in dem sich Grenzen auflösen und Glückseligkeit und vollkommene Harmonie schwingen. ALLES und JEDER hat seinen Platz darin. Wir sind alle Mitgeschöpfe des Ganzen, so unterschiedlich wir auch sein mögen. Der Heilige Hain lässt uns erkennen, dass die Erde nicht bloß eine Ressource ist. Als ihre Bewohner sind wir verantwortlich für die Tiere und unseren gemeinsamen Lebensraum, die Natur. Letztendlich haben wir alle einen Heiligen Hain in uns, er ist ein Ort in uns selbst. Aus diesem Raum heraus, sehen und verstehen wir andere mit all ihrer Einzigartigkeit. Wohl kaum etwas ist erfüllender für uns, wenn wir uns ganz angenommen und anderen zugehörig fühlen. Pflegen wir diese Verbundenheit mit unseren Lieblingsmenschen mit Zeit und ungeteilter Aufmerksamkeit, kann der Heilige Hain in unser aller Herzen wieder wachsen und gedeihen. Deshalb können wir uns selbst und anderen kein schöneres Geschenk machen, als ihnen durch eine liebevolle Geste zu zeigen, dass wir ihnen ganz nahe sind und ihnen damit sagen: Wie schön, dass Du in meinem Leben bist. Im Heiligen Hain fließen alle Energien der Serie „Geist der Bäume“ zusammen, unterstützt vom erdigen Duft des Vetiver. Allgäuer Heilkräuterkerzen werden in einer kleinen Manufaktur von Hand hergestellt, bestehen aus 100% pflanzlichem Stearin und einer auf das jeweilige Lebensthema abgestimmten Mischung aus Pflanzenauszügen, Heilkräuteressenzen, ätherischen Ölen und mehr. Die Wirkungsweise ist ähnlich einer feinen Räucherung: Transformiert durch das Feuer wird die Information und Schwingung der Auszüge freigesetzt und unterstützt geistige Intentionen und mentale Absichten. Allgäuer Heilkräuterkerzen sind keine Duftkerzen im klassischen Sinn, sie brennen bis zu 40 Stunden und sind tropffrei, solange sie keiner Zugluft ausgesetzt sind. Mehr über Allgäuer Heilkräuterkerzen.
+  Updated: 2026-12-19T08:52:02Z
+  Vendor: Allgäuer Kräuterwerkstatt
+  Product Type: Kerzen
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0815/1705/2242/files/verbundenheit_07_800x800px.jpg?v=1748588030
+  Price: 21,90 € EUR
 - [Wertschätzung](https://shop.kraeuterdrogerie.at/products/wertschaetzung): Die Linde Wir alle wünschen uns, wertgeschätzt zu werden, so wie wir sind. Es ist ein Grundbedürfnis aller Lebewesen auf diesem Planeten und der Schlüssel für ein harmonisches Miteinander. Nur in einer wertschätzenden, wohlwollenden Atmosphäre können wir gedeihen und unsere besten Seiten entwickeln. Wertschätzung ist gleichsam eine Herz- und Geisteshaltung, auf die wir uns bewusst besinnen können: Wer und was ist es mir „wert“, meine Lebenszeit und meine Ressourcen zu investieren? Sie ist also ein Wegweiser, der uns zu einem (herz-)erfüllten Leben verhilft. Seit langer Zeit wird die Linde in Liedern besungen und in Mythen und Gedichten verehrt. Unter ihr saßen Alt und Jung beisammen, es wurde gelacht, getanzt und Hochzeit gefeiert. Noch heute ist sie der Mittelpunkt in vielen Dörfern und ein Symbol für Gemeinschaft, Miteinander und Heimat. So lädt die majestätische Linde uns ein, an ihren dicken Stamm anzulehnen und das sanfte Licht zu betrachten, das durch ihre freundlich grünen, herzförmigen Blätter fällt. Ihr Name bezieht sich auf ihr weiches, geschmeidiges Holz, das schon bei den Germanen als heilig galt. Ganz „linde“ zeigt sie uns, wie es sich anfühlt, von ihr umarmt zu werden. Damit öffnet sie uns ein Tor, uns selbst und andere wohlwollend zu betrachten und sich der Schätze, die jeder in sich trägt, bewusst zu werden und dankbar dafür zu sein. So fällt es uns leichter, unser Herz für die Bedürfnisse der anderen zu öffnen, denn es tut uns selbst gut, wenn wir ihnen zeigen, dass wir sie wertschätzen. Mit einem Lächeln, einer Umarmung oder diesem warmen Licht sagen wir: Ich mag Dich genauso wie Du bist! Die Linde wird begleitet von den herzwärmenden Ölen der Rosengeranie, von Tonka und Petit Grain. Allgäuer Heilkräuterkerzen werden in einer kleinen Manufaktur von Hand hergestellt, bestehen aus 100% pflanzlichem Stearin und einer auf das jeweilige Lebensthema abgestimmten Mischung aus Pflanzenauszügen, Heilkräuteressenzen, ätherischen Ölen und mehr. Die Wirkungsweise ist ähnlich einer feinen Räucherung: Transformiert durch das Feuer wird die Information und Schwingung der Auszüge freigesetzt und unterstützt geistige Intentionen und mentale Absichten. Allgäuer Heilkräuterkerzen sind keine Duftkerzen im klassischen Sinn, sie brennen bis zu 40 Stunden und sind tropffrei, solange sie keiner Zugluft ausgesetzt sind. Mehr über Allgäuer Heilkräuterkerzen.
-  Updated: 2026-12-13T16:13:35Z
+  Updated: 2026-12-15T14:42:30Z
   Vendor: Allgäuer Kräuterwerkstatt
   Product Type: Kerzen
   Availability: Available
@@ -806,7 +806,7 @@
     Image: https://cdn.shopify.com/s/files/1/0815/1705/2242/files/kd-krt-hibiskusblueten-ganz_Die-Kraeuterdrogerie_Copyright_Christoph-Moser.jpg?v=1748588131
     Price: 13,10 € EUR
 - [Deocreme Orange](https://shop.kraeuterdrogerie.at/products/deocreme-orange): spritzig, fruchtiger Duft vegane Deocreme in Österreich produziert Natürliche Deocreme mit der fröhlichen Duftnote ätherischen Orangenöls aus kontrolliert biologischem Anbau. Der fruchtig, warme Duft der Orange wirkt gleichzeitig entspannend und harmonisierend. Es heißt, im Orangenöl sei die Sonne gespeichert und es brächte Sonnenlicht in unser Leben. Dieser klare und sympathische Duft wird sowohl von Frauen- als auch von Männerachseln geliebt. ACHSELKUSS Deocremen sind hochwirksam, vegan und werden in Österreich aus erlesenen Rohstoffen und naturreinen ätherischen Ölen in Handarbeit hergestellt. Auf die Verwendung von synthetischen Duft- und Konservierungsstoffen, Erdölprodukten, Parabenen, Silikonen, Palmfett oder Aluminiumsalze wird dabei bewusst verzichtet. Anwendung: ACHSELKUSS Deocremen sind sehr ergiebig: eine kleine Fingerspitze der veganen Deocreme sanft in die Achselhöhlen einzucremen reicht völlig aus, um zuverlässig den ganzen Tag vor Geruchsbildung geschützt zu sein. Die Deocreme zieht nach dem Auftragen sehr rasch ein und hinterlässt ein feines, pflegendes Gefühl auf der Haut ohne zu fetten oder Flecken zu verursachen. TIPP: Auch trockene Hände mögen die pflegende Wirkung der hochwertigen Fette (Sheabutter, Kokosfett und Mangobutter) gerne. Bitte bei Zimmertemperatur aufbewahren. Nicht auf gereizte Haut auftragen.
-  Updated: 2026-11-28T09:33:27Z
+  Updated: 2026-12-18T08:49:55Z
   Vendor: Achselkuss
   Product Type: Naturkosmetik – Körperpflege
   Availability: Available
@@ -820,14 +820,14 @@
   Image: https://cdn.shopify.com/s/files/1/0815/1705/2242/files/ACHSELKUSS_Litsea_top_SQ_Freig-Kopie.webp?v=1760352099
   Price: 16,90 € EUR
 - [Deocreme Lavendel](https://shop.kraeuterdrogerie.at/products/deocreme-lavendel): blumig, krautiger, klarer Duft vegane Deocreme in Österreich produziert Mit der einzigartigen Duftnote des ätherischen Lavendelöls aus kontrolliert biologischem Anbau – stark in der Wirkung, sanft zur Haut – erwachen bei der Anwendung dieser Deocreme Erinnerungen an den letzten Urlaub in der Provence. Der leicht krautige Duft des Lavendelöls wirkt stark ausgleichendend. Es ist erfrischend und hellt die Stimmung auf, stärkt und wirkt beruhigend. Zusätzlich sagt man dem ätherischen Öl entgiftende und eine stark antiseptische Wirkung nach. ACHSELKUSS Deocremen sind hochwirksam, vegan und werden in Österreich aus erlesenen Rohstoffen und naturreinen ätherischen Ölen in Handarbeit hergestellt. Auf die Verwendung von synthetischen Duft- und Konservierungsstoffen, Erdölprodukten, Parabenen, Silikonen, Palmfett oder Aluminiumsalze wird dabei bewusst verzichtet. Anwendung: ACHSELKUSS Deocremen sind sehr ergiebig: eine kleine Fingerspitze der veganen Deocreme sanft in die Achselhöhlen einzucremen reicht völlig aus, um zuverlässig den ganzen Tag vor Geruchsbildung geschützt zu sein. Die Deocreme zieht nach dem Auftragen sehr rasch ein und hinterlässt ein feines, pflegendes Gefühl auf der Haut ohne zu fetten oder Flecken zu verursachen. TIPP: Auch trockene Hände mögen die pflegende Wirkung der hochwertigen Fette (Sheabutter, Kokosfett und Mangobutter) gerne. Bitte bei Zimmertemperatur aufbewahren. Nicht auf gereizte Haut auftragen.
-  Updated: 2026-11-27T15:26:12Z
+  Updated: 2026-12-18T09:37:41Z
   Vendor: Achselkuss
   Product Type: Naturkosmetik – Körperpflege
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0815/1705/2242/files/ACHSELKUSS_Lavendel_top_SQ_Freig-Kopie.webp?v=1760351079
   Price: 16,90 € EUR
 - [Deocreme Kokos](https://shop.kraeuterdrogerie.at/products/deocreme-kokos): zarter, exotischer Duft vegane Deocreme in Österreich produziert Für die Gewinnung des verwendeten Bio-Kokosöls wird das getrocknete Fruchtfleisch der Kokosnuss gereinigt, zerkleinert, flockiert und das Öl ausgepresst. Aufgrund dieser schonenden Verarbeitung behält das Kokosöl noch alle hautpflegenden Inhaltsstoffe sowie seinen unverkennbaren Duft. Kokosfett bzw. Kokosöl ist bekannt für seine feuchtigkeitsspendenden Eigenschaften. Es pflegt besonders trockene und irritierte Haut. Aufgrund seines hohen Laurinsäure-Gehalts wirkt es kühlend, stärkend und beruhigend. Es zieht schnell ein, hinterlässt dabei keinen Fettfilm und sorgt für ein weiches Hautgefühl. ACHSELKUSS Deocremen sind hochwirksam, vegan und werden in Österreich aus erlesenen Rohstoffen und naturreinen ätherischen Ölen in Handarbeit hergestellt. Auf die Verwendung von synthetischen Duft- und Konservierungsstoffen, Erdölprodukten, Parabenen, Silikonen, Palmfett oder Aluminiumsalze wird dabei bewusst verzichtet. Anwendung: ACHSELKUSS Deocremen sind sehr ergiebig: eine kleine Fingerspitze der veganen Deocreme sanft in die Achselhöhlen einzucremen reicht völlig aus, um zuverlässig den ganzen Tag vor Geruchsbildung geschützt zu sein. Die Deocreme zieht nach dem Auftragen sehr rasch ein und hinterlässt ein feines, pflegendes Gefühl auf der Haut ohne zu fetten oder Flecken zu verursachen. TIPP: Auch trockene Hände mögen die pflegende Wirkung der hochwertigen Fette (Sheabutter, Kokosfett und Mangobutter) gerne. Bitte bei Zimmertemperatur aufbewahren. Nicht auf gereizte Haut auftragen.
-  Updated: 2026-11-12T14:06:45Z
+  Updated: 2026-12-18T15:12:15Z
   Vendor: Achselkuss
   Product Type: Naturkosmetik – Körperpflege
   Availability: Available
@@ -841,49 +841,49 @@
   Image: https://cdn.shopify.com/s/files/1/0815/1705/2242/files/Lavendeloel_Nani-Wien.jpg?v=1748588200
   Price: 13,90 € EUR
 - [Deocreme Patchouli](https://shop.kraeuterdrogerie.at/products/deocreme-patchouli): erdig, rauchig, süßlicher Duft vegane Deocreme in Österreich produziert Die krautige Pflanze Patchouli (Pogostemon cablin) hat einen schweren und tiefen Geruch. Veredelt wurde er mit einem Hauch ätherischer Rosengeranie (Pelargonii odorantissimi). Das Ergebnis ist ein beruhigender, süßlich, intensiver Duft, der nicht nur jeder Frau, sondern auch jedem Mann schmeichelt. Das ätherische Patchouli Öl wirkt antibakteriell und stark feuchtigkeitsspendend und hat einen wahrnehmbaren Pheromoncharakter, daher wirkt es euphorisierend. Das Öl der Rosengeranie ist ein sehr ausgleichendes und stimmungsaufhellendes ätherisches Öl. ACHSELKUSS Deocremen sind hochwirksam, vegan und werden in Österreich aus erlesenen Rohstoffen und naturreinen ätherischen Ölen in Handarbeit hergestellt. Auf die Verwendung von synthetischen Duft- und Konservierungsstoffen, Erdölprodukten, Parabenen, Silikonen, Palmfett oder Aluminiumsalze wird dabei bewusst verzichtet. Anwendung: ACHSELKUSS Deocremen sind sehr ergiebig: eine kleine Fingerspitze der veganen Deocreme sanft in die Achselhöhlen einzucremen reicht völlig aus, um zuverlässig den ganzen Tag vor Geruchsbildung geschützt zu sein. Die Deocreme zieht nach dem Auftragen sehr rasch ein und hinterlässt ein feines, pflegendes Gefühl auf der Haut ohne zu fetten oder Flecken zu verursachen. TIPP: Auch trockene Hände mögen die pflegende Wirkung der hochwertigen Fette (Sheabutter, Kokosfett und Mangobutter) gerne. Bitte bei Zimmertemperatur aufbewahren. Nicht auf gereizte Haut auftragen.
-  Updated: 2026-12-04T00:31:15Z
+  Updated: 2026-12-18T15:56:07Z
   Vendor: Achselkuss
   Product Type: Naturkosmetik – Körperpflege
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0815/1705/2242/files/ACHSELKUSS_Patchouli_top_SQ_Freig-Kopie.webp?v=1760353256
   Price: 16,90 € EUR
 - [Deocreme Natur](https://shop.kraeuterdrogerie.at/products/deocreme-natur): ohne Duft für sensible Haut vegane Deocreme in Österreich produziert Ganz ohne Duftstoffe. Stark in der Wirkung hält die natürliche Deocreme den ganzen Tag garantiert frei vor Geruchsbildung, ohne das natürliche Schwitzen zu unterbinden. Besonders gut geeignet für Menschen mit sensibler Haut und für alle, die es ohne Duft lieben. Der in der Deocreme enthaltene Wirkstoff Speisenatron lässt die Bakterien auf der Haut nicht wachsen und hält so frei vor unerwünschter Geruchsbildung, ohne die natürliche Klimaanlage des Körpers bei seiner Arbeit zu stören, nämlich dem Schwitzen. ACHSELKUSS Deocremen sind hochwirksam, vegan und werden in Österreich aus erlesenen Rohstoffen und naturreinen ätherischen Ölen in Handarbeit hergestellt. Auf die Verwendung von synthetischen Duft- und Konservierungsstoffen, Erdölprodukten, Parabenen, Silikonen, Palmfett oder Aluminiumsalze wird dabei bewusst verzichtet. Anwendung: ACHSELKUSS Deocremen sind sehr ergiebig: eine kleine Fingerspitze der veganen Deocreme sanft in die Achselhöhlen einzucremen reicht völlig aus, um zuverlässig den ganzen Tag vor Geruchsbildung geschützt zu sein. Die Deocreme zieht nach dem Auftragen sehr rasch ein und hinterlässt ein feines, pflegendes Gefühl auf der Haut ohne zu fetten oder Flecken zu verursachen. TIPP: Auch trockene Hände mögen die pflegende Wirkung der hochwertigen Fette (Sheabutter, Kokosfett und Mangobutter) gerne. Bitte bei Zimmertemperatur aufbewahren. Nicht auf gereizte Haut auftragen.
-  Updated: 2026-11-24T11:25:36Z
+  Updated: 2026-12-18T11:16:26Z
   Vendor: Achselkuss
   Product Type: Naturkosmetik – Körperpflege
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0815/1705/2242/files/ACHSELKUSS_Natur_top_SQ_Freig-Kopie.webp?v=1760353266
   Price: 16,90 € EUR
 - [Deocreme Monoi](https://shop.kraeuterdrogerie.at/products/deocreme-monoi): zart, süßlicher Blumenduft vegane Deocreme in Österreich produziert Natürliche Beduftung ganz ohne ätherische Öle: Das Monoi de Tahiti Öl verleiht der Deocreme die zarte Duftnote. Es wird mittels Mazeration aus der Tiare-Blüte (Gardenia tahitensis) gewonnen. Der pudrig-sanfte Duft der besonderen Südseeblüte macht alle Achseln glücklich! Zur Herstellung des verwendeten Monoi-Öls werden die Blüten der Tiare vor der Morgendämmerung gepflückt und für einige Zeit in frischem Kokosnussöl mazeriert. Dabei geben die Blüten feuchtigkeitsspendende und pflegende Inhaltsstoffe und die typischen Duftstoffe an das Öl ab. ACHSELKUSS Deocremen sind hochwirksam, vegan und werden in Österreich aus erlesenen Rohstoffen und naturreinen ätherischen Ölen in Handarbeit hergestellt. Auf die Verwendung von synthetischen Duft- und Konservierungsstoffen, Erdölprodukten, Parabenen, Silikonen, Palmfett oder Aluminiumsalze wird dabei bewusst verzichtet. Anwendung: ACHSELKUSS Deocremen sind sehr ergiebig: eine kleine Fingerspitze der veganen Deocreme sanft in die Achselhöhlen einzucremen reicht völlig aus, um zuverlässig den ganzen Tag vor Geruchsbildung geschützt zu sein. Die Deocreme zieht nach dem Auftragen sehr rasch ein und hinterlässt ein feines, pflegendes Gefühl auf der Haut ohne zu fetten oder Flecken zu verursachen. TIPP: Auch trockene Hände mögen die pflegende Wirkung der hochwertigen Fette (Sheabutter, Kokosfett und Mangobutter) gerne. Bitte bei Zimmertemperatur aufbewahren. Nicht auf gereizte Haut auftragen.
-  Updated: 2026-11-27T10:38:07Z
+  Updated: 2026-12-18T15:12:17Z
   Vendor: Achselkuss
   Product Type: Naturkosmetik – Körperpflege
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0815/1705/2242/files/ACHSELKUSS_Monoi_top_SQ_Freig-Kopie.webp?v=1760353202
   Price: 16,90 € EUR
 - [Deocreme Ho Holz](https://shop.kraeuterdrogerie.at/products/deocreme-ho-holz): frischer, holzig-warmer Duftvegane Deocreme in Österreich produziert Das kostbare ätherische Ho-Holzöl wird durch Wasserdampfdestillation aus dem Holz des Kampferbaumes gewonnen. Ho Holzöl ist ein holzig-warmer, würziger Duft mit rosiger Note und wirkt stark antibakteriell. Die Deocreme ist wunderbar geeignet für alle Achseln. ACHSELKUSS Deocremen sind hochwirksam, vegan und werden in Österreich aus erlesenen Rohstoffen und naturreinen ätherischen Ölen in Handarbeit hergestellt. Auf die Verwendung von synthetischen Duft- und Konservierungsstoffen, Erdölprodukten, Parabenen, Silikonen, Palmfett oder Aluminiumsalze wird dabei bewusst verzichtet. Anwendung: ACHSELKUSS Deocremen sind sehr ergiebig: eine kleine Fingerspitze der veganen Deocreme sanft in die Achselhöhlen einzucremen reicht völlig aus, um zuverlässig den ganzen Tag vor Geruchsbildung geschützt zu sein. Die Deocreme zieht nach dem Auftragen sehr rasch ein und hinterlässt ein feines, pflegendes Gefühl auf der Haut ohne zu fetten oder Flecken zu verursachen. TIPP: Auch trockene Hände mögen die pflegende Wirkung der hochwertigen Fette (Sheabutter, Kokosfett und Mangobutter) gerne. Bitte bei Zimmertemperatur aufbewahren. Nicht auf gereizte Haut auftragen.
-  Updated: 2026-11-27T12:26:57Z
+  Updated: 2026-12-19T13:15:06Z
   Vendor: Achselkuss
   Product Type: Naturkosmetik – Körperpflege
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0815/1705/2242/files/ACHSELKUSS_Ho-Holz_top_SQ_Freig-Kopie.webp?v=1760352123
   Price: 16,90 € EUR
 - [Deocreme Bergamottminze](https://shop.kraeuterdrogerie.at/products/deocreme-bergamottminze): Zitronig, frischer Duft. Vegane Deocreme in Österreich produziert Dieser zitronig, frische Duft wird sowohl von Frauen- als auch von Männerachseln geliebt. Die Deocreme lockt mit einer Duftmischung aus Bergamotte und Minze. Bergamottminze ist ein überaus sanftes, ausgleichend aber auch erfrischendes ätherisches Öl. Zudem hebt es die Stimmung und wird als willkommene Abwechslung zum Lavendelöl angesehen. Da das ätherische Bergamottminze-Öl im Gegensatz zu anderen Minzsorten kein Menthol enthält, ist es auch für sensible Haut bestens geeignet. ACHSELKUSS Deocremen sind hochwirksam, vegan und werden in Österreich aus erlesenen Rohstoffen und naturreinen ätherischen Ölen in Handarbeit hergestellt. Auf die Verwendung von synthetischen Duft- und Konservierungsstoffen, Erdölprodukten, Parabenen, Silikonen, Palmfett oder Aluminiumsalze wird dabei bewusst verzichtet. Anwendung: ACHSELKUSS Deocremen sind sehr ergiebig: eine kleine Fingerspitze der veganen Deocreme sanft in die Achselhöhlen einzucremen reicht völlig aus, um zuverlässig den ganzen Tag vor Geruchsbildung geschützt zu sein. Die Deocreme zieht nach dem Auftragen sehr rasch ein und hinterlässt ein feines, pflegendes Gefühl auf der Haut ohne zu fetten oder Flecken zu verursachen. TIPP: Auch trockene Hände mögen die pflegende Wirkung der hochwertigen Fette (Sheabutter, Kokosfett und Mangobutter) gerne. Bitte bei Zimmertemperatur aufbewahren. Nicht auf gereizte Haut auftragen.
-  Updated: 2026-11-27T09:49:51Z
+  Updated: 2026-12-15T02:39:54Z
   Vendor: Achselkuss
   Product Type: Naturkosmetik – Körperpflege
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0815/1705/2242/files/ACHSELKUSS_Bergamottminze_top_SQ_Freig-Kopie.webp?v=1760351109
   Price: 16,90 € EUR
 - [Deocreme Rose](https://shop.kraeuterdrogerie.at/products/deocreme-rose): rosig süßer Duft vegane Deocreme in Österreich produziert Der Duft der Rose öffnet das Herz, heißt es. Rosenöl wirkt entspannend und löst durch sein warmes Aroma Ängste und Anspannungen. Es zählt seit jeher zu den edelsten und wertvollsten ätherischen Ölen: 5 Tonnen Rosenblätter werden benötigt um 1 Liter Rosenöl zu gewinnen. Diese Deocreme mit Rosenduft ist für Damen- als auch Herrenachseln wunderbar geeignet. Um den Duft abzurunden, wurde das enthaltene ätherische Rosenöl mit ätherischen Ölen von Palmarosa, Geranie und Zeder verfeinert. Der wohltuende Geruch der Rose entspannt, ihm wird eine erotisierende und anregende Wirkung zugesprochen. Rosenöl und Rosenhydrolat gehört in der fernöstlichen Medizin zu den wichtigsten Heilmitteln. Auch in Europa wird das kostbare Öl in der Aromatherapie und Aromapflege häufig verwendet. Ätherisches Rosenöl gilt zudem als wertvolle Zutat in der Komposition von Düften und Kosmetika. ACHSELKUSS Deocremen sind hochwirksam, vegan und werden in Österreich aus erlesenen Rohstoffen und naturreinen ätherischen Ölen in Handarbeit hergestellt. Auf die Verwendung von synthetischen Duft- und Konservierungsstoffen, Erdölprodukten, Parabenen, Silikonen, Palmfett oder Aluminiumsalze wird dabei bewusst verzichtet. Anwendung: ACHSELKUSS Deocremen sind sehr ergiebig: eine kleine Fingerspitze der veganen Deocreme sanft in die Achselhöhlen einzucremen reicht völlig aus, um zuverlässig den ganzen Tag vor Geruchsbildung geschützt zu sein. Die Deocreme zieht nach dem Auftragen sehr rasch ein und hinterlässt ein feines, pflegendes Gefühl auf der Haut ohne zu fetten oder Flecken zu verursachen. TIPP: Auch trockene Hände mögen die pflegende Wirkung der hochwertigen Fette (Sheabutter, Kokosfett und Mangobutter) gerne. Bitte bei Zimmertemperatur aufbewahren. Nicht auf gereizte Haut auftragen.
-  Updated: 2026-12-01T15:45:01Z
+  Updated: 2026-12-16T10:03:02Z
   Vendor: Achselkuss
   Product Type: Naturkosmetik – Körperpflege
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0815/1705/2242/files/ACHSELKUSS_Rose_top_SQ_Freig-Kopie.webp?v=1760352104
   Price: 16,90 € EUR
 - [Gelbwurz gemahlen  250g](https://shop.kraeuterdrogerie.at/products/gelbwurz-gemahlen-250g): Gelbwurz, ist ein Gewürz, das aus den getrockneten und pulverisierten Wurzeln der Kurkumapflanze gewonnen wird. Es ist vor allem für seine leuchtend goldgelbe Farbe bekannt, die von dem aktiven Inhaltsstoff Curcumin stammt. Geschmacklich ist gemahlene Kurkuma mild und leicht bitter, mit einem warmen, erdigen Aroma, das an eine Mischung aus Ingwer und Orange erinnert. Es ist weitaus milder als Ingwer und seine Hauptaufgabe ist es, eine subtile, warme Basis zu schaffen und Gerichten eine tiefgoldene Farbe zu verleihen. In der Küche ist Kurkumapulver ein unverzichtbarer Bestandteil fast jeder Curry-Mischung und findet breite Anwendung in südasiatischen, indischen und nordafrikanischen Gerichten. Es wird in Currys, Dals (Linsengerichten), Reisspeisen wie Pilaf, Suppen und Marinaden verwendet. Aufgrund seiner intensiven Färbekraft wird es auch als natürlicher Farbstoff eingesetzt. Auch außerhalb der Küche wird es in der Heilkunde geschätzt und ist ein Hauptbestandteil von "goldener Milch".
-  Updated: 2026-12-06T18:36:13Z
+  Updated: 2026-12-17T19:14:12Z
   Vendor: Die Kräuterdrogerie
   Product Type: Gewürze
   Availability: Available
@@ -995,7 +995,7 @@
     Availability: Available
     Price: 6,50 € EUR
 - [Gelbwurzel](https://shop.kraeuterdrogerie.at/products/gelbwurz): Curcumae xanthorrhizae rhizoma Zur Steigerung des Gallenflusses bei Verdauungsbeschwerden. Für eine Tasse Tee 1 Teelöffel voll mit Wasser kochen und nach 15 Minuten abseihen. Alle 2 Stunden 1 Esslöffel voll einnehmen. Nach Entnahme wieder gut verschließen. Für Kinder unerreichbar aufbewahren.
-  Updated: 2026-12-06T22:16:51Z
+  Updated: 2026-12-19T00:22:57Z
   Vendor: Die Kräuterdrogerie
   Product Type: Kräuter
   Availability: Available
@@ -1037,7 +1037,7 @@
     Availability: Available
     Price: 23,00 € EUR
 - [Teufelskrallenwurzel](https://shop.kraeuterdrogerie.at/products/teufelskrallenwurzel): Harpagophyti radix Anwendung als Tee bei Gelenksschmerzen. Bei Gelenksschmerzen 1 Teelöffel mit 300-500 ml kochendem Wasser übergießen und 8 Stunden bei Raumtemperatur stehen lassen, dann abseihen. In 3 Portionen über den Tag verteilt trinken. Für Kinder unerreichbar aufbewahren.
-  Updated: 2026-12-02T09:51:22Z
+  Updated: 2026-12-16T15:02:33Z
   Vendor: Die Kräuterdrogerie
   Product Type: Kräuter
   Availability: Available
@@ -1079,7 +1079,7 @@
     Availability: Available
     Price: 19,00 € EUR
 - [Ingwerwurzel](https://shop.kraeuterdrogerie.at/products/ingwerwurzel): Zingiberis rhizoma Zur Vorbeugung gegen die Symptome der Reisekrankheit, wie Schwindel, Übelkeit und Erbrechen. Für eine Tasse Tee 1 Teelöffel voll mit kochendem Wasser übergießen und nach 15 Minuten abseihen. Mehrmals täglich 1 Tasse Tee 1/2 Stunde vor den Mahlzeiten trinken. Nach Entnahme wieder gut verschließen. Für Kinder unerreichbar aufbewahren.
-  Updated: 2026-12-08T15:26:46Z
+  Updated: 2026-12-19T00:21:47Z
   Vendor: Die Kräuterdrogerie
   Product Type: Kräuter
   Availability: Available
@@ -1205,7 +1205,7 @@
     Availability: Available
     Price: 13,10 € EUR
 - [Haferkraut](https://shop.kraeuterdrogerie.at/products/haferkraut)
-  Updated: 2026-12-02T19:19:14Z
+  Updated: 2026-12-19T00:21:57Z
   Vendor: Die Kräuterdrogerie
   Product Type: Kräuter
   Availability: Available
@@ -1322,7 +1322,7 @@
   Image: https://cdn.shopify.com/s/files/1/0815/1705/2242/files/Fruehjahrskur-tm_Copyright-Christoph-Moser_Die-Kraeuterdrogerie.webp?v=1761304378
   Price: 8,40 € EUR
 - [Eistee N°1 – Die natürliche Erfrischung | Die Kräuterdrogerie](https://shop.kraeuterdrogerie.at/products/eistee-nr-1-100g): Schluss mit Fertig-Eistee! Unsere aromatische Kräuterbasis für den schnell zubereiteten, gesunden Eistee. Natürlich erfrischend.
-  Updated: 2026-06-12T14:52:43Z
+  Updated: 2026-12-14T13:03:07Z
   Vendor: Die Kräuterdrogerie
   Product Type: Teemischungen
   Availability: Available
@@ -1343,14 +1343,14 @@
   Image: https://cdn.shopify.com/s/files/1/0815/1705/2242/files/kd-tm-wohlfuehltee_Die-Kraeuterdrogerie_Copyright_Christoph-Moser.jpg?v=1748588603
   Price: 5,50 € EUR
 - [Wechsel Weise – Natürliche Unterstützung | Die Kräuterdrogerie](https://shop.kraeuterdrogerie.at/products/wechsel-weise-120g): Unterstützt Frauen sanft und natürlich in der Phase der Wechseljahre.
-  Updated: 2026-09-03T19:34:22Z
+  Updated: 2026-12-16T07:42:56Z
   Vendor: Die Kräuterdrogerie
   Product Type: Teemischungen
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0815/1705/2242/files/kd-tm-wechselweise_Die-Kraeuterdrogerie_Copyright_Christoph-Moser.jpg?v=1748588613
   Price: 8,40 € EUR
 - [Wechsel Tee – Natürliche Unterstützung | Die Kräuterdrogerie](https://shop.kraeuterdrogerie.at/products/wechsel-tee-100g): Unterstützt Frauen sanft und natürlich in der Phase der Wechseljahre.
-  Updated: 2026-11-10T15:26:48Z
+  Updated: 2026-12-15T02:34:49Z
   Vendor: Die Kräuterdrogerie
   Product Type: Teemischungen
   Availability: Available
@@ -1392,7 +1392,7 @@
   Image: https://cdn.shopify.com/s/files/1/0815/1705/2242/files/Imnu-tm_Copyright-Christoph-Moser_Die-Kraeuterdrogerie.webp?v=1761301770
   Price: 8,90 € EUR
 - [Brusttee – Wohltat für die Atemwege | Die Kräuterdrogerie](https://shop.kraeuterdrogerie.at/products/brusttee-70g): Der Klassiker für die kalte Jahreszeit. Thymian, Spitzwegerich und Co. lösen und befreien. Traditionelle Rezeptur für freies Atmen. Hier bestellen.
-  Updated: 2026-06-17T00:04:46Z
+  Updated: 2026-12-18T12:49:26Z
   Vendor: Die Kräuterdrogerie
   Product Type: Teemischungen
   Availability: Available
@@ -1551,7 +1551,7 @@
   Image: https://cdn.shopify.com/s/files/1/0815/1705/2242/files/Niermison_SonnenMoor_800ml_Die-Kraeuterdrogerie.webp?v=1760194933
   Price: 39,90 € EUR
 - [Frühlingszauber Räuchermischung 15g](https://shop.kraeuterdrogerie.at/products/fruehlingszauber-raeuchermischung-15g): Frühlingszauber Räuchermischung Bernstein, Iriswurzel, Birke, Schlüsselblume, Lindenblüte, Holunderholz, Gänseblümchen, Löwenzahnblüte, Kornblume Kräuterdrogerie Räucherwerk besteht aus hochwertigen Substanzen, die meisten der Kräuter werden nach den strengen Kriterien des Österreichischen oder Europäischen Arzneibuchs auf ihre Reinheit (Verunreinigungen und Rückstände) und vor allem auf ihren festgelegten Mindestanteil an wirksamen Inhaltsstoffen überprüft. Mehr Info über das Räuchern finden Sie auf unserer Website www.kräuterdrogerie.at
-  Updated: 2026-12-09T14:17:00Z
+  Updated: 2026-12-17T19:15:03Z
   Vendor: Die Kräuterdrogerie
   Product Type: Räucherwerk & Räuchermischungen
   Availability: Available
@@ -1600,7 +1600,7 @@
   Image: https://cdn.shopify.com/s/files/1/0815/1705/2242/files/kd-oel-vat-100_Copyright-Christoph_Moser-Die_Kraeuterdrogerie.webp?v=1748589034
   Price: 17,90 € EUR
 - [Rose Love Körperöl 100ml](https://shop.kraeuterdrogerie.at/products/skin-soul-rose-love-koerperoel-100ml): spendet der Haut seidig-zarte Feuchtigkeit Traditionell Ayurvedische Rezeptur Khadi Rose Love Elixier Körperöl: Pflege die Königin in Dir mit dem khadi Elixier im ROSE LOVE Schönheitsöl! Genieße wie sich das anmutige Wohlgefühl auf Deiner Haut ausbreitet und Dir ein Gefühl von Vollkommenheit, Geborgenheit und Lebensfreude schenkt. Die authentische Ayurvedische Rezeptur des Rose Love Körperöls vereint die verwöhnende Vollkommenheit von Rose, Kurkuma und Rotem Sandelholz und bringt sie zu ihrer vollen Entfaltung. Deine Haut und auch Deine gesamte Aura werden besonders reichhaltig regeneriert. Erfreue Dich an einem sinnlich erfrischten, glatten und verfeinerten Hautbild. Das Geheimnis der regenerierenden Wirkung liegt im khadi Rose Love Elixier: Nach altüberlieferten Ayurvedischen Rezepturen werden handverlesene indische Heilkräuter in einem traditionellen Verfahren schonend über offenem Feuer eingekocht. Im so hergestellten Ayurvedischen Pflanzenextrakt (einer medizinierten Dekokte) verbinden sich das volle Potenzial und die individuelle Wirkkraft der einzelnen Pflanzen zu einem harmonischen Ganzen. Die Rose steht für die vollkommene Schönheit! Sie gilt seit Jahrtausenden als Königin unter den Blumen. Das ätherische Öl aus ihren Blüten enthält mehr als hundert Wirkstoffe. Rose hilft Deiner Haut Feuchtigkeit zu speichern, beruhigt sie und stärkt das Bindegewebe. Die Rose steht für die bedingungslose Liebe zu Dir selbst und dem Einssein mit der Schöpfung. Kurkuma hat eine sanft reinigende Wirkung und regeneriert dadurch antioxidativ in der Tiefe der Hautzellen. Deine Haut beginnt zu strahlen. Die Freude bringende Geranie erneuert die Hautzellen und lindert bei Juckreiz und Ekzemen. Sie ähnelt der Rose im Duft und unterstützt deren Sanftheit durch ihre liebliche Aura. Lausche Deiner Haut, wenn sie für dich singt! Das Rose Love Körperöl ist wunderbar intensiv pflegend, wenn es über Deine Haut perlt und Dich in seinen rosig-luxurösen Duft hüllt. Du spürst bereits während des Einmassierens, wie deine Haut verwöhnt und regeneriert wird und Deine Sinne erwachen.
-  Updated: 2026-09-28T10:08:56Z
+  Updated: 2026-12-17T08:20:42Z
   Vendor: Khadi
   Product Type: Naturkosmetik – Körperpflege
   Availability: Available
@@ -1655,7 +1655,7 @@
   Image: https://cdn.shopify.com/s/files/1/0815/1705/2242/files/Schwarzkiefernharz.jpg?v=1748589086
   Price: 13,90 € EUR
 - [Zirbenwald bio Raumspray 50ml](https://shop.kraeuterdrogerie.at/products/zirbenwald-raumspray-bio-50ml): Unser Zirbenwald Raumspray bio wurde als „Bestes Bio 2023“ ausgezeichnet. Der warm-holzige Zirbenduft bringt den Wald in unser Zuhause. Augen schließen. Atmen. Wohlfühlen. Er erdet uns. Duftprofil frisch, holzig, süß, zitrusartig Duftthema erdend Anwendung Nach Bedarf in die Luft sprühen. Inhaltsstoffe Alkohol* bio, Wasser, Zirbelkiefernöl* bio * = kontrolliert biologischer Anbau natürliche Trübung möglich
-  Updated: 2026-11-30T13:53:27Z
+  Updated: 2026-12-19T14:58:46Z
   Vendor: Primavera
   Product Type: Aromatherapie
   Availability: Available
@@ -1732,7 +1732,7 @@
   Image: https://cdn.shopify.com/s/files/1/0815/1705/2242/files/201006__LIMSH04_HERBAL_SCALP_RELIEF_SHAMPOO_200ml.png?v=1748589214
   Price: 38,00 € EUR
 - [Elderflower salt spray 150ml](https://shop.kraeuterdrogerie.at/products/elderflower-salt-spray-150ml): ALLE HAARTYPEN entspannter Strandlook Textur, Griffigkeit sanfter Halt mit mattem Finish Texturierendes & feuchtigkeitsspendendes Salzspray für zerzauste Strand-Wellen, Struktur & sanften Halt, nonchalantes Volumen & Griffigkeit mit mattem Finish. Ideale Vorbereitung für Hochsteck- und Flechtfrisuren, besonders für feine und glatte Haare. Farbschutz. Hauptwirkstoffe: Altausseer Bergkernsalz Sole Mineralreicher ‚Bergkern‘ aus Altaussee stammt aus den besten, reinsten Natursalzlagerstätten. zur Herstellung der Sole im kristallklaren Wasser des Altausseer Sees gelöst. verleiht dem Haar Definition, Textur, Griffikeit & Volumen. Aloe Vera1 - reiner Frischsaft Intensiv feuchtigkeitsspendend für Haare und Kopfhaut, unterstützt die Zellerneuerung der Haut, wirkt kühlend, hautberuhigend. Holundersamenöl1 Exquisites natives Öl aus Kaltpressung der Samen der schwarzen Holunderbeere. haut-beruhigend und entzündungshemmend durch seinen hohen Anteil an alpha-Linolensäure & Phytosterolen. Schützt und pflegt Haar & Kopfhaut. Aromawirkung - 100% organische Essenzen Holunderblüte1, Petitgrain Clementine1, Orangenblüte1. Sommerlaune, erfrischend. Kopfhaut-beruhigend. 1aus kontrolliert biologischem Anbau Anwendung: Strand Wellen Für einen zerzaust welligen Strand-Look großzügig ins feuchte oder trockene Haar sprühen, mit den Fingern einkneten & stylen. Lufttrocknen oder föhnen. Volumen & trockene Textur Auf Haaransatz & Finger sprühen, in einzelne Haarpartien für zusätzliche Definition einarbeiten.
-  Updated: 2026-12-01T10:20:06Z
+  Updated: 2026-12-15T02:33:39Z
   Vendor: Less is More
   Product Type: Naturkosmetik – Haarpflege
   Availability: Available
@@ -1774,14 +1774,14 @@
   Image: https://cdn.shopify.com/s/files/1/0815/1705/2242/files/Kapha-tma_Copyright-Christoph-Moser_Die-Kraeuterdrogerie.webp?v=1761302336
   Price: 4,90 € EUR
 - [Manager:innentee – Fokus & Nervenstärke | Die Kräuterdrogerie](https://shop.kraeuterdrogerie.at/products/manager-innen-tee-50g): Konzentration und Gelassenheit im stressigen Alltag. Eine Mischung, die das Nervensystem stärkt und die geistige Leistung fördert.
-  Updated: 2026-12-01T17:23:25Z
+  Updated: 2026-12-15T02:33:55Z
   Vendor: Die Kräuterdrogerie
   Product Type: Teemischungen
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0815/1705/2242/files/Manager-innen-tm_Copyright-Christoph-Moser_Die-Kraeuterdrogerie.webp?v=1761225329
   Price: 4,90 € EUR
 - [Inneres Gleichgewicht – Tee für die Mitte | Die Kräuterdrogerie](https://shop.kraeuterdrogerie.at/products/inneres-gleichgewicht-50g): Finden Sie Ihre Balance wieder. Eine ausgleichende Komposition, die nervöse Unruhe lindert und erdet. Ihre Tasse Gelassenheit aus der Kräuterdrogerie.
-  Updated: 2026-08-29T12:45:16Z
+  Updated: 2026-12-14T01:21:03Z
   Vendor: Die Kräuterdrogerie
   Product Type: Teemischungen
   Availability: Available
@@ -1809,7 +1809,7 @@
   Image: https://cdn.shopify.com/s/files/1/0815/1705/2242/files/Herbsttee-tm_Copyright-Christoph-Moser_Die-Kraeuterdrogerie.webp?v=1761302254
   Price: 5,90 € EUR
 - [Bleib Gesund Tee – Stärkt die Abwehrkräfte | Die Kräuterdrogerie](https://shop.kraeuterdrogerie.at/products/bleib-gesund-tee-100g): Ihre natürliche Schutzmauer in der kalten Jahreszeit. Immunsystemstärkende Kräuter für Widerstandskraft und Vitalität. Jetzt vorsorgen!
-  Updated: 2026-12-01T17:23:21Z
+  Updated: 2026-12-16T02:57:28Z
   Vendor: Die Kräuterdrogerie
   Product Type: Teemischungen
   Availability: Available
@@ -1855,76 +1855,69 @@
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0815/1705/2242/files/Rooibos-krt_Copyright-Christoph-Moser_Die-Kraeuterdrogerie.webp?v=1796139610
   Price: 7,50 € EUR
-- [EM Klar Aktiv 1L](https://shop.kraeuterdrogerie.at/products/em-klar-aktiv-1l): Zahlreiche Einsatzbereiche: Garten, Kompost, Zimmerpflanzen, Teiche Unterbindet Fäulnisprozesse Aufbau eines Milieus, wo regenerative Mikroorganismen vorherrschen Beschreibung Neutralisiert Gerüche und verbessert das Raumklima. EM Klar Aktiv kann als universeller Lufterfrischer für zu Hause oder unterwegs eingesetzt werden. Es wirkt besonders effektiv gegen Staub und kann auch als Waschzusatz verwendet werden. EM Klar Aktiv eignet sich auch hervorragend zum Besprühen von Rest- und Biomüll, auch bei Haustieren sorgt EM Klar Aktiv für ein glänzendes Fell und reduziert unangenehmen Geruch in der Katzentoilette. EM Klar Aktiv sorgt ohne natürliche ätherische Öle oder ätherische Öle für natürliches Wohlbefinden und ist daher besonders für empfindliche Personen geeignet. Einsatz in der Tierhaltung EM Klar Aktiv kann als universeller Lufterfrischer für den Stall eingesetzt werden. Es eignet sich hervorragend zur Geruchsreduktion in Ställen oder Katzentoiletten. Auch bei Haustieren sorgt EM Klar Aktiv für ein glänzendes Fell und frischt Schlafplätze auf. Einsatz bei Bau, Sanierung und Renovierung Effektive Mikroorganismen lassen sich auch beim Bauen, Sanieren und Renovieren auf vielfältigste Weise einsetzen. Durch die neutrale Farbe kommt hier EM Klar Aktiv zum Einsatz. Es wird direkt mit Baumaterialien wie Beton, Zement oder Mörtel vermischt und kann auf Wände aufgesprüht werden. So kann es negative Auswirkungen von schädlichen Substanzen reduzieren, das Wohlbefinden in Räumen erhöhen und Schimmelbildung vorbeugen. Gelistet im Betriebsmittelkatalog für die biologische Landwirtschaft durch InfoXgen. Ausgangsstoffe: Wasser, Milchsäure- und Photosynthesebakterien, Hefen und Bio-Glukosesirup
-  Updated: 2026-11-30T16:26:02Z
-  Vendor: Multikraft
-  Product Type: Effektive Mikroorganismen
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0815/1705/2242/files/Multikraft_11701__640x640_8b3a8976-9ddd-4f75-b477-9cb9f73b11f5.png?v=1748589451
-  Price: 9,90 € EUR
-[List Continued](https://shop.kraeuterdrogerie.at/a/llms-agent/llms.txt?shop=9e9047-de.myshopify.com&type=PRODUCTS&cursor=eyJsYXN0X2lkIjo4OTI1NjM5NTczODQyLCJsYXN0X3ZhbHVlIjoiODkyNTYzOTU3Mzg0MiJ9)
+[List Continued](https://shop.kraeuterdrogerie.at/a/llms-agent/llms.txt?shop=9e9047-de.myshopify.com&type=PRODUCTS&cursor=eyJsYXN0X2lkIjo4OTI1NjM5NTA4MzA2LCJsYXN0X3ZhbHVlIjoiODkyNTYzOTUwODMwNiJ9)
 
 ## Collections
 
 - [Kräuter - Heilkräuter und Monodrogen](https://shop.kraeuterdrogerie.at/collections/kraeuter): Die Kräuterdrogerie bietet Heilkräuter & Monodrogen in Arzneibuchqualität. Wohltuend seit 1793 verbinden wir Tradition & Innovation für dein Wohlbefinden.
-  Updated: 2026-12-13T12:21:26Z
+  Updated: 2026-12-19T12:16:41Z
   Total Products: 167
 - [Ayurveda](https://shop.kraeuterdrogerie.at/collections/ayurveda): Ayurvedische Produkte, Gewürze und Literatur für Balance und Wohlbefinden. Lassen Sie sich von unseren Wiener Kräuterdrogistinnen beraten.
-  Updated: 2026-12-13T12:21:26Z
+  Updated: 2026-12-19T12:16:41Z
   Total Products: 110
 - [Gewürze](https://shop.kraeuterdrogerie.at/collections/gewuerze): Gewürze: Aroma und Gesundheit in Arzneibuch-Qualität Unsere Gewürze sind mehr als nur Würzmittel – sie sind oft von so hoher Reinheit und Qualität, dass sie den strengen Standards der Arzneibuchqualität (Arzneimittelqualität) entsprechen. Wir garantieren Frische, intensive Aromen und höchste Verträglichkeit. Entdecken Sie Einzelgewürze für die Gourmetküche, die ayurvedische Ernährung oder zur gezielten gesundheitlichen Anwendung. Seit 1793 steht die Kräuterdrogerie Wien für kompromisslose Qualität bei Kräutern und Gewürzen.
-  Updated: 2026-12-12T12:24:19Z
+  Updated: 2026-12-20T12:15:19Z
   Total Products: 118
 - [Ostern](https://shop.kraeuterdrogerie.at/collections/ostern): Besondere Kräuter, Tees und Dekoratives für Ostern. Natürliche Geschenke und Frühlingsprodukte von Ihrer Kräuterdrogerie. Jetzt entdecken!
   Updated: 2026-10-24T08:08:21Z
   Total Products: 11
 - [Immunsystem](https://shop.kraeuterdrogerie.at/collections/immunsystem): Immunsystem: Stärken Sie Ihre Abwehrkräfte natürlich Ein starkes Immunsystem ist die beste Gesundheitsvorsorge. In dieser Kollektion finden Sie gezielt Produkte zur Stärkung Ihrer Abwehrkräfte: Stärkende Tees, spezielle Heilkräuterwie Echinacea oder Zistrose, Tinkturen, Oxymel und essentielle Mikronährstoffe. Wir kombinieren traditionelles Kräuterwissen mit modernen Nahrungsergänzung-Erkenntnissen, um Ihnen die beste natürliche Unterstützung aus unserer Drogerie in Wien zu bieten.
-  Updated: 2026-12-10T12:19:28Z
+  Updated: 2026-12-16T12:27:51Z
   Total Products: 31
 - [Naturkosmetik](https://shop.kraeuterdrogerie.at/collections/naturkosmetik): Hochwertige Naturkosmetik für Gesicht und Körper. Sanfte Pflege mit der Kraft der Kräuter. Biologisch und nachhaltig aus Wien.
-  Updated: 2026-12-13T12:21:26Z
-  Total Products: 478
+  Updated: 2026-12-19T12:16:40Z
+  Total Products: 480
 - [Medizinalkräuter](https://shop.kraeuterdrogerie.at/collections/medizinalkraeuter): Echte Medizinalkräuter und Monodrogen in Arzneibuch-Qualität. Expertenberatung seit 1793 in Ihrer Kräuterdrogerie Wien.
-  Updated: 2026-12-13T12:21:26Z
+  Updated: 2026-12-19T12:16:41Z
   Total Products: 107
 - [Räuchern](https://shop.kraeuterdrogerie.at/collections/raeuchern): Alles zum Thema Räuchern: Harze, Kräuter, Kohle und Zubehör. Für eine klärende Atmosphäre – Beratung in der Kräuterdrogerie Wien.
-  Updated: 2026-12-13T16:43:40Z
-  Total Products: 155
+  Updated: 2026-12-20T15:53:39Z
+  Total Products: 157
 - [Aromatherapie](https://shop.kraeuterdrogerie.at/collections/aromatherapie): Tauchen Sie in die Welt der Aromatherapie ein! Naturreine Ätherische Öle, Duftmischungen und Expertenberatung von der Kräuterdrogerie Wien.
-  Updated: 2026-12-11T12:26:13Z
-  Total Products: 162
+  Updated: 2026-12-17T19:14:12Z
+  Total Products: 163
 - [Frauenleben](https://shop.kraeuterdrogerie.at/collections/frauenleben): Das Frauenleben natürlich begleiten: Menstruation, Geburt & Menopause Die Kräuterdrogerie Wien ist Ihr Spezialist für die Begleitung des Frauenlebens durch die Kraft der Natur. In dieser umfassenden Kollektion finden Sie alles von sanfter Unterstützung während der Menstruation bis hin zur Begleitung durch die Menopause. Wir bieten spezielle Heilkräuter, Teemischungen und Tinkturen, oft basierend auf traditionellem Hebammenwissen (wie den Stadelmann Aromamischungen). Vertrauen Sie auf unser fundiertes Kräuterwissen und unsere persönliche Beratung, um die Herausforderungen jeder Lebensphase wohltuend zu meistern.
-  Updated: 2026-12-13T12:21:26Z
+  Updated: 2026-12-19T12:16:41Z
   Total Products: 92
 - [Rund um die Geburt](https://shop.kraeuterdrogerie.at/collections/rund-um-die-geburt): Produkte rund um die Geburt: Stadelmann Aromamischungen, Kräuter und Tees für Schwangerschaft, Geburt & Stillzeit. Beratung in Wien.
-  Updated: 2026-12-11T12:26:13Z
+  Updated: 2026-12-20T12:15:19Z
   Total Products: 66
 - [Bücher](https://shop.kraeuterdrogerie.at/collections/buecher): Geballtes Kräuterwissen, Rezepte & Infos zu Naturkosmetik und Räuchern. Die Fachliteratur Ihrer Kräuterdrogerie Wien seit 1793.
-  Updated: 2026-10-23T14:45:00Z
+  Updated: 2026-12-20T22:07:12Z
   Total Products: 48
 - [Teemischungen](https://shop.kraeuterdrogerie.at/collections/teemischungen): Unsere beliebten, frisch gemischten Teemischungen. Heiltees, Genusstees und Kräutermischungen in bester Qualität seit 1793.
-  Updated: 2026-12-13T12:21:26Z
+  Updated: 2026-12-20T12:15:19Z
   Total Products: 103
 - [10% MwSt](https://shop.kraeuterdrogerie.at/collections/10-mwst): Produkte mit 10% MwSt innerhalb Österreichs
-  Updated: 2026-12-13T12:21:26Z
+  Updated: 2026-12-19T12:16:41Z
   Total Products: 412
 - [Lebensmittel](https://shop.kraeuterdrogerie.at/collections/lebensmittel): Ausgewählte, natürliche Lebensmittel in bester Qualität: Superfoods, Tees und besondere Zutaten für die gesunde Küche. Jetzt in Wien shoppen!
-  Updated: 2026-12-13T16:39:33Z
+  Updated: 2026-12-15T12:24:04Z
   Total Products: 198
 - [Bitterstoffe](https://shop.kraeuterdrogerie.at/collections/bitterstoffe): Stärken Sie Ihre Verdauung natürlich mit Bitterstoffen. Entdecken Sie Tinkturen und Pulver, empfohlen von unseren Kräuterexperten. Jetzt bestellen!
-  Updated: 2026-12-05T12:15:18Z
+  Updated: 2026-12-19T12:16:41Z
   Total Products: 15
 - [Basisches](https://shop.kraeuterdrogerie.at/collections/basisches): Basische Produkte für mehr Balance und Säure-Basen-Haushalt. Hochwertige Salze, Bäder & mehr von Ihrer Kräuterdrogerie in Wien.
   Updated: 2026-12-13T16:39:33Z
   Total Products: 32
 - [Gewürzmischungen](https://shop.kraeuterdrogerie.at/collections/gewuerzmischungen): Unsere beliebten, frisch gemischten Gewürzmischungen. Großteils in Arzneimittelqualität, perfekt zum Kochen und Würzen. Kräuterdrogerie Wien.
-  Updated: 2026-12-12T12:24:19Z
+  Updated: 2026-12-20T12:15:19Z
   Total Products: 36
 - [Spagyrische Essenzen](https://shop.kraeuterdrogerie.at/collections/spagyrische-essenzen): Hochwertige Spagyrische Essenzen in bester Qualität. Traditionelle Pflanzenheilkunde von der Kräuterdrogerie Wien. Jetzt entdecken!
   Updated: 2026-12-11T12:26:13Z
   Total Products: 42
 - [Sommer](https://shop.kraeuterdrogerie.at/collections/sommer): Natürliche Sommerprodukte: Heilkräuter, Sonnencreme, Insektenschutz & Pflege für einen gesunden, entspannten Sommer aus der Kräuterdrogerie.
-  Updated: 2026-12-12T12:24:19Z
+  Updated: 2026-12-15T12:24:04Z
   Total Products: 38
 - [Allergie](https://shop.kraeuterdrogerie.at/collections/allergie): Natürliche Unterstützung bei Allergien. Entdecken Sie ausgewählte Heilkräuter, Mischungen und ätherische Öle von der Kräuterdrogerie in Wien. Jetzt online bestellen!
   Updated: 2026-11-24T12:19:14Z
@@ -1936,53 +1929,53 @@
   Updated: 2026-12-04T12:28:21Z
   Total Products: 28
 - [Körperpflege](https://shop.kraeuterdrogerie.at/collections/koerperpflege): Körperpflege: Das Beste der Natur für Ihren Körper Von Kopf bis Fuß perfekt gepflegt – unsere Körperpflege-Kollektion umfasst alles, was Ihre Haut braucht. Von sanften Seifen und Duschbutter über feuchtigkeitsspendende Lotionen und Körperöle. Wir setzen auf biologische, natürliche Inhaltsstoffe und die wirksame Kraft unserer Heilkräuter und Pflanzenextrakte. Erleben Sie Naturkosmetik in bester Qualität.
-  Updated: 2026-12-13T12:21:26Z
-  Total Products: 467
+  Updated: 2026-12-19T12:16:41Z
+  Total Products: 471
 - [Made in Vienna](https://shop.kraeuterdrogerie.at/collections/made-in-vienna): Entdecken Sie unsere Produkte, die mit Liebe und Expertise direkt in Wien hergestellt wurden. Tradition und Qualität seit 1793.
-  Updated: 2026-12-13T12:21:26Z
-  Total Products: 440
+  Updated: 2026-12-20T12:15:19Z
+  Total Products: 441
 - [Kleine Kooperativen](https://shop.kraeuterdrogerie.at/collections/kleine-kooperativen): Entdecken Sie Produkte aus kleinen, nachhaltigen Kooperativen. Unterstützen Sie regionale Qualität und faire Herstellung in Wien.
   Updated: 2026-12-13T12:21:26Z
   Total Products: 17
 - [Conditioner](https://shop.kraeuterdrogerie.at/collections/conditioner): Natürliche Conditioner für gesundes, glänzendes Haar. Hochwertige, biologische Naturkosmetik und Haarpflege aus Wien. Jetzt entdecken!
-  Updated: 2026-12-13T12:21:26Z
-  Total Products: 19
+  Updated: 2026-12-17T19:16:15Z
+  Total Products: 20
 - [Süßungsmittel](https://shop.kraeuterdrogerie.at/collections/suessungsmittel): Natürliche Süßungsmittel: Honig, Sirup und gesunde Alternativen zu Zucker. Für bewusste Ernährung. Jetzt in Wien entdecken!
-  Updated: 2026-12-09T14:17:23Z
+  Updated: 2026-12-19T12:16:41Z
   Total Products: 13
 - [Ätherische Öle](https://shop.kraeuterdrogerie.at/collections/aetherische-oele): Reine, hochwertige Ätherische Öle für Aromatherapie, Kosmetik und Wohlbefinden. Ihr Spezialist seit 1793 in Wien. Jetzt Öle kaufen!
-  Updated: 2026-12-13T12:21:26Z
+  Updated: 2026-12-16T12:27:51Z
   Total Products: 106
 - [Nahrungsergänzung & Mikronährstoffe](https://shop.kraeuterdrogerie.at/collections/nahrungsergaenzung): Hochwertige Mikronährstoffe und Nahrungsergänzungsmittel für Ihre Gesundheit. Expertenberatung in der Kräuterdrogerie Wien seit 1793.
   Updated: 2026-12-11T12:26:13Z
   Total Products: 194
 - [Nicht Vorrätig](https://shop.kraeuterdrogerie.at/collections/nicht-vorraetig): Diese Produkte sind aktuell leider nicht vorrätig. Wir arbeiten daran, sie schnellstmöglich wieder für Sie in Wien verfügbar zu machen.
-  Updated: 2026-12-13T16:45:32Z
-  Total Products: 530
+  Updated: 2026-12-20T22:29:26Z
+  Total Products: 534
 - [Herbst](https://shop.kraeuterdrogerie.at/collections/herbst): Stärken Sie Ihr Immunsystem für den Herbst! Tees, stärkende Kräuter und Vitamine für die kalte Jahreszeit. Jetzt vorsorgen!
-  Updated: 2026-12-13T12:21:26Z
+  Updated: 2026-12-19T12:16:41Z
   Total Products: 144
 - [Grand Cru](https://shop.kraeuterdrogerie.at/collections/grand-cru): Die erlesensten Ätherischen Öle in Grand Cru Qualität. Reinheit und höchste Potenz für anspruchsvolle Aromatherapie. Jetzt entdecken!
-  Updated: 2026-12-09T12:22:54Z
+  Updated: 2026-12-16T12:27:51Z
   Total Products: 30
 - [Geringer Lagerbestand](https://shop.kraeuterdrogerie.at/collections/geringer-lagerbestand)
-  Updated: 2026-12-13T18:05:20Z
-  Total Products: 219
+  Updated: 2026-12-20T21:49:22Z
+  Total Products: 232
 - [Neu im Sortiment](https://shop.kraeuterdrogerie.at/collections/neu-im-sortiment): Entdecken Sie die neuesten Naturprodukte der Kräuterdrogerie! Heilkräuter, Kosmetik und mehr – frisch für Sie in Wien eingetroffen.
-  Updated: 2026-12-13T16:43:40Z
-  Total Products: 2396
+  Updated: 2026-12-20T22:07:12Z
+  Total Products: 2402
 - [Angebote](https://shop.kraeuterdrogerie.at/collections/deals): Angebote: ausgewählte Produkte aus Kräutern, Naturkosmetik &amp; Lebensmitteln zu attraktiven Preisen – Qualität zum Vorteilspreis.
   Updated: 2026-11-11T18:25:53Z
   Total Products: 7
 - [Stadelmann Aromamischungen](https://shop.kraeuterdrogerie.at/collections/stadelmann-aromamischungen): Original Stadelmann Aromamischungen und Öle für Schwangerschaft, Geburt und Alltag. Qualität, auf die Du vertrauen kannst.
-  Updated: 2026-12-11T12:26:13Z
+  Updated: 2026-12-20T12:15:19Z
   Total Products: 58
 - [Kerzen](https://shop.kraeuterdrogerie.at/collections/kerzen): Natürliche Bienenwachs- und Duftkerzen für eine gemütliche Atmosphäre. Umweltfreundlich und von Hand gefertigt. Jetzt in Wien kaufen.
-  Updated: 2026-12-13T12:21:26Z
+  Updated: 2026-12-19T12:16:40Z
   Total Products: 49
 - [Alle Produkte](https://shop.kraeuterdrogerie.at/collections/alle-produkte): Entdecken Sie alle Heilkräuter, Naturkosmetik, Ätherischen Öle und Räuchermischungen der Kräuterdrogerie – wohltuend seit 1793 in Wien. Beratung inklusive!
-  Updated: 2026-12-13T16:43:40Z
-  Total Products: 2396
+  Updated: 2026-12-20T22:07:12Z
+  Total Products: 2402
 - [1001 Organic](https://shop.kraeuterdrogerie.at/collections/1001-organic): Hochwertige 1001 Organic Naturprodukte. Entdecken Sie Bio-Qualität für Kosmetik und Wohlbefinden bei der Kräuterdrogerie in Wien.
   Updated: 2026-06-02T13:40:36Z
   Total Products: 9
@@ -1990,11 +1983,11 @@
   Updated: 2025-10-21T23:53:32Z
   Total Products: 0
 - [Achselkuss](https://shop.kraeuterdrogerie.at/collections/achselkuss): Natürliche Deocremen von Achselkuss. Handgemachte Pflege aus Österreich, ohne Aluminium. Bei Ihrer Kräuterdrogerie Wien erhältlich.
-  Updated: 2026-11-25T12:18:23Z
+  Updated: 2026-12-16T12:27:51Z
   Total Products: 19
 - [Deodorants](https://shop.kraeuterdrogerie.at/collections/deodorants): Sanfte und effektive Deodorants ohne Aluminium. Nur natürliche Inhaltsstoffe von Ihrer Kräuterdrogerie für den ganzen Tag.
-  Updated: 2026-12-12T12:24:19Z
-  Total Products: 126
+  Updated: 2026-12-19T12:16:40Z
+  Total Products: 127
 - [Diffuser Vernebler Zerstäuber](https://shop.kraeuterdrogerie.at/collections/diffuser-vernebler-zerstauber): Für die feine Verteilung Ätherischer Öle: Hochwertige Diffuser, Vernebler & Zerstäuber. Beratung zu Duftgeräten in Wien.
   Updated: 2026-10-23T11:20:43Z
   Total Products: 11
@@ -2002,7 +1995,7 @@
   Updated: 2026-09-19T11:16:06Z
   Total Products: 12
 - [Duftlampen](https://shop.kraeuterdrogerie.at/collections/duftlampen): Entspannung pur: Schöne Duftlampen für Ihre Aromatherapie. Sanfte Beduftung mit Ätherischen Ölen. Jetzt bei uns in Wien kaufen.
-  Updated: 2026-12-07T12:20:31Z
+  Updated: 2026-12-16T12:27:51Z
   Total Products: 9
 - [Duftmischung](https://shop.kraeuterdrogerie.at/collections/duftmischung): Fertige, naturreine Duftmischungen für Diffuser, Lampen oder Sauna. Erleben Sie die Kraft der Aromatherapie von der Kräuterdrogerie Wien.
   Updated: 2026-12-11T12:26:13Z
@@ -2011,10 +2004,10 @@
   Updated: 2026-09-19T11:16:06Z
   Total Products: 2
 - [Effektive Mikroorganismen](https://shop.kraeuterdrogerie.at/collections/effektive-mikroorganismen): EM-Produkte für Haus, Garten & Wohlbefinden. Fördern Sie gesunde Prozesse mit Effektiven Mikroorganismen. Kompetente Beratung in Wien.
-  Updated: 2026-12-13T12:21:26Z
+  Updated: 2026-12-19T12:16:40Z
   Total Products: 80
 - [Verdauung](https://shop.kraeuterdrogerie.at/collections/verdauung): Natürliche Unterstützung für eine gesunde Verdauung. Kräuter, Tees und Bitterstoffe, empfohlen von Deinen Kräuterexperten in Wien.
-  Updated: 2026-12-11T12:26:13Z
+  Updated: 2026-12-19T12:16:41Z
   Total Products: 32
 - [Zahnpflege](https://shop.kraeuterdrogerie.at/collections/zahnpflege): Zahnpflege: Natürliche Produkte für ein gesundes Lächeln Unsere Zahnpflege-Kollektion bietet Zahnpasten und Mundpflege ohne aggressive Inhaltsstoffe, mit der reinigenden und pflegenden Kraft von Kräutern und Mineralien.
   Updated: 2026-12-09T12:22:54Z
@@ -2026,17 +2019,17 @@
   Updated: 2026-12-02T18:10:39Z
   Total Products: 8
 - [Räucherzubehör](https://shop.kraeuterdrogerie.at/collections/raeucherzubehor): Das passende Zubehör für Ihr Räucherritual: Kohle, Sand, Zangen und Siebstövchen. Qualität und Beratung in der Kräuterdrogerie Wien.
-  Updated: 2026-12-13T12:21:26Z
-  Total Products: 42
+  Updated: 2026-12-17T19:14:12Z
+  Total Products: 44
 - [Hanfprodukte](https://shop.kraeuterdrogerie.at/collections/hanfprodukte): Hochwertige Hanfprodukte: CBD-Öle, Kosmetik und Lebensmittel. Expertise und natürliche Qualität von der Kräuterdrogerie Wien.
-  Updated: 2026-11-22T15:32:26Z
+  Updated: 2026-12-15T12:24:04Z
   Total Products: 8
 - [Hydrolat](https://shop.kraeuterdrogerie.at/collections/hydrolat): Reine Pflanzenwässer (Hydrolate) für Gesichtspflege, Erfrischung und Aromatherapie. Sanft und wirksam. Jetzt in Wien bestellen.
   Updated: 2026-11-11T12:17:03Z
   Total Products: 12
 - [Räuchergefäße](https://shop.kraeuterdrogerie.at/collections/raeuchergefaesse): Edle Räuchergefäße, Schalen und Stövchen für Ihr Räucherritual. Hochwertiges Zubehör von der Kräuterdrogerie Wien.
-  Updated: 2026-12-02T12:21:19Z
-  Total Products: 26
+  Updated: 2026-12-17T19:14:12Z
+  Total Products: 28
 - [Pflanzenstärkung](https://shop.kraeuterdrogerie.at/collections/pflanzenstarkung): Natürliche Mittel zur Pflanzenstärkung und Schädlingsabwehr. EM-Produkte und mehr für gesunde Pflanzen im Garten und Haus.
   Updated: 2026-06-02T14:46:38Z
   Total Products: 5
@@ -2050,19 +2043,19 @@
   Updated: 2025-10-21T23:51:58Z
   Total Products: 0
 - [Haushalt](https://shop.kraeuterdrogerie.at/collections/haushalt): Natürliche Produkte für einen gesunden Haushalt. Umweltfreundliche Reinigungsmittel und effektive Lösungen. Jetzt in Wien bestellen!
-  Updated: 2026-11-05T12:30:04Z
+  Updated: 2026-12-19T12:16:40Z
   Total Products: 38
 - [Haushalts Reiniger](https://shop.kraeuterdrogerie.at/collections/haushalts-reiniger): Natürliche Reiniger ohne aggressive Chemie. Für ein sauberes Zuhause, das Umwelt und Gesundheit schont. Jetzt in Wien kaufen.
   Updated: 2026-10-06T11:18:42Z
   Total Products: 24
 - [Räuchermischungen](https://shop.kraeuterdrogerie.at/collections/raeuchermischungen): Unsere beliebten, handgemischten Räuchermischungen für Reinigung, Entspannung und Ritual. Tradition seit 1793. Jetzt in Wien und online kaufen!
-  Updated: 2026-12-13T16:43:40Z
+  Updated: 2026-12-19T12:16:40Z
   Total Products: 20
 - [Raumsprays](https://shop.kraeuterdrogerie.at/collections/raumsprays): Natürliche Raumsprays mit Ätherischen Ölen für ein angenehmes Raumklima. Frische Düfte und klärende Mischungen. Jetzt in Wien kaufen!
   Updated: 2026-11-23T12:20:43Z
   Total Products: 43
 - [Körper & Massageöle](https://shop.kraeuterdrogerie.at/collections/koerper-massageoele): Hochwertige Körper- und Massageöle mit naturreinen ätherischen Ölen und Pflanzenextrakten. Entspannung und Pflege aus Wien.
-  Updated: 2026-12-10T12:19:28Z
+  Updated: 2026-12-19T12:16:40Z
   Total Products: 56
 - [Räucherstäbchen](https://shop.kraeuterdrogerie.at/collections/raeucherstabchen): Natürliche Räucherstäbchen aus Harzen und Kräutern. Für sanfte Beduftung und Entspannung. Jetzt online bei uns in Wien bestellen.
   Updated: 2026-12-12T12:24:19Z
@@ -2071,29 +2064,29 @@
   Updated: 2025-10-21T23:31:28Z
   Total Products: 0
 - [Shampoo & Festes Shampoo](https://shop.kraeuterdrogerie.at/collections/shampoo-festes-shampoo): Natürliches Shampoo und festes Shampoo ohne Silikone. Für eine sanfte und effektive Haarpflege. Jetzt in Wien bestellen!
-  Updated: 2026-12-13T12:21:26Z
+  Updated: 2026-12-16T12:27:51Z
   Total Products: 43
 - [Seife & Duschbutter](https://shop.kraeuterdrogerie.at/collections/seife-duschbutter): Natürliche Seifen und pflegende Duschbutter. Sanfte Reinigung und Pflege mit biologischen Ölen. Jetzt online von der Kräuterdrogerie!
   Updated: 2026-12-02T18:10:39Z
   Total Products: 96
 - [Hautpflege](https://shop.kraeuterdrogerie.at/collections/hautpflege): Umfassende Naturkosmetik für jeden Hauttyp. Cremes, Öle und Seren mit der besten Kraft der Kräuter. Beratung in der Kochgasse 34.
-  Updated: 2026-12-10T12:19:28Z
-  Total Products: 101
+  Updated: 2026-12-19T12:16:41Z
+  Total Products: 102
 - [Räucherwerk](https://shop.kraeuterdrogerie.at/collections/raeucherwerk): Hochwertiges Räucherwerk, Harze und Kräuter. Klären Sie Ihre Räume und schaffen Sie eine bewusste Atmosphäre. Jetzt in Wien entdecken!
-  Updated: 2026-12-13T16:43:40Z
+  Updated: 2026-12-20T15:53:39Z
   Total Products: 69
 - [Fußpflege](https://shop.kraeuterdrogerie.at/collections/fusspflege): Wohltuende Fußpflege mit der Kraft der Natur. Entdecken Sie Balsame, Salze und Cremes für gepflegte und entspannte Füße.
   Updated: 2026-12-10T12:19:28Z
   Total Products: 4
 - [Intimpflege](https://shop.kraeuterdrogerie.at/collections/intimpflege): Sanfte, natürliche Intimpflege ohne unnötige Zusätze. Für ein gutes Gefühl und sensibles Wohlbefinden. Jetzt online entdecken!
-  Updated: 2026-12-11T12:26:13Z
+  Updated: 2026-12-17T12:20:45Z
   Total Products: 12
 - [Gesichtspflege](https://shop.kraeuterdrogerie.at/collections/gesichtspflege): Hochwertige, natürliche Gesichtspflege aus biologischen Inhaltsstoffen. Für jeden Hauttyp die passende Creme oder das passende Serum finden.
   Updated: 2026-12-13T12:21:26Z
   Total Products: 69
 - [Haarpflege](https://shop.kraeuterdrogerie.at/collections/haarpflege): Natürliche Haarpflege für Glanz und Volumen. Biologische Shampoos und Spülungen, die Ihr Haar sanft pflegen. Jetzt in Wien kaufen!
-  Updated: 2026-12-13T12:21:26Z
-  Total Products: 103
+  Updated: 2026-12-17T19:16:15Z
+  Total Products: 104
 - [Handpflege](https://shop.kraeuterdrogerie.at/collections/handpflege): Natürliche Handpflege: Cremes, Balsame und Seifen, die Ihre Hände geschmeidig pflegen und schützen. Entdecken Sie unser Sortiment.
   Updated: 2026-12-07T12:20:31Z
   Total Products: 16
@@ -2107,23 +2100,23 @@
   Updated: 2026-12-10T12:19:28Z
   Total Products: 62
 - [Menstruation](https://shop.kraeuterdrogerie.at/collections/menstruation): Sanfte Unterstützung während der Menstruation. Entspannende Tees, Kräuter und natürliche Produkte für Ihr Wohlbefinden. Jetzt in Wien!
-  Updated: 2026-12-13T12:21:26Z
+  Updated: 2026-12-19T12:16:41Z
   Total Products: 7
 - [Menopause](https://shop.kraeuterdrogerie.at/collections/menopause): Natürliche Begleitung durch die Menopause. Wohltuende Kräuter, Tees und Essenzen zur Unterstützung in dieser Lebensphase.
   Updated: 2025-10-21T23:44:14Z
   Total Products: 0
 - [HautSinn](https://shop.kraeuterdrogerie.at/collections/hautsinn): HautSinn: Premium Bio-Naturkosmetik, von Hand in Wien hergestellt. Entdecke den Testsieger Shampoos, pflegende Öle & Zero Waste Seifen der Wiener Manufaktur.
-  Updated: 2026-12-12T12:24:19Z
-  Total Products: 128
+  Updated: 2026-12-17T19:14:19Z
+  Total Products: 129
 - [APPPlaza - Best Sellers](https://shop.kraeuterdrogerie.at/collections/appplaza-best-sellers)
-  Updated: 2026-12-13T16:43:40Z
-  Total Products: 2396
+  Updated: 2026-12-20T22:07:12Z
+  Total Products: 2402
 - [AVADA - Best Sellers](https://shop.kraeuterdrogerie.at/collections/avada-best-sellers)
-  Updated: 2026-12-13T16:43:40Z
-  Total Products: 2396
+  Updated: 2026-12-20T22:07:12Z
+  Total Products: 2402
 - [20%](https://shop.kraeuterdrogerie.at/collections/20)
-  Updated: 2026-12-13T16:39:33Z
-  Total Products: 1587
+  Updated: 2026-12-20T22:07:13Z
+  Total Products: 1597
 
 ## Store Pages
 
