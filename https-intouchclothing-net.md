@@ -6,7 +6,7 @@
 - Timezone: America/Los_Angeles
 - Created At: 2015-09-23T17:57:14Z
 - Contact Email: info@intouchclothing.net
-- Updated At: 2026-12-14T01:10:48.871Z
+- Updated At: 2026-12-21T01:12:02.567Z
 
 ## Products
 
@@ -175,7 +175,7 @@
     Image: https://cdn.shopify.com/s/files/1/1003/0520/products/8668_Black_FRONT.jpg?v=1548097299
     Price: $20.50 USD
 - [Beyond Clean Karma Organic Shorts | Women's Activewear | Intouch Clothing](https://intouchclothing.net/products/beyond-clean-karma-womens-organic-shorts): 90% organic cotton, 5-3/4" inseam, comfortable waistband, mid-thigh length, USA-made — perfect for fitness or casual wear.
-  Updated: 2026-12-10T21:37:22Z
+  Updated: 2026-12-17T17:37:16Z
   Vendor: 0
   Product Type: Activewear
   Availability: Available
@@ -858,76 +858,6 @@
     Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/1003/0520/files/bra-red.jpg?v=1769292644
     Price: $80.00 USD
-- [Marina one piece Swimwear](https://intouchclothing.net/products/marina-one-piece-swimwear): Elevate your swimwear collection with our stunning yellow one-piece swimsuit, designed for a clean finish that flatters every figure. This vibrant piece not only exudes confidence and style but also offers exceptional comfort and support, making it perfect for both lounging by the pool and active beach days. Crafted with high-quality materials, it ensures durability and a perfect fit, allowing you to make a splash in style. Embrace the sun and stand out effortlessly in this must-have swimsuit.
-  Updated: 2026-12-10T21:38:10Z
-  Vendor: Ondine
-  Product Type: ONE PIECE
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/1003/0520/files/The-New-Black_2.png?v=1772854912
-  - [Black / X-Small](https://intouchclothing.net/products/marina-one-piece-swimwear?variant=53967744041244)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/1003/0520/files/The-New-Black_14.png?v=1774650224
-    Price: $60.00 USD
-  - [Black / Small](https://intouchclothing.net/products/marina-one-piece-swimwear?variant=53967744074012)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/1003/0520/files/The-New-Black_14.png?v=1774650224
-    Price: $60.00 USD
-  - [Black / Medium](https://intouchclothing.net/products/marina-one-piece-swimwear?variant=53967744106780)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/1003/0520/files/The-New-Black_14.png?v=1774650224
-    Price: $60.00 USD
-  - [Black / Large](https://intouchclothing.net/products/marina-one-piece-swimwear?variant=53967744139548)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/1003/0520/files/The-New-Black_14.png?v=1774650224
-    Price: $60.00 USD
-  - [Yellow / X-Small](https://intouchclothing.net/products/marina-one-piece-swimwear?variant=53967744172316)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/1003/0520/files/The-New-Black_2.png?v=1772854912
-    Price: $60.00 USD
-  - [Yellow / Small](https://intouchclothing.net/products/marina-one-piece-swimwear?variant=53967744205084)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/1003/0520/files/The-New-Black_2.png?v=1772854912
-    Price: $60.00 USD
-  - [Yellow / Medium](https://intouchclothing.net/products/marina-one-piece-swimwear?variant=53967744237852)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/1003/0520/files/The-New-Black_2.png?v=1772854912
-    Price: $60.00 USD
-  - [Yellow / Large](https://intouchclothing.net/products/marina-one-piece-swimwear?variant=53967744270620)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/1003/0520/files/The-New-Black_2.png?v=1772854912
-    Price: $60.00 USD
-  - [Fushia / X-Small](https://intouchclothing.net/products/marina-one-piece-swimwear?variant=53967744303388)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/1003/0520/files/The-New-Black_92.jpg?v=1774650220
-    Price: $60.00 USD
-  - [Fushia / Small](https://intouchclothing.net/products/marina-one-piece-swimwear?variant=53967744336156)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/1003/0520/files/The-New-Black_92.jpg?v=1774650220
-    Price: $60.00 USD
-  - [Fushia / Medium](https://intouchclothing.net/products/marina-one-piece-swimwear?variant=53967744368924)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/1003/0520/files/The-New-Black_92.jpg?v=1774650220
-    Price: $60.00 USD
-  - [Fushia / Large](https://intouchclothing.net/products/marina-one-piece-swimwear?variant=53967744401692)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/1003/0520/files/The-New-Black_92.jpg?v=1774650220
-    Price: $60.00 USD
-  - [Red / X-Small](https://intouchclothing.net/products/marina-one-piece-swimwear?variant=53967744434460)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/1003/0520/files/The-New-Black_12.png?v=1774650190
-    Price: $60.00 USD
-  - [Red / Small](https://intouchclothing.net/products/marina-one-piece-swimwear?variant=53967744467228)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/1003/0520/files/The-New-Black_12.png?v=1774650190
-    Price: $60.00 USD
-  - [Red / Medium](https://intouchclothing.net/products/marina-one-piece-swimwear?variant=53967744499996)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/1003/0520/files/The-New-Black_12.png?v=1774650190
-    Price: $60.00 USD
-  - [Red / Large](https://intouchclothing.net/products/marina-one-piece-swimwear?variant=53967744532764)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/1003/0520/files/The-New-Black_12.png?v=1774650190
-    Price: $60.00 USD
 - [100% Organic Cotton Racer Tank Top | Intouch Clothing](https://intouchclothing.net/products/100-organic-cotton-racer-tank-top): Shop our 100% GOTS- organic cotton racer tank top in White and Pale Yellow. Made in LA, designed for movement and everyday wear.
   Updated: 2026-12-10T21:38:14Z
   Vendor: Intouch Clothing
@@ -967,7 +897,7 @@
     Image: https://cdn.shopify.com/s/files/1/1003/0520/files/pale-yellow-racer-tank-top-front.png?v=1784501143
     Price: $38.00 USD
 - [Organic Cotton Spandex Leggings | Intouch Clothing](https://intouchclothing.net/products/organic-cotton-spandex-leggings-1): Shop our 95% organic cotton, 5% spandex leggings in Black and Mocha. Soft, stretchy, and sustainably made in Los Angeles.
-  Updated: 2026-12-10T21:38:15Z
+  Updated: 2026-12-19T03:12:15Z
   Vendor: Intouch Clothing
   Product Type: Leggings
   Availability: Available
@@ -1005,7 +935,7 @@
     Image: https://cdn.shopify.com/s/files/1/1003/0520/files/mocha.jpg?v=1785125543
     Price: $59.00 USD
 - [Organic Cotton Bike Shorts | Intouch Clothing](https://intouchclothing.net/products/organic-cotton-bike-shorts): Shop our 95% organic cotton, 5% spandex bike shorts in Black and Mocha. Soft, stretchy, and sustainably made in Los Angeles.
-  Updated: 2026-12-10T21:38:15Z
+  Updated: 2026-12-19T03:11:09Z
   Vendor: Intouch Clothing
   Product Type: Shorts
   Availability: Available
@@ -1043,7 +973,7 @@
     Image: https://cdn.shopify.com/s/files/1/1003/0520/files/image_fd0079c9-1728-4efb-bc62-ad18320174b8.png?v=1785126496
     Price: $42.00 USD
 - [Organic Cotton Capri Leggings | Intouch Clothing](https://intouchclothing.net/products/organic-cotton-capri-leggings): Shop our 95% organic cotton, 5% spandex capri leggings in Black and Mocha. Soft, stretchy, and sustainably made in Los Angeles.
-  Updated: 2026-12-10T21:38:15Z
+  Updated: 2026-12-19T03:09:42Z
   Vendor: Intouch Clothing
   Product Type: Leggings
   Availability: Available
@@ -1119,7 +1049,7 @@
     Image: https://cdn.shopify.com/s/files/1/1003/0520/files/tank_top.jpg?v=1785127017
     Price: $28.00 USD
 - [Organic Cotton Sports Bra | Intouch Clothing](https://intouchclothing.net/products/organic-cotton-sports-bra): Shop our 95% organic cotton, 5% spandex sports bra with organic pads in Black and Mocha. Sustainably made in Los Angeles.
-  Updated: 2026-12-12T15:52:36Z
+  Updated: 2026-12-19T03:07:59Z
   Vendor: Intouch Clothing
   Product Type: Sports Bra
   Availability: Available
@@ -1163,34 +1093,34 @@
   Updated: 2026-12-13T12:00:43Z
   Total Products: 23
 - [Active Pants](https://intouchclothing.net/collections/active-pants): Intouch Clothing carries a vast line of active pants for the active woman. Yoga, running, the gym are just a few of the things covered in our collection. Shop yoga pants, yoga capris, organic pants, leggings.
-  Updated: 2026-12-10T20:07:40Z
+  Updated: 2026-12-19T03:15:14Z
   Total Products: 106
 - [Active Shorts](https://intouchclothing.net/collections/active-shorts): Intouch Clothing carries a full line of women's athletic shorts, bike shorts and gym shorts for a variety of activities including yoga, biking, gym, and running
-  Updated: 2026-12-10T20:07:40Z
+  Updated: 2026-12-18T12:01:46Z
   Total Products: 32
 - [Casual Tops](https://intouchclothing.net/collections/casual-tops): The Intouch collection of casual tops is sure to appease even the most discerning woman. From our ECO products to our thermal line, there's something for you.
   Updated: 2026-12-10T20:07:41Z
   Total Products: 63
 - [Eco Friendly](https://intouchclothing.net/collections/eco-friendly): Discover the benefits of organic cotton for your skin and body. Shop our Eco-Friendly collection — hypoallergenic, breathable, soft, and chemical-free clothing.
-  Updated: 2026-12-13T12:00:43Z
+  Updated: 2026-12-18T12:01:46Z
   Total Products: 5
 - [Gift Cards](https://intouchclothing.net/collections/gift-cards-1)
   Updated: 2026-12-10T20:07:41Z
   Total Products: 1
 - [All](https://intouchclothing.net/collections/all)
-  Updated: 2026-12-13T12:00:43Z
+  Updated: 2026-12-19T03:16:57Z
   Total Products: 291
 - [SWIMWEAR](https://intouchclothing.net/collections/swimwear)
-  Updated: 2026-12-10T20:07:41Z
+  Updated: 2026-12-19T03:16:57Z
   Total Products: 15
 - [ACTIVEWEAR](https://intouchclothing.net/collections/activewear): Our Activewear Collection is designed for movement, confidence, and everyday performance. Crafted in Los Angeles using high-quality, breathable fabrics, each piece blends comfort with a sleek, modern aesthetic. From sculpting leggings to supportive tops, every design is made to move with your body—whether you're training, stretching, or on the go. With a focus on clean lines, durable construction, and flattering fits, this collection delivers both functionality and elevated style. Thoughtfully produced with attention to detail, our activewear transitions effortlessly from workout to lifestyle, empowering you to feel strong, confident, and unstoppable.
   Updated: 2026-12-10T20:07:41Z
   Total Products: 12
 - [Default example products](https://intouchclothing.net/collections/asset-pack-68113072130-example-products)
-  Updated: 2026-12-10T20:07:41Z
+  Updated: 2026-12-19T03:16:35Z
   Total Products: 3
 - [Default example products](https://intouchclothing.net/collections/asset-pack-68113039362-example-products)
-  Updated: 2026-12-10T20:07:41Z
+  Updated: 2026-12-19T03:15:34Z
   Total Products: 4
 
 ## Blogs
@@ -1620,6 +1550,27 @@
   - [6 Ways the DRI-FIT Racerback Sleeveless Hoodie Transforms Your Athletic Wardrobe](https://intouchclothing.net/blogs/news/6-ways-the-dri-fit-racerback-sleeveless-hoodie-transforms-your-athletic-wardrobe): 6 Ways the DRI-FIT Racerback Sleeveless Hoodie Transforms Your Athletic Wardrobe
     Updated: 2026-12-13T12:02:41Z
     Author: intouch clothing
+  - [Revolutionize Your Lingerie Drawer with the Sirene Mesh Bra](https://intouchclothing.net/blogs/news/revolutionize-your-lingerie-drawer-with-the-sirene-mesh-bra): Revolutionize Your Lingerie Drawer with the Sirene Mesh Bra
+    Updated: 2026-12-14T12:03:36Z
+    Author: intouch clothing
+  - [Discover the Benefits of an Organic Cotton Training Tee for Your Workout Routine](https://intouchclothing.net/blogs/news/discover-the-benefits-of-an-organic-cotton-training-tee-for-your-workout-routine): Discover the Benefits of an Organic Cotton Training Tee for Your Workout Routine
+    Updated: 2026-12-15T12:03:23Z
+    Author: intouch clothing
+  - [Step Up Your Workout with These Organic Cotton Leggings](https://intouchclothing.net/blogs/news/step-up-your-workout-with-these-organic-cotton-leggings): Step Up Your Workout with These Organic Cotton Leggings
+    Updated: 2026-12-16T12:02:41Z
+    Author: intouch clothing
+  - [Exploring the Impact of 100 Percent Organic Cotton in Athletic Wear](https://intouchclothing.net/blogs/news/exploring-the-impact-of-100-percent-organic-cotton-in-athletic-wear): Exploring the Impact of 100 Percent Organic Cotton in Athletic Wear
+    Updated: 2026-12-17T12:03:43Z
+    Author: intouch clothing
+  - [The Indispensable Comfort and Style of a French Terry Triblend Pocket Hoodie](https://intouchclothing.net/blogs/news/the-indispensable-comfort-and-style-of-a-french-terry-triblend-pocket-hoodie): The Indispensable Comfort and Style of a French Terry Triblend Pocket Hoodie
+    Updated: 2026-12-18T12:02:53Z
+    Author: intouch clothing
+  - [Experience Unmatched Comfort and Flexibility with Cotton Spandex Capri Leggings](https://intouchclothing.net/blogs/news/experience-unmatched-comfort-and-flexibility-with-cotton-spandex-capri-leggings): Experience Unmatched Comfort and Flexibility with Cotton Spandex Capri Leggings
+    Updated: 2026-12-19T12:02:39Z
+    Author: intouch clothing
+  - [Maximizing Comfort and Eco-Friendliness with the Crystal Wash Chambray Yoga Tank](https://intouchclothing.net/blogs/news/maximizing-comfort-and-eco-friendliness-with-the-crystal-wash-chambray-yoga-tank): Maximizing Comfort and Eco-Friendliness with the Crystal Wash Chambray Yoga Tank
+    Updated: 2026-12-20T12:02:50Z
+    Author: intouch clothing
 
 ## Store Pages
 
@@ -1669,6 +1620,8 @@
   Updated: 2019-03-20T17:10:26Z
 - [Sustainability | Intouch Clothing](https://intouchclothing.net/pages/sustainability): Our Commitment to Sustainable Fashion At Intouch Clothing, sustainability isn't a trend — it's the foundation of everything we make. Los Angeles fa...
   Updated: 2026-08-11T04:32:35Z
+- [Wholesale Registration](https://intouchclothing.net/pages/wholesale-registration): #wholesaleRegistrationForm > [data-ps-form-view] { display: none; } #wholesaleRegistrationForm[data-ps-active-view="entry"] > [data-ps-form-view="e...
+  Updated: 2026-12-17T05:47:41Z
 
 ## Policies
 
