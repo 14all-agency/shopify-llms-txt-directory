@@ -6,26 +6,26 @@
 - Timezone: Europe/London
 - Created At: 2017-12-12T10:20:11Z
 - Contact Email: noreply@cohorted.co.uk
-- Updated At: 2026-12-13T00:38:30.376Z
+- Updated At: 2026-12-21T00:32:29.862Z
 
 ## Products
 
 - [Beauty Mystery Box | Makeup & Skin Care Mystery Box](https://www.cohorted.co.uk/products/limited-edition-mystery-box): Our beauty mystery box is the perfect pamper package. You can expect premium beauty products across makeup, skincare, haircare and fragrance.
-  Updated: 2026-12-12T23:32:20Z
+  Updated: 2026-12-18T23:36:28Z
   Vendor: Cohorted - Be You Be Beautiful
   Product Type: Gift Beauty Boxes
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/2635/3958/files/Cohorted_Beauty_Mystery_Beauty_Box_Bundle.png?v=1791995795
   Price: £18.99 GBP
 - [Subscription Beauty Box UK | Monthly Luxury Skincare & Makeup Box](https://www.cohorted.co.uk/products/subscription-beauty-box-uk-monthly-luxury-skincare-makeup): Join Cohorted’s subscription beauty box for monthly luxury skincare, makeup and premium beauty discoveries, curated by experts and delivered to your door.
-  Updated: 2026-12-12T20:45:05Z
+  Updated: 2026-12-20T20:41:36Z
   Vendor: Cohorted Beauty
   Product Type: Gift Beauty Boxes
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/2635/3958/files/Cohorted_January_Subscription_Beauty_Box_KVD_beauty.png?v=1796139171
   Price: £39.99 GBP
 - [Mystery Beauty Box UK | Luxury Skincare, Makeup & Surprise Beauty Gifts](https://www.cohorted.co.uk/products/mystery-beauty-box-uk-luxury-skincare-makeup-gifts): Shop a mystery beauty box from Cohorted with luxury skincare, makeup and surprise beauty gifts. Discover a curated unboxing treat for beauty lovers.
-  Updated: 2026-12-12T23:32:20Z
+  Updated: 2026-12-19T15:07:56Z
   Vendor: Cohorted - Be You Be Beautiful
   Product Type: Gift Beauty Boxes
   Availability: Available
@@ -66,49 +66,49 @@
     Image: https://cdn.shopify.com/s/files/1/2635/3958/files/Artboard_17_17368b20-1811-47f7-a004-5b1a1ed71f3a.jpg?v=1714140691
     Price: £200.00 GBP
 - [Cohorted x Christophe Robin Beauty Box | Luxury Haircare Set](https://www.cohorted.co.uk/products/the-christophe-robin-beauty-box): Discover the Cohorted x Christophe Robin Curl Care Beauty Box – a luxury 5-piece haircare set worth over £120. Hydrate, define, and tame frizz for soft, bouncy curls.
-  Updated: 2026-12-10T20:45:36Z
+  Updated: 2026-12-19T14:53:21Z
   Vendor: Cohorted - Be You Be Beautiful
   Product Type: Gift Beauty Boxes
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/2635/3958/files/Christophe_Robin_haircare_box_curls.png?v=1743691374
   Price: £29.99 GBP
 - [Cohorted x OFRA Cosmetics Beauty Box | Luxury Beauty Gift Set UK](https://www.cohorted.co.uk/products/the-ofra-beauty-box-3rd-edition): Experience the exclusive Cohorted x OFRA Cosmetics Beauty Box, valued at £125.00. This luxury UK beauty gift box features premium skincare, makeup, and cosmetics curated to deliver radiant results. Perfect as a subscription treat or indulgent gift, it's a must-have for beauty enthusiasts.
-  Updated: 2026-12-10T20:45:36Z
+  Updated: 2026-12-15T20:25:07Z
   Vendor: Cohorted - Be You Be Beautiful
   Product Type: Gift Beauty Boxes
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/2635/3958/files/1_a6d3207a-8e64-4403-8c1b-5c857ff70a1e.jpg?v=1746025479
   Price: £19.99 GBP
 - [Flânerie Skincare Beauty Box I Luxury Beauty Gift Box UK](https://www.cohorted.co.uk/products/the-flanerie-beauty-box-fresh-faced): Discover the Flânerie Skincare Fresh Faced Beauty Box from Cohorted. Worth £112 and packed with luxury skincare essentials designed to cleanse, hydrate and revitalise your complexion.
-  Updated: 2026-12-10T20:45:38Z
+  Updated: 2026-12-15T16:38:25Z
   Vendor: Cohorted Beauty
   Product Type: Gift Beauty Boxes
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/2635/3958/files/04-April-Flanerie-Comp-Scene-Square-02.jpg?v=1781087606
   Price: £39.99 GBP
 - [Cohorted x Pat McGrath Labs Beauty Box | Worth £146 | Limited Edition](https://www.cohorted.co.uk/products/the-pat-mcgrath-beauty-box): Discover the exclusive Cohorted x Pat McGrath Labs Beauty Box worth £146. Featuring bestselling Divine Blush, Bronze & Glow Trio and Lust Gloss, this limited-edition luxury beauty box is available exclusively at Cohorted. Shop before it sells out.
-  Updated: 2026-12-12T22:21:55Z
+  Updated: 2026-12-19T21:24:46Z
   Vendor: Cohorted Beauty
   Product Type: Gift Beauty Boxes
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/2635/3958/files/Cohorted_Pat_Mcgrath_Limited_Edition_Beauty_Box.png?v=1787318188
   Price: £59.99 GBP
 - [Cohorted Beauty | The Electric Bloom Edit | KVD Beauty, WBCo & Luxury Fragrance](https://www.cohorted.co.uk/products/the-electric-bloom-beauty-box): Shop The Electric Bloom Edit from Cohorted, featuring KVD Beauty, WBCo, Maison Crivelli and BDK Parfums. 7 beauty products worth £124.23.
-  Updated: 2026-12-10T20:45:39Z
+  Updated: 2026-12-15T20:25:07Z
   Vendor: Cohorted Beauty
   Product Type: Gift Beauty Boxes
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/2635/3958/files/cohorted_electric_bloom_beauty_box_01.png?v=1791376125
   Price: £49.99 GBP
 - [OFRA Luminous Luxe Beauty Box | Cohorted Beauty](https://www.cohorted.co.uk/products/ofra-luminous-luxe-beauty-box): Discover the OFRA Luminous Luxe Beauty Box, featuring 5 makeup and skincare favourites, including the iconic Glazed Donut Highlighter. Shop at Cohorted Beauty.
-  Updated: 2026-12-10T20:45:40Z
+  Updated: 2026-12-15T12:17:53Z
   Vendor: Cohorted Beauty
   Product Type: Gift Beauty Boxes
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/2635/3958/files/OFRA_Cosmetics_Luminous_Luxe_Beauty_Box.png?v=1793883025
   Price: £49.99 GBP
 - [Cohorted x Pat McGrath Labs | Christmas Beauty Gift Set](https://www.cohorted.co.uk/products/pat-mcgrath-labs-runway-after-dark-beauty-box): Discover Cohorted The Runway After Dark Edit with Pat McGrath Labs. A luxury makeup beauty box featuring festive essentials, perfect for Christmas gifting.
-  Updated: 2026-12-10T21:30:17Z
+  Updated: 2026-12-19T17:01:27Z
   Vendor: Cohorted Beauty
   Product Type: Gift Beauty Boxes
   Availability: Available
@@ -118,16 +118,16 @@
 ## Collections
 
 - [OrderlyEmails - Recommended Products](https://www.cohorted.co.uk/collections/orderlyemails-recommended-products): This collection is used by the OrderlyEmails app, to make product recommendations in your notification emails, which automatically update over time. This service is currenty provided for FREE, with any theme purchase. Recommended products shown in your email are automatically updated every 4 hours, to match this collection. By default, your Best- products (that are in stock & not already purchased) will be recommended. You can modify the rules below to change which products are recommended. Products at the top of the list are more likely to be shown. To enable/disable recommendations in your emails, login to the OrderlyEmails app (Shopify Admin -> Apps) and add the "Recommended products" section to an email in the editor. Note: This collection is "hidden", it is not be visible on your website.
-  Updated: 2026-12-12T12:08:56Z
+  Updated: 2026-12-20T12:05:03Z
   Total Products: 35
 - [Classic Gift Beauty Box Collection](https://www.cohorted.co.uk/collections/classic-beauty-boxes): Browse our beauty box collection and discover previous curations. Our subscription beauty boxes are cruelty free, offering premium products for every beauty lover.
-  Updated: 2026-12-11T12:07:25Z
+  Updated: 2026-12-20T12:05:03Z
   Total Products: 64
 - [Limited Edition Beauty Box Collection](https://www.cohorted.co.uk/collections/limited-edition-beauty-boxes): Shop limited edition beauty boxes in the UK with premium skincare, makeup, haircare and fragrance gift sets. Discover luxury curated edits from Cohorted.
-  Updated: 2026-12-11T12:07:25Z
+  Updated: 2026-12-20T12:05:03Z
   Total Products: 53
 - [Subscription Box Collection](https://www.cohorted.co.uk/collections/subscription-box-collection): Our monthly subscription features a wide selection of premium beauty products across cosmetics, skincare, haircare, fragrance and more. You’ll receive a minimum of five luxury products from cult brands, hand-picked by our in-house beauty experts. Your subscription will include our digital Beauty Box Magazine where you will find beauty hacks, monthly offers and inspiring conversations to enhance your beauty regime.
-  Updated: 2026-12-12T12:08:56Z
+  Updated: 2026-12-20T12:05:03Z
   Total Products: 1
 - [Cohorted Gift Cards](https://www.cohorted.co.uk/collections/cohorted-gift-cards): Shop Cohorted gift cards online for luxury beauty gifts, beauty box subscriptions and premium self-care treats. Perfect for birthdays, Christmas and thank you gifts.
   Updated: 2026-12-10T20:39:34Z
@@ -139,10 +139,10 @@
   Updated: 2026-12-10T20:39:34Z
   Total Products: 14
 - [Shop All Beauty Gift Boxes](https://www.cohorted.co.uk/collections/shop-all-beauty-gift-boxes): Discover all Cohorted luxury beauty boxes, featuring curated skincare, makeup, and wellness from premium brands. Shop exclusive edits and elevate your beauty routine today.
-  Updated: 2026-12-12T12:08:56Z
+  Updated: 2026-12-20T12:05:03Z
   Total Products: 121
 - [Mystery Beauty Box Collection](https://www.cohorted.co.uk/collections/mystery-beauty-boxes): Shop Cohorted mystery beauty boxes and discover luxury skincare, makeup, and wellness surprises from premium brands. Limited editions with exceptional value.
-  Updated: 2026-12-12T12:08:56Z
+  Updated: 2026-12-20T12:05:03Z
   Total Products: 2
 
 ## Blogs
@@ -479,9 +479,13 @@
     Author: Best Beauty Box
     Tags: beauty, beauty box, beauty box options, beauty boxes, beauty subscription box, best beauty box uk, curated beauty box, high end beauty box, luxury, luxury beauty box, luxury beauty boxes, luxury beauty subscription, makeup mystery box, mystery, mystery beauty box, mystery beauty box uk, mystery beauty boxes, premium beauty box, skincare mystery box, subscription boxes
   - [Exclusive Insight: What to Expect from a Curated Beauty Box](https://www.cohorted.co.uk/blogs/beauty-news/exclusive-insight-what-to-expect-from-a-curated-beauty-box): Exclusive Insight: What to Expect from a Curated Beauty Box
-    Updated: 2026-12-13T00:02:43Z
+    Updated: 2026-12-13T03:56:05Z
     Author: Best Beauty Box
     Tags: beauty, beauty box, beauty subscription box, best beauty box uk, best subscription beauty boxes, boxes, curated beauty box, high end beauty box, luxury, luxury beauty box, luxury beauty subscription, luxury beauty subscription boxes, makeup mystery box, mystery beauty, mystery beauty box, mystery beauty box uk, premium beauty box, skincare mystery box, subscription beauty
+  - [Monthly Beauty Box Surprises: Are They the Ultimate Gift?](https://www.cohorted.co.uk/blogs/beauty-news/monthly-beauty-box-surprises-are-they-the-ultimate-gift): Monthly Beauty Box Surprises: Are They the Ultimate Gift?
+    Updated: 2026-12-20T03:55:32Z
+    Author: Best Beauty Box
+    Tags: beauty box, beauty subscription box, beauty subscriptions, beauty surprises, best beauty box uk, boxes, curated beauty box, gift boxes, high end beauty box, luxury, luxury beauty box, luxury beauty subscription, makeup mystery box, monthly beauty box gifts, mystery, mystery beauty box, mystery beauty box uk, premium beauty box, skincare mystery box, subscription beauty boxes
 - [What's Inside My Beauty Box](https://www.cohorted.co.uk/blogs/whats-inside-my-beauty-box): Discover what’s inside the upcoming Cohorted Beauty Box. Get early reveals of luxury skincare, makeup and fragrance featured in beauty boxes before it launches.
   - [Cohorted Fresh Faced Beauty Box with Flânerie Skincare – Full Reveal](https://www.cohorted.co.uk/blogs/whats-inside-my-beauty-box/cohorted-fresh-faced-beauty-box-with-flanerie-skincare-full-reveal): <p>Discover the Cohorted Fresh Faced Beauty Box featuring a complete skincare routine from Flânerie Skincare, including the Vivifying Serum, Invigorating Mask, Pore Refining Exfoliator, Night Cream and more.</p>
     Updated: 2026-06-17T14:02:31Z
@@ -554,7 +558,7 @@
 ## Policies
 
 - [Privacy Policy](https://www.cohorted.co.uk/policies/privacy-policy)
-  Updated: 2026-12-10T20:39:32Z
+  Updated: 2026-12-15T16:09:45Z
 - [Shipping Policy](https://www.cohorted.co.uk/policies/shipping-policy)
   Updated: 2026-02-24T17:25:36Z
 - [Refund Policy](https://www.cohorted.co.uk/policies/refund-policy)
