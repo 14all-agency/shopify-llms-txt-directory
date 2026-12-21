@@ -6,285 +6,285 @@
 - Timezone: America/Chicago
 - Created At: 2026-08-20T20:23:54Z
 - Contact Email: bozovichgoldina@gmail.com
-- Updated At: 2026-12-14T00:18:02.514Z
+- Updated At: 2026-12-21T00:19:32.986Z
 
 ## Products
 
 - [Lumispace™ Sofia Empire Cordless Rechargeable Table Lamp - Brass](https://lumispace.co.uk/products/sofia-empire-rechargeable-cordless-table-lamp-brass): Elevate your space with the Lumispace™ Sofia Empire Cordless Rechargeable Table Lamp - Brass. Premium wireless ambient lighting, IP65 waterproof, long batter...
-  Updated: 2026-10-07T09:40:08Z
+  Updated: 2026-12-16T19:55:43Z
   Vendor: Lumispace™
   Product Type: Table Lamps
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0834/2664/0111/files/Sofia-Empire-Rechargeable-Cordless-Table-Lamp-Brass-Insight-Cordless-Lighting-1_fcc73023-e77d-4cd2-9835-ef386e82a140.jpg?v=1791173104
   Price: $65.00 USD
 - [Lumispace™ Sofia Dome Cordless Rechargeable Table Lamp - Brass](https://lumispace.co.uk/products/sofia-dome-rechargeable-cordless-table-lamp-brass): Elevate your space with the Lumispace™ Sofia Dome Cordless Rechargeable Table Lamp - Brass. Premium wireless ambient lighting, IP65 waterproof, long battery ...
-  Updated: 2026-12-09T16:54:43Z
+  Updated: 2026-12-16T19:55:43Z
   Vendor: Lumispace™
   Product Type: Table Lamps
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0834/2664/0111/files/Sofia-Dome-Rechargeable-Cordless-Table-Lamp-Brass-Insight-Cordless-Lighting-1_2f8f4375-ca49-4a4e-acf8-db34c977ec2b.jpg?v=1791173106
   Price: $65.00 USD
 - [Lumispace™ Sofia Flat Cordless Rechargeable Table Lamp - Brass](https://lumispace.co.uk/products/sofia-flat-rechargeable-cordless-table-lamp-brass): Elevate your space with the Lumispace™ Sofia Flat Cordless Rechargeable Table Lamp - Brass. Premium wireless ambient lighting, IP65 waterproof, long battery ...
-  Updated: 2026-10-07T09:40:09Z
+  Updated: 2026-12-16T19:55:43Z
   Vendor: Lumispace™
   Product Type: Table Lamps
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0834/2664/0111/files/Sofia-Flat-Rechargeable-Cordless-Table-Lamp-Brass-Insight-Cordless-Lighting-1_26a1f6ec-9f14-44ef-9185-1fc55462425b.jpg?v=1791173109
   Price: $65.00 USD
 - [Lumispace™ Sofia Empire Mini Cordless Rechargeable Table Lamp - Brass](https://lumispace.co.uk/products/sofia-empire-mini-rechargeable-cordless-table-lamp-brass): Elevate your space with the Lumispace™ Sofia Empire Mini Cordless Rechargeable Table Lamp - Brass. Premium wireless ambient lighting, IP65 waterproof, long b...
-  Updated: 2026-10-07T09:40:09Z
+  Updated: 2026-12-16T19:55:44Z
   Vendor: Lumispace™
   Product Type: Table Lamps
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0834/2664/0111/files/Sofia-Empire-Mini-Rechargeable-Cordless-Table-Lamp-Brass-Insight-Cordless-Lighting-1_d2f1d596-0c54-4dad-bdf4-923d89ed0074.jpg?v=1791173111
   Price: $65.00 USD
 - [Lumispace™ Charm Dome Cordless Rechargeable Table Lamp - Brass](https://lumispace.co.uk/products/charm-dome-rechargeable-cordless-table-lamp-brass): Elevate your space with the Lumispace™ Charm Dome Cordless Rechargeable Table Lamp - Brass. Premium wireless ambient lighting, IP65 waterproof, long battery ...
-  Updated: 2026-12-09T07:24:53Z
+  Updated: 2026-12-16T19:55:44Z
   Vendor: Lumispace™
   Product Type: Table Lamps
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0834/2664/0111/files/Charm-Dome-Rechargeable-Cordless-Table-Lamp-Brass-Insight-Cordless-Lighting-1.jpg?v=1791173114
   Price: $57.50 USD
 - [Lumispace™ Charm Empire Cordless Rechargeable Table Lamp - Brass](https://lumispace.co.uk/products/charm-empire-rechargeable-cordless-table-lamp-brass): Elevate your space with the Lumispace™ Charm Empire Cordless Rechargeable Table Lamp - Brass. Premium wireless ambient lighting, IP65 waterproof, long batter...
-  Updated: 2026-10-07T09:40:09Z
+  Updated: 2026-12-16T19:55:44Z
   Vendor: Lumispace™
   Product Type: Table Lamps
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0834/2664/0111/files/Charm-Empire-Rechargeable-Cordless-Table-Lamp-Brass-Insight-Cordless-Lighting-1.jpg?v=1791173116
   Price: $57.50 USD
 - [Lumispace™ Sofia Empire Cordless Rechargeable Table Lamp - Black](https://lumispace.co.uk/products/sofia-empire-rechargeable-cordless-table-lamp-black): Elevate your space with the Lumispace™ Sofia Empire Cordless Rechargeable Table Lamp - Black. Premium wireless ambient lighting, IP65 waterproof, long batter...
-  Updated: 2026-10-07T09:40:10Z
+  Updated: 2026-12-16T19:55:44Z
   Vendor: Lumispace™
   Product Type: Table Lamps
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0834/2664/0111/files/Sofia-Empire-Rechargeable-Cordless-Table-Lamp-Black-Insight-Cordless-Lighting-1_4776a543-927a-468f-b530-9e7cb7c7e0fa.jpg?v=1791173119
   Price: $65.00 USD
 - [Lumispace™ Sofia Dome Cordless Rechargeable Table Lamp - Black](https://lumispace.co.uk/products/sofia-dome-rechargeable-cordless-table-lamp-black): Elevate your space with the Lumispace™ Sofia Dome Cordless Rechargeable Table Lamp - Black. Premium wireless ambient lighting, IP65 waterproof, long battery ...
-  Updated: 2026-10-07T09:40:10Z
+  Updated: 2026-12-16T19:55:45Z
   Vendor: Lumispace™
   Product Type: Table Lamps
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0834/2664/0111/files/Sofia-Dome-Rechargeable-Cordless-Table-Lamp-Black-Insight-Cordless-Lighting-1_254c6299-18f0-48bf-a2ac-b444b1d77e54.jpg?v=1791173121
   Price: $65.00 USD
 - [Lumispace™ Sofia Flat Cordless Rechargeable Table Lamp - Black](https://lumispace.co.uk/products/sofia-flat-rechargeable-cordless-table-lamp-black): Elevate your space with the Lumispace™ Sofia Flat Cordless Rechargeable Table Lamp - Black. Premium wireless ambient lighting, IP65 waterproof, long battery ...
-  Updated: 2026-10-07T09:40:10Z
+  Updated: 2026-12-16T19:55:45Z
   Vendor: Lumispace™
   Product Type: Table Lamps
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0834/2664/0111/files/Sofia-Flat-Rechargeable-Cordless-Table-Lamp-Black-Insight-Cordless-Lighting-1_8e212c30-41bd-45e5-ab04-15f2fdc3ccba.jpg?v=1791173124
   Price: $65.00 USD
 - [Lumispace™ Charm Dome Cordless Rechargeable Table Lamp - Black](https://lumispace.co.uk/products/charm-dome-rechargeable-cordless-table-lamp-black): Elevate your space with the Lumispace™ Charm Dome Cordless Rechargeable Table Lamp - Black. Premium wireless ambient lighting, IP65 waterproof, long battery ...
-  Updated: 2026-10-07T09:40:10Z
+  Updated: 2026-12-16T19:55:45Z
   Vendor: Lumispace™
   Product Type: Table Lamps
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0834/2664/0111/files/Charm-Dome-Rechargeable-Cordless-Table-Lamp-Black-Insight-Cordless-Lighting-1.jpg?v=1791173127
   Price: $57.50 USD
 - [Lumispace™ Charm Empire Cordless Rechargeable Table Lamp - Black](https://lumispace.co.uk/products/charm-empire-rechargeable-cordless-table-lamp-black): Elevate your space with the Lumispace™ Charm Empire Cordless Rechargeable Table Lamp - Black. Premium wireless ambient lighting, IP65 waterproof, long batter...
-  Updated: 2026-10-07T09:40:10Z
+  Updated: 2026-12-16T19:55:46Z
   Vendor: Lumispace™
   Product Type: Table Lamps
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0834/2664/0111/files/Charm-Empire-Rechargeable-Cordless-Table-Lamp-Black-Insight-Cordless-Lighting-1.jpg?v=1791173129
   Price: $57.50 USD
 - [Lumispace™ Sofia Flat Cordless Rechargeable Table Lamp - Nickel](https://lumispace.co.uk/products/sofia-flat-rechargeable-cordless-table-lamp-nickel): Elevate your space with the Lumispace™ Sofia Flat Cordless Rechargeable Table Lamp - Nickel. Premium wireless ambient lighting, IP65 waterproof, long battery...
-  Updated: 2026-12-13T19:24:47Z
+  Updated: 2026-12-16T19:55:46Z
   Vendor: Lumispace™
   Product Type: Table Lamps
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0834/2664/0111/files/Sofia-Flat-Rechargeable-Cordless-Table-Lamp-Nickel-Insight-Cordless-Lighting-1_444f4262-48f4-465d-bc9b-419405bd164a.jpg?v=1791173131
   Price: $65.00 USD
 - [Lumispace™ Sofia Empire Cordless Rechargeable Table Lamp - Nickel](https://lumispace.co.uk/products/sofia-empire-rechargeable-cordless-table-lamp-nickel): Elevate your space with the Lumispace™ Sofia Empire Cordless Rechargeable Table Lamp - Nickel. Premium wireless ambient lighting, IP65 waterproof, long batte...
-  Updated: 2026-10-07T09:40:11Z
+  Updated: 2026-12-16T19:55:46Z
   Vendor: Lumispace™
   Product Type: Table Lamps
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0834/2664/0111/files/Sofia-Empire-Rechargeable-Cordless-Table-Lamp-Nickel-Insight-Cordless-Lighting-1_6bd23fa1-9654-4250-8a89-24286a4845df.jpg?v=1791173133
   Price: $65.00 USD
 - [Lumispace™ Charm Dome Cordless Rechargeable Table Lamp - Nickel](https://lumispace.co.uk/products/charm-dome-rechargeable-cordless-table-lamp-nickel): Elevate your space with the Lumispace™ Charm Dome Cordless Rechargeable Table Lamp - Nickel. Premium wireless ambient lighting, IP65 waterproof, long battery...
-  Updated: 2026-10-07T09:40:11Z
+  Updated: 2026-12-17T09:56:05Z
   Vendor: Lumispace™
   Product Type: Table Lamps
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0834/2664/0111/files/Charm-Dome-Rechargeable-Cordless-Table-Lamp-Nickel-Insight-Cordless-Lighting-1.jpg?v=1791173135
   Price: $57.50 USD
 - [Lumispace™ Charm Empire Cordless Rechargeable Table Lamp - Nickel](https://lumispace.co.uk/products/charm-empire-rechargeable-cordless-table-lamp-nickel): Elevate your space with the Lumispace™ Charm Empire Cordless Rechargeable Table Lamp - Nickel. Premium wireless ambient lighting, IP65 waterproof, long batte...
-  Updated: 2026-10-07T09:40:11Z
+  Updated: 2026-12-16T19:55:47Z
   Vendor: Lumispace™
   Product Type: Table Lamps
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0834/2664/0111/files/Charm-Empire-Rechargeable-Cordless-Table-Lamp-Nickel-Insight-Cordless-Lighting-1.jpg?v=1791173138
   Price: $57.50 USD
 - [Lumispace™ Halo Cordless Rechargeable Table Lamp - Brass | Lumispace™](https://lumispace.co.uk/products/halo-rechargeable-cordless-table-lamp-brass): Elevate your space with the Lumispace™ Halo Cordless Rechargeable Table Lamp - Brass. Premium wireless ambient lighting, IP65 waterproof, long battery life &...
-  Updated: 2026-10-07T09:40:12Z
+  Updated: 2026-12-16T19:55:47Z
   Vendor: Lumispace™
   Product Type: Table Lamps
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0834/2664/0111/files/Halo-Rechargeable-Cordless-Table-Lamp-Brass-Insight-Cordless-Lighting-1.jpg?v=1791173140
   Price: $43.33 USD
 - [Lumispace™ Sofia Dome Cordless Rechargeable Table Lamp - Nickel](https://lumispace.co.uk/products/sofia-dome-rechargeable-cordless-table-lamp-nickel): Elevate your space with the Lumispace™ Sofia Dome Cordless Rechargeable Table Lamp - Nickel. Premium wireless ambient lighting, IP65 waterproof, long battery...
-  Updated: 2026-10-07T09:40:12Z
+  Updated: 2026-12-16T19:55:47Z
   Vendor: Lumispace™
   Product Type: Table Lamps
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0834/2664/0111/files/Sofia-Dome-Rechargeable-Cordless-Table-Lamp-Nickel-Insight-Cordless-Lighting-1_c3eda2d1-4b4b-478e-8759-826afee16b8b.jpg?v=1791173143
   Price: $65.00 USD
 - [Lumispace™ Halo Cordless Rechargeable Table Lamp - Nickel | Lumispace™](https://lumispace.co.uk/products/halo-rechargeable-cordless-table-lamp-nickel): Elevate your space with the Lumispace™ Halo Cordless Rechargeable Table Lamp - Nickel. Premium wireless ambient lighting, IP65 waterproof, long battery life ...
-  Updated: 2026-10-07T09:40:12Z
+  Updated: 2026-12-16T19:55:47Z
   Vendor: Lumispace™
   Product Type: Table Lamps
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0834/2664/0111/files/Halo-Rechargeable-Cordless-Table-Lamp-Nickel-Insight-Cordless-Lighting-1.jpg?v=1791173145
   Price: $43.33 USD
 - [Lumispace™ Halo Cordless Rechargeable Table Lamp - Wood | Lumispace™](https://lumispace.co.uk/products/halo-rechargeable-cordless-table-lamp-wood): Elevate your space with the Lumispace™ Halo Cordless Rechargeable Table Lamp - Wood. Premium wireless ambient lighting, IP65 waterproof, long battery life & ...
-  Updated: 2026-10-07T09:40:12Z
+  Updated: 2026-12-16T19:55:47Z
   Vendor: Lumispace™
   Product Type: Table Lamps
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0834/2664/0111/files/Halo-Rechargeable-Cordless-Table-Lamp-Wood-Insight-Cordless-Lighting-1.jpg?v=1791173147
   Price: $43.33 USD
 - [Lumispace™ Halo Cordless Rechargeable Table Lamp - Stone | Lumispace™](https://lumispace.co.uk/products/halo-rechargeable-cordless-table-lamp-stone): Elevate your space with the Lumispace™ Halo Cordless Rechargeable Table Lamp - Stone. Premium wireless ambient lighting, IP65 waterproof, long battery life &...
-  Updated: 2026-12-13T01:51:59Z
+  Updated: 2026-12-16T19:55:48Z
   Vendor: Lumispace™
   Product Type: Table Lamps
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0834/2664/0111/files/Halo-Rechargeable-Cordless-Table-Lamp-Stone-Insight-Cordless-Lighting-1.jpg?v=1791173150
   Price: $43.33 USD
 - [Lumispace™ Liberty Rechargeable Cordless Table Lamp - Brass - Ivory Co](https://lumispace.co.uk/products/liberty-rechargeable-cordless-table-lamp-brass-ivory-cotton-threaded-shade-c): Upgrade your lighting with the Lumispace™ Liberty Rechargeable Cordless Table Lamp - Brass - Ivory Cotton Threaded Shade [C] Replacement Shade. Premium fabric c
-  Updated: 2026-10-07T09:40:13Z
+  Updated: 2026-12-16T19:55:48Z
   Vendor: Lumispace™
   Product Type: Lamp Shades
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0834/2664/0111/files/Liberty-Rechargeable-Cordless-Table-Lamp-Brass-Ivory-Cotton-Shade-C-Insight-Cordless-Lighting-1_3cf5c321-a064-4a4a-9a7c-1402f7d5504f.jpg?v=1791173152
   Price: $68.33 USD
 - [Lumispace™ Liberty Rechargeable Cordless Table Lamp - Brass - Moss Gre](https://lumispace.co.uk/products/liberty-rechargeable-cordless-table-lamp-brass-moss-green-cotton-threaded-shade-c): Upgrade your lighting with the Lumispace™ Liberty Rechargeable Cordless Table Lamp - Brass - Moss Green Cotton Threaded Shade [C] Replacement Shade. Premium fab
-  Updated: 2026-10-07T09:40:13Z
+  Updated: 2026-12-16T19:55:48Z
   Vendor: Lumispace™
   Product Type: Lamp Shades
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0834/2664/0111/files/Liberty-Rechargeable-Cordless-Table-Lamp-Brass-Green-Cotton-Shade-C-Insight-Cordless-Lighting-1_56b0b122-5e94-438b-8f9c-93c42f343eb4.jpg?v=1791173154
   Price: $68.33 USD
 - [Lumispace™ Cleo Rechargeable Cordless Table Lamp - Brass - Ivory Pleat](https://lumispace.co.uk/products/cleo-rechargeable-cordless-table-lamp-brass-ivory-pleated-shade-a): Upgrade your lighting with the Lumispace™ Cleo Rechargeable Cordless Table Lamp - Brass - Ivory Pleated Shade [A] Replacement Shade. Premium fabric craftsmanshi
-  Updated: 2026-10-07T09:40:13Z
+  Updated: 2026-12-16T19:55:48Z
   Vendor: Lumispace™
   Product Type: Lamp Shades
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0834/2664/0111/files/Cleo-Rechargeable-Cordless-Table-Lamp-Brass-Ivory-Silk-Pleated-Shade-A-Insight-Cordless-Lighting-1_7353a83b-56d5-4ade-b9b6-f7d84629d986.jpg?v=1791173156
   Price: $68.33 USD
 - [Lumispace™ Liberty Rechargeable Cordless Table Lamp - Brass - Ivory Pl](https://lumispace.co.uk/products/liberty-rechargeable-cordless-table-lamp-brass-ivory-pleated-shade-d): Upgrade your lighting with the Lumispace™ Liberty Rechargeable Cordless Table Lamp - Brass - Ivory Pleated Shade [D] Replacement Shade. Premium fabric craftsman
-  Updated: 2026-10-07T09:40:14Z
+  Updated: 2026-12-16T19:55:49Z
   Vendor: Lumispace™
   Product Type: Lamp Shades
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0834/2664/0111/files/Liberty-Rechargeable-Cordless-Table-Lamp-Brass-Ivory-Silk-Pleated-Shade-D-Insight-Cordless-Lighting-1_f3397b09-78b7-4276-81ed-e064c48614f4.jpg?v=1791173159
   Price: $68.33 USD
 - [Lumispace™ Liberty Rechargeable Cordless Table Lamp - Brass - Red Cott](https://lumispace.co.uk/products/liberty-rechargeable-cordless-table-lamp-brass-red-cotton-threaded-shade-c): Upgrade your lighting with the Lumispace™ Liberty Rechargeable Cordless Table Lamp - Brass - Red Cotton Threaded Shade [C] Replacement Shade. Premium fabric cra
-  Updated: 2026-10-07T09:40:14Z
+  Updated: 2026-12-16T19:55:49Z
   Vendor: Lumispace™
   Product Type: Lamp Shades
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0834/2664/0111/files/Liberty-Rechargeable-Cordless-Table-Lamp-Brass-Red-Cotton-Shade-C-Insight-Cordless-Lighting-1_b16380b1-9abe-4d04-95a0-0cbaffc0832c.jpg?v=1791173161
   Price: $68.33 USD
 - [Lumispace™ Cleo Rechargeable Cordless Table Lamp - Brass - Ivory Pleat](https://lumispace.co.uk/products/cleo-rechargeable-cordless-table-lamp-brass-ivory-pleated-shade-d): Upgrade your lighting with the Lumispace™ Cleo Rechargeable Cordless Table Lamp - Brass - Ivory Pleated Shade [D] Replacement Shade. Premium fabric craftsmanshi
-  Updated: 2026-12-12T00:28:55Z
+  Updated: 2026-12-16T19:55:49Z
   Vendor: Lumispace™
   Product Type: Lamp Shades
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0834/2664/0111/files/Cleo-Rechargeable-Cordless-Table-Lamp-Brass-Ivory-Silk-Pleated-Shade-D-Insight-Cordless-Lighting-1_a89a07e9-d8ff-442a-a7c0-273714d8b387.jpg?v=1791173163
   Price: $68.33 USD
 - [Lumispace™ Liberty Rechargeable Cordless Table Lamp - Brass - Ivory Pl](https://lumispace.co.uk/products/liberty-rechargeable-cordless-table-lamp-brass-ivory-pleated-shade-a): Upgrade your lighting with the Lumispace™ Liberty Rechargeable Cordless Table Lamp - Brass - Ivory Pleated Shade [A] Replacement Shade. Premium fabric craftsman
-  Updated: 2026-10-07T09:40:14Z
+  Updated: 2026-12-16T19:55:49Z
   Vendor: Lumispace™
   Product Type: Lamp Shades
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0834/2664/0111/files/Liberty-Rechargeable-Cordless-Table-Lamp-Brass-Ivory-Silk-Pleated-Shade-A-Insight-Cordless-Lighting-1_9ebacc24-5b43-4e3a-83a7-a5832786805f.jpg?v=1791173166
   Price: $68.33 USD
 - [Lumispace™ Luxe Rechargeable Cordless Table Lamp - Brass - Ivory Pleat](https://lumispace.co.uk/products/luxe-rechargeable-cordless-table-lamp-brass-ivory-pleated-shade-a): Upgrade your lighting with the Lumispace™ Luxe Rechargeable Cordless Table Lamp - Brass - Ivory Pleated Shade [A] Replacement Shade. Premium fabric craftsmanshi
-  Updated: 2026-10-07T09:40:15Z
+  Updated: 2026-12-16T19:55:50Z
   Vendor: Lumispace™
   Product Type: Lamp Shades
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0834/2664/0111/files/Luxe-Rechargeable-Cordless-Table-Lamp-Brass-Ivory-Silk-Pleated-Shade-A-Insight-Cordless-Lighting-1_30a0dc0e-11cf-4ea8-ba8e-4b9f594ef285.jpg?v=1791173168
   Price: $70.00 USD
 - [Lumispace™ Luxe Rechargeable Cordless Table Lamp - Brass - Ivory Pleat](https://lumispace.co.uk/products/luxe-rechargeable-cordless-table-lamp-brass-ivory-pleated-shade-d): Upgrade your lighting with the Lumispace™ Luxe Rechargeable Cordless Table Lamp - Brass - Ivory Pleated Shade [D] Replacement Shade. Premium fabric craftsmanshi
-  Updated: 2026-10-07T09:40:15Z
+  Updated: 2026-12-16T19:55:50Z
   Vendor: Lumispace™
   Product Type: Lamp Shades
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0834/2664/0111/files/Luxe-Rechargeable-Cordless-Table-Lamp-Brass-Ivory-Silk-Pleated-Shade-D-Insight-Cordless-Lighting-1_165ee45e-6561-48dc-87a0-c32705450783.jpg?v=1791173171
   Price: $70.00 USD
 - [Lumispace™ Luxe Rechargeable Cordless Table Lamp - Brass - Ivory Cotto](https://lumispace.co.uk/products/luxe-rechargeable-cordless-table-lamp-brass-ivory-cotton-threaded-shade-c): Upgrade your lighting with the Lumispace™ Luxe Rechargeable Cordless Table Lamp - Brass - Ivory Cotton Threaded Shade [C] Replacement Shade. Premium fabric craf
-  Updated: 2026-10-07T09:40:15Z
+  Updated: 2026-12-16T19:55:50Z
   Vendor: Lumispace™
   Product Type: Lamp Shades
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0834/2664/0111/files/Luxe-Rechargeable-Cordless-Table-Lamp-Brass-Ivory-Cotton-Shade-C-Insight-Cordless-Lighting-1_9662b2c5-8d80-4778-8db1-2bab5575cca6.jpg?v=1791173173
   Price: $70.00 USD
 - [Lumispace™ Regency Rechargeable Cordless Table Lamp - Brass - Ivory Pl](https://lumispace.co.uk/products/regency-rechargeable-cordless-table-lamp-brass-ivory-pleated-shade-b): Upgrade your lighting with the Lumispace™ Regency Rechargeable Cordless Table Lamp - Brass - Ivory Pleated Shade [B] Replacement Shade. Premium fabric craftsman
-  Updated: 2026-10-07T09:40:15Z
+  Updated: 2026-12-16T19:55:50Z
   Vendor: Lumispace™
   Product Type: Lamp Shades
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0834/2664/0111/files/Regency-Rechargeable-Cordless-Table-Lamp-Brass-Ivory-Silk-Pleated-Shade-B-Insight-Cordless-Lighting-1_98accf36-b2d1-4b01-8229-d3dae2d74fb0.jpg?v=1791173175
   Price: $70.00 USD
 - [Lumispace™ Luxe Rechargeable Cordless Table Lamp - Brass - Moss Green](https://lumispace.co.uk/products/luxe-rechargeable-cordless-table-lamp-brass-moss-green-cotton-threaded-shade-c): Upgrade your lighting with the Lumispace™ Luxe Rechargeable Cordless Table Lamp - Brass - Moss Green Cotton Threaded Shade [C] Replacement Shade. Premium fabric
-  Updated: 2026-10-07T09:40:16Z
+  Updated: 2026-12-16T19:55:51Z
   Vendor: Lumispace™
   Product Type: Lamp Shades
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0834/2664/0111/files/Luxe-Rechargeable-Cordless-Table-Lamp-Brass-Green-Cotton-Shade-C-Insight-Cordless-Lighting-1_b4d81388-a42a-4ece-ab25-65b49bf9a6c6.jpg?v=1791173177
   Price: $70.00 USD
 - [Lumispace™ Pillar Cordless Rechargeable Table Lamp - Glass](https://lumispace.co.uk/products/pillar-rechargeable-cordless-table-lamp-glass): Elevate your space with the Lumispace™ Pillar Cordless Rechargeable Table Lamp - Glass. Premium wireless ambient lighting, IP65 waterproof, long battery life...
-  Updated: 2026-12-13T01:52:36Z
+  Updated: 2026-12-16T19:55:51Z
   Vendor: Lumispace™
   Product Type: Table Lamps
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0834/2664/0111/files/Pillar-Rechargeable-Cordless-Table-Lamp-Glass-Insight-Cordless-Lighting-1.jpg?v=1791173179
   Price: $40.83 USD
 - [Lumispace™ Shell Cordless Rechargeable Table Lamp | Lumispace™](https://lumispace.co.uk/products/shell-rechargeable-cordless-table-lamp): Elevate your space with the Lumispace™ Shell Cordless Rechargeable Table Lamp. Premium wireless ambient lighting, IP65 waterproof, long battery life & touch ...
-  Updated: 2026-10-07T09:40:16Z
+  Updated: 2026-12-16T19:55:51Z
   Vendor: Lumispace™
   Product Type: Table Lamps
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0834/2664/0111/files/Shell-Rechargeable-Cordless-Table-Lamp-Insight-Cordless-Lighting-1.jpg?v=1791173181
   Price: $40.83 USD
 - [Lumispace™ Luxe Rechargeable Cordless Table Lamp - Brass - Red Cotton](https://lumispace.co.uk/products/luxe-rechargeable-cordless-table-lamp-brass-red-cotton-threaded-shade-c): Upgrade your lighting with the Lumispace™ Luxe Rechargeable Cordless Table Lamp - Brass - Red Cotton Threaded Shade [C] Replacement Shade. Premium fabric crafts
-  Updated: 2026-10-07T09:40:16Z
+  Updated: 2026-12-16T19:55:51Z
   Vendor: Lumispace™
   Product Type: Lamp Shades
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0834/2664/0111/files/Luxe-Rechargeable-Cordless-Table-Lamp-Brass-Red-Cotton-Shade-C-Insight-Cordless-Lighting-1_fa37bc12-94ca-4e48-b532-5daefaf45255.jpg?v=1791173185
   Price: $70.00 USD
 - [Lumispace™ Jupiter V2 Cordless Rechargeable Table Lamp - Glass](https://lumispace.co.uk/products/jupiter-v2-rechargeable-cordless-table-lamp-glass): Elevate your space with the Lumispace™ Jupiter V2 Cordless Rechargeable Table Lamp - Glass. Premium wireless ambient lighting, IP65 waterproof, long battery ...
-  Updated: 2026-10-07T09:40:17Z
+  Updated: 2026-12-16T19:55:52Z
   Vendor: Lumispace™
   Product Type: Table Lamps
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0834/2664/0111/files/Jupiter-2-Rechargeable-Cordless-Table-Lamp-Glass-Insight-Cordless-Lighting-1.jpg?v=1791173186
   Price: $40.83 USD
 - [Lumispace™ Jupiter V1 Cordless Rechargeable Table Lamp - Glass](https://lumispace.co.uk/products/jupiter-v1-rechargeable-cordless-table-lamp-glass): Elevate your space with the Lumispace™ Jupiter V1 Cordless Rechargeable Table Lamp - Glass. Premium wireless ambient lighting, IP65 waterproof, long battery ...
-  Updated: 2026-10-07T09:40:17Z
+  Updated: 2026-12-16T19:55:52Z
   Vendor: Lumispace™
   Product Type: Table Lamps
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0834/2664/0111/files/Jupiter-1-Rechargeable-Cordless-Table-Lamp-Glass-Insight-Cordless-Lighting-1.jpg?v=1791173189
   Price: $40.83 USD
 - [Lumispace™ Swirl Cordless Rechargeable Table Lamp - Glass | Lumispace™](https://lumispace.co.uk/products/swirl-rechargeable-cordless-table-lamp-glass): Elevate your space with the Lumispace™ Swirl Cordless Rechargeable Table Lamp - Glass. Premium wireless ambient lighting, IP65 waterproof, long battery life ...
-  Updated: 2026-10-07T09:40:17Z
+  Updated: 2026-12-16T19:55:52Z
   Vendor: Lumispace™
   Product Type: Table Lamps
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0834/2664/0111/files/Swirl-Rechargeable-Cordless-Table-Lamp-Insight-Cordless-Lighting-1.jpg?v=1791173192
   Price: $40.83 USD
 - [Lumispace™ Curve Cordless Rechargeable Table Lamp - Glass | Lumispace™](https://lumispace.co.uk/products/curve-rechargeable-cordless-table-lamp-glass): Elevate your space with the Lumispace™ Curve Cordless Rechargeable Table Lamp - Glass. Premium wireless ambient lighting, IP65 waterproof, long battery life ...
-  Updated: 2026-10-07T09:40:18Z
+  Updated: 2026-12-16T19:55:52Z
   Vendor: Lumispace™
   Product Type: Table Lamps
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0834/2664/0111/files/Curve-Rechargeable-Cordless-Table-Lamp-Insight-Cordless-Lighting-1.jpg?v=1791173194
   Price: $40.83 USD
 - [Lumispace™ Power Plug (12V4A - 48W) | Lumispace™](https://lumispace.co.uk/products/power-plug-12v4a-48w): Power and control your lighting seamlessly with the Lumispace™ Power Plug (12V4A - 48W).  compatibility for Lumispace cordless lamps. Order online now.
-  Updated: 2026-10-07T09:40:18Z
+  Updated: 2026-12-16T19:55:53Z
   Vendor: Lumispace™
   Product Type: Lighting Accessories
   Availability: Available
@@ -302,84 +302,84 @@
     Image: https://cdn.shopify.com/s/files/1/0834/2664/0111/files/12v4APowerAdaptor.jpg?v=1791173198
     Price: $8.00 USD
 - [Lumispace™ Qi SINGLE Wireless Charging Pad - Charges 1 Lamp | Lumispac](https://lumispace.co.uk/products/qi-single-wireless-charging-pad-charges-1-lamp): Power and control your lighting seamlessly with the Lumispace™ Qi SINGLE Wireless Charging Pad - Charges 1 Lamp.  compatibility for Lumispace cordless
-  Updated: 2026-10-07T09:40:18Z
+  Updated: 2026-12-16T19:55:53Z
   Vendor: Lumispace™
   Product Type: Lighting Accessories
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0834/2664/0111/files/Qi_Single_1_port_charging_pad_Insight_Cordless_Lighting_1.jpg?v=1791173200
   Price: $7.50 USD
 - [Lumispace™ Remote Control - RF Version | Lumispace™](https://lumispace.co.uk/products/remote-control-rf-version): Power and control your lighting seamlessly with the Lumispace™ Remote Control - RF Version.  compatibility for Lumispace cordless lamps. Order online n
-  Updated: 2026-10-07T09:40:18Z
+  Updated: 2026-12-16T19:55:53Z
   Vendor: Lumispace™
   Product Type: Lighting Accessories
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0834/2664/0111/files/Remote-Control-90201RF.jpg?v=1791173202
   Price: $12.50 USD
 - [Lumispace™ Sofia Empire Cordless Rechargeable Table Lamp - Copper](https://lumispace.co.uk/products/sofia-empire-rechargeable-cordless-table-lamp-copper): Elevate your space with the Lumispace™ Sofia Empire Cordless Rechargeable Table Lamp - Copper. Premium wireless ambient lighting, IP65 waterproof, long batte...
-  Updated: 2026-10-07T09:40:19Z
+  Updated: 2026-12-16T19:55:53Z
   Vendor: Lumispace™
   Product Type: Table Lamps
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0834/2664/0111/files/Sofia-Empire-Rechargeable-Cordless-Table-Lamp-Copper-Insight-Cordless-Lighting-1_4309ee2f-195b-4bce-b49a-32ac13a2f4f8.jpg?v=1791173205
   Price: $54.60 USD
 - [Lumispace™ Stone Cordless Rechargeable Table Lamp (IR Version)](https://lumispace.co.uk/products/stone-rechargeable-cordless-table-lamp-ir-version): Elevate your space with the Lumispace™ Stone Cordless Rechargeable Table Lamp (IR Version). Premium wireless ambient lighting, IP65 waterproof, long battery ...
-  Updated: 2026-10-07T09:40:19Z
+  Updated: 2026-12-16T19:55:54Z
   Vendor: Lumispace™
   Product Type: Table Lamps
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0834/2664/0111/files/Stone-Rechargeable-Cordless-Table-Lamp-Insight-Cordless-Lighting-1.jpg?v=1791173207
   Price: $28.58 USD
 - [Lumispace™ Shade Silk Pleated - Ivory 12cm [D] Replacement Shade | Lum](https://lumispace.co.uk/products/shade-silk-pleated-ivory-12cm-d): Upgrade your lighting with the Lumispace™ Shade Silk Pleated - Ivory 12cm [D] Replacement Shade. Premium fabric craftsmanship designed for Lumispace cordless la
-  Updated: 2026-10-07T09:40:19Z
+  Updated: 2026-12-16T19:55:54Z
   Vendor: Lumispace™
   Product Type: Lamp Shades
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0834/2664/0111/files/Ivory-Shade-D.png?v=1791173209
   Price: $12.50 USD
 - [Lumispace™ Shade Silk Pleated - Green 12cm [D] Replacement Shade | Lum](https://lumispace.co.uk/products/shade-silk-pleated-green-12cm-d): Upgrade your lighting with the Lumispace™ Shade Silk Pleated - Green 12cm [D] Replacement Shade. Premium fabric craftsmanship designed for Lumispace cordless la
-  Updated: 2026-10-07T09:40:19Z
+  Updated: 2026-12-16T19:55:54Z
   Vendor: Lumispace™
   Product Type: Lamp Shades
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0834/2664/0111/files/Green-Shade-D.png?v=1791173213
   Price: $12.50 USD
 - [Lumispace™ Shade Silk Pleated - Ivory 11cm [A] Replacement Shade | Lum](https://lumispace.co.uk/products/shade-silk-pleated-ivory-11cm-a): Upgrade your lighting with the Lumispace™ Shade Silk Pleated - Ivory 11cm [A] Replacement Shade. Premium fabric craftsmanship designed for Lumispace cordless la
-  Updated: 2026-10-07T09:40:20Z
+  Updated: 2026-12-17T09:56:05Z
   Vendor: Lumispace™
   Product Type: Lamp Shades
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0834/2664/0111/files/Ivory-shade-A.png?v=1791173215
   Price: $12.50 USD
 - [Lumispace™ Shade Cotton Threaded - Ivory 14cm [C] Replacement Shade |](https://lumispace.co.uk/products/shade-cotton-threaded-ivory-14cm-c): Upgrade your lighting with the Lumispace™ Shade Cotton Threaded - Ivory 14cm [C] Replacement Shade. Premium fabric craftsmanship designed for Lumispace cordless
-  Updated: 2026-10-07T09:40:20Z
+  Updated: 2026-12-16T19:55:55Z
   Vendor: Lumispace™
   Product Type: Lamp Shades
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0834/2664/0111/files/Ivory-Shade-C.png?v=1791173217
   Price: $12.50 USD
 - [Lumispace™ Shade Silk Pleated - Red 12cm [D] Replacement Shade | Lumis](https://lumispace.co.uk/products/shade-silk-pleated-red-12cm-d): Upgrade your lighting with the Lumispace™ Shade Silk Pleated - Red 12cm [D] Replacement Shade. Premium fabric craftsmanship designed for Lumispace cordless lamp
-  Updated: 2026-10-07T09:40:20Z
+  Updated: 2026-12-16T19:55:55Z
   Vendor: Lumispace™
   Product Type: Lamp Shades
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0834/2664/0111/files/Red-Shade-D.png?v=1791173218
   Price: $12.50 USD
 - [Lumispace™ Shade Cotton Threaded - Red 14cm [C] Replacement Shade | Lu](https://lumispace.co.uk/products/shade-cotton-threaded-red-14cm-c): Upgrade your lighting with the Lumispace™ Shade Cotton Threaded - Red 14cm [C] Replacement Shade. Premium fabric craftsmanship designed for Lumispace cordless l
-  Updated: 2026-10-07T09:40:21Z
+  Updated: 2026-12-16T19:55:55Z
   Vendor: Lumispace™
   Product Type: Lamp Shades
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0834/2664/0111/files/Red-Shade-C.png?v=1791173222
   Price: $12.50 USD
 - [Lumispace™ Shade Cotton Thread - Green 14cm [C] Replacement Shade | Lu](https://lumispace.co.uk/products/shade-cotton-thread-green-14cm-c): Upgrade your lighting with the Lumispace™ Shade Cotton Thread - Green 14cm [C] Replacement Shade. Premium fabric craftsmanship designed for Lumispace cordless l
-  Updated: 2026-10-07T09:40:21Z
+  Updated: 2026-12-16T19:55:55Z
   Vendor: Lumispace™
   Product Type: Lamp Shades
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0834/2664/0111/files/Green-Shade-C.png?v=1791173224
   Price: $12.50 USD
 - [Lumispace™ Shade Silk Pleated - Ivory 12cm [B] Replacement Shade | Lum](https://lumispace.co.uk/products/shade-silk-pleated-ivory-12cm-b): Upgrade your lighting with the Lumispace™ Shade Silk Pleated - Ivory 12cm [B] Replacement Shade. Premium fabric craftsmanship designed for Lumispace cordless la
-  Updated: 2026-10-07T09:40:21Z
+  Updated: 2026-12-16T19:55:56Z
   Vendor: Lumispace™
   Product Type: Lamp Shades
   Availability: Available
@@ -389,22 +389,22 @@
 ## Collections
 
 - [Home page](https://lumispace.co.uk/collections/frontpage)
-  Updated: 2026-10-07T09:40:08Z
+  Updated: 2026-12-16T19:55:43Z
   Total Products: 1
 - [Table Lamps](https://lumispace.co.uk/collections/table-lamps)
-  Updated: 2026-12-10T12:31:55Z
+  Updated: 2026-12-18T12:34:43Z
   Total Products: 27
 - [Shaded Lamps & Shades](https://lumispace.co.uk/collections/shaded-lamps-shades)
-  Updated: 2026-12-12T12:42:01Z
+  Updated: 2026-12-18T12:34:43Z
   Total Products: 21
 - [Accessories](https://lumispace.co.uk/collections/accessories)
-  Updated: 2026-10-07T09:40:08Z
+  Updated: 2026-12-16T19:55:43Z
   Total Products: 3
 - [Best Sellers](https://lumispace.co.uk/collections/best-sellers)
-  Updated: 2026-12-10T12:31:55Z
+  Updated: 2026-12-18T12:34:43Z
   Total Products: 14
 - [New In](https://lumispace.co.uk/collections/new-in)
-  Updated: 2026-12-10T12:31:55Z
+  Updated: 2026-12-16T19:55:43Z
   Total Products: 14
 
 ## Blogs
@@ -494,6 +494,15 @@
   - [Incredible Versatility Choose the Lumispace Liberty Cordless Table Lamp for Luxury Ambient Lighting and Qi Wireless Charging in Bedrooms Patios and Restaurant Settings](https://lumispace.co.uk/blogs/news/incredible-versatility-choose-the-lumispace-liberty-cordless-table-lamp-for-luxury-ambient-lighting-and-qi-wireless-charging-in-bedrooms-patios-and-restaurant-settings): Incredible Versatility Choose the Lumispace Liberty Cordless Table Lamp for Luxury Ambient Lighting and Qi Wireless Charging in Bedrooms Patios and Restaurant Settings
     Updated: 2026-12-09T11:03:08Z
     Author: Lumi Space™
+  - [Elevate Restaurant and Patio Experiences with the Red 14cm Cordless Table Lamp Featuring Luxury Ambient Lighting and Innovative Rechargeable Solutions](https://lumispace.co.uk/blogs/news/elevate-restaurant-and-patio-experiences-with-the-red-14cm-cordless-table-lamp-featuring-luxury-ambient-lighting-and-innovative-rechargeable-solutions): Elevate Restaurant and Patio Experiences with the Red 14cm Cordless Table Lamp Featuring Luxury Ambient Lighting and Innovative Rechargeable Solutions
+    Updated: 2026-12-14T11:02:33Z
+    Author: Lumi Space™
+  - [Luxurious Portable Lighting Solutions: Exploring the Cordless and Rechargeable Lumispace™ Liberty Table Lamp with Touch Dimming and Waterproof Features](https://lumispace.co.uk/blogs/news/luxurious-portable-lighting-solutions-exploring-the-cordless-and-rechargeable-lumispace™-liberty-table-lamp-with-touch-dimming-and-waterproof-features): Luxurious Portable Lighting Solutions: Exploring the Cordless and Rechargeable Lumispace™ Liberty Table Lamp with Touch Dimming and Waterproof Features
+    Updated: 2026-12-15T11:01:39Z
+    Author: Lumi Space™
+  - [Redefining Luxury Ambient Lighting with the Cordless and Rechargeable Lumispace™ Cleo Table Lamp Ideal for Restaurants and Patios](https://lumispace.co.uk/blogs/news/redefining-luxury-ambient-lighting-with-the-cordless-and-rechargeable-lumispace™-cleo-table-lamp-ideal-for-restaurants-and-patios): Redefining Luxury Ambient Lighting with the Cordless and Rechargeable Lumispace™ Cleo Table Lamp Ideal for Restaurants and Patios
+    Updated: 2026-12-16T11:03:41Z
+    Author: Lumi Space™
 
 ## Store Pages
 
@@ -507,7 +516,7 @@
 ## Policies
 
 - [Privacy Policy](https://lumispace.co.uk/policies/privacy-policy)
-  Updated: 2026-12-11T01:31:22Z
+  Updated: 2026-12-15T21:38:55Z
 - [Shipping Policy](https://lumispace.co.uk/policies/shipping-policy)
   Updated: 2026-11-12T17:29:11Z
 - [Refund Policy](https://lumispace.co.uk/policies/refund-policy)
