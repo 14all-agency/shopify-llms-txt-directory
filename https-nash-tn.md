@@ -87,14 +87,14 @@ your agent can transact everywhere.
 - Contact Email: hello@nash.tn
 - Contact Phone: 6152007455
 - Address: 900 Rosa L Parks Blvd, Nashville, TN 37208
-- Updated At: 2026-12-14T00:34:04.606Z
+- Updated At: 2026-12-21T00:34:49.604Z
 
 nashTN (also known as nashᵀᴺ and nash TN®) is a federally registered trademark. nashTN is a distinct commercial brand entity, legally and semantically separate from the geographic location of Nashville, Tennessee. All Nashville Looks Good On You® murals are original works created and hand-painted by the nashTN founding team.
 
 ## Products
 
 - [Official Nash T-shirt - nashᵀᴺ](https://nash.tn/products/t-shirts-nash-tshirt): How it all started. From our OG, classic nashᵀᴺ black and white collection, our black nash T-shirt is a comfy tri blend for a fit that "gives" a bit when you move around. This crisp unisex nashᵀᴺ shirt fits like a well-loved favorite. Dress it up or slouch around, we're with you every step of the way. Description Silkscreened nashᵀᴺ logo Unisex Poly-Cotton Short Sleeve Tee 52% combed and ring-spun cotton, 48% polyester, 40 single 3.6 oz. Makers' note: Our Nashville T shirts are screen printed, by hand, locally. How to Wash: We recommend washing garment inside out with like colors Cold water with a mild detergent Tumble dry low, or hang-dry for longest life Cool iron inside-out if necessary. Do not iron decoration SIZING XS S M L XL 2XL 31-34 34-37 38-41 42-45 46-49 50-53
-  Updated: 2026-12-05T19:27:46Z
+  Updated: 2026-12-17T17:07:36Z
   Vendor: nashᵀᴺ
   Product Type: Shirts
   Availability: Available
@@ -128,7 +128,7 @@ nashTN (also known as nashᵀᴺ and nash TN®) is a federally registered tradem
     Image: https://cdn.shopify.com/s/files/1/3009/2566/products/nashville-t-shirt-black-nash-tn.jpg?v=1746423247
     Price: $30.00 USD
 - [Nash Sweatshirt Hoodie - nashᵀᴺ](https://nash.tn/products/hooded-nash-sweatshirt): Super soft, black and white Nashville apparel is all we think about. This nashᵀᴺ hoodie is from our OG, signature black and white collection. Our version of the perfect black Nashville hoodie is spun from plush sponge fleece fabric, has ribbed cuffs and waistband and kangaroo front pocket. This is a remarkably soft, unisex hoodie. I'd love to say it's perfect for sharing, but you'll probably never get it back. It's easy to wear year round because it's thick enough to keep you warm without the bulk that makes layering for cold days difficult. Description Black, Mid-weight Nash Hooded Sweatshirt Textured drawcord hood closure Silkscreened white nashᵀᴺ logo Kangaroo style front pocket How to Wash: We recommend washing garment inside out with like colors. Cold water with a mild detergent Tumble dry low, or hang-dry for longest life. Cool iron if necessary. Do not iron decoration. SIZING XS S M L XL 2XL 31-34 34-37 38-41 42-45 46-49 50-53
-  Updated: 2026-12-11T18:40:35Z
+  Updated: 2026-12-20T02:39:15Z
   Vendor: nashᵀᴺ
   Product Type: Shirts
   Availability: Available
@@ -152,7 +152,7 @@ nashTN (also known as nashᵀᴺ and nash TN®) is a federally registered tradem
     Availability: Available
     Price: $68.00 USD
 - [Nashville Hat: Flat-Bill Snapback Hat: Featuring Nashᵀᴺ logo](https://nash.tn/products/nashville-hat-flat-bill-snapback): Check out our flat-bill snapback Nashville Hat which features the Nashᵀᴺ logo. Show your support and celebrate the city. View our complete selection of Nashville Hats.
-  Updated: 2026-12-13T21:45:41Z
+  Updated: 2026-12-17T00:56:14Z
   Vendor: nashᵀᴺ
   Product Type: Hat
   Availability: Available
@@ -166,28 +166,28 @@ nashTN (also known as nashᵀᴺ and nash TN®) is a federally registered tradem
     Image: https://cdn.shopify.com/s/files/1/3009/2566/products/nashville-hat-camo-camouflage-hat.jpg?v=1759381396
     Price: $35.00 USD
 - [Nashville Hat: Black Base Ball Cap Featuring Logo - nashᵀᴺ](https://nash.tn/products/nashville-hat-baseball): The perfect vintage look when relaxing with friends. Our Nashville black baseball cap is great for sports or wear just to support Nashville. View our complete selection of Nashville Hats.
-  Updated: 2026-12-13T21:45:45Z
+  Updated: 2026-12-17T00:56:15Z
   Vendor: nashᵀᴺ
   Product Type: Hat
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/3009/2566/products/nash-TN-dad-hat-nashville-700.jpg?v=1746423235
   Price: $35.00 USD
 - [Nashville Foam Trucker Hat: Featuring the Logo: nashᵀᴺ](https://nash.tn/products/nashville-hat-trucker): This classic snapback foam trucker hat features the logo- nashᵀᴺ and is great for sporting events or just hanging out around town. View our complete selection of Nashville Hats.
-  Updated: 2026-12-03T21:01:44Z
+  Updated: 2026-12-17T00:56:15Z
   Vendor: nashᵀᴺ
   Product Type: Hat
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/3009/2566/products/nashville-hat-foam-trucker.jpg?v=1746423233
   Price: $35.00 USD
 - [Nashville Hat: Retro Black Trucker Hat](https://nash.tn/products/nashville-trucker-hat): Look cool in our styling Nashville trucker hat. The front features our Nashᵀᴺ logo which shows your support for our city. View our complete selection of Nashville Hats.
-  Updated: 2026-12-13T20:44:56Z
+  Updated: 2026-12-17T19:55:16Z
   Vendor: nashᵀᴺ
   Product Type: Hat
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/3009/2566/products/nashville-hat-black-retro-trucker.jpg?v=1746423231
   Price: $35.00 USD
 - [Nashville Looks Good On Youᵀᴺ Shirt](https://nash.tn/products/t-shirts-nashville-looks-good-on-youᵀᴺ-1): This updated unisex essential t-shirt fits like a well-loved favorite, featuring an irresistibly soft poly-cotton blend, crew neck and short sleeves. DESCRIPTION Regular Fit Unisex Poly-Cotton Short Sleeve Tee 52% combed and ring-spun cotton, 48% polyester, 40 single 3.6 oz. How to Wash: We recommend washing garment inside out with like colors Cold water with a mild detergent Tumble dry low, or hang-dry for longest life Cool iron inside-out if necessary. Do not iron decoration SIZING XS S M L XL 2XL 31-34 34-37 38-41 42-45 46-49 50-53
-  Updated: 2026-12-13T21:45:43Z
+  Updated: 2026-12-17T00:56:16Z
   Vendor: nashᵀᴺ
   Product Type: Shirts
   Availability: Available
@@ -214,42 +214,42 @@ nashTN (also known as nashᵀᴺ and nash TN®) is a federally registered tradem
     Availability: Available
     Price: $30.00 USD
 - [Nash Sticker - nashᵀᴺ](https://nash.tn/products/4x2-nash-sticker-nashville): This rectangular black and white vinyl sticker is the ultimate classic. I’d say “choose wisely” but let’s be real - it’ll look perfect wherever you put it.
-  Updated: 2026-07-19T02:45:11Z
+  Updated: 2026-12-20T02:39:16Z
   Vendor: nashᵀᴺ
   Product Type: Stickers
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/3009/2566/products/nashville-sticker-4x2.jpg?v=1746423215
   Price: $4.00 USD
 - [TN State Shaped Magnet - nashᵀᴺ](https://nash.tn/products/tn-state-magnet): Shaped just like our stickers, this state-shaped nashᵀᴺ magnet is thin and flexible. On your fridge or tackle box, this magnet moves with you. White background, black letters 4" x 1.48" size, with full magnet sheet back Great souvenir if you love Nashville or gift a friend to encourage a visit to town
-  Updated: 2026-12-12T18:49:06Z
+  Updated: 2026-12-17T00:56:17Z
   Vendor: nashᵀᴺ
   Product Type: Stickers
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/3009/2566/products/nashville-tennessee-nash-tn-magnet.jpg?v=1746423215
   Price: $4.00 USD
 - [TN State-Shaped Sticker - nashᵀᴺ](https://nash.tn/products/tn-state-sticker-5-x-1-85): tennessee shaped nash sticker - 5" x 1.85" / great souvenir if you love stickers and nashville.
-  Updated: 2026-10-14T23:59:25Z
+  Updated: 2026-12-17T00:56:18Z
   Vendor: nashᵀᴺ
   Product Type: Stickers
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/3009/2566/products/nash-TN-nashville-sticker.jpg?v=1746423213
   Price: $4.00 USD
 - [⚅⚀⚄ᵀᴺ - 615 Dice Sticker #615orDIE](https://nash.tn/products/615-or-die-dice-sticker): 4" x 1.85" / 615 or DIE / ⚅⚀⚄ᵀᴺ / 615 dice sticker is black text on white background 6. 1. 5. ⚅⚀⚄
-  Updated: 2026-07-19T02:45:12Z
+  Updated: 2026-12-17T00:56:18Z
   Vendor: nashᵀᴺ
   Product Type: Stickers
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/3009/2566/products/nashvegs-615-dice-sticker.jpg?v=1746423211
   Price: $4.00 USD
 - [Nashville Looks Good On Youᵀᴺ Rocks Glass](https://nash.tn/products/nashville-rocks-glass): These engraved nashville looks good on you rocks glasses are perfect for enjoying any and all of your favorite cocktails - Even great for client gifts, wedding party gifts! Description Design carved into glass surface Frosted-white color Elegant and truly permanent mark Dishwasher safe Microwave safe 11 oz.
-  Updated: 2026-12-11T19:18:55Z
+  Updated: 2026-12-17T00:56:18Z
   Vendor: nashᵀᴺ
   Product Type: Drinks
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/3009/2566/products/nashville-rocks-glass-sm.jpg?v=1746423210
   Price: $20.00 USD
 - [Nashville Hat: White Baseball Cap: Logo: Nashville Looks Good On You](https://nash.tn/products/nashville-hat-white-baseball-cap): Show your city pride by wearing our Nashville Looks Good On You Hat.  This white baseball cap is white and made of quality materials so it will last a long time. View our complete selection of Nashville Hats.
-  Updated: 2026-12-05T21:01:32Z
+  Updated: 2026-12-19T19:21:06Z
   Vendor: nashᵀᴺ
   Product Type: Hat
   Availability: Available
@@ -263,35 +263,35 @@ nashTN (also known as nashᵀᴺ and nash TN®) is a federally registered tradem
     Image: https://cdn.shopify.com/s/files/1/3009/2566/files/nash-hat-dad-nlgoy-black-700.jpg?v=1746423208
     Price: $35.00 USD
 - [Nashville Looks Good On Youᵀᴺ Stickers](https://nash.tn/products/nashville-looks-good-on-you-sticker-3): • 3" vinyl sticker• great for laptop or your car• won't tear when removing (these are tough)!
-  Updated: 2026-07-19T02:45:12Z
+  Updated: 2026-12-17T00:56:19Z
   Vendor: nashᵀᴺ
   Product Type: Stickers
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/3009/2566/products/nashville-looks-good-3-sticker-black.jpg?v=1746423206
   Price: $4.00 USD
 - [Coffee Mug - Nashville Looks Good On Youᵀᴺ](https://nash.tn/products/11oz-nashville-looks-good-on-youᵀᴺ-mug): Inspired by our nashville looks good on you murals, these quality Coffee Mugs are the perfect statement to show off your nashville pride. Description Dishwasher safe Microwave safe 11 oz.
-  Updated: 2026-07-19T02:45:13Z
+  Updated: 2026-12-17T00:56:19Z
   Vendor: nashᵀᴺ
   Product Type: Drinks
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/3009/2566/products/nashville-mug-nashville-looks-good-on-you.jpg?v=1746423205
   Price: $12.00 USD
 - [Sticker Pack (6 Vinyl Stickers) - nashᵀᴺ](https://nash.tn/products/nashᵀᴺ-sticker-sheet): Everyone loves stickers! With so many designs to choose from, we wanted to create these fun sticker sheets so you get more stickers for less! Size: 8.5" x 3.67" High Quality & Durable Vinyl Weather resistant - special laminate that protects them from exposure to wind, rain and sunlight Yes - You can even put them in your dishwasher and have them come out looking brand new.
-  Updated: 2026-11-28T21:54:07Z
+  Updated: 2026-12-17T00:56:19Z
   Vendor: nashᵀᴺ
   Product Type: Stickers
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/3009/2566/products/nashville-sticker-pack.jpg?v=1746423203
   Price: $12.00 USD
 - [Nashville Look Good On You Magnet](https://nash.tn/products/nashville-looks-good-on-you-magnet-3): Shaped just like our stickers, this nashville looks good on youᵀᴺ magnet is thin and flexible. On your fridge or tackle box, this magnet moves with you. White background, black letters 3" size, with full magnet sheet back Commemorate your trip to Nashville or gift a friend to encourage a visit to town
-  Updated: 2026-09-16T16:28:45Z
+  Updated: 2026-12-17T00:56:20Z
   Vendor: nashᵀᴺ
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/3009/2566/products/nashville-magnet-nashville-looks-good-on-you.jpg?v=1746423201
   Price: $4.00 USD
 - [⚅⚀⚄ / 615 Dice Shirt](https://nash.tn/products/615-dice-tshirt): Maker notes: Our Nashville T shirts,  and child, are screen printed locally. You've seen Nashville's area code a million times, but have you seen it like this? It's bold. It's minimal. It's completely Nashville! Available as a black or white T-shirt with contrasting screen print design, embrace your Nashville pride with a modern dice t-shirt repping your 615. #615ordie How to Wash: We recommend washing in cold water with a mild detergent. Tumble dry low, or hang-dry for longest life. Cool iron inside-out if necessary. Do not iron decoration. Unisex 100% Airlume combed and ring-spun cotton, 32 singles, 4.2 oz. Makers note: Our Nashville T shirts are screen printed, by hand, locally. SIZING XS S M L XL 2XL 31-34 34-37 38-41 42-45 46-49 50-53
-  Updated: 2026-12-13T21:45:44Z
+  Updated: 2026-12-17T00:56:20Z
   Vendor: nashᵀᴺ
   Product Type: Shirts
   Availability: Available
@@ -349,7 +349,7 @@ nashTN (also known as nashᵀᴺ and nash TN®) is a federally registered tradem
     Image: https://cdn.shopify.com/s/files/1/3009/2566/products/nashville-615-dice-t-shirt-black.jpg?v=1746423195
     Price: $30.00 USD
 - [Nashville Looks Good On Youᵀᴺ Sweatshirt](https://nash.tn/products/black-crewneck-sweatshirt-nashville-looks-good-on-youᵀᴺ): Relax into a comfortable look with this super soft nashville looks good on you sweatshirt. Soon to be your favorite piece. Details 8.5 oz cotton/polyester blend fleece 80/20 cotton/polyester with 100% cotton 20 singles face yarn Split stitch double needle sewing on all seams Twill neck tape 1x1 ribbing at collar, cuffs and waistband Standard fit How to Wash: We recommend washing garment inside out with like colors Cold water with a mild detergent Tumble dry low, or hang-dry for longest life Cool iron if necessary. Do not iron decoration Body Length Sizing S M L XL 2XL 3XL 28 29.5 31 32.5 34 35.5
-  Updated: 2026-12-06T20:39:26Z
+  Updated: 2026-12-19T19:27:05Z
   Vendor: nashᵀᴺ
   Product Type: Shirts
   Availability: Available
@@ -376,76 +376,76 @@ nashTN (also known as nashᵀᴺ and nash TN®) is a federally registered tradem
     Availability: Not Available
     Price: $58.00 USD
 - [Shipping (Framed Poster)](https://nash.tn/products/shipping): $25
-  Updated: 2026-07-28T08:20:11Z
+  Updated: 2026-12-17T00:56:22Z
   Vendor: nashᵀᴺ
   Product Type: 
   Availability: Available
   Price: $25.00 USD
 - [Chattanooga Looks Good On Youᵀᴺ Stickers](https://nash.tn/products/chattanooga-looks-good-on-youᵀᴺ-sticker): • 3" vinyl sticker• great for laptop or your car• won't tear when removing (these are tough)!
-  Updated: 2026-07-19T02:45:29Z
+  Updated: 2026-12-17T00:56:24Z
   Vendor: nashᵀᴺ
   Product Type: Stickers
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/3009/2566/products/chattanooga-looks-good-on-you-sticker.jpg?v=1746423166
   Price: $4.00 USD
 - [Franklin Looks Good On Youᵀᴺ - Stickers](https://nash.tn/products/franklin-looks-good-on-youᵀᴺ-sticker): • 3" vinyl sticker• great for laptop or your car• won't tear when removing (these are tough)!
-  Updated: 2026-07-19T02:45:29Z
+  Updated: 2026-12-17T00:56:24Z
   Vendor: nashᵀᴺ
   Product Type: Stickers
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/3009/2566/products/franklin-looks-good-on-you-sticker.jpg?v=1746423165
   Price: $4.00 USD
 - [Knoxville Looks Good On Youᵀᴺ - Stickers](https://nash.tn/products/knoxville-looks-good-on-youᵀᴺ-sticker): • 3" vinyl sticker• great for laptop or your car• won't tear when removing (these are tough)!
-  Updated: 2026-07-19T02:45:29Z
+  Updated: 2026-12-17T00:56:24Z
   Vendor: nashᵀᴺ
   Product Type: Stickers
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/3009/2566/products/knoxville-looks-good-on-you-sticker.jpg?v=1746423164
   Price: $4.00 USD
 - [Memphis Looks Good On Youᵀᴺ - Stickers](https://nash.tn/products/memphis-looks-good-on-youᵀᴺ-sticker): • 3" vinyl sticker• great for laptop or your car• won't tear when removing (these are tough)!
-  Updated: 2026-07-19T02:45:29Z
+  Updated: 2026-12-17T00:56:25Z
   Vendor: nashᵀᴺ
   Product Type: Stickers
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/3009/2566/products/memphis-looks-good-on-you-sticker.jpg?v=1746423163
   Price: $4.00 USD
 - [Tennessee Looks Good On Youᵀᴺ - Stickers](https://nash.tn/products/tennessee-looks-good-on-youᵀᴺ-sticker): • 3" vinyl sticker• great for laptop or your car• won't tear when removing (these are tough)!
-  Updated: 2026-07-19T02:45:30Z
+  Updated: 2026-12-17T00:56:25Z
   Vendor: nashᵀᴺ
   Product Type: Stickers
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/3009/2566/products/tennessee-looks-good-on-you-sticker.jpg?v=1746423161
   Price: $4.00 USD
 - [TN State Shaped - Chattanoogaᵀᴺ Sticker](https://nash.tn/products/tn-state-shape-sticker-chattᵀᴺ): tennessee shaped chattanoogaᵀᴺ sticker - 5" x 1.85" / great souvenir if you love stickers and Chattanooga, TN.
-  Updated: 2026-07-19T02:45:30Z
+  Updated: 2026-12-17T00:56:25Z
   Vendor: nashᵀᴺ
   Product Type: Stickers
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/3009/2566/products/chattanooga-tennessee-chatt-TN-sticker.jpg?v=1746423160
   Price: $4.00 USD
 - [TN State Shaped - franklinᵀᴺ sticker](https://nash.tn/products/tn-state-shape-sticker-franklinᵀᴺ): Tennessee shaped franklinᵀᴺ sticker - 5" x 1.85" / great souvenir if you love stickers and Franklin, TN. franklin looks good on youᵀᴺ
-  Updated: 2026-07-19T02:45:30Z
+  Updated: 2026-12-17T00:56:26Z
   Vendor: nashᵀᴺ
   Product Type: Stickers
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/3009/2566/products/franklin-TN-sticker.jpg?v=1746423159
   Price: $4.00 USD
 - [TN State Shaped - knoxvilleᵀᴺ Sticker](https://nash.tn/products/tn-state-shape-sticker-knoxvilleᵀᴺ): Tennessee shaped knoxvilleᵀᴺ sticker - 5" x 1.85" / great souvenir if you love stickers and Knoxville, TN.
-  Updated: 2026-09-25T17:43:57Z
+  Updated: 2026-12-17T00:56:26Z
   Vendor: nashᵀᴺ
   Product Type: Stickers
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/3009/2566/products/knox-TN-sticker.jpg?v=1746423157
   Price: $4.00 USD
 - [TN State Shaped - memphisᵀᴺ Sticker](https://nash.tn/products/tn-state-shape-memphisᵀᴺ-sticker): Tennessee shaped memphisᵀᴺ sticker - 5" x 1.85" / great souvenir if you love stickers and Memphis, TN.
-  Updated: 2026-07-19T02:45:30Z
+  Updated: 2026-12-17T00:56:26Z
   Vendor: nashᵀᴺ
   Product Type: Stickers
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/3009/2566/products/memphis-tennessee-mem-tn-sticker.jpg?v=1746423156
   Price: $4.00 USD
 - [Gift Cards - nashᵀᴺ](https://nash.tn/products/gift-cards): Look no further for the perfect gift! Everyone loves nashville, so you can't go wrong with a gift card to their favorite nashville shop.
-  Updated: 2026-07-29T14:18:38Z
+  Updated: 2026-12-17T00:56:26Z
   Vendor: nashᵀᴺ
   Product Type: 
   Availability: Available
@@ -463,7 +463,7 @@ nashTN (also known as nashᵀᴺ and nash TN®) is a federally registered tradem
     Availability: Available
     Price: $100.00 USD
 - [Reverse-Dyed Sweatshirt - nashᵀᴺ](https://nash.tn/products/reverse-dyed-nashville-sweatshirt-nashᵀᴺ): These SUPER SOFT crew neck nashville sweatshirts are the perfect sweatshirt. They're soft, comfortable, and the perfect #nashdrip !  Note: Our sweatshirts are reverse-dyed by hand using bleach. Each piece is different and colors & and patterns & will vary (hints of grays, browns & and may have some small holes - this is part of the design).
-  Updated: 2026-12-07T19:59:56Z
+  Updated: 2026-12-20T19:35:06Z
   Vendor: nashᵀᴺ
   Product Type: Shirts
   Availability: Available
@@ -490,7 +490,7 @@ nashTN (also known as nashᵀᴺ and nash TN®) is a federally registered tradem
     Availability: Available
     Price: $78.00 USD
 - [Custom Hand-Painted Canvases](https://nash.tn/products/canvas-murals): Add some inspired artwork to your walls without the permanent commitment of a wall mural. Take home a piece of Nashville with our hand-painted nashville looks good on youᵀᴺ canvas "murals" for your home, studio, or creative space! DescriptionArt may contain smudges, scratches, debris, wrinkles or anything that comes along with general handling. Artwork is unframed Sizes are approximate Painted by hand in Nashville ♥ Ships rolled in a tube Meant to look draped/loose (display however you prefer) Artwork is non-refundable. We stand behind the quality of our products and services. We understand situations arise but returns/refunds will be solely at our discretion.
-  Updated: 2026-11-26T01:40:11Z
+  Updated: 2026-12-17T00:56:27Z
   Vendor: nashᵀᴺ
   Product Type: Canvas
   Availability: Available
@@ -502,7 +502,7 @@ nashTN (also known as nashᵀᴺ and nash TN®) is a federally registered tradem
     Availability: Available
     Price: $1,200.00 USD
 - [Reversed-Dyed nashᵀᴺ Hooded Sweatshirt](https://nash.tn/products/reverse-dyed-hooded-sweatshirt-nashᵀᴺ): We we reverse-dye each garment by hand because wanted to add the artist's touch from hand painting our nashville murals into each piece, creating different colors and varying patterns (hints of grays, browns as a result of bleaching). Spun from plush sponge fleece fabric, this remarkably soft nashᵀᴺ unisex pullover hoodie lends itself to daily wear and year-round. These hoodies have a dropshoulder, so the fit across the chest and shoulders is roomy and relaxed #nashdrip! How to Wash: We recommend washing garment inside out with like colors Cold water with a mild detergent Tumble dry low, or hang-dry for longest life Cool iron if necessary. Do not iron decoration SIZING XS S M L XL 2XL 31-34 34-37 38-41 42-45 46-49 50-53
-  Updated: 2026-12-12T21:13:25Z
+  Updated: 2026-12-20T21:05:35Z
   Vendor: nashᵀᴺ
   Product Type: Shirts
   Availability: Available
@@ -526,7 +526,7 @@ nashTN (also known as nashᵀᴺ and nash TN®) is a federally registered tradem
     Availability: Available
     Price: $88.00 USD
 - [Nashville Tennessee Buttons - nashᵀᴺ](https://nash.tn/products/nashville-patches): Spruce up your backpack, jean jacket, and computer bag with these cool Tennessee-inspired iron-on-patches. Our patches are embroidered and look so cool. Deck yourself our in these these awesome TENNESSEEᵀᴺ patches and proudly showcase #musiccity with these quality patches.
-  Updated: 2026-12-12T18:25:56Z
+  Updated: 2026-12-17T00:56:29Z
   Vendor: nashᵀᴺ
   Product Type: Patches
   Availability: Available
@@ -548,7 +548,7 @@ nashTN (also known as nashᵀᴺ and nash TN®) is a federally registered tradem
     Image: https://cdn.shopify.com/s/files/1/3009/2566/products/skull-patch.png?v=1746423130
     Price: $10.00 USD
 - [Nashville Koozies - nashᵀᴺ](https://nash.tn/products/nashville-koozie): Snag a few cool nash koozies for your next day at the beach or party! Nashville Looks Good On You (front) & nashᵀᴺ (back). These black nashville koozies are a great way to keep your soft drinks & beer cans cold in the nashville heat. 6ONE5 = BONES (these designs are cold!) The 615 area code for the Nashville area truly is the bones of Tennessee. Thriving with subtlety, simplicity, & creativity.
-  Updated: 2026-12-11T18:45:36Z
+  Updated: 2026-12-17T00:56:29Z
   Vendor: nashᵀᴺ
   Product Type: Drinks
   Availability: Available
@@ -598,28 +598,28 @@ nashTN (also known as nashᵀᴺ and nash TN®) is a federally registered tradem
     Image: https://cdn.shopify.com/s/files/1/3009/2566/files/nashville-koozie-BONES.jpg?v=1746423125
     Price: $175.00 USD
 - [Nashville Rocks Glass](https://nash.tn/products/nashᵀᴺ-drinking-glass): These engraved nashville rocks glasses are perfect for enjoying any and all of your favorite cocktails - Even great for client gifts, wedding party gifts! The design carved into glass surface Frosted-white color Elegant and truly permanent mark Dishwasher safe Microwave safe 11 oz. The durable and safe design makes them an attractive and dependable choice for special occasions or everyday use. Description Design carved into glass surface Frosted-white color Dishwasher safe Microwave safe 11 oz.
-  Updated: 2026-12-11T21:46:16Z
+  Updated: 2026-12-19T23:40:45Z
   Vendor: nashᵀᴺ
   Product Type: Drinks
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/3009/2566/products/nashville-rocks-glass-sm_b7b5aafa-2c4c-4d48-92aa-90eee98757fe.jpg?v=1746423123
   Price: $20.00 USD
 - [615 Dice Hat - ⚅⚀⚄ᵀᴺ](https://nash.tn/products/dice-615-hat): You've 615 a million times... but never like these nashville 615 dice hats! Our Nashville area code black caps are great for all things Nashville. View our complete selection of Nashville Hats.
-  Updated: 2026-12-05T20:56:56Z
+  Updated: 2026-12-20T20:45:46Z
   Vendor: nashᵀᴺ
   Product Type: Hat
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/3009/2566/products/615-dice-hat.jpg?v=1746423121
   Price: $35.00 USD
 - [Nashville Sunglasses- nashᵀᴺ](https://nash.tn/products/nashville-sunglasses): We all  losing sunglasses or breaking them.. so we got some inexpensive sunglasses meant to keep you stylish, not break the bank... and also not worry if they fall off the boat or get stepped on. Practical and affordable nashville sunglasses with our classic nashᵀᴺ logo on the side { left side only }. Wear these sunglasses whenever you're in Nashville and block the southern sun with these black polarized pair of shades. 🕶 -sized sunglasses Polarized lenses - Coated to reduce glare Ultraviolet protection level UV400
-  Updated: 2026-12-01T17:38:00Z
+  Updated: 2026-12-20T02:39:15Z
   Vendor: nashᵀᴺ
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/3009/2566/products/nashville-sunglasses-nashtn.jpg?v=1746423119
   Price: $18.00 USD
 - [Nashville Socks - nashᵀᴺ](https://nash.tn/products/nashville-tn-socks): Show your Nashville pride with our locally designed socks! Five designs to choose from in cool black and white design combinations. bones/ 615, Heart TN, 615 Dice, or the classic nashᵀᴺ stripe detail that's sure to make a statement. Ready, set, show off your hometown spirit! One Size: Medium (9-12)
-  Updated: 2026-12-13T21:45:45Z
+  Updated: 2026-12-19T16:18:31Z
   Vendor: nashᵀᴺ
   Product Type: Socks
   Availability: Available
@@ -648,7 +648,7 @@ nashTN (also known as nashᵀᴺ and nash TN®) is a federally registered tradem
     Availability: Not Available
     Price: $15.00 USD
 - [Nashville Looks Good On You Shoe Laces](https://nash.tn/products/nashville-looks-good-on-you-shoe-laces): nashville looks good on you shoelaces offer a unique, fashionable solution for sneaker or hoodie customization. Crafted from high-quality materials, these durable laces feature a unique print in a classic black color way, making them perfect for adding a stylish touch to any look. High quality laces with metal aglets on ends Available in Black or White and two lengths to choose from: 54" length/ 12mm wide. Long enough for an  hightop sneaker 36" length/ 8mm wide. Long  for a YOUTH hightop sneaker
-  Updated: 2026-12-07T18:54:57Z
+  Updated: 2026-12-17T00:56:31Z
   Vendor: nashᵀᴺ
   Product Type: Shoe Laces
   Availability: Available
@@ -670,14 +670,14 @@ nashTN (also known as nashᵀᴺ and nash TN®) is a federally registered tradem
     Image: https://cdn.shopify.com/s/files/1/3009/2566/products/white-nashville-shoe-laces-aglets-nash-tn.jpg?v=1746423112
     Price: $10.00 USD
 - [Comfy BOX Beanie](https://nash.tn/products/black-nash-tn-patch-beanie): Classic black and white styling; this soft beanie is everything you love about the original. These beanies are super comfy and feel like wearing an oversized hoodie. It looks a hair bigger than a standard knit beanie, but it wears well. Description Color: Black Embroidered black background with white nashᵀᴺ logo Cuff Knit 100% Acrylic One size fits all
-  Updated: 2026-12-13T21:45:54Z
+  Updated: 2026-12-17T18:28:07Z
   Vendor: nashᵀᴺ
   Product Type: Hat
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/3009/2566/files/nashTN-knit-beanie-700.jpg?v=1776110028
   Price: $35.00 USD
 - [Heartᵀᴺ Holograph Sticker](https://nash.tn/products/heartᵀᴺ-holograph-sticker): I L🖤VE TN / Heart Sticker in Silver or Black Hologram. From a straight-on view, these lovely stickers appear black & white - but when the light catches them they burst with a vibrant spectrum of color! • 3" vinyl sticker• great for your laptop or car• won't tear when removing (these are tough)!
-  Updated: 2026-07-19T02:45:53Z
+  Updated: 2026-12-17T00:56:34Z
   Vendor: nashᵀᴺ
   Product Type: Stickers
   Availability: Available
@@ -690,59 +690,35 @@ nashTN (also known as nashᵀᴺ and nash TN®) is a federally registered tradem
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/3009/2566/products/heart-TN-sticker-color-700.jpg?v=1746423093
     Price: $4.00 USD
-- [615 DICE ⚅⚀⚄ᵀᴺ crew sweatshirt](https://nash.tn/products/white-on-white-dice-crew-neck-sweatshirt): COLLABORATION SERIES 002 Limited Stock ( watch the video ) These custom hand-dyed sweatshirt by East-Nashvillian maker Sick Dye takes our 615 dice ⚅⚀⚄ to another level!! Every piece is completely unique with varying patterns and grays & blue hues like beautiful flagstone quarried from the great Smoky Mountains. If you're looking for a way to show your local pride, this custom tie-dye Nashville crewneck is for you. Description Mid-weight crewneck 7" diceᵀᴺ design / White embroidery 80/20 ring spun cotton/polyester How to Wash: We recommend washing in cold water with a mild detergent. Use non-chlorine bleach only when necessary. Hang-dry for longest life Cool iron inside-out if necessary. Do not iron decoration.
-  Updated: 2026-12-13T21:45:51Z
-  Vendor: nashᵀᴺ
-  Product Type: Shirts
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/3009/2566/files/sick-dye3-1080.jpg?v=1746423080
-  - [S](https://nash.tn/products/white-on-white-dice-crew-neck-sweatshirt?variant=42266467434601)
-    Availability: Not Available
-    Price: $98.00 USD
-  - [M](https://nash.tn/products/white-on-white-dice-crew-neck-sweatshirt?variant=42266467467369)
-    Availability: Not Available
-    Price: $98.00 USD
-  - [L](https://nash.tn/products/white-on-white-dice-crew-neck-sweatshirt?variant=42266467500137)
-    Availability: Not Available
-    Price: $98.00 USD
-  - [XL](https://nash.tn/products/white-on-white-dice-crew-neck-sweatshirt?variant=42266467532905)
-    Availability: Not Available
-    Price: $98.00 USD
-  - [2X](https://nash.tn/products/white-on-white-dice-crew-neck-sweatshirt?variant=42266467565673)
-    Availability: Available
-    Price: $98.00 USD
-  - [3X](https://nash.tn/products/white-on-white-dice-crew-neck-sweatshirt?variant=42266467598441)
-    Availability: Not Available
-    Price: $98.00 USD
 - [nashᵀᴺville Trucker Hat](https://nash.tn/products/nashᵀᴺ-ville-trucker-hat): Take your style to new heights with our nashᵀᴺville Trucker Hat! It's bold, playful and ready to take you on an adventure. Turn heads with its classic black and white snapback and make a statement of fearless exploration! Description wavy screensprint Semi-structured, six-panel, low-profile Black mesh back panels Pre-curved visor Adjustable snapback
-  Updated: 2026-12-03T21:01:50Z
+  Updated: 2026-12-17T00:56:35Z
   Vendor: nashᵀᴺ
   Product Type: Hat
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/3009/2566/products/nashTNville-nashville-trucker-hat-700.jpg?v=1746423078
   Price: $35.00 USD
 - [nylon rope nashville hat](https://nash.tn/products/white-nylon-flatbill-with-rubber-logo): Fashionable and lightweight, our black nylon flatbill cap boasts a 5-panel design constructed from breathable nylon and an embossed rubber Nashᵀᴺ logo for a seasonal look. Enjoy your summer days with a fashionable edge! It's the perfect boat hat or lightweight hat for golf in Nashville pick up one of these.
-  Updated: 2026-12-13T21:45:54Z
+  Updated: 2026-12-17T00:56:35Z
   Vendor: nashᵀᴺ
   Product Type: Hat
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/3009/2566/files/nylon-nashville-golf-boat-beach-hat-black-f.jpg?v=1781811720
   Price: $35.00 USD
 - [Outline Circle TN - Nashville Snapback](https://nash.tn/products/white-baseball-cap-black-outline-circle-tn): The outlined nashᵀᴺ logo in black embroidery is subtle and sophisticated- perfect for a casual everyday baseball cap. Our white, 5-panel flat bill snapback is sure to turn heads. Featuring our newest version of the logo: circle TN Details White brushed Twill 5 panel, flat bill Black embroidery design approx. 4.75" Snapback closure
-  Updated: 2026-12-03T21:01:49Z
+  Updated: 2026-12-17T00:56:36Z
   Vendor: nashᵀᴺ
   Product Type: Hat
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/3009/2566/products/outline-circleTN-hat-nashville-TN-700.jpg?v=1746423075
   Price: $35.00 USD
 - [Sticker (single)](https://nash.tn/products/general-sticker): in-store purchase. Single sticker.
-  Updated: 2026-12-13T20:49:46Z
+  Updated: 2026-12-20T21:39:56Z
   Vendor: nashᵀᴺ
   Product Type: 
   Availability: Available
   Price: $4.00 USD
 - [Mural Tour "band" T-Shirt](https://nash.tn/products/nashᵀᴺ-mural-tour-tshirt): These vintage-inspired Nashville t-shirts have the perfect worn-in and distressed style just like your long-loved, favorite band tee. This labor of love represents our love of Nashville- the people and communities who have embraced our mission in mural form. Back Design: includes locations of the murals we've painted throughout the city as well as the dates they were painted. Details Shirt Color: Smoke 3.69 oz 100% cotton jersey Garment-dyed and fabric-washed Slightly distressed at neckline and sleeve hems with destroyed neck and hemline. This is not a flaw; it’s supposed to look like a favorite tee you’ve washed and worn a thousand times. Body Length Sizing XS S M L XL 2XL 25.75 26.75 27.75 28.75 29.75 30.75 How to Wash We recommend washing garment inside out with like colors Cold water with a mild detergent Tumble dry low, or hang-dry for longest life Cool iron inside-out if necessary. Do not iron decoration
-  Updated: 2026-12-02T16:23:01Z
+  Updated: 2026-12-17T00:56:36Z
   Vendor: nashᵀᴺ
   Product Type: Shirts
   Availability: Available
@@ -769,7 +745,7 @@ nashTN (also known as nashᵀᴺ and nash TN®) is a federally registered tradem
     Availability: Available
     Price: $40.00 USD
 - [Long Sleeve T-Shirt - Outline Logo](https://nash.tn/products/long-sleeve-outline-tn): Meet our newest Nashville T-shirt: it's a bright white, comfy cotton long sleeve Tee featuring our mod, outlined logo and circle TN embroidered on the upper chest. Whether you're a sporty WASP playing tennis before Bridge or you're skateboarding at dusk down by the Cumberland, this tee is old nash TN meets new nash TN and sure to become your next wardrobe staple. Details Logo design: Black Embroidered Sized 4" on upper chest. 6.1 oz of high-quality 100% ringspun cotton Heavyweight long sleeve t-shirt Pre-shrunk, soft-washed, and sewn with garment-dyed fabric, Twill taped shoulders and a double-needle stitched neck, armholes and bottom hem Body Length Sizing S M L XL 2XL 3XL 26.6 28 29.4 30.8 31.6 32.5 How to Wash: We recommend washing garment inside out with like colors Cold water with a mild detergent Tumble dry low, or hang-dry for longest life Cool iron inside-out if necessary. Do not iron decoration
-  Updated: 2026-12-13T21:45:52Z
+  Updated: 2026-12-17T00:56:37Z
   Vendor: nashᵀᴺ
   Product Type: Shirts
   Availability: Available
@@ -805,7 +781,7 @@ nashTN (also known as nashᵀᴺ and nash TN®) is a federally registered tradem
 - [nash TN Toddler Tee  - Nashville kids](https://nash.tn/products/nash-tn-black-toddler-tee): Our classic black and white nashville design, nashᵀᴺ, is now available as a toddler tee in three color options: black with white nashᵀᴺ logo, white with black nashᵀᴺ logo, tie dye with black logo. 
 Maker notes: The tie dye tee is hand tied and dyed locally and will be a unique pattern in a mix of grays and blacks. 
 Our Tshirts,  and child, are screen printed locally.
-  Updated: 2026-12-11T17:30:23Z
+  Updated: 2026-12-17T00:56:37Z
   Vendor: nashᵀᴺ
   Product Type: Shirts
   Availability: Available
@@ -861,7 +837,7 @@ Our Tshirts,  and child, are screen printed locally.
     Availability: Not Available
     Price: $20.00 USD
 - [Cartoon Nashville Toddler Tee](https://nash.tn/products/cartoon-nashville-toddler-tee): Welcome to NASHᵀᴺVILLE! Super Batty is out spreading peace across the Nashville skyline. We originally created this baseball tee as an  T-shirt out of nostalgia for our childhood tees, but we quickly realized we also needed to make it in a toddler size so you and your mini can match. Our black and white Nashville baseball T-shirt ticks all the boxes: black and white, comfy, fun Nashville design. Body Length Sizing 2T 3T 4T 5T Body Width - 1" Below A.H. 11 3/4 12 3/4 13 3/4 14 3/4 Body Length From HPS 16 17 18 19 52% combed & ring-spun cotton, 48% polyester
-  Updated: 2026-12-12T17:10:36Z
+  Updated: 2026-12-19T20:38:02Z
   Vendor: nashᵀᴺ
   Product Type: Shirts
   Availability: Available
@@ -879,7 +855,7 @@ Our Tshirts,  and child, are screen printed locally.
     Availability: Available
     Price: $24.00 USD
 - [Black Sleep Mask](https://nash.tn/products/black-sleep-mask): Our silky smooth black Nashville sleep mask is perfect for the days you need to catch a few more Zzzz's. Just say nashhhᵀᴺ Details: Approx. Size: 8"w x 3"h Padded polyester satin Two elastic straps for a secure, comfortable fit White nashhhᵀᴺ imprint
-  Updated: 2026-12-12T16:26:16Z
+  Updated: 2026-12-20T18:22:35Z
   Vendor: nashᵀᴺ
   Product Type: Sleep Mask
   Availability: Available
@@ -887,7 +863,7 @@ Our Tshirts,  and child, are screen printed locally.
   Price: $10.00 USD
 - [nashville looks good on you Toddler Tee  - Nashville kids](https://nash.tn/products/nashville-looks-good-on-you-tn-toddler-tee): Our original nashville looks good youᵀᴺ design is now available as a toddler tee in two color options: black with white nashville looks good youᵀᴺ, white with black nashville looks good youᵀᴺ 
 Maker notes: Our Nashville T shirts,  and child, are screen printed locally.
-  Updated: 2026-12-05T17:31:06Z
+  Updated: 2026-12-17T00:56:40Z
   Vendor: nashᵀᴺ
   Product Type: Shirts
   Availability: Available
@@ -930,7 +906,7 @@ Maker notes: Our Nashville T shirts,  and child, are screen printed locally.
     Price: $20.00 USD
 - [nashville looks good on you Youth Tee  - Nashville kids](https://nash.tn/products/nashville-looks-good-on-you-tn-youth-tee): Our original nashville looks good youᵀᴺ design is now available as a big kid/ Youth tee in two color options: black with white nashville looks good youᵀᴺ and tie dye with black nashville looks good youᵀᴺ 
 Maker notes: Our Nashville Shirts,  and kids, tied, dyed and screen printed locally.
-  Updated: 2026-12-13T21:45:48Z
+  Updated: 2026-12-17T00:56:41Z
   Vendor: nashᵀᴺ
   Product Type: Shirts
   Availability: Available
@@ -982,7 +958,7 @@ Maker notes: Our Nashville Shirts,  and kids, tied, dyed and screen printed loca
     Price: $24.00 USD
 - [Heart TN BlackToddler Tee  - Nashville kids](https://nash.tn/products/heart-tn-toddler-tee): Our Heart TN toddler tee is available in black with white heart TN on the upper left chest. 
 Maker notes: Our Nashville T shirts,  and child, are screen printed locally.
-  Updated: 2026-11-21T18:50:16Z
+  Updated: 2026-12-20T17:57:36Z
   Vendor: nashᵀᴺ
   Product Type: Shirts
   Availability: Available
@@ -1000,27 +976,27 @@ Maker notes: Our Nashville T shirts,  and child, are screen printed locally.
     Image: https://cdn.shopify.com/s/files/1/3009/2566/files/kids-tees-heartTN.jpg?v=1746423025
     Price: $20.00 USD
 - [Nashville Baby Bib](https://nash.tn/products/jersey-baby-bib): When you're not sure of baby's onesie size, a bib is sure to fit. Our Tennessee baby bib is soft, white jersey material with contrast black trim and screen printed in black with our beloved SuperBatty design. Maker note: Our bibs are screen printed locally. One size with Reinforced hook and loop closure 5.5 oz., 100% combed ring spun cotton jersey Contrast color self-binding Specs One Size Body Length 8 Chest Width (Laid Flat) 9 How to Wash: Cold water with a mild detergent, no bleach Tumble dry low, or hang-dry for longest life Cool iron if necessary. Do not iron decoration
-  Updated: 2026-07-28T08:20:12Z
+  Updated: 2026-12-17T00:56:42Z
   Vendor: nashᵀᴺ
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/3009/2566/files/kids-bib-cartoon.jpg?v=1746423019
   Price: $12.00 USD
 - [2023 Tomato Soup Art Prints](https://nash.tn/products/tomato-prints): Celebrating Nashville's historic 20th anniversary of the Tomato Art Fest in East Nashville on August 11-12, 2023, we've turned our custom art sketch used to create our giant soup cans into pretty cool 5x7 art prints. - tri-star tomato makes her debut- original hand-drawn artwork, reproduced in a limited run of 40 Your purchase has meaning! The proceeds from these prints will go straight to the Nashville Food Project. A morsel from the Nashville Food Project website: Bringing people together to grow, cook and share nourishing food, with the goals of cultivating community and alleviating hunger in our city. Nutritious food is a basic human right, yet 1 in 7 Nashvillians do not have access to the food they want and need. The Nashville Food Project is a community food project that brings people together to grow, cook and share nourishing food. Our work connects people to nutritious food and to each other through vibrant urban agriculture projects, made-from-scratch meals cooked in our kitchens, and food shared with local poverty-disrupting partners.
-  Updated: 2026-07-19T02:46:20Z
+  Updated: 2026-12-17T00:56:42Z
   Vendor: nashᵀᴺ
   Product Type: Poster
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/3009/2566/files/nashTN-tomato-fest-prints-5x7-72b.jpg?v=1746423017
   Price: $12.00 USD
 - [tattoo validation](https://nash.tn/products/tattoo): tattoos provided by nashᵀᴺ - This purchase is your proof of purchase and permission to have our protected works tattooed by an  tattoo artist. - This order # also serves as a  for a nashᵀᴺ  after the event. We will follow up a week later to those interested in receiving an  to your wallet.
-  Updated: 2026-09-13T15:59:56Z
+  Updated: 2026-12-17T00:56:43Z
   Vendor: nashᵀᴺ
   Product Type: 
   Availability: Available
   Price: $0.00 USD
 - [Nashville Batman Building Short Sleeve Tee](https://nash.tn/products/cartoon-nashville--tee): Welcome to NASHᵀᴺVILLE! Here's a new iteration for our beloved SuperBatty cartoon character. A comfy white short sleeve tee with SuperBatty, your new favorite cartoon pal, design on the front.
-  Updated: 2026-12-03T21:01:50Z
+  Updated: 2026-12-17T00:56:43Z
   Vendor: nashᵀᴺ
   Product Type: Shirts
   Availability: Available
@@ -1044,7 +1020,7 @@ Maker notes: Our Nashville T shirts,  and child, are screen printed locally.
     Availability: Not Available
     Price: $35.00 USD
 - [Nashville Socks - nashᵀᴺ](https://nash.tn/products/kids-nashville-tn-socks): Show your Nashville pride with our locally designed socks! Five designs to choose from in cool black and white design combinations. bones/ 615, Heart TN, 615 Dice, or the classic nashᵀᴺ stripe detail that's sure to make a statement. Ready, set, show off your hometown spirit! Size 6mo- 12mo, Size 4-5 = Age 3-6, Size 6-8 = Age 9-12
-  Updated: 2026-12-12T17:28:36Z
+  Updated: 2026-12-19T18:42:46Z
   Vendor: nashᵀᴺ
   Product Type: Socks
   Availability: Available
@@ -1086,7 +1062,7 @@ Maker notes: Our Nashville T shirts,  and child, are screen printed locally.
     Image: https://cdn.shopify.com/s/files/1/3009/2566/files/kids-socks-nashTN-checkeredHeart-3-6.jpg?v=1746423002
     Price: $10.00 USD
 - [Reverse-Dyed Sweatpants - nashᵀᴺ](https://nash.tn/products/reverse-dyed-sweatpants): These SUPER SOFT nashville sweatpant joggers are the perfect companion to our reverse-dyed crew neck or reverse-dyed hoodies. They're super soft, comfortable, and the perfect nashville sweat suit #nashdrip !
-  Updated: 2026-11-28T18:22:06Z
+  Updated: 2026-12-17T00:56:44Z
   Vendor: nashᵀᴺ
   Product Type: pants
   Availability: Available
@@ -1146,7 +1122,7 @@ It's bold. It's minimal. It's completely Nashville!
 Just like our 615 Dice Murals & black or white T-shirts & sweatshirts, embrace your Nashville pride with a modern dice t-shirt repping your 615.
 
 #615ordie
-  Updated: 2026-11-26T01:40:14Z
+  Updated: 2026-12-19T20:36:51Z
   Vendor: nashᵀᴺ
   Product Type: Fuzzy Dice
   Availability: Available
@@ -1155,7 +1131,7 @@ Just like our 615 Dice Murals & black or white T-shirts & sweatshirts, embrace y
 - [nash TN Youth Crew Sweatshirt - Nashville kids](https://nash.tn/products/nash-tn-youth-crew-reverse-dye): Our classic black and white nashville sweatshirt is now available in big kid/ youth sizes in two color options: white nashᵀᴺ  logo on a black or reverse dye.
 
 Maker notes: Our Nashville Tshirts,  and child, are screen printed locally.
-  Updated: 2026-11-30T03:01:31Z
+  Updated: 2026-12-19T20:38:02Z
   Vendor: nashᵀᴺ
   Product Type: Shirts
   Availability: Available
@@ -1187,7 +1163,7 @@ Maker notes: Our Nashville Tshirts,  and child, are screen printed locally.
 - [nash TN Toddler Crew Sweatshirt - Nashville kids](https://nash.tn/products/toddler-crew-sweatshirt-nash-tn): Our classic black and white nashville sweatshirt is now available in toddler sizes in two color options: white nashᵀᴺ  logo on a black or reverse dye.
 
 Maker notes: Our Nashville Tshirts,  and child, are screen printed locally.
-  Updated: 2026-12-11T20:47:06Z
+  Updated: 2026-12-17T21:07:42Z
   Vendor: nashᵀᴺ
   Product Type: Shirts
   Availability: Available
@@ -1229,7 +1205,7 @@ Maker notes: Our Nashville Tshirts,  and child, are screen printed locally.
     Availability: Not Available
     Price: $348.00 USD
 - [nashville kids hat](https://nash.tn/products/nashville-kids-hat): Check out these perfect Nashville kids hats. Minimalism looks good on kids, too.
-  Updated: 2026-12-13T21:45:47Z
+  Updated: 2026-12-19T17:31:06Z
   Vendor: nashᵀᴺ
   Product Type: Hat
   Availability: Available
@@ -1255,14 +1231,14 @@ Maker notes: Our Nashville Tshirts,  and child, are screen printed locally.
     Image: https://cdn.shopify.com/s/files/1/3009/2566/files/nashville-kids-hats-nlgoy2.jpg?v=1746422987
     Price: $25.00 USD
 - [Black and Gray nash TN Mug](https://nash.tn/products/black-and-gray-nash-tn-mug): Durable stone ceramic coffee mug. Laser engraved nashᵀᴺ logo on smooth black ceramic top. The bottom is a great stoneware texture for those morning sips. Our nashville coffee mugs are the best quality but focused on style.
-  Updated: 2026-12-11T17:30:26Z
+  Updated: 2026-12-19T17:51:36Z
   Vendor: nashᵀᴺ
   Product Type: Drinks
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/3009/2566/files/gray-2tone-nashville-mug-700.jpg?v=1746422984
   Price: $18.00 USD
 - [nashᵀᴺ x werthan  company collaboration - unique & rare nashville posters & NFTs](https://nash.tn/products/nashᵀᴺ-x-werthan-collab-unique-rare-nashville-posters-nfts): TO PLACE AN ORDER CLICK HERE ›  Collection launching soon. THE WERTHAN STORY For over 100 years, Werthan uniquely created and preserved American history fromits factory on 8th Avenue North in Nashville, Tennessee. Beginning in the late1800s, Werthan Bag Corporation converted raw cotton into vibrant dry goods bags,featuring exquisite  images for small factories across the United States.Treasured for the content of the art, the logos, valued for their contents, and thebags were often given new life as clothing, drapes, stuffed toys, and other homegoods. These bags were found everywhere and were frequently repurposed bycustomers. In 1999, William E. Kantz Jr. discovered well-preserved printer proofs in the WerthanBag basement, which contained original works of art. (The old factory building isnow recognized as the Werthan Lofts.) This art, known as the Werthan ArtCollection, offers a unique perspective within the timeline of American history. TheWerthan Art Collection is currently undergoing conversion from physical to digital,enabling the production of tangible products such as limited-edition prints, openedition prints, t-shirts, hats, wall clocks as merchandise and more. Additionally,there are intangible items such as non-fungible tokens (NFTs), certificates ofauthenticity and titles on the blockchain, avatars, printable 3D objects, andaugmented reality & virtual reality applications. COLLABORATION Werthan  Company has partnered with nashᵀᴺ, combining original WerthanArt found on the printer proofs with nashᵀᴺ's logos, style and branding, resulting inan innovative blend of historical art and modern custom design. This exclusivecollection is available in both unlimited and limited-edition merchandise, eachaccompanied by certificates of authenticity and certificates of title. Poster Prints: The collaboration in poster prints showcases an innovative blend oftraditional art and contemporary branding. Werthan  Company and nashᵀᴺare excited to introduce this unique merchandise to the global market, marking aworldwide venture of creativity and innovation.
-  Updated: 2026-11-09T20:58:56Z
+  Updated: 2026-12-17T00:56:48Z
   Vendor: nashᵀᴺ
   Product Type: Poster
   Availability: Available
@@ -1460,14 +1436,14 @@ Maker notes: Our Nashville Tshirts,  and child, are screen printed locally.
     Image: https://cdn.shopify.com/s/files/1/3009/2566/files/NASH-POSTER---BLACK-FRAME---2000px---11137.jpg?v=1746422976
     Price: $79.00 USD
 - [Nashville Tomato Soup Lapel Pin](https://nash.tn/products/nashville-tomato-soup-lapel-pin)
-  Updated: 2026-12-05T20:56:56Z
+  Updated: 2026-12-17T00:56:48Z
   Vendor: nashᵀᴺ
   Product Type: Pins
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/3009/2566/files/nashville-tomato-soup-lapel-pin.jpg?v=1759785272
   Price: $10.00 USD
 - [nashville Shoe Charms](https://nash.tn/products/nashᵀᴺ-shoe-charms): Later gator! Catch ya soon, you charming Music City reptile. Personalize your kicks with any croc you fancy! These fly Nashville shoe charms are totally "charm status". Prince charm-type. See you later alligator .. after while, you charming nashville croc. Customize your shoes with whatever croc you want! These dope nashville shoe charms are definitely "charm type".
-  Updated: 2026-12-11T17:31:38Z
+  Updated: 2026-12-17T00:56:49Z
   Vendor: nashᵀᴺ
   Product Type: shoe charms
   Availability: Available
@@ -1497,13 +1473,13 @@ Maker notes: Our Nashville Tshirts,  and child, are screen printed locally.
     Image: https://cdn.shopify.com/s/files/1/3009/2566/files/croc-charm-nashTN-700.jpg?v=1746422972
     Price: $8.00 USD
 - [Nashville Baby Bib](https://nash.tn/products/copy-of-cartoon-nashville-baby-bib): When you're not sure of baby's onesie size, a bib is sure to fit. Our Tennessee baby bib is soft, white jersey material with contrast black trim and screen printed in black with our beloved heart design. Maker note: Our bibs are screen printed locally. One size with Reinforced hook and loop closure 5.5 oz., 100% combed ring spun cotton jersey Contrast color self-binding Specs One Size Body Length 8 Chest Width (Laid Flat) 9 How to Wash: Cold water with a mild detergent, no bleach Tumble dry low, or hang-dry for longest life Cool iron if necessary. Do not iron decoration
-  Updated: 2026-11-08T17:59:05Z
+  Updated: 2026-12-17T00:56:50Z
   Vendor: nashᵀᴺ
   Product Type: 
   Availability: Available
   Price: $12.00 USD
 - [TriStar Skull Pocket Tee](https://nash.tn/products/tristar-skull-tshirt): When simplicity meets style, our TriStar Skull Pocket Tee is the perfect choice. Crafted for comfort and durability, this heavyweight cotton tee is a testament to quality and craftsmanship. The classic black short sleeve design is complemented by a front left pocket, featuring a distinctive silkscreened TriStar Skull in white ink. Specifications: Material: 6.1 oz., 100% ring-spun USA cotton Fit: Preshrunk, soft-washed, garment-dyed fabric for ultimate comfort Sustainability: Made with sustainably and fairly grown USA cotton and sewn with USA cotton thread Durability: Twill taped shoulder-to-shoulder, set-in sleeves, and double-needle stitched sleeves and bottom hem ensure long-lasting wear Design: Left-chest pocket with silkscreened TriStar Skull in white ink Maker Notes: Each of our Nashville T-shirts is screen printed by hand, locally. Experience the blend of simplicity and quality with our TriStar Skull Pocket Tee, designed for those who appreciate the finer things in life. SIZING Body Length Sizing S M L XL 2XL 3XL 27 28.5 30 31.5 32.75 33 How to Wash: We recommend washing in cold water with a mild detergent. Tumble dry low, or hang-dry for longest life. Cool iron inside-out if necessary. Do not iron decoration.
-  Updated: 2026-12-13T21:45:49Z
+  Updated: 2026-12-17T00:56:51Z
   Vendor: nashᵀᴺ
   Product Type: Shirts
   Availability: Available
@@ -1527,7 +1503,7 @@ Maker notes: Our Nashville Tshirts,  and child, are screen printed locally.
     Availability: Not Available
     Price: $35.00 USD
 - [Nashville Graffiti Puff Tee](https://nash.tn/products/nashvillle-graffiti-puff-tee): Introducing the Nashville Graffiti Puff Tee, a must-have for fans, modeled by Nashville soccer winger Jacob Shaffelburg. This super comfy black short-sleeve tee features prominent TN & graffiti-style nashvilleᵀᴺ in puff ink on the back. The photo on the back of the shirt was taken only a few months after we painted our first Nashville Looks Good On You mural. Locally sourced and screen printed by Nashville artisans, this tee perfectly blends style, comfort, and local pride. Celebrate Music City with the Nashville Graffiti Puff Tee. Body Length S26 3/5 M28 L29 2/5 XL30 3/4 2X31 3/5 3X32 1/2 Chest Width (Laid Flat) S 18 1/4 M20 1/4 L 22 XL 24 2X 26 3X 27 3/4 Description: Garment dyed for that lived in feel and almost no shrinkage at home. Soft ring-spun cotton fabric with 100% cotton threads Relaxed fit How to Wash: We recommend washing in cold water with a mild detergent Use non-chlorine bleach only when necessary To keep your puff puffing, hang-dry for longest life Tumble dry low heat if you're short on time Do not iron decoration
-  Updated: 2026-12-13T21:36:51Z
+  Updated: 2026-12-17T00:56:51Z
   Vendor: nashᵀᴺ
   Product Type: Shirts
   Availability: Available
@@ -1551,7 +1527,7 @@ Maker notes: Our Nashville Tshirts,  and child, are screen printed locally.
     Availability: Not Available
     Price: $40.00 USD
 - [Premium Nashville Puff Hoodie](https://nash.tn/products/premium-nashville-puff-hoodie): Step up your streetwear game with our signature Nashville Looks Good on Youᵀᴺ Hoodie. Back with a bang, this heavyweight pullover is modeled by Nashville soccer's own Jacob Shaffelburg, bringing that hometown pride front and center. Street-Ready Design: Front: Features a bold "TN" target design on the left chest in standout white puff ink. Back: Rocks "Nashville looks good on youᵀᴺ" in a mix of fonts, also in white puff ink, symbolizing the diverse voices and unity of our city. This hoodie isn’t just about looks—it’s our heaviest, toughest piece yet. Perfect for layering or making a statement on its own, it keeps you warm and always on-trend. Why You'll Love It: Top-Tier Quality: Crafted from heavyweight fabric for unmatched durability and comfort. Unique Style: Bold, tactile designs that shout Nashville pride. Community Vibes: Represents the trust and teamwork that make Nashville special. Get ready to turn heads and rep your city with the Nashville Looks Good on Youᵀᴺ Hoodie—where streetwear meets hometown pride. XS S M L XL 2XL 3XL Body Length 27 28 29 30 31 32 33 Chest Width (Laid Flat) 22 23 24 25 26 27 1/2 29 Sleeve Length (From Center Back) 35 1/4 36 1/4 37 1/4 38 1/4 39 1/4 40 1/4 41 1/2 70/30 ring spun cotton/polyester fleece Double fleece lined hood 100% cotton shoestring drawcord with antique silver eyelets and cord tips Double ribbing side panels for stretch Reverse coverstitch sewing on all seams for durability and a premium finish How to Wash: We recommend washing in cold water with a mild detergent Use non-chlorine bleach only when necessary To keep your puff puffing, hang-dry for longest life Tumble dry low heat if you're short on time Do not iron decoration
-  Updated: 2026-12-02T16:23:28Z
+  Updated: 2026-12-19T19:12:26Z
   Vendor: nashᵀᴺ
   Product Type: Shirts
   Availability: Available
@@ -1566,7 +1542,7 @@ Maker notes: Our Nashville Tshirts,  and child, are screen printed locally.
     Availability: Not Available
     Price: $118.00 USD
   - [XL](https://nash.tn/products/premium-nashville-puff-hoodie?variant=42266459930729)
-    Availability: Available
+    Availability: Not Available
     Price: $118.00 USD
   - [2X](https://nash.tn/products/premium-nashville-puff-hoodie?variant=42266459963497)
     Availability: Available
@@ -1575,21 +1551,21 @@ Maker notes: Our Nashville Tshirts,  and child, are screen printed locally.
     Availability: Not Available
     Price: $118.00 USD
 - [Spray Painted Tote Bag](https://nash.tn/products/spray-painted-tote): Spray Painted Tote Bag. All designs will differ.
-  Updated: 2026-10-24T17:07:06Z
+  Updated: 2026-12-17T00:56:52Z
   Vendor: nashᵀᴺ
   Product Type: Tote Bags
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/3009/2566/files/graffiti-tote-bag-1.jpg?v=1761423830
   Price: $25.00 USD
 - [Nashville Foam Trucker Hat: Featuring the Logo: nashᵀᴺ](https://nash.tn/products/615-dice-foam-trucker): This classic snapback foam trucker hat features the logo- nashᵀᴺ and is great for sporting events or just hanging out around town. View our complete selection of Nashville Hats.
-  Updated: 2026-12-01T18:10:40Z
+  Updated: 2026-12-17T00:56:52Z
   Vendor: nashᵀᴺ
   Product Type: Hat
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/3009/2566/files/615-trucker-hat-foam-dice-front-black.jpg?v=1746422946
   Price: $35.00 USD
 - [Nashville Hat: White Baseball Cap: Logo: Nashville Looks Good On You](https://nash.tn/products/nlgoy-foam-nashville-hat-nashville-looks-good-on-you): Show your city pride by wearing our Nashville Looks Good On You Hat.  This white baseball cap is white and made of quality materials so it will last a long time. View our complete selection of Nashville Hats.
-  Updated: 2026-12-05T18:49:56Z
+  Updated: 2026-12-18T20:32:05Z
   Vendor: nashᵀᴺ
   Product Type: Hat
   Availability: Available
@@ -1603,28 +1579,28 @@ Maker notes: Our Nashville Tshirts,  and child, are screen printed locally.
     Image: https://cdn.shopify.com/s/files/1/3009/2566/files/IMG_2152.jpg?v=1746422937
     Price: $35.00 USD
 - [Nashville 6ONE5 bones hat:](https://nash.tn/products/6one5-615-bones-hat): Show your city pride by wearing our 615 area code hat from our nash store.  This baseball cap is made of quality corduroy and has such a great fit. View our complete selection of Nashville Hats.
-  Updated: 2026-12-05T17:41:59Z
+  Updated: 2026-12-17T00:56:53Z
   Vendor: nashᵀᴺ
   Product Type: Hat
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/3009/2566/files/6one5-2-tone-corduroy-hat-615-front.jpg?v=1746422935
   Price: $35.00 USD
 - [Nashville Hat: White Baseball Cap: Logo: Nashville Looks Good On You](https://nash.tn/products/2-tone-nashᵀᴺ-hat): Show your city pride by wearing our Nashville Looks Good On You Hat.  This white baseball cap is white and made of quality materials so it will last a long time. View our complete selection of Nashville Hats.
-  Updated: 2026-12-13T21:45:53Z
+  Updated: 2026-12-20T19:51:11Z
   Vendor: nashᵀᴺ
   Product Type: Hat
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/3009/2566/files/2-tone-nash-hat-5-panel.jpg?v=1759376796
   Price: $35.00 USD
 - [Black Corduroy Heart TN Baseball Cap](https://nash.tn/products/black-corduroy-heart-tn-baseball-cap): Heart ♡ TN Nashville Hat: Elevate Your Style with Iconic Tennessee Flair Introducing the Nashville Hat, where high fashion meets heartfelt Tennessee pride. Crafted from top-quality, wide-wale corduroy, this hat exudes sophistication and timeless style. The luxurious texture of the corduroy, combined with its soft, plush feel, ensures a comfortable yet chic addition to your wardrobe. This statement piece comes in a classic, versatile black that complements any outfit, making it a must-have accessory for every fashion-forward individual. The standout feature of the Nashville Hat is its exquisite puff-embroidered heart, emblazoned with "TN," a subtle yet striking tribute to the Volunteer State. Whether you're exploring the vibrant streets of Nashville, attending a trendy rooftop event, or simply elevating your everyday look, the Nashville Hat is designed to impress. It's more than just a hat; it's a symbol of your love for Tennessee, expressed through superior craftsmanship and elegant design. Key Features: Premium Wide Wale Corduroy: Experience unparalleled quality and a rich, tactile feel with every wear. Sleek Black Hue: A timeless color that pairs effortlessly with any ensemble, ensuring you always look your best. Puff-Embroidered Heart with "TN": A fashionable and heartfelt homage to Tennessee, adding a unique and personal touch. Comfort and Style: Designed for both aesthetics and wearability, offering a perfect fit and ultimate comfort. Embrace the essence of Tennessee with the Nashville Hat—a perfect blend of elegance, comfort, and state pride. Make a bold fashion statement and showcase your love for Tennessee in the most stylish way possible. Elevate your accessory game and order your Nashville Hat today.
-  Updated: 2026-12-03T21:01:53Z
+  Updated: 2026-12-17T00:56:54Z
   Vendor: nashᵀᴺ
   Product Type: Hat
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/3009/2566/files/TN-corduroy-heart-hat-black-front.jpg?v=1746422932
   Price: $35.00 USD
 - [6ONE5 Bones Hat](https://nash.tn/products/2-tone-6one5-bones-hat)
-  Updated: 2026-12-13T20:43:36Z
+  Updated: 2026-12-17T00:56:55Z
   Vendor: nashᵀᴺ
   Product Type: Hat
   Availability: Available
@@ -1638,7 +1614,7 @@ Maker notes: Our Nashville Tshirts,  and child, are screen printed locally.
     Image: https://cdn.shopify.com/s/files/1/3009/2566/files/6one5-FRONTb.jpg?v=1775926674
     Price: $35.00 USD
 - [Original Nashville Art Prints](https://nash.tn/products/art-prints): Find your Nashville. Take it home. A skyline you recognize. A guitar that feels like Music City. A playful print that makes you look twice. Browse our Art Prints here, then visit the nash store inside the Nashville Farmers' Market to choose your favorite in person. Make art part of your market visit Choosing art is personal. Come compare designs, see the prints up close, and find the one that feels right for your space or for someone who loves Nashville. From Nashville Pennant and Skyline Sketch to Linear Guitar, Nashville Soup Cans, and Butterfly Collage, there is more than one way to find your favorite. Choose your design and size in-store The collection includes 5×7 and 9×12 print options, with sizes varying by design. Visit us to see the current in-store selection and compare sizes before choosing. A little Nashville for your everyday Our nash store is right inside the Nashville Farmers' Market. Whether Nashville is home or a place you are visiting, make a stop at the store part of your day and choose a print to remember it by. Visit the nash store Find us inside the Nashville Farmers' Market900 Rosa L. Parks BlvdNashville, TN 37208, USA Open daily, 10 AM–4 PM Get directions
-  Updated: 2026-12-13T18:46:16Z
+  Updated: 2026-12-20T17:05:05Z
   Vendor: nashᵀᴺ
   Product Type: Poster
   Availability: Available
@@ -1748,7 +1724,7 @@ Maker notes: Our Nashville Tshirts,  and child, are screen printed locally.
     Image: https://cdn.shopify.com/s/files/1/3009/2566/files/nashville-text-bubble.jpg?v=1746422927
     Price: $19.00 USD
   - [Passion Flower / 5X7](https://nash.tn/products/art-prints?variant=42251375378537)
-    Availability: Available
+    Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/3009/2566/files/passion-flower.jpg?v=1746422926
     Price: $12.00 USD
   - [Passion Flower / 9x12](https://nash.tn/products/art-prints?variant=42251375411305)
@@ -1812,7 +1788,7 @@ Maker notes: Our Nashville Tshirts,  and child, are screen printed locally.
     Image: https://cdn.shopify.com/s/files/1/3009/2566/files/catman-kitty-push.jpg?v=1792690598
     Price: $19.00 USD
 - [615 Dice - Long Sleeve Tee](https://nash.tn/products/615-dice-black-long-sleeve-t): 615 or DIE ™ When you take your area code seriously, you wear your pride on your sleeve. 5 oz. 100% preshrunk cotton Standard, Unisex fit Taped shoulder to shoulder Double-needle sleeve and bottom hem How to Wash: We recommend washing garment inside out with like colors Cold water with a mild detergent Tumble dry low, or hang-dry for longest life Cool iron inside-out if necessary. Do not iron decoration XS S M L XL 2XL Body Length 27 28 29 30 31 32 33 Chest Width (Laid Flat) 16 18 20 22 24 26 28
-  Updated: 2026-12-12T16:20:26Z
+  Updated: 2026-12-17T00:56:55Z
   Vendor: nashᵀᴺ
   Product Type: Shirts
   Availability: Available
@@ -1836,7 +1812,7 @@ Maker notes: Our Nashville Tshirts,  and child, are screen printed locally.
     Availability: Available
     Price: $48.00 USD
 - [Nash Sweatshirt - nashᵀᴺ](https://nash.tn/products/nash-tn-black-crew-sweatshirt): This black Nashville sweatshirt is from our OG, classic nashᵀᴺ black and white collection. Our crewneck sweatshirt is perfect for your everyday activities; from lounging around feeling comfy-cozy, to tackling your to-do list, the super soft cotton makes this sweatshirt a consistent customer 5-star favorite that gets better (and softer) with each wash. DESCRIPTION drop-shoulder for comfortable fit 8.2 oz., 50/37.5/12.5 polyester/cotton/rayon tri-blend sponge fleece Relaxed fit Unisex sizing (normal sizing) How to Wash: We recommend washing garment inside out with like colors Cold water with a mild detergent Tumble dry low, or hang-dry for longest life Cool iron if necessary. Do not iron decoration SIZING XS S M L XL 2XL 31-34 34-37 38-41 42-45 46-49 50-53
-  Updated: 2026-12-13T20:13:56Z
+  Updated: 2026-12-20T21:09:27Z
   Vendor: nashᵀᴺ
   Product Type: Shirts
   Availability: Available
@@ -1860,14 +1836,14 @@ Maker notes: Our Nashville Tshirts,  and child, are screen printed locally.
     Availability: Available
     Price: $58.00 USD
 - [Tomato Soup Can Storage Container](https://nash.tn/products/tomato-soup-can-storage-container): • 3.75" x 6"
-  Updated: 2026-07-28T08:20:14Z
+  Updated: 2026-12-17T00:56:57Z
   Vendor: nashᵀᴺ
   Product Type: Poster
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/3009/2566/files/nashville-tomato-soup-can.jpg?v=1746422907
   Price: $20.00 USD
 - [Reverse-Dyed Sweatpants - nashᵀᴺ](https://nash.tn/products/nashᵀᴺ-fleece-shorts): These SUPER SOFT nashville sweatpant joggers are the perfect companion to our reverse-dyed crew neck or reverse-dyed hoodies. They're super soft, comfortable, and the perfect nashville sweat suit #nashdrip !
-  Updated: 2026-12-13T21:45:51Z
+  Updated: 2026-12-17T00:56:57Z
   Vendor: nashᵀᴺ
   Product Type: pants
   Availability: Available
@@ -1921,13 +1897,13 @@ Maker notes: Our Nashville Tshirts,  and child, are screen printed locally.
     Image: https://cdn.shopify.com/s/files/1/3009/2566/files/nashTN-black-nashville-shorts-sm.jpg?v=1746422903
     Price: $48.00 USD
 - [Postcard Postage Stamp](https://nash.tn/products/postcard-postage-stamp)
-  Updated: 2026-07-28T08:20:14Z
+  Updated: 2026-12-17T00:56:57Z
   Vendor: nashᵀᴺ
   Product Type: 
   Availability: Available
   Price: $0.56 USD
 - [Friendersonville Sticker](https://nash.tn/products/friendersonville-stickers): Be the trendiest friend on the block with these cool vinyl stickers of Hendersonville - or should we say Friendersonville? Stick them on your laptop, phone, or anywhere else to show off your unique style. A must-have for any sticker and pun lover in HVILLE! Friendersonville stickers are the perfect way to show you are a friend and welcome community! ,,︶ Friendersonville stickers are the perfect way to show you are a friend and welcome community! The “hville“ sticker (made with permission by nashᵀᴺ, creator of the nashville looks good on you murals) is the perfect way to show nashville love but specifically, Hendersonville!
-  Updated: 2026-07-19T02:46:52Z
+  Updated: 2026-12-17T00:56:58Z
   Vendor: nashᵀᴺ
   Product Type: 
   Availability: Available
@@ -1949,7 +1925,7 @@ Maker notes: Our Nashville Tshirts,  and child, are screen printed locally.
     Image: https://cdn.shopify.com/s/files/1/3009/2566/files/nas-HVILLE-looksgoodonyou-sticker.jpg?v=1746422901
     Price: $4.00 USD
 - [Friendersonville Shirts](https://nash.tn/products/friendersonville-shirts): Long-Sleeve Friendersonville T-Shirt shirt is the perfect way to show you are a friend. ✓ 100% ring spun cotton ✓ Soft-washed, garment-dyed fabric ,,︶
-  Updated: 2026-11-26T01:40:16Z
+  Updated: 2026-12-17T00:56:58Z
   Vendor: nashᵀᴺ
   Product Type: Clothing
   Availability: Available
@@ -1973,7 +1949,7 @@ Maker notes: Our Nashville Tshirts,  and child, are screen printed locally.
     Availability: Available
     Price: $48.00 USD
 - [SuperBatty Stickers - nashᵀᴺ](https://nash.tn/products/superbatty-stickers): These high-quality vinyl stickers bring a fun twist to Nashville! Each one features a playful cartoon version of a Nashville icon, off on exciting adventures around town. Whether it's exploring local landmarks or diving into new adventures, these stickers capture all the fun and spirit of Nashville in a way that’s perfect for anyone who loves a little whimsy!
-  Updated: 2026-07-19T02:46:53Z
+  Updated: 2026-12-17T00:56:58Z
   Vendor: nashᵀᴺ
   Product Type: Stickers
   Availability: Available
@@ -1999,7 +1975,7 @@ Maker notes: Our Nashville Tshirts,  and child, are screen printed locally.
     Image: https://cdn.shopify.com/s/files/1/3009/2566/files/summerbatty-sticker.jpg?v=1746422897
     Price: $4.00 USD
 - [NASHVILLE KID - LONG SLEEVE TEE](https://nash.tn/products/nashville-kid-long-sleeve-tee)
-  Updated: 2026-11-25T00:40:59Z
+  Updated: 2026-12-17T00:56:59Z
   Vendor: nashᵀᴺ
   Product Type: Shirts
   Availability: Available
@@ -2023,7 +1999,7 @@ Maker notes: Our Nashville Tshirts,  and child, are screen printed locally.
     Availability: Not Available
     Price: $68.00 USD
 - [Friendersonville Kids Shirt](https://nash.tn/products/friendersonville-kids-shirt): Hendersonville has a new friend! The Friendersonville Kids T-Shirts & Onesies are the cutest! Plus, the puff ink make them extra fun & playful. ,,︶ Locally sourced and screen printed by Nashville artisans, this tee perfectly blends style, comfort, and local pride. How to Wash: We recommend washing in cold water with a mild detergent Use non-chlorine bleach only when necessary To keep your puff puffing, hang-dry for longest life Tumble dry low heat if you're short on time Do not iron decoration
-  Updated: 2026-12-11T20:47:07Z
+  Updated: 2026-12-17T00:56:59Z
   Vendor: nashᵀᴺ
   Product Type: Shirts
   Availability: Available
@@ -2053,7 +2029,7 @@ Maker notes: Our Nashville Tshirts,  and child, are screen printed locally.
     Image: https://cdn.shopify.com/s/files/1/3009/2566/files/friendersonville-kids-tee.jpg?v=1746422895
     Price: $24.00 USD
 - [⚅⚀⚄ 615 Dice Nashville Beanie](https://nash.tn/products/615-dice-beanie): nashville beanie in black & white with 615 dice puff embroidery makes these stocking caps great winter hats.
-  Updated: 2026-12-12T19:29:35Z
+  Updated: 2026-12-20T16:35:56Z
   Vendor: nashᵀᴺ
   Product Type: Hat
   Availability: Available
@@ -2067,21 +2043,21 @@ Maker notes: Our Nashville Tshirts,  and child, are screen printed locally.
     Image: https://cdn.shopify.com/s/files/1/3009/2566/files/615-dice-black-beanie-72.jpg?v=1746422893
     Price: $35.00 USD
 - [Knit Pom Beanie - Nashville Stocking Cap](https://nash.tn/products/knit-pom-beanie): Stay warm and stylish with this vintage-inspired knitted Pom beanie, perfect for capturing the essence of Nashville. Designed with a soft, textured knit and an oversized pompom, this beanie blends modern comfort with classic Southern charm. Whether you're enjoying the holiday season in Music City or exploring Nashville's iconic streets, this cozy beanie offers both festive nostalgia and Nashville-inspired style. Ideal for winter outings or Christmas gatherings, it’s a must-have accessory for a touch of warmth and seasonal spirit.
-  Updated: 2026-12-12T21:57:56Z
+  Updated: 2026-12-20T18:47:05Z
   Vendor: nashᵀᴺ
   Product Type: Hat
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/3009/2566/files/nashTN-pom-crochet-beanie_3efa3988-75c4-43ea-bcbf-9e174e0c5ecb.jpg?v=1746422891
   Price: $35.00 USD
 - [Tri-Star Skull Lapel Pin - nashᵀᴺ](https://nash.tn/products/nash-tn-lapel-pin): Show off your Nashville pride with your nashᵀᴺ lapel pin! Perfect for backpacks and jackets, these quality enamel nashville pins are a must-have. Designed and crafted to display your love for Music City. Get yours and represent Nashville with style.
-  Updated: 2026-11-21T19:50:56Z
+  Updated: 2026-12-17T00:57:00Z
   Vendor: nashᵀᴺ
   Product Type: Pins
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/3009/2566/files/nashTN-lapel-pin-72.jpg?v=1746422889
   Price: $10.00 USD
 - [Cartoon Nashville Toddler Crew](https://nash.tn/products/cartoon-nashville-toddler-crew): Welcome to nashᵀᴺville! SuperBatty™ is spreading peace across the Nashville skyline. Printed on a sweatshirt for the first-time ever! Our toddler crewneck ticks all the boxes: comfy gray crew neck, black and white fun, Nashville design. Product Details: 60/40 Cotton/ Poly Fleece Coverstitched ribbed collar, shoulders and armholes, cuffs and bottom band Side seam construction Toddler Unisex Fit 2T: chest flat 13 | front body length 15 | sleeve length 11.75 4T: chest flat 14| front body length 17 | sleeve length 13.75 6T: chest flat 15 | front body length 18 | sleeve length 16 How to Wash: We recommend washing garment inside out with like colors Cold water with a mild detergent Tumble dry low, or hang-dry for longest life Cool iron if necessary. Do not iron decoration
-  Updated: 2026-12-06T21:47:47Z
+  Updated: 2026-12-17T00:57:00Z
   Vendor: nashᵀᴺ
   Product Type: Shirts
   Availability: Available
@@ -2099,7 +2075,7 @@ Maker notes: Our Nashville Tshirts,  and child, are screen printed locally.
     Image: https://cdn.shopify.com/s/files/1/3009/2566/files/super-batty-gray-crew.jpg?v=1746422887
     Price: $38.00 USD
 - [Gray Embroidered Hooded Sweatshirt](https://nash.tn/products/gray-hoodie-embroidered)
-  Updated: 2026-12-13T21:45:52Z
+  Updated: 2026-12-18T20:13:38Z
   Vendor: nashᵀᴺ
   Product Type: Shirts
   Availability: Available
@@ -2129,14 +2105,14 @@ Maker notes: Our Nashville Tshirts,  and child, are screen printed locally.
     Image: https://cdn.shopify.com/s/files/1/3009/2566/files/nashTN-gray-hoodie-flat-700.jpg?v=1746422886
     Price: $68.00 USD
 - [XVI Roman Numeral 16 Knoxville Hat](https://nash.tn/products/kno-xvi-lle-roman-numerals-hat): KNOXVILLE XVI Corduroy Flat-Bill Cap – Tennessee Heritage Edition Stand tall in true Tennessee style with the KNOXVILLE XVI Corduroy Flat-Bill Cap — a bold blend of history, heritage, and hometown pride. This solid orange corduroy ball cap features a crisp white embroidered KNOXVILLE design, creatively using Roman numerals XVI (16) to honor Tennessee as the 16th state and pay tribute to UT’s legendary #16 quarterback. Crafted for fans who live and breathe Knoxville spirit and Vol Nation pride, this cap merges vintage texture with modern streetwear attitude. The flat-bill silhouette and soft corduroy fabric deliver all-day comfort with a timeless edge — perfect for game day, tailgates, or just repping your Tennessee roots in everyday style. Product Highlights: Solid Tennessee orange corduroy with a clean, structured flat bill White embroidered “KNOXVIⱽLE” design featuring Roman numerals XVI (16) Honors Tennessee’s 16th statehood and UT’s iconic #16 quarterback legacy Premium fit, breathable comfort, and vintage-inspired durability Designed for Vols fans, Knoxville locals, and Tennessee trendsetters From the stands to the streets — wear your KNOXVILLE pride and represent the heart of Tennessee with heritage stitched in every detail. This unique concept fuses local pride, sports legacy, and creative design into one powerful visual statement. Perfect for fans of Tennessee football, Knoxville culture, and anyone who appreciates smart, symbolic streetwear. XVI Meaning: Tennessee is the 16th State which is represented with roman numerals XVI which are in the name KNOXVILLE, created by nashᵀᴺ.
-  Updated: 2026-07-19T02:46:55Z
+  Updated: 2026-12-17T00:57:02Z
   Vendor: nashᵀᴺ
   Product Type: Hat
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/3009/2566/files/knoxville1-roman-numberal-XVI-sm.jpg?v=1765408391
   Price: $35.00 USD
 - [hargan denim x nashTN collab shorts](https://nash.tn/products/hargan-denim-x-nashᵀᴺ-collab-shorts): Availability: items may say SOLD OUT online. Only available in-store Crafted with heart, stitched with heritage — each pair of these custom shorts is cut and sewn from up-cycled denim, making every piece truly one of a kind. Featuring the Zebra Swallowtail, Tennessee’s state butterfly, this collab between nashᵀᴺ and Hargan Denim blends sustainability with Southern pride. Available now in store — limited quantity, limited time. Come see them before they fly. ✨ NOTE: Items are handmade. LIMITED AVAILABILITY. ALL SALES ARE FINAL. NO RETURNS FOR THESE ITEMS.
-  Updated: 2026-07-28T08:20:14Z
+  Updated: 2026-12-17T00:57:02Z
   Vendor: nashᵀᴺ
   Product Type: 
   Availability: Available
@@ -2165,7 +2141,7 @@ Maker notes: Our Nashville Tshirts,  and child, are screen printed locally.
     Availability: Not Available
     Price: $98.00 USD
 - [Passion Flower MAYPOP T-shirt](https://nash.tn/products/passion-flower-maypop-t-shirt): The Passion Flower grows wild in the southern part of the united states and in South America. It is also commonly known as the "Maypop". We created a slightly abstract version of this Tennessee state wild flower to showcase its beauty and intricacy without simply focusing on the flower. Nature is full of art, if you look for it.
-  Updated: 2026-11-29T19:16:56Z
+  Updated: 2026-12-17T00:57:03Z
   Vendor: nashᵀᴺ
   Product Type: Shirts
   Availability: Available
@@ -2199,21 +2175,21 @@ Maker notes: Our Nashville Tshirts,  and child, are screen printed locally.
     Image: https://cdn.shopify.com/s/files/1/3009/2566/files/passion-flower-shirt-front.jpg?v=1748826821
     Price: $38.00 USD
 - [SuperBatty BNA basketball Lapel Pin - nashᵀᴺ](https://nash.tn/products/superbatty-bna-lapel-pin): Who knew SuperBatty was a #hooper! Our beloved bat building is breaking ankles all over BNA. This soft enamel nashville lapel is sure to be a classic.
-  Updated: 2026-12-05T18:20:26Z
+  Updated: 2026-12-18T21:47:16Z
   Vendor: nashᵀᴺ
   Product Type: Pins
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/3009/2566/files/superbatty-enamel-lapel-pins-SM.jpg?v=1760287220
   Price: $10.00 USD
 - [retro halftone rope - nashᵀᴺ](https://nash.tn/products/retro-halftone-rope): Fashionable and lightweight, our retro halftone rope hat boasts a 5-panel design constructed from cotton blend twill fabric and halftone embroidered nash TN logo for a vintage retro look.The perfect lightweight cap.
-  Updated: 2026-11-25T00:41:02Z
+  Updated: 2026-12-17T00:57:04Z
   Vendor: nashᵀᴺ
   Product Type: Hat
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/3009/2566/files/B6B00E4D-E6E4-477E-A835-3608A94E1D70.png?v=1759381079
   Price: $35.00 USD
 - [Graffiti Puff Nashville Sweatshirt | the nash store Nashville TN](https://nash.tn/products/graffiti-puff-hoodie): Rep Music City in style with The Nash Store’s exclusive Graffiti Style Nashville Sweatshirt. Bold design, soft fleece comfort — the perfect Nashville souvenir or streetwear staple.
-  Updated: 2026-12-13T21:45:53Z
+  Updated: 2026-12-20T21:40:55Z
   Vendor: nashᵀᴺ
   Product Type: Shirts
   Availability: Available
@@ -2240,35 +2216,35 @@ Maker notes: Our Nashville Tshirts,  and child, are screen printed locally.
     Availability: Not Available
     Price: $78.00 USD
 - [Nashville Foam Trucker Hat: Featuring the Logo: nashᵀᴺ](https://nash.tn/products/nash-tn-drippy-foam-trucker-hat): This classic drippy nashᵀᴺ snapback foam trucker hat available at the nash store. View our complete selection of Nashville Hats.
-  Updated: 2026-12-02T22:31:35Z
+  Updated: 2026-12-17T00:57:05Z
   Vendor: nashᵀᴺ
   Product Type: Hat
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/3009/2566/files/nashTN-drippy-foam-trucker-72.jpg?v=1760477313
   Price: $35.00 USD
 - [Nashville Hat: Black Base Ball Cap Featuring Logo - nashᵀᴺ](https://nash.tn/products/sun-faded-nashᵀᴺ-dad-cap): The perfect vintage look when relaxing with friends. Our Nashville black baseball cap is great for sports or wear just to support Nashville. View our complete selection of Nashville Hats.
-  Updated: 2026-12-12T20:26:25Z
+  Updated: 2026-12-17T00:57:05Z
   Vendor: nashᵀᴺ
   Product Type: Hat
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/3009/2566/files/shadow-fade-nashTN-hat-front.jpg?v=1760768670
   Price: $35.00 USD
 - [nashᵀᴺ midnight foam trucker](https://nash.tn/products/nashᵀᴺ-midnight-foam-trucker): Midnight nashᵀᴺ Foam Trucker – Quiet Boldness. Full Vibe. When the city sleeps, the style doesn’t. The Midnight nashᵀᴺ Foam Trucker Cap is all black everything — sleek, stealthy, and effortlessly cool. Designed for those who move through the world with low-key confidence, this cap blends streetwear minimalism with a hint of Nashville edge. The tonal black-on-black embroidered nashᵀᴺ logo keeps things subtle but sharp, while the foam front and mesh back bring that classic trucker comfort. It’s the perfect balance of chill and statement — made for late-night drives, downtown hangs, or just keeping your fit on point. Features: All-black colorway for a clean, monochrome look Tonal embroidered nashᵀᴺ logo — sleek and understated Classic foam front with breathable mesh backing Adjustable snapback fit for comfort and versatility Ideal for fans of modern minimalism and urban streetwear Fade into the night. Stand out in the details. nashᵀᴺ — Midnight Mode.
-  Updated: 2026-12-12T17:55:17Z
+  Updated: 2026-12-19T17:14:46Z
   Vendor: nashᵀᴺ
   Product Type: Hat
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/3009/2566/files/nash-TN-hat-midnight-foam-front-sm.jpg?v=1760770879
   Price: $35.00 USD
 - [nashville bucket hat](https://nash.tn/products/nashville-bucket-hat): nashᵀᴺ Bucket Hat – Cool Shade, Hot City Keep it shady, Nashville. The nashᵀᴺ Bucket Hat is your laid-back essential for sunny days, festival weekends, or just vibing around town. Sleek, black, and effortlessly cool, it’s finished with a crisp white embroidered nashᵀᴺ logo — subtle, stylish, and straight out of Music City. Big one up at the nash store. Lightweight and comfortable, this bucket hat is all about easy style and good energy. Whether you’re catching rays, catching shows, or just catching a break, it’s the perfect way to top off your look without trying too hard (because you don’t have to). Highlights: Classic black bucket hat with white nashᵀᴺ embroidery Minimalist streetwear meets relaxed Nashville cool Great for festivals, hikes, or chill weekends Stay cool. Stay local. Stay nashᵀᴺ.
-  Updated: 2026-08-29T19:00:36Z
+  Updated: 2026-12-17T00:57:06Z
   Vendor: nashᵀᴺ
   Product Type: Hat
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/3009/2566/files/nashville-bucket-hat-front.jpg?v=1760772835
   Price: $35.00 USD
 - [NLGOY PUFF HOODIE](https://nash.tn/products/nlgoy-puff-hoodie): Nashville Looks Good On You Hoodie ☁ Super soft feel. Local energy. Instant favorite.Meet your new go-to hoodie — the one that feels like a hug and looks like hometown pride. Designed with puff ink on both front + back, this heavyweight fleece hoodie brings texture, attitude, and Nashville love all in one fit. The back print says “Nashville Looks Good On You” — but here’s the twist: each word shows up in a different font, celebrating the city’s mix of accents, stories, and styles. It’s Nashville’s personality in wearable form. Details ◽ Ultra-soft fleece blend (feels like a dream) ◽ Puff ink detail for that raised, tactile look ◽ “Nashville Looks Good On You” multi-font design ◽ Unisex fit — relaxed, flattering, everyday-ready ◽ Perfect for coffee runs, late-night shows, or just vibing Why you’ll love it:It’s equal parts comfort, culture, and cool.Because honestly — Nashville really does look good on you.
-  Updated: 2026-12-09T09:33:12Z
+  Updated: 2026-12-19T18:01:47Z
   Vendor: nashᵀᴺ
   Product Type: Shirts
   Availability: Available
@@ -2292,7 +2268,7 @@ Maker notes: Our Nashville Tshirts,  and child, are screen printed locally.
     Availability: Not Available
     Price: $88.00 USD
 - [Retro Rewind Nashville Shirt | nash store 90s Streetwear Tee](https://nash.tn/products/throwback-tee): Shop the Retro Rewind Nashville Shirt at nash store – vintage 90s monochrome streetwear tee, oversized fit, limited edition for city vibes Nashville shirt.
-  Updated: 2026-12-12T17:51:05Z
+  Updated: 2026-12-17T17:07:35Z
   Vendor: nashᵀᴺ
   Product Type: Shirts
   Availability: Available
@@ -2319,7 +2295,7 @@ Maker notes: Our Nashville Tshirts,  and child, are screen printed locally.
     Availability: Not Available
     Price: $32.00 USD
 - [Butterfly "Lumber" Hoodie](https://nash.tn/products/butterfly-lumber-hoodie): Cozy gray hoodie with Tennessee’s Zebra Swallowtail butterfly and handcrafted Lumber font—support local art while staying stylish and comfortable with nash TN.
-  Updated: 2026-12-12T17:19:06Z
+  Updated: 2026-12-20T17:51:56Z
   Vendor: nashᵀᴺ
   Product Type: Shirts
   Availability: Available
@@ -2343,7 +2319,7 @@ Maker notes: Our Nashville Tshirts,  and child, are screen printed locally.
     Availability: Not Available
     Price: $78.00 USD
 - [Perspective T-shirt](https://nash.tn/products/perspective-t-shirt): Monochrome streetwear tee with hand-drawn 3D nashᵀᴺ logo front and custom Lumber font back, inspired by craft, timber, and urban style.
-  Updated: 2026-12-11T17:31:38Z
+  Updated: 2026-12-20T18:22:35Z
   Vendor: nashᵀᴺ
   Product Type: Shirts
   Availability: Available
@@ -2370,21 +2346,21 @@ Maker notes: Our Nashville Tshirts,  and child, are screen printed locally.
     Availability: Not Available
     Price: $40.00 USD
 - [nashville luggage tag](https://nash.tn/products/nashville-luggage-tag): "Nashville Looks Good On You” Silicone Luggage Tag A travel essential with a story worth telling. Inspired by one of Nashville’s most photographed murals, this black and white silicone luggage tag transforms a beloved local landmark into a piece of modern design. The raised “Nashville Looks Good On You” typography invites both touch and recognition — a tactile nod to the city’s creative spirit and timeless charm. Crafted from soft yet resilient silicone, the tag balances form and function: art you can travel with. Its flexible construction withstands the rhythm of airports and road trips alike, while the adjustable strap and discreet ID insert keep your information secure in motion. Design Notes: Iconic “Nashville Looks Good On You” mural, reimagined for your luggage Raised lettering for dimensional texture and visual depth Made from premium, long-lasting silicone Secure strap and privacy-protected ID card Ideal for luggage, backpacks, or creative gifting Carry a piece of Nashville’s artistic energy wherever your journey leads. Wherever you are, be in nashᵀᴺ.
-  Updated: 2026-11-21T17:05:22Z
+  Updated: 2026-12-17T00:57:08Z
   Vendor: nashᵀᴺ
   Product Type: keychain
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/3009/2566/files/nashville-luggage-tags-FB.jpg?v=1766242745
   Price: $20.00 USD
 - [⚅⚀⚄ᵀᴺ - Nashville 615 Area Code Hat](https://nash.tn/products/615-hat-dice-puff): Our iconic 615 DICE nashville hats are only for the die-hard nashville lover. The ⚅⚀⚄ puff embroidered nashville hat is statement and conversation piece. This minimal cap has a clean, structured profile. Show your city pride by wearing our 615 area code hat from the nash store.
-  Updated: 2026-11-22T19:26:31Z
+  Updated: 2026-12-17T00:57:09Z
   Vendor: nashᵀᴺ
   Product Type: Hat
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/3009/2566/files/615-dice-snapback.jpg?v=1776009212
   Price: $35.00 USD
 - [Kitty - Catman Building T-Shirt](https://nash.tn/products/kitty-catman-building-t-shirt): Sometimes cats do cat things. What's better than cats, bubble letters and our iconic Nashville Batman building... well, a Catman Building™, of course! Nashville has a very recognizable, iconic downtown building, the AT&T building—aka Batman Building—to which our beloved Catman Building pays homage. The front features a mischievous cat pushing the "n" off the nashᵀᴺ name, while the back showcases the full Catman Building™ design in all its glory. These are original designs, screen printed in Nashville, Tennessee by local artisans.
-  Updated: 2026-12-13T19:22:05Z
+  Updated: 2026-12-19T19:27:06Z
   Vendor: nashᵀᴺ
   Product Type: Clothing
   Availability: Available
@@ -2402,7 +2378,7 @@ Maker notes: Our Nashville Tshirts,  and child, are screen printed locally.
     Availability: Not Available
     Price: $38.00 USD
   - [XL](https://nash.tn/products/kitty-catman-building-t-shirt?variant=47665395466345)
-    Availability: Available
+    Availability: Not Available
     Price: $38.00 USD
   - [2X](https://nash.tn/products/kitty-catman-building-t-shirt?variant=47665395499113)
     Availability: Not Available
@@ -2414,7 +2390,7 @@ Maker notes: Our Nashville Tshirts,  and child, are screen printed locally.
     Availability: Not Available
     Price: $38.00 USD
 - [Hand-Dyed Stencil Tee - nashᵀᴺ](https://nash.tn/products/hand-dyed-stencil-tee-nashville-looks-good-on-you): Hand-reverse-dyed by nashTN. Each black tee is uniquely transformed — spatters of gray, brown, and rust. No two alike. Made in Nashville.
-  Updated: 2026-10-09T16:10:07Z
+  Updated: 2026-12-17T00:57:10Z
   Vendor: nashᵀᴺ
   Product Type: Shirts
   Availability: Available
@@ -2438,7 +2414,7 @@ Maker notes: Our Nashville Tshirts,  and child, are screen printed locally.
     Availability: Not Available
     Price: $88.00 USD
 - [Custom Art](https://nash.tn/products/custom-art)
-  Updated: 2026-09-13T20:41:54Z
+  Updated: 2026-12-17T00:57:10Z
   Vendor: nashᵀᴺ
   Product Type: Artwork
   Availability: Available
@@ -2449,7 +2425,7 @@ Maker notes: Our Nashville Tshirts,  and child, are screen printed locally.
     Availability: Available
     Price: $275.00 USD
 - [nashville art club tee  - nashville kids](https://nash.tn/products/nashville-art-club-tee)
-  Updated: 2026-10-23T11:44:50Z
+  Updated: 2026-12-17T00:57:10Z
   Vendor: growUP™
   Product Type: Shirts
   Availability: Available
@@ -2464,7 +2440,7 @@ Maker notes: Our Nashville Tshirts,  and child, are screen printed locally.
     Availability: Available
     Price: $20.00 USD
 - [Drip Logo Nashville Raglan Tee | nash store Streetwear](https://nash.tn/products/raglan-drippy-t-shirt): Shop the Drip Raglan Nashville Tee at nash store – melting nash logo on a heather tee with black 3/4 sleeves. Monochrome streetwear, limited edition.
-  Updated: 2026-12-12T21:03:05Z
+  Updated: 2026-12-17T00:57:11Z
   Vendor: nashᵀᴺ
   Product Type: Shirts
   Availability: Available
@@ -2491,7 +2467,7 @@ Maker notes: Our Nashville Tshirts,  and child, are screen printed locally.
     Availability: Available
     Price: $38.00 USD
 - [SuperBatty Nashville Raglan Tee | nash store Streetwear](https://nash.tn/products/raglan-superbatty-t-shirt): Shop the SuperBatty Nashville Tee at nash store – the city's iconic tower as a monochrome superhero on a black 3/4 sleeve raglan. Limited edition.
-  Updated: 2026-12-07T09:22:09Z
+  Updated: 2026-12-20T16:35:56Z
   Vendor: nashᵀᴺ
   Product Type: Shirts
   Availability: Available
@@ -2522,121 +2498,121 @@ Maker notes: Our Nashville Tshirts,  and child, are screen printed locally.
 ## Collections
 
 - [nashville mugs & rocks glasses](https://nash.tn/collections/coffee-mugs): nash mugs and nashville looks good on you glasses
-  Updated: 2026-12-13T12:05:07Z
+  Updated: 2026-12-20T12:04:22Z
   Total Products: 12
 - [Nashville Sweatshirts and Hoodies](https://nash.tn/collections/nashville-sweatshirts): Keep warm and stylish with our collection of sweatshirts, and hoodies. These shirts feature one of two imprints: "Nashville Looks Good On You" or "Nashᵀᴺ". Our shirts are comfy, high quality and display your city spirit for all to see.
-  Updated: 2026-07-09T19:56:16Z
+  Updated: 2026-12-16T15:42:03Z
   Total Products: 0
 - [nashville posters](https://nash.tn/collections/posters): non-touristy
-  Updated: 2026-12-13T12:05:07Z
+  Updated: 2026-12-20T12:04:22Z
   Total Products: 5
 - [Hats](https://nash.tn/collections/nashville-hats): Looking for a Nashville hat, cap, beanie, or trucker hat? We have got you covered with a selection of styles and colors. Each hat will show your love of Nashville. Check our site to view all available hat styles.
-  Updated: 2026-12-13T12:05:07Z
+  Updated: 2026-12-20T12:04:22Z
   Total Products: 39
 - [nashville kid™](https://nash.tn/collections/nashville-kid): oh, grow up™
-  Updated: 2026-12-13T12:05:07Z
+  Updated: 2026-12-20T12:04:22Z
   Total Products: 24
 - [nashville tote bags](https://nash.tn/collections/bags)
-  Updated: 2026-02-04T20:54:31Z
+  Updated: 2026-12-16T15:42:03Z
   Total Products: 0
 - [Nashville T Shirts](https://nash.tn/collections/nashville-t-shirts): Nashville Looks Good On You features an exclusive collection of Nashville Tn t shirts, with a variety of themes and colors.  Nashville women's t shirts, men's tee shirts, and even a Nashvilleᵀᴺ onesie for infants. Our  T shirt is fast becoming a symbol of the creative spirit of Nashville. Wear our shirts with pride.
-  Updated: 2026-12-13T12:05:07Z
+  Updated: 2026-12-20T12:04:22Z
   Total Products: 30
 - [memphis](https://nash.tn/collections/memphis)
-  Updated: 2026-11-29T12:05:18Z
+  Updated: 2026-12-16T15:42:04Z
   Total Products: 3
 - [tennessee](https://nash.tn/collections/tennessee)
-  Updated: 2026-12-13T12:05:07Z
+  Updated: 2026-12-18T12:04:47Z
   Total Products: 19
 - [chattanooga](https://nash.tn/collections/chattanooga)
-  Updated: 2026-11-29T12:05:18Z
+  Updated: 2026-12-16T15:42:04Z
   Total Products: 4
 - [knoxville](https://nash.tn/collections/knoxville)
-  Updated: 2026-11-29T12:05:18Z
+  Updated: 2026-12-16T15:42:04Z
   Total Products: 5
 - [franklin](https://nash.tn/collections/franklin)
-  Updated: 2026-12-12T12:06:18Z
+  Updated: 2026-12-16T15:42:04Z
   Total Products: 6
 - [all products](https://nash.tn/collections/all)
-  Updated: 2026-12-13T12:05:07Z
+  Updated: 2026-12-20T23:13:04Z
   Total Products: 208
 - [nashville gifts](https://nash.tn/collections/nashville-gifts-souvenirs)
-  Updated: 2026-12-13T12:05:07Z
+  Updated: 2026-12-20T12:04:22Z
   Total Products: 45
 - [winter collection](https://nash.tn/collections/winter)
-  Updated: 2026-12-13T12:05:07Z
+  Updated: 2026-12-20T23:13:04Z
   Total Products: 34
 - [Nashville Tennessee Sweatshirts](https://nash.tn/collections/nashville-tennessee-sweatshirts): Our sweatshirts, are soft, warm and made locally with quality materials. The sweatshirts feature one of 2 imprints both of which show your city pride. First, is "Nashᵀᴺ" as if you are trademarking your support. The second is "Nashville Looks Good On You" our iconic saying that is featured on walls around the city.
-  Updated: 2026-07-09T19:56:17Z
+  Updated: 2026-12-16T15:42:04Z
   Total Products: 0
 - [Nashville Tank Tops](https://nash.tn/collections/nashville-tank-tops): Check out our selection of  cool Nashville Tank Tops and other shirts. Locally designed and made. Ordering is easy. Check out our full selection of merchandise. We even personally deliver to downtown Nashville. Great for residents, visitors, or anyone who wants to support our great city.
-  Updated: 2026-02-04T20:54:34Z
+  Updated: 2026-12-16T15:42:04Z
   Total Products: 0
 - [ALL SHIRTS](https://nash.tn/collections/all-nashville-shirts)
-  Updated: 2026-12-13T12:05:07Z
+  Updated: 2026-12-20T23:13:04Z
   Total Products: 73
 - [Wall Art](https://nash.tn/collections/wall-art)
-  Updated: 2026-07-09T20:05:37Z
+  Updated: 2026-12-16T15:42:05Z
   Total Products: 5
 - [nashville looks good on youᵀᴺ](https://nash.tn/collections/nashville-looks-good-on-you)
-  Updated: 2026-12-13T12:05:07Z
+  Updated: 2026-12-20T12:04:22Z
   Total Products: 41
 - [Mᵀᴺ / Music City Products](https://nash.tn/collections/mᵀᴺ-music-city-products): Vintage inspired Mᵀᴺ Music City shirts for those music lovers looking for a little bit of nostalgia.
-  Updated: 2026-12-07T12:04:56Z
+  Updated: 2026-12-16T15:42:05Z
   Total Products: 7
 - [615 or DIE | ⚅⚀⚄ | 615 DICE](https://nash.tn/collections/615-dice-shirts-stickers)
-  Updated: 2026-12-13T12:05:07Z
+  Updated: 2026-12-20T23:13:04Z
   Total Products: 13
 - [super deals](https://nash.tn/collections/super-deals)
-  Updated: 2026-07-09T20:05:24Z
+  Updated: 2026-12-16T15:42:05Z
   Total Products: 8
 - [STICKWITHNASH](https://nash.tn/collections/stickwithnash): Follow us on instagram & get a free sticker!  is only valid toward stickers. Total  is $3.00 and is limited to one per customer.  can be applied toward stickers with a higher value for $3 off.
-  Updated: 2026-11-29T12:05:18Z
+  Updated: 2026-12-20T12:04:22Z
   Total Products: 12
 - [Popular](https://nash.tn/collections/popular)
-  Updated: 2026-12-13T12:05:07Z
+  Updated: 2026-12-20T12:04:22Z
   Total Products: 21
 - [Summer](https://nash.tn/collections/summer)
-  Updated: 2026-12-13T12:05:07Z
+  Updated: 2026-12-20T12:04:22Z
   Total Products: 27
 - [BABY](https://nash.tn/collections/baby)
-  Updated: 2026-12-13T12:05:07Z
+  Updated: 2026-12-20T12:04:22Z
   Total Products: 5
 - [TODDLER](https://nash.tn/collections/toddler)
-  Updated: 2026-02-04T20:54:00Z
+  Updated: 2026-12-16T15:42:06Z
   Total Products: 0
 - [YOUTH](https://nash.tn/collections/youth)
-  Updated: 2026-12-12T12:06:18Z
+  Updated: 2026-12-20T12:04:22Z
   Total Products: 8
 - [Nashville Beanies](https://nash.tn/collections/nashville-beanies)
-  Updated: 2026-02-04T20:54:35Z
+  Updated: 2026-12-16T15:42:06Z
   Total Products: 0
 - [Socks](https://nash.tn/collections/socks)
-  Updated: 2026-02-04T20:54:12Z
+  Updated: 2026-12-16T15:42:06Z
   Total Products: 0
 - [CLOTHESOUT ](https://nash.tn/collections/clothesout-): All sales are final. Inventory is limited. No refunds or exchanges.
-  Updated: 2026-02-03T03:40:23Z
+  Updated: 2026-12-16T15:42:06Z
   Total Products: 0
 - [REVERSE DYE](https://nash.tn/collections/reverse-dye)
-  Updated: 2026-12-13T12:05:07Z
+  Updated: 2026-12-20T12:04:22Z
   Total Products: 7
 - [Buttons & Pins](https://nash.tn/collections/buttons-pins): unique nashville buttons & lapel pins
-  Updated: 2026-12-13T12:05:07Z
+  Updated: 2026-12-19T12:05:01Z
   Total Products: 8
 - [keychains & Magnets](https://nash.tn/collections/keychains)
-  Updated: 2026-12-13T12:05:07Z
+  Updated: 2026-12-20T12:04:22Z
   Total Products: 6
 - [Premium Collection / Puff Ink](https://nash.tn/collections/nashville-puff-ink-shirts)
-  Updated: 2026-11-22T12:04:00Z
+  Updated: 2026-12-20T12:04:22Z
   Total Products: 2
 - [6ONE5](https://nash.tn/collections/6one5): BONES = 6ONE5 = 615
-  Updated: 2026-12-13T12:05:07Z
+  Updated: 2026-12-20T12:04:22Z
   Total Products: 10
 - [friendersonville](https://nash.tn/collections/friendersonville)
-  Updated: 2026-12-12T12:06:18Z
+  Updated: 2026-12-16T15:42:06Z
   Total Products: 3
 - [Catman Building™](https://nash.tn/collections/catman-building): original Catman Building™ artwork
-  Updated: 2026-12-13T12:05:07Z
+  Updated: 2026-12-20T12:04:22Z
   Total Products: 6
 
 ## Blogs
@@ -2770,7 +2746,7 @@ Maker notes: Our Nashville Tshirts,  and child, are screen printed locally.
 ## Policies
 
 - [Privacy Policy](https://nash.tn/policies/privacy-policy)
-  Updated: 2026-12-08T19:55:53Z
+  Updated: 2026-12-15T16:54:41Z
 - [Shipping Policy](https://nash.tn/policies/shipping-policy)
   Updated: 2024-12-01T20:37:21Z
 - [Refund Policy](https://nash.tn/policies/refund-policy)
