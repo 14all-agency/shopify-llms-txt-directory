@@ -6,12 +6,12 @@
 - Timezone: Asia/Kolkata
 - Created At: 2025-09-09T06:52:22Z
 - Contact Email: noreply@gleame.co.in
-- Updated At: 2026-12-14T00:21:31.206Z
+- Updated At: 2026-12-21T00:27:52.306Z
 
 ## Products
 
 - [Balaclava Ninja Hoodie - Men & Women - Gleame](https://gleame.co.in/products/balaclava-hoodie-with-mask-black): Product Details Crafted from a premium fleece cotton blend, this hoodie combines comfort, durability, and modern streetwear style. Featuring a built-in balaclava mask, it offers versatile wear for both casual and outdoor settings. Features: Material: Fleece Cotton blend (soft, warm, and durable) Sleeve: Long sleeves with ribbed cuffs Neck: Hooded with full zip-up closure Design: All-in-one hoodie with integrated balaclava mask Breathable: Mask made from breathable fabric for all-day comfort Fit: Tailored modern fit for a sleek look Style: Unisex design, suitable for men and women Care Instructions: Machine wash cold at 30°C / 85°F Do not bleach Do not tumble dry Do not dry clean Iron on low heat if needed Additional Details: Standard length hoodie with adjustable coverage Built-in balaclava for extra warmth and protection Ideal for everyday wear, outdoor activities, and urban fashion - Gleame
-  Updated: 2026-12-13T21:01:16Z
+  Updated: 2026-12-17T01:36:54Z
   Vendor: Gleame
   Product Type: 
   Availability: Available
@@ -32,7 +32,7 @@
     Availability: Available
     Price: ₹1,799.00 INR
 - [Ferrari F1 Motorsport Vintage Racer White & Red Jacket Unisex - Gleame](https://gleame.co.in/products/ferrari-f1-motorsport-vintage-racer-white-red-jacket-unisex): White & Red Ferrari F1 Vintage Racer Jacket Ferrari F1 Vintage Racer Jacket – Speed Meets Style Rev up your wardrobe with the White & Red Ferrari F1 Vintage Racer Jacket from Gleame, designed for those who live life in the fast lane. Perfect for parties, events, club outings, travels, and date nights, this jacket combines luxury-inspired design, comfort, and timeless appeal. Crafted with attention to detail, it features a sleek silhouette, vibrant Ferrari-red finish, and vintage racing accents that echo the spirit of Formula 1. Whether layering over casual tees or pairing with your favorite streetwear, this jacket ensures you stand out and feel confident wherever you go. Key Features: Premium Material: Comfortable, durable, and built for everyday wear Vintage Racing Design: Inspired by iconic Ferrari F1 heritage Versatile Styling: Ideal for casual outings, events, and travel Unisex Appeal: Perfect for men and women seeking statement streetwear Elevate your look, flaunt your individuality, and feel the thrill of motorsport-inspired fashion with this must-have Ferrari F1 jacket. - Gleame
-  Updated: 2026-09-05T08:37:11Z
+  Updated: 2026-12-17T01:36:55Z
   Vendor: Gleame
   Product Type: 
   Availability: Available
@@ -53,7 +53,7 @@
     Availability: Available
     Price: ₹1,799.00 INR
 - [Design Balaclava Ninja Hoodie - Men & Women - Gleame](https://gleame.co.in/products/ninja-balaclava-zipper-hoodie-zipper-jacket): Product Details Crafted from a premium fleece cotton blend, this hoodie combines comfort, durability, and modern streetwear style. Featuring a built-in balaclava mask, it offers versatile wear for both casual and outdoor settings. Features: Material: Fleece Cotton blend (soft, warm, and durable) Sleeve: Long sleeves with ribbed cuffs Neck: Hooded with full zip-up closure Design: All-in-one hoodie with integrated balaclava mask Breathable: Mask made from breathable fabric for all-day comfort Fit: Tailored modern fit for a sleek look Style: Unisex design, suitable for men and women Care Instructions: Machine wash cold at 30°C / 85°F Do not bleach Do not tumble dry Do not dry clean Iron on low heat if needed Additional Details: Standard length hoodie with adjustable coverage Built-in balaclava for extra warmth and protection Ideal for everyday wear, outdoor activities, and urban fashion - Gleame
-  Updated: 2026-12-13T14:20:27Z
+  Updated: 2026-12-17T01:36:56Z
   Vendor: Gleame
   Product Type: 
   Availability: Available
@@ -74,7 +74,7 @@
     Availability: Available
     Price: ₹1,799.00 INR
 - [Ichigo Kurosaki Oversized T-Shirt | Bleach V3 - Gleame](https://gleame.co.in/products/ichigo-kurosaki-oversized-t-shirt-bleach-v3): Product Details Premium oversized T-shirt inspired by Ichigo Kurosaki — the Substitute Soul Reaper from Bleach, known for his hybrid powers, fearless  - Gleame
-  Updated: 2026-09-05T08:37:11Z
+  Updated: 2026-12-17T01:37:06Z
   Vendor: Gleame
   Product Type: 
   Availability: Available
@@ -120,7 +120,7 @@
     Image: https://cdn.shopify.com/s/files/1/0700/6070/3898/files/61714366_jpg.webp?v=1780218443
     Price: ₹1,199.00 INR
 - [Monkey D. Luffy – Gear 5 Edition Oversied Jersey](https://gleame.co.in/products/monkey-d-luffy-gear-5-edition-oversied-jersey): Product Details Premium anime jersey inspired by Monkey D. Luffy Gear 5 — the legendary awakened form of the future Pirate King from One Piece. Unleashing the true power of the Hito Hito no Mi, Model: Nika, Gear 5 represents ultimate freedom, limitless creativity, and unmatched strength. Perfect for anime streetwear lovers and One Piece fans who embody a fearless spirit. Character Highlights: Awakened Gear 5 Form of Monkey D. Luffy User of the Mythical Zoan Devil Fruit: Hito Hito no Mi, Model: Nika The Warrior of Liberation Limitless power, freedom, and imagination Features: Fit: Relaxed jersey fit Print: High-definition Gear 5 anime graphic print Style: Unisex anime streetwear jersey Design: Breathable and lightweight sports-style design Care Instructions: Machine wash cold (30°C) Do not bleach Do not tumble dry Iron inside-out on low heat Additional Details: Iconic Gear 5 Nika-inspired design Perfect for One Piece fans and anime streetwear outfits Great choice for conventions, anime events, and everyday wear
-  Updated: 2026-12-04T07:17:26Z
+  Updated: 2026-12-17T01:37:09Z
   Vendor: Gleame
   Product Type: 
   Availability: Available
@@ -141,7 +141,7 @@
     Availability: Available
     Price: ₹1,199.00 INR
 - [Sukuna Hoodie | Premium Anime Streetwear](https://gleame.co.in/products/sukuna-oversized-hoodie-premium-anime-streetwear): Product Details Inspired by the King of Curses, the Sukuna Oversized Hoodie is crafted from a premium fleece cotton blend for exceptional comfort, warmth, and everyday durability. Designed with a relaxed oversized fit and bold anime-inspired artwork, this Anime Hoodie is perfect for casual wear, streetwear styling, and fans who want to stand out. Product Includes: 1 × Sukuna Oversized Hoodie only. Track Pant is not included and is available separately. Features: Material: Premium Fleece Cotton Blend (soft, warm, and durable) Fit: Oversized fit for maximum comfort and a modern streetwear look Sleeves: Long sleeves with ribbed cuffs Neck: Adjustable hood with drawstrings Design: High-quality Sukuna anime print with premium finish Style: Unisex design for men and women Perfect For: Daily wear, anime events, travel, and streetwear fashion Care Instructions Machine wash cold at 30°C / 85°F Wash inside out to protect the print Do not bleach Do not tumble dry Iron on low heat Additional Details Premium oversized streetwear hoodie Soft fleece interior for all-day comfort Durable print designed for long-lasting wear Perfect gift for anime fans and Sukuna lovers Suitable for everyday wear in all seasons
-  Updated: 2026-11-24T07:14:22Z
+  Updated: 2026-12-17T01:37:12Z
   Vendor: Gleame
   Product Type: 
   Availability: Available
@@ -162,7 +162,7 @@
     Availability: Available
     Price: ₹2,199.00 INR
 - [Dune Hanfu](https://gleame.co.in/products/dune-hanfu): Colour : Dune Each piece is handcrafted to ensure it receives the attention it deserves. - Regular Fit, Slightly boxy- Chinese Hanfu inspired silhouette- Front closure copper finish metal buckle- Removable & retractable sleeves- Faux Suede Leather - Premium Grain- Asymmetric front closure- Conceived for all-season versatility- Silky inner liningModel is 5ft 6, wearing mediumSIZE GUIDEPlease refer to the detailed measurements above to find your perfect fit. Each size shows chest, length, and sleeve measurements in centimeters.
-  Updated: 2026-09-05T08:37:11Z
+  Updated: 2026-12-17T01:37:13Z
   Vendor: Gleame
   Product Type: 
   Availability: Available
@@ -183,28 +183,28 @@
     Availability: Available
     Price: ₹7,599.00 INR
 - [Onyx Hanfu](https://gleame.co.in/products/onyx-hanfu): Colour : Onyx BlackEach piece is handcrafted to ensure it receives the attention it deserves. - Regular Fit, Slightly boxy- Chinese Hanfu inspired silhouette- Front closure copper finish metal buckle- Removable & retractable sleeves- Faux Suede Leather - Premium Grain- Asymmetric front closure- Conceived for all-season versatility- Silky inner liningModel is 5ft 5, wearing mediumSIZE GUIDEPlease refer to the detailed measurements above to find your perfect fit. Each size shows chest, length, and sleeve measurements in centimeters.
-  Updated: 2026-09-05T08:37:11Z
+  Updated: 2026-12-19T16:37:46Z
   Vendor: Gleame
   Product Type: 
   Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0700/6070/3898/files/square_black_outfit.png?v=1786271005
+  Image: https://cdn.shopify.com/s/files/1/0700/6070/3898/files/202611261646-a60c4e00-c9dc-4d27-bb52-c738970e045b.jpg?v=1797690876
   - [XS](https://gleame.co.in/products/onyx-hanfu?variant=48978379866266)
     Availability: Available
-    Price: ₹7,999.00 INR
+    Price: ₹7,599.00 INR
   - [S](https://gleame.co.in/products/onyx-hanfu?variant=48978379899034)
     Availability: Available
-    Price: ₹7,999.00 INR
+    Price: ₹7,599.00 INR
   - [M](https://gleame.co.in/products/onyx-hanfu?variant=48978379931802)
     Availability: Available
-    Price: ₹7,999.00 INR
+    Price: ₹7,599.00 INR
   - [L](https://gleame.co.in/products/onyx-hanfu?variant=48978379964570)
     Availability: Available
-    Price: ₹7,999.00 INR
+    Price: ₹7,599.00 INR
   - [XL](https://gleame.co.in/products/onyx-hanfu?variant=48978379997338)
     Availability: Available
-    Price: ₹7,999.00 INR
+    Price: ₹7,599.00 INR
 - [GLEAME FRAN SHIRT - WHITE SILK](https://gleame.co.in/products/gleame-fran-shirt-white-silk): Crafted in luxurious white silk crepe, the GLEAME Fran Shirt features an oversized silhouette, a refined point collar, a classic button placket, and elegant French cuffs for a modern, understated look. Its signature self-tie sashes offer versatile styling options. Tie them at the back for a cinched fit, cross them at the front for a wrap silhouette, or leave them loose for a relaxed finish. DETAILS Colour: White Fabric: Silk crepe Fit: Oversized Collar: Point collar Closure: Front button placket Cuffs: French cuffs Design: Adjustable self-tie sashes Style: Contemporary luxury CARE INSTRUCTIONS Dry clean only. Do not bleach or use harsh detergents. Avoid wringing or twisting the fabric. Iron on low heat using a protective cloth, if needed. Store in a cool, dry place away from direct sunlight. Hang on a padded hanger to maintain its shape. Avoid direct contact with perfumes and deodorants. GLEAME — Designed to be worn your way.
-  Updated: 2026-12-13T13:39:36Z
+  Updated: 2026-12-20T12:33:48Z
   Vendor: Gleame
   Product Type: 
   Availability: Available
@@ -225,7 +225,7 @@
     Availability: Available
     Price: ₹2,799.00 INR
 - [FRAN SHIRT - BLACK CUPRO](https://gleame.co.in/products/fran-shirt-black-cupro): Crafted in luxurious black cupro, the GLEAME Fran Shirt combines an oversized silhouette with a refined point collar, a classic button placket, and elegant French cuffs for a sophisticated, contemporary look. Its signature self-tie sashes create versatile styling possibilities. Tie them at the back for a cinched silhouette, cross them at the front for a wrap effect, or leave them loose for an effortlessly relaxed finish. DETAILS Colour: Black Fabric: Cupro Fit: Oversized Collar: Point collar Closure: Front button placket Cuffs: French cuffs Design: Adjustable self-tie sashes Style: Contemporary luxury CARE INSTRUCTIONS Follow the care label; professional dry cleaning is recommended until the fabric's specific care requirements are confirmed. Do not bleach or use harsh detergents. Avoid wringing or twisting the fabric. Iron on a low temperature suitable for cupro, using a protective cloth if needed. Store in a cool, dry place away from direct sunlight. Hang on a suitable hanger to maintain its shape. Avoid direct contact with perfumes and deodorants. GLEAME — Designed to be worn your way.
-  Updated: 2026-12-13T07:31:26Z
+  Updated: 2026-12-20T07:38:22Z
   Vendor: Gleame
   Product Type: 
   Availability: Available
@@ -246,11 +246,14 @@
     Availability: Available
     Price: ₹2,799.00 INR
 - [GLEAME LONG OVERCOAT MEN - BLACK](https://gleame.co.in/products/gleame-long-overcoat-men-black): GLEAME Long Overcoat designed for a refined, modern winter aesthetic. Crafted from a premium wool blend, this below-knee overcoat features a classic double-breasted design, structured shoulders, and a relaxed oversized fit. Finished with a felt collar, neck latch, and adjustable waist belt, it brings together timeless elegance and contemporary streetwear. Style Highlights: Premium Wool Blend Construction Classic Double-Breasted Design Below-Knee Length Silhouette Structured Shoulders with Relaxed Fit Adjustable Waist Belt and Felt Collar Features: Fit: Oversized relaxed fit Fabric: Premium wool blend Closure: Double-breasted button closure Details: Neck latch and adjustable waist belt Shoulders: Lightly padded for a structured look Length: Below-knee length How to Choose Your Size: Choose your regular size for the intended oversized look. Size down for a cleaner, more tailored fit. Refer to our size chart before placing your order. Care Instructions: Dry clean only to maintain the fabric and structure. Do not machine wash or tumble dry. Store on a wide hanger to maintain its shape. Avoid prolonged direct sunlight and excessive moisture. Additional Details: Ideal for mid to heavy winter styling. Pairs effortlessly with hoodies, sweaters, shirts, and formal outfits. Suitable for formal, semi-formal, and elevated streetwear looks. A timeless outerwear essential designed for a sophisticated appearance.
-  Updated: 2026-12-13T03:13:15Z
+  Updated: 2026-12-17T01:37:14Z
   Vendor: Gleame
   Product Type: 
   Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0700/6070/3898/files/product_image-dsc03826-edit-5718.webp?v=1794157496
+  Image: https://cdn.shopify.com/s/files/1/0700/6070/3898/files/02949756800-p.jpg?v=1797261190
+  - [S](https://gleame.co.in/products/gleame-long-overcoat-men-black?variant=68805098864794)
+    Availability: Available
+    Price: ₹5,499.00 INR
   - [M](https://gleame.co.in/products/gleame-long-overcoat-men-black?variant=68130358231194)
     Availability: Available
     Price: ₹5,499.00 INR
@@ -261,11 +264,14 @@
     Availability: Available
     Price: ₹5,499.00 INR
 - [GLEAME LONG OVERCOAT WOMEN - BLACK](https://gleame.co.in/products/gleame-long-overcoat-women-black): GLEAME Long Overcoat designed for a refined, modern winter aesthetic. Crafted from a premium wool blend, this below-knee overcoat features a classic double-breasted design, structured shoulders, and a relaxed oversized fit. Finished with a felt collar, neck latch, and adjustable waist belt, it brings together timeless elegance and contemporary streetwear. Style Highlights: Premium Wool Blend Construction Classic Double-Breasted Design Below-Knee Length Silhouette Structured Shoulders with Relaxed Fit Adjustable Waist Belt and Felt Collar Features: Fit: Oversized relaxed fit Fabric: Premium wool blend Closure: Double-breasted button closure Details: Neck latch and adjustable waist belt Shoulders: Lightly padded for a structured look Length: Below-knee length How to Choose Your Size: Choose your regular size for the intended oversized look. Size down for a cleaner, more tailored fit. Refer to our size chart before placing your order. Care Instructions: Dry clean only to maintain the fabric and structure. Do not machine wash or tumble dry. Store on a wide hanger to maintain its shape. Avoid prolonged direct sunlight and excessive moisture. Additional Details: Ideal for mid to heavy winter styling. Pairs effortlessly with hoodies, sweaters, shirts, and formal outfits. Suitable for formal, semi-formal, and elevated streetwear looks. A timeless outerwear essential designed for a sophisticated appearance.
-  Updated: 2026-12-12T11:22:03Z
+  Updated: 2026-12-17T01:37:15Z
   Vendor: Gleame
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0700/6070/3898/files/ad2dcac008e8037cb329b5ba266e9b6a0b319470_xxl-1.jpg?v=1796977293
+  - [S](https://gleame.co.in/products/gleame-long-overcoat-women-black?variant=68805245108378)
+    Availability: Available
+    Price: ₹5,499.00 INR
   - [M](https://gleame.co.in/products/gleame-long-overcoat-women-black?variant=68735774228634)
     Availability: Available
     Price: ₹5,499.00 INR
@@ -279,85 +285,85 @@
 ## Collections
 
 - [Hoodie](https://gleame.co.in/collections/balaclava-hoodies): - Gleame
-  Updated: 2026-12-01T12:25:45Z
+  Updated: 2026-12-16T18:05:46Z
   Total Products: 7
 - [Jacket](https://gleame.co.in/collections/jacket): - Gleame
-  Updated: 2026-11-04T13:05:41Z
+  Updated: 2026-12-16T18:05:46Z
   Total Products: 2
 - [Leather Jacket](https://gleame.co.in/collections/leather-jacket): - Gleame
-  Updated: 2026-11-04T13:05:41Z
+  Updated: 2026-12-16T18:05:47Z
   Total Products: 0
 - [Top ](https://gleame.co.in/collections/top-): - Gleame
-  Updated: 2026-11-29T16:01:07Z
+  Updated: 2026-12-16T18:05:47Z
   Total Products: 1
 - [Search collection](https://gleame.co.in/collections/search-collection): - Gleame
-  Updated: 2026-12-01T12:25:45Z
+  Updated: 2026-12-16T18:05:47Z
   Total Products: 6
 - [Nihilist Penguine](https://gleame.co.in/collections/nihilist-penguine): - Gleame
-  Updated: 2026-11-04T13:05:41Z
+  Updated: 2026-12-16T18:05:47Z
   Total Products: 4
 - [Demon Slayer](https://gleame.co.in/collections/demon-slayer): - Gleame
-  Updated: 2026-11-10T17:56:18Z
+  Updated: 2026-12-16T18:05:47Z
   Total Products: 10
 - [Hunter x Hunter](https://gleame.co.in/collections/hunter-x-hunter): Discover the best Hunter x Hunter merchandise! Explore our exclusive collection, featuring unique apparel, collectibles, and more for every true fan. Shop now and elevate your fandom!
-  Updated: 2026-11-10T17:55:55Z
+  Updated: 2026-12-16T18:05:47Z
   Total Products: 0
 - [One Piece](https://gleame.co.in/collections/one-piece): Explore our exclusive One Piece collection, featuring unique styles inspired by the beloved anime series. Shop now for distinctive pieces that bring adventure to your wardrobe!
-  Updated: 2026-11-04T13:05:42Z
+  Updated: 2026-12-16T18:05:47Z
   Total Products: 11
 - [Black Clover](https://gleame.co.in/collections/black-clover): Explore our exclusive Black Clover merchandise collection! Find unique apparel, accessories, and collectibles that every fan will love. Shop now and unleash your inner magic!
-  Updated: 2026-11-04T13:05:42Z
+  Updated: 2026-12-16T18:05:47Z
   Total Products: 1
 - [Attack On Titan](https://gleame.co.in/collections/aot): Explore our exclusive collection of Attack On Titan merchandise! Find unique apparel, collectibles, and accessories that bring your favorite anime to life. Shop now!
-  Updated: 2026-11-10T17:55:53Z
+  Updated: 2026-12-16T18:05:47Z
   Total Products: 0
 - [Anime Collection](https://gleame.co.in/collections/anime): Discover our Anime Merchandise Collection and unleash your fandom! Shop unique apparel, accessories, and collectibles that showcase your love for anime today!
-  Updated: 2026-11-10T17:56:18Z
+  Updated: 2026-12-16T18:05:47Z
   Total Products: 28
 - [Jujutsu Kaisen](https://gleame.co.in/collections/jujutsu-kaisen): Shop the ultimate Jujutsu Kaisen Merchandise collection! Discover exclusive apparel, accessories, and collectibles that let you embrace the spirit of your favorite anime.
-  Updated: 2026-11-10T17:56:12Z
+  Updated: 2026-12-16T18:05:47Z
   Total Products: 0
 - [Naruto](https://gleame.co.in/collections/naruto): - Gleame
-  Updated: 2026-11-10T17:55:59Z
+  Updated: 2026-12-16T18:05:47Z
   Total Products: 4
 - [Baki](https://gleame.co.in/collections/baki): - Gleame
-  Updated: 2026-11-10T17:56:03Z
+  Updated: 2026-12-16T18:05:47Z
   Total Products: 0
 - [Berserk](https://gleame.co.in/collections/berserk): - Gleame
-  Updated: 2026-11-10T17:56:04Z
+  Updated: 2026-12-16T18:05:47Z
   Total Products: 2
 - [Bleach](https://gleame.co.in/collections/bleach): - Gleame
-  Updated: 2026-11-04T13:05:42Z
+  Updated: 2026-12-16T18:05:47Z
   Total Products: 4
 - [Anime Jersey](https://gleame.co.in/collections/anime-jersey): - Gleame
-  Updated: 2026-12-05T12:21:51Z
+  Updated: 2026-12-16T18:05:48Z
   Total Products: 7
 - [CNY Jacket](https://gleame.co.in/collections/cny-jacket)
-  Updated: 2026-12-03T12:21:40Z
+  Updated: 2026-12-16T18:05:48Z
   Total Products: 10
 - [Football Jersey](https://gleame.co.in/collections/football-jersey)
-  Updated: 2026-11-10T17:56:22Z
+  Updated: 2026-12-16T18:05:48Z
   Total Products: 1
 - [Track Pants](https://gleame.co.in/collections/track-pants)
-  Updated: 2026-11-04T13:05:42Z
+  Updated: 2026-12-16T18:05:48Z
   Total Products: 2
 - [Best Seller](https://gleame.co.in/collections/best-seller)
-  Updated: 2026-12-13T12:23:51Z
+  Updated: 2026-12-19T12:20:42Z
   Total Products: 3
 - [Hanfu](https://gleame.co.in/collections/hanfu)
-  Updated: 2026-11-04T13:05:42Z
+  Updated: 2026-12-19T14:29:28Z
   Total Products: 2
 - [Sukuna](https://gleame.co.in/collections/sukuna)
-  Updated: 2026-11-24T12:16:55Z
+  Updated: 2026-12-16T18:05:48Z
   Total Products: 2
 - [Search](https://gleame.co.in/collections/search)
-  Updated: 2026-12-01T12:25:45Z
+  Updated: 2026-12-16T18:05:48Z
   Total Products: 3
 - [Shirt](https://gleame.co.in/collections/shirt)
-  Updated: 2026-12-13T12:23:51Z
+  Updated: 2026-12-19T12:20:42Z
   Total Products: 2
 - [Overcoat](https://gleame.co.in/collections/overcoat)
-  Updated: 2026-12-13T12:23:51Z
+  Updated: 2026-12-16T18:05:48Z
   Total Products: 2
 
 ## Blogs
@@ -683,10 +689,12 @@
   Updated: 2026-11-12T17:34:36Z
 - [Recently Viewed Products](https://gleame.co.in/pages/recently-viewed-products)
   Updated: 2026-11-07T16:10:21Z
-- [Long Coat Size Guide - Men](https://gleame.co.in/pages/long-coat-size-guide): .coat-size-guide { max-width: 900px; margin: 0 auto; padding: 25px 20px; background: #ffffff; color: #171717; font-family: "Helvetica Neue", Helvet...
-  Updated: 2026-12-11T08:34:31Z
-- [Long Coat Size Guide - Women](https://gleame.co.in/pages/copy-of-long-coat-size-guide-men): .coat-size-guide { max-width: 900px; margin: 0 auto; padding: 25px 20px; background: #ffffff; color: #171717; font-family: "Helvetica Neue", Helvet...
-  Updated: 2026-12-11T08:35:54Z
+- [Long Coat Size Guide - Men](https://gleame.co.in/pages/long-coat-size-guide): .coat-size-guide { max-width: 900px; margin: 0 auto; padding: 25px 20px; background: #fff; color: #171717; font-family: "Helvetica Neue", Helvetica...
+  Updated: 2026-12-14T15:19:51Z
+- [Long Coat Size Guide - Women](https://gleame.co.in/pages/copy-of-long-coat-size-guide-men): .coat-size-guide { max-width: 900px; margin: 0 auto; padding: 25px 20px; background: #fff; color: #171717; font-family: "Helvetica Neue", Helvetica...
+  Updated: 2026-12-14T15:22:10Z
+- [Hanfu Size Chart](https://gleame.co.in/pages/hanfu-size-chart): .gleame-size { max-width: 900px; margin: 0 auto; padding: 25px 0; color: #24201e; font-family: Arial, Helvetica, sans-serif; } .gleame-size * { box...
+  Updated: 2026-12-19T15:00:53Z
 
 ## Policies
 
