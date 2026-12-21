@@ -6,26 +6,26 @@
 - Timezone: Europe/Paris
 - Created At: 2026-08-12T13:05:00Z
 - Contact Email: chicetbio@maisoncrepue.com
-- Updated At: 2026-12-14T00:59:17.074Z
+- Updated At: 2026-12-21T01:03:16.770Z
 
 ## Products
 
 - [Baume pousse cheveux crépus | Soin nourrissant Pouss Pouss](https://maisoncrepue.com/products/baume-capillaire-pousse-rapide-cheveux-crepus): Découvrez le baume pousse cheveux crépus Pouss Pouss : beurre de karité, ricin, coco et aloe vera pour nourrir vos cheveux et faciliter le coiffage.
-  Updated: 2026-12-07T10:35:42Z
+  Updated: 2026-12-18T18:20:14Z
   Vendor: Ma boutique
   Product Type: Soins capillaires
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1073/3620/4619/files/image_top_baume_2.png?v=1792083665
   Price: 30,00 € EUR
 - [Shampoing coloration cheveux blancs naturel – SEFUNDUN](https://maisoncrepue.com/products/shampoing-coloration-cheveux-blancs-naturel): Découvrez le shampoing coloration cheveux blancs SEFUNDUN, ses ingrédients et son mode d’emploi. Retrouvez ce soin capillaire chez Maison Crépue.
-  Updated: 2026-11-06T21:20:37Z
+  Updated: 2026-12-18T18:20:15Z
   Vendor: Ma boutique
   Product Type: Soins capillaires
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1073/3620/4619/files/shampoing_coloration_cheveux_blancs_naturel.jpg?v=1788784418
   Price: 23,99 € EUR
 - [Huile anti-chute cheveux naturels – Pouss Pouss fortfiante](https://maisoncrepue.com/products/huile-anti-chute-cheveux-naturels-pouss-pouss): huile anti-chute cheveux naturelsDécouvrez l’huile capillaire Pouss Pouss pour votre routine de soins des cheveux naturels. Conseils d’application et ingrédients chez Maison Crépue.
-  Updated: 2026-12-07T10:46:58Z
+  Updated: 2026-12-18T18:20:15Z
   Vendor: Ma boutique
   Product Type: Soins capillaires
   Availability: Available
@@ -33,28 +33,28 @@
   Price: 20,00 € EUR
 - [spray démêlant cheveux crépus bouclés hydratant  et demelant](https://maisoncrepue.com/products/spray-demelant-cheveux-crepus-boucles-hydratant-et-demelant): spray démêlant cheveux crépus bouclés
 Facilitez le démêlage des cheveux crépus et bouclés avec le spray Pouss Pouss. Découvrez ce soin hydratant et ses conseils d’utilisation.
-  Updated: 2026-12-07T10:49:20Z
+  Updated: 2026-12-18T18:20:15Z
   Vendor: Ma boutique
   Product Type: Soins capillaires
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1073/3620/4619/files/spray_bon.jpg?v=1792781385
   Price: 15,00 € EUR
 - [beurre karité pur peau sèche ultra hydratant et nourrissant](https://maisoncrepue.com/products/beurre-karite-pur-peau-seche): beurre karité pur peau sèche Découvrez le beurre de karité brut et non raffiné Maison Crépue pour nourrir les peaux sèches. Un soin à utiliser sur le corps et les cheveux.
-  Updated: 2026-12-07T11:06:09Z
+  Updated: 2026-12-18T18:20:16Z
   Vendor: Maison Crepue
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1073/3620/4619/files/beurre_karit_pur_peau_s_che.jpg?v=1788790773
   Price: 10,00 € EUR
 - [baume réparateur peaux a imperfections apporte éclat douceur](https://maisoncrepue.com/products/baume-reparateur-peaux-a-imperfections): baume réparateur peaux a imperfections Imaginez appliquer chaque matin un baume fondant aux effluves gourmands de cacao et de mangue, et voir votre peau se transformer : plus douce, plus lumineuneuse
-  Updated: 2026-11-06T21:20:38Z
+  Updated: 2026-12-18T18:20:16Z
   Vendor: Maison Crepue
   Product Type: Soins visage & corps
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1073/3620/4619/files/baume_r_parateur_peaux_a_imperfections.png?v=1788796448
   Price: 25,00 € EUR
 - [soins capillaires naturels cheveux crépus pour la pousse](https://maisoncrepue.com/products/soins-capillaires-naturels-cheveux-crepus): soins capillaires naturels cheveux crépus: Pack Pouss Pouss : 4 soins pour cheveux crépus, frisés ou bouclés. Shampooing 200 ml, baume nourrissant, huile fortifiante et spray hydratant.
-  Updated: 2026-12-07T11:17:11Z
+  Updated: 2026-12-18T18:20:17Z
   Vendor: Maison Crepue
   Product Type: Soins capillaires
   Availability: Available
@@ -63,7 +63,7 @@ Facilitez le démêlage des cheveux crépus et bouclés avec le spray Pouss Pous
 - [ballerines mary jane femme noires](https://maisoncrepue.com/products/ballerines-mary-jane-femme-noires): ballerines mary jane femme noires 
 L'élégance intemporelle des Ballerines Mary Jane
 Certaines chaussures traversent les tendances sans jamais se démoder
-  Updated: 2026-11-06T21:20:38Z
+  Updated: 2026-12-18T18:20:17Z
   Vendor: Maison Crepue
   Product Type: Chaussures
   Availability: Available
@@ -71,7 +71,7 @@ Certaines chaussures traversent les tendances sans jamais se démoder
   Price: 16,99 € EUR
 - [Sandales multicolores femme pointure 41, confortables et elegantes](https://maisoncrepue.com/products/sandales-multicolores-femme-pointure-41): Sandales multicolores femme pointure 41
 sandales plates en semi cuir multicolores 41, decontracté pour femmes pour tous types de saison, même en intérieur,tres confortables
-  Updated: 2026-12-06T23:22:09Z
+  Updated: 2026-12-18T18:20:17Z
   Vendor: Maison Crepue
   Product Type: Chaussures
   Availability: Available
@@ -79,7 +79,7 @@ sandales plates en semi cuir multicolores 41, decontracté pour femmes pour tous
   Price: 17,99 € EUR
 - [Crème pousse volume cheveux crépus frises,tous types cheveux](https://maisoncrepue.com/products/creme-pousse-volume-cheveux-crepus-frises): crème pousse volume cheveux crépus frises
 Révélez le plein potentiel de vos cheveux crépus, bouclés ou défrisés avec crème pousse volume cheveux crépus frises 100% naturel, formulé pour stimuler
-  Updated: 2026-12-07T02:45:16Z
+  Updated: 2026-12-18T18:20:18Z
   Vendor: Maison Crepue
   Product Type: Soins capillaires
   Availability: Available
@@ -87,28 +87,28 @@ Révélez le plein potentiel de vos cheveux crépus, bouclés ou défrisés avec
   Price: 15,99 € EUR
 - [gelée de lin miel cheveux secs et  abimés, hydrate et demèle en profon](https://maisoncrepue.com/products/gelee-de-lin-miel-cheveux-secs): gelée de lin miel cheveux secs
 Vos cheveux crépus méritent une hydratation à la hauteur de leur beauté. La Gelée Hydratante Gel de Lin & Miel de Maison Crépue est un soin 100% naturel
-  Updated: 2026-11-06T21:20:38Z
+  Updated: 2026-12-18T18:20:18Z
   Vendor: Maison Crépue
   Product Type: Soin capillaire
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1073/3620/4619/files/gel_e_de_lin_miel_cheveux_secs.png?v=1788797177
   Price: 13,50 € EUR
 - [nettoyant visage curcuma,contre les imperfections, taches points noirs](https://maisoncrepue.com/products/nettoyant-visage-curcuma): nettoyant visage curcuma🟠 Jaysuing Brightening Facial Cleanser — 100mlUn nettoyant visage éclat qui combine la puissance du curcuma, de l’eau de rose et de l’acide kojique pour une sans tâches
-  Updated: 2026-11-06T21:20:39Z
+  Updated: 2026-12-18T18:20:20Z
   Vendor: Jaysuing
   Product Type: Soin visage
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1073/3620/4619/files/nettoyant_visage_curcuma.jpg?v=1788805222
   Price: 9,99 € EUR
 - [sérum pousse rapide au batana - cheveux doux, volumineux et forts](https://maisoncrepue.com/products/serum-pousse-rapide-au-batana-50-ml): sérum pousse rapide au batana -Sérum-Huile à l'Huile de Batana de Maison Crépue — stimule la pousse, nourrit et réduit la casse des cheveux crépus, bouclés et défrisés. 50ml.
-  Updated: 2026-11-06T21:20:39Z
+  Updated: 2026-12-18T18:20:20Z
   Vendor: Maison Crépue
   Product Type: Soin capillaire
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1073/3620/4619/files/s_rum_pousse_rapide_au_batana_50_ml.png?v=1788808927
   Price: 9,99 € EUR
 - [crème visage curcuma anti-taches-50 g pour une peau lumineuse et sans](https://maisoncrepue.com/products/creme-visage-curcuma-anti-taches): crème visage curcuma anti-taches-Illuminez votre teint avec la Turmeric Face Cream de Maison Crépue — une crème visage enrichie au curcuma bio, formulée pour unifier le teint, minimiser les
-  Updated: 2026-11-06T21:20:39Z
+  Updated: 2026-12-18T18:20:21Z
   Vendor: Maison Crépue
   Product Type: Soin visage
   Availability: Available
@@ -116,7 +116,7 @@ Vos cheveux crépus méritent une hydratation à la hauteur de leur beauté. La 
   Price: 3,99 € EUR
 - [savon anti taches au curcurma, contre les taches pigmentaires](https://maisoncrepue.com/products/savon-curcuma-eclat-teint): savon anti taches au curcurma
 Offrez à votre peau un soin purifiant et réparateur avec le Savon Éclat au Curcuma de Maison Crépue — un savon artisanal enrichi en curcuma, aux vertus
-  Updated: 2026-12-07T11:20:31Z
+  Updated: 2026-12-18T18:20:21Z
   Vendor: Maison Crépue
   Product Type: Soin corps
   Availability: Available
@@ -124,7 +124,7 @@ Offrez à votre peau un soin purifiant et réparateur avec le Savon Éclat au Cu
   Price: 5,00 € EUR
 - [serviette microfibre sèche naturellement les cheveux, les rend doux](https://maisoncrepue.com/products/serviette-microfibre-cheveux-sechage-rapide): serviette microfibre sèche naturellement les cheveux
 Prenez soin de vos cheveux dès la sortie de la douche avec la Serviette Microfibre Séchage rapide -  ultra-douce,elle absorbe l'eau rapidement
-  Updated: 2026-11-06T21:20:39Z
+  Updated: 2026-12-18T18:20:22Z
   Vendor: Maison Crépue
   Product Type: Accessoire cheveux
   Availability: Available
@@ -132,14 +132,14 @@ Prenez soin de vos cheveux dès la sortie de la douche avec la Serviette Microfi
   Price: 9,99 € EUR
 - [appareil massage cuir chevelu stimulateur pousse](https://maisoncrepue.com/products/appareil-de-massage-cuir-chevelu-silicone-rose): appareil massage cuir chevelu stimulateur pousse
 Sublimez votre routine capillaire avec l'Appareil de Massage Cuir Chevelu en Silicone Rose — un masseur doux
-  Updated: 2026-11-06T21:20:39Z
+  Updated: 2026-12-18T18:20:22Z
   Vendor: Maison Crépue
   Product Type: Accessoire cheveux
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1073/3620/4619/files/image_appreil_de_masage_rose_cheveux.webp?v=1787834204
   Price: 7,99 € EUR
 - [sac demi-lune beige anses dorées avec jolie design décontractée et chc](https://maisoncrepue.com/products/sac-demi-lune-beige-anses-dorees): sac demi-lune beige anses dorées👜 Sac Demi-Lune Beige — Anses DoréesUn sac tendance et élégant en forme de demi-lune, avec des anses dorées qui apportent une touche chic et sophistiquée à
-  Updated: 2026-11-06T21:20:40Z
+  Updated: 2026-12-18T18:20:23Z
   Vendor: Maison Crépue
   Product Type: Sac
   Availability: Available
@@ -147,21 +147,21 @@ Sublimez votre routine capillaire avec l'Appareil de Massage Cuir Chevelu en Sil
   Price: 14,99 € EUR
 - [Serviette microfibre séchage rapide cheveux absorbante et douce](https://maisoncrepue.com/products/serviette-microfibre-sechage-rapide-cheveux): Serviette microfibre séchage rapide cheveux
  adieu aux serviettes éponge qui abîment vos cheveux ! La Serviette Microfibre Turban Absorbant de Maison Crépue est spécialement conçue pour les cheveux
-  Updated: 2026-11-06T21:20:40Z
+  Updated: 2026-12-18T18:20:23Z
   Vendor: Maison Crepue
   Product Type: Accessoire Capillaire
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1073/3620/4619/files/Serviette_microfibre_s_chage_rapide_cheveux.jpg?v=1788807976
   Price: 6,99 € EUR
 - [appareil massage cuir chevelu stimulateur pousse de cheveux](https://maisoncrepue.com/products/appareil-massage-cuir-chevelu-stimulateur-pousse): appareil massage cuir chevelu stimulateur pousseOffrez à votre cuir chevelu le soin qu'il mérite avec l'Appareil de Massage Cuir Chevelu de Maison Crépue — conçu pour stimuler la circulation sanguine, favoriser la pousse et réduire les tensions au quotidien.appareil massage cuir chevelu stimulateur poussePourquoi masser son cuir chevelu ? Stimule la pousse — active la microcirculation sanguine au niveau des follicules pileux Réduit les pellicules — exfolie doucement le cuir chevelu Détente et relaxe — parfait après une longue journée Facilite la pénétration des soins — idéal utilisé avec une huile capillaire Caractéristiques Silicone doux et flexible Pointes souples anti-douleur Utilisable sur cheveux secs ou mouillés Compact et léger — idéal pour les voyages Livraison Standard Colissimo : 4 à 6 jours ouvrables Express : 2 à 3 jours ouvrables Livraison offerte dès 65€ d'achat
-  Updated: 2026-11-06T21:20:40Z
+  Updated: 2026-12-18T18:20:23Z
   Vendor: Maison Crepue
   Product Type: Accessoire Capillaire
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1073/3620/4619/files/APPAREIL_DE_MASSAGE_72f2bc3e-b6c3-473b-a66d-66715fe9bd54.png?v=1792781388
   Price: 9,99 € EUR
 - [bonnet satin protection cheveux nuit, rend les cheveux doux et soignes](https://maisoncrepue.com/products/bonnet-en-satin-de-protection-cheveux-rose): bonnet satin protection cheveux nuit Protégez vos cheveux chaque nuit avec notre Bonnet en Satin Rose de Maison Crépue — conçu pour préserver l'hydratation, réduire les frisottis et protéger vos
-  Updated: 2026-11-06T21:20:40Z
+  Updated: 2026-12-18T18:20:24Z
   Vendor: Maison Crepue
   Product Type: Accessoires capillaires
   Availability: Available
@@ -169,21 +169,21 @@ Sublimez votre routine capillaire avec l'Appareil de Massage Cuir Chevelu en Sil
   Price: 6,99 € EUR
 - [soin visage a imperfections au curcuma pour une peau éclatante sans ta](https://maisoncrepue.com/products/lot-de-soins-visage-au-curcuma-peaux-a-imperfections): soin visage a imperfections au curcuma
 Offrez à votre peau le meilleur du curcuma avec notre lot de soins visage, spécialement conçu pour les peaux à imperfections, taches et boutons. Le curcuma est
-  Updated: 2026-11-06T21:20:40Z
+  Updated: 2026-12-18T18:20:24Z
   Vendor: Maison Crepue
   Product Type: Soins visage
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1073/3620/4619/files/gammesoivisageaucurcume.jpg?v=1787614457
   Price: 15,00 € EUR
 - [Poudre baobab bio complément naturel 250g – Maison Crépue](https://maisoncrepue.com/products/poudre-de-baobab-bio-complement-naturel-250g): Poudre baobab bio complément naturel 250g : exceptionnellement riche en vitamine C, calcium et fibres. Booste l’immunité, nourrit les cheveux et unifie le teint. 100% naturel.
-  Updated: 2026-11-06T21:20:40Z
+  Updated: 2026-12-18T18:20:25Z
   Vendor: Maison Crépue
   Product Type: Compléments naturels
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1073/3620/4619/files/poudre_baobab_bio_compl_ment_naturel.png?v=1789128916
   Price: 15,00 € EUR
 - [Feuilles hibiscus bio complément naturel 250g – Maison Crépue](https://maisoncrepue.com/products/feuilles-dhibiscus-bio-complement-naturel-250g): Feuilles hibiscus bio complément naturel 250g : riches en antioxydants et vitamine C. Stimulent la pousse des cheveux, unifient le teint et renforcent l’immunité. 100% naturel.
-  Updated: 2026-11-06T21:20:40Z
+  Updated: 2026-12-18T18:20:25Z
   Vendor: Maison Crépue
   Product Type: Compléments naturels
   Availability: Available
@@ -191,56 +191,56 @@ Offrez à votre peau le meilleur du curcuma avec notre lot de soins visage, spé
   Price: 15,00 € EUR
 - [poudre moringa bio complément naturel pour des cheveux plus longs](https://maisoncrepue.com/products/poudre-de-moringa-bio-complement-naturel-250g): poudre moringa bio complément naturel
 La Poudre de Moringa Bio Maison Crépue est l'un des superaliments les plus complets au monde. Surnommé « l'arbre miracle », le moringa est utilisé depuis des
-  Updated: 2026-11-06T21:20:40Z
+  Updated: 2026-12-18T18:20:26Z
   Vendor: Maison Crépue
   Product Type: Compléments naturels
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1073/3620/4619/files/poudredemoringa.png?v=1787345592
   Price: 15,00 € EUR
 - [STOP — Formation complète en soins capillaires pour cheveux crépus | Fabrication, recettes, conseils et bonus - Maison Crepue](https://maisoncrepue.com/products/stop-formation-complete-en-soins-capillaires-pour-cheveux-crepus-fabrication-recettes-conseils-et-bonus-1): STOP aux routines choisies au hasard. Comprenez les cheveux crépus, apprenez à fabriquer vos soins et construisez une routine adaptée à vos besoins. Et pourquoi pas transformer votre savoir-faire en activité ?Le programme de la formation Module 1 — Comprendre les cheveux crépus et leurs caractéristiques Module 2 — Les actifs et nutriments essentiels pour la pousse et le volume Module 3 — Matériel nécessaire et bonnes pratiques de fabrication Module 4 — Fabriquer une crème hydratante pour cheveux naturels Module 5 — Fabriquer un leave-in fortifiant, pousse et volume Module 6 — Gestes du quotidien et coiffures protectrices Module 7 — Construire sa routine capillaire personnalisée Module 8 — Séances d’accompagnement et de coaching personnalisé En complémentCadeau : 3 fiches recettes 100 % naturelles.Annexes : glossaire, FAQ, répertoire d’ingrédients, lecture INCI, routine saisonnière, étiquette produit, fiche vierge, vente et auto-évaluation.Format : formation numérique. Les modalités d’accès et d’accompagnement sont à préciser avant la mise en vente. - Maison Crepue
-  Updated: 2026-11-06T21:20:41Z
+  Updated: 2026-12-18T18:20:26Z
   Vendor: Maison Crépue
   Product Type: Formation numérique
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1073/3620/4619/files/imagedegardefinale.png?v=1790533130
   Price: 29,99 € EUR
 - [Pack Miracle Pouss Pouss à 35 € | Maison Crépue](https://maisoncrepue.com/products/offre-novembre-pack-miracle-pouss-pouss): Pack Miracle Pouss Pouss à 35 € : baume et spray achetés, huile fortifiante et appareil de massage offerts. Pour deux packs, un shampooing offert en plus.
-  Updated: 2026-11-06T21:20:41Z
+  Updated: 2026-12-18T18:20:27Z
   Vendor: Maison Crepue
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1073/3620/4619/files/PROMONOVEMBRE_-_Copie.jpg?v=1792773878
   Price: 35,00 € EUR
 - [Pack Miracle Pouss Pouss novembre à 35 € | Maison Crépue](https://maisoncrepue.com/products/pack-miracle-pouss-pouss-novembre-2-achetes-2-offerts): Pack Miracle Pouss Pouss à 35 € : baume 30 €, spray 5 € au lieu de 15 €, huile et appareil de massage offerts. Du 1er au 30 novembre.
-  Updated: 2026-12-07T09:54:10Z
+  Updated: 2026-12-18T18:20:27Z
   Vendor: Maison Crepue
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1073/3620/4619/files/1000297879_d4d10357-461a-4d11-a4de-a40c1f00230a.png?v=1796594431
   Price: 35,00 € EUR
 - [Shampooing Pouss Pouss 3 en 1 – 200 ml | Maison Crépue](https://maisoncrepue.com/products/shampooing-pouss-pouss-3-en-1-200-ml): Découvrez le shampooing Pouss Pouss 3 en 1 de 200 ml : nettoyant, fortifiant et stimulant, pour compléter votre routine capillaire Maison Crépue.
-  Updated: 2026-11-06T21:20:41Z
+  Updated: 2026-12-18T18:20:28Z
   Vendor: Maison Crepue
   Product Type: Shampooing
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1073/3620/4619/files/shampoingbon.jpg?v=1792781697
   Price: 20,00 € EUR
 - [Pack familial Miracle Pouss Pouss à 70 € | Maison Crépue](https://maisoncrepue.com/products/pack-familial-miracle-pouss-pouss-novembre-2-packs-achetes-5-produits-offerts): Pack familial Pouss Pouss : 2 baumes et 2 sprays, avec 2 huiles, 2 appareils de massage et un shampooing 200 ml offerts. Offre novembre à 70 €.
-  Updated: 2026-11-03T17:45:45Z
+  Updated: 2026-12-18T18:20:28Z
   Vendor: Maison Crepue
   Product Type: Soins capillaires
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1073/3620/4619/files/PROMONOVEMBRE_-_Copie.jpg?v=1792773878
   Price: 70,00 € EUR
 - [Huiles naturelles pour cheveux crépus | Maison Crépue](https://maisoncrepue.com/products/le-pouvoir-des-huiles-naturelles-sur-les-cheveux-crepus): Découvrez 27 huiles et actifs naturels pour cheveux crépus : conseils d’utilisation, précautions, routines et cinq recettes maison avec Maison Crépue.
-  Updated: 2026-11-06T21:20:41Z
+  Updated: 2026-12-18T18:20:28Z
   Vendor: Maison Crepue
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1073/3620/4619/files/Le_pouvoir_des_huiles_naturelles_Maison_Crepue_page_01.png?v=1793181288
   Price: 9,99 € EUR
 - [Sac Bandoulière Femme Téléphone Cuir](https://maisoncrepue.com/products/ef-909668e794ab86e7c7c856b5eb6fb17053e4802fd8570c8b03310e9cc3ffc270): Livraison prévue entre 20 et 30 jours.
-  Updated: 2026-12-09T17:31:41Z
+  Updated: 2026-12-18T18:20:30Z
   Vendor: Maison Crepue
   Product Type: Sac
   Availability: Available
@@ -248,150 +248,150 @@ La Poudre de Moringa Bio Maison Crépue est l'un des superaliments les plus comp
   - [Sac pour téléphone / Bleu](https://maisoncrepue.com/products/ef-909668e794ab86e7c7c856b5eb6fb17053e4802fd8570c8b03310e9cc3ffc270?variant=59152953540939)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/1073/3620/4619/files/O1CN01ImIizs2EtN9YXW6bX__2217469648802-0-cib.jpg?v=1793964991
-    Price: 19,13 € EUR
+    Price: 23,54 € EUR
   - [Ensemble de sacs à bandoulière / Jaune](https://maisoncrepue.com/products/ef-909668e794ab86e7c7c856b5eb6fb17053e4802fd8570c8b03310e9cc3ffc270?variant=59152953573707)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/1073/3620/4619/files/O1CN01XWdinC2EtN9XS7iRI__2217469648802-0-cib.jpg?v=1793964991
-    Price: 24,77 € EUR
+    Price: 30,44 € EUR
   - [Mini porte-monnaie rond / Rose](https://maisoncrepue.com/products/ef-909668e794ab86e7c7c856b5eb6fb17053e4802fd8570c8b03310e9cc3ffc270?variant=59152953606475)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/1073/3620/4619/files/O1CN01TIp66B2EtN9OmLew1__2217469648802-0-cib.jpg?v=1793964991
-    Price: 6,75 € EUR
+    Price: 8,30 € EUR
   - [Sac pour téléphone / Noir](https://maisoncrepue.com/products/ef-909668e794ab86e7c7c856b5eb6fb17053e4802fd8570c8b03310e9cc3ffc270?variant=59152953639243)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/1073/3620/4619/files/O1CN01DOsMwj2EtN9WLrYd1__2217469648802-0-cib.jpg?v=1793964992
-    Price: 19,13 € EUR
+    Price: 23,54 € EUR
   - [Mini porte-monnaie rond / Noir](https://maisoncrepue.com/products/ef-909668e794ab86e7c7c856b5eb6fb17053e4802fd8570c8b03310e9cc3ffc270?variant=59152953672011)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/1073/3620/4619/files/O1CN01LzJcyD2EtN9XYkqmT__2217469648802-0-cib.jpg?v=1793964991
-    Price: 6,75 € EUR
+    Price: 8,30 € EUR
   - [Ensemble de sacs à bandoulière / Rose](https://maisoncrepue.com/products/ef-909668e794ab86e7c7c856b5eb6fb17053e4802fd8570c8b03310e9cc3ffc270?variant=59152953704779)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/1073/3620/4619/files/O1CN019cFshl1WajuG1kDFI__2200742872805-0-cib.jpg?v=1793964991
-    Price: 24,77 € EUR
+    Price: 30,44 € EUR
   - [Ensemble de sacs à bandoulière / Rouge](https://maisoncrepue.com/products/ef-909668e794ab86e7c7c856b5eb6fb17053e4802fd8570c8b03310e9cc3ffc270?variant=59152953737547)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/1073/3620/4619/files/O1CN01gtlQ5T2EtN9UMUqml__2217469648802-0-cib.jpg?v=1793964992
-    Price: 24,77 € EUR
+    Price: 30,44 € EUR
   - [Sac pour téléphone / Jaune](https://maisoncrepue.com/products/ef-909668e794ab86e7c7c856b5eb6fb17053e4802fd8570c8b03310e9cc3ffc270?variant=59152953770315)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/1073/3620/4619/files/O1CN01zL4Kak2EtN9X5XckT__2217469648802-0-cib.jpg?v=1793964991
-    Price: 19,13 € EUR
+    Price: 23,54 € EUR
   - [Mini porte-monnaie rond / Vert](https://maisoncrepue.com/products/ef-909668e794ab86e7c7c856b5eb6fb17053e4802fd8570c8b03310e9cc3ffc270?variant=59152953803083)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/1073/3620/4619/files/O1CN018LP8ka2EtN9YKgYmL__2217469648802-0-cib.jpg?v=1793964992
-    Price: 6,75 € EUR
+    Price: 8,30 € EUR
   - [Ensemble de sacs à bandoulière / Bleu](https://maisoncrepue.com/products/ef-909668e794ab86e7c7c856b5eb6fb17053e4802fd8570c8b03310e9cc3ffc270?variant=59152953835851)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/1073/3620/4619/files/O1CN01APidn32EtN9YXZBvG__2217469648802-0-cib.jpg?v=1793964992
-    Price: 24,77 € EUR
+    Price: 30,44 € EUR
   - [Mini porte-monnaie rond / Abricot](https://maisoncrepue.com/products/ef-909668e794ab86e7c7c856b5eb6fb17053e4802fd8570c8b03310e9cc3ffc270?variant=59152953868619)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/1073/3620/4619/files/O1CN01xMTtbi1wrqmq0IYu9__3841116362-0-cib.jpg?v=1793964991
-    Price: 6,75 € EUR
+    Price: 8,30 € EUR
   - [Sac pour téléphone / Abricot](https://maisoncrepue.com/products/ef-909668e794ab86e7c7c856b5eb6fb17053e4802fd8570c8b03310e9cc3ffc270?variant=59152953901387)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/1073/3620/4619/files/O1CN014Qg1nU2EtN9WAloiD__2217469648802-0-cib.jpg?v=1793964991
-    Price: 19,13 € EUR
+    Price: 23,54 € EUR
   - [Sac pour téléphone / Rouge](https://maisoncrepue.com/products/ef-909668e794ab86e7c7c856b5eb6fb17053e4802fd8570c8b03310e9cc3ffc270?variant=59152953934155)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/1073/3620/4619/files/O1CN019CpUHU2EtN9TF2mBS__2217469648802-0-cib.jpg?v=1793964991
-    Price: 19,13 € EUR
+    Price: 23,54 € EUR
   - [Ensemble de sacs à bandoulière / Noir](https://maisoncrepue.com/products/ef-909668e794ab86e7c7c856b5eb6fb17053e4802fd8570c8b03310e9cc3ffc270?variant=59152953966923)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/1073/3620/4619/files/O1CN01UGC7VU1Waju6lvOAe__2200742872805-0-cib.jpg?v=1793964991
-    Price: 24,77 € EUR
+    Price: 30,44 € EUR
   - [Ensemble de sacs à bandoulière / Violet](https://maisoncrepue.com/products/ef-909668e794ab86e7c7c856b5eb6fb17053e4802fd8570c8b03310e9cc3ffc270?variant=59152953999691)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/1073/3620/4619/files/O1CN01i4pW552EtN9YKhphf__2217469648802-0-cib_a808289e-0b95-4ad1-b193-a7da8372d00d.jpg?v=1793964991
-    Price: 24,77 € EUR
+    Price: 30,44 € EUR
   - [Sac pour téléphone / Violet](https://maisoncrepue.com/products/ef-909668e794ab86e7c7c856b5eb6fb17053e4802fd8570c8b03310e9cc3ffc270?variant=59152954032459)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/1073/3620/4619/files/O1CN01Lw1KVA2EtN9Z6mTKN__2217469648802-0-cib.jpg?v=1793964991
-    Price: 19,13 € EUR
+    Price: 23,54 € EUR
   - [Ensemble de sacs à bandoulière / Vert](https://maisoncrepue.com/products/ef-909668e794ab86e7c7c856b5eb6fb17053e4802fd8570c8b03310e9cc3ffc270?variant=59152954065227)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/1073/3620/4619/files/O1CN01QwlDDE2EtN9Z6ljeW__2217469648802-0-cib.jpg?v=1793964991
-    Price: 24,77 € EUR
+    Price: 30,44 € EUR
   - [Sac pour téléphone / Rose](https://maisoncrepue.com/products/ef-909668e794ab86e7c7c856b5eb6fb17053e4802fd8570c8b03310e9cc3ffc270?variant=59152954097995)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/1073/3620/4619/files/O1CN01mqskWX2EtN9U1rGSJ__2217469648802-0-cib.jpg?v=1793964991
-    Price: 19,13 € EUR
+    Price: 23,54 € EUR
   - [Mini porte-monnaie rond / Bleu](https://maisoncrepue.com/products/ef-909668e794ab86e7c7c856b5eb6fb17053e4802fd8570c8b03310e9cc3ffc270?variant=59152954130763)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/1073/3620/4619/files/O1CN01mbDT2f2EtN9WAlLXW__2217469648802-0-cib.jpg?v=1793964991
-    Price: 6,75 € EUR
+    Price: 8,30 € EUR
   - [Mini porte-monnaie rond / Violet](https://maisoncrepue.com/products/ef-909668e794ab86e7c7c856b5eb6fb17053e4802fd8570c8b03310e9cc3ffc270?variant=59152954163531)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/1073/3620/4619/files/O1CN01SvUlHd2EtN9X5V4hS__2217469648802-0-cib.jpg?v=1793964991
-    Price: 6,75 € EUR
+    Price: 8,30 € EUR
   - [Ensemble de sacs à bandoulière / Abricot](https://maisoncrepue.com/products/ef-909668e794ab86e7c7c856b5eb6fb17053e4802fd8570c8b03310e9cc3ffc270?variant=59152954196299)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/1073/3620/4619/files/O1CN01WbeYoV2EtN9WLslSk__2217469648802-0-cib.jpg?v=1793964992
-    Price: 24,77 € EUR
+    Price: 30,44 € EUR
   - [Sac pour téléphone / Vert](https://maisoncrepue.com/products/ef-909668e794ab86e7c7c856b5eb6fb17053e4802fd8570c8b03310e9cc3ffc270?variant=59152954229067)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/1073/3620/4619/files/O1CN01yNP0CJ2EtN9Z6l8D2__2217469648802-0-cib.jpg?v=1793964992
-    Price: 19,13 € EUR
+    Price: 23,54 € EUR
   - [Mini porte-monnaie rond / Jaune](https://maisoncrepue.com/products/ef-909668e794ab86e7c7c856b5eb6fb17053e4802fd8570c8b03310e9cc3ffc270?variant=59152954261835)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/1073/3620/4619/files/O1CN01WNuRTA1wrqmoZUNTx__3841116362-0-cib.jpg?v=1793964991
-    Price: 6,75 € EUR
+    Price: 8,30 € EUR
   - [Mini porte-monnaie rond / Rouge](https://maisoncrepue.com/products/ef-909668e794ab86e7c7c856b5eb6fb17053e4802fd8570c8b03310e9cc3ffc270?variant=59152954294603)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/1073/3620/4619/files/O1CN013bx0Ml2EtN9X5WLoM__2217469648802-0-cib.jpg?v=1793964991
-    Price: 6,75 € EUR
+    Price: 8,30 € EUR
 - [Pack Fête des célibataires  – baume pousse et volume ,spray hydratant et appareil de massage](https://maisoncrepue.com/products/pack-fete-des-celibataires-11-novembre): Le 11 novembre, prenez un moment pour vousDécouvrez le pack Fête des célibataires Maison Crépue : trois essentiels réunis à 20 €, pour vous faire plaisir ou offrir une attention.Votre pack comprend Un baume de 250 ml Un spray de 100 ml Un appareil de massage Édition limitée à 10 packs, dans la limite des stocks disponibles.Les trois articles sont inclus dans le prix du pack.
-  Updated: 2026-11-11T15:31:36Z
+  Updated: 2026-12-18T18:20:30Z
   Vendor: Maison Crépue
   Product Type: Pack
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1073/3620/4619/files/pack-celibataires-20261109-00.jpg?v=1794220635
   Price: 20,00 € EUR
 - [Pack Pouss-Pouss Black Friday — appareil de massage et bonnet en satin offerts - Maison Crepue](https://maisoncrepue.com/products/pack-pouss-pouss-black-friday): Votre pack Pouss-Pouss spécial Black FridayQuatre soins complémentaires pour accompagner la routine des cheveux crépus, frisés ou bouclés : laver, hydrater, démêler et nourrir vos longueurs.Offre du 26 novembre à 20 h au 1er décembre 2026Prix du pack : 75 €. Offre Black Friday prévue : −60 % avec le code BLACKFRIDAYPOUSSPOUSS, soit 30 €, du 26 novembre 2026 à 20 h au 1er décembre 2026 à 23 h 59, heure de Paris. Cette réduction remplace les −30 % sur le pack : les deux pourcentages ne s’additionnent pas.Deux cadeaux offertsUn appareil de massage du cuir chevelu et un bonnet en satin offerts pour chaque pack acheté avec le code pendant l’offre. Les cadeaux sont joints au colis lors de sa préparation ; il n’est pas nécessaire de les ajouter au panier.Les quatre soins du packBaume nourrissant et protecteur Miracle Pouss-PoussUn soin riche pour nourrir les cheveux secs, aider à retenir l’hydratation et protéger les longueurs. Il apporte douceur et souplesse tout en aidant à limiter la casse.Huile fortifiante Pouss-PoussÀ utiliser en massage du cuir chevelu selon les indications du produit. Elle accompagne le soin des cheveux fragiles et complète la routine pour des longueurs bien entretenues.Spray hydratant et démêlant Pouss-PoussUn geste pratique pour hydrater les cheveux et faciliter le démêlage. Il aide à défaire les nœuds en douceur et à limiter la casse liée au coiffage.Shampooing Pouss-Pouss 3 en 1 — 200 mlLe soin lavant de 200 ml complète le baume, l’huile et le spray du pack. Respectez les indications figurant sur son étiquette.Comment utiliser votre routine ?Commencez par le shampooing, puis hydratez et démêlez avec le spray, nourrissez les longueurs avec le baume et complétez avec l’huile selon les indications de chaque soin. Les résultats varient selon les cheveux et la régularité de la routine. - Maison Crepue
-  Updated: 2026-11-19T16:52:54Z
+  Updated: 2026-12-18T18:20:30Z
   Vendor: Maison Crépue
   Product Type: Pack de soins capillaires
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1073/3620/4619/files/pack-black-friday-cadeaux-29cc8210.png?v=1794502059
   Price: 75,00 € EUR
 - [Baume à lèvres teinté à la myrtille](https://maisoncrepue.com/products/tinted-lip-balm-blueberry): Vous rêvez de cette teinte baies parfaite ? Ce baume tient ses promesses ! Sa délicieuse formule légère fond parfaitement sur vos lèvres, laissant derrière elle une magnifique teinte myrtille et un éclat naturel et radieux. Adoptez votre beauté tout en faisant un choix conscient — élaboré à partir d'ingrédients 100 % végétaliens et emballé dans un emballage écologique, ce baume est véritablement un essentiel beauté. Hydrate en profondeur Ajoute une teinte naturelle aux lèvres Offre un fini brillant 100 % naturel et végétalien Fabriqué en Estonie Utilisation : Appliquer sur des lèvres propres selon vos envies. Parfait pour être utilisé comme un baume à lèvres nourrissant avant d'appliquer un rouge à lèvres ou comme une finition brillante sur un baume à lèvres ou un crayon à lèvres. Hydroxystearic/Linolenic/OleicPolyglycerides, Olea Europaea (Olive) Fruit Oil, Ricinus Communis (Castor) Seed Oil, Glycerin, Polyglyceryl-3 Diisostearate, Hydrogenated Castor Oil, Candelilla Cera, Aroma (Flavor), CI 77019/Mica, Dipalmitoyl Hydroxyproline, CI77163/Bismuth Oxychloride, CI 77491/Iron Oxide, Tocopherol (Vitamin E), Stevia Rebaudiana (Sweetleaf) Extract Ingrédients d'origine 100 % naturelle. La liste des ingrédients peut changer. Pour la liste des ingrédients la plus récente et la plus précise, veuillez vous référer à l'emballage du produit. Sans parabène / Sans sulfate / Sans silicone / Végétalien / Sans alcool / Sans allergène UE / Sans cruauté / Ingrédients minimaux
-  Updated: 2026-11-15T11:37:01Z
+  Updated: 2026-12-18T18:20:31Z
   Vendor: Magrada Organic Cosmetics
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1073/3620/4619/files/Tooniv-huulepalsam-tekstuur-768x1024-1.jpg?v=1794699418
   Price: 12,14 € EUR
 - [Après-shampoing à la fleur de tilleul et à l’extrait de bouleau nordique – 250 ml](https://maisoncrepue.com/products/linden-flower-conditioner-with-nordic-birch-extract-250ml): Profitez des moments de l'été toute l'année. Cet après-shampoing se caractérise par une composition de plantes nordiques efficaces qui soutient et accélère la pousse naturelle des cheveux. La composition soyeuse et crémeuse de l'après-shampoing se répartit uniformément sur les cheveux, laissant derrière elle un léger arôme de miel – comme une chaude nuit de juillet. L'extrait de bouleau nordique hydrate et adoucit les cheveux, les rendant faciles à coiffer. L'extrait d'aloès biologique a un effet apaisant sur le cuir chevelu et prévient le dessèchement des pointes. La composition d'extraits végétaux confère aux cheveux une brillance saine, les protège des traitements thermiques et préserve la pigmentation des follicules pileux, aidant les cheveux à rester vifs et élastiques. Cet après-shampoing léger convient à toute la famille pour un usage quotidien. Extrait de fleur de tilleul nordique a un effet hydratant et adoucissant adapté aux cuirs chevelus sensibles ou irrités. L'extrait de bouleau nordique biologique stimule la circulation du cuir chevelu et renforce les racines, accélérant ainsi la pousse naturelle des cheveux. L'extrait d'aloès biologique a un effet profondément apaisant et hydratant sur la peau. L'aloès est bien connu pour sa richesse en vitamines A, C et E, en acide folique et en collagène. Ingrédients : Aqua, Cetearyl Alcohol, Cetrimonium Chloride, Glycerin, Behentrimonium Methosulfate, Parfum, Cetyl Alcohol, Betula Alba (Birch) Leaf Exract*, Aloe Barbadensis (Aloe Vera) Extract*, Butylene Glycol, Alcohol, Tilia Cordata (Linden Flower) Extract, Phenoxyethanol, Ethylhexylglycerin, Potassium Sorbate, Sodium Benzoate, Hexyl Cinnamal, Geraniol *Ingrédient biologique certifié COSMOS Ingrédients d'origine naturelle : 92,77%. La liste des ingrédients peut être modifiée. Veuillez consulter l'emballage pour la liste des ingrédients mise à jour et la plus précise. sans parabènes / sans sulfates / sans silicones / végétalien / non testé sur les animaux / fait à la main / avec une liste minimale d'ingrédients
-  Updated: 2026-11-15T11:37:03Z
+  Updated: 2026-12-18T18:20:31Z
   Vendor: Magrada Organic Cosmetics
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1073/3620/4619/files/6.jpg?v=1794699419
   Price: 18,89 € EUR
 - [Shampoing solide à la fleur de tilleul et à l’extrait de bouleau nordique - Maison Crepue](https://maisoncrepue.com/products/solid-linden-flower-shampoo-with-nordic-birch-extract): Doux pour vos cheveux et pour l'environnement. Le concentré de shampoing solide durera plus longtemps, tandis que l'emballage est en aluminium recyclé. Le shampoing richement moussant protège et revitalise, adoucissant et hydratant le cuir chevelu ainsi que les cheveux. L'extrait de bouleau nordique biologique stimule la circulation sanguine du cuir chevelu et renforce les racines, accélérant ainsi la croissance naturelle des cheveux. Le shampoing est idéal pour les femmes, les hommes et les enfants pour un usage quotidien, et convient également aux cuirs chevelus sensibles et délicats. L'extrait de bouleau nordique, le beurre de cacao et les inflorescences d'herbes séchées créent un trio puissant qui non seulement nettoie, mais rend également les cheveux plus vifs et plus volumineux, sans oublier le parfum doux et miellé qui ajoute des notes sucrées à votre journée. Les fleurs de tilleul séchées ont un effet antioxydant et anti-inflammatoire sur la peau. Le beurre de cacao contient de nombreux acides gras essentiels qui contribuent à améliorer la fonction protectrice de la peau. La Pro-Vitamine B5 ajoute une élasticité saine et de la brillance aux cheveux et améliore la structure des cheveux traités. Ingrédients : Sodium Coco-Sulfate, Cetearyl Alcohol, Glyceryl Stearate, Parfum, Theobroma Cacao (Cocoa) Seed Butter, Betula Alba (Birch) Leaf Extract*, Polyquaternium-7, Aqua, Panthenol, Distearoylethyl Dimonium Chloride, Alcohol, Tilia Cordata (Linden) Flower, Glycerin, Hexyl Cinnamal, Geraniol. *Ingrédient Biologique Certifié COSMOS Ingrédients d'origine naturelle : 96,5%. La liste des ingrédients peut être modifiée. Veuillez consulter l'emballage pour la liste des ingrédients la plus récente et la plus précise. sans parabène / sans SLS / sans silicone / vegan / sans cruauté / fabriqué à la main / ingrédients minimalistes - Maison Crepue
-  Updated: 2026-11-21T23:38:21Z
+  Updated: 2026-12-18T18:20:32Z
   Vendor: Magrada Organic Cosmetics
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1073/3620/4619/files/7-1.jpg?v=1795304282
   Price: 18,89 € EUR
 - [Coffret de soins capillaires au romarin](https://maisoncrepue.com/products/hair-care-set-rosemary): L'ensemble de soins capillaires comprend un shampooing naturel au romarin qui favorise la croissance des cheveux et apaise le cuir chevelu, et un après-shampooing au romarin, qui contient beaucoup d'acides gras utiles. Le shampooing naturel au romarin contient des tensioactifs doux qui forment une mousse crémeuse et sont doux pour la peau. La pro-vitamine B5, qui fortifie les cheveux, aide à réduire les dommages capillaires et les pointes cassées. Les après-shampooings naturels Nurme sont riches en acides gras bénéfiques et possèdent des propriétés hydratantes et lissantes. L'après-shampooing forme une couche protectrice sur les follicules pileux. L'huile essentielle de romarin favorise la croissance des cheveux, aide à soulager les problèmes de cuir chevelu sec et de pellicules, et a un effet apaisant sur les démangeaisons du cuir chevelu. APPLICATION : Lavez vos cheveux avec le shampooing, répétez le lavage si nécessaire. Appliquez une petite quantité d'après-shampooing et laissez agir 1 à 2 minutes. Il peut également être massé sur le cuir chevelu pour l'hydrater. Rincez abondamment à l'eau. L'après-shampooing Nurme est assez épais et vous n'en avez pas besoin de beaucoup. Lorsque la bouteille est vide au dernier tiers, nous recommandons d'ajouter un peu d'eau pour faciliter l'utilisation. 0 % de SLS (Sodium Lauryl Sulfate) et de SLES (Sodium Lauryl Ether Sulfate) 0 % de parabènes Nurme est une marque de cosmétiques originaire d'Estonie. Nurme valorise le bien-être physique et spirituel ainsi que l'harmonie avec la nature. Nurme ne fait aucun compromis sur les ingrédients et la qualité. Chaque savon, crème, shampooing, huile – tous les produits de la gamme sont fabriqués à la main, en utilisant uniquement les meilleures matières premières. Les cosmétiques Nurme sont sans cruauté animale et composés à 100 % d'ingrédients naturels.
-  Updated: 2026-11-15T11:37:05Z
+  Updated: 2026-12-18T18:20:32Z
   Vendor: Nurme
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1073/3620/4619/files/hair-care-set-rosemary-8a1e2fad.jpg?v=1794699421
   Price: 36,44 € EUR
 - [Masque capillaire à la rhubarbe et à l’huile de ricin – 250 ml](https://maisoncrepue.com/products/rhubarb-hair-mask-with-castor-oil-250-ml): Volumineux, brillants, sains – nous avons créé une collection de soins capillaires professionnels pour que vous puissiez profiter de beaux cheveux comme en salon, tous les jours. Le masque capillaire primé d'une médaille d'or (Pure Beauty Global Awards 2021 Winner) est conçu pour nourrir et hydrater intensément les cheveux secs et abîmés. Le masque capillaire à la rhubarbe avec de l'huile de ricin et de l'huile de macadamia chouchoute, ravive et lisse les cheveux abîmés. La vitalité des plantes a un effet équilibrant et nourrissant. Les soins naturels améliorent la structure capillaire et réduisent les dommages, ajoutant une brillance captivante aux cheveux. La composition soyeuse et crémeuse donnera aux cheveux une fraîcheur printanière et l'arôme juteux de la rhubarbe. Grâce à ses propriétés anti-inflammatoires et antibactériennes, l'extrait de racine de rhubarbe apaise le cuir chevelu sensible et irrité. L'huile de macadamia est riche en acides gras et en potassium, ce qui rendra vos cheveux plus forts et plus faciles à coiffer. L'huile de macadamia contient des antioxydants qui aident les cheveux à se remettre des impacts environnementaux néfastes. L'huile de ricin a un effet antimicrobien, ce qui aide à réduire les pellicules et d'autres problèmes de cuir chevelu qui détériorent la santé des cheveux. La vitamine E contenue dans l'huile hydrate les racines capillaires et donne aux cheveux une brillance saine. Ingrédients : Aqua, Cetearyl Alcohol, Cetrimonium Chloride, Behentrimonium Methosulfate, Macadamia Ternifolia (Macadamia) Seed Oil, Ricinus Communis (Ricin) Seed Oil, Cetyl Alcohol, Hydrolyzed Wheat Protein, Hydrolyzed Wheat Starch, Parfum, Butylene Glycol, Rheum Palmatum (Rhubarbe) Root Extract, Triethanolamine, Phenoxyethanol, Ethylhexylglycerin Ingrédients d'origine naturelle : 94,16%. La liste des ingrédients peut être modifiée. Veuillez consulter l'emballage pour la liste des ingrédients la plus récente et la plus précise. sans parabène / sans sulfate / sans silicone / végétalien / sans alcool / sans allergènes de l'UE / sans cruauté / fait à la main / avec une liste minimale d'ingrédients.
-  Updated: 2026-11-15T11:37:07Z
+  Updated: 2026-12-18T18:20:33Z
   Vendor: Magrada Organic Cosmetics
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1073/3620/4619/files/rhubarb-hair-mask-with-castor-oil-250-ml-248f8c40.jpg?v=1794699422
   Price: 22,94 € EUR
 - [Pack Pousse Noël – Trio Pousse et contre la chute de cheveux - Maison Crepue](https://maisoncrepue.com/products/pack-pousse-noel): Un Noël tout en douceur pour vos cheveux À offrir ou à s’offrir, le Pack Pousse Noël réunit trois essentiels Pouss Pouss pour accompagner vos moments de soin pendant les fêtes. Le trio à 24,99 € · Stock limité Votre trio de Noël 1 baume capillaire Pouss Pouss 1 spray démêlant Pouss Pouss 1 huile capillaire Pouss Pouss Cette année, glissez un moment de soin au pied du sapin. Trois essentiels réunis dans une seule offre, pour faire plaisir avec Maison Crépue. Offre disponible dans la limite des stocks disponibles. Découvrez la vidéo du Pack Pousse Noël. - Maison Crepue
-  Updated: 2026-12-07T10:02:30Z
+  Updated: 2026-12-18T18:20:33Z
   Vendor: Maison Crépue
   Product Type: Pack de soins capillaires
   Availability: Available
@@ -401,67 +401,67 @@ La Poudre de Moringa Bio Maison Crépue est l'un des superaliments les plus comp
 ## Collections
 
 - [Page d’accueil](https://maisoncrepue.com/collections/frontpage): - Maison Crepue
-  Updated: 2026-12-06T23:17:06Z
+  Updated: 2026-12-17T12:36:14Z
   Total Products: 9
 - [Gamme capillaire miracle pouss pouss](https://maisoncrepue.com/collections/womens-casual-wear-example-products): Découvrez la gamme capillaire Pouss Pouss : baume, huile et spray démêlant pour accompagner votre routine de soins des cheveux crépus et bouclés.
-  Updated: 2026-12-11T19:00:23Z
+  Updated: 2026-12-19T19:00:07Z
   Total Products: 9
 - [MODE](https://maisoncrepue.com/collections/mode): Explorez l’univers mode de Maison Crépue. Découvrez notre sélection et trouvez les pièces qui accompagnent votre style au quotidien.
-  Updated: 2026-11-14T11:07:57Z
+  Updated: 2026-12-17T12:36:15Z
   Total Products: 2
 - [PARFUMS](https://maisoncrepue.com/collections/parfums): Découvrez les parfums sélectionnés par Maison Crépue. Explorez les fiches pour choisir une fragrance selon vos envies et vos habitudes.
-  Updated: 2026-11-14T11:07:57Z
+  Updated: 2026-12-17T12:36:15Z
   Total Products: 3
 - [SOINS DE VISAGE](https://maisoncrepue.com/collections/soins-de-visage): Découvrez les soins du visage Maison Crépue. Consultez les ingrédients et les conseils d’utilisation pour composer une routine adaptée à vos besoins.
-  Updated: 2026-12-06T23:20:26Z
+  Updated: 2026-12-17T12:36:15Z
   Total Products: 3
 - [Sacs à main](https://maisoncrepue.com/collections/accessoires): - Maison Crepue
-  Updated: 2026-12-11T19:00:23Z
+  Updated: 2026-12-19T19:00:07Z
   Total Products: 4
 - [ACCESSOIRES](https://maisoncrepue.com/collections/accessoires-1): - Maison Crepue
-  Updated: 2026-11-14T11:07:57Z
+  Updated: 2026-12-17T12:36:16Z
   Total Products: 2
 - [Nos petits prix](https://maisoncrepue.com/collections/sold-out-liquidation): Découvrez les petits prix Maison Crépue : parfums Chogan, soins au curcuma, accessoires capillaires et mode à prix réduit. Stocks limités.
-  Updated: 2026-12-06T23:20:26Z
+  Updated: 2026-12-17T12:36:16Z
   Total Products: 13
 - [EVENTS HITS ET OFFRES SPECIALES](https://maisoncrepue.com/collections/events-hits-et-offres-speciales): Découvrez et vivez nos éventements et  nos offres promotionnelles et produits en réduction. - Maison Crépue
-  Updated: 2026-12-06T23:17:06Z
+  Updated: 2026-12-17T12:36:16Z
   Total Products: 15
 - [Gamme Soin Visage au Curcuma — Peaux à Imperfections](https://maisoncrepue.com/collections/gamme-soin-visage-curcuma): Découvrez notre gamme complète de soins visage au curcuma, spécialement formulée pour les peaux à imperfections, taches et boutons. Le curcuma est reconnu pour
-  Updated: 2026-12-06T23:20:56Z
+  Updated: 2026-12-17T12:36:16Z
   Total Products: 3
 - [Complements alimentaires naturels](https://maisoncrepue.com/collections/complements-alimentaires-naturels): - Maison Crepue
-  Updated: 2026-11-14T11:07:57Z
+  Updated: 2026-12-17T12:36:16Z
   Total Products: 3
 - [Offre Duo](https://maisoncrepue.com/collections/offre-duo): Profitez de notre offre exclusive : 1 acheté, le 2ème à -50% ! - Maison Crepue
-  Updated: 2026-11-14T11:07:57Z
+  Updated: 2026-12-17T12:36:17Z
   Total Products: 1
 - [crèmes corps 100% naturels](https://maisoncrepue.com/collections/cremes-corps-100-naturels): - Maison Crepue
-  Updated: 2026-11-01T13:42:43Z
+  Updated: 2026-12-17T12:36:17Z
   Total Products: 1
 - [Formation 1 / Prenez soin de vos cheveux crépus](https://maisoncrepue.com/collections/formation): Explorez les formations Maison Crépue sur les soins des cheveux crépus, les recettes et la fabrication de soins capillaires.
-  Updated: 2026-11-14T11:07:58Z
+  Updated: 2026-12-17T12:36:17Z
   Total Products: 1
 - [Hydratation & Nutrition](https://maisoncrepue.com/collections/hydratation-nutrition): Des soins hydratants et nourrissants pour révéler tout le potentiel de vos cheveux crépus. Gelées, crèmes et compléments pour une chevelure souple et éclatante. - Maison Crepue
-  Updated: 2026-11-15T01:14:06Z
+  Updated: 2026-12-17T12:36:17Z
   Total Products: 9
 - [Anti-casse & Fortifiant](https://maisoncrepue.com/collections/anti-casse-fortifiant): Vos cheveux crépus méritent une protection solide. Cette sélection rassemble les soins les plus puissants pour stopper la casse, renforcer la fibre capillaire et fortifier le cuir chevelu en profondeur.Formulés à base d'ingrédients naturels riches en protéines et nutriments essentiels — moringa, hibiscus, batana — ces produits nourrissent vos cheveux de l'intérieur pour leur redonner résistance et élasticité. Réduit la casse et la fragilité Renforce la fibre capillaire Stimule un cuir chevelu sain Idéal pour les cheveux crépus et frisés fragilisés - Maison Crepue
-  Updated: 2026-11-01T13:45:11Z
+  Updated: 2026-12-17T12:36:17Z
   Total Products: 2
 - [Pousse & Longueur](https://maisoncrepue.com/collections/pousse-longueur): Stimulez la pousse et favorisez la longueur de vos cheveux crépus avec notre sélection de soins naturels boosteurs de croissance. - Maison Crepue
-  Updated: 2026-12-06T22:37:54Z
+  Updated: 2026-12-17T12:36:17Z
   Total Products: 5
 - [Protection nocturne](https://maisoncrepue.com/collections/protection-nocturne): Préservez vos cheveux crépus et bouclés pendant la nuit grâce à nos produits de protection nocturne : bonnets en satin, serviettes microfibre et soins coiffants adaptés. - Maison Crepue
-  Updated: 2026-11-14T11:07:58Z
+  Updated: 2026-12-17T12:36:18Z
   Total Products: 4
 - [Routine complète crépue](https://maisoncrepue.com/collections/routine-complete-crepue): Découvrez notre sélection complète de produits pour une routine capillaire crépue de A à Z : soins lavants, hydratants, coiffants et accessoires pour des cheveux crépus sains, définis et sublimés. - Maison Crepue
-  Updated: 2026-12-06T22:37:54Z
+  Updated: 2026-12-17T12:36:18Z
   Total Products: 18
 - [Formation 2 / Le pouvoir des huiles sur les cheveux](https://maisoncrepue.com/collections/courses)
-  Updated: 2026-11-14T11:07:58Z
+  Updated: 2026-12-17T12:36:18Z
   Total Products: 1
 - [Labo soft](https://maisoncrepue.com/collections/labo-soft): Ça mouline au labo… découvrez nos nouvelles idées !Retrouvez les produits pour vos préparations cosmétiques maison et vos créations DIY.
-  Updated: 2026-11-14T11:07:58Z
+  Updated: 2026-12-17T12:36:18Z
   Total Products: 0
 
 ## Blogs
@@ -852,6 +852,18 @@ La Poudre de Moringa Bio Maison Crépue est l'un des superaliments les plus comp
   - [Massage du cuir chevelu : un rituel de détente doux](https://maisoncrepue.com/blogs/actualites/massage-cuir-chevelu-noel): Massage du cuir chevelu : un rituel de détente doux
     Updated: 2026-12-12T08:00:04Z
     Author: Edith FEUMOE
+  - [Hyperpigmentation : préparer sa peau aux fêtes en douceur](https://maisoncrepue.com/blogs/actualites/hyperpigmentation-photos-fetes): Hyperpigmentation : préparer sa peau aux fêtes en douceur
+    Updated: 2026-12-14T08:00:03Z
+    Author: Edith FEUMOE
+  - [Peau noire en hiver : une hydratation adaptée](https://maisoncrepue.com/blogs/actualites/peau-noire-metissee-hiver-hydratation): Peau noire en hiver : une hydratation adaptée
+    Updated: 2026-12-16T08:00:02Z
+    Author: Edith FEUMOE
+  - [Maquillage de fêtes sur peau foncée : quelles couleurs ?](https://maisoncrepue.com/blogs/actualites/maquillage-fetes-peaux-foncees): Maquillage de fêtes sur peau foncée : quelles couleurs ?
+    Updated: 2026-12-18T08:00:07Z
+    Author: Edith FEUMOE
+  - [Cadeau beauté de Noël : découvrez le Pack Pousse Noël](https://maisoncrepue.com/blogs/actualites/cadeau-noel-pack-pousse-noel): Cadeau beauté de Noël : découvrez le Pack Pousse Noël
+    Updated: 2026-12-20T08:00:03Z
+    Author: Edith FEUMOE
   - [Comment Faire Revivre Vos Cheveux Après un Traitement Chimiques](https://maisoncrepue.com/blogs/actualites/comment-faire-revivre-vos-cheveux-apres-un-traitement-chimiques): Comment Faire Revivre Vos Cheveux Après un Traitement Chimiques
     Updated: 2026-11-30T08:02:11Z
     Author: User
@@ -869,6 +881,15 @@ La Poudre de Moringa Bio Maison Crépue est l'un des superaliments les plus comp
     Author: User
   - [Comment Transformer ses Cheveux avec des Masques Naturels Ridée pour un Massage Efficace](https://maisoncrepue.com/blogs/actualites/comment-transformer-ses-cheveux-avec-des-masques-naturels-ridee-pour-un-massage-efficace): Comment Transformer ses Cheveux avec des Masques Naturels Ridée pour un Massage Efficace
     Updated: 2026-12-12T08:00:56Z
+    Author: User
+  - [10 Produits Incontournables pour Sublimer Vos Boucles Sublimer sa Texture](https://maisoncrepue.com/blogs/actualites/10-produits-incontournables-pour-sublimer-vos-boucles-sublimer-sa-texture): 10 Produits Incontournables pour Sublimer Vos Boucles Sublimer sa Texture
+    Updated: 2026-12-14T08:02:08Z
+    Author: User
+  - [Évolution des Coiffures Tendance dans la Société: Analyse des Tendances Actuelles](https://maisoncrepue.com/blogs/actualites/evolution-des-coiffures-tendance-dans-la-societe-analyse-des-tendances-actuelles): Évolution des Coiffures Tendance dans la Société: Analyse des Tendances Actuelles
+    Updated: 2026-12-16T08:02:35Z
+    Author: User
+  - [Questions Fréquentes sur l'histoire du Dessert Botté: Comment S'adapter à Chaque Saison Observer les variations historiques](https://maisoncrepue.com/blogs/actualites/questions-frequentes-sur-lhistoire-du-dessert-botte-comment-sadapter-a-chaque-saison-observer-les-variations-historiques): Questions Fréquentes sur l'histoire du Dessert Botté: Comment S'adapter à Chaque Saison Observer les variations historiques
+    Updated: 2026-12-19T08:01:06Z
     Author: User
 
 ## Store Pages
