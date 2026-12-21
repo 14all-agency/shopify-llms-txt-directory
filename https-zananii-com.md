@@ -6,12 +6,12 @@
 - Timezone: Asia/Karachi
 - Created At: 2024-09-30T18:36:55Z
 - Contact Email: info@zananii.com
-- Updated At: 2026-12-14T00:45:11.973Z
+- Updated At: 2026-12-21T00:45:32.122Z
 
 ## Products
 
 - [Sky Blue Button-Down Set – Safari Collection by Zananii](https://zananii.com/products/safari): Sky blue dobby viscose button-down top with culottes. A soft and easy outfit made for relaxed, everyday wear.
-  Updated: 2026-11-17T18:42:35Z
+  Updated: 2026-12-16T17:25:04Z
   Vendor: Zananii by KAH
   Product Type: 
   Availability: Available
@@ -32,7 +32,7 @@
     Availability: Available
     Price: Rs 7,799.00 PKR
 - [Black Ribbon-Striped Set – Dastoor by Zananii](https://zananii.com/products/dastoor): Dastoor by Zananii features a black ribbon-striped cotton shirt with relaxed pants. A chic and timeless set crafted for comfort and modern style.
-  Updated: 2026-11-10T00:50:35Z
+  Updated: 2026-12-16T17:25:05Z
   Vendor: Zananii by KAH
   Product Type: 
   Availability: Available
@@ -53,7 +53,7 @@
     Availability: Available
     Price: Rs 5,370.00 PKR
 - [Light Denim Co-ord Set – Qabil Collection by Zananii](https://zananii.com/products/qabil): Light blue denim outfit with short shirt and loose pants. A casual and comfortable co-ord set for a simple everyday look.
-  Updated: 2026-11-09T18:45:31Z
+  Updated: 2026-12-16T17:25:05Z
   Vendor: Zananii by KAH
   Product Type: 
   Availability: Available
@@ -74,7 +74,7 @@
     Availability: Available
     Price: Rs 7,499.00 PKR
 - [Kaftan Shirt – Saakht Collection by Zananii](https://zananii.com/products/saakht): Viscose linen kaftan shirt with tassel and ruffle details. A soft, easy-fit outfit for casual or semi-formal wear.
-  Updated: 2026-11-09T18:46:21Z
+  Updated: 2026-12-16T17:25:05Z
   Vendor: Zananii by KAH
   Product Type: 
   Availability: Available
@@ -140,7 +140,7 @@
     Availability: Available
     Price: Rs 6,999.00 PKR
 - [Powder Blue Embroidered Set – Maahe Collection by Zananii](https://zananii.com/products/maahe): Powder blue cotton linen outfit with embroidered booti and tulip shalwar. A soft, stylish set blending comfort with a traditional touch.
-  Updated: 2026-11-12T11:29:31Z
+  Updated: 2026-12-16T17:25:06Z
   Vendor: Zananii by KAH
   Product Type: 
   Availability: Available
@@ -161,7 +161,7 @@
     Availability: Available
     Price: Rs 5,290.00 PKR
 - [Linen Set – Jogan Collection by Zananii](https://zananii.com/products/jogan): Linen outfit with jogi-style top and wide-leg shalwar. Soft, breathable, and easy to wear for relaxed everyday style.
-  Updated: 2026-11-14T15:13:46Z
+  Updated: 2026-12-16T17:25:06Z
   Vendor: Zananii by KAH
   Product Type: 
   Availability: Available
@@ -247,7 +247,7 @@
     Image: https://cdn.shopify.com/s/files/1/0801/3919/0465/files/Black_Color_-_Jogan_First_View.webp?v=1784908809
     Price: Rs 5,500.00 PKR
 - [Velvet Blazer Set – Baaghi Collection by Zananii](https://zananii.com/products/baaghi): Velvet blazer and wide-leg trouser set. Soft and stylish outfit that pairs comfort with a polished, modern look.
-  Updated: 2026-11-09T14:02:36Z
+  Updated: 2026-12-16T17:25:06Z
   Vendor: Zananii by KAH
   Product Type: 
   Availability: Available
@@ -298,7 +298,7 @@
     Availability: Available
     Price: Rs 9,520.00 PKR
 - [Black Grip Linen Set – Simt Collection by Zananii](https://zananii.com/products/simt): Black grip linen kurta with block print and wide-leg shalwar. A soft and comfortable outfit for both summer and winter wear.
-  Updated: 2026-11-09T15:37:22Z
+  Updated: 2026-12-16T17:25:06Z
   Vendor: Zananii by KAH
   Product Type: 
   Availability: Available
@@ -319,7 +319,7 @@
     Availability: Available
     Price: Rs 7,999.00 PKR
 - [Co-ord Set – Mannat Collection by Zananii](https://zananii.com/products/mannat): Slub viscose outfit with relaxed shirt and bootleg pants. A comfortable set made for a bold everyday look.
-  Updated: 2026-11-09T18:55:10Z
+  Updated: 2026-12-16T17:25:07Z
   Vendor: Zananii by KAH
   Product Type: 
   Availability: Available
@@ -370,7 +370,7 @@
     Availability: Available
     Price: Rs 5,500.00 PKR
 - [White Embroidered Ensemble – Andaleeb by Zananii](https://zananii.com/products/full-white-kurta-with-white-embroidery): White lawn cotton kurta with delicate embroidery and susi shalwar. A graceful Andaleeb design by Zananii for timeless, refined everyday wear.
-  Updated: 2026-11-11T20:39:45Z
+  Updated: 2026-12-16T17:25:07Z
   Vendor: Zananii by KAH
   Product Type: 
   Availability: Available
@@ -421,7 +421,7 @@
     Availability: Not Available
     Price: Rs 2,625.00 PKR
 - [White & Maroon Embroidered Lawn Set – Andaleeb by Zananii](https://zananii.com/products/white-with-maroon-embroidery): Elegant white lawn ensemble with maroon embroidery and susi shalwar. The Andaleeb set by Zananii blends heritage craftsmanship with timeless grace.
-  Updated: 2026-11-11T07:12:40Z
+  Updated: 2026-12-16T17:25:07Z
   Vendor: Zananii by KAH
   Product Type: 
   Availability: Available
@@ -472,7 +472,7 @@
     Availability: Not Available
     Price: Rs 2,625.00 PKR
 - [Grey Short Shirt & Boho Shalwar – Dam Hama Dam by Zananii](https://zananii.com/products/grey-short-shirt-with-butterfly-shalwar): Grey reshmi kurta with susi details paired with a boho shalwar. Soft premium lawn outfit offering comfort and a classic everyday look.
-  Updated: 2026-11-14T04:12:21Z
+  Updated: 2026-12-16T17:25:07Z
   Vendor: Zananii by KAH
   Product Type: 
   Availability: Available
@@ -508,7 +508,7 @@
     Availability: Available
     Price: Rs 12,199.00 PKR
 - [Striped Lawn Shirt & Boho Shalwar – Dam Hama Dam by Zananii](https://zananii.com/products/stripes-shirt-with-butterfly-shalwar): A soft striped lawn shirt with a boho shalwar. DHD-04 made from breathable fabric in yellow and blue tones—comfortable outfit for everyday summer wear.
-  Updated: 2026-11-12T16:17:26Z
+  Updated: 2026-12-16T17:25:08Z
   Vendor: Zananii by KAH
   Product Type: 
   Availability: Available
@@ -529,7 +529,7 @@
     Availability: Available
     Price: Rs 9,999.00 PKR
 - [Ajrak Coat & Boho Shalwar – Dam Hama Dam by Zananii](https://zananii.com/products/ajrak-coat-and-mustard-butterfly-shalwar): Experience heritage redefined with our Ajrak Coat & Boho Shalwar. Handcrafted cotton elegance inspired by Sindhi artistry and timeless charm.
-  Updated: 2026-11-10T17:10:27Z
+  Updated: 2026-12-16T17:25:08Z
   Vendor: Zananii by KAH
   Product Type: 
   Availability: Available
@@ -715,7 +715,7 @@
     Image: https://cdn.shopify.com/s/files/1/0801/3919/0465/files/Black_Shalwar_-_DHD_02.webp?v=1784036986
     Price: Rs 4,400.00 PKR
 - [Gohar 3-Piece Lawn Suit – Gohar Collection by Zananii](https://zananii.com/products/3-piece-suit): Ivory self lawn suit with farshi shalwar and tie-dye dupatta. Soft cotton fabric with lace and embroidered details for a traditional look.
-  Updated: 2026-11-15T10:04:11Z
+  Updated: 2026-12-16T17:25:08Z
   Vendor: Zananii by KAH
   Product Type: 
   Availability: Available
@@ -736,7 +736,7 @@
     Availability: Available
     Price: Rs 11,475.00 PKR
 - [Black & Sea Green Co-ord Set – MAYA Collection by Zananii](https://zananii.com/products/aqua-cord): Two-piece co-ord set in black and sea green Irish cotton with soft net detail. A breathable outfit for a simple and refined everyday look.
-  Updated: 2026-11-18T21:46:26Z
+  Updated: 2026-12-16T17:25:09Z
   Vendor: Zananii by KAH
   Product Type: 
   Availability: Available
@@ -757,7 +757,7 @@
     Availability: Available
     Price: Rs 11,100.00 PKR
 - [Beige Co-ord Set in Irish Cotton – MAYA Collection by Zananii](https://zananii.com/products/beige-cord): Black and beige co-ord set made from soft Irish cotton with net detail. A comfortable two-piece outfit perfect for daily or casual wear.
-  Updated: 2026-11-11T08:57:40Z
+  Updated: 2026-12-16T17:25:09Z
   Vendor: Zananii by KAH
   Product Type: 
   Availability: Available
@@ -778,7 +778,7 @@
     Availability: Available
     Price: Rs 11,400.00 PKR
 - [Maroon Kaftan & Beige Net Jacket – Raqs Collection by Zananii](https://zananii.com/products/maroon-kaftan-with-beige-net-jacket): Maroon malai lawn kaftan with a beige net jacket. A soft, flowing outfit that pairs comfort with a modern, graceful look.
-  Updated: 2026-11-12T14:29:21Z
+  Updated: 2026-12-16T17:25:09Z
   Vendor: Zananii by KAH
   Product Type: 
   Availability: Available
@@ -799,7 +799,7 @@
     Availability: Available
     Price: Rs 8,840.00 PKR
 - [Black & White Tie-Dye Skirt Set – Raqs Collection by Zananii](https://zananii.com/products/raqs-01): Black and white tie-dye skirt with tank top and net jacket. Made from soft malai lawn and net for a stylish and comfortable look.
-  Updated: 2026-11-09T22:21:01Z
+  Updated: 2026-12-16T17:25:10Z
   Vendor: Zananii by KAH
   Product Type: 
   Availability: Available
@@ -820,7 +820,7 @@
     Availability: Available
     Price: Rs 11,699.00 PKR
 - [Ajrak Detail Shirt – Zoya Collection by Zananii](https://zananii.com/products/black-button-down-with-ajrak-collar-pockets): Timeless shirt with Ajrak pocket detailing. The Zoya Collection by Zananii redefines elegance with heritage-inspired style.
-  Updated: 2026-11-11T13:43:06Z
+  Updated: 2026-12-16T17:25:10Z
   Vendor: Zananii by KAH
   Product Type: 
   Availability: Available
@@ -886,7 +886,7 @@
     Availability: Available
     Price: Rs 4,799.00 PKR
 - [Flapper Pants – Taab Collection by Zananii](https://zananii.com/products/flapper-pants): Taab flapper pants made from soft slub viscose. Light, breathable, and easy to style for a relaxed and comfortable everyday look.
-  Updated: 2026-12-12T15:10:36Z
+  Updated: 2026-12-16T17:25:11Z
   Vendor: Zananii by KAH
   Product Type: 
   Availability: Available
@@ -1012,7 +1012,7 @@
     Image: https://cdn.shopify.com/s/files/1/0801/3919/0465/files/Mustard_-_Taab_First_View.webp?v=1784116506
     Price: Rs 2,400.00 PKR
 - [Olive Green Embroidered Kurta – Ramz Collection by Zananii](https://zananii.com/products/olive-green-kurta-with-white-pants): Breezy olive green mul cotton kurta with white embroidery and button detailing. A timeless piece from the Ramz Collection, crafted for everyday elegance.
-  Updated: 2026-11-15T21:17:38Z
+  Updated: 2026-12-16T17:25:11Z
   Vendor: Zananii by KAH
   Product Type: 
   Availability: Available
@@ -1033,7 +1033,7 @@
     Availability: Available
     Price: Rs 7,800.00 PKR
 - [Off-White Chicken Kari Set – Laaj Collection by Zananii](https://zananii.com/products/laaj-01): Off-white chicken kari set with mustard embroidery, tassels, and white pants. A timeless piece from Zananii’s Laaj Collection.
-  Updated: 2026-11-10T01:02:56Z
+  Updated: 2026-12-16T17:25:12Z
   Vendor: Zananii by KAH
   Product Type: 
   Availability: Available
@@ -1054,7 +1054,7 @@
     Availability: Available
     Price: Rs 10,500.00 PKR
 - [Sleeveless Cream Chicken Kurta – Laaj Collection by Zananii](https://zananii.com/products/sleeveless-cream-chicken-kurta-with-white-pants): Sleeveless cream cotton chicken kurta with tassel accents and soft white pants. A timeless piece from Zananii’s Laaj Collection.
-  Updated: 2026-11-13T11:46:11Z
+  Updated: 2026-12-16T17:25:12Z
   Vendor: Zananii by KAH
   Product Type: 
   Availability: Available
@@ -1075,7 +1075,7 @@
     Availability: Available
     Price: Rs 6,125.00 PKR
 - [Lime Green Chicken Kurta – Laaj Collection by Zananii](https://zananii.com/products/lime-green-chicken-kurta-with-white-pants): Lime green embroidered chicken cotton kurta with pearl details and organza accents. A graceful ensemble from Zananii’s Laaj Collection.
-  Updated: 2026-11-10T01:48:16Z
+  Updated: 2026-12-16T17:25:13Z
   Vendor: Zananii by KAH
   Product Type: 
   Availability: Available
@@ -1181,7 +1181,7 @@
     Image: https://cdn.shopify.com/s/files/1/0801/3919/0465/files/Laaj_03_-_Blue_Color_First_View.webp?v=1784736395
     Price: Rs 11,899.00 PKR
 - [White Cotton Lawn Kurta with Peach Embroidery – Andaleeb by Zananii](https://zananii.com/products/white-kurta-with-peach-embroidery-on-neckline): A soft white cotton lawn kurta featuring delicate peach embroidery on the neckline. Simple, elegant, and perfect for effortless everyday style.
-  Updated: 2026-11-16T23:39:51Z
+  Updated: 2026-12-16T17:25:13Z
   Vendor: Zananii by KAH
   Product Type: 
   Availability: Available
@@ -1202,7 +1202,7 @@
     Availability: Available
     Price: Rs 5,850.00 PKR
 - [White Kalidar Kurta – Andaleeb Collection by Zananii](https://zananii.com/products/plain-white-kurta-with-brown-piping-and-buttons): White lawn cotton kurta with brown piping and button details. A refined piece from Zananii’s Andaleeb Collection, blending simplicity with timeless charm.
-  Updated: 2026-11-16T14:59:10Z
+  Updated: 2026-12-16T17:25:13Z
   Vendor: Zananii by KAH
   Product Type: 
   Availability: Available
@@ -1223,7 +1223,7 @@
     Availability: Available
     Price: Rs 5,100.00 PKR
 - [Yellow Mul Cotton Kurta – Ramz Collection by Zananii](https://zananii.com/products/mustard-with-off-white-chicken-lace): Soft yellow self-textured mul cotton kurta with white chicken lace and elegant button detailing. From Zananii’s Ramz Collection – light, airy, and timeless.
-  Updated: 2026-11-09T15:19:36Z
+  Updated: 2026-12-16T17:25:14Z
   Vendor: Zananii by KAH
   Product Type: 
   Availability: Available
@@ -1244,7 +1244,7 @@
     Availability: Available
     Price: Rs 6,000.00 PKR
 - [Maroon Malai Lawn Kurta with Colorful Buttons – Ramz by Zananii](https://zananii.com/products/maroon-long-kurta-with-colorful-buttons): Stay effortlessly elegant in this maroon malai lawn kurta. Soft, comfy, and detailed with colorful buttons — perfect for everyday wear with a refined touch.
-  Updated: 2026-11-15T12:39:21Z
+  Updated: 2026-12-16T17:25:14Z
   Vendor: Zananii by KAH
   Product Type: 
   Availability: Available
@@ -1265,7 +1265,7 @@
     Availability: Available
     Price: Rs 6,599.00 PKR
 - [White Button-Down Shirt – Zoya Collection by Zananii](https://zananii.com/products/zoya-02): A relaxed white self-lawn shirt with a gents collar and cuffed sleeves. The Zya Collection by Zananii brings effortless sophistication to everyday wear.
-  Updated: 2026-11-09T17:11:02Z
+  Updated: 2026-12-16T17:25:15Z
   Vendor: Zananii by KAH
   Product Type: 
   Availability: Available
@@ -1286,7 +1286,7 @@
     Availability: Available
     Price: Rs 3,799.00 PKR
 - [White Mul Lawn Kurta Shirt – Zoya Collection by Zananii](https://zananii.com/products/white-shirt-with-light-dark-blue-piping-on-it): A short white mul lawn kurta with a mandarin collar and neat piping. The Zoya Collection by Zananii offers timeless comfort and effortless everyday style.
-  Updated: 2026-11-21T00:54:26Z
+  Updated: 2026-12-16T17:25:15Z
   Vendor: Zananii by KAH
   Product Type: 
   Availability: Available
@@ -1307,7 +1307,7 @@
     Availability: Available
     Price: Rs 3,799.00 PKR
 - [Linen Button-Down Shirt – Zoya Collection by Zananii](https://zananii.com/products/black-button-down-shirt-with-blue-lace-finishing): A breezy linen shirt with blue lace finishing, cuffed sleeves, and crisp detailing. The Zoya Collection blends modern elegance with everyday comfort.
-  Updated: 2026-11-19T03:53:30Z
+  Updated: 2026-12-16T17:25:15Z
   Vendor: Zananii by KAH
   Product Type: 
   Availability: Available
@@ -1373,7 +1373,7 @@
     Availability: Available
     Price: Rs 3,799.00 PKR
 - [Linen Button-Down Shirt with Silver Buttons – Zoya by Zananii](https://zananii.com/products/zoya-05): Stay effortlessly chic in this linen shirt featuring a mandarin collar and silver buttons. Soft, airy, and perfect for a relaxed, elegant look.
-  Updated: 2026-11-12T19:09:07Z
+  Updated: 2026-12-16T17:25:15Z
   Vendor: Zananii by KAH
   Product Type: 
   Availability: Available
@@ -1439,7 +1439,7 @@
     Availability: Available
     Price: Rs 3,799.00 PKR
 - [Crop Top & Striped Butterfly Shalwar – Dam Hama Dam by Zananii](https://zananii.com/products/dhd-03): Elevate your style with our crop top and striped shalwar. A flowy lawn outfit blending modern elegance with effortless comfort by Zananii.
-  Updated: 2026-11-11T22:26:41Z
+  Updated: 2026-12-16T17:25:16Z
   Vendor: Zananii by KAH
   Product Type: 
   Availability: Available
@@ -1595,7 +1595,7 @@
     Availability: Available
     Price: Rs 3,199.00 PKR
 - [Butter Yellow Kurta Set – Ramz Collection by Zananii](https://zananii.com/products/ramz-03): Lightweight butter yellow self cotton kurta with pearl buttons and handmade tassels. A graceful piece from Zananii’s Ramz Collection for effortless charm.
-  Updated: 2026-11-11T21:09:55Z
+  Updated: 2026-12-16T17:25:16Z
   Vendor: Zananii by KAH
   Product Type: 
   Availability: Available
@@ -1616,7 +1616,7 @@
     Availability: Available
     Price: Rs 5,500.00 PKR
 - [Khusbakht Couture KCT-01 – Nude Beige Formal 3-Piece Ensemble](https://zananii.com/products/khusbakht-couture-kct-01): KCT-01 is a soft nude beige 3-piece formal outfit featuring an embroidered Korean silk long net shirt, silk bottoms, and a pure silk dupatta with embellishments.
-  Updated: 2026-11-13T13:06:36Z
+  Updated: 2026-12-16T17:25:16Z
   Vendor: Zananii by KAH
   Product Type: 
   Availability: Available
@@ -1662,7 +1662,7 @@
     Image: https://cdn.shopify.com/s/files/1/0801/3919/0465/files/3_15c5cf2d-3c97-4e87-810a-7e3edb7556a3.jpg?v=1780664406
     Price: Rs 38,679.00 PKR
 - [Khusbakht Couture KCT-01 – Nude Beige Formal 3-Piece Ensemble](https://zananii.com/products/khusbakht-couture-kct-02): Stunning crimson red formal outfit featuring a long net jacket with inner and silk crush lehenga. Bold, elegant, and perfect for festive or formal occasions. Dry clean only.
-  Updated: 2026-11-11T22:24:16Z
+  Updated: 2026-12-16T17:25:17Z
   Vendor: Zananii by KAH
   Product Type: 
   Availability: Available
@@ -1708,7 +1708,7 @@
     Image: https://cdn.shopify.com/s/files/1/0801/3919/0465/files/6_09a63abe-6381-4932-9e04-4c1e9933e1b2.jpg?v=1780662790
     Price: Rs 40,499.00 PKR
 - [Khusbakht Couture KCT-03 – Taupe Formal 2-Piece Ensemble](https://zananii.com/products/khusbakht-couture-kct-03): Sophisticated taupe formal outfit featuring a long Shamooz jacket with inner and Shamooz silk pants. Elegant draped net sleeves with lace detailing, perfect for festive or formal occasions. Dry clean only.
-  Updated: 2026-11-09T23:06:21Z
+  Updated: 2026-12-16T17:25:17Z
   Vendor: Zananii by KAH
   Product Type: 
   Availability: Available
@@ -1729,7 +1729,7 @@
     Availability: Available
     Price: Rs 21,845.00 PKR
 - [Khusbakht Couture KCT-04 – Rust & Mustard Formal 2-Piece Ensemble](https://zananii.com/products/khusbakht-couture-kct-04): Elegant ZANANII rust and mustard outfit KCT - 04 with short Empro coat, embroidered net shirt, and balloon silk pants. Custom pearl buttons, buttoned cuffs.
-  Updated: 2026-11-09T23:00:50Z
+  Updated: 2026-12-16T17:25:17Z
   Vendor: Zananii by KAH
   Product Type: 
   Availability: Available
@@ -1755,7 +1755,7 @@
     Image: https://cdn.shopify.com/s/files/1/0801/3919/0465/files/kct-04-1_569977b4-1e38-450e-91a3-48c13b2d46f5.webp?v=1785257225
     Price: Rs 16,600.00 PKR
 - [Khusbakht Couture KCT-05 – Off-White Formal 3-Piece Ensemble](https://zananii.com/products/khusbakht-couture-kct-05): Distinctive off-white formal outfit featuring a tailored Korean silk coat, loose flared pants, and Mukesh chiffon dupatta with jhalar detailing. Perfect for festive occasions. Dry clean only.
-  Updated: 2026-11-13T11:27:41Z
+  Updated: 2026-12-16T17:25:17Z
   Vendor: Zananii by KAH
   Product Type: 
   Availability: Available
@@ -1776,7 +1776,7 @@
     Availability: Available
     Price: Rs 14,999.00 PKR
 - [Khusbakht Couture KCT-06 – Korean Silk Formal 3-Piece Ensemble](https://zananii.com/products/khusbakht-couture-kct-06): Elegant formal outfit in self-color Korean silk featuring organza embroidery on sleeves, fine neckline, sleek shalwar, and Mukesh chiffon contrast dupatta. Perfect for festive or formal occasions. Dry clean only.
-  Updated: 2026-11-11T21:57:05Z
+  Updated: 2026-12-16T17:25:18Z
   Vendor: Zananii by KAH
   Product Type: 
   Availability: Available
@@ -1797,7 +1797,7 @@
     Availability: Available
     Price: Rs 15,895.00 PKR
 - [Khusbakht Couture KCT-07 – Korean Silk Formal 3-Piece Ensemble](https://zananii.com/products/khusbakht-couture-kct-07): Striking Korean silk formal outfit featuring appliqué and organza details, paired with balloon shalwar and Mukesh chiffon dupatta. Perfect for Eid or festive occasions. Dry clean only.
-  Updated: 2026-11-16T14:42:06Z
+  Updated: 2026-12-16T17:25:18Z
   Vendor: Zananii by KAH
   Product Type: 
   Availability: Available
@@ -1818,7 +1818,7 @@
     Availability: Available
     Price: Rs 19,210.00 PKR
 - [Khusbakht Couture KCT-08 – Black & Crimson Formal 2-Piece Ensemble](https://zananii.com/products/khusbakht-couture-kct-08): Elegant black embroidered cotton net coat paired with deep crimson crib georget balloon pants. Heritage-inspired embroidery meets contemporary style, perfect for festive occasions. Dry clean only.
-  Updated: 2026-11-10T18:01:21Z
+  Updated: 2026-12-16T17:25:18Z
   Vendor: Zananii by KAH
   Product Type: 
   Availability: Available
@@ -1864,7 +1864,7 @@
     Image: https://cdn.shopify.com/s/files/1/0801/3919/0465/files/7_25e95f54-a2b0-46ff-8bf0-fbcb3425420c.jpg?v=1785257319
     Price: Rs 24,350.00 PKR
 - [Khusbakht Couture KCT-09 – Grey & Mustard Formal 2-Piece Ensemble](https://zananii.com/products/khusbakht-couture-kct-09): Sophisticated grey formal outfit with mustard accents featuring a sleeveless Korean silk shirt and loose, flared pants. KCT-09 is perfect for festive or formal occasions.
-  Updated: 2026-11-09T16:07:21Z
+  Updated: 2026-12-16T17:25:18Z
   Vendor: Zananii by KAH
   Product Type: 
   Availability: Available
@@ -1910,35 +1910,35 @@
     Image: https://cdn.shopify.com/s/files/1/0801/3919/0465/files/KCT_-_09.jpg?v=1780661028
     Price: Rs 15,999.00 PKR
 - [Maroon Potli Bag | Floral Net Handbag for Weddings | Zananii by KAH](https://zananii.com/products/maroon-potli-bag): Shop maroon potli bag with floral lace detailing, resham tassels & beaded handle. Perfect ethnic handbag for weddings, festive wear & parties.
-  Updated: 2026-11-19T14:03:56Z
+  Updated: 2026-12-16T17:25:19Z
   Vendor: Zananii by KAH
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0801/3919/0465/files/5_21cb1321-4b61-40a3-a133-832ab9f573ba.jpg?v=1781783834
   Price: Rs 7,499.00 PKR
 - [Beige Potli Bag | Pearl Handle Net Handbag for Weddings | Zananii by KAH](https://zananii.com/products/beige-potli-bag): Shop beige potli bag with embroidered net fabric, pearl handle, pearl tassel chain & resham tassels. Elegant ethnic handbag for weddings & festive wear.
-  Updated: 2026-11-19T15:00:56Z
+  Updated: 2026-12-16T17:25:19Z
   Vendor: Zananii by KAH
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0801/3919/0465/files/3_119eafc3-cd79-4aba-afbb-d5f6be79f9b5.jpg?v=1781784685
   Price: Rs 6,800.00 PKR
 - [Mustard & Grey Crochet Tote Bag | Oversized Tote | Zananii by KAH](https://zananii.com/products/oversized-crochet-tote-mustard-grey): Shop mustard & grey oversized crochet tote bag in soft Koocia fabric. Spacious, stylish handbag perfect for work, shopping & casual outings.
-  Updated: 2026-11-09T17:40:05Z
+  Updated: 2026-12-16T17:25:19Z
   Vendor: Zananii by KAH
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0801/3919/0465/files/KCT-09.jpg?v=1781785222
   Price: Rs 6,200.00 PKR
 - [Black & White Envelope Bag | Embroidered Clutch | Zananii by KAH](https://zananii.com/products/black-white-envelope-bag): Shop black & white embroidered envelope bag with Crosia button closure. Elegant compact clutch for festive events & evening gatherings.
-  Updated: 2026-11-20T07:33:47Z
+  Updated: 2026-12-16T17:25:20Z
   Vendor: Zananii by KAH
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0801/3919/0465/files/7_8685160a-feaa-4603-ad71-d45c06522490.jpg?v=1781785408
   Price: Rs 4,800.00 PKR
 - [Signature Butterfly Shalwar](https://zananii.com/products/butterfly-shalwar): Fabric: Fine Linen Shalwar Size & Fit: The model is wearing a size small. Care Instructions: Hand wash or dry clean only. Disclaimer: Product color may vary slightly due to lighting and screen settings.
-  Updated: 2026-11-09T21:49:10Z
+  Updated: 2026-12-16T17:25:20Z
   Vendor: Zananii by KAH
   Product Type: 
   Availability: Available
@@ -2024,7 +2024,7 @@
     Image: https://cdn.shopify.com/s/files/1/0801/3919/0465/files/Maroon_Shalwar_-_DHD_02.webp?v=1784036987
     Price: Rs 4,400.00 PKR
 - [Straight Trousers for Women in Slub Viscose | Zananii by KAH](https://zananii.com/products/straight-trouser): Shop women's straight trousers crafted from premium slub viscose. Lightweight, comfortable, and designed for everyday wear with kurtas and eastern outfits.
-  Updated: 2026-11-18T02:58:26Z
+  Updated: 2026-12-16T17:25:21Z
   Vendor: Zananii by KAH
   Product Type: 
   Availability: Available
@@ -2045,7 +2045,7 @@
     Availability: Available
     Price: Rs 3,199.00 PKR
 - [Slub Viscose Culotte Pants for Women | Zananii by KAH](https://zananii.com/products/culotte-pants): Shop women's culotte pants crafted from premium slub viscose. Lightweight, breathable, and designed for everyday comfort with a relaxed, modern silhouette.
-  Updated: 2026-11-15T23:13:01Z
+  Updated: 2026-12-16T17:25:21Z
   Vendor: Zananii by KAH
   Product Type: 
   Availability: Available
@@ -2066,7 +2066,7 @@
     Availability: Available
     Price: Rs 3,199.00 PKR
 - [Farshi Shalwar in Grip Linen | Zananii by KAH](https://zananii.com/products/farshi-shalwar): Shop the Farshi Shalwar in premium grip linen, featuring a structured silhouette and graceful drape. Traditional ethnic wear.
-  Updated: 2026-11-10T09:16:31Z
+  Updated: 2026-12-16T17:25:21Z
   Vendor: Zananii by KAH
   Product Type: 
   Availability: Available
@@ -2172,7 +2172,7 @@
     Image: https://cdn.shopify.com/s/files/1/0801/3919/0465/files/NavyBlueVariationSimt-FirstView.webp?v=1784296887
     Price: Rs 2,999.00 PKR
 - [Rust Balloon Pants for Women | Zananii by KAH](https://zananii.com/products/rust-balloon-pants): Shop rust Balloon Pants crafted from high-grade grip fabric. Designed with a fluid harem silhouette for comfort, everyday wear, and modern eastern styling.
-  Updated: 2026-11-10T16:26:51Z
+  Updated: 2026-12-16T17:25:21Z
   Vendor: Zananii by KAH
   Product Type: 
   Availability: Available
@@ -2193,7 +2193,7 @@
     Availability: Available
     Price: Rs 4,799.00 PKR
 - [Crimson Balloon Pants for Women | Zananii by KAH](https://zananii.com/products/balloon-pants): Shop crimson Balloon Pants crafted from high-quality crinkled georgette. A lightweight, comfortable style for festive looks, casual wear, and eastern outfits.
-  Updated: 2026-11-13T22:50:11Z
+  Updated: 2026-12-16T17:25:22Z
   Vendor: Zananii by KAH
   Product Type: 
   Availability: Available
@@ -2214,7 +2214,7 @@
     Availability: Available
     Price: Rs 4,499.00 PKR
 - [Premium Korean Silk Balloon Pants for Women | Zananii by KAH](https://zananii.com/products/classic-balloon-pants): Shop Classic Balloon Pants crafted from premium Korean silk. Designed with a graceful balloon silhouette for festive wear, formal occasions, and modern eastern styling.
-  Updated: 2026-11-17T02:42:11Z
+  Updated: 2026-12-16T17:25:22Z
   Vendor: Zananii by KAH
   Product Type: 
   Availability: Available
@@ -2235,7 +2235,7 @@
     Availability: Available
     Price: Rs 4,499.00 PKR
 - [Light Denim Flared Pants for Women | Zananii by KAH](https://zananii.com/products/denim-flayerd-pants): Shop light denim flared pants for women, designed with a relaxed fit and modern silhouette. Comfortable, versatile, and perfect for everyday wear.
-  Updated: 2026-11-09T23:44:45Z
+  Updated: 2026-12-16T17:25:22Z
   Vendor: Zananii by KAH
   Product Type: 
   Availability: Available
@@ -2259,118 +2259,118 @@
 ## Collections
 
 - [Winter Wear](https://zananii.com/collections/winter-wear)
-  Updated: 2026-07-10T15:20:20Z
+  Updated: 2026-12-16T17:24:41Z
   Total Products: 4
 - [New Arrival](https://zananii.com/collections/new-arrival)
-  Updated: 2026-12-13T12:21:57Z
+  Updated: 2026-12-16T17:24:41Z
   Total Products: 31
 - [Casual Wear](https://zananii.com/collections/casual-wear): Discover the latest trends in casual wear for a comfortable and stylish look. Shop now!
-  Updated: 2026-08-11T11:20:42Z
+  Updated: 2026-12-16T17:24:41Z
   Total Products: 7
 - [Collection](https://zananii.com/collections/collection): test
-  Updated: 2026-03-19T19:10:14Z
+  Updated: 2026-12-16T17:24:41Z
   Total Products: 0
 - [collections](https://zananii.com/collections/collections)
-  Updated: 2026-05-20T11:29:25Z
+  Updated: 2026-12-16T17:24:41Z
   Total Products: 1
 - [Andaleeb](https://zananii.com/collections/andaleeb): Explore Andaleeb by Zananii — soft cotton lawns, delicate embroidery, and timeless designs made for graceful everyday wear in Pakistani style.
-  Updated: 2026-05-30T11:58:55Z
+  Updated: 2026-12-16T17:24:41Z
   Total Products: 5
 - [Dam Hama Dam](https://zananii.com/collections/dam-hama-dam): Discover Dam Hama Dam by Zananii, a bold fusion of Ajrak prints and modern cuts. Each piece reflects heritage, artistry, and timeless style.
-  Updated: 2026-08-13T11:22:06Z
+  Updated: 2026-12-16T17:24:42Z
   Total Products: 5
 - [Gohar](https://zananii.com/collections/gohar): Discover Gohar by Zananii — soft colors, fine embroidery, and timeless cuts that bring a touch of tradition and charm to your everyday wear.
-  Updated: 2026-07-10T14:01:58Z
+  Updated: 2026-12-16T17:24:42Z
   Total Products: 1
 - [Maya](https://zananii.com/collections/maya): Discover Maya by Zananii — elegant cotton co-ords and soft hues designed for effortless everyday wear with a touch of modern grace.
-  Updated: 2026-07-10T15:12:54Z
+  Updated: 2026-12-16T17:24:42Z
   Total Products: 3
 - [Raqs](https://zananii.com/collections/raqs): Explore Raqs by Zananii — statement outfits blending strength and elegance with flowing silhouettes and modern charm.
-  Updated: 2026-07-31T11:23:32Z
+  Updated: 2026-12-16T17:24:42Z
   Total Products: 2
 - [Zoya](https://zananii.com/collections/zoya): Zoya by Zananii features soft linen and cotton pieces with clean cuts and graceful silhouettes, perfect for refined everyday wear.
-  Updated: 2026-08-03T11:19:24Z
+  Updated: 2026-12-16T17:24:42Z
   Total Products: 5
 - [Ramz](https://zananii.com/collections/ramz): Discover Ramz by Zananii, a collection of refined cotton and viscose outfits designed with subtle detailing, comfort, and timeless Pakistani elegance.
-  Updated: 2026-07-10T12:52:35Z
+  Updated: 2026-12-16T17:24:42Z
   Total Products: 6
 - [Laaj](https://zananii.com/collections/laaj): Explore Laaj by Zananii, a collection of soft cotton chikankari outfits in subtle tones and timeless silhouettes—crafted for effortless sophistication.
-  Updated: 2026-08-05T19:28:51Z
+  Updated: 2026-12-16T17:24:42Z
   Total Products: 4
 - [Taab](https://zananii.com/collections/taab): Discover Taab by Zananii — soft, breathable pieces made for everyday comfort with a touch of timeless Pakistani style.
-  Updated: 2026-12-13T12:21:57Z
+  Updated: 2026-12-16T17:24:42Z
   Total Products: 3
 - [Dastoor](https://zananii.com/collections/dastoor): Explore Dastoor by Zananii — classic cuts, rich fabrics, and handcrafted details celebrating traditional Pakistani elegance with a modern touch.
-  Updated: 2026-07-10T14:20:56Z
+  Updated: 2026-12-16T17:24:42Z
   Total Products: 1
 - [Leher](https://zananii.com/collections/leher): Explore Leher by Zananii — a collection inspired by gentle waves and effortless charm, crafted for the modern woman with timeless elegance.
-  Updated: 2026-04-06T16:23:53Z
+  Updated: 2026-12-16T17:24:42Z
   Total Products: 1
 - [Kaifiyat](https://zananii.com/collections/kaifiyat): Discover Kaifiyat by Zananii — light khaddar sets with block prints and tulip shalwars, crafted for refined comfort and timeless Pakistani style.
-  Updated: 2026-07-10T15:14:57Z
+  Updated: 2026-12-16T17:24:42Z
   Total Products: 1
 - [Mannat](https://zananii.com/collections/mannat): Explore Mannat by Zananii — vibrant slub viscose outfits in striking shades, designed for comfort, confidence, and effortless daily wear.
-  Updated: 2026-08-11T11:20:42Z
+  Updated: 2026-12-16T17:24:42Z
   Total Products: 1
 - [Qabil](https://zananii.com/collections/qabil): Discover Qabil by Zananii — refined everyday wear crafted with comfort, elegance, and sophistication for the modern Pakistani woman.
-  Updated: 2026-07-10T12:44:33Z
+  Updated: 2026-12-16T17:24:42Z
   Total Products: 1
 - [Maahe](https://zananii.com/collections/maahe): Discover Maahe by Zananii — breezy cotton linen outfits in soothing tones, designed for effortless charm and everyday sophistication.
-  Updated: 2026-07-10T13:54:28Z
+  Updated: 2026-12-16T17:24:42Z
   Total Products: 1
 - [Baaghi](https://zananii.com/collections/baaghi): Discover Baaghi by Zananii — a collection that blends bold designs with graceful silhouettes, made for women who carry confidence with ease.
-  Updated: 2026-07-10T15:20:20Z
+  Updated: 2026-12-16T17:24:42Z
   Total Products: 1
 - [Jogan](https://zananii.com/collections/jogan): Explore Jogan by Zananii — a soulful blend of tradition and simplicity, crafted for women who embrace elegance in everyday wear.
-  Updated: 2026-07-10T12:46:53Z
+  Updated: 2026-12-16T17:24:42Z
   Total Products: 1
 - [Safari](https://zananii.com/collections/safari): Explore the Safari Collection by Zananii, featuring relaxed cuts, earthy tones, and timeless pieces inspired by nature and modern comfort.
-  Updated: 2026-07-10T15:17:29Z
+  Updated: 2026-12-16T17:24:42Z
   Total Products: 1
 - [Simt](https://zananii.com/collections/simt): Discover Simt by Zananii — a refined collection that celebrates soft tones, effortless silhouettes, and timeless everyday grace.
-  Updated: 2026-07-01T12:00:42Z
+  Updated: 2026-12-16T17:24:42Z
   Total Products: 1
 - [Saakht](https://zananii.com/collections/saakht): Explore Saakht by Zananii — graceful designs in soft fabrics, made for women who appreciate comfort, simplicity, and timeless elegance.
-  Updated: 2026-07-10T15:21:41Z
+  Updated: 2026-12-16T17:24:42Z
   Total Products: 1
 - [Accessories](https://zananii.com/collections/accessories)
-  Updated: 2026-06-24T13:18:41Z
+  Updated: 2026-12-16T17:24:42Z
   Total Products: 4
 - [Tops](https://zananii.com/collections/tops)
-  Updated: 2026-08-03T11:19:24Z
+  Updated: 2026-12-16T17:24:43Z
   Total Products: 13
 - [Bottoms](https://zananii.com/collections/bottoms)
-  Updated: 2026-12-13T12:21:57Z
+  Updated: 2026-12-16T17:24:43Z
   Total Products: 12
 - [Exclusive](https://zananii.com/collections/exclusive)
-  Updated: 2026-09-07T11:18:18Z
+  Updated: 2026-12-16T17:24:43Z
   Total Products: 14
 - [Co-ords](https://zananii.com/collections/cords)
-  Updated: 2026-09-07T11:18:18Z
+  Updated: 2026-12-16T17:24:43Z
   Total Products: 17
 - [Dastoor](https://zananii.com/collections/dastoor-1): Explore Dastoor by Zananii — classic cuts, rich fabrics, and handcrafted details celebrating traditional Pakistani elegance with a modern touch.
-  Updated: 2026-07-10T14:20:56Z
+  Updated: 2026-12-16T17:24:43Z
   Total Products: 1
 - [Smart Products Filter Index - Do not delete](https://zananii.com/collections/globofilter-best--products-index)
-  Updated: 2026-12-13T12:21:57Z
+  Updated: 2026-12-16T17:24:43Z
   Total Products: 70
 - [Khushbakht Couture](https://zananii.com/collections/khushbakht-couture): Discover Khusbakht Couture by Zananii, a formal collection featuring elegant Korean silk, embroidered details, flowing silhouettes, and statement dupattas. Perfect for Eid and festive occasions.
-  Updated: 2026-09-07T11:18:18Z
+  Updated: 2026-12-16T17:24:43Z
   Total Products: 9
 - [Home page new arrival](https://zananii.com/collections/home-page-new-arrival)
-  Updated: 2026-08-25T14:56:19Z
+  Updated: 2026-12-16T17:24:43Z
   Total Products: 5
 - [Summer '26](https://zananii.com/collections/summer-26)
-  Updated: 2026-12-13T12:21:57Z
+  Updated: 2026-12-16T17:24:43Z
   Total Products: 24
 - [AVADA - Best Sellers](https://zananii.com/collections/avada-best-sellers)
-  Updated: 2026-12-13T12:21:57Z
+  Updated: 2026-12-16T17:24:43Z
   Total Products: 70
 - [Qurban Eid ](https://zananii.com/collections/qurban-eid-)
-  Updated: 2026-12-13T12:21:57Z
+  Updated: 2026-12-16T17:24:43Z
   Total Products: 47
 - [Bags](https://zananii.com/collections/bags)
-  Updated: 2026-06-24T13:18:41Z
+  Updated: 2026-12-16T17:24:43Z
   Total Products: 5
 
 ## Store Pages
@@ -2409,7 +2409,7 @@
 ## Policies
 
 - [Privacy Policy](https://zananii.com/policies/privacy-policy)
-  Updated: 2026-12-08T19:43:26Z
+  Updated: 2026-12-15T16:33:24Z
 - [Shipping Policy](https://zananii.com/policies/shipping-policy)
   Updated: 2025-10-06T11:48:45Z
 - [Refund Policy](https://zananii.com/policies/refund-policy)
