@@ -10,7 +10,7 @@
 - Contact Email: info@lotties.de
 - Contact Phone: +49 9444 97800
 - Address: Gewerbestraße 12, 93354 Siegenburg, Deutschland
-- Updated At: 2026-12-13T01:02:15.393Z
+- Updated At: 2026-12-21T00:47:13.691Z
 
 ## Products
 
@@ -72,8 +72,6 @@
   Price: 10,95 € EUR
 - [Waschmittel actifresh | jetzt bei Lotties Naturtextilien bestellen!](https://www.lotties.de/products/waschmittel-actifresh-ulrich-naturlich): Waschmittel actifresh ✓ actifresh mit Wäsche-Deoeffekt ✓ für aktive Menschen, die Sport treiben ✓ die Wäsche bleibt länger frisch ✓ mehr Informationen hier!
   Price: 12,95 € EUR
-- [Waschmittel mit Seifenkrautextrakt | jetzt bei Lotties bestellen!](https://www.lotties.de/products/waschmittel-mit-seifenkrautextrakt-von-ulrich-naturlich): Waschmittel mit Seifenkrautextrakt ✓ natürlich Waschmittel mit Seifenkrautextrakt ist für alles geeignet ✓ schonende waschaktive Substanzen » jetzt kaufen!
-  Price: 10,50 € EUR
 - [Ulrich natürlich Feinwaschmittel | jetzt online einkaufen!](https://www.lotties.de/products/feinwaschmittel-von-ulrich-naturlich): Feinwaschmittel ✓ frei von chemischen Zusätzen ✓ für alles Feine wie Wolle, Seide und Felle geeignet ✓ schonende waschaktive Substanzen » hier günstig kaufen!
   Price: 10,95 € EUR
 - [Waschmittel | Jetzt bei Lotties Naturtextilien online einkaufen!](https://www.lotties.de/products/waschmittel-von-ulrich-naturlich): Waschmittel ✓ Waschmittel flüssig mit Enthärter für alle Temperaturbereiche ✓ Enthält waschaktive Substanzen aus Kokosöl ✓ hautsympathischen pH-Wert ✓ jetzt!
@@ -366,6 +364,8 @@
   Price: 14,95 € EUR
 - [Top für Damen mit Spaghettiträgern | jetzt bei Lotties online kaufen!](https://www.lotties.de/products/damen-spaghetti-top-natur-aus-baumwolle): Top für Damen mit Spaghettiträgern ✓ aus Ajourgewebe, mit hübscher Zierborte am Ausschnitt ✓ aus Bio Baumwolle ✓ ärmelloses  ✓ weitere Informationen hier!
   Price: 14,95 € EUR
+- [Kuschliger Frottee Schlafanzug Natur für Damen | bei Lotties kaufen!](https://www.lotties.de/products/damen-frottee-schlafanzug-natur-aus-baumwolle): Kuschliger Frottee Schlafanzug Natur für Damen ✓ mollig warm für die kühlen Tage ✓ aus Bio Baumwolle ✓ angenehm weich auf der Haut ✓ mehr Informationen hier!
+  Price: 47,95 € EUR
 - [Kuschliger Frottee Schlafanzug Natur für Herren - bei Lotties Naturtextilien bestellen](https://www.lotties.de/products/herren-frottee-schlafanzug-natur-aus-baumwolle): Kuschliger Frottee Schlafanzug Natur für Herren ✓ aus Bio Baumwolle ✓ angenehm weich auf der Haut ✓ mollig warm für die kühlen Tage ✓ mehr Informationen hier!
   Price: 49,95 € EUR
 - [Warmer Daunen Innensack für unsere Allround Schlafsäcke | hier kaufen!](https://www.lotties.de/products/warmer-daunen-innensack-vom-allround-lotties-schlafsack): Warmer Daunen Innensack für unsere Allround Schlafsäcke ✓ Daunen Innensack ✓ Größe: 90 cm, 110 cm, 130 cm ✓ Einfach, praktisch, warm ✓ jetzt kontaktieren!
@@ -414,8 +414,6 @@
   Price: 14,95 € EUR
 - [Haarbürste aus Holz für Babys | jetzt bei Lotties kaufen!](https://www.lotties.de/products/baby-haarburste-aus-holz): Haarbürste aus Holz für Babys ✓ aus Birnbaumholz mit sehr weichem Ziegenhaar ✓ für die Pflege von feinem Haar bei Neugeborenen ✓ Jetzt Kontakt aufnehmen!
   Price: 15,95 € EUR
-- [BIO Matratze für Kinder | günstig bei Lotties Naturtextilien kaufen!](https://www.lotties.de/products/kinder-matratze-mit-kokoskern): BIO Matratze für Kinder ✓ atmungsaktiven Auflage sorgt für Hygiene ✓ Ausgesuchte natürliche Rohstoffe ✓ Bezug aus Bio Baumwolle ✓ jetzt Kontakt aufnehmen!
-  Price: 164,95 € EUR — 184,95 € EUR
 - [Kapuzenjacke aus Bio Fleece | bei Lotties bestellen!](https://www.lotties.de/products/kinder-fleece-kapuzenjacke-rot-aus-baumwolle): Kapuzenjacke aus Bio Fleece ✓ Wenn es draußen kalt ist, darf diese Kapuzenjacke aus Baumwoll Fleece nicht fehlen ✓ 100% Bio Baumwolle ✓ jetzt Online bestellen!
   Price: 44,95 € EUR
 - [Baby Pullover Sweaty aus Nicki](https://www.lotties.de/products/baby-pullover-sweaty-aus-nicki): Flauschiges Sweaty "Nicki" mit Eisbär-Applikation aus 100% kbA-Baumwolle. Mit Knöpfen an der Schulter und in Bambini-Schlafsäcke einknöpfbar, Maschinenwaschbar.
@@ -434,8 +432,6 @@
   Price: 9,75 € EUR
 - [Bio Wäscheduft | Jetzt bei Lotties Naturtextilien online einkaufen!](https://www.lotties.de/products/bio-wascheduft-von-almawin): Almawin Wäscheduft Lavendel ✓ sorgfältig ausgewählten natürlichen Rohstoffe ✓ besteht aus über 95 % recyceltem, gebrauchten PE, Kunststoff ✓ jetzt bestellen!
   Price: 6,95 € EUR
-- [Color-/ Feinwaschmittel | Jetzt bei Lotties Naturtextilien einkaufen!](https://www.lotties.de/products/almawin-colorwaschmittel-feinwaschmittel): Color-/ Feinwaschmittel ✓ mit höchstmöglicher Haut- und Umweltverträglichkeit ✓ natürlichen Rohstoffe sind pflanzlichen & mineralischen Ursprungs ✓ kaufen!
-  Price: 8,95 € EUR
 - [Wundschutzcreme aus kontrolliert biologischem Anbau | jetzt kaufen!](https://www.lotties.de/products/bio-wundschutzcreme-mit-calendula-und-kamille): Wundschutzcreme aus kontrolliert biologischem Anbau ✓ Schützt zarte Haut und hält sie weich und geschmeidig ✓ Zertifizierte Naturkosmetik ✓ jetzt einkaufen!
   Price: 6,95 € EUR
 - [Stilleinlagen 2-lagig aus Seide | jetzt Kontakt aufnehmen!](https://www.lotties.de/products/stilleinlagen-2-lagig-aus-seide): Stilleinlagen 2-lagig aus Seide ✓ paarweise ✓ 2-lagig ✓ angenehm kühlend und selbstheilend ✓ saugfähigere Stilleinlagen ✓ bei wunden Brustwarzen ✓ kaufen!
@@ -494,8 +490,6 @@
   Price: 4,00 € EUR
 - [Papiervlies für Windeln | jetzt bei Lotties Naturtextilien einkaufen!](https://www.lotties.de/products/stoffwindel-papiervlies-windelvlies): Papiervlies für Windeln ✓ ungebleichte Zellulosefaser ✓ direkt in die Windelhose oder auf die Windeleinlage gelegt ✓ sehr reißfest ✓ ungebleicht ✓ jetzt kaufen!
   Price: 7,95 € EUR
-- [Windelhose Tendy | jetzt bei Lotties Naturtextilien günstig kaufen!](https://www.lotties.de/products/mitwachsende-stoffwindelhose-tendy): Windelhose Tendy ✓ hochwertige Klettverschlüsse sorgen für einen perfekten, körpergerechten Sitz ✓ ständigen Weiterentwicklung und Verbesserung ✓ jetzt kaufen!
-  Price: 16,95 € EUR
 - [Kissen mit 150g Allergiker geeignet | jetzt bei Lotties bestellen!](https://www.lotties.de/products/kinder-kopfkissen-baumwolle-150g): Kissen mit 150g Allergiker geeignet ✓ geeignet für Hausstaub- /Tierhaarallergiker ✓ Besonders flauschig werden die Betten im Trockner ✓ jetzt online kaufen!
   Price: 42,95 € EUR
 [List Continued](https://www.lotties.de/a/llms-agent/llms.txt?shop=644855-f5.myshopify.com&type=PRODUCTS&cursor=eyJsYXN0X2lkIjo5Njk4OTc3NzEwMzQ2LCJsYXN0X3ZhbHVlIjoiOTY5ODk3NzcxMDM0NiJ9)
