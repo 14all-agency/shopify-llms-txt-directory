@@ -10,7 +10,7 @@
 - Contact Email: support@momifiq.com
 - Contact Phone: +1 833-699-9916
 - Address: 16000 Heron Ave, La Mirada, CA 90638, United States
-- Updated At: 2026-12-14T01:09:07.216Z
+- Updated At: 2026-12-21T01:12:22.778Z
 
 ## Products
 
@@ -647,7 +647,7 @@
     Image: https://cdn.shopify.com/s/files/1/0473/6545/6028/files/BASTET_8.png?v=1780173427
     Price: $69.90 USD
 - [Nursing Bra for Pregnancy and Breastfeeding, Seamless Wireless Full Coverage, Front Opening Snaps, Push-Up Lift, Cotton Blend, M to 5XL](https://www.momifiq.com/products/kali-nursing-bras): Need a nursing bra that carries you from bump to breastfeeding? Kali is a seamless, wireless nursing bra for pregnant and breastfeeding women - a maternity bra and a feeding bra in one. The built-in front lift design is a structured front that lifts and centers for a smooth, supported shape, and the wire-free push-up build with anti-sag tech shapes you with no rigid underwire anywhere. Feeding is quick: a vertical row of snap buttons runs down the center front, and the cup folds open from the snaps for one-handed nursing access. Support stays steady and gentle, comfortable enough for overnight wear and supportive enough for active days through pregnancy and the postpartum months. Smooth, laser-cut, stitch-free edges lie flat to resist pinching, underarm bulging, back lines and skin indentation, so the bra stays undetectable under fitted tops and loungewear. The breathable nylon, spandex and cotton tri-blend weave supports airflow and pulls moisture away from the skin to keep skin cool and dry. Full coverage molded cups, fully adjustable tank-style straps, a wide scooped neckline and a smooth vest-style back. Seven sizes, M to 5XL, in six solid colors: pink, beige, black, green, gray and red. Machine washable.
-  Updated: 2026-12-11T01:51:03Z
+  Updated: 2026-12-18T13:01:20Z
   Vendor: Momifiq
   Product Type: Maternity Clothing > Nursing Bras
   Availability: Available
@@ -971,7 +971,7 @@
     Image: https://cdn.shopify.com/s/files/1/0473/6545/6028/files/APHRODITE_23.png?v=1779480445
     Price: $39.90 USD
 - [Nursing Bra, Seamless Wire-Free Front Lift, Full Coverage, Maternity & Postpartum, Drop-Down Cups, Adjustable Straps, Cotton Nylon Blend](https://www.momifiq.com/products/hera-seamless-push-up-maternity-nursing-bra): Hera is a seamless maternity and nursing bra made for every stage, from early pregnancy through nursing and postpartum. A Front Lift Design gives a gentle, natural lift and steady support without underwires, and the smooth molded cups with a scalloped V-neckline edge give full coverage. True seamless comfort means it feels like a second skin, with no scratching or digging. Feeding is simple: front-access nursing clips on the straps give quick, easy access and the cup drops down for nursing. Adjustable shoulder straps with sliders at the back and a rear double-row closure let you adjust the fit as your ribcage changes; wide-set straps and a low scoop back finish the shape. The premium blend of nylon, spandex, cotton and polyester is moisture-wicking for all-day breathability, cool in summer and comfortable in winter, so this wire-free maternity bra stays a year-round staple for pregnancy, nursing at home and everyday lounge wear. Machine wash cold. Four solid colors — pink, beige, black and white — in sizes S, M, L and XL.
-  Updated: 2026-12-12T04:36:06Z
+  Updated: 2026-12-15T13:02:08Z
   Vendor: Momifiq
   Product Type: Maternity Clothing > Nursing Bras
   Availability: Available
