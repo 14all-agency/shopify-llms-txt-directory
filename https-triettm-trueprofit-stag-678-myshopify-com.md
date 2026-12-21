@@ -6,7 +6,7 @@
 - Timezone: America/New_York
 - Created At: 2026-05-15T07:07:28Z
 - Contact Email: qc.trueprofit@firegroup.io
-- Updated At: 2026-12-13T00:40:56.479Z
+- Updated At: 2026-12-21T00:38:18.776Z
 
 ## Products
 
@@ -145,7 +145,7 @@
 ## Policies
 
 - [Privacy Policy](https://triettm-trueprofit-stag-678.myshopify.com/policies/privacy-policy)
-  Updated: 2026-12-09T12:53:27Z
+  Updated: 2026-12-15T19:28:41Z
 
 ## Optional
 
