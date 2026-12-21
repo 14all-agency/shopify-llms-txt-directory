@@ -6,15 +6,15 @@
 - Timezone: Europe/London
 - Created At: 2025-10-06T14:11:41Z
 - Contact Email: enquiries@rentpromise.co.uk
-- Updated At: 2026-12-13T01:24:38.208Z
+- Updated At: 2026-12-21T01:02:36.322Z
 
 ## Collections
 
 - [Home page](https://rentpromise.co.uk/collections/frontpage)
-  Updated: 2025-10-15T14:40:42Z
+  Updated: 2026-12-17T03:20:43Z
   Total Products: 0
 - [Price Table](https://rentpromise.co.uk/collections/price-table)
-  Updated: 2026-04-08T14:05:00Z
+  Updated: 2026-12-17T03:20:43Z
   Total Products: 0
 
 ## Blogs
@@ -343,6 +343,18 @@
     Updated: 2026-12-11T09:05:10Z
     Author: RentPromise Team
     Tags:  rent,  rent for landlords,  rent scheme,  rent social housing investmen,  rent uk, hands-off property management for landlo, housing, housing association lease , , no void social housing , property management solutions, rent, social housing, social housing  uk, social housing  with guarantee, social housing lease , specialist supported housing , supported living, supported living , supported living   r
+  - [Comparing Social Housing Lease vs Buy to Let for UK Investors](https://rentpromise.co.uk/blogs/news/comparing-social-housing-lease-vs-buy-to-let-for-uk-investors): Comparing Social Housing Lease vs Buy to Let for UK Investors
+    Updated: 2026-12-14T09:08:08Z
+    Author: RentPromise Team
+    Tags:  rent for landlords,  rent scheme,  rent social housing investmen,  rent uk, housing, housing association lease , investing in buy to let properties, lease, no void social housing , property management, rent, social housing, social housing  uk, social housing  with guarantee, social housing lease , social housing lease options, specialist supported housing , supported living, supported living , supported living   r
+  - [Discover Housing Association Leases: Long-Term Surety for UK Landlords](https://rentpromise.co.uk/blogs/news/discover-housing-association-leases-long-term-surety-for-uk-landlords): Discover Housing Association Leases: Long-Term Surety for UK Landlords
+    Updated: 2026-12-16T09:05:21Z
+    Author: RentPromise Team
+    Tags:  rent for landlords,  rent scheme,  rent schemes,  rent social housing investmen,  rent uk, hands-off landlord solutions, housing, housing association lease , no void social housing , property, property management, rent, social housing, social housing  uk, social housing  with guarantee, social housing lease , specialist supported housing , supported living, supported living , supported living   r
+  - [Eliminating Voids: Benefits of a  Rent Scheme for Landlords.](https://rentpromise.co.uk/blogs/news/eliminating-voids-benefits-of-a--rent-scheme-for-landlords): Eliminating Voids: Benefits of a  Rent Scheme for Landlords.
+    Updated: 2026-12-18T09:04:37Z
+    Author: RentPromise Team
+    Tags:  rent for landlords,  rent scheme,  rent social housing investmen,  rent uk, hands-off property solutions, housing, housing association lease , landlords, no void social housing , property management services, rent, social housing  uk, social housing  with guarantee, social housing lease , social housing leasing, specialist supported housing , supported living, supported living , supported living   r
 
 ## Store Pages
 
@@ -434,7 +446,7 @@
 ## Policies
 
 - [Privacy Policy](https://rentpromise.co.uk/policies/privacy-policy)
-  Updated: 2026-12-09T11:56:53Z
+  Updated: 2026-12-15T20:25:31Z
 - [Terms of Service](https://rentpromise.co.uk/policies/terms-of-service)
   Updated: 2026-03-31T15:40:01Z
 - [Contact Information](https://rentpromise.co.uk/policies/contact-information)
