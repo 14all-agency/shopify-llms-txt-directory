@@ -6,7 +6,7 @@
 - Timezone: America/New_York
 - Created At: 2026-04-22T19:01:04Z
 - Contact Email: support@maxcgo.com
-- Updated At: 2026-12-14T01:02:33.854Z
+- Updated At: 2026-12-21T01:07:41.818Z
 
 MaxCgo offers honeycomb TPE comfort seat cushions for everyday sitting. Explore the Standard and Extra Large sizes for use at work, at home, in a wheelchair, and outdoors. For current product details, availability, and pricing, refer to the official MaxCgo website.
 
@@ -14,7 +14,7 @@ MaxCgo offers honeycomb TPE comfort seat cushions for everyday sitting. Explore 
 ## Products
 
 - [Honeycomb Wheelchair Cushion | MaxCgo TPE Seat Cushion](https://www.maxcgo.com/products/maxcgo-honeycomb-tpe-seat-cushion): Make long sits more comfortable with the MaxCgo honeycomb wheelchair cushion. Flexible TPE cells, open airflow, a tailbone cutout, and a washable non-slip cover.
-  Updated: 2026-12-08T05:09:45Z
+  Updated: 2026-12-16T23:59:04Z
   Vendor: MaxCgo
   Product Type: Seat Cushion
   Availability: Available
@@ -25,8 +25,8 @@ MaxCgo offers honeycomb TPE comfort seat cushions for everyday sitting. Explore 
   - [2-Pack · $110 Best Value 🔥 (20% Off)](https://www.maxcgo.com/products/maxcgo-honeycomb-tpe-seat-cushion?variant=51561664807227)
     Availability: Available
     Price: $110.00 USD
-- [TPE Gel Seat Cushion – Large Breathable Honeycomb Design](https://www.maxcgo.com/products/maxcgo-honeycomb-tpe-seat-cushion-large): Meet the large TPE gel seat cushion with a breathable honeycomb design, tailbone cutout and washable non-slip cover—made for comfort on long days at your desk or outdoors.
-  Updated: 2026-12-08T05:12:19Z
+- [Large TPE Gel Seat Cushion – Breathable Honeycomb](https://www.maxcgo.com/products/maxcgo-honeycomb-tpe-seat-cushion-large): Meet the large TPE gel seat cushion with a breathable honeycomb design, tailbone cutout and washable non-slip cover—made for comfort on long days at your desk or outdoors.
+  Updated: 2026-12-17T20:03:52Z
   Vendor: MaxCgo
   Product Type: Seat Cushion
   Availability: Available
@@ -38,7 +38,7 @@ MaxCgo offers honeycomb TPE comfort seat cushions for everyday sitting. Explore 
     Availability: Available
     Price: $126.00 USD
 - [TPE Gel Car Seat Cushion – Honeycomb Comfort | MaxCgo](https://www.maxcgo.com/products/maxcgo-honeycomb-tpe-car-seat-cushion): Make daily drives more comfortable with the MaxCgo TPE gel car seat cushion. Its breathable honeycomb design adds comfort to commutes and longer journeys.
-  Updated: 2026-12-08T05:18:49Z
+  Updated: 2026-12-16T23:59:05Z
   Vendor: MaxCgo
   Product Type: Car Seat Cushion
   Availability: Available
@@ -50,14 +50,14 @@ MaxCgo offers honeycomb TPE comfort seat cushions for everyday sitting. Explore 
     Availability: Available
     Price: $79.00 USD
 - [TPE Gel Motorcycle Seat Cushion | MaxCgo](https://www.maxcgo.com/products/maxcgo-tpe-motorcycle-seat-cushion): Make every ride more comfortable with the MaxCgo TPE gel motorcycle seat cushion. Bring extra comfort to daily commutes and weekend adventures.
-  Updated: 2026-12-08T05:13:23Z
+  Updated: 2026-12-16T23:59:05Z
   Vendor: MaxCgo
   Product Type: Motorcycle Seat Cushion
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0958/1215/7755/files/generated-image_d4d47d11-bdaf-44d7-8b93-a164b5b64c10.png?v=1796665432
   Price: $65.00 USD
 - [Breathable Seat Cushion – Purple Honeycomb | MaxCgo](https://www.maxcgo.com/products/maxcgo-purple-honeycomb-seat-cushion): Bring comfort to your daily routine with the MaxCgo breathable seat cushion. A purple honeycomb design makes desk time and downtime more inviting.
-  Updated: 2026-12-08T05:14:18Z
+  Updated: 2026-12-16T23:59:06Z
   Vendor: MaxCgo
   Product Type: Seat Cushion
   Availability: Available
@@ -69,7 +69,7 @@ MaxCgo offers honeycomb TPE comfort seat cushions for everyday sitting. Explore 
     Availability: Available
     Price: $126.00 USD
 - [Extra-Thick Seat Cushion – Purple | MaxCgo](https://www.maxcgo.com/products/maxcgo-purple-honeycomb-seat-cushion-6cm): Make everyday sitting more inviting with the MaxCgo extra-thick seat cushion. Enjoy added cushioning for desk time, quiet evenings, and everything in between.
-  Updated: 2026-12-08T05:15:22Z
+  Updated: 2026-12-16T23:59:06Z
   Vendor: MaxCgo
   Product Type: Seat Cushion
   Availability: Available
@@ -81,7 +81,7 @@ MaxCgo offers honeycomb TPE comfort seat cushions for everyday sitting. Explore 
     Availability: Available
     Price: $126.00 USD
 - [Honeycomb TPE Seat Cushion – U-Shape Contoured | MaxCgo](https://www.maxcgo.com/products/maxcgo-contoured-honeycomb-tpe-seat-cushion): Settle into everyday comfort with the MaxCgo U-shape honeycomb TPE seat cushion. A contoured design makes workdays and downtime more comfortable.
-  Updated: 2026-12-08T05:16:16Z
+  Updated: 2026-12-16T23:59:06Z
   Vendor: MaxCgo
   Product Type: Seat Cushion
   Availability: Available
@@ -93,21 +93,21 @@ MaxCgo offers honeycomb TPE comfort seat cushions for everyday sitting. Explore 
     Availability: Available
     Price: $110.00 USD
 - [Electric Foot Warmer Pad with LED Display | MaxCgo](https://www.maxcgo.com/products/electric-foot-warmer-pad): Make chilly days cozier with the MaxCgo electric foot warmer pad. Enjoy comforting warmth while you work or unwind, with an easy-to-read LED display.
-  Updated: 2026-12-08T05:25:49Z
+  Updated: 2026-12-16T23:59:06Z
   Vendor: MaxCgo
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0958/1215/7755/files/generated-image_37a3552e-70ed-4c1f-8d18-98d7c2cb8b19.png?v=1796667805
   Price: $34.99 USD
 - [Electric Heating Pad with 10 Heat Settings | MaxCgo](https://www.maxcgo.com/products/electric-heating-pad): Settle into your comfort zone with the MaxCgo electric heating pad. Choose from 10 heat settings for welcoming warmth when it's time to unwind.
-  Updated: 2026-12-08T05:27:48Z
+  Updated: 2026-12-16T23:59:07Z
   Vendor: MaxCgo
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0958/1215/7755/files/generated-image_847ea7df-8115-4ea7-8341-5e9ec33ccbe3.png?v=1796667858
   Price: $29.99 USD
 - [USB Heated Seat Cushion with Extra Padding | MaxCgo](https://www.maxcgo.com/products/usb-heated-seat-cushion): Make chilly seats more inviting with the MaxCgo USB heated seat cushion. Extra padding and comforting warmth bring a cozy touch to your sitting routine.
-  Updated: 2026-12-08T05:31:13Z
+  Updated: 2026-12-16T23:59:07Z
   Vendor: MaxCgo
   Product Type: Heated Seat Cushion
   Availability: Available
@@ -120,52 +120,44 @@ MaxCgo offers honeycomb TPE comfort seat cushions for everyday sitting. Explore 
     Image: https://cdn.shopify.com/s/files/1/0958/1215/7755/files/generated-image_ca5c366f-6762-42a8-805a-28755dccc1fd.png?v=1794932899
     Price: $41.99 USD
 - [Portable Heated Blanket: Zip-Up USB Heated Shawl Comfort](https://www.maxcgo.com/products/usb-heated-shawl): Experience hands-free comfort with our Zip-Up USB Heated Shawl. Stay cozy while you work with this innovative portable heated blanket!
-  Updated: 2026-12-14T00:18:57Z
+  Updated: 2026-12-20T18:10:46Z
   Vendor: MaxCgo
   Product Type: Heated Seat Cushion
   Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0958/1215/7755/files/generated-image_cb90dbb7-2bed-4c1f-9ca2-9842b1da73e0.png?v=1796665106
-  - [Classic Brown / Shawl + 20K mAh Power Bank ($84.99) / One Size](https://www.maxcgo.com/products/usb-heated-shawl?variant=67869113844027)
+  Image: https://cdn.shopify.com/s/files/1/0958/1215/7755/files/generated-image_429b5045-15f0-4a85-8dd5-81eaa56aa78d.png?v=1797267694
+  - [Beige / Shawl Only / One Size](https://www.maxcgo.com/products/usb-heated-shawl?variant=67852288196923)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0958/1215/7755/files/classic-brown.png?v=1794932786
-    Price: $84.99 USD
-  - [Classic Brown / Shawl Only / One Size](https://www.maxcgo.com/products/usb-heated-shawl?variant=67852288164155)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0958/1215/7755/files/classic-brown.png?v=1794932786
+    Image: https://cdn.shopify.com/s/files/1/0958/1215/7755/files/generated-image_3863bb65-8ce5-43ac-9674-e47c47af9a2e.png?v=1797267694
     Price: $59.99 USD
-  - [Classic Beige / Shawl + 20K mAh Power Bank ($84.99) / One Size](https://www.maxcgo.com/products/usb-heated-shawl?variant=67869113876795)
+  - [Beige / Shawl + 20,000mAh Power Bank / One Size](https://www.maxcgo.com/products/usb-heated-shawl?variant=67869113876795)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0958/1215/7755/files/classic-beige_8bf2f30a-ea79-4f6a-89d3-35c2503cb410.png?v=1794932786
+    Image: https://cdn.shopify.com/s/files/1/0958/1215/7755/files/generated-image_3863bb65-8ce5-43ac-9674-e47c47af9a2e.png?v=1797267694
     Price: $84.99 USD
-  - [Classic Beige / Shawl Only / One Size](https://www.maxcgo.com/products/usb-heated-shawl?variant=67852288196923)
+  - [Brown / Shawl Only / One Size](https://www.maxcgo.com/products/usb-heated-shawl?variant=67852288164155)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0958/1215/7755/files/classic-beige_8bf2f30a-ea79-4f6a-89d3-35c2503cb410.png?v=1794932786
+    Image: https://cdn.shopify.com/s/files/1/0958/1215/7755/files/generated-image_37fae607-71e6-48ac-9e32-c41300ad84fa.png?v=1797267694
     Price: $59.99 USD
-  - [Textured Gray / Shawl + 20K mAh Power Bank ($84.99) / One Size](https://www.maxcgo.com/products/usb-heated-shawl?variant=67869113909563)
+  - [Brown / Shawl + 20,000mAh Power Bank / One Size](https://www.maxcgo.com/products/usb-heated-shawl?variant=67869113844027)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0958/1215/7755/files/generated-image_f94d0ae8-2b6b-4f1c-8acb-ace896d83936.png?v=1796628920
+    Image: https://cdn.shopify.com/s/files/1/0958/1215/7755/files/generated-image_37fae607-71e6-48ac-9e32-c41300ad84fa.png?v=1797267694
     Price: $84.99 USD
-  - [Textured Gray / Shawl Only / One Size](https://www.maxcgo.com/products/usb-heated-shawl?variant=67852288229691)
+  - [Green / Shawl Only / One Size](https://www.maxcgo.com/products/usb-heated-shawl?variant=68213588263227)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0958/1215/7755/files/generated-image_f94d0ae8-2b6b-4f1c-8acb-ace896d83936.png?v=1796628920
+    Image: https://cdn.shopify.com/s/files/1/0958/1215/7755/files/generated-image_69c7ee99-58f6-4a5e-8920-3073eaf92bd4.png?v=1797267694
     Price: $59.99 USD
-  - [Textured Beige / Shawl + 20K mAh Power Bank ($84.99) / One Size](https://www.maxcgo.com/products/usb-heated-shawl?variant=67869113942331)
+  - [Green / Shawl + 20,000mAh Power Bank / One Size](https://www.maxcgo.com/products/usb-heated-shawl?variant=68213588230459)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0958/1215/7755/files/generated-image_62d82f7d-1c9b-4467-8a96-87d9091f50fd.png?v=1796628922
+    Image: https://cdn.shopify.com/s/files/1/0958/1215/7755/files/generated-image_69c7ee99-58f6-4a5e-8920-3073eaf92bd4.png?v=1797267694
     Price: $84.99 USD
-  - [Textured Beige / Shawl Only / One Size](https://www.maxcgo.com/products/usb-heated-shawl?variant=67867186659643)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0958/1215/7755/files/generated-image_62d82f7d-1c9b-4467-8a96-87d9091f50fd.png?v=1796628922
-    Price: $59.99 USD
 - [20,000mAh Power Bank for USB Heated Shawl | MaxCgo](https://www.maxcgo.com/products/ultra-slim-10-000mah-power-bank): Stay powered with this beige 20,000mAh power bank for your MaxCgo USB heated shawl and compatible phones. Shawl and phone sold separately.
-  Updated: 2026-12-13T16:57:52Z
+  Updated: 2026-12-16T23:59:08Z
   Vendor: Maxcgo
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0958/1215/7755/files/generated-image_46f6e557-c8b4-4df8-91b1-221d8b74ce14.png?v=1796548132
   Price: $25.00 USD
 - [Electric Heated Booties | MaxCgo](https://www.maxcgo.com/products/electric-heated-booties): Experience the ultimate comfort with MaxCgo electric heated booties. Stay warm and cozy during chilly moments at home with adjustable warmth and soft fabric.
-  Updated: 2026-12-08T05:21:39Z
+  Updated: 2026-12-16T23:59:08Z
   Vendor: MaxCgo
   Product Type: Heated Booties
   Availability: Available
@@ -248,7 +240,7 @@ MaxCgo offers honeycomb TPE comfort seat cushions for everyday sitting. Explore 
     Image: https://cdn.shopify.com/s/files/1/0958/1215/7755/files/generated-image_9acd289f-b870-4fef-b9af-e130fa426f05.png?v=1794932908
     Price: $82.99 USD
 - [Corduroy Reading Pillow with Arms & Headrest](https://www.maxcgo.com/products/corduroy-reading-pillow): Settle into reading or TV time with a MaxCgo ribbed reading pillow, featuring padded arms, a headrest, side pockets and a removable cover.
-  Updated: 2026-12-13T17:12:57Z
+  Updated: 2026-12-16T23:59:09Z
   Vendor: MaxCgo
   Product Type: Reading Pillows
   Availability: Available
@@ -269,8 +261,8 @@ MaxCgo offers honeycomb TPE comfort seat cushions for everyday sitting. Explore 
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0958/1215/7755/files/generated-image_ca166628-f447-4285-b8db-389a250d814c.png?v=1796511529
     Price: $99.00 USD
-- [Diamond Rolling Knife Sharpener – 15° & 20°](https://www.maxcgo.com/products/diamond-rolling-knife-sharpener): A Sharper Edge for Everyday Cooking Make knife care part of your kitchen routine with this diamond rolling knife sharpener. From preparing fresh vegetables to slicing ingredients for dinner, a well-maintained edge makes everyday prep more satisfying. The rolling design pairs a double-sided sharpening roller with a magnetic angle guide, helping you maintain a consistent angle without holding the blade freehand. Two Angles. A More Consistent Approach. Choose the guide’s 15° or 20° side to match your knife’s recommended sharpening angle. The magnetic holder supports the blade while you roll the sharpening disc along its edge. Sharpen, Then Refine Diamond sharpening surface: Works on the cutting edge during sharpening. Polishing surface: Use the opposite side for finer finishing and refining the edge. Magnetic angle guide: Offers 15° and 20° positions for controlled sharpening. Non-slip feet: Help keep the guide in position on a suitable work surface. Compact, manual design: Easy to keep nearby for routine knife care, with no power connection needed. Choose Your Finish Available in Brown and Black. Before You Begin Check your knife manufacturer’s sharpening guidance and choose the appropriate angle. Work on a stable surface, keep fingers clear of the cutting edge, and follow the product’s included instructions.
-  Updated: 2026-12-13T16:58:07Z
+- [Diamond Rolling Knife Sharpener – 15° & 20° Angles](https://www.maxcgo.com/products/diamond-rolling-knife-sharpener): Sharpen kitchen knives at home with the Maxcgo diamond rolling sharpener: double-sided roller, magnetic 15° and 20° angle guides. Free tracked shipping.
+  Updated: 2026-12-17T20:04:12Z
   Vendor: http://detail.1688.com/offer/892587060481.html
   Product Type: 
   Availability: Available
@@ -284,7 +276,7 @@ MaxCgo offers honeycomb TPE comfort seat cushions for everyday sitting. Explore 
     Image: https://cdn.shopify.com/s/files/1/0958/1215/7755/files/generated-image_d4147f5a-9838-4537-a46f-49f89e0fec16.png?v=1796618204
     Price: $24.99 USD
 - [Foldable Laptop Sunshade & Carrying Case | MaxCgo](https://www.maxcgo.com/products/foldable-laptop-sunshade): Reduce screen glare with a foldable laptop sunshade that packs into a carrying case. Black Oxford cloth, with 12–14-inch and 16-inch size options.
-  Updated: 2026-12-13T16:56:58Z
+  Updated: 2026-12-17T21:15:54Z
   Vendor: MaxCgo
   Product Type: Laptop Sunshade
   Availability: Available
@@ -296,14 +288,14 @@ MaxCgo offers honeycomb TPE comfort seat cushions for everyday sitting. Explore 
     Availability: Available
     Price: $44.99 USD
 - [Car Seat Back Tray Table with Expandable Side Trays](https://www.maxcgo.com/products/expandable-car-seat-back-tray-table): Make parked breaks more comfortable with a folding car seat back tray table, pull-out side trays, cup holder and black anti-slip mat. Check seat fit.
-  Updated: 2026-12-13T16:56:06Z
+  Updated: 2026-12-16T23:59:10Z
   Vendor: MaxCgo
   Product Type: Car Seat Back Tray Tables
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0958/1215/7755/files/generated-image_0bf1012a-2d43-4589-8447-fe51808059b1.png?v=1796676277
   Price: $139.00 USD
-- [Foldable Dual-Magnetic Phone Holder for Desk & Car](https://www.maxcgo.com/products/foldable-magnetic-phone-holder): Keep your phone in view. Fold it away when you're done.Give your phone a convenient spot beside your screen, so it's easier to glance at without picking it up. This foldable dual-magnetic phone holder keeps your setup simple with a slim profile and an aluminum alloy body. Dual-magnetic design: magnetic attachment at both ends for a compact phone-mounting setup. Foldable construction: unfold for use and fold down when not needed. Aluminum alloy body: a clean, understated finish for your everyday setup. Complimentary magnetic sheet: included with every phone holder at no extra cost. Two color choices: Black or Gray. Before installationCheck compatibility with your phone, case, and intended mounting surface before use. Magnetic hold depends on the setup. This is a phone holder, not a charger.For vehicle use, mount only where it will not obstruct your view or vehicle controls. Adjust your phone before driving.
-  Updated: 2026-12-13T16:55:57Z
+- [Foldable Dual-Magnetic Phone Holder for Desk & Car](https://www.maxcgo.com/products/foldable-magnetic-phone-holder): Keep your phone in view with the Maxcgo foldable dual-magnetic phone holder: slim aluminum body for desk and car, folds away when done. Free tracked shipping.
+  Updated: 2026-12-17T20:04:29Z
   Vendor: MaxCgo
   Product Type: 
   Availability: Available
@@ -317,7 +309,7 @@ MaxCgo offers honeycomb TPE comfort seat cushions for everyday sitting. Explore 
     Image: https://cdn.shopify.com/s/files/1/0958/1215/7755/files/generated-image_e52fbbde-ab32-401c-af35-09fc2c9d6998.png?v=1797094542
     Price: $24.99 USD
 - [Collapsible Storage Caddy with Aluminum Handle](https://www.maxcgo.com/products/collapsible-storage-caddy): Keep essentials organized with a collapsible storage caddy, aluminum handle, exterior pockets, and 600D Oxford fabric. Available in black and pink.
-  Updated: 2026-12-13T16:55:51Z
+  Updated: 2026-12-16T23:59:10Z
   Vendor: Maxcgo
   Product Type: 
   Availability: Available
@@ -331,7 +323,7 @@ MaxCgo offers honeycomb TPE comfort seat cushions for everyday sitting. Explore 
     Image: https://cdn.shopify.com/s/files/1/0958/1215/7755/files/generated-image_a074a6ea-afb9-47c5-aa3a-307ed7125836.png?v=1796766079
     Price: $36.99 USD
 - [Foldable Over-the-Sink Dish Drying Rack | MaxCgo](https://www.maxcgo.com/products/foldable-over-the-sink-dish-drying-rack): Free up counter space with a foldable 304 stainless steel dish drying rack. Drains over your sink and folds away after use. Choose from eight sizes.
-  Updated: 2026-12-13T16:55:58Z
+  Updated: 2026-12-16T23:59:11Z
   Vendor: MaxCgo
   Product Type: Dish Drying Racks
   Availability: Available
@@ -361,14 +353,14 @@ MaxCgo offers honeycomb TPE comfort seat cushions for everyday sitting. Explore 
     Availability: Available
     Price: $29.99 USD
 - [Wooden Storage Box with Leather Shoulder Strap | MaxCgo](https://www.maxcgo.com/products/wooden-storage-box-with-shoulder-strap): Keep pens, small notebooks, and everyday essentials together in a dark brown wooden storage box with a leather shoulder strap, interior organizers, and metal latch.
-  Updated: 2026-12-13T16:55:01Z
+  Updated: 2026-12-16T23:59:11Z
   Vendor: MaxCgo
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0958/1215/7755/files/generated-image_1d3fd41e-aef0-429d-baf7-52929469ed1b.png?v=1796757749
   Price: $59.00 USD
 - [Manual Coffee Grinder with Stainless Steel Burr | MaxCgo](https://www.maxcgo.com/products/manual-coffee-grinder): Make freshly ground coffee part of your daily ritual with the MaxCgo manual coffee grinder. Stainless steel burr, textured metal body, and hand-crank design.
-  Updated: 2026-12-13T16:54:56Z
+  Updated: 2026-12-16T23:59:12Z
   Vendor: MaxCgo
   Product Type: Manual Coffee Grinders
   Availability: Available
@@ -381,8 +373,8 @@ MaxCgo offers honeycomb TPE comfort seat cushions for everyday sitting. Explore 
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0958/1215/7755/files/generated-image_26863447-b679-4afc-9938-39a3b9b37e4f.png?v=1796732804
     Price: $189.00 USD
-- [3-in-1 Waffle Maker with Removable Plates](https://www.maxcgo.com/products/3-in-1-waffle-maker): Make waffles, mini donuts, and shaped cakes with one 600W waffle maker. Removable, washable plates make cleanup easier after homemade breakfasts and treats.
-  Updated: 2026-12-13T16:53:58Z
+- [3-in-1 Waffle Maker – Waffles, Donuts & Cakes](https://www.maxcgo.com/products/3-in-1-waffle-maker): Make waffles, mini donuts, and shaped cakes with one 600W waffle maker. Removable, washable plates make cleanup easier after homemade breakfasts and treats.
+  Updated: 2026-12-17T20:04:44Z
   Vendor: MaxCgo
   Product Type: 
   Availability: Available
@@ -396,8 +388,8 @@ MaxCgo offers honeycomb TPE comfort seat cushions for everyday sitting. Explore 
   - [UK Plug · 230V](https://www.maxcgo.com/products/3-in-1-waffle-maker?variant=68131769909563)
     Availability: Available
     Price: $78.00 USD
-- [Vacuum Sealer with Double Seal Lines & Built-In Cutter](https://www.maxcgo.com/products/food-vacuum-sealer): Simplify meal prep with double seal lines, a built-in bag cutter, 7 modes, and a removable drip tray. Includes 5 vacuum bags. US and EU versions available.
-  Updated: 2026-12-13T16:53:47Z
+- [Vacuum Sealer with Double Seal & Built-In Cutter](https://www.maxcgo.com/products/food-vacuum-sealer): Simplify meal prep with double seal lines, a built-in bag cutter, 7 modes, and a removable drip tray. Includes 5 vacuum bags. US and EU versions available.
+  Updated: 2026-12-17T20:05:00Z
   Vendor: MaxCgo
   Product Type: 
   Availability: Available
@@ -411,7 +403,7 @@ MaxCgo offers honeycomb TPE comfort seat cushions for everyday sitting. Explore 
     Image: https://cdn.shopify.com/s/files/1/0958/1215/7755/files/generated-image_21f68e4f-8cbb-4202-86f7-fab97c7afceb.png?v=1796763357
     Price: $85.00 USD
 - [Foldable Car Door Cup Holder | MaxCgo](https://www.maxcgo.com/products/foldable-car-door-cup-holder): Keep your drink within reach with a foldable car door cup holder. Open and fold it with one hand. Clips onto a compatible lower door storage pocket.
-  Updated: 2026-12-13T16:45:33Z
+  Updated: 2026-12-16T23:59:13Z
   Vendor: MaxCgo
   Product Type: Car Cup Holder
   Availability: Available
@@ -456,43 +448,29 @@ MaxCgo offers honeycomb TPE comfort seat cushions for everyday sitting. Explore 
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0958/1215/7755/files/generated-image_51b4ae4f-f2d9-417b-bdc7-b556725c4089.png?v=1796839806
     Price: $29.99 USD
-- [🔥 Aorisse Mini High-Speed Ionic Hair Dryer](https://www.maxcgo.com/products/mini-high-speed-ionic-hair-dryer): Discover the Aorisse mini ionic hair dryer: lightweight at 270g, with powerful airflow, 8 styling combinations and one-touch cool air. US and EU plugs.
-  Updated: 2026-12-13T17:07:05Z
-  Vendor: MaxCgo
-  Product Type: Hair Dryers
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0958/1215/7755/files/mini-size-serious-power.png?v=1796918217
-  - [Titanium Gold / US Plug · 1200W](https://www.maxcgo.com/products/mini-high-speed-ionic-hair-dryer?variant=68150749069627)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0958/1215/7755/files/mini-size-serious-power.png?v=1796918217
-    Price: $159.00 USD
-  - [Titanium Gold / EU Plug · 220–240V · 1400W](https://www.maxcgo.com/products/mini-high-speed-ionic-hair-dryer?variant=68150748938555)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0958/1215/7755/files/mini-size-serious-power.png?v=1796918217
-    Price: $149.00 USD
 - [USB Heated Scarf – Graphene Heat & 20,000mAh Power Bank](https://www.maxcgo.com/products/usb-graphene-heated-scarf): Enjoy soothing graphene warmth with this soft, skin-friendly USB heated scarf. Three heat settings and a 20,000mAh power bank included.
-  Updated: 2026-12-13T16:52:55Z
+  Updated: 2026-12-16T23:59:14Z
   Vendor: MaxCgo
   Product Type: Heated Scarf
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0958/1215/7755/files/20000mah_6ec592dd-dbe2-461d-ae8b-f741a2a54f11.png?v=1796812219
   Price: $49.99 USD
 - [Inflatable Seat Cushion with Built-In Hand Pump](https://www.maxcgo.com/products/inflatable-seat-cushion): Pack comfort for camping, picnics and travel. This inflatable seat cushion features a built-in hand pump, 2-inch cushioning and an included storage pouch.
-  Updated: 2026-12-13T16:51:59Z
+  Updated: 2026-12-16T23:59:14Z
   Vendor: MaxCgo
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0958/1215/7755/files/generated-image_5160bbc8-2848-462b-b3de-8bb13d63a041.png?v=1796929258
   Price: $19.99 USD
 - [Car Headrest Clothes Hanger for Coats & Jackets | MaxCgo](https://www.maxcgo.com/products/car-headrest-clothes-hanger): Nowhere to hang your jacket in the car? Keep coats and blazers off the seat and help reduce creasing with a car headrest hanger. Check fit before ordering.
-  Updated: 2026-12-13T16:51:51Z
+  Updated: 2026-12-16T23:59:15Z
   Vendor: http://detail.1688.com/offer/39364854440.html
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0958/1215/7755/files/generated-image_be8d63a2-23fc-4a5e-8d66-d388815a7728.png?v=1796968711
   Price: $25.00 USD
 - [Structured Makeup Organizer Bag for Travel](https://www.maxcgo.com/products/structured-makeup-organizer): Less searching, easier mornings. Keep makeup and brushes organized with separate compartments, a zippered center pouch and a convenient carry handle.
-  Updated: 2026-12-13T16:53:07Z
+  Updated: 2026-12-16T23:59:15Z
   Vendor: MaxCgo
   Product Type: 
   Availability: Available
@@ -510,7 +488,7 @@ MaxCgo offers honeycomb TPE comfort seat cushions for everyday sitting. Explore 
     Image: https://cdn.shopify.com/s/files/1/0958/1215/7755/files/generated-image_de04311f-c379-47b0-88ad-7e40928232a8.png?v=1796932939
     Price: $29.99 USD
 - [Gardening Knee Pads with Adjustable Straps – 1 Pair](https://www.maxcgo.com/products/diving-material-garden-knee-pads-outdoor-weeding-knee-pads-gardening-knee-pads-labor-protection-household-use-sponge-elastic-protective-knee-pads): Give your knees a softer place while planting, weeding or tackling household chores. Adjustable gardening knee pads for adults, supplied as one pair.
-  Updated: 2026-12-13T16:51:13Z
+  Updated: 2026-12-17T21:16:01Z
   Vendor: MaxCgo
   Product Type: 
   Availability: Available
@@ -527,8 +505,8 @@ MaxCgo offers honeycomb TPE comfort seat cushions for everyday sitting. Explore 
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0958/1215/7755/files/generated-image_d5b6e4fa-ff08-4b6c-b4e3-fac9896af7ee.png?v=1796935669
     Price: $25.00 USD
-- [Electric Vacuum Storage Bag with Built-In Rechargeable Pump](https://www.maxcgo.com/products/electric-vacuum-storage-bag): Less bulk. More room for what matters.Make room for the clothes you want to bring and the bedding you need to put away. This rechargeable electric vacuum compression storage bag removes excess air to help reduce the bulk of soft items, making packing and home storage easier to organize.Pack it. Seal it. Compress it.Place your items inside, fully close the seal, and use the built-in rechargeable electric pump to remove excess air. No separate external air pump is needed. Save up to 75% space: reduce the volume of packed clothing and bedding. Actual compression varies with the contents and how the bag is packed. 42L Army Green: a viewing-window style for organizing clothing and identifying what's inside. Dimensions: 18.5 × 13.8 × 9.4 in (47 × 35 × 24CM). 105L Black: a larger option for bulky clothing and bedding. Dimensions: 24.0 × 16.9 × 15.7 in (61 × 43 × 40CM). USB-C rechargeable convenience: both available versions feature rechargeable electric compression, with up to 20 compression cycles per full charge. Cycles per charge vary with contents and use. 70D ripstop nylon + TPU composite: combines ripstop nylon and TPU in a flexible bag body for clothing and bedding storage. Waterproof fabric: helps protect stored clothing from splashes. Keep the pump and charging port dry. Do not submerge. How to use Lay your clothing or bedding inside the bag. Fully close the airtight zipper. Open the pump cap and switch on the built-in pump to remove excess air. After compression, switch off the pump and close the cap. Before you packCheck the dimensions against your luggage or storage area before choosing a size. Compression reduces bulk, not weight. The amount of compression depends on the contents and how the bag is packed.
-  Updated: 2026-12-13T16:50:58Z
+- [Electric Vacuum Storage Bag with Built-In Rechargeable Pump](https://www.maxcgo.com/products/electric-vacuum-storage-bag): Save space at home and in your suitcase with the Maxcgo electric vacuum compression storage bag: built-in rechargeable pump. Free tracked shipping.
+  Updated: 2026-12-17T20:05:20Z
   Vendor: MaxCgo
   Product Type: 
   Availability: Available
@@ -541,12 +519,258 @@ MaxCgo offers honeycomb TPE comfort seat cushions for everyday sitting. Explore 
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0958/1215/7755/files/105l_0192bca9-f495-40ad-bac4-4cf49a232837.png?v=1797099871
     Price: $129.00 USD
+- [Mini Bluetooth Label Maker | Inkless Printer | MaxCgo](https://www.maxcgo.com/products/mini-bluetooth-label-maker): Organize jars, storage bins and office files with a mini Bluetooth label maker. Inkless portable printing, with one roll of label paper included.
+  Updated: 2026-12-16T23:59:16Z
+  Vendor: MaxCgo
+  Product Type: Label Makers
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0958/1215/7755/files/generated-image_03ae9e92-1ac0-45b8-ab70-9a8b4514815b.png?v=1797356151
+  - [White](https://www.maxcgo.com/products/mini-bluetooth-label-maker?variant=68214245949755)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0958/1215/7755/files/1100mah.png?v=1797356920
+    Price: $39.99 USD
+  - [Green](https://www.maxcgo.com/products/mini-bluetooth-label-maker?variant=68214246244667)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0958/1215/7755/files/generated-image_b9314f02-2f87-44b4-adca-82a494d1da2b.png?v=1797356921
+    Price: $39.99 USD
+- [Car Seat Gap Organizer – Nappa Leather Pocket](https://www.maxcgo.com/products/car-seat-gap-organizer): Keep your car tidy with a Nappa leather seat gap organizer. Soft flocked lining, cable opening and four colors for everyday essentials.
+  Updated: 2026-12-17T20:05:34Z
+  Vendor: MaxCgo
+  Product Type: Car Seat Gap Organizers
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0958/1215/7755/files/generated-image_745f0236-e6c1-4007-89aa-5a02b49011df.png?v=1797366983
+  - [Black](https://www.maxcgo.com/products/car-seat-gap-organizer?variant=68214245982523)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0958/1215/7755/files/generated-image_039ae903-7f0e-4a16-9f64-fbcf55d40b33.png?v=1797366984
+    Price: $25.00 USD
+  - [Off-white](https://www.maxcgo.com/products/car-seat-gap-organizer?variant=68214246342971)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0958/1215/7755/files/generated-image_9adcdd8c-a59f-45f2-a847-ae89b273bf52.png?v=1797366984
+    Price: $25.00 USD
+  - [Brown](https://www.maxcgo.com/products/car-seat-gap-organizer?variant=68214246375739)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0958/1215/7755/files/generated-image_bd7009f0-4430-4e7d-9b22-92a10e1c77fa.png?v=1797366984
+    Price: $25.00 USD
+  - [Wine Red](https://www.maxcgo.com/products/car-seat-gap-organizer?variant=68214246408507)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0958/1215/7755/files/generated-image_5b0e2360-527c-49e6-9d43-2a892dfab6c6.png?v=1797366984
+    Price: $25.00 USD
+- [Paper Refill Rolls for Mini Label Maker | MaxCgo](https://www.maxcgo.com/products/printing-paper-adhesive-paper-color-printing-paper57x25-coreless-receipt-paper-for-attaching-error-labels): Refill your P2 mini printer with white, self-adhesive, colored or photo paper rolls. Choose your paper type for everyday printing and creative projects.
+  Updated: 2026-12-17T21:32:47Z
+  Vendor: MaxCgo
+  Product Type: Printer Paper
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0958/1215/7755/files/5_b1790465-a9a8-4301-a498-0821e41229cd.png?v=1797364612
+  - [Self-Adhesive Paper - 5 Rolls](https://www.maxcgo.com/products/printing-paper-adhesive-paper-color-printing-paper57x25-coreless-receipt-paper-for-attaching-error-labels?variant=68224413663547)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0958/1215/7755/files/5_e8af7abf-4038-44d6-8d4d-5d0cd107805e.png?v=1797364614
+    Price: $5.00 USD
+  - [White Printing Paper - 5 Rolls](https://www.maxcgo.com/products/printing-paper-adhesive-paper-color-printing-paper57x25-coreless-receipt-paper-for-attaching-error-labels?variant=68224413761851)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0958/1215/7755/files/5_4a69e218-3248-44fd-8547-5560be1e9128.png?v=1797364614
+    Price: $5.00 USD
+  - [Colored Paper - 3 Rolls](https://www.maxcgo.com/products/printing-paper-adhesive-paper-color-printing-paper57x25-coreless-receipt-paper-for-attaching-error-labels?variant=68224413794619)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0958/1215/7755/files/3_1d47d342-334c-4342-9e48-b475c6da1670.png?v=1797364612
+    Price: $5.00 USD
+  - [Photo Paper - 5 Rolls](https://www.maxcgo.com/products/printing-paper-adhesive-paper-color-printing-paper57x25-coreless-receipt-paper-for-attaching-error-labels?variant=68224413958459)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0958/1215/7755/files/5_b1790465-a9a8-4301-a498-0821e41229cd.png?v=1797364612
+    Price: $5.00 USD
+- [Unisex Heated Jacket with Hood – 37 Zones, 4 Controls](https://www.maxcgo.com/products/unisex-heated-jacket): Stay warm outdoors with the Maxcgo unisex heated jacket: 37 heating zones, 4 controls, detachable hood, sizes S–6XL. Add a real 20,000mAh power bank. Free tracked shipping.
+  Updated: 2026-12-19T18:47:00Z
+  Vendor: MaxCgo
+  Product Type: Heated Jacket
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0958/1215/7755/files/37_a848f957-3b1e-4178-adcb-297836cc936f.png?v=1797533717
+  - [Black / M / Jacket Only](https://www.maxcgo.com/products/unisex-heated-jacket?variant=68251005124923)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0958/1215/7755/files/generated-image_c10a3489-2cfe-4188-b9d2-fe81b7fdc3c7.png?v=1797534321
+    Price: $169.00 USD
+  - [Black / M / Jacket + 20,000mAh Power Bank](https://www.maxcgo.com/products/unisex-heated-jacket?variant=68252000944443)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0958/1215/7755/files/generated-image_c4006ad3-a204-4092-8d31-bb6a395ec3fa.png?v=1797535147
+    Price: $194.00 USD
+  - [Black / S / Jacket Only](https://www.maxcgo.com/products/unisex-heated-jacket?variant=68251004797243)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0958/1215/7755/files/generated-image_c10a3489-2cfe-4188-b9d2-fe81b7fdc3c7.png?v=1797534321
+    Price: $169.00 USD
+  - [Black / S / Jacket + 20,000mAh Power Bank](https://www.maxcgo.com/products/unisex-heated-jacket?variant=68252000911675)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0958/1215/7755/files/generated-image_c4006ad3-a204-4092-8d31-bb6a395ec3fa.png?v=1797535147
+    Price: $194.00 USD
+  - [Black / L / Jacket Only](https://www.maxcgo.com/products/unisex-heated-jacket?variant=68251005157691)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0958/1215/7755/files/generated-image_c10a3489-2cfe-4188-b9d2-fe81b7fdc3c7.png?v=1797534321
+    Price: $169.00 USD
+  - [Black / L / Jacket + 20,000mAh Power Bank](https://www.maxcgo.com/products/unisex-heated-jacket?variant=68252000977211)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0958/1215/7755/files/generated-image_c4006ad3-a204-4092-8d31-bb6a395ec3fa.png?v=1797535147
+    Price: $194.00 USD
+  - [Black / XL / Jacket Only](https://www.maxcgo.com/products/unisex-heated-jacket?variant=68251005190459)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0958/1215/7755/files/generated-image_c10a3489-2cfe-4188-b9d2-fe81b7fdc3c7.png?v=1797534321
+    Price: $169.00 USD
+  - [Black / XL / Jacket + 20,000mAh Power Bank](https://www.maxcgo.com/products/unisex-heated-jacket?variant=68252001009979)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0958/1215/7755/files/generated-image_c4006ad3-a204-4092-8d31-bb6a395ec3fa.png?v=1797535147
+    Price: $194.00 USD
+  - [Black / 2XL / Jacket Only](https://www.maxcgo.com/products/unisex-heated-jacket?variant=68251005223227)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0958/1215/7755/files/generated-image_c10a3489-2cfe-4188-b9d2-fe81b7fdc3c7.png?v=1797534321
+    Price: $169.00 USD
+  - [Black / 2XL / Jacket + 20,000mAh Power Bank](https://www.maxcgo.com/products/unisex-heated-jacket?variant=68252001042747)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0958/1215/7755/files/generated-image_c4006ad3-a204-4092-8d31-bb6a395ec3fa.png?v=1797535147
+    Price: $194.00 USD
+  - [Black / 3XL / Jacket Only](https://www.maxcgo.com/products/unisex-heated-jacket?variant=68251005255995)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0958/1215/7755/files/generated-image_c10a3489-2cfe-4188-b9d2-fe81b7fdc3c7.png?v=1797534321
+    Price: $169.00 USD
+  - [Black / 3XL / Jacket + 20,000mAh Power Bank](https://www.maxcgo.com/products/unisex-heated-jacket?variant=68252001075515)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0958/1215/7755/files/generated-image_c4006ad3-a204-4092-8d31-bb6a395ec3fa.png?v=1797535147
+    Price: $194.00 USD
+  - [Black / 4XL / Jacket Only](https://www.maxcgo.com/products/unisex-heated-jacket?variant=68251005288763)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0958/1215/7755/files/generated-image_c10a3489-2cfe-4188-b9d2-fe81b7fdc3c7.png?v=1797534321
+    Price: $169.00 USD
+  - [Black / 4XL / Jacket + 20,000mAh Power Bank](https://www.maxcgo.com/products/unisex-heated-jacket?variant=68252001108283)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0958/1215/7755/files/generated-image_c4006ad3-a204-4092-8d31-bb6a395ec3fa.png?v=1797535147
+    Price: $194.00 USD
+  - [Black / 5XL / Jacket Only](https://www.maxcgo.com/products/unisex-heated-jacket?variant=68251005321531)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0958/1215/7755/files/generated-image_c10a3489-2cfe-4188-b9d2-fe81b7fdc3c7.png?v=1797534321
+    Price: $169.00 USD
+  - [Black / 5XL / Jacket + 20,000mAh Power Bank](https://www.maxcgo.com/products/unisex-heated-jacket?variant=68252001141051)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0958/1215/7755/files/generated-image_c4006ad3-a204-4092-8d31-bb6a395ec3fa.png?v=1797535147
+    Price: $194.00 USD
+  - [Black / 6XL / Jacket Only](https://www.maxcgo.com/products/unisex-heated-jacket?variant=68251005354299)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0958/1215/7755/files/generated-image_c10a3489-2cfe-4188-b9d2-fe81b7fdc3c7.png?v=1797534321
+    Price: $169.00 USD
+  - [Black / 6XL / Jacket + 20,000mAh Power Bank](https://www.maxcgo.com/products/unisex-heated-jacket?variant=68252001173819)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0958/1215/7755/files/generated-image_c4006ad3-a204-4092-8d31-bb6a395ec3fa.png?v=1797535147
+    Price: $194.00 USD
+- [USB Heated Vest for Men & Women – 21 Zones, 4 Controls](https://www.maxcgo.com/products/usb-heated-vest): Stay warm anywhere with the Maxcgo USB heated vest: 21 heating zones, 4 controls, 3 heat levels. Add a real 20,000mAh power bank. Free tracked shipping.
+  Updated: 2026-12-19T18:47:06Z
+  Vendor: MaxCgo
+  Product Type: Heated Vest
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0958/1215/7755/files/generated-image_e09c82c1-cc20-4623-ad84-b93a7a7e118c.png?v=1797528832
+  - [Black / M / Vest Only](https://www.maxcgo.com/products/usb-heated-vest?variant=68251007418683)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0958/1215/7755/files/generated-image_a1251868-60f6-4bb3-8422-91d718a79cec.png?v=1797528837
+    Price: $99.00 USD
+  - [Black / M / Vest + 20,000mAh Power Bank](https://www.maxcgo.com/products/usb-heated-vest?variant=68251191673147)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0958/1215/7755/files/generated-image_d1ae4e52-a321-47e2-b1af-61721dfb98b6.png?v=1797529855
+    Price: $124.00 USD
+  - [Black / S / Vest Only](https://www.maxcgo.com/products/usb-heated-vest?variant=68251006599483)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0958/1215/7755/files/generated-image_a1251868-60f6-4bb3-8422-91d718a79cec.png?v=1797528837
+    Price: $99.00 USD
+  - [Black / S / Vest + 20,000mAh Power Bank](https://www.maxcgo.com/products/usb-heated-vest?variant=68251191640379)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0958/1215/7755/files/generated-image_d1ae4e52-a321-47e2-b1af-61721dfb98b6.png?v=1797529855
+    Price: $124.00 USD
+  - [Black / L / Vest Only](https://www.maxcgo.com/products/usb-heated-vest?variant=68251008237883)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0958/1215/7755/files/generated-image_a1251868-60f6-4bb3-8422-91d718a79cec.png?v=1797528837
+    Price: $99.00 USD
+  - [Black / L / Vest + 20,000mAh Power Bank](https://www.maxcgo.com/products/usb-heated-vest?variant=68251191705915)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0958/1215/7755/files/generated-image_d1ae4e52-a321-47e2-b1af-61721dfb98b6.png?v=1797529855
+    Price: $124.00 USD
+  - [Black / XL / Vest Only](https://www.maxcgo.com/products/usb-heated-vest?variant=68251009057083)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0958/1215/7755/files/generated-image_a1251868-60f6-4bb3-8422-91d718a79cec.png?v=1797528837
+    Price: $99.00 USD
+  - [Black / XL / Vest + 20,000mAh Power Bank](https://www.maxcgo.com/products/usb-heated-vest?variant=68251191738683)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0958/1215/7755/files/generated-image_d1ae4e52-a321-47e2-b1af-61721dfb98b6.png?v=1797529855
+    Price: $124.00 USD
+- [USB Heated Shoulder Wrap – Neck & Shoulder Warmer](https://www.maxcgo.com/products/usb-heated-shoulder-wrap): Soothe cold neck and shoulders with the Maxcgo USB heated shoulder wrap: 3 heating zones, ultra-soft anti-static fabric. Add a real 20,000mAh power bank. Free tracked shipping.
+  Updated: 2026-12-19T18:47:14Z
+  Vendor: Maxcgo
+  Product Type: Heated Shoulder Wrap
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0958/1215/7755/files/generated-image_e3690a8e-7115-4347-8c6d-b5685ca3129f.png?v=1797541400
+  - [Light Gray / Wrap Only](https://www.maxcgo.com/products/usb-heated-shoulder-wrap?variant=68252218982715)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0958/1215/7755/files/generated-image_41308b8f-6bf7-4157-be42-1e68ed2e7371.png?v=1797541402
+    Price: $59.99 USD
+  - [Light Gray / Wrap + 20,000mAh Power Bank](https://www.maxcgo.com/products/usb-heated-shoulder-wrap?variant=68252218949947)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0958/1215/7755/files/generated-image_7f236c81-ad09-462f-a3b3-24881524f2fe.png?v=1797541404
+    Price: $84.99 USD
+  - [Dark Gray / Wrap Only](https://www.maxcgo.com/products/usb-heated-shoulder-wrap?variant=68252219048251)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0958/1215/7755/files/generated-image_6bb9cccc-6531-4b56-9411-b2eed29b8793.png?v=1797541402
+    Price: $59.99 USD
+  - [Dark Gray / Wrap + 20,000mAh Power Bank](https://www.maxcgo.com/products/usb-heated-shoulder-wrap?variant=68252219015483)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0958/1215/7755/files/generated-image_8391aa4b-1cb3-4bcf-999e-fe06d39220a9.png?v=1797541404
+    Price: $84.99 USD
+- [Premium Bubble Rabbit Fur Heated Shawl – Soft USB Warming Blanket](https://www.maxcgo.com/products/bubble-rabbit-fur-heated-shawl): Premium comfort: Maxcgo bubble rabbit fur heated shawl, soft white fur, USB powered, smart constant temperature. Add a real 20,000mAh power bank. Free tracked shipping.
+  Updated: 2026-12-20T06:32:32Z
+  Vendor: Maxcgo
+  Product Type: 
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0958/1215/7755/files/generated-image_4f142b46-b080-4985-a1ee-af30a80bf86b.png?v=1797619550
+  - [White / Shawl Only](https://www.maxcgo.com/products/bubble-rabbit-fur-heated-shawl?variant=68267681907003)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0958/1215/7755/files/generated-image_a44f782c-af7f-47c8-abdc-71ad60027f9d.png?v=1797619552
+    Price: $89.00 USD
+  - [White / Shawl + 20,000mAh Power Bank](https://www.maxcgo.com/products/bubble-rabbit-fur-heated-shawl?variant=68267681874235)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0958/1215/7755/files/generated-image_9e994adc-ebd1-4b88-968b-30dedf659254.png?v=1797620369
+    Price: $114.00 USD
+  - [Gray / Shawl Only](https://www.maxcgo.com/products/bubble-rabbit-fur-heated-shawl?variant=68279929864507)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0958/1215/7755/files/generated-image_4513bce4-9c28-4cb9-b0c1-d96c7d73cb19.png?v=1797707796
+    Price: $89.00 USD
+  - [Gray / Shawl + 20,000mAh Power Bank](https://www.maxcgo.com/products/bubble-rabbit-fur-heated-shawl?variant=68279929831739)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0958/1215/7755/files/generated-image_4513bce4-9c28-4cb9-b0c1-d96c7d73cb19.png?v=1797707796
+    Price: $114.00 USD
+- [App-Controlled Heated Socks with 2 Power Banks](https://www.maxcgo.com/products/app-heated-socks): Keep feet cozy with premium cotton heated socks, app control and 3 heat levels. Includes two 5,000mAh power banks for up to 8 hours of warmth.
+  Updated: 2026-12-18T21:33:46Z
+  Vendor: MaxCgo
+  Product Type: 
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0958/1215/7755/files/app.png?v=1797622978
+  Price: $115.00 USD
+- [Heated Goatskin Riding Gloves – Automatic Heating](https://www.maxcgo.com/products/heated-goatskin-riding-gloves): Elevate cold-weather rides with premium goatskin heated riding gloves, touchscreen-compatible fingertips and adjustable wrist straps. Black, sizes M–XL.
+  Updated: 2026-12-20T06:46:51Z
+  Vendor: MaxCgo
+  Product Type: 
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0958/1215/7755/files/generated-image_c4ded5a1-b269-415a-8964-b35b79c3dcf3.png?v=1797699004
+  - [Black gloves+7.4V 3000 mAh Battery / M](https://www.maxcgo.com/products/heated-goatskin-riding-gloves?variant=68276334657851)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0958/1215/7755/files/generated-image_c4ded5a1-b269-415a-8964-b35b79c3dcf3.png?v=1797699004
+    Price: $249.00 USD
+  - [Black gloves+7.4V 3000 mAh Battery / L](https://www.maxcgo.com/products/heated-goatskin-riding-gloves?variant=68276337803579)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0958/1215/7755/files/generated-image_c4ded5a1-b269-415a-8964-b35b79c3dcf3.png?v=1797699004
+    Price: $249.00 USD
+  - [Black gloves+7.4V 3000 mAh Battery / XL](https://www.maxcgo.com/products/heated-goatskin-riding-gloves?variant=68276337836347)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0958/1215/7755/files/generated-image_c4ded5a1-b269-415a-8964-b35b79c3dcf3.png?v=1797699004
+    Price: $249.00 USD
 
 ## Collections
 
 - [All](https://www.maxcgo.com/collections/all)
-  Updated: 2026-12-13T12:22:37Z
-  Total Products: 43
+  Updated: 2026-12-19T19:18:12Z
+  Total Products: 56
+- [Heated Products](https://www.maxcgo.com/collections/heated-products): Shop Maxcgo heated comfort products: heated shawl, vest, jacket, shoulder wrap, scarf and booties. Real 20,000mAh power bank options. Free tracked shipping.
+  Updated: 2026-12-19T19:18:12Z
+  Total Products: 13
 
 ## Blogs
 
@@ -692,6 +916,23 @@ MaxCgo offers honeycomb TPE comfort seat cushions for everyday sitting. Explore 
   - [Moisture-Resistant Versus Water-Resistant: Seat Cushion Materials Compared](https://www.maxcgo.com/blogs/maxcgo-blog/moisture-resistant-versus-water-resistant-seat-cushion-materials-compared): Moisture-Resistant Versus Water-Resistant: Seat Cushion Materials Compared
     Updated: 2026-12-12T22:59:08Z
     Author: MaxCgo
+  - [Guide to Selecting a Comfortable Seat Cushion for Each Seating Setup](https://www.maxcgo.com/blogs/maxcgo-blog/guide-to-selecting-a-comfortable-seat-cushion-for-each-seating-setup): Guide to Selecting a Comfortable Seat Cushion for Each Seating Setup
+    Updated: 2026-12-16T10:27:12Z
+    Author: MaxCgo
+  - [Unveiling the Versatility of an Outdoor Honeycomb TPE Seat Cushion](https://www.maxcgo.com/blogs/maxcgo-blog/unveiling-the-versatility-of-an-outdoor-honeycomb-tpe-seat-cushion): Unveiling the Versatility of an Outdoor Honeycomb TPE Seat Cushion
+    Updated: 2026-12-17T21:07:51Z
+    Author: MaxCgo
+  - [How to Choose Heated Products for Everyday Comfort](https://www.maxcgo.com/blogs/maxcgo-blog/how-to-choose-heated-products): How to Choose Heated Products for Everyday Comfort
+    Updated: 2026-12-18T21:33:23Z
+    Author: MaxCgo
+    Tags: Buying Guide, Everyday Comfort, Heated Products
+  - [Stay Warm Anywhere: Maxcgo Heated Products Guide](https://www.maxcgo.com/blogs/maxcgo-blog/heated-products-guide)
+    Updated: 2026-12-18T21:33:24Z
+    Author: Maxcgo
+    Tags: heated products, heated shawl, winter comfort
+  - [Tips on Fitting a Honeycomb TPE Seat Cushion with Your Existing Chair](https://www.maxcgo.com/blogs/maxcgo-blog/tips-on-fitting-a-honeycomb-tpe-seat-cushion-with-your-existing-chair): Tips on Fitting a Honeycomb TPE Seat Cushion with Your Existing Chair
+    Updated: 2026-12-19T18:48:22Z
+    Author: MaxCgo
 
 ## Store Pages
 
@@ -715,7 +956,7 @@ MaxCgo offers honeycomb TPE comfort seat cushions for everyday sitting. Explore 
 - [Privacy Policy](https://www.maxcgo.com/policies/privacy-policy)
   Updated: 2026-11-24T18:33:08Z
 - [Shipping Policy](https://www.maxcgo.com/policies/shipping-policy)
-  Updated: 2026-12-07T20:28:15Z
+  Updated: 2026-12-16T09:03:47Z
 - [Refund Policy](https://www.maxcgo.com/policies/refund-policy)
   Updated: 2026-05-07T10:11:25Z
 - [Terms of Service](https://www.maxcgo.com/policies/terms-of-service)
