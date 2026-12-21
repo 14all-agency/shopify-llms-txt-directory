@@ -6,12 +6,12 @@
 - Timezone: America/Chicago
 - Created At: 2025-10-21T15:47:11Z
 - Contact Email: support@merchmadeeasy.com
-- Updated At: 2026-12-14T00:27:12.620Z
+- Updated At: 2026-12-21T00:28:00.148Z
 
 ## Products
 
 - [1992 Hoodie](https://shop.ernestofficial.com/products/1992-hoodie): Black unisex hoodie 1992 graphic on the front Two Dozen Roses graphic on the back 80/20 Cotton/Polyester
-  Updated: 2026-10-05T13:05:27Z
+  Updated: 2026-12-18T16:58:27Z
   Vendor: ERNEST Official Store
   Product Type: Hoodie
   Availability: Available
@@ -38,7 +38,7 @@
     Availability: Available
     Price: $65.00 USD
 - [Horse Hoodie](https://shop.ernestofficial.com/products/horse-hoodie): Unisex hoodie in black or grey Horse graphic on the front with Ernest western inspired logo 80/20 Cotton/Polyester
-  Updated: 2026-10-11T23:09:45Z
+  Updated: 2026-12-17T08:58:20Z
   Vendor: ERNEST Official Store
   Product Type: Hoodie
   Availability: Available
@@ -80,7 +80,7 @@
     Availability: Available
     Price: $65.00 USD
 - [Ernest for Mayor Bomber Jacket](https://shop.ernestofficial.com/products/ernest-for-mayor-bomber-jacket): Black unisex hoodie Vintage pins inspired graphic on the chest Ernest for Mayor graphic on the back
-  Updated: 2026-10-05T13:05:29Z
+  Updated: 2026-12-17T08:58:21Z
   Vendor: ERNEST Official Store
   Product Type: Bomber Jacket
   Availability: Available
@@ -101,7 +101,7 @@
     Availability: Not Available
     Price: $80.00 USD
 - [Collegiate Sweatpants](https://shop.ernestofficial.com/products/collegiate-sweatpants): Grey unisex sweatpants Collegiate inspired graphics on the pant legs 80/20 Cotton/Polyester
-  Updated: 2026-10-28T10:27:06Z
+  Updated: 2026-12-17T08:58:21Z
   Vendor: ERNEST Official Store
   Product Type: Sweatpants
   Availability: Available
@@ -122,7 +122,7 @@
     Availability: Not Available
     Price: $55.00 USD
 - [Collegiate Hoodie](https://shop.ernestofficial.com/products/collegiate-hoodie): Grey unisex hoodie Collegiate inspired graphics on the front and back 80/20 Cotton/Polyester
-  Updated: 2026-10-28T10:27:02Z
+  Updated: 2026-12-17T08:58:21Z
   Vendor: ERNEST Official Store
   Product Type: Hoodie
   Availability: Available
@@ -143,7 +143,7 @@
     Availability: Not Available
     Price: $65.00 USD
 - [Nashville Crewneck](https://shop.ernestofficial.com/products/nashville-crewneck): Cream unisex sweatshirt Photo graphic on the front Nashville, Tennesse graphic with album tracklist on the back 80/20 Cotton/Polyester
-  Updated: 2026-10-05T13:05:31Z
+  Updated: 2026-12-17T08:58:21Z
   Vendor: ERNEST Official Store
   Product Type: Sweatshirt
   Availability: Available
@@ -167,7 +167,7 @@
     Availability: Available
     Price: $55.00 USD
 - [Cadillac Hoodie](https://shop.ernestofficial.com/products/cadillac-hoodie): Black unisex hoodie Cadillac graphics on the front 80/20 Cotton/Polyester
-  Updated: 2026-10-05T14:01:07Z
+  Updated: 2026-12-17T08:58:22Z
   Vendor: ERNEST Official Store
   Product Type: Hoodie
   Availability: Available
@@ -191,7 +191,7 @@
     Availability: Not Available
     Price: $65.00 USD
 - [Rose Hoodie](https://shop.ernestofficial.com/products/rose-hoodie): Grey unisex hoodie Tattoo inspired graphics on the front over the pocket and sleeves 80/20 Cotton/Polyester
-  Updated: 2026-12-09T06:28:51Z
+  Updated: 2026-12-17T08:58:22Z
   Vendor: ERNEST Official Store
   Product Type: Hoodie
   Availability: Available
@@ -212,7 +212,7 @@
     Availability: Not Available
     Price: $65.00 USD
 - [Ernest Portrait Tee](https://shop.ernestofficial.com/products/ernest-portrait-tee): Black unisex tee Portrait style photo on the front Legalize Country Music road shows on the back
-  Updated: 2026-12-09T21:16:37Z
+  Updated: 2026-12-17T08:58:22Z
   Vendor: ERNEST Official Store
   Product Type: T-Shirt
   Availability: Available
@@ -233,7 +233,7 @@
     Availability: Available
     Price: $35.00 USD
 - [Cadillac Flowers Tee](https://shop.ernestofficial.com/products/cadillac-flowers-tee): Black unisex tee Cadillac with roses graphic on the front 100% Cotton
-  Updated: 2026-12-01T16:10:51Z
+  Updated: 2026-12-17T08:58:22Z
   Vendor: ERNEST Official Store
   Product Type: T-Shirt
   Availability: Available
@@ -257,7 +257,7 @@
     Availability: Available
     Price: $35.00 USD
 - [Cadillac Rose Tee](https://shop.ernestofficial.com/products/cadillac-rose-tee): Black unisex tee Cadillac graphic on the front Rose graphic with Ernest logo on the back 100% Cotton
-  Updated: 2026-10-05T14:01:10Z
+  Updated: 2026-12-17T08:58:23Z
   Vendor: ERNEST Official Store
   Product Type: T-Shirt
   Availability: Available
@@ -281,7 +281,7 @@
     Availability: Not Available
     Price: $35.00 USD
 - [Legalize Country Music Road Show Tee](https://shop.ernestofficial.com/products/legalize-country-music-road-show-tee): Garment-dyed blue unisex tee Vintage inspired graphic on the front for the Legalize Country Music Road Show 100% Cotton
-  Updated: 2026-10-05T14:01:11Z
+  Updated: 2026-12-17T08:58:23Z
   Vendor: ERNEST Official Store
   Product Type: T-Shirt
   Availability: Available
@@ -305,7 +305,7 @@
     Availability: Not Available
     Price: $35.00 USD
 - [Legalize Country Music Tee](https://shop.ernestofficial.com/products/legalize-country-music-tee-1): Black unisex tee Legalize Country Music on the front 100% Cotton
-  Updated: 2026-10-05T14:01:12Z
+  Updated: 2026-12-17T08:58:23Z
   Vendor: ERNEST Official Store
   Product Type: T-Shirt
   Availability: Available
@@ -329,7 +329,7 @@
     Availability: Not Available
     Price: $30.00 USD
 - [Two Dozen Roses Tee](https://shop.ernestofficial.com/products/two-dozen-roses-tee): Cream unisex tee Two Dozen Roses graphic on the front and back 100% Cotton
-  Updated: 2026-10-05T14:01:12Z
+  Updated: 2026-12-17T08:58:23Z
   Vendor: ERNEST Official Store
   Product Type: T-Shirt
   Availability: Available
@@ -353,7 +353,7 @@
     Availability: Available
     Price: $35.00 USD
 - [Vintage Photo Flowers Tee](https://shop.ernestofficial.com/products/vintage-photo-flowers-tee): Black unisex tee Vintage inspired photo with roses graphic on the front 100% Cotton
-  Updated: 2026-10-28T10:27:04Z
+  Updated: 2026-12-17T08:58:24Z
   Vendor: ERNEST Official Store
   Product Type: T-Shirt
   Availability: Available
@@ -377,7 +377,7 @@
     Availability: Available
     Price: $35.00 USD
 - [Would If I Could Lyric Tee](https://shop.ernestofficial.com/products/would-if-i-could-tee): Cream unisex tee Would If I Could lyrics on the front with guitar and roses graphic 100% Cotton
-  Updated: 2026-12-13T18:21:35Z
+  Updated: 2026-12-17T08:58:24Z
   Vendor: ERNEST Official Store
   Product Type: T-Shirt
   Availability: Available
@@ -401,7 +401,7 @@
     Availability: Available
     Price: $35.00 USD
 - [Nashville Tracklist Tee](https://shop.ernestofficial.com/products/nashville-tracklist-tee): Black unisex tee Ernest photo graphic on the front Nashville, Tennessee album tracklist and graphic on the back 100% Cotton
-  Updated: 2026-10-05T14:01:15Z
+  Updated: 2026-12-17T08:58:24Z
   Vendor: ERNEST Official Store
   Product Type: T-Shirt
   Availability: Available
@@ -422,7 +422,7 @@
     Availability: Not Available
     Price: $35.00 USD
 - [This Fire Tour 2023 Tee](https://shop.ernestofficial.com/products/this-fire-2023-tour-tee): Black unisex tee This Fire tour 2023 graphic on the chest 2023 tour cities on the back 100% Cotton
-  Updated: 2026-11-16T02:36:45Z
+  Updated: 2026-12-17T08:58:24Z
   Vendor: ERNEST Official Store
   Product Type: T-Shirt
   Availability: Available
@@ -446,7 +446,7 @@
     Availability: Available
     Price: $25.00 USD
 - [This Fire Tour Long Sleeve](https://shop.ernestofficial.com/products/this-fire-tour-long-sleeve): fire that's coming around, wreckin' my world, burnin' it down Grey unisex long sleeve This Fire lyrics on the front 2023 tour cities on the back 100% Cotton
-  Updated: 2026-10-05T14:01:16Z
+  Updated: 2026-12-18T16:57:47Z
   Vendor: ERNEST Official Store
   Product Type: Long Sleeve
   Availability: Available
@@ -470,7 +470,7 @@
     Availability: Available
     Price: $45.00 USD
 - [Legalize Country Music Long Sleeve](https://shop.ernestofficial.com/products/legalize-country-music-long-sleeve): Black unisex long sleeve Eagle graphic on the front chest Legalize Country Music with American flag graphic on the back 100% Cotton
-  Updated: 2026-10-05T14:01:17Z
+  Updated: 2026-12-17T08:58:25Z
   Vendor: ERNEST Official Store
   Product Type: Long Sleeve
   Availability: Available
@@ -494,7 +494,7 @@
     Availability: Available
     Price: $45.00 USD
 - [Tracklist Long Sleeve](https://shop.ernestofficial.com/products/tracklist-long-sleeve): Black unisex long sleeve Ernest photo graphic on the front Nashville, Tennessee album tracklist on the back 100% Cotton
-  Updated: 2026-10-05T14:01:18Z
+  Updated: 2026-12-17T08:58:25Z
   Vendor: ERNEST Official Store
   Product Type: Long Sleeve
   Availability: Available
@@ -518,14 +518,14 @@
     Availability: Not Available
     Price: $45.00 USD
 - [Enamel Pin Set](https://shop.ernestofficial.com/products/enamel-pin-set): Set of two enamel pins
-  Updated: 2026-11-30T17:18:06Z
+  Updated: 2026-12-17T08:58:25Z
   Vendor: ERNEST Official Store
   Product Type: Pins
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0777/6652/5166/files/ERN-PIN-SET-OF-2-AO_07f9c025-9f10-4b0b-a6fe-4e42d3bf056f.png?v=1762283373
   Price: $10.00 USD
 - [2026 Tour Photo Tee](https://shop.ernestofficial.com/products/2026-tour-photo-tee): Live From The South graphic on the front 2026 tour cities on the back Unisex tee in Black 100% Cotton
-  Updated: 2026-12-01T19:30:02Z
+  Updated: 2026-12-17T08:58:26Z
   Vendor: ERNEST Official Store
   Product Type: T-Shirt
   Availability: Available
@@ -546,7 +546,7 @@
     Availability: Not Available
     Price: $35.00 USD
 - [Silhouette Tee](https://shop.ernestofficial.com/products/silhouette-tee): Silhouette graphic of Ernest on the front Unisex tee in Navy 100% cotton
-  Updated: 2026-12-08T12:59:17Z
+  Updated: 2026-12-17T08:58:26Z
   Vendor: ERNEST Official Store
   Product Type: T-Shirt
   Availability: Available
@@ -567,7 +567,7 @@
     Availability: Available
     Price: $35.00 USD
 - [Wolf Moon Tee](https://shop.ernestofficial.com/products/wolf-moon-tee): Live From The South graphic on the front Wolf howlin' at the moon graphic on the back Unisex tee in Charcoal
-  Updated: 2026-11-23T17:30:15Z
+  Updated: 2026-12-18T16:57:26Z
   Vendor: ERNEST Official Store
   Product Type: T-Shirt
   Availability: Available
@@ -588,28 +588,28 @@
     Availability: Available
     Price: $35.00 USD
 - [SouthERN Hat](https://shop.ernestofficial.com/products/southern-hat): Mid Profile Baseball Cap with embroidery on the front SouthERN graphic with Tenessee stars in the middle
-  Updated: 2026-10-05T14:01:22Z
+  Updated: 2026-12-18T16:56:26Z
   Vendor: ERNEST Official Store
   Product Type: Hat
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0777/6652/5166/files/SOUTHERNHAT.png?v=1768249249
   Price: $40.00 USD
 - [Flags Patch Hat](https://shop.ernestofficial.com/products/flags-patch-hat): USA and Tennessee flags with Live From The South on the front Mid Profile Baseball Cap with patch sewn on the front in Navy/White
-  Updated: 2026-12-08T17:06:06Z
+  Updated: 2026-12-18T16:56:36Z
   Vendor: ERNEST Official Store
   Product Type: Hat
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0777/6652/5166/files/ERNFLAGSHAT.png?v=1768249431
   Price: $40.00 USD
 - [Wolf Moon Koozie](https://shop.ernestofficial.com/products/wolf-moon-koozie): Wolf howlin' at the moon graphic on both sides Fits standard size cans
-  Updated: 2026-10-22T15:37:02Z
+  Updated: 2026-12-17T08:58:27Z
   Vendor: ERNEST Official Store
   Product Type: Koozie
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0777/6652/5166/files/ERNKOOZIE.png?v=1768249651
   Price: $5.00 USD
 - [Flower Shops Vinyl](https://shop.ernestofficial.com/products/flower-shops-vinyl): 11-track debut record FLOWER SHOPS, from Ernest Option of Coke bottle vinyl or clear vinyl
-  Updated: 2026-12-12T16:43:05Z
+  Updated: 2026-12-20T23:09:57Z
   Vendor: ERNEST Official Store
   Product Type: Vinyl
   Availability: Available
@@ -621,14 +621,14 @@
     Availability: Available
     Price: $30.00 USD
 - [Ernest & The Fellas Unplugged](https://shop.ernestofficial.com/products/ernest-the-fellas-unplugged): Live performance audio from the Salvage Sessions and Circle Sessions in a limited double-sided vinyl, Ernest & The Fellas Unplugged
-  Updated: 2026-11-23T18:25:46Z
+  Updated: 2026-12-20T23:10:06Z
   Vendor: ERNEST Official Store
   Product Type: Vinyl
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0777/6652/5166/files/The-Fellas-Vinyl.png?v=1772742160
   Price: $30.00 USD
 - [Sucker for Small Towns Tour Tee](https://shop.ernestofficial.com/products/sucker-for-small-towns-tour-tee): 2022 Tour Tee graphic 100% cotton tee in black Unisex
-  Updated: 2026-10-21T23:06:16Z
+  Updated: 2026-12-17T08:58:28Z
   Vendor: ERNEST Official Store
   Product Type: T-Shirt
   Availability: Available
@@ -649,7 +649,7 @@
     Availability: Not Available
     Price: $25.00 USD
 - [SouthERN Tee](https://shop.ernestofficial.com/products/southern-tee): SouthERN graphic 100% cotton tee in black Unisex
-  Updated: 2026-10-05T14:01:26Z
+  Updated: 2026-12-17T08:58:28Z
   Vendor: ERNEST Official Store
   Product Type: T-Shirt
   Availability: Available
@@ -673,7 +673,7 @@
     Availability: Not Available
     Price: $35.00 USD
 - [Nashville Zip Hoodie](https://shop.ernestofficial.com/products/nashville-zip-hoodie): Nashville graphic on the front and back Black unisex hoodie
-  Updated: 2026-10-05T14:01:26Z
+  Updated: 2026-12-17T08:58:28Z
   Vendor: ERNEST Official Store
   Product Type: Hoodie
   Availability: Available
@@ -697,7 +697,7 @@
     Availability: Not Available
     Price: $65.00 USD
 - [Locals Only Album Tee](https://shop.ernestofficial.com/products/locals-only-album-tee): Locals Only album graphic 100% cotton tee in Black Unisex
-  Updated: 2026-10-05T14:01:27Z
+  Updated: 2026-12-17T08:58:29Z
   Vendor: ERNEST Official Store
   Product Type: T-Shirt
   Availability: Available
@@ -721,7 +721,7 @@
     Availability: Not Available
     Price: $25.00 USD
 - [Just Being Ernest Flamingo Tee](https://shop.ernestofficial.com/products/just-being-ernest-tee): Just Being Ernest graphic 100% cotton tee Unisex
-  Updated: 2026-12-07T02:06:55Z
+  Updated: 2026-12-17T08:58:29Z
   Vendor: ERNEST Official Store
   Product Type: T-Shirt
   Availability: Available
@@ -742,7 +742,7 @@
     Availability: Not Available
     Price: $30.00 USD
 - [Flower Shop Long Sleeve](https://shop.ernestofficial.com/products/flower-shop-long-sleeve): Flower Shop graphics 100% cotton long sleeve in black Unisex
-  Updated: 2026-10-05T14:01:28Z
+  Updated: 2026-12-19T17:47:36Z
   Vendor: ERNEST Official Store
   Product Type: Long Sleeve
   Availability: Available
@@ -766,7 +766,7 @@
     Availability: Not Available
     Price: $40.00 USD
 - [Flower Shops Lyric Tee](https://shop.ernestofficial.com/products/flower-shops-lyric-tee): Flower Shops lyrics and graphics 100% cotton tee Unisex
-  Updated: 2026-10-05T14:01:28Z
+  Updated: 2026-12-17T08:58:29Z
   Vendor: ERNEST Official Store
   Product Type: T-Shirt
   Availability: Available
@@ -790,49 +790,49 @@
     Availability: Not Available
     Price: $35.00 USD
 - [Oval Sticker](https://shop.ernestofficial.com/products/oval-sticker): Black oval sticker with red 'ERNEST' logo featuring an eagle and American flag
-  Updated: 2026-11-30T21:43:17Z
+  Updated: 2026-12-20T23:09:56Z
   Vendor: ERNEST Official Store
   Product Type: Sticker
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0777/6652/5166/files/Ern-Sticker.png?v=1773768269
   Price: $5.00 USD
 - [Stars for Second Harvest Hat](https://shop.ernestofficial.com/products/stars-for-second-harvest-hat)
-  Updated: 2026-10-28T20:17:28Z
+  Updated: 2026-12-17T08:58:30Z
   Vendor: ERNEST Official Store
   Product Type: Hat
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0777/6652/5166/files/Ernest-Hat-Second-Harvest.png?v=1773768267
   Price: $35.00 USD
 - [Brown Ernest Logo Hat](https://shop.ernestofficial.com/products/brown-logo-hat): Embroidered Ernest logo on the front of a brown hat
-  Updated: 2026-12-03T21:14:07Z
+  Updated: 2026-12-17T08:58:30Z
   Vendor: ERNEST Official Store
   Product Type: Hat
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0777/6652/5166/files/Legalize-Country-Music-Hat.png?v=1773768254
   Price: $40.00 USD
 - [Deep Blue CD](https://shop.ernestofficial.com/products/deep-blue-cd): Triple threat talent ERNEST will release his new album Deep Blue on May 1. The 13-song collection continues to mix his country sensibilities with a coastal feel. Produced by ERNEST and Jacob Durrett the album features previously released single “Lorelei,” which Billboard named “a worthy inclusion to country music’s history of balmy, tropical-infused tracks,” and “Boat Named After You.” Deep Blue also includes a previously unreleased demo by Toby Keith, “End of The Night,” which ERNEST first recorded for Apple Music’s ‘Lost & Found’ series in October of 2025. Tracklist 1 Lorelei2 Edge Of The U.S.A. 3 What’s A Little Rain 4 Lucky 5 Quit While We’re Behind6 Somewhere In The Caribbean7 End Of The Night 8 Waste A Day 9 Deep Blue 10 If I’m Not Careful 11 Same Moon 12 Boat Named After You 13 Time Is A Thief (feat. Lukas Nelson)
-  Updated: 2026-12-09T01:33:37Z
+  Updated: 2026-12-17T08:58:31Z
   Vendor: ERNEST Official Store
   Product Type: CD
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0777/6652/5166/files/Deep-Blue-CD.png?v=1773857892
   Price: $13.98 USD
 - [Deep Blue Vinyl](https://shop.ernestofficial.com/products/deep-blue-vinyl): Triple threat talent ERNEST will release his new album Deep Blue on May 1. The 13-song collection continues to mix his country sensibilities with a coastal feel. Produced by ERNEST and Jacob Durrett the album features previously released single “Lorelei,” which Billboard named “a worthy inclusion to country music’s history of balmy, tropical-infused tracks,” and “Boat Named After You.” Deep Blue also includes a previously unreleased demo by Toby Keith, “End of The Night,” which ERNEST first recorded for Apple Music’s ‘Lost & Found’ series in October of 2025. Deep Blue by Ernest on Dark Water 2LP vinyl Gatefold jacket with inner sleeve Tracklist 1 Lorelei2 Edge Of The U.S.A. 3 What’s A Little Rain 4 Lucky 5 Quit While We’re Behind6 Somewhere In The Caribbean7 End Of The Night 8 Waste A Day 9 Deep Blue 10 If I’m Not Careful 11 Same Moon 12 Boat Named After You 13 Time Is A Thief (feat. Lukas Nelson)
-  Updated: 2026-12-11T02:29:33Z
+  Updated: 2026-12-18T11:27:36Z
   Vendor: ERNEST Official Store
   Product Type: Vinyl
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0777/6652/5166/files/Deep-Blue-Vinyl_1b275325-9b0f-40bb-957e-9b5a2bbf4df0.png?v=1774626970
   Price: $39.98 USD
 - [Deep Blue Vinyl (Signed)](https://shop.ernestofficial.com/products/deep-blue-vinyl-signed): Triple threat talent ERNEST will release his new album Deep Blue on May 1. The 13-song collection continues to mix his country sensibilities with a coastal feel. Produced by ERNEST and Jacob Durrett the album features previously released single “Lorelei,” which Billboard named “a worthy inclusion to country music’s history of balmy, tropical-infused tracks,” and “Boat Named After You.” Deep Blue also includes a previously unreleased demo by Toby Keith, “End of The Night,” which ERNEST first recorded for Apple Music’s ‘Lost & Found’ series in October of 2025. Deep Blue by Ernest on Dark Water 2LP vinyl Inner sleeve SIGNED by Ernest Gatefold jacket Tracklist 1 Lorelei2 Edge Of The U.S.A. 3 What’s A Little Rain 4 Lucky 5 Quit While We’re Behind6 Somewhere In The Caribbean7 End Of The Night 8 Waste A Day 9 Deep Blue 10 If I’m Not Careful 11 Same Moon 12 Boat Named After You 13 Time Is A Thief (feat. Lukas Nelson)
-  Updated: 2026-12-11T18:17:57Z
+  Updated: 2026-12-20T23:09:55Z
   Vendor: ERNEST Official Store
   Product Type: Vinyl
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0777/6652/5166/files/Deep-Blue-Signed.png?v=1774626985
   Price: $45.98 USD
 - [It Ain't That Deep Tee](https://shop.ernestofficial.com/products/it-aint-that-deep-tee): Life isn't fair out in the Deep Blue Unisex tee in Indigo Blue 100% USA cotton
-  Updated: 2026-12-09T00:21:56Z
+  Updated: 2026-12-18T16:57:06Z
   Vendor: ERNEST Official Store
   Product Type: T-Shirt
   Availability: Available
@@ -859,31 +859,31 @@
 ## Collections
 
 - [Home page](https://shop.ernestofficial.com/collections/frontpage)
-  Updated: 2026-12-02T12:26:21Z
+  Updated: 2026-12-17T20:14:31Z
   Total Products: 12
 - [Apparel](https://shop.ernestofficial.com/collections/apparel)
-  Updated: 2026-12-10T12:26:37Z
+  Updated: 2026-12-20T12:23:45Z
   Total Products: 38
 - [Accessories](https://shop.ernestofficial.com/collections/accessories)
-  Updated: 2026-12-09T12:26:42Z
+  Updated: 2026-12-18T12:31:46Z
   Total Products: 12
 - [Hats](https://shop.ernestofficial.com/collections/hats)
-  Updated: 2026-12-09T12:26:42Z
+  Updated: 2026-12-18T12:31:46Z
   Total Products: 11
 - [Music](https://shop.ernestofficial.com/collections/music)
-  Updated: 2026-12-13T12:29:35Z
+  Updated: 2026-12-19T12:28:19Z
   Total Products: 7
 - [All](https://shop.ernestofficial.com/collections/all)
-  Updated: 2026-12-13T12:29:35Z
-  Total Products: 64
+  Updated: 2026-12-20T12:23:45Z
+  Total Products: 63
 - [Live From The South Tour](https://shop.ernestofficial.com/collections/live-from-the-south-tour)
-  Updated: 2026-12-09T12:26:42Z
+  Updated: 2026-12-16T18:10:53Z
   Total Products: 7
 - [Deep Blue](https://shop.ernestofficial.com/collections/deep-blue)
-  Updated: 2026-12-12T12:34:25Z
+  Updated: 2026-12-19T12:28:19Z
   Total Products: 8
 - [Summer ](https://shop.ernestofficial.com/collections/summer-)
-  Updated: 2026-12-10T12:26:37Z
+  Updated: 2026-12-20T12:23:45Z
   Total Products: 38
 
 ## Store Pages
@@ -902,7 +902,7 @@
 - [Shipping Policy](https://shop.ernestofficial.com/policies/shipping-policy)
   Updated: 2025-10-22T16:30:17Z
 - [Refund Policy](https://shop.ernestofficial.com/policies/refund-policy)
-  Updated: 2026-06-18T19:38:58Z
+  Updated: 2026-12-16T17:18:07Z
 - [Terms of Service](https://shop.ernestofficial.com/policies/terms-of-service)
   Updated: 2025-10-22T16:23:28Z
 - [Contact Information](https://shop.ernestofficial.com/policies/contact-information)
