@@ -6,12 +6,12 @@
 - Timezone: America/New_York
 - Created At: 2013-07-12T18:13:34Z
 - Contact Email: marketing@personalizedlineupcards.com
-- Updated At: 2026-12-14T00:26:23.824Z
+- Updated At: 2026-12-21T00:26:47.985Z
 
 ## Products
 
 - [Personalized Baseball & Softball Lineup Cards | Lineup Card V1](https://personalizedlineupcards.com/products/lineup-card-v1-logo-left): Custom baseball and softball lineup cards. Four part repeating lineup card sheets that are personalized with your team's name and logo.
-  Updated: 2026-12-13T00:58:36Z
+  Updated: 2026-12-17T16:54:55Z
   Vendor: Personalized Lineup Cards
   Product Type: Lineup Card
   Availability: Available
@@ -98,7 +98,7 @@
     Availability: Available
     Price: $114.30 USD
 - [Personalized Baseball & Softball Lineup & Dugout Cards With Your Logo](https://personalizedlineupcards.com/products/lineup-card-v3-logo-right-with-sponsorship-info): Custom baseball and softball lineup cards. Forms that are used by baseball and softball coaches to track line-up changes during games. Submit logo and team name for printing.
-  Updated: 2026-12-10T20:53:29Z
+  Updated: 2026-12-14T17:15:21Z
   Vendor: Personalized Lineup Cards
   Product Type: Lineup Card
   Availability: Available
@@ -137,7 +137,7 @@
     Availability: Available
     Price: $1,600.00 USD
 - [Personalized Baseball & Softball Lineup & Dugout Cards With Your Logo](https://personalizedlineupcards.com/products/lineup-card-v4-with-game-notes): Custom baseball and softball lineup cards with your logo. Forms that are used by baseball and softball coaches to track line-up changes during games. Submit logo and team name for printing.
-  Updated: 2026-12-11T18:29:16Z
+  Updated: 2026-12-17T14:36:56Z
   Vendor: Personalized Lineup Cards
   Product Type: Lineup Card
   Availability: Available
@@ -275,7 +275,7 @@
     Availability: Available
     Price: $1,600.00 USD
 - [Personalized Dugout Cards](https://personalizedlineupcards.com/products/dugout-card): Custom Dugout Cards for coaches to manage game situations
-  Updated: 2026-12-11T18:30:36Z
+  Updated: 2026-12-14T16:32:26Z
   Vendor: Personalized Lineup Cards
   Product Type: Dugout Card
   Availability: Available
@@ -344,7 +344,7 @@
     Availability: Available
     Price: $63.00 USD
 - [Lineup Cards Made Custom for Baseball and Softball Teams & Leagues](https://personalizedlineupcards.com/products/lineup-card-version-8): Custom baseball and softball lineup cards. Forms that are used by baseball and softball coaches to track line-up changes during games. Submit logo and team name for printing.
-  Updated: 2026-12-10T20:53:31Z
+  Updated: 2026-12-17T18:15:56Z
   Vendor: Personalized Lineup Cards
   Product Type: Lineup Card
   Availability: Available
@@ -382,6 +382,9 @@
   - [3000](https://personalizedlineupcards.com/products/lineup-card-version-8?variant=39586108178530)
     Availability: Available
     Price: $1,600.00 USD
+  - [80](https://personalizedlineupcards.com/products/lineup-card-version-8?variant=51349924380770)
+    Availability: Available
+    Price: $64.00 USD
 - [Lineup Cards Made Custom for Baseball and Softball Teams & Leagues](https://personalizedlineupcards.com/products/lineup-card-version-7): Custom baseball and softball lineup cards. Forms that are used by baseball and softball coaches to track line-up changes during games. Submit logo and team name for printing.
   Updated: 2026-12-10T20:53:31Z
   Vendor: Personalized Lineup Cards
@@ -593,7 +596,7 @@
     Availability: Available
     Price: $1,100.00 USD
 - [Baseball Bag Tags](https://personalizedlineupcards.com/products/baseball-bag-tags): Customize your baseball team's equipment with personalized bag tags. Baseball bag tags are customized to include players' names/numbers, team colors and logo.
-  Updated: 2026-12-10T20:53:34Z
+  Updated: 2026-12-15T21:54:25Z
   Vendor: Personalized Lineup Cards
   Product Type: Bag Tag
   Availability: Available
@@ -605,7 +608,7 @@
     Availability: Available
     Price: $12.00 USD
 - [Softball Bag Tags](https://personalizedlineupcards.com/products/softball-bag-tags): Customize your softball team's equipment with personalized bag tags. Softball bag tags are customized to include players' names/numbers, team colors and logo.
-  Updated: 2026-12-10T20:53:34Z
+  Updated: 2026-12-15T22:03:37Z
   Vendor: Personalized Lineup Cards
   Product Type: Bag Tag
   Availability: Available
@@ -617,7 +620,7 @@
     Availability: Available
     Price: $12.00 USD
 - [Basketball Bag Tags](https://personalizedlineupcards.com/products/basketball-bag-tags): Customize your basketball team's equipment with personalized bag tags. Basketball bag tags are customized with players' names/numbers, team colors and logo.
-  Updated: 2026-12-10T20:53:35Z
+  Updated: 2026-12-16T04:44:46Z
   Vendor: Personalized Lineup Cards
   Product Type: Bag Tag
   Availability: Available
@@ -641,14 +644,14 @@
     Availability: Available
     Price: $12.00 USD
 - [Coaches Clipboard](https://personalizedlineupcards.com/products/coaches-clipboard): The perfect addition to your lineup card order is our coaches clipboard for just $5! The clipboards are 6 x 9 making them the ideal size for lineup cards, and provide a hard, portable writing surface.
-  Updated: 2026-12-10T20:53:35Z
+  Updated: 2026-12-14T22:51:57Z
   Vendor: Personalized Lineup Cards
   Product Type: Clipboard
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0249/2616/files/PLCWhiteClipboard.jpg?v=1682627382
   Price: $5.00 USD
 - [Personalized Dugout Cards](https://personalizedlineupcards.com/products/dugout-card-version-3): Custom Dugout Cards for coaches to manage game situations
-  Updated: 2026-12-10T20:53:35Z
+  Updated: 2026-12-15T16:11:37Z
   Vendor: Personalized Lineup Cards
   Product Type: Dugout Card
   Availability: Available
@@ -677,8 +680,11 @@
   - [100](https://personalizedlineupcards.com/products/dugout-card-version-3?variant=51033712361570)
     Availability: Available
     Price: $63.00 USD
+  - [45](https://personalizedlineupcards.com/products/dugout-card-version-3?variant=51344910090338)
+    Availability: Available
+    Price: $39.38 USD
 - [Hockey Bag Tags V1](https://personalizedlineupcards.com/products/hockey-bag-tags-v1): Customize your hockey team's equipment with personalized bag tags. Hockey bag tags are customized to include players' names/numbers, team colors and logo.
-  Updated: 2026-12-10T20:53:36Z
+  Updated: 2026-12-16T05:00:05Z
   Vendor: Personalized Lineup Cards
   Product Type: Bag Tag
   Availability: Available
@@ -690,7 +696,7 @@
     Availability: Available
     Price: $12.00 USD
 - [Hockey Bag Tags V2](https://personalizedlineupcards.com/products/hockey-bag-tags-v2): Customize your hockey team's equipment with personalized bag tags. Hockey bag tags are customized to include players' names/numbers, team colors and logo.
-  Updated: 2026-12-10T20:53:36Z
+  Updated: 2026-12-15T21:54:13Z
   Vendor: Personalized Lineup Cards
   Product Type: Bag Tag
   Availability: Available
@@ -702,7 +708,7 @@
     Availability: Available
     Price: $12.00 USD
 - [Hockey Bag Tags V3](https://personalizedlineupcards.com/products/hockey-bag-tags-v3): Customize your hockey team's equipment with personalized bag tags. Hockey bag tags are customized to include players' names/numbers, team colors and logo.
-  Updated: 2026-12-10T20:53:36Z
+  Updated: 2026-12-16T06:15:28Z
   Vendor: Personalized Lineup Cards
   Product Type: Bag Tag
   Availability: Available
@@ -714,7 +720,7 @@
     Availability: Available
     Price: $12.00 USD
 - [Personalized Dugout Cards Version 4](https://personalizedlineupcards.com/products/dugout-card-version-4): Introducing our new, travel-friendly V4 dugout card template. Perfect for away games - these dugout cards feature the same layout, material, and print quality as our V3 template, except in a smaller 8.5" x 11" size.
-  Updated: 2026-12-10T20:53:36Z
+  Updated: 2026-12-17T16:05:46Z
   Vendor: Personalized Lineup Cards
   Product Type: Dugout Card
   Availability: Available
@@ -885,7 +891,7 @@
     Availability: Available
     Price: $32.00 USD
 - [Lineup Cards Made Custom for Baseball and Softball Teams & Leagues](https://personalizedlineupcards.com/products/lineup-card-v10): Custom baseball and softball lineup cards. Forms that are used by baseball and softball coaches to track line-up changes during games. Submit logo and team name for printing.
-  Updated: 2026-12-10T20:53:39Z
+  Updated: 2026-12-16T16:21:35Z
   Vendor: Personalized Lineup Cards
   Product Type: Lineup Card
   Availability: Available
@@ -1014,7 +1020,7 @@
     Availability: Available
     Price: $350.00 USD
 - [Golf Bag Tags V1](https://personalizedlineupcards.com/products/golf-bag-tags-v1): Are you hosting a charity golf tournament? Golf Bag Tags make a great thank-you gift and brand for your charity! Add player names, or just your tournament logo!
-  Updated: 2026-12-10T20:53:40Z
+  Updated: 2026-12-16T06:16:50Z
   Vendor: Personalized Lineup Cards
   Product Type: Bag Tag
   Availability: Available
@@ -1026,7 +1032,7 @@
     Availability: Available
     Price: $12.00 USD
 - [Golf Bag Tags V2](https://personalizedlineupcards.com/products/golf-bag-tags-v2): Are you hosting a charity golf tournament? Golf Bag Tags make a great thank-you gift and brand for your charity! Add player names, or just your tournament logo!
-  Updated: 2026-12-10T20:53:40Z
+  Updated: 2026-12-16T09:21:16Z
   Vendor: Personalized Lineup Cards
   Product Type: Bag Tag
   Availability: Available
@@ -1038,7 +1044,7 @@
     Availability: Available
     Price: $12.00 USD
 - [Football Bag Tags](https://personalizedlineupcards.com/products/football-bag-tags): Customize your football team's equipment with personalized bag tags. Football bag tags are customized to include players' names/numbers, team colors and logo.
-  Updated: 2026-12-10T20:53:40Z
+  Updated: 2026-12-16T13:15:22Z
   Vendor: Personalized Lineup Cards
   Product Type: Bag Tag
   Availability: Available
@@ -1050,7 +1056,7 @@
     Availability: Available
     Price: $12.00 USD
 - [Lacrosse Bag Tags](https://personalizedlineupcards.com/products/lacrosse-bag-tags): Customize your lacrosse team's equipment with personalized bag tags. Lacrosse bag tags are customized to include players' names/numbers, team colors and logo.
-  Updated: 2026-12-10T20:53:41Z
+  Updated: 2026-12-15T22:46:58Z
   Vendor: Personalized Lineup Cards
   Product Type: Bag Tag
   Availability: Available
@@ -1086,7 +1092,7 @@
     Availability: Available
     Price: $12.00 USD
 - [Field Hockey Bag Tags](https://personalizedlineupcards.com/products/field-hockey-bag-tags): Customize your field hockey team's equipment with personalized bag tags. Field hockey bag tags include players' names/numbers, team colors & logo.
-  Updated: 2026-12-10T20:53:42Z
+  Updated: 2026-12-15T21:55:11Z
   Vendor: Personalized Lineup Cards
   Product Type: Bag Tag
   Availability: Available
@@ -1110,7 +1116,7 @@
     Availability: Available
     Price: $12.00 USD
 - [Cheerleading Bag Tags - Version 1](https://personalizedlineupcards.com/products/cheerleading-bag-tags-version-1): Customize your cheer team's equipment with personalized bag tags. Cheerleading bag tags are customized to include cheerleaders' names, team colors and logo.
-  Updated: 2026-12-10T20:53:42Z
+  Updated: 2026-12-15T22:31:05Z
   Vendor: Personalized Lineup Cards
   Product Type: Bag Tag
   Availability: Available
@@ -1122,7 +1128,7 @@
     Availability: Available
     Price: $12.00 USD
 - [Cheerleading Bag Tags - Version 2](https://personalizedlineupcards.com/products/cheerleading-bag-tags-version-2): Customize your cheer team's equipment with personalized bag tags. Cheerleading bag tags are customized to include cheerleaders' names, team colors and logo.
-  Updated: 2026-12-10T20:53:42Z
+  Updated: 2026-12-16T06:16:49Z
   Vendor: Personalized Lineup Cards
   Product Type: Bag Tag
   Availability: Available
@@ -1209,7 +1215,7 @@
     Availability: Available
     Price: $1,600.00 USD
 - [Lineup Cards Made Custom for Baseball and Softball Teams & Leagues](https://personalizedlineupcards.com/products/lineup-card-v12): Custom baseball and softball lineup cards. Forms that are used by baseball and softball coaches to track line-up changes during games. Submit logo and team name for printing.
-  Updated: 2026-12-10T20:53:44Z
+  Updated: 2026-12-16T01:02:51Z
   Vendor: Personalized Lineup Cards
   Product Type: Lineup Card
   Availability: Available
@@ -1262,7 +1268,7 @@
   Image: https://cdn.shopify.com/s/files/1/0249/2616/files/PLCSportsCustomLockerSticker.png?v=1754077494
   Price: $3.97 USD
 - [Custom Helmet Stickers - 30 Stickers Per Sheet](https://personalizedlineupcards.com/products/custom-helmet-stickers): Numbered Helmet Stickers are perfect for baseball, softball, hockey, lacrosse and football. Customize with your team colors. 30 stickers per sheet, just $12!
-  Updated: 2026-12-10T20:53:45Z
+  Updated: 2026-12-14T10:16:06Z
   Vendor: Personalized Lineup Cards
   Product Type: Helmet Sticker
   Availability: Available
@@ -1480,7 +1486,7 @@
     Availability: Available
     Price: $370.00 USD
 - [Lineup Cards Made Custom for Baseball and Softball Teams & Leagues](https://personalizedlineupcards.com/products/lineup-card-v13): Custom baseball and softball lineup cards. Forms that are used by baseball and softball coaches to track line-up changes during games. Submit logo and team name for printing.
-  Updated: 2026-12-13T21:15:16Z
+  Updated: 2026-12-17T16:05:47Z
   Vendor: Personalized Lineup Cards
   Product Type: Lineup Card
   Availability: Available
@@ -1560,13 +1566,13 @@
 ## Collections
 
 - [Custom Lineup Cards](https://personalizedlineupcards.com/collections/custom-lineup-cards): Create custom baseball, softball Lineup Cards. Add your own personalized touch to your lineup cards by using your team colors, logo and roster. Shop Today
-  Updated: 2026-12-13T12:01:45Z
+  Updated: 2026-12-18T12:01:32Z
   Total Products: 18
 - [Logo Design](https://personalizedlineupcards.com/collections/logo-design)
   Updated: 2026-12-10T20:53:28Z
   Total Products: 1
 - [Personalized Dugout Cards](https://personalizedlineupcards.com/collections/dugout-cards): Create custom Baseball and Softball Dugout Cards for Little league to college level. Customize with your team's logo and colors, printed on quality paper.
-  Updated: 2026-12-10T20:53:28Z
+  Updated: 2026-12-18T12:01:32Z
   Total Products: 5
 - [Clipboards](https://personalizedlineupcards.com/collections/clipboards): 6 x 9 Clipboard to hold your lineup cards. Comes with extended hanger to easily put on a push pin. Easily fits into a coaches bag or backpack.
   Updated: 2026-12-10T20:53:29Z
@@ -1577,10 +1583,10 @@
 - [Custom Baseball Collection -  Lineup Cards, Dugout Cards, Bag Tags and Helmet Stickers](https://personalizedlineupcards.com/collections/baseball): Win big with a great selection of personalized lineup cards, dugout cards, and lanyards for your Baseball Team. 
 
 You just upload your LOGO for use on the lineup cards and lanyards as well as the Roster & Numbers, (Coaches too) and we will show you a real-time proof to approve.  Let’s get started.
-  Updated: 2026-12-13T12:01:45Z
+  Updated: 2026-12-18T12:01:32Z
   Total Products: 26
 - [Softball](https://personalizedlineupcards.com/collections/softball): Win big with a great selection of personalized lineup cards, dugout cards, and lanyards for your Softball Team. You just upload your LOGO for use on the lineup cards and lanyards as well as the Roster & Numbers, (Coaches too) and we will show you a real-time proof to approve. Let’s get started.
-  Updated: 2026-12-13T12:01:45Z
+  Updated: 2026-12-18T12:01:32Z
   Total Products: 25
 - [Lacrosse](https://personalizedlineupcards.com/collections/lacrosse): Win big with a great selection of personalized lanyards for your Lacrosse Team. Make substitutions faster, compete better, and show your opponents your team is here to win! Just upload your team's information and we will show you a real-time proof to approve.
   Updated: 2026-12-10T20:53:29Z
@@ -1603,7 +1609,7 @@ You just upload your team information and we will show you a real-time proof to 
   Updated: 2026-12-13T12:01:45Z
   Total Products: 7
 - [All Products](https://personalizedlineupcards.com/collections/all-products)
-  Updated: 2026-12-13T12:01:45Z
+  Updated: 2026-12-18T12:01:32Z
   Total Products: 45
 - [Basketball](https://personalizedlineupcards.com/collections/basketball)
   Updated: 2026-12-10T20:53:29Z
@@ -1618,25 +1624,25 @@ You just upload your team information and we will show you a real-time proof to 
   Updated: 2026-12-10T20:53:29Z
   Total Products: 22
 - [Personalized Lineup Cards](https://personalizedlineupcards.com/collections/lineup-cards): Customize sports lineup cards for your baseball or softball team today. Add your team name, logos and roster. 10+ templates to choose from.
-  Updated: 2026-12-13T12:01:45Z
+  Updated: 2026-12-18T12:01:32Z
   Total Products: 14
 - [Baseball Lineup Cards](https://personalizedlineupcards.com/collections/baseball-lineup-cards): Customize your Baseball Team's Lineup cards today! Youth, Travel, High School -- Baseball Coaches personalize lineup cards to meet the needs of their teams.
-  Updated: 2026-12-13T12:01:45Z
+  Updated: 2026-12-18T12:01:32Z
   Total Products: 14
 - [Softball Lineup Cards](https://personalizedlineupcards.com/collections/softball-lineup-cards): Customize your Softball Team's Lineup cards today! No more off-the shelf boring lineup cards. Pick a template that works for your softball team. If we can help you with a custom order, please complete the Contact Us form and submit your request.
-  Updated: 2026-12-13T12:01:45Z
+  Updated: 2026-12-18T12:01:32Z
   Total Products: 14
 - [Products](https://personalizedlineupcards.com/collections/all)
-  Updated: 2026-12-13T12:01:45Z
+  Updated: 2026-12-18T12:01:32Z
   Total Products: 86
 - [Fees products](https://personalizedlineupcards.com/collections/fees-products)
-  Updated: 2026-12-13T12:01:45Z
+  Updated: 2026-12-18T12:01:32Z
   Total Products: 86
 - [Umpire Cards](https://personalizedlineupcards.com/collections/umpire-cards): Custom Umpire Cards for Baseball & Softball Tournaments & Leagues By request from Umpires and High School Coaches at the American Baseball Association Annual Convention we are now printing Umpire Cards! We are excited to provide a customizable Umpire Card to meet the needs of various leagues and competitions.Pricing is based on one-color, printed 2-sided on card stock! Here's how to get started: Review the Umpire Card Decide on the Content that is Best for your League or Tournament Order a Quantity After we receive payment, we will gather your custom content, show you a proof, make one round of necessary changes and print! After your proof is , fulfillment is about 2 weeks.
   Updated: 2026-12-10T20:53:30Z
   Total Products: 2
 - [Travel Dugout Cards and Bag Tags](https://personalizedlineupcards.com/collections/promo)
-  Updated: 2026-12-10T20:53:30Z
+  Updated: 2026-12-18T12:01:32Z
   Total Products: 13
 - [Coming Soon](https://personalizedlineupcards.com/collections/coming-soon): Stay tuned for more information on new products from PLC!
   Updated: 2026-12-10T20:53:30Z
@@ -1645,7 +1651,7 @@ You just upload your team information and we will show you a real-time proof to 
   Updated: 2026-12-10T20:53:30Z
   Total Products: 9
 - [10th Anniversary Custom Lineup Card by PLC Sports](https://personalizedlineupcards.com/collections/10th-anniversary-lineup-card): PLC Sports V10 Lineup Card Template was designed to celebrate 10 years of personalizing line up cards of our clients. See the Patriot's logo? Replace it with your team's branding! If we can help you with a customize lineup card order, please email us at marketing@personalizedlineupcards.com
-  Updated: 2026-12-10T20:53:30Z
+  Updated: 2026-12-18T12:01:32Z
   Total Products: 4
 - [Hockey Lineup Cards](https://personalizedlineupcards.com/collections/hockey-lineup-cards): Each PLC Sports Custom Hockey Lineup Card is fully customized with your team or organization's name and/or logo. Each Lineup card is printed on 4-part NCR carbonless paper, allowing you to write on one copy and have three others instantly. PLC Sports Custom Hockey Lineup Cards are 5 1/2 x 8 1/2. Add a coach clipboard to your order!
   Updated: 2026-12-13T12:01:45Z
@@ -1717,7 +1723,7 @@ You just upload your team information and we will show you a real-time proof to 
   Updated: 2026-12-10T20:53:32Z
   Total Products: 2
 - [Baseball](https://personalizedlineupcards.com/collections/baseball-1)
-  Updated: 2026-12-13T12:01:45Z
+  Updated: 2026-12-18T12:01:32Z
   Total Products: 25
 - [Hockey](https://personalizedlineupcards.com/collections/hockey-1)
   Updated: 2026-12-13T12:01:45Z
@@ -1917,6 +1923,15 @@ You just upload your team information and we will show you a real-time proof to 
     Author: User
   - [10 Best Practices Every Sports Coach Should Know](https://personalizedlineupcards.com/blogs/plc-sports-blog/10-best-practices-every-sports-coach-should-know): 10 Best Practices Every Sports Coach Should Know
     Updated: 2026-12-12T10:01:26Z
+    Author: User
+  - [How Team Sports Foster Individual and Collective Growth in Athletes](https://personalizedlineupcards.com/blogs/plc-sports-blog/how-team-sports-foster-individual-and-collective-growth-in-athletes): How Team Sports Foster Individual and Collective Growth in Athletes
+    Updated: 2026-12-15T10:01:01Z
+    Author: User
+  - [Overcoming Common Challenges in Coaching Seasonal Sports](https://personalizedlineupcards.com/blogs/plc-sports-blog/overcoming-common-challenges-in-coaching-seasonal-sports): Overcoming Common Challenges in Coaching Seasonal Sports
+    Updated: 2026-12-17T10:01:00Z
+    Author: User
+  - [The Science Behind Why Team Sports Improve Personal Development](https://personalizedlineupcards.com/blogs/plc-sports-blog/the-science-behind-why-team-sports-improve-personal-development): The Science Behind Why Team Sports Improve Personal Development
+    Updated: 2026-12-19T10:01:28Z
     Author: User
 
 ## Store Pages
