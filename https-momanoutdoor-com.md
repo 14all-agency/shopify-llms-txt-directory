@@ -6,40 +6,40 @@
 - Timezone: America/Los_Angeles
 - Created At: 2026-03-13T02:48:37Z
 - Contact Email: operation@momanoutdoor.com
-- Updated At: 2026-12-13T01:34:25.507Z
+- Updated At: 2026-12-21T01:12:25.881Z
 
 ## Products
 
 - [Moman | Motorcycle Helmet Headset with Microphone Moman RS-H4P](https://momanoutdoor.com/products/motorcycle-helmet-headset-with-microphone-moman-rs-h4p): Moman RS-H4P is a motorcycle helmet headset with microphone, boom mic and soft mic available. It also features RGB lighting and HiFi speakers.
-  Updated: 2026-12-13T01:13:14Z
+  Updated: 2026-12-17T00:16:47Z
   Vendor: Moman
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0762/8262/6206/files/product_RS-H4P_w_compressed.webp?v=1789727617
   Price: $0.00 USD
 - [Moman | Mesh Motorcycle Intercom Moman CP-X](https://momanoutdoor.com/products/mesh-motorcycle-intercom-moman-cp-x): Mesh Motorcycle Intercom Moman CP-X adopts Moman Mesh Talk™ tech, offering Open and Group Mesh modes. It supports up to 24-rider talk within a 2km range.
-  Updated: 2026-12-13T01:13:14Z
+  Updated: 2026-12-17T00:16:48Z
   Vendor: Moman
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0762/8262/6206/files/product_CP-X_W_compressed.webp?v=1789727558
   Price: $0.00 USD
 - [Moman | 2 Way Motorcycle Intercom Moman H2S](https://momanoutdoor.com/products/2-way-motorcycle-intercom-moman-h2s): Moman H2S 2 way motorcycle intercom offers a 1000m range for rider-to-rider talk. It features ENC noise reduction, audio multitasking, and auto audio ducking.
-  Updated: 2026-12-13T01:13:12Z
+  Updated: 2026-12-17T00:16:48Z
   Vendor: Moman
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0762/8262/6206/files/product_H2S_w_compressed.webp?v=1789727513
   Price: $0.00 USD
 - [Moman | Wireless Motorcycle Headset Moman RS-S](https://momanoutdoor.com/products/wireless-motorcycle-headset-moman-rs-s): Wireless motorcycle headset Moman RS-S connects to smartphone and GPS wirelessly. 40mm speakers for immersive audio, big buttons for glove-friendly control.
-  Updated: 2026-12-13T01:13:12Z
+  Updated: 2026-12-17T00:16:48Z
   Vendor: Moman
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0762/8262/6206/files/product_RS-S_w_compressed.webp?v=1789727465
   Price: $0.00 USD
 - [Moman | Headset for Motorcycle Riders Moman RS-C](https://momanoutdoor.com/products/headset-for-motorcycle-riders-moman-rs-c): Moman RS-C headset for motorcycle riders features a simplified button layout,  stable dual-device pairing, premium HiFi audio, and 28-hour battery life.
-  Updated: 2026-08-29T03:24:10Z
+  Updated: 2026-12-17T00:16:49Z
   Vendor: Moman
   Product Type: 
   Availability: Available
@@ -49,31 +49,31 @@
 ## Collections
 
 - [Home page](https://momanoutdoor.com/collections/frontpage)
-  Updated: 2026-08-29T04:24:34Z
+  Updated: 2026-12-16T20:43:44Z
   Total Products: 1
 - [Motorcycle Helmet Intercom & Communication](https://momanoutdoor.com/collections/motorcycle-helmet-intercom-communication): Moman manufactures and provides motorcycle helmet intercom for communication, featuring clear audio and multi-user pairing and fitting for most helmet types.
-  Updated: 2026-08-29T04:24:35Z
+  Updated: 2026-12-16T20:43:44Z
   Total Products: 2
 - [Motorcycle Helmet Speaker & Headset](https://momanoutdoor.com/collections/motorcycle-helmet-speaker-headset): As a motorcycle helmet speaker and headset supplier, Moman provides thin helmet speaker designs, glove-friendly controls, and 2 mic types for various helmets.
-  Updated: 2026-08-29T04:24:35Z
+  Updated: 2026-12-16T20:43:45Z
   Total Products: 3
 - [Moman CP-X Related Products](https://momanoutdoor.com/collections/moman-cp-x-related-products)
-  Updated: 2026-07-27T01:53:13Z
+  Updated: 2026-12-16T20:43:45Z
   Total Products: 4
 - [Moman H2S Related Products](https://momanoutdoor.com/collections/moman-cp-x-related-products-copy)
-  Updated: 2026-07-27T01:53:13Z
+  Updated: 2026-12-16T20:43:45Z
   Total Products: 4
 - [Moman RS-S Related Products](https://momanoutdoor.com/collections/moman-h2s-related-products-copy)
-  Updated: 2026-07-27T02:17:11Z
+  Updated: 2026-12-16T20:43:45Z
   Total Products: 4
 - [Moman RS-H4P Related Products](https://momanoutdoor.com/collections/moman-rs-s-related-products-copy)
-  Updated: 2026-07-27T01:53:13Z
+  Updated: 2026-12-16T20:43:45Z
   Total Products: 4
 - [Moman RS-C Related Products](https://momanoutdoor.com/collections/moman-rs-c-related-products)
-  Updated: 2026-07-24T08:58:11Z
+  Updated: 2026-12-16T20:43:45Z
   Total Products: 4
 - [Moman 2B](https://momanoutdoor.com/collections/moman-intercoms-headsets-b2b): Source helmet intercoms and headsets from Moman. Flexible MOQ, stable production, competitive margins, and support for B2B partners.
-  Updated: 2026-09-11T12:51:32Z
+  Updated: 2026-12-16T20:43:45Z
   Total Products: 0
 
 ## Blogs
@@ -532,13 +532,29 @@
     Author: Moman Outdoor
     Tags: Helmet Headset, Helmet Intercom
   - [Things to Consider Before Choosing a Bluetooth Headset for Motorcycle Half Helmet](https://momanoutdoor.com/blogs/insights/choose-bluetooth-headset-for-motorcycle-half-helmet): <p>Find a Bluetooth headset for motorcycle half helmet that stays put and sounds clear—see what factors matter.</p>
-    Updated: 2026-12-09T01:51:05Z
+    Updated: 2026-12-15T02:47:46Z
     Author: Moman Outdoor
     Tags: Helmet Headset, Helmet Intercom
   - [How to Listen to Music on a Motorcycle Safely](https://momanoutdoor.com/blogs/insights/how-to-listen-to-music-on-a-motorcycle-safely): <p>Learn how to listen to music on a motorcycle safely. See why motorcycle Bluetooth headsets work best and get smart tips.</p>
-    Updated: 2026-12-10T12:28:04Z
+    Updated: 2026-12-14T17:18:23Z
     Author: Moman Outdoor
     Tags: Helmet Headset, Motorcycle
+  - [How to Choose the Best Motorcycle Intercom for Rider and Passenger](https://momanoutdoor.com/blogs/insights/choose-best-motorcycle-intercom-for-rider-and-passenger): <p>Choosing the best motorcycle intercom for rider and passenger? Explore 7 key factors and find your ideal Moman model.</p>
+    Updated: 2026-12-13T06:40:49Z
+    Author: Moman Outdoor
+    Tags: Helmet Intercom, Motorcycle
+  - [Motorcycle Intercom Compatibility: What Riders Should Check](https://momanoutdoor.com/blogs/insights/check-motorcycle-intercom-compatibility): <p>Not sure if your headset will fit your helmet or connect with other riders? Learn motorcycle intercom compatibility before buying one.</p>
+    Updated: 2026-12-15T18:44:33Z
+    Author: Moman Outdoor
+    Tags: Helmet Intercom, Motorcycle
+  - [Motorcycle Intercom Noise Cancelling: How Does It Work in Communication](https://momanoutdoor.com/blogs/insights/how-motorcycle-intercom-noise-cancelling-work): <p>Discover how motorcycle intercom noise cancelling reduces wind and engine noise to keep rider conversations clear in different riding conditions.</p>
+    Updated: 2026-12-20T06:58:07Z
+    Author: Moman Outdoor
+    Tags: Helmet Intercom, Motorcycle
+  - [4 Things to Know About Motorcycle Bluetooth Communication](https://momanoutdoor.com/blogs/insights/motorcycle-bluetooth-communication-things-to-know): <p>Understand the Bluetooth technology behind motorcycle communication to know what affects rider connections during everyday rides and group trips.</p>
+    Updated: 2026-12-20T06:48:27Z
+    Author: Moman Outdoor
+    Tags: Helmet Intercom, Motorcycle
 
 ## Store Pages
 
@@ -566,7 +582,7 @@
 ## Policies
 
 - [Privacy Policy](https://momanoutdoor.com/policies/privacy-policy)
-  Updated: 2026-12-09T12:59:48Z
+  Updated: 2026-12-15T19:48:52Z
 - [Refund Policy](https://momanoutdoor.com/policies/refund-policy)
   Updated: 2026-04-15T02:34:01Z
 - [Terms of Service](https://momanoutdoor.com/policies/terms-of-service)
