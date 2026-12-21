@@ -6,12 +6,12 @@
 - Timezone: Europe/London
 - Created At: 2025-08-04T15:55:35Z
 - Contact Email: oliver@pickleupshot.com
-- Updated At: 2026-12-14T00:50:41.755Z
+- Updated At: 2026-12-21T00:51:44.566Z
 
 ## Products
 
 - [PickleUp Pro Cramp Shot - Pineapple](https://pickleupshot.com/products/pro-cramp-shot): The UK's first pickle juice performance shot. Used across the Premier League, the EFL and the Six Nations, and packed by endurance athletes who've put the work in and don't want to leave the finish to luck. Six ingredients in one 50ml shot. The acetic acid from the vinegar triggers a reflex that starts in the mouth, while 21g of carbs gives you late-race fuel and magnesium contributes to normal muscle function. Why athletes pack it 1,411mg acetic acid per shot 21.4g carbs, so it doubles as fuel 363mg sodium 31.5mg magnesium, which contributes to normal muscle function Pineapple, so it goes down easy 50ml: fits a pocket, race belt or kit bag Informed Sport , made in the UK Who it's for Runners, triathletes, Hyrox and ultra athletes, footballers, rugby players, cricketers and anyone else who plays to the final stage. When to take it Take it as soon as you feel a twinge, at half-time or the late stage of a match or race, or 15 minutes before exercise.
-  Updated: 2026-12-13T19:02:04Z
+  Updated: 2026-12-20T12:39:06Z
   Vendor: PickleUp
   Product Type: 50ml Shot
   Availability: Available
@@ -26,7 +26,7 @@
     Availability: Available
     Price: £122.40 GBP
 - [PickleUp Football Jersey](https://pickleupshot.com/products/pickleup-football-jersey): Our signature football jersey is cut boxy and relaxed. Looks good whether you're warming up, cooling down, or just repping PickleUp out with your pals. Lightweight, breathable, and built for movement. Details Unisex boxy fit with a relaxed drop shoulder and V-neck. 100% polyester, lightweight (165 g/m²) and thin enough to layer or wear solo in summer. Short sleeve. Care Machine wash at 30°C on a gentle cycle. Tumble dry low. Iron on low heat — avoid ironing directly on the print. No bleach, no dry clean. Made to order Every jersey is made to order, so delivery takes a little longer than off-the-shelf kit. It's our way of cutting waste and pushing back against fast fashion. Expect up to 14 working days from order to doorstep. Please note: Minor variations between items can occur due to differences in fabric, dye, and processing. This is normal in apparel manufacturing and we work hard to keep every piece consistent. Size Chart S M L XL cm cm cm cm Chest 59 61 63 65 Length 71 73 75 77 Shoulder 50 51.5 53 54.5 Sleeve length 27.3 27.9 28.5 29.1 gid://shopify/Product/15532168872260
-  Updated: 2026-11-11T17:38:40Z
+  Updated: 2026-12-18T12:53:40Z
   Vendor: ODMPOD
   Product Type: 
   Availability: Available
@@ -48,7 +48,7 @@
     Image: https://cdn.shopify.com/s/files/1/0943/0843/4244/files/8f3160af598d46d0a56df52c99bfbe51.png?v=1776359783
     Price: £25.99 GBP
 - [The Trial Pack](https://pickleupshot.com/products/pro-cramp-shots-trail-pack): The Ultimate Cramp-Crushing Performance Shot. Stop Cramping. Start Winning. Muscle cramps can be game ending. PickleUp is your secret  that not only delivers instant muscle cramp relief that gets you back to peak performance, but also helps you keep the cramp at bay preventatively. Backed by leading research, the shots have been formulated alongside Elite Athletes and Performance Nutritionists to give you the competitive edge when it matters most.
-  Updated: 2026-12-13T19:35:16Z
+  Updated: 2026-12-19T12:58:48Z
   Vendor: PickleUp
   Product Type: 50ml Shot
   Availability: Available
@@ -58,22 +58,22 @@
 ## Collections
 
 - [Home page](https://pickleupshot.com/collections/frontpage)
-  Updated: 2026-12-13T12:34:48Z
+  Updated: 2026-12-19T12:45:27Z
   Total Products: 1
 - [Shop All](https://pickleupshot.com/collections/shop-all)
-  Updated: 2026-12-13T12:34:48Z
+  Updated: 2026-12-19T12:45:27Z
   Total Products: 1
 - [Merch](https://pickleupshot.com/collections/merch)
-  Updated: 2026-10-23T11:22:21Z
+  Updated: 2026-12-17T08:07:53Z
   Total Products: 1
 - [Performance Cramp Shots](https://pickleupshot.com/collections/performance-cramp-shots)
-  Updated: 2026-12-13T12:34:48Z
+  Updated: 2026-12-19T12:45:27Z
   Total Products: 1
 - [Trial Packs](https://pickleupshot.com/collections/trial-packs)
-  Updated: 2026-12-08T12:28:45Z
+  Updated: 2026-12-17T08:07:53Z
   Total Products: 1
 - [Bundles](https://pickleupshot.com/collections/bundles)
-  Updated: 2026-11-17T19:33:49Z
+  Updated: 2026-12-17T08:07:53Z
   Total Products: 0
 
 ## Blogs
