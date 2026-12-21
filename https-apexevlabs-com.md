@@ -6,12 +6,12 @@
 - Timezone: Asia/Hong_Kong
 - Created At: 2026-07-17T10:31:35Z
 - Contact Email: apexevlabs@gmail.com
-- Updated At: 2026-12-14T00:22:12.062Z
+- Updated At: 2026-12-21T00:28:47.423Z
 
 ## Products
 
 - [Tesla Touchscreen Swivel Mount – 360° Tilt & Rotate | Apex EV Labs](https://apexevlabs.com/products/apex-360-cockpit-swivel-screen-mount-kit): Eliminate sun glare and improve ergonomics with the Apex 360° swivel screen mount for Tesla. Aerospace-grade aluminum, zero wobble, no permanent modifications.
-  Updated: 2026-12-13T20:58:41Z
+  Updated: 2026-12-20T22:33:42Z
   Vendor: Apex EV Labs
   Product Type: 
   Availability: Available
@@ -35,7 +35,7 @@
     Availability: Available
     Price: $99.00 USD
 - [Tesla Ambient Lighting & Blind Spot Detection System – ActiveVision™ | Apex EV Labs](https://apexevlabs.com/products/apex-activevision™-ambient-lighting-bsd-system): Supercar-level RGB ambient lighting with live blind spot detection for Tesla Model 3 Highland. Telemetry-synced, app-controlled, zero permanent modifications.
-  Updated: 2026-09-23T07:25:03Z
+  Updated: 2026-12-16T20:00:38Z
   Vendor: Apex EV Labs
   Product Type: 
   Availability: Available
@@ -50,14 +50,14 @@
     Availability: Available
     Price: $189.00 USD
 - [Forged Monoblock Wheels for Tesla – 18" to 22" Aero Disc | Apex EV Labs](https://apexevlabs.com/products/apex-forged-monoblock-wheel-set): Aerospace-grade 6061-T6 forged aluminum monoblock wheels for Tesla. Aero-optimized disc face, TPMS compatible, available 18"–22" in custom offsets.
-  Updated: 2026-09-23T07:25:04Z
+  Updated: 2026-12-16T20:00:38Z
   Vendor: Apex EV Labs
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0799/7695/6135/files/dual-wheel-product-shot.png?v=1784526390
   Price: $2,235.00 USD
 - [Model 3 Highland Dynamic Bodykit – Aero Upgrade | Apex EV Labs](https://apexevlabs.com/products/model-3-highland-dynamic-bodykit): Complete aero bodykit for Tesla Model 3 Highland. Front lip, side skirts & F1 LED diffuser. Precision fitment. Ships USA. Shop Apex EV Labs.
-  Updated: 2026-12-11T08:35:07Z
+  Updated: 2026-12-16T20:00:38Z
   Vendor: Apex EV Labs
   Product Type: 
   Availability: Available
@@ -87,7 +87,7 @@
     Availability: Available
     Price: $1,260.00 USD
 - [Model Y Aero Conversion Bodykit – Full Exterior Upgrade | Apex EV Labs](https://apexevlabs.com/products/model-y-aero-conversion-bodykit): Upgrade your Tesla Model Y with the Apex Aero Conversion Bodykit. Lightweight, precision-fit aero components engineered for performance and style. Ships across the USA.
-  Updated: 2026-12-11T08:35:11Z
+  Updated: 2026-12-16T20:00:39Z
   Vendor: Apex EV Labs
   Product Type: 
   Availability: Available
@@ -99,7 +99,7 @@
     Availability: Available
     Price: $1,109.00 USD
 - [Tesla Model 3 Highland Custom Color DRL Upgrade | Apex EV Labs](https://apexevlabs.com/products/tesla-model-3-highland-custom-color-drl-upgrade): Upgrade your 2024–2025 Tesla Model 3 Highland DRLs with custom color LED motherboards. Easy drop-in swap — Yellow, Red, Blue, Orange & more. Ships in the USA.
-  Updated: 2026-10-07T01:41:26Z
+  Updated: 2026-12-16T20:00:39Z
   Vendor: Apex EV Labs
   Product Type: 
   Availability: Available
@@ -123,7 +123,7 @@
     Availability: Available
     Price: $109.00 USD
 - [Tesla Dashboard Screen w/ Wireless CarPlay | Apex F9 Pro](https://apexevlabs.com/products/tesla-carplay-dashboard-screen-f9-pro): Add wireless Apple CarPlay & Android Auto to your Tesla Model 3, Highland & Model Y with the Apex F9 Pro 8.9" HD instrument cluster. Plug-and-play, no cutting.
-  Updated: 2026-10-16T09:53:24Z
+  Updated: 2026-12-16T20:00:39Z
   Vendor: Apex EV Labs
   Product Type: 
   Availability: Available
@@ -144,14 +144,14 @@
     Availability: Available
     Price: $409.00 USD
 - [Tesla Model Y Juniper Centre Console Fridge | Apex EV Labs](https://apexevlabs.com/products/apex-centre-console-fridge-tesla-model-y-juniper): Drop-in fridge for the Tesla Model Y Juniper rear console. Cools and heats, plug-and-play, no cutting. Fits 2025–2026 Juniper only.
-  Updated: 2026-12-11T17:51:08Z
+  Updated: 2026-12-16T20:00:40Z
   Vendor: Apex EV Labs
   Product Type: Interior Upgrade
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0799/7695/6135/files/E0897737-772E-4EA9-9053-E70038738238.jpg?v=1785854888
   Price: $289.00 USD
 - [Apex Screen-Edge Pro™ – Foldable MagSafe EV Phone Mount | Apex EV Labs](https://apexevlabs.com/products/apex-screen-edge-pro-magsafe-ev-mount): The cleanest MagSafe phone mount for Tesla Model 3/Y & modern EVs. Folds flat behind your screen. No vents, no clutter. Ships in 24hrs. Shop now.
-  Updated: 2026-12-12T19:24:14Z
+  Updated: 2026-12-20T19:50:57Z
   Vendor: Apex EV Labs
   Product Type: 
   Availability: Available
@@ -163,7 +163,7 @@
     Availability: Available
     Price: $48.99 USD
 - [Apex Hurricane Wheel Covers for Tesla | Apex EV Labs](https://apexevlabs.com/products/apex-wheel-covers-hurricane): Shop the Apex Hurricane wheel covers for Tesla. Bold aftermarket design, easy no-drill fit, no permanent modifications. Premium quality. Apex EV Labs.
-  Updated: 2026-12-11T08:35:13Z
+  Updated: 2026-12-16T20:00:41Z
   Vendor: Apex EV Labs
   Product Type: Wheels
   Availability: Available
@@ -181,7 +181,7 @@
     Availability: Available
     Price: $309.00 USD
 - [Apex Echo Wheel Covers for Tesla | Apex EV Labs](https://apexevlabs.com/products/apex-wheel-covers-black-hole): Upgrade your Tesla with Apex Echo wheel covers. Sleek aftermarket design, easy no-drill fit, no permanent modifications. Shop Apex EV Labs.
-  Updated: 2026-12-11T08:35:16Z
+  Updated: 2026-12-16T20:00:41Z
   Vendor: Apex EV Labs
   Product Type: Wheels
   Availability: Available
@@ -199,7 +199,7 @@
     Availability: Available
     Price: $309.00 USD
 - [Apex Flower Wheel Covers for Tesla | Apex EV Labs](https://apexevlabs.com/products/apex-wheel-covers-white-ring): Stand out with Apex Flower wheel covers for Tesla. Unique aftermarket design, easy no-drill fit, no permanent modifications. Shop Apex EV Labs.
-  Updated: 2026-12-11T08:35:24Z
+  Updated: 2026-12-16T20:00:41Z
   Vendor: Apex EV Labs
   Product Type: Wheels
   Availability: Available
@@ -217,7 +217,7 @@
     Availability: Available
     Price: $309.00 USD
 - [Apex Devil Wheel Covers for Tesla | Apex EV Labs](https://apexevlabs.com/products/apex-wheel-covers-devil-niuniu): Turn heads with Apex Devil wheel covers for Tesla. Bold aftermarket design, easy no-drill fit, no permanent modifications. Shop Apex EV Labs.
-  Updated: 2026-12-11T08:35:18Z
+  Updated: 2026-12-16T20:00:42Z
   Vendor: Apex EV Labs
   Product Type: Wheels
   Availability: Available
@@ -235,7 +235,7 @@
     Availability: Available
     Price: $309.00 USD
 - [Apex Retro Wheel Covers for Tesla | Apex EV Labs](https://apexevlabs.com/products/apex-wheel-covers-black-ring): Classic meets modern with Apex Retro wheel covers for Tesla. Easy no-drill fit, no permanent modifications. Premium aftermarket quality. Apex EV Labs.
-  Updated: 2026-12-11T08:35:37Z
+  Updated: 2026-12-16T20:00:42Z
   Vendor: Apex EV Labs
   Product Type: Wheels
   Availability: Available
@@ -253,7 +253,7 @@
     Availability: Available
     Price: $309.00 USD
 - [Apex Pure Black Wheel Covers for Tesla | Apex EV Labs](https://apexevlabs.com/products/apex-wheel-covers-pure-black): Elevate your Tesla with Apex Pure Black wheel covers. Sleek, stealthy aftermarket design, easy no-drill fit, no permanent modifications. Apex EV Labs.
-  Updated: 2026-12-11T08:35:43Z
+  Updated: 2026-12-16T20:00:42Z
   Vendor: Apex EV Labs
   Product Type: Wheels
   Availability: Available
@@ -283,7 +283,7 @@
     Availability: Available
     Price: $309.00 USD
 - [Apex Pure White Wheel Covers for Tesla | Apex EV Labs](https://apexevlabs.com/products/apex-wheel-covers-pure-white): Clean, minimal style with Apex Pure White wheel covers for Tesla. Easy no-drill fit, no permanent modifications. Premium aftermarket quality. Apex EV Labs.
-  Updated: 2026-12-11T08:35:28Z
+  Updated: 2026-12-16T20:00:42Z
   Vendor: Apex EV Labs
   Product Type: Wheels
   Availability: Available
@@ -301,7 +301,7 @@
     Availability: Available
     Price: $309.00 USD
 - [Apex Storm Wheel Covers for Tesla | Apex EV Labs](https://apexevlabs.com/products/apex-wheel-covers-transparent): Command the road with Apex Storm wheel covers for Tesla. Dynamic aftermarket design, easy no-drill fit, no permanent modifications. Shop Apex EV Labs.
-  Updated: 2026-12-11T08:35:30Z
+  Updated: 2026-12-16T20:00:43Z
   Vendor: Apex EV Labs
   Product Type: Wheels
   Availability: Available
@@ -319,7 +319,7 @@
     Availability: Available
     Price: $309.00 USD
 - [Apex Spinner Wheel Covers for Tesla | Apex EV Labs](https://apexevlabs.com/products/apex-wheel-covers-aero-disc): Make a statement with Apex Spinner wheel covers for Tesla. Eye-catching aftermarket design, easy no-drill fit, no permanent modifications. Apex EV Labs.
-  Updated: 2026-12-11T08:35:35Z
+  Updated: 2026-12-16T20:00:43Z
   Vendor: Apex EV Labs
   Product Type: Wheels
   Availability: Available
@@ -337,7 +337,7 @@
     Availability: Available
     Price: $309.00 USD
 - [Apex Uberturbine Wheel Covers for Tesla | Apex EV Labs](https://apexevlabs.com/products/apex-wheel-covers-uberturbine): Get the Uberturbine look with Apex wheel covers for Tesla. Premium aftermarket design, easy no-drill fit, no permanent modifications. Shop Apex EV Labs.
-  Updated: 2026-12-11T08:35:37Z
+  Updated: 2026-12-16T20:00:43Z
   Vendor: Apex EV Labs
   Product Type: Wheels
   Availability: Available
@@ -355,7 +355,7 @@
     Availability: Available
     Price: $309.00 USD
 - [Apex Wheel Covers — Cyclone](https://apexevlabs.com/products/apex-wheel-covers-cyclone): Factory-look wheels, without the factory-look price of forged rims.Custom-designed at a 1:1 scale for Tesla Model 3 and Model Y wheel hubs — full-coverage, center-lock install, no adhesive and no permanent modification. Fits both models across 18"–21" wheel sizes.What it does 1:1 factory fit — precision-moulded to your hub size, not a universal clip-on Center-lock installation — secure, no adhesive, removes cleanly Cyclone pattern — swept curved spokes for a sense of motion even parked Fits more than TeslaSized to a standard center-lock wheel hub, so these covers fit any vehicle with a matching bolt pattern and wheel size — not exclusive to Tesla. On a Tesla specifically, closing off the open-spoke wheel with a smooth-faced cover measurably reduces aerodynamic drag compared to bare alloy spokes — the same principle behind Tesla's own factory aero caps — which translates to a small but real gain in efficiency and helps preserve battery range, especially at highway speeds.FitmentSelect your wheel size — fits Model 3 and Model Y equally at each size.What's in the boxSet of 4 wheel covers.Shipping & returns Faulty or incorrect item? Report it within 14 days of delivery and we replace or refund it. Change-of-mind returns are not accepted. Free shipping — no minimum
-  Updated: 2026-12-11T08:36:09Z
+  Updated: 2026-12-16T20:00:43Z
   Vendor: Apex EV Labs
   Product Type: Wheels
   Availability: Available
@@ -373,7 +373,7 @@
     Availability: Available
     Price: $309.00 USD
 - [Apex Wheel Covers — Nova](https://apexevlabs.com/products/apex-wheel-covers-nova): Factory-look wheels, without the factory-look price of forged rims.Custom-designed at a 1:1 scale for Tesla Model 3 and Model Y wheel hubs — full-coverage, center-lock install, no adhesive and no permanent modification. Fits both models across 18"–21" wheel sizes.What it does 1:1 factory fit — precision-moulded to your hub size, not a universal clip-on Center-lock installation — secure, no adhesive, removes cleanly Nova pattern — fine radial spokes for a sharper, more premium finish than the stock cap Fits more than TeslaSized to a standard center-lock wheel hub, so these covers fit any vehicle with a matching bolt pattern and wheel size — not exclusive to Tesla. On a Tesla specifically, closing off the open-spoke wheel with a smooth-faced cover measurably reduces aerodynamic drag compared to bare alloy spokes — the same principle behind Tesla's own factory aero caps — which translates to a small but real gain in efficiency and helps preserve battery range, especially at highway speeds.FitmentSelect your wheel size — fits Model 3 and Model Y equally at each size.What's in the boxSet of 4 wheel covers.Shipping & returns Faulty or incorrect item? Report it within 14 days of delivery and we replace or refund it. Change-of-mind returns are not accepted. Free shipping — no minimum
-  Updated: 2026-12-11T08:35:42Z
+  Updated: 2026-12-16T20:00:44Z
   Vendor: Apex EV Labs
   Product Type: Wheels
   Availability: Available
@@ -391,7 +391,7 @@
     Availability: Available
     Price: $309.00 USD
 - [Apex Wheel Covers — Gemini](https://apexevlabs.com/products/apex-wheel-covers-gemini): Factory-look wheels, without the factory-look price of forged rims.Custom-designed at a 1:1 scale for Tesla Model 3 and Model Y wheel hubs — full-coverage, center-lock install, no adhesive and no permanent modification. Fits both models across 18"–21" wheel sizes.What it does 1:1 factory fit — precision-moulded to your hub size, not a universal clip-on Center-lock installation — secure, no adhesive, removes cleanly Gemini pattern — twin-spoke split design for a wider, more aggressive stance Fits more than TeslaSized to a standard center-lock wheel hub, so these covers fit any vehicle with a matching bolt pattern and wheel size — not exclusive to Tesla. On a Tesla specifically, closing off the open-spoke wheel with a smooth-faced cover measurably reduces aerodynamic drag compared to bare alloy spokes — the same principle behind Tesla's own factory aero caps — which translates to a small but real gain in efficiency and helps preserve battery range, especially at highway speeds.FitmentSelect your wheel size — fits Model 3 and Model Y equally at each size.What's in the boxSet of 4 wheel covers.Shipping & returns Faulty or incorrect item? Report it within 14 days of delivery and we replace or refund it. Change-of-mind returns are not accepted. Free shipping — no minimum
-  Updated: 2026-12-11T08:35:42Z
+  Updated: 2026-12-16T20:00:44Z
   Vendor: Apex EV Labs
   Product Type: Wheels
   Availability: Available
@@ -409,7 +409,7 @@
     Availability: Available
     Price: $309.00 USD
 - [Apex Wheel Covers — Vortex](https://apexevlabs.com/products/apex-wheel-covers-vortex): Factory-look wheels, without the factory-look price of forged rims. Custom-designed at a 1:1 scale for Tesla Model 3 and Model Y wheel hubs — full-coverage, center-lock install, no adhesive and no permanent modification. Fits both models across 18"–21" wheel sizes. What it does 1:1 factory fit — precision-moulded to your hub size, not a universal clip-on Center-lock installation — secure, no adhesive, removes cleanly Vortex pattern — deep-set concave spokes for a forged-wheel look at a fraction of the price Fits more than Tesla Sized to a standard center-lock wheel hub, so these covers fit any vehicle with a matching bolt pattern and wheel size — not exclusive to Tesla. On a Tesla specifically, closing off the open-spoke wheel with a smooth-faced cover measurably reduces aerodynamic drag compared to bare alloy spokes — the same principle behind Tesla's own factory aero caps — which translates to a small but real gain in efficiency and helps preserve battery range, especially at highway speeds. Fitment Select your wheel size — fits Model 3 and Model Y equally at each size. What's in the box Set of 4 wheel covers. Shipping & returns Faulty or incorrect item? Report it within 14 days of delivery and we replace or refund it. Change-of-mind returns are not accepted. Free shipping — no minimum
-  Updated: 2026-12-11T08:35:46Z
+  Updated: 2026-12-16T20:00:44Z
   Vendor: Apex EV Labs
   Product Type: Wheels
   Availability: Available
@@ -427,7 +427,7 @@
     Availability: Available
     Price: $309.00 USD
 - [Apex Wheel Covers — Funky](https://apexevlabs.com/products/apex-wheel-covers-halo): Factory-look wheels, without the factory-look price of forged rims. Custom-designed at a 1:1 scale for Tesla Model 3 and Model Y wheel hubs — full-coverage, center-lock install, no adhesive and no permanent modification. Fits both models across 18"–21" wheel sizes. What it does 1:1 factory fit — precision-moulded to your hub size, not a universal clip-on Center-lock installation — secure, no adhesive, removes cleanly Halo pattern — a clean ring accent around the rim edge for a subtle, upscale finish Fits more than Tesla Sized to a standard center-lock wheel hub, so these covers fit any vehicle with a matching bolt pattern and wheel size — not exclusive to Tesla. On a Tesla specifically, closing off the open-spoke wheel with a smooth-faced cover measurably reduces aerodynamic drag compared to bare alloy spokes — the same principle behind Tesla's own factory aero caps — which translates to a small but real gain in efficiency and helps preserve battery range, especially at highway speeds. Fitment Select your wheel size — fits Model 3 and Model Y equally at each size. What's in the box Set of 4 wheel covers. Shipping & returns Faulty or incorrect item? Report it within 14 days of delivery and we replace or refund it. Change-of-mind returns are not accepted. Free shipping — no minimum
-  Updated: 2026-12-11T08:35:48Z
+  Updated: 2026-12-16T20:00:44Z
   Vendor: Apex EV Labs
   Product Type: Wheels
   Availability: Available
@@ -445,7 +445,7 @@
     Availability: Available
     Price: $309.00 USD
 - [Apex Wheel Covers — Venom](https://apexevlabs.com/products/apex-wheel-covers-spiral): Factory-look wheels, without the factory-look price of forged rims. Custom-designed at a 1:1 scale for Tesla Model 3 and Model Y wheel hubs — full-coverage, center-lock install, no adhesive and no permanent modification. Fits both models across 18"–21" wheel sizes. What it does 1:1 factory fit — precision-moulded to your hub size, not a universal clip-on Center-lock installation — secure, no adhesive, removes cleanly Spiral pattern — curved spokes that wrap toward the centre for a distinct rotational look Fits more than Tesla Sized to a standard center-lock wheel hub, so these covers fit any vehicle with a matching bolt pattern and wheel size — not exclusive to Tesla. On a Tesla specifically, closing off the open-spoke wheel with a smooth-faced cover measurably reduces aerodynamic drag compared to bare alloy spokes — the same principle behind Tesla's own factory aero caps — which translates to a small but real gain in efficiency and helps preserve battery range, especially at highway speeds. Fitment Select your wheel size — fits Model 3 and Model Y equally at each size. What's in the box Set of 4 wheel covers. Shipping & returns Faulty or incorrect item? Report it within 14 days of delivery and we replace or refund it. Change-of-mind returns are not accepted. Free shipping — no minimum
-  Updated: 2026-09-23T07:25:10Z
+  Updated: 2026-12-16T20:00:45Z
   Vendor: Apex EV Labs
   Product Type: Wheels
   Availability: Available
@@ -463,7 +463,7 @@
     Availability: Available
     Price: $309.00 USD
 - [Apex Wheel Covers — Zeek](https://apexevlabs.com/products/apex-wheel-covers-diamond-cut): Factory-look wheels, without the factory-look price of forged rims. Custom-designed at a 1:1 scale for Tesla Model 3 and Model Y wheel hubs — full-coverage, center-lock install, no adhesive and no permanent modification. Fits both models across 18"–21" wheel sizes. What it does 1:1 factory fit — precision-moulded to your hub size, not a universal clip-on Center-lock installation — secure, no adhesive, removes cleanly Diamond Cut pattern — faceted geometric spokes that catch light differently from every angle Fits more than Tesla Sized to a standard center-lock wheel hub, so these covers fit any vehicle with a matching bolt pattern and wheel size — not exclusive to Tesla. On a Tesla specifically, closing off the open-spoke wheel with a smooth-faced cover measurably reduces aerodynamic drag compared to bare alloy spokes — the same principle behind Tesla's own factory aero caps — which translates to a small but real gain in efficiency and helps preserve battery range, especially at highway speeds. Fitment Select your wheel size — fits Model 3 and Model Y equally at each size. What's in the box Set of 4 wheel covers. Shipping & returns Faulty or incorrect item? Report it within 14 days of delivery and we replace or refund it. Change-of-mind returns are not accepted. Free shipping — no minimum
-  Updated: 2026-12-11T08:36:18Z
+  Updated: 2026-12-16T20:00:45Z
   Vendor: Apex EV Labs
   Product Type: Wheels
   Availability: Available
@@ -481,7 +481,7 @@
     Availability: Available
     Price: $309.00 USD
 - [Apex Wheel Covers — Tempest](https://apexevlabs.com/products/apex-wheel-covers-tempest): Factory-look wheels, without the factory-look price of forged rims. Custom-designed at a 1:1 scale for Tesla Model 3 and Model Y wheel hubs — full-coverage, center-lock install, no adhesive and no permanent modification. Fits both models across 18"–21" wheel sizes. What it does 1:1 factory fit — precision-moulded to your hub size, not a universal clip-on Center-lock installation — secure, no adhesive, removes cleanly Tempest pattern — a bold multi-tier spoke design borrowed from Tesla's higher-end wheel styling Fits more than Tesla Sized to a standard center-lock wheel hub, so these covers fit any vehicle with a matching bolt pattern and wheel size — not exclusive to Tesla. On a Tesla specifically, closing off the open-spoke wheel with a smooth-faced cover measurably reduces aerodynamic drag compared to bare alloy spokes — the same principle behind Tesla's own factory aero caps — which translates to a small but real gain in efficiency and helps preserve battery range, especially at highway speeds. Fitment Select your wheel size — fits Model 3 and Model Y equally at each size. What's in the box Set of 4 wheel covers. Shipping & returns Faulty or incorrect item? Report it within 14 days of delivery and we replace or refund it. Change-of-mind returns are not accepted. Free shipping — no minimum
-  Updated: 2026-12-11T08:35:55Z
+  Updated: 2026-12-16T20:00:45Z
   Vendor: Apex EV Labs
   Product Type: Wheels
   Availability: Available
@@ -499,7 +499,7 @@
     Availability: Available
     Price: $309.00 USD
 - [Apex Wheel Covers — Phantom](https://apexevlabs.com/products/apex-wheel-covers-phantom): Factory-look wheels, without the factory-look price of forged rims. Custom-designed at a 1:1 scale for Tesla Model 3 and Model Y wheel hubs — full-coverage, center-lock install, no adhesive and no permanent modification. Fits both models across 18"–21" wheel sizes. What it does 1:1 factory fit — precision-moulded to your hub size, not a universal clip-on Center-lock installation — secure, no adhesive, removes cleanly Phantom pattern — a near-solid disc face with subtle vents for a stealthy, blacked-out look Fits more than Tesla Sized to a standard center-lock wheel hub, so these covers fit any vehicle with a matching bolt pattern and wheel size — not exclusive to Tesla. On a Tesla specifically, closing off the open-spoke wheel with a smooth-faced cover measurably reduces aerodynamic drag compared to bare alloy spokes — the same principle behind Tesla's own factory aero caps — which translates to a small but real gain in efficiency and helps preserve battery range, especially at highway speeds. Fitment Select your wheel size — fits Model 3 and Model Y equally at each size. What's in the box Set of 4 wheel covers. Shipping & returns Faulty or incorrect item? Report it within 14 days of delivery and we replace or refund it. Change-of-mind returns are not accepted. Free shipping — no minimum
-  Updated: 2026-12-11T08:36:06Z
+  Updated: 2026-12-16T20:00:45Z
   Vendor: Apex EV Labs
   Product Type: Wheels
   Availability: Available
@@ -517,7 +517,7 @@
     Availability: Available
     Price: $309.00 USD
 - [Apex Wheel Covers — Flash](https://apexevlabs.com/products/apex-wheel-covers-eclipse): Factory-look wheels, without the factory-look price of forged rims. Custom-designed at a 1:1 scale for Tesla Model 3 and Model Y wheel hubs — full-coverage, center-lock install, no adhesive and no permanent modification. Fits both models across 18"–21" wheel sizes. What it does 1:1 factory fit — precision-moulded to your hub size, not a universal clip-on Center-lock installation — secure, no adhesive, removes cleanly Eclipse pattern — a dark centre fading to a lighter outer ring for a two-tone layered look Fits more than Tesla Sized to a standard center-lock wheel hub, so these covers fit any vehicle with a matching bolt pattern and wheel size — not exclusive to Tesla. On a Tesla specifically, closing off the open-spoke wheel with a smooth-faced cover measurably reduces aerodynamic drag compared to bare alloy spokes — the same principle behind Tesla's own factory aero caps — which translates to a small but real gain in efficiency and helps preserve battery range, especially at highway speeds. Fitment Select your wheel size — fits Model 3 and Model Y equally at each size. What's in the box Set of 4 wheel covers. Shipping & returns Faulty or incorrect item? Report it within 14 days of delivery and we replace or refund it. Change-of-mind returns are not accepted. Free shipping — no minimum
-  Updated: 2026-12-11T08:36:00Z
+  Updated: 2026-12-16T20:00:46Z
   Vendor: Apex EV Labs
   Product Type: Wheels
   Availability: Available
@@ -535,7 +535,7 @@
     Availability: Available
     Price: $309.00 USD
 - [Apex Wheel Covers — Black Flower](https://apexevlabs.com/products/apex-wheel-covers-blade): Factory-look wheels, without the factory-look price of forged rims. Custom-designed at a 1:1 scale for Tesla Model 3 and Model Y wheel hubs — full-coverage, center-lock install, no adhesive and no permanent modification. Fits both models across 18"–21" wheel sizes. What it does 1:1 factory fit — precision-moulded to your hub size, not a universal clip-on Center-lock installation — secure, no adhesive, removes cleanly Blade pattern — sharp angular spokes for an aggressive, track-inspired look Fits more than Tesla Sized to a standard center-lock wheel hub, so these covers fit any vehicle with a matching bolt pattern and wheel size — not exclusive to Tesla. On a Tesla specifically, closing off the open-spoke wheel with a smooth-faced cover measurably reduces aerodynamic drag compared to bare alloy spokes — the same principle behind Tesla's own factory aero caps — which translates to a small but real gain in efficiency and helps preserve battery range, especially at highway speeds. Fitment Select your wheel size — fits Model 3 and Model Y equally at each size. What's in the box Set of 4 wheel covers. Shipping & returns Faulty or incorrect item? Report it within 14 days of delivery and we replace or refund it. Change-of-mind returns are not accepted. Free shipping — no minimum
-  Updated: 2026-12-11T08:36:09Z
+  Updated: 2026-12-16T20:00:46Z
   Vendor: Apex EV Labs
   Product Type: Wheels
   Availability: Available
@@ -553,7 +553,7 @@
     Availability: Available
     Price: $309.00 USD
 - [Apex Wheel Covers — Onyx](https://apexevlabs.com/products/apex-wheel-covers-onyx): Factory-look wheels, without the factory-look price of forged rims. Custom-designed at a 1:1 scale for Tesla Model 3 and Model Y wheel hubs — full-coverage, center-lock install, no adhesive and no permanent modification. Fits both models across 18"–21" wheel sizes. What it does 1:1 factory fit — precision-moulded to your hub size, not a universal clip-on Center-lock installation — secure, no adhesive, removes cleanly Onyx finish — deep gloss black for a mirror-like, showroom stance Fits more than Tesla Sized to a standard center-lock wheel hub, so these covers fit any vehicle with a matching bolt pattern and wheel size — not exclusive to Tesla. On a Tesla specifically, closing off the open-spoke wheel with a smooth-faced cover measurably reduces aerodynamic drag compared to bare alloy spokes — the same principle behind Tesla's own factory aero caps — which translates to a small but real gain in efficiency and helps preserve battery range, especially at highway speeds. Fitment Select your wheel size — fits Model 3 and Model Y equally at each size. What's in the box Set of 4 wheel covers. Shipping & returns Faulty or incorrect item? Report it within 14 days of delivery and we replace or refund it. Change-of-mind returns are not accepted. Free shipping — no minimum
-  Updated: 2026-12-11T08:36:10Z
+  Updated: 2026-12-16T20:00:46Z
   Vendor: Apex EV Labs
   Product Type: Wheels
   Availability: Available
@@ -571,7 +571,7 @@
     Availability: Available
     Price: $309.00 USD
 - [Apex Wheel Covers — Aero Disc](https://apexevlabs.com/products/apex-wheel-covers-twilight): Factory-look wheels, without the factory-look price of forged rims. Custom-designed at a 1:1 scale for Tesla Model 3 and Model Y wheel hubs — full-coverage, center-lock install, no adhesive and no permanent modification. Fits both models across 18"–21" wheel sizes. What it does 1:1 factory fit — precision-moulded to your hub size, not a universal clip-on Center-lock installation — secure, no adhesive, removes cleanly Twilight pattern — a soft gradient finish that shifts tone across the face of the cover Fits more than Tesla Sized to a standard center-lock wheel hub, so these covers fit any vehicle with a matching bolt pattern and wheel size — not exclusive to Tesla. On a Tesla specifically, closing off the open-spoke wheel with a smooth-faced cover measurably reduces aerodynamic drag compared to bare alloy spokes — the same principle behind Tesla's own factory aero caps — which translates to a small but real gain in efficiency and helps preserve battery range, especially at highway speeds. Fitment Select your wheel size — fits Model 3 and Model Y equally at each size. What's in the box Set of 4 wheel covers. Shipping & returns Faulty or incorrect item? Report it within 14 days of delivery and we replace or refund it. Change-of-mind returns are not accepted. Free shipping — no minimum
-  Updated: 2026-12-11T08:36:08Z
+  Updated: 2026-12-16T20:00:46Z
   Vendor: Apex EV Labs
   Product Type: Wheels
   Availability: Available
@@ -589,7 +589,7 @@
     Availability: Available
     Price: $309.00 USD
 - [Tesla Model 3 & Y LCD Control Knob Docking Station — AS2059 | Apex EV Labs](https://apexevlabs.com/products/lcd-intelligent-control-docking-station-knob-as2059): Upgrade your Tesla Model 3 or Model Y with the AS2059 LCD multifunction control knob. Physical controls for climate, mirrors, windows & more. Shop Apex EV Labs.
-  Updated: 2026-11-02T01:52:46Z
+  Updated: 2026-12-16T20:00:47Z
   Vendor: Apex EV Labs
   Product Type: 
   Availability: Available
@@ -601,7 +601,7 @@
     Availability: Available
     Price: $129.99 USD
 - [Automatic Power Frunk – One-Touch Electric Front Trunk Tesla Model 3/Y](https://apexevlabs.com/products/automatic-power-frunk-one-touch-electric-front-trunk-tesla-model-3-y): Turn Your Manual Frunk Into a Smart, One-Touch Power Frunk Give your Tesla the premium convenience it deserves. The Automatic Power Frunk upgrades your factory manual front trunk with an electric opening and closing system, allowing you to access your frunk with significantly less effort. Instead of lifting the hood by hand and pressing down on it to close, the electric system is designed to handle the opening and closing movement for you. Depending on the vehicle and kit version, operation can be integrated with supported Tesla controls such as the vehicle touchscreen and mobile app, with additional control options available on some versions. ⚡ One-Touch Automatic Opening & Closing Open your front trunk with a simple command and let the electric struts do the work. The system is designed to provide controlled automatic movement when opening and closing your frunk, creating a smoother and more convenient experience for everyday use. No more manually lifting the hood every time you need to load groceries, luggage, shopping bags, or charging equipment. 📱 Smart Control Selected versions support multiple control methods, including Tesla touchscreen control, mobile-app control, and physical/button controls, depending on the exact vehicle and kit configuration. This gives you a more seamless experience and brings the convenience of power-operated access closer to the experience of a factory-equipped powered trunk. Please note: Available control functions can vary by Tesla model, production year, and kit version. 🛡️ Intelligent Anti-Pinch Protection Safety is built into the system with resistance detection designed to stop or interrupt closing when abnormal resistance is detected. This helps provide additional protection against accidental obstruction during operation. 🤫 Smooth & Quiet Electric Operation The power mechanism is designed to operate smoothly and quietly, giving your Tesla a more refined feel every time the frunk is opened or closed. Some current systems advertise operating noise below approximately 30 dB, depending on the specific kit. 🔒 Secure Electric Locking The system can incorporate an electric locking mechanism that helps pull the hood into its final closed and secured position. Some versions also use a powered soft-close/suction-style locking mechanism for controlled final closure. 🚨 Emergency Manual Release Selected systems include an emergency mechanical/manual release to help provide access in situations where the vehicle's low-voltage power system is unavailable. 🔧 Designed for a Clean Installation These kits are designed specifically for compatible Tesla vehicles rather than being a generic universal mechanism. Current manufacturers advertise plug-and-play or simplified installation and damage-free/non-destructive installation on applicable versions. Professional installation is recommended, especially because the system involves electrical connections, powered struts, and the front-trunk latch mechanism. Product Specifications Product Type: Automatic Electric Power Frunk KitApplication: Tesla Model 3 / Tesla Model YOperation: Automatic opening and closingControl: Supported Tesla touchscreen/app/button controls, depending on vehicle and kit versionSafety: Intelligent anti-pinch / resistance detectionClosing System: Electric locking / soft-close mechanism depending on versionOperation: Smooth, controlled electric movementEmergency Access: Manual/emergency release on supported versionsInstallation: Vehicle-specific installationMaterial: Automotive-grade electric struts, control module, wiring harness and mounting hardwareProduct Size: Approximately 55 × 28 × 12 cm for one currently listed Model 3/Y kit; exact dimensions may vary by version. What's Included A typical kit includes: Electric power struts Control module / ECU Wiring harness Electric locking/latch components where applicable Installation hardware Control components Installation instructions Exact package contents may vary depending on the Tesla model and kit version. Compatibility Designed for selected Tesla Model 3 and Model Y generations, with versions currently marketed for vehicles including: Because Tesla vehicles can have different hardware depending on model year, refresh and factory/production version, please select the exact vehicle version before ordering. Current manufacturers list separate variants for different Model Y production locations and newer Model Y generations. Why Upgrade Your Tesla Frunk? More Convenience Open and close your frunk without repeatedly lifting and pressing down on the hood. Better Everyday Usability Especially useful when your hands are full with groceries, luggage, packages, or other items. Premium Experience Give your Tesla a more advanced, high-end feel with powered front-trunk operation. Cleaner Hood Operation The electric closing mechanism reduces the need to push down hard on the front hood during normal use. Smart Integration Supported versions can add convenient control through the Tesla ecosystem rather than relying solely on manual operation. Important Installation & Compatibility Notice This is an aftermarket Tesla accessory and is not manufactured by Tesla. Compatibility should always be confirmed using your exact Tesla model, model year, refresh/generation and, where applicable, production version before purchasing. Some current kits specifically exclude or separate certain Berlin and Austin-built vehicles, so selecting the correct version is essential. Professional installation is recommended for the safest and most reliable setup. Upgrade Your Tesla Today From manual lifting to effortless one-touch control. Transform the way you use your Tesla's front trunk with automatic electric opening, controlled closing, intelligent safety protection and a cleaner premium experience.
-  Updated: 2026-09-23T07:25:13Z
+  Updated: 2026-12-16T20:00:47Z
   Vendor: Apex EV Labs
   Product Type: 
   Availability: Available
@@ -622,7 +622,7 @@
     Availability: Available
     Price: $339.99 USD
 - [Apex AutoShade Pro™ | Automatic Retractable Windshield Sunshade for Tesla & Any Car](https://apexevlabs.com/products/apex-autoshade-pro): Block heat before it builds. The Apex AutoShade Pro deploys in one touch, retracts flush when you drive, and is custom-cut for Tesla Model 3, Model Y, Model S, Model X — or any car. No tools, no folding, no oven cabin.
-  Updated: 2026-12-13T23:23:07Z
+  Updated: 2026-12-20T21:32:40Z
   Vendor: Apex EV Labs
   Product Type: Sunshade
   Availability: Available
@@ -643,7 +643,7 @@
     Availability: Available
     Price: $199.00 USD
 - [Apex Wheel Covers - Batman](https://apexevlabs.com/products/apex-wheel-covers-batman): Factory-look wheels, without the factory-look price of forged rims. Custom-designed at a 1:1 scale for Tesla Model 3 and Model Y wheel hubs — full-coverage, center-lock install, no adhesive and no permanent modification. Fits both models across 18"–21" wheel sizes. What it does 1:1 factory fit — precision-moulded to your hub size, not a universal clip-on Center-lock installation — secure, no adhesive, removes cleanly Batman pattern — a real style statement, not a stock aero cap Fits more than Tesla Sized to a standard center-lock wheel hub, so these covers fit any vehicle with a matching bolt pattern and wheel size — not exclusive to Tesla. On a Tesla specifically, closing off the open-spoke wheel with a smooth-faced cover measurably reduces aerodynamic drag compared to bare alloy spokes — the same principle behind Tesla's own factory aero caps — which translates to a small but real gain in efficiency and helps preserve battery range, especially at highway speeds. Fitment Select your wheel size — Batman fits Model 3 and Model Y equally at each size. What's in the box Set of 4 wheel covers. Shipping & returns Faulty or incorrect item? Report it within 14 days of delivery and we replace or refund it. Change-of-mind returns are not accepted. Free shipping — no minimum
-  Updated: 2026-09-24T10:33:07Z
+  Updated: 2026-12-16T20:00:47Z
   Vendor: Apex EV Labs
   Product Type: 
   Availability: Available
@@ -661,7 +661,7 @@
     Availability: Available
     Price: $309.00 USD
 - [Apex Wheel Covers - Rainbow](https://apexevlabs.com/products/apex-wheel-covers-rainbow): Factory-look wheels, without the factory-look price of forged rims. Custom-designed at a 1:1 scale for Tesla Model 3 and Model Y wheel hubs — full-coverage, center-lock install, no adhesive and no permanent modification. Fits both models across 18"–21" wheel sizes. What it does 1:1 factory fit — precision-moulded to your hub size, not a universal clip-on Center-lock installation — secure, no adhesive, removes cleanly Rainbow pattern — a real style statement, not a stock aero cap Fits more than Tesla Sized to a standard center-lock wheel hub, so these covers fit any vehicle with a matching bolt pattern and wheel size — not exclusive to Tesla. On a Tesla specifically, closing off the open-spoke wheel with a smooth-faced cover measurably reduces aerodynamic drag compared to bare alloy spokes — the same principle behind Tesla's own factory aero caps — which translates to a small but real gain in efficiency and helps preserve battery range, especially at highway speeds. Fitment Select your wheel size — Rainbow fits Model 3 and Model Y equally at each size. What's in the box Set of 4 wheel covers. Shipping & returns Faulty or incorrect item? Report it within 14 days of delivery and we replace or refund it. Change-of-mind returns are not accepted. Free shipping — no minimum
-  Updated: 2026-12-11T08:36:08Z
+  Updated: 2026-12-16T20:00:48Z
   Vendor: Apex EV Labs
   Product Type: 
   Availability: Available
@@ -679,7 +679,7 @@
     Availability: Available
     Price: $309.00 USD
 - [Apex Wheel Covers - Panther](https://apexevlabs.com/products/apex-wheel-covers): Factory-look wheels, without the factory-look price of forged rims. Custom-designed at a 1:1 scale for Tesla Model 3 and Model Y wheel hubs — full-coverage, center-lock install, no adhesive and no permanent modification. Fits both models across 18"–21" wheel sizes. What it does 1:1 factory fit — precision-moulded to your hub size, not a universal clip-on Center-lock installation — secure, no adhesive, removes cleanly Panther pattern — a real style statement, not a stock aero cap Fits more than Tesla Sized to a standard center-lock wheel hub, so these covers fit any vehicle with a matching bolt pattern and wheel size — not exclusive to Tesla. On a Tesla specifically, closing off the open-spoke wheel with a smooth-faced cover measurably reduces aerodynamic drag compared to bare alloy spokes — the same principle behind Tesla's own factory aero caps — which translates to a small but real gain in efficiency and helps preserve battery range, especially at highway speeds. Fitment Select your wheel size — Panther fits Model 3 and Model Y equally at each size. What's in the box Set of 4 wheel covers. Shipping & returns Faulty or incorrect item? Report it within 14 days of delivery and we replace or refund it. Change-of-mind returns are not accepted. Free shipping — no minimum
-  Updated: 2026-11-25T01:04:06Z
+  Updated: 2026-12-16T20:00:48Z
   Vendor: Apex EV Labs
   Product Type: 
   Availability: Available
@@ -697,7 +697,7 @@
     Availability: Available
     Price: $309.00 USD
 - [Halloween Tesla Wheel Covers | Jack-O-Lantern Set of 4 | Apex EV Labs](https://apexevlabs.com/products/apex-wheel-covers-halloween): Turn your wheels into jack-o-lanterns. Set of 4 full-face Halloween wheel covers, 18"-21". Fit in minutes with a centre lock, no drilling, off again in November. Free worldwide shipping, dispatched in 24h.
-  Updated: 2026-11-24T04:12:14Z
+  Updated: 2026-12-16T20:00:48Z
   Vendor: Apex EV Labs
   Product Type: 
   Availability: Available
@@ -715,7 +715,7 @@
     Availability: Available
     Price: $319.00 USD
 - [Apex Wheel Covers - Spokes](https://apexevlabs.com/products/apex-wheel-covers-spokes): Factory-look wheels, without the factory-look price of forged rims. Custom-designed at a 1:1 scale for Tesla Model 3 and Model Y wheel hubs — full-coverage, center-lock install, no adhesive and no permanent modification. Fits both models across 18"–21" wheel sizes. What it does 1:1 factory fit — precision-moulded to your hub size, not a universal clip-on Center-lock installation — secure, no adhesive, removes cleanly Spokes pattern — a real style statement, not a stock aero cap Fits more than Tesla Sized to a standard center-lock wheel hub, so these covers fit any vehicle with a matching bolt pattern and wheel size — not exclusive to Tesla. On a Tesla specifically, closing off the open-spoke wheel with a smooth-faced cover measurably reduces aerodynamic drag compared to bare alloy spokes — the same principle behind Tesla's own factory aero caps — which translates to a small but real gain in efficiency and helps preserve battery range, especially at highway speeds. Fitment Select your wheel size — Spokes fits Model 3 and Model Y equally at each size. What's in the box Set of 4 wheel covers. Shipping & returns Faulty or incorrect item? Report it within 14 days of delivery and we replace or refund it. Change-of-mind returns are not accepted. Free shipping — no minimum
-  Updated: 2026-12-11T08:36:13Z
+  Updated: 2026-12-16T20:00:48Z
   Vendor: Apex EV Labs
   Product Type: 
   Availability: Available
@@ -733,7 +733,7 @@
     Availability: Available
     Price: $309.00 USD
 - [Magnetic Mini Head Buddy - Tesla Car Interior Figurine](https://apexevlabs.com/products/magnetic-mini-head-buddy): Fun magnetic mini head figurine for your car's interior. Snaps onto Tesla and most vehicle dashboards. A quirky collectible gift for car lovers.
-  Updated: 2026-12-13T23:52:07Z
+  Updated: 2026-12-20T20:20:24Z
   Vendor: Apex EV Labs
   Product Type: 
   Availability: Available
@@ -779,7 +779,7 @@
     Image: https://cdn.shopify.com/s/files/1/0799/7695/6135/files/829BE1EA-DE91-452F-A4FA-5451057AC659.jpg?v=1789637903
     Price: $26.99 USD
 - [Tesla Yoke Steering Wheel for Model 3 Highland & Model Y Juniper](https://apexevlabs.com/products/tesla-yoke-steering-wheel-for-model-3-highland-new-model-y): Upgrade your Tesla’s interior with the Apex Yoke Steering Wheel 2.0, designed specifically for the Tesla Model 3 Highland and New Model Y. Built for drivers who want a more modern, sporty driving experience, this yoke-style steering wheel combines a sleek, performance-inspired design with a premium factory-style finish. The integrated controls help maintain the functionality you expect while giving your cabin a completely different look and feel. Key Features Sporty Yoke DesignA modern yoke shape gives your Tesla a distinctive, performance-inspired appearance and a more open view of the instrument area. Premium FinishHigh-quality materials and a refined matte finish create an OEM-inspired look that integrates naturally with the Tesla interior. Integrated ControlsDesigned with the steering-wheel controls positioned for convenient access while driving. Direct-Fit DesignEngineered specifically for compatible Model 3 Highland and New Model Y applications for a clean, factory-style installation. Comfortable GripThick, ergonomically shaped grips provide a solid and comfortable feel in your hands. Premium Interior UpgradeA simple way to give your Tesla a more aggressive, modern, and customized appearance. Compatibility ✅ Tesla Model 3 Highland✅ New Tesla Model Y Please verify your vehicle model and configuration before ordering. What’s Included 1 × Apex Yoke Steering Wheel Installation hardware as applicable Important: Professional installation is recommended. This product is intended for compatible Tesla vehicles only. Always verify compatibility before installation.
-  Updated: 2026-10-07T01:41:27Z
+  Updated: 2026-12-16T20:00:49Z
   Vendor: Apex EV Labs
   Product Type: 
   Availability: Available
@@ -791,7 +791,7 @@
     Availability: Available
     Price: $289.99 USD
 - [Cybertruck-Style Steering Wheel for Tesla Model 3 Highland & Model Y Juniper](https://apexevlabs.com/products/cybertruck-style-steering-wheel-for-tesla-model-3-highland-model-y-juniper): Transform your Tesla interior with the Apex Cybertruck-Style Steering Wheel. Designed specifically for the 2024+ Tesla Model 3 Highland and 2025+ Model Y Juniper, this premium aftermarket steering wheel gives your cabin a bold, futuristic look inspired by Tesla's Cybertruck design language. Current competitors similarly position these wheels specifically for Highland and Juniper vehicles. Built for Tesla enthusiasts who want something different from the factory wheel, it combines an aggressive Cyber-inspired shape with a premium, comfortable grip and a clean factory-style appearance. Why you'll love it: Cybertruck-inspired design — Gives your Tesla a distinctive futuristic cockpit appearance. Premium materials — Designed for a refined look and comfortable hand feel. Integrated controls — Designed to retain the steering-wheel control functionality of the compatible vehicle configuration. Sportier appearance — A dramatic upgrade over the standard factory steering wheel. Direct replacement design — Intended for installation using the vehicle's compatible steering-wheel components. Compatibility Model 3 - 2017 - 2023 Model Y - 2020 - 2024 Tesla Model 3 Highland — 2024+ Tesla Model Y Juniper — 2025+ Please verify your exact vehicle generation and configuration before ordering. This wheel is not intended for pre-Highland Model 3 or pre-Juniper Model Y vehicles. Comparable manufacturers explicitly separate these generations because the newer vehicles use different fitment. Important safety note Because this is a steering-wheel replacement, I'd strongly recommend professional installation and having the airbag, controls, wiring/connectors, and steering-wheel alignment checked after installation. Don't advertise it as “plug-and-play” unless your supplier has specifically confirmed that for the exact version you're .
-  Updated: 2026-09-23T07:25:15Z
+  Updated: 2026-12-16T20:00:49Z
   Vendor: Apex EV Labs
   Product Type: 
   Availability: Available
@@ -821,7 +821,7 @@
     Availability: Available
     Price: $399.99 USD
 - [Yoke-Style Carbon Fiber Steering Wheel – Ellipse Nappa Leather](https://apexevlabs.com/products/yoke-style-carbon-fiber-steering-wheel-ellipse-nappa-leather): Transform your Tesla interior with a custom-built yoke steering wheel. The Apex Carbon Fiber Yoke Steering Wheel combines a futuristic yoke-style design with premium carbon fiber and genuine Nappa leather for a more personalized, performance-inspired driving experience. Designed for Tesla enthusiasts who want their interior to stand out, this wheel offers a sleek custom appearance while maintaining the familiar controls and functionality of the compatible Tesla steering-wheel configuration. Key Features Yoke-style design for a futuristic cockpit look Premium carbon fiber finish for a high-end performance aesthetic Nappa leather wrapping for a soft, luxurious grip Personalized/custom design options Integrated steering controls Sport-inspired shape Premium craftsmanship and materials Designed for compatible Tesla Model 3 & Model Y Compatibility Tesla Model 3 17-23Tesla Model Y 20-24 Please verify your exact model year and configuration before ordering, as steering-wheel compatibility can vary between vehicle generations. Important This is an aftermarket steering-wheel replacement. Professional installation is strongly recommended, particularly because the installation involves the vehicle's steering-wheel electronics and airbag system.
-  Updated: 2026-09-23T07:25:16Z
+  Updated: 2026-12-16T20:00:50Z
   Vendor: Apex EV Labs
   Product Type: 
   Availability: Available
@@ -833,7 +833,7 @@
     Availability: Available
     Price: $449.99 USD
 - [Apex T9 Cyber Steering Wheel™ | Rotary Control Wheel for Tesla Model 3 & Model Y](https://apexevlabs.com/products/untitled-aug29_17-22-33): Cybertruck-inspired design. Rotary control. A completely different cockpit. Give your Tesla's interior a radical new look with the Apex T9 Cyber Steering Wheel™, a Cybertruck-inspired steering wheel designed specifically for the Tesla Model 3 Highland (2024–2026) and Model Y Juniper (2025–2026). The T9 replaces the conventional steering-wheel experience with a futuristic squircle-style design and integrated rotary controls, bringing essential driving functions directly to your fingertips. Built for Tesla owners who want more than a cosmetic upgrade, the T9 transforms the steering wheel into the centerpiece of the cockpit. Cybertruck-Inspired. Tesla-Integrated. The distinctive geometric silhouette takes inspiration from the Cybertruck's steering interface while being developed around the newer, stalkless Tesla cockpit. Its clean, minimalist construction keeps the cabin looking factory-inspired while giving the driver a completely different visual and tactile experience. Dual Rotary Control System The standout feature of the T9 is its integrated rotary control system. Left Control Knob Designed for quick access to key vehicle functions, including: Driving-mode switching Turn signals Horn Power-folding mirrors Door opening Passenger-seat adjustment Right Control Knob Provides intuitive gear selection: D — Drive R — Reverse P — Park The result is a cleaner steering interface with essential controls positioned directly where you need them. A New Way to Control Your Tesla The T9 isn't simply a different-shaped steering wheel. It's a complete reinterpretation of the modern Tesla cockpit — combining a Cybertruck-inspired silhouette, integrated rotary controls and a minimalist interface into one premium upgrade. Designed for the New Tesla Generation Compatible with: ✅ Tesla Model 3 Highland — 2024–2026✅ Tesla Model Y Juniper — 2025–2026 Not compatible with:❌ Pre-Highland Model 3❌ Pre-Juniper Model Y A number of aftermarket Cybertruck-style wheels on the market are designed for older Model 3/Y generations, so making your new fitment extremely prominent is important. For example, some competing products explicitly exclude 2024+ Model 3 and 2025+ Model Y, while newer products are now being offered specifically for Highland/Juniper. ⚙️ Key Features CYBERTRUCK-INSPIRED DESIGNA futuristic squircle-style steering wheel that completely changes the appearance of your Tesla cockpit. INTEGRATED ROTARY CONTROLSPurpose-built rotary controls provide an intuitive alternative to the conventional steering interface. INTUITIVE GEAR CONTROLD, R and P functions are integrated into the right-side rotary controller. MULTI-FUNCTION LEFT CONTROLAccess key functions such as indicators, horn and other vehicle controls from the left-side controller. MINIMALIST COCKPITA clean, simplified interface designed to complement Tesla's modern, stalkless interior. PREMIUM OEM-INSPIRED FINISHDesigned to look integrated with the factory Tesla interior rather than like a universal aftermarket accessory.
-  Updated: 2026-12-11T08:36:16Z
+  Updated: 2026-12-16T20:00:50Z
   Vendor: Apex EV Labs
   Product Type: 
   Availability: Available
@@ -848,7 +848,7 @@
     Availability: Available
     Price: $559.00 USD
 - [Leather Tesla Key Card Sleeve | Apex EV Labs](https://apexevlabs.com/products/apex-leather-key-card-sleeve-for-tesla): A soft vegan-leather sleeve for your Tesla NFC key card, with a matching spare tag included. Four colors, two attachment styles. Free worldwide shipping.
-  Updated: 2026-12-11T08:36:28Z
+  Updated: 2026-12-16T20:00:50Z
   Vendor: Apex EV Labs
   Product Type: Accessories
   Availability: Available
@@ -882,7 +882,7 @@
     Availability: Available
     Price: $26.99 USD
 - [Sculpted Metal NFC Key Card Holder | Apex EV Labs](https://apexevlabs.com/products/apex-sculpted-metal-nfc-key-card-holder): A rigid zinc-alloy shell for your Tesla NFC key card, cut with an open lattice so the signal still passes through. Keyring-ready.
-  Updated: 2026-12-11T08:36:21Z
+  Updated: 2026-12-16T20:00:50Z
   Vendor: Apex EV Labs
   Product Type: Accessories
   Availability: Available
@@ -896,7 +896,7 @@
     Image: https://cdn.shopify.com/s/files/1/0799/7695/6135/files/apex-nfc-holder-silver.jpg?v=1788191909
     Price: $29.99 USD
 - [Go Electric Lightning Mirror Charm | Apex EV Labs](https://apexevlabs.com/products/apex-go-electric-lightning-mirror-charm): A bolt-shaped rearview mirror charm for EV owners. Hangs from the mirror stem, no adhesive, no drilling. Black or Red.
-  Updated: 2026-12-11T08:36:23Z
+  Updated: 2026-12-16T20:00:51Z
   Vendor: Apex EV Labs
   Product Type: Accessories
   Availability: Available
@@ -910,7 +910,7 @@
     Image: https://cdn.shopify.com/s/files/1/0799/7695/6135/files/apex-lightning-charm-red.jpg?v=1788191926
     Price: $24.99 USD
 - [Alcantara Interior Wrap Kit for Tesla Model 3/Y | Apex EV Labs](https://apexevlabs.com/products/apex-alcantara-interior-wrap-kit-for-tesla-model-3-y): A full interior Alcantara wrap kit for the refreshed Model 3 and Model Y, die-cut to press onto existing panels. No cutting required.
-  Updated: 2026-12-11T08:36:33Z
+  Updated: 2026-12-16T20:00:51Z
   Vendor: Apex EV Labs
   Product Type: Interior Wrap Kit
   Availability: Available
@@ -924,7 +924,7 @@
     Image: https://cdn.shopify.com/s/files/1/0799/7695/6135/files/apex-alcantara-kit-orange.jpg?v=1788191951
     Price: $339.00 USD
 - [Tesla Cyberstick Vent Fragrance Diffuser | Apex EV Labs](https://apexevlabs.com/products/apex-cyberstick-vent-fragrance-diffuser): Flush-mount fragrance diffuser for the refreshed Model 3 and 2025 Model Y air outlet. Three scents included. 288 reviews, 5.0 stars.
-  Updated: 2026-12-11T08:36:27Z
+  Updated: 2026-12-16T20:00:51Z
   Vendor: Apex EV Labs
   Product Type: Interior Accessories
   Availability: Available
@@ -942,7 +942,7 @@
     Availability: Available
     Price: $34.99 USD
 - [Apex CyberWheel™ — Cybertruck-Style Steering Wheel for Tesla Model 3 Highland & Model Y Juniper](https://apexevlabs.com/products/cybertruck-steering-wheel-tesla-model-3-highland-model-y-juniper): Upgrade to the Apex CyberWheel™ — a Cybertruck square steering wheel for Tesla Model 3 Highland & Model Y Juniper. Keeps your OEM airbag, buttons & heating. 45-min install, no coding. Free worldwide shipping.
-  Updated: 2026-12-11T08:36:31Z
+  Updated: 2026-12-16T20:00:51Z
   Vendor: Apex EV Labs
   Product Type: Interior Upgrade
   Availability: Available
@@ -964,7 +964,7 @@
     Image: https://cdn.shopify.com/s/files/1/0799/7695/6135/files/acw-white-1.png?v=1788288806
     Price: $599.00 USD
 - [Apex SkyShade™ — Retractable Glass Roof Sun Shade for Tesla Model 3 Highland](https://apexevlabs.com/products/tesla-model-3-highland-retractable-glass-roof-sun-shade): Shop the Apex SkyShade™ — a precision-fit retractable roller sun shade for the 2024–2026 Tesla Model 3 Highland glass roof. Blocks 99% UV & 90% solar heat. Installs in 30 seconds, no tools needed. Free shipping.
-  Updated: 2026-12-11T08:36:32Z
+  Updated: 2026-12-16T20:00:52Z
   Vendor: Apex EV Labs
   Product Type: 
   Availability: Available
@@ -978,7 +978,7 @@
     Image: https://cdn.shopify.com/s/files/1/0799/7695/6135/files/asky-black-install.jpg?v=1788341282
     Price: $359.99 USD
 - [Tesla Model Y Hidden Trunk Fridge 2020–2026 | 16L Compressor, −6°C | Apex Glacier](https://apexevlabs.com/products/tesla-model-y-hidden-trunk-fridge): A real compressor fridge hidden in the Model Y trunk side wall. 16L holds 20 cans, chills to −6°C, ECO mode, low-voltage protection, zero floor space lost. One version for Model Y 2020–2024, one for Model Y 2025–2026 Juniper. 20-minute reversible install, free tracked shipping.
-  Updated: 2026-12-11T08:36:35Z
+  Updated: 2026-12-16T20:00:52Z
   Vendor: Apex EV Labs
   Product Type: Fridge
   Availability: Available
@@ -992,14 +992,14 @@
     Image: https://cdn.shopify.com/s/files/1/0799/7695/6135/files/tesery-rear-trunk-on-board-refrigerator-for-tesla-model-y-5-seaters-545952_3a7dc4c0-0845-4388-9003-1e5c55383ee6.webp?v=1788639032
     Price: $499.00 USD
 - [Retractable Car Window Sun Shade 2-Pack | Apex RollShade™](https://apexevlabs.com/products/apex-rollshade-retractable-window-sun-shade): Apex RollShade™ retractable side window sun shade, 2-pack. One-touch roll-up, suction-cup or hook mount, blocks harsh sun and heat for kids and pets. Fits any car, SUV or truck. Free worldwide shipping.
-  Updated: 2026-12-11T08:36:45Z
+  Updated: 2026-12-16T20:00:52Z
   Vendor: Apex EV Labs
   Product Type: Sun Shades
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0799/7695/6135/files/81sp5limmNL._AC_SL1500.jpg?v=1789051076
   Price: $39.00 USD
 - [Foldable Silicone Phone & Tablet Stand | Apex FlexStand™](https://apexevlabs.com/products/apex-flexstand-foldable-phone-tablet-stand): Apex FlexStand™ is a 20 × 10 cm bendable silicone stand with an aluminium core. Fold it into a phone stand, tablet stand, hanging clip or laptop riser; roll it flat for travel. Orange or Black. Free worldwide shipping.
-  Updated: 2026-12-12T18:08:26Z
+  Updated: 2026-12-16T23:28:46Z
   Vendor: Apex EV Labs
   Product Type: Phone Stands
   Availability: Available
@@ -1017,14 +1017,14 @@
     Image: https://cdn.shopify.com/s/files/1/0799/7695/6135/files/613QJ7jUSbL._AC_SL1500.jpg?v=1789054037
     Price: $54.00 USD
 - [LED Hand Gesture Light for Car with Remote | Apex GestureGlow™](https://apexevlabs.com/products/apex-gestureglow-led-hand-gesture-light): Apex GestureGlow™: a 203-LED amber hand for your rear window. Wave, rock on, thumbs up or the finger from a wireless remote. 3M Velcro mount, no wiring, months on 3 AA batteries. Free worldwide shipping.
-  Updated: 2026-12-11T08:36:46Z
+  Updated: 2026-12-16T20:00:53Z
   Vendor: Apex EV Labs
   Product Type: Car Lighting
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0799/7695/6135/files/1ee6f42d-22b4-4940-ba6c-00f2e2e89adc.jpg?v=1789051122
   Price: $59.00 USD
 - [Apex AutoCover™ – Automatic Solar Car Cover with Remote | Apex EV Labs](https://apexevlabs.com/products/apex-autocover-automatic-solar-car-cover): Press once and your car is covered in 10 seconds. Solar-charged, 4-layer waterproof cover with touch alarm. Sized to your car, free worldwide shipping.
-  Updated: 2026-12-13T05:40:54Z
+  Updated: 2026-12-18T20:45:08Z
   Vendor: Apex EV Labs
   Product Type: Car Cover
   Availability: Available
@@ -1046,21 +1046,21 @@
     Image: https://cdn.shopify.com/s/files/1/0799/7695/6135/files/autocover-colour-white.jpg?v=1789317202
     Price: $269.00 USD
 - [Apex EscapeClip™ — Seat-Belt Emergency Tool: Window Breaker + Belt Cutter](https://apexevlabs.com/products/apex-escapeclip-seat-belt-emergency-tool): Spring-loaded window breaker and recessed seat-belt cutter that lives on your seat belt, within reach when the doors won't open. Tempered side windows only.
-  Updated: 2026-12-11T08:36:48Z
+  Updated: 2026-12-16T20:00:53Z
   Vendor: Apex EV Labs
   Product Type: Car safety
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0799/7695/6135/files/01-hero.png?v=1789898638
   Price: $34.99 USD
 - [Retractable Windshield Sun Shade – No Suction Cups | Apex](https://apexevlabs.com/products/apex-pullshade-retractable-windshield-sunshade): Dash-mounted pull-up windshield sunshade that stays in your car. No suction cups, no spring to jam. Telescopic bar fits most sedans & SUVs. Free shipping.
-  Updated: 2026-12-12T17:07:45Z
+  Updated: 2026-12-17T09:23:46Z
   Vendor: Apex EV Labs
   Product Type: Sunshade
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0799/7695/6135/files/pullshade-01.jpg?v=1790261148
-  Price: $129.00 USD
+  Price: $149.00 USD
 - [Tesla Center Console USB-C Hub 65W | Model 3 & Y | Apex](https://apexevlabs.com/products/apex-powerdock-65w-tesla-center-console-charging-hub): 65W USB-C + 30W Lightning retractable cables plus spare USB-C & USB-A, flush in your Model 3 Highland / Model Y Juniper console. Slides in, no tools. Free shipping.
-  Updated: 2026-12-12T19:31:39Z
+  Updated: 2026-12-16T20:00:54Z
   Vendor: Apex EV Labs
   Product Type: Tesla Charging Accessories
   Availability: Available
@@ -1078,14 +1078,14 @@
     Availability: Available
     Price: $79.99 USD
 - [Apex FrostShield — Magnetic All-Season Windshield Cover](https://apexevlabs.com/products/apex-frostshield-magnetic-windshield-cover): Walk out to a clear windshield. Lay the FrostShield over the glass the night before, and in the morning the frost, ice and snow come off with the cover instead of your scraper. Windshield panel 148 × 116 cm (58.3 × 45.7 in) — fits most sedans, SUVs and pickups 9 strong magnets along the edges hold it to the car body Side door flaps that close inside the front doors to hold it in wind Two mirror covers with reflective strips Thickened, quilted foil-faced fabric Works in summer too as a sunshade that keeps the cabin cooler Includes an ice scraper and a storage bag Measure your windshield before ordering. Faulty or incorrect items replaced or refunded within 14 days of delivery.
-  Updated: 2026-12-11T08:37:11Z
+  Updated: 2026-12-16T20:00:54Z
   Vendor: Apex EV Labs
   Product Type: Windshield Cover
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0799/7695/6135/files/81Rgoo1Uk9L.jpg?v=1792145249
   Price: $99.00 USD
 - [Apex AquaDry — Microfiber Car Drying Towel](https://apexevlabs.com/products/apex-aquadry-microfiber-car-drying-towel): Dry the whole car in one pass — no streaks, no lint, no water spots. Double-sided, ultra-fine soft pile — both sides soak up water, so you flip instead of wringing Absorbs up to 6× its own weight in water (manufacturer's test) Lint-resistant and gentle on clear coat, glass and trim Big enough to lay across a hood and drag it dry Buy more, pay less per towel: 2-pack and 3-pack options below. Faulty or incorrect items replaced or refunded within 14 days of delivery.
-  Updated: 2026-12-11T08:36:59Z
+  Updated: 2026-12-16T20:00:54Z
   Vendor: Apex EV Labs
   Product Type: Car Care
   Availability: Available
@@ -1100,7 +1100,7 @@
     Availability: Available
     Price: $59.99 USD
 - [Apex CyberDock™ 3-in-1 Qi2 15W Wireless Charger | Cybertruck-Inspired](https://apexevlabs.com/products/apex-cyberdock-3-in-1-wireless-charging-station): A 1:25-scale Cybertruck-inspired desk charger that charges iPhone (Qi2 15W magnetic), AirPods and Apple Watch at once. One-touch 90° rotating pad, hidden pop-out watch tray, ambient light bar. Free worldwide shipping.
-  Updated: 2026-12-11T08:37:41Z
+  Updated: 2026-12-16T20:00:54Z
   Vendor: Apex EV Labs
   Product Type: Wireless Charger
   Availability: Available
@@ -1118,7 +1118,7 @@
     Image: https://cdn.shopify.com/s/files/1/0799/7695/6135/files/cyberdock-orange.jpg?v=1792665781
     Price: $89.99 USD
 - [Apex PostureSeat™ Ergonomic Memory Foam Seat Cushion | Car & Office](https://apexevlabs.com/products/apex-postureseat-ergonomic-memory-foam-seat-cushion): U-shaped memory foam seat cushion that takes pressure off your tailbone and hips on long drives and long workdays. Non-slip base, washable breathable cover, carry handle. Free worldwide shipping.
-  Updated: 2026-12-11T08:37:03Z
+  Updated: 2026-12-16T20:00:55Z
   Vendor: Apex EV Labs
   Product Type: Seat Cushion
   Availability: Available
@@ -1148,14 +1148,14 @@
     Image: https://cdn.shopify.com/s/files/1/0799/7695/6135/files/postureseat-pink.jpg?v=1792672145
     Price: $49.99 USD
 - [40" Telescopic Snow Brush & Ice Scraper for Tesla & SUVs | Apex SnowReach](https://apexevlabs.com/products/apex-snowreach-telescopic-snow-brush-ice-scraper): Extends to 40 in. to clear the roof, windshield and hood. Pivoting brush head, ice-breaking teeth, paint-safe bristles, foam grip. Free tracked shipping.
-  Updated: 2026-12-11T08:37:06Z
+  Updated: 2026-12-16T20:00:55Z
   Vendor: Apex EV Labs
   Product Type: Snow Brush
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0799/7695/6135/files/SJEG-SB45S_Hero_SJ.jpg?v=1794148552
   Price: $39.99 USD
 - [3D Christmas Emblem Stickers for Tesla — Santa Hat, Antlers & Tree | Apex](https://apexevlabs.com/products/apex-3d-christmas-emblem-stickers-tesla): Festive 3D soft-resin Christmas stickers for the Tesla emblem. Waterproof, easy to apply, removes without residue. Fits Model S, 3, X, Y & Cybertruck.
-  Updated: 2026-12-11T08:37:11Z
+  Updated: 2026-12-16T20:00:55Z
   Vendor: Apex EV Labs
   Product Type: Car Decoration
   Availability: Available
@@ -1177,7 +1177,7 @@
     Image: https://cdn.shopify.com/s/files/1/0799/7695/6135/files/xmas-sticker-set-all3.jpg?v=1794225340
     Price: $44.99 USD
 - [VisionShield Glass Kit | Crystal-Clear Windshield & Mirrors in Any Weather](https://apexevlabs.com/products/apex-glaco-rain-ready-kit): Oil-film remover, rain repellent and mirror coat. Buy the 3-bottle kit or single bottles. Free tracked shipping.
-  Updated: 2026-12-11T08:37:15Z
+  Updated: 2026-12-16T20:00:56Z
   Vendor: Apex EV Labs
   Product Type: Car Care
   Availability: Available
@@ -1211,7 +1211,7 @@
     Image: https://cdn.shopify.com/s/files/1/0799/7695/6135/files/apex-glaco-06.png?v=1795003509
     Price: $22.99 USD
 - [Apex DuoView Visor™ — Day & Night Anti-Glare Clip-On Visor](https://apexevlabs.com/products/apex-duoview-day-night-anti-glare-visor): Low sun on the way to work. Bright headlights on the way home. The DuoView Visor clips onto your car's sun visor and gives you two lenses: a grey lens for strong daytime sun and an amber lens for oncoming headlights after dark. Both fold flat when you don't need them. Grey lens for daytime sun and glare Amber lens for headlights and night driving Clips onto most cars, SUVs and trucks in about 10 seconds, no tools Works with  glasses: nothing sits on your face In the box: 1 visor with a grey day lens, an amber night lens and a spring clip. Each lens is 12.6 × 4.7 in (32 × 12 cm).How to use: slide the clip onto your sun visor. Flip the grey lens down in bright sun. After dark, fold it up and bring the amber lens down. Do not use the grey lens at night. Always position it so it never blocks your view of the road.
-  Updated: 2026-12-11T08:37:16Z
+  Updated: 2026-12-16T20:00:56Z
   Vendor: Apex EV Labs
   Product Type: Driving Accessory
   Availability: Available
@@ -1225,78 +1225,171 @@
   - [3 Visors](https://apexevlabs.com/products/apex-duoview-day-night-anti-glare-visor?variant=53141738258663)
     Availability: Available
     Price: $49.40 USD
+- [Relentless Drive Ultimate Dash Duster | Apex EV Labs](https://apexevlabs.com/products/relentless-drive-ultimate-dash-duster): 14-inch microfiber duster for dashboards, vents and trim. Soft on delicate surfaces, hand washable, fits in most gloveboxes.
+  Updated: 2026-12-16T20:00:56Z
+  Vendor: Relentless Drive
+  Product Type: Car Cleaning
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0799/7695/6135/files/dash-duster-strands-mesh.jpg?v=1797245444
+  - [1 Duster](https://apexevlabs.com/products/relentless-drive-ultimate-dash-duster?variant=53504210501863)
+    Availability: Available
+    Price: $24.99 USD
+  - [2 Dusters](https://apexevlabs.com/products/relentless-drive-ultimate-dash-duster?variant=53507362291943)
+    Availability: Available
+    Price: $39.99 USD
+- [WOLFBOX Cordless Air Blower, 110,000 RPM | Apex EV Labs](https://apexevlabs.com/products/wolfbox-cordless-air-blower): Pocket-size cordless blower for car vents, seams, keyboards and PCs. Three speeds up to 110,000 RPM, USB-C charging, three extra nozzles.
+  Updated: 2026-12-16T20:00:56Z
+  Vendor: WOLFBOX
+  Product Type: Car Cleaning
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0799/7695/6135/files/wolfbox-blower-kit.jpg?v=1797244726
+  - [1 Blower](https://apexevlabs.com/products/wolfbox-cordless-air-blower?variant=53504210600167)
+    Availability: Available
+    Price: $59.99 USD
+  - [2 Blowers](https://apexevlabs.com/products/wolfbox-cordless-air-blower?variant=53508025712871)
+    Availability: Available
+    Price: $99.99 USD
+- [OeSee Wheel & Tire Brush Set, 4-Piece | Apex EV Labs](https://apexevlabs.com/products/oesee-wheel-tire-brush-set): Four brushes for wheels and tires: large barrel brush, medium soft brush, horsehair detailing brush and heavy duty tire brush.
+  Updated: 2026-12-16T20:00:57Z
+  Vendor: OeSee
+  Product Type: Car Cleaning
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0799/7695/6135/files/oesee-wheel-brush-set.jpg?v=1797245669
+  - [1 Set](https://apexevlabs.com/products/oesee-wheel-tire-brush-set?variant=53504210895079)
+    Availability: Available
+    Price: $44.99 USD
+  - [2 Sets](https://apexevlabs.com/products/oesee-wheel-tire-brush-set?variant=53508022632679)
+    Availability: Available
+    Price: $76.99 USD
+- [TICARVE Dust Cleaning Gel for Cars, 5.6 oz | Apex EV Labs](https://apexevlabs.com/products/ticarve-dust-cleaning-gel): Reusable cleaning gel for car vents, cup holders, button gaps and keyboards. Press in, lift out. Cherry blossom scent, 5.6 oz jar.
+  Updated: 2026-12-16T20:00:57Z
+  Vendor: TICARVE
+  Product Type: Car Cleaning
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0799/7695/6135/files/ticarve-cleaning-gel-vent.jpg?v=1797245800
+  - [1 Jar](https://apexevlabs.com/products/ticarve-dust-cleaning-gel?variant=53504210993383)
+    Availability: Available
+    Price: $22.99 USD
+  - [2 Jars](https://apexevlabs.com/products/ticarve-dust-cleaning-gel?variant=53507360391399)
+    Availability: Available
+    Price: $36.99 USD
+- [AstroAI Windshield Cleaning Tool, 7-Piece Kit | Apex EV Labs](https://apexevlabs.com/products/astroai-windshield-cleaning-tool): Clean the inside of your windshield from your seat. Handle extends to 32 inches, pivoting head, four reusable cloths, spray bottle and bag.
+  Updated: 2026-12-17T13:05:17Z
+  Vendor: AstroAI
+  Product Type: Car Cleaning
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0799/7695/6135/files/astroai-windshield-tool-kit.jpg?v=1797245584
+  - [1 Kit](https://apexevlabs.com/products/astroai-windshield-cleaning-tool?variant=53504211091687)
+    Availability: Available
+    Price: $36.99 USD
+  - [2 Kits](https://apexevlabs.com/products/astroai-windshield-cleaning-tool?variant=53508021649639)
+    Availability: Available
+    Price: $62.99 USD
+- [Sminder 1200 GSM Car Drying Towels, 2-Pack | Apex EV Labs](https://apexevlabs.com/products/sminder-1200-gsm-car-drying-towels-2-pack): Two 24 x 36 in twisted loop microfiber towels for drying your car after a wash. 1200 GSM, double-sided, three colors.
+  Updated: 2026-12-16T20:00:58Z
+  Vendor: Sminder
+  Product Type: Car Cleaning
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0799/7695/6135/files/sminder-towels-grey.jpg?v=1797244530
+  - [Grey / 2 towels](https://apexevlabs.com/products/sminder-1200-gsm-car-drying-towels-2-pack?variant=53504232325351)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0799/7695/6135/files/sminder-towels-grey.jpg?v=1797244530
+    Price: $54.99 USD
+  - [Blue / Black / 2 towels](https://apexevlabs.com/products/sminder-1200-gsm-car-drying-towels-2-pack?variant=53504232358119)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0799/7695/6135/files/sminder-towels-blue.jpg?v=1797244530
+    Price: $54.99 USD
+  - [Orange / Black / 2 towels](https://apexevlabs.com/products/sminder-1200-gsm-car-drying-towels-2-pack?variant=53504232390887)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0799/7695/6135/files/sminder-towels-orange.jpg?v=1797244530
+    Price: $54.99 USD
+  - [Grey / 4 towels](https://apexevlabs.com/products/sminder-1200-gsm-car-drying-towels-2-pack?variant=53508284219623)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0799/7695/6135/files/sminder-towels-grey.jpg?v=1797244530
+    Price: $94.99 USD
+  - [Blue / Black / 4 towels](https://apexevlabs.com/products/sminder-1200-gsm-car-drying-towels-2-pack?variant=53508284252391)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0799/7695/6135/files/sminder-towels-blue.jpg?v=1797244530
+    Price: $94.99 USD
+  - [Orange / Black / 4 towels](https://apexevlabs.com/products/sminder-1200-gsm-car-drying-towels-2-pack?variant=53508284285159)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0799/7695/6135/files/sminder-towels-orange.jpg?v=1797244530
+    Price: $94.99 USD
 
 ## Collections
 
 - [Home page](https://apexevlabs.com/collections/frontpage): Shop premium Tesla aftermarket upgrades — carbon fiber bodykits, forged wheels, ambient lighting, and cockpit accessories. Precision-engineered. Ships across the USA.
-  Updated: 2026-09-23T07:25:03Z
+  Updated: 2026-12-16T18:15:36Z
   Total Products: 0
 - [Tesla Model S](https://apexevlabs.com/collections/tesla-model-s): Shop premium carbon fiber and Alcantara interior upgrades for Tesla Model S. Precision-crafted components for a luxury cabin experience.
-  Updated: 2026-12-13T12:29:46Z
+  Updated: 2026-12-20T12:27:00Z
   Total Products: 8
 - [Tesla Model 3](https://apexevlabs.com/collections/tesla-model-3): Shop premium interior/exterior upgrades for Tesla Model 3. Precision-crafted components for a luxury cabin experience.
-  Updated: 2026-12-13T12:29:46Z
+  Updated: 2026-12-20T12:27:00Z
   Total Products: 22
 - [Tesla Model X](https://apexevlabs.com/collections/tesla-model-x): Shop premium carbon fiber and Alcantara interior upgrades for Tesla Model X. Precision-crafted components for a luxury SUV cabin experience.
-  Updated: 2026-12-13T12:29:46Z
+  Updated: 2026-12-20T12:27:00Z
   Total Products: 8
 - [Tesla Model Y](https://apexevlabs.com/collections/tesla-model-y): Shop premium interior/exterior upgrades for Tesla Model Y. Precision-crafted components for a luxury crossover cabin experience.
-  Updated: 2026-12-13T12:29:46Z
+  Updated: 2026-12-20T12:27:00Z
   Total Products: 23
 - [Upgrades Under $200](https://apexevlabs.com/collections/upgrades-under-200): Shop the best Tesla upgrades under $200. Affordable interior mods, accessories, and lighting for Model 3 & Model Y. Fitment confirmed before you order.
-  Updated: 2026-12-13T12:29:46Z
-  Total Products: 26
+  Updated: 2026-12-20T12:27:00Z
+  Total Products: 39
 - [Lighting](https://apexevlabs.com/collections/lighting): Shop RGB ambient lighting, BSD alert strips, and illuminated door handles for Tesla Model 3 & Model Y. Premium lighting upgrades from Apex.
-  Updated: 2026-09-23T07:25:03Z
+  Updated: 2026-12-16T18:15:37Z
   Total Products: 0
 - [Comfort &amp; Convenience](https://apexevlabs.com/collections/comfort-amp-convenience): Ventilated seats, sunshades, tray tables, fridges & more for Tesla Model 3 & Model Y. Premium comfort upgrades, fitment confirmed before you order.
-  Updated: 2026-12-12T12:33:50Z
+  Updated: 2026-12-16T18:15:37Z
   Total Products: 3
 - [Cockpit &amp; Screens](https://apexevlabs.com/collections/cockpit-amp-screens): CarPlay instrument clusters, rear screens & rotary docks for Tesla Model 3 & Model Y. Wireless CarPlay, live vehicle data, plug-in install.
-  Updated: 2026-09-23T07:25:04Z
+  Updated: 2026-12-16T18:15:37Z
   Total Products: 2
 - [Wheel Covers](https://apexevlabs.com/collections/wheel-covers): Shop premium Tesla wheel covers for Model 3 & Model Y. Aero-optimized designs that improve range and transform your stance. Ships across the USA.
-  Updated: 2026-12-05T12:29:01Z
+  Updated: 2026-12-16T18:15:37Z
   Total Products: 28
 - [Best Sellers](https://apexevlabs.com/collections/best-sellers): Our best- upgrades, ranked by real sales.
-  Updated: 2026-12-13T12:29:46Z
+  Updated: 2026-12-20T12:27:00Z
   Total Products: 10
 - [Steering Wheels](https://apexevlabs.com/collections/steering-wheels): Upgrade your Tesla interior with our collection of premium aftermarket steering wheels, featuring sporty yoke designs, carbon fiber finishes, and luxurious Nappa leather options. Designed for Tesla enthusiasts who want a more personalized and performance-inspired driving experience.
-  Updated: 2026-10-28T12:37:53Z
+  Updated: 2026-12-16T18:15:37Z
   Total Products: 4
 - [Tesla Cybertruck](https://apexevlabs.com/collections/tesla-cybertruck): Upgrades that fit the Cybertruck: the custom-cut AutoShade Pro, the starlight sunshade, and universal cabin accessories.
-  Updated: 2026-12-13T12:29:46Z
+  Updated: 2026-12-20T12:27:00Z
   Total Products: 9
 - [New in](https://apexevlabs.com/collections/new-in): The newest Apex EV Labs releases.
-  Updated: 2026-12-13T12:29:46Z
+  Updated: 2026-12-19T12:29:35Z
   Total Products: 9
 - [Winter](https://apexevlabs.com/collections/winter): Frost, ice and snow protection for cold mornings — and the gear that keeps your car comfortable all year.
-  Updated: 2026-11-09T12:43:05Z
+  Updated: 2026-12-16T18:15:37Z
   Total Products: 2
 - [Sunshades & Covers](https://apexevlabs.com/collections/sunshades-covers)
-  Updated: 2026-12-13T12:29:46Z
+  Updated: 2026-12-20T12:27:00Z
   Total Products: 9
 - [Interior Style](https://apexevlabs.com/collections/interior-style)
-  Updated: 2026-12-13T12:29:46Z
+  Updated: 2026-12-20T12:27:00Z
   Total Products: 7
 - [Charging & Keys](https://apexevlabs.com/collections/charging-keys)
-  Updated: 2026-12-13T12:29:46Z
+  Updated: 2026-12-16T18:15:38Z
   Total Products: 4
-- [Car Care & Safety](https://apexevlabs.com/collections/car-care-safety)
-  Updated: 2026-11-24T12:23:30Z
-  Total Products: 4
+- [Car Care & Cleaning](https://apexevlabs.com/collections/car-care-safety)
+  Updated: 2026-12-18T12:31:34Z
+  Total Products: 11
 - [Screens & Mounts](https://apexevlabs.com/collections/screens-mounts)
-  Updated: 2026-12-13T12:29:46Z
+  Updated: 2026-12-19T12:29:35Z
   Total Products: 5
 - [Storage & Comfort](https://apexevlabs.com/collections/storage-comfort)
-  Updated: 2026-12-12T12:33:50Z
+  Updated: 2026-12-16T18:15:38Z
   Total Products: 3
 - [Cart upsell (best sellers, cheap)](https://apexevlabs.com/collections/cart-upsell)
-  Updated: 2026-12-13T12:29:46Z
-  Total Products: 8
+  Updated: 2026-12-20T12:27:00Z
+  Total Products: 11
 - [Black Friday — all products (gift rule)](https://apexevlabs.com/collections/bf-all-products)
-  Updated: 2026-12-13T12:29:46Z
-  Total Products: 73
+  Updated: 2026-12-20T12:27:00Z
+  Total Products: 79
+- [Car Cleaning](https://apexevlabs.com/collections/car-cleaning): Brushes, towels, dusters, glass tools and a cordless blower for cleaning your car inside and out.
+  Updated: 2026-12-18T12:31:34Z
+  Total Products: 6
 
 ## Blogs
 
