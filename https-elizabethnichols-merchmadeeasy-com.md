@@ -6,19 +6,19 @@
 - Timezone: America/Chicago
 - Created At: 2026-09-14T20:53:46Z
 - Contact Email: support@merchmadeeasy.com
-- Updated At: 2026-12-13T01:26:45.266Z
+- Updated At: 2026-12-21T01:01:36.814Z
 
 ## Products
 
 - [I Got A New One Elizabeth Nichols Dad Hat](https://elizabethnichols.merchmadeeasy.com/products/i-got-a-new-one-hat): I Got A New One Dad Hat in shade "stone" with front, back, and side embroidery. Adjustable back closure
-  Updated: 2026-12-10T13:41:05Z
+  Updated: 2026-12-17T00:22:35Z
   Vendor: Elizabeth Nichols
   Product Type: Accessories
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0850/5386/6220/files/ENICHIGOTANEWONEHAT.png?v=1789590556
   Price: $35.00 USD
 - [Elizabeth Nichols Photo Tee 100% Cotton](https://elizabethnichols.merchmadeeasy.com/products/photo-tee): Elizabeth Nichols Photo Tee in white with front print only. 100% Cotton
-  Updated: 2026-11-23T20:19:25Z
+  Updated: 2026-12-17T00:22:35Z
   Vendor: Elizabeth Nichols
   Product Type: Apparel
   Availability: Available
@@ -39,7 +39,7 @@
     Availability: Available
     Price: $40.00 USD
 - [You're Welcome Hoodie Elizabeth Nicholes](https://elizabethnichols.merchmadeeasy.com/products/youre-welcome-hoodie): You're Welcome Hoodie in light blue with front, back, and sleeve print. 80% Cotton / 20% Polyester
-  Updated: 2026-12-08T23:27:12Z
+  Updated: 2026-12-17T00:22:35Z
   Vendor: Elizabeth Nichols
   Product Type: Apparel
   Availability: Available
@@ -60,7 +60,7 @@
     Availability: Available
     Price: $80.00 USD
 - [Elizabeth Nichols Kiss and Tour Tee 100% Cotton](https://elizabethnichols.merchmadeeasy.com/products/kiss-and-tour-tee): Kiss and Tour Tee in white with front print and back print. 100% Cotton
-  Updated: 2026-12-11T07:58:16Z
+  Updated: 2026-12-17T00:22:36Z
   Vendor: Elizabeth Nichols
   Product Type: Apparel
   Availability: Available
@@ -84,22 +84,22 @@
 ## Collections
 
 - [Home page](https://elizabethnichols.merchmadeeasy.com/collections/frontpage)
-  Updated: 2026-12-11T12:35:40Z
+  Updated: 2026-12-16T19:36:34Z
   Total Products: 4
 - [Apparel](https://elizabethnichols.merchmadeeasy.com/collections/apparel)
-  Updated: 2026-12-11T12:35:40Z
+  Updated: 2026-12-16T19:36:34Z
   Total Products: 3
 - [Accessories](https://elizabethnichols.merchmadeeasy.com/collections/accessories)
-  Updated: 2026-12-11T12:35:40Z
+  Updated: 2026-12-16T19:36:34Z
   Total Products: 1
 - [Hats](https://elizabethnichols.merchmadeeasy.com/collections/hats)
-  Updated: 2026-12-11T12:35:40Z
+  Updated: 2026-12-16T19:36:34Z
   Total Products: 1
 - [Music](https://elizabethnichols.merchmadeeasy.com/collections/music)
-  Updated: 2026-09-28T18:28:59Z
+  Updated: 2026-12-16T19:36:34Z
   Total Products: 0
 - [All](https://elizabethnichols.merchmadeeasy.com/collections/all)
-  Updated: 2026-12-11T12:35:40Z
+  Updated: 2026-12-16T19:36:34Z
   Total Products: 4
 
 ## Store Pages
