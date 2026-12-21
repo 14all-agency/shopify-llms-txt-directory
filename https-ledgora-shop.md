@@ -6,26 +6,26 @@
 - Timezone: America/Los_Angeles
 - Created At: 2026-08-18T11:46:25Z
 - Contact Email: kinggracepaul28091994@gmail.com
-- Updated At: 2026-12-13T01:35:14.927Z
+- Updated At: 2026-12-21T01:21:29.908Z
 
 ## Products
 
 - [3 Tier Floating Shelf - Wall Storage | Ledgora](https://ledgora.shop/products/3-tier-solid-wood-floating-wall-shelf-rustic-farmhouse): Shop the Ledgora 3 Tier Solid Wood Floating Wall Shelf Rustic Farmhouse, a floating shelf for the living room. Free shipping on every US order.
-  Updated: 2026-11-08T20:48:28Z
+  Updated: 2026-12-17T05:57:01Z
   Vendor: Ledgora
   Product Type: Floating Shelves
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0788/1434/7404/files/bc347f5a-5a18-4226-a58f-3a2f495cb99f.40e6d57df0e427c515727002ce887269.jpg?v=1794127705
   Price: $30.99 USD
 - [Floating Shelf - Wall Storage | Ledgora](https://ledgora.shop/products/12-inch-deep-floating-shelf-24-x-12-in-rustic-wood): Shop the Ledgora 12 Inch Deep Floating Shelf 24 x 12 in Rustic Wood, a floating shelf for the living room. Free shipping on every US order.
-  Updated: 2026-11-08T20:48:30Z
+  Updated: 2026-12-17T05:57:02Z
   Vendor: Ledgora
   Product Type: Floating Shelves
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0788/1434/7404/files/f37bda42-8ec7-4d2a-8f6b-b98a6ac2ebde.a6baace8309de731568d49b024b05e1a.jpg?v=1794127706
   Price: $60.99 USD
 - [Surfboard Wall Shelf 3 Tier Wood 13 x 35 | Ledgora](https://ledgora.shop/products/surfboard-wall-shelf-3-tier-wood-13-x-35-in-coastal-print): Shop the Ledgora surfboard Wall Shelf 3 Tier Wood 13 x 35 in Coastal Print, a floating shelf for the living room. Free shipping on every US order.
-  Updated: 2026-11-08T20:48:31Z
+  Updated: 2026-12-17T05:57:02Z
   Vendor: Ledgora
   Product Type: Floating Shelves
   Availability: Available
@@ -51,28 +51,28 @@
     Image: https://cdn.shopify.com/s/files/1/0788/1434/7404/files/13-x-35-Tropical-Palm-Leaves-Surfboard-Wall-Shelf-Pink-Green-Coastal-Wooden-Display-Shelf-Beach-House-Wall-Decor-Botanical-Palm-Leaf-Artwork-Bedroom_9c56a724-2b4d-4a8c-b352-7f22cb9a60.jpg?v=1794127707
     Price: $116.99 USD
 - [2 Tier Floating Shelf - Wall Storage | Ledgora](https://ledgora.shop/products/2-tier-floating-wall-shelves-rustic-wood-set-of-2): Shop the Ledgora 2 Tier Floating Wall Shelves Rustic Wood Set of 2, a floating shelf for the living room. Free shipping on every US order.
-  Updated: 2026-11-08T20:48:32Z
+  Updated: 2026-12-17T05:57:03Z
   Vendor: Ledgora
   Product Type: Floating Shelves
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0788/1434/7404/files/9fe297a5-0fe5-428a-9091-57f9c063164f.d6a96b128eba3944d54a4170bfda6726.jpg?v=1794127709
   Price: $35.99 USD
 - [2 Tier Wood Bookcase - Open Storage | Ledgora](https://ledgora.shop/products/2-tier-low-bookcase-rustic-wood-29-5-in-wide): Shop the Ledgora 2 Tier Low Bookcase Rustic Wood 29.5 in Wide, a wood bookcase for the living room. Free shipping on every US order.
-  Updated: 2026-11-08T20:48:33Z
+  Updated: 2026-12-17T05:57:03Z
   Vendor: Ledgora
   Product Type: Bookcases
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0788/1434/7404/files/de68594d-f310-4b36-85b3-5e4f06035a7d.1382ace201340d0ef3e62036fbb5698c.jpg?v=1794127710
   Price: $95.99 USD
 - [36 Inch Floating Shelves Walnut Brown Wood Set | Ledgora](https://ledgora.shop/products/36-inch-floating-shelves-walnut-brown-wood-set-of-2): Shop the Ledgora 36 Inch Floating Shelves Walnut Brown Wood Set of 2, a floating shelf for the living room. Free shipping on every US order.
-  Updated: 2026-11-08T20:48:35Z
+  Updated: 2026-12-17T05:57:03Z
   Vendor: Ledgora
   Product Type: Floating Shelves
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0788/1434/7404/files/2155711e-5c95-4d95-9401-2ce77240dcce.6e3630dc11d8065a72cf1b0edefbd931.jpg?v=1794127711
   Price: $49.99 USD
 - [40 Inch 3 Shelf Wood Bookcase - Open Storage | Ledgora](https://ledgora.shop/products/3-shelf-low-bookcase-40-in-oak-wood): Shop the Ledgora 3 Shelf Low Bookcase 40 in Oak Wood, a wood bookcase for the living room. Free shipping on every US order.
-  Updated: 2026-11-08T20:48:36Z
+  Updated: 2026-12-17T05:57:03Z
   Vendor: Ledgora
   Product Type: Bookcases
   Availability: Available
@@ -84,7 +84,7 @@
     Availability: Available
     Price: $81.99 USD
 - [3 Shelf Wood Bookcase - Open Storage | Ledgora](https://ledgora.shop/products/3-shelf-folding-stackable-bookcase-27-5-in-wide-wood): Shop the Ledgora 3 Shelf Folding Stackable Bookcase 27.5 in Wide Wood, a wood bookcase for the living room. Free shipping on every US order.
-  Updated: 2026-11-08T20:48:37Z
+  Updated: 2026-12-17T05:57:04Z
   Vendor: Ledgora
   Product Type: Bookcases
   Availability: Available
@@ -114,7 +114,7 @@
     Image: https://cdn.shopify.com/s/files/1/0788/1434/7404/files/3-Shelf-Folding-Stackable-Bookcase-27-5-Wide-Walnut_8db5aeff-222e-4d6f-9bfe-e9c70e587cc2_1.e8a1cb480aa278ff4839c913326c2647.jpg?v=1794127713
     Price: $76.99 USD
 - [40.0 Inch 3 Tier Wood Bookcase - Open Storage | Ledgora](https://ledgora.shop/products/3-tier-low-bookcase-40-in-open-display-wood): Shop the Ledgora 3 Tier Low Bookcase 40 in Open Display Wood, a wood bookcase for the living room. Free shipping on every US order.
-  Updated: 2026-11-08T20:48:39Z
+  Updated: 2026-12-17T05:57:04Z
   Vendor: Ledgora
   Product Type: Bookcases
   Availability: Available
@@ -126,7 +126,7 @@
     Availability: Not Available
     Price: $77.99 USD
 - [40 Inch 3 Tier Wood Bookcase - Open Storage | Ledgora](https://ledgora.shop/products/3-tier-farmhouse-bookcase-40-in-tall-wood): Shop the Ledgora 3 Tier Farmhouse Bookcase 40 in Tall Wood, a wood bookcase for the living room. Free shipping on every US order.
-  Updated: 2026-11-08T20:48:39Z
+  Updated: 2026-12-17T05:57:04Z
   Vendor: Ledgora
   Product Type: Bookcases
   Availability: Available
@@ -150,14 +150,14 @@
     Availability: Available
     Price: $110.99 USD
 - [3 Tier Wood Bookcase - Open Storage | Ledgora](https://ledgora.shop/products/3-tier-farmhouse-bookcase-heavy-duty-shelves-walnut-wood): Shop the Ledgora 3 Tier Farmhouse Bookcase Heavy Duty Shelves Walnut Wood, a wood bookcase for the living room. Free shipping on every US order.
-  Updated: 2026-11-08T20:48:40Z
+  Updated: 2026-12-17T05:57:04Z
   Vendor: Ledgora
   Product Type: Bookcases
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0788/1434/7404/files/beb8010d-2e5e-480a-981f-1defb5aa69b7.5e4de523c1b94820d72161997a31fd18.jpg?v=1794127716
   Price: $59.99 USD
 - [3 Tier Farmhouse Bookcase with Anti Tip Kit Wood | Ledgora](https://ledgora.shop/products/3-tier-farmhouse-bookcase-with-anti-tip-kit-wood): Shop the Ledgora 3 Tier Farmhouse Bookcase with Anti Tip Kit Wood, a wood bookcase for the living room. Free shipping on every US order.
-  Updated: 2026-11-08T20:48:41Z
+  Updated: 2026-12-17T05:57:05Z
   Vendor: Ledgora
   Product Type: Bookcases
   Availability: Available
@@ -178,21 +178,21 @@
     Availability: Not Available
     Price: $78.99 USD
 - [3 Tier Floating Wall Shelf Mid Century Wood | Ledgora](https://ledgora.shop/products/3-tier-floating-wall-shelf-mid-century-wood): Shop the Ledgora 3 Tier Floating Wall Shelf Mid Century Wood, a floating shelf for the living room. Free shipping on every US order.
-  Updated: 2026-11-08T20:48:43Z
+  Updated: 2026-12-17T05:57:05Z
   Vendor: Ledgora
   Product Type: Floating Shelves
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0788/1434/7404/files/aea64248-5d47-4541-b9b8-40a45b645058.671afdcad8b690de51b76fa9bee7013f.jpg?v=1794127719
   Price: $31.99 USD
 - [40 Inch Floating Shelves Invisible Brackets Set | Ledgora](https://ledgora.shop/products/40-inch-floating-shelves-invisible-brackets-set-of-2): Shop the Ledgora 40 Inch Floating Shelves Invisible Brackets Set of 2, a floating shelf for the living room. Free shipping on every US order.
-  Updated: 2026-11-08T20:48:44Z
+  Updated: 2026-12-17T05:57:05Z
   Vendor: Ledgora
   Product Type: Floating Shelves
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0788/1434/7404/files/12785dc5-b059-461f-a259-6d71ee6ef8b2.62cee48ece9083ffd6b99610802de17c.jpg?v=1794127720
   Price: $95.99 USD
 - [4 Tier Geometric Bookshelf - Open Storage | Ledgora](https://ledgora.shop/products/4-tier-s-shaped-geometric-bookcase-narrow-wood): Shop the Ledgora 4 Tier S Shaped Geometric Bookcase Narrow Wood, a geometric bookshelf for the living room. Free shipping on every US order.
-  Updated: 2026-11-08T20:48:45Z
+  Updated: 2026-12-17T05:57:06Z
   Vendor: Ledgora
   Product Type: Geometric Bookshelves
   Availability: Available
@@ -234,7 +234,7 @@
     Availability: Available
     Price: $99.99 USD
 - [4 Tier Kids Bookshelf - Easy Reach Storage | Ledgora](https://ledgora.shop/products/4-tier-kids-bookshelf-and-toy-storage-35-4-in-wood): Shop the Ledgora 4 Tier Kids Bookshelf and Toy Storage 35.4 in Wood, a kids bookshelf for the kids room. Free shipping on every US order.
-  Updated: 2026-11-08T20:48:46Z
+  Updated: 2026-12-17T05:57:06Z
   Vendor: Ledgora
   Product Type: Kids Bookshelves
   Availability: Available
@@ -246,14 +246,14 @@
     Availability: Available
     Price: $99.99 USD
 - [4 Tier Kids Bookshelf and Toy Organizer MDF | Ledgora](https://ledgora.shop/products/4-tier-kids-bookshelf-and-toy-organizer-mdf): Shop the Ledgora 4 Tier Kids Bookshelf and Toy Organizer MDF, a kids bookshelf for the kids room. Free shipping on every US order.
-  Updated: 2026-11-08T20:48:48Z
+  Updated: 2026-12-17T05:57:06Z
   Vendor: Ledgora
   Product Type: Kids Bookshelves
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0788/1434/7404/files/de36041c-b532-4085-86c3-368610422bae.8e4bf9794cc3128c4c81f55f3024e6ea.png?v=1794127724
   Price: $80.99 USD
 - [4 Tier Kids Bookshelf and Toy Organizer Display | Ledgora](https://ledgora.shop/products/4-tier-kids-bookshelf-and-toy-organizer-display-stand-wood): Shop the Ledgora 4 Tier Kids Bookshelf and Toy Organizer Display Stand Wood, a kids bookshelf for the kids room. Free shipping on every US order.
-  Updated: 2026-11-08T20:48:50Z
+  Updated: 2026-12-17T05:57:07Z
   Vendor: Ledgora
   Product Type: Kids Bookshelves
   Availability: Available
@@ -275,7 +275,7 @@
     Image: https://cdn.shopify.com/s/files/1/0788/1434/7404/files/4-Tier-Kids-Bookshelf-and-Toy-Storage-Organizer-Multifunctional-Wooden-Kids-Book-Shelf-with-Bookcase-Display-Stand-for-Kids-Room-Playroom-White_cbd0d0a3-8996-44d3-ae68-8580d0d8f9be.1b.png?v=1794127726
     Price: $52.99 USD
 - [4 Tier Ladder Shelf - Open Storage | Ledgora](https://ledgora.shop/products/4-tier-ladder-corner-bookshelf-rustic-wood): Shop the Ledgora 4 Tier Ladder Corner Bookshelf Rustic Wood, a ladder shelf for the living room. Free shipping on every US order.
-  Updated: 2026-11-08T20:48:50Z
+  Updated: 2026-12-17T05:57:07Z
   Vendor: Ledgora
   Product Type: Ladder Shelves
   Availability: Available
@@ -293,7 +293,7 @@
     Availability: Not Available
     Price: $45.99 USD
 - [4 Tier Rotating Bookshelf - Open Storage | Ledgora](https://ledgora.shop/products/4-tier-rotating-bookshelf-with-drawers-on-wheels-wood): Shop the Ledgora 4 Tier Rotating Bookshelf with Drawers on Wheels Wood, a rotating bookshelf for the living room. Free shipping on every US order.
-  Updated: 2026-11-08T20:48:51Z
+  Updated: 2026-12-17T05:57:07Z
   Vendor: Ledgora
   Product Type: Rotating Bookshelves
   Availability: Available
@@ -335,7 +335,7 @@
     Image: https://cdn.shopify.com/s/files/1/0788/1434/7404/files/5-Tier-Rotating-Bookshelf-Drawers-Wheel-360-Display-Spinning-Corner-Book-Shelf-Tower-Narrow-Tall-Bookshelves-Small-Revolving-Bookcase-Wooden-Book-She_e4547803-2b96-4108-99df-5803d54bd.jpg?v=1794127727
     Price: $129.99 USD
 - [4 Tier Floating Shelf - Wall Storage | Ledgora](https://ledgora.shop/products/4-tier-wall-shelf-with-rgb-lighting-modes-wood): Shop the Ledgora 4 Tier Wall Shelf with RGB Lighting Modes Wood, a floating shelf for the living room. Free shipping on every US order.
-  Updated: 2026-11-08T20:48:52Z
+  Updated: 2026-12-17T05:57:07Z
   Vendor: Ledgora
   Product Type: Floating Shelves
   Availability: Available
@@ -353,7 +353,7 @@
     Availability: Available
     Price: $62.99 USD
 - [57 Inch 5 Tier Corner Bookshelf - Open Storage | Ledgora](https://ledgora.shop/products/57-inch-l-shaped-corner-bookshelf-5-tier-metal-and-wood): Shop the Ledgora 57 Inch L Shaped Corner Bookshelf 5 Tier Metal and Wood, a corner bookshelf for the living room. Free shipping on every US order.
-  Updated: 2026-11-08T20:48:53Z
+  Updated: 2026-12-17T05:57:08Z
   Vendor: Ledgora
   Product Type: Corner Bookshelves
   Availability: Available
@@ -365,7 +365,7 @@
     Availability: Available
     Price: $99.99 USD
 - [71.65 Inch 5 Shelf Arched Bookcase - Open Storage | Ledgora](https://ledgora.shop/products/5-shelf-arched-bookcase-71-65-in-farmhouse-wood): Shop the Ledgora 5 Shelf Arched Bookcase 71.65 in Farmhouse Wood, a arched bookcase for the living room. Free shipping on every US order.
-  Updated: 2026-11-08T20:48:54Z
+  Updated: 2026-12-17T05:57:08Z
   Vendor: Ledgora
   Product Type: Arched Bookcases
   Availability: Available
@@ -380,14 +380,14 @@
     Availability: Available
     Price: $97.99 USD
 - [5 Shelf Ladder Shelf - Open Storage | Ledgora](https://ledgora.shop/products/5-shelf-ladder-bookcase-metal-frame-dark-walnut): Shop the Ledgora 5 Shelf Ladder Bookcase Metal Frame Dark Walnut, a ladder shelf for the living room. Free shipping on every US order.
-  Updated: 2026-11-08T20:48:56Z
+  Updated: 2026-12-17T05:57:08Z
   Vendor: Ledgora
   Product Type: Ladder Shelves
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0788/1434/7404/files/e1ed3b5e-dba6-42ad-974d-72ff61dd99f7.1440974ca1684f659632cfecf3e963c1.png?v=1794127733
   Price: $84.99 USD
 - [67.4 Inch 5 Tier Wood Bookcase - Open Storage | Ledgora](https://ledgora.shop/products/5-tier-farmhouse-bookcase-67-4-in-tall-wood): Shop the Ledgora 5 Tier Farmhouse Bookcase 67.4 in Tall Wood, a wood bookcase for the living room. Free shipping on every US order.
-  Updated: 2026-11-08T20:48:57Z
+  Updated: 2026-12-17T05:57:09Z
   Vendor: Ledgora
   Product Type: Bookcases
   Availability: Available
@@ -444,7 +444,7 @@
     Availability: Available
     Price: $51.99 USD
 - [72 Inch 5 Tier Bookcase With Doors - Open Storage | Ledgora](https://ledgora.shop/products/5-tier-farmhouse-bookcase-72-in-with-barn-doors-and-drawers): Shop the Ledgora 5 Tier Farmhouse Bookcase 72 in with Barn Doors and Drawers, a bookcase with doors for the living room. Free shipping on every US order.
-  Updated: 2026-11-08T20:48:58Z
+  Updated: 2026-12-17T05:57:09Z
   Vendor: Ledgora
   Product Type: Bookcases with Doors
   Availability: Available
@@ -459,7 +459,7 @@
     Availability: Available
     Price: $405.99 USD
 - [5 Tier Farmhouse Bookcase Open Display 67.4 | Ledgora](https://ledgora.shop/products/5-tier-farmhouse-bookcase-open-display-67-4-in-wood): Shop the Ledgora 5 Tier Farmhouse Bookcase Open Display 67.4 in Wood, a wood bookcase for the living room. Free shipping on every US order.
-  Updated: 2026-11-08T20:49:00Z
+  Updated: 2026-12-17T05:57:09Z
   Vendor: Ledgora
   Product Type: Bookcases
   Availability: Available
@@ -477,7 +477,7 @@
     Availability: Not Available
     Price: $131.99 USD
 - [5 Tier Wood Bookcase - Open Storage | Ledgora](https://ledgora.shop/products/5-tier-farmhouse-bookshelf-with-anti-tip-kit-wood): Shop the Ledgora 5 Tier Farmhouse Bookshelf with Anti Tip Kit Wood, a wood bookcase for the living room. Free shipping on every US order.
-  Updated: 2026-11-08T20:49:01Z
+  Updated: 2026-12-17T05:57:09Z
   Vendor: Ledgora
   Product Type: Bookcases
   Availability: Available
@@ -498,14 +498,14 @@
     Availability: Available
     Price: $84.99 USD
 - [5 Tier Industrial Bookshelf - Open Storage | Ledgora](https://ledgora.shop/products/5-tier-industrial-bookcase-x-pattern-sides-metal-frame): Shop the Ledgora 5 Tier Industrial Bookcase X Pattern Sides Metal Frame, a industrial bookshelf for the living room. Free shipping on every US order.
-  Updated: 2026-11-08T20:49:02Z
+  Updated: 2026-12-17T05:57:10Z
   Vendor: Ledgora
   Product Type: Industrial Bookshelves
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0788/1434/7404/files/ceaf4ed2-52e4-4b87-bb80-acffd4ca184e.7908c8d936e639c2634af3ef213a0873.jpg?v=1794127739
   Price: $200.99 USD
 - [47 Inch 5 Tier Industrial - Open Storage | Ledgora](https://ledgora.shop/products/5-tier-industrial-bookcase-47-in-wide-wood-and-metal): Shop the Ledgora 5 Tier Industrial Bookcase 47 in Wide Wood and Metal, a industrial bookshelf for the living room. Free shipping on every US order.
-  Updated: 2026-11-08T20:49:05Z
+  Updated: 2026-12-17T05:57:10Z
   Vendor: Ledgora
   Product Type: Industrial Bookshelves
   Availability: Available
@@ -535,28 +535,28 @@
     Image: https://cdn.shopify.com/s/files/1/0788/1434/7404/files/6-Tier-Industrial-Bookcase-47-Inch-Wide-Wood-Bookshelf-120lbs-Shelf-Capacity-Rustic-Open-Shelving-Heavy-Duty-Display-Reinforced-Horizontal-Grey-Shelv_a1eac2a0-cd1e-4e20-a3ba-93e2d95e6.jpg?v=1794127740
     Price: $179.99 USD
 - [5 Tier Ladder Shelf - Open Storage | Ledgora](https://ledgora.shop/products/5-tier-narrow-ladder-shelf-freestanding-wood): Shop the Ledgora 5 Tier Narrow Ladder Shelf Freestanding Wood, a ladder shelf for the living room. Free shipping on every US order.
-  Updated: 2026-11-08T20:49:06Z
+  Updated: 2026-12-17T05:57:10Z
   Vendor: Ledgora
   Product Type: Ladder Shelves
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0788/1434/7404/files/84143a53-ee66-4e1b-973e-d3c1afaa8d2b.0ac0cbe816e875b5f2010c78b05c8ab2.jpg?v=1794127742
   Price: $59.99 USD
 - [5 Tier Corner Bookshelf - Open Storage | Ledgora](https://ledgora.shop/products/5-tier-l-shaped-industrial-corner-bookcase-with-4-hooks): Shop the Ledgora 5 Tier L Shaped Industrial Corner Bookcase with 4 Hooks, a corner bookshelf for the living room. Free shipping on every US order.
-  Updated: 2026-11-08T20:49:08Z
+  Updated: 2026-12-17T05:57:10Z
   Vendor: Ledgora
   Product Type: Corner Bookshelves
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0788/1434/7404/files/3c4ca33f-8f6f-4efa-bc03-372ebb0b4299.07350b1736703e14f091abebc24e5fa5.jpg?v=1794127744
   Price: $82.99 USD
 - [71.3 Inch 5 Tier Wood Bookcase - Open Storage | Ledgora](https://ledgora.shop/products/5-tier-narrow-bookshelf-71-3-in-oak-gray-wood): Shop the Ledgora 5 Tier Narrow Bookshelf 71.3 in Oak Gray Wood, a wood bookcase for the living room. Free shipping on every US order.
-  Updated: 2026-11-08T20:49:11Z
+  Updated: 2026-12-17T05:57:11Z
   Vendor: Ledgora
   Product Type: Bookcases
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0788/1434/7404/files/8fb5d7e9-42bb-428a-92c0-b9959bcb4836.081da56baa2c3f4566d3c7f03bd170e3.jpg?v=1794127748
   Price: $87.99 USD
 - [5 Tier Rotating Bookshelf - Open Storage | Ledgora](https://ledgora.shop/products/5-tier-rotating-bookshelf-with-drawers-on-wheels-wood): Shop the Ledgora 5 Tier Rotating Bookshelf with Drawers on Wheels Wood, a rotating bookshelf for the living room. Free shipping on every US order.
-  Updated: 2026-11-08T20:49:13Z
+  Updated: 2026-12-17T05:57:11Z
   Vendor: Ledgora
   Product Type: Rotating Bookshelves
   Availability: Available
@@ -598,7 +598,7 @@
     Image: https://cdn.shopify.com/s/files/1/0788/1434/7404/files/5-Tier-Rotating-Bookshelf-Drawers-Wheel-360-Display-Spinning-Corner-Book-Shelf-Tower-Narrow-Tall-Bookshelves-Small-Revolving-Bookcase-Wooden-Book-She_e4547803-2b96-4108-99df-5803d54bd_28331fe1-36c4-478a-80fb-7fd7df480bb6.jpg?v=1794127749
     Price: $129.99 USD
 - [5 Tier Retro Bookshelf and Plant Display Shelf | Ledgora](https://ledgora.shop/products/5-tier-retro-bookshelf-and-plant-display-shelf-wood): Shop the Ledgora 5 Tier Retro Bookshelf and Plant Display Shelf Wood, a wood bookcase for the living room. Free shipping on every US order.
-  Updated: 2026-11-08T20:49:14Z
+  Updated: 2026-12-17T05:57:12Z
   Vendor: Ledgora
   Product Type: Bookcases
   Availability: Available
@@ -613,7 +613,7 @@
     Availability: Available
     Price: $37.99 USD
 - [Fireplace Mantel Shelf - Display Ledge | Ledgora](https://ledgora.shop/products/60-inch-fireplace-mantel-shelf-solid-pine-wood): Shop the Ledgora 60 Inch Fireplace Mantel Shelf Solid Pine Wood, a fireplace mantel shelf for the living room. Free shipping on every US order.
-  Updated: 2026-11-08T20:49:15Z
+  Updated: 2026-12-17T05:57:12Z
   Vendor: Ledgora
   Product Type: Mantel Shelves
   Availability: Available
@@ -631,7 +631,7 @@
     Image: https://cdn.shopify.com/s/files/1/0788/1434/7404/files/60-Fireplace-Mantel-Shelf-Solid-Pine-Wood-Wall-Mounted-Rustic-Farmhouse-Floating-Shelf-Natural-Finish-for-Home-Decor-White_330f5d98-b3dc-44f3-b732-de11d1e721f5.2938f1c615f5de4832d25e2.jpg?v=1794127752
     Price: $64.99 USD
 - [60 Inch Wall Mounted Fireplace Mantel Shelf Solid | Ledgora](https://ledgora.shop/products/60-inch-wall-mounted-fireplace-mantel-shelf-solid-wood): Shop the Ledgora 60 Inch Wall Mounted Fireplace Mantel Shelf Solid Wood, a fireplace mantel shelf for the living room. Free shipping on every US order.
-  Updated: 2026-11-08T20:49:16Z
+  Updated: 2026-12-17T05:57:12Z
   Vendor: Ledgora
   Product Type: Mantel Shelves
   Availability: Available
@@ -643,7 +643,7 @@
     Availability: Available
     Price: $65.99 USD
 - [69 Inch 5 Tier Wood Bookcase - Open Storage | Ledgora](https://ledgora.shop/products/69-inch-farmhouse-open-bookshelf-adjustable-shelves-wood): Shop the Ledgora 69 Inch Farmhouse Open Bookshelf Adjustable Shelves Wood, a wood bookcase for the living room. Free shipping on every US order.
-  Updated: 2026-11-08T20:49:18Z
+  Updated: 2026-12-17T05:57:12Z
   Vendor: Ledgora
   Product Type: Bookcases
   Availability: Available
@@ -706,7 +706,7 @@
     Availability: Available
     Price: $95.99 USD
 - [40.5 Inch 2 Tier Cube Storage - Open Storage | Ledgora](https://ledgora.shop/products/6-cube-low-bookcase-40-5-in-wide-wood): Shop the Ledgora 6 Cube Low Bookcase 40.5 in Wide Wood, a cube storage organizer for the living room. Free shipping on every US order.
-  Updated: 2026-11-08T20:49:20Z
+  Updated: 2026-12-17T05:57:13Z
   Vendor: Ledgora
   Product Type: Cube Storage Organizers
   Availability: Available
@@ -776,14 +776,14 @@
     Image: https://cdn.shopify.com/s/files/1/0788/1434/7404/files/Joaxswe-52-Wood-Horizontal-8-Cube-Bookshelf-Farmhouse-Long-Bookcase-Low-Wide-Shelf-for-Under-Window-Walnut-Office-Bedroom-Living-Room_93026b73-1c33-4387-b125-fd7d797f6722.1ef6fefba391.jpg?v=1794127756
     Price: $199.99 USD
 - [2 Tier Cube Storage Organizer - Open Storage | Ledgora](https://ledgora.shop/products/6-cube-storage-organizer-2-tier-solid-wood): Shop the Ledgora 6 Cube Storage Organizer 2 Tier Solid Wood, a cube storage organizer for the living room. Free shipping on every US order.
-  Updated: 2026-11-08T20:49:20Z
+  Updated: 2026-12-17T05:57:13Z
   Vendor: Ledgora
   Product Type: Cube Storage Organizers
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0788/1434/7404/files/7a013f64-4444-4b3a-b72a-9fa586d12040.dcc9eb2f3f5ba8108cd5fde1b058e975.jpg?v=1794127757
   Price: $76.99 USD
 - [32 Inch 6 Tier Industrial - Open Storage | Ledgora](https://ledgora.shop/products/6-tier-industrial-bookshelf-74-x-32-in-metal-and-wood): Shop the Ledgora 6 Tier Industrial Bookshelf 74 x 32 in Metal and Wood, a industrial bookshelf for the living room. Free shipping on every US order.
-  Updated: 2026-11-08T20:49:27Z
+  Updated: 2026-12-17T05:57:13Z
   Vendor: Ledgora
   Product Type: Industrial Bookshelves
   Availability: Available
@@ -795,7 +795,7 @@
     Availability: Not Available
     Price: $110.99 USD
 - [6 Tier Industrial Bookshelf - Open Storage | Ledgora](https://ledgora.shop/products/6-tier-industrial-bookshelf-adjustable-shelves-metal-and-wood): Shop the Ledgora 6 Tier Industrial Bookshelf Adjustable Shelves Metal and Wood, a industrial bookshelf for the living. Free shipping on every US order.
-  Updated: 2026-11-08T20:49:23Z
+  Updated: 2026-12-17T05:57:14Z
   Vendor: Ledgora
   Product Type: Industrial Bookshelves
   Availability: Available
@@ -807,7 +807,7 @@
     Availability: Available
     Price: $99.99 USD
 - [70.9 Inch 8 Shelf Geometric - Open Storage | Ledgora](https://ledgora.shop/products/8-shelf-geometric-bookshelf-70-9-in-gray-wood-and-metal): Shop the Ledgora 8 Shelf Geometric Bookshelf 70.9 in Gray Wood and Metal, a geometric bookshelf for the living room. Free shipping on every US order.
-  Updated: 2026-11-08T20:49:25Z
+  Updated: 2026-12-17T05:57:14Z
   Vendor: Ledgora
   Product Type: Geometric Bookshelves
   Availability: Available
@@ -873,7 +873,7 @@
     Availability: Available
     Price: $180.99 USD
 - [71.4 Inch 6 Shelf Bookcase - Open Storage | Ledgora](https://ledgora.shop/products/6-shelf-farmhouse-bookcase-with-doors-71-4-in-wood): Shop the Ledgora 6 Shelf Farmhouse Bookcase with Doors 71.4 in Wood, a bookcase with doors for the living room. Free shipping on every US order.
-  Updated: 2026-11-08T20:49:26Z
+  Updated: 2026-12-17T05:57:14Z
   Vendor: Ledgora
   Product Type: Bookcases with Doors
   Availability: Available
@@ -894,7 +894,7 @@
     Availability: Available
     Price: $120.99 USD
 - [71 Inch 5 Tier Arched Bookcase - Open Storage | Ledgora](https://ledgora.shop/products/71-inch-arched-bookcase-with-cabinet-5-tier-wood): Shop the Ledgora 71 Inch Arched Bookcase with Cabinet 5 Tier Wood, a arched bookcase for the living room. Free shipping on every US order.
-  Updated: 2026-11-08T20:49:28Z
+  Updated: 2026-12-17T05:57:14Z
   Vendor: Ledgora
   Product Type: Arched Bookcases
   Availability: Available
@@ -909,7 +909,7 @@
     Availability: Available
     Price: $228.99 USD
 - [71 Inch 5 Tier Wood Bookcase - Open Storage | Ledgora](https://ledgora.shop/products/71-inch-farmhouse-bookcase-5-tier-adjustable-shelves-wood): Shop the Ledgora 71 Inch Farmhouse Bookcase 5 Tier Adjustable Shelves Wood, a wood bookcase for the living room. Free shipping on every US order.
-  Updated: 2026-11-08T20:49:28Z
+  Updated: 2026-12-17T05:57:15Z
   Vendor: Ledgora
   Product Type: Bookcases
   Availability: Available
@@ -927,7 +927,7 @@
     Availability: Not Available
     Price: $139.99 USD
 - [71 Inch Farmhouse Bookcase 31.5 in Wide | Ledgora](https://ledgora.shop/products/71-inch-farmhouse-bookcase-31-5-in-wide-with-wooden-legs): Shop the Ledgora 71 Inch Farmhouse Bookcase 31.5 in Wide with Wooden Legs, a wood bookcase for the living room. Free shipping on every US order.
-  Updated: 2026-11-08T20:49:29Z
+  Updated: 2026-12-17T05:57:15Z
   Vendor: Ledgora
   Product Type: Bookcases
   Availability: Available
@@ -945,7 +945,7 @@
     Availability: Not Available
     Price: $132.99 USD
 - [71 Inch Farmhouse Bookcase 31.5 in Wide Rustic | Ledgora](https://ledgora.shop/products/71-inch-farmhouse-bookcase-31-5-in-wide-rustic-vintage-wood): Shop the Ledgora 71 Inch Farmhouse Bookcase 31.5 in Wide Rustic Vintage Wood, a wood bookcase for the living room. Free shipping on every US order.
-  Updated: 2026-11-08T20:49:30Z
+  Updated: 2026-12-17T05:57:15Z
   Vendor: Ledgora
   Product Type: Bookcases
   Availability: Available
@@ -960,7 +960,7 @@
     Availability: Available
     Price: $104.99 USD
 - [71 Inch 5 Shelf Arched Bookcase - Open Storage | Ledgora](https://ledgora.shop/products/71-inch-arched-bookcase-5-shelf-farmhouse-display-wood): Shop the Ledgora 71 Inch Arched Bookcase 5 Shelf Farmhouse Display Wood, a arched bookcase for the living room. Free shipping on every US order.
-  Updated: 2026-11-08T20:49:32Z
+  Updated: 2026-12-17T05:57:15Z
   Vendor: Ledgora
   Product Type: Arched Bookcases
   Availability: Available
@@ -981,14 +981,14 @@
     Availability: Available
     Price: $139.99 USD
 - [71 Inch Arched Bookcase with 2 Doors Mid Century | Ledgora](https://ledgora.shop/products/71-inch-arched-bookcase-with-2-doors-mid-century-walnut): Shop the Ledgora 71 Inch Arched Bookcase with 2 Doors Mid Century Walnut, a arched bookcase for the living room. Free shipping on every US order.
-  Updated: 2026-11-08T20:49:33Z
+  Updated: 2026-12-17T05:57:16Z
   Vendor: Ledgora
   Product Type: Arched Bookcases
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0788/1434/7404/files/77e898ba-a696-460a-b591-83357670bff3.028a3f285ee8f60257d1cffa6ede184b.jpg?v=1794127769
   Price: $189.99 USD
 - [71 Inch Farmhouse Bookshelf 5 Tier Wood Grain | Ledgora](https://ledgora.shop/products/71-inch-farmhouse-bookshelf-5-tier-wood-grain-with-legs): Shop the Ledgora 71 Inch Farmhouse Bookshelf 5 Tier Wood Grain with Legs, a wood bookcase for the living room. Free shipping on every US order.
-  Updated: 2026-11-08T20:49:34Z
+  Updated: 2026-12-17T05:57:16Z
   Vendor: Ledgora
   Product Type: Bookcases
   Availability: Available
@@ -1003,7 +1003,7 @@
     Availability: Available
     Price: $103.99 USD
 - [71 Inch Wood Bookcase - Open Storage | Ledgora](https://ledgora.shop/products/71-inch-tall-open-bookcase-large-display-wood): Shop the Ledgora 71 Inch Tall Open Bookcase Large Display Wood, a wood bookcase for the living room. Free shipping on every US order.
-  Updated: 2026-11-08T20:49:36Z
+  Updated: 2026-12-17T05:57:16Z
   Vendor: Ledgora
   Product Type: Bookcases
   Availability: Available
@@ -1039,7 +1039,7 @@
     Availability: Available
     Price: $162.99 USD
 - [74 Inch Ladder Shelf - Open Storage | Ledgora](https://ledgora.shop/products/74-inch-ladder-bookcase-with-storage-cabinet-wood-and-metal): Shop the Ledgora 74 Inch Ladder Bookcase with Storage Cabinet Wood and Metal, a ladder shelf for the living room. Free shipping on every US order.
-  Updated: 2026-11-08T20:49:37Z
+  Updated: 2026-12-17T05:57:17Z
   Vendor: Ledgora
   Product Type: Ladder Shelves
   Availability: Available
@@ -1057,21 +1057,21 @@
     Availability: Available
     Price: $86.99 USD
 - [78 Inch 7 Shelf Wood Bookcase - Open Storage | Ledgora](https://ledgora.shop/products/78-inch-deep-7-shelf-bookcase-melamine-wood): Shop the Ledgora 78 Inch Deep 7 Shelf Bookcase Melamine Wood, a wood bookcase for the living room. Free shipping on every US order.
-  Updated: 2026-11-08T20:49:38Z
+  Updated: 2026-12-17T05:57:17Z
   Vendor: Ledgora
   Product Type: Bookcases
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0788/1434/7404/files/e27c59e5-8470-40fc-bb80-e9f140eae5b5.1f040b4f241e87125124ac9c124cb11c.png?v=1794127775
   Price: $169.99 USD
 - [68 Inch 8 Tier Wood Bookcase - Open Storage | Ledgora](https://ledgora.shop/products/8-tier-wide-bookshelf-68-in-open-wood): Shop the Ledgora 8 Tier Wide Bookshelf 68 in Open Wood, a wood bookcase for the living room. Free shipping on every US order.
-  Updated: 2026-11-08T20:49:39Z
+  Updated: 2026-12-17T05:57:17Z
   Vendor: Ledgora
   Product Type: Bookcases
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0788/1434/7404/files/85aec8d9-dfb4-4f9a-8eb3-660f4cf099de.d1798fff1a10676a1d1603352d626f37.jpg?v=1794127775
   Price: $71.99 USD
 - [5 Shelf Arched Bookcase 71.65 in with Optional | Ledgora](https://ledgora.shop/products/5-shelf-arched-bookcase-71-65-in-with-optional-doors): Shop the Ledgora 5 Shelf Arched Bookcase 71.65 in with Optional Doors, a arched bookcase for the living room. Free shipping on every US order.
-  Updated: 2026-11-08T20:49:40Z
+  Updated: 2026-12-17T05:57:17Z
   Vendor: Ledgora
   Product Type: Arched Bookcases
   Availability: Available
@@ -1095,7 +1095,7 @@
     Availability: Available
     Price: $130.99 USD
 - [5 Tier L Shaped Corner Bookshelf Etagere Wood | Ledgora](https://ledgora.shop/products/5-tier-l-shaped-corner-bookshelf-etagere-wood): Shop the Ledgora 5 Tier L Shaped Corner Bookshelf Etagere Wood, a corner bookshelf for the living room. Free shipping on every US order.
-  Updated: 2026-11-08T20:49:41Z
+  Updated: 2026-12-17T05:57:18Z
   Vendor: Ledgora
   Product Type: Corner Bookshelves
   Availability: Available
@@ -1117,7 +1117,7 @@
     Image: https://cdn.shopify.com/s/files/1/0788/1434/7404/files/Accreate-Bookcase-Wood-Bookshelf-Tall-L-Shaped-Bookshelf-5-Tier-Corner-Shelf-Display-Rack-Etagere-Shelf-Storage_4ffa4077-d134-4a2a-b458-810ba5ba8f4d.dbae117c5b374e0ff4f2e1f69c2a685f.jpg?v=1794127778
     Price: $142.99 USD
 - [6 Shelf Farmhouse Bookcase with Doors 11.8 | Ledgora](https://ledgora.shop/products/6-shelf-farmhouse-bookcase-with-doors-11-8-in-deep-wood): Shop the Ledgora 6 Shelf Farmhouse Bookcase with Doors 11.8 in Deep Wood, a bookcase with doors for the living room. Free shipping on every US order.
-  Updated: 2026-11-08T20:49:42Z
+  Updated: 2026-12-17T05:57:18Z
   Vendor: Ledgora
   Product Type: Bookcases with Doors
   Availability: Available
@@ -1139,7 +1139,7 @@
     Image: https://cdn.shopify.com/s/files/1/0788/1434/7404/files/Accreate-Farmhouse-Bookcase-Doors-71-4in-Tall-Bookshelf-11-8in-Depth-Display-Storage-Shelves-Industrial-Bookcases-Wooden-6-Shelf-Bookshelves-Bedroom_907dfb55-1257-4505-b3aa-428ed76ad5.jpg?v=1794127779
     Price: $108.99 USD
 - [5 Tier Farmhouse Bookshelf 31.5 in Wide Gray Wood | Ledgora](https://ledgora.shop/products/5-tier-farmhouse-bookshelf-31-5-in-wide-gray-wood): Shop the Ledgora 5 Tier Farmhouse Bookshelf 31.5 in Wide Gray Wood, a wood bookcase for the living room. Free shipping on every US order.
-  Updated: 2026-11-08T20:49:43Z
+  Updated: 2026-12-17T05:57:18Z
   Vendor: Ledgora
   Product Type: Bookcases
   Availability: Available
@@ -1151,7 +1151,7 @@
     Availability: Available
     Price: $144.99 USD
 - [5 Tier Kids Bookshelf - Easy Reach Storage | Ledgora](https://ledgora.shop/products/5-tier-wall-mounted-kids-bookshelf-adjustable-wood): Shop the Ledgora 5 Tier Wall Mounted Kids Bookshelf Adjustable Wood, a kids bookshelf for the kids room. Free shipping on every US order.
-  Updated: 2026-11-08T20:49:44Z
+  Updated: 2026-12-17T05:57:18Z
   Vendor: Ledgora
   Product Type: Kids Bookshelves
   Availability: Available
@@ -1163,21 +1163,21 @@
     Availability: Available
     Price: $59.99 USD
 - [Kids Bookshelf - Easy Reach Storage | Ledgora](https://ledgora.shop/products/classroom-storage-cabinet-10-cubbies-wood): Shop the Ledgora classroom Storage Cabinet 10 Cubbies Wood, a kids bookshelf for the kids room. Free shipping on every US order.
-  Updated: 2026-11-08T20:49:46Z
+  Updated: 2026-12-17T05:57:19Z
   Vendor: Ledgora
   Product Type: Kids Bookshelves
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0788/1434/7404/files/2817ea62-3cf8-42e0-88f1-7b0c26e2802f.bd96db48217f35a73311edda4c8cd460.jpg?v=1794127782
   Price: $189.99 USD
 - [12 Inch Deep Floating Wall Shelves Rustic Wood | Ledgora](https://ledgora.shop/products/12-inch-deep-floating-wall-shelves-rustic-wood): Shop the Ledgora 12 Inch Deep Floating Wall Shelves Rustic Wood, a floating shelf for the living room. Free shipping on every US order.
-  Updated: 2026-11-08T20:49:47Z
+  Updated: 2026-12-17T05:57:19Z
   Vendor: Ledgora
   Product Type: Floating Shelves
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0788/1434/7404/files/eac7a0fd-6dab-48d3-9b66-f4f6bf7014e3.3f1b63a49ec10c4ff79dfbc8235fff1d.jpg?v=1794127784
   Price: $32.99 USD
 - [71 Inch 7 Tier Arched Bookcase - Open Storage | Ledgora](https://ledgora.shop/products/71-inch-arched-bookshelf-7-tier-wood): Shop the Ledgora 71 Inch Arched Bookshelf 7 Tier Wood, a arched bookcase for the living room. Free shipping on every US order.
-  Updated: 2026-11-08T20:49:48Z
+  Updated: 2026-12-17T05:57:19Z
   Vendor: Ledgora
   Product Type: Arched Bookcases
   Availability: Available
@@ -1239,7 +1239,7 @@
     Image: https://cdn.shopify.com/s/files/1/0788/1434/7404/files/Aitjunz-71-Tall-Arched-Bookshelf-Storage-7-Tier-Wood-Bookcase-3-Adjustable-Shelves-Large-Bookshelf-Living-Room-Bedroom-Office-White_6ba38bae-05d6-40bc-a4d9-0ee116f4ea89.0c977573ac992b.jpg?v=1794127785
     Price: $153.99 USD
 - [72 Inch Bookcase With Doors - Open Storage | Ledgora](https://ledgora.shop/products/72-inch-bookcase-with-doors-and-drawer-5-tier-wood): Shop the Ledgora 72 Inch Bookcase with Doors and Drawer 5 Tier Wood, a bookcase with doors for the living room. Free shipping on every US order.
-  Updated: 2026-11-08T20:49:50Z
+  Updated: 2026-12-17T05:57:20Z
   Vendor: Ledgora
   Product Type: Bookcases with Doors
   Availability: Available
@@ -1261,7 +1261,7 @@
     Image: https://cdn.shopify.com/s/files/1/0788/1434/7404/files/Aitjunz-72-Tall-Modern-Bookshelf-Drawer-5-Tier-Large-Bookcase-w-Doors-Wooden-Storage-Cabinet-w-Adjustable-Shelves-Cured-Profile-Design-Living-Room-St_ceba8947-f16e-46eb-a080-7ba0f777a.jpg?v=1794127786
     Price: $159.99 USD
 - [5 or 6 Tier Industrial Bookshelf Tall Open Metal | Ledgora](https://ledgora.shop/products/5-or-6-tier-industrial-bookshelf-tall-open-metal-and-wood): Shop the Ledgora 5 or 6 Tier Industrial Bookshelf Tall Open Metal and Wood, a industrial bookshelf for the living room. Free shipping on every US order.
-  Updated: 2026-11-08T20:49:51Z
+  Updated: 2026-12-17T05:57:20Z
   Vendor: Ledgora
   Product Type: Industrial Bookshelves
   Availability: Available
@@ -1279,7 +1279,7 @@
     Availability: Available
     Price: $44.99 USD
 - [47 Inch 5 Tier Wood Bookcase - Open Storage | Ledgora](https://ledgora.shop/products/5-tier-wide-bookshelf-47-in-with-10-shelves-metal-frame): Shop the Ledgora 5 Tier Wide Bookshelf 47 in with 10 Shelves Metal Frame, a wood bookcase for the living room. Free shipping on every US order.
-  Updated: 2026-11-08T20:49:52Z
+  Updated: 2026-12-17T05:57:20Z
   Vendor: Ledgora
   Product Type: Bookcases
   Availability: Available
@@ -1297,7 +1297,7 @@
     Availability: Available
     Price: $99.99 USD
 - [Cube Storage Organizer - Open Storage | Ledgora](https://ledgora.shop/products/cube-storage-organizer-bookshelf-white-wood): Shop the Ledgora cube Storage Organizer Bookshelf White Wood, a cube storage organizer for the living room. Free shipping on every US order.
-  Updated: 2026-11-08T20:49:54Z
+  Updated: 2026-12-17T05:57:20Z
   Vendor: Ledgora
   Product Type: Cube Storage Organizers
   Availability: Available
@@ -1479,7 +1479,7 @@
     Image: https://cdn.shopify.com/s/files/1/0788/1434/7404/files/ANHDAH-Cube-Storage-Organizer-Bookcase-Decorative-11-inch-Open-Back-Cubical-Shelf-Thickened-Border-Display-Bookshelf-Living-Room-Home-Office-Sturdy-R_a13afb8b-b9c8-4f3d-8440-8fe6b5653.jpg?v=1794127790
     Price: $99.99 USD
 - [72 Inch Arched Bookcase - Open Storage | Ledgora](https://ledgora.shop/products/72-inch-arched-bookcase-with-drawer-wood): Shop the Ledgora 72 Inch Arched Bookcase with Drawer Wood, a arched bookcase for the living room. Free shipping on every US order.
-  Updated: 2026-11-08T20:49:55Z
+  Updated: 2026-12-17T05:57:21Z
   Vendor: Ledgora
   Product Type: Arched Bookcases
   Availability: Available
@@ -1494,7 +1494,7 @@
     Availability: Available
     Price: $124.99 USD
 - [70.9 Inch 5 Tier Arched Bookcase - Open Storage | Ledgora](https://ledgora.shop/products/70-9-inch-arched-bookshelf-5-tier-farmhouse-wood): Shop the Ledgora 70.9 Inch Arched Bookshelf 5 Tier Farmhouse Wood, a arched bookcase for the living room. Free shipping on every US order.
-  Updated: 2026-11-08T20:49:57Z
+  Updated: 2026-12-17T05:57:21Z
   Vendor: Ledgora
   Product Type: Arched Bookcases
   Availability: Available
@@ -1516,7 +1516,7 @@
     Image: https://cdn.shopify.com/s/files/1/0788/1434/7404/files/Arched-Bookshelf-70-9-Tall-Arch-Bookcase-Storage-5-Tier-Farmhouse-Book-Shelf-Modern-Arched-Cabinet-Wooden-Bookshelf-Open-Display-Shelves-Living-Room_6663b79e-a1ef-458a-a70f-9cea08c451.jpg?v=1794127792
     Price: $129.99 USD
 - [71.4 Inch Arched Bookcase - Open Storage | Ledgora](https://ledgora.shop/products/71-4-inch-arched-bookcase-with-doors-15-83-in-deep-wood): Shop the Ledgora 71.4 Inch Arched Bookcase with Doors 15.83 in Deep Wood, a arched bookcase for the living room. Free shipping on every US order.
-  Updated: 2026-11-08T20:49:58Z
+  Updated: 2026-12-17T05:57:21Z
   Vendor: Ledgora
   Product Type: Arched Bookcases
   Availability: Available
@@ -1537,7 +1537,7 @@
     Availability: Available
     Price: $169.99 USD
 - [62 Inch 5 Tier Wood Bookcase - Open Storage | Ledgora](https://ledgora.shop/products/5-tier-bookcase-62-in-adjustable-shelves-wood): Shop the Ledgora 5 Tier Bookcase 62 in Adjustable Shelves Wood, a wood bookcase for the living room. Free shipping on every US order.
-  Updated: 2026-11-08T20:50:00Z
+  Updated: 2026-12-17T05:57:21Z
   Vendor: Ledgora
   Product Type: Bookcases
   Availability: Available
@@ -1579,7 +1579,7 @@
     Availability: Available
     Price: $54.99 USD
 - [43 Inch 2 Tier Entryway Console - Open Storage | Ledgora](https://ledgora.shop/products/43-inch-curved-entryway-console-table-2-tier-wood): Shop the Ledgora 43 Inch Curved Entryway Console Table 2 Tier Wood, a entryway console table for the entryway. Free shipping on every US order.
-  Updated: 2026-11-08T20:50:01Z
+  Updated: 2026-12-17T05:57:22Z
   Vendor: Ledgora
   Product Type: Console Tables
   Availability: Available
@@ -1593,7 +1593,7 @@
     Image: https://cdn.shopify.com/s/files/1/0788/1434/7404/files/Aufeile-43-Entryway-Table-Curved-Console-Table-Entryway-2-Tier-Wood-Sofa-Table-Behind-Couch-Narrow-Entry-Table-Hallway-Foyer-Entrance-Walnut_e5d648ee-22a2-4134-9c71-02fcd2dec230.efcb9.jpg?v=1794127797
     Price: $109.99 USD
 - [24 Inch Floating Shelves 8 in Deep Invisible | Ledgora](https://ledgora.shop/products/24-inch-floating-shelves-8-in-deep-invisible-brackets): Shop the Ledgora 24 Inch Floating Shelves 8 in Deep Invisible Brackets, a floating shelf for the living room. Free shipping on every US order.
-  Updated: 2026-11-08T20:50:03Z
+  Updated: 2026-12-17T05:57:22Z
   Vendor: Ledgora
   Product Type: Floating Shelves
   Availability: Available
@@ -1727,7 +1727,7 @@
     Image: https://cdn.shopify.com/s/files/1/0788/1434/7404/files/Ballucci-60-Floating-Shelves-2-Pack-Wood-Wall-Shelf-Set-with-Invisible-Brackets-8-Deep-White_04359be8-b4b1-438b-9815-444baa9a6d8a.5dca6021d302b9005931a5e6a735f5d6.jpg?v=1794127799
     Price: $59.99 USD
 - [36 Inch Floating Shelves 6 in Deep Invisible | Ledgora](https://ledgora.shop/products/36-inch-floating-shelves-6-in-deep-invisible-brackets): Shop the Ledgora 36 Inch Floating Shelves 6 in Deep Invisible Brackets, a floating shelf for the living room. Free shipping on every US order.
-  Updated: 2026-11-08T20:50:05Z
+  Updated: 2026-12-17T05:57:22Z
   Vendor: Ledgora
   Product Type: Floating Shelves
   Availability: Available
@@ -1833,7 +1833,7 @@
     Image: https://cdn.shopify.com/s/files/1/0788/1434/7404/files/Ballucci-36-Floating-Shelves-2-Pack-Wood-Wall-Shelf-Set-with-Invisible-Brackets-6-Deep-White_8de1fda5-3033-4aac-91aa-bb0384b004ba.db62a2e1c82daad494681235e539f54f.jpg?v=1794127801
     Price: $46.99 USD
 - [2 Tier Boho Plant Wall Shelf Wood Set of 2 | Ledgora](https://ledgora.shop/products/2-tier-boho-plant-wall-shelf-wood-set-of-2): Shop the Ledgora 2 Tier Boho Plant Wall Shelf Wood Set of 2, a floating shelf for the living room. Free shipping on every US order.
-  Updated: 2026-11-08T20:50:06Z
+  Updated: 2026-12-17T05:57:23Z
   Vendor: Ledgora
   Product Type: Floating Shelves
   Availability: Available
@@ -1848,7 +1848,7 @@
     Availability: Available
     Price: $44.99 USD
 - [9 Shelf Tree Bookshelf - Open Storage | Ledgora](https://ledgora.shop/products/9-shelf-tree-bookcase-55-5-in-wood): Shop the Ledgora 9 Shelf Tree Bookcase 55.5 in Wood, a tree bookshelf for the living room. Free shipping on every US order.
-  Updated: 2026-11-08T20:50:07Z
+  Updated: 2026-12-17T05:57:23Z
   Vendor: Ledgora
   Product Type: Tree Bookshelves
   Availability: Available
@@ -1862,14 +1862,14 @@
     Image: https://cdn.shopify.com/s/files/1/0788/1434/7404/files/Basicwise-55-5-x-19-75-x-9-25-in-Wooden-9-Shelf-Tree-Magazine-CD-Storage-Bookcase-Brown_a8e931b3-3a56-4eee-a40a-ad7d50fffa59.421ab55c5280cad0d7f01387873ecc87.jpg?v=1794127804
     Price: $74.99 USD
 - [63 Inch Parametric Wavy Floating Shelf Wood | Ledgora](https://ledgora.shop/products/63-inch-parametric-wavy-floating-shelf-wood): Shop the Ledgora 63 Inch Parametric Wavy Floating Shelf Wood, a floating shelf for the living room. Free shipping on every US order.
-  Updated: 2026-11-08T20:50:09Z
+  Updated: 2026-12-17T05:57:23Z
   Vendor: Ledgora
   Product Type: Floating Shelves
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0788/1434/7404/files/ba7a6b5c-ed97-4e9e-b4fc-15f8e994054c.dda4de8b59c7d8affde7abaa0486b41c.jpg?v=1794127805
   Price: $307.99 USD
 - [Fluted 3 Shelf Bookcase with Storage Cabinet | Ledgora](https://ledgora.shop/products/fluted-3-shelf-bookcase-with-storage-cabinet): Shop the Ledgora fluted 3 Shelf Bookcase with Storage Cabinet, a wood bookcase for the living room. Free shipping on every US order.
-  Updated: 2026-11-08T20:50:10Z
+  Updated: 2026-12-17T05:57:24Z
   Vendor: Ledgora
   Product Type: Bookcases
   Availability: Available
@@ -1883,14 +1883,14 @@
     Image: https://cdn.shopify.com/s/files/1/0788/1434/7404/files/Beautiful-Fluted-3-Shelf-Bookcase-with-Storage-Cabinet-by-Drew-Barrymore-Light-Honey-Wood-Finish_8237af72-e755-4e27-bb94-3511e0856152.a3ce7426bbec88955ef0d98c9760aba2.jpg?v=1794127806
     Price: $198.99 USD
 - [Wall Mounted Cubby Shelf 30.5 x 18.25 in Black | Ledgora](https://ledgora.shop/products/wall-mounted-cubby-shelf-30-5-x-18-25-in-black-wood): Shop the Ledgora wall Mounted Cubby Shelf 30.5 x 18.25 in Black Wood, a floating shelf for the living room. Free shipping on every US order.
-  Updated: 2026-11-09T09:03:32Z
+  Updated: 2026-12-17T05:57:24Z
   Vendor: Ledgora
   Product Type: Floating Shelves
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0788/1434/7404/files/Beautiful-Wooden-Wall-Mounted-Cubby-Shelf-30-5-X-18-25_d206d530-9175-4c8f-b3ce-892b410e1922.0a454a37106926361cbd9a3d1bf4f745.jpg?v=1794127807
   Price: $74.99 USD
 - [2 Tier Floating Shelves with LED Light and 6 | Ledgora](https://ledgora.shop/products/2-tier-floating-shelves-with-led-light-and-6-hooks): Shop the Ledgora 2 Tier Floating Shelves with LED Light and 6 Hooks, a floating shelf for the living room. Free shipping on every US order.
-  Updated: 2026-11-08T20:50:12Z
+  Updated: 2026-12-17T05:57:24Z
   Vendor: Ledgora
   Product Type: Floating Shelves
   Availability: Available
@@ -1904,7 +1904,7 @@
     Image: https://cdn.shopify.com/s/files/1/0788/1434/7404/files/Bestier-2-Tier-Floating-Shelves-for-Wall-with-LED-Light-15-x-23-Wall-Mounted-Wood-Shelves-with-6-S-Hooks-White-Marble_38cc78a5-841c-41ea-a52f-4dc9d1de7f55.99b09a03502d1ee0c63f66e99d89.jpg?v=1794127809
     Price: $30.99 USD
 - [Floating Shelf with LED Lights Wood Wall Mount | Ledgora](https://ledgora.shop/products/floating-shelf-with-led-lights-wood-wall-mount): Shop the Ledgora floating Shelf with LED Lights Wood Wall Mount, a floating shelf for the living room. Free shipping on every US order.
-  Updated: 2026-11-08T20:50:13Z
+  Updated: 2026-12-17T05:57:24Z
   Vendor: Ledgora
   Product Type: Floating Shelves
   Availability: Available
@@ -1919,7 +1919,7 @@
     Availability: Available
     Price: $74.99 USD
 - [71 Inch 5 Shelf Wood Bookcase - Open Storage | Ledgora](https://ledgora.shop/products/71-inch-5-shelf-bookcase-classic-wood-finish): Shop the Ledgora 71 Inch 5 Shelf Bookcase Classic Wood Finish, a wood bookcase for the living room. Free shipping on every US order.
-  Updated: 2026-11-08T20:50:14Z
+  Updated: 2026-12-17T05:57:25Z
   Vendor: Ledgora
   Product Type: Bookcases
   Availability: Available
@@ -1936,28 +1936,28 @@
     Availability: Not Available
     Price: $97.99 USD
 - [5 Shelf Wood Bookcase - Open Storage | Ledgora](https://ledgora.shop/products/5-shelf-bookcase-rustic-gray-wood-finish): Shop the Ledgora 5 Shelf Bookcase Rustic Gray Wood Finish, a wood bookcase for the living room. Free shipping on every US order.
-  Updated: 2026-11-08T20:50:16Z
+  Updated: 2026-12-17T05:57:25Z
   Vendor: Ledgora
   Product Type: Bookcases
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0788/1434/7404/files/dd6b2dfa-ffcd-4750-84d1-24984c2e8360_1.7bbe29e04dbda44ec2fb209b78d9a30e.jpg?v=1794127812
   Price: $94.99 USD
 - [5 Shelf Bookcase With Doors - Open Storage | Ledgora](https://ledgora.shop/products/5-shelf-bookcase-with-doors-chalked-chestnut-finish): Shop the Ledgora 5 Shelf Bookcase with Doors Chalked Chestnut Finish, a bookcase with doors for the living room. Free shipping on every US order.
-  Updated: 2026-11-08T20:50:18Z
+  Updated: 2026-12-17T05:57:25Z
   Vendor: Ledgora
   Product Type: Bookcases with Doors
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0788/1434/7404/files/134a9dcd-b05b-41e3-bba1-374132744471.567424216c218deef78b52bf0cfefd20.jpg?v=1794127814
   Price: $157.99 USD
 - [5 Shelf Bookcase with Doors Light Honey Finish | Ledgora](https://ledgora.shop/products/5-shelf-bookcase-with-doors-light-honey-finish): Shop the Ledgora 5 Shelf Bookcase with Doors Light Honey Finish, a bookcase with doors for the living room. Free shipping on every US order.
-  Updated: 2026-11-08T20:50:20Z
+  Updated: 2026-12-17T05:57:25Z
   Vendor: Ledgora
   Product Type: Bookcases with Doors
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0788/1434/7404/files/615ce500-a60a-402c-98aa-734a29664871.2ad2f1120116b98aef615121e5395962.jpg?v=1794127816
   Price: $138.99 USD
 - [5 Shelf Bookcase Light Honey Wood Composite | Ledgora](https://ledgora.shop/products/5-shelf-bookcase-light-honey-wood-composite): Shop the Ledgora 5 Shelf Bookcase Light Honey Wood Composite, a wood bookcase for the living room. Free shipping on every US order.
-  Updated: 2026-11-08T20:50:25Z
+  Updated: 2026-12-17T05:57:26Z
   Vendor: Ledgora
   Product Type: Bookcases
   Availability: Available
@@ -1979,7 +1979,7 @@
     Image: https://cdn.shopify.com/s/files/1/0788/1434/7404/files/Better-Homes-Gardens-Springwood-5-Shelf-Bookcase-with-Solid-Wood-Frame-Light-Honey-Finish_21ad801b-8d77-48aa-9150-e40f5b5831c4.4f2915d84d87fb4ca2387ba605fa29c5.jpg?v=1794127821
     Price: $164.99 USD
 - [4 Tier Over The Toilet Storage - Open Storage | Ledgora](https://ledgora.shop/products/4-tier-over-the-toilet-storage-shelf-wood): Shop the Ledgora 4 Tier Over the Toilet Storage Shelf Wood, a over the toilet storage shelf for the bathroom. Free shipping on every US order.
-  Updated: 2026-11-08T20:50:27Z
+  Updated: 2026-12-17T05:57:26Z
   Vendor: Ledgora
   Product Type: Over the Toilet Shelves
   Availability: Available
@@ -2009,7 +2009,7 @@
     Image: https://cdn.shopify.com/s/files/1/0788/1434/7404/files/Biemlerfn-Over-The-Toilet-Storage-Shelf-4-Tier-Wooden-Bathroom-Organizer-Adjustable-Saver-Space-Rack-with-Toilet-Paper-Holder-Brown_1eb4cb6b-1ddd-47e0-ae30-520cfd455082.8242523504bf15.jpg?v=1794127823
     Price: $44.99 USD
 - [53 Inch 5 Shelf Industrial - Open Storage | Ledgora](https://ledgora.shop/products/53-inch-industrial-bookcase-5-shelf-anti-tip-design): Shop the Ledgora 53 Inch Industrial Bookcase 5 Shelf Anti Tip Design, a industrial bookshelf for the living room. Free shipping on every US order.
-  Updated: 2026-11-08T20:50:27Z
+  Updated: 2026-12-17T05:57:26Z
   Vendor: Ledgora
   Product Type: Industrial Bookshelves
   Availability: Available
@@ -2031,7 +2031,7 @@
     Image: https://cdn.shopify.com/s/files/1/0788/1434/7404/files/Blazezo-Industrial-6-Shelf-Bookcase-63-Tall-Industrial-Bookshelf-Home-Office-Storage-Modern-Wood-Bookcase-Anti-Tip-Design-Living-Room-Bedroom-Garage_acd42fef-79a0-4790-a468-e773e505df.jpg?v=1794127824
     Price: $36.99 USD
 - [4 Tier Rotating Bookshelf 360 Degree Carousel | Ledgora](https://ledgora.shop/products/4-tier-rotating-bookshelf-360-degree-carousel-wood): Shop the Ledgora 4 Tier Rotating Bookshelf 360 Degree Carousel Wood, a rotating bookshelf for the living room. Free shipping on every US order.
-  Updated: 2026-11-08T20:50:29Z
+  Updated: 2026-12-17T05:57:27Z
   Vendor: Ledgora
   Product Type: Rotating Bookshelves
   Availability: Available
@@ -2055,35 +2055,35 @@
     Availability: Available
     Price: $119.99 USD
 - [71 Inch Arched Bookcase 5 Shelf Brown Wood | Ledgora](https://ledgora.shop/products/71-inch-arched-bookcase-5-shelf-brown-wood): Shop the Ledgora 71 Inch Arched Bookcase 5 Shelf Brown Wood, a arched bookcase for the living room. Free shipping on every US order.
-  Updated: 2026-11-08T20:50:30Z
+  Updated: 2026-12-17T05:57:27Z
   Vendor: Ledgora
   Product Type: Arched Bookcases
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0788/1434/7404/files/6a9ac934-b349-4893-90f5-90202d5fc70a.b42174d4d11d8dc0463e40480ee25104.jpg?v=1794127827
   Price: $157.99 USD
 - [63 Inch 5 Tier Bookcase With Doors - Open Storage | Ledgora](https://ledgora.shop/products/63-inch-white-bookcase-with-doors-5-tier-wood): Shop the Ledgora 63 Inch White Bookcase with Doors 5 Tier Wood, a bookcase with doors for the living room. Free shipping on every US order.
-  Updated: 2026-11-08T20:50:32Z
+  Updated: 2026-12-17T05:57:27Z
   Vendor: Ledgora
   Product Type: Bookcases with Doors
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0788/1434/7404/files/6ffc99e7-75b9-4079-bb2c-e83851f23be1.4671b896498c9c23c96f6b5ff6374fa8.jpg?v=1794127828
   Price: $133.99 USD
 - [65 Inch 5 Tier Corner Bookshelf - Open Storage | Ledgora](https://ledgora.shop/products/65-inch-reversible-corner-bookshelf-5-tier-with-4-hooks): Shop the Ledgora 65 Inch Reversible Corner Bookshelf 5 Tier with 4 Hooks, a corner bookshelf for the living room. Free shipping on every US order.
-  Updated: 2026-11-08T20:50:32Z
+  Updated: 2026-12-17T05:57:27Z
   Vendor: Ledgora
   Product Type: Corner Bookshelves
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0788/1434/7404/files/1aa7b6d2-4323-4479-b9c6-ae762804c85d.36181f419677896aa72299f949e79a56.jpg?v=1794127829
   Price: $118.99 USD
 - [63 Inch Wood Bookcase - Open Storage | Ledgora](https://ledgora.shop/products/63-inch-brown-6-shelf-open-bookcase-wood): Shop the Ledgora 63 Inch Brown 6 Shelf Open Bookcase Wood, a wood bookcase for the living room. Free shipping on every US order.
-  Updated: 2026-11-08T20:50:34Z
+  Updated: 2026-12-17T05:57:28Z
   Vendor: Ledgora
   Product Type: Bookcases
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0788/1434/7404/files/79a40165-9ab7-441f-85a6-651a8cc253b2.9066bef33a8d8ba529bc52551404d891.jpg?v=1794127831
   Price: $68.99 USD
 - [43 Inch 3 Tier Wood Bookcase - Open Storage | Ledgora](https://ledgora.shop/products/43-inch-farmhouse-bookshelf-3-tier-solid-wood): Shop the Ledgora 43 Inch Farmhouse Bookshelf 3 Tier Solid Wood, a wood bookcase for the living room. Free shipping on every US order.
-  Updated: 2026-11-08T20:50:36Z
+  Updated: 2026-12-17T05:57:28Z
   Vendor: Ledgora
   Product Type: Bookcases
   Availability: Available
@@ -2137,7 +2137,7 @@
     Availability: Not Available
     Price: $289.99 USD
 - [4 Shelf Kids Bookshelf - Easy Reach Storage | Ledgora](https://ledgora.shop/products/kids-open-bookshelf-4-shelves-triangular-top-wood): Shop the Ledgora kids Open Bookshelf 4 Shelves Triangular Top Wood, a kids bookshelf for the kids room. Free shipping on every US order.
-  Updated: 2026-11-08T20:50:38Z
+  Updated: 2026-12-17T05:57:28Z
   Vendor: Ledgora
   Product Type: Kids Bookshelves
   Availability: Available
@@ -2151,7 +2151,7 @@
     Image: https://cdn.shopify.com/s/files/1/0788/1434/7404/files/Buzz-Bloom-Kids-Open-Style-Wooden-Bookshelf-with-4-Shelves-and-Covered-Triangular-Top-White_dfe17595-56aa-461e-bebc-c49efd511078.8c7f5e8871ecb5a0b31cec03c62ad8aa.jpg?v=1794127834
     Price: $139.99 USD
 - [36 Inch 3 Shelf Wood Bookcase - Open Storage | Ledgora](https://ledgora.shop/products/36-inch-shaker-3-shelf-bookcase-closed-back-wood): Shop the Ledgora 36 Inch Shaker 3 Shelf Bookcase Closed Back Wood, a wood bookcase for the living room. Free shipping on every US order.
-  Updated: 2026-11-08T20:50:41Z
+  Updated: 2026-12-17T05:57:28Z
   Vendor: Ledgora
   Product Type: Bookcases
   Availability: Available
@@ -2199,7 +2199,7 @@
     Availability: Available
     Price: $341.99 USD
 - [70 Inch 5 Tier Corner Bookshelf - Open Storage | Ledgora](https://ledgora.shop/products/70-inch-corner-bookcase-5-tier-wood): Shop the Ledgora 70 Inch Corner Bookcase 5 Tier Wood, a corner bookshelf for the living room. Free shipping on every US order.
-  Updated: 2026-11-08T20:50:41Z
+  Updated: 2026-12-17T05:57:29Z
   Vendor: Ledgora
   Product Type: Corner Bookshelves
   Availability: Available
@@ -2232,7 +2232,7 @@
     Availability: Available
     Price: $97.99 USD
 - [4 Tier Industrial Bookshelf - Open Storage | Ledgora](https://ledgora.shop/products/4-tier-industrial-bookshelf-24-in-wide-metal-and-wood): Shop the Ledgora 4 Tier Industrial Bookshelf 24 in Wide Metal and Wood, a industrial bookshelf for the living room. Free shipping on every US order.
-  Updated: 2026-11-08T20:50:43Z
+  Updated: 2026-12-17T05:57:29Z
   Vendor: Ledgora
   Product Type: Industrial Bookshelves
   Availability: Available
@@ -2253,7 +2253,7 @@
     Availability: Available
     Price: $64.99 USD
 - [71 Inch 5 Tier Industrial - Open Storage | Ledgora](https://ledgora.shop/products/71-inch-vintage-industrial-bookshelf-metal-and-wood): Shop the Ledgora 71 Inch Vintage Industrial Bookshelf Metal and Wood, a industrial bookshelf for the living room. Free shipping on every US order.
-  Updated: 2026-11-08T20:50:44Z
+  Updated: 2026-12-17T05:57:29Z
   Vendor: Ledgora
   Product Type: Industrial Bookshelves
   Availability: Available
@@ -2275,7 +2275,7 @@
     Image: https://cdn.shopify.com/s/files/1/0788/1434/7404/files/CAPHAUS-5-Tier-Book-Shelf-71-H-Vintage-Industrial-Bookcase-Open-Display-Shelving-Wooden-Metal-Shelving-Unit-Bookshelves-Bookcases-Stand-Shelf-Bedroom_55765b38-195b-4fdb-a523-2db81b56b.jpg?v=1794127840
     Price: $156.99 USD
 - [5 Tier Freestanding Bookshelf Metal and Wood | Ledgora](https://ledgora.shop/products/5-tier-freestanding-bookshelf-metal-and-wood): Shop the Ledgora 5 Tier Freestanding Bookshelf Metal and Wood, a wood bookcase for the living room. Free shipping on every US order.
-  Updated: 2026-11-08T20:50:45Z
+  Updated: 2026-12-17T05:57:30Z
   Vendor: Ledgora
   Product Type: Bookcases
   Availability: Available
@@ -2296,7 +2296,7 @@
     Availability: Available
     Price: $59.99 USD
 - [6 Tier Tree Bookshelf - Open Storage | Ledgora](https://ledgora.shop/products/6-tier-tree-bookshelf-with-led-lights-steel-and-wood): Shop the Ledgora 6 Tier Tree Bookshelf with LED Lights Steel and Wood, a tree bookshelf for the living room. Free shipping on every US order.
-  Updated: 2026-11-08T20:50:47Z
+  Updated: 2026-12-17T05:57:30Z
   Vendor: Ledgora
   Product Type: Tree Bookshelves
   Availability: Available
@@ -2311,7 +2311,7 @@
     Availability: Available
     Price: $39.99 USD
 - [6 Tier Narrow Tree Bookshelf with Storage Cabinet | Ledgora](https://ledgora.shop/products/6-tier-narrow-tree-bookshelf-with-storage-cabinet): Shop the Ledgora 6 Tier Narrow Tree Bookshelf with Storage Cabinet, a tree bookshelf for the living room. Free shipping on every US order.
-  Updated: 2026-11-08T20:50:47Z
+  Updated: 2026-12-17T05:57:30Z
   Vendor: Ledgora
   Product Type: Tree Bookshelves
   Availability: Available
@@ -2326,7 +2326,7 @@
     Availability: Available
     Price: $39.99 USD
 - [8 Tier Tree Bookshelf - Open Storage | Ledgora](https://ledgora.shop/products/8-tier-tree-bookshelf-with-led-lights-steel-and-wood): Shop the Ledgora 8 Tier Tree Bookshelf with LED Lights Steel and Wood, a tree bookshelf for the living room. Free shipping on every US order.
-  Updated: 2026-11-08T20:50:49Z
+  Updated: 2026-12-17T05:57:31Z
   Vendor: Ledgora
   Product Type: Tree Bookshelves
   Availability: Available
@@ -2341,14 +2341,14 @@
     Availability: Available
     Price: $41.99 USD
 - [6 Tier Industrial Bookcase Set of 2 Metal | Ledgora](https://ledgora.shop/products/6-tier-industrial-bookcase-set-of-2-metal-and-wood): Shop the Ledgora 6 Tier Industrial Bookcase Set of 2 Metal and Wood, a industrial bookshelf for the living room. Free shipping on every US order.
-  Updated: 2026-11-08T20:50:50Z
+  Updated: 2026-12-17T05:57:31Z
   Vendor: Ledgora
   Product Type: Industrial Bookshelves
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0788/1434/7404/files/3f74ff6c-f0ce-4be1-9b1a-2560e8d251a2.6eb247425539cf590c947190d78d5ec3.jpg?v=1794127847
   Price: $79.99 USD
 - [Triple Wide Industrial Bookshelf 15 Open Shelves | Ledgora](https://ledgora.shop/products/triple-wide-industrial-bookshelf-15-open-shelves): Shop the Ledgora triple Wide Industrial Bookshelf 15 Open Shelves, a industrial bookshelf for the living room. Free shipping on every US order.
-  Updated: 2026-11-08T20:50:53Z
+  Updated: 2026-12-17T05:57:31Z
   Vendor: Ledgora
   Product Type: Industrial Bookshelves
   Availability: Available
@@ -2360,7 +2360,7 @@
     Availability: Available
     Price: $84.99 USD
 - [4 Shelf Corner Bookshelf - Open Storage | Ledgora](https://ledgora.shop/products/4-shelf-folding-corner-bookcase-wood): Shop the Ledgora 4 Shelf Folding Corner Bookcase Wood, a corner bookshelf for the living room. Free shipping on every US order.
-  Updated: 2026-11-08T20:50:55Z
+  Updated: 2026-12-17T05:57:31Z
   Vendor: Ledgora
   Product Type: Corner Bookshelves
   Availability: Available
@@ -2390,14 +2390,14 @@
     Image: https://cdn.shopify.com/s/files/1/0788/1434/7404/files/Casual-Home-3-Shelf-14-Inch-Folding-Office-Room-Wood-Furniture-Bookcase-White_b65718b9-ff54-4103-a294-d7a1dba24a0a_1.cf9400fc384fdb1f29ae4f505155943a.jpg?v=1794127850
     Price: $65.99 USD
 - [3 Shelf Folding Bookcase 14 in Honey Oak Wood | Ledgora](https://ledgora.shop/products/3-shelf-folding-bookcase-14-in-honey-oak-wood): Shop the Ledgora 3 Shelf Folding Bookcase 14 in Honey Oak Wood, a wood bookcase for the living room. Free shipping on every US order.
-  Updated: 2026-11-08T20:50:55Z
+  Updated: 2026-12-17T05:57:32Z
   Vendor: Ledgora
   Product Type: Bookcases
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0788/1434/7404/files/77f8b4ab-b92f-4805-8110-0992960eae3f_1.992e9bc5ae42f817084f55e9f54fdf75.jpg?v=1794127852
   Price: $63.99 USD
 - [3 Tier Farmhouse Bookcase 40 in Low Wood | Ledgora](https://ledgora.shop/products/3-tier-farmhouse-bookcase-40-in-low-wood): Shop the Ledgora 3 Tier Farmhouse Bookcase 40 in Low Wood, a wood bookcase for the living room. Free shipping on every US order.
-  Updated: 2026-11-08T20:50:57Z
+  Updated: 2026-12-17T05:57:32Z
   Vendor: Ledgora
   Product Type: Bookcases
   Availability: Available
@@ -2423,7 +2423,7 @@
     Image: https://cdn.shopify.com/s/files/1/0788/1434/7404/files/ChaoLink-3-Tier-Bookcase-Farmhouse-Book-Shelf-Storage-Open-Display-Bookshelves-40in-Low-Book-Case-Wooden-3-Shelf-Bookcase-Home-Decor-Furnituregrey_fcfccae1-6b93-493f-a825-be42f56fd6b5.jpg?v=1794127853
     Price: $111.99 USD
 - [Wood Bookcase - Open Storage | Ledgora](https://ledgora.shop/products/compact-tall-farmhouse-bookshelf-rustic-wood): Shop the Ledgora compact Tall Farmhouse Bookshelf Rustic Wood, a wood bookcase for the living room. Free shipping on every US order.
-  Updated: 2026-11-08T20:50:59Z
+  Updated: 2026-12-17T05:57:32Z
   Vendor: Ledgora
   Product Type: Bookcases
   Availability: Available
@@ -2468,7 +2468,7 @@
     Availability: Not Available
     Price: $121.99 USD
 - [84 Inch 18 Shelf Wood Bookcase - Open Storage | Ledgora](https://ledgora.shop/products/18-shelf-triple-wide-bookcase-84-in-solid-wood): Shop the Ledgora 18 Shelf Triple Wide Bookcase 84 in Solid Wood, a wood bookcase for the living room. Free shipping on every US order.
-  Updated: 2026-11-09T09:03:33Z
+  Updated: 2026-12-17T05:57:33Z
   Vendor: Ledgora
   Product Type: Bookcases
   Availability: Available
@@ -2486,7 +2486,7 @@
     Image: https://cdn.shopify.com/s/files/1/0788/1434/7404/files/Traditional-84-Tall-18-Shelf-Triple-Wide-Wood-Bookcase-in-Dry-Oak_c8e05033-56ea-4b70-adc6-59dce9bd44a6_3.ebb6b7e26ad7994e700d31b3d7f1221e.jpg?v=1794127856
     Price: $715.99 USD
 - [72 Inch 5 Shelf Wood Bookcase - Open Storage | Ledgora](https://ledgora.shop/products/5-shelf-bookcase-72-in-solid-wood): Shop the Ledgora 5 Shelf Bookcase 72 in Solid Wood, a wood bookcase for the living room. Free shipping on every US order.
-  Updated: 2026-11-09T09:03:34Z
+  Updated: 2026-12-17T05:57:33Z
   Vendor: Ledgora
   Product Type: Bookcases
   Availability: Available
@@ -2504,7 +2504,7 @@
     Image: https://cdn.shopify.com/s/files/1/0788/1434/7404/files/Traditional-72-Tall-5-Shelf-Wood-Bookcase-in-Dry-Oak_50dd9615-c9d5-4c60-958a-fb65d3aa697a.492dd5ce20d8018f12ba51acb2ec1f0d.jpg?v=1794127857
     Price: $234.99 USD
 - [32 Inch 3 Shelf Wood Bookcase - Open Storage | Ledgora](https://ledgora.shop/products/32-inch-3-shelf-open-bookcase-metal-and-wood): Shop the Ledgora 32 Inch 3 Shelf Open Bookcase Metal and Wood, a wood bookcase for the living room. Free shipping on every US order.
-  Updated: 2026-11-08T20:51:03Z
+  Updated: 2026-12-17T05:57:33Z
   Vendor: Ledgora
   Product Type: Bookcases
   Availability: Available
@@ -2534,7 +2534,7 @@
     Availability: Available
     Price: $56.99 USD
 - [53 Inch 5 Shelf Wood Bookcase - Open Storage | Ledgora](https://ledgora.shop/products/53-inch-5-shelf-open-bookcase-metal-and-wood): Shop the Ledgora 53 Inch 5 Shelf Open Bookcase Metal and Wood, a wood bookcase for the living room. Free shipping on every US order.
-  Updated: 2026-11-08T20:51:04Z
+  Updated: 2026-12-17T05:57:34Z
   Vendor: Ledgora
   Product Type: Bookcases
   Availability: Available
@@ -2552,7 +2552,7 @@
     Availability: Available
     Price: $51.99 USD
 - [5 Tier Narrow Bookshelf with Drawer Metal | Ledgora](https://ledgora.shop/products/5-tier-narrow-bookshelf-with-drawer-metal-and-wood): Shop the Ledgora 5 Tier Narrow Bookshelf with Drawer Metal and Wood, a wood bookcase for the living room. Free shipping on every US order.
-  Updated: 2026-11-08T20:51:05Z
+  Updated: 2026-12-17T05:57:34Z
   Vendor: Ledgora
   Product Type: Bookcases
   Availability: Available
@@ -2570,7 +2570,7 @@
     Availability: Available
     Price: $42.99 USD
 - [5 Tier Industrial Corner Shelf Metal Frame Black | Ledgora](https://ledgora.shop/products/5-tier-industrial-corner-shelf-metal-frame-black): Shop the Ledgora 5 Tier Industrial Corner Shelf Metal Frame Black, a corner bookshelf for the living room. Free shipping on every US order.
-  Updated: 2026-11-08T20:51:07Z
+  Updated: 2026-12-17T05:57:34Z
   Vendor: Ledgora
   Product Type: Corner Bookshelves
   Availability: Available
@@ -2594,7 +2594,7 @@
     Availability: Not Available
     Price: $119.99 USD
 - [72.8 Inch 5 Tier Corner Bookshelf - Open Storage | Ledgora](https://ledgora.shop/products/72-8-inch-l-shaped-corner-bookshelf-5-tier-farmhouse): Shop the Ledgora 72.8 Inch L Shaped Corner Bookshelf 5 Tier Farmhouse, a corner bookshelf for the living room. Free shipping on every US order.
-  Updated: 2026-11-08T20:51:07Z
+  Updated: 2026-12-17T05:57:34Z
   Vendor: Ledgora
   Product Type: Corner Bookshelves
   Availability: Available
@@ -2609,7 +2609,7 @@
     Availability: Not Available
     Price: $150.99 USD
 - [Corner Bookshelf - Open Storage | Ledgora](https://ledgora.shop/products/corner-cabinet-6-cubby-with-usb-ports-and-outlets): Shop the Ledgora corner Cabinet 6 Cubby with USB Ports and Outlets, a corner bookshelf for the living room. Free shipping on every US order.
-  Updated: 2026-11-08T20:51:09Z
+  Updated: 2026-12-17T05:57:35Z
   Vendor: Ledgora
   Product Type: Corner Bookshelves
   Availability: Available
@@ -2635,14 +2635,14 @@
     Image: https://cdn.shopify.com/s/files/1/0788/1434/7404/files/Vabches-Corner-Storage-Cabinet-Farmhouse-Buffet-Sideboard-Power-Outlet-USB-Charging-Station-6-Cubby-Bookshelf-Study-Playroom-Living-Room_99159e6c-2afa-450e-a787-00631c7ed0ed.f817ad8cd.jpg?v=1794127866
     Price: $149.99 USD
 - [69.8 Inch 5 Tier Corner Bookshelf - Open Storage | Ledgora](https://ledgora.shop/products/69-8-inch-wavy-corner-bookshelf-5-tier-wood): Shop the Ledgora 69.8 Inch Wavy Corner Bookshelf 5 Tier Wood, a corner bookshelf for the living room. Free shipping on every US order.
-  Updated: 2026-11-08T20:51:11Z
+  Updated: 2026-12-17T05:57:35Z
   Vendor: Ledgora
   Product Type: Corner Bookshelves
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0788/1434/7404/files/2fa8be89-47d6-4d8a-b62f-7d854bedc61a.e0a4ddbadb1d5376d15aa3def1dbf780.jpg?v=1794127867
   Price: $95.99 USD
 - [4 Tier Wood Bookcase - Open Storage | Ledgora](https://ledgora.shop/products/4-tier-bookshelf-with-dual-anti-tip-kits-wood): Shop the Ledgora 4 Tier Bookshelf with Dual Anti Tip Kits Wood, a wood bookcase for the living room. Free shipping on every US order.
-  Updated: 2026-11-08T20:51:12Z
+  Updated: 2026-12-17T05:57:35Z
   Vendor: Ledgora
   Product Type: Bookcases
   Availability: Available
@@ -2660,14 +2660,14 @@
     Image: https://cdn.shopify.com/s/files/1/0788/1434/7404/files/Costway-1-PCS-4-Tier-Bookshelf-Wooden-Bookcase-with-Dual-Anti-Tipping-Kits-Open-Shelving-Unit-Natural_b98c75bf-e6ca-414c-9470-ccff985de35d.d27918b0fe4b7189c3f8c55176f68bbb.jpg?v=1794127868
     Price: $79.99 USD
 - [2 Tier Geometric Bookshelf - Open Storage | Ledgora](https://ledgora.shop/products/2-tier-s-shaped-display-shelf-black-wood): Shop the Ledgora 2 Tier S Shaped Display Shelf Black Wood, a geometric bookshelf for the living room. Free shipping on every US order.
-  Updated: 2026-11-08T20:51:14Z
+  Updated: 2026-12-17T05:57:35Z
   Vendor: Ledgora
   Product Type: Geometric Bookshelves
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0788/1434/7404/files/ae3a347f-1125-487b-acd1-bea9d8e6e3a1.5e90423bf68c4328f397e577cf4e3579.jpg?v=1794127870
   Price: $37.99 USD
 - [29 Inch 3 Shelf Standard Bookcase Wood | Ledgora](https://ledgora.shop/products/29-inch-3-shelf-standard-bookcase-wood): Shop the Ledgora 29 Inch 3 Shelf Standard Bookcase Wood, a wood bookcase for the living room. Free shipping on every US order.
-  Updated: 2026-11-08T20:51:15Z
+  Updated: 2026-12-17T05:57:36Z
   Vendor: Ledgora
   Product Type: Bookcases
   Availability: Available
@@ -2749,7 +2749,7 @@
     Image: https://cdn.shopify.com/s/files/1/0788/1434/7404/files/Costway-3-Shelves-Modern-Desk-Standard-Bookcase-Wood-White-29_f89d5784-82c8-4da5-8b3b-c11a3b9842c4.aaeca958d9c65661bad51b12ae56cb87.jpg?v=1794127871
     Price: $89.99 USD
 - [3 Tier Industrial Bookshelf - Open Storage | Ledgora](https://ledgora.shop/products/3-tier-industrial-small-bookcase-metal-and-wood): Shop the Ledgora 3 Tier Industrial Small Bookcase Metal and Wood, a industrial bookshelf for the living room. Free shipping on every US order.
-  Updated: 2026-11-08T20:51:17Z
+  Updated: 2026-12-17T05:57:36Z
   Vendor: Ledgora
   Product Type: Industrial Bookshelves
   Availability: Available
@@ -2761,7 +2761,7 @@
     Availability: Available
     Price: $129.99 USD
 - [42 Inch 4 Tier Wood Bookcase - Open Storage | Ledgora](https://ledgora.shop/products/42-inch-4-tier-bookcase-with-drawer-wood): Shop the Ledgora 42 Inch 4 Tier Bookcase with Drawer Wood, a wood bookcase for the living room. Free shipping on every US order.
-  Updated: 2026-11-08T20:51:18Z
+  Updated: 2026-12-17T05:57:36Z
   Vendor: Ledgora
   Product Type: Bookcases
   Availability: Available
@@ -2783,7 +2783,7 @@
     Image: https://cdn.shopify.com/s/files/1/0788/1434/7404/files/Costway-42-Tall-4-tier-Storage-Shelf-Wood-Bookcase-with-Drawer-Home-Organizer-Display-Rack-White_3729d5a5-53c5-4c68-83bb-5d2cf7d421ad.b4887fc0ee15e7f077403731d02cc56f.jpg?v=1794127874
     Price: $79.99 USD
 - [4 Tier Kids Bookshelf with Deep Shelves Wood | Ledgora](https://ledgora.shop/products/4-tier-kids-bookshelf-with-deep-shelves-wood): Shop the Ledgora 4 Tier Kids Bookshelf with Deep Shelves Wood, a kids bookshelf for the kids room. Free shipping on every US order.
-  Updated: 2026-11-08T20:51:19Z
+  Updated: 2026-12-17T05:57:37Z
   Vendor: Ledgora
   Product Type: Kids Bookshelves
   Availability: Available
@@ -2798,28 +2798,28 @@
     Availability: Available
     Price: $55.99 USD
 - [Industrial Bookshelf - Open Storage | Ledgora](https://ledgora.shop/products/industrial-bookshelf-with-fabric-drawer-brown-wood): Shop the Ledgora industrial Bookshelf with Fabric Drawer Brown Wood, a industrial bookshelf for the living room. Free shipping on every US order.
-  Updated: 2026-11-08T20:51:21Z
+  Updated: 2026-12-17T05:57:37Z
   Vendor: Ledgora
   Product Type: Industrial Bookshelves
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0788/1434/7404/files/45def0f8-69e2-462d-b188-e7d4eef528d3.e12e9d86a110135fd7a46745e0f43e4c.jpg?v=1794127878
   Price: $33.99 USD
 - [5 Tier Leaning Ladder Bookshelf Rustic Metal | Ledgora](https://ledgora.shop/products/5-tier-leaning-ladder-bookshelf-rustic-metal-and-wood): Shop the Ledgora 5 Tier Leaning Ladder Bookshelf Rustic Metal and Wood, a ladder shelf for the living room. Free shipping on every US order.
-  Updated: 2026-11-08T20:51:22Z
+  Updated: 2026-12-17T05:57:37Z
   Vendor: Ledgora
   Product Type: Ladder Shelves
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0788/1434/7404/files/8ce46a17-e656-4a0b-b07d-5424f36b6490.7a432b07398d5322c61ee58bd67bcc57.jpg?v=1794127879
   Price: $75.99 USD
 - [2 Shelf Kids Bookshelf - Easy Reach Storage | Ledgora](https://ledgora.shop/products/kids-2-shelf-bookcase-5-cube-toy-cabinet-white-wood): Shop the Ledgora kids 2 Shelf Bookcase 5 Cube Toy Cabinet White Wood, a kids bookshelf for the kids room. Free shipping on every US order.
-  Updated: 2026-11-08T20:51:23Z
+  Updated: 2026-12-17T05:57:37Z
   Vendor: Ledgora
   Product Type: Kids Bookshelves
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0788/1434/7404/files/3429ee81-1f04-454f-8c76-7ad55ed8e619.efb5f52cb02e97b1ce9546b862c4d5ba.jpg?v=1794127880
   Price: $75.99 USD
 - [Kids 2 Shelf Bookcase 5 Cube Toy Cabinet | Ledgora](https://ledgora.shop/products/kids-2-shelf-bookcase-5-cube-toy-cabinet-with-shelves): Shop the Ledgora kids 2 Shelf Bookcase 5 Cube Toy Cabinet with Shelves, a kids bookshelf for the kids room. Free shipping on every US order.
-  Updated: 2026-11-08T20:51:25Z
+  Updated: 2026-12-17T05:57:38Z
   Vendor: Ledgora
   Product Type: Kids Bookshelves
   Availability: Available
@@ -2845,112 +2845,78 @@
     Image: https://cdn.shopify.com/s/files/1/0788/1434/7404/files/Costway-Wooden-5-Cube-Chidren-Storage-Cabinet-Bookcase-Toy-Storage-Kids-Rooms-Classroom_0647f089-b127-45ad-b677-01198a4b5e83.e5a1267454498ed372b0871c47081b17.jpg?v=1794127881
     Price: $75.99 USD
 - [Wall Mounted Coat Rack - Open Storage | Ledgora](https://ledgora.shop/products/wall-mounted-coat-rack-cubby-shelf-with-hooks-black): Shop the Ledgora wall Mounted Coat Rack Cubby Shelf with Hooks Black, a wall mounted coat rack for the entryway. Free shipping on every US order.
-  Updated: 2026-11-08T20:51:27Z
+  Updated: 2026-12-17T05:57:38Z
   Vendor: Ledgora
   Product Type: Wall Coat Racks
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0788/1434/7404/files/43177495-0342-4d81-878c-3fd9e36692dc.f20d16b9281bcd22925ffd98aa7f76ab.jpg?v=1794127882
   Price: $39.99 USD
-- [71 Inch Wood Storage Cabinet - Open Storage | Ledgora](https://ledgora.shop/products/71-inch-arch-storage-cabinet-with-4-doors-and-led-lights): Shop the Ledgora 71 Inch Arch Storage Cabinet with 4 Doors and LED Lights, a wood storage cabinet for the living room. Free shipping on every US order.
-  Updated: 2026-11-08T20:51:27Z
-  Vendor: Ledgora
-  Product Type: Storage Cabinets
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0788/1434/7404/files/7a50a82c-a9a3-425e-b976-e0fe01ca4867.1660c9b1daca40105c83bdc31beb98ea.jpg?v=1794127884
-  - [Black](https://ledgora.shop/products/71-inch-arch-storage-cabinet-with-4-doors-and-led-lights?variant=63710678024332)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0788/1434/7404/files/Cottinch-71-Arch-Storage-Cabinet-with-Doors-and-Shelves-Wooden-Kitchen-Pantry-Cabinet-LED-Lighted-Display-Cabinet-for-Living-Room_be80d95d-4044-4994-9caf-aca921a68abe.6813bcf9cf2d1d35.jpg?v=1794127884
-    Price: $269.99 USD
-  - [Gray](https://ledgora.shop/products/71-inch-arch-storage-cabinet-with-4-doors-and-led-lights?variant=63710678057100)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0788/1434/7404/files/Cottinch-71-Arch-Storage-Cabinet-with-4-Doors-Adjustable-Shelves-Drawer-Wooden-Bookshelf-Cabinet-LED-Lighted-Display-Cabinet-Gray_ffb5cb64-7906-452d-bb80-9581322e81d9.646ae0dc940df935.jpg?v=1794127884
-    Price: $249.99 USD
-  - [Walnut](https://ledgora.shop/products/71-inch-arch-storage-cabinet-with-4-doors-and-led-lights?variant=63710678089868)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0788/1434/7404/files/Cottinch-71-Arch-Storage-Cabinet-with-4-Doors-Adjustable-Shelves-Drawer-Wooden-Bookshelf-Cabinet-LED-Lighted-Display-Cabinet-Walnut_1d95513a-bb21-46e1-b6f8-85075c5e3a6a.939f1d7b6c0084.jpg?v=1794127884
-    Price: $259.99 USD
-  - [Wood](https://ledgora.shop/products/71-inch-arch-storage-cabinet-with-4-doors-and-led-lights?variant=63710678122636)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0788/1434/7404/files/Cottinch-71-Arch-Storage-Cabinet-with-4-Doors-Adjustable-Shelves-Drawer-Wooden-Bookshelf-Cabinet-LED-Lighted-Display-Cabinet-Wood_6c1a436f-ee17-4a6d-93c4-d0ec9222a9d5.87bdde69fe05ec2d.jpg?v=1794127884
-    Price: $269.99 USD
-- [16 Inch Floating Shelves Metal Brackets Rustic | Ledgora](https://ledgora.shop/products/16-inch-floating-shelves-metal-brackets-rustic-wood): Shop the Ledgora 16 Inch Floating Shelves Metal Brackets Rustic Wood, a floating shelf for the living room. Free shipping on every US order.
-  Updated: 2026-11-08T20:51:29Z
-  Vendor: Ledgora
-  Product Type: Floating Shelves
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0788/1434/7404/files/e62d157f-093b-49ad-af21-470948d66b06.833dd6a8237b04fb280e2b422f6e099f.jpg?v=1794127885
-  - [3](https://ledgora.shop/products/16-inch-floating-shelves-metal-brackets-rustic-wood?variant=63710678253708)
-    Availability: Available
-    Price: $26.99 USD
-  - [4](https://ledgora.shop/products/16-inch-floating-shelves-metal-brackets-rustic-wood?variant=63710678286476)
-    Availability: Available
-    Price: $30.99 USD
-[List Continued](https://ledgora.shop/a/llms-agent/llms.txt?shop=3jvgnm-a7.myshopify.com&type=PRODUCTS&cursor=eyJsYXN0X2lkIjoxMDg5MTk4MjQwNTc3MiwibGFzdF92YWx1ZSI6IjEwODkxOTgyNDA1NzcyIn0%3D)
+[List Continued](https://ledgora.shop/a/llms-agent/llms.txt?shop=3jvgnm-a7.myshopify.com&type=PRODUCTS&cursor=eyJsYXN0X2lkIjoxMDg5MTk4MjMwNzQ2OCwibGFzdF92YWx1ZSI6IjEwODkxOTgyMzA3NDY4In0%3D)
 
 ## Collections
 
 - [Home page](https://ledgora.shop/collections/frontpage)
-  Updated: 2026-11-08T08:48:23Z
+  Updated: 2026-12-16T19:59:51Z
   Total Products: 1
 - [Bookcases](https://ledgora.shop/collections/bookcases)
-  Updated: 2026-11-13T03:42:28Z
+  Updated: 2026-12-16T19:59:51Z
   Total Products: 125
 - [Floating Shelves](https://ledgora.shop/collections/floating-shelves)
-  Updated: 2026-11-13T03:44:25Z
+  Updated: 2026-12-16T19:59:52Z
   Total Products: 49
 - [Kids Bookshelves](https://ledgora.shop/collections/kids-bookshelves)
-  Updated: 2026-11-13T03:45:46Z
+  Updated: 2026-12-16T19:59:52Z
   Total Products: 45
 - [Corner Bookshelves](https://ledgora.shop/collections/corner-bookshelves)
-  Updated: 2026-11-13T03:47:09Z
+  Updated: 2026-12-16T19:59:52Z
   Total Products: 31
 - [Arched Bookcases](https://ledgora.shop/collections/arched-bookcases)
-  Updated: 2026-11-13T03:49:13Z
+  Updated: 2026-12-16T19:59:52Z
   Total Products: 27
 - [Cube Storage Organizers](https://ledgora.shop/collections/cube-storage-organizers)
-  Updated: 2026-11-13T03:50:57Z
+  Updated: 2026-12-16T19:59:52Z
   Total Products: 24
 - [Industrial Bookshelves](https://ledgora.shop/collections/industrial-bookshelves)
-  Updated: 2026-11-13T03:52:44Z
+  Updated: 2026-12-16T19:59:52Z
   Total Products: 21
 - [Bookcases with Doors](https://ledgora.shop/collections/bookcases-with-doors)
-  Updated: 2026-11-13T03:54:17Z
+  Updated: 2026-12-16T19:59:52Z
   Total Products: 18
 - [Ladder Shelves](https://ledgora.shop/collections/ladder-shelves)
-  Updated: 2026-11-13T03:56:57Z
+  Updated: 2026-12-16T19:59:52Z
   Total Products: 15
 - [Geometric Bookshelves](https://ledgora.shop/collections/geometric-bookshelves)
-  Updated: 2026-11-13T03:58:33Z
+  Updated: 2026-12-16T19:59:52Z
   Total Products: 10
 - [Tree Bookshelves](https://ledgora.shop/collections/tree-bookshelves)
-  Updated: 2026-11-13T03:59:52Z
+  Updated: 2026-12-16T19:59:52Z
   Total Products: 8
 - [Rotating Bookshelves](https://ledgora.shop/collections/rotating-bookshelves)
-  Updated: 2026-11-13T04:00:56Z
+  Updated: 2026-12-16T19:59:52Z
   Total Products: 7
 - [Desktop Bookshelves](https://ledgora.shop/collections/desktop-bookshelves)
-  Updated: 2026-11-13T04:02:50Z
+  Updated: 2026-12-16T19:59:52Z
   Total Products: 5
 - [Living Room](https://ledgora.shop/collections/living-room)
-  Updated: 2026-11-13T04:04:30Z
+  Updated: 2026-12-16T19:59:52Z
   Total Products: 344
 - [Bedroom](https://ledgora.shop/collections/bedroom)
-  Updated: 2026-11-13T04:05:40Z
+  Updated: 2026-12-16T19:59:53Z
   Total Products: 337
 - [Home Office](https://ledgora.shop/collections/home-office)
-  Updated: 2026-11-13T04:06:53Z
+  Updated: 2026-12-16T19:59:53Z
   Total Products: 287
 - [Kids Room](https://ledgora.shop/collections/kids-room)
-  Updated: 2026-11-13T04:08:18Z
+  Updated: 2026-12-16T19:59:53Z
   Total Products: 45
 - [Kitchen and Bath](https://ledgora.shop/collections/kitchen-and-bath)
-  Updated: 2026-11-13T04:09:46Z
+  Updated: 2026-12-16T19:59:53Z
   Total Products: 48
 - [Best Sellers](https://ledgora.shop/collections/best-sellers)
-  Updated: 2026-11-13T04:12:11Z
+  Updated: 2026-12-16T19:59:53Z
   Total Products: 22
 - [New Arrivals](https://ledgora.shop/collections/new-arrivals)
-  Updated: 2026-11-13T04:13:42Z
+  Updated: 2026-12-16T19:59:53Z
   Total Products: 16
 
 ## Blogs
@@ -2995,6 +2961,15 @@
   - [Discover the Versatility of Ledgora's Deep Dark Walnut Wall Mounted Floating Shelves for Rustic and Modern Home Storage Solutions](https://ledgora.shop/blogs/news/discover-the-versatility-of-ledgoras-deep-dark-walnut-wall-mounted-floating-shelves-for-rustic-and-modern-home-storage-solutions): Discover the Versatility of Ledgora's Deep Dark Walnut Wall Mounted Floating Shelves for Rustic and Modern Home Storage Solutions
     Updated: 2026-12-09T11:04:45Z
     Author: Ledgora
+  - [The Secret to Transforming Small Spaces with Ledgora's Slim 8 Level Bookcase Featuring Rustic Wooden Floating Shelves and Modern Shelving Solutions](https://ledgora.shop/blogs/news/the-secret-to-transforming-small-spaces-with-ledgoras-slim-8-level-bookcase-featuring-rustic-wooden-floating-shelves-and-modern-shelving-solutions): The Secret to Transforming Small Spaces with Ledgora's Slim 8 Level Bookcase Featuring Rustic Wooden Floating Shelves and Modern Shelving Solutions
+    Updated: 2026-12-14T11:04:05Z
+    Author: Ledgora
+  - [Ledgora 21 Cube Bookcase: The Best Modern Bookshelves & Space Saving Shelving for Efficient Home Storage Solutions](https://ledgora.shop/blogs/news/ledgora-21-cube-bookcase-the-best-modern-bookshelves-space-saving-shelving-for-efficient-home-storage-solutions): Ledgora 21 Cube Bookcase: The Best Modern Bookshelves & Space Saving Shelving for Efficient Home Storage Solutions
+    Updated: 2026-12-15T11:03:23Z
+    Author: Ledgora
+  - [13 Modern Storage Solutions: Ledgora's Rustic Wood Floating Shelves and Wooden Bookcases for Transforming Your Living Room](https://ledgora.shop/blogs/news/13-modern-storage-solutions-ledgoras-rustic-wood-floating-shelves-and-wooden-bookcases-for-transforming-your-living-room): 13 Modern Storage Solutions: Ledgora's Rustic Wood Floating Shelves and Wooden Bookcases for Transforming Your Living Room
+    Updated: 2026-12-16T11:05:21Z
+    Author: Ledgora
 
 ## Store Pages
 
@@ -3008,7 +2983,7 @@
 ## Policies
 
 - [Privacy Policy](https://ledgora.shop/policies/privacy-policy)
-  Updated: 2026-12-09T04:21:07Z
+  Updated: 2026-12-15T20:22:47Z
 - [Shipping Policy](https://ledgora.shop/policies/shipping-policy)
   Updated: 2026-11-13T03:22:42Z
 - [Refund Policy](https://ledgora.shop/policies/refund-policy)
