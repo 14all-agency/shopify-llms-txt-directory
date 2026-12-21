@@ -6,12 +6,12 @@
 - Timezone: Pacific/Auckland
 - Created At: 2026-06-01T09:40:06Z
 - Contact Email: hello@thecastironshop.co.nz
-- Updated At: 2026-12-13T10:50:53.053Z
+- Updated At: 2026-12-21T00:23:52.043Z
 
 ## Products
 
-- [Avanti HydroQuench Insulated Smoothie Tumbler 550ml | The Cast Iron Shop](https://thecastironshop.co.nz/products/avanti-hydroquench-insulated-smoothie-tumbler-550ml): Shop the Avanti HydroQuench Insulated Smoothie Tumbler 550ml with Aircore vacuum insulation, stainless steel body, two lids and reusable straws.
-  Updated: 2026-12-13T08:58:15Z
+- [Avanti HydroQuench 550ml Insulated Smoothie Tumbler | NZ](https://thecastironshop.co.nz/products/avanti-hydroquench-insulated-smoothie-tumbler-550ml): Shop the Avanti HydroQuench Insulated Smoothie Tumbler 550ml with Aircore vacuum insulation, stainless steel body, two lids and reusable straws.
+  Updated: 2026-12-20T10:36:21Z
   Vendor: Avanti
   Product Type: 
   Availability: Available
@@ -32,8 +32,8 @@
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0879/2470/3509/files/hydroquench-insulated-smoothie-tumbler5.webp?v=1783248146
     Price: $47.99 NZD
-- [Avanti HydroQuench Insulated Travel Tumbler 1L | The Cast Iron Shop](https://thecastironshop.co.nz/products/avanti-hydroquench-insulated-travel-tumbler-1l): Stay hydrated with the Avanti HydroQuench Insulated Travel Tumbler 1L. Features Aircore vacuum insulation, two interchangeable lids, ergonomic handle and reusable straws for everyday use.
-  Updated: 2026-12-13T08:58:15Z
+- [Avanti HydroQuench Insulated Travel Tumbler 1L | The Cast Iron Shop](https://thecastironshop.co.nz/products/avanti-hydroquench-insulated-travel-tumbler-1l): The Avanti HydroQuench 1L insulated travel tumbler has Aircore vacuum insulation, a carry handle, two interchangeable lids and reusable straws.
+  Updated: 2026-12-20T10:36:21Z
   Vendor: Avanti
   Product Type: 
   Availability: Available
@@ -58,8 +58,8 @@
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0879/2470/3509/files/avanti-hydroquench-insulated-travel-tumbler-1l-flame_red1_1_9bd0cd2b-2cd2-4cf7-bfbe-ead7a5a35d93.jpg?v=1783329099
     Price: $66.95 NZD
-- [Avanti HydroPlus Insulated Bottle 750ml | The Cast Iron Shop](https://thecastironshop.co.nz/products/avanti-hydroplus-insulated-bottle-750ml): Keep drinks cold for up to 24 hours or hot for up to 12 hours with the Avanti HydroPlus Insulated Bottle 750ml. Leakproof, BPA free and perfect for everyday hydration.
-  Updated: 2026-12-13T08:58:16Z
+- [Avanti HydroPlus Insulated Bottle 750ml | The Cast Iron Shop](https://thecastironshop.co.nz/products/avanti-hydroplus-insulated-bottle-750ml): Avanti HydroPlus 750ml insulated water bottle with a leakproof screw-top lid. Keeps drinks cold for up to 24 hours or hot for up to 12 hours.
+  Updated: 2026-12-20T10:36:22Z
   Vendor: Avanti
   Product Type: 
   Availability: Available
@@ -84,8 +84,8 @@
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0879/2470/3509/files/avanti-hydroplus-insulated-bottle-750ml1_888b908b-4f80-4d0c-8cce-b895c63f1e12.jpg?v=1791019693
     Price: $51.90 NZD
-- [Avanti Brew Insulated Travel Cup 400ml | The Cast Iron Shop](https://thecastironshop.co.nz/products/avanti-brew-insulated-travel-cup-400ml): Enjoy hot drinks for up to 6 hours or cold drinks for up to 12 hours with the Avanti Brew Insulated Travel Cup 400ml. BPA-free stainless steel, lightweight and reusable.
-  Updated: 2026-12-13T08:58:16Z
+- [Avanti Brew Insulated Travel Cup 400ml | The Cast Iron Shop](https://thecastironshop.co.nz/products/avanti-brew-insulated-travel-cup-400ml): Take coffee or tea on the go with the Avanti Brew 400ml insulated travel cup. A compact, reusable cup made from stainless steel.
+  Updated: 2026-12-20T10:36:22Z
   Vendor: Avanti
   Product Type: 
   Availability: Available
@@ -106,8 +106,8 @@
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0879/2470/3509/files/avanti-brew-insulated-travel-cup-400ml1_1.jpg?v=1783334359
     Price: $35.90 NZD
-- [Avanti Glass GoCup | The Cast Iron Shop](https://thecastironshop.co.nz/products/avanti-glass-gocup-296ml-10oz): Shop the Avanti Glass GoCup, a reusable borosilicate glass coffee cup with silicone grip, spill-resistant lid and BPA-free design. Ideal for hot and cold drinks.
-  Updated: 2026-12-13T08:58:16Z
+- [Glass Coffee Cup 296ml | Avanti GoCup](https://thecastironshop.co.nz/products/avanti-glass-gocup-296ml-10oz): Avanti Glass GoCup 296ml reusable coffee cup. Made from borosilicate glass with a silicone grip and a spill-resistant flip-top lid.
+  Updated: 2026-12-20T10:36:22Z
   Vendor: Avanti
   Product Type: 
   Availability: Available
@@ -137,7 +137,7 @@
     Image: https://cdn.shopify.com/s/files/1/0879/2470/3509/files/avanti-glass-gocup-296ml-10oz1_2.jpg?v=1783338030
     Price: $32.90 NZD
 - [Avanti GoCup Double Wall Insulated Cup 355ml | The Cast Iron Shop](https://thecastironshop.co.nz/products/avanti-gocup-double-wall-insulated-cup-355ml): Shop the Avanti GoCup Double Wall Insulated Cup 355ml. Keeps drinks hot for up to 8 hours or cold for 16 hours with a leakproof stainless steel design.
-  Updated: 2026-12-13T08:58:16Z
+  Updated: 2026-12-14T01:46:08Z
   Vendor: Avanti
   Product Type: 
   Availability: Available
@@ -202,8 +202,8 @@
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0879/2470/3509/files/avanti-gocup-double-wall-insulated-cup-236ml5.jpg?v=1783480963
     Price: $35.90 NZD
-- [Avanti Mondo Teapot | The Cast Iron Shop](https://thecastironshop.co.nz/products/avanti-mondo-teapot): Shop the Avanti Mondo Teapot in 360ml, 600ml, 900ml and 1.25L sizes. Stainless steel teapot with polished finish, removable infuser and easy pour spout.
-  Updated: 2026-12-13T08:58:17Z
+- [Stainless Steel Teapot | Avanti Mondo](https://thecastironshop.co.nz/products/avanti-mondo-teapot): Shop the Avanti Mondo Teapot in 360ml, 600ml, 900ml and 1.25L sizes. Stainless steel teapot with polished finish, removable infuser and easy pour spout.
+  Updated: 2026-12-17T08:26:15Z
   Vendor: Avanti
   Product Type: 
   Availability: Available
@@ -225,7 +225,7 @@
     Image: https://cdn.shopify.com/s/files/1/0879/2470/3509/files/avanti-mondo-teapot1.jpg?v=1783484373
     Price: $209.00 NZD
 - [Avanti Hobnail Cast Iron Teapot | The Cast Iron Shop](https://thecastironshop.co.nz/products/avanti-hobnail-cast-iron-teapot): Shop the Avanti Hobnail Cast Iron Teapot in 600ml and 800ml sizes. Durable cast iron teapot with enamel interior and removable stainless steel infuser.
-  Updated: 2026-12-13T08:58:17Z
+  Updated: 2026-12-14T01:46:08Z
   Vendor: Avanti
   Product Type: 
   Availability: Available
@@ -238,8 +238,8 @@
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0879/2470/3509/files/avanti-hobnail-cast-iron-teapot2_1.jpg?v=1783485446
     Price: $86.90 NZD
-- [Avanti Camelia Teapot - 750ml | The Cast Iron Shop](https://thecastironshop.co.nz/products/avanti-camelia-teapot-750ml): Shop the Avanti Camelia Teapot 750ml with ceramic body, removable stainless steel infuser, flip top lid and drip reducing spout for loose leaf tea.
-  Updated: 2026-12-13T08:58:17Z
+- [Ceramic Teapot 750ml | Avanti Camelia](https://thecastironshop.co.nz/products/avanti-camelia-teapot-750ml): Shop the Avanti Camelia Teapot 750ml with ceramic body, removable stainless steel infuser, flip top lid and drip reducing spout for loose leaf tea.
+  Updated: 2026-12-17T08:26:15Z
   Vendor: Avanti
   Product Type: 
   Availability: Available
@@ -275,8 +275,8 @@
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0879/2470/3509/files/campfire-cast-iron-griddle-frypan1.webp?v=1783725753
   Price: $49.00 NZD
-- [Chasseur Fry Pan with Cast Handle 28cm | The Cast Iron](https://thecastironshop.co.nz/products/chasseur-fry-pan-with-cast-handle-28cm): Shop the Chasseur 28cm Fry Pan with Cast Handle. Made in France from enamelled cast iron for frying, searing and oven cooking.
-  Updated: 2026-12-13T08:58:18Z
+- [Enamelled Cast Iron Fry Pan 28cm | Chasseur](https://thecastironshop.co.nz/products/chasseur-fry-pan-with-cast-handle-28cm): Shop the Chasseur 28cm Fry Pan with Cast Handle. Made in France from enamelled cast iron for frying, searing and oven cooking.
+  Updated: 2026-12-17T08:26:16Z
   Vendor: Chasseur
   Product Type: Skillets
   Availability: Available
@@ -313,8 +313,8 @@
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0879/2470/3509/files/chasseur-fry-pan-with-cast-handle-28cm8.jpg?v=1785704439
     Price: $399.00 NZD
-- [CHASSEUR Starter Set 4 Piece | Cast Iron Shop](https://thecastironshop.co.nz/products/chasseur-starter-set-4pcs): Shop the CHASSEUR Starter Set - 4 Piece with 2 ramekins, a mixing jug and pie dish. Stoneware for baking, serving and kitchen prep.
-  Updated: 2026-12-13T08:58:18Z
+- [Stoneware Starter Set, 4 Pieces | Chasseur](https://thecastironshop.co.nz/products/chasseur-starter-set-4pcs): Shop the CHASSEUR Starter Set - 4 Piece with 2 ramekins, a mixing jug and pie dish. Stoneware for baking, serving and kitchen prep.
+  Updated: 2026-12-17T08:26:17Z
   Vendor: Chasseur
   Product Type: Winter Table
   Availability: Available
@@ -328,7 +328,7 @@
     Image: https://cdn.shopify.com/s/files/1/0879/2470/3509/files/chasseur-starter-set-4-piece1.jpg?v=1784369677
     Price: $169.00 NZD
 - [CHASSEUR Cake Platter 29.5cm with Lid | Cast Iron Shop](https://thecastironshop.co.nz/products/chasseur-cake-platter-29-5cm-with-lid): Shop the CHASSEUR Cake Platter 29.5cm with Lid. Stoneware cake platter with glass dome for cakes, slices and table presentation.
-  Updated: 2026-12-13T08:58:18Z
+  Updated: 2026-12-14T01:46:09Z
   Vendor: Chasseur
   Product Type: Care & Accessories
   Availability: Available
@@ -342,7 +342,7 @@
     Image: https://cdn.shopify.com/s/files/1/0879/2470/3509/files/19245_a__80943.1586999436.1280.1280.jpg?v=1783759844
     Price: $169.00 NZD
 - [CHASSEUR Large Mixing Bowl 7L | Cast Iron Shop](https://thecastironshop.co.nz/products/chasseur-large-mixing-bowl-7l): Shop the CHASSEUR Large Mixing Bowl 29 x 17cm/7L. Stoneware bowl for baking prep, marinades, salads and table serving.
-  Updated: 2026-12-13T08:58:18Z
+  Updated: 2026-12-14T01:46:11Z
   Vendor: Chasseur
   Product Type: Winter Table
   Availability: Available
@@ -393,8 +393,8 @@
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0879/2470/3509/files/chasseur-mixing-jug-1-5l4.jpg?v=1784368469
     Price: $59.00 NZD
-- [Chasseur Butter Dish | Cast Iron Shop](https://thecastironshop.co.nz/products/chasseur-stoneware-butter-dish): Shop the Chasseur Butter Dish. Covered stoneware for storing and serving butter, with a dishwasher-safe surface and classic table-ready design.
-  Updated: 2026-12-13T08:58:19Z
+- [Stoneware Butter Dish | Chasseur](https://thecastironshop.co.nz/products/chasseur-stoneware-butter-dish): Shop the Chasseur Butter Dish. Covered stoneware for storing and serving butter, with a dishwasher-safe surface and classic table-ready design.
+  Updated: 2026-12-17T08:26:17Z
   Vendor: Chasseur
   Product Type: Winter Table
   Availability: Available
@@ -419,8 +419,8 @@
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0879/2470/3509/files/chasseur-butter-dish2.jpg?v=1784345421
     Price: $78.00 NZD
-- [Chasseur Mini Cocotte 300ml | Cast Iron Shop](https://thecastironshop.co.nz/products/chasseur-mini-cocotte): Shop the Chasseur Mini Cocotte 300ml in Bordeaux. Oven-safe stoneware with lid for soups, sauces, gratins, desserts and table serving.
-  Updated: 2026-12-13T08:58:19Z
+- [Stoneware Mini Cocotte 300ml | Chasseur](https://thecastironshop.co.nz/products/chasseur-mini-cocotte): Shop the Chasseur Mini Cocotte 300ml in Bordeaux. Oven-safe stoneware with lid for soups, sauces, gratins, desserts and table serving.
+  Updated: 2026-12-17T08:26:18Z
   Vendor: Chasseur
   Product Type: Winter Table
   Availability: Available
@@ -458,12 +458,12 @@
     Image: https://cdn.shopify.com/s/files/1/0879/2470/3509/files/chasseur-mini-cocotte-10cm-300ml5.jpg?v=1784284367
     Price: $44.90 NZD
 - [Chasseur Macaron Mini Cocotte Set 4Pcs | Cast Iron Shop](https://thecastironshop.co.nz/products/chasseur-macaron-mini-cocotte-set-4pcs): Shop the Chasseur Macaron Mini Cocotte Set - 4Pcs. Gift-boxed stoneware cocottes for soups, rice, desserts and individual serves.
-  Updated: 2026-12-13T08:58:19Z
+  Updated: 2026-12-20T08:32:26Z
   Vendor: Chasseur
   Product Type: Winter Table
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0879/2470/3509/files/19606_a__09886.1586999932.1280.1280.jpg?v=1783759894
-  Price: $109.99 NZD
+  Price: $148.99 NZD
 - [Chasseur Macaron 350ml Mug Set of 4 | Cast Iron Shop](https://thecastironshop.co.nz/products/chasseur-macaron-collection-350ml-mug-set-of-4): Shop the Chasseur Macaron 350ml Mug Set of 4. Gift-boxed stoneware mugs in pastel colours for coffee, tea, soups and desserts.
   Updated: 2026-12-13T08:58:19Z
   Vendor: Chasseur
@@ -471,15 +471,15 @@
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0879/2470/3509/files/19607_a__11853.1586999939.1280.1280.jpg?v=1783759894
   Price: $77.95 NZD
-- [Chasseur Macaron 4-Piece Petit Cup Set | Cast Iron Shop](https://thecastironshop.co.nz/products/chasseur-macaron-collection-4-piece-petit-cup-set): Shop the Chasseur Macaron 4-Piece Petit Cup Set. Gift-boxed stoneware cups for espresso, tea, desserts and pastel table settings.
-  Updated: 2026-12-13T08:58:20Z
+- [Petit Cup Set 100ml, 4 Pieces | Chasseur Macaron](https://thecastironshop.co.nz/products/chasseur-macaron-collection-4-piece-petit-cup-set): Shop the Chasseur Macaron 4-Piece Petit Cup Set. Gift-boxed stoneware cups for espresso, tea, desserts and pastel table settings.
+  Updated: 2026-12-17T08:26:18Z
   Vendor: Chasseur
   Product Type: Care & Accessories
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0879/2470/3509/files/19608_a__59843.1639587952.1280.1280.jpg?v=1783759895
   Price: $59.00 NZD
-- [Chasseur Macaron 24cm Casserole | Cast Iron Shop](https://thecastironshop.co.nz/products/chasseur-macaron-collection-casserole-24cm): Shop the Chasseur Macaron 24cm stoneware casserole in Cherry Blossom, Duck Egg Blue or Antique Cream. Oven safe to 220°C and gift boxed.
-  Updated: 2026-12-13T08:58:20Z
+- [Stoneware Casserole 24cm | Chasseur Macaron](https://thecastironshop.co.nz/products/chasseur-macaron-collection-casserole-24cm): Shop the Chasseur Macaron 24cm stoneware casserole in Cherry Blossom, Duck Egg Blue or Antique Cream. Oven safe to 220°C and gift boxed.
+  Updated: 2026-12-17T08:26:19Z
   Vendor: Chasseur
   Product Type: Dutch Ovens
   Availability: Available
@@ -510,15 +510,15 @@
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0879/2470/3509/files/19623_a__97150.1649873238.1280.1280.jpg?v=1783759900
   Price: $128.00 NZD
-- [Swissmar Biel Copper Fondue Set | Cast Iron Shop](https://thecastironshop.co.nz/products/swissmar-biel-11-piece-fondue-set-2l): Shop the Swissmar Biel 11 Piece Copper Fondue Set. Copper-plated stainless steel fondue set for oil and broth fondues.
-  Updated: 2026-12-13T08:58:20Z
+- [Copper Fondue Set 2L, 11 Pieces | Swissmar Biel](https://thecastironshop.co.nz/products/swissmar-biel-11-piece-fondue-set-2l): Shop the Swissmar Biel 11 Piece Copper Fondue Set. Copper-plated stainless steel fondue set for oil and broth fondues.
+  Updated: 2026-12-17T08:26:19Z
   Vendor: Swissmar
   Product Type: Care & Accessories
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0879/2470/3509/files/swissmar-biel-11-piece-copper-fondue-set1.jpg?v=1784505361
   Price: $298.00 NZD
-- [Swissmar Sierra Fondue Set 11 Piece | Cast Iron Shop](https://thecastironshop.co.nz/products/swissmar-sierra-11-piece-cast-iron-fondue-set): Shop the Swissmar Sierra 11 Piece Fondue Set. Cherry red and black enamelled cast iron pot for cheese, oil, broth and chocolate fondue.
-  Updated: 2026-12-13T08:58:21Z
+- [Cast Iron Fondue Set, 11 Pieces | Swissmar Sierra](https://thecastironshop.co.nz/products/swissmar-sierra-11-piece-cast-iron-fondue-set): Shop the Swissmar Sierra 11 Piece Fondue Set. Cherry red and black enamelled cast iron pot for cheese, oil, broth and chocolate fondue.
+  Updated: 2026-12-17T08:26:16Z
   Vendor: Swissmar
   Product Type: Winter Table
   Availability: Available
@@ -538,22 +538,22 @@
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0879/2470/3509/files/campfire-frontier-9-piece-cast-iron-cook-set01.webp?v=1789792293
   Price: $299.99 NZD
-- [Campfire 4-Piece Cast Iron Camp Oven Cook Set 8.5L | The Cast Iron Shop](https://thecastironshop.co.nz/products/campfire-4-piece-cast-iron-camp-oven-cook-set-8-5l): Shop the Campfire 4-Piece Cast Iron Camp Oven Cook Set 8.5L with flanged lid, steamer rack, mini lid lifter and storage bag.
-  Updated: 2026-12-13T08:58:21Z
+- [Campfire 4-Piece Cast Iron Camp Oven Cook Set 8.5L | NZ](https://thecastironshop.co.nz/products/campfire-4-piece-cast-iron-camp-oven-cook-set-8-5l): Shop the Campfire 4-Piece Cast Iron Camp Oven Cook Set 8.5L with flanged lid, steamer rack, mini lid lifter and storage bag.
+  Updated: 2026-12-20T10:36:22Z
   Vendor: Campfire
   Product Type: Dutch Ovens
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0879/2470/3509/files/campfire-4-piece-cast-iron-camp-oven-cook-set-8-5l1.webp?v=1789792939
   Price: $199.99 NZD
-- [Campfire Gas Cooker Grill and Hotplate Combo for 3 Burner Stoves | The Cast Iron Shop](https://thecastironshop.co.nz/products/campfire-gas-cooker-grill-and-hotplate-combo-for-3-burner-stoves): Shop the Campfire Gas Cooker Grill and Hotplate Combo for 3 burner stoves. Reversible pre-seasoned grill and hotplate for camp cooking.
-  Updated: 2026-12-13T08:58:21Z
+- [Grill & Hotplate Combo for 3-Burner Stoves | Campfire](https://thecastironshop.co.nz/products/campfire-gas-cooker-grill-and-hotplate-combo-for-3-burner-stoves): Shop the Campfire Gas Cooker Grill and Hotplate Combo for 3 burner stoves. Reversible pre-seasoned grill and hotplate for camp cooking.
+  Updated: 2026-12-17T08:26:14Z
   Vendor: Campfire
   Product Type: Care & Accessories
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0879/2470/3509/files/campfire-gas-cooker-grill-hotplate-combo-3-burner-stoves1.webp?v=1789800252
   Price: $99.99 NZD
-- [Campfire Gas Cooker Grill and Hotplate Combo for 2 Burner Stoves | The Cast Iron Shop](https://thecastironshop.co.nz/products/campfire-gas-cooker-grill-and-hotplate-combo-for-2-burner-stoves): Shop the Campfire Gas Cooker Grill and Hotplate Combo for 2 burner stoves. Reversible pre-seasoned grill and hotplate for camp cooking.
-  Updated: 2026-12-13T08:58:22Z
+- [Grill & Hotplate Combo for 2-Burner Stoves | Campfire](https://thecastironshop.co.nz/products/campfire-gas-cooker-grill-and-hotplate-combo-for-2-burner-stoves): Shop the Campfire Gas Cooker Grill and Hotplate Combo for 2 burner stoves. Reversible pre-seasoned grill and hotplate for camp cooking.
+  Updated: 2026-12-17T08:26:15Z
   Vendor: Campfire
   Product Type: Care & Accessories
   Availability: Available
@@ -573,29 +573,29 @@
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0879/2470/3509/files/campfire-cast-iron-combo-cooker-3-2-quart1.webp?v=1789803490
   Price: $119.99 NZD
-- [Campfire Pre-Seasoned Cast Iron Camp Oven 12 Quart | The Cast Iron Shop](https://thecastironshop.co.nz/products/campfire-pre-seasoned-cast-iron-camp-oven-12-quart): Shop the Campfire Pre-Seasoned Cast Iron Camp Oven 12 Quart. Large 11.36L camp oven with flanged lid for roasts, stews and damper.
-  Updated: 2026-12-13T08:58:22Z
+- [Campfire Pre-Seasoned Cast Iron Camp Oven 12 Quart | NZ](https://thecastironshop.co.nz/products/campfire-pre-seasoned-cast-iron-camp-oven-12-quart): Shop the Campfire Pre-Seasoned Cast Iron Camp Oven 12 Quart. Large 11.36L camp oven with flanged lid for roasts, stews and damper.
+  Updated: 2026-12-20T10:36:23Z
   Vendor: Campfire
   Product Type: Dutch Ovens
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0879/2470/3509/files/campfire-pre-seasoned-cast-iron-camp-oven-12-quart1.webp?v=1789803959
   Price: $249.99 NZD
-- [Swissmar Lugano Cherry Red Fondue Set | Cast Iron Shop](https://thecastironshop.co.nz/products/swissmar-cast-iron-lugano-cherry-red-fondue-set-of-9): Shop the Swissmar Lugano Cherry Red Fondue Set of 9. 2L enamelled cast iron fondue set for cheese, oil and broth fondue.
-  Updated: 2026-12-13T08:58:22Z
+- [Cast Iron Fondue Set, Cherry Red | Swissmar Lugano](https://thecastironshop.co.nz/products/swissmar-cast-iron-lugano-cherry-red-fondue-set-of-9): Shop the Swissmar Lugano Cherry Red Fondue Set of 9. 2L enamelled cast iron fondue set for cheese, oil and broth fondue.
+  Updated: 2026-12-17T08:26:17Z
   Vendor: Swissmar
   Product Type: Winter Table
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0879/2470/3509/files/swissmar-cast-iron-lugano-cherry-red-fondue-set-of-91_a7ac468a-21ed-4070-8ebc-b2bc9b422206.jpg?v=1790805791
   Price: $379.00 NZD
 - [Swissmar Fondue Recipe Book | The Cast Iron Shop](https://thecastironshop.co.nz/products/swissmar-fondue-recipe-book): Shop the Swissmar Fondue Recipe Book with over 50 recipes for cheese, meat, chocolate, seafood, vegan and vegetarian fondue nights.
-  Updated: 2026-12-13T08:58:23Z
+  Updated: 2026-12-14T01:46:09Z
   Vendor: Swissmar
   Product Type: Care & Accessories
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0879/2470/3509/files/swissmar-fondue-recipe-book1.jpg?v=1790806637
   Price: $51.99 NZD
-- [Swissmar Verso 8 Person Indoor/Outdoor Raclette Cast Iron Top | The Cast Iron Shop](https://thecastironshop.co.nz/products/swissmar-verso-8-person-indoor-outdoor-raclette-cast-iron-top): Shop the Swissmar Verso 8 Person Raclette Grill with reversible enamelled cast iron top, 8 dishes, spatulas and adjustable heat control.
-  Updated: 2026-12-13T08:58:23Z
+- [Cast Iron Raclette, 8-Person Indoor/Outdoor | Swissmar Verso](https://thecastironshop.co.nz/products/swissmar-verso-8-person-indoor-outdoor-raclette-cast-iron-top): Shop the Swissmar Verso 8 Person Raclette Grill with reversible enamelled cast iron top, 8 dishes, spatulas and adjustable heat control.
+  Updated: 2026-12-17T08:26:17Z
   Vendor: Swissmar
   Product Type: Winter Table
   Availability: Available
@@ -692,113 +692,113 @@
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0879/2470/3509/files/17232_a__43046.1575509855.1280.1280.jpg?v=1790850198
   Price: $710.00 NZD
-- [SCANPAN Classic 32cm 4L Chef Pan NZ](https://thecastironshop.co.nz/products/scanpan-classic-32cm-4l-non-stick-chef-pan): Shop the SCANPAN Classic 32cm 4L chef pan in NZ. Danish-made non-stick aluminium cookware for gas and electric hobs. Not for induction.
-  Updated: 2026-12-13T08:58:29Z
+- [Non-Stick Chef Pan 32cm 4L | SCANPAN Classic](https://thecastironshop.co.nz/products/scanpan-classic-32cm-4l-non-stick-chef-pan): Shop the SCANPAN Classic 32cm 4L chef pan in NZ. Danish-made non-stick aluminium cookware for gas and electric hobs. Not for induction.
+  Updated: 2026-12-17T08:26:18Z
   Vendor: SCANPAN
   Product Type: Chef Pan
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0879/2470/3509/files/17738_a__31591.1575510125.1280.1280.jpg?v=1790850199
   Price: $629.00 NZD
-- [SCANPAN Classic 30cm Wok NZ](https://thecastironshop.co.nz/products/scanpan-classic-30cm-non-stick-wok): Shop the SCANPAN Classic 30cm wok in NZ. Danish-made non-stick aluminium cookware for gas and electric hobs. Not for induction.
-  Updated: 2026-12-13T08:58:30Z
+- [Non-Stick Wok 30cm | SCANPAN Classic](https://thecastironshop.co.nz/products/scanpan-classic-30cm-non-stick-wok): Shop the SCANPAN Classic 30cm wok in NZ. Danish-made non-stick aluminium cookware for gas and electric hobs. Not for induction.
+  Updated: 2026-12-17T08:26:19Z
   Vendor: SCANPAN
   Product Type: Wok
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0879/2470/3509/files/17339_a__67519.1575946733.1280.1280.jpg?v=1790850200
   Price: $579.00 NZD
-- [SCANPAN Classic 32cm Wok NZ](https://thecastironshop.co.nz/products/scanpan-classic-32cm-non-stick-wok): Shop the SCANPAN Classic 32cm wok in NZ. Danish-made non-stick aluminium cookware for gas and electric hobs. Not for induction.
-  Updated: 2026-12-13T08:58:30Z
+- [Non-Stick Wok 32cm | SCANPAN Classic](https://thecastironshop.co.nz/products/scanpan-classic-32cm-non-stick-wok): Shop the SCANPAN Classic 32cm wok in NZ. Danish-made non-stick aluminium cookware for gas and electric hobs. Not for induction.
+  Updated: 2026-12-17T08:26:19Z
   Vendor: SCANPAN
   Product Type: Wok
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0879/2470/3509/files/17339_a__67519.1575946733.1280.1280_d7fb0b67-6b5e-4b1f-b7c1-0514b4bea2e1.jpg?v=1790850201
   Price: $610.00 NZD
-- [SCANPAN Classic 36cm Wok NZ](https://thecastironshop.co.nz/products/scanpan-classic-36cm-non-stick-wok): Shop the SCANPAN Classic 36cm wok in NZ. Danish-made non-stick aluminium cookware for gas and electric hobs. Not for induction.
-  Updated: 2026-12-13T08:58:30Z
+- [Non-Stick Wok 36cm | SCANPAN Classic](https://thecastironshop.co.nz/products/scanpan-classic-36cm-non-stick-wok): Shop the SCANPAN Classic 36cm wok in NZ. Danish-made non-stick aluminium cookware for gas and electric hobs. Not for induction.
+  Updated: 2026-12-17T08:26:19Z
   Vendor: SCANPAN
   Product Type: Wok
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0879/2470/3509/files/17339_a__67519.1575946733.1280.1280_32a79d64-97ed-4d7d-985b-4aa1d91c7632.jpg?v=1790850202
   Price: $659.00 NZD
-- [SCANPAN Classic 26cm 4L Low Dutch Oven NZ](https://thecastironshop.co.nz/products/scanpan-classic-26cm-4l-non-stick-low-dutch-oven): Shop the SCANPAN Classic 26cm 4L low dutch oven in NZ. Danish-made non-stick aluminium cookware for gas and electric hobs. Not for induction.
-  Updated: 2026-12-13T08:58:30Z
+- [Non-Stick Low Dutch Oven 26cm 4L | SCANPAN Classic](https://thecastironshop.co.nz/products/scanpan-classic-26cm-4l-non-stick-low-dutch-oven): Shop the SCANPAN Classic 26cm 4L low dutch oven in NZ. Danish-made non-stick aluminium cookware for gas and electric hobs. Not for induction.
+  Updated: 2026-12-17T08:26:20Z
   Vendor: SCANPAN
   Product Type: Low Dutch Oven
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0879/2470/3509/files/17440_a__70709.1575510029.1280.1280.jpg?v=1790850204
   Price: $610.00 NZD
-- [SCANPAN Classic 28cm 4.8L Low Dutch Oven NZ](https://thecastironshop.co.nz/products/scanpan-classic-28cm-4-8l-non-stick-low-dutch-oven): Shop the SCANPAN Classic 28cm 4.8L low dutch oven in NZ. Danish-made non-stick aluminium cookware for gas and electric hobs. Not for induction.
-  Updated: 2026-12-13T08:58:30Z
+- [Non-Stick Low Dutch Oven 28cm 4.8L | SCANPAN Classic](https://thecastironshop.co.nz/products/scanpan-classic-28cm-4-8l-non-stick-low-dutch-oven): Shop the SCANPAN Classic 28cm 4.8L low dutch oven in NZ. Danish-made non-stick aluminium cookware for gas and electric hobs. Not for induction.
+  Updated: 2026-12-17T08:26:13Z
   Vendor: SCANPAN
   Product Type: Low Dutch Oven
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0879/2470/3509/files/17440_a__70709.1575510029.1280.1280_cb6269d8-6793-47a4-adcc-888e49db5d7c.jpg?v=1790850205
   Price: $649.00 NZD
-- [SCANPAN Classic 24cm 4.8L Dutch Oven NZ](https://thecastironshop.co.nz/products/scanpan-classic-24cm-4-8l-non-stick-dutch-oven): Shop the SCANPAN Classic 24cm 4.8L dutch oven in NZ. Danish-made non-stick aluminium cookware for gas and electric hobs. Not for induction.
-  Updated: 2026-12-13T08:58:31Z
+- [Non-Stick Dutch Oven 24cm 4.8L | SCANPAN Classic](https://thecastironshop.co.nz/products/scanpan-classic-24cm-4-8l-non-stick-dutch-oven): Shop the SCANPAN Classic 24cm 4.8L dutch oven in NZ. Danish-made non-stick aluminium cookware for gas and electric hobs. Not for induction.
+  Updated: 2026-12-17T08:26:19Z
   Vendor: SCANPAN
   Product Type: Dutch Oven
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0879/2470/3509/files/17540_a__35859.1575510038.1280.1280.jpg?v=1790850206
   Price: $659.00 NZD
-- [SCANPAN Classic 26cm Dutch Oven NZ](https://thecastironshop.co.nz/products/scanpan-classic-26cm-6-5l-non-stick-dutch-oven): Shop the SCANPAN Classic 26cm dutch oven in NZ. Non-stick aluminium, 6.5L capacity. Oven safe to 250°C. Not for induction.
-  Updated: 2026-12-13T08:58:31Z
+- [Non-Stick Dutch Oven 26cm 6.5L | SCANPAN Classic](https://thecastironshop.co.nz/products/scanpan-classic-26cm-6-5l-non-stick-dutch-oven): Shop the SCANPAN Classic 26cm dutch oven in NZ. Non-stick aluminium, 6.5L capacity. Oven safe to 250°C. Not for induction.
+  Updated: 2026-12-17T08:26:17Z
   Vendor: SCANPAN
   Product Type: Dutch Oven
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0879/2470/3509/files/17560_a__73650.1575510042.1280.1280.jpg?v=1790851031
   Price: $719.00 NZD
-- [SCANPAN Classic 32cm Stew Pot NZ](https://thecastironshop.co.nz/products/scanpan-classic-32cm-7-5l-non-stick-stew-pot): Shop the SCANPAN Classic 32cm stew pot in NZ. Non-stick aluminium, 7.5L capacity. Oven safe to 250°C. Not for induction.
-  Updated: 2026-12-13T08:58:31Z
+- [Non-Stick Stew Pot 32cm 7.5L | SCANPAN Classic](https://thecastironshop.co.nz/products/scanpan-classic-32cm-7-5l-non-stick-stew-pot): Shop the SCANPAN Classic 32cm stew pot in NZ. Non-stick aluminium, 7.5L capacity. Oven safe to 250°C. Not for induction.
+  Updated: 2026-12-17T08:26:16Z
   Vendor: SCANPAN
   Product Type: Stew Pot
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0879/2470/3509/files/17670_a__28998.1575939619.1280.1280.jpg?v=1790851032
   Price: $769.00 NZD
-- [SCANPAN Classic 25cm Crêpe Pan NZ](https://thecastironshop.co.nz/products/scanpan-classic-25cm-non-stick-crepe-pan): Shop the SCANPAN Classic 25cm crêpe pan in NZ. Non-stick aluminium. Oven safe to 250°C. Not for induction.
-  Updated: 2026-12-13T08:58:31Z
+- [Non-Stick Crêpe Pan 25cm | SCANPAN Classic](https://thecastironshop.co.nz/products/scanpan-classic-25cm-non-stick-crepe-pan): Shop the SCANPAN Classic 25cm crêpe pan in NZ. Non-stick aluminium. Oven safe to 250°C. Not for induction.
+  Updated: 2026-12-17T08:26:15Z
   Vendor: SCANPAN
   Product Type: Crêpe Pan
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0879/2470/3509/files/17725_a__66086.1575510098.1280.1280.jpg?v=1790851033
   Price: $379.00 NZD
-- [SCANPAN Classic 27 x 27cm Square Grill Pan NZ](https://thecastironshop.co.nz/products/scanpan-classic-27-x-27cm-non-stick-square-grill-pan): Shop the SCANPAN Classic 27 x 27cm square grill pan in NZ. Non-stick aluminium. Oven safe to 250°C. Not for induction.
-  Updated: 2026-12-13T08:58:31Z
+- [Non-Stick Square Grill Pan 27 x 27cm | SCANPAN Classic](https://thecastironshop.co.nz/products/scanpan-classic-27-x-27cm-non-stick-square-grill-pan): Shop the SCANPAN Classic 27 x 27cm square grill pan in NZ. Non-stick aluminium. Oven safe to 250°C. Not for induction.
+  Updated: 2026-12-17T08:26:14Z
   Vendor: SCANPAN
   Product Type: Square Grill Pan
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0879/2470/3509/files/17727_a__27703.1575510101.1280.1280.jpg?v=1790851034
   Price: $479.00 NZD
-- [SCANPAN Classic 28 x 28cm Square Grill Pan NZ](https://thecastironshop.co.nz/products/scanpan-classic-28-x-28cm-non-stick-square-grill-pan): Shop the SCANPAN Classic 28 x 28cm square grill pan in NZ. Non-stick aluminium. Oven safe to 250°C. Not for induction.
-  Updated: 2026-12-13T08:58:31Z
+- [Non-Stick Square Grill Pan 28 x 28cm | SCANPAN Classic](https://thecastironshop.co.nz/products/scanpan-classic-28-x-28cm-non-stick-square-grill-pan): Shop the SCANPAN Classic 28 x 28cm square grill pan in NZ. Non-stick aluminium. Oven safe to 250°C. Not for induction.
+  Updated: 2026-12-17T08:26:15Z
   Vendor: SCANPAN
   Product Type: Square Grill Pan
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0879/2470/3509/files/17729_a__25847.1575510105.1280.1280.jpg?v=1790851035
   Price: $529.00 NZD
-- [SCANPAN Classic 44 x 24cm Stove Top Grill NZ](https://thecastironshop.co.nz/products/scanpan-classic-44-x-24cm-non-stick-stove-top-grill): Shop the SCANPAN Classic 44 x 24cm stove top grill in NZ. Non-stick aluminium. Oven safe to 250°C. Not for induction.
-  Updated: 2026-12-13T08:58:32Z
+- [Non-Stick Stove Top Grill 44 x 24cm | SCANPAN Classic](https://thecastironshop.co.nz/products/scanpan-classic-44-x-24cm-non-stick-stove-top-grill): Shop the SCANPAN Classic 44 x 24cm stove top grill in NZ. Non-stick aluminium. Oven safe to 250°C. Not for induction.
+  Updated: 2026-12-17T08:26:16Z
   Vendor: SCANPAN
   Product Type: Stove Top Grill
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0879/2470/3509/files/17730_a__97102.1575510108.1280.1280.jpg?v=1790851036
   Price: $579.00 NZD
-- [SCANPAN Classic 34 x 22cm Small Roaster NZ](https://thecastironshop.co.nz/products/scanpan-classic-34-x-22cm-3-25l-non-stick-small-roaster): Shop the SCANPAN Classic 34 x 22cm small roaster in NZ. Non-stick aluminium, 3.25L capacity. Oven safe to 250°C. Not for induction.
-  Updated: 2026-12-13T08:58:32Z
+- [Non-Stick Small Roaster 34 x 22cm 3.25L | SCANPAN Classic](https://thecastironshop.co.nz/products/scanpan-classic-34-x-22cm-3-25l-non-stick-small-roaster): Shop the SCANPAN Classic 34 x 22cm small roaster in NZ. Non-stick aluminium, 3.25L capacity. Oven safe to 250°C. Not for induction.
+  Updated: 2026-12-17T08:26:18Z
   Vendor: SCANPAN
   Product Type: Small Roaster
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0879/2470/3509/files/17733_a__67350.1578971702.1280.1280.jpg?v=1790851038
   Price: $469.00 NZD
-- [SCANPAN Classic 39 x 27cm Medium Roaster NZ](https://thecastironshop.co.nz/products/scanpan-classic-39-x-27cm-5l-non-stick-medium-roaster): Shop the SCANPAN Classic 39 x 27cm medium roaster in NZ. Non-stick aluminium, 5L capacity. Oven safe to 250°C. Not for induction.
-  Updated: 2026-12-13T08:58:32Z
+- [Non-Stick Medium Roaster 39 x 27cm 5L | SCANPAN Classic](https://thecastironshop.co.nz/products/scanpan-classic-39-x-27cm-5l-non-stick-medium-roaster): Shop the SCANPAN Classic 39 x 27cm medium roaster in NZ. Non-stick aluminium, 5L capacity. Oven safe to 250°C. Not for induction.
+  Updated: 2026-12-17T08:26:15Z
   Vendor: SCANPAN
   Product Type: Medium Roaster
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0879/2470/3509/files/17732_a__42307.1578971699.1280.1280.jpg?v=1790851038
   Price: $569.00 NZD
-- [SCANPAN Classic 44 x 32cm Large Roaster NZ](https://thecastironshop.co.nz/products/scanpan-classic-44-x-32cm-7-75l-non-stick-large-roaster): Shop the SCANPAN Classic 44 x 32cm large roaster in NZ. Non-stick aluminium, 7.75L capacity. Oven safe to 250°C. Not for induction.
-  Updated: 2026-12-13T08:58:33Z
+- [Non-Stick Large Roaster 44 x 32cm 7.75L | SCANPAN Classic](https://thecastironshop.co.nz/products/scanpan-classic-44-x-32cm-7-75l-non-stick-large-roaster): Shop the SCANPAN Classic 44 x 32cm large roaster in NZ. Non-stick aluminium, 7.75L capacity. Oven safe to 250°C. Not for induction.
+  Updated: 2026-12-17T08:26:21Z
   Vendor: SCANPAN
   Product Type: Large Roaster
   Availability: Available
@@ -860,92 +860,92 @@
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0879/2470/3509/files/17830_a__78318.1575510148.1280.1280.jpg?v=1790852056
   Price: $149.00 NZD
-- [SCANPAN Classic 20cm & 28cm Fry Pan Set NZ](https://thecastironshop.co.nz/products/scanpan-classic-20cm-28cm-non-stick-fry-pan-set): Shop the SCANPAN Classic 20cm and 28cm non-stick fry pan set in NZ. Two Danish-made aluminium pans for everyday cooking. Not suitable for induction.
-  Updated: 2026-12-13T08:58:34Z
+- [Non-Stick Fry Pan Set 20cm & 28cm | SCANPAN Classic](https://thecastironshop.co.nz/products/scanpan-classic-20cm-28cm-non-stick-fry-pan-set): Shop the SCANPAN Classic 20cm and 28cm non-stick fry pan set in NZ. Two Danish-made aluminium pans for everyday cooking. Not suitable for induction.
+  Updated: 2026-12-17T08:26:18Z
   Vendor: SCANPAN
   Product Type: Cookware Set
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0879/2470/3509/files/17928_a__69311.1732554421.1280.1280.jpg?v=1790852058
   Price: $649.00 NZD
-- [SCANPAN Classic Induction 20cm Fry Pan NZ](https://thecastironshop.co.nz/products/scanpan-classic-induction-20cm-non-stick-fry-pan): Shop the SCANPAN Classic Induction 20cm non-stick fry pan in NZ. Danish-made aluminium cookware for all cooktops, including induction. Oven safe to 250°C.
-  Updated: 2026-12-13T08:58:34Z
+- [Non-Stick Fry Pan 20cm | SCANPAN Classic Induction](https://thecastironshop.co.nz/products/scanpan-classic-induction-20cm-non-stick-fry-pan): Shop the SCANPAN Classic Induction 20cm non-stick fry pan in NZ. Danish-made aluminium cookware for all cooktops, including induction. Oven safe to 250°C.
+  Updated: 2026-12-17T08:26:16Z
   Vendor: SCANPAN
   Product Type: Fry Pan
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0879/2470/3509/files/17240_a__27296.1575509858.1280.1280.jpg?v=1790852059
   Price: $399.00 NZD
-- [SCANPAN Classic Induction 26cm Fry Pan NZ](https://thecastironshop.co.nz/products/scanpan-classic-induction-26cm-non-stick-fry-pan): Shop the SCANPAN Classic Induction 26cm non-stick fry pan in NZ. Danish-made aluminium cookware for all cooktops, including induction. Oven safe to 250°C.
-  Updated: 2026-12-13T08:58:34Z
+- [Non-Stick Fry Pan 26cm | SCANPAN Classic Induction](https://thecastironshop.co.nz/products/scanpan-classic-induction-26cm-non-stick-fry-pan): Shop the SCANPAN Classic Induction 26cm non-stick fry pan in NZ. Danish-made aluminium cookware for all cooktops, including induction. Oven safe to 250°C.
+  Updated: 2026-12-17T08:26:15Z
   Vendor: SCANPAN
   Product Type: Fry Pan
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0879/2470/3509/files/17241_a__76283.1575509863.1280.1280.jpg?v=1790852060
   Price: $479.00 NZD
-- [SCANPAN Classic Induction 28cm Fry Pan NZ](https://thecastironshop.co.nz/products/scanpan-classic-induction-28cm-non-stick-fry-pan): Shop the SCANPAN Classic Induction 28cm fry pan in NZ. Non-stick aluminium. Suitable for induction. Oven safe to 250°C.
-  Updated: 2026-12-13T08:58:35Z
+- [Non-Stick Fry Pan 28cm | SCANPAN Classic Induction](https://thecastironshop.co.nz/products/scanpan-classic-induction-28cm-non-stick-fry-pan): Shop the SCANPAN Classic Induction 28cm fry pan in NZ. Non-stick aluminium. Suitable for induction. Oven safe to 250°C.
+  Updated: 2026-12-17T08:26:16Z
   Vendor: SCANPAN
   Product Type: Fry Pan
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0879/2470/3509/files/17242_a__22455.1575509868.1280.1280.jpg?v=1790853216
   Price: $549.00 NZD
-- [SCANPAN Classic Induction 32cm Fry Pan NZ](https://thecastironshop.co.nz/products/scanpan-classic-induction-32cm-non-stick-fry-pan): Shop the SCANPAN Classic Induction 32cm fry pan in NZ. Non-stick aluminium. Suitable for induction. Oven safe to 250°C.
-  Updated: 2026-12-13T08:58:35Z
+- [Non-Stick Fry Pan 32cm | SCANPAN Classic Induction](https://thecastironshop.co.nz/products/scanpan-classic-induction-32cm-non-stick-fry-pan): Shop the SCANPAN Classic Induction 32cm fry pan in NZ. Non-stick aluminium. Suitable for induction. Oven safe to 250°C.
+  Updated: 2026-12-17T08:26:18Z
   Vendor: SCANPAN
   Product Type: Fry Pan
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0879/2470/3509/files/17243_a__77544.1575509874.1280.1280.jpg?v=1790853218
   Price: $579.00 NZD
-- [SCANPAN Classic Induction 18cm Saucepan NZ](https://thecastironshop.co.nz/products/scanpan-classic-induction-18cm-1-8l-non-stick-saucepan): Shop the SCANPAN Classic Induction 18cm saucepan in NZ. Non-stick aluminium, 1.8L capacity. Suitable for induction. Oven safe to 250°C.
-  Updated: 2026-12-13T08:58:35Z
+- [Non-Stick Saucepan 18cm 1.8L | SCANPAN Classic Induction](https://thecastironshop.co.nz/products/scanpan-classic-induction-18cm-1-8l-non-stick-saucepan): Shop the SCANPAN Classic Induction 18cm saucepan in NZ. Non-stick aluminium, 1.8L capacity. Suitable for induction. Oven safe to 250°C.
+  Updated: 2026-12-17T08:26:19Z
   Vendor: SCANPAN
   Product Type: Saucepan
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0879/2470/3509/files/17250_a__12201.1575510016.1280.1280.jpg?v=1790853219
   Price: $569.00 NZD
-- [SCANPAN Classic Induction 20cm Saucepan NZ](https://thecastironshop.co.nz/products/scanpan-classic-induction-20cm-3l-non-stick-saucepan): Shop the SCANPAN Classic Induction 20cm saucepan in NZ. Non-stick aluminium, 3L capacity. Suitable for induction. Oven safe to 250°C.
-  Updated: 2026-12-13T08:58:35Z
+- [Non-Stick Saucepan 20cm 3L | SCANPAN Classic Induction](https://thecastironshop.co.nz/products/scanpan-classic-induction-20cm-3l-non-stick-saucepan): Shop the SCANPAN Classic Induction 20cm saucepan in NZ. Non-stick aluminium, 3L capacity. Suitable for induction. Oven safe to 250°C.
+  Updated: 2026-12-17T08:26:17Z
   Vendor: SCANPAN
   Product Type: Saucepan
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0879/2470/3509/files/17244_a__18099.1575509985.1280.1280.jpg?v=1790853219
   Price: $629.00 NZD
-- [SCANPAN Classic Induction 28cm Sauté Pan NZ](https://thecastironshop.co.nz/products/scanpan-classic-induction-28cm-3l-non-stick-saute-pan): Shop the SCANPAN Classic Induction 28cm sauté pan in NZ. Non-stick aluminium, 3L capacity. Suitable for induction. Oven safe to 250°C.
-  Updated: 2026-12-13T08:58:35Z
+- [Non-Stick Sauté Pan 28cm 3L | SCANPAN Classic Induction](https://thecastironshop.co.nz/products/scanpan-classic-induction-28cm-3l-non-stick-saute-pan): Shop the SCANPAN Classic Induction 28cm sauté pan in NZ. Non-stick aluminium, 3L capacity. Suitable for induction. Oven safe to 250°C.
+  Updated: 2026-12-17T08:26:19Z
   Vendor: SCANPAN
   Product Type: Sauté Pan
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0879/2470/3509/files/17245_a__02680.1575509990.1280.1280.jpg?v=1790853221
   Price: $729.00 NZD
-- [SCANPAN Classic Induction 26cm Tall Dutch Oven NZ](https://thecastironshop.co.nz/products/scanpan-classic-induction-26cm-6-5l-non-stick-tall-dutch-oven): Shop the SCANPAN Classic Induction 26cm tall dutch oven in NZ. Non-stick aluminium, 6.5L capacity. Suitable for induction. Oven safe to 250°C.
-  Updated: 2026-12-13T08:58:36Z
+- [Non-Stick Tall Dutch Oven 26cm | SCANPAN Classic Induction](https://thecastironshop.co.nz/products/scanpan-classic-induction-26cm-6-5l-non-stick-tall-dutch-oven): Shop the SCANPAN Classic Induction 26cm tall dutch oven in NZ. Non-stick aluminium, 6.5L capacity. Suitable for induction. Oven safe to 250°C.
+  Updated: 2026-12-17T08:26:18Z
   Vendor: SCANPAN
   Product Type: Tall Dutch Oven
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0879/2470/3509/files/17246_a__95167.1575509996.1280.1280.jpg?v=1790853222
   Price: $849.00 NZD
-- [SCANPAN Classic Induction 28cm Stew Pot NZ](https://thecastironshop.co.nz/products/scanpan-classic-induction-28cm-6l-non-stick-stew-pot): Shop the SCANPAN Classic Induction 28cm stew pot in NZ. Non-stick aluminium, 6L capacity. Suitable for induction. Oven safe to 250°C.
-  Updated: 2026-12-13T08:58:36Z
+- [Non-Stick Stew Pot 28cm 6L | SCANPAN Classic Induction](https://thecastironshop.co.nz/products/scanpan-classic-induction-28cm-6l-non-stick-stew-pot): Shop the SCANPAN Classic Induction 28cm stew pot in NZ. Non-stick aluminium, 6L capacity. Suitable for induction. Oven safe to 250°C.
+  Updated: 2026-12-17T08:26:14Z
   Vendor: SCANPAN
   Product Type: Stew Pot
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0879/2470/3509/files/17255_a__43541.1695751640.1280.1280.jpg?v=1790853223
   Price: $849.00 NZD
-- [SCANPAN Classic Induction 32cm Stew Pot NZ](https://thecastironshop.co.nz/products/scanpan-classic-induction-32cm-7-5l-non-stick-stew-pot): Shop the SCANPAN Classic Induction 32cm stew pot in NZ. Non-stick aluminium, 7.5L capacity. Suitable for induction. Oven safe to 250°C.
-  Updated: 2026-12-13T08:58:36Z
+- [Non-Stick Stew Pot 32cm 7.5L | SCANPAN Classic Induction](https://thecastironshop.co.nz/products/scanpan-classic-induction-32cm-7-5l-non-stick-stew-pot): Shop the SCANPAN Classic Induction 32cm stew pot in NZ. Non-stick aluminium, 7.5L capacity. Suitable for induction. Oven safe to 250°C.
+  Updated: 2026-12-17T08:26:16Z
   Vendor: SCANPAN
   Product Type: Stew Pot
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0879/2470/3509/files/17251_a__29490.1609999503.1280.1280.jpg?v=1790853224
   Price: $929.00 NZD
-- [SCANPAN Classic Induction 27 x 27cm Square Grill Pan NZ](https://thecastironshop.co.nz/products/scanpan-classic-induction-27-x-27cm-non-stick-square-grill-pan): Shop the SCANPAN Classic Induction 27 x 27cm square grill pan in NZ. Non-stick aluminium. Suitable for induction. Oven safe to 250°C.
-  Updated: 2026-12-13T08:58:36Z
+- [Non-Stick Grill Pan 27 x 27cm | SCANPAN Classic Induction](https://thecastironshop.co.nz/products/scanpan-classic-induction-27-x-27cm-non-stick-square-grill-pan): Shop the SCANPAN Classic Induction 27 x 27cm square grill pan in NZ. Non-stick aluminium. Suitable for induction. Oven safe to 250°C.
+  Updated: 2026-12-17T08:26:15Z
   Vendor: SCANPAN
   Product Type: Square Grill Pan
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0879/2470/3509/files/17247_a__30250.1575510001.1280.1280.jpg?v=1790853225
   Price: $569.00 NZD
-- [SCANPAN Classic Induction 32cm Wok NZ](https://thecastironshop.co.nz/products/scanpan-classic-induction-32cm-non-stick-wok): Shop the SCANPAN Classic Induction 32cm wok in NZ. Non-stick aluminium. Suitable for induction. Oven safe to 250°C.
-  Updated: 2026-12-13T08:58:36Z
+- [Non-Stick Wok 32cm | SCANPAN Classic Induction](https://thecastironshop.co.nz/products/scanpan-classic-induction-32cm-non-stick-wok): Shop the SCANPAN Classic Induction 32cm wok in NZ. Non-stick aluminium. Suitable for induction. Oven safe to 250°C.
+  Updated: 2026-12-17T08:26:16Z
   Vendor: SCANPAN
   Product Type: Wok
   Availability: Available
@@ -992,7 +992,7 @@
   Image: https://cdn.shopify.com/s/files/1/0879/2470/3509/files/campmaster-pot-and-frypan-gas-cooker-stand-2pcs1.jpg?v=1790989765
   Price: $25.99 NZD
 - [Avanti Perforated Strainer With Handles - 25.5cm | The Cast Iron Shop](https://thecastironshop.co.nz/products/avanti-perforated-strainer-with-handles-25-5cm): Shop the Avanti Perforated Strainer With Handles 25.5cm. A dishwasher safe colander for draining pasta and rinsing fruit or vegetables.
-  Updated: 2026-12-13T08:58:37Z
+  Updated: 2026-12-16T02:41:12Z
   Vendor: Avanti
   Product Type: Care & Accessories
   Availability: Available
@@ -1019,43 +1019,43 @@
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0879/2470/3509/files/wilkie-brothers-salt-pepper-mill-set-rubberwood-10cm1.jpg?v=1790996281
   Price: $80.99 NZD
-- [SCANPAN Classic Induction 24cm Stir Fry Pan NZ](https://thecastironshop.co.nz/products/scanpan-classic-induction-24cm-non-stick-stir-fry-pan): Shop the SCANPAN Classic Induction 24cm stir fry pan in NZ. Non-stick aluminium. Induction-compatible. Made in Denmark.
-  Updated: 2026-12-13T08:58:38Z
+- [Non-Stick Stir Fry Pan 24cm | SCANPAN Classic Induction](https://thecastironshop.co.nz/products/scanpan-classic-induction-24cm-non-stick-stir-fry-pan): Shop the SCANPAN Classic Induction 24cm stir fry pan in NZ. Non-stick aluminium. Induction-compatible. Made in Denmark.
+  Updated: 2026-12-17T08:26:17Z
   Vendor: SCANPAN
   Product Type: Stir Fry Pan
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0879/2470/3509/files/17253_a__62174.1694628640.1280.1280.jpg?v=1791109689
   Price: $569.00 NZD
-- [SCANPAN Classic Induction 32cm Chef Pan NZ](https://thecastironshop.co.nz/products/scanpan-classic-induction-32cm-4l-non-stick-chef-pan): Shop the SCANPAN Classic Induction 32cm chef pan in NZ. Non-stick aluminium, 4L capacity. Induction-compatible. Glass lid included.
-  Updated: 2026-12-13T08:58:38Z
+- [Non-Stick Chef Pan 32cm 4L | SCANPAN Classic Induction](https://thecastironshop.co.nz/products/scanpan-classic-induction-32cm-4l-non-stick-chef-pan): Shop the SCANPAN Classic Induction 32cm chef pan in NZ. Non-stick aluminium, 4L capacity. Induction-compatible. Glass lid included.
+  Updated: 2026-12-17T08:26:17Z
   Vendor: SCANPAN
   Product Type: Chef Pan
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0879/2470/3509/files/17249_a__43240.1575510011.1280.1280.jpg?v=1791109690
   Price: $749.00 NZD
-- [SCANPAN Classic Induction 36cm Paella Pan NZ](https://thecastironshop.co.nz/products/scanpan-classic-induction-36cm-8-5l-non-stick-paella-pan): Shop the SCANPAN Classic Induction 36cm paella pan in NZ. Non-stick aluminium, 8.5L capacity. Induction-compatible. Made in Denmark.
-  Updated: 2026-12-13T08:58:38Z
+- [Non-Stick Paella Pan 36cm 8.5L | SCANPAN Classic Induction](https://thecastironshop.co.nz/products/scanpan-classic-induction-36cm-8-5l-non-stick-paella-pan): Shop the SCANPAN Classic Induction 36cm paella pan in NZ. Non-stick aluminium, 8.5L capacity. Induction-compatible. Made in Denmark.
+  Updated: 2026-12-17T08:26:18Z
   Vendor: SCANPAN
   Product Type: Paella Pan
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0879/2470/3509/files/17254_a__79199.1694628653.1280.1280.jpg?v=1791109692
   Price: $729.00 NZD
-- [SCANPAN Classic Induction 24cm & 28cm Fry Pan Set NZ](https://thecastironshop.co.nz/products/scanpan-classic-induction-24cm-28cm-non-stick-fry-pan-set): Shop the SCANPAN Classic Induction 24cm & 28cm fry pan set in NZ. Non-stick aluminium. Induction-compatible. Made in Denmark.
-  Updated: 2026-12-13T08:58:38Z
+- [Non-Stick Fry Pan Set 24cm/28cm | SCANPAN Classic Induction](https://thecastironshop.co.nz/products/scanpan-classic-induction-24cm-28cm-non-stick-fry-pan-set): Shop the SCANPAN Classic Induction 24cm & 28cm fry pan set in NZ. Non-stick aluminium. Induction-compatible. Made in Denmark.
+  Updated: 2026-12-17T08:26:19Z
   Vendor: SCANPAN
   Product Type: Fry Pan Set
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0879/2470/3509/files/17252_a__49300.1733331903.1280.1280.jpg?v=1791109693
   Price: $919.00 NZD
-- [SCANPAN PRO IQ 20cm Fry Pan NZ](https://thecastironshop.co.nz/products/scanpan-pro-iq-20cm-non-stick-fry-pan): Shop the SCANPAN PRO IQ 20cm fry pan in NZ. Non-stick aluminium. Induction-compatible. Made in Denmark.
-  Updated: 2026-12-13T08:58:38Z
+- [Non-Stick Fry Pan 20cm | SCANPAN PRO IQ](https://thecastironshop.co.nz/products/scanpan-pro-iq-20cm-non-stick-fry-pan): Shop the SCANPAN PRO IQ 20cm fry pan in NZ. Non-stick aluminium. Induction-compatible. Made in Denmark.
+  Updated: 2026-12-17T08:26:19Z
   Vendor: SCANPAN
   Product Type: Fry Pan
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0879/2470/3509/files/17600_a__03506.1575510045.1280.1280.jpg?v=1791109694
   Price: $479.00 NZD
-- [SCANPAN PRO IQ 24cm Fry Pan NZ](https://thecastironshop.co.nz/products/scanpan-pro-iq-24cm-non-stick-fry-pan): Shop the SCANPAN PRO IQ 24cm fry pan in NZ. Non-stick aluminium. Induction-compatible. Made in Denmark.
-  Updated: 2026-12-13T08:58:39Z
+- [Non-Stick Fry Pan 24cm | SCANPAN PRO IQ](https://thecastironshop.co.nz/products/scanpan-pro-iq-24cm-non-stick-fry-pan): Shop the SCANPAN PRO IQ 24cm fry pan in NZ. Non-stick aluminium. Induction-compatible. Made in Denmark.
+  Updated: 2026-12-17T08:26:20Z
   Vendor: SCANPAN
   Product Type: Fry Pan
   Availability: Available
@@ -1199,7 +1199,7 @@
   Image: https://cdn.shopify.com/s/files/1/0879/2470/3509/files/wooden-spatula-set-6pcs1.jpg?v=1791446358
   Price: $129.99 NZD
 - [Avanti Low Profile Mortar and Pestle 20cm | Cast Iron Shop](https://thecastironshop.co.nz/products/avanti-low-profile-mortar-and-pestle-20cm): Shop the Avanti Low Profile Mortar and Pestle 20cm. Solid granite grinder for herbs, spices, pastes, dips, pesto, salsa and guacamole.
-  Updated: 2026-12-13T08:58:46Z
+  Updated: 2026-12-14T09:38:56Z
   Vendor: Avanti
   Product Type: Care & Accessories
   Availability: Available
@@ -1212,13 +1212,6 @@
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0879/2470/3509/files/campfire-cast-iron-saucepan-skillet-frying-pan-combo-2-2l-20cm1.webp?v=1791695287
   Price: $99.99 NZD
-- [Peer Sorensen Acacia Serving Ladder | Cast Iron Shop](https://thecastironshop.co.nz/products/peer-sorensen-acacia-wood-three-tiered-serving-ladder): Shop the Peer Sorensen Acacia Wood Three Tiered Serving Ladder with three removable boards, raised lips and fold-flat storage for entertaining.
-  Updated: 2026-12-13T08:58:46Z
-  Vendor: Peer Sorensen
-  Product Type: Care & Accessories
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0879/2470/3509/files/peer-sorensen-acacia-wood-three-tiered-serving-ladder1.webp?v=1791752731
-  Price: $199.00 NZD
 - [Chasseur 20cm Round French Oven Inferno Red NZ](https://thecastironshop.co.nz/products/chasseur-classic-round-french-oven-20cm-2-5l-inferno-red): Shop the Chasseur 20cm round french oven in Inferno Red. French-made enamelled cast iron, 2.5L capacity. Induction compatible. NZ online store.
   Updated: 2026-12-13T08:58:46Z
   Vendor: Chasseur
@@ -1395,7 +1388,7 @@
   Image: https://cdn.shopify.com/s/files/1/0879/2470/3509/files/19915_a__51542.1707973769.1280.1280.jpg?v=1792230482
   Price: $629.00 NZD
 - [Chasseur 28cm Round French Oven Brilliant White NZ](https://thecastironshop.co.nz/products/chasseur-classic-round-french-oven-28cm-6-1l-brilliant-white): Shop the Chasseur 28cm round french oven in Brilliant White. French-made enamelled cast iron, 6.1L. Induction compatible.
-  Updated: 2026-12-13T08:58:51Z
+  Updated: 2026-12-16T02:42:57Z
   Vendor: Chasseur
   Product Type: Round French Oven
   Availability: Available
@@ -1416,14 +1409,14 @@
   Image: https://cdn.shopify.com/s/files/1/0879/2470/3509/files/19975_a__79337.1703006174.1280.1280.jpg?v=1792230485
   Price: $569.00 NZD
 - [Chasseur 25cm Square Grill Pan Brilliant White NZ](https://thecastironshop.co.nz/products/chasseur-classic-square-grill-pan-25cm-brilliant-white): Shop the Chasseur 25cm square grill pan in Brilliant White. French-made enamelled cast iron. Induction compatible.
-  Updated: 2026-12-13T08:58:55Z
+  Updated: 2026-12-15T02:58:46Z
   Vendor: Chasseur
   Product Type: Square Grill Pan
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0879/2470/3509/files/19957_a__10862.1708621906.1280.1280.jpg?v=1792230767
   Price: $315.00 NZD
 - [Chasseur 40 x 26cm Roasting Pan Brilliant White NZ](https://thecastironshop.co.nz/products/chasseur-classic-roasting-pan-40-x-26cm-brilliant-white): Shop the Chasseur 40 x 26cm roasting pan in Brilliant White. French-made enamelled cast iron. Induction compatible.
-  Updated: 2026-12-13T08:58:55Z
+  Updated: 2026-12-15T03:01:14Z
   Vendor: Chasseur
   Product Type: Roasting Pan
   Availability: Available
@@ -1472,7 +1465,7 @@
   Image: https://cdn.shopify.com/s/files/1/0879/2470/3509/files/19536_a__62090.1703005993.1280.1280.jpg?v=1792230779
   Price: $569.00 NZD
 - [Chasseur 26cm Frying Pan with Wooden Handle French Blue NZ](https://thecastironshop.co.nz/products/chasseur-classic-frying-pan-with-wooden-handle-26cm-french-blue): Shop the Chasseur 26cm frying pan with wooden handle in French Blue. French-made enamelled cast iron. Induction compatible.
-  Updated: 2026-12-13T08:58:57Z
+  Updated: 2026-12-16T21:04:10Z
   Vendor: Chasseur
   Product Type: Frying Pan with Wooden Handle
   Availability: Available
@@ -1486,14 +1479,14 @@
   Image: https://cdn.shopify.com/s/files/1/0879/2470/3509/files/19552_a__20613.1708621715.1280.1280.jpg?v=1792231506
   Price: $339.00 NZD
 - [Chasseur 25cm Square Grill Pan French Blue NZ](https://thecastironshop.co.nz/products/chasseur-classic-square-grill-pan-25cm-french-blue): Shop the Chasseur 25cm square grill pan in French Blue. French-made enamelled cast iron. Induction compatible.
-  Updated: 2026-12-13T08:58:57Z
+  Updated: 2026-12-15T03:04:50Z
   Vendor: Chasseur
   Product Type: Square Grill Pan
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0879/2470/3509/files/19557_a__19308.1708621726.1280.1280.jpg?v=1792231507
   Price: $315.00 NZD
 - [Chasseur 40 x 26cm Roasting Pan French Blue NZ](https://thecastironshop.co.nz/products/chasseur-classic-roasting-pan-40-x-26cm-french-blue): Shop the Chasseur 40 x 26cm roasting pan in French Blue. French-made enamelled cast iron. Induction compatible.
-  Updated: 2026-12-13T08:58:58Z
+  Updated: 2026-12-15T03:08:31Z
   Vendor: Chasseur
   Product Type: Roasting Pan
   Availability: Available
@@ -1563,7 +1556,7 @@
   Image: https://cdn.shopify.com/s/files/1/0879/2470/3509/files/19652_a__55280.1708621763.1280.1280.jpg?v=1792231671
   Price: $339.00 NZD
 - [Chasseur 40 x 26cm Roasting Pan Federation Red NZ](https://thecastironshop.co.nz/products/chasseur-classic-roasting-pan-40-x-26cm-federation-red): Shop the Chasseur 40 x 26cm roasting pan in Federation Red. French-made enamelled cast iron. Induction compatible.
-  Updated: 2026-12-13T08:59:00Z
+  Updated: 2026-12-15T02:59:28Z
   Vendor: Chasseur
   Product Type: Roasting Pan
   Availability: Available
@@ -1598,7 +1591,7 @@
   Image: https://cdn.shopify.com/s/files/1/0879/2470/3509/files/19647_a__06835.1707973706.1280.1280.jpg?v=1792231678
   Price: $629.00 NZD
 - [Chasseur 28cm Round French Oven Matte Black NZ](https://thecastironshop.co.nz/products/chasseur-classic-round-french-oven-28cm-6-1l-matte-black): Shop the Chasseur 28cm round french oven in Matte Black. French-made enamelled cast iron, 6.1L. Induction compatible.
-  Updated: 2026-12-13T08:59:01Z
+  Updated: 2026-12-16T03:11:20Z
   Vendor: Chasseur
   Product Type: Round French Oven
   Availability: Available
@@ -1626,14 +1619,14 @@
   Image: https://cdn.shopify.com/s/files/1/0879/2470/3509/files/19667_a__27731.1703006077.1280.1280.jpg?v=1792232003
   Price: $569.00 NZD
 - [Chasseur 40 x 26cm Roasting Pan Matte Black NZ](https://thecastironshop.co.nz/products/chasseur-classic-roasting-pan-40-x-26cm-matte-black): Shop the Chasseur 40 x 26cm roasting pan in Matte Black. French-made enamelled cast iron. Induction compatible.
-  Updated: 2026-12-13T08:59:02Z
+  Updated: 2026-12-15T03:12:20Z
   Vendor: Chasseur
   Product Type: Roasting Pan
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0879/2470/3509/files/19670_a__98601.1708621782.1280.1280.jpg?v=1792232004
   Price: $410.00 NZD
 - [Chasseur 25cm Square Grill Pan Matte Black NZ](https://thecastironshop.co.nz/products/chasseur-classic-square-grill-pan-25cm-matte-black): Shop the Chasseur 25cm square grill pan in Matte Black. French-made enamelled cast iron. Induction compatible.
-  Updated: 2026-12-13T08:59:02Z
+  Updated: 2026-12-15T03:01:15Z
   Vendor: Chasseur
   Product Type: Square Grill Pan
   Availability: Available
@@ -1675,7 +1668,7 @@
   Image: https://cdn.shopify.com/s/files/1/0879/2470/3509/files/19541_a__78263.1707973571.1280.1280.jpg?v=1792232012
   Price: $629.00 NZD
 - [Chasseur 28cm Round French Oven Duck Egg Blue NZ](https://thecastironshop.co.nz/products/chasseur-classic-round-french-oven-28cm-6-1l-duck-egg-blue): Shop the Chasseur 28cm round french oven in Duck Egg Blue. French-made enamelled cast iron, 6.1L. Induction compatible.
-  Updated: 2026-12-13T08:59:03Z
+  Updated: 2026-12-16T02:41:02Z
   Vendor: Chasseur
   Product Type: Round French Oven
   Availability: Available
@@ -1696,21 +1689,21 @@
   Image: https://cdn.shopify.com/s/files/1/0879/2470/3509/files/19544_a__64987.1703006023.1280.1280.jpg?v=1792232205
   Price: $569.00 NZD
 - [Chasseur 42 x 24cm Rectangular Grill Duck Egg Blue NZ](https://thecastironshop.co.nz/products/chasseur-classic-rectangular-grill-42-x-24cm-duck-egg-blue): Shop the Chasseur 42 x 24cm rectangular grill in Duck Egg Blue. French-made enamelled cast iron. Induction compatible.
-  Updated: 2026-12-13T08:59:04Z
+  Updated: 2026-12-15T02:59:28Z
   Vendor: Chasseur
   Product Type: Rectangular Grill
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0879/2470/3509/files/19166_a__97154.1708621485.1280.1280.jpg?v=1792232206
   Price: $369.00 NZD
 - [Chasseur 25cm Square Grill Pan Duck Egg Blue NZ](https://thecastironshop.co.nz/products/chasseur-classic-square-grill-pan-25cm-duck-egg-blue): Shop the Chasseur 25cm square grill pan in Duck Egg Blue. French-made enamelled cast iron. Induction compatible.
-  Updated: 2026-12-13T08:59:04Z
+  Updated: 2026-12-15T02:58:50Z
   Vendor: Chasseur
   Product Type: Square Grill Pan
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0879/2470/3509/files/19545_a__59798.1708621692.1280.1280.jpg?v=1792232208
   Price: $315.00 NZD
 - [Chasseur 40 x 26cm Roasting Pan Duck Egg Blue NZ](https://thecastironshop.co.nz/products/chasseur-classic-roasting-pan-40-x-26cm-duck-egg-blue): Shop the Chasseur 40 x 26cm roasting pan in Duck Egg Blue. French-made enamelled cast iron. Induction compatible.
-  Updated: 2026-12-13T08:59:04Z
+  Updated: 2026-12-15T03:00:05Z
   Vendor: Chasseur
   Product Type: Roasting Pan
   Availability: Available
@@ -1731,7 +1724,7 @@
   Image: https://cdn.shopify.com/s/files/1/0879/2470/3509/files/19206_a__51466.1638225353.1280.1280.jpg?v=1792232211
   Price: $629.00 NZD
 - [Chasseur 28cm Round French Oven Caviar NZ](https://thecastironshop.co.nz/products/chasseur-classic-round-french-oven-28cm-6-1l-caviar): Shop the Chasseur 28cm round french oven in Caviar. French-made enamelled cast iron, 6.1L. Induction compatible.
-  Updated: 2026-12-13T08:59:05Z
+  Updated: 2026-12-16T02:39:43Z
   Vendor: Chasseur
   Product Type: Round French Oven
   Availability: Available
@@ -1745,7 +1738,7 @@
   Image: https://cdn.shopify.com/s/files/1/0879/2470/3509/files/19208_a__24361.1638225416.1280.1280.jpg?v=1792232213
   Price: $510.00 NZD
 - [Chasseur 25cm Square Grill Pan Caviar NZ](https://thecastironshop.co.nz/products/chasseur-classic-square-grill-pan-25cm-caviar): Shop the Chasseur 25cm square grill pan in Caviar. French-made enamelled cast iron. Induction compatible.
-  Updated: 2026-12-13T08:59:05Z
+  Updated: 2026-12-15T03:09:04Z
   Vendor: Chasseur
   Product Type: Square Grill Pan
   Availability: Available
@@ -1766,7 +1759,7 @@
   Image: https://cdn.shopify.com/s/files/1/0879/2470/3509/files/19117_a__22711.1638225414.1280.1280.jpg?v=1792232346
   Price: $569.00 NZD
 - [Chasseur 40 x 26cm Roasting Pan Caviar NZ](https://thecastironshop.co.nz/products/chasseur-classic-roasting-pan-40-x-26cm-caviar): Shop the Chasseur 40 x 26cm roasting pan in Caviar. French-made enamelled cast iron. Induction compatible.
-  Updated: 2026-12-13T08:59:11Z
+  Updated: 2026-12-15T03:00:05Z
   Vendor: Chasseur
   Product Type: Roasting Pan
   Availability: Available
@@ -1801,84 +1794,84 @@
   Image: https://cdn.shopify.com/s/files/1/0879/2470/3509/files/553_source_1707973686.jpg?v=1792232352
   Price: $529.00 NZD
 - [Chasseur 28cm Round French Oven Cherry Blossom NZ](https://thecastironshop.co.nz/products/chasseur-classic-round-french-oven-28cm-6-1l-cherry-blossom): Shop the Chasseur 28cm round french oven in Cherry Blossom. French-made enamelled cast iron, 6.1L. Induction compatible.
-  Updated: 2026-12-13T08:59:12Z
+  Updated: 2026-12-16T03:41:46Z
   Vendor: Chasseur
   Product Type: Round French Oven
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0879/2470/3509/files/551_source_1707973681.jpg?v=1792232354
   Price: $654.00 NZD
 - [Chasseur 30cm Shallow Casserole Cherry Blossom NZ](https://thecastironshop.co.nz/products/chasseur-classic-shallow-casserole-30cm-2-5l-cherry-blossom): Shop the Chasseur 30cm shallow casserole in Cherry Blossom. French-made enamelled cast iron, 2.5L. Induction compatible.
-  Updated: 2026-12-13T08:59:12Z
+  Updated: 2026-12-16T02:43:08Z
   Vendor: Chasseur
   Product Type: Shallow Casserole
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0879/2470/3509/files/19538_a__01645.1703006004.1280.1280.jpg?v=1792232355
   Price: $569.00 NZD
 - [Chasseur 25cm Square Grill Pan Cherry Blossom NZ](https://thecastironshop.co.nz/products/chasseur-classic-square-grill-pan-25cm-cherry-blossom): Shop the Chasseur 25cm square grill pan in Cherry Blossom. French-made enamelled cast iron. Induction compatible.
-  Updated: 2026-12-13T08:59:13Z
+  Updated: 2026-12-15T02:58:57Z
   Vendor: Chasseur
   Product Type: Square Grill Pan
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0879/2470/3509/files/19539_a__00356.1708621678.1280.1280.jpg?v=1792232614
   Price: $315.00 NZD
 - [Chasseur 26cm Round French Oven Peppermint NZ](https://thecastironshop.co.nz/products/chasseur-classic-round-french-oven-26cm-5l-peppermint): Shop the Chasseur 26cm round french oven in Peppermint. French-made enamelled cast iron, 5L. Induction compatible.
-  Updated: 2026-12-13T08:59:13Z
+  Updated: 2026-12-16T03:36:24Z
   Vendor: Chasseur
   Product Type: Round French Oven
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0879/2470/3509/files/19941_b__00031_b1e74767-c4f2-4b1d-b86c-383629431c62.jpg?v=1792232615
   Price: $629.00 NZD
 - [Chasseur 26cm Round French Oven Liquorice Blue NZ](https://thecastironshop.co.nz/products/chasseur-classic-round-french-oven-26cm-5l-liquorice-blue): Shop the Chasseur 26cm round french oven in Liquorice Blue. French-made enamelled cast iron, 5L. Induction compatible.
-  Updated: 2026-12-13T08:59:13Z
+  Updated: 2026-12-16T02:44:39Z
   Vendor: Chasseur
   Product Type: Round French Oven
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0879/2470/3509/files/19929_b__69702.jpg?v=1792232616
   Price: $629.00 NZD
 - [Chasseur 26cm Round French Oven Bordeaux NZ](https://thecastironshop.co.nz/products/chasseur-classic-round-french-oven-26cm-5l-bordeaux): Shop the Chasseur 26cm round french oven in Bordeaux. French-made enamelled cast iron, 5L. Induction compatible.
-  Updated: 2026-12-13T08:59:13Z
+  Updated: 2026-12-16T03:21:54Z
   Vendor: Chasseur
   Product Type: Round French Oven
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0879/2470/3509/files/19921_b__16864_7a89f18a-c6d7-4e91-9a6b-5d636a3b9c05.jpg?v=1792232618
   Price: $629.00 NZD
 - [Chasseur 26cm Round French Oven Mediterranean Blue NZ](https://thecastironshop.co.nz/products/chasseur-classic-round-french-oven-26cm-5l-mediterranean-blue): Shop the Chasseur 26cm round french oven in Mediterranean Blue. French-made enamelled cast iron, 5L. Induction compatible.
-  Updated: 2026-12-13T08:59:14Z
+  Updated: 2026-12-16T03:35:18Z
   Vendor: Chasseur
   Product Type: Round French Oven
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0879/2470/3509/files/19968_b__47021_3a4c9666-cc73-48c5-9ab4-3c88de2bda08.jpg?v=1792232619
   Price: $629.00 NZD
 - [Chasseur 26cm Round French Oven Sunset NZ](https://thecastironshop.co.nz/products/chasseur-classic-round-french-oven-26cm-5l-sunset): Shop the Chasseur 26cm round french oven in Sunset. French-made enamelled cast iron, 5L. Induction compatible.
-  Updated: 2026-12-13T08:59:14Z
+  Updated: 2026-12-16T03:34:42Z
   Vendor: Chasseur
   Product Type: Round French Oven
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0879/2470/3509/files/19982_b__07733_3dd34090-e7f1-4b69-a1f0-2bc6234ff42d.jpg?v=1792232620
   Price: $629.00 NZD
 - [Chasseur 26cm Round French Oven Quartz NZ](https://thecastironshop.co.nz/products/chasseur-classic-round-french-oven-26cm-5l-quartz): Shop the Chasseur 26cm round french oven in Quartz. French-made enamelled cast iron, 5L. Induction compatible.
-  Updated: 2026-12-13T08:59:14Z
+  Updated: 2026-12-16T03:44:55Z
   Vendor: Chasseur
   Product Type: Round French Oven
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0879/2470/3509/files/19989_b__09647_d4945073-664d-48e7-91f8-58248667ef38.jpg?v=1792232621
   Price: $629.00 NZD
 - [Chasseur 26cm Round French Oven Celestial Grey NZ](https://thecastironshop.co.nz/products/chasseur-classic-round-french-oven-26cm-5l-celestial-grey): Shop the Chasseur 26cm round french oven in Celestial Grey. French-made enamelled cast iron, 5L. Induction compatible.
-  Updated: 2026-12-13T08:59:14Z
+  Updated: 2026-12-16T03:20:32Z
   Vendor: Chasseur
   Product Type: Round French Oven
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0879/2470/3509/files/20012_a__58532--2.jpg?v=1792232622
   Price: $629.00 NZD
 - [Chasseur 26cm Round French Oven Azure NZ](https://thecastironshop.co.nz/products/chasseur-classic-round-french-oven-26cm-5l-azure): Shop the Chasseur 26cm round french oven in Azure. French-made enamelled cast iron, 5L. Induction compatible.
-  Updated: 2026-12-13T08:59:14Z
+  Updated: 2026-12-16T03:14:44Z
   Vendor: Chasseur
   Product Type: Round French Oven
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0879/2470/3509/files/19792_b__61556.jpg?v=1792232624
   Price: $629.00 NZD
 - [Chasseur 29cm Terrine French Blue NZ](https://thecastironshop.co.nz/products/chasseur-classic-terrine-29cm-1-2l-french-blue): Shop the Chasseur 29cm terrine in French Blue. French-made enamelled cast iron, 1.2L. Induction compatible.
-  Updated: 2026-12-13T08:59:15Z
+  Updated: 2026-12-16T02:44:42Z
   Vendor: Chasseur
   Product Type: Terrine
   Availability: Available
@@ -1906,14 +1899,14 @@
   Image: https://cdn.shopify.com/s/files/1/0879/2470/3509/files/19945_a__48512--1.jpg?v=1792232711
   Price: $410.00 NZD
 - [Chasseur 30cm Shallow Casserole Liquorice Blue NZ](https://thecastironshop.co.nz/products/chasseur-classic-shallow-casserole-30cm-2-5l-liquorice-blue): Shop the Chasseur 30cm shallow casserole in Liquorice Blue. French-made enamelled cast iron, 2.5L. Induction compatible.
-  Updated: 2026-12-13T08:59:16Z
+  Updated: 2026-12-16T02:40:25Z
   Vendor: Chasseur
   Product Type: Shallow Casserole
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0879/2470/3509/files/19931_a__98721--2.jpg?v=1792232712
   Price: $569.00 NZD
 - [Chasseur 25cm Square Grill Pan Liquorice Blue NZ](https://thecastironshop.co.nz/products/chasseur-classic-square-grill-pan-25cm-liquorice-blue): Shop the Chasseur 25cm square grill pan in Liquorice Blue. French-made enamelled cast iron. Induction compatible.
-  Updated: 2026-12-13T08:59:16Z
+  Updated: 2026-12-15T03:11:19Z
   Vendor: Chasseur
   Product Type: Square Grill Pan
   Availability: Available
@@ -1927,7 +1920,7 @@
   Image: https://cdn.shopify.com/s/files/1/0879/2470/3509/files/19933_a__91247--1.jpg?v=1792232714
   Price: $410.00 NZD
 - [Chasseur 30cm Shallow Casserole Bordeaux NZ](https://thecastironshop.co.nz/products/chasseur-classic-shallow-casserole-30cm-2-5l-bordeaux): Shop the Chasseur 30cm shallow casserole in Bordeaux. French-made enamelled cast iron, 2.5L. Induction compatible.
-  Updated: 2026-12-13T08:59:17Z
+  Updated: 2026-12-16T03:10:39Z
   Vendor: Chasseur
   Product Type: Shallow Casserole
   Availability: Available
@@ -1941,14 +1934,14 @@
   Image: https://cdn.shopify.com/s/files/1/0879/2470/3509/files/19529_a__23348--1.jpg?v=1792232717
   Price: $410.00 NZD
 - [Chasseur 30cm Shallow Casserole Mediterranean Blue NZ](https://thecastironshop.co.nz/products/chasseur-classic-shallow-casserole-30cm-2-5l-mediterranean-blue): Shop the Chasseur 30cm shallow casserole in Mediterranean Blue. French-made enamelled cast iron, 2.5L. Induction compatible.
-  Updated: 2026-12-13T08:59:17Z
+  Updated: 2026-12-16T02:44:04Z
   Vendor: Chasseur
   Product Type: Shallow Casserole
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0879/2470/3509/files/19970_a__85179--2_d5344618-86e5-4a7c-81a6-fd4762dae585.jpg?v=1792232718
   Price: $569.00 NZD
 - [Chasseur 30cm Shallow Casserole Sunset NZ](https://thecastironshop.co.nz/products/chasseur-classic-shallow-casserole-30cm-2-5l-sunset): Shop the Chasseur 30cm shallow casserole in Sunset. French-made enamelled cast iron, 2.5L. Induction compatible.
-  Updated: 2026-12-13T08:59:17Z
+  Updated: 2026-12-16T02:49:39Z
   Vendor: Chasseur
   Product Type: Shallow Casserole
   Availability: Available
@@ -1962,49 +1955,49 @@
   Image: https://cdn.shopify.com/s/files/1/0879/2470/3509/files/19985_a__90825--1_0c1bd6d3-3d51-4d53-a130-e4911762e485.jpg?v=1792232945
   Price: $315.00 NZD
 - [Chasseur 40 x 26cm Roasting Pan Sunset NZ](https://thecastironshop.co.nz/products/chasseur-classic-roasting-pan-40-x-26cm-sunset): Shop the Chasseur 40 x 26cm roasting pan in Sunset. French-made enamelled cast iron. Induction compatible.
-  Updated: 2026-12-13T08:59:18Z
+  Updated: 2026-12-15T03:04:52Z
   Vendor: Chasseur
   Product Type: Roasting Pan
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0879/2470/3509/files/19986_a__48343--1.jpg?v=1792232946
   Price: $410.00 NZD
 - [Chasseur 30cm Shallow Casserole Quartz NZ](https://thecastironshop.co.nz/products/chasseur-classic-shallow-casserole-30cm-2-5l-quartz): Shop the Chasseur 30cm shallow casserole in Quartz. French-made enamelled cast iron, 2.5L. Induction compatible.
-  Updated: 2026-12-13T08:59:18Z
+  Updated: 2026-12-16T02:42:08Z
   Vendor: Chasseur
   Product Type: Shallow Casserole
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0879/2470/3509/files/19992_a__79588--1_bae4c836-7b4e-4a96-b64e-e503710e7558.jpg?v=1792232947
   Price: $569.00 NZD
 - [Chasseur 25cm Square Grill Pan Quartz NZ](https://thecastironshop.co.nz/products/chasseur-classic-square-grill-pan-25cm-quartz): Shop the Chasseur 25cm square grill pan in Quartz. French-made enamelled cast iron. Induction compatible.
-  Updated: 2026-12-13T08:59:18Z
+  Updated: 2026-12-15T02:58:53Z
   Vendor: Chasseur
   Product Type: Square Grill Pan
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0879/2470/3509/files/19993_a__79908--1_1008645d-30ea-4cac-8172-209b035128f3.jpg?v=1792232948
   Price: $315.00 NZD
 - [Chasseur 40 x 26cm Roasting Pan Quartz NZ](https://thecastironshop.co.nz/products/chasseur-classic-roasting-pan-40-x-26cm-quartz): Shop the Chasseur 40 x 26cm roasting pan in Quartz. French-made enamelled cast iron. Induction compatible.
-  Updated: 2026-12-13T08:59:18Z
+  Updated: 2026-12-15T03:04:23Z
   Vendor: Chasseur
   Product Type: Roasting Pan
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0879/2470/3509/files/19994_a__85992--1_5801e061-9bb7-4cf8-958a-1a7d8d3c8389.jpg?v=1792232949
   Price: $410.00 NZD
 - [Chasseur 30cm Shallow Casserole Celestial Grey NZ](https://thecastironshop.co.nz/products/chasseur-classic-shallow-casserole-30cm-2-5l-celestial-grey): Shop the Chasseur 30cm shallow casserole in Celestial Grey. French-made enamelled cast iron, 2.5L. Induction compatible.
-  Updated: 2026-12-13T08:59:19Z
+  Updated: 2026-12-16T03:52:23Z
   Vendor: Chasseur
   Product Type: Shallow Casserole
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0879/2470/3509/files/20014_a__28200--1_54ac96b3-e364-4c97-b460-e1ad11332157.jpg?v=1792232950
   Price: $569.00 NZD
 - [Chasseur 40 x 26cm Roasting Pan Celestial Grey NZ](https://thecastironshop.co.nz/products/chasseur-classic-roasting-pan-40-x-26cm-celestial-grey): Shop the Chasseur 40 x 26cm roasting pan in Celestial Grey. French-made enamelled cast iron. Induction compatible.
-  Updated: 2026-12-13T08:59:19Z
+  Updated: 2026-12-15T03:09:32Z
   Vendor: Chasseur
   Product Type: Roasting Pan
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0879/2470/3509/files/20016_a__03256--1_b9befd44-708e-4c13-b585-3172f21b9b05.jpg?v=1792232952
   Price: $410.00 NZD
 - [Chasseur 30cm Shallow Casserole Azure NZ](https://thecastironshop.co.nz/products/chasseur-classic-shallow-casserole-30cm-2-5l-azure): Shop the Chasseur 30cm shallow casserole in Azure. French-made enamelled cast iron, 2.5L. Induction compatible.
-  Updated: 2026-12-13T08:59:19Z
+  Updated: 2026-12-16T03:41:52Z
   Vendor: Chasseur
   Product Type: Shallow Casserole
   Availability: Available
@@ -2018,7 +2011,7 @@
   Image: https://cdn.shopify.com/s/files/1/0879/2470/3509/files/19164_a__94240--1.jpg?v=1792232953
   Price: $569.00 NZD
 - [Chasseur 25cm Square Grill Pan Forest NZ](https://thecastironshop.co.nz/products/chasseur-classic-square-grill-pan-25cm-forest): Shop the Chasseur 25cm square grill pan in Forest. French-made enamelled cast iron. Induction compatible.
-  Updated: 2026-12-13T08:59:19Z
+  Updated: 2026-12-15T02:59:19Z
   Vendor: Chasseur
   Product Type: Square Grill Pan
   Availability: Available
@@ -2032,14 +2025,14 @@
   Image: https://cdn.shopify.com/s/files/1/0879/2470/3509/files/19112_a__05681--1.jpg?v=1792233043
   Price: $410.00 NZD
 - [Chasseur 26cm Round French Oven Rosewood NZ](https://thecastironshop.co.nz/products/chasseur-classic-round-french-oven-26cm-5l-rosewood): Shop the Chasseur 26cm round french oven in Rosewood. French-made enamelled cast iron, 5L. Induction compatible.
-  Updated: 2026-12-13T08:59:20Z
+  Updated: 2026-12-16T03:28:01Z
   Vendor: Chasseur
   Product Type: Round French Oven
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0879/2470/3509/files/19846_b__92572_00b960e8-7560-430f-ad37-f234e44fbbd9.jpg?v=1792233044
   Price: $629.00 NZD
 - [Chasseur 30cm Shallow Casserole Rosewood NZ](https://thecastironshop.co.nz/products/chasseur-classic-shallow-casserole-30cm-2-5l-rosewood): Shop the Chasseur 30cm shallow casserole in Rosewood. French-made enamelled cast iron, 2.5L. Induction compatible.
-  Updated: 2026-12-13T08:59:20Z
+  Updated: 2026-12-16T03:36:00Z
   Vendor: Chasseur
   Product Type: Shallow Casserole
   Availability: Available
@@ -2053,7 +2046,7 @@
   Image: https://cdn.shopify.com/s/files/1/0879/2470/3509/files/20067_b__49854.jpg?v=1792233047
   Price: $629.00 NZD
 - [Chasseur 30cm Shallow Casserole Chocolat NZ](https://thecastironshop.co.nz/products/chasseur-classic-shallow-casserole-30cm-2-5l-chocolat): Shop the Chasseur 30cm shallow casserole in Chocolat. French-made enamelled cast iron, 2.5L. Induction compatible.
-  Updated: 2026-12-13T08:59:20Z
+  Updated: 2026-12-16T04:08:56Z
   Vendor: Chasseur
   Product Type: Shallow Casserole
   Availability: Available
@@ -2067,7 +2060,7 @@
   Image: https://cdn.shopify.com/s/files/1/0879/2470/3509/files/20076_b__43810_c2ac06a3-8d1a-43ac-bec7-56f9682d0551.jpg?v=1792233048
   Price: $629.00 NZD
 - [Chasseur 30cm Shallow Casserole Salmon NZ](https://thecastironshop.co.nz/products/chasseur-classic-shallow-casserole-30cm-2-5l-salmon): Shop the Chasseur 30cm shallow casserole in Salmon. French-made enamelled cast iron, 2.5L. Induction compatible.
-  Updated: 2026-12-13T08:59:21Z
+  Updated: 2026-12-16T02:43:26Z
   Vendor: Chasseur
   Product Type: Shallow Casserole
   Availability: Available
@@ -2081,7 +2074,7 @@
   Image: https://cdn.shopify.com/s/files/1/0879/2470/3509/files/19905_a__00530--1.jpg?v=1792233050
   Price: $219.00 NZD
 - [Chasseur Gourmet 24cm Round French Oven Crimson NZ](https://thecastironshop.co.nz/products/chasseur-gourmet-round-french-oven-24cm-4l-crimson): Shop the Chasseur 24cm round french oven in Crimson. French-made enamelled cast iron, 4L. Induction compatible.
-  Updated: 2026-12-13T08:59:21Z
+  Updated: 2026-12-16T03:40:40Z
   Vendor: Chasseur
   Product Type: Round French Oven
   Availability: Available
@@ -2095,21 +2088,21 @@
   Image: https://cdn.shopify.com/s/files/1/0879/2470/3509/files/20022_c__09216_d926c87b-1550-49db-ad28-a5399a8832d5.jpg?v=1792233179
   Price: $569.00 NZD
 - [Chasseur Gourmet 28cm Round French Oven Crimson NZ](https://thecastironshop.co.nz/products/chasseur-gourmet-round-french-oven-28cm-6-1l-crimson): Shop the Chasseur 28cm round french oven in Crimson. French-made enamelled cast iron, 6.1L. Induction compatible.
-  Updated: 2026-12-13T08:59:25Z
+  Updated: 2026-12-16T02:41:09Z
   Vendor: Chasseur
   Product Type: Round French Oven
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0879/2470/3509/files/20023_a__54830.jpg?v=1792233181
   Price: $594.00 NZD
 - [Chasseur Gourmet 28cm Round French Oven Midnight Blue NZ](https://thecastironshop.co.nz/products/chasseur-gourmet-round-french-oven-28cm-6-1l-midnight-blue): Shop the Chasseur 28cm round french oven in Midnight Blue. French-made enamelled cast iron, 6.1L. Induction compatible.
-  Updated: 2026-12-13T08:59:25Z
+  Updated: 2026-12-16T03:45:13Z
   Vendor: Chasseur
   Product Type: Round French Oven
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0879/2470/3509/files/20028_a__08328--1.jpg?v=1792233182
   Price: $594.00 NZD
 - [Chasseur Gourmet 24cm Round French Oven Storm Grey NZ](https://thecastironshop.co.nz/products/chasseur-gourmet-round-french-oven-24cm-4l-storm-grey): Shop the Chasseur 24cm round french oven in Storm Grey. French-made enamelled cast iron, 4L. Induction compatible.
-  Updated: 2026-12-13T08:59:25Z
+  Updated: 2026-12-16T03:32:00Z
   Vendor: Chasseur
   Product Type: Round French Oven
   Availability: Available
@@ -2438,35 +2431,35 @@
   Image: https://cdn.shopify.com/s/files/1/0879/2470/3509/files/20054_a__06175.1681755084.1280.1280.jpg?v=1792233720
   Price: $1,510.00 NZD
 - [Chasseur Cinq Etoiles 20cm Non-Stick Frying Pan NZ](https://thecastironshop.co.nz/products/chasseur-cinq-etoiles-non-stick-frying-pan-20cm-black): Shop Chasseur Cinq Etoiles 20cm non-stick frying pan in NZ. Hard-anodised aluminium with a titanium-reinforced coating. Induction suitable.
-  Updated: 2026-12-13T08:59:39Z
+  Updated: 2026-12-14T01:46:10Z
   Vendor: Chasseur
   Product Type: Non-Stick Frying Pan
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0879/2470/3509/files/19366_a-Chasseur__82313_6e6bb808-80d8-4a6a-afcb-4c4b74f5ec9f.jpg?v=1792234124
   Price: $179.00 NZD
 - [Chasseur Cinq Etoiles 26cm Non-Stick Frying Pan NZ](https://thecastironshop.co.nz/products/chasseur-cinq-etoiles-non-stick-frying-pan-26cm-black): Shop Chasseur Cinq Etoiles 26cm non-stick frying pan in NZ. Hard-anodised aluminium with a titanium-reinforced coating. Induction suitable.
-  Updated: 2026-12-13T08:59:39Z
+  Updated: 2026-12-14T01:46:13Z
   Vendor: Chasseur
   Product Type: Non-Stick Frying Pan
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0879/2470/3509/files/Chasseur-Cinq-Etoiles-Cast-Iron-Non-stick-Frypan-26cm.jpg?v=1792234125
   Price: $149.00 NZD
 - [Chasseur Cinq Etoiles 16cm Non-Stick Saucepan with Lid NZ](https://thecastironshop.co.nz/products/chasseur-cinq-etoiles-non-stick-saucepan-with-lid-16cm-1-8l-black): Shop Chasseur Cinq Etoiles 16cm non-stick saucepan with lid in NZ. Hard-anodised aluminium with a titanium-reinforced coating. Induction suitable.
-  Updated: 2026-12-13T08:59:39Z
+  Updated: 2026-12-14T01:46:12Z
   Vendor: Chasseur
   Product Type: Non-Stick Saucepan with Lid
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0879/2470/3509/files/19517_a-Chasseur__03204_1a43b2dc-f002-4cb2-b2c7-6228c18159ac.jpg?v=1792234126
   Price: $159.00 NZD
 - [Chasseur Cinq Etoiles 18cm Non-Stick Saucepan with Lid NZ](https://thecastironshop.co.nz/products/chasseur-cinq-etoiles-non-stick-saucepan-with-lid-18cm-2-7l-black): Shop Chasseur Cinq Etoiles 18cm non-stick saucepan with lid in NZ. Hard-anodised aluminium with a titanium-reinforced coating. Induction suitable.
-  Updated: 2026-12-13T08:59:39Z
+  Updated: 2026-12-14T01:46:13Z
   Vendor: Chasseur
   Product Type: Non-Stick Saucepan with Lid
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0879/2470/3509/files/19518_a-Chasseur__02707.1596497177.jpg?v=1792234127
   Price: $169.00 NZD
 - [Chasseur Cinq Etoiles 20cm Non-Stick Saucepan with Lid NZ](https://thecastironshop.co.nz/products/chasseur-cinq-etoiles-non-stick-saucepan-with-lid-20cm-3-6l-black): Shop Chasseur Cinq Etoiles 20cm non-stick saucepan with lid in NZ. Hard-anodised aluminium with a titanium-reinforced coating. Induction suitable.
-  Updated: 2026-12-13T08:59:40Z
+  Updated: 2026-12-14T01:46:12Z
   Vendor: Chasseur
   Product Type: Non-Stick Saucepan with Lid
   Availability: Available
@@ -2480,28 +2473,28 @@
   Image: https://cdn.shopify.com/s/files/1/0879/2470/3509/files/SH-19520.jpg?v=1792234129
   Price: $239.00 NZD
 - [Chasseur Cinq Etoiles 24 x 17cm Non-Stick Stock Pot with Lid NZ](https://thecastironshop.co.nz/products/chasseur-cinq-etoiles-non-stick-stock-pot-with-lid-24-x-17cm-7-2l-black): Shop Chasseur Cinq Etoiles 24 x 17cm non-stick stock pot with lid in NZ. Hard-anodised aluminium with a titanium-reinforced coating. Induction suitable.
-  Updated: 2026-12-13T08:59:40Z
+  Updated: 2026-12-14T01:46:12Z
   Vendor: Chasseur
   Product Type: Non-Stick Stock Pot with Lid
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0879/2470/3509/files/SH-19521_2ee40a51-d67d-44f1-b006-c3cb038a25f1.jpg?v=1792234129
   Price: $279.00 NZD
 - [Chasseur Cinq Etoiles 28cm Non-Stick Grill Pan NZ](https://thecastironshop.co.nz/products/chasseur-cinq-etoiles-non-stick-grill-pan-28cm-black): Shop Chasseur Cinq Etoiles 28cm non-stick grill pan in NZ. Hard-anodised aluminium with a titanium-reinforced coating. Induction suitable.
-  Updated: 2026-12-13T08:59:40Z
+  Updated: 2026-12-14T01:46:12Z
   Vendor: Chasseur
   Product Type: Non-Stick Grill Pan
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0879/2470/3509/files/SH-19730_8ff4bc50-1a91-43eb-b267-239150e183d1.jpg?v=1792234131
   Price: $169.00 NZD
 - [Chasseur Cinq Etoiles 3-Piece Non-Stick Saucepan Set NZ](https://thecastironshop.co.nz/products/chasseur-cinq-etoiles-non-stick-saucepan-set-3-piece-black): Shop Chasseur Cinq Etoiles 3-Piece non-stick saucepan set in NZ. Hard-anodised aluminium with a titanium-reinforced coating. Induction suitable.
-  Updated: 2026-12-13T08:59:40Z
+  Updated: 2026-12-15T02:59:15Z
   Vendor: Chasseur
   Product Type: Non-Stick Saucepan Set
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0879/2470/3509/files/SH-19732.jpg?v=1792234131
   Price: $489.00 NZD
 - [Chasseur Cinq Etoiles 5-Piece Non-Stick Cookware Set NZ](https://thecastironshop.co.nz/products/chasseur-cinq-etoiles-non-stick-cookware-set-5-piece-black): Shop Chasseur Cinq Etoiles 5-Piece non-stick cookware set in NZ. Hard-anodised aluminium with a titanium-reinforced coating. Induction suitable.
-  Updated: 2026-12-13T08:59:40Z
+  Updated: 2026-12-14T01:46:12Z
   Vendor: Chasseur
   Product Type: Non-Stick Cookware Set
   Availability: Available
@@ -3145,14 +3138,14 @@
   Image: https://cdn.shopify.com/s/files/1/0879/2470/3509/files/19376_a__97411.1586999620.1280.1280.jpg?v=1792238302
   Price: $24.95 NZD
 - [Chasseur La Cuisson Mug 350ml Red NZ](https://thecastironshop.co.nz/products/chasseur-la-cuisson-mug-350ml-red): Shop the Chasseur La Cuisson mug in Red in NZ. Glazed stoneware, 350ml per mug. One mug included. Dishwasher and microwave safe.
-  Updated: 2026-12-13T09:00:06Z
+  Updated: 2026-12-15T01:37:16Z
   Vendor: Chasseur
   Product Type: Mug
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0879/2470/3509/files/19276_a__95207.1586999483.1280.1280.jpg?v=1792238303
   Price: $24.95 NZD
 - [Chasseur La Cuisson Mug 350ml Plum NZ](https://thecastironshop.co.nz/products/chasseur-la-cuisson-mug-350ml-plum): Shop the Chasseur La Cuisson mug in Plum in NZ. Glazed stoneware, 350ml per mug. One mug included. Dishwasher and microwave safe.
-  Updated: 2026-12-13T09:00:07Z
+  Updated: 2026-12-17T06:27:31Z
   Vendor: Chasseur
   Product Type: Mug
   Availability: Available
@@ -3164,41 +3157,6 @@
   Product Type: Mug
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0879/2470/3509/files/19017_a__02484.1586999328.1280.1280.jpg?v=1792238305
-  Price: $24.95 NZD
-- [Chasseur La Cuisson Mug 350ml Orange NZ](https://thecastironshop.co.nz/products/chasseur-la-cuisson-mug-350ml-orange): Shop the Chasseur La Cuisson mug in Orange in NZ. Glazed stoneware, 350ml per mug. One mug included. Dishwasher and microwave safe.
-  Updated: 2026-12-13T09:00:07Z
-  Vendor: Chasseur
-  Product Type: Mug
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0879/2470/3509/files/18771_a__24927.1586999315.1280.1280.jpg?v=1792238306
-  Price: $24.95 NZD
-- [Chasseur La Cuisson Mug 350ml Antique Cream NZ](https://thecastironshop.co.nz/products/chasseur-la-cuisson-mug-350ml-antique-cream): Shop the Chasseur La Cuisson mug in Antique Cream in NZ. Glazed stoneware, 350ml per mug. One mug included. Dishwasher and microwave safe.
-  Updated: 2026-12-13T09:00:07Z
-  Vendor: Chasseur
-  Product Type: Mug
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0879/2470/3509/files/19458_a__99009.1586999816.1280.1280.jpg?v=1792238307
-  Price: $24.95 NZD
-- [Chasseur La Cuisson Mug 350ml Duck Egg Blue NZ](https://thecastironshop.co.nz/products/chasseur-la-cuisson-mug-350ml-duck-egg-blue): Shop the Chasseur La Cuisson mug in Duck Egg Blue in NZ. Glazed stoneware, 350ml per mug. One mug included. Dishwasher and microwave safe.
-  Updated: 2026-12-13T09:00:07Z
-  Vendor: Chasseur
-  Product Type: Mug
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0879/2470/3509/files/19194_a__31591.1586999375.1280.1280.jpg?v=1792238308
-  Price: $24.95 NZD
-- [Chasseur La Cuisson Mug 350ml Cherry Blossom NZ](https://thecastironshop.co.nz/products/chasseur-la-cuisson-mug-350ml-cherry-blossom): Shop the Chasseur La Cuisson mug in Cherry Blossom in NZ. Glazed stoneware, 350ml per mug. One mug included. Dishwasher and microwave safe.
-  Updated: 2026-12-13T09:00:08Z
-  Vendor: Chasseur
-  Product Type: Mug
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0879/2470/3509/files/19704_a__30834.1587000024.1280.1280.jpg?v=1792238309
-  Price: $24.95 NZD
-- [Chasseur La Cuisson Mug 350ml Bordeaux NZ](https://thecastironshop.co.nz/products/chasseur-la-cuisson-mug-350ml-bordeaux): Shop the Chasseur La Cuisson mug in Bordeaux in NZ. Glazed stoneware, 350ml per mug. One mug included. Dishwasher and microwave safe.
-  Updated: 2026-12-13T09:00:08Z
-  Vendor: Chasseur
-  Product Type: Mug
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0879/2470/3509/files/19631_a__37198.1586999977.1280.1280.jpg?v=1792238310
   Price: $24.95 NZD
 - [Chasseur La Cuisson Mug Set 4-Piece 350ml Blue NZ](https://thecastironshop.co.nz/products/chasseur-la-cuisson-mug-set-4-piece-350ml-blue): Shop the Chasseur La Cuisson mug set in Blue in NZ. Glazed stoneware, 350ml per mug. Four mugs included. Dishwasher and microwave safe.
   Updated: 2026-12-13T09:00:08Z
@@ -3333,24 +3291,38 @@
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0879/2470/3509/files/19900_a-Chasseur__34737.1617064897.1280.1280.jpg?v=1792238914
   Price: $56.95 NZD
-[List Continued](https://thecastironshop.co.nz/a/llms-agent/llms.txt?shop=1idcwg-u7.myshopify.com&type=PRODUCTS&cursor=eyJsYXN0X2lkIjo5NjM2MzYxMjQwODUzLCJsYXN0X3ZhbHVlIjoiOTYzNjM2MTI0MDg1MyJ9)
+- [Chasseur Brass Lid Knob with Screw NZ](https://thecastironshop.co.nz/products/chasseur-brass-lid-knob-with-screw): Shop the Chasseur brass replacement lid knob with screw in NZ. For compatible Chasseur cast iron lids. Confirm fit before ordering.
+  Updated: 2026-12-14T01:46:14Z
+  Vendor: Chasseur
+  Product Type: Lid Knob with Screw
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0879/2470/3509/files/19912_a__85761.jpg?v=1792238915
+  Price: $56.95 NZD
+- [Chasseur Gourmet 24cm Round French Oven Midnight Blue NZ](https://thecastironshop.co.nz/products/chasseur-gourmet-round-french-oven-24cm-4l-midnight-blue): Shop the Chasseur 24cm round french oven in Midnight Blue. French-made enamelled cast iron, 4L. Induction compatible.
+  Updated: 2026-12-16T03:34:52Z
+  Vendor: Chasseur
+  Product Type: Round French Oven
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0879/2470/3509/files/20026_a__72201.1688925952.1280.1280.jpg?v=1792239049
+  Price: $459.00 NZD
+[List Continued](https://thecastironshop.co.nz/a/llms-agent/llms.txt?shop=1idcwg-u7.myshopify.com&type=PRODUCTS&cursor=eyJsYXN0X2lkIjo5NjM2MzY0ODc4MTAxLCJsYXN0X3ZhbHVlIjoiOTYzNjM2NDg3ODEwMSJ9)
 
 ## Collections
 
 - [Dutch & French Ovens](https://thecastironshop.co.nz/collections/dutch-french-ovens): Explore Dutch and French ovens in NZ. Compare seasoned cast iron, enamelled cast iron and non-stick options by size, shape and care requirements.
-  Updated: 2026-12-08T12:16:48Z
+  Updated: 2026-12-20T22:36:36Z
   Total Products: 137
 - [Skillets & Pans](https://thecastironshop.co.nz/collections/skillets-pans): Shop skillets and frying pans in NZ. Explore cast iron, stainless steel, blue steel and non-stick pans, with sizes and shapes for everyday cooking.
-  Updated: 2026-12-12T09:32:19Z
+  Updated: 2026-12-17T23:13:50Z
   Total Products: 353
 - [Fondue Sets & Paella Pans — The Winter Table](https://thecastironshop.co.nz/collections/the-winter-table): Explore fondue sets, paella pans and table-cooking accessories in NZ. Compare sizes and cooking requirements for shared meals and entertaining.
-  Updated: 2026-12-11T08:01:45Z
-  Total Products: 26
+  Updated: 2026-12-20T22:36:35Z
+  Total Products: 25
 - [Cookware Care & Accessories](https://thecastironshop.co.nz/collections/care-accessories): Shop cookware accessories in NZ, including pan protectors, handle covers, replacement lid knobs and a splatter guard. Check fit and compatibility.
-  Updated: 2026-12-12T12:21:54Z
-  Total Products: 18
+  Updated: 2026-12-21T00:19:36Z
+  Total Products: 31
 - [Pyrocast Seasoned Cast Iron](https://thecastironshop.co.nz/collections/pyrocast-seasoned-cast-iron): Explore Pyrolux Pyrocast seasoned cast iron cookware in NZ, including skillets, camp ovens and roasters. Compare sizes, shapes and care requirements.
-  Updated: 2026-12-11T12:15:45Z
+  Updated: 2026-12-17T12:17:01Z
   Total Products: 37
 - [Pyrochef Enamelled Cast Iron](https://thecastironshop.co.nz/collections/pyrochef-enamelled-cast-iron): Shop Pyrolux Pyrochef enamelled cast iron French ovens and chef pans in NZ. Compare sizes, capacities and colours for everyday meals.
   Updated: 2026-12-08T12:16:48Z
@@ -3359,19 +3331,19 @@
   Updated: 2026-11-18T09:12:51Z
   Total Products: 78
 - [Cookware Gifts](https://thecastironshop.co.nz/collections/gifting): Shop lasting cookware gifts in NZ, including cast iron skillets, French ovens, fondue sets and practical accessories for cooks and new homes.
-  Updated: 2026-12-12T12:21:54Z
+  Updated: 2026-12-19T12:18:33Z
   Total Products: 25
 - [Non-Stick Cookware](https://thecastironshop.co.nz/collections/non-stick-cookware): Shop non-stick frying pans, saucepans and sauté pans in NZ. Explore cookware for everyday meals and find the right size and style for your kitchen.
   Updated: 2026-11-28T12:21:16Z
   Total Products: 214
 - [Kitchen Tools & Utensils](https://thecastironshop.co.nz/collections/kitchen-tools-utensils): Shop kitchen tools and utensils in NZ, including peelers, spatulas, strainers, ladles and mixing tools. Explore Chasseur, Avanti and more.
-  Updated: 2026-12-13T08:33:52Z
-  Total Products: 1857
+  Updated: 2026-12-21T00:22:34Z
+  Total Products: 2041
 - [Tableware & Barware](https://thecastironshop.co.nz/collections/tableware-barware): Explore tableware, cutlery, drinkware and barware in NZ. Find pieces for everyday dining, serving food and sharing drinks at The Cast Iron Shop.
-  Updated: 2026-12-10T12:16:08Z
-  Total Products: 511
+  Updated: 2026-12-21T00:03:10Z
+  Total Products: 727
 - [Cast Iron Skillets & Pans](https://thecastironshop.co.nz/collections/cast-iron-skillets-pans): Shop cast iron skillets, grill pans, chef pans and roasting pans in NZ. Explore seasoned and enamelled cast iron in a range of sizes.
-  Updated: 2026-12-11T12:15:45Z
+  Updated: 2026-12-20T22:29:19Z
   Total Products: 72
 - [Stainless Steel Pans](https://thecastironshop.co.nz/collections/stainless-steel-pans): Explore stainless steel frying pans, saucepans, sauté pans and roasting pans in NZ. Compare sizes, construction and cooktop compatibility.
   Updated: 2026-12-11T12:15:45Z
@@ -3404,28 +3376,28 @@
   Updated: 2026-10-26T04:26:52Z
   Total Products: 26
 - [Kitchen & Dining](https://thecastironshop.co.nz/collections/kitchen-dining): Shop kitchen tools, utensils, tableware, cutlery, drinkware and barware at The Cast Iron Shop. Find practical pieces for everyday meals and entertaining.
-  Updated: 2026-12-12T12:21:54Z
-  Total Products: 722
-- [New Arrivals](https://thecastironshop.co.nz/collections/new-arrivals): Explore the latest additions to The Cast Iron Shop, from cookware and kitchen tools to tableware and barware. Browse recently added products for everyday cooking, food preparation and serving in New Zealand.
-  Updated: 2026-12-13T08:34:00Z
-  Total Products: 3415
+  Updated: 2026-12-20T12:17:01Z
+  Total Products: 767
+- [New Arrivals](https://thecastironshop.co.nz/collections/new-arrivals): Explore new cookware, bakeware, kitchen tools and tableware at The Cast Iron Shop. Browse the latest additions for cooking, baking and serving in NZ.
+  Updated: 2026-12-21T00:22:56Z
+  Total Products: 3879
 - [Knives & Knife Sets](https://thecastironshop.co.nz/collections/knives-knife-sets): Shop knives and knife sets in NZ, including steak, cheese and table knives. Explore individual pieces and matching sets at The Cast Iron Shop.
-  Updated: 2026-12-12T09:39:22Z
-  Total Products: 556
+  Updated: 2026-12-17T12:17:01Z
+  Total Products: 560
 - [Coffee & Tea](https://thecastironshop.co.nz/collections/coffee-tea): Explore coffee and tea equipment in NZ, from kettles and grinders to coffee makers and brewing accessories. Find your everyday essentials at The Cast Iron Shop.
-  Updated: 2026-12-08T12:16:48Z
-  Total Products: 112
+  Updated: 2026-12-21T00:10:53Z
+  Total Products: 199
 - [Drinkware](https://thecastironshop.co.nz/collections/drinkware): Explore drinkware in NZ, including cups, glasses, travel mugs, water bottles and tumblers. Find pieces for home and on the go at The Cast Iron Shop.
-  Updated: 2026-12-08T12:16:48Z
-  Total Products: 36
-- [Cleaning & Household](https://thecastironshop.co.nz/collections/cleaning-household)
-  Updated: 2026-12-02T19:57:32Z
-  Total Products: 34
-- [Chasseur Classic Round French Oven 28cm / 6.1L](https://thecastironshop.co.nz/collections/chasseur-classic-round-french-oven-28cm-6-1l)
-  Updated: 2026-11-15T09:25:24Z
+  Updated: 2026-12-21T00:03:08Z
+  Total Products: 81
+- [Cleaning & Household](https://thecastironshop.co.nz/collections/cleaning-household): Browse cleaning and household essentials at The Cast Iron Shop NZ, including foaming soap pumps, refills and practical kitchen cleaning tools.
+  Updated: 2026-12-20T23:33:40Z
+  Total Products: 38
+- [Chasseur Classic Round French Oven 28cm / 6.1L](https://thecastironshop.co.nz/collections/chasseur-classic-round-french-oven-28cm-6-1l): Compare colours of the Chasseur Classic 28 cm, 6.1 L round French oven. Shop enamelled cast iron cookware for braises and one-pot meals in NZ.
+  Updated: 2026-12-20T22:14:25Z
   Total Products: 10
-- [Shopping Bags & Trolleys](https://thecastironshop.co.nz/collections/shopping-bags-trolleys)
-  Updated: 2026-11-19T19:26:33Z
+- [Shopping Bags & Trolleys](https://thecastironshop.co.nz/collections/shopping-bags-trolleys): Shop reusable shopping bags, wheeled shopping trolleys and replacement trolley wheels at The Cast Iron Shop NZ. Compare styles for everyday errands.
+  Updated: 2026-12-20T22:14:28Z
   Total Products: 30
 - [Kasumi Knives](https://thecastironshop.co.nz/collections/kasumi-knives): Shop Kasumi knives in NZ. Compare Japanese Damascus santoku, nakiri, paring, utility, boning and carving knives by blade size and purpose.
   Updated: 2026-12-02T10:50:31Z
@@ -3434,30 +3406,42 @@
   Updated: 2026-12-02T10:50:30Z
   Total Products: 10
 - [Victorinox Kitchen Knives](https://thecastironshop.co.nz/collections/victorinox-kitchen-knives): Shop Victorinox kitchen knives in NZ. Explore Swiss Classic paring, steak, tomato and cheese knives, plus matching knife sets in a range of pack sizes.
-  Updated: 2026-12-08T11:34:14Z
+  Updated: 2026-12-17T12:17:01Z
   Total Products: 310
+- [Nordic Ware Bakeware](https://thecastironshop.co.nz/collections/nordic-ware-bakeware): Shop Nordic Ware bakeware in NZ, including Bundt pans, cakelet pans, loaf tins and baking sheets. Compare shapes, capacities and care before you choose.
+  Updated: 2026-12-20T21:23:40Z
+  Total Products: 110
+- [Mason Cash Mixing Bowls, Bakeware & Tableware](https://thecastironshop.co.nz/collections/mason-cash): Shop Mason Cash mixing bowls, pudding basins, baking dishes and tableware in NZ. Compare Cane, Rustic Charm, Innovative Kitchen and more.
+  Updated: 2026-12-20T21:23:40Z
+  Total Products: 119
+- [Avanti Kitchen Tools & Accessories](https://thecastironshop.co.nz/collections/avanti-kitchen-tools-accessories): Shop Avanti kitchen tools and accessories in NZ. Browse utensils, strainers, coffee plungers, teapots and drinkware at The Cast Iron Shop.
+  Updated: 2026-12-21T00:22:56Z
+  Total Products: 264
 
 ## Blogs
 
-- [Guides](https://thecastironshop.co.nz/blogs/guides)
+- [Guides](https://thecastironshop.co.nz/blogs/guides): Find cast iron cookware guides for New Zealand kitchens. Compare Dutch oven and skillet sizes, learn how to clean cast iron and explore cookware brands.
   - [Chasseur vs Le Creuset NZ | Honest Comparison](https://thecastironshop.co.nz/blogs/guides/chasseur-vs-le-creuset-an-honest-side-by-side-nz-prices): Chasseur vs Le Creuset NZ | Honest Comparison
     Updated: 2026-10-22T11:32:49Z
     Author: M B
-  - [What Size Dutch Oven Do I Need? NZ Size Guide, 2L to 8.8L](https://thecastironshop.co.nz/blogs/guides/dutch-oven-size-guide): What Size Dutch Oven Do I Need? NZ Size Guide, 2L to 8.8L
-    Updated: 2026-10-22T11:20:26Z
+  - [Dutch Oven Size Guide: Litres, Servings & Sourdough](https://thecastironshop.co.nz/blogs/guides/dutch-oven-size-guide): Dutch Oven Size Guide: Litres, Servings & Sourdough
+    Updated: 2026-12-20T10:50:46Z
     Author: M B
   - [How to Clean a Cast Iron Skillet | 5-Minute Method NZ](https://thecastironshop.co.nz/blogs/guides/how-to-clean-a-cast-iron-skillet): How to Clean a Cast Iron Skillet | 5-Minute Method NZ
-    Updated: 2026-07-12T12:03:59Z
+    Updated: 2026-12-20T21:54:31Z
     Author: M B
-- [News](https://thecastironshop.co.nz/blogs/news)
+  - [What Size Cast Iron Skillet Do I Need? | NZ Size Guide](https://thecastironshop.co.nz/blogs/guides/cast-iron-skillet-size-guide): What Size Cast Iron Skillet Do I Need? | NZ Size Guide
+    Updated: 2026-12-20T14:40:20Z
+    Author: M B
+- [News](https://thecastironshop.co.nz/blogs/news): Read practical cookware advice from The Cast Iron Shop NZ, including how to season bare cast iron, choose an oil and fix a sticky or rusty finish.
   - [How to Season Cast Iron: Oils, Oven Steps & Fixes](https://thecastironshop.co.nz/blogs/news/how-to-season-cast-iron): How to Season Cast Iron: Oils, Oven Steps & Fixes
     Updated: 2026-10-22T11:41:27Z
     Author: M B
 
 ## Store Pages
 
-- [Contact Us | The Cast Iron Shop](https://thecastironshop.co.nz/pages/contact-us)
-  Updated: 2026-08-01T06:46:48Z
+- [Contact Us | The Cast Iron Shop](https://thecastironshop.co.nz/pages/contact-us): 
+  Updated: 2026-12-20T22:14:30Z
 - [About Us | The Cast Iron Shop](https://thecastironshop.co.nz/pages/about-us): The Cast Iron Shop is a small New Zealand specialist store with one focus: proper cast iron cookware, at honest prices. We started with a simple fr...
   Updated: 2026-08-01T08:06:17Z
 - [Corporate Gifting NZ | Cast Iron & Kitchen Gifts](https://thecastironshop.co.nz/pages/corporate-gifting): 
@@ -3466,7 +3450,7 @@
 ## Policies
 
 - [Privacy Policy](https://thecastironshop.co.nz/policies/privacy-policy)
-  Updated: 2026-12-13T10:00:09Z
+  Updated: 2026-12-14T09:58:43Z
 - [Shipping Policy](https://thecastironshop.co.nz/policies/shipping-policy)
   Updated: 2026-12-13T10:47:47Z
 - [Refund Policy](https://thecastironshop.co.nz/policies/refund-policy)
