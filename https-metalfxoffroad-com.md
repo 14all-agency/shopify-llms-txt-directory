@@ -6,12 +6,12 @@
 - Timezone: America/Los_Angeles
 - Created At: 2022-08-12T19:25:30Z
 - Contact Email: sales@metalfxoffroad.com
-- Updated At: 2026-12-14T00:48:04.496Z
+- Updated At: 2026-12-21T00:58:16.652Z
 
 ## Products
 
 - [Plastic Center Caps | Metal FX Offroad - Wheel Accesories](https://metalfxoffroad.com/products/plastic-center-caps): Buy Plastic Center Caps, Wheel Accesories at Metal FX Offroad.
-  Updated: 2026-12-10T04:02:20Z
+  Updated: 2026-12-17T02:10:36Z
   Vendor: Garden Grove Warehouse
   Product Type: 
   Availability: Available
@@ -97,7 +97,7 @@
     Image: https://cdn.shopify.com/s/files/1/0606/9115/2948/files/10348.863_e11dc589-7300-4fb2-a599-ee4c20aa632b.jpg?v=1776193804
     Price: $30.00 USD
 - [Black Spline Drive Lug Nuts + Socket | Metal FX Offroad - Wheel Accessories](https://metalfxoffroad.com/products/spline-lug-nuts): Buy Black Spline Drive Lug Nuts + Socket, Wheel Accessories at Metal FX Offroad.
-  Updated: 2026-12-11T20:48:42Z
+  Updated: 2026-12-19T02:26:07Z
   Vendor: Garden Grove Warehouse
   Product Type: 
   Availability: Available
@@ -119,7 +119,7 @@
     Image: https://cdn.shopify.com/s/files/1/0606/9115/2948/files/IMG-4434.jpg?v=1763773267
     Price: $35.00 USD
 - [Delta Beadlock - Gunmetal Contrast Cut | Metal FX Offroad - Wheels](https://metalfxoffroad.com/products/delta-beadlock-gunmetal-contrast-cut): Buy Delta Beadlock Gunmetal Contrast Cut Wheels from Metal FX Offroad. Best service. Free Shipping On a Set of Four.
-  Updated: 2026-12-11T17:15:56Z
+  Updated: 2026-12-17T02:10:39Z
   Vendor: Riverside Warehouse
   Product Type: 
   Availability: Available
@@ -141,7 +141,7 @@
     Image: https://cdn.shopify.com/s/files/1/0606/9115/2948/files/offroad-delta-beadlock-78312-wheel-4lug-gunmetal-15x10-lay.jpg?v=1721776990
     Price: $419.00 USD
 - [Delta Beadlock - Satin Black Contrast Cut | Metal FX Offroad - Wheels](https://metalfxoffroad.com/products/delta-beadlock-satin-black-contrast-cut): Buy Delta Beadlock Satin Black Contrast Cut Wheels at Metal FX Offroad. Free Shipping On a Set of Four.
-  Updated: 2026-12-11T21:11:26Z
+  Updated: 2026-12-17T02:10:39Z
   Vendor: Riverside Warehouse
   Product Type: 
   Availability: Available
@@ -163,7 +163,7 @@
     Image: https://cdn.shopify.com/s/files/1/0606/9115/2948/files/offroad-delta-beadlock-78305-wheel-4lug-matte-black-15x10-lay.jpg?v=1683658751
     Price: $419.00 USD
 - [Delta - Forged 3-Piece - Beadlock - Custom | Metal FX Offroad - Wheels](https://metalfxoffroad.com/products/delta-custom-beadlock-wheel): Buy Delta Forged 3-Piece Beadlock Custom Wheels at Metal FX Offroad. Free Shipping On a Set of Four.
-  Updated: 2026-07-17T22:47:18Z
+  Updated: 2026-12-17T02:10:40Z
   Vendor: METAL FX OFFROAD
   Product Type: 
   Availability: Available
@@ -193,7 +193,7 @@
     Availability: Available
     Price: $699.00 USD
 - [Hitman Truck - Satin Black | Metal FX Offroad - Truck Wheels](https://metalfxoffroad.com/products/hitman-truck-satin-black): Buy Hitman Truck Satin Black Truck Wheels at Metal FX Offroad. Free Shipping On a Set of Four or Five.
-  Updated: 2026-11-16T22:56:26Z
+  Updated: 2026-12-17T02:10:41Z
   Vendor: METAL FX OFFROAD
   Product Type: 
   Availability: Available
@@ -211,7 +211,7 @@
     Image: https://cdn.shopify.com/s/files/1/0606/9115/2948/files/metal-fx-hitman-truck-wheel-8lug-gloss-black-milled-20x9-lay.jpg?v=1734569663
     Price: $379.00 USD
 - [Rogue Truck - Satin Black | Metal FX Offroad - Truck Wheels](https://metalfxoffroad.com/products/rogue-truck-satin-black): Buy Rogue Truck Satin Black Truck Wheels at Metal FX Offroad. Free Shipping On a Set of Four.
-  Updated: 2026-12-02T08:00:17Z
+  Updated: 2026-12-17T02:10:41Z
   Vendor: METAL FX OFFROAD
   Product Type: 
   Availability: Available
@@ -238,7 +238,7 @@
     Availability: Not Available
     Price: $379.00 USD
 - [Rogue Truck - Satin Black Contrast Cut | Metal FX Offroad - Truck Wheels](https://metalfxoffroad.com/products/rogue-truck-satin-black-contrast-cut): Buy Rogue Truck Satin Black Contrast Cut Truck Wheels at Metal FX Offroad. Free Shipping On a Set of Four or 5.
-  Updated: 2026-12-07T20:39:43Z
+  Updated: 2026-12-17T02:10:41Z
   Vendor: METAL FX OFFROAD
   Product Type: 
   Availability: Available
@@ -265,7 +265,7 @@
     Availability: Available
     Price: $399.00 USD
 - [Delta R Beadlock - Satin Black | Metal FX Offroad - UTV Wheels](https://metalfxoffroad.com/products/delta-r-beadlock-satin-black): Buy Delta R Beadlock Satin Black Wheels at Metal FX Offroad. Free Shipping On a Set of Four.
-  Updated: 2026-12-11T00:33:33Z
+  Updated: 2026-12-17T02:10:42Z
   Vendor: METAL FX OFFROAD
   Product Type: 
   Availability: Available
@@ -279,7 +279,7 @@
     Image: https://cdn.shopify.com/s/files/1/0606/9115/2948/files/metal-fx-offroad-deltar-beadlock-wheel-5lug-gloss-black-15x10-lay.jpg?v=1683659184
     Price: $449.00 USD
 - [Delta R Beadlock - Satin Black Contrast Cut | Metal FX Offroad - UTV Wheels](https://metalfxoffroad.com/products/delta-r-beadlock-satin-black-contrast-cut): Buy Delta R Beadlock Satin Black Contrast Cut Wheels at Metal FX Offroad. Free Shipping On a Set of Four.
-  Updated: 2026-12-12T17:51:07Z
+  Updated: 2026-12-17T02:10:43Z
   Vendor: METAL FX OFFROAD
   Product Type: 
   Availability: Available
@@ -293,7 +293,7 @@
     Image: https://cdn.shopify.com/s/files/1/0606/9115/2948/files/metal-fx-offroad-deltar-beadlock-wheel-5lug-gloss-black-milled-15x10-lay.jpg?v=1683659223
     Price: $459.00 USD
 - [Delta Beadlock - Satin Black | Metal FX Offroad - Wheels | Metal FX Offroad](https://metalfxoffroad.com/products/delta-beadlock-satin-black): Buy Delta Beadlock Satin Black Wheels at Metal FX Offroad. Free Shipping On a Set of Four.
-  Updated: 2026-12-11T19:16:07Z
+  Updated: 2026-12-17T02:10:43Z
   Vendor: Riverside Warehouse
   Product Type: 
   Availability: Available
@@ -315,7 +315,7 @@
     Image: https://cdn.shopify.com/s/files/1/0606/9115/2948/files/offroad-delta-beadlock-wheel-4lug-matte-black-15x10-lay.jpg?v=1683658563
     Price: $399.00 USD
 - [Mobster R - Forged 3-Piece - Beadlock | Metal FX Offroad - UTV Wheels](https://metalfxoffroad.com/products/mobster-r-forged-3-piece-custom-beadlock-wheel): Buy Mobster R Forged 3-Piece Beadlock UTV Wheels at Metal FX Offroad. Free Shipping On a Set of Four.
-  Updated: 2026-12-11T00:33:37Z
+  Updated: 2026-12-17T02:10:44Z
   Vendor: METAL FX OFFROAD
   Product Type: 
   Availability: Available
@@ -333,7 +333,7 @@
     Availability: Available
     Price: $799.00 USD
 - [Mobster - Forged 3-Piece - Beadlock - Custom | Metal FX Offroad - Wheels](https://metalfxoffroad.com/products/mobster-forged-3-piece-custom-beadlock-wheel): Buy Mobster Forged 3-Piece Beadlock Custom Wheels at Metal FX Offroad. Free Shipping On a Set of Four.
-  Updated: 2026-07-17T22:47:40Z
+  Updated: 2026-12-17T02:10:44Z
   Vendor: METAL FX OFFROAD
   Product Type: 
   Availability: Available
@@ -363,7 +363,7 @@
     Availability: Available
     Price: $1,098.00 USD
 - [Delta R - Forged 3-Piece - Beadlock | Metal FX Offroad - UTV Wheels](https://metalfxoffroad.com/products/delta-r-forged-3-piece-custom-beadlock-wheel): Buy Delta R Forged 3-Piece Beadlock UTV Wheels at Metal FX Offroad. Free Shipping On a Set of Four.
-  Updated: 2026-12-11T00:33:37Z
+  Updated: 2026-12-17T02:10:44Z
   Vendor: METAL FX OFFROAD
   Product Type: 
   Availability: Available
@@ -387,7 +387,7 @@
     Availability: Available
     Price: $998.00 USD
 - [Hitman - Forged Monoblock - Beadlock | Metal FX Offroad - UTV Wheels](https://metalfxoffroad.com/products/hitman-forged-1-piece-beadlock): Buy Hitman Forged Monoblock Beadlock UTV Wheels at Metal FX Offroad. Free Shipping On a Set of Four.
-  Updated: 2026-10-16T17:17:23Z
+  Updated: 2026-12-17T02:10:45Z
   Vendor: METAL FX OFFROAD
   Product Type: 
   Availability: Available
@@ -405,7 +405,7 @@
     Availability: Available
     Price: $607.50 USD
 - [Hitman R - Forged Monoblock - Beadlock - Raw | Metal FX Offroad - UTV Wheels](https://metalfxoffroad.com/products/hitman-r-forged-1-piece-beadlock-raw): Buy Hitman R Forged Monoblock Beadlock Raw UTV Wheels at Metal FX Offroad. Free Shipping On a Set of Four.
-  Updated: 2026-12-11T00:33:36Z
+  Updated: 2026-12-17T02:10:45Z
   Vendor: METAL FX OFFROAD
   Product Type: 
   Availability: Available
@@ -418,7 +418,7 @@
     Availability: Available
     Price: $607.50 USD
 - [Delta - Forged Monoblock - Beadlock - Custom | Metal FX Offroad - UTV Wheels](https://metalfxoffroad.com/products/delta-forged-1-piece-beadlock-raw): Buy Delta Forged Monoblock Beadlock Custom UTV Wheels at Metal FX Offroad. Free Shipping On a Set of Four.
-  Updated: 2026-10-16T17:17:23Z
+  Updated: 2026-12-17T02:10:45Z
   Vendor: METAL FX OFFROAD
   Product Type: 
   Availability: Available
@@ -436,7 +436,7 @@
     Availability: Available
     Price: $607.50 USD
 - [Delta R - Forged Monoblock - Beadlock | Metal FX Offroad - UTV Wheels](https://metalfxoffroad.com/products/delta-r-forged-1-piece-beadlock): Buy Delta R Forged Monoblock Beadlock Wheels at Metal FX Offroad. Free Shipping On a Set of Four.
-  Updated: 2026-12-11T00:33:36Z
+  Updated: 2026-12-17T02:10:46Z
   Vendor: METAL FX OFFROAD
   Product Type: 
   Availability: Available
@@ -448,7 +448,7 @@
     Availability: Available
     Price: $607.50 USD
 - [Rogue Truck - Bronze | Metal FX Offroad - Truck Wheels](https://metalfxoffroad.com/products/rogue-truck-bronze): Buy Rogue Truck Bronze Truck Wheels at Metal FX Offroad. Free Shipping On a Set of Four.
-  Updated: 2026-12-02T08:00:18Z
+  Updated: 2026-12-17T02:10:47Z
   Vendor: METAL FX OFFROAD
   Product Type: 
   Availability: Available
@@ -463,7 +463,7 @@
     Availability: Available
     Price: $299.00 USD
 - [17" Reaper R - Forged 3-Piece - Beadlock - Custom | Metal FX Offroad - UTV Wheels](https://metalfxoffroad.com/products/17-reaper-r-forged-3-piece-beadlock-custom): Buy 17" Reaper R Forged 3-Piece Beadlock Custom Wheels at Metal FX Offroad. Free Shipping On a Set of Four.
-  Updated: 2026-07-17T22:47:52Z
+  Updated: 2026-12-17T02:10:47Z
   Vendor: METAL FX OFFROAD
   Product Type: 
   Availability: Available
@@ -475,7 +475,7 @@
     Availability: Available
     Price: $999.00 USD
 - [Outlaw Beadlock - Satin Black | Metal FX Offroad - UTV Wheels](https://metalfxoffroad.com/products/outlaw-beadlock-satin-black): Outlaw Beadlock - Satin Black. Designed to tackle any terrain with style and power at an affordable price. The Metal FX Outlaw sports a tough 8 spoke design with a durable forged 6061-t6 beadlock ring. Free Shipping On a Set of Four.
-  Updated: 2026-11-12T15:29:15Z
+  Updated: 2026-12-17T02:10:48Z
   Vendor: Riverside Warehouse
   Product Type: 
   Availability: Available
@@ -489,7 +489,7 @@
     Image: https://cdn.shopify.com/s/files/1/0606/9115/2948/files/0CD752A6-42AA-4C59-8ECC-3994571A29A9.jpg?v=1705449962
     Price: $293.30 USD
 - [Outlaw - Forged Monoblock - Beadlock | Metal FX Offroad - UTV Wheels](https://metalfxoffroad.com/products/outlaw-forged-monoblock-beadlock): Buy Outlaw Forged Monoblock Beadlock UTV Wheels at Metal FX Offroad. Free Shipping On a Set of Four.
-  Updated: 2026-10-16T17:17:25Z
+  Updated: 2026-12-17T02:10:50Z
   Vendor: METAL FX OFFROAD
   Product Type: 
   Availability: Available
@@ -501,7 +501,7 @@
     Availability: Available
     Price: $607.50 USD
 - [Outlaw R - Forged Monoblock - Beadlock | Metal FX Offroad - Wheels](https://metalfxoffroad.com/products/outlaw-r-forged-monoblock-beadlock): Buy Outlaw R Forged Monoblock Beadlock Wheels at Metal FX Offroad. Free Shipping On a Set of Four.
-  Updated: 2026-10-16T17:17:25Z
+  Updated: 2026-12-17T02:10:50Z
   Vendor: METAL FX OFFROAD
   Product Type: 
   Availability: Available
@@ -513,7 +513,7 @@
     Availability: Available
     Price: $607.50 USD
 - [Delta 6R - Forged Monoblock - Beadlock | Metal FX Offroad - UTV Wheels](https://metalfxoffroad.com/products/delta-6r-forged-monoblock-beadlock): Buy Delta 6R Forged Monoblock Beadlock UTV Wheels at Metal FX Offroad. Free Shipping On a Set of Four.
-  Updated: 2026-10-16T17:17:25Z
+  Updated: 2026-12-17T02:10:50Z
   Vendor: METAL FX OFFROAD
   Product Type: 
   Availability: Available
@@ -526,7 +526,7 @@
     Availability: Available
     Price: $607.50 USD
 - [Delta 6R - Forged 3-Piece - Beadlock | Metal FX Offroad - UTV Wheels](https://metalfxoffroad.com/products/delta-6r-forged-3-piece-beadlock): Buy Delta 6R Forged 3-Piece Beadlock UTV Wheels at Metal FX Offroad. Free Shipping On a Set of Four or Five.
-  Updated: 2026-07-17T20:15:03Z
+  Updated: 2026-12-17T02:10:52Z
   Vendor: METAL FX OFFROAD
   Product Type: 
   Availability: Available
@@ -550,7 +550,7 @@
     Availability: Available
     Price: $699.00 USD
 - [Bullet 6R - Forged 3-Piece - Beadlock | Metal FX Offroad - UTV Wheels](https://metalfxoffroad.com/products/bullet-6r-forged-3-piece-beadlock): Buy Bullet 6R Forged 3-Piece Beadlock Custom UTV Wheels at Metal FX Offroad. Free Shipping On a Set of Four.
-  Updated: 2026-07-17T22:47:49Z
+  Updated: 2026-12-17T02:10:54Z
   Vendor: METAL FX OFFROAD
   Product Type: 
   Availability: Available
@@ -562,7 +562,7 @@
     Availability: Available
     Price: $799.00 USD
 - [17" Viper R - Forged 3-Piece - Beadlock - Custom | Metal FX Offroad - UTV Wheels](https://metalfxoffroad.com/products/17-viper-r-forged-3-piece-beadlock-custom): Buy 17" Viper R Forged 3-Piece Beadlock Custom Wheels at Metal FX Offroad. Free Shipping On a Set of Four.
-  Updated: 2026-07-17T22:47:25Z
+  Updated: 2026-12-17T02:10:55Z
   Vendor: METAL FX OFFROAD
   Product Type: 
   Availability: Available
@@ -574,7 +574,7 @@
     Availability: Available
     Price: $999.00 USD
 - [Mobster 6R - Forged 3-Piece - Beadlock UTV Wheel | Metal FX Offroad - UTV Wheels](https://metalfxoffroad.com/products/mobster-6r-forged-3-piece-beadlock-custom): Buy Mobster 6R Forged 3-Piece Beadlock UTV Wheels at Metal FX Offroad. Free Shipping On a Set of Four or Five.
-  Updated: 2026-07-17T22:46:59Z
+  Updated: 2026-12-17T02:10:55Z
   Vendor: METAL FX OFFROAD
   Product Type: 
   Availability: Available
@@ -592,7 +592,7 @@
     Availability: Available
     Price: $799.00 USD
 - [Outlaw 6R - Forged Monoblock - Beadlock - Custom | Metal FX Offroad - UTV Wheels](https://metalfxoffroad.com/products/outlaw-6r-forged-monoblock-beadlock-custom): Buy Outlaw 6R Forged Monoblock Beadlock Custom UTV Wheels at Metal FX Offroad. Free Shipping On a Set of Four.
-  Updated: 2026-10-16T17:17:25Z
+  Updated: 2026-12-17T02:10:57Z
   Vendor: METAL FX OFFROAD
   Product Type: 
   Availability: Available
@@ -605,7 +605,7 @@
     Availability: Available
     Price: $607.50 USD
 - [Outlaw Beadlock - Raw | Metal FX Offroad - UTV Wheels](https://metalfxoffroad.com/products/outlaw-beadlock-raw): Outlaw Beadlock - Raw. Designed to tackle any terrain with style and power at an affordable price. The Metal FX Outlaw sports a tough 8 spoke design with a durable forged 6061-t6 beadlock ring. Free Shipping On a Set of Four.
-  Updated: 2026-11-20T22:16:39Z
+  Updated: 2026-12-17T02:10:57Z
   Vendor: Riverside Warehouse
   Product Type: 
   Availability: Available
@@ -619,7 +619,7 @@
     Image: https://cdn.shopify.com/s/files/1/0606/9115/2948/files/85B10BEA-6955-4D2A-AE2B-A1444FBB6EA0.jpg?v=1705445770
     Price: $293.30 USD
 - [17" Destroyer R - Forged 3-Piece - Beadlock - Custom | Metal FX Offroad - UTV Wheels](https://metalfxoffroad.com/products/17-destroyer-r-forged-3-piece-beadlock-custom): Buy 17" Destroyer R Forged 3-Piece Beadlock Custom UTV Wheels at Metal FX Offroad. Free Shipping On a Set of Four.
-  Updated: 2026-07-17T22:47:27Z
+  Updated: 2026-12-17T02:10:58Z
   Vendor: METAL FX OFFROAD
   Product Type: 
   Availability: Available
@@ -631,7 +631,7 @@
     Availability: Available
     Price: $999.00 USD
 - [Falcon - Forged 3-Piece - Beadlock - Custom | Metal FX Offroad - UTV Wheels](https://metalfxoffroad.com/products/falcon-forged-3-piece-beadlock-custom): Buy Falcon Forged 3-Piece Beadlock Custom UTV Wheels at Metal FX Offroad. Free Shipping On a Set of Four.
-  Updated: 2026-07-17T22:46:45Z
+  Updated: 2026-12-17T02:10:58Z
   Vendor: METAL FX OFFROAD
   Product Type: 
   Availability: Available
@@ -661,7 +661,7 @@
     Availability: Available
     Price: $799.00 USD
 - [17" Outlaw 6R - Forged 3-Piece - Beadlock UTV Wheels | Metal FX Offroad - UTV Wheels](https://metalfxoffroad.com/products/17-outlaw-6r-forged-3-piece-beadlock-custom): Buy 17" Outlaw 6R Forged 3-Piece Beadlock UTV Wheels at Metal FX Offroad. Free Shipping On a Set of Four or Five.
-  Updated: 2026-10-02T23:20:56Z
+  Updated: 2026-12-17T02:11:01Z
   Vendor: METAL FX OFFROAD
   Product Type: 
   Availability: Available
@@ -679,7 +679,7 @@
     Availability: Available
     Price: $999.00 USD
 - [17" Delta 6R - Forged 3-Piece - Beadlock - Custom | Metal FX Offroad - UTV Wheels](https://metalfxoffroad.com/products/17-delta-6r-forged-3-piece-beadlock-custom): Buy 17" Delta 6R Forged 3-Piece Beadlock Custom UTV Wheels at Metal FX Offroad. Free Shipping On a Set of Four.
-  Updated: 2026-10-02T23:20:31Z
+  Updated: 2026-12-17T02:11:01Z
   Vendor: METAL FX OFFROAD
   Product Type: 
   Availability: Available
@@ -697,7 +697,7 @@
     Availability: Available
     Price: $999.00 USD
 - [Delta R Beadlock | Satin Black + Sandcraft DESTROYER Slayer | Metal FX Offroad](https://metalfxoffroad.com/products/delta-r-beadlock-satin-black-sandcraft-destroyer-slayer-set-of-4): Buy Delta R Beadlock Satin Black + Sandcraft DESTROYER Slayer (Set of 4) at Metal FX Offroad.
-  Updated: 2026-12-02T08:00:18Z
+  Updated: 2026-12-17T02:11:01Z
   Vendor: METAL FX OFFROAD
   Product Type: 
   Availability: Available
@@ -724,7 +724,7 @@
     Availability: Available
     Price: $4,019.40 USD
 - [Delta R Beadlock | Satin Black Contrast Cut + Sandcraft DESTROYER Slayer | Metal FX Offroad](https://metalfxoffroad.com/products/delta-r-beadlock-satin-black-contrast-cut-sandcraft-destroyer-slayer-set-of-4): Buy Delta R Beadlock Satin Black Contrast Cut + Sandcraft DESTROYER Slayer (Set of 4) at Metal FX Offroad.
-  Updated: 2026-12-02T18:33:26Z
+  Updated: 2026-12-17T02:11:02Z
   Vendor: METAL FX OFFROAD
   Product Type: 
   Availability: Available
@@ -751,7 +751,7 @@
     Availability: Available
     Price: $4,055.40 USD
 - [Delta Beadlock | Satin Black + Sandcraft DESTROYER Slayer | Metal FX Offroad](https://metalfxoffroad.com/products/delta-beadlock-satin-black-sandcraft-destroyer-slayer-set-of-4): Buy Delta Beadlock Satin Black + Sandcraft DESTROYER Slayer (Set of 4) at Metal FX Offroad.
-  Updated: 2026-12-11T19:16:49Z
+  Updated: 2026-12-17T02:11:02Z
   Vendor: METAL FX OFFROAD
   Product Type: 
   Availability: Available
@@ -829,7 +829,7 @@
     Availability: Available
     Price: $3,920.40 USD
 - [Delta Beadlock | Satin Black Contrast Cut + Sandcraft DESTROYER Slayer | Metal FX Offroad](https://metalfxoffroad.com/products/delta-beadlock-satin-black-contrast-cut-sandcraft-destroyer-slayer-set-of-4): Buy Delta Beadlock Satin Black Contrast Cut + Sandcraft DESTROYER Slayer (Set of 4) at Metal FX Offroad.
-  Updated: 2026-12-11T21:12:11Z
+  Updated: 2026-12-17T02:11:02Z
   Vendor: METAL FX OFFROAD
   Product Type: 
   Availability: Available
@@ -907,7 +907,7 @@
     Availability: Available
     Price: $4,010.40 USD
 - [Delta Beadlock | Gunmetal Contrast Cut + Sandcraft DESTROYER Slayer | Metal FX Offroad](https://metalfxoffroad.com/products/delta-beadlock-gunmetal-contrast-cut-sandcraft-destroyer-slayer-set-of-4): Buy Delta Beadlock Gunmetal Contrast Cut + Sandcraft DESTROYER Slayer (Set of 4 Wheels + 4 Tires + Lugs) at Metal FX Offroad.
-  Updated: 2026-12-07T16:53:54Z
+  Updated: 2026-12-17T02:11:03Z
   Vendor: METAL FX OFFROAD
   Product Type: 
   Availability: Available
@@ -985,7 +985,7 @@
     Availability: Available
     Price: $4,010.40 USD
 - [Delta R Beadlock | Satin Black - UTV Wheel Kit | Metal FX Offroad - UTV Wheels](https://metalfxoffroad.com/products/delta-r-beadlock-satin-black-utv-wheel-kit): Buy Delta R Beadlock Satin Black UTV Wheel Kit at Metal FX Offroad. Free Shipping On a Set of Four.
-  Updated: 2026-12-02T08:00:19Z
+  Updated: 2026-12-17T02:11:03Z
   Vendor: METAL FX OFFROAD
   Product Type: 
   Availability: Available
@@ -1011,7 +1011,7 @@
     Image: https://cdn.shopify.com/s/files/1/0606/9115/2948/files/30EFEFB3-877B-4F5B-87A1-9FC41DB45B50.jpg?v=1712099196
     Price: $2,280.00 USD
 - [Delta R Beadlock | Satin Black Contrast Cut - UTV Wheel Kit | Metal FX Offroad - UTV Wheels](https://metalfxoffroad.com/products/delta-r-beadlock-satin-black-contrast-cut-utv-wheel-kit): Buy Delta R Beadlock Satin Black Contrast Cut UTV Wheel Kit at Metal FX Offroad. Free Shipping On a Set of Four.
-  Updated: 2026-12-11T00:33:34Z
+  Updated: 2026-12-17T02:11:03Z
   Vendor: METAL FX OFFROAD
   Product Type: 
   Availability: Available
@@ -1037,7 +1037,7 @@
     Image: https://cdn.shopify.com/s/files/1/0606/9115/2948/files/34BC092F-6BC3-4DC5-8F70-964601AD08E5.jpg?v=1712099170
     Price: $2,330.00 USD
 - [Hitman 6R - Forged Monoblock - Beadlock - Custom | Metal FX Offroad - UTV Wheels](https://metalfxoffroad.com/products/hitman-6r-forged-monoblock-beadlock-custom): Buy Hitman 6R Forged Monoblock Beadlock Custom UTV Wheels at Metal FX Offroad. Free Shipping On a Set of Four.
-  Updated: 2026-10-03T11:19:18Z
+  Updated: 2026-12-17T02:11:05Z
   Vendor: METAL FX OFFROAD
   Product Type: 
   Availability: Available
@@ -1049,7 +1049,7 @@
     Availability: Available
     Price: $607.50 USD
 - [Delta Beadlock - Gunmetal Contrast Cut - UTV Wheel Kit | Metal FX Offroad](https://metalfxoffroad.com/products/delta-beadlock-gunmetal-contrast-cut-utv-wheel-kit): Buy Delta Beadlock Gunmetal Contrast Cut UTV Wheel Kit at Metal FX Offroad. Free Shipping on a set of 4 or 5. Best Service
-  Updated: 2026-12-07T16:53:47Z
+  Updated: 2026-12-17T02:11:06Z
   Vendor: METAL FX OFFROAD
   Product Type: 
   Availability: Available
@@ -1115,7 +1115,7 @@
     Image: https://cdn.shopify.com/s/files/1/0606/9115/2948/files/17FB98F8-A70A-493C-98E1-17D5F7B1D958.jpg?v=1770168232
     Price: $2,130.00 USD
 - [Delta R Beadlock - Gunmetal Contrast Cut | Metal FX Offroad - UTV Wheels](https://metalfxoffroad.com/products/delta-r-beadlock-gunmetal-contrast-cut): Buy Delta R Beadlock Gunmetal Contrast Cut Wheels at Metal FX Offroad. Free Shipping On a Set of Four or Five.
-  Updated: 2026-12-09T18:43:22Z
+  Updated: 2026-12-17T02:11:06Z
   Vendor: METAL FX OFFROAD
   Product Type: 
   Availability: Available
@@ -1129,7 +1129,7 @@
     Image: https://cdn.shopify.com/s/files/1/0606/9115/2948/files/04DA2B80-7D24-4972-876D-055803D5CD69.jpg?v=1705445242
     Price: $459.00 USD
 - [Delta R Beadlock | Gunmetal Contrast Cut - UTV Wheel Kit | Metal FX Offroad - UTV Wheels](https://metalfxoffroad.com/products/delta-r-beadlock-gunmetal-contrast-cut-utv-wheel-kit): Buy Delta R Beadlock Gunmetal Contrast Cut UTV Wheel Kit at Metal FX Offroad. Free Shipping On a Set of Four or Five.
-  Updated: 2026-12-11T00:33:34Z
+  Updated: 2026-12-17T02:11:07Z
   Vendor: METAL FX OFFROAD
   Product Type: 
   Availability: Available
@@ -1163,7 +1163,7 @@
     Image: https://cdn.shopify.com/s/files/1/0606/9115/2948/files/4C2DE146-A820-46E1-92A9-D61C8A6C542E.jpg?v=1712098180
     Price: $2,380.00 USD
 - [Delta R Beadlock | Gunmetal Contrast Cut + Sandcraft DESTROYER Slayer | Metal FX Offroad](https://metalfxoffroad.com/products/delta-r-beadlock-gunmetal-contrast-cut-sandcraft-destroyer-slayer-set-of-4): Buy Delta R Beadlock Gunmetal Contrast Cut + Sandcraft DESTROYER Slayer (Set of 4) at Metal FX Offroad.
-  Updated: 2026-12-09T18:43:38Z
+  Updated: 2026-12-17T02:11:07Z
   Vendor: METAL FX OFFROAD
   Product Type: 
   Availability: Available
@@ -1190,7 +1190,7 @@
     Availability: Available
     Price: $4,055.40 USD
 - [Delta Beadlock | Satin Black Contrast Cut | UTV Wheel Kit - Metal FX Offroad](https://metalfxoffroad.com/products/delta-beadlock-satin-black-contrast-cut-utv-wheel-kit): Buy Delta Beadlock Satin Black Contrast Cut UTV Wheel Kit at Metal FX Offroad. Best Service. Free Shipping on a set of 4 or 5.
-  Updated: 2026-12-11T21:12:07Z
+  Updated: 2026-12-17T02:11:08Z
   Vendor: METAL FX OFFROAD
   Product Type: 
   Availability: Available
@@ -1256,7 +1256,7 @@
     Image: https://cdn.shopify.com/s/files/1/0606/9115/2948/files/97480A8B-D374-495A-8C09-514B9FB5F893.jpg?v=1712098020
     Price: $2,130.00 USD
 - [Delta Beadlock - Satin Black - UTV Wheel Kit | Metal FX Offroad](https://metalfxoffroad.com/products/delta-beadlock-satin-black-utv-wheel-kit): Buy Delta Beadlock Satin Black UTV Wheel Kit at Metal FX Offroad. Free Shipping on a set of 4 or 5.
-  Updated: 2026-12-11T19:16:47Z
+  Updated: 2026-12-17T02:11:08Z
   Vendor: METAL FX OFFROAD
   Product Type: 
   Availability: Available
@@ -1322,7 +1322,7 @@
     Image: https://cdn.shopify.com/s/files/1/0606/9115/2948/files/7CCBF0D2-0164-4931-9A64-654663C33023.jpg?v=1712098071
     Price: $2,030.00 USD
 - [Aluminum Center Caps | Metal FX Offroad - Wheel Accesories](https://metalfxoffroad.com/products/aluminum-center-caps): Buy Aluminum Center Caps Metal FX UTV Wheels at Metal FX Offroad.
-  Updated: 2026-12-12T04:03:57Z
+  Updated: 2026-12-17T02:11:09Z
   Vendor: Garden Grove Warehouse
   Product Type: 
   Availability: Available
@@ -1376,7 +1376,7 @@
     Image: https://cdn.shopify.com/s/files/1/0606/9115/2948/files/10318Cap.368.jpg?v=1707087275
     Price: $95.00 USD
 - [Delta 6R Beadlock - Satin Black | Metal FX Offroad - UTV Wheels](https://metalfxoffroad.com/products/delta-6r-beadlock-satin-black): Buy Delta 6R Beadlock Satin Black Wheels at Metal FX Offroad. Free Shipping On a Set of Four or Five.
-  Updated: 2026-12-07T20:50:57Z
+  Updated: 2026-12-20T19:45:02Z
   Vendor: METAL FX OFFROAD
   Product Type: 
   Availability: Available
@@ -1390,7 +1390,7 @@
     Image: https://cdn.shopify.com/s/files/1/0606/9115/2948/files/15x10Delta6R.1449.jpg?v=1727817977
     Price: $314.30 USD
 - [Delta 6R Beadlock - Satin Black Contrast Cut | Metal FX Offroad - UTV Wheels](https://metalfxoffroad.com/products/delta-6r-beadlock-satin-black-contrast-cut): Buy Delta 6R Beadlock Satin Black Wheels at Metal FX Offroad. Free Shipping On a Set of Four.
-  Updated: 2026-12-07T16:40:54Z
+  Updated: 2026-12-17T02:11:13Z
   Vendor: METAL FX OFFROAD
   Product Type: 
   Availability: Available
@@ -1404,21 +1404,21 @@
     Image: https://cdn.shopify.com/s/files/1/0606/9115/2948/files/15x10Delta6R.1451.jpg?v=1727818009
     Price: $321.30 USD
 - [Outlaw 6R Beadlock - Satin Black | Metal FX Offroad - UTV Wheels](https://metalfxoffroad.com/products/outlaw-6r-beadlock-satin-black): Buy Outlaw 6R Beadlock Satin Black UTV Wheels at Metal FX Offroad. Free Shipping On a Set of Four or Five.
-  Updated: 2026-12-07T16:40:53Z
+  Updated: 2026-12-17T02:11:13Z
   Vendor: METAL FX OFFROAD
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0606/9115/2948/files/15x7Outlaw6R.1301_Compressed.jpg?v=1724258017
   Price: $314.30 USD
 - [Outlaw 6R Beadlock - Satin Black Contrast Cut | Metal FX Offroad - UTV Wheels](https://metalfxoffroad.com/products/outlaw-6r-beadlock-satin-black-contrast-cut): Buy Outlaw 6R Beadlock Satin Black Contrast Cut Wheels at Metal FX Offroad. Free Shipping On a Set of Four or Five.
-  Updated: 2026-11-12T15:29:15Z
+  Updated: 2026-12-17T02:11:14Z
   Vendor: METAL FX OFFROAD
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0606/9115/2948/files/23229B04-2177-4961-A4ED-BF744EAE8A57.jpg?v=1734294111
   Price: $321.30 USD
 - [Delta 6R Beadlock - Satin Black - UTV Wheel Kit | Metal FX Offroad - UTV Wheels](https://metalfxoffroad.com/products/delta-6r-beadlock-satin-black-utv-wheel-kit): Buy Delta 6R Beadlock Satin Black UTV Wheel Kit at Metal FX Offroad. Free Shipping On a Set of Four or Five.
-  Updated: 2026-12-07T20:51:15Z
+  Updated: 2026-12-20T19:44:06Z
   Vendor: METAL FX OFFROAD
   Product Type: 
   Availability: Available
@@ -1444,7 +1444,7 @@
     Image: https://cdn.shopify.com/s/files/1/0606/9115/2948/files/IMG-3785.jpg?v=1734295389
     Price: $1,606.50 USD
 - [Slayer Beadlock - Gloss Black Contrast Cut | Metal FX Offroad - UTV Wheels](https://metalfxoffroad.com/products/slayer-beadlock-gloss-black-contrast-cut): Buy Slayer Beadlock Gloss Black Contrast Cut UTV Wheels at Metal FX Offroad. Free Shipping On a Set of Four or Five.
-  Updated: 2026-12-11T18:10:37Z
+  Updated: 2026-12-17T20:23:47Z
   Vendor: Riverside Warehouse
   Product Type: 
   Availability: Available
@@ -1466,7 +1466,7 @@
     Image: https://cdn.shopify.com/s/files/1/0606/9115/2948/files/15x10Slayer2GlossBlackContrastCut.144.png?v=1766589586
     Price: $459.00 USD
 - [Outlaw 6R Beadlock - Satin Black Contrast Cut - UTV Wheel Kit | Metal FX Offroad - UTV Wheels](https://metalfxoffroad.com/products/outlaw-6r-beadlock-satin-black-contrast-cut-utv-wheel-kit): Buy Outlaw 6R Beadlock Satin Black Contrast Cut UTV Wheel Kit at Metal FX Offroad. Free Shipping On a Set of Four or Five.
-  Updated: 2026-11-30T19:59:41Z
+  Updated: 2026-12-17T02:11:14Z
   Vendor: METAL FX OFFROAD
   Product Type: 
   Availability: Available
@@ -1478,7 +1478,7 @@
     Availability: Available
     Price: $1,641.50 USD
 - [Outlaw 6R Beadlock - Satin Black - UTV Wheel Kit | Metal FX Offroad - UTV Wheels](https://metalfxoffroad.com/products/outlaw-6r-beadlock-satin-black-utv-wheel-kit): Buy Outlaw 6R Beadlock Satin Black UTV Wheel Kit at Metal FX Offroad. Free Shipping On a Set of Four or Five.
-  Updated: 2026-12-07T16:41:06Z
+  Updated: 2026-12-17T02:11:15Z
   Vendor: METAL FX OFFROAD
   Product Type: 
   Availability: Available
@@ -1490,7 +1490,7 @@
     Availability: Available
     Price: $1,606.50 USD
 - [Delta 6R Beadlock - Satin Black Contrast Cut - UTV Wheel Kit | Metal FX Offroad - UTV Wheels](https://metalfxoffroad.com/products/delta-6r-beadlock-satin-black-contrast-cut-utv-wheel-kit): Buy Delta 6R Beadlock Satin Black Contrast Cut UTV Wheel Kit at Metal FX Offroad. Free Shipping On a Set of Four or Five.
-  Updated: 2026-12-07T16:41:08Z
+  Updated: 2026-12-17T02:11:15Z
   Vendor: METAL FX OFFROAD
   Product Type: 
   Availability: Available
@@ -1516,7 +1516,7 @@
     Image: https://cdn.shopify.com/s/files/1/0606/9115/2948/files/IMG-3790.jpg?v=1734295810
     Price: $1,641.50 USD
 - [Slayer R Beadlock - Gloss Black Contrast Cut | Metal FX Offroad - UTV Wheels](https://metalfxoffroad.com/products/slayer-r-beadlock-gloss-black-contrast-cut): Buy Slayer R Beadlock Gloss Black Contrast Cut Wheels at Metal FX Offroad. Free Shipping On a Set of Four.
-  Updated: 2026-12-13T23:26:26Z
+  Updated: 2026-12-19T04:02:46Z
   Vendor: METAL FX OFFROAD
   Product Type: 
   Availability: Available
@@ -1538,7 +1538,7 @@
     Image: https://cdn.shopify.com/s/files/1/0606/9115/2948/files/98611-17x10SlayerRGlossBlackContrastCut.1476.jpg?v=1781711633
     Price: $559.00 USD
 - [Slayer R Beadlock - Gunmetal Contrast Cut | Metal FX Offroad - UTV Wheels](https://metalfxoffroad.com/products/slayer-r-beadlock-gunmetal-contrast-cut): Buy Slayer R Beadlock Gunmetal Contrast Cut Wheels at Metal FX Offroad. Free Shipping On a Set of Four.
-  Updated: 2026-12-11T00:33:41Z
+  Updated: 2026-12-17T02:11:18Z
   Vendor: METAL FX OFFROAD
   Product Type: 
   Availability: Available
@@ -1552,7 +1552,7 @@
     Image: https://cdn.shopify.com/s/files/1/0606/9115/2948/files/15x10SlayerR2GunmetalContrastCut.132.png?v=1778619636
     Price: $459.00 USD
 - [Delta 6R Beadlock - Gunmetal Contrast Cut | Metal FX Offroad - UTV Wheels](https://metalfxoffroad.com/products/delta-6r-beadlock-gunmetal-contrast-cut): Buy Delta 6R Beadlock Gunmetal Contrast Cut Wheels at Metal FX Offroad. Free Shipping On a Set of Four.
-  Updated: 2026-12-07T16:53:22Z
+  Updated: 2026-12-17T02:11:18Z
   Vendor: METAL FX OFFROAD
   Product Type: 
   Availability: Available
@@ -1566,7 +1566,7 @@
     Image: https://cdn.shopify.com/s/files/1/0606/9115/2948/files/15x10Delta6R.1453.jpg?v=1727817931
     Price: $321.30 USD
 - [Delta 6R Beadlock - Gunmetal Contrast Cut - UTV Wheel Kit | Metal FX Offroad - UTV Wheels](https://metalfxoffroad.com/products/delta-6r-beadlock-gunmetal-contrast-cut-utv-wheel-kit): Buy Delta 6R Beadlock Gunmetal Contrast Cut UTV Wheel Kit at Metal FX Offroad. Free Shipping On a Set of Four or Five.
-  Updated: 2026-12-07T16:53:41Z
+  Updated: 2026-12-17T02:11:19Z
   Vendor: METAL FX OFFROAD
   Product Type: 
   Availability: Available
@@ -1592,14 +1592,14 @@
     Image: https://cdn.shopify.com/s/files/1/0606/9115/2948/files/IMG-3795.jpg?v=1734296339
     Price: $1,641.50 USD
 - [Outlaw R Beadlock - Satin Black Contrast Cut | Metal FX Offroad - UTV Wheels](https://metalfxoffroad.com/products/outlaw-r-beadlock-satin-black-contrast-cut): Outlaw R Beadlock - Satin Black Contrast Cut. Designed to tackle any terrain with style and power at an affordable price. The Metal FX Outlaw R sports a tough 10 spoke design with a durable forged 6061-t6 beadlock ring. Free Shipping On a Set of Four.
-  Updated: 2026-12-11T00:33:35Z
+  Updated: 2026-12-17T02:11:19Z
   Vendor: Riverside Warehouse
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0606/9115/2948/files/15x7OutlawRSatinBlackContrastCut.630_f23ef682-d2c5-4507-a074-0d990064ea97.jpg?v=1715978347
   Price: $314.30 USD
 - [Beadlock Hardware Kit | Metal FX Offroad - Wheel Accesories](https://metalfxoffroad.com/products/beadlock-hardware-kits): Buy Beadlock Hardware Kits for Metal FX UTV Wheels at Metal FX Offroad.
-  Updated: 2026-12-12T23:38:58Z
+  Updated: 2026-12-19T02:26:47Z
   Vendor: Garden Grove Warehouse
   Product Type: 
   Availability: Available
@@ -1624,7 +1624,7 @@
     Image: https://cdn.shopify.com/s/files/1/0606/9115/2948/files/3pcBeadlockHardwareKit-Black.826.jpg?v=1717450403
     Price: $45.00 USD
 - [Center Cap Hardware Kit | Metal FX Offroad - Wheel Accesories](https://metalfxoffroad.com/products/cap-hardware-kits): Buy Center Cap Hardware Kits for Metal FX UTV Wheels at Metal FX Offroad.
-  Updated: 2026-12-12T04:00:16Z
+  Updated: 2026-12-17T02:11:20Z
   Vendor: Garden Grove Warehouse
   Product Type: 
   Availability: Available
@@ -1642,7 +1642,7 @@
     Image: https://cdn.shopify.com/s/files/1/0606/9115/2948/files/10642CapHardwareKit.435.jpg?v=1744243734
     Price: $15.00 USD
 - [Forged 3-Piece UTV Wheel Replacement Rims | Metal FX Offroad - Wheel Accesories](https://metalfxoffroad.com/products/forged-3-piece-utv-wheel-replacement-rims): Buy Forged 3-Piece UTV Wheel Replacement Rims for Metal FX UTV Wheels at Metal FX Offroad.
-  Updated: 2026-07-17T20:16:05Z
+  Updated: 2026-12-17T02:11:21Z
   Vendor: Garden Grove Warehouse
   Product Type: 
   Availability: Available
@@ -1653,14 +1653,14 @@
     Availability: Available
     Price: $290.00 USD
 - [Center Hardware Kit | Metal FX Offroad - Wheel Accesories](https://metalfxoffroad.com/products/center-hardware-kits): Buy Center Hardware Kits for Metal FX UTV Wheels at Metal FX Offroad.
-  Updated: 2026-08-23T16:32:36Z
+  Updated: 2026-12-19T02:26:16Z
   Vendor: Garden Grove Warehouse
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0606/9115/2948/files/10621CenterHardwareKit.432.jpg?v=1744243646
   Price: $30.00 USD
 - [Beadlock Rings | Metal FX Offroad - Wheel Accesories](https://metalfxoffroad.com/products/beadlock-ring): Buy replacement Beadlock Rings for Metal FX UTV Wheels at Metal FX Offroad.
-  Updated: 2026-12-12T23:39:00Z
+  Updated: 2026-12-19T04:02:37Z
   Vendor: Garden Grove Warehouse
   Product Type: 
   Availability: Available
@@ -1742,7 +1742,7 @@
     Image: https://cdn.shopify.com/s/files/1/0606/9115/2948/files/78833-15x10Rampage4x137GlossSilverMachined.1663.jpg?v=1782846467
     Price: $125.00 USD
   - [10276 | 15" RM2 | Gloss Black Contrast Cut](https://metalfxoffroad.com/products/beadlock-ring?variant=67812772118580)
-    Availability: Not Available
+    Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0606/9115/2948/files/78918-15x10SicarioRBeadlock5x4.5GlossBlackContrastCut.2034.jpg?v=1785797944
     Price: $125.00 USD
   - [10278 | 15" RM2 | Gloss Black](https://metalfxoffroad.com/products/beadlock-ring?variant=67812772151348)
@@ -1750,7 +1750,7 @@
     Image: https://cdn.shopify.com/s/files/1/0606/9115/2948/files/78846-15x10Rampage6R6x5.5SatinBlackwGlossBlackRing.1690.jpg?v=1782845488
     Price: $125.00 USD
 - [Alpha SCS - Forged 3-Piece - Beadlock | Metal FX Offroad - Wide 5 Wheels](https://metalfxoffroad.com/products/alpha-scs-forged-3-piece-beadlock): Buy Alpha SCS Forged 3-Piece Beadlock Wide 5 Wheels at Metal FX Offroad. Free Shipping On a Set of Four.
-  Updated: 2026-07-17T22:46:41Z
+  Updated: 2026-12-17T02:11:23Z
   Vendor: METAL FX OFFROAD
   Product Type: 
   Availability: Available
@@ -1768,7 +1768,7 @@
     Availability: Available
     Price: $999.00 USD
 - [Sniper SCS - Forged 3-Piece - Beadlock | Metal FX Offroad - Wide 5 Wheels](https://metalfxoffroad.com/products/sniper-scs-forged-3-piece-beadlock): Buy Sniper SCS Forged 3-Piece Beadlock Sand Car Wheels at Metal FX Offroad. Free Shipping On a Set of Four.
-  Updated: 2026-07-17T22:47:05Z
+  Updated: 2026-12-17T02:11:23Z
   Vendor: METAL FX OFFROAD
   Product Type: 
   Availability: Available
@@ -1810,7 +1810,7 @@
     Availability: Available
     Price: $1,499.00 USD
 - [Fang R - Forged 3-Piece - Beadlock | Metal FX Offroad - UTV Wheels](https://metalfxoffroad.com/products/fang-r-forged-3-piece-beadlock): Buy Fang R Forged 3-Piece Beadlock Wheels at Metal FX Offroad. Free Shipping On a Set of Four.
-  Updated: 2026-12-11T00:33:38Z
+  Updated: 2026-12-17T02:11:24Z
   Vendor: METAL FX OFFROAD
   Product Type: 
   Availability: Available
@@ -1834,7 +1834,7 @@
     Availability: Available
     Price: $1,098.00 USD
 - [17" Alpha 6R - Forged 3-Piece - Beadlock | Metal FX Offroad - UTV Wheels](https://metalfxoffroad.com/products/alpha-6r-forged-3-piece-beadlock): Buy 17" Alpha 6R Forged 3-Piece Beadlock UTV Wheels at Metal FX Offroad. Free Shipping On a Set of Four or Five.
-  Updated: 2026-07-17T22:48:02Z
+  Updated: 2026-12-17T02:11:24Z
   Vendor: METAL FX OFFROAD
   Product Type: 
   Availability: Available
@@ -1864,7 +1864,7 @@
     Availability: Available
     Price: $999.00 USD
 - [Fang 6R - Forged 3-Piece - Beadlock - Custom | Metal FX Offroad - UTV Wheels](https://metalfxoffroad.com/products/fang-6r-forged-3-piece-beadlock): Buy Fang 6R Forged 3-Piece Beadlock Custom UTV Wheels at Metal FX Offroad. Free Shipping On a Set of Four.
-  Updated: 2026-07-17T22:47:52Z
+  Updated: 2026-12-17T02:11:25Z
   Vendor: METAL FX OFFROAD
   Product Type: 
   Availability: Available
@@ -1888,7 +1888,7 @@
     Availability: Available
     Price: $1,098.00 USD
 - [Custom Cast | Beadlock Ring Finish](https://metalfxoffroad.com/products/option-set-794746-dropdown-7)
-  Updated: 2026-07-28T06:51:14Z
+  Updated: 2026-12-18T19:51:33Z
   Vendor: METAL FX OFFROAD
   Product Type: 
   Availability: Available
@@ -1896,7 +1896,7 @@
   - [Illusion Red PMS-4515 / Solid](https://metalfxoffroad.com/products/option-set-794746-dropdown-7?variant=45434086326324)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0606/9115/2948/files/illusion-red-pms-4515-dt20210325225515397-thumbnail.jpg?v=1734132724
-    Price: $40.00 USD
+    Price: $50.00 USD
   - [Illusion Red PMS-4515 / Accent](https://metalfxoffroad.com/products/option-set-794746-dropdown-7?variant=45724821159988)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0606/9115/2948/files/illusion-red-pms-4515-dt20210325225515397-thumbnail.jpg?v=1734132724
@@ -1904,7 +1904,7 @@
   - [Illusion Cherry PMB-6905 / Solid](https://metalfxoffroad.com/products/option-set-794746-dropdown-7?variant=45724820963380)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0606/9115/2948/files/illusion-cherry-pmb-6905-dt20200326210946642-thumbnail.jpg?v=1734132736
-    Price: $40.00 USD
+    Price: $50.00 USD
   - [Illusion Cherry PMB-6905 / Accent](https://metalfxoffroad.com/products/option-set-794746-dropdown-7?variant=45724821192756)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0606/9115/2948/files/illusion-cherry-pmb-6905-dt20200326210946642-thumbnail.jpg?v=1734132736
@@ -1912,7 +1912,7 @@
   - [Illusion Blueberry PMB-6908 / Solid](https://metalfxoffroad.com/products/option-set-794746-dropdown-7?variant=45724820996148)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0606/9115/2948/files/illusion-blueberry-pmb-6908-dt20200702220243534-thumbnail.jpg?v=1734132917
-    Price: $40.00 USD
+    Price: $50.00 USD
   - [Illusion Blueberry PMB-6908 / Accent](https://metalfxoffroad.com/products/option-set-794746-dropdown-7?variant=45724821225524)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0606/9115/2948/files/illusion-blueberry-pmb-6908-dt20200702220243534-thumbnail.jpg?v=1734132917
@@ -1920,7 +1920,7 @@
   - [Illusion Money PMB-6917 / Solid](https://metalfxoffroad.com/products/option-set-794746-dropdown-7?variant=45724821028916)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0606/9115/2948/files/illusion-money-pmb-6917-dt20201204164421642-thumbnail.jpg?v=1734132928
-    Price: $40.00 USD
+    Price: $50.00 USD
   - [Illusion Money PMB-6917 / Accent](https://metalfxoffroad.com/products/option-set-794746-dropdown-7?variant=45724821258292)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0606/9115/2948/files/illusion-money-pmb-6917-dt20201204164421642-thumbnail.jpg?v=1734132928
@@ -1928,7 +1928,7 @@
   - [Illusion Purple PSB-4629 / Solid](https://metalfxoffroad.com/products/option-set-794746-dropdown-7?variant=45724821061684)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0606/9115/2948/files/illusion-purple-psb-4629-dt20200330175926643-thumbnail.jpg?v=1734132942
-    Price: $40.00 USD
+    Price: $50.00 USD
   - [Illusion Purple PSB-4629 / Accent](https://metalfxoffroad.com/products/option-set-794746-dropdown-7?variant=45724821291060)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0606/9115/2948/files/illusion-purple-psb-4629-dt20200330175926643-thumbnail.jpg?v=1734132942
@@ -1936,7 +1936,7 @@
   - [Maverick Yellow PSS-10646 / Solid](https://metalfxoffroad.com/products/option-set-794746-dropdown-7?variant=45724821094452)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0606/9115/2948/files/maverick-yellow-pss-10646-dt2021052122540891-thumbnail.jpg?v=1734132951
-    Price: $40.00 USD
+    Price: $50.00 USD
   - [Maverick Yellow PSS-10646 / Accent](https://metalfxoffroad.com/products/option-set-794746-dropdown-7?variant=45724821323828)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0606/9115/2948/files/maverick-yellow-pss-10646-dt2021052122540891-thumbnail.jpg?v=1734132951
@@ -1944,7 +1944,7 @@
   - [Super Rootbeer PMB-6335 / Solid](https://metalfxoffroad.com/products/option-set-794746-dropdown-7?variant=45724821127220)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0606/9115/2948/files/super-rootbeer-pmb-6335-dt20200803175325681-thumbnail.jpg?v=1734132963
-    Price: $40.00 USD
+    Price: $50.00 USD
   - [Super Rootbeer PMB-6335 / Accent](https://metalfxoffroad.com/products/option-set-794746-dropdown-7?variant=45724821356596)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0606/9115/2948/files/super-rootbeer-pmb-6335-dt20200803175325681-thumbnail.jpg?v=1734132963
@@ -1952,7 +1952,7 @@
   - [Astatic Red PSS-1738 / Solid](https://metalfxoffroad.com/products/option-set-794746-dropdown-7?variant=45750592372788)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0606/9115/2948/files/astatic-red-pss-1738-dt2020032622253779-thumbnail.jpg?v=1735077746
-    Price: $40.00 USD
+    Price: $50.00 USD
   - [Astatic Red PSS-1738 / Accent](https://metalfxoffroad.com/products/option-set-794746-dropdown-7?variant=45750592405556)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0606/9115/2948/files/astatic-red-pss-1738-dt2020032622253779-thumbnail.jpg?v=1735077746
@@ -1960,7 +1960,7 @@
   - [Can-Am Tan '21 PRB-10395 / Solid](https://metalfxoffroad.com/products/option-set-794746-dropdown-7?variant=45803250024500)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0606/9115/2948/files/can-am-tan-21-prb-10395-dt20210812211257756-thumbnail.jpg?v=1737163389
-    Price: $40.00 USD
+    Price: $50.00 USD
   - [Can-Am Tan '21 PRB-10395 / Accent](https://metalfxoffroad.com/products/option-set-794746-dropdown-7?variant=45803250057268)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0606/9115/2948/files/can-am-tan-21-prb-10395-dt20210812211257756-thumbnail.jpg?v=1737163389
@@ -1968,7 +1968,7 @@
   - [Dark Blue Frost PSB-5385 / Solid](https://metalfxoffroad.com/products/option-set-794746-dropdown-7?variant=45803333419060)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0606/9115/2948/files/IMG-4706_d7c94e80-b71d-49e3-8086-b74ef3756d65.jpg?v=1737169869
-    Price: $40.00 USD
+    Price: $50.00 USD
   - [Dark Blue Frost PSB-5385 / Accent](https://metalfxoffroad.com/products/option-set-794746-dropdown-7?variant=45803333451828)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0606/9115/2948/files/IMG-4706_d7c94e80-b71d-49e3-8086-b74ef3756d65.jpg?v=1737169869
@@ -1976,7 +1976,7 @@
   - [Bronze Chrome PMB-4124 / Solid](https://metalfxoffroad.com/products/option-set-794746-dropdown-7?variant=45808761733172)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0606/9115/2948/files/bronze-chrome-pmb-4124-dt20200305213857141-thumbnail.jpg?v=1737416563
-    Price: $40.00 USD
+    Price: $50.00 USD
   - [Bronze Chrome PMB-4124 / Accent](https://metalfxoffroad.com/products/option-set-794746-dropdown-7?variant=45808761765940)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0606/9115/2948/files/bronze-chrome-pmb-4124-dt20200305213857141-thumbnail.jpg?v=1737416563
@@ -1984,7 +1984,7 @@
   - [Chartreuse Sherbert PSS-7068 / Solid](https://metalfxoffroad.com/products/option-set-794746-dropdown-7?variant=45867146608692)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0606/9115/2948/files/chartreuse-sherbert-pss-7068-dt20200403171945246-thumbnail.jpg?v=1739552846
-    Price: $40.00 USD
+    Price: $50.00 USD
   - [Chartreuse Sherbert PSS-7068 / Accent](https://metalfxoffroad.com/products/option-set-794746-dropdown-7?variant=45867146641460)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0606/9115/2948/files/chartreuse-sherbert-pss-7068-dt20200403171945246-thumbnail.jpg?v=1739552846
@@ -1992,7 +1992,7 @@
   - [Ford Tuxedo PMB-6994 / Solid](https://metalfxoffroad.com/products/option-set-794746-dropdown-7?variant=45917585113140)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0606/9115/2948/files/ford-tuxedo-pmb-6994-dt20200331174542126-thumbnail.jpg?v=1741903874
-    Price: $40.00 USD
+    Price: $50.00 USD
   - [Ford Tuxedo PMB-6994 / Accent](https://metalfxoffroad.com/products/option-set-794746-dropdown-7?variant=45917585145908)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0606/9115/2948/files/ford-tuxedo-pmb-6994-dt20200331174542126-thumbnail.jpg?v=1741903874
@@ -2000,7 +2000,7 @@
   - [Flame Red PSS-5082 / Solid](https://metalfxoffroad.com/products/option-set-794746-dropdown-7?variant=45983873892404)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0606/9115/2948/files/flame-red-pss-5082-dt20201117181322807-thumbnail.jpg?v=1744333381
-    Price: $40.00 USD
+    Price: $50.00 USD
   - [Flame Red PSS-5082 / Accent](https://metalfxoffroad.com/products/option-set-794746-dropdown-7?variant=45983873925172)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0606/9115/2948/files/flame-red-pss-5082-dt20201117181322807-thumbnail.jpg?v=1744333381
@@ -2008,15 +2008,15 @@
   - [Gloss Clear / Transparent](https://metalfxoffroad.com/products/option-set-794746-dropdown-7?variant=46666803413044)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0606/9115/2948/files/gloss-clear-pps-11331-dt20241021163508690674-thumbnail.jpg?v=1744333864
-    Price: $40.00 USD
+    Price: $50.00 USD
   - [Lollypop Purple PPS-1505 / Transparent](https://metalfxoffroad.com/products/option-set-794746-dropdown-7?variant=46666803445812)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0606/9115/2948/files/lollypop-purple-pps-1505-dt20250421173708717228-thumbnail.jpg?v=1747695579
-    Price: $40.00 USD
+    Price: $50.00 USD
   - [Gloss Black / Solid](https://metalfxoffroad.com/products/option-set-794746-dropdown-7?variant=47057450336308)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0606/9115/2948/files/gloss-black-uss-2603-dt20250530164011491152-thumbnail.jpg?v=1756402157
-    Price: $40.00 USD
+    Price: $50.00 USD
   - [Gloss Black / Accent](https://metalfxoffroad.com/products/option-set-794746-dropdown-7?variant=47057450369076)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0606/9115/2948/files/gloss-black-uss-2603-dt20250530164011491152-thumbnail.jpg?v=1756402157
@@ -2024,7 +2024,7 @@
   - [Kiwi Green PSS-5666 / Solid](https://metalfxoffroad.com/products/option-set-794746-dropdown-7?variant=47156922974260)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0606/9115/2948/files/kiwi-green-pss-5666-dt2025061719450699004-thumbnail.jpg?v=1759874457
-    Price: $40.00 USD
+    Price: $50.00 USD
   - [Kiwi Green PSS-5666 / Accent](https://metalfxoffroad.com/products/option-set-794746-dropdown-7?variant=47156923007028)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0606/9115/2948/files/kiwi-green-pss-5666-dt2025061719450699004-thumbnail.jpg?v=1759874457
@@ -2032,13 +2032,13 @@
   - [Octane Blue PSB-10666 / Solid](https://metalfxoffroad.com/products/option-set-794746-dropdown-7?variant=47375744303156)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0606/9115/2948/files/octane-blue-psb-10666-dt20210521225428378-thumbnail.jpg?v=1767133485
-    Price: $40.00 USD
+    Price: $50.00 USD
   - [Octane Blue PSB-10666 / Accent](https://metalfxoffroad.com/products/option-set-794746-dropdown-7?variant=47375744335924)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0606/9115/2948/files/octane-blue-psb-10666-dt20210521225428378-thumbnail.jpg?v=1767133485
     Price: $125.00 USD
 - [Custom Cast | Wheel Finish](https://metalfxoffroad.com/products/custom-cast-wheel-finish)
-  Updated: 2026-07-28T06:51:14Z
+  Updated: 2026-12-17T02:11:26Z
   Vendor: METAL FX OFFROAD
   Product Type: 
   Availability: Available
@@ -2236,7 +2236,7 @@
     Image: https://cdn.shopify.com/s/files/1/0606/9115/2948/files/5CE687C1-2F78-43EE-8178-46E5B09901CD.jpg?v=1774024711
     Price: $175.00 USD
 - [Delta 6R Beadlock - Custom Cast | Metal FX Offroad - UTV Wheels](https://metalfxoffroad.com/products/delta-6r-beadlock-custom-cast-1): Buy Delta 6R Beadlock Custom Cast Wheels at Metal FX Offroad. Free Shipping On a Set of Four.
-  Updated: 2026-12-10T22:25:22Z
+  Updated: 2026-12-17T02:11:27Z
   Vendor: METAL FX OFFROAD
   Product Type: 
   Availability: Available
@@ -2248,7 +2248,7 @@
     Availability: Available
     Price: $539.00 USD
 - [Slayer R Beadlock - Custom Cast | Metal FX Offroad - UTV Wheels](https://metalfxoffroad.com/products/slayer-r-beadlock-custom-cast): Buy Slayer R Beadlock Custom Cast Wheels at Metal FX Offroad. Free Shipping On a Set of Four.
-  Updated: 2026-12-12T23:39:01Z
+  Updated: 2026-12-17T02:11:27Z
   Vendor: METAL FX OFFROAD
   Product Type: 
   Availability: Available
@@ -2260,7 +2260,7 @@
     Availability: Available
     Price: $539.00 USD
 - ["Make It Home Or Make The News" T-Shirt | Metal FX Offroad - Apparel & Accessories](https://metalfxoffroad.com/products/pro-r-make-it-home-or-make-the-news-t-shirt): Buy "Make It Home Or Make The News" T-Shirt at Metal FX Offroad.
-  Updated: 2026-07-17T20:16:08Z
+  Updated: 2026-12-17T02:11:28Z
   Vendor: Garden Grove Warehouse
   Product Type: 
   Availability: Available
@@ -2338,7 +2338,7 @@
     Image: https://cdn.shopify.com/s/files/1/0606/9115/2948/files/5ADF84F6-CCA6-46F4-8E89-903FD227A401.jpg?v=1734727422
     Price: $25.00 USD
 - ["Make It Home Or Make The News" Hoodie | Metal FX Offroad - Apparel & Accessories](https://metalfxoffroad.com/products/pro-r-make-it-home-or-make-the-news-hoodie): Buy "Make It Home Or Make The News" Hoodie at Metal FX Offroad.
-  Updated: 2026-10-20T19:18:55Z
+  Updated: 2026-12-17T02:11:29Z
   Vendor: Garden Grove Warehouse
   Product Type: 
   Availability: Available
@@ -2362,7 +2362,7 @@
     Availability: Not Available
     Price: $40.00 USD
 - [Outlaw 6R Beadlock - Custom Cast | Metal FX Offroad - UTV Wheels](https://metalfxoffroad.com/products/outlaw-6r-beadlock-custom-cast): Buy Outlaw 6R Beadlock Custom Cast Wheels at Metal FX Offroad. Free Shipping On a Set of Four.
-  Updated: 2026-12-10T22:25:21Z
+  Updated: 2026-12-17T02:11:33Z
   Vendor: METAL FX OFFROAD
   Product Type: 
   Availability: Available
@@ -2374,7 +2374,7 @@
     Availability: Available
     Price: $549.00 USD
 - [Delta R Beadlock - Custom Cast | Metal FX Offroad - UTV Wheels](https://metalfxoffroad.com/products/delta-r-beadlock-custom-cast): Buy Delta R Beadlock Custom Cast Wheels at Metal FX Offroad. Free Shipping On a Set of Four.
-  Updated: 2026-12-13T23:23:21Z
+  Updated: 2026-12-17T02:11:33Z
   Vendor: METAL FX OFFROAD
   Product Type: 
   Availability: Available
@@ -2386,7 +2386,7 @@
     Availability: Available
     Price: $539.00 USD
 - [Forged | Beadlock Ring Finish](https://metalfxoffroad.com/products/forged-beadlock-ring-finish)
-  Updated: 2026-07-28T06:51:14Z
+  Updated: 2026-12-17T02:11:33Z
   Vendor: METAL FX OFFROAD
   Product Type: 
   Availability: Available
@@ -2544,7 +2544,7 @@
     Image: https://cdn.shopify.com/s/files/1/0606/9115/2948/files/cosmic-white-pmb-2685-dt20200522151513407-thumbnail.jpg?v=1758925864
     Price: $0.00 USD
 - [Forged | Rim Finish](https://metalfxoffroad.com/products/forged-rim-finish)
-  Updated: 2026-07-28T06:51:14Z
+  Updated: 2026-12-17T02:11:34Z
   Vendor: METAL FX OFFROAD
   Product Type: 
   Availability: Available
@@ -2639,358 +2639,358 @@
 ## Collections
 
 - [Shop All](https://metalfxoffroad.com/collections/frontpage): Shop Best Selection Of Shop All At Metal FX Offroad. Free Shipping On A Set Of Four.
-  Updated: 2026-07-08T20:35:41Z
+  Updated: 2026-12-16T15:48:03Z
   Total Products: 0
 - [4-Lug UTV Premium Cast](https://metalfxoffroad.com/collections/utv-premium-cast): Shop Best Selection Of 4-lug UTV Premium Cast At Metal FX Offroad. Free Shipping On A Set Of Four.
-  Updated: 2026-12-10T12:07:27Z
+  Updated: 2026-12-20T12:07:19Z
   Total Products: 36
 - [Assassin](https://metalfxoffroad.com/collections/assassin-wheels): Shop Best Selection Of Assassin At Metal FX Offroad. Free Shipping On A Set Of Four.
-  Updated: 2026-07-08T20:35:41Z
+  Updated: 2026-12-16T15:48:03Z
   Total Products: 4
 - [Delta Beadlock](https://metalfxoffroad.com/collections/delta-beadlock): Shop Best Selection Of Delta Beadlock At Metal FX Offroad. Free Shipping On A Set Of Four.
-  Updated: 2026-12-02T12:10:16Z
+  Updated: 2026-12-16T15:48:03Z
   Total Products: 3
 - [Delta Non Beadlock](https://metalfxoffroad.com/collections/delta-non-beadlock): Shop Best Selection Of Delta Non Beadlock At Metal FX Offroad. Free Shipping On A Set Of Four.
-  Updated: 2026-07-08T20:35:41Z
+  Updated: 2026-12-16T15:48:03Z
   Total Products: 3
 - [Hitman](https://metalfxoffroad.com/collections/hitman-cast-wheels): Shop Best Selection Of Hitman At Metal FX Offroad. Free Shipping On A Set Of Four.
-  Updated: 2026-07-08T20:35:41Z
+  Updated: 2026-12-16T15:48:03Z
   Total Products: 0
 - [UTV Tires](https://metalfxoffroad.com/collections/tires): Buy Metal FX Offroad’s UTV Tires for premium quality, durability, and service. For those who demand high-performance and great service.
-  Updated: 2026-12-11T12:11:28Z
+  Updated: 2026-12-16T15:48:03Z
   Total Products: 34
 - [Accessories](https://metalfxoffroad.com/collections/accessories): Shop Plastic or Aluminum Center Caps, Beadlock Rings, Beadlock Ring Hardware Kits, Black Spline Drive Lug Nuts, and more!
-  Updated: 2026-12-12T12:14:50Z
+  Updated: 2026-12-19T12:08:52Z
   Total Products: 18
 - [Apparel](https://metalfxoffroad.com/collections/apparel): Shop Best Selection Of Apparel At Metal FX Offroad. Free Shipping On A Set Of Four.
-  Updated: 2026-07-08T20:55:52Z
+  Updated: 2026-12-16T15:48:04Z
   Total Products: 5
 - [Garage](https://metalfxoffroad.com/collections/garage): Shop Best Selection Of Garage At Metal FX Offroad. Free Shipping On A Set Of Four.
-  Updated: 2026-07-08T20:35:41Z
+  Updated: 2026-12-16T15:48:04Z
   Total Products: 0
 - [FORGED / 2-PIECE BEADLOCK WHEELS](https://metalfxoffroad.com/collections/forged-2-piece-beadlock-wheels): Shop Best Selection Of Forged / 2-piece Beadlock Wheels At Metal FX Offroad. Free Shipping On A Set Of Four.
-  Updated: 2026-07-08T20:35:41Z
+  Updated: 2026-12-16T15:48:04Z
   Total Products: 0
 - [UTV FORGED / 3-PIECE BEADLOCK](https://metalfxoffroad.com/collections/forged-3-piece-beadlock): Shop Best Selection Of UTV Forged / 3-piece Beadlock At Metal FX Offroad. Free Shipping On A Set Of Four.
-  Updated: 2026-11-03T12:07:49Z
+  Updated: 2026-12-16T15:48:04Z
   Total Products: 23
 - [Truck Premium Cast](https://metalfxoffroad.com/collections/truck-premium-cast): Shop Best Selection Of Truck Premium Cast At Metal FX Offroad. Free Shipping On A Set Of Four.
-  Updated: 2026-12-08T19:04:18Z
+  Updated: 2026-12-16T15:48:04Z
   Total Products: 14
 - [5-Lug UTV All](https://metalfxoffroad.com/collections/r-series): Shop Best Selection Of 5-lug UTV All At Metal FX Offroad. Free Shipping On A Set Of Four.
-  Updated: 2026-12-10T12:07:27Z
+  Updated: 2026-12-19T12:08:52Z
   Total Products: 77
 - [FORGED / 3-PIECE NON-BEADLOCK](https://metalfxoffroad.com/collections/forged-3-piece-non-beadlock): Shop Best Selection Of Forged / 3-piece Non-beadlock At Metal FX Offroad. Free Shipping On A Set Of Four.
-  Updated: 2026-07-08T20:35:42Z
+  Updated: 2026-12-16T15:48:04Z
   Total Products: 2
 - [Normal](https://metalfxoffroad.com/collections/normal): Shop Best Selection Of Normal At Metal FX Offroad. Free Shipping On A Set Of Four.
-  Updated: 2026-12-13T12:07:59Z
+  Updated: 2026-12-20T12:07:19Z
   Total Products: 292
 - [FORGED MONOBLOCK / BEADLOCK WHEELS](https://metalfxoffroad.com/collections/forged-1-piece-beadlock-wheels): Shop Best Selection Of Forged Monoblock / Beadlock Wheels At Metal FX Offroad. Free Shipping On A Set Of Four.
-  Updated: 2026-07-09T16:21:09Z
+  Updated: 2026-12-16T15:48:04Z
   Total Products: 6
 - [Truck Forged](https://metalfxoffroad.com/collections/truck-forged): Shop Best Selection Of Truck Forged At Metal FX Offroad. Free Shipping On A Set Of Four.
-  Updated: 2026-07-08T20:35:42Z
+  Updated: 2026-12-16T15:48:04Z
   Total Products: 6
 - [17" UTV](https://metalfxoffroad.com/collections/17-utv): Shop Best Selection Of 17" UTV At Metal FX Offroad. Free Shipping On A Set Of Four.
-  Updated: 2026-07-08T20:55:37Z
+  Updated: 2026-12-16T15:48:05Z
   Total Products: 7
 - [UTV Wheels](https://metalfxoffroad.com/collections/wheels): Metal FX Offroad UTV wheels provide the ultimate combination of  engineering, performance, and head-turning looks. Explore our extensive range of custom forged and cast UTV wheels.
-  Updated: 2026-12-10T12:07:27Z
+  Updated: 2026-12-20T12:07:19Z
   Total Products: 122
 - [Best  Products](https://metalfxoffroad.com/collections/best--products): Shop Best  Products At Metal FX Offroad. Free Shipping On A Set Of Four.
-  Updated: 2026-12-13T12:07:59Z
+  Updated: 2026-12-20T12:07:19Z
   Total Products: 410
 - [Newest Products](https://metalfxoffroad.com/collections/newest-products): Shop Best Selection Of Newest Products At Metal FX Offroad. Free Shipping On A Set Of Four.
-  Updated: 2026-12-13T12:07:59Z
+  Updated: 2026-12-20T12:07:19Z
   Total Products: 410
 - [5-Lug UTV Wheels](https://metalfxoffroad.com/collections/5-lug-utv-wheels): Shop Best Selection Of 5-lug UTV Wheels At Metal FX Offroad. Free Shipping On A Set Of Four.
-  Updated: 2026-12-10T12:07:27Z
+  Updated: 2026-12-18T12:07:43Z
   Total Products: 57
 - [4-Lug UTV Wheels](https://metalfxoffroad.com/collections/4-lug-utv-wheels): Shop Best Selection Of 4-lug UTV Wheels At Metal FX Offroad. Free Shipping On A Set Of Four.
-  Updated: 2026-12-10T12:07:27Z
+  Updated: 2026-12-20T12:07:19Z
   Total Products: 47
 - [5-Lug UTV Forged Beadlock](https://metalfxoffroad.com/collections/5-lug-utv-forged-beadlock): Shop Best Selection Of 5-lug UTV Forged Beadlock At Metal FX Offroad. Free Shipping On A Set Of Four.
-  Updated: 2026-11-03T12:07:49Z
+  Updated: 2026-12-16T15:48:05Z
   Total Products: 20
 - [5-Lug UTV Cast Beadlock](https://metalfxoffroad.com/collections/5-lug-utv-cast-beadlock): Shop Best Selection Of 5-lug UTV Cast Beadlock At Metal FX Offroad. Free Shipping On A Set Of Four.
-  Updated: 2026-12-13T12:07:59Z
+  Updated: 2026-12-18T12:07:43Z
   Total Products: 35
 - [4-Lug UTV Forged Beadlock](https://metalfxoffroad.com/collections/4-lug-utv-forged-beadlock): Shop Best Selection Of 4-lug UTV Forged Beadlock At Metal FX Offroad. Free Shipping On A Set Of Four.
-  Updated: 2026-07-09T16:21:05Z
+  Updated: 2026-12-16T15:48:05Z
   Total Products: 11
 - [4-Lug UTV Cast Beadlock](https://metalfxoffroad.com/collections/4-lug-utv-cast-beadlock): Shop Best Selection Of 4-lug UTV Cast Beadlock At Metal FX Offroad. Free Shipping On A Set Of Four.
-  Updated: 2026-12-10T12:07:27Z
+  Updated: 2026-12-20T12:07:19Z
   Total Products: 31
 - [4-Lug UTV Cast Non-Beadlock](https://metalfxoffroad.com/collections/4-lug-utv-cast-non-beadlock): Shop Best Selection Of 4-lug UTV Cast Non-beadlock At Metal FX Offroad. Free Shipping On A Set Of Four.
-  Updated: 2026-07-08T20:35:43Z
+  Updated: 2026-12-16T15:48:06Z
   Total Products: 3
 - [Truck Forged Beadlock](https://metalfxoffroad.com/collections/truck-forged-beadlock): Shop Best Selection Of Truck Forged Beadlock At Metal FX Offroad. Free Shipping On A Set Of Four.
-  Updated: 2026-07-08T20:35:43Z
+  Updated: 2026-12-16T15:48:06Z
   Total Products: 6
 - [Truck Cast](https://metalfxoffroad.com/collections/truck-cast): Shop Best Selection Of Truck Cast At Metal FX Offroad. Free Shipping On A Set Of Four.
-  Updated: 2026-12-08T19:04:18Z
+  Updated: 2026-12-16T15:48:06Z
   Total Products: 14
 - [4-Lug UTV Forged Non-Beadlock](https://metalfxoffroad.com/collections/4-lug-utv-forged-non-beadlock): Shop Best Selection Of 4-lug UTV Forged Non-beadlock At Metal FX Offroad. Free Shipping On A Set Of Four.
-  Updated: 2026-07-08T20:35:43Z
+  Updated: 2026-12-16T15:48:06Z
   Total Products: 5
 - [Truck Wheels](https://metalfxoffroad.com/collections/truck-wheels): Metal FX Offroad custom truck wheels offer a unique fusion of style and functionality that fuels better driving experiences. Explore our incredible range of cast or forged truck wheels.
-  Updated: 2026-07-08T20:35:43Z
+  Updated: 2026-12-16T15:48:06Z
   Total Products: 0
 - [6-Lug UTV Forged Beadlock](https://metalfxoffroad.com/collections/6-lug-utv-forged-beadlock): Shop Best Selection Of 6-lug UTV Forged Beadlock At Metal FX Offroad. Free Shipping On A Set Of Four.
-  Updated: 2026-07-09T16:21:10Z
+  Updated: 2026-12-16T15:48:06Z
   Total Products: 17
 - [6-Lug UTV Forged Non-Beadlock](https://metalfxoffroad.com/collections/6-lug-utv-forged-non-beadlock): Shop Best Selection Of 6-lug UTV Forged Non-beadlock At Metal FX Offroad. Free Shipping On A Set Of Four.
-  Updated: 2026-07-08T20:35:43Z
+  Updated: 2026-12-16T15:48:06Z
   Total Products: 2
 - [24" 5-Lug UTV Non-Beadlock Forged](https://metalfxoffroad.com/collections/24-5-lug-utv-non-beadlock-forged): Shop Best Selection Of 24" 5-lug UTV Non-beadlock Forged At Metal FX Offroad. Free Shipping On A Set Of Four.
-  Updated: 2026-07-08T20:35:43Z
+  Updated: 2026-12-16T15:48:06Z
   Total Products: 6
 - [24" 4-Lug UTV Non-Beadlock Forged](https://metalfxoffroad.com/collections/24-4-lug-utv-non-beadlock-forged): Shop Best Selection Of 24" 4-lug UTV Non-beadlock Forged At Metal FX Offroad. Free Shipping On A Set Of Four.
-  Updated: 2026-07-08T20:35:44Z
+  Updated: 2026-12-16T15:48:07Z
   Total Products: 2
 - [5-Lug UTV Forged Non-Beadlock](https://metalfxoffroad.com/collections/5-lug-utv-forged-non-beadlock): Shop Best Selection Of 5-lug UTV Forged Non-beadlock At Metal FX Offroad. Free Shipping On A Set Of Four.
-  Updated: 2026-07-08T20:35:44Z
+  Updated: 2026-12-16T15:48:07Z
   Total Products: 7
 - [Stock Sets](https://metalfxoffroad.com/collections/stock-sets): Shop Best Selection Of Stock Sets At Metal FX Offroad. Free Shipping On A Set Of Four.
-  Updated: 2026-10-09T11:07:12Z
+  Updated: 2026-12-16T15:48:07Z
   Total Products: 8
 - [5-Lug Wheel & Tire Kits](https://metalfxoffroad.com/collections/5-lug-wheel-tire-kits): Shop Best Selection Of 5-Lug Wheel & Tire Kits At Metal FX Offroad. Free Shipping On A Set Of Four.
-  Updated: 2026-12-03T12:07:26Z
+  Updated: 2026-12-16T15:48:07Z
   Total Products: 28
 - [4-Lug Wheel & Tire Kits](https://metalfxoffroad.com/collections/4-lug-wheel-tire-kits): Shop Best Selection Of 4-Lug Wheel & Tire Kits At Metal FX Offroad. Free Shipping On A Set Of Four.
-  Updated: 2026-12-04T00:06:27Z
+  Updated: 2026-12-16T15:48:07Z
   Total Products: 23
 - [Outlaw ](https://metalfxoffroad.com/collections/outlaw): Shop Best Selection Of Outlaw Wheels At Metal FX Offroad. Free Shipping On A Set Of Four.
-  Updated: 2026-12-10T22:25:22Z
+  Updated: 2026-12-16T15:48:07Z
   Total Products: 7
 - [UTV Cast 5-Lug Wheel Kits](https://metalfxoffroad.com/collections/utv-cast-5-lug-wheel-kits): Shop Best Selection Of UTV Cast 5-Lug Wheel Kits At Metal FX Offroad. Free Shipping On A Set Of Four.
-  Updated: 2026-12-02T08:00:24Z
+  Updated: 2026-12-16T15:48:07Z
   Total Products: 9
 - [UTV Cast 4-Lug Wheel Kits - All](https://metalfxoffroad.com/collections/utv-cast-4-lug-wheel-kits): Shop Best Selection Of UTV Cast 4-Lug Wheel Kits At Metal FX Offroad. Free Shipping On A Set Of Four.
-  Updated: 2026-12-02T08:00:22Z
+  Updated: 2026-12-16T15:48:07Z
   Total Products: 9
 - [Cast Truck Wheel Kits](https://metalfxoffroad.com/collections/cast-truck-wheel-kits): Shop Best Selection Of Cast Truck Wheel Kits At Metal FX Offroad. Free Shipping On A Set Of Four.
-  Updated: 2026-12-02T08:00:23Z
+  Updated: 2026-12-16T15:48:07Z
   Total Products: 4
 - [UTV Sand Tires](https://metalfxoffroad.com/collections/sand-tires): Metal FX Offroad selection of Sand UTV tires offer an incredible driving experience and equip your UTV for every terrain challenge. Explore our expert-selected selection.
-  Updated: 2026-12-11T12:11:28Z
+  Updated: 2026-12-16T15:48:08Z
   Total Products: 9
 - [5-Lug UTV Wheel & Tire Kits - Sand](https://metalfxoffroad.com/collections/5-lug-utv-wheel-tire-kits-sand): Shop Best Selection Of 5-Lug UTV Wheel & Tire Kits - Sand At Metal FX Offroad. Free Shipping On A Set Of Four.
-  Updated: 2026-12-03T12:07:26Z
+  Updated: 2026-12-16T15:48:08Z
   Total Products: 28
 - [5-Lug UTV Wheel & Tire Kits - Dirt](https://metalfxoffroad.com/collections/5-lug-utv-wheel-tire-kits-dirt): Shop Best Selection Of 5-Lug UTV Wheel & Tire Kits - Dirt At Metal FX Offroad. Free Shipping On A Set Of Four.
-  Updated: 2026-07-08T20:35:44Z
+  Updated: 2026-12-16T15:48:08Z
   Total Products: 0
 - [4-Lug UTV Wheel & Tire Kits - Sand](https://metalfxoffroad.com/collections/4-lug-utv-wheel-tire-kits-sand): Shop Best Selection Of 4-Lug UTV Wheel & Tire Kits - Sand At Metal FX Offroad. Free Shipping On A Set Of Four.
-  Updated: 2026-12-04T00:06:27Z
+  Updated: 2026-12-16T15:48:08Z
   Total Products: 23
 - [4-Lug UTV Wheel & Tire Kits - Dirt](https://metalfxoffroad.com/collections/4-lug-utv-wheel-tire-kits-dirt): Shop Best Selection Of 4-Lug UTV Wheel & Tire Kits - Dirt At Metal FX Offroad. Free Shipping On A Set Of Four.
-  Updated: 2026-07-08T20:35:45Z
+  Updated: 2026-12-16T15:48:08Z
   Total Products: 0
 - [UTV Dirt Tire Kits](https://metalfxoffroad.com/collections/tires-dirt): Metal FX Offroad selection of Dirt and Mud UTV tires enhance the efficiency and look and feel of off-road UTVs by improving traction, promising durability, and top performance.
-  Updated: 2026-08-04T22:31:12Z
+  Updated: 2026-12-16T15:48:08Z
   Total Products: 8
 - [6-Lug UTV Cast Beadlock](https://metalfxoffroad.com/collections/6-lug-utv-cast-beadlock): Shop Best Selection Of 6-Lug UTV Cast Beadlock At Metal FX Offroad. Free Shipping On A Set Of Four.
-  Updated: 2026-12-04T12:11:01Z
+  Updated: 2026-12-19T12:08:52Z
   Total Products: 31
 - [UTV Cast 6-Lug Wheel Kits](https://metalfxoffroad.com/collections/utv-cast-6-lug-wheel-kits): Shop Best Selection Of UTV Cast 6-Lug Wheel Kits At Metal FX Offroad. Free Shipping On A Set Of Four.
-  Updated: 2026-10-17T11:09:34Z
+  Updated: 2026-12-16T15:48:08Z
   Total Products: 6
 - [UTV Cast 4-Lug Wheel Kits - NBL](https://metalfxoffroad.com/collections/utv-cast-4-lug-wheel-kits-nbl): Shop Best Selection Of UTV Cast 4-Lug Wheel Kits - NBL At Metal FX Offroad. Free Shipping On A Set Of Four.
-  Updated: 2026-07-08T20:35:45Z
+  Updated: 2026-12-16T15:48:08Z
   Total Products: 3
 - [UTV Cast 4-Lug Wheel Kits - Beadlock](https://metalfxoffroad.com/collections/utv-cast-4-lug-wheel-kits-beadlock): Shop Best Selection Of UTV Cast 4-Lug Wheel Kits - Beadlock At Metal FX Offroad. Free Shipping On A Set Of Four.
-  Updated: 2026-12-02T08:00:22Z
+  Updated: 2026-12-16T15:48:08Z
   Total Products: 6
 - [Cast UTV Wheels](https://metalfxoffroad.com/collections/cast-utv-wheels): Metal FX Offroad UTV wheels bring the looks and style you crave to make your outdoor sports fire. Push the limits of your UTV (Utility Task Vehicle) with the leader Metal FX Offroad. Our cast UTV wheels offer great looks, strong performance, and are budget friendly. Check out some info on why you should purchase our UTV Wheels: Strong and Durable Our UTV wheels are designed with a special locking mechanism that offers extra support to wheels, preventing them from getting off the rim during harsh driving conditions. Navigate vehicle bumpy roads, sail through snow, muddy, surface water and even sandy paths. Our bead locks promise a revolutionized off-roading experience and will last for a lifetime. Improved Traction Metal FX Offroad’s UTV wheels feature our signature locking mechanism that provides improved traction during off-roading, minimizing slippage. Riders also enjoy better steering control and enhanced safety. Better Stability Our cast UTV wheels support an authoritative drive, even with low tire pressure. Typically when off-roading, tire pressure drops significantly. Yet operating a UTV with bead locks prevents the rim from dislodging, and protects you and your passengers from any potential injury. Instant Upgrade with Cast UTV WheelsOur cast UTV wheels instantly add an aggressive, distinctive look to your vehicle - and they ship fast, typically reaching your front door in under a week. Choose your favorite design from our in-stock selection - or reach out to our awesome team of UTV enthusiasts for a custom set made to your specifications. Performance The way your UTV operates is the ultimate priority. It must navigate the terrains you’re riding according to your specific needs. Metal FX Offroad’s cast UTV wheels have been designed to perform well on whatever your terrain of choice may be - whether it’s smooth roads, or rocky, muddy paths in uncharted wilderness. Ride & HandlingOur UTV wheels ensure a great ride and handling.. If you’re more on-road than off-road, let our team know so we can make recommendations that will best suit your desired usage. Safety UTVs require careful handling for a safe ride. With our history making wheels dating back over 20 years, we’re always leveraging our history and engineering for greatness.
-  Updated: 2026-07-08T20:35:45Z
+  Updated: 2026-12-16T15:48:09Z
   Total Products: 0
 - [Forged UTV Wheels](https://metalfxoffroad.com/collections/forged-utv-wheels): Metal FX Offroad forged wheels for trucks are popular due to their rugged good looks, strength, durability, and corrosion resistance. Custom forged wheels offer the ultimate style and customizability, with high-performance built to last. Metal FX Offroad Forged Wheels Features High Strength and Durability Metal FX Offroad forged wheels for trucks are meticulously built from premium aluminum, making them strong and durable. Their quality and precision ensures an authoritative command of difficult terrain. Our forged wheels withstand greater weight loads on rough surfaces without cracking. Enhanced Vehicle PerformanceOur forged wheels are designed to condense the truck’s unsprung weight, which makes the vehicle more flexible and responsive. With custom made, forged wheels, enjoy better handling and responsiveness, regardless of wherever you are driving. Aesthetic Appeal and Customization Our custom forged wheels for trucks feature jaw-dropping designs you won’t find anywhere else. We offer full customization with different sizes, colors, styles, and specifications to seamlessly blend with any additional customizations to your ride. Better Thermal Conductivity Our hand-built forged wheels for trucks provide improved heat dissipation that reduces the risk of tire blowouts and brake problems. Ride any terrain with enhanced vehicle performance and improved safety. Enhanced Fuel Efficiency Forged truck wheels offer the ultimate - they’re fully customizable, lighter, and better performing. As our wheels reduce the overall truck weight, you’ll find a smoother driving experience and enhanced fuel efficiency. Cost-Effective We’re continuing to innovate. Metal FX Offroad forged wheels for trucks may be more expensive than cast wheels, but you’re getting exactly what you’re paying for; performance, design, precision crafting, and attention to detail. Purchasing higher quality wheels means a longer lifetime as well as fuel savings. Increased Resale Value Metal FX Offroad forged wheels aggressive stance and head turning looks will enhance the resale value of your vehicle. Our eye-catching styles set your truck apart from the pack and improve the vehicle's value. Forged Wheels for Trucks Benefits Fully CustomizableHigher Load Capacity Damage resistant Improved performance Stronger and Lightweight Highly durable Enhanced fuel efficiency How to Choose the Best Forged Wheels for Trucks?When choosing the best-forged wheels for a truck, here is what you should consider: Rim Weight Our precision forging process and the use of the highest quality materials make our forged wheels very lightweight, and perfect for a smooth, yet authoritative ride. Edging High quality forged wheels are well finished and have smoother edges, which ensures a seamless installation. Our skilled engineers build these wheels with the utmost attention to detail and incredible precision. Reliable Manufacturer Best forged racing wheels have the manufacturer’s name prominently stamped, which is a testament to their quality and warranty. Characteristics Forged Monoblock wheels for trucks are highly strong and lightweight which ensures the best vehicle performance. When choosing the best-forged wheels for your vehicle, it is important to consider the material, weight, and design. Metal FX Offroad Forged Wheels for Trucks Are the Best Explore Metal FX Offroad’s extensive forged wheel variety with uncompromised quality, jaw-dropping designs, customization, and the latest innovation. Our experts can help you choose the best-forged wheel for your truck, especially if you have aftermarket customizations that need to be accounted for. Don’t hesitate to contact us!
-  Updated: 2026-07-08T20:35:45Z
+  Updated: 2026-12-16T15:48:09Z
   Total Products: 1
 - [Forged Truck Wheels](https://metalfxoffroad.com/collections/forged-truck-wheels): Metal FX Offroad custom forged wheels for trucks feature high strength, reparability, cost-effectiveness, and corrosion resistance.
-  Updated: 2026-07-08T20:35:45Z
+  Updated: 2026-12-16T15:48:09Z
   Total Products: 0
 - [Cast Truck Wheels](https://metalfxoffroad.com/collections/cast-truck-wheels): Metal FX Offroad custom cast truck wheels offer a unique fusion of style and functionality that fuels better driving experiences. Explore our incredible range of cast truck wheels.
-  Updated: 2026-07-08T20:35:45Z
+  Updated: 2026-12-16T15:48:09Z
   Total Products: 0
 - [UTV Dirt Tires](https://metalfxoffroad.com/collections/utv-dirt-tires): Shop Best Selection of UTV Dirt Tires At Metal FX Offroad. Free Shipping On A Set Of Four.
-  Updated: 2026-08-04T22:31:07Z
+  Updated: 2026-12-16T15:48:09Z
   Total Products: 12
 - [On  Cast UTV](https://metalfxoffroad.com/collections/on--cast-utv): Shop On  Cast UTV Wheels at Metal FX Offroad. Best Service. Free shipping on a set of 4.
-  Updated: 2026-12-04T12:11:01Z
+  Updated: 2026-12-16T15:48:09Z
   Total Products: 14
 - [Center Caps](https://metalfxoffroad.com/collections/center-caps): Shop Replacement Center Caps & Hardware Kits At Metal FX Offroad.
-  Updated: 2026-12-11T12:11:28Z
+  Updated: 2026-12-16T15:48:09Z
   Total Products: 8
 - [OBOR Tires](https://metalfxoffroad.com/collections/obor-tires): Shop Best Selection of OBOR Tires At Metal FX Offroad. Free Shipping On A Set Of Four.
-  Updated: 2026-08-04T22:31:07Z
+  Updated: 2026-12-16T15:48:09Z
   Total Products: 6
 - [GBC UTV Tires](https://metalfxoffroad.com/collections/gbc-utv-tires): Shop Best Selection of GBC UTV Tires At Metal FX Offroad. Free Shipping On A Set Of Four.
-  Updated: 2026-07-08T20:35:46Z
+  Updated: 2026-12-16T15:48:09Z
   Total Products: 7
 - [Delta Non-Beadlock ](https://metalfxoffroad.com/collections/delta-non-beadlock-): Shop Best Selection of Delta Non-Beadlock Cast UTV Wheels At Metal FX Offroad. Free Shipping On A Set Of Four.
-  Updated: 2026-07-08T20:35:46Z
+  Updated: 2026-12-16T15:48:10Z
   Total Products: 6
 - [SCS Series Forged Beadlock](https://metalfxoffroad.com/collections/scs-series-forged-beadlock): Shop Best Selection of SCS Series Forged Beadlock At Metal FX Offroad. Free Shipping On A Set Of Four.
-  Updated: 2026-07-08T20:55:50Z
+  Updated: 2026-12-16T15:48:10Z
   Total Products: 2
 - [4-Lug Outlaw](https://metalfxoffroad.com/collections/4-lug-outlaw)
-  Updated: 2026-07-08T20:55:36Z
+  Updated: 2026-12-16T15:48:10Z
   Total Products: 2
 - [BFCM2025](https://metalfxoffroad.com/collections/bfcm-10-off)
-  Updated: 2026-12-13T12:07:59Z
+  Updated: 2026-12-20T12:07:19Z
   Total Products: 91
 - [Military ](https://metalfxoffroad.com/collections/military-)
-  Updated: 2026-12-13T12:07:59Z
+  Updated: 2026-12-20T12:07:19Z
   Total Products: 148
 - [Forged 3-Piece | All](https://metalfxoffroad.com/collections/forged-3-piece-all)
-  Updated: 2026-11-03T12:07:49Z
+  Updated: 2026-12-16T15:48:12Z
   Total Products: 34
 - [Forged Monoblock | Beadlock](https://metalfxoffroad.com/collections/forged-monoblock-beadlock)
-  Updated: 2026-07-09T16:21:10Z
+  Updated: 2026-12-16T15:48:12Z
   Total Products: 11
 - [Forged Monoblock | Non-Beadlock](https://metalfxoffroad.com/collections/forged-monoblock-non-beadlock)
-  Updated: 2026-07-08T20:35:46Z
+  Updated: 2026-12-16T15:48:12Z
   Total Products: 12
 - [5-Lug Outlaw](https://metalfxoffroad.com/collections/5-lug-outlaw)
-  Updated: 2026-08-17T19:02:01Z
+  Updated: 2026-12-16T15:48:12Z
   Total Products: 10
 - [4-Lug Hitman](https://metalfxoffroad.com/collections/4-lug-hitman)
-  Updated: 2026-12-09T12:09:15Z
+  Updated: 2026-12-16T15:48:12Z
   Total Products: 9
 - [5-Lug Hitman](https://metalfxoffroad.com/collections/5-lug-hitman)
-  Updated: 2026-08-17T19:01:56Z
+  Updated: 2026-12-16T15:48:12Z
   Total Products: 4
 - [Custom Cast - 5-Lug](https://metalfxoffroad.com/collections/custom-cast-5-lug)
-  Updated: 2026-12-10T22:25:22Z
+  Updated: 2026-12-16T15:48:12Z
   Total Products: 4
 - [Custom Cast - 6-Lug](https://metalfxoffroad.com/collections/custom-cast-6-lug)
-  Updated: 2026-12-10T22:25:23Z
+  Updated: 2026-12-16T15:48:12Z
   Total Products: 3
 - [Custom Cast - 4-Lug](https://metalfxoffroad.com/collections/custom-cast-4-lug)
-  Updated: 2026-12-10T22:25:22Z
+  Updated: 2026-12-16T15:48:12Z
   Total Products: 2
 - [Truck Cast Custom](https://metalfxoffroad.com/collections/truck-cast-custom)
-  Updated: 2026-07-08T20:35:47Z
+  Updated: 2026-12-16T15:48:12Z
   Total Products: 1
 - [Segway Super Villain - Cast](https://metalfxoffroad.com/collections/segway-super-villain-cast)
-  Updated: 2026-12-13T12:07:59Z
+  Updated: 2026-12-18T12:07:43Z
   Total Products: 24
 - [15" 4-Lug Forged 3-Piece Beadlock](https://metalfxoffroad.com/collections/15-forged-3-piece-beadlock-4-lug)
-  Updated: 2026-07-08T20:55:37Z
+  Updated: 2026-12-16T15:48:12Z
   Total Products: 3
 - [15" 4-Lug Forged Monoblock Beadlock](https://metalfxoffroad.com/collections/15-forged-monoblock-beadlock-4-lug)
-  Updated: 2026-07-09T16:21:05Z
+  Updated: 2026-12-16T15:48:13Z
   Total Products: 3
 - [15" 4-Lug Forged Monoblock Non-Beadlock](https://metalfxoffroad.com/collections/15-forged-monoblock-non-beadlock-4-lug)
-  Updated: 2026-07-08T20:35:47Z
+  Updated: 2026-12-16T15:48:13Z
   Total Products: 1
 - [15" 5-Lug Forged 3-Piece Beadlock](https://metalfxoffroad.com/collections/15-forged-3-piece-beadlock-5-lug)
-  Updated: 2026-11-03T12:07:49Z
+  Updated: 2026-12-16T15:48:13Z
   Total Products: 4
 - [15" 5-Lug Forged Monoblock Beadlock](https://metalfxoffroad.com/collections/15-5-lug-forged-monoblock-beadlock)
-  Updated: 2026-07-09T16:21:09Z
+  Updated: 2026-12-16T15:48:13Z
   Total Products: 5
 - [15" 5-Lug Forged Monoblock Non-Beadlock](https://metalfxoffroad.com/collections/15-5-lug-forged-monoblock-non-beadlock)
-  Updated: 2026-07-08T20:35:47Z
+  Updated: 2026-12-16T15:48:13Z
   Total Products: 1
 - [17" 5-Lug Forged 3-Piece Beadlock](https://metalfxoffroad.com/collections/17-5-lug-forged-3-piece-beadlock)
-  Updated: 2026-07-08T20:55:37Z
+  Updated: 2026-12-16T15:48:13Z
   Total Products: 3
 - [15" 6-Lug Forged 3-Piece Beadlock](https://metalfxoffroad.com/collections/15-6-lug-forged-3-piece-beadlock)
-  Updated: 2026-07-08T20:55:56Z
+  Updated: 2026-12-16T15:48:13Z
   Total Products: 11
 - [17" 6-Lug Forged 3-Piece Beadlock](https://metalfxoffroad.com/collections/17-6-lug-forged-3-piece-beadlock)
-  Updated: 2026-07-08T20:55:50Z
+  Updated: 2026-12-16T15:48:13Z
   Total Products: 3
 - [15" 6-Lug Forged Monoblock Beadlock](https://metalfxoffroad.com/collections/15-6-lug-forged-monoblock-beadlock)
-  Updated: 2026-07-09T16:21:10Z
+  Updated: 2026-12-16T15:48:13Z
   Total Products: 3
 - [15" 6-Lug Forged Monoblock Non-Beadlock](https://metalfxoffroad.com/collections/15-6-lug-forged-monoblock-non-beadlock)
-  Updated: 2026-07-08T20:35:48Z
+  Updated: 2026-12-16T15:48:13Z
   Total Products: 2
 - [4-Lug Forged Beadlock Archive](https://metalfxoffroad.com/collections/4-lug-forged-archive)
-  Updated: 2026-07-08T20:35:48Z
+  Updated: 2026-12-16T15:48:13Z
   Total Products: 5
 - [4-Lug Forged Non-Beadlock Archive](https://metalfxoffroad.com/collections/4-lug-forged-non-beadlock-archive)
-  Updated: 2026-07-08T20:35:48Z
+  Updated: 2026-12-16T15:48:13Z
   Total Products: 3
 - [5-Lug Forged Beadlock Archive](https://metalfxoffroad.com/collections/5-lug-forged-beadlock-archive)
-  Updated: 2026-08-17T19:01:57Z
+  Updated: 2026-12-16T15:48:14Z
   Total Products: 10
 - [5-Lug Forged Non-Beadlock Archive](https://metalfxoffroad.com/collections/5-lug-forged-non-beadlock-archive)
-  Updated: 2026-07-08T20:35:48Z
+  Updated: 2026-12-16T15:48:14Z
   Total Products: 4
 - [6-Lug Forged Beadlock Archive](https://metalfxoffroad.com/collections/6-lug-forged-beadlock-archive)
-  Updated: 2026-07-08T20:35:48Z
+  Updated: 2026-12-16T15:48:14Z
   Total Products: 4
 - [6-Lug Forged Non-Beadlock Archive](https://metalfxoffroad.com/collections/6-lug-forged-non-beadlock-archive)
-  Updated: 2026-07-08T20:35:48Z
+  Updated: 2026-12-16T15:48:14Z
   Total Products: 2
 - [Hardware Kits](https://metalfxoffroad.com/collections/hardware-kits)
-  Updated: 2026-12-11T12:11:28Z
+  Updated: 2026-12-19T12:08:52Z
   Total Products: 3
 - [Beadlock Rings](https://metalfxoffroad.com/collections/beadlock-rings)
-  Updated: 2026-12-06T12:09:23Z
+  Updated: 2026-12-19T12:08:52Z
   Total Products: 2
 - [Segway Super Villain - Cast Wheel Kits](https://metalfxoffroad.com/collections/segway-super-villain-cast-wheel-kits)
-  Updated: 2026-12-02T08:00:24Z
+  Updated: 2026-12-16T15:48:14Z
   Total Products: 3
 - [New Releases](https://metalfxoffroad.com/collections/new-releases)
-  Updated: 2026-12-04T12:11:01Z
+  Updated: 2026-12-16T15:48:14Z
   Total Products: 14
 - [Kawasaki Teryx H2 - Cast](https://metalfxoffroad.com/collections/kawasaki-teryx-h2-cast)
-  Updated: 2026-12-10T22:25:22Z
+  Updated: 2026-12-18T12:07:43Z
   Total Products: 24
 - [Kawasaki Teryx H2 - Forged](https://metalfxoffroad.com/collections/kawasaki-teryx-h2-forged)
-  Updated: 2026-11-03T12:07:49Z
+  Updated: 2026-12-16T15:48:14Z
   Total Products: 2
 - [17 5-Lug Outlaw](https://metalfxoffroad.com/collections/17-5-lug-outlaw)
-  Updated: 2026-08-17T19:02:01Z
+  Updated: 2026-12-16T15:48:14Z
   Total Products: 3
 - [Retail Cast UTV](https://metalfxoffroad.com/collections/retail-cast-utv)
-  Updated: 2026-12-13T12:07:59Z
+  Updated: 2026-12-20T12:07:19Z
   Total Products: 77
 - [Hitman ](https://metalfxoffroad.com/collections/hitman-)
-  Updated: 2026-12-10T22:25:22Z
+  Updated: 2026-12-16T15:48:15Z
   Total Products: 14
 - [Non- Items](https://metalfxoffroad.com/collections/non--wheels)
-  Updated: 2026-12-13T12:07:59Z
+  Updated: 2026-12-20T12:07:19Z
   Total Products: 292
 - [Delta Beadlock ](https://metalfxoffroad.com/collections/delta-beadlock-)
-  Updated: 2026-12-04T12:11:01Z
+  Updated: 2026-12-16T15:48:15Z
   Total Products: 4
 - [Forged Truck FXLock](https://metalfxoffroad.com/collections/forged-truck-fxlock)
-  Updated: 2026-09-16T20:49:32Z
+  Updated: 2026-12-16T15:48:15Z
   Total Products: 28
 - [6-Lug UTV Wheel & Tire Kits - Sand](https://metalfxoffroad.com/collections/6-lug-utv-wheel-tire-kits-sand): Shop Best Selection Of 6-Lug UTV Wheel & Tire Kits - Sand At Metal FX Offroad.
-  Updated: 2026-12-02T12:10:16Z
+  Updated: 2026-12-16T15:48:15Z
   Total Products: 21
 - [BLACK WHEELS](https://metalfxoffroad.com/collections/black-wheels)
-  Updated: 2026-12-08T19:04:18Z
+  Updated: 2026-12-19T12:08:52Z
   Total Products: 100
 - [CONTRAST CUT](https://metalfxoffroad.com/collections/contrast-cut)
-  Updated: 2026-12-13T12:07:59Z
+  Updated: 2026-12-19T12:08:52Z
   Total Products: 55
 - [BRONZE WHEELS](https://metalfxoffroad.com/collections/bronze-wheels)
-  Updated: 2026-12-02T08:00:40Z
+  Updated: 2026-12-16T15:48:15Z
   Total Products: 8
 - [MACHINED WHEELS](https://metalfxoffroad.com/collections/machined-wheels)
-  Updated: 2026-12-10T12:07:27Z
+  Updated: 2026-12-16T15:48:15Z
   Total Products: 10
 - [RAW & POLISHED](https://metalfxoffroad.com/collections/raw-polished)
-  Updated: 2026-12-09T12:09:15Z
+  Updated: 2026-12-16T15:48:15Z
   Total Products: 17
 - [Cast Dually](https://metalfxoffroad.com/collections/cast-dually)
-  Updated: 2026-09-14T17:01:09Z
+  Updated: 2026-12-16T15:48:16Z
   Total Products: 2
 - [Non- Items - Wheels Only](https://metalfxoffroad.com/collections/non--items-wheels-only)
-  Updated: 2026-12-13T12:07:59Z
+  Updated: 2026-12-20T12:07:19Z
   Total Products: 76
 - [BFCM  - Cast Wheels](https://metalfxoffroad.com/collections/bfcm--cast-wheels)
-  Updated: 2026-12-13T12:07:59Z
+  Updated: 2026-12-20T12:07:19Z
   Total Products: 73
 
 ## Blogs
@@ -3182,7 +3182,7 @@
 ## Policies
 
 - [Privacy Policy](https://metalfxoffroad.com/policies/privacy-policy)
-  Updated: 2026-12-08T19:26:22Z
+  Updated: 2026-12-15T16:25:06Z
 - [Shipping Policy](https://metalfxoffroad.com/policies/shipping-policy)
   Updated: 2023-05-20T22:19:23Z
 - [Refund Policy](https://metalfxoffroad.com/policies/refund-policy)
