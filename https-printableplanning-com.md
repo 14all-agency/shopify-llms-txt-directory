@@ -8,7 +8,7 @@
 - Timezone: America/New_York
 - Created At: 2015-09-24T16:58:17Z
 - Contact Email: support@printableplanning.com
-- Updated At: 2026-12-13T21:00:21.092Z
+- Updated At: 2026-12-21T01:51:45.951Z
 
 Printable Planning is an online shop offering digital, printable PDF forms and checklists created to help with everyday organization and life management. The store focuses on practical, functional printables such as meal planners, budgeting and finance logs, bill trackers, care and household records, and general planning tools. All products are digital downloads delivered after purchase. No physical items are sold or shipped.
 
@@ -1384,19 +1384,19 @@ Printable Planning is an online shop offering digital, printable PDF forms and c
 ## Collections
 
 - [Frontpage](https://printableplanning.com/collections/frontpage)
-  Updated: 2026-12-11T12:03:31Z
+  Updated: 2026-12-18T12:02:29Z
   Total Products: 424
 - [Digital Goods VAT Tax](https://printableplanning.com/collections/digital-goods-vat-tax)
   Updated: 2026-12-11T12:03:31Z
   Total Products: 239
 - [Printable Downloads](https://printableplanning.com/collections/all): Shop printable downloads for caregiver forms, daily planning, home organization, school helpers, and financial tracking, made to be easy to use.
-  Updated: 2026-12-11T12:03:31Z
+  Updated: 2026-12-18T12:02:29Z
   Total Products: 424
 - [Miscellaneous Organization Pages](https://printableplanning.com/collections/miscellaneous-organization-pages): Everyday organization printables like  lists, call logs, trackers, and simple helpers for keeping daily details in one place.
   Updated: 2026-12-10T20:08:14Z
   Total Products: 15
 - [Caregiver, Health, and Housekeeping Forms](https://printableplanning.com/collections/caregivers-health-housekeeping): Printable caregiver forms and logs for families and pet care, plus health info sheets and housekeeping checklists to keep routines organized.
-  Updated: 2026-12-10T20:08:14Z
+  Updated: 2026-12-18T12:02:29Z
   Total Products: 49
 - [Financial Sheets](https://printableplanning.com/collections/financial-sheets): Printable financial sheets to track budgeting, bills, tithing, savings, and debt payoff. Simple pages for monthly planning and everyday money routines.
   Updated: 2026-12-10T20:08:14Z
@@ -1451,7 +1451,7 @@ Printable Planning is an online shop offering digital, printable PDF forms and c
 ## Policies
 
 - [Privacy Policy](https://printableplanning.com/policies/privacy-policy)
-  Updated: 2026-12-10T20:08:12Z
+  Updated: 2026-12-15T16:09:09Z
 - [Contact Information](https://printableplanning.com/policies/contact-information)
   Updated: 2025-06-24T21:58:22Z
 
