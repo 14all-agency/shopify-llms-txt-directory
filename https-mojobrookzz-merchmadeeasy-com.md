@@ -83,12 +83,12 @@ your agent can transact everywhere.
 - Timezone: America/Chicago
 - Created At: 2026-09-01T15:10:34Z
 - Contact Email: support@merchmadeeasy.com
-- Updated At: 2026-12-14T00:59:05.207Z
+- Updated At: 2026-12-21T01:01:47.337Z
 
 ## Products
 
 - [Chicago Event Tee](https://mojobrookzz.merchmadeeasy.com/products/chicago-tee): 100% cotton heavyweight tee in black with a logo print on the front and Chicago event design on the back
-  Updated: 2026-12-01T16:02:06Z
+  Updated: 2026-12-17T01:02:13Z
   Vendor: Mojo Brookzz
   Product Type: T-Shirt
   Availability: Available
@@ -112,7 +112,7 @@ your agent can transact everywhere.
     Availability: Available
     Price: $30.00 USD
 - [Lyin' Tee](https://mojobrookzz.merchmadeeasy.com/products/lyin-tee): 100% cotton heavyweight tee in black with a photo print on the front and text design on the back
-  Updated: 2026-12-13T22:43:55Z
+  Updated: 2026-12-17T01:02:14Z
   Vendor: Mojo Brookzz
   Product Type: T-Shirt
   Availability: Available
@@ -124,7 +124,7 @@ your agent can transact everywhere.
     Availability: Available
     Price: $40.00 USD
   - [L](https://mojobrookzz.merchmadeeasy.com/products/lyin-tee?variant=50224953950346)
-    Availability: Available
+    Availability: Not Available
     Price: $40.00 USD
   - [XL](https://mojobrookzz.merchmadeeasy.com/products/lyin-tee?variant=50224953983114)
     Availability: Available
@@ -136,14 +136,14 @@ your agent can transact everywhere.
     Availability: Available
     Price: $40.00 USD
 - [MB Rhinestone Keychain](https://mojobrookzz.merchmadeeasy.com/products/mb-rhinestone-keychain): 2.5 inch rhinestone keychain in a silver color
-  Updated: 2026-12-01T16:02:07Z
+  Updated: 2026-12-17T01:02:14Z
   Vendor: Mojo Brookzz
   Product Type: Keychain
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0794/9634/7786/files/MJBRZKeychain.png?v=1790957384
   Price: $15.00 USD
 - [Call 'Em Tee](https://mojobrookzz.merchmadeeasy.com/products/call-em-tee): 100% cotton heavyweight tee in white with a illustration print on the front
-  Updated: 2026-12-09T18:46:36Z
+  Updated: 2026-12-17T16:12:56Z
   Vendor: Mojo Brookzz
   Product Type: T-Shirt
   Availability: Available
@@ -170,22 +170,22 @@ your agent can transact everywhere.
 ## Collections
 
 - [Home page](https://mojobrookzz.merchmadeeasy.com/collections/frontpage)
-  Updated: 2026-12-13T12:33:36Z
+  Updated: 2026-12-18T12:32:10Z
   Total Products: 5
 - [Apparel](https://mojobrookzz.merchmadeeasy.com/collections/apparel)
-  Updated: 2026-12-13T12:33:36Z
+  Updated: 2026-12-18T12:32:10Z
   Total Products: 3
 - [Accessories](https://mojobrookzz.merchmadeeasy.com/collections/accessories)
-  Updated: 2026-12-06T12:31:42Z
+  Updated: 2026-12-16T19:27:15Z
   Total Products: 2
 - [Hats](https://mojobrookzz.merchmadeeasy.com/collections/hats)
-  Updated: 2026-12-06T12:31:42Z
+  Updated: 2026-12-16T19:27:15Z
   Total Products: 1
 - [Music](https://mojobrookzz.merchmadeeasy.com/collections/music)
-  Updated: 2026-09-08T19:38:53Z
+  Updated: 2026-12-16T19:27:15Z
   Total Products: 0
 - [All](https://mojobrookzz.merchmadeeasy.com/collections/all)
-  Updated: 2026-12-13T12:33:36Z
+  Updated: 2026-12-18T12:32:10Z
   Total Products: 4
 
 ## Store Pages
