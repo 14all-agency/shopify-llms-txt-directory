@@ -6,42 +6,42 @@
 - Timezone: Europe/Warsaw
 - Created At: 2024-10-28T22:50:21Z
 - Contact Email: contact@spinex.digital
-- Updated At: 2026-12-14T00:26:05.125Z
+- Updated At: 2026-12-21T00:31:33.623Z
 
 SpineX is an educational platform specializing in personalized, fitness-based scoliosis training. The SpineX™ 3D Scoliosis Method combines unilateral strength training, 3D de-rotation principles, individualized assessment, and progressive exercise programming to help teenagers and adults manage scoliosis through evidence-informed, non-surgical exercise.
 
 ## Products
 
 - [SpineX Scoliosis Assessment | 45-Minute Online Session](https://spinex.digital/products/spinex-scoliosis-assessment): Book a 45-minute online scoliosis assessment with Kamil, founder of SpineX, for teens and adults. Review movement, muscle imbalances, and rib hump.
-  Updated: 2026-12-06T03:20:52Z
+  Updated: 2026-12-17T12:36:09Z
   Vendor: SpineX
   Product Type: Digital Product
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0911/6634/3507/files/BEFOREAFTERTEMPLATE_2.png?v=1786395251
   Price: €149.00 EUR
 - [SpineX™ Kyphosis Personalized Program | 4 Weeks](https://spinex.digital/products/spinex-kyphosis-program): Four weeks of personalized online training for upper-back strength and posture awareness. Includes a home assessment, technique review and direct support.
-  Updated: 2026-11-25T12:31:05Z
+  Updated: 2026-12-17T12:36:10Z
   Vendor: SpineX
   Product Type: Digital Product
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0911/6634/3507/files/BEFORE_AFTER_TEMPLATE_9.png?v=1781297914
   Price: €500.00 EUR
 - [Hunchback Blueprint: Posture & Upper-Back Training Guide | SpineX](https://spinex.digital/products/hunchback-blueprint-2026): Explore home and gym workout plans, clickable exercise videos and everyday posture guidance in the self-guided SpineX Hunchback Blueprint. Delivered by email.
-  Updated: 2026-11-25T12:31:03Z
+  Updated: 2026-12-17T12:36:10Z
   Vendor: SpineX
   Product Type: Digital Product
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0911/6634/3507/files/ChatGPT_Image_Jul_20_2026_08_13_06_PM.png?v=1784571222
   Price: €38.00 EUR
 - [12-Week Personalized Scoliosis Training Program | SpineX](https://spinex.digital/products/spinex-3d-scoliosis-method): Build strength and movement control with 12 weeks of personalized online scoliosis training, individual assessment, technique review and WhatsApp support.
-  Updated: 2026-12-06T10:16:18Z
+  Updated: 2026-12-17T12:36:11Z
   Vendor: SpineX
   Product Type: Digital Product
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0911/6634/3507/files/X-ray_comparison_of_scoliosis_before_and_after.jpg?v=1784021441
   Price: €3,000.00 EUR
 - [4-Week Personalized Scoliosis Training Program | SpineX](https://spinex.digital/products/spinex-3d-scoliosis-method-4-week): Start four weeks of personalized online scoliosis training with an individual home assessment, exercise programming, technique review and WhatsApp support.
-  Updated: 2026-11-26T05:28:03Z
+  Updated: 2026-12-17T12:36:11Z
   Vendor: SpineX
   Product Type: Digital Product
   Availability: Available
@@ -51,13 +51,13 @@ SpineX is an educational platform specializing in personalized, fitness-based sc
 ## Collections
 
 - [Best ](https://spinex.digital/collections/best-)
-  Updated: 2026-12-05T15:20:49Z
+  Updated: 2026-12-16T22:08:40Z
   Total Products: 1
 - [Scoliosis](https://spinex.digital/collections/scoliosis): Explore SpineX personalized scoliosis programs and the Surgery-Avoidance Assessment, designed around individual spinal and muscular asymmetries.
-  Updated: 2026-12-06T10:16:20Z
+  Updated: 2026-12-16T22:08:41Z
   Total Products: 3
 - [Kyphosis](https://spinex.digital/collections/kyphosis): Explore SpineX kyphosis training programs and the Hunchback Blueprint for building upper-back strength, mobility and posture awareness.
-  Updated: 2026-11-09T12:12:16Z
+  Updated: 2026-12-16T22:08:41Z
   Total Products: 2
 
 ## Blogs
@@ -442,7 +442,7 @@ SpineX is an educational platform specializing in personalized, fitness-based sc
     Author: Kamil, founder of SpineX
     Tags:  scoliosis, Gym training, Unilateral strength training
   - [Why Are My Lats Uneven? Back Shape, Scoliosis and Strength](https://spinex.digital/blogs/news/spinex-why-are-my-lats-uneven): Why Are My Lats Uneven? Back Shape, Scoliosis and Strength
-    Updated: 2026-12-06T20:05:25Z
+    Updated: 2026-12-18T13:24:02Z
     Author: Kamil, founder of SpineX
     Tags:  scoliosis, Muscular imbalance, Online assessment, Unilateral strength training
   - [What’s the Best Exercise Machine for Scoliosis?](https://spinex.digital/blogs/news/spinex-what-s-the-best-exercise-machine-for-scoliosis): What’s the Best Exercise Machine for Scoliosis?
@@ -453,6 +453,58 @@ SpineX is an educational platform specializing in personalized, fitness-based sc
     Updated: 2026-12-06T20:31:45Z
     Author: Kamil, founder of SpineX
     Tags:  scoliosis, Personalized training, Scoliosis assessment
+  - [How Can I Fix Uneven Shoulders With Scoliosis? | SpineX](https://spinex.digital/blogs/news/spinex-how-can-i-fix-uneven-shoulders-with-scoliosis): How Can I Fix Uneven Shoulders With Scoliosis? | SpineX
+    Updated: 2026-12-16T21:53:19Z
+    Author: Kamil, founder of SpineX
+    Tags:  scoliosis, Online scoliosis assessment, Uneven shoulders, Unilateral strength training
+  - [How Do I Fix Muscle Imbalances With Scoliosis?](https://spinex.digital/blogs/news/spinex-how-do-i-fix-muscle-imbalances-with-scoliosis): How Do I Fix Muscle Imbalances With Scoliosis?
+    Updated: 2026-12-16T21:50:05Z
+    Author: Kamil, founder of SpineX
+    Tags:  scoliosis, Muscle imbalance, Online scoliosis assessment, Unilateral strength training
+  - [Does My Child Need a Scoliosis Personal Trainer?](https://spinex.digital/blogs/news/spinex-does-my-child-need-a-scoliosis-personal-trainer): Does My Child Need a Scoliosis Personal Trainer?
+    Updated: 2026-12-17T15:45:13Z
+    Author: Kamil, founder of SpineX
+    Tags: Online strength coaching, Parent guide, Scoliosis assessment, Teen scoliosis
+  - [My Teen’s Back Muscles Look Uneven. What Should We Assess?](https://spinex.digital/blogs/news/spinex-my-teen-s-back-muscles-look-uneven-what-should-we-assess): My Teen’s Back Muscles Look Uneven. What Should We Assess?
+    Updated: 2026-12-17T19:48:17Z
+    Author: Kamil, founder of SpineX
+    Tags: Muscular asymmetry, Online scoliosis assessment, Personalized strength training, Teen scoliosis
+  - [My Child Has a Rib Hump: What Can Training Address?](https://spinex.digital/blogs/news/spinex-my-child-has-a-rib-hump-what-can-personalized-training-realistically-address): My Child Has a Rib Hump: What Can Training Address?
+    Updated: 2026-12-18T12:34:49Z
+    Author: Kamil, founder of SpineX
+    Tags: Muscular imbalance, Personalized training, Rib prominence, Teen scoliosis
+  - [Can Training Help Muscle Imbalances After Spinal Fusion?](https://spinex.digital/blogs/news/spinex-can-training-help-muscle-imbalances-after-spinal-fusion): Can Training Help Muscle Imbalances After Spinal Fusion?
+    Updated: 2026-12-18T23:00:20Z
+    Author: Kamil, founder of SpineX
+    Tags:  scoliosis, Muscle imbalance, Spinal fusion, Unilateral strength training
+  - [Could the Hunchback Blueprint Help My Child? A Parent’s Guide](https://spinex.digital/blogs/news/spinex-my-child-has-a-hunchback-could-the-hunchback-blueprint-help): Could the Hunchback Blueprint Help My Child? A Parent’s Guide
+    Updated: 2026-12-18T23:01:15Z
+    Author: Kamil, founder of SpineX
+    Tags: Hunchback Blueprint, Kyphosis, Parent guide, Rounded upper back
+  - [Uneven Hips in Teen Scoliosis: Should Training Change?](https://spinex.digital/blogs/news/spinex-my-teen-s-hips-look-misaligned-should-their-scoliosis-training-look-beyond-the-generic-exercises): Uneven Hips in Teen Scoliosis: Should Training Change?
+    Updated: 2026-12-19T18:38:07Z
+    Author: Kamil, founder of SpineX
+    Tags: Online scoliosis assessment, Teen scoliosis, Uneven hips, Unilateral strength training
+  - [Teen Kyphosis: What Can a Posture Program Realistically Help With?](https://spinex.digital/blogs/news/spinex-my-teen-has-kyphosis-what-can-a-posture-program-realistically-help-with): Teen Kyphosis: What Can a Posture Program Realistically Help With?
+    Updated: 2026-12-19T18:37:04Z
+    Author: Kamil, founder of SpineX
+    Tags: Hunchback Blueprint, Parent guide, Posture training, Teen kyphosis, Upper-back mobility
+  - [Can I Build Muscle After Spinal Fusion? | SpineX](https://spinex.digital/blogs/news/spinex-can-i-build-muscle-after-spinal-fusion): Can I Build Muscle After Spinal Fusion? | SpineX
+    Updated: 2026-12-19T18:35:57Z
+    Author: Kamil, founder of SpineX
+    Tags:  scoliosis, Muscle development, Personalized strength training, Spinal fusion
+  - [My Daughter Stretches but Her Upper Back Still Looks Rounded](https://spinex.digital/blogs/news/spinex-my-daughter-does-stretches-but-her-upper-back-still-looks-rounded-what-could-be-missing): My Daughter Stretches but Her Upper Back Still Looks Rounded
+    Updated: 2026-12-20T22:26:08Z
+    Author: Kamil, founder of SpineX
+    Tags: Hunchback Blueprint, Progressive strengthening, Rounded upper back, Teen posture, Upper-back mobility
+  - [Why SpineX Observes Walking in an  Scoliosis Assessment](https://spinex.digital/blogs/news/spinex-why-does-spinex-observe-walking-during-an--scoliosis-assessment): Why SpineX Observes Walking in an  Scoliosis Assessment
+    Updated: 2026-12-20T22:27:20Z
+    Author: Kamil, founder of SpineX
+    Tags:  scoliosis, Online scoliosis assessment, SpineX Method, Walking
+  - [Nutrition and Rebuilding Strength After Spinal Fusion](https://spinex.digital/blogs/news/spinex-where-does-nutrition-fit-when-rebuilding-strength-after-spinal-fusion): Nutrition and Rebuilding Strength After Spinal Fusion
+    Updated: 2026-12-20T22:28:30Z
+    Author: Kamil, founder of SpineX
+    Tags:  scoliosis, Nutrition guidance, Spinal fusion, Strength training
 
 ## Store Pages
 
@@ -604,14 +656,14 @@ SpineX is an educational platform specializing in personalized, fitness-based sc
   Updated: 2026-07-13T18:00:07Z
 - [Chest Raise](https://spinex.digital/pages/chest-raise)
   Updated: 2026-07-13T18:16:09Z
-- [Side Raise for Traps, Rhomboid muscles](https://spinex.digital/pages/side-raise-for-traps-rhomboid-muscles)
-  Updated: 2026-07-13T18:58:09Z
+- [Unilateral Raise for Traps, Rhomboid muscles](https://spinex.digital/pages/side-raise-for-traps-rhomboid-muscles)
+  Updated: 2026-12-20T11:16:42Z
 - [Bilateral Lat pull down](https://spinex.digital/pages/bilateral-lat-pull-down)
   Updated: 2026-07-15T14:01:51Z
 - [Back extension](https://spinex.digital/pages/back-extension)
   Updated: 2026-07-15T14:08:24Z
-- [Stick chest raises for kyphosis](https://spinex.digital/pages/stick-chest-raises-for-kyphosis)
-  Updated: 2026-07-16T12:36:27Z
+- [PVC bar chest raises for kyphosis](https://spinex.digital/pages/stick-chest-raises-for-kyphosis)
+  Updated: 2026-12-20T10:49:56Z
 - [Shoulders Flexion Test](https://spinex.digital/pages/shoulders-flexion-test)
   Updated: 2026-07-20T19:25:52Z
 - [Lateral Flexion Test Left Side](https://spinex.digital/pages/lateral-flexion-test-left-side)
@@ -726,6 +778,14 @@ SpineX is an educational platform specializing in personalized, fitness-based sc
   Updated: 2026-11-26T11:50:16Z
 - [Chest-Supported Unilateral Cable Lat Pulldown](https://spinex.digital/pages/chest-supported-unilateral-cable-lat-pulldown)
   Updated: 2026-11-26T12:11:30Z
+- [Kettlebell lat row (Unilateral)](https://spinex.digital/pages/kettlebell-lat-row-unilateral)
+  Updated: 2026-12-20T11:19:58Z
+- [chin tuck ins with light resistance band](https://spinex.digital/pages/chin-tuck-ins-with-light-resistance-band)
+  Updated: 2026-12-20T11:19:58Z
+- [Leg Extension with resistance band](https://spinex.digital/pages/leg-extension-with-resistance-band)
+  Updated: 2026-12-20T11:19:58Z
+- [Yoga Block De-rotation Drill](https://spinex.digital/pages/yoga-block-derotation-drill)
+  Updated: 2026-12-20T20:24:02Z
 
 ## Policies
 
