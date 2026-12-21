@@ -6,12 +6,12 @@
 - Timezone: Europe/Madrid
 - Created At: 2026-02-24T14:46:32Z
 - Contact Email: info@realtalklc.com
-- Updated At: 2026-12-14T00:31:24.708Z
+- Updated At: 2026-12-21T00:34:06.927Z
 
 ## Products
 
 - [Funny Parent Coffee Mug – Fuel Up | Gift for Mums & Dads | Real Talk](https://realtalklc.com/products/coffee-and-love-fuel-up-ceramic-mug): The perfect funny gift for tired parents. This 'Fuel Up' ceramic mug is ideal for birthdays, Christmas or any day they need a laugh. Shop Real Talk.
-  Updated: 2026-12-13T02:42:12Z
+  Updated: 2026-12-19T01:30:48Z
   Vendor: Real Talk
   Product Type: Mugs
   Availability: Available
@@ -27,7 +27,7 @@
     Availability: Available
     Price: €13.00 EUR
 - [Parenting 101 funny  unisex Tee](https://realtalklc.com/products/the-winging-it-works): Survive parenthood with a laugh! The Parenting 101 Funny Tee offers hilarious style, soft comfort, and relatable vibes. Shop the ultimate gift for parents!
-  Updated: 2026-12-13T02:42:14Z
+  Updated: 2026-12-19T01:30:49Z
   Vendor: Real Talk
   Product Type: T-SHIRT
   Availability: Available
@@ -233,7 +233,7 @@
     Image: https://cdn.shopify.com/s/files/1/1011/2765/1668/files/parenting-101-funny-teeproduct-typereal-talkreal-talk6217084-48729variant-barcode-6820247.jpg?v=1784734505
     Price: €20.50 EUR
 - [Parenting 101 funny unisex Tee](https://realtalklc.com/products/parenting-101-funny-tee): Survive parenthood with a laugh! The Parenting 101 Funny Tee offers hilarious style, soft comfort, and relatable vibes. Shop the ultimate gift for parents!
-  Updated: 2026-12-13T02:42:13Z
+  Updated: 2026-12-19T01:30:49Z
   Vendor: Real Talk
   Product Type: T-SHIRT
   Availability: Available
@@ -431,7 +431,7 @@
     Image: https://cdn.shopify.com/s/files/1/1011/2765/1668/files/parenting-101-funny-teeproduct-typereal-talkreal-talk2811584-11576variant-barcode-8031073.jpg?v=1784734482
     Price: €20.50 EUR
 - [Parenting 101 funny thermo bottles](https://realtalklc.com/products/parenting-101-funny-bottle): Survive parenthood with a laugh! The Parenting 101 Funny Bottle offers hilarious style and relatable vibes. Shop the ultimate gift for parents!
-  Updated: 2026-12-13T02:42:15Z
+  Updated: 2026-12-19T01:30:49Z
   Vendor: Real Talk
   Product Type: Bottles
   Availability: Available
@@ -443,7 +443,7 @@
     Availability: Available
     Price: €27.00 EUR
 - [Parenting 101 — Expect to Repeat Yourself Tee](https://realtalklc.com/products/parenting-101-funny-tee-1): Upgrade your parenting game with this hilarious unisex cotton shirt! Perfect for parent joke lovers.
-  Updated: 2026-12-13T02:42:15Z
+  Updated: 2026-12-19T01:30:50Z
   Vendor: Real Talk
   Product Type: T-SHIRT
   Availability: Available
@@ -641,7 +641,7 @@
     Image: https://cdn.shopify.com/s/files/1/1011/2765/1668/files/parenting-101-funny-unisex-cotton-t-shirtproduct-typereal-talkreal-talk3132667-11576variant-barcode-4418697.jpg?v=1784734417
     Price: €20.50 EUR
 - [Parenting 101 — Because I Said So Tee](https://realtalklc.com/products/parenting-101-funny-tee-2): Survive parenthood with a laugh! The Parenting 101 Funny Tee offers hilarious style, soft comfort, and relatable vibes. Shop the ultimate gift for parents!
-  Updated: 2026-12-13T02:42:16Z
+  Updated: 2026-12-19T01:30:50Z
   Vendor: Real Talk
   Product Type: T-SHIRT
   Availability: Available
@@ -847,7 +847,7 @@
     Image: https://cdn.shopify.com/s/files/1/1011/2765/1668/files/parenting-101-funny-unisex-cotton-t-shirtproduct-typereal-talkreal-talk1365504-11576variant-barcode-9512678.jpg?v=1784734440
     Price: €20.50 EUR
 - [Parenting 101 — In One Ear and Out the Other Tee](https://realtalklc.com/products/parenting-101-funny-tee-3): Survive parenthood with a laugh! The Parenting 101 Funny Tee offers hilarious style, soft comfort, and relatable vibes. Shop the ultimate gift for parents!
-  Updated: 2026-12-13T02:42:17Z
+  Updated: 2026-12-19T01:30:51Z
   Vendor: Real Talk
   Product Type: T-SHIRT
   Availability: Available
@@ -1053,7 +1053,7 @@
     Image: https://cdn.shopify.com/s/files/1/1011/2765/1668/files/parenting-101-funny-unisex-cotton-t-shirtproduct-typereal-talkreal-talk5967531-14973variant-barcode-7312787.jpg?v=1784734629
     Price: €20.50 EUR
 - [Parenting 101 Funny Cotton Unisex T-Shirt](https://realtalklc.com/products/parenting-101-funny-tee-4): Survive parenthood with a laugh! The Parenting 101 Funny Tee offers hilarious style, soft comfort, and relatable vibes. Shop the ultimate gift for parents!
-  Updated: 2026-12-13T02:42:16Z
+  Updated: 2026-12-19T01:30:51Z
   Vendor: Real Talk
   Product Type: T-SHIRT
   Availability: Available
@@ -1259,7 +1259,7 @@
     Image: https://cdn.shopify.com/s/files/1/1011/2765/1668/files/parenting-101-funny-cotton-unisex-t-shirtproduct-typereal-talkreal-talk1342936-11576variant-barcode-3715833.jpg?v=1784734715
     Price: €20.50 EUR
 - [Baby Delivery Service: American Edition Unisex Tee](https://realtalklc.com/products/the-eagle-has-landed-retro-baby-delivery-ringer-tee): Deliver laughs in style with the Baby Delivery Service: American Edition Unisex Tee! Super soft, hilarious, and comfortable. Shop this funny graphic tee now!
-  Updated: 2026-12-13T02:42:17Z
+  Updated: 2026-12-19T01:30:52Z
   Vendor: Real Talk
   Product Type: T-SHIRT
   Availability: Available
@@ -1385,7 +1385,7 @@
     Image: https://cdn.shopify.com/s/files/1/1011/2765/1668/files/baby-delivery-service-american-edition-unisex-teeproduct-typereal-talkreal-talk3957766-24483variant-barcode-7374566.jpg?v=1784734415
     Price: €25.00 EUR
 - [Baby Delivery Service:  African Edition Unisex Tee](https://realtalklc.com/products/the-stork-was-busy-africa-delivery-tee): Deliver laughs in style with the Baby Delivery Service: African Edition Unisex Tee! Super soft, hilarious, and comfortable. Shop this funny graphic tee now!
-  Updated: 2026-12-13T02:42:19Z
+  Updated: 2026-12-19T01:30:52Z
   Vendor: Real Talk
   Product Type: T-SHIRT
   Availability: Available
@@ -1511,7 +1511,7 @@
     Image: https://cdn.shopify.com/s/files/1/1011/2765/1668/files/baby-delivery-service-african-edition-unisex-teeproduct-typereal-talkreal-talk8166007-24483variant-barcode-4343219.jpg?v=1784734432
     Price: €25.00 EUR
 - [Baby Delivery Service: Chinese Edition Unisex Tee](https://realtalklc.com/products/panda-express-special-delivery-edition): Deliver laughs in style with the Baby Delivery Service: Chinese Edition Unisex Tee! Super soft, hilarious, and comfortable. Shop this funny graphic tee now!
-  Updated: 2026-12-13T02:42:26Z
+  Updated: 2026-12-19T01:30:52Z
   Vendor: Real Talk
   Product Type: T-SHIRT
   Availability: Available
@@ -1637,7 +1637,7 @@
     Image: https://cdn.shopify.com/s/files/1/1011/2765/1668/files/baby-delivery-service-chinese-edition-unisex-teeproduct-typereal-talkreal-talk4391991-24483variant-barcode-4685390.jpg?v=1784734436
     Price: €25.00 EUR
 - [Baby Delivery Service - Canadian Edition Unisex Tee](https://realtalklc.com/products/moose-baby-delivery-service-canada-edition-t-shirt): Deliver laughs in style with the Baby Delivery Service: Canadian Edition Unisex Tee! Super soft, hilarious, and comfortable. Shop this funny graphic tee now!
-  Updated: 2026-12-11T04:42:06Z
+  Updated: 2026-12-19T01:30:53Z
   Vendor: Real Talk
   Product Type: T-SHIRT
   Availability: Available
@@ -1763,7 +1763,7 @@
     Image: https://cdn.shopify.com/s/files/1/1011/2765/1668/files/baby-delivery-service-canadian-edition-unisex-teeproduct-typereal-talkreal-talk2755225-24483variant-barcode-5753225.jpg?v=1784734436
     Price: €25.00 EUR
 - [Funny New Parent T-Shirt Midnight Minefield Manual](https://realtalklc.com/products/the-midnight-minefield-manual-tee): Survive the newborn nights in style. The Midnight Minefield Manual tee is the perfect funny gift for new parents. Soft cotton, witty & unique.
-  Updated: 2026-12-11T04:42:38Z
+  Updated: 2026-12-19T01:30:53Z
   Vendor: Real Talk
   Product Type: T-SHIRT
   Availability: Available
@@ -1969,7 +1969,7 @@
     Image: https://cdn.shopify.com/s/files/1/1011/2765/1668/files/midnight-minefield-manual-funny-unisex-cotton-t-shirtproduct-typereal-talkreal-talk8840347-9550variant-barcode-3100133.jpg?v=1784734479
     Price: €22.00 EUR
 - [Funny New Mum T-Shirt – From Shots to Swaddles | Baby Shower Gift | Real Talk](https://realtalklc.com/products/from-shots-to-swaddles-t-shirt): The perfect funny baby shower gift. This organic cotton new mum tee is honest, hilarious and totally relatable. Shop Real Talk.
-  Updated: 2026-12-12T01:20:22Z
+  Updated: 2026-12-19T01:30:54Z
   Vendor: Real Talk
   Product Type: T-SHIRT
   Availability: Available
@@ -2175,7 +2175,7 @@
     Image: https://cdn.shopify.com/s/files/1/1011/2765/1668/files/from-shots-to-swaddles-organic-cotton-womens-t-shirtproduct-typereal-talkreal-talk2707721-21379variant-barcode-7720624.jpg?v=1784734482
     Price: €27.00 EUR
 - [Funny Irish Baby Gift T-Shirt – Baby Delivery Service Irish Edition | Real Talk](https://realtalklc.com/products/irish-wolfhound-express-baby-edition): The perfect funny new baby gift for Irish families. This Baby Delivery Service Irish Edition tee is great for baby showers & newborn gifts. Shop Real Talk.
-  Updated: 2026-12-11T04:42:57Z
+  Updated: 2026-12-19T01:30:54Z
   Vendor: Real Talk
   Product Type: T-SHIRT
   Availability: Available
@@ -2301,7 +2301,7 @@
     Image: https://cdn.shopify.com/s/files/1/1011/2765/1668/files/baby-delivery-service-irish-edition-unisex-teeproduct-typereal-talkreal-talk3860053-24483variant-barcode-9530601.jpg?v=1784734506
     Price: €25.00 EUR
 - [Funny Baby Shower Gift T-Shirt Spanish Edition - Real Talk](https://realtalklc.com/products/the-bull-stop-spanish-edition): Funny baby shower gift for Spanish families. Celebrate a new arrival with flair and humour. Unisex tee, ships across Europe.
-  Updated: 2026-12-11T04:43:09Z
+  Updated: 2026-12-19T01:30:54Z
   Vendor: Real Talk
   Product Type: T-SHIRT
   Availability: Available
@@ -2427,7 +2427,7 @@
     Image: https://cdn.shopify.com/s/files/1/1011/2765/1668/files/baby-delivery-service-spanish-edition-unisex-teeproduct-typereal-talkreal-talk5026195-24483variant-barcode-4143376.jpg?v=1784734441
     Price: €25.00 EUR
 - [Funny New Parent Hoodie Midnight Minefield Manual](https://realtalklc.com/products/the-midnight-minefield-manual-hoodie): Survive the newborn nights in style. The Midnight Minefield Manual hoodie is the perfect funny gift for new parents. Cosy, witty & unique.
-  Updated: 2026-12-11T04:43:25Z
+  Updated: 2026-12-19T01:30:55Z
   Vendor: Real Talk
   Product Type: Hoodie
   Availability: Available
@@ -2633,7 +2633,7 @@
     Image: https://cdn.shopify.com/s/files/1/1011/2765/1668/files/the-midnight-minefield-manual-hoodieproduct-typereal-talkreal-talk9568336-12989variant-barcode-1722346.jpg?v=1784734507
     Price: €40.00 EUR
 - [Funny Dad T-Shirt – Gourmet Toddler Scraps | Father's Day Gift | Real Talk](https://realtalklc.com/products/gourmet-toddler-scraps-tee): The funniest Father's Day gift going. This Gourmet Toddler Scraps dad tee is a brilliant gift for any dad who gets the joke. Shop Real Talk.
-  Updated: 2026-12-11T04:47:49Z
+  Updated: 2026-12-19T01:30:55Z
   Vendor: Real Talk
   Product Type: T-SHIRT
   Availability: Available
@@ -2835,31 +2835,31 @@
 ## Collections
 
 - [Home page (where the journey begins and the support starts)](https://realtalklc.com/collections/frontpage): Welcome. Discover hilarious merch, sarcastic parenting tees, mugs & honest, science-backed survival guides. Shop the real side of raising kids!
-  Updated: 2026-12-11T13:21:37Z
+  Updated: 2026-12-17T05:05:01Z
   Total Products: 33
 - [Baby Delivery Service](https://realtalklc.com/collections/baby-delivery-service): Ever wonder how babies actually arrive? Forget the storks—they’ve gone on strike! This collection celebrates the "local heroes" of the Baby Delivery Service.
-  Updated: 2026-08-27T22:57:55Z
+  Updated: 2026-12-17T05:05:01Z
   Total Products: 20
 - [Funny but true Dad Gifts (For anytime of the year)](https://realtalklc.com/collections/funny-dad-gifts): Make Dad laugh this Father's Day with funny, heartfelt gifts. Perfect for new dads, cool dads, and everything in between. Ships across Europe.
-  Updated: 2026-12-11T13:21:37Z
+  Updated: 2026-12-17T05:05:01Z
   Total Products: 33
 - [Funny Mothers Day Gifts](https://realtalklc.com/collections/funny-parenting-gifts): Hilarious parenting gifts for mums, dads & baby showers — funny hoodies, tees & mugs celebrating the beautiful chaos of raising tiny humans.
-  Updated: 2026-12-11T13:20:56Z
+  Updated: 2026-12-17T05:05:02Z
   Total Products: 10
 - [Funny Baby Shower Gifts Under €45](https://realtalklc.com/collections/funny-parenting-gifts-under-45): Hilarious parenting & baby shower gifts under €45 — witty tees, hoodies & mugs new parents will love. Free shipping across Europe.
-  Updated: 2026-12-12T14:18:58Z
+  Updated: 2026-12-17T05:05:02Z
   Total Products: 37
 - [Courses](https://realtalklc.com/collections/courses)
-  Updated: 2026-12-12T14:29:42Z
+  Updated: 2026-12-17T05:05:02Z
   Total Products: 4
 - [Hoodies](https://realtalklc.com/collections/hoodies): Funny parenting hoodies for parents who keep it real.
-  Updated: 2026-12-11T12:35:18Z
+  Updated: 2026-12-17T05:05:02Z
   Total Products: 11
 - [Tees](https://realtalklc.com/collections/tees): Funny parenting tees for parents who keep it real.
-  Updated: 2026-12-11T13:20:19Z
+  Updated: 2026-12-17T05:05:02Z
   Total Products: 19
 - [Bottles](https://realtalklc.com/collections/bottles): Funny parenting bottles for parents who keep it real.
-  Updated: 2026-12-11T12:39:45Z
+  Updated: 2026-12-17T05:05:03Z
   Total Products: 1
 
 ## Store Pages
@@ -2867,7 +2867,7 @@
 - [The Contact Us Page (we do reply)](https://realtalklc.com/pages/contact): Get in Touch We’re here to help! Whether you have a question about an order, need assistance with a product, or just want to share feedback, our te...
   Updated: 2026-12-10T16:53:52Z
 - [About Real Talk, Love, and Chaos](https://realtalklc.com/pages/about-us): We get it. Parenting is brilliant, chaotic and absolutely nothing like the stories everybody has told us. Real Talk was born out of exactly that fe...
-  Updated: 2026-07-22T22:23:05Z
+  Updated: 2026-12-20T10:43:23Z
 - [FAQs: Frequently asked questions](https://realtalklc.com/pages/faqs): Got questions? We’ve got answers! Browse our most common queries to find quick, reliable help regarding orders, shipping, returns, payment options,...
   Updated: 2026-07-26T15:00:52Z
 - [Return Policy: Where do we send our returns](https://realtalklc.com/pages/return-policy): We want you to love your purchase! If you're not completely satisfied, our hassle-free return policy makes sending items back quick and easy. We ha...
@@ -2882,6 +2882,8 @@
   Updated: 2026-07-26T15:07:49Z
 - [Your Privacy Choices (because we care )](https://realtalklc.com/pages/data-sharing-opt-out): As described in our Privacy Policy, we collect personal information from your interactions with us and our website, including through cookies and s...
   Updated: 2026-07-22T22:24:24Z
+- [Things that help](https://realtalklc.com/pages/things-that-help): Some links on this page are  links. If you buy through them, I may earn a small  at no extra cost to you. As an Amazon Associate...
+  Updated: 2026-12-20T11:05:11Z
 
 ## Policies
 
