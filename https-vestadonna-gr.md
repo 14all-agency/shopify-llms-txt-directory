@@ -6,7 +6,7 @@
 - Timezone: Europe/Athens
 - Created At: 2020-11-26T19:15:11Z
 - Contact Email: vestadonna.gr@gmail.com
-- Updated At: 2026-12-15T00:50:39.841Z
+- Updated At: 2026-12-22T00:52:31.718Z
 
 Η Vesta Donna είναι ελληνική boutique γυναικείας μόδας με έμφαση στο σύγχρονο, θηλυκό και ποιοτικό στυλ.
 Το κατάστημα απευθύνεται σε γυναίκες που αναζητούν επιλεγμένα ρούχα, παπούτσια και αξεσουάρ
@@ -17,28 +17,28 @@
 ## Products
 
 - [Vesta Donna | ΔΩΡΟΚΑΡΤΑ 50€](https://vestadonna.gr/products/test-gift): ΔΩΡΟΚΑΡΤΑ 50€ Δωρεάν μεταφορικά για παραγγελίες άνω των 80 ευρώ.
-  Updated: 2026-05-21T16:18:59Z
+  Updated: 2026-12-17T12:51:12Z
   Vendor: Vesta Donna
   Product Type: Gift Cards
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0515/3472/5314/files/50.png?v=1765379028
   Price: 50,00 € EUR
 - [Vesta Donna | ΔΩΡΟΚΑΡΤΑ 100€](https://vestadonna.gr/products/δωροκάρτα-100): ΔΩΡΟΚΑΡΤΑ 100€ Δωρεάν μεταφορικά για παραγγελίες άνω των 80 ευρώ.
-  Updated: 2026-05-21T16:18:59Z
+  Updated: 2026-12-17T12:51:12Z
   Vendor: Vesta Donna
   Product Type: Gift Cards
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0515/3472/5314/files/50_1.png?v=1765379872
   Price: 100,00 € EUR
 - [Vesta Donna | ΔΩΡΟΚΑΡΤΑ 200€](https://vestadonna.gr/products/δωροκάρτα-200): ΔΩΡΟΚΑΡΤΑ 200€ Δωρεάν μεταφορικά για παραγγελίες άνω των 80 ευρώ.
-  Updated: 2026-05-21T16:19:00Z
+  Updated: 2026-12-17T12:51:12Z
   Vendor: Vesta Donna
   Product Type: Gift Cards
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0515/3472/5314/files/50_2.png?v=1765379967
   Price: 200,00 € EUR
 - [Vesta Donna | ΦΟΡΕΜΑ ΑΜΑΝΙΚΟ LASER CUT](https://vestadonna.gr/products/φορεμα-αμανικο-laser-cut): ΦΟΡΕΜΑ ΑΜΑΝΙΚΟ LASER CUT Δωρεάν μεταφορικά για παραγγελίες άνω των 80 ευρώ.
-  Updated: 2026-12-14T23:53:34Z
+  Updated: 2026-12-17T12:51:21Z
   Vendor: Cutcuutur
   Product Type: Φόρεμα
   Availability: Available
@@ -68,7 +68,7 @@
     Image: https://cdn.shopify.com/s/files/1/0515/3472/5314/products/LaserCut_3_756e43bc-5694-4fbe-b53a-878f447c9de6.jpg?v=1621508126
     Price: 35,00 € EUR
 - [Vesta Donna | ΦΟΡΕΜΑ ΚΛΟΣ LASER CUT](https://vestadonna.gr/products/φορεμα-κλοσ-laser-cut): ΦΟΡΕΜΑ ΚΛΟΣ LASER CUT Δωρεάν μεταφορικά για παραγγελίες άνω των 80 ευρώ.
-  Updated: 2026-12-14T23:53:34Z
+  Updated: 2026-12-17T12:51:21Z
   Vendor: Cutcuutur
   Product Type: Φόρεμα
   Availability: Available
@@ -86,14 +86,14 @@
     Image: https://cdn.shopify.com/s/files/1/0515/3472/5314/products/LaserCut_4_57b13fb9-a59e-496b-9f33-0b288c87be64.jpg?v=1621508128
     Price: 50,00 € EUR
 - [Vesta Donna | ΚΟΛΙΕ ΑΛΥΣΙΔΑ ΜΕ ΚΟΚΚΙΝΑ STRASS](https://vestadonna.gr/products/κολιε-με-κοκκινα-strass): Χειροποίητο κολιέ από ατσάλινες αλυσίδες και στρας σε κόκκινο χρώμα. Δωρεάν μεταφορικά για παραγγελίες άνω των 80 ευρώ.
-  Updated: 2026-05-21T16:19:05Z
+  Updated: 2026-12-17T12:51:14Z
   Vendor: Vesta Donna
   Product Type: Κολιέ
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0515/3472/5314/products/Strass_1_854bbe74-6423-4a1f-b4f8-2d907480b829.jpg?v=1734010416
   Price: 30,00 € EUR
 - [Vesta Donna | ΦΟΡΕΜΑ ΣΑΤΕΝ ΚΟΝΤΟ ΜΕ ΒΟΛΑΝ](https://vestadonna.gr/products/φορεμα-σατεν-κοντο-με-βολαν): ΦΟΡΕΜΑ ΣΑΤΕΝ ΚΟΝΤΟ ΜΕ ΒΟΛΑΝ Δωρεάν μεταφορικά για παραγγελίες άνω των 80 ευρώ.
-  Updated: 2026-12-14T23:53:34Z
+  Updated: 2026-12-17T12:51:21Z
   Vendor: Nema
   Product Type: Φόρεμα
   Availability: Available
@@ -107,7 +107,7 @@
     Image: https://cdn.shopify.com/s/files/1/0515/3472/5314/products/99DAD602-54D6-4C87-A172-5691C3A4E2AB.jpg?v=1621508137
     Price: 30,00 € EUR
 - [Vesta Donna | ΒΡΑΧΙΟΛΙ ΜΠΙΛΙΕΣ ΜΕ ΣΧΕΔΙΑ](https://vestadonna.gr/products/βραχιολι-μπιλιες-σχεδια): ΒΡΑΧΙΟΛΙ ΜΠΙΛΙΕΣ ΜΕ ΣΧΕΔΙΑ Δωρεάν μεταφορικά για παραγγελίες άνω των 80 ευρώ.
-  Updated: 2026-05-21T16:19:06Z
+  Updated: 2026-12-17T12:51:09Z
   Vendor: Vesta Donna
   Product Type: Βραχιόλι
   Availability: Available
@@ -137,7 +137,7 @@
     Image: https://cdn.shopify.com/s/files/1/0515/3472/5314/products/3_af27e890-8814-448b-b0d3-1bb7a77491da.jpg?v=1621507973
     Price: 15,00 € EUR
 - [Vesta Donna | ΒΡΑΧΙΟΛΙ ΜΕ ΟΡΘΟΓΩΝΙΑ ΑΛΥΣΙΔΑ ΚΑΙ ΣΧΕΔΙΑ](https://vestadonna.gr/products/βραχιολι-ορθογωνια-αλυσιδα-σχεδια): ΒΡΑΧΙΟΛΙ ΜΕ ΟΡΘΟΓΩΝΙΑ ΑΛΥΣΙΔΑ ΚΑΙ ΣΧΕΔΙΑ Δωρεάν μεταφορικά για παραγγελίες άνω των 80 ευρώ.
-  Updated: 2026-05-21T16:19:06Z
+  Updated: 2026-12-17T12:51:09Z
   Vendor: Vesta Donna
   Product Type: Βραχιόλι
   Availability: Available
@@ -151,14 +151,14 @@
     Image: https://cdn.shopify.com/s/files/1/0515/3472/5314/products/2_4a70bdbb-305c-486c-aff4-8f6b9f230b50.jpg?v=1652363324
     Price: 20,00 € EUR
 - [Vesta Donna | ΒΡΑΧΙΟΛΙ ΜΕ ΚΡΙΚΟΥΣ ΚΑΙ ΚΡΕΜΑΣΤΑ ΣΧΕΔΙΑ](https://vestadonna.gr/products/βραχιολι-κρικους-κρεμαστα-σχεδια): Vesta Donna | ΒΡΑΧΙΟΛΙ ΜΕ ΚΡΙΚΟΥΣ ΚΑΙ ΚΡΕΜΑΣΤΑ ΣΧΕΔΙΑ Δωρεάν μεταφορικά για παραγγελίες άνω των 80 ευρώ.
-  Updated: 2026-05-21T16:19:07Z
+  Updated: 2026-12-17T12:51:09Z
   Vendor: Vesta Donna
   Product Type: Βραχιόλι
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0515/3472/5314/files/8048342f312ae8ce929b87d0539328ee_1.jpg?v=1734619761
   Price: 20,00 € EUR
 - [Vesta Donna | SOTIRIA DRESS](https://vestadonna.gr/products/sotiria-dress): SOTIRIA DRESS Δωρεάν μεταφορικά για παραγγελίες άνω των 80 ευρώ.
-  Updated: 2026-11-19T13:53:28Z
+  Updated: 2026-12-17T12:50:29Z
   Vendor: Nema
   Product Type: Φόρεμα
   Availability: Available
@@ -178,7 +178,7 @@
     Availability: Not Available
     Price: 75,00 € EUR
 - [Vesta Donna | ΦΟΡΕΜΑ ΤΙΡΑΝΤΑ ΜΕ ΝΕΡΒΙΡ](https://vestadonna.gr/products/φορεμα-τιραντα-με-φασεσ): ΦΟΡΕΜΑ ΤΙΡΑΝΤΑ ΜΕ ΝΕΡΒΙΡ Δωρεάν μεταφορικά για παραγγελίες άνω των 80 ευρώ.
-  Updated: 2026-11-19T14:13:55Z
+  Updated: 2026-12-17T12:51:21Z
   Vendor: Milla
   Product Type: Φόρεμα
   Availability: Available
@@ -198,7 +198,7 @@
     Availability: Available
     Price: 43,50 € EUR
 - [Vesta Donna | ΑΣΠΡΟΜΑΥΡΟ LOAFER](https://vestadonna.gr/products/ασπρομαυρο-loafer): ΑΣΠΡΟΜΑΥΡΟ LOAFER Δωρεάν μεταφορικά για παραγγελίες άνω των 80 ευρώ.
-  Updated: 2026-12-14T23:53:34Z
+  Updated: 2026-12-17T12:51:06Z
   Vendor: Mille Luci
   Product Type: Υποδήματα
   Availability: Available
@@ -228,7 +228,7 @@
     Image: https://cdn.shopify.com/s/files/1/0515/3472/5314/products/IMG_6066.jpg?v=1662648588
     Price: 40,00 € EUR
 - [Vesta Donna | MIDI ΦΟΡΕΜΑ ΜΕ ΣΟΥΡΕΣ ΣΤΟ ΣΤΗΘΟΣ](https://vestadonna.gr/products/midi-φορεμα-με-σουρεσ-στο-στηθοσ): MIDI ΦΟΡΕΜΑ ΜΕ ΣΟΥΡΕΣ ΣΤΟ ΣΤΗΘΟΣ Δωρεάν μεταφορικά για παραγγελίες άνω των 80 ευρώ.
-  Updated: 2026-11-19T11:12:59Z
+  Updated: 2026-12-17T12:49:25Z
   Vendor: Moutaki
   Product Type: Φόρεμα
   Availability: Available
@@ -250,7 +250,7 @@
     Image: https://cdn.shopify.com/s/files/1/0515/3472/5314/products/IMG_1002.jpg?v=1627049929
     Price: 47,60 € EUR
 - [Vesta Donna | ΜΕΤΑΛΛΙΚΟ ΒΡΑΧΙΟΛΙ ΜΕ ΣΤΡΑΣ](https://vestadonna.gr/products/μεταλλικο-βραχιολι-στρας): Vesta Donna | ΜΕΤΑΛΛΙΚΟ ΒΡΑΧΙΟΛΙ ΜΕ ΣΤΡΑΣ Δωρεάν μεταφορικά για παραγγελίες άνω των 80 ευρώ.
-  Updated: 2026-08-20T17:15:23Z
+  Updated: 2026-12-17T12:51:17Z
   Vendor: Vesta Donna
   Product Type: Βραχιόλι
   Availability: Available
@@ -268,21 +268,21 @@
     Image: https://cdn.shopify.com/s/files/1/0515/3472/5314/products/IMG_6850_1.jpg?v=1621508060
     Price: 30,00 € EUR
 - [Vesta Donna | ΔΕΡΜΑΤΙΝΗ ΤΣΑΝΤΑ ΜΕ ΠΟΡΤΟΦΟΛΑΚΙ](https://vestadonna.gr/products/δερματινη-τσαντα-με-πορτοφολακι): ΔΕΡΜΑΤΙΝΗ ΤΣΑΝΤΑ ΜΕ ΠΟΡΤΟΦΟΛΑΚΙ Δωρεάν μεταφορικά για παραγγελίες άνω των 80 ευρώ.
-  Updated: 2026-12-01T19:23:15Z
+  Updated: 2026-12-17T12:51:11Z
   Vendor: High Garden
   Product Type: Τσάντα
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0515/3472/5314/products/22.jpg?v=1712569902
   Price: 50,00 € EUR
 - [Vesta Donna | ΔΕΡΜΑΤΙΝΗ ΤΣΑΝΤΑ ΗΜΙΚΥΚΛΙΟ](https://vestadonna.gr/products/δερματινη-τσαντα-ημικυκλιο): ΔΕΡΜΑΤΙΝΗ ΤΣΑΝΤΑ ΗΜΙΚΥΚΛΙΟ Δωρεάν μεταφορικά για παραγγελίες άνω των 80 ευρώ.
-  Updated: 2026-12-01T19:23:16Z
+  Updated: 2026-12-17T12:51:11Z
   Vendor: High Garden
   Product Type: Τσάντα
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0515/3472/5314/products/2_25816fa3-cfb8-446d-bac6-f9e8ee98176d.jpg?v=1621507986
   Price: 50,00 € EUR
 - [Vesta Donna | ΔΕΡΜΑΤΙΝΟΣ ΣΑΚΟΣ ΜΕ ΒΟΛΑΝ](https://vestadonna.gr/products/δερματινη-τσαντα-με-βολαν): ΔΕΡΜΑΤΙΝΟΣ ΣΑΚΟΣ ΜΕ ΒΟΛΑΝ Δωρεάν μεταφορικά για παραγγελίες άνω των 80 ευρώ.
-  Updated: 2026-12-01T19:23:16Z
+  Updated: 2026-12-17T12:51:11Z
   Vendor: High Garden
   Product Type: Τσάντα
   Availability: Available
@@ -296,14 +296,14 @@
     Image: https://cdn.shopify.com/s/files/1/0515/3472/5314/products/2_4c8d2c1c-eba2-4cd7-a482-b91b1928690c.jpg?v=1621507997
     Price: 40,00 € EUR
 - [Vesta Donna | ΚΟΛΙΕ ΜΕ ΓΑΛΑΖΙΑ ΣΤΡΑΣ ΚΑΙ ΧΑΝΤΡΕΣ](https://vestadonna.gr/products/κολιε-με-τουρκουαζ-στρας-χαντρες): Χειροποίητο κολιέ με γαλάζια στρας και χάντρες. Δωρεάν μεταφορικά για παραγγελίες άνω των 80 ευρώ.
-  Updated: 2026-05-21T16:19:13Z
+  Updated: 2026-12-17T12:51:16Z
   Vendor: Vesta Donna
   Product Type: Κολιέ
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0515/3472/5314/products/IMG_6855_1.jpg?v=1621508036
   Price: 35,00 € EUR
 - [Vesta Donna | ΔΕΡΜΑΤΙΝΑ ΚΑΠΙΤΟΝΕ MULES](https://vestadonna.gr/products/δερματινα-mules): ΔΕΡΜΑΤΙΝΑ ΚΑΠΙΤΟΝΕ MULES Δωρεάν μεταφορικά για παραγγελίες άνω των 80 ευρώ.
-  Updated: 2026-07-17T05:55:56Z
+  Updated: 2026-12-17T12:51:11Z
   Vendor: Italians
   Product Type: Υποδήματα
   Availability: Available
@@ -341,7 +341,7 @@
     Image: https://cdn.shopify.com/s/files/1/0515/3472/5314/products/IMG_7089_1.jpg?v=1662648502
     Price: 50,00 € EUR
 - [Vesta Donna | ΔΕΡΜΑΤΙΝΑ MULES ΜΕ ΑΛΥΣΙΔΑ](https://vestadonna.gr/products/δερματινα-mules1): ΔΕΡΜΑΤΙΝΑ MULES ΜΕ ΑΛΥΣΙΔΑ Δωρεάν μεταφορικά για παραγγελίες άνω των 80 ευρώ.
-  Updated: 2026-07-17T16:03:19Z
+  Updated: 2026-12-17T12:51:11Z
   Vendor: Italians
   Product Type: Υποδήματα
   Availability: Available
@@ -363,7 +363,7 @@
     Image: https://cdn.shopify.com/s/files/1/0515/3472/5314/products/IMG_7095_1.jpg?v=1621507982
     Price: 50,00 € EUR
 - [Vesta Donna | ΧΙΑΣΤΙ ΔΕΡΜΑΤΙΝΕΣ ΠΑΝΤΟΦΛΕΣ](https://vestadonna.gr/products/χιαστι-δερματινεσ-παντοφλεσ): ΧΙΑΣΤΙ ΔΕΡΜΑΤΙΝΕΣ ΠΑΝΤΟΦΛΕΣ Δωρεάν μεταφορικά για παραγγελίες άνω των 80 ευρώ.
-  Updated: 2026-12-14T23:53:36Z
+  Updated: 2026-12-17T12:51:21Z
   Vendor: Mille Luci
   Product Type: Υποδήματα
   Availability: Available
@@ -389,7 +389,7 @@
     Image: https://cdn.shopify.com/s/files/1/0515/3472/5314/products/img_8309_1.jpg?v=1623856603
     Price: 40,00 € EUR
 - [Vesta Donna | ΦΟΡΕΜΑ FLASH](https://vestadonna.gr/products/φορεμα-flash): ΦΟΡΕΜΑ FLASH Δωρεάν μεταφορικά για παραγγελίες άνω των 80 ευρώ.
-  Updated: 2026-12-01T19:23:19Z
+  Updated: 2026-12-17T12:51:20Z
   Vendor: Moutaki
   Product Type: Φόρεμα
   Availability: Available
@@ -403,7 +403,7 @@
     Image: https://cdn.shopify.com/s/files/1/0515/3472/5314/products/EM6A4900.jpg?v=1633959450
     Price: 30,00 € EUR
 - [Vesta Donna | TRAVEL BOOTS](https://vestadonna.gr/products/travel-boots): TRAVEL BOOTS Δωρεάν μεταφορικά για παραγγελίες άνω των 80 ευρώ.
-  Updated: 2026-11-26T02:39:59Z
+  Updated: 2026-12-17T12:50:41Z
   Vendor: Mille Luci
   Product Type: Υποδήματα
   Availability: Available
@@ -429,7 +429,7 @@
     Image: https://cdn.shopify.com/s/files/1/0515/3472/5314/products/IMG_1916.jpg?v=1637402123
     Price: 50,00 € EUR
 - [Vesta Donna | ADELE TOP](https://vestadonna.gr/products/adele-top): ADELE TOP Δωρεάν μεταφορικά για παραγγελίες άνω των 80 ευρώ.
-  Updated: 2026-11-25T01:40:41Z
+  Updated: 2026-12-17T12:46:40Z
   Vendor: Milla
   Product Type: Τοπ
   Availability: Available
@@ -447,7 +447,7 @@
     Image: https://cdn.shopify.com/s/files/1/0515/3472/5314/products/Milla_FW21_22_MR_43.jpg?v=1637137860
     Price: 23,60 € EUR
 - [Vesta Donna | SUNSET](https://vestadonna.gr/products/sunset): SUNSET Δωρεάν μεταφορικά για παραγγελίες άνω των 80 ευρώ.
-  Updated: 2026-12-01T19:23:18Z
+  Updated: 2026-12-17T12:50:34Z
   Vendor: Tailor Made
   Product Type: Σετ
   Availability: Available
@@ -467,7 +467,7 @@
     Availability: Not Available
     Price: 50,00 € EUR
 - [Vesta Donna | MINI DRESS IN MULTICOLOR](https://vestadonna.gr/products/mini-dress-in-multicolour): MINI DRESS IN MULTICOLOR Δωρεάν μεταφορικά για παραγγελίες άνω των 80 ευρώ.
-  Updated: 2026-12-01T19:23:32Z
+  Updated: 2026-12-17T12:49:29Z
   Vendor: Cutcuutur
   Product Type: Φόρεμα
   Availability: Available
@@ -489,7 +489,7 @@
     Image: https://cdn.shopify.com/s/files/1/0515/3472/5314/products/q9090w-1.jpg?v=1637138269
     Price: 60,00 € EUR
 - [Vesta Donna | ESTER COLOUR PANTS](https://vestadonna.gr/products/ester-colour-pants): Ψηλόμεσο φαρδύ κροπ παντελόνι με ξέφτια κάτω. Δωρεάν μεταφορικά για παραγγελίες άνω των 80 ευρώ.
-  Updated: 2026-12-14T23:53:38Z
+  Updated: 2026-12-17T12:47:37Z
   Vendor: Sac & Co
   Product Type: Παντελόνια
   Availability: Available
@@ -511,7 +511,7 @@
     Image: https://cdn.shopify.com/s/files/1/0515/3472/5314/products/White.jpg?v=1665156159
     Price: 39,90 € EUR
 - [Vesta Donna | Christy Slouchy](https://vestadonna.gr/products/christy-slouchy): Παντελόνι εφαρμοστό στη μέση, φαρδαίνει στα μπατζάκια και κλείνει στο τελείωμα. Δωρεάν μεταφορικά για παραγγελίες άνω των 80 ευρώ.
-  Updated: 2026-12-14T23:53:36Z
+  Updated: 2026-12-17T12:47:16Z
   Vendor: Sac & Co
   Product Type: Παντελόνια
   Availability: Available
@@ -533,7 +533,7 @@
     Image: https://cdn.shopify.com/s/files/1/0515/3472/5314/products/Peach.jpg?v=1665155989
     Price: 35,00 € EUR
 - [Vesta Donna | Diana Denim](https://vestadonna.gr/products/diana-denim): Παντελόνι denim εφαρμοστό στη μέση και άνετο στο υπόλοιπο σώμα με μήκος 7/8. Δωρεάν μεταφορικά για παραγγελίες άνω των 80 ευρώ.
-  Updated: 2026-12-14T23:53:37Z
+  Updated: 2026-12-17T12:47:25Z
   Vendor: Sac & Co
   Product Type: Παντελόνια
   Availability: Available
@@ -579,7 +579,7 @@
     Image: https://cdn.shopify.com/s/files/1/0515/3472/5314/products/RoyalBlue_022da1aa-e93b-48b0-8cb0-ea9f162928b1.jpg?v=1665156099
     Price: 39,90 € EUR
 - [Vesta Donna | Christine Denim](https://vestadonna.gr/products/christine-denim): Ψηλόμεσο denim bootcut παντελόνι. Δωρεάν μεταφορικά για παραγγελίες άνω των 80 ευρώ.
-  Updated: 2026-12-14T23:53:37Z
+  Updated: 2026-12-17T12:47:15Z
   Vendor: Sac & Co
   Product Type: Παντελόνια
   Availability: Available
@@ -617,7 +617,7 @@
     Image: https://cdn.shopify.com/s/files/1/0515/3472/5314/products/White_32e025b1-cf0d-468e-9f4f-9c9d6763e729.jpg?v=1665155979
     Price: 39,90 € EUR
 - [Vesta Donna | Thelma Denim](https://vestadonna.gr/products/thelma-denim): Κοντό σορτς σε denim. Δωρεάν μεταφορικά για παραγγελίες άνω των 80 ευρώ.
-  Updated: 2026-12-14T23:53:37Z
+  Updated: 2026-12-17T12:50:39Z
   Vendor: Sac & Co
   Product Type: Shorts
   Availability: Available
@@ -663,7 +663,7 @@
     Image: https://cdn.shopify.com/s/files/1/0515/3472/5314/products/IMG_7963.jpg?v=1665157206
     Price: 34,50 € EUR
 - [Vesta Donna | Olivia Denim](https://vestadonna.gr/products/olivia-denim): Ψηλόμεσο σορτς σε denim με μπατζάκια με ξέφτια. Δωρεάν μεταφορικά για παραγγελίες άνω των 80 ευρώ.
-  Updated: 2026-12-14T23:53:37Z
+  Updated: 2026-12-17T12:49:59Z
   Vendor: Sac & Co
   Product Type: Shorts
   Availability: Available
@@ -689,7 +689,7 @@
     Image: https://cdn.shopify.com/s/files/1/0515/3472/5314/products/Peach_ec75054b-cf87-4369-95e1-7ab47fc0607e.jpg?v=1747140708
     Price: 34,50 € EUR
 - [Vesta Donna | ZURI DRESS](https://vestadonna.gr/products/zuri-dress): Maxi φόρεμα σε βαμβάκι με μανίκια 3/4 σε κεντημένο ύφασμα. Άνοιγμα στη μέση και δεσίματα με κορδόνια. Δωρεάν μεταφορικά για παραγγελίες άνω των 80 ευρώ.
-  Updated: 2026-12-14T23:53:38Z
+  Updated: 2026-12-17T12:51:06Z
   Vendor: Nema
   Product Type: Φόρεμα
   Availability: Available
@@ -703,7 +703,7 @@
     Image: https://cdn.shopify.com/s/files/1/0515/3472/5314/products/UntitledSession4664.jpg?v=1665157365
     Price: 57,00 € EUR
 - [Vesta Donna | BLOOM LIME DRESS](https://vestadonna.gr/products/bloom-lime-dress): Φόρεμα σε λεπτό φούτερ, φαρδύ στο πάνω μέρος και κρουαζέ με σούρα στη φούστα. Δωρεάν μεταφορικά για παραγγελίες άνω των 80 ευρώ.
-  Updated: 2026-12-03T22:07:12Z
+  Updated: 2026-12-17T12:46:59Z
   Vendor: Never on Sunday
   Product Type: Φόρεμα
   Availability: Available
@@ -721,7 +721,7 @@
     Image: https://cdn.shopify.com/s/files/1/0515/3472/5314/products/neveronsunday16917.jpg?v=1665155877
     Price: 23,50 € EUR
 - [Vesta Donna | VELMA DRESS](https://vestadonna.gr/products/velma-dress): Κρουαζέ πουκαμισοφόρεμα σε σατέν, με πέτο, κοντά μανίκια και δέσιμο με τη ζώνη. Δωρεάν μεταφορικά για παραγγελίες άνω των 80 ευρώ.
-  Updated: 2026-12-14T23:53:38Z
+  Updated: 2026-12-17T12:50:49Z
   Vendor: Never on Sunday
   Product Type: Φόρεμα
   Availability: Available
@@ -733,7 +733,7 @@
     Availability: Available
     Price: 40,50 € EUR
 - [Vesta Donna | SKARA DRESS](https://vestadonna.gr/products/skara-dress): Midi βαμβακερό φόρεμα με δεσίματα στην πλάτη. Δωρεάν μεταφορικά για παραγγελίες άνω των 80 ευρώ.
-  Updated: 2026-12-14T23:53:40Z
+  Updated: 2026-12-17T12:50:28Z
   Vendor: Never on Sunday
   Product Type: Φόρεμα
   Availability: Available
@@ -747,7 +747,7 @@
     Image: https://cdn.shopify.com/s/files/1/0515/3472/5314/products/neveronsunday19284.jpg?v=1665157103
     Price: 40,50 € EUR
 - [FLASH PANTS | Vesta Donna](https://vestadonna.gr/products/flash-pants): Παντελόνι που επανωτίζει εμπρός στο καβάλο, στενεύει κάτω και έχει πλα'ι'νές τσέπες. Δωρεάν μεταφορικά για παραγγελίες άνω των 80 ευρώ.
-  Updated: 2026-12-14T23:53:38Z
+  Updated: 2026-12-17T12:47:49Z
   Vendor: Innocent
   Product Type: Παντελόνι
   Availability: Available
@@ -777,7 +777,7 @@
     Image: https://cdn.shopify.com/s/files/1/0515/3472/5314/products/IMG_5650.jpg?v=1665156205
     Price: 27,60 € EUR
 - [Vesta Donna | THIBET SNEAKERS](https://vestadonna.gr/products/thibet-sneakers): Μονόχρωμα sneakers από 100% γνήσιο σουέτ δέρμα, σαν λερωμένο σε κάποια σημεία.  Δωρεάν μεταφορικά για παραγγελίες άνω των 80 ευρώ.
-  Updated: 2026-07-16T04:58:28Z
+  Updated: 2026-12-17T12:50:39Z
   Vendor: Italians
   Product Type: Υποδήματα
   Availability: Available
@@ -795,7 +795,7 @@
     Availability: Available
     Price: 67,50 € EUR
 - [Vesta Donna | SHIRLEY HEELS](https://vestadonna.gr/products/shirley-heels): Παντόφλα σε δέρμα με δύο λουράκια που δένουν με velcro. Ύψος τακουνιού 10 εκ. Κομψή και πολύ άνετη. Δωρεάν μεταφορικά για παραγγελίες άνω των 80 ευρώ.
-  Updated: 2026-12-14T23:53:39Z
+  Updated: 2026-12-17T12:50:23Z
   Vendor: Mille Luci
   Product Type: Υποδήματα
   Availability: Available
@@ -816,7 +816,7 @@
     Availability: Available
     Price: 40,00 € EUR
 - [Vesta Donna | MARGOT HEELS](https://vestadonna.gr/products/margot-heels): Παντόφλα σε δέρμα με δύο λουράκια που στρυφογυρίζουν. Ύψος τακουνιού 10 εκ. Κομψή και πολύ άνετη. Δωρεάν μεταφορικά για παραγγελίες άνω των 80 ευρώ.
-  Updated: 2026-12-14T23:53:39Z
+  Updated: 2026-12-17T12:49:14Z
   Vendor: Mille Luci
   Product Type: Υποδήματα
   Availability: Available
@@ -837,7 +837,7 @@
     Availability: Available
     Price: 40,00 € EUR
 - [Vesta Donna | TRANSFORMATION BIKINI](https://vestadonna.gr/products/transformation-bikini): Μπικίνι με ιδιαίτερο τύπωμα. Δωρεάν μεταφορικά για παραγγελίες άνω των 80 ευρώ.
-  Updated: 2026-12-14T23:53:40Z
+  Updated: 2026-12-17T12:50:41Z
   Vendor: Peace & Chaos
   Product Type: Μαγιώ
   Availability: Available
@@ -849,7 +849,7 @@
     Availability: Available
     Price: 25,80 € EUR
 - [Vesta Donna | OMBERSLEY SET](https://vestadonna.gr/products/ombersley-set): Σετ με καρώ παιχνίδια. Τοπ με έντονο μπούστο και σορτς με βολάν στο τελείωμα. Δωρεάν μεταφορικά για παραγγελίες άνω των 80 ευρώ.
-  Updated: 2026-12-14T23:53:40Z
+  Updated: 2026-12-17T12:50:00Z
   Vendor: Peace & Chaos
   Product Type: Σετ
   Availability: Available
@@ -861,7 +861,7 @@
     Availability: Not Available
     Price: 45,90 € EUR
 - [Vesta Donna | DOMINOS DRESS](https://vestadonna.gr/products/coralia-dress): Midi στραπλες φόρεμα με σφηκοφωλιά στο πάνω μέρος και άνοιγμα στη μέση  με λάστιχο. Δωρεάν μεταφορικά για παραγγελίες άνω των 80 ευρώ.
-  Updated: 2026-12-14T23:53:42Z
+  Updated: 2026-12-17T12:47:19Z
   Vendor: Milla
   Product Type: Φορέματα
   Availability: Available
@@ -891,7 +891,7 @@
     Image: https://cdn.shopify.com/s/files/1/0515/3472/5314/products/IMG_8454.jpg?v=1665156021
     Price: 41,70 € EUR
 - [Vesta Donna | POSTCARD BIKINI](https://vestadonna.gr/products/postcard-bikini): Μπικίνι με ιδιαίτερα τυπώματα και μπουστάκι στο πάνω μέρος. Δωρεάν μεταφορικά για παραγγελίες άνω των 80 ευρώ.
-  Updated: 2026-12-14T23:53:41Z
+  Updated: 2026-12-17T12:50:08Z
   Vendor: Peace & Chaos
   Product Type: Μαγιώ
   Availability: Available
@@ -903,7 +903,7 @@
     Availability: Available
     Price: 25,80 € EUR
 - [Vesta Donna | ELLA PANTS](https://vestadonna.gr/products/ella-pants): Παντελόνι σε φαρδιά γραμμή. Δωρεάν μεταφορικά για παραγγελίες άνω των 80 ευρώ.
-  Updated: 2026-12-01T19:23:34Z
+  Updated: 2026-12-17T12:47:33Z
   Vendor: Nema
   Product Type: Παντελόνι
   Availability: Available
@@ -932,38 +932,8 @@
     Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/0515/3472/5314/products/8DB5F9CF-0406-420B-A67F-8F3AFA3AB81D_1_1.jpg?v=1665156145
     Price: 35,00 € EUR
-- [Vesta Donna | BLAIR TOP](https://vestadonna.gr/products/blair-top): Σατέν πουκάμισο με φαρδιά μανίκια και δέσιμο στον λαιμό. Δωρεάν μεταφορικά για παραγγελίες άνω των 80 ευρώ.
-  Updated: 2026-07-18T10:17:52Z
-  Vendor: Nema
-  Product Type: Πουκάμισο
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0515/3472/5314/products/IMG_0760_1.jpg?v=1670671455
-  - [SMALL / ΦΟΥΞΙΑ](https://vestadonna.gr/products/blair-top?variant=43244248760573)
-    Availability: Not Available
-    Image: https://cdn.shopify.com/s/files/1/0515/3472/5314/products/IMG_0760_1.jpg?v=1670671455
-    Price: 83,30 € EUR
-  - [SMALL / LIME](https://vestadonna.gr/products/blair-top?variant=43244248727805)
-    Availability: Not Available
-    Image: https://cdn.shopify.com/s/files/1/0515/3472/5314/products/5F9A9693.jpg?v=1670671455
-    Price: 83,30 € EUR
-  - [MEDIUM / ΦΟΥΞΙΑ](https://vestadonna.gr/products/blair-top?variant=43244248858877)
-    Availability: Not Available
-    Image: https://cdn.shopify.com/s/files/1/0515/3472/5314/products/IMG_0760_1.jpg?v=1670671455
-    Price: 83,30 € EUR
-  - [MEDIUM / LIME](https://vestadonna.gr/products/blair-top?variant=43244248826109)
-    Availability: Not Available
-    Image: https://cdn.shopify.com/s/files/1/0515/3472/5314/products/5F9A9693.jpg?v=1670671455
-    Price: 83,30 € EUR
-  - [LARGE / ΦΟΥΞΙΑ](https://vestadonna.gr/products/blair-top?variant=43244248957181)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0515/3472/5314/products/IMG_0760_1.jpg?v=1670671455
-    Price: 83,30 € EUR
-  - [LARGE / LIME](https://vestadonna.gr/products/blair-top?variant=43244248924413)
-    Availability: Not Available
-    Image: https://cdn.shopify.com/s/files/1/0515/3472/5314/products/5F9A9693.jpg?v=1670671455
-    Price: 83,30 € EUR
 - [Vesta Donna | GISELLE JUMPSUIT](https://vestadonna.gr/products/giselle-jumpsuit): Ολόσωμη φόρμα σε παγιέτα. Δωρεάν μεταφορικά για παραγγελίες άνω των 80 ευρώ.
-  Updated: 2026-12-01T19:23:22Z
+  Updated: 2026-12-17T12:48:03Z
   Vendor: Nema
   Product Type: Ολόσωμη Φόρμα
   Availability: Available
@@ -978,7 +948,7 @@
     Availability: Available
     Price: 86,40 € EUR
 - [Vesta Donna | FIONNA PANTS](https://vestadonna.gr/products/fionna-pants): Βελούδινη φαρδιά παντελόνα. Σταθερό ύφασμα, πλα'ι'νές τσέπες και πλα'ι'νό κρυφό φερμουάρ. Δωρεάν μεταφορικά για παραγγελίες άνω των 80 ευρώ.
-  Updated: 2026-11-19T13:53:29Z
+  Updated: 2026-12-17T12:47:48Z
   Vendor: Nema
   Product Type: Παντελόνι
   Availability: Available
@@ -993,7 +963,7 @@
     Availability: Not Available
     Price: 35,60 € EUR
 - [Vesta Donna | CARA DRESS](https://vestadonna.gr/products/cara-dress): Midi φόρεμα σε ιδιαίτερο υλικό με 3/4 μανίκια με σούρα και σχέδιο με δέσιμο στη μέση. Δωρεάν μεταφορικά για παραγγελίες άνω των 80 ευρώ.
-  Updated: 2026-11-29T18:54:04Z
+  Updated: 2026-12-17T12:47:09Z
   Vendor: Never on Sunday
   Product Type: Φορέματα
   Availability: Available
@@ -1008,7 +978,7 @@
     Availability: Not Available
     Price: 53,40 € EUR
 - [Vesta Donna | ADANTE PANTS](https://vestadonna.gr/products/jersey-pants): Βελουτέ παντελόνι σε ίσια γραμμή. Λάστιχο στη μέση. Δωρεάν μεταφορικά για παραγγελίες άνω των 80 ευρώ.
-  Updated: 2026-11-24T03:16:57Z
+  Updated: 2026-12-17T12:46:40Z
   Vendor: Moutaki
   Product Type: Παντελόνι
   Availability: Available
@@ -1050,7 +1020,7 @@
     Image: https://cdn.shopify.com/s/files/1/0515/3472/5314/files/IMG_20231214_140402_1.jpg?v=1702557504
     Price: 29,00 € EUR
 - [Vesta Donna | SERENA TOP](https://vestadonna.gr/products/serena-top-1): Κοντό πουκάμισο σε γραμμή από σακάκι. Κρουαζέ κούμπωμα και πλούσια μανίκια. Δωρεάν μεταφορικά για παραγγελίες άνω των 80 ευρώ.
-  Updated: 2026-12-01T19:23:22Z
+  Updated: 2026-12-17T12:50:20Z
   Vendor: Nema
   Product Type: Πουκάμισο
   Availability: Available
@@ -1080,7 +1050,7 @@
     Image: https://cdn.shopify.com/s/files/1/0515/3472/5314/files/IMG_20231215_144722_1.jpg?v=1702647714
     Price: 35,00 € EUR
 - [Vesta Donna | GARNET JACKET](https://vestadonna.gr/products/garnet-jacket): Αρκετά μακρύ μπουφάν από αδιάβροχο και οικολογική γούνα. Έξτρα κουκούλα. Δωρεάν μεταφορικά για παραγγελίες άνω των 80 ευρώ.
-  Updated: 2026-11-25T01:40:38Z
+  Updated: 2026-12-17T12:47:59Z
   Vendor: URBANCODE & VEGANCODE
   Product Type: Μπουφάν
   Availability: Available
@@ -1095,7 +1065,7 @@
     Availability: Not Available
     Price: 258,30 € EUR
 - [Vesta Donna |  GSTAAD BLACK BOOTS](https://vestadonna.gr/products/gstaad-black-boots): Μποτάκια σε δέρμα και γυαλιστερό ύφασμα με ιδιαίτερη σόλα και πολύ άνετο πάτημα. Δωρεάν μεταφορικά για παραγγελίες άνω των 80 ευρώ.
-  Updated: 2026-12-02T17:35:19Z
+  Updated: 2026-12-17T12:48:07Z
   Vendor: Mille Luci
   Product Type: Υποδήματα
   Availability: Available
@@ -1116,7 +1086,7 @@
     Availability: Available
     Price: 79,00 € EUR
 - [Vesta Donna |  GENEVA BLACK BOOTS](https://vestadonna.gr/products/geneva-black-boots): Μποτάκια σε δέρμα και γυαλιστερό ύφασμα με ιδιαίτερη σόλα και πολύ άνετο πάτημα. Δωρεάν μεταφορικά για παραγγελίες άνω των 80 ευρώ.
-  Updated: 2026-12-02T17:35:20Z
+  Updated: 2026-12-17T12:48:00Z
   Vendor: Mille Luci
   Product Type: Υποδήματα
   Availability: Available
@@ -1137,7 +1107,7 @@
     Availability: Not Available
     Price: 69,00 € EUR
 - [Vesta Donna | FIRENZE BOOTS](https://vestadonna.gr/products/firenze-boots): Δερμάτινες μπότες με ιδιαίτερη διπλή φιάπα. Ύψος τακουνιού 12 εκ και φιάπας 4 εκ. Δωρεάν μεταφορικά για παραγγελίες άνω των 80 ευρώ.
-  Updated: 2026-12-02T17:50:18Z
+  Updated: 2026-12-17T12:47:48Z
   Vendor: Mille Luci
   Product Type: Υποδήματα
   Availability: Available
@@ -1158,7 +1128,7 @@
     Availability: Not Available
     Price: 89,00 € EUR
 - [Vesta Donna | ARMOUR DRESS](https://vestadonna.gr/products/armour-dress): Mini μακρυμάνικο φόρεμα σε ιδιαίτερο γυαλιστερό ύφασμα. Έχει δικό του ζωνάκι από το ίδιο ύφασμα. Δωρεάν μεταφορικά για παραγγελίες άνω των 80 ευρώ.
-  Updated: 2026-11-30T21:58:07Z
+  Updated: 2026-12-17T12:46:52Z
   Vendor: Peace & Chaos
   Product Type: Φορέματα
   Availability: Available
@@ -1173,7 +1143,7 @@
     Availability: Not Available
     Price: 45,00 € EUR
 - [Vesta Donna | GLORY TOP](https://vestadonna.gr/products/glory-top): Τιραντάκι σε παγιέτα. Χυτό ύφασμα σε εβαζέ γραμμή. Δωρεάν μεταφορικά για παραγγελίες άνω των 80 ευρώ.
-  Updated: 2026-12-01T19:23:23Z
+  Updated: 2026-12-17T12:48:05Z
   Vendor: Innocent
   Product Type: Τοπ
   Availability: Available
@@ -1188,7 +1158,7 @@
     Availability: Not Available
     Price: 27,60 € EUR
 - [Vesta Donna | PERLA DRESS](https://vestadonna.gr/products/perla-dresss): Maxi κρουαζέ φόρεμα με τιράντες. Ανάλαφρο χυτό ύφασμα. Δωρεάν μεταφορικά για παραγγελίες άνω των 80 ευρώ.
-  Updated: 2026-11-19T13:53:28Z
+  Updated: 2026-12-17T12:50:06Z
   Vendor: Nema
   Product Type: Φορέματα
   Availability: Available
@@ -1203,7 +1173,7 @@
     Availability: Not Available
     Price: 79,00 € EUR
 - [Vesta Donna | IVA DRESS](https://vestadonna.gr/products/iva-dress): Midi πουκαμισοφόρεμα σε παιχνίδι διαφορετικών τυπωμάτων. Ανάλαφρο φίνο ύφασμα και εξαιρετικά χρώματα. Δωρεάν μεταφορικά για παραγγελίες άνω των 80 ευρώ.
-  Updated: 2026-12-01T19:23:26Z
+  Updated: 2026-12-17T12:48:25Z
   Vendor: Nema
   Product Type: Φορέματα
   Availability: Available
@@ -1218,7 +1188,7 @@
     Availability: Available
     Price: 53,70 € EUR
 - [Vesta Donna | BANAN SET](https://vestadonna.gr/products/banan-set): Μακρύ εμπριμέ κιμονό και σατέν μακριά παντελόνα σε ανετη γραμμη με ιδιαίτερα τυπώματα και εξαιρετικά χρώματα σε αιθέριο ύφασμα. Δωρεάν μεταφορικά για παραγγελίες άνω των 80 ευρώ.
-  Updated: 2026-12-14T23:53:42Z
+  Updated: 2026-12-17T12:46:55Z
   Vendor: Nema
   Product Type: Σετ - Σύνολα
   Availability: Available
@@ -1236,7 +1206,7 @@
     Image: https://cdn.shopify.com/s/files/1/0515/3472/5314/products/LookbookSS23Photos_329_35cea6d0-c757-4399-9696-d61bc77a9e16.jpg?v=1676397738
     Price: 119,00 € EUR
 - [Vesta Donna | ARDEIDAE PANTS](https://vestadonna.gr/products/ardeidae-pants): Κροπ παντελόνι με ένα εξαιρετικό τύπωμα από ερωδιούς. Δωρεάν μεταφορικά για παραγγελίες άνω των 80 ευρώ.
-  Updated: 2026-11-19T11:12:59Z
+  Updated: 2026-12-17T12:46:50Z
   Vendor: Moutaki
   Product Type: Παντελόνι
   Availability: Available
@@ -1254,7 +1224,7 @@
     Availability: Not Available
     Price: 31,60 € EUR
 - [Vesta Donna | AIOLOS SET](https://vestadonna.gr/products/aiolos-set): Σετ από αμάνικο κροπ τοπ και κρουαζέ φούστα σε αέρινο ματ ύφασμα. Δωρεάν μεταφορικά για παραγγελίες άνω των 80 ευρώ.
-  Updated: 2026-11-25T01:40:38Z
+  Updated: 2026-12-17T12:46:41Z
   Vendor: Moutaki
   Product Type: Set
   Availability: Available
@@ -1284,7 +1254,7 @@
     Image: https://cdn.shopify.com/s/files/1/0515/3472/5314/products/IMG_5554.jpg?v=1682004768
     Price: 47,20 € EUR
 - [Vesta Donna | ARDEIDAE KNOT DRESS](https://vestadonna.gr/products/ardeidae-knot-dress): Μακρύ φόρεμα με ντεκολτέ και ένα εξαιρετικό τύπωμα από ερωδιούς. Δωρεάν μεταφορικά για παραγγελίες άνω των 80 ευρώ.
-  Updated: 2026-11-19T11:13:00Z
+  Updated: 2026-12-17T12:46:50Z
   Vendor: Moutaki
   Product Type: Φόρεμα
   Availability: Available
@@ -1299,7 +1269,7 @@
     Availability: Not Available
     Price: 63,60 € EUR
 - [Vesta Donna | TIE-DYE DRESS](https://vestadonna.gr/products/tie-dye-dress): Μακρύ φόρεμα σε ένα ύφασμα που θυμίζει tie-dye τεχνική τυπώματος από καλλιτέχνη. Δωρεάν μεταφορικά για παραγγελίες άνω των 80 ευρώ.
-  Updated: 2026-11-19T11:13:00Z
+  Updated: 2026-12-17T12:50:40Z
   Vendor: Moutaki
   Product Type: Φόρεμα
   Availability: Available
@@ -1313,7 +1283,7 @@
     Image: https://cdn.shopify.com/s/files/1/0515/3472/5314/products/moutaki05-06-222856.jpg?v=1679177580
     Price: 59,60 € EUR
 - [Vesta Donna | CRAFTY DRESS](https://vestadonna.gr/products/patritsia-dress): Μακρύ εξώπλατο φόρεμα με μεγάλο βολάν.  Δωρεάν μεταφορικά για παραγγελίες άνω των 80 ευρώ.
-  Updated: 2026-11-19T11:13:00Z
+  Updated: 2026-12-17T12:50:05Z
   Vendor: Moutaki
   Product Type: Φόρεμα
   Availability: Available
@@ -1328,7 +1298,7 @@
     Availability: Available
     Price: 59,60 € EUR
 - [Vesta Donna | PLEASE TOP](https://vestadonna.gr/products/please-top): Βαμβακερό τοπ με έντονο στοιχείο τις βάτες στους ώμους. Δωρεάν μεταφορικά για παραγγελίες άνω των 80 ευρώ.
-  Updated: 2026-11-18T14:28:51Z
+  Updated: 2026-12-17T12:50:07Z
   Vendor: Innocent
   Product Type: Τοπ
   Availability: Available
@@ -1370,7 +1340,7 @@
     Image: https://cdn.shopify.com/s/files/1/0515/3472/5314/products/IMG_4917.jpg?v=1679570685
     Price: 19,90 € EUR
 - [Vesta Donna | RINA PANTS](https://vestadonna.gr/products/rina-pants): Denim παντελόνι σε ελαστικό ύφασμα.  Δωρεάν μεταφορικά για παραγγελίες άνω των 80 ευρώ.
-  Updated: 2026-07-18T05:21:41Z
+  Updated: 2026-12-17T12:50:13Z
   Vendor: Sac & Co
   Product Type: Παντελόνι
   Availability: Available
@@ -1388,7 +1358,7 @@
     Availability: Available
     Price: 42,50 € EUR
 - [Vesta Donna | CAMELIA ZIP PANTS](https://vestadonna.gr/products/camelia-zip-pants): Denim παντελόνι σε κροπ μήκος. Σκισίματα στα πατζάκια και ξέφτια στο τελείωμα.  Δωρεάν μεταφορικά για παραγγελίες άνω των 80 ευρώ.
-  Updated: 2026-12-14T23:53:41Z
+  Updated: 2026-12-17T12:47:08Z
   Vendor: Sac & Co
   Product Type: Παντελόνι
   Availability: Available
@@ -1406,7 +1376,7 @@
     Availability: Not Available
     Price: 44,00 € EUR
 - [Vesta Donna | CELENA PANTS](https://vestadonna.gr/products/celena-pants): Denim παντελόνι σε φαρδιά γραμμή με μεγάλα σκισίματα. Παντελόνι με ιδιαίτερη προσωπικότητα που θα λατρέψεις να φοράς. Δωρεάν μεταφορικά για παραγγελίες άνω των 80 ευρώ.
-  Updated: 2026-07-17T06:20:25Z
+  Updated: 2026-12-17T12:47:11Z
   Vendor: Sac & Co
   Product Type: Παντελόνι
   Availability: Available
@@ -1424,7 +1394,7 @@
     Availability: Available
     Price: 45,00 € EUR
 - [Vesta Donna | MIRELLA LONG TOP(DRESS)](https://vestadonna.gr/products/mirella-long-top): Μακρύ τοπ-φόρεμα με εξαιρετικά laserprint τυπώματα σε όλη την επιφάνεια του ρούχου. Δωρεάν μεταφορικά για παραγγελίες άνω των 80 ευρώ.
-  Updated: 2026-12-14T23:53:41Z
+  Updated: 2026-12-17T12:49:30Z
   Vendor: Cutcuutur
   Product Type: Τοπ
   Availability: Available
@@ -1439,7 +1409,7 @@
     Availability: Not Available
     Price: 105,00 € EUR
 - [Vesta Donna | MIRELLA BLACK LONG TOP(DRESS)](https://vestadonna.gr/products/mirella-long-topdress): Μακρύ τοπ-φόρεμα με εξαιρετικά laserprint τυπώματα σε όλη την επιφάνεια του ρούχου. Δωρεάν μεταφορικά για παραγγελίες άνω των 80 ευρώ.
-  Updated: 2026-12-14T23:53:41Z
+  Updated: 2026-12-17T12:49:29Z
   Vendor: Cutcuutur
   Product Type: Τοπ
   Availability: Available
@@ -1454,7 +1424,7 @@
     Availability: Available
     Price: 105,00 € EUR
 - [Vesta Donna | SEASHELL LONG DRESS](https://vestadonna.gr/products/seashell-long-dress): Εξώπλατο μακρύ φόρεμα με εξαιρετικά καλοκαιρινά τυπώματα.  Δωρεάν μεταφορικά για παραγγελίες άνω των 80 ευρώ.
-  Updated: 2026-11-19T11:13:00Z
+  Updated: 2026-12-17T12:50:19Z
   Vendor: Moutaki
   Product Type: Φορέματα
   Availability: Available
@@ -1476,7 +1446,7 @@
     Image: https://cdn.shopify.com/s/files/1/0515/3472/5314/products/IMG_5340.jpg?v=1681144647
     Price: 51,60 € EUR
 - [Vesta Donna | SEASHELL LONG DRESS A LINE](https://vestadonna.gr/products/seashell-long-dress-a-line): Maxi αμάνικο φόρεμα με εξαιρετικά καλοκαιρινά τυπώματα.  Δωρεάν μεταφορικά για παραγγελίες άνω των 80 ευρώ.
-  Updated: 2026-11-19T11:13:01Z
+  Updated: 2026-12-17T12:50:19Z
   Vendor: Moutaki
   Product Type: Φορέματα
   Availability: Available
@@ -1494,7 +1464,7 @@
     Availability: Not Available
     Price: 63,60 € EUR
 - [Vesta Donna | SEASHELL ONE SHOULDER DRESS](https://vestadonna.gr/products/seashell-one-shoulder-dress): Maxi φόρεμα με έναν ώμο και εξαιρετικά καλοκαιρινά τυπώματα. Δωρεάν μεταφορικά για παραγγελίες άνω των 80 ευρώ.
-  Updated: 2026-11-19T11:13:01Z
+  Updated: 2026-12-17T12:50:19Z
   Vendor: Moutaki
   Product Type: Φορέματα
   Availability: Available
@@ -1516,7 +1486,7 @@
     Image: https://cdn.shopify.com/s/files/1/0515/3472/5314/products/IMG_5338.jpg?v=1681144109
     Price: 71,60 € EUR
 - [Vesta Donna | NASTAZIA ONE SLEEVE DRESS](https://vestadonna.gr/products/nastazia-one-sleeve-dress): Maxi φόρεμα με έναν ώμο σε αέρινο ύφασμα. Δωρεάν μεταφορικά για παραγγελίες άνω των 80 ευρώ.
-  Updated: 2026-11-19T11:13:01Z
+  Updated: 2026-12-17T12:49:43Z
   Vendor: Moutaki
   Product Type: Φορέματα
   Availability: Available
@@ -1538,7 +1508,7 @@
     Image: https://cdn.shopify.com/s/files/1/0515/3472/5314/products/IMG_5344.jpg?v=1681146240
     Price: 43,60 € EUR
 - [Vesta Donna | ARDEIDAE SHORT DRESS](https://vestadonna.gr/products/ardeidae-short-dress): Κοντό φόρεμα με βολάν και ένα εξαιρετικό τύπωμα από ερωδιούς. Δωρεάν μεταφορικά για παραγγελίες άνω των 80 ευρώ.
-  Updated: 2026-12-14T23:53:44Z
+  Updated: 2026-12-17T12:46:50Z
   Vendor: Moutaki
   Product Type: Φόρεμα
   Availability: Available
@@ -1552,7 +1522,7 @@
     Image: https://cdn.shopify.com/s/files/1/0515/3472/5314/files/moutaki05-06-223198_2.jpg?v=1735914317
     Price: 39,60 € EUR
 - [Vesta Donna | ARDEIDAE WRAP DRESS](https://vestadonna.gr/products/ardeidae-wrap-dress): Midi κρουαζέ φόρεμα με ένα εξαιρετικό τύπωμα από ερωδιούς. Δωρεάν μεταφορικά για παραγγελίες άνω των 80 ευρώ.
-  Updated: 2026-11-19T11:13:01Z
+  Updated: 2026-12-17T12:46:50Z
   Vendor: Moutaki
   Product Type: Φόρεμα
   Availability: Available
@@ -1566,7 +1536,7 @@
     Image: https://cdn.shopify.com/s/files/1/0515/3472/5314/files/moutakilookkbook1940_1.jpg?v=1735913973
     Price: 59,60 € EUR
 - [Vesta Donna | FRANCIS FLATFORM](https://vestadonna.gr/products/francis-flatform): Μια εντυπωσιακή μεταλλική πλατφόρμα που συνδυάζει την εκκεντρικότητα και την άνεση. Δωρεάν μεταφορικά για παραγγελίες άνω των 80 ευρώ.
-  Updated: 2026-12-14T23:53:41Z
+  Updated: 2026-12-17T12:47:56Z
   Vendor: Mille Luci
   Product Type: Υποδήματα
   Availability: Available
@@ -1612,7 +1582,7 @@
     Image: https://cdn.shopify.com/s/files/1/0515/3472/5314/files/IMG_5753.jpg?v=1682445728
     Price: 39,00 € EUR
 - [Vesta Donna | FEDERICA DRESS](https://vestadonna.gr/products/federica-dress): Μακρύ φόρεμα με έναν ώμο. Τόσο απλό και τόσο επιβλητικό συγχρόνως. Δωρεάν μεταφορικά για παραγγελίες άνω των 80 ευρώ.
-  Updated: 2026-11-19T11:13:01Z
+  Updated: 2026-12-17T12:47:43Z
   Vendor: Moutaki
   Product Type: Φόρεμα
   Availability: Available
@@ -1626,7 +1596,7 @@
     Image: https://cdn.shopify.com/s/files/1/0515/3472/5314/products/moutakilookkbook1544.jpg?v=1682007537
     Price: 47,60 € EUR
 - [Vesta Donna | KATERINA DRESS](https://vestadonna.gr/products/katerina-dress): Πλεκτό φόρεμα σε midi μήκος και με κοψίματα που τραβάνε τα βλέματα! Θηλυκό και κομψό συγχρόνως. Δωρεάν μεταφορικά για παραγγελίες άνω των 80 ευρώ.
-  Updated: 2026-11-19T11:13:01Z
+  Updated: 2026-12-17T12:48:42Z
   Vendor: Moutaki
   Product Type: Φόρεμα
   Availability: Available
@@ -1639,7 +1609,7 @@
     Availability: Available
     Price: 51,60 € EUR
 - [Vesta Donna | PURITY STRAPLESS DRESS](https://vestadonna.gr/products/purity-strapless-dress): Μακρύ στράπλες φόρεμα σε πλούσια γραμμή και κομψή αισθητική. Δωρεάν μεταφορικά για παραγγελίες άνω των 80 ευρώ.
-  Updated: 2026-11-19T14:13:55Z
+  Updated: 2026-12-17T12:50:09Z
   Vendor: Milla
   Product Type: Φόρεμα
   Availability: Available
@@ -1661,7 +1631,7 @@
     Image: https://cdn.shopify.com/s/files/1/0515/3472/5314/files/IMG_6698.jpg?v=1686050133
     Price: 44,70 € EUR
 - [Vesta Donna | FLOWERS LONG DRESS](https://vestadonna.gr/products/flowers-long-dress): Μακρύ φόρεμα σε πλούσια γραμμή με ιδιαίτερα τυπώματα σε χρώματα με κομψή αισθητική. Δωρεάν μεταφορικά για παραγγελίες άνω των 80 ευρώ.
-  Updated: 2026-11-19T14:13:56Z
+  Updated: 2026-12-17T12:47:54Z
   Vendor: Milla
   Product Type: Φόρεμα
   Availability: Available
@@ -1685,7 +1655,7 @@
     Availability: Available
     Price: 40,00 € EUR
 - [Vesta Donna | FLOWERS BUSTIER DRESS](https://vestadonna.gr/products/flowers-bustier-dress): Μακρύ φόρεμα σε πλούσια γραμμή με ιδιαίτερα τυπώματα σε χρώματα με κομψή αισθητική. Δωρεάν μεταφορικά για παραγγελίες άνω των 80 ευρώ.
-  Updated: 2026-11-19T14:13:56Z
+  Updated: 2026-12-17T12:47:53Z
   Vendor: Milla
   Product Type: Φόρεμα
   Availability: Available
@@ -1715,7 +1685,7 @@
     Image: https://cdn.shopify.com/s/files/1/0515/3472/5314/files/IMG_5932.jpg?v=1683192164
     Price: 42,00 € EUR
 - [Vesta Donna | OCEAN BUSTIER DRESS](https://vestadonna.gr/products/ocean-bustier-dress): Μακρύ φόρεμα σε πλούσια γραμμή με κομψή αισθητική. Δωρεάν μεταφορικά για παραγγελίες άνω των 80 ευρώ.
-  Updated: 2026-11-19T14:13:56Z
+  Updated: 2026-12-17T12:49:58Z
   Vendor: Milla
   Product Type: Φόρεμα
   Availability: Available
@@ -1730,7 +1700,7 @@
     Availability: Available
     Price: 38,70 € EUR
 - [Vesta Donna | CYNTHIA DRESS](https://vestadonna.gr/products/cynthia-dress): Κοντό φόρεμα με έναν ώμο. Αέρινο και σικάτο συγχρόνως. Δωρεάν μεταφορικά για παραγγελίες άνω των 80 ευρώ.
-  Updated: 2026-12-14T23:53:43Z
+  Updated: 2026-12-17T12:47:22Z
   Vendor: Moutaki
   Product Type: Φόρεμα
   Availability: Available
@@ -1752,7 +1722,7 @@
     Image: https://cdn.shopify.com/s/files/1/0515/3472/5314/files/IMG_6008_1.jpg?v=1683303305
     Price: 39,60 € EUR
 - [Vesta Donna | ONE SHOULDER BODY](https://vestadonna.gr/products/one-shoulder-body): Ολόσωμο μαγιώ-κορμάκι στα γνωστά τυπώματα της εταιρείας. Ένας ώμος και κοψίματα που το απογειώνουν.  Δωρεάν μεταφορικά για παραγγελίες άνω των 80 ευρώ.
-  Updated: 2026-11-19T11:13:02Z
+  Updated: 2026-12-17T12:50:00Z
   Vendor: Moutaki
   Product Type: Μαγιώ
   Availability: Available
@@ -1782,7 +1752,7 @@
     Image: https://cdn.shopify.com/s/files/1/0515/3472/5314/files/moutaki05-06-224316_3.jpg?v=1683310917
     Price: 26,40 € EUR
 - [Vesta Donna | STRIPES BODY](https://vestadonna.gr/products/stripes-body): Ολόσωμο μαγιώ-κορμάκι στα γνωστά τυπώματα της εταιρείας. Κοψίματα στη μέση που το απογειώνουν. Δωρεάν μεταφορικά για παραγγελίες άνω των 80 ευρώ.
-  Updated: 2026-11-19T11:13:02Z
+  Updated: 2026-12-17T12:50:33Z
   Vendor: Moutaki
   Product Type: Μαγιώ
   Availability: Available
@@ -1812,7 +1782,7 @@
     Image: https://cdn.shopify.com/s/files/1/0515/3472/5314/files/IMG_6021_1_1.jpg?v=1683309302
     Price: 26,40 € EUR
 - [Vesta Donna | LUCIANA LIME HEELS](https://vestadonna.gr/products/luciana-lime-heels): Μια παντόφλα με ψηλό, σταθερό τακούνι που το κάνει τόσο εύκολο στο περπάτημα η επίσης ψηλή φιάπα του. Δωρεάν μεταφορικά για παραγγελίες άνω των 80 ευρώ.
-  Updated: 2026-12-14T23:53:41Z
+  Updated: 2026-12-17T12:49:03Z
   Vendor: Mille Luci
   Product Type: Υποδήματα
   Availability: Available
@@ -1833,14 +1803,14 @@
     Availability: Not Available
     Price: 40,00 € EUR
 - [Vesta Donna | FLAME JUMPSUIT](https://vestadonna.gr/products/flame-jumpsuit): Ολόσωμη φόρμα σε σατέν ύφασμα σε ένα πολύ ξεχωριστό σχέδιο. Αέρινη αίσθηση του υφάσματος στο σώμα.  Δωρεάν μεταφορικά για παραγγελίες άνω των 80 ευρώ.
-  Updated: 2026-11-18T14:32:55Z
+  Updated: 2026-12-17T12:47:49Z
   Vendor: Innocent
   Product Type: Ολόσωμη Φόρμα
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0515/3472/5314/files/ChatGPTImage14_2026_04_51_32_._..jpg?v=1784037172
   Price: 51,60 € EUR
 - [Vesta Donna | BLADE TOP](https://vestadonna.gr/products/blade-top): Μπούστο σε εφαρμοστή γραμμή. Αγκαλιάζει ωραία το στήθος χωρίς να το εκθέτει. Δωρεάν μεταφορικά για παραγγελίες άνω των 80 ευρώ.
-  Updated: 2026-11-19T11:13:02Z
+  Updated: 2026-12-17T12:46:59Z
   Vendor: Moutaki
   Product Type: Τοπ
   Availability: Available
@@ -1870,14 +1840,14 @@
     Image: https://cdn.shopify.com/s/files/1/0515/3472/5314/files/moutaki05-06-223136_1.jpg?v=1735913289
     Price: 19,60 € EUR
 - [Vesta Donna | ENDEMIC BEACH TOWEL](https://vestadonna.gr/products/endemic-beach-towel): Αγκαλιάστε την γαλήνη της θάλασσας με μια λαμπερή πετσέτα θαλάσσης, ένα απαραίτητο καλοκαιρινό αξεσουάρ. Δωρεάν μεταφορικά για παραγγελίες άνω των 80 ευρώ.
-  Updated: 2026-12-14T23:53:42Z
+  Updated: 2026-12-17T12:47:36Z
   Vendor: Peace & Chaos
   Product Type: Πετσέτα
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0515/3472/5314/files/S23012E-2.jpg?v=1685031700
   Price: 26,70 € EUR
 - [Vesta Donna | MAGGIA ONE SHOULDER BIKINI](https://vestadonna.gr/products/maggia-one-shoulder-bikini): Η διαρκής αυθεντικότητα αυτού του υφάσματος (που θυμίζει πλεκτό τύπου Missoni) μετατρέπει το μπικίνι σε ένα διαχρονικό κομμάτι. Δωρεάν μεταφορικά για παραγγελίες άνω των 80 ευρώ.
-  Updated: 2026-11-19T11:13:02Z
+  Updated: 2026-12-17T12:49:11Z
   Vendor: Moutaki
   Product Type: Μαγιώ
   Availability: Available
@@ -1889,7 +1859,7 @@
     Availability: Not Available
     Price: 27,60 € EUR
 - [Vesta Donna | NOSTALGIA TOP & SHORTS](https://vestadonna.gr/products/nostalgia-top-shorts): Ένα σετ από έξωμο τοπ και elegant σορτς. Έχει μια ανάλαφρη διάθεση στο πατρόν αλλά και ένα πολύ δυνατό τύπωμα. Δωρεάν μεταφορικά για παραγγελίες άνω των 80 ευρώ.
-  Updated: 2026-12-14T23:53:42Z
+  Updated: 2026-12-17T12:49:55Z
   Vendor: Peace & Chaos
   Product Type: Set
   Availability: Available
@@ -1905,7 +1875,7 @@
     Price: 45,90 € EUR
 - [Vesta Donna | ELIA PANTS](https://vestadonna.gr/products/elia-pants): Εμπριμέ παντελόνι σε ίσια γραμμή με εξαιρετικό στρώσιμο σε μωβ και σομόν αποχρώσεις. 
 Δωρεάν μεταφορικά για παραγγελίες άνω των 80 ευρώ.
-  Updated: 2026-12-01T19:23:24Z
+  Updated: 2026-12-17T12:47:32Z
   Vendor: Nema
   Product Type: Παντελόνι
   Availability: Available
@@ -1926,7 +1896,7 @@
     Availability: Not Available
     Price: 29,00 € EUR
 - [Vesta Donna | MOROCCO MINI DRESS](https://vestadonna.gr/products/morocco-mini-dress): Ενα εμπριμέ μίνι φόρεμα που μας μεταφέρει νοητά σε Μαροκινές γειτονιές και 70's εποχές.Δωρεάν μεταφορικά για παραγγελίες άνω των 80 ευρώ.
-  Updated: 2026-11-30T21:04:33Z
+  Updated: 2026-12-17T12:49:36Z
   Vendor: Moutaki
   Product Type: Φορέματα
   Availability: Available
@@ -1956,7 +1926,7 @@
     Image: https://cdn.shopify.com/s/files/1/0515/3472/5314/files/IMG_9436.jpg?v=1694007037
     Price: 39,60 € EUR
 - [Vesta Donna | MOROCCO PENCIL PANTS](https://vestadonna.gr/products/morocco-pants): Εμπριμέ παντελόνι  σε στενή γραμμή, που μας μεταφέρει νοητά σε Μαροκινές γειτονιές και 70's εποχές. Δωρεάν μεταφορικά για παραγγελίες άνω των 80 ευρώ.
-  Updated: 2026-12-01T19:23:36Z
+  Updated: 2026-12-17T12:49:36Z
   Vendor: Moutaki
   Product Type: Παντελόνι
   Availability: Available
@@ -1994,7 +1964,7 @@
     Image: https://cdn.shopify.com/s/files/1/0515/3472/5314/files/AN-136.jpg?v=1694010756
     Price: 31,60 € EUR
 - [Vesta Donna | MILANI SKIRT](https://vestadonna.gr/products/milani-skirt): Midi cargo φούστα με άνοιγμα μπροστά και αποσπώμενη ζώνη με τσέπη Ιδανική για καθημερινές και όχι μόνο εμφανίσεις.Δωρεάν μεταφορικά για παραγγελίες άνω των 80 ευρώ.
-  Updated: 2026-12-01T19:23:29Z
+  Updated: 2026-12-17T12:49:26Z
   Vendor: Moutaki
   Product Type: Φούστα
   Availability: Available
@@ -2036,7 +2006,7 @@
     Image: https://cdn.shopify.com/s/files/1/0515/3472/5314/files/IMG_20230911_161547_1.jpg?v=1694442317
     Price: 39,60 € EUR
 - [Vesta Donna|GIA SHIRT](https://vestadonna.gr/products/gia-shirt-1): Σατέν μακρυμάνικο πουκάμισο με ελαστική λαιμόκοψη και μεταξένια υφή, σε πολύ δυνατά χρώματα. Δωρεάν μεταφορικά για παραγγελίες άνω των 80 ευρώ.
-  Updated: 2026-12-01T19:23:27Z
+  Updated: 2026-12-17T12:48:00Z
   Vendor: Nema
   Product Type: Πουκάμισο
   Availability: Available
@@ -2075,7 +2045,7 @@
     Image: https://cdn.shopify.com/s/files/1/0515/3472/5314/files/IMG_9289_6d7aaf4a-1ce2-42e2-a300-3ad854a39bef.jpg?v=1694185878
     Price: 44,00 € EUR
 - [Vesta Donna |IVI JEANS](https://vestadonna.gr/products/ivi-jeans): Μακρύ τζιν παντελόνι σε εφαρμοστή γραμμή και μαύρο χρώμα με έντονα ξεβάμματα.   Δωρεάν μεταφορικά για παραγγελίες άνω των 80 ευρώ.
-  Updated: 2026-11-30T21:33:35Z
+  Updated: 2026-12-17T12:47:15Z
   Vendor: Sac & Co
   Product Type: Παντελόνι
   Availability: Available
@@ -2096,7 +2066,7 @@
     Availability: Not Available
     Price: 38,00 € EUR
 - [Vesta Donna | CORAL SET](https://vestadonna.gr/products/coral-set): Παγιετένιο σετ που αποτελείται απο μίνι φούστα με σκίσιμο, σταθερό ζωνάρι με φερμουάρ  και αντίστοιχο κρουαζέ τοπ με φαρδιά μανίκια και λάστιχο στο τελείωμα. Ιδανικό σετ για βραδινές εμφανίσεις!  Δωρεάν μεταφορικά για παραγγελίες άνω των 80 ευρώ.
-  Updated: 2026-11-30T21:24:39Z
+  Updated: 2026-12-17T12:47:19Z
   Vendor: Never on Sunday
   Product Type: Σετ - Σύνολα
   Availability: Available
@@ -2118,7 +2088,7 @@
     Image: https://cdn.shopify.com/s/files/1/0515/3472/5314/files/IMG_9934.jpg?v=1695395690
     Price: 50,00 € EUR
 - [Vesta Donna | PIXIE DRESS](https://vestadonna.gr/products/pixie-dress): Παγιετένιο μίνι φόρεμα με ανοιχτή πλάτη, σε φαρδιά γραμμή με άνετο μανίκι.  Ιδανικό φόρεμα για βραδινές εμφανίσεις!  Δωρεάν μεταφορικά για παραγγελίες άνω των 80 ευρώ.
-  Updated: 2026-11-30T22:14:13Z
+  Updated: 2026-12-17T12:50:07Z
   Vendor: Never on Sunday
   Product Type: Φορέματα
   Availability: Available
@@ -2140,7 +2110,7 @@
     Image: https://cdn.shopify.com/s/files/1/0515/3472/5314/files/IMG_9935.jpg?v=1695395631
     Price: 40,00 € EUR
 - [Vesta Donna | RILEY SET](https://vestadonna.gr/products/riley-set): Παγιετένιο σακάκι με άνετο μανίκι και παντελόνα σε φαρδιά γραμμή. Ιδανικό για εντυπωσιακές εμφανίσεις. Δωρεάν μεταφορικά για παραγγελίες άνω των 80 ευρώ.
-  Updated: 2026-11-26T02:40:04Z
+  Updated: 2026-12-17T12:50:12Z
   Vendor: Nema
   Product Type: Σετ - Σύνολα
   Availability: Available
@@ -2154,7 +2124,7 @@
     Image: https://cdn.shopify.com/s/files/1/0515/3472/5314/files/IMG_20231030_155602_1.jpg?v=1756822038
     Price: 115,00 € EUR
 - [Vesta Donna | CARLA DRESS](https://vestadonna.gr/products/carla-dress): Παγιετένιο μινι φόρεμα με άνοιγμα στο πλάι και ελαφρύ ζιβάνγκο, σε στενή γραμμή. Ένα εντυπωσιακό φόρεμα για βραδινές εμφανίσεις! Δωρεάν μεταφορικά για παραγγελίες άνω των 80 ευρώ.
-  Updated: 2026-11-30T22:15:15Z
+  Updated: 2026-12-17T12:47:10Z
   Vendor: Nema
   Product Type: Φορέματα
   Availability: Available
@@ -2169,7 +2139,7 @@
     Availability: Not Available
     Price: 56,00 € EUR
 - [Vesta Donna | AVA SUIT](https://vestadonna.gr/products/ava-suit): Υφασμάτινο κρεμ κοστούμι με παντελόνι και σακάκι σε στενή γραμμή. Ένα διαχρονικό σετ που δεν πρέπει να λείπει απο καμία ντουλάπα. Δωρεάν μεταφορικά για παραγγελίες άνω των 80 ευρώ.
-  Updated: 2026-11-19T13:53:29Z
+  Updated: 2026-12-17T12:46:54Z
   Vendor: Nema
   Product Type: Σετ - Σύνολα
   Availability: Available
@@ -2199,7 +2169,7 @@
     Availability: Available
     Price: 127,00 € EUR
 - [Vesta Donna | MAYA DRESS](https://vestadonna.gr/products/maya-dress): Βελούδινο μίνι φόρεμα με ιδιαίτερη λαιμόκοψη, ανοιχτή πλάτη, λάστιχο στη μέση και wrapped φούστα. Δωρεάν μεταφορικά για παραγγελίες άνω των 80 ευρώ.
-  Updated: 2026-12-01T19:23:28Z
+  Updated: 2026-12-17T12:49:17Z
   Vendor: Nema
   Product Type: Φορέματα
   Availability: Available
@@ -2215,7 +2185,7 @@
     Price: 40,00 € EUR
 - [Vesta Donna | CHECKED PANTS](https://vestadonna.gr/products/checked-pants): Καρό ψηλόμεσο παντελόνι σε άνετη γραμμή με σταθερή μέση, τσέπες στο πλάι σε γκρι, σιέλ και λευκούς τόνους.
  Δωρεάν μεταφορικά για παραγγελίες άνω των 80 ευρώ
-  Updated: 2026-12-01T19:23:26Z
+  Updated: 2026-12-17T12:47:13Z
   Vendor: Innocent
   Product Type: Παντελόνι
   Availability: Available
@@ -2233,21 +2203,21 @@
     Image: https://cdn.shopify.com/s/files/1/0515/3472/5314/files/DSC_3504_f5129406-96f4-44e4-8901-4c0407c30a36.jpg?v=1696515740
     Price: 39,60 € EUR
 - [Vesta Donna | COMBO BRACELET](https://vestadonna.gr/products/combo-bracelet): Vesta Donna | COMBO BRACELET Χειροποίητο βραχιόλι από ατσάλινους κρίκους σε ένα συνδυασμό χρυσού και ασημένιου. Δωρεάν μεταφορικά για παραγγελίες άνω των 80 ευρώ.
-  Updated: 2026-05-21T16:20:35Z
+  Updated: 2026-12-17T12:47:18Z
   Vendor: Vesta Donna
   Product Type: Βραχιόλι
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0515/3472/5314/files/IMG_20231006_130325_1.jpg?v=1696838476
   Price: 25,00 € EUR
 - [Vesta Donna | HEART BRACELET](https://vestadonna.gr/products/heart-bracelet): Vesta Donna | HEART BRACELET Χειροποίητο βραχιόλι μακραμέ με χρυσή και μπορντό κλωστή και στοιχείο swarovski σε σχήμα καρδιάς. Δωρεάν μεταφορικά για παραγγελίες άνω των 80 ευρώ.
-  Updated: 2026-05-21T16:20:36Z
+  Updated: 2026-12-17T12:48:10Z
   Vendor: Vesta Donna
   Product Type: Βραχιόλι
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0515/3472/5314/files/IMG_20231006_120844_1.jpg?v=1696839253
   Price: 20,00 € EUR
 - [Vesta Donna | VIVIAN BLOUSE](https://vestadonna.gr/products/vivian-blouse): Βαμβακερή μπλούζα με V λαιμόκοψη και λάστιχο στο μανίκι.  Δωρεάν μεταφορικά για παραγγελίες άνω των 80 ευρώ.
-  Updated: 2026-11-19T14:13:56Z
+  Updated: 2026-12-17T12:50:57Z
   Vendor: Milla
   Product Type: Μπλούζα
   Availability: Available
@@ -2262,7 +2232,7 @@
     Availability: Not Available
     Price: 35,60 € EUR
 - [Vesta Donna| LIBRA DRESS](https://vestadonna.gr/products/libra-dress): Μακρύ αμάνικο φόρεμα δερματίνης με βολάν, σούρες στη λαιμόκοψη και ασορτί ζώνη. Ένα ιδιαίτερο φόρεμα που θα εντυπωσιάσει! Δωρεάν μεταφορικά για παραγγελίες άνω των 80€
-  Updated: 2026-11-30T21:36:57Z
+  Updated: 2026-12-17T12:48:55Z
   Vendor: Milla
   Product Type: Φόρεμα
   Availability: Available
@@ -2292,7 +2262,7 @@
     Image: https://cdn.shopify.com/s/files/1/0515/3472/5314/files/B1EE9722-D258-4509-BB0B-B0C72C9C2F7F.jpg?v=1697553820
     Price: 55,60 € EUR
 - [Vesta Donna | DARLA DRESS](https://vestadonna.gr/products/darla-dress-1): Κοντό μακρυμάνικο φόρεμα δερματίνης με φιόγκο στη λαιμόκοψη.  Δωρεάν μεταφορικά για παραγγελίες άνω των 80 ευρώ
-  Updated: 2026-12-14T23:53:42Z
+  Updated: 2026-12-17T12:47:23Z
   Vendor: Milla
   Product Type: Φορέματα
   Availability: Available
@@ -2334,7 +2304,7 @@
     Image: https://cdn.shopify.com/s/files/1/0515/3472/5314/files/IMG_20231017_143723_1.jpg?v=1697545802
     Price: 34,00 € EUR
 - [Vesta Donna | CANDY SET](https://vestadonna.gr/products/candy-set-1): Κοστούμι που ξεχωρίζει για το εξαιρετικό του ύφασμα και στρώσιμο. Δωρεάν μεταφορικά για παραγγελίες άνω των 80 ευρώ.
-  Updated: 2026-11-26T02:40:00Z
+  Updated: 2026-12-17T12:47:09Z
   Vendor: Never on Sunday
   Product Type: Κοστούμι
   Availability: Available
@@ -2350,7 +2320,7 @@
     Availability: Available
     Price: 83,00 € EUR
 - [Vesta Donna | STARLET LEGGINGS](https://vestadonna.gr/products/proxeiro-bodysuit): Βελούδινο κολάν με lazer-cut σχέδια και λεπτομέρειες διαφάνειας στο πλάι.  Δωρεάν μεταφορικά για παραγγελίες άνω των 80 ευρώ.
-  Updated: 2026-11-25T11:55:45Z
+  Updated: 2026-12-17T12:50:31Z
   Vendor: Cutcuutur
   Product Type: Παντελόνι
   Availability: Available
@@ -2372,7 +2342,7 @@
     Image: https://cdn.shopify.com/s/files/1/0515/3472/5314/files/Q10999B-2-1400x1926.jpg?v=1699003284
     Price: 85,00 € EUR
 - [Vesta Donna | STARLET PANTS](https://vestadonna.gr/products/starlet-pants): Βελούδινο παντελόνι σε άνετη γραμμή με ελαστικό ζωνάρι και lazercut σχέδια στο τελείωμα. Δωρεάν μεταφορικά για παραγγελίες άνω των 80 ευρώ.
-  Updated: 2026-07-16T11:27:11Z
+  Updated: 2026-12-17T12:50:31Z
   Vendor: Cutcuutur
   Product Type: Παντελόνι
   Availability: Available
@@ -2390,7 +2360,7 @@
     Availability: Not Available
     Price: 70,00 € EUR
 - [Vesta Donna | MATTE BLACK BOOTS](https://vestadonna.gr/products/matte-black-boots): Δερμάτινα μποτάκια με λάστιχο στο πλάι για εύκολη εφαρμογή. Δωρεάν μεταφορικά για παραγγελίες άνω των 80 ευρώ.
-  Updated: 2026-11-26T02:40:05Z
+  Updated: 2026-12-17T12:49:16Z
   Vendor: Mille Luci
   Product Type: Υποδήματα
   Availability: Available
@@ -2408,7 +2378,7 @@
     Availability: Not Available
     Price: 50,00 € EUR
 - [Vesta Donna | NERO BIKER BOOTS](https://vestadonna.gr/products/nero-biker-boots): Ψηλές δερμάτινες μπότες τύπου biker με διακοσμητικό κρίκο και αγκράφες, φερμουάρ και λάστιχο στο πλάι για εύκολη εφαρμογή. Δωρεάν μεταφορικά για παραγγελίες άνω των 80 ευρώ.
-  Updated: 2026-11-26T02:40:15Z
+  Updated: 2026-12-17T12:49:48Z
   Vendor: Italians
   Product Type: Υποδήματα
   Availability: Available
@@ -2429,7 +2399,7 @@
     Availability: Not Available
     Price: 78,00 € EUR
 - [Vesta Donna | BRONX WHITE SWEATSHIRT](https://vestadonna.gr/products/bronx-white-sweatshirt): Βαμβακερό φούτερ σε άνετη γραμμή με ρεγκλάν μανίκι, lazer-cut σχέδια στο πλάι και στο μανίκι και ribbed λαιμόκοψη και μανσέτες. Δωρεάν μεταφορικά για παραγγελίες άνω των 80 ευρώ.
-  Updated: 2026-12-14T23:53:43Z
+  Updated: 2026-12-17T13:53:09Z
   Vendor: Cutcuutur
   Product Type: Μπλούζα
   Availability: Available
@@ -2443,7 +2413,7 @@
     Image: https://cdn.shopify.com/s/files/1/0515/3472/5314/files/Q11052W-3-1400x1926.jpg?v=1699004220
     Price: 85,00 € EUR
   - [MEDIUM / ΛΕΥΚΟ/WHITE](https://vestadonna.gr/products/bronx-white-sweatshirt?variant=47854167359823)
-    Availability: Available
+    Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/0515/3472/5314/files/Q11052W-3-1400x1926.jpg?v=1699004220
     Price: 85,00 € EUR
   - [LARGE / ΛΕΥΚΟ/WHITE](https://vestadonna.gr/products/bronx-white-sweatshirt?variant=47854167392591)
@@ -2451,7 +2421,7 @@
     Image: https://cdn.shopify.com/s/files/1/0515/3472/5314/files/Q11052W-3-1400x1926.jpg?v=1699004220
     Price: 85,00 € EUR
 - [Vesta Donna | BRONX WHITE SWEATSHIRT](https://vestadonna.gr/products/bronx-black-sweatshirt): Βαμβακερό φούτερ σε άνετη γραμμή με ρεγκλάν μανίκι, lazer-cut σχέδια στο πλάι και στο μανίκι και ribbed λαιμόκοψη και μανσέτες. Δωρεάν μεταφορικά για παραγγελίες άνω των 80 ευρώ.
-  Updated: 2026-12-14T23:53:42Z
+  Updated: 2026-12-17T12:47:06Z
   Vendor: Cutcuutur
   Product Type: Μπλούζα
   Availability: Available
@@ -2473,7 +2443,7 @@
     Image: https://cdn.shopify.com/s/files/1/0515/3472/5314/files/Q11052B-3-1400x1926.jpg?v=1699004445
     Price: 85,00 € EUR
 - [ICHI PULLOVER](https://vestadonna.gr/products/ichi-pullover): Μακρυμάνικο πουλόβερ με μεγάλο ζιβάγκο.  Δωρεάν μεταφορικά για παραγγελίες άνω των 80 ευρώ.
-  Updated: 2026-12-14T23:53:42Z
+  Updated: 2026-12-17T12:48:13Z
   Vendor: Moutaki
   Product Type: Μπλούζα
   Availability: Available
@@ -2499,7 +2469,7 @@
     Image: https://cdn.shopify.com/s/files/1/0515/3472/5314/files/IMG_2154.jpg?v=1702647424
     Price: 31,60 € EUR
 - [RAULRH PULLOVER](https://vestadonna.gr/products/raulrh-pullover): Λεπτό πουλόβερ με ριγωτή πλέξη και ελαφρύ ζιβάγκο.  Δωρεάν μεταφορικά για παραγγελίες άνω των 80 ευρώ.
-  Updated: 2026-12-14T23:53:47Z
+  Updated: 2026-12-17T12:50:10Z
   Vendor: Moutaki
   Product Type: Μπλούζα
   Availability: Available
@@ -2520,7 +2490,7 @@
     Availability: Not Available
     Price: 31,60 € EUR
 - [CHUNKY PULLOVER](https://vestadonna.gr/products/chunky-pullover): Μακρυμάνικο πουλόβερ με χοντρή πλέξη και μεγάλο ζιβάγκο. Δωρεάν μεταφορικά για παραγγελίες άνω των 80 ευρώ.
-  Updated: 2026-12-14T23:53:42Z
+  Updated: 2026-12-17T12:47:16Z
   Vendor: Moutaki
   Product Type: Μπλούζα
   Availability: Available
@@ -2546,7 +2516,7 @@
     Image: https://cdn.shopify.com/s/files/1/0515/3472/5314/files/IMG_1587.jpg?v=1700234722
     Price: 39,60 € EUR
 - [LONG CARDIGAN](https://vestadonna.gr/products/long-cardigan): Μακριά πλεκτή ζακέτα σε άνετη γραμμή με τσέπες  μπροστά.  Δωρεάν μεταφορικά για παραγγελίες άνω των 80 ευρώ.
-  Updated: 2026-11-19T11:13:04Z
+  Updated: 2026-12-17T12:49:02Z
   Vendor: Moutaki
   Product Type: Ζακέτα
   Availability: Available
@@ -2568,7 +2538,7 @@
     Image: https://cdn.shopify.com/s/files/1/0515/3472/5314/files/IMG_1575.jpg?v=1700234290
     Price: 43,60 € EUR
 - [MERCURIAL BODYCON](https://vestadonna.gr/products/mercurial-bodycon): Εφαρμοστό μίνι φόρεμα με λεπτομέρειες διαφάνειας στους ώμους. Δωρεάν μεταφορικά για παραγγελίες άνω των 80 ευρώ.
-  Updated: 2026-11-29T18:54:11Z
+  Updated: 2026-12-17T12:49:21Z
   Vendor: Peace & Chaos
   Product Type: Φορέματα
   Availability: Available
@@ -2583,7 +2553,7 @@
     Availability: Not Available
     Price: 38,70 € EUR
 - [Vesta Donna | JESSE PURPLE SLIPPERS](https://vestadonna.gr/products/jesse-purple-slippers): Δερμάτινες παντόφλες. Δωρεάν μεταφορικά για παραγγελίες άνω των 80 ευρώ.
-  Updated: 2026-12-14T23:53:42Z
+  Updated: 2026-12-17T12:48:33Z
   Vendor: Italians
   Product Type: Υποδήματα
   Availability: Available
@@ -2604,14 +2574,14 @@
     Availability: Not Available
     Price: 48,00 € EUR
 - [VESTA DONNA| RED HEARTS DRESS](https://vestadonna.gr/products/red-hearts-dress): Κοντό φόρεμα σε φαρδιά γραμμή. Τυπωμένες καρδιές που του δίνουν μία χαριτωμένη εικόνα. Δωρεάν μεταφορικά για παραγγελίες άνω των 80 ευρώ.
-  Updated: 2026-11-30T21:22:07Z
+  Updated: 2026-12-17T12:50:11Z
   Vendor: Innocent
   Product Type: Φορέματα
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0515/3472/5314/files/thumbnail_2e64fb62-7098-48a9-9127-7f3e072da14f.jpg?v=1709224771
   Price: 47,60 € EUR
 - [VESTA DONNA| LUISA PANTS](https://vestadonna.gr/products/luisa-pants): Σατέν φαρδιά παντελόνα με γεωμετρικά τυπώματα. Αιθέρια αίσθηση και χαρούμενα χρώματα.  Δωρεάν μεταφορικά για παραγγελίες άνω των 80 ευρώ. Metafields
-  Updated: 2026-11-18T14:28:51Z
+  Updated: 2026-12-17T12:49:04Z
   Vendor: Innocent
   Product Type: Παντελόνι
   Availability: Available
@@ -2626,7 +2596,7 @@
     Availability: Not Available
     Price: 31,60 € EUR
 - [VESTA DONNA | SYLVIA PANTS](https://vestadonna.gr/products/sylvia-pants): Σατέν φαρδιά παντελόνα με γεωμετρικά τυπώματα. Αιθέρια αίσθηση και χαρούμενα χρώματα.  Δωρεάν μεταφορικά για παραγγελίες άνω των 80 ευρώ. Metafields
-  Updated: 2026-11-18T14:28:51Z
+  Updated: 2026-12-17T12:50:35Z
   Vendor: Innocent
   Product Type: Παντελόνι
   Availability: Available
@@ -2641,7 +2611,7 @@
     Availability: Not Available
     Price: 31,60 € EUR
 - [VESTA DONNA| FELIAS PANTS](https://vestadonna.gr/products/felias-pants): Παντελόνι με έντονα χρώματα και τυπώματα λουλουδιών που φωνάζουν άνοιξη. Δωρεάν μεταφορικά για παραγγελίες άνω των 80 ευρώ.
-  Updated: 2026-11-18T14:28:52Z
+  Updated: 2026-12-17T12:47:44Z
   Vendor: Innocent
   Product Type: Παντελόνι
   Availability: Available
@@ -2658,7 +2628,7 @@
 - [VESTA DONNA| IDA DRESS](https://vestadonna.gr/products/ida-dress): Κοντό φόρεμα με γεωμετρικά εμπριμέ σε πολύ ωραία χρώματα. Θηλυκό πατρόν με κοψίματα που αναδεικνύουν τη σιλουέτα. Δωρεάν μεταφορικά για παραγγελίες άνω των 80 ευρώ.
 
 Metafields
-  Updated: 2026-11-19T13:53:30Z
+  Updated: 2026-12-17T12:48:15Z
   Vendor: Nema
   Product Type: Φορέματα
   Availability: Available
@@ -2673,7 +2643,7 @@ Metafields
     Availability: Not Available
     Price: 54,00 € EUR
 - [VESTA DONNA | BELAGGIO TOP](https://vestadonna.gr/products/belaggio-top): Τοπ με μακρύ μανίκι και σούρα στο τελείωμα που δένει με κορδόνι. Δωρεάν μεταφορικά για παραγγελίες άνω των 80 ευρώ.
-  Updated: 2026-07-18T00:14:28Z
+  Updated: 2026-12-17T12:46:56Z
   Vendor: Milla
   Product Type: Top
   Availability: Available
@@ -2703,7 +2673,7 @@ Metafields
     Image: https://cdn.shopify.com/s/files/1/0515/3472/5314/files/IMG_5933_1.jpg?v=1716067951
     Price: 37,50 € EUR
 - [VESTA DONNA | BELAGGIO BLOUSE](https://vestadonna.gr/products/belaggio-blouse): Μπλούζα με κοντά μανίκια σε πολύ μαλακό MODAL ύφασμα. Δωρεάν μεταφορικά για παραγγελίες άνω των 80 ευρώ.
-  Updated: 2026-07-14T20:36:10Z
+  Updated: 2026-12-17T12:46:56Z
   Vendor: Milla
   Product Type: Μπλούζα
   Availability: Available
@@ -2733,7 +2703,7 @@ Metafields
     Image: https://cdn.shopify.com/s/files/1/0515/3472/5314/files/IMG_5936_1.jpg?v=1716067612
     Price: 42,00 € EUR
 - [Vesta Donna | VERNISH SLINGBACK](https://vestadonna.gr/products/vernish-slingback): Slingbacks σε λουστρίν δέρμα. Χαμηλό τακούνι και κόσμημα μπροστά, ένα στυλ που μας θυμίζει την chic δεκαετία  του 60.Δωρεάν μεταφορικά για παραγγελίες άνω των 80 ευρώ.
-  Updated: 2026-12-14T23:53:43Z
+  Updated: 2026-12-17T12:50:53Z
   Vendor: Mille Luci
   Product Type: Υποδήματα
   Availability: Available
@@ -2754,7 +2724,7 @@ Metafields
     Availability: Not Available
     Price: 55,00 € EUR
 - [Vesta Donna | GARBO SANDALS](https://vestadonna.gr/products/garbo-sandals): Πέδιλα σε σουέτ με μπαρέτα στον αστράγαλο και λουράκια εμπρός. Τριχρωμία σε δυνατές αντιθέσεις και πολύ άνετο πάτημα.Δωρεάν μεταφορικά για παραγγελίες άνω των 80 ευρώ.
-  Updated: 2026-12-14T23:53:43Z
+  Updated: 2026-12-17T12:47:58Z
   Vendor: Italians
   Product Type: Υποδήματα
   Availability: Available
@@ -2775,7 +2745,7 @@ Metafields
     Availability: Not Available
     Price: 69,00 € EUR
 - [VESTA DONNA | VESTE WIDE PANTS](https://vestadonna.gr/products/veste-wide-pants): Παντελόνι σε φαρδιά γραμμή σε denim ύφασμα. Δωρεάν μεταφορικά για παραγγελίες άνω των 80 ευρώ.
-  Updated: 2026-07-18T02:28:54Z
+  Updated: 2026-12-17T12:50:54Z
   Vendor: Milla
   Product Type: Παντελόνι
   Availability: Available
@@ -2799,7 +2769,7 @@ Metafields
     Availability: Not Available
     Price: 47,50 € EUR
 - [Vesta Donna | MELISSINA WHITE PANTS](https://vestadonna.gr/products/melissina-white-pants): Κροπ παντελόνι σε φίνο κιπούρ ύφασμα. Δωρεάν μεταφορικά για παραγγελίες άνω των 80 ευρώ.
-  Updated: 2026-11-19T11:13:04Z
+  Updated: 2026-12-17T12:49:20Z
   Vendor: Moutaki
   Product Type: Παντελόνι
   Availability: Available
@@ -2814,7 +2784,7 @@ Metafields
     Availability: Not Available
     Price: 51,60 € EUR
 - [Vesta Donna | MELISSINA BACKLESS DRESS](https://vestadonna.gr/products/melissina-backless-dress): Μακρύ φόρεμα με τιράντα σε φίνο κιπούρ ύφασμα. Καλοκαιρινή διάθεση με πολυτέλεια. Δωρεάν μεταφορικά για παραγγελίες άνω των 80 ευρώ.
-  Updated: 2026-11-19T11:13:04Z
+  Updated: 2026-12-17T12:49:19Z
   Vendor: Moutaki
   Product Type: Φορέματα
   Availability: Available
@@ -2836,7 +2806,7 @@ Metafields
     Image: https://cdn.shopify.com/s/files/1/0515/3472/5314/files/166_2_1.jpg?v=1732101650
     Price: 75,60 € EUR
 - [Vesta Donna | FARLAH JUMPSUIT](https://vestadonna.gr/products/farlah-jumpsuit): Ολόσωμη φόρμα με βαθύ ντεκολτέ που συνδυάζει την πολυτέλεια και την νεανικότητα. Δωρεάν μεταφορικά για παραγγελίες άνω των 80 ευρώ.
-  Updated: 2026-12-08T11:33:06Z
+  Updated: 2026-12-17T12:47:43Z
   Vendor: Moutaki
   Product Type: Ολόσωμη φόρμα
   Availability: Available
@@ -2851,7 +2821,7 @@ Metafields
     Availability: Available
     Price: 55,60 € EUR
 - [Vesta Donna | FARLAH BOW DRESS](https://vestadonna.gr/products/farlah-bow-dress): Maxi φόρεμα που θα φορέσεις στα καλέσματα του καλοκαιριού. Θηλυκό ντεκολτέ και ανοιχτή πλάτη που απογειώνουν το αποτέλεσμα. Δωρεάν μεταφορικά για παραγγελίες άνω των 80 ευρώ
-  Updated: 2026-11-19T11:13:05Z
+  Updated: 2026-12-17T12:47:43Z
   Vendor: Moutaki
   Product Type: Φόρεμα
   Availability: Available
@@ -2881,7 +2851,7 @@ Metafields
     Image: https://cdn.shopify.com/s/files/1/0515/3472/5314/files/073_1.jpg?v=1732095101
     Price: 39,60 € EUR
 - [Vesta Donna | ENYO PANTS](https://vestadonna.gr/products/enyo-pants): Εκκεντρική παντελόνα με τυπώματα σε έντονα χρώματα. Συνδυάζεται απόλυτα με το πουκάμισο ENYO TOP Δωρεάν μεταφορικά για παραγγελίες άνω των 80 ευρώ.
-  Updated: 2026-11-19T13:53:30Z
+  Updated: 2026-12-17T12:47:36Z
   Vendor: Nema
   Product Type: Παντελόνι
   Availability: Available
@@ -2893,7 +2863,7 @@ Metafields
     Availability: Not Available
     Price: 35,00 € EUR
 - [Vesta Donna | SHARLOT SUIT](https://vestadonna.gr/products/sharlot-suit): Κοστούμι σε φίνο λινό. Διαχρονική γραμμή με σακάκι τύπου παρκά και φαρδύ παντελόνι. Δωρεάν μεταφορικά για παραγγελίες άνω των 80 ευρώ.
-  Updated: 2026-12-03T22:07:17Z
+  Updated: 2026-12-17T12:50:22Z
   Vendor: Milla
   Product Type: Σετ
   Availability: Available
@@ -2908,14 +2878,14 @@ Metafields
     Availability: Not Available
     Price: 149,00 € EUR
 - [Vesta Donna | FELIX JACKET](https://vestadonna.gr/products/felix-jacket-1): Ένα χειροποίητο denim τζάκετ με πολλαπλές επεξεργασίες. Δωρεάν μεταφορικά για παραγγελίες άνω των 80 ευρώ.
-  Updated: 2026-07-17T08:19:15Z
+  Updated: 2026-12-17T12:47:44Z
   Vendor: Ayios
   Product Type: Jacket
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0515/3472/5314/files/4493E439-F18E-488E-B2DA-9A4917D67D1F.jpg?v=1716026101
   Price: 420,00 € EUR
 - [VESTA DONNA | PLEXI TOP](https://vestadonna.gr/products/plexi-top): Πλεκτό αμάνικο τοπ σε crop μήκος. Δωρεάν μεταφορικά για παραγγελίες άνω των 80 ευρώ.
-  Updated: 2026-07-18T08:33:55Z
+  Updated: 2026-12-17T12:50:07Z
   Vendor: Nema
   Product Type: Top
   Availability: Available
@@ -2954,7 +2924,7 @@ Metafields
     Availability: Not Available
     Price: 27,30 € EUR
 - [VESTA DONNA| TYENE DRESS](https://vestadonna.gr/products/tyene-dress): Maxi ασύμμετρο φόρεμα με αέρινη κίνηση και φίνο σαν μετάξι ύφασμα Δωρεάν μεταφορικά για παραγγελίες άνω των 80 ευρώ.
-  Updated: 2026-11-19T14:13:57Z
+  Updated: 2026-12-17T12:50:43Z
   Vendor: Milla
   Product Type: Φορέματα
   Availability: Available
@@ -2976,7 +2946,7 @@ Metafields
     Image: https://cdn.shopify.com/s/files/1/0515/3472/5314/files/IMG_6919_1.jpg?v=1716063058
     Price: 58,00 € EUR
 - [VESTA DONNA| Nymeria Dress](https://vestadonna.gr/products/nymeria-dress): Midi εξώπλατο φόρεμα με ιδιαίτερο tie-dye print και φίνο σατέν ύφασμα. Δωρεάν μεταφορικά για παραγγελίες άνω των 80 ευρώ.
-  Updated: 2026-11-19T14:13:58Z
+  Updated: 2026-12-17T12:49:56Z
   Vendor: Milla
   Product Type: Φορέματα
   Availability: Available
@@ -2991,7 +2961,7 @@ Metafields
     Availability: Not Available
     Price: 54,00 € EUR
 - [VESTA DONNA| NYMERIA DRESS GREEN](https://vestadonna.gr/products/nymeria-dress-green): Midi εξώπλατο φόρεμα με ιδιαίτερο tie die print από την Milla. Δωρεάν μεταφορικά για παραγγελίες άνω των 80 ευρώ.
-  Updated: 2026-11-19T14:13:58Z
+  Updated: 2026-12-17T12:49:39Z
   Vendor: Milla
   Product Type: Φορέματα
   Availability: Available
@@ -3006,7 +2976,7 @@ Metafields
     Availability: Not Available
     Price: 46,00 € EUR
 - [VESTA DONNA| SHILOH SHIRT](https://vestadonna.gr/products/shiloh-shirt): Μακρύ πουκάμισο σε φίνο βαμβακερό ύφασμα. Δωρεάν μεταφορικά για παραγγελίες άνω των 80 ευρώ.
-  Updated: 2026-11-19T14:13:58Z
+  Updated: 2026-12-17T12:50:23Z
   Vendor: Milla
   Product Type: Πουκάμισο
   Availability: Available
@@ -3036,7 +3006,7 @@ Metafields
     Image: https://cdn.shopify.com/s/files/1/0515/3472/5314/files/IMG_6528_1.jpg?v=1714482244
     Price: 44,50 € EUR
 - [VESTA DONNA | DOREA DRESS](https://vestadonna.gr/products/dorea-dress): Maxi φόρεμα σε γυαλιστερό εντυπωσιακό ύφασμα. Δωρεάν μεταφορικά για παραγγελίες άνω των 80 ευρώ.
-  Updated: 2026-11-19T11:13:05Z
+  Updated: 2026-12-17T12:47:28Z
   Vendor: Moutaki
   Product Type: Φόρεμα
   Availability: Available
@@ -3048,7 +3018,7 @@ Metafields
     Availability: Available
     Price: 63,60 € EUR
 - [VESTA DONNA | DOREA JUMPSUIT DEGRADE](https://vestadonna.gr/products/dorea-jumpsuit-degrade): Ολόσωμη φόρμα σε γκοφρέ lurex ύφασμα. Δωρεάν μεταφορικά για παραγγελίες άνω των 80 ευρώ.
-  Updated: 2026-11-19T11:13:05Z
+  Updated: 2026-12-17T12:47:28Z
   Vendor: Moutaki
   Product Type: Ολόσωμη φόρμα
   Availability: Available
@@ -3060,7 +3030,7 @@ Metafields
     Availability: Not Available
     Price: 67,60 € EUR
 - [VESTA DONNA | DOREA DRESS DEGRADE](https://vestadonna.gr/products/dorea-dress-degrade): Maxi φόρεμα σε γυαλιστερό εντυπωσιακό ύφασμα. Δωρεάν μεταφορικά για παραγγελίες άνω των 80 ευρώ.
-  Updated: 2026-11-19T11:13:05Z
+  Updated: 2026-12-17T12:47:28Z
   Vendor: Moutaki
   Product Type: Φόρεμα
   Availability: Available
@@ -3072,14 +3042,14 @@ Metafields
     Availability: Not Available
     Price: 63,60 € EUR
 - [Vesta Donna | MARDE SLEEVELESS JACKET BLACK](https://vestadonna.gr/products/marde-sleeveless-jacket-black): Ένα χειροποίητο αμάνικο τζάκετ με πολλαπλές επεξεργασίες. Πετροπλύσιμο, φθορές, κέντημα, ζωγραφική και statement ετικέτες. Δωρεάν μεταφορικά για παραγγελίες άνω των 80 ευρώ.
-  Updated: 2026-07-16T03:27:50Z
+  Updated: 2026-12-17T12:49:13Z
   Vendor: Ayios
   Product Type: Jacket
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0515/3472/5314/files/IMG_4589.jpg?v=1779286033
   Price: 310,00 € EUR
 - [Vesta Donna | TIGER AND HEART A](https://vestadonna.gr/products/tiger-and-heart-a): Ένα μακρύ πλούσιο φόρεμα μ΄ένα αναπάντεχα ωραίο τύπωμα! Μια παρουσία που δεν περνάει απαρατήρητη. Δωρεάν μεταφορικά για παραγγελίες άνω των 80 ευρώ.
-  Updated: 2026-12-03T22:07:17Z
+  Updated: 2026-12-17T12:50:40Z
   Vendor: Never on Sunday
   Product Type: Φόρεμα
   Availability: Available
@@ -3094,7 +3064,7 @@ Metafields
     Availability: Not Available
     Price: 75,60 € EUR
 - [Vesta Donna | VALORE DRESS](https://vestadonna.gr/products/valore-dress): Midi φόρεμα σε ίσια γραμμή. Αμάνικο με ένα στριφογύρισμα στον ώμο. Δωρεάν μεταφορικά για παραγγελίες άνω των 80 ευρώ.
-  Updated: 2026-11-19T11:13:05Z
+  Updated: 2026-12-17T12:50:46Z
   Vendor: Moutaki
   Product Type: Φορέματα
   Availability: Available
@@ -3112,7 +3082,7 @@ Metafields
     Image: https://cdn.shopify.com/s/files/1/0515/3472/5314/files/IMG_7224_c8e5280d-d6bd-4028-ae25-9b3428f8474f.jpg?v=1716561595
     Price: 31,60 € EUR
 - [Vesta Donna | STANLEY DRESS](https://vestadonna.gr/products/stanley-dress): Midi φόρεμα σε κρουαζέ γραμμή. Κολακεύει όλους τους σωματότυπους και φοριέται σε όλες τις περιστάσεις.  Δωρεάν μεταφορικά για παραγγελίες άνω των 80 ευρώ.
-  Updated: 2026-11-19T11:13:05Z
+  Updated: 2026-12-17T12:50:30Z
   Vendor: Moutaki
   Product Type: Φορέματα
   Availability: Available
@@ -3126,7 +3096,7 @@ Metafields
     Image: https://cdn.shopify.com/s/files/1/0515/3472/5314/files/214_1_1.jpg?v=1732011870
     Price: 43,60 € EUR
 - [Vesta Donna | PINEAPPLE DRESS](https://vestadonna.gr/products/pineapple-dress): Φόρεμα σε εβαζέ γραμμή και εντυπωσιακό ένα μανίκι με βολάν. Εντυπωσιακό τύπωμα με καλοκαιρινή διάθεση. Δωρεάν μεταφορικά για παραγγελίες άνω των 80 ευρώ.
-  Updated: 2026-11-19T11:13:05Z
+  Updated: 2026-12-17T12:50:06Z
   Vendor: Moutaki
   Product Type: Φορέματα
   Availability: Available
@@ -3140,7 +3110,7 @@ Metafields
     Image: https://cdn.shopify.com/s/files/1/0515/3472/5314/files/095_1_2.jpg?v=1732010445
     Price: 47,60 € EUR
 - [Vesta Donna | MADELIN BLOUSE](https://vestadonna.gr/products/madelin-blouse): Αμάνικη χυτή μπλούζα από σταθερό ύφασμα. Δωρεάν μεταφορικά για παραγγελίες άνω των 80 ευρώ.
-  Updated: 2026-11-19T11:13:05Z
+  Updated: 2026-12-17T12:49:10Z
   Vendor: Moutaki
   Product Type: Top
   Availability: Available
@@ -3178,7 +3148,7 @@ Metafields
     Image: https://cdn.shopify.com/s/files/1/0515/3472/5314/files/IMG_7337_1.jpg?v=1716898211
     Price: 15,60 € EUR
 - [Vesta Donna | RYLEE TOP](https://vestadonna.gr/products/rylee-top): Εξώπλατο τοπ που δένει στον λαιμό από χυτό ύφασμα που χαρίζει αέρινο look στις καλοκαιρινές εμφανίσεις σας. Δωρεάν μεταφορικά για παραγγελίες άνω των 80 ευρώ.
-  Updated: 2026-11-19T11:13:06Z
+  Updated: 2026-12-17T12:50:15Z
   Vendor: Moutaki
   Product Type: Top
   Availability: Available
@@ -3208,7 +3178,7 @@ Metafields
     Image: https://cdn.shopify.com/s/files/1/0515/3472/5314/files/IMG_7334_1.jpg?v=1756731435
     Price: 22,00 € EUR
 - [Vesta Donna | MARIETTE SWIMSUIT](https://vestadonna.gr/products/mariette-swimsuit): Ολόσωμο μαγιώ που δένει στο πίσω μέρος του λαιμού και έχει ανοιχτή πλάτη. Δωρεάν μεταφορικά για παραγγελίες άνω των 80 ευρώ.
-  Updated: 2026-11-19T11:13:06Z
+  Updated: 2026-12-17T12:49:14Z
   Vendor: Moutaki
   Product Type: Μαγιώ
   Availability: Available
@@ -3226,7 +3196,7 @@ Metafields
     Image: https://cdn.shopify.com/s/files/1/0515/3472/5314/files/120_1_3.jpg?v=1732009838
     Price: 23,60 € EUR
 - [Vesta Donna | MARIETTE BIKINI SET](https://vestadonna.gr/products/mariette-bikini-set): Σετ μαγιώ μπικίνι που δένει με κορδόνια στην πλάτη και τον λαιμό, καθώς και το σλιπ δένει στα πλαϊνά. Δωρεάν μεταφορικά για παραγγελίες άνω των 80 ευρώ.
-  Updated: 2026-11-19T11:13:06Z
+  Updated: 2026-12-17T12:49:14Z
   Vendor: Moutaki
   Product Type: Μαγιώ
   Availability: Available
@@ -3244,7 +3214,7 @@ Metafields
     Image: https://cdn.shopify.com/s/files/1/0515/3472/5314/files/129_3_1_1.jpg?v=1732008266
     Price: 19,60 € EUR
 - [Vesta Donna | MARIETTE SHORTS](https://vestadonna.gr/products/mariette-shorts): Σορτς με λάστιχο στη μέση, ιδανικό για καθημερινές εμφανίσεις. Δωρεάν μεταφορικά για παραγγελίες άνω των 80 ευρώ.
-  Updated: 2026-11-19T11:13:06Z
+  Updated: 2026-12-17T12:49:14Z
   Vendor: Moutaki
   Product Type: Shorts
   Availability: Available
@@ -3258,7 +3228,7 @@ Metafields
     Image: https://cdn.shopify.com/s/files/1/0515/3472/5314/files/129_3_1.jpg?v=1732007893
     Price: 22,00 € EUR
 - [Vesta Donna | ROBIN TOP](https://vestadonna.gr/products/robin-top): Strapless top με φουσκωτά μανίκια που δίνουν ιδιαίτερη κομψότητα σε κάθε σας εμφάνιση. Δωρεάν μεταφορικά για παραγγελίες άνω των 80 ευρώ.
-  Updated: 2026-11-18T14:28:52Z
+  Updated: 2026-12-17T12:50:14Z
   Vendor: Innocent
   Product Type: Top
   Availability: Available
@@ -3300,7 +3270,7 @@ Metafields
     Image: https://cdn.shopify.com/s/files/1/0515/3472/5314/files/IMG_7397_1.jpg?v=1717056136
     Price: 27,60 € EUR
 - [Vesta Donna | SAVANNAH KNIT SKIRT](https://vestadonna.gr/products/savannah-knit-skirt): Πλεκτή midi φούστα που δένει στο πλάι. Δωρεάν μεταφορικά για παραγγελίες άνω των 80 ευρώ.
-  Updated: 2026-11-19T11:13:06Z
+  Updated: 2026-12-17T12:50:18Z
   Vendor: Moutaki
   Product Type: Φούστα
   Availability: Available
@@ -3314,7 +3284,7 @@ Metafields
     Image: https://cdn.shopify.com/s/files/1/0515/3472/5314/files/264_2_84abf79e-5e86-47e3-b17c-9f_1.jpg?v=1732007652
     Price: 23,60 € EUR
 - [Vesta Donna | TROIAN SHOES BLACK](https://vestadonna.gr/products/troian-shoes-black): Ψηλά δερμάτινα πέδιλα που μπορούν να φορεθούν όλες τις ώρες της ημέρας. Δωρεάν μεταφορικά για παραγγελίες άνω των 80 ευρώ.
-  Updated: 2026-12-14T23:53:43Z
+  Updated: 2026-12-17T12:50:42Z
   Vendor: Mille Luci
   Product Type: Υποδήματα
   Availability: Available
@@ -3339,453 +3309,479 @@ Metafields
     Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/0515/3472/5314/files/IMG_7462.jpg?v=1717162491
     Price: 49,00 € EUR
-[List Continued](https://vestadonna.gr/a/llms-agent/llms.txt?shop=vesta-donna.myshopify.com&type=PRODUCTS&cursor=eyJsYXN0X2lkIjo5MzIxMDMzODU5NDA3LCJsYXN0X3ZhbHVlIjoiOTMyMTAzMzg1OTQwNyJ9)
+- [Vesta Donna | TROIAN SHOES TABA](https://vestadonna.gr/products/troian-shoes-taba): Ψηλά δερμάτινα πέδιλα που μπορούν να φορεθούν όλες τις ώρες της ημέρας. Δωρεάν μεταφορικά για παραγγελίες άνω των 80 ευρώ.
+  Updated: 2026-12-17T12:50:42Z
+  Vendor: Mille Luci
+  Product Type: Υποδήματα
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0515/3472/5314/files/IMG_7466.jpg?v=1717162491
+  - [37 / ΤΑΜΠΑ/TABA](https://vestadonna.gr/products/troian-shoes-taba?variant=49020598911311)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0515/3472/5314/files/IMG_7466.jpg?v=1717162491
+    Price: 49,00 € EUR
+  - [38 / ΤΑΜΠΑ/TABA](https://vestadonna.gr/products/troian-shoes-taba?variant=49020598944079)
+    Availability: Not Available
+    Image: https://cdn.shopify.com/s/files/1/0515/3472/5314/files/IMG_7466.jpg?v=1717162491
+    Price: 49,00 € EUR
+  - [39 / ΤΑΜΠΑ/TABA](https://vestadonna.gr/products/troian-shoes-taba?variant=49020598976847)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0515/3472/5314/files/IMG_7466.jpg?v=1717162491
+    Price: 49,00 € EUR
+  - [40 / ΤΑΜΠΑ/TABA](https://vestadonna.gr/products/troian-shoes-taba?variant=49020599009615)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0515/3472/5314/files/IMG_7466.jpg?v=1717162491
+    Price: 49,00 € EUR
+  - [41 / ΤΑΜΠΑ/TABA](https://vestadonna.gr/products/troian-shoes-taba?variant=49020599042383)
+    Availability: Not Available
+    Image: https://cdn.shopify.com/s/files/1/0515/3472/5314/files/IMG_7466.jpg?v=1717162491
+    Price: 49,00 € EUR
+[List Continued](https://vestadonna.gr/a/llms-agent/llms.txt?shop=vesta-donna.myshopify.com&type=PRODUCTS&cursor=eyJsYXN0X2lkIjo5MzIxMTM3NTA0NTkxLCJsYXN0X3ZhbHVlIjoiOTMyMTEzNzUwNDU5MSJ9)
 
 ## Collections
 
 - [Νέες Παραλαβές](https://vestadonna.gr/collections/νέες-παραλαβές): Ανακαλύψτε όλες τις νέες αφίξεις, τις τελευταίες τάσεις, τα καλύτερα κομμάτια που επιλέξαμε για εσάς!
-  Updated: 2026-12-14T17:41:20Z
+  Updated: 2026-12-21T12:14:20Z
   Total Products: 654
 - [Ενδύματα](https://vestadonna.gr/collections/ενδύματα)
-  Updated: 2026-12-14T17:41:20Z
+  Updated: 2026-12-21T12:14:20Z
   Total Products: 1340
 - [Υποδήματα](https://vestadonna.gr/collections/υποδήματα)
-  Updated: 2026-11-30T12:02:31Z
+  Updated: 2026-12-16T15:10:53Z
   Total Products: 57
 - [Τσάντες](https://vestadonna.gr/collections/τσάντες)
-  Updated: 2026-12-02T23:09:34Z
+  Updated: 2026-12-21T11:21:54Z
   Total Products: 9
 - [Peace and Chaos](https://vestadonna.gr/collections/peace-and-chaos)
-  Updated: 2026-12-13T12:06:59Z
+  Updated: 2026-12-21T11:21:54Z
   Total Products: 209
 - [Dolce Domenica](https://vestadonna.gr/collections/dolce-domenica)
-  Updated: 2023-05-27T22:11:46Z
+  Updated: 2026-12-16T15:10:53Z
   Total Products: 0
 - [Nema](https://vestadonna.gr/collections/nema)
-  Updated: 2026-12-13T12:06:59Z
+  Updated: 2026-12-19T11:52:19Z
   Total Products: 149
 - [Tailor Made](https://vestadonna.gr/collections/tailor-made)
-  Updated: 2026-11-27T10:35:17Z
+  Updated: 2026-12-16T15:10:54Z
   Total Products: 1
 - [El. bags & accessories](https://vestadonna.gr/collections/el-bags-accessories): Για πληροφορίες σχετικά με τα προϊόντα της εταιρείας, επικοινωνήστε μαζί μας: info@vestadonna.gr T. +30 2310772003 Instagram Highlights
-  Updated: 2024-01-10T14:41:40Z
+  Updated: 2026-12-16T15:10:54Z
   Total Products: 0
 - [Φορέματα](https://vestadonna.gr/collections/φορέματα)
-  Updated: 2026-12-12T11:36:04Z
+  Updated: 2026-12-20T13:20:03Z
   Total Products: 217
 - [Τοπ](https://vestadonna.gr/collections/τοπ-μπλούζες)
-  Updated: 2026-12-14T17:41:20Z
+  Updated: 2026-12-20T13:17:53Z
   Total Products: 424
 - [Πλεκτά](https://vestadonna.gr/collections/πλεκτά)
-  Updated: 2026-12-14T17:41:20Z
+  Updated: 2026-12-16T15:10:54Z
   Total Products: 31
 - [Κολάν](https://vestadonna.gr/collections/κολάν)
-  Updated: 2026-11-24T13:46:24Z
+  Updated: 2026-12-16T15:10:55Z
   Total Products: 6
 - [Φούτερ Μπλούζες](https://vestadonna.gr/collections/φούτερ-φόρμες)
-  Updated: 2026-12-08T14:15:11Z
+  Updated: 2026-12-20T13:17:53Z
   Total Products: 19
 - [Ολόσωμες φόρμες](https://vestadonna.gr/collections/ολόσωμες-φόρμες)
-  Updated: 2026-11-24T13:45:32Z
+  Updated: 2026-12-16T15:10:55Z
   Total Products: 32
 - [Brands](https://vestadonna.gr/collections/brands)
-  Updated: 2026-12-14T17:41:20Z
+  Updated: 2026-12-21T12:14:20Z
   Total Products: 1527
 - [Ζώνες](https://vestadonna.gr/collections/zwnes)
-  Updated: 2026-12-13T12:40:50Z
+  Updated: 2026-12-16T15:10:55Z
   Total Products: 12
 - [Gift Card](https://vestadonna.gr/collections/gift-card): Αγοράστε μία δωροκάρτα στο ποσό που επιθυμείτε και χαρίστε την στα αγαπημένα σας πρόσωπα. Εμείς μπορούμε να τη στείλουμε στη διεύθυνση που θα μας υποδείξετε.
-  Updated: 2026-05-22T13:43:35Z
+  Updated: 2026-12-16T15:10:55Z
   Total Products: 3
 - [Παντελόνια Υφασμάτινα](https://vestadonna.gr/collections/παντελόνια-υφασμάτινα)
-  Updated: 2026-12-14T14:33:40Z
+  Updated: 2026-12-20T13:18:39Z
   Total Products: 292
 - [Παντελόνια Jeans](https://vestadonna.gr/collections/παντελόνια-jeans)
-  Updated: 2026-12-12T12:11:47Z
+  Updated: 2026-12-16T15:10:56Z
   Total Products: 70
 - [Shorts](https://vestadonna.gr/collections/παντελόνια-σορτς)
-  Updated: 2026-12-12T11:35:09Z
+  Updated: 2026-12-20T13:18:40Z
   Total Products: 47
 - [Πλεκτά Πουλόβερ](https://vestadonna.gr/collections/πλεκτά-πουλόβερ)
-  Updated: 2026-12-14T17:41:20Z
+  Updated: 2026-12-16T15:10:56Z
   Total Products: 19
 - [Πλεκτά Φορέματα](https://vestadonna.gr/collections/πλεκτά-φορέματα)
-  Updated: 2026-11-24T13:46:44Z
+  Updated: 2026-12-16T15:10:56Z
   Total Products: 7
 - [Πλεκτές Ζακέτες](https://vestadonna.gr/collections/πλεκτές-ζακέτες)
-  Updated: 2026-11-19T22:03:57Z
+  Updated: 2026-12-16T15:10:56Z
   Total Products: 4
 - [Beachwear](https://vestadonna.gr/collections/beach-wear)
-  Updated: 2026-11-25T12:06:46Z
+  Updated: 2026-12-19T12:05:06Z
   Total Products: 25
 - [Μαγιώ Beach Wear](https://vestadonna.gr/collections/beach-wear-μαγιό)
-  Updated: 2026-11-25T12:06:46Z
+  Updated: 2026-12-19T12:05:06Z
   Total Products: 15
 - [Beach Wear Κιμονό](https://vestadonna.gr/collections/beach-wear-κιμονό)
-  Updated: 2026-11-19T16:07:27Z
+  Updated: 2026-12-16T15:10:57Z
   Total Products: 3
 - [Beach Wear Πετσέτες](https://vestadonna.gr/collections/beach-wear-πετσέτες)
-  Updated: 2026-11-19T14:24:58Z
+  Updated: 2026-12-16T15:10:57Z
   Total Products: 1
 - [Beach Wear Τσάντες](https://vestadonna.gr/collections/beach-wear-τσάντες)
-  Updated: 2026-11-17T18:18:30Z
+  Updated: 2026-12-16T15:10:57Z
   Total Products: 1
 - [Cozy Wear](https://vestadonna.gr/collections/cozy-wear)
-  Updated: 2026-12-14T17:41:20Z
+  Updated: 2026-12-18T02:38:21Z
   Total Products: 85
 - [Cozy Wear Παντελόνια](https://vestadonna.gr/collections/cozy-wear-παντελόνια)
-  Updated: 2026-11-27T14:28:57Z
+  Updated: 2026-12-16T15:10:58Z
   Total Products: 20
 - [Cozy Wear Σετ](https://vestadonna.gr/collections/cozy-wear-σετ)
-  Updated: 2026-12-14T14:31:14Z
+  Updated: 2026-12-20T13:16:55Z
   Total Products: 50
 - [Cozy Wear Φορέματα](https://vestadonna.gr/collections/cozy-wear-φορέματα)
-  Updated: 2026-12-08T14:17:24Z
+  Updated: 2026-12-16T15:10:58Z
   Total Products: 3
 - [Παντελόνια](https://vestadonna.gr/collections/παντελόνια-1)
-  Updated: 2026-12-14T14:33:40Z
+  Updated: 2026-12-20T13:18:40Z
   Total Products: 431
 - [Πανωφόρια](https://vestadonna.gr/collections/πανωφόρια-1)
-  Updated: 2026-12-14T14:33:40Z
+  Updated: 2026-12-21T12:14:20Z
   Total Products: 241
 - [Πλεκτά Σετ](https://vestadonna.gr/collections/σετ-1)
-  Updated: 2026-11-27T10:35:17Z
+  Updated: 2026-12-16T15:10:58Z
   Total Products: 1
 - [Milla](https://vestadonna.gr/collections/milla)
-  Updated: 2026-12-08T14:17:26Z
+  Updated: 2026-12-16T16:11:26Z
   Total Products: 63
 - [Cutcuutur](https://vestadonna.gr/collections/cutcuutur)
-  Updated: 2026-12-08T14:15:12Z
+  Updated: 2026-12-17T15:23:11Z
   Total Products: 45
 - [Mille luci](https://vestadonna.gr/collections/mille-luci)
-  Updated: 2026-11-19T23:30:51Z
+  Updated: 2026-12-16T15:10:59Z
   Total Products: 16
 - [Μπότες](https://vestadonna.gr/collections/μπότες)
-  Updated: 2026-11-28T10:44:34Z
+  Updated: 2026-12-16T15:10:59Z
   Total Products: 20
 - [Sneakers](https://vestadonna.gr/collections/sneakers)
-  Updated: 2026-07-06T19:42:25Z
+  Updated: 2026-12-16T15:10:59Z
   Total Products: 2
 - [Παλτό](https://vestadonna.gr/collections/παλτό)
-  Updated: 2026-12-14T12:12:11Z
+  Updated: 2026-12-21T12:14:20Z
   Total Products: 40
 - [Σακάκια](https://vestadonna.gr/collections/σακάκια)
-  Updated: 2026-12-14T14:33:40Z
+  Updated: 2026-12-20T13:18:39Z
   Total Products: 82
 - [Κιμονό](https://vestadonna.gr/collections/κιμονό)
-  Updated: 2026-12-08T14:23:06Z
+  Updated: 2026-12-16T15:11:00Z
   Total Products: 11
 - [T-Shirts](https://vestadonna.gr/collections/t-shirts)
-  Updated: 2026-12-08T14:25:29Z
+  Updated: 2026-12-18T02:38:21Z
   Total Products: 24
 - [Κορμάκια](https://vestadonna.gr/collections/κορμάκια)
-  Updated: 2026-12-13T12:06:59Z
+  Updated: 2026-12-16T15:11:00Z
   Total Products: 9
 - [Πουκάμισα](https://vestadonna.gr/collections/πουκάμισα-1)
-  Updated: 2026-12-14T17:41:16Z
+  Updated: 2026-12-20T13:16:54Z
   Total Products: 147
 - [Μπλούζες](https://vestadonna.gr/collections/μπλούζες)
-  Updated: 2026-12-14T17:41:20Z
+  Updated: 2026-12-20T13:17:53Z
   Total Products: 296
 - [Φούστες Mini](https://vestadonna.gr/collections/φούστες-mini-1)
-  Updated: 2026-12-13T12:06:59Z
+  Updated: 2026-12-20T13:18:40Z
   Total Products: 25
 - [Φούστες Midi](https://vestadonna.gr/collections/φούστες-midi-1)
-  Updated: 2026-12-14T14:31:14Z
+  Updated: 2026-12-16T15:11:01Z
   Total Products: 40
 - [Φούστες Maxi](https://vestadonna.gr/collections/φούστες-maxi-1)
-  Updated: 2026-12-14T14:31:14Z
+  Updated: 2026-12-16T15:11:01Z
   Total Products: 26
 - [Φορέματα Mini](https://vestadonna.gr/collections/φορέματα-mini-1)
-  Updated: 2026-12-12T11:36:04Z
+  Updated: 2026-12-16T15:11:01Z
   Total Products: 72
 - [Φορέματα Midi](https://vestadonna.gr/collections/φορέματα-midi-1)
-  Updated: 2026-12-08T14:17:24Z
+  Updated: 2026-12-20T13:20:03Z
   Total Products: 82
 - [Φορέματα Maxi](https://vestadonna.gr/collections/φορέματα-maxi-1)
-  Updated: 2026-12-04T12:14:06Z
+  Updated: 2026-12-20T13:20:03Z
   Total Products: 136
 - [Φούστες](https://vestadonna.gr/collections/φούστες-1)
-  Updated: 2026-12-14T14:31:14Z
+  Updated: 2026-12-16T15:11:02Z
   Total Products: 50
 - [Μπουφάν](https://vestadonna.gr/collections/μπουφάν-1)
-  Updated: 2026-12-14T12:12:11Z
+  Updated: 2026-12-20T13:18:12Z
   Total Products: 27
 - [Jackets](https://vestadonna.gr/collections/jackets)
-  Updated: 2026-12-12T11:38:24Z
+  Updated: 2026-12-20T13:18:12Z
   Total Products: 102
 - [Αμάνικα](https://vestadonna.gr/collections/αμάνικα)
-  Updated: 2026-12-12T12:11:47Z
+  Updated: 2026-12-17T17:52:01Z
   Total Products: 32
 - [Φούτερ Παντελόνια](https://vestadonna.gr/collections/φούτερ-παντελόνια)
-  Updated: 2026-10-16T17:39:04Z
+  Updated: 2026-12-20T13:17:53Z
   Total Products: 6
 - [Πέδιλα](https://vestadonna.gr/collections/πέδιλα)
-  Updated: 2026-11-30T12:02:31Z
+  Updated: 2026-12-16T15:11:02Z
   Total Products: 29
 - [Loafers](https://vestadonna.gr/collections/σανδάλια)
-  Updated: 2026-05-22T13:44:57Z
+  Updated: 2026-12-16T15:11:03Z
   Total Products: 2
 - [Πλατφόρμες](https://vestadonna.gr/collections/πλατφόρμες)
-  Updated: 2026-11-19T23:27:16Z
+  Updated: 2026-12-16T15:11:03Z
   Total Products: 1
 - [Αξεσουάρ](https://vestadonna.gr/collections/αξεσουάρ-1)
-  Updated: 2026-12-13T12:40:50Z
+  Updated: 2026-12-21T11:21:54Z
   Total Products: 115
 - [Κολιέ](https://vestadonna.gr/collections/κολιέ): Χειροποίητα κολιέ από προσεγμένα υλικά φτιαγμένα με αγάπη.
-  Updated: 2026-10-13T13:43:57Z
+  Updated: 2026-12-16T15:11:03Z
   Total Products: 28
 - [Βραχιόλια](https://vestadonna.gr/collections/βραχιόλια)
-  Updated: 2026-10-13T13:44:58Z
+  Updated: 2026-12-16T15:11:03Z
   Total Products: 20
 - [Σκουλαρίκια](https://vestadonna.gr/collections/σκουλαρίκια)
-  Updated: 2026-12-09T11:53:51Z
+  Updated: 2026-12-16T15:11:03Z
   Total Products: 26
 - [Καπέλα](https://vestadonna.gr/collections/καπέλα)
-  Updated: 2026-11-17T18:16:44Z
+  Updated: 2026-12-16T15:11:04Z
   Total Products: 5
 - [Beach wear Καπέλα](https://vestadonna.gr/collections/beach-wear-καπέλα)
-  Updated: 2025-09-20T20:45:03Z
+  Updated: 2026-12-16T15:11:04Z
   Total Products: 0
 - [Moutaki](https://vestadonna.gr/collections/moutaki)
-  Updated: 2026-12-14T14:28:12Z
+  Updated: 2026-12-21T12:14:20Z
   Total Products: 461
 - [Diluv](https://vestadonna.gr/collections/dilov)
-  Updated: 2026-12-13T12:40:50Z
+  Updated: 2026-12-16T15:11:04Z
   Total Products: 10
 - [Sales](https://vestadonna.gr/collections/sales)
-  Updated: 2026-12-13T12:06:59Z
+  Updated: 2026-12-20T13:18:39Z
   Total Products: 820
 - [Παντελόνες](https://vestadonna.gr/collections/παντελόνες)
-  Updated: 2026-12-08T14:20:57Z
-  Total Products: 81
+  Updated: 2026-12-20T13:16:55Z
+  Total Products: 80
 - [Vesta Donna](https://vestadonna.gr/collections/vesta-donna)
-  Updated: 2026-12-09T11:53:51Z
+  Updated: 2026-12-16T15:11:05Z
   Total Products: 92
 - [AVADA Email Marketing - Best Sellers](https://vestadonna.gr/collections/avada-email-marketing-best-sellers)
-  Updated: 2026-12-14T17:41:20Z
+  Updated: 2026-12-21T12:14:20Z
   Total Products: 1539
 - [AVADA Email Marketing - Newest Products](https://vestadonna.gr/collections/avada-email-marketing-newest-products)
-  Updated: 2026-12-14T17:41:20Z
+  Updated: 2026-12-21T12:14:20Z
   Total Products: 1539
 - [Greek Archaic Kori](https://vestadonna.gr/collections/greek-archaic-kori)
-  Updated: 2026-05-22T13:43:45Z
+  Updated: 2026-12-16T15:11:05Z
   Total Products: 1
 - [High Garden](https://vestadonna.gr/collections/high-garden)
-  Updated: 2026-11-19T23:20:27Z
+  Updated: 2026-12-16T15:11:05Z
   Total Products: 3
 - [Italians](https://vestadonna.gr/collections/italians)
-  Updated: 2026-11-28T10:44:34Z
+  Updated: 2026-12-16T15:11:05Z
   Total Products: 20
 - [Σετ - Σύνολα](https://vestadonna.gr/collections/σετ-συνολα)
-  Updated: 2026-12-14T14:33:40Z
+  Updated: 2026-12-19T10:18:50Z
   Total Products: 350
 - [Never on Sunday](https://vestadonna.gr/collections/never-on-sunday)
-  Updated: 2026-12-08T14:23:43Z
+  Updated: 2026-12-16T15:11:06Z
   Total Products: 27
 - [Innocent](https://vestadonna.gr/collections/innocent)
-  Updated: 2026-12-14T17:41:20Z
+  Updated: 2026-12-18T12:11:55Z
   Total Products: 221
 - [URBANCODE](https://vestadonna.gr/collections/urbancode-vegancode)
-  Updated: 2026-11-25T15:05:31Z
+  Updated: 2026-12-16T15:11:06Z
   Total Products: 6
 - [Sac & Co](https://vestadonna.gr/collections/sac-co): Δωρεάν μεταφορικά για παραγγελίες άνω των 80€.
-  Updated: 2026-11-19T22:29:21Z
+  Updated: 2026-12-16T15:11:06Z
   Total Products: 12
 - [Μαντήλες](https://vestadonna.gr/collections/μαντήλες)
-  Updated: 2026-11-17T18:17:50Z
+  Updated: 2026-12-20T13:18:39Z
   Total Products: 8
 - [Σαμπό](https://vestadonna.gr/collections/σαμπό): Vesta Donna - Fashion Boutique. Δωρεάν μεταφορικά για παραγγελίες άνω των 80 ευρώ.
-  Updated: 2026-10-13T13:28:28Z
+  Updated: 2026-12-16T15:11:07Z
   Total Products: 1
 - [Please](https://vestadonna.gr/collections/please)
-  Updated: 2026-12-14T14:31:14Z
+  Updated: 2026-12-18T02:38:22Z
   Total Products: 87
 - [Μάσκες ύπνου](https://vestadonna.gr/collections/μάσκες-ύπνου)
-  Updated: 2026-11-17T18:08:51Z
+  Updated: 2026-12-16T15:11:07Z
   Total Products: 0
 - [Resortwear](https://vestadonna.gr/collections/resort-wear)
-  Updated: 2026-11-20T12:55:36Z
+  Updated: 2026-12-16T15:11:07Z
   Total Products: 62
 - [Beachwear Παρεό](https://vestadonna.gr/collections/beachwear-παρεό)
-  Updated: 2026-11-19T11:13:07Z
+  Updated: 2026-12-16T15:11:07Z
   Total Products: 1
 - [Ayios](https://vestadonna.gr/collections/ayios-athens)
-  Updated: 2026-12-03T13:01:13Z
+  Updated: 2026-12-16T15:11:08Z
   Total Products: 32
 - [Scrunchies](https://vestadonna.gr/collections/scrunchies)
-  Updated: 2026-11-17T18:07:44Z
+  Updated: 2026-12-16T15:11:08Z
   Total Products: 0
 - [FESTIVE](https://vestadonna.gr/collections/festive)
-  Updated: 2026-11-27T10:43:46Z
+  Updated: 2026-12-16T15:11:08Z
   Total Products: 3
 - [Discounts & Offers](https://vestadonna.gr/collections/discounts-offers)
-  Updated: 2024-06-04T09:41:57Z
+  Updated: 2026-12-16T15:11:08Z
   Total Products: 0
 - [Special Occasion](https://vestadonna.gr/collections/special-occasion)
-  Updated: 2026-11-19T14:30:22Z
+  Updated: 2026-12-16T15:11:08Z
   Total Products: 27
 - [ECLIPSE](https://vestadonna.gr/collections/eclipse)
-  Updated: 2024-10-09T15:08:18Z
+  Updated: 2026-12-16T15:11:08Z
   Total Products: 0
 - [Best  Products](https://vestadonna.gr/collections/best--products)
-  Updated: 2026-12-14T17:41:20Z
+  Updated: 2026-12-21T12:14:20Z
   Total Products: 1542
 - [Newest Products](https://vestadonna.gr/collections/newest-products)
-  Updated: 2026-12-14T17:41:20Z
+  Updated: 2026-12-21T12:14:20Z
   Total Products: 1542
 - [DROP 1](https://vestadonna.gr/collections/drop-1)
-  Updated: 2026-06-23T18:06:03Z
+  Updated: 2026-12-16T15:11:09Z
   Total Products: 0
 - [DROP 2](https://vestadonna.gr/collections/drop-2)
-  Updated: 2026-04-06T16:13:59Z
+  Updated: 2026-12-16T15:11:09Z
   Total Products: 0
 - [DROP 3](https://vestadonna.gr/collections/drop-3)
-  Updated: 2026-10-13T13:43:55Z
+  Updated: 2026-12-16T15:11:09Z
   Total Products: 0
 - [DROP 4](https://vestadonna.gr/collections/drop-4)
-  Updated: 2025-05-29T10:20:05Z
+  Updated: 2026-12-16T15:11:09Z
   Total Products: 0
 - [DROP 5](https://vestadonna.gr/collections/drop-5)
-  Updated: 2026-11-19T14:24:58Z
+  Updated: 2026-12-19T12:05:06Z
   Total Products: 1
 - [CUTCUUTUR SALES](https://vestadonna.gr/collections/θη)
-  Updated: 2026-12-08T14:15:12Z
+  Updated: 2026-12-16T15:11:10Z
   Total Products: 30
 - [PEACE & CHAOS SALES](https://vestadonna.gr/collections/p-c-sales)
-  Updated: 2026-12-13T12:06:59Z
+  Updated: 2026-12-20T13:18:39Z
   Total Products: 86
 - [MOUTAKI SALES](https://vestadonna.gr/collections/moutaki-sales)
-  Updated: 2026-12-12T12:11:47Z
+  Updated: 2026-12-19T10:20:30Z
   Total Products: 273
 - [NEMA SALES](https://vestadonna.gr/collections/nema-sales)
-  Updated: 2026-11-24T18:08:07Z
+  Updated: 2026-12-19T11:52:19Z
   Total Products: 90
 - [INNOCENT SALES](https://vestadonna.gr/collections/innocent-sales)
-  Updated: 2026-12-12T11:38:24Z
+  Updated: 2026-12-18T12:11:55Z
   Total Products: 141
 - [NEVER ON SUNDAY SALES](https://vestadonna.gr/collections/neveronsunday-sales)
-  Updated: 2026-12-08T14:23:42Z
+  Updated: 2026-12-16T15:11:11Z
   Total Products: 21
 - [MILLA SALES](https://vestadonna.gr/collections/milla-sales)
-  Updated: 2026-12-08T14:17:25Z
+  Updated: 2026-12-16T15:11:11Z
   Total Products: 34
 - [SAC & CO SALES](https://vestadonna.gr/collections/sac-co-sales)
-  Updated: 2026-11-19T22:29:21Z
+  Updated: 2026-12-16T15:11:11Z
   Total Products: 12
 - [vesta10](https://vestadonna.gr/collections/vesta10)
-  Updated: 2026-12-03T13:01:13Z
+  Updated: 2026-12-16T15:11:11Z
   Total Products: 32
 - [Green](https://vestadonna.gr/collections/green)
-  Updated: 2026-11-19T11:13:06Z
+  Updated: 2026-12-16T15:11:11Z
   Total Products: 8
 - [Everything](https://vestadonna.gr/collections/everything)
-  Updated: 2026-12-14T17:41:20Z
+  Updated: 2026-12-21T12:14:20Z
   Total Products: 1539
 - [Πανωφόρια](https://vestadonna.gr/collections/πανωφόρια)
-  Updated: 2026-12-14T12:12:11Z
+  Updated: 2026-12-20T13:16:55Z
   Total Products: 96
 - [Summer Offers -50%](https://vestadonna.gr/collections/summer-offers-50): Στα προϊόντα της κατηγορίας δεν πραγματοποιούνται Αλλαγές και Επιστροφές.
-  Updated: 2026-12-01T18:31:03Z
+  Updated: 2026-12-16T15:11:12Z
   Total Products: 49
 - [Πανωφόρι](https://vestadonna.gr/collections/πανωφόρια-2)
-  Updated: 2026-12-12T11:38:24Z
+  Updated: 2026-12-19T10:18:50Z
   Total Products: 64
 - [Φορέματα](https://vestadonna.gr/collections/φορέματα-1)
-  Updated: 2026-12-12T11:36:04Z
+  Updated: 2026-12-16T15:11:12Z
   Total Products: 173
 - [Τοπ](https://vestadonna.gr/collections/τοπ)
-  Updated: 2026-12-14T17:41:20Z
+  Updated: 2026-12-20T13:16:55Z
   Total Products: 288
 - [Φούστες](https://vestadonna.gr/collections/φούστες)
-  Updated: 2026-12-14T14:31:14Z
+  Updated: 2026-12-20T13:18:40Z
   Total Products: 60
 - [Παντελόνια](https://vestadonna.gr/collections/παντελόνια)
-  Updated: 2026-12-14T14:28:12Z
+  Updated: 2026-12-19T10:20:30Z
   Total Products: 357
 - [Ολόσωμες Φόρμες](https://vestadonna.gr/collections/ολόσωμες-φόρμες-1)
-  Updated: 2026-11-24T13:45:32Z
+  Updated: 2026-12-16T15:11:13Z
   Total Products: 26
 - [Υποδήματα](https://vestadonna.gr/collections/υποδήματα-1)
-  Updated: 2026-11-30T12:02:31Z
+  Updated: 2026-12-16T15:11:13Z
   Total Products: 34
 - [Beachwear](https://vestadonna.gr/collections/beachwear)
-  Updated: 2026-11-19T14:30:22Z
+  Updated: 2026-12-19T12:05:06Z
   Total Products: 17
 - [Αξεσουάρ](https://vestadonna.gr/collections/accessories)
-  Updated: 2026-12-13T12:40:50Z
+  Updated: 2026-12-20T13:18:39Z
   Total Products: 112
 - [White](https://vestadonna.gr/collections/white)
-  Updated: 2026-12-08T14:15:11Z
+  Updated: 2026-12-16T15:11:13Z
   Total Products: 22
 - [Cutcuuturr](https://vestadonna.gr/collections/cutcuutur-1)
-  Updated: 2026-12-08T14:15:12Z
+  Updated: 2026-12-16T15:11:14Z
   Total Products: 30
 - [CASUAL ΦΟΡΈΜΑΤΑ](https://vestadonna.gr/collections/casual-φορέματα)
-  Updated: 2026-11-27T10:40:14Z
+  Updated: 2026-12-16T15:11:14Z
   Total Products: 37
 - [Spirit Collection](https://vestadonna.gr/collections/spirit-collection)
-  Updated: 2025-09-18T15:06:55Z
+  Updated: 2026-12-16T15:11:14Z
   Total Products: 0
 - [Δαχτυλίδια](https://vestadonna.gr/collections/δαχτυλίδια)
-  Updated: 2026-09-10T12:43:03Z
+  Updated: 2026-12-16T15:11:14Z
   Total Products: 6
 - [Eco Leather](https://vestadonna.gr/collections/eco-leather)
-  Updated: 2026-12-14T14:28:12Z
+  Updated: 2026-12-18T12:11:55Z
   Total Products: 35
 - [Όλα Τα Ενδύματα](https://vestadonna.gr/collections/όλα-τα-ενδύματα)
-  Updated: 2026-12-08T14:15:09Z
+  Updated: 2026-12-19T11:52:19Z
   Total Products: 34
 - [BLACK FRIDAY](https://vestadonna.gr/collections/black-friday): Στα προϊόντα της κατηγορίας δεν πραγματοποιούνται Αλλαγές και Επιστροφές.
-  Updated: 2026-12-01T18:31:03Z
+  Updated: 2026-12-16T15:11:15Z
   Total Products: 20
 - [Eirianna](https://vestadonna.gr/collections/eirianna)
-  Updated: 2026-12-08T14:20:57Z
+  Updated: 2026-12-16T15:11:15Z
   Total Products: 11
 - [Festive Wear](https://vestadonna.gr/collections/festive-wear)
-  Updated: 2026-12-08T14:20:57Z
+  Updated: 2026-12-16T15:11:15Z
   Total Products: 13
 - [Winter Offers | Έως -70%](https://vestadonna.gr/collections/winter-offers): Σε αυτή την κατηγορία προϊόντων δεν πραγματοποιούνται αλλαγές ή επιστροφές.
-  Updated: 2026-12-13T12:06:59Z
+  Updated: 2026-12-19T12:03:22Z
   Total Products: 185
 - [Summer Offers | Έως -70%](https://vestadonna.gr/collections/summer-offers): Σε αυτή την κατηγορία προϊόντων δεν πραγματοποιούνται αλλαγές ή επιστροφές.
-  Updated: 2026-12-08T14:20:57Z
+  Updated: 2026-12-19T12:05:06Z
   Total Products: 241
 - [Offers 50-60%](https://vestadonna.gr/collections/offers-50-60)
-  Updated: 2026-12-01T18:31:04Z
+  Updated: 2026-12-16T15:11:15Z
   Total Products: 28
 - [Newsletter Sales 10](https://vestadonna.gr/collections/newsletter-sales-10)
-  Updated: 2026-12-14T17:41:20Z
+  Updated: 2026-12-21T12:14:20Z
   Total Products: 693
 - [Special Occasions](https://vestadonna.gr/collections/special-occasions)
-  Updated: 2026-12-13T12:06:59Z
+  Updated: 2026-12-20T13:20:03Z
   Total Products: 282
 - [Teem](https://vestadonna.gr/collections/teem)
-  Updated: 2026-12-14T12:12:11Z
+  Updated: 2026-12-19T12:03:22Z
   Total Products: 37
 - [Sarah Chole](https://vestadonna.gr/collections/sarah-chole)
-  Updated: 2026-10-13T13:41:34Z
+  Updated: 2026-12-16T15:11:16Z
   Total Products: 13
 - [She By She](https://vestadonna.gr/collections/she-by-she)
-  Updated: 2026-11-30T12:02:31Z
+  Updated: 2026-12-16T15:11:16Z
   Total Products: 21
 - [Κάλτσες](https://vestadonna.gr/collections/kaltses)
-  Updated: 2026-05-24T20:32:47Z
+  Updated: 2026-12-16T15:11:17Z
   Total Products: 0
 - [Καρφίτσες](https://vestadonna.gr/collections/karfitses)
-  Updated: 2026-09-18T15:11:17Z
+  Updated: 2026-12-16T15:11:17Z
   Total Products: 8
 - [Sales](https://vestadonna.gr/collections/): Σε αυτή την κατηγορία προϊόντων δεν πραγματοποιούνται αλλαγές ή επιστροφές.
-  Updated: 2026-12-13T12:06:59Z
+  Updated: 2026-12-19T12:05:06Z
   Total Products: 567
 - [Wellness](https://vestadonna.gr/collections/wellness)
-  Updated: 2026-12-01T17:17:52Z
+  Updated: 2026-12-20T13:17:53Z
   Total Products: 18
 - [BLACK FRIDAY | EXCLUSIVE DEALS](https://vestadonna.gr/collections/black-friday-exclusive-deals): Η Black Friday έφτασε στη Vesta Donna! Αγαπημένα fashion brands και ξεχωριστές συλλογές σε μοναδικές τιμές. Ανακαλύψτε επιλεγμένα κομμάτια με ειδικές προσφορές και ανανεώστε την γκαρνταρόμπα σας με στιλ!
-  Updated: 2026-11-18T14:32:56Z
+  Updated: 2026-12-16T15:11:17Z
   Total Products: 1
 - [CHRISTMAS15](https://vestadonna.gr/collections/christmas15)
-  Updated: 2026-12-14T17:41:20Z
+  Updated: 2026-12-21T12:14:20Z
   Total Products: 722
 
 ## Blogs
