@@ -6,7 +6,7 @@
 - Timezone: Africa/Johannesburg
 - Created At: 2017-06-22T06:41:36Z
 - Contact Email: online@hgmw.co.za
-- Updated At: 2026-12-15T00:35:46.461Z
+- Updated At: 2026-12-22T00:36:15.559Z
 
 ## Products
 
@@ -535,25 +535,25 @@
   Updated: 2026-10-26T11:02:39Z
   Total Products: 1
 - [Pro Audio](https://www.harrygreenmusicworld.co.za/collections/pro-audio)
-  Updated: 2026-12-11T12:05:13Z
+  Updated: 2026-12-18T12:04:34Z
   Total Products: 1146
 - [Studio](https://www.harrygreenmusicworld.co.za/collections/studio)
-  Updated: 2026-12-09T10:44:37Z
+  Updated: 2026-12-18T12:04:34Z
   Total Products: 704
 - [Headphones](https://www.harrygreenmusicworld.co.za/collections/headphones)
-  Updated: 2026-12-03T10:14:38Z
+  Updated: 2026-12-18T12:04:34Z
   Total Products: 111
 - [Lighting & Stage Effects](https://www.harrygreenmusicworld.co.za/collections/lighting-stage-effects)
   Updated: 2026-12-01T07:14:14Z
   Total Products: 41
 - [Guitar](https://www.harrygreenmusicworld.co.za/collections/guitars)
-  Updated: 2026-12-12T12:05:46Z
-  Total Products: 1624
+  Updated: 2026-12-21T08:04:12Z
+  Total Products: 1623
 - [Keys](https://www.harrygreenmusicworld.co.za/collections/keys)
   Updated: 2026-12-11T12:05:13Z
   Total Products: 383
 - [Drums](https://www.harrygreenmusicworld.co.za/collections/drums)
-  Updated: 2026-12-11T12:05:13Z
+  Updated: 2026-12-19T12:04:58Z
   Total Products: 821
 - [Orchestra](https://www.harrygreenmusicworld.co.za/collections/strings)
   Updated: 2026-12-09T13:43:37Z
@@ -562,7 +562,7 @@
   Updated: 2026-12-09T08:26:50Z
   Total Products: 111
 - [Bags & Cases](https://www.harrygreenmusicworld.co.za/collections/bags-cases)
-  Updated: 2026-12-09T08:27:18Z
+  Updated: 2026-12-18T12:54:55Z
   Total Products: 91
 - [Studio Interfaces](https://www.harrygreenmusicworld.co.za/collections/interfaces)
   Updated: 2026-12-04T10:27:11Z
@@ -571,7 +571,7 @@
   Updated: 2026-11-20T14:07:15Z
   Total Products: 53
 - [Studio Microphones](https://www.harrygreenmusicworld.co.za/collections/studio-microphones)
-  Updated: 2026-12-09T08:27:12Z
+  Updated: 2026-12-18T12:04:34Z
   Total Products: 181
 - [Studio Mixers](https://www.harrygreenmusicworld.co.za/collections/studio-mixers)
   Updated: 2026-12-04T11:26:46Z
@@ -580,23 +580,23 @@
   Updated: 2026-12-04T10:27:11Z
   Total Products: 48
 - [Pro Audio - Microphones & Wireless Systems](https://www.harrygreenmusicworld.co.za/collections/live-microphones)
-  Updated: 2026-12-09T08:27:12Z
+  Updated: 2026-12-18T12:04:34Z
   Total Products: 216
 - [Racks & Cases](https://www.harrygreenmusicworld.co.za/collections/racks-cases)
-  Updated: 2026-12-09T08:26:58Z
+  Updated: 2026-12-18T11:04:48Z
   Total Products: 61
 - [DJ](https://www.harrygreenmusicworld.co.za/collections/dj)
-  Updated: 2026-12-10T08:32:14Z
+  Updated: 2026-12-18T12:04:34Z
   Total Products: 94
 - [Brass & Wind](https://www.harrygreenmusicworld.co.za/collections/wind-brass)
-  Updated: 2026-12-09T13:43:37Z
+  Updated: 2026-12-18T12:54:57Z
   Total Products: 190
 - [Auctions](https://www.harrygreenmusicworld.co.za/collections/auction-today)
   Updated: 2026-08-28T08:31:09Z
   Total Products: 0
 - [Buy](https://www.harrygreenmusicworld.co.za/collections/browse)
-  Updated: 2026-12-12T12:05:46Z
-  Total Products: 5717
+  Updated: 2026-12-21T08:04:12Z
+  Total Products: 5714
 - [Stentor](https://www.harrygreenmusicworld.co.za/collections/stentor)
   Updated: 2026-08-25T07:30:17Z
   Total Products: 11
@@ -613,7 +613,7 @@
   Updated: 2026-11-26T12:54:47Z
   Total Products: 14
 - [Drums Electronic](https://www.harrygreenmusicworld.co.za/collections/drums-electric)
-  Updated: 2026-12-11T12:05:13Z
+  Updated: 2026-12-17T06:51:51Z
   Total Products: 37
 - [Keys - Portable & Arranger Keyboards](https://www.harrygreenmusicworld.co.za/collections/keys-keyboards)
   Updated: 2026-12-01T07:14:16Z
@@ -625,23 +625,23 @@
   Updated: 2026-11-20T09:55:55Z
   Total Products: 8
 - [Drums Accessories](https://www.harrygreenmusicworld.co.za/collections/drums-accessories)
-  Updated: 2026-12-09T08:27:16Z
+  Updated: 2026-12-18T12:54:55Z
   Total Products: 163
 - [Guitar Accessories](https://www.harrygreenmusicworld.co.za/collections/guitar-accessories)
-  Updated: 2026-12-11T12:05:13Z
+  Updated: 2026-12-21T08:04:12Z
   Total Products: 278
 - [Bass Guitar](https://www.harrygreenmusicworld.co.za/collections/guitar-bass)
   Updated: 2026-12-09T08:27:21Z
   Total Products: 132
 - [Electric Guitar](https://www.harrygreenmusicworld.co.za/collections/electric-guitar)
-  Updated: 2026-12-08T12:02:44Z
+  Updated: 2026-12-16T12:04:27Z
   Total Products: 217
 - [Drums - Shell Packs](https://www.harrygreenmusicworld.co.za/collections/acoustic-drums)
   Updated: 2026-11-20T14:31:26Z
   Total Products: 47
 - [Classical Guitar](https://www.harrygreenmusicworld.co.za/collections/classical-guitar)
-  Updated: 2026-12-09T08:27:18Z
-  Total Products: 81
+  Updated: 2026-12-18T07:37:45Z
+  Total Products: 80
 - [Keys - Keyboard Accessories](https://www.harrygreenmusicworld.co.za/collections/keys-accessories)
   Updated: 2026-12-11T12:05:13Z
   Total Products: 110
@@ -661,7 +661,7 @@
   Updated: 2026-12-09T13:43:24Z
   Total Products: 85
 - [Pro Audio Accessories](https://www.harrygreenmusicworld.co.za/collections/pro-audio-accessories)
-  Updated: 2026-12-11T12:05:13Z
+  Updated: 2026-12-18T11:10:31Z
   Total Products: 219
 - [Keys - Grand Pianos](https://www.harrygreenmusicworld.co.za/collections/keys-grand)
   Updated: 2026-11-20T09:01:57Z
@@ -688,7 +688,7 @@
   Updated: 2026-12-03T10:33:52Z
   Total Products: 54
 - [Guitar Cases & Bags](https://www.harrygreenmusicworld.co.za/collections/guitar-cases-bags)
-  Updated: 2026-12-10T12:04:10Z
+  Updated: 2026-12-18T12:54:56Z
   Total Products: 95
 - [Drum Cymbals](https://www.harrygreenmusicworld.co.za/collections/drums-cymbals)
   Updated: 2026-12-09T10:44:34Z
@@ -697,16 +697,16 @@
   Updated: 2026-12-09T08:21:45Z
   Total Products: 167
 - [Drum Sticks](https://www.harrygreenmusicworld.co.za/collections/drums-sticks)
-  Updated: 2026-12-11T12:05:13Z
+  Updated: 2026-12-19T12:04:58Z
   Total Products: 30
 - [Drum Parts](https://www.harrygreenmusicworld.co.za/collections/drums-parts)
-  Updated: 2026-12-04T11:13:50Z
+  Updated: 2026-12-19T12:04:58Z
   Total Products: 38
 - [Pro Audio - Signal Processing & DI Boxes](https://www.harrygreenmusicworld.co.za/collections/pro-audio-signal-processing-di-boxes)
   Updated: 2026-12-10T12:04:10Z
   Total Products: 31
 - [Pro Audio - Monitoring](https://www.harrygreenmusicworld.co.za/collections/pro-audio-monitoring)
-  Updated: 2026-11-24T08:49:54Z
+  Updated: 2026-12-18T12:04:34Z
   Total Products: 74
 - [Pro Audio - Mixers](https://www.harrygreenmusicworld.co.za/collections/pro-audio-mixers)
   Updated: 2026-12-04T11:26:46Z
@@ -721,7 +721,7 @@
   Updated: 2026-12-04T11:26:46Z
   Total Products: 112
 - [Studio Headphones](https://www.harrygreenmusicworld.co.za/collections/studio-headphones)
-  Updated: 2026-11-24T08:49:54Z
+  Updated: 2026-12-18T12:04:34Z
   Total Products: 56
 - [Studio MIDI Controllers & Production](https://www.harrygreenmusicworld.co.za/collections/studio-midi-controllers-production)
   Updated: 2026-12-09T10:44:37Z
@@ -745,7 +745,7 @@
   Updated: 2026-11-20T09:56:02Z
   Total Products: 16
 - [DJ Headphones](https://www.harrygreenmusicworld.co.za/collections/dj-headphones)
-  Updated: 2026-11-20T09:55:56Z
+  Updated: 2026-12-18T12:04:34Z
   Total Products: 12
 - [Samplers & Performance Controllers](https://www.harrygreenmusicworld.co.za/collections/samplers-performance-controllers)
   Updated: 2026-12-02T10:11:35Z
@@ -1027,6 +1027,15 @@
   - [Steps to Choose an Affordable Acoustic Guitar for Beginners](https://www.harrygreenmusicworld.co.za/blogs/harry-s-picks/steps-to-choose-an-affordable-acoustic-guitar-for-beginners): Steps to Choose an Affordable Acoustic Guitar for Beginners
     Updated: 2026-12-14T01:09:12Z
     Author: HGMW
+  - [Educational Insights into the World of Affordable Acoustic Guitars for Beginners](https://www.harrygreenmusicworld.co.za/blogs/harry-s-picks/educational-insights-into-the-world-of-affordable-acoustic-guitars-for-beginners): Educational Insights into the World of Affordable Acoustic Guitars for Beginners
+    Updated: 2026-12-16T01:11:27Z
+    Author: HGMW
+  - [Affordable Acoustic Guitars: Quick-Start Guide for Beginners](https://www.harrygreenmusicworld.co.za/blogs/harry-s-picks/affordable-acoustic-guitars-quick-start-guide-for-beginners): Affordable Acoustic Guitars: Quick-Start Guide for Beginners
+    Updated: 2026-12-19T00:20:27Z
+    Author: HGMW
+  - [How-To: Choosing Your First Budget Acoustic Guitar as a Beginner](https://www.harrygreenmusicworld.co.za/blogs/harry-s-picks/how-to-choosing-your-first-budget-acoustic-guitar-as-a-beginner): How-To: Choosing Your First Budget Acoustic Guitar as a Beginner
+    Updated: 2026-12-21T01:09:04Z
+    Author: HGMW
 
 ## Store Pages
 
@@ -1044,7 +1053,7 @@
 ## Policies
 
 - [Privacy Policy](https://www.harrygreenmusicworld.co.za/policies/privacy-policy)
-  Updated: 2026-12-08T19:10:15Z
+  Updated: 2026-12-15T16:09:13Z
 - [Shipping Policy](https://www.harrygreenmusicworld.co.za/policies/shipping-policy)
   Updated: 2024-09-23T09:52:05Z
 - [Refund Policy](https://www.harrygreenmusicworld.co.za/policies/refund-policy)
