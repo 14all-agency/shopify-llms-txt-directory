@@ -6,12 +6,12 @@
 - Timezone: Europe/Amsterdam
 - Created At: 2025-12-07T00:30:26Z
 - Contact Email: info@femeniqa.com
-- Updated At: 2026-12-14T00:19:25.307Z
+- Updated At: 2026-12-22T00:19:23.224Z
 
 ## Products
 
 - [Plus Size Layered Top & Wide-Leg Pants Set | Femeniqa](https://femeniqa.com/products/rebecca-elegant-two-piece-set): Shop our plus size layered top & wide-leg pants set in sizes XS–3XL. Matching co-ord set, effortless to wear. Free US shipping & 30-day returns.
-  Updated: 2026-11-22T12:03:34Z
+  Updated: 2026-12-17T22:23:29Z
   Vendor: Femeniqa
   Product Type: Sets
   Availability: Available
@@ -213,7 +213,7 @@
     Image: https://cdn.shopify.com/s/files/1/0970/1995/3495/files/hf_20260312_122249_c3205726-effc-454d-b56c-ae66db883ba5.jpg?v=1775387578
     Price: $74.99 USD
 - [Plus Size Tiered Flutter Sleeve Midi Dress | Femeniqa](https://femeniqa.com/products/charlotte): Shop our plus size tiered flutter sleeve midi dress in sizes S–3XL. Flattering fit and all-day comfort. Free US shipping & 30-day returns.
-  Updated: 2026-11-22T12:03:34Z
+  Updated: 2026-12-17T22:23:29Z
   Vendor: Femeniqa
   Product Type: Dresses
   Availability: Available
@@ -315,7 +315,7 @@
     Image: https://cdn.shopify.com/s/files/1/0970/1995/3495/files/hf_20260331_134330_8276e8e8-5152-4250-845e-2d7a0580c870.png?v=1775387632
     Price: $74.99 USD
 - [Plus Size Lace Asymmetric Hem Party Dress | Femeniqa](https://femeniqa.com/products/juliana): Shop our plus size lace asymmetric hem party dress in sizes L–6XL. Flattering fit and all-day comfort. Free US shipping & 30-day returns.
-  Updated: 2026-11-22T12:03:33Z
+  Updated: 2026-12-17T22:23:30Z
   Vendor: Femeniqa
   Product Type: Dresses
   Availability: Available
@@ -517,7 +517,7 @@
     Image: https://cdn.shopify.com/s/files/1/0970/1995/3495/files/014b1f3e2bb3468a9ba455c7b90fb9c7.jpg?v=1775387693
     Price: $74.99 USD
 - [Plus Size Long Sleeve Pleated Midi Dress | Femeniqa](https://femeniqa.com/products/sophie-long-sleeve-pleated-dress): Shop our plus size long sleeve pleated midi dress in sizes S–3XL. Flattering fit and all-day comfort. Free US shipping & 30-day returns.
-  Updated: 2026-11-22T12:03:33Z
+  Updated: 2026-12-17T22:23:30Z
   Vendor: Femeniqa
   Product Type: Dresses
   Availability: Available
@@ -571,7 +571,7 @@
     Image: https://cdn.shopify.com/s/files/1/0970/1995/3495/files/fb066b97cde84ae6c5005e0cb7d9a056_1080x_d9eed9b9-c8a8-4c08-851a-61644d87c19a.webp?v=1775387693
     Price: $68.99 USD
 - [Plus Size Oversized Button-Up Shirt Dress | Femeniqa](https://femeniqa.com/products/oversized-shirt-dress): Shop our plus size oversized button-up shirt dress in sizes S–2XL. Flattering fit and all-day comfort. Free US shipping & 30-day returns.
-  Updated: 2026-11-22T12:03:34Z
+  Updated: 2026-12-17T22:23:31Z
   Vendor: Femeniqa
   Product Type: Dresses
   Availability: Available
@@ -657,7 +657,7 @@
     Image: https://cdn.shopify.com/s/files/1/0970/1995/3495/files/IMG-8603.jpg?v=1775387693
     Price: $57.99 USD
 - [Plus Size Short Sleeve A-Line Midi Dress | Femeniqa](https://femeniqa.com/products/mirabel): Shop our plus size short sleeve a-line midi dress in sizes S–2XL. Flattering fit and all-day comfort. Free US shipping & 30-day returns.
-  Updated: 2026-11-22T12:03:35Z
+  Updated: 2026-12-17T22:23:31Z
   Vendor: Femeniqa
   Product Type: Dresses
   Availability: Available
@@ -863,7 +863,7 @@
     Image: https://cdn.shopify.com/s/files/1/0970/1995/3495/files/b45a2beffe6e49c29331849eab8f5771.jpg?v=1775387693
     Price: $91.99 USD
 - [Plus Size Belted Knit Midi Sweater Dress | Femeniqa](https://femeniqa.com/products/diane-knitted-midi-dress-with-belt-and-high-neck): Shop our plus size belted knit midi sweater dress in sizes XS–3XL. Flattering fit and all-day comfort. Free US shipping & 30-day returns.
-  Updated: 2026-11-22T12:03:34Z
+  Updated: 2026-12-17T22:23:31Z
   Vendor: Femeniqa
   Product Type: Dresses
   Availability: Available
@@ -897,7 +897,7 @@
     Image: https://cdn.shopify.com/s/files/1/0970/1995/3495/files/YJ684-YS_1.jpg?v=1775387693
     Price: $80.99 USD
 - [Plus Size Mock Neck Long Sleeve Maxi Dress | Femeniqa](https://femeniqa.com/products/donna-timeless-long-dress): Shop our plus size mock neck long sleeve maxi dress in sizes S–3XL. Flattering fit and all-day comfort. Free US shipping & 30-day returns.
-  Updated: 2026-11-22T12:03:35Z
+  Updated: 2026-12-17T22:23:32Z
   Vendor: Femeniqa
   Product Type: Dresses
   Availability: Available
@@ -1023,7 +1023,7 @@
     Image: https://cdn.shopify.com/s/files/1/0970/1995/3495/files/YJ803-YS-Green.jpg?v=1775387694
     Price: $68.99 USD
 - [Plus Size Boho Print Relaxed Tunic Dress | Femeniqa](https://femeniqa.com/products/francis-bohemian-casual-dress): Shop our plus size boho print relaxed tunic dress in sizes S–3XL. Flattering fit and all-day comfort. Free US shipping & 30-day returns.
-  Updated: 2026-11-22T12:03:37Z
+  Updated: 2026-12-17T22:23:32Z
   Vendor: Femeniqa
   Product Type: Dresses
   Availability: Available
@@ -1101,7 +1101,7 @@
     Image: https://cdn.shopify.com/s/files/1/0970/1995/3495/files/hf_20260325_192950_24bddcb1-4da8-4508-a13e-ac5f3a71e950.png?v=1775387697
     Price: $68.99 USD
 - [Plus Size Short Sleeve Denim Shift Dress | Femeniqa](https://femeniqa.com/products/christine): Shop our plus size short sleeve denim shift dress in sizes S–3XL. Flattering fit and all-day comfort. Free US shipping & 30-day returns.
-  Updated: 2026-11-22T12:03:36Z
+  Updated: 2026-12-17T22:23:33Z
   Vendor: Femeniqa
   Product Type: Dresses
   Availability: Available
@@ -1131,7 +1131,7 @@
     Image: https://cdn.shopify.com/s/files/1/0970/1995/3495/files/S4fbdeaaba4fc4ec78259bfd2aad9465e6-Photoroom-Photoroom.jpg?v=1775387694
     Price: $91.99 USD
 - [Plus Size Fitted V-Neck Bodycon Dress | Femeniqa](https://femeniqa.com/products/lavenza): Shop our plus size fitted v-neck bodycon dress in sizes S–3XL. Flattering fit and all-day comfort. Free US shipping & 30-day returns.
-  Updated: 2026-11-22T12:03:36Z
+  Updated: 2026-12-17T22:23:33Z
   Vendor: Femeniqa
   Product Type: Dresses
   Availability: Available
@@ -1257,7 +1257,7 @@
     Image: https://cdn.shopify.com/s/files/1/0970/1995/3495/files/Dark-Green_ee431850-116f-4d07-8942-6f5b71a0a518.jpg?v=1775387695
     Price: $80.99 USD
 - [Plus Size Cut-Out Shoulder Belted Jacket | Femeniqa](https://femeniqa.com/products/cut-out-shoulder-jacket-black): Shop our plus size cut-out shoulder belted jacket in sizes XS–XL. Easy layering piece for fall and winter. Free US shipping & 30-day returns.
-  Updated: 2026-11-22T12:03:36Z
+  Updated: 2026-12-17T22:23:34Z
   Vendor: Femeniqa
   Product Type: Jackets & Blazers
   Availability: Available
@@ -1303,7 +1303,7 @@
     Image: https://cdn.shopify.com/s/files/1/0970/1995/3495/files/DSC-751.jpg?v=1775387694
     Price: $159.99 USD
 - [Plus Size Striped A-Line Midi Dress | Femeniqa](https://femeniqa.com/products/brienne™-striped-midi-dress-1): Shop our plus size striped a-line midi dress in sizes S–4XL. Flattering fit and all-day comfort. Free US shipping & 30-day returns.
-  Updated: 2026-11-22T12:03:37Z
+  Updated: 2026-12-17T22:23:34Z
   Vendor: Femeniqa
   Product Type: Dresses
   Availability: Available
@@ -1393,7 +1393,7 @@
     Image: https://cdn.shopify.com/s/files/1/0970/1995/3495/files/ChatGPT_Image_10_aug_2025_06_45_41.png?v=1775387696
     Price: $129.99 USD
 - [Plus Size Floral Puff Sleeve Dress | Femeniqa](https://femeniqa.com/products/elisa): Shop our plus size floral puff sleeve dress in sizes S–3XL. Flattering fit and all-day comfort. Free US shipping & 30-day returns.
-  Updated: 2026-11-22T12:03:36Z
+  Updated: 2026-12-17T22:23:35Z
   Vendor: Femeniqa
   Product Type: Dresses
   Availability: Available
@@ -1471,7 +1471,7 @@
     Image: https://cdn.shopify.com/s/files/1/0970/1995/3495/files/de4005bc17524cd0b2022b07155cb237.jpg?v=1775387695
     Price: $74.99 USD
 - [Plus Size Sleeveless Mini Dress with Pockets | Femeniqa](https://femeniqa.com/products/diana): Shop our plus size sleeveless mini dress with pockets in sizes XS–3XL. Flattering fit and all-day comfort. Free US shipping & 30-day returns.
-  Updated: 2026-11-22T12:03:37Z
+  Updated: 2026-12-17T22:23:35Z
   Vendor: Femeniqa
   Product Type: Dresses
   Availability: Available
@@ -1677,7 +1677,7 @@
     Image: https://cdn.shopify.com/s/files/1/0970/1995/3495/files/f93171faa6bc4769b01e0ffa89d97416.jpg?v=1775387695
     Price: $63.99 USD
 - [Plus Size Solid V-Neck Midi Dress | Femeniqa](https://femeniqa.com/products/katherine™-solid-v-neck-dress): Shop our plus size solid v-neck midi dress in sizes S–3XL. Flattering fit and all-day comfort. Free US shipping & 30-day returns.
-  Updated: 2026-11-22T12:03:37Z
+  Updated: 2026-12-17T22:23:36Z
   Vendor: Femeniqa
   Product Type: Dresses
   Availability: Available
@@ -1755,7 +1755,7 @@
     Image: https://cdn.shopify.com/s/files/1/0970/1995/3495/files/db17e004965d45219673bdd0d6e7569b.jpg?v=1775387696
     Price: $74.99 USD
 - [Plus Size Printed Short Sleeve Shift Dress | Femeniqa](https://femeniqa.com/products/elle): Shop our plus size printed short sleeve shift dress in sizes S–3XL. Flattering fit and all-day comfort. Free US shipping & 30-day returns.
-  Updated: 2026-11-22T12:03:37Z
+  Updated: 2026-12-17T22:23:36Z
   Vendor: Femeniqa
   Product Type: Dresses
   Availability: Available
@@ -1833,7 +1833,7 @@
     Image: https://cdn.shopify.com/s/files/1/0970/1995/3495/files/c63f7795665c43cb936992a6376e383b.jpg?v=1775387696
     Price: $80.99 USD
 - [Plus Size Paisley Print V-Neck Dress | Femeniqa](https://femeniqa.com/products/daisy): Shop our plus size paisley print v-neck dress in sizes S–5XL. Flattering fit and all-day comfort. Free US shipping & 30-day returns.
-  Updated: 2026-11-22T12:03:37Z
+  Updated: 2026-12-17T22:23:37Z
   Vendor: Femeniqa
   Product Type: Dresses
   Availability: Available
@@ -2039,7 +2039,7 @@
     Image: https://cdn.shopify.com/s/files/1/0970/1995/3495/files/e9d361e4a2e14fc1a0960ffbb72c6d3b.jpg?v=1775387697
     Price: $63.99 USD
 - [Plus Size Long Sleeve Romper Dress | Femeniqa](https://femeniqa.com/products/nova): Shop our plus size long sleeve romper dress in sizes S–3XL. Flattering fit and all-day comfort. Free US shipping & 30-day returns.
-  Updated: 2026-11-22T12:03:38Z
+  Updated: 2026-12-17T22:23:37Z
   Vendor: Femeniqa
   Product Type: Dresses
   Availability: Available
@@ -2245,7 +2245,7 @@
     Image: https://cdn.shopify.com/s/files/1/0970/1995/3495/files/199d24e513724247a4dc6b5a776bb620.jpg?v=1775387695
     Price: $74.99 USD
 - [Plus Size Ruched Short Sleeve Midi Dress | Femeniqa](https://femeniqa.com/products/larissa): Shop our plus size ruched short sleeve midi dress in sizes S–2XL. Flattering fit and all-day comfort. Free US shipping & 30-day returns.
-  Updated: 2026-11-22T12:03:38Z
+  Updated: 2026-12-17T22:23:37Z
   Vendor: Femeniqa
   Product Type: Dresses
   Availability: Available
@@ -2351,7 +2351,7 @@
     Image: https://cdn.shopify.com/s/files/1/0970/1995/3495/files/55OKR-Photoroom.jpg?v=1775387696
     Price: $74.99 USD
 - [Plus Size Flattering V-Neck Shift Dress | Femeniqa](https://femeniqa.com/products/sylvia): Shop our plus size flattering v-neck shift dress in sizes S–2XL. Flattering fit and all-day comfort. Free US shipping & 30-day returns.
-  Updated: 2026-11-22T12:03:38Z
+  Updated: 2026-12-17T22:23:38Z
   Vendor: Femeniqa
   Product Type: Dresses
   Availability: Available
@@ -2377,7 +2377,7 @@
     Image: https://cdn.shopify.com/s/files/1/0970/1995/3495/files/G9F8HEFG-Photoroom.jpg?v=1775387697
     Price: $80.99 USD
 - [Plus Size Relaxed Draped T-Shirt Dress | Femeniqa](https://femeniqa.com/products/massie): Shop our plus size relaxed draped t-shirt dress in sizes S–3XL. Flattering fit and all-day comfort. Free US shipping & 30-day returns.
-  Updated: 2026-11-22T12:03:38Z
+  Updated: 2026-12-17T22:23:38Z
   Vendor: Femeniqa
   Product Type: Dresses
   Availability: Available
@@ -2547,7 +2547,7 @@
     Image: https://cdn.shopify.com/s/files/1/0970/1995/3495/files/db97aa66-892e-472e-9c6c-c8922197f57b-Photoroom.jpg?v=1775387697
     Price: $91.99 USD
 - [Plus Size Tiered Ruffle Hem Mini Dress | Femeniqa](https://femeniqa.com/products/jasmine): Shop our plus size tiered ruffle hem mini dress in sizes S–2XL. Flattering fit and all-day comfort. Free US shipping & 30-day returns.
-  Updated: 2026-11-22T12:03:39Z
+  Updated: 2026-12-17T22:23:39Z
   Vendor: Femeniqa
   Product Type: Dresses
   Availability: Available
@@ -2653,7 +2653,7 @@
     Image: https://cdn.shopify.com/s/files/1/0970/1995/3495/files/07b6c2f5cff647a09ce4ec00f12ae66a.jpg?v=1775387696
     Price: $74.99 USD
 - [Plus Size Striped Sleeveless Shirt Dress | Femeniqa](https://femeniqa.com/products/neva): Shop our plus size striped sleeveless shirt dress in sizes S–2XL. Flattering fit and all-day comfort. Free US shipping & 30-day returns.
-  Updated: 2026-11-22T12:03:38Z
+  Updated: 2026-12-17T22:23:39Z
   Vendor: Femeniqa
   Product Type: Dresses
   Availability: Available
@@ -2699,7 +2699,7 @@
     Image: https://cdn.shopify.com/s/files/1/0970/1995/3495/files/2915be23a9664c4790cda649a32b8950.jpg?v=1775387697
     Price: $74.99 USD
 - [Plus Size Relaxed Summer Co-Ord Set | Femeniqa](https://femeniqa.com/products/suzy™-effortless-summer-co-ord): Shop our plus size relaxed summer co-ord set in sizes S–4XL. Matching co-ord set, effortless to wear. Free US shipping & 30-day returns.
-  Updated: 2026-11-22T12:03:40Z
+  Updated: 2026-12-17T22:23:40Z
   Vendor: Femeniqa
   Product Type: Sets
   Availability: Available
@@ -2817,7 +2817,7 @@
     Image: https://cdn.shopify.com/s/files/1/0970/1995/3495/files/4bda839500424144ad39efd13acec307.jpg?v=1775387851
     Price: $80.99 USD
 - [Plus Size Sleeveless Top & Pants Set | Femeniqa](https://femeniqa.com/products/olyzette): Shop our plus size sleeveless top & pants set in sizes S–2XL. Matching co-ord set, effortless to wear. Free US shipping & 30-day returns.
-  Updated: 2026-11-22T12:03:40Z
+  Updated: 2026-12-17T22:23:40Z
   Vendor: Femeniqa
   Product Type: Sets
   Availability: Available
@@ -2983,7 +2983,7 @@
     Image: https://cdn.shopify.com/s/files/1/0970/1995/3495/files/6_e17df85d-9164-46f1-b44d-b7c57dafa846_720x-Photoroom.webp?v=1775387850
     Price: $86.99 USD
 - [Plus Size Two-Piece Tunic & Pants Set | Femeniqa](https://femeniqa.com/products/cassie): Shop our plus size two-piece tunic & pants set in sizes S–3XL. Matching co-ord set, effortless to wear. Free US shipping & 30-day returns.
-  Updated: 2026-11-22T12:03:40Z
+  Updated: 2026-12-17T22:23:41Z
   Vendor: Femeniqa
   Product Type: Sets
   Availability: Available
@@ -3037,7 +3037,7 @@
     Image: https://cdn.shopify.com/s/files/1/0970/1995/3495/files/spp_20250325112252_9a415fe9e662c00370dd859d622c22ff_d769fb44-6450-456f-a527-75ce44c2e408_1_720x-Photoroom.jpg?v=1775387850
     Price: $68.99 USD
 - [Plus Size Relaxed Two-Piece Pants Set | Femeniqa](https://femeniqa.com/products/faylinn): Shop our plus size relaxed two-piece pants set in sizes S–3XL. Matching co-ord set, effortless to wear. Free US shipping & 30-day returns.
-  Updated: 2026-11-22T12:03:41Z
+  Updated: 2026-12-17T22:23:41Z
   Vendor: Femeniqa
   Product Type: Sets
   Availability: Available
@@ -3211,7 +3211,7 @@
     Image: https://cdn.shopify.com/s/files/1/0970/1995/3495/files/white-Photoroom_3b7e0616-5256-4db4-8a3d-1e34ba65629e_720x-Photoroom.jpg?v=1775387849
     Price: $74.99 USD
 - [Plus Size Three-Piece Pants Set | Femeniqa](https://femeniqa.com/products/illyria): Shop our plus size three-piece pants set in sizes S–2XL. Matching co-ord set, effortless to wear. Free US shipping & 30-day returns.
-  Updated: 2026-11-22T12:03:41Z
+  Updated: 2026-12-17T22:23:41Z
   Vendor: Femeniqa
   Product Type: Sets
   Availability: Available
@@ -3377,7 +3377,7 @@
     Image: https://cdn.shopify.com/s/files/1/0970/1995/3495/files/682006ec-67fd-439e-ae92-87f425d2af6d_a003f23e-111d-4a9e-b3d4-7e448ab0c0a7-Photoroom.jpg?v=1775387851
     Price: $91.99 USD
 - [Plus Size Two-Piece Wide-Leg Pants Set | Femeniqa](https://femeniqa.com/products/serenity): Shop our plus size two-piece wide-leg pants set in sizes S–3XL. Matching co-ord set, effortless to wear. Free US shipping & 30-day returns.
-  Updated: 2026-11-22T12:03:41Z
+  Updated: 2026-12-17T22:23:42Z
   Vendor: Femeniqa
   Product Type: Sets
   Availability: Available
@@ -3503,7 +3503,7 @@
     Image: https://cdn.shopify.com/s/files/1/0970/1995/3495/files/Sbc125715e34f4e37aa162c51d811315bx_720x-Photoroom.jpg?v=1775387851
     Price: $86.99 USD
 - [Plus Size Long Sleeve Top & Pants Set | Femeniqa](https://femeniqa.com/products/soe): Shop our plus size long sleeve top & pants set in sizes S–3XL. Matching co-ord set, effortless to wear. Free US shipping & 30-day returns.
-  Updated: 2026-11-22T12:03:41Z
+  Updated: 2026-12-17T22:23:42Z
   Vendor: Femeniqa
   Product Type: Sets
   Availability: Available
@@ -3657,109 +3657,109 @@
 ## Collections
 
 - [HOME](https://femeniqa.com/collections/frontpage)
-  Updated: 2026-11-21T22:26:20Z
+  Updated: 2026-12-17T04:35:34Z
   Total Products: 1
 - [Dresses](https://femeniqa.com/collections/dresses): Shop Femeniqa's women's dresses collection. Wrap dresses, midi styles & curve-flattering silhouettes in sizes XS–4XL. Free shipping on orders $75+.
-  Updated: 2026-11-22T00:04:14Z
+  Updated: 2026-12-17T04:35:34Z
   Total Products: 32
 - [Tops](https://femeniqa.com/collections/tops): Shop Femeniqa's women's tops — wrap blouses, stretch knits & everyday styles in sizes XS–4XL. Designed to flatter every figure. Free shipping $75+.
-  Updated: 2026-11-22T00:15:34Z
+  Updated: 2026-12-17T04:35:34Z
   Total Products: 30
 - [Sets](https://femeniqa.com/collections/sets): Shop Femeniqa's women's matching sets & two-piece outfits. Coordinated styles in stretch fabrics, sizes XS–4XL. Free shipping on orders over $75.
-  Updated: 2026-11-22T00:15:34Z
+  Updated: 2026-12-17T04:35:34Z
   Total Products: 30
 - [New Arrivals](https://femeniqa.com/collections/new-arrivals): Discover Femeniqa's latest women's fashion arrivals — new dresses, tops & sets in sizes XS–4XL. Confidence-driven style, updated regularly. Shop now.
-  Updated: 2026-11-22T00:06:44Z
+  Updated: 2026-12-17T04:35:35Z
   Total Products: 55
 - [Summer Sets](https://femeniqa.com/collections/): Shop Femeniqa's  collection — discounted women's dresses, tops & sets in sizes XS–4XL. Confidence-driven style at reduced prices. Free shipping $75+.
-  Updated: 2026-11-21T22:26:20Z
+  Updated: 2026-12-17T04:35:35Z
   Total Products: 33
 - [Bestsellers](https://femeniqa.com/collections/bestsellers)
-  Updated: 2026-11-22T00:05:29Z
+  Updated: 2026-12-17T04:35:35Z
   Total Products: 30
 - [Pants](https://femeniqa.com/collections/pants)
-  Updated: 2026-11-22T00:31:21Z
+  Updated: 2026-12-17T04:35:35Z
   Total Products: 23
 - [Sandals](https://femeniqa.com/collections/sandals)
-  Updated: 2026-11-22T00:06:06Z
+  Updated: 2026-12-17T04:35:35Z
   Total Products: 22
 - [The Fall Edit](https://femeniqa.com/collections/fall-edit): Cozy, layer-friendly pieces for the cooler months, designed for real curves.
-  Updated: 2026-11-22T00:06:44Z
+  Updated: 2026-12-17T04:35:35Z
   Total Products: 172
 - [Sweaters & Knitwear](https://femeniqa.com/collections/sweaters-knitwear): Soft sweaters and knits with room to move.
-  Updated: 2026-11-22T00:06:43Z
+  Updated: 2026-12-17T04:35:36Z
   Total Products: 45
 - [Cardigans](https://femeniqa.com/collections/cardigans): Easy cardigans to layer over everything.
-  Updated: 2026-11-22T00:06:43Z
+  Updated: 2026-12-17T04:35:36Z
   Total Products: 29
 - [Jackets & Blazers](https://femeniqa.com/collections/jackets-blazers): Structured and relaxed layers for every day.
-  Updated: 2026-11-22T00:06:41Z
+  Updated: 2026-12-17T04:35:36Z
   Total Products: 9
 - [Coats](https://femeniqa.com/collections/coats): Warm coats cut for curves.
-  Updated: 2026-11-22T00:15:33Z
+  Updated: 2026-12-17T04:35:36Z
   Total Products: 30
 - [Long Sleeve Dresses](https://femeniqa.com/collections/long-sleeve-dresses): Long sleeve dresses for fall and winter.
-  Updated: 2026-11-22T00:05:29Z
+  Updated: 2026-12-17T04:35:36Z
   Total Products: 9
 - [The Summer Edit](https://femeniqa.com/collections/summer-edit): Light, breathable styles for warm days.
-  Updated: 2026-11-21T22:26:20Z
+  Updated: 2026-12-17T04:35:36Z
   Total Products: 33
 - [Linen & Cotton](https://femeniqa.com/collections/linen-cotton): Breathable linen and cotton pieces.
-  Updated: 2026-11-22T00:06:43Z
+  Updated: 2026-12-17T04:35:37Z
   Total Products: 30
 - [Sleeveless Styles](https://femeniqa.com/collections/sleeveless-styles): Sleeveless tops and dresses for summer.
-  Updated: 2026-11-22T00:05:28Z
+  Updated: 2026-12-17T04:35:37Z
   Total Products: 13
 - [Maxi Dresses](https://femeniqa.com/collections/maxi-dresses): Flowing maxi dresses in sizes designed for curves.
-  Updated: 2026-11-22T00:05:00Z
+  Updated: 2026-12-17T04:35:37Z
   Total Products: 9
 - [Beach & Resort](https://femeniqa.com/collections/beach-resort): Vacation-ready pieces.
-  Updated: 2026-11-22T00:05:28Z
+  Updated: 2026-12-17T04:35:37Z
   Total Products: 30
 - [Midi Dresses](https://femeniqa.com/collections/midi-dresses): Midi dresses for every occasion.
-  Updated: 2026-11-22T00:05:28Z
+  Updated: 2026-12-17T04:35:37Z
   Total Products: 13
 - [Mini Dresses](https://femeniqa.com/collections/mini-dresses): Mini dresses with a flattering fit.
-  Updated: 2026-11-22T00:05:29Z
+  Updated: 2026-12-17T04:35:37Z
   Total Products: 6
 - [Floral Dresses](https://femeniqa.com/collections/floral-dresses): Floral prints for every season.
-  Updated: 2026-11-22T00:04:20Z
+  Updated: 2026-12-17T04:35:38Z
   Total Products: 5
 - [Boho Dresses](https://femeniqa.com/collections/boho-dresses): Relaxed boho styles.
-  Updated: 2026-11-22T00:04:56Z
+  Updated: 2026-12-17T04:35:38Z
   Total Products: 8
 - [Occasion & Evening](https://femeniqa.com/collections/occasion-evening): Dresses for weddings, parties and special moments.
-  Updated: 2026-11-22T00:05:28Z
+  Updated: 2026-12-17T04:35:38Z
   Total Products: 9
 - [Jumpsuits & Rompers](https://femeniqa.com/collections/jumpsuits-rompers): One-and-done outfits that fit your curves.
-  Updated: 2026-11-22T00:04:16Z
+  Updated: 2026-12-17T04:35:38Z
   Total Products: 4
 - [Blouses](https://femeniqa.com/collections/blouses): Easy blouses for work and weekend.
-  Updated: 2026-11-22T00:31:08Z
+  Updated: 2026-12-17T04:35:38Z
   Total Products: 19
 - [Shirts](https://femeniqa.com/collections/shirts): Relaxed and tailored shirts.
-  Updated: 2026-11-22T00:15:34Z
+  Updated: 2026-12-17T04:35:38Z
   Total Products: 4
 - [Long Sleeve Tops](https://femeniqa.com/collections/long-sleeve-tops): Long sleeve tops for cooler days.
-  Updated: 2026-11-22T00:06:42Z
+  Updated: 2026-12-17T04:35:39Z
   Total Products: 15
 - [Jackets & Coats](https://femeniqa.com/collections/jackets-coats): Outerwear for the season.
-  Updated: 2026-11-22T00:06:44Z
+  Updated: 2026-12-17T04:35:39Z
   Total Products: 133
 - [Jackets](https://femeniqa.com/collections/jackets): Jackets to layer over everything.
-  Updated: 2026-11-22T00:06:44Z
+  Updated: 2026-12-17T04:35:39Z
   Total Products: 9
 - [Blazers](https://femeniqa.com/collections/blazers): Blazers with a comfortable fit.
-  Updated: 2026-11-22T00:04:20Z
+  Updated: 2026-12-17T04:35:39Z
   Total Products: 1
 - [Fall ](https://femeniqa.com/collections/fall-): Seasonal . Discounts are applied to selected styles only.
-  Updated: 2026-11-21T22:26:21Z
+  Updated: 2026-12-17T04:35:39Z
   Total Products: 0
 - [Black Week ](https://femeniqa.com/collections/black-week-): Black Week at Femeniqa: 10% off all plus size dresses, sweaters, sets and coats in S to 5X at checkout until Nov 30. Free US shipping, 30-day returns.
-  Updated: 2026-11-22T00:06:44Z
+  Updated: 2026-12-17T04:35:39Z
   Total Products: 387
 - [Skirts & Shorts](https://femeniqa.com/collections/skirts-shorts): Plus size skirts and shorts for women, from maxi and midi skirts to casual shorts. Free US shipping, 30-day returns and a free first size exchange.
-  Updated: 2026-11-22T00:31:21Z
+  Updated: 2026-12-17T04:35:39Z
   Total Products: 3
 
 ## Store Pages
@@ -3816,7 +3816,7 @@
 ## Policies
 
 - [Privacy Policy](https://femeniqa.com/policies/privacy-policy)
-  Updated: 2026-12-09T16:22:08Z
+  Updated: 2026-12-15T22:37:10Z
 - [Shipping Policy](https://femeniqa.com/policies/shipping-policy)
   Updated: 2026-11-01T15:04:17Z
 - [Refund Policy](https://femeniqa.com/policies/refund-policy)
