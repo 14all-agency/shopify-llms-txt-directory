@@ -6,12 +6,12 @@
 - Timezone: America/Boise
 - Created At: 2026-10-30T01:00:14Z
 - Contact Email: amapshe@gmail.com
-- Updated At: 2026-12-14T00:17:48.548Z
+- Updated At: 2026-12-22T00:16:03.388Z
 
 ## Products
 
 - [VOL. 3 Oversized Fleece Hoodie](https://streetspec.site/products/vol-3-oversized-fleece-hoodie): S M L XL 2XL inch cm inch cm inch cm inch cm inch cm Length 27.56 70 28.35 72 29.13 74 29.92 76 30.71 78 Shoulder 25.59 65 26.38 67 27.17 69 27.95 71 28.74 73 Chest 25.98 66 26.77 68 27.56 70 28.35 72 29.13 74 Sleeve length 21.06 53.5 21.46 54.5 21.85 55.5 22.24 56.5 22.64 57.5 Volume up. Everything else pared back. The VOL. 3 fleece hoodie pairs a bold, oversized fit with soft fleece and dropped shoulders. Thick 350 gsm fabric, a hood, and long sleeves give it a substantial feel for autumn and winter, with slight stretch for everyday comfort.Features- Fit: Loose- Neckline: Hooded- Sleeve Style: Drop Shoulder- Sleeve Length: Long Sleeve- Season: Autumn / Winter- Style: Casual / StreetCare Instructions- Machine wash at 30°C (gentle cycle)- Do not bleach- Tumble dry low- Iron at low temperature, avoid ironing on print- Do not dry cleanFabric- Material: 42% cotton, 53% polyester, 5% other fibers- Fabric Weight: 350 gsm (10.3 oz)- Thickness: Thick- Elasticity: Slight Stretch- Breathability: Moderate
-  Updated: 2026-12-05T18:12:55Z
+  Updated: 2026-12-17T07:14:43Z
   Vendor: ODMPOD
   Product Type: 
   Availability: Available
@@ -37,7 +37,7 @@
     Image: https://cdn.shopify.com/s/files/1/1019/3685/7366/files/4109cbfe61bc4d959006a4fe301273ff.png?v=1795473677
     Price: $49.99 USD
 - [VOL. 3 Heavyweight Fleece Sweatpants](https://streetspec.site/products/vol-3-heavyweight-fleece-sweatpants): S M L XL 2XL inch cm inch cm inch cm inch cm inch cm Length 41.73 106 42.13 107 42.52 108 42.91 109 43.31 110 Waist 13.39 34 14.17 36 14.96 38 15.75 40 16.54 42 Hip 21.06 53.5 21.85 55.5 22.64 57.5 23.43 59.5 24.21 61.5 A straight line from downtime to the street. These VOL. 3 sweatpants combine a loose, straight-leg silhouette with thick 350 gsm knit and a soft fleece lining. The mid-rise elastic waist adjusts with a drawstring; slash pockets and straight hems keep the finish functional. Solid color. Minimal distractions. Made for casual and athleisure styling.Features- Effects: Elastic Waist / Drawstring / Pocket- Fit: Loose- Season: Spring / Autumn / Winter- Style: Basics / Casual / SportyCare Instructions- Machine wash at 30°C (gentle cycle)- Do not bleach- Tumble dry low- Iron at low temperature, avoid ironing on print- Do not dry cleanFabric- Material: 51% polyester, 49% cotton- Fabric Weight: 350 gsm (10.3 oz)- Thickness: Thick- Breathability: Moderate
-  Updated: 2026-12-03T04:53:41Z
+  Updated: 2026-12-17T07:14:44Z
   Vendor: ODMPOD
   Product Type: 
   Availability: Available
@@ -103,7 +103,7 @@
     Image: https://cdn.shopify.com/s/files/1/1019/3685/7366/files/4a90176e4a254221938bdcb0bd61bea3.png?v=1795473783
     Price: $54.99 USD
 - [VOL. 3 Unisex Boxy Quarter-Zip Sweatshirt](https://streetspec.site/products/vol-3-unisex-boxy-quarter-zip-sweatshirt): XS S M L XL 2XL inch cm inch cm inch cm inch cm inch cm inch cm Length 24.80 63 25.59 65 26.38 67 27.17 69 27.95 71 28.74 73 Chest 21.65 55 22.64 57.5 23.62 60 24.80 63 25.59 65 26.38 67 Shoulder 19.69 50 20.47 52 21.26 54 22.05 56 22.83 58 23.62 60 Sleeve length 22.05 56 22.44 57 22.83 58 23.23 59 23.62 60 24.02 61 Keep it minimal. The VOL. 3 unisex quarter-zip pairs a short, boxy silhouette with a loose fit and relaxed dropped shoulders. A collared neckline and quarter-zip front set the profile, while long sleeves, ribbed cuffs, and a ribbed hem finish the shape. Midweight 350 gsm blended knit keeps it in rotation for spring and autumn, from everyday wear to athleisure styling.Features- Effects: Zipper- Fit: Loose- Neckline: Lapel Collar- Sleeve Style: Regular Sleeve- Sleeve Length: Long Sleeve- Season: Spring / Autumn- Style: Basics / CasualCare Instructions- Machine wash at 30°C (gentle cycle)- Do not bleach- Tumble dry low- Iron at low temperature, avoid ironing on print- Do not dry cleanFabric- Material: Outer Fabric: 61% cotton, 39% polyester; Inner Fabric: 100% polyester- Fabric Weight: 350 gsm (10.3 oz)- Thickness: Moderate- Breathability: Moderate
-  Updated: 2026-12-03T04:53:41Z
+  Updated: 2026-12-17T07:14:44Z
   Vendor: ODMPOD
   Product Type: 
   Availability: Available
@@ -133,7 +133,7 @@
     Image: https://cdn.shopify.com/s/files/1/1019/3685/7366/files/9468e6e1f62c4b8fbaac085643181767.png?v=1795473873
     Price: $49.99 USD
 - [VOL. 3 Loose Drop Shoulder T-Shirt](https://streetspec.site/products/vol-3-loose-drop-shoulder-t-shirt): S M L XL 2XL inch cm inch cm inch cm inch cm inch cm Length 27.95 71 28.74 73 29.53 75 30.31 77 31.10 79 Shoulder 20.87 53 22.05 56 23.23 59 24.41 62 25.59 65 Chest 22.44 57 23.62 60 24.80 63 25.98 66 27.17 69 Sleeve length 8.66 22 9.06 23 9.45 24 9.84 25 10.24 26 Let the silhouette do the talking. The VOL. 3 tee pairs an oversized, loose fit with deep drop shoulders and a classic crewneck. Its 190 gsm, 100% cotton fabric feels light and breathable, with slight stretch. Short sleeves and a pared-back profile make it an easy summer layer.Features- Fit: Loose- Neckline: Round Neck / O-Neck- Sleeve Style: Drop Shoulder- Sleeve Length: Short Sleeve- Season: Summer- Style: Casual / BasicsCare Instructions- Machine wash at 30°C (gentle cycle)- Do not bleach- Tumble dry low- Iron at low temperature, avoid ironing on print- Do not dry cleanFabric- Material: 100% cotton- Fabric Weight: 190 gsm (5.6 oz)- Thickness: Moderate- Elasticity: Slight Stretch- Breathability: High
-  Updated: 2026-12-05T02:28:37Z
+  Updated: 2026-12-17T07:14:44Z
   Vendor: ODMPOD
   Product Type: 
   Availability: Available
@@ -162,25 +162,25 @@
 ## Collections
 
 - [Home page](https://streetspec.site/collections/frontpage)
-  Updated: 2026-12-02T21:23:39Z
+  Updated: 2026-12-16T22:39:15Z
   Total Products: 4
 - [best-sellers](https://streetspec.site/collections/best-sellers)
-  Updated: 2026-12-02T21:23:39Z
+  Updated: 2026-12-16T22:39:15Z
   Total Products: 2
 - [all pieces](https://streetspec.site/collections/all-pieces)
-  Updated: 2026-12-07T19:03:19Z
+  Updated: 2026-12-16T22:39:15Z
   Total Products: 4
 - [VOL. 3 new drops](https://streetspec.site/collections/vol-3-new-drops)
-  Updated: 2026-12-02T21:23:39Z
+  Updated: 2026-12-16T22:39:15Z
   Total Products: 4
 - [All](https://streetspec.site/collections/all)
-  Updated: 2026-12-07T19:03:19Z
+  Updated: 2026-12-16T22:39:15Z
   Total Products: 4
 - [Newest Arrivals](https://streetspec.site/collections/newest-arrivals)
-  Updated: 2026-12-02T21:23:39Z
+  Updated: 2026-12-16T22:39:15Z
   Total Products: 4
 - [VOL. 2](https://streetspec.site/collections/vol-2)
-  Updated: 2026-12-07T19:03:19Z
+  Updated: 2026-12-16T22:39:15Z
   Total Products: 0
 
 ## Blogs
@@ -240,6 +240,15 @@
   - [Achieving Minimalist Perfection with VOL. 3: Combining High Quality Essentials with an Intentional Approach in This Launch](https://streetspec.site/blogs/news/achieving-minimalist-perfection-with-vol-3-combining-high-quality-essentials-with-an-intentional-approach-in-this-launch): Achieving Minimalist Perfection with VOL. 3: Combining High Quality Essentials with an Intentional Approach in This Launch
     Updated: 2026-12-11T12:00:47Z
     Author: Charles Osborne
+  - [Unveiling the INTENTION and Minimalism in VOL.3 Loose Drop Shoulder T-Shirt for High Quality Everyday Essentials](https://streetspec.site/blogs/news/unveiling-the-intention-and-minimalism-in-vol-3-loose-drop-shoulder-t-shirt-for-high-quality-everyday-essentials): Unveiling the INTENTION and Minimalism in VOL.3 Loose Drop Shoulder T-Shirt for High Quality Everyday Essentials
+    Updated: 2026-12-16T12:00:21Z
+    Author: Charles Osborne
+  - [The Guide to Choosing Casualwear with Purpose: VOL 3 Insights](https://streetspec.site/blogs/news/the-guide-to-choosing-casualwear-with-purpose-vol-3-insights): The Guide to Choosing Casualwear with Purpose: VOL 3 Insights
+    Updated: 2026-12-17T16:00:40Z
+    Author: STREET  SPEC
+  - [Unlocking the Art of Minimalism: Discover the High Quality Essentials of VOL.3 LAUNCH with INTENTION for Your Understated Wardrobe](https://streetspec.site/blogs/news/unlocking-the-art-of-minimalism-discover-the-high-quality-essentials-of-vol-3-launch-with-intention-for-your-understated-wardrobe): Unlocking the Art of Minimalism: Discover the High Quality Essentials of VOL.3 LAUNCH with INTENTION for Your Understated Wardrobe
+    Updated: 2026-12-18T12:00:41Z
+    Author: Charles Osborne
 
 ## Store Pages
 
@@ -267,7 +276,7 @@
 ## Policies
 
 - [Privacy Policy](https://streetspec.site/policies/privacy-policy)
-  Updated: 2026-12-09T21:35:35Z
+  Updated: 2026-12-14T18:09:33Z
 - [Shipping Policy](https://streetspec.site/policies/shipping-policy)
   Updated: 2026-10-30T01:00:21Z
 - [Refund Policy](https://streetspec.site/policies/refund-policy)
