@@ -6,26 +6,26 @@
 - Timezone: America/New_York
 - Created At: 2024-12-25T17:57:36Z
 - Contact Email: psycous2@gmail.com
-- Updated At: 2026-12-15T00:33:48.246Z
+- Updated At: 2026-12-22T00:34:10.531Z
 
 ## Products
 
 - [Metallic Souls Part Two: Nakita's Wrath | Cyberpunk Sci-Fi](https://metallicsouls.myshopify.com/products/metallic-souls-part-two): Nakita awakens with unstable power and a hunger for revenge, plunging deeper into the Living Metal conspiracy that could burn Mars to the ground.
-  Updated: 2026-08-25T14:42:34Z
+  Updated: 2026-12-16T16:28:17Z
   Vendor: LIVING METAL
   Product Type: E-book
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0660/2810/9869/files/25381F4D-A38A-4C5A-8AA3-67AA247FD4F6.jpg?v=1783809450
   Price: $4.00 USD
 - [Metallic Souls Part 3: Mars Will Burn | Cyberpunk Sci-Fi](https://metallicsouls.myshopify.com/products/metallic-souls-part-3): Everything has led to this. Anna confronts Nakita as Sara battles Core in the explosive climax of Metallic Souls: Part Three.
-  Updated: 2026-08-25T14:42:34Z
+  Updated: 2026-12-16T16:28:18Z
   Vendor: LIVING METAL
   Product Type: E-book
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0660/2810/9869/files/81rtn2G70IL.jpg?v=1782916392
   Price: $4.00 USD
 - [Metallic Souls Sci-Fi Art Poster with Hanger](https://metallicsouls.myshopify.com/products/premium-matte-paper-poster-with-hanger-1): Original Metallic Souls cyberpunk artwork, ready to hang with an included wooden hanger — no frame needed. From the dystopian Mars sci-fi trilogy.
-  Updated: 2026-12-06T08:23:26Z
+  Updated: 2026-12-16T16:28:18Z
   Vendor: LIVING METAL
   Product Type: Print Material
   Availability: Available
@@ -47,7 +47,7 @@
     Image: https://cdn.shopify.com/s/files/1/0660/2810/9869/files/d8f5d55b-56f9-459b-8ac4-53d43f5691d2.jpg?v=1782916401
     Price: $79.48 USD
 - [Metallic Souls Mars Saga Poster with Magnetic Hanger](https://metallicsouls.myshopify.com/products/premium-matte-paper-poster-with-hanger): Original artwork from the dystopian Mars saga behind the Metallic Souls cyberpunk sci-fi trilogy and the Living Metal universe.
-  Updated: 2026-12-09T07:55:23Z
+  Updated: 2026-12-19T07:58:26Z
   Vendor: LIVING METAL
   Product Type: Print Material
   Availability: Available
@@ -161,7 +161,7 @@
     Image: https://cdn.shopify.com/s/files/1/0660/2810/9869/files/2336b438-9f01-4679-8c24-c2217133cc35.jpg?v=1782916403
     Price: $37.70 USD
 - [Metallic Souls Dystopian Art Poster with Hanger](https://metallicsouls.myshopify.com/products/premium-matte-paper-poster-with-hanger-2): Original artwork from the Metallic Souls cyberpunk trilogy — the dystopian Mars saga of Anna Matrix, Nakita, and Sara Bennett. Ready to hang.
-  Updated: 2026-12-09T07:54:18Z
+  Updated: 2026-12-19T07:57:41Z
   Vendor: LIVING METAL
   Product Type: Print on demand
   Availability: Available
@@ -275,7 +275,7 @@
     Image: https://cdn.shopify.com/s/files/1/0660/2810/9869/files/dd83b7f5-f9be-4d08-9056-d55b91adb694.jpg?v=1735746463
     Price: $80.80 USD
 - [Metallic Souls Anna Matrix Poster — Living Metal Universe](https://metallicsouls.myshopify.com/products/premium-matte-paper-poster-with-hanger-3): Original artwork of Anna Matrix, the Mars cop with metal-manipulation powers from the Metallic Souls cyberpunk sci-fi trilogy.
-  Updated: 2026-12-09T21:33:04Z
+  Updated: 2026-12-19T07:57:40Z
   Vendor: LIVING METAL
   Product Type: Print Material
   Availability: Available
@@ -481,7 +481,7 @@
     Image: https://cdn.shopify.com/s/files/1/0660/2810/9869/files/ca3d1d9d-909e-4495-b48b-bd9de67ae202.jpg?v=1735749877
     Price: $61.56 USD
 - [Metallic Souls Phone Case | Original Sci-Fi Art Cover](https://metallicsouls.myshopify.com/products/tough-case): Tough dual-layer phone case with original Metallic Souls sci-fi artwork. Polycarbonate shell and TPU liner with a UV-resistant, full-wrap print.
-  Updated: 2026-08-25T21:01:03Z
+  Updated: 2026-12-16T16:28:19Z
   Vendor: LIVING METAL
   Product Type: Phone Case
   Availability: Available
@@ -595,7 +595,7 @@
     Image: https://cdn.shopify.com/s/files/1/0660/2810/9869/files/48350fde-22d0-4379-97ac-2bdc9b5160d3.jpg?v=1735835204
     Price: $23.10 USD
 - [Metallic Souls Logo Tee | Living Metal Cyberpunk Shirt](https://metallicsouls.myshopify.com/products/metal1): Ultra-cotton tee with the Metallic Souls Living Metal logo. Durable cyberpunk band-style graphic on a classic crew fit. Soft, breathable, built to last.
-  Updated: 2026-09-18T06:50:34Z
+  Updated: 2026-12-16T16:28:20Z
   Vendor: LIVING METAL
   Product Type: T-Shirt
   Availability: Available
@@ -785,7 +785,7 @@
     Image: https://cdn.shopify.com/s/files/1/0660/2810/9869/files/ninjapod_12636083_f_G200_77_f.jpg?v=1776481311
     Price: $17.90 USD
 - [Metallic Souls White Edition Tee | Cyberpunk Graphic](https://metallicsouls.myshopify.com/products/metallic-2): Crisp white ultra-cotton tee with the Metallic Souls cyberpunk graphic. Classic crew fit with a bold, wash-durable print. Soft and breathable.
-  Updated: 2026-09-18T06:50:36Z
+  Updated: 2026-12-16T16:28:20Z
   Vendor: LIVING METAL
   Product Type: T-Shirt
   Availability: Available
@@ -975,7 +975,7 @@
     Image: https://cdn.shopify.com/s/files/1/0660/2810/9869/files/ninjapod_12636374_f_G200_51_f.jpg?v=1776483223
     Price: $17.90 USD
 - [Metallic Souls Brushed Twill Cap | Cyberpunk Hat](https://metallicsouls.myshopify.com/products/metal-hat-2): Structured brushed-twill baseball cap with the Metallic Souls emblem. Adjustable strap and curved brim for an everyday cyberpunk streetwear look.
-  Updated: 2026-10-31T02:37:26Z
+  Updated: 2026-12-16T16:28:21Z
   Vendor: LIVING METAL
   Product Type: Accessories
   Availability: Available
@@ -1005,7 +1005,7 @@
     Image: https://cdn.shopify.com/s/files/1/0660/2810/9869/files/ninjapod_12640510_f_CP82_c6cf_f.jpg?v=1776555030
     Price: $14.91 USD
 - [Metallic Souls Mask Series Tee | Cyberpunk Graphic](https://metallicsouls.myshopify.com/products/metal-mask1): Core-cotton tee from the Metallic Souls Mask Series. Bold cyberpunk mask graphic on a comfortable classic fit. Soft, breathable, and wash-durable.
-  Updated: 2026-10-22T14:39:17Z
+  Updated: 2026-12-16T16:28:21Z
   Vendor: LIVING METAL
   Product Type: T-Shirt
   Availability: Available
@@ -1211,7 +1211,7 @@
     Image: https://cdn.shopify.com/s/files/1/0660/2810/9869/files/ninjapod_12640535_f_PC54_25dc_f.jpg?v=1776555311
     Price: $15.42 USD
 - [Metallic Souls Mask 2 Tee | Cyberpunk Graphic Shirt](https://metallicsouls.myshopify.com/products/mask2):  cotton tee featuring Mask 2 art from the Metallic Souls universe. Bold cyberpunk graphic on a classic crew fit. Soft and built to last.
-  Updated: 2026-09-18T06:50:34Z
+  Updated: 2026-12-16T16:28:21Z
   Vendor: LIVING METAL
   Product Type: T-Shirt
   Availability: Available
@@ -1393,7 +1393,7 @@
     Image: https://cdn.shopify.com/s/files/1/0660/2810/9869/files/ninjapod_12640593_f_G500_bk_f.jpg?v=1776555979
     Price: $15.19 USD
 - [Metallic Souls X1 Series Tee | Cyberpunk Graphic](https://metallicsouls.myshopify.com/products/metal-x1):  cotton tee from the Metallic Souls X1 Series. Striking cyberpunk graphic on a comfortable classic fit. Soft, breathable, and durable.
-  Updated: 2026-09-18T06:50:37Z
+  Updated: 2026-12-16T16:28:21Z
   Vendor: LIVING METAL
   Product Type: T-Shirt
   Availability: Available
@@ -1571,7 +1571,7 @@
     Image: https://cdn.shopify.com/s/files/1/0660/2810/9869/files/ninjapod_12640776_f_G500_aq_f.jpg?v=1776558153
     Price: $14.19 USD
 - [Metallic Souls Neon Epic Tee | Cyberpunk Graphic](https://metallicsouls.myshopify.com/products/neon-epic-1):  cotton tee with the Metallic Souls Neon Epic graphic. Vivid cyberpunk art on a classic crew fit. Soft, breathable, and wash-durable.
-  Updated: 2026-09-18T06:50:36Z
+  Updated: 2026-12-16T16:28:22Z
   Vendor: LIVING METAL
   Product Type: T-Shirt
   Availability: Available
@@ -1769,7 +1769,7 @@
     Image: https://cdn.shopify.com/s/files/1/0660/2810/9869/files/ninjapod_12641195_f_G500_51_f.jpg?v=1776563054
     Price: $16.19 USD
 - [Metallic Souls Mask 2 Ultra Cotton Tee | Cyberpunk](https://metallicsouls.myshopify.com/products/mask-2): Heavyweight ultra-cotton tee with Mask 2 art from Metallic Souls. Bold cyberpunk graphic on a sturdy classic fit. Soft, breathable, and durable.
-  Updated: 2026-09-18T06:50:37Z
+  Updated: 2026-12-16T16:28:22Z
   Vendor: LIVING METAL
   Product Type: T-Shirt
   Availability: Available
@@ -1959,7 +1959,7 @@
     Image: https://cdn.shopify.com/s/files/1/0660/2810/9869/files/ninjapod_12645865_f_G200_51_f.jpg?v=1776636391
     Price: $17.90 USD
 - [Metallic Souls Mask 3 Ultra Cotton Tee | Cyberpunk](https://metallicsouls.myshopify.com/products/mask3): Heavyweight ultra-cotton tee with Mask 3 art from Metallic Souls. Striking cyberpunk graphic on a sturdy classic fit. Soft and built to last.
-  Updated: 2026-09-18T06:50:36Z
+  Updated: 2026-12-16T16:28:23Z
   Vendor: LIVING METAL
   Product Type: T-Shirt
   Availability: Available
@@ -2149,7 +2149,7 @@
     Image: https://cdn.shopify.com/s/files/1/0660/2810/9869/files/ninjapod_12645937_f_G200_77_f.jpg?v=1776636990
     Price: $17.90 USD
 - [Metallic Souls Evolution Tee | Cyberpunk Graphic](https://metallicsouls.myshopify.com/products/evolution-1):  cotton tee with the Metallic Souls Evolution graphic. Bold cyberpunk art on a comfortable classic fit. Soft, breathable, and wash-durable.
-  Updated: 2026-09-18T06:50:37Z
+  Updated: 2026-12-16T16:28:23Z
   Vendor: LIVING METAL
   Product Type: T-Shirt
   Availability: Available
@@ -2327,7 +2327,7 @@
     Image: https://cdn.shopify.com/s/files/1/0660/2810/9869/files/ninjapod_12646110_f_G500_aq_f.jpg?v=1776638339
     Price: $14.19 USD
 - [Metallic Souls Mask 1 Tee | Cyberpunk Softstyle Shirt](https://metallicsouls.myshopify.com/products/mask-soul-1): Soft-style cotton tee featuring Mask 1 art from Metallic Souls. Bold cyberpunk graphic on a lightweight, fitted cut. Comfortable and wash-durable.
-  Updated: 2026-09-18T06:50:41Z
+  Updated: 2026-12-16T16:28:23Z
   Vendor: LIVING METAL
   Product Type: T-Shirt
   Availability: Available
@@ -2501,7 +2501,7 @@
     Image: https://cdn.shopify.com/s/files/1/0660/2810/9869/files/ninjapod_12650459_f_G640_bn_f.jpg?v=1776703355
     Price: $15.92 USD
 - [Metallic Souls Mask 1 Ultra Cotton Tee | Cyberpunk](https://metallicsouls.myshopify.com/products/meds-mask-1): Heavyweight ultra-cotton tee with Mask 1 art from Metallic Souls. Bold cyberpunk graphic on a sturdy classic fit. Soft, breathable, and durable.
-  Updated: 2026-09-18T06:50:38Z
+  Updated: 2026-12-16T16:28:23Z
   Vendor: LIVING METAL
   Product Type: T-Shirt
   Availability: Available
@@ -2675,7 +2675,7 @@
     Image: https://cdn.shopify.com/s/files/1/0660/2810/9869/files/ninjapod_12654624_f_G200_50_f.jpg?v=1776738669
     Price: $17.90 USD
 - [Metallic Souls Red Five-Panel Cap | Cyberpunk Hat](https://metallicsouls.myshopify.com/products/red-mask-1): Red five-panel twill cap with the Metallic Souls emblem. Flat brim and adjustable back for a bold cyberpunk streetwear finish.
-  Updated: 2026-08-25T22:41:05Z
+  Updated: 2026-12-16T16:28:24Z
   Vendor: LIVING METAL
   Product Type: Hat
   Availability: Available
@@ -2705,7 +2705,7 @@
     Image: https://cdn.shopify.com/s/files/1/0660/2810/9869/files/ninjapod_12654723_f_CP86_c6cf_f.jpg?v=1776739478
     Price: $14.09 USD
 - [Metallic Souls Men's Apparel | Cyberpunk Tees & Hoodies](https://metallicsouls.myshopify.com/products/mens-clothing): Shop Metallic Souls men's apparel: cyberpunk tees, hoodies, and sweatshirts from the Living Metal universe. Bold graphics built for everyday wear.
-  Updated: 2026-10-21T10:38:05Z
+  Updated: 2026-12-16T16:28:25Z
   Vendor: LIVING METAL
   Product Type: Print Material
   Availability: Available
@@ -2911,7 +2911,7 @@
     Image: https://cdn.shopify.com/s/files/1/0660/2810/9869/files/aee68bec-a324-4782-9f14-1dce3f44fd87.webp?v=1780787986
     Price: $32.94 USD
 - [Living Metal Oni Bull Framed Poster | Dark Fantasy Art](https://metallicsouls.myshopify.com/products/wall-art): Wooden-framed wall art poster of the Living Metal Oni Bull in bold dark-fantasy style. Museum-grade archival print, ready to hang.
-  Updated: 2026-12-06T08:22:25Z
+  Updated: 2026-12-16T16:28:26Z
   Vendor: LIVING METAL
   Product Type: Print Material
   Availability: Available
@@ -2957,7 +2957,7 @@
     Image: https://cdn.shopify.com/s/files/1/0660/2810/9869/files/2c15dc24-1afa-436a-a02d-8720b9fbbc7f.webp?v=1780788365
     Price: $41.44 USD
   - [75x100 cm / 30x40″ / Classic Semi-Glossy Paper Poster with Hanger / Black wall hanger](https://metallicsouls.myshopify.com/products/wall-art?variant=66833144840237)
-    Availability: Not Available
+    Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0660/2810/9869/files/333b01e1-10c8-46a9-b384-71259ed77c40.webp?v=1780788365
     Price: $40.03 USD
   - [75x100 cm / 30x40″ / Classic Semi-Glossy Paper Poster with Hanger / Dark wood wall hanger](https://metallicsouls.myshopify.com/products/wall-art?variant=66833144873005)
@@ -2981,7 +2981,7 @@
     Image: https://cdn.shopify.com/s/files/1/0660/2810/9869/files/9d92c7a6-fdec-4099-94b0-de2e651ca447.webp?v=1780788365
     Price: $25.76 USD
   - [75x100 cm / 30x40″ / Museum-Quality Matte Paper Poster with Hanger / Black wall hanger](https://metallicsouls.myshopify.com/products/wall-art?variant=66833145036845)
-    Availability: Not Available
+    Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0660/2810/9869/files/19bffdc3-40aa-4cd8-a450-2b87d61db779.webp?v=1780788365
     Price: $53.93 USD
   - [75x100 cm / 30x40″ / Museum-Quality Matte Paper Poster with Hanger / Dark wood wall hanger](https://metallicsouls.myshopify.com/products/wall-art?variant=66833145069613)
@@ -3001,7 +3001,7 @@
     Image: https://cdn.shopify.com/s/files/1/0660/2810/9869/files/a36ca1df-6294-4bf7-b29d-647cf5432d34.webp?v=1780788365
     Price: $19.81 USD
   - [75x100 cm / 30x40″ / Premium Semi-Glossy Paper Poster with Hanger / Black wall hanger](https://metallicsouls.myshopify.com/products/wall-art?variant=66833145200685)
-    Availability: Not Available
+    Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0660/2810/9869/files/2781a521-0cb5-4b6c-86a3-746d73afcc1d.webp?v=1780788365
     Price: $42.75 USD
   - [75x100 cm / 30x40″ / Premium Semi-Glossy Paper Poster with Hanger / Dark wood wall hanger](https://metallicsouls.myshopify.com/products/wall-art?variant=66833145233453)
@@ -3017,7 +3017,7 @@
     Image: https://cdn.shopify.com/s/files/1/0660/2810/9869/files/0ed282ef-23f2-4481-a83c-1d98b2ec5200.webp?v=1780788365
     Price: $42.75 USD
 - [Living Metal Oni Bull Poster | Dark Fantasy Wall Art](https://metallicsouls.myshopify.com/products/wall-art-1): Matte wall art poster of the Living Metal Oni Bull in fierce dark-fantasy detail. Museum-grade archival giclee print for a bold statement piece.
-  Updated: 2026-12-06T08:28:46Z
+  Updated: 2026-12-16T16:28:27Z
   Vendor: LIVING METAL
   Product Type: Wall Art Poster
   Availability: Available
@@ -3071,7 +3071,7 @@
     Image: https://cdn.shopify.com/s/files/1/0660/2810/9869/files/7e0fc535-9e52-4ca3-b4c4-cf56cea68c0c.webp?v=1780796400
     Price: $65.00 USD
   - [75x100 cm / 30x40″ / Museum-Quality Matte Paper Poster with Hanger / Black wall hanger](https://metallicsouls.myshopify.com/products/wall-art-1?variant=66833580654637)
-    Availability: Not Available
+    Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0660/2810/9869/files/328c6bb5-bb6c-4ff0-8129-2c359a6a2c71.webp?v=1780796400
     Price: $65.00 USD
   - [75x100 cm / 30x40″ / Museum-Quality Matte Paper Poster with Hanger / Dark wood wall hanger](https://metallicsouls.myshopify.com/products/wall-art-1?variant=66833580687405)
@@ -3091,7 +3091,7 @@
     Image: https://cdn.shopify.com/s/files/1/0660/2810/9869/files/e0153592-0759-46ab-a43f-5e7fa62d5b4e.webp?v=1780796400
     Price: $65.00 USD
   - [75x100 cm / 30x40″ / Premium Semi-Glossy Paper Poster with Hanger / Black wall hanger](https://metallicsouls.myshopify.com/products/wall-art-1?variant=66833580818477)
-    Availability: Not Available
+    Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0660/2810/9869/files/efe2e050-54c0-48e4-b64e-4e9734796289.webp?v=1780796400
     Price: $65.00 USD
   - [75x100 cm / 30x40″ / Premium Semi-Glossy Paper Poster with Hanger / Dark wood wall hanger](https://metallicsouls.myshopify.com/products/wall-art-1?variant=66833580851245)
@@ -3107,7 +3107,7 @@
     Image: https://cdn.shopify.com/s/files/1/0660/2810/9869/files/45055cfa-04cb-4873-ac31-253a0b7568c8.webp?v=1780796400
     Price: $65.00 USD
 - [Aztec Jaguar Mandala Tee | Tribal Sun Glyph Graphic](https://metallicsouls.myshopify.com/products/aztec-jaguar-mandala-t-shirt-tribal-sun-glyph-graphic-tee): Cotton tee with an Aztec jaguar mandala and tribal sun-glyph design. Bold Mesoamerican-inspired graphic on a classic, comfortable fit.
-  Updated: 2026-09-18T06:49:56Z
+  Updated: 2026-12-16T16:28:28Z
   Vendor: Printify
   Product Type: T-Shirt
   Availability: Available
@@ -3137,7 +3137,7 @@
     Image: https://cdn.shopify.com/s/files/1/0660/2810/9869/files/16608689336888208211_2048.jpg?v=1781119169
     Price: $29.99 USD
 - [Scented Soy Candle, 9oz](https://metallicsouls.myshopify.com/products/scented-soy-candle-9oz): Packed with immersive aromas, these scented candles come in 9oz glass jars and are one size (2.8″ × 3.5") (7.1cm × 8.8cm). Made with 100% natural soy wax blend, each candle features a 100% cotton wick and a permanent adhesive label where your custom designs can come alive..: Materials: 100% natural soy wax blend, 100% cotton wick and a glass jar.: One size: 2.8″ × 3.5" (7.1cm × 8.9cm).: Compliant with ASTM safety standards.: Burning time: 50-60 hours.: Glossy permanent adhesive label.: Choose from 12 different aromatic scents.: Assembled in the USA from globally sourced parts.: Please note: All scents have the same wax color
-  Updated: 2026-09-18T06:52:32Z
+  Updated: 2026-12-16T16:28:28Z
   Vendor: Printify
   Product Type: Home Decor
   Availability: Available
@@ -3179,7 +3179,7 @@
     Image: https://cdn.shopify.com/s/files/1/0660/2810/9869/files/17704681954421148478_2048.jpg?v=1781121639
     Price: $22.15 USD
 - [Cotton Canvas Tote Bag](https://metallicsouls.myshopify.com/products/cotton-canvas-tote-bag): This 100% cotton bag comes in one size – 15" x 16"– perfect for everyday wear. While the canvas material will show off your designs in great colors, it's durable and will last for years. The bag features 20" handles (made from the same canvas), making it easy to carry even with a week's worth of shopping..: 100% cotton canvas.: Heavy fabric (12 oz/yd² (406.9 g/m²)).: Sewn-in label.: Available in natural and black colors
-  Updated: 2026-09-18T06:51:53Z
+  Updated: 2026-12-16T16:28:28Z
   Vendor: Printify
   Product Type: Bags
   Availability: Available
@@ -3193,7 +3193,7 @@
     Image: https://cdn.shopify.com/s/files/1/0660/2810/9869/files/2041586629687734067_2048.jpg?v=1781121781
     Price: $21.99 USD
 - [Unisex Heavy Blend™ Crewneck Sweatshirt](https://metallicsouls.myshopify.com/products/unisex-heavy-blend™-crewneck-sweatshirt): The Gildan 18000 sweatshirt is a unisex heavy blend crewneck made from a 50/50 cotton-polyester fabric, combining softness with lasting durability. Its smooth surface supports crisp, vibrant prints and embroidery, while the ribbed-knit collar and reinforced cuffs help it keep its shape over time. A seamless body design reduces irritation and adds to overall comfort. Practical, sturdy, and print-friendly, the Gildan 18000 sweatshirt remains a top choice for custom apparel. Disclaimers:- Due to the fabric properties, the White color variant may appear off-white rather than bright white.- Subtle orange hue shifts with lighting in the Orange color variant..: The Gildan 18000 sweatshirt is built for comfort and durability, made from a medium-heavy (8.0 oz/yd² (271 g/m²)) 50/50 cotton-polyester blend. .: The classic fit along with the crew neckline deliver a comfy wearing experience with a clean-cut style. Meanwhile, the double-needle stitching at the shoulder, armhole, neck, waistband, and cuff seams add top-tier durability. .: Say goodbye to itchiness thanks to the gray, pearlized tear-away label. .: The Gildan 18000 sweatshirt uses ethically grown US cotton, supported by the US Cotton Trust Protocol, with OEKO-TEX® STANDARD 100 (Certificate No. 168252, OETI - Institut fuer Oekologie)  dyes..: Fabric blends: Heather Sport colors - 60% polyester, 40% cotton.: Embroidery decoration method available on either left chest, center chest, or large center chest, as well as right + left wrists
-  Updated: 2026-09-18T06:50:43Z
+  Updated: 2026-12-16T16:28:28Z
   Vendor: Printify
   Product Type: Sweatshirt
   Availability: Available
@@ -3319,34 +3319,34 @@
 ## Collections
 
 - [Books & E-books](https://metallicsouls.myshopify.com/collections/frontpage): Read the Metallic Souls sci-fi series and more. Fiction and e-books in EPUB and PDF, ready for instant download. Enter the Living Metal universe.
-  Updated: 2026-10-17T11:13:35Z
+  Updated: 2026-12-16T16:28:05Z
   Total Products: 5
 - [Patriotic Collection](https://metallicsouls.myshopify.com/collections/patriotic-collection): Bold patriotic designs from Living Metal. Posters, apparel, and accessories with a striking American theme. Shop the full patriotic collection.
-  Updated: 2026-08-25T14:36:50Z
+  Updated: 2026-12-16T16:28:05Z
   Total Products: 33
 - [Posters & Wall Art](https://metallicsouls.myshopify.com/collections/unique-posters-and-t-shirts): Original poster and wall art designs from Living Metal. Sci-fi, cyberpunk, and Metallic Souls prints to transform any room. Shop the full gallery.
-  Updated: 2026-08-29T11:11:11Z
+  Updated: 2026-12-16T16:28:05Z
   Total Products: 20
 - [Sci-Fi & Cyberpunk](https://metallicsouls.myshopify.com/collections/sci-fi-fantasy-posters): Explore sci-fi and cyberpunk posters, prints, and wall art from the Metallic Souls universe. Bold futuristic designs for your space. New art added often.
-  Updated: 2026-10-15T03:24:39Z
+  Updated: 2026-12-16T16:28:05Z
   Total Products: 27
 - [Phone Cases](https://metallicsouls.myshopify.com/collections/express-your-style-phone-case-cases): Protect your phone with original cyberpunk and sci-fi case designs from the Metallic Souls universe. Durable prints for popular phone models.
-  Updated: 2026-09-17T18:25:29Z
+  Updated: 2026-12-16T16:28:05Z
   Total Products: 58
 - [Metallic Souls Merchandise](https://metallicsouls.myshopify.com/collections/metallic-souls-merchandise): Official Metallic Souls merchandise. Posters, apparel, accessories, and collectibles featuring Anna, Sara, Nakita, and the world of Living Metal.
-  Updated: 2026-10-15T03:24:39Z
+  Updated: 2026-12-16T16:28:05Z
   Total Products: 48
 - [AI & Technology E-books](https://metallicsouls.myshopify.com/collections/ai-technology-e-books): Practical AI and technology e-books for everyday readers and solopreneurs. Clear, jargon-free guides to help you use AI with confidence. Instant download.
-  Updated: 2026-10-16T17:20:32Z
+  Updated: 2026-12-16T16:28:05Z
   Total Products: 19
 - [Luggage & Travel](https://metallicsouls.myshopify.com/collections/luggage-travel): Travel in style with cyberpunk and sci-fi luggage, bags, and travel accessories from the Metallic Souls universe. Original designs built to stand out.
-  Updated: 2026-09-13T21:47:29Z
+  Updated: 2026-12-16T16:28:05Z
   Total Products: 5
 - [Accessories & Gifts](https://metallicsouls.myshopify.com/collections/accessories-gifts): Unique cyberpunk and sci-fi accessories and gift ideas from the Metallic Souls universe. Standout pieces for fans of bold, original design.
-  Updated: 2026-08-25T14:37:04Z
+  Updated: 2026-12-16T16:28:05Z
   Total Products: 19
 - [Unique Clothing Design](https://metallicsouls.myshopify.com/collections/unique-clothing-design): Wear the Metallic Souls universe. Original sci-fi and cyberpunk apparel, tees, and clothing designs you won't find anywhere else. Shop new drops.
-  Updated: 2026-10-15T03:24:39Z
+  Updated: 2026-12-16T16:28:05Z
   Total Products: 66
 
 ## Blogs
@@ -3455,7 +3455,7 @@
 ## Policies
 
 - [Privacy Policy](https://metallicsouls.myshopify.com/policies/privacy-policy)
-  Updated: 2026-12-08T21:03:37Z
+  Updated: 2026-12-15T16:31:50Z
 - [Refund Policy](https://metallicsouls.myshopify.com/policies/refund-policy)
   Updated: 2025-01-02T18:39:10Z
 - [Terms of Service](https://metallicsouls.myshopify.com/policies/terms-of-service)
