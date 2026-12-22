@@ -10,7 +10,7 @@
 - Contact Email: shop@iqguernsey.com
 - Contact Phone: +44 1481 712111
 - Address: 50 High St Guernsey GY1 2JU
-- Updated At: 2026-12-14T01:03:32.251Z
+- Updated At: 2026-12-22T01:19:07.178Z
 
 ## What We 
 
@@ -34,14 +34,14 @@ iQ Guernsey is an Apple Premium Partner, which means Apple- staff, genuine Apple
 ## Products
 
 - [EarPods (USB-C)](https://iqguernsey.com/products/earpods-usb-c-myqy3zm-a): Unlike traditional, circular earbuds, the design of the EarPods is defined by the geometry of the ear. Which makes them more comfortable for more people than any other earbud-style headphones.
-  Updated: 2026-12-12T12:56:16Z
+  Updated: 2026-12-19T13:52:17Z
   Vendor: Apple
   Product Type: EarPods
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0922/0669/4719/files/IMG-10758699.png?v=1742659010
   Price: £16.00 GBP
 - [iPhone 16 Silicone Case with MagSafe - Plum](https://iqguernsey.com/products/iphone-16-silicone-case-with-magsafe-myy43zm-a): Designed by Apple to complement iPhone 16, the Silicone Case with MagSafe is a delightful way to protect your iPhone. Made with a 55 per cent recycled silicone material, the case has a silky, soft-touch finish on the exterior that feels great in your hand. And on the inside, there’s a soft microfibre lining for even more protection. This case works seamlessly with Camera Control. It features a sapphire crystal, coupled to a conductive layer to communicate finger movements to the Camera Control. With built-in magnets that align perfectly with iPhone 16, this case offers a magical attach experience and faster wireless charging, every time. When it’s time to charge, just leave the case on your iPhone and snap on your MagSafe charger, or set it on your Qi2- or Qi- charger. Like every Apple-designed case, it undergoes thousands of hours of testing throughout the design and manufacturing process. So not only does it look great, it’s built to protect your iPhone from scratches and drops.
-  Updated: 2026-11-23T13:55:22Z
+  Updated: 2026-12-19T08:40:40Z
   Vendor: Apple
   Product Type: Silicone Case with MagSafe
   Availability: Available
@@ -69,7 +69,7 @@ iQ Guernsey is an Apple Premium Partner, which means Apple- staff, genuine Apple
   Image: https://cdn.shopify.com/s/files/1/0922/0669/4719/files/IMG-10526748.png?v=1742658915
   Price: £41.00 GBP
 - [iPhone 16 128GB Teal](https://iqguernsey.com/products/iphone-16-myed3qn-a): iPhone 16. Built for Apple Intelligence. Featuring Camera Control. 48MP Fusion camera. Five vibrant colours. And A18 chip.
-  Updated: 2026-12-03T12:44:12Z
+  Updated: 2026-12-16T11:28:36Z
   Vendor: Apple
   Product Type: iPhone
   Availability: Available
@@ -90,7 +90,7 @@ iQ Guernsey is an Apple Premium Partner, which means Apple- staff, genuine Apple
   Image: https://cdn.shopify.com/s/files/1/0922/0669/4719/files/IMG-14666227.png?v=1745833988
   Price: £41.00 GBP
 - [iPhone 16 Silicone Case with MagSafe - Fuchsia](https://iqguernsey.com/products/iphone-16-silicone-case-with-magsafe-myy53zm-a): Designed by Apple to complement iPhone 16, the Silicone Case with MagSafe is a delightful way to protect your iPhone. Made with a 55 per cent recycled silicone material, the case has a silky, soft-touch finish on the exterior that feels great in your hand. And on the inside, there’s a soft microfibre lining for even more protection. This case works seamlessly with Camera Control. It features a sapphire crystal, coupled to a conductive layer to communicate finger movements to the Camera Control. With built-in magnets that align perfectly with iPhone 16, this case offers a magical attach experience and faster wireless charging, every time. When it’s time to charge, just leave the case on your iPhone and snap on your MagSafe charger, or set it on your Qi2- or Qi- charger. Like every Apple-designed case, it undergoes thousands of hours of testing throughout the design and manufacturing process. So not only does it look great, it’s built to protect your iPhone from scratches and drops.
-  Updated: 2026-11-09T10:07:57Z
+  Updated: 2026-12-17T10:29:26Z
   Vendor: Apple
   Product Type: Silicone Case with MagSafe
   Availability: Available
@@ -195,7 +195,7 @@ iQ Guernsey is an Apple Premium Partner, which means Apple- staff, genuine Apple
   Image: https://cdn.shopify.com/s/files/1/0922/0669/4719/files/IMG-10526549.png?v=1742658835
   Price: £41.00 GBP
 - [iPhone 16 128GB Ultramarine](https://iqguernsey.com/products/iphone-16-myec3qn-a): iPhone 16. Built for Apple Intelligence. Featuring Camera Control. 48MP Fusion camera. Five vibrant colours. And A18 chip.
-  Updated: 2026-12-03T12:38:46Z
+  Updated: 2026-12-17T08:10:56Z
   Vendor: Apple
   Product Type: iPhone
   Availability: Available
@@ -237,7 +237,7 @@ iQ Guernsey is an Apple Premium Partner, which means Apple- staff, genuine Apple
   Image: https://cdn.shopify.com/s/files/1/0922/0669/4719/files/IMG-10526824.png?v=1742658738
   Price: £41.00 GBP
 - [iPhone 16 128GB White](https://iqguernsey.com/products/iphone-16-mye93qn-a): iPhone 16. Built for Apple Intelligence. Featuring Camera Control. 48MP Fusion camera. Five vibrant colours. And A18 chip.
-  Updated: 2026-12-11T13:30:53Z
+  Updated: 2026-12-17T18:55:36Z
   Vendor: Apple
   Product Type: iPhone
   Availability: Available
@@ -251,7 +251,7 @@ iQ Guernsey is an Apple Premium Partner, which means Apple- staff, genuine Apple
   Image: https://cdn.shopify.com/s/files/1/0922/0669/4719/files/IMG-10526763.png?v=1742658710
   Price: £41.00 GBP
 - [iPhone 16 128GB Black](https://iqguernsey.com/products/iphone-16-mye73qn-a): iPhone 16. Built for Apple Intelligence. Featuring Camera Control. 48MP Fusion camera. Five vibrant colours. And A18 chip.
-  Updated: 2026-12-11T14:07:04Z
+  Updated: 2026-12-19T08:39:26Z
   Vendor: Apple
   Product Type: iPhone
   Availability: Available
@@ -321,14 +321,14 @@ iQ Guernsey is an Apple Premium Partner, which means Apple- staff, genuine Apple
   Image: https://cdn.shopify.com/s/files/1/0922/0669/4719/files/IMG-10526612.png?v=1742658614
   Price: £41.00 GBP
 - [iPhone 16 Clear Case with MagSafe](https://iqguernsey.com/products/iphone-16-clear-case-with-magsafe-ma6a4zm-a): Thin, light and easy to grip — this Apple-designed case shows off the brilliant coloured finish of iPhone 16 while providing extra protection. Crafted with a blend of optically clear polycarbonate and flexible materials, the case fits over the buttons for easy use. This case works seamlessly with Camera Control. It features a sapphire crystal, coupled to a conductive layer to communicate finger movements to the Camera Control. On the surface, a scratch-resistant coating has been applied to both the interior and exterior. And all materials and coatings are optimised to prevent yellowing over time. With built-in magnets that align perfectly with iPhone 16, this case offers a magical attach experience and faster wireless charging, every time. When it’s time to charge, just leave the case on your iPhone and snap on your MagSafe charger, or set it on your Qi2- or Qi- charger. Like every Apple-designed case, it undergoes thousands of hours of testing throughout the design and manufacturing process. So not only does it look great, it’s built to protect your iPhone from scratches and drops.
-  Updated: 2026-12-12T11:47:41Z
+  Updated: 2026-12-21T10:32:06Z
   Vendor: Apple
   Product Type: Case with MagSafe
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0922/0669/4719/files/IMG-14666089.png?v=1745833972
   Price: £41.00 GBP
 - [iPad Wi-Fi 256GB - Pink (A16)](https://iqguernsey.com/products/2025-ipad-a16-md4p4kn-a): The 11-inch iPad is now more capable than ever with the superfast A16 chip, Liquid Retina display, advanced cameras, fast Wi-Fi 6, USB-C connector, and four gorgeous colours. iPad delivers a powerful way to create, stay connected and get things done — all for a surprisingly affordable price.
-  Updated: 2026-12-07T14:51:57Z
+  Updated: 2026-12-21T15:16:57Z
   Vendor: Apple
   Product Type: iPad
   Availability: Available
@@ -377,14 +377,14 @@ iQ Guernsey is an Apple Premium Partner, which means Apple- staff, genuine Apple
   Image: https://cdn.shopify.com/s/files/1/0922/0669/4719/files/IMG-16714693_m_jpg_1.jpg?v=1745837742
   Price: £41.00 GBP
 - [iPad Wi-Fi 128GB - Silver (A16)](https://iqguernsey.com/products/2025-ipad-a16-md3y4kn-a): The 11-inch iPad is now more capable than ever with the superfast A16 chip, Liquid Retina display, advanced cameras, fast Wi-Fi 6, USB-C connector, and four gorgeous colours. iPad delivers a powerful way to create, stay connected and get things done — all for a surprisingly affordable price.
-  Updated: 2026-12-13T12:21:06Z
+  Updated: 2026-12-21T16:33:16Z
   Vendor: Apple
   Product Type: iPad
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0922/0669/4719/files/IMG-16744992.jpg?v=1742658525
   Price: £358.00 GBP
 - [iPad Wi-Fi 256GB - Silver (A16)](https://iqguernsey.com/products/2025-ipad-a16-md4g4kn-a): The 11-inch iPad is now more capable than ever with the superfast A16 chip, Liquid Retina display, advanced cameras, fast Wi-Fi 6, USB-C connector, and four gorgeous colours. iPad delivers a powerful way to create, stay connected and get things done — all for a surprisingly affordable price.
-  Updated: 2026-12-13T18:39:56Z
+  Updated: 2026-12-21T09:22:56Z
   Vendor: Apple
   Product Type: iPad
   Availability: Available
@@ -398,7 +398,7 @@ iQ Guernsey is an Apple Premium Partner, which means Apple- staff, genuine Apple
   Image: https://cdn.shopify.com/s/files/1/0922/0669/4719/files/IMG-16714679_m_jpg_1.jpg?v=1745838052
   Price: £41.00 GBP
 - [iPad Wi-Fi 512GB - Pink (A16)](https://iqguernsey.com/products/2025-ipad-a16-md5c4kn-a): The 11-inch iPad is now more capable than ever with the superfast A16 chip, Liquid Retina display, advanced cameras, fast Wi-Fi 6, USB-C connector, and four gorgeous colours. iPad delivers a powerful way to create, stay connected and get things done — all for a surprisingly affordable price.
-  Updated: 2026-12-09T09:44:47Z
+  Updated: 2026-12-19T09:34:06Z
   Vendor: Apple
   Product Type: iPad
   Availability: Available
@@ -419,14 +419,14 @@ iQ Guernsey is an Apple Premium Partner, which means Apple- staff, genuine Apple
   Image: https://cdn.shopify.com/s/files/1/0922/0669/4719/files/IMG-16744909_190a1112-5fef-4a99-9eb6-271282701d50.jpg?v=1742658494
   Price: £483.00 GBP
 - [iPad Wi-Fi 512GB - Silver (A16)](https://iqguernsey.com/products/2025-ipad-a16-md4q4kn-a): The 11-inch iPad is now more capable than ever with the superfast A16 chip, Liquid Retina display, advanced cameras, fast Wi-Fi 6, USB-C connector, and four gorgeous colours. iPad delivers a powerful way to create, stay connected and get things done — all for a surprisingly affordable price.
-  Updated: 2026-12-01T09:51:35Z
+  Updated: 2026-12-18T15:27:56Z
   Vendor: Apple
   Product Type: iPad
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0922/0669/4719/files/IMG-16744992_3610593f-2f65-4a10-b7e9-edb74959ec92.jpg?v=1742658489
   Price: £608.00 GBP
 - [iPad Wi-Fi 128GB - Pink (A16)](https://iqguernsey.com/products/2025-ipad-a16-md4e4kn-a): The 11-inch iPad is now more capable than ever with the superfast A16 chip, Liquid Retina display, advanced cameras, fast Wi-Fi 6, USB-C connector, and four gorgeous colours. iPad delivers a powerful way to create, stay connected and get things done — all for a surprisingly affordable price.
-  Updated: 2026-12-12T14:34:06Z
+  Updated: 2026-12-21T15:16:26Z
   Vendor: Apple
   Product Type: iPad
   Availability: Available
@@ -447,7 +447,7 @@ iQ Guernsey is an Apple Premium Partner, which means Apple- staff, genuine Apple
   Image: https://cdn.shopify.com/s/files/1/0922/0669/4719/files/IMG-16744917.jpg?v=1742658485
   Price: £733.00 GBP
 - [iPad Wi-Fi 256GB - Blue (A16)](https://iqguernsey.com/products/2025-ipad-a16-md4h4kn-a): The 11-inch iPad is now more capable than ever with the superfast A16 chip, Liquid Retina display, advanced cameras, fast Wi-Fi 6, USB-C connector, and four gorgeous colours. iPad delivers a powerful way to create, stay connected and get things done — all for a surprisingly affordable price.
-  Updated: 2026-12-11T13:52:57Z
+  Updated: 2026-12-21T15:16:36Z
   Vendor: Apple
   Product Type: iPad
   Availability: Available
@@ -468,7 +468,7 @@ iQ Guernsey is an Apple Premium Partner, which means Apple- staff, genuine Apple
   Image: https://cdn.shopify.com/s/files/1/0922/0669/4719/files/IMG-16744917_2253dae9-edfa-4e4d-95d0-31104f4f8dd8.jpg?v=1742658458
   Price: £566.00 GBP
 - [iPad Wi-Fi 128GB - Yellow (A16)](https://iqguernsey.com/products/2025-ipad-a16-md4d4kn-a): The 11-inch iPad is now more capable than ever with the superfast A16 chip, Liquid Retina display, advanced cameras, fast Wi-Fi 6, USB-C connector, and four gorgeous colours. iPad delivers a powerful way to create, stay connected and get things done — all for a surprisingly affordable price.
-  Updated: 2026-12-12T11:48:26Z
+  Updated: 2026-12-21T15:16:17Z
   Vendor: Apple
   Product Type: iPad
   Availability: Available
@@ -503,21 +503,21 @@ iQ Guernsey is an Apple Premium Partner, which means Apple- staff, genuine Apple
   Image: https://cdn.shopify.com/s/files/1/0922/0669/4719/files/IMG-16744917_689ccc6e-54a0-4218-b6e5-a7b91bfad240.jpg?v=1742658444
   Price: £483.00 GBP
 - [iPad Wi-Fi 128GB - Blue (A16)](https://iqguernsey.com/products/2025-ipad-a16-md4a4kn-a): The 11-inch iPad is now more capable than ever with the superfast A16 chip, Liquid Retina display, advanced cameras, fast Wi-Fi 6, USB-C connector, and four gorgeous colours. iPad delivers a powerful way to create, stay connected and get things done — all for a surprisingly affordable price.
-  Updated: 2026-12-12T10:58:46Z
+  Updated: 2026-12-21T11:10:06Z
   Vendor: Apple
   Product Type: iPad
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0922/0669/4719/files/IMG-16744976_99f68204-03f7-47ab-ade1-a24e5c1de6e4.jpg?v=1742658440
   Price: £358.00 GBP
 - [iPad Wi-Fi + Cellular 256GB - Silver (A16)](https://iqguernsey.com/products/2025-ipad-a16-md7k4kn-a): The 11-inch iPad is now more capable than ever with the superfast A16 chip, Liquid Retina display, advanced cameras, fast Wi-Fi 6 and 5G, USB-C connector, and four gorgeous colours. iPad delivers a powerful way to create, stay connected and get things done — all for a surprisingly affordable price.
-  Updated: 2026-10-20T21:46:52Z
+  Updated: 2026-12-21T15:17:08Z
   Vendor: Apple
   Product Type: iPad
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0922/0669/4719/files/IMG-16744926_562627d6-c2dc-4fa1-b830-cd214cdfb334.jpg?v=1742658434
   Price: £566.00 GBP
 - [iPad Wi-Fi 256GB - Yellow (A16)](https://iqguernsey.com/products/2025-ipad-a16-md4j4kn-a): The 11-inch iPad is now more capable than ever with the superfast A16 chip, Liquid Retina display, advanced cameras, fast Wi-Fi 6, USB-C connector, and four gorgeous colours. iPad delivers a powerful way to create, stay connected and get things done — all for a surprisingly affordable price.
-  Updated: 2026-12-10T14:00:12Z
+  Updated: 2026-12-21T15:16:36Z
   Vendor: Apple
   Product Type: iPad
   Availability: Available
@@ -538,7 +538,7 @@ iQ Guernsey is an Apple Premium Partner, which means Apple- staff, genuine Apple
   Image: https://cdn.shopify.com/s/files/1/0922/0669/4719/files/B63903A2-4FDD-4A17-8342-4E52F8EF9D4D.jpg?v=1744026772
   Price: £3,833.00 GBP
 - [Magic Keyboard for iPad Air](https://iqguernsey.com/products/magic-keyboard-for-ipad-air)
-  Updated: 2026-12-07T14:56:57Z
+  Updated: 2026-12-18T16:56:57Z
   Vendor: Apple
   Product Type: Magic Keyboard
   Availability: Available
@@ -558,15 +558,8 @@ iQ Guernsey is an Apple Premium Partner, which means Apple- staff, genuine Apple
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0922/0669/4719/files/3FF065DE-98D5-448D-9288-6B966AFAC343_0923bbff-8665-4684-9704-6a538145e05a.png?v=1745838888
   Price: £108.00 GBP
-- [Apple Pencil (1st Generation)](https://iqguernsey.com/products/apple-pencil-1st-generation)
-  Updated: 2026-12-09T11:45:37Z
-  Vendor: Apple
-  Product Type: Apple Pencil
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0922/0669/4719/files/MK0C2.jpg?v=1745917053
-  Price: £83.00 GBP
 - [Magic Keyboard with Numeric Keypad](https://iqguernsey.com/products/magic-keyboard-with-numeric-keypad)
-  Updated: 2026-12-08T13:48:07Z
+  Updated: 2026-12-21T10:00:12Z
   Vendor: Apple
   Product Type: Magic Keyboard
   Availability: Available
@@ -587,7 +580,7 @@ iQ Guernsey is an Apple Premium Partner, which means Apple- staff, genuine Apple
   Image: https://cdn.shopify.com/s/files/1/0922/0669/4719/files/A6EE7C71-936B-4B8E-AF4E-9BD98E7D4C32.jpg?v=1744026818
   Price: £250.00 GBP
 - [Apple Pencil Pro](https://iqguernsey.com/products/apple-pencil-pro)
-  Updated: 2026-12-12T14:04:11Z
+  Updated: 2026-12-21T14:36:58Z
   Vendor: Apple
   Product Type: Apple Pencil
   Availability: Available
@@ -615,7 +608,7 @@ iQ Guernsey is an Apple Premium Partner, which means Apple- staff, genuine Apple
   Image: https://cdn.shopify.com/s/files/1/0922/0669/4719/files/4388D61C-BE11-403E-AEC9-B69BB3E7745E.jpg?v=1744026982
   Price: £108.00 GBP
 - [Belkin Secure Holder with Strap for AirTag](https://iqguernsey.com/products/belkin-secure-holder-with-strap-for-airtag): The Belkin Secure Holder with Strap is the perfect sidekick to your new AirTag. The strap is ultrastrong and easy to attach to your belongings, everything from a water bottle to your favorite backpack. Twist & Lock design ensures your AirTag is secured inside a protective shell. And thoughtful design maintains full visibility while the edges are slightly raised for advanced scratch protection. The Secure Holder firmly grips the edges of your AirTag while keeping the elegant design and your personalized engravings visible. Choose from four colors and personalize your look.
-  Updated: 2026-12-13T18:22:36Z
+  Updated: 2026-12-21T10:12:17Z
   Vendor: Belkin
   Product Type: Holder
   Availability: Available
@@ -671,14 +664,14 @@ iQ Guernsey is an Apple Premium Partner, which means Apple- staff, genuine Apple
   Image: https://cdn.shopify.com/s/files/1/0922/0669/4719/files/E892122A-EBC6-49EA-A04E-A561836CE5E9_5325900d-af33-4600-8109-07aa6bae520f.jpg?v=1744623284
   Price: £19.00 GBP
 - [Belkin Boost Charge Braided USB-C to USB-C Cable](https://iqguernsey.com/products/belkin-boost-charge-braided-usb-c-to-usb-c-cable)
-  Updated: 2026-12-13T14:55:21Z
+  Updated: 2026-12-14T13:03:38Z
   Vendor: Belkin
   Product Type: Cable
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0922/0669/4719/files/4C0BD397-0FD6-41CE-8965-30ECF6FF2D9C_9fae32df-bae2-4c04-be59-a8167c1f00e6.jpg?v=1744623285
   Price: £12.50 GBP
 - [Belkin Mini DisplayPort to HDMI Adapter](https://iqguernsey.com/products/belkin-mini-displayport-to-hdmi-adapter)
-  Updated: 2026-10-01T13:49:03Z
+  Updated: 2026-12-16T03:50:56Z
   Vendor: Belkin
   Product Type: Adapter
   Availability: Available
@@ -699,7 +692,7 @@ iQ Guernsey is an Apple Premium Partner, which means Apple- staff, genuine Apple
   Image: https://cdn.shopify.com/s/files/1/0922/0669/4719/files/0D4D9E32-3EB5-4824-B85D-5D4760B0D4B5_3cf898d7-5d15-44ce-abec-5106bea54cbf.jpg?v=1744623309
   Price: £27.00 GBP
 - [Satechi USB-C to 4K HDMi Adapter](https://iqguernsey.com/products/satechi-usb-c-to-4k-hdmi-adapter): Connector Type USB-C
-  Updated: 2026-10-01T13:49:02Z
+  Updated: 2026-12-16T04:22:52Z
   Vendor: Satechi
   Product Type: Adapter
   Availability: Available
@@ -713,7 +706,7 @@ iQ Guernsey is an Apple Premium Partner, which means Apple- staff, genuine Apple
   Image: https://cdn.shopify.com/s/files/1/0922/0669/4719/files/SatechiUSB-CtoEthernetAdapter-SpaceGrey_3fd7d4bc-4336-44fa-9dcd-2e3b71bf5c45.jpg?v=1745833270
   Price: £24.29 GBP
 - [Apple Watch Magnetic Fast Charger to USB-C Cable (1 m)](https://iqguernsey.com/products/apple-watch-magnetic-fast-charger-to-usb-c-cable-1-m-mt0h3zm-a): Durable, woven cable with fast-charging capabilities for selected Apple Watch models. Simply hold the connector near the back of the watch, where magnets cause it to snap into place automatically.
-  Updated: 2026-12-02T10:31:22Z
+  Updated: 2026-12-17T14:47:22Z
   Vendor: Apple
   Product Type: Accessories
   Availability: Available
@@ -734,7 +727,7 @@ iQ Guernsey is an Apple Premium Partner, which means Apple- staff, genuine Apple
   Image: https://cdn.shopify.com/s/files/1/0922/0669/4719/files/MD504.jpg?v=1748941999
   Price: £8.50 GBP
 - [Belkin Boost Charge Braided Lightning Cable - 1m - White](https://iqguernsey.com/products/belkin-boost-charge-braided-lightning-cable-1m-white): Stay charged, synced, and connected with reliable cables that you can use in your home, car and office. Tested to withstand 30,000 bends,* these USB-C cables are built for a long lifespan and will work with any standard USB-C port. They’re also USB-IF  for safe and seamless performance with all your devices.
-  Updated: 2026-12-12T11:01:16Z
+  Updated: 2026-12-15T12:31:12Z
   Vendor: Belkin
   Product Type: 
   Availability: Available
@@ -748,7 +741,7 @@ iQ Guernsey is an Apple Premium Partner, which means Apple- staff, genuine Apple
   Image: https://cdn.shopify.com/s/files/1/0922/0669/4719/files/61-Ku7JzAUL._SL1500.jpg?v=1751274785
   Price: £12.50 GBP
 - [Belkin Boost Charge Braided Lightning Cable - 2m - Black](https://iqguernsey.com/products/belkin-boost-charge-braided-lightning-cable-2m-black): Stay charged, synced, and connected with reliable cables that you can use in your home, car and office. Tested to withstand 30,000 bends,* these USB-C cables are built for a long lifespan and will work with any standard USB-C port. They’re also USB-IF  for safe and seamless performance with all your devices.
-  Updated: 2026-12-08T12:33:06Z
+  Updated: 2026-12-21T14:37:36Z
   Vendor: Belkin
   Product Type: 
   Availability: Available
@@ -797,14 +790,14 @@ iQ Guernsey is an Apple Premium Partner, which means Apple- staff, genuine Apple
   Image: https://cdn.shopify.com/s/files/1/0922/0669/4719/files/1675344312_1744463.jpg?v=1748939185
   Price: £18.00 GBP
 - [Belkin 10K Power Bank with USB-C 15W & Dual USB-A (inc 15cm USB-A to C Cable) - Black](https://iqguernsey.com/products/belkin-10k-power-bank-with-usb-c-15w-dual-usb-a-inc-15cm-usb-a-to-c-cable-black): Charge three devices at the same time with our BoostCharge Power Bank 10K§. Two USB ports and one USB-C® port keep all your devices powered with up to 40§ hours of battery life for your smartphone and smart devices. Binge movies, make FaceTime calls, and keep your navigation apps running to your destination. The included USB-A to USB-C cable lets you start charging right out of the box and recharge your power bank when the time comes.
-  Updated: 2026-12-12T14:46:41Z
+  Updated: 2026-12-21T12:28:51Z
   Vendor: Belkin
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0922/0669/4719/files/31136e14f727a17c_BPB011_BLK_BOOSTCHARGE_PowerBank10K_Angle_Upright_Web.jpg?v=1748938850
   Price: £16.50 GBP
 - [Belkin Boost Charge Power Bank 20K - Black](https://iqguernsey.com/products/belkin-boost-charge-power-bank-20k-black): Charge three devices at the same time with our BoostCharge Power Bank 20 K. Two USB ports and one USB-C® port keep all your devices powered to provide up to an additional 78 hours of battery life to your smartphone and smart devices. Binge movies, make marathon FaceTime calls, and keep your navigation apps running to your destination. The included USB-A to USB-C cable lets you start charging right out of the box and recharge your power bank when the time comes. A 2-year warranty and Connected Equipment Warranty provide peace of mind.
-  Updated: 2026-12-13T10:43:51Z
+  Updated: 2026-12-21T12:47:56Z
   Vendor: Belkin
   Product Type: 
   Availability: Available
@@ -825,7 +818,7 @@ iQ Guernsey is an Apple Premium Partner, which means Apple- staff, genuine Apple
   Image: https://cdn.shopify.com/s/files/1/0922/0669/4719/files/belkin_avc008btsgy_usb_c_6_in_1_multiport_adapter_1636461.jpg?v=1748938255
   Price: £59.00 GBP
 - [Belkin UltraHD HDMI® Cable - 2m](https://iqguernsey.com/products/belkin-ultrahd-hdmi-cable-2m): With Belkin's Ultra-HD Premium HDMI cable, you can easily and conveniently connect your HDMI device to your HD, 4K, Ultra HD TV or other HDMI device. This cable supports 4K @ 60 Hz for an exceptional viewing and sound experience in terms of both picture clarity and audio clarity.
-  Updated: 2026-06-30T09:55:11Z
+  Updated: 2026-12-18T11:18:01Z
   Vendor: Belkin
   Product Type: 
   Availability: Available
@@ -853,7 +846,7 @@ iQ Guernsey is an Apple Premium Partner, which means Apple- staff, genuine Apple
   Image: https://cdn.shopify.com/s/files/1/0922/0669/4719/files/P052-51-V-1_800x_2f7aa8c0-cbe8-4432-90f9-284c4aba9083.webp?v=1748937561
   Price: £38.00 GBP
 - [iPad 10th Gen (2022) Origami No3 Pencil Case - Black](https://iqguernsey.com/products/ipad-10th-gen-2022-origami-no3-pencil-case-black): If you're the sort of person who wants a slim iPad case but doesn't want to compromise on protection or functionality, the Origami No3 Pencil Case is for you. The Original Origami, our most popular iPad Case, is as good as it gets when it comes to enhancing your iPad experience, due to its versatile 5-in-1 folding design. It also packs a punch when it comes to keeping your kit safe with its shock absorbent TPU shell, internal air pockets and magnetic front cover. In addition to the awesome protection it offers your device, our iPad 10th Gen. Case is also made using our new range of custom materials that are 100%  Antibacterial to help protect you. They have been created by infusing an antimicrobial agent into the materials at source, so that they'll never wipe off or lose potency and remain independently  to kill 99.9% of bacteria for the life of the case. It also has a wipe-clean finish and auto sleep-wake functionality to extend your battery life, giving you up to 20% longer use between charges.
-  Updated: 2026-12-02T20:43:12Z
+  Updated: 2026-12-21T14:53:38Z
   Vendor: Pipetto
   Product Type: 
   Availability: Available
@@ -880,7 +873,7 @@ iQ Guernsey is an Apple Premium Partner, which means Apple- staff, genuine Apple
   Image: https://cdn.shopify.com/s/files/1/0922/0669/4719/files/download_1.jpg?v=1748598271
   Price: £166.00 GBP
 - [Apple Magic Keyboard Folio for iPad (10th generation) - White](https://iqguernsey.com/products/apple-magic-keyboard-folio-for-ipad-10th-generation-white): The Magic Keyboard Folio is the perfect iPad (A16) companion. It features an incredible typing experience, a built-in trackpad to handle tasks with precision, and a 14-key function row. The versatile two-piece design includes a detachable keyboard and a protective back panel that both attach magnetically to iPad. An adjustable stand offers smooth, continuous viewing. And the Magic Keyboard Folio helps iPad stay protected wherever you go.
-  Updated: 2026-12-12T11:00:36Z
+  Updated: 2026-12-21T12:04:37Z
   Vendor: Apple
   Product Type: 
   Availability: Available
@@ -908,14 +901,14 @@ iQ Guernsey is an Apple Premium Partner, which means Apple- staff, genuine Apple
   Image: https://cdn.shopify.com/s/files/1/0922/0669/4719/files/MUQX3.jpg?v=1749126066
   Price: £25.00 GBP
 - [Apple Pencil USB-C](https://iqguernsey.com/products/apple-pencil-usb-c): Apple Pencil (USB-C) is perfect for taking notes, sketching, marking up documents, journalling and more. It delivers pixel‑perfect precision, low latency and tilt sensitivity. So it’s as natural to use as a pencil. Apple Pencil (USB-C) pairs and charges via a USB-C Charge Cable. It magnetically attaches to the side of iPad for storage. Apple Pencil (USB-C) supports Apple Pencil hover when used with iPad Pro 13-inch (M4), iPad Pro 11-inch (M4), iPad Pro 12.9-inch (6th generation), iPad Pro 11-inch (4th generation), iPad Air 13-inch (M2) and iPad Air 11-inch (M2).
-  Updated: 2026-12-12T16:17:02Z
+  Updated: 2026-12-21T15:20:58Z
   Vendor: Apple
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0922/0669/4719/files/MUWA3.jpg?v=1748935576
   Price: £66.00 GBP
 - [BOOST CHARGE™ USB-C to Lightning Cable, Braided, 1M, White](https://iqguernsey.com/products/boost-charge-usb-c-to-lightning-cable-braided-1m-white): Enjoy fast charging and extra durability with braided USB-C to Lightning cables. When paired with an 18W USB-PD Charger, our MFi- cables can fast charge your iPhone 8 or later zero to 50% in 30 minutes.* Plus, they meet Apple’s rigorous standards, so no matter which length you need, you can rest assured that it will work whether you are charging your iPhone or syncing music and photos on your iPad.
-  Updated: 2026-12-08T11:57:26Z
+  Updated: 2026-12-15T16:22:31Z
   Vendor: Belkin
   Product Type: 
   Availability: Available
@@ -943,14 +936,14 @@ iQ Guernsey is an Apple Premium Partner, which means Apple- staff, genuine Apple
   Image: https://cdn.shopify.com/s/files/1/0922/0669/4719/files/511e9cd2f0a65b6d_WCC002myWH_WebGallery.6.jpg?v=1748934808
   Price: £33.50 GBP
 - [BOOST CHARGE™ Magnetic Wireless Powerbank with kick stand 5,000 mAh Black](https://iqguernsey.com/products/boost-charge-magnetic-wireless-powerbank-with-kick-stand-5000-mah-black): Our portable Magnetic Wireless Power Bank 5K + Stand delivers a safe 7.5W of wireless charging power to your device without cables or a need to connect to a power source. The fold-out stand offers a convenient and hands-free way to stream or video call while you charge.
-  Updated: 2026-12-10T17:00:33Z
+  Updated: 2026-12-21T10:03:25Z
   Vendor: Belkin
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0922/0669/4719/files/456dd6f767a9c588_BPD004btBK_WH__MPP242_MagneticWirelessPowerBank5K_Stand_FPK_BLK_Shot1_Web.jpg?v=1748934386
   Price: £42.00 GBP
 - [BOOST CHARGE™ 10,000 mAh  PD Powerbank with Integrated Cables (USB-C and Lightning), Black](https://iqguernsey.com/products/boost-charge-10000-mah-pd-powerbank-with-integrated-cables-usb-c-and-lightning-black): This 10K power bank with integrated USB-C and Lightning cables allows you to charge an iPhone 15/14/13/12 series without carrying an additional cord or charge any two devices at once. Enjoy pass through that keeps the power bank itself charged, while your phone powers up.
-  Updated: 2026-11-16T13:30:58Z
+  Updated: 2026-12-14T13:03:58Z
   Vendor: Belkin
   Product Type: 
   Availability: Available
@@ -999,7 +992,7 @@ iQ Guernsey is an Apple Premium Partner, which means Apple- staff, genuine Apple
   Image: https://cdn.shopify.com/s/files/1/0922/0669/4719/files/6b743272abdb38da_G3H0002btWHT_SoundFormWiredEarbudswithUSB-CConnector_01_web.jpg?v=1748933656
   Price: £12.50 GBP
 - [BOOST CHARGE™ Qi 10w wireless Charging Stand w PSU (UK Power Supply Included), Black](https://iqguernsey.com/products/boost-charge-qi-10w-wireless-charging-stand-w-psu-uk-power-supply-included-black): Safe, fast wireless charging. Designed for any orientation, it's perfect for charging while scrolling the Internet or streaming videos.
-  Updated: 2026-12-05T11:31:17Z
+  Updated: 2026-12-19T12:20:07Z
   Vendor: Belkin
   Product Type: 
   Availability: Available
@@ -1076,21 +1069,21 @@ iQ Guernsey is an Apple Premium Partner, which means Apple- staff, genuine Apple
   Image: https://cdn.shopify.com/s/files/1/0922/0669/4719/files/3ca9dc649a9d220d_BBZ003uk_B2B_iPad_Pro_12.9_11_keyboard_folio_Gallery_1_WEB__lz__en_GB.jpg?v=1748930724
   Price: £159.00 GBP
 - [Apple USB-C to Lightning Cable (1m)](https://iqguernsey.com/products/apple-usb-c-to-lightning-cable-1m): Connect your device with Lightning connector to your USB-C– or Thunderbolt 3 (USB-C)–enabled device for syncing and charging, or to your USB-C–enabled iPad for charging. You can also use this cable with your Apple 18W, 20W, 29W, 30W, 61W, 87W or 96W USB‑C Power Adapter to charge your iOS device and even take advantage of the fast-charging feature on selected iPhone and iPad models.
-  Updated: 2026-12-12T15:43:46Z
+  Updated: 2026-12-21T15:16:56Z
   Vendor: Apple
   Product Type: Cable
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0922/0669/4719/files/MU2G3_1_75c27fa4-2a2d-4744-9c57-2bca6a167ecc.jpg?v=1748926190
   Price: £16.00 GBP
 - [Apple Lightning to USB Cable (1m)](https://iqguernsey.com/products/apple-lightning-to-usb-cable-1m)
-  Updated: 2026-12-13T10:04:01Z
+  Updated: 2026-12-18T10:36:17Z
   Vendor: Apple
   Product Type: Cable
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0922/0669/4719/files/MU2G3_1_4bda812d-8c8c-453f-adc9-a7868f77edf8.jpg?v=1748926180
   Price: £16.00 GBP
 - [Apple 20W USB-C Power Adapter](https://iqguernsey.com/products/apple-20w-usb-c-power-adapter)
-  Updated: 2026-12-13T12:48:11Z
+  Updated: 2026-12-21T16:33:26Z
   Vendor: Apple
   Product Type: Adapter
   Availability: Available
@@ -1160,7 +1153,7 @@ iQ Guernsey is an Apple Premium Partner, which means Apple- staff, genuine Apple
   Image: https://cdn.shopify.com/s/files/1/0922/0669/4719/files/MWK93.jpg?v=1748917725
   Price: £83.00 GBP
 - [Smart Folio for iPad Pro 13-inch (M4)  - Denim](https://iqguernsey.com/products/smart-folio-for-ipad-pro-13-inch-m4-denim): The Smart Folio for iPad Pro (M4) supports a wider range of viewing angles for reading, watching movies, typing, or making FaceTime calls. It automatically wakes your iPad Pro when opened and puts it to sleep when closed. Thin and light, it protects the front and back of iPad Pro.
-  Updated: 2026-11-24T14:29:50Z
+  Updated: 2026-12-21T15:50:28Z
   Vendor: Apple
   Product Type: 
   Availability: Available
@@ -1188,7 +1181,7 @@ iQ Guernsey is an Apple Premium Partner, which means Apple- staff, genuine Apple
   Image: https://cdn.shopify.com/s/files/1/0922/0669/4719/files/MWR53B.jpg?v=1748917589
   Price: £291.00 GBP
 - [Beats Solo Buds - True Wireless Earbuds  - Arctic Purple](https://iqguernsey.com/products/beats-solo-buds-true-wireless-earbuds-arctic-purple)
-  Updated: 2026-12-09T13:18:07Z
+  Updated: 2026-12-16T12:21:32Z
   Vendor: Beats
   Product Type: 
   Availability: Available
@@ -1209,14 +1202,14 @@ iQ Guernsey is an Apple Premium Partner, which means Apple- staff, genuine Apple
   Image: https://cdn.shopify.com/s/files/1/0922/0669/4719/files/symm-folio-ipada24-starry-night-1.png?v=1748917145
   Price: £42.00 GBP
 - [Apple 140W USB-C Power adapter](https://iqguernsey.com/products/apple-140w-usb-c-power-adapter)
-  Updated: 2026-12-10T17:42:00Z
+  Updated: 2026-12-16T09:44:32Z
   Vendor: Apple
   Product Type: Adapter
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0922/0669/4719/files/MW2M3_AV1_GEO_GB.jpg?v=1748916934
   Price: £82.50 GBP
 - [Beats Pill - Matte Black](https://iqguernsey.com/products/beats-pill-matte-black): Power. Precision. Boom. The upgraded Beats Pill is more advanced than ever.¹ It’s more powerful. It’s lighter. It’s more portable. And it’s designed to sound incredible — inside your home and out and about. Enjoy room-filling sound, bigger bass and better tonality across the audio spectrum. A lot more oomph. The Beats Pill has a bigger, bespoke racetrack woofer that displaces 90% more air volume, packing more of a punch with deeper, fuller bass.¹ Loud and clear. The woofer’s material and structure — including its innovative ridges and contours — helps minimize low-end distortion, even at high volumes.¹ Powered by stronger magnets. The upgraded neodymium magnets drive the increased air volume displacement, providing 28% greater motor force for bigger, accurate sound.¹ The updated tweeter is another high note. Secured in its own housing for extra stability to help reduce distortion, the redesigned tweeter delivers crisp highs and rich mid-range tones. IP67 dust and water resistance. At the pool, at the beach, in the rain — the Beats Pill is protected by enhanced internal seals to help keep dirt, sand and water out.² Tilted to project sound upward. The streamlined Beats Pill has a 20-degree upward tilt to help optimize sound delivery toward your head, away from objects that might obstruct them. The intuitive controls are slightly tucked way on the back, still easy to reach. Designed to stay with you. The Beats Pill comes with a removable lanyard and has a soft-grip silicone backing, all to make it easy to take with you. Up to 24 hours of battery life. The Beats Pill has up to 24 hours of continuous playback.³ You can even use it to charge your phone on the go via the included USB-C cable. Apple or Android? You’re good. Whether you’re on iOS or Android, the Pill’s new proprietary chip ensures you get instant one-touch pairing, automatic pairing across your other devices, plus Find My or Find My Device.⁴ Your Pill is a speakerphone too. Take calls and activate your voice assistant right from your paired Beats Pill, all with extended range and fewer dropouts thanks to industry-leading Class 1 Bluetooth® connectivity. Extra Play Modes. Time to party? Amplify Mode syncs two Beats Pill speakers for double the audio experience. Want a surround sound feel? Stereo Mode splits audio between two Beats Pill speakers for dedicated left/right output.
-  Updated: 2026-10-24T15:47:36Z
+  Updated: 2026-12-19T15:33:27Z
   Vendor: Beats
   Product Type: Beats
   Availability: Available
@@ -1237,14 +1230,14 @@ iQ Guernsey is an Apple Premium Partner, which means Apple- staff, genuine Apple
   Image: https://cdn.shopify.com/s/files/1/0922/0669/4719/files/MWQW3.jpg?v=1749124537
   Price: £125.00 GBP
 - [Apple 240W USB-C Charge Cable (2m)](https://iqguernsey.com/products/apple-240w-usb-c-charge-cable-2m)
-  Updated: 2026-12-13T10:03:51Z
+  Updated: 2026-12-21T15:20:48Z
   Vendor: Apple
   Product Type: Cable
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0922/0669/4719/files/MU2G3_1.jpg?v=1748916759
   Price: £25.00 GBP
 - [Apple USB-C to USB Adapter](https://iqguernsey.com/products/apple-usb-c-to-usb-adapter)
-  Updated: 2026-12-08T11:37:06Z
+  Updated: 2026-12-19T09:05:52Z
   Vendor: Apple
   Product Type: Adapter
   Availability: Available
@@ -1272,7 +1265,7 @@ iQ Guernsey is an Apple Premium Partner, which means Apple- staff, genuine Apple
   Image: https://cdn.shopify.com/s/files/1/0922/0669/4719/files/core-iphd24-icymist-2.png?v=1748915685
   Price: £40.00 GBP
 - [OtterBox Symmetry Core - iPhone 16 Pro Max - Sprinkles (White)](https://iqguernsey.com/products/otterbox-symmetry-core-iphone-16-pro-max-sprinkles-white)
-  Updated: 2026-04-01T13:27:28Z
+  Updated: 2026-12-19T10:57:06Z
   Vendor: Otterbox
   Product Type: iPhone Case
   Availability: Available
@@ -1307,7 +1300,7 @@ iQ Guernsey is an Apple Premium Partner, which means Apple- staff, genuine Apple
   Image: https://cdn.shopify.com/s/files/1/0922/0669/4719/files/download_-_2025-06-02T150229.269.png?v=1748865783
   Price: £37.50 GBP
 - [iPad Air 11 (2024) 10.9 (2022/2020) Origami No1 Original Case - Black](https://iqguernsey.com/products/ipad-air-11-2024-10-9-2022-2020-origami-no1-original-case-black): If you're the sort of person who wants a slim iPad case and doesn't want to compromise on protection or functionality, our Original Origami Case is for you. Designed to offer the best of both worlds, our Original Origami No1 iPad case is made from a flexible and shock-absorbent TPU shell and designed with internal air pockets that allow the case to offer up to 1.1m/3.6ft drop protection. It also has our versatile 5-in-1 folding Origami cover that you won’t want to live without. It allows you to easily fold the front cover and position the iPad into: A portrait position (perfect for reading and video calls) A landscape viewing position (same as Apple's Smart cover) A landscape 'soft surface' position (perfect for watching Netflix in bed or on soft/unstable surfaces) A landscape 'keep clean' or travel position (perfect for general or messy surfaces that you want to minimise contact with) An ergonomic 'lay flat' position (perfect for typing, gaming, or drawing) The cover itself is made from a soft PU material (similar to Apple's Smart Cover) with a luxurious genuine microfibre lining to protect your screen against dirt and spills. As iPad users and lovers ourselves, we know the details matter. So we have also designed the case with a clear polycarbonate back, to keep it lightweight and allow you to personalise your iPad. We've also added a discrete Apple Pencil groove to the side, allowing your Apple Pencil to sync & charge through the case and an auto sleep- wake feature to extend your battery life, giving you up to 20% longer use between charges.
-  Updated: 2026-10-17T15:42:07Z
+  Updated: 2026-12-15T14:43:07Z
   Vendor: Pipetto
   Product Type: iPad Case
   Availability: Available
@@ -1363,21 +1356,21 @@ iQ Guernsey is an Apple Premium Partner, which means Apple- staff, genuine Apple
   Image: https://cdn.shopify.com/s/files/1/0922/0669/4719/files/ipad-air-13-2024-origami-no1-case-black-front-cover-2413971376.jpg?v=1748864891
   Price: £41.65 GBP
 - [iPad Pro 11 (2024) Origami No3 Pencil Case - Dark Blue](https://iqguernsey.com/products/ipad-pro-11-2024-origami-no3-pencil-case-dark-blue): Boost your iPad experience with the Pipetto Origami No3 Pencil Case for iPad Pro 11, the perfect blend of style, protection, and functionality designed exclusively for the discerning Apple user. With the ingenious Origami design and built-in Apple Pencil storage, this premium Dark Blue case not only safeguards your device but also keeps your creativity tools at hand, seamlessly integrating with your daily life. Innovative 5-in-1 Origami Design Advanced Drop Protection Integrated Apple Pencil Storage Auto Sleep-Wake Functionality Premium Materials & Build Quality
-  Updated: 2026-07-07T09:55:28Z
+  Updated: 2026-12-18T14:08:04Z
   Vendor: Pipetto
   Product Type: iPad Case
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0922/0669/4719/files/download_-_2025-06-02T145217.842.png?v=1748865177
   Price: £37.50 GBP
 - [iPad Air 13 (2024) Origami No1 Original Case - Dark Blue](https://iqguernsey.com/products/ipad-air-13-2024-origami-no1-original-case-dark-blue): Discover the seamless blend of superior protection and versatile functionality with the Pipetto Origami No.1 iPad case in Dark Blue for the iPad Air 13 (2024). Designed for those requiring a slim case without compromising on protection, this case offers an innovative 5-in-1 folding Origami cover for various viewing angles and an auto sleep-wake feature to maximize your device's battery life. Versatile 5-in-1 Origami Stand Positions Full-Edge Shock Absorption Apple Pencil Compatibility Premium Materials Auto Sleep-Wake for Battery Extension
-  Updated: 2026-10-29T11:58:27Z
+  Updated: 2026-12-17T11:04:01Z
   Vendor: Pipetto
   Product Type: iPad Case
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0922/0669/4719/files/download_-_2025-06-02T145053.155.png?v=1748865076
   Price: £41.65 GBP
 - [iPad Pro 13 (2024) Origami No1 Original Case - Black](https://iqguernsey.com/products/ipad-pro-13-2024-origami-no1-original-case-black): If you're the sort of person who wants a slim iPad case and doesn't want to compromise on protection or functionality, our Original Origami Case is for you. Designed to offer the best of both worlds, our Original Origami No1 iPad case is made from a flexible and shock-absorbent TPU shell and designed with internal air pockets that allow the case to offer up to 1.1m/3.6ft drop protection. It also has our versatile 5-in-1 folding Origami cover that you won’t want to live without. It allows you to easily fold the front cover and position the iPad into: A portrait position (perfect for reading and video calls) A landscape viewing position (same as Apple's Smart cover) A landscape 'soft surface' position (perfect for watching Netflix in bed or on soft/unstable surfaces) A landscape 'keep clean' or travel position (perfect for general or messy surfaces that you want to minimise contact with) An ergonomic 'lay flat' position (perfect for typing, gaming, or drawing) The cover itself is made from a soft PU material (similar to Apple's Smart Cover) with a luxurious genuine microfibre lining to protect your screen against dirt and spills. As iPad users and lovers ourselves, we know the details matter. So we have also designed the case with a clear polycarbonate back, to keep it lightweight and allow you to personalise your iPad. We've also added a discrete Apple Pencil groove to the side, allowing your Apple Pencil to sync & charge through the case and an auto sleep- wake feature to extend your battery life, giving you up to 20% longer use between charges.
-  Updated: 2026-10-17T14:47:12Z
+  Updated: 2026-12-21T14:24:52Z
   Vendor: Pipetto
   Product Type: iPad Case
   Availability: Available
@@ -1391,21 +1384,21 @@ iQ Guernsey is an Apple Premium Partner, which means Apple- staff, genuine Apple
   Image: https://cdn.shopify.com/s/files/1/0922/0669/4719/files/czM6Ly9wbG9vbmstbWFnZW50by1jZG4tcHJvZHVjdGlvbi12Mi9tZWRpYS9jYXRhbG9nL3Byb2R1Y3QvNS8wLzUwNjA1MjA5NTU2Njdfdm9vcmFhbnppY2h0X3hfMV8xZmY5LmpwZw-3931811450.jpg?v=1748865014
   Price: £41.65 GBP
 - [Magic Keyboard with Touch ID - Apple Silicon - British English - White](https://iqguernsey.com/products/magic-keyboard-with-touch-id-apple-silicon-british-english-white): Magic Keyboard is available with Touch ID, providing fast, easy and secure authentication for logins and to unlock your Mac. Magic Keyboard with Touch ID and Numeric Keypad delivers a remarkably comfortable and precise typing experience. It features an extended layout, with document navigation controls for quick scrolling and full-size arrow keys, which are great for gaming. The numeric keypad is also ideal for spreadsheets and finance applications. It’s wireless and features a rechargeable battery that will power your keyboard for about a month or more between charges.¹ It pairs automatically with your Mac, so you can get to work straightaway. It features a USB-C port and includes a woven USB-C Charge Cable that lets you pair and charge by connecting to a USB-C port on your Mac, so you can charge all of your favourite devices with just a single cable.
-  Updated: 2026-10-31T15:54:58Z
+  Updated: 2026-12-21T15:01:56Z
   Vendor: Apple
   Product Type: Magic Keyboard
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0922/0669/4719/files/download_-_2025-06-02T144219.944.png?v=1748864575
   Price: £125.00 GBP
 - [Magic Keyboard - British English (USB-C)](https://iqguernsey.com/products/magic-keyboard-british-english-usb-c): Magic Keyboard delivers a remarkably comfortable and precise typing experience for Mac and Apple Vision Pro. It’s also wireless and rechargeable, with an incredibly long-lasting internal battery that will power your keyboard for about a month or more between charges.¹ It pairs automatically with your Mac, so you can get to work right away. It features a USB-C port and includes a woven USB-C Charge Cable that lets you pair and charge by connecting to a USB-C port on your Mac, so you can charge all of your favorite devices with just a single cable. If you would like to pair Magic Keyboard with your Apple Vision Pro, click here to see supported languages.
-  Updated: 2026-12-04T10:47:37Z
+  Updated: 2026-12-19T16:28:01Z
   Vendor: Apple
   Product Type: Magic Keyboard
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0922/0669/4719/files/download_-_2025-06-02T144339.131.png?v=1748864638
   Price: £83.00 GBP
 - [Magic Keyboard with Touch ID and Numeric Keypad - Apple silicon - British English - White Keys (USB-C)](https://iqguernsey.com/products/magic-keyboard-with-touch-id-and-numeric-keypad-apple-silicon-british-english-white-keys-usb-c): Magic Keyboard is available with Touch ID, providing fast, easy, and secure authentication for logins and purchases. Magic Keyboard with Touch ID and Numeric Keypad delivers a remarkably comfortable and precise typing experience. It features an extended layout, with document navigation controls for quick scrolling and full-size arrow keys, which are great for gaming. The numeric keypad is also ideal for spreadsheets and finance applications. It’s wireless and features a rechargeable battery that will power your keyboard for about a month or more between charges.¹ It pairs automatically with your Mac, so you can get to work right away. It features a USB-C port and includes a woven USB-C Charge Cable that lets you pair and charge by connecting to a USB-C port on your Mac, so you can charge all of your favorite devices with just a single cable.
-  Updated: 2026-12-05T11:26:10Z
+  Updated: 2026-12-14T10:22:16Z
   Vendor: Apple
   Product Type: Magic Keyboard
   Availability: Available
@@ -1426,14 +1419,14 @@ iQ Guernsey is an Apple Premium Partner, which means Apple- staff, genuine Apple
   Image: https://cdn.shopify.com/s/files/1/0922/0669/4719/files/download_-_2025-06-02T142442.486.png?v=1748863544
   Price: £108.00 GBP
 - [Magic Trackpad - Black Multi-Touch Surface](https://iqguernsey.com/products/magic-trackpad-black-multi-touch-surface): Magic Trackpad is wireless and rechargeable, and it includes the full range of Multi-Touch gestures and Force Touch technology. Sensors underneath the trackpad surface detect subtle differences in the amount of pressure you apply, bringing more functionality to your fingertips and enabling a deeper connection to your content. It features a large edge-to-edge glass surface area, making scrolling and swiping through your favorite content more productive and comfortable than ever. Magic Trackpad pairs automatically with your Mac, so you can get to work right away. The rechargeable battery will power it for about a month or more between charges. It features a USB-C port and includes a woven USB-C Charge Cable that lets you pair and charge by connecting to a USB-C port on your Mac, so you can charge all of your favorite devices with just a single cable. Magic Trackpad works seamlessly with Apple Vision Pro for activities like arranging apps in 3D space or navigating complex spreadsheets.
-  Updated: 2026-11-28T13:27:47Z
+  Updated: 2026-12-19T14:55:46Z
   Vendor: Apple
   Product Type: Magic Trackpad
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0922/0669/4719/files/download_-_2025-06-02T142458.848.png?v=1748863529
   Price: £125.00 GBP
 - [Magic Mouse - White - (USB-C)](https://iqguernsey.com/products/magic-mouse-white-usb-c): Magic Mouse is wireless and rechargeable, with an optimized foot design that lets it glide smoothly across your desk. The Multi-Touch surface allows you to perform simple gestures such as swiping between web pages and scrolling through documents. The rechargeable battery will power your Magic Mouse for about a month or more between charges. It’s ready to go right out of the box and pairs automatically with your Mac. It features a USB-C port and includes a woven USB-C Charge Cable that lets you pair and charge by connecting to a USB-C port on your Mac, so you can charge all of your favorite devices with just a single cable.
-  Updated: 2026-12-08T16:45:52Z
+  Updated: 2026-12-21T11:09:03Z
   Vendor: Apple
   Product Type: Magic Mouse
   Availability: Available
@@ -1461,7 +1454,7 @@ iQ Guernsey is an Apple Premium Partner, which means Apple- staff, genuine Apple
   Image: https://cdn.shopify.com/s/files/1/0922/0669/4719/files/MX2E2.jpg?v=1748915124
   Price: £25.00 GBP
 - [Beats Powerbeats Pro 2  - Jet Black](https://iqguernsey.com/products/beats-powerbeats-pro-2-jet-black): Built for Athletes. After relentless testing and refinements, the next-generation Powerbeats Pro 2 is ready for action. And it’s the most advanced product we’ve ever developed. Ultimate Secure Fit Heart Rate Monitoring Sensors Active Noise Cancelling Transparency mode Adaptive EQ Up to 45 Hours of Battery Life¹ Wireless Charging Case² Tried and tested. And tested again. In search of the perfect fit, we conducted over 1,500 hours of rigorous testing with nearly 1,000 athletes. The result: Powerbeats Pro 2 is our best-fitting headphone — ever. Heart Rate Monitoring for workouts. You want real-time data about your workout performance, so we built Powerbeats Pro 2 with accurate Heart Rate Monitoring sensors.³Precision-crafted LED optical sensors pulse light over 100 times per second to measure your blood flow.All this can be relayed to your favorite fitness apps in real time — and of course you can turn heart rate monitoring oﬀ whenever you want. Stays locked in. The updated earhook has been rebuilt with a super-light nickel-titanium alloy that is renowned in material design for its exceptional shape memory and flexibility. Light like a butterfly. The redesigned Powerbeats Pro 2 is 20% lighter than its predecessor. Incredible sound. Incredible noise cancelling. Powerbeats Pro 2 delivers powerful sound for any training environment. Turn on Active Noise Cancelling (ANC) when you want absolute focus, and experience the best noise cancelling we’ve ever developed. Listen in Transparency mode when you need to hear the world around you.⁴ Re-engineered acoustics and Spatial Audio. Powerbeats Pro 2 has a redesigned acoustic architecture, upgraded venting to enhance your sound and comfort, and Personalized Spatial Audio with dynamic head tracking to fully immerse you in your music.⁵ Adaptive EQ is as smart as it sounds. Using the advanced inward-facing microphones, Adaptive EQ continuously scans your specific ear shape to optimize your listening experience.The advanced technology analyzes what you’re hearing in real time based on the individual fit of your earbuds, then adjusts acoustic frequencies for clear, customized sound. Up to 45 hours of battery life with the charging case. And each bud gives up to 10 hours of playback per charge.¹ That’s countless miles or reps. Thanks to Fast Fuel, a five-minute charge gives you up to 90 minutes of playback.⁶ Wireless charging case. Powerbeats Pro 2 is also our very first product that is compatible with wireless charging.² The charging case is now 33% smaller for easy portability.⁷ Five ear tip sizes. For the first time ever, we’ve added a fifth ear tip size to help optimize your personal comfort. Choose from extra-small, small, medium, large and extra-large to find your fit. Sweat and water resistant. Powerbeats Pro 2 is sweat and water resistant with an IPX4 rating, so you can go as hard as you want to without interruption, even in the rain, snow or heat.⁸ Elite microphones. Clutch call quality. Each earbud is equipped with a voice accelerometer and three advanced microphones identical to those used in AirPods Pro 2. The improved microphones are more accurate than any we’ve featured before, with an improved signal-to-noise ratio and exceptional voice targeting and noise suppression. Next-Level Voice Isolation Leveraging advanced computational audio and a machine-learning algorithm, Voice Isolation reduces background noise while isolating and clarifying the sound of your voice during calls.⁹ Stay in command. Use the on-ear buttons or your voice to control your music, so you can focus on your training without disrupting your flow.Each earbud also has a tactile volume rocker for ultimate convenience. Powered by the Apple H2 chip. The updated sound profile, noise cancelling, Heart Rate Monitoring for workouts and exceptional battery life are all enabled by the efficient Apple H2 chip, the same chip that powers AirPods Pro 2.
-  Updated: 2026-12-07T14:58:36Z
+  Updated: 2026-12-16T09:12:37Z
   Vendor: Beats
   Product Type: Beats Powerbeats Pro 2
   Availability: Available
@@ -1489,28 +1482,28 @@ iQ Guernsey is an Apple Premium Partner, which means Apple- staff, genuine Apple
   Image: https://cdn.shopify.com/s/files/1/0922/0669/4719/files/download-2025-06-02T121207.252.png?v=1748855620
   Price: £209.00 GBP
 - [Magic Keyboard for iPad Air 13-inch (M3) - British English - White](https://iqguernsey.com/products/magic-keyboard-for-ipad-air-13-inch-m3-british-english-white): Magic Keyboard is the perfect companion for iPad Air. It delivers an amazing typing experience and a trackpad for precision tasks in a sleek, portable design. The keyboard includes a 14‑key function row, a USB‑C connector for pass‑through charging, and front and back protection for your iPad. The floating cantilever design smoothly adjusts to multiple viewing angles and a large glass trackpad expands how you can work with iPadOS.
-  Updated: 2026-12-07T14:57:04Z
+  Updated: 2026-12-16T11:33:51Z
   Vendor: Apple
   Product Type: iPad
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0922/0669/4719/files/download_-_2025-06-02T120100.362.png?v=1748854872
   Price: £250.00 GBP
 - [Smart Folio for iPad (A16) - Lemonade](https://iqguernsey.com/products/smart-folio-for-ipad-a16-lemonade-lemonade): The Smart Folio for iPad (A16) is thin and light and offers front and back protection for your device. It automatically wakes your iPad when opened and puts it to sleep when closed. The Smart Folio attaches magnetically, and you can easily fold it into different positions to create a stand for reading, viewing, typing, or making FaceTime calls.
-  Updated: 2026-12-07T14:57:28Z
+  Updated: 2026-12-17T11:31:26Z
   Vendor: Apple
   Product Type: Smart Folio
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0922/0669/4719/files/download_-_2025-06-02T115448.893.png?v=1748854604
   Price: £66.00 GBP
 - [Smart Folio for iPad (A16) - Watermelon](https://iqguernsey.com/products/smart-folio-for-ipad-a16-watermelon-watermelon): The Smart Folio for iPad (A16) is thin and light and offers front and back protection for your device. It automatically wakes your iPad when opened and puts it to sleep when closed. The Smart Folio attaches magnetically, and you can easily fold it into different positions to create a stand for reading, viewing, typing, or making FaceTime calls.
-  Updated: 2026-11-27T11:20:47Z
+  Updated: 2026-12-15T12:36:02Z
   Vendor: Apple
   Product Type: Smart Folio
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0922/0669/4719/files/download_-_2025-06-02T115419.405.png?v=1749543210
   Price: £66.00 GBP
 - [Smart Folio for iPad (A16) - Sky](https://iqguernsey.com/products/smart-folio-for-ipad-a16-sky-sky): The Smart Folio for iPad (A16) is thin and light and offers front and back protection for your device. It automatically wakes your iPad when opened and puts it to sleep when closed. The Smart Folio attaches magnetically, and you can easily fold it into different positions to create a stand for reading, viewing, typing, or making FaceTime calls.
-  Updated: 2026-12-07T14:57:36Z
+  Updated: 2026-12-16T11:30:56Z
   Vendor: Apple
   Product Type: Smart Folio
   Availability: Available
@@ -1531,7 +1524,7 @@ iQ Guernsey is an Apple Premium Partner, which means Apple- staff, genuine Apple
   Image: https://cdn.shopify.com/s/files/1/0922/0669/4719/files/download_-_2025-06-02T111615.880.png?v=1748852410
   Price: £84.00 GBP
 - [Beats Studio Buds + - True Wireless Noise Cancelling Earbuds - Black/Gold](https://iqguernsey.com/products/beats-studio-buds-true-wireless-noise-cancelling-earbuds-black-gold-black-gold): Beats Custom Acoustic Platform Beats Studio Buds + custom acoustic platform packs powerful, balanced sound in a sophisticated, pocketable design. Reengineered acoustic venting improves audio precision and gently relieves pressure for a more comfortable all-day fit. Each bud is equipped with a two-layer transducer that flexes to deliver cleaner bass and ultra-low distortion. So whether you’re listening to music or taking calls, Studio Buds + deliver rich, immersive sound wherever you go. Active Noise Cancelling and Transparency Mode At the touch of a button, two dynamic listening modes let you choose whether to keep the world out or let it in. Active Noise Cancelling (ANC) has been engineered to adapt to your personal fit, neutralizing unwanted external noise. Easily switch to Transparency mode when you need awareness of the world around you. More Music, Less Charging With up to 36 hours of total battery life¹ including 27 hours from the sleek, pocket-sized charging case and up to 9 hours from the earbuds, Beats Studio Buds + are ready to go whenever you are. Find yourself low on battery? A 5-minute Fast Fuel charge provides an hour of additional use² so you get more music, podcasts, and calls between every charge. Enhanced Apple and Android Compatibility Beats Studio Buds + offer a robust set of Apple and Android features including one-touch pairing and ‘Find My’ device.³ Enhanced Apple Compatibility Beats Studio Buds + offer a host of native Apple features: One-touch pairing - easy, one-touch setup instantly pairs with every device in your iCloud account⁴ “Hey Siri” - simply say “Hey Siri” to activate your voice assistant⁵ Find My - locate your lost earbuds on a map based on the last known connected location⁶ Over-the-air updates - receive software updates and new features automatically Enhanced Android Compatibility Beats Studio Buds + are equipped with an array of native Android features: Google Fast Pair - connect quickly with a single tap, and automatically pair to all Android or Chrome devices registered to your Gmail account⁷ Audio Switch - seamlessly transition audio between your Android, Chromebook, and other compatible devices⁸ Find My Device - easily locate your lost buds with Google Find My Device⁹ For additional features, download the Beats app to unlock access to product customization, software updates, and new features to get the most out of your headphones. Clear Calls Upgraded voice-targeting microphones in Beats Studio Buds + give you high-quality call performance. These powerful microphones actively filter out background noise to enhance the clarity of your voice. Fit For Better Sound Beats Studio Buds + offer a comfortable fit with a perfect acoustic seal for the best sound experience. With four eartip options (XS, S, M & L), Studio Buds + are designed to fit a wider range of ears. Simple, customizable on-ear controls give you quick access to your favorite settings and sweat and water resistance (IPX4) lets you take them anywhere you want to go.¹⁰
-  Updated: 2026-12-07T14:58:43Z
+  Updated: 2026-12-16T09:12:42Z
   Vendor: Beats
   Product Type: Beats Studio Buds +
   Availability: Available
@@ -1678,7 +1671,7 @@ iQ Guernsey is an Apple Premium Partner, which means Apple- staff, genuine Apple
   Updated: 2026-11-09T10:30:10Z
   Total Products: 8
 - [apl_ps_AirTag FineWoven Key Ring](https://iqguernsey.com/collections/apl-ps-airtag-finewoven-key-ring)
-  Updated: 2026-11-12T10:31:09Z
+  Updated: 2026-12-14T10:30:03Z
   Total Products: 15
 - [apl_ps_AirPods Pro 2](https://iqguernsey.com/collections/apl-ps-airpods-pro-2)
   Updated: 2026-09-17T12:57:28Z
@@ -1786,7 +1779,7 @@ iQ Guernsey is an Apple Premium Partner, which means Apple- staff, genuine Apple
   Updated: 2026-11-18T06:44:36Z
   Total Products: 32
 - [apl_ps_2025 iPad A16](https://iqguernsey.com/collections/apl-ps-2025-ipad-a16)
-  Updated: 2026-12-06T12:17:36Z
+  Updated: 2026-12-19T12:20:30Z
   Total Products: 24
 - [apl_ps_Magic Keyboard for iPad Air 13‑inch (M3)](https://iqguernsey.com/collections/apl-ps-magic-keyboard-for-ipad-air-13-inch-m3)
   Updated: 2026-11-29T12:21:04Z
@@ -1933,7 +1926,7 @@ iQ Guernsey is an Apple Premium Partner, which means Apple- staff, genuine Apple
   Updated: 2026-11-09T10:47:54Z
   Total Products: 2
 - [apl_ps_2022 Apple Pencil (1st Generation) - Includes USB-C to Apple Pencil Adapter](https://iqguernsey.com/collections/apl_ps_2022-apple-pencil-1st-generation-includes-usb-c-to-apple-pencil-adapter)
-  Updated: 2026-08-22T11:17:52Z
+  Updated: 2026-12-19T10:30:02Z
   Total Products: 1
 - [apl_ps_2022 Apple TV Remote](https://iqguernsey.com/collections/apl_ps_2022-apple-tv-remote)
   Updated: 2025-04-23T07:16:10Z
@@ -2505,7 +2498,7 @@ iQ Guernsey is an Apple Premium Partner, which means Apple- staff, genuine Apple
 ## Policies
 
 - [Privacy Policy](https://iqguernsey.com/policies/privacy-policy)
-  Updated: 2026-12-08T21:27:15Z
+  Updated: 2026-12-15T16:40:13Z
 - [Shipping Policy](https://iqguernsey.com/policies/shipping-policy)
   Updated: 2025-04-11T06:20:58Z
 - [Refund Policy](https://iqguernsey.com/policies/refund-policy)
