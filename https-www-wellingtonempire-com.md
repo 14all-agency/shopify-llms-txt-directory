@@ -6,7 +6,7 @@
 - Timezone: Europe/London
 - Created At: 2019-11-25T17:04:18Z
 - Contact Email: support@wellingtonempire.com
-- Updated At: 2026-12-15T01:06:04.000Z
+- Updated At: 2026-12-22T01:08:50.774Z
 
 ## Products
 
@@ -1046,14 +1046,7 @@
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0281/4695/8411/files/S0a14e8a661f04e7b967ac1116f5c5104p.webp?v=1764256165
   Price: $40.95 USD
-- [Bottom Load Water Dispenser for Home, Hot & Cold Standing Water Cooler Dispenser 3 Temp Modes, 500W Heating, 90W Cooling](https://www.wellingtonempire.com/products/bottom-load-water-dispenser-for-home-hot-cold-standing-water-cooler-dispenser-3-temp-modes-500w-heating-90w-cooling): SPECIFICATIONSBrand Name: NoEnName_NullHigh-concerned chemical: NoneOrigin: Mainland China
-  Updated: 2026-12-10T20:34:05Z
-  Vendor: Generic
-  Product Type: 
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0281/4695/8411/files/S12509fce45c5402683f4f9b3c4eb5416Y.webp?v=1764256166
-  Price: $257.95 USD
-[List Continued](https://www.wellingtonempire.com/a/llms-agent/llms.txt?shop=wellington-sports.myshopify.com&type=PRODUCTS&cursor=eyJsYXN0X2lkIjoxMDE5NDI2MTQ3NTYxNywibGFzdF92YWx1ZSI6IjEwMTk0MjYxNDc1NjE3In0%3D)
+[List Continued](https://www.wellingtonempire.com/a/llms-agent/llms.txt?shop=wellington-sports.myshopify.com&type=PRODUCTS&cursor=eyJsYXN0X2lkIjoxMDE5NDI2MTQxMDA4MSwibGFzdF92YWx1ZSI6IjEwMTk0MjYxNDEwMDgxIn0%3D)
 
 ## Collections
 
@@ -1679,6 +1672,15 @@
   - [Interactive Comparisons of Energy-Efficient Cooking Appliances](https://www.wellingtonempire.com/blogs/everyday-kitchen-helpers/interactive-comparisons-of-energy-efficient-cooking-appliances): Interactive Comparisons of Energy-Efficient Cooking Appliances
     Updated: 2026-12-15T00:11:21Z
     Author: Wellington Empire
+  - [Top 15 Kitchen Organization Tips for a Tidy Workspace](https://www.wellingtonempire.com/blogs/everyday-kitchen-helpers/top-15-kitchen-organization-tips-for-a-tidy-workspace): Top 15 Kitchen Organization Tips for a Tidy Workspace
+    Updated: 2026-12-16T00:49:39Z
+    Author: Wellington Empire
+  - [Simplifying Dinner Prep with These Essential Kitchen Gadgets](https://www.wellingtonempire.com/blogs/everyday-kitchen-helpers/simplifying-dinner-prep-with-these-essential-kitchen-gadgets): Simplifying Dinner Prep with These Essential Kitchen Gadgets
+    Updated: 2026-12-21T00:08:28Z
+    Author: Wellington Empire
+  - [Unlocking the Full Potential of Your Pantry Ingredients](https://www.wellingtonempire.com/blogs/everyday-kitchen-helpers/unlocking-the-full-potential-of-your-pantry-ingredients): Unlocking the Full Potential of Your Pantry Ingredients
+    Updated: 2026-12-22T00:09:57Z
+    Author: Wellington Empire
 - [2026 Tips & Tricks](https://www.wellingtonempire.com/blogs/2026-tips-tricks)
   - [Top 10 Must-Have Kitchen Gadgets in 2026: Upgrade Your Cooking Game](https://www.wellingtonempire.com/blogs/2026-tips-tricks/top-10-must-have-kitchen-gadgets-in-2026-upgrade-your-cooking-game): <p>Upgrade your kitchen in 2026 with the top 10 must-have kitchen gadgets every home cook needs. From smart multi-function cookers to high-speed blenders, these innovative tools save time, improve meal prep, and make cooking more enjoyable. Discover trending gadgets that combine efficiency, versatility, and style while exploring our <a href="https://www.wellingtonempire.com/collections/kitchen-tools-gadgets" target="_blank" rel="noopener">Kitchen Tools &amp; Gadgets</a>, <a href="https://www.wellingtonempire.com/collections/prep-tools" target="_blank" rel="noopener">Prep Tools</a> and <a href="https://www.wellingtonempire.com/collections/storage-organisation">Storage &amp; Organisation</a> collections. Make your kitchen smarter and more functional in 2026!</p>
     Updated: 2025-12-29T13:21:12Z
@@ -1721,7 +1723,7 @@
 ## Policies
 
 - [Privacy Policy](https://www.wellingtonempire.com/policies/privacy-policy)
-  Updated: 2026-12-10T20:22:03Z
+  Updated: 2026-12-15T16:09:18Z
 - [Shipping Policy](https://www.wellingtonempire.com/policies/shipping-policy)
   Updated: 2025-11-27T08:02:13Z
 - [Refund Policy](https://www.wellingtonempire.com/policies/refund-policy)
