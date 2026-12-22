@@ -83,239 +83,242 @@ your agent can transact everywhere.
 - Timezone: America/Chicago
 - Created At: 2024-06-14T16:33:32Z
 - Contact Email: support@merchmadeeasy.com
-- Updated At: 2026-12-14T01:31:12.785Z
+- Updated At: 2026-12-22T01:41:00.010Z
 
 ## Products
 
 - [First Heartbreak Blanket](https://shopus.lauvsongs.com/products/first-heartbreak-blanket): 50x60" woven blanket
-  Updated: 2026-12-08T15:11:36Z
+  Updated: 2026-12-16T22:14:13Z
   Vendor: Lauv
   Product Type: Blanket
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0607/9466/7059/files/LAUVFHBlanket.png?v=1726071667
   Price: $55.00 USD
 - [Lauv = Love Hat](https://shopus.lauvsongs.com/products/lauv-love-hat): Mesh-back trucker hat
-  Updated: 2026-12-01T17:12:05Z
+  Updated: 2026-12-16T22:14:14Z
   Vendor: Lauv
   Product Type: Hat
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0607/9466/7059/files/LAUVlovehat_ae8ec62c-f582-41ce-9f94-1859e4284b47.png?v=1726172757
   Price: $25.00 USD
 - [Lauv = Love Tee](https://shopus.lauvsongs.com/products/lauv-love-tee): Heavyweight, garment-dyed t-shirt. 100% USA cotton, made in Los Angeles.
-  Updated: 2026-12-08T09:56:14Z
+  Updated: 2026-12-21T15:00:05Z
   Vendor: Lauv
   Product Type: T-Shirt
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0607/9466/7059/files/lauvlovetee.png?v=1726071672
   - [S](https://shopus.lauvsongs.com/products/lauv-love-tee?variant=42653014392883)
     Availability: Available
-    Price: $30.00 USD
+    Price: $20.26 USD
   - [M](https://shopus.lauvsongs.com/products/lauv-love-tee?variant=42653014425651)
     Availability: Available
-    Price: $30.00 USD
+    Price: $20.26 USD
   - [L](https://shopus.lauvsongs.com/products/lauv-love-tee?variant=42653014458419)
     Availability: Available
-    Price: $30.00 USD
+    Price: $20.26 USD
   - [XL](https://shopus.lauvsongs.com/products/lauv-love-tee?variant=42653014491187)
     Availability: Available
-    Price: $30.00 USD
+    Price: $20.26 USD
   - [2XL](https://shopus.lauvsongs.com/products/lauv-love-tee?variant=42653014523955)
     Availability: Available
-    Price: $30.00 USD
+    Price: $20.26 USD
 - [First Heartbreak Tee](https://shopus.lauvsongs.com/products/first-heartbreak-tee): Heavyweight, garment-dyed t-shirt. 100% USA cotton, made in Los Angeles.
-  Updated: 2026-12-08T09:56:14Z
+  Updated: 2026-12-21T15:00:06Z
   Vendor: Lauv
   Product Type: T-Shirt
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0607/9466/7059/files/LAUVFHTeeFront.png?v=1726071677
   - [S](https://shopus.lauvsongs.com/products/first-heartbreak-tee?variant=42653014949939)
     Availability: Not Available
-    Price: $25.00 USD
+    Price: $20.26 USD
   - [M](https://shopus.lauvsongs.com/products/first-heartbreak-tee?variant=42653014982707)
     Availability: Not Available
-    Price: $25.00 USD
+    Price: $20.26 USD
   - [L](https://shopus.lauvsongs.com/products/first-heartbreak-tee?variant=42653015015475)
     Availability: Not Available
-    Price: $25.00 USD
+    Price: $20.26 USD
   - [XL](https://shopus.lauvsongs.com/products/first-heartbreak-tee?variant=42653015048243)
     Availability: Not Available
-    Price: $25.00 USD
+    Price: $20.26 USD
   - [2XL](https://shopus.lauvsongs.com/products/first-heartbreak-tee?variant=42653015081011)
     Availability: Available
-    Price: $25.00 USD
+    Price: $20.26 USD
 - [First Heartbreak Hoodie](https://shopus.lauvsongs.com/products/first-heartbreak-hoodie): 70% combed ringspun US cotton / 30% recycled polyester hoodie
-  Updated: 2026-12-08T09:54:25Z
+  Updated: 2026-12-21T15:00:07Z
   Vendor: Lauv
   Product Type: Hoodie
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0607/9466/7059/files/LAUV_FH_Hoodie_FrontBack.png?v=1726071680
   - [S](https://shopus.lauvsongs.com/products/first-heartbreak-hoodie?variant=42653015179315)
     Availability: Available
-    Price: $60.00 USD
+    Price: $50.00 USD
   - [M](https://shopus.lauvsongs.com/products/first-heartbreak-hoodie?variant=42653015212083)
     Availability: Available
-    Price: $60.00 USD
+    Price: $50.00 USD
   - [L](https://shopus.lauvsongs.com/products/first-heartbreak-hoodie?variant=42653015244851)
     Availability: Available
-    Price: $60.00 USD
+    Price: $50.00 USD
   - [XL](https://shopus.lauvsongs.com/products/first-heartbreak-hoodie?variant=42653015277619)
     Availability: Available
-    Price: $60.00 USD
+    Price: $50.00 USD
   - [2XL](https://shopus.lauvsongs.com/products/first-heartbreak-hoodie?variant=42653015310387)
     Availability: Available
-    Price: $60.00 USD
+    Price: $50.00 USD
 - [Overlap Tee](https://shopus.lauvsongs.com/products/overlap-tee): Heavyweight, garment-dyed t-shirt in mushroom. 100% USA cotton, made in Los Angeles.
-  Updated: 2026-12-08T09:56:14Z
+  Updated: 2026-12-21T15:00:08Z
   Vendor: Lauv
   Product Type: T-Shirt
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0607/9466/7059/files/LAUV_Overlap_Tee.png?v=1759351981
   - [S](https://shopus.lauvsongs.com/products/overlap-tee?variant=43663763111987)
     Availability: Available
-    Price: $30.00 USD
+    Price: $20.26 USD
   - [M](https://shopus.lauvsongs.com/products/overlap-tee?variant=43663763144755)
     Availability: Available
-    Price: $30.00 USD
+    Price: $20.26 USD
   - [L](https://shopus.lauvsongs.com/products/overlap-tee?variant=43663763177523)
     Availability: Available
-    Price: $30.00 USD
+    Price: $20.26 USD
   - [XL](https://shopus.lauvsongs.com/products/overlap-tee?variant=43663763210291)
     Availability: Available
-    Price: $30.00 USD
+    Price: $20.26 USD
   - [2XL](https://shopus.lauvsongs.com/products/overlap-tee?variant=43663763243059)
     Availability: Available
-    Price: $30.00 USD
+    Price: $20.26 USD
 - [Blush Logo Hoodie](https://shopus.lauvsongs.com/products/blush-logo-hoodie): 70% combed ringspun US cotton / 30% recycled polyester hoodie in blush
-  Updated: 2026-12-08T09:54:32Z
+  Updated: 2026-12-21T15:00:09Z
   Vendor: Lauv
   Product Type: Hoodie
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0607/9466/7059/files/LAUV_Blush_Logo_Hoodie.png?v=1759351981
   - [S](https://shopus.lauvsongs.com/products/blush-logo-hoodie?variant=43664875782195)
     Availability: Not Available
-    Price: $80.00 USD
+    Price: $60.00 USD
   - [M](https://shopus.lauvsongs.com/products/blush-logo-hoodie?variant=43664875814963)
     Availability: Not Available
-    Price: $80.00 USD
+    Price: $60.00 USD
   - [L](https://shopus.lauvsongs.com/products/blush-logo-hoodie?variant=43664875847731)
     Availability: Not Available
-    Price: $80.00 USD
+    Price: $60.00 USD
   - [XL](https://shopus.lauvsongs.com/products/blush-logo-hoodie?variant=43664875880499)
     Availability: Available
-    Price: $80.00 USD
+    Price: $60.00 USD
   - [2XL](https://shopus.lauvsongs.com/products/blush-logo-hoodie?variant=43664875913267)
     Availability: Not Available
-    Price: $80.00 USD
+    Price: $60.00 USD
 - [Cassette Keychain](https://shopus.lauvsongs.com/products/cassette-keychain): Metal and enamel keychain
-  Updated: 2026-12-07T22:38:40Z
+  Updated: 2026-12-21T15:00:10Z
   Vendor: Lauv
   Product Type: Keychain
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0607/9466/7059/files/LAUV_0000_Cassette-Keychain.png?v=1774290890
-  Price: $15.00 USD
+  Price: $10.00 USD
 - [Charm Tee](https://shopus.lauvsongs.com/products/charm-tee): 100% cotton t-shirt in powder blue.
-  Updated: 2026-12-01T17:12:10Z
+  Updated: 2026-12-21T15:00:11Z
   Vendor: Lauv
   Product Type: T-Shirt
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0607/9466/7059/files/LAUV_Charm_Tee.png?v=1778621346
   - [S](https://shopus.lauvsongs.com/products/charm-tee?variant=44297883910195)
     Availability: Available
-    Price: $40.00 USD
+    Price: $20.26 USD
   - [M](https://shopus.lauvsongs.com/products/charm-tee?variant=44297883942963)
     Availability: Available
-    Price: $40.00 USD
+    Price: $20.26 USD
   - [L](https://shopus.lauvsongs.com/products/charm-tee?variant=44297883975731)
     Availability: Available
-    Price: $40.00 USD
+    Price: $20.26 USD
   - [XL](https://shopus.lauvsongs.com/products/charm-tee?variant=44297884008499)
     Availability: Available
-    Price: $40.00 USD
+    Price: $20.26 USD
   - [2XL](https://shopus.lauvsongs.com/products/charm-tee?variant=44297884041267)
     Availability: Available
-    Price: $40.00 USD
+    Price: $20.26 USD
 - [Heart Tee](https://shopus.lauvsongs.com/products/heart-tee): 100% cotton t-shirt in cream.
-  Updated: 2026-12-08T04:41:07Z
+  Updated: 2026-12-21T15:00:11Z
   Vendor: Lauv
   Product Type: T-Shirt
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0607/9466/7059/files/LAUV_Heart_Tee.png?v=1778621346
   - [S](https://shopus.lauvsongs.com/products/heart-tee?variant=44297889972275)
     Availability: Available
-    Price: $40.00 USD
+    Price: $20.26 USD
   - [M](https://shopus.lauvsongs.com/products/heart-tee?variant=44297890005043)
     Availability: Available
-    Price: $40.00 USD
+    Price: $20.26 USD
   - [L](https://shopus.lauvsongs.com/products/heart-tee?variant=44297890037811)
     Availability: Available
-    Price: $40.00 USD
+    Price: $20.26 USD
   - [XL](https://shopus.lauvsongs.com/products/heart-tee?variant=44297890070579)
     Availability: Available
-    Price: $40.00 USD
+    Price: $20.26 USD
   - [2XL](https://shopus.lauvsongs.com/products/heart-tee?variant=44297890103347)
     Availability: Available
-    Price: $40.00 USD
+    Price: $20.26 USD
 - [Logo Hoodie](https://shopus.lauvsongs.com/products/logo-hoodie): 80/20 cotton/recycled polyester hoodie in black
-  Updated: 2026-12-01T17:12:11Z
+  Updated: 2026-12-21T15:00:13Z
   Vendor: Lauv
   Product Type: Hoodie
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0607/9466/7059/files/LAUV_Logo_Hoodie.png?v=1778621345
   - [S](https://shopus.lauvsongs.com/products/logo-hoodie?variant=44297890267187)
     Availability: Available
-    Price: $70.00 USD
+    Price: $50.00 USD
   - [M](https://shopus.lauvsongs.com/products/logo-hoodie?variant=44297890299955)
     Availability: Available
-    Price: $70.00 USD
+    Price: $50.00 USD
   - [L](https://shopus.lauvsongs.com/products/logo-hoodie?variant=44297890332723)
     Availability: Available
-    Price: $70.00 USD
+    Price: $50.00 USD
   - [XL](https://shopus.lauvsongs.com/products/logo-hoodie?variant=44297890365491)
     Availability: Available
-    Price: $70.00 USD
+    Price: $50.00 USD
   - [2XL](https://shopus.lauvsongs.com/products/logo-hoodie?variant=44297890398259)
     Availability: Available
-    Price: $70.00 USD
+    Price: $50.00 USD
 - [Likes Hat](https://shopus.lauvsongs.com/products/likes-hat): 100% cotton twill dad hat in black with embroidered design
-  Updated: 2026-12-01T17:12:12Z
+  Updated: 2026-12-21T15:00:14Z
   Vendor: Lauv
   Product Type: Hat
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0607/9466/7059/files/LAUV_Likes_Hat.png?v=1778621345
-  Price: $35.00 USD
+  Price: $25.00 USD
 
 ## Collections
 
 - [Home page](https://shopus.lauvsongs.com/collections/frontpage)
-  Updated: 2026-12-09T12:10:34Z
+  Updated: 2026-12-21T15:00:15Z
   Total Products: 8
 - [Apparel](https://shopus.lauvsongs.com/collections/apparel)
-  Updated: 2026-12-08T12:10:03Z
+  Updated: 2026-12-21T15:00:13Z
   Total Products: 10
 - [Accessories](https://shopus.lauvsongs.com/collections/accessories)
-  Updated: 2026-12-09T12:10:34Z
+  Updated: 2026-12-21T15:00:15Z
   Total Products: 6
 - [Hats](https://shopus.lauvsongs.com/collections/hats)
-  Updated: 2026-12-01T17:12:13Z
+  Updated: 2026-12-21T15:00:15Z
   Total Products: 2
 - [Music](https://shopus.lauvsongs.com/collections/music)
-  Updated: 2026-07-08T20:19:36Z
+  Updated: 2026-12-16T15:42:21Z
   Total Products: 0
 - [All](https://shopus.lauvsongs.com/collections/all)
-  Updated: 2026-12-09T12:10:34Z
+  Updated: 2026-12-21T15:00:15Z
   Total Products: 12
 - [First Heartbreak](https://shopus.lauvsongs.com/collections/first-heartbreak)
-  Updated: 2026-12-09T12:10:34Z
+  Updated: 2026-12-21T15:00:08Z
   Total Products: 5
 - [Potential](https://shopus.lauvsongs.com/collections/potential)
-  Updated: 2026-07-08T20:19:37Z
+  Updated: 2026-12-16T15:42:21Z
   Total Products: 0
 - [New](https://shopus.lauvsongs.com/collections/new)
-  Updated: 2026-12-09T12:10:34Z
+  Updated: 2026-12-21T15:00:15Z
   Total Products: 16
 - [2026 Tour Merch](https://shopus.lauvsongs.com/collections/songs-i-couldnt-forget-collection)
-  Updated: 2026-12-08T12:10:03Z
+  Updated: 2026-12-21T15:00:15Z
   Total Products: 9
+- [$20.26](https://shopus.lauvsongs.com/collections/20-26)
+  Updated: 2026-12-21T15:00:12Z
+  Total Products: 5
 
 ## Store Pages
 
