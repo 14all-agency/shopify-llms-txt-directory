@@ -6,74 +6,32 @@
 - Timezone: America/New_York
 - Created At: 2026-04-11T11:58:19Z
 - Contact Email: larolyn.young@gmail.com
-- Updated At: 2026-12-14T00:34:12.885Z
+- Updated At: 2026-12-22T00:28:24.483Z
 
 ## Products
 
-- [Complete Ebon Ritual Skincare Set for Black & Brown Skin | House of Maryland](https://www.houseofmaryland.skin/products/ebon-collection): The full 6-step P.I.E. Ritual in one set. Botanically formulated for melanin-rich skin. Cleanse, exfoliate, hydrate, and glow — $65.
-  Updated: 2026-12-04T10:38:08Z
+- [The Complete Ebon Collection | House of Maryland](https://www.houseofmaryland.skin/products/ebon-collection): All six products, $65 (was $85) — the complete P.I.E. Ritual: Protect. Illuminate. Evolve. Two routines, face and body, for melanin-rich skin.
+  Updated: 2026-12-20T09:02:03Z
   Vendor: House of Maryland
   Product Type: 
   Availability: Available
   Price: $65.00 USD
-- [Botanical Exfoliating Scrub for Black & Brown Skin | House of Maryland](https://www.houseofmaryland.skin/products/renew-polishing-scrub): Reveal radiant skin. Shea Butter, Aloe Vera & botanical exfoliants smooth and hydrate melanin-rich skin. Step 3 of the P.I.E. Ritual.
-  Updated: 2026-10-08T11:30:06Z
-  Vendor: House of Maryland
-  Product Type: 
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0821/8204/5940/files/renew-polishing-scrub-4051793.jpg?v=1780906746
-  Price: $24.00 USD
-- [Illuminate Face Cream for Radiant Melanated Skin | House of Maryland](https://www.houseofmaryland.skin/products/illuminate-face-cream): Complete your ritual with lasting hydration. Botanical actives refine and illuminate melanin-rich skin for a luminous finish. Step 6 of the P.I.E. Ritual.
-  Updated: 2026-10-08T11:30:06Z
-  Vendor: House of Maryland
-  Product Type: 
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0821/8204/5940/files/illuminate-face-cream-8181093.jpg?v=1780906746
-  Price: $24.00 USD
-- [Awaken Facial Cleanser for Melanin-Rich Skin | House of Maryland](https://www.houseofmaryland.skin/products/awaken-facial-cleanser): Gently cleanse without stripping. Cocoa Extract, Licorice Root & Tremella Mushroom brighten and hydrate Black and Brown skin. Step 1 of the P.I.E. Ritual.
-  Updated: 2026-10-08T11:30:07Z
-  Vendor: House of Maryland
-  Product Type: 
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0821/8204/5940/files/awaken-facial-cleanser-2255226.jpg?v=1780906747
-  Price: $20.00 USD
-- [Nourishing Body Oil for Melanin-Rich Skin | House of Maryland](https://www.houseofmaryland.skin/products/nurture-body-oil): Seal in moisture and enhance your glow. Sweet Almond, Evening Primrose & Vitamin E nourish and soften Black and Brown skin. Step 5 of the P.I.E. Ritual.
-  Updated: 2026-10-08T11:30:07Z
-  Vendor: House of Maryland
-  Product Type: 
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0821/8204/5940/files/nurture-body-oil-8107562.png?v=1780906747
-  Price: $20.00 USD
-- [Purify Body Cleanser for Melanated Skin | House of Maryland](https://www.houseofmaryland.skin/products/purify-body-cleanser): Cleanse and nourish in one step. Coconut Oil, Cocoa Extract & Licorice Root maintain moisture and support a healthy glow. Step 2 of the P.I.E. Ritual.
-  Updated: 2026-10-08T11:30:07Z
-  Vendor: House of Maryland
-  Product Type: 
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0821/8204/5940/files/purify-body-cleanser-2661517.jpg?v=1780906747
-  Price: $20.00 USD
-- [Hydrating Body Lotion for Melanated Skin | House of Maryland](https://www.houseofmaryland.skin/products/balance-body-lotion-1): Deep hydration that lasts. Cocoa Extract, Oat Protein & Aloe Vera strengthen the skin barrier and restore softness. Step 4 of the P.I.E. Ritual.
-  Updated: 2026-10-08T11:30:07Z
-  Vendor: House of Maryland
-  Product Type: 
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0821/8204/5940/files/balance-body-lotion-6415809.jpg?v=1780906747
-  Price: $22.00 USD
-- [The Velvet Body Ritual | Body Care Bundle for Melanin-Rich Skin | House of Maryland](https://www.houseofmaryland.skin/products/body-bundle): Four-step body ritual for Black and Brown skin. Cleanse, exfoliate, hydrate, and seal in glow with botanical ingredients. Save when you bundle.
-  Updated: 2026-11-27T23:12:46Z
+- [Velvet Body Ritual | 4-Step Body Set | House of Maryland](https://www.houseofmaryland.skin/products/body-bundle): Purify, Renew, Balance, Nurture — the Velvet Body Ritual is 4 products for melanin-rich skin, $52 (was $68). A body ritual for hyperpigmentation and glow.
+  Updated: 2026-12-20T09:01:12Z
   Vendor: House of Maryland
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0821/8204/5940/files/the-velvet-body-ritual-2124184.jpg?v=1780906746
   Price: $52.00 USD
-- [Facial Skincare Bundle for Melanin-Rich Skin | House of Maryland](https://www.houseofmaryland.skin/products/face-care-bundle): Two-step face ritual for Black and Brown skin. Cleanse and illuminate with Cocoa Extract, Licorice Root & botanical actives.
-  Updated: 2026-10-08T11:30:08Z
+- [The Radiance Ritual | 3-Step Face Set | House of Maryland](https://www.houseofmaryland.skin/products/face-care-bundle): Awaken, Renew, Illuminate — the Radiance Ritual is 3 products for melanin-rich skin, $42 (was $55). A face ritual for hyperpigmentation and glow.
+  Updated: 2026-12-20T10:58:18Z
   Vendor: House of Maryland
   Product Type: 
   Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0821/8204/5940/files/the-radiance-ritual-7107285.jpg?v=1780906746
+  Image: https://cdn.shopify.com/s/files/1/0821/8204/5940/files/Radiance-Ritual-Three-Product-Hero-2026-12-19.jpg?v=1797755517
   Price: $42.00 USD
-- [TSA- Skincare Travel Set for Melanated Skin | House of Maryland](https://www.houseofmaryland.skin/products/travel-ritual-collection): Six travel-size essentials for melanin-rich skin. The complete P.I.E. Ritual in carry-on size. Perfect for gifting or travel.
-  Updated: 2026-11-09T17:23:23Z
+- [Travel Ritual Collection | Travel Sizes | House of Maryland](https://www.houseofmaryland.skin/products/travel-ritual-collection): All six P.I.E. Ritual products in travel sizes, $32 (was $42). Two routines, face and body, for melanin-rich skin and hyperpigmentation.
+  Updated: 2026-12-20T09:02:55Z
   Vendor: House of Maryland
   Product Type: 
   Availability: Available
@@ -83,22 +41,22 @@
 ## Collections
 
 - [Luxurious Skincare for Melanated Beauty](https://www.houseofmaryland.skin/collections/luxury-skincare-melanated-skin): Premium Black-owned skincare for melanin-rich skin. Botanically formulated ritual products to nourish, hydrate, and illuminate Black and Brown skin.
-  Updated: 2026-12-05T12:30:15Z
+  Updated: 2026-12-16T18:17:39Z
   Total Products: 4
 - [The Ebon Collection](https://www.houseofmaryland.skin/collections/the-ebon-collection): Shop the complete Ebon Collection. Six botanically formulated products for melanin-rich skin. The P.I.E. Ritual — Protect, Infuse, Elevate.
-  Updated: 2026-12-05T12:30:15Z
+  Updated: 2026-12-20T10:47:28Z
   Total Products: 10
 - [Body Care Bundle](https://www.houseofmaryland.skin/collections/body-care-bundle): Four-step body ritual for Black and Brown skin. Cleanse, exfoliate, hydrate, and glow with botanical ingredients formulated for melanin-rich skin.
-  Updated: 2026-10-08T11:30:06Z
+  Updated: 2026-12-19T20:54:53Z
   Total Products: 4
 - [Face Care Bundle](https://www.houseofmaryland.skin/collections/face-care-bundle): Two-step facial ritual for Black and Brown skin. Cleanse and illuminate with Cocoa Extract, Licorice Root & botanical actives. Shop House of Maryland.
-  Updated: 2026-10-08T11:30:06Z
+  Updated: 2026-12-20T10:46:29Z
   Total Products: 2
 - [Gifts](https://www.houseofmaryland.skin/collections/gifts): Give the gift of ritual. Luxury skincare gift sets for melanin-rich skin. Botanically formulated bundles for Black and Brown skin. Shop House of Maryland.
-  Updated: 2026-12-05T12:30:15Z
+  Updated: 2026-12-16T18:17:39Z
   Total Products: 4
 - [Travel Bundle](https://www.houseofmaryland.skin/collections/travel-bundle): Shop the House of Maryland Travel Bundle. Ritual-ready skincare for melanated skin in travel-friendly sizes. Protect, infuse, and elevate anywhere.
-  Updated: 2026-11-07T22:01:45Z
+  Updated: 2026-12-16T18:17:39Z
   Total Products: 1
 
 ## Blogs
@@ -885,8 +843,8 @@
 
 ## Store Pages
 
-- [Contact Form & Customer Support | Reach Out Today](https://www.houseofmaryland.skin/pages/contact): Effortless Contact Form Streamline your communication with our user-friendly contact form. Gather inquiries, feedback, and more from customers effo...
-  Updated: 2026-06-08T11:29:43Z
+- [Contact Form & Customer Support | Reach Out Today](https://www.houseofmaryland.skin/pages/contact): We'd love to hear from you. Whether you have a question about an order, a product, or your skin, our team is here to help.Phone: +1 (857) 301-7171W...
+  Updated: 2026-12-19T20:43:19Z
 - [Choose Your Privacy Settings Now](https://www.houseofmaryland.skin/pages/data-sharing-opt-out): As described in our Privacy Policy, we collect personal information from your interactions with us and our website, including through cookies and s...
   Updated: 2026-06-08T11:27:36Z
 - [Our Story — Born from Love, Built for You | House of Maryland](https://www.houseofmaryland.skin/pages/our-story): Born from Love. Built for You.House of Maryland is a tribute to Momma Maryland — and to every woman of color who deserved better from the beauty in...
@@ -899,29 +857,29 @@
   Updated: 2026-08-07T00:19:30Z
 - [The Ebon Travel Ritual – 6-Piece Luxury Travel Collection | House of Maryland](https://www.houseofmaryland.skin/pages/the-ebon-travel-ritual): Your ritual. Anywhere. Experience the essence of House of Maryland with our TSA- luxury discovery collection thoughtfully crafted for melan...
   Updated: 2026-06-08T09:20:21Z
-- [P.I.E. Ritual™: Self-care Skincare for Melanated Skin](https://www.houseofmaryland.skin/pages/the-pie-ritual-instruction): THE P.I.E. RITUAL™ PROTECT. INFUSE. ELEVATE. Inspired by Momma Maryland The P.I.E. Ritual™ is a luxury skincare experience inspired by the intentio...
-  Updated: 2026-11-07T17:04:08Z
+- [P.I.E. Ritual™: Self-care Skincare for Melanated Skin](https://www.houseofmaryland.skin/pages/the-pie-ritual-instruction): THE P.I.E. RITUAL™PROTECT. ILLUMINATE. EVOLVE.Inspired by Momma MarylandThe P.I.E. Ritual™ is a luxury skincare experience inspired by the intentio...
+  Updated: 2026-12-20T09:04:10Z
 - [Shipping Policy](https://www.houseofmaryland.skin/pages/shipping-policy): Discover our shipping options, delivery timelines, and policies. House of Maryland ships within the US with standard and expedited options. Orders ...
   Updated: 2026-06-08T10:12:20Z
-- [Return Policy](https://www.houseofmaryland.skin/pages/return-policy): Understand our hassle-free return processAt House of Maryland, we stand behind the quality of our premium skincare products. We want you to feel co...
-  Updated: 2026-06-14T12:12:46Z
+- [Return Policy](https://www.houseofmaryland.skin/pages/return-policy): Understand our hassle-free return process. At House of Maryland, we stand behind the quality of our premium skincare products. We want you to feel ...
+  Updated: 2026-12-19T20:42:36Z
 - [Terms and Condition](https://www.houseofmaryland.skin/pages/terms-and-condition): Terms and Conditions Welcome to House of Maryland. These Terms and Conditions govern your use of our website and your purchase of our premium skinc...
   Updated: 2026-06-14T12:33:03Z
 - [FAQ — House of Maryland | Skincare for Melanin-Rich Skin](https://www.houseofmaryland.skin/pages/faq): Frequently Asked QuestionsEverything you need to know about your ritual, your order, and your skin.About House of MarylandWhat is House of Maryland...
-  Updated: 2026-11-26T07:53:04Z
+  Updated: 2026-12-19T23:19:25Z
 - [What Goes Into Your Ritual — Ebon Collection Ingredients | House of Maryland](https://www.houseofmaryland.skin/pages/ingredients): What Goes Into Your RitualEvery ingredient in the Ebon Collection is chosen with intention — not trend. Here is what is in your products and exactl...
   Updated: 2026-07-11T14:36:30Z
 
 ## Policies
 
 - [Privacy Policy](https://www.houseofmaryland.skin/policies/privacy-policy)
-  Updated: 2026-12-09T19:02:03Z
+  Updated: 2026-12-15T19:34:22Z
 - [Shipping Policy](https://www.houseofmaryland.skin/policies/shipping-policy)
   Updated: 2026-06-27T14:04:54Z
 - [Refund Policy](https://www.houseofmaryland.skin/policies/refund-policy)
   Updated: 2026-06-27T14:03:59Z
 - [Terms of Service](https://www.houseofmaryland.skin/policies/terms-of-service)
-  Updated: 2026-06-27T14:05:25Z
+  Updated: 2026-12-19T20:46:43Z
 
 ## Optional
 
