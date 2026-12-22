@@ -6,7 +6,7 @@
 - Timezone: Europe/Prague
 - Created At: 2026-05-19T16:44:51Z
 - Contact Email: jogaspetrem@gmail.com
-- Updated At: 2026-12-14T00:29:10.097Z
+- Updated At: 2026-12-22T00:25:49.647Z
 
 Testosterone Yoga Therapy by Dinah Rodrigues is an online course for men 40+ who want to naturally boost testosterone levels through hormonal yoga. The program includes 6 video lessons guiding men from warm-up exercises to the full system. No prior yoga experience needed. Sessions take 22-35 minutes. Results felt within weeks of regular practice. 100% satisfaction guarantee with full refund if not satisfied.
 
@@ -14,7 +14,7 @@ Testosterone Yoga Therapy by Dinah Rodrigues is an online course for men 40+ who
 ## Products
 
 - [Testosteron yoga terapie podle Dinah Rodrigues](https://online.jogaspetrem.cz/products/hormonalni-jogova-terapie-pro-muze-podle-dinah-rodrigues): Kompletní online kurz Hormonální jógové terapie pro muže podle metody vytvořené Dinah Rodrigues. 📹 Zkušenost Tomáše (advokát) po 30 dnech cvičení: Podívejte se na video výše. 6 lekcí, které vás krok za krokem provedou celým systémem – od zahřívacích cvičení až po samotnou sestavu. Přirozená cesta k podpoře zdravé hladiny testosteronu, vitality a celkové pohody.
-  Updated: 2026-11-22T11:02:06Z
+  Updated: 2026-12-17T22:27:14Z
   Vendor: Můj obchod
   Product Type: 
   Availability: Available
@@ -27,7 +27,7 @@ Testosterone Yoga Therapy by Dinah Rodrigues is an online course for men 40+ who
     Image: https://cdn.shopify.com/s/files/1/1045/8218/5290/files/658757613_18365426926206935_7018853831073952484_n.jpg?v=1779656742
     Price: 3 850,00 Kč CZK
 - [Testosterone Yoga Therapy by Dinah Rodrigues – 12 Month Access](https://online.jogaspetrem.cz/products/testosterone-yoga-therapy-by-dinah-rodrigues): Natural hormonal yoga program for men 40+. Boost testosterone, energy, and libido. 12 months online access. No experience needed. 100% satisfaction guarantee.
-  Updated: 2026-12-10T17:59:45Z
+  Updated: 2026-12-17T22:27:15Z
   Vendor: Testosteron yoga terapie podle Dinah Rodrigues
   Product Type: 
   Availability: Available
@@ -37,7 +37,7 @@ Testosterone Yoga Therapy by Dinah Rodrigues is an online course for men 40+ who
 ## Collections
 
 - [Domovská stránka](https://online.jogaspetrem.cz/collections/frontpage)
-  Updated: 2026-08-23T10:15:15Z
+  Updated: 2026-12-17T09:19:10Z
   Total Products: 0
 
 ## Blogs
@@ -429,7 +429,7 @@ Testosterone Yoga Therapy by Dinah Rodrigues is an online course for men 40+ who
 ## Policies
 
 - [Privacy Policy](https://online.jogaspetrem.cz/policies/privacy-policy)
-  Updated: 2026-12-10T03:45:34Z
+  Updated: 2026-12-16T00:05:52Z
 - [Shipping Policy](https://online.jogaspetrem.cz/policies/shipping-policy)
   Updated: 2026-05-25T16:42:55Z
 - [Refund Policy](https://online.jogaspetrem.cz/policies/refund-policy)
