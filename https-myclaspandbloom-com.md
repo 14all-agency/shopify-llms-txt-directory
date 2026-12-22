@@ -6,7 +6,7 @@
 - Timezone: America/Los_Angeles
 - Created At: 2026-12-02T02:07:18Z
 - Contact Email: kyledominique8261@outlook.com
-- Updated At: 2026-12-15T01:19:08.217Z
+- Updated At: 2026-12-22T01:32:10.494Z
 
 ## Products
 
@@ -128,8 +128,8 @@
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1000/9680/3000/files/bbd1d88ba94a4dcb952b9ce78f06ffc4_tplv-aphluv4xwc-origin-jpeg.jpg?v=1796199074
   Price: $3.00 USD
-- [Women's Backpack – White – JP0003167A | Myclaspandbloom](https://myclaspandbloom.com/products/tk-1738845109951039350): Shop Women's Backpack – White at Myclaspandbloom. View product photos, details and available options, then choose your preferred style. U.S. shipping is...
-  Updated: 2026-12-14T19:59:35Z
+- [Women's Backpack – White – JP0003167A | Myclaspandbloom](https://myclaspandbloom.com/products/womens-backpack-white): Shop Women's Backpack – White at Myclaspandbloom. View product photos, details and available options, then choose your preferred style. U.S. shipping is...
+  Updated: 2026-12-19T08:24:39Z
   Vendor: myclaspandbloom
   Product Type: 
   Availability: Available
@@ -1145,21 +1145,21 @@
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/1000/9680/3000/files/1d69da043bfb4152869db8c5330adcd5_tplv-aphluv4xwc-origin-jpeg.jpg?v=1796199118
     Price: $3.00 USD
-- [Women's Chain-Strap Handbag – Black & – JP0004071A | Myclaspandbloom](https://myclaspandbloom.com/products/tk-1738871667239978870): Shop Women's Chain-Strap Handbag – Black &, style JP0004071A, at Myclaspandbloom. Review photos and product details. U.S. shipping is $11.99 per order.
-  Updated: 2026-12-14T20:03:24Z
+- [Women's Chain-Strap Handbag – Black & – JP0004071A | Myclaspandbloom](https://myclaspandbloom.com/products/womens-chain-strap-envelope-handbag): Shop Women's Chain-Strap Handbag – Black &, style JP0004071A, at Myclaspandbloom. Review photos and product details. U.S. shipping is $11.99 per order.
+  Updated: 2026-12-19T08:34:48Z
   Vendor: myclaspandbloom
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1000/9680/3000/files/8e2965537ec74750a799a49e8d9212ac_tplv-aphluv4xwc-origin-jpeg.jpg?v=1796199119
-  - [Black](https://myclaspandbloom.com/products/tk-1738871667239978870?variant=55095805968568)
+  - [Black](https://myclaspandbloom.com/products/womens-chain-strap-envelope-handbag?variant=55095805968568)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/1000/9680/3000/files/59a0c390f5364fef97394d6d93751fa4_tplv-aphluv4xwc-origin-jpeg.jpg?v=1796199119
     Price: $3.00 USD
-  - [Gold](https://myclaspandbloom.com/products/tk-1738871667239978870?variant=55095806001336)
+  - [Gold](https://myclaspandbloom.com/products/womens-chain-strap-envelope-handbag?variant=55095806001336)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/1000/9680/3000/files/9c0df7fc84274f91b6247bf3ab1416d7_tplv-aphluv4xwc-origin-jpeg.jpg?v=1796199119
     Price: $3.00 USD
-  - [Silver](https://myclaspandbloom.com/products/tk-1738871667239978870?variant=55095806034104)
+  - [Silver](https://myclaspandbloom.com/products/womens-chain-strap-envelope-handbag?variant=55095806034104)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/1000/9680/3000/files/0d476e05ad0c421b96435e7585b46a3e_tplv-aphluv4xwc-origin-jpeg.jpg?v=1796199119
     Price: $3.00 USD
@@ -2711,33 +2711,33 @@
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/1000/9680/3000/files/ab647f572d104c81b8c969927285015c_tplv-aphluv4xwc-origin-jpeg.jpg?v=1796199180
     Price: $3.00 USD
-- [Women's Chain-Strap Handbag – Shoulder – JP0004212A | Myclaspandbloom](https://myclaspandbloom.com/products/tk-1738860265678079862): Shop Women's Chain-Strap Handbag, style JP0004212A, at Myclaspandbloom. Explore photos, listed dimensions, product details and available options. U.S. shipping is $11.99 per order.
-  Updated: 2026-12-14T20:03:37Z
+- [Women's Chain-Strap Handbag – Shoulder – JP0004212A | Myclaspandbloom](https://myclaspandbloom.com/products/womens-chain-strap-shoulder-handbag): Shop Women's Chain-Strap Handbag, style JP0004212A, at Myclaspandbloom. Explore photos, listed dimensions, product details and available options. U.S. shipping is $11.99 per order.
+  Updated: 2026-12-19T08:34:28Z
   Vendor: myclaspandbloom
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1000/9680/3000/files/603d63a2df0f48a090549d8a07c7a3b8_tplv-aphluv4xwc-origin-jpeg.jpg?v=1796199181
-  - [Black](https://myclaspandbloom.com/products/tk-1738860265678079862?variant=55095837687992)
+  - [Black](https://myclaspandbloom.com/products/womens-chain-strap-shoulder-handbag?variant=55095837687992)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/1000/9680/3000/files/fff2f374447e45aeb18d7c2246c8b63c_tplv-aphluv4xwc-origin-jpeg.jpg?v=1796199181
     Price: $3.00 USD
-  - [Violet](https://myclaspandbloom.com/products/tk-1738860265678079862?variant=55095837720760)
+  - [Violet](https://myclaspandbloom.com/products/womens-chain-strap-shoulder-handbag?variant=55095837720760)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/1000/9680/3000/files/88d1046d4c7647fd8c929657350bd01b_tplv-aphluv4xwc-origin-jpeg.jpg?v=1796199182
     Price: $3.00 USD
-  - [Dark Gray](https://myclaspandbloom.com/products/tk-1738860265678079862?variant=55095837753528)
+  - [Dark Gray](https://myclaspandbloom.com/products/womens-chain-strap-shoulder-handbag?variant=55095837753528)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/1000/9680/3000/files/cbf8ea35ed1b46aeb529840a93131963_tplv-aphluv4xwc-origin-jpeg.jpg?v=1796199180
     Price: $3.00 USD
-  - [Gold](https://myclaspandbloom.com/products/tk-1738860265678079862?variant=55095837786296)
+  - [Gold](https://myclaspandbloom.com/products/womens-chain-strap-shoulder-handbag?variant=55095837786296)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/1000/9680/3000/files/a2cc0e3c430c4abc85f2d50c49cf1ad8_tplv-aphluv4xwc-origin-jpeg.jpg?v=1796199180
     Price: $3.00 USD
-  - [Champagne](https://myclaspandbloom.com/products/tk-1738860265678079862?variant=55095837819064)
+  - [Champagne](https://myclaspandbloom.com/products/womens-chain-strap-shoulder-handbag?variant=55095837819064)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/1000/9680/3000/files/1d2321d6336e4009a43026916aedee68_tplv-aphluv4xwc-origin-jpeg.jpg?v=1796199181
     Price: $3.00 USD
-  - [Silver](https://myclaspandbloom.com/products/tk-1738860265678079862?variant=55095837851832)
+  - [Silver](https://myclaspandbloom.com/products/womens-chain-strap-shoulder-handbag?variant=55095837851832)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/1000/9680/3000/files/76f749d8dfb74bfd8e5e17913e6aec08_tplv-aphluv4xwc-origin-jpeg.jpg?v=1796199181
     Price: $3.00 USD
