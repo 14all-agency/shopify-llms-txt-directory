@@ -6,7 +6,7 @@
 - Timezone: America/Los_Angeles
 - Created At: 2016-10-04T03:55:58Z
 - Contact Email: info@kegeratoronline.com
-- Updated At: 2026-12-15T00:36:44.672Z
+- Updated At: 2026-12-22T00:42:46.514Z
 
 Kegerator Online is a US-based e-commerce store specializing in kegerators, commercial draft systems, and beverage dispensing equipment for home and commercial use.
 
@@ -34,7 +34,7 @@ Kegerator Online is a US-based e-commerce store specializing in kegerators, comm
   Image: https://cdn.shopify.com/s/files/1/1526/0590/products/BFE3000.jpg?v=1741383827
   Price: $60.50 USD
 - [Drip Tray 45 Inch Surface Mount, Counter Top, Stainless Steel](https://www.kegeratoronline.com/products/drip-tray-45-inch-surface-mount-stainless-steel): 45'' DTU45SS, Surface mount counter top drip tray with a drain. Stainless Steel. Size: 45" x 7 ¼” x 3/4". Order yours today!
-  Updated: 2026-12-02T04:18:51Z
+  Updated: 2026-12-16T20:54:38Z
   Vendor: UBC
   Product Type: Drip tray
   Availability: Available
@@ -1772,16 +1772,16 @@ Kegerator Online is a US-based e-commerce store specializing in kegerators, comm
   Updated: 2026-12-03T12:04:12Z
   Total Products: 25
 - [Drip trays](https://www.kegeratoronline.com/collections/drip-trays)
-  Updated: 2026-11-10T12:05:00Z
+  Updated: 2026-12-19T12:05:10Z
   Total Products: 301
 - [Draught Beer Towers](https://www.kegeratoronline.com/collections/draft-beer-towers): Our hand-selected faucet towers represent the best items from the industry leading manufacturers. Check out our large selection of beautiful tap towers today.
-  Updated: 2026-10-29T11:02:41Z
+  Updated: 2026-12-17T12:03:26Z
   Total Products: 306
 - [Beer keg pumps](https://www.kegeratoronline.com/collections/beer-keg-pumps)
   Updated: 2026-05-07T18:33:26Z
   Total Products: 18
 - [Draft Beer Towers, Glycol-cooled](https://www.kegeratoronline.com/collections/draft-beer-towers-glycol-cooled): If you are looking for the perfect draft beer tower for your glycol-cooled system, we you covered. Take a look at the range of beer towers we offer.
-  Updated: 2026-10-29T11:02:41Z
+  Updated: 2026-12-17T12:03:26Z
   Total Products: 45
 - [Draft Beer Towers, Air-Cooled](https://www.kegeratoronline.com/collections/draft-beer-towers-air-cooled): Looking for a draft beer tower for your air-cooled system? Our hand-selected towers represent the best items from industry leading manufacturers. Check them out.
   Updated: 2026-05-07T18:34:11Z
@@ -1805,10 +1805,10 @@ Kegerator Online is a US-based e-commerce store specializing in kegerators, comm
   Updated: 2026-05-07T18:41:25Z
   Total Products: 9
 - [All Products](https://www.kegeratoronline.com/collections/all-products)
-  Updated: 2026-12-11T17:34:59Z
+  Updated: 2026-12-19T12:05:10Z
   Total Products: 1689
 - [UBC](https://www.kegeratoronline.com/collections/ubc): At Kegerator Online, we have partnered with UBC to bring you their wide range of draft beer equipment, kegerators and beer dispensing accessories. Whether you’re looking for beer towers, glycol power packs, trunk lines or just a drip tray, get your UBC products here at Kegerator Online! Click now for FREE SHIPPING!
-  Updated: 2026-12-11T17:34:59Z
+  Updated: 2026-12-18T12:05:26Z
   Total Products: 191
 - [Back Bars](https://www.kegeratoronline.com/collections/back-bars)
   Updated: 2026-05-07T18:41:45Z
@@ -1847,7 +1847,7 @@ Kegerator Online is a US-based e-commerce store specializing in kegerators, comm
   Updated: 2026-09-27T11:03:51Z
   Total Products: 9
 - [Micro Matic USA, Inc.](https://www.kegeratoronline.com/collections/micro-matic): Micro Matic leads the industry with proven technology and resources. Established in 1953, Micro Matic delivers reliable, high-quality, yet cost-effective dispensing solutions.
-  Updated: 2026-11-23T12:03:48Z
+  Updated: 2026-12-19T12:05:10Z
   Total Products: 1275
 - [Glass Rinsers](https://www.kegeratoronline.com/collections/glass-rinsers): Glass Rinsers
   Updated: 2026-11-23T12:03:48Z
@@ -2204,6 +2204,10 @@ Kegerator Online is a US-based e-commerce store specializing in kegerators, comm
     Updated: 2026-12-08T10:00:59Z
     Author: Kegerator Online
     Tags: bar equipment, beer, beer line maintenance, co2 regulators, commercial brewing, commercial kegerators, couplers, draft, draft beer maintenance tips, draft tower installation, flash chillers, glycol cooling systems, keg couplers, keg systems, proper keg coupler selection, serving efficiency
+  - [The Role of Glycol Cooling Systems in High-Volume Bar Operations](https://www.kegeratoronline.com/blogs/guides/the-role-of-glycol-cooling-systems-in-high-volume-bar-operations): The Role of Glycol Cooling Systems in High-Volume Bar Operations
+    Updated: 2026-12-15T10:01:00Z
+    Author: Kegerator Online
+    Tags: bar equipment, bar operations, beer, beer line maintenance, co2 regulators, commercial beer systems, commercial kegerators, cooling systems, draft, draft tower installation, flash chillers, glycol, glycol cooling systems, glycol for bars, high-volume draft, keg couplers
 
 ## Store Pages
 
