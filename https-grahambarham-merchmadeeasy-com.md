@@ -83,78 +83,120 @@ your agent can transact everywhere.
 - Timezone: America/Chicago
 - Created At: 2026-09-10T21:37:49Z
 - Contact Email: support@merchmadeeasy.com
-- Updated At: 2026-12-14T01:10:09.983Z
+- Updated At: 2026-12-22T01:04:35.814Z
 
 ## Products
 
 - [Club Country Necklace](https://grahambarham.merchmadeeasy.com/products/club-country-necklace): Silver-colored necklace
-  Updated: 2026-12-12T17:19:55Z
+  Updated: 2026-12-21T15:00:04Z
   Vendor: Graham Barham
   Product Type: Necklace
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0761/1305/1726/files/GBAR_Club_Country_Necklace.webp?v=1790014876
-  Price: $25.00 USD
+  Price: $20.00 USD
 - [Club Country Bandana](https://grahambarham.merchmadeeasy.com/products/club-country-bandana): 22" bandana
-  Updated: 2026-12-11T02:09:11Z
+  Updated: 2026-12-21T15:00:05Z
   Vendor: Graham Barham
   Product Type: Bandana
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0761/1305/1726/files/revised_BANDANAcopyweb.webp?v=1790015758
-  Price: $20.00 USD
+  Price: $15.00 USD
 - [Oil Money Cropped Tee](https://grahambarham.merchmadeeasy.com/products/oil-money-cropped-tee): 60% combed ring-spun cotton / 40% polyester cropped t-shirt in a ladies' fit. Featuring BODY LIKE OIL MONEY printed on the front and the Club Country logo printed on the back.
-  Updated: 2026-12-05T06:15:15Z
+  Updated: 2026-12-21T22:55:22Z
   Vendor: Graham Barham
   Product Type: T-Shirt
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0761/1305/1726/files/front_and_back_frop_bg.webp?v=1790095489
   - [S](https://grahambarham.merchmadeeasy.com/products/oil-money-cropped-tee?variant=44388771921998)
     Availability: Not Available
-    Price: $35.00 USD
+    Price: $20.26 USD
   - [M](https://grahambarham.merchmadeeasy.com/products/oil-money-cropped-tee?variant=44371747668046)
     Availability: Available
-    Price: $35.00 USD
+    Price: $20.26 USD
   - [L](https://grahambarham.merchmadeeasy.com/products/oil-money-cropped-tee?variant=44371747700814)
     Availability: Available
-    Price: $35.00 USD
+    Price: $20.26 USD
   - [XL](https://grahambarham.merchmadeeasy.com/products/oil-money-cropped-tee?variant=44371747733582)
     Availability: Not Available
-    Price: $35.00 USD
+    Price: $20.26 USD
   - [2XL](https://grahambarham.merchmadeeasy.com/products/oil-money-cropped-tee?variant=44371747766350)
     Availability: Not Available
-    Price: $35.00 USD
+    Price: $20.26 USD
 - [Oil Money Tee](https://grahambarham.merchmadeeasy.com/products/oil-money-tee): 100% cotton heavyweight t-shirt in white. Featuring an Oil Money photo design printed on the front.
-  Updated: 2026-12-12T21:18:17Z
+  Updated: 2026-12-21T22:55:26Z
   Vendor: Graham Barham
   Product Type: T-Shirt
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0761/1305/1726/files/GBAROilMoneyTee.png?v=1790279740
   - [L](https://grahambarham.merchmadeeasy.com/products/oil-money-tee?variant=44388874354766)
     Availability: Available
-    Price: $35.00 USD
+    Price: $20.26 USD
   - [XL](https://grahambarham.merchmadeeasy.com/products/oil-money-tee?variant=44388874387534)
     Availability: Available
-    Price: $35.00 USD
+    Price: $20.26 USD
+- [Club Country Tour Tee - 2026](https://grahambarham.merchmadeeasy.com/products/club-country-tour-tee-2026): 100% cotton heavyweight t-shirt in black. Featuring Club Country logo on the front and 2026 tour dates printed on the back.
+  Updated: 2026-12-21T22:35:21Z
+  Vendor: Graham Barham
+  Product Type: T-Shirt
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0761/1305/1726/files/GBAR_CC_2026_Tour_Tee.png?v=1797357633
+  - [S](https://grahambarham.merchmadeeasy.com/products/club-country-tour-tee-2026?variant=45877351612494)
+    Availability: Available
+    Price: $20.26 USD
+  - [M](https://grahambarham.merchmadeeasy.com/products/club-country-tour-tee-2026?variant=45877351645262)
+    Availability: Available
+    Price: $20.26 USD
+  - [L](https://grahambarham.merchmadeeasy.com/products/club-country-tour-tee-2026?variant=45877303083086)
+    Availability: Available
+    Price: $20.26 USD
+  - [XL](https://grahambarham.merchmadeeasy.com/products/club-country-tour-tee-2026?variant=45877303115854)
+    Availability: Available
+    Price: $20.26 USD
+  - [2XL](https://grahambarham.merchmadeeasy.com/products/club-country-tour-tee-2026?variant=45877351678030)
+    Availability: Available
+    Price: $20.26 USD
+- [Club Country Tour Hoodie - 2026](https://grahambarham.merchmadeeasy.com/products/club-country-tour-hoodie-2026): 50% cotton, 50% polyester hoodie in black with GB star logo on the front and tour dates printed on the back.
+  Updated: 2026-12-22T00:07:46Z
+  Vendor: Graham Barham
+  Product Type: Hoodie
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0761/1305/1726/files/GBAR_CC_Tour_26_Hoodie.png?v=1797357633
+  - [S](https://grahambarham.merchmadeeasy.com/products/club-country-tour-hoodie-2026?variant=45877367210062)
+    Availability: Available
+    Price: $45.00 USD
+  - [M](https://grahambarham.merchmadeeasy.com/products/club-country-tour-hoodie-2026?variant=45877363802190)
+    Availability: Available
+    Price: $45.00 USD
+  - [L](https://grahambarham.merchmadeeasy.com/products/club-country-tour-hoodie-2026?variant=45877367242830)
+    Availability: Available
+    Price: $45.00 USD
+  - [XL](https://grahambarham.merchmadeeasy.com/products/club-country-tour-hoodie-2026?variant=45877363834958)
+    Availability: Available
+    Price: $45.00 USD
+  - [2XL](https://grahambarham.merchmadeeasy.com/products/club-country-tour-hoodie-2026?variant=45877367275598)
+    Availability: Available
+    Price: $45.00 USD
 
 ## Collections
 
 - [Home page](https://grahambarham.merchmadeeasy.com/collections/frontpage)
-  Updated: 2026-12-13T12:17:00Z
-  Total Products: 6
+  Updated: 2026-12-21T15:00:09Z
+  Total Products: 8
 - [Apparel](https://grahambarham.merchmadeeasy.com/collections/apparel)
-  Updated: 2026-12-13T12:17:00Z
-  Total Products: 4
+  Updated: 2026-12-21T15:00:09Z
+  Total Products: 6
 - [Accessories](https://grahambarham.merchmadeeasy.com/collections/accessories)
-  Updated: 2026-12-13T12:17:00Z
+  Updated: 2026-12-21T15:00:06Z
   Total Products: 2
 - [Hats](https://grahambarham.merchmadeeasy.com/collections/hats)
-  Updated: 2026-09-28T14:11:19Z
+  Updated: 2026-12-16T21:33:42Z
   Total Products: 0
 - [Music](https://grahambarham.merchmadeeasy.com/collections/music)
-  Updated: 2026-09-28T14:11:19Z
+  Updated: 2026-12-16T21:33:42Z
   Total Products: 0
 - [All](https://grahambarham.merchmadeeasy.com/collections/all)
-  Updated: 2026-12-13T12:17:00Z
-  Total Products: 6
+  Updated: 2026-12-21T15:00:09Z
+  Total Products: 8
 
 ## Store Pages
 
