@@ -6,12 +6,12 @@
 - Timezone: Africa/Johannesburg
 - Created At: 2022-06-17T06:47:05Z
 - Contact Email: artisanfurnituresa@gmail.com
-- Updated At: 2026-12-14T00:37:22.514Z
+- Updated At: 2026-12-22T00:36:08.073Z
 
 ## Products
 
 - [Hammock Swing Chair | Outdoor Garden Hanging – Artisan SA](https://www.artisansa.co.za/products/hammock-swing-chair): Shop the F95 hammock swing chair. Iron frame, cocoon nest pod, pillow set. Garden, patio or poolside. Grey or Red. Delivered nationwide in SA. Shop now.
-  Updated: 2026-12-13T23:48:32Z
+  Updated: 2026-12-18T07:07:02Z
   Vendor: Artisan Furniture
   Product Type: Outdoor Chairs
   Availability: Available
@@ -25,21 +25,21 @@
     Image: https://cdn.shopify.com/s/files/1/0651/8793/8523/files/3_600ce102-4033-49ac-98b3-924df5989875.jpg?v=1778042906
     Price: R 2,969.00 ZAR
 - [Ergonomic Mesh Office Chair with Lumbar Support | Artisan SA](https://www.artisansa.co.za/products/ergonomic-mesh-office-chair-bx002): Shop the BX002 ergonomic mesh office chair with lumbar support, breathable back, padded seat, height adjustment and chrome base. Delivery across South Africa.
-  Updated: 2026-12-08T10:03:26Z
+  Updated: 2026-12-21T14:05:51Z
   Vendor: Artisan SA
   Product Type: Office Chairs
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0651/8793/8523/files/imgi_2_s-zoom_d149ce9d-37dd-4846-b176-31933d0a2264.jpg?v=1790072824
   - [Black](https://www.artisansa.co.za/products/ergonomic-mesh-office-chair-bx002?variant=43258436485339)
-    Availability: Not Available
+    Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0651/8793/8523/files/imgi_2_s-zoom_d149ce9d-37dd-4846-b176-31933d0a2264.jpg?v=1790072824
     Price: R 604.00 ZAR
   - [Black and Blue](https://www.artisansa.co.za/products/ergonomic-mesh-office-chair-bx002?variant=49314529345755)
-    Availability: Available
+    Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/0651/8793/8523/files/imgi_11_s-zoom_e301b283-9536-4374-9b14-a883acf9ae2e.jpg?v=1790072874
     Price: R 604.00 ZAR
   - [Dark Blue](https://www.artisansa.co.za/products/ergonomic-mesh-office-chair-bx002?variant=49314529378523)
-    Availability: Not Available
+    Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0651/8793/8523/files/6d_2.jpg?v=1771574342
     Price: R 604.00 ZAR
   - [Grey](https://www.artisansa.co.za/products/ergonomic-mesh-office-chair-bx002?variant=49314529411291)
@@ -75,7 +75,7 @@
     Image: https://cdn.shopify.com/s/files/1/0651/8793/8523/files/imgi_77_s-zoom_35561307-1ae4-472d-8d46-11355ffcad0a.jpg?v=1790072879
     Price: R 604.00 ZAR
 - [Ergonomic Gaming Chair CR-M2 | Artisan SA](https://www.artisansa.co.za/products/ergonomic-gaming-chair-cr-m2-footrest): CR-M2 gaming chair with a reclining backrest, retractable footrest, adjustable seat height and support cushions. View product details at Artisan SA.
-  Updated: 2026-12-08T10:03:22Z
+  Updated: 2026-12-21T05:54:36Z
   Vendor: Zhongli Furniture
   Product Type: Gaming Chairs
   Availability: Available
@@ -93,20 +93,20 @@
     Image: https://cdn.shopify.com/s/files/1/0651/8793/8523/files/CR-M2-BLUE_20_5_825b6b8a-ce52-44cb-936c-8d64a77d2857.jpg?v=1778042511
     Price: R 1,559.00 ZAR
 - [Hanging Swing Chair XXXL F-09 | Iron Frame | South Africa](https://www.artisansa.co.za/products/hanging-chair-swing-chair-f09-grey-xxxl): Shop the F-09 XXXL Swing Chair in SA. Iron frame, adjustable footrest, pillow set, 87x139x200cm. Grey & Red. Delivered nationwide. From ZAR 4,995.
-  Updated: 2026-12-13T23:48:31Z
+  Updated: 2026-12-17T07:55:00Z
   Vendor: Zhongli Furniture
   Product Type: Swing Chair
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0651/8793/8523/files/F09_6.jpg?v=1778042357
   Price: R 4,995.00 ZAR
 - [Two Tier Glass Coffee Table CT-A08 | Artisan SA](https://www.artisansa.co.za/products/glass-coffee-table-white-frame): A 95cm two-tier coffee table with a clear tempered-glass top and frosted lower shelf. Compare its dimensions with your lounge before choosing.
-  Updated: 2026-12-13T00:03:19Z
+  Updated: 2026-12-18T07:07:07Z
   Vendor: Zhongli Furniture
   Product Type: Coffee Tables
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0651/8793/8523/files/1_fc8e2527-deeb-4589-9221-b032c31324bc.jpg?v=1778042097
   - [Black](https://www.artisansa.co.za/products/glass-coffee-table-white-frame?variant=43296244105435)
-    Availability: Not Available
+    Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0651/8793/8523/files/CT-A08_20_14.jpg?v=1764639496
     Price: R 879.00 ZAR
   - [White](https://www.artisansa.co.za/products/glass-coffee-table-white-frame?variant=50610968985819)
@@ -114,7 +114,7 @@
     Image: https://cdn.shopify.com/s/files/1/0651/8793/8523/files/15.png?v=1778042106
     Price: R 879.00 ZAR
 - [4-Tier Ladder Shelf - Stylish Storage Solution | Artisansa](https://www.artisansa.co.za/products/4-tier-ladder-shelf): Discover the versatile 4-tier ladder shelf, perfect for any room, combining style and durability for your storage or display needs.
-  Updated: 2026-12-13T00:03:16Z
+  Updated: 2026-12-18T07:07:06Z
   Vendor: Artisan Furniture
   Product Type: Shelving
   Availability: Available
@@ -128,7 +128,7 @@
     Image: https://cdn.shopify.com/s/files/1/0651/8793/8523/files/SF-KJT41_20_1.jpg?v=1764642738
     Price: R 414.00 ZAR
 - [3-Tier Rolling Storage Cart | Lockable Wheels | South Africa](https://www.artisansa.co.za/products/3-tier-storage-cart): 3-tier rolling storage cart with mesh baskets, lockable wheels & foldable frame. 30kg capacity. White or black. Delivered across South Africa from R463.
-  Updated: 2026-12-08T10:03:26Z
+  Updated: 2026-12-18T07:07:07Z
   Vendor: Zhongli Furniture
   Product Type: Shelving
   Availability: Available
@@ -142,21 +142,14 @@
     Image: https://cdn.shopify.com/s/files/1/0651/8793/8523/files/c9365463-1f07-4778-8b6e-b8865d455547.png?v=1790072782
     Price: R 463.00 ZAR
 - [50 Inch TV Stand with X Frame | Artisan SA](https://www.artisansa.co.za/products/x-frame-wood-tv-stand): 50-inch TV stand with a wood-finish MDF top, iron X-frame and adjustable feet. Measures 120 × 40 × 62cm and suits TVs up to 50 inches.
-  Updated: 2026-12-08T10:03:24Z
+  Updated: 2026-12-18T07:07:06Z
   Vendor: Artisan Furniture
   Product Type: Entertainment Centers & TV Stands
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0651/8793/8523/files/61d180fd-07e8-4a8b-a1ac-004f4f6b281c.png?v=1790072719
   Price: R 1,119.00 ZAR
-- [Rustic TV Stand 120cm for TVs up to 50 Inch | Artisan SA](https://www.artisansa.co.za/products/stapleford-rustic-tv-stand): Shop a 120cm rustic TV stand with two cupboards, open shelves and cable openings. MDF with black metal legs. Fits TVs up to 50 inches. Assembly required.
-  Updated: 2026-12-13T00:03:16Z
-  Vendor: Artisan Furniture
-  Product Type: Entertainment Centers & TV Stands
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0651/8793/8523/files/TV-KJ02_20_3.jpg?v=1778041825
-  Price: R 1,250.00 ZAR
 - [Manual Fabric Recliner Chair CR-KJ2003 | Artisan SA](https://www.artisansa.co.za/products/recliner-chair-1): Shop the CR-KJ2003 manual fabric recliner chair in South Africa, with padded seating and an extending footrest. Colour availability varies by stock.
-  Updated: 2026-12-13T23:48:31Z
+  Updated: 2026-12-17T07:55:02Z
   Vendor: Artisan Furniture
   Product Type: Arm Chairs, Recliners & Sleeper Chairs
   Availability: Available
@@ -178,7 +171,7 @@
     Image: https://cdn.shopify.com/s/files/1/0651/8793/8523/files/CR-KJ2003_20_20.jpg?v=1778041726
     Price: R 2,850.00 ZAR
 - [Micasa Push Back Recliner Chair CR-HL2008 | Linen Fabric | South Africa](https://www.artisansa.co.za/products/micasa-push-back-recliner-chair-grey): Shop the Micasa Push Back Recliner in SA. Breathable linen, wooden legs, 100kg capacity. Light Grey, Blue, Brown & Dark Grey. Delivered nationwide. From ZAR 3,150.
-  Updated: 2026-12-11T01:00:29Z
+  Updated: 2026-12-17T07:55:02Z
   Vendor: Artisan Furniture
   Product Type: Recliner Chair
   Availability: Available
@@ -204,7 +197,7 @@
     Image: https://cdn.shopify.com/s/files/1/0651/8793/8523/files/CR-HL2008_20_11.jpg?v=1778041483
     Price: R 3,150.00 ZAR
 - [Chester Recliner Chair CR-HL2005 | Velvet Wingback | South Africa](https://www.artisansa.co.za/products/chester-recliner-chair): Shop the Chester Push Back Recliner in SA. Grey velvet, wingback design, 150kg capacity, 97x86x103cm. 6 colours. Delivered nationwide. From ZAR 3,600.
-  Updated: 2026-11-08T21:47:11Z
+  Updated: 2026-12-17T07:55:03Z
   Vendor: Zhongli Furniture
   Product Type: Recliner Chair
   Availability: Available
@@ -225,8 +218,34 @@
     Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/0651/8793/8523/products/WhatsAppImage2023-03-28at11.26.45.jpg?v=1778041464
     Price: R 3,600.00 ZAR
+- [Electric Massage Recliner Chair South Africa | Artisan SA](https://www.artisansa.co.za/products/dakota-recliner-armchair-cr-2030): Shop the Dakota CR-2030 electric massage recliner with 8 massage points, lumbar heat, 5 modes and manual 110–160° recline. Delivery across South Africa.
+  Updated: 2026-12-21T07:10:06Z
+  Vendor: Artisan SA
+  Product Type: Massage Recliner Chair
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0651/8793/8523/files/67443f09-c764-4ad7-bd4e-c9110186c763.png?v=1780389412
+  - [Brown](https://www.artisansa.co.za/products/dakota-recliner-armchair-cr-2030?variant=49320098332891)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0651/8793/8523/files/67443f09-c764-4ad7-bd4e-c9110186c763.png?v=1780389412
+    Price: R 4,179.00 ZAR
+  - [Black](https://www.artisansa.co.za/products/dakota-recliner-armchair-cr-2030?variant=49320098365659)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0651/8793/8523/files/2_3.jpg?v=1778041425
+    Price: R 4,179.00 ZAR
+  - [Grey](https://www.artisansa.co.za/products/dakota-recliner-armchair-cr-2030?variant=45038213529819)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0651/8793/8523/files/2_4_98b078fa-3469-4858-87cc-9dd5b6dc730d.jpg?v=1778041429
+    Price: R 4,179.00 ZAR
+  - [Red Brown](https://www.artisansa.co.za/products/dakota-recliner-armchair-cr-2030?variant=49320098398427)
+    Availability: Not Available
+    Image: https://cdn.shopify.com/s/files/1/0651/8793/8523/files/imgi_9_s-zoom_add89f07-910f-44cc-8868-402a90b78dd9.jpg?v=1790072652
+    Price: R 4,179.00 ZAR
+  - [Light Brown](https://www.artisansa.co.za/products/dakota-recliner-armchair-cr-2030?variant=49320098431195)
+    Availability: Not Available
+    Image: https://cdn.shopify.com/s/files/1/0651/8793/8523/files/imgi_13_s-zoom_1_28514015-ca2a-4adb-ad4c-e6d0f8f431a9.jpg?v=1790072686
+    Price: R 4,179.00 ZAR
 - [Rocking Recliner Chair | Air Leather | R1056A-31 | South Africa](https://www.artisansa.co.za/products/rocking-recliner-chair): Shop the R1056A-31 Rocking Recliner in SA. Air leather, pocket coil, 2-stage recline, 150kg capacity. Black, Brown & Dark Grey. Delivered nationwide.
-  Updated: 2026-12-11T03:18:35Z
+  Updated: 2026-12-17T07:55:03Z
   Vendor: Zhongli Furniture
   Product Type: Recliner Chair
   Availability: Available
@@ -244,7 +263,7 @@
     Image: https://cdn.shopify.com/s/files/1/0651/8793/8523/files/3f09ddc18629d0a3cd6391994bcc8c5b.jpg?v=1790072529
     Price: R 5,089.00 ZAR
 - [Adjustable TV Stand 1.4–2m with Storage | Artisan SA](https://www.artisansa.co.za/products/white-black-bone-gold-adjustable-plasma-tv-stand): Adjustable TV stand extending from 1.4m to 2m with two drawers, one cabinet and gold legs. Available in white and black for South African living rooms.
-  Updated: 2026-12-13T00:03:18Z
+  Updated: 2026-12-18T07:07:03Z
   Vendor: Artisan Furniture
   Product Type: Entertainment Centers & TV Stands
   Availability: Available
@@ -258,28 +277,50 @@
     Image: https://cdn.shopify.com/s/files/1/0651/8793/8523/files/1_d171bda7-6ae1-4e26-9c03-c012b3b74f69.jpg?v=1778041157
     Price: R 1,129.00 ZAR
 - [Black & Gold Coffee Table CT-302 | 4 Drawers | South Africa](https://www.artisansa.co.za/products/black-and-gold-coffee-table-ct-302): Shop the CT-302 Black & Gold coffee table in SA. 4 drawers, 120x60x40cm, Super Wood & MDF. Delivered nationwide by Artisan Furniture. From ZAR 1,230.
-  Updated: 2026-12-03T06:42:45Z
+  Updated: 2026-12-18T07:07:03Z
   Vendor: Zhongli Furniture
   Product Type: Coffee Tables
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0651/8793/8523/files/CT-302_20_2.jpg?v=1764654049
   Price: R 1,230.00 ZAR
 - [White and Gold Coffee Table CT-A19 | Artisan SA](https://www.artisansa.co.za/products/victoria-white-and-gold-coffee-table): White and gold 120 × 60 × 46cm coffee table with four drawers. View dimensions and finish details at Artisan SA.
-  Updated: 2026-11-02T15:45:55Z
+  Updated: 2026-12-17T07:55:05Z
   Vendor: Zhongli Furniture
   Product Type: Coffee Tables
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0651/8793/8523/files/CT-A19_20_1.png?v=1764661847
   Price: R 2,850.00 ZAR
+- [Power Lift Massage Recliner Chair with Heat | ArtisanSA](https://www.artisansa.co.za/products/massage-recliner-chair-power-lift-heat): Shop the CR-7002 power lift massage recliner with heat, 8-point vibration massage, PVC leather and 150kg support for South African homes.
+  Updated: 2026-12-21T07:32:36Z
+  Vendor: Artisan SA
+  Product Type: Recliner Chair
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0651/8793/8523/files/power-lift-massage-recliner-chair-with-heat-cr-7002-brown-leather.png?v=1791883415
+  - [Brown](https://www.artisansa.co.za/products/massage-recliner-chair-power-lift-heat?variant=44031576408283)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0651/8793/8523/files/power-lift-massage-recliner-chair-with-heat-cr-7002-brown-leather.jpg?v=1791883415
+    Price: R 5,670.00 ZAR
+  - [GREY](https://www.artisansa.co.za/products/massage-recliner-chair-power-lift-heat?variant=49314491695323)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0651/8793/8523/files/power-lift-massage-recliner-chair-with-heat-cr-7002-premium-comfort-seniors-limited-mobility.jpg?v=1791883415
+    Price: R 5,670.00 ZAR
+  - [BLACK](https://www.artisansa.co.za/products/massage-recliner-chair-power-lift-heat?variant=49314491728091)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0651/8793/8523/files/power-lift-massage-recliner-chair-with-heat-cr-7002-black-leather.jpg?v=1791883415
+    Price: R 5,670.00 ZAR
+  - [BEIGH](https://www.artisansa.co.za/products/massage-recliner-chair-power-lift-heat?variant=49314491760859)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0651/8793/8523/files/power-lift-massage-recliner-chair-with-heat-cr-7002-comfy-beige-lift-chair-for-seniors.jpg?v=1791883421
+    Price: R 5,670.00 ZAR
 - [Full Motion TV Wall Mount TV-01 | 32"-55" | South Africa](https://www.artisansa.co.za/products/full-motion-wall-mount-bracket-tv-01): Shop the TV-01 Full Motion Wall Mount in SA. Fits 32"-55", 35kg capacity, ±15° tilt, matte black steel. Delivered nationwide by Artisan Furniture. ZAR 249.
-  Updated: 2026-12-03T06:42:45Z
+  Updated: 2026-12-17T07:55:07Z
   Vendor: Artisan Furniture
   Product Type: Entertainment Centers & TV Stands
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0651/8793/8523/files/25.png?v=1778040116
   Price: R 249.00 ZAR
 - [Set of 2 Faux Leather Bar Stools with Adjustable Height](https://www.artisansa.co.za/products/low-back-leather-bar-stool-2-in-1-box-cr-b02): Set of 2 adjustable faux leather bar stools with gas lift, 360° swivel, footrests and chrome bases. 90–115cm height in black, grey or brown.
-  Updated: 2026-12-13T23:48:31Z
+  Updated: 2026-12-17T07:55:08Z
   Vendor: Artisan Furniture
   Product Type: Bar Stool Set
   Availability: Available
@@ -297,28 +338,28 @@
     Image: https://cdn.shopify.com/s/files/1/0651/8793/8523/files/2b.jpg?v=1778039896
     Price: R 1,050.00 ZAR
 - [Red Faux Leather Bar Stools Set of 2 | Artisan SA](https://www.artisansa.co.za/products/bar-stool-kitchen-chair-set-of-2-cr-b12): Set of two red faux leather bar stools with padded seats, high backs, 360-degree swivel and adjustable 85–105cm seat height. View details at Artisan SA.
-  Updated: 2026-11-30T09:38:51Z
+  Updated: 2026-12-17T07:55:09Z
   Vendor: Artisan Furniture
   Product Type: Bar Stool Set
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0651/8793/8523/files/17.png?v=1778039216
   Price: R 1,026.00 ZAR
 - [Bedside Table with Drawer & Steel Frame | Artisan SA](https://www.artisansa.co.za/products/iron-frame-nightstand-with-drawer): Shop the OT-2107 compact bedside table with drawer and steel frame. 40 × 30 × 50 cm, 25 kg tabletop capacity, available in black or white in South Africa.
-  Updated: 2026-12-08T10:03:44Z
+  Updated: 2026-12-18T07:07:08Z
   Vendor: Artisan SA
   Product Type: Nightstands & Bedside Tables
   Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0651/8793/8523/files/8f43547e-cb8f-4586-a739-47b2f2c3b953.png?v=1790072253
+  Image: https://cdn.shopify.com/s/files/1/0651/8793/8523/files/compact-bedside-table-with-drawer-steel-frame-modern-design-black.png?v=1797385415
   - [Black](https://www.artisansa.co.za/products/iron-frame-nightstand-with-drawer?variant=49319291388123)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0651/8793/8523/files/8f43547e-cb8f-4586-a739-47b2f2c3b953.png?v=1790072253
+    Image: https://cdn.shopify.com/s/files/1/0651/8793/8523/files/compact-bedside-table-with-drawer-steel-frame-modern-design-black.png?v=1797385415
     Price: R 476.00 ZAR
   - [White](https://www.artisansa.co.za/products/iron-frame-nightstand-with-drawer?variant=45120989036763)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0651/8793/8523/files/e14d4002-6f47-4765-bf6d-8c0f6457da13.png?v=1790072284
+    Image: https://cdn.shopify.com/s/files/1/0651/8793/8523/files/compact-bedside-table-drawer-steel-frame-modern-storage-OT-2107-white.png?v=1797385415
     Price: R 476.00 ZAR
 - [Two Tier Square Glass Coffee Table | CT-A09 | South Africa](https://www.artisansa.co.za/products/two-tier-square-glass-coffee-table): Square two-tier glass coffee table with tempered glass top, frosted shelf & MDF legs. White or black. Flatpack delivery across South Africa from R746.
-  Updated: 2026-12-08T10:03:33Z
+  Updated: 2026-12-18T07:07:08Z
   Vendor: Artisan Furniture
   Product Type: Coffee Tables
   Availability: Available
@@ -332,7 +373,7 @@
     Image: https://cdn.shopify.com/s/files/1/0651/8793/8523/files/8_6_c60b3f0e-159f-4182-8067-0fef053bd738.jpg?v=1790072237
     Price: R 746.00 ZAR
 - [120cm Glass Console Table with Shelf Artisan SA](https://www.artisansa.co.za/products/two-tier-rectangular-glass-coffee-table-a10): Style your hallway with a 120cm glass console table featuring a clear top, frosted lower shelf and black or white MDF frames. Explore Artisan SA.
-  Updated: 2026-12-08T10:03:25Z
+  Updated: 2026-12-18T07:07:01Z
   Vendor: Artisan Furniture
   Product Type: Coffee Tables
   Availability: Available
@@ -342,25 +383,25 @@
     Image: https://cdn.shopify.com/s/files/1/0651/8793/8523/files/1_20.jpg?v=1790072141
     Price: R 708.00 ZAR
   - [White](https://www.artisansa.co.za/products/two-tier-rectangular-glass-coffee-table-a10?variant=49336818729179)
-    Availability: Available
+    Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/0651/8793/8523/files/a2_2.jpg?v=1790072178
     Price: R 708.00 ZAR
 - [4 Tier Kitchen Storage Shelf on Wheels Artisan SA](https://www.artisansa.co.za/products/mobile-kitchen-shelf): Organise kitchen essentials with a black four tier storage shelf on wheels. Slim 50 x 34cm design for dishes, containers and daily supplies. Shop Artisan SA.
-  Updated: 2026-12-08T10:03:38Z
+  Updated: 2026-12-18T07:07:02Z
   Vendor: Artisan Furniture
   Product Type: Shelving
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0651/8793/8523/files/3_6420192a-515c-4bd4-a707-a8ce119c05cb.jpg?v=1778038894
   Price: R 399.00 ZAR
 - [5 Tier Kitchen Storage Shelf on Wheels](https://www.artisansa.co.za/products/mobile-kitchen-shelf-5-tiers-sf-110): Organise kitchen essentials with a black 5 tier storage shelf on wheels. Measures 51cm wide, 50cm deep and 162cm high. Shop Artisan SA South Africa.
-  Updated: 2026-12-08T10:03:40Z
+  Updated: 2026-12-18T07:07:06Z
   Vendor: Artisan Furniture
   Product Type: Shelving
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0651/8793/8523/files/1_7455b2be-9adb-42fd-b720-3f3c255551a0.jpg?v=1778038870
   Price: R 433.00 ZAR
 - [3  Tier Rolling Storage Cart](https://www.artisansa.co.za/products/3-5-tier-rolling-cart-round-storage-trolley): 3 to 5 tier rolling storage cart with mesh baskets, 4 wheels and 2 lockable wheels. Choose black or white for kitchens, bathrooms, laundry and offices.
-  Updated: 2026-12-11T05:34:56Z
+  Updated: 2026-12-18T07:07:02Z
   Vendor: Artisan Furniture
   Product Type: Storage Cart
   Availability: Available
@@ -374,14 +415,14 @@
     Image: https://cdn.shopify.com/s/files/1/0651/8793/8523/files/SF-104_20_4.jpg?v=1778038833
     Price: R 439.00 ZAR
 - [5 Tier Mobile Kitchen Shelf with Wheels | Artisan SA](https://www.artisansa.co.za/products/mobile-kitchen-shelf-sf101-storage): Five-tier mobile kitchen storage shelf with caster wheels for kitchens, bathrooms and utility spaces. Check dimensions and current availability at Artisan SA.
-  Updated: 2026-12-11T05:35:50Z
+  Updated: 2026-12-18T07:07:06Z
   Vendor: Artisan Furniture
   Product Type: Shelving
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0651/8793/8523/files/imgi_4_s-zoom_8c70e35b-066b-49ef-a83a-735f45678afa.jpg?v=1780389332
   Price: R 690.00 ZAR
 - [3 Tier Storage Trolley with Swing Out Baskets Artisan SA](https://www.artisansa.co.za/products/three-tier-cubic-storage-cart): Organise small essentials with a 60cm storage trolley, three swing out metal baskets and a top tray. White or black with locking wheels. Shop Artisan SA.
-  Updated: 2026-12-08T10:03:39Z
+  Updated: 2026-12-18T07:07:06Z
   Vendor: Artisan Furniture
   Product Type: Shelving
   Availability: Available
@@ -395,7 +436,7 @@
     Image: https://cdn.shopify.com/s/files/1/0651/8793/8523/files/195a2394-f555-40f1-8709-fc928f33dee0.webp?v=1794381874
     Price: R 405.00 ZAR
 - [4 Tier Storage Trolley with Swing Out Baskets Artisan SA](https://www.artisansa.co.za/products/4-tier-cubic-storage-cart-sf-106): Shop a rolling storage trolley with four swing out metal baskets, a top tray and two locking wheels. Black or white kitchen storage from Artisan SA.
-  Updated: 2026-12-03T06:42:57Z
+  Updated: 2026-12-18T07:07:07Z
   Vendor: Artisan Furniture
   Product Type: Storage Trolley
   Availability: Available
@@ -409,61 +450,61 @@
     Image: https://cdn.shopify.com/s/files/1/0651/8793/8523/files/b27a1384-6ba2-4bcd-ad00-80750fdc57eb.png?v=1790072123
     Price: R 390.00 ZAR
 - [120cm Computer Desk with Reversible Shelves | Artisan SA](https://www.artisansa.co.za/products/modern-teak-computer-work-desk-sd-s03): 120cm computer desk with reversible shelves, metal frame and adjustable feet. Ideal for home offices, student rooms and compact South African flats.
-  Updated: 2026-12-08T10:03:36Z
+  Updated: 2026-12-21T09:55:12Z
   Vendor: Artisan Furniture
   Product Type: Office Desk
   Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0651/8793/8523/files/53df5d39-4b55-4a62-a029-588de88af935.png?v=1790072034
+  Image: https://cdn.shopify.com/s/files/1/0651/8793/8523/files/120cm-computer-desk-reversible-shelves-modern-workspace-storage-south-africa.png?v=1797388125
   - [Gery Wood](https://www.artisansa.co.za/products/modern-teak-computer-work-desk-sd-s03?variant=44195228975323)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0651/8793/8523/files/53df5d39-4b55-4a62-a029-588de88af935.png?v=1790072034
+    Image: https://cdn.shopify.com/s/files/1/0651/8793/8523/files/120cm-computer-desk-reversible-shelves-modern-workspace-storage-south-africa.png?v=1797388125
     Price: R 639.00 ZAR
   - [Burningwood](https://www.artisansa.co.za/products/modern-teak-computer-work-desk-sd-s03?variant=44195228942555)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0651/8793/8523/files/imgi_2_s-zoom_1_a6d133f1-003d-4a64-b338-175ca5088f11.jpg?v=1790072050
+    Image: https://cdn.shopify.com/s/files/1/0651/8793/8523/files/120cm-computer-desk-reversible-shelves-modern-home-office-workspace.jpg?v=1797388125
     Price: R 639.00 ZAR
   - [Black](https://www.artisansa.co.za/products/modern-teak-computer-work-desk-sd-s03?variant=49326287945947)
     Availability: Not Available
-    Image: https://cdn.shopify.com/s/files/1/0651/8793/8523/files/imgi_2_s-zoom_f2495a3a-c9c4-4489-9764-89861cfe6c23.jpg?v=1790072071
+    Image: https://cdn.shopify.com/s/files/1/0651/8793/8523/files/120cm-computer-desk-reversible-shelves-home-office-workspace_1.jpg?v=1797388124
     Price: R 639.00 ZAR
 - [Teak Computer Desk with Shelves | Artisan SA](https://www.artisansa.co.za/products/modern-teak-computer-desk-with-top-shelfing): Upgrade your home office with our Modern Teak Computer Desk featuring top shelving. Enjoy durable materials and ample storage space. Shop at Artisan SA.
-  Updated: 2026-12-08T10:03:39Z
+  Updated: 2026-12-21T04:12:31Z
   Vendor: Artisan Furniture
   Product Type: Office Desk
   Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0651/8793/8523/files/7784dd53-5154-442b-82f1-ddb5851598ac.jpg?v=1790071972
+  Image: https://cdn.shopify.com/s/files/1/0651/8793/8523/files/modern-teak-computer-desk-top-shelf-storage-south-african-home-office.jpg?v=1797387926
   - [Gery Wood](https://www.artisansa.co.za/products/modern-teak-computer-desk-with-top-shelfing?variant=44195242442971)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0651/8793/8523/files/7784dd53-5154-442b-82f1-ddb5851598ac.jpg?v=1790071972
+    Image: https://cdn.shopify.com/s/files/1/0651/8793/8523/files/modern-teak-computer-desk-top-shelf-storage-south-african-home-office.jpg?v=1797387926
     Price: R 629.00 ZAR
   - [Burningwood](https://www.artisansa.co.za/products/modern-teak-computer-desk-with-top-shelfing?variant=49314593177819)
-    Availability: Not Available
-    Image: https://cdn.shopify.com/s/files/1/0651/8793/8523/files/1cb03a7b-dfa1-4913-8d50-bd6da7a52524.jpg?v=1790071989
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0651/8793/8523/files/modern-teak-computer-desk-top-shelf-storage-south-african-home-office-apartment-study.jpg?v=1797387925
     Price: R 629.00 ZAR
   - [Black](https://www.artisansa.co.za/products/modern-teak-computer-desk-with-top-shelfing?variant=44195242475739)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0651/8793/8523/files/e62d6750-662e-470b-8bee-2a9399e6c1aa.jpg?v=1790072010
+    Availability: Not Available
+    Image: https://cdn.shopify.com/s/files/1/0651/8793/8523/files/modern-teak-computer-desk-with-shelves-and-storage-for-home-office-apartment.jpg?v=1797387925
     Price: R 629.00 ZAR
 - [100cm Folding Computer Desk | Artisan SA](https://www.artisansa.co.za/products/portable-teak-wood-computer-desk): Create a compact home office with this 100cm folding computer desk, sturdy metal frame and adjustable feet. Ideal for study, work and gaming.
-  Updated: 2026-12-08T10:03:38Z
+  Updated: 2026-12-18T07:07:03Z
   Vendor: Artisan Furniture
   Product Type: Office Desk
   Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0651/8793/8523/files/8afe8184-b3f6-4bd8-a761-fb7be34af23a.png?v=1790071890
+  Image: https://cdn.shopify.com/s/files/1/0651/8793/8523/files/100cm-folding-computer-desk-metal-frame-space-saving-workspace-home-office.png?v=1797385498
   - [Burningwood](https://www.artisansa.co.za/products/portable-teak-wood-computer-desk?variant=44195437215963)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0651/8793/8523/files/8afe8184-b3f6-4bd8-a761-fb7be34af23a.png?v=1790071890
+    Image: https://cdn.shopify.com/s/files/1/0651/8793/8523/files/100cm-folding-computer-desk-metal-frame-space-saving-workspace-home-office.png?v=1797385498
     Price: R 583.00 ZAR
   - [Gery Wood](https://www.artisansa.co.za/products/portable-teak-wood-computer-desk?variant=44195437183195)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0651/8793/8523/files/imgi_2_s-zoom_29ab5e93-a91b-4b36-8f76-e46a4d120359.jpg?v=1790071915
+    Image: https://cdn.shopify.com/s/files/1/0651/8793/8523/files/100cm-folding-computer-desk-metal-frame-space-saving-home-office.jpg?v=1797385498
     Price: R 583.00 ZAR
   - [Black](https://www.artisansa.co.za/products/portable-teak-wood-computer-desk?variant=49326520336603)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0651/8793/8523/files/imgi_2_s-zoom_1_59ef5178-f5bf-4ae7-8ae5-727e160f414e.jpg?v=1790071931
+    Image: https://cdn.shopify.com/s/files/1/0651/8793/8523/files/100cm-folding-computer-desk-metal-frame-space-saving-workspace.jpg?v=1797385498
     Price: R 583.00 ZAR
 - [90cm Computer Desk Artisan SA](https://www.artisansa.co.za/products/foldable-teak-wood-computer-desk-sd-2086): Shop a compact computer desk with an X shaped steel frame and raised back edge. Grey Wood or Black options for home work and study at Artisan SA.
-  Updated: 2026-12-08T10:03:49Z
+  Updated: 2026-12-17T07:55:14Z
   Vendor: Artisan Furniture
   Product Type: Office Desk
   Availability: Available
@@ -476,8 +517,22 @@
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0651/8793/8523/files/4_15_5f466e05-2c88-4f26-b08e-e612a081c5b0.jpg?v=1791878002
     Price: R 690.00 ZAR
+- [Scandinavian Kitchen Bar Chairs Set of 4](https://www.artisansa.co.za/products/scandinavian-bar-kitchen-chair-4-in-1-set): Elevate your space with our modern Scandinavian kitchen bar chairs. This set of 4 features durable seats, wood-effect legs, and iron footrests. Order today!
+  Updated: 2026-12-18T07:06:57Z
+  Vendor: Artisan SA
+  Product Type: bar chair
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0651/8793/8523/files/1_2575cb8b-c4a9-4ee2-9154-fc831aaf63a9_f821e752-92f2-4ae0-9074-c9553c5d38c9.jpg?v=1790071818
+  - [Black](https://www.artisansa.co.za/products/scandinavian-bar-kitchen-chair-4-in-1-set?variant=44283345305819)
+    Availability: Not Available
+    Image: https://cdn.shopify.com/s/files/1/0651/8793/8523/files/1_2575cb8b-c4a9-4ee2-9154-fc831aaf63a9_f821e752-92f2-4ae0-9074-c9553c5d38c9.jpg?v=1790071818
+    Price: R 2,250.00 ZAR
+  - [White](https://www.artisansa.co.za/products/scandinavian-bar-kitchen-chair-4-in-1-set?variant=44283345338587)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0651/8793/8523/files/h1_306c5073-13d5-4b42-aeb1-7275d6e84492.jpg?v=1790071826
+    Price: R 2,250.00 ZAR
 - [Folding Corner Storage Shelf Black Artisan SA](https://www.artisansa.co.za/products/collapsible-storage-shelf): Choose a black folding corner shelf with 3, 4 or 5 tiers. Curved open shelves organise toiletries and small essentials in your bathroom or bedroom. Artisan SA.
-  Updated: 2026-11-30T09:38:45Z
+  Updated: 2026-12-17T07:55:14Z
   Vendor: Artisan Furniture
   Product Type: Shelving
   Availability: Available
@@ -495,7 +550,7 @@
     Image: https://cdn.shopify.com/s/files/1/0651/8793/8523/files/7.2704373_9a338482-991a-487e-90cd-b33d42d2deee.jpg?v=1790071783
     Price: R 585.00 ZAR
 - [Artist Office Chair 5 chairs BX-002×5 | Premium Furniture - Artisan SA](https://www.artisansa.co.za/products/artist-office-chair-5-chairs): Discover the Artist Office Chair 5 chairs BX-002×5 at Artisan SA. Elevate your space with our premium design and high-quality materials. Shop now for fast shipping in SA.
-  Updated: 2026-12-13T00:03:23Z
+  Updated: 2026-12-18T07:07:06Z
   Vendor: Artisan Furniture
   Product Type: Office Chairs
   Availability: Available
@@ -529,11 +584,11 @@
     Image: https://cdn.shopify.com/s/files/1/0651/8793/8523/files/Untitleddesign-2023-09-27T114311.195_dc1142ac-2877-408d-9d0f-e28e6ffaa76a.png?v=1790071752
     Price: R 3,500.00 ZAR
   - [Dark Blue](https://www.artisansa.co.za/products/artist-office-chair-5-chairs?variant=44322938224859)
-    Availability: Not Available
+    Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0651/8793/8523/files/Untitleddesign-2023-09-21T132147.840_09f6682c-98e2-4465-b774-0e8664a268c9.png?v=1790071755
     Price: R 3,500.00 ZAR
   - [Black](https://www.artisansa.co.za/products/artist-office-chair-5-chairs?variant=44322938257627)
-    Availability: Not Available
+    Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0651/8793/8523/files/Untitleddesign-2023-09-21T132027.824_10ee399e-9825-4362-883b-87a1c8c1cfce.png?v=1790071757
     Price: R 3,500.00 ZAR
   - [Grey](https://www.artisansa.co.za/products/artist-office-chair-5-chairs?variant=44322938290395)
@@ -541,7 +596,7 @@
     Image: https://cdn.shopify.com/s/files/1/0651/8793/8523/files/Untitleddesign-2023-09-21T131839.328_76edbcef-fb56-4293-9fdb-3e19d9270c90.png?v=1790071760
     Price: R 3,500.00 ZAR
 - [Marble Coffee Table with Storage SA | Artisan SA](https://www.artisansa.co.za/products/marble-storage-coffee-table): Marble-top coffee table with hidden storage. Flatpack, tool-free assembly. Modern lounge design. Shop now at Artisan SA.
-  Updated: 2026-12-13T00:03:22Z
+  Updated: 2026-12-18T07:07:07Z
   Vendor: Artisan Furniture
   Product Type: Coffee Tables
   Availability: Available
@@ -554,32 +609,32 @@
     Image: https://cdn.shopify.com/s/files/1/0651/8793/8523/files/3_d451f5c9-4e1d-4fec-ba12-15faa96ef951_7bdec628-4a11-4a1a-96b9-21f162f3b4bc.jpg?v=1790071695
     Price: R 855.00 ZAR
 - [Shoe Rack South Africa | 7 Tier 8 Tier Space Saving Shoe Storage](https://www.artisansa.co.za/products/tiered-shoe-rack-stand-organizer-kjz3192): Shop a space saving shoe rack in South Africa. Choose 7, 8 or 9 tier designs for bedrooms, entrances and apartments. Keep shoes organised with compact storage.
-  Updated: 2026-12-08T10:03:40Z
+  Updated: 2026-12-18T07:07:07Z
   Vendor: Artisan Furniture
   Product Type: Shelving
   Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0651/8793/8523/files/d113a5ab-ba85-4bbd-82a6-1c1d531829ba.png?v=1791877957
+  Image: https://cdn.shopify.com/s/files/1/0651/8793/8523/files/space-saving-shoe-rack-7-8-9-tier-vertical-storage-modern-south-africa.png?v=1797385382
   - [7 Tier](https://www.artisansa.co.za/products/tiered-shoe-rack-stand-organizer-kjz3192?variant=44500606353627)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0651/8793/8523/files/Image_20231205094111_4a3173ff-5f8c-422e-819a-7170b7cad185.jpg?v=1790071675
+    Image: https://cdn.shopify.com/s/files/1/0651/8793/8523/files/space-saving-7-8-9-tier-shoe-rack-modern-south-african-home-organizer.jpg?v=1797385382
     Price: R 150.00 ZAR
   - [8 Tier](https://www.artisansa.co.za/products/tiered-shoe-rack-stand-organizer-kjz3192?variant=44500606386395)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0651/8793/8523/files/Image_20231205094154_a974314b-0daf-4817-8f30-fdd4a32821d9.jpg?v=1790071679
+    Image: https://cdn.shopify.com/s/files/1/0651/8793/8523/files/space-saving-7-tier-shoe-rack-modern-south-african-homes-vertical-storage-organizer.jpg?v=1797385382
     Price: R 165.00 ZAR
   - [9 Tier](https://www.artisansa.co.za/products/tiered-shoe-rack-stand-organizer-kjz3192?variant=44500606419163)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0651/8793/8523/files/Image_20231205094228_dffa464d-8b7a-45ee-bc16-3826f0e73547.jpg?v=1790071682
+    Image: https://cdn.shopify.com/s/files/1/0651/8793/8523/files/space-saving-7-tier-shoe-rack-modern-south-african-home-vertical-storage-solution.jpg?v=1797385382
     Price: R 180.00 ZAR
 - [3 Tier Corner Metal Plant Stand Black Artisan SA](https://www.artisansa.co.za/products/pot-plant-stand-3-tiers): Display pots on a black three tier corner plant stand with curved shelves and decorative cutouts. For indoor or sheltered patio spaces. Shop Artisan SA.
-  Updated: 2026-12-08T10:03:33Z
+  Updated: 2026-12-18T07:07:03Z
   Vendor: Artisan Furniture
   Product Type: Plant Stand
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0651/8793/8523/files/imgi_2_s-zoom_1_bbac5a22-07fb-49dc-bd53-2fec3721cf60.jpg?v=1790071632
   Price: R 579.00 ZAR
 - [Adjustable Bar Stools Set of 2 | CR-B02 South Africa](https://www.artisansa.co.za/products/bar-stool-kitchen-chair-set-of-2-cr-b02): Shop CR-B02 adjustable bar stools set of 2 with 360° swivel, faux leather seats and sturdy metal bases. Local stock with delivery across South Africa.
-  Updated: 2026-11-30T09:38:52Z
+  Updated: 2026-12-17T07:55:17Z
   Vendor: Artisan SA
   Product Type: bar chair
   Availability: Available
@@ -597,37 +652,37 @@
     Image: https://cdn.shopify.com/s/files/1/0651/8793/8523/files/ZMC_1020_0020-1.jpg?v=1778036931
     Price: R 864.00 ZAR
 - [Round Nesting Coffee Table Set Artisan SA](https://www.artisansa.co.za/products/nesting-coffee-table): Shop a two piece round nesting coffee table set with 70cm and 50cm tops, metal frames and six finish options. Flexible lounge tables from Artisan SA.
-  Updated: 2026-12-08T10:03:37Z
+  Updated: 2026-12-18T07:07:07Z
   Vendor: Artisan SA
   Product Type: Coffee Tables
   Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0651/8793/8523/files/Nesting_Coffee_Table_Set_-003-1.png?v=1790071331
+  Image: https://cdn.shopify.com/s/files/1/0651/8793/8523/files/round-nesting-coffee-table-set-metal-frames-marble-top-gold-base-home-decor-lounge-furniture.png?v=1797387989
   - [White and Gold](https://www.artisansa.co.za/products/nesting-coffee-table?variant=45038558937307)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0651/8793/8523/files/Nesting_Coffee_Table_Set_-003-1.png?v=1790071331
+    Image: https://cdn.shopify.com/s/files/1/0651/8793/8523/files/round-nesting-coffee-table-set-metal-frames-marble-top-gold-base-home-decor-lounge-furniture.png?v=1797387989
     Price: R 629.00 ZAR
   - [Black and Gold](https://www.artisansa.co.za/products/nesting-coffee-table?variant=45038558970075)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0651/8793/8523/files/Nesting_Coffee_Table_Set_-003-5.png?v=1790071348
+    Image: https://cdn.shopify.com/s/files/1/0651/8793/8523/files/round-nesting-coffee-table-set-metal-frames-modern-living-room-decorative-tables.png?v=1797387989
     Price: R 629.00 ZAR
   - [White and Black](https://www.artisansa.co.za/products/nesting-coffee-table?variant=45038559002843)
     Availability: Not Available
-    Image: https://cdn.shopify.com/s/files/1/0651/8793/8523/files/Nesting_Coffee_Table_Set_-003-6.png?v=1790071353
+    Image: https://cdn.shopify.com/s/files/1/0651/8793/8523/files/round-nesting-coffee-table-set-metal-frames-modern-decorative-melamine-tops.png?v=1797387995
     Price: R 629.00 ZAR
   - [Black](https://www.artisansa.co.za/products/nesting-coffee-table?variant=45038559035611)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0651/8793/8523/files/Nesting_Coffee_Table_Set_-003-100.png?v=1790071359
+    Availability: Not Available
+    Image: https://cdn.shopify.com/s/files/1/0651/8793/8523/files/round-nesting-coffee-table-set-metal-frames-decorative-melamine-open-bases-living-room-furniture.png?v=1797387995
     Price: R 629.00 ZAR
   - [Brown and Black](https://www.artisansa.co.za/products/nesting-coffee-table?variant=45038559068379)
     Availability: Not Available
-    Image: https://cdn.shopify.com/s/files/1/0651/8793/8523/files/Nesting_Coffee_Table_Set_-003-8.png?v=1790071365
+    Image: https://cdn.shopify.com/s/files/1/0651/8793/8523/files/round-nesting-coffee-table-set-metal-frames-decorative-melamine-tops-open-ring-bases.png?v=1797387995
     Price: R 629.00 ZAR
   - [Black and Grey](https://www.artisansa.co.za/products/nesting-coffee-table?variant=45788170551515)
     Availability: Not Available
-    Image: https://cdn.shopify.com/s/files/1/0651/8793/8523/files/Nesting_Coffee_Table_Set_-003-7.png?v=1790071371
+    Image: https://cdn.shopify.com/s/files/1/0651/8793/8523/files/round-nesting-coffee-table-set-metal-frames-modern-living-room-decorative-melamine-tops.png?v=1797387995
     Price: R 629.00 ZAR
 - [Round Metal Side Table with Removable Tray Artisan SA](https://www.artisansa.co.za/products/two-tier-side-coffee-table): Shop a 40cm round metal side table with a removable tray and lower storage shelf. Choose white, black or gold for your sofa or bedside at Artisan SA.
-  Updated: 2026-12-11T03:18:10Z
+  Updated: 2026-12-18T07:06:57Z
   Vendor: Artisan SA
   Product Type: Coffee Tables
   Availability: Available
@@ -644,8 +699,40 @@
     Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/0651/8793/8523/files/imgi_16_s-zoom_3d0237c2-d586-448f-bf2d-71165ab57baf.jpg?v=1790071303
     Price: R 360.00 ZAR
+- [LED TV Stand 160cm with Drawers | Artisan SA](https://www.artisansa.co.za/products/led-tv-stand-high-gloss): Shop the TV-13 160cm LED TV stand in South Africa, with RGB remote lighting, 2 drawers and tempered-glass shelves for TVs up to 60 inches.
+  Updated: 2026-12-21T08:23:36Z
+  Vendor: Artisan Furniture
+  Product Type: Entertainment Centers & TV Stands
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0651/8793/8523/files/9f6e96e5-30ab-4527-9b58-2029bb3f7e2c.png?v=1790071206
+  - [White](https://www.artisansa.co.za/products/led-tv-stand-high-gloss?variant=45475961864411)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0651/8793/8523/files/imgi_8_s-zoom_0265f9a4-2249-479f-a58a-2fe63cd21e44.jpg?v=1790071210
+    Price: R 1,689.00 ZAR
+  - [Black](https://www.artisansa.co.za/products/led-tv-stand-high-gloss?variant=45475961897179)
+    Availability: Not Available
+    Image: https://cdn.shopify.com/s/files/1/0651/8793/8523/files/imgi_2_s-zoom_5b30bf19-795b-45b0-9988-5a0ef2e94542.jpg?v=1790071171
+    Price: R 1,689.00 ZAR
+  - [White and Black](https://www.artisansa.co.za/products/led-tv-stand-high-gloss?variant=49330474385627)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0651/8793/8523/files/imgi_2_s-zoom_1_aec437ef-195a-4896-8f71-42ff947f94e3.jpg?v=1790071221
+    Price: R 1,689.00 ZAR
+- [LED TV Stand 70 Inch with 16-Colour Remote | TV-13 | South Africa](https://www.artisansa.co.za/products/tv-stand-media-console-with-led-light-remote): LED TV stand for TVs up to 70". 16 RGB colours, 4 modes, 2 drawers, 3 open compartments. Black or white. Delivered across South Africa from R1,950.
+  Updated: 2026-12-18T07:07:01Z
+  Vendor: Artisan Furniture
+  Product Type: Furniture
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0651/8793/8523/files/3712ccfa-807c-4364-a1f6-aba08c92448e.png?v=1790071143
+  - [Black](https://www.artisansa.co.za/products/tv-stand-media-console-with-led-light-remote?variant=45476009345243)
+    Availability: Not Available
+    Image: https://cdn.shopify.com/s/files/1/0651/8793/8523/files/3712ccfa-807c-4364-a1f6-aba08c92448e.png?v=1790071143
+    Price: R 1,689.00 ZAR
+  - [White](https://www.artisansa.co.za/products/tv-stand-media-console-with-led-light-remote?variant=45476009312475)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0651/8793/8523/files/Tv-13white.jpg?v=1790071177
+    Price: R 1,689.00 ZAR
 - [Mirrored Bedside Table with 3 Drawers | Artisan SA](https://www.artisansa.co.za/products/mirrored-nightstand-with-drawers-bst-111): Shop a mirrored bedside table with 3 removable fabric drawers, steel frame and wood top. Compact 36 × 40 × 50cm design with local SA stock.
-  Updated: 2026-12-08T10:03:35Z
+  Updated: 2026-12-18T07:06:58Z
   Vendor: Artisan Furniture
   Product Type: Nightstands & Bedside Tables
   Availability: Available
@@ -655,18 +742,59 @@
     Image: https://cdn.shopify.com/s/files/1/0651/8793/8523/files/a2_2_25030058-935b-4e60-883c-3159f5ed4e9d.jpg?v=1793777950
     Price: R 795.00 ZAR
   - [Black](https://www.artisansa.co.za/products/mirrored-nightstand-with-drawers-bst-111?variant=45476062626011)
-    Availability: Available
+    Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/0651/8793/8523/files/342de6e4-0d8c-4a1b-890d-7e79340dd35d.jpg?v=1793778029
     Price: R 795.00 ZAR
 - [White Gloss Coffee Table with 4 Drawers Artisan SA](https://www.artisansa.co.za/products/glossy-coffee-table-ct-1819): Shop a 120cm white gloss coffee table with four drawers, textured fronts and gold tone legs. Double sided lounge storage from Artisan SA in South Africa.
-  Updated: 2026-10-20T21:32:45Z
+  Updated: 2026-12-17T07:55:19Z
   Vendor: Artisan Furniture
   Product Type: Coffee Tables
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0651/8793/8523/files/97911727-7edd-4736-939e-893256ddc718.jpg?v=1791877928
   Price: R 2,850.00 ZAR
+- [Power Lift Massage Recliner Chair South Africa | ArtisanSA](https://www.artisansa.co.za/products/electric-power-lift-recliner-chair-massage-kj-8819): Shop the KJ-8819 power lift massage recliner chair with lumbar heat, 8-point massage, 180° recline and chenille upholstery. Available in South Africa.
+  Updated: 2026-12-18T09:57:26Z
+  Vendor: Artisan SA
+  Product Type: Recliner Chair
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0651/8793/8523/files/power-lift-massage-recliner-chair-with-heat-kj-8819-comfortable-seating-south-africa.png?v=1791883035
+  - [Beige](https://www.artisansa.co.za/products/electric-power-lift-recliner-chair-massage-kj-8819?variant=49314496610523)
+    Availability: Not Available
+    Image: https://cdn.shopify.com/s/files/1/0651/8793/8523/files/power-lift-massage-recliner-chair-with-heat-kj-8819-comfortable-seating-south-africa.png?v=1791883035
+    Price: R 5,852.00 ZAR
+  - [Grey](https://www.artisansa.co.za/products/electric-power-lift-recliner-chair-massage-kj-8819?variant=45598654595291)
+    Availability: Not Available
+    Image: https://cdn.shopify.com/s/files/1/0651/8793/8523/files/power-lift-massage-recliner-chair-with-heat-kj-8819-massage-and-heating-function_2.jpg?v=1791883035
+    Price: R 5,852.00 ZAR
+  - [Black](https://www.artisansa.co.za/products/electric-power-lift-recliner-chair-massage-kj-8819?variant=49314496643291)
+    Availability: Not Available
+    Image: https://cdn.shopify.com/s/files/1/0651/8793/8523/files/power-lift-massage-recliner-chair-with-heat-kj-8819-massage-heating-function.jpg?v=1791883035
+    Price: R 5,852.00 ZAR
+  - [Blue](https://www.artisansa.co.za/products/electric-power-lift-recliner-chair-massage-kj-8819?variant=45598654529755)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0651/8793/8523/files/power-lift-massage-recliner-chair-with-heat-kj-8819-massage-and-heating-function.jpg?v=1791883034
+    Price: R 5,852.00 ZAR
+  - [Brown](https://www.artisansa.co.za/products/electric-power-lift-recliner-chair-massage-kj-8819?variant=45598654431451)
+    Availability: Not Available
+    Image: https://cdn.shopify.com/s/files/1/0651/8793/8523/files/power-lift-massage-recliner-chair-with-heat-kj-8819-features-back-lumbar-thigh-leg-massage.jpg?v=1791883039
+    Price: R 5,852.00 ZAR
+  - [Green](https://www.artisansa.co.za/products/electric-power-lift-recliner-chair-massage-kj-8819?variant=45598654496987)
+    Availability: Not Available
+    Image: https://cdn.shopify.com/s/files/1/0651/8793/8523/files/power-lift-massage-recliner-chair-with-heat-kj-8819-massage-and-heating-function.jpg?v=1791883034
+    Price: R 5,852.00 ZAR
+  - [Gold](https://www.artisansa.co.za/products/electric-power-lift-recliner-chair-massage-kj-8819?variant=45598654562523)
+    Availability: Not Available
+    Image: https://cdn.shopify.com/s/files/1/0651/8793/8523/files/power-lift-massage-recliner-chair-heat-kj-8819-massage-heating-features.jpg?v=1791883039
+    Price: R 5,852.00 ZAR
+- [Convertible Metal Bunk Bed Single over Single Artisan SA](https://www.artisansa.co.za/products/twin-over-twin-metal-bunk-bed-bd-c03): Black single over single metal bunk bed that separates into two beds, with scroll detail ends, a ladder and metal slats. Shop Artisan SA South Africa.
+  Updated: 2026-12-18T07:07:02Z
+  Vendor: Artisan Furniture
+  Product Type: Bunk Bed
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0651/8793/8523/files/3d1e9da6-b4e5-404f-a015-7421b04a54c4.jpg?v=1790070786
+  Price: R 1,740.00 ZAR
 - [Retractable Telescopic Foot Stool KJ-01 – Folding Stool](https://www.artisansa.co.za/products/retractable-telescopic-foot-stool-kj-01): Retractable telescopic foot stool KJ-01 by Artisansa. Colourful folding stool for home, portable and space-saving. Shop online in South Africa.
-  Updated: 2026-12-11T01:00:31Z
+  Updated: 2026-12-18T07:07:01Z
   Vendor: Artisan Furniture
   Product Type: Outdoor Chairs
   Availability: Available
@@ -684,7 +812,7 @@
     Image: https://cdn.shopify.com/s/files/1/0651/8793/8523/files/Untitleddesign-2024-06-07T115700.382_41fbeeb1-2edd-4d70-86c0-1130d12fba4e.png?v=1790070739
     Price: R 150.00 ZAR
 - [Computer Desk and Chair Set for Work and Study | Artisan SA](https://www.artisansa.co.za/products/work-study-combo-bx002-kjt2703): Desk and chair bundle with a 150cm desktop and height-adjustable mesh chair. Check workspace dimensions and product details at Artisan SA.
-  Updated: 2026-12-08T10:03:33Z
+  Updated: 2026-12-18T07:07:03Z
   Vendor: Artisan Furniture
   Product Type: Computer Desk
   Availability: Available
@@ -702,19 +830,19 @@
     Image: https://cdn.shopify.com/s/files/1/0651/8793/8523/files/Untitleddesign-2024-06-07T143503.410.png?v=1778035788
     Price: R 1,718.00 ZAR
   - [Dark Blue](https://www.artisansa.co.za/products/work-study-combo-bx002-kjt2703?variant=45700141908187)
-    Availability: Not Available
+    Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0651/8793/8523/files/Untitleddesign-2024-06-07T143420.939.png?v=1778035791
     Price: R 1,718.00 ZAR
   - [Blue and Black](https://www.artisansa.co.za/products/work-study-combo-bx002-kjt2703?variant=45700141940955)
-    Availability: Available
+    Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/0651/8793/8523/files/Untitleddesign-2024-06-07T143304.317.png?v=1778035794
     Price: R 1,718.00 ZAR
   - [Black](https://www.artisansa.co.za/products/work-study-combo-bx002-kjt2703?variant=45700141973723)
-    Availability: Not Available
+    Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0651/8793/8523/files/Untitleddesign-2024-06-07T143206.730.png?v=1778035777
     Price: R 1,718.00 ZAR
 - [Folding Zero Gravity Recliner Chair with Tray Artisan SA](https://www.artisansa.co.za/products/zero-gravity-recliner-chairs-set-of-2-bsc-012): Relax on a folding zero gravity chair with adjustable headrest, reclining footrest and removable drinks tray. Sold individually. Shop Artisan SA South Africa.
-  Updated: 2026-12-11T03:18:25Z
+  Updated: 2026-12-17T07:55:22Z
   Vendor: Artisan Furniture
   Product Type: Outdoor Chair
   Availability: Available
@@ -748,157 +876,157 @@
     Image: https://cdn.shopify.com/s/files/1/0651/8793/8523/files/z4.jpg?v=1778035600
     Price: R 1,275.00 ZAR
 - [Portable Bluetooth Party Speaker - SP-816 with Lights & TWS](https://www.artisansa.co.za/products/tws-wireless-bluetooth-speaker-portable-party-speaker-816): Experience the ultimate party with the portable bluetooth party speaker SP-816! Enjoy vibrant lights and TWS pairing for an unforgettable atmosphere.
-  Updated: 2026-11-26T03:42:11Z
+  Updated: 2026-12-17T07:55:22Z
   Vendor: Artisan Furniture
   Product Type: Bluetooth audio
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0651/8793/8523/files/1_e74c23ee-664b-427a-93da-d97014916382.jpg?v=1778035420
   Price: R 378.00 ZAR
 - [TWS Wireless Bluetooth Speaker - SP-818 with Microphone](https://www.artisansa.co.za/products/tws-wireless-bluetooth-speaker-with-microphone-818): Discover the TWS wireless bluetooth speaker for outdoor fun. With Bluetooth 5.0, connect easily and enjoy high-quality sound anywhere!
-  Updated: 2026-12-08T10:03:35Z
+  Updated: 2026-12-18T07:07:06Z
   Vendor: Artisan Furniture
   Product Type: Bluetooth audio
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0651/8793/8523/files/7_e1f93da4-627f-4720-981d-7cec1d9df5bb.jpg?v=1778035374
   Price: R 635.00 ZAR
 - [120cm Wardrobe with Mirror and 3 Drawers Artisan SA](https://www.artisansa.co.za/products/wardrobe-with-mirror-clothes-closet-cabinet-bedroom-storage-rack-organiser-wd-202): Organise your bedroom with a 120cm wood look wardrobe, mirrored door, hanging rail, shelf compartments and three drawers, including one lockable drawer.
-  Updated: 2026-12-11T03:18:26Z
+  Updated: 2026-12-17T07:55:24Z
   Vendor: Artisan Furniture
   Product Type: Wardrobe
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0651/8793/8523/files/4_03923459-c99a-494f-8ec4-ebe8e07c4194.jpg?v=1778035124
   Price: R 1,549.00 ZAR
 - [Space Saving Folding Office Desk: Smart & Stylish Solution](https://www.artisansa.co.za/products/modern-office-desk-with-top-shelfing-sd-s06): Discover the ideal space saving folding office desk for compact workspaces. Perfect for small flats, home offices, and student accommodation in South Africa.
-  Updated: 2026-12-08T10:03:51Z
+  Updated: 2026-12-18T07:07:03Z
   Vendor: Artisan Furniture
   Product Type: Computer Desk
   Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0651/8793/8523/files/6445404f-ee97-471b-acf4-4e7a7720a1f0.png?v=1790070676
+  Image: https://cdn.shopify.com/s/files/1/0651/8793/8523/files/modern-space-saving-folding-office-desk-top-shelf-compact-workspace-south-africa_1.png?v=1797385220
   - [Black](https://www.artisansa.co.za/products/modern-office-desk-with-top-shelfing-sd-s06?variant=46329644187867)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0651/8793/8523/files/6445404f-ee97-471b-acf4-4e7a7720a1f0.png?v=1790070676
+    Image: https://cdn.shopify.com/s/files/1/0651/8793/8523/files/modern-space-saving-folding-office-desk-top-shelf-compact-workspace-south-africa_1.png?v=1797385220
     Price: R 639.00 ZAR
   - [Burningwood](https://www.artisansa.co.za/products/modern-office-desk-with-top-shelfing-sd-s06?variant=49337735250139)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0651/8793/8523/files/416b072f-17a3-4ecc-924c-b84c6586106b.png?v=1790070695
+    Image: https://cdn.shopify.com/s/files/1/0651/8793/8523/files/modern-space-saving-folding-office-desk-top-shelf-compact-workspace-south-africa.png?v=1797385220
     Price: R 639.00 ZAR
   - [Gery Wood](https://www.artisansa.co.za/products/modern-office-desk-with-top-shelfing-sd-s06?variant=49337735282907)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0651/8793/8523/files/5714e0bb-ccad-4d7f-9152-1a5273c9ed85.png?v=1790070720
+    Image: https://cdn.shopify.com/s/files/1/0651/8793/8523/files/modern-space-saving-folding-office-desk-with-top-shelf-compact-workspace-south-africa.png?v=1797385224
     Price: R 639.00 ZAR
+- [120cm Bar Table Set with 4 Stools for Kitchen Dining](https://www.artisansa.co.za/products/bar-table-stool-set-home-dining-room-table-chairs-bt-02): 120cm bar table with four padded stools for kitchens, breakfast areas and apartments. 90cm counter-height design for compact dining and home bars.
+  Updated: 2026-12-20T18:59:31Z
+  Vendor: Artisan SA
+  Product Type: Bar Table Sets
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0651/8793/8523/files/1_566937b8-0665-4aaf-9d0d-da5defc722e9.jpg?v=1778034760
+  Price: R 1,749.00 ZAR
 - [150cm Computer Desk with Metal Frame Artisan SA](https://www.artisansa.co.za/products/modern-150cm-large-home-office-desk): Shop a 150 x 80cm wood look computer desk with a black metal frame. A spacious, simple work surface for your home office or study from Artisan SA.
-  Updated: 2026-12-08T10:03:37Z
+  Updated: 2026-12-18T07:07:06Z
   Vendor: Artisan Furniture
   Product Type: Office Desk
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0651/8793/8523/files/23b0a84c-90d2-4ab8-ac19-b6f3cfd0f6e4.png?v=1791877925
   Price: R 1,050.00 ZAR
-- [Coffee Table with White/Metal legs CT-26](https://www.artisansa.co.za/products/coffee-table-white-metal-legs-ct-26): Material MDF tabletop + spray-coated iron frame Carton size 61*61*5
-  Updated: 2026-12-11T01:00:27Z
-  Vendor: Artisan Furniture
-  Product Type: Coffee Tables
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0651/8793/8523/files/11_a03cb464-18ce-4476-9e8e-c1087eebd941.jpg?v=1778034540
-  Price: R 509.00 ZAR
 - [Detachable Clothing Rack for Laundry Drying - Easy Setup](https://www.artisansa.co.za/products/detachable-clothing-rack-for-laundry-drying): Discover our Detachable Clothing Rack for Laundry Drying, designed for easy assembly and sturdy support, perfect for hanging your clothes without the hassle.
-  Updated: 2026-12-13T16:18:46Z
+  Updated: 2026-12-17T07:55:27Z
   Vendor: Artisan SA
   Product Type: Clothes Rail
   Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0651/8793/8523/files/2cbadd00-f232-48f3-a726-7adc25cb1620.png?v=1790070546
+  Image: https://cdn.shopify.com/s/files/1/0651/8793/8523/files/detachable-clothing-rack-laundry-drying-sturdy-galvanized-pipe-garment-storage.png?v=1797385435
   Price: R 321.00 ZAR
 - [Ergonomic Mesh Office Chair with Recline | Artisan SA](https://www.artisansa.co.za/products/ergonomic-office-chair-gamer-chair-home-recliner-gaming-chair-mesh-back-black): Breathable mesh office chair with 90–135° recline, adjustable height, padded seat and 5-wheel base. 100kg capacity. Black.
-  Updated: 2026-12-08T10:03:45Z
+  Updated: 2026-12-18T07:07:06Z
   Vendor: Artisan Furniture
   Product Type: Office Chair
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0651/8793/8523/files/9345956b-cd78-4d87-86ed-ed1a083e941e.png?v=1790070529
   Price: R 1,299.00 ZAR
-- [Compact Computer Desk with 6 Shelves | Home Office | South Africa](https://www.artisansa.co.za/products/computer-desk-student-table-sd-24-grey-wood): Compact computer desk with 6 open shelves, MDF top & metal frame. Perfect for study, gaming or WFH. 156 in stock. Delivered across South Africa from R1,069.
-  Updated: 2026-12-08T10:03:49Z
+- [ergonomic office chair | Adjustable Mesh Desk Chair | Artisan SA](https://www.artisansa.co.za/products/ergonomic-office-chair-cr-w1): Shop the ergonomic office chair with adjustable headrest, breathable mesh, and 180kg capacity, ideal for long work sessions.
+  Updated: 2026-12-18T07:06:58Z
   Vendor: Artisan SA
-  Product Type: Office Desk
+  Product Type: 
   Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0651/8793/8523/files/bdf5bf92-27ba-42e8-9312-079a06906310.png?v=1790070458
-  Price: R 1,049.00 ZAR
+  Image: https://cdn.shopify.com/s/files/1/0651/8793/8523/files/CR-W01_20_4.jpg?v=1778034198
+  - [Gray](https://www.artisansa.co.za/products/ergonomic-office-chair-cr-w1?variant=48025200918747)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0651/8793/8523/files/CR-W01_20_4.jpg?v=1778034198
+    Price: R 1,292.00 ZAR
+  - [Black](https://www.artisansa.co.za/products/ergonomic-office-chair-cr-w1?variant=48025200951515)
+    Availability: Not Available
+    Image: https://cdn.shopify.com/s/files/1/0651/8793/8523/files/CR-W01_20_1.jpg?v=1778034226
+    Price: R 1,292.00 ZAR
 - [Black 5-Drawer Fabric Storage Cabinet and TV Stand](https://www.artisansa.co.za/products/storage-cabinet-5-drawers-tv-stand-ot-119-black): Black 5-drawer fabric storage cabinet with a 100cm top, steel frame and adjustable feet. Use it as a low TV stand or organiser in bedrooms and lounges.
-  Updated: 2026-12-08T10:03:54Z
+  Updated: 2026-12-18T07:07:07Z
   Vendor: Artisan SA
   Product Type: Storage Cabinet
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0651/8793/8523/files/8c93dc61-9061-4f51-b1db-680d4dcd05bb_f13fcf22-cf28-4436-9b16-467ca8835762.png?v=1792721264
   Price: R 889.00 ZAR
 - [Rustic 4-Drawer Storage Cabinet with Double Shelf](https://www.artisansa.co.za/products/4-drawers-storage-cabinet-ot-120): Rustic 4-drawer storage cabinet with two open shelves, fabric drawers, MDF top and metal frame. 40 × 30 × 85cm for bedrooms and small spaces.
-  Updated: 2026-12-08T10:03:57Z
+  Updated: 2026-12-18T07:07:06Z
   Vendor: Artisan SA
   Product Type: Storage Cabinet
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0651/8793/8523/files/6ae0f609-e2c3-49d4-9f0d-e7037e948444.png?v=1791877919
   Price: R 789.00 ZAR
 - [Black L Shaped Computer Gaming Desk Artisan SA](https://www.artisansa.co.za/products/computer-desk-work-gaming-desk-sd-23-black): Create a corner workstation with a black L shaped desk, raised monitor shelf, two accessory hooks and adjustable feet. Shop Artisan SA South Africa.
-  Updated: 2026-12-08T10:03:37Z
+  Updated: 2026-12-18T07:07:04Z
   Vendor: Artisan SA
   Product Type: Computer Desk
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0651/8793/8523/files/a26cbfd7-b72c-406b-b806-b0bf915af12b.png?v=1791877893
   Price: R 1,439.00 ZAR
 - [140cm Y Frame TV Stand with Fabric Drawer Artisan SA](https://www.artisansa.co.za/products/y-frame-tv-stand): Create a distinctive media setup with a 140cm rustic Y frame TV stand, two tone top, fabric drawer and open shelves. Shop Artisan SA South Africa.
-  Updated: 2026-12-11T03:18:36Z
+  Updated: 2026-12-18T07:07:02Z
   Vendor: Artisan SA
   Product Type: TV Stand
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0651/8793/8523/files/71170819-9cce-46e5-b895-868b0b3c1432.png?v=1790070438
   Price: R 1,039.00 ZAR
 - [100cm Compact Computer Desk Rustic Artisan SA](https://www.artisansa.co.za/products/computer-desk-student-table-sd-12-berlin-rustic): Set up a study corner with a 100cm compact computer desk, rustic wood-look MDF top and black steel frame. 50cm deep. Shop Artisan SA South Africa.
-  Updated: 2026-12-08T10:03:35Z
+  Updated: 2026-12-18T07:07:06Z
   Vendor: Artisan SA
   Product Type: Computer Desk
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0651/8793/8523/files/d8480399-c572-464c-b2c0-ab9310e992f6.png?v=1791877886
   Price: R 599.00 ZAR
 - [Black Coffee Table with Open Shelf and Metal Frame](https://www.artisansa.co.za/products/coffee-table-sofa-side-table-ct-112-black): Black coffee table with open shelf, metal slat detailing and sturdy frame. 120 × 60 × 45cm MDF table for South African lounges and offices.
-  Updated: 2026-12-11T15:51:36Z
+  Updated: 2026-12-18T07:07:02Z
   Vendor: Artisan SA
   Product Type: Coffee Table
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0651/8793/8523/files/66d5af6c-b734-4366-b663-2d7290006866.png?v=1791877849
   Price: R 960.00 ZAR
 - [160cm Rustic TV Stand with Fabric Drawers Artisan SA](https://www.artisansa.co.za/products/tv-stand-media-console-with-storage-shelves-tv-17-berlin-rustic): Organise your lounge with a 160cm rustic TV stand, two fabric drawers, a central equipment shelf and open side storage. Shop Artisan SA South Africa.
-  Updated: 2026-12-08T10:03:50Z
+  Updated: 2026-12-18T07:07:07Z
   Vendor: Artisan SA
   Product Type: TV Stands & Media Consoles
   Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0651/8793/8523/files/c4b7634d-c6da-4217-b1e7-c44cca5b60fc.png?v=1790070393
+  Image: https://cdn.shopify.com/s/files/1/0651/8793/8523/files/160cm-rustic-tv-stand-with-fabric-drawers-and-open-shelves-industrial-design-home-furniture.png?v=1797388052
   Price: R 1,039.00 ZAR
 - [Console Table with Drawers South Africa | Artisan SA](https://www.artisansa.co.za/products/fabric-drawer-console-table): 120cm slim console table with 3 fabric drawers & open shelf. 30cm deep, flatpack assembly. Perfect for SA entryways. Shop now at Artisan SA.
-  Updated: 2026-12-08T10:03:33Z
+  Updated: 2026-12-18T07:07:03Z
   Vendor: Artisan SA
   Product Type: Console Table
   Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0651/8793/8523/files/a5d42303-3f3f-4c75-b64e-e9e4e82f5ce4_979862a3-6f44-4db2-a5b4-4a3edbb1f8d2.png?v=1791877803
+  Image: https://cdn.shopify.com/s/files/1/0651/8793/8523/files/120cm-fabric-drawer-console-table-slim-storage-south-africa-home-hallway-living-room.png?v=1797388158
   Price: R 929.00 ZAR
-- [110cm Coffee Table with Fabric Drawers Artisan SA](https://www.artisansa.co.za/products/coffee-table-side-table-ct-113-berlin-rustic): Keep lounge essentials organised with a 110cm rustic coffee table, two fabric drawers accessible from either side and an open shelf. Shop Artisan SA.
-  Updated: 2026-12-11T03:18:36Z
-  Vendor: Artisan SA
-  Product Type: Coffee Table
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0651/8793/8523/files/7118a2d8-22bd-4c49-979c-bdc706c1fa9c.png?v=1791877771
-  Price: R 819.00 ZAR
 - [110cm Rustic Coffee Table with Shelf Artisan SA](https://www.artisansa.co.za/products/industrial-rustic-coffee-table): Bring rustic style to your lounge with a 110cm coffee table, open lower shelf and black X frame. Wood-look MDF surfaces. Shop Artisan SA South Africa.
-  Updated: 2026-11-30T09:38:51Z
+  Updated: 2026-12-18T07:07:03Z
   Vendor: Artisan SA
   Product Type: Coffee Tables
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0651/8793/8523/files/4_9f517254-a30f-4fcf-8167-599e7d4435d7.jpg?v=1778033314
   Price: R 930.00 ZAR
 - [LED Bedside Table with 2 Drawers & Shelves | Artisan SA](https://www.artisansa.co.za/products/led-bedside-table-2-drawers-open-shelves): LED bedside table with two drawers, two open shelves and three-colour USB lighting. Compact storage for South African bedrooms and apartments.
-  Updated: 2026-12-01T08:26:56Z
+  Updated: 2026-12-21T08:04:26Z
   Vendor: Artisan SA
   Product Type: Bedside Table
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0651/8793/8523/files/29917461-7987-4693-8061-b3adbf264370.png?v=1790070322
   - [Black](https://www.artisansa.co.za/products/led-bedside-table-2-drawers-open-shelves?variant=49343467028699)
-    Availability: Not Available
+    Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0651/8793/8523/files/29917461-7987-4693-8061-b3adbf264370.png?v=1790070322
     Price: R 629.00 ZAR
   - [Retro Gray](https://www.artisansa.co.za/products/led-bedside-table-2-drawers-open-shelves?variant=49343467061467)
@@ -906,106 +1034,127 @@
     Image: https://cdn.shopify.com/s/files/1/0651/8793/8523/files/6b0c2d9d-4a11-4f2e-a96f-c7b205522ca0.png?v=1790070344
     Price: R 629.00 ZAR
   - [White](https://www.artisansa.co.za/products/led-bedside-table-2-drawers-open-shelves?variant=49343467094235)
-    Availability: Not Available
+    Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0651/8793/8523/files/5ac214cd-8238-42b6-8e6d-55343f02b6bc.png?v=1790070366
     Price: R 629.00 ZAR
+- [Black RGB LED Bedside Table with 2 Drawers Artisan SA](https://www.artisansa.co.za/products/nightstand-side-end-table-led-bedside-table-bsd-06-black): Organise your bedside with a black RGB LED table, two drawers, raised display shelf and open storage. 43 × 35 × 72.5cm. Shop Artisan SA South Africa.
+  Updated: 2026-12-18T07:06:57Z
+  Vendor: Artisan SA
+  Product Type: Bedside Table
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0651/8793/8523/files/BSD-06-Black.png?v=1791877738
+  Price: R 900.00 ZAR
 - [Square Nesting Coffee Table Set with Drawer Artisan SA](https://www.artisansa.co.za/products/nesting-coffee-table-set-2-side-tables-ct-011): Two square nesting coffee tables with rounded corners, tinted glass and white sintered stone tops, black metal frames and a storage drawer. Shop Artisan SA.
-  Updated: 2026-12-08T10:03:39Z
+  Updated: 2026-12-18T07:07:02Z
   Vendor: Artisan SA
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0651/8793/8523/files/6_d96f30a7-7d8a-4432-8752-5e35eae06ffb.jpg?v=1778033127
   Price: R 1,800.00 ZAR
+- [Round Nesting Coffee Table Set with Drawer Artisan SA](https://www.artisansa.co.za/products/nesting-coffee-table-set-stone-glass): Pair a tinted glass coffee table with a white stone look drawer table. Two round nesting tables with gold tone frames for South African lounges.
+  Updated: 2026-12-18T07:06:56Z
+  Vendor: Artisan SA
+  Product Type: Coffee Table Set
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0651/8793/8523/files/82ab991a-9f07-4a20-a08e-dbd5be0050ae.png?v=1791877719
+  Price: R 1,579.00 ZAR
 - [5 Drawer Fabric Storage Chest Low Rustic Artisan SA](https://www.artisansa.co.za/products/5-drawer-storage-cabinet-ot-118): Organise clothing and accessories with a low rustic 5 drawer fabric chest. 100cm wide with an MDF top and black steel frame. Shop Artisan SA South Africa.
-  Updated: 2026-12-08T10:03:53Z
+  Updated: 2026-12-18T07:07:06Z
   Vendor: Artisan SA
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0651/8793/8523/files/2_5dd46d04-e347-4db2-bf3d-d16d2ec9f15b.jpg?v=1778033031
   Price: R 789.00 ZAR
-- [9 Drawer Fabric Chest Rustic Storage Artisan SA](https://www.artisansa.co.za/products/storage-cabinet-9-drawers-ot-117): Sort clothing and accessories with a rustic 9 drawer fabric chest. Three small and six wide drawers, MDF top and steel frame. Shop Artisan SA South Africa.
-  Updated: 2026-12-08T10:03:36Z
-  Vendor: Artisan SA
-  Product Type: Chest Of Drawers
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0651/8793/8523/files/f5d2e2dd-574c-4631-9e71-7f07f15371f8.png?v=1791877692
-  Price: R 1,069.00 ZAR
 - [120cm Computer Desk with Monitor Stand Artisan SA](https://www.artisansa.co.za/products/computer-desk-with-monitor-stand-storage-shelves): Create a tidy workspace with a 120cm rustic computer desk, raised monitor shelf and reversible side shelves. Shop home office desks at Artisan SA.
-  Updated: 2026-12-08T10:03:34Z
+  Updated: 2026-12-18T07:07:04Z
   Vendor: Artisan SA
   Product Type: Computer Desks
   Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0651/8793/8523/files/2136008e-d6f6-4109-8266-3b13f5589121.png?v=1790070253
+  Image: https://cdn.shopify.com/s/files/1/0651/8793/8523/files/120cm-computer-desk-monitor-stand-reversible-shelves-industrial-style-home-office-furniture.png?v=1797385466
   Price: R 989.00 ZAR
 - [Coffee Table with 2 Drawers 100cm Rustic Artisan SA](https://www.artisansa.co.za/products/coffee-table-with-drawers-and-storage-ct-110): Organise your lounge with a 100cm rustic coffee table featuring two drawers, an open shelf and a black metal frame. Shop Artisan SA South Africa.
-  Updated: 2026-12-11T03:18:02Z
+  Updated: 2026-12-18T07:07:05Z
   Vendor: Artisan SA
   Product Type: Coffee Table
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0651/8793/8523/files/f8cf5ce1-9610-40d1-abab-99896bf585d0.png?v=1791877653
   Price: R 1,169.00 ZAR
 - [120cm Oval Marble Look Coffee Table Artisan SA](https://www.artisansa.co.za/products/coffee-table-sofa-side-table-ct-ch07): Style your lounge with a 120cm oval marble look coffee table, curved steel base and adjustable feet. Explore colour options at Artisan SA South Africa.
-  Updated: 2026-12-08T10:03:44Z
+  Updated: 2026-12-18T07:07:08Z
   Vendor: Artisan SA
   Product Type: Coffee Tables
   Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0651/8793/8523/files/ea943d8b-1c5d-433b-8861-361933dc5b29.png?v=1791877607
+  Image: https://cdn.shopify.com/s/files/1/0651/8793/8523/files/120cm-oval-marble-look-coffee-table-with-metal-base-decorative-centerpiece-for-living-room.png?v=1797385351
   - [Brown](https://www.artisansa.co.za/products/coffee-table-sofa-side-table-ct-ch07?variant=48023817355483)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0651/8793/8523/files/imgi_103_51c48c10-fcea-40cb-acbc-b9f442293c6a.jpg?v=1791877636
+    Image: https://cdn.shopify.com/s/files/1/0651/8793/8523/files/120cm-oval-wooden-look-coffee-table-with-metal-base-modern-living-room-furniture.jpg?v=1797385351
     Price: R 727.00 ZAR
   - [White golden](https://www.artisansa.co.za/products/coffee-table-sofa-side-table-ct-ch07?variant=48023817388251)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0651/8793/8523/files/imgi_104_6147d724-cb1d-43d0-8cfc-969779509e07.jpg?v=1791877623
+    Image: https://cdn.shopify.com/s/files/1/0651/8793/8523/files/120cm-oval-marble-look-coffee-table-metal-base-modern-living-room-furniture.jpg?v=1797385351
     Price: R 727.00 ZAR
   - [Black](https://www.artisansa.co.za/products/coffee-table-sofa-side-table-ct-ch07?variant=48023817421019)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0651/8793/8523/files/imgi_105_b7288792-c533-4671-a448-f6b1ac08f8e0.jpg?v=1791877625
+    Image: https://cdn.shopify.com/s/files/1/0651/8793/8523/files/120cm-oval-marble-look-coffee-table-with-metal-base-modern-lounge-furniture.jpg?v=1797385351
     Price: R 727.00 ZAR
   - [Grey](https://www.artisansa.co.za/products/coffee-table-sofa-side-table-ct-ch07?variant=48023817453787)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0651/8793/8523/files/imgi_106_ad6aafdc-3fb8-462a-b9c1-6583eaeedfd9.jpg?v=1791877629
+    Image: https://cdn.shopify.com/s/files/1/0651/8793/8523/files/120cm-oval-marble-look-coffee-table-with-metal-base-modern-living-room-furniture.jpg?v=1797385351
     Price: R 727.00 ZAR
   - [Black Golden](https://www.artisansa.co.za/products/coffee-table-sofa-side-table-ct-ch07?variant=50610297536731)
     Availability: Not Available
-    Image: https://cdn.shopify.com/s/files/1/0651/8793/8523/files/ea943d8b-1c5d-433b-8861-361933dc5b29.png?v=1791877607
+    Image: https://cdn.shopify.com/s/files/1/0651/8793/8523/files/120cm-oval-marble-look-coffee-table-with-metal-base-decorative-centerpiece-for-living-room.png?v=1797385351
     Price: R 727.00 ZAR
 - [Industrial Bookcase with Staggered Shelves Artisan SA](https://www.artisansa.co.za/products/bookcase-industrial-storage-rack-shelf-sf-01): Arrange books, plants and decor in mixed-height compartments with this rustic industrial bookcase. Black metal frame. Shop Artisan SA South Africa.
-  Updated: 2026-12-11T03:18:25Z
+  Updated: 2026-12-17T07:55:37Z
   Vendor: Artisan SA
   Product Type: Bookcase
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0651/8793/8523/files/5cd6ef5e-0ba4-4a56-aaaf-a9dcfc5a018c.jpg?v=1790070151
   Price: R 969.00 ZAR
 - [Ladder Bookshelf with Fabric Storage Drawer Artisan SA](https://www.artisansa.co.za/products/4-tier-shelf-ladder-bookshelf-with-drawer): Display books and decor on three open shelves and tuck small essentials into a fabric drawer. Rustic ladder bookshelf from Artisan SA South Africa.
-  Updated: 2026-12-08T10:03:49Z
+  Updated: 2026-12-18T07:07:06Z
   Vendor: Artisan SA
   Product Type: Bookcase
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0651/8793/8523/files/2_22ca09d0-7a4a-434b-b1fb-ffd9f973ce64.jpg?v=1778032297
   Price: R 675.00 ZAR
+- [Modern 3-Drawer Bedside Table BST-01 | Artisan SA](https://www.artisansa.co.za/products/modern-3-drawer-side-table-bst-01): Shop the BST-01 modern bedside table with 3 drawers, glossy finish and gold handles. Compact bedroom storage in two finishes with local SA stock.
+  Updated: 2026-12-18T07:06:58Z
+  Vendor: Artisan SA
+  Product Type: Nightstands & Bedside Tables
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0651/8793/8523/files/4_88770d9c-cf9b-49f0-b629-b3f9b950614e.jpg?v=1778032234
+  - [Wht Oak](https://www.artisansa.co.za/products/modern-3-drawer-side-table-bst-01?variant=48024046043355)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0651/8793/8523/files/8_68e35a37-ac56-40ac-b132-6202daa2f770.jpg?v=1778032264
+    Price: R 566.00 ZAR
+  - [charcol](https://www.artisansa.co.za/products/modern-3-drawer-side-table-bst-01?variant=48024046076123)
+    Availability: Not Available
+    Image: https://cdn.shopify.com/s/files/1/0651/8793/8523/files/1_c0adfeab-c7d3-453c-abac-6fa7452e33b3.jpg?v=1778032294
+    Price: R 566.00 ZAR
 - [4 Tier Folding Bookshelf with Metal Frame Artisan SA](https://www.artisansa.co.za/products/storage-shelves-foldable-bookshelf-bs-03): Display books and decor on a rustic 4 tier folding bookshelf with a black metal frame. Slim 60 x 27 x 125cm design. Shop Artisan SA South Africa.
-  Updated: 2026-11-24T04:28:49Z
+  Updated: 2026-12-17T07:55:38Z
   Vendor: Artisan SA
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0651/8793/8523/files/2_c2adacad-a04a-4319-8f68-a2c2c2b4b12f.jpg?v=1786441664
   Price: R 1,020.00 ZAR
 - [Kitchen Storage Rack with Cabinet and Baskets](https://www.artisansa.co.za/products/storage-rack-kitchen-shelf-ot-114): Organise your kitchen with a 100cm storage rack, open shelves, three wire baskets and a two-door cabinet. Wood-grain finish. Artisan SA, South Africa.
-  Updated: 2026-12-03T06:42:58Z
+  Updated: 2026-12-18T07:07:07Z
   Vendor: Artisan SA
   Product Type: Kitchen Storage Rack
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0651/8793/8523/files/5_9eb4c7cf-369b-4fab-b142-09b7d34b97f8.jpg?v=1778032138
   Price: R 1,119.00 ZAR
 - [Coffee Table Lift Top Side Table CT-007 | Premium Furniture - Artisan SA](https://www.artisansa.co.za/products/coffee-table-lift-top-side-table-ct-007): Discover the Coffee Table Lift Top Side Table CT-007 at Artisan SA. Elevate your space with our premium design and high-quality materials. Shop now for fast shipping in SA.
-  Updated: 2026-12-03T06:42:38Z
+  Updated: 2026-12-18T07:07:06Z
   Vendor: Artisan SA
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0651/8793/8523/files/a12_e1fc3873-629e-49a4-ae4e-a925fc8c2e6e.jpg?v=1778032041
   - [Antique Wood](https://www.artisansa.co.za/products/coffee-table-lift-top-side-table-ct-007?variant=48024154702043)
-    Availability: Available
+    Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/0651/8793/8523/files/a12_e1fc3873-629e-49a4-ae4e-a925fc8c2e6e.jpg?v=1778032041
     Price: R 1,126.00 ZAR
   - [Black](https://www.artisansa.co.za/products/coffee-table-lift-top-side-table-ct-007?variant=48024154734811)
@@ -1013,41 +1162,66 @@
     Image: https://cdn.shopify.com/s/files/1/0651/8793/8523/files/2_5752ec1b-87f5-4e47-8683-1e06a925ed71.jpg?v=1778032108
     Price: R 1,126.00 ZAR
 - [White 3 Door Wardrobe 120cm with Shelves Artisan SA](https://www.artisansa.co.za/products/3-door-wardrobe-clothes-closet-wd-117): Organise clothes with a 120cm white 3 door wardrobe featuring a hanging rail, upper storage and five side compartments. Shop Artisan SA South Africa.
-  Updated: 2026-12-11T07:41:46Z
+  Updated: 2026-12-21T08:03:37Z
   Vendor: Artisan SA
   Product Type: Wardrobes & Cupboards
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0651/8793/8523/files/WD-117.png?v=1790070127
   Price: R 2,499.00 ZAR
 - [Slim 4 Drawer Fabric Storage Cabinet Artisan SA](https://www.artisansa.co.za/products/4-drawers-storage-cabinet-ot-104): Add compact bedroom storage with a rustic 4 drawer fabric cabinet, black metal frame and MDF top. 40 x 30 x 90cm. Shop Artisan SA South Africa.
-  Updated: 2026-12-08T10:03:53Z
+  Updated: 2026-12-18T07:07:02Z
   Vendor: Artisan SA
   Product Type: Storage Cabinet
   Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0651/8793/8523/files/627396d6-db0a-4615-ba59-c6cc914efd58.png?v=1791877518
+  Image: https://cdn.shopify.com/s/files/1/0651/8793/8523/files/slim-rustic-4-drawer-fabric-storage-cabinet-industrial-style-brown-and-black.png?v=1797387950
   Price: R 619.00 ZAR
+- [C Shaped Sofa Side Table with Lockable Wheels Artisan SA](https://www.artisansa.co.za/products/side-end-table-coffee-table-bedside-table-ot-115): Keep drinks and reading essentials close with a rustic C shaped sofa side table on lockable wheels. 50 x 35 x 60cm. Shop Artisan SA South Africa.
+  Updated: 2026-12-18T07:06:59Z
+  Vendor: Artisan SA
+  Product Type: 
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0651/8793/8523/files/5_30b0ec86-1780-4a70-81d3-54b456d2b7d4.jpg?v=1778031213
+  Price: R 390.00 ZAR
 - [L Shaped Gaming Desk with Monitor Shelf](https://www.artisansa.co.za/products/computer-desk-work-gaming-desk-od-59): Create a corner workspace with an L shaped computer gaming desk, raised monitor shelf and black finish with red trim. Shop Artisan SA South Africa.
-  Updated: 2026-12-08T10:04:27Z
+  Updated: 2026-12-18T07:07:04Z
   Vendor: Artisan SA
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0651/8793/8523/files/OD-59_20_19.jpg?v=1778031088
   Price: R 1,539.00 ZAR
 - [Oval Side Table with Storage and Sliding Doors Artisan SA](https://www.artisansa.co.za/products/round-side-table-with-storage): Keep bedside or sofa essentials tidy with an oval side table, sliding doors and two storage levels. Wood grain finish and black legs from Artisan SA.
-  Updated: 2026-12-13T00:03:21Z
+  Updated: 2026-12-18T07:07:02Z
   Vendor: Artisan SA
   Product Type: Oval Side Table
   Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0651/8793/8523/files/36783355-66e5-4704-bfde-403adb89ea1e.png?v=1780389218
+  Image: https://cdn.shopify.com/s/files/1/0651/8793/8523/files/oval-side-table-storage-sliding-doors-wood-grain-black-metal-handles_1.png?v=1797388024
   Price: R 1,119.00 ZAR
+- [Set of 2 Bedside Tables with 3 Drawers](https://www.artisansa.co.za/products/3-drawer-bedside-table-set-of-2-gold-handles): Set of 2 matching bedside tables with 3 drawers each, gold handles and a compact MDF design. Each table measures 38 × 36 × 56cm.
+  Updated: 2026-12-18T07:06:57Z
+  Vendor: Artisan SA
+  Product Type: Bedside Table Set
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0651/8793/8523/files/b87add96-edb0-44a7-a70e-4ffd89a942f8.png?v=1780389206
+  - [WHT OAK](https://www.artisansa.co.za/products/3-drawer-bedside-table-set-of-2-gold-handles?variant=48729088852187)
+    Availability: Not Available
+    Image: https://cdn.shopify.com/s/files/1/0651/8793/8523/files/b87add96-edb0-44a7-a70e-4ffd89a942f8.png?v=1780389206
+    Price: R 1,139.00 ZAR
+  - [Brown](https://www.artisansa.co.za/products/3-drawer-bedside-table-set-of-2-gold-handles?variant=48729088884955)
+    Availability: Not Available
+    Image: https://cdn.shopify.com/s/files/1/0651/8793/8523/files/a13_27c087f0-6b01-4154-8df1-e5886543b03d.jpg?v=1778030922
+    Price: R 1,139.00 ZAR
+  - [Grey](https://www.artisansa.co.za/products/3-drawer-bedside-table-set-of-2-gold-handles?variant=48729088917723)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0651/8793/8523/files/2_f2e3fc89-d26b-419f-afb4-3240c835d768.jpg?v=1778030933
+    Price: R 1,139.00 ZAR
 - [LED Bedside Tables Set of 2 | Artisan SA](https://www.artisansa.co.za/products/modern-led-pedestal-with-open-shelf-set-of-2): Shop a set of 2 LED bedside tables with 2 drawers, open shelf and USB light on each table. White or Grey finishes with local South African stock.
-  Updated: 2026-12-03T11:50:05Z
+  Updated: 2026-12-21T10:48:06Z
   Vendor: Artisan SA
   Product Type: Nightstands & Bedside Tables
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0651/8793/8523/files/b4f5089e-e163-4829-8898-d804264e1ba4.png?v=1780389199
   - [White](https://www.artisansa.co.za/products/modern-led-pedestal-with-open-shelf-set-of-2?variant=48741513396443)
-    Availability: Not Available
+    Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0651/8793/8523/files/b4f5089e-e163-4829-8898-d804264e1ba4.png?v=1780389199
     Price: R 1,519.00 ZAR
   - [Grey](https://www.artisansa.co.za/products/modern-led-pedestal-with-open-shelf-set-of-2?variant=48741513429211)
@@ -1055,21 +1229,39 @@
     Image: https://cdn.shopify.com/s/files/1/0651/8793/8523/files/imgi_4_s-zoom_a9073445-f151-4e85-8d28-6f3ffc38d421.jpg?v=1778030811
     Price: R 1,519.00 ZAR
 - [Slim Rustic Shoe Cabinet with 2 Tilt Out Drawers Artisan SA](https://www.artisansa.co.za/products/rustic-tilt-out-shoe-cabinet-with-2-drawers): Tidy your hallway with an 80cm rustic shoe cabinet, two tilt out drawers and adjustable dividers. Slim 24cm depth from Artisan SA South Africa.
-  Updated: 2026-12-13T23:48:34Z
+  Updated: 2026-12-17T07:55:45Z
   Vendor: Artisan SA
   Product Type: Shoe Cabinets
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0651/8793/8523/files/4d4c4a6d-c798-4939-8334-a3274a61505d.png?v=1780389193
   Price: R 1,889.00 ZAR
 - [Boho Rattan Look Storage Cabinet with Shelves | Artisan SA](https://www.artisansa.co.za/products/boho-rattan-storage-cabinet-buffet-sideboard-artisansa): Add compact storage to your lounge or hallway with this 80cm cabinet, featuring rattan-look doors, adjustable shelves and an open lower shelf.
-  Updated: 2026-12-03T06:42:58Z
+  Updated: 2026-12-17T07:55:45Z
   Vendor: Artisan SA
   Product Type: Sideboards & Buffets
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0651/8793/8523/files/e0450e22-6bbc-41b6-b034-893e1b6bae46.png?v=1780389184
   Price: R 1,699.00 ZAR
+- [2-Drawer Bedside Tables Set of 2 | Artisan SA](https://www.artisansa.co.za/products/white-bedside-table-with-drawers-set-of-2): Shop a set of 2 bedside tables with 2 drawers, open storage and crystal-style handles. Black, Grey or White with local South African stock.
+  Updated: 2026-12-19T00:05:25Z
+  Vendor: Artisan SA
+  Product Type: Nightstands & Bedside Tables
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0651/8793/8523/files/3f94c528-729d-498b-ba5b-b40322dafd5a.png?v=1780389052
+  - [Black](https://www.artisansa.co.za/products/white-bedside-table-with-drawers-set-of-2?variant=48748610683099)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0651/8793/8523/files/9_5759180f-54b0-46ff-9d65-b5f978171897.jpg?v=1780389116
+    Price: R 1,449.00 ZAR
+  - [Grey](https://www.artisansa.co.za/products/white-bedside-table-with-drawers-set-of-2?variant=48748610650331)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0651/8793/8523/files/a2_2425e2fd-9c5b-4198-a419-89d7b1750d06.jpg?v=1780389082
+    Price: R 1,449.00 ZAR
+  - [White](https://www.artisansa.co.za/products/white-bedside-table-with-drawers-set-of-2?variant=48748610617563)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0651/8793/8523/files/b5_f0b2d095-8796-4503-aeb6-0da3fbfc7e00.jpg?v=1780389056
+    Price: R 1,449.00 ZAR
 - [RGB LED Bedside Tables Set of 2 | Artisan SA](https://www.artisansa.co.za/products/modern-led-bedside-table-with-drawers-set-of-2): Shop a set of 2 RGB LED bedside tables with drawers, open shelves, remote and app control. White or Grey Oak with local South African stock.
-  Updated: 2026-11-30T09:38:56Z
+  Updated: 2026-12-18T12:19:05Z
   Vendor: Artisan SA
   Product Type: Nightstands & Bedside Tables
   Availability: Available
@@ -1079,18 +1271,18 @@
     Image: https://cdn.shopify.com/s/files/1/0651/8793/8523/files/imgi_4_s-zoom_7a6c4706-4688-4237-ab64-23e243ed3f41.jpg?v=1780389024
     Price: R 1,599.00 ZAR
   - [Gray](https://www.artisansa.co.za/products/modern-led-bedside-table-with-drawers-set-of-2?variant=48748681789659)
-    Availability: Not Available
+    Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0651/8793/8523/files/imgi_4_s-zoom_1.jpg?v=1780389035
     Price: R 1,599.00 ZAR
 - [120cm Oval Black Marble Look Coffee Table Artisan SA](https://www.artisansa.co.za/products/oval-black-marble-coffee-table): Style your lounge with a 120cm oval coffee table in a black marble look. White veining, black steel base and adjustable feet from Artisan SA South Africa.
-  Updated: 2026-12-13T00:03:21Z
+  Updated: 2026-12-18T07:07:02Z
   Vendor: Artisan SA
   Product Type: Coffee Tables
   Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0651/8793/8523/files/ba10b547-c59e-4b22-b3c0-43e4be3326eb.png?v=1780388992
+  Image: https://cdn.shopify.com/s/files/1/0651/8793/8523/files/120cm-oval-black-marble-look-coffee-table-modern-lounge-centerpiece-interior-design-decor.png?v=1797388220
   Price: R 939.00 ZAR
 - [100cm Folding Computer Desk for Home Office Artisan SA](https://www.artisansa.co.za/products/minimalist-computer-desk-with-x-frame-design): Make room for work or study with a 100cm folding computer desk. Compact 45cm depth, black metal frame and three finishes from Artisan SA South Africa.
-  Updated: 2026-12-08T20:39:43Z
+  Updated: 2026-12-18T07:07:06Z
   Vendor: Artisan SA
   Product Type: Computer Desks
   Availability: Available
@@ -1108,21 +1300,21 @@
     Image: https://cdn.shopify.com/s/files/1/0651/8793/8523/files/Burning1_052d63f9-be09-47df-b1c9-ffb41517221f.png?v=1791877433
     Price: R 609.00 ZAR
 - [120cm Bar Table Set with 4 Stools Artisan SA](https://www.artisansa.co.za/products/bar-table-and-stools-set): Create a breakfast corner with a 120cm bar table and 4 stools. Rustic wood look, black metal frames and footrests from Artisan SA South Africa.
-  Updated: 2026-12-11T06:35:26Z
+  Updated: 2026-12-18T07:07:06Z
   Vendor: Artisan SA
   Product Type: Bar Tables & Stools
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0651/8793/8523/files/dda2b320-e9ce-4d39-bf2c-c7a18d618b75.png?v=1791877365
   Price: R 1,619.00 ZAR
 - [Black 5 Drawer Bedside Cabinet on Wheels Artisan SA](https://www.artisansa.co.za/products/black-bedside-table-with-drawers): Organise bedside essentials or desk supplies with a black 5 drawer cabinet on wheels. Wood grain finish and recessed handles from Artisan SA South Africa.
-  Updated: 2026-11-19T09:55:35Z
+  Updated: 2026-12-18T07:07:06Z
   Vendor: Artisan SA
   Product Type: Nightstands
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0651/8793/8523/files/d1b9106a-4f22-4851-b8c4-35971a571bbe.png?v=1780388845
   Price: R 1,509.00 ZAR
 - [Manual Recliner: Elevate Your Relaxation Experience](https://www.artisansa.co.za/products/manual-recliner-chair): Upgrade your living room with our Manual Recliner Chair. Features 160° reclining, 200kg support, and premium faux leather. Local SA stock.
-  Updated: 2026-12-03T12:50:22Z
+  Updated: 2026-12-21T04:00:11Z
   Vendor: Artisan SA
   Product Type: 
   Availability: Available
@@ -1136,88 +1328,95 @@
     Image: https://cdn.shopify.com/s/files/1/0651/8793/8523/files/31830e1f-cc7b-41f8-be20-8c1a970e04a1.jpg?v=1780388767
     Price: R 2,809.00 ZAR
 - [Farmhouse TV Stand with Sliding Barn Doors | Artisan SA](https://www.artisansa.co.za/products/farmhouse-sliding-tv-stand): Farmhouse TV stand with sliding barn doors, adjustable shelves and 150kg capacity. 137cm wide, suits TVs up to 60 inches. Shop in South Africa.
-  Updated: 2026-12-11T03:18:02Z
+  Updated: 2026-12-18T07:07:06Z
   Vendor: Artisan SA
   Product Type: TV Stand
   Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0651/8793/8523/files/5_3_b04288ac-9441-401c-82b1-a6b84cfb87c4.jpg?v=1778207968
+  Image: https://cdn.shopify.com/s/files/1/0651/8793/8523/files/farmhouse-tv-stand-sliding-barn-doors-white-storage-furniture-for-lounge-dining-area-south-africa.jpg?v=1797388087
   - [White](https://www.artisansa.co.za/products/farmhouse-sliding-tv-stand?variant=48751668723931)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0651/8793/8523/files/5_3_b04288ac-9441-401c-82b1-a6b84cfb87c4.jpg?v=1778207968
+    Image: https://cdn.shopify.com/s/files/1/0651/8793/8523/files/farmhouse-tv-stand-sliding-barn-doors-white-storage-furniture-for-lounge-dining-area-south-africa.jpg?v=1797388087
     Price: R 2,069.00 ZAR
   - [Brown](https://www.artisansa.co.za/products/farmhouse-sliding-tv-stand?variant=48751668658395)
     Availability: Not Available
-    Image: https://cdn.shopify.com/s/files/1/0651/8793/8523/files/imgi_4_s-zoom_e6e2411f-7bb0-4e57-8f44-b4f3a4dbb268.jpg?v=1778207962
+    Image: https://cdn.shopify.com/s/files/1/0651/8793/8523/files/farmhouse-tv-stand-with-sliding-barn-doors-wooden-living-room-storage-137cm-south-africa.jpg?v=1797388092
     Price: R 2,069.00 ZAR
   - [Grey](https://www.artisansa.co.za/products/farmhouse-sliding-tv-stand?variant=48751668691163)
     Availability: Not Available
-    Image: https://cdn.shopify.com/s/files/1/0651/8793/8523/files/imgi_4_s-zoom_1_b1a70e05-5638-4bd5-972b-601372253959.jpg?v=1778207964
+    Image: https://cdn.shopify.com/s/files/1/0651/8793/8523/files/farmhouse-tv-stand-sliding-barn-doors-rustic-137cm-storage-living-room-furniture.jpg?v=1797388092
     Price: R 2,069.00 ZAR
 - [LED Dressing Table with Mirror and Storage Stool](https://www.artisansa.co.za/products/led-dressing-table-with-mirror-and-stool): LED dressing table with mirror, storage stool, two fluted drawers, transparent top and charging ports. Create your beauty corner with Artisan SA South Africa.
-  Updated: 2026-12-13T19:39:36Z
+  Updated: 2026-12-18T12:19:05Z
   Vendor: Artisan SA
   Product Type: Dressing Table
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0651/8793/8523/files/77aa6c64-b87b-4b1e-a642-686a0044f1b9.png?v=1791877357
   Price: R 2,479.00 ZAR
 - [LED Dressing Table with Mirror and Charging Artisan SA](https://www.artisansa.co.za/products/led-vanity-desk-with-charging-station-rgb-glass-top-dr-17): Organise your beauty routine with an LED dressing table, mirror, RGB lighting, two drawers and USB charging. Shop Artisan SA in South Africa.
-  Updated: 2026-12-08T10:03:47Z
+  Updated: 2026-12-21T19:41:12Z
   Vendor: Artisan SA
   Product Type: Dressing Table
   Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0651/8793/8523/files/51da8240-a7b3-4df6-a294-996e4446969d.jpg?v=1785376520
+  Image: https://cdn.shopify.com/s/files/1/0651/8793/8523/files/White_vanity_table_warm_light_pure_white_product_photo.png?v=1797838841
   Price: R 2,749.00 ZAR
 - [Rustic Lift Top Storage Trunk Bench Artisan SA](https://www.artisansa.co.za/products/rustic-storage-trunk-shoe-bench): Rustic grey wood look storage trunk with a lift top lid, slatted front and bench seat. 80.3cm wide with 100kg capacity. Shop Artisan SA South Africa.
-  Updated: 2026-12-08T10:03:44Z
+  Updated: 2026-12-18T07:06:56Z
   Vendor: Artisan SA
   Product Type: Storage Cabinet
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0651/8793/8523/files/c945828b-9f26-4e04-994f-6db2e831bfa3.png?v=1780388674
   Price: R 1,079.00 ZAR
 - [Shoe Bench with Lift Top Storage and Cushion Artisan SA](https://www.artisansa.co.za/products/rustic-shoe-storage-bench-cushion): Rustic shoe bench with a padded lift top, hidden storage, two shoe shelves and a tall boot compartment. 80.8cm wide. Shop Artisan SA in South Africa.
-  Updated: 2026-11-30T09:38:56Z
+  Updated: 2026-12-17T07:55:50Z
   Vendor: Artisan SA
   Product Type: Shoe Storage
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0651/8793/8523/files/66040826-67e1-4984-a7d7-0eef2c1540ef.png?v=1780388614
   Price: R 1,029.00 ZAR
 - [10 Cubby Shoe Bench with Cushion and Adjustable Shelves](https://www.artisansa.co.za/products/10-cubby-shoe-storage-bench-cushion): Sit down to change shoes with a cushioned 10 cubby shoe bench. Adjustable side shelves and a washable cushion cover. 90.5cm wide. Artisan SA South Africa.
-  Updated: 2026-12-08T10:03:46Z
+  Updated: 2026-12-18T07:07:06Z
   Vendor: Artisan SA
   Product Type: Shoe Storage
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0651/8793/8523/files/1dede4e5-549e-41fc-a414-5661fcaf369f.png?v=1780388555
   Price: R 1,119.00 ZAR
 - [Boho 3 Door Shoe Cabinet with Adjustable Shelves Artisan SA](https://www.artisansa.co.za/products/boho-3-door-shoe-cabinet-sideboard): Organise your entryway with a boho 3 door shoe cabinet, adjustable shelves, gold tone handles and a raised edge top. 120.5cm wide. Artisan SA South Africa.
-  Updated: 2026-12-13T23:48:33Z
+  Updated: 2026-12-17T07:55:51Z
   Vendor: Artisan SA
   Product Type: Shoe Storage
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0651/8793/8523/files/boho-3-door-shoe-cabinet-freestanding-storage-sideboard-rustic-farmhouse-organization.png?v=1788404024
   Price: R 2,629.00 ZAR
+- [Double Hammock with Steel Stand and Carry Bag Artisan SA](https://www.artisansa.co.za/products/double-hammock-steel-stand-bag): Relax in a striped double hammock with a freestanding steel stand and carry bag. No trees needed. 200kg total capacity. Shop Artisan SA in South Africa.
+  Updated: 2026-12-18T07:07:01Z
+  Vendor: Artisan SA
+  Product Type: outdoor
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0651/8793/8523/files/double-hammock-with-steel-stand-and-carrying-bag-brazilian-stripes-outdoor-relaxation.png?v=1788403981
+  Price: R 1,049.00 ZAR
 - [Heavy-Duty Folding Camping Chair | ArtisanSA](https://www.artisansa.co.za/products/heavy-duty-folding-camping-chair-with-cup-holder-travel-bag): Enjoy the outdoors with the ArtisanSA Heavy-Duty Folding Camping Chair. Supports up to 150kg, features a waterproof seat, cup holder, and portable travel bag.
-  Updated: 2026-12-11T03:19:37Z
+  Updated: 2026-12-18T07:06:57Z
   Vendor: Artisan SA
   Product Type: Outdoor Chairs
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0651/8793/8523/files/heavy-duty-folding-camping-chair-portable-with-cup-holder-travel-bag-outdoor-adventures.png?v=1788403953
   Price: R 299.00 ZAR
 - [Fabric Chest of Drawers with 8 Drawers and Steel Frame](https://www.artisansa.co.za/products/fabric-8-drawer-storage-chest-ot-220): Organise clothes with 4 small and 4 wide fabric drawers, a steel frame and MDF top. Black wood look chest, 30.3cm deep. Shop Artisan SA South Africa.
-  Updated: 2026-12-11T01:00:30Z
+  Updated: 2026-12-18T07:07:07Z
   Vendor: Artisan SA
   Product Type: Storage Cabinet
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0651/8793/8523/files/artisanSA-fabric-8-drawer-storage-chest-lightweight-smart-organizational-solution.png?v=1788403933
   Price: R 1,139.00 ZAR
 - [Heavy-Duty Kitchen Baker's Rack with Wood Top | Artisan SA](https://www.artisansa.co.za/products/heavy-duty-kitchen-bakers-rack-wood-top): Kitchen baker's rack with a wood top and adjustable shelving for appliances, pantry items and prep tools. Check dimensions and product details at Artisan SA.
-  Updated: 2026-12-01T08:26:55Z
+  Updated: 2026-12-18T07:07:01Z
   Vendor: Artisan SA
   Product Type: Kitchen Organizers
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0651/8793/8523/files/heavy-duty-kitchen-bakers-rack-wood-top-organizer-storage-microwave-cart.jpg?v=1788403821
   Price: R 839.00 ZAR
 - [3-Tier Rolling Storage Cart with MDF Top | Artisan SA](https://www.artisansa.co.za/products/3-tier-rolling-storage-cart-wood-top): Three-tier rolling storage cart with an MDF top, two wire baskets and four swivel casters, including two lockable wheels. Check details at Artisan SA.
-  Updated: 2026-12-11T01:00:32Z
+  Updated: 2026-12-18T07:07:02Z
   Vendor: Artisan SA
   Product Type: Storage Cart
   Availability: Available
@@ -1231,14 +1430,14 @@
     Image: https://cdn.shopify.com/s/files/1/0651/8793/8523/files/3-tier-rolling-storage-cart-wood-top-mobile-kitchen-nursery-organizer.jpg?v=1788403788
     Price: R 309.00 ZAR
 - [White Farmhouse Tilt Out Shoe Cabinet with 2 Compartments](https://www.artisansa.co.za/products/2-tier-tilt-out-shoe-cabinet): Organise your hallway with a white farmhouse shoe cabinet, two double-layer tilt-out compartments and a raised-edge top. 80 × 24 × 100cm. Artisan SA.
-  Updated: 2026-12-03T06:43:01Z
+  Updated: 2026-12-18T07:07:02Z
   Vendor: Artisan SA
   Product Type: Shoe Cabinets
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0651/8793/8523/files/classic-white-farmhouse-2-tier-tilt-out-shoe-cabinet-entryway-organization-storage.png?v=1788403735
   Price: R 1,789.00 ZAR
 - [80cm Standing Desk Converter with Keyboard Tray Artisan SA](https://www.artisansa.co.za/products/standing-desk-converter-adjustable-riser): Shop an 80cm standing desk converter in South Africa. Adjustable 15–48cm desktop riser with keyboard tray. Keep your existing desk. Choose from 3 finishes.
-  Updated: 2026-11-23T14:41:37Z
+  Updated: 2026-12-17T07:55:54Z
   Vendor: Artisan SA
   Product Type: Standing Desk Converter
   Availability: Available
@@ -1256,21 +1455,21 @@
     Image: https://cdn.shopify.com/s/files/1/0651/8793/8523/files/imgi_1_bde15ffb-8473-4412-9758-9a61fb02e652.jpg?v=1795401213
     Price: R 769.00 ZAR
 - [Farmhouse Kitchen Storage Cabinet with LED | Coffee Bar | South Africa](https://www.artisansa.co.za/products/kitchen-storage-cabinet-farmhouse-coffee-bar): Farmhouse kitchen cabinet with built-in LED, coffee bar countertop, 4-tier shelves, barn doors & 2 drawers. H190 cm. Delivered across South Africa from R2,259.
-  Updated: 2026-12-12T09:48:45Z
+  Updated: 2026-12-18T07:07:07Z
   Vendor: Artisan SA
   Product Type: Kitchen Storage
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0651/8793/8523/files/kitchen-storage-cabinet-farmhouse-coffee-bar-buffet-sideboard-wooden-shelving-unit.png?v=1788403634
   Price: R 2,119.00 ZAR
 - [Nesting Coffee Table Set | White Stone & Glass | ArtisanSA](https://www.artisansa.co.za/products/nesting-coffee-table-set-white-stone-and-glass): Upgrade your living room with our Nesting Coffee Table Set. Features a white sintered stone top, tempered glass, and a hidden storage drawer. Shop local ZA stock!
-  Updated: 2026-12-13T23:48:33Z
+  Updated: 2026-12-18T07:06:58Z
   Vendor: Artisan SA
   Product Type: Coffee Tables
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0651/8793/8523/files/artisanSA-nesting-coffee-table-set-white-stone-glass-modern-living-room-furniture-south-africa.png?v=1788403547
   Price: R 1,389.00 ZAR
 - [Wooden Coat Rack | Adjustable Tree Stand | ArtisanSA](https://www.artisansa.co.za/products/wooden-coat-rack-8-hooks-adjustable-stand): Keep your space organized with our Wooden Coat Rack. Features 8 sturdy hooks, adjustable height for kids and adults, and tool-free assembly. Shop ZA stock!
-  Updated: 2026-12-13T00:03:19Z
+  Updated: 2026-12-18T07:07:03Z
   Vendor: Artisan SA
   Product Type: Coat Rack
   Availability: Available
@@ -1284,63 +1483,77 @@
     Image: https://cdn.shopify.com/s/files/1/0651/8793/8523/files/wooden-coat-rack-8-hooks-adjustable-stand-entryway-organizer-artisanSA.jpg?v=1788403516
     Price: R 169.00 ZAR
 - [Bedroom Wardrobe | 3 Door LED Mirror | ArtisanSA](https://www.artisansa.co.za/products/bedroom-wardrobe-3-door-light-beige-led-mirror): Discover the perfect Bedroom Wardrobe. Featuring a chic light beige finish, LED mirror, and functional design for modern living. Elevate your space today!
-  Updated: 2026-12-08T10:03:53Z
+  Updated: 2026-12-18T07:07:02Z
   Vendor: Artisan SA
   Product Type: Wardrobe
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0651/8793/8523/files/modern-light-beige-3-door-wardrobe-with-led-mirror-and-gold-handles.png?v=1788403450
   Price: R 3,139.00 ZAR
 - [Electric Standing Desk | Black 120cm Adjustable | ArtisanSA](https://www.artisansa.co.za/products/electric-standing-desk-black-adjustable-120cm-sit-stand): Upgrade your home office with our Electric Standing Desk. Features a 120x60cm black top, memory presets, cup holder, hooks, and a standard ZA plug. Shop now!
-  Updated: 2026-12-13T00:03:20Z
+  Updated: 2026-12-18T07:07:07Z
   Vendor: Artisan SA
   Product Type: Office Desk
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0651/8793/8523/files/electric-standing-desk-black-adjustable-120cm-sit-stand-ergonomic-workstation.png?v=1788403422
   Price: R 1,789.00 ZAR
+- [Walnut Slim Flip Shoe Cabinet | Entryway Storage | Artisansa](https://www.artisansa.co.za/products/walnut-slim-flip-shoe-cabinet-with-2-drawers): Maximize your hallway space with our slim 2-drawer flip shoe cabinet. Holds up to 16 pairs, features adjustable shelves, and a robot-vacuum-friendly design.
+  Updated: 2026-12-18T07:07:06Z
+  Vendor: Artisan SA
+  Product Type: Shoe Cabinets
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0651/8793/8523/files/walnut-slim-flip-shoe-cabinet-2-drawers-mid-century-modern-storage-entryway.png?v=1788403314
+  Price: R 1,879.00 ZAR
+- [Modern White TV Stand with Storage Shelves | Artisansa](https://www.artisansa.co.za/products/modern-white-tv-stand-with-storage-shelves): Upgrade your living room with the Artisansa minimalist white TV stand. Fits up to 50" TVs. Features hidden storage and fast SA delivery. Shop now!
+  Updated: 2026-12-21T07:33:56Z
+  Vendor: Artisan SA
+  Product Type: TV Stand
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0651/8793/8523/files/modern-white-tv-stand-with-storage-shelves-scandinavian-design.png?v=1788403282
+  Price: R 1,099.00 ZAR
 - [Folding All-Terrain Trolley with Brakes 100kg South Africa](https://www.artisansa.co.za/products/collapsible-outdoor-cart-with-brakes): Folding all-terrain trolley with brakes, 100kg capacity. Tackles grass, sand & gravel. Folds flat. Free delivery across South Africa.
-  Updated: 2026-12-11T05:32:51Z
+  Updated: 2026-12-21T17:15:06Z
   Vendor: Artisan SA
   Product Type: Collapsible Outdoor Cart
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0651/8793/8523/files/folding-all-terrain-trolley-brakes-100kg-heavy-duty-carbon-steel-wheels.png?v=1788403252
   Price: R 959.00 ZAR
 - [Marble Effect Nesting Coffee Table Set](https://www.artisansa.co.za/products/nesting-coffee-table-set-tt-05): Upgrade your living room with our elegant nesting coffee table set. Features a space-saving design, stunning marble-effect finish, and sturdy metal legs.
-  Updated: 2026-12-03T06:42:52Z
+  Updated: 2026-12-17T07:55:58Z
   Vendor: Artisan SA
   Product Type: Coffee Tables
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0651/8793/8523/files/nesting-coffee-table-set-tt-05-modern-marble-effect-space-saving-design.png?v=1788403170
   Price: R 339.00 ZAR
 - [2-Tier Rotating Bookshelf for Small Spaces | Artisan SA](https://www.artisansa.co.za/products/2-tier-rotating-bookshelf): Shop this compact 2-Tier Rotating Bookshelf in Golden Oak. Features 360° swivel access, ideal as a round corner bookcase or bedside storage rack. SA stock.
-  Updated: 2026-12-11T03:18:11Z
+  Updated: 2026-12-18T07:07:04Z
   Vendor: Artisan SA
   Product Type: Bookshelf
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0651/8793/8523/files/compact-2-tier-rotating-bookshelf-dark-wood-360-degree-accessibility-storage-rack.png?v=1788403105
   Price: R 789.00 ZAR
 - [Computer Desk with Shelves & Power Outlets | Artisan SA](https://www.artisansa.co.za/products/computer-desk-with-storage-shelves-power-outlets): Computer desk with reversible storage shelves, built-in power outlets, USB ports and a detachable monitor stand for home offices, study rooms and gaming setups.
-  Updated: 2026-12-04T21:14:28Z
+  Updated: 2026-12-18T07:07:07Z
   Vendor: Artisan SA
   Product Type: Computer Workstations
   Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0651/8793/8523/files/computer-desk-storage-shelves-power-outlets-modern-home-office-workspace.png?v=1788403055
+  Image: https://cdn.shopify.com/s/files/1/0651/8793/8523/files/computer-desk-with-storage-shelves-and-power-outlets-modern-office-setup.png?v=1797388191
   - [White](https://www.artisansa.co.za/products/computer-desk-with-storage-shelves-power-outlets?variant=48809435726043)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0651/8793/8523/files/computer-desk-storage-shelves-power-outlets-modern-home-office-workspace.png?v=1788403055
+    Image: https://cdn.shopify.com/s/files/1/0651/8793/8523/files/computer-desk-with-storage-shelves-and-power-outlets-modern-office-setup.png?v=1797388191
     Price: R 1,419.00 ZAR
   - [Black](https://www.artisansa.co.za/products/computer-desk-with-storage-shelves-power-outlets?variant=48809435758811)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0651/8793/8523/files/computer-desk-with-storage-shelves-and-power-outlets-modern-home-office-gaming-setup.png?v=1788403069
+    Image: https://cdn.shopify.com/s/files/1/0651/8793/8523/files/computer-desk-with-storage-shelves-and-power-outlets-modern-workspace-setup.png?v=1797388197
     Price: R 1,419.00 ZAR
 - [Industrial TV Stand with Open Shelves | Artisan SA](https://www.artisansa.co.za/products/industrial-tv-stand-console-with-open-shelves): Industrial TV stand with a wood-grain top, open shelves, mesh lower shelf and side hooks. Check dimensions and product details at Artisan SA.
-  Updated: 2026-12-04T09:12:46Z
+  Updated: 2026-12-17T07:55:59Z
   Vendor: Artisan SA
   Product Type: TV Stand
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0651/8793/8523/files/industrial-tv-stand-console-modern-charm-heavy-duty-metal-frame-open-shelves.png?v=1788403021
   Price: R 3,999.00 ZAR
 - [5-Tier Bookshelf | Modern Storage Rack](https://www.artisansa.co.za/products/5-tier-bookshelf-organizer): Maximize your space with our modern 5-tier bookshelf. Available in black and white. Features easy flatpack assembly. Fast SA delivery. Shop now!
-  Updated: 2026-12-04T21:05:51Z
+  Updated: 2026-12-18T07:07:01Z
   Vendor: Artisan SA
   Product Type: Bookshelf
   Availability: Available
@@ -1350,11 +1563,11 @@
     Image: https://cdn.shopify.com/s/files/1/0651/8793/8523/files/5-tier-bookshelf-organizer-minimalist-white-storage-SF-122.png?v=1788402938
     Price: R 629.00 ZAR
   - [Black](https://www.artisansa.co.za/products/5-tier-bookshelf-organizer?variant=48825753469147)
-    Availability: Not Available
+    Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0651/8793/8523/files/minimalist-5-tier-bookshelf-organizer-SF-122-black-modern-storage.jpg?v=1788402938
     Price: R 629.00 ZAR
 - [Storage Bench Blanket Box South Africa Artisan SA](https://www.artisansa.co.za/products/rustic-wooden-storage-bench): Keep blankets, toys and everyday clutter tucked away in an 80 cm farmhouse storage bench with a lift up lid. Shop four colours at Artisan SA South Africa.
-  Updated: 2026-12-04T19:01:42Z
+  Updated: 2026-12-18T07:07:01Z
   Vendor: Artisan SA
   Product Type: Shoe Storage
   Availability: Available
@@ -1372,11 +1585,11 @@
     Image: https://cdn.shopify.com/s/files/1/0651/8793/8523/files/rustic-wooden-storage-bench-white-with-pillow-entryway-organizer-shelf.jpg?v=1788402851
     Price: R 1,049.00 ZAR
   - [Grey](https://www.artisansa.co.za/products/rustic-wooden-storage-bench?variant=48842954375387)
-    Availability: Not Available
+    Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0651/8793/8523/files/rustic-wooden-storage-bench-sc-jy701-retro-grey-entryway-organizer.jpg?v=1788402851
     Price: R 1,049.00 ZAR
 - [Farmhouse Storage Cabinet 105cm | White Sideboard | SA](https://www.artisansa.co.za/products/farmhouse-sideboard-storage-cabinet): Shop this 105cm Farmhouse Storage Cabinet in White or Grey. Features 3 drawers, 2 X-frame doors & spacious top for a dining server or coffee bar. SA stock.
-  Updated: 2026-12-08T10:03:50Z
+  Updated: 2026-12-18T07:07:06Z
   Vendor: Artisan SA
   Product Type: Storage Cabinet
   Availability: Available
@@ -1389,445 +1602,211 @@
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0651/8793/8523/files/farmhouse-sideboard-storage-cabinet-rustic-brown-3-drawers-2-doors.jpg?v=1788402783
     Price: R 1,959.00 ZAR
+- [Farmhouse Wine Bar Cabinet - Perfect for Any Space](https://www.artisansa.co.za/products/farmhouse-wine-bar-cabinet): Upgrade your home with our farmhouse wine bar cabinet. Features sliding barn doors, a removable wine rack, and easy flatpack assembly. Fast SA delivery.
+  Updated: 2026-12-18T09:55:56Z
+  Vendor: Artisan SA
+  Product Type: Storage Cabinet
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0651/8793/8523/files/farmhouse-wine-bar-cabinet-white-rustic-wood-top-sliding-barn-doors-home-coffee-station-storage.png?v=1788402679
+  Price: R 2,629.00 ZAR
 - [Farmhouse Sideboard Cabinet 105cm | Dining Server | SA](https://www.artisansa.co.za/products/farmhouse-buffet-sideboard-cabinet): Shop this 105cm Farmhouse Sideboard Cabinet with 3 drawers and X-pattern doors. Ideal as a dining room server or coffee station. In stock in South Africa.
-  Updated: 2026-12-08T10:03:47Z
+  Updated: 2026-12-18T07:07:03Z
   Vendor: Artisan SA
   Product Type: Storage Cabinet
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0651/8793/8523/files/0ec5061f-ef76-4304-9dba-bb4fb2663215.png?v=1791877326
   Price: R 2,139.00 ZAR
 - [Rustic Storage Coffee Table 120cm | Drawer & Cabinet | SA](https://www.artisansa.co.za/products/rustic-storage-coffee-table): Transform your living room with our Rustic Storage Coffee Table featuring a drawer, cabinet, and spacious tabletop for style and organization.
-  Updated: 2026-12-08T10:03:54Z
+  Updated: 2026-12-18T07:07:03Z
   Vendor: Artisan SA
   Product Type: Coffee Tables
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0651/8793/8523/files/rustic-storage-coffee-table-wood-metal-modern-living-room-organizer.png?v=1788402541
   Price: R 1,099.00 ZAR
-- [Black Glass Coffee Table and Side Table Set with Storage](https://www.artisansa.co.za/products/modern-glass-nesting-coffee-table-set): Two-piece black nesting coffee table set with round tempered glass tops and open storage in the larger table. Check dimensions at Artisan SA.
-  Updated: 2026-12-04T03:07:50Z
-  Vendor: Artisan SA
-  Product Type: Coffee Tables
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0651/8793/8523/files/e295da80-14a1-4bd9-b7a6-e6c9a2d277b1.png?v=1791877265
-  Price: R 1,519.00 ZAR
-- [Computer Desk with Power Outlets | Artisan SA](https://www.artisansa.co.za/products/modern-computer-desk-power-outlets): Computer desk with two AC outlets, two USB ports, a Type-C port, raised monitor shelf and side fabric pocket. Check dimensions at Artisan SA.
-  Updated: 2026-12-08T10:03:57Z
-  Vendor: Artisan SA
-  Product Type: Office Desk
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0651/8793/8523/files/modern-computer-desk-with-power-outlets-home-office-workstation.png?v=1788402384
-  Price: R 1,179.00 ZAR
-- [TV Stand With Charging Station for Modern Living Rooms](https://www.artisansa.co.za/products/tv-stand-with-charging-station): Discover the stylish tv stand with charging station that features 2 AC outlets, 2 USB ports, and 1 Type-C port for all your charging needs.
-  Updated: 2026-12-08T10:03:49Z
-  Vendor: Artisan SA
-  Product Type: TV Stand
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0651/8793/8523/files/17962845736726.png?v=1796286616
-  Price: R 1,549.00 ZAR
-- [Industrial Side Table with Lower Storage Shelf](https://www.artisansa.co.za/products/industrial-2-tier-side-table): A compact wood-look side table with a lower shelf and black metal frame. Measures 38.2 × 28.3 × 49.4cm. Shop Artisan SA South Africa.
-  Updated: 2026-12-08T10:03:52Z
-  Vendor: Artisan SA
-  Product Type: Side Tables
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0651/8793/8523/files/side-table-2-tier-industrial-nightstand-metal-mdf-smart-storage-small-space.png?v=1788402293
-  Price: R 359.00 ZAR
-- [Folding TV Tray Table Rustic No Assembly Portable](https://www.artisansa.co.za/products/rustic-folding-tv-tray-table): Rustic folding TV tray table – no assembly, folds flat, MDF top & iron X-frame. 48x36x69cm. Perfect sofa snack tray or laptop desk for South African homes.
-  Updated: 2026-12-08T10:03:54Z
-  Vendor: Artisan SA
-  Product Type: Side Tables
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0651/8793/8523/files/rustic-folding-tv-tray-table-portable-laptop-desk-zero-assembly-ready-to-use.png?v=1788402252
-  Price: R 379.00 ZAR
-- [L Shaped Desk with Shelves and Reversible Layout](https://www.artisansa.co.za/products/reversible-l-shaped-computer-desk): Create a corner workspace with a reversible L shaped desk, two storage shelves and a fabric pocket. 120.8cm wide with left or right setup. Artisan SA.
-  Updated: 2026-12-08T10:03:46Z
-  Vendor: Artisan SA
-  Product Type: Computer Workstations
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0651/8793/8523/files/reversible-l-shaped-computer-desk-with-shelves-storage-industrial-rustic-style.jpg?v=1788402216
-  Price: R 1,229.00 ZAR
-- [Dining Chairs Set of 2 Tufted Velvet Button-Back Nailhead](https://www.artisansa.co.za/products/tufted-velvet-dining-chairs-set-of-2): Shop Artisan SA's tufted velvet dining chairs – set of 2. Premium Dutch velvet, button-tufted back, nailhead trim & solid rubberwood legs. Dark Grey or Black.
-  Updated: 2026-11-28T15:31:23Z
-  Vendor: Artisan SA
-  Product Type: Chairs
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0651/8793/8523/files/dining-chairs-set-of-2-tufted-velvet-button-back-nailhead-dark-premium-quality.png?v=1788402137
-  Price: R 2,529.00 ZAR
-- [Round Glass Coffee Table Gold Frame | Artisan SA](https://www.artisansa.co.za/products/round-glass-coffee-table-gold-frame): Art Deco round coffee table — black tempered glass, gold frame. Elevate your modern SA lounge. Flatpack, easy assembly. Shop now.
-  Updated: 2026-12-08T10:03:43Z
-  Vendor: Artisan SA
-  Product Type: Coffee Tables
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0651/8793/8523/files/round-glass-coffee-table-art-deco-gold-frame-black-tempered-glass-minimalist-lounge-furniture.jpg?v=1788401979
-  Price: R 1,969.00 ZAR
-- [Computer Desk & Student Workstation with 4 Shelves | Artisan SA](https://www.artisansa.co.za/products/computer-desk-student-workstation-4-shelves): Shop the Computer Desk & Student Workstation with 4 shelves. Flatpack design for easy SA delivery. Perfect for home offices & student rooms. Shop now.
-  Updated: 2026-12-10T07:06:15Z
-  Vendor: Artisan SA
-  Product Type: Office Desks
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0651/8793/8523/files/computer-desk-student-workstation-4-shelves-modern-south-african-home-office-flatpack.jpg?v=1788401949
-  - [Black](https://www.artisansa.co.za/products/computer-desk-student-workstation-4-shelves?variant=48975402827995)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0651/8793/8523/files/computer-desk-student-workstation-4-shelves-modern-south-african-home-office-flatpack.jpg?v=1788401949
-    Price: R 699.00 ZAR
-  - [Burnning Wood](https://www.artisansa.co.za/products/computer-desk-student-workstation-4-shelves?variant=48975402860763)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0651/8793/8523/files/computer-desk-student-workstation-4-shelves-modern-south-africa-minimal-clean-design-home-office-apartment.jpg?v=1788401949
-    Price: R 699.00 ZAR
-  - [Grey Wood](https://www.artisansa.co.za/products/computer-desk-student-workstation-4-shelves?variant=48975402893531)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0651/8793/8523/files/computer-desk-student-workstation-4-shelves-modern-home-office-south-africa_3.jpg?v=1788401949
-    Price: R 699.00 ZAR
-  - [Walnut](https://www.artisansa.co.za/products/computer-desk-student-workstation-4-shelves?variant=48975402926299)
-    Availability: Not Available
-    Image: https://cdn.shopify.com/s/files/1/0651/8793/8523/files/computer-desk-student-workstation-4-shelves-modern-home-office-south-africa_2.jpg?v=1788401949
-    Price: R 699.00 ZAR
-- [Clothing Rack on Wheels with Fabric Storage Basket](https://www.artisansa.co.za/products/steel-clothing-rack-shelves-wheels): Shop a steel clothing rack on wheels with a fabric storage basket, side hooks and two lockable castors. 80 x 30 x 160cm. Artisan SA, South Africa.
-  Updated: 2026-11-30T09:39:10Z
-  Vendor: Artisan SA
-  Product Type: Clothing Storage
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0651/8793/8523/files/children-clothing-rack-with-wheels-wooden-design-eco-friendly-storage-organizer-baby-room.jpg?v=1788401910
-  Price: R 269.00 ZAR
-- [Freestanding Clothes Rack with Shelf & Wheels | Artisan SA](https://www.artisansa.co.za/products/steel-clothes-rail-open-shelf-wheels): Freestanding steel clothes rack with open shelf, lockable wheels & side hooks. 45kg load, 100cm wide. Flatpack. Fast SA delivery. Shop now at Artisan SA.
-  Updated: 2026-12-08T10:03:52Z
-  Vendor: Artisan SA
-  Product Type: Clothing Storage
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0651/8793/8523/files/freestanding-clothes-rack-with-shelf-lockable-wheels-space-efficient-garment-organizer-south-africa.jpg?v=1788401881
-  Price: R 329.00 ZAR
-- [5 Tier Industrial Shoe Rack South Africa Artisan SA](https://www.artisansa.co.za/products/5-tier-industrial-shoe-rack): Organise 15 to 20 pairs with this 5 tier industrial shoe rack. Adjustable mesh shelves and a rustic top for your entryway. Shop Artisan SA in South Africa.
-  Updated: 2026-12-08T10:03:53Z
-  Vendor: Artisan SA
-  Product Type: shelf
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0651/8793/8523/files/imgi_97_bd3051e3-e08c-4879-88a0-fe0f5b0e4a3b.jpg?v=1791877232
-  Price: R 659.00 ZAR
-- [Rattan Flip-Top Shoe Cabinet with Adjustable Shelves | ArtisanSA](https://www.artisansa.co.za/products/rattan-flip-top-shoe-cabinet): Rattan shoe cabinet with 2 flip-top drawers and adjustable shelves for South African homes. Holds 15–20 pairs. R1,975 delivered nationwide by ArtisanSA.
-  Updated: 2026-12-08T10:03:49Z
-  Vendor: Artisan SA
-  Product Type: Shoe Cabinets
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0651/8793/8523/files/rattan-flip-top-shoe-cabinet-organizers-south-africa-entryway-storage-wooden-dust-free.jpg?v=1788401744
-  Price: R 1,789.00 ZAR
-- [Bakers Rack South Africa with USB Artisan SA](https://www.artisansa.co.za/products/3-tier-bakers-rack-plug-point-usb): Create a tidy coffee station with this bakers rack from Artisan SA. Power outlets, USB, open shelves and 4 hooks for kitchen storage. Shop in South Africa.
-  Updated: 2026-12-03T06:42:58Z
-  Vendor: Artisan SA
-  Product Type: Kitchen Storage
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0651/8793/8523/files/3-tier-bakers-rack-with-power-outlets-and-usb-port-kitchen-organizer-south-africa.jpg?v=1788401697
-  Price: R 1,079.00 ZAR
-- [2-Door Flip Shoe Cabinet | ArtisanSA](https://www.artisansa.co.za/products/2-door-flip-shoe-cabinet): Black flip-door shoe cabinet with gold trim and adjustable shelves. Holds 12–16 pairs, anti-tip device. R1,929 delivered across South Africa.
-  Updated: 2026-12-03T06:43:11Z
-  Vendor: Artisan SA
-  Product Type: Shoe Cabinet
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0651/8793/8523/files/2-door-flip-shoe-cabinet-black-mdf-gold-trim-modern-design-south-africa.jpg?v=1788401663
-  Price: R 1,879.00 ZAR
-- [Double Rail Retractable Clothes Rack with Wheels](https://www.artisansa.co.za/products/double-rail-retractable-clothes-rack-wheels): Double rail retractable clothes rack with 360° swivel wheels & multi-level storage. Ideal for SA homes indoors & outdoors. Shop now at Artisan SA.
-  Updated: 2026-12-03T06:42:53Z
-  Vendor: Artisan SA
-  Product Type: Clothing Storage
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0651/8793/8523/files/double-rail-retractable-clothes-rack-with-wheels-space-saving-storage-solution.webp?v=1788401631
-  Price: R 569.00 ZAR
-- [Double Clothes Rail with Shoe Shelf | Artisan SA](https://www.artisansa.co.za/products/double-rail-clothes-rack-shoe-shelf-stainless-steel): Double clothes rail with two 150cm hanging rails and a two-tier shoe shelf. Stainless steel frame for bedrooms, laundry rooms and sheltered balconies.
-  Updated: 2026-12-08T10:03:46Z
-  Vendor: Artisan SA
-  Product Type: Clothes Rack
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0651/8793/8523/files/double-rail-clothes-rack-stainless-steel-shoe-shelf-organizer-south-africa.webp?v=1788401607
-  Price: R 759.00 ZAR
-- [Foldable Clothes Rail Stainless Steel X-Frame 50kg](https://www.artisansa.co.za/products/foldable-clothes-rail-stainless-steel-x-frame): Foldable stainless steel clothes rail with X-frame, 50kg capacity & no assembly. Retractable 140-160cm. Fast SA delivery. Shop now at Artisan SA.
-  Updated: 2026-12-11T06:35:52Z
-  Vendor: Artisan SA
-  Product Type: Clothing Storage
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0651/8793/8523/files/foldable-stainless-steel-x-frame-clothes-rail-space-saving-solution-south-africa.jpg?v=1788401549
-  Price: R 329.00 ZAR
-- [Bedside Table With Drawers: Modern Charging & LED Storage](https://www.artisansa.co.za/products/bedside-table-with-charging-station-led-light): Discover our stylish bedside table with drawers, featuring LED lighting and an integrated charging station for convenience and modern bedroom decor.
-  Updated: 2026-12-01T08:26:08Z
-  Vendor: Artisan SA
-  Product Type: Nightstands & Bedside Tables
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0651/8793/8523/files/charging-bedside-table-led-light-2-drawers-modern-nightstand-black-apartment-storage.jpg?v=1788401510
-  - [Black](https://www.artisansa.co.za/products/bedside-table-with-charging-station-led-light?variant=49051641053403)
-    Availability: Not Available
-    Image: https://cdn.shopify.com/s/files/1/0651/8793/8523/files/charging-bedside-table-led-light-2-drawers-modern-nightstand-black-apartment-storage.jpg?v=1788401510
-    Price: R 939.00 ZAR
-  - [White](https://www.artisansa.co.za/products/bedside-table-with-charging-station-led-light?variant=49051641086171)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0651/8793/8523/files/charging-bedside-table-led-light-2-drawers-white-modern-nightstand-storage.jpg?v=1788401510
-    Price: R 939.00 ZAR
-- [Over Toilet Storage Shelf with Adjustable Shelves and Basket](https://www.artisansa.co.za/products/over-toilet-bathroom-shelf-with-storage-basket): Over-toilet bathroom shelf with three adjustable shelves, wire basket and side hooks. Measures 59 × 26 × 173cm. View details at Artisan SA.
-  Updated: 2026-12-08T10:04:07Z
-  Vendor: Artisan SA
-  Product Type: Bathroom Storage
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0651/8793/8523/files/over-toilet-bathroom-shelf-storage-basket-adjustable-industrial-black-frame.jpg?v=1788401471
-  Price: R 839.00 ZAR
-- [Large Computer Desk for Home Office 150cm | Artisan SA](https://www.artisansa.co.za/products/large-computer-desk-for-home-office-150cm): Large home office desk 150cm wide with sturdy metal frame and wood-finish top. 150x80x76cm, 20.5kg. Dual monitor ready. Fast SA delivery. Artisan SA.
-  Updated: 2026-12-10T09:46:46Z
-  Vendor: Artisan SA
-  Product Type: Office Desk
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0651/8793/8523/files/large-computer-desk-for-home-office-150cm-premium-wood-finish-heavy-duty-metal-frame.jpg?v=1788401398
-  Price: R 1,049.00 ZAR
-- [140–220cm Extendable TV Unit with Marble Top & Storage Options](https://www.artisansa.co.za/products/extendable-tv-stand-marble-top-storage): Shop an extendable TV unit for South African lounges. Adjusts from 140 to 220 cm, with a marble top, two drawers, a cabinet and open shelf. White or black.
-  Updated: 2026-12-08T10:03:53Z
-  Vendor: Artisan SA
-  Product Type: Entertainment Centers & TV Stands
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0651/8793/8523/files/extendable-tv-unit-marble-top-storage-white-140-220cm.png?v=1792720905
-  - [White](https://www.artisansa.co.za/products/extendable-tv-stand-marble-top-storage?variant=49070894481627)
-    Availability: Not Available
-    Image: https://cdn.shopify.com/s/files/1/0651/8793/8523/files/extendable-tv-unit-marble-top-storage-white-140-220cm.png?v=1792720905
-    Price: R 1,049.00 ZAR
-  - [Black](https://www.artisansa.co.za/products/extendable-tv-stand-marble-top-storage?variant=49070894514395)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0651/8793/8523/files/adjustable-extendable-tv-unit-marble-top-storage-black-white-140-220cm.jpg?v=1792720905
-    Price: R 1,049.00 ZAR
-- [Rattan Shoe Cabinet - Stylish 4 Flip Drawer Organizer](https://www.artisansa.co.za/products/rattan-shoe-storage-cabinet-4-flip-drawers-slim-entryway): Transform your entryway with the Rattan Shoe Cabinet. Its sleek design and 4 flip drawers keep your shoes organized and stylish in any home.
-  Updated: 2026-12-03T06:42:51Z
-  Vendor: Artisan SA
-  Product Type: Shoe Storage
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0651/8793/8523/files/rattan-shoe-cabinet-4-flip-drawers-slim-entryway-black-frame-natural-woven-rattan.png?v=1788401301
-  Price: R 2,199.00 ZAR
-- [5-Tier Industrial Console Table | Round Metal Frame | ArtisanSA](https://www.artisansa.co.za/products/5-tier-industrial-console-table-round-metal-frame): Industrial-style 5-tier console table with round metal frame & MDF shelves. 100cm wide. Versatile entryway or lounge table. Fast SA delivery. ArtisanSA!
-  Updated: 2026-12-10T08:40:15Z
-  Vendor: Artisan SA
-  Product Type: Console Tables
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0651/8793/8523/files/5-tier-industrial-console-table-round-metal-frame-modern-farmhouse-style_2.jpg?v=1792720355
-  Price: R 1,409.00 ZAR
-- [Premium Ergonomic Leather Office Chair for Ultimate Comfort](https://www.artisansa.co.za/products/office-chair-ergonomic-computer-chair-executive-desk-chair-swivel-tilt): Enhance your workspace with the Premium Ergonomic Leather Office Chair, featuring adjustable height, 135° tilt, and smooth 360° movement for ultimate comfort.
-  Updated: 2026-12-12T14:39:02Z
-  Vendor: Artisan SA
-  Product Type: Office Chair
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0651/8793/8523/files/premium-ergonomic-leather-office-chair-ultimate-comfort-adjustable-360-movement_1.jpg?v=1792720280
-  - [Black](https://www.artisansa.co.za/products/office-chair-ergonomic-computer-chair-executive-desk-chair-swivel-tilt?variant=49221641896155)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0651/8793/8523/files/premium-ergonomic-leather-office-chair-ultimate-comfort-adjustable-360-movement_1.jpg?v=1792720280
-    Price: R 1,549.00 ZAR
-  - [Brown](https://www.artisansa.co.za/products/office-chair-ergonomic-computer-chair-executive-desk-chair-swivel-tilt?variant=49221641928923)
-    Availability: Not Available
-    Image: https://cdn.shopify.com/s/files/1/0651/8793/8523/files/premium-ergonomic-leather-office-chair-ultimate-comfort-adjustable-360-movement.jpg?v=1792720280
-    Price: R 1,549.00 ZAR
-- [Modern Mirrored Bedside Table with 3 Drawers | Artisan SA](https://www.artisansa.co.za/products/modern-mirrored-bedside-table-with-3-drawers): Modern mirrored bedside table with 3 drawers, crystal-style handles and 40kg capacity. Compact 56cm design for bedrooms, living rooms or home offices.
-  Updated: 2026-12-08T10:03:54Z
-  Vendor: Artisan SA
-  Product Type: Bedside Table
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0651/8793/8523/files/imgi_27_6b9d4a4a-629e-456b-b43b-3e86923efd56.jpg?v=1790069825
-  - [White](https://www.artisansa.co.za/products/modern-mirrored-bedside-table-with-3-drawers?variant=49263022801115)
-    Availability: Not Available
-    Image: https://cdn.shopify.com/s/files/1/0651/8793/8523/files/imgi_27_6b9d4a4a-629e-456b-b43b-3e86923efd56.jpg?v=1790069825
-    Price: R 959.00 ZAR
-  - [Black](https://www.artisansa.co.za/products/modern-mirrored-bedside-table-with-3-drawers?variant=49263022833883)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0651/8793/8523/files/imgi_26_0a7d2db3-1b96-4cb7-a948-61134565b526.jpg?v=1790069827
-    Price: R 959.00 ZAR
-  - [Gray](https://www.artisansa.co.za/products/modern-mirrored-bedside-table-with-3-drawers?variant=49263022866651)
-    Availability: Not Available
-    Image: https://cdn.shopify.com/s/files/1/0651/8793/8523/files/imgi_28_7d1db123-8fb3-4338-b4ba-6d6caeb490b8.jpg?v=1790069831
-    Price: R 959.00 ZAR
-- [3 Tier Foldable Storage Trolley with Wheels](https://www.artisansa.co.za/products/products-foldable-storage-shelf-with-wheels): Organise kitchen and household essentials with a black metal 3 tier foldable storage trolley. Measures 71 × 34 × 88cm. Artisan SA South Africa.
-  Updated: 2026-12-08T10:03:57Z
-  Vendor: Artisan SA
-  Product Type: Storage Trolley
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0651/8793/8523/files/c14f183a-3543-49a2-ab45-0efa6c8a4979.png?v=1790069790
-  Price: R 479.00 ZAR
-- [3-Tier Metal Ladder Shelf - Stylish Storage for Any Room](https://www.artisansa.co.za/products/3-tier-ladder-shelf-sf-108): Discover the 3-tier metal ladder shelf, perfect for compact spaces. Ideal for South African bathrooms, bedrooms, and home offices.
-  Updated: 2026-11-30T09:39:10Z
-  Vendor: Artisan Furniture
-  Product Type: Shelving
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0651/8793/8523/files/3aa17f17-c7ff-4c6a-8607-fa8bfa4ea673.png?v=1790069704
-  Price: R 249.00 ZAR
-- [4-Tier Adjustable Metal Storage Shelving Unit for Every Space](https://www.artisansa.co.za/products/4-tier-adjustable-metal-storage-shelving-unit): Discover the 4-Tier Adjustable Metal Storage Shelving Unit, perfect for organizing your garage, pantry, or laundry room while saving space.
-  Updated: 2026-12-12T08:29:15Z
-  Vendor: Artisan SA
-  Product Type: Storage Shelving
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0651/8793/8523/files/660d77f1-b297-41a4-96c9-24c38d2ddc4b.png?v=1791877036
-  Price: R 509.00 ZAR
-[List Continued](https://www.artisansa.co.za/a/llms-agent/llms.txt?shop=zhongli-furniture.myshopify.com&type=PRODUCTS&cursor=eyJsYXN0X2lkIjoxMDMxNTMzNzU5NzE0NywibGFzdF92YWx1ZSI6IjEwMzE1MzM3NTk3MTQ3In0%3D)
+[List Continued](https://www.artisansa.co.za/a/llms-agent/llms.txt?shop=zhongli-furniture.myshopify.com&type=PRODUCTS&cursor=eyJsYXN0X2lkIjo5MzY5MTgwMzA3Njc1LCJsYXN0X3ZhbHVlIjoiOTM2OTE4MDMwNzY3NSJ9)
 
 ## Collections
 
 - [Sofas & Couches](https://www.artisansa.co.za/collections/sofas-and-couches): Upgrade your living room with our premium sofas & couches. Shop luxury leather, velvet, and sleeper couches at ArtisanSA. Fast delivery across South Africa!
-  Updated: 2026-12-11T03:18:59Z
+  Updated: 2026-12-16T15:21:47Z
   Total Products: 4
-- [Recliner Chairs](https://www.artisansa.co.za/collections/recliners): Shop recliner chairs in South Africa, including power lift, massage, rocking, swivel and push-back recliners for comfortable living room seating.
-  Updated: 2026-12-13T12:16:05Z
+- [Recliner Chairs](https://www.artisansa.co.za/collections/recliners): Shop electric power lift chairs, riser recliners & massage recliner chairs in South Africa. Ideal for elderly & home comfort. Germiston pickup or delivery.
+  Updated: 2026-12-21T12:11:46Z
   Total Products: 13
 - [Coffee Tables](https://www.artisansa.co.za/collections/coffee-tables): Explore our exclusive Coffee Tables collection at Artisan SA. Discover premium quality, modern designs, and elevate your home aesthetic.
-  Updated: 2026-12-12T12:20:41Z
+  Updated: 2026-12-16T15:21:47Z
   Total Products: 31
-- [TV Stands & Media](https://www.artisansa.co.za/collections/tv-units-stands): Discover stylish TV Stands that combine smart media storage with modern design. Elevate your living space with Artisansa's sleek collection.
-  Updated: 2026-12-09T03:46:21Z
+- [TV Stands & Media](https://www.artisansa.co.za/collections/tv-units-stands): Shop modern TV units, floating TV stands & 75-inch entertainment centres in South Africa. Fast nationwide courier or Germiston warehouse pickup.
+  Updated: 2026-12-21T12:11:46Z
   Total Products: 28
 - [Dining Tables](https://www.artisansa.co.za/collections/dining-tables): Explore our exclusive Dining Tables collection at Artisan SA. Discover premium quality, modern designs, and elevate your home aesthetic.
-  Updated: 2026-11-27T09:49:47Z
+  Updated: 2026-12-16T15:21:47Z
   Total Products: 5
 - [Swing Chairs](https://www.artisansa.co.za/collections/swing-chairs): Explore our exclusive Swing Chairs collection at Artisan SA. Discover premium quality, modern designs, and elevate your home aesthetic.
-  Updated: 2026-12-11T03:19:05Z
+  Updated: 2026-12-16T15:21:47Z
   Total Products: 3
-- [Ergonomic Office Chairs](https://www.artisansa.co.za/collections/ergonomic-office-chairs): Shop ergonomic office chairs in South Africa. Adjustable lumbar support, mesh & foam options. From R999.
-  Updated: 2026-12-09T12:17:18Z
+- [Ergonomic Office Chairs](https://www.artisansa.co.za/collections/ergonomic-office-chairs): Shop ergonomic office chairs in South Africa with footrest, lumbar support & mesh backs. In stock at Germiston warehouse. Fast delivery & PayJustNow 3x.
+  Updated: 2026-12-21T12:11:46Z
   Total Products: 16
 - [Storage & Organizers | Artisansa](https://www.artisansa.co.za/collections/organizers): Storage & Organizers designed to enhance your home's beauty while keeping everything tidy and in its place. Discover stylish solutions today!
-  Updated: 2026-12-08T08:27:23Z
-  Total Products: 52
+  Updated: 2026-12-21T09:57:52Z
+  Total Products: 55
 - [Living Room](https://www.artisansa.co.za/collections/living-room): Explore our exclusive Living Room collection at Artisan SA. Discover premium quality, modern designs, and elevate your home aesthetic.
-  Updated: 2026-12-13T12:16:05Z
-  Total Products: 92
+  Updated: 2026-12-21T12:11:46Z
+  Total Products: 95
 - [Kitchen & Dining](https://www.artisansa.co.za/collections/kitchen-dining): Shop kitchen sets, dining furniture, bar stools & kitchen racks in South Africa. Flatpack delivery nationwide. From R499.
-  Updated: 2026-12-12T12:20:41Z
-  Total Products: 51
+  Updated: 2026-12-21T12:11:46Z
+  Total Products: 52
 - [Office Furniture](https://www.artisansa.co.za/collections/office-furniture): Shop office furniture in South Africa. Ergonomic chairs, standing desks, gaming chairs & storage. Flatpack delivery nationwide. From R799.
-  Updated: 2026-12-12T07:09:37Z
-  Total Products: 60
+  Updated: 2026-12-21T12:11:46Z
+  Total Products: 61
 - [Office Desks](https://www.artisansa.co.za/collections/desks): Explore our exclusive Office Desks collection at Artisan SA. Discover premium quality, modern designs, and elevate your home aesthetic.
-  Updated: 2026-12-12T07:09:37Z
-  Total Products: 30
+  Updated: 2026-12-21T12:11:46Z
+  Total Products: 31
 - [Outdoor & Camping Essentials](https://www.artisansa.co.za/collections/outdoor-chairs): Explore our exclusive Outdoor Chairs collection at Artisan SA. Discover premium quality, modern designs, and elevate your home aesthetic.
-  Updated: 2026-12-11T03:24:54Z
+  Updated: 2026-12-16T15:21:48Z
   Total Products: 18
 - [Bunk Beds](https://www.artisansa.co.za/collections/bunk-beds-1): Explore our exclusive Bunk Beds collection at Artisan SA. Discover premium quality, modern designs, and elevate your home aesthetic.
-  Updated: 2026-10-20T09:01:44Z
+  Updated: 2026-12-16T15:21:48Z
   Total Products: 3
 - [Best Sellers](https://www.artisansa.co.za/collections/best--products): Explore the best  furniture South Africa at ArtisanSA. Elevate your space with our most-loved designs and enjoy fast shipping across the country!
-  Updated: 2026-12-13T12:16:05Z
-  Total Products: 262
+  Updated: 2026-12-21T12:11:46Z
+  Total Products: 266
 - [Bluetooth audio](https://www.artisansa.co.za/collections/bluetooth-audio): Shop Bluetooth audio and wireless speakers in South Africa. Compare compact home audio options, connectivity and features online at Artisan SA.
-  Updated: 2026-09-16T03:27:23Z
+  Updated: 2026-12-16T15:21:48Z
   Total Products: 3
 - [Wardrobe](https://www.artisansa.co.za/collections/wardrobe): Explore our exclusive Wardrobe collection at Artisan SA. Discover premium quality, modern designs, and elevate your home aesthetic.
-  Updated: 2026-12-08T12:13:47Z
+  Updated: 2026-12-16T15:21:48Z
   Total Products: 12
 - [AVADA - Best Sellers](https://www.artisansa.co.za/collections/avada-best-sellers): Explore our exclusive AVADA - Best Sellers collection at Artisan SA. Discover premium quality, modern designs, and elevate your home aesthetic.
-  Updated: 2026-12-13T12:16:05Z
-  Total Products: 275
+  Updated: 2026-12-21T12:11:46Z
+  Total Products: 279
 - [Bar Stools](https://www.artisansa.co.za/collections/bar-chairs): Discover our stylish Bar Stools collection for your kitchen island, featuring modern designs and adjustable options for everyday comfort.
-  Updated: 2026-12-02T12:16:06Z
+  Updated: 2026-12-16T15:21:48Z
   Total Products: 13
 - [New Arrivals](https://www.artisansa.co.za/collections/new-arrivals): Browse new furniture arrivals for living rooms, bedrooms, dining areas and home offices. Compare product details and current availability at Artisan SA.
-  Updated: 2026-12-13T12:16:05Z
-  Total Products: 275
+  Updated: 2026-12-21T12:11:46Z
+  Total Products: 279
 - [ ](https://www.artisansa.co.za/collections/): Shop our  Furniture  for incredible discounts on ex-display and open-box furniture. Unbeatable prices, limited stock—grab yours now!
-  Updated: 2026-12-12T07:07:14Z
-  Total Products: 35
+  Updated: 2026-12-21T12:11:46Z
+  Total Products: 41
 - [Bedroom](https://www.artisansa.co.za/collections/bedroom): Explore our Bedroom collection featuring stylish designs that enhance comfort and functionality. Perfect for creating your dream bedroom.
-  Updated: 2026-12-12T07:09:37Z
-  Total Products: 54
+  Updated: 2026-12-21T12:11:46Z
+  Total Products: 56
 - [Bedside Table](https://www.artisansa.co.za/collections/bedside-table): Shop modern bedside tables and nightstands in South Africa, including LED, charging, drawer and set-of-2 designs. Local stock and fast delivery.
-  Updated: 2026-12-11T03:18:52Z
+  Updated: 2026-12-21T12:11:46Z
   Total Products: 15
 - [Shoe Storage](https://www.artisansa.co.za/collections/shoe-storage): Shop shoe storage in South Africa, including racks, cabinets and compact organisers for bedrooms and entryways. Browse practical designs at Artisan SA.
-  Updated: 2026-12-07T12:14:09Z
+  Updated: 2026-12-16T15:21:48Z
   Total Products: 18
 - [Bookshelf](https://www.artisansa.co.za/collections/bookshelf): Discover stylish Bookshelf options at Artisansa. Smart storage solutions that elevate your space and organize your favorite stories.
-  Updated: 2026-12-11T03:19:09Z
+  Updated: 2026-12-16T15:21:49Z
   Total Products: 10
 - [Dressing Tables with Mirror](https://www.artisansa.co.za/collections/dressing-table): Shop dressing tables with mirror in South Africa. LED light mirrors, white & glass options. Flatpack delivery nationwide. From R1,299.
-  Updated: 2026-12-10T12:16:32Z
+  Updated: 2026-12-20T12:14:12Z
   Total Products: 7
 - [Kitchen Racks](https://www.artisansa.co.za/collections/kitchen-racks): Shop kitchen racks and storage shelves in South Africa. Find practical baker’s racks and organisers for appliances, cookware and pantry essentials.
-  Updated: 2026-12-02T12:16:06Z
+  Updated: 2026-12-16T15:21:49Z
   Total Products: 19
 - [Chest Of Drawers](https://www.artisansa.co.za/collections/chest-of-drawers): Shop chest of drawers in South Africa for practical bedroom and home storage. Explore modern drawer units in versatile sizes and finishes at Artisan SA.
-  Updated: 2026-12-01T12:21:37Z
-  Total Products: 5
+  Updated: 2026-12-21T09:56:24Z
+  Total Products: 6
 - [Outdoor Furniture](https://www.artisansa.co.za/collections/outdoor-furniture): Shop outdoor furniture in South Africa. Patio sets, garden chairs, beach loungers & stoep furniture. Nationwide delivery. From R599.
-  Updated: 2026-12-10T12:16:32Z
+  Updated: 2026-12-16T15:21:49Z
   Total Products: 15
 - [Premium Furniture Over R8,000](https://www.artisansa.co.za/collections/new-collection): Explore premium furniture over R8,000 in South Africa, including statement pieces for living rooms, bedrooms and home offices. Shop online at Artisan SA.
-  Updated: 2026-10-16T02:13:41Z
+  Updated: 2026-12-16T15:21:49Z
   Total Products: 1
 - [Best  products](https://www.artisansa.co.za/collections/best--collection): Explore popular furniture for South African homes. Compare customer favourites, current availability and practical designs online at Artisan SA.
-  Updated: 2026-10-16T02:13:41Z
+  Updated: 2026-12-16T15:21:49Z
   Total Products: 1
 - [Side Tables](https://www.artisansa.co.za/collections/side-tables): Shop side tables in South Africa for living rooms, bedrooms and small spaces. Explore modern accent tables and practical compact designs at Artisan SA.
-  Updated: 2026-12-12T07:09:37Z
-  Total Products: 17
+  Updated: 2026-12-21T12:11:46Z
+  Total Products: 18
 - [Clothes Racks](https://www.artisansa.co.za/collections/clothes-racks): Shop clothes racks and garment rails in South Africa. Find practical freestanding clothing storage for bedrooms, dressing areas and compact spaces.
-  Updated: 2026-12-11T03:18:42Z
+  Updated: 2026-12-16T15:21:49Z
   Total Products: 7
 - [Shop All Seating](https://www.artisansa.co.za/collections/shop-all-seating): Shop all seating in South Africa. Sofas, recliners, ergonomic chairs, gaming chairs & bar stools. Nationwide delivery. From R299.
-  Updated: 2026-12-13T12:16:05Z
+  Updated: 2026-12-21T12:11:46Z
   Total Products: 55
 - [Shop All Tables & Desks](https://www.artisansa.co.za/collections/shop-all-tables-desks): Shop all tables and desks in South Africa. Dining tables, computer desks, standing desks & coffee tables. Nationwide delivery. From R499.
-  Updated: 2026-12-12T12:20:41Z
-  Total Products: 89
-- [Gaming Chairs South Africa | Ergonomic Gaming Chairs](https://www.artisansa.co.za/collections/gaming-chairs): Shop gaming chairs in South Africa. Ergonomic, high-back & racing style. Adjustable lumbar support. Nationwide delivery. From R1,299.
-  Updated: 2026-12-08T12:13:47Z
+  Updated: 2026-12-21T12:11:46Z
+  Total Products: 90
+- [Gaming Chairs South Africa | Ergonomic Gaming Chairs](https://www.artisansa.co.za/collections/gaming-chairs): Shop high-back gaming chairs in South Africa with lumbar pillow, footrest & reclining support. Local Germiston stock, nationwide delivery & PayJustNow.
+  Updated: 2026-12-21T12:11:46Z
   Total Products: 5
 - [Entryway](https://www.artisansa.co.za/collections/entryway): Shop entryway furniture in South Africa. Shoe cabinets, hall tables, coat racks & storage benches. Nationwide delivery. From R499.
-  Updated: 2026-12-10T12:16:32Z
-  Total Products: 25
+  Updated: 2026-12-21T09:57:53Z
+  Total Products: 27
 - [Bathroom](https://www.artisansa.co.za/collections/bathroom): Shop bathroom storage in South Africa. Towel racks, rolling carts, laundry sorters & organisers. Nationwide delivery. From R299.
-  Updated: 2026-11-30T12:15:47Z
-  Total Products: 13
+  Updated: 2026-12-18T06:00:14Z
+  Total Products: 14
 - [Wardrobes & Clothing Storage](https://www.artisansa.co.za/collections/wardrobes-clothing-storage): Shop wardrobes, garment racks & clothing storage in South Africa. Mirrored wardrobes, clothes rails & chest of drawers. Nationwide delivery. From R799.
-  Updated: 2026-12-11T03:19:08Z
-  Total Products: 22
+  Updated: 2026-12-21T09:56:24Z
+  Total Products: 23
 - [Kitchen Cabinets](https://www.artisansa.co.za/collections/kitchen-cabinets): Shop stylish kitchen cabinets, pantry cupboards & buffet sideboards. Functional storage solutions for every kitchen style at Artisan SA.
-  Updated: 2026-12-12T12:20:41Z
-  Total Products: 9
+  Updated: 2026-12-18T06:00:14Z
+  Total Products: 10
 - [Coffee Tables South Africa](https://www.artisansa.co.za/collections/coffee-tables-south-africa): Modern Coffee Tables South Africa | Glass & Nesting TablesShop modern coffee tables in South Africa from Artisan Furniture. Explore glass coffee tables, nesting coffee table sets and stylish lounge centrepieces designed for contemporary homes.Find practical and elegant coffee tables for apartments, family homes and modern living spaces with designs that combine style and everyday functionality.
-  Updated: 2026-12-07T12:14:09Z
+  Updated: 2026-12-16T15:21:50Z
   Total Products: 6
 - [Living Room Furniture South Africa](https://www.artisansa.co.za/collections/living-room-furniture-south-africa): Modern Living Room Furniture South Africa | Lounge FurnitureShop modern living room furniture in South Africa from Artisan Furniture. Discover stylish coffee tables, side tables and contemporary lounge furniture designed for comfortable and modern homes.Our collection features practical furniture solutions for apartments, family homes and everyday living spaces.
-  Updated: 2026-12-12T07:09:37Z
-  Total Products: 28
-- [Modern Side Tables South Africa](https://www.artisansa.co.za/collections/modern-side-tables-south-africa): Modern Side Tables for South African HomesExplore stylish side tables designed to complement modern living rooms, bedrooms and lounge spaces across South Africa. Discover contemporary side tables, end tables and accent furniture from Artisan Furniture.Perfect for placing beside sofas, chairs and beds, our side table collection combines practical functionality with modern design.
-  Updated: 2026-12-12T07:09:37Z
-  Total Products: 10
-- [Storage Furniture South Africa](https://www.artisansa.co.za/collections/storage-furniture-south-africa): Modern Storage Furniture South AfricaShop practical storage furniture designed for South African homes. Discover storage cabinets, chest of drawers, organisers and space-saving solutions for bedrooms, living rooms and home offices.Our storage collection combines modern design, durable materials and functional organisation to help keep every room tidy and stylish.
-  Updated: 2026-12-08T08:35:42Z
-  Total Products: 32
-- [Bedroom Furniture South Africa](https://www.artisansa.co.za/collections/bedroom-furniture-south-africa): Modern Bedroom Furniture South AfricaCreate a comfortable and organised bedroom with modern bedroom furniture from Artisan Furniture. Explore chest of drawers, storage cabinets and practical bedroom storage solutions designed for South African homes.Our bedroom furniture collection combines style, functionality and space-saving designs for apartments and family homes.
-  Updated: 2026-12-12T07:09:37Z
-  Total Products: 23
-- [Living Room Storage Furniture South Africa](https://www.artisansa.co.za/collections/living-room-storage-furniture-south-africa): Living Room Storage Solutions South AfricaDiscover stylish living room storage furniture for modern South African homes. Find storage cabinets, organisers and multifunctional furniture designed to keep your lounge neat and functional.Perfect for storing books, accessories, electronics and everyday essentials while adding a modern touch to your living space.
-  Updated: 2026-12-08T08:27:23Z
-  Total Products: 18
-- [Home Storage Furniture South Africa](https://www.artisansa.co.za/collections/home-storage-furniture-south-africa): Home Storage Furniture South AfricaCreate a more organised home with modern storage furniture designed for South African living spaces. Explore storage cabinets, chest of drawers, bedroom storage and multifunctional organisers from Artisan Furniture.Our home storage collection helps maximise space while adding practical style to bedrooms, lounges, entryways and home offices.
-  Updated: 2026-12-08T08:35:42Z
-  Total Products: 32
-- [Bedroom Storage Solutions South Africa](https://www.artisansa.co.za/collections/bedroom-storage-solutions-south-africa): Bedroom Storage Solutions South AfricaKeep bedrooms organised with practical storage solutions designed for South African homes. Explore fabric drawer cabinets, bedroom organisers and space-saving furniture for clothes, blankets and everyday essentials.Perfect for apartments and family homes, our bedroom storage collection combines modern design with functional organisation.
-  Updated: 2026-12-08T08:27:23Z
-  Total Products: 15
-- [Apartment Storage Furniture South Africa](https://www.artisansa.co.za/collections/apartment-storage-furniture-south-africa): Apartment Storage Furniture South AfricaMaximise your living space with smart storage furniture designed for South African apartments and smaller homes. Discover compact storage cabinets, fabric drawer organisers and multifunctional furniture.Ideal for bedrooms, lounges and home offices where practical space-saving solutions are needed.
-  Updated: 2026-12-08T08:27:23Z
-  Total Products: 24
-- [Home Organisation Furniture South Africa](https://www.artisansa.co.za/collections/home-organisation-furniture-south-africa): Home Organisation Furniture South AfricaCreate a cleaner and more organised home with practical furniture solutions designed for South African lifestyles. Explore storage cabinets, drawer organisers and space-saving furniture for bedrooms, lounges and apartments.Our home organisation collection combines modern design, functionality and smart storage solutions to help maximise your living space.
-  Updated: 2026-12-08T08:35:42Z
+  Updated: 2026-12-21T12:11:46Z
   Total Products: 31
+- [Modern Side Tables South Africa](https://www.artisansa.co.za/collections/modern-side-tables-south-africa): Modern Side Tables for South African HomesExplore stylish side tables designed to complement modern living rooms, bedrooms and lounge spaces across South Africa. Discover contemporary side tables, end tables and accent furniture from Artisan Furniture.Perfect for placing beside sofas, chairs and beds, our side table collection combines practical functionality with modern design.
+  Updated: 2026-12-21T12:11:46Z
+  Total Products: 11
+- [Storage Furniture South Africa](https://www.artisansa.co.za/collections/storage-furniture-south-africa): Modern Storage Furniture South AfricaShop practical storage furniture designed for South African homes. Discover storage cabinets, chest of drawers, organisers and space-saving solutions for bedrooms, living rooms and home offices.Our storage collection combines modern design, durable materials and functional organisation to help keep every room tidy and stylish.
+  Updated: 2026-12-21T09:57:52Z
+  Total Products: 35
+- [Bedroom Furniture South Africa](https://www.artisansa.co.za/collections/bedroom-furniture-south-africa): Modern Bedroom Furniture South AfricaCreate a comfortable and organised bedroom with modern bedroom furniture from Artisan Furniture. Explore chest of drawers, storage cabinets and practical bedroom storage solutions designed for South African homes.Our bedroom furniture collection combines style, functionality and space-saving designs for apartments and family homes.
+  Updated: 2026-12-21T12:11:46Z
+  Total Products: 26
+- [Living Room Storage Furniture South Africa](https://www.artisansa.co.za/collections/living-room-storage-furniture-south-africa): Living Room Storage Solutions South AfricaDiscover stylish living room storage furniture for modern South African homes. Find storage cabinets, organisers and multifunctional furniture designed to keep your lounge neat and functional.Perfect for storing books, accessories, electronics and everyday essentials while adding a modern touch to your living space.
+  Updated: 2026-12-21T09:57:52Z
+  Total Products: 20
+- [Home Storage Furniture South Africa](https://www.artisansa.co.za/collections/home-storage-furniture-south-africa): Home Storage Furniture South AfricaCreate a more organised home with modern storage furniture designed for South African living spaces. Explore storage cabinets, chest of drawers, bedroom storage and multifunctional organisers from Artisan Furniture.Our home storage collection helps maximise space while adding practical style to bedrooms, lounges, entryways and home offices.
+  Updated: 2026-12-21T09:57:52Z
+  Total Products: 35
+- [Bedroom Storage Solutions South Africa](https://www.artisansa.co.za/collections/bedroom-storage-solutions-south-africa): Bedroom Storage Solutions South AfricaKeep bedrooms organised with practical storage solutions designed for South African homes. Explore fabric drawer cabinets, bedroom organisers and space-saving furniture for clothes, blankets and everyday essentials.Perfect for apartments and family homes, our bedroom storage collection combines modern design with functional organisation.
+  Updated: 2026-12-21T09:57:52Z
+  Total Products: 17
+- [Apartment Storage Furniture South Africa](https://www.artisansa.co.za/collections/apartment-storage-furniture-south-africa): Apartment Storage Furniture South AfricaMaximise your living space with smart storage furniture designed for South African apartments and smaller homes. Discover compact storage cabinets, fabric drawer organisers and multifunctional furniture.Ideal for bedrooms, lounges and home offices where practical space-saving solutions are needed.
+  Updated: 2026-12-21T07:43:21Z
+  Total Products: 26
+- [Home Organisation Furniture South Africa](https://www.artisansa.co.za/collections/home-organisation-furniture-south-africa): Home Organisation Furniture South AfricaCreate a cleaner and more organised home with practical furniture solutions designed for South African lifestyles. Explore storage cabinets, drawer organisers and space-saving furniture for bedrooms, lounges and apartments.Our home organisation collection combines modern design, functionality and smart storage solutions to help maximise your living space.
+  Updated: 2026-12-21T09:57:52Z
+  Total Products: 34
 - [Shoe Storage Solutions South Africa](https://www.artisansa.co.za/collections/shoe-storage-solutions-south-africa): Shoe Storage Solutions South AfricaKeep your footwear organised with practical shoe storage solutions designed for South African homes. Explore tiered shoe racks, shoe organisers and space-saving storage furniture for entrances, bedrooms and apartments.Our shoe storage collection helps maximise space while keeping everyday shoes neat and easy to access.
-  Updated: 2026-12-04T12:17:58Z
+  Updated: 2026-12-16T15:21:51Z
   Total Products: 8
 - [Entryway Storage Furniture South Africa](https://www.artisansa.co.za/collections/entryway-storage-furniture-south-africa): Entryway Storage Furniture South AfricaCreate a cleaner entrance area with practical entryway storage furniture designed for South African homes. Discover shoe racks, organisers and compact storage solutions for apartments and family houses.Perfect for keeping shoes, accessories and daily essentials organised near your front door.
-  Updated: 2026-12-06T12:14:19Z
-  Total Products: 9
+  Updated: 2026-12-21T09:57:52Z
+  Total Products: 11
 - [Small Space Furniture South Africa](https://www.artisansa.co.za/collections/small-space-furniture-south-africa): Small Space Furniture South AfricaMaximise your living space with smart small space furniture designed for South African apartments, flats and compact homes. Explore vertical storage, organisers and practical furniture solutions.Ideal for customers looking for space-saving designs without compromising everyday functionality.
-  Updated: 2026-12-12T07:09:37Z
-  Total Products: 38
+  Updated: 2026-12-21T12:11:46Z
+  Total Products: 41
 - [Home Office Furniture South Africa](https://www.artisansa.co.za/collections/home-office-furniture-south-africa): Home Office Furniture for South African HomesMake working from home more comfortable with practical home office furniture in South Africa. Browse compact computer desks, folding workstations, study tables and supportive office seating for bedrooms, apartments and dedicated workspaces.Choose furniture that fits your available floor space, daily work routine and home style. Explore our office furniture range or find a suitable chair in our ergonomic office chairs collection.Plan your workspaceFor smaller rooms, a foldable desk or a desk with a raised shelf can help keep your work area tidy. Always check the dimensions and available  before ordering.
-  Updated: 2026-12-12T07:09:37Z
-  Total Products: 46
+  Updated: 2026-12-21T12:11:46Z
+  Total Products: 47
 - [Study Furniture South Africa](https://www.artisansa.co.za/collections/study-furniture-south-africa): Study Furniture and Desks in South AfricaCreate a practical space for homework, remote learning or exam preparation with study furniture in South Africa. Shop student desks, computer tables and desks with shelving for books, stationery and devices.Whether you are planning a study corner in a bedroom or a work area in a flat, check tabletop size and room measurements when selecting a desk. Our home office furniture collection offers more work-from-home options, while ergonomic office chairs can complete a seating setup.
-  Updated: 2026-12-12T07:09:37Z
-  Total Products: 32
+  Updated: 2026-12-21T12:11:46Z
+  Total Products: 33
 - [Small Space Workspace South Africa](https://www.artisansa.co.za/collections/small-space-workspace-south-africa): Small Space Desks and Workstations South AfricaMake room to work or study without giving up valuable floor space. Explore space-saving desks and compact workstations in South Africa for apartments, bedrooms and shared spaces.Folding computer desks, slim tables and desks with shelves can help keep everyday essentials close at hand. Compare dimensions, check available wall space and choose the setup that suits your room. Browse more options in home office furniture and study furniture.
-  Updated: 2026-12-12T07:09:37Z
-  Total Products: 15
+  Updated: 2026-12-21T12:11:46Z
+  Total Products: 16
 - [All Products Best ](https://www.artisansa.co.za/collections/all-products-best-)
-  Updated: 2026-12-13T16:19:25Z
-  Total Products: 170
+  Updated: 2026-12-21T12:11:46Z
+  Total Products: 193
+- [Console Tables](https://www.artisansa.co.za/collections/console-tables): Shop console tables in South Africa for hallways and living rooms. Choose glass tops, drawers or shelves. Nationwide delivery or Germiston pickup.
+  Updated: 2026-12-16T15:21:51Z
+  Total Products: 7
+- [Storage Racks & Trolleys](https://www.artisansa.co.za/collections/storage-racks-trolleys): Shop storage racks and trolleys in South Africa. Compare ladder shelves, folding racks and rolling carts. Nationwide delivery or Germiston pickup.
+  Updated: 2026-12-16T15:21:51Z
+  Total Products: 13
+- [Storage Cabinets & Chests](https://www.artisansa.co.za/collections/storage-cabinets-chests): Shop storage cabinets and chests in South Africa. Compare drawer units, steel cabinets and lift-top storage. Nationwide delivery or Germiston pickup.
+  Updated: 2026-12-21T09:57:53Z
+  Total Products: 10
 
 ## Blogs
 
@@ -2783,7 +2762,7 @@
     Author: Artisan Furniture
     Tags: small room storage ideas for apartments, South Africa Furniture, storage and organisers
   - [Shoe Cabinet South Africa: 3 Options for Every Entryway | ArtisanSA](https://www.artisansa.co.za/blogs/industry-trends/shoe-cabinet-south-africa): Shoe Cabinet South Africa: 3 Options for Every Entryway | ArtisanSA
-    Updated: 2026-08-11T07:42:30Z
+    Updated: 2026-12-16T06:47:58Z
     Author: Artisan Furniture
     Tags: entryway storage, rattan shoe cabinet, shoe bench SA, shoe cabinet south africa, shoe storage SA
   - [Space-Saving Furniture Ideas for Small Homes | Artisan SA](https://www.artisansa.co.za/blogs/industry-trends/space-saving-furniture-ideas-small-homes): Space-Saving Furniture Ideas for Small Homes | Artisan SA
@@ -2841,8 +2820,8 @@
   Updated: 2026-05-05T01:57:31Z
 - [Contact ArtisanSA | Premium Furniture Store in Gauteng](https://www.artisansa.co.za/pages/contact-artisansa): Contact ArtisanSA today. Looking to elevate your home with modern, comfortable furniture? Our South African support team is ready to help with prod...
   Updated: 2026-09-09T08:29:05Z
-- [Policies | Artisan SA](https://www.artisansa.co.za/pages/policies): Returns and Refunds. At Artisansa Furniture we aim to ensure that our customers have an enjoyable shopping experience. If for any reason you are no...
-  Updated: 2026-07-31T09:11:24Z
+- [Policies | Artisan SA](https://www.artisansa.co.za/pages/policies): Returns and Refunds.For our current change-of-mind return window, refund process and guidance on damaged, incomplete or defective orders, see the R...
+  Updated: 2026-12-21T03:03:32Z
 - [Wishlist | Premium Furniture by ArtisanSA](https://www.artisansa.co.za/pages/wishlist): Welcome to your personal Wishlist at ArtisanSA. We understand that designing the perfect living space is a beautiful journey, and choosing the righ...
   Updated: 2026-05-05T02:59:10Z
 - [DIY Assembly Instructions | Artisan SA](https://www.artisansa.co.za/pages/diy-assembly-instructions): Learn more about DIY Assembly Instructions at Artisan SA. We provide premium furniture, secure shopping, and excellent customer service.
@@ -2874,17 +2853,19 @@
 - [furniture shopping FAQs - Answers to Your Queries](https://www.artisansa.co.za/pages/faq): How do I check whether furniture will fit my room?Measure the floor space, wall area, doorways and access route before choosing an item. Compare yo...
   Updated: 2026-10-30T03:09:57Z
 - [FAQS - Your Questions Answered at Artisan SA](https://www.artisansa.co.za/pages/faqs): .faq-wrapper { font-family: inherit; max-width: 100%; margin: 0; padding: 60px 0; } .faq-intro { text-align: center; margin-bottom: 56px; } .faq-in...
-  Updated: 2026-07-31T09:54:52Z
+  Updated: 2026-12-21T02:39:17Z
 - [Contact Us - Get in Touch with Our Team](https://www.artisansa.co.za/pages/contact-us): .contact-page { padding: 60px 0; background: #fafafa; } .contact-notice { background: #ffffff; padding: 28px 26px; border-radius: 14px; border-top:...
   Updated: 2026-09-09T08:28:20Z
-- [Returns And Refund Policy | Artisan SA](https://www.artisansa.co.za/pages/returns-and-refund-policy): At Artisansa Furniture, we take pride in the quality of our products and aim to ensure you are completely satisfied with your purchase. If somethin...
-  Updated: 2026-08-12T07:21:35Z
+- [Returns And Refund Policy | Artisan SA](https://www.artisansa.co.za/pages/returns-and-refund-policy): Artisan SA (by Artisan Furniture Warehouse) offers a 14-day change-of-mind return policy. If your order arrives damaged, is missing parts or develo...
+  Updated: 2026-12-21T02:39:17Z
 - [Track My Order | ArtisanSA Premium Furniture](https://www.artisansa.co.za/pages/track-my-order): Track Your Order Thank you for shopping with Artisan SA! To track your order, please follow the steps below: Option 1: Via Your Account If you crea...
   Updated: 2026-07-31T09:14:29Z
 - [Wishlist | Premium Furniture by ArtisanSA](https://www.artisansa.co.za/pages/swym-wishlist): Welcome to your personal Wishlist at ArtisanSA. We understand that designing the perfect living space is a beautiful journey, and choosing the righ...
   Updated: 2026-05-05T02:44:53Z
 - [History Quote](https://www.artisansa.co.za/pages/history-quotes)
   Updated: 2026-09-10T08:12:40Z
+- [ArtisanSA Links](https://www.artisansa.co.za/pages/links): ArtisanSA Minimalist Furniture & Home Living in South Africa • Nationwide Delivery & Germiston Pickup Shop Our WebsiteChat on WhatsApp (Stock & Quo...
+  Updated: 2026-12-15T03:32:45Z
 
 ## Policies
 
