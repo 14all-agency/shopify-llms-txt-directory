@@ -6,12 +6,12 @@
 - Timezone: America/Chicago
 - Created At: 2022-06-10T19:18:52Z
 - Contact Email: support@merchmadeeasy.com
-- Updated At: 2026-12-14T01:31:34.452Z
+- Updated At: 2026-12-22T01:44:17.705Z
 
 ## Products
 
 - [Rearview Mirror Tee](https://jacksondeanofficialstore.merchmadeeasy.com/products/rearview-mirror-tee): Jackson Dean rearview mirror tee in white Unisex fit 100% Cotton
-  Updated: 2026-12-01T19:52:54Z
+  Updated: 2026-12-17T04:55:19Z
   Vendor: Jackson Dean
   Product Type: Apparel & Accessories
   Availability: Available
@@ -32,7 +32,7 @@
     Availability: Not Available
     Price: $35.00 USD
 - [Moon Sweatshirt](https://jacksondeanofficialstore.merchmadeeasy.com/products/ladies-moon-tee): Jackson Dean moon sweatshirt in grey Unisex fit 100% Cotton
-  Updated: 2026-12-01T19:52:55Z
+  Updated: 2026-12-17T04:55:19Z
   Vendor: Jackson Dean
   Product Type: Apparel & Accessories
   Availability: Available
@@ -53,14 +53,14 @@
     Availability: Available
     Price: $55.00 USD
 - [Antler Koozie - Black](https://jacksondeanofficialstore.merchmadeeasy.com/products/antler-koozie): Jackson Dean antler koozie in black 12 oz koozie
-  Updated: 2026-12-08T13:54:43Z
+  Updated: 2026-12-17T22:21:36Z
   Vendor: Jackson Dean
   Product Type: Apparel & Accessories
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0580/0165/3794/files/blackantlerkoozie.png?v=1693244998
   Price: $6.00 USD
 - [Moon Tee](https://jacksondeanofficialstore.merchmadeeasy.com/products/copy-of-rearview-mirror-tee): Jackson Dean moon tee Unisex fit 100% Cotton
-  Updated: 2026-12-01T19:52:56Z
+  Updated: 2026-12-17T04:55:21Z
   Vendor: Jackson Dean
   Product Type: Apparel & Accessories
   Availability: Available
@@ -81,7 +81,7 @@
     Availability: Not Available
     Price: $35.00 USD
 - [Train Car Tee](https://jacksondeanofficialstore.merchmadeeasy.com/products/train-car-tee): Jackson Dean Train Car Tee in brown Unisex fit 100% Cotton
-  Updated: 2026-12-13T15:38:27Z
+  Updated: 2026-12-17T04:55:22Z
   Vendor: Jackson Dean
   Product Type: Apparel & Accessories
   Availability: Available
@@ -102,7 +102,7 @@
     Availability: Not Available
     Price: $35.00 USD
 - [Photo Tee](https://jacksondeanofficialstore.merchmadeeasy.com/products/photo-tee): Jackson Dean Photo Tee-- order the new tee now! Unisex fit 100% Cotton
-  Updated: 2026-12-08T13:54:42Z
+  Updated: 2026-12-17T04:55:22Z
   Vendor: Jackson Dean
   Product Type: Apparel & Accessories
   Availability: Available
@@ -123,21 +123,21 @@
     Availability: Not Available
     Price: $35.00 USD
 - [On The Back Of My Dreams - 2LP](https://jacksondeanofficialstore.merchmadeeasy.com/products/on-the-back-of-my-dreams-mystic-smoke-vinyl-2lp): Jackson Dean's album On The Back Of My Dreams now available on mystic smoke 2LP!
-  Updated: 2026-12-06T20:46:06Z
+  Updated: 2026-12-17T04:55:23Z
   Vendor: Jackson Dean Official Store
   Product Type: Double Vinyl
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0580/0165/3794/files/BackofMyDreams2LP.png?v=1722618350
   Price: $29.98 USD
 - [On The Back Of My Dreams - CD](https://jacksondeanofficialstore.merchmadeeasy.com/products/on-the-back-of-my-dreams-jewelcase-cd): Jackson Dean's album On The Back Of My Dreams now available on CD! Release Date: September 6, 2024
-  Updated: 2026-12-13T14:11:06Z
+  Updated: 2026-12-17T04:55:23Z
   Vendor: Jackson Dean Official Store
   Product Type: Music CDs
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0580/0165/3794/files/JD-ON-THE-BACK-OF-MY-DREAMS-CD_45e3f574-13da-4f8f-aa33-7bb155b692ed.png?v=1723217602
   Price: $11.98 USD
 - [Ladies Tee](https://jacksondeanofficialstore.merchmadeeasy.com/products/ladies-tee): Jackson Dean Ladies Tee 100% Cotton
-  Updated: 2026-12-01T19:52:59Z
+  Updated: 2026-12-17T04:55:23Z
   Vendor: Jackson Dean
   Product Type: Apparel & Accessories
   Availability: Available
@@ -158,7 +158,7 @@
     Availability: Available
     Price: $25.00 USD
 - [Free Tee](https://jacksondeanofficialstore.merchmadeeasy.com/products/free-tee): This tee is an online exclusive Jackson Dean Free Tee in the color brown savana 100% Cotton
-  Updated: 2026-12-13T15:38:26Z
+  Updated: 2026-12-17T04:55:24Z
   Vendor: Jackson Dean
   Product Type: Apparel & Accessories
   Availability: Available
@@ -182,7 +182,7 @@
     Availability: Available
     Price: $35.00 USD
 - [Crow Pocket Tee](https://jacksondeanofficialstore.merchmadeeasy.com/products/crow-pocket-tee): Jackson Dean Crow Pocket Tee in Black 100% Cotton Unisex SIZE CHART Size Body Length (in) Chest Width (Laid Flat) S 27 18 M 29 20 L 31 22 XL 32 24 2XL 33 26 3XL 34 28
-  Updated: 2026-12-12T15:46:45Z
+  Updated: 2026-12-17T22:21:28Z
   Vendor: Jackson Dean
   Product Type: Apparel & Accessories
   Availability: Available
@@ -206,7 +206,7 @@
     Availability: Not Available
     Price: $35.00 USD
 - [Magnolia Tee](https://jacksondeanofficialstore.merchmadeeasy.com/products/magnolia-tee): Jackson Dean Magnolia Tee in Charcoal 100% Cotton Unisex SIZE CHART Size Body Length (in) Chest Width (Laid Flat) S 28 18 M 29 20 L 30 22 XL 31 24 2XL 32 26 3XL 33 28
-  Updated: 2026-12-13T00:57:46Z
+  Updated: 2026-12-17T04:55:25Z
   Vendor: Jackson Dean
   Product Type: Apparel & Accessories
   Availability: Available
@@ -230,14 +230,14 @@
     Availability: Not Available
     Price: $35.00 USD
 - [LIAR Hat](https://jacksondeanofficialstore.merchmadeeasy.com/products/liar-hat): Two-toned embroidered LIAR hat in Natural/Brown Jackson Dean embroidered on the back Snapback closure
-  Updated: 2026-12-03T22:33:50Z
+  Updated: 2026-12-17T04:55:25Z
   Vendor: Jackson Dean
   Product Type: Apparel & Accessories
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0580/0165/3794/files/LIAR-Hat.png?v=1775157581
   Price: $45.00 USD
 - [Coyote Tee](https://jacksondeanofficialstore.merchmadeeasy.com/products/coyote-tee): Jackson Dean Coyote Tee in White 100% Cotton Unisex SIZE CHART Size Body Length (in) Chest Width (Laid Flat) S 28 18 M 29 20 L 30 22 XL 31 24 2XL 32 26
-  Updated: 2026-12-01T19:53:01Z
+  Updated: 2026-12-17T04:55:26Z
   Vendor: Jackson Dean
   Product Type: Apparel & Accessories
   Availability: Available
@@ -258,14 +258,14 @@
     Availability: Not Available
     Price: $35.00 USD
 - [Magnolia Sage - CD](https://jacksondeanofficialstore.merchmadeeasy.com/products/magnolia-sage-cd): Jackson Dean's new album Magnolia Dreams available on CD Release Date: April 24, 2026
-  Updated: 2026-12-13T16:34:30Z
+  Updated: 2026-12-21T12:21:27Z
   Vendor: Jackson Dean Official Store
   Product Type: Music CDs
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0580/0165/3794/files/JDMAGNOLIASAGECD.png?v=1777041540
   Price: $12.98 USD
 - [Magnolia Women's V-Neck](https://jacksondeanofficialstore.merchmadeeasy.com/products/magnolia-womens-v-neck): Jackson Dean Magnolia Tee in Forest Green 100% Cotton Women's cut
-  Updated: 2026-12-03T16:26:02Z
+  Updated: 2026-12-17T04:55:27Z
   Vendor: Jackson Dean
   Product Type: Apparel & Accessories
   Availability: Available
@@ -289,37 +289,37 @@
 ## Collections
 
 - [Featured](https://jacksondeanofficialstore.merchmadeeasy.com/collections/frontpage)
-  Updated: 2026-12-13T12:08:38Z
+  Updated: 2026-12-18T12:08:49Z
   Total Products: 25
 - [Apparel](https://jacksondeanofficialstore.merchmadeeasy.com/collections/apparel)
-  Updated: 2026-12-13T12:08:38Z
+  Updated: 2026-12-18T12:08:49Z
   Total Products: 14
 - [Accessories](https://jacksondeanofficialstore.merchmadeeasy.com/collections/accessories)
-  Updated: 2026-12-09T12:09:09Z
+  Updated: 2026-12-18T12:08:49Z
   Total Products: 7
 - [All](https://jacksondeanofficialstore.merchmadeeasy.com/collections/all)
-  Updated: 2026-12-13T12:08:38Z
+  Updated: 2026-12-18T12:08:49Z
   Total Products: 16
 - [Music](https://jacksondeanofficialstore.merchmadeeasy.com/collections/music)
-  Updated: 2026-12-07T12:10:22Z
+  Updated: 2026-12-16T16:37:42Z
   Total Products: 8
 - [On The Back Of My Dreams Collection](https://jacksondeanofficialstore.merchmadeeasy.com/collections/on-the-back-of-my-dreams-collection)
-  Updated: 2026-12-07T12:10:22Z
+  Updated: 2026-12-16T16:37:42Z
   Total Products: 2
 - [New Arrivals](https://jacksondeanofficialstore.merchmadeeasy.com/collections/new-arrivals)
-  Updated: 2026-12-13T12:08:38Z
+  Updated: 2026-12-18T12:08:49Z
   Total Products: 10
 - [EasyGift All Products](https://jacksondeanofficialstore.merchmadeeasy.com/collections/easygift-all-products): EasyGift all products collection
-  Updated: 2026-12-13T12:08:38Z
+  Updated: 2026-12-18T12:08:49Z
   Total Products: 29
 - [Memorial Day ](https://jacksondeanofficialstore.merchmadeeasy.com/collections/memorial-day-)
-  Updated: 2026-12-13T12:08:38Z
+  Updated: 2026-12-18T12:08:49Z
   Total Products: 7
 - [Magnolia Sage](https://jacksondeanofficialstore.merchmadeeasy.com/collections/magnolia-sage-collection)
-  Updated: 2026-12-13T12:08:38Z
+  Updated: 2026-12-16T16:37:42Z
   Total Products: 4
 - [Black Friday ](https://jacksondeanofficialstore.merchmadeeasy.com/collections/black-friday-)
-  Updated: 2026-12-13T12:08:38Z
+  Updated: 2026-12-18T12:08:49Z
   Total Products: 13
 
 ## Store Pages
