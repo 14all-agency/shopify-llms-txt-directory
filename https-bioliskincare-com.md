@@ -12,7 +12,7 @@ Beyond its products, Bioli publishes Bionotes, an educational knowledge hub feat
 - Timezone: Europe/Copenhagen
 - Created At: 2022-01-14T11:41:51Z
 - Contact Email: info@bioliskincare.com
-- Updated At: 2026-12-15T00:26:03.954Z
+- Updated At: 2026-12-22T00:29:35.852Z
 
 Bioli is a Danish biotech skincare company founded in 2021. Our mission is to improve skin health while minimizing environmental impact through biotechnology.
 
@@ -33,91 +33,91 @@ https://bioliskincare.com/blogs/bionotes
 ## Products
 
 - [Moisturizing and Protecting Face Cream – Antoxidant & 8hr Moisture | B](https://bioliskincare.com/products/moisturizing-and-protecting-face-cream): Rich yet airy face cream with high protection and all-day moisture for smooth, balanced, healthy skin. AllergyCertified, unisex, 100% biodegradable jar.
-  Updated: 2026-12-13T20:41:13Z
+  Updated: 2026-12-21T09:40:45Z
   Vendor: Bioli
-  Product Type: Day cream
+  Product Type: Face Cream
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0568/2672/4492/files/bioli-moisturizing-and-protecting-face-cream-1.jpg?v=1796371129
   Price: kr 485.00 DKK
 - [Face Cream & Facial Towel Set – Daily Skincare | Bioli](https://bioliskincare.com/products/daily-day-cream-facial-towel): Discover mindful daily skincare with Moisturizing and Protecting Face Cream, paired with a soft Bioli face towel for simple everyday care. Save 20% on Routine Sets.
-  Updated: 2026-11-29T01:13:04Z
+  Updated: 2026-12-19T09:05:11Z
   Vendor: Bioli
   Product Type: Bundle
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0568/2672/4492/files/Face_Cream_Face_Towel_Bioli_skincare_routine_set.png?v=1795871528
   Price: kr 488.00 DKK
 - [Strengthening Serum – Silky soft for a healthy skin | Bioli](https://bioliskincare.com/products/strengthening-serum): Silky-smooth serum filled with bioactives to provide protection, soothe, and support the skin barrier. Leaves skin strong and resilient. 100% biodegradable packaging.
-  Updated: 2026-12-13T23:02:56Z
+  Updated: 2026-12-18T19:30:11Z
   Vendor: Bioli
   Product Type: Serum
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0568/2672/4492/files/bioli-skincare-strengthening_serum-30ml-grey-background.jpg?v=1776617996
   Price: kr 625.00 DKK
 - [Clarifying Cleanser and Exfoliator – 2-in-1 for all skin types | Bioli](https://bioliskincare.com/products/clarifying-cleanser-and-exfoliator): A velvety 2-in-1 gel cleanser that gently cleanses and moisturizes. When left on the skin for longer, it also exfoliates. Leaves skin clean, soft and refreshed. 100% biodegradable packaging.
-  Updated: 2026-12-13T23:02:55Z
+  Updated: 2026-12-20T10:45:47Z
   Vendor: Bioli
   Product Type: Cleanser
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0568/2672/4492/files/bioli-skincare-clarifyingcleanserandexfoliator-250ml-grey-background_e3041a1b-cdcd-4345-a3f4-da3cd79eb8ea.jpg?v=1776606162
   Price: kr 375.00 DKK
 - [Soft cotton facial towel for sensitive skin | Bioli skincare](https://bioliskincare.com/products/facial-towel): Soft white facial towel made from 100% pure cotton. Gentle on sensitive skin and ideal for daily facial cleansing.
-  Updated: 2026-12-02T14:44:29Z
+  Updated: 2026-12-17T09:16:18Z
   Vendor: Bioli
   Product Type: Towel
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0568/2672/4492/files/Bioli_Face_Towel_white_cotton_Sensitive_skin.png?v=1795871053
   Price: kr 125.00 DKK
 - [Skincare Trio Set – Cleanser, Serum & Cream | Bioli](https://bioliskincare.com/products/trio-cleanser-serum-day-cream): Mindful skincare gift set with cleanser, face cream and serum. Fragrance-free, allergy- and gentle on sensitive skin. Save 20% on Routine Sets.
-  Updated: 2026-12-13T23:02:55Z
+  Updated: 2026-12-19T18:41:15Z
   Vendor: Bioli
   Product Type: Bundle
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0568/2672/4492/files/Bioli_Gift_Set_-_Cleanser_Serum_Day_Cream.png?v=1777442179
   Price: kr 1,188.00 DKK
 - [Full Skincare Gift Set – 4 Piece Biotech Bundle | Bioli](https://bioliskincare.com/products/gift-set-cleanser-serum-facecream-towel): Beautiful skincare gift set with cleanser, cream, serum and a facial towel. Fragrance-free, allergy- and gentle on sensitive skin. Beautifully gift-ready.
-  Updated: 2026-12-14T00:58:36Z
+  Updated: 2026-12-17T12:03:59Z
   Vendor: Bioli
   Product Type: Gift Set
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0568/2672/4492/files/bioli-skincare-conscious-gift-set-cleanser-serum-daycream-towel-4.5.png?v=1780646584
   Price: kr 1,449.00 DKK
 - [Skincare Gift Set – Cleanser, Serum & Face Cream | Bioli](https://bioliskincare.com/products/gift-set-cleanser-serum-facecream): Conscious gift set with cleanser, cream and serum. Fragrance-free, allergy- and gentle on sensitive skin. 100% biodegradable packaging. For yourself or some you care about.
-  Updated: 2026-12-14T00:57:39Z
+  Updated: 2026-12-16T18:07:51Z
   Vendor: Bioli
   Product Type: Gift Set
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0568/2672/4492/files/bioliskincare.com_Images_4.5.png?v=1780645959
   Price: kr 1,336.50 DKK
 - [Skincare Essentials – Cleanser & Face Cream | Bioli](https://bioliskincare.com/products/cleanser-face-cream): Mindful skincare gift set with cleanser and face cream. Fragrance-free, allergy- and gentle on sensitive skin. Save 20% on Routine Sets.
-  Updated: 2026-12-14T00:53:25Z
+  Updated: 2026-12-16T18:07:52Z
   Vendor: Bioli
   Product Type: Bundle
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0568/2672/4492/files/Cleanser_DayCream.png?v=1780747040
   Price: kr 688.00 DKK
 - [Serum & Face Cream – Daily Skincare | Bioli](https://bioliskincare.com/products/serum-face-cream): Mindful skincare gift set with serum and face cream. Fragrance-free, allergy- and gentle on sensitive skin. Save 20% on Routine Sets.
-  Updated: 2026-12-14T00:52:57Z
+  Updated: 2026-12-19T09:03:19Z
   Vendor: Bioli
   Product Type: Bundle
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0568/2672/4492/files/Serum_DayCream.png?v=1780747700
   Price: kr 880.00 DKK
 - [Skincare Gift Set – 2-in-1-cleanser and face towel | Bioli](https://bioliskincare.com/products/gift-set-cleanser-towel): Gift set with Bioli's gentle 2-in-1-cleanser and exfoliator and a soft facial towel. Fragrance-free, unisex skincare for healthy skin in a beautiful gift box. 100% biodegradable packaging.
-  Updated: 2026-12-13T23:02:55Z
+  Updated: 2026-12-17T09:22:12Z
   Vendor: Bioli
   Product Type: Gift Set
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0568/2672/4492/files/bioli-skincare-conscious-gift-set-cleanser-towel-1.jpg?v=1789654063
   Price: kr 450.00 DKK
 - [Skincare Gift Set – Gentle face cream and face towel | Bioli](https://bioliskincare.com/products/gift-set-face-cream-towel): Gift set with Bioli's gentle face cream and a soft facial towel. Fragrance-free, unisex skincare with 8-hour moisturization and antioxidant protection. 100% biodegradable packaging.
-  Updated: 2026-12-01T16:52:22Z
+  Updated: 2026-12-16T18:07:53Z
   Vendor: Bioli
   Product Type: Gift Set
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0568/2672/4492/files/bioli-skincare-conscious-gift-set-cleanser-daycream-1.jpg?v=1790245723
   Price: kr 549.00 DKK
 - [Bioli digital gift card](https://bioliskincare.com/products/bioli-gift-card): Give a Bioli gift card to someone you care about – and let them choose their favourite skincare. Delivered digitally, with no physical card, plastic or shipping – just a thoughtful gift, ready to share.
-  Updated: 2026-12-02T00:33:27Z
+  Updated: 2026-12-16T18:07:54Z
   Vendor: Bioli
   Product Type: 
   Availability: Available
@@ -135,14 +135,14 @@ https://bioliskincare.com/blogs/bionotes
     Availability: Available
     Price: kr 1,500.00 DKK
 - [2-1 Cleanser and Exfoliator plus Facial Towel – Daily Skincare | Bioli](https://bioliskincare.com/products/cleanser-facial-towel): Discover mindful daily skincare with Clarifying Cleanser and Exfoliator, paired with a soft Bioli face towel for gentle cleansing and simple everyday care. Save 20% on Routine Sets.
-  Updated: 2026-12-13T23:02:55Z
+  Updated: 2026-12-19T23:51:36Z
   Vendor: Bioli
   Product Type: Bundle
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0568/2672/4492/files/Cleanser_Facial_Towel_Bioli_skincare_routine_set_0840ff34-ed1a-4f7b-81f1-e28b66630c63.png?v=1795871289
   Price: kr 400.00 DKK
 - [3 x soft cotton facial towels for sensitive skin | Bioli skincare](https://bioliskincare.com/products/facial-towel-x-3): Set of three soft white facial towel made from 100% pure cotton. Gentle on sensitive skin and ideal for daily facial cleansing.
-  Updated: 2026-12-02T13:39:16Z
+  Updated: 2026-12-17T09:09:27Z
   Vendor: Bioli
   Product Type: Towel
   Availability: Available
@@ -152,13 +152,13 @@ https://bioliskincare.com/blogs/bionotes
 ## Collections
 
 - [Conscious Gift Boxes](https://bioliskincare.com/collections/conscious-gift-set): Thoughtful skincare gift sets for all skin types. Fragrance-free, allergy-, and 100% biodegradable packaging.
-  Updated: 2026-12-13T12:58:33Z
+  Updated: 2026-12-16T16:02:24Z
   Total Products: 4
 - [Bioli Products](https://bioliskincare.com/collections/bioli-products): Everyday biotech skincare with targeted efficacy and silky textures. Fragrance-free, dermatologically , made in Denmark. 100% biodegradable packaging.
-  Updated: 2026-12-14T12:16:14Z
+  Updated: 2026-12-21T12:08:24Z
   Total Products: 6
 - [Routine Sets](https://bioliskincare.com/collections/routine-sets): Complete daily skincare routines with bioactive enzyme technology. Gentle, effective, and eco-friendly.
-  Updated: 2026-12-13T12:53:22Z
+  Updated: 2026-12-19T06:41:11Z
   Total Products: 5
 
 ## Blogs
@@ -383,11 +383,11 @@ https://bioliskincare.com/blogs/bionotes
 - [Skincare questions answered](https://bioliskincare.com/blogs/skincare-questions-answered): Clear, straightforward answers to common questions about skincare, ingredients and skin concerns, helping you make informed choices for your skin.
   - [What is the best skincare routine for men?](https://bioliskincare.com/blogs/skincare-questions-answered/what-is-the-best-skincare-routine-for-men): <p>Skincare doesn’t have to be complicated. It’s first and foremost about understanding what your skin needs, rather than following a long routine or choosing products simply because they are marketed to men.</p>
 <p>Biologically, there are differences between men’s and women’s skin, including skin thickness, sebum production and facial hair. But men’s skin has the same fundamental needs as women’s skin: cleansing, hydration, barrier support and protection. The right skincare routine therefore depends less on gender and more on your individual skin, its condition and what you want to achieve.</p>
-    Updated: 2026-12-11T10:02:38Z
+    Updated: 2026-12-17T16:17:43Z
     Author: Nina Wiberg Rosenquist
   - [What is the best face cream for redness-prone skin?](https://bioliskincare.com/blogs/skincare-questions-answered/what-is-the-best-face-cream-for-redness-prone-skin): <p>Facial redness can have many different causes. Skin may become red in response to environmental factors such as heat, cold or sunlight, or because of dryness, irritation or sensitivity. Persistent redness can also be associated with rosacea or other skin conditions.</p>
 <p>If your skin is prone to redness, skincare does not necessarily need to be more complicated. A simple routine with mild, well-tolerated formulations can help maintain hydration, support the skin barrier and minimise unnecessary irritation. Read more below on this Focus Page, where we dive deeper into the topic, drawing on the science and expertise behind Bioli.</p>
-    Updated: 2026-12-11T10:03:24Z
+    Updated: 2026-12-17T16:19:52Z
     Author: Nina Wiberg Rosenquist
   - [What is fragrance-free skincare, and why does it matter?](https://bioliskincare.com/blogs/skincare-questions-answered/what-is-fragrance-free-skincare-and-why-does-it-matter): What is fragrance-free skincare, and why does it matter?
     Updated: 2026-12-14T14:39:03Z
@@ -459,7 +459,7 @@ https://bioliskincare.com/blogs/bionotes
 ## Policies
 
 - [Privacy Policy](https://bioliskincare.com/policies/privacy-policy)
-  Updated: 2026-12-08T19:11:39Z
+  Updated: 2026-12-15T16:11:00Z
 - [Shipping Policy](https://bioliskincare.com/policies/shipping-policy)
   Updated: 2025-11-13T07:15:11Z
 - [Refund Policy](https://bioliskincare.com/policies/refund-policy)
