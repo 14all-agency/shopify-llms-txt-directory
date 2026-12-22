@@ -193,12 +193,12 @@ Vellutto is a poor fit for some buyers, and it is worth saying so. Anyone lookin
 - Contact Email: info@vellutto.eu
 - Contact Phone: +31631221023
 - Address: Torenlaan 5B, 1402 AT, Bussum
-- Updated At: 2026-12-15T00:41:53.118Z
+- Updated At: 2026-12-22T00:44:43.041Z
 
 ## Products
 
 - [Wendougee DATA S Espresso Machine | Pressure Profiling](https://vellutto.eu/products/wendougee-data-s-espresso-machine): Wendougee DATA S — 2-5 days delivery in the EU/EEA, dual boiler espresso machine with gear-pump pressure & flow profiling, 2-yr warranty | Vellutto.
-  Updated: 2026-12-13T03:04:56Z
+  Updated: 2026-12-17T18:28:41Z
   Vendor: Wendougee
   Product Type: Espresso Machine
   Availability: Available
@@ -216,7 +216,7 @@ Vellutto is a poor fit for some buyers, and it is worth saying so. Anyone lookin
     Image: https://cdn.shopify.com/s/files/1/1035/1421/0634/files/gray-Wendougee-Data-S-High-End-Home-Espresso-Machine-for-Caf-Quality-Brewing_Vellutto.png?v=1777636745
     Price: €3,695.00 EUR
 - [Wendougee MILO Play | 64mm Single-Dose Espresso Grinder](https://vellutto.eu/products/wendougee-milo-play): Wendougee MILO Play single-dose grinder — 64mm burrs, 400W brushless motor, variable 200–1000 RPM, micron-precise. E-Bar app. EU/EEA shipping, Vellutto.
-  Updated: 2026-12-05T19:42:42Z
+  Updated: 2026-12-17T18:28:42Z
   Vendor: Wendougee
   Product Type: Coffee Grinder
   Availability: Available
@@ -230,7 +230,7 @@ Vellutto is a poor fit for some buyers, and it is worth saying so. Anyone lookin
     Image: https://cdn.shopify.com/s/files/1/1035/1421/0634/files/WendougeeMILOPlayWhiteSide_vellutto.webp?v=1777019813
     Price: €990.00 EUR
 - [Wendougee ARES Commercial coffee Grinder | EU | Vellutto](https://vellutto.eu/products/wendougee-ares): Wendougee ARES 90B / 90B DC commercial coffee grinder with 90mm burrs, grind-by-weight to ±0.2g and 5-inch IoT screen. Insured shipping to EU/EEA | Vellutto
-  Updated: 2026-12-05T19:42:43Z
+  Updated: 2026-12-17T18:28:42Z
   Vendor: Wendougee
   Product Type: Coffee Grinder
   Availability: Available
@@ -252,7 +252,7 @@ Vellutto is a poor fit for some buyers, and it is worth saying so. Anyone lookin
     Image: https://cdn.shopify.com/s/files/1/1035/1421/0634/files/Wendougee-ARES-White_Vellutto.eu.webp?v=1777714423
     Price: €1,795.00 EUR
 - [WPM Primus Espresso Machine | Pressure Profiling, Gear Pump](https://vellutto.eu/products/wpm-primus-espresso-machine-with-gear-pump-pressure-profiling): WPM Primus prosumer espresso machine. 2-5 days delivery, Gear pump, pressure and flow profiling 1 to 12 bar, triple hybrid heating. shipping EU/EEA | Vellutto
-  Updated: 2026-12-14T16:57:15Z
+  Updated: 2026-12-17T18:28:42Z
   Vendor: WPM
   Product Type: Espresso Machine
   Availability: Available
@@ -266,7 +266,7 @@ Vellutto is a poor fit for some buyers, and it is worth saying so. Anyone lookin
     Image: https://cdn.shopify.com/s/files/1/1035/1421/0634/files/WPM_PRIMUS_Silver_Vellutto.png?v=1781644488
     Price: €1,979.00 EUR
 - [WPM KONOS Single Dose Conical Grinder | Conical Burrs](https://vellutto.eu/products/wpm-konos): The WPM KONOS is a 71mm single dose conical Burr grinder with adjustable RPM, anti-static tech and ultra-low retention. We ship to EU/EEA | Vellutto.
-  Updated: 2026-12-05T19:42:43Z
+  Updated: 2026-12-17T18:28:43Z
   Vendor: WPM
   Product Type: Coffee Grinder
   Availability: Available
@@ -280,7 +280,7 @@ Vellutto is a poor fit for some buyers, and it is worth saying so. Anyone lookin
     Image: https://cdn.shopify.com/s/files/1/1035/1421/0634/files/WPM-KONOS-Silver.webp?v=1782134240
     Price: €1,349.00 EUR
 - [WPM ZP1 Single Dose Grinder – Café Quality at Home](https://vellutto.eu/products/wpm-zp1-single-dose-grinder): Shop WPM ZP1: 64mm burrs SSP-LeBrew compatible, brushless motor, stepless grind, variable RPM, Zero retention. single-dose grinder | EU/EEA Shipping | Vellutto
-  Updated: 2026-12-14T17:05:00Z
+  Updated: 2026-12-17T18:28:43Z
   Vendor: WPM
   Product Type: Coffee Grinder
   Availability: Available
@@ -294,7 +294,7 @@ Vellutto is a poor fit for some buyers, and it is worth saying so. Anyone lookin
     Image: https://cdn.shopify.com/s/files/1/1035/1421/0634/files/ZP-1_image_4_a9236201-8139-4e50-9151-48091c505898.webp?v=1777710743
     Price: €1,120.00 EUR
 - [Fellow Espresso Series 1 espresso machine | Vellutto](https://vellutto.eu/products/fellow-espresso-series-1): Fellow Espresso Series 1: prosumer home espresso machine with Boosted Boiler heating, heated group head, and app control. EU/EEA shipping from Vellutto
-  Updated: 2026-12-05T19:42:44Z
+  Updated: 2026-12-17T18:28:45Z
   Vendor: Fellow
   Product Type: Espresso Machine
   Availability: Available
@@ -316,7 +316,7 @@ Vellutto is a poor fit for some buyers, and it is worth saying so. Anyone lookin
     Image: https://cdn.shopify.com/s/files/1/1035/1421/0634/files/Web_PDP_Series1_Sesame-3_eb7b1b68-330a-4646-8e59-08df522144d4.webp?v=1777809484
     Price: €1,499.00 EUR
 - [64mm Flat Burrs: Elevate Your Brewing Experience](https://vellutto.eu/products/64mm-flat-burrs-from-lebrew-elevate-brewing): Experience the difference with our 64mm flat burrs, crafted for clarity and consistency in every cup. Upgrade your brewing game today!
-  Updated: 2026-12-05T19:42:44Z
+  Updated: 2026-12-17T18:28:46Z
   Vendor: LeBrew
   Product Type: Burrs
   Availability: Available
@@ -334,14 +334,14 @@ Vellutto is a poor fit for some buyers, and it is worth saying so. Anyone lookin
     Image: https://cdn.shopify.com/s/files/1/1035/1421/0634/files/74f5bdd2504f3e6562fa11307a538c4f.avif?v=1778413524
     Price: €160.00 EUR
 - [LeBrew RoastSee Fusion - Your All-in-One Coffee Analyzer](https://vellutto.eu/products/lebrew-roastsee-fusion-coffee-analyzer): LeBrew RoastSee Fusion is your all-in-one coffee analyzer for precise measurements of roast color, moisture, density, and water activity.
-  Updated: 2026-12-05T19:42:45Z
+  Updated: 2026-12-17T18:28:47Z
   Vendor: LEBREW
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1035/1421/0634/files/Fusion-1.png?v=1780398495
   Price: €860.00 EUR
 - [TIMEMORE Sculptor 064S Grinder – Precision Espresso & Filter](https://vellutto.eu/products/timemore-sculptor-064s-grinder-precision-espresso-filter-black-and-white): Discover the TIMEMORE Sculptor 064s grinder, the perfect blend of style and precision for espresso lovers. Elevate your coffee experience today!
-  Updated: 2026-12-05T19:42:45Z
+  Updated: 2026-12-17T18:28:48Z
   Vendor: TIMEMORE
   Product Type: Coffee Grinder
   Availability: Available
@@ -355,7 +355,7 @@ Vellutto is a poor fit for some buyers, and it is worth saying so. Anyone lookin
     Image: https://cdn.shopify.com/s/files/1/1035/1421/0634/files/TIMEMORE_SCULPTOR_064_064S_TME_70TGD060AA001_TME_70TGD060AA102_1.webp?v=1781863090
     Price: €649.00 EUR
 - [Timemore Sculptor 078 burrs / 078s | LeBrew 78mm Burrs](https://vellutto.eu/products/timemore-sculptor-078-burrs-lebrew-78mm-burrs): Upgrade your coffee experience with Timemore Sculptor 078 burrs, From LeBrew. precision grinding with durable LeBrew 78mm Burrs, for Timemore grinders.
-  Updated: 2026-12-05T19:42:45Z
+  Updated: 2026-12-17T18:28:48Z
   Vendor: LeBrew
   Product Type: Professional Coffee Grinder Burrs
   Availability: Available
@@ -369,7 +369,7 @@ Vellutto is a poor fit for some buyers, and it is worth saying so. Anyone lookin
     Image: https://cdn.shopify.com/s/files/1/1035/1421/0634/files/1_63fb0805-76f3-4c0a-9f5a-a196f60ce177.png?v=1782216324
     Price: €170.00 EUR
 - [Wendougee Sdragon – Commercial Espresso Machine](https://vellutto.eu/products/wendougee-sdragon-commercial-espresso-machine-for-a-small-coffee-business): Wendougee Sdragon commercial espresso machine, coffee business with the Wendougee Sdragon, dual boilers, saturated group head, pro‑level thermal stability.
-  Updated: 2026-12-05T19:42:46Z
+  Updated: 2026-12-17T18:28:49Z
   Vendor: Vellutto
   Product Type: 
   Availability: Available
@@ -383,7 +383,7 @@ Vellutto is a poor fit for some buyers, and it is worth saying so. Anyone lookin
     Image: https://cdn.shopify.com/s/files/1/1035/1421/0634/files/WendougeeSdragonSingleGroupHeadEspressoMachine.webp?v=1782845992
     Price: €4,049.00 EUR
 - [Wendougee LITA BA & LA Pressure Profiling Espresso Machine](https://vellutto.eu/products/wendougee-lita-ba-la-espresso-machine-with-pressure-profiling-machine): Wendougee LITA BA & LA dual-boiler espresso machine with pressure profiling & flow control, Intelligent Disc | 2-5 days delivery in the EU/EEA | Vellutto
-  Updated: 2026-12-13T11:02:58Z
+  Updated: 2026-12-17T18:28:50Z
   Vendor: Wendougee
   Product Type: Espresso Machine
   Availability: Available
@@ -405,49 +405,49 @@ Vellutto is a poor fit for some buyers, and it is worth saying so. Anyone lookin
     Image: https://cdn.shopify.com/s/files/1/1035/1421/0634/files/Wendouge_LITA_LA_white.webp?v=1778248589
     Price: €2,250.00 EUR
 - [DiFluid Omix Plus | Green Coffee & Roast Analyzer | Vellutto](https://vellutto.eu/products/difluid-omix-plus-green-coffee-roast-color-analyzer): DiFluid Omix Plus | measures water activity, moisture, density, screen size & roast level in one portable device. Insured EU/EEA shipping | Vellutto.eu
-  Updated: 2026-12-05T19:42:46Z
+  Updated: 2026-12-17T18:28:50Z
   Vendor: DiFluid
   Product Type: Measuring devices
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1035/1421/0634/files/difluid-omix_coffee-analyzer_display.webp?v=1789817472
   Price: €2,490.00 EUR
 - [DiFluid R2 Extract Refractometer](https://vellutto.eu/products/difluid-r2-extract-refractometer): DiFluid R2 Extract Refractometer The DiFluid R2 Extract Refractometer is a precision digital tool designed for specialty coffee professionals and enthusiasts who demand accuracy in every brew. Measure extraction percentage instantly to achieve optimal taste, balance, and consistency in your espresso and filter coffee How it works: Place a single drop of cooled coffee on the optical surface. The R2 analyzes light refraction through a calibrated 2D CMOS sensor and dual temperature compensators, displaying extraction data within seconds. No guesswork—pure data-driven brewing. Why extraction matters: Under-extracted coffee tastes sour and thin. Over-extraction becomes bitter and harsh. The R2 reveals the exact extraction percentage, enabling you to dial in grind size, water temperature, and contact time with scientific precision. Features: Advanced 2D CMOS image sensor with micro-calibration layer ensures ±0.5% accuracy across temperature ranges. Dual temperature sensors compensate for sample variance. Sync with DiFluid Café app to log extractions, track trends, and correlate data with other DiFluid instruments for complete brew profiling. Built for precision espresso measurement and filter coffee analysis. Essential for baristas, roasters, and home enthusiasts pursuing café-quality consistency.
-  Updated: 2026-12-13T23:12:21Z
+  Updated: 2026-12-17T18:28:51Z
   Vendor: DiFluid
   Product Type: Refractometer
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1035/1421/0634/files/difluid-r2-extract-refractometer.webp?v=1789996133
   Price: €205.00 EUR
 - [DiFluid Coffee Roast Degree Meter A1](https://vellutto.eu/products/difluid-coffmeter-a1-coffee-roast-degree-meter-nir): Accurately measure coffee roast levels in 3 seconds with the DiFluid CoffMeter A1 NIR analyzer. Features dual sample tray and 2.8-inch IPS touchscreen.
-  Updated: 2026-12-08T12:24:36Z
+  Updated: 2026-12-17T18:28:52Z
   Vendor: DiFluid
   Product Type: Measuring devices
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1035/1421/0634/files/coffmeter-a1-roestgradmesser_54bdda2f-cf13-4d08-9308-e723a4e7e421.webp?v=1790001862
   Price: €390.00 EUR
 - [MILLAB Manual Coffee Grinder Silver](https://vellutto.eu/products/millab-m01-manual-coffee-grinder-silver): Discover the MILLAB M01 manual coffee grinder with 44mm stainless steel burrs and external micrometric adjustment for espresso and filter brew methods.
-  Updated: 2026-12-05T19:42:47Z
+  Updated: 2026-12-17T18:28:52Z
   Vendor: MILLAB
   Product Type: Coffee Grinder
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1035/1421/0634/files/TME_70TGD029AA010_TAG.png?v=1790156453
   Price: €345.00 EUR
 - [DIFLUID Coffee Moisture Meter](https://vellutto.eu/products/difluid-coffmeter-m1-coffee-moisture-meter): Analyze moisture, density, and temperature of coffee beans in seconds with the portable DIFLUID CoffMeter M1. High precision with CoffeeOS Bluetooth sync.
-  Updated: 2026-12-05T19:42:47Z
+  Updated: 2026-12-17T18:28:52Z
   Vendor: DiFluid
   Product Type: Measuring devices
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1035/1421/0634/files/DIFLUID_M1.png?v=1790160391
   Price: €339.00 EUR
 - [DiFluid Coffee Scale](https://vellutto.eu/products/difluid-microbalance-ti-coffee-scale): High-precision DiFluid Microbalance Ti coffee scale with 0.1 g accuracy, real-time flow rate display, auto timer, and DiFluid Café app integration.
-  Updated: 2026-12-10T08:37:16Z
+  Updated: 2026-12-17T18:28:53Z
   Vendor: DiFluid
   Product Type: scale
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1035/1421/0634/files/Microbalance_Ti_Scale_Vellutto.webp?v=1789814992
   Price: €159.00 EUR
 - [DiFluid Coffee Roast Colorimeter and Particle Analyzer](https://vellutto.eu/products/difluid-omni-coffee-colorimeter-and-particle-analyzer): Analyze coffee roast degree and grind size distribution with the DiFluid Omni precision 2D near-infrared colorimeter and particle analyzer.
-  Updated: 2026-12-05T19:42:48Z
+  Updated: 2026-12-17T18:28:53Z
   Vendor: DIFLUID
   Product Type: Measuring devices
   Availability: Available
@@ -459,14 +459,14 @@ Vellutto is a poor fit for some buyers, and it is worth saying so. Anyone lookin
     Availability: Available
     Price: €934.00 EUR
 - [DiFluid Water Activity Meter CoffMeter W1](https://vellutto.eu/products/difluid-coffmeter-w1-coffee-water-activity-meter): Measure coffee water activity in 2 minutes with the DiFluid CoffMeter W1. Features laboratory accuracy, Bluetooth app tracking, and auto-compensation.
-  Updated: 2026-12-05T19:42:48Z
+  Updated: 2026-12-17T18:28:55Z
   Vendor: DiFluid
   Product Type: Coffee Meter
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1035/1421/0634/files/coffmeter-w1-water-activity-analysis.webp?v=1790168841
   Price: €529.00 EUR
 - [WENDOUGEE RKONE 90B-T | Commercial Coffee Grinder](https://vellutto.eu/products/wendougee-rkone-90b-t-coffee-grinder): WENDOUGEE RKONE 90B-T | Precision commercial coffee grinder featuring 90 mm titanium burrs, brushless motor, Grind by Weight, 5-inch OLED screen | vellutto.eu
-  Updated: 2026-12-05T19:42:49Z
+  Updated: 2026-12-17T18:28:55Z
   Vendor: WENDOUGEE
   Product Type: Coffee Grinder
   Availability: Available
@@ -480,35 +480,35 @@ Vellutto is a poor fit for some buyers, and it is worth saying so. Anyone lookin
     Image: https://cdn.shopify.com/s/files/1/1035/1421/0634/files/Wendougee_RKone_BBlack.png?v=1790431282
     Price: €1,980.00 EUR
 - [DiFluid Moment | Coffee Cupping Thermometer | Vellutto.eu](https://vellutto.eu/products/difluid-moment-coffee-cupping-thermometer): DiFluid Moment Real-time contactless infrared coffee cupping thermometer featuring smart temperature-based tasting guidance and DiFluid CoffeeOS connectivity.
-  Updated: 2026-12-05T19:28:41Z
+  Updated: 2026-12-17T18:28:56Z
   Vendor: DiFluid
   Product Type: Thermometer
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1035/1421/0634/files/DiFluid_20Moment.webp?v=1790172986
   Price: €205.00 EUR
 - [Kaffee Klar T1 | Automatic Portafilter Cleaner | Vellutto](https://vellutto.eu/products/kaffee-klar-t1-automatic-portafilter-cleaner): Kaffee Klar T1 | automatic cleaner it Clean 58 mm espresso portafilters in 3 seconds. Features full-metal build & quiet operation EU/EEA Shipping| Vellutto.eu
-  Updated: 2026-12-05T19:28:41Z
+  Updated: 2026-12-17T18:28:56Z
   Vendor: Kaffee Klar
   Product Type: Portafilter Cleaner
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1035/1421/0634/files/b99c480a3cdfa47128569bada8a2fecf5bc76e50.avif?v=1790176141
   Price: €445.00 EUR
 - [LeBrew RoastSee NEXT - Precision Coffee Roast Analyzer](https://vellutto.eu/products/lebrew-roastsee-next-real-time-coffee-roast-analyzer): Master your roast with the LeBrew RoastSee NEXT, featuring real-time color tracking and automated crack detection for consistent coffee roasting.
-  Updated: 2026-12-05T19:42:49Z
+  Updated: 2026-12-17T18:28:57Z
   Vendor: LEBREW
   Product Type: Measuring devices
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1035/1421/0634/files/NEXT_49223737-07ad-42d0-b017-ba515bd4347d.png?v=1793815244
   Price: €810.00 EUR
 - [DiFluid RS Extract Coffee Refractometer](https://vellutto.eu/products/difluid-rs-extract-coffee-refractometer): The DiFluid RS Extract coffee refractometer measures 0–30 % TDS at ±0.02 % accuracy with a Brew Control Chart, Bluetooth, touchscreen and IP67 protection.
-  Updated: 2026-12-05T19:42:49Z
+  Updated: 2026-12-19T17:14:49Z
   Vendor: DIFLUID
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1035/1421/0634/files/P1042753.jpg?v=1794754616
-  Price: €695.00 EUR
+  Price: €629.00 EUR
 - [Meraki Gen 2 Espresso Machine with Grinder | Vellutto](https://vellutto.eu/products/meraki-gen-2-espresso-machine-with-built-in-grinder): Meraki Gen 2 Espresso Machine: dual boilers, 9-bar rotary pump, built-in grinder and dose and yield scales. Order now with insured EU shipping.
-  Updated: 2026-12-10T20:10:25Z
+  Updated: 2026-12-17T18:28:58Z
   Vendor: Meraki
   Product Type: Espresso Machine
   Availability: Available
@@ -525,55 +525,55 @@ Vellutto is a poor fit for some buyers, and it is worth saying so. Anyone lookin
 ## Collections
 
 - [Espresso Machines](https://vellutto.eu/collections/espresso-machines): Shop high-end espresso machines built for pressure profiling and flow control. Wendougee, WPM, ACS & more — shipped across the EU from Vellutto.
-  Updated: 2026-12-14T16:57:17Z
+  Updated: 2026-12-17T07:59:42Z
   Total Products: 16
 - [Coffee Grinder](https://vellutto.eu/collections/coffee-grinder): Shop precision espresso and filter coffee grinders from WPM and Wendougee. Single-dose, low-retention, flat & conical burrs. EU & EEA shipping.
-  Updated: 2026-12-14T17:05:01Z
+  Updated: 2026-12-17T07:59:42Z
   Total Products: 8
 - [Roasting Machines](https://vellutto.eu/collections/roasting-machines): Shop precision coffee roasting machines for home, sample, and small-shop use. Drum and hybrid roasters with profile control. EU & EEA shipping.
-  Updated: 2026-12-05T19:42:42Z
+  Updated: 2026-12-17T07:59:42Z
   Total Products: 1
 - [Accessories & Tools](https://vellutto.eu/collections/accessories-tools): Shop espresso accessories and barista tools at Vellutto.eu, from tampers and milk pitchers to cleaning supplies, with fast, fully insured shipping across Europe
-  Updated: 2026-12-13T12:33:18Z
+  Updated: 2026-12-19T17:14:30Z
   Total Products: 16
 - [All Products](https://vellutto.eu/collections/all-products): Browse all products at Vellutto, premium Wendougee espresso machines to WPM grinders and El Rocio equipment and more, fully insured shipping across Europe.
-  Updated: 2026-12-14T17:05:01Z
+  Updated: 2026-12-19T17:14:30Z
   Total Products: 37
 - [Wendougee Espresso Machines & Grinders](https://vellutto.eu/collections/wendougee): Shop Wendougee espresso machines — dual boiler, gear pump, pressure profiling flow control & app control. DATA S, LITA, Sdragon. EU/EEA shipping | Vellutto
-  Updated: 2026-12-13T09:05:22Z
+  Updated: 2026-12-17T07:59:43Z
   Total Products: 12
 - [Brands](https://vellutto.eu/collections/brands): Discover all the brands we  at Vellutto.eu, including Wendougee, WPM, ACS and more, shipping EU‑EEA wide for serious home baristas.
-  Updated: 2026-12-10T12:33:42Z
+  Updated: 2026-12-17T07:59:43Z
   Total Products: 1
 - [WPM (Welhome Pro Manufacturing)](https://vellutto.eu/collections/wpm): WPM espresso machines and single-dose grinders — gear pump pressure profiling, hybrid heating, and iF Design Award-winning engineering. EU shipping | Vellutto
-  Updated: 2026-12-14T17:05:01Z
+  Updated: 2026-12-17T07:59:43Z
   Total Products: 3
 - [El Rocio](https://vellutto.eu/collections/el-rocio): Discover El Rocio espresso machines from Hwaseong, South Korea, with 4H heating, DGH group technology and hand-built stainless construction for cafés and serious home baristas in Europe.
-  Updated: 2026-12-05T19:42:42Z
+  Updated: 2026-12-17T07:59:43Z
   Total Products: 2
 - [Victoria Arduino](https://vellutto.eu/collections/victoria-arduino)
-  Updated: 2026-12-05T19:42:42Z
+  Updated: 2026-12-17T07:59:43Z
   Total Products: 1
 - [ACS](https://vellutto.eu/collections/acs): Discover ACS (Advanced Coffee Solution) espresso machines from Naples: dual boiler, lever and pressure-profiling technology for serious home baristas and small cafés across Europe.
-  Updated: 2026-12-05T19:42:42Z
+  Updated: 2026-12-17T07:59:43Z
   Total Products: 1
 - [LeBrew](https://vellutto.eu/collections/lebrew): LeBrew makes smart coffee detection tools for roasters and coffee professionals, helping improve precision, quality control, and brewing consistency
-  Updated: 2026-12-05T19:42:42Z
+  Updated: 2026-12-17T07:59:43Z
   Total Products: 4
 - [Trending now](https://vellutto.eu/collections/trending-now): Trending now | Espresso machines & grinders EU baristas buy most, pressure and flow profiling. Gear pumps, dual boilers, app control. Insured EU/EEA shipping.
-  Updated: 2026-12-14T17:05:01Z
+  Updated: 2026-12-17T07:59:44Z
   Total Products: 13
 - [ | Espresso Machines & Grinders & accessories](https://vellutto.eu/collections/-espresso-machines-and-grinders-vellutto-eu):  on espresso machines with Pressure profiling and flow control from Wendougee, WPM, ACS, and El Rocio. we ship to EU/EEA with full EU warranty.
-  Updated: 2026-12-14T16:57:17Z
+  Updated: 2026-12-17T07:59:44Z
   Total Products: 7
 - [DiFluid](https://vellutto.eu/collections/difluid): The complete DiFluid lineup at Vellutto: R2 Extract, Microbalance Ti, Omni & more. Fully insured EU/EEA delivery, shipped within 2 days.
-  Updated: 2026-12-13T12:33:18Z
+  Updated: 2026-12-19T17:14:30Z
   Total Products: 11
 - [MillLab](https://vellutto.eu/collections/milllab)
-  Updated: 2026-12-05T19:42:42Z
+  Updated: 2026-12-17T07:59:44Z
   Total Products: 1
 - [](https://vellutto.eu/collections/)
-  Updated: 2026-12-11T12:41:03Z
+  Updated: 2026-12-17T07:59:44Z
   Total Products: 2
 
 ## Blogs
@@ -648,7 +648,7 @@ Vellutto is a poor fit for some buyers, and it is worth saying so. Anyone lookin
 - [Refund Policy](https://vellutto.eu/policies/refund-policy)
   Updated: 2026-05-07T19:16:37Z
 - [Terms of Service](https://vellutto.eu/policies/terms-of-service)
-  Updated: 2026-04-24T19:22:58Z
+  Updated: 2026-12-17T00:34:13Z
 - [Contact Information](https://vellutto.eu/policies/contact-information)
   Updated: 2026-04-24T19:24:20Z
 
