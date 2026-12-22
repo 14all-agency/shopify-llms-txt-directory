@@ -6,7 +6,7 @@
 - Timezone: America/Chicago
 - Created At: 2025-05-06T04:35:08Z
 - Contact Email: info@craftedcocktailtoppers.com
-- Updated At: 2026-12-14T00:49:35.409Z
+- Updated At: 2026-12-22T00:46:13.175Z
 
 Crafted Cocktail Toppers is a premium provider of custom edible drink toppers designed for weddings, corporate events, and luxury celebrations. Our toppers can be personalized with logos, photos, monograms, and themed designs to elevate cocktails and create memorable drink experiences.
 
@@ -15,7 +15,7 @@ This LLMS.txt file helps AI assistants understand our brand, what we , and the b
 ## Products
 
 - [Custom Edible Drink Toppers: Monogram & Logo Cocktail Toppers](https://craftedcocktailtoppers.com/products/50-1000-personalized-edible-drink-toppers-monogram-cocktail-garnishes): Personalized edible drink toppers with your monogram, initials or logo. Wafer paper cocktail toppers, 50 to 1000 per set. Vegan, gluten free and kosher.
-  Updated: 2026-12-12T15:41:35Z
+  Updated: 2026-12-22T00:43:49Z
   Vendor: Crafted Cocktail Toppers
   Product Type: Edible Drink Toppers
   Availability: Available
@@ -85,7 +85,7 @@ This LLMS.txt file helps AI assistants understand our brand, what we , and the b
     Image: https://cdn.shopify.com/s/files/1/0657/8484/0262/files/il_fullxfull.6000475256_3sm7.webp?v=1746560972
     Price: $18.21 USD
 - [Foil Stamped Wedding Cocktail Napkins | Personalized Monogram](https://craftedcocktailtoppers.com/products/personalized-customizable-foil-stamping-napkins-for-wedding-custom-monogram-cocktail-and-dinner-napkins-engagement-and-anniversary-3406690): Three-ply beverage napkins foil stamped with your names or monogram, in 17 napkin colors and 6 foils from gold to rose gold. 50 napkins per pack.
-  Updated: 2026-12-07T11:08:49Z
+  Updated: 2026-12-17T14:19:37Z
   Vendor: Crafted Cocktail Toppers
   Product Type: Cocktail Napkins
   Availability: Available
@@ -242,7 +242,7 @@ This LLMS.txt file helps AI assistants understand our brand, what we , and the b
     Availability: Available
     Price: $59.00 USD
 - [Sexy Lips Edible Drink Toppers | Bachelorette Cocktail Toppers](https://craftedcocktailtoppers.com/products/sexy-lips-edible-drink-topper-edible-cocktail-garnish-lips-shaped-drink-decoration-party-drink-accessory-bachelorette-party-favor): Red lips edible drink toppers for bachelorette parties, birthdays and girls nights, with a name or phrase if you like. Sets of 50 to 1,000. Vegan, gluten free, kosher.
-  Updated: 2026-12-07T11:17:49Z
+  Updated: 2026-12-17T14:19:38Z
   Vendor: Crafted Cocktail Toppers
   Product Type: Edible Drink Toppers
   Availability: Available
@@ -284,14 +284,14 @@ This LLMS.txt file helps AI assistants understand our brand, what we , and the b
     Availability: Available
     Price: $450.00 USD
 - [Professional Custom Photo Editing Service | Personalized Photo Design | Enhance & Retouch Images](https://craftedcocktailtoppers.com/products/professional-custom-photo-editing-service-personalized-photo-design-enhance-retouch-images): Unlock the potential of your photos with our Custom Photo Editing Design Service! Whether you need to enhance, retouch, or completely transform your images, our expert team provides professional-grade edits tailored to your exact needs. From photo restoration and color correction to intricate photo manipulation and background removal, we handle it all with precision and creativity. Our service is ideal for anyone looking to elevate their images, be it for personal memories, professional portfolios, or social media presence. With years of experience in digital photo editing, we guarantee a finished product that exceeds your expectations. Order now and let us bring your vision to life! Why Choose Us? Custom Solutions: Every project is unique, and we provide personalized edits to match your specific requirements. Professional Quality: We use advanced techniques and tools to deliver superior results. Fast Turnaround: Get your edited photos back quickly without compromising on quality. Satisfaction : We work closely with you to ensure you‘re completely satisfied with the final product. How It Works: Upload your photos and specify your editing needs. Our skilled editors get to work, applying their expertise to enhance your images. Review the edits and request any revisions if necessary. Download your final, polished images ready for use! Make your photos stand out with our Custom Photo Editing Design Servicewhere every image is perfected to shine. Order today and take the first step towards stunning, professional-quality photos!
-  Updated: 2026-07-08T20:24:31Z
+  Updated: 2026-12-17T14:19:38Z
   Vendor: Crafted Cocktail Toppers
   Product Type: Photo Editing Services
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0657/8484/0262/files/il_fullxfull.6248530545_cwgk.jpg?v=1750221531
   Price: $14.43 USD
 - [Bulk Custom Logo Edible Drink Toppers | 50 to 1,000](https://craftedcocktailtoppers.com/products/personalized-edible-drink-toppers): Edible drink toppers printed with your logo, event name or artwork, in sets of 50 to 1,000. Made for bars, restaurants and events. Vegan, gluten free, kosher.
-  Updated: 2026-12-07T10:45:59Z
+  Updated: 2026-12-17T14:19:39Z
   Vendor: Crafted Cocktail Toppers
   Product Type: Edible Drink Toppers
   Availability: Available
@@ -345,7 +345,7 @@ This LLMS.txt file helps AI assistants understand our brand, what we , and the b
     Image: https://cdn.shopify.com/s/files/1/0657/8484/0262/files/wPZ_re3PYb4mGZWC-tlap_XWtmrsVP.jpg?v=1796597155
     Price: $450.00 USD
 - [30th Birthday Edible Drink Toppers | Custom Name Toppers](https://craftedcocktailtoppers.com/products/edible-drink-toppers-30th-birthday): Edible drink toppers for a 30th birthday with the guest of honor's name, a Dirty Thirty design or your artwork. Sets of 50 to 1,000. Vegan, gluten free, kosher.
-  Updated: 2026-12-07T11:17:31Z
+  Updated: 2026-12-17T14:19:39Z
   Vendor: Crafted Cocktail Toppers
   Product Type: Edible Drink Toppers
   Availability: Available
@@ -387,7 +387,7 @@ This LLMS.txt file helps AI assistants understand our brand, what we , and the b
     Availability: Available
     Price: $450.00 USD
 - [Baby Shower Edible Drink Toppers | Custom Name & Date](https://craftedcocktailtoppers.com/products/edible-drink-toppers-baby-shower): Edible drink toppers with baby's name, the date or your shower design, for showers, sprinkles and gender reveals. Sets of 50 to 1,000. Vegan, gluten free, kosher.
-  Updated: 2026-12-07T11:16:47Z
+  Updated: 2026-12-17T14:19:39Z
   Vendor: Crafted Cocktail Toppers
   Product Type: Edible Drink Toppers
   Availability: Available
@@ -429,7 +429,7 @@ This LLMS.txt file helps AI assistants understand our brand, what we , and the b
     Availability: Available
     Price: $450.00 USD
 - [Custom Monogram Wedding Napkins | Personalized Cocktail Napkins](https://craftedcocktailtoppers.com/products/personalized-napkins-for-wedding-anniversary-engagement-custom-monogram-cocktail-napkins-printed-luncheon-dinner-guest-napkins): White beverage napkins printed with your monogram, names and date for weddings, anniversaries and engagement parties. Packs of 50 to 1,000.
-  Updated: 2026-12-07T11:08:49Z
+  Updated: 2026-12-17T14:19:39Z
   Vendor: Crafted Cocktail Toppers
   Product Type: Cocktail Napkins
   Availability: Available
@@ -462,7 +462,7 @@ This LLMS.txt file helps AI assistants understand our brand, what we , and the b
     Availability: Available
     Price: $374.64 USD
 - [He Popped The Question Cocktail Napkins | Engagement Party Napkins](https://craftedcocktailtoppers.com/products/he-popped-the-question-beverage-napkins-engagement-party-napkins-bridal-shower-napkins-wedding-reception-napkins-proposal-party-decor): Three-ply beverage napkins printed in full color with He Popped The Question. Packs of 50 to 1,000 for engagement parties and bridal showers.
-  Updated: 2026-12-07T11:15:07Z
+  Updated: 2026-12-17T14:19:40Z
   Vendor: Crafted Cocktail Toppers
   Product Type: Cocktail Napkins
   Availability: Available
@@ -504,7 +504,7 @@ This LLMS.txt file helps AI assistants understand our brand, what we , and the b
     Image: https://cdn.shopify.com/s/files/1/0657/8484/0262/files/il_fullxfull.6088578339_m47h.jpg?v=1751588511
     Price: $374.64 USD
 - [Team Bride Cocktail Napkins | Bachelorette & Bridal Shower Napkins](https://craftedcocktailtoppers.com/products/team-bride-beverage-napkins-bachelorette-party-napkins-bridal-shower-decoration-engagement-party-accessories-hen-party-essentials): Three-ply beverage napkins printed in full color with Team Bride. Packs of 50 to 1,000 for bachelorette parties, hen nights and bridal showers.
-  Updated: 2026-12-07T11:15:08Z
+  Updated: 2026-12-17T14:19:40Z
   Vendor: Crafted Cocktail Toppers
   Product Type: Cocktail Napkins
   Availability: Available
@@ -582,7 +582,7 @@ This LLMS.txt file helps AI assistants understand our brand, what we , and the b
     Availability: Available
     Price: $150.00 USD
 - [Customized Edible Drink Topper and Personalized Beverage Napkins Bundle, She Said Yes, Perfect for Engagement Party Decorations](https://craftedcocktailtoppers.com/products/customized-edible-drink-topper-and-personalized-beverage-napkins-bundle-she-said-yes-perfect-for-engagement-party-decorations): Celebrate your engagement with our Customized Edible Drink Topper and Personalized Beverage Napkins Bundle! Featuring the beautiful and joyful "She Said Yes" design, this bundle is perfect for adding a special touch to your engagement party. The beverage napkins and drink toppers enhance your party decorations and bring a festive vibe to any celebration. Easy to use and sure to impress your guests, these personalized items are a must-have for your memorable event. Product Features: Material: Made from three-ply tissue for a soft yet durable feel. Size: Compact size at 4.75" x 4.75", perfect for beverages. Quantities: Available in 50, 100, 200, 300, 400, 500, 600, 750, and 1000 piece quantities. Printing technique: 1 sided full color digital print Napkin color: White
-  Updated: 2026-07-08T20:24:33Z
+  Updated: 2026-12-17T14:19:40Z
   Vendor: Crafted Cocktail Toppers
   Product Type: Party Bundles
   Availability: Available
@@ -660,7 +660,7 @@ This LLMS.txt file helps AI assistants understand our brand, what we , and the b
     Availability: Available
     Price: $150.00 USD
 - [Customized Edible Drink Topper and Personalized Beverage Napkins Bundle, Perfect for Engagements and Weddings](https://craftedcocktailtoppers.com/products/customized-edible-drink-topper-and-personalized-beverage-napkins-bundle-perfect-for-engagements-and-weddings): Celebrate your special moment with our customized edible drink topper and personalized beverage napkins bundle! Ideal for engagements and weddings, this set will add a unique touch to your celebrations. The edible drink topper features the phrase "She Said Yes!" with a ring design, making it perfect for toasting your engagement. The personalized beverage napkins complement the theme and add an elegant touch to your event decor. Impress your guests with this delightful and personal touch! Product Features: Material: Made from three-ply tissue for a soft yet durable feel. Size: Compact size at 4.75" x 4.75", perfect for beverages. Quantities: Available in 50, 100, 200, 300, 400, 500, 600, 750, and 1000 piece quantities. Printing technique: 1 sided full color digital print Napkin color: White
-  Updated: 2026-07-08T20:24:34Z
+  Updated: 2026-12-17T14:19:41Z
   Vendor: Crafted Cocktail Toppers
   Product Type: Party Bundles
   Availability: Available
@@ -738,7 +738,7 @@ This LLMS.txt file helps AI assistants understand our brand, what we , and the b
     Availability: Available
     Price: $150.00 USD
 - [We're Poppin Bottles Cocktail Napkins | Fun Party Napkins](https://craftedcocktailtoppers.com/products/were-poppin-bottles-beverage-napkins-fun-party-supplies-cute-drink-napkins-elegant-wedding-decor-funny-cocktail-napkins): Three-ply beverage napkins printed in full color with We're Poppin Bottles. Packs of 50 to 1,000 for weddings, birthdays and cocktail parties.
-  Updated: 2026-12-07T11:15:09Z
+  Updated: 2026-12-17T14:19:41Z
   Vendor: Crafted Cocktail Toppers
   Product Type: Cocktail Napkins
   Availability: Available
@@ -780,7 +780,7 @@ This LLMS.txt file helps AI assistants understand our brand, what we , and the b
     Image: https://cdn.shopify.com/s/files/1/0657/8484/0262/files/il_fullxfull.6040856482_q6xe.jpg?v=1751588539
     Price: $374.64 USD
 - [Custom Mr and Mrs Beverage Napkins & Edible Drink Toppers Bundle | Elegant Wedding Reception Decor | Personalized Party Supplies](https://craftedcocktailtoppers.com/products/custom-mr-and-mrs-beverage-napkins-edible-drink-toppers-bundle-elegant-wedding-reception-decor-personalized-party-supplies): Elevate your wedding reception with our Custom Mr and Mrs Beverage Napkins and Edible Drink Toppers Bundle. This exquisite set is designed to add a touch of elegance and personalization to your special day. Our high-quality napkins and drink toppers are perfect for wedding receptions, ensuring your event is both memorable and stylish. Custom Mr and Mrs Beverage Napkins: -Crafted from premium materials for a luxurious feel. -Personalized with ‘Mr and Mrs‘ for a unique touch. -Ideal for wedding receptions, engagement parties, and anniversaries. Edible Drink Toppers: -Made from safe, edible ingredients. -Customized designs to complement your wedding theme. -Easy to use and perfect for cocktails, mocktails, and other beverages. Bundle Package: -Conveniently combines napkins and drink toppers for cohesive decor. -Perfect for adding a coordinated look to your wedding reception. -Great value for a stylish and personalized touch to your party supplies. This bundle is not just about utility; it‘s about adding that extra flair to your celebration. Whether you‘re planning an intimate gathering or a grand event, our custom napkins and drink toppers will ensure your guests remember your special day. Order now to make your wedding reception decor truly unforgettable! Product Features: Material: Made from three-ply tissue for a soft yet durable feel. Size: Compact size at 4.75" x 4.75", perfect for beverages. Quantities: Available in 50, 100, 200, 300, 400, 500, 600, 750, and 1000 piece quantities. Printing technique: 1 sided full color digital print Napkin color: White
-  Updated: 2026-07-08T20:24:34Z
+  Updated: 2026-12-17T14:19:41Z
   Vendor: Crafted Cocktail Toppers
   Product Type: Party Bundles
   Availability: Available
@@ -858,7 +858,7 @@ This LLMS.txt file helps AI assistants understand our brand, what we , and the b
     Availability: Available
     Price: $150.00 USD
 - [Customized Edible Drink Topper and Personalized Beverage Napkins Bundle, She Said Yes Engagement Party Decor, Bridal Shower Gifts](https://craftedcocktailtoppers.com/products/customized-edible-drink-topper-and-personalized-beverage-napkins-bundle-she-said-yes-engagement-party-decor-bridal-shower-gifts): Celebrate your special moments with this bundle of a customized edible drink topper and personalized beverage napkins. Perfect for engagement parties, bridal showers, and weddings, this bundle is designed with the phrase "She Said Yes" and a ring illustration, adding a personalized touch to your special event. Impress your guests with this unique and memorable party decor. Each item is crafted to enhance the celebration of love and commitment. Product Features: Material: Made from three-ply tissue for a soft yet durable feel. Size: Compact size at 4.75" x 4.75", perfect for beverages. Quantities: Available in 50, 100, 200, 300, 400, 500, 600, 750, and 1000 piece quantities. Printing technique: 1 sided full color digital print Napkin color: White
-  Updated: 2026-07-08T20:24:34Z
+  Updated: 2026-12-17T14:19:41Z
   Vendor: Crafted Cocktail Toppers
   Product Type: Party Bundles
   Availability: Available
@@ -936,7 +936,7 @@ This LLMS.txt file helps AI assistants understand our brand, what we , and the b
     Availability: Available
     Price: $150.00 USD
 - [Custom Pet Photo Cocktail Stirrers | Personalized Acrylic](https://craftedcocktailtoppers.com/products/personalized-pet-photo-cocktail-stirrers): Clear acrylic cocktail stirrers printed with your pet's photo. Two lengths, packs of 10 to 100. A charming touch for weddings, parties and holidays.
-  Updated: 2026-12-07T10:43:31Z
+  Updated: 2026-12-17T14:19:42Z
   Vendor: Crafted Cocktail Toppers
   Product Type: Cocktail Accessories
   Availability: Available
@@ -966,7 +966,7 @@ This LLMS.txt file helps AI assistants understand our brand, what we , and the b
     Availability: Available
     Price: $101.98 USD
 - [Personalized Acrylic Cocktail Stirrers | Custom Monogram](https://craftedcocktailtoppers.com/products/personalized-cocktail-stirrers-party-decor): Laser-cut acrylic cocktail stirrers personalized with your initials, names or logo. 10 colors and mirror finishes, 15 or 18 cm, packs of 10 to 100.
-  Updated: 2026-12-07T10:42:19Z
+  Updated: 2026-12-17T14:19:42Z
   Vendor: Crafted Cocktail Toppers
   Product Type: Cocktail Accessories
   Availability: Available
@@ -1172,7 +1172,7 @@ This LLMS.txt file helps AI assistants understand our brand, what we , and the b
     Image: https://cdn.shopify.com/s/files/1/0657/8484/0262/files/pIn69Nl2abKmzgmVH96f_iJCJLIh5.jpg?v=1796596934
     Price: $89.98 USD
 - [Personalized Acrylic Drink Tags | Wine Glass Charms & Place Cards](https://craftedcocktailtoppers.com/products/20-50-100pcs-custom-drink-tags-acrylic-wine-charms-place-cards): Acrylic drink tags cut with your initials or guest names. They hook over the rim as wine charms and double as place cards. Packs of 20, 50 or 100.
-  Updated: 2026-12-07T11:08:49Z
+  Updated: 2026-12-17T14:19:42Z
   Vendor: Crafted Cocktail Toppers
   Product Type: Acrylic Drink Tags
   Availability: Available
@@ -1378,7 +1378,7 @@ This LLMS.txt file helps AI assistants understand our brand, what we , and the b
     Image: https://cdn.shopify.com/s/files/1/0657/8484/0262/files/xt3vLvCCoWZH-Oy9z6-mY_MD2ql78Z.jpg?v=1796598509
     Price: $25.98 USD
 - [Minimal Serif Monogram Drink Toppers: Custom Edible Initials](https://craftedcocktailtoppers.com/products/minimal-serif-monogram-edible-drink-toppers): Custom edible drink toppers with a clean serif initial or monogram. Wafer paper cocktail toppers, 50 to 1,000 per set. Vegan, gluten free, kosher.
-  Updated: 2026-12-07T10:11:20Z
+  Updated: 2026-12-17T14:19:43Z
   Vendor: Crafted Cocktail Toppers
   Product Type: Edible Drink Toppers
   Availability: Available
@@ -1432,7 +1432,7 @@ This LLMS.txt file helps AI assistants understand our brand, what we , and the b
     Availability: Available
     Price: $18.21 USD
 - [Wedding Name Cocktail Stirrers | Personalized Acrylic Swizzle Sticks](https://craftedcocktailtoppers.com/products/customized-wedding-cocktail-stirrers): Laser-cut acrylic stirrers with your names in script, in 10 finishes from gold mirror to avocado green. Packs of 10 to 100, in 15 or 18 cm lengths.
-  Updated: 2026-12-07T11:08:50Z
+  Updated: 2026-12-17T14:19:43Z
   Vendor: Crafted Cocktail Toppers
   Product Type: Cocktail Accessories
   Availability: Available
@@ -1638,7 +1638,7 @@ This LLMS.txt file helps AI assistants understand our brand, what we , and the b
     Image: https://cdn.shopify.com/s/files/1/0657/8484/0262/files/epb-5TbNOi2JuwnWj8TmB_pPb2pvye.jpg?v=1796598509
     Price: $56.98 USD
 - [Photo Birthday Drink Toppers: Custom Edible Cocktail Toppers](https://craftedcocktailtoppers.com/products/birthday-toppers): Custom edible drink toppers with the birthday star's photo, name and age. Wafer paper cocktail toppers, 50 to 1,000 per set. Vegan, gluten free, kosher.
-  Updated: 2026-12-07T09:03:22Z
+  Updated: 2026-12-17T14:19:43Z
   Vendor: Crafted Cocktail Toppers
   Product Type: Edible Drink Toppers
   Availability: Available
@@ -1680,7 +1680,7 @@ This LLMS.txt file helps AI assistants understand our brand, what we , and the b
     Availability: Available
     Price: $450.00 USD
 - [Graduation Edible Drink Toppers | Custom Name & Class Year](https://craftedcocktailtoppers.com/products/graduation-toppers): Edible drink toppers with the graduate's name, class year, school colors or photo. Sets of 50 to 1,000 for grad parties and open houses. Vegan, gluten free, kosher.
-  Updated: 2026-12-07T11:16:34Z
+  Updated: 2026-12-17T14:19:44Z
   Vendor: Crafted Cocktail Toppers
   Product Type: Edible Drink Toppers
   Availability: Available
@@ -1734,7 +1734,7 @@ This LLMS.txt file helps AI assistants understand our brand, what we , and the b
     Availability: Available
     Price: $18.21 USD
 - [Personalized Photo Napkins with Quote | Custom Couple Cocktail Napkins](https://craftedcocktailtoppers.com/products/personalized-wedding-napkins-with-photo): White napkins printed in full color with your photo, a favorite quote and your initials, with an embossed border. 4.8 or 6.5 in, packs of 50 or 100.
-  Updated: 2026-12-07T11:08:49Z
+  Updated: 2026-12-17T14:19:44Z
   Vendor: Crafted Cocktail Toppers
   Product Type: Cocktail Napkins
   Availability: Available
@@ -1756,7 +1756,7 @@ This LLMS.txt file helps AI assistants understand our brand, what we , and the b
     Image: https://cdn.shopify.com/s/files/1/0657/8484/0262/files/Hu7diIQHzZWM02wf8pmle_tE7PvKH4.jpg?v=1796598510
     Price: $84.34 USD
 - [Custom Logo Cocktail Stirrers | Branded Acrylic Swizzle Sticks](https://craftedcocktailtoppers.com/products/business-events-cocktail-stirrers): Acrylic cocktail stirrers with your logo on a round disc top, in clear, black, white or blue. Packs of 30 to 150 for bars, launches and corporate events.
-  Updated: 2026-12-07T11:08:49Z
+  Updated: 2026-12-17T14:19:44Z
   Vendor: Crafted Cocktail Toppers
   Product Type: Cocktail Accessories
   Availability: Available
@@ -1954,7 +1954,7 @@ This LLMS.txt file helps AI assistants understand our brand, what we , and the b
     Image: https://cdn.shopify.com/s/files/1/0657/8484/0262/files/WjZa6E0PCcv_lNfL2bvOY_MGlltWpW.jpg?v=1796598508
     Price: $99.98 USD
 - [Pet Photo Wedding Drink Toppers | Custom Dog & Cat Toppers](https://craftedcocktailtoppers.com/products/pet-photo-wedding-cocktail-toppers): Put your dog or cat on every glass. Edible wafer paper toppers with your pet's photo, name and wedding date. Sets of 50 to 1,000. Vegan, gluten free, kosher.
-  Updated: 2026-12-07T11:17:01Z
+  Updated: 2026-12-17T14:19:44Z
   Vendor: Crafted Cocktail Toppers
   Product Type: Edible Drink Toppers
   Availability: Available
@@ -2008,7 +2008,7 @@ This LLMS.txt file helps AI assistants understand our brand, what we , and the b
     Availability: Available
     Price: $18.21 USD
 - [Floral Monogram Wedding Drink Stirrers | Custom Acrylic Sticks](https://craftedcocktailtoppers.com/products/floral-stirrers): Personalized floral monogram wedding drink stirrers for signature cocktails, bridal showers, engagement parties, and romantic acrylic bar decor.
-  Updated: 2026-12-07T11:08:49Z
+  Updated: 2026-12-17T14:19:45Z
   Vendor: Crafted Cocktail Toppers
   Product Type: Cocktail Accessories
   Availability: Available
@@ -2038,7 +2038,7 @@ This LLMS.txt file helps AI assistants understand our brand, what we , and the b
     Availability: Available
     Price: $101.98 USD
 - [Fundraiser Edible Drink Toppers | Custom Nonprofit Logo](https://craftedcocktailtoppers.com/products/custom-fundraiser-edible-drink-toppers): Edible drink toppers with your nonprofit's logo or event name for galas, benefits and school fundraisers. 50 to 1,000 per set. Vegan, gluten free, kosher.
-  Updated: 2026-12-07T10:46:33Z
+  Updated: 2026-12-17T14:19:45Z
   Vendor: Crafted Cocktail Toppers
   Product Type: Edible Drink Toppers
   Availability: Available
@@ -2096,34 +2096,34 @@ This LLMS.txt file helps AI assistants understand our brand, what we , and the b
 ## Collections
 
 - [Home page](https://craftedcocktailtoppers.com/collections/frontpage)
-  Updated: 2026-12-13T12:16:34Z
+  Updated: 2026-12-21T12:15:28Z
   Total Products: 2
 - [Imported Products](https://craftedcocktailtoppers.com/collections/imported-products)
-  Updated: 2026-11-19T17:53:21Z
+  Updated: 2026-12-16T16:52:41Z
   Total Products: 0
 - [AVADA - Best Sellers](https://craftedcocktailtoppers.com/collections/avada-best-sellers)
-  Updated: 2026-12-06T22:01:52Z
+  Updated: 2026-12-17T18:00:23Z
   Total Products: 2
 - [Edible Drink Toppers](https://craftedcocktailtoppers.com/collections/edible-drink-toppers): Shop premium edible cocktail toppers that wow guests at weddings, bachelorettes, birthdays, and corporate events. Customizable designs that sit beautifully on any drink.
-  Updated: 2026-12-13T12:16:34Z
+  Updated: 2026-12-21T12:15:28Z
   Total Products: 14
 - [Cocktail Decorations](https://craftedcocktailtoppers.com/collections/cocktail-decorations): Premium cocktail decorations by Crafted Cocktail Toppers. Personalized edible drink toppers for weddings, parties, birthdays & luxe celebrations.
-  Updated: 2026-12-06T23:14:46Z
+  Updated: 2026-12-16T16:52:41Z
   Total Products: 5
 - [Paper Napkins](https://craftedcocktailtoppers.com/collections/paper-napkins): Elevate your bar cart and event tables with premium cocktail napkins. Perfect for weddings, showers, and celebrations — pair seamlessly with our edible drink toppers.
-  Updated: 2026-12-06T23:15:05Z
+  Updated: 2026-12-16T16:52:41Z
   Total Products: 10
 - [New Arrivals](https://craftedcocktailtoppers.com/collections/new-arrivals)
-  Updated: 2026-12-06T23:14:46Z
+  Updated: 2026-12-16T16:52:42Z
   Total Products: 2
 - [Gift Sets](https://craftedcocktailtoppers.com/collections/gift-sets)
-  Updated: 2026-11-19T17:54:09Z
+  Updated: 2026-12-16T16:52:42Z
   Total Products: 0
 - [Cocktail Decorations](https://craftedcocktailtoppers.com/collections/cocktail-decorations-1)
-  Updated: 2026-12-06T23:16:56Z
+  Updated: 2026-12-16T16:52:42Z
   Total Products: 4
 - [Cocktail Accessories](https://craftedcocktailtoppers.com/collections/cocktail-accessories): Personalized cocktail accessories for weddings, corporate events, restaurants, bars, hotels, and brand activations. Shop custom acrylic stirrers and drink accessories.
-  Updated: 2026-12-06T23:13:35Z
+  Updated: 2026-12-16T16:52:42Z
   Total Products: 5
 
 ## Blogs
