@@ -6,12 +6,12 @@
 - Timezone: America/Chicago
 - Created At: 2023-10-04T15:04:02Z
 - Contact Email: support@merchmadeeasy.com
-- Updated At: 2026-12-14T00:36:56.566Z
+- Updated At: 2026-12-22T00:36:14.541Z
 
 ## Products
 
 - [Pretty Little Lady Crewneck](https://handsomepod.com/products/pretty-little-lady-crewneck): 100% cotton-faced exterior crewneck, made from a 65/35 cotton/polyester blend in natural Size Chart Size Body Length (in) Chest Width (in) Sleeve Length (in) S 27 20 23 1/2 M 28 21 24 L 29 23 24 XL 30 25 24 2XL 31 26 1/2 24 3XL 32 28 24
-  Updated: 2026-12-13T21:51:07Z
+  Updated: 2026-12-20T15:33:22Z
   Vendor: Handsome Podcast
   Product Type: Crewneck
   Availability: Available
@@ -23,7 +23,7 @@
     Availability: Not Available
     Price: $60.00 USD
   - [L](https://handsomepod.com/products/pretty-little-lady-crewneck?variant=40502998728806)
-    Availability: Available
+    Availability: Not Available
     Price: $60.00 USD
   - [XL](https://handsomepod.com/products/pretty-little-lady-crewneck?variant=40502998761574)
     Availability: Available
@@ -35,21 +35,21 @@
     Availability: Available
     Price: $60.00 USD
 - [Lil Cowboy Hat](https://handsomepod.com/products/lil-cowboy-hat): 100% cotton twill, low profile hat in brown
-  Updated: 2026-12-13T23:24:32Z
+  Updated: 2026-12-21T22:32:49Z
   Vendor: Handsome Podcast
   Product Type: Hat
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0555/6469/7702/files/HNSMlilcowboyhatfront.png?v=1704395616
   Price: $30.00 USD
 - [Keep It Handsome Trucker Hat](https://handsomepod.com/products/keep-it-handsome-trucker-hat): 5-panel, mid-profile mesh back trucker hat in white/black
-  Updated: 2026-12-10T23:20:09Z
+  Updated: 2026-12-21T16:05:27Z
   Vendor: Handsome Podcast
   Product Type: Hat
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0555/6469/7702/files/HNSMTruckerHat.png?v=1714162835
   Price: $30.00 USD
 - [Keep It Handsome Hoodie](https://handsomepod.com/products/keep-it-handsome-hoodie): May take up to one week to ship 50/50 cotton/poly fleece hoodie in black Size Chart Size Body Length (in) Chest Width (in) Sleeve Length (in) S 28 20 34 1/8 M 29 22 35 1/8 L 30 24 36 1/8 XL 31 26 37 1/8 2XL 32 28 37 5/8 3XL 33 30 38 1/8
-  Updated: 2026-12-13T06:25:01Z
+  Updated: 2026-12-21T17:09:26Z
   Vendor: Handsome Podcast
   Product Type: Hoodie
   Availability: Available
@@ -64,16 +64,16 @@
     Availability: Not Available
     Price: $65.00 USD
   - [XL](https://handsomepod.com/products/keep-it-handsome-hoodie?variant=42132624146534)
-    Availability: Not Available
+    Availability: Available
     Price: $65.00 USD
   - [2XL](https://handsomepod.com/products/keep-it-handsome-hoodie?variant=42132624179302)
-    Availability: Available
+    Availability: Not Available
     Price: $65.00 USD
   - [3XL](https://handsomepod.com/products/keep-it-handsome-hoodie?variant=42132624212070)
     Availability: Not Available
     Price: $65.00 USD
 - [Handsome Ringer Tee](https://handsomepod.com/products/handsome-ringer-tee): 100% cotton ringer t-shirt in White with Navy Blue sleeve details Size Chart Size Body Length (in) Chest Width (in) S 28 18 M 29 20 L 30 22 XL 31 24 2XL 32 26 3XL 33 28
-  Updated: 2026-12-13T05:23:15Z
+  Updated: 2026-12-16T16:28:27Z
   Vendor: Handsome Podcast
   Product Type: T-Shirt
   Availability: Available
@@ -97,7 +97,7 @@
     Availability: Available
     Price: $40.00 USD
 - [Lil Cowboy Zip Hoodie](https://handsomepod.com/products/lil-cowboy-zip-hoodie): 50/50 cotton/poly fleece zip-up hoodie in black Size Chart Size Body Length (in) Chest Width (in) Sleeve Length (in) S 28 20 34 1/8 M 29 22 35 1/8 L 30 24 36 1/8 XL 31 26 37 1/8 2XL 32 28 37 5/8 3XL 33 30 38 1/8
-  Updated: 2026-12-12T02:42:14Z
+  Updated: 2026-12-17T17:59:07Z
   Vendor: Handsome Podcast
   Product Type: Hoodie
   Availability: Available
@@ -121,7 +121,7 @@
     Availability: Available
     Price: $75.00 USD
 - [Yeah Ghost Crewneck](https://handsomepod.com/products/yeah-ghost-crewneck): 50/50 cotton/poly fleece hoodie in black Size Chart Size Body Length (in) Chest Width (in) Sleeve Length (in) S 28 20 34 1/8 M 29 22 35 1/8 L 30 24 36 1/8 XL 31 26 37 1/8 2XL 32 28 37 5/8 3XL 33 30 38 1/8
-  Updated: 2026-12-11T00:02:25Z
+  Updated: 2026-12-17T02:16:32Z
   Vendor: Handsome Podcast
   Product Type: Crewneck
   Availability: Available
@@ -145,7 +145,7 @@
     Availability: Available
     Price: $65.00 USD
 - [Names Tee](https://handsomepod.com/products/names-tee): 100% ringspun cotton t-shirt in black
-  Updated: 2026-12-13T23:24:25Z
+  Updated: 2026-12-21T15:53:02Z
   Vendor: Handsome Podcast
   Product Type: T-Shirt
   Availability: Available
@@ -169,7 +169,7 @@
     Availability: Available
     Price: $35.00 USD
 - [Peanut Butter B*tch Tee](https://handsomepod.com/products/peanut-butter-b-tch-tee): 100% ringspun cotton t-shirt in black
-  Updated: 2026-12-13T22:17:00Z
+  Updated: 2026-12-21T18:10:27Z
   Vendor: Handsome Podcast
   Product Type: T-Shirt
   Availability: Available
@@ -181,7 +181,7 @@
     Availability: Available
     Price: $35.00 USD
   - [L](https://handsomepod.com/products/peanut-butter-b-tch-tee?variant=44227899293798)
-    Availability: Available
+    Availability: Not Available
     Price: $35.00 USD
   - [XL](https://handsomepod.com/products/peanut-butter-b-tch-tee?variant=44227899326566)
     Availability: Available
@@ -193,7 +193,7 @@
     Availability: Not Available
     Price: $35.00 USD
 - [Cheese In My Pocket Tee](https://handsomepod.com/products/cheese-in-my-pocket-tee): 100% ringspun cotton t-shirt in black with a front breast pocket (perfect for holding cheese)
-  Updated: 2026-12-13T03:33:28Z
+  Updated: 2026-12-16T16:28:30Z
   Vendor: Handsome Podcast
   Product Type: T-Shirt
   Availability: Available
@@ -216,46 +216,22 @@
   - [3XL](https://handsomepod.com/products/cheese-in-my-pocket-tee?variant=44843895914598)
     Availability: Available
     Price: $40.00 USD
-- [Keep It Handsome Tie Dye Tee](https://handsomepod.com/products/keep-it-handsome-tie-dye-tee): 100% cotton, heavyweight pre-shrunk t-shirt in rainbow tie dye
-  Updated: 2026-12-13T22:19:25Z
-  Vendor: Handsome Podcast
-  Product Type: T-Shirt
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0555/6469/7702/files/HDSM_Tie_Dye_Tee.png?v=1779459974
-  - [S](https://handsomepod.com/products/keep-it-handsome-tie-dye-tee?variant=45647126560870)
-    Availability: Not Available
-    Price: $40.00 USD
-  - [M](https://handsomepod.com/products/keep-it-handsome-tie-dye-tee?variant=45647126593638)
-    Availability: Not Available
-    Price: $40.00 USD
-  - [L](https://handsomepod.com/products/keep-it-handsome-tie-dye-tee?variant=45647126626406)
-    Availability: Not Available
-    Price: $40.00 USD
-  - [XL](https://handsomepod.com/products/keep-it-handsome-tie-dye-tee?variant=45647126659174)
-    Availability: Not Available
-    Price: $40.00 USD
-  - [2XL](https://handsomepod.com/products/keep-it-handsome-tie-dye-tee?variant=45647126691942)
-    Availability: Available
-    Price: $40.00 USD
-  - [3XL](https://handsomepod.com/products/keep-it-handsome-tie-dye-tee?variant=45647126724710)
-    Availability: Not Available
-    Price: $40.00 USD
 - [Upside Down Trucker Hat](https://handsomepod.com/products/upside-down-trucker-hat): 5-panel, mid-profile mesh back trucker hat in green
-  Updated: 2026-12-10T22:59:57Z
+  Updated: 2026-12-20T15:33:28Z
   Vendor: Handsome Podcast
   Product Type: Hat
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0555/6469/7702/files/HDSM_Upside_Hat.png?v=1779459974
   Price: $40.00 USD
 - [Handsome Rainbow Bandana](https://handsomepod.com/products/handsome-rainbow-bandana): 22x22" cotton bandana with a rainbow gradient
-  Updated: 2026-12-12T03:57:52Z
+  Updated: 2026-12-20T15:33:26Z
   Vendor: Handsome Podcast
   Product Type: Bandana
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0555/6469/7702/files/HDSM_Bandana.png?v=1779459974
   Price: $25.00 USD
 - [Gam Cam Tee](https://handsomepod.com/products/gam-cam-tee): 100% ringspun cotton t-shirt in dark chocolate
-  Updated: 2026-12-13T08:37:41Z
+  Updated: 2026-12-20T20:15:26Z
   Vendor: Handsome Podcast
   Product Type: T-Shirt
   Availability: Available
@@ -279,7 +255,7 @@
     Availability: Available
     Price: $35.00 USD
 - [Ascent Hoodie](https://handsomepod.com/products/ascent-hoodie): 50/50 cotton/poly fleece hooded sweatshirt in dark green
-  Updated: 2026-12-13T14:38:56Z
+  Updated: 2026-12-17T15:28:47Z
   Vendor: Handsome Podcast
   Product Type: Hoodie
   Availability: Available
@@ -306,52 +282,52 @@
 ## Collections
 
 - [Home Page](https://handsomepod.com/collections/frontpage)
-  Updated: 2026-12-13T12:12:12Z
+  Updated: 2026-12-21T12:12:07Z
   Total Products: 46
 - [Apparel](https://handsomepod.com/collections/apparel)
-  Updated: 2026-12-13T12:12:12Z
+  Updated: 2026-12-21T12:12:07Z
   Total Products: 26
 - [Accessories](https://handsomepod.com/collections/accessories)
-  Updated: 2026-12-12T12:18:17Z
+  Updated: 2026-12-21T12:12:07Z
   Total Products: 23
 - [All](https://handsomepod.com/collections/all)
-  Updated: 2026-12-13T12:12:12Z
+  Updated: 2026-12-21T12:12:07Z
   Total Products: 52
 - [New](https://handsomepod.com/collections/new)
-  Updated: 2026-12-13T12:12:12Z
+  Updated: 2026-12-19T12:12:18Z
   Total Products: 3
 - [Best Sellers](https://handsomepod.com/collections/best-sellers)
-  Updated: 2026-12-13T12:12:12Z
+  Updated: 2026-12-21T12:12:07Z
   Total Products: 52
 - [Pride](https://handsomepod.com/collections/pride-2024)
-  Updated: 2026-12-13T12:12:12Z
+  Updated: 2026-12-21T12:12:07Z
   Total Products: 5
 - [Handsome Coffee Collection](https://handsomepod.com/collections/handsome-coffee-collection)
-  Updated: 2026-12-09T18:22:09Z
+  Updated: 2026-12-16T16:27:51Z
   Total Products: 2
 - [More For You](https://handsomepod.com/collections/more-for-you)
-  Updated: 2026-10-06T17:38:01Z
+  Updated: 2026-12-16T16:27:51Z
   Total Products: 1
 - [Pride Outfit Ideas](https://handsomepod.com/collections/pride-outfit-ideas)
-  Updated: 2026-12-13T12:12:12Z
+  Updated: 2026-12-21T12:12:07Z
   Total Products: 10
 - [EasyGift All Products](https://handsomepod.com/collections/easygift-all-products): EasyGift all products collection
-  Updated: 2026-12-13T12:12:12Z
+  Updated: 2026-12-21T12:12:07Z
   Total Products: 53
 - [Handsome Halloween](https://handsomepod.com/collections/handsome-halloween)
-  Updated: 2026-12-12T12:18:17Z
+  Updated: 2026-12-18T12:13:24Z
   Total Products: 3
 - [Sample ](https://handsomepod.com/collections/sample)
-  Updated: 2026-12-09T18:22:12Z
+  Updated: 2026-12-17T12:15:07Z
   Total Products: 7
 - [Party Kisser](https://handsomepod.com/collections/party-kisser)
-  Updated: 2026-12-13T12:12:12Z
+  Updated: 2026-12-16T16:27:51Z
   Total Products: 3
 - [](https://handsomepod.com/collections/)
-  Updated: 2026-12-09T18:22:12Z
+  Updated: 2026-12-16T16:27:51Z
   Total Products: 6
 - [Holiday Collection](https://handsomepod.com/collections/holiday-collection)
-  Updated: 2026-12-13T12:12:12Z
+  Updated: 2026-12-21T12:12:07Z
   Total Products: 5
 
 ## Store Pages
