@@ -6,12 +6,12 @@
 - Timezone: America/Los_Angeles
 - Created At: 2026-05-17T15:18:22Z
 - Contact Email: bliss108love@gmail.com
-- Updated At: 2026-12-15T01:04:42.149Z
+- Updated At: 2026-12-22T01:06:21.601Z
 
 ## Products
 
 - [A19 Circadian Light Bulb: 3 Modes, Flicker-Free | KIND](https://kindlights.co/products/a19-circadian-light-bulb): Shop KIND A19 circadian light bulbs with 6000K, 3300K and 1800K lighting modes. Ideal for compatible everyday lamps and household fixtures.
-  Updated: 2026-12-14T19:18:19Z
+  Updated: 2026-12-17T18:02:31Z
   Vendor: KIND Lights
   Product Type: 
   Availability: Available
@@ -26,7 +26,7 @@
     Availability: Available
     Price: $220.00 USD
 - [E12 Circadian Candelabra Bulb, Flicker-Free | KIND](https://kindlights.co/products/e12-circadian-light-bulb): Upgrade your chandeliers and decorative fixtures with KIND E12 circadian candelabra bulbs featuring three adjustable lighting modes.
-  Updated: 2026-12-11T02:00:09Z
+  Updated: 2026-12-17T18:02:31Z
   Vendor: KIND Lights
   Product Type: 
   Availability: Available
@@ -41,7 +41,7 @@
     Availability: Available
     Price: $220.00 USD
 - [BR30 Circadian Flood Light Bulb | KIND Lights](https://kindlights.co/products/br30-circadian-floodlight): Discover KIND BR30 circadian flood lights for kitchens and living spaces. Enjoy bright daylight, balanced daytime lighting and warm evening tones.
-  Updated: 2026-12-13T18:35:14Z
+  Updated: 2026-12-17T18:02:32Z
   Vendor: KIND Lights
   Product Type: 
   Availability: Available
@@ -56,7 +56,7 @@
     Availability: Available
     Price: $220.00 USD
 - [Circadian Recessed Light, 3-Mode Retrofit | KIND](https://kindlights.co/products/circadian-retrofit-recessed): Upgrade your ceiling fixtures with KIND circadian recessed lights. Enjoy three lighting modes in a compatible retrofit design without an app.
-  Updated: 2026-12-11T01:59:46Z
+  Updated: 2026-12-17T18:02:32Z
   Vendor: KIND Lights
   Product Type: 
   Availability: Available
@@ -71,7 +71,7 @@
     Availability: Available
     Price: $339.00 USD
 - [Amber Night Light for Sleep & Nurseries | KIND](https://kindlights.co/products/amber-night-light): Discover the KIND Amber Night Light for bedrooms, nurseries and hallways. Enjoy a gentle amber glow for evening and nighttime routines.
-  Updated: 2026-12-11T02:00:09Z
+  Updated: 2026-12-17T18:02:33Z
   Vendor: KIND Lights
   Product Type: 
   Availability: Available
@@ -81,29 +81,29 @@
 ## Collections
 
 - [Starter Kits](https://kindlights.co/collections/starter-kits): Every KIND Light Supports Your Entire Day.
-  Updated: 2026-12-14T12:51:30Z
-  Total Products: 5
+  Updated: 2026-12-17T12:28:30Z
+  Total Products: 6
 - [A19 Circadian Bulb](https://kindlights.co/collections/a19-circadian-bulb)
-  Updated: 2026-12-12T12:31:14Z
+  Updated: 2026-12-17T12:28:30Z
   Total Products: 1
 - [E12 Circadian Bulb](https://kindlights.co/collections/e12-circadian-bulb)
-  Updated: 2026-12-10T05:51:40Z
+  Updated: 2026-12-16T20:58:25Z
   Total Products: 1
 - [BR30 Circadian Floodlight](https://kindlights.co/collections/br30-circadian-floodlight)
-  Updated: 2026-12-14T12:51:30Z
+  Updated: 2026-12-17T12:28:30Z
   Total Products: 1
 - [Circadian Retrofit Recessed](https://kindlights.co/collections/circadian-retrofit-recessed)
-  Updated: 2026-12-10T05:54:48Z
+  Updated: 2026-12-17T12:28:30Z
   Total Products: 1
 - [Amber Night Light](https://kindlights.co/collections/amber-night-light)
-  Updated: 2026-12-09T12:25:28Z
-  Total Products: 1
+  Updated: 2026-12-17T12:28:30Z
+  Total Products: 2
 - [Kind Circadian Light Bulbs](https://kindlights.co/collections/circadian-light-bulbs): Shop KIND circadian light bulbs in A19, E12, BR30 and recessed. One bulb, three modes, from bright daylight to warm evening light.
-  Updated: 2026-12-14T12:51:30Z
-  Total Products: 5
+  Updated: 2026-12-17T12:28:30Z
+  Total Products: 6
 - [All](https://kindlights.co/collections/all)
-  Updated: 2026-12-14T12:51:30Z
-  Total Products: 5
+  Updated: 2026-12-17T12:28:30Z
+  Total Products: 6
 
 ## Blogs
 
@@ -125,6 +125,12 @@
     Author: Kip A
   - [Smart vs. Switch-Controlled Circadian Bulbs](https://kindlights.co/blogs/guides/smart-vs-switch-controlled-circadian-bulbs-what-should-you-choose): Smart vs. Switch-Controlled Circadian Bulbs
     Updated: 2026-12-14T07:40:52Z
+    Author: Kip A
+  - [Best Light Bulbs for Sleep (2026 Guide) | KIND Lights](https://kindlights.co/blogs/guides/best-light-bulbs-for-sleep-what-to-look-for-in-2026): Best Light Bulbs for Sleep (2026 Guide) | KIND Lights
+    Updated: 2026-12-15T09:36:52Z
+    Author: Kip A
+  - [Flicker-Free Light Bulbs: What You Need to Know](https://kindlights.co/blogs/guides/flicker-free-light-bulbs-what-they-are-why-they-matter): Flicker-Free Light Bulbs: What You Need to Know
+    Updated: 2026-12-15T09:43:52Z
     Author: Kip A
 - [Circadian home](https://kindlights.co/blogs/circadian-home): Discover practical home lighting ideas for bedrooms, kitchens and living spaces. Create a lighting environment that fits your daily routine.
   - [Circadian Lighting Benefits for Daily Rhythm](https://kindlights.co/blogs/circadian-home/why-circadian-lighting-matters-key-benefits-explained): Circadian Lighting Benefits for Daily Rhythm
@@ -224,6 +230,12 @@
     Author: Kip A
   - [Circadian Bulbs vs Smart Bulbs: Which Is Better?](https://kindlights.co/blogs/compare/circadian-bulbs-vs-smart-bulbs-which-is-better-for-your-home): Circadian Bulbs vs Smart Bulbs: Which Is Better?
     Updated: 2026-12-14T07:37:47Z
+    Author: Kip A
+  - [KIND Lights vs Healthy Home: Circadian Bulb Comparison](https://kindlights.co/blogs/compare/kind-vs-healthy-home-circadian-bulb-comparison-2026): KIND Lights vs Healthy Home: Circadian Bulb Comparison
+    Updated: 2026-12-16T10:01:37Z
+    Author: Kip A
+  - [Best Circadian Light Bulbs in 2026 | KIND Lights](https://kindlights.co/blogs/compare/best-circadian-light-bulbs-2026-tested-compared): Best Circadian Light Bulbs in 2026 | KIND Lights
+    Updated: 2026-12-16T09:56:58Z
     Author: Kip A
 
 ## Store Pages
