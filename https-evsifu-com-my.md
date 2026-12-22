@@ -6,12 +6,12 @@
 - Timezone: Asia/Kuala_Lumpur
 - Created At: 2024-08-01T06:38:55Z
 - Contact Email: hatim@evsifu.com.my
-- Updated At: 2026-12-14T01:33:20.810Z
+- Updated At: 2026-12-22T01:09:09.485Z
 
 ## Products
 
 - [7kw Home EV Charger Type 2 With Rfid & Sirim - E1 ( Single phase / 32Amps )](https://evsifu.com.my/products/7kw-home-ev-charger-type-2-with-wifi-bluetooth): Find out the 7kW Home EV Charger Type 2 with Wi-Fi & Bluetooth. Smart, efficient, & reliable EV charging for your home. Perfect for seamless electric driving!
-  Updated: 2026-11-26T01:40:58Z
+  Updated: 2026-12-16T15:54:58Z
   Vendor: My Store
   Product Type: 
   Availability: Available
@@ -23,7 +23,7 @@
     Availability: Available
     Price: RM 3,649.00 MYR
 - [11kw Home EV Charger Type 2 With Rfid & Sirim - E1 ( 3 phase / 16Amps )](https://evsifu.com.my/products/11kw-home-ev-charger-type-2-with-wifi-bluetooth-e1-3-phase-16amps): Get the 11kW Home EV Charger Type 2 with WiFi & Bluetooth, E1 3-Phase, 16A for efficient and fast electric vehicle charging at home.
-  Updated: 2026-11-06T12:46:20Z
+  Updated: 2026-12-16T15:54:58Z
   Vendor: My Store
   Product Type: 
   Availability: Available
@@ -35,7 +35,7 @@
     Availability: Available
     Price: RM 3,849.00 MYR
 - [22kw Home EV Charger Type 2 With Rfid & Sirim  - E1 ( 3 phase / 32Amps )](https://evsifu.com.my/products/22kw-home-ev-charger-type-2-with-wifi-bluetooth-e1-3-phase-32amps): Explore the 22kW Home EV Charger (Type 2) with WiFi & Bluetooth. 3-phase, 32A design ensures fast, reliable charging for your electric vehicle. Shop now!
-  Updated: 2026-11-06T12:46:20Z
+  Updated: 2026-12-16T15:54:58Z
   Vendor: My Store
   Product Type: 
   Availability: Available
@@ -47,14 +47,14 @@
     Availability: Available
     Price: RM 4,249.00 MYR
 - [EV Charger Type 2 32A | Teltonika TeltoCharge 7/11/22KW](https://evsifu.com.my/products/ev-charger-type-2-32a-teltonika-teltocharge-7-11-22kw): Buy the Teltonika TELTOCHARGE EV Charger Type 2, 32A, 7-22kW for efficient electric vehicle charging. Reliable, fast, and ideal for home or business use.
-  Updated: 2025-10-06T09:30:22Z
+  Updated: 2026-12-16T15:54:58Z
   Vendor: My Store
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0580/2685/2446/files/Teltonikaevcharger22kwmalaysia-energielite.jpg?v=1730686448
   Price: RM 3,899.00 MYR
 - [Feyree 7kw Home EV Charger For All Cars | Type 2 With Wifi (32A)](https://evsifu.com.my/products/feyree-7kw-home-ev-charger-for-all-cars-type-2-with-wifi-32): Buy the Feyree 7kW Home EV Charger for all Type 2 electric cars with WiFi. Fast, reliable charging for your EV at home with easy installation and control.
-  Updated: 2025-10-06T09:30:22Z
+  Updated: 2026-12-16T15:54:59Z
   Vendor: My Store
   Product Type: 
   Availability: Available
@@ -66,7 +66,7 @@
     Availability: Available
     Price: RM 2,338.00 MYR
 - [EV Home Feyree Charger 11kw  | Type 2 With Wifi 3 Phase (16A)](https://evsifu.com.my/products/ev-home-feyree-charger-11kw-type-2-with-wifi-3-phase-16a): Buy the EV Home Feyree 11kW Type 2 charger with WiFi, 3-phase, and 16A for efficient home electric vehicle charging. Compact, durable, and easy to install.
-  Updated: 2026-01-16T11:24:51Z
+  Updated: 2026-12-16T15:54:59Z
   Vendor: My Store
   Product Type: 
   Availability: Available
@@ -78,7 +78,7 @@
     Availability: Available
     Price: RM 2,538.00 MYR
 - [22kw Feyree Home EV Charger Type 2 With Wifi 3 Phase (32A)](https://evsifu.com.my/products/22kw-feyree-home-ev-charger-type-2-with-wifi-3-phase-32a): Get the 22kW Feyree Home EV Charger with Type 2 connector, WiFi, and 3-phase 32A for efficient, reliable home electric vehicle charging.
-  Updated: 2025-11-11T05:22:09Z
+  Updated: 2026-12-16T15:54:59Z
   Vendor: My Store
   Product Type: 
   Availability: Available
@@ -90,7 +90,7 @@
     Availability: Available
     Price: RM 2,538.00 MYR
 - [E1.1 Home EV Charger Type 2 With Wifi & Screen 16/32A (7Kw, 11kW & 22kW)](https://evsifu.com.my/products/e1-1-home-ev-charger-type-2-with-wifi-screen-16-32a-7kw-11kw-22kw): 7kW/11kW/22kW Home EV Charger Type 2 with Wi-Fi & Screen. Built & designed for Malaysian Weather. Smart, efficient, & reliable EV charging for your home. Perfect for seamless electric driving!
-  Updated: 2026-03-16T04:25:38Z
+  Updated: 2026-12-16T15:54:59Z
   Vendor: My Store
   Product Type: 
   Availability: Available
@@ -136,7 +136,7 @@
     Image: https://cdn.shopify.com/s/files/1/0580/2685/2446/files/Screenshot_2025-11-11_at_10.33.20_AM.png?v=1762836825
     Price: RM 2,998.00 MYR
 - [E8 Home EV Charger Universal Type 2 With Wifi 32A (7Kw / 22kW)](https://evsifu.com.my/products/e8-home-ev-charger-universal-type-2-with-wifi-32a-7kw-22kw): Best Home EV Charger 7kW/11kW/22kW Type 2 with Wi-Fi and ocpp and solar integration. Built & designed for Malaysian Weather. Smart, efficient, & reliable EV charging for your home. Perfect for seamless electric driving!
-  Updated: 2025-11-11T17:18:00Z
+  Updated: 2026-12-16T15:55:00Z
   Vendor: My Store
   Product Type: 
   Availability: Available
@@ -173,7 +173,7 @@
 ## Collections
 
 - [Home page](https://evsifu.com.my/collections/frontpage)
-  Updated: 2026-11-05T02:00:03Z
+  Updated: 2026-12-16T15:53:42Z
   Total Products: 9
 
 ## Blogs
@@ -414,6 +414,18 @@
     Updated: 2026-12-14T00:31:36Z
     Author: Evsifu
     Tags: best ev charger, best home ev charger, charging, electrical installation, ev charger, ev charger installation, ev charger installer near me, ev charger malaysia, ev charging solutions, home charger, home ev charger installation, home ev charger installer, home ev installer, installation, kl home charger installer, proton ev charger installation, residential ev charger setup, selangor, selangor home ev charger install
+  - [Best Home EV Charger Installation Tips for Malaysian Homeowners](https://evsifu.com.my/blogs/ev-charger/best-home-ev-charger-installation-tips-for-malaysian-homeowners): Best Home EV Charger Installation Tips for Malaysian Homeowners
+    Updated: 2026-12-16T00:26:35Z
+    Author: Evsifu
+    Tags: best ev charger, best ev chargers at home, best home ev charger, charger, charging tips, ev, ev charger, ev charger installation, ev charger installer near me, ev charger malaysia, ev installation, home charger, home ev charger installation, home ev charger installer, home ev installer, install, kl home charger installer, malaysian ev charger guide, proton ev charger installation, selangor home ev charger install
+  - [Home EV Charger Installation: Choosing Between DIY and Professional Help](https://evsifu.com.my/blogs/ev-charger/home-ev-charger-installation-choosing-between-diy-and-professional-help): Home EV Charger Installation: Choosing Between DIY and Professional Help
+    Updated: 2026-12-18T00:23:57Z
+    Author: Evsifu
+    Tags: best ev charger, best home ev charger, charger, charging station installation, diy installation, ev, ev charger, ev charger installation, ev charger installer near me, ev charger malaysia, home charger installation, home ev charger installation, home ev charger installer, home ev installer, install ev charger, installation, kl home charger installer, professional help, proton ev charger installation, selangor home ev charger install
+  - [Roundup of Best EV Chargers for Home Use in Malaysia](https://evsifu.com.my/blogs/ev-charger/roundup-of-best-ev-chargers-for-home-use-in-malaysia): Roundup of Best EV Chargers for Home Use in Malaysia
+    Updated: 2026-12-21T00:32:10Z
+    Author: Evsifu
+    Tags: best ev charger, best home chargers, best home ev charger, charger, ev, ev charger, ev charger installation, ev charger installer near me, ev charger malaysia, fast charging, home ev, home ev charger installation, home ev charger installer, home ev installer, installation, installing electric vehicle charger, kl home charger installer, proton ev charger installation, selangor home ev charger install
 - [News](https://evsifu.com.my/blogs/news)
   - [Best Charger For Your BYD](https://evsifu.com.my/blogs/news/best-charger-for-your-byd)
     Updated: 2024-11-06T10:23:21Z
@@ -443,7 +455,7 @@
 ## Policies
 
 - [Privacy Policy](https://evsifu.com.my/policies/privacy-policy)
-  Updated: 2026-12-08T19:27:46Z
+  Updated: 2026-12-15T16:26:54Z
 - [Refund Policy](https://evsifu.com.my/policies/refund-policy)
   Updated: 2024-08-01T08:39:07Z
 - [Terms of Service](https://evsifu.com.my/policies/terms-of-service)
