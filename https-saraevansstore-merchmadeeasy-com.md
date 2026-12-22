@@ -6,7 +6,7 @@
 - Timezone: America/Chicago
 - Created At: 2019-02-18T18:16:29Z
 - Contact Email: support@merchmadeeasy.com
-- Updated At: 2026-12-14T00:27:05.092Z
+- Updated At: 2026-12-22T00:23:29.892Z
 
 ## Products
 
@@ -18,7 +18,7 @@
   Image: https://cdn.shopify.com/s/files/1/0078/8837/1778/products/At_Christmas_CD.png?v=1550856422
   Price: $10.00 USD
 - [Greatest Hits - CD](https://saraevansstore.merchmadeeasy.com/products/greatest-hits-cd): Tracklist: As If Born To Fly I Could Not Ask For More Perfect Cheatin' Suds In The Bucket Saints & Angels You'll Always Be My Baby I Keep Looking No Place That Far A Real Fine Place to Start Love You With All My Heart Pray for You Some Things Never Change
-  Updated: 2026-12-12T15:39:16Z
+  Updated: 2026-12-20T04:45:11Z
   Vendor: SaraEvans
   Product Type: CD
   Availability: Available
@@ -74,14 +74,14 @@
     Availability: Not Available
     Price: $12.00 USD
 - [Born To Fly - Hardback [SIGNED]](https://saraevansstore.merchmadeeasy.com/products/born-to-fly-book): Sara Evans—a Billboard, ACM, and CMA Award–winning country music star who’s been named one of People’s “50 Most Beautiful People” and competed on ABC’s Dancing with the Stars—has been inspiring fans throughout her successful music career.In this powerful, personal, and often humorous book, Sara opens up and shares stories from her career, describing what it’s like living in the spotlight and how her faith keeps her strong. She writes about overcoming life’s most challenging experiences, from a childhood accident that nearly took her life, to the loss she experienced when her parents divorced, and from her own painful and very public divorce, to finding incredible love when she least expected it with former pro quarterback-turned-sportscaster Jay Barker. Now, after over a decade of marriage, Sara and Jay’s blended family of nine is thriving, filling her life with focus and meaning.As she weaves the narrative of her life, Sara candidly reveals the things that are most important to her and her family now, her favorite tips about staying true to herself and her faith, knowing when to ask for help, abandoning perfectionism, and the importance of a strong support group of friends and family. Fans old and new will enjoy this inspiring, heartfelt book.
-  Updated: 2026-12-11T01:09:02Z
+  Updated: 2026-12-14T09:33:16Z
   Vendor: SaraEvans
   Product Type: Book
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0078/8837/1778/products/saraevansautographedbook.png?v=1680645354
   Price: $45.00 USD
 - [Beige Beanie](https://saraevansstore.merchmadeeasy.com/products/beige-beanie): Beige knit beanie with Sara Evans patch!
-  Updated: 2026-12-11T14:41:37Z
+  Updated: 2026-12-14T19:14:36Z
   Vendor: SaraEvans
   Product Type: Beanie
   Availability: Available
@@ -140,7 +140,7 @@
   Image: https://cdn.shopify.com/s/files/1/0078/8837/1778/files/perfecttrucker.png?v=1775074793
   Price: $25.00 USD
 - [Perfect Tumbler](https://saraevansstore.merchmadeeasy.com/products/stronger-tumbler): Perfect tumbler in orange! 17oz tumbler *Hand wash recommended, do not microwave
-  Updated: 2026-12-11T01:09:07Z
+  Updated: 2026-12-14T13:51:29Z
   Vendor: SaraEvans
   Product Type: Tumbler
   Availability: Available
@@ -210,7 +210,7 @@
     Availability: Available
     Price: $25.00 USD
 - [[Fan Club] Roses Tote](https://saraevansstore.merchmadeeasy.com/products/fan-club-roses-tote): Fan Club exclusive-- Sara Evans canvas roses tote!
-  Updated: 2026-12-11T01:09:10Z
+  Updated: 2026-12-14T14:15:56Z
   Vendor: Sara Evans Store
   Product Type: 
   Availability: Available
@@ -224,14 +224,14 @@
   Image: https://cdn.shopify.com/s/files/1/0078/8837/1778/files/enamelpin.png?v=1699285424
   Price: $5.00 USD
 - [[Fan Club] Stronger Pennant](https://saraevansstore.merchmadeeasy.com/products/fan-club-stronger-pennant): Fan Club exclusive-- Sara Evans stronger pennant!
-  Updated: 2026-12-12T15:39:16Z
+  Updated: 2026-12-14T13:51:32Z
   Vendor: Sara Evans Store
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0078/8837/1778/files/SEFlag.png?v=1699285501
   Price: $10.00 USD
 - [[Fan Club] Laminate](https://saraevansstore.merchmadeeasy.com/products/fan-club-laminate): The official Fan Club laminate is here!
-  Updated: 2026-12-11T01:09:11Z
+  Updated: 2026-12-14T11:44:43Z
   Vendor: Sara Evans Store
   Product Type: 
   Availability: Available
@@ -259,7 +259,7 @@
     Availability: Not Available
     Price: $15.00 USD
 - [Christmas Tour Hoodie](https://saraevansstore.merchmadeeasy.com/products/christmas-tour-hoodie): 2023 Christmas tour hoodie! Front and back print 100% Cotton
-  Updated: 2026-12-11T01:09:12Z
+  Updated: 2026-12-14T17:49:48Z
   Vendor: Sara Evans Store
   Product Type: Hoodie
   Availability: Available
@@ -280,7 +280,7 @@
     Availability: Available
     Price: $35.00 USD
 - [Love and Laughter Crewneck](https://saraevansstore.merchmadeeasy.com/products/love-and-laughter-crewneck): Love and laughter Christmas crewneck! Front and back print 100% Cotton
-  Updated: 2026-12-13T21:59:34Z
+  Updated: 2026-12-20T19:47:05Z
   Vendor: Sara Evans Store
   Product Type: Sweatshirt
   Availability: Available
@@ -360,14 +360,14 @@
   Image: https://cdn.shopify.com/s/files/1/0078/8837/1778/files/SE-PINK-LEMONADE-KOOZIE.png?v=1718995870
   Price: $6.00 USD
 - [Born To Fly - Paperback](https://saraevansstore.merchmadeeasy.com/products/born-to-fly-paperback): Country music star Sara Evans’s “humble but incredible life story” (Publishers Weekly) about her rise to stardom, her roundabout path to love, and how her faith brings daily joy no matter the circumstances is an inspiring and “warm, approachable read” (Booklist).Sara Evans—a Billboard, ACM, and CMA Award–winning country music star who’s been named one of People’s “50 Most Beautiful People” and competed on ABC’s Dancing with the Stars—has been inspiring fans throughout her successful music career.In this powerful, personal, and often humorous book, Sara opens up and shares stories from her professional and personal life, describing what it’s like living in the spotlight and how her faith keeps her strong. She writes about overcoming life’s most challenging experiences, from a childhood accident that nearly took her life, to the loss she experienced when her parents divorced, and from her own painful and very public divorce, to finding incredible love when she least expected it with former pro-quarterback-turned-sportscaster Jay Barker. Now, after over a decade of marriage, Sara and Jay’s blended family of nine is thriving, filling her life with focus and meaning.As she weaves the narrative of her life, Sara candidly reveals the things that are most important to her and her family now, her favorite tips about staying true to herself and her faith, knowing when to ask for help, abandoning perfectionism, and the importance of a strong support group of friends and family. “She was ‘born to fly’ and you will fly too as you read each page” (Joe Galante, former president of RCA Records).
-  Updated: 2026-12-11T01:09:15Z
+  Updated: 2026-12-14T10:43:05Z
   Vendor: SaraEvans
   Product Type: Book
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0078/8837/1778/files/SE-BORN-TO-FLY-PAPERBACK.png?v=1725467834
   Price: $18.99 USD
 - [Born To Fly - Paperback [with signed bookplate]](https://saraevansstore.merchmadeeasy.com/products/born-to-fly-paperback-with-signed-bookplate): Country music star Sara Evans’s “humble but incredible life story” (Publishers Weekly) about her rise to stardom, her roundabout path to love, and how her faith brings daily joy no matter the circumstances is an inspiring and “warm, approachable read” (Booklist).Sara Evans—a Billboard, ACM, and CMA Award–winning country music star who’s been named one of People’s “50 Most Beautiful People” and competed on ABC’s Dancing with the Stars—has been inspiring fans throughout her successful music career.In this powerful, personal, and often humorous book, Sara opens up and shares stories from her professional and personal life, describing what it’s like living in the spotlight and how her faith keeps her strong. She writes about overcoming life’s most challenging experiences, from a childhood accident that nearly took her life, to the loss she experienced when her parents divorced, and from her own painful and very public divorce, to finding incredible love when she least expected it with former pro-quarterback-turned-sportscaster Jay Barker. Now, after over a decade of marriage, Sara and Jay’s blended family of nine is thriving, filling her life with focus and meaning.As she weaves the narrative of her life, Sara candidly reveals the things that are most important to her and her family now, her favorite tips about staying true to herself and her faith, knowing when to ask for help, abandoning perfectionism, and the importance of a strong support group of friends and family. “She was ‘born to fly’ and you will fly too as you read each page” (Joe Galante, former president of RCA Records).
-  Updated: 2026-12-11T01:09:16Z
+  Updated: 2026-12-14T10:44:52Z
   Vendor: SaraEvans
   Product Type: Book
   Availability: Available
@@ -381,42 +381,42 @@
   Image: https://cdn.shopify.com/s/files/1/0078/8837/1778/files/Sara_Evans_Koozie.png?v=1789137995
   Price: $5.00 USD
 - [Colors Name Tote](https://saraevansstore.merchmadeeasy.com/products/black-colors-name-tote): Colors name tote on black canvas.
-  Updated: 2026-12-11T14:41:38Z
+  Updated: 2026-12-14T13:55:02Z
   Vendor: Sara Evans Store
   Product Type: Tote
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0078/8837/1778/files/SE-COLORS-TOTE-IN-BLACK.png?v=1742482333
   Price: $10.00 USD
 - [Words Journal](https://saraevansstore.merchmadeeasy.com/products/words-journal): Words Journal with photo on the front. Lined pages.
-  Updated: 2026-12-11T01:09:18Z
+  Updated: 2026-12-14T12:36:56Z
   Vendor: Sara Evans Store
   Product Type: Journal
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0078/8837/1778/files/SE-JOURNAL.png?v=1742482231
   Price: $10.00 USD
 - [Words Vinyl](https://saraevansstore.merchmadeeasy.com/products/words-vinyl): Tracklist: Long Way Down Marquee Sign Diving in Deep All the Love You Left Me Like the Way You Love Me Rain and Fire Night Light I Need a River I Don't Trust Myself Make Room at the Bottom Words I Want You Letting You Go A Little Bit Stronger (Acoustic)
-  Updated: 2026-12-11T01:09:18Z
+  Updated: 2026-12-19T15:02:26Z
   Vendor: Sara Evans Store
   Product Type: Vinyl
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0078/8837/1778/files/SEWORDSVINYLPNG.png?v=1745940225
   Price: $25.00 USD
 - [Saints & Angels - Saints](https://saraevansstore.merchmadeeasy.com/products/saints-angels-saints): Be the first to grab tickets with presale access Stay in the know with insider updates straight from Sara Go behind the scenes with exclusive content and past performances Join the community and engage with BTS moments
-  Updated: 2026-12-11T01:09:19Z
+  Updated: 2026-12-16T20:59:13Z
   Vendor: Sara Evans Store
   Product Type: Membership
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0078/8837/1778/files/artworka6d9064a-9bd3-4ed1-b3db-50753876e982.png?v=1738866776
   Price: $25.00 USD
 - [Saints & Angels - Angels](https://saraevansstore.merchmadeeasy.com/products/saints-angels-angels): Includes everything from Saints, plus: Exclusive fan merch designed just for Angels One fan chosen each month for (2) tickets and M&Gs to a show of your choice Save 10% on official Sara Evans merch
-  Updated: 2026-12-14T00:23:07Z
+  Updated: 2026-12-16T21:45:07Z
   Vendor: Sara Evans Store
   Product Type: Membership
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0078/8837/1778/files/artwork29cdc602-3848-4962-94b0-bf773abf1391.png?v=1738866815
   Price: $45.00 USD
 - [Born To Fly Hoodie | Official Sara Evans Merch](https://saraevansstore.merchmadeeasy.com/products/born-to-fly-hoodie): Born To Fly Hoodie in grey with front and back print. 100% Cotton
-  Updated: 2026-12-11T01:09:20Z
+  Updated: 2026-12-14T12:19:39Z
   Vendor: Sara Evans Store
   Product Type: Hoodie
   Availability: Available
@@ -437,7 +437,7 @@
     Availability: Available
     Price: $60.00 USD
 - [Words - CD (Signed)](https://saraevansstore.merchmadeeasy.com/products/words-cd-signed): Tracklist: Long Way Down Marquee Sign Diving in Deep All the Love You Left Me Like the Way You Love Me Rain and Fire Night Light I Need a River I Don't Trust Myself Make Room at the Bottom Words I Want You Letting You Go A Little Bit Stronger (Acoustic)
-  Updated: 2026-12-12T15:39:16Z
+  Updated: 2026-12-19T15:02:32Z
   Vendor: SaraEvans
   Product Type: CD
   Availability: Available
@@ -516,7 +516,7 @@
     Availability: Available
     Price: $35.00 USD
 - [Hit Songs Tee](https://saraevansstore.merchmadeeasy.com/products/hits-tee): Sara Evans graphic on the front Sara's hit songs on the back Unisex tee in graphite 100% Cotton
-  Updated: 2026-12-11T01:09:23Z
+  Updated: 2026-12-14T12:18:38Z
   Vendor: Sara Evans Store
   Product Type: T-Shirt
   Availability: Available
@@ -588,7 +588,7 @@
     Availability: Available
     Price: $65.00 USD
 - [Stronger Koozie](https://saraevansstore.merchmadeeasy.com/products/stronger-koozie): I like it a little bit stronger koozie fits standard size cans
-  Updated: 2026-12-11T01:09:24Z
+  Updated: 2026-12-14T12:18:39Z
   Vendor: Sara Evans Store
   Product Type: Koozie
   Availability: Available
@@ -611,7 +611,7 @@
   Updated: 2026-12-12T12:05:38Z
   Total Products: 56
 - [Music](https://saraevansstore.merchmadeeasy.com/collections/music)
-  Updated: 2026-12-13T12:05:52Z
+  Updated: 2026-12-20T12:03:55Z
   Total Products: 21
 - [Last Chance](https://saraevansstore.merchmadeeasy.com/collections/on-)
   Updated: 2026-12-12T12:05:38Z
@@ -629,8 +629,8 @@
   Updated: 2026-12-10T20:41:23Z
   Total Products: 9
 - [ALL](https://saraevansstore.merchmadeeasy.com/collections/all): Shop all merchandise from the Official Sara Evans store!
-  Updated: 2026-12-13T12:05:52Z
-  Total Products: 56
+  Updated: 2026-12-20T12:03:55Z
+  Total Products: 55
 - [](https://saraevansstore.merchmadeeasy.com/collections/)
   Updated: 2026-12-12T12:05:38Z
   Total Products: 15
@@ -650,16 +650,16 @@
   Updated: 2026-12-12T12:05:38Z
   Total Products: 16
 - [Words Anniversary](https://saraevansstore.merchmadeeasy.com/collections/words-anniversary)
-  Updated: 2026-12-13T12:05:52Z
+  Updated: 2026-12-20T12:03:55Z
   Total Products: 6
 - [Signed Media](https://saraevansstore.merchmadeeasy.com/collections/signed)
-  Updated: 2026-12-13T12:05:52Z
+  Updated: 2026-12-20T12:03:55Z
   Total Products: 15
 - [Restless Anniversary](https://saraevansstore.merchmadeeasy.com/collections/restless)
   Updated: 2026-12-12T12:05:38Z
   Total Products: 65
 - [Sticker ](https://saraevansstore.merchmadeeasy.com/collections/sticker-): Due to high volume of orders, sticker  products may take up to a week to ship.
-  Updated: 2026-12-13T12:05:52Z
+  Updated: 2026-12-20T12:03:55Z
   Total Products: 158
 - [Born To Fly](https://saraevansstore.merchmadeeasy.com/collections/born-to-fly)
   Updated: 2026-12-11T12:04:39Z
@@ -677,10 +677,10 @@
   Updated: 2026-12-10T20:41:24Z
   Total Products: 11
 - [Stocking Stuffers](https://saraevansstore.merchmadeeasy.com/collections/stocking-stuffers)
-  Updated: 2026-12-13T12:05:52Z
+  Updated: 2026-12-20T12:03:55Z
   Total Products: 16
 - [Black Friday ](https://saraevansstore.merchmadeeasy.com/collections/black-friday-)
-  Updated: 2026-12-13T12:05:52Z
+  Updated: 2026-12-20T12:03:55Z
   Total Products: 39
 
 ## Blogs
@@ -752,7 +752,7 @@
 - [Shipping Policy](https://saraevansstore.merchmadeeasy.com/policies/shipping-policy)
   Updated: 2024-02-26T17:31:09Z
 - [Refund Policy](https://saraevansstore.merchmadeeasy.com/policies/refund-policy)
-  Updated: 2026-06-19T17:14:46Z
+  Updated: 2026-12-16T21:02:38Z
 - [Terms of Service](https://saraevansstore.merchmadeeasy.com/policies/terms-of-service)
   Updated: 2024-02-26T17:31:09Z
 - [Contact Information](https://saraevansstore.merchmadeeasy.com/policies/contact-information)
