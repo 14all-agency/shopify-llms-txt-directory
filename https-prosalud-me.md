@@ -6,7 +6,7 @@
 - Timezone: America/Mexico_City
 - Created At: 2026-07-11T13:41:51Z
 - Contact Email: contacto@prosalud.me
-- Updated At: 2026-12-15T00:29:04.586Z
+- Updated At: 2026-12-22T00:31:39.567Z
 
 ## Products
 
@@ -918,14 +918,7 @@
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0740/0298/9167/files/prosalud-me-default-title-camara-termografica-industrial-de-seguridad-lente-termico-3-mm-2-metros-de-distancia-ip54-grabacion-en-sd-marca-hikvision-54722443018351.png?v=1784297450
   Price: 14.490,00 $ MXN
-- [Pedestal Con Despachador Dispensador De Gel Automático V3](https://prosalud.me/products/pedestal-con-despachador-dispensador-de-gel-automatico-v3): Pedestal Con Despachador Dispensador De Gel Automático V3: - Pedestal con despachador dispensador de gel automático para una exposición mínima - Sensor de movimiento infrarrojo inteligente incorporado, operación totalmente automática y sin contacto, no más contacto para evitar la segunda infección cruzada. - Salida individual Máx. 1 ml de líquido, elimina el desperdicio y la suciedad de la encimera. - Súper grande con capacidad de 700 ml, es ideal para lociones, champús, jabones líquidos o desinfectantes, etc. - Fácil de usar, se alimenta por 4 pilas AA (no incluidas), sin cableado, fácil de instalar. Luz indicadora LED, para su uso por la noche. - De gran calidad, material ABS, no tóxico, resistente al calor y anti arañazos, duradero durante años. El contenedor transparente es ideal para verificar la capacidad y limpiarlo fácilmente. - Múltiples usos, la cubierta se puede bloquear, uso ideal en baños, cocinas, jardines de infancia, oficinas, escuelas, hospitales, aeropuertos, hoteles y restaurantes. -Fácil instalación y ensamblado sin necesidad de herramientas. INSTRUCCIONES DE USO: 1. coloque sus manos a una distancia cercana del dispensador siendo esta de 1 cm aproximadamente. 2. Automáticamente el despachador le dará la porción necesaria para la desinfección de sus manos. **Evita tocar superficies logrando un mayor cuidado y protección de su salud y de la de los demás a su alrededor.** QUE INCLUYE: - 1 Dispensador de Gel Antibacterial Infrarrojo - 1 Pedestal de soporte. - 1 letrero con la leyenda: "GEL ANTIBACTERIAL, COLOQUE SU MANO A 1CM DEBAJO DEL DISPENSADOR" CARACTERÍSTICAS DISPENSADOR: - Despachador automático - Sensor de movimiento IR - Capacidad: 700 ml - Dimensiones: alto 17.5 cm ancho 8.5 cm largo 10 cm - Requiere baterías AA (NO INCLUIDAS) - Dimensiones del Letrero: alto 15 cm largo 20cm CARACTERÍSTICAS PEDESTAL: - Tres colores distintos, Negro, Blanco y Gris - Dimensiones: - Tubo base alto 2 cm ancho 35 cm largo 35 cm - Tubo intermedio alto 50cm - tubo superior (sin letrero) alto 53 cm - Dimensiones del Letrero: alto 15 cm largo 20cm
-  Updated: 2026-09-22T14:22:03Z
-  Vendor: Prosalud.me
-  Product Type: 
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0740/0298/9167/files/prosalud-me-default-title-pedestal-con-despachador-dispensador-de-gel-automatico-v3-54722443280495.png?v=1784297448
-  Price: 2320,00 $ MXN
-[List Continued](https://prosalud.me/a/llms-agent/llms.txt?shop=ekunft-u1.myshopify.com&type=PRODUCTS&cursor=eyJsYXN0X2lkIjoxNTM2MTc4MDUxNDkyNywibGFzdF92YWx1ZSI6IjE1MzYxNzgwNTE0OTI3In0%3D)
+[List Continued](https://prosalud.me/a/llms-agent/llms.txt?shop=ekunft-u1.myshopify.com&type=PRODUCTS&cursor=eyJsYXN0X2lkIjoxNTM2MTc4MDQ4MjE1OSwibGFzdF92YWx1ZSI6IjE1MzYxNzgwNDgyMTU5In0%3D)
 
 ## Collections
 
@@ -972,7 +965,7 @@
   Updated: 2026-09-22T23:20:58Z
   Total Products: 12
 - [Equipo Médico](https://prosalud.me/collections/equipo-medico): Más de 2.500 equipos e insumos con registro COFEPRIS, garantía y factura CFDI 4.0. Qué necesita cada tipo de unidad y cómo cotizarlo por partidas.
-  Updated: 2026-11-17T19:52:07Z
+  Updated: 2026-12-19T00:33:53Z
   Total Products: 2566
 - [Concentradores de Oxígeno](https://prosalud.me/collections/concentradores-de-oxigeno): Concentradores de oxígeno estacionarios de 5 y 10 LPM y portátiles de batería: Inogen, Yuwell, Nidek, DeVilbiss y Longfian. Factura CFDI y envío a todo México.
   Updated: 2026-11-17T19:52:13Z
@@ -1089,7 +1082,7 @@
   Updated: 2026-11-14T15:12:54Z
   Total Products: 103
 - [Equipos para Fisioterapia y Rehabilitación](https://prosalud.me/collections/equipos-para-fisioterapia-y-rehabilitacion): Electroterapia, ultrasonido terapéutico, magnetoterapia, ondas de choque, compreseros, mesas y mecánoterapia. BTL, Chattanooga y Mettler. Factura CFDI.
-  Updated: 2026-11-14T15:13:28Z
+  Updated: 2026-12-17T12:13:52Z
   Total Products: 287
 - [Equipos para Oftalmología y Optometría](https://prosalud.me/collections/equipos-para-oftalmologia-y-optometria): Equipo para oftalmología y optometría: oftalmoscopios directos e indirectos, forópteros, autorrefractómetros, lensómetros, tablas Snellen y tamizaje visual. Welch Allyn, Heine, Huvitz, Icare. CFDI.
   Updated: 2026-11-17T19:52:07Z
@@ -1229,9 +1222,9 @@
 - [Transporte de vacunas y organos](https://prosalud.me/collections/transporte-de-vacunas-y-organos): Termos y hieleras para vacunas de 9, 45 y 100 litros, paquetes refrigerantes, canastillas y termómetros para la red de frío. Envío a todo México.
   Updated: 2026-11-02T21:33:30Z
   Total Products: 14
-- [Estetoscopios](https://prosalud.me/collections/estetoscopios): Estetoscopios clínicos y de especialidad, marcas como Littmann. Envío a todo México. Cotiza tu estetoscopio en PROSALUD.
-  Updated: 2026-11-02T21:01:29Z
-  Total Products: 3
+- [Estetoscopios](https://prosalud.me/collections/estetoscopios): Estetoscopios Littmann Classic III, Cardiology IV, Master Cardiology y Lightweight; Welch Allyn Spectrum y refacciones. Factura CFDI y envío a todo México.
+  Updated: 2026-12-19T00:20:44Z
+  Total Products: 40
 - [Mangos para Laringoscopio](https://prosalud.me/collections/mangos-para-laringoscopio): Mangos para laringoscopio chico, mediano y stubby, de batería AA/C y recargables, en LED, fibra óptica y STD. Ajuste ISO 7376. Factura CFDI y envío nacional.
   Updated: 2026-10-29T15:20:37Z
   Total Products: 16
@@ -1257,8 +1250,8 @@
   Updated: 2026-12-10T04:38:06Z
   Total Products: 163
 - [Insumos Médicos](https://prosalud.me/collections/insumos-medicos): Guantes de nitrilo y látex, gasas estériles, vendas, jeringas, sondas Nelaton y Foley y fijadores. Precio por pieza y factura CFDI. Envío a todo México.
-  Updated: 2026-12-10T12:13:54Z
-  Total Products: 656
+  Updated: 2026-12-19T00:34:29Z
+  Total Products: 652
 - [Proteina vegetal](https://prosalud.me/collections/proteina-vegetal)
   Updated: 2026-09-17T03:50:20Z
   Total Products: 0
@@ -1296,8 +1289,8 @@
   Updated: 2026-10-28T04:36:36Z
   Total Products: 10
 - [Desinfectantes y Sanitizantes](https://prosalud.me/collections/desinfectantes-y-sanitizantes): Desinfectantes y sanitizantes de superficies para clínicas: concentrados diluibles, ácido hipocloroso, cuaternarios, gel antibacterial y presentaciones de 1 a 1000 litros. CFDI y precio por volumen.
-  Updated: 2026-11-14T01:29:26Z
-  Total Products: 92
+  Updated: 2026-12-19T00:34:22Z
+  Total Products: 93
 - [Termómetros Clínicos y de Refrigeración](https://prosalud.me/collections/termometros-clinicos-y-de-refrigeracion): Termómetros digitales axilares y flexibles, infrarrojos de frente y oído sin contacto, de pared con alarma, bimetálicos y para refrigerador y hielera. Omron, Beurer, Microlife, Taylor. CFDI.
   Updated: 2026-11-20T12:10:00Z
   Total Products: 100
@@ -1308,16 +1301,16 @@
   Updated: 2026-11-06T05:01:31Z
   Total Products: 30
 - [Traqueostomía y Ostomía](https://prosalud.me/collections/traqueostomia-y-ostomia): Cánulas de traqueostomía con y sin balón, sets de traqueostomía percutánea, narices artificiales, succión cerrada, bolsas de colostomía y urinarias y barreras cutáneas. Shiley, Tracoe, Hollister. CFDI.
-  Updated: 2026-10-30T00:43:06Z
+  Updated: 2026-12-18T05:12:57Z
   Total Products: 101
 - [Imagenología y Diagnóstico](https://prosalud.me/collections/imagenologia-y-diagnostico): Equipos de imagen y sus accesorios: rayos X fijo, móvil y portátil, ultrasonidos, transductores, mastógrafos, tomógrafos y negatoscopios. COFEPRIS, CFDI y envío a todo México.
   Updated: 2026-11-17T19:52:19Z
   Total Products: 545
 - [Monitoreo y Signos Vitales](https://prosalud.me/collections/monitoreo-y-signos-vitales): Monitores de signos vitales desde $17,186 MXN: portátiles, de cabecera y de traslado. Mindray, Philips, Edan y Nihon Kohden. Factura CFDI y envío a todo México.
-  Updated: 2026-12-11T19:11:40Z
+  Updated: 2026-12-15T15:36:22Z
   Total Products: 936
 - [Cuidado Respiratorio: Oxigenoterapia e Insumos](https://prosalud.me/collections/cuidado-respiratorio-oxigenoterapia-e-insumos): Cánulas nasales, mascarillas de oxígeno, circuitos para ventilador, nebulizadores, humidificación, succión cerrada y consolas de gases. Fisher & Paykel, Salter Labs, Ventlab, Ambu. CFDI.
-  Updated: 2026-11-17T19:52:21Z
+  Updated: 2026-12-18T12:12:32Z
   Total Products: 950
 - [Especialidades Clínicas](https://prosalud.me/collections/especialidades-clinicas): Equipo médico por especialidad: electrocirugía y criocirugía, videolaringoscopios, audiometría y timpanometría, colposcopía, otorrinolaringología y oftalmología. COFEPRIS, CFDI y envío a todo México.
   Updated: 2026-11-17T19:52:22Z
@@ -1329,13 +1322,13 @@
   Updated: 2026-11-17T19:51:06Z
   Total Products: 127
 - [Higiene, Desinfección y Sanitización](https://prosalud.me/collections/higiene-desinfeccion-y-sanitizacion): Desinfectantes y sanitizantes de uso médico, gel antibacterial, antisépticos de piel, tapetes sanitizantes, dispensadores y equipo de nebulización. Compra por volumen con CFDI y envío a todo México.
-  Updated: 2026-11-18T12:11:33Z
+  Updated: 2026-12-19T00:34:27Z
   Total Products: 221
 - [Manejo y Logística](https://prosalud.me/collections/manejo-y-logistica): Carros de transporte y porta equipos, carros para cilindros de oxígeno, grúas para paciente, sillas de traslado y termos para vacunas con refrigerantes. Herlis, Moec, Coleman. CFDI.
   Updated: 2026-11-17T19:52:23Z
   Total Products: 633
 - [Novedades](https://prosalud.me/collections/novedades): Descubre los nuevos ingresos y lanzamientos de equipo médico e insumos en PROSALUD. Registro COFEPRIS, garantía y factura CFDI. Envío a todo México.
-  Updated: 2026-12-10T12:13:54Z
+  Updated: 2026-12-20T12:09:57Z
   Total Products: 16219
 - [Welch Allyn](https://prosalud.me/collections/welch-allyn): Compra equipo Welch Allyn en México: diagnóstico clínico. Cotización para hospitales, clínicas y gobierno, factura CFDI y envío a todo el país.
   Updated: 2026-12-04T12:15:15Z
@@ -1353,19 +1346,19 @@
   Updated: 2026-11-17T19:51:50Z
   Total Products: 402
 - [Dynatronics](https://prosalud.me/collections/dynatronics): Compra equipo Dynatronics en México: fisioterapia y rehabilitación. Cotización para hospitales, clínicas y gobierno, factura CFDI y envío a todo el país.
-  Updated: 2026-10-30T00:48:08Z
+  Updated: 2026-12-17T12:13:52Z
   Total Products: 175
 - [SECA](https://prosalud.me/collections/seca): Compra equipo SECA en México: básculas médicas y medición corporal. Cotización para hospitales, clínicas y gobierno, factura CFDI y envío a todo el país.
   Updated: 2026-11-17T19:52:52Z
   Total Products: 117
 - [3M](https://prosalud.me/collections/3m): Compra insumos médicos 3M en México: esterilización, cintas y calentamiento de pacientes. Cotización con factura CFDI y envío nacional.
-  Updated: 2026-11-17T19:23:35Z
+  Updated: 2026-12-18T05:13:56Z
   Total Products: 118
 - [Karl Storz](https://prosalud.me/collections/karl-storz): Compra equipo Karl Storz en México: endoscopia y cirugía de mínima invasión. Cotización para hospitales, clínicas y gobierno, con factura CFDI.
   Updated: 2026-11-17T19:49:49Z
   Total Products: 41
 - [Omron](https://prosalud.me/collections/omron): Compra equipo Omron en México: baumanómetros digitales y nebulizadores. Cotización para hospitales, clínicas y gobierno, factura CFDI y envío a todo el país.
-  Updated: 2026-11-20T12:10:00Z
+  Updated: 2026-12-18T12:12:32Z
   Total Products: 47
 - [Midmark](https://prosalud.me/collections/midmark): Compra equipo Midmark en México: mesas de exploración y esterilización. Cotización para hospitales, clínicas y gobierno, factura CFDI y envío a todo el país.
   Updated: 2026-11-17T19:52:36Z
@@ -1388,6 +1381,24 @@
 - [Holter y Monitoreo Ambulatorio de Presión (MAPA)](https://prosalud.me/collections/holter-y-monitoreo-ambulatorio-de-presion-mapa): Grabadoras Holter de ECG de 3 a 12 canales y monitores de presión arterial ambulatoria (MAPA) con software. Cotiza con PROSALUD, factura CFDI.
   Updated: 2026-12-11T04:03:46Z
   Total Products: 51
+- [Glucómetros, Tiras Reactivas y Lancetas](https://prosalud.me/collections/glucometros-tiras-reactivas-y-lancetas): Glucómetros Accu-Chek, FreeStyle y On Call desde $598 MXN, tiras reactivas de 50 desde $355 y lancetas Softclix. Factura CFDI y envío a todo México.
+  Updated: 2026-12-19T00:33:54Z
+  Total Products: 28
+- [Nebulizadores](https://prosalud.me/collections/nebulizadores): Nebulizadores desde $673 MXN: de compresor, pistón, ultrasónicos y de malla portátiles, pediátricos y hospitalarios Aerogen. Factura CFDI y envío nacional.
+  Updated: 2026-12-18T12:12:32Z
+  Total Products: 38
+- [Apósitos y Material de Curación](https://prosalud.me/collections/apositos-y-material-de-curacion): Apósitos Tegaderm desde $5 por pieza, gasas, Steri-Strip, vendas, Microdacyn y terapia V.A.C. Material de curación con factura CFDI y envío a todo México.
+  Updated: 2026-12-18T05:12:57Z
+  Total Products: 153
+- [Medias de Compresión](https://prosalud.me/collections/medias-de-compresion): Medias de compresión desde $365 MXN: calcetines, tobimedias, pantimedias y antiembólicas Therafirm y JOBST de 10-15, 15-20 y 20-30 mmHg. Envío a todo México.
+  Updated: 2026-12-19T00:19:50Z
+  Total Products: 29
+- [Sondas Foley, Nasogástricas y de Alimentación](https://prosalud.me/collections/sondas-foley-nasogastricas-y-de-alimentacion): Sondas Foley Kendall desde $55, sondas nasogástricas Levin desde $15, Nelaton y de alimentación. Por pieza o volumen, factura CFDI y envío a todo México.
+  Updated: 2026-12-19T00:33:54Z
+  Total Products: 17
+- [Hojas y Mangos de Bisturí](https://prosalud.me/collections/hojas-y-mangos-de-bisturi): Hojas de bisturí estériles desde $3.44 por pieza, caja de 100 hojas número 15, mangos de bisturí y bisturí ultrasónico. Factura CFDI y envío a todo México.
+  Updated: 2026-12-19T00:19:50Z
+  Total Products: 11
 
 ## Blogs
 
@@ -1700,7 +1711,7 @@
 - [Preguntas Frecuentes](https://prosalud.me/pages/preguntas-frecuentes): .psl-faq{--t:#019BA7;--tb:#2ABFBF;--ink:#18262F;--gray:#5a6b72;--soft:#E9F6F6;--line:#E0EAEA; font-family:"Hanken Grotesk",system-ui,sans-serif;col...
   Updated: 2026-09-08T04:15:22Z
 - [Envíos y Entregas](https://prosalud.me/pages/envios-y-entregas): .psl-env{--t:#019BA7;--tb:#2ABFBF;--ink:#18262F;--gray:#5a6b72;--soft:#E9F6F6;--line:#E0EAEA; font-family:"Hanken Grotesk",system-ui,sans-serif;col...
-  Updated: 2026-11-18T00:45:02Z
+  Updated: 2026-12-18T04:41:23Z
 - [Equipa tu Consultorio](https://prosalud.me/pages/equipa-tu-consultorio): .ec{--ink:#12232b;--body:#3d4f58;--muted:#6b7d86;--line:#e3ebec;--line2:#d3e0e2;--teal:#0e8783;--teal-d:#0a6b68;--tint:#f3f9f9;--wa:#25D366;--wa-d:...
   Updated: 2026-11-17T19:42:01Z
 - [Equipo Médico para Gobierno, Hospitales y Licitaciones](https://prosalud.me/pages/equipo-medico-para-gobierno-hospitales-y-licitaciones): .psl-inst{font-family:'Hanken Grotesk',system-ui,sans-serif;color:#233;max-width:860px;margin:0 auto;padding:6px 16px 44px;line-height:1.65} .psl-i...
@@ -1719,9 +1730,9 @@
 ## Policies
 
 - [Privacy Policy](https://prosalud.me/policies/privacy-policy)
-  Updated: 2026-12-10T03:20:51Z
+  Updated: 2026-12-15T21:00:18Z
 - [Shipping Policy](https://prosalud.me/policies/shipping-policy)
-  Updated: 2026-11-18T00:43:42Z
+  Updated: 2026-12-18T04:42:28Z
 - [Refund Policy](https://prosalud.me/policies/refund-policy)
   Updated: 2026-07-15T15:45:19Z
 - [Terms of Service](https://prosalud.me/policies/terms-of-service)
