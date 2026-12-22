@@ -6,7 +6,7 @@
 - Timezone: America/Los_Angeles
 - Created At: 2026-02-18T10:06:25Z
 - Contact Email: info@mallturk.com
-- Updated At: 2026-12-15T01:11:55.936Z
+- Updated At: 2026-12-22T01:12:13.636Z
 
 ## Products
 
@@ -2060,22 +2060,22 @@
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0750/7637/0484/files/110001659468487.jpg?v=1786356230
   Price: $71.55 USD
-- [Karaca Streamline Saturn Single Coffee Presentation Set 100 ml](https://mallturk.com/products/karaca-streamline-saturn-single-coffee-presentation-set-100-ml-mturkhbc0000dj48fo): This original Karaca set combines practical everyday use with an elegant presentation. Material: porcelain. Capacity: 100 ml. Hand washing is recommended to preserve the finish and decorative details. A stylish choice for serving coffee or tea at home and for gifting.
-  Updated: 2026-11-19T08:08:18Z
+- [Karaca Streamline Saturn Coffee Presentation Set](https://mallturk.com/products/karaca-streamline-saturn-single-coffee-presentation-set-100-ml-mturkhbc0000dj48fo): Karaca Streamline Saturn single coffee presentation set in porcelain, 100 ml. Elegant for serving and gifting. Free express shipping worldwide.
+  Updated: 2026-12-16T00:02:06Z
   Vendor: Karaca
   Product Type: Turkish Coffee Cup Set
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0750/7637/0484/files/110001816770815.jpg?v=1786356230
   Price: $74.67 USD
-- [Karaca Peacock 4-Piece Patterned Porcelain Turkish Coffee Cup Set for](https://mallturk.com/products/karaca-peacock-4-piece-patterned-porcelain-turkish-coffee-cup-set-for-2-90-ml-mturkhbc000068j10i): This original Karaca set combines practical everyday use with an elegant presentation. Material: porcelain. Capacity: 90 ml. Designed for 2 people. Set includes 4 pieces. A stylish choice for serving coffee or tea at home and for gifting.
-  Updated: 2026-11-19T08:08:18Z
+- [Karaca Peacock Turkish Coffee Cup Set for 2, 90 ml](https://mallturk.com/products/karaca-peacock-4-piece-patterned-porcelain-turkish-coffee-cup-set-for-2-90-ml-mturkhbc000068j10i): Karaca Peacock 4-piece patterned porcelain Turkish coffee cup set for 2, 90 ml cups. Elegant for serving and gifting. Free express shipping worldwide.
+  Updated: 2026-12-16T00:02:04Z
   Vendor: Karaca
   Product Type: Turkish Coffee Cup Set
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0750/7637/0484/files/110001076003796.jpg?v=1786356233
   Price: $80.89 USD
-- [Karaca x Galatasaray Licensed Turkish Coffee Cup Set for 6, 80 ml](https://mallturk.com/products/karaca-x-galatasaray-licensed-turkish-coffee-cup-set-for-6-80-ml-mturkhbcv0000fk80tg): This original Karaca set combines practical everyday use with an elegant presentation. Material: porcelain. Capacity: 80 ml. Designed for 6 people. A stylish choice for serving coffee or tea at home and for gifting.
-  Updated: 2026-11-19T08:08:19Z
+- [Karaca x Galatasaray Turkish Coffee Cup Set for 6](https://mallturk.com/products/karaca-x-galatasaray-licensed-turkish-coffee-cup-set-for-6-80-ml-mturkhbcv0000fk80tg): Karaca x Galatasaray licensed porcelain Turkish coffee cup set for 6, 80 ml cups. Elegant for serving and gifting. Free express shipping worldwide.
+  Updated: 2026-12-16T00:02:03Z
   Vendor: Karaca
   Product Type: Turkish Coffee Cup Set
   Availability: Available
@@ -2130,15 +2130,15 @@
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0750/7637/0484/files/110001443646760.jpg?v=1786356242
   Price: $77.47 USD
-- [Karaca Art Deco 2-Piece Porcelain Turkish Coffee Cup Set 80 ml](https://mallturk.com/products/karaca-art-deco-2-piece-porcelain-turkish-coffee-cup-set-80-ml-mturkhb00000uwzcn): This original Karaca set combines practical everyday use with an elegant presentation. Material: porcelain. Capacity: 80 ml. Set includes 2 pieces. Hand washing is recommended to preserve the finish and decorative details. A stylish choice for serving coffee or tea at home and for gifting.
-  Updated: 2026-11-19T08:08:24Z
+- [Karaca Art Deco Porcelain Turkish Coffee Cup Set](https://mallturk.com/products/karaca-art-deco-2-piece-porcelain-turkish-coffee-cup-set-80-ml-mturkhb00000uwzcn): Karaca Art Deco 2-piece porcelain Turkish coffee cup set, 80 ml. Elegant for serving and gifting. Free express shipping worldwide.
+  Updated: 2026-12-16T00:02:02Z
   Vendor: Karaca
   Product Type: Turkish Coffee Cup Set
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0750/7637/0484/files/110001067980379.jpg?v=1786356242
   Price: $80.89 USD
-- [Karaca 50th Anniversary Signature Collection Korea Turkish Coffee Cup](https://mallturk.com/products/karaca-50th-anniversary-signature-collection-korea-turkish-coffee-cup-set-for-2-100-ml-mturkhbc0000empbwl): This original Karaca set combines practical everyday use with an elegant presentation. Material: porcelain. Capacity: 100 ml. Designed for 2 people. Hand washing is recommended to preserve the finish and decorative details. A stylish choice for serving coffee or tea at home and for gifting.
-  Updated: 2026-11-19T08:08:25Z
+- [Karaca 50th Anniversary Turkish Coffee Cup Set for 2](https://mallturk.com/products/karaca-50th-anniversary-signature-collection-korea-turkish-coffee-cup-set-for-2-100-ml-mturkhbc0000empbwl): Karaca 50th Anniversary Signature Collection Korea porcelain Turkish coffee cup set for 2, 100 ml cups. Free express shipping worldwide.
+  Updated: 2026-12-16T00:02:00Z
   Vendor: Karaca
   Product Type: Turkish Coffee Cup Set
   Availability: Available
@@ -2194,8 +2194,8 @@
   Updated: 2026-10-23T12:13:08Z
   Total Products: 27
 - [Turkish Coffee Machines](https://mallturk.com/collections/turkish-coffee-machines): Shop electric Turkish coffee machines from Turkey's leading brands. Rich, foamy coffee at the touch of a button. Free express shipping worldwide.
-  Updated: 2026-12-06T12:15:33Z
-  Total Products: 90
+  Updated: 2026-12-21T19:59:00Z
+  Total Products: 89
 - [Women's Clothing](https://mallturk.com/collections/womens-clothing): Shop women's clothing made in Turkey: dresses, tops, trousers, knitwear, outerwear and more. Free express shipping worldwide.
   Updated: 2026-10-23T12:13:09Z
   Total Products: 4
@@ -2212,7 +2212,7 @@
   Updated: 2026-10-23T12:13:10Z
   Total Products: 7
 - [Handmade cini](https://mallturk.com/collections/home-decor): Shop handmade Turkish cini ceramics with traditional Ottoman and Iznik-inspired patterns. Unique home decor from Turkey. Free express shipping.
-  Updated: 2026-10-23T12:13:12Z
+  Updated: 2026-12-21T15:30:20Z
   Total Products: 633
 - [Turkish Mosaic Chandelier – 5 Globe](https://mallturk.com/collections/turkish-mosaic-chandelier-5-globe): Handmade Turkish Mosaic Lamps – Direct from the Manufacturer We don't resell mosaic lamps. We make them. Every lamp in this collection is handcrafted in our own workshop in Türkiye, piece by piece, using colorful glass mosaic and traditional Ottoman-inspired designs. Because you buy directly from the maker, there are no middlemen and no marketplace markups. You get authentic handmade quality at factory-direct prices. Choose from table lamps, floor lamps, hanging lamps and chandeliers, perfect for living rooms, bedrooms, restaurants, cafés and hotels. Why buy from Mallturk:- Made by us, not resold: authentic handmade Turkish mosaic lamps- Free worldwide express shipping on every order- All taxes and duties included for the US and EU – no surprise fees on delivery- Ready to ship within 3 business days, delivered in about 5 business days- Carefully packed for safe international delivery- Wholesale and bulk orders welcome for hotels, restaurants and retailers
   Updated: 2026-10-23T12:13:14Z
@@ -2221,7 +2221,7 @@
   Updated: 2026-11-06T10:51:41Z
   Total Products: 15
 - [Men's Vests](https://mallturk.com/collections/mens-vests): Shop men's vests made in Turkey, smart waistcoats and casual gilets for layering in any season. Free express shipping worldwide.
-  Updated: 2026-10-23T20:04:33Z
+  Updated: 2026-12-21T15:30:21Z
   Total Products: 5
 - [Mattress Protectors](https://mallturk.com/collections/mattress-protectors): Shop mattress protectors made in Turkey to help keep your mattress clean and fresh for longer. Free express shipping worldwide.
   Updated: 2026-10-23T20:05:54Z
@@ -2236,16 +2236,16 @@
   Updated: 2026-11-09T23:51:34Z
   Total Products: 165
 - [Turkish Coffee](https://mallturk.com/collections/turkish-coffee): Shop authentic Turkish coffee made in Turkey: finely ground coffee and blends for your cezve. Free express shipping worldwide.
-  Updated: 2026-12-01T13:45:26Z
-  Total Products: 1426
+  Updated: 2026-12-21T19:59:00Z
+  Total Products: 1425
 - [Mosaic Lamps](https://mallturk.com/collections/mosaic-lamps): Shop Turkish mosaic lamps made in Turkey: hanging, table and wall lamps in Ottoman style. Free express shipping worldwide.
   Updated: 2026-11-28T23:58:51Z
   Total Products: 192
 - [Copper](https://mallturk.com/collections/copper): Shop Turkish copper: cookware, coffee pots, trays, drinkware and decor made in Turkey. Free express shipping worldwide.
-  Updated: 2026-12-06T12:15:33Z
+  Updated: 2026-12-20T12:13:53Z
   Total Products: 1826
 - [Turkish Ceramics](https://mallturk.com/collections/turkish-ceramics): Shop Turkish ceramics: colorful bowls, plates, vases and decor made in Turkey. Free express shipping worldwide.
-  Updated: 2026-11-28T23:50:40Z
+  Updated: 2026-12-20T12:13:53Z
   Total Products: 1308
 - [Rugs & Kilims](https://mallturk.com/collections/rugs-and-kilims): Shop rugs and kilims made in Turkey: area, wool and silk rugs, runners and kilims. Free express shipping worldwide.
   Updated: 2026-11-28T23:58:53Z
@@ -2260,7 +2260,7 @@
   Updated: 2026-11-28T23:57:46Z
   Total Products: 982
 - [Kids](https://mallturk.com/collections/kids): Shop kids' clothing made in Turkey: tops, dresses, outerwear, sleepwear and shoes for kids. Free express shipping worldwide.
-  Updated: 2026-11-28T23:57:37Z
+  Updated: 2026-12-19T12:16:28Z
   Total Products: 1463
 - [Shoes & Bags](https://mallturk.com/collections/shoes-and-bags): Shop shoes and bags made in Turkey: sneakers, heels, boots, handbags and backpacks. Free express shipping worldwide.
   Updated: 2026-11-28T23:57:45Z
@@ -2278,7 +2278,7 @@
   Updated: 2026-11-28T23:59:18Z
   Total Products: 73
 - [Copper Jewelry](https://mallturk.com/collections/copper-jewelry): Shop copper jewelry made in Turkey: bracelets, rings, necklaces and earrings. Free express shipping worldwide.
-  Updated: 2026-11-28T23:58:54Z
+  Updated: 2026-12-20T12:13:53Z
   Total Products: 78
 - [Nail Care](https://mallturk.com/collections/nail-care): Shop nail care products made in Turkey: nail polish, top coats, cuticle oils and manicure tools. Free express shipping worldwide.
   Updated: 2026-11-28T23:57:40Z
@@ -2314,8 +2314,8 @@
   Updated: 2026-11-28T23:51:37Z
   Total Products: 403
 - [Coffee Machines](https://mallturk.com/collections/coffee-machines): Shop coffee machines made in Turkey, including Turkish coffee makers for rich, foamy coffee. Free express shipping worldwide.
-  Updated: 2026-12-01T13:49:05Z
-  Total Products: 115
+  Updated: 2026-12-21T19:59:00Z
+  Total Products: 114
 - [Complexion Makeup](https://mallturk.com/collections/complexion-makeup): Shop complexion makeup made in Turkey: foundation, concealer, primer and face powder. Free express shipping worldwide.
   Updated: 2026-11-28T23:53:27Z
   Total Products: 17
@@ -2338,7 +2338,7 @@
   Updated: 2026-11-28T23:49:12Z
   Total Products: 74
 - [Kids' Sleepwear & Robes](https://mallturk.com/collections/kids-sleepwear-and-robes): Shop kids' sleepwear and robes made in Turkey: pajama sets, nightgowns and bathrobes. Free express shipping worldwide.
-  Updated: 2026-11-28T23:53:32Z
+  Updated: 2026-12-19T12:16:28Z
   Total Products: 129
 - [Copper Coffee & Tea](https://mallturk.com/collections/copper-coffee-and-tea): Shop copper coffee and tea ware made in Turkey: cezves, teapots and serving sets. Free express shipping worldwide.
   Updated: 2026-12-06T12:15:33Z
@@ -2410,7 +2410,7 @@
   Updated: 2026-11-28T23:48:26Z
   Total Products: 259
 - [Copper Home Decor](https://mallturk.com/collections/copper-home-decor): Shop copper home decor made in Turkey: decorative vases, trays, lanterns and accents. Free express shipping worldwide.
-  Updated: 2026-11-28T23:51:33Z
+  Updated: 2026-12-20T12:13:53Z
   Total Products: 153
 - [Copper Bath & Spa](https://mallturk.com/collections/copper-bath-and-spa): Shop copper bath and spa accessories made in Turkey, inspired by the Turkish hammam. Free express shipping worldwide.
   Updated: 2026-11-28T23:53:24Z
@@ -2422,7 +2422,7 @@
   Updated: 2026-11-28T23:52:16Z
   Total Products: 418
 - [Ceramic Tableware](https://mallturk.com/collections/ceramic-tableware): Shop ceramic tableware made in Turkey: plates, bowls, serving dishes and mugs. Free express shipping worldwide.
-  Updated: 2026-11-28T23:53:25Z
+  Updated: 2026-12-20T12:13:53Z
   Total Products: 164
 - [Dietary Supplements](https://mallturk.com/collections/dietary-supplements): Shop dietary supplements made in Turkey, including vitamins, minerals and herbal products. Free express shipping worldwide.
   Updated: 2026-11-28T23:51:36Z
@@ -2557,28 +2557,28 @@
   Updated: 2026-11-28T23:49:08Z
   Total Products: 2378
 - [Pasabahce](https://mallturk.com/collections/pasabahce): Shop Pasabahce glassware made in Turkey: glasses, tea glasses, bowls and serveware. Free express shipping worldwide.
-  Updated: 2026-11-28T23:49:49Z
+  Updated: 2026-12-21T15:30:21Z
   Total Products: 197
 - [Porland](https://mallturk.com/collections/porland): Shop Porland porcelain made in Turkey: plates, bowls, cups and serveware for every table. Free express shipping worldwide.
-  Updated: 2026-11-28T23:49:50Z
+  Updated: 2026-12-21T15:30:23Z
   Total Products: 467
 - [Gural Porselen](https://mallturk.com/collections/gural-porselen): Shop Gural Porselen porcelain made in Turkey: dinnerware, cups and tea and coffee sets. Free express shipping worldwide.
-  Updated: 2026-11-28T23:49:52Z
+  Updated: 2026-12-21T15:30:19Z
   Total Products: 219
 - [Çeşm-i Bülbül](https://mallturk.com/collections/cesm-i-bulbul): Shop Cesm-i Bulbul glass made in Turkey, with the classic swirling stripe design of Turkish glass art. Free express shipping worldwide.
-  Updated: 2026-11-28T23:49:53Z
+  Updated: 2026-12-21T15:30:18Z
   Total Products: 10
 - [Ottoman Glass Art by Pasabahce](https://mallturk.com/collections/pasabahce-ottoman): Shop the Pasabahce Ottoman collection: Ottoman-inspired glassware made in Turkey. Free express shipping worldwide.
-  Updated: 2026-12-01T12:53:29Z
+  Updated: 2026-12-21T15:30:23Z
   Total Products: 53
 - [Anatolian Civilizations](https://mallturk.com/collections/anatolian-civilizations): Paşabahçe Anatolian Civilizations collection: decorative glass inspired by the ancient cultures of Anatolia. Free express shipping worldwide.
-  Updated: 2026-11-29T11:52:48Z
+  Updated: 2026-12-21T15:30:17Z
   Total Products: 15
 - [Aşure](https://mallturk.com/collections/asure): Shop aşure bowl and pudding bowl designs made in Turkey for serving aşure, sütlaç and other desserts. Free express shipping worldwide.
-  Updated: 2026-11-29T11:52:44Z
+  Updated: 2026-12-21T15:30:18Z
   Total Products: 2
 - [Pasabahce Beykoz](https://mallturk.com/collections/pasabahce-beykoz): Shop the Pasabahce Beykoz collection: glassware inspired by historic Beykoz glass, made in Turkey. Free express shipping worldwide.
-  Updated: 2026-11-28T23:57:34Z
+  Updated: 2026-12-21T15:30:22Z
   Total Products: 21
 - [Porland Single-Serving Dinner Sets](https://mallturk.com/collections/porland-dinner-sets-single-serving): Porland Single-Serving Dinner Sets — authentic Turkish porcelain, shipped from Turkey with free express delivery.
   Updated: 2026-11-24T23:57:20Z
@@ -2623,58 +2623,58 @@
   Updated: 2026-11-24T23:57:37Z
   Total Products: 15
 - [World Heritage in Glass](https://mallturk.com/collections/world-heritage-in-glass): Paşabahçe World Heritage in Glass collection: decorative glass inspired by Turkey's heritage sites. Free express shipping worldwide.
-  Updated: 2026-11-29T11:52:49Z
+  Updated: 2026-12-21T15:30:26Z
   Total Products: 19
 - [Lost Treasures](https://mallturk.com/collections/lost-treasures): Paşabahçe Lost Treasures collection: decorative glass pieces inspired by the lost artifacts of Anatolia. Free express shipping worldwide.
-  Updated: 2026-11-29T11:52:46Z
+  Updated: 2026-12-21T15:30:20Z
   Total Products: 31
 - [Pasabahce Istanbul](https://mallturk.com/collections/pasabahce-istanbul): Shop the Pasabahce Istanbul collection: Istanbul-inspired glassware made in Turkey. Free express shipping worldwide.
-  Updated: 2026-11-28T23:57:36Z
+  Updated: 2026-12-21T15:30:22Z
   Total Products: 15
 - [Pasabahce 7](https://mallturk.com/collections/pasabahce-7): Shop Paşabahçe glassware and decorative glass, made in Turkey by one of its best-known glass makers. Free express shipping worldwide.
-  Updated: 2026-11-29T11:52:47Z
+  Updated: 2026-12-21T15:30:22Z
   Total Products: 6
 - [Turkish Delight](https://mallturk.com/collections/turkish-delight): Shop authentic Turkish delight made in Turkey: rose, pistachio and hazelnut lokum. Free express shipping worldwide.
-  Updated: 2026-12-01T12:12:04Z
+  Updated: 2026-12-21T15:30:25Z
   Total Products: 1406
 - [Turkish Tea](https://mallturk.com/collections/turkish-tea): Shop authentic Turkish tea: black teas and blends made in Turkey for a classic tea ritual. Free express shipping worldwide.
-  Updated: 2026-11-29T01:31:10Z
+  Updated: 2026-12-21T15:30:25Z
   Total Products: 1294
 - [Baklava & Desserts](https://mallturk.com/collections/baklava-and-desserts): Shop baklava and desserts made in Turkey: pistachio and walnut baklava and Turkish sweets. Free express shipping worldwide.
-  Updated: 2026-11-29T01:31:11Z
+  Updated: 2026-12-21T15:30:18Z
   Total Products: 143
 - [Traditional Sweets](https://mallturk.com/collections/traditional-turkish-sweets): Shop traditional Turkish sweets made in Turkey: halva, Turkish delight, cezerye and more. Free express shipping worldwide.
-  Updated: 2026-12-04T12:18:18Z
+  Updated: 2026-12-21T15:30:24Z
   Total Products: 322
 - [Spices](https://mallturk.com/collections/turkish-spices): Shop Turkish spices like pepper flakes, sumac and cumin, made in Turkey for authentic flavor. Free express shipping worldwide.
-  Updated: 2026-12-14T12:15:09Z
+  Updated: 2026-12-21T15:30:25Z
   Total Products: 207
 - [Nuts & Dried Fruits](https://mallturk.com/collections/nuts-and-dried-fruits): Shop Turkish nuts and dried fruits: hazelnuts, pistachios, apricots and figs from Turkey. Free express shipping worldwide.
-  Updated: 2026-12-01T12:19:15Z
+  Updated: 2026-12-21T15:30:21Z
   Total Products: 61
 - [Chocolate & Candy](https://mallturk.com/collections/chocolate-and-candy): Shop chocolate and candy made in Turkey: chocolate bars, hazelnut treats, wafers and candies. Free express shipping worldwide.
-  Updated: 2026-11-29T01:31:17Z
+  Updated: 2026-12-21T15:30:19Z
   Total Products: 45
 - [Honey & Bee Products](https://mallturk.com/collections/honey-and-bee-products): Shop honey and bee products made in Turkey: flower, pine and comb honey, pollen and more. Free express shipping worldwide.
-  Updated: 2026-11-29T01:31:19Z
+  Updated: 2026-12-21T15:30:20Z
   Total Products: 30
 - [Pantry](https://mallturk.com/collections/turkish-pantry): Shop Turkish pantry staples: pastes, sauces, grains, preserves and snacks made in Turkey. Free express shipping worldwide.
-  Updated: 2026-12-07T12:17:03Z
+  Updated: 2026-12-21T15:30:25Z
   Total Products: 39
 - [Talking Coins](https://mallturk.com/collections/talking-coins): Paşabahçe Talking Coins collection: glass vases and candle holders inspired by ancient Anatolian coins. Free express shipping worldwide.
-  Updated: 2026-11-29T11:52:42Z
+  Updated: 2026-12-21T15:30:24Z
   Total Products: 5
 - [Zevk-i Selim](https://mallturk.com/collections/zevk-i-selim): Shop the Paşabahçe Zevk-i Selim collection: decorative glass vases and bowls inspired by Ottoman and Seljuk art. Free express shipping worldwide.
-  Updated: 2026-11-29T11:52:40Z
+  Updated: 2026-12-21T15:30:26Z
   Total Products: 17
 - [Mosaic](https://mallturk.com/collections/mosaic): Paşabahçe Mosaic collection: vases and boxes inspired by the ancient Zeugma mosaics of Anatolia. Free express shipping worldwide.
-  Updated: 2026-11-29T11:52:43Z
+  Updated: 2026-12-21T15:30:21Z
   Total Products: 3
 - [Supermarket](https://mallturk.com/collections/supermarket): Shop our Turkish supermarket online: tea, coffee, spices, sweets and groceries made in Turkey. Free express shipping worldwide.
-  Updated: 2026-12-07T12:17:03Z
+  Updated: 2026-12-21T15:30:24Z
   Total Products: 6339
 - [Pumps](https://mallturk.com/collections/pumps): Shop agricultural sprayer pumps made in Turkey, including 3- and 4-diaphragm pump models for field spraying. Free express shipping worldwide.
-  Updated: 2026-12-03T23:51:43Z
+  Updated: 2026-12-21T15:30:23Z
   Total Products: 22
 
 ## Blogs
