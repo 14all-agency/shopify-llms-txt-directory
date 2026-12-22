@@ -8,12 +8,12 @@
 - Timezone: America/New_York
 - Created At: 2025-04-16T15:55:12Z
 - Contact Email: admin@hypesinventory.com
-- Updated At: 2026-12-14T01:07:13.518Z
+- Updated At: 2026-12-22T00:55:00.672Z
 
 ## Products
 
 - [Flare Yoga Pants High Waisted – Flairé™ Flared Leggings](https://hypesinventory.com/products/flare-yoga-pants-high-waisted): Shop flare yoga pants high waisted by Flairé™. Tummy control, soft stretch fabric, and pockets for comfort, style, and everyday wear.
-  Updated: 2026-07-17T02:18:10Z
+  Updated: 2026-12-17T04:03:50Z
   Vendor: Flairé™
   Product Type: Yoga Leggings
   Availability: Available
@@ -99,7 +99,7 @@
     Image: https://cdn.shopify.com/s/files/1/0753/0378/0605/files/flaire-yoga-leggings-olive-green-small-flaire-high-waisted-flare-leggings-with-pockets-tummy-control-flared-yoga-pants-35131094532349.webp?v=1775784879
     Price: $34.95 USD
 - [Flare Yoga Pants High Waisted – Flairé™ Leggings with Pockets](https://hypesinventory.com/products/flare-yoga-pants-high-waisted-flaire): Shop flare yoga pants high waisted by Flairé™. Sculpting fit, soft stretch fabric, and pockets for comfort, style, and everyday wear.
-  Updated: 2026-07-18T02:42:50Z
+  Updated: 2026-12-17T04:03:51Z
   Vendor: Flairé™
   Product Type: Flared Leggings
   Availability: Available
@@ -205,7 +205,7 @@
     Image: https://cdn.shopify.com/s/files/1/0753/0378/0605/files/flaire-flared-leggings-light-gray-s-flaire-30-high-waisted-flare-leggings-with-pockets-yoga-athleisure-pants-36483823304957.webp?v=1775785958
     Price: $34.95 USD
 - [Pressed Powder – PHOFAY Matte Setting Powder Oil-Control Finish](https://hypesinventory.com/products/phofay-matte-setting-pressed-powder): Shop pressed powder by PHOFAY. This pressed powder controls oil, blurs pores, and sets makeup for a smooth, matte, long-lasting finish with lightweight coverage.
-  Updated: 2026-12-07T02:10:26Z
+  Updated: 2026-12-17T04:03:51Z
   Vendor: Hypes Inventory
   Product Type: Setting Powder
   Availability: Available
@@ -215,7 +215,7 @@
     Image: https://cdn.shopify.com/s/files/1/0753/0378/0605/files/hypes-inventory-setting-powder-04-pressed-powder-phofay-matte-setting-powder-35159619272957.webp?v=1775784825
     Price: $13.99 USD
   - [03](https://hypesinventory.com/products/phofay-matte-setting-pressed-powder?variant=46260558168317)
-    Availability: Available
+    Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/0753/0378/0605/files/hypes-inventory-setting-powder-04-pressed-powder-phofay-matte-setting-powder-35159639884029.webp?v=1775784811
     Price: $13.99 USD
   - [05](https://hypesinventory.com/products/phofay-matte-setting-pressed-powder?variant=46260558201085)
@@ -247,7 +247,7 @@
     Image: https://cdn.shopify.com/s/files/1/0753/0378/0605/files/hypes-inventory-setting-powder-04-pressed-powder-phofay-matte-setting-powder-35159630348541.webp?v=1775784835
     Price: $13.99 USD
 - [Lip Liner Pencil – PHOFAY Waterproof Long-Lasting Lip Liner](https://hypesinventory.com/products/phofay-lip-liner-pencil-waterproof): Shop lip liner pencil by PHOFAY. Waterproof, long-lasting formula defines, shapes, and contours lips for smooth, precise, and fade-resistant wear.
-  Updated: 2026-12-12T14:06:46Z
+  Updated: 2026-12-18T20:07:02Z
   Vendor: Hypes Inventory
   Product Type: Lip Liner
   Availability: Available
@@ -297,7 +297,7 @@
     Image: https://cdn.shopify.com/s/files/1/0753/0378/0605/files/hypes-inventory-lip-liner-silver-lip-liner-pencil-waterproof-long-lasting-lip-liner-by-phofay-35159684251901.webp?v=1775784918
     Price: $17.68 USD
 - [Liquid Blush – PHOFAY Lightweight Mousse Liquid Blush](https://hypesinventory.com/products/phofay-liquid-blush-mousse): Shop liquid blush by PHOFAY. Lightweight mousse liquid blush delivers a smooth, natural glow with long-lasting, buildable, streak-free coverage.
-  Updated: 2026-07-08T21:39:38Z
+  Updated: 2026-12-17T04:03:53Z
   Vendor: Hypes Inventory
   Product Type: Liquid Blush
   Availability: Available
@@ -331,13 +331,13 @@
     Image: https://cdn.shopify.com/s/files/1/0753/0378/0605/files/hypes-inventory-liquid-blush-pink-liquid-blush-phofay-mousse-lightweight-blush-35159685595389.webp?v=1775784972
     Price: $19.98 USD
 - [Cream and Powder Blush Duo | PHOFAY Buildable Glow](https://hypesinventory.com/products/phofay-cream-and-powder-blush-duo): Shop cream and powder blush duo by PHOFAY. Buildable cream and powder blush delivers a smooth, radiant glow with long-lasting, lightweight coverage in one compact.
-  Updated: 2026-12-13T17:21:15Z
+  Updated: 2026-12-21T02:34:36Z
   Vendor: Hypes Inventory
   Product Type: Blush Duo
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0753/0378/0605/files/hypes-inventory-blush-duo-set-1pcs-phofay-cream-and-powder-blush-buildable-blush-duo-for-radiant-glow-35159659348221.webp?v=1775784977
   - [Set / 1PCS](https://hypesinventory.com/products/phofay-cream-and-powder-blush-duo?variant=46260579926269)
-    Availability: Not Available
+    Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0753/0378/0605/files/hypes-inventory-blush-duo-set-1pcs-phofay-cream-and-powder-blush-buildable-blush-duo-for-radiant-glow-35159659348221.webp?v=1775784977
     Price: $37.58 USD
   - [04 / 1PCS](https://hypesinventory.com/products/phofay-cream-and-powder-blush-duo?variant=46260579959037)
@@ -357,7 +357,7 @@
     Image: https://cdn.shopify.com/s/files/1/0753/0378/0605/files/hypes-inventory-blush-duo-set-1pcs-phofay-cream-and-powder-blush-buildable-blush-duo-for-radiant-glow-35159686578429.webp?v=1775784986
     Price: $26.95 USD
 - [Scrunch Gym Set | V-Back Sculpting Activewear by Flairé™](https://hypesinventory.com/products/v-back-scrunch-gym-set): Scrunch gym set designed to enhance curves with a flattering V-back fit. Squat-proof, sweat-resistant activewear perfect for workouts or everyday wear.
-  Updated: 2026-07-16T11:33:23Z
+  Updated: 2026-12-17T04:03:54Z
   Vendor: Flairé™
   Product Type: 
   Availability: Available
@@ -563,7 +563,7 @@
     Image: https://cdn.shopify.com/s/files/1/0753/0378/0605/files/Scrunch-Gym-Set-_-FlaireTM-V-Back-Seamless-Workout-Set_Hypes-Inventory-34706262.webp?v=1778901504
     Price: $44.90 USD
 - [Seamless Yoga One Piece | Flairé™ Sculpting Bodysuit](https://hypesinventory.com/products/tight-sports-seamless-yoga-one-piece): Shop seamless yoga one piece by Flairé™. Sculpting V-back bodysuit with breathable stretch fabric for workouts, yoga, or everyday wear.
-  Updated: 2026-07-18T05:17:08Z
+  Updated: 2026-12-17T04:03:55Z
   Vendor: Hypes Inventory
   Product Type: 
   Availability: Available
@@ -629,7 +629,7 @@
     Image: https://cdn.shopify.com/s/files/1/0753/0378/0605/files/hypes-inventory-black-l-tight-sports-back-v-shape-one-piece-35199336218877.webp?v=1775785031
     Price: $44.95 USD
 - [Seamless Yoga Set | Flairé™ High Waist Workout Set](https://hypesinventory.com/products/seamless-yoga-set-flaire): Shop seamless yoga set by Flairé™. Sculpting, breathable workout set with a high-waist fit designed for comfort, flexibility, and a flattering look.
-  Updated: 2026-07-17T09:24:56Z
+  Updated: 2026-12-17T04:03:55Z
   Vendor: Hypes Inventory
   Product Type: 
   Availability: Available
@@ -835,7 +835,7 @@
     Image: https://cdn.shopify.com/s/files/1/0753/0378/0605/files/hypes-inventory-bra-pants-blue-gray-s-women-yoga-set-flaire-cross-high-waist-fitness-workout-set-35199447957757.webp?v=1775785054
     Price: $44.95 USD
 - [Women's Nylon Stretch Yoga Jacket - Zip-Up Fall/Winter Wear](https://hypesinventory.com/products/womens-nylon-stretch-yoga-jacket): Stay warm and flexible with our women's nylon stretch yoga jacket, perfect for fall and winter workouts and casual wear.
-  Updated: 2026-07-16T19:49:30Z
+  Updated: 2026-12-17T04:03:55Z
   Vendor: Hypes Inventory
   Product Type: 
   Availability: Available
@@ -1041,7 +1041,7 @@
     Image: https://cdn.shopify.com/s/files/1/0753/0378/0605/files/Women_s-Nylon-Stretch-Zip-Up-Yoga-Jacket-for-Fall-Winter_Hypes-Inventory-34725816.webp?v=1778901532
     Price: $36.95 USD
 - [Seamless Yoga Set Women | Flairé™ High Waist Workout Set](https://hypesinventory.com/products/seamless-yoga-set-women): Shop seamless yoga set women by Flairé™. High-waist, breathable activewear set designed for comfort, flexibility, and a flattering sculpted fit.
-  Updated: 2026-07-16T17:43:05Z
+  Updated: 2026-12-17T04:03:56Z
   Vendor: Hypes Inventory
   Product Type: Activewear Set
   Availability: Available
@@ -1227,14 +1227,14 @@
     Image: https://cdn.shopify.com/s/files/1/0753/0378/0605/files/hypes-inventory-activewear-set-lake-blue-m-women-yoga-set-flaire-seamless-high-waist-workout-set-35236115415293.png?v=1775785194
     Price: $32.95 USD
 - [Order Protection - Hypes Inventory](https://hypesinventory.com/products/shipping-protection): Protect your order from loss, damage, or theft during shipping. - Hypes Inventory
-  Updated: 2026-07-08T21:39:41Z
+  Updated: 2026-12-17T04:03:56Z
   Vendor: Hypes Inventory
   Product Type: Atlas - Shipping Protection
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0753/0378/0605/files/hypes-inventory-atlas-shipping-protection-default-title-order-protection-35135787925757.png?v=1775785192
   Price: $2.50 USD
 - [adjustable ankle support trainer | Stability Fitness Tool](https://hypesinventory.com/products/adjustable-ankle-support-trainer): Shop adjustable ankle support trainer styles featuring ankle stability support, rehabilitation training, and flexible fitness workouts.
-  Updated: 2026-07-08T21:39:41Z
+  Updated: 2026-12-17T04:03:57Z
   Vendor: Hypes Inventory
   Product Type: 
   Availability: Available
@@ -1304,7 +1304,7 @@
     Image: https://cdn.shopify.com/s/files/1/0753/0378/0605/files/hypes-inventory-3color-3-tube-10-to-30-pounds-adjustable-ankle-support-trainer-35369503457533.webp?v=1775785212
     Price: $19.12 USD
 - [Ladies Full Body Shaper | Strapless Seamless Bodysuit](https://hypesinventory.com/products/ladies-full-body-shaper-strapless): Shop ladies full body shaper by Shaper™ for strapless seamless support, tummy control, and a smooth sculpted fit. Perfect under dresses.
-  Updated: 2026-07-18T11:33:05Z
+  Updated: 2026-12-17T04:03:57Z
   Vendor: Hypes Inventory
   Product Type: Strapless Bodysuit
   Availability: Available
@@ -1358,7 +1358,7 @@
     Image: https://cdn.shopify.com/s/files/1/0753/0378/0605/files/ShaperTM-Ladies-Full-Body-Shaper-_-Strapless-Seamless-Bodysuit_Hypes-Inventory-744865069.png?v=1778901462
     Price: $39.90 USD
 - [Ladies Full Body Shaper | Shaper™ Seamless Bodysuit](https://hypesinventory.com/products/seamless-one-piece-ladies-full-body-shaper): Shop ladies full body shaper by Shaper™ for tummy control, seamless support, and a smooth sculpted fit. Comfortable for everyday wear.
-  Updated: 2026-07-17T18:38:09Z
+  Updated: 2026-12-17T04:03:58Z
   Vendor: Hypes Inventory
   Product Type: Shapewear Bodysuit
   Availability: Available
@@ -1564,7 +1564,7 @@
     Image: https://cdn.shopify.com/s/files/1/0753/0378/0605/files/hypes-inventory-shapewear-bodysuit-nude-small-seamless-one-piece-shapewear-by-shaper-35801683165437.webp?v=1775785242
     Price: $37.99 USD
 - [One Shoulder Sports Bra | Flairé™ Ribbed Workout Bra](https://hypesinventory.com/products/one-shoulder-sports-bra): Shop one shoulder sports bra by Flairé™. Ribbed, supportive, and breathable design perfect for workouts, yoga, and everyday athleisure style.
-  Updated: 2026-07-17T04:00:56Z
+  Updated: 2026-12-17T04:03:58Z
   Vendor: Hypes Inventory
   Product Type: Sports Bra
   Availability: Available
@@ -1650,7 +1650,7 @@
     Image: https://cdn.shopify.com/s/files/1/0753/0378/0605/files/hypes-inventory-sports-bra-advanced-black-vest-s-one-shoulder-sports-bra-flaire-ribbed-workout-bra-35782961037565.webp?v=1775785258
     Price: $39.99 USD
 - [long sleeve crop top sport | Flairé™ Women’s Activewear](https://hypesinventory.com/products/long-sleeve-crop-top-sport): Shop long sleeve crop top sport styles featuring breathable comfort, sculpting support, and stylish women’s activewear fashion.
-  Updated: 2026-07-17T10:24:06Z
+  Updated: 2026-12-17T04:03:58Z
   Vendor: Hypes Inventory
   Product Type: Activewear Top
   Availability: Available
@@ -1736,7 +1736,7 @@
     Image: https://cdn.shopify.com/s/files/1/0753/0378/0605/files/hypes-inventory-activewear-top-camel-brown-s-women-s-long-sleeve-activewear-35473630331133.webp?v=1775785263
     Price: $53.95 USD
 - [Silicone Toe Separator for Bunions, 1 Piece | Hypes Inventory](https://hypesinventory.com/products/silicone-toe-separators-for-bunions): Shop a soft gel toe separator with fabric loops. Available in Small or Large. Includes one reusable spacer, with clear fit and care information.
-  Updated: 2026-11-10T00:39:54Z
+  Updated: 2026-12-20T03:14:16Z
   Vendor: Hypes Inventory
   Product Type: Foot Care
   Availability: Available
@@ -1750,7 +1750,7 @@
     Image: https://cdn.shopify.com/s/files/1/0753/0378/0605/files/Silicone-Toe-Separators-for-Bunions-_-Pain-Relief-Toe-Spacers_Hypes-Inventory-740012024.png?v=1778900867
     Price: $14.99 USD
 - [Liquid Highlighter Wand | Glow Makeup Highlighter PHOFAY](https://hypesinventory.com/products/phofay-liquid-highlighter-wand): Shop liquid highlighter wand by PHOFAY. Buildable glow formula delivers radiant shine for cheeks, face, and makeup looks with a smooth finish.
-  Updated: 2026-07-08T21:39:43Z
+  Updated: 2026-12-17T04:03:59Z
   Vendor: Hypes Inventory
   Product Type: Highlighter
   Availability: Available
@@ -1780,7 +1780,7 @@
     Image: https://cdn.shopify.com/s/files/1/0753/0378/0605/files/hypes-inventory-highlighter-01-1pcs-liquid-highlighter-wand-phofay-glow-makeup-highlighter-35533946487037.webp?v=1775785281
     Price: $19.98 USD
 - [Lip Tint | Long-Lasting Lip & Cheek Tint Formula PHOFAY](https://hypesinventory.com/products/phofay-lip-tint): Shop lip tint by PHOFAY. Long-lasting, buildable color for lips and cheeks with a lightweight, non-drying formula for a natural finish.
-  Updated: 2026-07-08T21:39:43Z
+  Updated: 2026-12-17T04:03:59Z
   Vendor: Hypes Inventory
   Product Type: Lip Tint
   Availability: Available
@@ -1802,7 +1802,7 @@
     Image: https://cdn.shopify.com/s/files/1/0753/0378/0605/files/hypes-inventory-lip-tint-01-lip-tint-phofay-long-lasting-lip-cheek-tint-35533954416893.webp?v=1775785306
     Price: $19.09 USD
 - [Hydrating Lip Gloss | Hyaluronic High Shine PHOFAY](https://hypesinventory.com/products/hydrating-lip-gloss-hyaluronic): Shop hydrating lip gloss by PHOFAY. Hyaluronic formula delivers high shine, smooth lips, and long-lasting hydration for a flawless glossy finish.
-  Updated: 2026-07-08T21:39:43Z
+  Updated: 2026-12-17T04:04:00Z
   Vendor: Hypes Inventory
   Product Type: Lip Gloss
   Availability: Available
@@ -1840,7 +1840,7 @@
     Image: https://cdn.shopify.com/s/files/1/0753/0378/0605/files/hypes-inventory-lip-gloss-01-lip-gloss-phofay-hydrating-hyaluronic-lip-gloss-35533951992061.webp?v=1775785308
     Price: $19.98 USD
 - [Hydrating Lip Gloss | Ultra-Glossy Shine Formula PHOFAY](https://hypesinventory.com/products/hydrating-lip-gloss): Shop hydrating lip gloss by PHOFAY. Ultra-glossy formula delivers high shine, smooth application, and moisturized lips for a flawless finish.
-  Updated: 2026-07-08T21:39:44Z
+  Updated: 2026-12-17T04:04:00Z
   Vendor: Hypes Inventory
   Product Type: Lip Gloss
   Availability: Available
@@ -1866,7 +1866,7 @@
     Image: https://cdn.shopify.com/s/files/1/0753/0378/0605/files/hypes-inventory-lip-gloss-04-1pcs-lip-gloss-phofay-ultra-glossy-hydrating-lip-gloss-35533955760381.webp?v=1775785328
     Price: $19.15 USD
   - [02 / 1PCS](https://hypesinventory.com/products/hydrating-lip-gloss?variant=46511924707581)
-    Availability: Available
+    Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/0753/0378/0605/files/hypes-inventory-lip-gloss-04-1pcs-lip-gloss-phofay-ultra-glossy-hydrating-lip-gloss-35533954515197.webp?v=1775785322
     Price: $19.15 USD
   - [05 / 1PCS](https://hypesinventory.com/products/hydrating-lip-gloss?variant=46511924740349)
@@ -1878,14 +1878,14 @@
     Image: https://cdn.shopify.com/s/files/1/0753/0378/0605/files/hypes-inventory-lip-gloss-04-1pcs-lip-gloss-phofay-ultra-glossy-hydrating-lip-gloss-35533954187517.webp?v=1775785322
     Price: $19.15 USD
 - [Hydrating Makeup Primer | Long-Lasting Grip PHOFAY](https://hypesinventory.com/products/hydrating-makeup-primer): Shop hydrating makeup primer by PHOFAY. Lightweight formula grips makeup, smooths skin, and delivers a long-lasting flawless finish all day.
-  Updated: 2026-11-30T09:40:21Z
+  Updated: 2026-12-17T04:04:01Z
   Vendor: Hypes Inventory
   Product Type: Makeup Primer
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0753/0378/0605/files/hypes-inventory-makeup-primer-1pcs-makeup-primer-phofay-hydrating-long-lasting-primer-35534302281981.webp?v=1775785341
   Price: $17.99 USD
 - [Long Sleeve Crop Top Sport | Flairé™ Women’s Activewear](https://hypesinventory.com/products/flaire-long-sleeve-crop-top-sport): Shop the Flairé™ Long Sleeve Crop Top Sport featuring soft stretch fabric, sculpting comfort, and stylish women’s activewear.
-  Updated: 2026-07-17T05:26:14Z
+  Updated: 2026-12-17T04:04:01Z
   Vendor: Hypes Inventory
   Product Type: 
   Availability: Available
@@ -1955,7 +1955,7 @@
     Image: https://cdn.shopify.com/s/files/1/0753/0378/0605/files/hypes-inventory-black-6-short-nude-yoga-long-sleeve-top-35539325288701.webp?v=1775785366
     Price: $24.98 USD
 - [high waisted seamless yoga shorts | Women’s Activewear](https://hypesinventory.com/products/high-waisted-seamless-yoga-shorts): Shop high waisted seamless yoga shorts featuring breathable comfort, sculpting support, and stylish women’s activewear fashion.
-  Updated: 2026-08-25T16:02:14Z
+  Updated: 2026-12-17T04:04:01Z
   Vendor: Hypes Inventory
   Product Type: 
   Availability: Available
@@ -2093,7 +2093,7 @@
     Image: https://cdn.shopify.com/s/files/1/0753/0378/0605/files/hypes-inventory-dark-brown-s-high-waisted-seamless-yoga-shorts-for-women-35540522172669.webp?v=1775785374
     Price: $19.99 USD
 - [seamless butt lifting yoga leggings | Sculpting Activewear](https://hypesinventory.com/products/seamless-butt-lifting-yoga-leggings): Shop seamless butt lifting yoga leggings featuring sculpting support, breathable comfort, and stylish women’s activewear fashion.
-  Updated: 2026-07-17T12:32:41Z
+  Updated: 2026-12-17T04:04:02Z
   Vendor: Hypes Inventory
   Product Type: 
   Availability: Available
@@ -2211,14 +2211,14 @@
     Image: https://cdn.shopify.com/s/files/1/0753/0378/0605/files/hypes-inventory-army-green-l-seamless-butt-lifting-yoga-leggings-for-women-35540529119485.webp?v=1775785412
     Price: $29.39 USD
 - [DerMend Bruise Cream for Fragile Skin 4.5 oz Pack of 2](https://hypesinventory.com/products/dermend-bruise-cream-fragile-skin-pack-2): Shop DerMend Bruise Cream 4.5 oz Pack of 2 for fragile, thin, and bruised skin. Lightweight moisturizing formula for healthier-looking skin.
-  Updated: 2026-07-28T09:01:05Z
+  Updated: 2026-12-17T04:04:02Z
   Vendor: Hypes Inventory
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0753/0378/0605/files/hypes-inventory-unscented-4-5-ounce-pack-of-2-dermend-moisturizing-bruise-formula-cream-4-50-oz-pack-of-2-37037419233533.jpg?v=1775785961
   Price: $55.00 USD
 - [waterproof travel gym bag | Multifunction Sports Duffel](https://hypesinventory.com/products/waterproof-travel-gym-bag): Shop waterproof travel gym bag styles featuring spacious storage, durable waterproof design, and multifunction everyday travel convenience.
-  Updated: 2026-07-08T21:39:45Z
+  Updated: 2026-12-17T04:04:02Z
   Vendor: Hypes Inventory
   Product Type: 
   Availability: Available
@@ -2248,7 +2248,7 @@
     Image: https://cdn.shopify.com/s/files/1/0753/0378/0605/files/Fashionable-Waterproof-Travel-and-Gym-Bag_Hypes-Inventory-34844991.webp?v=1778901559
     Price: $65.99 USD
 - [Ribbed Yoga Pants High Waisted Flare Leggings | Flairé](https://hypesinventory.com/products/flaire-ribbed-yoga-pants): Shop Flairé Ribbed Yoga Pants with a high waisted fit, soft stretch fabric, and flattering flare leg design for yoga, workouts, and daily wear.
-  Updated: 2026-07-17T11:42:47Z
+  Updated: 2026-12-17T04:04:03Z
   Vendor: Hypes Inventory
   Product Type: 
   Availability: Available
@@ -2322,7 +2322,7 @@
     Image: https://cdn.shopify.com/s/files/1/0753/0378/0605/files/hypes-inventory-new-grey-s-ribbed-yoga-pants-35618704490749.webp?v=1775785450
     Price: $39.22 USD
 - [zip up jacket and skirt set | Women’s Two Piece Outfit](https://hypesinventory.com/products/zip-up-jacket-and-skirt-set): Shop zip up jacket and skirt set styles featuring sporty comfort, trendy streetwear fashion, and stylish women’s two piece outfits.
-  Updated: 2026-07-15T07:14:48Z
+  Updated: 2026-12-17T04:04:03Z
   Vendor: Hypes Inventory
   Product Type: 
   Availability: Available
@@ -2352,7 +2352,7 @@
     Image: https://cdn.shopify.com/s/files/1/0753/0378/0605/files/hypes-inventory-deep-red-jacket-and-skirt-m-women-s-zip-up-jacket-and-drawstring-skirt-set-2-pc-set-35620484710653.webp?v=1775785457
     Price: $75.99 USD
 - [women's yoga sports bra | Crossback Activewear Support](https://hypesinventory.com/products/womens-yoga-sports-bra): Shop women's yoga sports bra styles featuring breathable comfort, quick-drying support, and stylish women’s activewear fashion.
-  Updated: 2026-07-17T06:06:21Z
+  Updated: 2026-12-17T04:04:03Z
   Vendor: Hypes Inventory
   Product Type: Sports Bra
   Availability: Available
@@ -2422,7 +2422,7 @@
     Image: https://cdn.shopify.com/s/files/1/0753/0378/0605/files/hypes-inventory-sports-bra-light-brown-s-women-s-yoga-sports-bra-35621576999165.webp?v=1775785471
     Price: $23.90 USD
 - [Minimalist Barefoot Running Shoes | TrailFlex Non-Slip](https://hypesinventory.com/products/minimalist-barefoot-running-shoes): Minimalist barefoot running shoes with non-slip grip, breathable comfort, and flexible multi-terrain support for walking, workouts, and daily wear.
-  Updated: 2026-07-17T17:57:00Z
+  Updated: 2026-12-17T04:04:04Z
   Vendor: Hypes Inventory
   Product Type: Barefoot Shoes
   Availability: Available
@@ -2620,7 +2620,7 @@
     Image: https://cdn.shopify.com/s/files/1/0753/0378/0605/files/hypes-inventory-barefoot-shoes-white-36-trailflex-outdoor-barefoot-running-shoes-non-slip-breathable-multi-terrain-performance-35639149625597.webp?v=1775785474
     Price: $49.95 USD
 - [zipper yoga jumpsuit | Women’s Sculpting Activewear](https://hypesinventory.com/products/zipper-yoga-jumpsuit): Shop zipper yoga jumpsuit styles featuring sculpting support, breathable comfort, and stylish women’s activewear fashion.
-  Updated: 2026-07-17T18:13:50Z
+  Updated: 2026-12-17T04:04:04Z
   Vendor: Hypes Inventory
   Product Type: 
   Availability: Available
@@ -2690,7 +2690,7 @@
     Image: https://cdn.shopify.com/s/files/1/0753/0378/0605/files/hypes-inventory-black-small-s-zipper-yoga-jumpsuit-35659631263997.webp?v=1775785477
     Price: $71.44 USD
 - [yoga short jumpsuit | Women’s One-Piece Activewear](https://hypesinventory.com/products/yoga-short-jumpsuit): Shop yoga short jumpsuit styles featuring breathable stretch comfort, sculpting support, and stylish women’s activewear fashion.
-  Updated: 2026-07-16T09:08:23Z
+  Updated: 2026-12-17T04:04:04Z
   Vendor: Hypes Inventory
   Product Type: Yoga Jumpsuit
   Availability: Available
@@ -2768,7 +2768,7 @@
     Image: https://cdn.shopify.com/s/files/1/0753/0378/0605/files/hypes-inventory-yoga-jumpsuit-black-large-yoga-short-jumpsuit-35659647025405.webp?v=1775785511
     Price: $57.21 USD
 - [backless yoga jumpsuit | Women’s Sculpting Activewear](https://hypesinventory.com/products/backless-yoga-jumpsuit): Shop backless yoga jumpsuit styles featuring sculpting support, breathable comfort, and stylish women’s activewear fashion.
-  Updated: 2026-07-17T11:47:36Z
+  Updated: 2026-12-17T04:04:05Z
   Vendor: Hypes Inventory
   Product Type: Yoga Jumpsuit
   Availability: Available
@@ -2850,37 +2850,37 @@
 ## Collections
 
 - [PHOFAY Beauty Collection](https://hypesinventory.com/collections/phofay-beauty-collection): Shop the PHOFAY Beauty Collection for mascara, makeup essentials, beauty accessories, and trending cosmetics for everyday glam looks.
-  Updated: 2026-10-21T00:09:52Z
+  Updated: 2026-12-16T17:07:16Z
   Total Products: 15
 - [Flairé Fashion Collection](https://hypesinventory.com/collections/flaire-fashion-collection): Explore Flairé women’s denim, leggings, workout sets and everyday clothing. Browse individual product details and size charts at Hypes Inventory.
-  Updated: 2026-11-24T09:12:10Z
+  Updated: 2026-12-16T17:07:16Z
   Total Products: 39
 - [Health & Beauty](https://hypesinventory.com/collections/health-beauty): Explore health and beauty products at Hypes Inventory. Compare product details, available options and everyday care accessories before choosing your essentials.
-  Updated: 2026-11-09T12:39:29Z
+  Updated: 2026-12-18T12:23:05Z
   Total Products: 18
 - [Comfortable Shapewear](https://hypesinventory.com/collections/comfortable-shapewear-collection): Shop comfortable shapewear designed for smoothing, sculpting, tummy control, and all-day confidence with seamless flattering fits.
-  Updated: 2026-07-11T11:20:14Z
+  Updated: 2026-12-16T17:07:17Z
   Total Products: 9
 - [Winter Collection ❄️](https://hypesinventory.com/collections/womens-winter-accessories): Shop women's winter accessories featuring cozy scarves, knit beanies, stylish cold-weather fashion, and elegant winter layering essentials.
-  Updated: 2026-11-05T12:20:29Z
+  Updated: 2026-12-16T17:07:17Z
   Total Products: 21
 - [LÁVINE™ Loungewear & Knitwear](https://hypesinventory.com/collections/cozy-knit-lounge-set-collection): Shop LÁVINE lounge sets, sweaters and knitwear at Hypes Inventory. Explore matching two-piece outfits and check product size charts before ordering.
-  Updated: 2026-11-13T04:41:19Z
+  Updated: 2026-12-16T17:07:17Z
   Total Products: 11
 - [Bag Charms for Purses](https://hypesinventory.com/collections/bag-charms-for-purses): Shop bag charms for purses, keychains, and accessories. Cute, trendy, and gift-ready styles to elevate your bags and everyday look.
-  Updated: 2026-12-14T00:40:05Z
+  Updated: 2026-12-19T15:35:09Z
   Total Products: 29
 - [New Fashion Arrivals ✨](https://hypesinventory.com/collections/new-fashion-arrivals): Shop new fashion arrivals featuring trending women’s activewear, accessories, handbags, jewelry, and stylish everyday fashion.
-  Updated: 2026-12-04T10:22:45Z
+  Updated: 2026-12-19T15:35:09Z
   Total Products: 10
 - [Women’s Activewear Collection](https://hypesinventory.com/collections/womens-activewear): Shop the Women’s Activewear Collection for leggings, workout sets, gym clothing, and stylish activewear designed for comfort.
-  Updated: 2026-11-24T09:12:10Z
+  Updated: 2026-12-16T17:07:17Z
   Total Products: 35
 - [The Bag Edit](https://hypesinventory.com/collections/bag-edit): Shop The Bag Edit for stylish everyday bags, totes, handbags, and crossbody styles made to elevate your outfits with ease.
-  Updated: 2026-12-13T09:43:39Z
+  Updated: 2026-12-19T23:51:54Z
   Total Products: 32
 - [Mothers Day Gifts](https://hypesinventory.com/collections/mothers-day-gifts): Shop mothers day gifts designed for style and everyday use. Discover elegant bags and thoughtful gift ideas perfect for moms.
-  Updated: 2026-12-13T09:43:39Z
+  Updated: 2026-12-19T23:51:54Z
   Total Products: 9
 
 ## Blogs
@@ -2985,7 +2985,7 @@
 ## Policies
 
 - [Privacy Policy](https://hypesinventory.com/policies/privacy-policy)
-  Updated: 2026-12-09T00:48:15Z
+  Updated: 2026-12-15T17:25:15Z
 - [Shipping Policy](https://hypesinventory.com/policies/shipping-policy)
   Updated: 2026-05-18T02:11:11Z
 - [Refund Policy](https://hypesinventory.com/policies/refund-policy)
