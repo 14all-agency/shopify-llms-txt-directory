@@ -6,7 +6,7 @@
 - Timezone: America/Los_Angeles
 - Created At: 2025-06-05T07:31:59Z
 - Contact Email: stevemar@stevestonmarine.com
-- Updated At: 2026-12-15T00:28:44.788Z
+- Updated At: 2026-12-22T00:30:02.347Z
 
 ## Products
 
@@ -25,7 +25,7 @@
   Image: https://cdn.shopify.com/s/files/1/0752/6495/0501/files/00SBQS.png?v=1777119293
   Price: $399.54 CAD
 - [Dickinson BBQ Large Propane Sea-B-Que | Steveston Marine Canada](https://www.stevestonmarine.com/products/dickinson-bbq-large-propane-sea-b-que-00-sbq-l): The Dickinson Sea-B-Que Large is a reliable and spacious solution for outdoor grilling. Its sturdy construction and wind-resistant design make it an ideal choice for marine environments. Enjoy the convenience of hassle-free barbecuing for groups. Spacious and Sturdy: The Sea-B-Que Large by Dickinson is the largest and most robust stainless boat barbecue available. It's perfect for cooking for a group of friends or family, offering a satisfying grilling experience. Effortless Handling: Equipped with thermally insulated silicon side handles and hood knobs on the rollaway hood, allowing for easy opening and closing even when the barbecue is hot. Versatile Fuel Options: Compatible with either a 1 lb. green disposable propane bottle or can be connected to larger propane tanks using available hoses. Wind-Resistant Design: Engineered to prevent flame outs even in windy conditions, thanks to its high-strength octagonal design. Premium Materials: Constructed with 20-gauge grained 304 marine-grade stainless steel for durability. Sturdy build for maximum strength. Features: Equipped with a powerful 11,000 BTU burner. Rollaway hood with convenient hood knobs. Attractive design with dock appeal. Covered by a one-year warranty, with a three-year warranty for the burner. CSA and ABYC . Included Accessories: Comes with deck legs, drip tray, four removable porcelain grill sections, a spark igniter for easy lighting, a thermometer, and a stainless latch to secure the hood during storage. Specifications: Width: 28″ Height: 14.50″ Depth: 12.50″ Weight: 30 lbs Cooking Surface: W 11″ x L 20″ BTU: 11,000 BTU Follow this installation guide by Dickinson for optimal performance!
-  Updated: 2026-10-06T21:13:10Z
+  Updated: 2026-12-16T10:20:44Z
   Vendor: Dickinson
   Product Type: MAP
   Availability: Available
@@ -46,7 +46,7 @@
   Image: https://cdn.shopify.com/s/files/1/0752/6495/0501/files/00-MED3B_00.png?v=1777119298
   Price: $2,562.68 CAD
 - [Dickinson Newport P9000 Propane Fireplace | Steveston Marine Canada](https://www.stevestonmarine.com/products/dickinson-newport-p9000-propane-fireplace): The combustion process is completely isolated from the inside of the boat by the unique, direct vent design. A built-in blower provides good heat circulation. Efficient and Safe: This propane heater is designed with a unique, direct vent system that ensures the combustion process is isolated from the boat's interior. It includes a built-in blower for even heat distribution. Complete Package: The heater comes with all necessary accessories, including a stainless steel backing plate, 28 inches of flexible double stainless chimney, and a deck fitting cap. Please note that a propane hose, 11” WC regulator, and fittings are required and sold separately. Everything you need for installation is included! User-Friendly: Easy to install and easy to operate. Features a stainless steel burner and a large ceramic glass viewing window with a safety screen. Safety and Efficiency: Operates via safe, direct-vent operation. Works reliably regardless of boat motion or wind conditions. Offers variable heat output and excellent thermal efficiency. Demonstrates low fuel consumption. Durable and Marine-: Constructed with high-quality 304 stainless steel. No risk of interior oxygen depletion. ABYC  for MARINE use only. Specifications: Width: 8.5″ Height: 14″ Depth: 5.5″ Weight: 22 lbs Mounting Backplate: Width: 8.375″ Depth: 0.650″ Height: 23″ Fuel Consumption (per hour): 1 lb tank: 7 hrs on LOW, 5 hrs on HIGH 20 lb tank: 140 hrs on LOW, 100 hrs on HIGH Heat Output: Low: 3,200 BTU High: 4,500 BTU The Newport P9000 Propane Fireplace Heater offers reliable and safe heating with easy installation and operation. Please ensure you have the necessary propane hose, regulator, and fittings for use. Follow this installation guide by Dickinson for optimal performance!
-  Updated: 2026-11-13T07:38:18Z
+  Updated: 2026-12-16T10:34:36Z
   Vendor: Dickinson
   Product Type: MAP
   Availability: Available
@@ -592,7 +592,7 @@
   Image: https://cdn.shopify.com/s/files/1/0752/6495/0501/files/scotty-drive-belt-set-depthpower-44254.jpg?v=1793377167
   Price: $35.05 CAD
 - [Scotty Manual Strongarm Downrigger - 30inch | Steveston Marine](https://www.stevestonmarine.com/products/scotty-manual-strongarm-downrigger-30inch): Shop Scotty Manual Strongarm Downrigger - 30inch at Steveston Marine. Quality marine products, boating supplies, fishing gear and accessories with reliable service across Canada.
-  Updated: 2026-10-06T21:13:29Z
+  Updated: 2026-12-15T01:55:55Z
   Vendor: Scotty
   Product Type: MAP
   Availability: Available
@@ -697,7 +697,7 @@
   Image: https://cdn.shopify.com/s/files/1/0752/6495/0501/files/KuumaRodHolderGrillMount.jpg?v=1792425174
   Price: $123.75 CAD
 - [Kuuma 11 Gallon Stainless Steel Water Heate | Steveston Marine](https://www.stevestonmarine.com/products/kuuma-11-gallon-stainless-steel-water-heater-120-volt-front-exchanger): Shop Kuuma 11 Gallon Stainless Steel Water Heater 120 Volt Front Exchanger at Steveston Marine. Quality marine products, boating supplies, fishing gear and accessories with reliable service across Canada.
-  Updated: 2026-11-13T07:38:13Z
+  Updated: 2026-12-15T12:04:43Z
   Vendor: Kuuma
   Product Type: 
   Availability: Available
@@ -1768,7 +1768,7 @@
   Updated: 2026-12-13T12:28:20Z
   Total Products: 53
 - [Newest Products](https://www.stevestonmarine.com/collections/newest-products): Browse the newest marine products at Steveston Marine — fresh arrivals across boats, electronics, hardware & fishing gear. Ships Canada-wide.
-  Updated: 2026-12-14T19:52:32Z
+  Updated: 2026-12-16T12:22:43Z
   Total Products: 43397
 - [Coolers](https://www.stevestonmarine.com/collections/coolers): Shop Igloo Cooler and Coleman Cooler, mounting kits at Steveston Marine.Trusted performance for fishing, cruising, and marine use.
   Updated: 2026-09-25T20:06:53Z
@@ -1987,7 +1987,7 @@
   Updated: 2026-10-13T17:43:16Z
   Total Products: 36
 - [Circuit Breakers](https://www.stevestonmarine.com/collections/circuit-breakers-1): Shop Marine Circuit Breakers for Blue Sea, Ancor & Seachoice and breaker panels. Reliable boat circuit protection for safe, efficient onboard power systems.
-  Updated: 2026-11-02T12:16:56Z
+  Updated: 2026-12-15T12:20:15Z
   Total Products: 145
 - [Ignition Switches](https://www.stevestonmarine.com/collections/ignition-switches-1): Shop Online boat ignition switches and marine ignition switches at Steveston Marine. Reliable, durable replacements for outboards and inboards.
   Updated: 2026-09-25T20:28:16Z
@@ -2023,7 +2023,7 @@
   Updated: 2026-09-04T17:43:06Z
   Total Products: 0
 - [Flashlights](https://www.stevestonmarine.com/collections/flashlights): Shop marine flashlights and waterproof boat torch lights at Steveston Marine. Reliable, high-brightness lighting and harsh marine conditions.
-  Updated: 2026-11-01T12:16:48Z
+  Updated: 2026-12-15T12:20:15Z
   Total Products: 29
 - [Handheld Spotlights and Accessories](https://www.stevestonmarine.com/collections/handheld-spotlights-and-accessories): Steveston Marine & Hardware has a large selection of Handheld Spotlights and Accessories available! We have a number of spotlights from brands like Mariner, Stevemar, SEADOG, and more. We have stores all across British Columbia. You can find these products in one of our stores located in Vancouver or Langley!
   Updated: 2026-09-26T14:12:14Z
@@ -2131,7 +2131,7 @@
   Updated: 2026-11-16T12:17:12Z
   Total Products: 2
 - [Marine Books](https://www.stevestonmarine.com/collections/marine-books): Check out our selection of Marine Books. We have cruise guides on the West Coast BC, Knot guides, and more! Shop locally at our store located in Vancouver! Or order online and receive FREE SHIPPING on orders over $99! (Some exceptions may apply)
-  Updated: 2026-12-03T19:40:31Z
+  Updated: 2026-12-15T12:20:15Z
   Total Products: 4
 - [Paper Charts](https://www.stevestonmarine.com/collections/paper-charts): Steveston Marine & Hardware has Paper Charts available for ! We have a variety of charts from Canadian Hydro Graphics. Contact us if you have any questions about paper charts.
   Updated: 2026-12-14T12:19:43Z
@@ -2284,7 +2284,7 @@
   Updated: 2026-10-22T11:25:50Z
   Total Products: 22
 - [Epoxy Resin](https://www.stevestonmarine.com/collections/epoxy-resin): Steveston Marine & Hardware has a large selection of Epoxy Resin for you! We have a variety of products from Epifanes, Interlux, System Three, and many more. Shop in one of our stores located in Vancouver or Langley! Order online and receive FREE SHIPPING on orders over $120! (Some exceptions may apply)
-  Updated: 2026-11-26T12:19:22Z
+  Updated: 2026-12-15T12:20:15Z
   Total Products: 149
 - [Fillers](https://www.stevestonmarine.com/collections/fillers): Shop marine body fillers and epoxy fillers at Steveston Marine. 3M Marine premium and lightweight fillers, Interlux Watertite and West System graphite powder. Ships Canada-wide.
   Updated: 2026-11-10T12:16:53Z
@@ -2341,7 +2341,7 @@
   Updated: 2026-09-27T11:26:40Z
   Total Products: 23
 - [ Deals - Limited Quantities Available](https://www.stevestonmarine.com/collections/): Check back often for great deals on Marine Electronics, Marine Hardware, Fishing Gear, and many other boating gadgets. These items are limited in stock, so act fast! Steveston Marine & Hardware has the best boating deals in Canada! You can find these products in one of our stores located in Vancouver !
-  Updated: 2026-12-12T12:30:02Z
+  Updated: 2026-12-15T12:20:15Z
   Total Products: 63
 - [AIS Receivers and Transponders](https://www.stevestonmarine.com/collections/ais-receivers-and-transponders): Buy Online AIS receivers, marine AIS transponders & Raymarine AIS transceivers for safer navigation. Improve vessel tracking & collision avoidance today.
   Updated: 2026-12-02T12:19:54Z
@@ -2655,7 +2655,7 @@
 ## Policies
 
 - [Privacy Policy](https://www.stevestonmarine.com/policies/privacy-policy)
-  Updated: 2026-12-10T05:27:20Z
+  Updated: 2026-12-15T17:29:20Z
 - [Shipping Policy](https://www.stevestonmarine.com/policies/shipping-policy)
   Updated: 2025-12-25T06:09:36Z
 - [Refund Policy](https://www.stevestonmarine.com/policies/refund-policy)
