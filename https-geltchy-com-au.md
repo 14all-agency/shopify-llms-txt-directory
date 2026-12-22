@@ -6,7 +6,7 @@
 - Timezone: Australia/Brisbane
 - Created At: 2019-10-05T06:03:54Z
 - Contact Email: info@geltchy.com
-- Updated At: 2026-12-15T00:34:01.242Z
+- Updated At: 2026-12-22T00:35:16.522Z
 
 ## Products
 
@@ -180,7 +180,7 @@ The BoardCarry is lightweight, convenient to carry, and is designed to carry up 
   Image: https://cdn.shopify.com/s/files/1/0245/2039/2767/products/Geltchy-FC-Holden-Special-Street-Machine-Best-Man-Cave-Car-Art-Illustrated-Auto-Art-Print.jpg?v=1677536265
   Price: $149.95 AUD
 - [48-215 FX Holden GMH Badge Man Cave Art Print](https://geltchy.com.au/products/48-215-fx-general-motors-holden-australian-badge-fine-art-memorabilia-collector-man-cave-vehicle-car-print): Bring a touch of automotive history to your space with our exclusive 48-215 Holden Badge Best Man Cave Art. This artwork is the perfect addition to your Bar, She Shed, Garage, Workshop, Office, or Home Decor, showcasing the iconic FX Holden Australian Car Badge.
-  Updated: 2026-12-10T20:40:44Z
+  Updated: 2026-12-20T01:38:12Z
   Vendor: Geltchy
   Product Type: Posters, Prints, & Visual Artwork
   Availability: Available
@@ -734,7 +734,7 @@ The BoardCarry is lightweight, convenient to carry, and is designed to carry up 
   Image: https://cdn.shopify.com/s/files/1/0245/2039/2767/files/GTS-Badge-Number-Plate.jpg?v=1752141760
   Price: $26.95 AUD
 - [Holden Kingswood Mug | Australian Made Gift | Geltchy](https://geltchy.com.au/products/holden-kingswood-mug-15oz): Holden Kingswood mug by Mark Geltch. Chrome badge, 15oz, dishwasher-safe, Australian-made. A Holden gift that gets used. Free AU shipping $75+.
-  Updated: 2026-12-10T20:41:23Z
+  Updated: 2026-12-18T03:42:50Z
   Vendor: Geltchy
   Product Type: Mugs
   Availability: Available
@@ -1012,8 +1012,8 @@ A stunning novelty license plate that will elevate the aesthetic of your Man Cav
   Total Products: 1
 - [FINE ART PRINTS FOR ](https://geltchy.com.au/collections/fine-art-prints-for-): Unique Classic Car, Custom Car, Skull, Native Wildlife, Tattoo Inspired Australian Illustrated Limited Edition Collectors Artworks by Mark Geltch specially designed for your Man Cave, She Shed, Bar, Workshop, Garage, Office or to complement your Home Decor.
 The framed and unframed art prints make a personal statement.
-  Updated: 2026-12-10T20:40:23Z
-  Total Products: 92
+  Updated: 2026-12-21T12:07:21Z
+  Total Products: 93
 - [HOMEWARES](https://geltchy.com.au/collections/homewares)
   Updated: 2026-12-10T20:40:23Z
   Total Products: 0
@@ -1045,13 +1045,13 @@ The framed and unframed art prints make a personal statement.
   Updated: 2026-12-10T20:40:23Z
   Total Products: 5
 - [Australian Stickers | Automotive, Surf, Skate, Punk Rock & Hardcore Decals](https://geltchy.com.au/collections/australian-stickers-automotive-surf-skate-punk-hardcore): Australian stickers: automotive, surf, skate, punk & hardcore designs. Holden decals to surfboard stickers. Free shipping $75+ Australia-wide!
-  Updated: 2026-12-10T20:40:24Z
+  Updated: 2026-12-17T12:06:01Z
   Total Products: 16
 - [Kid Vean](https://geltchy.com.au/collections/kid-vean)
   Updated: 2026-12-10T20:40:24Z
   Total Products: 12
 - [SMVRK Supply Co](https://geltchy.com.au/collections/smvrk-supply-co): Discover unconventional fashion through our limited edition and one-of-a-kind pieces that defy mainstream trends. From t-shirts to confident headwear, our collection has everything you need to make a statement with our stylish outerwear, bags, and accessories that add a touch of distinctiveness to your ensemble.
-  Updated: 2026-12-11T12:07:26Z
+  Updated: 2026-12-17T12:06:01Z
   Total Products: 45
 - [WAGTAIL](https://geltchy.com.au/collections/wagtail)
   Updated: 2026-12-10T20:40:24Z
@@ -1095,14 +1095,14 @@ Check this Strictly limited collectors edition of 25 each Signed & Numbered Fram
   Updated: 2026-12-10T20:40:24Z
   Total Products: 9
 - [15oz ILLUSTRATED COFFEE MUGS - The Perfect Gift](https://geltchy.com.au/collections/15oz-premium-artwork-and-typography-coffee-mug-gifts): Discover our unique collection of Illustrated Holden car, Australian Wildlife, Old School, Skull Typography Lettering, and Novelty Illustrated Australian Designed and Manufactured Ceramic Coffee Mugs.
-  Updated: 2026-12-10T20:40:25Z
-  Total Products: 94
+  Updated: 2026-12-17T11:35:41Z
+  Total Products: 95
 - [FATHERS DAY](https://geltchy.com.au/collections/unique-man-cave-fathers-day-illustrated-car-and-music-inspired-mugs-signs-art-prints-gifts-giftware-for-dad): LOVE YOUR DAD? Give Him something unique this FATHERS DAY! Car and Music inspired MUGS, SIGNS and FINE ART PRINTS from $20. Find the best Gifts and Giftware for your Dads, Man Cave, Bar, Workshop, Office or Home with FREE SHIPPING (Australia Wide) on all orders over $30
-  Updated: 2026-12-10T20:40:25Z
+  Updated: 2026-12-21T12:07:21Z
   Total Products: 52
 - [HOLDEN](https://geltchy.com.au/collections/holden)
-  Updated: 2026-12-14T12:08:01Z
-  Total Products: 182
+  Updated: 2026-12-21T12:07:21Z
+  Total Products: 185
 - [BEST FATHERS DAY GIFTS](https://geltchy.com.au/collections/best-fathers-day-gifts): Find the perfect gift for the DAD who has it all at our online store. Surprise him with a special item that reflects his passions and interests. Don't settle for ordinary gifts when you can give something extraordinary. Shop now and make his day unforgettable.
   Updated: 2026-12-10T20:40:25Z
   Total Products: 60
@@ -1119,11 +1119,11 @@ Check this Strictly limited collectors edition of 25 each Signed & Numbered Fram
   Updated: 2026-12-10T20:40:25Z
   Total Products: 7
 - [Australian Made Bar Runners – Limited Edition Car Art Bar Mat 890mm](https://geltchy.com.au/collections/australian-made-bar-runners): Shop Australian Made Bar Runners—limited edition car art bar mats. Non-slip, absorbent, 890x240mm. Free ship $75+. 30-day guarantee.
-  Updated: 2026-12-10T20:40:25Z
-  Total Products: 36
+  Updated: 2026-12-19T11:59:23Z
+  Total Products: 37
 - [HOLDEN COFFEE MUGS](https://geltchy.com.au/collections/holden-street-machine-coffee-mug-personalized-gifts): Discover our exclusive HOLDEN Street Machine Coffee Mug collection, designed for passionate Street Machine and Aussie Muscle Car enthusiasts. These mugs make exceptional personalized gifts that will be treasured for years to come.
-  Updated: 2026-12-10T20:40:25Z
-  Total Products: 35
+  Updated: 2026-12-17T11:35:41Z
+  Total Products: 36
 - [BAD DECISIONS](https://geltchy.com.au/collections/bad-decisions)
   Updated: 2026-12-11T12:07:26Z
   Total Products: 10
@@ -1131,8 +1131,8 @@ Check this Strictly limited collectors edition of 25 each Signed & Numbered Fram
   Updated: 2026-12-10T20:40:25Z
   Total Products: 28
 - [FRESH ILLUSTRATED COFFEE MUGS](https://geltchy.com.au/collections/buy-the-newest-15oz-illustrated-holden-australiana-novelty-and-meme-best-mancave-mugs): SHOP the newest and latest 15oz Illustrated Holden Australiana Novelty and Meme best Man Cave mugs suitable for your Bar, She Shed, Garage, Workshop, Store, Coffee Shop, Office or Home Decor
-  Updated: 2026-12-10T20:40:25Z
-  Total Products: 56
+  Updated: 2026-12-17T11:35:41Z
+  Total Products: 57
 - [NOVELTY Coffee Mug Personalized Gifts](https://geltchy.com.au/collections/novelty-coffee-mug-personalized-gifts): Shop our quirky collection of Novelty Hand Drawn Illustrated and Typography Australian Meme Funny Coffee Mugs. These mugs are filled with Aussie humour and make excellent gifts for any occasion. Make someone's day memorable with a special coffee mug filled with Aussie humour.
   Updated: 2026-12-10T20:40:26Z
   Total Products: 32
@@ -1140,14 +1140,14 @@ Check this Strictly limited collectors edition of 25 each Signed & Numbered Fram
   Updated: 2026-12-10T20:40:26Z
   Total Products: 14
 - [HOLDEN MAN CAVE WALL ART PRINTS](https://geltchy.com.au/collections/holden-man-cave-wall-art-prints): Buy Limited Edition Numbered Professional HOLDEN GMH Wall Art Prints that provide the Very Best Visual Artwork suitable as Man Cave Wall Art for the Holden Enthusiast illustrated by Geltchy
-  Updated: 2026-12-10T20:40:26Z
-  Total Products: 51
+  Updated: 2026-12-21T12:07:21Z
+  Total Products: 52
 - [HOLDEN Stubby Cooler Illustrated Personalised Gifts](https://geltchy.com.au/collections/holden-stubby-cooler-illustrated-personalised-gifts): BUY Illustrated Australian Designed HOLDEN Stubby Coolers featuring hand drawn and digital colour auto art designs. Perfect gift for the Holden Enthusiast, keep one in your car for your hanging out with ya mates or a few at home for the occasional gathering or BBQ with friends.
   Updated: 2026-12-10T20:40:26Z
   Total Products: 0
 - [HOLDEN BAR RUNNER MATS](https://geltchy.com.au/collections/holden-bar-runner-mats-best-man-cave-decor): BUY Detailed Illustrated Australian HOLDEN Stubby Coolers featuring hand drawn and digital colour Street Machine Auto Art Designs. The Felt / Rubber Bar Runner Mats will protect your table or bar featuring lowbrow garage art drawings.
-  Updated: 2026-12-10T20:40:26Z
-  Total Products: 24
+  Updated: 2026-12-19T11:59:23Z
+  Total Products: 25
 - [NED KELLY Bushranger Australian Man Cave Art and Giftware](https://geltchy.com.au/collections/ned-kelly-bushranger-australian-man-cave-art-and-giftware): Browse the NED KELLY Notorious Australian Bushranger collection of Artwork and Giftware Illustrated by Artist Mark Geltch.
   Updated: 2026-12-10T20:40:26Z
   Total Products: 5
@@ -1158,8 +1158,8 @@ Check this Strictly limited collectors edition of 25 each Signed & Numbered Fram
   Updated: 2026-12-10T20:40:26Z
   Total Products: 3
 - [AUSSIE MAN CAVE NUMBER PLATE SIGNS](https://geltchy.com.au/collections/premium-aluminium-automotive-number-plate-signs): Discover premium 1mm aluminium number plates featuring hand-drawn Holden, Ford & ANZAC designs. Australian-made man cave signs by Mark Geltch.
-  Updated: 2026-12-14T12:08:01Z
-  Total Products: 85
+  Updated: 2026-12-21T12:07:21Z
+  Total Products: 86
 - [LIFE STRIFE](https://geltchy.com.au/collections/life-strife)
   Updated: 2026-12-10T20:40:26Z
   Total Products: 43
@@ -1167,8 +1167,8 @@ Check this Strictly limited collectors edition of 25 each Signed & Numbered Fram
   Updated: 2026-12-10T20:40:26Z
   Total Products: 3
 - [SACRIFICE Industries](https://geltchy.com.au/collections/sacrifice-industries-clothing-apparel-since-2009): Stylish clothing and accessories that embody the spirit of contemporary culture. Crafted with attention to detail and a commitment to quality, their garments reflect youthful rebellion and self-expression. Join the vibrant community with SACRIFICE Industries' authentic and inspiring clothing.
-  Updated: 2026-12-10T20:40:27Z
-  Total Products: 43
+  Updated: 2026-12-21T12:01:44Z
+  Total Products: 44
 - [ ](https://geltchy.com.au/collections/-)
   Updated: 2026-12-10T20:40:27Z
   Total Products: 19
@@ -1182,14 +1182,14 @@ Check this Strictly limited collectors edition of 25 each Signed & Numbered Fram
   Updated: 2026-12-10T20:40:27Z
   Total Products: 5
 - [BARWARE](https://geltchy.com.au/collections/barware-man-cave-bar-runner-mats-beer-stubby-coolers-designed-and-manufactured-in-australia): SHOP Australian Designed and Manufactured Bar Runner Mats and Beer Stubby Coolers that make the Best Man Cave Gifts. Designs feature hand drawn and digital illustrated Old Holdens, Australiana Themes, Novelty and Meme Typography artwork designs.
-  Updated: 2026-12-10T20:40:27Z
-  Total Products: 38
+  Updated: 2026-12-19T11:59:23Z
+  Total Products: 39
 - [TRENDING PRODUCTS](https://geltchy.com.au/collections/trending-australian-automotive-art): Shop trending Holden & Ford art, number plates, mugs & tees. Hand-illustrated by Mark Geltch. Free shipping over $75 Australia-wide. Order now!
-  Updated: 2026-12-14T12:08:01Z
+  Updated: 2026-12-20T12:08:06Z
   Total Products: 20
 - [The Bargain Bin Collection - Premium Australian Art & Automotive Merchandise at Unbeatable Prices](https://geltchy.com.au/collections/bargain-bin-australian-automotive-art-merch): Discover discounted Australian automotive art, coffee mugs & merch from Geltchy. Free shipping over $75 AUD Australia-wide. Limited stock!
-  Updated: 2026-12-10T20:40:27Z
-  Total Products: 106
+  Updated: 2026-12-17T12:06:01Z
+  Total Products: 107
 - [COLLECTORS & ENTHUSIASTS](https://geltchy.com.au/collections/art-giftware-merchandise-for-collectors-enthusiasts)
   Updated: 2026-12-10T20:40:27Z
   Total Products: 4
@@ -1203,10 +1203,10 @@ Check this Strictly limited collectors edition of 25 each Signed & Numbered Fram
   Updated: 2026-12-11T12:07:26Z
   Total Products: 9
 - [JUST ARRIVED](https://geltchy.com.au/collections/just-arrived): Discover our Latest Releases, featuring Limited Edition Fine Art Prints, Unique Illustrated Australian Giftware, Man Cave Signs, Number Plates, Posters, Large Mugs, and Merchandise. Elevate your space with meticulously crafted pieces that celebrate creativity and authenticity.
-  Updated: 2026-12-10T20:40:27Z
-  Total Products: 42
+  Updated: 2026-12-21T12:02:34Z
+  Total Products: 40
 - [RUM CITY RODS & CUSTOMS](https://geltchy.com.au/collections/rum-city-rods-customs)
-  Updated: 2026-12-10T20:40:27Z
+  Updated: 2026-12-19T12:08:23Z
   Total Products: 9
 - [YAROOMBA BOARDRIDERS](https://geltchy.com.au/collections/yaroomba-boardriders): Embrace surf culture with Yaroomba Boardriders Official Merchandise. Shop stylish gear, enjoy member discounts, and join the ocean-loving community!
   Updated: 2026-12-10T20:40:27Z
@@ -1227,8 +1227,8 @@ Check this Strictly limited collectors edition of 25 each Signed & Numbered Fram
   Updated: 2026-12-10T20:40:28Z
   Total Products: 4
 - [MENS APPAREL](https://geltchy.com.au/collections/mens-apparel): Elevate your style with our exclusive Men's Apparel. Explore meticulously crafted clothing, from captivating t-shirts to stylish outerwear, designed by renowned artist Geltchy in collaboration with acclaimed labels. Discover the fusion of contemporary art and fashion. Shop now and express your unique style with our versatile pieces.
-  Updated: 2026-12-14T12:08:01Z
-  Total Products: 135
+  Updated: 2026-12-21T12:01:44Z
+  Total Products: 137
 - [WORKWEAR](https://geltchy.com.au/collections/mens-workwear)
   Updated: 2026-12-10T20:40:28Z
   Total Products: 8
@@ -1281,14 +1281,14 @@ Check this Strictly limited collectors edition of 25 each Signed & Numbered Fram
   Updated: 2026-12-10T20:40:29Z
   Total Products: 11
 - [HOLDEN SANDMAN](https://geltchy.com.au/collections/holden-sandman): Discover exclusive Holden Sandman art, giftware, and merchandise illustrated by Geltchy. Shop fine art prints, barware, number plates, man cave signs, coffee mugs, t-shirts, and more. Perfect for car enthusiasts and collectors alike.
-  Updated: 2026-12-14T12:08:01Z
+  Updated: 2026-12-20T12:08:06Z
   Total Products: 21
 - [CAR ART - Side View](https://geltchy.com.au/collections/car-art-side-view)
-  Updated: 2026-12-10T20:40:29Z
-  Total Products: 36
+  Updated: 2026-12-20T00:52:23Z
+  Total Products: 37
 - [HOLDEN ART PRINTS](https://geltchy.com.au/collections/holden-art-prints)
-  Updated: 2026-12-10T20:40:29Z
-  Total Products: 39
+  Updated: 2026-12-20T00:52:23Z
+  Total Products: 40
 - [SHITSHOW EP:7](https://geltchy.com.au/collections/shitshow-ep-7): Special 20%  on these selected products just for Sunday SHITSHOW Viewers!Watch Episode: 7 - to get the code!
   Updated: 2026-12-10T20:40:29Z
   Total Products: 6
@@ -1326,8 +1326,8 @@ Check this Strictly limited collectors edition of 25 each Signed & Numbered Fram
   Updated: 2026-12-10T20:40:30Z
   Total Products: 4
 - [Holden Number Plate Signs - Premium Australian Automotive Art for Your Man Cave](https://geltchy.com.au/collections/holden-number-plate-signs): Premium hand-illustrated Holden number plate signs. HQ Monaro, HZ Sandman & classic Aussie muscle cars. Free shipping Australia-wide.
-  Updated: 2026-12-14T12:08:01Z
-  Total Products: 47
+  Updated: 2026-12-21T12:07:21Z
+  Total Products: 48
 - [FORD NUMBER PLATE SIGNS](https://geltchy.com.au/collections/ford-number-plate-signs)
   Updated: 2026-12-11T12:07:26Z
   Total Products: 7
@@ -1359,14 +1359,14 @@ Check this Strictly limited collectors edition of 25 each Signed & Numbered Fram
   Updated: 2026-12-10T20:40:31Z
   Total Products: 3
 - [Men's Tees | Auto Surf Skate Punk Culture | Geltchy](https://geltchy.com.au/collections/mens-automotive-surf-skate-punk-tees): Explore men's punk culture tees that blend automotive art and street style. Join the Geltchy movement today!
-  Updated: 2026-12-14T12:08:01Z
-  Total Products: 105
+  Updated: 2026-12-21T12:01:44Z
+  Total Products: 107
 - [THROW PILLOW CUSHIONS](https://geltchy.com.au/collections/throw-pillow-cushions)
   Updated: 2026-12-10T20:40:31Z
   Total Products: 5
 - [COOLTOWN CUSTOMS | The Fusion Of Australian Automotive Art and Apparel](https://geltchy.com.au/collections/cooltown-customs-the-fusion-of-australian-automotive-art-and-apparel): Premium automotive culture meets art in our Australian-made apparel collection. Classic cars, rockabilly style & man cave must-haves by artist Mark Geltch.
-  Updated: 2026-12-14T12:08:01Z
-  Total Products: 30
+  Updated: 2026-12-20T12:08:06Z
+  Total Products: 31
 - [Premium A3 Illustrated Australian Man Cave Metal Signs](https://geltchy.com.au/collections/premium-a3-illustrated-australian-man-cave-metal-signs): Transform Your Man Cave with Premium A3 Illustrated Metal Signs Celebrate Australia’s automotive heritage with exclusive, hand-illustrated decor.Elevate your man cave decor with premium A3 size (275mm x 370mm) aluminium metal signs, proudly printed in Australia. Featuring meticulously hand-illustrated designs by Sunshine Coast artist Mark Geltch, these signs reflect the spirit of Australian automotive culture. Perfect for home bars, garages, or man caves, these sentimental pieces are conversation starters and timeless additions to your space. Crafted for automotive enthusiasts, collectors, and anyone who appreciates quality artwork with a nostalgic Australian twist.Why Choose Our Premium A3 Metal Signs? A3 size (275mm x 370mm) for perfect wall placement. Printed on durable 1mm thick aluminium for lasting quality. Designed by Sunshine Coast artist Mark Geltch. Proudly printed in Australia. What Sets Us Apart? "Exclusive Artist Designs" – Hand-illustrated by Mark Geltch. "Australian-Made" – Support local craftsmanship. "Man Cave " – Perfect for collectors and enthusiasts. Shop the Collection Today!
   Updated: 2026-12-10T20:40:31Z
   Total Products: 12
@@ -1413,20 +1413,20 @@ Check this Strictly limited collectors edition of 25 each Signed & Numbered Fram
   Updated: 2026-12-10T20:40:32Z
   Total Products: 10
 - [Fresh Off The Press: Aussie Car Memorabilia, Custom Mugs & Man Cave Decor – The Sunday SHITSHOW Season 2 Episode 12 Collection](https://geltchy.com.au/collections/fresh-off-the-press-aussie-car-memorabilia-custom-mugs-man-cave-decor-sunday-shitshow-s2e12): Shop Aussie car memorabilia, custom podcast mugs & man cave decor from The Sunday SHITSHOW Season 2 Ep12. Limited edition, fast shipping!
-  Updated: 2026-12-10T20:40:32Z
-  Total Products: 10
+  Updated: 2026-12-20T12:08:06Z
+  Total Products: 11
 - [Fresh Off The Press: Limited Edition Automotive Art & Merchandise – The Sunday SHITSHOW Season 2 Episode 13](https://geltchy.com.au/collections/fresh-off-the-press-limited-edition-automotive-art-merchandise-australia-season-2-episode-13-collection): Limited edition automotive art, apparel & mugs from The Sunday SHITSHOW. Aussie-made, exclusive, free shipping $75+. Shop Geltchy collectibles now!
   Updated: 2026-12-10T20:40:32Z
   Total Products: 3
 - [Novelty Number Plates Australia | Premium Aluminium Man Cave Plates](https://geltchy.com.au/collections/novelty-number-plates-australia): Shop Novelty Number Plates Australia—premium 1mm aluminium display plates, Aussie made. Perfect for man caves, garages & gifts. Custom options available.
-  Updated: 2026-12-14T12:08:01Z
-  Total Products: 65
+  Updated: 2026-12-21T12:07:21Z
+  Total Products: 66
 - [Car Mugs](https://geltchy.com.au/collections/car-mugs)
-  Updated: 2026-12-10T20:40:33Z
-  Total Products: 36
+  Updated: 2026-12-17T11:35:41Z
+  Total Products: 37
 - [MENS T-SHIRTS](https://geltchy.com.au/collections/mens-t-shirts): Australian-made men’s t-shirts featuring hand-illustrated Holden, Ford & car art. Shop unique automotive tees by Geltchy.
-  Updated: 2026-12-14T12:08:01Z
-  Total Products: 71
+  Updated: 2026-12-21T12:01:44Z
+  Total Products: 73
 - [Fresh Off The Press: Limited Edition Automotive Art & Merchandise – The Sunday SHITSHOW Season 3 Episode 1](https://geltchy.com.au/collections/fresh-off-the-press-limited-edition-automotive-art-merch-sunday-shitshow-s3e1): Shop limited edition automotive art & merch from The Sunday SHITSHOW S3E1. Unique Aussie street, surf, skate, punk & car culture. Free shipping now!
   Updated: 2026-12-11T12:07:26Z
   Total Products: 8
@@ -1443,7 +1443,7 @@ Check this Strictly limited collectors edition of 25 each Signed & Numbered Fram
   Updated: 2026-12-10T20:40:33Z
   Total Products: 6
 - [Car Merchandise Collection – FRESH OFF THE PRESS S3 EP4](https://geltchy.com.au/collections/car-merchandise-collection-fresh-off-the-press-s3-ep4): Car Merchandise Collection. Shop The Sunday SHITSHOW S3E4 for 20% off street machine, custom car, and Aussie automotive gear. Limited time only!
-  Updated: 2026-12-10T20:40:33Z
+  Updated: 2026-12-16T12:06:31Z
   Total Products: 6
 - [Holden Car Merchandise | Fresh Off The Press | S3 Episode 5](https://geltchy.com.au/collections/holden-car-merchandise-australia-20-off): Shop Holden car merchandise in Australia with 20% off. Discover mugs, signs and gifts inspired by classic Holden and street machine culture.
   Updated: 2026-12-10T20:40:33Z
@@ -1479,7 +1479,7 @@ Check this Strictly limited collectors edition of 25 each Signed & Numbered Fram
   Updated: 2026-12-10T20:40:34Z
   Total Products: 6
 - [Custom Number Plate Sign | Fresh Off The Press Merch Drop (S3E14)](https://geltchy.com.au/collections/custom-number-plate-sign-australia): Custom number plate sign Australia: personalised chrome text aluminium plates for man caves & garages. Watch S3E14 for a hidden 20% code.
-  Updated: 2026-12-10T20:40:34Z
+  Updated: 2026-12-21T12:07:21Z
   Total Products: 4
 - [ACRYLIC SIGNS](https://geltchy.com.au/collections/acrylic-signs)
   Updated: 2026-12-10T20:40:34Z
@@ -2008,10 +2008,10 @@ Check this Strictly limited collectors edition of 25 each Signed & Numbered Fram
     Updated: 2026-12-08T00:03:56Z
     Author: Geltchy
     Tags: automotive merchandise, car art, car enthusiast gifts, cave, ford, giftware, holden, man, man cave, man cave decor, man cave essentials, merchandise, tin sign
-  - [Giftware for the Car Enthusiast's Man Cave: A Comprehensive Guide](https://geltchy.com.au/blogs/man-cave-essentials-cars-signs-barware/giftware-for-the-car-enthusiasts-man-cave-a-comprehensive-guide): Giftware for the Car Enthusiast's Man Cave: A Comprehensive Guide
-    Updated: 2026-12-15T00:03:27Z
+  - [Why Car Art Is Essential for Crafting the Perfect Man Cave Experience](https://geltchy.com.au/blogs/man-cave-essentials-cars-signs-barware/why-car-art-is-essential-for-crafting-the-perfect-man-cave-experience): Why Car Art Is Essential for Crafting the Perfect Man Cave Experience
+    Updated: 2026-12-22T00:03:42Z
     Author: Geltchy
-    Tags: automotive decor, car, car art, car enthusiast man cave decor, enthusiast accessories, ford, garage essentials, gift ideas for car lovers, gifts, giftware, holden, man cave, merchandise, tin sign
+    Tags: art, car art, cave, essential items for man caves, ford, giftware, holden, how to decorate a man cave, interior design ideas, man, man cave, man cave decor, merchandise, tin sign
 - [EVENTS](https://geltchy.com.au/blogs/events)
   - [Next Gen Challenge 2026: Yaroomba Junior Surf Comp](https://geltchy.com.au/blogs/events/next-gen-challenge-2026-yaroomba-junior-surf-comp): Next Gen Challenge 2026: Yaroomba Junior Surf Comp
     Updated: 2026-07-15T11:46:06Z
