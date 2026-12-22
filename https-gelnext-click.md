@@ -6,12 +6,12 @@
 - Timezone: Africa/Casablanca
 - Created At: 2026-06-20T20:18:48Z
 - Contact Email: gelnext1@gmail.com
-- Updated At: 2026-12-14T01:29:18.471Z
+- Updated At: 2026-12-22T01:05:03.884Z
 
 ## Products
 
 - [Asics Gel-Kayano 14 : Performance et Confort Élevés](https://gelnext.click/products/asics-gel-kayano-14): Améliorez vos performances avec les Asics Gel-Kayano 14. Confort, amorti optimal et style moderne pour coureurs passionnés ou débutants. Commandez maintenant !
-  Updated: 2026-09-21T18:29:50Z
+  Updated: 2026-12-17T04:33:07Z
   Vendor: GelNext
   Product Type: 
   Availability: Available
@@ -44,7 +44,7 @@
     Availability: Available
     Price: 18 000,00 FCFA XAF
 - [Asics Gel-Kayano 14 : Chaussures Confort et Performance](https://gelnext.click/products/asics-gel-kayano-15): Découvrez l'Asics Gel-Kayano 14, la chaussure qui combine confort et performance. Améliorez votre course avec un soutien exceptionnel et un amorti de qualité.
-  Updated: 2026-09-11T10:59:26Z
+  Updated: 2026-12-17T04:33:07Z
   Vendor: GelNext
   Product Type: 
   Availability: Available
@@ -77,7 +77,7 @@
     Availability: Available
     Price: 18 000,00 FCFA XAF
 - [Asics Gel-Kayano 14 - Performance et Confort](https://gelnext.click/products/asics-gel-kayano-16): Découvrez le confort et les performances des Asics Gel-Kayano 14, la chaussure idéale pour tous vos entraînements. Idéales pour améliorer vos courses !
-  Updated: 2026-09-23T06:22:56Z
+  Updated: 2026-12-17T04:33:08Z
   Vendor: GelNext
   Product Type: 
   Availability: Available
@@ -110,7 +110,7 @@
     Availability: Available
     Price: 18 000,00 FCFA XAF
 - [Asics Gel-Kayano 14 - Performance de Course Élevée](https://gelnext.click/products/asics-gel-kayano-17): Découvrez les Asics Gel-Kayano 14 pour un confort et une performance inégalés. Idéales pour réduire les blessures et optimiser chaque foulée.
-  Updated: 2026-08-15T03:46:51Z
+  Updated: 2026-12-17T04:33:08Z
   Vendor: GelNext
   Product Type: 
   Availability: Available
@@ -143,7 +143,7 @@
     Availability: Available
     Price: 18 000,00 FCFA XAF
 - [Asics Kayano 14 : confort et style rétro au quotidien](https://gelnext.click/products/asics-gel-kayano-18): Adoptez les Asics Kayano 14 : une sneaker au design rétro et sportif, pensée pour accompagner vos journées avec confort et compléter facilement vos tenues.
-  Updated: 2026-11-16T02:11:52Z
+  Updated: 2026-12-17T04:33:08Z
   Vendor: GelNext
   Product Type: 
   Availability: Available
@@ -176,7 +176,7 @@
     Availability: Available
     Price: 18 000,00 FCFA XAF
 - [asics kayano 14 : confort et style rétro au quotidien](https://gelnext.click/products/asics-gel-kayano-19): Découvrez les asics kayano 14 : un style running rétro, un amorti confortable et un maintien agréable pour accompagner vos journées actives.
-  Updated: 2026-11-16T02:12:39Z
+  Updated: 2026-12-17T04:33:09Z
   Vendor: GelNext
   Product Type: 
   Availability: Available
@@ -209,7 +209,7 @@
     Availability: Available
     Price: 18 000,00 FCFA XAF
 - [Asics Kayano 14 : baskets rétro confortables au quotidien](https://gelnext.click/products/asics-gel-kayano-20): Découvrez les Asics Kayano 14 : des sneakers au style rétro-running, pensées pour un confort agréable et des tenues urbaines faciles à composer.
-  Updated: 2026-11-16T02:13:19Z
+  Updated: 2026-12-17T04:33:09Z
   Vendor: GelNext
   Product Type: 
   Availability: Available
@@ -242,7 +242,7 @@
     Availability: Available
     Price: 18 000,00 FCFA XAF
 - [asics gel nyc : confort et style rétro au quotidien](https://gelnext.click/products/asics-gel-nyc): Découvrez les asics gel nyc : une silhouette rétro inspirée du running, facile à porter et pensée pour accompagner vos journées avec style et confort.
-  Updated: 2026-11-16T02:17:40Z
+  Updated: 2026-12-17T04:33:09Z
   Vendor: GelNext
   Product Type: 
   Availability: Available
@@ -275,7 +275,7 @@
     Availability: Available
     Price: 18 000,00 FCFA XAF
 - [asics gel nyc : confort et style urbain au quotidien](https://gelnext.click/products/asics-gel-nyc-1): Découvrez les asics gel nyc : une sneaker au style running urbain, pensée pour offrir un confort agréable et accompagner vos tenues au quotidien.
-  Updated: 2026-11-16T02:19:01Z
+  Updated: 2026-12-17T04:33:09Z
   Vendor: GelNext
   Product Type: 
   Availability: Available
@@ -308,7 +308,7 @@
     Availability: Available
     Price: 18 000,00 FCFA XAF
 - [asics gel nyc : confort et style au quotidien | ASICS](https://gelnext.click/products/asics-gel-nyc-2): Découvrez les asics gel nyc : un design rétro revisité, la technologie GEL™ pour un amorti confortable et un style polyvalent, idéal au quotidien.
-  Updated: 2026-11-16T02:21:22Z
+  Updated: 2026-12-17T04:33:10Z
   Vendor: GelNext
   Product Type: 
   Availability: Available
@@ -341,7 +341,7 @@
     Availability: Available
     Price: 18 000,00 FCFA XAF
 - [asics gel nyc : sneaker urbaine et confort au quotidien](https://gelnext.click/products/asics-gel-nyc-3): Découvrez les asics gel nyc : une sneaker au style urbain inspiré du running, avec un amorti confortable pour vous accompagner au quotidien.
-  Updated: 2026-11-16T02:21:46Z
+  Updated: 2026-12-17T04:33:10Z
   Vendor: GelNext
   Product Type: 
   Availability: Available
@@ -374,7 +374,7 @@
     Availability: Available
     Price: 18 000,00 FCFA XAF
 - [Asics gel-NYC](https://gelnext.click/products/asics-gel-nyc-4)
-  Updated: 2026-08-04T01:25:17Z
+  Updated: 2026-12-17T04:33:11Z
   Vendor: GelNext
   Product Type: 
   Availability: Available
@@ -407,7 +407,7 @@
     Availability: Available
     Price: 18 000,00 FCFA XAF
 - [Saucony omni 9](https://gelnext.click/products/saucony-omni-9)
-  Updated: 2026-09-11T10:59:26Z
+  Updated: 2026-12-17T04:33:11Z
   Vendor: GelNext
   Product Type: 
   Availability: Available
@@ -440,106 +440,106 @@
     Availability: Available
     Price: 20 000,00 FCFA XAF
 - [Prada cup](https://gelnext.click/products/prada-cup)
-  Updated: 2026-11-29T17:06:42Z
+  Updated: 2026-12-20T23:30:11Z
   Vendor: GelNext
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1001/2367/2858/files/Captured_ecran_14-12-2025_19150_www.prada.com.jpg?v=1789943858
   - [37](https://gelnext.click/products/prada-cup?variant=52385217806618)
     Availability: Available
-    Price: 30 000,00 FCFA XAF
+    Price: 26 400,00 FCFA XAF
   - [38](https://gelnext.click/products/prada-cup?variant=52385217839386)
     Availability: Available
-    Price: 30 000,00 FCFA XAF
+    Price: 26 400,00 FCFA XAF
   - [39](https://gelnext.click/products/prada-cup?variant=52385217872154)
     Availability: Available
-    Price: 30 000,00 FCFA XAF
+    Price: 26 400,00 FCFA XAF
   - [40](https://gelnext.click/products/prada-cup?variant=52385217904922)
     Availability: Available
-    Price: 30 000,00 FCFA XAF
+    Price: 26 400,00 FCFA XAF
   - [41](https://gelnext.click/products/prada-cup?variant=52385217937690)
     Availability: Available
-    Price: 30 000,00 FCFA XAF
+    Price: 26 400,00 FCFA XAF
   - [42](https://gelnext.click/products/prada-cup?variant=52385217970458)
     Availability: Available
-    Price: 30 000,00 FCFA XAF
+    Price: 26 400,00 FCFA XAF
   - [43](https://gelnext.click/products/prada-cup?variant=52385218003226)
     Availability: Available
-    Price: 30 000,00 FCFA XAF
+    Price: 26 400,00 FCFA XAF
   - [44](https://gelnext.click/products/prada-cup?variant=52385218035994)
     Availability: Available
-    Price: 30 000,00 FCFA XAF
+    Price: 26 400,00 FCFA XAF
   - [45](https://gelnext.click/products/prada-cup?variant=52385218068762)
     Availability: Available
-    Price: 30 000,00 FCFA XAF
+    Price: 26 400,00 FCFA XAF
 - [Prada cup](https://gelnext.click/products/prada-cup-1)
-  Updated: 2026-11-29T17:05:56Z
+  Updated: 2026-12-20T23:27:39Z
   Vendor: GelNext
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1001/2367/2858/files/Captured_ecran_14-12-2025_19216_www.prada.com.jpg?v=1789943805
   - [37](https://gelnext.click/products/prada-cup-1?variant=52385224982810)
     Availability: Available
-    Price: 30 000,00 FCFA XAF
+    Price: 26 400,00 FCFA XAF
   - [38](https://gelnext.click/products/prada-cup-1?variant=52385225015578)
     Availability: Available
-    Price: 30 000,00 FCFA XAF
+    Price: 26 400,00 FCFA XAF
   - [39](https://gelnext.click/products/prada-cup-1?variant=52385225048346)
     Availability: Available
-    Price: 30 000,00 FCFA XAF
+    Price: 26 400,00 FCFA XAF
   - [40](https://gelnext.click/products/prada-cup-1?variant=52385225081114)
     Availability: Available
-    Price: 30 000,00 FCFA XAF
+    Price: 26 400,00 FCFA XAF
   - [41](https://gelnext.click/products/prada-cup-1?variant=52385225113882)
     Availability: Available
-    Price: 30 000,00 FCFA XAF
+    Price: 26 400,00 FCFA XAF
   - [42](https://gelnext.click/products/prada-cup-1?variant=52385225146650)
     Availability: Available
-    Price: 30 000,00 FCFA XAF
+    Price: 26 400,00 FCFA XAF
   - [43](https://gelnext.click/products/prada-cup-1?variant=52385225179418)
     Availability: Available
-    Price: 30 000,00 FCFA XAF
+    Price: 26 400,00 FCFA XAF
   - [44](https://gelnext.click/products/prada-cup-1?variant=52385225212186)
     Availability: Available
-    Price: 30 000,00 FCFA XAF
+    Price: 26 400,00 FCFA XAF
   - [45](https://gelnext.click/products/prada-cup-1?variant=52385225244954)
     Availability: Available
-    Price: 30 000,00 FCFA XAF
+    Price: 26 400,00 FCFA XAF
 - [Prada cup](https://gelnext.click/products/prada-cup-2)
-  Updated: 2026-11-29T17:08:09Z
+  Updated: 2026-12-20T23:26:38Z
   Vendor: GelNext
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1001/2367/2858/files/Capture_d_ecran_14-12-2025_191652_www.prada.com.jpg?v=1789944037
   - [37](https://gelnext.click/products/prada-cup-2?variant=52385229963546)
     Availability: Available
-    Price: 30 000,00 FCFA XAF
+    Price: 26 400,00 FCFA XAF
   - [38](https://gelnext.click/products/prada-cup-2?variant=52385229996314)
     Availability: Available
-    Price: 30 000,00 FCFA XAF
+    Price: 26 400,00 FCFA XAF
   - [39](https://gelnext.click/products/prada-cup-2?variant=52385230029082)
     Availability: Available
-    Price: 30 000,00 FCFA XAF
+    Price: 26 400,00 FCFA XAF
   - [40](https://gelnext.click/products/prada-cup-2?variant=52385230061850)
     Availability: Available
-    Price: 30 000,00 FCFA XAF
+    Price: 26 400,00 FCFA XAF
   - [41](https://gelnext.click/products/prada-cup-2?variant=52385230094618)
     Availability: Available
-    Price: 30 000,00 FCFA XAF
+    Price: 26 400,00 FCFA XAF
   - [42](https://gelnext.click/products/prada-cup-2?variant=52385230127386)
     Availability: Available
-    Price: 30 000,00 FCFA XAF
+    Price: 26 400,00 FCFA XAF
   - [43](https://gelnext.click/products/prada-cup-2?variant=52385230160154)
     Availability: Available
-    Price: 30 000,00 FCFA XAF
+    Price: 26 400,00 FCFA XAF
   - [44](https://gelnext.click/products/prada-cup-2?variant=52385230192922)
     Availability: Available
-    Price: 30 000,00 FCFA XAF
+    Price: 26 400,00 FCFA XAF
   - [45](https://gelnext.click/products/prada-cup-2?variant=52385230225690)
     Availability: Available
-    Price: 30 000,00 FCFA XAF
+    Price: 26 400,00 FCFA XAF
 - [New balance 530](https://gelnext.click/products/new-balance-530)
-  Updated: 2026-09-30T20:47:56Z
+  Updated: 2026-12-17T04:33:12Z
   Vendor: GelNext
   Product Type: 
   Availability: Available
@@ -572,7 +572,7 @@
     Availability: Available
     Price: 12 000,00 FCFA XAF
 - [New balance 1906R](https://gelnext.click/products/new-balnce-1906r)
-  Updated: 2026-09-24T08:12:13Z
+  Updated: 2026-12-17T04:33:13Z
   Vendor: GelNext
   Product Type: 
   Availability: Available
@@ -605,7 +605,7 @@
     Availability: Available
     Price: 16 000,00 FCFA XAF
 - [New balance 740](https://gelnext.click/products/new-balance-740)
-  Updated: 2026-09-24T07:39:34Z
+  Updated: 2026-12-17T04:33:13Z
   Vendor: GelNext
   Product Type: 
   Availability: Available
@@ -638,7 +638,7 @@
     Availability: Available
     Price: 16 500,00 FCFA XAF
 - [Nike P-6000](https://gelnext.click/products/nike-p-6000)
-  Updated: 2026-09-19T11:22:56Z
+  Updated: 2026-12-17T04:33:13Z
   Vendor: GelNext
   Product Type: 
   Availability: Available
@@ -671,7 +671,7 @@
     Availability: Available
     Price: 16 000,00 FCFA XAF
 - [Nike P-6000](https://gelnext.click/products/nike-p-6001)
-  Updated: 2026-08-04T01:36:51Z
+  Updated: 2026-12-17T04:33:13Z
   Vendor: GelNext
   Product Type: 
   Availability: Available
@@ -704,25 +704,25 @@
     Availability: Available
     Price: 16 000,00 FCFA XAF
 - [Nike P-6000](https://gelnext.click/products/nike-p-6002)
-  Updated: 2026-08-04T01:38:02Z
+  Updated: 2026-12-18T12:37:27Z
   Vendor: GelNext
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1001/2367/2858/files/Shoes-1-1-aa364.jpg?v=1785807434
   - [37](https://gelnext.click/products/nike-p-6002?variant=52385409564954)
-    Availability: Available
+    Availability: Not Available
     Price: 16 000,00 FCFA XAF
   - [38](https://gelnext.click/products/nike-p-6002?variant=52385409597722)
-    Availability: Available
+    Availability: Not Available
     Price: 16 000,00 FCFA XAF
   - [39](https://gelnext.click/products/nike-p-6002?variant=52385409630490)
-    Availability: Available
+    Availability: Not Available
     Price: 16 000,00 FCFA XAF
   - [40](https://gelnext.click/products/nike-p-6002?variant=52385409663258)
-    Availability: Available
+    Availability: Not Available
     Price: 16 000,00 FCFA XAF
   - [41](https://gelnext.click/products/nike-p-6002?variant=52385409696026)
-    Availability: Available
+    Availability: Not Available
     Price: 16 000,00 FCFA XAF
   - [42](https://gelnext.click/products/nike-p-6002?variant=52385409728794)
     Availability: Available
@@ -737,7 +737,7 @@
     Availability: Available
     Price: 16 000,00 FCFA XAF
 - [Nike P-6000](https://gelnext.click/products/nike-p-6003)
-  Updated: 2026-08-04T01:39:25Z
+  Updated: 2026-12-17T04:33:14Z
   Vendor: GelNext
   Product Type: 
   Availability: Available
@@ -770,172 +770,172 @@
     Availability: Available
     Price: 16 000,00 FCFA XAF
 - [Birkenstock boston](https://gelnext.click/products/birkenstock-boston)
-  Updated: 2026-10-16T19:09:37Z
+  Updated: 2026-12-20T23:40:21Z
   Vendor: GelNext
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1001/2367/2858/files/Captured_ecran_23-6-2026_22851_www.birkenstock.com.jpg?v=1785807589
   - [37](https://gelnext.click/products/birkenstock-boston?variant=52385493287194)
     Availability: Available
-    Price: 25 000,00 FCFA XAF
+    Price: 21 500,00 FCFA XAF
   - [38](https://gelnext.click/products/birkenstock-boston?variant=52385493319962)
     Availability: Available
-    Price: 25 000,00 FCFA XAF
+    Price: 21 500,00 FCFA XAF
   - [39](https://gelnext.click/products/birkenstock-boston?variant=52385493352730)
     Availability: Available
-    Price: 25 000,00 FCFA XAF
+    Price: 21 500,00 FCFA XAF
   - [40](https://gelnext.click/products/birkenstock-boston?variant=52385493385498)
     Availability: Available
-    Price: 25 000,00 FCFA XAF
+    Price: 21 500,00 FCFA XAF
   - [41](https://gelnext.click/products/birkenstock-boston?variant=52385493418266)
     Availability: Available
-    Price: 25 000,00 FCFA XAF
+    Price: 21 500,00 FCFA XAF
   - [42](https://gelnext.click/products/birkenstock-boston?variant=52385493451034)
     Availability: Available
-    Price: 25 000,00 FCFA XAF
+    Price: 21 500,00 FCFA XAF
   - [43](https://gelnext.click/products/birkenstock-boston?variant=52385493483802)
     Availability: Available
-    Price: 25 000,00 FCFA XAF
+    Price: 21 500,00 FCFA XAF
   - [44](https://gelnext.click/products/birkenstock-boston?variant=52385493516570)
     Availability: Available
-    Price: 25 000,00 FCFA XAF
+    Price: 21 500,00 FCFA XAF
   - [45](https://gelnext.click/products/birkenstock-boston?variant=52385493549338)
     Availability: Available
-    Price: 25 000,00 FCFA XAF
+    Price: 21 500,00 FCFA XAF
 - [Birkenstock boston](https://gelnext.click/products/birkenstock-boston-1)
-  Updated: 2026-10-16T19:09:37Z
+  Updated: 2026-12-20T23:39:39Z
   Vendor: GelNext
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1001/2367/2858/files/Captured_ecran_23-6-2026_23213_www.birkenstock.com.jpg?v=1785807664
   - [37](https://gelnext.click/products/birkenstock-boston-1?variant=52385500954906)
     Availability: Available
-    Price: 25 000,00 FCFA XAF
+    Price: 21 500,00 FCFA XAF
   - [38](https://gelnext.click/products/birkenstock-boston-1?variant=52385500987674)
     Availability: Available
-    Price: 25 000,00 FCFA XAF
+    Price: 21 500,00 FCFA XAF
   - [39](https://gelnext.click/products/birkenstock-boston-1?variant=52385501020442)
     Availability: Available
-    Price: 25 000,00 FCFA XAF
+    Price: 21 500,00 FCFA XAF
   - [40](https://gelnext.click/products/birkenstock-boston-1?variant=52385501053210)
     Availability: Available
-    Price: 25 000,00 FCFA XAF
+    Price: 21 500,00 FCFA XAF
   - [41](https://gelnext.click/products/birkenstock-boston-1?variant=52385501085978)
     Availability: Available
-    Price: 25 000,00 FCFA XAF
+    Price: 21 500,00 FCFA XAF
   - [42](https://gelnext.click/products/birkenstock-boston-1?variant=52385501118746)
     Availability: Available
-    Price: 25 000,00 FCFA XAF
+    Price: 21 500,00 FCFA XAF
   - [43](https://gelnext.click/products/birkenstock-boston-1?variant=52385501151514)
     Availability: Available
-    Price: 25 000,00 FCFA XAF
+    Price: 21 500,00 FCFA XAF
   - [44](https://gelnext.click/products/birkenstock-boston-1?variant=52385501184282)
     Availability: Available
-    Price: 25 000,00 FCFA XAF
+    Price: 21 500,00 FCFA XAF
   - [45](https://gelnext.click/products/birkenstock-boston-1?variant=52385501217050)
     Availability: Available
-    Price: 25 000,00 FCFA XAF
+    Price: 21 500,00 FCFA XAF
 - [Birkenstock boston](https://gelnext.click/products/birkenstock-boston-2)
-  Updated: 2026-10-16T19:09:37Z
+  Updated: 2026-12-20T23:38:52Z
   Vendor: GelNext
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1001/2367/2858/files/Captured_ecran_23-6-2026_23014_www.birkenstock.com.jpg?v=1785807739
   - [37](https://gelnext.click/products/birkenstock-boston-2?variant=52385513767194)
     Availability: Available
-    Price: 25 000,00 FCFA XAF
+    Price: 21 500,00 FCFA XAF
   - [38](https://gelnext.click/products/birkenstock-boston-2?variant=52385513799962)
     Availability: Available
-    Price: 25 000,00 FCFA XAF
+    Price: 21 500,00 FCFA XAF
   - [39](https://gelnext.click/products/birkenstock-boston-2?variant=52385513832730)
     Availability: Available
-    Price: 25 000,00 FCFA XAF
+    Price: 21 500,00 FCFA XAF
   - [40](https://gelnext.click/products/birkenstock-boston-2?variant=52385513865498)
     Availability: Available
-    Price: 25 000,00 FCFA XAF
+    Price: 21 500,00 FCFA XAF
   - [41](https://gelnext.click/products/birkenstock-boston-2?variant=52385513898266)
     Availability: Available
-    Price: 25 000,00 FCFA XAF
+    Price: 21 500,00 FCFA XAF
   - [42](https://gelnext.click/products/birkenstock-boston-2?variant=52385513931034)
     Availability: Available
-    Price: 25 000,00 FCFA XAF
+    Price: 21 500,00 FCFA XAF
   - [43](https://gelnext.click/products/birkenstock-boston-2?variant=52385513963802)
     Availability: Available
-    Price: 25 000,00 FCFA XAF
+    Price: 21 500,00 FCFA XAF
   - [44](https://gelnext.click/products/birkenstock-boston-2?variant=52385513996570)
     Availability: Available
-    Price: 25 000,00 FCFA XAF
+    Price: 21 500,00 FCFA XAF
   - [45](https://gelnext.click/products/birkenstock-boston-2?variant=52385514029338)
     Availability: Available
-    Price: 25 000,00 FCFA XAF
+    Price: 21 500,00 FCFA XAF
 - [Birkenstock boston](https://gelnext.click/products/birkenstock-boston-3)
-  Updated: 2026-10-30T01:19:55Z
+  Updated: 2026-12-20T23:37:53Z
   Vendor: GelNext
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1001/2367/2858/files/Captured_ecran_23-6-2026_23119_www.birkenstock.com.jpg?v=1785807816
   - [37](https://gelnext.click/products/birkenstock-boston-3?variant=52385529331994)
     Availability: Available
-    Price: 25 000,00 FCFA XAF
+    Price: 21 500,00 FCFA XAF
   - [38](https://gelnext.click/products/birkenstock-boston-3?variant=52385529364762)
     Availability: Available
-    Price: 25 000,00 FCFA XAF
+    Price: 21 500,00 FCFA XAF
   - [39](https://gelnext.click/products/birkenstock-boston-3?variant=52385529397530)
     Availability: Available
-    Price: 25 000,00 FCFA XAF
+    Price: 21 500,00 FCFA XAF
   - [40](https://gelnext.click/products/birkenstock-boston-3?variant=52385529430298)
     Availability: Available
-    Price: 25 000,00 FCFA XAF
+    Price: 21 500,00 FCFA XAF
   - [41](https://gelnext.click/products/birkenstock-boston-3?variant=52385529463066)
     Availability: Available
-    Price: 25 000,00 FCFA XAF
+    Price: 21 500,00 FCFA XAF
   - [42](https://gelnext.click/products/birkenstock-boston-3?variant=52385529495834)
     Availability: Available
-    Price: 25 000,00 FCFA XAF
+    Price: 21 500,00 FCFA XAF
   - [43](https://gelnext.click/products/birkenstock-boston-3?variant=52385529528602)
     Availability: Available
-    Price: 25 000,00 FCFA XAF
+    Price: 21 500,00 FCFA XAF
   - [44](https://gelnext.click/products/birkenstock-boston-3?variant=52385529561370)
     Availability: Available
-    Price: 25 000,00 FCFA XAF
+    Price: 21 500,00 FCFA XAF
   - [45](https://gelnext.click/products/birkenstock-boston-3?variant=52385529594138)
     Availability: Available
-    Price: 25 000,00 FCFA XAF
+    Price: 21 500,00 FCFA XAF
 - [Birkenstock boston](https://gelnext.click/products/birkenstock-boston-4)
-  Updated: 2026-10-16T19:09:37Z
+  Updated: 2026-12-20T23:35:48Z
   Vendor: GelNext
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1001/2367/2858/files/1723559314-80475600.jpg?v=1785807890
   - [37](https://gelnext.click/products/birkenstock-boston-4?variant=52385573568794)
     Availability: Available
-    Price: 25 000,00 FCFA XAF
+    Price: 21 500,00 FCFA XAF
   - [38](https://gelnext.click/products/birkenstock-boston-4?variant=52385573601562)
     Availability: Available
-    Price: 25 000,00 FCFA XAF
+    Price: 21 500,00 FCFA XAF
   - [39](https://gelnext.click/products/birkenstock-boston-4?variant=52385573634330)
     Availability: Available
-    Price: 25 000,00 FCFA XAF
+    Price: 21 500,00 FCFA XAF
   - [40](https://gelnext.click/products/birkenstock-boston-4?variant=52385573667098)
     Availability: Available
-    Price: 25 000,00 FCFA XAF
+    Price: 21 500,00 FCFA XAF
   - [41](https://gelnext.click/products/birkenstock-boston-4?variant=52385573699866)
     Availability: Available
-    Price: 25 000,00 FCFA XAF
+    Price: 21 500,00 FCFA XAF
   - [42](https://gelnext.click/products/birkenstock-boston-4?variant=52385573732634)
     Availability: Available
-    Price: 25 000,00 FCFA XAF
+    Price: 21 500,00 FCFA XAF
   - [43](https://gelnext.click/products/birkenstock-boston-4?variant=52385573765402)
     Availability: Available
-    Price: 25 000,00 FCFA XAF
+    Price: 21 500,00 FCFA XAF
   - [44](https://gelnext.click/products/birkenstock-boston-4?variant=52385573798170)
     Availability: Available
-    Price: 25 000,00 FCFA XAF
+    Price: 21 500,00 FCFA XAF
   - [45](https://gelnext.click/products/birkenstock-boston-4?variant=52385573830938)
     Availability: Available
-    Price: 25 000,00 FCFA XAF
+    Price: 21 500,00 FCFA XAF
 - [New balance 740 vintage grey blue](https://gelnext.click/products/new-balance-740-vintage-grey-blue)
-  Updated: 2026-08-08T18:42:23Z
+  Updated: 2026-12-17T04:33:16Z
   Vendor: GelNext
   Product Type: 
   Availability: Available
@@ -968,7 +968,7 @@
     Availability: Available
     Price: 17 000,00 FCFA XAF
 - [Maillot Afrique-Sud](https://gelnext.click/products/maillot-afrique-sud)
-  Updated: 2026-08-04T01:46:42Z
+  Updated: 2026-12-17T04:33:16Z
   Vendor: GelNext
   Product Type: 
   Availability: Available
@@ -992,7 +992,7 @@
     Availability: Available
     Price: 10 000,00 FCFA XAF
 - [Maillot Côte-d'Ivoire](https://gelnext.click/products/maillot-cote-divoire)
-  Updated: 2026-08-04T01:47:11Z
+  Updated: 2026-12-17T04:33:17Z
   Vendor: GelNext
   Product Type: 
   Availability: Available
@@ -1016,7 +1016,7 @@
     Availability: Available
     Price: 10 000,00 FCFA XAF
 - [Maillot Argentine](https://gelnext.click/products/maillot-argentine)
-  Updated: 2026-08-04T01:48:07Z
+  Updated: 2026-12-17T04:33:17Z
   Vendor: GelNext
   Product Type: 
   Availability: Available
@@ -1040,7 +1040,7 @@
     Availability: Available
     Price: 10 000,00 FCFA XAF
 - [Maillot France](https://gelnext.click/products/maillot-france)
-  Updated: 2026-08-04T01:48:31Z
+  Updated: 2026-12-17T04:33:17Z
   Vendor: GelNext
   Product Type: 
   Availability: Available
@@ -1064,7 +1064,7 @@
     Availability: Available
     Price: 10 000,00 FCFA XAF
 - [Maillot République Démocratique du Congo](https://gelnext.click/products/maillot-republique-democratique-du-congo)
-  Updated: 2026-08-04T01:49:03Z
+  Updated: 2026-12-17T04:33:18Z
   Vendor: GelNext
   Product Type: 
   Availability: Available
@@ -1088,7 +1088,7 @@
     Availability: Available
     Price: 10 000,00 FCFA XAF
 - [Maillot Algerie](https://gelnext.click/products/maillot-algerie)
-  Updated: 2026-08-04T01:49:27Z
+  Updated: 2026-12-17T04:33:18Z
   Vendor: GelNext
   Product Type: 
   Availability: Available
@@ -1112,7 +1112,7 @@
     Availability: Available
     Price: 10 000,00 FCFA XAF
 - [Maillot Maroc](https://gelnext.click/products/maillot-maroc)
-  Updated: 2026-08-04T01:49:59Z
+  Updated: 2026-12-17T04:33:18Z
   Vendor: GelNext
   Product Type: 
   Availability: Available
@@ -1136,7 +1136,7 @@
     Availability: Available
     Price: 10 000,00 FCFA XAF
 - [Maillot Cap-vert](https://gelnext.click/products/maillot-cap-vert)
-  Updated: 2026-08-08T18:42:24Z
+  Updated: 2026-12-17T04:33:19Z
   Vendor: GelNext
   Product Type: 
   Availability: Available
@@ -1160,7 +1160,7 @@
     Availability: Available
     Price: 10 000,00 FCFA XAF
 - [Maillot Ghana](https://gelnext.click/products/maillot-ghana)
-  Updated: 2026-08-04T01:51:02Z
+  Updated: 2026-12-17T04:33:19Z
   Vendor: GelNext
   Product Type: 
   Availability: Available
@@ -1184,7 +1184,7 @@
     Availability: Available
     Price: 10 000,00 FCFA XAF
 - [Maillot Etats-Unis](https://gelnext.click/products/maillot-etats-unis)
-  Updated: 2026-08-04T01:51:24Z
+  Updated: 2026-12-17T04:33:19Z
   Vendor: GelNext
   Product Type: 
   Availability: Available
@@ -1208,7 +1208,7 @@
     Availability: Available
     Price: 10 000,00 FCFA XAF
 - [Maillot Mexique](https://gelnext.click/products/maillot-mexique)
-  Updated: 2026-08-08T18:42:24Z
+  Updated: 2026-12-17T04:33:20Z
   Vendor: GelNext
   Product Type: 
   Availability: Available
@@ -1232,7 +1232,7 @@
     Availability: Available
     Price: 10 000,00 FCFA XAF
 - [Maillot Canada](https://gelnext.click/products/maillot-canada)
-  Updated: 2026-08-08T18:42:25Z
+  Updated: 2026-12-17T04:33:20Z
   Vendor: GelNext
   Product Type: 
   Availability: Available
@@ -1256,7 +1256,7 @@
     Availability: Available
     Price: 10 000,00 FCFA XAF
 - [Maillot Sénégal](https://gelnext.click/products/maillot-senegal)
-  Updated: 2026-08-04T01:52:41Z
+  Updated: 2026-12-17T04:33:20Z
   Vendor: GelNext
   Product Type: 
   Availability: Available
@@ -1280,7 +1280,7 @@
     Availability: Available
     Price: 10 000,00 FCFA XAF
 - [Maillot Brésil](https://gelnext.click/products/maillot-bresil)
-  Updated: 2026-08-04T01:53:11Z
+  Updated: 2026-12-17T04:33:21Z
   Vendor: GelNext
   Product Type: 
   Availability: Available
@@ -1304,7 +1304,7 @@
     Availability: Available
     Price: 10 000,00 FCFA XAF
 - [Maillot Equateur](https://gelnext.click/products/maillot-equateur)
-  Updated: 2026-08-04T01:53:38Z
+  Updated: 2026-12-17T04:33:21Z
   Vendor: GelNext
   Product Type: 
   Availability: Available
@@ -1328,7 +1328,7 @@
     Availability: Available
     Price: 10 000,00 FCFA XAF
 - [Maillot Nouvelle-Zélande](https://gelnext.click/products/maillot-nouvelle-zelande)
-  Updated: 2026-08-04T01:54:07Z
+  Updated: 2026-12-17T04:33:21Z
   Vendor: GelNext
   Product Type: 
   Availability: Available
@@ -1352,7 +1352,7 @@
     Availability: Available
     Price: 10 000,00 FCFA XAF
 - [Maillot Australie](https://gelnext.click/products/maillot-australie)
-  Updated: 2026-08-08T18:42:25Z
+  Updated: 2026-12-17T04:33:21Z
   Vendor: GelNext
   Product Type: 
   Availability: Available
@@ -1376,7 +1376,7 @@
     Availability: Available
     Price: 10 000,00 FCFA XAF
 - [Maillot Angleterre](https://gelnext.click/products/maillot-ouzbekistan)
-  Updated: 2026-08-04T01:57:50Z
+  Updated: 2026-12-17T04:33:22Z
   Vendor: GelNext
   Product Type: 
   Availability: Available
@@ -1400,7 +1400,7 @@
     Availability: Available
     Price: 10 000,00 FCFA XAF
 - [Maillot Egypte](https://gelnext.click/products/maillot-egyote)
-  Updated: 2026-08-04T01:55:27Z
+  Updated: 2026-12-17T04:33:22Z
   Vendor: GelNext
   Product Type: 
   Availability: Available
@@ -1424,7 +1424,7 @@
     Availability: Available
     Price: 11 000,00 FCFA XAF
 - [Maillot Portugal](https://gelnext.click/products/maillot-portugal)
-  Updated: 2026-08-04T01:55:59Z
+  Updated: 2026-12-17T04:33:22Z
   Vendor: GelNext
   Product Type: 
   Availability: Available
@@ -1448,7 +1448,7 @@
     Availability: Available
     Price: 10 000,00 FCFA XAF
 - [Maillot Croatie](https://gelnext.click/products/maillot-croatie)
-  Updated: 2026-08-04T01:56:26Z
+  Updated: 2026-12-17T04:33:23Z
   Vendor: GelNext
   Product Type: 
   Availability: Available
@@ -1472,7 +1472,7 @@
     Availability: Available
     Price: 10 000,00 FCFA XAF
 - [Maillot Allemagne](https://gelnext.click/products/maillot-allemagne)
-  Updated: 2026-08-04T01:56:56Z
+  Updated: 2026-12-17T04:33:23Z
   Vendor: GelNext
   Product Type: 
   Availability: Available
@@ -1496,7 +1496,7 @@
     Availability: Available
     Price: 10 000,00 FCFA XAF
 - [Maillot Espagne](https://gelnext.click/products/maillot-espagne)
-  Updated: 2026-08-04T01:57:26Z
+  Updated: 2026-12-17T04:33:23Z
   Vendor: GelNext
   Product Type: 
   Availability: Available
@@ -1520,7 +1520,7 @@
     Availability: Available
     Price: 10 000,00 FCFA XAF
 - [Maillot Belgique](https://gelnext.click/products/maillot-belgique)
-  Updated: 2026-08-08T18:42:26Z
+  Updated: 2026-12-17T04:33:24Z
   Vendor: GelNext
   Product Type: 
   Availability: Available
@@ -1544,172 +1544,40 @@
     Availability: Available
     Price: 10 000,00 FCFA XAF
 - [Birkenstock boston](https://gelnext.click/products/birkenstock-boston-5)
-  Updated: 2026-10-16T19:14:15Z
+  Updated: 2026-12-20T23:36:56Z
   Vendor: GelNext
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1001/2367/2858/files/Captured_ecran_25-6-2026_22451_www.birkenstock.com.jpg?v=1785808699
   - [37](https://gelnext.click/products/birkenstock-boston-5?variant=52395567251738)
     Availability: Available
-    Price: 25 000,00 FCFA XAF
+    Price: 21 500,00 FCFA XAF
   - [38](https://gelnext.click/products/birkenstock-boston-5?variant=52395567284506)
     Availability: Available
-    Price: 25 000,00 FCFA XAF
+    Price: 21 500,00 FCFA XAF
   - [39](https://gelnext.click/products/birkenstock-boston-5?variant=52395567317274)
     Availability: Available
-    Price: 25 000,00 FCFA XAF
+    Price: 21 500,00 FCFA XAF
   - [40](https://gelnext.click/products/birkenstock-boston-5?variant=52395567350042)
     Availability: Available
-    Price: 25 000,00 FCFA XAF
+    Price: 21 500,00 FCFA XAF
   - [41](https://gelnext.click/products/birkenstock-boston-5?variant=52395567382810)
     Availability: Available
-    Price: 25 000,00 FCFA XAF
+    Price: 21 500,00 FCFA XAF
   - [42](https://gelnext.click/products/birkenstock-boston-5?variant=52395567415578)
     Availability: Available
-    Price: 25 000,00 FCFA XAF
+    Price: 21 500,00 FCFA XAF
   - [43](https://gelnext.click/products/birkenstock-boston-5?variant=52395567448346)
     Availability: Available
-    Price: 25 000,00 FCFA XAF
+    Price: 21 500,00 FCFA XAF
   - [44](https://gelnext.click/products/birkenstock-boston-5?variant=52395567481114)
     Availability: Available
-    Price: 25 000,00 FCFA XAF
+    Price: 21 500,00 FCFA XAF
   - [45](https://gelnext.click/products/birkenstock-boston-5?variant=52395567513882)
     Availability: Available
-    Price: 25 000,00 FCFA XAF
-- [Birkenstock arizona](https://gelnext.click/products/birkenstock-arizona)
-  Updated: 2026-08-22T22:04:49Z
-  Vendor: GelNext
-  Product Type: 
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/1001/2367/2858/files/Captured_ecran_25-6-2026_22642_www.birkenstock.com.jpg?v=1785808776
-  - [37](https://gelnext.click/products/birkenstock-arizona?variant=52395574853914)
-    Availability: Available
-    Price: 23 500,00 FCFA XAF
-  - [38](https://gelnext.click/products/birkenstock-arizona?variant=52395574886682)
-    Availability: Available
-    Price: 23 500,00 FCFA XAF
-  - [39](https://gelnext.click/products/birkenstock-arizona?variant=52395574919450)
-    Availability: Available
-    Price: 23 500,00 FCFA XAF
-  - [40](https://gelnext.click/products/birkenstock-arizona?variant=52395574952218)
-    Availability: Available
-    Price: 23 500,00 FCFA XAF
-  - [41](https://gelnext.click/products/birkenstock-arizona?variant=52395574984986)
-    Availability: Available
-    Price: 23 500,00 FCFA XAF
-  - [42](https://gelnext.click/products/birkenstock-arizona?variant=52395575017754)
-    Availability: Available
-    Price: 23 500,00 FCFA XAF
-  - [43](https://gelnext.click/products/birkenstock-arizona?variant=52395575050522)
-    Availability: Available
-    Price: 23 500,00 FCFA XAF
-  - [44](https://gelnext.click/products/birkenstock-arizona?variant=52395575083290)
-    Availability: Available
-    Price: 23 500,00 FCFA XAF
-  - [45](https://gelnext.click/products/birkenstock-arizona?variant=52395575116058)
-    Availability: Available
-    Price: 23 500,00 FCFA XAF
-- [Birkenstock arizona](https://gelnext.click/products/birkenstock-arizona-1)
-  Updated: 2026-08-04T02:02:04Z
-  Vendor: GelNext
-  Product Type: 
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/1001/2367/2858/files/Captured_ecran_25-6-2026_222440_www.birkenstock.com.jpg?v=1785808866
-  - [37](https://gelnext.click/products/birkenstock-arizona-1?variant=52395640586522)
-    Availability: Available
-    Price: 23 500,00 FCFA XAF
-  - [38](https://gelnext.click/products/birkenstock-arizona-1?variant=52395640619290)
-    Availability: Available
-    Price: 23 500,00 FCFA XAF
-  - [39](https://gelnext.click/products/birkenstock-arizona-1?variant=52395640652058)
-    Availability: Available
-    Price: 23 500,00 FCFA XAF
-  - [40](https://gelnext.click/products/birkenstock-arizona-1?variant=52395640684826)
-    Availability: Available
-    Price: 23 500,00 FCFA XAF
-  - [41](https://gelnext.click/products/birkenstock-arizona-1?variant=52395640717594)
-    Availability: Available
-    Price: 23 500,00 FCFA XAF
-  - [42](https://gelnext.click/products/birkenstock-arizona-1?variant=52395640750362)
-    Availability: Available
-    Price: 23 500,00 FCFA XAF
-  - [43](https://gelnext.click/products/birkenstock-arizona-1?variant=52395640783130)
-    Availability: Available
-    Price: 23 500,00 FCFA XAF
-  - [44](https://gelnext.click/products/birkenstock-arizona-1?variant=52395640815898)
-    Availability: Available
-    Price: 23 500,00 FCFA XAF
-  - [45](https://gelnext.click/products/birkenstock-arizona-1?variant=52395640848666)
-    Availability: Available
-    Price: 23 500,00 FCFA XAF
-- [Birkenstock arizona](https://gelnext.click/products/birkenstock-arizona-2)
-  Updated: 2026-08-04T02:03:12Z
-  Vendor: GelNext
-  Product Type: 
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/1001/2367/2858/files/Captured_ecran_25-6-2026_222010_www.birkenstock.com.jpg?v=1785808942
-  - [37](https://gelnext.click/products/birkenstock-arizona-2?variant=52395653857562)
-    Availability: Available
-    Price: 23 500,00 FCFA XAF
-  - [38](https://gelnext.click/products/birkenstock-arizona-2?variant=52395653890330)
-    Availability: Available
-    Price: 23 500,00 FCFA XAF
-  - [39](https://gelnext.click/products/birkenstock-arizona-2?variant=52395653923098)
-    Availability: Available
-    Price: 23 500,00 FCFA XAF
-  - [40](https://gelnext.click/products/birkenstock-arizona-2?variant=52395653955866)
-    Availability: Available
-    Price: 23 500,00 FCFA XAF
-  - [41](https://gelnext.click/products/birkenstock-arizona-2?variant=52395653988634)
-    Availability: Available
-    Price: 23 500,00 FCFA XAF
-  - [42](https://gelnext.click/products/birkenstock-arizona-2?variant=52395654021402)
-    Availability: Available
-    Price: 23 500,00 FCFA XAF
-  - [43](https://gelnext.click/products/birkenstock-arizona-2?variant=52395654054170)
-    Availability: Available
-    Price: 23 500,00 FCFA XAF
-  - [44](https://gelnext.click/products/birkenstock-arizona-2?variant=52395654086938)
-    Availability: Available
-    Price: 23 500,00 FCFA XAF
-  - [45](https://gelnext.click/products/birkenstock-arizona-2?variant=52395654119706)
-    Availability: Available
-    Price: 23 500,00 FCFA XAF
-- [Birkenstock arizona](https://gelnext.click/products/birkenstock-arizona-3)
-  Updated: 2026-08-17T20:58:06Z
-  Vendor: GelNext
-  Product Type: 
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/1001/2367/2858/files/Captured_ecran_25-6-2026_221855_www.birkenstock.com.jpg?v=1785809016
-  - [37](https://gelnext.click/products/birkenstock-arizona-3?variant=52395698159898)
-    Availability: Available
-    Price: 23 500,00 FCFA XAF
-  - [38](https://gelnext.click/products/birkenstock-arizona-3?variant=52395698192666)
-    Availability: Available
-    Price: 23 500,00 FCFA XAF
-  - [39](https://gelnext.click/products/birkenstock-arizona-3?variant=52395698225434)
-    Availability: Available
-    Price: 23 500,00 FCFA XAF
-  - [40](https://gelnext.click/products/birkenstock-arizona-3?variant=52395698258202)
-    Availability: Available
-    Price: 23 500,00 FCFA XAF
-  - [41](https://gelnext.click/products/birkenstock-arizona-3?variant=52395698290970)
-    Availability: Available
-    Price: 23 500,00 FCFA XAF
-  - [42](https://gelnext.click/products/birkenstock-arizona-3?variant=52395698323738)
-    Availability: Available
-    Price: 23 500,00 FCFA XAF
-  - [43](https://gelnext.click/products/birkenstock-arizona-3?variant=52395698356506)
-    Availability: Available
-    Price: 23 500,00 FCFA XAF
-  - [44](https://gelnext.click/products/birkenstock-arizona-3?variant=52395698389274)
-    Availability: Available
-    Price: 23 500,00 FCFA XAF
-  - [45](https://gelnext.click/products/birkenstock-arizona-3?variant=52395698422042)
-    Availability: Available
-    Price: 23 500,00 FCFA XAF
+    Price: 21 500,00 FCFA XAF
 - [Nike air force 1](https://gelnext.click/products/nike-air-force-1)
-  Updated: 2026-08-04T02:05:58Z
+  Updated: 2026-12-17T04:33:25Z
   Vendor: GelNext
   Product Type: 
   Availability: Available
@@ -1742,7 +1610,7 @@
     Availability: Available
     Price: 13 000,00 FCFA XAF
 - [Nike air force 1](https://gelnext.click/products/nike-air-force-2)
-  Updated: 2026-12-11T07:31:06Z
+  Updated: 2026-12-17T04:33:26Z
   Vendor: GelNext
   Product Type: 
   Availability: Available
@@ -1775,7 +1643,7 @@
     Availability: Available
     Price: 13 000,00 FCFA XAF
 - [Nike air force 1](https://gelnext.click/products/nike-air-force-3)
-  Updated: 2026-10-19T19:06:00Z
+  Updated: 2026-12-17T04:33:26Z
   Vendor: GelNext
   Product Type: 
   Availability: Available
@@ -1808,7 +1676,7 @@
     Availability: Available
     Price: 13 000,00 FCFA XAF
 - [Nike air max plus](https://gelnext.click/products/nike-air-max-plus)
-  Updated: 2026-08-04T02:09:36Z
+  Updated: 2026-12-17T04:33:26Z
   Vendor: GelNext
   Product Type: 
   Availability: Available
@@ -1841,7 +1709,7 @@
     Availability: Available
     Price: 13 000,00 FCFA XAF
 - [Nike air max plus](https://gelnext.click/products/nike-air-max-plus-1)
-  Updated: 2026-08-04T02:11:59Z
+  Updated: 2026-12-17T04:33:26Z
   Vendor: GelNext
   Product Type: 
   Availability: Available
@@ -1874,7 +1742,7 @@
     Availability: Available
     Price: 13 000,00 FCFA XAF
 - [Nike air max plus](https://gelnext.click/products/nike-air-max-plus-2)
-  Updated: 2026-08-04T02:13:15Z
+  Updated: 2026-12-17T04:33:27Z
   Vendor: GelNext
   Product Type: 
   Availability: Available
@@ -1907,7 +1775,7 @@
     Availability: Available
     Price: 13 000,00 FCFA XAF
 - [Nike air max plus](https://gelnext.click/products/nike-air-max-plus-3)
-  Updated: 2026-08-04T02:14:28Z
+  Updated: 2026-12-17T04:33:27Z
   Vendor: GelNext
   Product Type: 
   Availability: Available
@@ -1940,7 +1808,7 @@
     Availability: Available
     Price: 13 000,00 FCFA XAF
 - [Adidas Samba](https://gelnext.click/products/adidas-samba)
-  Updated: 2026-10-23T17:54:33Z
+  Updated: 2026-12-17T04:33:27Z
   Vendor: GelNext
   Product Type: 
   Availability: Available
@@ -1973,7 +1841,7 @@
     Availability: Available
     Price: 15 000,00 FCFA XAF
 - [Adidas Samba](https://gelnext.click/products/adidas-samba-1)
-  Updated: 2026-08-04T02:17:04Z
+  Updated: 2026-12-17T04:33:28Z
   Vendor: GelNext
   Product Type: 
   Availability: Available
@@ -2006,7 +1874,7 @@
     Availability: Available
     Price: 15 000,00 FCFA XAF
 - [Adidas Samba](https://gelnext.click/products/adidas-samba-2)
-  Updated: 2026-08-04T02:17:53Z
+  Updated: 2026-12-17T04:33:28Z
   Vendor: GelNext
   Product Type: 
   Availability: Available
@@ -2039,7 +1907,7 @@
     Availability: Available
     Price: 15 000,00 FCFA XAF
 - [Adidas Samba](https://gelnext.click/products/adidas-samba-3)
-  Updated: 2026-08-04T02:19:14Z
+  Updated: 2026-12-17T04:33:28Z
   Vendor: GelNext
   Product Type: 
   Availability: Available
@@ -2072,7 +1940,7 @@
     Availability: Available
     Price: 15 000,00 FCFA XAF
 - [Air Max 95 Neon - Confort et Style Incontournables](https://gelnext.click/products/air-max-95-neon): Découvrez les Air Max 95 Neon, des chaussures qui allient style audacieux et confort optimal pour votre quotidien. Faites l'expérience d'un amorti exceptionnel!
-  Updated: 2026-08-20T14:50:37Z
+  Updated: 2026-12-17T04:33:28Z
   Vendor: GelNext
   Product Type: 
   Availability: Available
@@ -2105,7 +1973,7 @@
     Availability: Available
     Price: 16 000,00 FCFA XAF
 - [Air Max 95 Corteiz Green : Confort et Style à Chaque Pas](https://gelnext.click/products/air-max-95-corteiz-green): Découvrez le style audacieux des Air Max 95 Corteiz Green. Confort et look tendance pour sublimer vos sorties. Commandez maintenant et marchez avec élégance !
-  Updated: 2026-08-15T08:18:40Z
+  Updated: 2026-12-17T04:33:29Z
   Vendor: GelNext
   Product Type: 
   Availability: Available
@@ -2138,7 +2006,7 @@
     Availability: Available
     Price: 16 000,00 FCFA XAF
 - [Saucony omni 9](https://gelnext.click/products/saucony-omni-10)
-  Updated: 2026-09-06T09:41:45Z
+  Updated: 2026-12-17T04:33:29Z
   Vendor: GelNext
   Product Type: 
   Availability: Available
@@ -2171,7 +2039,7 @@
     Availability: Available
     Price: 20 000,00 FCFA XAF
 - [Saucony omni 9](https://gelnext.click/products/saucony-omni-11)
-  Updated: 2026-09-06T09:26:39Z
+  Updated: 2026-12-17T04:33:29Z
   Vendor: GelNext
   Product Type: 
   Availability: Available
@@ -2204,7 +2072,7 @@
     Availability: Available
     Price: 20 000,00 FCFA XAF
 - [Saucony omni 9 - GelNext](https://gelnext.click/products/saucony-omni-12): - GelNext
-  Updated: 2026-09-14T13:20:55Z
+  Updated: 2026-12-17T04:33:29Z
   Vendor: GelNext
   Product Type: 
   Availability: Available
@@ -2237,7 +2105,7 @@
     Availability: Available
     Price: 20 000,00 FCFA XAF
 - [Numeris - GelNext](https://gelnext.click/products/numeris): - GelNext
-  Updated: 2026-09-24T07:46:54Z
+  Updated: 2026-12-17T04:33:30Z
   Vendor: GelNext
   Product Type: 
   Availability: Available
@@ -2270,7 +2138,7 @@
     Availability: Available
     Price: 28 000,00 FCFA XAF
 - [Numeris - GelNext](https://gelnext.click/products/numeris-1): - GelNext
-  Updated: 2026-09-24T19:12:16Z
+  Updated: 2026-12-17T04:33:30Z
   Vendor: GelNext
   Product Type: 
   Availability: Available
@@ -2303,7 +2171,7 @@
     Availability: Available
     Price: 28 000,00 FCFA XAF
 - [Numeris](https://gelnext.click/products/numeris-2)
-  Updated: 2026-09-17T22:46:54Z
+  Updated: 2026-12-17T04:33:30Z
   Vendor: GelNext
   Product Type: 
   Availability: Available
@@ -2336,7 +2204,7 @@
     Availability: Available
     Price: 28 000,00 FCFA XAF
 - [Numeris](https://gelnext.click/products/numeris-3)
-  Updated: 2026-09-17T23:30:08Z
+  Updated: 2026-12-17T04:33:31Z
   Vendor: GelNext
   Product Type: 
   Availability: Available
@@ -2369,7 +2237,7 @@
     Availability: Available
     Price: 28 000,00 FCFA XAF
 - [Numeris](https://gelnext.click/products/numeris-4)
-  Updated: 2026-09-18T08:25:51Z
+  Updated: 2026-12-17T04:33:31Z
   Vendor: GelNext
   Product Type: 
   Availability: Available
@@ -2402,40 +2270,40 @@
     Availability: Available
     Price: 28 000,00 FCFA XAF
 - [Prada cup](https://gelnext.click/products/prada-cup-3)
-  Updated: 2026-12-02T18:32:17Z
+  Updated: 2026-12-20T23:24:22Z
   Vendor: GelNext
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1001/2367/2858/files/Captured_ecran_29-11-2026_181713_www.prada.com.jpg?v=1795972731
   - [37](https://gelnext.click/products/prada-cup-3?variant=52910411317530)
     Availability: Available
-    Price: 30 000,00 FCFA XAF
+    Price: 26 400,00 FCFA XAF
   - [38](https://gelnext.click/products/prada-cup-3?variant=52910411350298)
     Availability: Available
-    Price: 30 000,00 FCFA XAF
+    Price: 26 400,00 FCFA XAF
   - [39](https://gelnext.click/products/prada-cup-3?variant=52910411383066)
     Availability: Available
-    Price: 30 000,00 FCFA XAF
+    Price: 26 400,00 FCFA XAF
   - [40](https://gelnext.click/products/prada-cup-3?variant=52910411415834)
     Availability: Available
-    Price: 30 000,00 FCFA XAF
+    Price: 26 400,00 FCFA XAF
   - [41](https://gelnext.click/products/prada-cup-3?variant=52910411448602)
     Availability: Available
-    Price: 30 000,00 FCFA XAF
+    Price: 26 400,00 FCFA XAF
   - [42](https://gelnext.click/products/prada-cup-3?variant=52910411481370)
     Availability: Available
-    Price: 30 000,00 FCFA XAF
+    Price: 26 400,00 FCFA XAF
   - [43](https://gelnext.click/products/prada-cup-3?variant=52910411514138)
     Availability: Available
-    Price: 30 000,00 FCFA XAF
+    Price: 26 400,00 FCFA XAF
   - [44](https://gelnext.click/products/prada-cup-3?variant=52910411546906)
     Availability: Available
-    Price: 30 000,00 FCFA XAF
+    Price: 26 400,00 FCFA XAF
   - [45](https://gelnext.click/products/prada-cup-3?variant=52910411579674)
     Availability: Available
-    Price: 30 000,00 FCFA XAF
+    Price: 26 400,00 FCFA XAF
 - [Dior B30](https://gelnext.click/products/dior-b30)
-  Updated: 2026-09-23T21:18:08Z
+  Updated: 2026-12-17T04:33:32Z
   Vendor: GelNext
   Product Type: 
   Availability: Available
@@ -2468,7 +2336,7 @@
     Availability: Available
     Price: 15 000,00 FCFA XAF
 - [Dior B30](https://gelnext.click/products/dior-b30-1)
-  Updated: 2026-09-23T21:20:55Z
+  Updated: 2026-12-17T04:33:32Z
   Vendor: GelNext
   Product Type: 
   Availability: Available
@@ -2501,7 +2369,7 @@
     Availability: Available
     Price: 15 000,00 FCFA XAF
 - [Dior B30](https://gelnext.click/products/dior-b30-2)
-  Updated: 2026-09-23T21:23:28Z
+  Updated: 2026-12-17T04:33:32Z
   Vendor: GelNext
   Product Type: 
   Availability: Available
@@ -2534,7 +2402,7 @@
     Availability: Available
     Price: 15 000,00 FCFA XAF
 - [Dior B30](https://gelnext.click/products/dior-b30-3)
-  Updated: 2026-09-23T21:23:56Z
+  Updated: 2026-12-17T04:33:33Z
   Vendor: GelNext
   Product Type: 
   Availability: Available
@@ -2567,7 +2435,7 @@
     Availability: Available
     Price: 15 000,00 FCFA XAF
 - [New balance 740 - GelNext](https://gelnext.click/products/new-balance-741): - GelNext
-  Updated: 2026-10-01T03:51:56Z
+  Updated: 2026-12-17T04:33:33Z
   Vendor: GelNext
   Product Type: 
   Availability: Available
@@ -2600,7 +2468,7 @@
     Availability: Available
     Price: 16 500,00 FCFA XAF
 - [New balance 740](https://gelnext.click/products/new-balance-742)
-  Updated: 2026-09-23T21:47:36Z
+  Updated: 2026-12-17T04:33:33Z
   Vendor: GelNext
   Product Type: 
   Availability: Available
@@ -2633,7 +2501,7 @@
     Availability: Available
     Price: 16 500,00 FCFA XAF
 - [New balance 530](https://gelnext.click/products/new-balance-531)
-  Updated: 2026-09-23T21:47:34Z
+  Updated: 2026-12-17T04:33:34Z
   Vendor: GelNext
   Product Type: 
   Availability: Available
@@ -2666,7 +2534,7 @@
     Availability: Available
     Price: 12 000,00 FCFA XAF
 - [Air Jordan 1 Low x Travis Scott](https://gelnext.click/products/air-jordan-1-low-x-travis-scott)
-  Updated: 2026-12-02T21:45:12Z
+  Updated: 2026-12-17T04:33:34Z
   Vendor: GelNext
   Product Type: 
   Availability: Available
@@ -2698,62 +2566,194 @@
   - [45](https://gelnext.click/products/air-jordan-1-low-x-travis-scott?variant=53080785682714)
     Availability: Available
     Price: 19 500,00 FCFA XAF
+- [Prada cup](https://gelnext.click/products/prada-cup-5)
+  Updated: 2026-12-20T23:22:24Z
+  Vendor: GelNext
+  Product Type: 
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/1001/2367/2858/files/Capture_d_ecran_14-12-2026_16017_nbaddict.fr.jpg?v=1797260500
+  - [37](https://gelnext.click/products/prada-cup-5?variant=53966126711066)
+    Availability: Available
+    Price: 26 400,00 FCFA XAF
+  - [38](https://gelnext.click/products/prada-cup-5?variant=53966126743834)
+    Availability: Available
+    Price: 26 400,00 FCFA XAF
+  - [39](https://gelnext.click/products/prada-cup-5?variant=53966126776602)
+    Availability: Available
+    Price: 26 400,00 FCFA XAF
+  - [40](https://gelnext.click/products/prada-cup-5?variant=53966126809370)
+    Availability: Available
+    Price: 26 400,00 FCFA XAF
+  - [41](https://gelnext.click/products/prada-cup-5?variant=53966126842138)
+    Availability: Available
+    Price: 26 400,00 FCFA XAF
+  - [42](https://gelnext.click/products/prada-cup-5?variant=53966126874906)
+    Availability: Available
+    Price: 26 400,00 FCFA XAF
+  - [43](https://gelnext.click/products/prada-cup-5?variant=53966126907674)
+    Availability: Available
+    Price: 26 400,00 FCFA XAF
+  - [44](https://gelnext.click/products/prada-cup-5?variant=53966126940442)
+    Availability: Available
+    Price: 26 400,00 FCFA XAF
+  - [45](https://gelnext.click/products/prada-cup-5?variant=53966126973210)
+    Availability: Available
+    Price: 26 400,00 FCFA XAF
+- [Nike P-6000](https://gelnext.click/products/nike-p-6004)
+  Updated: 2026-12-17T04:33:35Z
+  Vendor: GelNext
+  Product Type: 
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/1001/2367/2858/files/Capture_d_ecran_14-12-2026_21824_www.nike.com.jpg?v=1797268706
+  - [37](https://gelnext.click/products/nike-p-6004?variant=53968274784538)
+    Availability: Available
+    Price: 16 000,00 FCFA XAF
+  - [38](https://gelnext.click/products/nike-p-6004?variant=53968274817306)
+    Availability: Available
+    Price: 16 000,00 FCFA XAF
+  - [39](https://gelnext.click/products/nike-p-6004?variant=53968274850074)
+    Availability: Available
+    Price: 16 000,00 FCFA XAF
+  - [40](https://gelnext.click/products/nike-p-6004?variant=53968274882842)
+    Availability: Available
+    Price: 16 000,00 FCFA XAF
+  - [41](https://gelnext.click/products/nike-p-6004?variant=53968274915610)
+    Availability: Available
+    Price: 16 000,00 FCFA XAF
+  - [42](https://gelnext.click/products/nike-p-6004?variant=53968274948378)
+    Availability: Available
+    Price: 16 000,00 FCFA XAF
+  - [43](https://gelnext.click/products/nike-p-6004?variant=53968274981146)
+    Availability: Available
+    Price: 16 000,00 FCFA XAF
+  - [44](https://gelnext.click/products/nike-p-6004?variant=53968275013914)
+    Availability: Available
+    Price: 16 000,00 FCFA XAF
+  - [45](https://gelnext.click/products/nike-p-6004?variant=53968275046682)
+    Availability: Available
+    Price: 16 000,00 FCFA XAF
+- [Nike P-6000](https://gelnext.click/products/nike-p-6005)
+  Updated: 2026-12-17T04:33:35Z
+  Vendor: GelNext
+  Product Type: 
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/1001/2367/2858/files/Capture_d_ecran_14-12-2026_152851_www.prodirectsport.ie.jpg?v=1797271160
+  - [37](https://gelnext.click/products/nike-p-6005?variant=53968874504474)
+    Availability: Available
+    Price: 16 000,00 FCFA XAF
+  - [38](https://gelnext.click/products/nike-p-6005?variant=53968874537242)
+    Availability: Not Available
+    Price: 16 000,00 FCFA XAF
+  - [39](https://gelnext.click/products/nike-p-6005?variant=53968874570010)
+    Availability: Not Available
+    Price: 16 000,00 FCFA XAF
+  - [40](https://gelnext.click/products/nike-p-6005?variant=53968874602778)
+    Availability: Not Available
+    Price: 16 000,00 FCFA XAF
+  - [41](https://gelnext.click/products/nike-p-6005?variant=53968874635546)
+    Availability: Not Available
+    Price: 16 000,00 FCFA XAF
+  - [42](https://gelnext.click/products/nike-p-6005?variant=53968874668314)
+    Availability: Not Available
+    Price: 16 000,00 FCFA XAF
+  - [43](https://gelnext.click/products/nike-p-6005?variant=53968874701082)
+    Availability: Not Available
+    Price: 16 000,00 FCFA XAF
+  - [44](https://gelnext.click/products/nike-p-6005?variant=53968874733850)
+    Availability: Not Available
+    Price: 16 000,00 FCFA XAF
+  - [45](https://gelnext.click/products/nike-p-6005?variant=53968874766618)
+    Availability: Not Available
+    Price: 16 000,00 FCFA XAF
+- [Dior B22](https://gelnext.click/products/dior-b22)
+  Updated: 2026-12-17T04:33:35Z
+  Vendor: GelNext
+  Product Type: 
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/1001/2367/2858/files/Capture_d_ecran_14-12-2026_14431_www.sneakinpeace.com.jpg?v=1797275993
+  - [37](https://gelnext.click/products/dior-b22?variant=53970514805018)
+    Availability: Available
+    Price: 16 500,00 FCFA XAF
+  - [38](https://gelnext.click/products/dior-b22?variant=53970514837786)
+    Availability: Available
+    Price: 16 500,00 FCFA XAF
+  - [39](https://gelnext.click/products/dior-b22?variant=53970514870554)
+    Availability: Available
+    Price: 16 500,00 FCFA XAF
+  - [40](https://gelnext.click/products/dior-b22?variant=53970514903322)
+    Availability: Available
+    Price: 16 500,00 FCFA XAF
+  - [41](https://gelnext.click/products/dior-b22?variant=53970514936090)
+    Availability: Available
+    Price: 16 500,00 FCFA XAF
+  - [42](https://gelnext.click/products/dior-b22?variant=53970514968858)
+    Availability: Available
+    Price: 16 500,00 FCFA XAF
+  - [43](https://gelnext.click/products/dior-b22?variant=53970515001626)
+    Availability: Available
+    Price: 16 500,00 FCFA XAF
+  - [44](https://gelnext.click/products/dior-b22?variant=53970515034394)
+    Availability: Available
+    Price: 16 500,00 FCFA XAF
+  - [45](https://gelnext.click/products/dior-b22?variant=53970515067162)
+    Availability: Available
+    Price: 16 500,00 FCFA XAF
 
 ## Collections
 
 - [Asics gel-kayano 14](https://gelnext.click/collections/asics-gel-kayano-14): - GelNext
-  Updated: 2026-11-15T14:13:15Z
+  Updated: 2026-12-16T21:00:15Z
   Total Products: 7
 - [Asics gel-NYC](https://gelnext.click/collections/asics-gel-nyc): - GelNext
-  Updated: 2026-11-15T14:21:40Z
+  Updated: 2026-12-16T21:00:15Z
   Total Products: 5
 - [New balance](https://gelnext.click/collections/new-balance): - GelNext
-  Updated: 2026-09-28T11:19:59Z
+  Updated: 2026-12-16T21:00:15Z
   Total Products: 4
 - [Prada cup Trinity](https://gelnext.click/collections/prada-cup): - GelNext
-  Updated: 2026-11-29T17:21:13Z
-  Total Products: 5
+  Updated: 2026-12-20T23:30:12Z
+  Total Products: 6
 - [Birkenstock boston](https://gelnext.click/collections/birkenstock-boston): - GelNext
-  Updated: 2026-10-30T11:19:18Z
+  Updated: 2026-12-20T23:40:22Z
   Total Products: 6
 - [Icone tendance](https://gelnext.click/collections/nouvelle-tendance): - GelNext
-  Updated: 2026-11-15T14:21:40Z
+  Updated: 2026-12-20T23:39:40Z
   Total Products: 13
 - [Spécial world cup](https://gelnext.click/collections/special-world-cup): - GelNext
-  Updated: 2026-08-08T18:42:27Z
+  Updated: 2026-12-16T21:00:15Z
   Total Products: 23
 - [Sandale](https://gelnext.click/collections/sandale): - GelNext
-  Updated: 2026-08-18T11:23:15Z
+  Updated: 2026-12-16T21:00:15Z
   Total Products: 4
 - [Nike](https://gelnext.click/collections/special-nike)
-  Updated: 2026-12-11T12:29:13Z
-  Total Products: 12
+  Updated: 2026-12-16T21:00:15Z
+  Total Products: 14
 - [Asics](https://gelnext.click/collections/asics): - GelNext
-  Updated: 2026-11-15T14:21:40Z
+  Updated: 2026-12-16T21:00:16Z
   Total Products: 12
 - [New balance](https://gelnext.click/collections/new-balance-1): - GelNext
-  Updated: 2026-09-28T11:19:59Z
+  Updated: 2026-12-16T21:00:16Z
   Total Products: 7
 - [Birkenstock](https://gelnext.click/collections/birkenstock): - GelNext
-  Updated: 2026-10-30T11:19:18Z
+  Updated: 2026-12-20T23:40:22Z
   Total Products: 10
 - [Adidas](https://gelnext.click/collections/adidas): - GelNext
-  Updated: 2026-10-24T11:26:41Z
+  Updated: 2026-12-16T21:00:16Z
   Total Products: 4
 - [Nike P-6000](https://gelnext.click/collections/nike-p-6000): - GelNext
-  Updated: 2026-09-20T11:24:05Z
-  Total Products: 4
+  Updated: 2026-12-16T21:00:16Z
+  Total Products: 6
 - [Saucony](https://gelnext.click/collections/saucony): - GelNext
-  Updated: 2026-09-23T19:20:23Z
+  Updated: 2026-12-16T21:00:16Z
   Total Products: 4
 - [Numeris](https://gelnext.click/collections/numeris): - GelNext
-  Updated: 2026-09-23T19:19:35Z
+  Updated: 2026-12-16T21:00:16Z
   Total Products: 5
 - [Dior](https://gelnext.click/collections/dior): - GelNext
-  Updated: 2026-09-23T19:13:54Z
-  Total Products: 4
+  Updated: 2026-12-16T21:00:16Z
+  Total Products: 5
 - [Air Jordan](https://gelnext.click/collections/jordan): - GelNext
-  Updated: 2026-12-02T21:45:03Z
+  Updated: 2026-12-16T21:00:16Z
   Total Products: 1
 
 ## Store Pages
