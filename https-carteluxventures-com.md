@@ -6,7 +6,7 @@
 - Timezone: Europe/Paris
 - Created At: 2026-08-24T11:32:05Z
 - Contact Email: support@carteluxventures.com
-- Updated At: 2026-12-14T01:09:35.991Z
+- Updated At: 2026-12-22T01:03:10.166Z
 
 ## Products
 
@@ -228,7 +228,7 @@
   Image: https://cdn.shopify.com/s/files/1/1102/9469/6274/files/s-l1600_49406104-20d1-4075-9e1b-1d567b8ca2a3.webp?v=1795281530
   Price: $66.00 USD
 - [Chanel Coco Eau de Parfum Spray for Women 3.4 oz](https://carteluxventures.com/products/coco-by-chanel-for-women-eau-de-parfum-spray-3-4-ounce): Rose and jasmine meet orange and spice in Chanel Coco Eau de Parfum, over patchouli, tonka bean, vanilla and sandalwood. A women’s 100 ml spray.
-  Updated: 2026-12-07T15:42:36Z
+  Updated: 2026-12-16T22:48:01Z
   Vendor: CHANEL
   Product Type: Perfume
   Availability: Available
@@ -331,13 +331,6 @@
   Product Type: Perfume
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1102/9469/6274/files/s-l1600_3_849e8fdc-6b6b-4a89-9614-e179c3a04a9e.webp?v=1795281543
-  Price: $86.00 USD
-- [BVLGARI Extreme Men's Eau de Toilette, 50 ml](https://carteluxventures.com/products/bvlgari-extreme-men-eau-de-toilette-50ml-1-7oz): BVLGARI Extreme men's eau de toilette in a 50 ml size. A fresh, woody fragrance character brings together the broader scent profiles associated with Extreme.
-  Updated: 2026-12-07T15:42:30Z
-  Vendor: BVLGARI
-  Product Type: Perfume
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/1102/9469/6274/files/519902_8c00adb8-6de3-4718-b264-ba5973803e8d.jpg?v=1795281545
   Price: $86.00 USD
 - [Valentino Donna Born in Roma Ivory EDP 100 ml](https://carteluxventures.com/products/valentino-donna-born-in-roma-ivory-edp-100ml-3-4-fl-oz): Green mandarin, orange blossom and marshmallow meet vanilla and musk in Valentino Donna Born in Roma Ivory, a 100 ml eau de parfum with a sweet floral feel.
   Updated: 2026-12-07T15:45:07Z
@@ -1634,7 +1627,14 @@
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1102/9469/6274/files/s-l1600_69a43d92-371e-4739-97ac-d704758576b8.webp?v=1793461262
   Price: $52.99 USD
-[List Continued](https://carteluxventures.com/a/llms-agent/llms.txt?shop=se1k0j-1u.myshopify.com&type=PRODUCTS&cursor=eyJsYXN0X2lkIjoxMTI4MDA2NjU3NjcyMiwibGFzdF92YWx1ZSI6IjExMjgwMDY2NTc2NzIyIn0%3D)
+- [Wilson AVP Outdoor Beach Volleyball - Composite Leather](https://carteluxventures.com/products/wilson-avp-game-volleyball-official-outdoor-beach-volleyball-premium-composite-leather-brand-new): A sewn microfiber composite-leather cover gives the Wilson AVP game volleyball its outdoor playing surface. Explore this beach volleyball for sand and grass.
+  Updated: 2026-12-07T15:45:14Z
+  Vendor: Wilson
+  Product Type: Sports & Outdoors
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/1102/9469/6274/files/s-l1600_f4955c2a-0fdc-49cf-91ea-7adef33c20e0.webp?v=1795281685
+  Price: $42.99 USD
+[List Continued](https://carteluxventures.com/a/llms-agent/llms.txt?shop=se1k0j-1u.myshopify.com&type=PRODUCTS&cursor=eyJsYXN0X2lkIjoxMTI4MDA2NjY0MjI1OCwibGFzdF92YWx1ZSI6IjExMjgwMDY2NjQyMjU4In0%3D)
 
 ## Collections
 
@@ -1705,14 +1705,14 @@
   Updated: 2026-12-07T15:44:52Z
   Total Products: 8
 - [Men’s Fragrances](https://carteluxventures.com/collections/men-s-fragrances)
-  Updated: 2026-12-08T17:57:50Z
-  Total Products: 106
+  Updated: 2026-12-14T20:33:17Z
+  Total Products: 105
 - [Women’s Fragrances](https://carteluxventures.com/collections/women-s-fragrances)
   Updated: 2026-12-08T17:57:53Z
   Total Products: 119
 - [Unisex Fragrances](https://carteluxventures.com/collections/unisex-fragrances)
-  Updated: 2026-12-07T15:45:23Z
-  Total Products: 46
+  Updated: 2026-12-14T18:21:46Z
+  Total Products: 45
 - [Vitamins & Supplements](https://carteluxventures.com/collections/vitamins-supplements)
   Updated: 2026-12-08T10:08:48Z
   Total Products: 12
@@ -1754,7 +1754,7 @@
 ## Policies
 
 - [Privacy Policy](https://carteluxventures.com/policies/privacy-policy)
-  Updated: 2026-12-10T08:12:43Z
+  Updated: 2026-12-16T01:11:40Z
 - [Shipping Policy](https://carteluxventures.com/policies/shipping-policy)
   Updated: 2026-10-05T09:37:20Z
 - [Refund Policy](https://carteluxventures.com/policies/refund-policy)
