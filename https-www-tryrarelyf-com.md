@@ -6,7 +6,7 @@
 - Timezone: America/Los_Angeles
 - Created At: 2026-06-09T11:03:01Z
 - Contact Email: rarelyfllc@gmail.com
-- Updated At: 2026-12-15T01:11:46.014Z
+- Updated At: 2026-12-22T01:22:39.548Z
 
 ## About RareLyf 
 
@@ -41,22 +41,22 @@
 
 ## Products
 
-- [RareLyf Calm | Ayurvedic Stress & Sleep Support](https://www.tryrarelyf.com/products/calm): 15 Ayurvedic herbs and minerals for everyday stress and deeper sleep. No melatonin. 3 capsules before bed. Third-party tested. 90-day guarantee.
-  Updated: 2026-12-14T22:44:34Z
+- [RareLyf Calm](https://www.tryrarelyf.com/products/calm): 15 ingredients, most from Ayurveda, for everyday stress and deeper sleep. No melatonin. 3 capsules before bed. Third-party tested. 90-day money-back guarantee.
+  Updated: 2026-12-18T18:06:30Z
   Vendor: RareLyf
   Product Type: Dietary Supplement
   Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0756/8949/2659/files/RareLyf_Calm_Hero_Stress_Sleep_Support.jpg?v=1797269199
+  Image: https://cdn.shopify.com/s/files/1/0756/8949/2659/files/RareLyf_Calm_Hero_Stress_Sleep_Support.jpg?v=1797316634
   Price: $59.99 USD
 - [90 Days Restoration Scratchcard](https://www.tryrarelyf.com/products/90-days-restoration-scratchcard)
-  Updated: 2026-12-13T17:17:05Z
+  Updated: 2026-12-17T04:39:49Z
   Vendor: RareLyf
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0756/8949/2659/files/Scratchcardmainimage_88e2423b-281d-4b45-854f-c27d0c0cf626.jpg?v=1789212236
   Price: $5.00 USD
 - [The 3am Reset & Wired-Mind Playbook](https://www.tryrarelyf.com/products/3am-reset-wired-mind-playbook-guides): Two digital guides from RareLyf, free with every Calm subscription.
-  Updated: 2026-12-14T11:49:07Z
+  Updated: 2026-12-17T04:39:50Z
   Vendor: RareLyf
   Product Type: 
   Availability: Available
@@ -66,7 +66,7 @@
 ## Collections
 
 - [Home page](https://www.tryrarelyf.com/collections/frontpage)
-  Updated: 2026-12-14T12:25:53Z
+  Updated: 2026-12-16T17:53:32Z
   Total Products: 0
 
 ## Blogs
@@ -133,9 +133,9 @@
 - [Privacy Policy](https://www.tryrarelyf.com/policies/privacy-policy)
   Updated: 2026-12-14T11:34:35Z
 - [Shipping Policy](https://www.tryrarelyf.com/policies/shipping-policy)
-  Updated: 2026-07-07T07:32:03Z
+  Updated: 2026-12-16T06:50:18Z
 - [Refund Policy](https://www.tryrarelyf.com/policies/refund-policy)
-  Updated: 2026-12-11T07:01:47Z
+  Updated: 2026-12-16T06:49:59Z
 - [Terms of Service](https://www.tryrarelyf.com/policies/terms-of-service)
   Updated: 2026-07-07T07:33:54Z
 - [Contact Information](https://www.tryrarelyf.com/policies/contact-information)
