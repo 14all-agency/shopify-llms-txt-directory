@@ -6,12 +6,12 @@
 - Timezone: America/Chicago
 - Created At: 2025-06-18T01:50:58Z
 - Contact Email: richsoleek@gmail.com
-- Updated At: 2026-12-14T01:12:25.498Z
+- Updated At: 2026-12-22T01:22:30.862Z
 
 ## Products
 
 - [RICHIE RICH Jacket](https://www.rich-society.com/products/logo-reflective-short-set-gold): WORKWEAR JACKET ONLY 3 MADE EMBROIDERED PATCHES R CHENILLE LETTER PATCH TRUE TO SIZE
-  Updated: 2026-12-08T23:59:06Z
+  Updated: 2026-12-16T17:56:51Z
   Vendor: RICHSO
   Product Type: 
   Availability: Available
@@ -23,7 +23,7 @@
     Availability: Available
     Price: $200.00 USD
 - [RICHTOPIA ‘97 TEE](https://www.rich-society.com/products/sade-93-tee): TRUE TO SIZE CROPPED FIT SIZE UP TO PUT THERMAL UNDER DTG PRINT
-  Updated: 2026-12-08T23:59:06Z
+  Updated: 2026-12-16T17:56:52Z
   Vendor: RICHSO
   Product Type: Shirts
   Availability: Available
@@ -41,7 +41,7 @@
     Availability: Available
     Price: $65.00 USD
 - [“RICHTOPIA” Thermal](https://www.rich-society.com/products/richtopia-thermal): TRUE TO SIZE DISTRESSED TEE DTG PRINT
-  Updated: 2026-12-08T23:59:06Z
+  Updated: 2026-12-16T17:56:55Z
   Vendor: RICHSO
   Product Type: Shirts
   Availability: Available
@@ -59,7 +59,7 @@
     Availability: Available
     Price: $90.00 USD
 - [“RICHTOPIA” Crewneck](https://www.rich-society.com/products/richtopia-crewneck): TRUE TO SIZE DTG PRINT ONLY 3 MADE
-  Updated: 2026-12-08T23:59:06Z
+  Updated: 2026-12-16T17:56:55Z
   Vendor: RICHSO
   Product Type: Shirts
   Availability: Available
@@ -77,7 +77,7 @@
     Availability: Not Available
     Price: $100.00 USD
 - [Cash Chaos! Reworked Hoodie](https://www.rich-society.com/products/logo-inspired-ombre-hoodie): READY TO SHIP! Boxy True to Size
-  Updated: 2026-12-13T22:40:16Z
+  Updated: 2026-12-16T17:56:56Z
   Vendor: RICHSO
   Product Type: 
   Availability: Available
@@ -107,7 +107,7 @@
     Availability: Not Available
     Price: $105.00 USD
 - [“Bear Down Baddie” Hoodie](https://www.rich-society.com/products/bear-down-baddie-grey): UNISEX FITTING GET YOUR SIZE BASED UP MEN SIZE CHART ex. If you a large in women get a medium hoodie unless you want it oversized BASIC HOODIE WITH “BEAR DOWN BADDIE” STAMP PRINT
-  Updated: 2026-12-13T22:37:58Z
+  Updated: 2026-12-20T15:44:25Z
   Vendor: RICHSO
   Product Type: 
   Availability: Available
@@ -136,8 +136,14 @@
   - [XL / Orange](https://www.rich-society.com/products/bear-down-baddie-grey?variant=44628507230269)
     Availability: Available
     Price: $45.00 USD
+  - [XXL / Navy Blue](https://www.rich-society.com/products/bear-down-baddie-grey?variant=44910974697533)
+    Availability: Available
+    Price: $48.00 USD
+  - [XXL / Orange](https://www.rich-society.com/products/bear-down-baddie-grey?variant=44910974730301)
+    Availability: Available
+    Price: $48.00 USD
 - [“Pretty Girls Bear Down” Hoodie](https://www.rich-society.com/products/pretty-girls-bear-down-hoodie): UNISEX FITTING GET YOUR SIZE BASED UP MEN SIZE CHART ex. If you a large in women get a medium hoodie unless you want it oversized BASIC HOODIE WITH “PRETTY GIRLS BEAR DOWN” STAMP PRINT
-  Updated: 2026-12-14T01:02:55Z
+  Updated: 2026-12-20T03:13:05Z
   Vendor: RICHSO
   Product Type: 
   Availability: Available
@@ -166,8 +172,14 @@
   - [XL / Orange](https://www.rich-society.com/products/pretty-girls-bear-down-hoodie?variant=44628517126205)
     Availability: Available
     Price: $45.00 USD
+  - [XXL / Navy Blue](https://www.rich-society.com/products/pretty-girls-bear-down-hoodie?variant=44910986657853)
+    Availability: Available
+    Price: $48.00 USD
+  - [XXL / Orange](https://www.rich-society.com/products/pretty-girls-bear-down-hoodie?variant=44910986690621)
+    Availability: Available
+    Price: $48.00 USD
 - [RICH MEDS Tee](https://www.rich-society.com/products/rich-meds-tee): TRUE TO SIZE CROPPED FIT SIZE UP TO PUT THERMAL UNDER DTG PRINT
-  Updated: 2026-12-08T23:59:06Z
+  Updated: 2026-12-16T17:56:58Z
   Vendor: RICHSO
   Product Type: Shirts
   Availability: Available
@@ -185,7 +197,7 @@
     Availability: Available
     Price: $65.00 USD
 - [Cash Chaos Skater Tee](https://www.rich-society.com/products/cash-chaos-skater-tee): True To Size DTG PRINT
-  Updated: 2026-12-08T23:59:06Z
+  Updated: 2026-12-16T17:56:58Z
   Vendor: RICHSO
   Product Type: 
   Availability: Available
@@ -203,7 +215,7 @@
     Availability: Available
     Price: $85.00 USD
 - [“Pretty Girls Bear Down” Crewneck](https://www.rich-society.com/products/pretty-girls-bear-down-crewneck): UNISEX FITTING GET YOUR SIZE BASED UP MEN SIZE CHART ex. If you a large in women get a medium hoodie unless you want it oversized BASIC HOODIE WITH “PRETTY GIRLS BEAR DOWN” STAMP PRINT
-  Updated: 2026-12-13T22:37:59Z
+  Updated: 2026-12-20T13:18:36Z
   Vendor: RICHSO
   Product Type: 
   Availability: Available
@@ -232,8 +244,14 @@
   - [XL / Orange](https://www.rich-society.com/products/pretty-girls-bear-down-crewneck?variant=44800353402941)
     Availability: Available
     Price: $40.00 USD
+  - [XXL / Navy Blue](https://www.rich-society.com/products/pretty-girls-bear-down-crewneck?variant=44910983249981)
+    Availability: Available
+    Price: $44.00 USD
+  - [XXL / Orange](https://www.rich-society.com/products/pretty-girls-bear-down-crewneck?variant=44910983282749)
+    Availability: Not Available
+    Price: $44.00 USD
 - [“Bear Down Baddie” Crewneck](https://www.rich-society.com/products/bear-down-baddie-crewneck): UNISEX FITTING GET YOUR SIZE BASED UP MEN SIZE CHART ex. If you a large in women get a medium hoodie unless you want it oversized BASIC HOODIE WITH “BEAR DOWN BADDIE” STAMP PRINT
-  Updated: 2026-12-13T22:37:59Z
+  Updated: 2026-12-17T03:49:27Z
   Vendor: RICHSO
   Product Type: 
   Availability: Available
@@ -241,29 +259,35 @@
   - [S / Navy Blue](https://www.rich-society.com/products/bear-down-baddie-crewneck?variant=44800400818237)
     Availability: Available
     Price: $40.00 USD
-  - [M / Navy Blue](https://www.rich-society.com/products/bear-down-baddie-crewneck?variant=44800400851005)
+  - [S / Orange](https://www.rich-society.com/products/bear-down-baddie-crewneck?variant=44800400949309)
     Availability: Available
     Price: $40.00 USD
   - [L / Navy Blue](https://www.rich-society.com/products/bear-down-baddie-crewneck?variant=44800400883773)
     Availability: Available
     Price: $40.00 USD
-  - [XL / Navy Blue](https://www.rich-society.com/products/bear-down-baddie-crewneck?variant=44800400916541)
+  - [L / Orange](https://www.rich-society.com/products/bear-down-baddie-crewneck?variant=44800401014845)
     Availability: Available
     Price: $40.00 USD
-  - [S / Orange](https://www.rich-society.com/products/bear-down-baddie-crewneck?variant=44800400949309)
+  - [M / Navy Blue](https://www.rich-society.com/products/bear-down-baddie-crewneck?variant=44800400851005)
     Availability: Available
     Price: $40.00 USD
   - [M / Orange](https://www.rich-society.com/products/bear-down-baddie-crewneck?variant=44800400982077)
     Availability: Available
     Price: $40.00 USD
-  - [L / Orange](https://www.rich-society.com/products/bear-down-baddie-crewneck?variant=44800401014845)
+  - [XL / Navy Blue](https://www.rich-society.com/products/bear-down-baddie-crewneck?variant=44800400916541)
     Availability: Available
     Price: $40.00 USD
   - [XL / Orange](https://www.rich-society.com/products/bear-down-baddie-crewneck?variant=44800401047613)
     Availability: Available
     Price: $40.00 USD
+  - [XXL / Navy Blue](https://www.rich-society.com/products/bear-down-baddie-crewneck?variant=44910964768829)
+    Availability: Available
+    Price: $44.00 USD
+  - [XXL / Orange](https://www.rich-society.com/products/bear-down-baddie-crewneck?variant=44910964801597)
+    Availability: Available
+    Price: $44.00 USD
 - [“Pretty Girls Bear Down” Hoodie (ICEMAN EDITION)](https://www.rich-society.com/products/pretty-girls-bear-down-hoodie-iceman-edition): UNISEX FITTING GET YOUR SIZE BASED UP MEN SIZE CHART ex. If you a large in women get a medium hoodie unless you want it oversized BASIC HOODIE WITH “PRETTY GIRLS BEAR DOWN” STAMP PRINT
-  Updated: 2026-12-13T23:02:30Z
+  Updated: 2026-12-20T15:44:25Z
   Vendor: RICHSO
   Product Type: 
   Availability: Available
@@ -280,27 +304,45 @@
   - [XL / Ice](https://www.rich-society.com/products/pretty-girls-bear-down-hoodie-iceman-edition?variant=44853231616061)
     Availability: Available
     Price: $65.00 USD
+- [“Bear Down Baddie” Hoodie (ICEMAN EDITION)](https://www.rich-society.com/products/bear-down-baddie-hoodie-iceman-edition): UNISEX FITTING GET YOUR SIZE BASED UP MEN SIZE CHART ex. If you a large in women get a medium hoodie unless you want it oversized BASIC HOODIE WITH “PRETTY GIRLS BEAR DOWN” STAMP PRINT
+  Updated: 2026-12-16T17:56:59Z
+  Vendor: RICHSO
+  Product Type: 
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0625/5430/8669/files/iceman_edition_-2.png?v=1797216929
+  - [S / Ice](https://www.rich-society.com/products/bear-down-baddie-hoodie-iceman-edition?variant=44861134078013)
+    Availability: Available
+    Price: $65.00 USD
+  - [M / Ice](https://www.rich-society.com/products/bear-down-baddie-hoodie-iceman-edition?variant=44861134110781)
+    Availability: Available
+    Price: $65.00 USD
+  - [L / Ice](https://www.rich-society.com/products/bear-down-baddie-hoodie-iceman-edition?variant=44861134143549)
+    Availability: Available
+    Price: $65.00 USD
+  - [XL / Ice](https://www.rich-society.com/products/bear-down-baddie-hoodie-iceman-edition?variant=44861134176317)
+    Availability: Available
+    Price: $65.00 USD
 
 ## Collections
 
 - [Home page](https://www.rich-society.com/collections/frontpage)
-  Updated: 2026-08-20T02:28:32Z
+  Updated: 2026-12-16T17:31:29Z
   Total Products: 0
 - [Headwear](https://www.rich-society.com/collections/headwear): Hats
-  Updated: 2026-12-13T22:51:48Z
+  Updated: 2026-12-16T17:31:29Z
   Total Products: 4
 - [Sets](https://www.rich-society.com/collections/sets): Jogging Suits
-  Updated: 2026-12-13T22:51:50Z
+  Updated: 2026-12-16T17:31:30Z
   Total Products: 9
 - [Tops](https://www.rich-society.com/collections/tees)
-  Updated: 2026-12-13T22:51:49Z
+  Updated: 2026-12-16T17:31:30Z
   Total Products: 13
 - [Hoodies](https://www.rich-society.com/collections/hoodies)
-  Updated: 2026-12-13T22:51:49Z
+  Updated: 2026-12-16T17:31:30Z
   Total Products: 6
 - [PGBD/BDB](https://www.rich-society.com/collections/pgbd-bdb)
-  Updated: 2026-12-13T22:36:30Z
-  Total Products: 5
+  Updated: 2026-12-21T12:14:26Z
+  Total Products: 6
 
 ## Store Pages
 
@@ -312,7 +354,7 @@
 ## Policies
 
 - [Privacy Policy](https://www.rich-society.com/policies/privacy-policy)
-  Updated: 2026-12-13T22:57:15Z
+  Updated: 2026-12-15T17:28:29Z
 - [Shipping Policy](https://www.rich-society.com/policies/shipping-policy)
   Updated: 2026-10-03T13:59:42Z
 - [Refund Policy](https://www.rich-society.com/policies/refund-policy)
