@@ -6,7 +6,7 @@
 - Timezone: Europe/London
 - Created At: 2026-06-24T21:50:49Z
 - Contact Email: shopify@luxurybeautydistribution.co.uk
-- Updated At: 2026-12-14T00:32:32.945Z
+- Updated At: 2026-12-22T00:27:04.187Z
 
 ## Collections
 
@@ -961,7 +961,7 @@
 ## Policies
 
 - [Privacy Policy](https://luxurybeautydistribution.co.uk/policies/privacy-policy)
-  Updated: 2026-12-10T14:44:08Z
+  Updated: 2026-12-16T07:00:02Z
 - [Shipping Policy](https://luxurybeautydistribution.co.uk/policies/shipping-policy)
   Updated: 2026-07-14T11:22:11Z
 - [Refund Policy](https://luxurybeautydistribution.co.uk/policies/refund-policy)
