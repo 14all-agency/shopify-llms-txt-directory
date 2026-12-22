@@ -6,12 +6,12 @@
 - Timezone: America/Los_Angeles
 - Created At: 2026-08-06T15:37:20Z
 - Contact Email: phillipsmichelleevelyn12122000@gmail.com
-- Updated At: 2026-12-15T00:15:49.370Z
+- Updated At: 2026-12-22T00:18:02.093Z
 
 ## Products
 
 - [Rechargeable Motion Sensor Wall Light | Novera Space](https://noveraspace.com/products/rechargeable-sensor-wall-light): Illuminate your hallways and rooms effortlessly with Novera Space cordless motion sensor wall light. Magnetic mount, rechargeable battery, and auto on/off.
-  Updated: 2026-11-20T04:26:44Z
+  Updated: 2026-12-17T03:59:35Z
   Vendor: Novera Space
   Product Type: Wall Lights
   Availability: Available
@@ -33,7 +33,7 @@
     Image: https://cdn.shopify.com/s/files/1/1015/9607/0260/files/White_Sensor_Light_-_Edited.webp?v=1791102384
     Price: $29.90 USD
 - [Magnetic Rechargeable LED Wall Sconce 360° | Novera Space](https://noveraspace.com/products/led-rechargeable-wall-lightsconce): Shop Novera Space 360° rotatable magnetic wall sconce. Cordless, USB rechargeable, touch dimmable, and renter-friendly reading light for bedroom & living room.
-  Updated: 2026-11-20T03:16:23Z
+  Updated: 2026-12-17T03:59:36Z
   Vendor: Novera Space
   Product Type: Wall Sconces
   Availability: Available
@@ -51,7 +51,7 @@
     Image: https://cdn.shopify.com/s/files/1/1015/9607/0260/files/LED_Rechargeable_Wall_Light_Sconce-Wood_Grain-cafbf51bac9182a2.webp?v=1791102386
     Price: $52.90 USD
 - [4-in-1 Smart Atmosphere Lamp & Wireless Charger | Novera Space](https://noveraspace.com/products/smart-wireless-charging-alarm-clock): Upgrade your bedside with Novera Space 4-in-1 smart lamp: fast wireless charging, Bluetooth speaker, sunrise alarm, and customizable RGB ambient lighting.
-  Updated: 2026-10-07T08:26:56Z
+  Updated: 2026-12-17T03:59:36Z
   Vendor: Novera Space
   Product Type: Alarm Clocks & Smart Lamps
   Availability: Available
@@ -65,7 +65,7 @@
     Image: https://cdn.shopify.com/s/files/1/1015/9607/0260/files/Smart_Wireless_Charging_Alarm_Clock-Black-52aca6134be66789.webp?v=1791102388
     Price: $79.90 USD
 - [Astronaut Galaxy Star Projector Nebula Light | Novera Space](https://noveraspace.com/products/astronaut-galaxy-projector): Bring the cosmos indoors with Novera Space Astronaut Galaxy Projector. Featuring 360° magnetic rotating head, nebula effects, timer, and remote control.
-  Updated: 2026-11-20T02:51:23Z
+  Updated: 2026-12-17T03:59:36Z
   Vendor: Novera Space
   Product Type: Star Projectors & Night Lights
   Availability: Available
@@ -83,21 +83,21 @@
     Image: https://cdn.shopify.com/s/files/1/1015/9607/0260/files/Astronaut_Galaxy_Projector-Standing_Edition_White_-8b179b262ec792a4.webp?v=1791102393
     Price: $89.90 USD
 - [3D 16-Color Galaxy Moon Lamp with Stand | Novera Space](https://noveraspace.com/products/galaxy-moon-lamp): Transform your bedroom with Novera Space 3D Galaxy Moon Lamp. Includes 16 RGB colors, touch & remote control, rechargeable battery, and wooden display stand.
-  Updated: 2026-11-20T02:51:23Z
+  Updated: 2026-12-17T03:59:36Z
   Vendor: Novera Space
   Product Type: Decorative Lamps
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1015/9607/0260/files/Galaxy_Moon_Lamp--363645f5ed0b5783.webp?v=1791102393
   Price: $59.90 USD
 - [Outdoor Cordless Motion Sensor Wall Light | Novera Space](https://noveraspace.com/products/outdoor-rechargeable-wall-light): Light up your porch and patio with Novera Space outdoor rechargeable wall light. IP65 waterproof, motion-sensing, zero wiring, and long-lasting battery life.
-  Updated: 2026-11-20T04:29:05Z
+  Updated: 2026-12-17T03:59:37Z
   Vendor: Novera Space
   Product Type: Outdoor Wall Lights
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1015/9607/0260/files/Outdoor_Rechargeable_Wall_Light--9134be9eb3f1209bbc52123cc625f8d4.webp?v=1791102395
   Price: $59.90 USD
 - [Wireless LED Picture Light Magnetic Mount | Novera Space](https://noveraspace.com/products/wireless-led-rechargeable-picture-light): Showcase art and frames beautifully with Novera Space magnetic wireless picture light. Touch dimming, 3 color temperatures, timer, and rechargeable battery.
-  Updated: 2026-11-20T05:01:34Z
+  Updated: 2026-12-17T03:59:37Z
   Vendor: Novera Space
   Product Type: Picture Lights
   Availability: Available
@@ -115,14 +115,14 @@
     Image: https://cdn.shopify.com/s/files/1/1015/9607/0260/files/Wireless_LED_Rechargeable_Picture_Light-Gold-5d91ec03d4bd5e3bc2d039beb2ee1b87.webp?v=1791102397
     Price: $69.90 USD
 - [Smart Linkable Motion Sensor Night Lights 2-Pack | Novera Space](https://noveraspace.com/products/motion-activated-night-lights-2-pack): Protect your family at night with Novera Space linkable motion sensor night lights (2-pack). Dual light synchronization, magnetic base, and soft warm glow.
-  Updated: 2026-11-20T05:59:29Z
+  Updated: 2026-12-17T03:59:37Z
   Vendor: Novera Space
   Product Type: Night Lights
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1015/9607/0260/files/Motion_Activated_Night_Lights_2_Pack_--99727bbbfdfb41bc7f1f6a9930903610.webp?v=1791102398
   Price: $39.90 USD
 - [Magnetic Levitating Floating Moon Lamp 3D | Novera Space](https://noveraspace.com/products/floating-moon-lamp): Experience magic with Novera Space magnetic levitating moon lamp. 3D printed lunar surface floating and spinning in mid-air with warm and cool light modes.
-  Updated: 2026-11-20T05:59:29Z
+  Updated: 2026-12-17T03:59:38Z
   Vendor: Novera Space
   Product Type: Levitating Lamps
   Availability: Available
@@ -132,22 +132,22 @@
 ## Collections
 
 - [Home page](https://noveraspace.com/collections/frontpage)
-  Updated: 2026-10-07T08:26:56Z
+  Updated: 2026-12-16T18:53:50Z
   Total Products: 1
 - [Wall Lights](https://noveraspace.com/collections/wall-lights)
-  Updated: 2026-10-07T08:26:56Z
+  Updated: 2026-12-16T18:53:50Z
   Total Products: 5
 - [Motion Sensor Lights](https://noveraspace.com/collections/motion-sensor-lights)
-  Updated: 2026-10-07T08:26:56Z
+  Updated: 2026-12-16T18:53:50Z
   Total Products: 3
 - [Outdoor](https://noveraspace.com/collections/outdoor)
-  Updated: 2026-10-07T08:26:56Z
+  Updated: 2026-12-16T18:53:50Z
   Total Products: 1
 - [Moon Lamps](https://noveraspace.com/collections/moon-lamps)
-  Updated: 2026-10-07T08:26:56Z
+  Updated: 2026-12-16T18:53:50Z
   Total Products: 3
 - [All](https://noveraspace.com/collections/all)
-  Updated: 2026-10-07T08:26:56Z
+  Updated: 2026-12-16T18:53:50Z
   Total Products: 9
 
 ## Blogs
@@ -250,7 +250,7 @@
 ## Policies
 
 - [Privacy Policy](https://noveraspace.com/policies/privacy-policy)
-  Updated: 2026-12-13T18:12:20Z
+  Updated: 2026-12-15T21:39:47Z
 - [Shipping Policy](https://noveraspace.com/policies/shipping-policy)
   Updated: 2026-11-30T10:13:57Z
 - [Refund Policy](https://noveraspace.com/policies/refund-policy)
