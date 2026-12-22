@@ -8,7 +8,7 @@
 - Timezone: Asia/Hong_Kong
 - Created At: 2024-11-13T07:18:54Z
 - Contact Email: sales@hqickey.com
-- Updated At: 2026-12-14T00:49:50.397Z
+- Updated At: 2026-12-22T00:53:24.524Z
 
 Shop original electronic components, integrated circuits & semiconductors at HQICKEY. 100% authentic parts, support small batch orders, quick global delivery from US/Singapore warehouses. Buy ICs, FPGAs, AI chips online - fast shipping & low MOQ!
 
@@ -51,7 +51,7 @@ Shop original electronic components, integrated circuits & semiconductors at HQI
   Updated: 2026-09-20T06:49:17Z
   Total Products: 1450
 - [High-Reliability Controllers & Protocol Bridge ICs](https://hqickey.com/collections/controllers): Premium controllers and protocol bridge ICs for aerospace, automotive, industrial, and  applications. Multi-interface I2C/UART/SPI/USB/Ethernet converters for IoT connectivity.
-  Updated: 2026-11-20T06:48:50Z
+  Updated: 2026-12-17T09:59:59Z
   Total Products: 3245
 - [Direct Digital Synthesis (DDS) ICs - High-Precision Frequency Generation](https://hqickey.com/collections/direct-digital-synthesis-dds): Premium DDS ICs with 14-bit resolution for 1GHz-3GHz frequency generation. High-reliability direct digital synthesis solutions for aerospace, radar & wireless systems.
   Updated: 2026-08-07T05:30:51Z
@@ -288,7 +288,7 @@ Shop original electronic components, integrated circuits & semiconductors at HQI
   Updated: 2026-08-12T10:19:59Z
   Total Products: 793
 - [Power Supply Controllers & Voltage Monitoring ICs](https://hqickey.com/collections/power-supply-controllers-monitors): Shop precision power supply controllers and voltage monitoring ICs for aerospace, automotive, industrial &  applications. High-reliability semiconductors with robust circuit protection.
-  Updated: 2026-07-13T12:43:55Z
+  Updated: 2026-12-15T04:34:46Z
   Total Products: 2028
 - [RMS to DC Converters - High-Precision AC Measurement Solutions](https://hqickey.com/collections/rms-to-dc-converters): Professional RMS-to-DC converters for accurate AC power measurement. True RMS conversion, wide bandwidth, high accuracy for industrial,  & aerospace applications. Expert support available.
   Updated: 2026-07-13T12:43:56Z
@@ -315,7 +315,7 @@ Shop original electronic components, integrated circuits & semiconductors at HQI
   Updated: 2026-07-13T12:47:51Z
   Total Products: 283
 - [Linear Voltage Regulators & LDO Regulators - Low-Noise Power Solutions](https://hqickey.com/collections/voltage-regulators-linear-low-drop-out-ldo-regulators): High-performance linear voltage regulators & LDO regulators for , telecom & industrial applications. Low-noise, stable output, wide voltage range. Shop precision power solutions.
-  Updated: 2026-11-16T05:21:36Z
+  Updated: 2026-12-22T00:49:23Z
   Total Products: 19796
 - [Voltage Reference](https://hqickey.com/collections/voltage-reference-1): Premium voltage reference ICs for measurement, calibration & control systems. Ultra-low drift, high accuracy, industrial & automotive grades. Expert technical support available.
   Updated: 2026-10-08T23:32:25Z
@@ -360,7 +360,7 @@ Shop original electronic components, integrated circuits & semiconductors at HQI
   Updated: 2026-10-24T08:05:11Z
   Total Products: 1383
 - [STMicroelectronics Components - Authorized Distributor | HQICKEY](https://hqickey.com/collections/stmicroelectronics): Authorized distributor of STMicroelectronics components. Full traceability, RoHS/REACH compliant. Power management ICs, EEPROMs, automotive-grade semiconductors in stock.
-  Updated: 2026-12-01T13:37:34Z
+  Updated: 2026-12-15T16:45:20Z
   Total Products: 16511
 - [ONSEMI, Qorvo, Fairchild & Catalyst Semiconductors - Authorized Stock](https://hqickey.com/collections/onsemi): Authorized distributor of ONSEMI, Qorvo, Fairchild, Catalyst & AMI semiconductors. Full traceability, RoHS/REACH compliant. Power ICs, RF components, memory solutions in stock.
   Updated: 2026-11-24T12:17:07Z
@@ -919,7 +919,7 @@ Shop original electronic components, integrated circuits & semiconductors at HQI
 ## Policies
 
 - [Privacy Policy](https://hqickey.com/policies/privacy-policy)
-  Updated: 2026-12-08T20:10:41Z
+  Updated: 2026-12-15T16:34:24Z
 - [Shipping Policy](https://hqickey.com/policies/shipping-policy)
   Updated: 2026-01-08T14:58:45Z
 - [Refund Policy](https://hqickey.com/policies/refund-policy)
