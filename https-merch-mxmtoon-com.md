@@ -83,7 +83,7 @@ your agent can transact everywhere.
 - Timezone: America/Chicago
 - Created At: 2020-10-13T16:00:09Z
 - Contact Email: support@merchmadeeasy.com
-- Updated At: 2026-12-15T01:12:12.135Z
+- Updated At: 2026-12-22T01:43:04.009Z
 
 ## Products
 
@@ -185,7 +185,7 @@ your agent can transact everywhere.
     Availability: Not Available
     Price: $60.00 USD
 - [upcycled poster notebook](https://merch.mxmtoon.com/products/preorder-upcycled-poster-notebook): notebook made from upcycled mxmtoon tour posters Size: 5"x8.25"
-  Updated: 2026-12-10T20:39:30Z
+  Updated: 2026-12-15T04:17:26Z
   Vendor: mxmtoon
   Product Type: Accessories
   Availability: Available
@@ -266,14 +266,14 @@ your agent can transact everywhere.
     Availability: Available
     Price: $30.00 USD
 - [plum blossom - limited edition vinyl](https://merch.mxmtoon.com/products/plum-blossom-limited-edition-vinyl): 2 sided LP featuring mxmtoon's latest EP, plum blossom (revisited) on side a, and debut EP, plum blossom, on side b. Pressed in purple and white dual color vinyl. SIDE A the idea of you (revisited) cliché (revisited) feelings are fatal (revisited) stuck (revisited) temporary nothing (revisited) hong kong (revisited) 1-800-DATEME (revisited) SIDE B cliché i feel like chet feelings are fatal the idea of you porcelain temporary nothing i miss you Release Date: march 2024
-  Updated: 2026-12-10T20:39:33Z
+  Updated: 2026-12-17T02:41:55Z
   Vendor: mxmtoon
   Product Type: Vinyl
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0503/5094/8546/files/mxmtplumblossomfront.png?v=1774462988
   Price: $27.00 USD
 - [the masquerade - transparent blue vinyl](https://merch.mxmtoon.com/products/the-masquerade-transparent-blue-vinyl): Experience the triumphant return of singer-songwriter mxmtoon's iconic masterpiece and debut album, the masquerade, as it celebrates its 5th anniversary. Out now via AWAL Recordings, this special edition pays homage to the unwavering passion and raw emotion that captured hearts worldwide upon its initial release. This original 10-track album is now being released alongside an intimate collection of acoustic recordings, inviting you to rediscover the soulful essence of mxmtoon's musical genius. "i can’t believe it’s been five years of this record! the masquerade forever changed my life when i first released it, and it continues to find new meaning and life every day since thanks to the people who support it. i’m so grateful for the journey i’ve embarked on these past five years and i owe so much to these songs for getting me here. i’m so thankful for your continuous support too as i’ve not only released more music, but grown up alongside you. it’s the greatest privilege of my life to learn about who i am and share the songs i write with such good company. happy birthday to the masquerade :) much love, maia" Release Date: may 7th, 2024
-  Updated: 2026-12-10T20:39:34Z
+  Updated: 2026-12-17T02:41:56Z
   Vendor: mxmtoon
   Product Type: Vinyl
   Availability: Available
@@ -373,14 +373,14 @@ your agent can transact everywhere.
   Image: https://cdn.shopify.com/s/files/1/0503/5094/8546/files/MXMTbumperstickerset.png?v=1722365355
   Price: $15.00 USD
 - [liminal space - exclusive cloudy green vinyl](https://merch.mxmtoon.com/products/liminal-space-exclusive-cloudy-green-vinyl): Exclusive cloudy green pressing release date: november 1st, 2024
-  Updated: 2026-12-13T18:46:46Z
+  Updated: 2026-12-17T02:31:36Z
   Vendor: mxmtoon
   Product Type: Vinyl
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0503/5094/8546/files/mxmtliminald2cvinyl.png?v=1774462988
   Price: $29.00 USD
 - [mxmtoon logo sticker](https://merch.mxmtoon.com/products/mxmtoon-logo-sticker): vinyl sticker
-  Updated: 2026-12-10T20:39:38Z
+  Updated: 2026-12-15T04:17:26Z
   Vendor: mxmtoon
   Product Type: Sticker
   Availability: Available
@@ -436,7 +436,7 @@ your agent can transact everywhere.
     Availability: Not Available
     Price: $65.00 USD
 - [rising - cassette *signed*](https://merch.mxmtoon.com/products/rising-cassette-signed): This copy is hand-signed by mxmtoon! mxmtoon's second full-length, rising. Clear cassette Release Date: May 20, 2022Record Label: AWAL Recordings America, Inc.Format + Color: Cassette Tracklist: 1. mona lisa2. learn to love you3. victim of nostalgia4. sad disco5. frown 6. florida7. scales8. growing pains9. dizzy10. haze11. dance (end of the world) 12. coming of age
-  Updated: 2026-12-10T20:39:41Z
+  Updated: 2026-12-15T04:17:23Z
   Vendor: mxmtoon
   Product Type: Cassette
   Availability: Available
@@ -488,22 +488,22 @@ your agent can transact everywhere.
 ## Collections
 
 - [home page](https://merch.mxmtoon.com/collections/frontpage)
-  Updated: 2026-12-14T12:08:50Z
+  Updated: 2026-12-17T12:05:31Z
   Total Products: 110
 - [shirts](https://merch.mxmtoon.com/collections/shirts)
-  Updated: 2026-12-10T20:29:12Z
+  Updated: 2026-12-15T12:11:03Z
   Total Products: 50
 - [sweatshirts](https://merch.mxmtoon.com/collections/sweatshirts)
   Updated: 2026-12-10T20:29:12Z
   Total Products: 14
 - [music](https://merch.mxmtoon.com/collections/music)
-  Updated: 2026-12-14T12:08:50Z
+  Updated: 2026-12-17T12:05:31Z
   Total Products: 43
 - [headwear](https://merch.mxmtoon.com/collections/headwear)
   Updated: 2026-12-10T20:29:12Z
   Total Products: 9
 - [accessories](https://merch.mxmtoon.com/collections/accessories)
-  Updated: 2026-12-12T12:08:57Z
+  Updated: 2026-12-15T12:11:03Z
   Total Products: 56
 - [vintage](https://merch.mxmtoon.com/collections/vintage)
   Updated: 2026-12-10T20:29:12Z
@@ -515,7 +515,7 @@ your agent can transact everywhere.
   Updated: 2026-12-10T20:29:12Z
   Total Products: 0
 - [All](https://merch.mxmtoon.com/collections/all)
-  Updated: 2026-12-14T12:08:50Z
+  Updated: 2026-12-17T12:05:31Z
   Total Products: 182
 - [posters](https://merch.mxmtoon.com/collections/posters)
   Updated: 2026-12-10T20:29:12Z
@@ -533,28 +533,28 @@ your agent can transact everywhere.
   Updated: 2026-12-10T20:29:13Z
   Total Products: 6
 - [apparel](https://merch.mxmtoon.com/collections/apparel)
-  Updated: 2026-12-10T20:29:13Z
+  Updated: 2026-12-15T12:11:03Z
   Total Products: 73
 - [Spotify Fans First](https://merch.mxmtoon.com/collections/spotify-fans-first)
   Updated: 2026-12-10T20:29:13Z
   Total Products: 0
 - [rising](https://merch.mxmtoon.com/collections/rising)
-  Updated: 2026-12-13T12:04:56Z
+  Updated: 2026-12-15T12:11:03Z
   Total Products: 18
 - [Misc](https://merch.mxmtoon.com/collections/misc)
-  Updated: 2026-12-12T12:08:57Z
+  Updated: 2026-12-15T12:11:03Z
   Total Products: 35
 - [rising (the tour) merch](https://merch.mxmtoon.com/collections/rising-tour)
   Updated: 2026-12-10T20:29:13Z
   Total Products: 13
 - [new arrivals](https://merch.mxmtoon.com/collections/new-arrivals)
-  Updated: 2026-12-13T12:04:56Z
+  Updated: 2026-12-15T12:11:03Z
   Total Products: 34
 - [bittersweet daze tour merch](https://merch.mxmtoon.com/collections/bittersweet-daze-tour-merch)
   Updated: 2026-12-12T12:08:57Z
   Total Products: 6
 - [plum blossom (revisited)](https://merch.mxmtoon.com/collections/plum-blossom-revisited)
-  Updated: 2026-12-10T20:29:13Z
+  Updated: 2026-12-17T12:05:31Z
   Total Products: 7
 - [graphic novels](https://merch.mxmtoon.com/collections/graphic-novels)
   Updated: 2026-12-10T20:29:13Z
@@ -563,7 +563,7 @@ your agent can transact everywhere.
   Updated: 2026-12-10T20:29:13Z
   Total Products: 11
 - [the spring line](https://merch.mxmtoon.com/collections/the-spring-line)
-  Updated: 2026-12-10T20:29:14Z
+  Updated: 2026-12-17T12:05:31Z
   Total Products: 7
 - [$40](https://merch.mxmtoon.com/collections/40)
   Updated: 2026-12-10T20:29:14Z
@@ -575,22 +575,22 @@ your agent can transact everywhere.
   Updated: 2026-12-10T20:29:14Z
   Total Products: 26
 - [$10 & under](https://merch.mxmtoon.com/collections/smart-collection)
-  Updated: 2026-12-12T12:08:57Z
+  Updated: 2026-12-15T12:11:03Z
   Total Products: 41
 - [the signed section](https://merch.mxmtoon.com/collections/the-signed-section)
-  Updated: 2026-12-10T20:29:14Z
+  Updated: 2026-12-15T12:11:03Z
   Total Products: 11
 - [summer tour merch](https://merch.mxmtoon.com/collections/summer-tour-merch)
   Updated: 2026-12-10T20:29:14Z
   Total Products: 3
 - [all](https://merch.mxmtoon.com/collections/all-1)
-  Updated: 2026-12-14T12:08:50Z
+  Updated: 2026-12-17T12:05:31Z
   Total Products: 182
 - [i  texas](https://merch.mxmtoon.com/collections/i--texas)
   Updated: 2026-12-10T20:29:14Z
   Total Products: 4
 - [liminal space](https://merch.mxmtoon.com/collections/liminal-space)
-  Updated: 2026-12-14T12:08:50Z
+  Updated: 2026-12-17T12:05:31Z
   Total Products: 7
 - [liminal space collection](https://merch.mxmtoon.com/collections/liminal-space-collection)
   Updated: 2026-12-10T20:29:14Z
@@ -602,7 +602,7 @@ your agent can transact everywhere.
   Updated: 2026-12-10T20:29:15Z
   Total Products: 6
 - [liminal space tour](https://merch.mxmtoon.com/collections/liminal-space-tour)
-  Updated: 2026-12-10T20:29:15Z
+  Updated: 2026-12-15T12:11:03Z
   Total Products: 5
 - [](https://merch.mxmtoon.com/collections/)
   Updated: 2026-12-10T20:29:15Z
@@ -611,10 +611,10 @@ your agent can transact everywhere.
   Updated: 2026-12-10T20:29:15Z
   Total Products: 4
 - [Stocking Stuffers](https://merch.mxmtoon.com/collections/stocking-stuffers)
-  Updated: 2026-12-12T12:08:57Z
+  Updated: 2026-12-15T12:11:03Z
   Total Products: 9
 - [all merch](https://merch.mxmtoon.com/collections/all-merch)
-  Updated: 2026-12-12T12:08:57Z
+  Updated: 2026-12-15T12:11:03Z
   Total Products: 139
 
 ## Store Pages
