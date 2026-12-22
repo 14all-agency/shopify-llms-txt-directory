@@ -6,7 +6,7 @@
 - Timezone: Europe/Oslo
 - Created At: 2025-05-29T11:01:59Z
 - Contact Email: gloriousnorway@gmail.com
-- Updated At: 2026-12-15T01:05:53.266Z
+- Updated At: 2026-12-22T01:05:54.790Z
 
 ## Products
 
@@ -15,7 +15,7 @@
 Shop wedding gowns & bridesmaid dresses online
 
 mermaid wedding dress
-  Updated: 2026-08-28T22:22:03Z
+  Updated: 2026-12-17T10:00:30Z
   Vendor: Bridedresses4you
   Product Type: Bridedress
   Availability: Available
@@ -42,14 +42,14 @@ mermaid wedding dress
     Availability: Available
     Price: 1 200,00 € EUR
 - [BridedressDiana](https://bridedresses4you.com/products/bridedressdiana): lovelybridedress Delivery time 5-6 weeks
-  Updated: 2026-08-28T22:22:03Z
+  Updated: 2026-12-17T10:00:31Z
   Vendor: Min butikk
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0947/8153/8594/files/0e5dde_e2d04e29696747c28cedeb94e9e5444f_mv2.jpg?v=1748520155
   Price: 1 200,00 € EUR
 - [Bridedress Lise](https://bridedresses4you.com/products/bridedress-lise): Picture info:Model size - EU36, Height 180cmThe color of the dress shown - ivory with nude V-neck wedges Train length in the photo: 50 cm
-  Updated: 2026-08-28T22:22:03Z
+  Updated: 2026-12-17T10:00:31Z
   Vendor: Bridedresses4you
   Product Type: 
   Availability: Available
@@ -73,7 +73,7 @@ mermaid wedding dress
     Availability: Available
     Price: 1 200,00 € EUR
 - [Bridedress Nika](https://bridedresses4you.com/products/bridedress-nika): Picture info:Model size - EU40, Height 180cmThe color of the dress shown - ivory with nude top and back Train length in the photo: 50 CM
-  Updated: 2026-08-28T22:22:03Z
+  Updated: 2026-12-17T10:00:31Z
   Vendor: Bridedresses4you
   Product Type: 
   Availability: Available
@@ -99,7 +99,7 @@ mermaid wedding dress
     Availability: Not Available
     Price: 1 300,00 € EUR
 - [Anett Elegant A-Line Wedding Dress](https://bridedresses4you.com/products/bridedress-anett): Elegant and romantic lace wedding dress with a delicate embroidered bodice and an airy tulle skirt, designed for the bride who wants a feminine and sophisticated look on her special day. The beautifully detailed bodice features delicate floral and leaf lace appliqué, creating an intricate and luxurious finish. Shimmering embroidered details add subtle sparkle, while the elegant asymmetric shoulder design gives the gown a contemporary and distinctive silhouette. The open back adds a touch of modern elegance and beautifully complements the intricate lace detailing. The fitted bodice gently defines the waist before flowing into a soft, voluminous tulle skirt with multiple lightweight layers. The result is a timeless A-line wedding dress that combines romantic bridal elegance with modern sophistication. The lightweight tulle creates beautiful movement as you walk, while the floral lace appliqué adds a luxurious and feminine touch. Perfect for the bride dreaming of a romantic, elegant and timeless wedding dress, this gown is beautifully suited to a classic church wedding, luxury venue, garden ceremony, destination wedding or intimate celebration.
-  Updated: 2026-08-31T04:56:09Z
+  Updated: 2026-12-17T10:00:32Z
   Vendor: Bridedresses4you
   Product Type: 
   Availability: Available
@@ -123,7 +123,7 @@ mermaid wedding dress
     Availability: Available
     Price: 1 300,00 € EUR
 - [Bridedress Brenda](https://bridedresses4you.com/products/bridedress-brenda)
-  Updated: 2026-08-28T22:22:04Z
+  Updated: 2026-12-17T10:00:32Z
   Vendor: Bridedresses4you
   Product Type: 
   Availability: Available
@@ -150,7 +150,7 @@ mermaid wedding dress
     Availability: Available
     Price: 1 400,00 € EUR
 - [Elegant wedding dress Ashley](https://bridedresses4you.com/products/bridedress-ashley): Nice bridedress Ashley Picture info:Model size - EU34, Height 180cmThe color of the dress shown - ivory with nude V-neck wedge on the corset Train length in the photo: 50 CM
-  Updated: 2026-08-31T05:00:39Z
+  Updated: 2026-12-17T10:00:32Z
   Vendor: Bridedresses4you
   Product Type: 
   Availability: Available
@@ -177,7 +177,7 @@ mermaid wedding dress
     Availability: Available
     Price: 1 100,00 € EUR
 - [Ivory Wedding Dress Marcella | Bridedresses4you](https://bridedresses4you.com/products/bridedress-marcella): Ivory wedding dress Marcella with a 50 cm train. Available in sizes 34–46 from Bridedresses4you.
-  Updated: 2026-09-17T07:23:53Z
+  Updated: 2026-12-17T10:00:33Z
   Vendor: Bridedresses4you
   Product Type: Bridedress
   Availability: Available
@@ -207,7 +207,7 @@ mermaid wedding dress
     Availability: Available
     Price: 1 200,00 € EUR
 - [Ivory Wedding Dress Collen | Bridedresses4you](https://bridedresses4you.com/products/bridedress-collen): Ivory wedding dress Collen with a 50 cm train. Available in sizes 36–48 from Bridedresses4you.
-  Updated: 2026-09-17T14:56:26Z
+  Updated: 2026-12-17T10:00:33Z
   Vendor: Bridedresses4you
   Product Type: Bridedress
   Availability: Available
@@ -233,7 +233,7 @@ mermaid wedding dress
     Availability: Available
     Price: 1 200,00 € EUR
 - [Ivory Beach Wedding Dress | Bridedresses4you](https://bridedresses4you.com/products/bridedress-beach): Ivory beach wedding dress with nude backlight on the corset and a 50 cm train. Available in sizes 34–48 from Bridedresses4you.
-  Updated: 2026-09-17T14:41:57Z
+  Updated: 2026-12-17T10:00:34Z
   Vendor: Bridedresses4you
   Product Type: Bridedress
   Availability: Available
@@ -263,7 +263,7 @@ mermaid wedding dress
     Availability: Available
     Price: 800,00 € EUR
 - [Ivory Wedding Dress Jerry | Bridedresses4you](https://bridedresses4you.com/products/weddingdress-jerry): Ivory wedding dress Jerry with nude backlight detail and a 50 cm train. Available in sizes 34–46 from Bridedresses4you.
-  Updated: 2026-09-17T07:14:42Z
+  Updated: 2026-12-17T10:00:34Z
   Vendor: Bridedresses4you
   Product Type: Bridedress
   Availability: Available
@@ -290,7 +290,7 @@ mermaid wedding dress
     Availability: Available
     Price: 1 300,00 € EUR
 - [Ivory Wedding Dress Ava | Bridedresses4you](https://bridedresses4you.com/products/bridedress-ava): Ivory wedding dress Ava with a nude V-neck detail. Available in sizes 36–46 from Bridedresses4you, with 4-week delivery.
-  Updated: 2026-09-17T13:56:49Z
+  Updated: 2026-12-17T10:00:35Z
   Vendor: Bridedresses4you
   Product Type: Bridedress
   Availability: Available
@@ -314,7 +314,7 @@ mermaid wedding dress
     Availability: Available
     Price: 1 400,00 € EUR
 - [Wedding dress Fiammetta | Bridedresses4you](https://bridedresses4you.com/products/wedding-dress-fiammetta): Wedding dress Fiammetta in ivory with soft peach backlight details and a nude V-neck wedge. Available in sizes 34–46 from Bridedresses4you.
-  Updated: 2026-09-17T13:53:53Z
+  Updated: 2026-12-17T10:00:35Z
   Vendor: Bridedresses4you
   Product Type: Bridedress
   Availability: Available
@@ -341,7 +341,7 @@ mermaid wedding dress
     Availability: Available
     Price: 2 000,00 € EUR
 - [Ivory Wedding Dress Zoe | Bridedresses4you](https://bridedresses4you.com/products/bridedress-zoe): Ivory wedding dress Zoe with nude backlight details and a nude V-neck. Available in sizes 38–46 from Bridedresses4you.
-  Updated: 2026-09-17T15:01:20Z
+  Updated: 2026-12-17T10:00:35Z
   Vendor: Bridedresses4you
   Product Type: Bridedress
   Availability: Available
@@ -362,7 +362,7 @@ mermaid wedding dress
     Availability: Available
     Price: 1 500,00 € EUR
 - [Luxury wedding dress Winona | Bridedresses4you](https://bridedresses4you.com/products/bridedress-winona): Luxury wedding dress Winona with corset, ivory colour and nude backlight details. Available to order in sizes 36–46 from Bridedresses4you.
-  Updated: 2026-09-17T14:29:45Z
+  Updated: 2026-12-17T10:00:36Z
   Vendor: Bridedresses4you
   Product Type: Bridedress
   Availability: Available
@@ -386,7 +386,7 @@ mermaid wedding dress
     Availability: Available
     Price: 1 800,00 € EUR
 - [Ivory Wedding Dress Wien | Bridedresses4you](https://bridedresses4you.com/products/wedding-dress-winona-1): Ivory wedding dress Wien with nude backlight details and nude V-neck wedges. Available in sizes 36–46, delivery 4–5 weeks.
-  Updated: 2026-09-17T14:16:24Z
+  Updated: 2026-12-17T10:00:36Z
   Vendor: Bridedresses4you
   Product Type: Bridedress
   Availability: Available
@@ -410,7 +410,7 @@ mermaid wedding dress
     Availability: Available
     Price: 1 900,00 € EUR
 - [Ivory Wedding Dress Loreena | Bridedresses4you](https://bridedresses4you.com/products/bridedress-loreena): Ivory wedding dress Loreena with nude backlight details and a nude V-neck. Available in sizes 34–46 from Bridedresses4you.
-  Updated: 2026-09-17T16:52:59Z
+  Updated: 2026-12-17T10:00:36Z
   Vendor: Bridedresses4you
   Product Type: Bridedress
   Availability: Available
@@ -437,7 +437,7 @@ mermaid wedding dress
     Availability: Available
     Price: 1 800,00 € EUR
 - [Ivory Wedding Dress Ellie | Bridedresses4you](https://bridedresses4you.com/products/weddingdress-ellie): Ivory wedding dress Ellie with nude backlight details on the corset and skirt. Available in sizes 34–46 from Bridedresses4you.
-  Updated: 2026-09-17T14:15:27Z
+  Updated: 2026-12-17T10:00:37Z
   Vendor: Bridedresses4you
   Product Type: Bridedress
   Availability: Available
@@ -464,7 +464,7 @@ mermaid wedding dress
     Availability: Available
     Price: 1 500,00 € EUR
 - [Ivory Wedding Dress Maria | Bridedresses4you](https://bridedresses4you.com/products/uten-tittel-27-juli_13-10): Ivory wedding dress Maria with nude backlight details and a nude V-neck. Available in sizes 36–44 from Bridedresses4you.
-  Updated: 2026-09-17T14:32:52Z
+  Updated: 2026-12-17T10:00:37Z
   Vendor: Bridedresses4you
   Product Type: Bridedress
   Availability: Available
@@ -484,7 +484,7 @@ mermaid wedding dress
     Availability: Available
     Price: 1 300,00 € EUR
 - [Ivory Wedding Dress Aurelie | Bridedresses4you](https://bridedresses4you.com/products/weddingdress-aurelie): Ivory wedding dress Aurelie with nude backlight details and a nude V-neck. Available in sizes 34–46 from Bridedresses4you.
-  Updated: 2026-09-17T14:28:38Z
+  Updated: 2026-12-17T10:00:38Z
   Vendor: Bridedresses4you
   Product Type: Bridedress
   Availability: Available
@@ -511,7 +511,7 @@ mermaid wedding dress
     Availability: Available
     Price: 1 300,00 € EUR
 - [Ivory Wedding Dress Elisabeth | Bridedresses4you](https://bridedresses4you.com/products/wedding-dress-elisabeth): Ivory wedding dress Elisabeth with nude cup details and an ivory skirt. Available in sizes 36–46, with 4-week delivery.
-  Updated: 2026-09-17T15:54:08Z
+  Updated: 2026-12-17T10:00:38Z
   Vendor: Bridedresses4you
   Product Type: Bridedress
   Availability: Available
@@ -535,7 +535,7 @@ mermaid wedding dress
     Availability: Available
     Price: 3 000,00 € EUR
 - [Ivory Wedding Dress Tilda | Bridedresses4you](https://bridedresses4you.com/products/bridedress-tilda): Ivory wedding dress Tilda with nude backlight details on the corset and skirt. Available in sizes 34–46 from Bridedresses4you.
-  Updated: 2026-09-17T14:59:58Z
+  Updated: 2026-12-17T10:00:39Z
   Vendor: Bridedresses4you
   Product Type: Bridedress
   Availability: Available
@@ -562,7 +562,7 @@ mermaid wedding dress
     Availability: Available
     Price: 1 000,00 € EUR
 - [Wedding Dress Letizia – Elegant Bridal Look, Sizes 34–46](https://bridedresses4you.com/products/bridress-letizia): Elegant wedding dress Letizia for a beautiful and timeless bridal look. Available in sizes 34–46 from Bridedresses4you.
-  Updated: 2026-11-22T13:55:18Z
+  Updated: 2026-12-17T10:00:39Z
   Vendor: Bridedresses4you
   Product Type: Bridedress
   Availability: Available
@@ -589,7 +589,7 @@ mermaid wedding dress
     Availability: Available
     Price: 1 200,00 € EUR
 - [Ivory Wedding Dress Tyra | Bridedresses4you](https://bridedresses4you.com/products/uten-tittel-9-des-_20-45): Ivory wedding dress Tyra with a nude top detail and 50 cm train. Available in sizes 38 and 42 from Bridedresses4you.
-  Updated: 2026-09-17T15:47:53Z
+  Updated: 2026-12-17T10:00:39Z
   Vendor: Bridedresses4you
   Product Type: Bridedress
   Availability: Available
@@ -600,7 +600,7 @@ mermaid wedding dress
     Availability: Available
     Price: 1 200,00 € EUR
 - [Elegant Bridal Gown Victoria | Bridedresses4you](https://bridedresses4you.com/products/bridedress-victoria): Elegant bridal gown Victoria for a timeless wedding-day look. Available in sizes 38–44 from Bridedresses4you.
-  Updated: 2026-09-17T14:05:43Z
+  Updated: 2026-12-17T10:00:40Z
   Vendor: Bridedresses4you
   Product Type: Bridedress
   Availability: Available
@@ -618,7 +618,7 @@ mermaid wedding dress
     Availability: Available
     Price: 1 200,00 € EUR
 - [Heavenly wedding dress | Bridedresses4you](https://bridedresses4you.com/products/heavenly-bridedress): Heavenly wedding dress in ivory with a beautiful split detail. Available in multiple sizes from Bridedresses4you.
-  Updated: 2026-09-17T13:45:28Z
+  Updated: 2026-12-17T10:00:40Z
   Vendor: Bridedresses4you
   Product Type: Bridedress
   Availability: Available
@@ -645,7 +645,7 @@ mermaid wedding dress
     Availability: Available
     Price: 1 100,00 € EUR
 - [Ivory Wedding Dress Fella – Nude Details, Sizes 38–46](https://bridedresses4you.com/products/weddingdress-fella): Discover Fella, an ivory wedding dress with nude details on the corset and skirt. Available in sizes 38–46 at Bridedresses4you.
-  Updated: 2026-11-22T13:08:06Z
+  Updated: 2026-12-17T10:00:41Z
   Vendor: Bridedresses4you
   Product Type: Bridedress
   Availability: Available
@@ -669,7 +669,7 @@ mermaid wedding dress
 ## Collections
 
 - [Startside](https://bridedresses4you.com/collections/frontpage): Bridedresses in good qualitry
-  Updated: 2026-09-16T19:23:47Z
+  Updated: 2026-12-16T19:31:58Z
   Total Products: 12
 
 ## Store Pages
@@ -686,7 +686,7 @@ mermaid wedding dress
 ## Policies
 
 - [Privacy Policy](https://bridedresses4you.com/policies/privacy-policy)
-  Updated: 2026-12-09T04:13:59Z
+  Updated: 2026-12-15T17:45:44Z
 - [Refund Policy](https://bridedresses4you.com/policies/refund-policy)
   Updated: 2025-06-14T13:16:43Z
 - [Terms of Service](https://bridedresses4you.com/policies/terms-of-service)
