@@ -83,12 +83,12 @@ your agent can transact everywhere.
 - Timezone: America/Chicago
 - Created At: 2022-08-15T20:35:15Z
 - Contact Email: support@merchmadeeasy.com
-- Updated At: 2026-12-15T01:31:28.320Z
+- Updated At: 2026-12-22T01:43:36.946Z
 
 ## Products
 
 - [Black Have It All Crewneck](https://taylortomlinsonstore.merchmadeeasy.com/products/black-jacket-crewneck-sweatshirt): Black TTOM Productions crewneck. Unisex
-  Updated: 2026-12-08T21:58:14Z
+  Updated: 2026-12-17T02:19:07Z
   Vendor: Taylor Tomlinson Store
   Product Type: Crewneck
   Availability: Available
@@ -112,7 +112,7 @@ your agent can transact everywhere.
     Availability: Not Available
     Price: $40.00 USD
 - [Black Have It All Tour Tee](https://taylortomlinsonstore.merchmadeeasy.com/products/black-have-it-all-tour-tee): Taylor Tomlinson's Official Have It All tour tee with the listed dates on the back. Black Unisex 100% Cotton
-  Updated: 2026-12-08T21:57:59Z
+  Updated: 2026-12-19T21:25:45Z
   Vendor: Taylor Tomlinson Store
   Product Type: T-Shirt
   Availability: Available
@@ -166,21 +166,21 @@ your agent can transact everywhere.
     Image: https://cdn.shopify.com/s/files/1/0593/6172/2421/files/HaveItAll2023Back_ea5b5904-94df-4c22-9906-e87768ce9d9d.png?v=1687384381
     Price: $12.50 USD
 - [Black Jacket Hat](https://taylortomlinsonstore.merchmadeeasy.com/products/black-jacket-hat): 100% cotton twill dad hat in black
-  Updated: 2026-12-09T03:05:57Z
+  Updated: 2026-12-16T15:55:42Z
   Vendor: Taylor Tomlinson Store
   Product Type: Hat
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0593/6172/2421/products/JACKETHATFINAL.png?v=1662745935
   Price: $30.00 USD
 - [Black Hot Hat](https://taylortomlinsonstore.merchmadeeasy.com/products/black-hot-hat): 'hot' embroidered on a black, adjustable strap, dad hat. "TTOM Productions" embroidered above the strap on the back.
-  Updated: 2026-12-01T16:00:12Z
+  Updated: 2026-12-16T15:55:42Z
   Vendor: Taylor Tomlinson Store
   Product Type: Hat
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0593/6172/2421/products/HOTHATFINAL.png?v=1662745884
   Price: $25.00 USD
 - [Black Have It All Sweatpants](https://taylortomlinsonstore.merchmadeeasy.com/products/black-have-it-all-sweatpants): Only available online! 50% cotton / 50% polyester sweatpants in black
-  Updated: 2026-12-09T13:00:56Z
+  Updated: 2026-12-17T02:19:07Z
   Vendor: Taylor Tomlinson Store
   Product Type: Sweatpants
   Availability: Available
@@ -201,28 +201,28 @@ your agent can transact everywhere.
     Availability: Available
     Price: $40.00 USD
 - [Greeting Card Set](https://taylortomlinsonstore.merchmadeeasy.com/products/greeting-card-set): Set of 8 greeting cards to let you know your loved ones how you really feel. ﻿5x7 in greeting card set with 8 envelopes included
-  Updated: 2026-12-01T16:00:13Z
+  Updated: 2026-12-18T08:20:42Z
   Vendor: Taylor Tomlinson Store
   Product Type: Stationery
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0593/6172/2421/files/TTOMColorCards.png?v=1693511767
   Price: $10.00 USD
 - [Have It All Makeup Bag](https://taylortomlinsonstore.merchmadeeasy.com/products/have-it-all-makeup-bag): 12oz cotton cosmetic bag in black
-  Updated: 2026-12-01T16:00:13Z
+  Updated: 2026-12-16T15:55:44Z
   Vendor: Taylor Tomlinson Store
   Product Type: Bag
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0593/6172/2421/files/TTOMMakeupBag_Front.png?v=1693534713
   Price: $10.00 USD
 - [White TTOM Productions Tumbler](https://taylortomlinsonstore.merchmadeeasy.com/products/white-ttom-productions-tumbler): Matte white 17oz tumbler with straw
-  Updated: 2026-12-05T18:45:48Z
+  Updated: 2026-12-16T15:55:44Z
   Vendor: Taylor Tomlinson Store
   Product Type: Drinkware
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0593/6172/2421/files/TTOMWhiteTumbler.png?v=1693535021
   Price: $15.00 USD
 - [Save Me Tour Tee](https://taylortomlinsonstore.merchmadeeasy.com/products/save-me-tour-tee): 100% combed ringspun cotton t-shirt in black
-  Updated: 2026-12-09T12:04:03Z
+  Updated: 2026-12-18T08:20:43Z
   Vendor: Taylor Tomlinson Store
   Product Type: T-Shirt
   Availability: Available
@@ -243,10 +243,10 @@ your agent can transact everywhere.
     Availability: Available
     Price: $28.00 USD
   - [3XL](https://taylortomlinsonstore.merchmadeeasy.com/products/save-me-tour-tee?variant=43997627908149)
-    Availability: Available
+    Availability: Not Available
     Price: $28.00 USD
 - [Doodle Tee](https://taylortomlinsonstore.merchmadeeasy.com/products/doodle-tee): 100% combed ringspun cotton t-shirt in black
-  Updated: 2026-12-13T19:55:06Z
+  Updated: 2026-12-17T01:45:36Z
   Vendor: Taylor Tomlinson Store
   Product Type: T-Shirt
   Availability: Available
@@ -270,28 +270,28 @@ your agent can transact everywhere.
     Availability: Available
     Price: $28.00 USD
 - [Pop Art Tote](https://taylortomlinsonstore.merchmadeeasy.com/products/pop-art-tote): 100% cotton oversized tote in black
-  Updated: 2026-12-11T20:26:06Z
+  Updated: 2026-12-16T15:55:45Z
   Vendor: Taylor Tomlinson Store
   Product Type: Tote
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0593/6172/2421/files/TTOMBiPrideTote.png?v=1727470116
   Price: $21.00 USD
 - [Save Me Hat](https://taylortomlinsonstore.merchmadeeasy.com/products/save-me-hat): 100% cotton dad hat in black
-  Updated: 2026-11-28T17:28:31Z
+  Updated: 2026-12-16T15:55:46Z
   Vendor: Taylor Tomlinson Store
   Product Type: Hat
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0593/6172/2421/files/TTOMSMHatFront.png?v=1727470649
   Price: $24.50 USD
 - [Save Me Sticker Pack](https://taylortomlinsonstore.merchmadeeasy.com/products/save-me-sticker-pack): Die cut sticker pack, each sticker measures approximately 3.25" wide
-  Updated: 2026-12-01T02:50:27Z
+  Updated: 2026-12-18T08:20:43Z
   Vendor: Taylor Tomlinson Store
   Product Type: Sticker
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0593/6172/2421/files/TTOMStickerPackAssemb.png?v=1727470742
   Price: $10.50 USD
 - [Save Me Crewneck](https://taylortomlinsonstore.merchmadeeasy.com/products/save-me-crewneck): 80% cotton 20% recycled polyester crewneck in black
-  Updated: 2026-12-13T19:54:56Z
+  Updated: 2026-12-16T15:55:46Z
   Vendor: Taylor Tomlinson Store
   Product Type: Crewneck
   Availability: Available
@@ -315,7 +315,7 @@ your agent can transact everywhere.
     Availability: Available
     Price: $49.00 USD
 - [Save Me Long Sleeve](https://taylortomlinsonstore.merchmadeeasy.com/products/save-me-long-sleeve): 100% cotton long sleeve t-shirt in black
-  Updated: 2026-12-09T12:08:04Z
+  Updated: 2026-12-16T15:55:47Z
   Vendor: Taylor Tomlinson Store
   Product Type: Long Sleeve
   Availability: Available
@@ -339,7 +339,7 @@ your agent can transact everywhere.
     Availability: Available
     Price: $35.00 USD
 - [Save Me Embroidered Baby Tee](https://taylortomlinsonstore.merchmadeeasy.com/products/save-me-embroidered-baby-tee): 100% cotton micro-rib baby tee in black. Made in Los Angeles. Shrinks 7% in wash and stretches up to 2x its original size.
-  Updated: 2026-12-12T04:50:26Z
+  Updated: 2026-12-16T15:55:47Z
   Vendor: Taylor Tomlinson Store
   Product Type: T-Shirt
   Availability: Available
@@ -363,64 +363,64 @@ your agent can transact everywhere.
 ## Collections
 
 - [Apparel](https://taylortomlinsonstore.merchmadeeasy.com/collections/aparrel)
-  Updated: 2026-12-14T12:16:11Z
+  Updated: 2026-12-21T12:12:56Z
   Total Products: 18
 - [Accessories](https://taylortomlinsonstore.merchmadeeasy.com/collections/accessories)
-  Updated: 2026-12-12T12:23:49Z
+  Updated: 2026-12-19T12:17:39Z
   Total Products: 18
 - [All](https://taylortomlinsonstore.merchmadeeasy.com/collections/all)
-  Updated: 2026-12-14T12:16:11Z
+  Updated: 2026-12-21T12:12:56Z
   Total Products: 21
 - [](https://taylortomlinsonstore.merchmadeeasy.com/collections/)
-  Updated: 2026-12-14T12:16:11Z
+  Updated: 2026-12-19T12:17:39Z
   Total Products: 26
 - [ with It Tour Collection - Up to 75% Off!](https://taylortomlinsonstore.merchmadeeasy.com/collections/-with-it-tour)
-  Updated: 2025-10-14T21:40:30Z
+  Updated: 2026-12-16T15:54:35Z
   Total Products: 10
 - [Have It All - 2022](https://taylortomlinsonstore.merchmadeeasy.com/collections/the-have-it-all-tour)
-  Updated: 2026-12-09T12:16:41Z
+  Updated: 2026-12-21T12:12:56Z
   Total Products: 9
 - [Candles](https://taylortomlinsonstore.merchmadeeasy.com/collections/candles): Taylor Tomlinson Candles. Changed My Whole Life Candle and Nostalgically Horny Boxed Candle.
-  Updated: 2026-04-14T21:02:51Z
+  Updated: 2026-12-16T15:54:35Z
   Total Products: 2
 - [ With It Collection](https://taylortomlinsonstore.merchmadeeasy.com/collections/-with-it-collection)
-  Updated: 2026-06-02T02:48:29Z
+  Updated: 2026-12-16T15:54:35Z
   Total Products: 6
 - [Have It All - 2023](https://taylortomlinsonstore.merchmadeeasy.com/collections/have-it-all-2023)
-  Updated: 2026-12-06T12:17:17Z
+  Updated: 2026-12-19T12:17:39Z
   Total Products: 7
 - [Have It All](https://taylortomlinsonstore.merchmadeeasy.com/collections/have-it-all)
-  Updated: 2026-12-09T12:16:41Z
+  Updated: 2026-12-21T12:12:56Z
   Total Products: 13
 - [Vintage Collection](https://taylortomlinsonstore.merchmadeeasy.com/collections/vintage-collection)
-  Updated: 2026-06-02T04:49:09Z
+  Updated: 2026-12-16T15:54:35Z
   Total Products: 1
 - [Save Me Tour](https://taylortomlinsonstore.merchmadeeasy.com/collections/save-me-tour)
-  Updated: 2026-12-14T12:16:11Z
+  Updated: 2026-12-19T12:17:39Z
   Total Products: 10
 - [EasyGift All Products](https://taylortomlinsonstore.merchmadeeasy.com/collections/easygift-all-products): EasyGift all products collection
-  Updated: 2026-12-14T12:16:11Z
+  Updated: 2026-12-21T12:12:56Z
   Total Products: 37
 - [Hats](https://taylortomlinsonstore.merchmadeeasy.com/collections/hats)
-  Updated: 2026-12-01T16:00:13Z
+  Updated: 2026-12-16T15:54:35Z
   Total Products: 4
 - [$10](https://taylortomlinsonstore.merchmadeeasy.com/collections/10)
-  Updated: 2026-12-02T12:15:40Z
+  Updated: 2026-12-19T12:17:39Z
   Total Products: 9
 - [$20](https://taylortomlinsonstore.merchmadeeasy.com/collections/20)
-  Updated: 2026-04-14T21:02:51Z
+  Updated: 2026-12-16T15:54:35Z
   Total Products: 0
 - [$30](https://taylortomlinsonstore.merchmadeeasy.com/collections/30)
-  Updated: 2026-12-14T12:16:11Z
+  Updated: 2026-12-18T12:18:30Z
   Total Products: 7
 - [Best Sellers](https://taylortomlinsonstore.merchmadeeasy.com/collections/best-sellers)
-  Updated: 2026-12-14T12:16:11Z
+  Updated: 2026-12-21T12:12:56Z
   Total Products: 37
 - [New Arrivals](https://taylortomlinsonstore.merchmadeeasy.com/collections/new-arrivals)
-  Updated: 2026-12-14T12:16:11Z
+  Updated: 2026-12-21T12:12:56Z
   Total Products: 37
 - [$10 Tees & $30 Crewnecks](https://taylortomlinsonstore.merchmadeeasy.com/collections/10-tees-30-crewnecks)
-  Updated: 2026-12-01T16:00:11Z
+  Updated: 2026-12-21T12:12:56Z
   Total Products: 3
 
 ## Store Pages
