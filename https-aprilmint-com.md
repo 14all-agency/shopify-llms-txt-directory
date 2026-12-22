@@ -6,12 +6,12 @@
 - Timezone: Asia/Taipei
 - Created At: 2020-05-06T12:41:58Z
 - Contact Email: evan5471@gmail.com
-- Updated At: 2026-12-15T00:28:23.849Z
+- Updated At: 2026-12-22T00:30:15.299Z
 
 ## Products
 
 - [Molly](https://aprilmint.com/products/molly): EDITOR'S NOTE APRIL MINT's 'Molly' one-piece is designed to turn heads on and off the beach - just slip on the matching skirt to style it as a bodysuit at night. The puffed front is enhanced by an elasticated top and draws attention to your style. Complement yours with overside hats and sunglasses. ALL ABOUT MINT ECO LUXE Super soft & breathable, all made from recycled materials and ocean-friendly. Ocean biodegradable materials Made from recycled PET bottles Chlorine resistant and antibacterial SPF 50+ protection 80% nylon / 20% spandex DETAILS & CARE Hand wash or dry clean Lotion, sunscreen, oil, and chlorine can cause discoloration of this item; this is not a manufacturing defect. Please follow the care instructions to keep your swimwear in the best condition. Imported SIZE & FIT Fits true to size, take your normal size Model is 177cm / 5'9" (Bust 87cm; Waist 61cm; Hips 89cm), wearing size S View Product measurements DELIVERY & RETURN Express: USD $0 Delivery between 9 am-8 pm, Monday to Friday Receive your purchases in 2-3 working days after your order has been accepted Delivery information for shipping to US Try your purchase on in the comfort of your own home and let us know straight away if you’d like a different size or a refund and we’ll collect from your home, work, or an alternative address. Find out more about our Shipping & return.
-  Updated: 2026-07-18T04:33:21Z
+  Updated: 2026-12-16T15:56:52Z
   Vendor: April Mint
   Product Type: one piece
   Availability: Available
@@ -53,7 +53,7 @@
     Availability: Available
     Price: $198.00 USD
 - [Charlotte](https://aprilmint.com/products/charlotte): EDITOR'S NOTE APRIL MINT's 'Charlotte' swimsuit is designed to turn heads. It's cut from black stretch fabric paneled with sheer black mesh. Uncomplicated. Minimal. Considered. Luxury. ALL ABOUT MINT ECO LUXE Super soft & breathable, all made from recycled materials and ocean-friendly. Ocean biodegradable materials Made from recycled PET bottles Chlorine resistant and antibacterial SPF 50+ protection 80% nylon / 20% spandex DETAILS & CARE Hand wash or dry clean Lotion, sunscreen, oil, and chlorine can cause discoloration of this item; this is not a manufacturing defect. Please follow the care instructions to keep your swimwear in the best condition. Imported SIZE & FIT - Fits true to size, take your normal size - Model is 177cm / 5'9" (Bust 87cm; Waist 61cm; Hips 89cm), wearing size S - View Product measurements DELIVERY & RETURN - Express: USD $0 - Delivery between 9 am-8 pm, Monday to Friday - Receive your purchases in 2-3 working days after your order has been accepted Delivery information for shipping to US Try your purchase on in the comfort of your own home and let us know straight away if you’d like a different size or a refund and we’ll collect from your home, work, or an alternative address. Find out more about our Shipping & return.
-  Updated: 2026-07-18T12:13:59Z
+  Updated: 2026-12-16T15:56:53Z
   Vendor: April Mint
   Product Type: one piece
   Availability: Available
@@ -67,7 +67,7 @@
     Image: https://cdn.shopify.com/s/files/1/0381/5912/2565/products/charlotte_black_01.jpg?v=1588954800
     Price: $218.00 USD
 - [Caroline](https://aprilmint.com/products/caroline): EDITOR'S NOTE The "Caroline" from APRIL MINT features a deep V-neckline and halterneck straps for added support. Crafted in Los Angeles from luxury fabric that smooths imperfections, it's perfect for poolside lounging or beach days. Pair with delicate gold jewelry for a chic look. ALL ABOUT MINT ECO LUXE Super soft & breathable, all made from recycled materials and ocean-friendly. Ocean biodegradable materials Made from recycled PET bottles Chlorine resistant and antibacterial SPF 50+ protection 80% nylon / 20% spandex DETAILS & CARE Hand wash or dry clean Lotion, sunscreen, oil, and chlorine can cause discoloration of this item; this is not a manufacturing defect. Please follow the care instructions to keep your swimwear in the best condition. Imported SIZE & FIT Fits true to size, take your normal size Model is 177cm / 5'9" (Bust 87cm; Waist 61cm; Hips 89cm), wearing size S View Product measurements DELIVERY & RETURN Express: USD $0 Delivery between 9 am-8 pm, Monday to Friday Receive your purchases in 2-3 working days after your order has been accepted Delivery information for shipping to US Try your purchase on in the comfort of your own home and let us know straight away if you’d like a different size or a refund and we’ll collect from your home, work, or an alternative address. Find out more about our Shipping & return.
-  Updated: 2026-07-17T23:20:38Z
+  Updated: 2026-12-16T15:56:54Z
   Vendor: April Mint
   Product Type: one piece
   Availability: Available
@@ -89,7 +89,7 @@
     Image: https://cdn.shopify.com/s/files/1/0381/5912/2565/products/caroline_01.jpg?v=1588959449
     Price: $198.00 USD
 - [Gigi High-Rise Tight 25"](https://aprilmint.com/products/gigi-legging): EDITOR'S NOTE: FLATTERING SILHOUETTE - Fall in love with the high waisted GiGi yoga leggings from our Spring Summer ‘20 collection! It sculpts your figure and supports the tummy with its 25-inch long waistband. ULTRA-COMFY, DUAL SENSATION FABRIC - Featuring a dual-sensation feature, our leggings for women feel cool on the inside and soft on the outside. It’s so comfortable it feels like your second skin. QUICK-DRYING, SWEAT-WICKING MATERIAL - Boasting a proprietary fabric, our running leggings help you stay cool in a hot, humid studio. Its breathable material wicks away sweat and dries quickly. IMPRESSIVE SHAPE RETENTION - Made of 80% nylon and 20% spandex, our women's leggings have a four-way stretch that does a great job of retaining its shape. Enjoy the freedom of movement! FOR ACTIVE LIFESTYLES - Designed for yoga and running, our sports leggings are perfect for women who like to stay active. Share your newfound comfort by making it your next gift for your yogi friends. DETAILS & CARE Black Lolux Pull on 80% Nylon, 20% spandex Machine wash Imported With pockets SIZE & FIT Fits true to size, take your normal size High-rise leggings Mid-weight, stretchy fabric Model is 177cm/5'10" Height 177cm; Bust 87cm; Waist 61cm; Hips 89cm and is wearing a size Small View Product measurements DELIVERY & RETURN Express: USD $0 Delivery between 9 am-8 pm, Monday to Friday Receive your purchases in 2-3 working days after your order has been accepted Delivery information for shipping to US Try your purchase on in the comfort of your own home and let us know straight away if you’d like a different size or a refund and we’ll collect from your home, work, or an alternative address. Find out more about our Shipping & return.
-  Updated: 2026-07-16T07:20:28Z
+  Updated: 2026-12-16T15:56:56Z
   Vendor: April Mint Los Angeles
   Product Type: Leggings
   Availability: Available
@@ -107,7 +107,7 @@
     Availability: Available
     Price: $98.00 USD
 - [Gift Card](https://aprilmint.com/products/gift-card): Shopping for someone else but not sure what to give them?Give them the gift of choice with a April Mint gift card. Gift cards are delivered by email and contain instructions to redeem them at checkout.Our gift cards have no additional processing fees.
-  Updated: 2026-07-28T06:36:29Z
+  Updated: 2026-12-16T15:56:56Z
   Vendor: April Mint
   Product Type: Gift Card
   Availability: Available
@@ -125,14 +125,14 @@
     Availability: Available
     Price: $100.00 USD
 - [Katherine](https://aprilmint.com/products/nude-palette-cover-up): EDITOR'S NOTE Inspired by a neutral palette, hand made details. Luxury with high-end casual. DETAILS & CARE 95 % Polyester, 5 % Cotton Imported Lotion, sunscreen, oil, and chlorine can cause discoloration of this item; this is not a manufacturing defect. Hand wash Please follow the care instructions to keep your cover-ups in the best condition Made in the United States. SIZE & FIT Fits true to size, take your normal size Model Reference: Height 177cm; Bust 87cm; Waist 61cm; Hips 89cm View Product measure DELIVERY & RETURN Express: USD $0 Delivery between 9 am-8 pm, Monday to Friday Receive your purchases in 2-3 working days after your order has been accepted Delivery information for shipping to US Try your purchase on in the comfort of your own home and let us know straight away if you’d like a different size or a refund and we’ll collect from your home, work, or an alternative address. Find out more about our Shipping & return.
-  Updated: 2026-07-17T04:46:47Z
+  Updated: 2026-12-16T15:56:57Z
   Vendor: April Mint
   Product Type: coverup
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0381/5912/2565/products/69.png?v=1590869034
   Price: $150.00 USD
 - [Garvin Floral Lace Front Closure Bra with Under-Wire](https://aprilmint.com/products/garvin-under-wire-floral-lace-bra): EDITOR'S NOTE APRIL MINT's 'Garvin' floral bra is made with molded cups to give you a complete push-up look. It’s cut in a triangle shape and unhooks at the front. This non-underwired style is finished with flexible lace back and adjustable shoulder straps. DETAILS & CARE Matching color stretch-tulle and jersey Slips on 84% polyamide, 16% Elastane Imported SIZE & FIT Fits true to size, take your normal size Triangle style Fully adjustable shoulder straps Model is 175cm / 5'9", bra size 32B and is wearing a size 32B View Product measurements DELIVERY & RETURN Express: USD $0 Delivery between 9 am-8 pm, Monday to Friday Receive your purchases in 2-3 working days after your order has been accepted Delivery information for shipping to US Try your purchase on in the comfort of your own home and let us know straight away if you’d like a different size or a refund and we’ll collect from your home, work, or an alternative address. Find out more about our Shipping & return.
-  Updated: 2026-07-18T00:35:15Z
+  Updated: 2026-12-16T15:57:00Z
   Vendor: April Mint
   Product Type: lingerie
   Availability: Available
@@ -237,7 +237,7 @@
     Availability: Not Available
     Price: $99.00 USD
 - [Vivi High-Rise Leggings](https://aprilmint.com/products/vivi-high-rise-leggings): EDITOR'S NOTE: FLATTERING SILHOUETTE - Our Vivi yoga leggings from our Spring Summer ‘20 collection sculpts your figure and supports the tummy with its 25-inch long waistband. ULTRA-COMFY, DUAL SENSATION FABRIC - Featuring a dual-sensation feature, our leggings for women feel cool on the inside and soft on the outside. It’s so comfortable it feels like your second skin. QUICK-DRYING, SWEAT-WICKING MATERIAL - Boasting a proprietary fabric, our running leggings help you stay cool in a hot, humid studio. Its breathable material wicks away sweat and dries quickly. IMPRESSIVE SHAPE RETENTION - Made of 80% nylon and 20% spandex, our women's leggings have a four-way stretch that does a great job of retaining its shape. Enjoy the freedom of movement! FOR ACTIVE LIFESTYLES - Designed for yoga and running, our sports leggings are perfect for women who like to stay active. Share your newfound comfort by making it your next gift for your yogi friends. DETAILS & CARE Black Lolux Pull on 80% Nylon, 20% spandex Machine wash Imported Without pockets SIZE & FIT Fits true to size, take your normal size High-rise leggings Mid-weight, stretchy fabric Model is 177cm/5'10" Height 177cm; Bust 87cm; Waist 61cm; Hips 89cm with S size View Product measurements DELIVERY & RETURN Express: USD $0 Delivery between 9 am-8 pm, Monday to Friday Receive your purchases in 2-3 working days after your order has been accepted Delivery information for shipping to US Try your purchase on in the comfort of your own home and let us know straight away if you’d like a different size or a refund and we’ll collect from your home, work, or an alternative address. Find out more about our Shipping & return.
-  Updated: 2026-07-16T07:22:13Z
+  Updated: 2026-12-16T15:57:01Z
   Vendor: April Mint
   Product Type: Leggings
   Availability: Available
@@ -255,7 +255,7 @@
     Availability: Available
     Price: $98.00 USD
 - [Gina Power Sculpting Bike Short](https://aprilmint.com/products/copy-of-gina-power-sculpting-bike-short): EDITOR'S NOTE Invisible under everything, this Gina power sculpting bike short provides core support while shaping and lifting your butt. The whisper-soft and seamless construction makes this sculpting bike short an everyday staple for enhancing your body's natural shape. Shown with the Gina power sculpting bra top. If you prefer more comfort for everyday wear, we recommend selecting a size up. DETAILS & CARE Silicone Waist Grip Band To Prevent Rolling, Mid Rise, Full Back, Seamless Construction Machine Wash Cold, Do Not Bleach Imported SIZE & FIT Olivia is 5'5" And Wearing Size S/M 78% Nylon / 22% Spandex DELIVERY & RETURN Express: USD $0 Delivery between 9 am-8 pm, Monday to Friday Receive your purchases in 2-3 working days after your order has been accepted Delivery information for shipping to US Try your purchase on in the comfort of your own home and let us know straight away if you’d like a different size or a refund and we’ll collect from your home, work, or an alternative address. Find out more about our Shipping & return.
-  Updated: 2026-07-16T22:23:11Z
+  Updated: 2026-12-16T15:57:02Z
   Vendor: April Mint
   Product Type: shapewear
   Availability: Available
@@ -297,28 +297,28 @@
     Availability: Available
     Price: $69.00 USD
 - [Fiona Hand Made Resort Wheat Hat](https://aprilmint.com/products/fiona-hat): EDITOR'S NOTE "Fiona" hat is meticulously woven from wheat in a structured wide-brim silhouette that's chic and protective. It's finished with black trim that's intricately folded and tied in an sculptural bow. DETAILS & CARE Material : Wheat straw DELIVERY & RETURN Express: USD $0 Delivery between 9 am-8 pm, Monday to Friday Receive your purchases in 2-3 working days after your order has been accepted Delivery information for shipping to US Try your purchase on in the comfort of your own home and let us know straight away if you’d like a different size or a refund and we’ll collect from your home, work, or an alternative address. Find out more about our Shipping & return.
-  Updated: 2026-07-17T11:29:53Z
+  Updated: 2026-12-16T15:57:02Z
   Vendor: April Mint
   Product Type: Hats
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0381/5912/2565/products/Fiona-11.jpg?v=1633420638
   Price: $149.00 USD
 - [Jimmy Hand Made Wheat Visor](https://aprilmint.com/products/jimmy-straw-visor): EDITOR'S NOTE "Jimmy straw visor" designs combine classic silhouettes and quality craftsmanship. This visor is so chic and functional. It's been woven in Italy from natural wheat has a flexible grosgrain band at the back. Style it with other vibrant pieces from the brand. DETAILS & CARE Material : Wheat DELIVERY & RETURN Express: USD $0 Delivery between 9 am-8 pm, Monday to Friday Receive your purchases in 2-3 working days after your order has been accepted Delivery information for shipping to US Try your purchase on in the comfort of your own home and let us know straight away if you’d like a different size or a refund and we’ll collect from your home, work, or an alternative address. Find out more about our Shipping & return.
-  Updated: 2026-07-15T04:57:40Z
+  Updated: 2026-12-16T15:57:02Z
   Vendor: April Mint
   Product Type: Hats
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0381/5912/2565/products/Jimmy_-f4.jpg?v=1633421147
   Price: $99.00 USD
 - [Stephaine Hand Made Wheat Hat](https://aprilmint.com/products/stephaine-hand-made-wheat-hat): EDITOR'S NOTE APRIL MINT's hat is a chic option to shield your face from the sun, whether you're walking through the city or lounging by the beach. From the latest collection with JAZZ's collection, it's been made in China from wheat that's trimmed with supple leather. DETAILS & CARE Material : Wheat DELIVERY & RETURN Express: USD $0 Delivery between 9 am-8 pm, Monday to Friday Receive your purchases in 2-3 working days after your order has been accepted Delivery information for shipping to US Try your purchase on in the comfort of your own home and let us know straight away if you’d like a different size or a refund and we’ll collect from your home, work, or an alternative address. Find out more about our Shipping & return.
-  Updated: 2026-07-18T15:37:39Z
+  Updated: 2026-12-16T15:57:03Z
   Vendor: April Mint
   Product Type: Hats
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0381/5912/2565/products/Stephaine-16.jpg?v=1633421976
   Price: $129.00 USD
 - [Tiffany Signature Wide Heat Resort Hat](https://aprilmint.com/products/tiffany-signature-wide-heat-resort-hat): EDITOR'S NOTE Founders HARPER launched "Tiffany" to celebrate the traditional craftsmanship of floppy style. This 'Tiffany' hat has been handmade in the region from wheat and has a wide, face-shading brim. DETAILS & CARE Material : Wheat Head:55cm / Brim:40cm / Height:6.5cm DELIVERY & RETURN Express: USD $0 Delivery between 9 am-8 pm, Monday to Friday Receive your purchases in 2-3 working days after your order has been accepted Delivery information for shipping to US Try your purchase on in the comfort of your own home and let us know straight away if you’d like a different size or a refund and we’ll collect from your home, work, or an alternative address. Find out more about our Shipping & return.
-  Updated: 2026-07-17T06:43:53Z
+  Updated: 2026-12-16T15:57:03Z
   Vendor: April Mint
   Product Type: Hats
   Availability: Available
@@ -332,7 +332,7 @@
     Image: https://cdn.shopify.com/s/files/1/0381/5912/2565/products/IMG_0428.heic?v=1657320942
     Price: $540.00 USD
 - [Evan Wheat Vistor](https://aprilmint.com/products/evan-wheat-vistor): EDITOR'S NOTE "Evan"s visor is ideal for keeping the sun's rays off your face when you're enjoying an alfresco lunch or summer stroll. Made from lightweight wheat, it's reinforced with cotton trims and has a wide structured brim. The elasticated panel ensures it'll easily slip on without pulling your hair or feeling uncomfortably tight.It comes with two color and great for street or beach. DETAILS & CARE Material : Wheat straw DELIVERY & RETURN Express: USD $0 Delivery between 9 am-8 pm, Monday to Friday Receive your purchases in 2-3 working days after your order has been accepted Delivery information for shipping to US Try your purchase on in the comfort of your own home and let us know straight away if you’d like a different size or a refund and we’ll collect from your home, work, or an alternative address. Find out more about our Shipping & return.
-  Updated: 2026-07-14T19:40:13Z
+  Updated: 2026-12-16T15:57:03Z
   Vendor: April Mint
   Product Type: Hats
   Availability: Available
@@ -346,7 +346,7 @@
     Image: https://cdn.shopify.com/s/files/1/0381/5912/2565/products/Evan_-6.jpg?v=1633423245
     Price: $149.00 USD
 - [Maryam](https://aprilmint.com/products/maryam-underwired-swimsuit): EDITOR'S NOTE Maryam's swimsuit is minimal, chic, and versatile - it'll even look good styled as a bodysuit with tonal pants. Made in Los Angeles, it has thin shoulder straps and defined underwired cups influenced by vintage fashion. ALL ABOUT MINT ECO LUXE Super soft & breathable Ocean biodegradable materials Made from recycled PET bottles Chlorine resistant and antibacterial SPF 50+ protection 80% nylon / 20% spandex SIZE & FIT Fits true to size, take your normal size View Product measurements DELIVERY & RETURN Express: USD $0 Delivery between 9 am-8 pm, Monday to Friday Receive your purchases in 2-3 working days after your order has been accepted Delivery information for shipping to US Try your purchase on in the comfort of your own home and let us know straight away if you’d like a different size or a refund and we’ll collect from your home, work, or an alternative address. Find out more about our Shipping & return.
-  Updated: 2026-07-16T07:18:43Z
+  Updated: 2026-12-16T15:57:03Z
   Vendor: April Mint Los Angeles
   Product Type: One-Pieces
   Availability: Available
@@ -400,7 +400,7 @@
     Image: https://cdn.shopify.com/s/files/1/0381/5912/2565/files/IMG_7557.jpg?v=1710008576
     Price: $218.00 USD
 - [Sophie Wool-blend Beret](https://aprilmint.com/products/sophie-wool-blend-beret): EDITORS’ NOTES APRIL MINT's "Sophie" beret is made from soft wool-felt in a standout nude hue.This beret has been made by hand from wool-blend .Wear it with your favorite trench coat. DETAILS & CARE Material : Wool - felt DELIVERY & RETURN Express: USD $0 Delivery between 9 am-8 pm, Monday to Friday Receive your purchases in 2-3 working days after your order has been accepted Delivery information for shipping to US Try your purchase on in the comfort of your own home and let us know straight away if you’d like a different size or a refund and we’ll collect from your home, work, or an alternative address. Find out more about our Shipping & return.
-  Updated: 2026-07-15T05:53:41Z
+  Updated: 2026-12-16T15:57:04Z
   Vendor: April Mint
   Product Type: Hats
   Availability: Available
@@ -418,7 +418,7 @@
     Image: https://cdn.shopify.com/s/files/1/0381/5912/2565/products/1_4c553d16-17a1-44e3-a91d-d710e6ac934c.jpg?v=1753648868
     Price: $129.00 USD
 - [Helen Felt Bucket Hat](https://aprilmint.com/products/helen-felt-bucket-hat): EDITOR'S NOTE APRIL MINT's 'Helen' bucket hat is made from felt with solid color and narrow brim. Wear yours with everything from bodycon dresses to relaxed denim. DETAILS & CARE Material : Felt DELIVERY & RETURN Express: USD $0 Delivery between 9 am-8 pm, Monday to Friday Receive your purchases in 2-3 working days after your order has been accepted Delivery information for shipping to US Try your purchase on in the comfort of your own home and let us know straight away if you’d like a different size or a refund and we’ll collect from your home, work, or an alternative address. Find out more about our Shipping & return.
-  Updated: 2026-07-17T21:37:08Z
+  Updated: 2026-12-16T15:57:04Z
   Vendor: April Mint
   Product Type: Hats
   Availability: Available
@@ -432,7 +432,7 @@
     Image: https://cdn.shopify.com/s/files/1/0381/5912/2565/products/2.jpg?v=1635965161
     Price: $149.00 USD
 - [Cheiselle](https://aprilmint.com/products/cheiselle-swimwear): EDITOR'S NOTE It has a flouncy ruffled overlay. After the beach, wear it as a bodysuit with a flowing midi skirt. ALL ABOUT MINT ECO LUXE Super soft & breathable, all made from recycled materials and ocean-friendly. Ocean biodegradable materials Made from recycled PET bottles Chlorine resistant and antibacterial SPF 50+ protection 80% nylon / 20% spandex DETAILS & CARE Hand wash or dry clean Lotion, sunscreen, oil, and chlorine can cause discoloration of this item; this is not a manufacturing defect. Please follow the care instructions to keep your swimwear in the best condition. Imported SIZE & FIT Fits true to size, take your normal size View Product measurements DELIVERY & RETURN Express: USD $0 Delivery between 9 am-8 pm, Monday to Friday Receive your purchases in 2-3 working days after your order has been accepted Delivery information for shipping to US Try your purchase on in the comfort of your own home and let us know straight away if you’d like a different size or a refund and we’ll collect from your home, work, or an alternative address. Find out more about our Shipping & return.
-  Updated: 2026-07-16T13:41:36Z
+  Updated: 2026-12-16T15:57:04Z
   Vendor: April Mint Los Angeles
   Product Type: one piece
   Availability: Available
@@ -462,7 +462,7 @@
     Availability: Available
     Price: $228.00 USD
 - [Fion Bikini Top](https://aprilmint.com/products/fion-bikini-top): Knotted and gathering at chest. Bandeau-style neckline.Fully lined. ALL ABOUT MINT ECO LUXE Super soft & breathable, all made from recycled materials and ocean-friendly. Ocean biodegradable materials Made from recycled PET bottles Chlorine resistant and antibacterial SPF 50+ protection 80% nylon / 20% spandex
-  Updated: 2026-07-18T07:51:25Z
+  Updated: 2026-12-16T15:57:04Z
   Vendor: April Mint
   Product Type: 
   Availability: Available
@@ -504,7 +504,7 @@
     Availability: Not Available
     Price: $98.00 USD
 - [Michelle Hemp Visor](https://aprilmint.com/products/michelle-hemp-visor): EDITOR'S NOTE APRIL MINT's "Michelle" visor looks so chic as it protects your face from the sun. Part of our brand's 'Core' collection, it's woven from two-toned hemp and has an elasticated panel at the back topped with elongated ties. DETAILS & CARE Material : Hemp DELIVERY & RETURN Express: USD $0 Delivery between 9 am-8 pm, Monday to Friday Receive your purchases in 2-3 working days after your order has been accepted Delivery information for shipping to US Try your purchase on in the comfort of your own home and let us know straight away if you’d like a different size or a refund and we’ll collect from your home, work, or an alternative address. Find out more about our Shipping & return.
-  Updated: 2026-07-14T21:41:47Z
+  Updated: 2026-12-16T15:57:05Z
   Vendor: April Mint
   Product Type: Hats
   Availability: Available
@@ -516,35 +516,35 @@
     Availability: Available
     Price: $149.00 USD
 - [Coco Hand Made Hat](https://aprilmint.com/products/coco-hand-made-hat): EDITOR'S NOTE APRIL MINT's has been design in Los Angeles from wheat that will shimmer so beautifully in the sun. It has a wide black grosgrain band.Best for summer outfit with swimwear and cover-ups. DETAILS & CARE Fabric: 61% polyester, 30% polyamide, 9% cotton This item has been imported Material : Wheat, black grosgrain DELIVERY & RETURN Express: USD $0 Delivery between 9 am-8 pm, Monday to Friday Receive your purchases in 2-3 working days after your order has been accepted Delivery information for shipping to US Try your purchase on in the comfort of your own home and let us know straight away if you’d like a different size or a refund and we’ll collect from your home, work, or an alternative address. Find out more about our Shipping & return.
-  Updated: 2026-07-18T09:51:40Z
+  Updated: 2026-12-16T15:57:05Z
   Vendor: April Mint
   Product Type: Hats
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0381/5912/2565/products/5a6aaea4-bf6d-41b2-be2f-b20c0b10e9e92.jpg?v=1654678446
   Price: $159.00 USD
 - [Cici Straw Sun Hat](https://aprilmint.com/products/cici-straw-sunhat): EDITOR'S NOTE A floppy hat is essential when it comes to staying cool and keeping the sun off your face. APRIL MINTl's 'Cici' style is woven from lightweight straw. Fill it with clothes to preserve the shape when stowing it in a suitcase. DETAILS & CARE Material : Straw DELIVERY & RETURN Express: USD $0 Delivery between 9 am-8 pm, Monday to Friday Receive your purchases in 2-3 working days after your order has been accepted Delivery information for shipping to US Try your purchase on in the comfort of your own home and let us know straight away if you’d like a different size or a refund and we’ll collect from your home, work, or an alternative address. Find out more about our Shipping & return.
-  Updated: 2026-07-18T04:34:47Z
+  Updated: 2026-12-16T15:57:05Z
   Vendor: April Mint
   Product Type: Hats
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0381/5912/2565/products/PHOTO-2022-04-22-00-06-42.jpg?v=1657321485
   Price: $119.00 USD
 - [Jerry Woven Raffia Visor](https://aprilmint.com/products/jerry-woven-raffia-visor): EDITOR'S NOTE Jerry's visor supports international refugees by honoring their craftwork. Hand-woven from raffia backed in comfortable canvas, as well as an adjustable strap to create the perfect fit.Simple and elegant. DETAILS & CARE Material : Raffia DELIVERY & RETURN Express: USD $0 Delivery between 9 am-8 pm, Monday to Friday Receive your purchases in 2-3 working days after your order has been accepted Delivery information for shipping to US Try your purchase on in the comfort of your own home and let us know straight away if you’d like a different size or a refund and we’ll collect from your home, work, or an alternative address. Find out more about our Shipping & return.
-  Updated: 2026-07-15T13:39:08Z
+  Updated: 2026-12-16T15:57:06Z
   Vendor: April Mint
   Product Type: Hats
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0381/5912/2565/products/PHOTO-2022-06-07-20-17-10.jpg?v=1753648706
   Price: $128.00 USD
 - [Fifi trimmed straw visor](https://aprilmint.com/products/fifi-embellished-trimmed-straw-visor): Practical and chic, Fifi's visor will become a must-have when packing for sun-soaked getaways. It's woven from lightweight raffia and trimmed.
-  Updated: 2026-07-18T03:22:15Z
+  Updated: 2026-12-16T15:57:06Z
   Vendor: April Mint
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0381/5912/2565/products/PHOTO-2022-07-08-00-30-032.jpg?v=1753648638
   Price: $128.00 USD
 - [Miranda Power Sculpting Shape Short](https://aprilmint.com/products/miranda-power-sculpting-shape-short): EDITOR'S NOTE: Invisible under everything, this Miranda high waist power sculpting shape short provides core support while shaping and lifting your butt. The whisper-soft and seamless construction makes this high waist sculpting short an everyday staple for enhancing your body's natural shape. If you prefer more comfort for everyday wear, we recommend selecting a size up. DETAILS & CARE High Waist , Full Back, Seamless Construction Machine Wash Cold, Do Not Bleach Imported SIZE & FIT Harper is 5'5" And Wearing Size S/M 78% Nylon / 22% Spandex DELIVERY & RETURN Express: USD $0 Delivery between 9 am-8 pm, Monday to Friday Receive your purchases in 2-3 working days after your order has been accepted Delivery information for shipping to US Try your purchase on in the comfort of your own home and let us know straight away if you’d like a different size or a refund and we’ll collect from your home, work, or an alternative address. Find out more about our Shipping & return.
-  Updated: 2026-07-15T04:41:37Z
+  Updated: 2026-12-16T15:57:06Z
   Vendor: April Mint
   Product Type: shapewear
   Availability: Available
@@ -574,7 +574,7 @@
     Image: https://cdn.shopify.com/s/files/1/0381/5912/2565/products/IMG_4793.jpg?v=1772182430
     Price: $69.00 USD
 - [Barry trimmed wool fedora](https://aprilmint.com/products/barry-trimmed-wool-fedora): EDITOR'S NOTE Barry tweed-trimmed fedora hats are handcrafted using couture-like precision and traditional wood-blocking techniques. Designed exclusively for APRIL MINT, this fedora is made from wool-blend felt trimmed with trimmed . DETAILS & CARE Material : Wool-blend DELIVERY & RETURN Express: USD $0 Delivery between 9 am-8 pm, Monday to Friday Receive your purchases in 2-3 working days after your order has been accepted Delivery information for shipping to US Try your purchase on in the comfort of your own home and let us know straight away if you’d like a different size or a refund and we’ll collect from your home, work, or an alternative address. Find out more about our Shipping & return.
-  Updated: 2026-07-17T08:59:12Z
+  Updated: 2026-12-16T15:57:07Z
   Vendor: April Mint
   Product Type: Hats
   Availability: Available
@@ -586,7 +586,7 @@
     Availability: Available
     Price: $149.00 USD
 - [Joey Leather-trimmed Felt Fedora](https://aprilmint.com/products/joey-leather-trimmed-felt-fedora): EDITOR'S NOTE Joey leather-trimmed felt fedora trimmed with a leather band. Wear it to protect your face from the sun on bright days. DETAILS & CARE Material : Lether Felt DELIVERY & RETURN Express: USD $0 Delivery between 9 am-8 pm, Monday to Friday Receive your purchases in 2-3 working days after your order has been accepted Delivery information for shipping to US Try your purchase on in the comfort of your own home and let us know straight away if you’d like a different size or a refund and we’ll collect from your home, work, or an alternative address. Find out more about our Shipping & return.
-  Updated: 2026-07-18T05:18:33Z
+  Updated: 2026-12-16T15:57:07Z
   Vendor: April Mint
   Product Type: Hats
   Availability: Available
@@ -601,14 +601,14 @@
     Availability: Available
     Price: $159.00 USD
 - [Willy Leather-trimmed / Wool-blend Felt Fedora](https://aprilmint.com/products/willy-leather-trimmed-wool-blend-felt-fedora): EDITOR'S NOTE Willy leather-trimmed / wool-blend felt fedora hats are handcrafted in the brand's Shanghai atelier using couture-like precision and traditional wood-blocking techniques. This fedora is made from wool-blend felt trimmed with leather band. Fashion and easy to style. DETAILS & CARE Material : Wool-Felt Leather DELIVERY & RETURN Express: USD $0 Delivery between 9 am-8 pm, Monday to Friday Receive your purchases in 2-3 working days after your order has been accepted Delivery information for shipping to US Try your purchase on in the comfort of your own home and let us know straight away if you’d like a different size or a refund and we’ll collect from your home, work, or an alternative address. Find out more about our Shipping & return.
-  Updated: 2026-07-17T05:31:27Z
+  Updated: 2026-12-16T15:57:07Z
   Vendor: April Mint
   Product Type: Hats
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0381/5912/2565/products/IMG_9553.jpg?v=1673981234
   Price: $159.00 USD
 - [Olivia Grosgrain-Trimmed Wool-Felt and Chenille Fedora](https://aprilmint.com/products/olivia-grosgrain-trimmed-wool-felt-and-chenille-fedora): EDITOR'S NOTE Olivia strives to champion and preserve the "romantic craft" of millinery - designs by our team are both thoughtfully and made in Shanghai. Hand-blocked in a classic silhouette, this wool-felt and chenille fedora is trimmed with a grosgrain ribbon. It's so easy to dress up or down. DETAILS & CARE Material : Wool-Felt Chenille DELIVERY & RETURN Express: USD $0 Delivery between 9 am-8 pm, Monday to Friday Receive your purchases in 2-3 working days after your order has been accepted Delivery information for shipping to US Try your purchase on in the comfort of your own home and let us know straight away if you’d like a different size or a refund and we’ll collect from your home, work, or an alternative address. Find out more about our Shipping & return.
-  Updated: 2026-07-15T13:43:32Z
+  Updated: 2026-12-16T15:57:07Z
   Vendor: April Mint
   Product Type: Hats
   Availability: Available
@@ -623,7 +623,7 @@
     Availability: Available
     Price: $159.00 USD
 - [Albee Grosgrain-trimmed Wool Boater Hat](https://aprilmint.com/products/albee-grosgrain-trimmed-wool-boater-hat): EDITOR'S NOTE Albee Grosgrain-trimmed wool boater hat is always a fashionable (and practical) choice on hot days. In typical APRIL MINT style shimmer so beautifully in the sun. It has a wide black grosgrain band and easy for style. DETAILS & CARE Material : Wool Black grosgrain band DELIVERY & RETURN Express: USD $0 Delivery between 9 am-8 pm, Monday to Friday Receive your purchases in 2-3 working days after your order has been accepted Delivery information for shipping to US Try your purchase on in the comfort of your own home and let us know straight away if you’d like a different size or a refund and we’ll collect from your home, work, or an alternative address. Find out more about our Shipping & return.
-  Updated: 2026-07-17T09:20:59Z
+  Updated: 2026-12-16T15:57:07Z
   Vendor: April Mint
   Product Type: Hats
   Availability: Available
@@ -635,7 +635,7 @@
     Availability: Available
     Price: $149.00 USD
 - [Helen's New Felt Bucket Hat](https://aprilmint.com/products/copy-of-helen-felt-bucket-hat): EDITOR'S NOTE APRIL MINT's 'Helen' bucket hat is made from felt with solid color and narrow brim. We design the new one with the same concept. Wear yours with everything from bodycon dresses to relaxed denim. DETAILS & CARE Material : New felt DELIVERY & RETURN Express: USD $0 Delivery between 9 am-8 pm, Monday to Friday Receive your purchases in 2-3 working days after your order has been accepted Delivery information for shipping to US Try your purchase on in the comfort of your own home and let us know straight away if you’d like a different size or a refund and we’ll collect from your home, work, or an alternative address. Find out more about our Shipping & return.
-  Updated: 2026-07-15T12:02:45Z
+  Updated: 2026-12-16T15:57:08Z
   Vendor: April Mint
   Product Type: Hats
   Availability: Available
@@ -649,7 +649,7 @@
     Image: https://cdn.shopify.com/s/files/1/0381/5912/2565/products/78b385caa99f0ad8838eab8aa171969f_77f7875f-79f3-4e1b-ae76-c60a41cdbb88.jpg?v=1674125736
     Price: $149.00 USD
 - [Fifi Nude Floral Mesh Lace Bra](https://aprilmint.com/products/fifi-nude-floral-mesh-lace-bra): EDITOR'S NOTE Add lace to your lingerie with this nude floral bralette. DETAILS & CARE Adjustable straps Mesh panel Strappy detail Floral lace fabric Matching thong available Machine washable. Material: Cup: 90% Nylon, 10% Elastane.Wings: 85% Nylon, 15% Elastane.Decoration: 100% Polyester. DELIVERY & RETURN Express: USD $0 Delivery between 9 am-8 pm, Monday to Friday Receive your purchases in 2-3 working days after your order has been accepted Delivery information for shipping to US Try your purchase on in the comfort of your own home and let us know straight away if you’d like a different size or a refund and we’ll collect from your home, work, or an alternative address. Find out more about our Shipping & return.
-  Updated: 2026-07-14T19:54:27Z
+  Updated: 2026-12-16T15:57:08Z
   Vendor: April Mint
   Product Type: lingerie
   Availability: Available
@@ -667,14 +667,14 @@
     Image: https://cdn.shopify.com/s/files/1/0381/5912/2565/products/IMG_6673.png?v=1674146901
     Price: $119.00 USD
 - [Bianka Plus Hand Made Wheat Hat with Black Ribbon](https://aprilmint.com/products/bianka-plus-hand-made-wheat-hat-with-black-ribbon): EDITOR'S NOTE "Bianka Plus" hat is woven from lightweight wheat in a CURVE-brimmed silhouette - perfect for keeping your face and décolletage protected from the sun. It's simple drapes elegantly over a loose waves and with black ribbon. DETAILS & CARE Material : Wheat straw DELIVERY & RETURN Express: USD $0 Delivery between 9 am-8 pm, Monday to Friday Receive your purchases in 2-3 working days after your order has been accepted Delivery information for shipping to US Try your purchase on in the comfort of your own home and let us know straight away if you’d like a different size or a refund and we’ll collect from your home, work, or an alternative address. Find out more about our Shipping & return.
-  Updated: 2026-07-18T15:29:54Z
+  Updated: 2026-12-16T15:57:08Z
   Vendor: April Mint
   Product Type: Hats
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0381/5912/2565/files/IMG_7311.jpg?v=1682409479
   Price: $149.00 USD
 - [Harper High Waisted Tummy Control Butt Lifter Short](https://aprilmint.com/products/harper-power-sculpting-short): EDITOR'S NOTE Invisible under everything, this Harper power sculpting short provides core support while shaping and lifting your butt. The whisper-soft and seamless construction makes this sculpting short an everyday staple for enhancing your body's natural shape. DETAILS & CARE 4 way-stretch technology material to provide highest compression on the belly/waist/back and stable non-slip technology to keep everything in place while being comfortable 90% Nylon, 10% Spandex Pull-On closure SIZE & FIT 6 different sizes. From XS/S to 5XL Llook at our sizing chart for more measurement details. DELIVERY & RETURN Express: USD $0 Delivery between 9 am-8 pm, Monday to Friday Receive your purchases in 2-3 working days after your order has been accepted Delivery information for shipping to US Try your purchase on in the comfort of your own home and let us know straight away if you’d like a different size or a refund and we’ll collect from your home, work, or an alternative address. Find out more about our Shipping & return.
-  Updated: 2026-08-22T12:59:49Z
+  Updated: 2026-12-16T15:57:09Z
   Vendor: April Mint
   Product Type: shapewear
   Availability: Available
@@ -712,14 +712,14 @@
     Image: https://cdn.shopify.com/s/files/1/0381/5912/2565/files/IMG_1441.jpg?v=1683624543
     Price: $49.00 USD
 - [Erica Hand Made Wheat Hat](https://aprilmint.com/products/erica-hand-made-wheat-hat): "Erica " hat is woven from lightweight wheat perfect for keeping your face and décolletage protected from the sun. It's simple drapes elegantly. DETAILS & CARE Material : Wheat straw DELIVERY & RETURN Express: USD $0 Delivery between 9 am-8 pm, Monday to Friday Receive your purchases in 2-3 working days after your order has been accepted Delivery information for shipping to US Try your purchase on in the comfort of your own home and let us know straight away if you’d like a different size or a refund and we’ll collect from your home, work, or an alternative address. Find out more about our Shipping & return.
-  Updated: 2026-07-18T04:30:31Z
+  Updated: 2026-12-16T15:57:09Z
   Vendor: April Mint
   Product Type: Hats
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0381/5912/2565/files/O1CN01owPYkh1NtfUKMxPx9__970591628-0-cib.jpg?v=1689058513
   Price: $149.00 USD
 - [Lily Embroidered Bra](https://aprilmint.com/products/red-lily-embroidered-bra): EDITOR'S NOTE APRIL MINT Los Angeles Red Lily Embroidered Bra Sheer nylon tulle bra. Embroidered floral pattern. DETAILS & CARE Bow appliqués at sweetheart neckline Adjustable elasticized shoulder strap Adjustable hook-eye fastening at back Unlined Supplier color: Red Machine washable. Material : Body: 100% polyamide. Trim: 100% polyester. DELIVERY & RETURN Express: USD $0 Delivery between 9 am-8 pm, Monday to Friday Receive your purchases in 2-3 working days after your order has been accepted Delivery information for shipping to US Try your purchase on in the comfort of your own home and let us know straight away if you’d like a different size or a refund and we’ll collect from your home, work, or an alternative address. Find out more about our Shipping & return.
-  Updated: 2026-07-17T13:26:58Z
+  Updated: 2026-12-16T15:57:09Z
   Vendor: April Mint
   Product Type: lingerie
   Availability: Available
@@ -761,7 +761,7 @@
     Image: https://cdn.shopify.com/s/files/1/0381/5912/2565/files/IMG_6793.jpg?v=1708000981
     Price: $119.00 USD
 - [Fifi Nude Floral Mesh Lace Brief](https://aprilmint.com/products/fifi-nude-floral-mesh-lace-brief): EDITOR'S NOTE Add lace to your lingerie with this nude floral bralette. DETAILS & CARE Mesh panel Strappy detail Floral lace fabric Matching bra available Machine washable. Material: Cup: 90% Nylon, 10% Elastane.Wings: 85% Nylon, 15% Elastane.Decoration: 100% Polyester. DELIVERY & RETURN Express: USD $0 Delivery between 9 am-8 pm, Monday to Friday Receive your purchases in 2-3 working days after your order has been accepted Delivery information for shipping to US Try your purchase on in the comfort of your own home and let us know straight away if you’d like a different size or a refund and we’ll collect from your home, work, or an alternative address. Find out more about our Shipping & return.
-  Updated: 2026-07-16T23:14:30Z
+  Updated: 2026-12-16T15:57:10Z
   Vendor: April Mint
   Product Type: lingerie
   Availability: Available
@@ -779,7 +779,7 @@
     Image: https://cdn.shopify.com/s/files/1/0381/5912/2565/files/IMG_6673_fbbf6b0b-24f4-4450-bb73-a5579d5cad0a.png?v=1708451558
     Price: $29.00 USD
 - [Lily Embroidered Brief](https://aprilmint.com/products/lily-embroidered-brief): EDITOR'S NOTE APRIL MINT Los Angeles Red Lily Embroidered Brief Sheer nylon tulle bra. Embroidered floral pattern. DETAILS & CARE Bow appliqués at sweetheart neckline Adjustable elasticized shoulder strap Adjustable hook-eye fastening at back Unlined Supplier color: Red, Black, White Machine washable. Material : Body: 100% polyamide. Trim: 100% polyester. DELIVERY & RETURN Express: USD $0 Delivery between 9 am-8 pm, Monday to Friday Receive your purchases in 2-3 working days after your order has been accepted Delivery information for shipping to US Try your purchase on in the comfort of your own home and let us know straight away if you’d like a different size or a refund and we’ll collect from your home, work, or an alternative address. Find out more about our Shipping & return.
-  Updated: 2026-07-17T13:37:36Z
+  Updated: 2026-12-16T15:57:10Z
   Vendor: April Mint
   Product Type: lingerie
   Availability: Available
@@ -821,7 +821,7 @@
     Image: https://cdn.shopify.com/s/files/1/0381/5912/2565/files/IMG_6783_49c3747e-0bb5-4ecf-afc2-b67c7e19388d.png?v=1708451704
     Price: $29.00 USD
 - [Kathy Embroidered Bra](https://aprilmint.com/products/kathy-embroidered-bra): EDITOR'S NOTE APRIL MINT Los Angeles Kathy Embroidered Bra. Embroidered floral pattern. DETAILS & CARE Adjustable elasticized shoulder straps Adjustable hook-eye fastening at back Unlined Supplier color: Black,Grey Machine washable. Material : Body: 100% polyamide. Trim: 100% polyester. DELIVERY & RETURN Express: USD $0 Delivery between 9 am-8 pm, Monday to Friday Receive your purchases in 2-3 working days after your order has been accepted Delivery information for shipping to US Try your purchase on in the comfort of your own home and let us know straight away if you’d like a different size or a refund and we’ll collect from your home, work, or an alternative address. Find out more about our Shipping & return.
-  Updated: 2026-07-17T02:48:50Z
+  Updated: 2026-12-16T15:57:10Z
   Vendor: April Mint
   Product Type: lingerie
   Availability: Available
@@ -851,7 +851,7 @@
     Image: https://cdn.shopify.com/s/files/1/0381/5912/2565/files/IMG_6781.jpg?v=1708452083
     Price: $119.00 USD
 - [Chloe Bikini Top](https://aprilmint.com/products/chloe-bikini-top): Editor's Note Twirls of fabric that render instant balletcore. Chloe offers infinite styling potential that translates seamlessly from barre to Swim & Active wear. In our ultra-soft and flexible 4 way strech brushed active fabric. ALL ABOUT MINT ECO LUXE Super soft & breathable, all made from recycled materials and ocean-friendly. Ocean biodegradable materials Made from recycled PET bottles Chlorine resistant and antibacterial SPF 50+ protection 80% nylon / 20% spandex DETAILS & CARE Hand wash or dry clean Lotion, sunscreen, oil, and chlorine can cause discoloration of this item; this is not a manufacturing defect. Please follow the care instructions to keep your swimwear in the best condition. Imported SIZE & FIT Fits true to size, take your normal size View Product measurements DELIVERY & RETURN Express: USD $0 Delivery between 9 am-8 pm, Monday to Friday Receive your purchases in 2-3 working days after your order has been accepted Delivery information for shipping to US Try your purchase on in the comfort of your own home and let us know straight away if you’d like a different size or a refund and we’ll collect from your home, work, or an alternative address. Find out more about our Shipping & return.
-  Updated: 2026-07-18T14:37:56Z
+  Updated: 2026-12-16T15:57:11Z
   Vendor: April Mint Los Angeles
   Product Type: active wear
   Availability: Available
@@ -866,7 +866,7 @@
     Availability: Available
     Price: $88.00 USD
 - [Chloe Bikini Bottom](https://aprilmint.com/products/chloe-bikini-bottom): Editor's Note Twirls of fabric that render instant balletcore. Chloe offers infinite styling potential that translates seamlessly from barre to Swim & Active wear. In our ultra-soft and flexible 4 way strech brushed active fabric. ALL ABOUT MINT ECO LUXE Super soft & breathable, all made from recycled materials and ocean-friendly. Ocean biodegradable materials Made from recycled PET bottles Chlorine resistant and antibacterial SPF 50+ protection 80% nylon / 20% spandex DETAILS & CARE Hand wash or dry clean Lotion, sunscreen, oil, and chlorine can cause discoloration of this item; this is not a manufacturing defect. Please follow the care instructions to keep your swimwear in the best condition. Imported SIZE & FIT Fits true to size, take your normal size View Product measurements DELIVERY & RETURN Express: USD $0 Delivery between 9 am-8 pm, Monday to Friday Receive your purchases in 2-3 working days after your order has been accepted Delivery information for shipping to US Try your purchase on in the comfort of your own home and let us know straight away if you’d like a different size or a refund and we’ll collect from your home, work, or an alternative address. Find out more about our Shipping & return.
-  Updated: 2026-07-16T21:20:17Z
+  Updated: 2026-12-16T15:57:12Z
   Vendor: April Mint Los Angeles
   Product Type: bikini bottom
   Availability: Available
@@ -881,7 +881,7 @@
     Availability: Available
     Price: $88.00 USD
 - [Ellie One Piece](https://aprilmint.com/products/ellie-one-piece): EDITOR'S NOTE Cut from sculpting luxury fabrics, it has a modestly high neckline and turns to reveal a skin-baring open-front. Trendy. Considered. Luxury. DETAILS & CARE - 80% Nylon, 20% Spandex - Hand wash or dry clean - Lotion, sunscreen, oil, and chlorine can cause discoloration of this item; this is not a manufacturing defect. - Please follow the care instructions to keep your swimwear in the best condition. - Imported SIZE & FIT - Fits true to size, take your normal size - Model is 177cm / 5'9" (Bust 87cm; Waist 61cm; Hips 89cm), wearing size S - View Product measurements DELIVERY & RETURN - Express: USD $0 - Delivery between 9 am-8 pm, Monday to Friday - Receive your purchases in 2-3 working days after your order has been accepted Delivery information for shipping to US - Try your purchase on in the comfort of your own home and let us know straight away if you’d like a different size or a refund and we’ll collect from your home, work, or an alternative address. - Find out more about our Shipping & return.
-  Updated: 2026-07-18T10:09:04Z
+  Updated: 2026-12-16T15:57:12Z
   Vendor: April Mint
   Product Type: one piece
   Availability: Available
@@ -916,7 +916,7 @@
     Availability: Available
     Price: $228.00 USD
 - [100% cotton Bath Towel 80*160cm 800g Luxury for Adults beach towel bathroom Extra Large Sauna](https://aprilmint.com/products/100-cotton-bath-towel-80-160cm-800g-luxury-for-adults-beach-towel-bathroom-extra-large-sauna): Description This design concept, simple, comfortable, gorgeous, casual elegant.Water absorption is very large, double-headed Luo Luo yarn, dry touch of cotton, guest book Egyptian long-staple cotton Roots fresh roots, regardless of density, terry height, are very symmetrical, terry elastic rich. Name: Cotton thickening bath towel Material: Xinjiang long-staple cotton (except broken and decorative parts) Size: 80*160 cm Color: white, light gray, dark gray, blue Tip: Due to the difference between the shooting light and the display, there may be slight differences between the actual object and the picture. Please allow a 1-2 cm size error.
-  Updated: 2026-07-28T06:36:29Z
+  Updated: 2026-12-16T15:57:12Z
   Vendor: eprolo
   Product Type: 
   Availability: Available
@@ -938,7 +938,7 @@
     Image: https://cdn.shopify.com/s/files/1/0381/5912/2565/files/H31d8d747d12c4f76ac769fb43251cc97q.webp?v=1740562905
     Price: $42.44 USD
 - [25*50cm Cute Baby Kid Towel Face Microfiber Absorbent Drying Bath Beach Towel Washcloth Swimwear Baby Towel Cotton Kids Towel](https://aprilmint.com/products/25-50cm-cute-baby-kid-towel-face-microfiber-absorbent-drying-bath-beach-towel-washcloth-swimwear-baby-towel-cotton-kids-towel)
-  Updated: 2026-07-28T06:36:29Z
+  Updated: 2026-12-16T15:57:12Z
   Vendor: eprolo
   Product Type: 
   Availability: Available
@@ -952,7 +952,7 @@
     Image: https://cdn.shopify.com/s/files/1/0381/5912/2565/files/5BD87CADBDE34E62FB8851DF4F443AC1.jpg?v=1741082323
     Price: $12.36 USD
 - [Beach Towel Microfiber Towel Swimming Resort Beach Towels Large Yoga Gym Sports Towel Quick-Drying Towel Swimming Bath Washcloth](https://aprilmint.com/products/beach-towel-microfiber-towel-swimming-resort-beach-towels-large-yoga-gym-sports-towel-quick-drying-towel-swimming-bath-washcloth): ----gray ----Fluorescent green
-  Updated: 2026-07-28T06:36:30Z
+  Updated: 2026-12-16T15:57:13Z
   Vendor: eprolo
   Product Type: 
   Availability: Available
@@ -974,7 +974,7 @@
     Image: https://cdn.shopify.com/s/files/1/0381/5912/2565/files/DC5307747EB28386992631F9BB25C788.jpg?v=1740563103
     Price: $18.04 USD
 - [Cross slippers, plush slippers](https://aprilmint.com/products/cross-slippers-plush-slippers): Sizes 36-37,38-39,40-41 Upper material: rabbit hair
-  Updated: 2026-07-28T06:36:30Z
+  Updated: 2026-12-16T15:57:14Z
   Vendor: eprolo
   Product Type: 
   Availability: Available
@@ -1076,7 +1076,7 @@
     Image: https://cdn.shopify.com/s/files/1/0381/5912/2565/files/C24E8F0EF778AB7FF40DB21F8CC991F1.jpg?v=1740564735
     Price: $21.20 USD
 - [For Love & Youth Oil](https://aprilmint.com/products/for-love-youth-oil): FOR LOVE AND YOUTH OIL Editor's Note: Formulated with Antioxidants to Nourish, Smooth, and Renew SkinSuppleness Description:For Love and Youth Oil is a luxurious elixir crafted in the puretradition of aromatherapy. This exquisite blend combines rarearomatic essences derived from 3 precious plants delivering anopulent formula rich in antioxidants.This multi-functional oil deeply nourishes, smooths, and revitalizesthe skin, helping to restore its natural suppleness and resilience—hallmarks of youthful, glowing skin. Its exquisitely feminine andsensual fragrance doubles as a natural perfume, creating anindulgent self-care experience.Perfect for holistic beauty enthusiasts, this rejuvenating oil upliftsyour senses while promoting radiant, healthier-looking skin.Ingredients Active Ingredients:• Simmondsia Chinensis (Jojoba) Seed Oil: Deeply hydrates and nourishes.• Palmarosa Grass Oil: Promotes skin balance and radiance.• Frankincense Wood Oil: Renowned for its rejuvenating and soothing properties.• Neroli Oil: Improves skin elasticity, reduces the appearance of fine lines, and imparts a calming,floral fragrance.Please note: Ingredient lists may vary. Always refer to the ingredient list on the product packagefor the most accurate information. Ideal For:• Strengthening and fortifying the skin barrier.• Providing antioxidant protection to combat environmental stressors. Usage:1. Evening Application: After applying your serum, use 5 drops of 5-Flower Love Oil on your faceand neck.2. Massage Technique: Gently massage the oil in downward motions, moving from the inner tothe outer parts of the face.3. Intensive Care: For enhanced results, follow with your favorite APRIL MINT Cream.Transformative Results:• Hydration Relief: Eases discomfort caused by dryness.• Nourishment: Infuses skin with essential nutrients.• Softness & Suppleness: Revitalizes skin’s natural texture.• Youthful Glow: Improves overall complexion for a radiant, youthful look.• Skin Smoothing: Helps refine and smooth the skin’s surface.Indulge in the luxurious care of FOR LOVE AND YOUTH Oil and discover the perfect balance of beauty and wellness.
-  Updated: 2026-07-08T21:32:59Z
+  Updated: 2026-12-16T15:57:15Z
   Vendor: April Mint
   Product Type: 
   Availability: Available
@@ -1086,70 +1086,70 @@
 ## Collections
 
 - [ALL COLLECTION](https://aprilmint.com/collections/frontpage)
-  Updated: 2026-09-28T07:56:43Z
+  Updated: 2026-12-16T17:16:58Z
   Total Products: 90
 - [Signature One-Piece Swimsuits](https://aprilmint.com/collections/swimsuit-one-piece): NAKED — Second-Skin ComfortSmooth, soft and highly flexible fabrics create a barely-there feel that moves naturally with the body. SUPPORTED — Considered SupportThoughtful construction provides a secure, flattering fit while allowing the body to move freely and confidently. SHAPED — Sculpted by DesignCouture-inspired seams, strategic coverage and contouring cuts visually define the waist, smooth the midsection and enhance natural proportions.
-  Updated: 2026-07-30T07:00:08Z
+  Updated: 2026-12-16T17:16:57Z
   Total Products: 14
 - [Sculpting Bikinis](https://aprilmint.com/collections/swimsuit-bikini): NAKED — Second-Skin ComfortSmooth, soft and highly flexible fabrics create a barely-there feel that moves naturally with the body. SUPPORTED — Considered SupportThoughtful construction provides a secure, flattering fit while allowing the body to move freely and confidently. SHAPED — Sculpted by DesignCouture-inspired seams, strategic coverage and contouring cuts visually define the waist, smooth the midsection and enhance natural proportions.
-  Updated: 2026-08-22T07:56:51Z
+  Updated: 2026-12-16T17:16:58Z
   Total Products: 15
 - [ACTIVE WEAR](https://aprilmint.com/collections/sport-wear)
-  Updated: 2026-08-21T18:39:28Z
+  Updated: 2026-12-16T15:56:43Z
   Total Products: 5
 - [COVER-UPS](https://aprilmint.com/collections/cover-ups-coming-soon)
-  Updated: 2026-07-08T21:37:27Z
+  Updated: 2026-12-16T15:56:43Z
   Total Products: 3
 - [LINGERIE](https://aprilmint.com/collections/lingerie)
-  Updated: 2026-09-28T07:56:43Z
+  Updated: 2026-12-16T17:16:58Z
   Total Products: 40
 - [Front Page Collection](https://aprilmint.com/collections/front-page-collection)
-  Updated: 2026-09-28T07:56:43Z
+  Updated: 2026-12-16T17:16:58Z
   Total Products: 9
 - [ACCESSORIES & HATS](https://aprilmint.com/collections/accessories)
-  Updated: 2026-08-22T07:55:58Z
+  Updated: 2026-12-16T17:16:58Z
   Total Products: 32
 - [Body Sharp Shorts](https://aprilmint.com/collections/body-sharp-shorts)
-  Updated: 2025-07-07T20:38:02Z
+  Updated: 2026-12-16T15:56:43Z
   Total Products: 0
 - [Best Sellers](https://aprilmint.com/collections/best-sellers)
-  Updated: 2026-07-08T21:37:44Z
+  Updated: 2026-12-16T15:56:44Z
   Total Products: 1
 - [Summer Vibes](https://aprilmint.com/collections/summer-vibes)
-  Updated: 2026-08-22T07:56:51Z
+  Updated: 2026-12-16T17:16:58Z
   Total Products: 38
 - [Mint ECO Luxe](https://aprilmint.com/collections/mint-eco-luxe): ALL ABOUT MINT ECO LUXE Super soft & breathable, all made from recycled materials and ocean-friendly. - Ocean biodegradable materials - Made from recycled PET bottles - Chlorine resistant and antibacterial - SPF 50+ protection - 80% nylon / 20% spandex
-  Updated: 2026-08-22T07:56:51Z
+  Updated: 2026-12-16T15:56:44Z
   Total Products: 22
 - [New to April Mint](https://aprilmint.com/collections/new-to-april-mint)
-  Updated: 2026-07-08T21:37:44Z
+  Updated: 2026-12-16T17:16:58Z
   Total Products: 14
 - [Shapewear](https://aprilmint.com/collections/shapewear)
-  Updated: 2026-09-28T07:56:43Z
+  Updated: 2026-12-16T15:56:44Z
   Total Products: 6
 - [Black & White](https://aprilmint.com/collections/black-white)
-  Updated: 2026-08-22T07:56:51Z
+  Updated: 2026-12-16T17:16:58Z
   Total Products: 17
 - [Beach towel](https://aprilmint.com/collections/beach-towel)
-  Updated: 2026-07-28T09:16:06Z
+  Updated: 2026-12-16T17:16:58Z
   Total Products: 4
 - [Nipple cover](https://aprilmint.com/collections/nipple-cover)
-  Updated: 2026-07-08T21:32:39Z
+  Updated: 2026-12-16T17:16:58Z
   Total Products: 4
 - [Slippers](https://aprilmint.com/collections/slippers)
-  Updated: 2026-07-28T09:16:06Z
+  Updated: 2026-12-16T17:16:58Z
   Total Products: 2
 - [Sleep wear](https://aprilmint.com/collections/sleep-wear)
-  Updated: 2026-07-08T21:32:39Z
+  Updated: 2026-12-16T15:56:44Z
   Total Products: 0
 - [Travel Bags](https://aprilmint.com/collections/travel-bags)
-  Updated: 2026-07-08T21:32:39Z
+  Updated: 2026-12-16T17:16:58Z
   Total Products: 8
 - [active wear](https://aprilmint.com/collections/active-wear)
-  Updated: 2026-07-08T21:37:26Z
+  Updated: 2026-12-16T15:56:44Z
   Total Products: 1
 - [skin care](https://aprilmint.com/collections/skin-care-1)
-  Updated: 2026-07-08T21:37:44Z
+  Updated: 2026-12-16T15:56:44Z
   Total Products: 1
 
 ## Store Pages
@@ -1176,7 +1176,7 @@
 ## Policies
 
 - [Privacy Policy](https://aprilmint.com/policies/privacy-policy)
-  Updated: 2026-12-08T21:06:09Z
+  Updated: 2026-12-15T17:09:02Z
 - [Shipping Policy](https://aprilmint.com/policies/shipping-policy)
   Updated: 2025-02-14T23:32:26Z
 - [Refund Policy](https://aprilmint.com/policies/refund-policy)
