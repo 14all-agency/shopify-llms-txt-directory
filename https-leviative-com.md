@@ -6,12 +6,12 @@
 - Timezone: Asia/Kolkata
 - Created At: 2026-09-15T10:54:19Z
 - Contact Email: leviative@gmail.com
-- Updated At: 2026-12-14T01:05:43.729Z
+- Updated At: 2026-12-22T01:22:09.120Z
 
 ## Products
 
 - [Ecommerce Roadmap for Beginners in India | Leviative](https://leviative.com/products/ecommerce-roadmap): Start with Leviative's Rs. 99 Ecommerce Roadmap. Learn product research, Shopify setup, sourcing, shipping and profitability in a clear beginner sequence.
-  Updated: 2026-10-25T20:00:43Z
+  Updated: 2026-12-16T19:06:14Z
   Vendor: LEVIATIVE
   Product Type: Roadmap
   Availability: Available
@@ -21,7 +21,7 @@
 ## Collections
 
 - [Home page](https://leviative.com/collections/frontpage)
-  Updated: 2026-10-12T12:24:40Z
+  Updated: 2026-12-16T16:13:51Z
   Total Products: 0
 
 ## Blogs
@@ -253,6 +253,15 @@
   - [Overcome Challenges with Finding Reliable Ecommerce Suppliers in India](https://leviative.com/blogs/blog/overcome-challenges-with-finding-reliable-ecommerce-suppliers-in-india): Overcome Challenges with Finding Reliable Ecommerce Suppliers in India
     Updated: 2026-12-14T00:23:51Z
     Author: Leviative
+  - [A Comparative Look at Supplier Options for Ecommerce Enterprises in India](https://leviative.com/blogs/blog/a-comparative-look-at-supplier-options-for-ecommerce-enterprises-in-india): A Comparative Look at Supplier Options for Ecommerce Enterprises in India
+    Updated: 2026-12-16T00:09:35Z
+    Author: Leviative
+  - [Tips to Identify Trustworthy Indian Suppliers for Ecommerce Success](https://leviative.com/blogs/blog/tips-to-identify-trustworthy-indian-suppliers-for-ecommerce-success): Tips to Identify Trustworthy Indian Suppliers for Ecommerce Success
+    Updated: 2026-12-18T00:07:07Z
+    Author: Leviative
+  - [Explainer on Sourcing Winning Products from Suppliers in India for Ecommerce](https://leviative.com/blogs/blog/explainer-on-sourcing-winning-products-from-suppliers-in-india-for-ecommerce): Explainer on Sourcing Winning Products from Suppliers in India for Ecommerce
+    Updated: 2026-12-21T00:24:05Z
+    Author: Leviative
 
 ## Store Pages
 
@@ -270,7 +279,7 @@
 ## Policies
 
 - [Privacy Policy](https://leviative.com/policies/privacy-policy)
-  Updated: 2026-12-09T02:58:59Z
+  Updated: 2026-12-15T17:36:31Z
 - [Shipping Policy](https://leviative.com/policies/shipping-policy)
   Updated: 2026-09-16T07:02:08Z
 - [Refund Policy](https://leviative.com/policies/refund-policy)
