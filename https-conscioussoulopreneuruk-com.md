@@ -6,7 +6,7 @@
 - Timezone: Australia/Adelaide
 - Created At: 2026-07-29T02:11:14Z
 - Contact Email: carlos.r.lauthier@gmail.com
-- Updated At: 2026-12-16T01:06:10.691Z
+- Updated At: 2026-12-23T01:13:04.368Z
 
 Conscious Soulopreneur UK is an online bookstore specialising in self-discovery and spiritual philosophy books published in English and Spanish. Our curated collection guides readers on transformative journeys of inner growth, mindfulness, and conscious living. We serve a global audience with a focus on English and Spanish-speaking markets.
 
@@ -15,42 +15,42 @@ Conscious Soulopreneur UK is an online bookstore specialising in self-discovery 
 ## Products
 
 - [Who Do You Think You Are? | Self-Discovery Paperback](https://conscioussoulopreneuruk.com/products/who-do-you-think-you-are-paperback): Explore identity, consciousness and spiritual philosophy with Who Do You Think You Are? An English paperback for thoughtful reading and self-discovery.
-  Updated: 2026-10-28T15:37:10Z
+  Updated: 2026-12-17T02:40:33Z
   Vendor: ConscioussoulopreneurUK
   Product Type: Softcover Book
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0815/8504/5756/files/garden-hero.jpg?v=1793098338
   Price: $39.00 USD
 - [Quién Te Crees Que Eres | Tapa blanda en castellano](https://conscioussoulopreneuruk.com/products/quien-te-crees-que-eres-tapa-blanda): Explora tu identidad, tus creencias y la conciencia con Quién Te Crees Que Eres. Un libro en castellano de filosofía espiritual, en tapa blanda.
-  Updated: 2026-10-30T10:28:25Z
+  Updated: 2026-12-17T02:40:34Z
   Vendor: ConscioussoulopreneurUK
   Product Type: Softcover Book
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0815/8504/5756/files/spanish-reading-optimized-7f32.jpg?v=1793222657
   Price: $39.00 USD
 - [Who Do You Think You Are? | English Self-Discovery eBook](https://conscioussoulopreneuruk.com/products/quien-te-crees-que-eres-ebook): Explore identity, consciousness and spiritual philosophy with Who Do You Think You Are? An English eBook for reflection and self-discovery.
-  Updated: 2026-10-29T06:35:25Z
+  Updated: 2026-12-17T02:40:34Z
   Vendor: ConscioussoulopreneurUK
   Product Type: eBook
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0815/8504/5756/files/garden-hero-compressed-1600.jpg?v=1793137907
   Price: $6.00 USD
 - [Spiritual Philosophy eBook: Unlock Your True Self Today](https://conscioussoulopreneuruk.com/products/who-do-you-think-you-are-ebook): Discover your true self with the enlightening spiritual philosophy eBook, Who Do You Think You Are? Explore identity and consciousness for personal growth.
-  Updated: 2026-10-30T10:15:18Z
+  Updated: 2026-12-17T02:40:34Z
   Vendor: ConscioussoulopreneurUK
   Product Type: eBook
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0815/8504/5756/files/spiritual-ebook-replacement-93kb.jpg?v=1793221937
   Price: $6.00 USD
 - [Who Do You Think You Are? | Spiritual Self-Discovery Paperback](https://conscioussoulopreneuruk.com/products/who-do-you-think-you-are-paperback-color-spiritual-self-discovery): Explore identity, consciousness and spiritual philosophy with Who Do You Think You Are? An English paperback for reflection and personal growth.
-  Updated: 2026-10-27T22:14:58Z
+  Updated: 2026-12-17T02:40:34Z
   Vendor: ConscioussoulopreneurUK
   Product Type: Softcover Book
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0815/8504/5756/files/product-photo-1787113768296_1.jpg?v=1789423798
   Price: $39.00 USD
 - [Quién Te Crees Que Eres | eBook en castellano](https://conscioussoulopreneuruk.com/products/quien-te-crees-que-eres-spanish-ebook): Explora tu identidad, tus creencias y la conciencia con Quién Te Crees Que Eres. eBook en castellano, en formato PDF.
-  Updated: 2026-10-29T11:02:20Z
+  Updated: 2026-12-17T02:40:34Z
   Vendor: ConscioussoulopreneurUK
   Product Type: Digital Product
   Availability: Available
@@ -60,16 +60,16 @@ Conscious Soulopreneur UK is an online bookstore specialising in self-discovery 
 ## Collections
 
 - [Self-Discovery Books | Spiritual Philosophy & Awakening](https://conscioussoulopreneuruk.com/collections/frontpage-self-discovery-books): Self-discovery books can open the door to deeper reflection, greater awareness, and new perspectives on who you are. Explore our collection of books dedicated
-  Updated: 2026-10-27T10:09:17Z
+  Updated: 2026-12-16T19:16:24Z
   Total Products: 3
 - [All Books for Self-Discovery and Spiritual Philosophy](https://conscioussoulopreneuruk.com/collections/all-books-for-self-discovery-and-spiritual-philosophy): All Books for Self-Discovery and Spiritual Philosophy, spiritual philosophy, identity, and personal growth. This collection brings together our complete
-  Updated: 2026-10-27T10:09:17Z
+  Updated: 2026-12-16T19:16:24Z
   Total Products: 3
 - [English Books on self-Discovery & Spiritual Philosophy](https://conscioussoulopreneuruk.com/collections/english-books-on-self-discovery-spiritual-philosophy): Discover English books on self-discovery and spiritual philosophy for exploring identity, consciousness, beliefs, purpose, and personal growth. This collection
-  Updated: 2026-10-28T23:21:22Z
+  Updated: 2026-12-16T19:16:24Z
   Total Products: 5
 - [Libros en Español — Quién Te Crees Que Eres](https://conscioussoulopreneuruk.com/collections/libros-en-espanol-de-autoconocimiento-filosofia-espiritual): I’m really impressed with the beautiful design and overall quality of this piece. It looks elegant, stylish, and even better in person. I love how comfortable
-  Updated: 2026-10-27T21:47:33Z
+  Updated: 2026-12-16T19:16:24Z
   Total Products: 1
 
 ## Blogs
