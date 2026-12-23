@@ -6,12 +6,12 @@
 - Timezone: America/Chicago
 - Created At: 2026-08-20T17:14:57Z
 - Contact Email: support@merchmadeeasy.com
-- Updated At: 2026-12-16T01:15:09.740Z
+- Updated At: 2026-12-23T01:18:40.007Z
 
 ## Products
 
 - [Vintage Logo Tee](https://commodores.merchmadeeasy.com/products/vintage-logo-tee): Commodores logo printed on the front Short sleeve tee in Black Unisex SIZE CHART Size Body Length (in) Chest Width (Laid Flat) S 28 18 M 29 20 L 30 22 XL 31 24 2XL 32 26
-  Updated: 2026-10-05T13:06:20Z
+  Updated: 2026-12-17T19:47:51Z
   Vendor: Commodores
   Product Type: T-Shirt
   Availability: Available
@@ -32,7 +32,7 @@
     Availability: Available
     Price: $35.00 USD
 - [Vintage Logo Hoodie](https://commodores.merchmadeeasy.com/products/vintage-logo-hoodie): Commodores logo printed on the front Hoodie in Grey Unisex SIZE CHART Size Body Length (in) Chest Width (Laid Flat) S 27 20 M 28 22 L 29 24 XL 30 26 2XL 31 28 3XL 32 30
-  Updated: 2026-12-09T18:22:15Z
+  Updated: 2026-12-17T19:47:51Z
   Vendor: Commodores
   Product Type: Hoodie
   Availability: Available
@@ -53,7 +53,7 @@
     Availability: Available
     Price: $70.00 USD
 - [Vintage Logo Hat](https://commodores.merchmadeeasy.com/products/vintage-logo-hat): Commodores logo embroidered on the front Unisex baseball cap Adjustable back
-  Updated: 2026-10-08T14:02:07Z
+  Updated: 2026-12-17T19:47:51Z
   Vendor: Commodores
   Product Type: Hat
   Availability: Available
@@ -63,16 +63,16 @@
 ## Collections
 
 - [Home page](https://commodores.merchmadeeasy.com/collections/frontpage)
-  Updated: 2026-12-10T12:24:57Z
+  Updated: 2026-12-16T19:31:45Z
   Total Products: 3
 - [Apparel](https://commodores.merchmadeeasy.com/collections/apparel)
-  Updated: 2026-12-10T12:24:57Z
+  Updated: 2026-12-16T19:31:45Z
   Total Products: 2
 - [Accessories](https://commodores.merchmadeeasy.com/collections/accessories)
-  Updated: 2026-10-08T14:02:07Z
+  Updated: 2026-12-16T19:31:45Z
   Total Products: 1
 - [All](https://commodores.merchmadeeasy.com/collections/all)
-  Updated: 2026-12-10T12:24:57Z
+  Updated: 2026-12-16T19:31:45Z
   Total Products: 3
 
 ## Store Pages
