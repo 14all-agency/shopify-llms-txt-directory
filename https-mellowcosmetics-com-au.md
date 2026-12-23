@@ -9,26 +9,26 @@
 - Created At: 2017-12-20T22:59:48Z
 - Contact Email: info@mellowcosmetics.com
 - Address: 18/71 Jijaws Street Sumner, QLD, Australia 4074
-- Updated At: 2026-12-16T00:52:31.503Z
+- Updated At: 2026-12-23T00:58:15.420Z
 
 ## Products
 
 - [Dark Plum Matte Lip Paint Tokyo - Long Wearing](https://mellowcosmetics.com.au/products/liquid-lip-paint-tokyo): Mellow Matte Lip Paints are long-wearing & highly pigmented. Enriched with Vitamin E to provide a non-drying matte finish. Formula glides on smoothly, leaving a velvety, moisturizing look. Tokyo is a Dark Plum matte lip paint. Cruelty-free, paraben-free, vegan!
-  Updated: 2026-12-15T04:41:46Z
+  Updated: 2026-12-17T03:52:31Z
   Vendor: Mellow Cosmetics
   Product Type: Lip Paint
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/2660/5960/files/Tokyo_Lip_Swatch_600x600_36a5d984-7239-4d5a-bc34-c3e3ee6b328f.jpg?v=1786428334
   Price: $10.00 AUD
 - [Subtle Warm Nude Creamy Matte Lipstick Posh - Long Wearing](https://mellowcosmetics.com.au/products/creamy-matte-lipstick-posh): Mellow Creamy Matte Lipsticks are long-wearing & highly pigmented. Enriched with Vitamin E to provide a non-drying matte finish. Formula glides on smoothly, leaving a velvety, moisturizing look. Posh is a Subtle Warm Nude matte lipstick. Cruelty-free, paraben-free, Vegan!
-  Updated: 2026-12-15T21:52:13Z
+  Updated: 2026-12-22T05:39:06Z
   Vendor: Mellow Cosmetics
   Product Type: Lipstick
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/2660/5960/files/Posh_9bccfc08-af22-4533-9807-1da37f7ec2f5.jpg?v=1786428174
   Price: $26.00 AUD
 - [Buy Gel Eyeliner Online | Eyeliner Collection | Mellow Cosmetics](https://mellowcosmetics.com.au/products/gel-eyeliner): Buy gel eyeliner online that creates smooth, naturally defined lines with our creamy formula. Smudge-proof, waterproof & long-lasting for all-day wear. Brush included.
-  Updated: 2026-12-10T20:14:14Z
+  Updated: 2026-12-17T11:12:45Z
   Vendor: Mellow Cosmetics
   Product Type: Eyeliner
   Availability: Available
@@ -56,7 +56,7 @@
   Image: https://cdn.shopify.com/s/files/1/2660/5960/products/brow_pomade_TAUPE.png?v=1541043700
   Price: $10.00 AUD
 - [Buy Brow Powder Online | Compact Powder | Mellow Cosmetics](https://mellowcosmetics.com.au/products/brow-powder-duo-taupe): Try our two-shade brow powder compact, customized to create the ideal shade for naturally beautiful eyebrows. Visit our site to buy brow powder online today.
-  Updated: 2026-12-10T20:14:15Z
+  Updated: 2026-12-17T00:46:15Z
   Vendor: Mellow Cosmetics
   Product Type: Brow Powder
   Availability: Available
@@ -70,14 +70,14 @@
   Image: https://cdn.shopify.com/s/files/1/2660/5960/products/tinted_brow_gel_Drk_Brn_group.png?v=1786427572
   Price: $24.50 AUD
 - [Lip Pencil | Gel Lip Pencil | Mellow Cosmetics](https://mellowcosmetics.com.au/products/gel-lip-pencil-ruby): Our lip pencil can be worn alone or layered with your favorite Mellow Cosmetics lip pencils, glosses or lipsticks, to coat your lips with saturated color. Shop online today!
-  Updated: 2026-12-12T08:20:37Z
+  Updated: 2026-12-22T10:35:09Z
   Vendor: Mellow Cosmetics
   Product Type: Lip Pencil
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/2660/5960/products/lip_pencil_ruby_swatch.png?v=1786427696
   Price: $20.00 AUD
 - [MELLOW COSMETICS | Sinopia Eyeshadow Palette](https://mellowcosmetics.com.au/products/sinopia-palette): Create a fiery orange, striking blue or simple neutral shimmer look using the SINOPIA eyeshadow palette from Mellow Cosmetics.
-  Updated: 2026-12-10T20:14:16Z
+  Updated: 2026-12-17T00:16:57Z
   Vendor: Mellow Cosmetics
   Product Type: Eyeshadow
   Availability: Available
@@ -98,21 +98,21 @@
   Image: https://cdn.shopify.com/s/files/1/2660/5960/products/Scarlett-Trio.jpg?v=1745042971
   Price: $60.00 AUD
 - [Brow Definer - Auburn](https://mellowcosmetics.com.au/products/brow-definer-auburn): Looking for the right brow pencil that will help you master the art of brows? You have come to the right place! Our Brow Definer Pencil has a triangular tip, none greasy, long lasting and easy to glide on formula which will help you outline and fill your brows like an expert.
-  Updated: 2026-12-10T20:14:18Z
+  Updated: 2026-12-19T16:10:05Z
   Vendor: Mellow Cosmetics
   Product Type: Brow Definer
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/2660/5960/products/brow-definer-auburn-closeup_b2690b28-2705-4aee-b09f-785d7d35a775.png?v=1786426978
   Price: $28.00 AUD
 - [Brow Definer - Blonde](https://mellowcosmetics.com.au/products/brow-definer-blonde): Looking for the right brow pencil that will help you master the art of brows? You have come to the right place! Our Brow Definer Pencil has a triangular tip, none greasy, long lasting and easy to glide on formula which will help you outline and fill your brows like an expert.
-  Updated: 2026-12-10T20:14:19Z
+  Updated: 2026-12-17T09:40:31Z
   Vendor: Mellow Cosmetics
   Product Type: Brow Definer
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/2660/5960/products/brow_definer_Blonde_tip_closeup_c952c90f-378a-4c44-bf32-8eedc3436735.png?v=1786419917
   Price: $28.00 AUD
 - [Brow Definer - Caramel](https://mellowcosmetics.com.au/products/brow-definer-caramel): Looking for the right brow pencil that will help you master the art of brows? You have come to the right place! Our Brow Definer Pencil has a triangular tip, none greasy, long lasting and easy to glide on formula which will help you outline and fill your brows like an expert.
-  Updated: 2026-12-15T23:58:16Z
+  Updated: 2026-12-21T22:50:28Z
   Vendor: Mellow Cosmetics
   Product Type: Brow Definer
   Availability: Available
@@ -175,56 +175,56 @@
   Image: https://cdn.shopify.com/s/files/1/2660/5960/products/brow-powder-duo-auburn_f2235455-aa20-4bac-9bb9-3e584a526f17.png?v=1541043827
   Price: $10.00 AUD
 - [Tinted Brow Gel - Light Brown](https://mellowcosmetics.com.au/products/tinted-brow-gel-light-brown): Achieve effortlessly tamed and tinted brows with Mellow's Tinted Brow Gel. A lightweight non-sticky gel formula with a mini brush applicator that allows you to finish and maintain a perfectly groomed eyebrow with no mess. Perfect to use over powder or pencil. Make a statement with your brows that will make you proud of!
-  Updated: 2026-12-10T20:14:21Z
+  Updated: 2026-12-22T10:34:59Z
   Vendor: Mellow Cosmetics
   Product Type: Brow Gel
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/2660/5960/products/tinted_brow_gel_Lgt_Brn_group_ae8b9710-e849-46f6-b3ca-2179739190da.png?v=1786417931
   Price: $24.50 AUD
 - [Orangey Red Creamy Matte Lipstick Blossom - Long Wearing](https://mellowcosmetics.com.au/products/creamy-matte-lipstick-blossom): Mellow Creamy Matte Lipsticks are long-wearing & highly pigmented. Enriched with Vitamin E to provide a non-drying matte finish. Formula glides on smoothly, leaving a velvety, moisturizing look. Blossom is a Orangey Red matte lipstick. Cruelty-free, paraben-free, Vegan!
-  Updated: 2026-12-15T10:20:56Z
+  Updated: 2026-12-22T00:28:46Z
   Vendor: Mellow Cosmetics
   Product Type: Lipstick
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/2660/5960/files/Blossom_Lip_Swatch_x1080_a05e4f64-965d-4658-b6f5-e5279930774e.jpg?v=1786417520
   Price: $26.00 AUD
 - [Bright Pink Matte Lipstick - Candy Floss - Creamy and Long waring](https://mellowcosmetics.com.au/products/creamy-matte-lipstick-candy-floss): Mellow Creamy Matte Lipsticks are long-wearing & highly pigmented. Enriched with Vitamin E to provide a non-drying matte finish. Formula glides on smoothly, leaving a velvety, moisturizing look. Candy Floss is a bright pink matte lipstick. Cruelty-free, paraben-free, Vegan!
-  Updated: 2026-12-15T23:58:16Z
+  Updated: 2026-12-22T23:21:55Z
   Vendor: Mellow Cosmetics
   Product Type: Lipstick
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/2660/5960/products/Candy_Floss_Lip_Swatch_x1080.jpg?v=1786417090
   Price: $26.00 AUD
 - [Pinkish Red Creamy Matte Lipstick Danger Zone - Long Wearing](https://mellowcosmetics.com.au/products/creamy-matte-lipstick-danger-zone): Mellow Creamy Matte Lipsticks are long-wearing & highly pigmented. Enriched with Vitamin E to provide a non-drying matte finish. Formula glides on smoothly, leaving a velvety, moisturizing look. Danger Zone is a Pinkish Red matte lipstick. Cruelty-free, paraben-free, Vegan!
-  Updated: 2026-12-15T10:20:56Z
+  Updated: 2026-12-22T23:57:31Z
   Vendor: Mellow Cosmetics
   Product Type: Lipstick
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/2660/5960/files/Danger_Zone_Lip_Swatch_x1080_c8605bc6-5b38-483a-8772-945063ac8f54.jpg?v=1786416150
   Price: $26.00 AUD
 - [Orange Creamy Matte Lipstick Electro - Long Wearing](https://mellowcosmetics.com.au/products/creamy-matte-lipstick-electro): Mellow Creamy Matte Lipsticks are long-wearing & highly pigmented. Enriched with Vitamin E to provide a non-drying matte finish. Formula glides on smoothly, leaving a velvety, moisturizing look. Electro is a Orange matte lipstick. Cruelty-free, paraben-free, Vegan!
-  Updated: 2026-12-15T10:20:56Z
+  Updated: 2026-12-22T04:42:55Z
   Vendor: Mellow Cosmetics
   Product Type: Lipstick
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/2660/5960/files/Electro_Lip_Swatch_x1080_eb7bf866-93e6-4bc0-a82e-fcc1fae7fda9.jpg?v=1786415868
   Price: $26.00 AUD
 - [Red Creamy Matte Lipstick Madness - Long Wearing](https://mellowcosmetics.com.au/products/creamy-matte-lipstick-madness): Mellow Creamy Matte Lipsticks are long-wearing & highly pigmented. Enriched with Vitamin E to provide a non-drying matte finish. Formula glides on smoothly, leaving a velvety, moisturizing look. Madness is a Red matte lipstick. Cruelty-free, paraben-free, Vegan!
-  Updated: 2026-12-15T12:44:57Z
+  Updated: 2026-12-22T05:39:07Z
   Vendor: Mellow Cosmetics
   Product Type: Lipstick
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/2660/5960/files/MadnessNew.png?v=1786414973
   Price: $26.00 AUD
 - [Wine Creamy Matte Lipstick New York - Long Wearing](https://mellowcosmetics.com.au/products/creamy-matte-lipstick-new-york): Mellow Creamy Matte Lipsticks are long-wearing & highly pigmented. Enriched with Vitamin E to provide a non-drying matte finish. Formula glides on smoothly, leaving a velvety, moisturizing look. New York is a Wine matte lipstick. Cruelty-free, paraben-free, Vegan!
-  Updated: 2026-12-13T16:05:16Z
+  Updated: 2026-12-22T05:39:06Z
   Vendor: Mellow Cosmetics
   Product Type: Lipstick
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/2660/5960/files/New_York_Lip_Swatch_x1080_21a134e0-f02c-4465-8daa-71bbc30f6378.jpg?v=1786414606
   Price: $10.00 AUD
 - [Rose Pink Nude Creamy Matte Lipstick - Long Wearing](https://mellowcosmetics.com.au/products/creamy-matte-lipstick-nude): Mellow Creamy Matte Lipsticks are long-wearing & highly pigmented. Enriched with Vitamin E to provide a non-drying matte finish. Formula glides on smoothly, leaving a velvety, moisturizing look. Nude is a Rose Pink nude matte lipstick. Cruelty-free, paraben-free, Vegan!
-  Updated: 2026-12-15T23:40:06Z
+  Updated: 2026-12-19T00:41:47Z
   Vendor: Mellow Cosmetics
   Product Type: Lipstick
   Availability: Available
@@ -238,91 +238,91 @@
   Image: https://cdn.shopify.com/s/files/1/2660/5960/files/Passion_Lip_Swatch_x1080_f5cd7472-2c86-482b-b93b-397f0e036415.jpg?v=1786412141
   Price: $26.00 AUD
 - [Gel Lip Pencil - Adria](https://mellowcosmetics.com.au/products/gel-lip-pencil-adria): Our gel formulated lip liner glides on fluidly and adheres instantly with a matte finish. Define your lips with an instant release of rich, saturated colour. Long wearing and transfer proof! Cruelty free, paraben free and vegan! The lip liner sharpens easily in most standard sized sharpeners - just make sure your sharpener is not dull. Mellow Gel Lip Pencil can be worn alone or layered with your favourite Mellow Cosmetics Liquid Lip Paint, Creamy Matte Lipstick, or Lip Gloss.
-  Updated: 2026-12-12T08:20:37Z
+  Updated: 2026-12-16T07:15:50Z
   Vendor: Mellow Cosmetics
   Product Type: Lip Pencil
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/2660/5960/files/AdriaLipPencilNew_2.jpg?v=1786411946
   Price: $20.00 AUD
 - [Gel Lip Pencil - Aria](https://mellowcosmetics.com.au/products/gel-lip-pencil-aria): Our gel formulated lip liner glides on fluidly and adheres instantly with a matte finish. Define your lips with an instant release of rich, saturated colour. Long wearing and transfer proof! Cruelty free, paraben free and vegan! The lip liner sharpens easily in most standard sized sharpeners - just make sure your sharpener is not dull. Mellow Gel Lip Pencil can be worn alone or layered with your favourite Mellow Cosmetics Liquid Lip Paint, Creamy Matte Lipstick, or Lip Gloss.
-  Updated: 2026-12-14T05:17:32Z
+  Updated: 2026-12-19T03:53:27Z
   Vendor: Mellow Cosmetics
   Product Type: Lip Pencil
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/2660/5960/products/lip_pencil_aria_swatch_33ee5eac-4ce4-46a3-93aa-d02343a1283e.png?v=1786411719
   Price: $20.00 AUD
 - [Gel Lip Pencil - Ava](https://mellowcosmetics.com.au/products/gel-lip-pencil-ava): Our gel formulated lip liner glides on fluidly and adheres instantly with a matte finish. Define your lips with an instant release of rich, saturated colour. Long wearing and transfer proof! Cruelty free, paraben free and vegan! The lip liner sharpens easily in most standard sized sharpeners - just make sure your sharpener is not dull. Mellow Gel Lip Pencil can be worn alone or layered with your favourite Mellow Cosmetics Liquid Lip Paint, Creamy Matte Lipstick, or Lip Gloss.
-  Updated: 2026-12-13T10:22:05Z
+  Updated: 2026-12-21T08:56:48Z
   Vendor: Mellow Cosmetics
   Product Type: Lip Pencil
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/2660/5960/products/lip_pencil_ava_swatch_fa99d36f-8375-4382-9a5e-6dc0959ddc20.png?v=1786411456
   Price: $20.00 AUD
 - [Gel Lip Pencil - Harper](https://mellowcosmetics.com.au/products/gel-lip-pencil-harper): Our gel formulated lip liner glides on fluidly and adheres instantly with a matte finish. Define your lips with an instant release of rich, saturated colour. Long wearing and transfer proof! Cruelty free, paraben free and vegan! The lip liner sharpens easily in most standard sized sharpeners - just make sure your sharpener is not dull. Mellow Gel Lip Pencil can be worn alone or layered with your favourite Mellow Cosmetics Liquid Lip Paint, Creamy Matte Lipstick, or Lip Gloss.
-  Updated: 2026-12-11T08:41:26Z
+  Updated: 2026-12-22T05:39:06Z
   Vendor: Mellow Cosmetics
   Product Type: Lip Pencil
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/2660/5960/files/HarperLipPencilNew.jpg?v=1786411243
   Price: $20.00 AUD
 - [Gel Lip Pencil - Jade](https://mellowcosmetics.com.au/products/gel-lip-pencil-jade): Our gel formulated lip liner glides on fluidly and adheres instantly with a matte finish. Define your lips with an instant release of rich, saturated colour. Long wearing and transfer proof! Cruelty free, paraben free and vegan! The lip liner sharpens easily in most standard sized sharpeners - just make sure your sharpener is not dull. Mellow Gel Lip Pencil can be worn alone or layered with your favourite Mellow Cosmetics Liquid Lip Paint, Creamy Matte Lipstick, or Lip Gloss.
-  Updated: 2026-12-12T08:20:36Z
+  Updated: 2026-12-17T22:30:17Z
   Vendor: Mellow Cosmetics
   Product Type: Lip Pencil
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/2660/5960/files/Jade_New.jpg?v=1786411104
   Price: $20.00 AUD
 - [Gel Lip Pencil - Maya](https://mellowcosmetics.com.au/products/gel-lip-pencil-maya): Our gel formulated lip liner glides on fluidly and adheres instantly with a matte finish. Define your lips with an instant release of rich, saturated colour. Long wearing and transfer proof! Cruelty free, paraben free and vegan! The lip liner sharpens easily in most standard sized sharpeners - just make sure your sharpener is not dull. Mellow Gel Lip Pencil can be worn alone or layered with your favourite Mellow Cosmetics Liquid Lip Paint, Creamy Matte Lipstick, or Lip Gloss.
-  Updated: 2026-12-11T14:30:15Z
+  Updated: 2026-12-21T11:32:33Z
   Vendor: Mellow Cosmetics
   Product Type: Lip Pencil
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/2660/5960/files/MayaLipPencilNew.jpg?v=1786410860
   Price: $20.00 AUD
 - [Gel Lip Pencil - Rose](https://mellowcosmetics.com.au/products/gel-lip-pencil-rose): Our gel formulated lip liner glides on fluidly and adheres instantly with a matte finish. Define your lips with an instant release of rich, saturated colour. Long wearing and transfer proof! Cruelty free, paraben free and vegan! The lip liner sharpens easily in most standard sized sharpeners - just make sure your sharpener is not dull. Mellow Gel Lip Pencil can be worn alone or layered with your favourite Mellow Cosmetics Liquid Lip Paint, Creamy Matte Lipstick, or Lip Gloss.
-  Updated: 2026-12-15T10:20:58Z
+  Updated: 2026-12-22T14:47:58Z
   Vendor: Mellow Cosmetics
   Product Type: Lip Pencil
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/2660/5960/products/lip_pencil_rose_swatch_adc30b94-e5b4-4689-85f2-d8224ccc8964.png?v=1786410538
   Price: $20.00 AUD
 - [Rose Brown Nude Matte Lip Paint Auckland - Long Wearing](https://mellowcosmetics.com.au/products/liquid-lip-paint-auckland): Mellow Matte Lip Paints are long-wearing & highly pigmented. Enriched with Vitamin E to provide a non-drying matte finish. Formula glides on smoothly, leaving a velvety, moisturizing look. Auckland is a Rose Brown Nude matte lip paint. Cruelty-free, paraben-free, vegan!
-  Updated: 2026-12-15T21:52:13Z
+  Updated: 2026-12-19T21:10:17Z
   Vendor: Mellow Cosmetics
   Product Type: Lip Paint
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/2660/5960/files/Auckland_2cdd15ec-32b1-4d9c-a534-886bf63e3ce2.jpg?v=1787388033
   Price: $25.00 AUD
 - [Coral Orange Matte Lip Paint Barcelona - Long Wearing](https://mellowcosmetics.com.au/products/liquid-lip-paint-barcelona): Mellow Matte Lip Paints are long-wearing & highly pigmented. Enriched with Vitamin E to provide a non-drying matte finish. Formula glides on smoothly, leaving a velvety, moisturizing look. Barcelona is a Coral Orange matte lip paint. Cruelty-free, paraben-free, vegan!
-  Updated: 2026-12-15T21:52:07Z
+  Updated: 2026-12-17T09:40:35Z
   Vendor: Mellow Cosmetics
   Product Type: Lip Paint
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/2660/5960/files/Barcelona_edad5387-b1d6-4626-b718-ef6a66cc2d71.jpg?v=1788873040
   Price: $25.00 AUD
 - [Liquid Lip Paint - Budapest](https://mellowcosmetics.com.au/products/liquid-lip-paint-budapest): Mellow's ultra smooth liquid lip paint will give your lips a velvet matte and high pigmented finish. Benefits: · Long wearing · Vitamin E infused – Hydrating · None drying light finish · Creamy formula · Vegan, Paraben free & Cruelty free Tips before use: exfoliate then apply to your lips! avoid food with oil and when you need to wipe off the Lip Paint you need to use an oil based makeup remover or a Lip Balm.
-  Updated: 2026-12-15T12:48:16Z
+  Updated: 2026-12-21T10:14:48Z
   Vendor: Mellow Cosmetics
   Product Type: Lip Paint
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/2660/5960/products/Budapest-Lip-Swatch-x1080-600x600_4ddb1f95-4bd1-4006-9ad9-e08db8b01b76.jpg?v=1786409690
   Price: $25.00 AUD
 - [Light Brown Nude Matte Lip Paint Ibiza - Long Wearing](https://mellowcosmetics.com.au/products/liquid-lip-paint-ibiza): Mellow Matte Lip Paints are long-wearing & highly pigmented. Enriched with Vitamin E to provide a non-drying matte finish. Formula glides on smoothly, leaving a velvety, moisturizing look. Ibiza is a Light Brown Nude matte lip paint. Cruelty-free, paraben-free, vegan!
-  Updated: 2026-12-12T21:30:08Z
+  Updated: 2026-12-22T00:20:06Z
   Vendor: Mellow Cosmetics
   Product Type: Lip Paint
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/2660/5960/files/Ibiza_d9cdd470-5243-443e-a893-334a9d558c93.jpg?v=1787387936
   Price: $25.00 AUD
 - [Berry Pink Matte Lip Paint London - Long Wearing](https://mellowcosmetics.com.au/products/liquid-lip-paint-london): Mellow Matte Lip Paints are long-wearing & highly pigmented. Enriched with Vitamin E to provide a non-drying matte finish. Formula glides on smoothly, leaving a velvety, moisturizing look. London is a Berry Pink matte lip paint. Cruelty-free, paraben-free, vegan!
-  Updated: 2026-12-15T21:52:08Z
+  Updated: 2026-12-16T07:15:40Z
   Vendor: Mellow Cosmetics
   Product Type: Lip Paint
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/2660/5960/files/London.jpg?v=1788866139
   Price: $25.00 AUD
 - [Rose Pink Matte Lip Paint Milan - Long Wearing](https://mellowcosmetics.com.au/products/liquid-lip-paint-milan): Mellow Matte Lip Paints are long-wearing & highly pigmented. Enriched with Vitamin E to provide a non-drying matte finish. Formula glides on smoothly, leaving a velvety, moisturizing look. Milan is a Rose Pink matte lip paint. Cruelty-free, paraben-free, vegan!
-  Updated: 2026-12-13T18:00:29Z
+  Updated: 2026-12-20T16:20:03Z
   Vendor: Mellow Cosmetics
   Product Type: Lip Paint
   Availability: Available
@@ -336,14 +336,14 @@
   Image: https://cdn.shopify.com/s/files/1/2660/5960/products/New-York-Lip-600x600_31f2e920-a56c-4afb-acb1-88c7908a677a.jpg?v=1786408849
   Price: $10.00 AUD
 - [Red Matte Lip Paint Paris- Long Wearing](https://mellowcosmetics.com.au/products/liquid-lip-paint-paris): Mellow Matte Lip Paints are long-wearing & highly pigmented. Enriched with Vitamin E to provide a non-drying matte finish. Formula glides on smoothly, leaving a velvety, moisturizing look. Paris is a Red matte lip paint. Cruelty-free, paraben-free, vegan!
-  Updated: 2026-12-15T10:20:57Z
+  Updated: 2026-12-22T23:57:27Z
   Vendor: Mellow Cosmetics
   Product Type: Lip Paint
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/2660/5960/files/ParisNewLip.jpg?v=1786408590
   Price: $25.00 AUD
 - [Liquid Lip Paint - Puerto Rico](https://mellowcosmetics.com.au/products/liquid-lip-paint-puerto-rico): Mellow's ultra smooth liquid lip paint will give your lips a velvet matte and high pigmented finish. Benefits: · Long wearing · Vitamin E infused – Hydrating · None drying light finish · Creamy formula · Vegan, Paraben free & Cruelty free Tips before use: exfoliate then apply to your lips! avoid food with oil and when you need to wipe off the Lip Paint you need to use an oil based makeup remover or a Lip Balm.
-  Updated: 2026-12-14T08:30:07Z
+  Updated: 2026-12-22T03:40:06Z
   Vendor: Mellow Cosmetics
   Product Type: Lip Paint
   Availability: Available
@@ -357,14 +357,14 @@
   Image: https://cdn.shopify.com/s/files/1/2660/5960/products/Rome-Lip-Swatch-x1080-600x600_e849aba8-3acb-4823-9017-227abca1c026.jpg?v=1786408154
   Price: $25.00 AUD
 - [Dark Brown Nude Matte Lip Paint Shanghai - Long Wearing](https://mellowcosmetics.com.au/products/liquid-lip-paint-shanghai): Mellow Matte Lip Paints are long-wearing & highly pigmented. Enriched with Vitamin E to provide a non-drying matte finish. Formula glides on smoothly, leaving a velvety, moisturizing look. Shanghai is a Dark Brown Nude matte lip paint. Cruelty-free, paraben-free, vegan!
-  Updated: 2026-12-11T03:48:46Z
+  Updated: 2026-12-22T11:01:56Z
   Vendor: Mellow Cosmetics
   Product Type: Lip Paint
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/2660/5960/files/Shanghai_0d4e5493-62bc-4d70-bd9d-a8e0d43c887b.jpg?v=1787389387
   Price: $25.00 AUD
 - [Brown Nude Matte Lip Paint Tehran- Long Wearing](https://mellowcosmetics.com.au/products/liquid-lip-paint-tehran): Mellow Matte Lip Paints are long-wearing & highly pigmented. Enriched with Vitamin E to provide a non-drying matte finish. Formula glides on smoothly, leaving a velvety, moisturizing look. Tehran is a Brown Nude matte lip paint. Cruelty-free, paraben-free, vegan!
-  Updated: 2026-12-15T10:20:52Z
+  Updated: 2026-12-21T04:30:18Z
   Vendor: Mellow Cosmetics
   Product Type: Lip Paint
   Availability: Available
@@ -378,7 +378,7 @@
   Image: https://cdn.shopify.com/s/files/1/2660/5960/products/1_a6b773e9-e963-4cae-bd8d-c7a3aa9c84c0.png?v=1786407190
   Price: $25.00 AUD
 - [Bright Red Matte Lip Paint Mykonos - Long Wearing](https://mellowcosmetics.com.au/products/liquid-lip-paint-mykonos): Mellow Matte Lip Paints are long-wearing & highly pigmented. Enriched with Vitamin E to provide a non-drying matte finish. Formula glides on smoothly, leaving a velvety, moisturizing look. Mykonos is a Bright Red matte lip paint. Cruelty-free, paraben-free, vegan!
-  Updated: 2026-12-15T10:20:52Z
+  Updated: 2026-12-22T23:57:44Z
   Vendor: Mellow Cosmetics
   Product Type: Lip Paint
   Availability: Available
@@ -399,28 +399,28 @@
   Image: https://cdn.shopify.com/s/files/1/2660/5960/products/PALMSPRINGSedit.jpg?v=1786349922
   Price: $10.00 AUD
 - [Stardust Glow Palette - Light to Medium](https://mellowcosmetics.com.au/products/stardust-glow-palette-light-to-medium): Take your glow to the next level with Mellow’s Stardust Glow Palette. The perfect face palette to warm up your complexion and achieve a youthful look. Use the blush and add a radiant finish to your face using the two highlight shades. This product is formulated with buttery, rich and high pigmented ingredients so a little goes a long way! This palette comes in two tones, Light to Medium and Medium to Dark. Cruelty Free, Vegan, Paraben Free! How to Use: Use the bronzer to contour your cheekbones. Apply the blush to the apples of your cheeks for a youthful-looking flush. Apply the highlighters on the high points of your face. For added impact, try wetting your brush before using. Net Weight: 4x8g / 4x0.28oz
-  Updated: 2026-12-14T22:20:16Z
+  Updated: 2026-12-17T00:00:17Z
   Vendor: Mellow Cosmetics
   Product Type: Face Palette
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/2660/5960/products/Stardust-Glow-Light-Medium-Top.jpg?v=1786349734
   Price: $40.00 AUD
 - [Stardust Glow Palette - Medium to Dark](https://mellowcosmetics.com.au/products/stardust-glow-palette-medium-to-dark): Take your glow to the next level with Mellow’s Stardust Glow Palette. The perfect face palette to warm up your complexion and achieve a youthful look. Use the blush and add a radiant finish to your face using the two highlight shades. This product is formulated with buttery, rich and high pigmented ingredients so a little goes a long way! This palette comes in two tones, Light to Medium and Medium to Dark. Cruelty Free, Vegan, Paraben Free! How to Use: Use the bronzer to contour your cheekbones. Apply the blush to the apples of your cheeks for a youthful-looking flush. Apply the highlighters on the high points of your face. For added impact, try wetting your brush before using. Net Weight: 4x8g / 4x0.28oz
-  Updated: 2026-12-11T14:30:21Z
+  Updated: 2026-12-17T00:40:16Z
   Vendor: Mellow Cosmetics
   Product Type: Face Palette
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/2660/5960/products/Stardust-Glow-Medium-Dark-Top_704e89c3-4daf-461b-85fe-5f1a549373c0.jpg?v=1786349501
   Price: $20.00 AUD
 - [Nude Velvet Liquid Lip Paint Collection - Long Wearing Hydrating Lip Paints](https://mellowcosmetics.com.au/products/nude-velvet-liquid-lip-collection): Mellow Lip Paints are long-wearing and highly pigmented. Enriched with Vitamin E, they provide a non-drying matte finish. The formula glides on smoothly, leaving a velvety, moisturizing look. This set includes 6 long-wearing lip paints. Cruelty-free, paraben-free and vegan! The Best Nude lipstick, Christmas Gift ideas, Affordable Holiday Gifts, Holiday Gift ideas, Holiday Gift sets
-  Updated: 2026-12-15T21:26:57Z
+  Updated: 2026-12-16T05:39:41Z
   Vendor: Mellow Cosmetics
   Product Type: Lip Paint
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/2660/5960/files/Nude_Lip_Paint_4.jpg?v=1788941732
   Price: $98.00 AUD
 - [Glitter Chrome Eyeshadow - Golden Glow](https://mellowcosmetics.com.au/products/glitter-chrome-cream-eyeshadow-golden-glow): Your secret to a high Gleam Gaze and the richest and most Vibrant Cream Eyeshadow you've ever seen! The metallic Pressed Pigment melts instantly and stays put for the entire day. These luxurious Cream Glitter Pots are made with a spectacular mirrored metallic effect that dazzles and has the high sheen of a cream or gloss, and the easy wear and application of a powder. It's easy to apply with finger tips to melt the formula into skin without the need of a primer, or you can apply using a flat eyeshadow brush if preferred.
-  Updated: 2026-12-15T17:10:06Z
+  Updated: 2026-12-19T04:30:07Z
   Vendor: Mellow Cosmetics
   Product Type: Eyeshadow
   Availability: Available
@@ -434,35 +434,35 @@
   Image: https://cdn.shopify.com/s/files/1/2660/5960/files/ChampagneGlitterchromeeyeshadow.jpg?v=1786349009
   Price: $30.00 AUD
 - [Glitter Chrome eyeshadow - Copper](https://mellowcosmetics.com.au/products/glitter-chrome-eyeshadow-copper): Your secret to a high Gleam Gaze and the richest and most Vibrant Cream Eyeshadow you've ever seen! The metallic Pressed Pigment melts instantly and stays put for the entire day. These luxurious Cream Glitter Pots are made with a spectacular mirrored metallic effect that dazzles and has the high sheen of a cream or gloss, and the easy wear and application of a powder. It's easy to apply with finger tips to melt the formula into skin without the need of a primer, or you can apply using a flat eyeshadow brush if preferred.
-  Updated: 2026-12-11T14:30:30Z
+  Updated: 2026-12-19T03:20:16Z
   Vendor: Mellow Cosmetics
   Product Type: Eyeshadow
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/2660/5960/files/CopperGlitterchromeeyeshadow.jpg?v=1786348901
   Price: $30.00 AUD
 - [Glitter Chrome Eyeshadow - Rose Gold](https://mellowcosmetics.com.au/products/glitter-chrome-eyeshadow-rose-gold): Your secret to a high Gleam Gaze and the richest and most Vibrant Cream Eyeshadow you've ever seen! The metallic Pressed Pigment melts instantly and stays put for the entire day. These luxurious Cream Glitter Pots are made with a spectacular mirrored metallic effect that dazzles and has the high sheen of a cream or gloss, and the easy wear and application of a powder. It's easy to apply with finger tips to melt the formula into skin without the need of a primer, or you can apply using a flat eyeshadow brush if preferred.
-  Updated: 2026-12-15T16:40:03Z
+  Updated: 2026-12-21T06:10:07Z
   Vendor: Mellow Cosmetics
   Product Type: Eyeshadow
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/2660/5960/files/RoseGoldGlitterchromeeyeshadow.jpg?v=1786348738
   Price: $30.00 AUD
 - [Peachy Coral Matte Lip Paint Florence - Long Wearing](https://mellowcosmetics.com.au/products/liquid-lip-paint-florence): Mellow Matte Lip Paints are long-wearing & highly pigmented. Enriched with Vitamin E to provide a non-drying matte finish. Formula glides on smoothly, leaving a velvety, moisturizing look. Florence is a Peachy Coral matte lip paint. Cruelty-free, paraben-free, vegan!
-  Updated: 2026-12-15T13:25:28Z
+  Updated: 2026-12-22T23:43:15Z
   Vendor: Mellow Cosmetics
   Product Type: Lip Paint
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/2660/5960/files/Florence_2.jpg?v=1789412118
   Price: $25.00 AUD
 - [Everyday Nude Matte Lip Paint Berlin - Long Wearing](https://mellowcosmetics.com.au/products/liquid-lip-paint-berlin): Mellow Matte Lip Paints are long-wearing & highly pigmented. Enriched with Vitamin E to provide a non-drying matte finish. Formula glides on smoothly, leaving a velvety, moisturizing look. Berlin is a Everyday Nude matte lip paint. Cruelty-free, paraben-free, vegan!
-  Updated: 2026-12-15T10:20:57Z
+  Updated: 2026-12-17T00:36:28Z
   Vendor: Mellow Cosmetics
   Product Type: Lip Paint
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/2660/5960/files/BerlinNewLip.jpg?v=1786348421
   Price: $25.00 AUD
 - [Dusty Rose Nude Matte Lip Paint Sydney - Long Wearing](https://mellowcosmetics.com.au/products/liquid-lip-paint-sydney): Mellow Matte Lip Paints are long-wearing & highly pigmented. Enriched with Vitamin E to provide a non-drying matte finish. Formula glides on smoothly, leaving a velvety, moisturizing look. Sydney is a Dusty Rose Nude matte lip paint. Cruelty-free, paraben-free, vegan!
-  Updated: 2026-12-15T21:52:23Z
+  Updated: 2026-12-22T01:42:06Z
   Vendor: Mellow Cosmetics
   Product Type: Lip Paint
   Availability: Available
@@ -476,7 +476,7 @@
   Image: https://cdn.shopify.com/s/files/1/2660/5960/products/StTropez.jpg?v=1786348178
   Price: $25.00 AUD
 - [Lip Gloss - Santorini](https://mellowcosmetics.com.au/products/lip-gloss-santorini): Get ready to spice up your lips with our new lip gloss collection. An ultra glossy non-sticky formula with a unique smooth feel. Can be worn alone or over any lipstick. With the added goodness of vitamin E, Shea Butter and Avocado Oil. Santorini - The perfect peachy gloss This product is 100% vegan, Paraben Free & cruelty-free!
-  Updated: 2026-12-15T13:25:24Z
+  Updated: 2026-12-17T00:16:56Z
   Vendor: Mellow Cosmetics
   Product Type: Lip Gloss
   Availability: Available
@@ -518,14 +518,14 @@
   Image: https://cdn.shopify.com/s/files/1/2660/5960/products/7_03ae2fb7-1d5b-45ee-b916-08db2d914d65.png?v=1786347036
   Price: $38.00 AUD
 - [Eyeshadow Quad - Harmonia](https://mellowcosmetics.com.au/products/eyeshadow-quad-harmonia): An eye shadow quad created with four complementary shades to achieve multiple looks, from a bold, smoky eye, to a sexy slash of colour and everything in between. There are Four Eyeshadow Quads available in this Collection designed to bring out the goddess in you. With four opulent complement shades that achieve multiple looks, from a bold, smokey eye, to a sexy slash of Berry tone shades, Mauvey tones and Earthy Nudes . Each quad is designed to help you create super easy and quick every day eye looks with two deeper shades included in each Quad which you can add to intensify the look and create the perfect night time Eye look! The size of these Eyeshadow Quads make them the perfect Eyeshadows to carry in your makeup bag and when you are travelling. Formulated with highly pigmented, buttery shimmers and mattes, a little goes a long way. Apply dry for sheer effects and wet for intense colour payoff.
-  Updated: 2026-12-12T17:10:05Z
+  Updated: 2026-12-18T02:40:46Z
   Vendor: Mellow Cosmetics
   Product Type: Eyeshadow Quad
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/2660/5960/products/5_75cba898-cbca-4b7d-8066-947e5c2f8004.png?v=1786346902
   Price: $38.00 AUD
 - [Auto Twist Eyeliner | Vegan Friendly Makeup Products | Mellow Cosmetics](https://mellowcosmetics.com.au/products/mineral-eyeliner-midnight-snack): We provide long-lasting, non-flaking auto twist eyeliners that glide easily & stay smooth. The natural-based formula works on even the most sensitive eyes. Order now!
-  Updated: 2026-12-11T01:02:26Z
+  Updated: 2026-12-17T09:40:31Z
   Vendor: Mellow Cosmetics
   Product Type: Eyeliner
   Availability: Available
@@ -539,7 +539,7 @@
   Image: https://cdn.shopify.com/s/files/1/2660/5960/products/ScreenShot2021-02-11at9.32.46AM.png?v=1786346764
   Price: $22.00 AUD
 - [Pinky Promise Powder Blush](https://mellowcosmetics.com.au/products/pinky-promise-powder-blush): Ready to blush with Mellow? This buildable, budge-proof, do-it-all blush gives cheeks the perfect flush of colour with an innovative formula that helps minimise the appearance of pores while delivering a matte yet luminous finish. Pinky Promise: The perfect pinky luminous glow for your cheeks and eyes
-  Updated: 2026-12-15T13:25:31Z
+  Updated: 2026-12-22T07:20:06Z
   Vendor: Mellow Cosmetics
   Product Type: Blush
   Availability: Available
@@ -574,14 +574,14 @@
   Image: https://cdn.shopify.com/s/files/1/2660/5960/files/FestivePinkLipGlossBundle.png?v=1796261855
   Price: $60.00 AUD
 - [Mellow Rouge Lip Kit](https://mellowcosmetics.com.au/products/mellow-rouge-lip-kit): Gloss Like a Boss - with 3 of Mellow's top  lip glosses This set includes a shade for every occasion. Featuring the shades: Tahiti St Tropez Santorini The Formula includes Vitamin E, and Avocado oil to nourish and keep your lips moisturised all day.&nbsp; The perfect gift for the holidays! This product is 100% vegan, Paraben Free & cruelty-free! Holiday Gift guide holiday gift ideas christmas gift ideas
-  Updated: 2026-12-15T02:51:16Z
+  Updated: 2026-12-21T11:32:38Z
   Vendor: Mellow Cosmetics
   Product Type: Lip Paint
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/2660/5960/products/nordstromimageresizing_1.jpg?v=1668761262
   Price: $38.00 AUD
 - [Mellow Mauve Lip Kit](https://mellowcosmetics.com.au/products/mellow-mauve-lip-kit): Gloss Like a Boss - with 3 of Mellow's top  lip glosses This set includes a shade for every occasion. Featuring the shades: Tahiti St Tropez Santorini The Formula includes Vitamin E, and Avocado oil to nourish and keep your lips moisturised all day.&nbsp; The perfect gift for the holidays! This product is 100% vegan, Paraben Free & cruelty-free! Holiday Gift guide holiday gift ideas christmas gift ideas
-  Updated: 2026-12-15T02:51:11Z
+  Updated: 2026-12-19T02:37:02Z
   Vendor: Mellow Cosmetics
   Product Type: Lip Gloss
   Availability: Available
@@ -665,7 +665,7 @@
     Image: https://cdn.shopify.com/s/files/1/2660/5960/products/SpotSerumMini.png?v=1709196354
     Price: $16.00 AUD
 - [Gentle Gel Face Cleanser | Stuf. Skin AU](https://mellowcosmetics.com.au/products/gel-cleanser): A gentle daily gel face cleanser with soothing Aloe Vera Leaf Juice and Jujuba Extract and antioxidant-rich Willow Herb Extract and Vitamin C to brighten your beautiful skin. Made in Australia.
-  Updated: 2026-12-10T20:14:40Z
+  Updated: 2026-12-22T05:39:06Z
   Vendor: stufskin.com
   Product Type: Gel cleanser
   Availability: Available
@@ -707,7 +707,7 @@
     Image: https://cdn.shopify.com/s/files/1/2660/5960/products/StufSkin_FaceCream_Travel20g_eacb0221-2793-4b13-9861-44619eb9b0d6.jpg?v=1709195907
     Price: $17.00 AUD
 - [Pretty in Pink Lipstick Set - Long Wearing Lipsticks + Transfer-Proof Lip Pencil](https://mellowcosmetics.com.au/products/pretty-in-pink-lipstick-set): Mellow Creamy Matte Lipsticks are long-wearing and highly pigmented. Enriched with Vitamin E, they provide a non-drying matte finish. The formula glides on smoothly, leaving a velvety, moisturizing look. This set includes long-wearing lipsticks and a transfer-proof lip pencil. Cruelty-free, paraben-free, and vegan!
-  Updated: 2026-12-10T20:14:41Z
+  Updated: 2026-12-17T23:37:45Z
   Vendor: Mellow Cosmetics
   Product Type: Lipstick
   Availability: Available
