@@ -6,7 +6,7 @@
 - Timezone: America/Toronto
 - Created At: 2019-03-28T14:03:26Z
 - Contact Email: info@eightywingold.com
-- Updated At: 2026-12-15T16:03:18.391Z
+- Updated At: 2026-12-23T01:17:40.877Z
 
 ## Products
 
@@ -23,26 +23,26 @@
     Availability: Not Available
     Price: $29.00 CAD
 - [GIFT CARD | eightywingold](https://eightywingold.com/products/gift-card): Whatever your budget, get the special person in your life something that always fits: an eightywingold Gift Card. You select the amount, and the special recipient can redeem it online.
-  Updated: 2026-12-10T21:59:30Z
+  Updated: 2026-12-15T19:04:18Z
   Vendor: EIGHTYWINGOLD
   Product Type: GIFTCARDS
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0054/0108/3975/products/gift_card.jpg?v=1621005693
   - [$50.00](https://eightywingold.com/products/gift-card?variant=39464082604171)
     Availability: Available
-    Price: $50.00 CAD
+    Price: $45.00 CAD
   - [$100.00](https://eightywingold.com/products/gift-card?variant=39464082636939)
     Availability: Available
-    Price: $100.00 CAD
+    Price: $95.00 CAD
   - [$200.00](https://eightywingold.com/products/gift-card?variant=39464082669707)
     Availability: Available
-    Price: $200.00 CAD
+    Price: $190.00 CAD
   - [$300.00](https://eightywingold.com/products/gift-card?variant=39464082702475)
     Availability: Available
-    Price: $300.00 CAD
+    Price: $280.00 CAD
   - [$500.00](https://eightywingold.com/products/gift-card?variant=39464082735243)
     Availability: Available
-    Price: $500.00 CAD
+    Price: $450.00 CAD
 - [Crystal Stud Earrings Sinaa Rose Gold | Ted Baker](https://eightywingold.com/products/ted-baker-sinaa-crystal-stud-earring-tbj1084-24-02): Shop Ted Baker Jewelry Sinaa: Crystal Stud Earring in rose gold tone from eightywingold, an official partner of TED BAKER. Free shipping & return in Canada & US.
   Updated: 2026-12-15T15:48:37Z
   Vendor: TED BAKER
@@ -85,13 +85,6 @@
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0054/0108/3975/products/143955_CRYSTAL_1.jpg?v=1637601299
   Price: $27.50 CAD
-- [Crystal Bangle Clemara Rose Gold | Ted Baker](https://eightywingold.com/products/ted-baker-clemara-hinge-crystal-bangle-tbj1567-24-02): Shop Ted Baker Jewelry Clemara Hinge Crystal Bangle in rose gold tone from eightywingold, an official partner of TED BAKER. Free shipping & return in Canada & US.
-  Updated: 2026-12-15T15:48:41Z
-  Vendor: TED BAKER
-  Product Type: JEWELLERY
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0054/0108/3975/products/140538_CLEAR_1.jpg?v=1637601303
-  Price: $35.00 CAD
 - [Heart Stud Earrings Neenia Silver | Ted Baker](https://eightywingold.com/products/ted-baker-neena-heart-stud-earring-tbj2398-01-02): Shop Ted Baker Jewelry Neena Nano Heart Stud Earring in silver tone from eightywingold, an official partner of TED BAKER. Free shipping & return in Canada & US.
   Updated: 2026-12-15T15:48:48Z
   Vendor: TED BAKER
@@ -176,13 +169,6 @@
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0054/0108/3975/products/1_9e7f90ac-c278-4316-b57f-aee5c38c603e.jpg?v=1637865442
   Price: $27.50 CAD
-- [Crystal Bangle Clemara Silver | Ted Baker](https://eightywingold.com/products/ted-baker-clemara-hinge-crystal-bangle-in-silver-tbj1657-01-02): Shop Ted Baker Jewelry Clemara Hinge Crystal Bangle in silver tone from eightywingold, an official partner of TED BAKER. Free shipping & return in Canada & US.
-  Updated: 2026-12-15T15:48:42Z
-  Vendor: TED BAKER
-  Product Type: JEWELLERY
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0054/0108/3975/products/140538_CRYSTAL_1.jpg?v=1637865856
-  Price: $35.00 CAD
 - [Sinalaa Crystal Huggie Earring in Silver](https://eightywingold.com/products/ted-baker-sinalaa-crystal-huggie-earring-silver-tbj3034-01-02): Shop Ted Baker Jewelry Sinalaa Crystal Huggie Earring in silver tone from eightywingold, an official partner of TED BAKER. Free shipping & return in Canada & US.
   Updated: 2026-12-10T21:59:36Z
   Vendor: TED BAKER
@@ -474,7 +460,7 @@
     Availability: Not Available
     Price: $272.00 CAD
 - [Suede Boots Bootflex Gunmetal | Astorflex](https://eightywingold.com/products/astorflex-bootflex-001-695-c-di-fucile): Shop Astroflex Bootflex Boot in Gunmetal from eightywingold, an official partner of Astorflex. Free shipping & return in Canada & US.
-  Updated: 2026-12-15T15:48:45Z
+  Updated: 2026-12-21T20:20:15Z
   Vendor: ASTORFLEX
   Product Type: FOOTWEAR
   Availability: Available
@@ -1925,7 +1911,7 @@
     Availability: Not Available
     Price: $80.00 CAD
 - [FITFLOP Rally Sneakers in White | eightywingold - Official Brand Partner](https://eightywingold.com/products/fitflop-rally-sneakers-in-white-x22): Shop FITFLOP Rally Sneakers in White from eightywingold, an official partner of FITFLOP. Free shipping & returns in Canada & US
-  Updated: 2026-12-14T23:58:40Z
+  Updated: 2026-12-15T23:57:15Z
   Vendor: FITFLOP
   Product Type: FOOTWEAR
   Availability: Available
@@ -1943,7 +1929,7 @@
     Availability: Not Available
     Price: $150.00 CAD
   - [US W9](https://eightywingold.com/products/fitflop-rally-sneakers-in-white-x22?variant=42283255496843)
-    Availability: Not Available
+    Availability: Available
     Price: $150.00 CAD
   - [US W10](https://eightywingold.com/products/fitflop-rally-sneakers-in-white-x22?variant=42283255529611)
     Availability: Available
@@ -2000,7 +1986,7 @@
     Availability: Not Available
     Price: $150.00 CAD
 - [FITFLOP  Lulu Leather Toe Post | eightywingold - Official Brand Partner](https://eightywingold.com/products/fitflop-lulu-leather-toe-post-i88): Shop FITFLOP Lulu Leather Toe Post from eightywingold, an official partner of FITFLOP. Free shipping & returns in Canada & US
-  Updated: 2026-12-15T11:56:27Z
+  Updated: 2026-12-22T17:56:58Z
   Vendor: FITFLOP
   Product Type: FOOTWEAR
   Availability: Available
@@ -2283,7 +2269,7 @@
     Availability: Not Available
     Price: $130.00 CAD
 - [FITFLOP Rally Metallic Backtab Sneakers in Silver | eightywingold - Official Brand Partner](https://eightywingold.com/products/fitflop-rally-metallic-backtab-sneakers-in-silver-x22): Shop FITFLOP Rally Metallic Backtab Sneakers in Silver from eightywingold, an official partner of FITFLOP. Free shipping & returns in Canada & US
-  Updated: 2026-12-14T17:58:16Z
+  Updated: 2026-12-21T17:56:45Z
   Vendor: FITFLOP
   Product Type: FOOTWEAR
   Availability: Available
@@ -2322,7 +2308,7 @@
     Availability: Available
     Price: $150.00 CAD
 - [FITFLOP Iqushion Sparkle in Urban White | eightywingold - Official Brand Partner](https://eightywingold.com/products/fitflop-iqushion-sparkle-in-white-r08): Shop FITFLOP Iqushion Sparkle in Urban White from eightywingold, an official partner of FITFLOP. Free shipping & returns in Canada & US
-  Updated: 2026-12-15T11:56:22Z
+  Updated: 2026-12-22T17:56:55Z
   Vendor: FITFLOP
   Product Type: FOOTWEAR
   Availability: Available
@@ -2518,7 +2504,7 @@
     Availability: Not Available
     Price: $210.00 CAD
 - [FITFLOP Lulu Glitter Toe-Thongs in Navy| eightywingold - Official Brand Partner](https://eightywingold.com/products/fitflop-lulu-glitter-toe-thongs-in-navy-x03): Shop FITFLOP Lulu Glitter Toe-Thongs in Navy from eightywingold, an official partner of FITFLOP. Free shipping & returns in Canada & US
-  Updated: 2026-12-15T11:56:21Z
+  Updated: 2026-12-22T11:56:23Z
   Vendor: FITFLOP
   Product Type: FOOTWEAR
   Availability: Available
@@ -2701,7 +2687,7 @@
     Availability: Not Available
     Price: $110.00 CAD
 - [FITFLOP Lulu Leather Toe Post in White | eightywingold - Official Brand Partner](https://eightywingold.com/products/fitflop-lulu-leather-toe-post-in-white-i88): Shop FITFLOP Lulu Leather Toe Post in White from eightywingold, an official partner of FITFLOP. Free shipping & returns in Canada & US
-  Updated: 2026-12-15T11:56:30Z
+  Updated: 2026-12-22T11:56:23Z
   Vendor: FITFLOP
   Product Type: FOOTWEAR
   Availability: Available
@@ -2755,7 +2741,7 @@
     Availability: Not Available
     Price: $120.00 CAD
 - [FITFLOP Gen-FF Buckle Two-Bar Leather Slides in Black | eightywingold - Official Brand Partner](https://eightywingold.com/products/fitflop-gen-ff-buckle-two-bar-leather-slides-in-black-he8): Shop FITFLOP Gen-FF Buckle Two-Bar Leather Slides in Black from eightywingold, an official partner of FITFLOP. Free shipping & returns in Canada & US
-  Updated: 2026-12-10T22:00:09Z
+  Updated: 2026-12-16T17:59:16Z
   Vendor: FITFLOP
   Product Type: FOOTWEAR
   Availability: Available
@@ -2833,7 +2819,7 @@
     Availability: Not Available
     Price: $50.00 CAD
 - [FITFLOP Rally Suede Sneakers in Dark Olive | eightywingold - Official Brand Partner](https://eightywingold.com/products/fitflop-rally-suede-sneakers-in-dark-olive-em1): Shop FITFLOP Rally Suede Sneakers in Dark Olive from eightywingold, an official partner of FITFLOP. Free shipping & returns in Canada & US
-  Updated: 2026-12-14T17:58:16Z
+  Updated: 2026-12-21T17:56:45Z
   Vendor: FITFLOP
   Product Type: FOOTWEAR
   Availability: Available
@@ -2845,7 +2831,7 @@
     Availability: Available
     Price: $115.50 CAD
   - [US W7](https://eightywingold.com/products/fitflop-rally-suede-sneakers-in-dark-olive-em1?variant=42694075252875)
-    Availability: Available
+    Availability: Not Available
     Price: $115.50 CAD
   - [US W8](https://eightywingold.com/products/fitflop-rally-suede-sneakers-in-dark-olive-em1?variant=42694075285643)
     Availability: Available
@@ -2914,7 +2900,7 @@
     Availability: Available
     Price: $182.00 CAD
 - [FITFLOP F-Mode Leather Lace-Up Flatform Ankle Boots in Black | eightywingold - Official Brand Partner](https://eightywingold.com/products/fitflop-f-mode-leather-lace-up-flatform-ankle-boots-in-black-gm4): Shop FITFLOP F-Mode Leather Lace-Up Flatform Ankle Boots in Black from eightywingold, an official partner of FITFLOP. Free shipping & returns in Canada & US
-  Updated: 2026-12-13T21:55:09Z
+  Updated: 2026-12-18T17:57:00Z
   Vendor: FITFLOP
   Product Type: FOOTWEAR
   Availability: Available
@@ -3292,7 +3278,7 @@
     Availability: Available
     Price: $161.00 CAD
 - [FITFLOP F-Mode Flow Fabric/Suede/Leather Flatform Sneakers in Black | eightywingold - Official Brand Partner](https://eightywingold.com/products/fitflop-f-mode-flow-fabric-suede-leather-flatform-sneakers-in-black-ik8): Shop FITFLOP F-Mode Flow Fabric/Suede/Leather Flatform Sneakers in Black from eightywingold, an official partner of FITFLOP. Free shipping & returns in Canada & US
-  Updated: 2026-12-10T22:00:15Z
+  Updated: 2026-12-21T17:56:55Z
   Vendor: FITFLOP
   Product Type: FOOTWEAR
   Availability: Available
@@ -3318,51 +3304,78 @@
   - [US W11](https://eightywingold.com/products/fitflop-f-mode-flow-fabric-suede-leather-flatform-sneakers-in-black-ik8?variant=42694096257163)
     Availability: Available
     Price: $190.00 CAD
-[List Continued](https://eightywingold.com/a/llms-agent/llms.txt?shop=eightywingold.myshopify.com&type=PRODUCTS&cursor=eyJsYXN0X2lkIjo3NTMwNzQzMTM2Mzk1LCJsYXN0X3ZhbHVlIjoiNzUzMDc0MzEzNjM5NSJ9)
+- [FITFLOP F-Mode Flow Fabric/Suede/Leather Flatform Sneakers in White | eightywingold - Official Brand Partner](https://eightywingold.com/products/fitflop-f-mode-flow-fabric-suede-leather-flatform-sneakers-in-white-ik8): Shop FITFLOP F-Mode Flow Fabric/Suede/Leather Flatform Sneakers in White from eightywingold, an official partner of FITFLOP. Free shipping & returns in Canada & US
+  Updated: 2026-12-10T22:00:15Z
+  Vendor: FITFLOP
+  Product Type: FOOTWEAR
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0054/0108/3975/files/F-MODE-FLOW-FABRIC-SUEDE-LEATHER-FLATFORM-SNEAKERS-URBAN-WHITE-MIX_IK8-646_7ed76168-ee08-4cbc-a6e8-2ffafe63e40b.png?v=1753377901
+  - [US W5](https://eightywingold.com/products/fitflop-f-mode-flow-fabric-suede-leather-flatform-sneakers-in-white-ik8?variant=42694096683147)
+    Availability: Available
+    Price: $190.00 CAD
+  - [US W6](https://eightywingold.com/products/fitflop-f-mode-flow-fabric-suede-leather-flatform-sneakers-in-white-ik8?variant=42694096715915)
+    Availability: Available
+    Price: $190.00 CAD
+  - [US W7](https://eightywingold.com/products/fitflop-f-mode-flow-fabric-suede-leather-flatform-sneakers-in-white-ik8?variant=42694096748683)
+    Availability: Available
+    Price: $190.00 CAD
+  - [US W8](https://eightywingold.com/products/fitflop-f-mode-flow-fabric-suede-leather-flatform-sneakers-in-white-ik8?variant=42694096781451)
+    Availability: Available
+    Price: $190.00 CAD
+  - [US W9](https://eightywingold.com/products/fitflop-f-mode-flow-fabric-suede-leather-flatform-sneakers-in-white-ik8?variant=42694096814219)
+    Availability: Available
+    Price: $190.00 CAD
+  - [US W10](https://eightywingold.com/products/fitflop-f-mode-flow-fabric-suede-leather-flatform-sneakers-in-white-ik8?variant=42694096846987)
+    Availability: Available
+    Price: $190.00 CAD
+  - [US W11](https://eightywingold.com/products/fitflop-f-mode-flow-fabric-suede-leather-flatform-sneakers-in-white-ik8?variant=42694096879755)
+    Availability: Available
+    Price: $190.00 CAD
+[List Continued](https://eightywingold.com/a/llms-agent/llms.txt?shop=eightywingold.myshopify.com&type=PRODUCTS&cursor=eyJsYXN0X2lkIjo3NTMwNzQzMzk4NTM5LCJsYXN0X3ZhbHVlIjoiNzUzMDc0MzM5ODUzOSJ9)
 
 ## Collections
 
-- [ALL](https://eightywingold.com/collections/all)
-  Updated: 2026-12-15T11:59:46Z
+- [ALL](https://eightywingold.com/collections/all): Explore the complete collection of products available at eightywingold, featuring our full range of offerings in one place.
+  Updated: 2026-12-22T12:05:08Z
   Total Products: 440
-- [TIGER OF SWEDEN](https://eightywingold.com/collections/tiger-of-sweden): Shop Tiger of Sweden collection from eightywingold, official brand partner for Tiger of Sweden in Canada . Free shipping & return in Canada & US.
-  Updated: 2026-12-10T20:17:46Z
+- [TIGER OF SWEDEN](https://eightywingold.com/collections/tiger-of-sweden): Discover Tiger of Sweden at eightywingold. Timeless, purposeful style for men and women rooted in Scandinavian tailoring and over a century of craftsmanship.
+  Updated: 2026-12-16T20:11:53Z
   Total Products: 110
-- [MEN](https://eightywingold.com/collections/men)
-  Updated: 2026-12-15T11:59:46Z
+- [MEN](https://eightywingold.com/collections/men): Explore the men's collection at eightywingold, featuring a curated selection of styles designed for the modern man.
+  Updated: 2026-12-21T12:02:22Z
   Total Products: 113
-- [WOMEN](https://eightywingold.com/collections/women)
-  Updated: 2026-12-11T13:07:54Z
+- [WOMEN](https://eightywingold.com/collections/women): Explore the women's collection at eightywingold, featuring a curated selection of styles available for purchase across our online and social channels.
+  Updated: 2026-12-18T12:03:26Z
   Total Products: 253
-- [FOOTWEAR](https://eightywingold.com/collections/footwear): Shop designer footwear from eightywingold, an official partner of TIGER of SWEDEN, AGE, Ted Baker, Nuvola, G.H.Bass, Astorflex , and more. Free shipping & return in Canada & US.
-  Updated: 2026-12-15T11:59:46Z
-  Total Products: 218
-- [ALL (t)](https://eightywingold.com/collections/all-t)
-  Updated: 2026-12-11T13:07:54Z
+- [FOOTWEAR](https://eightywingold.com/collections/footwear): Explore designer footwear at eightywingold, featuring brands like TIGER of SWEDEN, Ted Baker, and G.H.Bass. Enjoy free shipping and returns in Canada and US.
+  Updated: 2026-12-22T17:57:38Z
+  Total Products: 220
+- [ALL (t)](https://eightywingold.com/collections/all-t): Explore the complete range of products available in the eightywingold catalog, featuring our full collection in one place.
+  Updated: 2026-12-21T12:02:22Z
   Total Products: 369
 - [ALL Collection Volumne I | Tiger of Sweden](https://eightywingold.com/collections/all-collection-volumne-i-tiger-of-sweden): Tiger of Sweden ALL Collection: Volume I Its genesis is rooted in the launch of the first Tiger of Sweden women’s collection in 1997, which was quite simply a selected edit of the best suit shapes put straight onto a woman. Available on eightywingold, an official partner of Tiger of Sweden.
   Updated: 2026-12-10T20:17:47Z
   Total Products: 9
-- [TED BAKER](https://eightywingold.com/collections/ted-baker): There really is no other brand that delivers the creativity, charm and quirkiness of Ted Baker. This golden thread has run through the brand for more than three decades. Since 1988, Ted Baker has grown steadily from its origins as a single shirt specialist store in Glasgow, to the global brand they are today. The aim is to build on this to make Ted Baker the most engaging British lifestyle brand in the world. Here to create and celebrate the unexpected in the everyday.
-  Updated: 2026-12-10T20:17:47Z
+- [TED BAKER](https://eightywingold.com/collections/ted-baker): Explore the creativity and charm of Ted Baker at eightywingold. Discover a collection that celebrates the unexpected in the everyday.
+  Updated: 2026-12-16T20:17:47Z
   Total Products: 42
-- [Ted Baker Jewellery](https://eightywingold.com/collections/ted-baker-jewelry): Explore Ted Baker Jewelry today! From formal events to weddings and casual fits, Ted Baker has the perfect elegant jewelry to complement your look. Shop women's jewelry now!
-  Updated: 2026-12-10T20:17:47Z
+- [Ted Baker Jewellery](https://eightywingold.com/collections/ted-baker-jewelry): Complete your look with Ted Baker Jewellery. Explore a variety of bracelets, earrings, and necklaces in silver and rose gold for any occasion.
+  Updated: 2026-12-16T20:17:48Z
   Total Products: 28
 - [WEDDING DAY EDIT](https://eightywingold.com/collections/wedding-day-edit)
   Updated: 2026-12-10T20:17:47Z
   Total Products: 21
 - [CLOTHING](https://eightywingold.com/collections/clothing)
-  Updated: 2026-12-10T20:17:47Z
+  Updated: 2026-12-16T20:17:49Z
   Total Products: 95
-- [ACCESSORIES](https://eightywingold.com/collections/accessories)
-  Updated: 2026-12-10T20:17:47Z
+- [ACCESSORIES](https://eightywingold.com/collections/accessories): Explore a curated selection of accessories at eightywingold, available across our online store and social channels.
+  Updated: 2026-12-16T20:17:53Z
   Total Products: 68
-- [JEWELLERY](https://eightywingold.com/collections/jewellery)
-  Updated: 2026-12-10T20:17:47Z
+- [JEWELLERY](https://eightywingold.com/collections/jewellery): Explore the jewellery collection at eightywingold, featuring a curated selection of pieces available across our online store and social channels.
+  Updated: 2026-12-16T20:17:53Z
   Total Products: 29
-- [ASTORFLEX](https://eightywingold.com/collections/astorflex): A family-owned business established in the 19th century, Astorflex represents the fine craft of Italian shoe-making that has been mastered and carried on through six generations. Devotion to quality, feel and exceptional design can be seen in every pair.The company chooses to use natural materials including leather, natural rubber, and water-based adhesives; the production process without harsh chemicals and artificial colours and dyes makes the leather healthier, hypoallergenic and guarantees greater sweat absorption. Classic designs made with exceptional Italian construction ensure flexibility and a comfortable fit.Continuous research and innovation allow the company to implement responsible, transparent, and sustainable practices in their business, while staying true to their passion.
-  Updated: 2026-12-10T20:17:48Z
+- [ASTORFLEX](https://eightywingold.com/collections/astorflex): Discover ASTORFLEX at eightywingold. Italian shoes crafted over six generations using natural materials and sustainable practices for a comfortable fit.
+  Updated: 2026-12-21T12:02:22Z
   Total Products: 11
 - [NEW BALANCE](https://eightywingold.com/collections/new-balance): Independent since 1906, New Balance stands for something bigger than sneakers and champion those who are fearlessly driven by their passions. The brand empowers people through sport and craftsmanship to create positive and meaningful change in communities around the world. New Balance elevates sport and does right by people and the planet.
   Updated: 2026-12-10T20:17:48Z
@@ -3373,49 +3386,48 @@
 - [CAVERLEY](https://eightywingold.com/collections/caverley): CAVERLEY is the namesake latest collection from Australian shoe designer Sara Caverley. The brand brings a fresh perspective to the global footwear market by offering up elevated designs in genuine leathers with a fem-masculine aesthetic.
   Updated: 2026-12-10T20:17:48Z
   Total Products: 29
-- [G.H. BASS](https://eightywingold.com/collections/g-h-bass): Established in 1876 in Maine, USA, G.H.BASS is a global lifestyle brand rooted in timely and timeless classics. The brand offers premium and intentional footwear, apparel, and accessories for men, women, kids and home. Embodying a rich legacy of purpose-built products, G.H.BASS remains a modern American icon. Over its nearly 150-year legacy, G.H.BASS has introduced numerous original footwear icons to generations of outdoor sportsmen, explorers, and cultural tastemakers. Shop from eightywingold - an official brand partner of GH BASS US & CANADA
-  Updated: 2026-12-15T11:59:46Z
+- [G.H. BASS](https://eightywingold.com/collections/g-h-bass): Explore G.H. BASS at eightywingold. Discover premium footwear, apparel, and accessories for men, women, and kids from a modern American icon.
+  Updated: 2026-12-16T20:08:40Z
   Total Products: 26
 - [SANDQVIST](https://eightywingold.com/collections/sandqvist): Founded in 2004, Sandqvist was formed by three childhood friends, Anton, Daniel, and Sebastian. As lovers of the great outdoors living in Stockholm, they felt the need for bags that could be used both in the city and in the forest. From the start, Sandqvist has combined extremely useful features and stylish, minimalist designs with a clear focus on sustainable, environmentally-friendly materials.
   Updated: 2026-12-10T20:17:48Z
   Total Products: 3
 - [SPECIAL OFFERS](https://eightywingold.com/collections/special-offers-partners)
-  Updated: 2026-12-10T20:17:48Z
+  Updated: 2026-12-16T20:17:57Z
   Total Products: 41
-- [FITFLOP](https://eightywingold.com/collections/fitflop): Shop authentic FitFlop sandals, clogs, and sneakers in Canada. Priced in CAD with fast shipping from Toronto and zero customs duties.    
-Biomechanically Brilliant Every FitFlop product is biomechanically engineered – which means it’s designed to complement your body structure, joint alignment and natural movement.Feel and perform your best, every day. Shop from eightywingold - an official brand partner of FITFLOP CANADA
-  Updated: 2026-12-11T13:07:56Z
+- [FITFLOP](https://eightywingold.com/collections/fitflop): Explore authentic FitFlop sandals, boots, and sneakers at eightywingold. Enjoy ergonomic comfort with fast shipping from Toronto and no customs fees in Canada.
+  Updated: 2026-12-22T12:05:08Z
   Total Products: 201
-- [collections](https://eightywingold.com/collections/collections)
-  Updated: 2026-12-10T20:17:48Z
+- [collections](https://eightywingold.com/collections/collections): Explore the diverse range of collections available at eightywingold, accessible across our online store and various social shopping platforms.
+  Updated: 2026-12-16T20:17:57Z
   Total Products: 25
 - [FitFlop New Season](https://eightywingold.com/collections/fitflop-new-season)
-  Updated: 2026-12-10T20:17:48Z
+  Updated: 2026-12-16T20:17:57Z
   Total Products: 37
 - [Tiger of Sweden Fall/Winter 2025](https://eightywingold.com/collections/tiger-of-sweden-fall-winter-2026)
-  Updated: 2026-12-10T20:17:48Z
+  Updated: 2026-12-16T20:18:01Z
   Total Products: 13
 - [Last Chance Edit](https://eightywingold.com/collections/last-chance-edit): Explore signature designs, timeless silhouettes, and exclusive pieces at preferred pricing. This is your final opportunity to own standout styles before they leave our collection permanently.
-  Updated: 2026-12-10T20:17:49Z
+  Updated: 2026-12-16T20:18:03Z
   Total Products: 71
 - [Sebago](https://eightywingold.com/collections/sebago)
-  Updated: 2026-12-10T20:17:49Z
+  Updated: 2026-12-16T20:18:04Z
   Total Products: 4
-- [ ](https://eightywingold.com/collections/-of-caverley-ted-baker-sandqvist-and-g-h-bass): Shop our  collection for great deals on selected products at special prices. Discover your favourites, enjoy exclusive savings, and grab the best offers before they’re gone. Limited stock available, so shop now while you can!
-  Updated: 2026-12-11T13:07:54Z
+- [ ](https://eightywingold.com/collections/-of-caverley-ted-baker-sandqvist-and-g-h-bass): Explore the eightywingold  collection for special prices and exclusive savings on selected products. Find your favourites while stocks last.
+  Updated: 2026-12-16T20:18:11Z
   Total Products: 93
-- [Holiday Deals](https://eightywingold.com/collections/black-friday-): Shop from our Holiday  and enjoy special prices on your favourite styles. Find great deals on stylish footwear and make this holiday season extra special.
-  Updated: 2026-12-11T13:07:54Z
+- [Holiday Deals](https://eightywingold.com/collections/black-friday-): Explore eightywingold's Holiday Deals for special prices on stylish footwear. Find your favourite styles to make the holiday season extra special.
+  Updated: 2026-12-22T12:05:08Z
   Total Products: 34
-- [Gifts For Men](https://eightywingold.com/collections/gift-for-men): Shop the best Christmas gifts for men in Canada. Discover top-rated footwear, everyday essentials, and thoughtful holiday gift ideas with fast Canadian shipping.
-  Updated: 2026-12-10T20:17:49Z
+- [Gifts For Men](https://eightywingold.com/collections/gift-for-men): Discover the best Christmas gifts for men at eightywingold. Explore top-rated footwear, everyday essentials, and holiday ideas with fast Canadian shipping.
+  Updated: 2026-12-16T20:18:14Z
   Total Products: 37
-- [Gifts For Women](https://eightywingold.com/collections/gift-for-women): Shop the best Christmas gifts for women in Canada. Discover ultra-comfortable footwear, stylish everyday essentials, and thoughtful holiday gifts shipped fast!
-  Updated: 2026-12-10T20:17:49Z
+- [Gifts For Women](https://eightywingold.com/collections/gift-for-women): Discover ultra-comfortable footwear, stylish everyday essentials, and thoughtful Christmas gifts for women at eightywingold with fast shipping in Canada.
+  Updated: 2026-12-18T12:03:26Z
   Total Products: 37
-- [Holiday Shop](https://eightywingold.com/collections/gifting): Shop the best Christmas gifts in Canada for everyone on your list. Discover ultra-comfortable footwear and thoughtful holiday gifts with fast Canadian shipping! Find the Best Christmas Gifts for Everyone in Canada Looking for thoughtful holiday gifts that everyone on your list will actually love and wear? Our curated Gifting collection brings together effortless style, all-day comfort, and versatile gift ideas for men, women, family, and friends—all in one place. From ergonomically engineered footwear and cozy seasonal staples to everyday essentials, every pick is chosen to take the stress out of holiday shopping.
-  Updated: 2026-12-10T20:17:49Z
-  Total Products: 74
+- [Holiday Shop](https://eightywingold.com/collections/gifting): Discover thoughtful Christmas gifts at eightywingold. Find ultra-comfortable footwear and seasonal staples for everyone with fast Canadian shipping.
+  Updated: 2026-12-18T12:03:26Z
+  Total Products: 75
 
 ## Blogs
 
@@ -3647,7 +3659,7 @@ Biomechanically Brilliant Every FitFlop product is biomechanically engineered �
 ## Policies
 
 - [Privacy Policy](https://eightywingold.com/policies/privacy-policy)
-  Updated: 2026-12-15T15:36:22Z
+  Updated: 2026-12-22T15:48:37Z
 - [Shipping Policy](https://eightywingold.com/policies/shipping-policy)
   Updated: 2022-04-14T19:05:43Z
 - [Refund Policy](https://eightywingold.com/policies/refund-policy)
