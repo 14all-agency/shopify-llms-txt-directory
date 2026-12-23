@@ -6,7 +6,7 @@
 - Timezone: Asia/Kolkata
 - Created At: 2026-01-04T18:48:03Z
 - Contact Email: kunwarjadaorganics@gmail.com
-- Updated At: 2026-12-15T00:29:39.727Z
+- Updated At: 2026-12-23T00:23:03.055Z
 
 # Kodand Honey
 
@@ -15,21 +15,21 @@ Welcome to the official knowledge file for Kodand Honey. We are an Indian premiu
 ## Products
 
 - [KODAND Honey Stick 120g - KODAND® | Pure. Natural. Ethical. All Rights Reserved.](https://iamkodand.in/products/kodand-honey-stick-120g): KODAND Honey Sticks deliver the rich, natural goodness of raw honey in a pocket-sized format. Free from artificial syrups, added sugars, or heavy industrial processing, each stick preserves the natural enzymes, pollen, and floral notes straight from the hive. Simply snip or tear the top, squeeze, and enjoy straight or stirred into your favorite drink. - KODAND® | Pure. Natural. Ethical. All Rights Reserved.
-  Updated: 2026-11-10T06:38:24Z
+  Updated: 2026-12-16T23:57:07Z
   Vendor: KODAND® | Pure. Natural. Ethical. All Rights Reserved.
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0965/6451/1036/files/ChatGPTImageSep30_2026_12_28_07PM-1.png?v=1790751519
   Price: ₹295.00 INR
 - [KODAND Sea Buckthorn Juice 500 ml - KODAND® | Pure. Natural. Ethical. All Rights Reserved.](https://iamkodand.in/products/kodand-sea-buckthorn-juice-500-ml): 100% Himalayan Wild Sea Buckthorn Rich in rare Omega 7, 3, 6, 9 & Natural Vitamin C Zero Added Sugar & No Artificial Colors Direction for Use: 20–30 ml juice subah gun-gune paani me mix karke lein. - KODAND® | Pure. Natural. Ethical. All Rights Reserved.
-  Updated: 2026-10-13T10:57:25Z
+  Updated: 2026-12-16T23:57:08Z
   Vendor: KODAND® | Pure. Natural. Ethical. All Rights Reserved.
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0965/6451/1036/files/ChatGPT_Image_Sep_30_2026_12_26_39_PM-1.png?v=1790751416
   Price: ₹750.00 INR
 - [Pure Jamun Honey: Premium Indian Blackberry Honey for Wellness](https://iamkodand.in/products/jamun-honey-1kg-pure-raw-honey-for-diabetes-support-immunity-kodand): Discover the health benefits of Pure Jamun Honey! Enjoy its rich flavor, natural sweetness, and wellness boost in your daily routine. Elevate your vitality today!
-  Updated: 2026-11-10T06:25:07Z
+  Updated: 2026-12-16T23:57:08Z
   Vendor: KODAND® | Pure. Natural. Ethical. All Rights Reserved.
   Product Type: Jamun Honey
   Availability: Available
@@ -47,7 +47,7 @@ Welcome to the official knowledge file for Kodand Honey. We are an Indian premiu
     Image: https://cdn.shopify.com/s/files/1/0965/6451/1036/files/WhatsApp_Image_2026-10-08_at_11.35.42_1.jpg?v=1791530942
     Price: ₹285.00 INR
 - [Pure Raw Ajwain Honey - Elevate Your Health & Flavor](https://iamkodand.in/products/ajwain-honey-1kg-natural-honey-for-digestion-immunity-kodand): Discover Pure Raw Ajwain Honey – a delicious, health-boosting honey from Rajasthan and Gujarat. Elevate your wellness with its bold flavor today!
-  Updated: 2026-11-10T06:38:24Z
+  Updated: 2026-12-16T23:57:08Z
   Vendor: KODAND® | Pure. Natural. Ethical. All Rights Reserved.
   Product Type: Ajwain Honey
   Availability: Available
@@ -64,7 +64,7 @@ Welcome to the official knowledge file for Kodand Honey. We are an Indian premiu
     Availability: Available
     Price: ₹270.00 INR
 - [Rajasthan Acacia Honey 1 kg | Pure Raw Low Glycemic Honey - KODAND® |](https://iamkodand.in/products/rajasthan-acacia-honey-1kg-pure-natural-honey-for-weight-management-kodand): Kodand Rajasthan Acacia Honey 1kg is a pure raw honey sourced from acacia (kikar) forests in Rajasthan, India. One of the most prized honeys in the world
-  Updated: 2026-11-10T06:38:23Z
+  Updated: 2026-12-16T23:57:08Z
   Vendor: KODAND® | Pure. Natural. Ethical. All Rights Reserved.
   Product Type: Acacia Honey
   Availability: Available
@@ -82,7 +82,7 @@ Welcome to the official knowledge file for Kodand Honey. We are an Indian premiu
     Image: https://cdn.shopify.com/s/files/1/0965/6451/1036/files/WhatsApp_Image_2026-10-08_at_11.35.43_1.jpg?v=1791530942
     Price: ₹285.00 INR
 - [Pure Raw Tulsi Honey 1 kg - Unleash Natural Wellness Daily](https://iamkodand.in/products/tulsi-honey-1kg-pure-natural-honey-for-immunity-cold-relief-kodand): Elevate your health with Pure Raw Tulsi Honey 1 kg. Enjoy its unique flavor while benefiting from its natural wellness properties. Discover pure goodness today!
-  Updated: 2026-11-10T06:25:06Z
+  Updated: 2026-12-16T23:57:08Z
   Vendor: KODAND® | Pure. Natural. Ethical. All Rights Reserved.
   Product Type: Tulsi Honey
   Availability: Available
@@ -100,7 +100,7 @@ Welcome to the official knowledge file for Kodand Honey. We are an Indian premiu
     Image: https://cdn.shopify.com/s/files/1/0965/6451/1036/files/WhatsApp_Image_2026-10-08_at_11.35.43_2.jpg?v=1791530941
     Price: ₹275.00 INR
 - [HONEY - KODAND Wild Forest Honey 1 kg | Pure & Raw](https://iamkodand.in/products/wild-forest-honey-1kg-pure-raw-honey-with-strong-immunity-benefits-kodand): Indulge in KODAND Wild Forest Honey, a 100% pure multifloral honey packed with natural sweetness and health benefits. Perfect for wellness and culinary uses.
-  Updated: 2026-11-26T10:09:36Z
+  Updated: 2026-12-16T23:57:09Z
   Vendor: KODAND® | Pure. Natural. Ethical. All Rights Reserved.
   Product Type: Wild Forest Honey
   Availability: Available
@@ -118,7 +118,7 @@ Welcome to the official knowledge file for Kodand Honey. We are an Indian premiu
     Image: https://cdn.shopify.com/s/files/1/0965/6451/1036/files/WhatsApp_Image_2026-10-08_at_11.35.44.jpg?v=1791530941
     Price: ₹285.00 INR
 - [Deliciously Sweet Pure Raw Litchi Honey 1 kg – Nature's Nectar - KODAND® | Pure. Natural. Ethical. All Rights Reserved.](https://iamkodand.in/products/litchi-honey-1kg-pure-natural-honey-with-rich-taste-kodand): Deliciously Sweet Pure Raw Litchi Honey – Nature's Nectar for Your WellbeingEnhance your health and culinary experiences with our Pure Raw Litchi Honey. Sourced from the delightful nectar of litchi blossoms, this 1 kg jar of honey is not just a sweet treat; it's a natural powerhouse packed with flavor and health benefits. Harvested in India during the short litchi flowering season, this honey captivates with its unique fruity aroma and light golden hue, making it a favorite among honey enthusiasts.Why Choose Our Pure Raw Litchi Honey? Authentically Sweet: Delight in a delicately sweet, floral taste reminiscent of fresh litchi fruit. Natural Aroma: Enjoy a light, fragrant scent that adds a touch of nature to your day. Pure Quality: Our honey is unfiltered, ensuring all nutrients and natural enzymes are preserved. Versatile Uses: Perfect for sweetening your morning tea, drizzling over pancakes, or enriching smoothies. Storage & CareFor optimal freshness, store in a cool, dry place away from direct sunlight. Natural crystallization is a sign of purity and can easily be reversed by warming the jar in water.Join the Pure Honey RevolutionExperience the unforgettable flavor and numerous health benefits of our Pure Raw Litchi Honey. Whether you're looking for a natural sweetener or the perfect gift, this honey is sure to impress. Treat yourself and your loved ones to the pure taste of nature. - KODAND® | Pure. Natural. Ethical. All Rights Reserved.
-  Updated: 2026-11-10T06:38:23Z
+  Updated: 2026-12-16T23:57:09Z
   Vendor: KODAND® | Pure. Natural. Ethical. All Rights Reserved.
   Product Type: Litchi Honey
   Availability: Available
@@ -136,7 +136,7 @@ Welcome to the official knowledge file for Kodand Honey. We are an Indian premiu
     Image: https://cdn.shopify.com/s/files/1/0965/6451/1036/files/WhatsApp_Image_2026-10-08_at_11.35.42_2.jpg?v=1791530941
     Price: ₹285.00 INR
 - [Honey for Health: Pure Raw Multiflora Honey - 1kg of Sweetness](https://iamkodand.in/products/multiflora-honey-1kg-pure-natural-honey-for-daily-use-kodand): Pure Raw Multiflora Honey: Nature's Sweetness for Your WellbeingEmbrace the delightful taste of Pure Raw Multiflora Honey and elevate your everyday meals with
-  Updated: 2026-11-10T06:38:23Z
+  Updated: 2026-12-16T23:57:09Z
   Vendor: KODAND® | Pure. Natural. Ethical. All Rights Reserved.
   Product Type: Multiflora Honey
   Availability: Available
@@ -154,7 +154,7 @@ Welcome to the official knowledge file for Kodand Honey. We are an Indian premiu
     Image: https://cdn.shopify.com/s/files/1/0965/6451/1036/files/WhatsApp_Image_2026-10-08_at_11.35.43.jpg?v=1791530941
     Price: ₹290.00 INR
 - [Honey for Wellness: Pure & Premium Raw Sidr Honey 1 kg](https://iamkodand.in/products/sidr-honey-1kg-premium-raw-honey-for-immunity-strength-kodand): Elevate Your Wellness with Premium Raw Sidr Honey 1 kgKODAND Premium Raw Sidr Honey 1 kg offers a delicious path to better health and vitality. Sourced from
-  Updated: 2026-11-10T06:25:05Z
+  Updated: 2026-12-16T23:57:09Z
   Vendor: KODAND® | Pure. Natural. Ethical. All Rights Reserved.
   Product Type: Sidr Honey
   Availability: Available
@@ -172,14 +172,14 @@ Welcome to the official knowledge file for Kodand Honey. We are an Indian premiu
     Image: https://cdn.shopify.com/s/files/1/0965/6451/1036/files/0a115e61-75fe-45b6-8791-ec4b36a77da3.png?v=1791014784
     Price: ₹270.00 INR
 - [Kodand Navratna Raw Honey Gift Box – 9 Premium Honey Varieties | Luxury Gift Hamper](https://iamkodand.in/products/kodand-navratna-raw-honey-gift-box-9-premium-honey-varieties-luxury-gift-hamper): Nature's Nine Treasures, Beautifully Gifted. Why gift something ordinary when you can gift nine delightful varieties of honey? Introducing the Kodand Navratna Raw Honey Gift Box, an elegant collection of nine assorted raw honey varieties. Each jar brings its own distinctive character, making this collection a wonderful way to explore different honey varieties. Presented in a stunning royal blue box with gold detailing, beautifully arranged glass jars, and luxurious satin interiors, this hamper makes every gifting occasion feel special. Whether you're celebrating a festival, thanking a loved one, or looking for a premium corporate gift, Kodand Navratna offers a memorable gifting experience. 9 Honey Varieties. 1 Premium Gift Box. Just ₹999. What's Inside? 9 assorted Kodand raw honey jars 1 premium royal blue gift box Golden satin-lined presentation tray Elegant gift-ready packaging Perfect For Diwali Gifting | Wedding Hampers | Corporate Gifts | Anniversaries | Birthdays | Family Gifting | Festive Celebrations
-  Updated: 2026-11-10T06:38:23Z
+  Updated: 2026-12-16T23:57:09Z
   Vendor: KODAND® | Pure. Natural. Ethical. All Rights Reserved.
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0965/6451/1036/files/ChatGPTImageNov5_2026_12_38_47PM-1.png?v=1793862623
   Price: ₹999.00 INR
 - [KODAND Shilajit Honey Sticks - 600 mg Himalayan Shilajit | 15 x 8 g](https://iamkodand.in/products/kodand-shilajit-honey-nature-s-goodness-in-every-stick): KODAND Shilajit Honey Sticks combine raw, unprocessed honey with Himalayan Shilajit resin in a convenient single-serve format. Each 8 g stick contains 600 mg of Shilajit, and every box includes 15 sticks (120 g).
-  Updated: 2026-11-10T18:12:18Z
+  Updated: 2026-12-16T23:57:10Z
   Vendor: KODAND® | Pure. Natural. Ethical. All Rights Reserved.
   Product Type: 
   Availability: Available
@@ -189,37 +189,37 @@ Welcome to the official knowledge file for Kodand Honey. We are an Indian premiu
 ## Collections
 
 - [Sidr Honey Collection: Pure, Premium Honey from Nature](https://iamkodand.in/collections/sidr-honey-premium-raw-honey-100-pure-natural-honey-india): Discover the premium Sidr Honey Collection. 100% pure honey, raw and unprocessed, sourced from India for a rich and flavorful experience.
-  Updated: 2026-09-29T09:00:11Z
+  Updated: 2026-12-16T18:38:28Z
   Total Products: 0
 - [Litchi Honey: Pure & Floral Honey Collection](https://iamkodand.in/collections/litchi-honey-100-pure-natural-raw-honey-with-floral-taste): Discover our Litchi Honey, pure and floral for your wellness and culinary delights. Enjoy the taste of nature's sweetest blossoms today!
-  Updated: 2026-09-29T09:00:13Z
+  Updated: 2026-12-16T18:38:28Z
   Total Products: 0
 - [Multiflora Honey - Pure Raw Honey from Diverse Indian Blossoms](https://iamkodand.in/collections/natural-honey-collection-kodand-honey): Discover the uniqueness of our 100% pure Multiflora honey, harvested from India's diverse blooms. Enjoy rich flavors, natural sweetness, and health benefits today!
-  Updated: 2026-09-29T09:00:14Z
+  Updated: 2026-12-16T18:38:28Z
   Total Products: 0
 - [Eucalyptus Honey - Pure Raw Honey for Wellness and Flavor](https://iamkodand.in/collections/raw-honey-100-pure-natural-raw-honey-online-kodand-honey): Discover the wellness benefits of KODAND Eucalyptus Honey. Pure, raw, and available in multiple sizes for your culinary delights. Free shipping across India!
-  Updated: 2026-09-29T09:00:10Z
+  Updated: 2026-12-16T18:38:28Z
   Total Products: 0
 - [Ajwain Honey: Pure, Raw Honey for a Healthier Life](https://iamkodand.in/collections/ajwain-honey-100-pure-natural-raw-honey-for-digestion-immunity): Discover our pure Ajwain Honey collection! Rich in flavor and health benefits, this raw honey is a must-have. Available in multiple sizes. Order now!
-  Updated: 2026-09-29T09:00:28Z
+  Updated: 2026-12-16T18:38:28Z
   Total Products: 0
 - [Jamun Honey - Pure, Raw Honey for Natural Sweetness](https://iamkodand.in/collections/jamun-honey-100-pure-raw-honey-for-sugar-control-immunity): Discover the rich taste of Jamun honey, a pure and natural honey. Packed with nutrients, it’s perfect for health and delicious indulgence.
-  Updated: 2026-09-29T09:00:27Z
+  Updated: 2026-12-16T18:38:28Z
   Total Products: 0
 - [Honey Reimagined: The Tulsi Honey Collection](https://iamkodand.in/collections/tulsi-honey-100-pure-raw-honey-for-immunity-wellness): Unlock the unique flavors of our Tulsi Honey Collection. 100% pure and packed with natural goodness, this honey transforms your dishes and health!
-  Updated: 2026-09-29T09:00:26Z
+  Updated: 2026-12-16T18:38:28Z
   Total Products: 0
 - [Pure Rajasthan Acacia Honey - Raw & Unfiltered Delight](https://iamkodand.in/collections/rajasthan-acacia-honey-100-pure-raw-natural-honey): Discover pure Rajasthan Acacia Honey! Enjoy its sweet taste and natural health benefits. Perfect for sweetening teas and enhancing recipes.
-  Updated: 2026-09-29T09:00:25Z
+  Updated: 2026-12-16T18:38:28Z
   Total Products: 0
 - [Honey: Explore the Wild Forest Honey Collection](https://iamkodand.in/collections/wild-forest-honey-100-pure-raw-natural-forest-honey): Explore the rich flavors of our Wild Forest Honey Collection. Pure, raw honey from India’s forests, perfect for enhancing your meals and beverages.
-  Updated: 2026-09-29T09:00:17Z
+  Updated: 2026-12-16T18:38:28Z
   Total Products: 0
 - [Honey Stick](https://iamkodand.in/collections/honey-stick): - KODAND® | Pure. Natural. Ethical. All Rights Reserved.
-  Updated: 2026-09-29T09:00:29Z
+  Updated: 2026-12-16T18:38:29Z
   Total Products: 0
 - [Best seller](https://iamkodand.in/collections/best-seller): - KODAND® | Pure. Natural. Ethical. All Rights Reserved.
-  Updated: 2026-11-26T12:26:41Z
+  Updated: 2026-12-16T18:38:29Z
   Total Products: 9
 
 ## Blogs
@@ -613,6 +613,18 @@ Welcome to the official knowledge file for Kodand Honey. We are an Indian premiu
     Updated: 2026-12-09T12:02:34Z
     Author: Kodand Honey Team
     Tags: benefits, health benefits, honey, honey benefits, indian honey, jamun, jamun honey, jamun honey advantages, kodand honey, natural honey, natural sweetener, nutritional properties of jamun honey, pure honey, raw honey
+  - [Discover the Hidden Health Benefits of Pure Indian Honey](https://iamkodand.in/blogs/news/discover-the-hidden-health-benefits-of-pure-indian-honey): Discover the Hidden Health Benefits of Pure Indian Honey
+    Updated: 2026-12-15T12:00:30Z
+    Author: Kodand Honey Team
+    Tags: benefits, health benefits, honey, honey benefits, indian honey, indian jamun honey, jamun, jamun honey, kodand honey, natural honey, natural sweetener benefits, nutritional value of jamun honey, pure honey, raw honey
+  - [Raw Honey vs. Pure Honey: Understanding Their Unique Benefits](https://iamkodand.in/blogs/news/raw-honey-vs-pure-honey-understanding-their-unique-benefits): Raw Honey vs. Pure Honey: Understanding Their Unique Benefits
+    Updated: 2026-12-16T12:03:28Z
+    Author: Kodand Honey Team
+    Tags: comparing raw and pure honey, health benefits, honey, honey benefits, indian honey, jamun, jamun honey, kodand honey, natural honey, natural sweetener, nutritional value of honey, pure honey, raw, raw honey
+  - [Summer Refreshment: Delicious Jamun Honey Recipes Explained](https://iamkodand.in/blogs/news/summer-refreshment-delicious-jamun-honey-recipes-explained): Summer Refreshment: Delicious Jamun Honey Recipes Explained
+    Updated: 2026-12-22T12:00:29Z
+    Author: Kodand Honey Team
+    Tags: benefits, health benefits, honey, honey benefits, indian honey, jamun, jamun honey, jamun honey uses, kodand honey, natural honey, pure honey, raw honey, refreshing summer drinks, summer recipes
 - [Benefits of Raw Honey – Why KODAND Raw Honey is a Daily Superfood](https://iamkodand.in/blogs/benefits-of-raw-honey-why-kodand-raw-honey-is-a-daily-superfood)
   - [Honey: Your Complete Guide to Pure, Raw & Natural Honey](https://iamkodand.in/blogs/benefits-of-raw-honey-why-kodand-raw-honey-is-a-daily-superfood/honey-the-ultimate-guide-to-pure-raw-natural-honey-benefits-uses-buying-guide): Honey: Your Complete Guide to Pure, Raw & Natural Honey
     Updated: 2026-08-19T11:23:29Z
@@ -1092,7 +1104,7 @@ Welcome to the official knowledge file for Kodand Honey. We are an Indian premiu
 ## Policies
 
 - [Privacy Policy](https://iamkodand.in/policies/privacy-policy)
-  Updated: 2026-12-09T09:17:05Z
+  Updated: 2026-12-15T18:35:12Z
 - [Shipping Policy](https://iamkodand.in/policies/shipping-policy)
   Updated: 2026-05-13T07:16:35Z
 - [Refund Policy](https://iamkodand.in/policies/refund-policy)
