@@ -83,12 +83,12 @@ your agent can transact everywhere.
 - Timezone: America/Chicago
 - Created At: 2022-09-27T20:59:19Z
 - Contact Email: support@merchmadeeasy.com
-- Updated At: 2026-12-16T01:15:52.497Z
+- Updated At: 2026-12-23T01:35:39.930Z
 
 ## Products
 
 - [I'm Butch Tee](https://fortunefeimster.merchmadeeasy.com/products/im-butch-tee): Butch, please...Flaunt your style with the black I'm Butch Tee! 100% ring spun cotton t-shirt in black
-  Updated: 2026-12-02T18:37:25Z
+  Updated: 2026-12-17T03:50:41Z
   Vendor: Fortune Feimster
   Product Type: T-Shirt
   Availability: Available
@@ -112,7 +112,7 @@ your agent can transact everywhere.
     Availability: Available
     Price: $30.00 USD
 - [2023 Live Laugh Love Tour Tee](https://fortunefeimster.merchmadeeasy.com/products/live-laugh-love-tour-tee): The Live Laugh Love Tour Tee features a sweet ice cream design on the front and Fortune's 2023 tour dates on the back! 100% ring spun cotton t-shirt in black
-  Updated: 2026-12-01T16:27:05Z
+  Updated: 2026-12-17T03:50:42Z
   Vendor: Fortune Feimster
   Product Type: T-Shirt
   Availability: Available
@@ -166,35 +166,35 @@ your agent can transact everywhere.
     Image: https://cdn.shopify.com/s/files/1/0585/4180/1545/files/FFSummerDatesBack.png?v=1712086895
     Price: $15.00 USD
 - [Good Fortune Trucker Hat](https://fortunefeimster.merchmadeeasy.com/products/good-fortune-trucker-hat): 5-Panel, 4" Structured Crown Polyester Foam Front Mesh Back With Braid Snap Closure
-  Updated: 2026-12-02T18:13:22Z
+  Updated: 2026-12-17T03:50:42Z
   Vendor: Fortune Feimster
   Product Type: Hat
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0585/4180/1545/products/FFTruckerHatRainbow.png?v=1674757320
   Price: $25.00 USD
 - [Live Laugh Love Tour Poster](https://fortunefeimster.merchmadeeasy.com/products/live-laugh-love-tour-poster): The tour poster from Fortune's Live, Laugh, Love Tour!
-  Updated: 2026-12-03T22:36:35Z
+  Updated: 2026-12-17T03:50:43Z
   Vendor: Fortune Feimster
   Product Type: Poster
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0585/4180/1545/products/Myproject-1.png?v=1681233018
   Price: $15.00 USD
 - [FORTUNE Hat](https://fortunefeimster.merchmadeeasy.com/products/fortune-hat): 5-panel polyester foam front mesh back, with string braid 4" structured crown Plastic snap adjust One size fits most
-  Updated: 2026-12-02T18:20:12Z
+  Updated: 2026-12-17T03:50:43Z
   Vendor: Fortune Feimster
   Product Type: Hat
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0585/4180/1545/products/FFTruckerHat.jpg?v=1675182717
   Price: $25.00 USD
 - [2 Sweet 2 Salty Tour Poster](https://fortunefeimster.merchmadeeasy.com/products/2-sweet-2-salty-poster): Fortune's 2 Sweet 2 Salty Tour poster!
-  Updated: 2026-12-01T16:27:04Z
+  Updated: 2026-12-17T03:50:43Z
   Vendor: Fortune Feimster
   Product Type: Poster
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0585/4180/1545/products/473970471-ff-2-sweet-2-salty-poster.png?v=1676991743
   Price: $15.00 USD
 - [Turquoise Ice Cream Tee](https://fortunefeimster.merchmadeeasy.com/products/turquiose-ice-cream-t-shirt): This classic Ice Cream Tee sure is sweet! 100% combed ringspun cotton t-shirt in turquoise
-  Updated: 2026-12-01T16:27:04Z
+  Updated: 2026-12-17T03:50:44Z
   Vendor: Fortune Feimster
   Product Type: T-Shirt
   Availability: Available
@@ -215,7 +215,7 @@ your agent can transact everywhere.
     Availability: Not Available
     Price: $15.00 USD
 - [Brenda Tee](https://fortunefeimster.merchmadeeasy.com/products/brenda-t-shirt): Don't be an S.O.B. like Teeyum...Make Brenda proud and grab her tee now 100% combed ringspun cotton t-shirt in black
-  Updated: 2026-12-01T16:27:05Z
+  Updated: 2026-12-17T03:50:44Z
   Vendor: Fortune Feimster
   Product Type: T-Shirt
   Availability: Available
@@ -245,7 +245,7 @@ your agent can transact everywhere.
     Availability: Available
     Price: $15.00 USD
 - [Tie Dye Hoodie](https://fortunefeimster.merchmadeeasy.com/products/tie-dye-hoodie): Tie dye hoodie featuring the FF Ice Cream logo. A throwback classic!
-  Updated: 2026-12-01T19:55:46Z
+  Updated: 2026-12-17T03:50:44Z
   Vendor: Fortune Feimster
   Product Type: Hoodie
   Availability: Available
@@ -266,7 +266,7 @@ your agent can transact everywhere.
     Availability: Available
     Price: $40.00 USD
 - [Biggie Tee](https://fortunefeimster.merchmadeeasy.com/products/biggie-tee): Channel some Biggie energy and be stress-free with this adorable blue tee! Pre-shrunk 100% ringspun USA cotton in blue
-  Updated: 2026-12-01T16:27:04Z
+  Updated: 2026-12-17T03:50:45Z
   Vendor: Fortune Feimster
   Product Type: T-Shirt
   Availability: Available
@@ -290,7 +290,7 @@ your agent can transact everywhere.
     Availability: Available
     Price: $25.00 USD
 - [Lesbian Swimsuit Tank - Grey](https://fortunefeimster.merchmadeeasy.com/products/lesbian-swimsuit-sleeveless-tee): Take a swim or just chill out in the Lesbian Swimsuit Sleeveless Tee! 52% Airlume combed and ring-spun cotton, 48% polyester sleeveless top in heather grey Size Chart Size Body Length (in) Chest Width (Laid Flat) S 26 18 M 27 20 L 28 21 1/2 XL 29 23 1/2 2XL 30 25 1/2
-  Updated: 2026-12-01T16:27:05Z
+  Updated: 2026-12-17T21:56:46Z
   Vendor: Fortune Feimster
   Product Type: T-Shirt
   Availability: Available
@@ -314,14 +314,14 @@ your agent can transact everywhere.
     Availability: Available
     Price: $30.00 USD
 - [Live Laugh Love 2023 Ice Cream Tour Poster](https://fortunefeimster.merchmadeeasy.com/products/live-laugh-love-ice-cream-tour-poster): This Live Laugh Love Tour Poster is sweet!
-  Updated: 2026-12-02T18:13:28Z
+  Updated: 2026-12-17T03:50:46Z
   Vendor: Fortune Feimster
   Product Type: Poster
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0585/4180/1545/files/FFLLL2023TourPoster.png?v=1690573355
   Price: $20.00 USD
 - [Sunbeam Hoodie](https://fortunefeimster.merchmadeeasy.com/products/sunbeam-hoodie): 80/20 cotton/polyester blend fleece with 100% cotton face hoodie in black
-  Updated: 2026-12-01T16:27:05Z
+  Updated: 2026-12-17T03:50:46Z
   Vendor: Fortune Feimster
   Product Type: Hoodie
   Availability: Available
@@ -348,7 +348,7 @@ your agent can transact everywhere.
     Availability: Not Available
     Price: $55.00 USD
 - [Livin' Laughin' Lovin' Tee](https://fortunefeimster.merchmadeeasy.com/products/livin-laughin-lovin-tee): 65% polyester, 35% cotton in heather purple
-  Updated: 2026-12-01T16:27:05Z
+  Updated: 2026-12-17T03:50:47Z
   Vendor: Fortune Feimster
   Product Type: T-Shirt
   Availability: Available
@@ -375,7 +375,7 @@ your agent can transact everywhere.
     Availability: Available
     Price: $30.00 USD
 - [2024 Live Laugh Love Tour Tee](https://fortunefeimster.merchmadeeasy.com/products/2024-live-laugh-love-tour-tee): The Live Laugh Love Tour Tee features a sweet ice cream design on the front and Fortune's 2024 tour dates on the back! 100% ring spun cotton t-shirt in black
-  Updated: 2026-12-01T16:27:05Z
+  Updated: 2026-12-17T03:50:47Z
   Vendor: Fortune Feimster
   Product Type: T-Shirt
   Availability: Available
@@ -402,28 +402,28 @@ your agent can transact everywhere.
     Availability: Available
     Price: $25.00 USD
 - [Live Laugh Love 2024 Ice Cream Tour Poster](https://fortunefeimster.merchmadeeasy.com/products/live-laugh-love-2024-ice-cream-tour-poster): This new Live Laugh Love Tour Poster is sweet! 13x19" poster
-  Updated: 2026-12-01T19:55:48Z
+  Updated: 2026-12-17T03:50:48Z
   Vendor: Fortune Feimster
   Product Type: Poster
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0585/4180/1545/files/160163_1_291366_d-5.png?v=1704486393
   Price: $20.00 USD
 - [2 Sweet 2 Salty Tour Poster - SIGNED](https://fortunefeimster.merchmadeeasy.com/products/2-sweet-2-salty-tour-poster-signed): Fortune's 2 Sweet 2 Salty Tour poster - hand-signed by Fortune!
-  Updated: 2026-12-12T23:28:09Z
+  Updated: 2026-12-17T03:50:48Z
   Vendor: Fortune Feimster
   Product Type: Poster
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0585/4180/1545/files/473970471-ff-2-sweet-2-salty-poster_4d003fa4-2121-4781-95c6-ec1a8441f321.png?v=1721918880
   Price: $25.00 USD
 - [Fortune In Canada Poster - SIGNED](https://fortunefeimster.merchmadeeasy.com/products/fortune-in-canada-poster-signed): Get a hand-signed moose-tastic Canada poster today!
-  Updated: 2026-12-12T23:28:09Z
+  Updated: 2026-12-17T03:50:48Z
   Vendor: Fortune Feimster
   Product Type: Poster
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0585/4180/1545/files/FFSignedCanadaPoster.png?v=1739205282
   Price: $20.00 USD
 - [Crushing It Hoodie](https://fortunefeimster.merchmadeeasy.com/products/crushing-it-hoodie): 50/50 cotton/poly fleece hoodie in pink Size Chart Size Body Length (in) Chest Width (in) Sleeve Length (in) S 28 20 34 1/8 M 29 22 35 1/8 L 30 24 36 1/8 XL 31 26 37 1/8 2XL 32 28 37 1/8 3XL 33 30 38 1/8
-  Updated: 2026-12-09T20:34:42Z
+  Updated: 2026-12-17T03:50:48Z
   Vendor: Fortune Feimster
   Product Type: Hoodie
   Availability: Available
@@ -447,7 +447,7 @@ your agent can transact everywhere.
     Availability: Available
     Price: $65.00 USD
 - [Racing Tee](https://fortunefeimster.merchmadeeasy.com/products/racing-tee): 100% cotton t-shirt in natural
-  Updated: 2026-12-01T16:27:05Z
+  Updated: 2026-12-17T03:50:49Z
   Vendor: Fortune Feimster
   Product Type: T-Shirt
   Availability: Available
@@ -471,21 +471,21 @@ your agent can transact everywhere.
     Availability: Available
     Price: $35.00 USD
 - [Crushed Ice Tumbler](https://fortunefeimster.merchmadeeasy.com/products/crushed-ice-tumbler): 16 oz double wall stainless steel tumbler with threaded snap-fit lid
-  Updated: 2026-12-01T19:55:50Z
+  Updated: 2026-12-17T03:50:50Z
   Vendor: Fortune Feimster
   Product Type: Drinkware
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0585/4180/1545/files/FF_0002_163565_1_299226_d.png?v=1732746090
   Price: $35.00 USD
 - [Biscuits Hat](https://fortunefeimster.merchmadeeasy.com/products/biscuits-hat): 100% cotton, garment wash dad hat in charcoal grey
-  Updated: 2026-12-14T18:57:07Z
+  Updated: 2026-12-18T22:56:35Z
   Vendor: Fortune Feimster
   Product Type: Hat
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0585/4180/1545/files/FF_Biscuits_Hat_Front.png?v=1743625296
   Price: $35.00 USD
 - [Takin' Care of Biscuits Hoodie](https://fortunefeimster.merchmadeeasy.com/products/takin-care-of-biscuits-hoodie): 50/50 cotton/poly fleece hoodie in heather navy Size Chart Size Body Length (in) Chest Width (in) Sleeve Length (in) S 28 20 34 1/8 M 29 22 35 1/8 L 30 24 36 1/8 XL 31 26 37 1/8 2XL 32 28 37 1/8 3XL 33 30 38 1/8
-  Updated: 2026-12-15T22:37:26Z
+  Updated: 2026-12-21T01:57:53Z
   Vendor: Fortune Feimster
   Product Type: Hoodie
   Availability: Available
@@ -509,7 +509,7 @@ your agent can transact everywhere.
     Availability: Available
     Price: $65.00 USD
 - [Neon Tour Tee - 2025](https://fortunefeimster.merchmadeeasy.com/products/neon-tee): 100% cotton t-shirt in black
-  Updated: 2026-12-11T18:59:57Z
+  Updated: 2026-12-17T03:50:51Z
   Vendor: Fortune Feimster
   Product Type: T-Shirt
   Availability: Available
@@ -533,7 +533,7 @@ your agent can transact everywhere.
     Availability: Available
     Price: $30.00 USD
 - [Gradient Tour Tee - 2025](https://fortunefeimster.merchmadeeasy.com/products/gradient-tour-tee): 65% polyester/35% ringspun cotton t-shirt in dark heather grey
-  Updated: 2026-12-10T02:35:33Z
+  Updated: 2026-12-17T03:50:51Z
   Vendor: Fortune Feimster
   Product Type: T-Shirt
   Availability: Available
@@ -557,7 +557,7 @@ your agent can transact everywhere.
     Availability: Available
     Price: $30.00 USD
 - [Lesbian Swimsuit Tank - Navy](https://fortunefeimster.merchmadeeasy.com/products/lesbian-swimsuit-tank-navy): 100% cotton sleeveless t-shirt in navy Size Chart Size Body Length (in) Chest Width (in) S 28 18 M 29 20 L 30 22 XL 31 23 1/2 2XL 32 25 3XL 32 1/2 27
-  Updated: 2026-12-06T20:14:41Z
+  Updated: 2026-12-17T03:50:51Z
   Vendor: Fortune Feimster
   Product Type: T-Shirt
   Availability: Available
@@ -584,62 +584,62 @@ your agent can transact everywhere.
 ## Collections
 
 - [Home page](https://fortunefeimster.merchmadeeasy.com/collections/frontpage)
-  Updated: 2026-12-15T12:09:58Z
-  Total Products: 28
+  Updated: 2026-12-21T18:27:27Z
+  Total Products: 30
 - [Apparel](https://fortunefeimster.merchmadeeasy.com/collections/apparel)
-  Updated: 2026-12-13T12:07:40Z
-  Total Products: 20
+  Updated: 2026-12-21T18:28:05Z
+  Total Products: 22
 - [Accessories](https://fortunefeimster.merchmadeeasy.com/collections/accessories)
-  Updated: 2026-12-15T12:09:58Z
+  Updated: 2026-12-18T12:08:27Z
   Total Products: 18
 - [All](https://fortunefeimster.merchmadeeasy.com/collections/all)
-  Updated: 2026-12-15T12:09:58Z
-  Total Products: 38
+  Updated: 2026-12-21T18:28:05Z
+  Total Products: 40
 - [Vintage Merch](https://fortunefeimster.merchmadeeasy.com/collections/old-merch)
-  Updated: 2026-12-12T12:13:38Z
+  Updated: 2026-12-16T15:46:55Z
   Total Products: 8
 - [](https://fortunefeimster.merchmadeeasy.com/collections/)
-  Updated: 2026-12-01T16:27:50Z
+  Updated: 2026-12-18T12:08:27Z
   Total Products: 2
 - [Tees & Tanks](https://fortunefeimster.merchmadeeasy.com/collections/tees-tanks)
-  Updated: 2026-12-12T12:13:38Z
-  Total Products: 16
+  Updated: 2026-12-21T18:28:05Z
+  Total Products: 18
 - [Ice Cream Collection](https://fortunefeimster.merchmadeeasy.com/collections/ice-cream-collection)
-  Updated: 2026-12-01T16:27:17Z
+  Updated: 2026-12-16T15:46:55Z
   Total Products: 5
 - [$40](https://fortunefeimster.merchmadeeasy.com/collections/40)
-  Updated: 2026-12-13T12:07:40Z
+  Updated: 2026-12-21T12:07:18Z
   Total Products: 4
 - [$30](https://fortunefeimster.merchmadeeasy.com/collections/30)
-  Updated: 2026-12-12T12:13:38Z
-  Total Products: 7
+  Updated: 2026-12-21T18:28:06Z
+  Total Products: 9
 - [$20](https://fortunefeimster.merchmadeeasy.com/collections/20)
-  Updated: 2026-12-01T16:27:50Z
+  Updated: 2026-12-16T15:46:55Z
   Total Products: 6
 - [$10](https://fortunefeimster.merchmadeeasy.com/collections/10)
-  Updated: 2026-12-01T16:27:49Z
+  Updated: 2026-12-16T15:46:56Z
   Total Products: 3
 - [Crushing It Collection](https://fortunefeimster.merchmadeeasy.com/collections/crushing-it-collection)
-  Updated: 2026-12-10T12:08:03Z
+  Updated: 2026-12-16T15:46:56Z
   Total Products: 5
 - [$20.24](https://fortunefeimster.merchmadeeasy.com/collections/20-24)
-  Updated: 2026-07-13T17:38:11Z
+  Updated: 2026-12-16T15:46:56Z
   Total Products: 0
 - [Takin' Care of Biscuits](https://fortunefeimster.merchmadeeasy.com/collections/takin-care-of-biscuits)
-  Updated: 2026-12-15T12:09:58Z
-  Total Products: 7
+  Updated: 2026-12-21T18:27:27Z
+  Total Products: 9
 - [New Arrivals](https://fortunefeimster.merchmadeeasy.com/collections/new-arrivals)
-  Updated: 2026-12-15T12:09:58Z
-  Total Products: 38
+  Updated: 2026-12-21T18:28:06Z
+  Total Products: 40
 - [Best Sellers](https://fortunefeimster.merchmadeeasy.com/collections/best-sellers)
-  Updated: 2026-12-15T12:09:58Z
-  Total Products: 38
+  Updated: 2026-12-21T18:28:06Z
+  Total Products: 40
 - [$5 Treats](https://fortunefeimster.merchmadeeasy.com/collections/5-bin)
-  Updated: 2026-12-01T16:27:06Z
+  Updated: 2026-12-16T15:46:56Z
   Total Products: 3
 - [EG All Products - DO NOT EDIT](https://fortunefeimster.merchmadeeasy.com/collections/eg-all-products-do-not-edit): Please do not edit this collection, as the  logic requires this to be configured as EG creates it. Veuillez ne pas modifier cette collection, car la logique de remise exige qu'elle soit configurée telle que créée par EG. Bitte bearbeiten Sie diese Kollektion nicht, da die Rabattlogik erfordert, dass sie so konfiguriert bleibt, wie sie von EG erstellt wurde. No edite esta colección, ya que la lógica de descuento requiere que esté configurada tal como la crea EG. Non modificare questa collezione, perché la logica dello sconto richiede che rimanga configurata così come viene creata da EG. Não edite esta coleção, pois a lógica de desconto exige que ela seja configurada exatamente como criada pela EG. Bewerk deze collectie niet, omdat de kortingslogica vereist dat deze zo blijft zoals EG deze aanmaakt. このコレクションは編集しないでください。割引ロジックの都合上、EG が作成した状態のままにしておく必要があります。 请不要编辑此系列，因为折扣逻辑要求其保持由 EG 创建时的配置。 請不要編輯此系列，因為折扣邏輯要求其保持 EG 建立時的設定。 이 컬렉션은 EG가 생성한 구성 그대로 유지해야 하므로 수정하지 마십시오.
-  Updated: 2026-12-15T12:09:58Z
-  Total Products: 38
+  Updated: 2026-12-21T18:28:06Z
+  Total Products: 40
 
 ## Store Pages
 
