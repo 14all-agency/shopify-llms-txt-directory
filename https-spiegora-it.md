@@ -6,181 +6,188 @@
 - Timezone: Europe/Rome
 - Created At: 2026-01-03T14:17:58Z
 - Contact Email: spiegora.team@gmail.com
-- Updated At: 2026-12-15T22:01:13.860Z
+- Updated At: 2026-12-23T01:18:53.965Z
 
 ## Products
 
 - [C++ da Zero: Teoria, Esercizi e Quiz | Spiegora](https://spiegora.it/products/cpp-da-zero): Inizia a programmare in C++ con un manuale di 60 pagine, 60 esercizi con soluzioni, 100 quiz interattivi e un progetto guidato.
-  Updated: 2026-12-15T18:47:10Z
+  Updated: 2026-12-18T00:55:00Z
   Vendor: Spiegora
   Product Type: Kit digitale studenti
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0971/2091/1743/files/C_da_zero_microchip_luminoso-2.png?v=1793658596
-  Price: 29,99 € EUR
+  Price: 34,99 € EUR
 - [File in C++: Teoria ed Esercizi Svolti | Spiegora](https://spiegora.it/products/file-in-cpp): Impara a leggere e scrivere file in C++: guida di 23 pagine, 20 esercizi, soluzioni, 40 quiz interattivi e programmi da provare.
-  Updated: 2026-12-15T18:47:10Z
+  Updated: 2026-12-18T00:55:01Z
   Vendor: Spiegora
   Product Type: Kit digitale studenti
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0971/2091/1743/files/File_in_C_-4.png?v=1793658596
-  Price: 19,99 € EUR
+  Price: 24,99 € EUR
 - [Array e Struct in C++: Esercizi e Quiz | Spiegora](https://spiegora.it/products/array-struct-cpp): Capisci array, matrici e struct in C++ con esempi concreti, 24 esercizi svolti, 48 quiz interattivi e programmi completi.
-  Updated: 2026-12-15T18:47:10Z
+  Updated: 2026-12-18T00:55:02Z
   Vendor: Spiegora
   Product Type: Kit digitale studenti
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0971/2091/1743/files/Array_e_struct_in_C_-1.png?v=1793658596
-  Price: 19,99 € EUR
+  Price: 24,99 € EUR
 - [SQL per studenti: query ed esercizi con soluzioni](https://spiegora.it/products/sql-essenziale): Impara SQL con una guida di 50 pagine, 30 esercizi, quiz interattivi e un database SQLite pronto per provare le query.
-  Updated: 2026-12-15T18:47:10Z
+  Updated: 2026-12-18T00:55:02Z
   Vendor: Spiegora
   Product Type: Kit digitale studenti
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0971/2091/1743/files/SQLessenziale_datierelazioni.png?v=1793659498
-  Price: 29,99 € EUR
+  Price: 34,99 € EUR
 - [HTML e CSS: Crea il Tuo Primo Sito | Spiegora](https://spiegora.it/products/html-css-primo-sito): Crea le prime pagine web con una guida di 70 pagine, 42 esercizi, 84 quiz interattivi, un editor e progetti HTML e CSS.
-  Updated: 2026-12-15T18:47:11Z
+  Updated: 2026-12-18T00:55:03Z
   Vendor: Spiegora
   Product Type: Kit digitale studenti
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0971/2091/1743/files/HTML_CSS__primo_sito-2.png?v=1793658596
-  Price: 29,99 € EUR
+  Price: 34,99 € EUR
 - [JavaScript Essenziale: Esercizi e Progetti | Spiegora](https://spiegora.it/products/javascript-essenziale): Rendi interattive le pagine web con 70 pagine di teoria, 42 esercizi, 84 quiz e un laboratorio JavaScript modificabile.
-  Updated: 2026-12-15T18:47:11Z
+  Updated: 2026-12-18T00:55:03Z
   Vendor: Spiegora
   Product Type: Kit digitale studenti
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0971/2091/1743/files/JavaScript_essenziale-1.png?v=1793658596
-  Price: 29,99 € EUR
+  Price: 34,99 € EUR
 - [PHP e MySQL: Teoria e Progetto Pratico | Spiegora](https://spiegora.it/products/php-mysql-essenziale): Collega form e database con una guida di 70 pagine, esercizi svolti, quiz e un progetto PHP/MySQL per una watchlist personale.
-  Updated: 2026-12-15T18:47:11Z
+  Updated: 2026-12-18T00:55:04Z
   Vendor: Spiegora
   Product Type: Kit digitale studenti
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0971/2091/1743/files/PHP_e_MySQL__dal_form_al_database-5.png?v=1793658595
-  Price: 34,99 € EUR
+  Price: 39,99 € EUR
 - [Sistemi e Reti: Ripasso Quarta e Quinta | Spiegora](https://spiegora.it/products/sistemi-reti-ripasso-completo): Ripassa Sistemi e Reti per quarta e quinta con 70 pagine, esempi quotidiani, esercizi svolti, quiz e laboratorio di subnetting.
-  Updated: 2026-12-15T18:47:11Z
+  Updated: 2026-12-18T00:55:04Z
   Vendor: Spiegora
   Product Type: Kit digitale studenti
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0971/2091/1743/files/Sistemi_e_reti-3.png?v=1793658596
-  Price: 34,99 € EUR
+  Price: 39,99 € EUR
 - [Maturità Informatica: Ripasso in 30 Giorni | Spiegora](https://spiegora.it/products/maturita-informatica-30-giorni): Organizza il ripasso con una guida di 70 pagine, calendario, esercizi, quiz, tre simulazioni e domande per allenarti all’orale.
-  Updated: 2026-12-15T18:47:11Z
+  Updated: 2026-12-18T00:55:05Z
   Vendor: Spiegora
   Product Type: Kit digitale studenti
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0971/2091/1743/files/Ripasso_informatico_in_30_giorni-6.png?v=1793658596
-  Price: 39,99 € EUR
+  Price: 44,99 € EUR
 - [Preparazione PEKIT Expert: 600 Quiz | Spiegora](https://spiegora.it/products/pekit-expert-preparazione): Preparati a PEKIT Expert con 600 quiz originali, prove personalizzate a tempo, una guida di 70 pagine e 20 laboratori pratici.
-  Updated: 2026-12-15T18:47:12Z
+  Updated: 2026-12-18T00:55:05Z
   Vendor: Spiegora
   Product Type: Kit preparazione certificazione
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0971/2091/1743/files/Pekit_Expert__preparazione_all_esame-7.png?v=1793658595
-  Price: 39,99 € EUR
+  Price: 44,99 € EUR
 - [Python da Zero: Lezioni, Esercizi e Quiz | Spiegora](https://spiegora.it/products/python-da-zero): Inizia Python con 30 lezioni, un manuale di 70 pagine, 30 esercizi, 120 quiz interattivi e un progetto per le spese personali.
-  Updated: 2026-12-15T18:47:12Z
+  Updated: 2026-12-18T00:55:06Z
   Vendor: Spiegora
   Product Type: Kit digitale studenti
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0971/2091/1743/files/Python_da_zero-8.png?v=1793658596
-  Price: 29,99 € EUR
+  Price: 34,99 € EUR
 - [Java: Dalle Basi agli Oggetti con Esercizi | Spiegora](https://spiegora.it/products/java-dalle-basi-agli-oggetti): Impara Java con 30 lezioni, 70 pagine di teoria, 30 esercizi, 120 quiz interattivi e un progetto con classi, oggetti e file.
-  Updated: 2026-12-15T18:47:12Z
+  Updated: 2026-12-18T00:55:06Z
   Vendor: Spiegora
   Product Type: Kit digitale studenti
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0971/2091/1743/files/Java__dalle_basi_agli_oggetti-10.png?v=1793658596
-  Price: 29,99 € EUR
+  Price: 34,99 € EUR
 - [TPSIT: Teoria e Ripasso Quarta e Quinta | Spiegora](https://spiegora.it/products/tpsit-finalmente-spiegato-bene): Ripassa TPSIT per quarta e quinta con 99 pagine, 31 mappe, casi svolti, laboratori, quiz e un progetto pratico locale.
-  Updated: 2026-12-15T18:47:12Z
+  Updated: 2026-12-18T00:55:07Z
   Vendor: Spiegora
   Product Type: Kit digitale studenti
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0971/2091/1743/files/Scultura_isometrica_dei_processi_TPSIT-9.png?v=1793658596
-  Price: 34,99 € EUR
+  Price: 39,99 € EUR
 - [Excel da Zero: Manuale Pratico di 110 Pagine | Spiegora](https://spiegora.it/products/excel-da-zero): Impara Excel con un manuale di 110 pagine: sette moduli, formule, grafici, esercizi e soluzioni per creare report chiari.
-  Updated: 2026-12-15T18:47:12Z
+  Updated: 2026-12-18T00:55:07Z
   Vendor: Spiegora
   Product Type: Manuale digitale
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0971/2091/1743/files/Excel_da_zero__griglia_e_grafici-11.png?v=1793658595
-  Price: 9,99 € EUR
+  Price: 14,99 € EUR
 - [Kit Docente Tecnologie Informatiche Primo Anno | Spiegora](https://spiegora.it/products/kit-docente-tecnologie-informatiche-primo-anno): Organizza il primo anno con 14 moduli, teoria, PowerPoint modificabili, laboratori, verifiche A/B, soluzioni e 84 quiz interattivi.
-  Updated: 2026-12-15T18:47:13Z
+  Updated: 2026-12-18T00:55:08Z
   Vendor: Spiegora
   Product Type: Kit annuale docente
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0971/2091/1743/files/Kit_docente_di_tecnologie_informatiche-1.png?v=1793659188
-  Price: 59,99 € EUR
+  Price: 64,99 € EUR
 - [STA Informatica: Kit Docente Secondo Anno | Spiegora](https://spiegora.it/products/kit-docente-sta-informatica-secondo-anno): Prepara STA con 14 moduli, guida di 65 pagine, 14 PowerPoint, laboratori graduati, 34 verifiche A/B e 84 quiz interattivi.
-  Updated: 2026-12-15T18:47:13Z
+  Updated: 2026-12-18T00:55:08Z
   Vendor: Spiegora
   Product Type: Kit annuale docente
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0971/2091/1743/files/Kit_docente_STA_digitale-3.png?v=1793659188
-  Price: 69,99 € EUR
+  Price: 74,99 € EUR
 - [Informatica: Kit Docente Terzo Anno | Spiegora](https://spiegora.it/products/kit-docente-informatica-terzo-anno): Prepara il terzo anno con 160 pagine di teoria, 18 moduli, PowerPoint modificabili, laboratori, 44 verifiche A/B e 144 quiz.
-  Updated: 2026-12-15T18:47:13Z
+  Updated: 2026-12-18T00:55:08Z
   Vendor: Spiegora
   Product Type: Kit annuale docente
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0971/2091/1743/files/Kit_docente_Informatica_3_anno-2.png?v=1793659188
-  Price: 69,99 € EUR
+  Price: 74,99 € EUR
 - [Kit docente Informatica 4° anno: lezioni e laboratori | Spiegora](https://spiegora.it/products/informatica-kit-docente-quarto-anno): Prepara Informatica per il quarto anno con il metodo Spiegora: guida, slide modificabili, laboratori C++17, verifiche A/B, quiz e progetto guidato.
-  Updated: 2026-12-15T18:47:13Z
+  Updated: 2026-12-18T00:55:09Z
   Vendor: Spiegora
   Product Type: Kit annuale docente
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0971/2091/1743/files/Kitdocentediinformatica_quartoanno-3.png?v=1793960358
-  Price: 79,99 € EUR
+  Price: 84,99 € EUR
 - [Informatica 5° anno: kit docente interattivo | Spiegora](https://spiegora.it/products/informatica-kit-docente-quinto-anno): Prepara lezioni di Informatica per la quinta: modelli E/R, SQL, PHP, REST e ORM. Aula interattiva, laboratori, verifiche e prove d’esame commentate.
-  Updated: 2026-12-15T18:47:13Z
+  Updated: 2026-12-18T00:55:10Z
   Vendor: Spiegora
   Product Type: Kit annuale docente
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0971/2091/1743/files/KitdocenteSQLinblunotte.png?v=1794150591
-  Price: 149,99 € EUR
+  Price: 154,99 € EUR
 - [Corso di Linguaggio C da Zero con Esercizi e Quiz | Spiegora](https://spiegora.it/products/corso-linguaggio-c-da-zero): Impara a programmare in linguaggio C da zero con 100 pagine di teoria, 80 esercizi svolti, 320 quiz interattivi e 3 progetti guidati. Corso completo a 44,99 €.
-  Updated: 2026-12-15T18:47:14Z
+  Updated: 2026-12-18T00:55:10Z
   Vendor: Spiegora
   Product Type: Bundle digitale studenti
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0971/2091/1743/files/C_da_zero__impara_a_programmare.png?v=1797289818
-  Price: 44,99 € EUR
+  Price: 49,99 € EUR
 - [Informatica Concorsi Pubblici 2027 | 1.000 quiz e manuale](https://spiegora.it/products/informatica-concorsi-pubblici-2027): Preparati alla prova di informatica dei concorsi pubblici 2027 con il manuale PDF, 1.000 quiz commentati, 50 simulazioni a tempo e 300 domande per l’orale.
-  Updated: 2026-12-15T21:50:15Z
+  Updated: 2026-12-18T00:55:11Z
   Vendor: Spiegora
   Product Type: Kit preparazione certificazione
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0971/2091/1743/files/01_Copertina.webp?v=1797371314
-  Price: 19,99 € EUR
+  Price: 24,99 € EUR
+- [Corso Intelligenza Artificiale per il Lavoro | Spiegora](https://spiegora.it/products/corso-intelligenza-artificiale-per-il-lavoro): Impara a usare ChatGPT, Gemini, Claude e Copilot per il lavoro. Corso pratico con 300 prompt, esercizi, quiz e progetti realizzati passo dopo passo.
+  Updated: 2026-12-21T19:44:52Z
+  Vendor: Spiegora
+  Product Type: Manuale digitale
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0971/2091/1743/files/Spiegora_IA_per_il_Lavoro_Copertina_Shopify.webp?v=1797882013
+  Price: 29,99 € EUR
 
 ## Collections
 
 - [Programmazione](https://spiegora.it/collections/programmazione): Impara C++, Python e Java con esempi ed esercizi svolti. Parti dalle basi o approfondisci file, array e struct in C++ con il metodo Spiegora.
-  Updated: 2026-12-15T18:47:10Z
-  Total Products: 11
+  Updated: 2026-12-21T19:43:48Z
+  Total Products: 12
 - [Web e database](https://spiegora.it/collections/web-e-database): Impara HTML, CSS, JavaScript, PHP e MySQL. Esercitati con SQL o progetta un database con il modello ER, un passaggio alla volta.
-  Updated: 2026-12-15T18:47:10Z
-  Total Products: 5
+  Updated: 2026-12-21T19:43:48Z
+  Total Products: 6
 - [Certificazioni](https://spiegora.it/collections/certificazioni-informatiche): Scopri i percorsi Spiegora per prepararti alle certificazioni informatiche. Organizza lo studio, esercitati e verifica la tua preparazione.
-  Updated: 2026-12-15T21:50:13Z
-  Total Products: 3
+  Updated: 2026-12-21T19:43:48Z
+  Total Products: 4
 - [Studenti](https://spiegora.it/collections/studenti): Scegli il tuo anno scolastico o esplora i percorsi Spiegora per argomento, dalla programmazione al web e alla preparazione per le certificazioni.
-  Updated: 2026-12-15T18:47:10Z
-  Total Products: 16
+  Updated: 2026-12-21T19:43:48Z
+  Total Products: 17
 - [Docenti](https://spiegora.it/collections/docenti): Scopri i kit per docenti di informatica: materiali per lezioni, esercizi, verifiche e laboratori. Organizza la didattica con Spiegora.
-  Updated: 2026-12-15T18:47:10Z
-  Total Products: 5
+  Updated: 2026-12-21T19:43:48Z
+  Total Products: 6
 - [Catalogo studenti](https://spiegora.it/collections/catalogo-studenti): Esplora i corsi di informatica Spiegora per studenti. Filtra per anno scolastico e trova spiegazioni, esercizi e soluzioni per studiare e ripassare.
-  Updated: 2026-12-15T18:47:10Z
-  Total Products: 16
+  Updated: 2026-12-21T19:43:48Z
+  Total Products: 17
 - [Concorsi](https://spiegora.it/collections/concorsi): Preparati in informatica per i concorsi pubblici con il metodo Spiegora. Scegli il percorso per il tuo concorso, studia gli argomenti un passo alla volta e mettiti alla prova per capire cosa ripassare.
-  Updated: 2026-12-15T21:53:26Z
-  Total Products: 1
+  Updated: 2026-12-21T19:43:48Z
+  Total Products: 2
 
 ## Blogs
 
@@ -225,6 +232,46 @@
     Updated: 2026-12-13T20:52:46Z
     Author: Spiegora
     Tags: PEKIT Expert esame, PEKIT quattro fasi, preparazione PEKIT Expert, quiz PEKIT preparazione
+  - [Informatica per concorsi pubblici 2027 – Guida alla prova](https://spiegora.it/blogs/guide-informatica/informatica-concorsi-pubblici-2027-guida): Informatica per concorsi pubblici 2027 – Guida alla prova
+    Updated: 2026-12-16T08:41:04Z
+    Author: Spiegora
+    Tags: Concorsi pubblici, Informatica
+  - [Quiz informatica concorsi pubblici gratis – 15 domande](https://spiegora.it/blogs/guide-informatica/quiz-informatica-concorsi-pubblici-gratis): Quiz informatica concorsi pubblici gratis – 15 domande
+    Updated: 2026-12-16T08:45:32Z
+    Author: Spiegora
+    Tags: Concorsi pubblici, Informatica, Quiz gratuiti
+  - [Informatica per concorsi pubblici PDF con esercizi](https://spiegora.it/blogs/guide-informatica/informatica-concorsi-pubblici-pdf): Informatica per concorsi pubblici PDF con esercizi
+    Updated: 2026-12-16T08:52:23Z
+    Author: Spiegora
+    Tags: Concorsi pubblici, Dispense PDF, Informatica
+  - [Domande informatica prova orale concorso – 12 esempi](https://spiegora.it/blogs/guide-informatica/domande-informatica-prova-orale-concorso): Domande informatica prova orale concorso – 12 esempi
+    Updated: 2026-12-16T08:55:30Z
+    Author: Spiegora
+    Tags: Concorsi pubblici, Informatica, Prova orale
+  - [Cosa studiare di informatica per un concorso pubblico in 7 giorni](https://spiegora.it/blogs/guide-informatica/cosa-studiare-informatica-concorso-pubblico)
+    Updated: 2026-12-16T08:58:44Z
+    Author: Spiegora
+    Tags: Concorsi pubblici, Informatica, Piano di studio
+  - [Domande Excel concorsi pubblici – 10 esercizi svolti](https://spiegora.it/blogs/guide-informatica/domande-excel-concorsi-pubblici): Domande Excel concorsi pubblici – 10 esercizi svolti
+    Updated: 2026-12-16T09:01:47Z
+    Author: Spiegora
+    Tags: Concorsi pubblici, Excel, Informatica
+  - [Domande Word concorsi pubblici – 10 risposte e prova](https://spiegora.it/blogs/guide-informatica/domande-word-concorsi-pubblici): Domande Word concorsi pubblici – 10 risposte e prova
+    Updated: 2026-12-16T09:05:19Z
+    Author: Spiegora
+    Tags: Concorsi pubblici, Informatica, Word
+  - [Simulatore informatica concorsi: 20 quiz gratis | Spiegora](https://spiegora.it/blogs/guide-informatica/simulatore-informatica-concorsi-pubblici): Simulatore informatica concorsi: 20 quiz gratis | Spiegora
+    Updated: 2026-12-16T09:11:46Z
+    Author: Spiegora
+    Tags: Concorsi pubblici, Informatica, Quiz gratuiti, Simulatore
+  - [Informatica di base per concorsi pubblici da zero](https://spiegora.it/blogs/guide-informatica/informatica-di-base-concorsi-pubblici): Informatica di base per concorsi pubblici da zero
+    Updated: 2026-12-16T09:15:44Z
+    Author: Spiegora
+    Tags: Concorsi pubblici, Informatica, Informatica di base
+  - [Riassunto informatica per concorsi PDF – 20 confronti](https://spiegora.it/blogs/guide-informatica/riassunto-informatica-concorsi-pdf): Riassunto informatica per concorsi PDF – 20 confronti
+    Updated: 2026-12-16T09:22:11Z
+    Author: Spiegora
+    Tags: Concorsi pubblici, Informatica, Ripasso
 
 ## Store Pages
 
@@ -238,13 +285,13 @@
 ## Policies
 
 - [Privacy Policy](https://spiegora.it/policies/privacy-policy)
-  Updated: 2026-12-15T18:47:10Z
+  Updated: 2026-12-22T11:19:17Z
 - [Shipping Policy](https://spiegora.it/policies/shipping-policy)
   Updated: 2026-11-02T16:47:10Z
 - [Refund Policy](https://spiegora.it/policies/refund-policy)
   Updated: 2026-12-15T19:13:21Z
 - [Terms of Service](https://spiegora.it/policies/terms-of-service)
-  Updated: 2026-11-02T16:45:47Z
+  Updated: 2026-12-22T11:20:17Z
 - [Contact Information](https://spiegora.it/policies/contact-information)
   Updated: 2026-11-02T16:41:16Z
 
