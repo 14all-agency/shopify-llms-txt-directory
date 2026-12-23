@@ -83,12 +83,12 @@ your agent can transact everywhere.
 - Timezone: America/Chicago
 - Created At: 2025-12-01T19:12:19Z
 - Contact Email: support@merchmadeeasy.com
-- Updated At: 2026-12-16T01:15:06.324Z
+- Updated At: 2026-12-23T01:35:20.292Z
 
 ## Products
 
 - [2025 Tour Tee](https://james.merchmadeeasy.com/products/2025-tour-tee): 100% combed ring-spun cotton t-shirt in charcoal grey
-  Updated: 2026-12-08T08:17:37Z
+  Updated: 2026-12-21T21:46:45Z
   Vendor: James US
   Product Type: T-Shirt
   Availability: Available
@@ -112,7 +112,7 @@ your agent can transact everywhere.
     Availability: Available
     Price: $20.00 USD
 - [Mosaic Flower Tee - Cool Blue](https://james.merchmadeeasy.com/products/mosaic-flower-tee-cool-blue): 100% combed ring-spun cotton t-shirt in cool blue
-  Updated: 2026-12-08T08:17:33Z
+  Updated: 2026-12-21T21:46:46Z
   Vendor: James US
   Product Type: T-Shirt
   Availability: Available
@@ -136,7 +136,7 @@ your agent can transact everywhere.
     Availability: Available
     Price: $20.00 USD
 - [Flower Tee - Natural](https://james.merchmadeeasy.com/products/flower-tee-natural): 100% combed ring-spun cotton t-shirt in natural
-  Updated: 2026-12-08T08:17:37Z
+  Updated: 2026-12-17T02:27:55Z
   Vendor: James US
   Product Type: T-Shirt
   Availability: Available
@@ -160,7 +160,7 @@ your agent can transact everywhere.
     Availability: Available
     Price: $20.00 USD
 - [Flower Logo Tee - Maroon](https://james.merchmadeeasy.com/products/flower-logo-tee-maroon): 100% combed ring-spun cotton t-shirt in maroon
-  Updated: 2026-12-08T16:20:17Z
+  Updated: 2026-12-17T02:27:56Z
   Vendor: James US
   Product Type: T-Shirt
   Availability: Available
@@ -184,7 +184,7 @@ your agent can transact everywhere.
     Availability: Available
     Price: $20.00 USD
 - [Embroidered Flower Hoodie](https://james.merchmadeeasy.com/products/embroidered-flower-hoodie): 80/20 ring-spun cotton/polyester hoodie with contrast hood in jet black/orange
-  Updated: 2026-12-08T08:42:47Z
+  Updated: 2026-12-17T02:27:56Z
   Vendor: James US
   Product Type: Hoodie
   Availability: Available
@@ -208,35 +208,35 @@ your agent can transact everywhere.
     Availability: Available
     Price: $60.00 USD
 - [Lolly Beach Towel](https://james.merchmadeeasy.com/products/lolly-beach-towel): 100% microfiber front side / 100% cotton reverse side Beach towel in yellow/orange
-  Updated: 2026-12-01T15:31:07Z
+  Updated: 2026-12-17T02:27:57Z
   Vendor: James US
   Product Type: Beach Towel
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0634/6076/9895/files/JMSS_Lolly_Beach_Towel.png?v=1766428339
   Price: $25.00 USD
 - [Flower Campfire Mug](https://james.merchmadeeasy.com/products/flower-campfire-mug): Enamel campfire mug in white
-  Updated: 2026-12-01T15:31:08Z
+  Updated: 2026-12-17T02:27:57Z
   Vendor: James US
   Product Type: Mug
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0634/6076/9895/files/JMSS_Campfire_Mug_Front.png?v=1766428603
   Price: $15.00 USD
 - [Flower Picnic Cup](https://james.merchmadeeasy.com/products/flower-picnic-cup): Picnic cup
-  Updated: 2026-12-01T15:31:08Z
+  Updated: 2026-12-17T02:27:57Z
   Vendor: James US
   Product Type: Cup
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0634/6076/9895/files/JMSS_Picnic_Cup_Front.png?v=1766428338
   Price: $5.00 USD
 - [Lolly Enamel Pin Set](https://james.merchmadeeasy.com/products/lolly-enamel-pin-set): Set of three enamel pins with card backing
-  Updated: 2026-12-04T05:14:06Z
+  Updated: 2026-12-17T02:27:57Z
   Vendor: James US
   Product Type: Pin
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0634/6076/9895/files/JMSS_Pin_Set.png?v=1766428339
   Price: $10.00 USD
 - [Laid - Vinyl LP](https://james.merchmadeeasy.com/products/laid-vinyl-lp): Laid, the 5th studio album by James, pressed on vinyl. Track listing Out to Get You Sometimes (Lester Piggott) Dream Thrum One of the Three Say Something Five-O P.S. Everybody Knows Knuckle Too Far Low Low Low Laid Lullaby Skindiving
-  Updated: 2026-12-01T15:31:09Z
+  Updated: 2026-12-20T18:40:47Z
   Vendor: James US
   Product Type: Vinyl
   Availability: Available
@@ -246,16 +246,16 @@ your agent can transact everywhere.
 ## Collections
 
 - [Home page](https://james.merchmadeeasy.com/collections/frontpage)
-  Updated: 2026-12-09T12:16:36Z
+  Updated: 2026-12-22T12:19:02Z
   Total Products: 13
 - [Apparel](https://james.merchmadeeasy.com/collections/apparel)
-  Updated: 2026-12-09T12:16:36Z
+  Updated: 2026-12-22T12:19:02Z
   Total Products: 5
 - [Accessories](https://james.merchmadeeasy.com/collections/accessories)
-  Updated: 2026-12-04T12:20:03Z
+  Updated: 2026-12-21T12:15:26Z
   Total Products: 8
 - [All](https://james.merchmadeeasy.com/collections/all)
-  Updated: 2026-12-09T12:16:36Z
+  Updated: 2026-12-22T12:19:02Z
   Total Products: 13
 
 ## Store Pages
