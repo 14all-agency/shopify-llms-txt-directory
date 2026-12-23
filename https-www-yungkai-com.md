@@ -83,12 +83,12 @@ your agent can transact everywhere.
 - Timezone: America/Chicago
 - Created At: 2025-04-16T17:42:50Z
 - Contact Email: support@merchmadeeasy.com
-- Updated At: 2026-12-15T00:38:01.588Z
+- Updated At: 2026-12-23T00:35:26.978Z
 
 ## Products
 
 - [logo crewneck](https://www.yungkai.com/products/logo-crewneck): crewneck in cream, made from 80% cotton, 10% polyester, and 10% recycled polyester from plastic bottles. featuring a premium puff print logo.
-  Updated: 2026-12-13T01:09:55Z
+  Updated: 2026-12-16T18:32:30Z
   Vendor: yung kai
   Product Type: Crewneck
   Availability: Available
@@ -112,21 +112,21 @@ your agent can transact everywhere.
     Availability: Available
     Price: $65.00 USD
 - [logo tote](https://www.yungkai.com/products/logo-tote): 100% cotton tote bag in natural
-  Updated: 2026-12-03T09:41:26Z
+  Updated: 2026-12-16T18:32:31Z
   Vendor: yung kai
   Product Type: Tote
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0758/5854/2811/files/YGKI_Tote.png?v=1750258314
   Price: $25.00 USD
 - [star necklace](https://www.yungkai.com/products/star-necklace): stainless steel chain necklace with 1.25" metal charm
-  Updated: 2026-12-13T01:09:54Z
+  Updated: 2026-12-22T13:19:00Z
   Vendor: yung kai
   Product Type: Necklace
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0758/5854/2811/files/YGKI_Necklace.png?v=1749739204
   Price: $45.00 USD
 - [flower, moon, star tour tee](https://www.yungkai.com/products/flower-moon-star-tour-tee): 100% US heavyweight cotton t-shirt in powder blue
-  Updated: 2026-12-12T04:36:40Z
+  Updated: 2026-12-21T17:05:56Z
   Vendor: yung kai
   Product Type: T-Shirt
   Availability: Available
@@ -147,13 +147,13 @@ your agent can transact everywhere.
     Availability: Available
     Price: $20.00 USD
 - [cosmic tee](https://www.yungkai.com/products/cosmic-tee): 100% ringspun cotton, garment-dyed t-shirt in pepper. Pre-shrunk.
-  Updated: 2026-12-14T16:39:26Z
+  Updated: 2026-12-17T08:00:42Z
   Vendor: yung kai
   Product Type: T-Shirt
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0758/5854/2811/files/YGKI_cosmic_tee.png?v=1757432721
   - [S](https://www.yungkai.com/products/cosmic-tee?variant=47576713789659)
-    Availability: Available
+    Availability: Not Available
     Price: $20.00 USD
   - [M](https://www.yungkai.com/products/cosmic-tee?variant=47576713822427)
     Availability: Not Available
@@ -168,7 +168,7 @@ your agent can transact everywhere.
     Availability: Available
     Price: $20.00 USD
 - [stay with the ocean tour crewneck](https://www.yungkai.com/products/stay-with-the-ocean-tour-crewneck): 80% cotton, 20% recycled polyester crewneck sweatshirt in navy
-  Updated: 2026-12-09T08:08:57Z
+  Updated: 2026-12-16T18:32:32Z
   Vendor: yung kai
   Product Type: Crewneck
   Availability: Available
@@ -192,7 +192,7 @@ your agent can transact everywhere.
     Availability: Available
     Price: $60.00 USD
 - [stay with the ocean tour tee - navy](https://www.yungkai.com/products/stay-with-the-ocean-tour-tee-navy): 100% US heavyweight cotton, pigment-dyed t-shirt in navy blue
-  Updated: 2026-12-13T20:57:26Z
+  Updated: 2026-12-22T01:25:35Z
   Vendor: yung kai
   Product Type: T-Shirt
   Availability: Available
@@ -216,7 +216,7 @@ your agent can transact everywhere.
     Availability: Available
     Price: $25.00 USD
 - [stay with the ocean tour tee - white](https://www.yungkai.com/products/stay-with-the-ocean-tour-tee-white): 100% US heavyweight cotton, pigment-dyed t-shirt in white
-  Updated: 2026-12-09T09:07:08Z
+  Updated: 2026-12-16T18:32:33Z
   Vendor: yung kai
   Product Type: T-Shirt
   Availability: Available
@@ -240,7 +240,7 @@ your agent can transact everywhere.
     Availability: Available
     Price: $30.00 USD
 - [stinky tee](https://www.yungkai.com/products/stinky-tee): 100% US heavyweight cotton, pigment-dyed t-shirt in salmon
-  Updated: 2026-12-11T03:10:57Z
+  Updated: 2026-12-18T19:38:57Z
   Vendor: yung kai
   Product Type: T-Shirt
   Availability: Available
@@ -264,7 +264,7 @@ your agent can transact everywhere.
     Availability: Available
     Price: $40.00 USD
 - [sketch ringer tee](https://www.yungkai.com/products/sketch-ringer-tee): 100% ring-spun cotton ringer t-shirt in white/navy
-  Updated: 2026-12-09T08:19:48Z
+  Updated: 2026-12-16T18:32:34Z
   Vendor: yung kai
   Product Type: T-Shirt
   Availability: Available
@@ -288,21 +288,21 @@ your agent can transact everywhere.
     Availability: Not Available
     Price: $40.00 USD
 - [sketch tote](https://www.yungkai.com/products/sketch-tote): 100% cotton tote bag in natural
-  Updated: 2026-12-06T00:15:16Z
+  Updated: 2026-12-16T18:32:34Z
   Vendor: yung kai
   Product Type: Tote
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0758/5854/2811/files/YGKI_0001_166983_1_307131_d.png?v=1771442545
   Price: $30.00 USD
 - [embroidered flower hat](https://www.yungkai.com/products/embroidered-flower-hat): 100% cotton twill baseball cap in navy with embroidered design
-  Updated: 2026-12-06T14:17:25Z
+  Updated: 2026-12-21T03:35:41Z
   Vendor: yung kai
   Product Type: Hat
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0758/5854/2811/files/YGKI_0004_166925_1_307040_d.png?v=1771449012
   Price: $35.00 USD
 - [logo tee](https://www.yungkai.com/products/logo-tee): 100% combed cotton t-shirt in cream with logo print
-  Updated: 2026-12-09T09:01:14Z
+  Updated: 2026-12-16T18:32:34Z
   Vendor: yung kai
   Product Type: T-Shirt
   Availability: Available
@@ -320,7 +320,7 @@ your agent can transact everywhere.
     Availability: Available
     Price: $40.00 USD
 - [stay with the ocean tour poster](https://www.yungkai.com/products/stay-with-the-ocean-tour-poster): 11x17" poster
-  Updated: 2026-12-09T06:46:05Z
+  Updated: 2026-12-21T03:35:46Z
   Vendor: yung kai
   Product Type: Poster
   Availability: Available
@@ -330,31 +330,31 @@ your agent can transact everywhere.
 ## Collections
 
 - [Home page](https://www.yungkai.com/collections/frontpage)
-  Updated: 2026-12-14T12:17:41Z
+  Updated: 2026-12-22T12:32:21Z
   Total Products: 19
 - [apparel](https://www.yungkai.com/collections/apparel)
-  Updated: 2026-12-14T12:17:41Z
+  Updated: 2026-12-22T12:32:21Z
   Total Products: 11
 - [accessories](https://www.yungkai.com/collections/accessories)
-  Updated: 2026-12-09T12:21:47Z
+  Updated: 2026-12-21T12:15:36Z
   Total Products: 6
 - [all](https://www.yungkai.com/collections/all)
-  Updated: 2026-12-14T12:17:41Z
-  Total Products: 22
+  Updated: 2026-12-22T12:32:21Z
+  Total Products: 21
 - [music](https://www.yungkai.com/collections/music)
-  Updated: 2026-12-01T16:04:14Z
+  Updated: 2026-12-16T17:10:20Z
   Total Products: 3
 - [$20.25](https://www.yungkai.com/collections/20-25)
-  Updated: 2026-07-08T20:31:48Z
+  Updated: 2026-12-16T17:10:20Z
   Total Products: 0
 - [2026 Tour Merch](https://www.yungkai.com/collections/2026-tour-merch)
-  Updated: 2026-12-14T12:17:41Z
+  Updated: 2026-12-22T12:32:21Z
   Total Products: 10
 - [](https://www.yungkai.com/collections/)
-  Updated: 2026-12-14T12:17:41Z
+  Updated: 2026-12-22T12:32:21Z
   Total Products: 4
 - [Build Your Own Bundle](https://www.yungkai.com/collections/build-your-own-bundle)
-  Updated: 2026-12-01T16:04:14Z
+  Updated: 2026-12-16T17:10:20Z
   Total Products: 1
 
 ## Store Pages
@@ -377,7 +377,7 @@ your agent can transact everywhere.
 - [Shipping Policy](https://www.yungkai.com/policies/shipping-policy)
   Updated: 2026-09-25T16:18:01Z
 - [Refund Policy](https://www.yungkai.com/policies/refund-policy)
-  Updated: 2026-06-18T21:49:31Z
+  Updated: 2026-12-15T20:33:58Z
 - [Terms of Service](https://www.yungkai.com/policies/terms-of-service)
   Updated: 2026-09-25T16:17:47Z
 - [Contact Information](https://www.yungkai.com/policies/contact-information)
