@@ -16,15 +16,15 @@ The technical centerpiece is a custom-engineered joint mechanism that allows the
 - Created At: 2025-05-06T13:37:57Z
 - Contact Email: contact@ringuhr.com
 - Address: Königstraße 27, 70173 Stuttgart, Germany
-- Updated At: 2026-12-15T00:40:35.356Z
+- Updated At: 2026-12-23T00:43:46.343Z
 
 ## Collections
 
 - [Die 104 Ringuhr Kollektion](https://cichart.com/collections/cichart-ringuhren): CICHART erschafft mit der 104 eine völlig neue Uhrenkategorie: Luxus-Ringuhren mit dem weltweit erste dreh- und kippbaren Ringuhrengehäuse. Jetzt entdecken.
-  Updated: 2026-11-01T12:48:33Z
+  Updated: 2026-12-19T11:05:56Z
   Total Products: 3
 - [StoreRank.ai All Products](https://cichart.com/collections/storerank-ai-all-products): - Ringuhr.com
-  Updated: 2026-11-01T12:48:33Z
+  Updated: 2026-12-17T00:21:09Z
   Total Products: 3
 
 ## Blogs
@@ -76,8 +76,8 @@ The technical centerpiece is a custom-engineered joint mechanism that allows the
   Updated: 2026-07-28T03:28:08Z
 - [Nutzungsbedingungen](https://cichart.com/pages/nutzungsbedingungen): NUTZUNGSBEDINGUNGEN 1. Einführung 1.1. Bitte lesen Sie diese Nutzungsbedingungen ("Nutzungsbedingungen") aufmerksam durch, bevor Sie diese Website ...
   Updated: 2026-07-28T03:28:17Z
-- [CICHART – Die Erfindung der Ringuhr 104](https://cichart.com/pages/ueber-uns): 
-  Updated: 2026-10-15T04:51:20Z
+- [Über CICHART – Wie die 104 im Schwarzwald entstand](https://cichart.com/pages/ueber-cichart): 
+  Updated: 2026-12-17T09:00:09Z
 - [Verkaufsbedingungen](https://cichart.com/pages/verkaufsbedingungen): Verkaufsbedingungen 1. Allgemeines 1.1. Dies sind die Verkaufsbedingungen der CICHART GmbH, Königstraße 27, 70173 Stuttgart, Deutschland (im Folgen...
   Updated: 2026-07-28T03:28:28Z
 - [Datenschutzerklärung](https://cichart.com/pages/datenschutzerklaerung): Datenschutzerklärung 1. Über diese Datenschutzerklärung 1.1. Dies ist die Datenschutzerklärung ("Erklärung") der CICHART GmbH, Königstraße 27, 7017...
@@ -88,8 +88,8 @@ The technical centerpiece is a custom-engineered joint mechanism that allows the
   Updated: 2026-07-28T03:28:04Z
 - [Garantieerklärung](https://cichart.com/pages/garantieerklaerung): Garantieerklärung Internationale Garantie — CICHART® Ringuhren I. Garantiegeber & Geltungsbereich CICHART® freut sich, dass Sie ein Modell seiner K...
   Updated: 2026-09-25T11:52:39Z
-- [Die 104 | Der Weg zur Ikone](https://cichart.com/pages/cichart-ringuhr): 
-  Updated: 2026-10-14T07:57:23Z
+- [CICHART 104 | Der Weg zur Ikone](https://cichart.com/pages/cichart-ringuhr): 
+  Updated: 2026-12-16T12:26:40Z
 - [Kontaktform Antwort](https://cichart.com/pages/de-kontaktform-antwort): Vielen Dank für Ihre unverbindliche Reservierung. Wir melden uns bei Ihnen , sobald die Uhren zum Verkauf stehen, damit Sie Ihre gewünschte Limited...
   Updated: 2026-07-28T03:28:12Z
 - [Geschichte der Ringuhr: Von der Renaissance bis zu CICHART](https://cichart.com/pages/die-geschichte-der-ringuhr): 
@@ -98,6 +98,10 @@ The technical centerpiece is a custom-engineered joint mechanism that allows the
   Updated: 2026-07-28T03:28:20Z
 - [HTML Sitemap](https://cichart.com/pages/html-sitemap): Products 104 - Black - Vorbestellen 104 - Türkis - Vorbestellen Collections CICHART Ringuhren Blogs News Blogs Posts CICHART – Zeit neu gedacht War...
   Updated: 2026-07-28T03:28:06Z
+- [Der Name CICHART – Herkunft und Bedeutung](https://cichart.com/pages/der-name-cichart): 
+  Updated: 2026-12-17T09:52:15Z
+- [Der Schwarzwald – Die Heimat von CICHART](https://cichart.com/pages/der-schwarzwald): 
+  Updated: 2026-12-17T11:19:19Z
 
 ## Policies
 
