@@ -6,7 +6,7 @@
 - Timezone: America/Los_Angeles
 - Created At: 2022-10-23T14:51:10Z
 - Contact Email: info@levarneilsonjewelry.com
-- Updated At: 2026-12-15T00:37:08.687Z
+- Updated At: 2026-12-23T00:36:11.861Z
 
 ## Products
 
@@ -116,8 +116,8 @@
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0666/1518/1633/files/716db626-2333-4e0d-a2b7-c4ef9673b05e.jpg?v=1783161526
     Price: $57.00 USD
-- [Cuban chain with diamond design exquisite fashion bracelet](https://levarjewelry.com/products/cuban-chain-with-diamond-design-exquisite-fashion-bracelet): This bracelet adopts a Cuban chain structure with diamond inlay design, presenting a unique style of exquisiteness and fashion. The chain links are full and stylish, the details are polished, and the overall shape is gorgeous but not ostentatious, suitable for wearers who pursue texture and fashion.0.8cm/0.31inMaterial: S925 Silver; DiamondDesign highlights:Cuban chain structure: The chain links are tight, and the lines are smooth, showing a strong and neat masculine temperament.Diamond decoration: The diamond design with partial embellishment enhances the overall refinement, enhances the visual level, and the details are more attentive.Fashion texture: Full luster, comfortable to wear, suitable for a variety of dressing styles, whether it is daily or occasional style, it can be easily controlled.Summary:This bracelet cleverly combines exquisite diamond inlay with tough structure, which not only retains the power of metal, but also adds fashionable light. It is an ideal choice to show taste and personality.
-  Updated: 2026-12-10T22:32:49Z
+- [Stone-Accented Cuban Link Bracelet | Le'Var](https://levarjewelry.com/products/cuban-chain-with-diamond-design-exquisite-fashion-bracelet): Discover Le'Var's 8 mm Cuban link bracelet with decorative stone accents. Includes a complimentary gift box. A bold finishing touch, alone or layered.
+  Updated: 2026-12-22T18:51:18Z
   Vendor: Le'Var
   Product Type: Bracelets
   Availability: Available
@@ -163,7 +163,7 @@
     Image: https://cdn.shopify.com/s/files/1/0666/1518/1633/files/b180440d-a18b-45ea-a66f-936ce3959f6d.jpg?v=1783161561
     Price: $201.01 USD
 - [Anemone Flower Moissanite Diamond Ring in S925 Sterling Silver | Le'Var Neilson](https://levarjewelry.com/products/s925-sterling-silver-anemone-flower-moissanite-diamond-ring): Material: S925 Sterling Silver, MoissaniteSize: 5US 6US 7US 8US 9USWeight: 5gThis S925 sterling silver lotus moissanite ring is inspired by the Eastern lotus flower, blending purity, elegance, and dazzling brilliance. The overall design is graceful yet powerful, showcasing a luxurious and meaningful high-end aesthetic.Design Highlights:🤍 S925 Sterling Silver MaterialCrafted from selected S925 sterling silver, the ring boasts a clear and warm luster, ensuring comfortable and hypoallergenic wear. It maintains its delicate texture even with daily use.💎 Dazzling Moissanite Center StoneThe ring features a high-quality moissanite stone, sparkling with brilliant fire and transparency, rivaling the brilliance of diamonds. It exhibits a captivating shimmer under different lighting conditions.🌸 Lotus Flower DesignThe ring setting is inspired by a blooming lotus flower, with layered petals that are three-dimensional and exquisite, symbolizing purity, resilience, and good wishes. This makes the ring not only beautiful but also rich in emotional meaning.✨ Luxurious, Elegant, and High-EndThe overall design combines romance and sophisticated aesthetics. The details are exquisite yet not overly complex. Wearing it on your finger enhances your complexion and elegance, making you look gentle and radiant.🎁 Versatile Wear · A Thoughtful ChoiceWhether for everyday wear, dates, anniversaries, or as a gift for a loved one or yourself, this ring is highly symbolic and collectible.This S925 sterling silver lotus moissanite ring interprets elegance and purity through the beauty of flowers and the brilliance of stones. It's a high-quality ring that is both romantic and timeless, ensuring that every time you wear it, you'll be surrounded by radiance and blessings.
-  Updated: 2026-12-10T22:32:49Z
+  Updated: 2026-12-16T01:18:53Z
   Vendor: Le'Var
   Product Type: Rings
   Availability: Available
@@ -209,7 +209,7 @@
     Image: https://cdn.shopify.com/s/files/1/0666/1518/1633/files/93f4bc14-17cd-4d79-8545-266602b7bb14.jpg?v=1783161576
     Price: $69.00 USD
 - [Moissanite Sunflower Ring in S925 Sterling Silver | Le'Var Neilson](https://levarjewelry.com/products/light-luxury-s925-sterling-silver-moissanite-sunflower-ring): Material: S925 Sterling Silver, MoissaniteSize: 5US 6US 7US 8US 9USWeight: 5gThis lightweight luxury S925 sterling silver moissanite sunflower ring is inspired by blooming sunflowers, cleverly combining dazzling moissanite with an elegant floral design. It symbolizes warmth, hope, and love, with an overall exquisite and radiant appearance, full of sophisticated romance.Design Highlights:💎 S925 Sterling Silver Material · Lightweight Luxury TextureMade of selected S925 sterling silver, the silver luster is clear and delicate, comfortable and skin-friendly to wear, and resistant to fading, showcasing a clean and high-end lightweight luxury style.✨ Moissanite Sunflower DesignThe main stone uses high-quality moissanite with brilliant fire and sparkle, surrounded by a petal-shaped setting design, like a blooming sunflower, reflecting light in layers, dazzling and eye-catching.🌸 Full of Symbolic MeaningThe sunflower symbolizes sunshine, hope, and unwavering love. Wearing it on your finger not only shines beautifully but also carries wonderful blessings and positive energy.🌟 Exquisite Three-Dimensional CraftsmanshipThe ring face has clear layers, the petals are three-dimensional and full, and the overall proportion is harmonious, making the diamond appear large without being ostentatious, combining elegance and presence.👗 Versatile and ElegantWhether for daily wear, dates, parties, or important occasions, it can easily become a highlight on your finger. It's elegant when worn alone and equally stunning when stacked with other rings.🎁 Suitable for Gifting or Personal UseRomantic and meaningful, it's perfect as a sophisticated gift for birthdays, anniversaries, proposals, or as a treat for yourself.This lightweight luxury S925 sterling silver moissanite sunflower ring interprets sophisticated romance with its dazzling brilliance and floral beauty, making every wear as radiant and captivating as sunshine.
-  Updated: 2026-12-10T22:32:49Z
+  Updated: 2026-12-16T01:20:35Z
   Vendor: Le'Var
   Product Type: Rings
   Availability: Available
@@ -449,13 +449,13 @@
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0666/1518/1633/files/f6cd3ea6-82db-48ca-9fab-40ac72449290.jpg?v=1783161622
     Price: $48.30 USD
-- [Moissanite Geometric Ring in 925 Sterling Silver | Le'Var](https://levarjewelry.com/products/1-carat-925-sterling-silver-moissanite-geometric-ring): Discover the Moissanite Geometric Ring at Le'Var Jewelry. Modern design, premium brilliance, 925 sterling silver. Shop levarjewelry.com.
-  Updated: 2026-12-10T22:32:51Z
+- [2 Carat Moissanite Pendant Necklace](https://levarjewelry.com/products/2-carat-moissanite-pendant-necklace): Pieces:1-piece Includes: A matching box. Moissanite jewelry over 0.3 carats includes a certificate of stone properties. A limited warranty is included; please contact us for any issues related to your purchase. Material: 925 sterling silver, Moissanite Carat weight: 2ct Care instructions: Avoid wearing during exercise, as sweat will react with the jewelry, producing silver chloride and copper sulfide, which can cause the jewelry to deteriorate and corrode over time. Imported Product Measurements (Measurements by inches) & Size Conversion Size Chain length One Size 15.7
+  Updated: 2026-12-20T14:48:06Z
   Vendor: Le'Var
-  Product Type: Rings
+  Product Type: Necklaces
   Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0666/1518/1633/files/09210fe4-1fbb-4e46-bc21-807693fe7b74-Max-Origin.webp?v=1777319391
-  Price: $89.55 USD
+  Image: https://cdn.shopify.com/s/files/1/0666/1518/1633/files/6d8cd698-2792-4b93-a47e-2640b4ffc51f-Max-Origin.webp?v=1777319270
+  Price: $78.99 USD
 - [1 Carat Moissanite Heart-Shaped Ring | Adjustable 925 Sterling Silver | Le'Var](https://levarjewelry.com/products/1-carat-moissanite-heart-shaped-ring): Shop our 1 carat moissanite heart-shaped ring in adjustable 925 sterling silver. Perfect romantic gift. Certificate included. Free shipping over $75.
   Updated: 2026-12-10T22:32:52Z
   Vendor: Le'Var
@@ -491,6 +491,13 @@
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0666/1518/1633/files/364402f4-e101-4d09-a852-51f3bf3f5929-Max-Origin.webp?v=1777319968
   Price: $71.22 USD
+- [1 Carat Moissanite Adjustable Ring in Sterling Silver](https://levarjewelry.com/products/1-carat-moissanite-925-sterling-silver-ring-4): Discover a 1 carat moissanite adjustable ring in 925 sterling silver. Includes a matching gift box, stone certificate, and limited warranty.
+  Updated: 2026-12-15T23:22:53Z
+  Vendor: Le'Var
+  Product Type: Rings
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0666/1518/1633/files/40b69300-17ce-4863-843d-28b1824fb79e-Max-Origin.webp?v=1777320085
+  Price: $107.20 USD
 - [1 Carat Moissanite 925 Sterling Silver Ring](https://levarjewelry.com/products/1-carat-moissanite-925-sterling-silver-ring-5): Pieces:1-piece Includes: A matching box, Moissanite jewelry over 0.3 carats includes a certificate of stone properties. Limited warranty included; please contact us for any issues related to your purchase. Adjustable: Adjustable Material: 925 sterling silver,Moissanite Carat weight:1ct Care instructions: Avoid wearing during exercise, as sweat will react with the jewelry to produce silver chloride and copper sulfide, which causes the jewelry to deteriorate and corrode over time. Imported Product Measurements (Measurements by inches) & Size Conversion Size Actual Width One Size 0.6
   Updated: 2026-12-10T22:32:59Z
   Vendor: Le'Var
@@ -2556,25 +2563,25 @@
   Updated: 2026-12-10T20:46:14Z
   Total Products: 7
 - [Necklaces](https://levarjewelry.com/collections/necklaces): Discover necklaces for men and women at Le'Var Neilson. Find your signature piece, refine your everyday look, or choose a meaningful gift.
-  Updated: 2026-12-11T15:07:56Z
-  Total Products: 265
+  Updated: 2026-12-22T06:51:15Z
+  Total Products: 269
 - [Rings](https://levarjewelry.com/collections/rings): Explore rings for men and women at Le'Var Neilson. Express your personal style, celebrate a connection, or find a meaningful gift.
-  Updated: 2026-12-14T11:44:49Z
-  Total Products: 211
+  Updated: 2026-12-20T07:56:27Z
+  Total Products: 216
 - [Bridal & Engagement Jewelry](https://levarjewelry.com/collections/bridal-engagement-jewelry): Explore bridal and engagement jewelry at Le'Var Neilson. Celebrate your commitment, honor your connection, and find a piece for your next chapter.
-  Updated: 2026-12-14T10:43:04Z
-  Total Products: 64
+  Updated: 2026-12-20T07:30:55Z
+  Total Products: 65
 - [Earrings](https://levarjewelry.com/collections/earrings): Explore earrings for men and women at Le'Var Neilson. Find your everyday finishing touch, express your personal style, or choose a meaningful gift.
-  Updated: 2026-12-10T20:46:14Z
+  Updated: 2026-12-17T10:24:19Z
   Total Products: 31
 - [Gift Cards](https://levarjewelry.com/collections/gift-cards): Give the gift of fine moissanite jewelry with a Le'Var Neilson Gift Card. Redeemable on any piece, delivered instantly, and never expires.
   Updated: 2026-12-10T20:46:14Z
   Total Products: 0
 - [Bracelets](https://levarjewelry.com/collections/bracelets-smart): Explore bracelets at Le'Var. Find your signature finishing touch, build a personal stack, or choose a meaningful gift.
-  Updated: 2026-12-10T20:46:14Z
-  Total Products: 76
+  Updated: 2026-12-22T06:51:14Z
+  Total Products: 77
 - [Women's Bracelets](https://levarjewelry.com/collections/womens-bracelets-smart): Explore women’s bracelets at Le’Var. Find your everyday finishing touch, build a personal stack, or choose a meaningful gift.
-  Updated: 2026-12-10T20:46:15Z
+  Updated: 2026-12-22T06:51:14Z
   Total Products: 17
 - [Photo Projection Jewelry](https://levarjewelry.com/collections/photo-projection-jewelry): Explore Le'Var photo projection jewelry for meaningful gifts inspired by cherished memories. See each piece for customization and photo-submission details.
   Updated: 2026-12-10T20:46:15Z
@@ -2589,31 +2596,31 @@
   Updated: 2026-12-10T20:46:15Z
   Total Products: 3
 - [Moissanite Gift Sets](https://levarjewelry.com/collections/moissanite-gift-sets): Shop curated moissanite gift sets at Le'Var Neilson. Rings, necklaces & earrings bundled for the perfect luxury jewelry gift.
-  Updated: 2026-12-10T20:46:15Z
-  Total Products: 1
+  Updated: 2026-12-17T09:35:48Z
+  Total Products: 2
 - [Moissanite Bridal Sets](https://levarjewelry.com/collections/moissanite-bridal-sets): Shop moissanite bridal jewelry sets at Le'Var Neilson. Curated rings, earrings & necklace pairings for your wedding day.
-  Updated: 2026-12-10T20:46:15Z
-  Total Products: 12
+  Updated: 2026-12-20T02:10:58Z
+  Total Products: 11
 - [Moissanite Everyday Stack](https://levarjewelry.com/collections/moissanite-everyday-stack): Shop moissanite everyday stack jewelry at Le'Var Neilson. Mix & match rings, bracelets, and necklaces for effortless daily luxury.
-  Updated: 2026-12-14T10:14:43Z
-  Total Products: 17
+  Updated: 2026-12-20T02:10:58Z
+  Total Products: 16
 - [Men's Necklaces](https://levarjewelry.com/collections/mens-necklaces): Shop premium men's necklaces at Le'Var — Cuban link chains, cross pendants, dragon designs & more. Bold jewelry for men who lead.
-  Updated: 2026-12-10T20:46:15Z
+  Updated: 2026-12-22T06:51:15Z
   Total Products: 35
 - [Men's Bracelets](https://levarjewelry.com/collections/mens-bracelets): Shop premium men's bracelets at Le'Var — Cuban link, dragon bone, snake bone & punk styles. Bold wrist jewelry for men who lead.
-  Updated: 2026-12-10T20:46:15Z
+  Updated: 2026-12-22T06:51:14Z
   Total Products: 13
 - [Men's Earrings](https://levarjewelry.com/collections/mens-earrings): Shop premium men's earrings at Le'Var — moissanite studs and sterling silver designs. Unisex styles, diamond-rivaling brilliance.
-  Updated: 2026-12-10T20:46:15Z
+  Updated: 2026-12-15T02:58:44Z
   Total Products: 6
 - [Women's Earrings](https://levarjewelry.com/collections/womens-earrings): Shop premium women's earrings at Le'Var — moissanite studs, drop earrings, hoops & custom designs in 925 sterling silver.
-  Updated: 2026-12-10T20:46:15Z
+  Updated: 2026-12-17T10:24:19Z
   Total Products: 13
 - [Personalized Jewelry](https://levarjewelry.com/collections/personalized-jewelry): Explore personalized jewelry at Le'Var Neilson. Celebrate your story or choose a meaningful gift. See each piece for available customization options.
   Updated: 2026-12-10T20:46:16Z
   Total Products: 197
 - [Women's Necklaces](https://levarjewelry.com/collections/womens-necklaces): Shop premium women's necklaces at Le'Var — moissanite pendants, diamond-cut chains & personalized pieces in sterling silver and gold.
-  Updated: 2026-12-11T15:07:56Z
+  Updated: 2026-12-18T04:46:14Z
   Total Products: 55
 - [Birthstone Jewelry](https://levarjewelry.com/collections/birthstone-jewelry): Explore birthstone jewelry at Le'Var for meaningful birthday gifts and personal style. See each piece for stone details, materials, and available options.
   Updated: 2026-12-10T20:46:16Z
@@ -2622,23 +2629,26 @@
   Updated: 2026-12-10T20:46:16Z
   Total Products: 4
 - [Men's Rings](https://levarjewelry.com/collections/mens-rings): Explore Le'Var men's rings, from sterling silver and moissanite designs to bold everyday styles made to stand apart.
-  Updated: 2026-12-10T20:46:16Z
+  Updated: 2026-12-20T08:22:03Z
   Total Products: 7
 - [Women's Rings](https://levarjewelry.com/collections/womens-rings): Explore Le'Var women's rings, from sterling silver and moissanite designs to refined everyday styles made to stand apart.
-  Updated: 2026-12-14T10:43:04Z
-  Total Products: 77
+  Updated: 2026-12-20T08:22:03Z
+  Total Products: 79
 - [Jewelry Sets](https://levarjewelry.com/collections/jewelry-sets): Shop coordinated jewelry sets from Le’Var, featuring polished finishes, symbolic details, and gift-worthy styles for effortless everyday elegance.
-  Updated: 2026-12-10T20:46:16Z
+  Updated: 2026-12-22T02:36:10Z
   Total Products: 8
 - [The Grand Occasion Collection by Le’Var](https://levarjewelry.com/collections/grand-occasion): Discover The Grand Occasion Collection by Le’Var. Statement jewelry for wedding celebrations, black-tie evenings, and unforgettable entrances.
-  Updated: 2026-12-10T20:46:16Z
+  Updated: 2026-12-16T11:04:56Z
   Total Products: 2
 - [Silverbene Collections](https://levarjewelry.com/collections/silverbene-collections)
-  Updated: 2026-12-14T11:44:49Z
-  Total Products: 103
+  Updated: 2026-12-20T11:52:10Z
+  Total Products: 106
 - [Art-shiney Collections](https://levarjewelry.com/collections/art-shiney-collections): Internal collection of Le’Var jewelry sourced through Artshiney, including personalized necklaces, rings, bracelets, earrings, and statement chains. Use this collection to organize supplier products and review listings in one place.
-  Updated: 2026-12-10T20:46:16Z
-  Total Products: 343
+  Updated: 2026-12-22T06:51:15Z
+  Total Products: 346
+- [Statement Jewelry](https://levarjewelry.com/collections/statement-jewelry): Explore Le'Var statement jewelry, featuring bold rings, chains, and bracelets with hip-hop-inspired style and standout shine.
+  Updated: 2026-12-22T06:51:14Z
+  Total Products: 14
 
 ## Blogs
 
@@ -2737,6 +2747,9 @@
   - [The Origin Stories of Famous Gemstones Through History](https://levarjewelry.com/blogs/news/the-origin-stories-of-famous-gemstones-through-history): The Origin Stories of Famous Gemstones Through History
     Updated: 2026-12-13T00:03:18Z
     Author: Le'Var Neilson Jewelry
+  - [Step-by-Step Tutorial: Designing a Ring with Custom Gemstone Placement](https://levarjewelry.com/blogs/news/step-by-step-tutorial-designing-a-ring-with-custom-gemstone-placement): Step-by-Step Tutorial: Designing a Ring with Custom Gemstone Placement
+    Updated: 2026-12-20T00:03:07Z
+    Author: Le'Var Neilson Jewelry
 
 ## Store Pages
 
@@ -2746,8 +2759,6 @@
   Updated: 2022-10-23T21:18:48Z
 - [About Us | Le'Var Neilson Jewelry](https://levarjewelry.com/pages/about-us-1): About Le'Var Neilson JewelrySome jewelry is worn. Ours is remembered.Le'Var Neilson Jewelry was founded on the belief that brilliance should never ...
   Updated: 2026-06-19T19:35:15Z
-- [ Empty Page](https://levarjewelry.com/pages/sca--empty-page)
-  Updated: 2022-12-16T06:28:55Z
 - [Community](https://levarjewelry.com/pages/join)
   Updated: 2023-05-31T04:40:17Z
 - [Jewelry Care](https://levarjewelry.com/pages/jewelry-care): 1. Each piece of jewelry should be stored individually to avoid scratching and sealed to avoid air contact. 2. Store jewelry in a clean, dry place ...
@@ -2758,14 +2769,14 @@
   Updated: 2025-08-22T07:17:57Z
 - [Terms of Service](https://levarjewelry.com/pages/terms-of-service): OVERVIEW This website is operated by Le'Var Neilson Jewelry. Throughout the site, the terms “we”, “us” and “our” refer to Le'Var Neilson Jewelry. L...
   Updated: 2023-08-20T18:00:09Z
-- [Shipping Policy](https://levarjewelry.com/pages/shipping-policy): At Le'Var, we aim to provide you with the best shipping options regardless of your location. We deliver within the United States. Rest assured that...
-  Updated: 2026-07-03T03:37:39Z
+- [Shipping Policy](https://levarjewelry.com/pages/shipping-policy): All Le'Var products are shipped or fulfilled by our suppliers. Shipping charges and destinations Shipping charges depend on the supplier fulfilling...
+  Updated: 2026-12-22T08:27:17Z
 - [Return And Refund Policy](https://levarjewelry.com/pages/return-and-refund-policy): 30-Day Return & Refund PolicyAt Le'Var Neilson, your satisfaction is our priority. We stand behind every piece we  and want you to love your je...
   Updated: 2026-06-24T00:17:25Z
 - [Payment Policy](https://levarjewelry.com/pages/payment-policy): We accept the following credit and debit cards: American Express Apple Pay Discover Meta Pay Google Pay Mastercard Visa Amazon Pay Diners Club Mast...
   Updated: 2023-08-21T11:32:44Z
 - [You can design this jewelry test](https://levarjewelry.com/pages/you-can-design-this-jewelry-test)
-  Updated: 2026-04-25T10:18:52Z
+  Updated: 2026-12-22T08:14:47Z
 - [Media Kit — Le'Var Neilson | Premium Moissanite Jewelry](https://levarjewelry.com/pages/media-kit): Le'Var Neilson Media KitThank you for your interest in partnering with Le'Var Neilson. We're a premium moissanite jewelry brand crafting timeless r...
   Updated: 2026-06-24T00:48:31Z
 - [Ring Size Guide | Le'Var Neilson](https://levarjewelry.com/pages/ring-size-guide): Ring Size GuideNot sure what size you wear? Use the chart below to find your perfect fit. For the most accurate measurement, measure the circumfere...
@@ -2778,11 +2789,11 @@
 ## Policies
 
 - [Privacy Policy](https://levarjewelry.com/policies/privacy-policy)
-  Updated: 2026-12-10T20:46:13Z
+  Updated: 2026-12-22T08:27:18Z
 - [Shipping Policy](https://levarjewelry.com/policies/shipping-policy)
-  Updated: 2026-07-05T01:48:30Z
+  Updated: 2026-12-22T08:26:18Z
 - [Refund Policy](https://levarjewelry.com/policies/refund-policy)
-  Updated: 2026-07-05T01:54:15Z
+  Updated: 2026-12-22T14:20:25Z
 - [Terms of Service](https://levarjewelry.com/policies/terms-of-service)
   Updated: 2026-07-05T01:55:30Z
 - [Contact Information](https://levarjewelry.com/policies/contact-information)
