@@ -6,7 +6,7 @@
 - Timezone: America/Chicago
 - Created At: 2014-08-11T19:42:15Z
 - Contact Email: emeloul@aol.com
-- Updated At: 2026-12-15T00:41:38.209Z
+- Updated At: 2026-12-23T00:40:02.825Z
 
 # Heat Equalizer
 
@@ -29,7 +29,7 @@ The website includes product usage information, warranty details, shipping polic
 ## Products
 
 - [Never burn your food again! Enhance Cooking Precision with the Heat Equalizer Heat Diffuser | Gas & Electric Stoves | heat diffuser for gas stove](https://heatequalizer.com/products/the-heat-equalizer-heat-diffuser-for-gas-stove-aluminum-copper-alloy-hot-plate-stove-burner-cover-ring-plate-cover): Never burn your food again! Revolutionize your cooking experience with the Heat Equalizer Heat Diffuser. Heat diffuser for gas stove, Achieve uniform heat distribution on both gas and electric stoves, ensuring every dish is perfection. Say goodbye to hot spots and hello to culinary precision. Upgrade your kitchen now!
-  Updated: 2026-12-10T20:52:42Z
+  Updated: 2026-12-22T10:23:06Z
   Vendor: Heat Equalizer
   Product Type: heat diffusers
   Availability: Available
@@ -106,15 +106,23 @@ The website includes product usage information, warranty details, shipping polic
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0612/4317/files/set.jpg?v=1782117528
     Price: $74.95 USD
-  - [Braiser Pan | Saute Pan / 10.25"](https://heatequalizer.com/products/the-heat-equalizer-heat-diffuser-for-gas-stove-aluminum-copper-alloy-hot-plate-stove-burner-cover-ring-plate-cover?variant=70230815277090)
+  - [Braiser Pan | Saute Pan / 10.25"  Cast Iron Braiser Pan](https://heatequalizer.com/products/the-heat-equalizer-heat-diffuser-for-gas-stove-aluminum-copper-alloy-hot-plate-stove-burner-cover-ring-plate-cover?variant=70230815277090)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0612/4317/files/173-10026.jpg?v=1793254090
     Price: $59.00 USD
+  - [Braiser Pan | Saute Pan / 12" Cast Iron Pan Black Nonstick Titanium](https://heatequalizer.com/products/the-heat-equalizer-heat-diffuser-for-gas-stove-aluminum-copper-alloy-hot-plate-stove-burner-cover-ring-plate-cover?variant=70781313679394)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0612/4317/files/61Iin4gJhqL._AC_SL1280.jpg?v=1797909758
+    Price: $79.00 USD
+  - [Braiser Pan | Saute Pan / 12" Cast Iron Pan White Enamel](https://heatequalizer.com/products/the-heat-equalizer-heat-diffuser-for-gas-stove-aluminum-copper-alloy-hot-plate-stove-burner-cover-ring-plate-cover?variant=70781313712162)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0612/4317/files/51EKyBf4SUL._AC_SL1500.jpg?v=1797910008
+    Price: $69.00 USD
 
 ## Collections
 
 - [Kitchen Essentials](https://heatequalizer.com/collections/kitchen-essentials): Never Burn Your Food Again! Transform your cooking experience with The Heat Equalizer Heat Diffuser for Gas Stove. Designed to distribute heat evenly, reduce hot spots, and prevent scorching, this premium diffuser enhances your culinary creations. Say goodbye to uneven cooking.
-  Updated: 2026-12-10T20:52:09Z
+  Updated: 2026-12-16T12:00:44Z
   Total Products: 4
 
 ## Blogs
@@ -128,7 +136,7 @@ The website includes product usage information, warranty details, shipping polic
     Author: seo analytics
     Tags: Cooking Accessories, Cookware Care, Electric Stove Cooking, Even Heat Distribution, Gas Stove Cooking, Heat Control, Heat Diffuser, Heat Diffuser Benefits, Heat Equalizer, Kitchen Essentials, Kitchenware Collection, Slow Cooking
   - [Stainless Steel Cookware & Benefits of a Heat Diffuser](https://heatequalizer.com/blogs/news/the-health-benefits-of-cooking-with-stainless-steel-kitchenware-and-advantages-of-using-a-copper-alloy-heat-equalizer-heat-diffuser-pan-heat-diffuser): Stainless Steel Cookware & Benefits of a Heat Diffuser
-    Updated: 2026-11-26T11:34:36Z
+    Updated: 2026-12-15T07:59:47Z
     Author: seo analytics
     Tags: Aluminum Cookware, Cooking Tips, Cookware Care, Copper Alloy Heat Diffuser, Even Heat Distribution, Heat Diffuser, Heat Diffuser for Gas Stove, Heat Equalizer, Kitchen Accessories, Stainless Steel Cookware
   - [The Heat Equalizer Benefits and Uses | Heat Equalizer](https://heatequalizer.com/blogs/news/the-heat-equalizer-wow-factor): The Heat Equalizer Benefits and Uses | Heat Equalizer
