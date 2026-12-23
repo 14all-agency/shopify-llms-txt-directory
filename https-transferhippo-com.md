@@ -8,7 +8,7 @@
 - Timezone: America/New_York
 - Created At: 2024-08-22T11:47:34Z
 - Contact Email: hello@transferhippo.com
-- Updated At: 2026-12-16T01:02:38.640Z
+- Updated At: 2026-12-23T01:07:50.734Z
 
 # Transfer Hippo
 
@@ -25,14 +25,14 @@ Official website: https://transferhippo.com
 ## Products
 
 - [DTF Auto Gang sheet Builder](https://transferhippo.com/products/dtf-gang-sheet-calculators): $5.99 per linear foot on 10–99 ft orders. Upload your designs and enter your sizes and quantities. The builder calculates your total and applies the right  automatically. No preset sheet sizes or order minimums. Rates vary by length; see your exact price in the builder before ordering.Build your gang sheet and see your exact price. Full Color Transfers On Gang Sheet No Setup Fees Fits Two 11" Wide Artwork No Minimum 24 - 48 Hour Production Free Shipping Over $100+ OEKO TEX  Supplies Used Soft Hand Feel Durable & Stretchable
-  Updated: 2026-12-15T22:48:52Z
+  Updated: 2026-12-22T19:01:03Z
   Vendor: Transfer Hippo
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0629/4424/7868/files/transfer_roll_mockup_homepage_v3.webp?v=1724735045
   Price: $0.01 USD
 - [24-inch DTF Film Roll – Wholesale](https://transferhippo.com/products/24-inch-dtf-film-roll-wholesale): 24-inch × 328-foot DTF transfer film roll. Wholesale pricing.
-  Updated: 2026-09-29T19:35:32Z
+  Updated: 2026-12-16T22:03:34Z
   Vendor: Transfer Hippo
   Product Type: DTF Film
   Availability: Available
@@ -42,10 +42,10 @@ Official website: https://transferhippo.com
 ## Collections
 
 - [Custom Heat Transfers](https://transferhippo.com/collections/home-custom-heat-transfers)
-  Updated: 2026-12-11T16:34:15Z
+  Updated: 2026-12-16T16:30:38Z
   Total Products: 2
 - [kixxl_rolling_canvas_products](https://transferhippo.com/collections/kixxl_rolling_canvas_products)
-  Updated: 2025-11-29T00:02:17Z
+  Updated: 2026-12-16T16:30:38Z
   Total Products: 0
 
 ## Blogs
