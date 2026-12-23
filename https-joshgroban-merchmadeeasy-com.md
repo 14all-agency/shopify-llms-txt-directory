@@ -6,47 +6,47 @@
 - Timezone: America/Chicago
 - Created At: 2025-04-03T15:48:07Z
 - Contact Email: support@merchmadeeasy.com
-- Updated At: 2026-12-16T00:24:35.934Z
+- Updated At: 2026-12-23T00:27:25.376Z
 
 ## Products
 
 - [Gems CD](https://joshgroban.merchmadeeasy.com/products/gems-cd): Josh Groban - the world’s most unmistakable voice. Presenting a collection of his most celebrated recordings on his new album, Gems.
-  Updated: 2026-12-10T21:58:56Z
+  Updated: 2026-12-16T23:10:59Z
   Vendor: Josh Groban
   Product Type: CD
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0637/5623/8925/files/JGGEMSCD.png?v=1745938256
   Price: $24.98 USD
 - [Harmony CD](https://joshgroban.merchmadeeasy.com/products/harmony-cd): Josh Groban - the world’s most unmistakable voice. Presenting a collection of his most celebrated recordings on his new album, Gems.
-  Updated: 2026-12-03T02:14:57Z
+  Updated: 2026-12-16T23:11:00Z
   Vendor: Josh Groban
   Product Type: CD
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0637/5623/8925/files/HARMONYCD.png?v=1744831437
   Price: $19.98 USD
 - [Bridges CD](https://joshgroban.merchmadeeasy.com/products/bridges-cd): Josh Groban - the world’s most unmistakable voice. Presenting a collection of his most celebrated recordings on his new album, Gems.
-  Updated: 2026-12-01T06:00:13Z
+  Updated: 2026-12-16T23:11:00Z
   Vendor: Josh Groban
   Product Type: CD
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0637/5623/8925/files/BRIDGESCD.png?v=1744831548
   Price: $19.98 USD
 - [Sweeney Todd: The Demon Barber Of Fleet Street CD](https://joshgroban.merchmadeeasy.com/products/sweeney-todd-the-demon-barber-of-fleet-street-cd): Josh Groban - the world’s most unmistakable voice. Presenting a collection of his most celebrated recordings on his new album, Gems.
-  Updated: 2026-12-01T06:00:14Z
+  Updated: 2026-12-16T23:11:01Z
   Vendor: Josh Groban
   Product Type: CD
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0637/5623/8925/files/SWEENEYTODDCD.png?v=1744832046
   Price: $24.98 USD
 - [Gems Keychain](https://joshgroban.merchmadeeasy.com/products/gems-keychain): Enamel Gems Keychain
-  Updated: 2026-12-09T05:21:36Z
+  Updated: 2026-12-16T23:11:01Z
   Vendor: Josh Groban
   Product Type: Accessories
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0637/5623/8925/files/JGKeychain.png?v=1745434460
   Price: $10.00 USD
 - [Gems Embroidered Crewneck](https://joshgroban.merchmadeeasy.com/products/gems-embroidered-crewneck): Silver embroidery on the front Premium crewneck in hunter green 100% cotton face Unisex
-  Updated: 2026-12-12T04:30:56Z
+  Updated: 2026-12-16T23:11:01Z
   Vendor: Josh Groban
   Product Type: Outerwear
   Availability: Available
@@ -70,7 +70,7 @@
     Availability: Not Available
     Price: $60.00 USD
 - [Josh Groban Piano Tee | Official Josh Groban Store](https://joshgroban.merchmadeeasy.com/products/josh-groban-piano-tee): Illustrative piano graphic on the front Shortsleeve tee in White 100% ringspun cotton Unisex
-  Updated: 2026-12-12T16:10:26Z
+  Updated: 2026-12-16T23:11:02Z
   Vendor: Josh Groban
   Product Type: T-Shirt
   Availability: Available
@@ -94,7 +94,7 @@
     Availability: Available
     Price: $40.00 USD
 - [Josh Groban Vintage Photo Tee | Official Josh Groban Store](https://joshgroban.merchmadeeasy.com/products/josh-groban-vintage-photo-tee): Vintage style photo of Josh on the front Shortsleeve tee in Sand 100% ringspun cotton Unisex
-  Updated: 2026-12-01T06:00:16Z
+  Updated: 2026-12-16T23:11:02Z
   Vendor: Josh Groban
   Product Type: T-Shirt
   Availability: Available
@@ -118,7 +118,7 @@
     Availability: Available
     Price: $40.00 USD
 - [JG Embroidered Hat](https://joshgroban.merchmadeeasy.com/products/jg-embroidered-hat-navy): Embroidered JG emblem on the front Baseball style hat in royal blue, maroon or black 100% cotton Self-fabric slide closure
-  Updated: 2026-12-12T04:30:56Z
+  Updated: 2026-12-16T23:11:03Z
   Vendor: Josh Groban
   Product Type: Hat
   Availability: Available
@@ -136,90 +136,90 @@
     Image: https://cdn.shopify.com/s/files/1/0637/5623/8925/files/JGHatBlack_f0093274-2765-4ee1-ac9b-caad203fde35.png?v=1779125049
     Price: $35.00 USD
 - [Gems Photo Tee](https://joshgroban.merchmadeeasy.com/products/vegas-photo-tee): Josh Groban Photo Tee Limited Edition design for Vegas 2025 100% ringspun cotton tee in black Unisex
-  Updated: 2026-12-08T21:31:21Z
+  Updated: 2026-12-21T06:01:03Z
   Vendor: Josh Groban
   Product Type: T-Shirt
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0637/5623/8925/files/JGPhotoTeeBlack.png?v=1773260915
   - [S](https://joshgroban.merchmadeeasy.com/products/vegas-photo-tee?variant=41828854661197)
     Availability: Not Available
-    Price: $35.00 USD
+    Price: $20.26 USD
   - [M](https://joshgroban.merchmadeeasy.com/products/vegas-photo-tee?variant=41828854693965)
     Availability: Available
-    Price: $35.00 USD
+    Price: $20.26 USD
   - [L](https://joshgroban.merchmadeeasy.com/products/vegas-photo-tee?variant=41828854726733)
     Availability: Available
-    Price: $35.00 USD
+    Price: $20.26 USD
   - [XL](https://joshgroban.merchmadeeasy.com/products/vegas-photo-tee?variant=41828854759501)
     Availability: Not Available
-    Price: $35.00 USD
+    Price: $20.26 USD
   - [2XL](https://joshgroban.merchmadeeasy.com/products/vegas-photo-tee?variant=41828854792269)
     Availability: Not Available
-    Price: $35.00 USD
+    Price: $20.26 USD
   - [3XL](https://joshgroban.merchmadeeasy.com/products/vegas-photo-tee?variant=41828855906381)
     Availability: Not Available
-    Price: $35.00 USD
+    Price: $20.26 USD
 - [Las Vegas Tee | Official Josh Groban Merch](https://joshgroban.merchmadeeasy.com/products/vegas-photo-tee-copy): Las Vegas graphic with Josh Groban photo on the front Limited edition design for Vegas 2025 100% ringspun cotton tee in Navy Unisex
-  Updated: 2026-12-08T21:31:22Z
+  Updated: 2026-12-22T18:16:46Z
   Vendor: Josh Groban
   Product Type: T-Shirt
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0637/5623/8925/files/JGVegasTeeNavy.png?v=1773260890
   - [S](https://joshgroban.merchmadeeasy.com/products/vegas-photo-tee-copy?variant=41828856037453)
     Availability: Not Available
-    Price: $35.00 USD
+    Price: $20.26 USD
   - [M](https://joshgroban.merchmadeeasy.com/products/vegas-photo-tee-copy?variant=41828856070221)
     Availability: Available
-    Price: $35.00 USD
+    Price: $20.26 USD
   - [L](https://joshgroban.merchmadeeasy.com/products/vegas-photo-tee-copy?variant=41828856102989)
     Availability: Available
-    Price: $35.00 USD
+    Price: $20.26 USD
   - [XL](https://joshgroban.merchmadeeasy.com/products/vegas-photo-tee-copy?variant=41828856135757)
     Availability: Not Available
-    Price: $35.00 USD
+    Price: $20.26 USD
   - [2XL](https://joshgroban.merchmadeeasy.com/products/vegas-photo-tee-copy?variant=41828856168525)
     Availability: Available
-    Price: $35.00 USD
+    Price: $20.26 USD
   - [3XL](https://joshgroban.merchmadeeasy.com/products/vegas-photo-tee-copy?variant=41828856201293)
     Availability: Available
-    Price: $35.00 USD
+    Price: $20.26 USD
 - [Las Vegas Poster](https://joshgroban.merchmadeeasy.com/products/las-vegas-poster): Poster from Josh Groban's Las Vegas appearance Limited run 11 x 17 in.
-  Updated: 2026-12-12T22:37:41Z
+  Updated: 2026-12-16T23:11:04Z
   Vendor: Josh Groban
   Product Type: Poster
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0637/5623/8925/files/JGLAsVegasPoster.png?v=1748551985
   Price: $18.00 USD
 - [SIGNED Hollywood Bowl Poster](https://joshgroban.merchmadeeasy.com/products/hollywood-bowl-poster): In collaboration with artist Kii Arens SIGNED by Josh Groban and designer Kii Arens Poster from Josh Groban's Hollywood Bowl performance Limited run of 250 18" X 24" Archival Pigment Print
-  Updated: 2026-12-01T06:01:05Z
+  Updated: 2026-12-16T23:11:04Z
   Vendor: Josh Groban
   Product Type: Poster
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0637/5623/8925/files/JG-HWB-Poster-Signed.png?v=1758750823
   Price: $50.00 USD
 - [CINEMATIC Vinyl](https://joshgroban.merchmadeeasy.com/products/cinematic-vinyl): Josh Groban - the world’s most unmistakable voice. Presenting a collection of his most celebrated recordings on his new album, Gems.
-  Updated: 2026-12-12T17:25:46Z
+  Updated: 2026-12-20T01:30:48Z
   Vendor: Josh Groban
   Product Type: Vinyl
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0637/5623/8925/files/JGCinematicVinyl_21956456-5edf-4bc3-9970-bba6e8b05fd0.png?v=1773072255
   Price: $29.98 USD
 - [CINEMATIC Photobook CD](https://joshgroban.merchmadeeasy.com/products/cinematic-photobook-cd): Josh Groban - the world’s most unmistakable voice. Presenting a collection of his most celebrated recordings on his new album, Gems.
-  Updated: 2026-12-14T01:53:16Z
+  Updated: 2026-12-16T23:11:05Z
   Vendor: Josh Groban
   Product Type: CD
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0637/5623/8925/files/JG-Photobook-Spread-Final.png?v=1773254131
   Price: $39.98 USD
 - [CINEMATIC CD](https://joshgroban.merchmadeeasy.com/products/cinematic-cd): Josh Groban - the world’s most unmistakable voice. Presenting a collection of his most celebrated recordings on his new album, Gems.
-  Updated: 2026-12-15T04:17:12Z
+  Updated: 2026-12-16T23:11:05Z
   Vendor: Josh Groban
   Product Type: CD
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0637/5623/8925/files/JGCinematicCD_bba47ca3-7e64-41fb-9232-5bc5da44b789.png?v=1773074010
   Price: $14.98 USD
 - [CINEMATIC Tee](https://joshgroban.merchmadeeasy.com/products/cinematic-tee): Cinematic album photo tee Inspired by vintage film reels 100% cotton tee in charcoal Unisex
-  Updated: 2026-12-01T06:00:20Z
+  Updated: 2026-12-21T19:32:15Z
   Vendor: Josh Groban
   Product Type: T-Shirt
   Availability: Available
@@ -243,21 +243,21 @@
     Availability: Not Available
     Price: $40.00 USD
 - [CINEMATIC Hat](https://joshgroban.merchmadeeasy.com/products/cinematic-hat): Embroidered Cinematic emblem and album name on the front Baseball style hat in grey 100% cotton Self-fabric slide closure
-  Updated: 2026-12-01T06:00:20Z
+  Updated: 2026-12-16T23:11:06Z
   Vendor: Josh Groban
   Product Type: Hat
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0637/5623/8925/files/Cinematic-Hat_500ec8fd-efed-48cf-af0e-481034b0d732.png?v=1773164960
   Price: $35.00 USD
 - [CINEMATIC Bookmark](https://joshgroban.merchmadeeasy.com/products/cinematic-bookmark): Film reel inspired paper bookmark
-  Updated: 2026-12-15T19:27:35Z
+  Updated: 2026-12-16T23:11:06Z
   Vendor: Josh Groban
   Product Type: Accessories
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0637/5623/8925/files/BookMark_373cce70-56da-4928-9685-1c7d4aa736b3.png?v=1773165023
   Price: $10.00 USD
 - [CINEMATIC Crewneck](https://joshgroban.merchmadeeasy.com/products/cinematic-crewneck): CINEMATIC album photo sweatshirt Inspired by vintage film reels 100% cotton face Unisex SIZE CHART
-  Updated: 2026-12-01T06:01:06Z
+  Updated: 2026-12-16T23:11:07Z
   Vendor: Josh Groban
   Product Type: Outerwear
   Availability: Available
@@ -281,90 +281,90 @@
     Availability: Not Available
     Price: $65.00 USD
 - [CINEMATIC Digital Download](https://joshgroban.merchmadeeasy.com/products/cinematic-digital-download): Your digital download file will be emailed to you Josh Groban presents CINEMATIC An album of the world’s most iconic movie songs—at last matched with Josh Groban's extraordinary voice. From Oscar-winning themes like “Can You Feel The Love Tonight” (The Lion King) and “Skyfall” (James Bond) to timeless classics including “Moon River” (Breakfast at Tiffany's), “As Time Goes By" (Casablanca), and “When You Wish Upon a Star” (Pinocchio) plus a heartfelt new rendition of “Stand By Me”. Tracklist: As Time Goes By Skyfall Brucia La Terra Can You Feel The Love Tonight (featuring The Gay Men’s Chorus of Los Angeles) When You Wish Upon A Star Unchained Melody (with Jennifer Hudson) Remember Me Moon River (featuring Jack Groban) Against All Odds (Take A Look At Me Now) Stand By Me
-  Updated: 2026-12-09T12:21:57Z
+  Updated: 2026-12-21T18:27:50Z
   Vendor: Josh Groban
   Product Type: Digital Download
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0637/5623/8925/files/Cinematic-Digital_78d1908c-4976-488c-a8a1-b116f4d928f4.png?v=1773694659
   Price: $9.98 USD
 - [Closer CD](https://joshgroban.merchmadeeasy.com/products/closer-cd): Josh Groban - the world’s most unmistakable voice. Presenting a collection of his most celebrated recordings on his new album, Gems.
-  Updated: 2026-12-03T02:14:55Z
+  Updated: 2026-12-16T23:11:08Z
   Vendor: Josh Groban
   Product Type: CD
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0637/5623/8925/files/JGCloserCD.png?v=1773374486
   Price: $14.98 USD
 - [Josh Groban CD](https://joshgroban.merchmadeeasy.com/products/josh-groban-cd): Josh Groban - the world’s most unmistakable voice. Presenting a collection of his most celebrated recordings on his new album, Gems.
-  Updated: 2026-12-01T06:00:15Z
+  Updated: 2026-12-16T23:11:08Z
   Vendor: Josh Groban
   Product Type: CD
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0637/5623/8925/files/JGCD.png?v=1773411208
   Price: $14.98 USD
 - [Stages CD](https://joshgroban.merchmadeeasy.com/products/stages-cd): Josh Groban - the world’s most unmistakable voice. Presenting a collection of his most celebrated recordings on his new album, Gems.
-  Updated: 2026-12-01T06:00:16Z
+  Updated: 2026-12-16T23:11:08Z
   Vendor: Josh Groban
   Product Type: CD
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0637/5623/8925/files/JGStagesCD.png?v=1773411299
   Price: $14.98 USD
 - [Awake CD](https://joshgroban.merchmadeeasy.com/products/awake-cd): Josh Groban - the world’s most unmistakable voice. Presenting a collection of his most celebrated recordings on his new album, Gems.
-  Updated: 2026-12-01T06:00:17Z
+  Updated: 2026-12-16T23:11:09Z
   Vendor: Josh Groban
   Product Type: CD
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0637/5623/8925/files/JGAwakeCD.png?v=1773411505
   Price: $14.98 USD
 - [Charcoal Cinematic Reel Tee](https://joshgroban.merchmadeeasy.com/products/charcoal-cinematic-reel-tee): Cinematic album photo tee Inspired by vintage film reels 100% cotton tee in charcoal Unisex
-  Updated: 2026-12-08T21:31:07Z
+  Updated: 2026-12-22T15:09:16Z
   Vendor: Josh Groban
   Product Type: T-Shirt
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0637/5623/8925/files/JG_Mockup_0003_Charcoal-Cinematic-Reel-Tee.png?v=1779302116
   - [S](https://joshgroban.merchmadeeasy.com/products/charcoal-cinematic-reel-tee?variant=43016056438861)
     Availability: Available
-    Price: $40.00 USD
+    Price: $20.26 USD
   - [M](https://joshgroban.merchmadeeasy.com/products/charcoal-cinematic-reel-tee?variant=43016056471629)
     Availability: Available
-    Price: $40.00 USD
+    Price: $20.26 USD
   - [L](https://joshgroban.merchmadeeasy.com/products/charcoal-cinematic-reel-tee?variant=43016056504397)
     Availability: Available
-    Price: $40.00 USD
+    Price: $20.26 USD
   - [XL](https://joshgroban.merchmadeeasy.com/products/charcoal-cinematic-reel-tee?variant=43016056537165)
     Availability: Available
-    Price: $40.00 USD
+    Price: $20.26 USD
   - [2XL](https://joshgroban.merchmadeeasy.com/products/charcoal-cinematic-reel-tee?variant=43016056569933)
     Availability: Available
-    Price: $40.00 USD
+    Price: $20.26 USD
   - [3XL](https://joshgroban.merchmadeeasy.com/products/charcoal-cinematic-reel-tee?variant=43016056602701)
     Availability: Available
-    Price: $40.00 USD
+    Price: $20.26 USD
 - [2026 Live On Tour Tee](https://joshgroban.merchmadeeasy.com/products/2026-live-on-tour-tee): Cinematic album photo tee Inspired by vintage film reels 100% cotton tee in charcoal Unisex
-  Updated: 2026-12-08T21:31:08Z
+  Updated: 2026-12-21T18:57:11Z
   Vendor: Josh Groban
   Product Type: T-Shirt
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0637/5623/8925/files/JG_Mockup_0006_Black-2026-Admat-Tour-Tee.png?v=1779302403
   - [S](https://joshgroban.merchmadeeasy.com/products/2026-live-on-tour-tee?variant=43016057815117)
     Availability: Not Available
-    Price: $40.00 USD
+    Price: $20.26 USD
   - [M](https://joshgroban.merchmadeeasy.com/products/2026-live-on-tour-tee?variant=43016057847885)
     Availability: Not Available
-    Price: $40.00 USD
+    Price: $20.26 USD
   - [L](https://joshgroban.merchmadeeasy.com/products/2026-live-on-tour-tee?variant=43016057880653)
     Availability: Available
-    Price: $40.00 USD
+    Price: $20.26 USD
   - [XL](https://joshgroban.merchmadeeasy.com/products/2026-live-on-tour-tee?variant=43016057913421)
     Availability: Not Available
-    Price: $40.00 USD
+    Price: $20.26 USD
   - [2XL](https://joshgroban.merchmadeeasy.com/products/2026-live-on-tour-tee?variant=43016057946189)
     Availability: Not Available
-    Price: $40.00 USD
+    Price: $20.26 USD
   - [3XL](https://joshgroban.merchmadeeasy.com/products/2026-live-on-tour-tee?variant=43016057978957)
     Availability: Not Available
-    Price: $40.00 USD
+    Price: $20.26 USD
 - [Josh Groban Ladies Vintage Photo Tee | Official Josh Groban Store](https://joshgroban.merchmadeeasy.com/products/natural-ladies-photo-tee): Vintage style photo of Josh on the front Shortsleeve tee in Sand 100% ringspun cotton Unisex
-  Updated: 2026-12-07T18:08:26Z
+  Updated: 2026-12-16T23:11:09Z
   Vendor: Josh Groban
   Product Type: T-Shirt
   Availability: Available
@@ -385,14 +385,14 @@
     Availability: Available
     Price: $40.00 USD
 - [Cinematic Reel Tote Bag](https://joshgroban.merchmadeeasy.com/products/cinematic-reel-tote-bag): CINEMATIC album graphic with the track list on the front Inspired by vintage film reels Black canvas tote
-  Updated: 2026-12-04T17:19:46Z
+  Updated: 2026-12-16T23:11:10Z
   Vendor: Josh Groban
   Product Type: Tote
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0637/5623/8925/files/JG_Mockup_0000_Black-Cinematic-Reel-Tote-Bag.png?v=1779304958
   Price: $20.00 USD
 - [Josh Groban Piano Tee | Official Josh Groban Store](https://joshgroban.merchmadeeasy.com/products/black-piano-tee): Illustrative piano graphic on the front Shortsleeve tee in Black 100% ringspun cotton Unisex
-  Updated: 2026-12-15T19:27:46Z
+  Updated: 2026-12-16T23:11:10Z
   Vendor: Josh Groban
   Product Type: T-Shirt
   Availability: Available
@@ -416,7 +416,7 @@
     Availability: Available
     Price: $40.00 USD
 - [CINEMATIC Crewneck - Black](https://joshgroban.merchmadeeasy.com/products/cinematic-crewneck-black): CINEMATIC album photo sweatshirt Inspired by vintage film reels 100% cotton face Unisex SIZE CHART
-  Updated: 2026-12-12T20:32:27Z
+  Updated: 2026-12-16T23:11:10Z
   Vendor: Josh Groban
   Product Type: Outerwear
   Availability: Available
@@ -440,90 +440,90 @@
     Availability: Available
     Price: $60.00 USD
 - [Live On Tour Program](https://joshgroban.merchmadeeasy.com/products/live-on-tour-program): Program from the Live On Tour run with Jennifer Hudson Filled with photos and a special note from Josh
-  Updated: 2026-12-14T22:34:26Z
+  Updated: 2026-12-22T22:20:58Z
   Vendor: Josh Groban
   Product Type: Accessories
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0637/5623/8925/files/JGTourProgramtransparent.gif?v=1784218773
   Price: $30.00 USD
 - [2026 World Tour Tee](https://joshgroban.merchmadeeasy.com/products/2026-world-tour-tee): Cinematic album photo tee Inspired by vintage film reels 100% cotton tee in charcoal Unisex
-  Updated: 2026-12-11T10:16:45Z
+  Updated: 2026-12-21T06:01:08Z
   Vendor: Josh Groban
   Product Type: T-Shirt
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0637/5623/8925/files/Mockup_0007_JG-2026-World-Tour-Tee.png?v=1792081026
   - [S](https://joshgroban.merchmadeeasy.com/products/2026-world-tour-tee?variant=67703345479757)
     Availability: Available
-    Price: $40.00 USD
+    Price: $20.26 USD
   - [M](https://joshgroban.merchmadeeasy.com/products/2026-world-tour-tee?variant=67703345512525)
     Availability: Available
-    Price: $40.00 USD
+    Price: $20.26 USD
   - [L](https://joshgroban.merchmadeeasy.com/products/2026-world-tour-tee?variant=67703345545293)
     Availability: Available
-    Price: $40.00 USD
+    Price: $20.26 USD
   - [XL](https://joshgroban.merchmadeeasy.com/products/2026-world-tour-tee?variant=67703345578061)
     Availability: Available
-    Price: $40.00 USD
+    Price: $20.26 USD
   - [2XL](https://joshgroban.merchmadeeasy.com/products/2026-world-tour-tee?variant=67703345610829)
     Availability: Available
-    Price: $40.00 USD
+    Price: $20.26 USD
 - [Stage Screen Symphony Tour Tee](https://joshgroban.merchmadeeasy.com/products/stage-screen-symphony-tour-tee): Cinematic album photo tee Inspired by vintage film reels 100% cotton tee in charcoal Unisex
-  Updated: 2026-12-08T23:01:41Z
+  Updated: 2026-12-22T15:09:16Z
   Vendor: Josh Groban
   Product Type: T-Shirt
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0637/5623/8925/files/Mockup_0004_JG-2026-Tour-Tee.png?v=1792081220
   - [S](https://joshgroban.merchmadeeasy.com/products/stage-screen-symphony-tour-tee?variant=67703353475149)
     Availability: Available
-    Price: $40.00 USD
+    Price: $20.26 USD
   - [M](https://joshgroban.merchmadeeasy.com/products/stage-screen-symphony-tour-tee?variant=67703353507917)
     Availability: Not Available
-    Price: $40.00 USD
+    Price: $20.26 USD
   - [L](https://joshgroban.merchmadeeasy.com/products/stage-screen-symphony-tour-tee?variant=67703353540685)
     Availability: Available
-    Price: $40.00 USD
+    Price: $20.26 USD
   - [XL](https://joshgroban.merchmadeeasy.com/products/stage-screen-symphony-tour-tee?variant=67703353573453)
     Availability: Not Available
-    Price: $40.00 USD
+    Price: $20.26 USD
   - [2XL](https://joshgroban.merchmadeeasy.com/products/stage-screen-symphony-tour-tee?variant=67703353606221)
     Availability: Available
-    Price: $40.00 USD
+    Price: $20.26 USD
   - [3XL](https://joshgroban.merchmadeeasy.com/products/stage-screen-symphony-tour-tee?variant=68254518640717)
     Availability: Available
-    Price: $40.00 USD
+    Price: $20.26 USD
 - [Las Vegas Tee | Official Josh Groban Merch](https://joshgroban.merchmadeeasy.com/products/las-vegas-gems-tee): Las Vegas graphic with Josh Groban photo on the front Limited edition design for Vegas 2026 shows 100% ringspun cotton tee in Black Unisex
-  Updated: 2026-12-10T15:46:29Z
+  Updated: 2026-12-22T15:09:17Z
   Vendor: Josh Groban
   Product Type: T-Shirt
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0637/5623/8925/files/Mockup_0003_JG-Las-Vegas-2026-Tee.png?v=1792081421
   - [S](https://joshgroban.merchmadeeasy.com/products/las-vegas-gems-tee?variant=67703361503309)
     Availability: Available
-    Price: $40.00 USD
+    Price: $20.26 USD
   - [M](https://joshgroban.merchmadeeasy.com/products/las-vegas-gems-tee?variant=67703361536077)
     Availability: Available
-    Price: $40.00 USD
+    Price: $20.26 USD
   - [L](https://joshgroban.merchmadeeasy.com/products/las-vegas-gems-tee?variant=67703361568845)
     Availability: Available
-    Price: $40.00 USD
+    Price: $20.26 USD
   - [XL](https://joshgroban.merchmadeeasy.com/products/las-vegas-gems-tee?variant=67703361601613)
     Availability: Available
-    Price: $40.00 USD
+    Price: $20.26 USD
   - [2XL](https://joshgroban.merchmadeeasy.com/products/las-vegas-gems-tee?variant=67703361634381)
     Availability: Available
-    Price: $40.00 USD
+    Price: $20.26 USD
   - [3XL](https://joshgroban.merchmadeeasy.com/products/las-vegas-gems-tee?variant=67703361667149)
     Availability: Available
-    Price: $40.00 USD
+    Price: $20.26 USD
 - [Noel Deluxe Edition CD](https://joshgroban.merchmadeeasy.com/products/noel-cd): Josh Groban - the world’s most unmistakable voice. Presenting a collection of his most celebrated recordings on his new album, Gems.
-  Updated: 2026-12-12T04:30:56Z
+  Updated: 2026-12-16T23:11:12Z
   Vendor: Josh Groban
   Product Type: CD
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0637/5623/8925/files/Mockup_0003_NoelCD.png?v=1794844032
   Price: $25.98 USD
 - [Noel 2LP Vinyl](https://joshgroban.merchmadeeasy.com/products/noel-deluxe-edition-2lp-vinyl): Josh Groban - the world’s most unmistakable voice. Presenting a collection of his most celebrated recordings on his new album, Gems.
-  Updated: 2026-12-13T17:35:43Z
+  Updated: 2026-12-19T18:58:47Z
   Vendor: Josh Groban
   Product Type: Vinyl
   Availability: Available
@@ -533,64 +533,64 @@
 ## Collections
 
 - [Home page](https://joshgroban.merchmadeeasy.com/collections/frontpage)
-  Updated: 2026-12-15T12:16:27Z
+  Updated: 2026-12-20T12:11:39Z
   Total Products: 21
 - [Apparel](https://joshgroban.merchmadeeasy.com/collections/apparel)
-  Updated: 2026-12-13T12:10:39Z
+  Updated: 2026-12-22T12:13:17Z
   Total Products: 19
 - [Accessories](https://joshgroban.merchmadeeasy.com/collections/accessories)
-  Updated: 2026-12-15T12:16:27Z
+  Updated: 2026-12-16T16:09:31Z
   Total Products: 16
 - [All](https://joshgroban.merchmadeeasy.com/collections/all)
-  Updated: 2026-12-15T12:16:27Z
-  Total Products: 56
+  Updated: 2026-12-22T12:13:17Z
+  Total Products: 55
 - [Music](https://joshgroban.merchmadeeasy.com/collections/music)
-  Updated: 2026-12-15T12:16:27Z
+  Updated: 2026-12-22T12:13:17Z
   Total Products: 24
 - [Gems](https://joshgroban.merchmadeeasy.com/collections/gems)
-  Updated: 2026-12-13T12:10:39Z
+  Updated: 2026-12-16T16:09:31Z
   Total Products: 7
 - [EasyGift All Products](https://joshgroban.merchmadeeasy.com/collections/easygift-all-products): EasyGift all products collection
-  Updated: 2026-12-15T12:16:27Z
+  Updated: 2026-12-22T12:13:17Z
   Total Products: 56
 - [Hats](https://joshgroban.merchmadeeasy.com/collections/hats)
-  Updated: 2025-04-29T16:51:02Z
+  Updated: 2026-12-16T16:09:32Z
   Total Products: 0
 - [Las Vegas Collection](https://joshgroban.merchmadeeasy.com/collections/las-vegas-collection)
-  Updated: 2026-12-13T12:10:39Z
+  Updated: 2026-12-21T06:01:11Z
   Total Products: 5
 - [New Arrivals](https://joshgroban.merchmadeeasy.com/collections/new-arrivals)
-  Updated: 2026-12-15T12:16:27Z
+  Updated: 2026-12-22T12:13:17Z
   Total Products: 30
 - [All excluding new media](https://joshgroban.merchmadeeasy.com/collections/all-except-new-media)
-  Updated: 2026-12-15T12:16:27Z
-  Total Products: 51
+  Updated: 2026-12-22T12:13:17Z
+  Total Products: 50
 - [Event Merch](https://joshgroban.merchmadeeasy.com/collections/event-merch)
-  Updated: 2026-12-13T12:10:39Z
+  Updated: 2026-12-21T06:01:11Z
   Total Products: 7
 - [CINEMATIC](https://joshgroban.merchmadeeasy.com/collections/cinematic)
-  Updated: 2026-12-15T12:16:27Z
+  Updated: 2026-12-22T12:13:17Z
   Total Products: 16
 - [Live On Tour](https://joshgroban.merchmadeeasy.com/collections/live-on-tour)
-  Updated: 2026-12-15T12:16:27Z
+  Updated: 2026-12-22T12:13:17Z
   Total Products: 16
 - [$10 Collection](https://joshgroban.merchmadeeasy.com/collections/10)
-  Updated: 2026-12-15T12:16:27Z
+  Updated: 2026-12-16T16:09:35Z
   Total Products: 8
 - [$20 Collection](https://joshgroban.merchmadeeasy.com/collections/20)
-  Updated: 2026-12-15T12:16:27Z
+  Updated: 2026-12-16T16:09:35Z
   Total Products: 7
 - [$30 Collection](https://joshgroban.merchmadeeasy.com/collections/30)
-  Updated: 2026-12-14T12:11:49Z
+  Updated: 2026-12-22T12:13:17Z
   Total Products: 16
 - [$40 Collection](https://joshgroban.merchmadeeasy.com/collections/40)
-  Updated: 2026-12-13T12:10:39Z
+  Updated: 2026-12-16T17:25:34Z
   Total Products: 4
 - [Black Friday ](https://joshgroban.merchmadeeasy.com/collections/black-friday-)
-  Updated: 2026-12-15T12:16:27Z
+  Updated: 2026-12-22T12:13:17Z
   Total Products: 35
 - [$20.26 Tour Tees](https://joshgroban.merchmadeeasy.com/collections/20-26-tour-tees)
-  Updated: 2026-12-11T12:15:41Z
+  Updated: 2026-12-22T12:13:17Z
   Total Products: 7
 
 ## Store Pages
@@ -609,7 +609,7 @@
 - [Shipping Policy](https://joshgroban.merchmadeeasy.com/policies/shipping-policy)
   Updated: 2025-04-03T16:05:52Z
 - [Refund Policy](https://joshgroban.merchmadeeasy.com/policies/refund-policy)
-  Updated: 2026-06-19T16:20:53Z
+  Updated: 2026-12-16T17:36:29Z
 - [Terms of Service](https://joshgroban.merchmadeeasy.com/policies/terms-of-service)
   Updated: 2025-04-03T16:05:44Z
 - [Contact Information](https://joshgroban.merchmadeeasy.com/policies/contact-information)
