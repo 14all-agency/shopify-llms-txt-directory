@@ -6,7 +6,7 @@
 - Timezone: America/Chicago
 - Created At: 2024-02-01T16:53:23Z
 - Contact Email: james.carlson@shopify.com
-- Updated At: 2026-12-15T00:59:06.825Z
+- Updated At: 2026-12-23T00:59:33.198Z
 
 ## Products
 
@@ -335,7 +335,7 @@
     Image: https://cdn.shopify.com/s/files/1/0711/3156/2018/files/the-grove-quarter-zipouterwear-2242094.png?v=1781826553
     Price: $90.00 USD
 - [ATHLETE  BUTTON POLO](https://inlandgrove.com/products/athlete-zip-polo-copy): Button down Pique polo on a solid base with contrast White Caddy on left chest.
-  Updated: 2026-12-13T20:17:49Z
+  Updated: 2026-12-22T18:04:27Z
   Vendor: Qiandao
   Product Type: Polos
   Availability: Available
@@ -2925,11 +2925,13 @@
   Updated: 2026-08-02T04:30:53Z
 - [Lookbook](https://inlandgrove.com/pages/lookbook)
   Updated: 2026-08-07T14:30:00Z
+- [SS27 Early Access](https://inlandgrove.com/pages/early-access): Spring/Summer '27 drops one outfit a week. Join the list and shop Drop 01 a full day before everyone else.
+  Updated: 2026-12-23T00:03:26Z
 
 ## Policies
 
 - [Privacy Policy](https://inlandgrove.com/policies/privacy-policy)
-  Updated: 2026-12-08T19:56:35Z
+  Updated: 2026-12-15T16:55:57Z
 - [Shipping Policy](https://inlandgrove.com/policies/shipping-policy)
   Updated: 2026-11-24T18:33:38Z
 - [Refund Policy](https://inlandgrove.com/policies/refund-policy)
