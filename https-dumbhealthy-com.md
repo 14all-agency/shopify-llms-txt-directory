@@ -5,12 +5,12 @@
 - Currency: USD
 - Timezone: America/New_York
 - Created At: 2023-01-10T17:18:42Z
-- Updated At: 2026-12-16T00:33:07.147Z
+- Updated At: 2026-12-23T00:33:24.713Z
 
 ## Products
 
 - [NOT Snake Oil Adaptogen Elixir | Dumb Healthy](https://dumbhealthy.com/products/not-snake-oil-adaptogen-elixir): A dropper-style botanical elixir with mushroom ingredients, available in 15 ml, 30 ml and 60 ml sizes.
-  Updated: 2026-08-22T16:36:53Z
+  Updated: 2026-12-17T12:16:29Z
   Vendor: Dumb Healthy
   Product Type: Elixir
   Availability: Available
@@ -25,7 +25,7 @@
     Availability: Available
     Price: $35.00 USD
 - [Dumb Healthy Coffee - Bean Stashe Roast](https://dumbhealthy.com/products/dumb-healthy-coffee-bean-stashe-roast): Dumb Healthy Coffee - Bean Stashe Roast, available in 12 oz and 5 lb sizes with Ethiopian beans listed in the product copy.
-  Updated: 2026-08-22T12:30:32Z
+  Updated: 2026-12-17T12:16:14Z
   Vendor: Dumb Healthy
   Product Type: Coffee
   Availability: Available
@@ -37,49 +37,49 @@
     Availability: Available
     Price: $25.00 USD
 - [Elderberry Wellness Syrup | Dumb Healthy](https://dumbhealthy.com/products/elderberry-wellness-syrup): A 32 oz elderberry wellness syrup made with elderberries, botanicals, local raw honey, and simple daily-use guidance.
-  Updated: 2026-08-22T15:54:29Z
+  Updated: 2026-12-17T12:16:20Z
   Vendor: Dumb Healthy
   Product Type: Syrup
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0706/1471/2611/files/ChatGPT_Image_Mar_22_2026_06_13_16_PM.png?v=1774217660
   Price: $45.00 USD
 - [Lion's Mane Mushroom Capsules | Dumb Healthy](https://dumbhealthy.com/products/lions-mane-mushroom): Lion's Mane mushroom capsules with organic fruiting body and mycelium powder, clear serving directions, and label details.
-  Updated: 2026-08-22T13:27:30Z
+  Updated: 2026-12-17T12:16:28Z
   Vendor: Dumb Healthy
   Product Type: Natural Extracts
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0706/1471/2611/files/20260329155714-chatgpt-image-mar-29--2026--03-55-38-pm.png?v=1774814252
   Price: $30.00 USD
 - [Mushroom Coffee Fusion | Dumb Healthy](https://dumbhealthy.com/products/mushroom-coffee-fusion-lion-s-mane-chaga-16oz): Ground Arabica coffee blended with lion's mane and chaga mushroom powders for a simple mushroom coffee routine.
-  Updated: 2026-08-09T15:13:02Z
+  Updated: 2026-12-17T12:16:29Z
   Vendor: Dumb Healthy
   Product Type: Food & Beverages
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0706/1471/2611/files/1769138437600-generated-label-image-0.jpg?v=1769549884
   Price: $62.00 USD
 - [Besito De Cafe | Organic Colombian Coffee | Dumb Healthy](https://dumbhealthy.com/products/besito-de-cafe): Organic Colombian coffee roasted in small batches after you order. A simple, fresh coffee from Dumb Healthy with a give-back mission.
-  Updated: 2026-11-18T04:31:43Z
+  Updated: 2026-12-17T12:16:11Z
   Vendor: Dumb Healthy
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0706/1471/2611/files/ChatGPT_Image_Mar_29_2026_04_54_26_PM.png?v=1774817765
   Price: $24.99 USD
 - [Dumb Healthy Start | Health Coaching](https://dumbhealthy.com/products/dumb-healthy-start): Start with a focused Dumb Healthy coaching session and a practical plan for food, movement, sleep, routines, and supplement questions.
-  Updated: 2026-10-16T15:06:55Z
+  Updated: 2026-12-17T12:16:18Z
   Vendor: Dumb Healthy
   Product Type: Coaching Service
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0706/1471/2611/files/ChatGPT_Image_Mar_29_2026_05_42_16_PM.png?v=1774820625
   Price: $295.00 USD
 - [South Florida Raw Honey | Dumb Healthy](https://dumbhealthy.com/products/south-florida-raw-honey): A 32 oz jar of South Florida raw honey with regional floral character for tea, coffee, toast, recipes and everyday pantry use.
-  Updated: 2026-08-09T15:13:49Z
+  Updated: 2026-12-17T12:16:35Z
   Vendor: Dumb Healthy
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0706/1471/2611/products/honeyjar.webp?v=1677545917
   Price: $30.00 USD
 - [Pasture Raised Beef Liver Dog Treats | Dumb Healthy](https://dumbhealthy.com/products/dog-treats-pasture-raised-beef-liver): Simple pasture-raised beef liver dog treats from Dumb Healthy for ingredient-forward treating without  pet claims.
-  Updated: 2026-11-18T04:31:52Z
+  Updated: 2026-12-17T12:16:12Z
   Vendor: Dumb Healthy
   Product Type: Dog Treats
   Availability: Available
@@ -94,21 +94,21 @@
     Availability: Available
     Price: $70.00 USD
 - [GOOD STUFF Cognitive Support | Dumb Healthy](https://dumbhealthy.com/products/good-stuff-cognitive-support): GOOD STUFF Cognitive Support combines vitamins, amino acids and botanicals in a simple supplement for focus-minded daily routines.
-  Updated: 2026-08-22T15:55:19Z
+  Updated: 2026-12-17T12:16:23Z
   Vendor: Dumb Healthy
   Product Type: Brain & Cognitive
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0706/1471/2611/files/20260403140613-chatgpt-image-apr-3--2026--02-06-00-pm.png?v=1775239616
   Price: $29.90 USD
 - [5x Peptide Hair Growth Serum | Dumb Healthy](https://dumbhealthy.com/products/peptide-hair-scalp-serum): A cosmetic hair serum with five peptides and botanical extracts, made for simple scalp and hair-care support.
-  Updated: 2026-08-22T10:56:59Z
+  Updated: 2026-12-17T12:16:31Z
   Vendor: Dumb Healthy
   Product Type: Hair Care
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0706/1471/2611/files/20260403153152-chatgpt-image-apr-3--2026--03-25-21-pm.png?v=1775244730
   Price: $65.00 USD
 - [Dumb Healthy Snow Wash Straight Leg Pants](https://dumbhealthy.com/products/snow-washed-straight-leg-pants): Dumb Healthy snow-wash straight leg pants with a loose casual shape. Details include 10.6 oz 100% cotton, thick fabric, washed finish, long length, print area, and machine-wash care at 30C on a gentle cycle.
-  Updated: 2026-08-25T11:15:39Z
+  Updated: 2026-12-17T12:16:17Z
   Vendor: ODMPOD
   Product Type: 
   Availability: Available
@@ -134,7 +134,7 @@
     Image: https://cdn.shopify.com/s/files/1/0706/1471/2611/files/eaa987f21f95403c92fa7402810d9da8.png?v=1775775607
     Price: $25.00 USD
 - [Sunfade Boxy 100% Cotton Hoodie | Drop Shoulder | Dumb Healthy](https://dumbhealthy.com/products/sunfade-boxy-hoodie): 12.4oz 100% cotton sunfade boxy hoodie. Drop shoulder, unisex S-2XL. No polyester — real cotton at a fraction of what other brands charge. Dumb Healthy.
-  Updated: 2026-08-09T03:28:13Z
+  Updated: 2026-12-17T12:16:36Z
   Vendor: ODMPOD
   Product Type: Hoodie
   Availability: Available
@@ -160,7 +160,7 @@
     Image: https://cdn.shopify.com/s/files/1/0706/1471/2611/files/9cef06711be94be09e2078a2ed60db46.png?v=1775775582
     Price: $40.00 USD
 - [Snow Washed Loose 100% Cotton Hoodie | Unisex | Dumb Healthy](https://dumbhealthy.com/products/snow-washed-loose-cotton-hoodie): 12.4oz 100% pure cotton snow washed loose hoodie. Unisex S-3XL. No polyester, no blends. Real cotton, real comfort, real price. Dumb Healthy.
-  Updated: 2026-08-09T03:28:14Z
+  Updated: 2026-12-17T12:16:34Z
   Vendor: ODMPOD
   Product Type: Hoodie
   Availability: Available
@@ -190,7 +190,7 @@
     Image: https://cdn.shopify.com/s/files/1/0706/1471/2611/files/7e483440b4c549769de3ecec36317c10.png?v=1775775537
     Price: $35.00 USD
 - [Dumb Healthy Billboard Tee — 100% Cotton Oversized Graphic Tee](https://dumbhealthy.com/products/color-blocked-raglan-sleeve-t-shirt): The Dumb Healthy Billboard Tee. 7.4oz 100% cotton, loose fit, raglan sleeve. Bold graphic, real fabric, no polyester.
-  Updated: 2026-08-09T03:32:26Z
+  Updated: 2026-12-17T12:16:13Z
   Vendor: ODMPOD
   Product Type: 
   Availability: Available
@@ -256,7 +256,7 @@
     Image: https://cdn.shopify.com/s/files/1/0706/1471/2611/files/3668faa0c70646d1982559cbc9217d21.png?v=1775775492
     Price: $25.00 USD
 - [Vintage Wash Drop Shoulder T-shirt](https://dumbhealthy.com/products/vintage-wash-drop-shoulder-t-shirt): Item Number:WT0030Gender:WomenModel:BodyconFabric:100% cottonFabric Weight:8.1 oz/yd² (275 g/m²)Fabric Thickness:ThinCare Instructions:Machine wash at 30°C (gentle cycle); Do not bleach; Tumble dry low; Iron at low temperature, avoid ironing on print; Do not dry cleanFeatures:Basics, Casual, Sporty, Street, Vintage, Daily Casual, Outdoor, Running, Sport, Office, Pure Cotton, Washed, Snow Wash, Short Sleeve, Regular Sleeve, Round Neck / O-Neck, Crop, Bodycon, Spring, Summer, AutumnPrint Size:40*52cmNotes:Minor batch differences can occur during blank garment production due to variations in fabric, dye and processing. This is common in apparel manufacturing, and we work hard to keep every item consistent. Size Chart S M L XL inch cm inch cm inch cm inch cm Chest 17.5 44.5 18.3 46.5 19.1 48.5 19.9 50.5 Length 22.8 58 23.4 59.5 24.0 61 24.6 62.5 Shoulder 14.2 36 14.8 37.5 15.4 39 15.9 40.5 Sleeve length 6.3 16 6.5 16.5 6.7 17 6.9 17.5 gid://shopify/Product/10179586818339
-  Updated: 2026-08-09T03:32:28Z
+  Updated: 2026-12-17T12:16:39Z
   Vendor: ODMPOD
   Product Type: 
   Availability: Available
@@ -278,7 +278,7 @@
     Image: https://cdn.shopify.com/s/files/1/0706/1471/2611/files/c40dd58357fb40ee951fddca8fd33d7e.png?v=1775775426
     Price: $20.00 USD
 - [Snow Washed 100% Cotton Oversized Hoodie | Dumb Healthy | No Polyester](https://dumbhealthy.com/products/snow-washed-loose-cotton-hoodie-1): 12.4oz 100% cotton snow washed loose hoodie. Unisex, sizes S-3XL. No polyester, no blends — just real cotton at a price the big brands can't touch.
-  Updated: 2026-08-09T03:32:37Z
+  Updated: 2026-12-17T12:16:35Z
   Vendor: ODMPOD
   Product Type: Hoodie
   Availability: Available
@@ -308,7 +308,7 @@
     Image: https://cdn.shopify.com/s/files/1/0706/1471/2611/files/9c170c3055044267b553cf4c95dbf634.png?v=1775853312
     Price: $35.00 USD
 - [Dumb Healthy Raglan Long-Sleeve — 100% Cotton Drop Shoulder Tee](https://dumbhealthy.com/products/color-blocked-raglan-long-sleeve-t-shirt-1): Dumb Healthy Raglan Long-Sleeve. 8oz 100% cotton, drop shoulder, loose fit. Built for daily wear, no polyester.
-  Updated: 2026-08-09T03:28:16Z
+  Updated: 2026-12-17T12:16:17Z
   Vendor: ODMPOD
   Product Type: 
   Availability: Available
@@ -330,7 +330,7 @@
     Image: https://cdn.shopify.com/s/files/1/0706/1471/2611/files/0c24544df3d442f0bb1aaf5b6ca0efcc_daa491e0-2abc-4951-b77c-c9a42b619fb9.png?v=1775853233
     Price: $35.00 USD
 - [Dumb Healthy Snow Wash Drawstring Pants](https://dumbhealthy.com/products/snow-wash-drawstring-cotton-pants): Dumb Healthy snow-wash drawstring pants with a loose everyday fit. Details include 7.1 oz 100% cotton, thick fabric, washed finish, drawstring waist, pockets, regular length, and machine-wash care.
-  Updated: 2026-09-27T23:50:58Z
+  Updated: 2026-12-17T12:16:17Z
   Vendor: ODMPOD
   Product Type: 
   Availability: Available
@@ -356,14 +356,14 @@
     Image: https://cdn.shopify.com/s/files/1/0706/1471/2611/files/9519d5e9180d4980afde0a619637ad91.png?v=1775853786
     Price: $30.00 USD
 - [Snow Washed Raw Edge Sweatpants](https://dumbhealthy.com/products/snow-washed-raw-edge-sweatpants): Item Number:RK0025Gender:UnisexModel:OversizedFabric:100% cottonFabric Weight:12.4 oz/yd² (420 g/m²)Fabric Thickness:ModerateCare Instructions:Machine wash at 30°C (gentle cycle); Do not bleach; Tumble dry low; Iron at low temperature, avoid ironing on print; Do not dry cleanFeatures:Basics, Casual, Preppy, Sporty, Street, Daily Casual, Outdoor, School, Sport, Office, Pure Cotton, Snow Wash, Drawstring, Long, Oversized, Autumn, WinterPrint Size:40*52cmNotes:Minor batch differences can occur during blank garment production due to variations in fabric, dye and processing. This is common in apparel manufacturing, and we work hard to keep every item consistent. Size Chart S M L XL 2XL inch cm inch cm inch cm inch cm inch cm Length 40.6 103 41.3 105 42.1 107 42.9 109 43.7 111 Waist 12.6 32 13.4 34 14.2 36 15.0 38 15.7 40 Hip 20.9 53 21.7 55 22.4 57 23.2 59 23.6 60
-  Updated: 2026-07-28T04:42:31Z
+  Updated: 2026-12-17T12:16:35Z
   Vendor: ODMPOD
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0706/1471/2611/files/ca4d4d4dae7743a0aff3e8445e3db89b.png?v=1775854760
   Price: $0.00 USD
 - [Vintage Washed Raw Edge 100% Cotton Hoodie | Dumb Healthy](https://dumbhealthy.com/products/vintage-washed-raw-edge-hoodie): 9.4oz 100% cotton vintage washed raw edge hoodie. Real fabric, real feel — no polyester. Dumb Healthy. Sizes S-XL. Less than the plastic brands charge.
-  Updated: 2026-09-14T19:27:50Z
+  Updated: 2026-12-17T12:16:39Z
   Vendor: ODMPOD
   Product Type: Hoodie
   Availability: Available
@@ -385,7 +385,7 @@
     Image: https://cdn.shopify.com/s/files/1/0706/1471/2611/files/f7f4203e2d8a42ad889b8ef83e5bc724.png?v=1775855452
     Price: $35.00 USD
 - [Dumb Healthy Snow Wash Raw Edge Sweatpants](https://dumbhealthy.com/products/snow-washed-raw-edge-sweatpants-1): Dumb Healthy snow-wash raw edge sweatpants with an oversized fit. Details include 12.4 oz 100% cotton, drawstring waist, long length, autumn-winter weight, print area, and machine-wash care.
-  Updated: 2026-08-25T11:15:40Z
+  Updated: 2026-12-17T12:16:17Z
   Vendor: ODMPOD
   Product Type: 
   Availability: Available
@@ -411,7 +411,7 @@
     Image: https://cdn.shopify.com/s/files/1/0706/1471/2611/files/ca4d4d4dae7743a0aff3e8445e3db89b_807e3663-01ea-4789-b6e2-6787eb488c0c.png?v=1775855469
     Price: $35.00 USD
 - [Dumb Healthy Vintage Wash Waist Pants](https://dumbhealthy.com/products/vintage-washed-waist-pants): Dumb Healthy vintage-wash waist pants with a loose women's fit. Details include 10.9 oz 100% cotton, drawstring elastic waist, pockets, straight leg, print area, and machine-wash care.
-  Updated: 2026-08-25T11:15:47Z
+  Updated: 2026-12-17T12:16:18Z
   Vendor: ODMPOD
   Product Type: 
   Availability: Available
@@ -497,14 +497,14 @@
     Image: https://cdn.shopify.com/s/files/1/0706/1471/2611/files/83bcd014fcdc46988a0a97ec6006cac3.png?v=1775855991
     Price: $40.00 USD
 - [Dumb Healthy Essential Cotton Tee](https://dumbhealthy.com/products/essential-cotton-t-shirt): A Dumb Healthy essential cotton tee with a loose casual fit. Details include 7.7 oz 100% cotton, short sleeves, drop shoulder, round neck, print area, and machine-wash care at 30C on a gentle cycle.
-  Updated: 2026-08-25T11:15:49Z
+  Updated: 2026-12-17T12:16:15Z
   Vendor: ODMPOD
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0706/1471/2611/files/9d84170591eb4e3b8b9fc07bf7022242.png?v=1775857941
   Price: $0.00 USD
 - [Ranch and Rover Camo Tee](https://dumbhealthy.com/products/rrcamo): A Ranch and Rover camo tee built on an officially licensed REALTREE camouflage T-shirt. Details include 5.5 oz ring-spun cotton printed jersey, ribbed collar and cuffs, back locker patch, side seams, and easy-tear label.
-  Updated: 2026-11-17T19:47:08Z
+  Updated: 2026-12-17T12:16:31Z
   Vendor: Dumb Healthy
   Product Type: 
   Availability: Available
@@ -538,7 +538,7 @@
     Image: https://cdn.shopify.com/s/files/1/0706/1471/2611/files/ninjapod_12592626_f_3981_64_f.jpg?v=1775947436
     Price: $34.29 USD
 - [Dumb Healthy Hat — 100% Cotton Low-Profile Dad Cap](https://dumbhealthy.com/products/dumb-healthy-hat): Dumb Healthy Hat. 100% cotton chino twill, low-profile unstructured 6-panel, antique brass buckle. Clean DH logo.
-  Updated: 2026-09-27T21:56:46Z
+  Updated: 2026-12-17T12:16:16Z
   Vendor: Dumb Healthy
   Product Type: 
   Availability: Available
@@ -552,7 +552,7 @@
     Image: https://cdn.shopify.com/s/files/1/0706/1471/2611/files/ninjapod_12592668_f_6245CM_51_f.jpg?v=1775947967
     Price: $18.75 USD
 - [Ranch and Rover Logo Tee](https://dumbhealthy.com/products/rrt): A Ranch and Rover logo tee with simple ranch-dog branding. Details include a Next Level 3600 cotton crew, 4.3 oz combed ringspun cotton fine jersey, shoulder-to-shoulder taping, hemmed sleeves, baby-rib collar, side seams, and tear-away label.
-  Updated: 2026-09-27T21:56:48Z
+  Updated: 2026-12-17T12:16:32Z
   Vendor: Dumb Healthy
   Product Type: 
   Availability: Available
@@ -600,7 +600,7 @@
     Availability: Available
     Price: $18.78 USD
 - [Weber-Bandit Co. Raw-Hem Cotton Tank Top | Dumb Healthy](https://dumbhealthy.com/products/bweber-banditco-design-limited-edition-100-cotton-raw-hem-tank-top): Limited Dumb Healthy x Weber-Bandit Co. raw-hem tank top made from 100% cotton with a black collab design.
-  Updated: 2026-08-25T11:15:42Z
+  Updated: 2026-12-17T12:16:42Z
   Vendor: ODMPOD
   Product Type: 
   Availability: Available
@@ -626,7 +626,7 @@
     Image: https://cdn.shopify.com/s/files/1/0706/1471/2611/files/54ae3c8cd42b48238963c27d0d8bc7f3.png?v=1776542247
     Price: $20.00 USD
 - [R&R 100% Cotton T-Shirt | Dumb Healthy](https://dumbhealthy.com/products/rr-100-cotton-t-shirt): R&R unisex 100% cotton t-shirt with a loose fit, short sleeves, drop shoulder styling and printed design.
-  Updated: 2026-08-25T11:14:16Z
+  Updated: 2026-12-17T12:16:32Z
   Vendor: ODMPOD
   Product Type: 
   Availability: Available
@@ -732,7 +732,7 @@
     Image: https://cdn.shopify.com/s/files/1/0706/1471/2611/files/2ac44f7d4fd6403aa0706f035148c3a0_8ceee2fa-a5b0-4660-8844-f8aebaeef94a.png?v=1776460303
     Price: $30.00 USD
 - [Heavyweight Cotton Hoodie No Rips | Limited Drop | Dumb Healthy x Weber-Bandit](https://dumbhealthy.com/products/dumb-healthy-x-weber-bandit-co-limited-hoodie-drop-no-rips): 12.4oz 100% cotton limited hoodie — no rips, no polyester. Dumb Healthy x Weber-Bandit Co. Sizes S-2XL. Real fabric at a real price. No restocks.
-  Updated: 2026-08-25T11:15:33Z
+  Updated: 2026-12-17T12:16:19Z
   Vendor: ODMPOD
   Product Type: Hoodie
   Availability: Available
@@ -758,7 +758,7 @@
     Image: https://cdn.shopify.com/s/files/1/0706/1471/2611/files/099f457ede4144ea928a8670e94e7e5d.png?v=1776466272
     Price: $35.00 USD
 - [Dumb Healthy Weber-Bandit Big Hood Hoodie](https://dumbhealthy.com/products/boxy-oversized-hoodie-1): A Dumb Healthy x Weber-Bandit Big Hood hoodie with bold collab graphics and a heavyweight feel. Details include 12.4 oz 100% cotton, regular fit, drop shoulder, kangaroo pocket, hood, print area, and machine-wash care.
-  Updated: 2026-08-25T11:15:31Z
+  Updated: 2026-12-17T12:16:19Z
   Vendor: ODMPOD
   Product Type: 
   Availability: Available
@@ -784,7 +784,7 @@
     Image: https://cdn.shopify.com/s/files/1/0706/1471/2611/files/c4ae28163fdb425a9e21f25cecdc3de5.png?v=1776542202
     Price: $40.00 USD
 - [Dumb Healthy Weber-Bandit Shorts](https://dumbhealthy.com/products/essential-cotton-shorts): A Dumb Healthy x Weber-Bandit shorts drop with bold collab graphics and a relaxed shape. Details include an 85% cotton and 15% polyester fabric, 9.4 oz weight, drawstring waist, loose fit, print area, and machine-wash care.
-  Updated: 2026-08-25T11:35:17Z
+  Updated: 2026-12-17T12:16:20Z
   Vendor: ODMPOD
   Product Type: 
   Availability: Available
@@ -814,7 +814,7 @@
     Image: https://cdn.shopify.com/s/files/1/0706/1471/2611/files/a5d5599296aa43fb99c9902b1e4ebb2a.png?v=1776542127
     Price: $19.99 USD
 - [Dumb Healthy Weber-Bandit Core Tee](https://dumbhealthy.com/products/snow-wash-raw-hem-boxy-t-shirt): The core Dumb Healthy x Weber-Bandit tee with clean collab graphics and a boxy shape. Details include 10 oz 100% cotton, loose fit, snow-wash raw hem styling, short sleeves, drop shoulder, print area, and machine-wash care.
-  Updated: 2026-08-25T11:15:35Z
+  Updated: 2026-12-17T12:16:19Z
   Vendor: ODMPOD
   Product Type: 
   Availability: Available
@@ -836,7 +836,7 @@
     Image: https://cdn.shopify.com/s/files/1/0706/1471/2611/files/baca363c1cf2447f8348d29342c64335.png?v=1776541977
     Price: $25.00 USD
 - [Dumb Healthy Weber-Bandit Standard Tee](https://dumbhealthy.com/products/unisex-sueded-cotton-t-shirt): A clean Dumb Healthy x Weber-Bandit standard tee with the collab graphic in an easy everyday shape. Details include 5.6 oz 100% cotton, loose fit, drop shoulder, round neck, print area, and machine-wash care.
-  Updated: 2026-08-25T11:30:15Z
+  Updated: 2026-12-17T12:16:20Z
   Vendor: ODMPOD
   Product Type: 
   Availability: Available
@@ -862,7 +862,7 @@
     Image: https://cdn.shopify.com/s/files/1/0706/1471/2611/files/7c7b8667672d4560a7ed149f38f6df8d.png?v=1776541812
     Price: $20.00 USD
 - [Dumb Healthy Weber-Bandit Sweatpants](https://dumbhealthy.com/products/essential-heavyweight-cotton-sweatpants): Dumb Healthy x Weber-Bandit sweatpants with collab graphics and a regular fit. Details include 100% cotton, 15.6 oz thick fabric, drawstring waist, mid-rise shape, print area, and machine-wash care at 30C on a gentle cycle.
-  Updated: 2026-08-25T11:15:44Z
+  Updated: 2026-12-17T12:16:20Z
   Vendor: ODMPOD
   Product Type: 
   Availability: Available
@@ -888,7 +888,7 @@
     Image: https://cdn.shopify.com/s/files/1/0706/1471/2611/files/5b321d609fa54ce393eb3f04a2230a2c.png?v=1776542022
     Price: $35.00 USD
 - [Dumb Healthy Weber-Bandit Raw Cutoff Hoodie](https://dumbhealthy.com/products/dumb-healthy-x-weber-bandit-co-womens-raw-cutoff-hoodie): A women's Dumb Healthy x Weber-Bandit raw cutoff hoodie with a cropped silhouette and collab graphic. Details include 9.4 oz 100% cotton, regular fit, washed raw-edge styling, drop shoulder, V-neck hood, and machine-wash care.
-  Updated: 2026-09-14T19:27:58Z
+  Updated: 2026-12-17T12:16:19Z
   Vendor: ODMPOD
   Product Type: 
   Availability: Available
@@ -910,7 +910,7 @@
     Image: https://cdn.shopify.com/s/files/1/0706/1471/2611/files/5838ddc3daa2469d945c1c027bb1557b.png?v=1776551797
     Price: $35.00 USD
 - [100% Organic Cotton French Terry Hoodie | Ranch and Rover | Dumb Healthy](https://dumbhealthy.com/products/ranch-and-rover-100-organic-cotton-hoodie): Ranch and Rover Organic Hoodie — 8.3oz 100% organic cotton French terry, XS-4XL. Real fabric, real price. No polyester, no plastic, no markup.
-  Updated: 2026-11-17T19:47:06Z
+  Updated: 2026-12-17T12:16:33Z
   Vendor: Dumb Healthy
   Product Type: Hoodie
   Availability: Available
@@ -948,7 +948,7 @@
     Image: https://cdn.shopify.com/s/files/1/0706/1471/2611/files/ninjapod_12691964_f_AL4000_cfc5_f.jpg?v=1777239657
     Price: $43.12 USD
 - [100% Organic Cotton Hoodie Tee | Dumb Healthy | No Plastic, No BS](https://dumbhealthy.com/products/r-r-organic-hoodie-tee): The R&R Organic Hoodie Tee by Dumb Healthy — 100% organic cotton, ultra-soft 30 singles. Real fabric, real price. No synthetics, no markup.
-  Updated: 2026-11-17T19:47:07Z
+  Updated: 2026-12-17T12:16:33Z
   Vendor: Dumb Healthy
   Product Type: Hoodie
   Availability: Available
@@ -1018,7 +1018,7 @@
     Image: https://cdn.shopify.com/s/files/1/0706/1471/2611/files/ninjapod_12692100_f_AL6305_70bb_f.jpg?v=1777240517
     Price: $36.95 USD
 - [Ranch and Rover Organic Cotton Tee](https://dumbhealthy.com/products/r-r-organic-cotton-tee-new): A Ranch and Rover organic cotton tee with clean ranch branding. Details include 4.5 oz 100% organic combed ring-spun cotton, classic fit, rib-knit neck, shoulder-to-shoulder taping, set-in sleeves, side seams, and tear-away label.
-  Updated: 2026-09-27T21:56:51Z
+  Updated: 2026-12-17T12:16:33Z
   Vendor: Dumb Healthy
   Product Type: 
   Availability: Available
@@ -1152,7 +1152,7 @@
     Image: https://cdn.shopify.com/s/files/1/0706/1471/2611/files/ninjapod_12692183_f_AL2100_Ab72_f.jpg?v=1777315700
     Price: $25.45 USD
 - [DH BW Collab Hat — Organic Cotton Unstructured Cap | Dumb Healthy](https://dumbhealthy.com/products/dh-bw-colab-hat): DH BW Collab Hat. 8oz  organic cotton twill, unstructured 6-panel, brass slider closure. WRAP-.
-  Updated: 2026-09-27T21:56:53Z
+  Updated: 2026-12-17T12:16:13Z
   Vendor: Dumb Healthy
   Product Type: 
   Availability: Available
@@ -1169,7 +1169,7 @@
     Image: https://cdn.shopify.com/s/files/1/0706/1471/2611/files/ninjapod_12699084_f_EC7000_51_f.jpg?v=1777321721
     Price: $18.68 USD
 - [DH 100% Cotton Throw Blanket — Yarn-Dyed Stripe | Dumb Healthy](https://dumbhealthy.com/products/dh-100-cotton-blanket): Dumb Healthy 100% cotton throw blanket. Yarn-dyed stripe, white tassels, 39.5x69.5". Real cotton, no synthetics.
-  Updated: 2026-09-27T21:56:54Z
+  Updated: 2026-12-17T12:16:14Z
   Vendor: Dumb Healthy
   Product Type: 
   Availability: Available
@@ -1183,7 +1183,7 @@
     Image: https://cdn.shopify.com/s/files/1/0706/1471/2611/files/ninjapod_12713846_f_BP90_cfd4_f.jpg?v=1777494386
     Price: $28.03 USD
 - [Ranch and Rover Cotton Logo Tee](https://dumbhealthy.com/products/ranch-and-rover-cotton-tee): A Ranch and Rover cotton logo tee with a clean, everyday look. Details include a Next Level cotton crew, 4.3 oz combed ringspun cotton fine jersey, shoulder-to-shoulder taping, hemmed sleeves, side seams, and tear-away label.
-  Updated: 2026-09-27T21:56:39Z
+  Updated: 2026-12-17T12:16:31Z
   Vendor: Dumb Healthy
   Product Type: 
   Availability: Available
@@ -1305,7 +1305,7 @@
     Image: https://cdn.shopify.com/s/files/1/0706/1471/2611/files/ninjapod_12721501_f_3600_67_f.jpg?v=1777586832
     Price: $24.76 USD
 - [Dumb Healthy Long-Sleeve Crew — 100% Cotton | Dumb Healthy](https://dumbhealthy.com/products/dumb-long-sleeve): Dumb Healthy Long-Sleeve. 4.3oz 100% ringspun cotton, preshrunk, side seams, removable label. Soft, layerable, built to last.
-  Updated: 2026-09-27T21:56:57Z
+  Updated: 2026-12-17T12:16:16Z
   Vendor: Dumb Healthy
   Product Type: 
   Availability: Available
@@ -1479,7 +1479,7 @@
     Image: https://cdn.shopify.com/s/files/1/0706/1471/2611/files/ninjapod_12734045_f_N3601_30_f.jpg?v=1777757859
     Price: $31.31 USD
 - [100% Organic Cotton Hoodie | Cheapest on the Market | Dumb Healthy](https://dumbhealthy.com/products/dumb-organic): Shop the Dumb Healthy Organic Cotton Hoodie — 100% organic French terry, sizes XS-4XL. Premium quality at the lowest price on the market. Free shipping available.
-  Updated: 2026-09-27T21:56:59Z
+  Updated: 2026-12-17T12:16:16Z
   Vendor: Dumb Healthy
   Product Type: Hoodie
   Availability: Available
@@ -1613,7 +1613,7 @@
     Image: https://cdn.shopify.com/s/files/1/0706/1471/2611/files/ninjapod_12738960_f_AL4000_f0d4_f.jpg?v=1777837242
     Price: $43.12 USD
 - [Ranch and Rover Farmers Market Tee](https://dumbhealthy.com/products/r-r-farmers-market-tee): A Ranch and Rover Farmers Market tee with a rustic Florida market feel. Details include a 4.3 oz cotton crew, fabric laundered for reduced shrinkage, shoulder-to-shoulder taping, hemmed sleeves, side seams, and tear-away label.
-  Updated: 2026-09-27T21:57:02Z
+  Updated: 2026-12-17T12:16:32Z
   Vendor: Dumb Healthy
   Product Type: 
   Availability: Available
@@ -1787,7 +1787,7 @@
     Image: https://cdn.shopify.com/s/files/1/0706/1471/2611/files/ninjapod_12881124_f_3600_46_f.jpg?v=1779724830
     Price: $21.27 USD
 - [Ranch and Rover Paw Boxy Tee](https://dumbhealthy.com/products/paw-t): A Ranch and Rover paw boxy tee with a clean dog-and-ranch feel. Details include American Apparel 102, 4.3 oz combed ring-spun cotton, boxy slightly cropped fit, rib collar, taped neck and shoulders, side seams, and tear-away label.
-  Updated: 2026-09-27T21:57:03Z
+  Updated: 2026-12-17T12:16:34Z
   Vendor: Dumb Healthy
   Product Type: 
   Availability: Available
@@ -1893,7 +1893,7 @@
     Image: https://cdn.shopify.com/s/files/1/0706/1471/2611/files/ninjapod_12904695_f_102_75_f.jpg?v=1779998499
     Price: $22.67 USD
 - [Ranch and Rover Paw Long Sleeve Tee](https://dumbhealthy.com/products/long-sleeve-paw-t): A Ranch and Rover paw long-sleeve tee with a simple ranch-dog graphic. Details include a ladies long-sleeve V-neck tee, 4.5 oz ring-spun cotton for most colors, rib-knit collar, shoulder-to-shoulder back neck taping, and removable tag.
-  Updated: 2026-09-27T21:57:06Z
+  Updated: 2026-12-17T12:16:34Z
   Vendor: Dumb Healthy
   Product Type: 
   Availability: Available
@@ -2091,7 +2091,7 @@
     Image: https://cdn.shopify.com/s/files/1/0706/1471/2611/files/ninjapod_12904719_f_LPC450VLS_fb47_f.jpg?v=1779998828
     Price: $26.50 USD
 - [Ranch and Rover Paw Crop Tee](https://dumbhealthy.com/products/long-sleeve-paw-tee-crop-top-new): A cropped Ranch and Rover paw long-sleeve tee with casual ranch-dog branding. Details include Bella + Canvas 6501B, 4.2 oz airlume combed and ringspun cotton, cropped body, raw hem, dropped shoulder, side seams, and tear-away label.
-  Updated: 2026-09-27T21:56:43Z
+  Updated: 2026-12-17T12:16:34Z
   Vendor: Dumb Healthy
   Product Type: 
   Availability: Available
@@ -2177,7 +2177,7 @@
     Image: https://cdn.shopify.com/s/files/1/0706/1471/2611/files/ninjapod_12904764_f_6501B_51_f.jpg?v=1779999140
     Price: $22.33 USD
 - [Ranch and Rover Paw Boyfriend Tee](https://dumbhealthy.com/products/long-sleeve-paw-tee-crop-top-new-new): A Ranch and Rover paw boyfriend tee with easy everyday branding. Details include Next Level N3900, 4.3 oz combed ringspun cotton fine jersey, longer layering length, side seams, baby-rib collar, and tear-away label.
-  Updated: 2026-09-27T22:01:21Z
+  Updated: 2026-12-17T12:16:34Z
   Vendor: Dumb Healthy
   Product Type: 
   Availability: Available
@@ -2351,7 +2351,7 @@
     Image: https://cdn.shopify.com/s/files/1/0706/1471/2611/files/ninjapod_12904807_f_N3900_30_f.jpg?v=1779999757
     Price: $20.75 USD
 - [Ranch and Rover Cowboy Cotton Tee](https://dumbhealthy.com/products/ranch-and-rover-cowboy-cotton-tee): A Ranch and Rover cowboy cotton tee with rustic Florida ranch energy. Details include a 4.3 oz Next Level cotton crew, combed ringspun cotton fine jersey, shoulder-to-shoulder taping, hemmed sleeves, side seams, and tear-away label.
-  Updated: 2026-09-27T22:01:34Z
+  Updated: 2026-12-17T12:16:32Z
   Vendor: Dumb Healthy
   Product Type: 
   Availability: Available
@@ -2529,7 +2529,7 @@
     Image: https://cdn.shopify.com/s/files/1/0706/1471/2611/files/ninjapod_13076697_f_3600_67_f.jpg?v=1782186931
     Price: $24.76 USD
 - [Unisex Mineral Wash Raw Edge Shorts](https://dumbhealthy.com/products/unisex-mineral-wash-raw-edge-shorts): 100% Cotton. All-day comfort. Zero compromise.The Unisex Mineral Wash Raw Edge Shorts are built for those who live clean and dress with intention. Crafted from thick, pure 100% cotton (8.8 oz/yd²), these shorts bring a vintage, worn-in character straight out of the bag — no waiting required. 100% cotton, 8.8 oz/yd² — substantial, breathable, and built to last Mineral wash finish for a unique, one-of-a-kind look Raw edge detailing for a deconstructed, streetwear-ready aesthetic Relaxed, loose fit — mid-rise waist with elastic waistband Unisex sizing S–2XL Machine wash cold (gentle cycle); tumble dry low Pure cotton. Raw energy. Wear it like you mean it.
-  Updated: 2026-08-24T13:29:21Z
+  Updated: 2026-12-17T12:16:36Z
   Vendor: ODMPOD
   Product Type: 
   Availability: Available
@@ -2555,7 +2555,7 @@
     Image: https://cdn.shopify.com/s/files/1/0706/1471/2611/files/54814231d51c40f0ae411b75fbf9bf9e.png?v=1783490554
     Price: $22.99 USD
 - [Weber x Dumb Healthy Distressed Pocket Hoodie](https://dumbhealthy.com/products/snow-washed-distressed-panel-pocket-hoodie): Weber x Dumb Healthy Snow Washed Distressed Panel Pocket Hoodie — heavyweight 100% cotton, snow wash finish, oversized fit. Clean collab style.
-  Updated: 2026-08-25T11:15:50Z
+  Updated: 2026-12-17T12:16:39Z
   Vendor: Weber x Dumb Healthy
   Product Type: 
   Availability: Available
@@ -2581,7 +2581,7 @@
     Image: https://cdn.shopify.com/s/files/1/0706/1471/2611/files/476661d4b3b7417f8203c680f971f4b7.png?v=1785608718
     Price: $40.00 USD
 - [Weber x Dumb Healthy Snow Washed Loose Cotton Hoodie | Collab Drop](https://dumbhealthy.com/products/snow-washed-loose-cotton-hoodie-2): Weber x Dumb Healthy Snow Washed Loose Cotton Hoodie. 420 g/m² pure cotton, lived-in washed finish, loose fit. Unisex S–3XL.
-  Updated: 2026-09-27T23:50:57Z
+  Updated: 2026-12-17T12:16:40Z
   Vendor: Weber x Dumb Healthy
   Product Type: 
   Availability: Available
@@ -2611,7 +2611,7 @@
     Image: https://cdn.shopify.com/s/files/1/0706/1471/2611/files/61dfae3aeadf4896a470f753e2aa22f9.png?v=1785608823
     Price: $35.00 USD
 - [Weber x Dumb Healthy Snow Washed Loose Cotton Hoodie](https://dumbhealthy.com/products/snow-washed-loose-cotton-hoodie-3): Weber x Dumb Healthy Snow Washed Loose Cotton Hoodie — 100% cotton, vintage snow wash, oversized fit. Clean collab style for everyday wear.
-  Updated: 2026-08-08T16:04:49Z
+  Updated: 2026-12-17T12:16:41Z
   Vendor: Weber x Dumb Healthy
   Product Type: 
   Availability: Available
@@ -2641,7 +2641,7 @@
     Image: https://cdn.shopify.com/s/files/1/0706/1471/2611/files/94daae02dd5e4640a00f6ed7333c47a1.png?v=1785608913
     Price: $35.74 USD
 - [Weber x Dumb Healthy Snow Washed Loose Cotton Hoodie](https://dumbhealthy.com/products/snow-washed-loose-cotton-hoodie-4): Weber x Dumb Healthy Snow Washed Loose Cotton Hoodie — 100% cotton, vintage snow wash, oversized fit. Clean collab style for everyday wear.
-  Updated: 2026-08-08T13:58:17Z
+  Updated: 2026-12-17T12:16:41Z
   Vendor: Weber x Dumb Healthy
   Product Type: 
   Availability: Available
@@ -2671,7 +2671,7 @@
     Image: https://cdn.shopify.com/s/files/1/0706/1471/2611/files/f83ef06627f44df4a5d8c07b6aaa5e44.png?v=1785608973
     Price: $35.74 USD
 - [Weber x Dumb Healthy Boxy Oversized Hoodie](https://dumbhealthy.com/products/boxy-oversized-hoodie-2): Weber x Dumb Healthy Boxy Oversized Hoodie — 100% cotton, boxy drop shoulder fit. Clean collab streetwear style for everyday wear.
-  Updated: 2026-08-09T15:14:30Z
+  Updated: 2026-12-17T12:16:39Z
   Vendor: Weber x Dumb Healthy
   Product Type: 
   Availability: Available
@@ -2697,7 +2697,7 @@
     Image: https://cdn.shopify.com/s/files/1/0706/1471/2611/files/f570a98786f74c3ab0b892a58e673558.png?v=1785609048
     Price: $40.00 USD
 - [Weber x Dumb Healthy Boxy Oversized Hoodie | Collab Drop](https://dumbhealthy.com/products/boxy-oversized-hoodie-3): The Weber x Dumb Healthy Boxy Oversized Hoodie. 420 g/m² pure cotton, drop-shoulder fit, built for recovery and everyday wear. Unisex S–2XL.
-  Updated: 2026-08-09T08:54:54Z
+  Updated: 2026-12-17T12:16:39Z
   Vendor: Weber x Dumb Healthy
   Product Type: 
   Availability: Available
@@ -2727,37 +2727,37 @@
 ## Collections
 
 - [Elixirs](https://dumbhealthy.com/collections/elixirs): Shop Dumb Healthy elixirs, including dropper-style wellness products made with herbs, botanicals, and functional ingredients for simple daily routines.
-  Updated: 2026-08-29T01:37:49Z
+  Updated: 2026-12-16T15:22:03Z
   Total Products: 4
 - [Mushroom Collection](https://dumbhealthy.com/collections/mushroom-collection): Shop Dumb Healthy mushroom products, including mushroom coffee, gummies, extracts, drops, strips, and blends organized in one collection.
-  Updated: 2026-08-29T01:50:06Z
+  Updated: 2026-12-16T15:22:03Z
   Total Products: 11
 - [Clothing](https://dumbhealthy.com/collections/clothing): Shop Dumb Healthy clothing, cotton tees, hoodies, shorts, pants and limited collaboration merch drops.
-  Updated: 2026-11-18T12:05:45Z
+  Updated: 2026-12-16T15:22:03Z
   Total Products: 39
 - [Supplements](https://dumbhealthy.com/collections/supplements): Shop Dumb Healthy supplements, including capsules, gummies, powders, drops, strips, and simple wellness products organized for everyday routines.
-  Updated: 2026-10-08T15:57:10Z
+  Updated: 2026-12-16T15:22:04Z
   Total Products: 30
 - [Coffee & Beverages](https://dumbhealthy.com/collections/coffee-beverages): Shop Dumb Healthy coffee, mushroom coffee, teas, and beverage-friendly wellness products for simple daily routines.
-  Updated: 2026-11-18T12:05:45Z
+  Updated: 2026-12-16T15:22:04Z
   Total Products: 5
 - [Specialty Coaching & Wellness Consultation](https://dumbhealthy.com/collections/specialty-wellness): Explore Dumb Healthy coaching and specialty wellness products, including raw honey, farm eggs, dog treats, wellness boxes, and practical support.
-  Updated: 2026-09-11T00:13:41Z
+  Updated: 2026-12-16T15:22:04Z
   Total Products: 12
 - [Dog Treats](https://dumbhealthy.com/collections/dog-treats): Shop Dumb Healthy dog treats, including pasture-raised beef liver treats made with simple, real ingredients.
-  Updated: 2026-11-18T12:05:45Z
+  Updated: 2026-12-16T15:22:04Z
   Total Products: 1
 - [DUMB Merch](https://dumbhealthy.com/collections/dumb-merch): Shop DUMB Merch from Dumb Healthy, including cotton-focused tees, hoodies, shorts and limited graphic apparel drops.
-  Updated: 2026-10-09T17:28:20Z
+  Updated: 2026-12-16T15:22:04Z
   Total Products: 53
 - [Ranch and Rover Merch](https://dumbhealthy.com/collections/ranch-merch): Shop Ranch Merch from Dumb Healthy, including outdoor-inspired graphic apparel and limited everyday clothing pieces.
-  Updated: 2026-11-18T12:05:45Z
+  Updated: 2026-12-16T15:22:04Z
   Total Products: 15
 - [Hobe Sound Jewelers Merch](https://dumbhealthy.com/collections/hobe-sound-jewelers-merch): Shop official Hobe Sound Jewelers merch — tees, long sleeves, jackets, and more. Wear the HSJ legacy.
-  Updated: 2026-09-28T11:06:36Z
+  Updated: 2026-12-16T15:22:04Z
   Total Products: 13
 - [Road Trip Merch](https://dumbhealthy.com/collections/road-trip-merch): Open-road graphics, Florida attitude, and Dumb Healthy road-trip gear.
-  Updated: 2026-08-24T23:37:59Z
+  Updated: 2026-12-16T15:22:04Z
   Total Products: 18
 
 ## Blogs
@@ -3121,6 +3121,15 @@
   - [How Elderberry and Beetroot Aid in Home and Environmental Wellness](https://dumbhealthy.com/blogs/news/how-elderberry-and-beetroot-aid-in-home-and-environmental-wellness): How Elderberry and Beetroot Aid in Home and Environmental Wellness
     Updated: 2026-12-12T07:01:16Z
     Author: A.
+  - [Focusing on Gut Health and Energy with Mushroom Supplements and Adaptogens](https://dumbhealthy.com/blogs/news/focusing-on-gut-health-and-energy-with-mushroom-supplements-and-adaptogens): Focusing on Gut Health and Energy with Mushroom Supplements and Adaptogens
+    Updated: 2026-12-17T07:00:42Z
+    Author: A.
+  - [Magnesium's Role in Enhancing Water Quality and Healthy Home Consulting](https://dumbhealthy.com/blogs/news/magnesiums-role-in-enhancing-water-quality-and-healthy-home-consulting): Magnesium's Role in Enhancing Water Quality and Healthy Home Consulting
+    Updated: 2026-12-18T07:02:54Z
+    Author: A.
+  - [Energize and Detoxify: Embrace Mushroom Supplements for Better Home Wellness](https://dumbhealthy.com/blogs/news/energize-and-detoxify-embrace-mushroom-supplements-for-better-home-wellness): Energize and Detoxify: Embrace Mushroom Supplements for Better Home Wellness
+    Updated: 2026-12-19T07:01:14Z
+    Author: A.
 
 ## Store Pages
 
@@ -3150,7 +3159,7 @@
 ## Policies
 
 - [Privacy Policy](https://dumbhealthy.com/policies/privacy-policy)
-  Updated: 2026-12-15T18:23:00Z
+  Updated: 2026-12-22T20:03:26Z
 - [Shipping Policy](https://dumbhealthy.com/policies/shipping-policy)
   Updated: 2025-11-28T21:51:38Z
 - [Refund Policy](https://dumbhealthy.com/policies/refund-policy)
