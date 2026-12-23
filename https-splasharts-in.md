@@ -6,355 +6,355 @@
 - Timezone: Asia/Kolkata
 - Created At: 2024-09-08T14:30:33Z
 - Contact Email: info@splasharts.in
-- Updated At: 2026-12-16T00:27:02.647Z
+- Updated At: 2026-12-23T00:27:44.337Z
 
 ## Products
 
 - [Naruto DIY Wood Painting Kit | Sasuke & Kakashi Wooden Cutouts](https://splasharts.in/products/naruto-diy-kit-for-kids): Naruto DIY kit wood painting kit with Sasuke & Kakashi cutouts, paints & brushes. Fun, creative art activity for kids and perfect gift idea
-  Updated: 2026-12-15T01:23:18Z
+  Updated: 2026-12-16T18:24:17Z
   Vendor: splashdiy
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0682/8690/6525/files/naruto-diy-wood-painting-kit-for-kids-sasuke-kakashi-wooden-894.webp?v=1780397165
   Price: ₹599.00 INR
 - [Spiderman DIY kit |Paint Your Own Wooden Craft Kit for Kids](https://splasharts.in/products/spiderman-diy-kit): Create your own superhero art with the Spiderman DIY Kit by SPLASH DIY. Includes wooden cutout, colors & brush. Fun, creative activity for kids and perfect for gifting.
-  Updated: 2026-12-14T04:52:41Z
+  Updated: 2026-12-16T18:24:17Z
   Vendor: splashdiy
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0682/8690/6525/files/spiderman-diy-kit-paint-your-own-wooden-craft-for-kids-splash-429.webp?v=1779699481
   Price: ₹450.00 INR
 - [Barbie DIY Wood Painting Kit for Kids | Paint Your Own Barbie Kit](https://splasharts.in/products/barbie-diy-kit): Barbie DIY painting kit for kids with wooden cutout and keychains. Creative art and craft activity that builds skills. Perfect gift for girls.
-  Updated: 2026-12-14T04:52:41Z
+  Updated: 2026-12-16T18:24:18Z
   Vendor: splashdiy
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0682/8690/6525/files/barbie-diy-wood-painting-kit-for-kids-paint-your-own-craft-101.webp?v=1779699508
   Price: ₹399.00 INR
 - [Car DIY Wood Painting Kit for Kids | Paint Your Own 8 inch Car](https://splasharts.in/products/car-diy-kit): Car DIY painting kit for kids with 8-inch wooden car and keychains. Fun art and craft activity that boosts creativity. Perfect gift for age 4+
-  Updated: 2026-12-14T04:52:41Z
+  Updated: 2026-12-16T18:24:18Z
   Vendor: splashdiy
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0682/8690/6525/files/car-diy-wood-painting-kit-for-kids-paint-your-own-8-inch-wooden-977.webp?v=1779699534
   Price: ₹450.00 INR
 - [Aeroplane DIY Kit for Kids | Paint Your Own Aeroplane Kit](https://splasharts.in/products/aeroplane-diy-kit): Aeroplane DIY Kit for kids with wooden airplane, keychain & magnets. Fun painting craft activity that boosts creativity. Perfect gift for age 4+.
-  Updated: 2026-12-14T04:52:41Z
+  Updated: 2026-12-16T18:24:18Z
   Vendor: splashdiy
   Product Type: Character
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0682/8690/6525/files/aeroplane-diy-kit-for-kids-paint-your-own-wooden-airplane-craft-693.webp?v=1779699560
   Price: ₹599.00 INR
 - [Dinosaur DIY Paint Kit Kids Creative Craft Set](https://splasharts.in/products/dinasour-diy-kit): The Dinosaur DIY Kit contains pre-marked wooden cutouts, watercolors, brushes, a palette, and a sketch pen. Kids build and paint models using sustainable materials.
-  Updated: 2026-12-14T04:52:42Z
+  Updated: 2026-12-16T18:24:19Z
   Vendor: splashdiy
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0682/8690/6525/files/dinasaur-diy-kit-i-splash-782.webp?v=1779699592
   Price: ₹450.00 INR
 - [Unicorn DIY Kit | Paint Your Own Wooden Craft for Kids](https://splasharts.in/products/unicorn-diy-kit): Let kids create magical art with the Unicorn DIY Kit for Kids. Includes wooden cutout, colors & brush. Perfect creative activity for kids.
-  Updated: 2026-12-14T04:52:42Z
+  Updated: 2026-12-16T18:24:19Z
   Vendor: splashdiy
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0682/8690/6525/files/unicorn-diy-kit-paint-your-own-wooden-craft-for-kids-splash-by-arts-286.webp?v=1779699623
   Price: ₹450.00 INR
 - [One Piece Luffy DIY Wooden Paint Kit for Kids Splash Arts](https://splasharts.in/products/onepiece-monkey-d-luffy-diy-kit): Monkey D. Luffy DIY Kit features pre-marked wooden cutouts with watercolors and brushes. This Splash Arts India set uses safe materials for child craft projects.
-  Updated: 2026-12-14T04:52:42Z
+  Updated: 2026-12-16T18:24:19Z
   Vendor: splashdiy
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0682/8690/6525/files/one-piece-monkey-d-luffy-diy-kit-paint-your-own-wooden-craft-977.webp?v=1779699651
   Price: ₹450.00 INR
 - [Minion DIY Paint Your Own 8 inch Wooden Car Craft Kit](https://splasharts.in/products/minion-diy-kit): The Minion DIY Kit includes an 8 inch wooden cutout with watercolors and brushes. This SPLASH DIY set features eco friendly materials and a storage bag.
-  Updated: 2026-12-14T04:52:42Z
+  Updated: 2026-12-16T18:24:19Z
   Vendor: splashdiy
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0682/8690/6525/files/minion-diy-kit-i-paint-your-own-8-inch-wooden-car-craft-splash-748.webp?v=1779699679
   Price: ₹450.00 INR
 - [Mermaid DIY Kit | Paint Your Own 8 inch Wooden Car Craft Kit](https://splasharts.in/products/mermaid-diy-kit): Create magical ocean art with the Mermaid DIY Kit by SPLASH DIY. Includes 8-inch wooden cutout, colors & brush. Perfect creative activity and gift for kid.
-  Updated: 2026-12-14T04:52:42Z
+  Updated: 2026-12-16T18:24:20Z
   Vendor: splashdiy
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0682/8690/6525/files/mermaid-diy-kit-paint-your-own-8-inch-wooden-car-craft-splash-390.webp?v=1779699705
   Price: ₹450.00 INR
 - [Iron Man DIY Kit | Paint Your Own 8 inch Wooden Car Craft Kit](https://splasharts.in/products/ironman-diy-kit): Let kids enjoy a fun painting activity with this Iron Man DIY Kit. Includes 8-inch wooden cutout, colors, and brush—perfect for creativity, learning, and gifting.
-  Updated: 2026-12-14T04:52:42Z
+  Updated: 2026-12-16T18:24:20Z
   Vendor: splashdiy
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0682/8690/6525/files/iron-man-diy-kit-paint-your-own-8-inch-wooden-car-craft-splash-955.webp?v=1779699732
   Price: ₹499.00 INR
 - [Hulk DIY Kit | Paint Your Own 8 inch Wooden Car Craft Kit](https://splasharts.in/products/hulk-diy-kit): Let kids enjoy a fun painting activity with this Hulk DIY Kit. Includes 8-inch wooden cutout, colors, and brush—perfect for creative play, learning, and gifting.
-  Updated: 2026-12-14T04:52:43Z
+  Updated: 2026-12-16T18:24:20Z
   Vendor: splashdiy
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0682/8690/6525/files/hulk-diy-kit-paint-your-own-8-inch-wooden-car-craft-splash-by-arts-197.webp?v=1779699761
   Price: ₹499.00 INR
 - [Mandala Coaster DIY Kit for Kids & Adults | Paint Your Own Coasters](https://splasharts.in/products/mandala-coaster-diy-kit): Mandala coaster DIY kit for kids and adults, paint your own wooden coasters, flower theme craft activity, birthday return gift
-  Updated: 2026-12-14T04:52:43Z
+  Updated: 2026-12-16T18:24:21Z
   Vendor: splashdiy
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0682/8690/6525/files/mandala-coaster-diy-kit-for-kids-adults-paint-your-own-wooden-937.webp?v=1779699787
   Price: ₹599.00 INR
 - [Flower Double Layered Rangoli Design DIY Kit](https://splasharts.in/products/blue-rangoli-design-diy-kit): Create beautiful colorful rangoli mandala art with the SPLASH DIY Kit. Includes pre-marked designs, colors, mirrors, glue & tools for fun festive creativity and home decor. Inspired by traditional Indian rangoli art.
-  Updated: 2026-12-14T04:52:43Z
+  Updated: 2026-12-16T18:24:21Z
   Vendor: splashdiy
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0682/8690/6525/files/flower-double-layered-rangoli-design-diy-kit-i-splash-by-arts-184.webp?v=1779699828
   Price: ₹299.00 INR
 - [Petal Double Layered Rangoli Design DIY Kit I](https://splasharts.in/products/red-rangoli-design-diy-kit): Create beautiful colorful rangoli mandala art diy Kit. Includes pre-marked designs, colors, mirrors, glue & tools for fun festive creativity and home decor. Inspired by traditional Indian rangoli art.
-  Updated: 2026-12-14T04:52:43Z
+  Updated: 2026-12-16T18:24:21Z
   Vendor: splashdiy
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0682/8690/6525/files/petal-double-layered-rangoli-design-diy-kit-i-splash-by-arts-539.webp?v=1788934307
   Price: ₹299.00 INR
 - [Animal Bookmark DIY Kit Create 10 Unique Art Designs](https://splasharts.in/products/animal-bookmark-diy-kit): The Animal Bookmark DIY Kit includes 10 pre-printed cutouts with inspirational quotes and 12 brush pens. This SPLASH DIY Kit provides animal facts for learning.
-  Updated: 2026-07-10T12:12:37Z
+  Updated: 2026-12-16T18:24:21Z
   Vendor: splashdiy
   Product Type: Bookmark
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0682/8690/6525/files/animal-bookmark-diy-kit-i-splash-736.webp?v=1779699897
   Price: ₹199.00 INR
 - [Anime Character Bookmark DIY Kit for Reading Fun](https://splasharts.in/products/anime-character-bookmark-diy-kit): Anime enthusiasts create custom bookmarks with the Anime Character Bookmark DIY Kit. This set includes 10 pre-printed cutouts, 12 brush pens, and character facts.
-  Updated: 2026-07-10T12:12:37Z
+  Updated: 2026-12-16T18:24:22Z
   Vendor: splashdiy
   Product Type: Bookmark
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0682/8690/6525/files/anime-character-bookmark-diy-kit-i-splash-333.webp?v=1779699928
   Price: ₹199.00 INR
 - [Leaf and Flower Double Layerd  Rangoli Design - 9inch DIY Kit](https://splasharts.in/products/big-rangoli-design-9inch): Design a beautiful festive rangoli with the Leaf and Flower Double Layered 9 Inch DIY Kit by SPLASH DIY. Includes pre-marked wooden rangoli, colors, mirrors, glue and decorative accessories for creative fun.
-  Updated: 2026-12-14T04:52:43Z
+  Updated: 2026-12-16T18:24:22Z
   Vendor: splashdiy
   Product Type: Festival
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0682/8690/6525/files/leaf-and-flower-double-layerd-rangoli-design-9inch-diy-kit-i-splash-611.webp?v=1788933885
   Price: ₹499.00 INR
 - [DIY Ceramic Tea Light Candle Holder Craft Kit for Kids](https://splasharts.in/products/tea-light-holder-making-splash-diy-kit): Ceramic Tea Light Holders DIY Kit by SPLASH DIY with paint colors, decorative materials and ceramic candle holders for festive home decor and kids creative activity.
-  Updated: 2026-12-14T04:52:43Z
+  Updated: 2026-12-16T18:24:22Z
   Vendor: splashdiy
   Product Type: Festival
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0682/8690/6525/files/tea-light-candle-holder-splash-diy-by-arts-festival-333.webp?v=1779700014
   Price: ₹399.00 INR
 - [5 Animal Bookmark DIY Kit Crafting Set for Kids](https://splasharts.in/products/5-animal-bookmark-diy-kit): The 5 Animal Bookmark DIY Kit includes 5 pre-printed animal bookmarks with quotes and 12 brushes. This SPLASH DIY Kit provides materials for personalized designs.
-  Updated: 2026-07-10T12:12:38Z
+  Updated: 2026-12-16T18:24:22Z
   Vendor: splashdiy
   Product Type: Bookmark
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0682/8690/6525/files/5-animal-bookmark-diy-kit-i-splash-344.webp?v=1779700055
   Price: ₹149.00 INR
 - [Fairytale Bookmark DIY Kit Elsa Barbie Mermaid Craft](https://splasharts.in/products/fairytale-bookmark-diy-kit): Fairytale Bookmark DIY Kit includes five pre-printed cutouts of Barbie, Elsa, Anna, and a mermaid. Each bookmark features inspirational quotes and character art.
-  Updated: 2026-07-10T12:12:38Z
+  Updated: 2026-12-16T18:24:23Z
   Vendor: splashdiy
   Product Type: Bookmark
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0682/8690/6525/files/fairytale-bookmark-diy-kit-i-splash-779.webp?v=1779700079
   Price: ₹149.00 INR
 - [Flower Tea Light Candle Holder DIY Kit Craft Set](https://splasharts.in/products/flower-tea-light-candle-holder-diy-kit-i-splash-diy-kit): The Flower Tea Light Candle Holder DIY Kit by SPLASH DIY includes two flower bases and three acrylic colors. Children decorate holders for festivals and home decor.
-  Updated: 2026-12-14T04:52:43Z
+  Updated: 2026-12-16T18:24:23Z
   Vendor: splashdiy
   Product Type: Festival
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0682/8690/6525/files/flower-tea-light-candle-holder-diy-kit-splash-by-arts-festival-531.webp?v=1788934804
   Price: ₹399.00 INR
 - [Peacock Tea Light Candle Holder DIY Craft Painting Kit](https://splasharts.in/products/peacock-tea-light-candle-holder-diy-kit): Peacock Tea Light Candle Holder DIY Kit comes with paint colors, decorative materials and candle holders for festive home decor and kids creative activity.
-  Updated: 2026-12-14T04:52:44Z
+  Updated: 2026-12-16T18:24:23Z
   Vendor: splashdiy
   Product Type: Festival
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0682/8690/6525/files/peacock-tea-light-candle-holder-diy-kit-splash-by-arts-festival-846.webp?v=1788934874
   Price: ₹399.00 INR
 - [Floral Tea Light and Leaf Rangoli Design DIY Kit](https://splasharts.in/products/leaf-and-flower-double-layerd-rangoli-diy-kit): Create stunning festive decor with the Floral Tea Light and Leaf Rangoli Design DIY Kit. Includes rangoli base, tea light holders, colors, mirrors, glue and decorative accessories for creative fun.
-  Updated: 2026-12-14T04:52:44Z
+  Updated: 2026-12-16T18:24:24Z
   Vendor: splashdiy
   Product Type: Festival
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0682/8690/6525/files/floral-tea-light-and-leaf-rangoli-design-diy-kit-i-splash-by-arts-736.webp?v=1779700149
   Price: ₹599.00 INR
 - [Festive Blossom Double Layered Rangoli 9 inch DIY Kit](https://splasharts.in/products/festive-blossom-double-layerd-rangoli-design-diy-kit-9inch-i-splash-diy-kit-layerd-rangoli-design-diy-kit-9inch-i-splash-diy-kit): Festive Blossom Double Layered Rangoli Design DIY Kit measures 9 inches. SPLASH DIY Kit includes pre-marked patterns, 12 acrylic sets, and 3 decorative types.
-  Updated: 2026-12-14T04:52:44Z
+  Updated: 2026-12-16T18:24:24Z
   Vendor: splashdiy
   Product Type: Festival
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0682/8690/6525/files/festive-blossom-double-layerd-rangoli-design-diy-kit-9inch-i-splash-803.webp?v=1788934005
   Price: ₹499.00 INR
 - [Circle Spark Tea Light Candle Holder DIY Craft Kit](https://splasharts.in/products/circle-tea-light-candle-holder-diy-kit-splash-diy-kit): Create beautiful festive decor with the Circle Spark Tea Light Candle Holder DIY Kit by SPLASH DIY. Includes colors, kundans, glue, dotting tool & tea lights.
-  Updated: 2026-12-14T04:52:44Z
+  Updated: 2026-12-16T18:24:24Z
   Vendor: splashdiy
   Product Type: Festival
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0682/8690/6525/files/circle-spark-tea-light-candle-holder-diy-kit-splash-festival-416.webp?v=1788934644
   Price: ₹299.00 INR
 - [Floral Tea Light Candle Holder DIY Craft Kit Splash](https://splasharts.in/products/floral-tea-light-candle-holder-diy-kit-splash-diy-kit): Floral Tea Light and Leaf Rangoli Design DIY Kit with floral rangoli pattern, tea light holders, acrylic colors, mirrors and decorative materials for festive home decoration.
-  Updated: 2026-12-14T04:52:44Z
+  Updated: 2026-12-16T18:24:24Z
   Vendor: splashdiy
   Product Type: Festival
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0682/8690/6525/files/floral-tea-light-candle-holder-diy-kit-splash-by-arts-festival-149.webp?v=1788934726
   Price: ₹399.00 INR
 - [Peacock & Flower Block Painting DIY Kit |Paint Your Own Tote Bag](https://splasharts.in/products/peacock-flower-block-printing-diy-kit-splash-diy-kit): Peacock & Flower Block Painting DIY Kit . Includes wooden blocks, colors, and tools for a fun, creative activity perfect for gifting, and return favors.
-  Updated: 2026-12-15T01:22:54Z
+  Updated: 2026-12-16T18:24:25Z
   Vendor: splashdiy
   Product Type: indianart
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0682/8690/6525/files/peacock-flower-block-painting-diy-kit-paint-your-own-tote-bag-102_b428bf5b-6ed7-4f78-bc66-649866095ddc.webp?v=1779961840
   Price: ₹399.00 INR
 - [Elephant & Flower Block Painting DIY Kit | Paint Your Own Tote Bag](https://splasharts.in/products/elephant-flower-block-printing-diy-kit-splash-diy-kit): Elephant & Flower Block Painting DIY Kit .Includes wooden blocks, colors, and tools for a fun, creative activity perfect for gifting, and return favors.
-  Updated: 2026-12-14T04:53:38Z
+  Updated: 2026-12-16T18:24:25Z
   Vendor: splashdiy
   Product Type: indianart
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0682/8690/6525/files/elephant-flower-block-painting-diy-kit-paint-your-own-tote-bag-471_ef8ea962-857f-4279-bc1b-0b29fbb1bd78.webp?v=1779961569
   Price: ₹399.00 INR
 - [Tree & Flower Block Painting DIY Kit | Paint Your Own Tote Bag](https://splasharts.in/products/tree-flower-block-printing-diy-kit-splash-diy-kit): Tree & Flower Block Painting DIY Kit for kids. Includes wooden blocks, colors, and tools for a fun, creative activity—perfect for learning, gifting, and return favors.
-  Updated: 2026-12-15T01:21:01Z
+  Updated: 2026-12-16T18:24:25Z
   Vendor: splashdiy
   Product Type: indianart
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0682/8690/6525/files/tree-flower-block-painting-diy-kit-with-tote-bag-paint-your-own-799_aa33c9b7-5c6e-41c1-99a0-7e0b4930258a.webp?v=1779961383
   Price: ₹399.00 INR
 - [Avengers Coaster DIY Kit for Kids | Paint Your Own Wooden Coasters](https://splasharts.in/products/avenger-coaster-diy-kit): Avengers Coaster DIY Kit for kids paint your own wooden coasters with superhero theme. Fun and creative activity, perfect for birthday return gifts.
-  Updated: 2026-12-14T04:52:44Z
+  Updated: 2026-12-16T18:24:25Z
   Vendor: splashdiy
   Product Type: coaster
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0682/8690/6525/files/avengers-coaster-diy-kit-for-kids-paint-your-own-wooden-coasters-736.webp?v=1779700308
   Price: ₹399.00 INR
 - [Floral Coaster DIY Kit for Kids & Adults | Paint Your Own Coasters](https://splasharts.in/products/floral-coaster-diy-kit): Floral Coaster DIY Kit paint your own wooden coasters with beautiful flower designs. Fun, creative activity for kids and adults, perfect for birthday gifts.
-  Updated: 2026-12-14T04:52:45Z
+  Updated: 2026-12-16T18:24:26Z
   Vendor: splashdiy
   Product Type: coaster
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0682/8690/6525/files/floral-coaster-diy-kit-for-kids-adults-paint-your-own-wooden-645.webp?v=1779700322
   Price: ₹399.00 INR
 - [SPLASH DIY Christmas Ornament Kit Holiday Craft Set](https://splasharts.in/products/splash-diy-christmas-ornament-kit): The SPLASH DIY Christmas Ornament Kit contains 5 pre-marked wooden ornaments for painting. This holiday product provides a canvas for personal creativity and art.
-  Updated: 2026-12-14T04:52:45Z
+  Updated: 2026-12-16T18:24:26Z
   Vendor: splashdiy
   Product Type: Festival
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0682/8690/6525/files/splash-diy-christmas-ornament-kit-festival-176.webp?v=1779700343
   Price: ₹399.00 INR
 - [Christmas Figurine Coloring Kit | Paint Your Own Fridge Magnet](https://splasharts.in/products/splash-diy-christmas-figurine-coloring-kit): Enjoy festive creativity with the Christmas Figurine Fridge Magnet  Coloring Kit. Includes adorable Christmas-themed figurines,colors & decorating accessories.
-  Updated: 2026-12-14T04:52:45Z
+  Updated: 2026-12-16T18:24:26Z
   Vendor: splashdiy
   Product Type: Festival
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0682/8690/6525/files/christmas-figurine-coloring-kit-paint-your-own-fridge-magnet-splash-864.webp?v=1779700364
   Price: ₹499.00 INR
 - [DIY Christmas Plantable Ornament Santa Coloring Kit](https://splasharts.in/products/splash-diy-christmas-plantable-ornament-santa-figurine-coloring-kit): The SPLASH DIY Christmas Plantable Ornament and Santa Figurine Coloring Kit contains seed ornaments for planting and a Santa figure for holiday home decoration.
-  Updated: 2026-07-10T12:12:40Z
+  Updated: 2026-12-16T18:24:27Z
   Vendor: splashdiy
   Product Type: Festival
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0682/8690/6525/files/splash-diy-christmas-plantable-ornament-santa-figurine-coloring-kit-445.webp?v=1779700383
   Price: ₹299.00 INR
 - [Leaf Ganesha Wooden Effect Nameplate Home Decor](https://splasharts.in/products/ganesha-wooden-effect-nameplate): The Leaf Ganesha Wooden Effect Nameplate features durable MDF marine wood construction. This customized door plaque displays family names and house numbers.
-  Updated: 2026-12-14T04:52:45Z
+  Updated: 2026-12-16T18:24:27Z
   Vendor: splasharts
   Product Type: nameplate
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0682/8690/6525/files/leaf-ganesha-wooden-effect-nameplate-925.webp?v=1785303598
   Price: ₹2,199.00 INR
 - [Ganesha Wooden Effect Nameplate Spiritual Door Decor](https://splasharts.in/products/ganesha-wooden-effect-nameplate-copy): The Ganesha Wooden Effect Nameplate features premium MDF marine wood construction. This entrance accessory provides durability and a wood appearance for homes.
-  Updated: 2026-12-14T04:52:45Z
+  Updated: 2026-12-16T18:24:27Z
   Vendor: splasharts
   Product Type: nameplate
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0682/8690/6525/files/ganesha-wooden-effect-nameplate-606.webp?v=1779700423
   Price: ₹2,499.00 INR
 - [Lotus Nameplate Elegant Floral Entrance Decor](https://splasharts.in/products/lotus-nameplate): The SplashArts Lotus Nameplate features MDF marine wood construction and Vastu principles. This door plate provides durability plus symbols of purity and harmony.
-  Updated: 2026-12-14T04:52:45Z
+  Updated: 2026-12-16T18:24:27Z
   Vendor: splasharts
   Product Type: nameplate
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0682/8690/6525/files/lotus-nameplate-903.webp?v=1785327854
   Price: ₹2,299.00 INR
 - [Elegant Peacock Nameplate for Sophisticated Entrances](https://splasharts.in/products/peacock-nameplate-1): The Peacock Nameplate features a majestic motif on high-quality MDF marine wood. This personalized door accessory provides a durable finish for home entrances.
-  Updated: 2026-12-14T04:52:46Z
+  Updated: 2026-12-16T18:24:28Z
   Vendor: splasharts
   Product Type: nameplate
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0682/8690/6525/files/peacock-nameplate-593.webp?v=1779700473
   Price: ₹3,899.00 INR
 - [Divine Ganesha Nameplate for Home Entrance Decor](https://splasharts.in/products/divine-ganesha-nameplate): The Divine Ganesha Nameplate features MDF marine wood construction for durability. This entrance accessory displays spiritual symbols to represent enlightenment.
-  Updated: 2026-12-14T04:52:46Z
+  Updated: 2026-12-16T18:24:28Z
   Vendor: splasharts
   Product Type: nameplate
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0682/8690/6525/files/divine-ganesha-nameplate-984.webp?v=1779700545
   Price: ₹2,199.00 INR
 - [Tree of Life Nameplate for Home Entrance Decor](https://splasharts.in/products/tree-of-life-nameplate): The Tree of Life Nameplate features MDF marine wood construction for home entrances. This Vastu item symbolizes harmony and prosperity with a durable finish.
-  Updated: 2026-12-14T04:52:46Z
+  Updated: 2026-12-16T18:24:29Z
   Vendor: splasharts
   Product Type: nameplate
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0682/8690/6525/files/tree-of-life-nameplate-237.webp?v=1785327651
   Price: ₹2,299.00 INR
 - [Pichawai Nameplate Traditional Indian Door Decor](https://splasharts.in/products/pichawai-nameplate): The Pichawai Nameplate features traditional Indian motifs and contemporary design. This door accessory reflects identity and brings positive energy to home facades.
-  Updated: 2026-12-14T04:52:46Z
+  Updated: 2026-12-16T18:24:29Z
   Vendor: splasharts
   Product Type: nameplate
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0682/8690/6525/files/pichawai-nameplate-360.webp?v=1779700682
   Price: ₹3,799.00 INR
 - [Classic Brown Nameplate](https://splasharts.in/products/classic-brown-nameplate): Make your entrance truly yours with our handcrafted personalized wooden nameplate.
-  Updated: 2026-12-14T04:52:47Z
+  Updated: 2026-12-16T18:24:29Z
   Vendor: splasharts
   Product Type: nameplate
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0682/8690/6525/files/d44c204ae51df5e4ed3564b4fa9238c5.png?v=1790847835
   Price: ₹2,599.00 INR
 - [Love in the Air Nameplate for Elegant Office Doors](https://splasharts.in/products/love-in-the-air-nameplate): The Love in the Air Nameplate features premium canvas board construction for home entrances and interiors. This product provides door identification and decor.
-  Updated: 2026-12-14T04:52:47Z
+  Updated: 2026-12-16T18:24:29Z
   Vendor: splasharts
   Product Type: nameplate
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0682/8690/6525/files/love-in-the-air-nameplate-468.webp?v=1779700750
   Price: ₹2,599.00 INR
 - [Love Birds Nameplate for Office Door Decor SplashArts](https://splasharts.in/products/love-birds-nameplate): The Love Birds Nameplate features a canvas board measuring 17.3cm by 53cm. This customized door sign includes a bird motif and weighs little for easy installation.
-  Updated: 2026-12-14T04:52:47Z
+  Updated: 2026-12-16T18:24:30Z
   Vendor: splasharts
   Product Type: nameplate
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0682/8690/6525/files/love-birds-nameplate-749.webp?v=1779700878
   Price: ₹2,599.00 INR
 - [Tree Branch Nameplate Personalized Nature Door Decor](https://splasharts.in/products/tree-branch-nameplate): The Tree Branch Nameplate features 8mm MDF Marine Wood for durability. This personalized door decor identifies homes using nature themes and rustic attributes.
-  Updated: 2026-12-14T04:52:47Z
+  Updated: 2026-12-16T18:24:31Z
   Vendor: splasharts
   Product Type: nameplate
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0682/8690/6525/files/tree-branch-nameplate-726.webp?v=1779700937
   Price: ₹2,299.00 INR
 - [Kalash Nameplate Vastu Door Decor for Prosperity](https://splasharts.in/products/kalash-nameplate): The Kalash Nameplate features 8mm MDF Marine Wood construction. This personalized door sign incorporates Vastu symbols for abundance and prosperity at home entrances.
-  Updated: 2026-12-14T04:52:48Z
+  Updated: 2026-12-16T18:24:31Z
   Vendor: splasharts
   Product Type: nameplate
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0682/8690/6525/files/kalash-nameplate-131.webp?v=1779700975
   Price: ₹2,299.00 INR
 - [Floral Nameplate with Vibrant Botanical Designs](https://splasharts.in/products/floral-nameplate): Floral Nameplate features floral motifs on 8mm MDF Marine Wood. This door nameplate provides durability and nature themes for home entrances and office decor.
-  Updated: 2026-12-14T04:52:48Z
+  Updated: 2026-12-16T18:24:31Z
   Vendor: splasharts
   Product Type: nameplate
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0682/8690/6525/files/floral-nameplate-462.webp?v=1779701043
   Price: ₹2,299.00 INR
 - [Welcome Ganesha Nameplate Spiritual Door Decor Entrance](https://splasharts.in/products/welcome-ganesha-nameplate): The Welcome Ganesha Nameplate features a Lord Ganesha depiction on a door name plate. This item provides spiritual symbolism and prosperity for home entrances.
-  Updated: 2026-12-14T04:52:48Z
+  Updated: 2026-12-16T18:24:32Z
   Vendor: splasharts
   Product Type: nameplate
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0682/8690/6525/files/welcome-ganesha-nameplate-695.webp?v=1779701121
   Price: ₹1,599.00 INR
 - [Aquatic Kids Nameplate Personalized Ocean Room Decor](https://splasharts.in/products/aquatic-kids-nameplate): The Aquatic Kids Nameplate features handcrafted wood construction with illustrations of fish, starfish, and dolphins to display a child name on bedroom walls.
-  Updated: 2026-07-10T12:12:43Z
+  Updated: 2026-12-16T18:24:32Z
   Vendor: splashdiy
   Product Type: 
   Availability: Available
@@ -368,7 +368,7 @@
     Image: https://cdn.shopify.com/s/files/1/0682/8690/6525/files/aquatic-kids-nameplate-option-2-695.webp?v=1779701157
     Price: ₹899.00 INR
 - [Personalized Cars Kids Nameplate for Bedroom Decor](https://splasharts.in/products/diansour-kids-nameplate): Cars Kids Nameplate features wood construction and car themed visuals. This personalized room decor includes images of roads and traffic signs for children.
-  Updated: 2026-07-10T12:12:43Z
+  Updated: 2026-12-16T18:24:32Z
   Vendor: splashdiy
   Product Type: 
   Availability: Available
@@ -390,14 +390,14 @@
     Image: https://cdn.shopify.com/s/files/1/0682/8690/6525/files/cars-kids-nameplate-option-4-308.webp?v=1779701182
     Price: ₹899.00 INR
 - [Bat Ball Kids Nameplate Personalized Sports Room Decor](https://splasharts.in/products/cars-kids-nameplate): The Bat Ball Kids Nameplate features wooden construction with cricket and baseball graphics. This personalized decor item provides a durable and rustic finish.
-  Updated: 2026-12-14T04:52:59Z
+  Updated: 2026-12-16T18:24:33Z
   Vendor: splashdiy
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0682/8690/6525/files/bat-ball-kids-nameplate-172.webp?v=1779701188
   Price: ₹999.00 INR
 - [Dinosaur Kids Nameplate Handcrafted Room Decor](https://splasharts.in/products/dinosaur-kids-nameplate): This handcrafted wooden Dinosaur Kids Nameplate features jungle motifs and dinosaur illustrations. The product displays a child name for bedroom wall decor.
-  Updated: 2026-07-10T12:12:44Z
+  Updated: 2026-12-16T18:24:33Z
   Vendor: splashdiy
   Product Type: 
   Availability: Available
@@ -419,28 +419,28 @@
     Image: https://cdn.shopify.com/s/files/1/0682/8690/6525/files/dinosaur-kids-nameplate-option-4-136.webp?v=1779701215
     Price: ₹899.00 INR
 - [Personalized Cars Kids Nameplate Vibrant Room Decor](https://splasharts.in/products/cars-kids-nameplate-1): The Cars Kids Nameplate features personalized wood construction with car graphics. This handcrafted item includes illustrations of vehicles, roads and signs.
-  Updated: 2026-12-14T04:52:59Z
+  Updated: 2026-12-16T18:24:33Z
   Vendor: splashdiy
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0682/8690/6525/files/cars-kids-nameplate-289.webp?v=1779701238
   Price: ₹999.00 INR
 - [Divine Ganesha Blessing Nameplate for Home Entrance](https://splasharts.in/products/divine-ganesha-blessing-nameplate): The Divine Ganesha Blessing Nameplate features Lord Ganesha symbols for prosperity. This door accessory uses durable materials to enhance home entrance spaces.
-  Updated: 2026-12-14T04:53:00Z
+  Updated: 2026-12-16T18:24:34Z
   Vendor: splasharts
   Product Type: nameplate
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0682/8690/6525/files/divine-ganesha-blessing-nameplate-592.webp?v=1779701354
   Price: ₹2,699.00 INR
 - [Handcrafted Wooden Bark Nameplate for Office Doors](https://splasharts.in/products/wooden-bark-nameplate): The Handcrafted Wooden Bark Nameplate features MDF Marine Wood and a hut design. This nameplate displays family names and house numbers on home entrance doors.
-  Updated: 2026-12-14T04:53:00Z
+  Updated: 2026-12-17T14:45:21Z
   Vendor: splasharts
   Product Type: nameplate
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0682/8690/6525/files/5f28b05d-c23d-4329-910a-1bcfc193ea58.webp?v=1796725185
-  Price: ₹2,399.00 INR
+  Price: ₹2,599.00 INR
 - [Live Product Options Dimension Crop dynamic custom tool](https://splasharts.in/products/live-product-options-dimension-crop): Enhance your shopping experience with Live Product Options Dimension Crop for customizable and dynamic product selections.
-  Updated: 2026-07-10T12:12:45Z
+  Updated: 2026-12-16T18:24:35Z
   Vendor: SplashArts
   Product Type: 
   Availability: Available
@@ -455,112 +455,112 @@
     Availability: Available
     Price: ₹200.00 INR
 - [Sweet Home Nameplate Decorative Door Decor Welcome Sign](https://splasharts.in/products/sweet-home-nameplate): Elevate your home's charm with our customizable Sweet Home Nameplate, a perfect symbol of love and togetherness.
-  Updated: 2026-12-14T04:53:00Z
+  Updated: 2026-12-16T18:24:35Z
   Vendor: splasharts
   Product Type: nameplate
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0682/8690/6525/files/sweet-home-nameplate-667.webp?v=1779701458
   Price: ₹2,399.00 INR
 - [Blossom Nameplate Elegant Floral Office Door Decor](https://splasharts.in/products/blossom-nameplate): Enhance your home with the Blossom Nameplate, featuring customizable love birds design, perfect for celebrating love and togetherness.
-  Updated: 2026-12-14T04:53:00Z
+  Updated: 2026-12-16T18:24:36Z
   Vendor: splasharts
   Product Type: nameplate
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0682/8690/6525/files/blossom-nameplate-867.webp?v=1779701497
   Price: ₹2,099.00 INR
 - [Royal Charm Nameplate Elegant Office Door Decor](https://splasharts.in/products/royal-charm): Discover the Moonshine Love Nameplate, a romantic canvas piece perfect for celebrating love with customizable designs.
-  Updated: 2026-12-14T04:53:01Z
+  Updated: 2026-12-16T18:24:36Z
   Vendor: splasharts
   Product Type: nameplate
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0682/8690/6525/files/royal-charm-nameplate-981.webp?v=1779701561
   Price: ₹2,099.00 INR
 - [Sunflower Blossom Nameplate Premium Wood Office Decor](https://splasharts.in/products/sunflower-blossom-nameplate): Brighten your home with our customizable Sunflower Blossom Nameplate, perfect for adding a cheerful touch to any space.
-  Updated: 2026-12-14T04:53:01Z
+  Updated: 2026-12-16T18:24:36Z
   Vendor: splasharts
   Product Type: nameplate
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0682/8690/6525/files/sunflower-blossom-nameplate-963.webp?v=1779701602
   Price: ₹1,999.00 INR
 - [Royal Touch Nameplate Luxury Office Door Decor SplashArts](https://splasharts.in/products/royal-touch-nameplate): Enhance your entrance with the Royal Touch Nameplate, a customizable MDF masterpiece that radiates elegance and charm.
-  Updated: 2026-12-14T04:53:01Z
+  Updated: 2026-12-16T18:24:37Z
   Vendor: splasharts
   Product Type: nameplate
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0682/8690/6525/files/royal-touch-nameplate-182.webp?v=1779701649
   Price: ₹1,999.00 INR
 - [Personalized Blossom Wood Nameplate for Elegant Doors](https://splasharts.in/products/blossom-on-wood-nameplate): Elevate your entrance with the Blossom on Wood Nameplate, a personalized, durable, and elegantly designed home décor piece.
-  Updated: 2026-12-15T01:22:29Z
+  Updated: 2026-12-16T18:24:37Z
   Vendor: splasharts
   Product Type: nameplate
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0682/8690/6525/files/blossom-on-wood-nameplate-680.webp?v=1779701685
   Price: ₹1,999.00 INR
 - [Sunrise Boho Style Nameplate Modern Office Door Decor](https://splasharts.in/products/sunrise-boho-style-nameplate): Enhance your home with the Green Ganesha Nameplate—personalized, elegant, and perfect for any entrance!
-  Updated: 2026-12-14T04:53:01Z
+  Updated: 2026-12-16T18:24:37Z
   Vendor: splasharts
   Product Type: nameplate
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0682/8690/6525/files/sunrise-boho-style-nameplate-505.webp?v=1779701778
   Price: ₹1,999.00 INR
 - [Peacock Feather Nameplate for Luxury Office Entrances](https://splasharts.in/products/peacock-feather-nameplate): Enhance your home with the Green Ganesha Nameplate—personalized, elegant, and perfect for any entrance!
-  Updated: 2026-12-14T04:53:01Z
+  Updated: 2026-12-16T18:24:38Z
   Vendor: splasharts
   Product Type: nameplate
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0682/8690/6525/files/peacock-feather-nameplate-625.webp?v=1779701821
   Price: ₹2,299.00 INR
 - [Natural Wood Finish Nameplate Elegant Office Decor](https://splasharts.in/products/natural-wood-finish-nameplate): Enhance your home with the Green Ganesha Nameplate—personalized, elegant, and perfect for any entrance!
-  Updated: 2026-12-14T04:53:01Z
+  Updated: 2026-12-16T18:24:38Z
   Vendor: splasharts
   Product Type: nameplate
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0682/8690/6525/files/natural-wood-finish-nameplate-799.webp?v=1779701860
   Price: ₹1,999.00 INR
 - [Rustic Brick Wall Nameplate Office Door Sign Decor](https://splasharts.in/products/brick-wall-nameplate): Enhance your home with the Green Ganesha Nameplate—personalized, elegant, and perfect for any entrance!
-  Updated: 2026-12-14T04:53:02Z
+  Updated: 2026-12-16T18:24:38Z
   Vendor: splasharts
   Product Type: nameplate
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0682/8690/6525/files/brick-wall-nameplate-330.webp?v=1779701910
   Price: ₹1,899.00 INR
 - [Buddha Blessing Nameplate Serene Spiritual Door Decor](https://splasharts.in/products/buddha-blessing-nameplate): Discover serenity with the Buddha Blessing Nameplate, a beautifully crafted symbol of peace and positivity for your home or office decor.
-  Updated: 2026-12-14T04:53:02Z
+  Updated: 2026-12-16T18:24:38Z
   Vendor: splasharts
   Product Type: nameplate
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0682/8690/6525/files/buddha-blessing-nameplate-469.webp?v=1779701961
   Price: ₹1,899.00 INR
 - [Lippan Mud Mirror Nameplate Traditional Kutch Decor](https://splasharts.in/products/mud-mirror-work-nameplate): Discover the elegance of the Mud Mirror Work Nameplate, a handcrafted piece that adds charm and personalization to your home’s entrance.
-  Updated: 2026-12-14T04:53:02Z
+  Updated: 2026-12-16T18:24:39Z
   Vendor: splasharts
   Product Type: nameplate
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0682/8690/6525/files/lippan-art-mud-mirror-work-nameplate-632.webp?v=1779702010
   Price: ₹2,999.00 INR
 - [Floral Blue Nameplate Elegant Door Decor for Home](https://splasharts.in/products/floral-blue-nameplate): Discover the Floral Blue Nameplate, a stylish and personalized decor piece to elevate your home with vibrant colors and a boho flair!
-  Updated: 2026-12-14T04:53:02Z
+  Updated: 2026-12-16T18:24:39Z
   Vendor: splasharts
   Product Type: nameplate
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0682/8690/6525/files/floral-blue-nameplate-531.webp?v=1779702055
   Price: ₹1,899.00 INR
 - [Personalized Family Surname Door Nameplate SplashArts](https://splasharts.in/products/family-surname-nameplate): Add a personal touch to your home with our Family Surname Nameplate, crafted for elegance and durability—perfect for welcoming guests!
-  Updated: 2026-12-14T04:53:02Z
+  Updated: 2026-12-16T18:24:39Z
   Vendor: splasharts
   Product Type: nameplate
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0682/8690/6525/files/family-surname-nameplate-197.webp?v=1779702136
   Price: ₹1,999.00 INR
 - [Classy Brown Nameplate Elegant Office Door Decor](https://splasharts.in/products/classy-brown-nameplate): Enhance your home’s charm with our Classy Brown Nameplate, a personalized and elegant addition that welcomes guests with style.
-  Updated: 2026-12-14T04:53:02Z
+  Updated: 2026-12-16T18:24:40Z
   Vendor: splasharts
   Product Type: nameplate
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0682/8690/6525/files/classy-brown-nameplate-387.webp?v=1779702174
   Price: ₹1,999.00 INR
 - [Naruto DIY Keychain Kit Paint Your Own Anime Craft](https://splasharts.in/products/naruto-diy-keychain-kit): Create your own unique Naruto DIY Keychain Kit and unleash your creativity with fun designs featuring your favorite characters!
-  Updated: 2026-08-11T04:54:37Z
+  Updated: 2026-12-16T18:24:40Z
   Vendor: SplashArts
   Product Type: Fridge Magnets,returngift
   Availability: Available
@@ -578,7 +578,7 @@
     Availability: Available
     Price: ₹850.00 INR
 - [Squid Game DIY Keychain Kit |Paint Your Own Fridge Magnet](https://splasharts.in/products/squid-game-diy-keychain-kit): Craft your own unique accessories with the Squid Game DIY Keychain Kit, perfect for fans seeking a fun and creative project!
-  Updated: 2026-07-10T12:12:48Z
+  Updated: 2026-12-16T18:24:40Z
   Vendor: SplashArts
   Product Type: Fridge Magnets,returngift
   Availability: Available
@@ -593,7 +593,7 @@
     Availability: Available
     Price: ₹850.00 INR
 - [Transport Fridge Magnet DIY Kit |Paint Your Own Fridge Magnet](https://splasharts.in/products/transport-diy-keychain-kit): Fun transport-themed fridge magnet DIY kit for kids with vehicle designs like car, airplane, bus, and auto rickshaw.
-  Updated: 2026-07-20T14:13:27Z
+  Updated: 2026-12-16T18:24:41Z
   Vendor: SplashArts
   Product Type: Fridge Magnets,returngift
   Availability: Available
@@ -611,7 +611,7 @@
     Image: https://cdn.shopify.com/s/files/1/0682/8690/6525/files/transport-fridge-magnet-diy-kit-paint-your-own-splash-by-arts-3-618.webp?v=1779702244
     Price: ₹2,400.00 INR
 - [Foodie Fridge Magnet DIY kit |Paint Your Own Fridge Magnet](https://splasharts.in/products/foodie-fridge-magnet-diy-kit): Assorted food-themed wooden magnets with a burger, pizza, fries, ice cream, donut, and a drink, displayed along with a black sketch pen and non-toxic paints for crafting.
-  Updated: 2026-07-10T12:12:48Z
+  Updated: 2026-12-16T18:24:41Z
   Vendor: SplashArts
   Product Type: Fridge Magnets,returngift
   Availability: Available
@@ -626,7 +626,7 @@
     Availability: Available
     Price: ₹2,500.00 INR
 - [Dinosaur Fridge Magnet DIY Kit | Paint Your Own Fridge Magnet](https://splasharts.in/products/dinosaur-theme-fridge-magnet-diy-kit): Create whimsical fridge art with the Dinosaur Fridge Magnet DIY Kit I SPLASH DIY Kit, perfect for sparking creativity in kids!
-  Updated: 2026-07-10T12:12:48Z
+  Updated: 2026-12-16T18:24:41Z
   Vendor: SplashArts
   Product Type: Fridge Magnets,returngift
   Availability: Available
@@ -641,7 +641,7 @@
     Availability: Available
     Price: ₹2,200.00 INR
 - [Gaming Fridge Magnet and Keychain DIY Kit | Paint Your Own Fridge Magnet](https://splasharts.in/products/gaming-fridge-magnet-diy-kit): Create fun gaming-themed fridge magnets and keychains with this DIY kit. Includes wooden cutouts like Nintendo and controller, paints, and sketch pen
-  Updated: 2026-07-10T12:12:48Z
+  Updated: 2026-12-16T18:24:41Z
   Vendor: SplashArts
   Product Type: Fridge Magnets,returngift
   Availability: Available
@@ -656,7 +656,7 @@
     Availability: Available
     Price: ₹2,300.00 INR
 - [Unicorn DIY Fridge magnet|Paint Your Own Fridge Magnet](https://splasharts.in/products/unicorn-diy-fridge-magnet): Create magical moments with our Unicorn DIY Fridge magnet, perfect for adding a whimsical touch to your home decor or as a fun craft activity!
-  Updated: 2026-11-30T14:56:07Z
+  Updated: 2026-12-16T18:24:42Z
   Vendor: SplashArts
   Product Type: Fridge Magnets,returngift
   Availability: Available
@@ -671,7 +671,7 @@
     Availability: Available
     Price: ₹850.00 INR
 - [Gamer Remote Fridge Magnet DIY Kit | Paint Your Own Fridge Magnet](https://splasharts.in/products/remote-control-diy-fridge-magnet): Create magic with our Remote control DIY Fridge magnet kit, perfect for kids to craft, paint, and display their own enchanting designs!
-  Updated: 2026-07-10T12:12:49Z
+  Updated: 2026-12-16T18:24:42Z
   Vendor: SplashArts
   Product Type: Fridge Magnets,returngift
   Availability: Available
@@ -686,7 +686,7 @@
     Availability: Available
     Price: ₹850.00 INR
 - [Drink Fridge Magnet DIY Kit | Paint Your Own Fridge Magnet Kit](https://splasharts.in/products/drink-fridge-magnet-diy-kit): Unleash creativity with the Drink Fridge Magnet DIY Ki, perfect for craft-loving kids to paint their own Pepsi Drink Fridge Magnet DIY Ki
-  Updated: 2026-07-10T12:12:49Z
+  Updated: 2026-12-16T18:24:42Z
   Vendor: SplashArts
   Product Type: Fridge Magnets,returngift
   Availability: Available
@@ -701,7 +701,7 @@
     Availability: Available
     Price: ₹850.00 INR
 - [Icecream Fridge Magnet DIY Kit | Paint Your Own Fridge Magnet](https://splasharts.in/products/icecream-fridge-magnet-diy-kit): Unleash creativity with the Icecream Fridge Magnet DIY Kit, featuring everything kids need to paint their own fun and colorful fridge magnet!
-  Updated: 2026-07-10T12:12:49Z
+  Updated: 2026-12-16T18:24:43Z
   Vendor: SplashArts
   Product Type: Fridge Magnets,returngift
   Availability: Available
@@ -716,7 +716,7 @@
     Availability: Available
     Price: ₹850.00 INR
 - [Car Fridge Magnet DIY Kit | Paint Your Own Fridge Magnet](https://splasharts.in/products/car-fridge-magnet-diy-kit): Unleash creativity with our Car Fridge Magnet DIY Kit, perfect for kids to paint and display their unique fridge magnets at home or parties!
-  Updated: 2026-07-10T12:12:49Z
+  Updated: 2026-12-16T18:24:43Z
   Vendor: SplashArts
   Product Type: Fridge Magnets,returngift
   Availability: Available
@@ -731,7 +731,7 @@
     Availability: Available
     Price: ₹850.00 INR
 - [Wheels on the Bus Fridge Magnet DIY Kit| Paint Your Own Fridge Magnet](https://splasharts.in/products/wheels-on-the-bus-fridge-magnet-diy-kit): Unleash creativity with the Wheels on the Bus Fridge Magnet DIY Kit, perfect for kids to paint their own fun and colorful vehicle magnets!
-  Updated: 2026-07-10T12:12:50Z
+  Updated: 2026-12-16T18:24:44Z
   Vendor: SplashArts
   Product Type: Fridge Magnets,returngift
   Availability: Available
@@ -746,7 +746,7 @@
     Availability: Available
     Price: ₹850.00 INR
 - [Auto Rickshaw Fridge Magnet DIY Kit for Kids | Paint Your Own Magnet](https://splasharts.in/products/auto-fridge-magnet-diy-kit): Fun and creative Auto Rickshaw Fridge Magnet DIY Kit for kids. Includes pre-marked MDF cutout, paints, brush & magnet. Perfect for return gifts, art activities & screen-free play.
-  Updated: 2026-07-10T12:12:50Z
+  Updated: 2026-12-16T18:24:44Z
   Vendor: SplashArts
   Product Type: Fridge Magnets,returngift
   Availability: Available
@@ -761,7 +761,7 @@
     Availability: Available
     Price: ₹850.00 INR
 - [Dinosaur Fridge Magnet DIY Kit | Paint Your Own Fridge Magnet](https://splasharts.in/products/dinosaur-fridge-magnet-diy-kit): Unleash creativity with the Dinosaur Fridge Magnet DIY Kit, kids can paint their own vibrant Dinosaur magnet for fun, personalized decor!
-  Updated: 2026-07-10T12:12:50Z
+  Updated: 2026-12-16T18:24:44Z
   Vendor: SplashArts
   Product Type: Fridge Magnets,returngift
   Availability: Available
@@ -776,7 +776,7 @@
     Availability: Available
     Price: ₹850.00 INR
 - [Minecraft Sword Keychain Magnet DIY Kit | Paint Your Own Keychain](https://splasharts.in/products/mindcraft-sword-keychain-magnet-diy-kit): Minecraft sword DIY kit for kids – paint your own keychain & magnet. Fun, creative activity perfect for gifting, return gifts & screen-free play.
-  Updated: 2026-12-15T01:23:32Z
+  Updated: 2026-12-16T18:24:44Z
   Vendor: SplashArts
   Product Type: DIY Craft Kit
   Availability: Available
@@ -791,7 +791,7 @@
     Availability: Available
     Price: ₹850.00 INR
 - [Spiderman Fridge Magnet DIY Kit | Paint Your Own Fridge Magnet](https://splasharts.in/products/spiderman-fridge-magnet-diy-kit): Create and paint your own Spiderman fridge magnets with this fun DIY kit for kids. Includes superhero magnet cutouts, colors, brush, and easy craft activity.
-  Updated: 2026-07-10T12:12:50Z
+  Updated: 2026-12-16T18:24:45Z
   Vendor: SplashArts
   Product Type: Fridge Magnets,returngift
   Availability: Available
@@ -806,7 +806,7 @@
     Availability: Available
     Price: ₹850.00 INR
 - [Peppa Pig Family Fridge Magnet DIY Kit | Paint Your Own Fridge Magnet](https://splasharts.in/products/peppa-pig-family-fridge-magnet-diy-kit): Create your own fun with the Peppa Pig Family Fridge Magnet DIY Kit, perfect for kids who love crafting and imaginative play!
-  Updated: 2026-07-10T12:12:50Z
+  Updated: 2026-12-16T18:24:45Z
   Vendor: SplashArts
   Product Type: Fridge Magnets,returngift
   Availability: Available
@@ -821,7 +821,7 @@
     Availability: Available
     Price: ₹2,400.00 INR
 - [Minecraft Sword Keychain and Criper Fridge Magnet DIY Kit](https://splasharts.in/products/mindcraft-sword-criper-keychain-magnet-diy-kit): Unleash creativity with the Minecraft Sword Keychain Magnet DIY Kit - a fun, hands-on craft for young gamers to design their own pixel sword!
-  Updated: 2026-07-10T12:12:51Z
+  Updated: 2026-12-16T18:24:45Z
   Vendor: SplashArts
   Product Type: Fridge Magnets,returngift
   Availability: Available
@@ -836,7 +836,7 @@
     Availability: Available
     Price: ₹1,250.00 INR
 - [Unicorn Fridge Magnet and Keychain Kit |Paint Your Own Fridge Magnet](https://splasharts.in/products/unicorn-fridge-magnet-and-keychain-kit): Create magical memories with the Unicorn Fridge Magnet and Keychain Kit—paint, build, and customize your own enchanting crafts!
-  Updated: 2026-07-10T12:12:51Z
+  Updated: 2026-12-16T18:24:45Z
   Vendor: SplashArts
   Product Type: Fridge Magnets,returngift
   Availability: Available
@@ -854,7 +854,7 @@
     Image: https://cdn.shopify.com/s/files/1/0682/8690/6525/files/unicorn-fridge-magnet-and-keychain-kit-paint-your-own-splash-diy-539.webp?v=1779702617
     Price: ₹1,250.00 INR
 - [Unicorn Rainbow Keychain, Unicorn + Castle Fridge Magnet DIY Kit](https://splasharts.in/products/unicorn-rainbow-fridge-magnet-and-keychain-kit): Unleash creativity with the Unicorn Fridge Magnet and Keychain Kit , featuring vibrant DIY wooden magnets for kids to paint and display!
-  Updated: 2026-07-10T12:12:51Z
+  Updated: 2026-12-16T18:24:46Z
   Vendor: SplashArts
   Product Type: Fridge Magnets,returngift
   Availability: Available
@@ -869,7 +869,7 @@
     Availability: Available
     Price: ₹2,200.00 INR
 - [Cinderella DIY Wood Painting Kit  | Paint Your Own Fridge Magnet](https://splasharts.in/products/cindrella-fridge-magnet-diy-kit): Make creativity magical with this Cinderella DIY Wood Painting Kit. Includes princess cutout, colors, and brush perfect for fun, learning, and gifting.
-  Updated: 2026-07-10T12:12:51Z
+  Updated: 2026-12-16T18:24:46Z
   Vendor: SplashArts
   Product Type: Fridge Magnets,returngift
   Availability: Available
@@ -884,7 +884,7 @@
     Availability: Available
     Price: ₹850.00 INR
 - [Harry Potter & Hermione Fridge Magnet DIY Kit](https://splasharts.in/products/harry-potter-hermione-fridge-magnet-diy): Create your own Harry Potter & Hermione fridge magnets with this fun DIY kit for kids. Easy, creative & perfect for gifting and screen-free play.
-  Updated: 2026-10-09T12:32:15Z
+  Updated: 2026-12-16T18:24:47Z
   Vendor: SplashArts
   Product Type: Fridge Magnets,returngift
   Availability: Available
@@ -899,7 +899,7 @@
     Availability: Available
     Price: ₹1,250.00 INR
 - [Cinderalla Nameboard DIY Kit | Personalized Paint Your Own Name Board](https://splasharts.in/products/cinderella-nameboard-diy-kit): Cinderella Nameboard DIY Kit for kids personalized paint your own wooden name board. Fun and creative activity, perfect for birthday return gifts and kids’ craft time.
-  Updated: 2026-12-15T01:19:50Z
+  Updated: 2026-12-16T18:24:47Z
   Vendor: SplashArts
   Product Type: returngift, nameboard
   Availability: Available
@@ -914,7 +914,7 @@
     Availability: Available
     Price: ₹1,899.00 INR
 - [Aeroplane DIY Fridge magnet  | Paint Your Own Fridge Magnets](https://splasharts.in/products/aeroplane-diy-fridge-magnet): Create your own colorful masterpiece with the Aeroplane DIY Fridge magnet kit, perfect for kids' crafts and imaginative fun at home!
-  Updated: 2026-07-10T12:12:51Z
+  Updated: 2026-12-16T18:24:47Z
   Vendor: SplashArts
   Product Type: returngift, nameboard
   Availability: Available
@@ -932,7 +932,7 @@
     Image: https://cdn.shopify.com/s/files/1/0682/8690/6525/files/aeroplane-diy-fridge-magnet-paint-your-own-magnets-splash-by-arts-3-743.webp?v=1779702680
     Price: ₹850.00 INR
 - [Harry Potter Nameplate DIY Kit  | Personalized Nameboard DIY Kit](https://splasharts.in/products/harry-potter-nameplate-diy-kit): Bring magic to creativity with the Harry Potter Nameplate DIY Kit. A personalized wooden craft kit for kids to paint and decorate their own wizard-themed nameboard, perfect for fun learning and gifting.
-  Updated: 2026-07-10T12:12:52Z
+  Updated: 2026-12-16T18:24:48Z
   Vendor: SplashArts
   Product Type: returngift, nameboard
   Availability: Available
@@ -944,7 +944,7 @@
     Availability: Available
     Price: ₹1,250.00 INR
 - [Unicorn Nameboard DIY Kit for Kids | Personalized Nameboard Kit](https://splasharts.in/products/unicorn-nameboard-diy-kit-for-kids): Make creativity magical with the Unicorn Nameboard DIY Kit for kids. A fun and engaging personalized Diy kit designed for kids. Perfect for Birthday Return gift
-  Updated: 2026-09-10T05:03:56Z
+  Updated: 2026-12-16T18:24:48Z
   Vendor: SplashArts
   Product Type: returngift, nameboard
   Availability: Available
@@ -959,98 +959,98 @@
     Availability: Available
     Price: ₹1,899.00 INR
 - [Frosty Flotilla Yacht Painting | Hand Painted Seascape Artwork](https://splasharts.in/products/frosty-flotilla-yachts): Discover Frosty Flotilla, a hand-painted yacht artwork capturing serene waters and elegant boats in cool tones. Perfect luxury wall art to elevate modern home décor and create a calming ambiance.
-  Updated: 2026-07-10T12:12:52Z
+  Updated: 2026-12-16T18:24:48Z
   Vendor: SplashArts
   Product Type: paintings
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0682/8690/6525/files/frosty-flotilla-yacht-painting-hand-painted-seascape-artwork-luxury-665.webp?v=1779702726
   Price: ₹2,999.00 INR
 - [Bird on Branch Nameplate | Personalized Wooden Name Plate for Home](https://splasharts.in/products/bird-on-branch-nameplate): Add a touch of nature to your home with the Bird on Branch Nameplate. A personalized wooden name plate featuring a charming bird design, handcrafted to create a warm and elegant entrance décor.
-  Updated: 2026-12-14T04:53:35Z
+  Updated: 2026-12-16T18:24:48Z
   Vendor: splasharts
   Product Type: nameplate
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0682/8690/6525/files/bird-on-branch-nameplate-personalized-wooden-name-plate-for-home-640.webp?v=1779702735
   Price: ₹1,999.00 INR
 - [Divine Grace Cross Nameplate | Personalized Wooden Name Plate for Home](https://splasharts.in/products/divine-grace-cross-nameplate): Bring faith and elegance to your home with the Divine Grace Cross Nameplate. A personalized wooden name plate featuring a beautiful cross design, handcrafted to add a spiritual and graceful touch to your entrance.
-  Updated: 2026-12-14T04:53:35Z
+  Updated: 2026-12-16T18:24:49Z
   Vendor: splasharts
   Product Type: nameplate
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0682/8690/6525/files/divine-grace-cross-nameplate-personalized-wooden-name-plate-977.webp?v=1779702797
   Price: ₹1,699.00 INR
 - [Personalized Om Wooden Nameplate for Home Entrance](https://splasharts.in/products/om-nameplate-personalized): Enhance your home entrance with the Om Nameplate – a personalized wooden name plate featuring a sacred Om symbol. Handcrafted design perfect for adding peace, positivity, and elegance to your home décor.
-  Updated: 2026-12-14T04:53:36Z
+  Updated: 2026-12-16T18:24:49Z
   Vendor: splasharts
   Product Type: nameplate
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0682/8690/6525/files/om-nameplate-personalized-wooden-name-plate-for-home-entrance-414.webp?v=1779702829
   Price: ₹1,999.00 INR
 - [Cozy Hut Nameplate | Personalized Wooden Name Plate for Home Entrance](https://splasharts.in/products/cozy-hut-nameplate): Shop Cozy Hut Nameplate – a personalized wooden name plate for home entrance. Handcrafted with premium finish, perfect for adding a warm, cozy and stylish touch to your front door décor.
-  Updated: 2026-12-14T04:53:36Z
+  Updated: 2026-12-16T18:24:49Z
   Vendor: splasharts
   Product Type: nameplate
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0682/8690/6525/files/cozy-hut-nameplate-personalized-wooden-name-plate-for-home-entrance-283.webp?v=1779702859
   Price: ₹1,699.00 INR
 - [Nanak’s Grace Nameplate | Personalized Wooden Name Plate for Home](https://splasharts.in/products/nanak-s-grace-nameplate): Bring blessings and elegance to your home with the Nanak’s Grace Nameplate. A handcrafted personalized wooden name plate inspired by Sikh spirituality, perfect for a peaceful and divine entrance.
-  Updated: 2026-12-14T04:53:36Z
+  Updated: 2026-12-16T18:24:50Z
   Vendor: splasharts
   Product Type: nameplate
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0682/8690/6525/files/nanaks-grace-nameplate-handcrafted-personalized-wooden-name-plate-736.webp?v=1779702891
   Price: ₹1,999.00 INR
 - [Love Nest Wooden Nameplate Handcrafted Heart Decor](https://splasharts.in/products/love-nest-nameplate): Buy Love Nest Nameplate online. Personalized couple name plate for home entrance, perfect for newlyweds, housewarming gifts, and romantic home décor.
-  Updated: 2026-12-14T04:53:36Z
+  Updated: 2026-12-16T18:24:50Z
   Vendor: splasharts
   Product Type: nameplate
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0682/8690/6525/files/love-nest-nameplate-handcrafted-personalized-wooden-name-plate-154.webp?v=1779702920
   Price: ₹1,999.00 INR
 - [Royale Luxe Handcrafted Personalized Wooden Home Sign](https://splasharts.in/products/royale-luxe-nameplate-handcrafted-personalized): Royale Luxe Nameplate is a personalized wooden nameplate designed to add a warm, majestic touch to your home entrance.
-  Updated: 2026-12-14T04:53:36Z
+  Updated: 2026-12-16T18:24:50Z
   Vendor: splasharts
   Product Type: nameplate
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0682/8690/6525/files/royale-luxe-nameplate-handcrafted-personalized-wooden-for-home-984.webp?v=1779703007
   Price: ₹2,399.00 INR
 - [Elegance Edge Nameplate | Handcrafted Personalized Nameplate for Home](https://splasharts.in/products/elegance-edge-nameplate): Add a personal touch to your entrance with this handcrafted wooden nameplate. Customizable with your name, perfect for home décor, gifting, and housewarming. Durable, stylish, and easy to install.
-  Updated: 2026-12-14T04:53:36Z
+  Updated: 2026-12-16T18:24:51Z
   Vendor: splasharts
   Product Type: nameplate
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0682/8690/6525/files/elegance-edge-nameplate-handcrafted-personalized-wooden-for-home-563.webp?v=1779703031
   Price: ₹2,099.00 INR
 - [Welcome Home Nameplate  | Handcrafted Personalized Nameplate for Home](https://splasharts.in/products/welcome-home-nameplate): Add a personal touch to your entrance with this handcrafted wooden nameplate. Customizable with your name, perfect for home decor, gifting, and housewarming. Durable, stylish, and easy to install.
-  Updated: 2026-12-14T04:53:36Z
+  Updated: 2026-12-16T18:24:51Z
   Vendor: splasharts
   Product Type: nameplate
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0682/8690/6525/files/welcome-home-nameplate-handcrafted-personalized-wooden-for-entrance-993.webp?v=1779703072
   Price: ₹2,099.00 INR
 - [Cinderella Theme Photo Frame DIY Kit | Paint Your Own Princess Frame](https://splasharts.in/products/cinderella-theme-photo-frame-diy-kit): Create magical memories with the Cinderella Theme Photo Frame DIY Kit, a perfect craft activity and return gift for kids' birthday parties!
-  Updated: 2026-07-10T12:12:54Z
+  Updated: 2026-12-16T18:24:51Z
   Vendor: splashdiy
   Product Type: photoframe
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0682/8690/6525/files/cinderella-photo-frame-diy-kit-for-kids-paint-your-own-princess-890.webp?v=1779703106
   Price: ₹599.00 INR
 - [Personalized Mermaid Theme Photo Frame DIY Kit for Kids |](https://splasharts.in/products/mermaid-photoframe-theme-photo-frame-diy-kit): Personalized mermaid theme photo frame DIY kit for kids. Paint your own cute frame, perfect for birthday return gifts, party favors & creative play.
-  Updated: 2026-07-10T12:12:54Z
+  Updated: 2026-12-16T18:24:52Z
   Vendor: splashdiy
   Product Type: photoframe
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0682/8690/6525/files/mermaid-photo-frame-diy-kit-for-kids-paint-your-own-splash-by-arts-820.webp?v=1779703129
   Price: ₹599.00 INR
 - [Minecraft Theme Personalized Photo Frame DIY Kit for Kids](https://splasharts.in/products/minecraft-theme-photo-frame-diy-kit): Minecraft theme personalized photo frame DIY kit for kids. Paint your own pixel-style frame, perfect for birthday gifts, gaming party favors & creative play.
-  Updated: 2026-07-26T04:14:57Z
+  Updated: 2026-12-16T18:24:52Z
   Vendor: splashdiy
   Product Type: photoframe
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0682/8690/6525/files/minecraft-photo-frame-diy-kit-for-kids-paint-your-own-pixel-splash-541.webp?v=1779703153
   Price: ₹599.00 INR
 - [3 Layer Rainbow Photo Frame Fridge Magnet DIY Kit for Kids](https://splasharts.in/products/rainbow-photo-frame-fridge-magnet-diy-kit): 3 layer rainbow photo frame fridge magnet DIY kit for kids. Paint your own colorful magnet, perfect for birthday return gifts, party favors & creative fun.
-  Updated: 2026-12-14T09:31:51Z
+  Updated: 2026-12-22T11:19:36Z
   Vendor: splashdiy
   Product Type: photoframe
   Availability: Available
@@ -1096,7 +1096,7 @@
     Image: https://cdn.shopify.com/s/files/1/0682/8690/6525/files/WhatsApp_Image_2026-07-24_at_3.11.23_PM.webp?v=1785039107
     Price: ₹149.00 INR
 - [Floral Frames Set of 3 MDF Leaf Wall Decor Artwork](https://splasharts.in/products/harmony-trio-set-of-3-wall-hanging): Elevate your space with the Floral Frame, a set of 3 handcrafted wooden botanical wall hangings, perfect for modern home décor and thoughtful gifts.
-  Updated: 2026-07-10T12:12:54Z
+  Updated: 2026-12-16T18:24:52Z
   Vendor: SplashArts
   Product Type: Wall hanging
   Availability: Available
@@ -1114,35 +1114,35 @@
     Image: https://cdn.shopify.com/s/files/1/0682/8690/6525/files/floral-frames-set-of-3-wall-hanging-decor-colorful-28-cm-x-15-mdf-277.webp?v=1779703195
     Price: ₹1,999.00 INR
 - [Floral Semicircle Wall Decor Set. MDF Laser Cut Art](https://splasharts.in/products/semifloral-frames-set-of-2-wall-hanging): Elevate your space with our Floral Frames Set of 2, featuring elegant MDF wall hangings with intricate leaf designs for a modern, nature-inspired touch.
-  Updated: 2026-10-19T06:45:35Z
+  Updated: 2026-12-16T18:24:53Z
   Vendor: SplashArts
   Product Type: Wall hanging
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0682/8690/6525/files/forals-in-semi-circle-set-of-2-wall-decor-hanging-314.webp?v=1780394654
   Price: ₹1,499.00 INR
 - [Floral Square Set 4 Wood Wall Decor Art SplashArts](https://splasharts.in/products/forals-in-semi-circle-set-of-2): Enhance your home with our Floral Arch Semi-Circle Wall Hanging, a stylish MDF décor piece featuring intricate laser-cut floral designs.
-  Updated: 2026-07-10T12:12:54Z
+  Updated: 2026-12-16T18:24:53Z
   Vendor: SplashArts
   Product Type: Wall hanging
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0682/8690/6525/files/forals-in-square-set-of-4-wall-hanging-decor-261.webp?v=1779703231
   Price: ₹1,999.00 INR
 - [Serene Set of 3 Leaf Wall Hanging Decor SplashArts](https://splasharts.in/products/floral-frames-wall-hanging): Elevate your space with our Floral Frames Set of 3, featuring elegant MDF wall hangings with intricate leaf designs, perfect for any modern décor.
-  Updated: 2026-07-10T12:12:55Z
+  Updated: 2026-12-16T18:24:53Z
   Vendor: SplashArts
   Product Type: Wall hanging
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0682/8690/6525/files/serene-set-of-3-wall-hanging-decor-312.webp?v=1779703258
   Price: ₹1,999.00 INR
 - [Floral in Circle Set of 2 MDF Laser Cut Wall Decor](https://splasharts.in/products/forals-in-circle-set-of-2): Elevate your space with the Forals in Circle set, featuring elegant semi-circle MDF wall hangings adorned with intricate floral designs.
-  Updated: 2026-07-10T12:12:55Z
+  Updated: 2026-12-16T18:24:54Z
   Vendor: SplashArts
   Product Type: Wall hanging
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0682/8690/6525/files/forals-in-circle-set-of-2-wall-decor-30cm-mdf-wood-hanging-739.webp?v=1779703274
   Price: ₹1,499.00 INR
 - [Harmony Trio Set of 3 Laser Cut Leaf Wall Decor Art](https://splasharts.in/products/floral-frames-set-of-3-wall-hanging): Enhance your space with our Floral Frames set of 3, featuring elegant laser-cut leaf designs in durable MDF for a modern, minimalist look.
-  Updated: 2026-10-19T06:45:35Z
+  Updated: 2026-12-16T18:24:54Z
   Vendor: SplashArts
   Product Type: Wall hanging
   Availability: Available
@@ -1172,14 +1172,14 @@
     Image: https://cdn.shopify.com/s/files/1/0682/8690/6525/files/harmony-trio-set-of-3-wall-hanging-decor-22cm-x-39cm-green-149.webp?v=1779703331
     Price: ₹2,599.00 INR
 - [Ray of Hope Custom Family Crossword Photo Frame Decor](https://splasharts.in/products/ray-of-hope-custom-family-crossword-photo-frame): Celebrate your family's love with the "Ray of Hope" custom crossword photo frame, featuring personalized names and charming nature motifs.
-  Updated: 2026-10-16T17:11:01Z
+  Updated: 2026-12-16T18:24:54Z
   Vendor: SplashArts
   Product Type: Wall hanging
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0682/8690/6525/files/ray-of-hope-custom-family-crossword-photo-frame-wall-hanging-173.webp?v=1779703345
   Price: ₹2,899.00 INR
 - [Rainbow Nameboard DIY Kit for Kids | Personalized Paint Your Own Kit](https://splasharts.in/products/rainbow-nameboard-diy-kit): Rainbow Nameboard DIY Kit for kids. Create a personalized paint-your-own name board with colors and tools perfect for return gifts, creative play, and kids room decor.
-  Updated: 2026-08-27T07:35:32Z
+  Updated: 2026-12-16T18:24:54Z
   Vendor: SplashArts
   Product Type: returngift, nameboard
   Availability: Available
@@ -1194,7 +1194,7 @@
     Availability: Available
     Price: ₹1,899.00 INR
 - [Gaming Controller Nameboard DIY Kit  | Personalized Paint Your Own Kit](https://splasharts.in/products/controller-nameboard-diy-kit): Gaming Controller Nameboard DIY Kit for kids personalized paint your own wooden name board. Fun gaming-themed activity, perfect for birthday return gifts.
-  Updated: 2026-08-17T15:11:27Z
+  Updated: 2026-12-16T18:24:55Z
   Vendor: SplashArts
   Product Type: returngift, nameboard
   Availability: Available
@@ -1209,7 +1209,7 @@
     Availability: Available
     Price: ₹1,899.00 INR
 - [Mermaid Nameboard DIY Kit | Personalized Paint Your Own Kit](https://splasharts.in/products/mermaid-personalised-nameboard-diy-kit): Create a magical mermaid-themed nameboard with this DIY kit for kids. Includes pre-marked MDF design, paints, brush & accessories. Perfect for room décor, return gifts & creative play.
-  Updated: 2026-07-17T15:39:30Z
+  Updated: 2026-12-16T18:24:55Z
   Vendor: SplashArts
   Product Type: returngift, nameboard
   Availability: Available
@@ -1224,7 +1224,7 @@
     Availability: Available
     Price: ₹1,899.00 INR
 - [Cinderella Nameboard DIY Kit | Personalized Paint Your Own Kit](https://splasharts.in/products/cinderella-nameboard-paint-your-own-diy-kit): Create a magical Cinderella-themed nameboard with this DIY kit for kids. Includes pre-marked MDF design, paints, brush & accessories.
-  Updated: 2026-12-15T01:19:53Z
+  Updated: 2026-12-16T18:24:55Z
   Vendor: SplashArts
   Product Type: returngift, nameboard
   Availability: Available
@@ -1236,7 +1236,7 @@
     Availability: Available
     Price: ₹1,250.00 INR
 - [Peppa Pig Nameboard DIY Kit| Personalized Paint Your Own Kit](https://splasharts.in/products/peppa-pig-nameboard-diy-kit): Create a fun Peppa Pig themed nameboard with this DIY kit for kids. Includes pre-marked MDF design, paints, brush & accessories. Perfect for room décor, return gifts & creative play.
-  Updated: 2026-07-29T20:13:31Z
+  Updated: 2026-12-16T18:24:56Z
   Vendor: SplashArts
   Product Type: returngift, nameboard
   Availability: Available
@@ -1251,7 +1251,7 @@
     Availability: Available
     Price: ₹2,300.00 INR
 - [Animal Fridge Magnet DIY Kit | Paint Your Own Animal Fridge Magnets](https://splasharts.in/products/animal-magnet-diy-kit-i-splash-diy-kit): Fun Animal Fridge Magnet DIY Kit for kids. Paint and decorate cute animal magnets with this creative kit. Perfect for return gifts & screen-free activities.
-  Updated: 2026-07-10T12:12:56Z
+  Updated: 2026-12-16T18:24:56Z
   Vendor: SplashArts
   Product Type: Fridge Magnets,returngift
   Availability: Available
@@ -1266,7 +1266,7 @@
     Availability: Available
     Price: ₹2,500.00 INR
 - [Spiderman Nameboard DIY Kit Personalized Painting Gift](https://splasharts.in/products/spiderman-nameboard-diy-kit): Create your own Spiderman-themed nameboard with this fun DIY kit for kids. Includes pre-marked MDF design, paints, brush & accessories. Perfect for room décor, return gifts & creative play.
-  Updated: 2026-07-10T12:12:56Z
+  Updated: 2026-12-16T18:24:56Z
   Vendor: SplashArts
   Product Type: returngift, nameboard
   Availability: Available
@@ -1281,7 +1281,7 @@
     Availability: Available
     Price: ₹2,300.00 INR
 - [Astronaut Nameboard DIY Kit Personalized Space Gift](https://splasharts.in/products/astronaut-nameboard-diy-kit): Explore creativity with this Astronaut Nameboard DIY Kit for kids. Includes pre-marked MDF space design, paints, brush & accessories. Perfect for room décor, return gifts & screen-free fun.
-  Updated: 2026-12-15T01:22:54Z
+  Updated: 2026-12-16T18:24:56Z
   Vendor: SplashArts
   Product Type: returngift, nameboard
   Availability: Available
@@ -1293,7 +1293,7 @@
     Availability: Available
     Price: ₹1,250.00 INR
 - [Aqua World Nameboard DIY Kit | Personalized Paint Your Own Kit](https://splasharts.in/products/aqua-nameboard-diy-kit): Dive into creativity with this Aqua World Nameboard DIY Kit for kids. Includes pre-marked MDF design, paints, brush & accessories. Perfect for room décor, return gifts & fun screen-free activity.
-  Updated: 2026-12-15T01:20:37Z
+  Updated: 2026-12-16T18:24:57Z
   Vendor: SplashArts
   Product Type: returngift, nameboard
   Availability: Available
@@ -1305,7 +1305,7 @@
     Availability: Available
     Price: ₹1,250.00 INR
 - [Fish Tale DIY Kit Personalized Nameboard Painting Set](https://splasharts.in/products/aqua-world-nameboard-diy-kit): Unleash creativity with the fish Aqua World Nameboard DIY Kit, perfect for kids to personalize their own fish-themed nameplate for fun decor!
-  Updated: 2026-07-10T12:12:57Z
+  Updated: 2026-12-16T18:24:57Z
   Vendor: SplashArts
   Product Type: returngift, nameboard
   Availability: Available
@@ -1325,7 +1325,7 @@
     Availability: Available
     Price: ₹1,499.00 INR
 - [Dino World Nameboard DIY Kit | Personalized Paint Your Own Name Board](https://splasharts.in/products/dino-nameboard-diy-kit): Create your own Dino World themed nameboard with this fun DIY kit for kids. Includes pre-marked MDF design, paints, brush & accessories. Perfect for room décor, return gifts & creative play.
-  Updated: 2026-07-10T12:12:57Z
+  Updated: 2026-12-16T18:24:57Z
   Vendor: SplashArts
   Product Type: returngift, nameboard
   Availability: Available
@@ -1352,7 +1352,7 @@
     Availability: Available
     Price: ₹1,499.00 INR
 - [Car Nameboard DIY Kit | Personalized Paint Your Own Name Board](https://splasharts.in/products/car-nameboard-diy-kit): Unleash creativity with the Car World Nameboard DIY Kit, perfect for little Car-lovers to personalize their own prehistoric-themed nameplate!
-  Updated: 2026-12-15T01:24:04Z
+  Updated: 2026-12-16T18:24:58Z
   Vendor: SplashArts
   Product Type: returngift, nameboard
   Availability: Available
@@ -1371,7 +1371,7 @@
     Availability: Available
     Price: ₹1,499.00 INR
 - [Tiger Design DIY Tote Bag Painting Kit for Kids](https://splasharts.in/products/tote-bag-painting-tiger): Tiger-themed tote bag painting DIY kit for kids. Includes colors and tools to create a bold, personalized bag—perfect for creative play, gifting, and return favors.
-  Updated: 2026-12-15T01:21:01Z
+  Updated: 2026-12-16T18:24:58Z
   Vendor: splashdiy
   Product Type: indianart
   Availability: Available
@@ -1383,7 +1383,7 @@
     Availability: Available
     Price: ₹1,320.00 INR
 - [Giraffe Animal Tote Bag Painting DIY Kit for Kids](https://splasharts.in/products/animal-themed-tote-bag-painting-diy-kit-giraffe-design): Giraffe-themed tote bag painting DIY kit for kids. Includes colors and tools to create a fun, personalized bag perfect for creative play, gifting, and return favors.
-  Updated: 2026-12-15T01:23:45Z
+  Updated: 2026-12-16T18:24:58Z
   Vendor: splashdiy
   Product Type: indianart
   Availability: Available
@@ -1395,7 +1395,7 @@
     Availability: Available
     Price: ₹1,320.00 INR
 - [Harry Potter Tote Bag Painting & Fridge Magnet DIY Kit](https://splasharts.in/products/harry-potter-tote-bag-painting-and-fridge-magnet-diy-kit): Create magical fun with this Harry Potter DIY kit featuring tote bag painting and fridge magnet craft. Perfect for kids, return gifts, and creative activities at home.
-  Updated: 2026-12-14T04:53:37Z
+  Updated: 2026-12-16T18:24:59Z
   Vendor: splashdiy
   Product Type: indianart
   Availability: Available
@@ -1407,7 +1407,7 @@
     Availability: Available
     Price: ₹1,320.00 INR
 - [Squid Game Tote Bag Painting & Fridge Magnet DIY Kit](https://splasharts.in/products/squid-game-tote-bag-painting-and-fridge-magnet-diy-kit-copy): Squid Game DIY Kit with tote bag painting and fridge magnet craft. Includes colors and tools for a fun, creative activity—perfect for kids, gifting, and return favors.
-  Updated: 2026-12-14T04:53:37Z
+  Updated: 2026-12-16T18:24:59Z
   Vendor: splashdiy
   Product Type: indianart
   Availability: Available
@@ -1419,7 +1419,7 @@
     Availability: Available
     Price: ₹1,320.00 INR
 - [Butterfly Bookmark DIY Kit | Paint Your Own Wooden Bookmarks](https://splasharts.in/products/butterfly-bookmark-diy-kit): Butterfly Bookmark DIY Kit. lets kids create colorful, personalized bookmarks. Includes paints and tools perfect for creative fun, gifting, and return favors.
-  Updated: 2026-07-10T12:12:58Z
+  Updated: 2026-12-16T18:24:59Z
   Vendor: splashdiy
   Product Type: Bookmark
   Availability: Available
@@ -1434,7 +1434,7 @@
     Availability: Available
     Price: ₹1,250.00 INR
 - [Family Photo Frame Fridge Magnet DIY Kit | Art & Craft Kit for Kids](https://splasharts.in/products/family-photo-frame-fridge-magnet-diy-kit): Create your own personalized fridge magnet with this Family Photo Frame DIY Kit perfect fun and creative activity for kids.
-  Updated: 2026-07-10T12:12:58Z
+  Updated: 2026-12-16T18:24:59Z
   Vendor: splashdiy
   Product Type: photoframe
   Availability: Available
@@ -1449,7 +1449,7 @@
     Availability: Available
     Price: ₹1,250.00 INR
 - [Eternal Glow Deer Wall Hanging Modern Geometric Decor](https://splasharts.in/products/deer-wall-decor): Geometric deer wall art in fire-toned MDF with red, orange & amber glow. Modern laser-cut wall hanging for home décor & perfect gifting.
-  Updated: 2026-10-19T06:45:35Z
+  Updated: 2026-12-16T18:25:00Z
   Vendor: SplashArts
   Product Type: Wall hanging
   Availability: Available
@@ -1467,28 +1467,28 @@
     Image: https://cdn.shopify.com/s/files/1/0682/8690/6525/files/eternal-glow-deer-wall-hanging-decor-brown-56-cm-x-30-mdf-wood-884.webp?v=1779703669
     Price: ₹2,899.00 INR
 - [Her Essence His Form Abstract Couple Line Wall Decor](https://splasharts.in/products/abstract-his-and-her-wall-decor): Abstract His and Her, Men and Women, He and She wall decor in elegant western style and Black and White color, peel and hang design with zero drilling, perfect for home decoration and housewarming gift.
-  Updated: 2026-10-19T06:45:35Z
+  Updated: 2026-12-16T18:25:00Z
   Vendor: SplashArts
   Product Type: Wall hanging
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0682/8690/6525/files/her-essence-his-form-art-panel-wall-decor-28-cm-35-mdf-wood-242.webp?v=1779703677
   Price: ₹1,899.00 INR
 - [Monochrome Wave Texture Panels Modern Abstract Decor](https://splasharts.in/products/monochrome-wave-texture-panels-wall-decor): Two-panel modern line-art wall decor in black and white, crafted on premium MDF with raised contours; lightweight, ready-to-hang, ideal for couples’ bedrooms.
-  Updated: 2026-07-10T12:12:58Z
+  Updated: 2026-12-16T18:25:00Z
   Vendor: SplashArts
   Product Type: Wall hanging
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0682/8690/6525/files/monochrome-wave-texture-panels-wall-decor-59-cm-19-mdf-wood-646.webp?v=1779703700
   Price: ₹1,999.00 INR
 - [Brew Pour Laser Cut MDF Silhouette Kitchen Wall Decor](https://splasharts.in/products/teapot-wall-decor-kitchen-space): Brew & Pour Wall Art is a beautifully designed 3-piece panel that visually flows from a teapot to a cup, adding charm and warmth to your kitchen or dining space.
-  Updated: 2026-12-15T01:22:01Z
+  Updated: 2026-12-16T18:25:00Z
   Vendor: SplashArts
   Product Type: Wall hanging
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0682/8690/6525/files/brew-pour-wall-art-decor-22-5-cm-23-mdf-wood-hanging-715.webp?v=1779966682
   Price: ₹1,899.00 INR
 - [Abstract Tree of Life Texture Panels Set Wall Decor](https://splasharts.in/products/abstract-tree-of-life-walldecor): Abstract Tree of Life Texture Panels (Set of 2) bring depth, texture, and artistic elegance to your walls. A perfect statement décor piece for modern and nature-inspired interiors.
-  Updated: 2026-12-15T01:22:22Z
+  Updated: 2026-12-16T18:25:01Z
   Vendor: SplashArts
   Product Type: Wall hanging
   Availability: Available
@@ -1502,7 +1502,7 @@
     Image: https://cdn.shopify.com/s/files/1/0682/8690/6525/files/abstract-tree-of-life-texture-panels-set-2-i-wall-decor-black-591.webp?v=1779703774
     Price: ₹1,999.00 INR
 - [Trinity of Strength Modern Spiritual Wall Art (Set of 3) | Wall decor](https://splasharts.in/products/trinity-of-strength-modern-spiritual-wall-art-set-of-3): Featuring three sacred Hindu symbols—Shankh (Conch) for purity, Chakra (Wheel) for protection, and Trishul (Trident) for strength—this modern wall art set brings spiritual energy and elegance to your home.
-  Updated: 2026-07-10T12:12:59Z
+  Updated: 2026-12-16T18:25:01Z
   Vendor: SplashArts
   Product Type: Wall hanging
   Availability: Available
@@ -1528,105 +1528,105 @@
     Image: https://cdn.shopify.com/s/files/1/0682/8690/6525/files/trinity-of-strength-modern-spiritual-wall-art-set-3-decor-brown-893.webp?v=1779703829
     Price: ₹1,999.00 INR
 - [Botanic Serenity Set Modern Wooden Leaf Wall Decor](https://splasharts.in/products/harmony-trio-set-of-3-wall-hanging-copy-1): Harmony Trio: a set of 3 lightweight MDF wall hangings with laser-cut botanical leaves in a modern matte finish—easy to hang, perfect for living rooms.
-  Updated: 2026-12-15T01:22:55Z
+  Updated: 2026-12-16T18:25:01Z
   Vendor: SplashArts
   Product Type: Wall hanging
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0682/8690/6525/files/botanic-serenity-set-modern-wooden-wall-panels-decor-28-cm-x-15cm-798.webp?v=1779703840
   Price: ₹1,999.00 INR
 - [Majestic Serenity Peacock Bloom Original Round Painting](https://splasharts.in/products/majestic-serenity-the-peacock-in-bloomoriginal): Majestic Serenity: a 32-inch round canvas featuring a blue-and-white peacock in bloom, a luxurious mixed-media artwork adding tranquil elegance to any room.
-  Updated: 2026-07-10T12:12:59Z
+  Updated: 2026-12-16T18:25:02Z
   Vendor: SplashArts
   Product Type: paintings
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0682/8690/6525/files/majestic-serenity-the-peacock-in-bloom-original-paintings-121.webp?v=1779703862
   Price: ₹9,500.00 INR
 - [Golden Grace Majestic Horse Original Round Canvas Art](https://splasharts.in/products/golden-grace-the-majestic-horseoriginal): Majestic Serenity: a 32-inch round canvas featuring a blue-and-white peacock in bloom, handcrafted with textured brushwork for a serene, luxurious focal point.
-  Updated: 2026-07-10T12:12:59Z
+  Updated: 2026-12-16T18:25:02Z
   Vendor: SplashArts
   Product Type: paintings
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0682/8690/6525/files/golden-grace-the-majestic-horse-original-paintings-272.webp?v=1779703880
   Price: ₹9,500.00 INR
 - [Blooming Harmony Pastel Floral Round Canvas Painting](https://splasharts.in/products/majestic-serenity-the-peacock-in-bloomoriginal-copy): Majestic Serenity: a 32-inch round canvas featuring a hand-painted peacock in bloom, blending blues and whites to add serene luxury to any space.
-  Updated: 2026-07-10T12:12:59Z
+  Updated: 2026-12-16T18:25:02Z
   Vendor: SplashArts
   Product Type: paintings
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0682/8690/6525/files/blooming-harmony-pastel-floral-elegance-original-paintings-149.webp?v=1779703898
   Price: ₹7,500.00 INR
 - [Winter Majesty Lone Stag Original Canvas Painting 16x20](https://splasharts.in/products/blooming-harmony-pastel-floral-eleganceoriginal-copy): Blooming Harmony is a 32-inch round, hand-painted floral artwork with soft pastel pink blossoms, gold accents, and a calming grey-green background.
-  Updated: 2026-07-10T12:13:00Z
+  Updated: 2026-12-16T18:25:02Z
   Vendor: SplashArts
   Product Type: paintings
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0682/8690/6525/files/winter-majesty-the-lone-stag-original-paintings-354.webp?v=1779703917
   Price: ₹4,200.00 INR
 - [Golden Voyage Sailing Into Calm Original Canvas Painting](https://splasharts.in/products/winter-majesty-the-lone-stag-original-copy): Winter Majesty – The Lone Stag, a textured 16×20 inch canvas capturing a solitary stag in a snowy forest, adding depth, calm, and rustic warmth to any room.
-  Updated: 2026-07-10T12:13:00Z
+  Updated: 2026-12-16T18:25:03Z
   Vendor: SplashArts
   Product Type: paintings
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0682/8690/6525/files/golden-voyage-sailing-into-calm-original-paintings-835.webp?v=1779703937
   Price: ₹6,400.00 INR
 - [Northern Stillness Golden Sail Original Canvas Painting](https://splasharts.in/products/golden-voyage-sailing-into-calmoriginal-copy): Golden Voyage is a 20 × 24 inch textured canvas with lifelike waves and gilded sails, delivering depth, calm, and refined coastal charm to any space.
-  Updated: 2026-07-10T12:13:00Z
+  Updated: 2026-12-16T18:25:03Z
   Vendor: SplashArts
   Product Type: paintings
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0682/8690/6525/files/northern-stillness-the-golden-sail-original-paintings-463.webp?v=1779703956
   Price: ₹6,400.00 INR
 - [Petals of Dawn Textured Floral Round Canvas Painting](https://splasharts.in/products/northern-stillness-the-golden-sail-original-copy): Hand-painted canvas with a 3D texture, Northern Stillness: The Golden Sail shows a serene gold-sailed boat over icy waters, ideal for modern, calming decor.
-  Updated: 2026-07-10T12:13:00Z
+  Updated: 2026-12-16T18:25:03Z
   Vendor: SplashArts
   Product Type: paintings
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0682/8690/6525/files/petals-of-dawn-textured-floral-bloom-original-paintings-581.webp?v=1779703975
   Price: ₹4,200.00 INR
 - [Winter Blue Jay Serenity Textured Bird Canvas Painting](https://splasharts.in/products/petals-of-dawn-textured-floral-bloom-original-copy): Petals of Dawn is a 20-inch round canvas with raised 3D petals, featuring three pastel blossoms on a cool grey-blue background with subtle gold accents.
-  Updated: 2026-07-10T12:13:00Z
+  Updated: 2026-12-16T18:25:04Z
   Vendor: SplashArts
   Product Type: paintings
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0682/8690/6525/files/winter-blue-jay-serenity-textured-bird-art-original-paintings-206.webp?v=1779703992
   Price: ₹3,900.00 INR
 - [Wings of Dawn Textured Butterfly Round Canvas Painting](https://splasharts.in/products/winter-blue-jay-serenity-textured-winter-bird-artoriginal-copy): Winter Blue Jay Serenity is a 16×20 inch textured canvas featuring a lifelike blue jay on snow-kissed branches, adding peaceful, winter charm to any space.
-  Updated: 2026-07-10T12:13:00Z
+  Updated: 2026-12-16T18:25:04Z
   Vendor: SplashArts
   Product Type: paintings
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0682/8690/6525/files/wings-of-dawn-textured-butterfly-art-original-paintings-253.webp?v=1779704006
   Price: ₹3,900.00 INR
 - [Ocean Spiral Harmony Textured Abstract Wave Canvas Art](https://splasharts.in/products/wings-of-dawn-textured-butterfly-art-original-copy): Wings of Dawn is a 20-inch round textured butterfly art with 3D detailing in amber, gold, white on teal-blue, adding serenity and modern luxury to any space.
-  Updated: 2026-10-19T06:45:35Z
+  Updated: 2026-12-16T18:25:04Z
   Vendor: SplashArts
   Product Type: paintings
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0682/8690/6525/files/ocean-spiral-harmony-textured-abstract-wave-art-original-paintings-611.webp?v=1779704021
   Price: ₹4,900.00 INR
 - [Ohm Energy Flow Abstract Cosmic Canvas Art 24x20](https://splasharts.in/products/ocean-spiral-harmony-textured-abstract-wave-art-original-copy): Ocean Spiral Harmony captivates with a 24x20 textured canvas, aqua-teal spiral, 3D raised layers, and soothing waves that bring serenity and depth.
-  Updated: 2026-07-10T12:13:01Z
+  Updated: 2026-12-16T18:25:05Z
   Vendor: SplashArts
   Product Type: paintings
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0682/8690/6525/files/ohm-energy-flow-abstract-cosmic-art-original-paintings-946.webp?v=1779704037
   Price: ₹4,900.00 INR
 - [Sails of Tranquility Original Textured Seascape Art](https://splasharts.in/products/wings-of-dawn-textured-butterfly-art-original-copy-1): Wings of Dawn: a 20-inch round, hand-textured butterfly art with raised 3D wings, warm amber and gold tones on teal-blue, bringing serene style to any room.
-  Updated: 2026-07-10T12:13:01Z
+  Updated: 2026-12-16T18:25:05Z
   Vendor: SplashArts
   Product Type: paintings
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0682/8690/6525/files/sails-of-tranquility-textured-seascape-art-original-paintings-480.webp?v=1779704050
   Price: ₹4,200.00 INR
 - [City Reflections Symphony Textured Urban Skyline Art](https://splasharts.in/products/sails-of-tranquility-textured-seascape-art-original-copy): Wings of Dawn: a 20-inch round, hand-textured butterfly art with raised 3D wings, warm amber and gold tones on teal-blue, bringing serene style to any room.
-  Updated: 2026-07-10T12:13:01Z
+  Updated: 2026-12-16T18:25:05Z
   Vendor: SplashArts
   Product Type: paintings
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0682/8690/6525/files/city-reflections-symphony-textured-urban-skyline-art-original-657.webp?v=1779704063
   Price: ₹4,200.00 INR
 - [Om Shree Swastik Modern Spiritual Wall Art Set](https://splasharts.in/products/trinity-of-strength-spiritual-wall-art-set-of-3): Elevate your space with the Trinity of Strength: a copper-on-black MDF wall art set of 3 featuring Ohm, Shree, and Swastik for modern spiritual ambiance.
-  Updated: 2026-12-10T11:57:35Z
+  Updated: 2026-12-16T18:25:05Z
   Vendor: SplashArts
   Product Type: Wall hanging
   Availability: Available
@@ -1648,14 +1648,14 @@
     Image: https://cdn.shopify.com/s/files/1/0682/8690/6525/files/om-shree-swastik-modern-spiritual-wall-art-set-of-3-i-decor-923.webp?v=1779704106
     Price: ₹1,999.00 INR
 - [Guitar Raag Handcrafted Wooden Musical Wall Art Set](https://splasharts.in/products/guitar-raag-wooden-wall-decor): Guitar Raag wooden wall decor with handcrafted design. Peel and hang, no drilling required. Stylish music-themed décor for home & gifting.
-  Updated: 2026-07-10T12:13:01Z
+  Updated: 2026-12-16T18:25:06Z
   Vendor: SplashArts
   Product Type: Wall hanging
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0682/8690/6525/files/guitar-raag-handcrafted-wooden-wall-art-set-of-3-decor-49-cm-x-361.webp?v=1779965010
   Price: ₹2,199.00 INR
 - [DineCraft-Handcrafted Spo-on & Fork Wooden Wall Panels (Set of 2)](https://splasharts.in/products/dinecraft-handcrafted-spo-on-fork-wooden-wall-panels-set-of-2): DineCraft Handcrafted Spoon & Fork Wooden Wall Panels (Set of 2) add a rustic and artistic touch to your kitchen or dining space. Easy to hang, lightweight, and perfect for modern home décor.
-  Updated: 2026-07-10T12:13:01Z
+  Updated: 2026-12-16T18:25:06Z
   Vendor: SplashArts
   Product Type: Wall hanging
   Availability: Available
@@ -1669,28 +1669,28 @@
     Image: https://cdn.shopify.com/s/files/1/0682/8690/6525/files/dinecraft-handcrafted-spoon-fork-wooden-wall-panels-set-of-2-553.webp?v=1779704180
     Price: ₹1,899.00 INR
 - [Modern Leaf Wall Hanging Set. Minimal Nature Decor](https://splasharts.in/products/botanic-serenity-set-modern-wooden-wall-panels-copy-1): Botanic Serenity Set: 3-panel MDF wall panels with laser-cut leaf designs in black/beige; lightweight, ready to hang, ideal for living rooms or gifting.
-  Updated: 2026-07-10T12:13:02Z
+  Updated: 2026-12-16T18:25:06Z
   Vendor: SplashArts
   Product Type: Wall hanging
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0682/8690/6525/files/modern-leaf-wall-hanging-set-of-3-decor-38-cm-x-27-mdf-wood-671.webp?v=1779704185
   Price: ₹2,299.00 INR
 - [Sun Moon Growth Wall Hanging Set 3 Piece Art Decor](https://splasharts.in/products/sun-and-moon-wall-decor-elegant): Upgrade your walls with Harmony Trio Modern Leaf Wall Hanging (Set of 3): lightweight matte MDF frames with laser-cut leaf silhouettes for modern interiors.
-  Updated: 2026-07-10T12:13:02Z
+  Updated: 2026-12-16T18:25:07Z
   Vendor: SplashArts
   Product Type: Wall hanging
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0682/8690/6525/files/sun-moon-growth-wall-hanging-set-of-3-decor-38cm-x-25cm-mdf-273.webp?v=1779704221
   Price: ₹2,299.00 INR
 - [Integrity Wall Frame Motivational Quote Decor Art](https://splasharts.in/products/quote-wall-art-copy): Enhance kitchens and cafés with the Brew & Pour 3-panel wall art: a modern, lightweight MDF trio that flows from teapot to cup for a warm, minimalist vibe.
-  Updated: 2026-10-19T06:45:40Z
+  Updated: 2026-12-16T18:25:07Z
   Vendor: SplashArts
   Product Type: Wall hanging
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0682/8690/6525/files/integrity-wall-frame-motivational-quote-decor-32-cm-52-hanging-872.png?v=1779964868
   Price: ₹1,999.00 INR
 - [Holi Fridge Magnet DIY Kit | Paint Your Own Fridge Magnet](https://splasharts.in/products/diy-holi-coloring-kit): Unleash festive creativity with the SPLASH DIY Christmas Coloring Kit, color figurines, plant basil ornaments, and enjoy a family-friendly holiday activity.
-  Updated: 2026-12-14T04:53:38Z
+  Updated: 2026-12-16T18:25:07Z
   Vendor: splashdiy
   Product Type: Festival
   Availability: Available
@@ -1702,7 +1702,7 @@
     Availability: Available
     Price: ₹1,199.00 INR
 - [Holi Fridge Magnet DIY Kit for Kids | Paint Your Own Holi Magnet](https://splasharts.in/products/holi-fridge-magnet-diy-kit): Unleash Holi creativity with the SPLASH DIY Happy Holi Fridge Magnet Kit - paint 4 wooden magnets, colors, brushes, and a sketchpen for festive fun.
-  Updated: 2026-12-14T04:53:40Z
+  Updated: 2026-12-16T18:25:07Z
   Vendor: splashdiy
   Product Type: Festival
   Availability: Available
@@ -1756,7 +1756,7 @@
     Image: https://cdn.shopify.com/s/files/1/0682/8690/6525/files/holi-fridge-magnet-diy-kit-for-kids-paint-your-own-festival-craft-277.jpg?v=1779697892
     Price: ₹599.00 INR
 - [Theme Personalised Fridge Magnet DIY Kit |Paint Your Own Magnet](https://splasharts.in/products/name-fridge-magnet-diy-kit): Personalized fridge magnet in themes like Unicorn, Spiderman, Roblox, Peppa Pig, Minion, Teddy, Mermaid, Fairy, Ronaldo & Rumi. Perfect birthday return gift.
-  Updated: 2026-12-15T13:50:47Z
+  Updated: 2026-12-21T06:15:36Z
   Vendor: SplashArts
   Product Type: returngift, nameboard, fridge magnet
   Availability: Available
@@ -1962,7 +1962,7 @@
     Image: https://cdn.shopify.com/s/files/1/0682/8690/6525/files/car.webp?v=1792577182
     Price: ₹179.00 INR
 - [Football Theme Nameboard DIY Kit | Personalized Paint Your Own Kit](https://splasharts.in/products/football-nameboard-diy-kit): Spark creativity with the football Nameplate DIY Kit, a 9x4 inch wooden football nameboard for kids 5+, with colors, brush, and pen for personalized decor.
-  Updated: 2026-07-22T19:32:51Z
+  Updated: 2026-12-16T18:25:08Z
   Vendor: SplashArts
   Product Type: returngift, nameboard
   Availability: Available
@@ -1977,7 +1977,7 @@
     Availability: Available
     Price: ₹1,899.00 INR
 - [Kpop Demon Hunter DIY Fridge Magnet Kit for Kids](https://splasharts.in/products/kpop-diy-fridge-magnet): Kpop demon hunter DIY fridge magnet kit for kids with paints & brush. Anime style craft for return gifts, decor & fun creative activity.
-  Updated: 2026-07-10T12:13:03Z
+  Updated: 2026-12-16T18:25:08Z
   Vendor: SplashArts
   Product Type: returngift, nameboard
   Availability: Available
@@ -2031,7 +2031,7 @@
     Image: https://cdn.shopify.com/s/files/1/0682/8690/6525/files/kpop-demon-hunter-diy-fridge-magnet-kit-for-kids-anime-style-craft-817.png?v=1781789011
     Price: ₹850.00 INR
 - [Animal Jungle Theme DIY Fridge Magnet & Keychain Kit for Kids](https://splasharts.in/products/animal-fridge-magnet-and-keychain): Animal jungle DIY fridge magnet & keychain kit for kids with paints & brush. Fun creative craft for return gifts, décor & learning activity.
-  Updated: 2026-07-10T12:13:03Z
+  Updated: 2026-12-16T18:25:09Z
   Vendor: SplashArts
   Product Type: Fridge Magnets,returngift
   Availability: Available
@@ -2097,7 +2097,7 @@
     Image: https://cdn.shopify.com/s/files/1/0682/8690/6525/files/animal-jungle-theme-diy-fridge-magnet-keychain-kit-for-kids-paint-753.png?v=1779698047
     Price: ₹1,250.00 INR
 - [Cindrella & Unicorn DIY Fridge Magnet Kit for Kids](https://splasharts.in/products/cindrella-unicorn-fridge-magnet-diy-kit): Cindrella & unicorn DIY fridge magnet kit for kids with paints & brush. Cute theme craft for return gifts, room décor & fun creative play.
-  Updated: 2026-07-10T12:13:03Z
+  Updated: 2026-12-16T18:25:09Z
   Vendor: SplashArts
   Product Type: Fridge Magnets,returngift
   Availability: Available
@@ -2112,7 +2112,7 @@
     Availability: Available
     Price: ₹1,250.00 INR
 - [Dinosaur DIY Fridge Magnet Kit for Kids](https://splasharts.in/products/dinosaur-diy-fridge-magnet): Dinosaur DIY fridge magnet kit for kids with paints & brush. Fun dino theme craft for return gifts, kids room décor & creative activity.
-  Updated: 2026-07-10T12:13:03Z
+  Updated: 2026-12-16T18:25:09Z
   Vendor: SplashArts
   Product Type: Fridge Magnets,returngift
   Availability: Available
@@ -2127,7 +2127,7 @@
     Availability: Available
     Price: ₹1,250.00 INR
 - [Car & Aeroplane DIY Fridge Magnet Kit for Kids | Transport Theme](https://splasharts.in/products/car-aeroplane-diy-fridge-magnet): Car & aeroplane DIY fridge magnet kit for kids with paints & brush. Fun transport theme craft for return gifts, décor & creative play.
-  Updated: 2026-10-03T05:56:16Z
+  Updated: 2026-12-16T18:25:09Z
   Vendor: SplashArts
   Product Type: Fridge Magnets,returngift
   Availability: Available
@@ -2142,7 +2142,7 @@
     Availability: Available
     Price: ₹1,250.00 INR
 - [Ice Cream & Fries DIY Fridge Magnet Kit | Paint Your Own Fridge Magnet](https://splasharts.in/products/icecream-fries-diy-fridge-magnet): Ice cream & fries DIY fridge magnet kit for kids with paints & brush. Fun food theme craft for return gifts, kids room décor & creative play.
-  Updated: 2026-07-10T12:13:03Z
+  Updated: 2026-12-16T18:25:10Z
   Vendor: SplashArts
   Product Type: Fridge Magnets,returngift
   Availability: Available
@@ -2157,14 +2157,14 @@
     Availability: Available
     Price: ₹1,250.00 INR
 - [Personalised Name Tag Keychain DIY Kit | Custom Keychain Craft](https://splasharts.in/products/name-tag-keychain-magnet-diy-kit): Personalised name tag keychain DIY kit for kids with paints & brush. Fun custom craft for return gifts, creative activity & unique gifting.
-  Updated: 2026-12-13T06:12:13Z
+  Updated: 2026-12-17T11:30:46Z
   Vendor: SplashArts
   Product Type: Fridge Magnets,returngift
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0682/8690/6525/files/personalised-name-tag-keychain-diy-kit-for-kids-personalized-paint-568.png?v=1779698066
   Price: ₹95.00 INR
 - [Multiple Theme Name board DIY kit I Personalized Paint Your Own Kit](https://splasharts.in/products/theme-name-board-diy-kit): Personalized paint your own wooden nameboard themes like Astronaut, Car, Mermaid, Football, Spiderman and more. Perfect for birthday return gifts.
-  Updated: 2026-12-14T04:55:39Z
+  Updated: 2026-12-16T18:25:10Z
   Vendor: SplashArts
   Product Type: returngift, nameboard, fridge magnet
   Availability: Available
@@ -2370,7 +2370,7 @@
     Image: https://cdn.shopify.com/s/files/1/0682/8690/6525/files/multiple-theme-name-board-diy-kit-personalized-paint-your-own-297.png?v=1786014294
     Price: ₹150.00 INR
 - [3 Layer Car DIY Photo Frame Paint Your Own Magnet Kit](https://splasharts.in/products/3-layer-rainbow-photo-frame-fridge-magnet-diy-kit-copy): Create a personalized rainbow photo magnet with this kid-friendly DIY kit—includes MDF rainbow magnet, 6 paints, brush, and sketch pen for gift-worthy fun.
-  Updated: 2026-09-11T03:16:45Z
+  Updated: 2026-12-16T18:25:10Z
   Vendor: splashdiy
   Product Type: photoframe
   Availability: Available
@@ -2385,7 +2385,7 @@
     Availability: Available
     Price: ₹1,250.00 INR
 - [Roblox Theme Nameboard DIY Kit | Personalized Paint Your Own Kit](https://splasharts.in/products/roblox-nameboard-diy-kit): Roblox theme nameboard DIY kit for kids with paints & brush. Personalised craft for room decor, birthday return gifts & fun creative play.
-  Updated: 2026-07-10T12:13:04Z
+  Updated: 2026-12-16T18:25:11Z
   Vendor: SplashArts
   Product Type: returngift, nameboard
   Availability: Available
@@ -2400,7 +2400,7 @@
     Availability: Available
     Price: ₹1,899.00 INR
 - [Dinosaur Theme Nameboard DIY Kit | Personalized Paint Your Own Kit](https://splasharts.in/products/dinosaur-nameboard-diy-kit): Dinosaur theme nameboard DIY kit for kids with paints & brush. Personalised craft for room décor, birthday return gifts & fun creative activity.
-  Updated: 2026-08-22T07:35:07Z
+  Updated: 2026-12-16T18:25:11Z
   Vendor: SplashArts
   Product Type: returngift, nameboard
   Availability: Available
@@ -2415,7 +2415,7 @@
     Availability: Available
     Price: ₹1,899.00 INR
 - [Aeroplane Theme Nameboard DIY Kit |Personalized Paint Your Own Kit](https://splasharts.in/products/personalised-aeroplane-nameboard-diy-kit): Aeroplane theme nameboard DIY kit for kids with paints & brush. Personalised craft for room decor, birthday return gifts & fun creative play.
-  Updated: 2026-12-15T01:22:15Z
+  Updated: 2026-12-16T18:25:11Z
   Vendor: SplashArts
   Product Type: returngift, nameboard
   Availability: Available
@@ -2439,7 +2439,7 @@
     Availability: Available
     Price: ₹1,899.00 INR
 - [Car Theme Nameboard DIY Kit | Personalized Paint Your Own Kit](https://splasharts.in/products/personalised-car-nameboard-diy-kit): Car theme nameboard DIY kit for kids with paints & brush. Personalised craft for room décor, birthday return gifts & fun creative activity
-  Updated: 2026-12-15T01:23:48Z
+  Updated: 2026-12-16T18:25:12Z
   Vendor: SplashArts
   Product Type: returngift, nameboard
   Availability: Available
@@ -2457,7 +2457,7 @@
     Availability: Available
     Price: ₹1,899.00 INR
 - [Peppa Pig Theme Nameboard DIY Kit  | Personalized Paint Your Own Kit](https://splasharts.in/products/peppapig-nameboard-diy-kit): Peppa Pig nameboard DIY kit for kids with paints & brush. Fun personalised craft for room décor, birthday return gifts & creative activity.
-  Updated: 2026-07-21T06:13:41Z
+  Updated: 2026-12-16T18:25:12Z
   Vendor: SplashArts
   Product Type: returngift, nameboard
   Availability: Available
@@ -2472,7 +2472,7 @@
     Availability: Available
     Price: ₹1,899.00 INR
 - [Minion Theme Nameboard DIY Kit| Personalised Kids Paint Your Own Kit](https://splasharts.in/products/minion-nameboard-diy-kit): Minion theme nameboard DIY kit for kids with paints & brush. Fun personalised craft for room décor, return gifts & creative learning activity.
-  Updated: 2026-09-10T05:03:56Z
+  Updated: 2026-12-16T18:25:12Z
   Vendor: SplashArts
   Product Type: returngift, nameboard
   Availability: Available
@@ -2487,7 +2487,7 @@
     Availability: Available
     Price: ₹1,899.00 INR
 - [Mutiple Theme DIY Fridge magnet with Standee](https://splasharts.in/products/standee-fridge-magnet-diy-kit): Multi-theme DIY fridge magnet kit for kids-Unicorn, Dinosaur, Roblox, Peppa, Astronaut, K-pop, Hunter & Minion. Paint your own magnets, perfect return gift idea.
-  Updated: 2026-07-10T12:13:05Z
+  Updated: 2026-12-16T18:25:13Z
   Vendor: SplashArts
   Product Type: returngift, nameboard
   Availability: Available
@@ -2553,28 +2553,28 @@
     Image: https://cdn.shopify.com/s/files/1/0682/8690/6525/files/mutiple-theme-diy-fridge-magnet-with-stand-paint-your-own-standee-651.jpg?v=1780394930
     Price: ₹1,199.00 INR
 - [Peppa Pig Theme Personalized Photo Frame DIY Kit for Kids](https://splasharts.in/products/peppa-pig-theme-photo-frame-diy-kit): Peppa Pig theme personalized photo frame DIY kit for kids. Paint your own cute frame, perfect for birthday return gifts, party favors & creative play.
-  Updated: 2026-07-10T12:13:05Z
+  Updated: 2026-12-16T18:25:13Z
   Vendor: splashdiy
   Product Type: photoframe
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0682/8690/6525/files/peppa-pig-diy-photo-frame-kit-for-kids-paint-your-own-craft-splash-930.png?v=1779698255
   Price: ₹599.00 INR
 - [Personalized Spiderman Theme Photo Frame DIY Kit for Kids](https://splasharts.in/products/spiderman-theme-photo-frame-diy-kit): Personalized Spiderman theme photo frame DIY kit for kids. Paint your own superhero frame, perfect for birthday return gifts, party activities & creative play.
-  Updated: 2026-07-10T12:13:05Z
+  Updated: 2026-12-16T18:25:13Z
   Vendor: splashdiy
   Product Type: photoframe
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0682/8690/6525/files/spiderman-diy-photo-frame-kit-for-kids-paint-your-own-splash-592.png?v=1779962833
   Price: ₹599.00 INR
 - [Personalized Space Theme Photo Frame DIY Kit for Kids](https://splasharts.in/products/space-theme-photo-frame-diy-kit): Personalized space theme photo frame DIY kit for kids. Perfect for birthday return gifts, party activities & creative play. Includes paints, brush & more.
-  Updated: 2026-07-10T12:13:05Z
+  Updated: 2026-12-16T18:25:13Z
   Vendor: splashdiy
   Product Type: photoframe
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0682/8690/6525/files/space-diy-photo-frame-kit-for-kids-paint-your-own-splash-by-arts-600.png?v=1779698290
   Price: ₹599.00 INR
 - [Bird & Bee Block Painting DIY Kit | Paint Your Tote Bag](https://splasharts.in/products/bird-bee-block-painting-diy-kit-splash-diy-kit): Bird & Bee Block Painting DIY Kit for kids. Includes wooden blocks, colors, and tools for a fun, creative activity—perfect for learning, gifting, and return favors.
-  Updated: 2026-12-14T04:54:12Z
+  Updated: 2026-12-16T18:25:14Z
   Vendor: splashdiy
   Product Type: indianart
   Availability: Available
@@ -2586,49 +2586,49 @@
     Availability: Available
     Price: ₹1,499.00 INR
 - [Personalized Unicorn Theme Photo Frame DIY Kit for Kids](https://splasharts.in/products/personalized-unicorn-theme-photo-frame): Personalized Unicorn theme photo frame DIY kit for kids. Perfect for birthday return gifts, party activities & creative play. Includes paints, brush & more.
-  Updated: 2026-07-10T12:13:06Z
+  Updated: 2026-12-16T18:25:14Z
   Vendor: splashdiy
   Product Type: photoframe
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0682/8690/6525/files/unicorn-diy-photo-frame-kit-for-kids-paint-your-own-splash-by-arts-788.png?v=1779962051
   Price: ₹599.00 INR
 - [DIY Unicorn Wall Clock Kit for Kids | Paint Your Own Clock| SplashArts](https://splasharts.in/products/diy-unicorn-wall-clock-kit-for-kids-paint-your-own-wooden-clock-splash-diy-by-splash-arts): Create, paint and assemble your own unicorn wall clock. Includes paints, brushes, clock machine and decorations. Fun screen-free activity for kids aged 5+.
-  Updated: 2026-07-10T12:13:06Z
+  Updated: 2026-12-16T18:25:14Z
   Vendor: SplashArts
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0682/8690/6525/files/diy-unicorn-clock-kit-for-kids-paint-your-own-wooden-splash-by-arts-823.png?v=1783664439
   Price: ₹799.00 INR
 - [DIY Space Wall Clock Kit for Kids | Paint Your Own Clock | SplashArts](https://splasharts.in/products/diy-space-clock-kit-for-kids-paint-your-own-wooden-clock-splash-diy-by-splash-arts-copy): Create, paint and assemble your own space-themed wall clock. Includes paints, brushes, clock machine and space decorations. Fun screen-free activity for kids
-  Updated: 2026-12-15T01:21:02Z
+  Updated: 2026-12-16T18:25:15Z
   Vendor: SplashArts
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0682/8690/6525/files/diy-space-clock-kit-for-kids-paint-your-own-wooden-splash-by-arts-395.png?v=1783664460
   Price: ₹799.00 INR
 - [DIY Space Wall Clock Kit for Kids | Paint Your Own Clock | SplashArts](https://splasharts.in/products/diy-one-piece-clock-kit-for-kids-paint-your-own-wooden-clock-splash-diy-by-splash-arts-copy-copy): Create, paint and assemble your own space-themed wall clock. Includes paints, brushes, clock machine and space decorations. Fun screen-free activity for kids
-  Updated: 2026-07-10T12:13:06Z
+  Updated: 2026-12-16T18:25:15Z
   Vendor: SplashArts
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0682/8690/6525/files/diy-one-piece-clock-kit-for-kids-paint-your-own-wooden-splash-516.png?v=1783664480
   Price: ₹799.00 INR
 - [DIY Transport Wall Clock Kit for Kids | Paint Your Own Clock](https://splasharts.in/products/diy-transport-clock-kit-for-kids-paint-your-own-wooden-clock-splash-diy-by-splash-arts-copy-copy-copy): Create, paint and assemble your own transport-themed wall clock. Includes paints, brushes, clock machine and space decorations.Fun screen-free activity for kids
-  Updated: 2026-09-28T10:44:21Z
+  Updated: 2026-12-16T18:25:15Z
   Vendor: SplashArts
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0682/8690/6525/files/diy-transport-clock-kit-for-kids-paint-your-own-wooden-splash-471.png?v=1783664502
   Price: ₹799.00 INR
 - [DIY Mandala Clock Kit  | Paint Your Own Wooden Clock](https://splasharts.in/products/diy-mandala-clock-kit-paint-your-own-wooden-clock-splash-diy-by-splash-arts): Create, paint and assemble your own Mandala wall clock. Includes paints, brushes, clock machine and kundan for decoration. Fun and decorative activity
-  Updated: 2026-12-03T06:20:39Z
+  Updated: 2026-12-16T18:25:16Z
   Vendor: SplashArts
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0682/8690/6525/files/diy-mandala-clock-kit-paint-your-own-wooden-splash-by-arts-386.png?v=1783664523
   Price: ₹899.00 INR
 - [Butterfly Rainbow Nameboard DIY Kit for Kids | Personalized Paint Your Own Kit](https://splasharts.in/products/butterfly-rainbow-nameboard-diy-kit-for-kids-personalized-paint-your-own-name-board-birthday-return-gift-i-splash-diy-by-splash-arts): Rainbow Nameboard DIY Kit for kids. Create a personalized paint-your-own name board with colors and tools perfect for return gifts, creative play, and kids room decor.
-  Updated: 2026-12-15T01:19:54Z
+  Updated: 2026-12-19T10:56:03Z
   Vendor: SplashArts
   Product Type: returngift, nameboard
   Availability: Available
@@ -2643,7 +2643,7 @@
     Availability: Available
     Price: ₹1,899.00 INR
 - [Kpop Demon Hunter Nameboard DIY Kit | Personalized Paint Your Own Kit](https://splasharts.in/products/nameboard-diy-kit-for-kids-personalized-paint-your-own-name-board): Kpop Demon Hunter Nameplate DIY Kit for kids. Create a personalized paint-your-own name board with colors and tools perfect for return gifts.
-  Updated: 2026-12-13T00:21:18Z
+  Updated: 2026-12-17T06:52:27Z
   Vendor: SplashArts
   Product Type: returngift, nameboard
   Availability: Available
@@ -2741,7 +2741,7 @@
     Image: https://cdn.shopify.com/s/files/1/0682/8690/6525/files/WhatsApp_Image_2026-07-23_at_5.09.46_PM_6.webp?v=1784883063
     Price: ₹199.00 INR
 - [Floral Royal Nameplate Personalized Wooden Nameplate for Home Entrance](https://splasharts.in/products/floral-royal-nameplate-handcrafted-personalized-wooden-nameplate-for-home-entrance-copy): Floral Royal Nameplate is a personalized wooden nameplate designed to add a warm, majestic touch to your home entrance.
-  Updated: 2026-12-14T04:56:08Z
+  Updated: 2026-12-16T18:25:16Z
   Vendor: splasharts
   Product Type: nameplate
   Availability: Available
@@ -2756,7 +2756,7 @@
     Availability: Available
     Price: ₹2,799.00 INR
 - [Classic Lotus Nameplate Personalized Wooden Nameplate for Home](https://splasharts.in/products/classic-lotus-nameplate-i-handcrafted-personalized-wooden-nameplate-for-home-entrance): Classic Lotus Nameplate is a personalized wooden nameplate designed to add a warm, majestic touch to your home entrance.
-  Updated: 2026-12-14T04:54:40Z
+  Updated: 2026-12-16T18:25:17Z
   Vendor: splasharts
   Product Type: nameplate
   Availability: Available
@@ -2768,7 +2768,7 @@
     Availability: Available
     Price: ₹2,599.00 INR
 - [Lotus Pond Nameplate Personalized Wooden Nameplate for Home](https://splasharts.in/products/lotus-pond-nameplate-i-handcrafted-personalized-wooden-nameplate-for-home-entrance-copy-1): Lotus Pond Nameplate is a personalized wooden nameplate designed to add a warm, majestic touch to your home entrance.
-  Updated: 2026-12-14T04:54:40Z
+  Updated: 2026-12-16T18:25:17Z
   Vendor: splasharts
   Product Type: nameplate
   Availability: Available
@@ -2780,7 +2780,7 @@
     Availability: Available
     Price: ₹2,699.00 INR
 - [Tulip Elegance  Nameplate Personalized Wooden Nameplate for Home](https://splasharts.in/products/classic-lotus-nameplate-handcrafted-personalized-wooden-nameplate-for-home-entrance): Tulip Elegance Nameplate is a personalized wooden nameplate designed to add a warm, majestic touch to your home entrance.
-  Updated: 2026-12-14T04:54:40Z
+  Updated: 2026-12-16T18:25:17Z
   Vendor: splasharts
   Product Type: nameplate
   Availability: Available
@@ -2792,7 +2792,7 @@
     Availability: Available
     Price: ₹2,799.00 INR
 - [Blooming Roses Nameplate Personalized Wooden Nameplate for Home](https://splasharts.in/products/blooming-roses-nameplate-i-handcrafted-personalized-wooden-nameplate-for-home-entrance): Blooming Roses Nameplate is a personalized wooden nameplate designed to add a warm, majestic touch to your home entrance.
-  Updated: 2026-12-14T04:54:40Z
+  Updated: 2026-12-16T18:25:18Z
   Vendor: splasharts
   Product Type: nameplate
   Availability: Available
@@ -2804,7 +2804,7 @@
     Availability: Available
     Price: ₹2,799.00 INR
 - [Berry Floral Nameplate | Personalized Wooden Nameplate](https://splasharts.in/products/berry-floral-nameplate-i-handcrafted-personalized-wooden-nameplate-for-home-entrance-copy-copy-copy): Personalize your home entrance with the handcrafted Berry Floral wooden nameplate. Add your family name, surname or flat number. A thoughtful housewarming gift.
-  Updated: 2026-12-14T04:54:40Z
+  Updated: 2026-12-16T18:25:18Z
   Vendor: splasharts
   Product Type: nameplate
   Availability: Available
@@ -2816,20 +2816,20 @@
     Availability: Available
     Price: ₹2,699.00 INR
 - [My Sweet Home Nameplate Personalized Wooden Nameplate for Home](https://splasharts.in/products/my-sweet-home-nameplate-i-handcrafted-personalized-wooden-nameplate-for-home-entrance-copy): My Sweet Home Nameplate is a personalized wooden nameplate designed to add a warm, majestic touch to your home entrance.
-  Updated: 2026-12-11T05:55:27Z
+  Updated: 2026-12-16T18:25:18Z
   Vendor: splasharts
   Product Type: nameplate
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0682/8690/6525/files/my-sweet-home-nameplate-i-handcrafted-personalized-wooden-for-entrance-367.png?v=1783664674
   Price: ₹2,499.00 INR
 - [Partial Payment](https://splasharts.in/products/partial-payment)
-  Updated: 2026-07-10T12:13:08Z
+  Updated: 2026-12-16T18:25:19Z
   Vendor: SplashArts
   Product Type: 
   Availability: Available
   Price: ₹0.00 INR
 - [Tulip Elegance  Nameplate Personalized Wooden Nameplate for Home](https://splasharts.in/products/tulips-elegance-nameplate-handcrafted-personalized-wooden-nameplate-for-home-entrance): Tulip Elegance Nameplate is a personalized wooden nameplate designed to add a warm, majestic touch to your home entrance.
-  Updated: 2026-12-14T04:55:45Z
+  Updated: 2026-12-16T18:25:20Z
   Vendor: splasharts
   Product Type: nameplate
   Availability: Available
@@ -2841,7 +2841,7 @@
     Availability: Available
     Price: ₹2,799.00 INR
 - [Kids Nameboard DIY Kit in box packing | Personalized Paint Your Own Kit](https://splasharts.in/products/personalized-kids-nameboard-diy-kit-box-packing-paint-your-own-name-board-birthday-return-gifts): Kids Nameplate DIY Kit in box packing for kids. Create a personalized paint-your-own name board with colors and tools perfect for return gifts.
-  Updated: 2026-11-27T12:38:45Z
+  Updated: 2026-12-21T19:07:32Z
   Vendor: SplashArts
   Product Type: returngift, nameboard
   Availability: Available
@@ -2937,7 +2937,7 @@
     Image: https://cdn.shopify.com/s/files/1/0682/8690/6525/files/4671ab40-ca57-4b23-a7e1-33c895735a9f.webp?v=1789193814
     Price: ₹250.00 INR
 - [Alphabet Nameboard DIY Kit for Kids | Paint Your Own Name](https://splasharts.in/products/alphabet-nameboard-diy-kit): Paint-your-own wooden alphabet nameboard with your child's initial and name. Paints, brush and pen included. A perfect birthday return gift.
-  Updated: 2026-12-14T04:56:09Z
+  Updated: 2026-12-16T18:25:20Z
   Vendor: SplashArts
   Product Type: returngift, nameboard, fridge magnet
   Availability: Available
@@ -2993,7 +2993,7 @@
     Image: https://cdn.shopify.com/s/files/1/0682/8690/6525/files/WhatsApp_Image_2026-10-06_at_5.56.50_PM_013a5628-1d42-4f05-90a9-ec709823c827.jpg?v=1791289728
     Price: ₹260.00 INR
 - [DIY Wooden Fridge Magnet Kit for Kids | Boys & Girls | Paint Your Own Magnet](https://splasharts.in/products/diy-wooden-fridge-magnet-painting-kit-boys-girls): DIY wooden fridge magnet kit for kids with fun boys & girls themes. Includes wooden magnets, 6 paints & 2 brushes. Perfect for gifts & return gifts.
-  Updated: 2026-12-14T04:56:08Z
+  Updated: 2026-12-16T18:25:21Z
   Vendor: SplashArts
   Product Type: returngift, nameboard, fridge magnet
   Availability: Available
@@ -3007,7 +3007,7 @@
     Image: https://cdn.shopify.com/s/files/1/0682/8690/6525/files/WhatsApp_Image_2026-09-24_at_3.30.43_PM.webp?v=1790244113
     Price: ₹260.00 INR
 - [Elegance of Lotus  Nameplate Personalized Wooden Nameplate for Home](https://splasharts.in/products/lotus-elegance-nameplate-i-handcrafted-personalized-wooden-nameplate-for-home-entrance): Tulip Elegance Nameplate is a personalized wooden nameplate designed to add a warm, majestic touch to your home entrance.
-  Updated: 2026-12-14T04:56:10Z
+  Updated: 2026-12-17T14:39:08Z
   Vendor: splasharts
   Product Type: nameplate
   Availability: Available
@@ -3037,7 +3037,7 @@
     Image: https://cdn.shopify.com/s/files/1/0682/8690/6525/files/Elegance_of_Lotus_550a669d-9373-4e90-8df2-3bc35bd9af72.jpg?v=1791291632
     Price: ₹2,899.00 INR
 - [Wooden Panel with Ganesha Nameplate Personalized Wooden Nameplate for Home](https://splasharts.in/products/wooden-panel-nameplate-i-handcrafted-personalized-wooden-nameplate-for-home-entrance-copy): Wooden Panel with Ganesha Nameplate is a personalized wooden nameplate designed to add a warm, majestic touch to your home entrance.
-  Updated: 2026-12-14T04:56:12Z
+  Updated: 2026-12-16T18:25:21Z
   Vendor: splasharts
   Product Type: nameplate
   Availability: Available
@@ -3051,28 +3051,28 @@
     Image: https://cdn.shopify.com/s/files/1/0682/8690/6525/files/30E4101C-8337-4BFA-A119-06EC3740C73E.png?v=1794381064
     Price: ₹2,199.00 INR
 - [Walnut Royale Nameplate I Handcrafted Personalized Wooden Nameplate for Home Entrance](https://splasharts.in/products/walnut-royale-nameplate): Make your entrance truly yours with our handcrafted personalized wooden nameplate.
-  Updated: 2026-12-14T04:56:10Z
+  Updated: 2026-12-16T18:25:21Z
   Vendor: splasharts
   Product Type: nameplate
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0682/8690/6525/files/Walnut_Royale_Nameplate.jpg?v=1791294294
   Price: ₹2,799.00 INR
 - [Rosewood Elegance Nameplate I Handcrafted Personalized Wooden Nameplate for Home Entrance](https://splasharts.in/products/rosewood-elegance-nameplate): Make your entrance truly yours with our handcrafted personalized wooden nameplate.
-  Updated: 2026-12-14T04:56:10Z
+  Updated: 2026-12-16T18:25:22Z
   Vendor: splasharts
   Product Type: nameplate
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0682/8690/6525/files/a96a5a23-18d6-4dc0-b6c9-326c23f5116e.png?v=1791294955
   Price: ₹2,799.00 INR
 - [Lotus Pond Nameplate Personalized Wooden Nameplate for Home](https://splasharts.in/products/royal-haven-nameplate-i-handcrafted-personalized-wooden-nameplate-for-home-entrance-copy): Lotus Pond Nameplate is a personalized wooden nameplate designed to add a warm, majestic touch to your home entrance.
-  Updated: 2026-12-11T05:53:00Z
+  Updated: 2026-12-16T18:25:22Z
   Vendor: splasharts
   Product Type: nameplate
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0682/8690/6525/files/WarmHouseNameplateDisplay.png?v=1791295611
   Price: ₹2,799.00 INR
 - [Block Painting DIY Kit | Paint Your Tote Bag](https://splasharts.in/products/block-painting-diy-kit-paint-your-own-tote-bag-splash-diy-by-splash-arts-co): Block Painting DIY Kit for kids. Includes wooden blocks, colors, and tools for a fun, creative activity—perfect for learning, gifting, and return favors.
-  Updated: 2026-12-14T04:56:11Z
+  Updated: 2026-12-16T18:25:22Z
   Vendor: splashdiy
   Product Type: indianart
   Availability: Available
@@ -3094,7 +3094,7 @@
     Image: https://cdn.shopify.com/s/files/1/0682/8690/6525/files/WhatsApp_Image_2026-03-23_at_3.40.46_PM.jpg?v=1791529219
     Price: ₹299.00 INR
 - [Paint Your Own 9-Piece Fridge Magnet DIY Kit for Kids | MDF Painting Craft Set | Birthday Return Gift | SPLASH DIY by Splash Arts](https://splasharts.in/products/paint-your-own-9-piece-fridge-magnet-diy-kit-for-kids-mdf-painting-craft-set-birthday-return-gift-splash-diy-by-splash-arts): 🎨 Paint Your Own 9-Piece Fridge Magnet DIY Kit for Kids Nine magnets, one box, and an afternoon of happy painting. The SPLASH Paint Your Own Fridge Magnet DIY Kit comes with nine pre-cut MDF shapes that kids colour, outline and turn into magnets for the fridge, a study board or a cupboard door. Pick the theme your child loves most: Transport Vehicles, Fruit, Sea Creatures, Dinosaurs, Unicorn, Space, Christmas or Animal. It is a favourite for birthday return gifts, weekend craft time and school activity days, because everything needed is already inside the box. 📦 What's Inside the Kit 9 pre-cut MDF cutouts in your chosen theme, with engraved outlines that are easy to paint inside Paint pots in assorted bright colours 1 paintbrush for filling in colour 1 black sketch pen for outlines and small details Magnetic strip to cut and stick on the back of each piece 🌟 Why Kids and Parents Love It Nine magnets in one kit – enough pieces to share with siblings or keep a child busy across a few sessions Screen-free creative time – builds colour sense, focus and fine motor control Nothing extra to buy – open the box and start painting Made to be displayed – finished pieces go straight onto the fridge or any magnetic surface Ready to gift – comes in a colourful printed SPLASH box 🖌️ How to Make It Paint each cutout in the colours you like and let it dry. Add outlines and details with the sketch pen. Cut the magnetic strip and stick a piece on the back. Put your magnets up on the fridge and show them off. 🎁 Perfect For Birthday return gifts and party favours Weekend and holiday art and craft time School craft projects and group activities Family painting sessions at home Kids' room and fridge decoration 📏 Product Details Brand: SPLASH DIY by Splash Arts Pieces: 9 cutouts per kit Themes: Transport Vehicles, Fruit, Sea Creatures, Dinosaurs, Unicorn, Space, Christmas, Animal Material: MDF Age Group: 6 years and above ( supervision recommended) Box Size: 17 x 17 x 3 cm Includes: Paints, brush, sketch pen, magnetic strip 🚀 Paint, Stick & Display Choose a theme, open the box and let your child fill the fridge with magnets they made themselves.
-  Updated: 2026-11-16T18:00:35Z
+  Updated: 2026-12-16T18:25:22Z
   Vendor: SplashArts
   Product Type: Fridge Magnets,returngift
   Availability: Available
@@ -3132,7 +3132,7 @@
     Image: https://cdn.shopify.com/s/files/1/0682/8690/6525/files/animal.webp?v=1794809188
     Price: ₹259.00 INR
 - [Personalised Photo Frame Fridge Magnet DIY Kit | Return Gift](https://splasharts.in/products/personalised-photo-frame-fridge-magnet-diy-kit): Paint-your-own wooden photo frame fridge magnet with your child's name. 10 themes incl. Unicorn, Kpop, Car & Naruto. Bulk prices for birthday return gifts.
-  Updated: 2026-11-17T23:10:27Z
+  Updated: 2026-12-16T18:25:23Z
   Vendor: SplashArts
   Product Type: Fridge Magnets,returngift
   Availability: Available
@@ -3172,55 +3172,55 @@
 ## Collections
 
 - [Theme DIY kit](https://splasharts.in/collections/charcaters): SplashArts Theme DIY kits feature wooden airplane crafts, Barbie painting sets, tote bags, and nameboards. The collection includes magnets, keychains, and coasters.
-  Updated: 2026-08-11T11:10:42Z
+  Updated: 2026-12-16T17:44:50Z
   Total Products: 12
 - [Fridge Magnets and Key Chain DIY Kit](https://splasharts.in/collections/fridge-magnets): SplashArts offers Splash DIY kits for fridge magnets and keychains. The collection includes animal themes, nameboards, tote painting, coasters, and photo frames.
-  Updated: 2026-12-15T12:23:57Z
+  Updated: 2026-12-21T12:15:57Z
   Total Products: 39
 - [Bookmarks Making DIY Kit](https://splasharts.in/collections/bookmarks): SplashArts offers the Butterfly Bookmark DIY Kit featuring paintable wooden bookmarks. This Splash DIY collection includes creative art and craft activities for kids.
-  Updated: 2026-07-28T09:39:13Z
+  Updated: 2026-12-16T17:44:50Z
   Total Products: 1
 - [Coasters Making DIY kit](https://splasharts.in/collections/coasters): SplashArts offers Avengers and floral theme wooden coaster sets within the Splash DIY brand. These kits include paintable materials for kids and adults alike.
-  Updated: 2026-07-28T09:39:13Z
+  Updated: 2026-12-16T17:44:50Z
   Total Products: 3
 - [Kids Nameboard DIY kit](https://splasharts.in/collections/diy-kids-nameboard): SplashArts offers personalized SPLASH DIY nameboard kits for kids featuring themes like Aeroplane and Aqua World alongside tote painting and fridge magnet sets.
-  Updated: 2026-12-10T12:21:31Z
+  Updated: 2026-12-22T12:21:41Z
   Total Products: 24
 - [NAMEPLATES](https://splasharts.in/collections/house-nameplates): SplashArts offers handcrafted personalized wooden nameplates for home entrances including the Royale Luxe, Elegance Edge, Love Nest, and Nanaks Grace collections.
-  Updated: 2026-12-14T12:20:04Z
+  Updated: 2026-12-17T14:45:22Z
   Total Products: 67
 - [DIY KIT](https://splasharts.in/collections/diy-kits): SplashArts offers Splash DIY kits for fridge magnets, nameboards, tote painting, coasters, and bookmarks. This collection features themed and festival gift sets.
-  Updated: 2026-12-15T12:23:57Z
+  Updated: 2026-12-22T12:21:41Z
   Total Products: 97
 - [Tote Painting DIY Kit](https://splasharts.in/collections/block-painting-diy-kit): SplashArts offers a diverse collection of Tote Painting DIY Kits and themed sets including Squid Game designs, Bird and Bee block painting, and fridge magnets.
-  Updated: 2026-10-09T07:01:22Z
+  Updated: 2026-12-16T17:44:50Z
   Total Products: 9
 - [Photo Frame DIY kit](https://splasharts.in/collections/photo-frame-diy-kit): SplashArts offers Splash DIY photo frame kits for kids featuring unicorn and space themes along with fridge magnets, keychains, and tote painting craft sets.
-  Updated: 2026-12-14T12:20:04Z
+  Updated: 2026-12-22T12:21:41Z
   Total Products: 10
 - [PAINTINGS](https://splasharts.in/collections/paintings-1): SplashArts offers original textured paintings including urban skylines, seascapes, cosmic abstracts, waves, butterflies, birds, florals, and golden sail artworks.
-  Updated: 2026-07-28T09:39:13Z
+  Updated: 2026-12-16T17:44:51Z
   Total Products: 13
 - [WALL DECOR](https://splasharts.in/collections/wall-decor): SplashArts features a wall decor collection including modern spiritual art sets, celestial hangings, monochrome textures, leaf panels, and motivational quote frames.
-  Updated: 2026-12-11T12:24:49Z
+  Updated: 2026-12-16T17:44:51Z
   Total Products: 19
 - [Festival Collection](https://splasharts.in/collections/festival-collection): SplashArts Festival Collection features DIY kits for rangoli designs, Holi magnets, tote painting, and coasters. These craft sets include nameboards and bookmarks.
-  Updated: 2026-09-09T06:10:22Z
+  Updated: 2026-12-16T17:44:51Z
   Total Products: 19
 - [Best Sellers DIY](https://splasharts.in/collections/best-sellers-diy): SplashArts offers best  DIY kits including fridge magnets, nameboards, tote painting, coasters, and festive rangoli designs from the Splash DIY brand.
-  Updated: 2026-12-15T12:23:57Z
+  Updated: 2026-12-22T12:21:41Z
   Total Products: 18
 - [Clock DIY Kit](https://splasharts.in/collections/clock)
-  Updated: 2026-12-03T06:20:40Z
+  Updated: 2026-12-16T17:44:51Z
   Total Products: 5
 - [Rakhi DIY Kit](https://splasharts.in/collections/rakhi-diy-kits): Shop Rakhi DIY Kits for kids with rakhis, sketch pens, paints, diya craft & festive essentials. Fun, creative Raksha Bandhan activity by SplashArts.
-  Updated: 2026-09-09T05:49:55Z
+  Updated: 2026-12-16T17:44:51Z
   Total Products: 6
 - [Return Gifts](https://splasharts.in/collections/return-gifts)
-  Updated: 2026-12-15T12:23:57Z
+  Updated: 2026-12-22T12:21:41Z
   Total Products: 11
 - [Christmas Collection](https://splasharts.in/collections/christmas-collection)
-  Updated: 2026-12-13T12:18:34Z
+  Updated: 2026-12-16T17:44:51Z
   Total Products: 6
 
 ## Blogs
