@@ -6,7 +6,7 @@
 - Timezone: Europe/Copenhagen
 - Created At: 2014-08-30T11:01:31Z
 - Contact Email: mail@lawadesign.dk
-- Updated At: 2026-12-16T00:30:28.235Z
+- Updated At: 2026-12-23T00:31:38.786Z
 
 ## Products
 
@@ -18,7 +18,7 @@
   Image: https://cdn.shopify.com/s/files/1/0638/2041/files/ARC_WHITE_Lightgreybg_02_lowres.jpg?v=1714044658
   Price: kr 1,999.00 DKK
 - [Delta Clock Oak](https://lawadesign.dk/products/delta-oak): Delta is a minimalistic wall clock that interacts with light. The folds in the surface indicate the hours of the day while creating various tones of shadow.
-  Updated: 2026-12-14T12:33:00Z
+  Updated: 2026-12-21T09:29:43Z
   Vendor: LAWA DESIGN
   Product Type: Wall Clocks
   Availability: Available
@@ -32,12 +32,12 @@
     Image: https://cdn.shopify.com/s/files/1/0638/2041/products/wall-clocks-delta-clock-oak-7.jpg?v=1708884768
     Price: kr 899.00 DKK
 - [Delta Clock White](https://lawadesign.dk/products/delta-white): Delta is a minimalistic wall clock that interacts with light. The folds in the surface indicate the hours of the day while creating various tones of shadow.
-  Updated: 2026-12-10T20:08:34Z
+  Updated: 2026-12-17T21:29:46Z
   Vendor: LAWA DESIGN
   Product Type: Wall Clocks
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0638/2041/files/DELTA_WHITE_LIGHTGREYBG_lowres_33edffc0-239c-4480-8a3e-a4332cc1dd3c.jpg?v=1713978661
-  Price: kr 899.00 DKK
+  Price: kr 719.00 DKK
 - [Arc Pendant - Plywood - LAWA DESIGN](https://lawadesign.dk/products/arc-plywood): Arc Pendant by LAWA DESIGN
   Updated: 2026-12-10T20:08:34Z
   Vendor: LAWA DESIGN
@@ -174,7 +174,7 @@ Two functions united by a simple twist, turning them into a sculptural object.
   Image: https://cdn.shopify.com/s/files/1/0638/2041/files/MASTER_JEWELRY_light_lowres.jpg?v=1713982698
   Price: kr 499.00 DKK
 - [Movement for Delta Clock](https://lawadesign.dk/products/movement-for-delta-clock): Replacement movement for Delta Clock by LAWA DESIGN. Silent clock movement with double-sided stickers for mounting.
-  Updated: 2026-12-14T05:52:03Z
+  Updated: 2026-12-21T09:29:41Z
   Vendor: LAWA DESIGN
   Product Type: Spare parts
   Availability: Available
@@ -230,7 +230,7 @@ Two functions united by a simple twist, turning them into a sculptural object.
   Image: https://cdn.shopify.com/s/files/1/0638/2041/files/ARCPENDANTCABLE_WHITE_01.jpg?v=1743099323
   Price: kr 129.00 DKK
 - [Gradient Watch Black | Unisex Minimalist Watch | LAWA DESIGN](https://lawadesign.dk/products/gradient-watch-black): Gradient Watch Black – a minimalist 38 mm unisex watch without numbers. Two overlapping gradients show the hours and minutes. 316L steel, Miyota quartz, 5 ATM.
-  Updated: 2026-12-15T15:39:39Z
+  Updated: 2026-12-22T08:38:51Z
   Vendor: LAWA DESIGN
   Product Type: Watches
   Availability: Available
@@ -244,7 +244,7 @@ Two functions united by a simple twist, turning them into a sculptural object.
     Image: https://cdn.shopify.com/s/files/1/0638/2041/files/FRONTAL_01_BLACK_1010_MESH_SQUARE_01_lowres.jpg?v=1751035658
     Price: kr 1,499.00 DKK
 - [Gradient Watch Navy Blue | Unisex Minimalist Watch | LAWA DESIGN](https://lawadesign.dk/products/gradient-watch-navy-blue): Gradient Watch Navy Blue – a minimalist 38 mm unisex watch without numbers. Two overlapping gradients show the hours and minutes. 316L steel, 5 ATM.
-  Updated: 2026-12-15T16:44:05Z
+  Updated: 2026-12-20T11:22:00Z
   Vendor: LAWA DESIGN
   Product Type: Watches
   Availability: Available
@@ -258,28 +258,28 @@ Two functions united by a simple twist, turning them into a sculptural object.
     Image: https://cdn.shopify.com/s/files/1/0638/2041/files/FRONTAL_01_NAVY_LEATHER_CROP_01_lowres.jpg?v=1751110885
     Price: kr 1,499.00 DKK
 - [Gradient Watch Silver | Unisex Minimalist Watch | LAWA DESIGN](https://lawadesign.dk/products/gradient-watch-silver): Gradient Watch Silver – a minimalist 38 mm unisex watch without numbers. Two overlapping gradients show the hours and minutes. 316L steel, 5 ATM.
-  Updated: 2026-12-14T20:44:25Z
+  Updated: 2026-12-21T09:30:12Z
   Vendor: LAWA DESIGN
   Product Type: Watches
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0638/2041/files/FRONTAL_01_SILVER_1010_SQUARE_01_lowres.jpg?v=1747167362
   Price: kr 1,499.00 DKK
 - [Gradient Watch Gold | Unisex Minimalist Watch | LAWA DESIGN](https://lawadesign.dk/products/gradient-watch-gold): Gradient Watch Gold – a minimalist 38 mm unisex watch without numbers. Two overlapping gradients show the hours and minutes. 316L steel, Miyota quartz, 5 ATM.
-  Updated: 2026-12-11T10:33:12Z
+  Updated: 2026-12-18T12:36:18Z
   Vendor: LAWA DESIGN
   Product Type: Watches
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0638/2041/files/FRONTAL_01_GOLD_1010_SQUARE_01_lowres.jpg?v=1747168050
   Price: kr 1,499.00 DKK
 - [Gradient Watch Rose Gold | Unisex Minimalist Watch | LAWA DESIGN](https://lawadesign.dk/products/gradient-watch-rose-gold): Gradient Watch Rose Gold – a minimalist 38 mm unisex watch without numbers. Two overlapping gradients show the hours and minutes. 316L steel, 5 ATM.
-  Updated: 2026-12-15T16:39:06Z
+  Updated: 2026-12-17T21:17:41Z
   Vendor: LAWA DESIGN
   Product Type: Watches
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0638/2041/files/FRONTAL_01_ROSE_GOLD_1010_SQUARE_01_lowres.jpg?v=1747168265
   Price: kr 1,499.00 DKK
 - [Leather Strap Black](https://lawadesign.dk/products/leather-strap-black): Black genuine leather strap for Gradient Watch by LAWA DESIGN. 18 mm wide.
-  Updated: 2026-12-15T18:45:07Z
+  Updated: 2026-12-16T18:28:06Z
   Vendor: LAWA DESIGN
   Product Type: Watches
   Availability: Available
@@ -321,7 +321,7 @@ Two functions united by a simple twist, turning them into a sculptural object.
   Image: https://cdn.shopify.com/s/files/1/0638/2041/files/STRAP_01_BEIGE_lowres.jpg?v=1749215689
   Price: kr 299.00 DKK
 - [Mesh Band Black](https://lawadesign.dk/products/mesh-band-black): Black mesh band for Gradient Watch by LAWA DESIGN. Matte 316L stainless steel, 18 mm wide.
-  Updated: 2026-12-15T10:30:48Z
+  Updated: 2026-12-21T15:29:13Z
   Vendor: LAWA DESIGN
   Product Type: Watches
   Availability: Available
@@ -363,7 +363,7 @@ Two functions united by a simple twist, turning them into a sculptural object.
   Image: https://cdn.shopify.com/s/files/1/0638/2041/files/TWISTSHELFTUBE_01_MASTER.png?v=1781273926
   Price: kr 39.00 DKK
 - [Gradient Watch Pine Green | Unisex Minimalist Watch | LAWA DESIGN](https://lawadesign.dk/products/gradient-watch-pine-green): Gradient Watch Pine Green – a minimalist 38 mm unisex watch without numbers. Two overlapping gradients show the hours and minutes. 316L steel, 5 ATM.
-  Updated: 2026-12-15T14:30:02Z
+  Updated: 2026-12-22T13:20:20Z
   Vendor: LAWA DESIGN
   Product Type: Watches
   Availability: Available
@@ -373,9 +373,16 @@ Two functions united by a simple twist, turning them into a sculptural object.
     Image: https://cdn.shopify.com/s/files/1/0638/2041/files/FRONTAL_01_GREEN_MESH_CROP_01_lowres_8caf3b06-aff7-409a-b3ee-9c99a248301d.jpg?v=1788881471
     Price: kr 1,499.00 DKK
   - [Leather strap](https://lawadesign.dk/products/gradient-watch-pine-green?variant=57001658909012)
-    Availability: Not Available
+    Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0638/2041/files/FRONTAL_01_GREEN_LEATHER_CROP_01_lowres.jpg?v=1791802561
     Price: kr 1,499.00 DKK
+- [Leather Strap Pine Green](https://lawadesign.dk/products/leather-strap-pine-green): Pine green genuine leather strap for Gradient Watch by LAWA DESIGN. 18 mm wide.
+  Updated: 2026-12-21T12:31:01Z
+  Vendor: LAWA DESIGN
+  Product Type: Watches
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0638/2041/files/PINE_GREEN_LEATHER_STRAP_01.jpg?v=1795016135
+  Price: kr 299.00 DKK
 - [Mesh Band Pine Green](https://lawadesign.dk/products/mesh-band-pine-green): Pine green mesh band for Gradient Watch by LAWA DESIGN. Matte 316L stainless steel, 18 mm wide.
   Updated: 2026-12-15T14:29:53Z
   Vendor: LAWA DESIGN
@@ -387,7 +394,7 @@ Two functions united by a simple twist, turning them into a sculptural object.
 ## Collections
 
 - [Clocks](https://lawadesign.dk/collections/wall-clocks): Delta Clock is a minimalist wooden wall clock inspired by the sundial. Crafted from solid oak, its folded surface marks the hours with light and shadow.
-  Updated: 2026-12-14T21:42:02Z
+  Updated: 2026-12-17T21:29:47Z
   Total Products: 5
 - [Lamps](https://lawadesign.dk/collections/lamps): Architect-designed lamps from Copenhagen, including the Arc Pendant. Minimalist Danish lighting by LAWA DESIGN.
   Updated: 2026-12-15T08:14:47Z
@@ -399,7 +406,7 @@ Two functions united by a simple twist, turning them into a sculptural object.
   Updated: 2026-12-15T08:14:52Z
   Total Products: 4
 - [All products](https://lawadesign.dk/collections/all): Shop all LAWA products – Gradient Watch, Delta Clock, Twist Shelf and more.
-  Updated: 2026-12-15T12:00:51Z
+  Updated: 2026-12-22T12:00:45Z
   Total Products: 45
 - [Desk Organisers](https://lawadesign.dk/collections/desk-organizers): Architect-designed desk organisers from Copenhagen. Minimalist Danish design that keeps your desk tidy, by LAWA DESIGN.
   Updated: 2026-12-15T08:14:48Z
@@ -411,22 +418,22 @@ Two functions united by a simple twist, turning them into a sculptural object.
   Updated: 2026-12-10T20:07:25Z
   Total Products: 1
 - [Watches](https://lawadesign.dk/collections/watches): Read time in colour, not numbers. Gradient Watch tells time with two overlapping gradients. A minimalist watch designed by architects. 38 mm, unisex.
-  Updated: 2026-12-15T12:00:51Z
+  Updated: 2026-12-22T12:00:45Z
   Total Products: 8
 - [Stack Organizer](https://lawadesign.dk/collections/stack-organizer)
   Updated: 2026-12-10T20:07:25Z
   Total Products: 6
 - [Disable  codes](https://lawadesign.dk/collections/disable--codes)
-  Updated: 2026-12-15T12:00:51Z
-  Total Products: 52
+  Updated: 2026-12-22T12:00:45Z
+  Total Products: 51
 - [Spare parts](https://lawadesign.dk/collections/spare-parts): Spare parts for LAWA DESIGN products, such as straps, mounting parts, hands and movements for Delta Clock.
   Updated: 2026-12-15T08:14:53Z
   Total Products: 9
 - [All products](https://lawadesign.dk/collections/all-products): Shop all LAWA products – Gradient Watch, Delta Clock, Twist Shelf and more.
-  Updated: 2026-12-15T12:00:51Z
+  Updated: 2026-12-22T12:00:45Z
   Total Products: 46
 - [Straps](https://lawadesign.dk/collections/straps): Leather straps and mesh bands for Gradient Watch. 18 mm quick release, in colours to match your watch.
-  Updated: 2026-12-15T12:00:51Z
+  Updated: 2026-12-16T12:00:33Z
   Total Products: 12
 
 ## Blogs
@@ -496,7 +503,7 @@ Two functions united by a simple twist, turning them into a sculptural object.
 - [Profile](https://lawadesign.dk/pages/about-us): LAWA DESIGN by architects Ewa Bryzek and Allen Shakir is a Danish design studio informed by the rules of architecture with a desire to experiment a...
   Updated: 2026-06-15T09:34:10Z
 - [Retailers](https://lawadesign.dk/pages/stores): Denmark LAWA DESIGN Showroom(by appointment only: mail@lawadesign.dk)Jagtvej 1772100 Copenhagenwww.lawadesign.dkARKEN Museum of Modern Art ShopSkov...
-  Updated: 2026-11-18T19:17:25Z
+  Updated: 2026-12-16T12:52:06Z
 - [Handelsbetingelser](https://lawadesign.dk/pages/handelsbetingelser-danish): BETALINGBetaling i webshoppen kan foretages med Paypal eller kreditkort. Data du sender i forbindelse med køb er krypteret med SSL (Secure Socket L...
   Updated: 2019-04-21T14:47:59Z
 - [Privacy](https://lawadesign.dk/pages/persondatapolitik): Personoplysninger afgives aldrig til tredjepart, med mindre du selv udtrykkeligt giver tilsagn hertil, og vi indsamler aldrig personoplysninger, ud...
@@ -513,8 +520,8 @@ Two functions united by a simple twist, turning them into a sculptural object.
   Updated: 2018-11-13T21:48:58Z
 - [Terms and Conditions](https://lawadesign.dk/pages/terms-and-conditions): OVERVIEW This website is operated by LAWA DESIGN. Throughout the site, the terms “we”, “us” and “our” refer to LAWA DESIGN. LAWA DESIGN offers this...
   Updated: 2021-04-05T19:22:28Z
-- [Privacy policy](https://lawadesign.dk/pages/privacy): This Privacy Policy describes how lawadesign.dk (the “Site” or “we”) collects, uses, and discloses your Personal Information when you visit or make...
-  Updated: 2021-04-05T17:57:34Z
+- [Privacy policy](https://lawadesign.dk/pages/privacy): Last updated: 21 December 2026 1. Who we areLAWA DESIGN I/S (CVR 35345965) is the data controller for the personal data we process when you visit l...
+  Updated: 2026-12-21T19:00:49Z
 - [Shipping and Returns](https://lawadesign.dk/pages/shipping-and-returns): We have a 14-day return policy, which means you have 14 days after receiving your item to request a return. To be eligible for a return, your item ...
   Updated: 2026-08-05T09:21:53Z
 - [Contact LAWA DESIGN | Copenhagen](https://lawadesign.dk/pages/contact): 
@@ -573,11 +580,13 @@ Two functions united by a simple twist, turning them into a sculptural object.
   Updated: 2026-11-05T19:40:12Z
 - [FAQ – Delta Clock](https://lawadesign.dk/pages/faq-delta-clock): How does Delta Clock tell the time? Delta Clock is inspired by the sundial. The folds in the surface mark the hours of the day, and when light hits...
   Updated: 2026-12-14T21:39:51Z
+- [Your legal guarantee rights](https://lawadesign.dk/pages/your-legal-guarantee-rights): Dansk (PDF)English (PDF)
+  Updated: 2026-12-18T10:50:24Z
 
 ## Policies
 
 - [Privacy Policy](https://lawadesign.dk/policies/privacy-policy)
-  Updated: 2021-01-10T16:00:17Z
+  Updated: 2026-12-21T19:01:48Z
 - [Shipping Policy](https://lawadesign.dk/policies/shipping-policy)
   Updated: 2026-07-15T08:53:12Z
 - [Refund Policy](https://lawadesign.dk/policies/refund-policy)
