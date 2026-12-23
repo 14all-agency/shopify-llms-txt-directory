@@ -6,7 +6,7 @@
 - Timezone: Australia/Brisbane
 - Created At: 2025-12-12T13:29:26Z
 - Contact Email: info@carlighting.com.au
-- Updated At: 2026-12-16T00:37:49.834Z
+- Updated At: 2026-12-23T00:38:38.600Z
 
 CarLighting.com.au is an Australian supplier of genuine OEM reconditioned headlights, tail lights, modules and automotive lighting components.
 We specialise in Mercedes-Benz, BMW, Audi, Volkswagen, Porsche, Land Rover and other European vehicles.
@@ -15,7 +15,7 @@ Australia-wide shipping is available, with in-store fitment and coding services 
 ## Products
 
 - [Mercedes C-Class W205 Intelligent LED Headlight 2015-2018](https://www.carlighting.com.au/products/mercedes-benz-c-class-headlight): Genuine Mercedes-Benz C-Class W205 2015-2018 Intelligent LED headlight, reconditioned & tested. OEM A2059068002. Australian stock, 180-day warranty.
-  Updated: 2026-12-02T18:10:56Z
+  Updated: 2026-12-22T03:05:45Z
   Vendor: Car Headlight Australia
   Product Type: 
   Availability: Available
@@ -29,7 +29,7 @@ Australia-wide shipping is available, with in-store fitment and coding services 
     Image: https://cdn.shopify.com/s/files/1/0713/7352/1046/files/ACHHEADLIGHT_74.png?v=1791392925
     Price: $1,480.00 AUD
 - [Mercedes C-Class W205 LCI LED Headlight 2019-2021](https://www.carlighting.com.au/products/mercedes-w205-lci-led-headlight): Genuine Mercedes-Benz C-Class W205 LCI 2019-2021 LED headlight, reconditioned & tested. OEM A2059065404 / A2059062106. Australian stock, 180-day warranty.
-  Updated: 2026-12-02T18:10:59Z
+  Updated: 2026-12-16T21:08:00Z
   Vendor: Car Headlight Australia
   Product Type: 
   Availability: Available
@@ -43,7 +43,7 @@ Australia-wide shipping is available, with in-store fitment and coding services 
     Image: https://cdn.shopify.com/s/files/1/0713/7352/1046/files/ACHHEADLIGHT-2026-10-08T020611.693.png?v=1791392930
     Price: $1,390.00 AUD
 - [Mercedes GLC X253 LED Headlight 2016-2019 | Reconditioned](https://www.carlighting.com.au/products/mercedes-glc-x253-headlight-led): Genuine Mercedes-Benz GLC X253 2016-2019 LED headlight, reconditioned & tested. OEM A2539065701 / A2539060301. Australian stock, 180-day warranty.
-  Updated: 2026-12-03T23:42:50Z
+  Updated: 2026-12-16T21:08:00Z
   Vendor: Car Headlight Australia
   Product Type: 
   Availability: Available
@@ -57,7 +57,7 @@ Australia-wide shipping is available, with in-store fitment and coding services 
     Image: https://cdn.shopify.com/s/files/1/0713/7352/1046/files/mercedes-benz-glc-x253-2016-2019-reconditioned-led-headlight-rhd-lhd-compatible-1406239.webp?v=1785562353
     Price: $1,180.00 AUD
 - [Reconditioned Mercedes GLC W253 LCI LED Headlight 2019-2022](https://www.carlighting.com.au/products/mercedes-glc-w253-led-headlight): Genuine Mercedes-Benz GLC W253 LCI 2019-2022 LED headlight, reconditioned & tested. OEM A2539062504 / A2539066901. Australian stock, 180-day warranty.
-  Updated: 2026-12-02T18:10:56Z
+  Updated: 2026-12-16T21:08:00Z
   Vendor: Car Headlight Australia
   Product Type: 
   Availability: Available
@@ -71,7 +71,7 @@ Australia-wide shipping is available, with in-store fitment and coding services 
     Image: https://cdn.shopify.com/s/files/1/0713/7352/1046/files/ACHHEADLIGHT-2026-10-08T021108.497.png?v=1791392933
     Price: $1,080.00 AUD
 - [Reconditioned Mercedes A-Class W176 LED Headlight 2015-2018](https://www.carlighting.com.au/products/mercedes-w176-led-headlight): Genuine Mercedes-Benz A-Class W176 2015-2018 LED headlight, reconditioned & tested. OEM A1769069100 / A1769068900. Australian stock, 180-day warranty.
-  Updated: 2026-12-03T23:42:49Z
+  Updated: 2026-12-16T21:08:01Z
   Vendor: Car Headlight Australia
   Product Type: 
   Availability: Available
@@ -84,8 +84,8 @@ Australia-wide shipping is available, with in-store fitment and coding services 
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0713/7352/1046/files/ACHHEADLIGHT_78.png?v=1791392938
     Price: $1,280.00 AUD
-- [Mercedes A-Class W177 Matrix LED Headlight 2019-2023](https://www.carlighting.com.au/products/mercedes-w177-led-matrix-headlight): Genuine Mercedes-Benz A-Class W177 2019-2023 Matrix LED headlight, reconditioned & tested. OEM A1779065303 / A1779062505. Australian stock, 180-day warranty.
-  Updated: 2026-12-02T18:10:50Z
+- [Genuine Mercedes-Benz A-Class W177 2019–2023 Reconditioned LED Matrix  Headlight](https://www.carlighting.com.au/products/mercedes-w177-led-matrix-headlight): Genuine Mercedes-Benz A-Class W177 2019-2023 Matrix LED headlight, reconditioned. OEM A1779065303 / A1779062505. Australian stock, 180-day warranty.
+  Updated: 2026-12-17T09:37:53Z
   Vendor: Car Headlight Australia
   Product Type: 
   Availability: Available
@@ -107,7 +107,7 @@ Australia-wide shipping is available, with in-store fitment and coding services 
     Image: https://cdn.shopify.com/s/files/1/0713/7352/1046/files/ACHHEADLIGHT_84.png?v=1791392944
     Price: $1,350.00 AUD
 - [Mercedes CLA C117 LED Headlight 2016-2019 | Reconditioned](https://www.carlighting.com.au/products/mercedes-cla-c117-led-headlight): Genuine Mercedes-Benz CLA C117 2016-2019 LED headlight, reconditioned & tested. OEM A1178206961 / A1178206761. Australian stock, 180-day warranty.
-  Updated: 2026-12-02T18:10:51Z
+  Updated: 2026-12-16T21:08:01Z
   Vendor: Car Headlight Australia
   Product Type: 
   Availability: Available
@@ -121,7 +121,7 @@ Australia-wide shipping is available, with in-store fitment and coding services 
     Image: https://cdn.shopify.com/s/files/1/0713/7352/1046/files/ACHHEADLIGHT_87.png?v=1791392948
     Price: $1,080.00 AUD
 - [Mercedes CLA C118 LED Headlight 2020-2023 | Reconditioned](https://www.carlighting.com.au/products/mercedes-cla-c118-led-headlight): Genuine Mercedes-Benz CLA C118 2020-2023 LED headlight, reconditioned & tested. OEM A1189069000 / A1189067001. Australian stock, 180-day warranty.
-  Updated: 2026-12-03T23:42:47Z
+  Updated: 2026-12-16T21:08:02Z
   Vendor: Car Headlight Australia
   Product Type: 
   Availability: Available
@@ -135,7 +135,7 @@ Australia-wide shipping is available, with in-store fitment and coding services 
     Image: https://cdn.shopify.com/s/files/1/0713/7352/1046/files/mercedes-benz-cla-c118-2020-2023-reconditioned-led-headlight-rhd-lhd-compatible-7665614.webp?v=1785562393
     Price: $1,080.00 AUD
 - [Mercedes GLA W156 LED Headlight 2014-2016 | Reconditioned](https://www.carlighting.com.au/products/mercedes-gla-w156-led-headlight): Genuine Mercedes-Benz GLA W156 2014-2016 LED headlight, reconditioned & tested. OEM A1569063100 / A1569061700. Australian stock, 180-day warranty.
-  Updated: 2026-12-03T23:42:45Z
+  Updated: 2026-12-16T21:08:02Z
   Vendor: Car Headlight Australia
   Product Type: 
   Availability: Available
@@ -149,7 +149,7 @@ Australia-wide shipping is available, with in-store fitment and coding services 
     Image: https://cdn.shopify.com/s/files/1/0713/7352/1046/files/mercedes-benz-gla-w156-2014-2016-reconditioned-led-headlight-rhd-lhd-compatible-1136112.webp?v=1785562398
     Price: $990.00 AUD
 - [Reconditioned Mercedes E-Class W213 LED Headlight 2017-2020](https://www.carlighting.com.au/products/mercedes-e-class-w213-headlight): Genuine Mercedes-Benz E-Class W213 2017-2020 LED headlight, reconditioned & tested. OEM A2139062706 / A2139062506. Australian stock, 180-day warranty.
-  Updated: 2026-12-02T18:10:51Z
+  Updated: 2026-12-16T21:08:02Z
   Vendor: Car Headlight Australia
   Product Type: 
   Availability: Available
@@ -163,7 +163,7 @@ Australia-wide shipping is available, with in-store fitment and coding services 
     Image: https://cdn.shopify.com/s/files/1/0713/7352/1046/files/mercedes-benz-e-class-w213-2017-2020-reconditioned-led-headlight-rhd-lhd-compatible-5010238.png?v=1785562405
     Price: $990.00 AUD
 - [Mercedes GLE W166 LED Headlight 2015-2018 | Reconditioned](https://www.carlighting.com.au/products/mercedes-gle-w166-led-headlight): Genuine Mercedes-Benz GLE W166 2015-2018 LED headlight, reconditioned & tested. OEM A1669062103 / A1669063903. Australian stock, 180-day warranty.
-  Updated: 2026-12-02T18:10:51Z
+  Updated: 2026-12-16T21:08:02Z
   Vendor: Car Headlight Australia
   Product Type: 
   Availability: Available
@@ -177,7 +177,7 @@ Australia-wide shipping is available, with in-store fitment and coding services 
     Image: https://cdn.shopify.com/s/files/1/0713/7352/1046/files/ACHHEADLIGHT_73.png?v=1791392955
     Price: $1,080.00 AUD
 - [Audi A3 S3 RS3 8V LED Headlight 2017-2020 | Reconditioned](https://www.carlighting.com.au/products/audi-a3-s3-rs3-led-headlight): Genuine Audi A3 S3 RS3 8V 2017-2020 LED headlight, reconditioned & tested. OEM 8V0941033C / 8V0941773K. Australian stock, 180-day warranty.
-  Updated: 2026-12-10T22:55:26Z
+  Updated: 2026-12-16T21:08:03Z
   Vendor: Car Headlight Australia
   Product Type: 
   Availability: Available
@@ -191,7 +191,7 @@ Australia-wide shipping is available, with in-store fitment and coding services 
     Image: https://cdn.shopify.com/s/files/1/0713/7352/1046/files/ACHHEADLIGHT-2026-10-08T023734.662.png?v=1791392959
     Price: $990.00 AUD
 - [Audi A4 S4 B9 LED Headlight 2016-2019 | Reconditioned](https://www.carlighting.com.au/products/audi-b9-led-headlight-2016-2019): Genuine Audi A4 S4 B9 2016-2019 LED headlight, reconditioned & tested. OEM 8W0941773 / 8W0941033. Australian stock, 180-day warranty.
-  Updated: 2026-12-02T18:10:50Z
+  Updated: 2026-12-16T21:08:03Z
   Vendor: Car Headlight Australia
   Product Type: 
   Availability: Available
@@ -205,7 +205,7 @@ Australia-wide shipping is available, with in-store fitment and coding services 
     Image: https://cdn.shopify.com/s/files/1/0713/7352/1046/files/audi-a4-s4-b9-2016-2019-reconditioned-led-headlight-rhd-lhd-compatible-8808822.webp?v=1785562423
     Price: $990.00 AUD
 - [Audi A4 S4 B9 LED Headlight 2020-2023 | Reconditioned](https://www.carlighting.com.au/products/audi-a4-s4-b9-led-headlight): Genuine Audi A4 S4 B9 2020-2023 LED headlight, reconditioned & tested. OEM 8W0941033D / 8W0941034D. Australian stock, 180-day warranty.
-  Updated: 2026-12-02T18:10:51Z
+  Updated: 2026-12-16T21:08:03Z
   Vendor: Car Headlight Australia
   Product Type: 
   Availability: Available
@@ -219,7 +219,7 @@ Australia-wide shipping is available, with in-store fitment and coding services 
     Image: https://cdn.shopify.com/s/files/1/0713/7352/1046/files/audi-a4-s4-b9-2020-2023-reconditioned-led-headlight-rhd-lhd-compatible-5987534.webp?v=1785562429
     Price: $990.00 AUD
 - [Audi Q3 8U LED Headlight 2015-2018 | Genuine Reconditioned](https://www.carlighting.com.au/products/audi-q3-8u-led-headlight): Genuine Audi Q3 8U 2015-2018 LED headlight, reconditioned & tested. OEM 8U0941773B / 8U0941033B. Australian stock, 180-day warranty.
-  Updated: 2026-12-02T18:10:50Z
+  Updated: 2026-12-16T21:08:04Z
   Vendor: Car Headlight Australia
   Product Type: 
   Availability: Available
@@ -233,7 +233,7 @@ Australia-wide shipping is available, with in-store fitment and coding services 
     Image: https://cdn.shopify.com/s/files/1/0713/7352/1046/files/audi-q3-8u-2015-2018-reconditioned-led-headlight-rhd-lhd-compatible-5445841.webp?v=1785562437
     Price: $990.00 AUD
 - [Audi Q5 FY LED Headlight 2017-2020 | Genuine Reconditioned](https://www.carlighting.com.au/products/audi-q5-fy-oem-led-light): Genuine Audi Q5 FY 2017-2020 LED headlight, reconditioned & tested. OEM 80A941033 / 80A941034. Australian stock, 180-day warranty.
-  Updated: 2026-12-02T18:10:51Z
+  Updated: 2026-12-16T21:08:04Z
   Vendor: Car Headlight Australia
   Product Type: 
   Availability: Available
@@ -247,7 +247,7 @@ Australia-wide shipping is available, with in-store fitment and coding services 
     Image: https://cdn.shopify.com/s/files/1/0713/7352/1046/files/audi-q5-fy-2017-2020-reconditioned-led-headlight-rhd-lhd-compatible-5777273.webp?v=1785562444
     Price: $990.00 AUD
 - [Audi Q5 FY LED Headlight 2021-2023 | Genuine Reconditioned](https://www.carlighting.com.au/products/audi-q5-fy-led-headlight): Genuine Audi Q5 FY 2021-2023 LED headlight, reconditioned & tested. OEM 80A941033F / 80A941033E. Australian stock, 180-day warranty.
-  Updated: 2026-12-02T18:10:51Z
+  Updated: 2026-12-16T21:08:04Z
   Vendor: Car Headlight Australia
   Product Type: 
   Availability: Available
@@ -261,13 +261,13 @@ Australia-wide shipping is available, with in-store fitment and coding services 
     Image: https://cdn.shopify.com/s/files/1/0713/7352/1046/files/ACHHEADLIGHT-2026-10-08T024147.428.png?v=1791392965
     Price: $990.00 AUD
 - [Audi Q7 4M Xenon HID Headlight 2020-2023 | Reconditioned](https://www.carlighting.com.au/products/audi-q7-2020-2023-led-headlight): Genuine Audi Q7 4M 2020-2023 Xenon HID headlight, reconditioned & tested. OEM 4M0941011C / 4M0941011. Australian stock, 180-day warranty.
-  Updated: 2026-12-02T18:10:49Z
+  Updated: 2026-12-23T00:11:32Z
   Vendor: Car Headlight Australia
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0713/7352/1046/files/audi-q7-2020-2023-reconditioned-xenon-hid-headlight-rhd-lhd-compatible-4031949.webp?v=1785562458
   - [Left](https://www.carlighting.com.au/products/audi-q7-2020-2023-led-headlight?variant=46027006509206)
-    Availability: Available
+    Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/0713/7352/1046/files/audi-q7-2020-2023-reconditioned-xenon-hid-headlight-rhd-lhd-compatible-3172105.webp?v=1785562460
     Price: $1,180.00 AUD
   - [Right](https://www.carlighting.com.au/products/audi-q7-2020-2023-led-headlight?variant=46027006541974)
@@ -275,7 +275,7 @@ Australia-wide shipping is available, with in-store fitment and coding services 
     Image: https://cdn.shopify.com/s/files/1/0713/7352/1046/files/audi-q7-2020-2023-reconditioned-xenon-hid-headlight-rhd-lhd-compatible-2059793.webp?v=1785562459
     Price: $1,180.00 AUD
 - [BMW 3 Series F30 LCI LED Headlight 2015-2018 | Reconditioned](https://www.carlighting.com.au/products/bmw-f30-lci-led-headlight): Genuine BMW 3 Series F30 LCI 2015-2018 LED headlight, reconditioned & tested. OEM 63117338701 / 63117338702. Australian stock, 180-day warranty.
-  Updated: 2026-12-14T00:05:46Z
+  Updated: 2026-12-16T21:08:05Z
   Vendor: Car Headlight Australia
   Product Type: 
   Availability: Available
@@ -289,7 +289,7 @@ Australia-wide shipping is available, with in-store fitment and coding services 
     Image: https://cdn.shopify.com/s/files/1/0713/7352/1046/files/bmw-3-series-f30-lci-2015-2018-reconditioned-led-headlight-rhd-lhd-compatible-9591020.png?v=1785562465
     Price: $890.00 AUD
 - [BMW 3 Series G20/G21 LED Headlight 2019-2022 | Reconditioned](https://www.carlighting.com.au/products/bmw-3-series-g20-g21-headlight): Genuine BMW 3 Series G20/G21 2019-2022 LED headlight, reconditioned & tested. OEM 63117886943 / 63117886944. Australian stock, 180-day warranty.
-  Updated: 2026-12-02T18:10:51Z
+  Updated: 2026-12-16T21:08:05Z
   Vendor: Car Headlight Australia
   Product Type: 
   Availability: Available
@@ -303,7 +303,7 @@ Australia-wide shipping is available, with in-store fitment and coding services 
     Image: https://cdn.shopify.com/s/files/1/0713/7352/1046/files/ACHHEADLIGHT-2026-10-08T021627.414.png?v=1791392971
     Price: $990.00 AUD
 - [BMW X3 X4 G01/G02 Adaptive LED Headlight 2017-2021](https://www.carlighting.com.au/products/bmw-x3-x4-g01-g02-led-headlight): Genuine BMW X3 X4 G01/G02 2017-2021 Adaptive LED headlight, reconditioned & tested. OEM 63117466119 / 63117466116. Australian stock, 180-day warranty.
-  Updated: 2026-12-02T18:10:51Z
+  Updated: 2026-12-16T21:08:06Z
   Vendor: Car Headlight Australia
   Product Type: 
   Availability: Available
@@ -317,7 +317,7 @@ Australia-wide shipping is available, with in-store fitment and coding services 
     Image: https://cdn.shopify.com/s/files/1/0713/7352/1046/files/bmw-x3x4-g01g02-2017-2021-reconditioned-led-headlight-rhd-lhd-compatible-7539184.webp?v=1785562477
     Price: $990.00 AUD
 - [BMW X5 X6 F15/F16 LED Headlight 2014-2018 | Reconditioned](https://www.carlighting.com.au/products/bmw-x5-x6-f15-f16-led-headlight): Genuine BMW X5 X6 F15/F16 2014-2018 LED headlight, reconditioned & tested. OEM 63117460617 / 63117317109. Australian stock, 180-day warranty.
-  Updated: 2026-12-02T18:10:51Z
+  Updated: 2026-12-16T21:08:06Z
   Vendor: Car Headlight Australia
   Product Type: 
   Availability: Available
@@ -331,7 +331,7 @@ Australia-wide shipping is available, with in-store fitment and coding services 
     Image: https://cdn.shopify.com/s/files/1/0713/7352/1046/files/bmw-x5-x6-f15f16-2014-2018-reconditioned-led-headlight-rhd-lhd-compatible-5649748.webp?v=1785562482
     Price: $990.00 AUD
 - [BMW X5 X6 G05/G06 Adaptive LED Headlight 2019-2022](https://www.carlighting.com.au/products/bmw-x5-x6-g05-g06-adaptive-led): Genuine BMW X5 X6 G05/G06 2019-2022 Adaptive LED headlight, reconditioned & tested. OEM 63119481781 / 63119481813. Australian stock, 180-day warranty.
-  Updated: 2026-12-02T18:10:51Z
+  Updated: 2026-12-16T21:08:06Z
   Vendor: Car Headlight Australia
   Product Type: 
   Availability: Available
@@ -345,7 +345,7 @@ Australia-wide shipping is available, with in-store fitment and coding services 
     Image: https://cdn.shopify.com/s/files/1/0713/7352/1046/files/ACHHEADLIGHT-2026-10-08T023509.443.png?v=1791392976
     Price: $1,580.00 AUD
 - [BMW X7 G07 LED Headlight 2019-2022 | Genuine Reconditioned](https://www.carlighting.com.au/products/bmw-x7-g07-led-headlight): Genuine BMW X7 G07 2019-2022 LED headlight, reconditioned & tested. OEM 63119852951. Australian stock, 180-day warranty.
-  Updated: 2026-12-02T19:20:35Z
+  Updated: 2026-12-16T21:08:07Z
   Vendor: Car Headlight Australia
   Product Type: 
   Availability: Available
@@ -359,7 +359,7 @@ Australia-wide shipping is available, with in-store fitment and coding services 
     Image: https://cdn.shopify.com/s/files/1/0713/7352/1046/files/bmw-x7-g07-2019-2022-reconditioned-led-headlight-rhd-lhd-compatible-7972104.webp?v=1785562497
     Price: $1,580.00 AUD
 - [BMW X1 F48 LCI LED Headlight 2020-2022 | Reconditioned](https://www.carlighting.com.au/products/bmw-x1-f48-lci-headlight): Genuine BMW X1 F48 LCI 2020-2022 LED headlight, reconditioned & tested. OEM 63119477826. Australian stock, 180-day warranty.
-  Updated: 2026-12-02T18:10:51Z
+  Updated: 2026-12-16T21:08:07Z
   Vendor: Car Headlight Australia
   Product Type: 
   Availability: Available
@@ -373,7 +373,7 @@ Australia-wide shipping is available, with in-store fitment and coding services 
     Image: https://cdn.shopify.com/s/files/1/0713/7352/1046/files/ACHHEADLIGHT-2026-10-08T022441.151.png?v=1791392980
     Price: $1,280.00 AUD
 - [BMW 5 Series G30/G31 Adaptive LED Headlight 2018-2020](https://www.carlighting.com.au/products/bmw-g30-g31-adaptive-led-headlight): Genuine BMW 5 Series G30/G31 2018-2020 Adaptive LED headlight, reconditioned & tested. OEM 63117439209 / 63117214961. Australian stock, 180-day warranty.
-  Updated: 2026-12-02T18:10:50Z
+  Updated: 2026-12-16T21:08:08Z
   Vendor: Car Headlight Australia
   Product Type: 
   Availability: Available
@@ -387,7 +387,7 @@ Australia-wide shipping is available, with in-store fitment and coding services 
     Image: https://cdn.shopify.com/s/files/1/0713/7352/1046/files/bmw-5-series-g30-g31-2018-2020-reconditioned-adaptive-led-headlight-rhd-lhd-compatible-7106519.webp?v=1785562525
     Price: $1,180.00 AUD
 - [Mercedes GLE W167 LED Headlight 2019-2023 | Reconditioned](https://www.carlighting.com.au/products/mercedes-w167-gle-led-headlight): Genuine Mercedes-Benz GLE W167 2019-2023 LED headlight, reconditioned & tested. OEM A1679065508 / A1679065906. Australian stock, 180-day warranty.
-  Updated: 2026-12-02T18:10:51Z
+  Updated: 2026-12-16T21:08:08Z
   Vendor: Car Headlight Australia
   Product Type: 
   Availability: Available
@@ -401,7 +401,7 @@ Australia-wide shipping is available, with in-store fitment and coding services 
     Image: https://cdn.shopify.com/s/files/1/0713/7352/1046/files/ACH_HEADLIGHT_67.png?v=1791392986
     Price: $1,080.00 AUD
 - [Mercedes GLS X167 LED Headlight 2019-2023 | Reconditioned](https://www.carlighting.com.au/products/mercedes-gls-x167-led-headlight): Genuine Mercedes-Benz GLS X167 2019-2023 LED headlight, reconditioned & tested. OEM A1679069509 / A1679065901. Australian stock, 180-day warranty.
-  Updated: 2026-12-02T18:10:51Z
+  Updated: 2026-12-16T21:08:09Z
   Vendor: Car Headlight Australia
   Product Type: 
   Availability: Available
@@ -415,7 +415,7 @@ Australia-wide shipping is available, with in-store fitment and coding services 
     Image: https://cdn.shopify.com/s/files/1/0713/7352/1046/files/ACHHEADLIGHT_90.png?v=1791392990
     Price: $1,780.00 AUD
 - [BMW X5 X6 G05/G06 Laser LED Headlight 2019-2022](https://www.carlighting.com.au/products/bmw-x5-x6-g05-g06-laser-headlight): Genuine BMW X5 X6 G05/G06 2019-2022 Laser LED headlight, reconditioned & tested. OEM 63119850425 / 63117933339. Australian stock, 180-day warranty.
-  Updated: 2026-12-02T18:10:50Z
+  Updated: 2026-12-16T21:08:09Z
   Vendor: Car Headlight Australia
   Product Type: 
   Availability: Available
@@ -429,7 +429,7 @@ Australia-wide shipping is available, with in-store fitment and coding services 
     Image: https://cdn.shopify.com/s/files/1/0713/7352/1046/files/ACHHEADLIGHT-2026-10-08T021346.065.png?v=1791392995
     Price: $1,680.00 AUD
 - [BMW M3 M4 G80 Laser Headlight 2021-2023 | Reconditioned](https://www.carlighting.com.au/products/bmw-g80-laser-headlight): Genuine BMW M3 M4 G80 2021-2023 Laser headlight, reconditioned & tested. OEM 63119851042 / 63118084892. Australian stock, 180-day warranty.
-  Updated: 2026-12-02T18:10:51Z
+  Updated: 2026-12-16T21:08:09Z
   Vendor: Car Headlight Australia
   Product Type: 
   Availability: Available
@@ -443,7 +443,7 @@ Australia-wide shipping is available, with in-store fitment and coding services 
     Image: https://cdn.shopify.com/s/files/1/0713/7352/1046/files/bmw-2021-2023-m3-m4-430i-440i-g80-reconditioned-laser-headlight-rhd-lhd-compatible-1750670.webp?v=1785562552
     Price: $3,180.00 AUD
 - [Reconditioned Mercedes C-Class W206 LED Headlight 2022-2023](https://www.carlighting.com.au/products/mercedes-benz-c206-led-headlight): Genuine Mercedes-Benz C-Class W206 2022-2023 LED headlight, reconditioned & tested. OEM A2069061103 / A2069063903. Australian stock, 180-day warranty.
-  Updated: 2026-12-02T18:10:51Z
+  Updated: 2026-12-16T21:08:10Z
   Vendor: Car Headlight Australia
   Product Type: 
   Availability: Available
@@ -456,8 +456,8 @@ Australia-wide shipping is available, with in-store fitment and coding services 
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0713/7352/1046/files/mercedes-benz-c-class-w206-2022-2023-reconditioned-led-headlight-rhd-lhd-compatible-4293094.webp?v=1785562565
     Price: $1,280.00 AUD
-- [BMW 4 Series F36 LCI LED Headlight 2017-2020 | Reconditioned](https://www.carlighting.com.au/products/bmw-f36-lci-led-headlight): Genuine BMW 4 Series F36 LCI 2017-2020 LED headlight, professionally reconditioned and tested. Australian stock, fast shipping, 180-day warranty.
-  Updated: 2026-12-02T18:10:50Z
+- [Genuine BMW 4 Series F36 LCI 2017–2020 Reconditioned LED Headlight](https://www.carlighting.com.au/products/bmw-f36-lci-led-headlight): Genuine BMW 4 Series F36 LCI 2017-2020 LED headlight, reconditioned & tested. OEM 63117478152 / 63117476206. Australian stock, 180-day warranty.
+  Updated: 2026-12-17T09:56:42Z
   Vendor: Car Headlight Australia
   Product Type: 
   Availability: Available
@@ -470,8 +470,8 @@ Australia-wide shipping is available, with in-store fitment and coding services 
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0713/7352/1046/files/ACHHEADLIGHT-2026-10-08T023211.072.png?v=1791393000
     Price: $1,080.00 AUD
-- [BMW 4 Series G22 LED Headlight 2021-2023 | Reconditioned](https://www.carlighting.com.au/products/bmw-g22-led-headlight-2021-2023): Genuine BMW 4 Series G22 2021-2023 LED headlight, professionally reconditioned and tested. Australian stock, fast shipping, 180-day warranty.
-  Updated: 2026-12-02T19:18:02Z
+- [Genuine BMW 4 Series G22 2021–2023 Reconditioned LED Headlight](https://www.carlighting.com.au/products/bmw-g22-led-headlight-2021-2023): Genuine BMW 4 Series G22 2021-2023 LED headlight, reconditioned & tested. OEM 63119851037 / 63119851038. Australian stock, 180-day warranty.
+  Updated: 2026-12-17T22:14:30Z
   Vendor: Car Headlight Australia
   Product Type: 
   Availability: Available
@@ -485,7 +485,7 @@ Australia-wide shipping is available, with in-store fitment and coding services 
     Image: https://cdn.shopify.com/s/files/1/0713/7352/1046/files/bmw-4-series-g22-2021-2023-reconditioned-led-headlight-rhd-lhd-compatible-9037280.webp?v=1785562578
     Price: $1,480.00 AUD
 - [Audi A5 S5 F5 LED Headlight 2020-2023 | Reconditioned](https://www.carlighting.com.au/products/audi-2020-2023-a5-s5-led-headlight): Genuine Audi A5 S5 F5 2020-2023 LED headlight, reconditioned & tested. OEM 8W6941039 / 8W6941040. Australian stock, 180-day warranty.
-  Updated: 2026-12-02T18:10:07Z
+  Updated: 2026-12-16T21:08:11Z
   Vendor: Car Headlight Australia
   Product Type: 
   Availability: Available
@@ -499,7 +499,7 @@ Australia-wide shipping is available, with in-store fitment and coding services 
     Image: https://cdn.shopify.com/s/files/1/0713/7352/1046/files/ACHHEADLIGHT-2026-10-08T024322.438.png?v=1791393004
     Price: $1,480.00 AUD
 - [Audi A3 S3 RS3 8V Matrix LED Headlight 2017-2020](https://www.carlighting.com.au/products/audi-a3-s3-rs3-matrix-headlight): Genuine Audi A3 S3 RS3 8V 2017-2020 Matrix LED headlight, reconditioned & tested. OEM 8V0941034C / 8V0941034. Australian stock, 180-day warranty.
-  Updated: 2026-12-07T04:37:51Z
+  Updated: 2026-12-16T21:08:11Z
   Vendor: Car Headlight Australia
   Product Type: 
   Availability: Available
@@ -513,7 +513,7 @@ Australia-wide shipping is available, with in-store fitment and coding services 
     Image: https://cdn.shopify.com/s/files/1/0713/7352/1046/files/ACHHEADLIGHT-2026-10-08T024516.604.png?v=1791393009
     Price: $2,150.00 AUD
 - [Reconditioned Mercedes A-Class W177 LED Headlight 2019-2023](https://www.carlighting.com.au/products/mercedes-a-class-w177-headlight): Genuine Mercedes-Benz A-Class W177 2019-2023 LED headlight, reconditioned & tested. OEM A1779064703 / A1779063705. Australian stock, 180-day warranty.
-  Updated: 2026-12-02T18:10:06Z
+  Updated: 2026-12-16T21:08:12Z
   Vendor: Car Headlight Australia
   Product Type: 
   Availability: Available
@@ -527,7 +527,7 @@ Australia-wide shipping is available, with in-store fitment and coding services 
     Image: https://cdn.shopify.com/s/files/1/0713/7352/1046/files/ACHHEADLIGHT_79.png?v=1791393013
     Price: $990.00 AUD
 - [Mercedes GLE W167 Matrix LED Headlight 2019-2023](https://www.carlighting.com.au/products/mercedes-w167-gle-matrix-headlight): Genuine Mercedes-Benz GLE W167 2019-2023 Matrix LED headlight, reconditioned & tested. OEM A1679066504 / A1679061600. Australian stock, 180-day warranty.
-  Updated: 2026-12-15T01:41:21Z
+  Updated: 2026-12-17T05:49:25Z
   Vendor: Car Headlight Australia
   Product Type: 
   Availability: Available
@@ -541,7 +541,7 @@ Australia-wide shipping is available, with in-store fitment and coding services 
     Image: https://cdn.shopify.com/s/files/1/0713/7352/1046/files/ACHHEADLIGHT_71.png?v=1791393016
     Price: $2,368.00 AUD
 - [BMW 5 Series G30/G31 LED Headlight 2018-2020 | Reconditioned](https://www.carlighting.com.au/products/bmw-g30-g31-led-headlight): Genuine BMW 5 Series G30/G31 2018-2020 LED headlight, reconditioned & tested. OEM 63118499120 / 63117414960. Australian stock, 180-day warranty.
-  Updated: 2026-12-02T18:10:06Z
+  Updated: 2026-12-16T21:08:12Z
   Vendor: Car Headlight Australia
   Product Type: 
   Availability: Available
@@ -554,8 +554,8 @@ Australia-wide shipping is available, with in-store fitment and coding services 
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0713/7352/1046/files/ACHHEADLIGHT-2026-10-08T022633.502.png?v=1791393019
     Price: $990.00 AUD
-- [BMW X5 X6 G05/G06 LCI Laser LED Headlight 2023-2025](https://www.carlighting.com.au/products/genuine-bmw-x5-x6-2023-2026-reconditioned-laser-headlight): Genuine BMW X5 X6 G05/G06 LCI 2023-2025 Laser LED headlight, professionally reconditioned and tested. Australian stock, fast shipping, 180-day warranty.
-  Updated: 2026-12-02T18:10:06Z
+- [Genuine BMW X5 X6 G05/G06 2023–2025 Reconditioned Laser LED Headlight](https://www.carlighting.com.au/products/genuine-bmw-x5-x6-2023-2026-reconditioned-laser-headlight): Genuine BMW X5 X6 G05/G06 LCI 2023-2025 Laser LED headlight, reconditioned & tested. OEM 63115A8E105 / 63115A8E115. Australian stock, 180-day warranty.
+  Updated: 2026-12-17T09:37:53Z
   Vendor: Car Headlight Australia
   Product Type: 
   Availability: Available
@@ -569,7 +569,7 @@ Australia-wide shipping is available, with in-store fitment and coding services 
     Image: https://cdn.shopify.com/s/files/1/0713/7352/1046/files/ACHHEADLIGHT-2026-10-08T022921.428.png?v=1791393023
     Price: $2,650.00 AUD
 - [BMW X3 X4 F25/F26 LCI Xenon Headlight 2015-2017](https://www.carlighting.com.au/products/bmw-x3-x4-f25-f26-lci-2015-2017-reconditioned-xenon-headlight): Genuine BMW X3 X4 F25/F26 LCI 2015-2017 Xenon headlight, reconditioned & tested. OEM 63117401132 / 63117400018. Australian stock, 180-day warranty.
-  Updated: 2026-12-02T18:10:04Z
+  Updated: 2026-12-16T21:08:13Z
   Vendor: Car Headlight Australia
   Product Type: 
   Availability: Available
@@ -583,7 +583,7 @@ Australia-wide shipping is available, with in-store fitment and coding services 
     Image: https://cdn.shopify.com/s/files/1/0713/7352/1046/files/ACHHEADLIGHT-2026-10-08T021946.828.png?v=1791393027
     Price: $1,480.00 AUD
 - [Mercedes GLC W253 LED Headlight 2019-2022 | Reconditioned](https://www.carlighting.com.au/products/genuine-mercedes-benz-glc-w253-2019-2022-led-headlight): Genuine Mercedes-Benz GLC W253 2019-2022 LED headlight, reconditioned & tested. OEM A2539064903 / A2539068701. Australian stock, 180-day warranty.
-  Updated: 2026-12-02T18:10:06Z
+  Updated: 2026-12-16T21:08:14Z
   Vendor: Car Headlight Australia
   Product Type: 
   Availability: Available
@@ -596,8 +596,8 @@ Australia-wide shipping is available, with in-store fitment and coding services 
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0713/7352/1046/files/7.png?v=1785562633
     Price: $1,480.00 AUD
-- [Reconditioned Mercedes C-Class W205 LED Headlight 2014-2017](https://www.carlighting.com.au/products/genuine-mercedes-benz-c-class-w205-2014-2017-led-headlight): Genuine Mercedes-Benz C-Class W205 2014-2017 LED headlight, reconditioned & tested. Australian stock, fast shipping, 180-day warranty.
-  Updated: 2026-12-02T18:10:06Z
+- [Genuine Mercedes-Benz C-Class W205 2014–2017 Reconditioned LED Headlight](https://www.carlighting.com.au/products/genuine-mercedes-benz-c-class-w205-2014-2017-led-headlight): Genuine Mercedes-Benz C-Class W205 2014-2017 LED headlight, reconditioned & tested. OEM A2059067303 / A2059067302. Australian stock, 180-day warranty.
+  Updated: 2026-12-17T09:37:54Z
   Vendor: Car Headlight Australia
   Product Type: 
   Availability: Available
@@ -610,8 +610,8 @@ Australia-wide shipping is available, with in-store fitment and coding services 
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0713/7352/1046/files/ACHHEADLIGHT_96.png?v=1791393040
     Price: $1,180.00 AUD
-- [BMW X1 U11 LED Headlight 2022-2024 | Genuine Reconditioned](https://www.carlighting.com.au/products/bmw-x1-u11-2022-2024-reconditioned-led-headlight): Genuine BMW X1 U11 2022-2024 LED headlight, professionally reconditioned and tested. Australian stock, fast shipping, 180-day warranty.
-  Updated: 2026-12-02T18:10:06Z
+- [Genuine BMW X1 U11 2022–2024 Reconditioned Headlight](https://www.carlighting.com.au/products/bmw-x1-u11-2022-2024-reconditioned-led-headlight): Genuine BMW X1 U11 2022-2024 LED headlight, reconditioned & tested. OEM 5A9A232 / 5A9A231. Australian stock, 180-day warranty.
+  Updated: 2026-12-17T09:37:54Z
   Vendor: Car Headlight Australia
   Product Type: 
   Availability: Available
@@ -625,7 +625,7 @@ Australia-wide shipping is available, with in-store fitment and coding services 
     Image: https://cdn.shopify.com/s/files/1/0713/7352/1046/files/x12.png?v=1785562651
     Price: $1,250.00 AUD
 - [Mazda CX-5 KE Halogen Headlight 2014-2016 | Reconditioned](https://www.carlighting.com.au/products/genuine-mazda-cx-5-ke-2014-2016-reconditioned-halogen-headlight): Genuine Mazda CX-5 KE 2014-2016 Halogen headlight, reconditioned & tested. OEM KE04-51040D. Australian stock, 180-day warranty.
-  Updated: 2026-12-02T18:10:06Z
+  Updated: 2026-12-16T21:08:17Z
   Vendor: Car Headlight Australia
   Product Type: 
   Availability: Available
@@ -638,8 +638,8 @@ Australia-wide shipping is available, with in-store fitment and coding services 
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0713/7352/1046/files/ACHHEADLIGHT_43.png?v=1791393052
     Price: $480.00 AUD
-- [Mazda CX-5 KE LED Headlight 2014-2016 | Aftermarket](https://www.carlighting.com.au/products/mazda-cx-5-ke-2014-2016-aftermarket-led-headlight-assembly): Aftermarket LED headlight assembly for Mazda CX-5 KE 2014-2016. Australian stock, fast Australia-wide shipping, 180-day warranty.
-  Updated: 2026-12-02T18:10:06Z
+- [Mazda CX-5 KE 2014–2016 Aftermarket LED Headlight Assembly](https://www.carlighting.com.au/products/mazda-cx-5-ke-2014-2016-aftermarket-led-headlight-assembly): Aftermarket LED headlight assembly for Mazda CX-5 KE 2014-2016. Replaces OEM KA3C-51030D. Australian stock, 180-day warranty.
+  Updated: 2026-12-17T09:37:54Z
   Vendor: Car Headlight Australia
   Product Type: 
   Availability: Available
@@ -652,8 +652,8 @@ Australia-wide shipping is available, with in-store fitment and coding services 
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0713/7352/1046/files/ACHHEADLIGHT_42.png?v=1791393059
     Price: $990.00 AUD
-- [Mazda CX-5 KF LED Headlight 2017-2021 | Aftermarket](https://www.carlighting.com.au/products/mazda-cx-5-kf-2017-2021-aftermarket-led-headlight-assembly): Aftermarket LED headlight assembly for Mazda CX-5 KF 2017-2021. Australian stock, fast Australia-wide shipping, 180-day warranty.
-  Updated: 2026-12-02T18:10:07Z
+- [Mazda CX-5 KF 2017–2021 Aftermarket LED Headlight Assembly](https://www.carlighting.com.au/products/mazda-cx-5-kf-2017-2021-aftermarket-led-headlight-assembly): Aftermarket LED headlight assembly for Mazda CX-5 KF 2017-2021. Replaces OEM K125-51040 / K125-51030. Australian stock, 180-day warranty.
+  Updated: 2026-12-17T09:37:55Z
   Vendor: Car Headlight Australia
   Product Type: 
   Availability: Available
@@ -666,8 +666,8 @@ Australia-wide shipping is available, with in-store fitment and coding services 
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0713/7352/1046/files/ACHHEADLIGHT_45.png?v=1791393067
     Price: $890.00 AUD
-- [Mazda CX-5 KF LED DRL Headlight 2017-2021 | Reconditioned](https://www.carlighting.com.au/products/genuine-mazda-cx-5-kf-2017-2021-reconditioned-led-headlight-with-drl): Genuine Mazda CX-5 KF 2017-2021 LED DRL headlight, professionally reconditioned and tested. Australian stock, fast shipping, 180-day warranty.
-  Updated: 2026-12-02T18:10:06Z
+- [Genuine Mazda CX-5 KF 2017–2021 Reconditioned LED Headlight with DRL](https://www.carlighting.com.au/products/genuine-mazda-cx-5-kf-2017-2021-reconditioned-led-headlight-with-drl): Genuine Mazda CX-5 KF 2017-2021 LED DRL headlight, reconditioned & tested. OEM K125-51040 / K125-51030. Australian stock, 180-day warranty.
+  Updated: 2026-12-17T09:37:55Z
   Vendor: Car Headlight Australia
   Product Type: 
   Availability: Available
@@ -680,8 +680,8 @@ Australia-wide shipping is available, with in-store fitment and coding services 
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0713/7352/1046/files/169ee6fe57e4837bfb81ecae3c42f99f.jpg?v=1791393075
     Price: $990.00 AUD
-- [Reconditioned Mazda CX-5 KF Adaptive LED Headlight 2017-2021](https://www.carlighting.com.au/products/genuine-mazda-cx-5-kf-2018-2021-reconditioned-adaptive-led-headlight): Genuine Mazda CX-5 KF 2017-2021 Adaptive LED headlight, professionally reconditioned and tested. Australian stock, fast shipping, 180-day warranty.
-  Updated: 2026-12-02T18:10:06Z
+- [Genuine Mazda CX-5 KF 2017–2021 Reconditioned Adaptive LED Headlight](https://www.carlighting.com.au/products/genuine-mazda-cx-5-kf-2018-2021-reconditioned-adaptive-led-headlight): Genuine Mazda CX-5 KF 2017-2021 Adaptive LED headlight, reconditioned & tested. OEM K124-51040 / K124-51030. Australian stock, 180-day warranty.
+  Updated: 2026-12-17T09:37:55Z
   Vendor: Car Headlight Australia
   Product Type: 
   Availability: Available
@@ -694,8 +694,8 @@ Australia-wide shipping is available, with in-store fitment and coding services 
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0713/7352/1046/files/ACHHEADLIGHT_48.png?v=1791393083
     Price: $1,180.00 AUD
-- [Mazda CX-5 KF Standard LED Headlight 2022-2024 | Aftermarket](https://www.carlighting.com.au/products/mazda-cx-5-kf-2022-2024-aftermarket-standard-led-headlight-non-adaptive): Aftermarket Standard LED headlight assembly for Mazda CX-5 KF 2022-2024. Australian stock, fast Australia-wide shipping, 180-day warranty.
-  Updated: 2026-12-02T18:10:06Z
+- [Mazda CX-5 KF 2022–2024 Aftermarket Standard LED Headlight-Non-Adaptive](https://www.carlighting.com.au/products/mazda-cx-5-kf-2022-2024-aftermarket-standard-led-headlight-non-adaptive): Aftermarket Standard LED headlight assembly for Mazda CX-5 KF 2022-2024. Replaces OEM KPF1-51-041D / KPF1-51-031D. Australian stock, 180-day warranty.
+  Updated: 2026-12-17T09:37:56Z
   Vendor: Car Headlight Australia
   Product Type: 
   Availability: Available
@@ -708,8 +708,8 @@ Australia-wide shipping is available, with in-store fitment and coding services 
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0713/7352/1046/files/ACHHEADLIGHT_50.png?v=1791393090
     Price: $860.00 AUD
-- [Mazda CX-5 KF LED Levelling Headlight 2022-2024](https://www.carlighting.com.au/products/mazda-cx-5-kf-2022-2024-aftermarket-led-headlight-with-levelling-non-adaptive): Aftermarket LED Levelling headlight assembly for Mazda CX-5 KF 2022-2024. Australian stock, fast Australia-wide shipping, 180-day warranty.
-  Updated: 2026-12-02T18:10:04Z
+- [Mazda CX-5 KF 2022–2024 Aftermarket LED Headlight with Levelling – Non-Adaptive](https://www.carlighting.com.au/products/mazda-cx-5-kf-2022-2024-aftermarket-led-headlight-with-levelling-non-adaptive): Aftermarket LED Levelling headlight assembly for Mazda CX-5 KF 2022-2024. Replaces OEM KPF3-51-041D / KPF3-51-031D. Australian stock, 180-day warranty.
+  Updated: 2026-12-17T09:37:56Z
   Vendor: Car Headlight Australia
   Product Type: 
   Availability: Available
@@ -722,8 +722,8 @@ Australia-wide shipping is available, with in-store fitment and coding services 
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0713/7352/1046/files/ACHHEADLIGHT_53.png?v=1791393098
     Price: $990.00 AUD
-- [Mazda CX-5 KF Adaptive LED Headlight 2022-2024 | Aftermarket](https://www.carlighting.com.au/products/mazda-cx-5-kf-2022-2024-aftermarket-adaptive-led-headlight): Aftermarket Adaptive LED headlight assembly for Mazda CX-5 KF 2022-2024. Australian stock, fast Australia-wide shipping, 180-day warranty.
-  Updated: 2026-12-02T18:10:07Z
+- [Mazda CX-5 KF 2022–2024 Aftermarket Adaptive LED Headlight](https://www.carlighting.com.au/products/mazda-cx-5-kf-2022-2024-aftermarket-adaptive-led-headlight): Aftermarket Adaptive LED headlight assembly for Mazda CX-5 KF 2022-2024. Replaces OEM KPF3-51-041D / KPF3-51-031D. Australian stock, 180-day warranty.
+  Updated: 2026-12-17T09:37:56Z
   Vendor: Car Headlight Australia
   Product Type: 
   Availability: Available
@@ -736,8 +736,8 @@ Australia-wide shipping is available, with in-store fitment and coding services 
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0713/7352/1046/files/ACHHEADLIGHT_55.png?v=1791393107
     Price: $1,180.00 AUD
-- [Mazda 3 BP LED Headlight 2019-2023 | Genuine Reconditioned](https://www.carlighting.com.au/products/genuine-mazda-3-bp-2019-2023-reconditioned-led-headlight-non-adaptive): Genuine Mazda 3 BP 2019-2023 LED headlight, professionally reconditioned and tested. Australian stock, fast shipping, 180-day warranty.
-  Updated: 2026-12-02T18:10:06Z
+- [Genuine Mazda 3 BP 2019–2023 Reconditioned LED Headlight – Non-Adaptive](https://www.carlighting.com.au/products/genuine-mazda-3-bp-2019-2023-reconditioned-led-headlight-non-adaptive): Genuine Mazda 3 BP 2019-2023 LED headlight, reconditioned & tested. OEM BCKP-51-040G / BCKT-51-040B. Australian stock, 180-day warranty.
+  Updated: 2026-12-17T09:37:56Z
   Vendor: Car Headlight Australia
   Product Type: 
   Availability: Available
@@ -750,8 +750,8 @@ Australia-wide shipping is available, with in-store fitment and coding services 
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0713/7352/1046/files/ACHHEADLIGHT_57.png?v=1791393113
     Price: $990.00 AUD
-- [Mazda CX-3 DK LED Headlight 2016-2018 | Aftermarket](https://www.carlighting.com.au/products/mazda-cx-3-dk-2016-2018-aftermarket-led-headlight-assembly): Aftermarket LED headlight assembly for Mazda CX-3 DK 2016-2018. Australian stock, fast Australia-wide shipping, 180-day warranty.
-  Updated: 2026-12-02T18:10:07Z
+- [Mazda CX-3 DK 2016–2018 Aftermarket LED Headlight Assembly](https://www.carlighting.com.au/products/mazda-cx-3-dk-2016-2018-aftermarket-led-headlight-assembly): Aftermarket LED headlight assembly for Mazda CX-3 DK 2016-2018. Replaces OEM D10E-51030 / D10E-51040. Australian stock, 180-day warranty.
+  Updated: 2026-12-17T09:37:57Z
   Vendor: Car Headlight Australia
   Product Type: 
   Availability: Available
@@ -764,8 +764,8 @@ Australia-wide shipping is available, with in-store fitment and coding services 
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0713/7352/1046/files/ACHHEADLIGHT_58.png?v=1791393121
     Price: $480.00 AUD
-- [Mazda CX-3 DK LED DRL Headlight 2016-2018 | Aftermarket](https://www.carlighting.com.au/products/mazda-cx-3-dk-2016-2018-aftermarket-led-headlight-with-drl): Aftermarket LED DRL headlight assembly for Mazda CX-3 DK 2016-2018. Australian stock, fast Australia-wide shipping, 180-day warranty.
-  Updated: 2026-12-02T18:10:06Z
+- [Mazda CX-3 DK 2016–2018 Aftermarket LED Headlight with DRL](https://www.carlighting.com.au/products/mazda-cx-3-dk-2016-2018-aftermarket-led-headlight-with-drl): Aftermarket LED DRL headlight assembly for Mazda CX-3 DK 2016-2018. Replaces OEM D10E-51030 / D10E-51040. Australian stock, 180-day warranty.
+  Updated: 2026-12-17T09:37:57Z
   Vendor: Car Headlight Australia
   Product Type: 
   Availability: Available
@@ -779,7 +779,7 @@ Australia-wide shipping is available, with in-store fitment and coding services 
     Image: https://cdn.shopify.com/s/files/1/0713/7352/1046/files/ACHHEADLIGHT_62.png?v=1791393129
     Price: $1,180.00 AUD
 - [Mazda CX-9 TC LED Headlight 2016-2022 | Aftermarket](https://www.carlighting.com.au/products/mazda-cx-9-tc-2016-2022-aftermarket-led-headlight-assembly): Aftermarket LED headlight assembly for Mazda CX-9 TC 2016-2022. Replaces OEM TK50-51040 / TK50-51030. Australian stock, 180-day warranty.
-  Updated: 2026-12-02T18:10:06Z
+  Updated: 2026-12-16T21:08:21Z
   Vendor: Car Headlight Australia
   Product Type: 
   Availability: Available
@@ -795,166 +795,154 @@ Australia-wide shipping is available, with in-store fitment and coding services 
 
 ## Collections
 
-- [All Genuine Reconditioned Headlights](https://www.carlighting.com.au/collections/shop-all-car-headlights-australia): Genuine OEM reconditioned headlights for BMW, Mercedes-Benz, Audi, Porsche & Mazda. Australian stock, tested, fast shipping, 180-day warranty.
-  Updated: 2026-12-14T12:19:58Z
+- [All Genuine Reconditioned Headlights](https://www.carlighting.com.au/collections/shop-all-car-headlights-australia): Genuine OEM reconditioned headlights for BMW, Mercedes-Benz, Audi & Mazda. Australian stock, tested, free shipping, 180-day warranty.
+  Updated: 2026-12-23T00:10:53Z
   Total Products: 53
 - [Genuine Mercedes-Benz Reconditioned Headlights](https://www.carlighting.com.au/collections/mercedes-benz-oem-led-headlights): Genuine reconditioned Mercedes-Benz LED & Matrix headlights for A, C, CLA, E, GLA, GLC, GLE & GLS. Australian stock, 180-day warranty.
-  Updated: 2026-12-02T16:13:05Z
+  Updated: 2026-12-22T12:19:35Z
   Total Products: 22
 - [Genuine BMW Reconditioned Headlights](https://www.carlighting.com.au/collections/bmw-oem-led-headlights): Genuine reconditioned BMW LED, adaptive LED & laser headlights for 1-5 Series, M3/M4, X1, X3, X5, X7. Australian stock, 180-day warranty.
-  Updated: 2026-12-14T12:19:58Z
+  Updated: 2026-12-17T10:43:23Z
   Total Products: 20
 - [Genuine Audi Reconditioned Headlights](https://www.carlighting.com.au/collections/audi-oem-led-headlights): Genuine reconditioned Audi LED, Matrix & xenon headlights for A3/S3/RS3, A4, A5, Q3, Q5 & Q7. Australian stock, fast shipping, 180-day warranty.
-  Updated: 2026-12-11T12:21:19Z
+  Updated: 2026-12-23T00:10:53Z
   Total Products: 10
 - [Genuine Porsche Reconditioned Headlights](https://www.carlighting.com.au/collections/porsche-oem-led-headlights): Genuine reconditioned Porsche Cayenne and Macan LED headlights, 2019-2023. Australian stock, tested, fast shipping, 180-day warranty.
-  Updated: 2026-12-02T16:13:05Z
+  Updated: 2026-12-17T11:20:10Z
   Total Products: 2
 - [AVADA - Best Sellers](https://www.carlighting.com.au/collections/avada-best-sellers)
-  Updated: 2026-12-14T12:19:58Z
+  Updated: 2026-12-23T00:10:53Z
   Total Products: 67
 - [All Products (ChatGPT-AI Product Description)](https://www.carlighting.com.au/collections/all-products-chatgpt-ai-product-description): Bulk Description Generator This hidden collection is created exclusively to help you generate product descriptions for all your products at once—it remains hidden from your storefront. Steps to Generate All Product Descriptions: Start on the Home Screen: Open the app's home screen and follow the easy flow for content generation. Select "Entire Collection" to be redirected to the collection order page and click Start. Select Your Collection: Choose this collection All Products (ChatGPT-AI Product Description) for which you want to generate descriptions. Generate Descriptions: Click the Generate button to automatically create new product descriptions for all the products in the selected collection. This streamlined process lets you update your product details quickly and efficiently, boosting your store's SEO and customer engagement without affecting your live storefront.
-  Updated: 2026-12-14T12:19:58Z
+  Updated: 2026-12-23T00:10:53Z
   Total Products: 67
 - [Mandatory Fees](https://www.carlighting.com.au/collections/mandatory-fees)
-  Updated: 2026-12-02T16:12:25Z
+  Updated: 2026-12-16T19:53:45Z
   Total Products: 0
 - [Mazda Headlights](https://www.carlighting.com.au/collections/mazda-headlights): Mazda CX-5, CX-3, CX-9 and Mazda 3 headlights - genuine reconditioned and aftermarket LED. Australian stock, fast shipping, 180-day warranty.
-  Updated: 2026-12-02T16:13:05Z
+  Updated: 2026-12-17T10:43:24Z
   Total Products: 12
 
 ## Blogs
 
-- [news](https://www.carlighting.com.au/blogs/news): Fitment guides, part number tips and buying advice for reconditioned BMW, Mercedes-Benz, Audi, Porsche and Mazda headlights in Australia.
-  - [Audi BMW Mercedes Headlights Brisbane | OEM Replacement Australia](https://www.carlighting.com.au/blogs/news/audi-bmw-mercedes-headlights-brisbane-australia): Audi BMW Mercedes Headlights Brisbane | OEM Replacement Australia
-    Updated: 2026-10-07T17:08:24Z
+- [Headlight Guides & Fitment Tips](https://www.carlighting.com.au/blogs/news): Fitment guides, part number tips and buying advice for reconditioned BMW, Mercedes-Benz, Audi and Mazda headlights in Australia.
+  - [Audi, BMW & Mercedes Headlights Brisbane | Genuine OEM](https://www.carlighting.com.au/blogs/news/audi-bmw-mercedes-headlights-brisbane-australia): Audi, BMW & Mercedes Headlights Brisbane | Genuine OEM
+    Updated: 2026-12-17T10:25:51Z
     Author: Allen
-  - [BMW Headlight Replacement Sydney Melbourne Brisbane | OEM BMW Units AU](https://www.carlighting.com.au/blogs/news/bmw-headlight-replacement-sydney-melbourne-brisbane): BMW Headlight Replacement Sydney Melbourne Brisbane | OEM BMW Units AU
-    Updated: 2026-04-14T14:59:22Z
+  - [BMW Headlight Replacement Sydney, Melbourne & Brisbane](https://www.carlighting.com.au/blogs/news/bmw-headlight-replacement-sydney-melbourne-brisbane): BMW Headlight Replacement Sydney, Melbourne & Brisbane
+    Updated: 2026-12-17T10:23:59Z
     Author: allen
-  - [Mercedes Headlight Replacement Australia | Sydney Melbourne Brisbane Stock](https://www.carlighting.com.au/blogs/news/mercedes-headlight-replacement-australia-stock): Mercedes Headlight Replacement Australia | Sydney Melbourne Brisbane Stock
-    Updated: 2026-04-14T15:04:14Z
+  - [Mercedes Headlight Replacement Australia | Genuine OEM](https://www.carlighting.com.au/blogs/news/mercedes-headlight-replacement-australia-stock): Mercedes Headlight Replacement Australia | Genuine OEM
+    Updated: 2026-12-17T10:23:59Z
     Author: allen
-  - [Reconditioned Headlights in Australia: Best Places to Find Genuine OEM Headlights](https://www.carlighting.com.au/blogs/news/reconditioned-headlights-in-australia-best-places-to-find-genuine-oem-headlights): Reconditioned Headlights in Australia: Best Places to Find Genuine OEM Headlights
-    Updated: 2026-05-29T16:48:26Z
+  - [Reconditioned Headlights Australia: Where to Buy Genuine OEM](https://www.carlighting.com.au/blogs/news/reconditioned-headlights-in-australia-best-places-to-find-genuine-oem-headlights): Reconditioned Headlights Australia: Where to Buy Genuine OEM
+    Updated: 2026-12-17T10:24:00Z
     Author: Harry
-  - [How to Differentiate Between Genuine OEM and Reconditioned Headlights for Your BMW or Audi](https://www.carlighting.com.au/blogs/news/how-to-differentiate-between-genuine-oem-and-reconditioned-headlights-for-your-bmw-or-audi): How to Differentiate Between Genuine OEM and Reconditioned Headlights for Your BMW or Audi
-    Updated: 2026-10-07T17:08:10Z
+  - [Genuine OEM vs Reconditioned vs Aftermarket Headlights](https://www.carlighting.com.au/blogs/news/how-to-differentiate-between-genuine-oem-and-reconditioned-headlights-for-your-bmw-or-audi): Genuine OEM vs Reconditioned vs Aftermarket Headlights
+    Updated: 2026-12-17T10:24:00Z
     Author: Harry
-  - [Genuine BMW 1 Series F20 LCI Headlights: Your Go-To Guide for OEM Reconditioned Options in Sydney Melbourne and Brisbane](https://www.carlighting.com.au/blogs/news/genuine-bmw-1-series-f20-lci-headlights-your-go-to-guide-for-oem-reconditioned-options-in-sydney-melbourne-and-brisbane): Genuine BMW 1 Series F20 LCI Headlights: Your Go-To Guide for OEM Reconditioned Options in Sydney Melbourne and Brisbane
-    Updated: 2026-10-07T17:08:12Z
+  - [BMW 1 Series F20 LCI LED Headlights | Reconditioned OEM](https://www.carlighting.com.au/blogs/news/genuine-bmw-1-series-f20-lci-headlights-your-go-to-guide-for-oem-reconditioned-options-in-sydney-melbourne-and-brisbane): BMW 1 Series F20 LCI LED Headlights | Reconditioned OEM
+    Updated: 2026-12-17T10:24:00Z
     Author: Harry
-  - [Diagnosing Compatibility: Genuine BMW X1 F48 LCI Headlights Replacement in Australia](https://www.carlighting.com.au/blogs/news/diagnosing-compatibility-genuine-bmw-x1-f48-lci-headlights-replacement-in-australia): Diagnosing Compatibility: Genuine BMW X1 F48 LCI Headlights Replacement in Australia
-    Updated: 2026-10-07T17:08:13Z
+  - [BMW X1 F48 LCI Headlight Replacement Australia](https://www.carlighting.com.au/blogs/news/diagnosing-compatibility-genuine-bmw-x1-f48-lci-headlights-replacement-in-australia): BMW X1 F48 LCI Headlight Replacement Australia
+    Updated: 2026-12-17T10:24:01Z
     Author: Harry
     Tags: audi headlights, bmw headlights, brisbane headlight replacement, carlighting.com.au, genuine oem headlights, melbourne headlight replacement, mercedes-benz headlights, oem headlights australia, reconditioned headlights, sydney headlight replacement
-  - [Genuine Audi A3 S3 RS3 LED Headlights: Compatibility and Replacement for Sydney Brisbane and Melbourne](https://www.carlighting.com.au/blogs/news/genuine-audi-a3-s3-rs3-led-headlights-compatibility-and-replacement-for-sydney-brisbane-and-melbourne): Genuine Audi A3 S3 RS3 LED Headlights: Compatibility and Replacement for Sydney Brisbane and Melbourne
-    Updated: 2026-10-07T17:08:21Z
+  - [Audi A3 S3 RS3 8V LED Headlights | Fitment & Replacement](https://www.carlighting.com.au/blogs/news/genuine-audi-a3-s3-rs3-led-headlights-compatibility-and-replacement-for-sydney-brisbane-and-melbourne): Audi A3 S3 RS3 8V LED Headlights | Fitment & Replacement
+    Updated: 2026-12-17T10:24:01Z
     Author: Harry
-  - [Genuine BMW OEM Headlights: Reconditioned LED Solutions for Australia’s Roads](https://www.carlighting.com.au/blogs/news/genuine-bmw-oem-headlights-reconditioned-led-solutions-for-australia-s-roads): Genuine BMW OEM Headlights: Reconditioned LED Solutions for Australia’s Roads
-    Updated: 2026-10-07T17:07:35Z
+  - [Reconditioned BMW LED Headlights Australia | Genuine OEM](https://www.carlighting.com.au/blogs/news/genuine-bmw-oem-headlights-reconditioned-led-solutions-for-australia-s-roads): Reconditioned BMW LED Headlights Australia | Genuine OEM
+    Updated: 2026-12-17T10:24:02Z
     Author: Harry
-  - [Optimizing Genuine Audi Q5 Headlights: A Guide to Reconditioned LED Solutions in Sydney](https://www.carlighting.com.au/blogs/news/optimizing-genuine-audi-q5-headlights-a-guide-to-reconditioned-led-solutions-in-sydney): Optimizing Genuine Audi Q5 Headlights: A Guide to Reconditioned LED Solutions in Sydney
-    Updated: 2026-10-07T17:07:55Z
+  - [Audi Q5 FY LED Headlights | Reconditioned OEM Guide](https://www.carlighting.com.au/blogs/news/optimizing-genuine-audi-q5-headlights-a-guide-to-reconditioned-led-solutions-in-sydney): Audi Q5 FY LED Headlights | Reconditioned OEM Guide
+    Updated: 2026-12-17T10:24:03Z
     Author: Harry
-  - [Understanding Genuine Mercedes-Benz Headlights: Reconditioned LED Options for Sydney Melbourne Brisbane Replacement](https://www.carlighting.com.au/blogs/news/understanding-genuine-mercedes-benz-headlights-reconditioned-led-options-for-sydney-melbourne-brisbane-replacement): Understanding Genuine Mercedes-Benz Headlights: Reconditioned LED Options for Sydney Melbourne Brisbane Replacement
-    Updated: 2026-10-07T17:07:40Z
+  - [Reconditioned Mercedes Headlights: OEM Fitment Guide](https://www.carlighting.com.au/blogs/news/navigating-reconditioned-mercedes-benz-headlights-genuine-oem-compatibility-and-replacement-in-australia): Reconditioned Mercedes Headlights: OEM Fitment Guide
+    Updated: 2026-12-17T10:24:03Z
     Author: Harry
-  - [Navigating Reconditioned Mercedes-Benz Headlights: Genuine OEM Compatibility and Replacement in Australia](https://www.carlighting.com.au/blogs/news/navigating-reconditioned-mercedes-benz-headlights-genuine-oem-compatibility-and-replacement-in-australia): Navigating Reconditioned Mercedes-Benz Headlights: Genuine OEM Compatibility and Replacement in Australia
-    Updated: 2026-10-07T17:13:37Z
+  - [How to Install BMW OEM Headlights | Replacement Guide](https://www.carlighting.com.au/blogs/news/revamp-your-ride-with-genuine-oem-bmw-headlights-a-guide-to-brisbane-melbourne-and-sydney-installations): How to Install BMW OEM Headlights | Replacement Guide
+    Updated: 2026-12-17T10:24:04Z
     Author: Harry
-  - [Revamp Your Ride with Genuine OEM BMW Headlights: A Guide to Brisbane Melbourne and Sydney Installations](https://www.carlighting.com.au/blogs/news/revamp-your-ride-with-genuine-oem-bmw-headlights-a-guide-to-brisbane-melbourne-and-sydney-installations): Revamp Your Ride with Genuine OEM BMW Headlights: A Guide to Brisbane Melbourne and Sydney Installations
-    Updated: 2026-10-07T17:07:50Z
+  - [Mercedes GLS X167 LED Headlights | Reconditioned OEM](https://www.carlighting.com.au/blogs/news/understanding-oem-headlights-genuine-mercedes-benz-x167-gls-led-options-for-brisbane-replacement): Mercedes GLS X167 LED Headlights | Reconditioned OEM
+    Updated: 2026-12-17T10:24:04Z
     Author: Harry
-  - [Understanding OEM Headlights: Genuine Mercedes-Benz X167 GLS LED Options for Brisbane Replacement](https://www.carlighting.com.au/blogs/news/understanding-oem-headlights-genuine-mercedes-benz-x167-gls-led-options-for-brisbane-replacement): Understanding OEM Headlights: Genuine Mercedes-Benz X167 GLS LED Options for Brisbane Replacement
-    Updated: 2026-10-07T17:07:45Z
+  - [Mercedes E-Class W213 LED Headlights | OEM Guide](https://www.carlighting.com.au/blogs/news/optimize-your-mercedes-benz-e-class-lighting-genuine-oem-headlight-replacement-and-compatibility-guide-for-australian-roads): Mercedes E-Class W213 LED Headlights | OEM Guide
+    Updated: 2026-12-17T10:24:50Z
     Author: Harry
-  - [Genuine Reconditioned LED Headlights for Porsche Macan 2026-2026: OEM Solutions for Australia’s Luxurious Rides in Sydney Melbourne and Brisbane](https://www.carlighting.com.au/blogs/news/genuine-reconditioned-led-headlights-for-porsche-macan-2026-2026-oem-solutions-for-australia-s-luxurious-rides-in-sydney-melbourne-and-brisbane): Genuine Reconditioned LED Headlights for Porsche Macan 2026-2026: OEM Solutions for Australia’s Luxurious Rides in Sydney Melbourne and Brisbane
-    Updated: 2026-10-07T17:07:40Z
+  - [Audi A5 S5 F5 LED Headlights | Reconditioned OEM Guide](https://www.carlighting.com.au/blogs/news/a-comprehensive-guide-to-genuine-oem-audi-a5-s5-reconditioned-led-headlights-replacement-and-compatibility-in-australia): Audi A5 S5 F5 LED Headlights | Reconditioned OEM Guide
+    Updated: 2026-12-17T10:24:50Z
     Author: Harry
-  - [Optimize Your Mercedes-Benz E-Class Lighting: Genuine OEM Headlight Replacement and Compatibility Guide for Australian Roads](https://www.carlighting.com.au/blogs/news/optimize-your-mercedes-benz-e-class-lighting-genuine-oem-headlight-replacement-and-compatibility-guide-for-australian-roads): Optimize Your Mercedes-Benz E-Class Lighting: Genuine OEM Headlight Replacement and Compatibility Guide for Australian Roads
-    Updated: 2026-10-07T17:07:38Z
+  - [Mercedes A-Class W177 LED Headlight Replacement](https://www.carlighting.com.au/blogs/news/genuine-mercedes-benz-a-class-led-headlight-replacement-australias-guide-for-oem-solutions): Mercedes A-Class W177 LED Headlight Replacement
+    Updated: 2026-12-17T10:24:51Z
     Author: Harry
-  - [A Comprehensive Guide to Genuine OEM Audi A5 S5 Reconditioned LED Headlights: Replacement and Compatibility in Australia](https://www.carlighting.com.au/blogs/news/a-comprehensive-guide-to-genuine-oem-audi-a5-s5-reconditioned-led-headlights-replacement-and-compatibility-in-australia): A Comprehensive Guide to Genuine OEM Audi A5 S5 Reconditioned LED Headlights: Replacement and Compatibility in Australia
-    Updated: 2026-10-07T17:07:55Z
+  - [BMW X5 X6 LED & Laser Headlights | Reconditioned OEM](https://www.carlighting.com.au/blogs/news/genuine-oem-headlights-guide-reconditioned-bmw-x5-x6-led-options-for-australian-roads): BMW X5 X6 LED & Laser Headlights | Reconditioned OEM
+    Updated: 2026-12-17T10:24:52Z
     Author: Harry
-  - [Navigating Genuine OEM Mercedes-Benz Headlights: Compatibility and Replacement Solutions in Australia](https://www.carlighting.com.au/blogs/news/navigating-genuine-oem-mercedes-benz-headlights-compatibility-and-replacement-solutions-in-australia): Navigating Genuine OEM Mercedes-Benz Headlights: Compatibility and Replacement Solutions in Australia
-    Updated: 2026-10-07T17:07:47Z
+  - [BMW 5 Series G30 G31 LED Headlights | OEM Guide](https://www.carlighting.com.au/blogs/news/understanding-genuine-bmw-5-series-g30-g31-reconditioned-led-headlights-genuine-oem-solutions-for-australian-drivers): BMW 5 Series G30 G31 LED Headlights | OEM Guide
+    Updated: 2026-12-17T10:24:52Z
     Author: Harry
-  - [Genuine Mercedes-Benz A-Class LED Headlight Replacement: Australia's Guide for OEM Solutions](https://www.carlighting.com.au/blogs/news/genuine-mercedes-benz-a-class-led-headlight-replacement-australias-guide-for-oem-solutions): Genuine Mercedes-Benz A-Class LED Headlight Replacement: Australia's Guide for OEM Solutions
-    Updated: 2026-10-07T17:07:42Z
+  - [Mercedes C-Class W205 LED Headlights | Fitment Guide](https://www.carlighting.com.au/blogs/news/genuine-mercedes-benz-w205-c-class-led-headlight-compatibility-and-replacement-insight-in-sydney-australia): Mercedes C-Class W205 LED Headlights | Fitment Guide
+    Updated: 2026-12-17T10:24:53Z
     Author: Harry
-  - [Genuine OEM Headlights Guide: Reconditioned BMW X5 & X6 LED Options for Australian Roads](https://www.carlighting.com.au/blogs/news/genuine-oem-headlights-guide-reconditioned-bmw-x5-x6-led-options-for-australian-roads): Genuine OEM Headlights Guide: Reconditioned BMW X5 & X6 LED Options for Australian Roads
-    Updated: 2026-08-02T00:46:29Z
+  - [BMW M3 M4 G80 Laser Headlight Replacement Australia](https://www.carlighting.com.au/blogs/news/genuine-oem-headlights-made-simple-understanding-bmw-m3-m4-g80-reconditioned-laser-headlight-replacement-in-australia): BMW M3 M4 G80 Laser Headlight Replacement Australia
+    Updated: 2026-12-17T10:24:53Z
     Author: Harry
-  - [Understanding Genuine BMW 5 Series G30 G31 Reconditioned LED Headlights: Genuine OEM Solutions for Australian Drivers](https://www.carlighting.com.au/blogs/news/understanding-genuine-bmw-5-series-g30-g31-reconditioned-led-headlights-genuine-oem-solutions-for-australian-drivers): Understanding Genuine BMW 5 Series G30 G31 Reconditioned LED Headlights: Genuine OEM Solutions for Australian Drivers
-    Updated: 2026-08-07T01:03:42Z
+  - [BMW X3 X4 G01 G02 Adaptive LED Headlight Replacement](https://www.carlighting.com.au/blogs/news/genuine-oem-headlights-replacement-bmw-x3-x4-adaptive-led-solutions-for-sydney-and-melbourne): BMW X3 X4 G01 G02 Adaptive LED Headlight Replacement
+    Updated: 2026-12-17T10:24:54Z
     Author: Harry
-  - [Genuine Mercedes-Benz W205 C-Class LED Headlight Compatibility and Replacement Insight in Sydney Australia](https://www.carlighting.com.au/blogs/news/genuine-mercedes-benz-w205-c-class-led-headlight-compatibility-and-replacement-insight-in-sydney-australia): Genuine Mercedes-Benz W205 C-Class LED Headlight Compatibility and Replacement Insight in Sydney Australia
-    Updated: 2026-08-08T00:50:40Z
+  - [Mercedes Headlight Replacement Cost in Australia](https://www.carlighting.com.au/blogs/news/how-much-does-reconditioned-mercedes-benz-headlight-replacement-cost-in-australia-and-solutions-for-bmw-audi-enthusiasts): Mercedes Headlight Replacement Cost in Australia
+    Updated: 2026-12-17T10:24:55Z
     Author: Harry
-  - [Genuine OEM Headlights Made Simple: Understanding BMW M3 M4 G80 Reconditioned Laser Headlight Replacement in Australia](https://www.carlighting.com.au/blogs/news/genuine-oem-headlights-made-simple-understanding-bmw-m3-m4-g80-reconditioned-laser-headlight-replacement-in-australia): Genuine OEM Headlights Made Simple: Understanding BMW M3 M4 G80 Reconditioned Laser Headlight Replacement in Australia
-    Updated: 2026-08-11T00:49:29Z
+  - [BMW 2 Series F45 F46 LED Headlights | Reconditioned OEM](https://www.carlighting.com.au/blogs/news/genuine-oem-bmw-2-series-f45f46-reconditioned-led-headlights-diagnostics-and-replacement-in-australia): BMW 2 Series F45 F46 LED Headlights | Reconditioned OEM
+    Updated: 2026-12-17T10:24:55Z
     Author: Harry
-  - [Genuine OEM Headlights Replacement: BMW X3 X4 Adaptive LED Solutions for Sydney and Melbourne](https://www.carlighting.com.au/blogs/news/genuine-oem-headlights-replacement-bmw-x3-x4-adaptive-led-solutions-for-sydney-and-melbourne): Genuine OEM Headlights Replacement: BMW X3 X4 Adaptive LED Solutions for Sydney and Melbourne
-    Updated: 2026-08-15T00:44:44Z
+  - [Audi Q7 4M Headlight Replacement | Reconditioned OEM](https://www.carlighting.com.au/blogs/news/upgrading-your-audi-q7-with-genuine-oem-headlights-a-comprehensive-guide-for-sydney-melbourne-brisbane-reconditioned-headlight-replacement): Audi Q7 4M Headlight Replacement | Reconditioned OEM
+    Updated: 2026-12-17T10:24:56Z
     Author: Harry
-  - [How Much Does Reconditioned Mercedes-Benz Headlight Replacement Cost in Australia and Solutions for BMW Audi Enthusiasts](https://www.carlighting.com.au/blogs/news/how-much-does-reconditioned-mercedes-benz-headlight-replacement-cost-in-australia-and-solutions-for-bmw-audi-enthusiasts): How Much Does Reconditioned Mercedes-Benz Headlight Replacement Cost in Australia and Solutions for BMW Audi Enthusiasts
-    Updated: 2026-08-22T00:48:23Z
+  - [BMW 3 Series G20 G21 LED Headlights | OEM Guide](https://www.carlighting.com.au/blogs/news/your-comprehensive-guide-to-genuine-bmw-3-series-g20g21-headlights): BMW 3 Series G20 G21 LED Headlights | OEM Guide
+    Updated: 2026-12-17T10:24:57Z
     Author: Harry
-  - [Genuine OEM BMW 2 Series F45F46 Reconditioned LED Headlights: Diagnostics and Replacement in Australia](https://www.carlighting.com.au/blogs/news/genuine-oem-bmw-2-series-f45f46-reconditioned-led-headlights-diagnostics-and-replacement-in-australia): Genuine OEM BMW 2 Series F45F46 Reconditioned LED Headlights: Diagnostics and Replacement in Australia
-    Updated: 2026-08-27T01:01:15Z
+  - [Mercedes GLA W156 LED Headlight Replacement Australia](https://www.carlighting.com.au/blogs/news/genuine-oem-mercedes-benz-gla-w156-led-headlight-replacement-enhance-your-drive-across-australia): Mercedes GLA W156 LED Headlight Replacement Australia
+    Updated: 2026-12-17T10:24:57Z
     Author: Harry
-  - [Upgrading Your Audi Q7 with Genuine OEM Headlights: A Comprehensive Guide for Sydney Melbourne Brisbane Reconditioned Headlight Replacement](https://www.carlighting.com.au/blogs/news/upgrading-your-audi-q7-with-genuine-oem-headlights-a-comprehensive-guide-for-sydney-melbourne-brisbane-reconditioned-headlight-replacement): Upgrading Your Audi Q7 with Genuine OEM Headlights: A Comprehensive Guide for Sydney Melbourne Brisbane Reconditioned Headlight Replacement
-    Updated: 2026-10-07T17:13:34Z
+  - [Mercedes GLE W167 Matrix LED Headlight Replacement](https://www.carlighting.com.au/blogs/news/genuine-mercedes-benz-w167-gle-matrix-led-headlight-replacement-guide-for-australian-drivers): Mercedes GLE W167 Matrix LED Headlight Replacement
+    Updated: 2026-12-17T10:24:58Z
     Author: Harry
-  - [Your Comprehensive Guide to Genuine BMW 3 Series G20G21 Headlights](https://www.carlighting.com.au/blogs/news/your-comprehensive-guide-to-genuine-bmw-3-series-g20g21-headlights): Your Comprehensive Guide to Genuine BMW 3 Series G20G21 Headlights
-    Updated: 2026-09-01T00:47:30Z
+  - [Audi Q3 8U LED Headlights | Reconditioned OEM Australia](https://www.carlighting.com.au/blogs/news/genuine-audi-q3-8u-led-headlights-quality-reconditioned-oem-solutions-for-australia): Audi Q3 8U LED Headlights | Reconditioned OEM Australia
+    Updated: 2026-12-17T10:24:59Z
     Author: Harry
-  - [Genuine OEM Mercedes-Benz GLA W156 LED Headlight Replacement: Enhance Your Drive Across Australia](https://www.carlighting.com.au/blogs/news/genuine-oem-mercedes-benz-gla-w156-led-headlight-replacement-enhance-your-drive-across-australia): Genuine OEM Mercedes-Benz GLA W156 LED Headlight Replacement: Enhance Your Drive Across Australia
-    Updated: 2026-10-07T17:13:34Z
+  - [Mazda CX-9 TC Headlight Replacement | Buyer's Guide](https://www.carlighting.com.au/blogs/news/enhance-your-mazda-cx-9-with-reconditioned-oem-headlights-a-buyer-s-guide-to-brisbane-sydney-and-melbourne-replacement): Mazda CX-9 TC Headlight Replacement | Buyer's Guide
+    Updated: 2026-12-17T10:25:00Z
     Author: Harry
-  - [Genuine Mercedes-Benz W167 GLE Matrix LED Headlight Replacement Guide for Australian Drivers](https://www.carlighting.com.au/blogs/news/genuine-mercedes-benz-w167-gle-matrix-led-headlight-replacement-guide-for-australian-drivers): Genuine Mercedes-Benz W167 GLE Matrix LED Headlight Replacement Guide for Australian Drivers
-    Updated: 2026-10-07T17:13:34Z
+  - [Mazda CX-5 Headlights: Genuine OEM vs Aftermarket](https://www.carlighting.com.au/blogs/news/genuine-oem-headlights-vs-aftermarket-understanding-reconditioned-led-options-for-mazda-cx-5-and-premium-models-in-australia): Mazda CX-5 Headlights: Genuine OEM vs Aftermarket
+    Updated: 2026-12-17T10:25:00Z
     Author: Harry
-  - [Genuine Audi Q3 8U LED Headlights: Quality Reconditioned OEM Solutions for Australia](https://www.carlighting.com.au/blogs/news/genuine-audi-q3-8u-led-headlights-quality-reconditioned-oem-solutions-for-australia): Genuine Audi Q3 8U LED Headlights: Quality Reconditioned OEM Solutions for Australia
-    Updated: 2026-10-07T17:13:34Z
+  - [Mercedes CLA C117 LED Headlights | Reconditioned OEM](https://www.carlighting.com.au/blogs/news/genuine-mercedes-benz-cla-c117-reconditioned-led-headlights-best-oem-options-in-australia): Mercedes CLA C117 LED Headlights | Reconditioned OEM
+    Updated: 2026-12-17T10:25:01Z
     Author: Harry
-  - [Enhance Your Mazda CX-9 with Reconditioned OEM Headlights: A Buyer’s Guide to Brisbane Sydney and Melbourne Replacement](https://www.carlighting.com.au/blogs/news/enhance-your-mazda-cx-9-with-reconditioned-oem-headlights-a-buyer-s-guide-to-brisbane-sydney-and-melbourne-replacement): Enhance Your Mazda CX-9 with Reconditioned OEM Headlights: A Buyer’s Guide to Brisbane Sydney and Melbourne Replacement
-    Updated: 2026-10-07T17:13:34Z
+  - [BMW 4 Series G22 LED Headlights | Replacement Guide](https://www.carlighting.com.au/blogs/news/discover-genuine-oem-headlights-for-bmw-4-series-g22-reconditioned-replacement-guide-for-australian-vehicles): BMW 4 Series G22 LED Headlights | Replacement Guide
+    Updated: 2026-12-17T10:25:01Z
     Author: Harry
-  - [Genuine OEM Headlights vs Aftermarket: Understanding Reconditioned LED Options for Mazda CX-5 and Premium Models in Australia](https://www.carlighting.com.au/blogs/news/genuine-oem-headlights-vs-aftermarket-understanding-reconditioned-led-options-for-mazda-cx-5-and-premium-models-in-australia): Genuine OEM Headlights vs Aftermarket: Understanding Reconditioned LED Options for Mazda CX-5 and Premium Models in Australia
-    Updated: 2026-10-07T17:13:34Z
+  - [BMW X7 G07 LED Headlights | Reconditioned OEM Australia](https://www.carlighting.com.au/blogs/news/exploring-reconditioned-bmw-x7-g07-led-headlights-in-australia-genuine-oem-solutions-for-audi-mercedes-benz-models): BMW X7 G07 LED Headlights | Reconditioned OEM Australia
+    Updated: 2026-12-17T10:25:02Z
     Author: Harry
-  - [Genuine Mercedes-Benz CLA C117 Reconditioned LED Headlights: Best OEM Options in Australia](https://www.carlighting.com.au/blogs/news/genuine-mercedes-benz-cla-c117-reconditioned-led-headlights-best-oem-options-in-australia): Genuine Mercedes-Benz CLA C117 Reconditioned LED Headlights: Best OEM Options in Australia
-    Updated: 2026-10-08T00:47:14Z
+  - [Audi Headlight Replacement Brisbane | Genuine OEM Guide](https://www.carlighting.com.au/blogs/news/the-ultimate-audi-headlight-replacement-guide-genuine-oem-options-and-reconditioned-solutions-for-brisbane): Audi Headlight Replacement Brisbane | Genuine OEM Guide
+    Updated: 2026-12-17T10:25:02Z
     Author: Harry
-  - [Discover Genuine OEM Headlights for BMW 4 Series G22: Reconditioned Replacement Guide for Australian Vehicles](https://www.carlighting.com.au/blogs/news/discover-genuine-oem-headlights-for-bmw-4-series-g22-reconditioned-replacement-guide-for-australian-vehicles): Discover Genuine OEM Headlights for BMW 4 Series G22: Reconditioned Replacement Guide for Australian Vehicles
-    Updated: 2026-11-04T00:50:18Z
+  - [DIY Headlight Replacement: BMW, Audi & Mercedes Guide](https://www.carlighting.com.au/blogs/news/master-diy-headlight-replacement-genuine-bmw-audi-and-mercedes-benz-oem-solutions-for-australian-vehicles): DIY Headlight Replacement: BMW, Audi & Mercedes Guide
+    Updated: 2026-12-17T10:25:03Z
     Author: Harry
-  - [Exploring Reconditioned BMW X7 G07 LED Headlights in Australia: Genuine OEM Solutions for Audi Mercedes-Benz Models](https://www.carlighting.com.au/blogs/news/exploring-reconditioned-bmw-x7-g07-led-headlights-in-australia-genuine-oem-solutions-for-audi-mercedes-benz-models): Exploring Reconditioned BMW X7 G07 LED Headlights in Australia: Genuine OEM Solutions for Audi Mercedes-Benz Models
-    Updated: 2026-11-06T01:01:32Z
+  - [Audi A4 S4 B9 LED Headlights | Reconditioned OEM Guide](https://www.carlighting.com.au/blogs/news/exploring-genuine-audi-a4-s4-b9-headlights-reconditioned-oem-solutions-in-australia): Audi A4 S4 B9 LED Headlights | Reconditioned OEM Guide
+    Updated: 2026-12-17T10:25:04Z
     Author: Harry
-  - [The Ultimate Audi Headlight Replacement Guide: Genuine OEM Options and Reconditioned Solutions for Brisbane](https://www.carlighting.com.au/blogs/news/the-ultimate-audi-headlight-replacement-guide-genuine-oem-options-and-reconditioned-solutions-for-brisbane): The Ultimate Audi Headlight Replacement Guide: Genuine OEM Options and Reconditioned Solutions for Brisbane
-    Updated: 2026-11-11T00:50:12Z
-    Author: Harry
-  - [Master DIY Headlight Replacement: Genuine BMW Audi and Mercedes-Benz OEM Solutions for Australian Vehicles](https://www.carlighting.com.au/blogs/news/master-diy-headlight-replacement-genuine-bmw-audi-and-mercedes-benz-oem-solutions-for-australian-vehicles): Master DIY Headlight Replacement: Genuine BMW Audi and Mercedes-Benz OEM Solutions for Australian Vehicles
-    Updated: 2026-11-15T00:30:54Z
-    Author: Harry
-  - [Genuine OEM Headlights Australia: Insight into Porsche Cayenne Reconditioned LED Solutions for BMW and Audi](https://www.carlighting.com.au/blogs/news/genuine-oem-headlights-australia-insight-into-porsche-cayenne-reconditioned-led-solutions-for-bmw-and-audi): Genuine OEM Headlights Australia: Insight into Porsche Cayenne Reconditioned LED Solutions for BMW and Audi
-    Updated: 2026-11-18T00:49:15Z
-    Author: Harry
-  - [Exploring Genuine Audi A4 S4 B9 Headlights: Reconditioned OEM Solutions in Australia](https://www.carlighting.com.au/blogs/news/exploring-genuine-audi-a4-s4-b9-headlights-reconditioned-oem-solutions-in-australia): Exploring Genuine Audi A4 S4 B9 Headlights: Reconditioned OEM Solutions in Australia
-    Updated: 2026-11-21T00:41:11Z
-    Author: Harry
-  - [Upgrade Your Ride: Genuine OEM Reconditioned Mercedes-Benz GLC W253 LCI LED Headlights for Australian Drivers](https://www.carlighting.com.au/blogs/news/upgrade-your-ride-genuine-oem-reconditioned-mercedes-benz-glc-w253-lci-led-headlights-for-australian-drivers): Upgrade Your Ride: Genuine OEM Reconditioned Mercedes-Benz GLC W253 LCI LED Headlights for Australian Drivers
-    Updated: 2026-11-25T00:46:18Z
+  - [Mercedes GLC W253 LCI LED Headlights | Reconditioned OEM](https://www.carlighting.com.au/blogs/news/upgrade-your-ride-genuine-oem-reconditioned-mercedes-benz-glc-w253-lci-led-headlights-for-australian-drivers): Mercedes GLC W253 LCI LED Headlights | Reconditioned OEM
+    Updated: 2026-12-17T10:25:05Z
     Author: Harry
 
 ## Store Pages
 
-- [Contact](https://www.carlighting.com.au/pages/contact)
-  Updated: 2026-02-28T08:19:36Z
+- [Contact Car Headlight Australia | Brisbane Headlight Supplier](https://www.carlighting.com.au/pages/contact): 
+  Updated: 2026-12-17T10:21:34Z
 - [Your Privacy Choices](https://www.carlighting.com.au/pages/data-sharing-opt-out): As described in our Privacy Policy, we collect personal information from your interactions with us and our website, including through cookies and s...
   Updated: 2026-01-28T17:15:51Z
 - [Trade Account Application](https://www.carlighting.com.au/pages/apply-trade-account): Apply for a CarLighting Trade Account to access wholesale pricing, bulk order discounts, and priority customer support. Our trade program is design...
@@ -971,6 +959,8 @@ Australia-wide shipping is available, with in-store fitment and coding services 
   Updated: 2026-12-02T16:31:06Z
 - [Wholesale Login](https://www.carlighting.com.au/pages/ws-account-login): Do not delete this page. Wholesale Gorilla uses this page to help render your Wholesale Login, so be careful when modifying this page. Allowed modi...
   Updated: 2026-12-02T16:31:06Z
+- [Headlight OEM Part Number Lookup | BMW, Mercedes, Audi](https://www.carlighting.com.au/pages/headlight-oem-part-number-lookup): Find a genuine reconditioned or replacement headlight for BMW, Mercedes-Benz, Audi, Porsche and Mazda by the OEM part number printed on your origin...
+  Updated: 2026-12-17T09:41:03Z
 
 ## Policies
 
