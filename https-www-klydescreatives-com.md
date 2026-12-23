@@ -6,12 +6,12 @@
 - Timezone: America/Toronto
 - Created At: 2025-04-09T17:48:31Z
 - Contact Email: info@klydescreatives.com
-- Updated At: 2026-12-16T00:32:15.649Z
+- Updated At: 2026-12-23T00:32:17.690Z
 
 ## Products
 
 - [Reframe Tee](https://www.klydescreatives.com/products/reframe-tee): Disruption in a drape. This tee leans offbeat with intention, offering an unconventional fit that holds its own. It’s your everyday rebellion—stitched in cotton, delivered in silence.
-  Updated: 2026-08-29T04:32:11Z
+  Updated: 2026-12-16T21:38:35Z
   Vendor: ODMPOD
   Product Type: 
   Availability: Available
@@ -37,14 +37,14 @@
     Image: https://cdn.shopify.com/s/files/1/0719/9644/0633/files/981de1eca77e436abbc2966ee134b4bc_017949cf-5f31-4d1c-9f95-41cc8d2ff280.png?v=1746546340
     Price: $60.00 CAD
 - [Reclaim Your Mind Tote Bag](https://www.klydescreatives.com/products/reclaim-your-mind-tote): Bold. Conscious. Every day power. The Reclaim Your Mind Tote carries your essentials, and your message. For thinkers, dreamers, and doers.
-  Updated: 2026-12-01T21:42:47Z
+  Updated: 2026-12-16T21:38:35Z
   Vendor: Klyde's Creatives
   Product Type: Print Material
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0719/9644/0633/files/bdad823d-5e54-4bdc-af29-7e495ff01a7e.jpg?v=1746551118
   Price: $35.00 CAD
 - [Reclaim Crop Top](https://www.klydescreatives.com/products/reclaim-crop-top): Affirmation streetwear crop top for bold, conscious self-expression. Cropped but far from cut short. This Reclaim top delivers sharp intention in a soft silhouette—where style meets statement, and every inch means something. Made for those who speak volumes in fewer words.
-  Updated: 2026-08-29T04:32:12Z
+  Updated: 2026-12-16T21:38:35Z
   Vendor: ODMPOD
   Product Type: 
   Availability: Available
@@ -62,7 +62,7 @@
     Availability: Available
     Price: $45.00 CAD
 - [Reclaim Muscle Tank](https://www.klydescreatives.com/products/reclaim-muscle-tank): Affirmation streetwear muscle tank for conscious, bold self-expression. Strong lines, soft impact. This sleeveless essential brings edge without the ego, blending structure and ease. Built for movement—both in body and in purpose—it carries the Reclaim message in every stitch, inviting you to wear your values out loud. gid://shopify/Product/7914335207481
-  Updated: 2026-08-29T04:32:12Z
+  Updated: 2026-12-16T21:38:36Z
   Vendor: ODMPOD
   Product Type: 
   Availability: Available
@@ -83,7 +83,7 @@
     Availability: Available
     Price: $50.00 CAD
 - [Reclaim Tank Top](https://www.klydescreatives.com/products/reclaim-tank-top-white): Minimalist affirmation tank top — conscious streetwear essential for everyday layering. Easygoing, but intentional. This minimalist tank flows with you, offering effortless comfort while carrying the Reclaim message with quiet strength. Light on fabric, heavy on meaning.
-  Updated: 2026-08-29T04:32:13Z
+  Updated: 2026-12-16T21:38:36Z
   Vendor: ODMPOD
   Product Type: 
   Availability: Available
@@ -105,7 +105,7 @@
     Image: https://cdn.shopify.com/s/files/1/0719/9644/0633/files/0eb6779626ce4ee08b4491d8eb77ca4b.png?v=1747149110
     Price: $45.00 CAD
 - [Reclaim Tank Top](https://www.klydescreatives.com/products/reclaim-tank-top-black): Conscious fashion tank top with an affirmation message, perfect for minimalist streetwear layering. Easygoing, but intentional. This minimalist tank flows with you, offering effortless comfort while carrying the Reclaim message with quiet strength. Light on fabric, heavy on meaning.
-  Updated: 2026-08-29T04:32:13Z
+  Updated: 2026-12-16T21:38:36Z
   Vendor: ODMPOD
   Product Type: 
   Availability: Available
@@ -127,7 +127,7 @@
     Image: https://cdn.shopify.com/s/files/1/0719/9644/0633/files/15080380c4aa473fb28b51208e117584.png?v=1747149201
     Price: $45.00 CAD
 - [Heaven Tee](https://www.klydescreatives.com/products/heaven-tee): This is our heaviest tee yet—It’s quiet confidence in fabric form—minimal, but never basic. For those who move with purpose and wear their message without shouting. This isn’t just weight—it’s presence.
-  Updated: 2026-08-29T04:32:13Z
+  Updated: 2026-12-16T21:38:37Z
   Vendor: ODMPOD
   Product Type: Print Material
   Availability: Available
@@ -157,7 +157,7 @@
     Image: https://cdn.shopify.com/s/files/1/0719/9644/0633/files/93fe54f1cb1f4b40869ecb7207465771_ed2abee8-ef08-421f-9ede-a7ac44dad5a4.png?v=1747752246
     Price: $85.00 CAD
 - [Daydream Tee](https://www.klydescreatives.com/products/day-dream-tee-apricot-blue): Structured but never stiff. This boxy tee balances clean lines with conscious design, carrying the Reclaim message with quiet power. Made for bold minds and soft armour.
-  Updated: 2026-08-29T04:32:13Z
+  Updated: 2026-12-16T21:38:37Z
   Vendor: ODMPOD
   Product Type: Print Material
   Availability: Available
@@ -183,7 +183,7 @@
     Image: https://cdn.shopify.com/s/files/1/0719/9644/0633/files/4c274ca52bc049bfadf7f8e4e88a870d.png?v=1748014230
     Price: $65.00 CAD
 - [Daydream Tee](https://www.klydescreatives.com/products/day-dream-tee-gray-blue): Structured but never stiff. This boxy tee balances clean lines with conscious design, carrying the Reclaim message with quiet power. Made for bold minds and soft armour.
-  Updated: 2026-08-29T04:32:14Z
+  Updated: 2026-12-16T21:38:37Z
   Vendor: ODMPOD
   Product Type: Print Material
   Availability: Available
@@ -209,7 +209,7 @@
     Image: https://cdn.shopify.com/s/files/1/0719/9644/0633/files/f993564c899e4ff4ac71f6409a14ffcf.png?v=1748014392
     Price: $65.00 CAD
 - [Daydream Tee](https://www.klydescreatives.com/products/day-dream-tee-apricot-black): Structured but never stiff. This boxy tee balances clean lines with conscious design, carrying the Reclaim message with quiet power. Made for bold minds and soft armour.
-  Updated: 2026-08-29T04:32:14Z
+  Updated: 2026-12-16T21:38:37Z
   Vendor: ODMPOD
   Product Type: Print Material
   Availability: Available
@@ -235,7 +235,7 @@
     Image: https://cdn.shopify.com/s/files/1/0719/9644/0633/files/9ac795484d004e689bc691a755035eb9.png?v=1748014543
     Price: $65.00 CAD
 - [Awaken Tee](https://www.klydescreatives.com/products/awaken-tee-black): Loosen up without letting go. This oversized fit wraps you in comfort while delivering the Reclaim message loud and clear—mindful fashion for those thinking bigger.
-  Updated: 2026-08-29T04:32:14Z
+  Updated: 2026-12-16T21:38:38Z
   Vendor: ODMPOD
   Product Type: Print Material
   Availability: Available
@@ -261,7 +261,7 @@
     Image: https://cdn.shopify.com/s/files/1/0719/9644/0633/files/181259cc77e1448a87b42aa6b4fbf860.png?v=1748014617
     Price: $65.00 CAD
 - [Awaken Tee](https://www.klydescreatives.com/products/awaken-tee-gray-orange): Loosen up without letting go. This oversized fit wraps you in comfort while delivering the Reclaim message loud and clear—mindful fashion for those thinking bigger.
-  Updated: 2026-10-18T23:02:31Z
+  Updated: 2026-12-16T21:38:38Z
   Vendor: ODMPOD
   Product Type: Print Material
   Availability: Available
@@ -287,14 +287,14 @@
     Image: https://cdn.shopify.com/s/files/1/0719/9644/0633/files/650664cc93444ef482cfd60434a45818.png?v=1748014717
     Price: $65.00 CAD
 - [The Creative Reset — 21-Day Journaling Workbook for Overwhelmed Creatives (Printable Digital Download)](https://www.klydescreatives.com/products/the-creative-reset): A 21-day journaling workbook for overwhelmed, multi-passionate creatives. You already have everything this journal is going to ask you to use. The creativity. The vision. The capacity to show up. None of that needs to be installed — it is already yours. What has been missing is the framework to move it. The Creative Reset is a 21-day guided journal built for the creative brain that is done waiting for the right moment, the right mood, or the right version of itself to finally begin. It is not a productivity hack. It is a return to yourself. Three phases. 21 days. Real proof. 🔥 Phase 1 — Reset (Days 1–6): You are not behind. You hit a skill gap. This is where you put down the shame and pick up the evidence. 🔥 Phase 2 — Rebuild (Days 7–14): The system is you. Your ART, your anchors, your signal — this is where you build the infrastructure that actually holds. 🔥 Phase 3 — Execute (Days 15–21): The work is the proof. This is where you stop consuming and start creating from the fullest version of yourself. Each day includes an insight, a writing prompt, a single focused action, and an end-of-day check-in. Built from 38 days of real, documented proof — by someone who was stuck, and then wasn't. This journal was built for you if you are a multi-passionate creative who has started and stopped more times than you can count, who knows exactly who they want to be but can't seem to stay in motion long enough to get there. The size of the dream does not determine whether the tools work. The showing up does. Digital download. Print at home. Begin today. #HeavenIsAStateOfMind
-  Updated: 2026-08-29T04:32:15Z
+  Updated: 2026-12-16T21:38:38Z
   Vendor: Klyde's Creatives
   Product Type: Digital Product
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0719/9644/0633/files/creative_reset_product_listing.svg?v=1777507202
   Price: $17.00 CAD
 - [Get Comfortable Being Seen — 7-Day Self-Development Journal for Creatives (Digital Download)](https://www.klydescreatives.com/products/the-creative-reset-21-days-for-the-overwhelmed-multi-passionate-creative-copy): A guided self-development journal for creatives and entrepreneurs ready to be seen. You have something you want the world to see. This journal is built for the moment right before you put it out — the moment you keep stopping at. Get Comfortable Being Seen is a 7-day guided practice from Klyde's Creatives for creatives, entrepreneurs, and builders who are done staying hidden. Each day gives you three things: a truth to sit with, an inventory of honest questions to answer specifically, and one concrete visibility move to make that same day. Over seven days, you'll work through what's really keeping you from sharing your work — not imposter syndrome, but the fear of being witnessed. You'll learn to detach from the response, calculate the real cost of invisibility, create for the right person instead of everyone, and practise showing up even before you feel ready. This is the sequel to The Creative Reset (Journal 1 — 21 days of inner work), but it stands fully on its own. Pick it up wherever you are. What's inside: 7 days × 3 pages each — The Truth, The Inventory, The Move. Plus a baseline reflection to complete before Day 1 and revisit on Day 7. For: Creatives, freelancers, entrepreneurs, and anyone sitting on work that deserves to be seen. The inner work is done. Now be seen.
-  Updated: 2026-08-29T04:32:15Z
+  Updated: 2026-12-16T21:38:39Z
   Vendor: Klyde's Creatives
   Product Type: Digital Product
   Availability: Available
@@ -304,19 +304,19 @@
 ## Collections
 
 - [Home page](https://www.klydescreatives.com/collections/frontpage)
-  Updated: 2026-07-14T17:38:17Z
+  Updated: 2026-12-16T17:02:18Z
   Total Products: 0
 - [Reclaim by Klyde's](https://www.klydescreatives.com/collections/reclaim-by-klydes)
-  Updated: 2026-11-23T21:07:31Z
+  Updated: 2026-12-16T17:02:18Z
   Total Products: 13
 - [E-Books](https://www.klydescreatives.com/collections/kreatives-by-klydes)
-  Updated: 2026-07-14T19:26:19Z
+  Updated: 2026-12-16T17:02:18Z
   Total Products: 2
 - [Klyde's Creatives](https://www.klydescreatives.com/collections/klydes-creatives)
-  Updated: 2026-07-14T17:38:17Z
+  Updated: 2026-12-16T17:02:18Z
   Total Products: 0
 - [Reclaim Your Mind](https://www.klydescreatives.com/collections/reclaim-your-mind)
-  Updated: 2026-11-23T21:07:31Z
+  Updated: 2026-12-16T17:02:19Z
   Total Products: 13
 
 ## Store Pages
