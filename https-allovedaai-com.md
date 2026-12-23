@@ -6,19 +6,19 @@
 - Timezone: America/New_York
 - Created At: 2025-07-21T05:22:02Z
 - Contact Email: ascorenutra@gmail.com
-- Updated At: 2026-12-15T00:29:12.865Z
+- Updated At: 2026-12-23T00:32:33.061Z
 
 ## Products
 
 - [Anti Inflammatory Supplements to Support Your Body’s Natural Balance](https://allovedaai.com/products/alloveda-ai-capsules): Discover Alloveda AI Ayurvedic anti-inflammatory supplement formulated with powerful herbs to support inflammation balance, immunity, and overall wellness naturally.
-  Updated: 2026-11-02T13:56:17Z
+  Updated: 2026-12-16T17:52:03Z
   Vendor: Alloveda
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0638/6663/4327/files/best_anti-inflammatory_supplements_alloveda.png?v=1777009450
   Price: $55.00 USD
 - [Anti-Inflammatory Supplement USA | Alloveda AI](https://allovedaai.com/products/anti-inflammatory-supplement): Discover Alloveda AI, a physician-developed anti-inflammatory supplement with 17 carefully selected ingredients to support a healthy inflammatory response and everyday wellness.
-  Updated: 2026-11-02T05:52:20Z
+  Updated: 2026-12-16T17:52:04Z
   Vendor: Alloveda
   Product Type: 
   Availability: Available
@@ -28,7 +28,7 @@
 ## Collections
 
 - [Home page](https://allovedaai.com/collections/frontpage)
-  Updated: 2026-11-02T05:52:22Z
+  Updated: 2026-12-16T17:43:27Z
   Total Products: 3
 
 ## Blogs
@@ -181,6 +181,12 @@
   - [Stress and Inflammation: How Cortisol Affects Your Body](https://allovedaai.com/blogs/alloveda-ai/stress-and-inflammation): Stress and Inflammation: How Cortisol Affects Your Body
     Updated: 2026-12-10T10:40:42Z
     Author: Manan Mehta
+  - [L-Glutamine Benefits for Gut Health: What Science Says](https://allovedaai.com/blogs/alloveda-ai/l-glutamine-gut-health): L-Glutamine Benefits for Gut Health: What Science Says
+    Updated: 2026-12-17T11:00:04Z
+    Author: Manan Mehta
+  - [What Is Microdosing in Supplements? How It Works and What the Research Says](https://allovedaai.com/blogs/alloveda-ai/supplement-microdosing)
+    Updated: 2026-12-17T11:00:04Z
+    Author: Manan Mehta
 
 ## Store Pages
 
@@ -220,7 +226,7 @@
 ## Policies
 
 - [Privacy Policy](https://allovedaai.com/policies/privacy-policy)
-  Updated: 2026-12-09T02:09:35Z
+  Updated: 2026-12-15T18:05:19Z
 - [Shipping Policy](https://allovedaai.com/policies/shipping-policy)
   Updated: 2025-11-28T06:08:38Z
 - [Refund Policy](https://allovedaai.com/policies/refund-policy)
