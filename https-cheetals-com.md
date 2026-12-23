@@ -6,40 +6,40 @@
 - Timezone: America/Halifax
 - Created At: 2023-03-08T15:01:41Z
 - Contact Email: info@cheetals.com
-- Updated At: 2026-12-16T01:02:16.314Z
+- Updated At: 2026-12-23T01:07:32.169Z
 
 ## Products
 
 - [Canadian Homebuyer Toolkit: Step-by-Step Guide for First-Time Buyers](https://cheetals.com/products/the-canadian-homebuyer-toolkit-essential-steps): Navigate Canada's home buying process with confidence. Essential steps, financial insights, and a clear roadmap for first-time buyers. Instant PDF download.
-  Updated: 2026-09-07T16:43:55Z
+  Updated: 2026-12-16T15:46:25Z
   Vendor: Cheetals
   Product Type: Digital Guide
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0729/4002/8196/files/Canadian-Homebuyer-Toolkit-Cover-2026.png?v=1776885634
   Price: $19.00 CAD
 - [Home Buyer Due-Diligence Toolkit: Evaluate Properties Like a Pro](https://cheetals.com/products/home-buyer-due-diligence-toolkit): Avoid costly surprises before making an offer. Checklists for showings, red flags, inspections & more. Built for Canadian buyers. Instant PDF download.
-  Updated: 2026-09-16T21:13:11Z
+  Updated: 2026-12-16T15:46:26Z
   Vendor: Cheetals
   Product Type: Digital Guide
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0729/4002/8196/files/8._MAJOR_STRUCTURAL_RED_FLAGS_9._ELECTRICAL_RED_FLAGS_10._PLUMBING_RED_FLAGS_11._ROOF_EXTERIOR_RED_FLAGS_12._RENOVATION_ROI_QUICK_CHECK_13._PROPERTY_COMPARISON_WORKSHEET.png?v=1776638750
   Price: $29.00 CAD
 - [Smart Home Buyer Bundle: Two Essential Toolkits for Canadian Buyers](https://cheetals.com/products/smart-home-buyer-bundle): Get the Canadian Homebuyer Toolkit + Due-Diligence Toolkit in one bundle. Avoid costly mistakes and buy with confidence. Instant PDF download.
-  Updated: 2026-09-16T21:14:01Z
+  Updated: 2026-12-16T15:46:26Z
   Vendor: Cheetals
   Product Type: Digital Guide
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0729/4002/8196/files/complete-Canadian-home-buyer-bundle-toolkit.png?v=1776820686
   Price: $39.00 CAD
 - [The Passive Income Solution Toolkit | Cheetals](https://cheetals.com/products/the-passive-income-solution-toolkit): Get instant access to the Passive Income Solution Toolkit — your step-by-step guide to building wealth, launching income streams, and achieving financial freedom.
-  Updated: 2026-09-15T20:55:23Z
+  Updated: 2026-12-16T15:46:26Z
   Vendor: Cheetals
   Product Type: Digital Guide
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0729/4002/8196/files/Copyof8.MAJORSTRUCTURALREDFLAGS9.ELECTRICALREDFLAGS10.PLUMBINGREDFLAGS11.ROOFEXTERIORREDFLAGS12.RENOVATIONROIQUICKCHECK13.PROPERTYCOMPARISONWORKSHEET.png?v=1788223981
   Price: $27.00 CAD
 - [Rental Property  Analyzer – ROI, Cash Flow & Cap Rate Calculator](https://cheetals.com/products/rental-property--analyzer): Analyze any rental property  in minutes. Calculate ROI, cash flow, cap rate & more. Stop guessing — start investing smarter. Instant digital download.
-  Updated: 2026-09-16T21:28:05Z
+  Updated: 2026-12-16T15:46:27Z
   Vendor: Cheetals
   Product Type: Digital Download
   Availability: Available
@@ -49,13 +49,13 @@
 ## Collections
 
 - [Home page](https://cheetals.com/collections/frontpage)
-  Updated: 2026-09-01T01:16:16Z
+  Updated: 2026-12-16T15:46:25Z
   Total Products: 4
 - [Real Estate](https://cheetals.com/collections/first-time-home-buyer): Practical home buying guides built for first-time buyers in Canada. Step-by-step toolkits to help you avoid costly mistakes, evaluate properties, and buy with confidence.
-  Updated: 2026-09-15T21:04:18Z
+  Updated: 2026-12-16T15:46:26Z
   Total Products: 4
 - [Money Tools](https://cheetals.com/collections/money-tools): Browse Cheetals Money Tools collection — digital toolkits, passive income guides, and business blueprints to help you build wealth and achieve financial freedom.
-  Updated: 2026-09-01T02:25:44Z
+  Updated: 2026-12-16T15:46:26Z
   Total Products: 1
 
 ## Blogs
@@ -189,6 +189,14 @@
     Updated: 2026-12-15T12:00:47Z
     Author: CHEETALS
     Tags: buyer strategies, first-time home buyers, home buyer due-diligence, income, ,  returns, maximize property investments, passive income, property trends, real estate
+  - [The Critical Role of Title Searches in Home Buyer Due-Diligence.](https://cheetals.com/blogs/news/the-critical-role-of-title-searches-in-home-buyer-due-diligence): The Critical Role of Title Searches in Home Buyer Due-Diligence.
+    Updated: 2026-12-17T12:00:50Z
+    Author: CHEETALS
+    Tags: due diligence process, finance, first time home buyers, home buyer due-diligence, home buyers, importance of title searches, passive income, property, real estate, title search
+  - [Unlocking the Potential of Passive Income through Real Estate](https://cheetals.com/blogs/news/unlocking-the-potential-of-passive-income-through-real-estate): Unlocking the Potential of Passive Income through Real Estate
+    Updated: 2026-12-22T12:00:46Z
+    Author: CHEETALS
+    Tags: cash flow, earn money from rental properties, first time home buyers, generate income through real estate, home buyer due-diligence, income, , passive income, property management, real estate
 
 ## Store Pages
 
