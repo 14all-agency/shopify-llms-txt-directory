@@ -6,12 +6,12 @@
 - Timezone: Asia/Phnom_Penh
 - Created At: 2025-12-30T03:37:42Z
 - Contact Email: franceajluxe@gmail.com
-- Updated At: 2026-12-16T00:41:58.081Z
+- Updated At: 2026-12-23T00:43:38.070Z
 
 ## Products
 
 - [Legging Push-Up Femme Sans Coutures | Sport, Yoga, S à 3XL](https://ajeuro.com/products/legging-femme-push-up-sans-coutures-sport-yoga): Legging push-up femme sans coutures, extensible et doux, pour gym, yoga et course. Du S au 3XL, 8 couleurs. Livraison offerte dès 30 €. Retours sous 30 jours.
-  Updated: 2026-12-03T07:14:38Z
+  Updated: 2026-12-16T18:40:18Z
   Vendor: Company of Animals
   Product Type: Electronics, Mobile communication and ac
   Availability: Available
@@ -171,7 +171,7 @@
     Availability: Not Available
     Price: 26,49 € EUR
 - [Lunettes Connectées avec Caméra et IA | Traduction en Direct](https://ajeuro.com/products/lunettes-connectees-bluetooth-ia-camera-traduction): Lunettes connectées Bluetooth avec caméra, assistant vocal IA et traduction en temps réel. Verres solaires ou anti-lumière bleue. Livraison offerte dès 30 €.
-  Updated: 2026-12-03T06:52:08Z
+  Updated: 2026-12-16T18:40:19Z
   Vendor: Company of Animals
   Product Type: Electronics, Mobile communication and ac
   Availability: Available
@@ -185,7 +185,7 @@
     Image: https://cdn.shopify.com/s/files/1/0736/6311/9552/files/lunettes-intelligentes-bluetooth-ia-noires.jpg?v=1796280619
     Price: 59,00 € EUR
 - [Gilet Rafraîchissant Chien — Légère S–2XL Bleu Foncé | AJ Euro](https://ajeuro.com/products/gilet-rafraichissant-chien-leger-ete-s-2xl-bleu-fonce-arc-en-ciel): Gilet d'été léger et respirant pour chien en bleu foncé et arc-en-ciel. Tailles S à 2XL. Facile à enfiler. Livré en France.
-  Updated: 2026-12-03T06:37:59Z
+  Updated: 2026-12-16T18:40:20Z
   Vendor: Company of Animals
   Product Type: Electronics, Mobile communication and ac
   Availability: Available
@@ -231,14 +231,14 @@
     Image: https://cdn.shopify.com/s/files/1/0736/6311/9552/files/gilet-rafraichissant-chien-arc-en-ciel.jpg?v=1796279820
     Price: 24,00 € EUR
 - [Traceur GPS Chien en Temps Réel | Balise GPS Anti-Perte](https://ajeuro.com/products/traceur-gps-chien-temps-reel-balise-anti-perte): Traceur GPS pour chien en temps réel avec zone de sécurité, alarme sonore et lumineuse et QR code. Étanche IP67. Abonnement requis. Livraison offerte dès 30 €.
-  Updated: 2026-12-03T06:15:43Z
+  Updated: 2026-12-16T18:40:21Z
   Vendor: Company of Animals
   Product Type: Electronics, Mobile communication and ac
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0736/6311/9552/files/traceur-gps-chien-chat-localisation-application-mobile.jpg?v=1796278430
   Price: 19,99 € EUR
 - [Sweat Chauffant Homme à Capuche | Hoodie Chauffant USB](https://ajeuro.com/products/sweat-chauffant-homme-capuche-usb-double-polaire): Sweat chauffant homme à capuche, chauffage USB et doublure polaire pour l'hiver. Du S au 5XL, gris, noir, bordeaux ou bleu marine. Livraison offerte dès 30 €.
-  Updated: 2026-12-03T06:12:43Z
+  Updated: 2026-12-16T18:40:21Z
   Vendor: Company of Animals
   Product Type: Electronics, Mobile communication and ac
   Availability: Available
@@ -372,7 +372,7 @@
     Image: https://cdn.shopify.com/s/files/1/0736/6311/9552/files/sweat-capuche-chauffant-electrique-bordeaux.jpg?v=1796278350
     Price: 40,99 € EUR
 - [Bague Connectée R6 — Sommeil Fréquence Cardiaque Étanche | AJ Euro](https://ajeuro.com/products/bague-connectee-r6-suivi-sommeil-frequence-cardiaque-podometre-etanche): Bague connectée R6 avec suivi sommeil, fréquence cardiaque, SpO2 et podomètre. Étanche, tailles 8–12. Livré en France.
-  Updated: 2026-12-03T04:57:21Z
+  Updated: 2026-12-16T18:40:21Z
   Vendor: Company of Animals
   Product Type: Electronics, Mobile communication and ac
   Availability: Available
@@ -438,7 +438,7 @@
     Image: https://cdn.shopify.com/s/files/1/0736/6311/9552/files/bague-connectee-r6-argentee-capteurs-interieurs.jpg?v=1796273812
     Price: 28,00 € EUR
 - [Biberon Mains Libres Bébé 150ml — Rose & Bleu Tétine Souple | AJ Euro](https://ajeuro.com/products/biberon-mains-libres-bebe-150ml-rose-bleu-tetine-souple): Biberon mains libres 150ml pour bébé. Forme droite, tétine souple, disponible en rose et bleu. Livré en France.
-  Updated: 2026-12-03T04:41:03Z
+  Updated: 2026-12-16T18:40:22Z
   Vendor: Company of Animals
   Product Type: Electronics, Mobile communication and ac
   Availability: Available
@@ -452,7 +452,7 @@
     Image: https://cdn.shopify.com/s/files/1/0736/6311/9552/files/biberon-bebe-motif-rouge-tube-tetine.jpg?v=1796272838
     Price: 17,99 € EUR
 - [Épilateur Cristal — Épilation Indolore Réutilisable Corps | AJ Euro](https://ajeuro.com/products/epilateur-cristal-reutilisable-epilation-indolore-corps-jambes): Épilateur cristal nano-verre réutilisable pour épilation indolore. Sans douleur, sans produits chimiques. Vert, violet ou noir. Livré en France.
-  Updated: 2026-12-03T04:37:41Z
+  Updated: 2026-12-16T18:40:23Z
   Vendor: Company of Animals
   Product Type: Electronics, Mobile communication and ac
   Availability: Available
@@ -478,14 +478,14 @@
     Image: https://cdn.shopify.com/s/files/1/0736/6311/9552/files/gomme-epilatoire-cristal-blanche-vue-produit.jpg?v=1796272660
     Price: 19,99 € EUR
 - [Appareil Gua Sha Luminothérapie Rouge & Bleu — Soin Cou Anti-Rides | AJ Euro](https://ajeuro.com/products/appareil-gua-sha-luminotherapie-rouge-bleu-soin-cou-anti-rides): Appareil Gua Sha avec luminothérapie rouge et bleue pour soin cou et visage. Anti-rides, régénération cutanée à domicile. Livré en France.
-  Updated: 2026-12-03T04:34:49Z
+  Updated: 2026-12-16T18:40:23Z
   Vendor: Company of Animals
   Product Type: Electronics, Mobile communication and ac
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0736/6311/9552/files/appareil-gua-sha-visage-chaud-froid-lumiere-led.png?v=1796272386
   Price: 34,00 € EUR
 - [Fer à Lisser et Boucler 3-en-1 Démontable 55W — Rose & Gris | AJ Euro](https://ajeuro.com/products/fer-lisser-boucler-3-en-1-demontable-protection-capillaire-55w): Fer à coiffer 3-en-1 démontable pour lisser, boucler et onduler. 55W, protection capillaire, disponible en rose et gris. Livré en France.
-  Updated: 2026-12-03T04:31:57Z
+  Updated: 2026-12-16T18:40:23Z
   Vendor: Company of Animals
   Product Type: Electronics, Mobile communication and ac
   Availability: Available
@@ -507,7 +507,7 @@
     Image: https://cdn.shopify.com/s/files/1/0736/6311/9552/files/brosse-lissante-electrique-rose-affichage-numerique.jpg?v=1796272270
     Price: 34,99 € EUR
 - [Lisseur Boucleur 2 en 1 Ions Négatifs | Fer à Lisser](https://ajeuro.com/products/lisseur-boucleur-2-en-1-ions-negatifs-fer-a-lisser): Lisseur et boucleur 2 en 1 à ions négatifs pour lisser, onduler ou boucler. Compact et léger, en noir, rose, violet ou doré. Livraison offerte dès 30 €.
-  Updated: 2026-12-03T04:29:29Z
+  Updated: 2026-12-16T18:40:24Z
   Vendor: Company of Animals
   Product Type: Electronics, Mobile communication and ac
   Availability: Available
@@ -525,7 +525,7 @@
     Image: https://cdn.shopify.com/s/files/1/0736/6311/9552/files/mini-lisseur-cheveux-violet-peigne-chauffant.jpg?v=1796272148
     Price: 24,00 € EUR
 - [Sorbetière Électrique 500 ml | Machine à Glace Maison](https://ajeuro.com/products/household-electric-ice-cream-maker): Sorbetière électrique 500 ml pour glaces, sorbets et frozen yogurt maison. Compacte, sécurité anti-surchauffe, pêche ou bleu clair. Livraison offerte dès 30 €.
-  Updated: 2026-12-03T04:26:56Z
+  Updated: 2026-12-16T18:40:24Z
   Vendor: Company of Animals
   Product Type: Electronics, Mobile communication and ac
   Availability: Available
@@ -539,7 +539,7 @@
     Image: https://cdn.shopify.com/s/files/1/0736/6311/9552/files/mini-sorbetiere-electrique-rose-vue-laterale.jpg?v=1796272005
     Price: 54,99 € EUR
 - [Distributeur d'Eau Chaude Instantané 2000W — Bureau | AJ Euro](https://ajeuro.com/products/distributeur-eau-chaude-instantane-bureau-2000w-portable): Distributeur d'eau chaude instantané de bureau 2000W, portable pour la maison. Commandes mécaniques, 220V, coloris jaune crème ou beige. Livré en France.
-  Updated: 2026-12-10T02:05:26Z
+  Updated: 2026-12-16T18:40:24Z
   Vendor: Company of Animals
   Product Type: Electronics, Mobile communication and ac
   Availability: Available
@@ -551,7 +551,7 @@
     Availability: Available
     Price: 39,99 € EUR
 - [Vidéoprojecteur Android M300 MAX avec 2 manettes sans fil : films, str](https://ajeuro.com/products/videoprojecteur-android-m300-max-2-manettes-720p): Vidéoprojecteur Android M300 MAX avec 2 manettes sans fil : films, streaming et jeux jusqu'à 150 pouces, résolution 720p, 35W. Livré en France.
-  Updated: 2026-12-14T18:02:39Z
+  Updated: 2026-12-16T18:40:25Z
   Vendor: Company of Animals
   Product Type: Electronics, Mobile communication and ac
   Availability: Available
@@ -574,37 +574,37 @@
 ## Collections
 
 - [Page d’accueil](https://ajeuro.com/collections/frontpage): Bienvenue chez AJ Euro, votre boutique européenne en ligne de référence pour des produits de qualité adaptés à tous les aspects de votre quotidien. De l’électronique grand public et des équipements audio aux accessoires pour animaux, articles pour la maison, ustensiles de cuisine, produits de beauté, équipements de sport et accessoires de mode, vous trouverez tout ce dont vous avez besoin au même endroit. Nous livrons nos clients en France et au Royaume-Uni, avec tous les prix affichés en euros et une livraison simple directement à votre domicile. Notre catalogue de plus de 300 produits est régulièrement enrichi de nouveautés dans toutes les catégories, afin que vous ayez toujours quelque chose de nouveau à découvrir. Chez AJ Euro, nous pensons que les produits du quotidien doivent être fiables, abordables et faciles à trouver. Chaque achat bénéficie d’une politique de retour de 30 jours, avec des informations de livraison claires dès le départ, car les achats en ligne doivent rester simples et sans stress. Découvrez nos produits vedettes ci-dessous ou explorez nos collections pour trouver exactement ce que vous recherchez.
-  Updated: 2026-12-03T06:42:34Z
+  Updated: 2026-12-16T18:39:56Z
   Total Products: 21
 - [Électronique](https://ajeuro.com/collections/electronics): Shop electronics at AJ Euro — mini projectors, wireless chargers, security cameras, bamboo keyboards and more. Ships to France and the UK. EUR pricing.
-  Updated: 2026-12-14T03:24:39Z
+  Updated: 2026-12-16T18:39:56Z
   Total Products: 24
 - [Audio](https://ajeuro.com/collections/audio): Shop Bluetooth speakers, TWS earbuds, over-ear headphones, bone conduction headsets and microphones at AJ Euro. Ships to France and the UK.
-  Updated: 2026-12-03T06:52:47Z
+  Updated: 2026-12-16T18:39:57Z
   Total Products: 18
 - [Maison et quotidien](https://ajeuro.com/collections/home-living): Shop home gadgets at AJ Euro — humidifiers, galaxy projectors, robot vacuums, mosquito killers, fans and more. Ships to France and the UK. EUR pricing.
-  Updated: 2026-12-03T07:19:57Z
+  Updated: 2026-12-16T18:39:57Z
   Total Products: 7
 - [Cuisine](https://ajeuro.com/collections/kitchen): Shop kitchen gadgets at AJ Euro — portable blenders, self-stirring mugs, insulated tumblers, glass tea bottles and storage tools. Ships to France and the UK.
-  Updated: 2026-12-03T07:19:57Z
+  Updated: 2026-12-16T18:39:57Z
   Total Products: 1
 - [Beauté et soins](https://ajeuro.com/collections/beauty-care): Shop beauty tools at AJ Euro — cordless hair straighteners, ionic dryers, IPL hair removal, scalp massagers and wellness devices. Ships to France and the UK.
-  Updated: 2026-12-03T07:23:58Z
+  Updated: 2026-12-16T18:39:57Z
   Total Products: 11
 - [Accessoires pour animaux](https://ajeuro.com/collections/pet-supplies): Shop pet supplies at AJ Euro — automatic feeders, slow feeder bowls, grooming brushes, pet beds and lint rollers for cats and dogs. Ships to France and the UK.
-  Updated: 2026-07-10T04:41:38Z
+  Updated: 2026-12-16T18:39:57Z
   Total Products: 2
 - [Sports](https://ajeuro.com/collections/sports): Shop sports at AJ Euro — padel rackets, pickleball paddles, knee supports, ankle braces and cycling accessories. Ships to France and the UK.
-  Updated: 2026-12-03T07:11:18Z
+  Updated: 2026-12-16T18:39:57Z
   Total Products: 8
 - [Mode](https://ajeuro.com/collections/fashion): Shop fashion at AJ Euro — layered anklets, women's shirts, Bluetooth headbands and cosy slippers. Everyday style for France and the UK. EUR pricing.
-  Updated: 2026-12-03T07:11:18Z
+  Updated: 2026-12-16T18:39:57Z
   Total Products: 0
 - [](https://ajeuro.com/collections/): At AJ Euro, we believe great products should be accessible to everyone. Our Deals collection brings together the best current offers across all our categories — electronics, pet supplies, home goods, beauty, sports, and fashion — all in one place, updated regularly so you never miss a saving. Whether you're hunting for a discounted Bluetooth speaker, a reduced-price pet accessory, or a fashion essential at a lower cost, our deals page is the first place to look. All prices are displayed in Euros, with delivery available to France and the United Kingdom. Deals are updated frequently and stock is limited, so we recommend checking back often. Every discounted product still comes with AJ Euro's standard 30-day return policy and the same quality assurance as our full-price range. Browse all current deals below and grab your favourites before they  out.
-  Updated: 2026-06-25T06:52:30Z
+  Updated: 2026-12-16T18:39:57Z
   Total Products: 0
 - [home, electronics, neck fan, usb fan, wearable fan, brushless fan, portable fan, personal fan, outdoor fan, summer fan](https://ajeuro.com/collections/home-electronics-neck-fan-usb-fan-wearable-fan-brushless-fan-portable-fan-personal-fan-outdoor-fan-summer-fan)
-  Updated: 2026-06-25T06:52:30Z
+  Updated: 2026-12-16T18:39:57Z
   Total Products: 0
 
 ## Store Pages
