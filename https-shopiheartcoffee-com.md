@@ -6,33 +6,33 @@
 - Timezone: America/Chicago
 - Created At: 2026-11-03T20:31:49Z
 - Contact Email: sapientcapitalventures@gmail.com
-- Updated At: 2026-12-17T00:17:40.323Z
+- Updated At: 2026-12-24T00:18:13.453Z
 
 ## Products
 
 - [Best Sellers Sample Pack: 6Bean, Cowboy, Breakfast, Peru, Mexico, Bali](https://shopiheartcoffee.com/products/best-sellers-sample-pack-6bean-cowboy-breakfast-peru-mexico-bali): Sample our best  coffees in 2oz packs. 6Bean Blend Roast: Dark Roast House Blend. Great for Espresso meticulous blend of coffee from around the world Cowboy Blend Roast:Dark & Medium Blend With both Dark and Medium roasted coffee. Cocoa, caramel, & vanilla tones Breakfast Blend Roast: Medium House Breakfast Blend. Smooth blend of coffee from South America Peru Single Origin Roast: Medium Tasting Profile: Salted caramel, silky sweet, citrus Grower: Cooperativa Agricola de Servicisios Norandino Variety: Caturra, Bourpon, Catuai, Pache, & Catimor Region: Piura, Amazonas, Peru Altitude: 1100-1700 M Soil Type: Clay Minerals Process: Gully washed and dried in the sun. Mexico Single Origin Roast: Medium Tasting Profile: Chocolate, cinnamon, green apple.Grower: Coffee growers from Chiapas and OaxacaVariety: Typica, Criollo, Bourbon, Mundo Novo, CaturraRegion: Chipias and Oaxaca, MexicoAltitude: 900-1000 MSoil Type: Clay MineralsProcess: Fully washed and sun dried. Bali Single Origin Roast: Med-dark Tasting Profile: Dark chocolate, molasses, brown sugar Grower: Smallholder farmers from Kintamani Variety: Bourbon, Typica, Catimor Region: Kintamani, Bali, Indonesia Altitude: 1200-1600 M Soil Type: Volcanic Loam Process: Hand picked, wet-hulled and dried on raised beds.
-  Updated: 2026-11-28T15:12:40Z
+  Updated: 2026-12-17T11:37:14Z
   Vendor: I Heart Coffee
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0797/0478/5087/files/label2_on_bag.jpg?v=1795118031
   Price: $24.99 USD
 - [Flavored Coffees Sample Pack](https://shopiheartcoffee.com/products/flavored-coffees-sample-pack): Sample our flavored coffees in 2oz packs. 6 packs total French Vanilla Roast: MediumThis rich and creamy vanilla coffee is well rounded and smooth. The silky flavors blend perfectly with this small batch roasted coffee. All of our flavored coffees start as specialty grade single origin coffee roasted in small batches to a smooth medium. Each order is then carefully flavored with high quality flavoring oils while still warm. Hazelnut Roast: MediumNutty flavors blended seamlessly with Brazilian coffee to create a perfect hazelnut in your cup. All of our flavored coffees start as specialty grade single origin coffee roasted in small batches to a smooth medium. Each order is then carefully flavored with high quality flavoring oils while still warm. Cinnabun Roast: MediumAll of the cinnamon roll flavor without the calories. This coffee has no added sugar or calories but does have all the great taste of your favorite iced cinnamon roll. All of our flavored coffees start as specialty grade single origin coffee roasted in small batches to a smooth medium. Each order is then carefully flavored with high quality flavoring oils while still warm. CaramelRoast: MediumThe all natural sweet buttery caramel flavor on this medium roasted coffee is fantastic alone or as the base for your blended drinks. All of our flavored coffees start as specialty grade single origin coffee roasted in small batches to a smooth medium. Each order is then carefully flavored with high quality flavoring oils while still warm. Mocha Roast: MediumThis all natural flavored coffee has a rich chocolate decadence gently infused into a medium roast specialty grade arabica bean. All of our flavored coffees start as specialty grade single origin coffee roasted in small batches to a smooth medium. Each order is then carefully flavored with high quality flavoring oils while still warm. Cinnamon Hazelnut Roast: MediumThe combination of cinnamon and hazelnut pair perfectly with this medium roast coffee for a smooth, mellow cup of delight. All of our flavored coffees start as specialty grade single origin coffee roasted in small batches to a smooth medium. Each order is then carefully flavored with high quality flavoring oils while still warm. *Natural Flavoring for these products
-  Updated: 2026-11-28T15:12:42Z
+  Updated: 2026-12-17T11:37:14Z
   Vendor: I Heart Coffee
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0797/0478/5087/files/label2_on_bag_354f5663-1929-4a31-bdef-e0a368090694.jpg?v=1795118038
   Price: $24.99 USD
 - [Single Origin Favorites Sample Pack](https://shopiheartcoffee.com/products/single-origin-favorites-sample-pack): Sample our most popular single origin coffees in 2oz packs. 6 packs total Brazil Santos Roast: MediumTasting Profile: Elegant, smooth cup with cocoa notes.Grower: Fazenda Santa Barbara, Sao Francisco, Santo AntonioVariety: Catuai and Mundo NovoRegion:Parana and Sao Paulo BrazilAltitude: 750-1050 MSoil Type: Volcanic LoamProcess: Pulped natural and dried in the Sun Colombia Roast: MediumTasting Profile: Dried orange, berry, chocolateGrower: Smallholder farmers from MedellinVariety: Castillo, Caturra, Colombia, & TypicaRegion: Medellin, Antioquia, ColombiaAltitude: 1300-1500 MSoil Type: Volcanic LoamProcess: Fully washed and dried in solar dryers to protect the coffee from rain. Costa Rica Roast: MediumTasting Profile: Sweet apple, raisin, honeyGrower: Micro farms in AlajuelaVariety: Caturra & CatuaiRegion: Alajuela, Costa RicaAltitude: 1300-1445 MSoil Type: Volcanic LoamProcess: Eco-pulped and dried in the sun. EthiopiaRoast: Med-lightTasting Profile: Milk chocolate, fruity, caramelGrower: Smallholder farmers from thee Sidama zone.Variety: Indigenous Heirloom CultivarsRegion: Sidama Zone, EthiopiaAltitude: 1700-1900 MSoil Type: NitisolsProcess: Full natural, sorted by hand. Dried on raised beds. Honduras Roast: Medium-darkTasting Profile: Caramel, spice, brown sugar.Grower: 1500 grower/members from Cafe Organics MarcalaVariety: Bourbon, Catuai, Caturra, Lempira, & TypicaRegion: Marcala, La Paz, HondurasAltitude: 1300-1700 MSoil Type: Clay MineralsProcess: Fully washed and sun dried. Tanzania Roast: Medium-lightTasting Profile: Pear, floral, jasmine, strawberry.Grower: Small cooperative farmers in the Mbeya areaVariety: Bourbon & KentRegion: Mbeya Region of TanzaniaAltitude: 1200-1900 MSoil Type: Clay MineralsProcess: Fully washed and dried on raised beds
-  Updated: 2026-11-28T15:12:43Z
+  Updated: 2026-12-17T11:37:14Z
   Vendor: I Heart Coffee
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0797/0478/5087/files/label2_on_bag_3fcad1e3-c9a1-4b2f-952d-2a1511e65d8f.jpg?v=1795118044
   Price: $24.99 USD
 - [French Vanilla](https://shopiheartcoffee.com/products/french-vanilla): Roast: Medium This rich and creamy vanilla coffee is well rounded and smooth. The silky flavors blend perfectly with this small batch roasted coffee. All of our flavored coffees start as specialty grade single origin coffee roasted in small batches to a smooth medium. Each order is then carefully flavored with high quality flavoring oils while still warm. *Natural Flavoring
-  Updated: 2026-11-28T15:11:54Z
+  Updated: 2026-12-17T11:37:14Z
   Vendor: I Heart Coffee
   Product Type: 
   Availability: Available
@@ -98,7 +98,7 @@
     Availability: Available
     Price: $199.99 USD
 - [Hazelnut](https://shopiheartcoffee.com/products/hazelnut): Roast: Medium Nutty flavors blended seamlessly with Brazilian coffee to create a perfect hazelnut in your cup. All of our flavored coffees start as specialty grade single origin coffee roasted in small batches to a smooth medium. Each order is then carefully flavored with high quality flavoring oils while still warm. *Natural Flavoring
-  Updated: 2026-11-28T15:11:54Z
+  Updated: 2026-12-17T11:37:14Z
   Vendor: I Heart Coffee
   Product Type: 
   Availability: Available
@@ -164,7 +164,7 @@
     Availability: Available
     Price: $199.99 USD
 - [Mexican Chocolate](https://shopiheartcoffee.com/products/mexican-chocolate): Roast: Medium This smooth coffee has hints of chocolate, cinnamon and vanilla. Delicious on it’s own or exceptional as an after dinner cordial with the Tequila or Kahlua. All of our flavored coffees start as specialty grade single origin coffee roasted in small batches to a smooth medium. Each order is then carefully flavored with high quality flavoring oils while still warm. *Natural Flavoring
-  Updated: 2026-11-28T15:11:54Z
+  Updated: 2026-12-17T11:37:15Z
   Vendor: I Heart Coffee
   Product Type: 
   Availability: Available
@@ -230,7 +230,7 @@
     Availability: Available
     Price: $199.99 USD
 - [Cinnabun](https://shopiheartcoffee.com/products/cinnabun): Roast: Medium All of the cinnamon roll flavor without the calories. This coffee has no added sugar or calories but does have all the great taste of your favorite iced cinnamon roll. All of our flavored coffees start as specialty grade single origin coffee roasted in small batches to a smooth medium. Each order is then carefully flavored with high quality flavoring oils while still warm. *Natural Flavoring
-  Updated: 2026-11-28T15:11:54Z
+  Updated: 2026-12-17T11:37:15Z
   Vendor: I Heart Coffee
   Product Type: 
   Availability: Available
@@ -296,7 +296,7 @@
     Availability: Available
     Price: $199.99 USD
 - [Cinnamon Hazelnut](https://shopiheartcoffee.com/products/cinnamon-hazelnut): Roast: Medium The combination of cinnamon and hazelnut pair perfectly with this medium roast coffee for a smooth, mellow cup of delight. All of our flavored coffees start as specialty grade single origin coffee roasted in small batches to a smooth medium. Each order is then carefully flavored with high quality flavoring oils while still warm. *Natural Flavoring
-  Updated: 2026-11-28T15:11:54Z
+  Updated: 2026-12-17T11:37:15Z
   Vendor: I Heart Coffee
   Product Type: 
   Availability: Available
@@ -362,7 +362,7 @@
     Availability: Available
     Price: $199.99 USD
 - [Caramel](https://shopiheartcoffee.com/products/caramel): Roast: Medium The all natural sweet buttery caramel flavor on this medium roasted coffee is fantastic alone or as the base for your blended drinks. All of our flavored coffees start as specialty grade single origin coffee roasted in small batches to a smooth medium. Each order is then carefully flavored with high quality flavoring oils while still warm. *All Natural Flavoring
-  Updated: 2026-12-09T13:55:37Z
+  Updated: 2026-12-17T11:37:15Z
   Vendor: I Heart Coffee
   Product Type: 
   Availability: Available
@@ -428,7 +428,7 @@
     Availability: Available
     Price: $199.99 USD
 - [Pumpkin Spice](https://shopiheartcoffee.com/products/pumpkin-spice): Roast: Medium This seasonal favorite is available year round. The all natural flavoring has hints of pumpkin, cinnamon and nutmeg combined with a deep medium roast arabica coffee. All of our flavored coffees start as specialty grade single origin coffee roasted in small batches to a smooth measdfdium. Each order is then carefully flavored with high quality flavoring oils while still warm. *All Natural Flavoring
-  Updated: 2026-11-28T15:12:08Z
+  Updated: 2026-12-17T11:37:15Z
   Vendor: I Heart Coffee
   Product Type: 
   Availability: Available
@@ -494,7 +494,7 @@
     Availability: Available
     Price: $199.99 USD
 - [Mocha](https://shopiheartcoffee.com/products/mocha): Roast: Medium This all natural flavored coffee has a rich chocolate decadence gently infused into a medium roast specialty grade arabica bean. All of our flavored coffees start as specialty grade single origin coffee roasted in small batches to a smooth medium. Each order is then carefully flavored with high quality flavoring oils while still warm. *All Natural Flavoring
-  Updated: 2026-11-28T15:12:08Z
+  Updated: 2026-12-17T11:37:15Z
   Vendor: I Heart Coffee
   Product Type: 
   Availability: Available
@@ -560,7 +560,7 @@
     Availability: Available
     Price: $199.99 USD
 - [Smores](https://shopiheartcoffee.com/products/smores): A blend of single origin coffee, lightly flavored with natural flavorings
-  Updated: 2026-11-28T15:12:08Z
+  Updated: 2026-12-17T11:37:16Z
   Vendor: I Heart Coffee
   Product Type: 
   Availability: Available
@@ -614,7 +614,7 @@
     Availability: Available
     Price: $94.99 USD
 - [Italian Roast](https://shopiheartcoffee.com/products/italian-roast): Our darkest roast. Slow roasted blend of specialty grade Arabica/Robusta.
-  Updated: 2026-11-28T15:12:08Z
+  Updated: 2026-12-17T11:37:16Z
   Vendor: I Heart Coffee
   Product Type: 
   Availability: Available
@@ -671,14 +671,14 @@
     Availability: Available
     Price: $94.99 USD
 - [60 Pack Single Serve Coffee Capsules](https://shopiheartcoffee.com/products/60-pack-single-serve-coffee-capsules): A premium blend single serve coffee we call 'Original Roast'. This is our signature blend of premium gourmet coffees that make a rich, delicious cup. Each coffee capsule is sealed with no oxygen inside (no air) so the coffee stays fresh. An improved filter design stops coffee from shooting right through the middle, absorbing more grounds for a lively cup, without slowing down the brew time.
-  Updated: 2026-11-28T15:12:08Z
+  Updated: 2026-12-17T11:37:16Z
   Vendor: I Heart Coffee
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0797/0478/5087/files/LABEL2_12oz_on_bag_6c0f28d1-0b9f-4403-b342-84edf88835ef.jpg?v=1795118193
   Price: $64.99 USD
 - [Cold Brew Coffee](https://shopiheartcoffee.com/products/cold-brew-coffee): Perfect Cold Brew Coffee, every time. This unique blend makes the perfect, most satisfying cup. Specifically blended for cold brew coffee. Contains no additives, nothing artificial, just 100% coffee. Cold brew coffee is a dark French roast and the grounds are very coarse.
-  Updated: 2026-11-28T15:12:08Z
+  Updated: 2026-12-17T11:37:16Z
   Vendor: I Heart Coffee
   Product Type: 
   Availability: Available
@@ -696,7 +696,7 @@
     Availability: Available
     Price: $94.99 USD
 - [6 Bean Blend](https://shopiheartcoffee.com/products/6-bean-blend): Roast: Dark Roast House Blend. Great for Espresso meticulous blend of coffee from around the world
-  Updated: 2026-11-28T15:12:08Z
+  Updated: 2026-12-17T11:37:16Z
   Vendor: I Heart Coffee
   Product Type: 
   Availability: Available
@@ -768,7 +768,7 @@
     Availability: Available
     Price: $199.99 USD
 - [Breakfast Blend](https://shopiheartcoffee.com/products/breakfast-blend): Roast: Medium House Breakfast Blend. Smooth blend of coffee from South America
-  Updated: 2026-11-28T15:12:08Z
+  Updated: 2026-12-17T11:37:17Z
   Vendor: I Heart Coffee
   Product Type: 
   Availability: Available
@@ -840,7 +840,7 @@
     Availability: Available
     Price: $199.99 USD
 - [Breakfast Blend +](https://shopiheartcoffee.com/products/breakfast-blend-1): Roast: Medium House Breakfast Blend Plus Robusta for Extra Caffeine
-  Updated: 2026-11-28T15:12:08Z
+  Updated: 2026-12-17T11:37:17Z
   Vendor: I Heart Coffee
   Product Type: 
   Availability: Available
@@ -906,7 +906,7 @@
     Availability: Available
     Price: $199.99 USD
 - [Latin American Blend](https://shopiheartcoffee.com/products/latin-american-blend): A medium-dark roast of select Latin American coffees perfectly blended for full flavor, offering nutty hints with mild fruity tones and a gentle cocoa aftertaste. Shade grown in the Central American rain forests and in volcanic soil near the Amazon rain forest, these blended coffees make a rich, delicious cup. Environmentally friendly washed processing and full sun dried for up to 7 days.
-  Updated: 2026-11-28T15:12:08Z
+  Updated: 2026-12-17T11:37:17Z
   Vendor: I Heart Coffee
   Product Type: 
   Availability: Available
@@ -948,7 +948,7 @@
     Availability: Available
     Price: $94.99 USD
 - [Cowboy Blend](https://shopiheartcoffee.com/products/cowboy-blend): Roast: Dark & Medium Blend With both Dark and Medium roasted coffee. Cocoa, caramel, & vanilla tones
-  Updated: 2026-11-28T15:12:08Z
+  Updated: 2026-12-17T11:37:17Z
   Vendor: I Heart Coffee
   Product Type: 
   Availability: Available
@@ -1020,7 +1020,7 @@
     Availability: Available
     Price: $199.99 USD
 - [Asian Plateau Blend](https://shopiheartcoffee.com/products/asian-plateau-blend): A medium roast containing blended coffees of Southeast Asia offering herbal flavor notes and a heavy body. This coffee offers consistent flavor, a strong aroma and is best as a hot coffee drink. Grown under the full sun with washed processing that is environmentally friendly.
-  Updated: 2026-11-28T15:12:08Z
+  Updated: 2026-12-17T11:37:17Z
   Vendor: I Heart Coffee
   Product Type: 
   Availability: Available
@@ -1062,7 +1062,7 @@
     Availability: Available
     Price: $94.99 USD
 - [African Kahawa Blend](https://shopiheartcoffee.com/products/african-kahawa-blend): A very complex medium-dark roast of bright full flavor African grown coffees. Enjoy hints of toffee, caramel, chocolate, raisins, green apples, red fruits and even hints of cherries and black currant with a soft floral finish. Coffee cherries are often processed by hand at the home of the farmers after being hand picked. Quality standards are high and farmers adhere to these strict standards with environmentally friendly processing, washing the beans and leaving in the sun to dry, then hand sorting and packaging.
-  Updated: 2026-11-28T15:12:08Z
+  Updated: 2026-12-17T11:37:18Z
   Vendor: I Heart Coffee
   Product Type: 
   Availability: Available
@@ -1104,7 +1104,7 @@
     Availability: Available
     Price: $94.99 USD
 - [House Blend](https://shopiheartcoffee.com/products/house-blend): A medium roast blend of select coffees from Central and South America that is smooth, clean and consistent for a flavorful cup every time. Features a medium body with tasting notes that include nutty, sweet chocolate, mild citrus and a clean bright finish. These blended coffees are both natural/dry processed and wet mill washed/sun dried. These techniques are friendly to the environment, the rain forests and the living creatures of the high elevation mountains where these coffees are grown.
-  Updated: 2026-11-28T15:12:08Z
+  Updated: 2026-12-17T11:37:18Z
   Vendor: I Heart Coffee
   Product Type: 
   Availability: Available
@@ -1146,7 +1146,7 @@
     Availability: Available
     Price: $94.99 USD
 - [Breakfast Blend](https://shopiheartcoffee.com/products/breakfast-blend-2): A lightly roasted blend of South American coffees that are perfect as an early sunrise roast. Tasting notes include walnuts, mild apple, slight raisin and toffee. Environmentally friendly washed processing and sun dried. This coffee is both partial sun and full sun grown at high mountain elevations.
-  Updated: 2026-11-28T15:12:08Z
+  Updated: 2026-12-17T11:37:18Z
   Vendor: I Heart Coffee
   Product Type: 
   Availability: Available
@@ -1188,7 +1188,7 @@
     Availability: Available
     Price: $94.99 USD
 - [Gourmet Donut Shop](https://shopiheartcoffee.com/products/gourmet-donut-shop): A light-medium roast coffee blend featuring coffees with tasting notes that include cocoa, caramel, toffee and mild fruits. A perfectly balanced morning coffee that offers a stronger flavor when compared to the lighter breakfast blends.
-  Updated: 2026-11-28T15:12:08Z
+  Updated: 2026-12-17T11:37:18Z
   Vendor: I Heart Coffee
   Product Type: 
   Availability: Available
@@ -1230,7 +1230,7 @@
     Availability: Available
     Price: $94.99 USD
 - [Holiday Blend](https://shopiheartcoffee.com/products/holiday-blend): Festive holiday blend from Brazil, Peru and India
-  Updated: 2026-11-28T15:12:08Z
+  Updated: 2026-12-17T11:37:18Z
   Vendor: I Heart Coffee
   Product Type: 
   Availability: Available
@@ -1287,7 +1287,7 @@
     Availability: Available
     Price: $94.99 USD
 - [Cold Brew Coffee](https://shopiheartcoffee.com/products/cold-brew-coffee-1): Medium Smooth chocolate, toffee and floral tones. Great for cold brew or nitro.
-  Updated: 2026-11-28T15:12:08Z
+  Updated: 2026-12-17T11:37:18Z
   Vendor: I Heart Coffee
   Product Type: 
   Availability: Available
@@ -1353,7 +1353,7 @@
     Availability: Available
     Price: $199.99 USD
 - [Max Caf Blend](https://shopiheartcoffee.com/products/max-caf-blend): High caffeine blend of coffee. Tanzania and India Robusta
-  Updated: 2026-11-28T15:12:08Z
+  Updated: 2026-12-17T11:37:19Z
   Vendor: I Heart Coffee
   Product Type: 
   Availability: Available
@@ -1419,7 +1419,7 @@
     Availability: Available
     Price: $199.99 USD
 - [Kopi Safari](https://shopiheartcoffee.com/products/kopi-safari): Post roast blend. lively and grounding,a perfect harmony of brightness and depth.
-  Updated: 2026-11-28T15:12:08Z
+  Updated: 2026-12-17T11:37:19Z
   Vendor: I Heart Coffee
   Product Type: 
   Availability: Available
@@ -1473,42 +1473,42 @@
     Availability: Available
     Price: $94.99 USD
 - [Instant Coffee](https://shopiheartcoffee.com/products/instant-coffee): 30 servings of instant coffee in a resealable pouch.
-  Updated: 2026-11-28T15:12:08Z
+  Updated: 2026-12-17T11:37:19Z
   Vendor: I Heart Coffee
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0797/0478/5087/files/label2_on_bag_1fb5fb43-1b79-428a-ba63-d42945564456.jpg?v=1795118343
   Price: $20.00 USD
 - [Coffee with Mushrooms Dark Roast](https://shopiheartcoffee.com/products/coffee-with-mushrooms-dark-roast): Specialty‑grade coffee infused with Lion’s Mane, Cordyceps, and Reishi mushrooms.
-  Updated: 2026-11-28T15:12:08Z
+  Updated: 2026-12-17T11:37:19Z
   Vendor: I Heart Coffee
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0797/0478/5087/files/label2_on_bag_cf1cbb4d-4c86-4ac9-b5e4-09736b8b74a2.jpg?v=1795118351
   Price: $20.99 USD
 - [Coffee with Mushrooms Medium Roast](https://shopiheartcoffee.com/products/coffee-with-mushrooms-medium-roast): Specialty‑grade coffee infused with Lion’s Mane, Cordyceps, and Reishi mushrooms.
-  Updated: 2026-11-28T15:12:08Z
+  Updated: 2026-12-17T11:37:19Z
   Vendor: I Heart Coffee
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0797/0478/5087/files/label2_on_bag_fa1ed872-568a-429f-8996-1cae14cd6cc7.jpg?v=1795118359
   Price: $20.99 USD
 - [Instant Coffee with Mushroom](https://shopiheartcoffee.com/products/instant-coffee-with-mushroom): Blended with our Mushroom Blend for a naturally balanced cup: • Lion’s Mane – traditionally used in food cultures for its unique flavor and association with clarity and focus. • Cordyceps – long valued in traditional practices for supporting stamina and vitality. • Reishi – often referred to as the “mushroom of balance,” appreciated for its calming and grounding qualities. Each package provides about 42 servings. Simply add hot water, stir, and enjoy. Because we use real mushroom powder (not extracts), a small amount of natural sediment may remain — a sign of authenticity and quality
-  Updated: 2026-11-28T15:12:08Z
+  Updated: 2026-12-17T11:37:19Z
   Vendor: I Heart Coffee
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0797/0478/5087/files/label2_on_bag_8a58b03e-d494-45bb-9ccb-bd57dddfaa81.jpg?v=1795118366
   Price: $20.00 USD
 - [Decaf Coffee With Mushrooms](https://shopiheartcoffee.com/products/decaf-coffee-with-mushrooms): Specialty-grade decaf coffee blended with Lion’s Mane, Cordyceps and Reishi mushroom powders for a smooth, functional coffee option without the caffeine.Statement of identity: Ground Decaf Coffee With MushroomsIngredients: Coffee, Lion’s Mane Mushroom Powder, Cordyceps Mushroom Powder, Reishi Mushroom PowderRoast: Medium
-  Updated: 2026-11-28T15:12:18Z
+  Updated: 2026-12-17T11:37:20Z
   Vendor: I Heart Coffee
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0797/0478/5087/files/label2_on_bag_210b34e2-5fb4-4d9e-b6c4-1da34b4a80c3.jpg?v=1795118373
   Price: $20.99 USD
 - [Medium Blend](https://shopiheartcoffee.com/products/medium-blend): A well-balanced house blend with medium body and acidity.Roast: MediumStatement of identity: CoffeeIngredients: Coffee
-  Updated: 2026-11-28T15:12:18Z
+  Updated: 2026-12-17T11:37:20Z
   Vendor: I Heart Coffee
   Product Type: 
   Availability: Available
@@ -1574,7 +1574,7 @@
     Availability: Available
     Price: $199.99 USD
 - [Decaf Espresso](https://shopiheartcoffee.com/products/decaf-espresso): Water-process decaf roasted dark for espresso. Coffee origin varies with availability.Roast: DarkStatement of identity: Decaffeinated CoffeeIngredients: Coffee
-  Updated: 2026-11-28T15:12:18Z
+  Updated: 2026-12-17T11:37:20Z
   Vendor: I Heart Coffee
   Product Type: 
   Availability: Available
@@ -1640,7 +1640,7 @@
     Availability: Available
     Price: $199.99 USD
 - [Half Caf](https://shopiheartcoffee.com/products/half-caf): A smooth medium-roast blend of regular coffee and water-process decaf.Roast: MediumStatement of identity: Half Caffeinated CoffeeIngredients: Coffee
-  Updated: 2026-11-28T15:12:18Z
+  Updated: 2026-12-17T11:37:20Z
   Vendor: I Heart Coffee
   Product Type: 
   Availability: Available
@@ -1706,7 +1706,7 @@
     Availability: Available
     Price: $199.99 USD
 - [Bali Blue](https://shopiheartcoffee.com/products/bali-blue): Roast: Med-dark Tasting Profile: Dark chocolate, molasses, brown sugar Grower: Smallholder farmers from Kintamani Variety: Bourbon, Typica, Catimor Region: Kintamani, Bali, Indonesia Altitude: 1200-1600 M Soil Type: Volcanic Loam Process: Hand picked, wet-hulled and dried on raised beds.
-  Updated: 2026-11-28T15:12:18Z
+  Updated: 2026-12-17T11:37:21Z
   Vendor: I Heart Coffee
   Product Type: 
   Availability: Available
@@ -1772,7 +1772,7 @@
     Availability: Available
     Price: $199.99 USD
 - [Brazil Santos](https://shopiheartcoffee.com/products/brazil-santos): Roast: Medium Tasting Profile: Elegant, smooth cup with cocoa notes. Grower: Fazenda Santa Barbara, Sao Francisco, Santo Antonio Variety: Catuai and Mundo Novo Region: Parana and Sao Paulo Brazil Altitude: 750-1050 M Soil Type: Volcanic Loam Process: Pulped natural and dried in the Sun
-  Updated: 2026-11-28T15:12:18Z
+  Updated: 2026-12-17T11:37:21Z
   Vendor: I Heart Coffee
   Product Type: 
   Availability: Available
@@ -1838,7 +1838,7 @@
     Availability: Available
     Price: $199.99 USD
 - [Colombia](https://shopiheartcoffee.com/products/colombia): Roast: Medium Tasting Profile: Dried orange, berry, chocolate Grower: Smallholder farmers from Medellin Variety: Castillo, Caturra, Colombia, & Typica Region: Medellin, Antioquia, Colombia Altitude: 1300-1500 M Soil Type: Volcanic Loam Process: Fully washed and dried in solar dryers to protect the coffee from rain.
-  Updated: 2026-11-28T15:12:18Z
+  Updated: 2026-12-17T11:37:21Z
   Vendor: I Heart Coffee
   Product Type: 
   Availability: Available
@@ -1904,7 +1904,7 @@
     Availability: Available
     Price: $199.99 USD
 - [Costa Rica](https://shopiheartcoffee.com/products/costa-rica): Roast: Medium Tasting Profile: Sweet apple, raisin, honey Grower: Micro farms in Alajuela Variety: Caturra & Catuai Region: Alajuela, Costa Rica Altitude: 1300-1445 M Soil Type: Volcanic Loam Process: Eco-pulped and dried in the sun.
-  Updated: 2026-11-28T15:12:18Z
+  Updated: 2026-12-17T11:37:21Z
   Vendor: I Heart Coffee
   Product Type: 
   Availability: Available
@@ -1970,7 +1970,7 @@
     Availability: Available
     Price: $199.99 USD
 - [Ethiopia Natural](https://shopiheartcoffee.com/products/ethiopia-natural): Roast: Med-light Tasting Profile: Milk chocolate, fruity, caramel Grower: Smallholder farmers from thee Sidama zone. Variety: Indigenous Heirloom Cultivars Region: Sidama Zone, Ethiopia Altitude: 1700-1900 M Soil Type: Nitisols Process: Full natural, sorted by hand. Dried on raised beds.
-  Updated: 2026-11-28T15:12:18Z
+  Updated: 2026-12-17T11:37:21Z
   Vendor: I Heart Coffee
   Product Type: 
   Availability: Available
@@ -2036,7 +2036,7 @@
     Availability: Available
     Price: $199.99 USD
 - [Honduras](https://shopiheartcoffee.com/products/honduras): Roast: Medium-dark Tasting Profile: Caramel, spice, brown sugar. Grower: 1500 grower/members from Cafe Organics Marcala Variety: Bourbon, Catuai, Caturra, Lempira, & Typica Region: Marcala, La Paz, Honduras Altitude: 1300-1700 M Soil Type: Clay Minerals Process: Fully washed and sun dried.
-  Updated: 2026-11-28T15:12:18Z
+  Updated: 2026-12-17T11:37:21Z
   Vendor: I Heart Coffee
   Product Type: 
   Availability: Available
@@ -2102,7 +2102,7 @@
     Availability: Available
     Price: $199.99 USD
 - [Peru](https://shopiheartcoffee.com/products/peru): Roast: Medium Tasting Profile: Salted caramel, silky sweet, citrus Grower: Cooperativa Agricola de Servicisios Norandino Variety: Caturra, Bourpon, Catuai, Pache, & Catimor Region: Piura, Amazonas, Peru Altitude: 1100-1700 M Soil Type: Clay Minerals Process: Gully washed and dried in the sun.
-  Updated: 2026-11-28T15:12:18Z
+  Updated: 2026-12-17T11:37:22Z
   Vendor: I Heart Coffee
   Product Type: 
   Availability: Available
@@ -2168,7 +2168,7 @@
     Availability: Available
     Price: $199.99 USD
 - [Peru Decaf](https://shopiheartcoffee.com/products/peru-decaf): Roast: Medium Tasting Profile: Caramel, smooth, citrus Grower: Cooperativa Agricola de Servicisios Norandino Variety: Caturra, Bourpon, Catuai, Pache, & Catimor Region: Piura, Amazonas, Peru Altitude: 1100-1700 M Soil Type: Clay Minerals Process: Gully washed and dried in the sun and decaffeinated using the Swiss Water Process.
-  Updated: 2026-11-28T15:12:18Z
+  Updated: 2026-12-17T11:37:22Z
   Vendor: I Heart Coffee
   Product Type: 
   Availability: Available
@@ -2237,7 +2237,7 @@
     Availability: Available
     Price: $199.99 USD
 - [Tanzania](https://shopiheartcoffee.com/products/tanzania): Roast: Medium-light Tasting Profile: Pear, floral, jasmine, strawberry. Grower: Small cooperative farmers in the Mbeya area Variety: Bourbon & Kent Region: Mbeya Region of Tanzania Altitude: 1200-1900 M Soil Type: Clay Minerals Process: Fully washed and dried on raised beds
-  Updated: 2026-11-28T15:12:18Z
+  Updated: 2026-12-17T11:37:22Z
   Vendor: I Heart Coffee
   Product Type: 
   Availability: Available
@@ -2303,7 +2303,7 @@
     Availability: Available
     Price: $199.99 USD
 - [Sumatra](https://shopiheartcoffee.com/products/sumatra): Cupping Notes: Medium Acidity, Syrupy Body, Dark Chocolate, Dried Fruit, Earthy, Long Lingering Body Region: Aceh, Takengon Coop: Koperasi Baitul Qiradh Baburrayyan (KBQB) Altitude: 1100 - 1600 M Processing: Giling Basha (Also known as Wet-Hulling) Varietal: Tim Tim, Typica, Ateng, Onan Ganjang, Jember
-  Updated: 2026-11-28T15:12:18Z
+  Updated: 2026-12-17T11:37:22Z
   Vendor: I Heart Coffee
   Product Type: 
   Availability: Available
@@ -2357,7 +2357,7 @@
     Availability: Available
     Price: $94.99 USD
 - [Kenya](https://shopiheartcoffee.com/products/kenya): Tasting Notes: Bright Acidity, Orange, Lemon, Floral, Effervescent Region: Othaya, Nyeri County Altitude: 1,700-1,890 M Process: Fully Washed and Dried on Raised Beds Variety: SL28, SL34, Ruiru 11, and Batian
-  Updated: 2026-11-28T15:12:18Z
+  Updated: 2026-12-17T11:37:22Z
   Vendor: I Heart Coffee
   Product Type: 
   Availability: Available
@@ -2411,21 +2411,21 @@
     Availability: Available
     Price: $94.99 USD
 - [Mexico Coffee Pods](https://shopiheartcoffee.com/products/mexico-coffee-pods): Tasting Notes: Medium Acidity, Creamy Body, Lemon, Brown Sugar, Dark Chocolate Region: Chiapas Altitude: 1,400-1,900 M Process: Washed Variety: Typical, Catimor, and Bourbon
-  Updated: 2026-11-28T15:12:18Z
+  Updated: 2026-12-17T11:37:23Z
   Vendor: I Heart Coffee
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0797/0478/5087/files/label2_on_bag_0d857478-9c63-4e41-a9c9-512168cadd3f.jpg?v=1795118543
   Price: $19.99 USD
 - [Peru Coffee Pods](https://shopiheartcoffee.com/products/peru-coffee-pods): Roast: Medium Tasting Profile: Salted caramel, silky sweet, citrus Grower: Cooperativa Agricola de Servicisios Norandino Variety: Caturra, Bourpon, Catuai, Pache, & Catimor Region: Piura, Amazonas, Peru Altitude: 1100-1700 M Soil Type: Clay Minerals Process: Gully washed and dried in the sun.
-  Updated: 2026-11-28T15:12:18Z
+  Updated: 2026-12-17T11:37:23Z
   Vendor: I Heart Coffee
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0797/0478/5087/files/label2_on_bag_3c6a34b3-16f1-44ca-9775-09db9848b655.jpg?v=1795118549
   Price: $19.99 USD
 - [Bali Coffee Pods](https://shopiheartcoffee.com/products/bali-coffee-pods): Roast: Med-darkTasting Profile: Dark chocolate, molasses, brown sugarGrower: Smallholder farmers from KintamaniVariety: Bourbon, Typica, CatimorRegion: Kintamani, Bali, IndonesiaAltitude: 1200-1600 MSoil Type: Volcanic LoamProcess: Hand picked, wet-hulled and dried on raised beds.
-  Updated: 2026-11-28T15:12:18Z
+  Updated: 2026-12-17T11:37:23Z
   Vendor: I Heart Coffee
   Product Type: 
   Availability: Available
