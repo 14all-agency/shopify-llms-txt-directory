@@ -6,7 +6,7 @@
 - Timezone: Europe/Paris
 - Created At: 2024-11-30T17:33:41Z
 - Contact Email: contact@myparismonaco.com
-- Updated At: 2026-12-17T01:08:43.447Z
+- Updated At: 2026-12-24T01:19:35.506Z
 
 ## Products
 
@@ -2471,7 +2471,7 @@
     Image: https://cdn.shopify.com/s/files/1/0925/2162/7988/files/15971896_a97cdd30-b5a3-4b73-aaf0-d8fd8b1be58d.jpg?v=1793546786
     Price: 26,90 € EUR
 - [Robe midi camisole bretelles nouées imprimée – style parisien | MyParisMonaco](https://www.myparismonaco.com/products/printed-tie-shoulder-midi-cami-dress): Robe midi camisole à bretelles nouées et fronces en 100% polyester. Coupe féminine et légère en rosé poudré ou bleu clair pour un style parisien chic.
-  Updated: 2026-11-01T15:27:23Z
+  Updated: 2026-12-20T11:16:57Z
   Vendor: MyParisMonaco
   Product Type: Women's Fashion - Women's Clothing - Dress
   Availability: Available
@@ -2513,26 +2513,26 @@
 ## Collections
 
 - [Robes & Jupes longues](https://www.myparismonaco.com/collections/robes-longues): Découvrez notre collection de robes & jupes longues élégantes, parfaites pour toutes les occasions. Des silhouettes fluides et sophistiquées qui incarnent le chic parisien et monégasque. - MyParisMonaco
-  Updated: 2026-12-16T16:42:03Z
-  Total Products: 231
+  Updated: 2026-12-23T12:15:48Z
+  Total Products: 244
 - [Robes & Jupes courtes](https://www.myparismonaco.com/collections/robes-courtes): Explorez notre sélection de robes courtes & jupes chics et modernes. Des pièces polyvalentes qui allient élégance et décontraction, idéales pour vos journées ensoleillées et soirées estivales. - MyParisMonaco
-  Updated: 2026-12-16T16:42:05Z
-  Total Products: 181
+  Updated: 2026-12-23T12:08:11Z
+  Total Products: 182
 - [Hauts & Pulls chics](https://www.myparismonaco.com/collections/hauts-chics): Découvrez notre collection de hauts raffinés, où l'élégance parisienne rencontre le glamour monégasque. Chaque pièce est soigneusement sélectionnée pour sublimer votre silhouette avec sophistication et modernité. Des chemisiers en soie aux tops structurés, notre sélection incarne l'art de vivre à la française : intemporel, chic et résolument féminin. Parfaits pour vos journées au bureau comme pour vos soirées d'exception, ces hauts s'accordent avec votre style de vie cosmopolite. Laissez-vous séduire par des coupes impeccables, des matières nobles et une attention particulière aux détails qui font toute la différence. - MyParisMonaco
-  Updated: 2026-12-16T16:42:08Z
-  Total Products: 371
+  Updated: 2026-12-23T12:12:53Z
+  Total Products: 381
 - [Ensemble & combinaisons](https://www.myparismonaco.com/collections/ensemble-chic): L'élégance parisienne rencontre le raffinement monégasque. Notre collection ensemble chic incarne l'art de vivre à la française avec une touche de sophistication méditerranéenne. Conçue pour la femme moderne qui apprécie les lignes épurées et les matières nobles, cette collection célèbre le chic intemporel. Chaque pièce est pensée pour s'harmoniser parfaitement, créant des silhouettes élégantes du matin au soir. Laissez-vous séduire par l'alliance subtile du bleu marine profond et du blanc immaculé, signature de notre maison, pour un style à la fois classique et contemporain. L'élégance n'est jamais une question de mode, c'est une question d'attitude. - MyParisMonaco
-  Updated: 2026-12-16T16:42:11Z
-  Total Products: 137
+  Updated: 2026-12-23T12:16:38Z
+  Total Products: 141
 - [Sacs à main, Bagages & Ceintures](https://www.myparismonaco.com/collections/sacs-a-main): Alliant l'élégance parisienne au raffinement de Monaco, notre sélection de sacs à main, bagages & Ceintures incarne le chic intemporel et la sophistication moderne. Chaque pièce est soigneusement choisie pour sublimer votre style avec une touche d'élégance française. Des modèles classiques aux créations contemporaines, nos sacs à main sont conçus pour accompagner la femme moderne dans tous ses moments, du quotidien aux occasions spéciales. Matériaux nobles, finitions impeccables et design raffiné : chaque détail compte pour créer des accessoires qui traversent le temps. Laissez-vous séduire par notre collection et trouvez le sac à main qui deviendra votre compagnon d'élégance au quotidien. - MyParisMonaco
-  Updated: 2026-12-16T16:42:13Z
-  Total Products: 99
+  Updated: 2026-12-23T12:12:05Z
+  Total Products: 100
 - [Chaussures - Bottes](https://www.myparismonaco.com/collections/chaussures): La collection qui sublime chaque pas Découvrez notre sélection de chaussures qui allie élégance parisienne et confort absolu. Des baskets minimalistes aux escarpins raffinés, en passant par les bottines intemporelles et les sandales estivales, chaque paire est choisie pour sublimer votre style avec sophistication. Notre collection réunit les essentiels du vestiaire parisien : des pièces polyvalentes qui se portent aussi bien au quotidien qu'en soirée, des lignes épurées qui traversent les saisons, des matières nobles qui assurent qualité et durabilité. Que vous recherchiez des chaussures pour le bureau, une soirée spéciale ou vos week-ends décontractés, vous trouverez la paire parfaite pour compléter votre look. Notre sélection baskets : des modèles minimalistes en cuir blanc aux versions plus audacieuses, parfaites pour un look décontracté-chic parisien escarpins : des talons aiguilles classiques aux kitten heels, pour une élégance intemporelle du bureau à la soirée bottines : des modèles plats aux talons structurés, en cuir ou daim, essentiels pour l'automne et l'hiver sandales : des nu-pieds plats aux modèles à talons, pour un été chic et confortable mules : des versions à talons aux modèles plats, parfaites pour une élégance sans effort ballerines : des classiques intemporels qui se glissent dans tous les looks parisiens Le style parisien à vos pieds Chaque paire de notre collection est sélectionnée pour incarner cette élégance parisienne si particulière : des lignes épurées, des couleurs intemporelles, des détails raffinés. Nous privilégions les matières nobles comme le cuir, le daim souple et les véritables finitions soignées qui assurent confort et durabilité. Que vous soyez à la recherche de la paire parfaite pour compléter votre tenue de travail, sublimer une robe de soirée ou simplement vous sentir bien au quotidien, notre collection de chaussures vous accompagne à chaque instant avec style et confort. - MyParisMonaco
   Updated: 2026-12-16T16:42:16Z
   Total Products: 118
 - [Manteaux, blousons, vestes & gilets](https://www.myparismonaco.com/collections/manteaux-trenchs): Découvrez notre sélection de manteaux et vestes qui incarnent l'élégance parisienne intemporelle. Du trench classique beige au manteau en laine structuré, en passant par le perfecto en cuir et le pardessus long, chaque pièce est choisie pour sublimer votre silhouette et vous accompagner avec style à travers les saisons. Notre collection réunit les essentiels du vestiaire parisien : des coupes impeccables qui traversent les années, des matières nobles comme la laine vierge, le cachemire et le cuir de qualité, des finitions soignées qui garantissent durabilité et élégance. - MyParisMonaco
-  Updated: 2026-12-16T16:42:18Z
-  Total Products: 344
+  Updated: 2026-12-23T12:14:46Z
+  Total Products: 357
 - [Pantalons, shorts & jeans](https://www.myparismonaco.com/collections/pantalons-shorts-jeans): Découvrez notre sélection de pantalons, shorts et jeans qui incarnent l'élégance parisienne intemporelle. Du jean brut parfait au pantalon cigarette impeccable, en passant par le short tailleur et le pantalon large fluide, chaque pièce est choisie pour sublimer votre silhouette et composer un vestiaire polyvalent et sophistiqué. Notre collection réunit les essentiels du vestiaire parisien : des coupes impeccables qui traversent les saisons, des matières nobles comme le denim de qualité, la laine vierge et le coton premium, des finitions soignées qui garantissent durabilité et élégance. - MyParisMonaco
   Updated: 2026-12-16T16:42:20Z
   Total Products: 31
@@ -2555,14 +2555,14 @@
   Updated: 2026-12-16T16:41:31Z
   Total Products: 11
 - [Sortir](https://www.myparismonaco.com/collections/sortir): Sequins, dentelle, cristaux et satin — tout ce qui brille quand la nuit commence. Des robes courtes aux silhouettes longues, des looks cocktail aux tenues de
-  Updated: 2026-12-16T16:41:34Z
-  Total Products: 133
+  Updated: 2026-12-18T14:27:52Z
+  Total Products: 135
 - [Homme Chaussures - Bottes](https://www.myparismonaco.com/collections/homme-chaussures-bottes): Découvrez nos bottes homme en cuir, des modèles élégants et intemporels pour une silhouette parisienne affirmée.
   Updated: 2026-12-16T16:41:36Z
   Total Products: 6
 - [Chemises & Polos](https://www.myparismonaco.com/collections/chemises-hommes-polos): Des chemises et polos aux matières raffinées, pensés pour composer une silhouette masculine élégante et décontractée. Des essentiels intemporels, entre
-  Updated: 2026-12-16T16:41:39Z
-  Total Products: 36
+  Updated: 2026-12-23T12:11:23Z
+  Total Products: 37
 - [Manteaux - Vestes - Gilets](https://www.myparismonaco.com/collections/manteaux-vestes-gilets): Des manteaux, vestes et gilets aux coupes élégantes pour composer une silhouette parisienne en toute saison. Des matières raffinées et des lignes
   Updated: 2026-12-16T16:41:41Z
   Total Products: 30
@@ -2588,11 +2588,11 @@
   Updated: 2026-12-16T16:42:00Z
   Total Products: 13
 - [Handbags, Wallets & Cases](https://www.myparismonaco.com/collections/handbags-wallets-cases)
-  Updated: 2026-11-18T09:17:49Z
-  Total Products: 12
+  Updated: 2026-12-18T14:48:03Z
+  Total Products: 13
 - [Tout le catalogue](https://www.myparismonaco.com/collections/all): Découvrez l’univers MyParisMonaco : vêtements pour femmes et hommes, accessoires et art de vivre, entre allure parisienne et douceur méditerranéenne. Une sélection pour traverser les saisons avec élégance, du bord de mer aux terrasses de la ville.
-  Updated: 2026-12-16T16:41:20Z
-  Total Products: 1853
+  Updated: 2026-12-23T12:17:13Z
+  Total Products: 1898
 
 ## Blogs
 
@@ -2724,6 +2724,12 @@
     Author: MyParisMonaco - Amélie notre experte mode
   - [Conseils pratiques pour intégrer le style marin en ville avec élégance](https://www.myparismonaco.com/blogs/news/conseils-pratiques-pour-integrer-le-style-marin-en-ville-avec-elegance): Conseils pratiques pour intégrer le style marin en ville avec élégance
     Updated: 2026-12-16T16:42:33Z
+    Author: MyParisMonaco - Amélie notre experte mode
+  - [Transformez votre garde-robe estivale avec des éléments marins modernes](https://www.myparismonaco.com/blogs/news/transformez-votre-garde-robe-estivale-avec-des-elements-marins-modernes): Transformez votre garde-robe estivale avec des éléments marins modernes
+    Updated: 2026-12-22T16:39:51Z
+    Author: MyParisMonaco - Amélie notre experte mode
+  - [Tendance mode: jouer avec le contraste entre marine et urbain](https://www.myparismonaco.com/blogs/news/tendance-mode-jouer-avec-le-contraste-entre-marine-et-urbain): Tendance mode: jouer avec le contraste entre marine et urbain
+    Updated: 2026-12-23T00:08:16Z
     Author: MyParisMonaco - Amélie notre experte mode
 
 ## Store Pages
