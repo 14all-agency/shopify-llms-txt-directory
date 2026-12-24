@@ -6,7 +6,7 @@
 - Timezone: Pacific/Auckland
 - Created At: 2026-09-05T01:22:31Z
 - Contact Email: usaautopartsdirect@gmail.com
-- Updated At: 2026-12-17T01:01:48.861Z
+- Updated At: 2026-12-24T01:18:27.351Z
 
 ## Products
 
@@ -1213,14 +1213,7 @@
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0748/5961/0200/files/s-l1600_98e85c15-d938-414f-9aaa-da01e13add40.webp?v=1788996748
   Price: $1,985.00 USD
-- [2011 Ford Mustang GT Set of 8 ID1050-XDS Fuel Injectors](https://usaautopartsdirect.com/products/set-of-8-id1050-xds-injectors-for-2011-ford-mustang-gt-188512346495): 2011 Ford Mustang GT Set of 8 ID1050-XDS Fuel Injectors. Supplied product details follow. Specifications and fitment Includes: - Set of 8 ID1050-XDS Injectors Fits Models: - Ford Mustang Model Years: - 2011 Submodels: - GT, V6, Boss 302, Shelby GT500 Engine Options: - 5.0L V8 (Coyote), 3.7L V6 Description: This set of 8 ID1050-XDS fuel injectors is designed for the 2011 Ford Mustang GT, providing high-performance fuel delivery for enhanced engine efficiency and power. These injectors are ideal for both stock and modified applications, ensuring optimal fuel atomization and flow. Features: - High-flow design for increased horsepower - Direct fit for easy installation - Compatible with E85 and other fuel types - Precision-engineered for reliability and performance - Ideal for performance upgrades and tuning Part Number: ID1050-XDS
-  Updated: 2026-11-24T10:30:37Z
-  Vendor: Usa Autoparts Direct
-  Product Type: 
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0748/5961/0200/files/s-l1600_f6a9148f-432b-4fef-bf71-23104e10bdd1.webp?v=1788996752
-  Price: $4,045.00 USD
-[List Continued](https://usaautopartsdirect.com/a/llms-agent/llms.txt?shop=fg6grr-b1.myshopify.com&type=PRODUCTS&cursor=eyJsYXN0X2lkIjo4OTczMzM0ODcyMTUyLCJsYXN0X3ZhbHVlIjoiODk3MzMzNDg3MjE1MiJ9)
+[List Continued](https://usaautopartsdirect.com/a/llms-agent/llms.txt?shop=fg6grr-b1.myshopify.com&type=PRODUCTS&cursor=eyJsYXN0X2lkIjo4OTczMzM0ODM5Mzg0LCJsYXN0X3ZhbHVlIjoiODk3MzMzNDgzOTM4NCJ9)
 
 ## Collections
 
@@ -1228,7 +1221,7 @@
   Updated: 2026-10-02T02:32:46Z
   Total Products: 0
 - [master](https://usaautopartsdirect.com/collections/master)
-  Updated: 2026-12-16T12:24:37Z
+  Updated: 2026-12-23T12:24:56Z
   Total Products: 1859757
 
 ## Blogs
@@ -1392,6 +1385,15 @@
   - [Essential Auto Accessories for Long-Term Vehicle Maintenance](https://usaautopartsdirect.com/blogs/news/essential-auto-accessories-for-long-term-vehicle-maintenance): Essential Auto Accessories for Long-Term Vehicle Maintenance
     Updated: 2026-12-14T01:02:55Z
     Author: USA Auto Parts Direct
+  - [Truck Parts for Off-Road Enthusiasts An Exploration of Aftermarket Options](https://usaautopartsdirect.com/blogs/news/truck-parts-for-off-road-enthusiasts-an-exploration-of-aftermarket-options): Truck Parts for Off-Road Enthusiasts An Exploration of Aftermarket Options
+    Updated: 2026-12-18T00:03:07Z
+    Author: USA Auto Parts Direct
+  - [Mastering Auto Accessories: Your Guide to Replacement Auto Parts](https://usaautopartsdirect.com/blogs/news/mastering-auto-accessories-your-guide-to-replacement-auto-parts): Mastering Auto Accessories: Your Guide to Replacement Auto Parts
+    Updated: 2026-12-20T00:06:45Z
+    Author: USA Auto Parts Direct
+  - [Finding Quality Car Parts Online: An Insider's Guide to Smart Shopping](https://usaautopartsdirect.com/blogs/news/finding-quality-car-parts-online-an-insiders-guide-to-smart-shopping): Finding Quality Car Parts Online: An Insider's Guide to Smart Shopping
+    Updated: 2026-12-21T01:03:27Z
+    Author: USA Auto Parts Direct
 
 ## Store Pages
 
@@ -1402,14 +1404,14 @@
 - [FAQ](https://usaautopartsdirect.com/pages/faq): Frequently Asked Questions Find answers to common questions about ordering automotive parts from USA Auto Parts Direct. How do I know if a part wil...
   Updated: 2026-09-11T00:32:42Z
 - [Your Privacy Choices](https://usaautopartsdirect.com/pages/data-sharing-opt-out): As described in our Privacy Policy, we collect personal information from your interactions with us and our website, including through cookies and s...
-  Updated: 2026-09-11T01:47:16Z
+  Updated: 2026-12-23T01:31:23Z
 - [Returns and Refunds](https://usaautopartsdirect.com/pages/refunds-and-returns)
   Updated: 2026-11-15T00:20:10Z
 
 ## Policies
 
 - [Privacy Policy](https://usaautopartsdirect.com/policies/privacy-policy)
-  Updated: 2026-12-15T10:52:02Z
+  Updated: 2026-12-23T01:31:23Z
 - [Shipping Policy](https://usaautopartsdirect.com/policies/shipping-policy)
   Updated: 2026-09-24T10:25:51Z
 - [Refund Policy](https://usaautopartsdirect.com/policies/refund-policy)
