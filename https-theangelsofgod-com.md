@@ -6,12 +6,12 @@
 - Timezone: America/Los_Angeles
 - Created At: 2024-04-30T01:48:07Z
 - Contact Email: soundtherapyusa@gmail.com
-- Updated At: 2026-12-16T01:09:05.746Z
+- Updated At: 2026-12-24T01:07:04.376Z
 
 ## Products
 
 - [Consult](https://theangelsofgod.com/products/live-class-1): When you schedule a consult, you’ll receive personalized one-on-one time over the phone with Ali who will listen, ask questions, and help guide you through your animal’s wellness journey based on her experience with homeopathy, energy work, and nutrition. Key situations to schedule a consult: If your pet is going through a specific health crisis where your animal has had tests and been diagnosed, we’d encourage you to schedule a consult so that we can help you target those issues specifically through tailor-made homeopathic cylinders and multicords. If you need help figuring out what to purchase because there is something wrong with your pet, but you don’t know what the  is yet. For any one-on-one more detailed guidance of the use of these products and/or nutrition suggestions.
-  Updated: 2026-08-28T21:56:14Z
+  Updated: 2026-12-17T15:45:56Z
   Vendor: My Store
   Product Type: 
   Availability: Available
@@ -192,7 +192,7 @@ Bag Padded Handle, Reflective
 Suitable for
 All breeds of dogs All breeds of dogs Small dogs, Puppy All breeds of dogs All
 breeds of dogs All breeds of dogs All breeds of dogs
-  Updated: 2026-08-28T21:56:14Z
+  Updated: 2026-12-17T15:45:58Z
   Vendor: My Store
   Product Type: 
   Availability: Available
@@ -330,7 +330,7 @@ example).
 Although not harmful, the sounds emitted by our products may be too intense for
 puppies under one year of age as they are still developing their hearing. Please
 consult your veterinarian before using this product with puppies.
-  Updated: 2026-08-28T21:56:15Z
+  Updated: 2026-12-17T15:46:02Z
   Vendor: My Store
   Product Type: 
   Availability: Available
@@ -361,7 +361,7 @@ hip and joint health in your dog. It contains the optimal levels of Glucosamine,
 Chondroitin and MSM to be less harsh on your dog's digestive system. Grizzly
 Krill Oil is added for absorption support. It has amazing Palatability from Wild
 Salmon Meal and Wild Krill Oil.Made in USA
-  Updated: 2026-08-28T21:56:15Z
+  Updated: 2026-12-17T15:45:58Z
   Vendor: My Store
   Product Type: 
   Availability: Available
@@ -564,7 +564,7 @@ HYAFLEX ADVANCED FOR DOGS
 HYALUN PRO FOR HORSES
 
 HYALUN GEL FOR HORSES
-  Updated: 2026-08-28T21:56:15Z
+  Updated: 2026-12-17T15:45:58Z
   Vendor: My Store
   Product Type: 
   Availability: Available
@@ -592,7 +592,7 @@ maintain its ability to fight disease and may help to increase longevity. What�
 in Dr. Harvey’s Golden Years?What’s NOT in Dr. Harvey’s Golden Years?Directions
 for Use: Mix with food. Dosage based on weight of dog. This container holds
 approximately 60 scoops. Each scoop is approximately 3.3 grams.
-  Updated: 2026-08-28T21:56:16Z
+  Updated: 2026-12-17T15:46:03Z
   Vendor: My Store
   Product Type: 
   Availability: Available
@@ -734,7 +734,7 @@ Cushion Cleaning Method
 Removable & Washable Cover Removable & Washable Cover Removable & Washable Cover
 Removable & Washable Cover Removable & Washable Cover Removable & Washable Cover
 Removable & Washable Cover
-  Updated: 2026-08-28T21:56:16Z
+  Updated: 2026-12-17T15:45:55Z
   Vendor: My Store
   Product Type: 
   Availability: Available
@@ -758,7 +758,7 @@ Removable & Washable Cover
  * MADE IN THE USA: Our flea and tick spray is proudly manufactured in the USA
    with quality domestic and internationally sourced ingredients; made with the
    highest level of efficacy and safety with your beloved pet in mind
-  Updated: 2026-08-28T21:56:16Z
+  Updated: 2026-12-17T15:46:00Z
   Vendor: My Store
   Product Type: 
   Availability: Available
@@ -773,7 +773,7 @@ Removable & Washable Cover
 Herbal Supplement - liquid - 4 fl oz for symptoms of: Honking Cough - Wheezing -
 Signs of Heat like thirsty and /or panting - Rapid Breathing - Gagging Cough -
  Cough
-  Updated: 2026-08-28T21:56:17Z
+  Updated: 2026-12-17T15:45:57Z
   Vendor: My Store
   Product Type: 
   Availability: Available
@@ -868,7 +868,7 @@ Customer Reviews
 21,439
 Price $25.98$25.98 $11.98$11.98 $20.98$20.98 $15.98$15.98 Quantity 14 Pack 2
 Pack 12 Pack 6 Pack Entertained ✓ ✓ ✓ ✓ Dental Benefits ✓ ✓ ✓ ✓
-  Updated: 2026-08-28T21:56:17Z
+  Updated: 2026-12-17T15:45:59Z
   Vendor: My Store
   Product Type: 
   Availability: Available
@@ -1098,7 +1098,7 @@ What are the best treats to use with my Furbo?
 Furbo recommends using DRY, FIRM, and ROUND treats that are around 0.5in for
 best treat-toss results. See our Recommended Treats List online for specific
 recommendations.
-  Updated: 2026-08-28T21:56:17Z
+  Updated: 2026-12-17T15:46:01Z
   Vendor: My Store
   Product Type: 
   Availability: Available
@@ -1115,7 +1115,7 @@ Let your skin blossom with Calendula Gel by Boiron. This plant-powered first aid
 as rashes, razor burn, shaving nicks, and insect bites or stings. The gel
 formula cools and refreshes on contact, while the active ingredient, made from
 fresh Calendula, heals.
-  Updated: 2026-08-28T21:56:17Z
+  Updated: 2026-12-17T15:45:55Z
   Vendor: My Store
   Product Type: 
   Availability: Available
@@ -1274,7 +1274,7 @@ $16.95$16.95 Pet Bad Breath ✓ ✓ ✓ ✓ Clean Pet Teeth ✓ ✓ ✓ ✓ Grea
 ✓ ✓ Brighten Dog & Cat Teeth ✓ ✓ ✓ ✓ Itchy Ears ✓ Stinky Odors ✓ ✓ Safe &
 Non-Toxic ✓ ✓ ✓ ✓ ✓ ✓ Allergen Free ✓ ✓ ✓ ✓ ✓ ✓ Dye & Alcohol Free ✓ ✓ ✓ ✓ ✓ ✓
 Made in the USA ✓ ✓ ✓ ✓ ✓ ✓
-  Updated: 2026-08-28T21:56:18Z
+  Updated: 2026-12-17T15:45:58Z
   Vendor: My Store
   Product Type: 
   Availability: Available
@@ -1462,7 +1462,7 @@ Dental Care ✓ ✓ Pet Grooming ✓ ✓ Pet Odors and Cleaning ✓ ✓ ✓ ✓ 
 Sensitive Pets ✓ ✓ ✓ ✓ ✓ ✓ Great for Itching & Dry Ears/Skin ✓ ✓ Great for Pesky
 Odors ✓ ✓ ✓ ✓ Safe & Non-Toxic ✓ ✓ ✓ ✓ ✓ ✓ Allergen Free ✓ ✓ ✓ ✓ ✓ ✓ Dye &
 Alcohol Free ✓ ✓ ✓ ✓ ✓ ✓ Made in the USA ✓ ✓ ✓ ✓ ✓ ✓
-  Updated: 2026-08-28T21:56:18Z
+  Updated: 2026-12-17T15:46:05Z
   Vendor: My Store
   Product Type: 
   Availability: Available
@@ -1502,7 +1502,7 @@ companion cool, comfortable, and oh-so-chic. Choose K-9 Kool Hats for premium
 quality, unbeatable comfort, and unparalleled style for your beloved pet. Make
 every outing a breeze with our innovative hats designed with your dog's
 well-being in mind.
-  Updated: 2026-08-28T21:56:18Z
+  Updated: 2026-12-17T15:45:56Z
   Vendor: My Store
   Product Type: 
   Availability: Available
@@ -1729,7 +1729,7 @@ pillow cushion base only ✓ Fill or Frame Material Fluffy fill bolsters, multip
 base fill options (pillow, orthopedic, cooling gel, memory foam) Bamboo slats,
 metal legs, MDF frame Multiple fill options (orthopedic, cooling gel, memory
 foam) Fiber filled bolsters Foam walls, fiberfill base Polyester fiberfill
-  Updated: 2026-08-28T21:56:18Z
+  Updated: 2026-12-17T15:46:01Z
   Vendor: My Store
   Product Type: 
   Availability: Available
@@ -1869,7 +1869,7 @@ small medium dogs Puppy Small Medium Large Dogs Puppy Small Dogs & Cats Puppy
 Small Mediume Dogs and Cats Puppy Small Mediume Dogs Feature Floral & flower
 Floral & flower Padded & rhinestones & bowtie Christmas Pattern, Fleece Padded
 Waterproof & soft padding Easy On & OFF, No Pull Multicolor ✓ ✓ ✓ ✓ ✓ ✓
-  Updated: 2026-08-28T21:56:19Z
+  Updated: 2026-12-17T15:46:02Z
   Vendor: My Store
   Product Type: 
   Availability: Available
@@ -2007,7 +2007,7 @@ Customer Reviews
 Price $15.99$15.99 $12.99$12.99 $11.99$11.99 — $12.99$12.99 $13.99$13.99 Feature
 Dog Birthday Girl Dog Birthday Girl Dog Birthday Girl Dog Birthday Boy Dog
 Birthday Boy Dog Tux Bandana
-  Updated: 2026-08-28T21:56:19Z
+  Updated: 2026-12-17T15:45:59Z
   Vendor: My Store
   Product Type: 
   Availability: Available
@@ -2253,7 +2253,7 @@ Customer Reviews
 286
 Price $14.99$14.99 $12.99$12.99 $13.99$13.99 $12.99$12.99 $12.99$12.99
 $14.99$14.99 Size XS,S,M,L,XL S,M,L S,M,L S,M,L S,M,L S,M,L
-  Updated: 2026-08-28T21:56:19Z
+  Updated: 2026-12-17T15:45:59Z
   Vendor: My Store
   Product Type: 
   Availability: Available
@@ -2331,7 +2331,7 @@ shampoodog face washkitten
 shampoo sensitive skin dog shampooburts bees shampoo sensitive dog shampoodog
 face washkitten
 [https://m.media-amazon.com/images/S/aplus-media-library-service-media/37d2b716-5f2c-4194-b4ff-acdc975beed5.__CR0,0,4042,1250_PT0_SX970_V1___.jpg]
-  Updated: 2026-08-28T21:56:20Z
+  Updated: 2026-12-17T15:45:55Z
   Vendor: My Store
   Product Type: 
   Availability: Available
@@ -2465,7 +2465,7 @@ burt's bees for pets
 [https://images-na.ssl-images-amazon.com/images/G/01/x-locale/common/grey-pixel.gif]burt's
 bees for pets
 [https://m.media-amazon.com/images/S/aplus-media/vc/8d5695d7-d03f-4617-8daf-7f5c2fa84b0a.__CR1,0,2021,625_PT0_SX970_V1___.jpg]
-  Updated: 2026-08-28T21:56:20Z
+  Updated: 2026-12-17T15:45:55Z
   Vendor: My Store
   Product Type: 
   Availability: Available
@@ -2489,7 +2489,7 @@ bees for pets
  * CUSTOMER SATISFACTION - Have any questions, comments, or concerns about your
    back seat protector for dog? Our customer satisfaction team is purr-fectly
    happy to give you a helping hand (or paw)!
-  Updated: 2026-08-28T21:56:20Z
+  Updated: 2026-12-17T15:46:06Z
   Vendor: My Store
   Product Type: 
   Availability: Available
@@ -2562,7 +2562,7 @@ Customer Reviews
 8,710
 Price $24.99$24.99 $23.99$23.99 — Contains the calming power of pheromones ✓ ✓ ✓
 Loud Noises ✓ ✓ Travel ✓ ✓ Separation ✓ ✓ Vet Visits ✓ ✓
-  Updated: 2026-08-28T21:56:20Z
+  Updated: 2026-12-17T15:45:56Z
   Vendor: My Store
   Product Type: 
   Availability: Available
@@ -2942,7 +2942,7 @@ Scare-D-Pet
 [https://m.media-amazon.com/images/S/aplus-media-library-service-media/c4f0ef30-9d82-479a-b3dc-615b0358601e.__CR0,0,1168,1168_PT0_SX300_V1___.jpg]
 
 PetAlive Scare-D-Pet
-  Updated: 2026-08-28T21:56:21Z
+  Updated: 2026-12-17T15:46:00Z
   Vendor: My Store
   Product Type: 
   Availability: Available
@@ -3150,7 +3150,7 @@ HOW TO USE
  * Opening the Velcro closure and around your dog's waist.
  * Then you can adjust the fit size with the Velcro fastener to make your dogs
    comfortable.
-  Updated: 2026-08-28T21:56:21Z
+  Updated: 2026-12-17T15:46:03Z
   Vendor: My Store
   Product Type: 
   Availability: Available
@@ -3492,7 +3492,7 @@ At Pet Parents, we live every day by this core principle. Because we believe
 that pet parenting should be easy, we're here for you; whether it's through our
 products, services, or information, we want to do our part to help and be a
 resource to you–so your furbabies can live longer, healthier, & happier lives.
-  Updated: 2026-08-28T21:56:21Z
+  Updated: 2026-12-17T15:46:05Z
   Vendor: My Store
   Product Type: 
   Availability: Available
@@ -3518,7 +3518,7 @@ upholstered casket lid. Two piece High Impact Polystyrene construction, double
 sided sealing tape included. Proudly Made In America!!! Not like other imported
 caskets that claim to be Made in the USA..... Buy the original, NOT a
 knock-off!!!
-  Updated: 2026-08-28T21:56:21Z
+  Updated: 2026-12-17T15:46:06Z
   Vendor: My Store
   Product Type: 
   Availability: Available
@@ -3616,14 +3616,14 @@ Bark & Whiskers
 [https://images-na.ssl-images-amazon.com/images/G/01/x-locale/common/grey-pixel.gif]Bark
 & Whiskers
 [https://m.media-amazon.com/images/S/aplus-media-library-service-media/0b291ee4-ba82-47f5-8166-fe95cdf09696.__CR0,0,1464,600_PT0_SX1464_V1___.jpg]
-  Updated: 2026-08-28T21:56:22Z
+  Updated: 2026-12-17T15:46:01Z
   Vendor: My Store
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0876/4434/0523/files/Bark_Whiskers_Heart_Health_2.jpg?v=1772312339
   Price: $39.97 USD
 - [Wellness Bundle & Course](https://theangelsofgod.com/products/wellness-bundle): Wellness Bundle – Your Complete At-Home Pet Homeopathy Kit Everything you need to begin your pet's homeopathic journey right from home. The Wellness Bundle includes a high-quality apparatus, one Louis Angel cylinder (that may help your pet's discomfort from bacteria & fungal issues) one Mango Angel cylinder (that may help your pet's discomfort from viral issues), & one Clint Angel (may help discomfort from a  that affects tissues, ligaments, or organs), a pendulum, charging cable, cylinder adapter, aluminum resealable bag, and a durable storage box to keep your tools organized and protected. You'll also receive full access to our comprehensive Homeopathic Course: a 5-video series that gives you step-by-step guidance, practical techniques, and confidence in your at-home sessions. Warning: Only use the same cylinder on one pet to avoid any cross contamination. Additional cylinders may be purchased for multiple pets. Ready to get started? You can purchase now by clicking the purchase button. Or we recommend you schedule a personal consult first with Ali : 1. If your pet is going through a specific health crisis where your pet has had tests and been diagnosed. Schedule a consult so that we can help you target those issues specifically through tailor-made homeopathic cylinders and multicords. 2. If you need help figuring out what to purchase because there is something wrong with your pet, but you don’t know what the  is yet. To Schedule a Consult, click here. Additional Cylinders Available (Consult Needed): Little Buddy Angel (may help discomfort of abdomen or colon caused by parasite issues) Ellie Angel (may help discomfort from environmental toxins & allergens) Beefy Angel (may help discomfort of negative emotions) Pharoah Angel (may help discomfort from a disease ) The FDA has not evaluated these claims and these products are not intended to diagnose, treat, , or prevent any disease. Claims based on homeopathic practice. Not FDA evaluated. Warnings: For animal use only. Keep out of reach of children.
-  Updated: 2026-08-28T21:56:22Z
+  Updated: 2026-12-17T15:46:06Z
   Vendor: My Store
   Product Type: 
   Availability: Available
@@ -3638,7 +3638,7 @@ Bark & Whiskers
     Availability: Available
     Price: $2,059.00 USD
 - [Remedy Multicord](https://theangelsofgod.com/products/healthy-multicord): IN ORDER TO BLEND THE CORRECT COMBINATION FOR YOUR PET'S PARTICULAR SITUATION, THIS PRODUCT IS CUSTOM MADE ONLY. CONSULT REQUIRED. Our bodies have an amazing ability to make themselves well. By helping to remove the burdens on our bodies, the energy that was occupied fighting the burden can now be harnessed to revitalize the body. This multicord may help reduce burdens brought about various health issues or diseases. If there are specific issues not covered in the other multicord products listed that your animal is dealing with, please let us know by scheduling a consult, and we can make a homeopathic proprietary custom blend for your pet. All bottles must be refrigerated due to the purified water content and kept in the aluminum foil bag they arrive in to protect from EMF. Shake bottle 15-30 times to activate before every use. Administer 1 drop per pound sublingually to your animal. Administer 2 times per day until the bottle is finished. It is advisable to take up to 5 months once it's started. The FDA has not evaluated these claims and these products are not intended to diagnose, treat, , or prevent any disease. Claims based on homeopathic practice. Not FDA evaluated. Warnings: For animal use only. Keep out of reach of children.
-  Updated: 2026-08-28T21:56:22Z
+  Updated: 2026-12-17T15:46:02Z
   Vendor: My Store
   Product Type: 
   Availability: Available
@@ -3653,7 +3653,7 @@ Bark & Whiskers
     Availability: Available
     Price: $60.00 USD
 - [Healthy Multicord](https://theangelsofgod.com/products/healthy-multicord-1): IN ORDER TO BLEND THE CORRECT COMBINATION FOR YOUR PET'S PARTICULAR SITUATION, THIS PRODUCT IS CUSTOM MADE ONLY. CONSULT REQUIRED. Our bodies have an amazing ability to make themselves well. By helping to remove the burdens on our bodies, the energy that was occupied fighting the burden can now be harnessed to revitalize the body. This multicord may help reduce burdens brought about by organ, ligament, & tissue issues. If there are specific muscle, ligament, & tissue issues your animal is dealing with, please let us know by scheduling a consult, and we can make a homeopathic proprietary custom blend for your pet. All bottles must be refrigerated due to the purified water content and kept in the aluminum foil bag they arrive in to protect from EMF. Shake bottle 15-30 times to activate before every use. Administer 1 drop per pound sublingually to your animal. Administer 2 times per day until the bottle is finished. It is advisable to take up to 5 months once it's started. The FDA has not evaluated these claims and these products are not intended to diagnose, treat, , or prevent any disease. Claims based on homeopathic practice. Not FDA evaluated. Warnings: For animal use only. Keep out of reach of children.
-  Updated: 2026-08-28T21:56:22Z
+  Updated: 2026-12-17T15:46:00Z
   Vendor: My Store
   Product Type: 
   Availability: Available
@@ -3668,7 +3668,7 @@ Bark & Whiskers
     Availability: Available
     Price: $60.00 USD
 - [Detox Multicord V](https://theangelsofgod.com/products/detox-multicord-for-viruses): IN ORDER TO BLEND THE CORRECT COMBINATION FOR YOUR PET'S PARTICULAR SITUATION, THIS PRODUCT IS CUSTOM MADE ONLY. CONSULT REQUIRED. Our bodies have an amazing ability to make themselves well. By helping to remove the burdens on our bodies, the energy that was occupied fighting the burden can now be harnessed to revitalize the body. This multicord may help reduce burdens brought about by viral issues. If there are specific viral or viral infection issues your animal is dealing with, please let us know by scheduling a consult, and we can make a homeopathic proprietary custom blend for your pet. All bottles must be refrigerated due to the purified water content and kept in the aluminum foil bag they arrive in to protect from EMF. Shake bottle 15-30 times to activate before every use. Administer 1 drop per pound sublingually to your animal. Administer 2 times per day until the bottle is finished. It is advisable to take up to 5 months once it's started. The FDA has not evaluated these claims and these products are not intended to diagnose, treat, , or prevent any disease. Claims based on homeopathic practice. Not FDA evaluated. Warnings: For animal use only. Keep out of reach of children.
-  Updated: 2026-08-28T21:56:23Z
+  Updated: 2026-12-17T15:45:57Z
   Vendor: My Store
   Product Type: 
   Availability: Available
@@ -3683,7 +3683,7 @@ Bark & Whiskers
     Availability: Available
     Price: $60.00 USD
 - [Detox Multicord B](https://theangelsofgod.com/products/detox-multicord-for-bacteria): IN ORDER TO BLEND THE CORRECT COMBINATION FOR YOUR PET'S PARTICULAR SITUATION, THIS PRODUCT IS CUSTOM MADE ONLY. CONSULT REQUIRED. Our bodies have an amazing ability to make themselves well. By helping to remove the burdens on our bodies, the energy that was occupied fighting the burden can now be harnessed to revitalize the body. This multicord may help reduce burdens brought about by bacterial issues. If there are specific bacterial or bacterial infection issues your animal is dealing with, please let us know by scheduling a consult, and we can make a homeopathic proprietary custom blend for your pet. All bottles must be refrigerated due to the purified water content and kept in the aluminum foil bag they arrive in to protect from EMF. Shake bottle 15-30 times to activate before every use. Administer 1 drop per pound sublingually to your animal. Administer 2 times per day until the bottle is finished. It is advisable to take up to 5 months once it's started. The FDA has not evaluated these claims and these products are not intended to diagnose, treat, , or prevent any disease. Claims based on homeopathic practice. Not FDA evaluated. Warnings: For animal use only. Keep out of reach of children.
-  Updated: 2026-08-28T21:56:23Z
+  Updated: 2026-12-17T15:45:57Z
   Vendor: My Store
   Product Type: 
   Availability: Available
@@ -3698,28 +3698,28 @@ Bark & Whiskers
     Availability: Available
     Price: $60.00 USD
 - [1 Cylinder- Little Buddy Angel](https://theangelsofgod.com/products/1-cylinder-little-buddy-angel): Little Buddy Angel (may help discomfort of abdomen or colon caused by parasite issues). This cylinder can only be ordered after you have had a Consult. You can schedule a Consult here. Warning: Only use the same cylinder on one pet to avoid any cross contamination. Additional cylinders may be purchased for multiple pets. The FDA has not evaluated these claims and these products are not intended to diagnose, treat, , or prevent any disease. Claims based on homeopathic practice. Not FDA evaluated. Warnings: For animal use only. Keep out of reach of children.
-  Updated: 2026-08-28T21:56:23Z
+  Updated: 2026-12-17T15:45:54Z
   Vendor: The Angels of God
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0876/4434/0523/files/Cylinder.jpg?v=1758401410
   Price: $20.00 USD
 - [1 Cylinder- Ellie Angel](https://theangelsofgod.com/products/1-cylinder): Ellie Angel (may help discomfort from environmental toxins & allergens). This cylinder can only be ordered after you have had a Consult. You can schedule a Consult here. Warning: Only use the same cylinder on one pet to avoid any cross contamination. Additional cylinders may be purchased for multiple pets. The FDA has not evaluated these claims and these products are not intended to diagnose, treat, , or prevent any disease. Claims based on homeopathic practice. Not FDA evaluated. Warnings: For animal use only. Keep out of reach of children.
-  Updated: 2026-08-28T21:56:23Z
+  Updated: 2026-12-17T15:45:54Z
   Vendor: The Angels of God
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0876/4434/0523/files/Cylinder_2.jpg?v=1758401423
   Price: $20.00 USD
 - [1 Cylinder - Beefy Angel](https://theangelsofgod.com/products/1-cylinder-1): Beefy Angel (may help discomfort of negative emotions). This cylinder can only be ordered after you have had a Consult. You can schedule a Consult here. Warning: Only use the same cylinder on one pet to avoid any cross contamination. Additional cylinders may be purchased for multiple pets. The FDA has not evaluated these claims and these products are not intended to diagnose, treat, , or prevent any disease. Claims based on homeopathic practice. Not FDA evaluated. Warnings: For animal use only. Keep out of reach of children.
-  Updated: 2026-08-28T21:56:24Z
+  Updated: 2026-12-17T15:45:54Z
   Vendor: The Angels of God
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0876/4434/0523/files/Cylinder_3.jpg?v=1758401440
   Price: $20.00 USD
 - [1 Cylinder- Pharoah Angel](https://theangelsofgod.com/products/1-cylinder-2): Pharoah Angel (may help discomfort from a disease ). This cylinder can only be ordered after you have had a Consult. You can schedule a Consult here. Warning: Only use the same cylinder on one pet to avoid any cross contamination. Additional cylinders may be purchased for multiple pets. The FDA has not evaluated these claims and these products are not intended to diagnose, treat, , or prevent any disease. Claims based on homeopathic practice. Not FDA evaluated. Warnings: For animal use only. Keep out of reach of children.
-  Updated: 2026-08-28T21:56:24Z
+  Updated: 2026-12-17T15:45:54Z
   Vendor: The Angels of God
   Product Type: 
   Availability: Available
@@ -3729,22 +3729,22 @@ Bark & Whiskers
 ## Collections
 
 - [Self-Paced Courses](https://theangelsofgod.com/collections/frontpage)
-  Updated: 2026-05-27T10:27:44Z
+  Updated: 2026-12-17T18:29:46Z
   Total Products: 1
 - [Our Products](https://theangelsofgod.com/collections/products): Every product in this collection is carefully created by our own hands, guided by a mission to make natural, effective wellness tools accessible to everyone. From our specialized multicords to the complete Wellness Bundle, each item is produced with intention, purity, and a commitment to your healing journey. This isn’t mass production — it’s meaningful craftsmanship, designed to support your body’s natural strength and vitality with the help of divine inspiration.
-  Updated: 2026-05-28T03:46:47Z
+  Updated: 2026-12-16T17:57:24Z
   Total Products: 6
 - [Services](https://theangelsofgod.com/collections/live-classes): Expert Support, One Call AwayAli offers one-on-one live consults to help you and your pet find the clearest, most compassionate path forward. With years of experience and a heart for healing, she provides personalized guidance, real answers, and genuine support—always just a call away.
-  Updated: 2026-05-27T10:27:44Z
+  Updated: 2026-12-16T17:57:24Z
   Total Products: 0
 - [Recommended Products](https://theangelsofgod.com/collections/-products)
-  Updated: 2026-05-28T03:46:47Z
+  Updated: 2026-12-16T17:57:24Z
   Total Products: 28
 - [Cylinders](https://theangelsofgod.com/collections/cylinders)
-  Updated: 2026-05-28T03:46:47Z
+  Updated: 2026-12-16T17:57:24Z
   Total Products: 4
 - [AVADA - Best Sellers](https://theangelsofgod.com/collections/avada-best-sellers)
-  Updated: 2026-06-04T05:06:19Z
+  Updated: 2026-12-17T18:29:46Z
   Total Products: 39
 
 ## Blogs
@@ -3787,6 +3787,10 @@ Bark & Whiskers
   Updated: 2025-05-30T02:26:18Z
 - [The Angels of God – Pet Wellness](https://theangelsofgod.com/pages/the-angels-of-god-pet-wellness): What if your pet’s greatest turnaround began with trust and love? Louis Adoption 2022 Before and After Louis 2024  Injury Before and After T...
   Updated: 2025-12-11T04:03:44Z
+- [Pet Wellness Consult with Ali Bowen, P.H.E](https://theangelsofgod.com/pages/consult-with-ali): A consult is one-on-one time on the phone with Ali Bowen,  Pet Homeopathic Educator (P.H.E) and Homeopathic Advocate (working toward her C...
+  Updated: 2026-12-22T23:17:02Z
+- [Wellness Bundle & Course: At-Home Pet Homeopathy Kit](https://theangelsofgod.com/pages/wellness-bundle-course): The Wellness Bundle & Course is an at-home homeopathy kit paired with a 5-video course taught by Ali Bowen,  Pet Homeopathic Educator (P.H...
+  Updated: 2026-12-22T23:17:30Z
 
 ## Policies
 
