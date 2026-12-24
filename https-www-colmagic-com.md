@@ -6,7 +6,7 @@
 - Timezone: America/Los_Angeles
 - Created At: 2026-03-08T12:51:31Z
 - Contact Email: colmagicoffical@gmail.com
-- Updated At: 2026-12-17T00:41:18.180Z
+- Updated At: 2026-12-24T00:46:04.684Z
 
 ## Products
 
@@ -18,7 +18,7 @@
   Image: https://cdn.shopify.com/s/files/1/0802/5128/9837/files/ColMagic_DIY_Mixed_Eyelashes_Kit_10-18ColMagic_DIY_Eyelash_Kit_300_Clusters_10_18mm.png?v=1784165152
   Price: $9.99 USD
 - [DIY Eyelash Extension Kit | ColMagic Mixed Length Lashes](https://www.colmagic.com/products/black-edition-lash-cluster-kit-8-14mm): Get perfect lashes at home with ColMagic DIY eyelash extension kit. Waterproof, gentle, and mixed length 8-14mm for natural volume and style.
-  Updated: 2026-12-16T23:06:30Z
+  Updated: 2026-12-23T15:41:35Z
   Vendor: COLMAGIC
   Product Type: 
   Availability: Available
@@ -32,7 +32,7 @@
   Image: https://cdn.shopify.com/s/files/1/0802/5128/9837/files/Wispy_Natural_Bunny_Lash_Clusters_Kit_-_Fairy_Individual_Spikes_Cluster_Lashes_D_Curl_8-14mm.png?v=1784169595
   Price: $29.99 USD
 - [DIY Spiky Lash Clusters for Fluffy Mixed Volume Look](https://www.colmagic.com/products/spiky-fairy-lash-clusters-80d-100d-10-22mm): DIY spiky fairy lash clusters for a fluffy, textured lash look. Build customizable volume and dimension at home for everyday wear or special occasions.
-  Updated: 2026-12-16T23:06:30Z
+  Updated: 2026-12-23T15:41:32Z
   Vendor: COLMAGIC
   Product Type: 
   Availability: Available
@@ -53,7 +53,7 @@
   Image: https://cdn.shopify.com/s/files/1/0802/5128/9837/files/Lash_Clusters_Kit_with_Lash_Bond_and_Seal_Glue_5-18mm_Natural_Wispy_Eyelashes_for_Lashes_Cluster.webp?v=1784168810
   Price: $29.99 USD
 - [Wispy Bunny Lash Cluster Kit 5–18mm D Curl | ColMagic](https://www.colmagic.com/products/wispy-bunny-lash-cluster-kit-5-18mm-d-curl-pink): Create natural, wispy or manga-inspired looks with a pink ColMagic D-curl lash kit featuring mixed 5–18mm clusters, bond, seal, remover and tools.
-  Updated: 2026-12-16T23:06:31Z
+  Updated: 2026-12-23T15:41:38Z
   Vendor: COLMAGIC
   Product Type: 
   Availability: Available
