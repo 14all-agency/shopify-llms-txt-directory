@@ -6,7 +6,7 @@
 - Timezone: Australia/Sydney
 - Created At: 2026-02-10T08:47:42Z
 - Contact Email: sales@battskin.com
-- Updated At: 2026-12-16T00:27:58.826Z
+- Updated At: 2026-12-24T00:30:15.637Z
 
 Home Battery Covers - Protect Your Solar Battery
 Beautifully designed Battery Covers that shield your Tesla Powerwall, Sungrow, BYD and GoodWe Home Solar Battery from heat, UV and harsh weather — extending the life of your Solar Batteries.
@@ -14,21 +14,21 @@ Beautifully designed Battery Covers that shield your Tesla Powerwall, Sungrow, B
 ## Products
 
 - [Buy SmartCharge Optimizer for Smarter Battery Charging](https://battskin.com/products/smartcharge-optimizer): Optimize your solar power battery management easily with SmartCharge Optimizer for lifespan extension, reduced degradation & smarter, effortless charging.
-  Updated: 2026-08-03T03:38:02Z
+  Updated: 2026-12-16T16:48:13Z
   Vendor: Battskin
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0659/8406/9691/files/SmartChargerOptimizer.png?v=1770806966
   Price: $14.99 AUD
 - [Advanced Sunshield for Home Batteries - Battskin Lite](https://battskin.com/products/battskin-sunshield): Keep your home battery cool and safe with Battskin Sunshield, designed to enhance solar battery storage solutions for better efficiency, safety & lifespan.
-  Updated: 2026-07-24T10:55:52Z
+  Updated: 2026-12-16T16:48:13Z
   Vendor: Battskin
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0659/8406/9691/files/Frame18_6.png?v=1770806992
   Price: $335.00 AUD
 - [Tuya WiFi/Zigbee Smart Temperature Humidity Sensor Outdoor IP65 Waterproof APP Remote Monitoring Works With Alexa Google Home](https://battskin.com/products/tuya-wifi-zigbee-smart-temperature-humidity-sensor-outdoor-ip65-waterproof-app-remote-monitoring-works-with-alexa-google-home): Smart Home Compatibility Works seamlessly with Amazon Alexa and Google Home for voice control. Integrates with the Smart Life or Tuya Smart app for full remote monitoring and smart automation. Battery Surface Temperature Monitoring is designed to monitor temperature around battery surfaces, helping users keep track of battery temperature and identify excessive heat. This makes it a useful solution for battery thermal protection applications across Australia. Accurate Environmental Monitoring Measures temperature from -15℃ to +60℃ and humidity from 0-99%RH with high precision, ideal for indoor and outdoor climate tracking. IP65 Waterproof Design Rated IP65, this sensor is dustproof and protected against water jets, making it suitable for outdoor use in harsh weather conditions. Wireless Connectivity Options Supports both 2.4G WiFi and Tuya Zigbee for flexible smart home integration. Choose the best connection type based on your existing setup. Low Power Consumption Features a quiescent current of ≤10uA and alarm current of ≤15mA, ensuring long battery life with just 2 x AAA batteries. Compact and Durable Build Compact dimensions of 9 x 4 x 4 cm and a lightweight 0.040 kg package make it easy to install and transport. Available in Black or White for versatile placement. Trusted Certification & Brand  with CE, FCC, RoHS standards. Built by Aessy, this sensor ensures safety, reliability, and compliance with international regulations.
-  Updated: 2026-10-11T23:30:16Z
+  Updated: 2026-12-16T16:48:14Z
   Vendor: Battskin
   Product Type: 
   Availability: Available
@@ -38,7 +38,7 @@ Beautifully designed Battery Covers that shield your Tesla Powerwall, Sungrow, B
 ## Collections
 
 - [Home page](https://battskin.com/collections/frontpage): Secure your energy with solar battery safety systems designed to safeguard batteries, boost performance, and simplify safe, worry-free solar power at home.
-  Updated: 2026-07-01T08:51:19Z
+  Updated: 2026-12-16T16:47:41Z
   Total Products: 1
 
 ## Blogs
