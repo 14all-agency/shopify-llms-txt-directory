@@ -6,7 +6,7 @@
 - Timezone: America/Los_Angeles
 - Created At: 2026-09-21T15:57:18Z
 - Contact Email: kimberlydwain0@gmail.com
-- Updated At: 2026-12-17T01:18:59.142Z
+- Updated At: 2026-12-24T01:37:45.871Z
 
 ## Products
 
@@ -3243,6 +3243,15 @@
     Author: Ardelune
   - [Creating Harmony with the Ardelune Upholstered Sofa and Handmade Rugs for a Natural Home Decor Feel](https://ardelune.co.uk/blogs/news/creating-harmony-with-the-ardelune-upholstered-sofa-and-handmade-rugs-for-a-natural-home-decor-feel): Creating Harmony with the Ardelune Upholstered Sofa and Handmade Rugs for a Natural Home Decor Feel
     Updated: 2026-12-16T11:05:44Z
+    Author: Ardelune
+  - [Create a Cozy Oasis: Integrating the Ardelune Braided Highland Wool Throw Pillow with Solid Wood Furniture and a Versatile Range of Handmade Rugs and Natural Home Decor](https://ardelune.co.uk/blogs/news/create-a-cozy-oasis-integrating-the-ardelune-braided-highland-wool-throw-pillow-with-solid-wood-furniture-and-a-versatile-range-of-handmade-rugs-and-natural-home-decor): Create a Cozy Oasis: Integrating the Ardelune Braided Highland Wool Throw Pillow with Solid Wood Furniture and a Versatile Range of Handmade Rugs and Natural Home Decor
+    Updated: 2026-12-21T11:04:47Z
+    Author: Ardelune
+  - [Creating an Elegant Living Space: Crafting Your Home with Ardelune Raised Block Grid Hand Knotted Wool Rug and Natural Decor Essentials](https://ardelune.co.uk/blogs/news/creating-an-elegant-living-space-crafting-your-home-with-ardelune-raised-block-grid-hand-knotted-wool-rug-and-natural-decor-essentials): Creating an Elegant Living Space: Crafting Your Home with Ardelune Raised Block Grid Hand Knotted Wool Rug and Natural Decor Essentials
+    Updated: 2026-12-22T11:02:43Z
+    Author: Ardelune
+  - [How to Style Ardelune Bordered Medallion Handwoven Area Rug for a Natural Home Decor Look with Solid Wood Furniture Handmade Rugs and More](https://ardelune.co.uk/blogs/news/how-to-style-ardelune-bordered-medallion-handwoven-area-rug-for-a-natural-home-decor-look-with-solid-wood-furniture-handmade-rugs-and-more): How to Style Ardelune Bordered Medallion Handwoven Area Rug for a Natural Home Decor Look with Solid Wood Furniture Handmade Rugs and More
+    Updated: 2026-12-23T11:05:50Z
     Author: Ardelune
 
 ## Store Pages
