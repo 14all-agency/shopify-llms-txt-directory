@@ -89,7 +89,7 @@ Zprostředkováváme operativní leasing vozidel od všech značek a leasingový
 - Contact Email: info@driveto.cz
 - Contact Phone: +420790285631
 - Address: Jankovcova 1569/2c, Holešovice, 170 00 Praha 7
-- Updated At: 2026-12-17T00:51:29.264Z
+- Updated At: 2026-12-24T00:56:09.850Z
 
 ## Naše služby
 
@@ -505,59 +505,59 @@ Operativní leasing je forma financování vozidel, kde klient platí měsíčn�
 ## Collections
 
 - [Operativní leasing](https://www.driveto.cz/collections/operativni-leasing): Operativní leasing od Driveto: nové auto bez starostí, bez akontace, s pojištěním a servisem v ceně. Pro firmy i jednotlivce. Vyberte si online!
-  Updated: 2026-12-17T00:00:28Z
+  Updated: 2026-12-23T21:00:28Z
   Total Products: 247
 - [Elektromobily](https://www.driveto.cz/collections/elektromobily): Elektromobily na Operativní leasing pro firmy, podnikatele i soukromé osoby. Vyberte si nové auto a jednoduše jezděte.
-  Updated: 2026-12-17T00:00:34Z
-  Total Products: 28
+  Updated: 2026-12-23T19:00:30Z
+  Total Products: 29
 - [Skladové vozy](https://www.driveto.cz/collections/skladove-vozy): Skladové vozy na Operativní leasing pro firmy, podnikatele i soukromé osoby. Vyberte si nové auto a jednoduše jezděte.
-  Updated: 2026-12-17T00:00:31Z
-  Total Products: 137
+  Updated: 2026-12-23T21:00:28Z
+  Total Products: 130
 - [Akční nabídky](https://www.driveto.cz/collections/akcni-nabidky): Akční nabídky na Operativní leasing pro firmy, podnikatele i soukromé osoby. Vyberte si nové auto a jednoduše jezděte.
-  Updated: 2026-12-16T22:00:31Z
-  Total Products: 58
+  Updated: 2026-12-23T19:00:32Z
+  Total Products: 50
 - [Užitkové vozy](https://www.driveto.cz/collections/uzitkove-vozy): Užitkové vozy na Operativní leasing pro firmy, podnikatele i soukromé osoby. Vyberte si nové auto a jednoduše jezděte.
-  Updated: 2026-12-14T09:05:55Z
+  Updated: 2026-12-21T10:57:13Z
   Total Products: 0
 - [Osobní vozy](https://www.driveto.cz/collections/osobni-vozy): Osobní vozy na Operativní leasing pro firmy, podnikatele i soukromé osoby. Vyberte si nové auto a jednoduše jezděte.
-  Updated: 2026-12-17T00:00:29Z
-  Total Products: 297
+  Updated: 2026-12-23T21:00:29Z
+  Total Products: 299
 - [Plug-in vozy](https://www.driveto.cz/collections/plug-in): Plug-in vozy na Operativní leasing pro firmy, podnikatele i soukromé osoby. Vyberte si nové auto a jednoduše jezděte.
-  Updated: 2026-12-14T12:20:34Z
+  Updated: 2026-12-21T10:57:13Z
   Total Products: 10
 - [Mild hybrid vozy](https://www.driveto.cz/collections/mild-hybrid): Mild hybridy na Operativní leasing pro firmy, podnikatele i soukromé osoby. Vyberte si nové auto a jednoduše jezděte.
   Updated: 2026-10-23T06:21:09Z
   Total Products: 0
 - [Včetně zimních pneumatik](https://www.driveto.cz/collections/vcetne-zimnich-pneumatik): Operativní leasing se zimními pneumatikami pro firmy, podnikatele i soukromé osoby. Vyberte si nové auto a jednoduše jezděte.
-  Updated: 2026-12-16T09:00:28Z
+  Updated: 2026-12-22T12:14:52Z
   Total Products: 7
 - [Operativní leasing Driveto](https://www.driveto.cz/collections/all): Operativní leasing od Driveto: nové auto bez starostí, bez akontace, s pojištěním a servisem v ceně. Pro firmy i jednotlivce. Vyberte si online!
-  Updated: 2026-12-17T00:00:33Z
-  Total Products: 299
+  Updated: 2026-12-23T21:00:27Z
+  Total Products: 301
 - [Operativní leasing aut: akční nabídky Black Friday](https://www.driveto.cz/collections/black-friday): Akční nabídky Black Friday na operativní leasing aut. Bez akontace a s pojištěním v ceně, pro firmy i soukromé osoby. Vyberte si vůz online.
-  Updated: 2026-11-30T07:38:25Z
+  Updated: 2026-12-21T10:57:13Z
   Total Products: 0
 - [Vánoční nabídka aut na operativní leasing](https://www.driveto.cz/collections/vanoce): Vánoční nabídka Driveta: nová auta na operativní leasing pro firmy, podnikatele i soukromé osoby, bez akontace a s pravidelnou měsíční splátkou. U každé nabídky najdete délku pronájmu, roční nájezd a co splátka zahrnuje, třeba pojištění, servis nebo zimní pneumatiky, pokud jsou její součástí. Termín převzetí a všechny podrobnosti s vámi vždy domluví náš prodejce podle konkrétního vozu.
-  Updated: 2026-12-16T12:20:22Z
-  Total Products: 23
+  Updated: 2026-12-23T07:40:01Z
+  Total Products: 21
 - [Novoroční výprodej](https://www.driveto.cz/collections/vyprodej): Novoroční výprodej aut na operativní leasing za nejlepší ceny. Žádné dlouhé čekací lhůty a složité podmínky - prostě si vyberte, podepíšete smlouvu a jezdíte.
-  Updated: 2026-10-23T06:21:09Z
+  Updated: 2026-12-21T10:57:32Z
   Total Products: 0
 - [All Products (ChatGPT-AI Product Description)](https://www.driveto.cz/collections/all-products-chatgpt-ai-product-description): Bulk Description Generator This hidden collection is created exclusively to help you generate product descriptions for all your products at once—it remains hidden from your storefront. Steps to Generate All Product Descriptions: Start on the Home Screen: Open the app's home screen and follow the easy flow for content generation. Select "Entire Collection" to be redirected to the collection order page and click Start. Select Your Collection: Choose this collection All Products (ChatGPT-AI Product Description) for which you want to generate descriptions. Generate Descriptions: Click the Generate button to automatically create new product descriptions for all the products in the selected collection. This streamlined process lets you update your product details quickly and efficiently, boosting your store's SEO and customer engagement without affecting your live storefront.
-  Updated: 2026-12-16T13:37:06Z
-  Total Products: 386
+  Updated: 2026-12-23T13:27:35Z
+  Total Products: 398
 - [Speciální nabídky](https://www.driveto.cz/collections/retence): Speciální nabídky od Driveto, neveřejné #nofollow #noindex
-  Updated: 2026-12-16T13:37:06Z
-  Total Products: 8
+  Updated: 2026-12-23T11:34:07Z
+  Total Products: 7
 - [Dodávky na operativní leasing](https://www.driveto.cz/collections/operativni-leasing-dodavka): Dodávky a MPV na operativní leasing pro firmy, živnostníky i soukromé osoby. Bez akontace, pojištění a servis v jedné měsíční splátce. Vyberte si online.
-  Updated: 2026-12-14T12:20:34Z
+  Updated: 2026-12-23T12:13:28Z
   Total Products: 18
 - [Operativní leasing na rok (12 měsíců)](https://www.driveto.cz/collections/operativni-leasing-na-rok): Auto na operativní leasing na 12 měsíců bez akontace. Pojištění a servis máte v měsíční splátce, po roce auto jednoduše vrátíte. Vyberte si vůz online.
-  Updated: 2026-12-16T08:16:30Z
+  Updated: 2026-12-23T12:13:28Z
   Total Products: 16
 - [Operativní leasing do 5 000 Kč měsíčně](https://www.driveto.cz/collections/operativni-leasing-do-5000): Auta na operativní leasing do 5 000 Kč měsíčně. Bez akontace, s pojištěním a servisem v ceně, pro firmy i soukromé osoby. Prohlédněte si aktuální nabídku.
-  Updated: 2026-12-16T12:20:22Z
-  Total Products: 9
+  Updated: 2026-12-23T12:13:28Z
+  Total Products: 10
 - [Krátkodobý operativní leasing](https://www.driveto.cz/collections/kratkodoby-operativni-leasing): Krátkodobý operativní leasing na 9 měsíců, bez smlouvy na několik let. Nové auto bez akontace, pojištění a servis v měsíční splátce. Vyberte si online.
   Updated: 2026-12-14T09:04:54Z
   Total Products: 1
@@ -565,76 +565,76 @@ Operativní leasing je forma financování vozidel, kde klient platí měsíčn�
   Updated: 2026-12-12T12:22:55Z
   Total Products: 1
 - [SUV na operativní leasing](https://www.driveto.cz/collections/suv-na-operativni-leasing): Operativní leasing SUV pro rodinu i firmu. Nová SUV bez akontace, s pojištěním a servisem v měsíční splátce. Porovnejte modely a vyberte si online.
-  Updated: 2026-12-16T13:37:06Z
-  Total Products: 142
+  Updated: 2026-12-23T12:13:28Z
+  Total Products: 136
 - [Toyota Hybrid na operativní leasing](https://www.driveto.cz/collections/toyota-hybrid-operativni-leasing): Hybridní Toyota na operativní leasing bez akontace. Úsporná Corolla, RAV4 a další modely s pojištěním a servisem v ceně. Vyberte si hybrid online.
-  Updated: 2026-12-15T12:18:39Z
+  Updated: 2026-12-23T12:13:28Z
   Total Products: 15
 - [Full service operativní leasing](https://www.driveto.cz/collections/full-service-operativni-leasing): Operativní leasing včetně servisu: prohlídky a údržba v jedné měsíční splátce. Full service bez akontace pro firmy i jednotlivce. Vyberte si online.
-  Updated: 2026-12-16T13:37:06Z
-  Total Products: 182
+  Updated: 2026-12-23T12:13:28Z
+  Total Products: 188
 - [Operativní leasing 4x4](https://www.driveto.cz/collections/operativni-leasing-4x4): Auta s pohonem 4x4 na operativní leasing. SUV i kombi s pohonem všech kol bez akontace, s pojištěním a servisem v ceně. Vyberte si vůz 4x4 online.
-  Updated: 2026-12-16T13:37:06Z
-  Total Products: 63
+  Updated: 2026-12-23T12:13:28Z
+  Total Products: 65
 - [Toyota Corolla Hybrid na operativní leasing](https://www.driveto.cz/collections/toyota-corolla-hybrid-operativni-leasing): Toyota Corolla Hybrid na operativní leasing bez akontace. Nízká spotřeba, pojištění a servis v jedné měsíční splátce. Vyberte si Corollu online.
-  Updated: 2026-12-15T12:18:39Z
+  Updated: 2026-12-23T12:13:28Z
   Total Products: 3
 - [Operativní leasing s automatickou převodovkou](https://www.driveto.cz/collections/operativni-leasing-automaticka-prevodovka): Auta s automatickou převodovkou na operativní leasing. Bez akontace, s pojištěním a servisem v měsíční splátce, pro firmy i jednotlivce. Vyberte si online.
-  Updated: 2026-12-16T13:37:06Z
-  Total Products: 215
+  Updated: 2026-12-23T12:13:28Z
+  Total Products: 216
 - [Operativní leasing Toyota: akční nabídky](https://www.driveto.cz/collections/operativni-leasing-toyota-akce): Aktuální akční nabídky operativního leasingu Toyota. Hybridní modely bez akontace, s pojištěním a servisem v ceně. Prohlédněte si akce a vyberte online.
   Updated: 2026-11-12T13:47:34Z
   Total Products: 0
 - [Operativní leasing s vysokým nájezdem](https://www.driveto.cz/collections/operativni-leasing-vysoky-najezd): Operativní leasing pro delší trasy s ročním nájezdem 50 000 km. Bez akontace, pojištění a servis v měsíční splátce. Vyberte si auto pro vysoký nájezd.
-  Updated: 2026-12-16T13:51:29Z
-  Total Products: 57
+  Updated: 2026-12-23T12:13:28Z
+  Total Products: 53
 - [Elektromobily Škoda na operativní leasing](https://www.driveto.cz/collections/operativni-leasing-elektroauto-skoda): Elektromobil Škoda na operativní leasing bez akontace. Enyaq, Elroq či Epiq s pojištěním a servisem v jedné měsíční splátce. Vyberte si elektroauto online.
-  Updated: 2026-12-01T12:21:06Z
+  Updated: 2026-12-17T12:18:01Z
   Total Products: 5
 - [Operativní leasing s nájezdem 30 000 km ročně](https://www.driveto.cz/collections/operativni-leasing-30000-km): Auta na operativní leasing s ročním nájezdem 30 000 km. Bez akontace, s pojištěním a servisem v ceně, pro firmy i soukromé osoby. Vyberte si online.
-  Updated: 2026-12-16T13:51:29Z
+  Updated: 2026-12-23T12:13:28Z
   Total Products: 186
 - [Nejlevnější operativní leasing Toyota](https://www.driveto.cz/collections/nejlevnejsi-operativni-leasing-toyota): Nejlevnější Toyoty na operativní leasing seřazené od nejnižší splátky. Bez akontace, s pojištěním a servisem v ceně. Najděte si levnou Toyotu online.
-  Updated: 2026-12-15T12:18:39Z
+  Updated: 2026-12-23T12:13:28Z
   Total Products: 30
 - [Kombi na operativní leasing](https://www.driveto.cz/collections/operativni-leasing-kombi): Rodinné kombi na operativní leasing s velkým kufrem. Bez akontace, pojištění a servis v jedné měsíční splátce. Vyberte si kombi pro rodinu i firmu online.
-  Updated: 2026-12-16T12:20:22Z
+  Updated: 2026-12-22T12:14:52Z
   Total Products: 38
 - [Operativní leasing do 8 000 Kč měsíčně](https://www.driveto.cz/collections/operativni-leasing-do-8000): Auta na operativní leasing do 8 000 Kč měsíčně. Bez akontace, s pojištěním a servisem v ceně, pro firmy i soukromé osoby. Prohlédněte si aktuální nabídku.
-  Updated: 2026-12-16T12:20:22Z
-  Total Products: 91
+  Updated: 2026-12-23T12:13:28Z
+  Total Products: 85
 - [Operativní leasing aut se 7 místy](https://www.driveto.cz/collections/operativni-leasing-7-mist): Sedmimístná auta na operativní leasing pro velkou rodinu i firmu. Bez akontace, pojištění a servis v měsíční splátce. Vyberte si auto se 7 místy online.
-  Updated: 2026-12-16T13:37:06Z
-  Total Products: 19
+  Updated: 2026-12-23T12:13:28Z
+  Total Products: 20
 - [Operativní leasing na 24 měsíců](https://www.driveto.cz/collections/operativni-leasing-24-mesicu): Auto na operativní leasing na 24 měsíců bez akontace. Pojištění a servis v jedné měsíční splátce, po dvou letech přesednete do nového. Vyberte si online.
-  Updated: 2026-12-16T12:20:22Z
-  Total Products: 23
+  Updated: 2026-12-23T12:13:28Z
+  Total Products: 30
 - [Operativní leasing s nájezdem 40 000 km ročně](https://www.driveto.cz/collections/operativni-leasing-40000-km-rocne): Auta na operativní leasing s ročním nájezdem 40 000 km pro časté cesty. Bez akontace, s pojištěním a servisem v ceně. Vyberte si vůz online.
-  Updated: 2026-12-16T13:51:29Z
-  Total Products: 74
+  Updated: 2026-12-23T12:13:28Z
+  Total Products: 66
 - [Městské auto na operák](https://www.driveto.cz/collections/mestske-auto-na-operak): Malé a úsporné auto do města na operativní leasing. Snadné parkování, bez akontace, pojištění a servis v měsíční splátce. Vyberte si městské auto online.
-  Updated: 2026-12-16T12:20:22Z
-  Total Products: 53
+  Updated: 2026-12-23T12:13:28Z
+  Total Products: 59
 - [Operativní leasing do 10 000 Kč měsíčně](https://www.driveto.cz/collections/operativni-leasing-do-10-tisic): Auta na operativní leasing do 10 000 Kč měsíčně. Bez akontace, s pojištěním a servisem v ceně, pro firmy i soukromé osoby. Prohlédněte si aktuální nabídku.
-  Updated: 2026-12-16T12:20:22Z
-  Total Products: 130
+  Updated: 2026-12-23T12:13:28Z
+  Total Products: 124
 - [Operativní leasing bez servisu](https://www.driveto.cz/collections/operativni-leasing-bez-servisu): Operativní leasing bez servisu ve splátce pro ty, kdo si údržbu auta zajišťují sami. Bez akontace a s nižší měsíční splátkou. Vyberte si auto online.
-  Updated: 2026-12-16T10:08:17Z
-  Total Products: 47
+  Updated: 2026-12-23T12:13:28Z
+  Total Products: 41
 - [Operativní leasing s nájezdem 20 000 km ročně](https://www.driveto.cz/collections/operativni-leasing-20000-km): Auta na operativní leasing s ročním nájezdem 20 000 km. Bez akontace, s pojištěním a servisem v ceně, pro firmy i soukromé osoby. Vyberte si online.
-  Updated: 2026-12-16T13:51:29Z
+  Updated: 2026-12-23T12:13:28Z
   Total Products: 220
 - [Škoda Kodiaq na operativní leasing](https://www.driveto.cz/collections/operativni-leasing-skoda-kodiaq): Škoda Kodiaq na operativní leasing pro rodinu i firmu. Velké SUV až pro sedm osob, i s pohonem 4x4, bez akontace. Co splátka zahrnuje, vidíte u každé nabídky.
-  Updated: 2026-12-16T12:20:22Z
+  Updated: 2026-12-23T12:13:28Z
   Total Products: 11
 - [Škoda Kamiq na operativní leasing](https://www.driveto.cz/collections/operativni-leasing-skoda-kamiq): Škoda Kamiq na operativní leasing. Kompaktní SUV do města i na výlety bez akontace a s pevnou měsíční splátkou. Co splátka zahrnuje, vidíte u každé nabídky.
-  Updated: 2026-12-16T12:20:22Z
+  Updated: 2026-12-22T12:14:52Z
   Total Products: 11
 - [Škoda Octavia na operativní leasing](https://www.driveto.cz/collections/operativni-leasing-skoda-octavia): Škoda Octavia a Octavia Combi na operativní leasing pro firmy, OSVČ i rodiny. Bez akontace a s pevnou splátkou. Co splátka zahrnuje, vidíte u každé nabídky.
-  Updated: 2026-12-16T12:20:22Z
+  Updated: 2026-12-21T12:14:31Z
   Total Products: 5
 - [Chery na operativní leasing](https://www.driveto.cz/collections/operativni-leasing-chery): Chery na operativní leasing pro rodinu i firmu. Velká čínská SUV až pro sedm osob, i s pohonem 4x4, bez akontace. Co splátka zahrnuje, vidíte u každé nabídky.
-  Updated: 2026-12-16T12:20:22Z
+  Updated: 2026-12-22T12:14:52Z
   Total Products: 7
 
 ## Blogs
@@ -2097,6 +2097,10 @@ Operativní leasing je forma financování vozidel, kde klient platí měsíčn�
 <p dir="ltr"><span>Vybrali jsme šest čínských aut, která si můžete rovnou vzít na operativní leasing. Všechny pocházejí z aktuální nabídky Driveto. U každého modelu najdete, komu dává smysl, kde má slabší místo a jaké nabídky jsou k němu teď dostupné.</span></p>
     Updated: 2026-12-10T11:28:06Z
     Author: Jakub Dvoracek
+    Tags: Výběr auta
+  - [Jaké SUV 4×4 si vybrat? Nejlepší SUV 4x4 z naší nabídky](https://www.driveto.cz/blogs/clanky/jake-suv-4-x-4-si-vybrat): <p><meta charset="utf-8"><span>Nejlepší SUV 4×4 je to, které odpovídá vašemu způsobu jízdy. Jiné auto dává smysl na hory s nabíjením doma, jiné pro sedmičlennou rodinu a jiné pro tahání přívěsu, protože pohon všech kol řeší trakci, ne velikost ani spotřebu. Níže najdete SUV 4×4 rozdělená podle pohonu, značky, velikosti a rozpočtu a ke každé skupině konkrétní vozy s ověřeným pohonem všech kol.</span></p>
+    Updated: 2026-12-17T11:07:27Z
+    Author: Jakub Dvořáček
     Tags: Výběr auta
 
 ## Store Pages
