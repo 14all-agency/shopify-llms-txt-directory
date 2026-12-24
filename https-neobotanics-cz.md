@@ -34,26 +34,26 @@ Doc. Ing. Petr Kaštánek, Ph.D. je:
 - Contact Email: info@neobotanics.cz
 - Contact Phone: +420776187414
 - Address: Ocelářská 392/9, Praha 9
-- Updated At: 2026-12-16T00:42:23.137Z
+- Updated At: 2026-12-24T00:42:27.369Z
 
 ## Products
 
 - [Neobotanics CBD Skin Repair Balm jemný konopný balzám  30 ml](https://neobotanics.cz/products/cbd-skin-repair-balzam-30ml): Jemný bohatý přírodní balzám s kanabidiolem, konopným, jojobovým a rakytníkovým olejem. Vhodný k péči o suchou a podrážděnou pokožku. Speciální emulzní konzistence balzámu obsahující 95 % pěstících olejů a vosků a 5 % hydratačního glycerolu, vytváří na pokožce jemný a prodyšný ochranný film. Bez konzervačních látek a parfémů, je vhodný i pro vegany. Balzám může být použit i na pokožku s lupénkou, dermatitidou a ekzémem. ÚČINNÉ LÁTKY: Kanabidiol (CBD), izolovaný z rostliny konopí vykazuje účinky proti volným radikálům, které vznikají v kůži v důsledku UV záření. Bisabolol získaný ze stromu candeia je přírodní účinná látka užívaná i pro problematickou a podrážděnou pokožku díky svým zklidňujícím a o pokožku pečujícím účinkům. Bambucké máslo se rychle vstřebává do pokožky, poskytuje vynikající ochranu pleti. Jojobový vosk bohatý na vitamíny E a B je skvělou volbou pro zlepšení celkového stavu pokožky. Guaiazulene – přírodní látka izolovaná z modrého heřmánku. Má přirozeně modrou barvu, které v kombinaci se žlutým rakytníkovým olejem vytváří příjemnou žluto-zelenou barvu balzámu. Rakytníkový olej zklidňuje pokožku. Obsahuje přirozeně vitamin E a beta-karoten. Mimóza - vosk z akátu (Mimosa) má obsahuje volné fytosteroly a alifatické monoestery (C38 až C48). Ty vytváří na pokožce jemný hydratační film. Vitamin E je antioxidant rozpustný v tucích, který je důležitý pro udržení zdravé pokožky.
-  Updated: 2026-12-15T17:52:13Z
+  Updated: 2026-12-16T10:50:27Z
   Vendor: NEOBOTANICS
   Product Type: Health Care
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0273/5675/8149/products/Neo_products-16.jpg?v=1755796777
   Price: 300,00 Kč CZK
 - [Neobotanics Cannazulene CBD balzám pro zklidnění pokožky 30 ml](https://neobotanics.cz/products/cannazulene-cbd-balzam-30ml): CANNAZULENE - konopná regenerační balzámová mast s CBD a heřmánkem řady NEOBOTANICS  Therapy. Obsahuje kanabidiol, konopný olej, vitamín E, účinné látky z heřmánku: modrý guaiazulen, bisabolol a esenciální olej z modrého heřmánku. Vhodná pro péči o pokožku s drobnými popáleninami, jizvami či záněty. Napomáhá ke zklidnění zanícené, suché a podrážděné kůže a podporuje její regeneraci bez tvorby výrazných jizev.
-  Updated: 2026-12-15T12:20:29Z
+  Updated: 2026-12-18T14:50:28Z
   Vendor: NEOBOTANICS
   Product Type: Skin Care
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0273/5675/8149/products/Neo_products-17.jpg?v=1755796776
   Price: 300,00 Kč CZK
 - [Neobotanics CBD Anti-Edema Gel osvěžující emulzní gel pro masáž pokožky s otoky 100 ml](https://neobotanics.cz/products/cbd-anti-edema-gel-100ml): Výhodná cena za 100 ml. Okamžitě osvěžující emulzní gel pro pokožku s otoky, vhodný při lipedému, lymfedému i otocích nohou a rukou.
-  Updated: 2026-12-15T20:12:15Z
+  Updated: 2026-12-21T10:50:33Z
   Vendor: NEOBOTANICS
   Product Type: Health Care
   Availability: Available
@@ -66,7 +66,7 @@ Doc. Ing. Petr Kaštánek, Ph.D. je:
     Image: https://cdn.shopify.com/s/files/1/0273/5675/8149/products/nb_anti-edema-pumpa_bg_71e30c47-6a99-4be9-b709-d961a85f7638.jpg?v=1773657042
     Price: 1 750,00 Kč CZK
 - [Neobotanics CBD Anti-Cellulite & Slimming Body Serum tělové sérum pro péči o pokožku se sklonem k celulitidě 100 ml](https://neobotanics.cz/products/cbd-anti-celulitida-serum-100ml): CBD Anti-Cellulite Slimming Body Gel s ISO-SLIM COMPLEX™ podporuje redukci celulitidy, zpevnění a elasticitu pokožky.
-  Updated: 2026-12-15T11:50:28Z
+  Updated: 2026-12-23T13:55:58Z
   Vendor: NEOBOTANICS
   Product Type: Health Care
   Availability: Available
@@ -79,14 +79,14 @@ Doc. Ing. Petr Kaštánek, Ph.D. je:
     Image: https://cdn.shopify.com/s/files/1/0273/5675/8149/products/nb_anti-cellulite_bg_03bca7ed-63d5-4198-b1a5-5e87c2d6a96a.jpg?v=1773656944
     Price: 2 650,00 Kč CZK
 - [Neobotanics Polar Plankton Omega-3 Plus kapsle s olejem z antarktického krilu 60 kapslí](https://neobotanics.cz/products/omega-3-antarkticky-krill-60-kapsli): Doplněk stravy s krillovým olejem a astaxanthinem. 60 kapslí (50 g). Polar Plankton Omega-3 Plus je významným zdrojem omega-3 nenasycených mastných kyselin EPA (eikosapentaenová) a DHA (dokosahexaenová), které přispívají k normální činnosti srdce. Omega-3 mastné kyseliny jsou zde převážně vázány na fosfolipidy. Tato unikátní fosfolipidová struktura zajišťuje účinné využití mastných kyselin EPA a DHA a jejich cílenou distribuci přímo do příslušných tkání srdce, mozku, očí, kloubů atd. Cholin, který je přirozenou součástí oleje z Krillu, přispívá k normálnímu metabolismu lipidů a k udržení normální funkce jater. Jedna kapsle obsahuje vysokou dávku 590 mg čistého, za studena extrahovaného filtrovaného krillového oleje, který byl očištěn od nežádoucích mořských solí a triglyceridů za účelem získání EPA a DHA, které jsou pro organismus okamžitě biologicky dostupné a účinnější než EPA a DHA z rybího oleje. Malé tobolky z měkkého gelu jsou snadno polykatelné a bez rybího zápachu. Obsah ve 2 kapslích (doporučená denní dávka): POLAR PLANKTON OMEGA-3 PLUS obsahuje olej, který se získává z rychle rostoucího mořského planktonu, krunýřovky krillové (Euphausia superba) žijící v Antarktického oceánu. Olej z krunýřovky krillové přirozeně obsahuje také prospěšný cholin, fosfolipidy a astaxanthin. Kapsle NEOBOTANICS používají pouze krilový olej získaný pomocí technologie ECO Harvesting Technology. Tím je zajištěno, že na jedné straně jsou zachovány všechny cenné složky krillu, a na druhé straně metoda šetrného chytání účinně zabraňuje nežádoucím vedlejším úlovkům. Je samozřejmé, že jsou dodržovány přísně omezené rybolovné kvóty krillu. MSC certifikace. Krunýřovka krillová je druhem planktonu hojně se vyskytující v oceánech kolem Antarktidy. Živí se mořskými řasami, které produkují omega-3 mastné kyseliny. Ty se pak v jejich tělech akumulují a jsou následně extrahovány ve formě oleje. Řasy jsou také přirozeným zdrojem astaxanthinu, který propůjčuje oleji jeho typickou červenou barvu. Vzhledem k tomu, že Antarktický krill roste velmi rychle, stojí na samotném dně potravního řetězce a vyskytuje se pouze ve vodách Antarktidy, není v takové míře vystaven ohrožen zvýšenou koncentrací nahromaděných kontaminantů jako ryby, z nichž se produkuje rybí olej. Dle provedených klinických studií* je efektivní užívat omega-3 mastné kyseliny ve formě fosfolipidů. Díky tomu jsou kapsle s olejem z krillu menší než většina kapslí s rybím olejem a zvyšují tak komfort při užívání. Další výhodou je rozpustnost fosfolipidů ve vodě, která tak pomáhá zmírňovat reflux a nepříjemné žaludeční pocity při užívání velkých kapslí. Astaxanthin, který se přirozeně vyskytuje v krillovém oleji, pomáhá udržet dlouhodobou stabilitu omega-3 mastných kyselin. *Int. J. Mol. Sci. 2012, 13, 15401-15419. Marine Omega-3 Phospholipids: Metabolism and Biological Activities. Proč jsou omega-3 nenasycené mastné kyseliny tak důležité? Dozvíte se v článku na našem blogu: Krilový olej a jeho fosfolipidy: klíč k zdravému srdci Co vše může krilový olej pozitivně ovlivnit? Více ve článku: Krilový olej jako zdroj mořských Omega-3. Proč by vás měl zajímat?
-  Updated: 2026-12-15T21:06:28Z
+  Updated: 2026-12-23T13:34:39Z
   Vendor: NEOBOTANICS
   Product Type: Doplněk stravy
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0273/5675/8149/files/Polar_Plankton_Omega3_nadhled_e-shop_1200_1.webp?v=1794510767
   Price: 690,00 Kč CZK
 - [Neobotanics Pure chlorella bio](https://neobotanics.cz/products/premium-pure-chlorella-bio): Doplněk stravy, 180 tablet / 90g Sladkovodní mikrořasa chlorella patří mezi tzv. "zelené superpotraviny", tedy potraviny zelené barvy s výbornými nutričními vlastnostmi. ÚČINKY: Podporuje čistící funkci jater. Přispívá ke správné funkci imunitního systému, podporuje trávení a metabolismus. ZPRACOVÁNÍ: Chlorella má velmi pevné buněčné stěny, které jsou pro lidský trávicí systém téměř nestravitelné. Abychom mohli plně využít její nutriční bohatství, musí být tyto stěny mechanicky nebo enzymaticky narušeny. Tento proces zajišťuje, že všechny cenné látky obsažené v chlorelle jsou pro tělo snadno dostupné. Při výběru chlorelly proto vždy dbejte na kvalitu a zpracování. Chlorella s narušenými buněčnými stěnami jsou zárukou, že vaše tělo získá maximum benefitů z této jedinečné mikrořasy. Pokud tedy chcete naplno využít chlorella účinky, volte produkty s ověřeným způsobem zpracování. NEOBOTANICS PURE CHLORELLA BIO je 100% sladkovodní mikrořasa Chlorella vulgaris s narušenou buněčnou stěnou pro zvýšení biologické účinnosti a stravitelnosti. Je to vysoce kvalitní řasa kultivovaná podle přísných podmínek pěstování BIO potravin. BIO produkty nemají přidaná barviva, aromata, konzervanty ani jiné přidané chemické látky. CZ-BIO-ABCERT-02 Chcete se dozvědět o detoxikaci ještě více? Více ve článcích na našem BLOGU: PŘÍRODNÍ DETOXIKACE ORGANISMU? VAŠE TĚLO VÁM PODĚKUJEDetoxikace pomáhá tělu zbavit se toxinů a podporuje zdraví i vitalitu. Zjistěte, jak přirozeně podpořit detoxikační procesy. CHLORELLA A JEJÍ ÚČINKY: DETOXIKACE, IMUNITA A VITALITA Přírodní elixír pro detoxikaci a podporu imunity
-  Updated: 2026-12-10T21:35:51Z
+  Updated: 2026-12-17T10:35:31Z
   Vendor: NEOBOTANICS
   Product Type: 
   Availability: Available
@@ -100,14 +100,14 @@ Doc. Ing. Petr Kaštánek, Ph.D. je:
   Image: https://cdn.shopify.com/s/files/1/0273/5675/8149/products/Neo_products-23.jpg?v=1755796771
   Price: 350,00 Kč CZK
 - [Neobotanics Zelený Ječmen Bio prášek z mladých výhonků ječmene 150 g](https://neobotanics.cz/products/zeleny-jecmen-bio-150g): Doplněk stravy, 150g. Prášek vyrobený z mladých výhonků zeleného BIO ječmene pro přípravu svěžího zeleného nápoje. Působí jako antioxidant – chrání buňky před oxidačním poškozením. Obsahuje též chlorofyl a kyselinu listovou, která přispívá ke snížení míry únavy a vyčerpání, k normální činnosti imunitního systému a k normální psychické činnosti. Pro výrobu zeleného prášku z Neobotanics® ZELENÉHO JEČMENE BIO používáme pouze výhonky nejvyšší kvality, které jsou pěstovány ekologickým způsobem na certifikovaných ekologických farmách, bez použití pesticidů a umělých hnojiv, v půdě bohaté na živiny. V těchto ideálních podmínkách spojených s vysokým UV zářením roste na živiny bohatý ječmen, sytě zelené barvy smaragdového odstínu, kterou mu dává vysoký obsah chlorofylu. Sklízí se pouze horní části výhonků ječmene, které obsahují nejvyšší koncentraci účinných látek. Tyto výhonky jsou ve správný čas šetrně sklizeny a po sklizení do 60 minut usušeny při minimálních teplotách, aby si zachovaly maximum výživných látek. CZ-BIO-ABCERT-02
-  Updated: 2026-12-14T09:05:22Z
+  Updated: 2026-12-18T09:05:27Z
   Vendor: NEOBOTANICS
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0273/5675/8149/products/Neo_products-24.jpg?v=1755796770
   Price: 470,00 Kč CZK
 - [Neobotanics CBD Anti-Varix Leg Gel  pro osvěžení a masáž těžkých a unavených nohou 100 ml](https://neobotanics.cz/products/anti-varix-leg-gel-100ml): Osvěžující gel-krém na těžké a unavené nohy s otoky a křečovými žilami. Kombinuje kanabidiol (CBD) v nano-formě.
-  Updated: 2026-12-15T07:40:55Z
+  Updated: 2026-12-16T07:35:37Z
   Vendor: NEOBOTANICS
   Product Type: Health Care
   Availability: Available
@@ -128,7 +128,7 @@ Doc. Ing. Petr Kaštánek, Ph.D. je:
   Image: https://cdn.shopify.com/s/files/1/0273/5675/8149/files/Neolipo_D3_K2_nadhled_e-shop_1200.webp?v=1794514546
   Price: 590,00 Kč CZK
 - [Neobotanics NeoLipo C+ Forte liposomální vitamin C 60 kapslí](https://neobotanics.cz/products/neolipo-c-forte-60-kapsli): Doplněk stravy s vysokým obsahem vitaminu C, D, zinku, bioflavonoidů, extraktů bezinky, šípku a quercetinu v kapslích. 60 kapslí (40g) Vitamin C obsažený v práškové pro-liposomální formě přispívá ke snížení míry únavy a vyčerpání a spolu s vitaminem D napomáhá normální funkci imunitního systému. Člověk neumí vitamin C vytvářet a musí jej získávat z potravy. Vitamíny jsou přírodní látky, které jsou pro člověka nepostradatelné, protože si je až na malé výjimky neumí ve svém organismu vytvořit. Vitamin C (kyselina L-askorbová) je velmi důležitý vitamin. Významně ovlivňuje aktivitu všech hlavních regulačních systémů, a to nervového, endokrinního a imunitního. Jsou syntetický a přírodní vitamin C skutečně stejné? Čtěte na našem BLOG článku Syntetický nebo přírodní vitamin C? Vyrobeno pomocí technologie NEOLIPO™, vyvinuté v rámci originálního českého výzkumu. Výsledkem této unikátní technologie je stav, kdy vitamin C a bioflavonoidy (extrakty ze šípku, bezu a jerlínu) jsou zapouzdřeny v jádře lipozomu, obklopeny fosfolipidovou dvojvrstvou ochrannou membránou. Tato lipozomální forma umožňuje výrazně lepší využitelnost vitaminu C organismem. ÚČINNÉ LÁTKY: Vitamín C přispívá k:- normální funkci imunitního systému- snížení míry únavy a vyčerpání- ochraně buněk před oxidativním stresem- normální psychické činnosti- normální činnosti nervové soustavy- normální tvorbě kolagenu pro normální funkci krevních cév, kostí, chrupavek, dásní, kůže a zubů- normálnímu energetickému metabolismu- regeneraci redukované formy vitaminu E Vitamín D přispívá k:- normální funkci imunitního systému- udržení normálního stavu kostí a zubů- udržení normální činnosti svalů- normálnímu vstřebávání/využití vápníku a fosforu- normální hladině vápníku v krvi Zinek přispívá k:- normální funkci imunitního systému- normální plodnosti a reprodukci- ochraně buněk před oxidativním stresem- udržení normálního stavu kostí, vlasů, nehtů, pokožky a zrakuExtrakt plodu bezinky obsahuje anthokyanidiny známé svými antioxidačními účinky. Černý bez je také tradičně užíván k podpoře přirozené imunity.Extrakty šípku – obsahuje přírodní vitamín C a flavonoidy, které podporují účinky vitamínu CQuercetin – bioflavonoid podporují účinky vitamínu C izolovaný z jerlínu japonského Jak vybrat kvalitní lipozomální vitamin C? Dozvíte se ve článku na našem blogu. Enkapsulace bioaktivních látek do lipozomů, původně limitovaná na oblast farmaceutických přípravků, je aktuálně jedním z nejmodernějších trendů v odvětvích nutraceutik i funkční kosmetiky, neboť může stále uvědomělejším zákazníkům nabídnout produkty s vysokou biologickou dostupností a dlouhou stabilitou bioaktivních látek, formulované s využitím modernějších vědeckých i technologických poznatků. Lipozomy jsou sférické vezikuly sestávající z jedné nebo více koncentrických fosfolipidových dvojvrstev, které obklopují jádro tvořené vodou nebo vodným roztokem hydrofilních látek (v našem případě vitaminu C). Vzhledem k tomu, že lipozomy jsou netoxické a biologicky odbouratelné, představují účinný systém pro podávání řady nutraceutik. Účinné podávání vitaminu C orální cestou vyžaduje snížení rychlosti jeho degradace ve střevě a usnadnění jeho absorpce. Vitamin C se obvykle podává orálně v krystalické formě nebo jako roztok, což ho činí náchylným k degradaci v gastrointestinálním traktu, zejména v přítomnosti iontů kovů. Degradaci vitaminu C lze účinně snížit jeho spojením s hydrofilně-hydrofobním rozhraním, které mohou zajistit lipidové agregáty, jako jsou právě lipozomy. Snižují degradaci vitaminu C v gastrointestinálním traktu, zpomalují jeho uvolňování a zvyšují absorpci. Kromě toho nelze přehlédnout, že lipidy, zejména fosfatidylcholiny, jsou důležitou složkou vyvážené stravy.
-  Updated: 2026-12-15T16:34:15Z
+  Updated: 2026-12-23T13:34:41Z
   Vendor: NEOBOTANICS
   Product Type: Doplněk stravy
   Availability: Available
@@ -205,7 +205,7 @@ Doc. Ing. Petr Kaštánek, Ph.D. je:
   Image: https://cdn.shopify.com/s/files/1/0273/5675/8149/files/nb_Neocellium.webp?v=1779977451
   Price: 780,00 Kč CZK
 - [Neobotanics Arthro-8 complex forte doplněk stravy pro kloubní výživu s kolagenem NATICOL 60 kapslí](https://neobotanics.cz/products/arthro-pro-komplex-forte-na-kosti-a-klouby-doplnek-stravy): Doplněk stravy pro kloubní výživu. 60 kapslí (31,2g). Bosvélie s kurkum pomáhají udržovat normální stav kostí a kloubů. Šípek pomáhá proti pocitu těžkých nohou. Vitamin C přispívá k normální tvorbě kolagenu pro normální funkci chrupavek. Mangan přispívá k normální tvorbě pojivových tkání a normálnímu stavu kostí. MSM / boswellia / kurkuma / kolagenní peptidy / šípek / mangan / vitamín C Kurkuma nabízí k : normálnímu stavu kostí, kloubů a pokožky normální činnosti kardiovaskulárního systému a krevního oběhu kurkumin získaný z pryskyřice kurkumy je antioxidant Bosvélie nabízí k : normálnímu stavu kostí a kloubů normální funkce střevního traktu normální činnosti srdce a hladiny cholesterolu v krvi normální funkci dýchacího systému Růže šípková: je antioxidant pomáhá proti pocitu těžkých nohou podporuje přirozenou obranyschopnost - imunitní systém podporuje normální funkce dýchacího systému podporuje normální činnost močového měchýře a ledvin NATICOL: prémiové kolagenní peptidy z mořských ryb Metylsulfonylmetan (MSM) - přírozený zdroj síry Vitamín C nabízí k: příspěvek k normální tvorbě kolagenu pro normální funkci chrupavek normální funkce imunitního systému snížení míry únavy a vyčerpání buněk před oxidativním stresem normální psychická činnost normální činnosti nervové soustavy normálnímu energetickému metabolismu Mangan nabízí k : normální tvorbě pojivových tkání udržení normálního stavu kostí buněk před oxidativním stresem normálnímu energetickému metabolismu
-  Updated: 2026-12-14T10:50:26Z
+  Updated: 2026-12-18T09:05:22Z
   Vendor: NEOBOTANICS
   Product Type: Doplněk stravy
   Availability: Available
@@ -226,7 +226,7 @@ Doc. Ing. Petr Kaštánek, Ph.D. je:
   Image: https://cdn.shopify.com/s/files/1/0273/5675/8149/products/nb_anti-edema-serum_bg-1.jpg?v=1755796747
   Price: 650,00 Kč CZK
 - [Neobotanics Adaptogen X9 komplex 9 adaptogenů 60 kapslí](https://neobotanics.cz/products/adaptogen-x9-komplex-60-kapsli): Doplněk stravy na bázi rostlinných extraktů, hub a vitaminů.60 kapslí, (31,6 g) Cítíte se vyhořelí, unavení a bez energie? Působí na Vás stres či cítíte obavy? Unikátní kombinaci 9 silných extraktů rostlin, hub užívaných v tradiční čínské medicíně a 6 vitaminů ocení všichni, kdo prožívají období zvýšeného stresu, únavy a vyčerpání. Adaptogeny jsou nazývány látky, umožňující organismu přizpůsobovat se okolí. Což v době plné shonu a stresu je velkou výhodou těchto látek. Unikátně vyvinutá směs koncentrovaných extraktů bylin, hub a vitamínů kombinuje byliny, houby a vitaminy tradiční evropské i čínské receptury s novými poznatky západní vědy. ADAPTOGEN X9: Kombinace 9 extraktů speciálních bylin a hub pro dosažení celkového účinku Rhodiola, vitánie, kozinec a klanopraška působí jako adaptogeny Rozchodnice, pravý ženšen a sibiřský ženšen podporují kognitivní a duševní výkonost 3 typy ženšenu (ženšen pravý, indický a sibiřský) Klanopraška přispívá k podpoře duševní pohody Ženšen pravý, ženšen sibiřský, lesklokorka, kozinec a rakytník podporují imunitní systém Rozchodnice a kozinec mají antioxidační účinky Vitaminy řady B: niacin (B3), kyselina pantothenová (B5), B6, biotin (B7) a B12 Vyrobeno v České republice, uprostřed Brdských lesů. Neobsahuje kofein, barviva, mikrokrystalickou celulózu, stearan hořečnatý ani oxid křemičitý Účinné látky: Rozchodnice růžová (též rozchodník růžový, Rhodiola rosea): podporuje kognitivní a duševní výkonnost podporuje správné hodnoty krevnímu oběhu podporuje fyzický výkon a kondici antioxidant působí na emoční komfort a stres Ženšen pravý (též všehoj ženšenový, Panax ginseng): podporuje bdělost přispívá ke snižování únavy podporuje přirozenou obranyschopnost - imunitní systém podporuje vitalitu přispívá k sexuálnímu zdraví podporuje kognitivní a duševní výkonnost podporuje krevní oběh přispívá ke správným hladinám glukózy v krvi Vitánie snodárná (indický ženšen, Ashwagandha, Withania somnifera): adaptogen působí na koncentraci a únavu podporuje energii a vitalitu přispívá k duševní a kognitivní činnosti podporuje duševní zdraví a relaxace podporuje normální činnost kardiovaskulárního systému podporuje normální činnost reprodukčního systému Ženšen sibiřský (Eleutherococcus senticosus): podporuje fyzické a duševní zdraví/zotavení přispívá ke kognitivní a duševní výkonnosti podporuje krevní oběh podporuje přirozenou obranyschopnost - imunitní systém Housenice čínská (Cordyceps sinensis): patřila ve starověké Číně a Tibetu k nejcennějším houbám využívaným jako životní tonikum v západoevropské praxi je tato houba také velmi oblíbená Lesklokorka lesklá (Reishi, Ganoderma lucidum): podporuje přirozenou obranyschopnost - imunitní systém přispívá k normálním funkcím oběhové soustavy podporuje správnou hladinu cholesterolu v krvi Kozinec blanitý neboli Astragalus membranaceus: adaptogen antioxidant podporuje přirozenou obranyschopnost - imunitní systém přispívá k normální činnosti cévní soustavy podporuje správné hladiny krevního tlaku přispívá k normální hladině cukru v krvi podporuje normální činnost ledvin a močového měchýře (vylučování) podporuje pohyblivost kloubů přispívá (před) menstruačnímu a menopauzálnímu komfortu podporuje pohyblivost spermií Klanopraška čínská (Schisandra chinensis): adaptogen tonikum pro podporu duševní pohody přispívá k ochraně buňky a tkáně před oxidačním poškozením přispívá ke zdraví horních cest dýchacích Rakytník řešetlákový (Sea buckthorn): podporuje přirozenou obranyschopnost - imunitní systém Niacin (Vitamin B3): přispívá k normálnímu energetickému metabolismu přispívá k normální činnosti nervové soustavy přispívá k normální psychické činnosti přispívá ke snížení míry únavy a vyčerpání Kyselina pantothenová (Vitamin B5): přispívá k normální syntéze a metabolismu steroidních hormonů, vitamínu D a některých neurotransmiterů podporuje snížení míry únavy a vyčerpání přispívá k normální mentální činnosti přispívá k normálnímu energetickému metabolismu Vitamin B6: podporuje správný energetický metabolismus přispívá k normální činnosti nervové soustavy podporuje normální metabolismus homocysteinu přispívá ke správnému metabolismu bílkovin a glykogenu podporuje normální psychickou činnost přispívá k normální tvorbě červených krvinek podporuje správnou funkci imunitního systému přispívá ke snížení míry únavy a vyčerpání podporuje regulaci hormonální aktivity přispívá k normální syntéze cysteinu Biotin (Vitamin B7): přispívá k normálnímu energetickému metabolismu přispívá k normální činnosti nervové soustavy přispívá k normální psychické činnosti přispívá k udržení normálního stavu pokožky Kyselina listová (Vitamin B9, folát): přispívá k normální psychické činnosti přispívá k normální funkci imunitního systému přispívá ke snížení míry únavy a vyčerpání Vitamin B12: přispívá ke správné činnosti nervové soustavy podílí se na správném metabolismus homocysteinu přispívá k normální psychické činnosti podporuje normální tvorbu červených krvinek podporuje správnou funkci imunitního systému přispívá ke snížení míry únavy a vyčerpání podílí se na procesu dělení buněk přispívá normálnímu energetickému metabolismu Celulózové kapsle obsahují pouze směs účinných složek, bez plnidel i jiných přídatných látek. NEOBOTANICS garantuje špičkovou kvalitu produktu důslednou kontrolou celého výrobního procesu. NEOBOTANICS produkty využívají suroviny od pečlivě vybraných pěstitelů a dodavatelů.
-  Updated: 2026-12-14T10:35:28Z
+  Updated: 2026-12-21T07:20:33Z
   Vendor: NEOBOTANICS
   Product Type: Doplněk stravy
   Availability: Available
@@ -251,7 +251,7 @@ Doc. Ing. Petr Kaštánek, Ph.D. je:
     Image: https://cdn.shopify.com/s/files/1/0273/5675/8149/files/nb_cbd-hot-skin-gel_bg_e8a72b0d-0df5-413c-955c-c36a4dcd0761.jpg?v=1773651994
     Price: 1 750,00 Kč CZK
 - [Neobotanics CBD Ice Skin Gel chladivý gel s mentholem a eukalyptem 100 ml](https://neobotanics.cz/products/cbd-ice-chladivy-gel-100ml): Nano CBD Ice Skin Gel od Neobotanics nabízí osvěžující péči při ztuhlosti a bolesti svalů. Obsahuje protizánětlivé nano-CBD, mentol.
-  Updated: 2026-12-10T21:36:02Z
+  Updated: 2026-12-16T07:20:24Z
   Vendor: NEOBOTANICS
   Product Type: 
   Availability: Available
@@ -271,14 +271,14 @@ Doc. Ing. Petr Kaštánek, Ph.D. je:
 - [Neobotanics Skin Perfector #1 pleťové sérum s kosatci a peptidy pro aknozní a problematickou plet 30 ml](https://neobotanics.cz/products/skin-perfector-kosatec-peptidy-30ml): IRIS & 20% NIACINAMIDE AMPOULE SERUM, 30 ml
 
 Bioaktivní vysoce koncentrované sérum s výtažky z kosatce a propolisu s niacinamidem a bioaktivními peptidy pro obnovu pleti se širokými anti-akné a anti-aging účinky. Díky své jedinečné formulaci přináší komplexní řešení pro problematickou pleť s rozšířenými póry, akné, ztrátou jasu a elasticity, drobnými vráskami a nevyrovnaným tónem pleti (hyperpigmentace).
-  Updated: 2026-12-15T19:11:26Z
+  Updated: 2026-12-21T10:50:37Z
   Vendor: NEOBOTANICS
   Product Type: pleťové sérum
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0273/5675/8149/files/Skin_Perfector_nadhled_e-shop_1200.webp?v=1794510120
   Price: 2 185,00 Kč CZK
 - [Neobotanics Meno-Balance komplex bylin pro ženy v menopauze 60 kapslí](https://neobotanics.cz/products/meno-balance-menopauza-60-kapsli): Doplněk stravy s rostlinnými extrakty pro ženy v období klimakteria. 60 kapslí (30 g). jetel / dioscorea / vitex / cimicifuga / andělika / šalvěj / mučenka / chmel / P5P / B12 Jetel, ploštičník, yam a chmel poskytují komfort při menopauze. Andělika je antioxidant a podporuje normální činnost urogenitálního systému žen. Šalvěj pro zdraví žen a (před) menstruační komfort. Účinné látky: Červený jetel (luční): menopauzální komfort normální stav kostí normální činnost srdce a kardiovaskulárního systému Ploštičník: komfort při menopauze normální činnost lymfatického systému Drmek (Vitex) pro: menstruační a menopauzální komfort normální činnost kloubů podporu kognitivních funkcí Andělika pro: normální činnost urogenitálního systému žen osvěžení těla normální stav kloubů a chrupavek normální funkci krevního systému Jam (Yam, Dioscorea) pro: komfort při menopauze Chmel pro: menopauzální komfort normální činnost nervové soustavy a uklidňující účinek antioxidační účinky normální trávení normální hladinu cholesterolu v krvi Šalvěj pro: menopauzální komfort zdraví žen a (před) menstruačním komfort hormonální rovnováhu normální stav kostí a kloubů přirozenou obranyschopnost – imunitní systém Mučenka pro: podporu relaxace a emoční komfort P5P (vitamin B6 ve formě pyridoxal-5-fosfátu): podporuje regulaci hormonální aktivity podporuje správný energetický metabolismus přispívá k normální činnosti nervové soustavy podporuje normální psychickou činnost podporuje správnou funkci imunitního systému přispívá ke snížení míry únavy a vyčerpání Vitamin B12 (Kyanocobalamin) přispívá k normálnímu energetickému metabolismu přispívá ke snížení míry únavy a vyčerpání přispívá k normální činnosti nervové soustavy Dlouhodobé užívání: Doporučujeme zpočátku dlouhodobější pravidelné užívání, 1 kapsle 2x denně, ideálně ráno a večer, popř. s odstupem min 5-6 hodin. Rychlost nástupu účinků i působení fytopreparátů je individuální u každé ženy, obecně se dají účinky očekávat v rozmezí cca 3-5 týdnů. Kapsle je vhodné užívat během jídla, popř. chvíli před nebo po jídle, aby se zvýšila vstřebatelnost účinných látek. Kapsle vždy zapít dostatečným množstvím vody. Aby byly bylinné preparáty co nejúčinnější, je důležité je užívat pravidelně a konzistentně, doporučujeme proto začít pravidelným užíváním po dobu cca 2-3 měsíců. V případě, že příznaky neustupují, je vhodné se poradit se svým lékařem. Celulózové veganské kapsle obsahují pouze směs účinných složek, bez plnidel i jiných přídatných látek. NEOBOTANICS garantuje špičkovou kvalitu produktu důslednou kontrolou celého výrobního procesu. NEOBOTANICS produkty využívají suroviny od pečlivě vybraných pěstitelů a dodavatelů.
-  Updated: 2026-12-15T12:50:22Z
+  Updated: 2026-12-21T07:20:33Z
   Vendor: NEOBOTANICS
   Product Type: Doplněk stravy
   Availability: Available
@@ -299,28 +299,28 @@ Bioaktivní vysoce koncentrované sérum s výtažky z kosatce a propolisu s nia
   Image: https://cdn.shopify.com/s/files/1/0273/5675/8149/files/Vitamin_C_Plus_nadhled_e-shop_1200_1.webp?v=1795858752
   Price: 690,00 Kč CZK
 - [Neobotanics Flavo-Lymf bylinná tinktura z 14 rostlin 50 ml](https://neobotanics.cz/products/flavo-lymf-bylinna-tinktura-50ml): Tinktura s extrakty ze 14 tradičních českých bylin bohatých na flavonoidy. Doplněk stravy, 50 ml. Bez etanolu. Flavo-lymf tinktura je moderní forma „glyceritu“, tj. tinktury, která se vyrábí bez etanolu (alkoholu) a k výrobě extraktu se používá glycerin. Díky tomu má přípravek příjemně nasládlou chuť a bylinné aroma, připomínající vůni sirupů našich babiček, ale bez použití cukru. Proto je možné přípravek užívat přímo neředěný na lžičce nebo jej nakapat do sklenice vody, ovocné šťávy či čaje - viz doporučené dávkování. Lymfatický systém a cévní soustava. Ploštičník podporuje činnost lymfatického systému, jehlice, tužebník a řebříček pro normální funkce močových cest a ledvin, lopuch pro pročištění krve, listnatec a borůvka pro normální činnost cévní soustavy, kopřiva pro vylučování vody z organismu, pampeliška smetánka květ pro detoxikaci, svízel pro normální činnost jater a žlučových cest. OBSAŽENÉ BYLINY: Ploštičník – normální činnost lymfatického systému Jehlice - normální funkce močových cest a ledvin, vylučování Listnatec – normální činnost cévní soustavy Kopřiva – normální činnost cévní soustavy, normální činnost ledvin a vylučování vody z organismu Borůvka – normální činnost cévní soustavy, antioxidant Pampeliška smetánka – normální funkce močové soustavy, detoxikace u květu Svízel – normální činnost jater a žlučových cest Tužebník - normální funkce močových cest a ledvin, vylučování vody z organismu Řebříček - normální funkce močových cest a ledvin Benedikt - normální trávení Lopuch – pročištění krve, vylučování vody z organismu Divizna – normální činnost močového měchýře a ledvin Kosatec – podpora dýchacího systému Upozornění: Flavo-lymf tinktura je doplněk stravy, nejedná se o náhradu léčby. Bylinné tinktury a rostlinné extrakty mohou obsahovat látky, které ovlivňují účinnost léků a imunitní systém. Důvodem je, že některé byliny mohou ovlivňovat metabolismus léků v játrech (např. přes enzymy CYP450), jiné mohou mít imunomodulační účinky.Proto je při současném užívání jakýchkoliv léků vždy nutná předchozí konzultace s ošetřujícím lékařem. Zajímá Vás, jak funguje lymfatický systém a jak jeho funkci v těle podpořit? Lymfatický systém je jedním z nejdůležitějších, a přesto často přehlížených systémů našeho těla. Jeho správná funkce je nezbytná pro zdraví, detoxikaci organismu a celkovou rovnováhu. Více se dozvíte v BLOG článku: "Čistota těla začíná uvnitř: Jak podpořit správnou funkci lymfatického systému" Objevte byliny jako ploštičník, kopřiva či pampeliška a jejich účinky! Více se dozvíte v BLOG článku: Fytoterapie a byliny: Klíč k podpoře lymfatického systému a detoxikace
-  Updated: 2026-12-15T20:12:16Z
+  Updated: 2026-12-23T13:55:58Z
   Vendor: NEOBOTANICS
   Product Type: Doplněk stravy
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0273/5675/8149/files/Flavo_Lymf_nadhled_e-shop_1200.webp?v=1794511000
   Price: 450,00 Kč CZK
 - [Neobotanics Menzes-Comfort směs bylin a vitaminů B6 a B12 pro komfort při menstruaci 60 kapslí](https://neobotanics.cz/products/menzes-comfort-byliny-vitamin-b-60-kapsli): Doplněk stravy s rostlinnými extrakty pro ženy v období menstruace. 60 kapslí (27,7g). Hluchavka, kontryhel, drmek, mochna, vrbovka a magnolie poskytují (před) menstruační komfort. Šalvěj přispívá k hormonální rovnováze, zdraví žen a pro (před) menstruační komfort. Heřmánek podporuje pozitivní náladu, jinan přispívá k duševní rovnováze a šafrán podporuje duševní zdraví, pozitivní náladu a (před) menstruační komfort. Vitamin B6 přispívá k regulaci hormonální aktivity. hluchavka / kontryhel / vitex / ginkgo / šalvěj / mochna / šafrán / magnolie / heřmánek / vrbovka / P5P Kontryhel pro: (před) menstruační komfort osvěžení těla normální stav kloubů a svalů Hluchavka bílá pro: (před) menstruační komfort vylučování vody z organismu Mochna pro: (před) menstruační komfort Šafrán pro: pozitivní náladu a relaxaci duševní zdraví (před) menstruační komfort Drmek (Vitex) pro: menstruační komfort normální činnost kloubů podporu kognitivních funkcí Šalvěj pro: zdraví žen a (před) menstruačním komfort hormonální rovnováhu normální stav kostí a kloubů přirozenou obranyschopnost – imunitní systém Vrbovka pro: (před) menstruačním komfort duševní a psychickou pohodu antioxidační účinky Heřmánek pro: pozitivní náladu a relaxaci normální stav pokožky Ginkgo (jinan) pro: duševní rovnováhu kognitivní funkce antioxidační účinky Šácholan (magnolie) pro: (před) menstruační a menopauzální komfort P5P (vitamin B6 – ve formě pyridoxal-5-fosfátu): podporuje regulaci hormonální aktivity podporuje správný energetický metabolismus přispívá k normální činnosti nervové soustavy podporuje normální psychickou činnost podporuje správnou funkci imunitního systému přispívá ke snížení míry únavy a vyčerpání Dlouhodobé užívání:Rychlost nástupu účinků i působení fytopreparátů je individuální u každé ženy, obecně se dají účinky očekávat v rozmezí cca 3-5 týdnů. Kapsle je vhodné užívat během jídla, popř. chvíli před nebo po jídle, aby se zvýšila vstřebatelnost účinných látek. Kapsle vždy zapít dostatečným množstvím vody. Aby byly bylinné preparáty co nejúčinnější, je důležité je užívat pravidelně a konzistentně, doporučujeme proto začít pravidelným užíváním po dobu cca 2-3 měsíců. V případě, že příznaky neustupují, je vhodné se poradit se svým lékařem. Po tomto úvodním období je možné přejít na dávkování, kdy se užívání kapslí vždy po odeznění menstruace na 1 týden přeruší. U řady žen je užívání možné dále snížit tak, že se kapsle začnou užívat několik dní před očekávaným začátkem PMS a následně během celého období PMS a poté se do dalšího cyklu vysadí.“ Celulózové kapsle obsahují pouze směs účinných složek, bez plnidel i jiných přídatných látek. NEOBOTANICS garantuje špičkovou kvalitu produktu důslednou kontrolou celého výrobního procesu. NEOBOTANICS produkty využívají suroviny od pečlivě vybraných pěstitelů a dodavatelů.
-  Updated: 2026-12-14T10:35:26Z
+  Updated: 2026-12-18T07:20:32Z
   Vendor: NEOBOTANICS
   Product Type: Doplněk stravy
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0273/5675/8149/files/nb_Menzes-comfort.webp?v=1779976127
   Price: 590,00 Kč CZK
 - [Neobotanics Premium Marine Collagen + 17 Essences mořský kolagen s lipozomálním vitaminem C 214 g](https://neobotanics.cz/products/morsky-kolagen-17-esenci-214g): Instantní směs pro přípravu nápoje s přírodní pomerančovo-ananasovou příchutí 214g / 31 dávek, doplněk stravy Doplněk stravy na bázi patentovaných mořských kolagenních peptidů NATICOL™– 5000 mg, NeoLipoTM C - lipozomálního vitaminu C, MSM, kyseliny hyaluronové, 5 rostlinných extraktů, 8 vitaminů skupiny B a zinku. Kolagen je jednou z nejdůležitějších bílkovin v lidském těle: dodává našim tkáním strukturu, pevnost a pružnost. Postupem času se ale množství kolagenu v organismu přirozeně snižuje, což může vést ke ztrátě elasticity pleti, vzniku vrásek či nepohodlí v kloubech. Mořské kolagenové peptidy NATICOL® představují snadný způsob, jak tělu dodávat kvalitní kolagen z rybích zdrojů a podpořit tak přirozenou regeneraci a zdravé stárnutí. Naticol® – mořské kolagenové peptidy pro krásu a vitalitu Naticol® jsou prémiové bioaktivní mořské kolagenní peptidy, primárně z kolagenu typu I, získávaného z rybích kůží. Díky šetrné enzymatické hydrolýze mají peptidy nízkou molekulovou hmotnost a vynikající vstřebatelnost, což podporuje zdravý vzhled pokožky, vlasů, nehtů a správnou funkci kloubů. Naticol® splňuje přísné požadavky na kvalitu a pochází z udržitelných zdrojů – použitím rybích kůží pomáhá minimalizovat odpad a podporuje cirkulární ekonomiku. Jeho přínosy potvrzují klinické studie a spolupráce s předními výzkumnými institucemi. S Naticol® tak získáte čistý a ověřený mořský kolagen, který přirozeně přispívá k udržení svěžího vzhledu, zdravé kondice a aktivního životního stylu. Další synergické bioaktivní látky: Přeslička podporuje normální stav kloubů a napomáhá udržet normální stav pokožky, vlasů a nehtů. Bambus podporuje normální stav kostí a kloubů. Šípková růže je antioxidant a kopřiva přispívá k normálnímu stavu kloubů. Vitamin C přispívá k normální tvorbě kolagenu pro normální funkci kůže a chrupavek. Biotin přispívá k udržení normálního stavu pokožky a vlasů Zinek přispívá k udržení normálního stavu pokožky, napomáhá normální funkci imunitního systému a k ochraně buněk před oxidativním stresem. Vědecké poznatky o účinnosti Mořské kolagenové peptidy Naticol® byly podrobeny celé řadě vědeckých a klinických studií, které potvrzují jejich pozitivní vliv na zdraví, pohodu i krásu. Díky svým unikátním vlastnostem a vysoké bioaktivitě je Naticol® ideálním řešením pro každodenní podporu vitality, od nutriční kosmetiky (tzv. nutricosmetics) přes zdravé stárnutí až po sportovní výživu. Ověření účinků probíhalo ve spolupráce s předními výzkumnými ústavy, klinikami a univerzitami, např. INSERM, Toulouse Gerontopole, Paul Sabatier University of Toulouse, CRITT Bio-industries, CPCAD/University Hospital Center of Nice, INSA Toulouse, RESTORE Laboratory či IMT Mines Albi-Carmaux School. Výsledky těchto studií ukazují pozitivní dopady Naticol® zejména v následujících oblastech: Nutrikosmetika: Podpora pevnosti pleti, hydratace a mladistvého vzhledu. Zdravé stárnutí: Přirozená péče o tělo a kůži při postupném poklesu kolagenu způsobeném věkem. Komfort kloubů: Pomoc při udržování normálního stavu kloubů a pojivových tkání. Sportovní výživa: Podpora regenerace svalů a vazů po fyzické zátěži. Pohodlí trávicího traktu: Příznivý vliv na střevní mikroflóru a rovnováhu trávicího systému. Prvotřídní kvalita a odpovědný přístup k přírodě Při výrobě mořských kolagenových peptidů Naticol® je kladen velký důraz na kvalitu a současně na trvale udržitelný přístup k životnímu prostředí. Kolagen Naticol® pochází z vedlejších rybích produktů ze zpracování ryb (filetování). Rybí kůže nepocházejí zranitelných či ohrožených druhů ryb. Každý krok produkce je dohledatelný, v celém řetězci od ryb až k zákazníkovi. Naticol® disponuje prestižním certifikátem Friend of the Sea®, který potvrzuje dodržování přísných kritérií udržitelnosti a ochrany mořských ekosystémů. Používáním rybích kůží, které by jinak byly odpadem, se efektivně zužitkovávají dostupné zdroje a snižuje se celkový dopad na životní prostředí. Friend of the Sea® (FOS) je projektem společnosti Světové organizace pro udržitelný rozvoj (WSO), která je mezinárodní nevládní organizace, jejímž posláním je podporovat ochranu životního prostředí. Vybrané publikované studie Duteil L, a kol. (2018), JOJCS 6(4): 555692 Duteil L, a kol. (2016), J Aging Res Clin Practice, 5(2): 84–92 Lacey S, a kol. (2019), JOJCS.MS.ID.555783 Tyree S. M, a kol. (2021), JOJCS.MS.ID.555850 Astre G, a kol. (2018), Journal of Physiology and Biochemistry, 74(4): 647–654 Rahabi M, a kol. (2022), European Journal of Nutrition, 61(4): 2051–2066 Chcete-li se o kolagenu dozvědět více, více na našem BLOGU: Typy kolagenu I, II, III: Co na klouby a co pro pokožku? Mýty a realita Kolagenní peptidy: Váš tajný tip při celulitidě Kolagen pro krásnou pokožku: NATICOL peptidy, které opravdu fungují
-  Updated: 2026-12-15T16:43:56Z
+  Updated: 2026-12-17T10:35:22Z
   Vendor: NEOBOTANICS
   Product Type: Doplněk stravy
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0273/5675/8149/files/Premium_Marine_Collagen_celni_e-shop_1200.webp?v=1794511385
   Price: 1 150,00 Kč CZK
 - [Neobotanics Garliferm doplněk stravy s fermentovaným černým česnekem 50ml](https://neobotanics.cz/products/garliferm-cerny-cesnek-50ml): GarliFerm - doplněk stravy – silná tinktura s extraktem z černého česneku, fermentovaného českého česneku 50ml / 25 dávek Česnek podporuje normální činnost cévní soustavy, normální činnost srdce - hladinu krevních lipidů a cholesterolu. Antioxidant, který pomáhá přirozené obranyschopnosti a imunitnímu systému. Neobotanics tinktury představují moderní formu „glyceritu“, tj. tinktury připravené bez etanolu (lihu), s využitím glycerolu z přírodních zdrojů pro přípravu extraktu. Ten dává přípravku příjemnou nasládlou chuť a bylinnou vůni, připomínající vůni sirupů našich babiček, avšak bez použití cukrů a umělých sladidel. Přípravek je tak možné používat přímo neředěný na lžičce, nebo nakapáním do sklenice vody, ovocné šťávy nebo čaje – viz doporučené dávkování.
-  Updated: 2026-12-15T11:04:03Z
+  Updated: 2026-12-16T08:05:46Z
   Vendor: NEOBOTANICS
   Product Type: Doplněk stravy
   Availability: Available
@@ -328,21 +328,21 @@ Bioaktivní vysoce koncentrované sérum s výtažky z kosatce a propolisu s nia
   Price: 450,00 Kč CZK
 - [Neobotanics Anti-Wrinkle Skin Rejuvenator #1 sérum proti vráskám s peptidy, kmenovými buňkami a kyselinou hyaluronovou 30 ml](https://neobotanics.cz/products/anti-wrinkle-serum-peptidy-30ml): Polypeptide & Stem Cell Liposomal Serum
 .Vysoce koncentrované lipozomální sérum s unikátním „delivery systémem“ peptidů, výtažky z kmenových buněk, kyselinou hyaluronovou s velmi malou velikostí molekul a rostlinnými antioxidanty z pupečníku, koulenky, gardénie a janiby pro velmi rychlý a silný účinek proti vráskám.
-  Updated: 2026-12-15T18:57:36Z
+  Updated: 2026-12-21T10:50:38Z
   Vendor: NEOBOTANICS
   Product Type: pleťové sérum
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0273/5675/8149/files/Anti_Wrinkle_Skin_Rejuvenator_nadhled_e-shop_1200.webp?v=1794509154
   Price: 2 890,00 Kč CZK
 - [Neobotanics Instant Beauty & Radiance #2 olejové sérum pro vyhlazení vrásek a rozjasnění pleti s 7% vitaminu C 30 ml](https://neobotanics.cz/products/instant-beauty-vitamin-c-serum-30ml): Rozjasňující vyhlazující sérum s vitaminem C, výtažky z levandule motýlí, pryskyřice masticha, zeleného čaje a mikrořas s vzácnými oleji pro bezprostřední účinek proti vráskám a dlouhodobé anti-age působení. Díky své jedinečné formulaci přináší komplexní řešení problémů pleti spojených s poškozením pleti v důsledku procesů stárnutí, vlivů znečištěného životního prostředí a slunečního záření. Pečuje o klíčové oblasti péče o pleť – vrásky, dehydrataci, hyperpigmentaci, texturu pleti a ztrátu jasu a elasticity.
-  Updated: 2026-12-14T10:20:27Z
+  Updated: 2026-12-21T07:05:37Z
   Vendor: NEOBOTANICS
   Product Type: pleťové sérum
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0273/5675/8149/files/Instant_Beauty_Radiance_nadhled_e-shop_1200.webp?v=1794510000
   Price: 2 590,00 Kč CZK
 - [Neobotanics Youth Booster #2 olejové sérum s peptidem Argireline a bakuchiolem 30 ml](https://neobotanics.cz/products/youth-booster-argireline-bakuchiol-30ml): Omlazující zklidňující Anti-Age olejové sérum s bakuchiolem, peptidem Argirelin™ YOUth, výtažkem z magnolie, sqalanem a vzácnými oleji pro bleskovou redukci mimických vrásek, komplexní anti-age omlazující účinek a preventivní řešení pro zpomalení projevů stárnutí. Efektivně redukuje vrásky, hyperpigmentaci (tzv. melasma), zpevňuje, hydratuje a zlepšuje vzhled pleti poškozené v důsledku procesů stárnutí, slunečního záření, akné a vlivu znečištěného životního prostředí.
-  Updated: 2026-12-15T18:57:32Z
+  Updated: 2026-12-17T10:20:35Z
   Vendor: NEOBOTANICS
   Product Type: pleťové sérum
   Availability: Available
@@ -393,7 +393,7 @@ Bioaktivní vysoce koncentrované sérum s výtažky z kosatce a propolisu s nia
 - [Neobotanics Discovery Collection sada pleťových sér 4×4,5 ml](https://neobotanics.cz/products/discovery-set-sera-4x4-5-ml): Naprostá revoluce v péči o pleť!
 Poznejte inovativní řadu Beauty od značky Neobotanics pro dokonalou pleť. Čtyři unikátní séra jsou podložená výzkumem přírodních bioaktivních látek. Objevte sílu spojení vědy a přírody a proměňte svou pleť k dokonalosti.
 V řadě se nachází dvě vodná séra, označená #1 a dvě olejová, která lze kombinovat a společně řeší většinu problémů, se kterými se můžeme setkat.
-  Updated: 2026-12-15T21:27:42Z
+  Updated: 2026-12-21T07:05:36Z
   Vendor: NEOBOTANICS
   Product Type: pleťové sérum
   Availability: Available
@@ -407,7 +407,7 @@ V řadě se nachází dvě vodná séra, označená #1 a dvě olejová, která l
   Image: https://cdn.shopify.com/s/files/1/0273/5675/8149/files/nb_slim-beauty-night-eessence.webp?v=1779975118
   Price: 890,00 Kč CZK
 - [Neobotanics Slim Beauty Day Essence denní doplněk stravy 60 kapslí](https://neobotanics.cz/products/slim-beauty-day-essence-60-kapsli): Doplněk stravy na bázi extraktů z rostlin, řas, vitaminů a chromu, 60 kapslí (34,5 g). Réva vinná, bez černý a Yerba maté – přispívá ke kontrole tělesné hmotnosti, rozchodnice pro výkon a emoční komfort, chlorella pro pročištění těla a fazol obecný a chrom pro udržení normální hladiny glukózy v krvi. Kapsle SLIM BEAUTY DAY ESSENCE se užívají denně ráno nebo v dopoledních hodinách. Ideální v kombinaci s kapslemi SLIM BEAUTY NIGHT ESSENCE, které se užívají večer. Dlouhodobé užívání: Denní dávka jsou 2 kapsle ráno nebo v dopoledních hodinách. Nekonzumujte nalačno. Kapsle je vhodné užívat během jídla, popř. po jídle, aby se zvýšila vstřebatelnost účinných látek. Kapsle vždy zapít dostatečným množstvím vody. Doporučujeme zpočátku dlouhodobější pravidelné užívání. Rychlost nástupu účinků i působení fytopreparátů je individuální u každého jedince, obecně se dají účinky očekávat v rozmezí cca 3-5 týdnů. Aby byly bylinné preparáty co nejúčinnější, je důležité je užívat pravidelně a konzistentně, doporučujeme proto začít pravidelným užíváním po dobu cca 2-3 měsíců. V případě, že příznaky neustupují, je vhodné se poradit se svým lékařem. Celulózové veganské kapsle obsahují pouze směs účinných složek, bez plnidel i jiných přídatných látek. NEOBOTANICS garantuje špičkovou kvalitu produktu důslednou kontrolou celého výrobního procesu. NEOBOTANICS produkty využívají suroviny od pečlivě vybraných pěstitelů a dodavatelů.
-  Updated: 2026-12-15T17:52:21Z
+  Updated: 2026-12-16T08:05:43Z
   Vendor: NEOBOTANICS.cz
   Product Type: Doplněk stravy
   Availability: Available
@@ -449,14 +449,14 @@ V řadě se nachází dvě vodná séra, označená #1 a dvě olejová, která l
   Image: https://cdn.shopify.com/s/files/1/0273/5675/8149/files/Neo_productsB-23.jpg?v=1755796708
   Price: 780,00 Kč CZK
 - [Neobotanics Hyaluron-4  doplněk stravy se 4 typy kyseliny hyaluronové 60 kapslí](https://neobotanics.cz/products/kyselina-hyaluronova-4-typy-60-kapsli): Doplněk stravy na bázi kyseliny hyaluronové a lipozomálního vitaminu C. 60 kapslí, 24 g. Kyselina hyaluronová je přirozenou součástí pleti, jejíž přirozená produkce s věkem klesá, a proto může být vhodné ji doplnit. Produkt obsahuje unikátní kombinaci čtyř typů kyseliny hyaluronové různých molekulárních hmotností – ultra nízkomolekulární (< 10 kDa), extra nízkomolekulární (< 40 kDa), nízkomolekulární (200–400 kDa) a vysokomolekulární (> 1000 kDa). Doplněk je dále obohacen o lipozomální vitamin C. Vitamin C přispívá k normální tvorbě kolagenu pro normální funkci kůže a chrupavek, ochraně buněk před oxidativním stresem a normální funkci imunitního systému. HYALURON-4 obsahuje: Chcete se dozvědět více o tom, jak podpořit krásu své pleti? Přečtěte si článek na našem BLOGU Tajemství krásné pleti: Moderní doplňky stravy, které podpoří vaši přirozenou krásu
-  Updated: 2026-12-15T11:05:28Z
+  Updated: 2026-12-21T07:35:36Z
   Vendor: NEOBOTANICS.cz
   Product Type: Doplněk stravy
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0273/5675/8149/files/Hyaluron_4_nadhled_e-shop_1200.webp?v=1794514788
   Price: 1 490,00 Kč CZK
 - [Neobotanics Beauty Marine Collagen + 22 Essences kolagenový nápoj s lipozomálním vitaminem C 267 g](https://neobotanics.cz/products/morsky-kolagen-22-esenci-267g): Doplněk stravy na bázi patentovaných kolagenních peptidů z mořských ryb NATICOL, NeoLipo C - lipozomálního vitaminu C, MSM, kyseliny hyaluronové, 6 rostlinných extraktů, 8 vitaminů skupiny B, zinku, manganu, rozpustné vlákniny Inulin a lyofilizovaných ovocných šťáv. Přeslička podporuje normální stav kloubů a napomáhá udržet normální stav pokožky, vlasů a nehtů. Bambus podporuje normální stav kostí a kloubů. Šípková růže a bez černý jsou antioxidanty a kopřiva přispívá k normálnímu stavu kloubů. Vitamin C přispívá k normální tvorbě kolagenu pro normální funkci kůže a chrupavek. Biotin přispívá k udržení normálního stavu pokožky a vlasů. Zinek přispívá k udržení normálního stavu pokožky, napomáhá normální funkci imunitního systému a k ochraně buněk před oxidativním stresem. Mangan přispívá k normální tvorbě pojivových tkání.
-  Updated: 2026-12-15T12:35:27Z
+  Updated: 2026-12-21T10:50:46Z
   Vendor: NEOBOTANICS.cz
   Product Type: Health Care
   Availability: Available
@@ -505,35 +505,35 @@ V řadě se nachází dvě vodná séra, označená #1 a dvě olejová, která l
   Image: https://cdn.shopify.com/s/files/1/0273/5675/8149/products/nb_cbd-anti-varix_bg_569f3385-cb87-41c0-89d2-1b142f89bb50.jpg?v=1773657020
   Price: 1 750,00 Kč CZK
 - [Neobotanics CBD Ice Skin Gel chladivý gel s mentholem a eukalyptem 500 ml](https://neobotanics.cz/products/neobotanics-cbd-ice-skin-gel-chladivy-gel-s-mentholem-a-eukalyptem-100-ml-copy): Nano CBD Ice Skin Gel od Neobotanics nabízí osvěžující péči při ztuhlosti a bolesti svalů. Obsahuje protizánětlivé nano-CBD, mentol.
-  Updated: 2026-12-10T21:36:18Z
+  Updated: 2026-12-16T05:48:16Z
   Vendor: NEOBOTANICS
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0273/5675/8149/files/nb_cbd-ice-skin-gel_bg_03d93fbd-0480-4ea0-8bd3-08f473f8f14c.jpg?v=1773657147
   Price: 1 750,00 Kč CZK
 - [Eubionyx Microbiome Balance - Probiotikum 4. generace 30 kapslí](https://neobotanics.cz/products/eubionyx-microbiome-balance-mikrobialni-rovnovaha-15-kultur-30-kapsli): Doplněk stravy s mikroorganismy. 30 kapslí (16,9 g). Podpora střevního mikrobiomu a jeho rovnováhy, která je klíčová nejen pro trávení, ale i pro imunitní odpověď, celkový zánětlivý status organismu a kondici pokožky. Eubionyx Microbiome Balance propojuje: Probiotika (15 cíleně kombinovaných kmenů) Prebiotika (výživa pro prospěšné bakterie) Postbiotika (Maltobiom) – bioaktivní fermentační složky Klíčové benefity: 15 cílených kultur Lyofilizované bakteriální kmeny 30 miliard buněk v 1 kapsli Synbioticko-postbiotický komplex Český biotechnologický výzkum Veganské kapsle se zvýšenou resistencí vůči vůči žaludečním kyselinám Střevní mikrobiom prokazatelně ovlivňuje i mozek a s tím spojenou psychickou pohodu, energii, dále kůži a celkové fyzické zdraví. Několik kilogramů těchto mikroorganismů rozhodují o náladě, imunitě, kvalitě spánku, chuti na jídlo, hmotnosti i schopnosti regenerace. Vědci dnes potvrzují, že podstatná část imunity sídlí ve střevech. Tělo vysílá signály, ale málokdy si spojíme, že příčina podrážděnosti, únavy po jídle, nadýmání, častějšího nachlazení či zánětů může být právě v nerovnováze (disbioze) mikrobiomu. V čem je produkt jiný? Trh je plný produktů, které slibují „miliardy kultur“, ale moderní přístup jde dál. Důležité není jen kolik bakterií dodáte, ale v jakém prostředí se budou množit a jaké metabolity při tom vzniknou. Proto se tým NEOBOTANICS zaměřil na vývoj tzv. synbiotického boosteru – směsi, která cíleně podporuje růst probiotických bakterií laktobacilů. Laboratorní testy potvrdily, že přídavek tohoto komplexu může zvýšit růst probiotických bakterií až o více než 100 % oproti standardní variantě bez podpory. Pro koho je produkt určen EUBIONYX™ MICROBIOME BALANCE je určen pro každého, kdo chce pečovat o mikrobiální rovnováhu systematicky, dlouhodobě a v prémiové kvalitě. „Zjednodušeně lze říci, že mikrobiom souvisí s kožním komfortem. Pokud je střevní prostředí dlouhodobě zatížené (stres, antibiotika, jednostranná strava), může se to projevit i na pokožce – od pocitu „reaktivity“ až po období, kdy pleť působí nerovnoměrně nebo ztrácí svůj přirozený jas. Tento typ formulace je vhodný i v obdobích zvýšené zátěže, změn režimu nebo po antibiotikách, kdy doporučujeme užívat kapsli s odstupem 2–3 hodin od antibiotik. Podrobný popis produktu EUBIONYX™ MICROBIOME BALANCE představuje sofistikovaný mikrobiomový systém, který jde dál než klasická probiotika postavená pouze na počtu kultur. Základ tvoří 15 cíleně vybraných kultur v celkové dávce 30 miliard buněk v 1 kapsli, doplněných o pečlivě navržený synbiotický komplex a postbiotickou složku Maltobiom. Právě tato kombinace dává produktu charakter moderní formulace 4. generace: neřeší jen dodání kultur, ale i prostředí, ve kterém mohou fungovat, a bioaktivní kontext, který je doprovází. Zvláštní místo v celé formulaci má Maltobiom Originální český postbiotický komplex z autolyzovaných pivovarských kvasnic a extraktu sladového květu. Jde o biotechnologicky vyvinutou složku s upcyklačním původem, která propojuje fermentační know-how, cirkulární přístup a moderní nutraceutický vývoj. Synbiotický systém dále doplňují inulin, extrakt z mikrořasy a extrakt z granátového jablka, tedy složky s obsahem přírodních aktivních látek, kupř. polyfenolů, jako je kyselina ellagová, zvolené tak, aby spolu tvořily promyšlený celek. Součástí vývoje byla i laboratorní optimalizace tohoto komplexu na modelovém probiotickém kmeni. V in-vitro testech bylo potvrzeno, že přídavek našeho synbioticko-postbiotického komplexu výrazně podpořil růst modelového probiotika: u finálně vybrané formulace došlo k nárůstu CFU, tedy počtu živých kolonie tvořících buněk, o 111 % oproti kontrolní variantě bez přídavku komplexu. Současně se ukázalo, že účinek není dán jednou izolovanou složkou, ale synergií celého systému. To je pro nás zásadní: EUBIONYX™ MICROBIOME BALANCE stojí na cíleně navrženém biotechnologickém konceptu, nikoli na náhodném mixu ingrediencí. Koncept EUBIONYX™ EUBIONYX™ je mikrobiomový koncept značky NEOBOTANICS zaměřený na rovnováhu zevnitř i zvenku. Je postaven na myšlence eubiózy – tedy žádoucí mikrobiální rovnováhy – a na přesvědčení, že stav pokožky není jen otázkou lokální kosmetické péče, ale výsledkem komplexní komunikace mezi střevním mikrobiomem, kožní bariérou, imunitou a bioaktivními metabolity. EUBIONYX™ propojuje vnitřní mikrobiomovou podporu s dermokosmetickou péčí o kožní mikrobiom a vytváří jednotnou filozofii moderní, mikrobiom-respektující péče. V praxi to znamená kultivovanější a chytřejší přístup k péči o rovnováhu organismu i pokožky. Nejde o snahu „bojovat proti pokožce“, ale o práci s probiotiky, prebiotiky, postbiotiky a fermentačními bioaktivními látkami jako s nástroji, které zapadají do širšího konceptu osy střevo–pokožka.
-  Updated: 2026-12-10T21:36:19Z
+  Updated: 2026-12-23T13:34:41Z
   Vendor: NEOBOTANICS.cz
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0273/5675/8149/files/Eubionyx_Microbiome_Balance_nadhled_e-shop_1200_006482cc-2182-4974-8a80-1374234d66d4.webp?v=1794514464
   Price: 980,00 Kč CZK
 - [Péče o pokožku se sklonem k celulitidě: Cellulite gel a kapky](https://neobotanics.cz/products/flavo-lymf-anti-cellulite-gel-100-ml): Dopřejte si čas na pravidelnou péči o tělo a příjemný masážní rituál. Balíček spojuje tělové sérum pro pokožku se sklonem k celulitidě s bylinnými kapkami. CBD Anti-Cellulite & Slimming Body Serum (100 ml) Tělové sérum pro pravidelnou masáž a péči o pokožku se sklonem k celulitidě. Je určeno pro chvíle, kdy chcete věnovat pozornost vzhledu pokožky stehen, hýždí a dalších partií. Dopřejte si s ním příjemný domácí rituál, při kterém propojíte kosmetickou péči s časem pro sebe. Flavo-Lymf (50 ml)Bylinný doplněk stravy v kapkách s extrakty ze 14 rostlin. Glyceritová forma je bez alkoholu a má příjemně nasládlou chuť. Kapky lze podle doporučení k použití užívat přímo nebo přidat do nápoje. Praktická lahvička se snadno vejde do každodenní rutiny a v balíčku doplňuje kosmetické produkty pro péči o tělo a nohy.
-  Updated: 2026-12-15T20:12:21Z
+  Updated: 2026-12-23T13:56:06Z
   Vendor: NEOBOTANICS.cz
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0273/5675/8149/files/A10_1200.webp?v=1794338861
   Price: 1 206,00 Kč CZK
 - [Neobotanics Derma Calm Serum 50ml - zklidňující sérum pro podrážděnou pokožku s postbiotickým komplexem a ovesnými ceramidy](https://neobotanics.cz/products/neobotanics-derma-calm-serum-50ml-zklidnujici-serum-s-vlastnim-postbiotickym-komplexem): Koncentrované zklidňující sérum s vlastním postbiotickým komplexem, ovesnými ceramidy a hydratačními složkami pro podrážděnou a reaktivní pokožku, 50 ml. Je ideální jako první krok péče v obdobích akutního podráždění nebo náhlého zhoršení komfortu pokožky- včetně pokožky se sklonem k ekzému a atopii. Lehká emulzní textura pomáhá pokožku zklidnit, hydratovat a podpořit její přirozenou ochrannou bariéru. Sérum je vhodné nejen pro ekzematickou pokožku, ale také pro širší skupinu osob s velmi suchou, začervenalou nebo přechodně namáhanou pokožkou. Když pokožka potřebuje rychlé zklidnění Reaktivní pokožka může na vnější i vnitřní podněty reagovat pocitem pnutí, suchostí, zvýšenou citlivostí, začervenáním nebo celkovým diskomfortem. V takových obdobích potřebuje šetrnou, cílenou péči, která ji zbytečně nezatěžuje a současně podporuje její přirozené ochranné mechanismy. DERMA CALM SERUM kombinuje vlastní postbiotický komplex s ovesnými ceramidy, skvalanem, panthenolem, allantoinem, bisabololem a dalšími pečujícími a hydratačními látkami.Sérum je určeno zejména pro péči v období akutního podráždění. Lze jej však používat také dlouhodobě nebo opakovaně vždy, když pokožka ztrácí svůj přirozený komfort a rovnováhu. Proč si jej oblíbíte ✓ zklidňující péče pro reaktivní a podrážděnou pokožku✓ vhodné pro pokožku se sklonem k atopii a ekzému✓ podporuje hydrataci a přirozenou ochrannou bariéru pokožky ✓ pomáhá zmírnit pocit pnutí, suchosti a diskomfortu✓ obsahuje vlastní postbiotický komplex ✓ podporuje přirozenou rovnováhu kožního mikrobiomu ✓ s ovesnými ceramidy, skvalanem a zklidňujícími složkami✓ bez přidané parfémové kompozice✓ fyziologické pH kolem 5,0 Hlavní aktivní složky Postbiotický komplex Originální postbiotický komplex vyvinutý v České republice představuje základ celé řady DERMA. Obsahuje pečlivě vybrané fermentační filtráty mikroorganismů Staphylococcus hominis a Lactobacillus rhamnosus GG, které pomáhají vytvářet vhodné podmínky pro zdravě a klidně vypadající pokožku. Postbiotické složky neobsahují živé bakterie, ale biologicky aktivní produkty fermentace vhodné pro kosmetickou péči o reaktivní a namáhanou pokožku. Ovesné ceramidy a ovesné složkyOvesné ceramidy, lipidy a další složky získané z ovsa jsou vhodné zejména pro péči o suchou a reaktivní pokožku se sklonem k nepříjemným pocitům. Zklidňující komplexAllantoin, panthenol, bisabolol, betain, extrakt z lékořice a pryskyřice boswellie doplňují zklidňující charakter receptury. Skvalan a ochranné lipidySkvalan a další lehké emolienty pomáhají změkčovat a omezovat nepříjemný pocit suchosti. Pokožka po aplikaci zůstává vláčná a příjemně ošetřená. Komplex hydratačních látekGlycerin, propanediol, xylitol, saccharide isomerate, sodium lactate, sodium PCA a kyselina hyaluronová přispívají ke zmírnění pocitu pnutí a ke zvýšení celkového komfortu pokožky. Jak používat Nanášejte malé množství séra 2× denně po dobu nejméně 5 dní na čistou pokožku a jemně rozetřete.V období zvýšené reaktivity nebo akutního podráždění používejte sérum jako první krok péče. Po jeho vstřebání doporučujeme aplikovat DERMA BARRIER CREAM jako navazující bariérovou péči. Po odeznění akutního podráždění lze sérum používat dále podle individuálních potřeb pokožky. Pro koho je sérum vhodné • pokožka se sklonem k atopii nebo ekzému• akutně podrážděná nebo namáhaná pokožka• problematická a reaktivní pokožka• pokožka se sklonem k začervenání, suchosti a pocitu pnutí• velmi suchá pokožka se sníženým komfortem• pokožka namáhaná chladem, větrem, suchým vzduchem nebo sluncem• pokožka podrážděná častým mytím nebo holením• lokální problematická místa na pokožce obličeje i těla Bez kompromisů: bez přidané parfémové kompozice s jemnou přirozenou vůní použitých rostlinných složek fyziologické pH přibližně 5,0 s vlastním postbiotickým komplexem vyvinuto a vyrobeno v České republice
-  Updated: 2026-12-15T07:44:45Z
+  Updated: 2026-12-16T09:01:27Z
   Vendor: NEOBOTANICS.cz
   Product Type: Health Care
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0273/5675/8149/files/Derma_Calm_Serum_nadhled_e-shop_1200_8291d67c-4229-4d28-9b46-e7862b318db4.webp?v=1791488628
   Price: 980,00 Kč CZK
 - [Péče pro unavené a těžké nohy: Edema gel a kapky](https://neobotanics.cz/products/vyhodna-sada-neobotanics-flavo-lymf-anti-edema-gel-1): Dopřejte svým unaveným nohám příjemný rituál. Po dlouhém dni si nohy zaslouží pozornost. Tento balíček propojuje osvěžující kosmetickou masáž s bylinným doplňkem stravy v kapkách. CBD Anti-Edema Gel (100 ml)Osvěžující emulzní gel s CBD pro masáž pokožky unavených a těžkých nohou a pokožky s otoky. Hodí se do domácí péče po dni stráveném na nohou i po dlouhém sezení. Jemná masáž s gelem nabízí příjemnou chvíli osvěžení a pohodlí, na kterou se můžete těšit jako na součást večerního odpočinku.https://neobotanics.cz/collections/telova-pece/products/cbd-anti-edema-gel-100ml Flavo-Lymf (50 ml)Bylinný doplněk stravy v kapkách s extrakty ze 14 rostlin. Glyceritová forma je bez alkoholu a má příjemně nasládlou chuť. Kapky lze podle doporučení k použití užívat přímo nebo přidat do nápoje. Praktická lahvička se snadno vejde do každodenní rutiny a v balíčku doplňuje kosmetické produkty pro péči o tělo a nohy.
-  Updated: 2026-12-15T20:12:26Z
+  Updated: 2026-12-23T13:56:06Z
   Vendor: NEOBOTANICS.cz
   Product Type: 
   Availability: Available
@@ -547,21 +547,21 @@ V řadě se nachází dvě vodná séra, označená #1 a dvě olejová, která l
   Image: https://cdn.shopify.com/s/files/1/0273/5675/8149/files/Neodesira_nadhled_e-shop_1200_84303576-d007-4b01-9fbc-34d76cce57b3.webp?v=1794514380
   Price: 690,00 Kč CZK
 - [2x Beauty Marine Collagen + 22 Essences](https://neobotanics.cz/products/2x-neobotanics-beauty-marine-collagen-22-essences-kolagenovy-napoj-s-lipozomalnim-vitaminem-c-267-g)
-  Updated: 2026-12-15T12:35:32Z
+  Updated: 2026-12-21T10:50:58Z
   Vendor: NEOBOTANICS.cz
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0273/5675/8149/files/beauty-marine-collagen_front_3ff5b4c7-226f-4e78-a4e9-e2834606ff23.png?v=1780933321
   Price: 2 502,00 Kč CZK
 - [2x CBD Anti-Edema Gel 100ml](https://neobotanics.cz/products/2x-cbd-anti-edema-gel)
-  Updated: 2026-12-15T20:12:25Z
+  Updated: 2026-12-21T10:50:48Z
   Vendor: NEOBOTANICS.cz
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0273/5675/8149/files/nb_cbd-anti-edema_bg.jpg?v=1755796775
   Price: 990,00 Kč CZK
 - [3x CBD Anti-Edema Gel 100ml](https://neobotanics.cz/products/3x-cbd-anti-edema-gel-100ml-1)
-  Updated: 2026-12-15T20:12:26Z
+  Updated: 2026-12-21T10:50:48Z
   Vendor: NEOBOTANICS.cz
   Product Type: 
   Availability: Available
@@ -582,28 +582,28 @@ V řadě se nachází dvě vodná séra, označená #1 a dvě olejová, která l
   Image: https://cdn.shopify.com/s/files/1/0273/5675/8149/products/nb_anti-edema-pumpa_bg_71e30c47-6a99-4be9-b709-d961a85f7638.jpg?v=1773657042
   Price: 4 462,50 Kč CZK
 - [2x Neobotanics Polar Plankton Omega-3 Plus](https://neobotanics.cz/products/2x-neobotanics-polar-plankton-omega-3-plus): Výhodná cena za 2 kusy Doplněk stravy s krillovým olejem a astaxanthinem. 60 kapslí (50 g). Polar Plankton Omega-3 Plus je významným zdrojem omega-3 nenasycených mastných kyselin EPA (eikosapentaenová) a DHA (dokosahexaenová), které přispívají k normální činnosti srdce. Omega-3 mastné kyseliny jsou zde převážně vázány na fosfolipidy. Tato unikátní fosfolipidová struktura zajišťuje účinné využití mastných kyselin EPA a DHA a jejich cílenou distribuci přímo do příslušných tkání srdce, mozku, očí, kloubů atd. Cholin, který je přirozenou součástí oleje z Krillu, přispívá k normálnímu metabolismu lipidů a k udržení normální funkce jater. Jedna kapsle obsahuje vysokou dávku 590 mg čistého, za studena extrahovaného filtrovaného krillového oleje, který byl očištěn od nežádoucích mořských solí a triglyceridů za účelem získání EPA a DHA, které jsou pro organismus okamžitě biologicky dostupné a účinnější než EPA a DHA z rybího oleje. Malé tobolky z měkkého gelu jsou snadno polykatelné a bez rybího zápachu. Obsah ve 2 kapslích (doporučená denní dávka): POLAR PLANKTON OMEGA-3 PLUS obsahuje olej, který se získává z rychle rostoucího mořského planktonu, krunýřovky krillové (Euphausia superba) žijící v Antarktického oceánu. Olej z krunýřovky krillové přirozeně obsahuje také prospěšný cholin, fosfolipidy a astaxanthin. Kapsle NEOBOTANICS používají pouze krilový olej získaný pomocí technologie ECO Harvesting Technology. Tím je zajištěno, že na jedné straně jsou zachovány všechny cenné složky krillu, a na druhé straně metoda šetrného chytání účinně zabraňuje nežádoucím vedlejším úlovkům. Je samozřejmé, že jsou dodržovány přísně omezené rybolovné kvóty krillu. MSC certifikace. Krunýřovka krillová je druhem planktonu hojně se vyskytující v oceánech kolem Antarktidy. Živí se mořskými řasami, které produkují omega-3 mastné kyseliny. Ty se pak v jejich tělech akumulují a jsou následně extrahovány ve formě oleje. Řasy jsou také přirozeným zdrojem astaxanthinu, který propůjčuje oleji jeho typickou červenou barvu. Vzhledem k tomu, že Antarktický krill roste velmi rychle, stojí na samotném dně potravního řetězce a vyskytuje se pouze ve vodách Antarktidy, není v takové míře vystaven ohrožen zvýšenou koncentrací nahromaděných kontaminantů jako ryby, z nichž se produkuje rybí olej. Dle provedených klinických studií* je efektivní užívat omega-3 mastné kyseliny ve formě fosfolipidů. Díky tomu jsou kapsle s olejem z krillu menší než většina kapslí s rybím olejem a zvyšují tak komfort při užívání. Další výhodou je rozpustnost fosfolipidů ve vodě, která tak pomáhá zmírňovat reflux a nepříjemné žaludeční pocity při užívání velkých kapslí. Astaxanthin, který se přirozeně vyskytuje v krillovém oleji, pomáhá udržet dlouhodobou stabilitu omega-3 mastných kyselin. *Int. J. Mol. Sci. 2012, 13, 15401-15419. Marine Omega-3 Phospholipids: Metabolism and Biological Activities. Proč jsou omega-3 nenasycené mastné kyseliny tak důležité? Dozvíte se v článku na našem blogu: Krilový olej a jeho fosfolipidy: klíč k zdravému srdci Co vše může krilový olej pozitivně ovlivnit? Více ve článku: Krilový olej jako zdroj mořských Omega-3. Proč by vás měl zajímat?
-  Updated: 2026-12-15T21:06:37Z
+  Updated: 2026-12-23T13:34:43Z
   Vendor: NEOBOTANICS.cz
   Product Type: Doplněk stravy
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0273/5675/8149/files/Neobotanics_Polar-omega-3_2ks_e33cac45-5924-4cae-8009-fd64a91b4f21.png?v=1791811988
   Price: 1 242,00 Kč CZK
 - [3x Neobotanics Polar Plankton Omega-3 Plus](https://neobotanics.cz/products/3x-neobotanics-polar-plankton-omega-3-plus): Výhodná cena za 3 kusy Doplněk stravy s krillovým olejem a astaxanthinem. 60 kapslí (50 g). Polar Plankton Omega-3 Plus je významným zdrojem omega-3 nenasycených mastných kyselin EPA (eikosapentaenová) a DHA (dokosahexaenová), které přispívají k normální činnosti srdce. Omega-3 mastné kyseliny jsou zde převážně vázány na fosfolipidy. Tato unikátní fosfolipidová struktura zajišťuje účinné využití mastných kyselin EPA a DHA a jejich cílenou distribuci přímo do příslušných tkání srdce, mozku, očí, kloubů atd. Cholin, který je přirozenou součástí oleje z Krillu, přispívá k normálnímu metabolismu lipidů a k udržení normální funkce jater. Jedna kapsle obsahuje vysokou dávku 590 mg čistého, za studena extrahovaného filtrovaného krillového oleje, který byl očištěn od nežádoucích mořských solí a triglyceridů za účelem získání EPA a DHA, které jsou pro organismus okamžitě biologicky dostupné a účinnější než EPA a DHA z rybího oleje. Malé tobolky z měkkého gelu jsou snadno polykatelné a bez rybího zápachu. Obsah ve 2 kapslích (doporučená denní dávka): POLAR PLANKTON OMEGA-3 PLUS obsahuje olej, který se získává z rychle rostoucího mořského planktonu, krunýřovky krillové (Euphausia superba) žijící v Antarktického oceánu. Olej z krunýřovky krillové přirozeně obsahuje také prospěšný cholin, fosfolipidy a astaxanthin. Kapsle NEOBOTANICS používají pouze krilový olej získaný pomocí technologie ECO Harvesting Technology. Tím je zajištěno, že na jedné straně jsou zachovány všechny cenné složky krillu, a na druhé straně metoda šetrného chytání účinně zabraňuje nežádoucím vedlejším úlovkům. Je samozřejmé, že jsou dodržovány přísně omezené rybolovné kvóty krillu. MSC certifikace. Krunýřovka krillová je druhem planktonu hojně se vyskytující v oceánech kolem Antarktidy. Živí se mořskými řasami, které produkují omega-3 mastné kyseliny. Ty se pak v jejich tělech akumulují a jsou následně extrahovány ve formě oleje. Řasy jsou také přirozeným zdrojem astaxanthinu, který propůjčuje oleji jeho typickou červenou barvu. Vzhledem k tomu, že Antarktický krill roste velmi rychle, stojí na samotném dně potravního řetězce a vyskytuje se pouze ve vodách Antarktidy, není v takové míře vystaven ohrožen zvýšenou koncentrací nahromaděných kontaminantů jako ryby, z nichž se produkuje rybí olej. Dle provedených klinických studií* je efektivní užívat omega-3 mastné kyseliny ve formě fosfolipidů. Díky tomu jsou kapsle s olejem z krillu menší než většina kapslí s rybím olejem a zvyšují tak komfort při užívání. Další výhodou je rozpustnost fosfolipidů ve vodě, která tak pomáhá zmírňovat reflux a nepříjemné žaludeční pocity při užívání velkých kapslí. Astaxanthin, který se přirozeně vyskytuje v krillovém oleji, pomáhá udržet dlouhodobou stabilitu omega-3 mastných kyselin. *Int. J. Mol. Sci. 2012, 13, 15401-15419. Marine Omega-3 Phospholipids: Metabolism and Biological Activities. Proč jsou omega-3 nenasycené mastné kyseliny tak důležité? Dozvíte se v článku na našem blogu: Krilový olej a jeho fosfolipidy: klíč k zdravému srdci Co vše může krilový olej pozitivně ovlivnit? Více ve článku: Krilový olej jako zdroj mořských Omega-3. Proč by vás měl zajímat?
-  Updated: 2026-12-15T21:06:37Z
+  Updated: 2026-12-23T13:34:41Z
   Vendor: NEOBOTANICS.cz
   Product Type: Doplněk stravy
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0273/5675/8149/files/Neobotanics_Polar-omega-3_3ks.png?v=1791812020
   Price: 1 760,00 Kč CZK
 - [2x CBD Anti-Cellulite & Slimming Body Serum 100ml](https://neobotanics.cz/products/2x-cbd-anti-cellulite-slimming-body-serum)
-  Updated: 2026-12-15T11:50:33Z
+  Updated: 2026-12-23T13:56:07Z
   Vendor: NEOBOTANICS.cz
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0273/5675/8149/files/Neo_products-02_88a37508-25e9-4aac-91fa-1da61448b24a.jpg?v=1779807246
   Price: 1 602,00 Kč CZK
 - [3x CBD Anti-Cellulite & Slimming Body Serum 100ml](https://neobotanics.cz/products/3x-cbd-anti-cellulite-slimming-body-serum)
-  Updated: 2026-12-15T11:50:32Z
+  Updated: 2026-12-23T13:56:07Z
   Vendor: NEOBOTANICS.cz
   Product Type: 
   Availability: Available
@@ -624,21 +624,21 @@ V řadě se nachází dvě vodná séra, označená #1 a dvě olejová, která l
   Image: https://cdn.shopify.com/s/files/1/0273/5675/8149/files/Neo_products-04_07a5cec2-8548-4a7e-b6bf-b5211c038b94.jpg?v=1747383886
   Price: 1 403,00 Kč CZK
 - [3x Beauty Marine Collagen + 22 Essences](https://neobotanics.cz/products/3x-beauty-marine-collagen-22-essences)
-  Updated: 2026-12-15T12:35:36Z
+  Updated: 2026-12-21T10:50:57Z
   Vendor: NEOBOTANICS.cz
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0273/5675/8149/files/beauty-marine-collagen_front_3ff5b4c7-226f-4e78-a4e9-e2834606ff23.png?v=1780933321
   Price: 3 545,00 Kč CZK
 - [2x Premium Marine Collagen + 17 Essences](https://neobotanics.cz/products/2x-premium-marine-collagen-17-essences)
-  Updated: 2026-12-15T16:44:03Z
+  Updated: 2026-12-17T10:35:39Z
   Vendor: NEOBOTANICS.cz
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0273/5675/8149/files/nb_marine-colagen_bg_b961cca0-f505-4ffe-9912-e423ac0c1ed6.jpg?v=1771418440
   Price: 2 070,00 Kč CZK
 - [3x Premium Marine Collagen + 17 Essences](https://neobotanics.cz/products/3x-premium-marine-collagen-17-essences)
-  Updated: 2026-12-15T16:44:06Z
+  Updated: 2026-12-17T10:35:31Z
   Vendor: NEOBOTANICS.cz
   Product Type: 
   Availability: Available
@@ -659,28 +659,28 @@ V řadě se nachází dvě vodná séra, označená #1 a dvě olejová, která l
   Image: https://cdn.shopify.com/s/files/1/0273/5675/8149/files/nb_Lipozomalni-vitamin-c-plus.webp?v=1779979543
   Price: 1 760,00 Kč CZK
 - [2x NeoLipo C+ Forte liposomální vitamin C](https://neobotanics.cz/products/2x-neolipo-c-forte-liposomalni-vitamin-c): Výhodná cena za 2 kusy Doplněk stravy s vysokým obsahem vitaminu C, D, zinku, bioflavonoidů, extraktů bezinky, šípku a quercetinu v kapslích. 60 kapslí (40g) Vitamin C obsažený v práškové pro-liposomální formě přispívá ke snížení míry únavy a vyčerpání a spolu s vitaminem D napomáhá normální funkci imunitního systému. Člověk neumí vitamin C vytvářet a musí jej získávat z potravy. Vitamíny jsou přírodní látky, které jsou pro člověka nepostradatelné, protože si je až na malé výjimky neumí ve svém organismu vytvořit. Vitamin C (kyselina L-askorbová) je velmi důležitý vitamin. Významně ovlivňuje aktivitu všech hlavních regulačních systémů, a to nervového, endokrinního a imunitního. Jsou syntetický a přírodní vitamin C skutečně stejné? Čtěte na našem BLOG článku Syntetický nebo přírodní vitamin C? Vyrobeno pomocí technologie NEOLIPO™, vyvinuté v rámci originálního českého výzkumu. Výsledkem této unikátní technologie je stav, kdy vitamin C, zinek a bioflavonoidy jsou zapouzdřeny v jádře lipozomu, obklopeny fosfolipidovou dvojvrstvou ochrannou membránou. Tato lipozomální forma umožňuje výrazně lepší využitelnost vitaminu C organismem. ÚČINNÉ LÁTKY: Vitamín C přispívá k:- normální funkci imunitního systému- snížení míry únavy a vyčerpání- ochraně buněk před oxidativním stresem- normální psychické činnosti- normální činnosti nervové soustavy- normální tvorbě kolagenu pro normální funkci krevních cév, kostí, chrupavek, dásní, kůže a zubů- normálnímu energetickému metabolismu- regeneraci redukované formy vitaminu E Vitamín D přispívá k:- normální funkci imunitního systému- udržení normálního stavu kostí a zubů- udržení normální činnosti svalů- normálnímu vstřebávání/využití vápníku a fosforu- normální hladině vápníku v krvi Zinek přispívá k:- normální funkci imunitního systému- normální plodnosti a reprodukci- ochraně buněk před oxidativním stresem- udržení normálního stavu kostí, vlasů, nehtů, pokožky a zrakuExtrakt plodu bezinky obsahuje anthokyanidiny známé svými antioxidačními účinky. Černý bez je také tradičně užíván k podpoře přirozené imunity.Extrakty šípku – obsahuje přírodní vitamín C a flavonoidy, které podporují účinky vitamínu CQuercetin – bioflavonoid podporují účinky vitamínu C izolovaný z jerlínu japonského Jak vybrat kvalitní lipozomální vitamin C? Dozvíte se ve článku na našem blogu. Enkapsulace bioaktivních látek do lipozomů, původně limitovaná na oblast farmaceutických přípravků, je aktuálně jedním z nejmodernějších trendů v odvětvích nutraceutik i funkční kosmetiky, neboť může stále uvědomělejším zákazníkům nabídnout produkty s vysokou biologickou dostupností a dlouhou stabilitou bioaktivních látek, formulované s využitím modernějších vědeckých i technologických poznatků. Lipozomy jsou sférické vezikuly sestávající z jedné nebo více koncentrických fosfolipidových dvojvrstev, které obklopují jádro tvořené vodou nebo vodným roztokem hydrofilních látek (v našem případě vitaminu C). Vzhledem k tomu, že lipozomy jsou netoxické a biologicky odbouratelné, představují účinný systém pro podávání řady nutraceutik. Účinné podávání vitaminu C orální cestou vyžaduje snížení rychlosti jeho degradace ve střevě a usnadnění jeho absorpce. Vitamin C se obvykle podává orálně v krystalické formě nebo jako roztok, což ho činí náchylným k degradaci v gastrointestinálním traktu, zejména v přítomnosti iontů kovů. Degradaci vitaminu C lze účinně snížit jeho spojením s hydrofilně-hydrofobním rozhraním, které mohou zajistit lipidové agregáty, jako jsou právě lipozomy. Snižují degradaci vitaminu C v gastrointestinálním traktu, zpomalují jeho uvolňování a zvyšují absorpci. Kromě toho nelze přehlédnout, že lipidy, zejména fosfatidylcholiny, jsou důležitou složkou vyvážené stravy.
-  Updated: 2026-12-15T16:34:26Z
+  Updated: 2026-12-23T13:34:56Z
   Vendor: NEOBOTANICS.cz
   Product Type: Doplněk stravy
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0273/5675/8149/files/Neo_productsB-10.jpg?v=1791797006
   Price: 1 242,00 Kč CZK
 - [3x NeoLipo C+ Forte liposomální vitamin C](https://neobotanics.cz/products/3x-neolipo-c-forte-liposomalni-vitamin-c): Výhodná cena za 3 kusy Doplněk stravy s vysokým obsahem vitaminu C, D, zinku, bioflavonoidů, extraktů bezinky, šípku a quercetinu v kapslích. 60 kapslí (40g) Vitamin C obsažený v práškové pro-liposomální formě přispívá ke snížení míry únavy a vyčerpání a spolu s vitaminem D napomáhá normální funkci imunitního systému. Člověk neumí vitamin C vytvářet a musí jej získávat z potravy. Vitamíny jsou přírodní látky, které jsou pro člověka nepostradatelné, protože si je až na malé výjimky neumí ve svém organismu vytvořit. Vitamin C (kyselina L-askorbová) je velmi důležitý vitamin. Významně ovlivňuje aktivitu všech hlavních regulačních systémů, a to nervového, endokrinního a imunitního. Jsou syntetický a přírodní vitamin C skutečně stejné? Čtěte na našem BLOG článku Syntetický nebo přírodní vitamin C? Vyrobeno pomocí technologie NEOLIPO™, vyvinuté v rámci originálního českého výzkumu. Výsledkem této unikátní technologie je stav, kdy vitamin C, zinek a bioflavonoidy jsou zapouzdřeny v jádře lipozomu, obklopeny fosfolipidovou dvojvrstvou ochrannou membránou. Tato lipozomální forma umožňuje výrazně lepší využitelnost vitaminu C organismem. ÚČINNÉ LÁTKY: Vitamín C přispívá k:- normální funkci imunitního systému- snížení míry únavy a vyčerpání- ochraně buněk před oxidativním stresem- normální psychické činnosti- normální činnosti nervové soustavy- normální tvorbě kolagenu pro normální funkci krevních cév, kostí, chrupavek, dásní, kůže a zubů- normálnímu energetickému metabolismu- regeneraci redukované formy vitaminu E Vitamín D přispívá k:- normální funkci imunitního systému- udržení normálního stavu kostí a zubů- udržení normální činnosti svalů- normálnímu vstřebávání/využití vápníku a fosforu- normální hladině vápníku v krvi Zinek přispívá k:- normální funkci imunitního systému- normální plodnosti a reprodukci- ochraně buněk před oxidativním stresem- udržení normálního stavu kostí, vlasů, nehtů, pokožky a zrakuExtrakt plodu bezinky obsahuje anthokyanidiny známé svými antioxidačními účinky. Černý bez je také tradičně užíván k podpoře přirozené imunity.Extrakty šípku – obsahuje přírodní vitamín C a flavonoidy, které podporují účinky vitamínu CQuercetin – bioflavonoid podporují účinky vitamínu C izolovaný z jerlínu japonského Jak vybrat kvalitní lipozomální vitamin C? Dozvíte se ve článku na našem blogu. Enkapsulace bioaktivních látek do lipozomů, původně limitovaná na oblast farmaceutických přípravků, je aktuálně jedním z nejmodernějších trendů v odvětvích nutraceutik i funkční kosmetiky, neboť může stále uvědomělejším zákazníkům nabídnout produkty s vysokou biologickou dostupností a dlouhou stabilitou bioaktivních látek, formulované s využitím modernějších vědeckých i technologických poznatků. Lipozomy jsou sférické vezikuly sestávající z jedné nebo více koncentrických fosfolipidových dvojvrstev, které obklopují jádro tvořené vodou nebo vodným roztokem hydrofilních látek (v našem případě vitaminu C). Vzhledem k tomu, že lipozomy jsou netoxické a biologicky odbouratelné, představují účinný systém pro podávání řady nutraceutik. Účinné podávání vitaminu C orální cestou vyžaduje snížení rychlosti jeho degradace ve střevě a usnadnění jeho absorpce. Vitamin C se obvykle podává orálně v krystalické formě nebo jako roztok, což ho činí náchylným k degradaci v gastrointestinálním traktu, zejména v přítomnosti iontů kovů. Degradaci vitaminu C lze účinně snížit jeho spojením s hydrofilně-hydrofobním rozhraním, které mohou zajistit lipidové agregáty, jako jsou právě lipozomy. Snižují degradaci vitaminu C v gastrointestinálním traktu, zpomalují jeho uvolňování a zvyšují absorpci. Kromě toho nelze přehlédnout, že lipidy, zejména fosfatidylcholiny, jsou důležitou složkou vyvážené stravy.
-  Updated: 2026-12-15T16:34:29Z
+  Updated: 2026-12-23T13:34:56Z
   Vendor: NEOBOTANICS.cz
   Product Type: Doplněk stravy
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0273/5675/8149/files/Neo_productsB-17.jpg?v=1791795411
   Price: 1 760,00 Kč CZK
 - [2x Flavo-Lymf bylinná tinktura z 14 rostlin](https://neobotanics.cz/products/2x-flavo-lymf-bylinna-tinktura-z-14-rostlin): výhodná cena 2 kusy Tinktura s extrakty ze 14 tradičních českých bylin bohatých na flavonoidy. Doplněk stravy, 50 ml. Bez etanolu. Flavo-lymf tinktura je moderní forma „glyceritu“, tj. tinktury, která se vyrábí bez etanolu (alkoholu) a k výrobě extraktu se používá glycerin. Díky tomu má přípravek příjemně nasládlou chuť a bylinné aroma, připomínající vůni sirupů našich babiček, ale bez použití cukru. Proto je možné přípravek užívat přímo neředěný na lžičce nebo jej nakapat do sklenice vody, ovocné šťávy či čaje - viz doporučené dávkování. Lymfatický systém a cévní soustava. Ploštičník podporuje činnost lymfatického systému, jehlice, tužebník a řebříček pro normální funkce močových cest a ledvin, lopuch pro pročištění krve, listnatec a borůvka pro normální činnost cévní soustavy, kopřiva pro vylučování vody z organismu, pampeliška smetánka květ pro detoxikaci, svízel pro normální činnost jater a žlučových cest. OBSAŽENÉ BYLINY: Ploštičník – normální činnost lymfatického systému Jehlice - normální funkce močových cest a ledvin, vylučování Listnatec – normální činnost cévní soustavy Kopřiva – normální činnost cévní soustavy, normální činnost ledvin a vylučování vody z organismu Borůvka – normální činnost cévní soustavy, antioxidant Pampeliška smetánka – normální funkce močové soustavy, detoxikace u květu Svízel – normální činnost jater a žlučových cest Tužebník - normální funkce močových cest a ledvin, vylučování vody z organismu Řebříček - normální funkce močových cest a ledvin Benedikt - normální trávení Lopuch – pročištění krve, vylučování vody z organismu Divizna – normální činnost močového měchýře a ledvin Kosatec – podpora dýchacího systému Upozornění: Flavo-lymf tinktura je doplněk stravy, nejedná se o náhradu léčby. Bylinné tinktury a rostlinné extrakty mohou obsahovat látky, které ovlivňují účinnost léků a imunitní systém. Důvodem je, že některé byliny mohou ovlivňovat metabolismus léků v játrech (např. přes enzymy CYP450), jiné mohou mít imunomodulační účinky.Proto je při současném užívání jakýchkoliv léků vždy nutná předchozí konzultace s ošetřujícím lékařem. Zajímá Vás, jak funguje lymfatický systém a jak jeho funkci v těle podpořit? Lymfatický systém je jedním z nejdůležitějších, a přesto často přehlížených systémů našeho těla. Jeho správná funkce je nezbytná pro zdraví, detoxikaci organismu a celkovou rovnováhu. Více se dozvíte v BLOG článku: "Čistota těla začíná uvnitř: Jak podpořit správnou funkci lymfatického systému" Objevte byliny jako ploštičník, kopřiva či pampeliška a jejich účinky! Více se dozvíte v BLOG článku: Fytoterapie a byliny: Klíč k podpoře lymfatického systému a detoxikace
-  Updated: 2026-12-15T20:12:26Z
+  Updated: 2026-12-23T13:56:05Z
   Vendor: NEOBOTANICS.cz
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0273/5675/8149/files/Flavo_Lymf_2x_nadhled_e-shop_1200.webp?v=1796990274
   Price: 810,00 Kč CZK
 - [3x Flavo-Lymf bylinná tinktura z 14 rostlin](https://neobotanics.cz/products/sx-flavo-lymf-bylinna-tinktura-z-14-rostlin): Výhodná cena 3 kusy Tinktura s extrakty ze 14 tradičních českých bylin bohatých na flavonoidy. Doplněk stravy, 50 ml. Bez etanolu. Flavo-lymf tinktura je moderní forma „glyceritu“, tj. tinktury, která se vyrábí bez etanolu (alkoholu) a k výrobě extraktu se používá glycerin. Díky tomu má přípravek příjemně nasládlou chuť a bylinné aroma, připomínající vůni sirupů našich babiček, ale bez použití cukru. Proto je možné přípravek užívat přímo neředěný na lžičce nebo jej nakapat do sklenice vody, ovocné šťávy či čaje - viz doporučené dávkování. Lymfatický systém a cévní soustava. Ploštičník podporuje činnost lymfatického systému, jehlice, tužebník a řebříček pro normální funkce močových cest a ledvin, lopuch pro pročištění krve, listnatec a borůvka pro normální činnost cévní soustavy, kopřiva pro vylučování vody z organismu, pampeliška smetánka květ pro detoxikaci, svízel pro normální činnost jater a žlučových cest. OBSAŽENÉ BYLINY: Ploštičník – normální činnost lymfatického systému Jehlice - normální funkce močových cest a ledvin, vylučování Listnatec – normální činnost cévní soustavy Kopřiva – normální činnost cévní soustavy, normální činnost ledvin a vylučování vody z organismu Borůvka – normální činnost cévní soustavy, antioxidant Pampeliška smetánka – normální funkce močové soustavy, detoxikace u květu Svízel – normální činnost jater a žlučových cest Tužebník - normální funkce močových cest a ledvin, vylučování vody z organismu Řebříček - normální funkce močových cest a ledvin Benedikt - normální trávení Lopuch – pročištění krve, vylučování vody z organismu Divizna – normální činnost močového měchýře a ledvin Kosatec – podpora dýchacího systému Upozornění: Flavo-lymf tinktura je doplněk stravy, nejedná se o náhradu léčby. Bylinné tinktury a rostlinné extrakty mohou obsahovat látky, které ovlivňují účinnost léků a imunitní systém. Důvodem je, že některé byliny mohou ovlivňovat metabolismus léků v játrech (např. přes enzymy CYP450), jiné mohou mít imunomodulační účinky.Proto je při současném užívání jakýchkoliv léků vždy nutná předchozí konzultace s ošetřujícím lékařem. Zajímá Vás, jak funguje lymfatický systém a jak jeho funkci v těle podpořit? Lymfatický systém je jedním z nejdůležitějších, a přesto často přehlížených systémů našeho těla. Jeho správná funkce je nezbytná pro zdraví, detoxikaci organismu a celkovou rovnováhu. Více se dozvíte v BLOG článku: "Čistota těla začíná uvnitř: Jak podpořit správnou funkci lymfatického systému" Objevte byliny jako ploštičník, kopřiva či pampeliška a jejich účinky! Více se dozvíte v BLOG článku: Fytoterapie a byliny: Klíč k podpoře lymfatického systému a detoxikace
-  Updated: 2026-12-15T20:12:25Z
+  Updated: 2026-12-23T13:56:07Z
   Vendor: NEOBOTANICS.cz
   Product Type: 
   Availability: Available
@@ -701,21 +701,21 @@ V řadě se nachází dvě vodná séra, označená #1 a dvě olejová, která l
   Image: https://cdn.shopify.com/s/files/1/0273/5675/8149/products/nb_anti-cellulite_bg_03bca7ed-63d5-4198-b1a5-5e87c2d6a96a.jpg?v=1773656944
   Price: 6 757,50 Kč CZK
 - [2x Anti-Varix Leg Gel 500ml](https://neobotanics.cz/products/2x-anti-varix-leg-gel-500ml)
-  Updated: 2026-12-10T21:36:31Z
+  Updated: 2026-12-16T07:35:49Z
   Vendor: NEOBOTANICS.cz
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0273/5675/8149/products/nb_cbd-anti-varix_bg_569f3385-cb87-41c0-89d2-1b142f89bb50.jpg?v=1773657020
   Price: 3 150,00 Kč CZK
 - [3x Anti-Varix Leg Gel 500ml](https://neobotanics.cz/products/3x-anti-varix-leg-gel-500ml)
-  Updated: 2026-12-10T21:36:31Z
+  Updated: 2026-12-16T07:35:47Z
   Vendor: NEOBOTANICS.cz
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0273/5675/8149/products/nb_cbd-anti-varix_bg_569f3385-cb87-41c0-89d2-1b142f89bb50.jpg?v=1773657020
   Price: 4 462,50 Kč CZK
 - [Neobotanics Derma Barrier Cream 100ml s postbiotiky, ovesnými ceramidy a lipidy pro intenzivní péči o velmi suchou a podrážděnou pokožku](https://neobotanics.cz/products/neobotanics-derma-barrier-cream-100ml-pro-intenzivni-peci-o-velmi-suchou-a-podrazdenou-pokozku): Bohatý bariérový krém s postbiotiky a ovesnými ceramidy, 100ml. Pro intenzivní péči o velmi suchou, podrážděnou pokožku a pokožku se sklonem k atopii. Podporuje přirozenou ochrannou bariéru pokožky, pomáhá udržovat její hydrataci a zanechává pokožku vláčnou a komfortní. DERMA BARRIER CREAM byl vyvinut pro intenzivní kosmetickou péči o velmi suchou pokožku se zvýšenými nároky na podporu kožní bariéry. Díky jemnému složení s postbiotiky, ovesnými ceramidy a lipidy je vhodný pro každodenní péči o pokožku náchylnou k vysušení a podráždění. Takovou péči často vyhledávají i osoby s pokožkou se sklonem k atopii nebo dalšími stavy spojenými s narušenou kožní bariérou. Podporuje přirozenou ochrannou bariéru pokožky, pomáhá udržovat její hydrataci a zanechává pokožku vláčnou a komfortní. Když pokožka potřebuje více než jen hydrataci Suchá a podrážděná pokožka se sklonem k atopii vyžaduje pravidelnou péči zaměřenou nejen na hydrataci, ale také na podporu přirozené kožní bariéry a rovnováhu kožního mikrobiomu. DERMA BARRIER CREAM představuje intenzivní bariérovou péči založenou na kombinaci postbiotik, ovesných ceramidů a biomimetických lipidů, které pomáhají udržovat pokožku v dobré kondici a podporují její přirozenou rovnováhu.Díky bohaté W/O emulzi vytváří na pokožce jemný ochranný film, který přispívá k pocitu komfortu, aniž by zanechával nepříjemně mastný pocit. Proč si jej oblíbíte ✓ intenzivní péče pro velmi suchou a podrážděnou pokožku✓ podporuje hydrataci✓ s postbiotiky nové generace✓ obsahuje ovesné ceramidy a lipidy✓ bez parfemace✓ fyziologické pH přibližně 5,0✓ vhodný pro děti od 3 let i dospělé Hlavní aktivní složky Postbiotický komplexVýsledek originálního českého výzkumu, komplex postbiotických fermentačních filtrátů představuje základ celé řady DERMA. Pomáhá podporovat rovnováhu klíčových složek kožního mikrobiomu a vytváří vhodné podmínky pro zdravě vypadající pokožku. Oat CeramidesAvenaPLex® je lipidový komplex získaný z ovsa obsahující ceramidy, fosfolipidy, glykolipidy a další kožně identické lipidy. Komplex hydratačních látekPantenol, glycerin, mléčnan sodný a další složky podporují hydrataci pokožky a zlepšují její komfort.Ovesné a rostlinné lipidyBambucké máslo, triglyceridy, jojobový olej, olej z hroznových jader a další pečlivě vybrané emolienty zanechávají pokožku jemnou, vláčnou a příjemně ošetřenou. Rostlinné složkyExtrakty z ovsa, lékořice a pryskyřice boswélie doplňují pečující komplex receptury, pomáhají udržovat pokožku v dobré kondici a přispívají k jejímu komfortu. Jak používat Nanášejte 1-2× denně na čistou a suchou pokožku a jemně rozetřete.Pro intenzivní péči o podrážděnou pokožku doporučujeme kombinovat s DERMA CALM SERUM, které je vhodné aplikovat před použitím krému. Pro koho je vhodný • suchá pokožka• podrážděná pokožka• pokožka se sklonem k atopii• pokožka se sklonem k narušené kožní bariéře• každodenní intenzivní péče během celého roku• děti od 3 let i dospělí Bez kompromisů • bez přidané parfémové kompozice• s jemnou přirozenou vůní balzamických rostlinných složek• fyziologické pH kolem 5,0• praktické airless balení • vyvinuto a vyrobeno v České republice
-  Updated: 2026-12-15T07:45:45Z
+  Updated: 2026-12-16T09:01:30Z
   Vendor: NEOBOTANICS.cz
   Product Type: Health Care
   Availability: Available
@@ -729,42 +729,42 @@ V řadě se nachází dvě vodná séra, označená #1 a dvě olejová, která l
   Image: https://cdn.shopify.com/s/files/1/0273/5675/8149/files/Flavolymph1200x1200.jpg?v=1793718365
   Price: 395,00 Kč CZK
 - [Komplexní anti-age péče I.: Sérum na hlubší vrásky a Sérum na mimické vrásky](https://neobotanics.cz/products/komplexni-anti-age-pece-i-serum-na-hlubsi-vrasky-a-serum-na-mimicke-vrasky): Dvojice pleťových sér pro intenzivní péči o vrásky. Dvě textury, dva příjemné kroky a jeden promyšlený dárek. Vodné a olejové sérum společně tvoří rutinu zaměřenou na hydrataci, zvláčnění a péči o vrásky. Anti-Wrinkle Skin Rejuvenator #1 (30 ml)Vodné sérum pro pleť s výraznějšími vráskami, která potřebuje hydrataci a péči o hladší vzhled. Kombinuje bioaktivní peptidy, kyselinu hyaluronovou a rostlinné extrakty. Rychle se vstřebává a nezanechává mastnou vrstvu, takže se snadno stane součástí ranní i večerní péče. Potěší především milovnice cílené péče o zralou pleť. Youth Booster #2 (30 ml) Olejové sérum pro péči o mimické a první vrásky spojuje bakuchiol, peptid Argireline a výtažek z magnólie. Skvalan a oleje z opuncie, brusinky a kamélie dodávají péči příjemný vyživující charakter. Je určeno pro chvíle, kdy chcete pleti dopřát hebkost, zvláčnění a pozornost věnovanou prvním známkám stárnutí. Po ověření snášenlivosti každého séra používejte nejprve vodné Anti-Wrinkle a následně olejové Youth Booster.
-  Updated: 2026-12-15T18:57:45Z
+  Updated: 2026-12-21T10:50:46Z
   Vendor: NEOBOTANICS.cz
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0273/5675/8149/files/A15_1200.webp?v=1794217598
   Price: 4 228,00 Kč CZK
 - [Komplexní anti-age péče II.: Sérum na hlubší vrásky a Sérum na rozjasnění pleti](https://neobotanics.cz/products/komplexni-anti-age-pece-ii-serum-na-hlubsi-vrasky-a-serum-na-rozjasneni-pleti): Dvojice pleťových sér pro péči o vrásky a rozjasnění pleti. Péče o vrásky i příjemné rozjasnění. Dvojice vodného a olejového séra potěší zejména pleť, která působí suše, unaveně a bez jasu. Anti-Wrinkle Skin Rejuvenator #1 (30 ml)Vodné sérum pro pleť s výraznějšími vráskami, která potřebuje hydrataci a péči o hladší vzhled. Kombinuje bioaktivní peptidy, kyselinu hyaluronovou a rostlinné extrakty. Rychle se vstřebává a nezanechává mastnou vrstvu, takže se snadno stane součástí ranní i večerní péče. Potěší především milovnice cílené péče o zralou pleť. Instant Beauty & Radiance #2 (30 ml)Olejové sérum pro pleť, které chybí jas, spojuje 7 % stabilní formy vitaminu C se skvalanem, vzácnými oleji a rostlinnými extrakty. V péči má své místo při nerovnoměrném tónu pleti i jemných vráskách. Dopřejte si několik kapek jako malý každodenní rituál pro vyživený, svěží a rozzářený vzhled. Po samostatném vyzkoušení začněte vodným sérem Anti-Wrinkle a pokračujte olejovým Instant Beauty & Radiance.
-  Updated: 2026-12-15T18:57:45Z
+  Updated: 2026-12-21T10:50:50Z
   Vendor: NEOBOTANICS.cz
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0273/5675/8149/files/A16_1200.webp?v=1794318850
   Price: 4 384,00 Kč CZK
 - [Komplexní anti-age péče III.: Sérum na problematickou pleť a Sérum na mimické vrásky](https://neobotanics.cz/products/komplexni-anti-age-pece-iii-serum-na-problematickou-plet-a-serum-na-mimicke-vrasky): Dvojice pleťových sér pro péči o problematickou pleť a první vrásky. Péče pro pleť, která řeší rozšířené póry i první vrásky. Vodné sérum Skin Perfector se v balíčku doplňuje s vyživujícím olejovým Youth Booster. Skin Perfector #1 (30 ml)Vodné sérum pro problematickou pleť s rozšířenými póry, nerovnostmi a nevyrovnaným tónem. Jeho složení propojuje výtažky z kosatců, niacinamid, propolis a bioaktivní peptidy. Nabízí cílenou kosmetickou péči pro ty, kteří chtějí pracovat na sjednocenějším a hladším vzhledu pleti a současně věnovat pozornost drobným vráskám. Youth Booster #2 (30 ml) Olejové sérum pro péči o mimické a první vrásky spojuje bakuchiol, peptid Argireline a výtažek z magnólie. Skvalan a oleje z opuncie, brusinky a kamélie dodávají péči příjemný vyživující charakter. Je určeno pro chvíle, kdy chcete pleti dopřát hebkost, zvláčnění a pozornost věnovanou prvním známkám stárnutí. Po ověření snášenlivosti nanášejte nejprve vodné sérum a poté olejové. Vytvoříte tak jednoduchou rutinu ze dvou navazujících kroků.
-  Updated: 2026-12-15T19:11:38Z
+  Updated: 2026-12-21T10:50:47Z
   Vendor: NEOBOTANICS.cz
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0273/5675/8149/files/A18_1200.webp?v=1794320294
   Price: 3 664,00 Kč CZK
 - [Péče o zralou pleť a hlubší vrásky: Sérum na hlubší vrásky a Kolagen](https://neobotanics.cz/products/pece-o-zralou-plet-a-hlubsi-vrasky-serum-na-hlubsi-vrasky-a-kolagen): Péče o zralou pleť zvenčí i zevnitř. Tento balíček propojuje cílenou kosmetickou péči o zralou pleť s kolagenovým nápojem pro každodenní beauty rituál. Pleťové sérum se postará o kosmetickou část rutiny, kolagenový nápoj ji doplní vybranými živinami. Anti-Wrinkle Skin Rejuvenator #1 (30 ml)Vodné sérum pro pleť s výraznějšími vráskami, která potřebuje hydrataci a péči o hladší vzhled. Kombinuje bioaktivní peptidy, kyselinu hyaluronovou a rostlinné extrakty. Rychle se vstřebává a nezanechává mastnou vrstvu, takže se snadno stane součástí ranní i večerní péče. Potěší především milovnice cílené péče o zralou pleť. Beauty Marine Collagen + 22 Essences (267 g)Prémiový kolagen pro pleť a anti-age na bázi patentovaných kolagenních peptidů z mořských ryb NATICOL, NeoLipo C - lipozomálního vitaminu C, MSM, kyseliny hyaluronové, 6 rostlinných extraktů, 8 vitaminů skupiny B, zinku, manganu, rozpustné vlákniny Inulin a lyofilizovaných ovocných šťáv.
-  Updated: 2026-12-15T18:57:41Z
+  Updated: 2026-12-21T10:50:57Z
   Vendor: NEOBOTANICS.cz
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0273/5675/8149/files/A01_1200_1.webp?v=1796639879
   Price: 3 424,00 Kč CZK
 - [Komplexní rozjasňující péče: Sérum na rozjasnění pleti, Kolagen a kapsle Hyaluron](https://neobotanics.cz/products/komplexni-rozjasnujici-pece-serum-na-rozjasneni-pleti-kolagen-a-kapsle-hyaluron): Vše co potřebujete pro zářivý vzhled a potěšení z každodenního rozmazlování. Trojice pro milovnice kosmetiky i promyšleně sestavených doplňků stravy. Při jejich kombinování dodržujte doporučení na obalech. V balíčku najdete rozjasňující olejové sérum, kolagenový nápoj a kapsle Hyaluron-4. Instant Beauty & Radiance #2 (30 ml)Olejové sérum pro pleť, které chybí jas, spojuje 7 % stabilní formy vitaminu C se skvalanem, vzácnými oleji a rostlinnými extrakty. V péči má své místo při nerovnoměrném tónu pleti i jemných vráskách. Dopřejte si několik kapek jako malý každodenní rituál pro vyživený, svěží a rozzářený vzhled. Beauty Marine Collagen + 22 Essences (267 g)Kolagenový nápoj s mořskými kolagenními peptidy NATICOL, kyselinou hyaluronovou, lipozomálním vitaminem C a dalšími vitaminy a rostlinnými složkami. Příprava nápoje se snadno promění v příjemnou součást každodenní beauty rutiny. Obsažený vitamin C přispívá k normální tvorbě kolagenu pro normální funkci kůže. Doplněk stravy, který se dobře hodí k pravidelné kosmetické péči. Hyaluron-4 (60 kapslí)Doplněk stravy se čtyřmi typy kyseliny hyaluronové o různé molekulové hmotnosti a lipozomálním vitaminem C. Praktické kapsle oceníte doma i na cestách, pokud dáváte přednost jednoduché každodenní rutině. Vitamin C přispívá k normální tvorbě kolagenu pro normální funkci kůže. Promyšlené doplnění balíčku pro milovnice péče o pleť.
-  Updated: 2026-12-15T12:35:32Z
+  Updated: 2026-12-21T10:50:58Z
   Vendor: NEOBOTANICS.cz
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0273/5675/8149/files/A08_1200_1.webp?v=1796640656
   Price: 4 376,00 Kč CZK
 - [Komplexní péče o mimické vrásky: Sérum na mimické vrásky, Kolagen a kapsle Hyaluron](https://neobotanics.cz/products/komplexni-pece-o-mimicke-vrasky-serum-na-mimicke-vrasky-kolagen-a-kapsle-hyaluron): Voňavý a ucelený beauty rituál pro péči o první vrásky. Trojice pro milovnice kosmetiky i promyšleně sestavených doplňků stravy. Kombinace pro ty, kteří chtějí první vrásky zahrnout do své pravidelné péče. Olejové sérum doprovází kolagenový nápoj a kapsle Hyaluron-4. Youth Booster #2 (30 ml) Olejové sérum pro péči o mimické a první vrásky spojuje bakuchiol, peptid Argireline a výtažek z magnólie. Skvalan a oleje z opuncie, brusinky a kamélie dodávají péči příjemný vyživující charakter. Je určeno pro chvíle, kdy chcete pleti dopřát hebkost, zvláčnění a pozornost věnovanou prvním známkám stárnutí. Beauty Marine Collagen + 22 Essences (267 g)Kolagenový nápoj s mořskými kolagenními peptidy NATICOL, kyselinou hyaluronovou, lipozomálním vitaminem C a dalšími vitaminy a rostlinnými složkami. Příprava nápoje se snadno promění v příjemnou součást každodenní beauty rutiny. Obsažený vitamin C přispívá k normální tvorbě kolagenu pro normální funkci kůže. Doplněk stravy, který se dobře hodí k pravidelné kosmetické péči. Hyaluron-4 (60 kapslí)Doplněk stravy se čtyřmi typy kyseliny hyaluronové o různé molekulové hmotnosti a lipozomálním vitaminem C. Praktické kapsle oceníte doma i na cestách, pokud dáváte přednost jednoduché každodenní rutině. Vitamin C přispívá k normální tvorbě kolagenu pro normální funkci kůže. Promyšlené doplnění balíčku pro milovnice péče o pleť.
-  Updated: 2026-12-15T18:57:46Z
+  Updated: 2026-12-21T10:50:57Z
   Vendor: NEOBOTANICS.cz
   Product Type: 
   Availability: Available
@@ -776,133 +776,133 @@ V řadě se nachází dvě vodná séra, označená #1 a dvě olejová, která l
 
 - [Všechny produkty](https://neobotanics.cz/collections/neobotanics-europe): NEOBOTANICS® je značka vysoce účinné dermo kosmetiky a inovativních doplňků stravy od inovativní ryze české vědecko-technologické firmy BIOCEN Laboratories. Spojujeme tradiční přírodní látky a postupy s nejnovějšími vědeckými výzkumnými poznatky, pod vedením zakladatele značky, Doc. Ing. Petra Kaštánka, Ph.D. a týmu špičkových expertů a lékařů.
 Naše produkty jsou vyrobeny z použitím vlastních inovativních účinných látek získaných z bylin a mikroskopických řas, pěstovaných v čistém prostředí. Tyto látky  formulujeme kupř. do formy lipozomů či nano-micel pro maximální účinnost. Vývoj a výroba probíhají ve vlastních moderních laboratořích uprostřed Brdských lesů.
-  Updated: 2026-12-15T12:07:49Z
+  Updated: 2026-12-23T12:05:20Z
   Total Products: 130
 - [Nejoblíbenější produkty](https://neobotanics.cz/collections/top-3-therapy)
-  Updated: 2026-12-15T12:07:49Z
+  Updated: 2026-12-22T12:04:39Z
   Total Products: 12
 - [Pokožka s celulitidou](https://neobotanics.cz/collections/pokozka-s-celulitidou): Řešíte pomerančovou kůži? Naše přípravky na pokožku s celulitidou obsahují rostlinné extrakty, které podporují mikrocirkulační a tonizační vlastnosti pokožky.
-  Updated: 2026-12-15T12:07:49Z
+  Updated: 2026-12-22T12:04:39Z
   Total Products: 9
 - [Velmi suchá a podrážděná pokožka](https://neobotanics.cz/collections/kozni-problemy-ekzemy): Šetrné přípravky pro velmi suchou a podrážděnou pokožku se sklonem k ekzému využívají zklidňující oleje, byliny a minerály. Vyrobeno v ČR, rychlé doručení.
-  Updated: 2026-12-15T12:07:49Z
+  Updated: 2026-12-17T12:05:40Z
   Total Products: 6
 - [Energie a vitalita](https://neobotanics.cz/collections/energie-a-vitalita): Cítíte se bez energie? Naše doplňky stravy s obsahem adaptogenů a vitamínů skupiny B znovu nastartují vaše tělo. Doprava zdarma nad 2 000 Kč.
-  Updated: 2026-12-15T12:07:49Z
+  Updated: 2026-12-21T12:04:19Z
   Total Products: 9
 - [Detoxikace organismu](https://neobotanics.cz/collections/detoxikace-1): Obnovte svou vnitřní rovnováhu a energii. Nabízíme vědecky podložené doplňky pro detoxikaci organismu a pročištění jater i střev. Nakupujte u odborníků.
-  Updated: 2026-12-15T12:07:49Z
+  Updated: 2026-12-22T12:04:39Z
   Total Products: 7
 - [Tělová péče](https://neobotanics.cz/collections/telova-pece): Dopřejte si špičkovou péči o vaše tělo. Krémy, séra a balzámy plné přírodních extraktů pro hebkou pokožku vás nadchnou. Vyrobeno v ČR, skladem.
-  Updated: 2026-12-15T12:07:49Z
+  Updated: 2026-12-21T12:04:19Z
   Total Products: 27
 - [Krémy a gely na tělo](https://neobotanics.cz/collections/kremy-a-gely-na-telo): Dopřejte si pocit úlevy a zdravý vzhled. Tělové krémy a gely dodají pokožce výživu a jemnost bez pocitu mastnoty. Rychlá doprava.
-  Updated: 2026-12-15T12:07:49Z
+  Updated: 2026-12-21T12:04:19Z
   Total Products: 21
 - [Balzámy a masti](https://neobotanics.cz/collections/balzamy-a-masti): Navraťte své pleti zdravý vzhled pomocí mastí s čistým složením. Vhodné pro každodenní promazávání i cílenou ochranu. Rychlé doručení, vše skladem.
-  Updated: 2026-12-15T12:07:49Z
+  Updated: 2026-12-17T12:05:40Z
   Total Products: 2
 - [Doplňky stravy](https://neobotanics.cz/collections/doplnky-stravy): Nastartujte svou imunitu přírodní cestou. Vyzkoušejte doplňky stravy s obsahem unikátních extraktů, které vznikají v našich laboratořích. Rychlé doručení.
-  Updated: 2026-12-15T12:07:49Z
+  Updated: 2026-12-23T12:05:20Z
   Total Products: 55
 - [Vitaminy a minerály](https://neobotanics.cz/collections/vitaminy-mineraly): Zajistěte si přísun důležitých látek v té nejčistší formě. Kombinujeme přírodní zdroje s moderní biotechnologií pro vaši lepší vitální kondici. Vyrobeno v ČR.
-  Updated: 2026-12-14T12:10:43Z
+  Updated: 2026-12-21T12:04:19Z
   Total Products: 16
 - [Supergreens](https://neobotanics.cz/collections/zelene-potraviny): Osvoboďte tělo od nečistot díky vysoké koncentraci chlorofylu. Supergreens pomáhají udržet vitalitu při vysokém nasazení. Doprava zdarma nad 2000 Kč.
-  Updated: 2026-12-12T12:07:09Z
+  Updated: 2026-12-18T12:07:52Z
   Total Products: 3
 - [Imunita](https://neobotanics.cz/collections/imunita-1): Trápí vás oslabená imunita? Vyzkoušejte naše vědecky podložené doplňky stravy s obsahem vitamínu C, D3 a omega-3 mastných kyselin. Vše skladem.
-  Updated: 2026-12-15T12:07:49Z
+  Updated: 2026-12-21T12:04:19Z
   Total Products: 18
 - [Svaly a klouby](https://neobotanics.cz/collections/svaly-a-klouby-3): Dopřejte svému pohybu lehkost. Naše doplňky s kolagenem podporují normální stav kloubů i kostí, zatímco gely přinášejí pocit úlevy unaveným svalům.
-  Updated: 2026-12-15T12:07:49Z
+  Updated: 2026-12-21T12:04:19Z
   Total Products: 13
 - [Pleťová péče](https://neobotanics.cz/collections/pletova-pece): Dopřejte pleti hloubkovou hydrataci a pružnost. Vyberte si pleťová séra, kolagen a doplňky stravy přímo od českého výrobce. Nízké ceny a rychlá doprava.
-  Updated: 2026-12-15T12:07:49Z
+  Updated: 2026-12-21T12:04:19Z
   Total Products: 26
 - [Zaměření](https://neobotanics.cz/collections/zamereni): Najděte řešení přímo pro sebe. Vyberte si produkty podle zaměření na imunitu, pleť či energii a podpořte své tělo přesně tam, kde to potřebuje. Skladem.
-  Updated: 2026-12-15T12:07:49Z
+  Updated: 2026-12-23T12:05:20Z
   Total Products: 108
 - [Výhodné balíčky a dárky](https://neobotanics.cz/collections/akce-a-slevy): Pořiďte si naše produkty výhodněji!
-  Updated: 2026-12-15T12:07:49Z
+  Updated: 2026-12-21T12:04:19Z
   Total Products: 43
 - [Spánek](https://neobotanics.cz/collections/spanek): Kvalitní odpočinek Podpora zdravého spánku zahrnuje doplňky s melatoninem, meduňkou, kozlíkem lékařským. Mnoho lidí hledá produkty jako cbd kapky na spaní nebo byliny pro klidný spánek. Doporučení pro lepší spánek Vyhněte se těžkým jídlům a kofeinu před spaním, vytvořte si pravidelný režim a uklidňující večerní rutinu. Doplňky stravy mohou pomoci navodit pocit relaxace, ale klíčem je i vypnutí elektroniky a zklidnění mysli.
   Updated: 2026-12-14T12:10:42Z
   Total Products: 2
 - [Hormonální funkce, Sexualita](https://neobotanics.cz/collections/hormonalni-funkce-sexualita): Podpořte svou sexualitu a plodnost. Naše doplňky stravy podporují hormonální zdraví žen při menopauze i menstruaci a také vitalitu mužů. Vše skladem.
-  Updated: 2026-12-15T12:07:49Z
+  Updated: 2026-12-19T12:03:51Z
   Total Products: 5
 - [Pokožka s otoky](https://neobotanics.cz/collections/pokozka-s-otoky): Zapomeňte na nepříjemné pnutí a otoky. Vyzkoušejte naše masážní emulze pro pocit úlevy tkání a zklidnění unavené pokožky. Objednejte si v prémiové kvalitě.
-  Updated: 2026-12-15T12:07:49Z
+  Updated: 2026-12-22T12:04:39Z
   Total Products: 12
 - [Srdce](https://neobotanics.cz/collections/srdce): Podpořte své srdce a cévy. Naše doplňky kombinují omega-3, koenzym Q10 a rostlinné steroly pro normální činnost srdce a hladinu cholesterolu. Skladem.
-  Updated: 2026-12-15T12:07:49Z
+  Updated: 2026-12-18T12:07:52Z
   Total Products: 6
 - [Játra](https://neobotanics.cz/collections/jatra): Trápí vás těžké trávení? Kombinace ostropestřce, artyčoku či kurkumy v našich doplňcích podpoří funkci jater i žlučníku. Doprava nad 2 000 Kč zdarma.
-  Updated: 2026-12-15T12:07:49Z
+  Updated: 2026-12-18T12:07:52Z
   Total Products: 7
 - [Pokožka](https://neobotanics.cz/collections/pokozka)
-  Updated: 2026-12-15T12:07:49Z
+  Updated: 2026-12-21T12:04:19Z
   Total Products: 9
 - [Lipozomální vitaminy](https://neobotanics.cz/collections/lipozomalni-vitaminy): Lipozomální vitamin C je oblíbený pro svoji vysokou vstřebatelnost a užívá se při náročném životním stylu. Vyrobeno v ČR, rychlé doručení.
-  Updated: 2026-12-14T12:10:43Z
+  Updated: 2026-12-21T12:04:19Z
   Total Products: 9
 - [Plíce a dýchací systém](https://neobotanics.cz/collections/plice-a-dychaci-system)
   Updated: 2026-12-10T20:47:31Z
   Total Products: 6
 - [Trávení](https://neobotanics.cz/collections/traveni): Podpořte své trávení doplňky stravy bez zbytečné chemie. Přírodní cesta k funkčnímu zažívání a střevům pomocí bylin. Rychlá doprava.
-  Updated: 2026-12-15T12:07:49Z
+  Updated: 2026-12-23T12:05:20Z
   Total Products: 7
 - [Cholesterol](https://neobotanics.cz/collections/cholesterol): Dopřejte svému tělu péči, kterou si zaslouží. Kvalitní doplňky stravy pro podporu normální hladiny cholesterolu a zdraví cévního systému. Skladem.
   Updated: 2026-12-15T12:07:49Z
   Total Products: 2
 - [Myšlení a kognitivní funkce](https://neobotanics.cz/collections/mysleni-a-kognitivni-funkce): Dopřejte svému mozku to nejlepší. Vyzkoušejte doplňky s L-tyrosinem, ginkgo bilobou a omega-3 pro lepší zvládání stresu a normální kognitivní funkce. Skladem.
-  Updated: 2026-12-15T12:07:49Z
+  Updated: 2026-12-19T12:03:51Z
   Total Products: 8
 - [Nervová a psychická rovnováha](https://neobotanics.cz/collections/nervove-a-psychicke-funkce): Zapomeňte na neustálý stres. Nabízíme vědecky podložené doplňky stravy na nervovou soustavu pro zklidnění organismu a podporu spánku. Skladem.
-  Updated: 2026-12-15T12:07:49Z
+  Updated: 2026-12-19T12:03:51Z
   Total Products: 11
 - [Menopauza](https://neobotanics.cz/collections/menopauza): Podpořte své tělo během životních změn. Naše produkty s vitamíny D, K a s isoflavony pomáhají udržet vitalitu a vnitřní klid. Objednejte si prémiovou péči.
-  Updated: 2026-12-15T12:07:49Z
+  Updated: 2026-12-19T12:03:51Z
   Total Products: 7
 - [Menstruace](https://neobotanics.cz/collections/menstruace): Podpořte své ženské zdraví a vyzkoušejte sílu kontryhelu a relaxační účinky hořčíku. Přírodní doplňky pro váš cyklus. Doprava zdarma nad 2 000 Kč.
-  Updated: 2026-12-14T12:10:43Z
+  Updated: 2026-12-19T12:03:51Z
   Total Products: 4
 - [DÁRKOVÉ POUKAZY](https://neobotanics.cz/collections/darkove-poukazy): Praktický dárek Dárkové poukazy jsou ideálním řešením pro ty, kteří chtějí obdarovat své blízké a nechtějí se rozhodovat za ně. Vybrat si lze z různých hodnot, poukazy lze využít na všechny produkty – kosmetiku, doplňky stravy i superfoods. Personalizovaný zážitek Poukazy jsou elektronické i tištěné. Hodí se k narozeninám, Vánocům nebo jako poděkování. Obdarovaný si sám zvolí produkty, které mu nejvíce vyhovují, a může tak poznat svět NEOBOTANICS® podle svého.
   Updated: 2026-12-10T20:47:32Z
   Total Products: 6
 - [Žíly a cévy](https://neobotanics.cz/collections/zily-a-cevy): Pocit lehkých nohou Doplňky a kosmetika v této sekci obsahují rutin, hesperidin a extrakt z kaštanu. Tyto látky jsou tradičně používány v péči o cévní komfort. V nabídce najdete kapsle, tinktury a masážní gely. Produkty jsou vhodné pro ty, kdo tráví dlouhé hodiny vsedě nebo ve stoje. Tipy na podporu oběhu Pravidelný pohyb, střídání teplé a studené sprchy a nošení pohodlné obuvi mohou pomoci udržet nohy svěží. Do jídelníčku lze zařadit ovoce bohaté na flavonoidy, jako jsou borůvky a citrusy. Doplňky stravy jsou užitečným doplňkem každodenní péče. Krásné a zdravé nohy jsou výsledkem komplexní péče. V našem blog článku zjistíte, jak podpořit krevní oběh, snížit otoky a zlepšit stav žil.
-  Updated: 2026-12-15T12:07:49Z
+  Updated: 2026-12-16T12:09:01Z
   Total Products: 8
 - [Žíly a cévy](https://neobotanics.cz/collections/zily-a-cevy-1)
   Updated: 2026-12-10T20:47:32Z
   Total Products: 0
 - [Pokožka s křečovými žilami](https://neobotanics.cz/collections/pokozka-s-krecovymi-zilami): Pečujte o pokožku s příznaky křečových žil efektivně. Nabízíme masážní gely a séra pro zdravý vzhled vašich nohou. Kvalita, které můžete věřit.
-  Updated: 2026-12-15T12:07:49Z
+  Updated: 2026-12-22T12:04:39Z
   Total Products: 11
 - [Kontrola tělesné hmotnosti](https://neobotanics.cz/collections/hubnuti-kontrola-telesne-hmotnosti): Získejte postavu, po které toužíte. Vyzkoušejte vědecky podložené doplňky stravy a kosmetiku pro podporu kontroly váhy a zpevnění těla. Rychlé doručení.
-  Updated: 2026-12-15T12:07:49Z
+  Updated: 2026-12-21T12:04:19Z
   Total Products: 7
 - [Pleťová séra](https://neobotanics.cz/collections/pletova-sera): Zapomeňte na unavenou tvář. Naše pleťová séra vyvinutá českými vědci poskytují pleti dávku aktivních látek pro dokonalý a hydratovaný vzhled. Skladem
-  Updated: 2026-12-15T12:07:49Z
+  Updated: 2026-12-21T12:04:19Z
   Total Products: 8
 - [Doplňky stravy na pleť](https://neobotanics.cz/collections/doplnky-stravy-na-plet): Vyzkoušejte naše doplňky stravy na pleť s kolagenem, vitaminy a antioxidanty, které podporují zdraví a krásu pokožky zevnitř. Vyrobeno v ČR.
-  Updated: 2026-12-15T12:07:49Z
+  Updated: 2026-12-20T12:03:58Z
   Total Products: 8
 - [BLOG](https://neobotanics.cz/collections/blog)
   Updated: 2026-12-10T20:47:33Z
   Total Products: 0
 - [Kolagen na pleť](https://neobotanics.cz/collections/kolagen-na-plet): Podpořte svou krásu zevnitř již dnes. Náš kolagen na pleť s bioaktivními peptidy z Brdských lesů vyhlazuje a hydratuje. Doprava zdarma nad 2000 Kč.
-  Updated: 2026-12-14T12:10:42Z
+  Updated: 2026-12-21T12:04:19Z
   Total Products: 2
 - [Kolagen](https://neobotanics.cz/collections/kolagen): Vyzkoušejte kolagen, který pomáhá udržet klouby v kondici a pleť bez hlubokých vrásek. Pružná pleť a silnější vlasy díky bioaktivním peptidům. Skladem.
-  Updated: 2026-12-15T12:07:49Z
+  Updated: 2026-12-21T12:04:19Z
   Total Products: 3
 - [NMN](https://neobotanics.cz/collections/nmn)
   Updated: 2026-12-10T20:47:34Z
   Total Products: 0
 - [Lymfatický systém](https://neobotanics.cz/collections/lymfaticky-system): Cítíte se oteklí? Rozprouděte lymfu a podpořte detoxikaci organismu. Naše doplňky stravy a séra jako pomocníci v prevenci otoků a zlepšení toku lymfy.
-  Updated: 2026-12-15T12:07:49Z
+  Updated: 2026-12-22T12:04:39Z
   Total Products: 23
 - [Doporučené kombinace pleťové péče](https://neobotanics.cz/collections/doporucene-kombinace): Objevte doporučené kombinace sér, krémů a doplňků NEOBOTANICS® pro komplexní pleťovou péči a viditelné výsledky ⭐ Vyrobeno v ČR, rychlé doručení.
   Updated: 2026-12-10T20:47:34Z
@@ -911,13 +911,13 @@ Naše produkty jsou vyrobeny z použitím vlastních inovativních účinných l
   Updated: 2026-12-10T20:47:34Z
   Total Products: 7
 - [Vitamín C](https://neobotanics.cz/collections/vitamin-c): Posilte své zdraví. Náš prémiový lipozomální vitamín C zaručuje špičkovou vstřebatelnost bez zbytečné zátěže pro žaludek. Rychlé doručení k vám domů.
-  Updated: 2026-12-14T12:10:43Z
+  Updated: 2026-12-21T12:04:19Z
   Total Products: 9
 - [Vitamín D](https://neobotanics.cz/collections/vitamin-d): Dopřejte svému tělu to nejlepší. Naše lipozomální forma zaručí maximální vstřebatelnost vitamínu D. Spojení s vit. K2 zajistí správné využití vápníku v těle.
-  Updated: 2026-12-13T12:05:39Z
+  Updated: 2026-12-21T12:04:19Z
   Total Products: 7
 - [Komplexní bylinné doplňky](https://neobotanics.cz/collections/komplexni-bylinne-doplnky): Vyzkoušejte receptury zaměřené na harmonizaci hormonální soustavy a nervového systému. Vše vyrábíme z čistých rostlinných extraktů.
-  Updated: 2026-12-15T12:07:49Z
+  Updated: 2026-12-23T12:05:20Z
   Total Products: 27
 - [Superfoods](https://neobotanics.cz/collections/superfoods): Superfoods jako chlorella, spirulina a zelený ječmen obsahují širokou škálu živin pro vitalitu ⭐ Vyrobeno v ČR, rychlé doručení.
   Updated: 2026-12-10T20:47:35Z
@@ -929,58 +929,58 @@ Naše produkty jsou vyrobeny z použitím vlastních inovativních účinných l
   Updated: 2026-12-10T20:47:35Z
   Total Products: 7
 - [Počínající vrásky](https://neobotanics.cz/collections/pocinajici-vrasky): Produkty pro počínající vrásky obsahují antioxidanty, hyaluronát a peptidy pro vyhlazení prvních jemných linek a podporu pružnosti pleti ⭐ Vyrobeno v ČR, rychlé doručení.
-  Updated: 2026-12-15T12:07:49Z
+  Updated: 2026-12-21T12:04:19Z
   Total Products: 8
 - [Mimické vrásky](https://neobotanics.cz/collections/mimicke-vrasky): Řada pro mimické vrásky kombinuje účinné séra a krémy s peptidy a kolagenem pro redukci výrazových linií a zjemnění pleti ⭐ Vyrobeno v ČR, rychlé doručení.
   Updated: 2026-12-10T20:47:35Z
   Total Products: 4
 - [Hluboké vrásky](https://neobotanics.cz/collections/hluboke-vrasky): Produkty pro hluboké vrásky s vysokým obsahem aktivních látek a kolagenu podporují regeneraci a zpevnění pleti. Vyrobeno v ČR, rychlé doručení.
-  Updated: 2026-12-15T12:07:49Z
+  Updated: 2026-12-21T12:04:19Z
   Total Products: 7
 - [Problematická pokožka](https://neobotanics.cz/collections/akne-a-problematicka-plet): Péče o pokožku s akné a problematickou pleť využívá antibakteriální a zklidňující složky, které podporují čistotu a rovnováhu pleti ⭐ Vyrobeno v ČR, rychlé doručení.
-  Updated: 2026-12-15T12:07:49Z
+  Updated: 2026-12-23T12:05:20Z
   Total Products: 10
 - [Mdlá pleť](https://neobotanics.cz/collections/mdla-plet): Rozjasňující produkty pro mdlou pleť obsahují vitaminy C a antioxidanty pro svěží vzhled a zářivou barvu ⭐ Vyrobeno v ČR, rychlé doručení.
-  Updated: 2026-12-15T12:07:49Z
+  Updated: 2026-12-21T12:04:19Z
   Total Products: 4
 - [Skvrny a pigmentace](https://neobotanics.cz/collections/skvrny-a-pigmentace): Přípravky proti skvrnám a pigmentaci s niacinamidem a vitaminem C pomáhají sjednotit tón pleti ⭐ Vyrobeno v ČR, rychlé doručení.
-  Updated: 2026-12-15T12:07:49Z
+  Updated: 2026-12-21T12:04:19Z
   Total Products: 5
 - [Suchá pleť](https://neobotanics.cz/collections/sucha-plet): Hydratační produkty pro suchou pleť kombinují oleje, ceramidy a kyselinu hyaluronovou pro dlouhotrvající vláčnost a ochranu bariéry pleti ⭐ Vyrobeno v ČR, rychlé doručení.
-  Updated: 2026-12-15T12:07:49Z
+  Updated: 2026-12-21T12:04:19Z
   Total Products: 5
 - [Vrásky](https://neobotanics.cz/collections/vrasky): Účinný boj proti stárnutí. Naše doplňky a kosmetika cílí na příčiny vzniku vrásek a zajišťují hloubkovou regeneraci pokožky. Nakupte u odborníků.
-  Updated: 2026-12-15T12:07:49Z
+  Updated: 2026-12-21T12:04:19Z
   Total Products: 19
 - [Dárky pro ženy](https://neobotanics.cz/collections/darky-pro-zeny)
-  Updated: 2026-12-15T12:07:49Z
+  Updated: 2026-12-21T12:04:19Z
   Total Products: 6
 - [Dárky pro muže](https://neobotanics.cz/collections/darky-pro-muze)
-  Updated: 2026-12-14T12:10:43Z
+  Updated: 2026-12-19T12:03:51Z
   Total Products: 3
 - [Dárky pro babičku](https://neobotanics.cz/collections/darky-pro-babicku)
-  Updated: 2026-12-14T12:10:43Z
+  Updated: 2026-12-16T12:09:01Z
   Total Products: 4
 - [Dárky pro dědu](https://neobotanics.cz/collections/darky-pro-dedu)
-  Updated: 2026-12-14T12:10:42Z
+  Updated: 2026-12-18T12:07:52Z
   Total Products: 5
 - [Volume  products](https://neobotanics.cz/collections/volume--products)
-  Updated: 2026-12-15T12:07:49Z
+  Updated: 2026-12-22T12:04:39Z
   Total Products: 12
 - [CZ 12% VAT override](https://neobotanics.cz/collections/cz-12-vat-override)
-  Updated: 2026-12-15T12:07:49Z
+  Updated: 2026-12-23T12:05:20Z
   Total Products: 52
 - [Slevové kódy](https://neobotanics.cz/collections/test-slevove-kody)
-  Updated: 2026-12-15T12:07:49Z
+  Updated: 2026-12-23T12:05:20Z
   Total Products: 108
 - [Pleť s akné a pupínky](https://neobotanics.cz/collections/problematicka-plet-s-akne-a-pupinky)
-  Updated: 2026-12-11T12:08:37Z
+  Updated: 2026-12-21T12:04:19Z
   Total Products: 5
 - [Mikrobiom střev a pokožky](https://neobotanics.cz/collections/mikrobiom)
-  Updated: 2026-12-15T12:07:49Z
+  Updated: 2026-12-23T12:05:20Z
   Total Products: 7
 - [Výhodné balíčky](https://neobotanics.cz/collections/vyhodne-balicky)
-  Updated: 2026-12-15T12:07:49Z
+  Updated: 2026-12-21T12:04:19Z
   Total Products: 37
 
 ## Blogs
@@ -1267,7 +1267,7 @@ Naše produkty jsou vyrobeny z použitím vlastních inovativních účinných l
 ## Policies
 
 - [Privacy Policy](https://neobotanics.cz/policies/privacy-policy)
-  Updated: 2026-12-15T16:12:36Z
+  Updated: 2026-12-22T16:19:23Z
 - [Shipping Policy](https://neobotanics.cz/policies/shipping-policy)
   Updated: 2023-10-26T06:21:06Z
 - [Refund Policy](https://neobotanics.cz/policies/refund-policy)
