@@ -6,7 +6,7 @@
 - Timezone: America/Mexico_City
 - Created At: 2016-12-13T17:20:00Z
 - Contact Email: virgilio@great-mini.mx
-- Updated At: 2026-12-16T00:33:39.779Z
+- Updated At: 2026-12-24T00:25:33.984Z
 
 # GREAT + MINI · Mobiliario Corporativo y Equipamiento Integral
 
@@ -1855,8 +1855,8 @@ Enfoque principal: Transformar espacios de trabajo e infraestructura comercial e
   Updated: 2026-12-10T20:11:26Z
   Total Products: 5
 - [REFRIGERADORES](https://great-mini.mx/collections/refrigeradores)
-  Updated: 2026-12-10T20:11:27Z
-  Total Products: 42
+  Updated: 2026-12-16T23:57:22Z
+  Total Products: 43
 - [ESTUFAS](https://great-mini.mx/collections/estufas)
   Updated: 2026-12-10T20:11:27Z
   Total Products: 14
@@ -1968,6 +1968,9 @@ Enfoque principal: Transformar espacios de trabajo e infraestructura comercial e
 - [SMEG](https://great-mini.mx/collections/smeg): Descubre la colección SMEG en Great+Mini México. Refrigeradores estilo retro 50's, hornos empotrables, parrillas de inducción y campanas con diseño italiano de lujo.
   Updated: 2026-12-10T20:11:30Z
   Total Products: 20
+- [WINIA](https://great-mini.mx/collections/winia)
+  Updated: 2026-12-16T23:58:43Z
+  Total Products: 1
 
 ## Blogs
 
