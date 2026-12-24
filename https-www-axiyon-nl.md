@@ -6,7 +6,7 @@
 - Timezone: Europe/Amsterdam
 - Created At: 2026-10-02T22:28:10Z
 - Contact Email: axiyonklantservice@gmail.com
-- Updated At: 2026-12-17T00:16:41.984Z
+- Updated At: 2026-12-24T00:17:21.557Z
 
 Axiyon.nl is een Nederlandse webshop van Bazaarro.com, met producten voor wonen, verlichting, keuken, huishouden, reizen en dagelijks gebruik. De webshop heeft geen fysieke winkel voor klanten. Bekijk de betreffende productpagina voor specificaties en beschikbare uitvoeringen.
 
@@ -35,7 +35,7 @@ Axiyon.nl is een Nederlandse webshop van Bazaarro.com, met producten voor wonen,
     Image: https://cdn.shopify.com/s/files/1/1025/0751/2190/files/a6269a1e-2442-458f-a3b9-a23aa374b648_0f45a062-1708-49e8-8431-c4f521fc85bf.jpg?v=1795214555
     Price: € 31,95 EUR
 - [Woom GO 3 kinderfiets 16 inch, 4–6 jaar | Axiyon.nl](https://www.axiyon.nl/products/woom-go-3-16-inch-4-6-years-105-120-cm): Woom GO 3 kinderfiets met 16 inch wielen, aluminium frame en twee handremmen. Voor kinderen van circa 4–6 jaar en 105–120 cm. Bekijk bij Axiyon.nl.
-  Updated: 2026-12-16T23:19:46Z
+  Updated: 2026-12-20T19:42:10Z
   Vendor: Simple Bike Store
   Product Type: Kids' Bikes
   Availability: Available
@@ -69,14 +69,14 @@ Axiyon.nl is een Nederlandse webshop van Bazaarro.com, met producten voor wonen,
     Image: https://cdn.shopify.com/s/files/1/1025/0751/2190/files/100877-0000-4005-side_604aba8b-bebd-443c-b184-d998e15a4d74.png?v=1793883335
     Price: € 431,00 EUR
 - [LED's Light plafondventilator met licht zwart 48,5 cm](https://www.axiyon.nl/products/leds-light-plafondventilator-met-verlichting-zwart-48-5-cm): Bekijk de zwarte LED's Light plafondventilator van 48,5 cm. Met dimbare verlichting, instelbare lichtkleur, vijf ventilatorstanden en afstandsbediening.
-  Updated: 2026-12-16T16:10:39Z
+  Updated: 2026-12-23T15:21:57Z
   Vendor: LED.nl
   Product Type: Plafondventilatoren
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1025/0751/2190/files/leds-light-plafondventilator-met-verlichting-zwart-485-cm-7904807.jpg?v=1795214562
-  Price: € 79,99 EUR
+  Price: € 89,99 EUR
 - [LED's Light Pro inbouwspot wit Dim to Warm 5 W](https://www.axiyon.nl/products/leds-light-pro-inbouwspot-spot-downlight-dim-to-warm-5w-350lm-2700k-1800k-wit-incl-driver-ip54): Witte LED's Light Pro inbouwspot met Dim to Warm, 350 lumen en IP54. Inclusief driver, met zaagmaat 55–58 mm en lichtkleur van 2700 tot 1800 K.
-  Updated: 2026-12-16T15:53:06Z
+  Updated: 2026-12-23T15:28:06Z
   Vendor: LED.nl
   Product Type: Inbouwspots
   Availability: Available
@@ -97,12 +97,12 @@ Axiyon.nl is een Nederlandse webshop van Bazaarro.com, met producten voor wonen,
   Image: https://cdn.shopify.com/s/files/1/1025/0751/2190/files/warm-unscented-colour-trio-red-peach-sangria-3-160g-candles-d389b791.jpg?v=1791756741
   Price: € 32,95 EUR
 - [Remodius packing cubes – achtdelige bagage-organizers](https://www.axiyon.nl/products/packing-cubes-set-van-8): Organiseer je koffer met de achtdelige Remodius packing-cubeset. Met modulaire indeling, dubbele compartimenten en compressieritsen volgens de leverancier.
-  Updated: 2026-12-16T15:53:07Z
+  Updated: 2026-12-23T21:40:45Z
   Vendor: Remodius
   Product Type: Packing Cubes
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1025/0751/2190/files/remodius-packing-cubes-set-van-8-main-clean.jpg?v=1795802219
-  Price: € 59,95 EUR
+  Price: € 39,95 EUR
 - [Shadow Strategic SHS-501 MOLLE-rugzak | Axiyon.nl](https://www.axiyon.nl/products/shs-501-petit-sac-dos-psd): Compacte Shadow Strategic SHS-501 MOLLE-rugzak met afneembare schouderbanden, drinksysteemvak en zijritsen. Bekijk deze outdoor rugzak bij Axiyon.nl.
   Updated: 2026-12-16T15:53:10Z
   Vendor: Shadow Strategic
@@ -212,14 +212,14 @@ Axiyon.nl is een Nederlandse webshop van Bazaarro.com, met producten voor wonen,
     Image: https://cdn.shopify.com/s/files/1/1025/0751/2190/files/bukkitbow-dubbele-partytent-met-zijwanden-3x6m-opvouwbare-tent-waterdicht-en-weersbestendig-bukkitbow-partytent-63644980478287.webp?v=1791839873
     Price: € 289,99 EUR
 - [Plafondlamp met ventilator zwart Ø 53 cm, 25 W](https://www.axiyon.nl/products/plafondlamp-met-ventilator-25w-1100lm-3000k-6500k-verwijderbare-bladen-gemakkelijke-installatie): Zwarte plafondlamp met ventilator van Ø 53 cm. Met 1100 lumen, instelbare lichtkleur van 3000 tot 6500 K en dimfunctie via afstandsbediening.
-  Updated: 2026-12-16T16:10:58Z
+  Updated: 2026-12-23T15:21:56Z
   Vendor: LED.nl
   Product Type: Plafondventilatoren
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1025/0751/2190/files/plafondlamp-met-ventilator-25w-1100lm-3000k6500k-verwijderbare-bladen-gemakkelijke-installatie-6629763.jpg?v=1791839900
   Price: € 59,99 EUR
 - [LED-schijnwerper 100 W, 14.000 lm en IP66](https://www.axiyon.nl/products/leds-light-pro-led-schijnwerper-100w-14000lm): LED-schijnwerper met instelbaar vermogen van 50, 80 of 100 W en lichtkleur van 3000, 4000 of 5000 K. Tot 14.000 lumen, inclusief verstelbare montagebeugel.
-  Updated: 2026-12-16T15:53:08Z
+  Updated: 2026-12-23T18:50:26Z
   Vendor: LED.nl
   Product Type: Schijnwerpers
   Availability: Available
@@ -240,56 +240,56 @@ Axiyon.nl is een Nederlandse webshop van Bazaarro.com, met producten voor wonen,
   Image: https://cdn.shopify.com/s/files/1/1025/0751/2190/files/draagbare-compacte-tuinslang-haspel-met-oprol-systeem-25-meter-slang-5660961.jpg?v=1791883787
   Price: € 57,95 EUR
 - [LED’s Work opvouwbare bouwlamp 50 W, 6400 lm](https://www.axiyon.nl/products/leds-work-opvouwbare-bouwlamp-6400-50w-5-meter-kabel): LED’s Work opvouwbare bouwlamp met 6400 lumen, 50 W vermogen en een kabel van 5 meter. Met polycarbonaat behuizing en opgegeven IP65- en IK08-classificatie.
-  Updated: 2026-12-16T15:53:08Z
+  Updated: 2026-12-23T15:28:06Z
   Vendor: LED.nl
   Product Type: Bouwlampen
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1025/0751/2190/files/leds-work-opvouwbare-bouwlamp-6400-50w-led-vervangt-500w-halogeen-5-meter-kabel-402074.jpg?v=1791928208
   Price: € 59,99 EUR
 - [LED’s Light Pro High Bay DLG-uitvoering 200 W](https://www.axiyon.nl/products/leds-light-pro-high-bay-200w-dlg-30000lm): LED’s Light Pro High Bay met 100, 150 of 200 W en drie lichtkleuren. Tot 30.000 lumen, 0–10 V dimbaar, met Lumileds-leds en SOSEN-driver.
-  Updated: 2026-12-16T15:53:09Z
+  Updated: 2026-12-23T15:27:59Z
   Vendor: LED.nl
   Product Type: High bays
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1025/0751/2190/files/leds-light-pro-led-high-bay-30000-6-lichtstanden-water-en-stofdicht-200w-741541.jpg?v=1791928207
   Price: € 238,49 EUR
 - [Plafondlamp met Ventilator voor Veranda | Axiyon](https://www.axiyon.nl/products/all-weather-plafondlamp-met-ventilator-ideaal-voor-veranda-overkapping-en-buiten-binnen-ruimtes): Ontdek een plafondlamp met ventilator voor veranda, overkapping en binnenruimtes. Bekijk het ontwerp en de productspecificaties bij Axiyon.nl.
-  Updated: 2026-12-16T15:53:07Z
+  Updated: 2026-12-23T15:24:05Z
   Vendor: LED.nl
   Product Type: Plafondventilatoren
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1025/0751/2190/files/all-weather-plafondlamp-met-ventilator-ideaal-voor-veranda-en-buitenbinnen-ruimtes-3802338.jpg?v=1791928208
   Price: € 149,99 EUR
 - [LED’s Work Premium bouwlamp 150 W, 21.000 lm](https://www.axiyon.nl/products/leds-work-premium-bouwlamp-150w-21000lm): LED’s Work Premium bouwlamp van 150 W met 21.000 lumen en 4000 K licht. Met 5 meter H07RN-F-kabel, klasse II en opgegeven IP65- en IK08-classificatie.
-  Updated: 2026-12-16T15:53:09Z
+  Updated: 2026-12-23T15:27:59Z
   Vendor: LED.nl
   Product Type: Werklampen
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1025/0751/2190/files/professionele-bouwlamp-klasse-ii-150w-21000-lm-4000k-7715423.jpg?v=1791928207
   Price: € 119,99 EUR
 - [NØRD Up&Down wandlamp met sensor, zwart 2 × GU10](https://www.axiyon.nl/products/nord-up-down-sensor-aluminum-wandarmatuur-2xgu10-zwart): Zwarte NØRD Up&Down buitenwandlamp met bewegings- en daglichtsensor. Aluminium en glas, 2 × GU10 en IP44. Lichtbronnen niet inbegrepen.
-  Updated: 2026-12-16T15:53:07Z
+  Updated: 2026-12-23T15:23:51Z
   Vendor: LED.nl
   Product Type: Wandlampen
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1025/0751/2190/files/nord-updown-sensor-aluminum-wandarmatuur-2xgu10-zwart-5410958.jpg?v=1791928207
   Price: € 29,99 EUR
 - [LED’s Work 18V accuwerklamp met 4 adapters](https://www.axiyon.nl/products/leds-work-18v-accu-werklamp-incl-adapters-voor-elektrisch-gereedschap-5w-500lm-5000k-ip20-ik08): LED’s Work 18V werklamp van 5 W met 500 lumen, dimfunctie en draaibare kop. Inclusief vier accu-adapters. Accu en oplader niet inbegrepen.
-  Updated: 2026-12-16T15:53:07Z
+  Updated: 2026-12-23T15:27:26Z
   Vendor: LED.nl
   Product Type: Werklampen
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1025/0751/2190/files/18v-werklamp-voor-elektrisch-gereedschap-5w-500lm-5000k-ip20-ik08-1608155.jpg?v=1791928207
   Price: € 35,99 EUR
 - [NØRD Down wandlamp met sensor, zwart GU10](https://www.axiyon.nl/products/nord-down-wandlamp-sensor-zwart-gu10): Zwarte NØRD Down wandlamp met bewegings- en daglichtsensor. Aluminium en glas, 1 × GU10 en IP44. GU10-lichtbron niet inbegrepen.
-  Updated: 2026-12-16T15:53:06Z
+  Updated: 2026-12-23T15:27:56Z
   Vendor: LED.nl
   Product Type: Wandlampen
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1025/0751/2190/files/nord-down-sensor-aluminium-1xgu10-zwart-ip44-8321911.jpg?v=1791928207
   Price: € 19,99 EUR
 - [LED’s Light Pro inbouwspot zwart, Dim to Warm 5 W](https://www.axiyon.nl/products/leds-light-pro-inbouwspot-spot-downlight-dim-to-warm-5w-350lm-2700k-1800k-zwart-incl-driver-ip54): Zwarte LED’s Light Pro inbouwspot met driver, 350 lumen en Dim to Warm van 2700 naar 1800 K. Zaagmaat 55–58 mm, CRI 95 en IP54.
-  Updated: 2026-12-16T15:53:07Z
+  Updated: 2026-12-23T15:29:07Z
   Vendor: LED.nl
   Product Type: Inbouwspots
   Availability: Available
@@ -372,7 +372,7 @@ Axiyon.nl is een Nederlandse webshop van Bazaarro.com, met producten voor wonen,
     Availability: Available
     Price: € 29,95 EUR
 - [Rijsokken Cactus Crush met naadloze teen – Red Barn](https://www.axiyon.nl/products/red-barn-laarzen-sokken-rijsokken-cactus-crush): Ontdek Red Barn Cactus Crush rijsokken met westernprint, naadloze teen en zacht, ademend materiaal. Lange unisex laarzensokken bij Axiyon.nl.
-  Updated: 2026-12-16T15:53:06Z
+  Updated: 2026-12-17T08:38:17Z
   Vendor: FMH SHOP - Followmyhooves
   Product Type: 
   Availability: Available
@@ -477,7 +477,7 @@ Axiyon.nl is een Nederlandse webshop van Bazaarro.com, met producten voor wonen,
   Image: https://cdn.shopify.com/s/files/1/1025/0751/2190/files/vosco-voegrol-pointer-pointermaster-professioneel-metselgereedschap-2205759.png?v=1791933132
   Price: € 47,95 EUR
 - [Winterfietshandschoenen – Woom Warm Tens](https://www.axiyon.nl/products/woom-warm-tens-bike-gloves): Woom Warm Tens winterfietshandschoenen van ademend materiaal met reflecterende prints, touchscreenvingertoppen en antislipprint op de handpalmen.
-  Updated: 2026-12-16T15:53:07Z
+  Updated: 2026-12-17T11:22:50Z
   Vendor: Simple Bike Store
   Product Type: Cycling Gloves
   Availability: Available
@@ -495,7 +495,7 @@ Axiyon.nl is een Nederlandse webshop van Bazaarro.com, met producten voor wonen,
     Image: https://cdn.shopify.com/s/files/1/1025/0751/2190/files/618173b926cae1c86b70e0ff958188b5-1920x.jpg?v=1792002590
     Price: € 22,00 EUR
 - [Woom POP fietsmandje voor kinderfietsen | Axiyon.nl](https://www.axiyon.nl/products/woom-pop-kids-basket): Licht Woom POP fietsmandje van flexibel materiaal voor geselecteerde Woom ORIGINAL- en GO-kinderfietsen. Bekijk de geschikte modellen en kleuren bij Axiyon.nl.
-  Updated: 2026-12-16T15:53:09Z
+  Updated: 2026-12-17T11:22:51Z
   Vendor: Simple Bike Store
   Product Type: Fietsmanden
   Availability: Available
@@ -521,7 +521,7 @@ Axiyon.nl is een Nederlandse webshop van Bazaarro.com, met producten voor wonen,
     Image: https://cdn.shopify.com/s/files/1/1025/0751/2190/files/100785-4004-side_png.webp?v=1792002590
     Price: € 30,00 EUR
 - [Kinderfietshelm met verstelbare pasvorm – Woom READY](https://www.axiyon.nl/products/woom-ready-helmet): Woom READY kinderfietshelm in XS, S en M voor hoofdomtrekken van 46–57 cm. Met verstelbare pasvorm. Meet de hoofdomtrek om de juiste maat te kiezen.
-  Updated: 2026-12-16T15:53:10Z
+  Updated: 2026-12-17T11:22:51Z
   Vendor: Simple Bike Store
   Product Type: Bicycle Helmets
   Availability: Available
@@ -587,7 +587,7 @@ Axiyon.nl is een Nederlandse webshop van Bazaarro.com, met producten voor wonen,
     Image: https://cdn.shopify.com/s/files/1/1025/0751/2190/files/100956-0042-8004-perspective.png?v=1792002591
     Price: € 74,90 EUR
 - [Kindermountainbike 26 inch – Woom OFF 6 Terra Coppa](https://www.axiyon.nl/products/woom-off-6-terra-coppa): Woom OFF 6 Terra Coppa van 26 inch voor kinderen en tieners vanaf 10 jaar. Met carbon voorvork, schijfremmen en 9 versnellingen.
-  Updated: 2026-12-16T15:53:10Z
+  Updated: 2026-12-17T11:22:51Z
   Vendor: Simple Bike Store
   Product Type: Kids' Bikes
   Availability: Available
@@ -601,7 +601,7 @@ Axiyon.nl is een Nederlandse webshop van Bazaarro.com, met producten voor wonen,
   Image: https://cdn.shopify.com/s/files/1/1025/0751/2190/files/3to2-woom-off-air-4-side-view-copper-product.jpg?v=1792002596
   Price: € 999,00 EUR
 - [Kindermountainbike 20 inch – Woom OFF AIR 4](https://www.axiyon.nl/products/woom-off-air-4-20-inch-6-8-years-115-130-cm): Woom OFF AIR 4 kindermountainbike van 20 inch voor 6–8 jaar en 115–130 cm. Met verstelbare luchtvering, schijfremmen en 9 versnellingen.
-  Updated: 2026-12-16T15:53:07Z
+  Updated: 2026-12-17T11:22:52Z
   Vendor: Simple Bike Store
   Product Type: Kids' Bikes
   Availability: Available
@@ -626,28 +626,28 @@ Axiyon.nl is een Nederlandse webshop van Bazaarro.com, met producten voor wonen,
     Availability: Not Available
     Price: € 40,00 EUR
 - [Kindermountainbike 20 inch – Woom OFF 4 Terra Coppa](https://www.axiyon.nl/products/woom-off-4-terra-coppa-20-inch-6-8-years-115-130-cm): Woom OFF 4 Terra Coppa van 20 inch voor kinderen van 6–8 jaar en 115–130 cm. Met carbon voorvork, schijfremmen en 9 versnellingen.
-  Updated: 2026-12-16T15:53:09Z
+  Updated: 2026-12-17T11:22:52Z
   Vendor: Simple Bike Store
   Product Type: Kids' Bikes
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1025/0751/2190/files/3to2-woom-off-4-side-view-copper-product.jpg?v=1792002596
   Price: € 849,00 EUR
 - [Woom OFF AIR 6 mountainbike 26 inch | Axiyon.nl](https://www.axiyon.nl/products/woom-off-air-6-26-inch-10-14-years-140-165-cm): Woom OFF AIR 6 kinder-mountainbike met 26 inch wielen, luchtvering en 9 SRAM X5-versnellingen. Voor 140–165 cm, circa 10–14 jaar. Bekijk bij Axiyon.nl.
-  Updated: 2026-12-16T15:53:08Z
+  Updated: 2026-12-17T11:22:52Z
   Vendor: Simple Bike Store
   Product Type: Kinder-mountainbikes
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1025/0751/2190/files/image-9_1e62d736-2c1c-43f2-99eb-693930403a79.jpg?v=1792002596
   Price: € 1.199,00 EUR
 - [Kindermountainbike 26 inch – Woom OFF 6](https://www.axiyon.nl/products/woom-off-6-26-inch-10-14-years-140-165-cm): Woom OFF 6 kindermountainbike van 26 inch voor 10–14 jaar en 140–165 cm. Met carbon voorvork, schijfremmen en 9 versnellingen.
-  Updated: 2026-12-16T15:53:09Z
+  Updated: 2026-12-17T11:22:53Z
   Vendor: Simple Bike Store
   Product Type: Kids' Bikes
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1025/0751/2190/files/image-7_c262e52b-1e53-4dd0-87fa-4caa8f2e53e7.jpg?v=1792002596
   Price: € 949,00 EUR
 - [Kindermountainbike 24 inch – Woom OFF AIR 5](https://www.axiyon.nl/products/woom-off-air-5-24-inch-7-11-years-125-145-cm): Woom OFF AIR 5 kindermountainbike van 24 inch voor 7–11 jaar en 125–145 cm. Met luchtvering, hydraulische schijfremmen en 9 versnellingen.
-  Updated: 2026-12-16T15:53:10Z
+  Updated: 2026-12-17T11:22:52Z
   Vendor: Simple Bike Store
   Product Type: Kids' Bikes
   Availability: Available
@@ -681,14 +681,14 @@ Axiyon.nl is een Nederlandse webshop van Bazaarro.com, met producten voor wonen,
   Image: https://cdn.shopify.com/s/files/1/1025/0751/2190/files/image_4.png?v=1792131351
   Price: € 29,95 EUR
 - [Krabpaal Candy grijs 140 cm met huisje en hangmat](https://www.axiyon.nl/products/katten-krabpaal-candy-klimboom-voor-katten): Grijze krabpaal Candy van 140 cm met vijf niveaus, sisalkolommen, kattenhuisje, hangmat en bovenmand. Afmetingen: 50 × 38 × 140 cm.
-  Updated: 2026-12-16T15:53:09Z
+  Updated: 2026-12-22T21:38:27Z
   Vendor: SpirePets
   Product Type: Krabmeubel
   Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/1025/0751/2190/files/202206211602521.jpg?v=1792131389
+  Image: https://cdn.shopify.com/s/files/1/1025/0751/2190/files/PT-DYT-HY18315__2.jpg?v=1797932226
   Price: € 49,95 EUR
 - [Extra vergine olijfolieset uit Italië en Spanje](https://www.axiyon.nl/products/extra-vergine-olijfolieset-italie-spanje): Ontdek drie extra vergine olijfoliën van Guglielmi, Nobleza del Sur en Oro Bailén. Verschillende smaakprofielen om te proeven, vergelijken of cadeau te geven.
-  Updated: 2026-12-16T17:34:53Z
+  Updated: 2026-12-23T12:43:07Z
   Vendor: Olijfolie markt
   Product Type: Olijfolie
   Availability: Available
@@ -932,7 +932,7 @@ Axiyon.nl is een Nederlandse webshop van Bazaarro.com, met producten voor wonen,
     Image: https://cdn.shopify.com/s/files/1/1025/0751/2190/files/b0baed2f-c03d-490b-914e-3e2eeba7e625.jpg?v=1792282628
     Price: € 320,00 EUR
 - [Los zeeppompje DIN 28 voor vloeibare verzorgingsproducten](https://www.axiyon.nl/products/zeeppompje-din-28): Hergebruikbaar zeeppompje met DIN 28-dop voor handzeep, lotion of gezichtsreiniger. Controleer of de dop past op de fles die je wilt gebruiken.
-  Updated: 2026-12-16T16:27:17Z
+  Updated: 2026-12-23T20:43:55Z
   Vendor: Natural Heroes
   Product Type: Pompdoppen
   Availability: Available
@@ -960,7 +960,7 @@ Axiyon.nl is een Nederlandse webshop van Bazaarro.com, met producten voor wonen,
     Image: https://cdn.shopify.com/s/files/1/1025/0751/2190/files/S2fd10921c0e34080a6c8095595cca88eM_69af81a2-9dab-4187-ab9a-f815c1fe9d63.webp?v=1792419119
     Price: € 39,95 EUR
 - [Sisal krabmat voor aan de muur](https://www.axiyon.nl/products/sisal-krabmat-muur): Geef je kat een krabplek aan de wand met deze sisal krabmat. De mat is verkrijgbaar in twee vormen en heeft een natuurlijke kleur.
-  Updated: 2026-12-16T15:53:08Z
+  Updated: 2026-12-17T11:22:53Z
   Vendor: Kattenlaan
   Product Type: Krabmatten
   Availability: Available
@@ -1033,7 +1033,7 @@ Axiyon.nl is een Nederlandse webshop van Bazaarro.com, met producten voor wonen,
     Image: https://cdn.shopify.com/s/files/1/1025/0751/2190/files/Sbd37640bfdd8425f8824a17e32a140a6w.webp?v=1792419120
     Price: € 149,95 EUR
 - [Sisal krabbal voor katten op houten basis](https://www.axiyon.nl/products/sisal-krabbal-houten-basis): Krabbal met sisal- of henneptouw op een massief houten basis. Een combinatie van krabmeubel en speelplek met een natuurlijke uitstraling.
-  Updated: 2026-12-16T15:53:10Z
+  Updated: 2026-12-17T11:22:53Z
   Vendor: Kattenlaan
   Product Type: Krabmeubels
   Availability: Available
@@ -1045,7 +1045,7 @@ Axiyon.nl is een Nederlandse webshop van Bazaarro.com, met producten voor wonen,
     Availability: Available
     Price: € 19,95 EUR
 - [Draagbaar voerbakje met clip voor onderweg](https://www.axiyon.nl/products/draagbaar-voerbakje-clip): Compact voerbakje met een clip om het aan een riem vast te maken. Verkrijgbaar in meerdere kleuren om mee te nemen tijdens een wandeling of reis.
-  Updated: 2026-12-16T15:53:08Z
+  Updated: 2026-12-17T11:22:53Z
   Vendor: Kattenlaan
   Product Type: Voerbakken
   Availability: Available
@@ -1409,14 +1409,14 @@ Axiyon.nl is een Nederlandse webshop van Bazaarro.com, met producten voor wonen,
     Image: https://cdn.shopify.com/s/files/1/1025/0751/2190/files/Scbf6d5bfbd354ad4985b519e1bc104adc_8cba96c4-b677-49a4-92e7-322e4d4319c0.jpg?v=1792419120
     Price: € 23,95 EUR
 - [Krabpaal Haantje 88 cm met sisal en fleece](https://www.axiyon.nl/products/krabpaal-haantje-88-cm): Verticale kattenkrabpaal van 35 × 35 × 88 cm. Met sisaltouw, fleece-afwerking en een MDF-basis als vaste krabplek voor je kat.
-  Updated: 2026-12-16T15:53:09Z
+  Updated: 2026-12-17T11:22:54Z
   Vendor: Kattenlaan
   Product Type: Krabpalen
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1025/0751/2190/files/S9215395f039e4e13bc2cfac8d7100021m.webp?v=1792419126
   Price: € 59,95 EUR
 - [Voer- en waterbak voor kat en hond onderweg](https://www.axiyon.nl/products/voer-waterbakje-kat-hond-onderweg): Compacte set met voer- en waterbakjes voor katten en kleine tot middelgrote honden. Voor onderweg, vakantie of picknick, in meerdere kleuren.
-  Updated: 2026-12-16T15:53:08Z
+  Updated: 2026-12-17T11:22:54Z
   Vendor: Kattenlaan
   Product Type: Voerbakken
   Availability: Available
@@ -1430,7 +1430,7 @@ Axiyon.nl is een Nederlandse webshop van Bazaarro.com, met producten voor wonen,
   Image: https://cdn.shopify.com/s/files/1/1025/0751/2190/files/Scae51f455d684896bf4d97fba1775c3fA.webp?v=1792419126
   Price: € 199,95 EUR
 - [Krabkarton voor katten: krabplek en ligbed in één](https://www.axiyon.nl/products/krabkarton-katten-ligbed): Krabmeubel van golfkarton om te krabben, te spelen en te liggen. Plaats het op een vlakke ondergrond als eigen krab- en rustplek voor je kat.
-  Updated: 2026-12-16T15:53:07Z
+  Updated: 2026-12-17T11:22:54Z
   Vendor: Kattenlaan
   Product Type: Krabmeubels
   Availability: Available
@@ -2060,76 +2060,7 @@ Axiyon.nl is een Nederlandse webshop van Bazaarro.com, met producten voor wonen,
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/1025/0751/2190/files/Sdd1ef83eb6f645beb638402091c41ba2S.webp?v=1792419136
     Price: € 24,95 EUR
-- [Waterafstotend hondenkussen met zachte vulling](https://www.axiyon.nl/products/waterafstotend-hondenkussen): Hondenkussen met een waterafstotende bovenstof en ondersteunende vulling. Gemakkelijk af te nemen na natte pootjes; beschikbaar in meerdere maten.
-  Updated: 2026-12-16T15:53:12Z
-  Vendor: Kattenlaan
-  Product Type: Hondenkussens
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/1025/0751/2190/files/S77518a16aab546f28ac14ebb9bbf9b00K.webp?v=1792419139
-  - [Groen / XXL (100x70x16)cm / NL](https://www.axiyon.nl/products/waterafstotend-hondenkussen?variant=58262129508734)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/1025/0751/2190/files/S4cfca49be8fb4884ab229f9057b7ddf83.webp?v=1792419138
-    Price: € 54,95 EUR
-  - [Groen / XL (84x56x14)cm / CHINA](https://www.axiyon.nl/products/waterafstotend-hondenkussen?variant=58262129541502)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/1025/0751/2190/files/S4cfca49be8fb4884ab229f9057b7ddf83.webp?v=1792419138
-    Price: € 44,95 EUR
-  - [Groen / L (64x46x12)cm / CHINA](https://www.axiyon.nl/products/waterafstotend-hondenkussen?variant=58262129574270)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/1025/0751/2190/files/S4cfca49be8fb4884ab229f9057b7ddf83.webp?v=1792419138
-    Price: € 34,95 EUR
-  - [Roze / L (64x46x12)cm / CHINA](https://www.axiyon.nl/products/waterafstotend-hondenkussen?variant=58262129607038)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/1025/0751/2190/files/S02259952308d48e982016a3dd223353aq.jpg?v=1792419139
-    Price: € 34,95 EUR
-  - [Roze / XL (84x56x14)cm / CHINA](https://www.axiyon.nl/products/waterafstotend-hondenkussen?variant=58262129639806)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/1025/0751/2190/files/S02259952308d48e982016a3dd223353aq.jpg?v=1792419139
-    Price: € 44,95 EUR
-  - [Roze / XXL (100x70x16)cm / CHINA](https://www.axiyon.nl/products/waterafstotend-hondenkussen?variant=58262129672574)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/1025/0751/2190/files/S02259952308d48e982016a3dd223353aq.jpg?v=1792419139
-    Price: € 54,95 EUR
-  - [Grijs / XL (84x56x14)cm / CHINA](https://www.axiyon.nl/products/waterafstotend-hondenkussen?variant=58262129705342)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/1025/0751/2190/files/Sb1e71f5509034815807b067ff52c52dcU.jpg?v=1792419138
-    Price: € 44,95 EUR
-  - [Grijs / XXL (100x70x16)cm / CHINA](https://www.axiyon.nl/products/waterafstotend-hondenkussen?variant=58262129738110)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/1025/0751/2190/files/Sb1e71f5509034815807b067ff52c52dcU.jpg?v=1792419138
-    Price: € 54,95 EUR
-  - [Beige / L (64x46x12)cm / CHINA](https://www.axiyon.nl/products/waterafstotend-hondenkussen?variant=58262129770878)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/1025/0751/2190/files/S404e9e6fa5f84e84aabaa33468da823fS.jpg?v=1792419138
-    Price: € 34,95 EUR
-  - [Beige / XL (84x56x14)cm / CHINA](https://www.axiyon.nl/products/waterafstotend-hondenkussen?variant=58262129803646)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/1025/0751/2190/files/S404e9e6fa5f84e84aabaa33468da823fS.jpg?v=1792419138
-    Price: € 44,95 EUR
-  - [Beige / XXL (100x70x16)cm / NL](https://www.axiyon.nl/products/waterafstotend-hondenkussen?variant=58262129836414)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/1025/0751/2190/files/S404e9e6fa5f84e84aabaa33468da823fS.jpg?v=1792419138
-    Price: € 54,95 EUR
-  - [Blauw / XXL (100x70x16)cm / NL](https://www.axiyon.nl/products/waterafstotend-hondenkussen?variant=58262129869182)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/1025/0751/2190/files/S32b1b19fa072474aa2c003c6a0e075a4T.webp?v=1792419137
-    Price: € 54,95 EUR
-  - [Blauw / XL (84x56x14)cm / CHINA](https://www.axiyon.nl/products/waterafstotend-hondenkussen?variant=58262129901950)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/1025/0751/2190/files/S32b1b19fa072474aa2c003c6a0e075a4T.webp?v=1792419137
-    Price: € 44,95 EUR
-  - [Blauw / L (64x46x12)cm / CHINA](https://www.axiyon.nl/products/waterafstotend-hondenkussen?variant=58262129934718)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/1025/0751/2190/files/S32b1b19fa072474aa2c003c6a0e075a4T.webp?v=1792419137
-    Price: € 34,95 EUR
-- [Gevoerd hondenkussen XL grijs, circa 120 × 60 cm](https://www.axiyon.nl/products/gevoerd-hondenkussen-xl-grijs): Extra gevoerd hondenkussen in grijs met een ligoppervlak van ongeveer 120 × 60 cm. Ook te gebruiken als zachte mat in een passende bench.
-  Updated: 2026-12-16T15:53:09Z
-  Vendor: Kattenlaan
-  Product Type: Hondenkussens
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/1025/0751/2190/files/Sc8f62af8f5224e46b001b277ca2e62cdT.jpg?v=1792419139
-  Price: € 29,95 EUR
-[List Continued](https://www.axiyon.nl/a/llms-agent/llms.txt?shop=0xvggt-et.myshopify.com&type=PRODUCTS&cursor=eyJsYXN0X2lkIjoxNjE0MjMxMTE5NTAwNiwibGFzdF92YWx1ZSI6IjE2MTQyMzExMTk1MDA2In0%3D)
+[List Continued](https://www.axiyon.nl/a/llms-agent/llms.txt?shop=0xvggt-et.myshopify.com&type=PRODUCTS&cursor=eyJsYXN0X2lkIjoxNjE0MjMxMTEyOTQ3MCwibGFzdF92YWx1ZSI6IjE2MTQyMzExMTI5NDcwIn0%3D)
 
 ## Collections
 
@@ -2137,40 +2068,40 @@ Axiyon.nl is een Nederlandse webshop van Bazaarro.com, met producten voor wonen,
   Updated: 2026-11-23T00:04:23Z
   Total Products: 2
 - [Ontdek Onze Collectie](https://www.axiyon.nl/collections/ontdek-onze-collectie): Verken een selectie woonproducten, tassen, gereedschap en andere dagelijkse benodigdheden uit het assortiment van Axiyon.
-  Updated: 2026-12-16T13:21:48Z
+  Updated: 2026-12-17T15:41:37Z
   Total Products: 51
 - [Led](https://www.axiyon.nl/collections/led): Vind ledverlichting voor binnen, buiten en bedrijfsruimtes. Vergelijk lichtkleur, lichtopbrengst, dimbaarheid en de geschikte toepassing.
   Updated: 2026-11-01T22:47:54Z
   Total Products: 0
 - [Tassen en rugzakken](https://www.axiyon.nl/collections/tassen): Ontdek rugzakken en tassen voor dagelijks gebruik en reizen. Vergelijk draagmogelijkheden, afmetingen, materialen en vakindeling.
-  Updated: 2026-12-01T07:23:48Z
-  Total Products: 105
+  Updated: 2026-12-22T17:57:22Z
+  Total Products: 153
 - [Fietsen en sport](https://www.axiyon.nl/collections/fietsen): Bekijk kinderfietsen, fietshelmen, fietsaccessoires en sportartikelen bij Axiyon.nl. Ontdek producten voor fietsen, fitness en sport.
-  Updated: 2026-12-12T22:36:55Z
-  Total Products: 137
+  Updated: 2026-12-23T11:09:27Z
+  Total Products: 138
 - [Klussen en gereedschap](https://www.axiyon.nl/collections/gereedschap-tuin): Gereedschap nodig? Ontdek boormachines, handgereedschap, bits, tangen en meetgereedschap voor montage, onderhoud en klussen bij Axiyon.nl.
-  Updated: 2026-12-10T13:23:23Z
+  Updated: 2026-12-19T12:48:32Z
   Total Products: 129
 - [Tassen en reizen](https://www.axiyon.nl/collections/reizen-tassen): Ontdek rugzakken, reistassen, handtassen en kofferorganizers bij Axiyon.nl. Vind praktische tassen voor dagelijks gebruik en vakantie.
-  Updated: 2026-12-11T08:30:21Z
-  Total Products: 127
+  Updated: 2026-12-22T17:57:24Z
+  Total Products: 175
 - [Wonen en verlichting](https://www.axiyon.nl/collections/wonen-verlichting): Ontdek meubels, hanglampen, woondecoratie en woontextiel bij Axiyon.nl. Vind passende woonaccessoires voor iedere ruimte in huis.
-  Updated: 2026-12-16T15:44:25Z
-  Total Products: 637
+  Updated: 2026-12-23T23:45:48Z
+  Total Products: 642
 - [Huisdieren](https://www.axiyon.nl/collections/dieren): Ontdek huisdierbenodigdheden voor honden en katten. Shop krabpalen, kattenmanden, voerbakken en verzorgingsartikelen bij Axiyon.nl.
-  Updated: 2026-12-16T21:30:23Z
+  Updated: 2026-12-22T17:57:23Z
   Total Products: 151
 - [Kleding en schoenen](https://www.axiyon.nl/collections/shoenen): Ontdek kleding en schoenen bij Axiyon.nl, waaronder shirts, hoodies en jassen. Bekijk de beschikbare maten, kleuren en materialen.
   Updated: 2026-11-29T21:13:52Z
   Total Products: 21
 - [Sportartikelen en sportvoeding](https://www.axiyon.nl/collections/sport-fitness): Bekijk sportartikelen, accessoires en sportvoeding. Vergelijk per product de toepassing, ingrediënten en gebruiksinformatie; volg bij voeding altijd het etiket.
-  Updated: 2026-12-12T22:36:55Z
+  Updated: 2026-12-23T11:09:27Z
   Total Products: 44
 - [Keuken en huishouden](https://www.axiyon.nl/collections/koken-huishouden): Shop keukenartikelen, pannen, keukenapparaten en handige huishoudelijke producten bij Axiyon.nl. Ontdek alles voor koken, tafelen en opbergen.
-  Updated: 2026-12-16T15:44:26Z
-  Total Products: 475
+  Updated: 2026-12-22T17:57:22Z
+  Total Products: 476
 - [Mode en accessoires](https://www.axiyon.nl/collections/kleding): Ontdek modeaccessoires, sieraden, zonnebrillen en kleding bij Axiyon.nl. Vind accessoires die passen bij jouw persoonlijke stijl.
-  Updated: 2026-12-15T15:02:58Z
+  Updated: 2026-12-23T10:36:17Z
   Total Products: 163
 - [Verzorging](https://www.axiyon.nl/collections/dieren-verzorging): Bekijk verzorgingsartikelen voor huisdieren bij Axiyon. Ontdek vachtverzorging en kies de uitvoering die past bij de vacht en diersoort van jouw huisdier.
   Updated: 2026-12-14T22:43:21Z
@@ -2188,16 +2119,16 @@ Axiyon.nl is een Nederlandse webshop van Bazaarro.com, met producten voor wonen,
   Updated: 2026-11-29T21:34:20Z
   Total Products: 0
 - [Kinderfietsen](https://www.axiyon.nl/collections/fietsen-kinderfietsen): Bekijk kinderfietsen en loopfietsen in verschillende wielmaten. Gebruik de lengte- en maatinformatie bij het product om een passende fiets te kiezen.
-  Updated: 2026-12-08T15:09:17Z
-  Total Products: 23
+  Updated: 2026-12-21T12:41:57Z
+  Total Products: 24
 - [Stadsfietsen](https://www.axiyon.nl/collections/fietsen-kinderfietsen-stadsfietsen): Bekijk stadsfietsen voor kinderen bij Axiyon. Vergelijk wielmaten, remmen en de opgegeven lichaamslengte om een passende kinderfiets te kiezen.
   Updated: 2026-11-07T19:06:04Z
   Total Products: 0
 - [Verlichting](https://www.axiyon.nl/collections/wonen-verlichting-verlichting): Bekijk plafondlampen, buitenlampen en lampen met ventilator bij Axiyon. Vergelijk afmetingen, lichtbron en bediening en kies verlichting voor jouw ruimte.
-  Updated: 2026-12-15T20:56:37Z
-  Total Products: 82
+  Updated: 2026-12-23T15:27:41Z
+  Total Products: 90
 - [Plafondventilatoren](https://www.axiyon.nl/collections/wonen-verlichting-verlichting-plafondlampen-met-ventilator): Bekijk plafondventilatoren met geïntegreerde verlichting. Vergelijk de diameter, bediening en functies en controleer de geschiktheid voor jouw ruimte.
-  Updated: 2026-12-01T07:22:50Z
+  Updated: 2026-12-17T15:41:37Z
   Total Products: 6
 - [Binnenverlichting](https://www.axiyon.nl/collections/wonen-verlichting-led-binnenverlichting): Ontdek binnenverlichting bij Axiyon, van hanglampen tot plafond- en wandlampen. Vergelijk afmetingen, uitvoering en lichtbron voor jouw interieur.
   Updated: 2026-12-09T22:35:02Z
@@ -2215,7 +2146,7 @@ Axiyon.nl is een Nederlandse webshop van Bazaarro.com, met producten voor wonen,
   Updated: 2026-11-01T22:47:56Z
   Total Products: 0
 - [Reisorganizers](https://www.axiyon.nl/collections/reizen-tassen-reisaccessoires): Reis organizer of koffer organizer zoeken? Bekijk reisorganizers, packing cubes en bagageaccessoires bij Axiyon.nl. Vergelijk maten en indeling.
-  Updated: 2026-12-11T08:30:21Z
+  Updated: 2026-12-22T17:57:24Z
   Total Products: 21
 - [Bagage-organizers](https://www.axiyon.nl/collections/reizen-tassen-reisaccessoires-bagage-organizers): Bagage organizer kopen? Bekijk organizers om kleding en reisbenodigdheden overzichtelijk in te pakken. Vergelijk formaat en indeling bij Axiyon.nl.
   Updated: 2026-12-11T08:21:16Z
@@ -2224,7 +2155,7 @@ Axiyon.nl is een Nederlandse webshop van Bazaarro.com, met producten voor wonen,
   Updated: 2026-11-01T22:47:56Z
   Total Products: 0
 - [Rugzakken](https://www.axiyon.nl/collections/reizen-tassen-tassen-rugzakken): Ontdek rugzakken voor dagelijks gebruik, reizen en outdooractiviteiten. Vergelijk inhoud, draagcomfort, materiaal en de indeling van de vakken.
-  Updated: 2026-12-01T07:23:48Z
+  Updated: 2026-12-20T10:32:49Z
   Total Products: 68
 - [Outdoor rugzakken](https://www.axiyon.nl/collections/reizen-tassen-tassen-rugzakken-outdoor-rugzakken): Bekijk outdoor rugzakken voor wandelingen en korte trips. Vergelijk inhoud, draagbanden en bevestigingsmogelijkheden per model.
   Updated: 2026-11-01T22:47:56Z
@@ -2233,7 +2164,7 @@ Axiyon.nl is een Nederlandse webshop van Bazaarro.com, met producten voor wonen,
   Updated: 2026-11-29T21:34:39Z
   Total Products: 0
 - [Tuin en planten](https://www.axiyon.nl/collections/gereedschap-tuin-tuin): Ontdek tuinartikelen, planten, tuinmeubels en bewateringsproducten bij Axiyon.nl. Vind praktische benodigdheden voor tuin en terras.
-  Updated: 2026-12-15T13:19:48Z
+  Updated: 2026-12-21T05:42:17Z
   Total Products: 139
 - [Tuinmeubels en overkappingen](https://www.axiyon.nl/collections/gereedschap-tuin-tuin-overkappingen): Ontdek tuinmeubels en overkappingen voor terras en tuin. Bekijk afmetingen, materialen en de informatie over gebruik buitenshuis.
   Updated: 2026-12-15T05:48:51Z
@@ -2332,7 +2263,7 @@ Axiyon.nl is een Nederlandse webshop van Bazaarro.com, met producten voor wonen,
   Updated: 2026-11-01T22:48:00Z
   Total Products: 0
 - [Reiniging en onderhoud](https://www.axiyon.nl/collections/gereedschap-tuin-tuin-reiniging): Ontdek producten voor reinigen en onderhoud, zoals hogedrukreinigers, autostofzuigers en motorolie. Controleer de toepassing en specificaties per artikel.
-  Updated: 2026-12-10T13:23:23Z
+  Updated: 2026-12-19T12:48:32Z
   Total Products: 8
 - [Hogedrukreinigers](https://www.axiyon.nl/collections/gereedschap-tuin-tuin-reiniging-hogedrukreinigers): Bekijk hogedrukreinigers en vergelijk maximale druk, vermogen en wateropbrengst. Controleer welke slangen en accessoires zijn inbegrepen.
   Updated: 2026-12-07T16:49:45Z
@@ -2407,7 +2338,7 @@ Axiyon.nl is een Nederlandse webshop van Bazaarro.com, met producten voor wonen,
   Updated: 2026-11-01T22:48:03Z
   Total Products: 0
 - [Fietsaccessoires](https://www.axiyon.nl/collections/fietsen-fietsaccessoires): Bekijk onderdelen en accessoires voor fietsen, zoals manden, standaards, verlichting en spatborden. Controleer of het artikel op jouw fiets past.
-  Updated: 2026-12-12T22:36:42Z
+  Updated: 2026-12-21T08:19:25Z
   Total Products: 14
 - [Fietsmanden](https://www.axiyon.nl/collections/fietsen-fietsaccessoires-fietsmanden): Bekijk fietsmanden en bevestigingsaccessoires. Vergelijk formaat, draagvermogen en geschikte montagepunten op je fiets.
   Updated: 2026-11-01T22:48:03Z
@@ -2419,14 +2350,14 @@ Axiyon.nl is een Nederlandse webshop van Bazaarro.com, met producten voor wonen,
   Updated: 2026-11-01T22:48:03Z
   Total Products: 0
 - [Mountainbikes](https://www.axiyon.nl/collections/fietsen-kinderfietsen-mountainbikes): Bekijk mountainbikes voor kinderen met en zonder verende voorvork. Vergelijk wielmaat en aanbevolen lichaamslengte voor de juiste pasvorm.
-  Updated: 2026-11-01T22:48:03Z
-  Total Products: 0
+  Updated: 2026-12-21T00:04:18Z
+  Total Products: 1
 - [Zonder verende voorvork](https://www.axiyon.nl/collections/fietsen-kinderfietsen-mountainbikes-zonder-verende-voorvork): Bekijk kindermountainbikes met een vaste voorvork. Vergelijk wielmaat, gewicht en aanbevolen lichaamslengte per model.
   Updated: 2026-11-01T22:48:03Z
   Total Products: 0
 - [Met verende voorvork](https://www.axiyon.nl/collections/fietsen-kinderfietsen-mountainbikes-met-verende-voorvork): Bekijk kindermountainbikes met voorvering. Vergelijk wielmaat, vork en aanbevolen lichaamslengte voor sportieve ritten.
-  Updated: 2026-11-01T22:48:03Z
-  Total Products: 0
+  Updated: 2026-12-21T00:04:18Z
+  Total Products: 1
 - [Bagagedragers](https://www.axiyon.nl/collections/fietsen-fietsaccessoires-bagagedragers): Bekijk bagagedragers en controleer de montagepunten op je fiets. Vergelijk draagvermogen, maatvoering en geschikte wielmaten.
   Updated: 2026-11-01T22:48:03Z
   Total Products: 0
@@ -2437,8 +2368,8 @@ Axiyon.nl is een Nederlandse webshop van Bazaarro.com, met producten voor wonen,
   Updated: 2026-11-01T22:48:04Z
   Total Products: 0
 - [Woontextiel](https://www.axiyon.nl/collections/wonen-verlichting-woontextiel): Ontdek kussens, kussenhoezen en vloerkleden voor verschillende plekken in huis. Vergelijk materialen, afmetingen en onderhoudsinformatie.
-  Updated: 2026-12-16T15:44:25Z
-  Total Products: 31
+  Updated: 2026-12-21T22:12:00Z
+  Total Products: 58
 - [Kussens](https://www.axiyon.nl/collections/wonen-verlichting-woontextiel-kussens): Bekijk de kussencollectie en let op de productinhoud: een losse hoes of compleet kussen. Vergelijk maten en materialen.
   Updated: 2026-11-01T22:48:04Z
   Total Products: 0
@@ -2446,7 +2377,7 @@ Axiyon.nl is een Nederlandse webshop van Bazaarro.com, met producten voor wonen,
   Updated: 2026-11-23T00:04:26Z
   Total Products: 1
 - [Keukenbenodigdheden en apparaten](https://www.axiyon.nl/collections/koken-huishouden-keukenaccessoires): Ontdek keukenapparaten en keukenbenodigdheden voor koken, bakken, koelen en bewaren. Vergelijk afmetingen, inhoud en functies bij Axiyon.nl.
-  Updated: 2026-12-16T04:51:36Z
+  Updated: 2026-12-22T12:46:37Z
   Total Products: 183
 - [Waterfilters](https://www.axiyon.nl/collections/koken-huishouden-keukenaccessoires-waterfilters): Bekijk waterfilters voor de keuken. Controleer de aansluiting, werking en vervangingsonderdelen van het gekozen filtersysteem.
   Updated: 2026-11-29T21:34:39Z
@@ -2455,7 +2386,7 @@ Axiyon.nl is een Nederlandse webshop van Bazaarro.com, met producten voor wonen,
   Updated: 2026-11-23T00:04:26Z
   Total Products: 1
 - [Auto & Motor](https://www.axiyon.nl/collections/auto-motor): Bekijk producten voor auto- en motoronderhoud. Vergelijk toepassingen en specificaties en controleer de voorschriften van je voertuig.
-  Updated: 2026-12-14T11:41:11Z
+  Updated: 2026-12-19T00:16:15Z
   Total Products: 3
 - [Onderhoud](https://www.axiyon.nl/collections/auto-motor-onderhoud): Bekijk onderhoudsproducten voor auto en motor. Vergelijk de productgegevens en controleer geschiktheid voor jouw voertuig.
   Updated: 2026-11-01T22:48:04Z
@@ -2467,7 +2398,7 @@ Axiyon.nl is een Nederlandse webshop van Bazaarro.com, met producten voor wonen,
   Updated: 2026-11-01T22:48:05Z
   Total Products: 0
 - [Kattenbenodigdheden](https://www.axiyon.nl/collections/dieren-katten): Ontdek kattenbenodigdheden zoals krabmeubels, kattenmanden, kattenbakken en speelgoed. Bekijk de afmetingen en gebruiksinformatie per artikel.
-  Updated: 2026-12-16T21:30:23Z
+  Updated: 2026-12-22T07:43:53Z
   Total Products: 68
 - [Kattenbakken](https://www.axiyon.nl/collections/dieren-katten-kattenbakken): Bekijk kattenbakken en vergelijk formaat, ingang en reiniging. Controleer voor welke katten en kattenbakvulling het model bedoeld is.
   Updated: 2026-11-23T00:04:26Z
@@ -2497,7 +2428,7 @@ Axiyon.nl is een Nederlandse webshop van Bazaarro.com, met producten voor wonen,
   Updated: 2026-11-01T22:48:06Z
   Total Products: 0
 - [Koffie en levensmiddelen](https://www.axiyon.nl/collections/koken-huishouden-levensmiddelen): Ontdek koffie, koffieapparatuur en levensmiddelen. Bekijk inhoud, samenstelling en bereidingsinformatie bij ieder product.
-  Updated: 2026-12-15T12:03:01Z
+  Updated: 2026-12-17T10:53:36Z
   Total Products: 40
 - [Oliën](https://www.axiyon.nl/collections/koken-huishouden-levensmiddelen-olien): Bekijk eetbare oliën voor gebruik in de keuken. Vergelijk herkomst, inhoud en smaakbeschrijving van de aangeboden producten.
   Updated: 2026-11-29T21:34:39Z
@@ -2515,7 +2446,7 @@ Axiyon.nl is een Nederlandse webshop van Bazaarro.com, met producten voor wonen,
   Updated: 2026-11-01T22:48:06Z
   Total Products: 0
 - [Huishoudelijke opbergers en badkameraccessoires](https://www.axiyon.nl/collections/koken-huishouden-huishoudelijke-accessoires): Ontdek opbergartikelen en badkameraccessoires, van organizers en opbergzakken tot doucheplanken. Vergelijk de afmetingen en montagemogelijkheden.
-  Updated: 2026-12-15T03:59:37Z
+  Updated: 2026-12-21T22:16:24Z
   Total Products: 80
 - [Zeepdispensers](https://www.axiyon.nl/collections/koken-huishouden-huishoudelijke-accessoires-zeepdispensers): Bekijk zeepdispensers en losse pompjes. Controleer de productinhoud en aansluiting voor je bestaande fles of dispenser.
   Updated: 2026-11-01T22:48:06Z
@@ -2524,8 +2455,8 @@ Axiyon.nl is een Nederlandse webshop van Bazaarro.com, met producten voor wonen,
   Updated: 2026-11-01T22:48:07Z
   Total Products: 0
 - [Beauty en verzorging](https://www.axiyon.nl/collections/beauty-en-verzorging): Ontdek haarverzorging, styling, scheren en lichaamsverzorging. Bekijk de productinformatie en kies de uitvoering die bij jouw verzorgingsroutine past.
-  Updated: 2026-12-16T15:53:07Z
-  Total Products: 413
+  Updated: 2026-12-22T17:57:22Z
+  Total Products: 424
 - [Kamperen](https://www.axiyon.nl/collections/kamperen): Bekijk kampeerartikelen voor onderweg en buiten. Vergelijk afmetingen, gewicht en meegeleverde onderdelen voor jouw uitrusting.
   Updated: 2026-11-01T22:48:07Z
   Total Products: 0
@@ -2533,31 +2464,31 @@ Axiyon.nl is een Nederlandse webshop van Bazaarro.com, met producten voor wonen,
   Updated: 2026-11-23T00:04:27Z
   Total Products: 1
 - [Klokken](https://www.axiyon.nl/collections/klokken): Bekijk wandklokken en wekkers in verschillende stijlen. Controleer de afmetingen, het uurwerk en de benodigde voeding.
-  Updated: 2026-12-16T15:44:25Z
+  Updated: 2026-12-22T17:57:43Z
   Total Products: 149
 - [Cadeaus en kerstdecoratie](https://www.axiyon.nl/collections/kerst): Bekijk cadeausets, kerstdecoratie en kaarten. Controleer per artikel de inhoud, afmetingen en beschikbare uitvoering.
   Updated: 2026-12-01T23:26:06Z
   Total Products: 9
 - [Scheren en trimmen](https://www.axiyon.nl/collections/beauty-en-verzorging-scheren-en-trimmen): Bekijk trimmers, scheerapparaten en vervangende onderdelen. Vergelijk opzetstukken, gebruiksduur en compatibiliteit per model.
-  Updated: 2026-12-15T19:21:33Z
+  Updated: 2026-12-21T17:44:35Z
   Total Products: 24
 - [Voer- en drinkbakken](https://www.axiyon.nl/collections/dieren-voer-en-drinkbakken): Bekijk voer- en drinkbakken voor huisdieren, voor thuis en onderweg. Vergelijk inhoud, materiaal en de manier waarop voer of water wordt aangeboden.
-  Updated: 2026-12-10T13:15:34Z
+  Updated: 2026-12-17T12:48:49Z
   Total Products: 19
 - [Hondenbenodigdheden](https://www.axiyon.nl/collections/dieren-honden): Bekijk hondenbenodigdheden, waaronder hondenmanden, kussens, buggy’s en vervoersaccessoires. Controleer de maat en compatibiliteit voor jouw hond.
-  Updated: 2026-12-10T13:15:12Z
+  Updated: 2026-12-22T17:57:23Z
   Total Products: 64
 - [Halsbanden](https://www.axiyon.nl/collections/dieren-halsbanden): Bekijk halsbanden voor huisdieren. Controleer nekomtrek, verstelbaarheid en sluiting en kies een geschikte uitvoering voor jouw dier.
   Updated: 2026-11-29T21:34:39Z
   Total Products: 1
 - [Haarverzorging en scheren](https://www.axiyon.nl/collections/beauty-en-verzorging-haarverzorging): Bekijk producten voor haarverzorging, styling en scheren, waaronder borstels, stylingapparaten en verzorgingsproducten. Lees de gebruiksinformatie per artikel.
-  Updated: 2026-12-16T13:21:48Z
-  Total Products: 134
+  Updated: 2026-12-22T10:50:53Z
+  Total Products: 137
 - [Kattenmanden en kussens](https://www.axiyon.nl/collections/dieren-katten-kattenmanden-en-kussens): Bekijk kattenmanden, kattenbedden en kussens. Vergelijk ligruimte, bekleding en wasmogelijkheden voor een fijne slaapplek.
   Updated: 2026-11-26T01:25:01Z
   Total Products: 26
 - [Hondenmanden en kussens](https://www.axiyon.nl/collections/dieren-honden-hondenmanden-en-kussens): Bekijk hondenmanden en hondenkussens. Meet de ligruimte en vergelijk bekleding, afmetingen en wasmogelijkheden per model.
-  Updated: 2026-12-01T11:59:50Z
+  Updated: 2026-12-20T17:37:09Z
   Total Products: 15
 - [Kattenspeelgoed](https://www.axiyon.nl/collections/dieren-katten-kattenspeelgoed): Bekijk kattenspeelgoed voor actief spelen. Vergelijk beweging, materiaal en eventuele oplaadmogelijkheden en lees de gebruiksinformatie.
   Updated: 2026-11-23T00:04:27Z
@@ -2566,7 +2497,7 @@ Axiyon.nl is een Nederlandse webshop van Bazaarro.com, met producten voor wonen,
   Updated: 2026-11-01T22:48:08Z
   Total Products: 0
 - [Keukenthermometers](https://www.axiyon.nl/collections/koken-huishouden-keukenaccessoires-keukenthermometers): Bekijk keukenthermometers en bijpassende beschermhoezen en accessoires. Vergelijk meetbereik, meetmethode en functies voor koken of barbecueën.
-  Updated: 2026-12-12T22:39:07Z
+  Updated: 2026-12-22T12:41:54Z
   Total Products: 40
 - [Infraroodthermometers](https://www.axiyon.nl/collections/gereedschap-tuin-meetgereedschap-infraroodthermometers): Bekijk infraroodthermometers voor contactloze oppervlaktemetingen. Vergelijk meetbereik en nauwkeurigheid voor jouw toepassing.
   Updated: 2026-11-01T22:48:08Z
@@ -2575,22 +2506,22 @@ Axiyon.nl is een Nederlandse webshop van Bazaarro.com, met producten voor wonen,
   Updated: 2026-11-30T23:35:57Z
   Total Products: 4
 - [Binnenklimaat](https://www.axiyon.nl/collections/luchtbevochtigers): Bekijk verwarming, airconditioning, ventilatoren en producten voor luchtbehandeling. Vergelijk capaciteit, afmetingen en aansluitingen en controleer de…
-  Updated: 2026-12-16T04:58:55Z
+  Updated: 2026-12-22T17:57:22Z
   Total Products: 53
 - [[Verzending] DSers Nederland](https://www.axiyon.nl/collections/shipping-139899437438)
-  Updated: 2026-12-16T04:58:55Z
+  Updated: 2026-12-22T17:57:24Z
   Total Products: 134
 - [[Verzending] Algemeen profiel](https://www.axiyon.nl/collections/shipping-139372659070)
-  Updated: 2026-12-16T21:25:12Z
-  Total Products: 2006
+  Updated: 2026-12-23T23:45:48Z
+  Total Products: 2097
 - [Draagbare monitoren](https://www.axiyon.nl/collections/draagbare-monitoren): Bekijk draagbare monitoren voor extra schermruimte bij je laptop. Vergelijk schermformaat, resolutie en aansluitingen bij Axiyon.nl.
-  Updated: 2026-12-01T06:20:28Z
+  Updated: 2026-12-22T15:17:36Z
   Total Products: 4
 - [Elektronica](https://www.axiyon.nl/collections/elektronica): Ontdek elektronica, draagbare monitoren, toetsenborden, opladers, audio en 3D-printaccessoires bij Axiyon.nl. Vergelijk de specificaties.
-  Updated: 2026-12-15T07:22:08Z
+  Updated: 2026-12-23T12:36:49Z
   Total Products: 195
 - [Tuinplanten](https://www.axiyon.nl/collections/tuinplanten): Bekijk tuinplanten voor borders, hagen en groen rondom huis. Lees per plant meer over de standplaats, afmetingen en verzorging.
-  Updated: 2026-12-15T09:09:38Z
+  Updated: 2026-12-21T05:42:17Z
   Total Products: 44
 - [Kamerplanten](https://www.axiyon.nl/collections/kamerplanten): Ontdek kamerplanten en plantenpakketten voor binnen, waaronder planten voor terrariums. Vergelijk de soorten en lees de verzorgingsinformatie.
   Updated: 2026-11-23T00:04:28Z
@@ -2605,29 +2536,29 @@ Axiyon.nl is een Nederlandse webshop van Bazaarro.com, met producten voor wonen,
   Updated: 2026-12-03T11:53:48Z
   Total Products: 8
 - [Meubels](https://www.axiyon.nl/collections/meubels): Bekijk meubels voor woonruimte, slaapkamer en opbergen, waaronder banken, stoelen, tafels en kasten. Controleer afmetingen, materialen en uitvoering.
-  Updated: 2026-12-15T05:48:47Z
-  Total Products: 194
+  Updated: 2026-12-23T23:45:48Z
+  Total Products: 187
 - [Wintersport](https://www.axiyon.nl/collections/wintersport): Bekijk skihelmen, skibrillen, vizieren en verwisselbare lenzen. Vergelijk pasvorm en de opgegeven geschiktheid voor verschillende lichtomstandigheden.
   Updated: 2026-11-26T15:31:55Z
   Total Products: 12
 - [Sieraden](https://www.axiyon.nl/collections/sieraden): Ontdek kettingen, armbanden en sieraden in verschillende uitvoeringen. Bekijk de materialen, afmetingen en sluitingen.
-  Updated: 2026-12-10T13:23:12Z
+  Updated: 2026-12-22T17:57:24Z
   Total Products: 133
 - [Zonnebrillen](https://www.axiyon.nl/collections/zonnebrillen): Bekijk zonnebrillen in verschillende vormen en kleuren. Controleer de afmetingen en de bescherming die bij het product wordt vermeld.
   Updated: 2026-11-23T00:04:28Z
   Total Products: 8
 - [Lichaamsverzorging](https://www.axiyon.nl/collections/lichaamsverzorging): Ontdek lichaamsverzorging, zoals oliën, boters, balsems en verzorgingsaccessoires. Bekijk de ingrediënten en gebruiksinformatie bij ieder product.
-  Updated: 2026-12-16T15:53:07Z
-  Total Products: 165
+  Updated: 2026-12-22T10:51:09Z
+  Total Products: 167
 - [Krabpalen](https://www.axiyon.nl/collections/krabpalen): Bekijk onze krabpalen van sisal in verschillende hoogtes, met speelbal of fleece. Stabiel en geschikt voor kleine en grote katten. Bestel bij Axiyon.nl.
   Updated: 2026-11-23T00:04:28Z
   Total Products: 5
 - [Kattenbomen](https://www.axiyon.nl/collections/kattenbomen): Houten kattenbomen met etages, huisjes en hangmat, van compact tot XL van 143 cm. Een eigen klim- en rustplek voor je kat. Bestel bij Axiyon.nl.
-  Updated: 2026-12-16T21:25:12Z
+  Updated: 2026-12-21T20:47:42Z
   Total Products: 6
 - [Hondenbedden en huisjes](https://www.axiyon.nl/collections/hondenbedden-en-hondenkussens): Hondenbedden en hondenkussens met wasbare hoes in vele maten, van S tot XXL. Ovaal, in bankmodel of sofamodel. Bestel eenvoudig bij Axiyon.nl.
-  Updated: 2026-12-01T11:59:50Z
-  Total Products: 13
+  Updated: 2026-12-19T11:48:14Z
+  Total Products: 12
 - [SDS-plus betonboren](https://www.axiyon.nl/collections/sds-plus-betonboren): SDS-plus betonboren van 5 tot 18 mm, tweesnijdend of met vier snijkanten, voor beton, steen en baksteen. Bestel eenvoudig bij Axiyon.nl.
   Updated: 2026-11-23T00:04:29Z
   Total Products: 11
@@ -2638,41 +2569,41 @@ Axiyon.nl is een Nederlandse webshop van Bazaarro.com, met producten voor wonen,
   Updated: 2026-11-01T19:41:31Z
   Total Products: 3
 - [[Uitsluiting verzending] Amazon ](https://www.axiyon.nl/collections/uitsluiting-verzending-amazon-)
-  Updated: 2026-12-11T13:49:40Z
-  Total Products: 206
+  Updated: 2026-12-21T22:16:28Z
+  Total Products: 241
 - [Voedselopslag](https://www.axiyon.nl/collections/voedselopslag): Voorraadbakken voor het overzichtelijk bewaren van droge levensmiddelen in je keuken.
   Updated: 2026-12-16T15:44:26Z
   Total Products: 3
 - [Plantaardige oliën](https://www.axiyon.nl/collections/lichaamsverzorging-olien): Ontdek plantaardige oliën bij Axiyon. Bekijk de beschikbare uitvoeringen, vergelijk productspecificaties en kies wat bij jouw gebruik past.
-  Updated: 2026-12-16T15:53:07Z
+  Updated: 2026-12-22T10:49:25Z
   Total Products: 14
 - [Top Deals – Axiyon](https://www.axiyon.nl/collections/top-deals): Bekijk de Top Deals van Axiyon.nl: producten met een lagere prijs dan de vorige prijs. Slim shoppen, meer voordeel.
-  Updated: 2026-12-16T16:04:04Z
-  Total Products: 945
+  Updated: 2026-12-23T22:28:30Z
+  Total Products: 833
 - [Nieuw binnen](https://www.axiyon.nl/collections/nieuw-binnen): Ontdek de nieuwste producten bij Axiyon.nl. Elke dag nieuw binnen.
-  Updated: 2026-12-16T21:25:12Z
-  Total Products: 2328
+  Updated: 2026-12-23T23:45:48Z
+  Total Products: 2448
 - [Reistassen](https://www.axiyon.nl/collections/reistassen): Ontdek reistassen bij Axiyon. Bekijk de beschikbare uitvoeringen, vergelijk productspecificaties en kies wat bij jouw gebruik past.
-  Updated: 2026-11-23T00:04:29Z
-  Total Products: 2
+  Updated: 2026-12-22T17:57:22Z
+  Total Products: 41
 - [Tassen en reizen](https://www.axiyon.nl/collections/tassen-en-reizen)
   Updated: 2026-11-08T22:27:37Z
   Total Products: 0
 - [Kattenhuisjes](https://www.axiyon.nl/collections/kattenhuisjes): Ontdek kattenhuisjes met uitneembaar kussen, tentdak of krabdoek. Vergelijk uitvoeringen en afmetingen en kies een eigen plekje voor je kat.
-  Updated: 2026-12-01T08:21:42Z
+  Updated: 2026-12-22T07:43:53Z
   Total Products: 7
 - [Airco’s en ventilatoren](https://www.axiyon.nl/collections/airco-s-en-ventilatoren): Ontdek airco’s en ventilatoren bij Axiyon. Bekijk de beschikbare uitvoeringen, vergelijk productspecificaties en kies wat bij jouw gebruik past.
   Updated: 2026-11-30T17:43:43Z
   Total Products: 6
 - [Kachels en radiatoren](https://www.axiyon.nl/collections/kachels-en-radiatoren): Ontdek kachels en radiatoren bij Axiyon. Bekijk de beschikbare uitvoeringen, vergelijk productspecificaties en kies wat bij jouw gebruik past.
-  Updated: 2026-11-26T07:20:48Z
-  Total Products: 37
+  Updated: 2026-12-22T17:57:22Z
+  Total Products: 52
 - [Luchtbehandeling en filters](https://www.axiyon.nl/collections/luchtbehandeling-en-filters): Ontdek luchtbehandeling en filters bij Axiyon. Bekijk de beschikbare uitvoeringen, vergelijk productspecificaties en kies wat bij jouw gebruik past.
   Updated: 2026-12-16T04:58:55Z
   Total Products: 7
 - [Kindermeubels](https://www.axiyon.nl/collections/kindermeubels): Ontdek kindermeubels bij Axiyon. Bekijk de beschikbare uitvoeringen, vergelijk productspecificaties en kies wat bij jouw gebruik past.
-  Updated: 2026-11-30T10:16:27Z
-  Total Products: 70
+  Updated: 2026-12-21T22:16:28Z
+  Total Products: 75
 - [Keukentorens](https://www.axiyon.nl/collections/keukentorens): Ontdek keukentorens bij Axiyon. Bekijk de beschikbare uitvoeringen, vergelijk productspecificaties en kies wat bij jouw gebruik past.
   Updated: 2026-12-07T16:49:48Z
   Total Products: 15
@@ -2692,11 +2623,11 @@ Axiyon.nl is een Nederlandse webshop van Bazaarro.com, met producten voor wonen,
   Updated: 2026-12-13T11:06:52Z
   Total Products: 44
 - [Stoelen, banken en poefs](https://www.axiyon.nl/collections/stoelen-banken-en-poefs): Ontdek stoelen, banken en poefs bij Axiyon. Bekijk de beschikbare uitvoeringen, vergelijk productspecificaties en kies wat bij jouw gebruik past.
-  Updated: 2026-12-15T05:48:47Z
+  Updated: 2026-12-22T17:57:23Z
   Total Products: 40
 - [Tafels en bureaus](https://www.axiyon.nl/collections/tafels-en-bureaus): Ontdek tafels en bureaus bij Axiyon. Bekijk de beschikbare uitvoeringen, vergelijk productspecificaties en kies wat bij jouw gebruik past.
-  Updated: 2026-11-23T00:04:30Z
-  Total Products: 9
+  Updated: 2026-12-19T00:33:40Z
+  Total Products: 12
 - [Hanglampen](https://www.axiyon.nl/collections/hanglampen): Ontdek hanglampen bij Axiyon. Bekijk de beschikbare uitvoeringen, vergelijk productspecificaties en kies wat bij jouw gebruik past.
   Updated: 2026-11-23T00:04:30Z
   Total Products: 14
@@ -2706,12 +2637,12 @@ Axiyon.nl is een Nederlandse webshop van Bazaarro.com, met producten voor wonen,
 - [Plafondlampen en spots](https://www.axiyon.nl/collections/plafondlampen-en-spots): Ontdek plafondlampen en spots bij Axiyon. Bekijk de beschikbare uitvoeringen, vergelijk productspecificaties en kies wat bij jouw gebruik past.
   Updated: 2026-11-23T00:04:30Z
   Total Products: 28
-- [Woonaccessoires](https://www.axiyon.nl/collections/woonaccessoires): Ontdek woonaccessoires bij Axiyon. Bekijk de beschikbare uitvoeringen, vergelijk productspecificaties en kies wat bij jouw gebruik past.
-  Updated: 2026-12-16T15:44:25Z
+- [Woonaccessoires](https://www.axiyon.nl/collections/woonaccessoires): Breng sfeer in huis met oplaadbare waxinelichtjes en stompkaarsen van KENN GlowPro. Vergelijk kleuren en sets voor je eettafel, vensterbank of woonkamer.
+  Updated: 2026-12-22T17:57:43Z
   Total Products: 101
 - [Beddengoed en dekens](https://www.axiyon.nl/collections/beddengoed-en-dekens): Ontdek beddengoed en dekens bij Axiyon. Bekijk de beschikbare uitvoeringen, vergelijk productspecificaties en kies wat bij jouw gebruik past.
-  Updated: 2026-12-16T15:44:25Z
-  Total Products: 22
+  Updated: 2026-12-21T22:16:28Z
+  Total Products: 58
 - [Kussens en kussenhoezen](https://www.axiyon.nl/collections/kussens-en-kussenhoezen): Ontdek kussens en kussenhoezen bij Axiyon. Bekijk de beschikbare uitvoeringen, vergelijk productspecificaties en kies wat bij jouw gebruik past.
   Updated: 2026-12-13T11:06:52Z
   Total Products: 4
@@ -2719,22 +2650,22 @@ Axiyon.nl is een Nederlandse webshop van Bazaarro.com, met producten voor wonen,
   Updated: 2026-11-23T00:04:30Z
   Total Products: 2
 - [Keukenapparaten](https://www.axiyon.nl/collections/keukenapparaten): Ontdek keukenapparaten bij Axiyon. Bekijk de beschikbare uitvoeringen, vergelijk productspecificaties en kies wat bij jouw gebruik past.
-  Updated: 2026-12-09T22:59:46Z
+  Updated: 2026-12-21T22:16:26Z
   Total Products: 58
 - [Keukenmachines en horeca-apparaten](https://www.axiyon.nl/collections/keukenmachines-en-horeca-apparaten): Ontdek keukenmachines en horeca-apparaten bij Axiyon. Bekijk de beschikbare uitvoeringen, vergelijk productspecificaties en kies wat bij jouw gebruik past.
-  Updated: 2026-12-05T15:08:31Z
+  Updated: 2026-12-17T11:15:28Z
   Total Products: 10
 - [Koelkasten en vriezers](https://www.axiyon.nl/collections/koelkasten-en-vriezers): Ontdek koelkasten en vriezers bij Axiyon. Bekijk de beschikbare uitvoeringen, vergelijk productspecificaties en kies wat bij jouw gebruik past.
   Updated: 2026-12-05T15:13:15Z
   Total Products: 13
 - [Ovens en kookapparaten](https://www.axiyon.nl/collections/ovens-en-kookapparaten): Ontdek ovens en kookapparaten bij Axiyon. Bekijk de beschikbare uitvoeringen, vergelijk productspecificaties en kies wat bij jouw gebruik past.
-  Updated: 2026-11-29T01:38:47Z
+  Updated: 2026-12-21T22:16:23Z
   Total Products: 16
 - [Slowcookers en multicookers](https://www.axiyon.nl/collections/slowcookers-en-multicookers): Ontdek slowcookers en multicookers bij Axiyon. Bekijk de beschikbare uitvoeringen, vergelijk productspecificaties en kies wat bij jouw gebruik past.
-  Updated: 2026-12-09T22:59:56Z
+  Updated: 2026-12-21T22:16:27Z
   Total Products: 20
 - [Digitale en draadloze thermometers](https://www.axiyon.nl/collections/digitale-en-draadloze-thermometers): Ontdek digitale en draadloze thermometers bij Axiyon. Bekijk de beschikbare uitvoeringen, vergelijk productspecificaties en kies wat bij jouw gebruik past.
-  Updated: 2026-12-12T22:39:07Z
+  Updated: 2026-12-22T12:41:54Z
   Total Products: 30
 - [Koffie en thee](https://www.axiyon.nl/collections/koffie-en-thee): Ontdek koffie en thee bij Axiyon. Bekijk de beschikbare uitvoeringen, vergelijk productspecificaties en kies wat bij jouw gebruik past.
   Updated: 2026-12-08T14:23:50Z
@@ -2749,10 +2680,10 @@ Axiyon.nl is een Nederlandse webshop van Bazaarro.com, met producten voor wonen,
   Updated: 2026-12-07T16:49:46Z
   Total Products: 9
 - [Koken en bakken](https://www.axiyon.nl/collections/koken-en-bakken): Ontdek koken en bakken bij Axiyon. Bekijk de beschikbare uitvoeringen, vergelijk productspecificaties en kies wat bij jouw gebruik past.
-  Updated: 2026-12-12T22:36:51Z
+  Updated: 2026-12-17T19:48:11Z
   Total Products: 47
 - [Keukengerei en messen](https://www.axiyon.nl/collections/keukengerei-en-messen): Ontdek keukengerei en messen bij Axiyon. Bekijk de beschikbare uitvoeringen, vergelijk productspecificaties en kies wat bij jouw gebruik past.
-  Updated: 2026-12-11T04:40:37Z
+  Updated: 2026-12-22T12:46:37Z
   Total Products: 39
 - [Levensmiddelen](https://www.axiyon.nl/collections/levensmiddelen): Ontdek levensmiddelen bij Axiyon. Bekijk de beschikbare uitvoeringen, vergelijk productspecificaties en kies wat bij jouw gebruik past.
   Updated: 2026-11-23T00:04:31Z
@@ -2761,14 +2692,14 @@ Axiyon.nl is een Nederlandse webshop van Bazaarro.com, met producten voor wonen,
   Updated: 2026-12-09T22:59:58Z
   Total Products: 17
 - [Peper- en zoutmolens](https://www.axiyon.nl/collections/peper-en-zoutmolens): Ontdek peper- en zoutmolens bij Axiyon. Bekijk de beschikbare uitvoeringen, vergelijk productspecificaties en kies wat bij jouw gebruik past.
-  Updated: 2026-12-12T22:36:51Z
+  Updated: 2026-12-17T19:48:11Z
   Total Products: 10
 - [Opbergen en huishouden](https://www.axiyon.nl/collections/opbergen-en-huishouden): Ontdek opbergen en huishouden bij Axiyon. Bekijk de beschikbare uitvoeringen, vergelijk productspecificaties en kies wat bij jouw gebruik past.
-  Updated: 2026-12-16T15:44:26Z
+  Updated: 2026-12-22T10:51:15Z
   Total Products: 98
 - [Badkameraccessoires](https://www.axiyon.nl/collections/badkameraccessoires): Ontdek badkameraccessoires bij Axiyon. Bekijk de beschikbare uitvoeringen, vergelijk productspecificaties en kies wat bij jouw gebruik past.
-  Updated: 2026-12-07T16:49:49Z
-  Total Products: 14
+  Updated: 2026-12-22T10:49:27Z
+  Total Products: 16
 - [Kranen en waterfilters](https://www.axiyon.nl/collections/kranen-en-waterfilters): Ontdek kranen en waterfilters bij Axiyon. Bekijk de beschikbare uitvoeringen, vergelijk productspecificaties en kies wat bij jouw gebruik past.
   Updated: 2026-12-16T04:51:36Z
   Total Products: 27
@@ -2776,10 +2707,10 @@ Axiyon.nl is een Nederlandse webshop van Bazaarro.com, met producten voor wonen,
   Updated: 2026-12-16T15:44:26Z
   Total Products: 44
 - [Schoonmaak en afvalbakken](https://www.axiyon.nl/collections/schoonmaak-en-afvalbakken): Ontdek schoonmaak en afvalbakken bij Axiyon. Bekijk de beschikbare uitvoeringen, vergelijk productspecificaties en kies wat bij jouw gebruik past.
-  Updated: 2026-12-09T22:34:40Z
+  Updated: 2026-12-22T10:51:15Z
   Total Products: 46
-- [Toiletbrillen](https://www.axiyon.nl/collections/toiletbrillen): Ontdek toiletbrillen bij Axiyon. Bekijk de beschikbare uitvoeringen, vergelijk productspecificaties en kies wat bij jouw gebruik past.
-  Updated: 2026-12-15T03:59:37Z
+- [Toiletbrillen](https://www.axiyon.nl/collections/toiletbrillen): Vergelijk softclose-toiletbrillen van MDF en duroplast. Kies een model met print, een afneembare zitting of een magnetisch kinderzitje.
+  Updated: 2026-12-20T00:21:47Z
   Total Products: 6
 - [Tafelen en serveren](https://www.axiyon.nl/collections/tafelen-en-serveren): Ontdek tafelen en serveren bij Axiyon. Bekijk de beschikbare uitvoeringen, vergelijk productspecificaties en kies wat bij jouw gebruik past.
   Updated: 2026-12-15T13:19:48Z
@@ -2791,29 +2722,29 @@ Axiyon.nl is een Nederlandse webshop van Bazaarro.com, met producten voor wonen,
   Updated: 2026-11-24T23:49:02Z
   Total Products: 23
 - [Drinkflessen en drinkbekers](https://www.axiyon.nl/collections/drinkflessen-en-drinkbekers): Ontdek drinkflessen en drinkbekers bij Axiyon. Bekijk de beschikbare uitvoeringen, vergelijk productspecificaties en kies wat bij jouw gebruik past.
-  Updated: 2026-12-12T22:38:33Z
-  Total Products: 14
+  Updated: 2026-12-19T00:42:58Z
+  Total Products: 15
 - [Drinkglazen](https://www.axiyon.nl/collections/drinkglazen): Ontdek drinkglazen bij Axiyon. Bekijk de beschikbare uitvoeringen, vergelijk productspecificaties en kies wat bij jouw gebruik past.
   Updated: 2026-12-05T15:08:57Z
   Total Products: 20
 - [Kofferorganizers en hoezen](https://www.axiyon.nl/collections/kofferorganizers-en-hoezen): Bekijk kofferorganizers en hoezen voor overzichtelijk inpakken en het beschermen van bagage. Vergelijk formaten en uitvoeringen bij Axiyon.nl.
-  Updated: 2026-12-01T06:20:25Z
+  Updated: 2026-12-22T15:20:35Z
   Total Products: 2
 - [Vacuüm reiszakken](https://www.axiyon.nl/collections/vacuum-reiszakken): Ontdek vacuüm reiszakken om kleding compact mee te nemen op reis. Vergelijk formaten, sluitingen en uitvoeringen in het assortiment van Axiyon.nl.
-  Updated: 2026-12-11T08:21:16Z
+  Updated: 2026-12-22T17:57:24Z
   Total Products: 7
 - [Crossbodytassen](https://www.axiyon.nl/collections/crossbodytassen): Ontdek crossbodytassen bij Axiyon. Bekijk de beschikbare uitvoeringen, vergelijk productspecificaties en kies wat bij jouw gebruik past.
   Updated: 2026-11-26T00:28:36Z
   Total Products: 8
 - [Handtassen en clutches](https://www.axiyon.nl/collections/handtassen-en-clutches): Ontdek handtassen en clutches bij Axiyon. Bekijk de beschikbare uitvoeringen, vergelijk productspecificaties en kies wat bij jouw gebruik past.
-  Updated: 2026-11-23T00:04:32Z
-  Total Products: 6
+  Updated: 2026-12-21T22:10:14Z
+  Total Products: 15
 - [Shoppers](https://www.axiyon.nl/collections/shoppers): Ontdek shoppers bij Axiyon. Bekijk de beschikbare uitvoeringen, vergelijk productspecificaties en kies wat bij jouw gebruik past.
   Updated: 2026-11-27T01:54:13Z
   Total Products: 20
 - [Haarverzorging en styling](https://www.axiyon.nl/collections/haarverzorging-en-styling): Ontdek haarverzorging en haarstyling bij Axiyon.nl. Bekijk krultangen, stijltangen, stijlborstels en stylingaccessoires en vergelijk de uitvoeringen.
-  Updated: 2026-12-16T13:21:48Z
-  Total Products: 41
+  Updated: 2026-12-20T01:02:54Z
+  Total Products: 44
 - [Borstels en kammen](https://www.axiyon.nl/collections/borstels-en-kammen): Ontdek borstels en kammen bij Axiyon. Bekijk de beschikbare uitvoeringen, vergelijk productspecificaties en kies wat bij jouw gebruik past.
   Updated: 2026-11-24T23:48:17Z
   Total Products: 8
@@ -2833,14 +2764,14 @@ Axiyon.nl is een Nederlandse webshop van Bazaarro.com, met producten voor wonen,
   Updated: 2026-11-23T00:04:32Z
   Total Products: 7
 - [Huid en lichaam](https://www.axiyon.nl/collections/huid-en-lichaam): Ontdek huid en lichaam bij Axiyon. Bekijk de beschikbare uitvoeringen, vergelijk productspecificaties en kies wat bij jouw gebruik past.
-  Updated: 2026-12-16T15:53:07Z
+  Updated: 2026-12-22T10:49:47Z
   Total Products: 61
 - [Gezichtsverzorging](https://www.axiyon.nl/collections/gezichtsverzorging): Ontdek gezichtsverzorging bij Axiyon. Bekijk de beschikbare uitvoeringen, vergelijk productspecificaties en kies wat bij jouw gebruik past.
-  Updated: 2026-12-11T15:57:05Z
-  Total Products: 11
-- [Lichaamsverzorging](https://www.axiyon.nl/collections/huid-en-lichaam-lichaamsverzorging): Ontdek lichaamsverzorging bij Axiyon. Bekijk de beschikbare uitvoeringen, vergelijk productspecificaties en kies wat bij jouw gebruik past.
-  Updated: 2026-12-16T15:52:35Z
-  Total Products: 26
+  Updated: 2026-12-22T10:49:37Z
+  Total Products: 14
+- [Lichaamsverzorging](https://www.axiyon.nl/collections/huid-en-lichaam-lichaamsverzorging): Ontdek handzeep en vaste zeep van Leeff. Kies uit geuren als vijg, komkommer en granaatappel of bekijk de navullingen voor je zeepdispenser.
+  Updated: 2026-12-22T10:49:47Z
+  Total Products: 28
 - [Verzorgingsaccessoires](https://www.axiyon.nl/collections/verzorgingsaccessoires): Ontdek verzorgingsaccessoires bij Axiyon. Bekijk de beschikbare uitvoeringen, vergelijk productspecificaties en kies wat bij jouw gebruik past.
   Updated: 2026-12-03T00:22:44Z
   Total Products: 8
@@ -2851,19 +2782,19 @@ Axiyon.nl is een Nederlandse webshop van Bazaarro.com, met producten voor wonen,
   Updated: 2026-11-26T07:21:42Z
   Total Products: 5
 - [Scheerapparaten en tondeuses](https://www.axiyon.nl/collections/scheerapparaten-en-tondeuses): Ontdek scheerapparaten en tondeuses bij Axiyon. Bekijk de beschikbare uitvoeringen, vergelijk productspecificaties en kies wat bij jouw gebruik past.
-  Updated: 2026-12-15T19:21:33Z
+  Updated: 2026-12-21T17:44:35Z
   Total Products: 19
 - [Zelf verzorging maken](https://www.axiyon.nl/collections/zelf-verzorging-maken): Ontdek zelf verzorging maken bij Axiyon. Bekijk de beschikbare uitvoeringen, vergelijk productspecificaties en kies wat bij jouw gebruik past.
-  Updated: 2026-12-16T15:53:04Z
+  Updated: 2026-12-22T10:51:11Z
   Total Products: 93
 - [Etherische oliën](https://www.axiyon.nl/collections/etherische-olien): Ontdek etherische oliën bij Axiyon. Bekijk de beschikbare uitvoeringen, vergelijk productspecificaties en kies wat bij jouw gebruik past.
   Updated: 2026-12-16T15:52:16Z
   Total Products: 22
 - [Ingrediënten en grondstoffen](https://www.axiyon.nl/collections/ingredienten-en-grondstoffen): Ontdek ingrediënten en grondstoffen bij Axiyon. Bekijk de beschikbare uitvoeringen, vergelijk productspecificaties en kies wat bij jouw gebruik past.
-  Updated: 2026-12-16T15:53:04Z
+  Updated: 2026-12-22T10:51:11Z
   Total Products: 66
 - [Potjes en flesjes](https://www.axiyon.nl/collections/potjes-en-flesjes): Ontdek potjes en flesjes bij Axiyon. Bekijk de beschikbare uitvoeringen, vergelijk productspecificaties en kies wat bij jouw gebruik past.
-  Updated: 2026-11-30T05:45:28Z
+  Updated: 2026-12-22T10:49:58Z
   Total Products: 11
 - [Hamers en beitels](https://www.axiyon.nl/collections/hamers-en-beitels): Ontdek hamers en beitels bij Axiyon. Bekijk de beschikbare uitvoeringen, vergelijk productspecificaties en kies wat bij jouw gebruik past.
   Updated: 2026-11-23T00:04:33Z
@@ -2923,19 +2854,19 @@ Axiyon.nl is een Nederlandse webshop van Bazaarro.com, met producten voor wonen,
   Updated: 2026-11-23T00:04:34Z
   Total Products: 4
 - [Terras en tuinmeubels](https://www.axiyon.nl/collections/terras-en-tuinmeubels): Ontdek terras en tuinmeubels bij Axiyon. Bekijk de beschikbare uitvoeringen, vergelijk productspecificaties en kies wat bij jouw gebruik past.
-  Updated: 2026-11-23T00:04:34Z
-  Total Products: 2
+  Updated: 2026-12-20T18:18:17Z
+  Total Products: 4
 - [Tuinonderhoud](https://www.axiyon.nl/collections/tuinonderhoud): Ontdek tuinonderhoud bij Axiyon. Bekijk de beschikbare uitvoeringen, vergelijk productspecificaties en kies wat bij jouw gebruik past.
   Updated: 2026-12-09T22:34:27Z
   Total Products: 6
 - [Tuingereedschap](https://www.axiyon.nl/collections/tuingereedschap): Ontdek tuingereedschap bij Axiyon. Bekijk de beschikbare uitvoeringen, vergelijk productspecificaties en kies wat bij jouw gebruik past.
-  Updated: 2026-12-07T16:49:48Z
-  Total Products: 3
+  Updated: 2026-12-17T10:58:23Z
+  Total Products: 4
 - [Halsbanden en training](https://www.axiyon.nl/collections/halsbanden-en-training): Ontdek halsbanden en training bij Axiyon. Bekijk de beschikbare uitvoeringen, vergelijk productspecificaties en kies wat bij jouw gebruik past.
   Updated: 2026-12-13T08:18:06Z
   Total Products: 3
 - [Hondenbuggy’s en vervoer](https://www.axiyon.nl/collections/hondenbuggy-s-en-vervoer): Ontdek hondenbuggy’s en vervoer bij Axiyon. Bekijk de beschikbare uitvoeringen, vergelijk productspecificaties en kies wat bij jouw gebruik past.
-  Updated: 2026-12-01T08:00:09Z
+  Updated: 2026-12-22T17:57:23Z
   Total Products: 17
 - [Hondenvoer en snacks](https://www.axiyon.nl/collections/hondenvoer-en-snacks): Ontdek hondenvoer en snacks bij Axiyon. Bekijk de beschikbare uitvoeringen, vergelijk productspecificaties en kies wat bij jouw gebruik past.
   Updated: 2026-11-23T00:04:34Z
@@ -2953,7 +2884,7 @@ Axiyon.nl is een Nederlandse webshop van Bazaarro.com, met producten voor wonen,
   Updated: 2026-12-04T09:54:34Z
   Total Products: 10
 - [Fietsen en fietsaccessoires](https://www.axiyon.nl/collections/fietsen-en-fietsaccessoires): Ontdek fietsen en fietsaccessoires bij Axiyon. Bekijk de beschikbare uitvoeringen, vergelijk productspecificaties en kies wat bij jouw gebruik past.
-  Updated: 2026-12-08T15:09:17Z
+  Updated: 2026-12-21T12:41:57Z
   Total Products: 48
 - [Fietshelmen](https://www.axiyon.nl/collections/fietshelmen): Ontdek fietshelmen bij Axiyon. Bekijk de beschikbare uitvoeringen, vergelijk productspecificaties en kies wat bij jouw gebruik past.
   Updated: 2026-11-27T12:29:35Z
@@ -2965,16 +2896,16 @@ Axiyon.nl is een Nederlandse webshop van Bazaarro.com, met producten voor wonen,
   Updated: 2026-12-08T15:09:10Z
   Total Products: 3
 - [Paardensport](https://www.axiyon.nl/collections/paardensport): Ontdek paardensport bij Axiyon. Bekijk de beschikbare uitvoeringen, vergelijk productspecificaties en kies wat bij jouw gebruik past.
-  Updated: 2026-11-29T13:13:47Z
+  Updated: 2026-12-23T11:09:27Z
   Total Products: 31
 - [Frontriemen](https://www.axiyon.nl/collections/frontriemen): Ontdek frontriemen bij Axiyon. Bekijk de beschikbare uitvoeringen, vergelijk productspecificaties en kies wat bij jouw gebruik past.
   Updated: 2026-11-23T00:04:35Z
   Total Products: 20
 - [Onderdelen voor paardrijhelmen](https://www.axiyon.nl/collections/onderdelen-voor-paardrijhelmen): Ontdek onderdelen voor paardrijhelmen bij Axiyon. Bekijk de beschikbare uitvoeringen, vergelijk productspecificaties en kies wat bij jouw gebruik past.
-  Updated: 2026-11-29T13:13:47Z
+  Updated: 2026-12-23T11:09:27Z
   Total Products: 11
 - [Sport en fitness](https://www.axiyon.nl/collections/sport-en-fitness): Ontdek sport en fitness bij Axiyon. Bekijk de beschikbare uitvoeringen, vergelijk productspecificaties en kies wat bij jouw gebruik past.
-  Updated: 2026-12-12T22:36:53Z
+  Updated: 2026-12-21T08:19:25Z
   Total Products: 31
 - [Creatine en pre-workout](https://www.axiyon.nl/collections/creatine-en-pre-workout): Ontdek creatine en pre-workout bij Axiyon. Bekijk de beschikbare uitvoeringen, vergelijk productspecificaties en kies wat bij jouw gebruik past.
   Updated: 2026-12-12T22:36:50Z
@@ -2986,7 +2917,7 @@ Axiyon.nl is een Nederlandse webshop van Bazaarro.com, met producten voor wonen,
   Updated: 2026-11-26T07:22:37Z
   Total Products: 6
 - [Vitaminen en supplementen](https://www.axiyon.nl/collections/vitaminen-en-supplementen): Ontdek vitaminen en supplementen bij Axiyon. Bekijk de beschikbare uitvoeringen, vergelijk productspecificaties en kies wat bij jouw gebruik past.
-  Updated: 2026-12-12T22:36:53Z
+  Updated: 2026-12-21T08:19:25Z
   Total Products: 25
 - [Skibrillen en lenzen](https://www.axiyon.nl/collections/skibrillen-en-lenzen): Ontdek skibrillen en lenzen bij Axiyon. Bekijk de beschikbare uitvoeringen, vergelijk productspecificaties en kies wat bij jouw gebruik past.
   Updated: 2026-11-23T00:04:35Z
@@ -3001,28 +2932,28 @@ Axiyon.nl is een Nederlandse webshop van Bazaarro.com, met producten voor wonen,
   Updated: 2026-11-23T00:04:36Z
   Total Products: 2
 - [Modeaccessoires](https://www.axiyon.nl/collections/modeaccessoires): Ontdek modeaccessoires bij Axiyon. Bekijk de beschikbare uitvoeringen, vergelijk productspecificaties en kies wat bij jouw gebruik past.
-  Updated: 2026-12-15T15:02:58Z
+  Updated: 2026-12-23T10:36:17Z
   Total Products: 21
 - [Haaraccessoires](https://www.axiyon.nl/collections/haaraccessoires): Ontdek haaraccessoires bij Axiyon. Bekijk de beschikbare uitvoeringen, vergelijk productspecificaties en kies wat bij jouw gebruik past.
-  Updated: 2026-12-15T15:02:58Z
+  Updated: 2026-12-23T10:36:17Z
   Total Products: 10
 - [Hoeden](https://www.axiyon.nl/collections/hoeden): Ontdek hoeden bij Axiyon. Bekijk de beschikbare uitvoeringen, vergelijk productspecificaties en kies wat bij jouw gebruik past.
   Updated: 2026-11-23T00:04:36Z
   Total Products: 3
 - [Armbanden](https://www.axiyon.nl/collections/armbanden): Ontdek armbanden bij Axiyon. Bekijk de beschikbare uitvoeringen, vergelijk productspecificaties en kies wat bij jouw gebruik past.
-  Updated: 2026-12-04T20:33:01Z
+  Updated: 2026-12-22T17:57:23Z
   Total Products: 23
 - [Kettingen en hangers](https://www.axiyon.nl/collections/kettingen-en-hangers): Ontdek kettingen en hangers bij Axiyon. Bekijk de beschikbare uitvoeringen, vergelijk productspecificaties en kies wat bij jouw gebruik past.
-  Updated: 2026-12-04T20:32:36Z
+  Updated: 2026-12-18T12:44:21Z
   Total Products: 41
 - [Ringen](https://www.axiyon.nl/collections/ringen): Ontdek ringen bij Axiyon. Bekijk de beschikbare uitvoeringen, vergelijk productspecificaties en kies wat bij jouw gebruik past.
-  Updated: 2026-11-23T00:04:36Z
+  Updated: 2026-12-22T17:57:24Z
   Total Products: 9
 - [Sieradensets](https://www.axiyon.nl/collections/sieradensets): Ontdek sieradensets bij Axiyon. Bekijk de beschikbare uitvoeringen, vergelijk productspecificaties en kies wat bij jouw gebruik past.
   Updated: 2026-11-23T00:04:36Z
   Total Products: 1
 - [Computers en accessoires](https://www.axiyon.nl/collections/computers-en-accessoires): Ontdek computers en accessoires bij Axiyon. Bekijk de beschikbare uitvoeringen, vergelijk productspecificaties en kies wat bij jouw gebruik past.
-  Updated: 2026-12-15T21:24:33Z
+  Updated: 2026-12-22T15:26:05Z
   Total Products: 71
 - [3D-printaccessoires](https://www.axiyon.nl/collections/3d-printaccessoires): Ontdek 3d-printaccessoires bij Axiyon. Bekijk de beschikbare uitvoeringen, vergelijk productspecificaties en kies wat bij jouw gebruik past.
   Updated: 2026-11-23T00:04:36Z
@@ -3031,7 +2962,7 @@ Axiyon.nl is een Nederlandse webshop van Bazaarro.com, met producten voor wonen,
   Updated: 2026-11-23T00:04:36Z
   Total Products: 56
 - [Toetsenborden en muizen](https://www.axiyon.nl/collections/toetsenborden-en-muizen): Ontdek toetsenborden en muizen bij Axiyon. Bekijk de beschikbare uitvoeringen, vergelijk productspecificaties en kies wat bij jouw gebruik past.
-  Updated: 2026-12-01T06:20:21Z
+  Updated: 2026-12-22T15:26:05Z
   Total Products: 4
 - [Mobiel en audio](https://www.axiyon.nl/collections/mobiel-en-audio): Ontdek mobiel en audio bij Axiyon. Bekijk de beschikbare uitvoeringen, vergelijk productspecificaties en kies wat bij jouw gebruik past.
   Updated: 2026-12-14T11:42:18Z
@@ -3046,14 +2977,14 @@ Axiyon.nl is een Nederlandse webshop van Bazaarro.com, met producten voor wonen,
   Updated: 2026-11-23T00:04:36Z
   Total Products: 2
 - [StoreRank.ai All Products](https://www.axiyon.nl/collections/storerank-ai-all-products)
-  Updated: 2026-12-16T21:30:23Z
-  Total Products: 2702
+  Updated: 2026-12-23T23:45:48Z
+  Total Products: 2907
 - [Axiyon Bundel Deals](https://www.axiyon.nl/collections/axiyon-bundel-deals): Ontdek voordeelbundels voor huis, keuken en organiseren. Aanbiedingen worden pas geactiveerd na controle.
   Updated: 2026-12-16T13:33:12Z
   Total Products: 1
 - [Keuken en huishouden](https://www.axiyon.nl/collections/keuken-en-huishouden)
-  Updated: 2026-12-10T18:04:49Z
-  Total Products: 8
+  Updated: 2026-12-17T10:58:21Z
+  Total Products: 10
 - [Keuken Opslaag](https://www.axiyon.nl/collections/keuken-opslaag)
   Updated: 2026-12-10T18:04:49Z
   Total Products: 5
@@ -3067,8 +2998,8 @@ Axiyon.nl is een Nederlandse webshop van Bazaarro.com, met producten voor wonen,
   Updated: 2026-11-27T18:25:41Z
   Total Products: 1
 - [Dieren Benodigheden](https://www.axiyon.nl/collections/dieren-benodigheden)
-  Updated: 2026-11-22T00:48:51Z
-  Total Products: 1
+  Updated: 2026-12-17T10:58:06Z
+  Total Products: 2
 - [Notitieboeken en kantoor](https://www.axiyon.nl/collections/notitieboeken-en-kantoor): Notitieboeken en schrijfwaren voor thuis, op kantoor en onderweg.
   Updated: 2026-12-15T13:19:49Z
   Total Products: 5
@@ -3082,20 +3013,26 @@ Axiyon.nl is een Nederlandse webshop van Bazaarro.com, met producten voor wonen,
   Updated: 2026-11-29T01:38:50Z
   Total Products: 7
 - [Strijken en kledingverzorging](https://www.axiyon.nl/collections/strijken-en-kledingverzorging): Stoomgeneratoren en hulpmiddelen voor de verzorging van je kleding.
-  Updated: 2026-12-09T22:34:44Z
-  Total Products: 2
+  Updated: 2026-12-21T00:04:26Z
+  Total Products: 3
 - [Bedden en bedaccessoires](https://www.axiyon.nl/collections/bedden-en-bedaccessoires): Bedaccessoires voor de kinderkamer. Controleer bij elk artikel de afmetingen en geschiktheid voor jouw bed.
-  Updated: 2026-11-26T07:28:35Z
-  Total Products: 1
+  Updated: 2026-12-21T22:16:28Z
+  Total Products: 21
 - [Benodigdheden voor zelfgemaakte verzorging](https://www.axiyon.nl/collections/benodigdheden-voor-zelfgemaakte-verzorging): Hulpmiddelen voor het zelf maken van verzorgingsproducten, zoals thermometers en smeltpannen.
-  Updated: 2026-11-30T05:45:24Z
+  Updated: 2026-12-22T10:49:52Z
   Total Products: 3
 - [Picknickaccessoires](https://www.axiyon.nl/collections/picknickaccessoires): Handige accessoires om buiten te eten en drinken.
   Updated: 2026-12-15T13:19:48Z
   Total Products: 1
 - [Amazon-selectie](https://www.axiyon.nl/collections/amazon-selectie): Bekijk onze selectie Amazon-producten voor huis, dier en klussen. Je bestelt en betaalt direct via Amazon.nl.
-  Updated: 2026-12-16T13:33:12Z
-  Total Products: 411
+  Updated: 2026-12-22T13:07:56Z
+  Total Products: 478
+- [Heaters](https://www.axiyon.nl/collections/heaters): Bekijk onze Amazon-selectie heaters en kachels voor binnen en buiten. Vergelijk uitvoeringen en controleer prijs en beschikbaarheid bij Amazon.
+  Updated: 2026-12-21T22:16:28Z
+  Total Products: 46
+- [Collective – gratis verzending EU](https://www.axiyon.nl/collections/collective-gratis-verzending-eu): Producten van partners die binnen de Europese Unie zonder verzendkosten worden bezorgd.
+  Updated: 2026-12-18T00:47:01Z
+  Total Products: 0
 
 ## Blogs
 
@@ -3193,6 +3130,21 @@ Axiyon.nl is een Nederlandse webshop van Bazaarro.com, met producten voor wonen,
   - [Ontdek de Unieke Esthetiek van de Sassi Stones van Piero Gilardi](https://www.axiyon.nl/blogs/nieuws/ontdek-de-unieke-esthetiek-van-de-sassi-stones-van-piero-gilardi): Ontdek de Unieke Esthetiek van de Sassi Stones van Piero Gilardi
     Updated: 2026-12-14T12:03:18Z
     Author: Axiyon.NL
+  - [Wijnstopper of vacuümpomp voor een geopende fles wijn?](https://www.axiyon.nl/blogs/nieuws/wijnstopper-of-vacuumpomp)
+    Updated: 2026-12-20T08:58:43Z
+    Author: Axiyon.nl
+  - [De Veelzijdigheid en Stijl van de Glazen Pot Bruin Met Dop](https://www.axiyon.nl/blogs/nieuws/de-veelzijdigheid-en-stijl-van-de-glazen-pot-bruin-met-dop): De Veelzijdigheid en Stijl van de Glazen Pot Bruin Met Dop
+    Updated: 2026-12-17T12:00:33Z
+    Author: Axiyon.NL
+  - [Welke weekendtas heb je nodig voor twee nachten? Paklijst voor een weekend weg](https://www.axiyon.nl/blogs/nieuws/weekendtas-kiezen-paklijst-twee-nachten)
+    Updated: 2026-12-17T14:45:34Z
+    Author: Axiyon.nl
+  - [Waarom de Leganza Coloring Conditioner de Beste Keuze is voor Jouw Haarverzorging zonder Ammoniak](https://www.axiyon.nl/blogs/nieuws/waarom-de-leganza-coloring-conditioner-de-beste-keuze-is-voor-jouw-haarverzorging-zonder-ammoniak): Waarom de Leganza Coloring Conditioner de Beste Keuze is voor Jouw Haarverzorging zonder Ammoniak
+    Updated: 2026-12-19T12:00:48Z
+    Author: Axiyon.NL
+  - [De Functionele Schoonheid van de Bruine Glazen Pot met Dop](https://www.axiyon.nl/blogs/nieuws/de-functionele-schoonheid-van-de-bruine-glazen-pot-met-dop): De Functionele Schoonheid van de Bruine Glazen Pot met Dop
+    Updated: 2026-12-21T12:03:41Z
+    Author: Axiyon.NL
 
 ## Store Pages
 
@@ -3230,7 +3182,7 @@ Axiyon.nl is een Nederlandse webshop van Bazaarro.com, met producten voor wonen,
 ## Policies
 
 - [Privacy Policy](https://www.axiyon.nl/policies/privacy-policy)
-  Updated: 2026-12-14T21:48:35Z
+  Updated: 2026-12-22T17:50:30Z
 - [Shipping Policy](https://www.axiyon.nl/policies/shipping-policy)
   Updated: 2026-12-10T23:22:59Z
 - [Refund Policy](https://www.axiyon.nl/policies/refund-policy)
