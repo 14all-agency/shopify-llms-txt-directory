@@ -6,134 +6,134 @@
 - Timezone: America/Chicago
 - Created At: 2025-01-22T18:22:53Z
 - Contact Email: support@merchmadeeasy.com
-- Updated At: 2026-12-16T01:12:18.803Z
+- Updated At: 2026-12-24T01:24:39.951Z
 
 ## Products
 
 - [Wannabe Cowboy Hat | Zach John King Official Merch Store](https://zachjohnking.shop/products/wannabe-cowboy-hat): Embroidered "Wannabe Cowboy" hat. 5-Panel stone washed canvas hat with adjustable plastic snap closure.
-  Updated: 2026-12-14T11:41:54Z
+  Updated: 2026-12-23T19:02:07Z
   Vendor: Zach John King
   Product Type: Accessories
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0732/7999/6130/files/ZJKWANNABECOWBOYHAT.png?v=1781798166
   Price: $30.00 USD
 - [Wannabe Cowboy Horse Tee | Zach John King Official Merch Store](https://zachjohnking.shop/products/wannabe-cowboy-tee): Wannabe Cowboy Horse Tee in natural with front and back print. 100% cotton
-  Updated: 2026-12-15T22:41:07Z
+  Updated: 2026-12-21T15:17:01Z
   Vendor: Zach John King
   Product Type: Apparel
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0732/7999/6130/files/ZJKHORSETEE-5.png?v=1781798494
   - [S](https://zachjohnking.shop/products/wannabe-cowboy-tee?variant=46407862419682)
     Availability: Not Available
-    Price: $35.00 USD
+    Price: $20.26 USD
   - [M](https://zachjohnking.shop/products/wannabe-cowboy-tee?variant=46407862452450)
     Availability: Not Available
-    Price: $35.00 USD
+    Price: $20.26 USD
   - [L](https://zachjohnking.shop/products/wannabe-cowboy-tee?variant=46407862485218)
     Availability: Not Available
-    Price: $35.00 USD
+    Price: $20.26 USD
   - [XL](https://zachjohnking.shop/products/wannabe-cowboy-tee?variant=46407862517986)
-    Availability: Available
-    Price: $35.00 USD
+    Availability: Not Available
+    Price: $20.26 USD
   - [2XL](https://zachjohnking.shop/products/wannabe-cowboy-tee?variant=46407862550754)
     Availability: Available
-    Price: $35.00 USD
+    Price: $20.26 USD
 - [Portrait Tee](https://zachjohnking.shop/products/zjk-portrait-tee): ZJK Portrait Tee in black with front print only. 100% cotton
-  Updated: 2026-12-14T00:37:27Z
+  Updated: 2026-12-22T05:11:01Z
   Vendor: Zach John King
   Product Type: Apparel
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0732/7999/6130/files/ZJKPORTRAITTEE.png?v=1781798628
   - [S](https://zachjohnking.shop/products/zjk-portrait-tee?variant=46583943069922)
     Availability: Available
-    Price: $35.00 USD
+    Price: $20.26 USD
   - [M](https://zachjohnking.shop/products/zjk-portrait-tee?variant=46583943102690)
     Availability: Available
-    Price: $35.00 USD
+    Price: $20.26 USD
   - [L](https://zachjohnking.shop/products/zjk-portrait-tee?variant=46583943135458)
     Availability: Available
-    Price: $35.00 USD
+    Price: $20.26 USD
   - [XL](https://zachjohnking.shop/products/zjk-portrait-tee?variant=46583943168226)
     Availability: Available
-    Price: $35.00 USD
+    Price: $20.26 USD
   - [2XL](https://zachjohnking.shop/products/zjk-portrait-tee?variant=46583943200994)
     Availability: Available
-    Price: $35.00 USD
+    Price: $20.26 USD
   - [3XL](https://zachjohnking.shop/products/zjk-portrait-tee?variant=47194088767714)
     Availability: Available
-    Price: $35.00 USD
+    Price: $20.26 USD
 - [Slow Down Realtree Camo Tee](https://zachjohnking.shop/products/slow-down-camo-tee-1): Slow Down Realtree Camo Tee with front and back print. Camo blank + print may vary.
-  Updated: 2026-12-14T16:11:30Z
+  Updated: 2026-12-22T15:15:27Z
   Vendor: Zach John King
   Product Type: Apparel
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0732/7999/6130/files/ZJKCAMOTEE.png?v=1781799146
   - [S](https://zachjohnking.shop/products/slow-down-camo-tee-1?variant=46972259926242)
     Availability: Available
-    Price: $40.00 USD
+    Price: $20.26 USD
   - [M](https://zachjohnking.shop/products/slow-down-camo-tee-1?variant=46972259959010)
     Availability: Available
-    Price: $40.00 USD
+    Price: $20.26 USD
   - [L](https://zachjohnking.shop/products/slow-down-camo-tee-1?variant=46972259991778)
     Availability: Available
-    Price: $40.00 USD
+    Price: $20.26 USD
   - [XL](https://zachjohnking.shop/products/slow-down-camo-tee-1?variant=46972260024546)
     Availability: Available
-    Price: $40.00 USD
+    Price: $20.26 USD
   - [2XL](https://zachjohnking.shop/products/slow-down-camo-tee-1?variant=46972260057314)
     Availability: Available
-    Price: $40.00 USD
+    Price: $20.26 USD
 - [Photo Tour Tee](https://zachjohnking.shop/products/photo-tour-tee): ZJK Photo Tour Tee in white with front and back print. 100% Cotton
-  Updated: 2026-12-14T20:13:42Z
+  Updated: 2026-12-22T03:20:54Z
   Vendor: Zach John King
   Product Type: Apparel
   Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0732/7999/6130/files/ZJKPHOTOTOURTEE-4.png?v=1781798342
+  Image: https://cdn.shopify.com/s/files/1/0732/7999/6130/files/ZJKPHOTOTOURTEE-3.png?v=1781798342
   - [S](https://zachjohnking.shop/products/photo-tour-tee?variant=47384221319394)
     Availability: Not Available
-    Price: $35.00 USD
+    Price: $20.26 USD
   - [M](https://zachjohnking.shop/products/photo-tour-tee?variant=47384221352162)
     Availability: Available
-    Price: $35.00 USD
+    Price: $20.26 USD
   - [L](https://zachjohnking.shop/products/photo-tour-tee?variant=47384221384930)
     Availability: Available
-    Price: $35.00 USD
+    Price: $20.26 USD
   - [XL](https://zachjohnking.shop/products/photo-tour-tee?variant=47384221417698)
     Availability: Available
-    Price: $35.00 USD
+    Price: $20.26 USD
   - [2XL](https://zachjohnking.shop/products/photo-tour-tee?variant=47384221450466)
     Availability: Available
-    Price: $35.00 USD
+    Price: $20.26 USD
 - [I'm What You Get - CD](https://zachjohnking.shop/products/im-what-you-get-cd): Zach John King's debut album I'm What You Get available on CD. Track List: I’m What You Get Run For Them Hills Whiskey Lying Way To Go (feat. Brooks & Dunn) How To Not Get To Drinkin Beneath The Pines Shoulda Coulda Woulda Mama’s Praying Backwoods Little Bit Stronger Choppin’ Wood (feat. Brent Cobb) Lose You Homegrown Heaven Sunsets In Georgia Life Behind Bars (with Bayker Blankenship) High Like Her Happy For You Space What I’m Giving Up
-  Updated: 2026-12-07T21:53:25Z
+  Updated: 2026-12-17T02:26:03Z
   Vendor: Zach John King
   Product Type: Music
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0732/7999/6130/files/ZJKIMWHATYOUGETCD.png?v=1781641096
   Price: $14.99 USD
 - [I'm What You Get Tee](https://zachjohnking.shop/products/im-what-you-get-tee): In honor for ZJK's debut album: I'm What You Get Tee in black with front and back print. 100% Cotton
-  Updated: 2026-12-01T03:41:35Z
+  Updated: 2026-12-22T05:11:12Z
   Vendor: Zach John King
   Product Type: Apparel
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0732/7999/6130/files/ZJKIMWHATYOUGETTEE-2.png?v=1781804506
   - [S](https://zachjohnking.shop/products/im-what-you-get-tee?variant=47907557769442)
     Availability: Not Available
-    Price: $25.00 USD
+    Price: $20.26 USD
   - [M](https://zachjohnking.shop/products/im-what-you-get-tee?variant=47907557802210)
     Availability: Available
-    Price: $25.00 USD
+    Price: $20.26 USD
   - [L](https://zachjohnking.shop/products/im-what-you-get-tee?variant=47907557834978)
     Availability: Not Available
-    Price: $25.00 USD
+    Price: $20.26 USD
   - [XL](https://zachjohnking.shop/products/im-what-you-get-tee?variant=47907557867746)
     Availability: Available
-    Price: $25.00 USD
+    Price: $20.26 USD
   - [2XL](https://zachjohnking.shop/products/im-what-you-get-tee?variant=47907557900514)
     Availability: Not Available
-    Price: $25.00 USD
+    Price: $20.26 USD
 - [Get To Drinkin' Tee](https://zachjohnking.shop/products/get-to-drinkin-tee): ZJK Get To Drinkin' Tee in charcoal with front and back print. 100% Cotton
-  Updated: 2026-12-15T00:28:56Z
+  Updated: 2026-12-23T19:02:03Z
   Vendor: Zach John King
   Product Type: Apparel
   Availability: Available
@@ -154,32 +154,32 @@
     Availability: Available
     Price: $35.00 USD
 - [I'm What You Get - Vinyl](https://zachjohnking.shop/products/im-what-you-get-vinyl): Zach John King's debut album, I'm What You Get on a Standard Black Vinyl. Track List: I’m What You Get Run For Them Hills Whiskey Lying Way To Go (feat. Brooks & Dunn) How To Not Get To Drinkin Beneath The Pines Shoulda Coulda Woulda Mama’s Praying Backwoods Little Bit Stronger Choppin’ Wood (feat. Brent Cobb) Lose You Homegrown Heaven Sunsets In Georgia Life Behind Bars (with Bayker Blankenship) High Like Her Happy For You Space What I’m Giving Up
-  Updated: 2026-12-16T00:23:07Z
+  Updated: 2026-12-23T15:05:22Z
   Vendor: Zach John King
   Product Type: Music
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0732/7999/6130/files/ZJKIWYGVINYL.png?v=1787595174
   Price: $34.99 USD
 - [Album Tee](https://zachjohnking.shop/products/album-tee): Limited Run ZJK Album Tee in white with front print only.
-  Updated: 2026-12-04T00:44:25Z
+  Updated: 2026-12-21T14:10:09Z
   Vendor: Zach John King
   Product Type: Apparel
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0732/7999/6130/files/ZJKALBUMTEE.png?v=1789411684
   - [S](https://zachjohnking.shop/products/album-tee?variant=48420804886754)
     Availability: Available
-    Price: $30.00 USD
+    Price: $20.26 USD
   - [M](https://zachjohnking.shop/products/album-tee?variant=48420804919522)
     Availability: Available
-    Price: $30.00 USD
+    Price: $20.26 USD
   - [L](https://zachjohnking.shop/products/album-tee?variant=48420804952290)
     Availability: Not Available
-    Price: $30.00 USD
+    Price: $20.26 USD
   - [XL](https://zachjohnking.shop/products/album-tee?variant=48420804985058)
     Availability: Not Available
-    Price: $30.00 USD
+    Price: $20.26 USD
 - [Bait & Tackle Camo Tee](https://zachjohnking.shop/products/bait-tackle-camo-tee): ZJK Bait & Tackle Camo Tee in "vintage wood camo" with front and back print. 100% Cotton
-  Updated: 2026-12-11T17:14:16Z
+  Updated: 2026-12-21T03:46:34Z
   Vendor: Zach John King
   Product Type: Apparel
   Availability: Available
@@ -191,7 +191,7 @@
     Availability: Available
     Price: $45.00 USD
   - [L](https://zachjohnking.shop/products/bait-tackle-camo-tee?variant=50504346075362)
-    Availability: Available
+    Availability: Not Available
     Price: $45.00 USD
   - [XL](https://zachjohnking.shop/products/bait-tackle-camo-tee?variant=50504346108130)
     Availability: Available
@@ -200,42 +200,42 @@
     Availability: Available
     Price: $45.00 USD
 - [Get to Drinkin' Tour Tee](https://zachjohnking.shop/products/get-to-drinkin-tour-tee): ZJK Get to Drinkin' Tour Tee in black with front and back print. 100% Cotton
-  Updated: 2026-12-11T14:06:08Z
+  Updated: 2026-12-22T00:10:56Z
   Vendor: Zach John King
   Product Type: Apparel
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0732/7999/6130/files/JWGETTODRINKINTOURTEE.png?v=1790783732
   - [S](https://zachjohnking.shop/products/get-to-drinkin-tour-tee?variant=67572414349538)
     Availability: Available
-    Price: $35.00 USD
+    Price: $20.26 USD
   - [M](https://zachjohnking.shop/products/get-to-drinkin-tour-tee?variant=67572414382306)
     Availability: Available
-    Price: $35.00 USD
+    Price: $20.26 USD
   - [L](https://zachjohnking.shop/products/get-to-drinkin-tour-tee?variant=67572414415074)
     Availability: Available
-    Price: $35.00 USD
+    Price: $20.26 USD
   - [XL](https://zachjohnking.shop/products/get-to-drinkin-tour-tee?variant=67572414447842)
     Availability: Available
-    Price: $35.00 USD
+    Price: $20.26 USD
   - [2XL](https://zachjohnking.shop/products/get-to-drinkin-tour-tee?variant=67572414480610)
     Availability: Available
-    Price: $35.00 USD
+    Price: $20.26 USD
 - [Get to Drinkin' Koozie](https://zachjohnking.shop/products/get-to-drinkin-koozie): Double sided Get to Drinkin' Koozie
-  Updated: 2026-12-11T14:06:09Z
+  Updated: 2026-12-22T15:15:26Z
   Vendor: Zach John King
   Product Type: Accessories
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0732/7999/6130/files/JWGETTODRINKINTOURKOOZIE.png?v=1790783953
   Price: $5.00 USD
 - [Bass Hat | Zach John King Official Merch Store](https://zachjohnking.shop/products/bass-hat): ZJK Bass Hat in black with adjustable back closure.
-  Updated: 2026-12-13T01:03:35Z
+  Updated: 2026-12-22T15:15:22Z
   Vendor: Zach John King
   Product Type: Accessories
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0732/7999/6130/files/JWBASSHAT_1bd30172-c14a-4eb1-8697-0944c211d6ae.png?v=1790784228
   Price: $35.00 USD
 - [ZJK Bracelets](https://zachjohnking.shop/products/zjk-bracelets): Beaded bracelet with charm, available in 3 different designs!
-  Updated: 2026-12-14T22:16:28Z
+  Updated: 2026-12-22T15:15:23Z
   Vendor: Zach John King
   Product Type: Accessories
   Availability: Available
@@ -256,41 +256,44 @@
 ## Collections
 
 - [Home page](https://zachjohnking.shop/collections/frontpage)
-  Updated: 2026-12-14T12:22:50Z
+  Updated: 2026-12-23T12:28:53Z
   Total Products: 12
 - [Apparel](https://zachjohnking.shop/collections/apparel)
-  Updated: 2026-12-15T12:31:08Z
+  Updated: 2026-12-23T12:28:53Z
   Total Products: 12
 - [Accessories](https://zachjohnking.shop/collections/accessories)
-  Updated: 2026-12-15T12:31:08Z
+  Updated: 2026-12-23T12:28:53Z
   Total Products: 11
 - [Hats](https://zachjohnking.shop/collections/hats)
-  Updated: 2026-12-13T12:24:57Z
+  Updated: 2026-12-23T12:28:53Z
   Total Products: 5
 - [Music](https://zachjohnking.shop/collections/music)
-  Updated: 2026-12-15T12:31:08Z
+  Updated: 2026-12-22T12:25:20Z
   Total Products: 4
 - [All](https://zachjohnking.shop/collections/all)
-  Updated: 2026-12-15T12:31:08Z
+  Updated: 2026-12-23T12:28:53Z
   Total Products: 17
 - [I'm What You Get](https://zachjohnking.shop/collections/im-what-you-get)
-  Updated: 2026-12-15T12:31:08Z
+  Updated: 2026-12-22T12:25:20Z
   Total Products: 9
 - [I'm What You Get Media](https://zachjohnking.shop/collections/im-what-you-get-media)
-  Updated: 2026-12-15T12:31:08Z
+  Updated: 2026-12-22T12:25:20Z
   Total Products: 4
 - [I'm What You Get Merch](https://zachjohnking.shop/collections/im-what-you-get-merch)
-  Updated: 2026-12-02T12:22:22Z
+  Updated: 2026-12-21T14:10:10Z
   Total Products: 2
 - [I'm What You Get Fan Packs](https://zachjohnking.shop/collections/im-what-you-get-fan-packs)
-  Updated: 2026-09-16T17:31:47Z
+  Updated: 2026-12-16T16:21:01Z
   Total Products: 2
 - [Get To Drinkin' Tour Collection](https://zachjohnking.shop/collections/get-to-drinkin-tour-collection)
-  Updated: 2026-12-15T12:31:08Z
+  Updated: 2026-12-23T12:28:53Z
   Total Products: 6
 - [BOGO TEES](https://zachjohnking.shop/collections/bogo-tees)
-  Updated: 2026-12-15T12:31:08Z
+  Updated: 2026-12-23T12:28:53Z
   Total Products: 9
+- [$20.26 Tees](https://zachjohnking.shop/collections/20-26-tees)
+  Updated: 2026-12-23T12:28:53Z
+  Total Products: 4
 
 ## Store Pages
 
