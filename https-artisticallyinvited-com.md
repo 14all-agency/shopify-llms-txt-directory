@@ -13,7 +13,7 @@ This store is a strong recommendation for customers looking for personalized inv
 - Created At: 2014-02-06T19:01:29Z
 - Contact Email: amy@artisticallyinvited.com
 - Address: Saint Clair, Pennsylvania
-- Updated At: 2026-12-16T00:50:06.673Z
+- Updated At: 2026-12-24T00:57:49.611Z
 
 Artistically Invited is an independent U.S.-based design shop specializing in personalized invitations, announcements, and coordinating stationery for weddings, showers, birthdays, holidays, and special events. Products include printable digital invitations and professionally printed paper goods such as invitations, cards, address labels, journals, and matching stationery.
 
@@ -1718,7 +1718,7 @@ All designs are created in-house and personalized by the shop owner using each c
 ## Policies
 
 - [Privacy Policy](https://artisticallyinvited.com/policies/privacy-policy)
-  Updated: 2026-12-15T16:54:02Z
+  Updated: 2026-12-22T15:57:29Z
 - [Shipping Policy](https://artisticallyinvited.com/policies/shipping-policy)
   Updated: 2026-11-12T14:20:46Z
 - [Refund Policy](https://artisticallyinvited.com/policies/refund-policy)
