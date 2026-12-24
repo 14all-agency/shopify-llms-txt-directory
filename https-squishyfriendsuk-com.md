@@ -6,12 +6,12 @@
 - Timezone: Europe/London
 - Created At: 2023-08-30T18:40:00Z
 - Contact Email: squishyfriendsuk@gmail.com
-- Updated At: 2026-12-16T00:25:29.344Z
+- Updated At: 2026-12-24T00:18:53.472Z
 
 ## Products
 
 - [Arctic The Husky  Squishy](https://squishyfriendsuk.com/products/arctic-the-husky-squishy): WOOF, HOWL, SQUISH! 🐺❄️ Meet Arctic the Husky—your new furry best friend bursting with endless cuddles and charm! With a plush coat softer than fresh snow, Arctic is the ultimate squishy companion for kids who love to squeeze, squash, and giggle. Whether you’re zooming on snowy bedroom sled-missions or curling up for cosy bedtime snuggles, this playful pup brings tail-wagging joy to every single day! Make it, name it, love it! Roll up your sleeves and create your very own giant 16" (40.4cm) Squishy Friend! Inside every kit, you’ll find a super-soft teddy skin, 175g of ultra-fluffy stuffing, a magical heart or star wishing charm, a squishy promise card, and an official birth certificate. How do you want to play? Choose the Colouring-In Edition to become an artist and decorate your certificate yourself (and we will throw in the colouring pencils), or grab the Ready-to-Go Edition for pre-coloured paperwork and instant squishy cuddles!
-  Updated: 2026-12-12T14:10:11Z
+  Updated: 2026-12-18T00:16:47Z
   Vendor: squishy friends
   Product Type: 
   Availability: Available
@@ -29,7 +29,7 @@
     Availability: Available
     Price: £17.99 GBP
 - [Sushi The Cat](https://squishyfriendsuk.com/products/sushi-the-cat-squishy): MEOW, PURR, SQUISH! 🐱🍣 Meet Sushi the Cat—your new furry best friend bursting with endless cuddles and charm! With a plush coat softer than a cloud, Sushi is the ultimate squishy companion for kids who love to squeeze, squash, and giggle. Whether you’re zooming into wild living-room adventures or curling up for cosy naptime snuggles, this playful kitty pal brings purr-fect joy to every single day! Make it, name it, love it! Roll up your sleeves and create your very own giant 16" (40.4cm) Squishy Friend! Inside every kit, you’ll find a super-soft teddy skin, 175g of ultra-fluffy stuffing, a magical heart or star wishing charm, a squishy promise card, and an official birth certificate. How do you want to play? Choose the Colouring-In Edition to become an artist and decorate your certificate yourself (and we will throw in the colouring pencils), or grab the Ready-to-Go Edition for pre-coloured paperwork and instant squishy cuddles!
-  Updated: 2026-12-12T14:10:07Z
+  Updated: 2026-12-18T00:16:51Z
   Vendor: squishy friends
   Product Type: 
   Availability: Available
@@ -47,7 +47,7 @@
     Availability: Available
     Price: £17.99 GBP
 - [Harriet The Hamster Squishy](https://squishyfriendsuk.com/products/harriet-the-hamster-squishy): SQUEAK, ZOOM, SQUISH! 🐹✨ Say hello to Harriet—your adorable hamster squishy bursting with big personality! With a plush coat softer than a cloud, she’s the ultimate pocket-sized cuddle buddy. Squeeze her, squash her, and giggle at just how ridiculously squishy she is! (Psst—fun fact: real hamsters can run up to 5 miles in a single night on their wheel!) Whether she’s zooming on bedroom adventures or curling up for cosy story-time snuggles, Harriet brings non-stop joy everywhere she goes! Make it, name it, love it! Roll up your sleeves and create your very own giant 16" (40.4cm) Squishy Friend! Inside every kit, you’ll find a super-soft teddy skin, 175g of ultra-fluffy stuffing, a magical heart or star wishing charm, a squishy promise card, and an official birth certificate. How do you want to play? Choose the Colouring-In Edition to become an artist and decorate your certificate yourself (and we will throw in the colouring pencils), or grab the Ready-to-Go Edition for pre-coloured paperwork and instant squishy cuddles!
-  Updated: 2026-12-12T14:10:17Z
+  Updated: 2026-12-18T00:16:49Z
   Vendor: squishy friends
   Product Type: 
   Availability: Available
@@ -64,8 +64,8 @@
   - [Ready-to-Go Edition (For a girl)](https://squishyfriendsuk.com/products/harriet-the-hamster-squishy?variant=56228645830983)
     Availability: Available
     Price: £17.99 GBP
-- [Pippa The Penguin Squishy](https://squishyfriendsuk.com/products/pippa-the-penguin-squishy): WADDLE, SLIDE, SQUISH! 🐧❄️ Say hello to Pippa—your adorable penguin pal straight from the icy Antarctic! With a plush coat softer than fresh snow, she’s the ultimate cuddle buddy for every frosty mission and cosy nap. Squeeze her, squash her, and giggle at just how ridiculously squishy she is! (Psst—fun fact: real penguins can dive deeper than 500 metres and hold their breath for 20 whole minutes!) Whether she’s belly-sliding across your bedroom floor or snuggling up for story time, Pippa brings cool fun wherever she goes! Make it, name it, love it! Roll up your sleeves and create your very own giant 16" (40.4cm) Squishy Friend! Inside every kit, you’ll find a super-soft teddy skin, 175g of ultra-fluffy stuffing, a magical heart or star wishing charm, a squishy promise card, and an official birth certificate. How do you want to play? Choose the Colouring-In Edition to become an artist and decorate your certificate yourself (and we will throw in the colouring pencils), or grab the Ready-to-Go Edition for pre-coloured paperwork and instant squishy cuddles!
-  Updated: 2026-12-12T14:10:15Z
+- [Puddles The Penguin Squishy](https://squishyfriendsuk.com/products/pippa-the-penguin-squishy): WADDLE, SLIDE, SQUISH! 🐧❄️ Say hello to Pippa—your adorable penguin pal straight from the icy Antarctic! With a plush coat softer than fresh snow, she’s the ultimate cuddle buddy for every frosty mission and cosy nap. Squeeze her, squash her, and giggle at just how ridiculously squishy she is! (Psst—fun fact: real penguins can dive deeper than 500 metres and hold their breath for 20 whole minutes!) Whether she’s belly-sliding across your bedroom floor or snuggling up for story time, Pippa brings cool fun wherever she goes! Make it, name it, love it! Roll up your sleeves and create your very own giant 16" (40.4cm) Squishy Friend! Inside every kit, you’ll find a super-soft teddy skin, 175g of ultra-fluffy stuffing, a magical heart or star wishing charm, a squishy promise card, and an official birth certificate. How do you want to play? Choose the Colouring-In Edition to become an artist and decorate your certificate yourself (and we will throw in the colouring pencils), or grab the Ready-to-Go Edition for pre-coloured paperwork and instant squishy cuddles!
+  Updated: 2026-12-20T02:02:53Z
   Vendor: squishy friends
   Product Type: 
   Availability: Available
@@ -83,7 +83,7 @@
     Availability: Available
     Price: £17.99 GBP
 - [Heidi The Highland Cow](https://squishyfriendsuk.com/products/clara-cow-squishy): Say hello to Heidi, your adorable Highland Cow straight from the misty Scottish highlands! With her irresistibly soft, fluffy coat, she's the ultimate cuddle buddy. Perfect for squishing, hugging, and taking on all your adventures—Heidi is ready to become your new best friend! Make it, name it, love it! Roll up your sleeves and create your very own giant 16" (40.4cm) Squishy Friend! Inside every kit, you’ll find a super-soft teddy skin, 175g of ultra-fluffy stuffing, a magical heart or star wishing charm, a squishy promise card, and an official birth certificate. How do you want to play? Choose the Colouring-In Edition to become an artist and decorate your certificate yourself (and we will throw in the colouring pencils), or grab the Ready-to-Go Edition for pre-coloured paperwork and instant squishy cuddles!
-  Updated: 2026-12-12T14:10:06Z
+  Updated: 2026-12-18T00:16:49Z
   Vendor: squishy friends
   Product Type: 
   Availability: Available
@@ -101,7 +101,7 @@
     Availability: Available
     Price: £17.99 GBP
 - [Billy Buzz Bee](https://squishyfriendsuk.com/products/billy-buzz-squishy): Meet Billy Buzz Bee – your striped best friend ready for the buzziest adventures! This happy little honeybee is soft as a cloud and packed with personality. Perfect for bedroom expeditions, pillow fort missions, and silly wiggle-dancing sessions. With his cheerful buzz-worthy charm, Billy is the squishiest, most huggable companion for every wild moment and cosy cuddle time. Ideal for little explorers collecting friends as fabulous as themselves. Squeeze him, take him everywhere, and watch everyone ask where you found such a brilliant squishy friend! Make it, name it, love it! Roll up your sleeves and create your very own giant 16" (40.4cm) Squishy Friend! Inside every kit, you’ll find a super-soft teddy skin, 175g of ultra-fluffy stuffing, a magical heart or star wishing charm, a squishy promise card, and an official birth certificate. How do you want to play? Choose the Colouring-In Edition to become an artist and decorate your certificate yourself (and we will throw in the colouring pencils), or grab the Ready-to-Go Edition for pre-coloured paperwork and instant squishy cuddles!
-  Updated: 2026-12-12T14:10:05Z
+  Updated: 2026-12-18T00:16:47Z
   Vendor: squishy friends
   Product Type: 
   Availability: Available
@@ -119,7 +119,7 @@
     Availability: Available
     Price: £17.99 GBP
 - [Pip the Strawberry](https://squishyfriendsuk.com/products/pip-the-strawberry-squishy): Squeeze into joy with Pip the Strawberry — the fruitiest, most huggable squishy friend around! With his vibrant red charm and leafy crown, Pip is bursting with personality and ready for non-stop fun. Whether you're squishing, cuddling, collecting, or whisking him away on wild adventures, this little berry buddy delivers smiles every single time. Soft, squishy, and impossibly cute, Pip is your new go-to companion for playtime magic! Make it, name it, love it! Roll up your sleeves and create your very own giant 16" (40.4cm) Squishy Friend! Inside every kit, you’ll find a super-soft teddy skin, 175g of ultra-fluffy stuffing, a magical heart or star wishing charm, a squishy promise card, and an official birth certificate. How do you want to play? Choose the Colouring-In Edition to become an artist and decorate your certificate yourself (and we will throw in the colouring pencils), or grab the Ready-to-Go Edition for pre-coloured paperwork and instant squishy cuddles!
-  Updated: 2026-12-12T14:10:09Z
+  Updated: 2026-12-18T23:46:03Z
   Vendor: squishy friends
   Product Type: 
   Availability: Available
@@ -137,7 +137,7 @@
     Availability: Available
     Price: £17.99 GBP
 - [Ying Yang the Panda](https://squishyfriendsuk.com/products/ying-yang-the-panda-squishy): BAM! POW! CUDDLE! 🐼✨ Meet Ying Yang the Panda—your new partner in crime for the wildest adventures! This cheeky, squishy legend has enough charm to make bamboo jealous and enough softness to beat a cloud. Midnight bedroom jungle trek? Check. Epic pillow-fort raid? You . Living room dance-off? Let’s go! Squeeze him, bring him everywhere, and get ready to show off the coolest, most huggable buddy on the planet! Make it, name it, love it! Roll up your sleeves and create your very own giant 16" (40.4cm) Squishy Friend! Inside every kit, you’ll find a super-soft teddy skin, 175g of ultra-fluffy stuffing, a magical heart or star wishing charm, a squishy promise card, and an official birth certificate. How do you want to play? Choose the Colouring-In Edition to become an artist and decorate your certificate yourself (and we will throw in the colouring pencils), or grab the Ready-to-Go Edition for pre-coloured paperwork and instant squishy cuddles!
-  Updated: 2026-12-12T14:10:13Z
+  Updated: 2026-12-18T00:16:52Z
   Vendor: squishy friends
   Product Type: 
   Availability: Available
@@ -155,7 +155,7 @@
     Availability: Available
     Price: £17.99 GBP
 - [Wonky the Owl](https://squishyfriendsuk.com/products/wise-the-owl-squishy): Meet Wonky the Owl – a hilariously lopsided squishy friend bursting with personality! His charmingly wonky look is part of his charm, and boy, is he the squishiest, softest cuddle friend ever! Wonky's always up for midnight adventures, cosy bedtime snuggles, and every bonkers moment in between. This irresistibly squishy pal is perfect for little hands wanting a friend who's gloriously, wonderfully wonky. Kids will love squeezing, collecting, and taking Wonky absolutely everywhere – he's the huggable proof that the best friends are the ones who don't quite fit the mould!Make it, name it, love it! Roll up your sleeves and create your very own giant 16" (40.4cm) Squishy Friend! Inside every kit, you’ll find a super-soft teddy skin, 175g of ultra-fluffy stuffing, a magical heart or star wishing charm, a squishy promise card, and an official birth certificate. How do you want to play? Choose the Colouring-In Edition to become an artist and decorate your certificate yourself (and we will throw in the colouring pencils), or grab the Ready-to-Go Edition for pre-coloured paperwork and instant squishy cuddles!
-  Updated: 2026-12-12T14:10:16Z
+  Updated: 2026-12-18T00:16:51Z
   Vendor: squishy friends
   Product Type: 
   Availability: Available
@@ -173,7 +173,7 @@
     Availability: Available
     Price: £17.99 GBP
 - [Burton The Bat](https://squishyfriendsuk.com/products/burton-the-bat-squishy): Say hello to Burton the Bat! With his midnight-black wings and super-sneaky eyes, Burton looks like a spooky creature of the night… until you feel how ridiculously soft and squishy he is! He’s the ultimate buddy for Halloween hauls, secret blanket-fort missions, and bedtime stories. (Psst: Why did Burton go to school? To improve his hang-ibility!) Grab him, squish him, and take this huggable little bat everywhere! Make it, name it, love it! Roll up your sleeves and create your very own giant 16" (40.4cm) Squishy Friend! Inside every kit, you’ll find a super-soft teddy skin, 175g of ultra-fluffy stuffing, a magical heart or star wishing charm, a squishy promise card, and an official birth certificate. How do you want to play? Choose the Colouring-In Edition to become an artist and decorate your certificate yourself (and we will throw in the colouring pencils), or grab the Ready-to-Go Edition for pre-coloured paperwork and instant squishy cuddles!
-  Updated: 2026-12-12T14:10:06Z
+  Updated: 2026-12-18T00:16:48Z
   Vendor: squishy friends
   Product Type: 
   Availability: Available
@@ -191,7 +191,7 @@
     Availability: Available
     Price: £17.99 GBP
 - [Betty Buttercream Cupcake](https://squishyfriendsuk.com/products/buttercream-the-cupcake-squishy): Meet Betty Buttercream Cupcake – the sweetest squishy friend around! She's a bubblegum-pink cuddle friend with the softest, squishiest texture perfect for little hands. With her adorable embroidered eyes that sparkle with mischief, Betty's ready for tea parties, adventures, and cozy bedtime snuggles. Top her off with her signature strawberry hat, and you've got one irresistibly huggable cupcake friend. Kids will love squeezing, collecting, and taking Betty everywhere! Make it, name it, love it! Roll up your sleeves and create your very own giant 16" (40.4cm) Squishy Friend! Inside every kit, you’ll find a super-soft teddy skin, 175g of ultra-fluffy stuffing, a magical heart or star wishing charm, a squishy promise card, and an official birth certificate. How do you want to play? Choose the Colouring-In Edition to become an artist and decorate your certificate yourself (and we will throw in the colouring pencils), or grab the Ready-to-Go Edition for pre-coloured paperwork and instant squishy cuddles!
-  Updated: 2026-12-12T14:10:15Z
+  Updated: 2026-12-18T00:16:47Z
   Vendor: squishy friends
   Product Type: 
   Availability: Available
@@ -209,7 +209,7 @@
     Availability: Available
     Price: £17.99 GBP
 - [Sunny The Sloth](https://squishyfriendsuk.com/products/slo-mo-the-sloth-squishy): Say hello to Sunny—the sleepiest, silliest sloth in the jungle! This adorable slowpoke loves to hang around (literally!). Sunny might take the biggest afternoon naps ever, but their dreams are packed with giant adventures. Ready for a wild bedroom safari? Need a plush pal for story time? Or just want the snuggliest hug in the universe? With dreamy eyes and cloud-soft fur, Sunny is always down for giggles, rainforest quests, and slowwww-motion fun! Make it, name it, love it! Roll up your sleeves and create your very own giant 16" (40.4cm) Squishy Friend! Inside every kit, you’ll find a super-soft teddy skin, 175g of ultra-fluffy stuffing, a magical heart or star wishing charm, a squishy promise card, and an official birth certificate. How do you want to play? Choose the Colouring-In Edition to become an artist and decorate your certificate yourself (and we will throw in the colouring pencils), or grab the Ready-to-Go Edition for pre-coloured paperwork and instant squishy cuddles!
-  Updated: 2026-12-12T14:10:10Z
+  Updated: 2026-12-18T00:16:51Z
   Vendor: squishy friends
   Product Type: soft toy
   Availability: Available
@@ -227,7 +227,7 @@
     Availability: Available
     Price: £17.99 GBP
 - [Candy The Unicorn](https://squishyfriendsuk.com/products/crystal-unicorn-squishy): Meet Cotton Candy, the most magical unicorn friend you'll ever snuggle! With her sparkling round eyes and adorable little horn, she's ready for endless adventures by day and coZy cuddles at bedtime. This soft, huggable cutie is the perfect Squishy Friend for playtime fun or sweet dreams. She's waiting to become your new best friend! Make it, name it, love it! Roll up your sleeves and create your very own giant 16" (40.4cm) Squishy Friend! Inside every kit, you’ll find a super-soft teddy skin, 175g of ultra-fluffy stuffing, a magical heart or star wishing charm, a squishy promise card, and an official birth certificate. How do you want to play? Choose the Colouring-In Edition to become an artist and decorate your certificate yourself (and we will throw in the colouring pencils), or grab the Ready-to-Go Edition for pre-coloured paperwork and instant squishy cuddles!
-  Updated: 2026-12-12T14:10:07Z
+  Updated: 2026-12-18T00:16:48Z
   Vendor: squishy friends
   Product Type: 
   Availability: Available
@@ -245,7 +245,7 @@
     Availability: Available
     Price: £17.99 GBP
 - [Fluffzilla](https://squishyfriendsuk.com/products/fluffzilla-squishy): Meet Fluffzilla, the squishy superstar! This adorable blue buddy is soft, squishy, and perfectly round with the sweetest little eyes you ever did see. Don't let his gentle appearance fool you — Fluffzilla is ready for wild adventures, cozy cuddles, and snuggly bedtime snoozes. Your new best friend is waiting! Make it, name it, love it! Roll up your sleeves and create your very own giant 16" (40.4cm) Squishy Friend! Inside every kit, you’ll find a super-soft teddy skin, 175g of ultra-fluffy stuffing, a magical heart or star wishing charm, a squishy promise card, and an official birth certificate. How do you want to play? Choose the Colouring-In Edition to become an artist and decorate your certificate yourself (and we will throw in the colouring pencils), or grab the Ready-to-Go Edition for pre-coloured paperwork and instant squishy cuddles!
-  Updated: 2026-12-12T14:10:09Z
+  Updated: 2026-12-18T00:16:49Z
   Vendor: squishy friends
   Product Type: 
   Availability: Available
@@ -263,7 +263,7 @@
     Availability: Available
     Price: £17.99 GBP
 - [Brucey Bat](https://squishyfriendsuk.com/products/brucey-bat-squishy): Meet Brucey Bat, your new caped crusader and softest sidekick ever! This adorable crime-fighting buddy is ready for wild adventures, cozy cuddles, and endless playtime fun. Stuff him, give him an awesome name, squeeze him tight, and watch him become your absolute best friend. Perfect for any young hero who needs a brave, huggable Squishy Friend by their side! Make it, name it, love it! Roll up your sleeves and create your very own giant 16" (40.4cm) Squishy Friend! Inside every kit, you’ll find a super-soft teddy skin, 175g of ultra-fluffy stuffing, a magical heart or star wishing charm, a squishy promise card, and an official birth certificate. How do you want to play? Choose the Colouring-In Edition to become an artist and decorate your certificate yourself (and we will throw in the colouring pencils), or grab the Ready-to-Go Edition for pre-coloured paperwork and instant squishy cuddles!
-  Updated: 2026-12-12T14:10:11Z
+  Updated: 2026-12-18T00:16:48Z
   Vendor: squishy friends
   Product Type: 
   Availability: Available
@@ -281,7 +281,7 @@
     Availability: Available
     Price: £17.99 GBP
 - [Super Pup](https://squishyfriendsuk.com/products/super-pup-squishy): Meet Super Pup, the cutest caped crusader ever! This adorable, chunky little hero is ready for any adventure that comes his way. With his super-soft fluffy fur and bright red cape, he's prepared to save the day—or snuggle up for cosy playtime. Perfect for kids who love furry friends and amazing adventures! Make it, name it, love it! Roll up your sleeves and create your very own giant 16" (40.4cm) Squishy Friend! Inside every kit, you’ll find a super-soft teddy skin, 175g of ultra-fluffy stuffing, a magical heart or star wishing charm, a squishy promise card, and an official birth certificate. How do you want to play? Choose the Colouring-In Edition to become an artist and decorate your certificate yourself (and we will throw in the colouring pencils), or grab the Ready-to-Go Edition for pre-coloured paperwork and instant squishy cuddles!
-  Updated: 2026-12-12T14:10:04Z
+  Updated: 2026-12-18T00:16:51Z
   Vendor: squishy friends
   Product Type: 
   Availability: Available
@@ -298,8 +298,8 @@
   - [Ready to go Edition (For girls)](https://squishyfriendsuk.com/products/super-pup-squishy?variant=55992655184199)
     Availability: Available
     Price: £17.99 GBP
-- [Winston The Werewolf](https://squishyfriendsuk.com/products/william-the-werewolf-squishy): Meet Winston the Werewolf—a wild and woody friend who looks spooky but is actually super soft and huggable! With his big, bright, sparkling eyes and cheeky grin, Winston is ready for any adventure you can dream up. He's like having your very own furry best friend to squeeze, cuddle, and take everywhere you go. Winston's here to pounce into playtime fun! Make it, name it, love it! Roll up your sleeves and create your very own giant 16" (40.4cm) Squishy Friend! Inside every kit, you’ll find a super-soft teddy skin, 175g of ultra-fluffy stuffing, a magical heart or star wishing charm, a squishy promise card, and an official birth certificate. How do you want to play? Choose the Colouring-In Edition to become an artist and decorate your certificate yourself (and we will throw in the colouring pencils), or grab the Ready-to-Go Edition for pre-coloured paperwork and instant squishy cuddles!
-  Updated: 2026-12-12T14:10:04Z
+- [William The Werewolf](https://squishyfriendsuk.com/products/william-the-werewolf-squishy): Meet William the Werewolf—a wild and woody friend who looks spooky but is actually super soft and huggable! With his big, bright, sparkling eyes and cheeky grin, Winston is ready for any adventure you can dream up. He's like having your very own furry best friend to squeeze, cuddle, and take everywhere you go. Winston's here to pounce into playtime fun! Make it, name it, love it! Roll up your sleeves and create your very own giant 16" (40.4cm) Squishy Friend! Inside every kit, you’ll find a super-soft teddy skin, 175g of ultra-fluffy stuffing, a magical heart or star wishing charm, a squishy promise card, and an official birth certificate. How do you want to play? Choose the Colouring-In Edition to become an artist and decorate your certificate yourself (and we will throw in the colouring pencils), or grab the Ready-to-Go Edition for pre-coloured paperwork and instant squishy cuddles!
+  Updated: 2026-12-20T14:30:39Z
   Vendor: squishy friends
   Product Type: 
   Availability: Available
@@ -317,7 +317,7 @@
     Availability: Available
     Price: £17.99 GBP
 - [Blossom The Bunny](https://squishyfriendsuk.com/products/beatrice-the-bunny-squishy): Meet Blossom the Bunny, your new best friend who's ready for magical adventures! With her adorably long floppy ears decorated with gorgeous pink and purple flowers, she's one seriously dazzling bunny. She's super soft and cuddly, perfect for snuggles and playtime. Stuff her with love, give her a special name, and she'll be yours forever! Make it, name it, love it! Roll up your sleeves and create your very own giant 16" (40.4cm) Squishy Friend! Inside every kit, you’ll find a super-soft teddy skin, 175g of ultra-fluffy stuffing, a magical heart or star wishing charm, a squishy promise card, and an official birth certificate. How do you want to play? Choose the Colouring-In Edition to become an artist and decorate your certificate yourself (and we will throw in the colouring pencils), or grab the Ready-to-Go Edition for pre-coloured paperwork and instant squishy cuddles!
-  Updated: 2026-12-12T14:10:08Z
+  Updated: 2026-12-18T00:16:47Z
   Vendor: squishy friends
   Product Type: 
   Availability: Available
@@ -334,8 +334,8 @@
   - [Ready-to-Go Edition (For a girl)](https://squishyfriendsuk.com/products/beatrice-the-bunny-squishy?variant=55992453628231)
     Availability: Available
     Price: £17.99 GBP
-- [Care Bare Pink](https://squishyfriendsuk.com/products/care-bare-pink): Meet Care Bare Pink – a soft and cuddly squishy that's perfect for little ones. With its gentle pink colour and sweet design, it's ideal as a first teddy for a newborn or a lovely gift for a baby shower. Super huggable and made to be loved, this plush companion is ready to become a cherished favorite. Our care bear squishy are percect as a gift or as a fun gender revel activity for any party. Make it, name it, love it! Roll up your sleeves and create your very own giant 16" (40.4cm) Squishy Friend! Inside every kit, you’ll find a super-soft teddy skin, 175g of ultra-fluffy stuffing, a magical heart or star wishing charm, a squishy promise card, and an official birth certificate. How do you want to play? Choose the Colouring-In Edition to become an artist and decorate your certificate yourself (and we will throw in the colouring pencils), or grab the Ready-to-Go Edition for pre-coloured paperwork and instant squishy cuddles!
-  Updated: 2026-12-12T14:10:14Z
+- [Cuddles The Care Bear](https://squishyfriendsuk.com/products/care-bare-pink): Meet Cuddles the Care bear – a soft and cuddly squishy that's perfect for little ones. With its gentle pink colour and sweet design, it's ideal as a first teddy for a newborn or a lovely gift for a baby shower. Super huggable and made to be loved, this plush companion is ready to become a cherished favorite. Our care bear squishy are percect as a gift or as a fun gender revel activity for any party. Make it, name it, love it! Roll up your sleeves and create your very own giant 16" (40.4cm) Squishy Friend! Inside every kit, you’ll find a super-soft teddy skin, 175g of ultra-fluffy stuffing, a magical heart or star wishing charm, a squishy promise card, and an official birth certificate. How do you want to play? Choose the Colouring-In Edition to become an artist and decorate your certificate yourself (and we will throw in the colouring pencils), or grab the Ready-to-Go Edition for pre-coloured paperwork and instant squishy cuddles!
+  Updated: 2026-12-20T14:39:56Z
   Vendor: squishy friends
   Product Type: 
   Availability: Available
@@ -352,8 +352,8 @@
   - [Ready-to-Go Edition (for a girl)](https://squishyfriendsuk.com/products/care-bare-pink?variant=56228564304199)
     Availability: Available
     Price: £17.99 GBP
-- [Care Bare Blue](https://squishyfriendsuk.com/products/care-bare-blue): Meet Care Bare Blue – a soft and cuddly squishy that's perfect for little ones. With its gentle blue colour and sweet design, it's ideal as a first teddy for a newborn or a lovely gift for a baby shower. Super huggable and made to be loved, this plush companion is ready to become a cherished favorite. Our care bear squishy are perfect as a gift or as a fun gender reveal activity for any party. Make it, name it, love it! Roll up your sleeves and create your very own giant 16" (40.4cm) Squishy Friend! Inside every kit, you’ll find a super-soft teddy skin, 175g of ultra-fluffy stuffing, a magical heart or star wishing charm, a squishy promise card, and an official birth certificate. How do you want to play? Choose the Colouring-In Edition to become an artist and decorate your certificate yourself (and we will throw in the colouring pencils), or grab the Ready-to-Go Edition for pre-coloured paperwork and instant squishy cuddles!
-  Updated: 2026-12-12T14:10:13Z
+- [Blueberry the care baer](https://squishyfriendsuk.com/products/care-bare-blue): Meet Blueberry the care care bear – a soft and cuddly squishy that's perfect for little ones. With its gentle blue colour and sweet design, it's ideal as a first teddy for a newborn or a lovely gift for a baby shower. Super huggable and made to be loved, this plush companion is ready to become a cherished favorite. Our care bear squishy are perfect as a gift or as a fun gender reveal activity for any party. Make it, name it, love it! Roll up your sleeves and create your very own giant 16" (40.4cm) Squishy Friend! Inside every kit, you’ll find a super-soft teddy skin, 175g of ultra-fluffy stuffing, a magical heart or star wishing charm, a squishy promise card, and an official birth certificate. How do you want to play? Choose the Colouring-In Edition to become an artist and decorate your certificate yourself (and we will throw in the colouring pencils), or grab the Ready-to-Go Edition for pre-coloured paperwork and instant squishy cuddles!
+  Updated: 2026-12-20T14:34:43Z
   Vendor: squishy friends
   Product Type: 
   Availability: Available
@@ -371,7 +371,7 @@
     Availability: Available
     Price: £17.99 GBP
 - [Farmyard Activity packs / Party Bags](https://squishyfriendsuk.com/products/farmyard-activity-pack): Keep the farm fun alive, rain or shine! These farmyard activity packs are bursting with playful games, puzzles, and creative challenges that'll keep little ones entertained for hours. Perfect for rainy afternoons at home or as the ultimate fuss-free party bag—just hand them out and watch the fun unfold. No prep needed, no mess to worry about, just pure farmyard entertainment. Watch their faces light up as they discover barnyard adventures in every pack! Each bursting bag is packed with playful surprises—stickers, colouring books, temporary tattoos, bat and ball games, and loads more magical treats. No stress, no fuss, just pure joy and endless giggles.Whether it's a celebration or a grey-sky rescue mission, these activity packs are your secret  for keeping little ones happily entertained. (Contents may vary depending on stock.)
-  Updated: 2026-12-06T11:33:00Z
+  Updated: 2026-12-18T00:16:49Z
   Vendor: squishy friends
   Product Type: 
   Availability: Available
@@ -383,7 +383,7 @@
     Availability: Available
     Price: £7.99 GBP
 - [Jungle Activity packs / Party Bags](https://squishyfriendsuk.com/products/jungle-activity-packs-party-bags): Unleash the wild with our Jungle Activity Packs — the purr-fect solution for rainy days, special treats, or stress-free party bags!Watch little explorers dive into a roaring good time with jungle-themed activities that keep minds engaged and hands busy. From colouring to puzzles, each pack is packed with fun surprises that spark imagination and adventure.No prep needed. No mess to manage. Just open, play, and let the jungle come alive. Whether you're looking for a quick pick-me-up or the ultimate party favour, these activity packs deliver big smiles without the fuss.Let the adventure begin! Each bursting bag is packed with playful surprises—stickers, colouring books, temporary tattoos, bat and ball games, and loads more magical treats. No stress, no fuss, just pure joy and endless giggles.Whether it's a celebration or a grey-sky rescue mission, these activity packs are your secret  for keeping little ones happily entertained. (Contents may vary depending on stock.)
-  Updated: 2026-12-06T11:33:02Z
+  Updated: 2026-12-18T00:16:49Z
   Vendor: squishy friends
   Product Type: 
   Availability: Available
@@ -395,7 +395,7 @@
     Availability: Available
     Price: £7.49 GBP
 - [Mermaid Activity packs / Party Bags](https://squishyfriendsuk.com/products/mermaid-activity-packs-party-bags): Dive into a world of underwater magic with these enchanting Mermaid Activity Packs! Perfect for rainy days or party celebrations, each pack bursts with colourful fun and creative excitement. Packed with activities to keep little ones entertained for hours, these playful packs are ideal as party favours or surprise gifts. Transform any occasion into a splash-tastic adventure! Each bursting bag is packed with playful surprises—stickers, colouring books, temporary tattoos, bat and ball games, and loads more magical treats. No stress, no fuss, just pure joy and endless giggles.Whether it's a celebration or a grey-sky rescue mission, these activity packs are your secret  for keeping little ones happily entertained. (Contents may vary depending on stock.)
-  Updated: 2026-12-06T11:33:00Z
+  Updated: 2026-12-18T00:16:50Z
   Vendor: squishy friends
   Product Type: 
   Availability: Available
@@ -407,7 +407,7 @@
     Availability: Available
     Price: £7.49 GBP
 - [Unicorns Activity packs / Party Bags](https://squishyfriendsuk.com/products/unicorns-activity-packs-party-bags): Sprinkle some unicorn magic into your day with our enchanting Activity Packs! Perfect for rainy afternoons or hassle-free party bags that do the fun-planning for you. Just pop one in their hands and watch their faces light up.Each bursting bag is packed with playful surprises—stickers, colouring books, temporary tattoos, bat and ball games, and loads more magical treats. No stress, no fuss, just pure joy and endless giggles.Whether it's a celebration or a grey-sky rescue mission, these activity packs are your secret  for keeping little ones happily entertained. (Contents may vary depending on stock.)
-  Updated: 2026-12-06T11:33:03Z
+  Updated: 2026-12-18T00:16:51Z
   Vendor: squishy friends
   Product Type: 
   Availability: Available
@@ -419,7 +419,7 @@
     Availability: Available
     Price: £7.49 GBP
 - [Party Boxes/Bags (Just add Cake & sweets!)](https://squishyfriendsuk.com/products/party-boxes-just-add-cake): Make party planning easier with a ready-to-go party box packed with 10 toys and activities to keep little guests entertained. Everything comes together in one convenient box or bag—simply add the cake and sweets then get the celebration started. Contents may very due to stock levels!
-  Updated: 2026-12-05T23:33:00Z
+  Updated: 2026-12-18T00:16:50Z
   Vendor: Squishy Friends
   Product Type: 
   Availability: Available
@@ -431,7 +431,7 @@
     Availability: Available
     Price: £4.99 GBP
 - [SQUISHY FRIENDS GIFT CARD](https://squishyfriendsuk.com/products/squishy-friends-gift-card): Can't decide which Squishy Friend to bring home? No worries! Our gift cards let your loved ones pick their perfect friend. Whether they're after a cuddly cow, a squishy dinosaur, or something wildly wonderful, they'll love choosing their own fuzzy friend. The ultimate gift for squishy smile for all ages!
-  Updated: 2026-11-16T22:18:31Z
+  Updated: 2026-12-18T00:16:50Z
   Vendor: Squishy Friends
   Product Type: 
   Availability: Available
@@ -455,19 +455,19 @@
 ## Collections
 
 - [Stuff your own Squishy](https://squishyfriendsuk.com/collections/stuff-your-own-squishy)
-  Updated: 2026-12-12T14:10:18Z
+  Updated: 2026-12-20T14:39:57Z
   Total Products: 22
 - [mascots](https://squishyfriendsuk.com/collections/mascots)
-  Updated: 2026-11-16T22:19:14Z
+  Updated: 2026-12-16T18:24:58Z
   Total Products: 0
 - [Best Sellers](https://squishyfriendsuk.com/collections/best-sellers)
-  Updated: 2026-12-12T14:10:16Z
+  Updated: 2026-12-20T02:02:54Z
   Total Products: 5
 - [Themed Activity packs and Party Bags](https://squishyfriendsuk.com/collections/themed-activity-packs-and-party-bags)
-  Updated: 2026-11-16T22:19:14Z
+  Updated: 2026-12-16T18:24:59Z
   Total Products: 5
 - [Gift Cards](https://squishyfriendsuk.com/collections/gift-cards)
-  Updated: 2026-11-16T22:19:14Z
+  Updated: 2026-12-16T18:24:59Z
   Total Products: 0
 
 ## Blogs
@@ -659,6 +659,18 @@
   - [10 Fun and Creative Activities You Can Do with Pippa The Penguin Squishy](https://squishyfriendsuk.com/blogs/news/10-fun-and-creative-activities-you-can-do-with-pippa-the-penguin-squishy): 10 Fun and Creative Activities You Can Do with Pippa The Penguin Squishy
     Updated: 2026-12-14T00:05:48Z
     Author: Squishy Friends Team
+  - [How Billy Buzz Bee Rescues Rainy Days with Kids Activity and DIY Teddy Stuffing](https://squishyfriendsuk.com/blogs/news/how-billy-buzz-bee-rescues-rainy-days-with-kids-activity-and-diy-teddy-stuffing): How Billy Buzz Bee Rescues Rainy Days with Kids Activity and DIY Teddy Stuffing
+    Updated: 2026-12-16T23:00:21Z
+    Author: Squishy Friends Team
+  - [Explore the Ultimate Rainy Day Activity with Super Pup and DIY Teddy Stuffing](https://squishyfriendsuk.com/blogs/news/explore-the-ultimate-rainy-day-activity-with-super-pup-and-diy-teddy-stuffing): Explore the Ultimate Rainy Day Activity with Super Pup and DIY Teddy Stuffing
+    Updated: 2026-12-18T23:00:23Z
+    Author: Squishy Friends Team
+  - [Rainy Day Wins: Stress-Free Stuff Your Own Teddys with Squishy Friends Gift Card](https://squishyfriendsuk.com/blogs/news/rainy-day-wins-stress-free-stuff-your-own-teddys-with-squishy-friends-gift-card): Rainy Day Wins: Stress-Free Stuff Your Own Teddys with Squishy Friends Gift Card
+    Updated: 2026-12-21T23:00:22Z
+    Author: Squishy Friends Team
+  - [Splish Splash into Creativity with Mermaid Activity Packs For a Stress-Free Kids Activity Day](https://squishyfriendsuk.com/blogs/news/splish-splash-into-creativity-with-mermaid-activity-packs-for-a-stress-free-kids-activity-day): Splish Splash into Creativity with Mermaid Activity Packs For a Stress-Free Kids Activity Day
+    Updated: 2026-12-23T23:00:24Z
+    Author: Squishy Friends Team
 
 ## Store Pages
 
@@ -678,7 +690,7 @@
 ## Policies
 
 - [Privacy Policy](https://squishyfriendsuk.com/policies/privacy-policy)
-  Updated: 2026-12-15T16:12:55Z
+  Updated: 2026-12-23T01:47:55Z
 - [Shipping Policy](https://squishyfriendsuk.com/policies/shipping-policy)
   Updated: 2026-11-07T23:33:10Z
 - [Refund Policy](https://squishyfriendsuk.com/policies/refund-policy)
