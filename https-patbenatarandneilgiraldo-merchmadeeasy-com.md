@@ -6,12 +6,12 @@
 - Timezone: America/Chicago
 - Created At: 2022-05-04T17:05:02Z
 - Contact Email: support@merchmadeeasy.com
-- Updated At: 2026-12-16T00:27:23.186Z
+- Updated At: 2026-12-24T00:27:53.527Z
 
 ## Products
 
 - [1979-2022 Tee](https://patbenatarandneilgiraldo.merchmadeeasy.com/products/pat-and-neil-1979-2022-tee): 100% ringspun combed cotton Mineral washed for vintage look Preshrunk to minimize shrinkage
-  Updated: 2026-12-01T06:00:13Z
+  Updated: 2026-12-17T19:49:25Z
   Vendor: Pat Benatar and Neil Giraldo - Vintage
   Product Type: T-Shirt
   Availability: Available
@@ -35,7 +35,7 @@
     Availability: Not Available
     Price: $25.00 USD
 - [2022 De Novo Tour Tee](https://patbenatarandneilgiraldo.merchmadeeasy.com/products/pat-neil-2022-denovo-tour-tee): 4.5 oz./yd², pre-shrunk 100% ringspun USA cotton Reactive-dyed for longer lasting color Ribbed crewneck collar Back neck tape Shoulder-to-shoulder taping Double-needle stitching on sleeves and bottom hem Tear away label
-  Updated: 2026-12-01T06:00:14Z
+  Updated: 2026-12-17T19:49:25Z
   Vendor: Pat Benatar and Neil Giraldo - Vintage
   Product Type: T-Shirt
   Availability: Available
@@ -59,7 +59,7 @@
     Availability: Available
     Price: $25.00 USD
 - [Ladies Wings Tee](https://patbenatarandneilgiraldo.merchmadeeasy.com/products/pat-neil-ladies-wing-tee): 4.3 oz./yd², 50/25/25 polyester/combed ringspun cotton/rayon Fabric laundered Set-in 1x1 triblend baby rib collar with coverstitching Scoop neck Curved hem Side seams Satin label
-  Updated: 2026-12-01T06:00:15Z
+  Updated: 2026-12-17T19:49:28Z
   Vendor: Pat Benatar and Neil Giraldo
   Product Type: T-Shirt
   Availability: Available
@@ -80,7 +80,7 @@
     Availability: Available
     Price: $25.00 USD
 - [1979-2023 Tee](https://patbenatarandneilgiraldo.merchmadeeasy.com/products/1979-2023-tee): Celebrate 44 years of Benatar and Giraldo with the 1979-2023 Tee! 100% Combed Ringspun Cotton
-  Updated: 2026-12-01T06:00:16Z
+  Updated: 2026-12-20T15:34:15Z
   Vendor: Pat Benatar and Neil Giraldo
   Product Type: T-Shirt
   Availability: Available
@@ -104,7 +104,7 @@
     Availability: Not Available
     Price: $25.00 USD
 - [2023 De Novo Tour Tee](https://patbenatarandneilgiraldo.merchmadeeasy.com/products/2023-de-novo-tour-tee): This De Novo 2023 Tour Tee was featured on Pat & Neil's Spring tour! Pre-shrunk 100% ringspun USA cotton
-  Updated: 2026-12-01T06:00:17Z
+  Updated: 2026-12-17T19:49:26Z
   Vendor: Pat Benatar and Neil Giraldo
   Product Type: T-Shirt
   Availability: Available
@@ -128,7 +128,7 @@
     Availability: Available
     Price: $25.00 USD
 - [Benatar & Giraldo Photo Hoodie](https://patbenatarandneilgiraldo.merchmadeeasy.com/products/benatar-giraldo-photo-hoodie): This hoodie features some live photos of Pat and Neil! 80/20 cotton/polyester blend fleece with 100% cotton face
-  Updated: 2026-12-01T06:00:18Z
+  Updated: 2026-12-17T19:49:26Z
   Vendor: Pat Benatar and Neil Giraldo
   Product Type: Hoodie
   Availability: Available
@@ -152,7 +152,7 @@
     Availability: Not Available
     Price: $50.00 USD
 - [Ladies Rose Diamond Wings Tee](https://patbenatarandneilgiraldo.merchmadeeasy.com/products/ladies-pink-wings-tee): 65/35 polyester/combed ringspun cotton Size Chart Size Body Length (in) Chest Width (Laid Flat) S 24 18 1/2 M 24 1/2 19 1/2 L 25 1/4 20 1/2 XL 25 3/4 22 2XL 26 1/2 23 1/2
-  Updated: 2026-12-02T18:56:15Z
+  Updated: 2026-12-17T19:49:28Z
   Vendor: Pat Benatar and Neil Giraldo
   Product Type: T-Shirt
   Availability: Available
@@ -173,7 +173,7 @@
     Availability: Available
     Price: $25.00 USD
 - [Neon Photo Tee 2024](https://patbenatarandneilgiraldo.merchmadeeasy.com/products/neon-photo-tee): 2024 dates Pre-shrunk 100% ringspun USA cotton
-  Updated: 2026-12-11T01:59:56Z
+  Updated: 2026-12-17T19:49:29Z
   Vendor: Pat Benatar and Neil Giraldo
   Product Type: T-Shirt
   Availability: Available
@@ -197,7 +197,7 @@
     Availability: Not Available
     Price: $25.00 USD
 - [Funtastic 2023 Tour Tee](https://patbenatarandneilgiraldo.merchmadeeasy.com/products/funtastic-2023-tour-tee): Pre-shrunk 100% ringspun USA cotton
-  Updated: 2026-12-01T06:00:19Z
+  Updated: 2026-12-17T19:49:27Z
   Vendor: Pat Benatar and Neil Giraldo
   Product Type: T-Shirt
   Availability: Available
@@ -221,7 +221,7 @@
     Availability: Not Available
     Price: $25.00 USD
 - [Mineral Wash Wings Tour Tee](https://patbenatarandneilgiraldo.merchmadeeasy.com/products/mineral-wash-wings-tee): Pre-shrunk 100% heavyweight cotton
-  Updated: 2026-12-01T06:00:19Z
+  Updated: 2026-12-17T19:49:28Z
   Vendor: Pat Benatar and Neil Giraldo
   Product Type: T-Shirt
   Availability: Available
@@ -245,7 +245,7 @@
     Availability: Not Available
     Price: $25.00 USD
 - [Heartbreaker Tee](https://patbenatarandneilgiraldo.merchmadeeasy.com/products/heartbreaker-tee): Heartbreaker Tee 50/50 ringspun cotton/polyester
-  Updated: 2026-12-01T06:00:20Z
+  Updated: 2026-12-17T19:49:28Z
   Vendor: Pat Benatar and Neil Giraldo
   Product Type: T-Shirt
   Availability: Available
@@ -269,7 +269,7 @@
     Availability: Not Available
     Price: $25.00 USD
 - [Funtastic 2023 Tour Zip Hoodie](https://patbenatarandneilgiraldo.merchmadeeasy.com/products/funtastic-2023-tour-zip-hoodie): 50/50 cotton/poly fleece Size Chart Size Body Length (in) Chest Width (in) Sleeve Length (in) S 28 20 34 1/4 M 29 22 35 1/4 L 30 24 36 1/4 XL 31 26 37 1/4 2XL 32 28 37 1/4 3XL 33 30 38 1/4
-  Updated: 2026-12-01T20:14:46Z
+  Updated: 2026-12-17T19:49:27Z
   Vendor: Pat Benatar and Neil Giraldo
   Product Type: Hoodie
   Availability: Available
@@ -293,7 +293,7 @@
     Availability: Available
     Price: $45.00 USD
 - [Funtastic 2024 Tour Zip Hoodie](https://patbenatarandneilgiraldo.merchmadeeasy.com/products/funtastic-2024-tour-zip-hoodie): 50/50 cotton/poly fleece Size Chart Size Body Length (in) Chest Width (in) Sleeve Length (in) S 28 20 34 1/4 M 29 22 35 1/4 L 30 24 36 1/4 XL 31 26 37 1/4 2XL 32 28 37 1/4 3XL 33 30 38 1/4
-  Updated: 2026-12-01T20:14:47Z
+  Updated: 2026-12-17T19:49:27Z
   Vendor: Pat Benatar and Neil Giraldo
   Product Type: Hoodie
   Availability: Available
@@ -317,7 +317,7 @@
     Availability: Available
     Price: $45.00 USD
 - [Red Stripes Tee](https://patbenatarandneilgiraldo.merchmadeeasy.com/products/spring-2025-tour-red-tee): The official Pat Benatar and Neil Giraldo spring 2025 tour merchandise is online now! Shop while supplies last.
-  Updated: 2026-12-03T11:15:05Z
+  Updated: 2026-12-17T19:49:29Z
   Vendor: Pat Benatar and Neil Giraldo
   Product Type: T-Shirt
   Availability: Available
@@ -359,7 +359,7 @@
     Availability: Available
     Price: $35.00 USD
 - [Spring 2025 Tour Tee](https://patbenatarandneilgiraldo.merchmadeeasy.com/products/spring-2025-tour-tee): The official Pat Benatar and Neil Giraldo spring 2025 tour merchandise is online now! Shop while supplies last.
-  Updated: 2026-12-01T06:00:27Z
+  Updated: 2026-12-17T19:49:30Z
   Vendor: Pat Benatar and Neil Giraldo
   Product Type: T-Shirt
   Availability: Available
@@ -383,7 +383,7 @@
     Availability: Available
     Price: $25.00 USD
 - [Roses Long Sleeve](https://patbenatarandneilgiraldo.merchmadeeasy.com/products/roses-long-sleeve): The official Pat Benatar and Neil Giraldo spring 2025 tour merchandise is online now! Shop while supplies last.
-  Updated: 2026-12-01T06:00:27Z
+  Updated: 2026-12-17T19:49:29Z
   Vendor: Pat Benatar and Neil Giraldo
   Product Type: T-Shirt
   Availability: Available
@@ -407,7 +407,7 @@
     Availability: Available
     Price: $45.00 USD
 - [Benatar + Giraldo Hoodie](https://patbenatarandneilgiraldo.merchmadeeasy.com/products/benatar-giraldo-hoodie): The official Pat Benatar and Neil Giraldo spring 2025 tour merchandise is online now! Shop while supplies last.
-  Updated: 2026-12-01T06:00:29Z
+  Updated: 2026-12-17T19:49:26Z
   Vendor: Pat Benatar and Neil Giraldo
   Product Type: Hoodie
   Availability: Available
@@ -430,8 +430,15 @@
   - [3X-Large](https://patbenatarandneilgiraldo.merchmadeeasy.com/products/benatar-giraldo-hoodie?variant=46007633182869)
     Availability: Not Available
     Price: $65.00 USD
+- [We Live for Love Ladies Tee](https://patbenatarandneilgiraldo.merchmadeeasy.com/products/we-live-for-love-ladies-tee): 100% ringspun cotton
+  Updated: 2026-12-17T23:01:25Z
+  Vendor: Pat Benatar and Neil Giraldo - Vintage
+  Product Type: T-Shirt
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0616/8399/0677/files/PB_7.png?v=1747419902
+  Price: $10.00 USD
 - [Fall 2025 Tour Tee](https://patbenatarandneilgiraldo.merchmadeeasy.com/products/fall-2025-tour-tee-copy): The official Pat Benatar and Neil Giraldo spring 2025 tour merchandise is online now! Shop while supplies last.
-  Updated: 2026-12-01T06:00:30Z
+  Updated: 2026-12-17T19:49:27Z
   Vendor: Pat Benatar and Neil Giraldo
   Product Type: T-Shirt
   Availability: Available
@@ -455,14 +462,14 @@
     Availability: Not Available
     Price: $30.00 USD
 - [Rose Bandana](https://patbenatarandneilgiraldo.merchmadeeasy.com/products/rose-bandana): 22x22" cotton bandana
-  Updated: 2026-12-01T06:00:30Z
+  Updated: 2026-12-17T19:49:29Z
   Vendor: Pat Benatar and Neil Giraldo
   Product Type: Bandana
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0616/8399/0677/files/Mockup_0002s_0000_PBNG-Rose-Bandana.png?v=1783017801
   Price: $15.00 USD
 - [White Vintage Photo Tee](https://patbenatarandneilgiraldo.merchmadeeasy.com/products/white-vintage-photo-tee): The official Pat Benatar and Neil Giraldo spring 2025 tour merchandise is online now! Shop while supplies last.
-  Updated: 2026-12-01T06:00:31Z
+  Updated: 2026-12-17T19:49:30Z
   Vendor: Pat Benatar and Neil Giraldo
   Product Type: T-Shirt
   Availability: Available
@@ -486,7 +493,7 @@
     Availability: Available
     Price: $40.00 USD
 - [Silhouette Zip Up](https://patbenatarandneilgiraldo.merchmadeeasy.com/products/silhouette-zip-up): The official Pat Benatar and Neil Giraldo spring 2025 tour merchandise is online now! Shop while supplies last.
-  Updated: 2026-12-01T06:00:32Z
+  Updated: 2026-12-17T19:49:29Z
   Vendor: Pat Benatar and Neil Giraldo
   Product Type: Hoodie
   Availability: Available
@@ -510,14 +517,14 @@
     Availability: Available
     Price: $80.00 USD
 - [Benatar Giraldo Tote Bag](https://patbenatarandneilgiraldo.merchmadeeasy.com/products/benatar-giraldo-tote-bag-1): Benatar Giraldo graphic on the front 100% cotton tote
-  Updated: 2026-12-01T06:00:32Z
+  Updated: 2026-12-17T19:49:26Z
   Vendor: Pat Benatar and Neil Giraldo
   Product Type: Bag
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0616/8399/0677/files/Mockup_0002_PBNG-Tote_66cf5885-88fa-4c7e-89c7-a3820d35a3a4.png?v=1783018326
   Price: $20.00 USD
 - [Vintage Photo 2026 Tour Tee](https://patbenatarandneilgiraldo.merchmadeeasy.com/products/vintage-photo-2026-tour-tee): The official Pat Benatar and Neil Giraldo spring 2025 tour merchandise is online now! Shop while supplies last.
-  Updated: 2026-12-01T20:14:50Z
+  Updated: 2026-12-20T15:34:06Z
   Vendor: Pat Benatar and Neil Giraldo
   Product Type: T-Shirt
   Availability: Available
@@ -562,79 +569,79 @@
 ## Collections
 
 - [Home page](https://patbenatarandneilgiraldo.merchmadeeasy.com/collections/frontpage)
-  Updated: 2026-12-11T12:16:58Z
+  Updated: 2026-12-21T12:08:39Z
   Total Products: 53
 - [Apparel](https://patbenatarandneilgiraldo.merchmadeeasy.com/collections/apparel)
-  Updated: 2026-12-11T12:16:58Z
+  Updated: 2026-12-21T12:08:39Z
   Total Products: 74
 - [Accessories](https://patbenatarandneilgiraldo.merchmadeeasy.com/collections/accessories)
-  Updated: 2026-12-01T06:00:33Z
+  Updated: 2026-12-17T22:37:36Z
   Total Products: 31
 - [All](https://patbenatarandneilgiraldo.merchmadeeasy.com/collections/all)
-  Updated: 2026-12-11T12:16:58Z
-  Total Products: 24
+  Updated: 2026-12-21T12:08:39Z
+  Total Products: 25
 - [Funtastic Tour](https://patbenatarandneilgiraldo.merchmadeeasy.com/collections/funtastic-tour)
-  Updated: 2026-12-11T12:16:58Z
+  Updated: 2026-12-17T22:37:36Z
   Total Products: 19
 - [Vintage Collection](https://patbenatarandneilgiraldo.merchmadeeasy.com/collections/vintage-collection)
-  Updated: 2026-12-11T12:16:58Z
-  Total Products: 9
+  Updated: 2026-12-21T12:08:39Z
+  Total Products: 10
 - [Vintage Apparel](https://patbenatarandneilgiraldo.merchmadeeasy.com/collections/vintage-apparel)
-  Updated: 2026-12-01T06:00:26Z
+  Updated: 2026-12-17T22:37:36Z
   Total Products: 43
 - [Vintage Accessories](https://patbenatarandneilgiraldo.merchmadeeasy.com/collections/vintage-accessories)
-  Updated: 2026-06-16T19:13:19Z
+  Updated: 2026-12-17T22:37:37Z
   Total Products: 6
 - [Bracelets](https://patbenatarandneilgiraldo.merchmadeeasy.com/collections/bracelets)
-  Updated: 2026-11-12T15:27:19Z
+  Updated: 2026-12-17T22:37:35Z
   Total Products: 2
 - [Media](https://patbenatarandneilgiraldo.merchmadeeasy.com/collections/media)
-  Updated: 2026-12-01T06:00:24Z
+  Updated: 2026-12-17T22:37:35Z
   Total Products: 5
 - [](https://patbenatarandneilgiraldo.merchmadeeasy.com/collections/)
-  Updated: 2026-12-11T12:16:58Z
+  Updated: 2026-12-21T12:08:39Z
   Total Products: 35
 - [2024](https://patbenatarandneilgiraldo.merchmadeeasy.com/collections/2024)
-  Updated: 2026-12-11T12:16:58Z
+  Updated: 2026-12-17T22:37:37Z
   Total Products: 8
 - [Tees](https://patbenatarandneilgiraldo.merchmadeeasy.com/collections/tees)
-  Updated: 2026-12-11T12:16:58Z
+  Updated: 2026-12-21T12:08:39Z
   Total Products: 62
 - [BFCM Bundles](https://patbenatarandneilgiraldo.merchmadeeasy.com/collections/bfcm-bundles)
-  Updated: 2026-06-30T00:20:22Z
+  Updated: 2026-12-16T17:06:13Z
   Total Products: 2
 - [$20.26 Tour Tees](https://patbenatarandneilgiraldo.merchmadeeasy.com/collections/2026-tour-tees)
-  Updated: 2026-12-11T12:16:58Z
+  Updated: 2026-12-17T22:37:37Z
   Total Products: 20
 - [$5 FRENZY](https://patbenatarandneilgiraldo.merchmadeeasy.com/collections/5-frenzy)
-  Updated: 2026-12-01T06:00:26Z
+  Updated: 2026-12-17T22:37:37Z
   Total Products: 47
 - [LOW STOCK](https://patbenatarandneilgiraldo.merchmadeeasy.com/collections/low-stock)
-  Updated: 2026-07-02T18:44:15Z
+  Updated: 2026-12-17T22:37:37Z
   Total Products: 12
 - [Tour Merch](https://patbenatarandneilgiraldo.merchmadeeasy.com/collections/2026-tour-merch)
-  Updated: 2026-12-03T12:13:32Z
+  Updated: 2026-12-21T12:08:39Z
   Total Products: 17
 - [2 for $12 or 3 for $15](https://patbenatarandneilgiraldo.merchmadeeasy.com/collections/memorial-day-vintage-tees)
-  Updated: 2026-12-01T06:00:26Z
+  Updated: 2026-12-17T22:37:37Z
   Total Products: 31
 - [EasyGift All Products](https://patbenatarandneilgiraldo.merchmadeeasy.com/collections/easygift-all-products): EasyGift all products collection
-  Updated: 2026-12-11T12:16:58Z
+  Updated: 2026-12-21T12:08:39Z
   Total Products: 115
 - [$10 and under](https://patbenatarandneilgiraldo.merchmadeeasy.com/collections/10-and-under)
-  Updated: 2026-12-11T12:16:58Z
+  Updated: 2026-12-17T22:37:37Z
   Total Products: 21
 - [Outerwear](https://patbenatarandneilgiraldo.merchmadeeasy.com/collections/outerwear)
-  Updated: 2026-12-01T06:00:29Z
+  Updated: 2026-12-17T22:37:37Z
   Total Products: 13
 - [Heartbreaker ](https://patbenatarandneilgiraldo.merchmadeeasy.com/collections/heartbreaker-)
-  Updated: 2026-12-11T12:16:58Z
+  Updated: 2026-12-21T12:08:39Z
   Total Products: 26
 - [Last Chance](https://patbenatarandneilgiraldo.merchmadeeasy.com/collections/last-chance)
-  Updated: 2026-12-01T06:00:26Z
+  Updated: 2026-12-17T22:37:37Z
   Total Products: 47
 - [Mystery Tees](https://patbenatarandneilgiraldo.merchmadeeasy.com/collections/mystery-tees)
-  Updated: 2026-06-29T16:09:28Z
+  Updated: 2026-12-16T17:06:14Z
   Total Products: 6
 
 ## Store Pages
