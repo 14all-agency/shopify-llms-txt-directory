@@ -6,12 +6,12 @@
 - Timezone: America/New_York
 - Created At: 2026-11-05T01:46:10Z
 - Contact Email: pawhaven84@gmail.com
-- Updated At: 2026-12-17T00:15:48.880Z
+- Updated At: 2026-12-24T00:16:17.551Z
 
 ## Products
 
 - [3-in-1 Pet Steam & Mist Grooming Brush for Cats & Dogs](https://pawhaven84.myshopify.com/products/3-in-1-pet-steam-mist-grooming-brush-for-cats-dogs): Turn Shedding Season Into a 2-Minute Calm Routine Tired of loose fur floating through the air every time you brush your pet? The 3-in-1 Pet Steam & Mist Grooming Brush combines gentle silicone bristles with a fine, cool water mist to trap loose hair, reduce static flyaways, and leave your cat or dog's coat smooth and clean. Why Pet Parents Love It: Less Flying Fur: A light water mist weighs down loose undercoat hair so it stays in the brush—not on your couch or clothes. Gentle Silicone Massage Tips: Soft, rounded bristles glide comfortably over sensitive skin without scratching. 3-in-1 Everyday Care: Detangles, lifts loose fur, and freshens coats between baths. USB Rechargeable & Lightweight: Compact handheld design with an easy-fill water tank—just add plain tap water (no harsh sprays required). What's Included: 1× 3-in-1 Pet Mist Grooming Brush, 1× USB Charging Cable. Shipping: Ships directly from our fulfillment partner in 7–13 business days with tracking.
-  Updated: 2026-12-10T20:06:08Z
+  Updated: 2026-12-17T07:49:44Z
   Vendor: Paw Haven
   Product Type: Pet Grooming
   Availability: Available
@@ -23,66 +23,66 @@
     Availability: Available
     Price: $21.99 USD
 - [SodaPup Bone eChew Nylon Dog Chew Toy | PawHaven](https://pawhaven84.myshopify.com/products/bone-echew-ultra-durable-nylon-dog-chew-toy-for-aggressive-chewers-usa-made): Shop the USA-made SodaPup Bone eChew, a nylon chew toy for medium and large dogs. Supervise chewing and replace when worn.
-  Updated: 2026-12-15T14:23:51Z
+  Updated: 2026-12-22T14:15:35Z
   Vendor: SodaPup/True Dogs, LLC
   Product Type: Nylon Dog Toys
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0849/1171/8639/files/bone-echew-ultra-durable-nylon-dog-chew-toy-for-aggressive-chewers-usa-made-4100801.jpg?v=1796923388
   Price: $12.99 USD
 - [KONG ZoomGroom Dog Grooming & Bath Brush | PawHaven](https://pawhaven84.myshopify.com/products/kong-zoomgroom-dog-grooming-bath-brush): Shop the KONG ZoomGroom rubber dog brush for dry grooming or bath time. Flexible rubber tips help lift loose hair and distribute shampoo.
-  Updated: 2026-12-13T19:14:28Z
+  Updated: 2026-12-21T23:14:36Z
   Vendor: Jeffers
   Product Type: Animal & Pet Supplies > Pet Grooming > Pet Combs & Brushes
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0849/1171/8639/files/kong-zoomgroom-dog-grooming-bath-brush-7700330.jpg?v=1796923385
   Price: $7.99 USD
 - [Farm to Pet Elk Antler Dog Chews | PawHaven](https://pawhaven84.myshopify.com/products/elk-antler-dog-chews-all-natural-whole-and-split-elk-antler-chews-for-dogs): Shop whole and split elk antler chews in multiple sizes. Choose by your dog's weight and chewing style; supervise and follow safety guidance.
-  Updated: 2026-12-16T21:38:06Z
+  Updated: 2026-12-23T22:42:31Z
   Vendor: Farm To Pet
   Product Type: Antler Dog Chew
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0849/1171/8639/files/elk-antler-dog-chews-all-natural-whole-and-split-elk-antler-chews-for-dogs-3267515.jpg?v=1796923570
-  - [Whole / Small (1-15 LBS)](https://pawhaven84.myshopify.com/products/elk-antler-dog-chews-all-natural-whole-and-split-elk-antler-chews-for-dogs?variant=51852234260719)
+  - [Whole / Small (1-15 lb)](https://pawhaven84.myshopify.com/products/elk-antler-dog-chews-all-natural-whole-and-split-elk-antler-chews-for-dogs?variant=51852234260719)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0849/1171/8639/files/elk-antler-dog-chews-all-natural-whole-and-split-elk-antler-chews-for-dogs-9758065.png?v=1796923690
     Price: $14.95 USD
-  - [Whole / Medium (15-35 LBS)](https://pawhaven84.myshopify.com/products/elk-antler-dog-chews-all-natural-whole-and-split-elk-antler-chews-for-dogs?variant=51852234293487)
+  - [Whole / Medium (15-35 lb)](https://pawhaven84.myshopify.com/products/elk-antler-dog-chews-all-natural-whole-and-split-elk-antler-chews-for-dogs?variant=51852234293487)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0849/1171/8639/files/elk-antler-dog-chews-all-natural-whole-and-split-elk-antler-chews-for-dogs-8923194.png?v=1796923750
     Price: $21.95 USD
-  - [Whole / Large (35+ LBS)](https://pawhaven84.myshopify.com/products/elk-antler-dog-chews-all-natural-whole-and-split-elk-antler-chews-for-dogs?variant=51852234326255)
+  - [Whole / Large (35+ lb)](https://pawhaven84.myshopify.com/products/elk-antler-dog-chews-all-natural-whole-and-split-elk-antler-chews-for-dogs?variant=51852234326255)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0849/1171/8639/files/elk-antler-dog-chews-all-natural-whole-and-split-elk-antler-chews-for-dogs-9013828.png?v=1796923510
     Price: $29.95 USD
-  - [Whole / Giant (35+ LBS)](https://pawhaven84.myshopify.com/products/elk-antler-dog-chews-all-natural-whole-and-split-elk-antler-chews-for-dogs?variant=51852234359023)
+  - [Whole / Giant (35+ lb)](https://pawhaven84.myshopify.com/products/elk-antler-dog-chews-all-natural-whole-and-split-elk-antler-chews-for-dogs?variant=51852234359023)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0849/1171/8639/files/elk-antler-dog-chews-all-natural-whole-and-split-elk-antler-chews-for-dogs-2175167.png?v=1796923630
     Price: $59.95 USD
-  - [Split / Small (1-15 LBS)](https://pawhaven84.myshopify.com/products/elk-antler-dog-chews-all-natural-whole-and-split-elk-antler-chews-for-dogs?variant=51852234391791)
+  - [Split / Small (1-15 lb)](https://pawhaven84.myshopify.com/products/elk-antler-dog-chews-all-natural-whole-and-split-elk-antler-chews-for-dogs?variant=51852234391791)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0849/1171/8639/files/elk-antler-dog-chews-all-natural-whole-and-split-elk-antler-chews-for-dogs-1162159.png?v=1796923630
     Price: $14.95 USD
-  - [Split / Medium (15-35 LBS)](https://pawhaven84.myshopify.com/products/elk-antler-dog-chews-all-natural-whole-and-split-elk-antler-chews-for-dogs?variant=51852234424559)
+  - [Split / Medium (15-35 lb)](https://pawhaven84.myshopify.com/products/elk-antler-dog-chews-all-natural-whole-and-split-elk-antler-chews-for-dogs?variant=51852234424559)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0849/1171/8639/files/elk-antler-dog-chews-all-natural-whole-and-split-elk-antler-chews-for-dogs-9054415.png?v=1796923630
     Price: $21.95 USD
-  - [Split / Large (35+ LBS)](https://pawhaven84.myshopify.com/products/elk-antler-dog-chews-all-natural-whole-and-split-elk-antler-chews-for-dogs?variant=51852234457327)
+  - [Split / Large (35+ lb)](https://pawhaven84.myshopify.com/products/elk-antler-dog-chews-all-natural-whole-and-split-elk-antler-chews-for-dogs?variant=51852234457327)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0849/1171/8639/files/elk-antler-dog-chews-all-natural-whole-and-split-elk-antler-chews-for-dogs-4848334.png?v=1796923809
     Price: $29.95 USD
-  - [Split / Giant (35+ LBS)](https://pawhaven84.myshopify.com/products/elk-antler-dog-chews-all-natural-whole-and-split-elk-antler-chews-for-dogs?variant=51852234490095)
+  - [Split / Giant (35+ lb)](https://pawhaven84.myshopify.com/products/elk-antler-dog-chews-all-natural-whole-and-split-elk-antler-chews-for-dogs?variant=51852234490095)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0849/1171/8639/files/elk-antler-dog-chews-all-natural-whole-and-split-elk-antler-chews-for-dogs-7075882.png?v=1796923690
     Price: $59.95 USD
 - [Flapping Bird Interactive Cat Toy | PawHaven](https://pawhaven84.myshopify.com/products/flapping-bird-interactive-cat-toy): Keep indoor cats engaged with a flapping bird toy featuring chirping sounds and soft faux fur. Explore this interactive cat toy at PawHaven.
-  Updated: 2026-12-16T19:25:09Z
+  Updated: 2026-12-22T18:14:43Z
   Vendor: Midfox
   Product Type: Pet Toys
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0849/1171/8639/files/flapping-bird-interactive-cat-toy-9586630.jpg?v=1796923389
   Price: $29.99 USD
 - [Hanes Men's Hoodie - EcoSmart Fleece Hooded Sweatshirt for Men & Women - Midweight Fleece - Big & Tall Available](https://pawhaven84.myshopify.com/products/hanes-mens-hoodie-ecosmart-fleece-hooded-sweatshirt-for-men-women-midweight-fleece-big-tall-available): Add comfort and warmth to your casual wardrobe with a Hanes EcoSmart® men's hoodie. Super soft and cozy, this hooded pullover is made with cotton sourced from American farms for a feel-good finish. Crafted with the Hanes quality you expect, it's made to hold its shape thanks to double-needle stitching at the neck and armholes. You'll appreciate classic hoodie details like ribbed cuffs and hem and a front kangaroo pocket. The perfect layering piece, this warm men's fleece sweatshirt is sure to become your new go-to sweatshirt. Fabric type 50% Cotton, 50% Polyester Care instructions Machine Wash Origin Imported Closure type Pull On About this item COZY FLEECE COMFORT - This unisex hoodie is made with soft midweight fleece that delivers the warmth and comfort you want for layering, lounging, commuting, or everyday casual wear without feeling overly bulky. EVERYDAY HOODIE ESSENTIAL - Available in a versatile pullover design with a classic hood, adjustable dyed-to-match drawcord, and kangaroo pocket, making it an easy choice for daily wear throughout the year. SOFT FLEECE CONSTRUCTION - Crafted from a cotton fleece blend, this hooded sweatshirt features ribbed cuffs and waistband for a comfortable fit that helps hold its shape. CLASSIC SWEATSHIRT STYLE - A split kangaroo pocket helps keep hands warm and provides convenient storage for small everyday essentials, while the hood offers additional coverage when needed. MADE FOR LASTING COMFORT - Double-needle stitching at the neck and armholes, pill-resistant fabric, and either a Tagless or tearaway tag design help provide comfort-focused wear day after day.
-  Updated: 2026-12-12T02:29:37Z
+  Updated: 2026-12-17T07:49:45Z
   Vendor: PawHaven
   Product Type: 
   Availability: Available
@@ -288,14 +288,14 @@
     Image: https://cdn.shopify.com/s/files/1/0849/1171/8639/files/hanes-mens-hoodie-ecosmart-fleece-hooded-sweatshirt-for-men-women-midweight-fleece-big-tall-available-3390483.jpg?v=1797006309
     Price: $10.62 USD
 - [Apple AirPods Pro 3 Wireless Earbuds with Active Noise Cancellation](https://pawhaven84.myshopify.com/products/apple-airpods-pro-3-wireless-earbuds-with-active-noise-cancellation): WORLD’S BEST IN-EAR ACTIVE NOISE CANCELLATION — Removes up to 2x more unwanted noise than AirPods Pro 2* so you can stay fully immersed in the moment.* BREAKTHROUGH AUDIO PERFORMANCE — Experience breathtaking, three-dimensional audio with AirPods Pro 3. A new acoustic architecture delivers transformed bass, detailed clarity so you can hear every instrument, and stunningly vivid vocals. HEART RATE SENSING — Built-in heart rate sensing lets you track your heart rate and calories burned for up to 50 different workout types.* With iPhone, you will have access to the Move ring, step count, and the new Workout Buddy,* powered by Apple Intelligence.* LIVE TRANSLATION — Communicate across language barriers using Live Translation,* enabled by Apple Intelligence.* EXTENDED BATTERY LIFE — Get up to 8 hours of listening time with Active Noise Cancellation on a single charge. Or up to 10 hours in Transparency using the Hearing Aid feature.* SECURE IN-EAR FIT — All-new ear tips, now in five sizes, provide a more secure, personalized fit and better audio performance across the board.* HEARING HEALTH — Take a hearing test in the comfort of your home.* Use the Hearing Aid feature, now with automatic Conversation Boost, for clearer communication.* And active Hearing Protection helps prevent exposure to loud environmental noise.* PERSONALIZED LISTENING — Next-generation Adaptive EQ customizes a sound signature for your unique ear geometry and fit.* And inward-facing microphones measure what you’re hearing for real-time adjustments. MAGICAL EXPERIENCE — Automatic Switching lets you seamlessly switch between your Apple devices.* And Audio Sharing lets you share a song or show between two sets of AirPods on your iPhone, iPad, or Apple TV.* › See more product details Brand Apple Color White Ear Placement In Ear Form Factor In Ear Impedance 24 ohm
-  Updated: 2026-12-11T21:08:32Z
+  Updated: 2026-12-17T07:49:45Z
   Vendor: PawHaven
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0849/1171/8639/files/apple-airpods-pro-3-wireless-earbuds-with-active-noise-cancellation-4394995.jpg?v=1797006187
   Price: $212.33 USD
 - [eos Shea Better Body Lotion- Vanilla Cashmere, 24-Hour Moisture, 16 fl oz](https://pawhaven84.myshopify.com/products/eos-shea-better-body-lotion-vanilla-cashmere-24-hour-moisture-16-fl-oz): Our sweet and nuzzly Vanilla Cashmere shea butter lotion for women captures the warmth of whipped vanilla, the softness of musk, and the coziness of caramel for a rich, luxurious fragrance with a sensual twist. eos 24 hour moisture body lotion with instantly moisturizing Shea Oil + lasting protection Shea Butter quickly absorbs for 24-hour hydration. Say hello to fast-absorption, lightweight, soft skin, and sustainable shea. Say goodbye to body lotions with greasiness, heaviness, and sticky residue. Enjoy the soothing benefits of this moisturizing lotion, exquisitely designed for lightweight, non-greasy, fast-absorbing application. About this item 24-HOUR DEEP HYDRATION: This scented moisturizing lotion delivers long-lasting hydration to relieve dry skin, leaving your whole body feeling smooth, radiant, and deeply replenished. SHEA BUTTER MOISTURE BARRIER: Powered by our nutrient-rich blend of 7 oils and butters, including wild-harvested shea butter and protective Vitamin E, to soften skin and lock in moisture. FAST-ABSORBING NON-GREASY FORMULA: A lightweight daily body moisturizer that glides on smoothly and absorbs instantly into the skin without leaving a heavy, sticky, or greasy residue. INTOXICATING VANILLA CASHMERE SCENT: Wraps your skin in the internet's favorite gourmand fragrance featuring sensory notes of whipped vanilla, cozy caramel, and soft musk. DERMATOLOGIST RECOMMENDED: Dermatologist-tested, hypoallergenic, and completely free of parabens, phthalates, and gluten. Cruelty-free and designed for your daily self-care routine. Ingredients Water/Eau, Glycerin, Caprylic/Capric Triglyceride, Cetyl Alcohol, Isopropyl Palmitate, Dicaprylyl Carbonate, Glyceryl Stearate SE, Dimethicone, Fragrance/Parfum, Butyrospermum Parkii (Shea) Butter, Butyrospermum Parkii (Shea) Oil, Helianthus Annuus (Sunflower) Seed Oil, Vanilla Planifolia Fruit Extract, Petrolatum, Mineral Oil (Huile Minérale), Carbomer, Caprylyl Glycol, Hexylene Glycol, Phenoxyethanol, Stearic Acid, Dimethiconol, Disodium EDTA, Sodium Hydroxide, Tocopheryl Acetate, Citric Acid
-  Updated: 2026-12-12T06:47:27Z
+  Updated: 2026-12-17T07:49:46Z
   Vendor: PawHaven
   Product Type: 
   Availability: Available
