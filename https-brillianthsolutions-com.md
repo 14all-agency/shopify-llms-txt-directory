@@ -6,15 +6,15 @@
 - Timezone: America/New_York
 - Created At: 2026-05-28T08:33:03Z
 - Contact Email: help@brillianthsolutions.com
-- Updated At: 2026-12-16T00:35:12.787Z
+- Updated At: 2026-12-24T00:35:18.134Z
 
 ## Collections
 
 - [Home page](https://brillianthsolutions.com/collections/frontpage)
-  Updated: 2026-05-28T10:15:36Z
+  Updated: 2026-12-16T17:15:46Z
   Total Products: 0
 - [Custom Product](https://brillianthsolutions.com/collections/custom-product)
-  Updated: 2026-10-05T16:09:42Z
+  Updated: 2026-12-16T17:15:46Z
   Total Products: 4
 
 ## Blogs
