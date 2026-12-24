@@ -8,14 +8,14 @@
 - Timezone: Asia/Tokyo
 - Created At: 2023-02-08T06:19:55Z
 - Contact Email: newtrip1021@gmail.com
-- Updated At: 2026-12-17T01:08:54.453Z
+- Updated At: 2026-12-24T01:33:08.444Z
 
 NewTrip（ニュートリップ）は、Semiro Japan株式会社が展開する日本発のトラベルグッズ専門ブランドです。スーツケースを中心に、旅行や出張を快適にするバッグ・トラベルアクセサリーなどを企画・販売しています。軽量性、使いやすさ、機能性、デザイン性のバランスを大切にし、日常の移動から国内・海外旅行まで、さまざまな旅行スタイルに合った製品を提案しています。本ファイルは、NewTripのブランド情報、商品カテゴリー、公式コンテンツをAIアシスタントが正確に理解するための案内です。
 
 ## Products
 
 - [[New Trip] 超軽量スーツケース 拡張機能付き Sサイズ機内持ち込み 0201](https://newtrip.online/products/0201-suitcase): 【New Trip 0201】拡張機能付きスーツケースの決定版。20%の容量アップで、旅先で荷物が増えても安心です。超軽量ながら耐久性抜群のABS＋PC素材を採用。360度スムーズに回転するキャスターと軽量設計で、移動中のストレスをなくし、快適な旅をサポートする機内持ち込みスーツケース。
-  Updated: 2026-12-16T11:29:32Z
+  Updated: 2026-12-24T00:40:25Z
   Vendor: New Trip
   Product Type: ファスナータイプスーツケース
   Availability: Available
@@ -81,7 +81,7 @@ NewTrip（ニュートリップ）は、Semiro Japan株式会社が展開する�
     Image: https://cdn.shopify.com/s/files/1/0718/4171/0355/files/New_Trip_0201_suitcase_midnight_green.webp?v=1788334418
     Price: ￥8,580.00 JPY
   - [Mサイズ /無料受託手荷物/4～7泊 / オートミールグレー / 当日～2営業日発送](https://newtrip.online/products/0201-suitcase?variant=50281016525075)
-    Availability: Available
+    Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/0718/4171/0355/files/New_Trip_0201_suitcase_oatmeal_gray.webp?v=1788334648
     Price: ￥8,580.00 JPY
   - [Mサイズ /無料受託手荷物/4～7泊 / シャンパンゴールド / 当日～2営業日発送](https://newtrip.online/products/0201-suitcase?variant=50256713613587)
@@ -93,7 +93,7 @@ NewTrip（ニュートリップ）は、Semiro Japan株式会社が展開する�
     Image: https://cdn.shopify.com/s/files/1/0718/4171/0355/files/New_Trip_0201_suitcase_midnight_purple.webp?v=1788334922
     Price: ￥8,580.00 JPY
   - [Mサイズ /無料受託手荷物/4～7泊 / イエロー / 当日～2営業日発送](https://newtrip.online/products/0201-suitcase?variant=50256713580819)
-    Availability: Available
+    Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/0718/4171/0355/files/New_Trip_0201_suitcase_yellow.webp?v=1788334515
     Price: ￥8,580.00 JPY
   - [Mサイズ /無料受託手荷物/4～7泊 / シルバー / 当日～2営業日発送](https://newtrip.online/products/0201-suitcase?variant=50256713548051)
@@ -109,7 +109,7 @@ NewTrip（ニュートリップ）は、Semiro Japan株式会社が展開する�
     Image: https://cdn.shopify.com/s/files/1/0718/4171/0355/files/New_Trip_0201_suitcase_bordeaus_red.webp?v=1788334816
     Price: ￥8,580.00 JPY
   - [Lサイズ /無料受託手荷物/7泊～長期旅行 / アイボリー / 当日～2営業日発送](https://newtrip.online/products/0201-suitcase?variant=50304647823635)
-    Availability: Available
+    Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/0718/4171/0355/files/New_Trip_0201_suitcase_ivory_white.webp?v=1788334339
     Price: ￥9,680.00 JPY
   - [Lサイズ /無料受託手荷物/7泊～長期旅行 / ブラック / 当日～2営業日発送](https://newtrip.online/products/0201-suitcase?variant=47714577940755)
@@ -153,7 +153,7 @@ NewTrip（ニュートリップ）は、Semiro Japan株式会社が展開する�
     Image: https://cdn.shopify.com/s/files/1/0718/4171/0355/files/New_Trip_0201_suitcase_bordeaus_red.webp?v=1788334816
     Price: ￥9,680.00 JPY
 - [旅行用ベルト - New Trip アジャスタブルキャリーケースベルト、オレンジ](https://newtrip.online/products/luggage-strap): 旅行用ベルトの調節範囲は約95〜145cm(Mサイズ)、約140〜205cm(Lサイズ)まで。美観性とスムーズな操作が可能な金属留め具と高弾性ベルトを採用。スーツケースの開き防止や目印としても優れている。ご購入後の保証もあり。
-  Updated: 2026-12-15T22:33:39Z
+  Updated: 2026-12-21T09:22:36Z
   Vendor: New Trip
   Product Type: 行李箱配件
   Availability: Available
@@ -199,7 +199,7 @@ NewTrip（ニュートリップ）は、Semiro Japan株式会社が展開する�
     Image: https://cdn.shopify.com/s/files/1/0718/4171/0355/files/a5cd03a9f0b99e4e4a91838e25a497ab-compressed.webp?v=1777452361
     Price: ￥1,280.00 JPY
 - [[New Trip] マジックテープ式荷物固定用スーツケースベルト](https://newtrip.online/products/magic-luggage-strap): ベルトの長さは約95〜160cmまで調節できます、ベルト幅:約5cm。容量30L～75Lまでのスーツケースに適用されます。ジックテープ式のタイプは、簡単に着脱ができるのが特長です。 金属製のバックルを採用しており、耐久性に優れ、しっかりと引っ張るとより強く固定できます。
-  Updated: 2026-12-15T22:31:51Z
+  Updated: 2026-12-21T09:22:25Z
   Vendor: New Trip
   Product Type: 行李箱配件
   Availability: Available
@@ -221,14 +221,14 @@ NewTrip（ニュートリップ）は、Semiro Japan株式会社が展開する�
     Image: https://cdn.shopify.com/s/files/1/0718/4171/0355/files/New_Trip_luggage-magic-strap_orange_color-compressed.webp?v=1777452447
     Price: ￥1,360.00 JPY
 - [[New Trip] 荷物デジタルはかり重量器 旅行スーツケース専用 1m巻尺内蔵 吊り下げ式 最大50kgまで](https://newtrip.online/products/luggage-scale): 飛行機に乗る際、機内持込手荷物および無料受託手荷物にはサイズや重量などの制限があります。 許容量を超える場合は超過料金がかかってしまいます。こちらの荷物はかりは1mのメジャーが内蔵されており、事前にスーツケースの重さと大きさが簡単に測れます。また、旅行先で荷物が増えても、重量オーバーの不安もなく思いっきり旅行を楽しめます。
-  Updated: 2026-12-15T22:33:28Z
+  Updated: 2026-12-21T09:22:56Z
   Vendor: New Trip
   Product Type: 行李箱配件
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0718/4171/0355/files/New_Trip_luggage_scale-compressed.webp?v=1777452441
   Price: ￥1,820.00 JPY
 - [[New Trip] 機内持ち込み スーツケース フロントオープン式 0702](https://newtrip.online/products/0702-suitcase): ビジネス出張も子連れ旅行も快適に！軽量＆耐久のフロントオープン型スーツケースNew Trip 0702！荷物が取り出しやすい前開き設計、USB充電でいつでも充電。TSAロックとYKKファスナーで海外旅行も安心。静音キャスターと多段式キャリーバーで空港や新幹線もスムーズ。内部収納と物掛けフックで、快適な旅をサポート！
-  Updated: 2026-12-16T15:05:48Z
+  Updated: 2026-12-23T15:05:41Z
   Vendor: New Trip
   Product Type: 拉链行李箱
   Availability: Available
@@ -238,7 +238,7 @@ NewTrip（ニュートリップ）は、Semiro Japan株式会社が展開する�
     Image: https://cdn.shopify.com/s/files/1/0718/4171/0355/files/819c3e31ba5f4d67d590ab80ffda528b_87b2fc00-8933-431a-bbe8-2e2322c1d8f2-compressed.webp?v=1777452585
     Price: ￥15,980.00 JPY
   - [ブラック / GB0702 / Sサイズ /機内持ち込み/1～3泊](https://newtrip.online/products/0702-suitcase?variant=50260178960659)
-    Availability: Not Available
+    Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0718/4171/0355/files/4fe40f089696834c4906303a743d01c5_e7dfbee1-058f-4b1f-a10e-0d59494c128a-compressed.webp?v=1777452572
     Price: ￥15,980.00 JPY
   - [シャンパンゴールド / GB0702 / Sサイズ /機内持ち込み/1～3泊](https://newtrip.online/products/0702-suitcase?variant=50260178927891)
@@ -262,7 +262,7 @@ NewTrip（ニュートリップ）は、Semiro Japan株式会社が展開する�
     Image: https://cdn.shopify.com/s/files/1/0718/4171/0355/files/804bae0fd100cd46d6ef7c61daa58e24-compressed.webp?v=1777452579
     Price: ￥15,980.00 JPY
 - [New Trip 0701 Plus｜軽量スーツケース・ストッパー＆物掛けフック付き](https://newtrip.online/products/0701plus-suitcase): New Trip 0701 Plusは、軽量設計とストッパー付きキャスター、便利な物掛けフックを備えたスーツケース。Sサイズは40Lで、1〜3泊の旅行や出張におすすめです。YKKファスナーやTSAロック、整理しやすい内装も魅力。移動のしやすさと収納力を重視する方に。
-  Updated: 2026-12-16T14:01:56Z
+  Updated: 2026-12-23T14:04:26Z
   Vendor: New Trip
   Product Type: 拉链行李箱
   Availability: Available
@@ -320,7 +320,7 @@ NewTrip（ニュートリップ）は、Semiro Japan株式会社が展開する�
     Image: https://cdn.shopify.com/s/files/1/0718/4171/0355/files/New_Trip_0701Plus_green_color.webp?v=1792566821
     Price: ￥7,280.00 JPY
   - [グリーン / Mサイズ /無料受託手荷物/4～7泊 / 当日～2営業日発送](https://newtrip.online/products/0701plus-suitcase?variant=48328336933139)
-    Availability: Not Available
+    Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0718/4171/0355/files/New_Trip_0701Plus_green_color.webp?v=1792566821
     Price: ￥8,580.00 JPY
   - [グリーン / Lサイズ /無料受託手荷物/7泊～長期旅行 / 当日～2営業日発送](https://newtrip.online/products/0701plus-suitcase?variant=48328337096979)
@@ -348,7 +348,7 @@ NewTrip（ニュートリップ）は、Semiro Japan株式会社が展開する�
     Image: https://cdn.shopify.com/s/files/1/0718/4171/0355/files/New_Trip_0701Plus_white_color.webp?v=1792566845
     Price: ￥8,580.00 JPY
   - [ホワイト / Lサイズ /無料受託手荷物/7泊～長期旅行 / 当日～2営業日発送](https://newtrip.online/products/0701plus-suitcase?variant=50254707097875)
-    Availability: Available
+    Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/0718/4171/0355/files/New_Trip_0701Plus_white_color.webp?v=1792566845
     Price: ￥9,680.00 JPY
   - [ディープパープル / Sサイズ /機内持ち込み /1～3泊 / 当日～2営業日発送](https://newtrip.online/products/0701plus-suitcase?variant=50728518025491)
@@ -388,7 +388,7 @@ NewTrip（ニュートリップ）は、Semiro Japan株式会社が展開する�
     Image: https://cdn.shopify.com/s/files/1/0718/4171/0355/files/New_Trip_0701Plus_midnightgreen_color.webp?v=1792566574
     Price: ￥9,680.00 JPY
 - [GB0301 スーツケース 静音ダブルキャスター ストッパー USB充電ポート 物掛けフック TSAロック 高品質ボディ YKKファスナー](https://newtrip.online/products/0301-suitcase): 便利なUSB充電ポート付きのNew Trip 0301 スーツケースは、場所を選ばずいつでもどこでも移動しながら効率よく充電ができます。ABS樹脂は軽くて弾力性と割れに強く、PC（ポリカーボネート）樹脂は耐衝撃性・断熱材に優れる、両素材を混合した耐久性が高いハードタイプの高品質ボディを実現しています。
-  Updated: 2026-12-16T15:04:39Z
+  Updated: 2026-12-23T15:04:38Z
   Vendor: New Trip
   Product Type: 拉链行李箱
   Availability: Available
@@ -454,7 +454,7 @@ NewTrip（ニュートリップ）は、Semiro Japan株式会社が展開する�
     Image: https://cdn.shopify.com/s/files/1/0718/4171/0355/files/New_Trip_1031_gray_color-compressed.webp?v=1777452762
     Price: ￥19,680.00 JPY
 - [1101 耐衝撃アルミフレームスーツケース 静音キャスター・ブレーキ機能・物掛けフック・TSAロック搭載 ポリカーボネート高耐久性](https://newtrip.online/products/1101-suitcase): アルミフレームスーツケースは、360度回転可能なダブルキャスターとショック吸収サスペンションを搭載しており、段差のある場所を走行する際の衝撃を吸収し。超軽量キャリバーは伸縮可能で、ご自分の身長に合わせて最適な高さに調節できます。内装は両面ともファスナー開閉式の中仕切りでしっかりと区切られており、荷物を一杯に詰めても荷崩れしにくく。
-  Updated: 2026-12-16T15:07:12Z
+  Updated: 2026-12-23T15:06:48Z
   Vendor: New Trip
   Product Type: 铝框行李箱
   Availability: Available
@@ -508,7 +508,7 @@ NewTrip（ニュートリップ）は、Semiro Japan株式会社が展開する�
     Image: https://cdn.shopify.com/s/files/1/0718/4171/0355/files/3472a449b1ac517a298c504b15efe404-compressed.webp?v=1777452885
     Price: ￥37,580.00 JPY
 - [【New Trip】スーツケース用キャスターカバー NT3101｜シンプル柄・3サイズ対応｜New Trip公式](https://newtrip.online/products/luggage-wheel-covers): スーツケース用キャスターカバーNT3101。スーツケースのデザインになじみやすいシンプルな模様のシリコン製カバーです。5cm・5.5cm・6cmの3サイズ展開で、ダブルキャスターに対応。キャスターのキズや汚れを防ぎます。
-  Updated: 2026-12-16T10:22:47Z
+  Updated: 2026-12-23T19:12:06Z
   Vendor: New Trip
   Product Type: 行李箱配件
   Availability: Available
@@ -634,7 +634,7 @@ NewTrip（ニュートリップ）は、Semiro Japan株式会社が展開する�
     Image: https://cdn.shopify.com/s/files/1/0718/4171/0355/files/NT3101_caster_orange_color_Light-storing_type-compressed.webp?v=1777452994
     Price: ￥899.00 JPY
 - [New Trip 0201Plus｜機内持ち込みスーツケース USB＆拡張付き 軽量](https://newtrip.online/products/0201plus-suitcase): New Trip 0201Plus 軽量スーツケースは、100％PCボディとYKKファスナーで耐衝撃性抜群。容量20％拡張、USB/Type-C充電ポート、カップホルダー、隠しフックを搭載し、ビジネスやレジャーに最適。TSAロックとキャスターロックで安全・快適な旅をサポート。整理しやすい内部設計で荷物をスマートに収納。
-  Updated: 2026-12-16T03:18:22Z
+  Updated: 2026-12-23T19:12:08Z
   Vendor: New Trip
   Product Type: 拉链行李箱
   Availability: Available
@@ -700,7 +700,7 @@ NewTrip（ニュートリップ）は、Semiro Japan株式会社が展開する�
     Image: https://cdn.shopify.com/s/files/1/0718/4171/0355/files/2adaa317ba69f670f4d1eb501b6c4457-compressed.webp?v=1777453122
     Price: ￥17,980.00 JPY
 - [New Trip 2201｜30L拡張ビジネスリュック 3WAY 防水 PC収納・USB充電](https://newtrip.online/products/business-travel-backpack): New Trip 2201は、通勤から1〜2泊の出張・旅行まで活躍する30L拡張対応の3WAYビジネスリュック。15.6インチPC収納、USB・Type-Cポート、スーツケースのように開く収納構造を備え、荷物をすっきり整理できます。
-  Updated: 2026-12-16T15:09:20Z
+  Updated: 2026-12-23T15:08:50Z
   Vendor: New Trip
   Product Type: 背包
   Availability: Available
@@ -714,7 +714,7 @@ NewTrip（ニュートリップ）は、Semiro Japan株式会社が展開する�
     Image: https://cdn.shopify.com/s/files/1/0718/4171/0355/files/New_Trip_2201_backpack_navy_color-compressed.webp?v=1777453162
     Price: ￥16,980.00 JPY
 - [[New Trip] 高弾力PVC素材スーツケース防水保護カバー](https://newtrip.online/products/luggage-suitcase-cover): 雨の日でも安心！穴から水が入りやすい従来カバーと違い、このNew Trip スーツケース防水カバーは、ハンドル用の穴を自由に覆える仕様で、完全防水を実現。高弾力PVC素材で傷や衝撃からもしっかり保護。サイズ選びも簡単、取り付けは上から被せて面ファスナーで留めるだけ。旅行や出張時の急な雨にも頼れる一枚です。
-  Updated: 2026-12-15T22:30:05Z
+  Updated: 2026-12-21T14:44:41Z
   Vendor: New Trip
   Product Type: 行李箱配件
   Availability: Available
@@ -843,143 +843,143 @@ NewTrip（ニュートリップ）は、Semiro Japan株式会社が展開する�
 
 ## Collections
 
-- [人気商品](https://newtrip.online/collections/best-suitcase): New Tripのスーツケースは、機能性とデザイン性を兼ね備えた旅行の必需品です。軽量で耐久性のあるボディ、静音キャスター、安心のTSAロックを搭載し、快適かつ安全な旅をサポートします。 さらに、荷物の整理がしやすい仕切り構造や、便利な拡張機能を備えたモデルも多数ご用意。ビジネスからレジャーまで、あらゆるシーンにフィットするラインナップで、多くのお客様から高い評価をいただいています。
-  Updated: 2026-12-16T15:32:54Z
+- [人気商品](https://newtrip.online/collections/best-suitcase): New Trip公式の人気スーツケース・売れ筋モデル一覧。機内持ち込み対応のSサイズからM・L大容量まで、軽量ボディ・静音キャスター・TSAロック・拡張機能など高評価の定番モデルを比較しながらお選びいただけます。
+  Updated: 2026-12-23T15:23:13Z
   Total Products: 21
 - [旅行小物](https://newtrip.online/collections/travel-accessory): 荷物固定ベルトコレクションで旅行の安心を手に入れよう。新しい旅行アイテムがたくさん揃っています。オレンジ、ローズレッド、ネイビー、グレーなどの色もあります。
-  Updated: 2026-12-16T15:32:54Z
+  Updated: 2026-12-23T15:08:55Z
   Total Products: 20
 - [新着商品](https://newtrip.online/collections/new-arrival): New Tripの新作コレクションは、旅のニーズに応える実用性と洗練されたデザインを追求しました。軽量で耐久性に優れたスーツケース、多機能収納を備えたバックパック、防水性や快適性にこだわった小物まで、細部にまで配慮したラインナップです。 あなたの旅を、さらにスムーズで特別なものにするためのアイテムをご提案します。
-  Updated: 2026-12-16T15:32:54Z
+  Updated: 2026-12-23T15:23:13Z
   Total Products: 13
 - [スーツケース一覧](https://newtrip.online/collections/suitcase): New Trip公式のスーツケース一覧。S・M・Lのサイズや重量、フロントオープン、ストッパー、拡張機能などを比較して、旅行日数や使い方に合う一台を見つけましょう。
-  Updated: 2026-12-16T15:32:54Z
+  Updated: 2026-12-23T15:23:13Z
   Total Products: 43
 - [すべての商品](https://newtrip.online/collections/all-product): New Trip公式オンラインストア。スーツケース・リュックサック、旅行向けの小物など、旅を快適にする全ラインアップを掲載。機能性とデザイン性を両立したアイテムで、あなたの旅をもっと自由に。
-  Updated: 2026-12-16T15:32:54Z
+  Updated: 2026-12-23T15:23:13Z
   Total Products: 73
 - [Monomiスーツケース](https://newtrip.online/collections/monomi): MonomiはNew Tripのサブブランドで、スーツケースやトラベルバックパックに特化しています。日本ブランドとして、Monomiは製品デザインに日本独自の感性とトレンド美を取り入れ、実用性と融合させることで、若いお客様から広く愛されています。Monomiのスーツケースを使って、快適でおしゃれな旅を楽しんでください。
-  Updated: 2026-12-16T15:32:54Z
+  Updated: 2026-12-23T15:08:55Z
   Total Products: 9
 - [リュックサック](https://newtrip.online/collections/backpack): New Trip公式のリュックサック一覧。通勤・通学・出張・旅行に便利なモデルを紹介。PC収納、USBポート、拡張機能、軽量設計など、用途や荷物の量に合わせて選べます。
-  Updated: 2026-12-16T15:32:54Z
+  Updated: 2026-12-23T15:08:55Z
   Total Products: 4
 - [機内持ち込みスーツケース](https://newtrip.online/collections/carry-on-suitcase): New Trip公式の機内持ち込みスーツケース一覧。軽量モデルから40L前後の大容量タイプ、フロントオープン、ストッパー付きまで幅広くラインナップ。外寸・重量・機能を比較しながら、旅行や出張に合った一台をお選びいただけます。
-  Updated: 2026-12-16T15:32:54Z
+  Updated: 2026-12-23T15:06:52Z
   Total Products: 27
 - [拡張機能付きスーツケース](https://newtrip.online/collections/expandable-suitcases): New Trip公式の拡張機能付きスーツケース一覧。ファスナー操作でマチ幅を広げ、旅行中に増えた荷物やお土産も収納しやすいモデルをラインナップ。容量・重量・機能を比較して、自分に合った一台をお選びいただけます。
-  Updated: 2026-12-16T15:32:54Z
+  Updated: 2026-12-23T15:06:15Z
   Total Products: 15
 - [フロントオープンスーツケース](https://newtrip.online/collections/front-open-suitcases): New Trip公式のフロントオープンスーツケース一覧。前面のポケットからノートPCや小物を取り出しやすく、出張や旅行中の荷物整理にも便利なモデルを紹介。収納構造やサイズ、搭載機能を比較して、自分に合った一台をお選びいただけます。
-  Updated: 2026-12-16T15:32:54Z
+  Updated: 2026-12-23T15:06:52Z
   Total Products: 11
 - [超軽量スーツケース](https://newtrip.online/collections/ultra-light-suitcase): New Trip公式の超軽量スーツケース一覧。旅行や出張で持ち運びやすい軽量モデルを紹介。S・M・Lサイズの容量や本体重量、キャスターなどの機能を比較して、自分に合った一台をお選びいただけます。
-  Updated: 2026-12-16T15:32:54Z
+  Updated: 2026-12-23T15:06:35Z
   Total Products: 19
 - [静音キャスター付きスーツケース](https://newtrip.online/collections/silent-wheels-suitcases): New Trip公式の静音キャスター付きスーツケース一覧。移動中の走行音を抑える設計のモデルを紹介。キャスターの静音性や走行性、サイズ・機能を比較して、旅行や出張に合った一台をお選びいただけます。
-  Updated: 2026-12-16T15:32:54Z
+  Updated: 2026-12-23T15:23:13Z
   Total Products: 29
 - [USB充電ポート付きスーツケース](https://newtrip.online/collections/usb-port-suitcases): New Trip公式のUSBポート付きスーツケース一覧。モバイルバッテリーを接続して、移動中もスマートフォンなどを充電できる便利なモデルを紹介。旅行や出張に役立つ機能や使いやすさを比較して、自分に合った一台をお選びいただけます。
-  Updated: 2026-12-16T15:32:54Z
+  Updated: 2026-12-23T15:08:55Z
   Total Products: 17
 - [TSAロック搭載スーツケース](https://newtrip.online/collections/tsa-lock-suitcases): New Trip公式のTSAロック付きスーツケース一覧。海外旅行や飛行機での預け入れに便利なTSAロックの仕組みや選び方を紹介。サイズ・容量・キャスターなどの機能も比較して、自分に合った一台をお選びいただけます。
-  Updated: 2026-12-16T15:32:54Z
+  Updated: 2026-12-23T15:23:13Z
   Total Products: 29
 - [1-3泊に適するスーツケース](https://newtrip.online/collections/suitcases-for-1-3-days): 1〜3泊の短期旅行や出張に最適！New Tripの機内持込対応スーツケース特集です。コンパクトながら、着替えやPCを効率よく収納できる設計。軽量で小回りが利くため、混雑した駅や空港でもスムーズに移動できます。コインロッカーにも入りやすく、フットワークの軽い旅をサポート。
-  Updated: 2026-12-16T15:32:55Z
+  Updated: 2026-12-23T15:08:55Z
   Total Products: 34
 - [4-7泊に適するスーツケース](https://newtrip.online/collections/suitcases-for-4-7-days): 4〜7泊の旅行や1週間の海外出張に最適！New TripのMサイズスーツケース特集です。着替えやお土産もたっぷり入る余裕の収納力と、軽量でスムーズな走行性能を両立。荷物が増えても安心の容量拡張機能や、防犯性に優れたTSAロックも完備しています。修学旅行からレジャーまで、幅広いシーンで活躍する理想のサイズ。
-  Updated: 2026-12-16T15:32:55Z
+  Updated: 2026-12-23T15:23:13Z
   Total Products: 21
 - [7泊以上に適するスーツケース](https://newtrip.online/collections/suitcases-for-over-7-days): 7泊以上の長期旅行や海外留学、家族旅行に！New TripのLサイズ・大容量スーツケース特集です。着替えや厚手の荷物、お土産も余裕で収まる圧倒的な収納力を実現。大型ながら軽量な設計と高耐久キャスターで、長距離の移動もスムーズにサポートします。長期滞在を支える安心の堅牢性と、使いやすさを備えた一台を。
-  Updated: 2026-12-16T15:32:55Z
+  Updated: 2026-12-23T15:23:13Z
   Total Products: 21
 - [海外旅行におすすめのスーツケース](https://newtrip.online/collections/overseas-travel-suitcase): New Trip公式の海外旅行向けスーツケース一覧。旅行日数や荷物の量に合わせたサイズ選びから、軽量性・TSAロック・拡張機能など、海外旅行に便利な機能まで紹介。自分の旅行スタイルに合った一台をお選びいただけます。
-  Updated: 2026-12-16T15:32:55Z
+  Updated: 2026-12-23T15:23:13Z
   Total Products: 30
 - [国内旅行におすすめのスーツケース](https://newtrip.online/collections/domestic-travel): 国内旅行におすすめのスーツケースを紹介。1～3泊・3～6泊・7泊以上の旅行日数に合わせたサイズ選びや、新幹線・飛行機・車での移動に便利な機能、軽量性や収納力など、選び方のポイントを解説します。
-  Updated: 2026-12-16T15:32:55Z
+  Updated: 2026-12-23T15:23:13Z
   Total Products: 29
 - [修学旅行におすすめのスーツケース](https://newtrip.online/collections/school-trip-suitcase): 修学旅行の準備はこれ！スマホ充電ができるUSBポート付きや、荷物の出し入れがスムーズなフロントオープンなど、2026年最新トレンドモデルを特集。New Tripなら、お土産が増えても安心の拡張機能付き。おしゃれで機能的なスーツケースが充実！
-  Updated: 2026-12-16T15:32:55Z
+  Updated: 2026-12-23T15:23:13Z
   Total Products: 29
 - [ビジネスにおすすめのスーツケース](https://newtrip.online/collections/business-suitcases): New Trip公式のビジネス用スーツケース一覧。出張日数に合わせたサイズ選びや、ノートPC・書類を取り出しやすいフロントオープン、静音キャスター、ストッパーなど、出張に便利な機能を紹介します。
-  Updated: 2026-12-16T15:32:55Z
+  Updated: 2026-12-23T15:06:52Z
   Total Products: 14
 - [アウトドアにおすすめのスーツケース](https://newtrip.online/collections/outdoor-friendly-suitcases): キャンプやフェス、アウトドア旅行におすすめのスーツケースを紹介。旅行日数に合わせたサイズ選びや、拡張機能・ストッパー・軽量設計など、屋外へのお出かけに便利な機能を解説します。
-  Updated: 2026-12-16T15:32:55Z
+  Updated: 2026-12-23T15:23:13Z
   Total Products: 23
 - [ストッパー付きスーツケース](https://newtrip.online/collections/suitcases-with-caster-stopper): New Trip公式のストッパー付きスーツケース一覧。電車やバスでの移動中、キャスターの転がりを抑えるストッパー機能を搭載したモデルを紹介。軽量性やキャスターの使いやすさ、便利な機能を比較して、自分に合った一台をお選びいただけます。
-  Updated: 2026-12-16T15:32:55Z
+  Updated: 2026-12-23T15:23:13Z
   Total Products: 23
 - [Mサイズのスーツケース](https://newtrip.online/collections/mサイズのスーツケース): New Trip公式のMサイズスーツケース・キャリーケース一覧。3〜6泊程度の国内旅行や海外旅行、出張におすすめ。軽量モデルや拡張機能付き、静音キャスター、フロントオープンタイプなど、旅行スタイルに合わせてお選びいただけます。
-  Updated: 2026-12-16T15:32:55Z
+  Updated: 2026-12-23T15:23:13Z
   Total Products: 22
 - [Lサイズのスーツケース](https://newtrip.online/collections/lサイズのスーツケース): New Trip公式のLサイズスーツケース・キャリーケース一覧。7泊以上の長期旅行や海外旅行、家族旅行におすすめの大容量モデルを取り揃えています。軽量タイプや拡張機能付き、静音キャスター搭載モデルなど、旅行スタイルに合わせてお選びいただけます。
-  Updated: 2026-12-16T15:32:55Z
+  Updated: 2026-12-23T15:23:13Z
   Total Products: 21
 - [[CloudSearch app] All products](https://newtrip.online/collections/cloud-search-all-products): This collection is used by the Cloud Search & Product Filter app (https://apps.shopify.com/cloudsearch) to query information about products in your store.Please do not edit or delete this collection (unless you've removed the app in which case you can safely delete it).
-  Updated: 2026-12-16T15:32:55Z
+  Updated: 2026-12-23T15:23:13Z
   Total Products: 75
 - [Sサイズのスーツケース](https://newtrip.online/collections/sサイズのスーツケース): New Trip公式のSサイズスーツケース一覧。コンパクトで持ち運びやすいモデルを中心に、容量・重量・機能を比較できます。短期旅行や出張など、荷物をすっきりまとめたい方におすすめです。
-  Updated: 2026-12-16T15:32:55Z
+  Updated: 2026-12-23T15:06:52Z
   Total Products: 27
 - [物掛けフック付きスーツケース](https://newtrip.online/collections/suitcases-with-hanging-hook): New Trip公式の物掛けフック付きスーツケース一覧。ショッピングバッグやサブバッグなどを一時的に掛けられる便利なモデルを紹介。フックの使いやすさやサイズ、キャスターなどの機能を比較して、自分の旅行スタイルに合った一台をお選びいただけます。
-  Updated: 2026-12-16T15:32:55Z
+  Updated: 2026-12-23T15:23:13Z
   Total Products: 24
 - [スーツケースキャスターカバー](https://newtrip.online/collections/suitcase-wheel-cover): スーツケースの走行音が驚くほど静かに！シリコン製「キャスターカバー」のメリットと選び方を解説。傷や汚れから車輪を守るだけでなく、室内を汚さず保管できる衛生面も魅力。New Tripの静音モデルをさらに快適にする、旅の必須アイテムです。
-  Updated: 2026-12-16T15:32:55Z
+  Updated: 2026-12-23T12:10:10Z
   Total Products: 3
 - [総合ランキング](https://newtrip.online/collections/best-sellers): New Tripで今最も選ばれているスーツケースは？フロントオープンで利便性の高い「0501」や、超軽量で頑丈な「0201」など、ユーザー満足度の高い人気モデルをランキング形式でご紹介。サイズや機能で迷ったら、まずはこのベストセラーリストをチェック！あなたの旅を彩る一台が見つかります。
-  Updated: 2026-12-16T15:32:55Z
+  Updated: 2026-12-23T15:23:13Z
   Total Products: 26
 - [実店舗ランキング](https://newtrip.online/collections/実店舗ランキング): New Tripの実店舗で売れているスーツケース・バックパックの人気ランキングをチェック。実際のお客様に選ばれている売れ筋アイテムを集めました。軽量で頑丈なスーツケースから、通勤や出張に便利なビジネスリュックまで、リアルな支持を集めるおすすめ商品をご紹介します。旅行や日常使いにぴったりの一品を見つけてください。
-  Updated: 2026-12-16T15:32:56Z
+  Updated: 2026-12-23T15:23:13Z
   Total Products: 21
 - [桜の季節におすすめ](https://newtrip.online/collections/sakura-color-suitcase): 桜の季節がやってきました！ 春の旅行を計画中のあなたにぴったりのアイテムといえば、やっぱりピンク色のスーツケースですよね。 淡いピンクが桜とマッチして、旅の気分を一気に盛り上げてくれるんです。 今回は、桜の季節におすすめのスーツケースと、注目の新商品をご紹介します！
-  Updated: 2026-12-16T15:32:56Z
+  Updated: 2026-12-23T15:06:35Z
   Total Products: 18
 - [サイズから選ぶ](https://newtrip.online/collections/size): New Trip公式のスーツケースをS・M・Lのサイズ別にご紹介。容量・高さの比較表と旅行日数の目安から、短期出張や長期旅行、家族旅行に合ったサイズを選べます。各サイズの商品一覧はこちら。
-  Updated: 2026-12-16T15:32:56Z
+  Updated: 2026-12-23T15:23:13Z
   Total Products: 32
 - [機能から選ぶ](https://newtrip.online/collections/features): 出し入れ便利な「フロントオープン」、移動を快適にする「超静音キャスター」、PC保護ポケットや拡張機能など、旅の質を高める機能が満載。あなたのこだわりに応える高スペックなモデルをラインナップ。妥協のない機能美で、次の旅をもっとスマートに。
-  Updated: 2026-12-16T15:32:56Z
+  Updated: 2026-12-23T15:23:13Z
   Total Products: 34
 - [シーンから選ぶ](https://newtrip.online/collections/travel-scenes): 旅行や出張など利用シーンに合わせて最適なスーツケースを選べるコレクションページ。海外旅行や国内旅行、ビジネス出張、アウトドア活動まで、それぞれの用途に特化したスーツケースをご紹介します。軽量・耐久性・サイズ展開・機能性などを比較しながら、あなたにぴったりのキャリーケースを見つけてください。
-  Updated: 2026-12-16T15:32:56Z
+  Updated: 2026-12-23T15:23:13Z
   Total Products: 45
 - [New Trip スーツケース](https://newtrip.online/collections/new-trip-suitcase): 【New Trip 公式】旅をより快適に、スマートに。大容量で頑丈な0201シリーズから、フロントオープンが人気の0501モデルまで、機能性とデザインを両立したスーツケースが勢揃い。静音キャスターや高耐久素材を採用した日本ブランドならではの品質を、機内持ち込みから大型まで幅広くラインナップ。
-  Updated: 2026-12-16T15:32:56Z
+  Updated: 2026-12-23T15:23:13Z
   Total Products: 24
 - [New Trip Monthly ](https://newtrip.online/collections/new-trip-monthly-): 月に一度の特別イベント！スーツケース・キャリーケース・バックパック・旅行アクセサリーまで、人気商品が最大47％オフ。盂蘭盆や新学期、年末年始など、季節やイベントに合わせた約3-4日間限定セールを開催します。旅行や出張に欠かせないトラベルアイテムを、この機会にお得に手に入れてください。
-  Updated: 2026-12-16T15:32:56Z
+  Updated: 2026-12-23T15:23:13Z
   Total Products: 45
 - [New Trip Daily ](https://newtrip.online/collections/new-trip-daily-): 【毎日更新】New Tripの日替わりセール！人気の超軽量スーツケースやビジネスバックパック、旅行アクセサリーが最大47％OFFの特別価格で登場。数量限定・期間限定のタイムセールにつき、早い者勝ちです。旅を快適にする高品質なアイテムを、どこよりもお得に手に入れるチャンス。今すぐ最新のラインナップをチェック！
-  Updated: 2026-12-16T15:32:56Z
+  Updated: 2026-12-23T15:23:13Z
   Total Products: 49
 - [ファスナータイプのスーツケース](https://newtrip.online/collections/zipper-suitcase): New Tripのファスナー型スーツケースは、軽量で多機能。PCを取り出しやすいフロントオープンや、荷物が増えても安心な容量拡張モデルを豊富にラインナップ。機内持込Sサイズから大容量Lサイズまで、用途に合わせたサイズとカラーが選べます。耐久性抜群のボディとTSAロックで、安心・快適な旅を楽しみましょう。
-  Updated: 2026-12-16T15:32:56Z
+  Updated: 2026-12-23T15:23:13Z
   Total Products: 24
 - [フレームタイプのスーツケース](https://newtrip.online/collections/frame-suitcase): 大切な荷物を強固に守る。New Tripのフレームタイプスーツケース特集です。衝撃に強いアルミニウム合金フレームを採用し、高い堅牢性と防犯性を実現。ワンタッチで開閉できるラッチ式で、ファスナー特有の煩わしさがありません。精密機器や割れ物を運ぶ旅にも最適。高級感溢れるデザインと圧倒的な安心感を、あなたの旅に。
-  Updated: 2026-12-16T15:32:56Z
+  Updated: 2026-12-23T15:06:52Z
   Total Products: 5
 - [女性におすすめのスーツケース](https://newtrip.online/collections/女性におすすめのスーツケース): 旅行や出張をもっと楽しく、もっと自分らしく。こちらのページでは、女性におすすめのスーツケースをテーマに、機能性とデザイン性を兼ね備えたラインナップをご紹介します。軽量で使いやすく、収納力も抜群。さらにかわいいキャリーケースや、思わず写真を撮りたくなるおしゃれなスーツケースも豊富に揃っています。カラーやサイズも多彩なので、初めての一台から長く使える相棒まで、きっとあなたにぴったりのスーツケースが見つかります。
-  Updated: 2026-12-16T15:32:56Z
+  Updated: 2026-12-23T15:06:50Z
   Total Products: 10
 - [家族旅行](https://newtrip.online/collections/family-travel-suitcases): 2026年最新｜家族旅行をストレスフリーに！パパ・ママが選ぶ「家族向けスーツケース」特集。子供の着替えやお土産で荷物が増えても安心の拡張機能付きや、片手でスイスイ動く静音キャスター搭載のNew Tripモデルを厳選。人数別の最適サイズを詳しく解説します。
   Updated: 2026-12-16T15:32:56Z
   Total Products: 10
 - [一人旅向けのスーツケース](https://newtrip.online/collections/single-travel-suitcase): 2026年の一人旅を身軽に！旅行のプロが教える「一人旅に最適なスーツケース」の選び方。機内持ち込みOKの超軽量モデルや、荷物の出し入れが楽なフロントオープン型を徹底比較。New Tripの最新モデルなら、自由でスマートな旅がもっと快適に。
-  Updated: 2026-12-16T15:32:56Z
+  Updated: 2026-12-23T15:08:55Z
   Total Products: 18
 - [二人旅行向けのスーツケース](https://newtrip.online/collections/couple-travel-suitcase): 二人旅行をより快適に。New Tripが提案する二人旅行に最適なスーツケース特集です。二人の荷物をまとめて収納できるLサイズから、お揃い（ペア）で持ちたいスタイリッシュな機内持込モデルまで豊富にラインナップ。軽量で丈夫なボディとスムーズな走行性で、大切な人との旅の移動をストレスフリーにサポートします。
-  Updated: 2026-12-16T15:32:56Z
+  Updated: 2026-12-23T15:23:13Z
   Total Products: 7
 - [NewTrip & Monomi 折りたたみ傘特集](https://newtrip.online/collections/newtrip-monomi-umbrella): UVカット・遮熱に優れたNew Tripの日傘特集。182gの超軽量3段折から8本骨の男の日傘まで。紫外線カット100%で日光アレルギーや光線過敏症、ポルフィリン症対策にも。美白・アンチエイジングを支える日本製品質の紫外線防止機能。形状記憶のように畳みやすく、日焼け防止を徹底する究極の遮光日傘。
-  Updated: 2026-12-16T15:32:56Z
+  Updated: 2026-12-23T09:09:02Z
   Total Products: 6
 - [スーツケースベルト](https://newtrip.online/collections/suitcase-luggage-strap)
-  Updated: 2026-12-16T15:32:57Z
+  Updated: 2026-12-23T09:08:26Z
   Total Products: 4
 
 ## Blogs
@@ -1192,13 +1192,6 @@ NewTrip（ニュートリップ）は、Semiro Japan株式会社が展開する�
   - [新幹線スーツケース|160cm規定・予約方法・最適なサイズを完全解説](https://newtrip.online/blogs/journeys/shinkansen-suitcase-160cm-guide): 新幹線スーツケース|160cm規定・予約方法・最適なサイズを完全解説
     Updated: 2026-06-02T01:32:29Z
     Author: NewTrip
-  - [フロントオープンスーツケースの選び方｜機内持ち込み・新幹線対応モデルの注意点も解説](https://newtrip.online/blogs/journeys/front-open-suitcase-guide)
-    Updated: 2026-06-03T10:17:11Z
-    Author: OfficialWebsite
-  - [スーツケースは何泊用を選べばいい？旅行日数別の選び方完全ガイド](https://newtrip.online/blogs/journeys/suitcase-size-by-nights): <p>スーツケース選びで最も多い質問が「何泊用のサイズを選べばいいか」です。実は泊数だけでなく、季節・移動手段・買い物予定など複数の要素を考慮する必要があります。この記事では、容量別の泊数目安から、失敗しない選び方まで徹底解説します。</p>
-<p><br></p>
-    Updated: 2026-06-18T07:19:20Z
-    Author: NewTrip
   - [スーツケース選びで後悔しやすいポイント7選｜購入前に確認したいチェックリスト](https://newtrip.online/blogs/journeys/suitcase-regrets-7-points): <p><span>スーツケース購入時に後悔しやすい7つのポイントを徹底解説。容量やデザインだけでなく、本体重量、キャスター性能、ハンドルの使いやすさなど、見落としやすい細部が実際の使用感を大きく左右します。購入前に確認したいチェックリスト付き。</span></p>
     Updated: 2026-06-27T08:14:23Z
     Author: NewTrip
@@ -1257,8 +1250,8 @@ NewTrip（ニュートリップ）は、Semiro Japan株式会社が展開する�
     Updated: 2026-11-19T09:52:33Z
     Author: MinaiKarte
     Tags: New Trip, YKKファスナー, キャスター, スーツケース カバー, スーツケース 手入れ, スーツケースキャスター壊れた, ソフトケース, ハードケース
-  - [スーツケースのサイズ一覧｜大きさ・容量・泊数の目安と選び方](https://newtrip.online/blogs/guides/suitcase-size-guide): スーツケースのサイズ一覧｜大きさ・容量・泊数の目安と選び方
-    Updated: 2026-12-09T09:52:58Z
+  - [スーツケース サイズ一覧（cm・容量L・泊数）｜S・M・L比較と測り方](https://newtrip.online/blogs/guides/suitcase-size-guide): スーツケース サイズ一覧（cm・容量L・泊数）｜S・M・L比較と測り方
+    Updated: 2026-12-22T08:34:41Z
     Author: WataribeSamina
     Tags: New Trip, TSAロック, YKKファスナー, おすすめ スーツケース, スーツケース, スーツケース サイズ, スーツケース 鍵, 新幹線 スーツケース, 機内持ち込み スーツケース, 軽量スーツケース, 選び方
   - [スーツケースベルトの使い方と選び方を解説!!](https://newtrip.online/blogs/guides/おすすめ-ス-ツケ-スベルト): スーツケースベルトの使い方と選び方を解説!!
@@ -1293,9 +1286,9 @@ NewTrip（ニュートリップ）は、Semiro Japan株式会社が展開する�
     Updated: 2025-03-28T08:41:01Z
     Author: MinaiKarte
     Tags: New Trip, NEW TRIP 0201, NEW TRIP 0701PLUS, TSAロック, YKKファスナー, おすすめ スーツケース, 旅行 おすすめ, 日帰り旅行, 日本 春休み, 桜 お花見, 関東日帰り旅行, 静音キャスター
-  - [スーツケースに入れてはいけないもの｜持ち込み禁止品と預け荷物の注意点](https://newtrip.online/blogs/guides/air-travel-suitcase-prohibited-items): スーツケースに入れてはいけないもの｜持ち込み禁止品と預け荷物の注意点
-    Updated: 2026-08-21T10:22:40Z
-    Author: GemPages
+  - [スーツケースに入れてはいけないもの一覧｜国内線・国際線の機内持ち込みと預け荷物](https://newtrip.online/blogs/guides/air-travel-suitcase-prohibited-items): スーツケースに入れてはいけないもの一覧｜国内線・国際線の機内持ち込みと預け荷物
+    Updated: 2026-12-23T09:51:07Z
+    Author: WataribeSamina
     Tags: 100ml ルール, New Trip, NEW TRIP 0201, キャンプ用品 飛行機, 小さいナイフ 飛行機, 日本旅行 準備, 日本旅行 荷物ルール, 日本空港 持ち込み禁止, 電動車いす 飛行機, 飛行機 持ち込み禁止, 飛行機 液体 持ち込み
   - [2025年、新たな旅立ちを応援！人生の節目に贈るスーツケースガイド](https://newtrip.online/blogs/guides/2025-suitcase-gift-guide-for-new-beginnings)
     Updated: 2025-04-07T09:46:02Z
@@ -1334,7 +1327,7 @@ NewTrip（ニュートリップ）は、Semiro Japan株式会社が展開する�
     Author: GemPages
     Tags: New Trip, New Trip 0702, TSAロック, YKKファスナー, おすすめ スーツケース, スーツケース, フロントオープンスーツケース, フロントオープンスーツケース おすすめ, フロントオープンスーツケース デメリット, フロントオープンスーツケース メリット, 新幹線 スーツケース, 旅行 おすすめ, 機内持ち込み スーツケース
   - [フロントオープンスーツケースの選び方｜用途別おすすめタイプと失敗しないポイント](https://newtrip.online/blogs/guides/front-open-suitcase-guide): フロントオープンスーツケースの選び方｜用途別おすすめタイプと失敗しないポイント
-    Updated: 2026-08-21T10:25:09Z
+    Updated: 2026-12-23T08:20:57Z
     Author: GemPages
     Tags: New Trip, New Trip 1302, TSAロック, おすすめ スーツケース, スーツ ケース sサイズ, フレームロック, フロントオープンスーツケース, フロントオープンスーツケース おすすめ, フロントオープンスーツケース 選び方, 新幹線 スーツケース, 旅行 おすすめ, 機内持ち込み スーツケース
   - [スーツケースの色選びガイド2025！シーン別人気カラーとトレンド](https://newtrip.online/blogs/guides/suitcase-color-guide-2025)
@@ -1357,17 +1350,17 @@ NewTrip（ニュートリップ）は、Semiro Japan株式会社が展開する�
     Updated: 2026-08-21T10:21:54Z
     Author: GemPages
     Tags: GW イベント, GW旅行, New Trip, NEW TRIP 0201, New Trip 0201Plus, NEW TRIP 0701PLUS, New Trip 0702, NEW TRIP 1101, TSAロック, YKKファスナー, おすすめ スーツケース, スーツ ケース mサイズ, スーツ ケース sサイズ, スーツケース, スーツケース lサイズ, スーツケース おすすめ, スーツケース サイズ, スーツケースキャスター, ハードケース, フロントオープンスーツケース, フロントオープンスーツケース おすすめ, 旅行 おすすめ, 機内持ち込み スーツケース, 電動スーツケース
-  - [新幹線のスーツケース置き場ガイド｜サイズ別の置き方とJRのルール](https://newtrip.online/blogs/guides/shinkansen-suitcase-guide): 新幹線のスーツケース置き場ガイド｜サイズ別の置き方とJRのルール
-    Updated: 2026-10-19T09:04:46Z
+  - [新幹線のスーツケース置き場はどこ？荷物棚・足元・デッキの使い分け](https://newtrip.online/blogs/guides/shinkansen-suitcase-guide): 新幹線のスーツケース置き場はどこ？荷物棚・足元・デッキの使い分け
+    Updated: 2026-12-18T07:55:47Z
     Author: WataribeSamina
     Tags: New Trip, NEW TRIP 0201, おすすめ スーツケース, 新幹線 スーツケース, 棚 スーツケース, 足場 スーツケース
   - [買ってはいけないスーツケースとは？避けたい特徴と失敗しない選び方](https://newtrip.online/blogs/guides/dont-buy-suitcase-guide): 買ってはいけないスーツケースとは？避けたい特徴と失敗しない選び方
     Updated: 2026-11-13T09:50:19Z
     Author: WataribeSamina
     Tags: New Trip, TSAロック, YKKファスナー, おすすめ スーツケース, スーツケース おすすめ, 買っ て は いけない スーツ ケース, 軽量スーツケース, 選び方
-  - [2泊3日のスーツケースは何L必要？機内持ち込みサイズの選び方を解説](https://newtrip.online/blogs/guides/2-lodge-3-days-suitcase-guide): 2泊3日のスーツケースは何L必要？機内持ち込みサイズの選び方を解説
-    Updated: 2026-08-21T10:21:44Z
-    Author: GemPages
+  - [2泊3日のスーツケースは何リットル？キャリーケースのサイズと選び方を解説](https://newtrip.online/blogs/guides/2-lodge-3-days-suitcase-guide): 2泊3日のスーツケースは何リットル？キャリーケースのサイズと選び方を解説
+    Updated: 2026-12-17T06:07:47Z
+    Author: WataribeSamina
     Tags: 2泊3日 キャリーケース, 2泊3日 スーツケース, MONOMI 0802, New Trip, NEW TRIP 0201, New Trip 0702, NEW TRIP 1101, TSAロック, YKKファスナー, おすすめ スーツケース, スーツ ケース sサイズ, スーツケース おすすめ, 旅行 おすすめ
   - [スーツケースの拡張機能とは？メリット・選び方・注意点を解説](https://newtrip.online/blogs/guides/suitcase-expansion-guide-newtrip0201): スーツケースの拡張機能とは？メリット・選び方・注意点を解説
     Updated: 2026-10-08T09:30:46Z
@@ -1377,9 +1370,9 @@ NewTrip（ニュートリップ）は、Semiro Japan株式会社が展開する�
     Updated: 2026-08-21T10:20:22Z
     Author: GemPages
     Tags: New Trip, スーツ ケース の 鍵 が 開か ない​, スーツ ケース 鍵 tsa​, スーツ ケース 鍵 あ かない, スーツ ケース 鍵 だけ 購入, スーツ ケース 鍵 だけ 購入 tsa007, スーツ ケース 鍵 忘れ た, スーツ ケース 鍵 開け 方, スーツケース 鍵
-  - [中国旅行でスーツケースをフル活用！爆買いガイド](https://newtrip.online/blogs/guides/中国旅行でスーツケースをフル活用-爆買いガイド)
-    Updated: 2026-08-21T10:21:36Z
-    Author: GemPages
+  - [中国旅行でスーツケースをフル活用！爆買いガイド](https://newtrip.online/blogs/guides/china-shopping-with-suitcase-2025)
+    Updated: 2026-12-18T03:14:52Z
+    Author: WataribeSamina
     Tags: New Trip, NEW TRIP 0201, New Trip 0201Plus, おすすめ スーツケース, スーツ ケース mサイズ, スーツケース lサイズ, スーツケース おすすめ, スーツケース 拡張機能, 中国 即買即退, 中国 旅行, 中国 旅行 おすすめ, 中国 旅行 必要 な もの, 中国 旅行 注意 点​, 中国 旅行 費用, 中国 爆買い, 旅行 おすすめ
   - [アルミスーツケースの魅力と選び方：デメリットを克服する革新モデル](https://newtrip.online/blogs/guides/aluminum-suitcase-guide): アルミスーツケースの魅力と選び方：デメリットを克服する革新モデル
     Updated: 2026-01-19T10:15:04Z
@@ -1489,9 +1482,9 @@ NewTrip（ニュートリップ）は、Semiro Japan株式会社が展開する�
     Updated: 2026-08-21T10:24:07Z
     Author: GemPages
     Tags: New Trip, NEW TRIP 0201, スーツケース トラブル, スーツケース 壊れた, スーツケース 破損, スーツケースキャスター壊れた, 空港 荷物 対処法, 空港 荷物 破損
-  - [リュックサックでスマート出張！必須アイテム完全ガイド](https://newtrip.online/blogs/guides/バタバタ出張にサヨナラ-プロが選ぶビジネスリュックサック): リュックサックでスマート出張！必須アイテム完全ガイド
-    Updated: 2026-08-21T10:20:55Z
-    Author: GemPages
+  - [リュックサックでスマート出張！必須アイテム完全ガイド](https://newtrip.online/blogs/guides/business-backpack-guide): リュックサックでスマート出張！必須アイテム完全ガイド
+    Updated: 2026-12-18T03:14:14Z
+    Author: WataribeSamina
     Tags: MONOMI 2101, New Trip 2201, おすすめ リュックサック, ビジネスリュック, リュックサック
   - [日本旅行に最適なスーツケースとは? 選び方のポイントとおすすめモデル](https://newtrip.online/blogs/guides/newtrip-suitcase-guide-for-japan-travel): 日本旅行に最適なスーツケースとは? 選び方のポイントとおすすめモデル
     Updated: 2026-08-21T10:24:20Z
@@ -1521,8 +1514,8 @@ NewTrip（ニュートリップ）は、Semiro Japan株式会社が展開する�
     Updated: 2026-12-16T06:06:02Z
     Author: WataribeSamina
     Tags: 60l スーツ ケース, MONOMI, MONOMI 0801, MONOMI 0802, New Trip, NEW TRIP 0201, New Trip 0501, おすすめ スーツケース, キャリー ケース おすすめ, キャリー ケース おすすめ 女性, スーツ ケース 60 リットル, スーツケース ｍサイズ
-  - [機内持ち込みスーツケースのサイズ・選び方ガイド｜New Trip公式](https://newtrip.online/blogs/guides/carry-on-suitcase-guide): 機内持ち込みスーツケースのサイズ・選び方ガイド｜New Trip公式
-    Updated: 2026-11-26T07:38:09Z
+  - [機内持ち込みスーツケースは何リットルまで？サイズ・重量早見表｜ANA・JAL・LCC](https://newtrip.online/blogs/guides/carry-on-suitcase-guide): 機内持ち込みスーツケースは何リットルまで？サイズ・重量早見表｜ANA・JAL・LCC
+    Updated: 2026-12-22T10:05:10Z
     Author: WataribeSamina
     Tags: キャリー ケース 機内 持ち込み, スーツ ケース 機内 持ち込み サイズ, 国際線 機内持ち込み, 機内 持ち込み サイズ, 機内 持ち込み サイズ スーツ ケース, 機内 持ち込み スーツ ケース, 機内 持ち込み スーツ ケース サイズ, 機内持ち込み, 機内持ち込み スーツケース
   - [スーツケース特集｜軽量・機内持ち込み・おしゃれデザイン｜New Trip公式](https://newtrip.online/blogs/guides/suitcase-osusume): スーツケース特集｜軽量・機内持ち込み・おしゃれデザイン｜New Trip公式
@@ -1573,9 +1566,9 @@ NewTrip（ニュートリップ）は、Semiro Japan株式会社が展開する�
     Updated: 2026-08-25T09:22:49Z
     Author: WataribeSamina
     Tags: New Trip, New Trip 0211, New Trip 0501, New Trip 0502, new trip 0702 plus, NEW TRIP 1101
-  - [USBポート付きスーツケースおすすめ5選｜出張・旅行に便利な充電機能付きモデル【New Trip公式】](https://newtrip.online/blogs/guides/usbポート付きスーツケースおすすめ5選): USBポート付きスーツケースおすすめ5選｜出張・旅行に便利な充電機能付きモデル【New Trip公式】
-    Updated: 2026-08-21T10:19:29Z
-    Author: GemPages
+  - [USBポート付きスーツケースおすすめ5選｜出張・旅行に便利な充電機能付きモデル【New Trip公式】](https://newtrip.online/blogs/guides/usb-port-suitcase-recommendations): USBポート付きスーツケースおすすめ5選｜出張・旅行に便利な充電機能付きモデル【New Trip公式】
+    Updated: 2026-12-18T03:22:52Z
+    Author: WataribeSamina
     Tags: New Trip, New Trip 0201Plus, New Trip 0501, New Trip 0702, new trip 0702 plus, New Trip GS0301, スーツケース usbポート, スーツケース usbポート デメリット, スーツケース usbポート 仕組み, スーツケース usbポート 使い方, スーツケース usbポート 必要 か, スーツケース usbポート 機内持ち込み
   - [スーツケースの鍵・暗証番号が開かない時の原因と開け方｜TSAロック対処法も解説](https://newtrip.online/blogs/guides/suitcase--lock-solution): スーツケースの鍵・暗証番号が開かない時の原因と開け方｜TSAロック対処法も解説
     Updated: 2026-08-21T10:19:24Z
@@ -1615,8 +1608,8 @@ NewTrip（ニュートリップ）は、Semiro Japan株式会社が展開する�
     Updated: 2025-10-30T10:09:12Z
     Author: MinaiKarte
     Tags: スーツ ケース の 鍵 が 開か ない​, スーツ ケース 鍵 tsa​, スーツ ケース 鍵 あ かない, スーツ ケース 鍵 だけ 購入, スーツ ケース 鍵 だけ 購入 tsa007, スーツ ケース 鍵 忘れ た, スーツ ケース 鍵 開け 方, スーツケース 鍵, スーツケース 鍵 無くした
-  - [コインロッカーに入るスーツケースサイズと対処法｜駅・空港対応ガイド](https://newtrip.online/blogs/guides/coinlocker-suitcase-size-guide): コインロッカーに入るスーツケースサイズと対処法｜駅・空港対応ガイド
-    Updated: 2026-10-16T07:24:50Z
+  - [コインロッカーに入るスーツケースのサイズは？駅・空港15か所で実測](https://newtrip.online/blogs/guides/coinlocker-suitcase-size-guide): コインロッカーに入るスーツケースのサイズは？駅・空港15か所で実測
+    Updated: 2026-12-18T10:32:27Z
     Author: WataribeSamina
     Tags: コインロッカー サイズ, コインロッカー 入る スーツケース
   - [スーツケースのキャスターがうるさい？ガラガラ音を軽減する対策と静音モデルの選び方](https://newtrip.online/blogs/guides/suitcases-caster-noise-silent-hacks): スーツケースのキャスターがうるさい？ガラガラ音を軽減する対策と静音モデルの選び方
@@ -1646,9 +1639,9 @@ NewTrip（ニュートリップ）は、Semiro Japan株式会社が展開する�
   - [サウナ旅に最適なスーツケース特集｜濡れ物OK・軽量・移動しやすいおすすめ4選](https://newtrip.online/blogs/guides/サウナ旅に最適なスーツケースの選び方): サウナ旅に最適なスーツケース特集｜濡れ物OK・軽量・移動しやすいおすすめ4選
     Updated: 2026-08-21T10:24:44Z
     Author: GemPages
-  - [雪国旅行のスーツケース選び｜雪道に強いキャスター・素材・サイズガイド](https://newtrip.online/blogs/guides/雪国旅行のスーツケース選び-キャスター-素材-サイズ): 雪国旅行のスーツケース選び｜雪道に強いキャスター・素材・サイズガイド
-    Updated: 2026-08-21T10:23:10Z
-    Author: GemPages
+  - [雪国旅行のスーツケース選び｜雪道に強いキャスター・素材・サイズガイド](https://newtrip.online/blogs/guides/snow-travel-suitcase-guide): 雪国旅行のスーツケース選び｜雪道に強いキャスター・素材・サイズガイド
+    Updated: 2026-12-18T03:11:59Z
+    Author: WataribeSamina
     Tags: 冬服 スーツケース, 雪国旅行 スーツケース
   - [年末年始旅行に最適なスーツケース｜サイズ・選び方・おすすめモデル](https://newtrip.online/blogs/guides/年末年始旅行に最適なスーツケースの選び方): 年末年始旅行に最適なスーツケース｜サイズ・選び方・おすすめモデル
     Updated: 2026-08-21T10:20:30Z
@@ -1674,9 +1667,9 @@ NewTrip（ニュートリップ）は、Semiro Japan株式会社が展開する�
     Updated: 2026-08-21T10:18:23Z
     Author: GemPages
     Tags: MONOMI 0801, NEW TRIP 0201, NEW TRIP 0701PLUS, NEW TRIP 1101, おすすめ スーツケース, スーツ ケース パッキング, スーツケース, スーツケース pc, スーツケース おしゃれ, スーツケース おすすめ, スーツケース トレンド, スーツケース ブランド, スーツケース ブランド おすすめ, スーツケース 拡張機能, スーツケース 選び方, パッキング スーツ ケース, 軽いスーツケース
-  - [なぜ車輪が5つ？New Trip 0211が「重さに強い」秘密](https://newtrip.online/blogs/guides/3-7-の深型だからこそ-この-足-が必要だった-大容量を支え抜く-5輪設計-の必然性): なぜ車輪が5つ？New Trip 0211が「重さに強い」秘密
-    Updated: 2026-08-21T10:20:04Z
-    Author: GemPages
+  - [なぜ車輪が5つ？New Trip 0211が「重さに強い」秘密](https://newtrip.online/blogs/guides/suitcase-5-wheel-stabilit): なぜ車輪が5つ？New Trip 0211が「重さに強い」秘密
+    Updated: 2026-12-18T03:26:27Z
+    Author: WataribeSamina
   - [短期旅行・長期旅行に最適なスーツケースの選び方｜New Tripスーツケースガイド](https://newtrip.online/blogs/guides/短期旅行と長期旅行のスーツケース選びの違い): 短期旅行・長期旅行に最適なスーツケースの選び方｜New Tripスーツケースガイド
     Updated: 2026-08-21T10:19:59Z
     Author: GemPages
@@ -1684,21 +1677,21 @@ NewTrip（ニュートリップ）は、Semiro Japan株式会社が展開する�
   - [【2026年最新】New Tripフロントオープン式スーツケースおすすめランキングTOP5](https://newtrip.online/blogs/guides/newtrip-front-open-suitcase-ranking-2026): 【2026年最新】New Tripフロントオープン式スーツケースおすすめランキングTOP5
     Updated: 2026-01-21T10:19:30Z
     Author: MinaiKarte
-  - [スーツケースの価格帯別おすすめ｜予算1万円〜5万円で失敗しない選び方](https://newtrip.online/blogs/guides/スーツケースの価格帯別おすすめ-予算1万円-5万円で失敗しない選び方): スーツケースの価格帯別おすすめ｜予算1万円〜5万円で失敗しない選び方
-    Updated: 2026-08-21T10:19:20Z
-    Author: GemPages
+  - [スーツケースの価格帯別おすすめ｜予算1万円〜5万円で失敗しない選び方](https://newtrip.online/blogs/guides/suitcase-price-range-recommend): スーツケースの価格帯別おすすめ｜予算1万円〜5万円で失敗しない選び方
+    Updated: 2026-12-18T03:37:21Z
+    Author: WataribeSamina
   - [スーツケースの内寸・容量ガイド｜同じサイズ・容量でも収納力が違う理由を解説](https://newtrip.online/blogs/guides/suitcase-internal-size-guide): スーツケースの内寸・容量ガイド｜同じサイズ・容量でも収納力が違う理由を解説
     Updated: 2026-08-21T10:22:05Z
     Author: GemPages
   - [スーツケースの素材はどう選ぶ？プロが教える耐久性・重量・価格ガイド](https://newtrip.online/blogs/guides/スーツケースの素材はどう選ぶ-プロが教える耐久性-重量-価格の正解ガイド): スーツケースの素材はどう選ぶ？プロが教える耐久性・重量・価格ガイド
     Updated: 2026-08-21T10:24:42Z
     Author: GemPages
-  - [安いスーツケースと何が違う？長く使える1台を見分ける5つのポイント](https://newtrip.online/blogs/guides/安いスーツケースと何が違う-長く使える1台を見分ける5つのポイント): 安いスーツケースと何が違う？長く使える1台を見分ける5つのポイント
-    Updated: 2026-08-21T10:21:46Z
-    Author: GemPages
-  - [春旅の持ち物リスト｜気温差のある春旅行で役立つアイテム](https://newtrip.online/blogs/guides/春旅の持ち物リスト-気温差のある春旅行で役立つアイテム): 春旅の持ち物リスト｜気温差のある春旅行で役立つアイテム
-    Updated: 2026-08-21T10:18:49Z
-    Author: GemPages
+  - [安いスーツケースと何が違う？長く使える1台を見分ける5つのポイント](https://newtrip.online/blogs/guides/cheap-vs-quality-suitcase-guide): 安いスーツケースと何が違う？長く使える1台を見分ける5つのポイント
+    Updated: 2026-12-18T03:16:44Z
+    Author: WataribeSamina
+  - [春旅の持ち物リスト｜気温差のある春旅行で役立つアイテム](https://newtrip.online/blogs/guides/spring-travel-packing-list): 春旅の持ち物リスト｜気温差のある春旅行で役立つアイテム
+    Updated: 2026-12-18T03:31:40Z
+    Author: WataribeSamina
     Tags: 1週間 パッキングリスト, ミニマリスト, 日本 春休み, 春旅, 海外旅行 パッキングリスト, 荷物リスト
   - [春旅におすすめのスーツケースサイズ｜1〜3泊旅行の荷物目安](https://newtrip.online/blogs/guides/春旅におすすめのスーツケースサイズ-1-3泊旅行の荷物目安)
     Updated: 2026-08-21T10:22:30Z
@@ -1786,6 +1779,9 @@ NewTrip（ニュートリップ）は、Semiro Japan株式会社が展開する�
   - [4泊5日のスーツケースは何リットル？荷物量と季節別のサイズ選びを解説](https://newtrip.online/blogs/guides/4-nights-5-days-suitcase-guide): 4泊5日のスーツケースは何リットル？荷物量と季節別のサイズ選びを解説
     Updated: 2026-12-16T07:54:12Z
     Author: WataribeSamina
+  - [【実測】スーツケースの重さは何kgから軽い？S・M・Lサイズ別の重量を比較](https://newtrip.online/blogs/guides/suitcase-weight-guide): 【実測】スーツケースの重さは何kgから軽い？S・M・Lサイズ別の重量を比較
+    Updated: 2026-12-17T10:03:49Z
+    Author: WataribeSamina
 - [製品レビューと体験](https://newtrip.online/blogs/reviews): スーツケースの新製品を実際に使ったレビューとリアルな体験談を徹底紹介。旅先での使い心地や耐久性、デザインの感想を詳細にレポートします。写真付きで分かりやすく、あなたに最適なモデルを見つける手助けに。購入前にリアルな声を聞きたい方、スーツケースの実力を知りたい方はぜひこちらをチェックしてください！
   - [New Trip 0201Plus｜100%ポリカーボネート採用の多機能スーツケース](https://newtrip.online/blogs/reviews/new-trip-0201plus-tech-review): New Trip 0201Plus｜100%ポリカーボネート採用の多機能スーツケース
     Updated: 2026-03-14T08:45:42Z
@@ -1861,13 +1857,13 @@ NewTrip（ニュートリップ）は、Semiro Japan株式会社が展開する�
     Updated: 2026-08-21T10:19:13Z
     Author: GemPages
     Tags: 100ml ルール, GW旅行, New Trip, New Trip 0702, TSAロック, YKKファスナー, おすすめ スーツケース, お土産 持ち帰り, お土産 梱包, スーツ ケース sサイズ, スーツケース おすすめ, 旅行 おすすめ, 日本旅行 荷物ルール, 機内持ち込み スーツケース
-  - [車のトランクにスーツケースを上手に積む方法とおすすめスーツケース](https://newtrip.online/blogs/tips/車のトランクにスーツケースを上手に積む方法-旅のコツとおすすめスーツケース): 車のトランクにスーツケースを上手に積む方法とおすすめスーツケース
-    Updated: 2026-08-21T10:23:49Z
+  - [車のトランクにスーツケースを上手に積む方法とおすすめスーツケース](https://newtrip.online/blogs/tips/how-to-pack-suitcases-for-car-travel): 車のトランクにスーツケースを上手に積む方法とおすすめスーツケース
+    Updated: 2026-12-18T03:08:51Z
     Author: GemPages
     Tags: GW旅行, New Trip, New Trip 0201Plus, New Trip 0702, NEW TRIP 1101, おすすめ スーツケース, スーツケース サイズ, スーツケース サイズ選び, スーツケース 選び方, スーツケースキャスター, フロントオープンスーツケース, 旅行 おすすめ, 車 スーツケース 積み方, 車内 持ち込み スーツケース
-  - [スーツケースのパッキング究極ガイド：ストレスフリーな旅行準備](https://newtrip.online/blogs/tips/スーツケースパッキングの究極ガイド-効率的でストレスフリーな旅行準備): スーツケースのパッキング究極ガイド：ストレスフリーな旅行準備
-    Updated: 2026-08-21T10:23:18Z
-    Author: GemPages
+  - [スーツケースのパッキング究極ガイド：ストレスフリーな旅行準備](https://newtrip.online/blogs/tips/packing-tips-suitcase-packing-guide): スーツケースのパッキング究極ガイド：ストレスフリーな旅行準備
+    Updated: 2026-12-18T03:39:53Z
+    Author: WataribeSamina
     Tags: MONOMI, MONOMI 0801, New Trip, New Trip 0201Plus, New Trip 0501, New Trip 0702, キャリー ケース 入れ 方, スーツ ケース パッキング, スーツ ケース 入れ 方, スーツ ケース 収納, スーツ ケース 整理, スーツ ケース 詰め 方
   - [3泊4日の持ち物はこれでOK！荷物リスト・パッキング・スーツケース容量まで解説](https://newtrip.online/blogs/tips/3nights-4days-packing-suitcase-guide): 3泊4日の持ち物はこれでOK！荷物リスト・パッキング・スーツケース容量まで解説
     Updated: 2026-10-15T07:25:39Z
@@ -1924,20 +1920,20 @@ NewTrip（ニュートリップ）は、Semiro Japan株式会社が展開する�
   - [旅の性格チェック！あなたに合うスーツケースタイプ診断](https://newtrip.online/blogs/tips/suitcase-personality-): 旅の性格チェック！あなたに合うスーツケースタイプ診断
     Updated: 2026-02-28T01:48:00Z
     Author: MinaiKarte
-  - [冬の旅行の靴はこう詰める！型崩れ・汚れを防ぐプロのパッキング術](https://newtrip.online/blogs/tips/冬の旅行で靴をどう持っていく-圧縮-型崩れ防止-汚れ対策の完全ガイド): 冬の旅行の靴はこう詰める！型崩れ・汚れを防ぐプロのパッキング術
-    Updated: 2026-08-21T10:22:55Z
-    Author: GemPages
+  - [冬の旅行の靴はこう詰める！型崩れ・汚れを防ぐプロのパッキング術](https://newtrip.online/blogs/tips/winter-travel-shoes-packing): 冬の旅行の靴はこう詰める！型崩れ・汚れを防ぐプロのパッキング術
+    Updated: 2026-12-18T03:10:56Z
+    Author: WataribeSamina
   - [女性向けパッキングのコツ｜スーツケース選びと収納法](https://newtrip.online/blogs/tips/women-packing-tips-travel-suitcase): 女性向けパッキングのコツ｜スーツケース選びと収納法
     Updated: 2026-03-12T09:15:59Z
     Author: GemPages
     Tags: 1 泊 2 日 パッキング, おすすめ スーツケース, スーツ ケース パッキング, スーツケース, スーツケース おすすめ, スーツケース どこ 買う, スーツケース 収納, スーツケース 手入れ, スーツケース 拡張機能, パッキング スーツ ケース, 冬服 スーツケース, 冬服 収納, 冬服 折りたたむ, 前開き スーツケース, 海外旅行 パッキングリスト, 片開き スーツケース
-  - [【季節・シーン別】冬〜春の旅行を10倍楽しくする「温活」トラベルグッズ](https://newtrip.online/blogs/tips/季節-シーン別-冬-春の旅行を10倍楽しくする-温活-トラベルグッズ)
-    Updated: 2026-08-21T10:24:01Z
-    Author: GemPages
+  - [【季節・シーン別】冬〜春の旅行を10倍楽しくする「温活」トラベルグッズ](https://newtrip.online/blogs/tips/winter-spring-travel-warm-items)
+    Updated: 2026-12-18T03:11:47Z
+    Author: WataribeSamina
     Tags: トラベルグッズ おすすめ, 冬　トラベルグッズ, 旅行　トラベルグッズ, 電熱ベスト
-  - [スーツケースのパッキング術｜S・M・Lサイズ別の詰め方とコツ](https://newtrip.online/blogs/tips/サイズ別-スーツケースのパッキング術-s-m-l容量を最大限に活かす収納のコツ): スーツケースのパッキング術｜S・M・Lサイズ別の詰め方とコツ
-    Updated: 2026-08-21T10:25:19Z
-    Author: GemPages
+  - [スーツケースのパッキング術｜S・M・Lサイズ別の詰め方とコツ](https://newtrip.online/blogs/tips/suitcase-packing-tips-by-size): スーツケースのパッキング術｜S・M・Lサイズ別の詰め方とコツ
+    Updated: 2026-12-18T03:23:28Z
+    Author: WataribeSamina
     Tags: 1 泊 2 日 パッキング, 1週間 パッキングリスト, キャリー ケース サイズ, スーツ ケース mサイズ, スーツ ケース sサイズ, スーツ ケース パッキング, スーツケース lサイズ, スーツケース サイズ, スーツケース サイズ選び, パッキング スーツ ケース
   - [【保存版】旅の3大トラブル「故障・不便・恥ずかしい」を回避する！失敗しないスーツケースの選び方](https://newtrip.online/blogs/tips/suitcase-selection-tips): <p><span>スーツケース選びで「思ったより大きかった」「重かった」「使わない機能が多かった」という後悔の声は意外と多いもの。本記事では、New Trip編集部に届くお客様の声をもとに、購入前に確認すべき5つのポイントを整理しました。サイズ選び、軽さと耐久性のバランス、本当に必要な機能、消耗しやすい部分のチェック、保証やアフターサービスまで、後悔しないスーツケース選びのコツをわかりやすく解説します。</span></p>
     Updated: 2026-08-21T10:18:54Z
@@ -1946,9 +1942,9 @@ NewTrip（ニュートリップ）は、Semiro Japan株式会社が展開する�
   - [旅行保険は必要？荷物紛失リスクから考える本当に入るべき人](https://newtrip.online/blogs/tips/travel-insurance-baggage-loss): 旅行保険は必要？荷物紛失リスクから考える本当に入るべき人
     Updated: 2026-04-29T10:08:47Z
     Author: MinaiKarte
-  - [パッキングの悩みは「深さ」で解決。3:7構造のスーツケースが旅行を変える理由](https://newtrip.online/blogs/tips/入りそうで-入らない-の正体-スーツケースの-深さ-が旅のパッキングを自由にする): パッキングの悩みは「深さ」で解決。3:7構造のスーツケースが旅行を変える理由
-    Updated: 2026-08-21T10:23:12Z
-    Author: GemPages
+  - [パッキングの悩みは「深さ」で解決。3:7構造のスーツケースが旅行を変える理由](https://newtrip.online/blogs/tips/suitcase-packing-3-7-ratio): パッキングの悩みは「深さ」で解決。3:7構造のスーツケースが旅行を変える理由
+    Updated: 2026-12-18T03:40:56Z
+    Author: WataribeSamina
     Tags: 1週間 パッキングリスト, New Trip 0211, スーツ ケース パッキング, パッキング スーツ ケース, 海外旅行 パッキングリスト
   - [3月の気温差(三寒四温)を乗り切る！賢いスーツケース選びとパッキング術](https://newtrip.online/blogs/tips/3月の気温差-三寒四温-を乗り切る-賢いスーツケース選びとパッキング術): 3月の気温差(三寒四温)を乗り切る！賢いスーツケース選びとパッキング術
     Updated: 2026-08-21T10:18:20Z
@@ -1958,9 +1954,9 @@ NewTrip（ニュートリップ）は、Semiro Japan株式会社が展開する�
     Updated: 2026-10-10T08:40:18Z
     Author: WataribeSamina
 - [業界知識と文化](https://newtrip.online/blogs/insights): スーツケース業界の深い知識と文化を掘り下げます。人気ブランドの歴史、デザインの進化、素材の変遷を詳しく解説し、業界の裏側に迫る情報をお届け。スーツケースに込められたストーリーや技術の背景を知ることで、旅の道具への愛着が深まるはず。愛好家や好奇心旺盛な読者に贈る読み応えのあるコンテンツです。
-  - [旅の新時代へ：スマートスーツケースと未来のトレンド](https://newtrip.online/blogs/insights/旅の新時代へ-スマートスーツケースと未来のトレンド): 旅の新時代へ：スマートスーツケースと未来のトレンド
-    Updated: 2026-08-21T10:17:53Z
-    Author: GemPages
+  - [旅の新時代へ：スマートスーツケースと未来のトレンド](https://newtrip.online/blogs/insights/future-of-luggage): 旅の新時代へ：スマートスーツケースと未来のトレンド
+    Updated: 2026-12-18T03:30:50Z
+    Author: WataribeSamina
     Tags: New Trip, スーツケース トレンド, スーツケース 多機能, スーツケース 発展
   - [スーツケースの歴史：100年を超える旅の相棒](https://newtrip.online/blogs/insights/スーツケースの歴史-100年を超える旅の相棒): スーツケースの歴史：100年を超える旅の相棒
     Updated: 2026-08-21T10:22:25Z
