@@ -6,186 +6,186 @@
 - Timezone: America/Los_Angeles
 - Created At: 2025-06-09T18:02:34Z
 - Contact Email: beepeewms@gmail.com
-- Updated At: 2026-12-16T01:08:06.296Z
+- Updated At: 2026-12-24T01:25:23.449Z
 
 ## Products
 
 - [Freeze Dried Sour Skittles Candy  | 4oz](https://veganelder.com/products/freeze-dried-sour-skittled-candy): Try the original Sour Skittles but freeze dried! Light, crunchy, and intensely flavored. Perfect vegan treat in resealable 4oz bags. Skittles that melt in your mouth!
-  Updated: 2026-12-14T08:16:56Z
+  Updated: 2026-12-17T04:11:55Z
   Vendor: My Store
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0934/2418/9737/files/IMG_0216.heic?v=1757717182
   Price: $10.50 USD
 - [Holiday Feast Protein Strips - Vegan Freeze Dried Soy Curls | 2 Servings](https://veganelder.com/products/holiday-feast-protein-strips): Vegan jerky alternative & plant-based protein snack! Eat dry like jerky or rehydrate in 5 min. Freeze-dried soy curls, holiday flavor. Perfect for backpacking, emergency food & quick meals.
-  Updated: 2026-11-30T22:40:05Z
+  Updated: 2026-12-23T18:57:55Z
   Vendor: VeganElder's Pantry
   Product Type: Plant Protein Strips and Jerky Alternative
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0934/2418/9737/files/Holiday_Feast_Protein_Strips_2_servings.jpg?v=1778000075
   Price: $12.50 USD
 - [Taco Style Protein Strips - Vegan Freeze Dried Soy Curls | 2 Servings](https://veganelder.com/products/taco-style-protein-strips): Vegan jerky alternative & plant-based protein snack! Eat dry like jerky or rehydrate in 5 min. Freeze-dried soy curls, taco flavor. Perfect for backpacking, emergency food & quick meals.
-  Updated: 2026-12-13T06:04:46Z
+  Updated: 2026-12-23T18:57:56Z
   Vendor: VeganElder's Freeze Dried Pantry
   Product Type: Plant Protein Strips and Jerky Alternative
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0934/2418/9737/files/Taco_style_Protein_Strips_2_servings.jpg?v=1778000959
   Price: $12.50 USD
 - [Freeze Dried Lemon Candy - Crunchy Lemon Flavor Blast | 4oz](https://veganelder.com/products/freeze-dried-heads-of-lemon-hard-candy): Intense lemon flavor in every crunchy bite! Freeze dried candy that's light and satisfying. Perfect for lemon lovers. 4oz resealable bag.
-  Updated: 2026-10-28T03:58:36Z
+  Updated: 2026-12-17T04:11:56Z
   Vendor: VeganElder's Freeze Dried Pantry
   Product Type: Candy Lane
   Availability: Available
   Price: $10.50 USD
 - [Taco Style Protein Strips - Single Serving Sample | Vegan](https://veganelder.com/products/taco-style-protein-strips-single-serving-sample): Try our vegan jerky alternative! Single serving sample. Eat dry like jerky or rehydrate in 5 min. Freeze-dried soy curls, taco flavor. Test before buying bulk!
-  Updated: 2026-11-13T07:20:27Z
+  Updated: 2026-12-17T04:11:56Z
   Vendor: VeganElder's Freeze Dried Pantry
   Product Type: Plant Protein Strips and Jerky Alternative
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0934/2418/9737/files/Taco_style_Protein_Strips_2_servings.jpg?v=1778000959
   Price: $7.00 USD
 - [Freeze Dried Vegan Marshmallows - Airy Mini Dandies | 1oz](https://veganelder.com/products/freeze-dried-mini-vegan-marshmallows): Light, airy, melt-in-your-mouth vegan marshmallows! Freeze dried Dandies in a crunchy, delicious form. Perfect snack or hot cocoa topper. 1oz bag.
-  Updated: 2026-10-26T21:46:31Z
+  Updated: 2026-12-17T04:11:57Z
   Vendor: My Store
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0934/2418/9737/files/IMG_0381.heic?v=1758738378
   Price: $10.50 USD
 - [Freeze Dried Vegan Ice Cream Sandwich - Crunchy Plant-Based Treat](https://veganelder.com/products/freeze-dried-vegan-ice-cream-sandwich): Unique freeze dried vegan dessert! Plant-based ice cream sandwiches with a satisfying crunch that melts in your mouth. 2 per pouch, 2.5oz total.
-  Updated: 2026-11-21T22:54:16Z
+  Updated: 2026-12-22T20:12:16Z
   Vendor: My Store
   Product Type: Candy Lane
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0934/2418/9737/files/IMG_0379.heic?v=1758738254
   Price: $10.50 USD
 - [Freeze Dried Maple Marshmallows - Vegan Mini Treats | Limited Batch](https://veganelder.com/products/mini-maple-marshmallow-vegan): Crunchy maple-flavored vegan marshmallows! Small batch freeze dried treats that melt in your mouth. Limited quantity available. 2oz bag.
-  Updated: 2026-10-26T16:30:37Z
+  Updated: 2026-12-17T04:11:57Z
   Vendor: VeganElder's Freeze Dried Pantry
   Product Type: Candy Lane
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0934/2418/9737/files/BCB400B2-F3FF-4135-854A-66F783095B37.jpg?v=1759618880
   Price: $10.50 USD
 - [Rustic Mashed Potatoes Freeze Dried 2 Servings](https://veganelder.com/products/rustic-mashed-potatoes-freeze-dried): Wholesome Rustic Mashed Potatoes (Freeze-Dried) - just add water for a vegan, no-fat 2-serving side with rustic texture, ideal for camping or emergencies.
-  Updated: 2026-12-09T16:36:56Z
+  Updated: 2026-12-21T02:02:21Z
   Vendor: VeganElder's Freeze Dried Pantry
   Product Type: Side Dishes
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0934/2418/9737/files/E1007FD7-B751-4186-A0E0-33937CF5C018.jpg?v=1763062423
   Price: $8.50 USD
 - [Barbecue Protein Strips - Vegan Freeze Dried Soy Curls | 2 Servings](https://veganelder.com/products/barbecue-protein-strips-2-servings): Vegan jerky alternative & plant-based protein snack! Eat dry like jerky or rehydrate in 5 min. Freeze-dried soy curls, BBQ flavor. Perfect for backpacking, emergency food & quick meals.
-  Updated: 2026-12-13T06:04:46Z
+  Updated: 2026-12-22T20:11:52Z
   Vendor: VeganElder's Freeze Dried Pantry
   Product Type: Plant Protein Strips and Jerky Alternative
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0934/2418/9737/files/Barbecue_Protein_Strips_2_servings.jpg?v=1778000802
   Price: $12.50 USD
 - [Snackaroni Semolina Pasta | Cheezy Marinara](https://veganelder.com/products/snackaroni-cheezy-marinara): One pack of vegan freeze-dried semolina pasta snack with a Marinara taste and Big Crunch. Perfect after-school snack or for that afternoon pick me up snack.
-  Updated: 2026-11-13T07:23:40Z
+  Updated: 2026-12-17T04:11:59Z
   Vendor: VeganElder's Freeze Dried Pantry
   Product Type: Side Dishes
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0934/2418/9737/files/DF222FD2-8761-437E-BDAA-0FDD7C1F5F3C.jpg?v=1789403937
   Price: $6.50 USD
 - [VeganElder's Plant-Based Mug - 11oz Ceramic Coffee Mug - VeganElder's Freeze Dried Pantry](https://veganelder.com/products/veganelders-freeze-dried-pantry-mug-11oz-ceramic): Show your plant-based pride with our 11oz ceramic mug featuring the VeganElder's logo. Perfect for coffee, tea, or camping. First item in our new merch collection.
-  Updated: 2026-12-13T06:04:46Z
+  Updated: 2026-12-17T04:11:59Z
   Vendor: VeganElder's Freeze Dried Pantry
   Product Type: Merhandise
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0934/2418/9737/files/VeganElder-mug-front.jpg?v=1787847939
   Price: $12.00 USD
 - [Barbecue Protein Strips - Single Serving Sample | Vegan](https://veganelder.com/products/barbecue-protein-strips-single-serving-sample): Try our vegan jerky alternative! Single serving sample. Eat dry like jerky or rehydrate in 5 min. Freeze-dried soy curls, bold BBQ flavor. Test before buying bulk!
-  Updated: 2026-11-20T19:37:31Z
+  Updated: 2026-12-17T04:12:00Z
   Vendor: VeganElder's Freeze Dried Pantry
   Product Type: Plant Protein Strips and Jerky Alternative
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0934/2418/9737/files/Barbecue_Protein_Strips_1_serving_sample.jpg?v=1778001295
   Price: $7.00 USD
 - [Holiday Feast Protein Strips - Single Serving Sample | Vegan](https://veganelder.com/products/holiday-feast-protein-strips-single-serving-sample): Try our vegan jerky alternative! Single serving sample. Eat dry like jerky or rehydrate in 5 min. Freeze-dried soy curls, savory holiday flavor. Test before buying bulk!
-  Updated: 2026-11-20T00:38:52Z
+  Updated: 2026-12-17T04:12:00Z
   Vendor: VeganElder's Freeze Dried Pantry
   Product Type: Plant Protein Strips and Jerky Alternative
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0934/2418/9737/files/Holiday_Feast_Protein_Strips_1_serving_sample.jpg?v=1778001294
   Price: $7.00 USD
 - [Oven Roasted Protein Strips - Single Serving Sample | Vegan](https://veganelder.com/products/oven-roasted-protein-strips-single-serving-sample): Try our vegan jerky alternative! Single serving sample. Eat dry like jerky or rehydrate in 5 min. Freeze-dried soy curls, savory oven-roasted flavor. Test before buying bulk!
-  Updated: 2026-11-13T07:20:25Z
+  Updated: 2026-12-17T04:12:01Z
   Vendor: VeganElder's Freeze Dried Pantry
   Product Type: Plant Protein Strips and Jerky Alternative
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0934/2418/9737/files/Oven_Roasted_Protein_strips_on_table.jpg?v=1778104783
   Price: $7.00 USD
 - [Italian Sausage Protein Strips - Vegan Freeze Dried Soy Curls | Single Serving](https://veganelder.com/products/italian-sausage-protein-strips-single-serving-sample): Vegan jerky alternative & plant-based protein snack! Eat dry like jerky or rehydrate in 5 min. Freeze-dried soy curls, Italian sausage flavor. Try a single serving sample.
-  Updated: 2026-11-18T03:31:35Z
+  Updated: 2026-12-17T04:12:02Z
   Vendor: VeganElder's Freeze Dried Pantry
   Product Type: Plant Protein Strips and Jerky Alternative
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0934/2418/9737/files/Italian_Sausage_Protein_Strips_from_Jar.jpg?v=1778516848
   Price: $7.00 USD
 - [Italian Sausage Protein Strips - Vegan Freeze Dried Soy Curls | 2 Servings](https://veganelder.com/products/italian-sausage-protein-strips-2-servings): Vegan jerky alternative & plant-based protein snack! Eat dry like jerky or rehydrate in 5 min. Freeze-dried soy curls, Italian sausage flavor. Perfect for backpacking & meal prep.
-  Updated: 2026-12-13T06:04:47Z
+  Updated: 2026-12-21T02:02:27Z
   Vendor: VeganElder's Freeze Dried Pantry
   Product Type: Plant Protein Strips and Jerky Alternative
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0934/2418/9737/files/46E83039-147F-4142-8E21-A87827343E75.jpg?v=1789601970
   Price: $12.50 USD
 - [Freeze Dried Skittles Candy - Crunchy Vegan | 2oz](https://veganelder.com/products/freeze-dried-skittles-candy): Try our original freeze dried sour candy! Light, crunchy, and intensely flavored. Perfect vegan treat in resealable 4oz bags. Skedaddles that melt in your mouth!
-  Updated: 2026-08-30T00:12:06Z
+  Updated: 2026-12-17T04:12:03Z
   Vendor: My Store
   Product Type: Candy Lane
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0934/2418/9737/files/Skittles-freeze-dried-2-ounces.jpg?v=1787849627
   Price: $6.50 USD
 - [Lemonheads -freeze dried- small- 2 ounces](https://veganelder.com/products/lemon-heads): Intense lemon flavor in every crunchy bite! Freeze dried candy that's light and satisfying. Perfect for lemon lovers. 4oz resealable bag.
-  Updated: 2026-10-29T17:18:30Z
+  Updated: 2026-12-17T04:12:03Z
   Vendor: VeganElder's Freeze Dried Pantry
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0934/2418/9737/files/IMG_8477.heic?v=1761585726
   Price: $6.50 USD
 - [Freeze Dried Vegan Ice Cream Sandwich - Crunchy Plant-Based Treat- 1 each](https://veganelder.com/products/freeze-dried-vegan-ice-cream-sandwich-1): Unique freeze dried vegan dessert! Plant-based ice cream sandwiches with a satisfying crunch that melts in your mouth. 1 per pouch, 1.25 oz total.
-  Updated: 2026-10-29T17:12:05Z
+  Updated: 2026-12-17T04:12:03Z
   Vendor: My Store
   Product Type: Candy Lane
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0934/2418/9737/files/Ice-_Cream-Sandwich-Freeze-Dried-Single.heic?v=1787849488
   Price: $6.50 USD
 - [Freeze Dried Skittles Candy - Crunchy Vegan | 2oz](https://veganelder.com/products/freeze-dried-skittles-candy-4-ounces): Try skittles freeze dried sour candy! Light, crunchy, and intensely flavored. Perfect vegan treat in resealable 4oz bags. The crunch that melt in your mouth!
-  Updated: 2026-10-29T17:16:46Z
+  Updated: 2026-12-17T04:12:04Z
   Vendor: My Store
   Product Type: Candy Lane
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0934/2418/9737/files/Skittles-Freeze-Dried-4-ounces.jpg?v=1787849419
   Price: $10.50 USD
 - [Freeze Dried Skittles Candy - Crunchy Vegan | 2oz](https://veganelder.com/products/freeze-dried-berry-skittles-candy-2-ounces-copy): Try our original freeze dried sour candy! Light, crunchy, and intensely flavored. Perfect vegan treat in resealable 4oz bags. Skedaddles that melt in your mouth!
-  Updated: 2026-08-30T21:07:36Z
+  Updated: 2026-12-17T04:12:04Z
   Vendor: My Store
   Product Type: Candy Lane
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0934/2418/9737/files/Berry-Skittles-Freeze-Dried-Small.jpg?v=1787849158
   Price: $6.50 USD
 - [Freeze Dried sour Skittles Candy - Crunchy Vegan | 2oz](https://veganelder.com/products/freeze-dried-sour-skittles-candy-1-pound-copy): Try our sour skittles freeze dried sour candy! Light, crunchy, and intensely flavored. Perfect vegan treat in resealable 4oz bags. The crunch that melts in your mouth!
-  Updated: 2026-11-30T22:18:06Z
+  Updated: 2026-12-17T04:12:04Z
   Vendor: My Store
   Product Type: Candy Lane
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0934/2418/9737/files/Sour-Skittles-FreezeDried-Pound-Bag.jpg?v=1787848668
   Price: $38.00 USD
 - [Green Beans- Freeze Dried one ounce](https://veganelder.com/products/green-beans-freeze-dried-1-ounce): Green Beans- 1 ounce. Freeze Dried.
-  Updated: 2026-08-27T16:35:40Z
+  Updated: 2026-12-17T04:12:05Z
   Vendor: VeganElder's Freeze Dried Pantry
   Product Type: Freeze Dried Sides
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0934/2418/9737/files/Green-Beans-FreezeDried-a.jpg?v=1787848539
   Price: $6.50 USD
 - [Snackaroni Cheesoes Crunchy Snack](https://veganelder.com/products/snackaroni-cheezoes): One pack of vegan freeze-dried semolina pasta snack with a cheesy taste. Perfect after-school snack right out of the bag.
-  Updated: 2026-11-27T23:32:15Z
+  Updated: 2026-12-17T04:12:06Z
   Vendor: VeganElder's Freeze Dried Pantry
   Product Type: Side Dishes
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0934/2418/9737/files/427507BA-FBBF-4ADA-93FD-6E75F453C476.jpg?v=1790378893
   Price: $6.50 USD
 - [Freeze Dried Jalapenos | VeganElder](https://veganelder.com/products/freeze-dried-jalapenos): Spice up tacos, soups, chili, and rice bowls with VeganElder's Freeze Dried Jalapenos. Instant pickled jalapeño jar refill!
-  Updated: 2026-11-12T22:08:57Z
+  Updated: 2026-12-17T04:12:06Z
   Vendor: VeganElder's Freeze Dried Pantry
   Product Type: Freeze Dried Sides
   Availability: Available
@@ -195,31 +195,31 @@
 ## Collections
 
 - [Home Page](https://veganelder.com/collections/frontpage): Shop premium freeze-dried vegan foods, plant-based protein strips, and delicious treats. Perfect for emergency prep, camping, and quick healthy meals.
-  Updated: 2026-12-13T12:30:13Z
+  Updated: 2026-12-23T12:30:07Z
   Total Products: 8
 - [Freeze Dried Ready to Eat](https://veganelder.com/collections/freez-dried-and-ready-to-eat-meals): Instant vegan protein meals ready in 5 minutes! Freeze-dried soy curls perfect for camping, emergency food storage, and busy weeknight dinners.
-  Updated: 2026-12-13T12:30:13Z
+  Updated: 2026-12-23T12:30:07Z
   Total Products: 8
 - [All](https://veganelder.com/collections/all): Shop all freeze-dried vegan products from VeganElder's Freeze Dried Pantry. Browse our complete selection of delicious freeze-dried treats.
-  Updated: 2026-12-14T12:24:26Z
+  Updated: 2026-12-23T12:30:07Z
   Total Products: 42
 - [Veganelder's Freeze Dried Sides](https://veganelder.com/collections/veganelders-freeze-dried-sides): 🍽️ Veganelder's Freeze Dried Sides Welcome to the ultimate collection of pantry staples and quick-prep solutions! Veganelder's Freeze Dried Sides offers wholesome, flavorful side dishes that are perfect for any lifestyle—from busy weeknights to back-country adventures and reliable emergency food storage. Convenience Meets Quality We take simple, clean ingredients and use the advanced technique of freeze drying to lock in the freshest flavor and peak nutritional value. Just add hot water, and in minutes, you have a perfectly prepared, hearty side dish ready to serve. Why Choose Veganelder's Freeze Dried Sides? ⚡ Ready in Minutes: The fastest way to get quality food on the table. 🌱 100% Plant-Based: Every item in this category is naturally vegan and made with clean ingredients. 🚫 No Added Oil or Fat: Focus on healthy, whole-food ingredients. ⏳ Incredible Shelf Life: An essential addition to your emergency food supply or prepper pantry. 🏞️ Trail Ready: Lightweight, nutrient-dense options perfect for camping and backpacking food. Current Favorites (And More to Come!) Explore our current lineup, including the hearty, whole-food Rustic Mashed Potatoes (made with the peel on for texture!) and our essential Fluffy White Rice. Check back often as we expand our selection of wholesome, freeze-dried vegetables, grains, and other quick-prep staples!
-  Updated: 2026-12-09T12:26:44Z
+  Updated: 2026-12-22T12:36:14Z
   Total Products: 7
 - [Freeze Dried Snacks](https://veganelder.com/collections/freeze-dried-snacks): Shop freeze-dried vegan snacks — sweet, savory, and shelf-stable. Perfect for hiking, emergency prep, and everyday plant-based snacking.
-  Updated: 2026-12-14T12:24:26Z
+  Updated: 2026-12-23T12:30:07Z
   Total Products: 14
 - [Merchandise](https://veganelder.com/collections/merchandise): Shop VeganElder's branded merchandise including mugs, apparel, and gear. Show your plant-based pride and support wholesome freeze-dried nutrition for adventurers.
-  Updated: 2026-12-13T12:30:13Z
+  Updated: 2026-12-16T18:08:26Z
   Total Products: 6
 - [Protein Strips](https://veganelder.com/collections/protein-strips): Shop our freeze-dried protein strips made from Butler Foods Soy Curls. Lightweight, shelf-stable, plant-based protein perfect for backpacking, emergency food, and meal prep.
-  Updated: 2026-12-13T12:30:13Z
+  Updated: 2026-12-23T12:30:07Z
   Total Products: 21
 - [Freeze Dried Candy and Sweets](https://veganelder.com/collections/freeze-dried-candy-and-sweets): We've curated a selection of plant based candy and sweets for your enjoyment!
-  Updated: 2026-12-14T12:24:26Z
+  Updated: 2026-12-23T12:30:07Z
   Total Products: 9
 - [Side Dishes](https://veganelder.com/collections/side-dishes): Our plant based side dishes like Rustic Mashed Potatoes and Green beans are all prepared without oil or preservatives. They are shelf stable and ready to eat.
-  Updated: 2026-12-09T12:26:44Z
+  Updated: 2026-12-22T12:36:14Z
   Total Products: 9
 
 ## Blogs
