@@ -6,12 +6,12 @@
 - Timezone: America/Chicago
 - Created At: 2025-04-21T18:24:19Z
 - Contact Email: Jewelryluxeus@gmail.com
-- Updated At: 2026-12-16T00:37:25.738Z
+- Updated At: 2026-12-24T00:44:00.699Z
 
 ## Products
 
 - [To My Soulmate Luxury Heart Necklace - Love Gift](https://jewelryluxeus.shop/products/luxury-heart-necklace-soulmate): "To My Soulmate" luxury heart necklace - silver or 18K gold, optional engraving, 18-22" adjustable. A romantic anniversary & Valentine's Day gift for her.
-  Updated: 2026-11-06T09:34:39Z
+  Updated: 2026-12-19T09:58:29Z
   Vendor: ShineOn Fulfillment
   Product Type: Jewelry
   Availability: Available
@@ -31,7 +31,7 @@
     Availability: Available
     Price: $74.95 USD
 - [To My Wife Necklace from Trucker Husband - Love Gift](https://jewelryluxeus.shop/products/personalized-heart-necklace-wife-trucker-husband): "To My Wife" luxury heart necklace from trucker husband - silver or 18K gold, optional engraving, 18-22". A heartfelt long distance love & anniversary gift.
-  Updated: 2026-11-06T09:34:39Z
+  Updated: 2026-12-19T09:58:45Z
   Vendor: ShineOn Fulfillment
   Product Type: Jewelry
   Availability: Available
@@ -51,7 +51,7 @@
     Availability: Available
     Price: $74.95 USD
 - [Love Memory Luxury Heart Necklace - Keepsake Gift](https://jewelryluxeus.shop/products/luxury-engraved-heart-necklace): Luxury love memory heart necklace - silver or 18K gold, optional engraving, 18-22" adjustable. A beautiful personalized keepsake gift for her.
-  Updated: 2026-11-06T09:34:39Z
+  Updated: 2026-12-19T09:58:36Z
   Vendor: ShineOn Fulfillment
   Product Type: Jewelry
   Availability: Available
@@ -71,7 +71,7 @@
     Availability: Available
     Price: $74.95 USD
 - [I'll Cry for You Forever Memorial Necklace - Grief Gift](https://jewelryluxeus.shop/products/luxury-graphic-heart-necklace-personalized): "I'll Cry for You Forever" luxury graphic heart memorial necklace - silver or 18K gold, optional engraving, 18-22". A heartfelt grief & remembrance gift.
-  Updated: 2026-11-06T09:34:40Z
+  Updated: 2026-12-19T09:58:53Z
   Vendor: ShineOn Fulfillment
   Product Type: Jewelry
   Availability: Available
@@ -90,28 +90,28 @@
   - [Luxury Necklace (Gold) / Yes](https://jewelryluxeus.shop/products/luxury-graphic-heart-necklace-personalized?variant=54714649772356)
     Availability: Available
     Price: $74.95 USD
-- [Luxury Graphic Heart Necklace - Personalized Gift Her](https://jewelryluxeus.shop/products/luxury-graphic-heart-necklace): Luxury graphic heart necklace - silver or 18K gold, optional custom engraving, 18-22" adjustable. A beautiful personalized keepsake pendant gift for her.
-  Updated: 2026-11-06T09:34:40Z
+- [Personalized Keepsake Pendant Gift | Luxury Graphic Heart Necklace](https://jewelryluxeus.shop/products/luxury-graphic-heart-necklace-personalized-keepsake-pendant-gift): Personalized Keepsake Pendant Gift featuring a luxury graphic heart necklace with optional custom engraving, an adjustable chain, and silver or 18K gold finish.
+  Updated: 2026-12-19T10:05:19Z
   Vendor: ShineOn Fulfillment
   Product Type: Jewelry
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0929/5560/7364/files/asset_125_transformation_6629_4bffbbb4-e24f-43de-b58c-d5edd1e21de4.png?v=1780728524
-  - [Luxury Necklace (Silver) / No](https://jewelryluxeus.shop/products/luxury-graphic-heart-necklace?variant=54714651017540)
+  - [Luxury Necklace (Silver) / No](https://jewelryluxeus.shop/products/luxury-graphic-heart-necklace-personalized-keepsake-pendant-gift?variant=54714651017540)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0929/5560/7364/files/asset_106_transformation_14607.jpg?v=1781515836
     Price: $54.95 USD
-  - [Luxury Necklace (Silver) / Yes](https://jewelryluxeus.shop/products/luxury-graphic-heart-necklace?variant=54714651050308)
+  - [Luxury Necklace (Silver) / Yes](https://jewelryluxeus.shop/products/luxury-graphic-heart-necklace-personalized-keepsake-pendant-gift?variant=54714651050308)
     Availability: Available
     Price: $54.95 USD
-  - [Luxury Necklace (Gold) / No](https://jewelryluxeus.shop/products/luxury-graphic-heart-necklace?variant=54714651083076)
+  - [Luxury Necklace (Gold) / No](https://jewelryluxeus.shop/products/luxury-graphic-heart-necklace-personalized-keepsake-pendant-gift?variant=54714651083076)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0929/5560/7364/files/asset_125_transformation_553.jpg?v=1780728512
     Price: $74.95 USD
-  - [Luxury Necklace (Gold) / Yes](https://jewelryluxeus.shop/products/luxury-graphic-heart-necklace?variant=54714651115844)
+  - [Luxury Necklace (Gold) / Yes](https://jewelryluxeus.shop/products/luxury-graphic-heart-necklace-personalized-keepsake-pendant-gift?variant=54714651115844)
     Availability: Available
     Price: $74.95 USD
 - [Angel Wings Heart Necklace - Memorial Sympathy Gift](https://jewelryluxeus.shop/products/luxury-angel-wings-heart-necklace): Personalized angel wings heart necklace - silver or 18K gold, optional engraving, 18-22" adjustable. A beautiful memorial & sympathy gift for loss.
-  Updated: 2026-11-06T09:34:40Z
+  Updated: 2026-12-19T09:58:41Z
   Vendor: ShineOn Fulfillment
   Product Type: Jewelry
   Availability: Available
@@ -130,28 +130,28 @@
   - [Luxury Necklace (Gold) / Yes](https://jewelryluxeus.shop/products/luxury-angel-wings-heart-necklace?variant=54714688766276)
     Availability: Available
     Price: $74.95 USD
-- [Angel Wings Heart Necklace – Elegant Pendant Jewelry](https://jewelryluxeus.shop/products/graphic-heart-necklace-angel-wings): Wear your angel close with this personalized angel wings heart necklace. Custom engraving, silver or gold. A meaningful memorial gift. Shop now!
-  Updated: 2026-11-06T09:34:40Z
+- [Graphic Heart Necklace – Angel Wings Pendant with Custom Engraving](https://jewelryluxeus.shop/products/graphic-heart-necklace-angel-wings-pendant): Graphic Heart Necklace with angel wings pendant, optional 18k gold finish, adjustable chain, and custom engraving. Personalized in the U.S.A. by skilled artisans.
+  Updated: 2026-12-19T10:04:26Z
   Vendor: ShineOn Fulfillment
   Product Type: Jewelry
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0929/5560/7364/files/asset_106_transformation_298_f0ebe16a-7a45-40fb-839d-0cc67abab664.png?v=1745568438
-  - [Luxury Necklace (Silver) / No](https://jewelryluxeus.shop/products/graphic-heart-necklace-angel-wings?variant=54714692534596)
+  - [Luxury Necklace (Silver) / No](https://jewelryluxeus.shop/products/graphic-heart-necklace-angel-wings-pendant?variant=54714692534596)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0929/5560/7364/files/asset_106_transformation_298_f0ebe16a-7a45-40fb-839d-0cc67abab664.png?v=1745568438
     Price: $54.95 USD
-  - [Luxury Necklace (Silver) / Yes](https://jewelryluxeus.shop/products/graphic-heart-necklace-angel-wings?variant=54714692567364)
+  - [Luxury Necklace (Silver) / Yes](https://jewelryluxeus.shop/products/graphic-heart-necklace-angel-wings-pendant?variant=54714692567364)
     Availability: Available
     Price: $54.95 USD
-  - [Luxury Necklace (Gold) / No](https://jewelryluxeus.shop/products/graphic-heart-necklace-angel-wings?variant=54714692600132)
+  - [Luxury Necklace (Gold) / No](https://jewelryluxeus.shop/products/graphic-heart-necklace-angel-wings-pendant?variant=54714692600132)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0929/5560/7364/files/asset_125_transformation_430_8e773e5c-f6f1-47b6-8b2b-d7872169d673.png?v=1745568453
     Price: $74.95 USD
-  - [Luxury Necklace (Gold) / Yes](https://jewelryluxeus.shop/products/graphic-heart-necklace-angel-wings?variant=54714692632900)
+  - [Luxury Necklace (Gold) / Yes](https://jewelryluxeus.shop/products/graphic-heart-necklace-angel-wings-pendant?variant=54714692632900)
     Availability: Available
     Price: $74.95 USD
 - [Custom Grief Military Tag Necklace – Loss of Loved One](https://jewelryluxeus.shop/products/custom-grief-military-tag-necklace-loss-of-loved-one): Honor the memory of a loved one with this military tag necklace, a touching remembrance piece inscribed with I Hide My Tears When I Speak Your Name.
-  Updated: 2026-11-06T09:34:40Z
+  Updated: 2026-12-19T09:58:40Z
   Vendor: ShineOn Fulfillment
   Product Type: Jewelry
   Availability: Available
@@ -173,7 +173,7 @@
     Image: https://cdn.shopify.com/s/files/1/0929/5560/7364/files/asset_149_transformation_14474.jpg?v=1780728550
     Price: $74.95 USD
 - [Custom Family Tree Necklace - Stainless Steel & Birthstone](https://jewelryluxeus.shop/products/custom-family-tree-necklace): Discover our Custom Family Tree Necklace, crafted from durable stainless steel. Personalize with birthstones – a cherished gift. Shop now!
-  Updated: 2026-11-22T18:58:32Z
+  Updated: 2026-12-19T09:58:32Z
   Vendor: cmoffer
   Product Type: Best Pieces of Family & Mother's Jewelry ,Birthstone Necklaces
   Availability: Available
@@ -195,7 +195,7 @@
     Image: https://cdn.shopify.com/s/files/1/0929/5560/7364/files/cdqaaenuqhav33o9umi0.jpg?v=1745737449
     Price: $17.29 USD
 - [Custom Name Hug Necklace - Personalized Gift for Her](https://jewelryluxeus.shop/products/custom-name-hug-necklace): Custom name hug necklace - white gold or gold plated, 45cm chain, personalized engraving. A warm, meaningful gift for her for any occasion.
-  Updated: 2026-11-13T15:39:37Z
+  Updated: 2026-12-19T09:58:42Z
   Vendor: cmoffer
   Product Type: Mother's Day,New Arrival,2025-4,Personalized Jewelry,Name Necklaces
   Availability: Available
@@ -241,35 +241,35 @@
     Image: https://cdn.shopify.com/s/files/1/0929/5560/7364/files/cvr1vmgldusuk63qq2m0.jpg?v=1745737566
     Price: $18.99 USD
 - [Infinity Birthstone Ring: Customized Elegance](https://jewelryluxeus.shop/products/custom-birthstone-infinity-earring): Create your unique Custom Birthstone Infinity Earring. Personalize with your birthstone, crafted in white gold plated copper. Find yours today!
-  Updated: 2026-11-22T18:57:22Z
+  Updated: 2026-12-19T09:58:46Z
   Vendor: cmoffer
   Product Type: Birthstone Earrings
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0929/5560/7364/files/ce7aq8nuqhav33oa34hg.jpg?v=1745738079
   Price: $24.69 USD
 - [Custom Photo Pocket Watch - Personalized Gift for Him](https://jewelryluxeus.shop/products/custom-photo-pocket-watch): Custom photo pocket watch - alloy, 37cm chain, personalized with your cherished photo. A unique & meaningful keepsake gift for him for any occasion.
-  Updated: 2026-11-13T15:39:37Z
+  Updated: 2026-12-19T09:58:45Z
   Vendor: cmoffer
   Product Type: 2022-11,Watches
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0929/5560/7364/files/cdkr547uqhav33o9sevg.jpg?v=1745738139
   Price: $39.00 USD
 - [Custom Name Pocket Watch - Engraved Gift for Him](https://jewelryluxeus.shop/products/custom-name-pocket-watch): Custom name pocket watch - alloy, 37cm chain, personalized engraving. A classic, meaningful keepsake gift for him for Father's Day, birthday & more.
-  Updated: 2026-11-06T09:34:41Z
+  Updated: 2026-12-19T09:58:49Z
   Vendor: cmoffer
   Product Type: 2022-11,Watches
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0929/5560/7364/files/cdkr1ivuqhav33o9sea0.jpg?v=1745738177
   Price: $39.50 USD
 - [Custom Photo Heart Charm - Sterling Silver Gift](https://jewelryluxeus.shop/products/custom-photo-heart-charm): Custom photo heart charm in 925 sterling silver with crystal details - personalized with your photo. A beautiful keepsake gift for her for any occasion.
-  Updated: 2026-11-13T15:39:36Z
+  Updated: 2026-12-19T09:58:42Z
   Vendor: cmoffer
   Product Type: Memorial Jewelry Ideas to Remember Loved Ones,Charms
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0929/5560/7364/files/cdm7id7uqhav33o9t0d0.jpg?v=1745738208
   Price: $40.99 USD
 - [Paw Shape Necklace - Personalized Pet Mom Gift](https://jewelryluxeus.shop/products/personalized-paw-print-necklace-mom): Personalized paw shape necklace in gold, rose gold or silver stainless steel - custom engraving, 45+5cm. A heartfelt Mother's Day & pet mom gift.
-  Updated: 2026-11-13T15:39:36Z
+  Updated: 2026-12-19T09:58:36Z
   Vendor: cmoffer
   Product Type: Mother's Day,2024-5,Engraved Necklaces
   Availability: Available
@@ -335,7 +335,7 @@
     Image: https://cdn.shopify.com/s/files/1/0929/5560/7364/files/cotn4q0ldusp1t73n7q0.jpg?v=1745738615
     Price: $32.99 USD
 - [Memorial Tag Necklace for Loss - Faith & Healing Gift](https://jewelryluxeus.shop/products/memorial-military-tag-necklace-loss): Find comfort with our Memorial Military Tag Necklace. A faith & healing gift for loss of a loved one. High-quality surgical steel, optional engraving. Shop now.
-  Updated: 2026-11-06T09:34:41Z
+  Updated: 2026-12-19T09:58:36Z
   Vendor: ShineOn Fulfillment
   Product Type: Jewelry
   Availability: Available
@@ -357,7 +357,7 @@
     Image: https://cdn.shopify.com/s/files/1/0929/5560/7364/files/asset_149_transformation_14474_d29cf7fd-a716-4a72-9392-9bb10107858d.jpg?v=1745738917
     Price: $74.95 USD
 - [Memorial Military Chain Tag Necklace – Sympathy Gift](https://jewelryluxeus.shop/products/i-hide-my-tears-military-memorial-dog-tag-necklace): Find comfort with our Memorial Military Dog Tag Necklace. High-quality surgical steel, 18k gold option, engrave for a personal touch. USA-made. Shop now!
-  Updated: 2026-11-06T09:34:41Z
+  Updated: 2026-12-19T09:58:48Z
   Vendor: ShineOn Fulfillment
   Product Type: Jewelry
   Availability: Available
@@ -379,7 +379,7 @@
     Image: https://cdn.shopify.com/s/files/1/0929/5560/7364/files/asset_149_transformation_14474_fb9f7b2d-304e-4438-a0f4-bf7351465e1a.jpg?v=1745739635
     Price: $74.95 USD
 - [Memorial Heart Necklace – Forever in My Heart Keepsake](https://jewelryluxeus.shop/products/forever-in-my-heart-memorial-necklace): Feel them close every day with this personalized memorial heart necklace. Custom engraving, silver or gold. A gentle sympathy gift. Shop now!
-  Updated: 2026-11-06T09:34:41Z
+  Updated: 2026-12-19T09:58:46Z
   Vendor: ShineOn Fulfillment
   Product Type: Jewelry
   Availability: Available
@@ -399,7 +399,7 @@
     Availability: Available
     Price: $74.95 USD
 - [Memorial Heart Necklace - Engravable Sympathy Gift for Loss](https://jewelryluxeus.shop/products/memorial-heart-necklace-sympathy-gift): Honor loved ones with our Memorial Heart Necklace. Engrave for a personal touch. Made from high-quality steel, perfect sympathy gift. Shop now!
-  Updated: 2026-11-06T09:34:42Z
+  Updated: 2026-12-19T09:58:39Z
   Vendor: ShineOn Fulfillment
   Product Type: Jewelry
   Availability: Available
@@ -419,7 +419,7 @@
     Availability: Available
     Price: $74.95 USD
 - ["Feel You In My Heart" Memorial Heart Necklace | Grief Gift](https://jewelryluxeus.shop/products/memorial-heart-necklace-feel-you-in-my-heart): Memorial Heart Necklace: A heartfelt sympathy gift for loss, honoring cherished memories. In Loving Memory Jewelry - a touching grief remembrance gift.
-  Updated: 2026-11-06T09:34:42Z
+  Updated: 2026-12-19T09:58:49Z
   Vendor: ShineOn Fulfillment
   Product Type: Jewelry
   Availability: Available
@@ -438,12 +438,12 @@
   - [Luxury Necklace (Gold) / Yes](https://jewelryluxeus.shop/products/memorial-heart-necklace-feel-you-in-my-heart?variant=54730361635140)
     Availability: Available
     Price: $74.95 USD
-- [I'll Cry For You Forever Men's Memorial Necklace](https://jewelryluxeus.shop/products/ill-cry-for-you-forever-memorial-necklace-men): "I'll Cry For You Forever" men's memorial tag necklace — stainless steel, 18K gold, engravable. A powerful sympathy gift for loss of husband.
-  Updated: 2026-11-06T09:34:42Z
+- [In Loving Memory Necklace – Engraved Memorial Jewelry Tribute](https://jewelryluxeus.shop/products/ill-cry-for-you-forever-memorial-necklace-men): In Loving Memory Necklace with optional front and back engraving honors a cherished bond. This stainless steel keepsake features 18K gold plating and an adjustable chain.
+  Updated: 2026-12-19T10:00:06Z
   Vendor: OwnPrint
   Product Type: Cuban Links
   Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0929/5560/7364/files/customzied_mockup_e9da4bb8-b6b0-4053-8bed-05c2a80ef830.jpg?v=1745821480
+  Image: https://cdn.shopify.com/s/files/1/0929/5560/7364/files/in-loving-memory-necklace-silver-engraved-pendant-wings.jpg?v=1797674378
   - [Without back engraving / 18k Gold Plated](https://jewelryluxeus.shop/products/ill-cry-for-you-forever-memorial-necklace-men?variant=54730396500292)
     Availability: Available
     Price: $42.00 USD
@@ -457,28 +457,28 @@
     Availability: Available
     Price: $44.50 USD
 - [Butterfly Memorial Journal - Cherished Memory Keepsake](https://jewelryluxeus.shop/products/butterfly-memorial-journal-notebook): Cherish memories with our Butterfly Memorial Journal. Durable hardcover, soft-touch finish & 150 pages for thoughts. Shop now!
-  Updated: 2026-11-06T09:34:42Z
+  Updated: 2026-12-19T09:58:47Z
   Vendor: teelaunch
   Product Type: Notebooks
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0929/5560/7364/files/journal_memorial_Cover_Front_Mockup.png?v=1746085652
   Price: $47.68 USD
 - [Memorial Canvas Art - Those We Love Remembrance Decor](https://jewelryluxeus.shop/products/those-we-love-dont-go-away-canvas): Honor loved ones with "Those We Love Don't Go Away" memorial canvas wall art. Premium 24x36" print, vibrant colors, satin finish, & hanging kit. Find comfort.
-  Updated: 2026-11-06T09:34:42Z
+  Updated: 2026-12-19T09:58:53Z
   Vendor: teelaunch
   Product Type: Canvas
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0929/5560/7364/files/Those_We_Love_Dont_Go_Away_-_Memorial_V_Main_Mockup.png?v=1746085653
   Price: $55.50 USD
-- [Amazing Grace Canvas Wall Art – Inspiring Faith Decor](https://jewelryluxeus.shop/products/we-still-believe-in-amazing-grace-canvas): Inspire faith with We Still Believe in Amazing Grace canvas wall art, perfect for Christian home decor and a heartfelt gift of spiritual encouragement.
-  Updated: 2026-11-06T09:34:43Z
+- [We Still Believe – Amazing Grace Christian Canvas Wall Art](https://jewelryluxeus.shop/products/we-still-believe-amazing-grace-canvas-wall-art): We Still Believe in Amazing Grace canvas wall art, featuring a warm design inspired by the timeless hymn sentiment. A faith-filled decor piece and meaningful gift.
+  Updated: 2026-12-19T10:01:15Z
   Vendor: teelaunch
   Product Type: Canvas
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0929/5560/7364/files/Canvas_We_still_believe_in_Amazing_Grace_H_Main_Mockup.png?v=1746085654
   Price: $67.50 USD
-- [Sunflower Butterfly Canvas Art - Rustic Wall Decor](https://jewelryluxeus.shop/products/sunflower-butterfly-canvas-art): Enhance your living room with vibrant Sunflower & Butterfly Canvas Wall Art, adding rustic charm and nature-inspired elegance to your home decor.
-  Updated: 2026-11-06T09:34:43Z
+- [Sunflower & Butterfly Canvas Wall Art – Rustic Nature Decor](https://jewelryluxeus.shop/products/sunflower-butterfly-canvas-wall-art-rustic-nature): Sunflower & Butterfly Canvas Wall Art features vibrant yellows, rich greens, and delicate butterfly details. Choose from multiple sizes; arrives ready to hang with hardware included.
+  Updated: 2026-12-19T10:02:48Z
   Vendor: teelaunch
   Product Type: Canvas
   Availability: Available
@@ -1070,7 +1070,7 @@
     Availability: Available
     Price: $74.95 USD
 - [Turquoise Yin Yang Necklace: Zen Jewelry for Balance](https://jewelryluxeus.shop/products/yin-yang-necklace-turquoise-nature-inspired-zen-jewelry-spiritual-gift-for-her-mindfulness-balance-symbol-pendant): Yin Yang Necklace Turquoise - Nature-inspired Zen jewelry symbolizing mindfulness & balance. Perfect spiritual gift for her.
-  Updated: 2026-11-06T09:34:52Z
+  Updated: 2026-12-17T07:58:40Z
   Vendor: ShineOn Fulfillment
   Product Type: Jewelry
   Availability: Available
@@ -2525,11 +2525,11 @@
 ## Collections
 
 - [Home page](https://jewelryluxeus.shop/collections/frontpage): Shop personalized memorial jewelry, custom gifts, necklaces, rings, bracelets, and keepsakes at JewelryLuxeUS. Meaningful pieces crafted to honor your loved ones.
-  Updated: 2026-11-10T06:51:07Z
+  Updated: 2026-12-17T07:39:24Z
   Total Products: 91
 - [Necklaces](https://jewelryluxeus.shop/collections/necklace): Shop personalized necklaces in sterling silver, gold, and rose gold. Memorial pendants, name necklaces, and custom engravings — meaningful jewelry for every moment.
-  Updated: 2026-12-14T13:00:57Z
-  Total Products: 258
+  Updated: 2026-12-23T12:23:41Z
+  Total Products: 259
 - [Rings](https://jewelryluxeus.shop/collections/ring): Shop personalized and memorial rings in gold, silver, and platinum. Engravable bands, gemstone rings, and custom designs for every meaningful occasion.
   Updated: 2026-12-06T09:34:30Z
   Total Products: 2
@@ -2537,7 +2537,7 @@
   Updated: 2026-11-22T18:57:11Z
   Total Products: 7
 - [Custom Gifts](https://jewelryluxeus.shop/collections/custom-gifts): Find the perfect personalized gift — engraved jewelry, memorial keepsakes, and custom pieces for birthdays, anniversaries, and remembrance. Ships ready to gift.
-  Updated: 2026-12-13T09:19:44Z
+  Updated: 2026-12-22T12:26:43Z
   Total Products: 361
 - [Keychains](https://jewelryluxeus.shop/collections/keychains): Shop personalized engraved keychains — custom names, dates, and messages. Meaningful memorial keepsakes and unique gifts for every occasion.
   Updated: 2026-11-22T18:57:08Z
@@ -2549,14 +2549,14 @@
   Updated: 2026-11-22T18:58:48Z
   Total Products: 10
 - [All Products](https://jewelryluxeus.shop/collections/all-products-chatgpt-ai-product-description): Bulk Description Generator This hidden collection is created exclusively to help you generate product descriptions for all your products at once—it remains hidden from your storefront. Steps to Generate All Product Descriptions: Start on the Home Screen: Open the app's home screen and follow the easy flow for content generation. Select "Entire Collection" to be redirected to the collection order page and click Start. Select Your Collection: Choose this collection All Products (ChatGPT-AI Product Description) for which you want to generate descriptions. Generate Descriptions: Click the Generate button to automatically create new product descriptions for all the products in the selected collection. This streamlined process lets you update your product details quickly and efficiently, boosting your store's SEO and customer engagement without affecting your live storefront. - JewelryLuxeUS.Shop
-  Updated: 2026-12-14T13:00:57Z
-  Total Products: 1117
+  Updated: 2026-12-23T12:23:41Z
+  Total Products: 1118
 - [Candles](https://jewelryluxeus.shop/collections/candles): Shop hand-poured soy candles in calming and uplifting scents. Meaningful memorial gifts and luxury home accessories — perfect for gifting or personal comfort.
   Updated: 2026-12-12T09:44:44Z
   Total Products: 31
 - [A Piece of Them, Always With You](https://jewelryluxeus.shop/collections/memorial-jewelry): Shop memorial jewelry and personalized remembrance keepsakes — engraved necklaces, rings, and gifts to honor a loved one. Meaningful pieces crafted with care.
-  Updated: 2026-12-14T13:00:57Z
-  Total Products: 174
+  Updated: 2026-12-22T12:26:43Z
+  Total Products: 175
 - [Christmas](https://jewelryluxeus.shop/collections/seasonal-and-holiday): Shop personalized Christmas gifts — custom jewelry, memorial keepsakes, and engraved pieces. Meaningful holiday gifts for the people you love most.
   Updated: 2026-12-12T09:44:44Z
   Total Products: 397
@@ -2567,34 +2567,34 @@
   Updated: 2026-11-22T18:57:05Z
   Total Products: 2
 - [Plates](https://jewelryluxeus.shop/collections/jewelry-dish): Wedding Plates, Christmas plates, Anniversary Plates
-  Updated: 2026-12-06T09:44:06Z
+  Updated: 2026-12-18T11:08:51Z
   Total Products: 108
 - [Wedding & Anniversary Gifts](https://jewelryluxeus.shop/collections/wedding-anniversary): Discover the epitome of elegance and timeless romance with our exclusive Wedding and Anniversary Collection. Meticulously curated to celebrate the most cherished milestones, this collection embodies sophistication and grace, offering a stunning array of pieces designed to commemorate love's most beautiful moments. Our Wedding Collection features an exquisite selection of bridal jewelry, including luminous diamond necklaces, delicately crafted earrings, and statement bracelets that perfectly complement the radiance of a bride's special day. Each piece is thoughtfully designed to capture the essence of true love, ensuring that every bride feels extraordinary as she walks down the aisle. Our collection also offers a range of elegant accessories for the groom, from classic cufflinks to sophisticated tie clips, each piece crafted to add a touch of refinement to his wedding attire. Celebrate enduring love with our Anniversary Collection, where every piece tells a story of commitment and devotion. From intricately designed rings symbolizing everlasting bonds to elegant pendants and bracelets that mark years of cherished memories, this collection is a testament to love that grows stronger with each passing year. Choose from an array of precious metals and gemstones, each expertly crafted to honor the unique journey of every couple. Whether you are planning a wedding or celebrating an anniversary, our collection offers timeless pieces that will be treasured for a lifetime. Embrace the beauty of love with our Wedding and Anniversary Collection, where every piece is a testament to the elegance and enduring nature of true romance. - JewelryLuxeUS.Shop
   Updated: 2026-11-22T18:57:05Z
   Total Products: 76
 - [Valentine's Day](https://jewelryluxeus.shop/collections/valentines-day): Celebrate love and make this Valentine's Day unforgettable with our exquisite collection of gifts, designed to delight and inspire the heart. Our curated selection features luxurious items that are perfect for expressing your affection to that special someone. From timeless classics to modern masterpieces, each piece in our collection has been thoughtfully chosen to convey your deepest emotions. Indulge in our range of elegantly crafted jewelry, where each piece is a testament to craftsmanship and beauty. Whether it's a stunning necklace, a pair of delicate earrings, or a sophisticated bracelet, our jewelry selection promises to enhance any romantic moment. For those looking to say "I love you" with the sweetness of indulgence, explore our array of gourmet chocolates and artisan confections. Each bite is a journey of exquisite flavors, designed to tantalize the senses and create lasting memories. Our Valentine's Day collection also includes premium fragrances, perfect for capturing the essence of romance. Choose from a variety of enchanting scents that evoke warmth, passion, and elegance. To create an intimate setting, explore our selection of luxury candles that fill the air with captivating aromas, ensuring your celebration is nothing short of magical. For the ultimate personalized touch, consider our custom gift options that allow you to add a unique message or monogram. Celebrate love in the most meaningful way with our Valentine's Day collection, where every gift is more than just a present—it's a heartfelt expression of love. - JewelryLuxeUS.Shop
-  Updated: 2026-11-22T18:57:04Z
+  Updated: 2026-12-17T07:39:28Z
   Total Products: 42
 - [Memorial Gifts](https://jewelryluxeus.shop/collections/memorial-gifts): Shop personalized memorial gifts — engraved jewelry, remembrance keepsakes, and sympathy gifts to honor a loved one. Meaningful pieces crafted with care.
-  Updated: 2026-12-14T13:00:57Z
-  Total Products: 127
+  Updated: 2026-12-22T12:26:43Z
+  Total Products: 128
 - [Home Decor](https://jewelryluxeus.shop/collections/home-decor)
-  Updated: 2026-11-24T11:20:01Z
+  Updated: 2026-12-17T07:39:24Z
   Total Products: 226
 - [Kitchen](https://jewelryluxeus.shop/collections/kitchen)
-  Updated: 2026-12-12T09:22:33Z
+  Updated: 2026-12-18T11:08:51Z
   Total Products: 437
 - [Wall Art](https://jewelryluxeus.shop/collections/wall-art)
   Updated: 2026-11-10T06:49:53Z
   Total Products: 107
 - [Jewelry](https://jewelryluxeus.shop/collections/jewelry)
-  Updated: 2026-12-14T13:00:57Z
-  Total Products: 299
+  Updated: 2026-12-23T12:23:41Z
+  Total Products: 300
 - [Napkins, Towels, Table Runners](https://jewelryluxeus.shop/collections/napkins)
-  Updated: 2026-11-10T06:51:11Z
+  Updated: 2026-12-17T07:39:24Z
   Total Products: 90
 - [Seasonal & Holidays](https://jewelryluxeus.shop/collections/seasonal-holidays)
-  Updated: 2026-12-12T09:44:45Z
+  Updated: 2026-12-17T07:39:28Z
   Total Products: 470
 - [Ornaments](https://jewelryluxeus.shop/collections/ornaments)
   Updated: 2026-11-13T09:45:22Z
@@ -2605,8 +2605,8 @@
 - [Laundry Baskets](https://jewelryluxeus.shop/collections/laundry-baskets)
   Updated: 2026-11-10T06:52:23Z
   Total Products: 5
-- [Digital Prints](https://jewelryluxeus.shop/collections/editable-digital-prints): Explore editable digital prints to customize for your creative projects. Find designs to make your own, with editing and printing details on each product.
-  Updated: 2026-12-12T09:22:33Z
+- [Digital Prints](https://jewelryluxeus.shop/collections/editable-digital-prints): Explore Christmas digital printables, calendars, Santa letters, cards and party invitations. Find ready-to-print designs and selected editable templates.
+  Updated: 2026-12-18T19:51:14Z
   Total Products: 7
 
 ## Blogs
