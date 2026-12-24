@@ -12,39 +12,39 @@ The storefront is available at two mirrored domains: footnoteaccessories.co (pri
 - Timezone: America/New_York
 - Created At: 2025-01-03T03:41:48Z
 - Contact Email: Service@futuragear.com
-- Updated At: 2026-12-16T00:46:45.459Z
+- Updated At: 2026-12-24T00:46:30.115Z
 
 ## Collections
 
 - [Home page](https://shop.footnoteaccessories.com/collections/frontpage): Explore the Home page for diverse collections, featuring easy navigation, rich content, and seamless user experience.
-  Updated: 2026-10-08T14:07:30Z
+  Updated: 2026-12-17T06:10:02Z
   Total Products: 1
 - [3D Print Lifestyle Toys by Handstand Park](https://shop.footnoteaccessories.com/collections/3d-print-toys): Discover unique 3D printed toys crafted by Handstand Park that blend creativity, technology, and playfulness for all ages.
-  Updated: 2026-10-08T14:07:46Z
+  Updated: 2026-12-17T06:10:02Z
   Total Products: 3
 - [Apple Find My Accessory](https://shop.footnoteaccessories.com/collections/apple-find-my-accessory): Discover how Apple Find My helps you locate and protect your accessories quickly and securely with smart tracking features.
-  Updated: 2026-10-08T14:07:30Z
+  Updated: 2026-12-17T06:10:02Z
   Total Products: 1
 - [Accessories for Your Phone](https://shop.footnoteaccessories.com/collections/gadgets): Discover the best phone accessories to protect, personalize, and improve your smartphone experience. Explore cases, chargers, and more.
-  Updated: 2026-12-10T09:39:38Z
+  Updated: 2026-12-17T06:10:02Z
   Total Products: 6
 - [Cool Gadgets from Our Partners](https://shop.footnoteaccessories.com/collections/cool-gadgets-from-our-partners): Explore the coolest gadgets from our partners offering innovative, fun, and practical devices to enhance your daily life.
-  Updated: 2026-08-29T01:27:38Z
+  Updated: 2026-12-16T17:56:41Z
   Total Products: 0
 - [Travel Charger](https://shop.footnoteaccessories.com/collections/travel-charger): Discover the best travel charger options to keep your devices powered on the go. Tips and features for choosing the ideal travel charger.
-  Updated: 2026-10-08T14:07:37Z
+  Updated: 2026-12-17T06:10:02Z
   Total Products: 1
 - [Artisan 3-in-1 Wireless Charger](https://shop.footnoteaccessories.com/collections/artisan-3-in-1-wireless-charger): Discover the Artisan wireless charger with 3-in-1 functionality for seamless, fast charging of your devices in one elegant station.
-  Updated: 2026-12-10T09:39:38Z
+  Updated: 2026-12-17T06:10:02Z
   Total Products: 3
 - [Wallets, Card Holders by ROUGHCLOUD](https://shop.footnoteaccessories.com/collections/wallets-card-holders-by-roughcloud): Discover premium wallets by ROUGHCLOUD. Stylish, durable wallets and card holders designed for everyday use. Shop quality wallets now.
-  Updated: 2026-10-08T14:07:35Z
+  Updated: 2026-12-17T06:10:02Z
   Total Products: 4
 - [Electronics And Accessories example products](https://shop.footnoteaccessories.com/collections/electronics-and-accessories-example-products): - Footnote Accessories Co.
-  Updated: 2026-07-24T14:56:13Z
+  Updated: 2026-12-16T17:56:42Z
   Total Products: 0
 - [New! Shopify performance sharing is now turned on](https://shop.footnoteaccessories.com/collections/for-shopify-performance-tracking): This collection was automatically created by Faire as part of the "Performance sharing" feature  - Footnote Accessories Co.
-  Updated: 2026-12-10T09:39:38Z
+  Updated: 2026-12-17T06:10:02Z
   Total Products: 16
 
 ## Blogs
