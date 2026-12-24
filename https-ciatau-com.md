@@ -6,82 +6,82 @@
 - Timezone: Europe/Vilnius
 - Created At: 2024-10-31T17:49:19Z
 - Contact Email: hello@ciatau.com
-- Updated At: 2026-12-16T00:40:03.454Z
+- Updated At: 2026-12-24T00:39:11.885Z
 
 ## Products
 
 - [Beige Silk Scarf with Gold Pendant | 100% Silk | CIATAU](https://ciatau.com/products/large-beige-silk-scarf): Beige 100% silk scarf (90x90cm / 35x35in) with an original Baltic motif and gold-plated pendant. Hand-hemmed, gift-ready packaging.
-  Updated: 2026-12-14T18:11:36Z
+  Updated: 2026-12-18T01:20:39Z
   Vendor: CIATAU
   Product Type: Silk Scarf
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0861/1440/2569/files/ciatau-large-beige-hero.jpg?v=1796575026
   Price: €80.00 EUR
 - [Blue Baltic Folk Silk Ribbon, 100% Silk | CIATAU](https://ciatau.com/products/blue-folk-pattern-silk-ribbon-scarf): Blue Baltic folk motif on 100% silk. Style as a headband, ponytail wrap, or bag charm. 85x5cm / 34x2in, hand-sewn hem, gift-ready.
-  Updated: 2026-12-13T02:02:21Z
+  Updated: 2026-12-23T00:00:16Z
   Vendor: CIATAU
   Product Type: Silk Ribbon Scarf
   Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0861/1440/2569/files/Blue_Folk_Pattern_Ribbon_Scarf_Tied_Neck_CIATAU.jpg?v=1784725597
+  Image: https://cdn.shopify.com/s/files/1/0861/1440/2569/files/Blue_Folk_Pattern_Ribbon_Scarf_Box_CIATAU.jpg?v=1784725711
   Price: €35.00 EUR
 - [Lilac Baltic Sashes Silk Ribbon, 100% Silk | CIATAU](https://ciatau.com/products/lilac-baltic-sashes-silk-ribbon-scarf): Lilac Baltic sash pattern on 100% silk. Style as a headband, ponytail wrap, or bag charm. 85x5cm / 34x2in, hand-sewn hem.
-  Updated: 2026-12-15T12:57:10Z
+  Updated: 2026-12-23T00:00:10Z
   Vendor: CIATAU
   Product Type: Silk Ribbon Scarf
   Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0861/1440/2569/files/Lilac_Baltic_Sashes_Design_Ribbon_Scarf_Tied_Hair_CIATAU.jpg?v=1784718315
+  Image: https://cdn.shopify.com/s/files/1/0861/1440/2569/files/Lilac_Baltic_Sashes_Design_Ribbon_Scarf_With_Box_CIATAU.jpg?v=1784718315
   Price: €35.00 EUR
 - [Pink Watercolor Silk Ribbon, Hand-Hemmed 100% Silk | CIATAU](https://ciatau.com/products/pink-watercolor-design-silk-ribbon-scarf): Pink hand-painted watercolor design on 100% silk. Style as a headband, ponytail wrap, or bag charm. 85x5cm / 34x2in, hand-sewn hem.
-  Updated: 2026-12-13T02:02:22Z
+  Updated: 2026-12-23T00:00:10Z
   Vendor: CIATAU
   Product Type: Silk Ribbon Scarf
   Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0861/1440/2569/files/Pink_Watercolor_Twilly_Scarf_Around_Neck_CIATAU.jpg?v=1784725485
+  Image: https://cdn.shopify.com/s/files/1/0861/1440/2569/files/Pink_Watercolor_Ribbon_Scarf_Box_CIATAU.jpg?v=1784725305
   Price: €35.00 EUR
 - [Royal Blue Silk Scarf with Gold Pendant | 100% Silk | CIATAU](https://ciatau.com/products/large-royal-blue-silk-scarf): Royal Blue 100% silk scarf (90x90cm / 35x35in) with an original Baltic motif and gold-plated pendant. Hand-hemmed, gift-ready packaging.
-  Updated: 2026-12-11T20:22:23Z
+  Updated: 2026-12-18T01:20:40Z
   Vendor: CIATAU
   Product Type: Silk Scarf
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0861/1440/2569/files/ciatau-large-royal-blue-hero.jpg?v=1796575026
   Price: €80.00 EUR
 - [Pink Silk Scarf with Gold Pendant | 100% Silk | CIATAU](https://ciatau.com/products/large-pink-silk-scarf): Pink 100% silk scarf (90x90cm / 35x35in) with an original Baltic motif and gold-plated pendant. Hand-hemmed, gift-ready packaging.
-  Updated: 2026-12-13T20:04:33Z
+  Updated: 2026-12-18T01:20:40Z
   Vendor: CIATAU
   Product Type: Silk Scarf
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0861/1440/2569/files/ciatau-large-pink-hero.jpg?v=1796575026
   Price: €80.00 EUR
 - [Blue Watercolor Silk Ribbon, Hand-Hemmed 100% Silk | CIATAU](https://ciatau.com/products/blue-watercolor-design-silk-ribbon-scarf): Blue hand-painted watercolor design on 100% silk. Style as a headband, ponytail wrap, or bag charm. 85x5cm / 34x2in, hand-sewn hem.
-  Updated: 2026-12-13T02:02:23Z
+  Updated: 2026-12-23T00:00:11Z
   Vendor: CIATAU
   Product Type: Silk Ribbon Scarf
   Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0861/1440/2569/files/Blue_Watercolor_Ribbon_Scarf_Tied_NeckCIATAU.jpg?v=1784725523
+  Image: https://cdn.shopify.com/s/files/1/0861/1440/2569/files/Blue_Watercolor_Ribbon_Scarf_Box_CIATAU.jpg?v=1784725538
   Price: €35.00 EUR
 - [Pink Baltic Folk Silk Ribbon, 100% Silk | CIATAU](https://ciatau.com/products/pink-folk-pattern-silk-ribbon-scarf): Pink Baltic folk motif on 100% silk. Style as a headband, ponytail wrap, or bag charm. 85x5cm / 34x2in, hand-sewn hem, gift-ready.
-  Updated: 2026-12-13T02:02:22Z
+  Updated: 2026-12-23T00:00:14Z
   Vendor: CIATAU
   Product Type: Silk Ribbon Scarf
   Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0861/1440/2569/files/Pink_Folk_Pattern_Ribbon_Scarf_Wrist_Tied_CIATAU.jpg?v=1784725649
+  Image: https://cdn.shopify.com/s/files/1/0861/1440/2569/files/Pink_Folk_Pattern_Ribbon_Scarf_Box_CIATAU.jpg?v=1784725247
   Price: €35.00 EUR
 - [Latte Baltic Folk Silk Ribbon, 100% Silk | CIATAU](https://ciatau.com/products/latte-folk-pattern-silk-ribbon-scarf): Latte Baltic folk motif on 100% silk. Style as a headband, ponytail wrap, or bag charm. 85x5cm / 34x2in, hand-sewn hem, gift-ready.
-  Updated: 2026-12-13T02:02:21Z
+  Updated: 2026-12-23T00:00:13Z
   Vendor: CIATAU
   Product Type: Silk Ribbon Scarf
   Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0861/1440/2569/files/Latte_Folk_Pattern_Ribbon_Scarf_Tied_Bag_CIATAU.jpg?v=1784725683
+  Image: https://cdn.shopify.com/s/files/1/0861/1440/2569/files/Latte_Folk_Pattern_Ribbon_Scarf_Box_CIATAU.jpg?v=1784725633
   Price: €35.00 EUR
 - [Coral Baltic Sashes Silk Ribbon, 100% Silk | CIATAU](https://ciatau.com/products/coral-baltic-sashes-silk-ribbon-scarf): Coral Baltic sash pattern on 100% silk. Style as a headband, ponytail wrap, or bag charm. 85x5cm / 34x2in, hand-sewn hem.
-  Updated: 2026-12-13T02:02:23Z
+  Updated: 2026-12-23T00:00:11Z
   Vendor: CIATAU
   Product Type: Silk Ribbon Scarf
   Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0861/1440/2569/files/Coral_Baltic_Sashes_Design_Ribbon_Scarf_Tied_Hair_CIATAU.jpg?v=1784718311
+  Image: https://cdn.shopify.com/s/files/1/0861/1440/2569/files/Coral_Baltic_Sashes_Design_Ribbon_Scarf_With_Box_CIATAU.jpg?v=1784709151
   Price: €35.00 EUR
 - [Gift Card - Silk Scarves & Ribbon Scarves | CIATAU](https://ciatau.com/products/ciatau-gift-card): Give the gift of luxury Baltic-inspired silk. Redeemable on any CIATAU silk scarf or ribbon scarf. Available in multiple denominations.
-  Updated: 2026-12-13T02:02:23Z
+  Updated: 2026-12-18T01:20:39Z
   Vendor: CIATAU
   Product Type: 
   Availability: Available
@@ -105,19 +105,19 @@
 ## Collections
 
 - [Folk Pattern Silk Ribbon Scarves](https://ciatau.com/collections/folk-pattern-silk-ribbon-scarves): Silk ribbon scarves with a modern take on traditional Baltic folk patterns. 100% silk, 85x5cm, styled as a headband, ponytail wrap, or bag charm.
-  Updated: 2026-12-10T12:22:37Z
+  Updated: 2026-12-23T10:26:58Z
   Total Products: 3
 - [Large Silk Scarves](https://ciatau.com/collections/large-silk-scarves): Large 90x90cm silk scarves with an exclusive Baltic folk pattern and gold-plated pendant. 100% silk, hand-sewn hem.
-  Updated: 2026-12-15T12:25:19Z
+  Updated: 2026-12-23T10:26:58Z
   Total Products: 3
 - [Baltic Sashes Pattern Silk Ribbon Scarves](https://ciatau.com/collections/baltic-sashes-pattern-silk-ribbon-scarves): Silk ribbon scarves inspired by traditional Baltic sashes. 100% silk, 85x5cm, merging heritage with contemporary style.
-  Updated: 2026-08-30T11:19:42Z
+  Updated: 2026-12-16T23:06:57Z
   Total Products: 2
 - [Watercolor Design Silk Ribbon Scarves](https://ciatau.com/collections/watercolor-design-silk-ribbon-scarves): Silk ribbon scarves with delicate hand-painted watercolor artwork. 100% silk, 85x5cm, elegant and wearable as a neck scarf or accessory.
-  Updated: 2026-08-12T11:20:50Z
+  Updated: 2026-12-20T12:19:37Z
   Total Products: 2
 - [Christmas gifts](https://ciatau.com/collections/christmas-gifts): Silk scarves and silk ribbons with Baltic patterns – already in a gift box.Large scarves 90×90 – €80 · Silk ribbons – €35 · Gift card – she chooses
-  Updated: 2026-12-15T12:25:19Z
+  Updated: 2026-12-20T12:19:37Z
   Total Products: 10
 
 ## Blogs
