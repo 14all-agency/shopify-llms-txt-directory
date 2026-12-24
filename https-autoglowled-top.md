@@ -6,7 +6,7 @@
 - Timezone: America/Los_Angeles
 - Created At: 2026-07-21T02:25:02Z
 - Contact Email: support@autoglowled.top
-- Updated At: 2026-12-17T01:03:09.754Z
+- Updated At: 2026-12-24T01:13:55.174Z
 
 ## Products
 
@@ -1869,25 +1869,25 @@
 ## Collections
 
 - [Car interior lights](https://autoglowled.top/collections/car-interior-lights): AutoGlowLED car interior LED light kits for dome, map and footwell bulbs. CANBUS-ready options, 6000K white and color choices, fitment for 135+ vehicles.
-  Updated: 2026-12-05T12:11:23Z
+  Updated: 2026-12-22T12:11:56Z
   Total Products: 4689
 - [Ford](https://autoglowled.top/collections/ford): AutoGlowLED Ford LED interior light kits for F-150, Focus, Fiesta, Escape, Explorer and more. CANBUS-compatible, plug-and-play bulbs in white or color options.
   Updated: 2026-11-28T12:12:34Z
   Total Products: 343
 - [LED Interior Light Kit](https://autoglowled.top/collections/led-interior-light-kit): AutoGlowLED LED Interior Light Kits fit Chevy Colorado, Hyundai Kona, Kia Seltos, Mitsubishi Eclipse Cross, and VW CC with plug-and-play CANBUS options.
-  Updated: 2026-12-07T12:08:40Z
+  Updated: 2026-12-22T12:11:56Z
   Total Products: 5724
 - [Mercedes-Benz](https://autoglowled.top/collections/mercedes-benz): AutoGlowLED Mercedes-Benz LED interior light kits fit A-Class W169, C-Class W202-W205, S-Class W220, CLK, CLS, GLA, GLK, Viano W639 and more.
   Updated: 2026-11-23T11:06:19Z
   Total Products: 113
 - [AutoGlowLED](https://autoglowled.top/collections/autoglowled): AutoGlowLED interior LED kits for Nissan Sentra, BMW E30, Ford Fiesta MK7, and more. CANBUS-ready dome, map, and trunk bulbs in multiple colors.
-  Updated: 2026-12-07T12:08:40Z
+  Updated: 2026-12-22T12:11:56Z
   Total Products: 6324
 - [Acura](https://autoglowled.top/collections/acura): Shop AutoGlowLED Acura LED interior light kits for MDX, RDX, TSX, RSX, TL, ILX, and RL. Plug-and-play 6000K or 3000K bulbs with CANBUS-ready options.
   Updated: 2026-10-15T06:25:52Z
   Total Products: 30
 - [Audi](https://autoglowled.top/collections/audi): Shop AutoGlowLED Audi LED interior light kits with CANBUS-ready adapters, 6000K white and accent colors. Fitment by chassis, model year, and bulb type.
-  Updated: 2026-10-15T06:27:40Z
+  Updated: 2026-12-22T12:11:56Z
   Total Products: 240
 - [Volkswagen](https://autoglowled.top/collections/volkswagen): AutoGlowLED Volkswagen LED interior light kits cover Golf, Jetta, Passat, Tiguan and more with CANBUS-ready 194, 2825, and festoon bulbs in 6000K white.
   Updated: 2026-10-15T06:27:49Z
