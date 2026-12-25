@@ -6,7 +6,7 @@
 - Timezone: Australia/Melbourne
 - Created At: 2026-06-28T06:45:04Z
 - Contact Email: support@digicollex.com
-- Updated At: 2026-12-18T01:26:48.616Z
+- Updated At: 2026-12-25T01:37:37.886Z
 
 ## Products
 
@@ -18,11 +18,11 @@
   Image: https://cdn.shopify.com/s/files/1/1034/2183/7595/files/532265e3-d325-422f-a480-05775e744b80.png?v=1784890130
   Price: $24.99 USD
 - [Frovia™ Foldable Ice Ball 2in1 Portable Cup](https://naylora.store/products/foldable-ice-ball-cup-2in1-silicone-portable): Overview: Unique design, stylish and beautiful. Good material, High quality. 100% Brand New. Product information: Color: [1-piece set] Lemon Yellow – easy to unmold/smooth, uniform ice cubes; [1-piece set] Sky Blue – easy to unmold/smooth, uniform ice cubes Material: Food-grade silicone Product capacity: 380 mL Unfolded dimensions: 91 × 91 × 152 mm Folded dimensions: 91 × 91 × 81 mm Packing list: 1 * Mold Product Image:
-  Updated: 2026-12-17T17:16:00Z
+  Updated: 2026-12-24T16:06:14Z
   Vendor: Digi Collex
   Product Type: Foldable Silicon Glass
   Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/1034/2183/7595/files/f8397fdc-2e88-4651-9477-92d65870773f.png?v=1785065350
+  Image: https://cdn.shopify.com/s/files/1/1034/2183/7595/files/Powder-Blue_Ice_Ball_Tea_Cup.png?v=1798085155
   Price: $17.99 USD
 - [Nuvella Collagen Neck Wrinkle Cream](https://naylora.store/products/collagen-scraping-neck-wrinkle-cream): Product information: 💖 Restore Youthful, Firmer & Smoother Skin in Just Minutes a Day Turn your daily skincare routine into a luxurious anti-aging ritual. Our Collagen Neck Wrinkle Cream™ combines a deeply nourishing collagen formula with an innovative built-in Gua Sha massage applicator Ingredients: water, glycerin, mineral oil, glycerol stearate, 1,2- hexanediol, carbomer, arginine, hydrolyzed collagen, DNA sodium. Packing list: Neck cream *1
   Updated: 2026-12-17T17:16:01Z
@@ -450,7 +450,7 @@
     Image: https://cdn.shopify.com/s/files/1/1034/2183/7595/files/ChatGPT_Image_Sep_19_2026_03_21_04_PM_1.png?v=1789795328
     Price: $39.99 USD
 - [Ergonomic Cervical Memory Foam Pillow](https://naylora.store/products/hot--slow-rebound-memory-pillow): Product information: Product dimensions: 60*40*12 cm Manufacturing process: Foaming process Material: Memory foam Filler: Polyurethane Packing list: Pillow*1 Product Image:
-  Updated: 2026-12-17T17:16:05Z
+  Updated: 2026-12-24T03:25:54Z
   Vendor: NAYLORA
   Product Type: neck pillow
   Availability: Available
@@ -468,7 +468,7 @@
     Image: https://cdn.shopify.com/s/files/1/1034/2183/7595/files/ChatGPT_Image_Sep_27_2026_02_01_15_PM.png?v=1790481695
     Price: $34.99 USD
 - [Reliva™ Easy-Zip Compression Socks](https://naylora.store/products/mens-and-womens-sports-zipper-elastic-socks): Product information: Pattern: solid color Color: gray, skin color, black, copper skin color, Copper Black, butterfly, stripes Length of socks: Middle calf Size: S/M,L/XL,XXL Thickness: medium Fabric name: Nylon Yarn Main fabric composition: Nylon Inventory Type: entire transaction Function: breathable, shaping, sweat absorption, anti-friction Suitable season: summer, winter, spring, autumn Style: Sports Craft: Jacquard Packing list: Socks*1(Pair) Product Image: Actual Product Photo
-  Updated: 2026-12-17T17:16:05Z
+  Updated: 2026-12-23T13:29:26Z
   Vendor: naylora
   Product Type: zip socks
   Availability: Available
@@ -580,7 +580,7 @@
     Availability: Available
     Price: $98.99 USD
 - [Travora™ 4-in-1 Travel Toiletry Dispenser](https://naylora.store/products/4-in-1-travel-dispenser-portable-travel-bottles-leak-proof-leakproof-travel-container-for-perfume-shampoo-conditioner-lotion): Overview: 1. [4-in-1 Travel Set] This innovative 4-in-1 travel dispenser offers travel convenience. Its compact design cleverly houses four independent refillable bottles, perfectly suited for your cleanser, shower gel, lotion, and makeup remover, making your travel grooming routine easy and convenient. 2. Leak-proof design: The bottle features a safety screw cap and a foldable pump head, providing double-seal protection to effectively prevent leaks and accidental spills. Travel with peace of mind; your toiletries are safely stored and won't soil your luggage. 3. This tranquil green travel dispenser is made from select premium plastic for durability. Measuring approximately 16.5 cm (6.5 inches) high and 5.5 cm (2.2 inches) wide, it's easy to carry and ideal for travel. 4. Easy filling, moderate capacity. Each individual inner bottle holds 30 ml, meeting the carry-on liquid capacity limits of most airlines. The wide opening and easy disassembly design allow you to quickly and easily refill your bottles without any hassle. 5. Compact and portable, with included label stickers. This travel travel bottle features a stylish and compact design, taking up minimal space in your suitcase or handbag. It's the perfect companion for business trips, vacations, camping, or fitness. Each set also includes a label sticker for easy identification of the contents of each bottle. Product information: Specifications: Green (English sticker), Gray (English sticker), Green and Gray (English sticker) Material: Plastic Capacity: 600 Packing list: Dispensing Bottle*1/*2 Product Image:
-  Updated: 2026-12-17T17:16:07Z
+  Updated: 2026-12-24T06:26:50Z
   Vendor: Digi Collex
   Product Type: 1 Hair Growth Cap
   Availability: Available
@@ -665,7 +665,7 @@
   Image: https://cdn.shopify.com/s/files/1/1034/2183/7595/files/cf6bb3a5-0627-4a93-9c05-1f1942d25f91.png?v=1794992105
   Price: $13.00 USD
 - [CloudRest™ Reading Pillow](https://naylora.store/products/backrest-reading-pillow): Product information: Color: Dark gray, green, light gray, gray with pineapple pattern Weaving technique: Sewn Dimensions: 49*70*43 Filling material: Sponge Packing list: 1*Pillow Product Image:
-  Updated: 2026-12-17T17:16:09Z
+  Updated: 2026-12-25T01:29:32Z
   Vendor: NAYLORA
   Product Type: Bed Pillow
   Availability: Available
@@ -683,7 +683,7 @@
     Image: https://cdn.shopify.com/s/files/1/1034/2183/7595/files/227b5b14-0d87-4862-ad58-4dfcbc357f13.jpg?v=1795511941
     Price: $89.40 USD
 - [Bluetooth Induction Speaker](https://naylora.store/products/induction-folding-desktop-phone-stand-multifunctional-wireless-speaker-ambient-light): Product information: Color:027 Black, 027 White Style:Universal Packing list: Cellphone Bracket x1pc Product Image: Actual Product Photo
-  Updated: 2026-12-17T17:16:10Z
+  Updated: 2026-12-24T12:26:46Z
   Vendor: NAYLORA
   Product Type: INDUCTION SPEAKER
   Availability: Available
@@ -707,6 +707,24 @@
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1034/2183/7595/files/45737c0a-4da2-4e73-88ef-c6c1c8f7de57.jpg?v=1796854209
   Price: $13.00 USD
+- [Magic 3D Magnetic Building Blocks](https://naylora.store/products/magic-3d-track-car-childrens-magnetic-building-blocks): Product information: Ability training: emotion, vision, intellectual development, hands-on and brain, grasping, sensory, hand-eye coordination, other ability training, interactive toys, parent-child communication, interest training Color: Magnetic Magic Track Cube [Basic Edition], Magnetic Magic Track Cube [Standard Edition], Magnetic Magic Track Cube [Mid-Range Edition], Magnetic Magic Track Cube [Advanced Edition], Magnetic Magic Track Cube [High-End Edition], Magnetic Magic Track Cube [Deluxe Edition] Applicable people: unlimited, girls, boys Special features: electric, magnetic, splicing Toy material: plastic Packing list: Rail car toy * 1set Product Image:
+  Updated: 2026-12-23T09:03:14Z
+  Vendor: NAYLORA
+  Product Type: Magic 3D
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/1034/2183/7595/files/Elevated_Magnetic_Train_Track_Set-3.png?v=1797938038
+  - [Advanced Version](https://naylora.store/products/magic-3d-track-car-childrens-magnetic-building-blocks?variant=55452805988635)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/1034/2183/7595/files/Advanced_Version-2.png?v=1798011446
+    Price: $59.45 USD
+  - [Deluxe Edition](https://naylora.store/products/magic-3d-track-car-childrens-magnetic-building-blocks?variant=55452806021403)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/1034/2183/7595/files/Deluxe_Edition-1_df5a5155-3dfc-4b92-bfe4-c79cff5b4fa9.png?v=1798011473
+    Price: $77.32 USD
+  - [Premium Version](https://naylora.store/products/magic-3d-track-car-childrens-magnetic-building-blocks?variant=55452806054171)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/1034/2183/7595/files/Premium_bullet_train_track_set-3_b41c29f2-9634-4c5f-855f-e23e66453050.png?v=1798011492
+    Price: $63.55 USD
 
 ## Collections
 
@@ -714,26 +732,26 @@
   Updated: 2026-12-17T12:29:02Z
   Total Products: 16
 - [Quality Products](https://naylora.store/collections/quality-products)
-  Updated: 2026-12-17T12:29:02Z
-  Total Products: 8
+  Updated: 2026-12-23T09:04:14Z
+  Total Products: 26
 - [Must Buy](https://naylora.store/collections/must-buy): Key Features ✅ Warm Fleece Lining – Soft 230G fleece keeps you warm and comfortable in cold weather. ✅ High-Waist Support – Stretchy, tummy-control waistband for a secure and flattering fit. ✅ Comfortable & Flexible – 4-way stretch fabric moves with you without slipping. ✅ Stylish Winter Essential – Pairs perfectly with dresses, skirts, shorts, boots, or jeans. ✅ Perfect for Any Occasion – Great for work, travel, shopping, outdoor activities, and everyday wear. ✅ Lightweight Warmth – Keeps your legs cozy without adding bulk.
   Updated: 2026-12-16T21:40:17Z
   Total Products: 0
 - [LEG COMFORTER](https://naylora.store/collections/leg-comforter)
   Updated: 2026-12-16T21:40:17Z
   Total Products: 0
-- [Restora™ Knee Pillow](https://naylora.store/collections/knee-pillow)
-  Updated: 2026-12-16T21:40:17Z
-  Total Products: 1
+- [Health & Wellness](https://naylora.store/collections/knee-pillow)
+  Updated: 2026-12-22T12:38:27Z
+  Total Products: 13
 - [Waterproof Eyeliner](https://naylora.store/collections/waterproof-eyeliner)
   Updated: 2026-12-16T21:40:17Z
   Total Products: 0
 - [Neck relax wheels](https://naylora.store/collections/neck-relax-wheels)
   Updated: 2026-12-16T21:40:17Z
   Total Products: 1
-- [Foldable Ice Ball 2 in 1 Cup](https://naylora.store/collections/foldable-ice-ball-2-in-1-cup)
-  Updated: 2026-12-16T21:40:17Z
-  Total Products: 1
+- [Tech & Lifestyle](https://naylora.store/collections/foldable-ice-ball-2-in-1-cup)
+  Updated: 2026-12-23T09:04:14Z
+  Total Products: 7
 - [Foot Massager](https://naylora.store/collections/foot-massager)
   Updated: 2026-12-16T21:40:18Z
   Total Products: 0
@@ -746,15 +764,21 @@
 - [Bone Conduction Bluetooth Earphones](https://naylora.store/collections/bone-conduction-bluetooth-earphones)
   Updated: 2026-12-16T21:40:18Z
   Total Products: 1
-- [Pluvio™ Faucet Aerator Removal Wrench](https://naylora.store/collections/faucet-aerator-removal-wrench)
-  Updated: 2026-12-16T21:40:18Z
-  Total Products: 0
+- [Home & Living](https://naylora.store/collections/faucet-aerator-removal-wrench)
+  Updated: 2026-12-22T12:38:27Z
+  Total Products: 13
 - [Trending Now](https://naylora.store/collections/best-seller)
-  Updated: 2026-12-16T21:40:18Z
+  Updated: 2026-12-22T12:38:27Z
   Total Products: 23
-- [SwiftChop™ Vegetable Chopper](https://naylora.store/collections/swiftchop™-vegetable-chopper)
-  Updated: 2026-12-16T21:40:18Z
-  Total Products: 1
+- [Beauty & Personal Care](https://naylora.store/collections/swiftchop™-vegetable-chopper)
+  Updated: 2026-12-18T12:54:05Z
+  Total Products: 8
+- [Health & Wellness](https://naylora.store/collections/health-wellness): Support your everyday wellbeing
+  Updated: 2026-12-18T10:08:13Z
+  Total Products: 6
+- [TRENDING NOW](https://naylora.store/collections/trending-now)
+  Updated: 2026-12-23T09:40:36Z
+  Total Products: 2
 
 ## Store Pages
 
