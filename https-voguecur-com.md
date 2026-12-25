@@ -6,7 +6,7 @@
 - Timezone: America/Chicago
 - Created At: 2024-08-20T17:34:28Z
 - Contact Email: chenjie520225@gmail.com
-- Updated At: 2026-12-17T00:58:27.975Z
+- Updated At: 2026-12-25T00:51:06.663Z
 
 VOGUE CUR is an upscale fashion brand specializing in luxury handbags, footwear and fine accessories.
 We focus on premium craftsmanship and timeless style, shipping to most countries around the world.
