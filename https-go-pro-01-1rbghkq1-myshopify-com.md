@@ -6,7 +6,7 @@
 - Timezone: America/New_York
 - Created At: 2026-04-20T04:18:55Z
 - Contact Email: gfeed.app@gmail.com
-- Updated At: 2026-12-17T00:34:06.252Z
+- Updated At: 2026-12-25T00:29:26.055Z
 
 ## Products
 
@@ -53,7 +53,7 @@
     Availability: Available
     Price: $699.95 USD
 - [ Plans Ski Wax](https://go-pro-01-1rbghkq1.myshopify.com/products/-plans-ski-wax)
-  Updated: 2026-08-10T03:55:02Z
+  Updated: 2026-12-22T23:46:45Z
   Vendor: go-pro-01
   Product Type: accessories
   Availability: Available
