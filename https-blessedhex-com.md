@@ -6,7 +6,7 @@
 - Timezone: America/New_York
 - Created At: 2020-09-28T02:47:04Z
 - Contact Email: info@blessedhex.com
-- Updated At: 2026-12-17T01:09:00.803Z
+- Updated At: 2026-12-25T00:59:21.256Z
 
 # Blessèd Hex Candle Company
 
@@ -53,7 +53,7 @@ Email: info@blessedhex.com
 ## Products
 
 - [Haunted Pumpkin — Luxury Horror Candle | Vegan Soy | Blessèd Hex](https://blessedhex.com/products/haunted-pumpkin): Sweet and earthy with creamy clove, nutmeg, cedarwood, and gourd — a Halloween and Samhain fragrance for the harvest season. Hand-poured with 100% American soy wax and a lead-free cotton wick in a recyclable tin. 2 oz, 4 oz, and 8 oz.
-  Updated: 2026-11-12T17:28:25Z
+  Updated: 2026-12-17T03:47:01Z
   Vendor: Blessed Hex
   Product Type: Candle
   Availability: Available
@@ -68,7 +68,7 @@ Email: info@blessedhex.com
     Availability: Not Available
     Price: $7.00 USD
 - [Library of Alexandria — Luxury Metaphysical Candle | Vegan Soy | Blessèd Hex](https://blessedhex.com/products/library-of-alexandria): Warm and heady with worn leather, vetiver, and nag champa — an ancient-knowledge fragrance for seekers of wisdom. Hand-poured with 100% American soy wax and a lead-free cotton wick in a recyclable tin. 2 oz and 8 oz.
-  Updated: 2026-11-24T02:25:06Z
+  Updated: 2026-12-17T03:47:02Z
   Vendor: Blessed Hex
   Product Type: Candle
   Availability: Available
@@ -80,7 +80,7 @@ Email: info@blessedhex.com
     Availability: Not Available
     Price: $7.00 USD
 - [Banish — Luxury Metaphysical Candle | Vegan Soy | Blessèd Hex](https://blessedhex.com/products/banish): A clean, woody blend of pinon pine, white sage, and oak moss for banishing bad juju (or just bad smells). Hand-poured with 100% American soy wax and a lead-free cotton wick in a recyclable tin. 2 oz and 8 oz.
-  Updated: 2026-12-08T21:20:10Z
+  Updated: 2026-12-17T03:47:02Z
   Vendor: Blessed Hex
   Product Type: Candle
   Availability: Available
@@ -92,7 +92,7 @@ Email: info@blessedhex.com
     Availability: Available
     Price: $7.00 USD
 - [Read the Tea Leaves — Luxury Metaphysical Candle | Vegan Soy | Blessèd Hex](https://blessedhex.com/products/read-the-tea-leaves): A warm, clean citrus blend of orange peel, cranberry, clove, and black tea for divination and intuition. Hand-poured with 100% American soy wax and a lead-free cotton wick in a recyclable tin. 2 oz and 8 oz.
-  Updated: 2026-11-24T02:19:56Z
+  Updated: 2026-12-17T03:47:02Z
   Vendor: Blessed Hex
   Product Type: Candle
   Availability: Available
@@ -104,7 +104,7 @@ Email: info@blessedhex.com
     Availability: Available
     Price: $7.00 USD
 - [Yule Log — Luxury Metaphysical Candle | Vegan Soy | Blessèd Hex](https://blessedhex.com/products/yule-log): Woody and spicy with balsam fir, red cedar, holly berries, and cinnamon bark — a Yule sabbat fragrance for guarding the light through the longest night. Hand-poured with 100% American soy wax and a lead-free cotton wick in a recyclable tin. 2 oz and 8 oz.
-  Updated: 2026-12-13T14:19:26Z
+  Updated: 2026-12-17T03:47:02Z
   Vendor: Blessed Hex
   Product Type: Candle
   Availability: Available
@@ -116,7 +116,7 @@ Email: info@blessedhex.com
     Availability: Available
     Price: $7.00 USD
 - [Krampus Nacht — Luxury Horror Candle | Vegan Soy | Blessèd Hex](https://blessedhex.com/products/krampus-nacht): Woody, spiced holiday horror fragrance with snow-dusted pine, hot rum, and vanilla. Hand-poured with 100% American soy wax and a lead-free cotton wick in a recyclable tin. Available in 2 oz, 8 oz, and 12 oz.
-  Updated: 2026-12-13T19:36:22Z
+  Updated: 2026-12-17T03:47:03Z
   Vendor: Blessed Hex
   Product Type: Candle
   Availability: Available
@@ -131,7 +131,7 @@ Email: info@blessedhex.com
     Availability: Available
     Price: $30.00 USD
 - [Eternal Life — Luxury Metaphysical Candle | Vegan Soy | Blessèd Hex](https://blessedhex.com/products/eternal-life): Spicy and warm with clove, cypress, and cassia root — a healing-charm fragrance inspired by centuries-old embalming lore. Hand-poured with 100% American soy wax and a lead-free cotton wick in a recyclable tin. 2 oz and 8 oz.
-  Updated: 2026-12-13T20:01:08Z
+  Updated: 2026-12-17T03:47:03Z
   Vendor: Blessed Hex
   Product Type: Candle
   Availability: Available
@@ -143,7 +143,7 @@ Email: info@blessedhex.com
     Availability: Not Available
     Price: $7.00 USD
 - [Blessed Hex Gift Card](https://blessedhex.com/products/blessed-hex-gift-card): A ghoulishly perfect gift for the person who knows what they like but doesn't always make it obvious to their dearest fiends. Let them choose the scents that they find most magical!
-  Updated: 2026-08-21T06:28:13Z
+  Updated: 2026-12-17T03:47:03Z
   Vendor: Blessed Hex
   Product Type: Gift Card
   Availability: Available
@@ -164,7 +164,7 @@ Email: info@blessedhex.com
     Availability: Available
     Price: $150.00 USD
 - [Bubeleh Later — Luxury Candle | Vegan Soy | Blessèd Hex](https://blessedhex.com/products/bubeleh-later): Warm and slightly powdery with fig, bergamot, sandalwood, and amber — a confident, cologne-like scent for commanding a room. Hand-poured with 100% American soy wax and a lead-free cotton wick in a recyclable tin. 2 oz and 8 oz.
-  Updated: 2026-12-13T19:36:18Z
+  Updated: 2026-12-17T03:47:04Z
   Vendor: Blessed Hex
   Product Type: Candle
   Availability: Available
@@ -176,7 +176,7 @@ Email: info@blessedhex.com
     Availability: Not Available
     Price: $7.00 USD
 - [Marie Antoinette's Last Breath — Luxury Horror Candle | Vegan Soy | Blessèd Hex](https://blessedhex.com/products/marie-antoinettes-last-breath): A delicate, warm floral of lavender, pink magnolia, and freshly cut grass, inspired by the final moments of history's most famous queen. Hand-poured with 100% American soy wax and a lead-free cotton wick in a recyclable tin. 2 oz and 8 oz.
-  Updated: 2026-11-24T02:25:06Z
+  Updated: 2026-12-17T03:47:04Z
   Vendor: Blessed Hex
   Product Type: Candle
   Availability: Available
@@ -188,7 +188,7 @@ Email: info@blessedhex.com
     Availability: Not Available
     Price: $7.00 USD
 - [Glastonbury Grove — Luxury Metaphysical Candle | Vegan Soy | Blessèd Hex](https://blessedhex.com/products/glastonbury-grove): Clean and earthy with chamomile, geranium, and sage — a mild unisex floral inspired by ancient magic and liminal thresholds. Hand-poured with 100% American soy wax and a lead-free cotton wick in a recyclable tin. 2 oz and 8 oz.
-  Updated: 2026-11-24T02:25:05Z
+  Updated: 2026-12-23T23:23:02Z
   Vendor: Blessed Hex
   Product Type: Candle
   Availability: Available
@@ -200,7 +200,7 @@ Email: info@blessedhex.com
     Availability: Available
     Price: $7.00 USD
 - [Juno — Luxury Mythology Candle | Vegan Soy | Blessèd Hex](https://blessedhex.com/products/juno): A juicy, sharp citrus scent of ruby red grapefruit, yuzu, and lemon inspired by the queen of the Roman gods. Hand-poured with 100% American soy wax and a lead-free cotton wick in a recyclable tin. 2 oz and 8 oz.
-  Updated: 2026-12-08T21:20:11Z
+  Updated: 2026-12-17T03:47:05Z
   Vendor: Blessed Hex
   Product Type: Candle
   Availability: Available
@@ -212,7 +212,7 @@ Email: info@blessedhex.com
     Availability: Available
     Price: $7.00 USD
 - [Nefertiti's Sarcophagus — Luxury Horror Candle | Vegan Soy | Blessèd Hex](https://blessedhex.com/products/nefertitis-sarcophagus): Our signature fragrance — Egyptian musk, blue lotus, neroli, and black oud, inspired by an awakened queen. Hand-poured with 100% American soy wax and a lead-free cotton wick in a recyclable tin. 2 oz and 8 oz.
-  Updated: 2026-11-29T17:19:36Z
+  Updated: 2026-12-17T03:47:05Z
   Vendor: Blessed Hex
   Product Type: Candle
   Availability: Available
@@ -224,7 +224,7 @@ Email: info@blessedhex.com
     Availability: Available
     Price: $7.00 USD
 - [Lurking in Guion Pond — Luxury Horror Candle | Vegan Soy | Blessèd Hex](https://blessedhex.com/products/lurking-in-guion-pond): A lush floral blend of rose, red currant, and fern with a folk-horror twist. Hand-poured with 100% American soy wax and a lead-free cotton wick in a recyclable tin. 2 oz and 8 oz.
-  Updated: 2026-11-24T02:25:06Z
+  Updated: 2026-12-17T03:47:06Z
   Vendor: Blessed Hex
   Product Type: Candle
   Availability: Available
@@ -236,7 +236,7 @@ Email: info@blessedhex.com
     Availability: Available
     Price: $7.00 USD
 - [Mystery Candle Bundle](https://blessedhex.com/products/mystery-candle-bundle): For the fearless. If you're dying to change things up and try out something new, pick up a mystery bundle of six fragrances from across our entire line! Each bundle is hand-selected by a member of the Blessèd Hex team to give you both maximum surprise factor and maximum candle enjoyment.
-  Updated: 2026-11-24T02:25:06Z
+  Updated: 2026-12-17T03:47:07Z
   Vendor: Blessed Hex
   Product Type: Candle
   Availability: Available
@@ -248,7 +248,7 @@ Email: info@blessedhex.com
     Availability: Available
     Price: $38.00 USD
 - [Dark Splendor — Luxury Candle | Vegan Soy | Blessèd Hex](https://blessedhex.com/products/dark-splendor): Warm and earthy, smelling exactly like freshly-ground dark roast coffee. Hand-poured with 100% American soy wax and a lead-free cotton wick in a recyclable tin. 2 oz and 8 oz.
-  Updated: 2026-12-13T21:45:56Z
+  Updated: 2026-12-17T03:47:07Z
   Vendor: Blessed Hex
   Product Type: Candle
   Availability: Available
@@ -260,7 +260,7 @@ Email: info@blessedhex.com
     Availability: Available
     Price: $7.00 USD
 - [Lustre — Luxury Candle | Vegan Soy | Blessèd Hex](https://blessedhex.com/products/lustre): Clean, woody, and sweet with sandalwood, coconut cream, and vanilla — a moonlit, mysterious island fragrance. Hand-poured with 100% American soy wax and a lead-free cotton wick in a recyclable tin. 2 oz and 8 oz.
-  Updated: 2026-11-24T02:25:08Z
+  Updated: 2026-12-17T03:47:07Z
   Vendor: Blessed Hex
   Product Type: Candle
   Availability: Available
@@ -275,7 +275,7 @@ Email: info@blessedhex.com
 ## Collections
 
 - [Home page](https://blessedhex.com/collections/frontpage): Hand-poured, vegan soy candles inspired by horror, folklore, and the occult. Lead-free cotton wicks, recyclable tins, and a tree planted with every order. Wholesale available.
-  Updated: 2026-12-16T15:55:55Z
+  Updated: 2026-12-17T06:19:35Z
   Total Products: 12
 - [Winter Collection](https://blessedhex.com/collections/winter-collection): Cozy, vegan soy candles for the darkest nights of the year, hand-poured with recyclable tins and lead-free cotton wicks. Woody, spiced, and warm winter fragrances.
   Updated: 2026-12-16T15:55:55Z
