@@ -6,12 +6,12 @@
 - Timezone: Asia/Shanghai
 - Created At: 2026-09-19T15:56:22Z
 - Contact Email: zhu261010@gmail.com
-- Updated At: 2026-12-17T01:21:15.333Z
+- Updated At: 2026-12-25T01:13:39.806Z
 
 ## Products
 
 - [Panoramic Roof Heat Shield & Clear Coating | Thermexor](https://thermexor.com/products/panoramic-roof-heat-shield-kit): Help reduce solar heat through panoramic roof glass with Thermexor’s clear DIY coating kit for sedans, SUVs and Tesla Model Y. Tools included.
-  Updated: 2026-11-14T14:14:45Z
+  Updated: 2026-12-18T02:32:37Z
   Vendor: Thermexor
   Product Type: Automotive Glass Coating Kit
   Availability: Available
@@ -32,10 +32,10 @@
 ## Collections
 
 - [[发货] 1](https://thermexor.com/collections/shipping-143668445519)
-  Updated: 2026-11-01T00:52:30Z
+  Updated: 2026-12-17T11:50:22Z
   Total Products: 1
 - [[发货] 通用方案](https://thermexor.com/collections/shipping-143657075023)
-  Updated: 2026-11-01T00:52:29Z
+  Updated: 2026-12-17T11:50:22Z
   Total Products: 0
 
 ## Blogs
