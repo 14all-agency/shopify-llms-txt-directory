@@ -8,24 +8,17 @@
 - Contact Email: shop@iqiom.com
 - Contact Phone: +44 1624 620121
 - Address: VICTORY HOUSE, Douglas IM99 1AH
-- Updated At: 2026-12-17T01:18:43.971Z
+- Updated At: 2026-12-25T01:03:49.075Z
 
 ## Products
 
 - [Apple Pencil (2nd Generation)](https://iqiom.com/products/2018-apple-pencil-2nd-generation-mxn43zm-a): Apple Pencil (2nd generation) delivers pixel-perfect precision and industry-leading low latency, making it great for drawing, sketching, colouring, taking notes, marking up PDFs and more. And it’s as easy and natural to use as a pencil.
-  Updated: 2026-12-02T15:20:18Z
+  Updated: 2026-12-24T00:48:07Z
   Vendor: Apple
   Product Type: Apple Pencil
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0643/3524/9481/files/IMG-5830817.png?v=1742659164
   Price: £129.00 GBP
-- [Apple Pencil (1st Generation) - Includes USB-C to Apple Pencil Adapter](https://iqiom.com/products/2022-apple-pencil-1st-generation-includes-usb-c-to-apple-pencil-adapter-myqw3zm-a): Apple Pencil expands the versatility of iPad and opens up new creative possibilities. It’s sensitive to pressure and tilt so you can easily vary line weight, create subtle shading, and produce a wide range of artistic effects — all with pixel-perfect precision, so it’s as natural to use as a pencil. Apple Pencil (1st generation) pairs and charges via Lightning.
-  Updated: 2026-12-16T13:52:05Z
-  Vendor: Apple
-  Product Type: Apple Pencil
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0643/3524/9481/files/IMG-5637917.png?v=1742659163
-  Price: £99.00 GBP
 - [Apple Watch Magnetic Charging Cable (2 m)](https://iqiom.com/products/apple-watch-magnetic-charging-cable-2-m-mw6a3zm-a): We wanted to make charging your Apple Watch utterly effortless. So we arrived at a solution that combines our MagSafe technology with inductive charging. It’s a completely sealed system free of exposed contacts. And it’s very forgiving, requiring no precise alignment. You simply hold the connector near the back of the watch, where magnets cause it to snap into place automatically.
   Updated: 2026-11-27T12:23:37Z
   Vendor: Apple
@@ -41,7 +34,7 @@
   Image: https://cdn.shopify.com/s/files/1/0643/3524/9481/files/IMG-10526552.png?v=1742659130
   Price: £49.00 GBP
 - [USB-C to 3.5mm Headphone Jack Adapter](https://iqiom.com/products/usb-c-to-3-5mm-headphone-jack-adapter-mw2q3zm-a): The USB-C to 3.5mm Headphone Jack Adapter lets you connect devices that use a standard 3.5mm audio plug — like headphones or speakers — to your USB-C devices.
-  Updated: 2026-12-14T16:00:33Z
+  Updated: 2026-12-19T12:49:37Z
   Vendor: Apple
   Product Type: Adapter
   Availability: Available
@@ -55,7 +48,7 @@
   Image: https://cdn.shopify.com/s/files/1/0643/3524/9481/files/IMG-10526751.png?v=1742659085
   Price: £49.00 GBP
 - [iPhone 16 128GB Pink](https://iqiom.com/products/iphone-16-myea3qn-a): iPhone 16. Built for Apple Intelligence. Featuring Camera Control. 48MP Fusion camera. Five vibrant colours. And A18 chip.
-  Updated: 2026-10-28T10:52:56Z
+  Updated: 2026-12-23T12:52:09Z
   Vendor: Apple
   Product Type: iPhone
   Availability: Available
@@ -76,7 +69,7 @@
   Image: https://cdn.shopify.com/s/files/1/0643/3524/9481/files/IMG-14666099.png?v=1747305738
   Price: £49.00 GBP
 - [iPhone 16 Clear Case with MagSafe](https://iqiom.com/products/iphone-16-clear-case-with-magsafe-ma6a4zm-a): Thin, light and easy to grip — this Apple-designed case shows off the brilliant coloured finish of iPhone 16 while providing extra protection. Crafted with a blend of optically clear polycarbonate and flexible materials, the case fits over the buttons for easy use. This case works seamlessly with Camera Control. It features a sapphire crystal, coupled to a conductive layer to communicate finger movements to the Camera Control. On the surface, a scratch-resistant coating has been applied to both the interior and exterior. And all materials and coatings are optimised to prevent yellowing over time. With built-in magnets that align perfectly with iPhone 16, this case offers a magical attach experience and faster wireless charging, every time. When it’s time to charge, just leave the case on your iPhone and snap on your MagSafe charger, or set it on your Qi2- or Qi- charger. Like every Apple-designed case, it undergoes thousands of hours of testing throughout the design and manufacturing process. So not only does it look great, it’s built to protect your iPhone from scratches and drops.
-  Updated: 2026-10-28T11:20:56Z
+  Updated: 2026-12-20T14:54:37Z
   Vendor: Apple
   Product Type: Case with MagSafe
   Availability: Available
@@ -104,7 +97,7 @@
   Image: https://cdn.shopify.com/s/files/1/0643/3524/9481/files/IMG-14666227.png?v=1745833988
   Price: £49.00 GBP
 - [USB-C to Lightning Cable (1m)](https://iqiom.com/products/usb-c-to-lightning-cable-1m-muq93zm-a): Connect your iPhone, iPad or iPod with Lightning connector to your USB-C– or Thunderbolt 3 (USB-C)–enabled Mac for syncing and charging, or to your USB-C–enabled iPad for charging.
-  Updated: 2026-12-16T16:39:36Z
+  Updated: 2026-12-23T14:54:17Z
   Vendor: Apple
   Product Type: Accessories
   Availability: Available
@@ -125,14 +118,14 @@
   Image: https://cdn.shopify.com/s/files/1/0643/3524/9481/files/IMG-13079441.jpg?v=1747309859
   Price: £79.00 GBP
 - [Lightning to USB Cable (1m)](https://iqiom.com/products/lightning-to-usb-cable-1m-muqw3zm-a): Use the Lightning to USB Cable to charge and sync your iPhone, iPad or iPod with Lightning connector to your Mac or Windows PC.
-  Updated: 2026-12-09T15:21:47Z
+  Updated: 2026-12-22T15:54:53Z
   Vendor: Apple
   Product Type: Accessories
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0643/3524/9481/files/IMG-5650283.png?v=1742658959
   Price: £19.00 GBP
 - [Apple Pencil Pro](https://iqiom.com/products/2024-apple-pencil-pro-mx2d3zm-a): Apple Pencil Pro adds even more magical capabilities to help bring your ideas to life. Advanced features like squeeze, barrel roll, and haptic feedback make marking up, taking notes, and creating a masterpiece more intuitive than ever. Use Apple Pencil hover to preview exactly where Apple Pencil Pro will touch down on the display,1 and double-tap to quickly switch tools. And if you misplace it while you’re out and about or at home, you can easily locate it in the Find My app. Apple Pencil Pro pairs, charges, and stores magnetically on the side of your iPad.
-  Updated: 2026-12-14T14:38:07Z
+  Updated: 2026-12-24T00:48:09Z
   Vendor: Apple
   Product Type: Apple Pencil
   Availability: Available
@@ -146,7 +139,7 @@
   Image: https://cdn.shopify.com/s/files/1/0643/3524/9481/files/IMG-14772820.jpg?v=1745837037
   Price: £499.00 GBP
 - [iPhone 16 128GB Ultramarine](https://iqiom.com/products/iphone-16-myec3qn-a): iPhone 16. Built for Apple Intelligence. Featuring Camera Control. 48MP Fusion camera. Five vibrant colours. And A18 chip.
-  Updated: 2026-12-10T12:21:52Z
+  Updated: 2026-12-23T12:52:08Z
   Vendor: Apple
   Product Type: iPhone
   Availability: Available
@@ -251,7 +244,7 @@
   Image: https://cdn.shopify.com/s/files/1/0643/3524/9481/files/IMG-10526815.png?v=1742658735
   Price: £49.00 GBP
 - [iPhone 16 128GB Teal](https://iqiom.com/products/iphone-16-myed3qn-a): iPhone 16. Built for Apple Intelligence. Featuring Camera Control. 48MP Fusion camera. Five vibrant colours. And A18 chip.
-  Updated: 2026-12-04T14:46:12Z
+  Updated: 2026-12-24T12:09:21Z
   Vendor: Apple
   Product Type: iPhone
   Availability: Available
@@ -279,7 +272,7 @@
   Image: https://cdn.shopify.com/s/files/1/0643/3524/9481/files/IMG-10526824.png?v=1742658684
   Price: £49.00 GBP
 - [Apple Pencil (USB-C)](https://iqiom.com/products/2023-apple-pencil-usb-c-muwa3zm-a): An affordable Apple Pencil with advanced features. Perfect for note-taking, sketching, annotating, journaling, and more. It magnetically attaches to your iPad for storage and pairs and charges with USB-C.
-  Updated: 2026-12-16T13:17:56Z
+  Updated: 2026-12-23T13:16:47Z
   Vendor: Apple
   Product Type: Accessories
   Availability: Available
@@ -292,15 +285,8 @@
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0643/3524/9481/files/IMG-10526766.png?v=1742658662
   Price: £49.00 GBP
-- [Smart Folio for iPad Air 13-inch (M2) - Sage](https://iqiom.com/products/smart-folio-for-ipad-air-13-inch-mwkc3zm-a)
-  Updated: 2026-12-03T23:06:54Z
-  Vendor: Apple
-  Product Type: Smart Folio
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0643/3524/9481/files/IMG-13079435.jpg?v=1742658660
-  Price: £99.00 GBP
 - [EarPods (USB-C)](https://iqiom.com/products/earpods-usb-c-myqy3zm-a): Unlike traditional, circular earbuds, the design of the EarPods is defined by the geometry of the ear. Which makes them more comfortable for more people than any other earbud-style headphones.
-  Updated: 2026-12-14T14:11:15Z
+  Updated: 2026-12-24T12:23:51Z
   Vendor: Apple
   Product Type: Audio
   Availability: Available
@@ -314,7 +300,7 @@
   Image: https://cdn.shopify.com/s/files/1/0643/3524/9481/files/IMG-13079445.jpg?v=1742658633
   Price: £99.00 GBP
 - [iPhone 16 128GB White](https://iqiom.com/products/iphone-16-mye93qn-a): iPhone 16. Built for Apple Intelligence. Featuring Camera Control. 48MP Fusion camera. Five vibrant colours. And A18 chip.
-  Updated: 2026-12-15T13:33:42Z
+  Updated: 2026-12-23T12:52:08Z
   Vendor: Apple
   Product Type: iPhone
   Availability: Available
@@ -335,7 +321,7 @@
   Image: https://cdn.shopify.com/s/files/1/0643/3524/9481/files/IMG-10526673.png?v=1742658593
   Price: £49.00 GBP
 - [iPhone 16 128GB Black](https://iqiom.com/products/iphone-16-mye73qn-a): iPhone 16. Built for Apple Intelligence. Featuring Camera Control. 48MP Fusion camera. Five vibrant colours. And A18 chip.
-  Updated: 2026-12-13T11:09:17Z
+  Updated: 2026-12-23T12:52:08Z
   Vendor: Apple
   Product Type: iPhone
   Availability: Available
@@ -356,7 +342,7 @@
   Image: https://cdn.shopify.com/s/files/1/0643/3524/9481/files/IMG-10526763.png?v=1742658582
   Price: £49.00 GBP
 - [Smart Folio for iPad Pro 11-inch (M4) - Black](https://iqiom.com/products/smart-folio-for-ipad-pro-11-inch-mw983zm-a)
-  Updated: 2026-03-12T14:11:01Z
+  Updated: 2026-12-24T00:48:11Z
   Vendor: Apple
   Product Type: Smart Folio
   Availability: Available
@@ -405,7 +391,7 @@
   Image: https://cdn.shopify.com/s/files/1/0643/3524/9481/files/IMG-10526561_f19731b5-73b6-450f-b8db-9d3e42e8747c.png?v=1745834756
   Price: £49.00 GBP
 - [iPhone 16 Silicone Case with MagSafe - Plum](https://iqiom.com/products/iphone-16-silicone-case-with-magsafe-myy43zm-a): Designed by Apple to complement iPhone 16, the Silicone Case with MagSafe is a delightful way to protect your iPhone. Made with a 55 per cent recycled silicone material, the case has a silky, soft-touch finish on the exterior that feels great in your hand. And on the inside, there’s a soft microfibre lining for even more protection. This case works seamlessly with Camera Control. It features a sapphire crystal, coupled to a conductive layer to communicate finger movements to the Camera Control. With built-in magnets that align perfectly with iPhone 16, this case offers a magical attach experience and faster wireless charging, every time. When it’s time to charge, just leave the case on your iPhone and snap on your MagSafe charger, or set it on your Qi2- or Qi- charger. Like every Apple-designed case, it undergoes thousands of hours of testing throughout the design and manufacturing process. So not only does it look great, it’s built to protect your iPhone from scratches and drops.
-  Updated: 2026-02-20T19:07:11Z
+  Updated: 2026-12-20T11:47:38Z
   Vendor: Apple
   Product Type: Silicone Case with MagSafe
   Availability: Available
@@ -426,7 +412,7 @@
   Image: https://cdn.shopify.com/s/files/1/0643/3524/9481/files/IMG-10526821_a2274e6a-df34-4239-bacf-485102e0758d.png?v=1745833787
   Price: £49.00 GBP
 - [iPad Wi-Fi 256GB - Pink (A16)](https://iqiom.com/products/2025-ipad-a16-md4p4kn-a): The 11-inch iPad is now more capable than ever with the superfast A16 chip, Liquid Retina display, advanced cameras, fast Wi-Fi 6, USB-C connector, and four gorgeous colours. iPad delivers a powerful way to create, stay connected and get things done — all for a surprisingly affordable price.
-  Updated: 2026-12-16T13:50:32Z
+  Updated: 2026-12-23T16:45:28Z
   Vendor: Apple
   Product Type: iPad
   Availability: Available
@@ -447,21 +433,21 @@
   Image: https://cdn.shopify.com/s/files/1/0643/3524/9481/files/IMG-16714653_m_jpg_1.jpg?v=1745837707
   Price: £49.00 GBP
 - [iPad Wi-Fi + Cellular 128GB - Yellow (A16)](https://iqiom.com/products/2025-ipad-a16-md7h4kn-a): The 11-inch iPad is now more capable than ever with the superfast A16 chip, Liquid Retina display, advanced cameras, fast Wi-Fi 6 and 5G, USB-C connector, and four gorgeous colours. iPad delivers a powerful way to create, stay connected and get things done — all for a surprisingly affordable price.
-  Updated: 2026-10-08T20:59:14Z
+  Updated: 2026-12-23T12:50:15Z
   Vendor: Apple
   Product Type: iPad
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0643/3524/9481/files/IMG-16744934.jpg?v=1742658340
   Price: £579.00 GBP
 - [iPad Wi-Fi + Cellular 256GB - Blue (A16)](https://iqiom.com/products/2025-ipad-a16-md7l4kn-a): The 11-inch iPad is now more capable than ever with the superfast A16 chip, Liquid Retina display, advanced cameras, fast Wi-Fi 6 and 5G, USB-C connector, and four gorgeous colours. iPad delivers a powerful way to create, stay connected and get things done — all for a surprisingly affordable price.
-  Updated: 2026-10-08T20:58:11Z
+  Updated: 2026-12-23T12:50:15Z
   Vendor: Apple
   Product Type: iPad
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0643/3524/9481/files/IMG-16744909.jpg?v=1742658336
   Price: £679.00 GBP
 - [iPad Wi-Fi + Cellular 256GB - Yellow (A16)](https://iqiom.com/products/2025-ipad-a16-md7m4kn-a): The 11-inch iPad is now more capable than ever with the superfast A16 chip, Liquid Retina display, advanced cameras, fast Wi-Fi 6 and 5G, USB-C connector, and four gorgeous colours. iPad delivers a powerful way to create, stay connected and get things done — all for a surprisingly affordable price.
-  Updated: 2026-10-08T20:56:53Z
+  Updated: 2026-12-23T12:50:16Z
   Vendor: Apple
   Product Type: iPad
   Availability: Available
@@ -482,21 +468,21 @@
   Image: https://cdn.shopify.com/s/files/1/0643/3524/9481/files/IMG-16714631_m_jpg_1.jpg?v=1745837904
   Price: £49.00 GBP
 - [Smart Folio for iPad (A16) - Watermelon](https://iqiom.com/products/smart-folio-for-ipad-a16-mdep4zm-a)
-  Updated: 2026-10-29T11:17:26Z
+  Updated: 2026-12-24T00:48:11Z
   Vendor: Apple
   Product Type: Smart Folio
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0643/3524/9481/files/IMG-16714581_m_jpg_1.jpg?v=1742658323
   Price: £79.00 GBP
 - [iPad Wi-Fi 128GB - Silver (A16)](https://iqiom.com/products/2025-ipad-a16-md3y4kn-a): The 11-inch iPad is now more capable than ever with the superfast A16 chip, Liquid Retina display, advanced cameras, fast Wi-Fi 6, USB-C connector, and four gorgeous colours. iPad delivers a powerful way to create, stay connected and get things done — all for a surprisingly affordable price.
-  Updated: 2026-12-15T11:43:27Z
+  Updated: 2026-12-24T10:36:02Z
   Vendor: Apple
   Product Type: iPad
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0643/3524/9481/files/IMG-16744992.jpg?v=1742658319
   Price: £429.00 GBP
 - [iPad Wi-Fi 256GB - Silver (A16)](https://iqiom.com/products/2025-ipad-a16-md4g4kn-a): The 11-inch iPad is now more capable than ever with the superfast A16 chip, Liquid Retina display, advanced cameras, fast Wi-Fi 6, USB-C connector, and four gorgeous colours. iPad delivers a powerful way to create, stay connected and get things done — all for a surprisingly affordable price.
-  Updated: 2026-12-14T16:44:16Z
+  Updated: 2026-12-23T12:50:15Z
   Vendor: Apple
   Product Type: iPad
   Availability: Available
@@ -510,70 +496,70 @@
   Image: https://cdn.shopify.com/s/files/1/0643/3524/9481/files/IMG-16714679_m_jpg_1.jpg?v=1745838156
   Price: £49.00 GBP
 - [iPad Wi-Fi 512GB - Pink (A16)](https://iqiom.com/products/2025-ipad-a16-md5c4kn-a): The 11-inch iPad is now more capable than ever with the superfast A16 chip, Liquid Retina display, advanced cameras, fast Wi-Fi 6, USB-C connector, and four gorgeous colours. iPad delivers a powerful way to create, stay connected and get things done — all for a surprisingly affordable price.
-  Updated: 2026-10-08T20:42:26Z
+  Updated: 2026-12-23T12:50:15Z
   Vendor: Apple
   Product Type: iPad
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0643/3524/9481/files/IMG-16744984_c3c4dd28-2f96-4e61-acd7-a8b9b0c9c2bc.jpg?v=1742658301
   Price: £729.00 GBP
 - [Smart Folio for iPad (A16) - White](https://iqiom.com/products/smart-folio-for-ipad-a16-mdej4zm-a)
-  Updated: 2026-04-30T09:38:18Z
+  Updated: 2026-12-24T00:48:13Z
   Vendor: Apple
   Product Type: Smart Folio
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0643/3524/9481/files/IMG-16714585_m_jpg_1.jpg?v=1742658294
   Price: £79.00 GBP
 - [iPad Wi-Fi + Cellular 128GB - Silver (A16)](https://iqiom.com/products/2025-ipad-a16-md7f4kn-a): The 11-inch iPad is now more capable than ever with the superfast A16 chip, Liquid Retina display, advanced cameras, fast Wi-Fi 6 and 5G, USB-C connector, and four gorgeous colours. iPad delivers a powerful way to create, stay connected and get things done — all for a surprisingly affordable price.
-  Updated: 2026-10-08T20:55:58Z
+  Updated: 2026-12-23T12:50:15Z
   Vendor: Apple
   Product Type: iPad
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0643/3524/9481/files/IMG-16744926.jpg?v=1742658292
   Price: £579.00 GBP
 - [iPad Wi-Fi + Cellular 128GB - Blue (A16)](https://iqiom.com/products/2025-ipad-a16-md7g4kn-a): The 11-inch iPad is now more capable than ever with the superfast A16 chip, Liquid Retina display, advanced cameras, fast Wi-Fi 6 and 5G, USB-C connector, and four gorgeous colours. iPad delivers a powerful way to create, stay connected and get things done — all for a surprisingly affordable price.
-  Updated: 2026-10-08T20:54:59Z
+  Updated: 2026-12-23T12:50:14Z
   Vendor: Apple
   Product Type: iPad
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0643/3524/9481/files/IMG-16744909_b6c80300-4754-41d5-9535-f2df05491b96.jpg?v=1742658283
   Price: £579.00 GBP
 - [iPad Wi-Fi 512GB - Silver (A16)](https://iqiom.com/products/2025-ipad-a16-md4q4kn-a): The 11-inch iPad is now more capable than ever with the superfast A16 chip, Liquid Retina display, advanced cameras, fast Wi-Fi 6, USB-C connector, and four gorgeous colours. iPad delivers a powerful way to create, stay connected and get things done — all for a surprisingly affordable price.
-  Updated: 2026-12-14T14:09:21Z
+  Updated: 2026-12-23T12:50:14Z
   Vendor: Apple
   Product Type: iPad
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0643/3524/9481/files/IMG-16744992_66fa3937-6113-4218-8c0e-7af82c3cc443.jpg?v=1742658281
   Price: £729.00 GBP
 - [iPad Wi-Fi 512GB - Blue (A16)](https://iqiom.com/products/2025-ipad-a16-md4y4kn-a): The 11-inch iPad is now more capable than ever with the superfast A16 chip, Liquid Retina display, advanced cameras, fast Wi-Fi 6, USB-C connector, and four gorgeous colours. iPad delivers a powerful way to create, stay connected and get things done — all for a surprisingly affordable price.
-  Updated: 2026-10-15T09:39:46Z
+  Updated: 2026-12-23T12:50:14Z
   Vendor: Apple
   Product Type: iPad
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0643/3524/9481/files/IMG-16744976.jpg?v=1742658280
   Price: £729.00 GBP
 - [iPad Wi-Fi 128GB - Pink (A16)](https://iqiom.com/products/2025-ipad-a16-md4e4kn-a): The 11-inch iPad is now more capable than ever with the superfast A16 chip, Liquid Retina display, advanced cameras, fast Wi-Fi 6, USB-C connector, and four gorgeous colours. iPad delivers a powerful way to create, stay connected and get things done — all for a surprisingly affordable price.
-  Updated: 2026-12-14T14:09:16Z
+  Updated: 2026-12-24T12:29:23Z
   Vendor: Apple
   Product Type: iPad
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0643/3524/9481/files/IMG-16744984_375ab085-4456-4f4a-bb10-5c225ea70c54.jpg?v=1742658279
   Price: £429.00 GBP
 - [iPad Wi-Fi + Cellular 512GB - Pink (A16)](https://iqiom.com/products/2025-ipad-a16-md7t4kn-a): The 11-inch iPad is now more capable than ever with the superfast A16 chip, Liquid Retina display, advanced cameras, fast Wi-Fi 6 and 5G, USB-C connector, and four gorgeous colours. iPad delivers a powerful way to create, stay connected and get things done — all for a surprisingly affordable price.
-  Updated: 2026-10-08T20:54:09Z
+  Updated: 2026-12-23T12:50:14Z
   Vendor: Apple
   Product Type: iPad
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0643/3524/9481/files/IMG-16744917.jpg?v=1742658273
   Price: £879.00 GBP
 - [iPad Wi-Fi 256GB - Blue (A16)](https://iqiom.com/products/2025-ipad-a16-md4h4kn-a): The 11-inch iPad is now more capable than ever with the superfast A16 chip, Liquid Retina display, advanced cameras, fast Wi-Fi 6, USB-C connector, and four gorgeous colours. iPad delivers a powerful way to create, stay connected and get things done — all for a surprisingly affordable price.
-  Updated: 2026-12-15T22:07:46Z
+  Updated: 2026-12-23T12:50:13Z
   Vendor: Apple
   Product Type: iPad
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0643/3524/9481/files/IMG-16744976_b8c5dddb-2e05-478f-b6c9-47c4ead8c865.jpg?v=1742658264
   Price: £529.00 GBP
 - [iPad Wi-Fi + Cellular 512GB - Silver (A16)](https://iqiom.com/products/2025-ipad-a16-md7p4kn-a): The 11-inch iPad is now more capable than ever with the superfast A16 chip, Liquid Retina display, advanced cameras, fast Wi-Fi 6 and 5G, USB-C connector, and four gorgeous colours. iPad delivers a powerful way to create, stay connected and get things done — all for a surprisingly affordable price.
-  Updated: 2026-10-08T20:53:16Z
+  Updated: 2026-12-23T12:50:13Z
   Vendor: Apple
   Product Type: iPad
   Availability: Available
@@ -587,21 +573,21 @@
   Image: https://cdn.shopify.com/s/files/1/0643/3524/9481/files/IMG-16719777_m_jpg_1.jpg?v=1742658262
   Price: £49.00 GBP
 - [Smart Folio for iPad (A16) - Sky](https://iqiom.com/products/smart-folio-for-ipad-a16-mdeq4zm-a)
-  Updated: 2026-12-08T09:52:00Z
+  Updated: 2026-12-24T00:48:13Z
   Vendor: Apple
   Product Type: Smart Folio
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0643/3524/9481/files/IMG-16714576_m_jpg_1.jpg?v=1742658261
   Price: £79.00 GBP
 - [iPad Wi-Fi + Cellular 256GB - Pink (A16)](https://iqiom.com/products/2025-ipad-a16-md7n4kn-a): The 11-inch iPad is now more capable than ever with the superfast A16 chip, Liquid Retina display, advanced cameras, fast Wi-Fi 6 and 5G, USB-C connector, and four gorgeous colours. iPad delivers a powerful way to create, stay connected and get things done — all for a surprisingly affordable price.
-  Updated: 2026-10-08T20:52:19Z
+  Updated: 2026-12-23T12:50:13Z
   Vendor: Apple
   Product Type: iPad
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0643/3524/9481/files/IMG-16744917_cf9c51d3-09b8-4774-b6a3-ff2df5f90e3e.jpg?v=1742658252
   Price: £679.00 GBP
 - [iPad Wi-Fi 128GB - Yellow (A16)](https://iqiom.com/products/2025-ipad-a16-md4d4kn-a): The 11-inch iPad is now more capable than ever with the superfast A16 chip, Liquid Retina display, advanced cameras, fast Wi-Fi 6, USB-C connector, and four gorgeous colours. iPad delivers a powerful way to create, stay connected and get things done — all for a surprisingly affordable price.
-  Updated: 2026-11-18T10:09:45Z
+  Updated: 2026-12-23T12:50:13Z
   Vendor: Apple
   Product Type: iPad
   Availability: Available
@@ -615,35 +601,35 @@
   Image: https://cdn.shopify.com/s/files/1/0643/3524/9481/files/IMG-16714686_m_jpg_1.jpg?v=1745838499
   Price: £49.00 GBP
 - [iPad Wi-Fi + Cellular 512GB - Blue (A16)](https://iqiom.com/products/2025-ipad-a16-md7q4kn-a): The 11-inch iPad is now more capable than ever with the superfast A16 chip, Liquid Retina display, advanced cameras, fast Wi-Fi 6 and 5G, USB-C connector, and four gorgeous colours. iPad delivers a powerful way to create, stay connected and get things done — all for a surprisingly affordable price.
-  Updated: 2026-10-08T20:51:25Z
+  Updated: 2026-12-23T12:50:12Z
   Vendor: Apple
   Product Type: iPad
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0643/3524/9481/files/IMG-16744909_2adc150f-13bb-4456-b96c-c3a53b2a24e5.jpg?v=1742658245
   Price: £879.00 GBP
 - [iPad Wi-Fi 512GB - Yellow (A16)](https://iqiom.com/products/2025-ipad-a16-md5a4kn-a): The 11-inch iPad is now more capable than ever with the superfast A16 chip, Liquid Retina display, advanced cameras, fast Wi-Fi 6, USB-C connector, and four gorgeous colours. iPad delivers a powerful way to create, stay connected and get things done — all for a surprisingly affordable price.
-  Updated: 2026-10-08T20:36:44Z
+  Updated: 2026-12-23T12:50:12Z
   Vendor: Apple
   Product Type: iPad
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0643/3524/9481/files/IMG-16745000_ae97acd6-3f01-41f2-b33e-384550a8dc02.jpg?v=1742658242
   Price: £729.00 GBP
 - [iPad Wi-Fi + Cellular 128GB - Pink (A16)](https://iqiom.com/products/2025-ipad-a16-md7j4kn-a): The 11-inch iPad is now more capable than ever with the superfast A16 chip, Liquid Retina display, advanced cameras, fast Wi-Fi 6 and 5G, USB-C connector, and four gorgeous colours. iPad delivers a powerful way to create, stay connected and get things done — all for a surprisingly affordable price.
-  Updated: 2026-10-08T20:50:21Z
+  Updated: 2026-12-23T12:50:12Z
   Vendor: Apple
   Product Type: iPad
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0643/3524/9481/files/IMG-16744917_5a7ac449-703d-4d3d-8af9-62e6cdf42201.jpg?v=1742658241
   Price: £579.00 GBP
 - [Smart Folio for iPad (A16) - Lemonade](https://iqiom.com/products/smart-folio-for-ipad-a16-mden4zm-a)
-  Updated: 2026-08-14T11:03:53Z
+  Updated: 2026-12-24T00:48:14Z
   Vendor: Apple
   Product Type: Smart Folio
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0643/3524/9481/files/IMG-16714583_m_jpg_1.jpg?v=1742658237
   Price: £79.00 GBP
 - [iPad Wi-Fi 128GB - Blue (A16)](https://iqiom.com/products/2025-ipad-a16-md4a4kn-a): The 11-inch iPad is now more capable than ever with the superfast A16 chip, Liquid Retina display, advanced cameras, fast Wi-Fi 6, USB-C connector, and four gorgeous colours. iPad delivers a powerful way to create, stay connected and get things done — all for a surprisingly affordable price.
-  Updated: 2026-12-16T09:50:12Z
+  Updated: 2026-12-24T12:41:01Z
   Vendor: Apple
   Product Type: iPad
   Availability: Available
@@ -657,35 +643,35 @@
   Image: https://cdn.shopify.com/s/files/1/0643/3524/9481/files/IMG-16740428_db92f852-9da4-4604-bfb4-934726a59266.jpg?v=1742658234
   Price: £5,299.00 GBP
 - [iPad Wi-Fi + Cellular 256GB - Silver (A16)](https://iqiom.com/products/2025-ipad-a16-md7k4kn-a): The 11-inch iPad is now more capable than ever with the superfast A16 chip, Liquid Retina display, advanced cameras, fast Wi-Fi 6 and 5G, USB-C connector, and four gorgeous colours. iPad delivers a powerful way to create, stay connected and get things done — all for a surprisingly affordable price.
-  Updated: 2026-10-14T06:38:46Z
+  Updated: 2026-12-23T12:50:11Z
   Vendor: Apple
   Product Type: iPad
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0643/3524/9481/files/IMG-16744926_ae01534d-dd18-4a5b-9170-f7dd10fdf8b5.jpg?v=1742658229
   Price: £679.00 GBP
 - [iPad Wi-Fi 256GB - Yellow (A16)](https://iqiom.com/products/2025-ipad-a16-md4j4kn-a): The 11-inch iPad is now more capable than ever with the superfast A16 chip, Liquid Retina display, advanced cameras, fast Wi-Fi 6, USB-C connector, and four gorgeous colours. iPad delivers a powerful way to create, stay connected and get things done — all for a surprisingly affordable price.
-  Updated: 2026-12-15T14:19:17Z
+  Updated: 2026-12-23T12:50:11Z
   Vendor: Apple
   Product Type: iPad
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0643/3524/9481/files/IMG-16745000_29f62711-7892-4fe6-8bad-8d75c1f80bda.jpg?v=1742658215
   Price: £529.00 GBP
 - [iPad Wi-Fi + Cellular 512GB - Yellow (A16)](https://iqiom.com/products/2025-ipad-a16-md7r4kn-a): The 11-inch iPad is now more capable than ever with the superfast A16 chip, Liquid Retina display, advanced cameras, fast Wi-Fi 6 and 5G, USB-C connector, and four gorgeous colours. iPad delivers a powerful way to create, stay connected and get things done — all for a surprisingly affordable price.
-  Updated: 2026-10-14T06:34:41Z
+  Updated: 2026-12-23T12:50:12Z
   Vendor: Apple
   Product Type: iPad
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0643/3524/9481/files/IMG-16744934_615db8c9-efb8-4cb0-b899-925d88c6b1e6.jpg?v=1742658193
   Price: £879.00 GBP
 - [Apple Smart Keyboard Folio for iPad Pro 11-inch (1st-4th GEN) and iPad Air (5th, 4th, 11-inch M2) - Black](https://iqiom.com/products/apple-smart-keyboard-folio-for-ipad-pro-11-inch-1st-4th-gen-and-ipad-air-5th-4th-11-inch-m2-black)
-  Updated: 2026-05-11T09:12:47Z
+  Updated: 2026-12-23T13:16:57Z
   Vendor: Apple
   Product Type: Smart Keyboard Folio
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0643/3524/9481/files/B397E67D-B946-458C-B9F5-9A5C2F8E_79deaafc-f16a-482e-ad27-d324d54920c8.png?v=1745833136
   Price: £179.00 GBP
 - [Apple Smart Keyboard Folio for iPad Pro 12.9-inch (1 / 2 / 3 / 4th Gen) & iPad Air (5th / 4th / 13-inch M2) - Black](https://iqiom.com/products/apple-smart-keyboard-folio-for-ipad-pro-12-9-inch-1-2-3-4th-gen-ipad-air-5th-4th-13-inch-m2-black)
-  Updated: 2026-05-07T11:13:11Z
+  Updated: 2026-12-23T13:16:53Z
   Vendor: Apple
   Product Type: Smart Keyboard Folio
   Availability: Available
@@ -699,7 +685,7 @@
   Image: https://cdn.shopify.com/s/files/1/0643/3524/9481/files/D9A30C79-03AC-4159-B8E5-2409E7F6_eb32c13c-ed59-4642-9c0d-b7fe8a81368b.png?v=1745833142
   Price: £27.00 GBP
 - [Belkin Boost Charge 24W Dual USB-A Wall Charger](https://iqiom.com/products/belkin-boost-charge-24w-dual-usb-a-wall-charger)
-  Updated: 2026-10-28T11:24:42Z
+  Updated: 2026-12-22T14:53:42Z
   Vendor: Belkin
   Product Type: Wall Charger
   Availability: Available
@@ -713,7 +699,7 @@
   Image: https://cdn.shopify.com/s/files/1/0643/3524/9481/files/F7ACFF36-69DC-48B0-BF04-83118528_e33507f1-4e94-4e7a-bfcb-bf4521e46e45.png?v=1745833143
   Price: £14.00 GBP
 - [Belkin Boost Charge Braided USB-C to Lightning Cable - 2m - White](https://iqiom.com/products/belkin-boost-charge-braided-usb-c-to-lightning-cable-2m-white)
-  Updated: 2026-12-16T15:42:27Z
+  Updated: 2026-12-23T15:02:27Z
   Vendor: Belkin
   Product Type: Cable
   Availability: Available
@@ -727,7 +713,7 @@
   Image: https://cdn.shopify.com/s/files/1/0643/3524/9481/files/4C0BD397-0FD6-41CE-8965-30ECF6FF_d58082fa-f7b4-4cad-874b-c9a8af07efde.png?v=1745833149
   Price: £15.00 GBP
 - [USB-C 4-Port Mini Hub](https://iqiom.com/products/usb-c-4-port-mini-hub)
-  Updated: 2026-12-05T16:01:25Z
+  Updated: 2026-12-17T11:19:27Z
   Vendor: Belkin
   Product Type: Hub
   Availability: Available
@@ -762,7 +748,7 @@
   Image: https://cdn.shopify.com/s/files/1/0643/3524/9481/files/E832A193-AA2B-490E-9169-68CE2E4EE075_fb5cdff2-5514-4803-a1cd-1937a0acf837.jpg?v=1744385515
   Price: £18.00 GBP
 - [Belkin Secure Holder with Strap for AirTag - Black](https://iqiom.com/products/belkin-secure-holder-with-strap-for-airtag-black): The Belkin Secure Holder with Strap is the perfect sidekick to your new AirTag. The strap is ultrastrong and easy to attach to your belongings, everything from a water bottle to your favorite backpack. Twist & Lock design ensures your AirTag is secured inside a protective shell. And thoughtful design maintains full visibility while the edges are slightly raised for advanced scratch protection. The Secure Holder firmly grips the edges of your AirTag while keeping the elegant design and your personalized engravings visible. Choose from four colors and personalize your look.
-  Updated: 2026-12-14T14:11:28Z
+  Updated: 2026-12-24T12:50:52Z
   Vendor: Belkin
   Product Type: Holder with Strap for AirTag
   Availability: Available
@@ -776,21 +762,21 @@
   Image: https://cdn.shopify.com/s/files/1/0643/3524/9481/files/91F4098B-78FB-4289-839A-9C6633E51E59_61c20ac6-2ab5-46e3-bea2-30f4d1482b9e.jpg?v=1744386188
   Price: £22.50 GBP
 - [Magic Keyboard for iPad Pro 11‑inch (M4) - British English  - White](https://iqiom.com/products/magic-keyboard-for-ipad-pro-11-inch-m4-british-english-white): Magic Keyboard for iPad Pro delivers an amazing typing and trackpad experience in a sleek, portable new design with an aluminum palm rest. The keyboard includes a 14-key function row for quick access to screen brightness, volume controls, and other features, and a USB-C connector for pass-through charging. The floating cantilever design smoothly adjusts to multiple viewing angles. A new larger trackpad with haptic feedback is perfect for precision tasks like editing a spreadsheet and selecting text, or simply navigating your iPad with intuitive and familiar Multi-Touch gestures. And a durable outer cover provides front and back protection, perfect for taking iPad Pro anywhere.
-  Updated: 2026-12-05T12:31:06Z
+  Updated: 2026-12-23T13:16:56Z
   Vendor: Apple
   Product Type: Magic Keyboard
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0643/3524/9481/files/download_-_2025-04-25T161009.486.png?v=1745586687
   Price: £299.00 GBP
 - [Magic Keyboard with Numeric Keypad - British English - Silver (USB-C)](https://iqiom.com/products/magic-keyboard-with-numeric-keypad-british-english-silver-ubb-c)
-  Updated: 2026-12-14T14:11:06Z
+  Updated: 2026-12-24T11:53:46Z
   Vendor: Apple
   Product Type: Magic Keyboard
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0643/3524/9481/files/3LqkhVx60q1m86hQdFSB8A-3d-3d-4093334924_75daa365-4a88-4cd4-b0e5-e6702f48fb3d.jpg?v=1747362480
   Price: £129.00 GBP
 - [Magic Keyboard for iPad Air 11-inch (M3) - British English - White](https://iqiom.com/products/magic-keyboard-for-ipad-air-11-inch-m3-british-english-white)
-  Updated: 2026-12-16T13:49:31Z
+  Updated: 2026-12-23T13:16:55Z
   Vendor: Apple
   Product Type: Magic Keyboard
   Availability: Available
@@ -818,14 +804,14 @@
   Image: https://cdn.shopify.com/s/files/1/0643/3524/9481/files/download_-_2025-04-28T121208.467.png?v=1745839583
   Price: £15.00 GBP
 - [Magic Keyboard for iPad Pro 11‑inch (M4) - British English - Black](https://iqiom.com/products/magic-keyboard-for-ipad-pro-11-inch-m4-british-english-black)
-  Updated: 2026-12-05T13:11:10Z
+  Updated: 2026-12-24T00:48:15Z
   Vendor: Apple
   Product Type: Magic Keyboard
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0643/3524/9481/files/MWR23B.jpg?v=1745845344
   Price: £299.00 GBP
 - [Magic Keyboard for iPad Air 13-inch (M3) - British English - White](https://iqiom.com/products/magic-keyboard-for-ipad-air-13-inch-m3-british-english-white): Magic Keyboard is the perfect companion for iPad Air. It delivers an amazing typing experience and a trackpad for precision tasks in a sleek, portable design. The keyboard includes a 14‑key function row, a USB‑C connector for pass‑through charging, and front and back protection for your iPad. The floating cantilever design smoothly adjusts to multiple viewing angles and a large glass trackpad expands how you can work with iPadOS.
-  Updated: 2026-12-16T13:31:55Z
+  Updated: 2026-12-23T13:16:58Z
   Vendor: Apple
   Product Type: Magic Keyboard
   Availability: Available
@@ -839,33 +825,26 @@
   Image: https://cdn.shopify.com/s/files/1/0643/3524/9481/files/2A41BC07-A4B0-4B17-894B-C1F14CDEBECC.jpg?v=1745845447
   Price: £5,499.00 GBP
 - [Belkin Boost Charge Braided Lightning Cable - 1m - White](https://iqiom.com/products/belkin-boost-charge-braided-lightning-cable-1m-white)
-  Updated: 2026-12-15T15:03:47Z
+  Updated: 2026-12-19T12:58:36Z
   Vendor: Belkin
   Product Type: Cable
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0643/3524/9481/files/F7ACFF36-69DC-48B0-BF04-831185288C65_e8ecff1c-2374-4b23-b737-e2eafd904a57.jpg?v=1745839590
   Price: £15.00 GBP
 - [Magic Keyboard for iPad Pro 13‑inch (M4) - British English - White](https://iqiom.com/products/magic-keyboard-for-ipad-pro-13-inch-m4-british-english-white)
-  Updated: 2026-12-05T13:11:17Z
+  Updated: 2026-12-24T00:48:15Z
   Vendor: Apple
   Product Type: Magic Keyboard
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0643/3524/9481/files/MWR43B.jpg?v=1745845346
   Price: £349.00 GBP
 - [Magic Keyboard for iPad Pro 13‑inch (M4) - British English - Black](https://iqiom.com/products/magic-keyboard-for-ipad-pro-13-inch-m4-british-english-black)
-  Updated: 2026-11-16T14:42:02Z
+  Updated: 2026-12-24T00:48:16Z
   Vendor: Apple
   Product Type: Magic Keyboard
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0643/3524/9481/files/MWR53B-3367210797.jpg?v=1745845347
   Price: £349.00 GBP
-- [Belkin Boost Charge Braided Lightning Cable - 15cm - Black](https://iqiom.com/products/belkin-boost-charge-braided-lightning-cable-15cm-black)
-  Updated: 2026-07-24T10:53:00Z
-  Vendor: Belkin
-  Product Type: 
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0643/3524/9481/files/download_-_2025-04-28T121208.467_579f33cb-674c-444e-a9a5-01e0e9be4a04.png?v=1745839589
-  Price: £14.00 GBP
 - [Apple Thunderbolt to Gigabit Ethernet Adapter](https://iqiom.com/products/apple-thunderbolt-to-gigabit-ethernet-adapter)
   Updated: 2026-04-20T08:36:48Z
   Vendor: Apple
@@ -881,14 +860,14 @@
   Image: https://cdn.shopify.com/s/files/1/0643/3524/9481/files/MJ1L2.jpg?v=1748912509
   Price: £69.00 GBP
 - [Apple Magic Keyboard Folio for iPad (10th generation) - White](https://iqiom.com/products/apple-magic-keyboard-folio-for-ipad-10th-generation-white): The Magic Keyboard Folio is the perfect iPad (A16) companion. It features an incredible typing experience, a built-in trackpad to handle tasks with precision and a 14-key function row. The versatile two-piece design includes a detachable keyboard and a protective back panel that both attach magnetically to iPad. An adjustable stand offers smooth, continuous viewing. And the Magic Keyboard Folio helps iPad stay protected wherever you go.
-  Updated: 2026-12-05T11:50:21Z
+  Updated: 2026-12-24T00:48:16Z
   Vendor: Apple
   Product Type: Smart Folio
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0643/3524/9481/files/MQDP3B.jpg?v=1750667402
   Price: £249.00 GBP
 - [Apple 20W USB-C Power Adapter](https://iqiom.com/products/apple-20w-usb-c-power-adapter)
-  Updated: 2026-12-16T11:24:02Z
+  Updated: 2026-12-24T11:33:22Z
   Vendor: Apple
   Product Type: 
   Availability: Available
@@ -902,14 +881,14 @@
   Image: https://cdn.shopify.com/s/files/1/0643/3524/9481/files/MW2M3_AV1_GEO_GB.jpg?v=1748912399
   Price: £99.00 GBP
 - [Apple USB-C to USB Adapter](https://iqiom.com/products/apple-usb-c-to-usb-adapter)
-  Updated: 2026-12-04T12:42:46Z
+  Updated: 2026-12-21T10:07:43Z
   Vendor: Apple
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0643/3524/9481/files/MJ1M2.jpg?v=1748912346
   Price: £19.00 GBP
 - [Apple 240W USB-C Charge Cable (2m)](https://iqiom.com/products/apple-240w-usb-c-charge-cable-2m)
-  Updated: 2026-12-16T10:44:55Z
+  Updated: 2026-12-23T13:41:10Z
   Vendor: Apple
   Product Type: 
   Availability: Available
@@ -923,7 +902,7 @@
   Image: https://cdn.shopify.com/s/files/1/0643/3524/9481/files/MXCL3B_22c54aed-87a3-4e3c-8837-59cbeb860bc1.jpg?v=1748912249
   Price: £149.00 GBP
 - [Magic Keyboard - British English (USB-C)](https://iqiom.com/products/magic-keyboard-british-english-usb-c)
-  Updated: 2026-12-14T14:10:46Z
+  Updated: 2026-12-24T12:24:07Z
   Vendor: Apple
   Product Type: 
   Availability: Available
@@ -944,7 +923,7 @@
   Image: https://cdn.shopify.com/s/files/1/0643/3524/9481/files/MXK83B.jpg?v=1748912161
   Price: £199.00 GBP
 - [Magic Trackpad - White Multi-Touch Surface](https://iqiom.com/products/magic-trackpad-white-multi-touch-surface)
-  Updated: 2026-11-09T15:20:02Z
+  Updated: 2026-12-21T11:07:28Z
   Vendor: Apple
   Product Type: 
   Availability: Available
@@ -958,28 +937,28 @@
   Image: https://cdn.shopify.com/s/files/1/0643/3524/9481/files/MXKA3.jpg?v=1748912108
   Price: £149.00 GBP
 - [Magic Mouse - White - (USB-C)](https://iqiom.com/products/magic-mouse-white-usb-c)
-  Updated: 2026-12-14T14:10:57Z
+  Updated: 2026-12-24T12:30:07Z
   Vendor: Apple
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0643/3524/9481/files/MXK53.jpg?v=1748912074
   Price: £79.00 GBP
 - [Magic Mouse - Black - (USB-C)](https://iqiom.com/products/magic-mouse-black-usb-c)
-  Updated: 2026-12-15T13:51:19Z
+  Updated: 2026-12-24T11:42:22Z
   Vendor: Apple
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0643/3524/9481/files/MXK63.jpg?v=1748912051
   Price: £99.00 GBP
 - [Beats Flex - All - day wireless earphones - Flame Blue](https://iqiom.com/products/beats-flex-all-day-wireless-earphones-flame-blue): Flex all day In your ears or around your neck, Beats Flex are as versatile as the life you lead. Whether you’re listening to music, taking calls, or scrolling your social feed, you’ll always be ready for what’s next. Magnetic earbuds make listening that much easier by automatically playing music when they’re in your ears and pausing when they’re attached around your neck¹. The Flex-Form cable provides all-day comfort with durable Nitinol construction while four eartip options offer a personalized fit. And when you’re not wearing them, the magnetic earbuds keep Beats Flex tangle-free as they easily coil up into your pocket or purse. The music stops when you do Less charging. More flexing. Beats Flex boasts up to 12 hours of listening time for all-day use. If you need a little extra power, 10-minute Fast Fuel charging gives 1.5 hours of playback when battery is low.² Driven by premium sound Beats Flex employs a dual-chamber acoustic design and a proprietary layered driver to achieve outstanding stereo separation with rich and precise bass response. Laser cut micro-venting provides ear pressure relief, and the optimized driver angle ensures clear, crisp sound. An advanced digital processor fine-tunes your audio for an accurate and emotive listening experience. The result — rich, powerful sound that keeps you inspired all day long. Make the connection Stay connected no matter where your day takes you. With Class 1 Bluetooth® technology, Beats Flex offers extended wireless range and fewer dropouts. An advanced built-in microphone helps reduce wind noise for elevated voice clarity and call performance. On-device controls allow you to adjust volume as well as manage music, take calls, or activate voice assistant. Powered by the Apple W1 chip The Apple W1 chip seamlessly integrates Beats Flex into your world of Apple products. Simply power on and hold near your iPhone or iPad.³ From there, your Beats Flex are ready to be used with any Apple device that is synced to iCloud so you can seamlessly switch between products, check battery status, or share whatever you’re listening to with someone else via Audio Sharing. Listen with a friend Audio Sharing lets you wirelessly share audio with Beats Flex and another pair of Beats headphones or AirPods.⁴ From a song, to a podcast, or even a movie—some things are better together. Now you can easily share whatever you’re listening to on an iPhone, iPad, or Apple TV and each control your own volume. Simply bring the second set of compatible Bluetooth headphones near your Apple device and connect with a tap. All that’s left to do is listen—together. Find your headphones Need help finding your Beats Flex? When they’re nearby one of your Apple devices, use Find My5 to play a sound to locate them or see your headphones on a map. If your Beats Flex are lost or missing, the Find My app can still help you track them down using the vast and global Find My network, made up of hundreds of millions of Apple devices. Devices in the Find My network use secure Bluetooth technology to detect your devices nearby and report their approximate location back to you, so you can find them.
-  Updated: 2026-10-19T09:27:39Z
+  Updated: 2026-12-23T05:19:02Z
   Vendor: Beats
   Product Type: Beats
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0643/3524/9481/files/download_6.jpg?v=1748600586
   Price: £69.99 GBP
 - [Beats Pill - Matte Black](https://iqiom.com/products/beats-pill-matte-black): Power. Precision. Boom. The upgraded Beats Pill is more advanced than ever.¹ It’s more powerful. It’s lighter. It’s more portable. And it’s designed to sound incredible — inside your home and out and about. Enjoy room-filling sound, bigger bass and better tonality across the audio spectrum. A lot more oomph. The Beats Pill has a bigger, bespoke racetrack woofer that displaces 90% more air volume, packing more of a punch with deeper, fuller bass.¹ Loud and clear. The woofer’s material and structure — including its innovative ridges and contours — helps minimize low-end distortion, even at high volumes.¹ Powered by stronger magnets. The upgraded neodymium magnets drive the increased air volume displacement, providing 28% greater motor force for bigger, accurate sound.¹ The updated tweeter is another high note. Secured in its own housing for extra stability to help reduce distortion, the redesigned tweeter delivers crisp highs and rich mid-range tones. IP67 dust and water resistance. At the pool, at the beach, in the rain — the Beats Pill is protected by enhanced internal seals to help keep dirt, sand and water out.² Tilted to project sound upward. The streamlined Beats Pill has a 20-degree upward tilt to help optimize sound delivery toward your head, away from objects that might obstruct them. The intuitive controls are slightly tucked way on the back, still easy to reach. Designed to stay with you. The Beats Pill comes with a removable lanyard and has a soft-grip silicone backing, all to make it easy to take with you. Up to 24 hours of battery life. The Beats Pill has up to 24 hours of continuous playback.³ You can even use it to charge your phone on the go via the included USB-C cable. Apple or Android? You’re good. Whether you’re on iOS or Android, the Pill’s new proprietary chip ensures you get instant one-touch pairing, automatic pairing across your other devices, plus Find My or Find My Device.⁴ Your Pill is a speakerphone too. Take calls and activate your voice assistant right from your paired Beats Pill, all with extended range and fewer dropouts thanks to industry-leading Class 1 Bluetooth® connectivity. Extra Play Modes. Time to party? Amplify Mode syncs two Beats Pill speakers for double the audio experience. Want a surround sound feel? Stereo Mode splits audio between two Beats Pill speakers for dedicated left/right output.
-  Updated: 2026-10-19T09:27:11Z
+  Updated: 2026-12-22T12:10:22Z
   Vendor: Beats
   Product Type: Beats
   Availability: Available
@@ -1056,7 +1035,7 @@
   Image: https://cdn.shopify.com/s/files/1/0643/3524/9481/files/MCFU4.jpg?v=1748911637
   Price: £49.00 GBP
 - [Beats Powerbeats Pro 2  - Jet Black](https://iqiom.com/products/beats-powerbeats-pro-2-jet-black): Built for Athletes. After relentless testing and refinements, the next-generation Powerbeats Pro 2 is ready for action. And it’s the most advanced product we’ve ever developed. Ultimate Secure Fit Heart Rate Monitoring Sensors Active Noise Cancelling Transparency mode Adaptive EQ Up to 45 Hours of Battery Life¹ Wireless Charging Case² Tried and tested. And tested again. In search of the perfect fit, we conducted over 1,500 hours of rigorous testing with nearly 1,000 athletes. The result: Powerbeats Pro 2 is our best-fitting headphone — ever. Heart Rate Monitoring for workouts. You want real-time data about your workout performance, so we built Powerbeats Pro 2 with accurate Heart Rate Monitoring sensors.³Precision-crafted LED optical sensors pulse light over 100 times per second to measure your blood flow.All this can be relayed to your favorite fitness apps in real time — and of course you can turn heart rate monitoring oﬀ whenever you want. Stays locked in. The updated earhook has been rebuilt with a super-light nickel-titanium alloy that is renowned in material design for its exceptional shape memory and flexibility. Light like a butterfly. The redesigned Powerbeats Pro 2 is 20% lighter than its predecessor. Incredible sound. Incredible noise cancelling. Powerbeats Pro 2 delivers powerful sound for any training environment. Turn on Active Noise Cancelling (ANC) when you want absolute focus, and experience the best noise cancelling we’ve ever developed. Listen in Transparency mode when you need to hear the world around you.⁴ Re-engineered acoustics and Spatial Audio. Powerbeats Pro 2 has a redesigned acoustic architecture, upgraded venting to enhance your sound and comfort, and Personalized Spatial Audio with dynamic head tracking to fully immerse you in your music.⁵ Adaptive EQ is as smart as it sounds. Using the advanced inward-facing microphones, Adaptive EQ continuously scans your specific ear shape to optimize your listening experience.The advanced technology analyzes what you’re hearing in real time based on the individual fit of your earbuds, then adjusts acoustic frequencies for clear, customized sound. Up to 45 hours of battery life with the charging case. And each bud gives up to 10 hours of playback per charge.¹ That’s countless miles or reps. Thanks to Fast Fuel, a five-minute charge gives you up to 90 minutes of playback.⁶ Wireless charging case. Powerbeats Pro 2 is also our very first product that is compatible with wireless charging.² The charging case is now 33% smaller for easy portability.⁷ Five ear tip sizes. For the first time ever, we’ve added a fifth ear tip size to help optimize your personal comfort. Choose from extra-small, small, medium, large and extra-large to find your fit. Sweat and water resistant. Powerbeats Pro 2 is sweat and water resistant with an IPX4 rating, so you can go as hard as you want to without interruption, even in the rain, snow or heat.⁸ Elite microphones. Clutch call quality. Each earbud is equipped with a voice accelerometer and three advanced microphones identical to those used in AirPods Pro 2. The improved microphones are more accurate than any we’ve featured before, with an improved signal-to-noise ratio and exceptional voice targeting and noise suppression. Next-Level Voice Isolation Leveraging advanced computational audio and a machine-learning algorithm, Voice Isolation reduces background noise while isolating and clarifying the sound of your voice during calls.⁹ Stay in command. Use the on-ear buttons or your voice to control your music, so you can focus on your training without disrupting your flow.Each earbud also has a tactile volume rocker for ultimate convenience. Powered by the Apple H2 chip. The updated sound profile, noise cancelling, Heart Rate Monitoring for workouts and exceptional battery life are all enabled by the efficient Apple H2 chip, the same chip that powers AirPods Pro 2.
-  Updated: 2026-05-01T13:12:32Z
+  Updated: 2026-12-17T15:17:17Z
   Vendor: Beats
   Product Type: 
   Availability: Available
@@ -1084,14 +1063,14 @@
   Image: https://cdn.shopify.com/s/files/1/0643/3524/9481/files/download-2025-06-02T121207.252.png?v=1748856036
   Price: £250.00 GBP
 - [Beats Flex – All-Day Wireless Earphones - Smoke Gray - Smoke Grey](https://iqiom.com/products/beats-flex-all-day-wireless-earphones-smoke-gray-smoke-grey): Flex all day In your ears or around your neck, Beats Flex are as versatile as the life you lead. Whether you’re listening to music, taking calls, or scrolling your social feed, you’ll always be ready for what’s next. Magnetic earbuds make listening that much easier by automatically playing music when they’re in your ears and pausing when they’re attached around your neck¹. The Flex-Form cable provides all-day comfort with durable Nitinol construction while four eartip options offer a personalized fit. And when you’re not wearing them, the magnetic earbuds keep Beats Flex tangle-free as they easily coil up into your pocket or purse. The music stops when you do Less charging. More flexing. Beats Flex boasts up to 12 hours of listening time for all-day use. If you need a little extra power, 10-minute Fast Fuel charging gives 1.5 hours of playback when battery is low.² Driven by premium sound Beats Flex employs a dual-chamber acoustic design and a proprietary layered driver to achieve outstanding stereo separation with rich and precise bass response. Laser cut micro-venting provides ear pressure relief, and the optimized driver angle ensures clear, crisp sound. An advanced digital processor fine-tunes your audio for an accurate and emotive listening experience. The result — rich, powerful sound that keeps you inspired all day long. Make the connection Stay connected no matter where your day takes you. With Class 1 Bluetooth® technology, Beats Flex offers extended wireless range and fewer dropouts. An advanced built-in microphone helps reduce wind noise for elevated voice clarity and call performance. On-device controls allow you to adjust volume as well as manage music, take calls, or activate voice assistant. Powered by the Apple W1 chip The Apple W1 chip seamlessly integrates Beats Flex into your world of Apple products. Simply power on and hold near your iPhone or iPad.³ From there, your Beats Flex are ready to be used with any Apple device that is synced to iCloud so you can seamlessly switch between products, check battery status, or share whatever you’re listening to with someone else via Audio Sharing. Listen with a friend Audio Sharing lets you wirelessly share audio with Beats Flex and another pair of Beats headphones or AirPods.⁴ From a song, to a podcast, or even a movie—some things are better together. Now you can easily share whatever you’re listening to on an iPhone, iPad, or Apple TV and each control your own volume. Simply bring the second set of compatible Bluetooth headphones near your Apple device and connect with a tap. All that’s left to do is listen—together. Find your headphones Need help finding your Beats Flex? When they’re nearby one of your Apple devices, use Find My5 to play a sound to locate them or see your headphones on a map. If your Beats Flex are lost or missing, the Find My app can still help you track them down using the vast and global Find My network, made up of hundreds of millions of Apple devices. Devices in the Find My network use secure Bluetooth technology to detect your devices nearby and report their approximate location back to you, so you can find them.
-  Updated: 2026-09-26T10:58:57Z
+  Updated: 2026-12-24T00:48:16Z
   Vendor: Beats
   Product Type: Beats
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0643/3524/9481/files/download_24.jpg?v=1748600511
   Price: £69.99 GBP
 - [Belkin Boost Charge Braided Lightning Cable - 2m - Black](https://iqiom.com/products/belkin-boost-charge-braided-lightning-cable-2m-black)
-  Updated: 2026-11-28T14:28:27Z
+  Updated: 2026-12-20T12:49:42Z
   Vendor: Belkin
   Product Type: 
   Availability: Available
@@ -1119,14 +1098,14 @@
   Image: https://cdn.shopify.com/s/files/1/0643/3524/9481/files/3bbf4e3bc368fc59_CAA010bt1MWH_MCB314_Elite_Silicone_Cable_A-LTG_4_1.jpg?v=1748911421
   Price: £22.99 GBP
 - [Belkin 10K Power Bank with USB-C 15W & Dual USB-A (inc 15cm USB-A to C Cable) - Black](https://iqiom.com/products/belkin-10k-power-bank-with-usb-c-15w-dual-usb-a-inc-15cm-usb-a-to-c-cable-black)
-  Updated: 2026-12-14T14:11:46Z
+  Updated: 2026-12-24T12:32:57Z
   Vendor: Belkin
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0643/3524/9481/files/aisbpb012btbk_5__ea03a91e_1.jpg?v=1748911307
   Price: £19.99 GBP
 - [Belkin Boost Charge Power Bank 20K - Black](https://iqiom.com/products/belkin-boost-charge-power-bank-20k-black)
-  Updated: 2026-12-03T17:14:41Z
+  Updated: 2026-12-17T15:22:27Z
   Vendor: Belkin
   Product Type: 
   Availability: Available
@@ -1182,7 +1161,7 @@
   Image: https://cdn.shopify.com/s/files/1/0643/3524/9481/files/3f5286bb0f1c28ad_WCH014btWH_140W4PortGaNWallCharger__MPW257__shot03_web_1.jpg?v=1748910780
   Price: £140.00 GBP
 - [BOOST CHARGE™ Magnetic Wireless Powerbank with kick stand 5,000 mAh Black](https://iqiom.com/products/boost-charge-magnetic-wireless-powerbank-with-kick-stand-5000-mah-black): Our portable Magnetic Wireless Power Bank 5K + Stand delivers a safe 7.5W of wireless charging power to your device without cables or a need to connect to a power source. The fold-out stand offers a convenient and hands-free way to stream or video call while you charge.
-  Updated: 2026-12-03T15:06:17Z
+  Updated: 2026-12-24T23:16:06Z
   Vendor: Belkin
   Product Type: Charger
   Availability: Available
@@ -1238,7 +1217,7 @@
   Image: https://cdn.shopify.com/s/files/1/0643/3524/9481/files/125861402525eb9b_G3H0002btBLK_SoundFormWiredEarbudswithUSB-CConnector_01_web.jpg?v=1750667935
   Price: £15.00 GBP
 - [SOUNDFORM™ - Headphones with USB-C™ Connector, White](https://iqiom.com/products/soundform-headphones-with-usb-c-connector-white)
-  Updated: 2026-12-03T13:37:46Z
+  Updated: 2026-12-17T11:28:37Z
   Vendor: Belkin
   Product Type: 
   Availability: Available
@@ -1301,14 +1280,14 @@
   Image: https://cdn.shopify.com/s/files/1/0643/3524/9481/files/download-2025-06-03T025943.663.png?v=1748908795
   Price: £25.00 GBP
 - [iPad 10th Gen (2022) Origami No1 Original - Black](https://iqiom.com/products/ipad-10th-gen-2022-origami-no1-original-black): If you're the sort of person who wants a slim iPad case but doesn't want to compromise on protection or functionality, the Origami No1 TPU Case is for you. The Original Origami, our most popular iPad Case, is as good as it gets when it comes to enhancing your iPad experience, due to its versatile 5-in-1 folding design that you won’t want to live without. It also packs a punch when it comes to keeping your iPad safe with its shock absorbent TPU shell, internal air pockets and magnetic front cover. But it doesn’t just protect your iPad, the case is also made using our new range of custom 100%  Antibacterial materials to help protect you. It'll never wipe off or lose potency and remain independently  to kill 99.9% of bacteria for the life of the case. It also has a wipe-clean finish and auto sleep-wake functionality to extend your battery life, giving you up to 20% longer use between charges.
-  Updated: 2026-12-12T10:58:43Z
+  Updated: 2026-12-18T13:56:47Z
   Vendor: Pipetto
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0643/3524/9481/files/1-1474ipad2022origamioriginalblackfrontcover.webp?v=1749022060
   Price: £45.00 GBP
 - [iPad 10th Gen (2022) Origami No1 Original - Navy](https://iqiom.com/products/ipad-10th-gen-2022-origami-no1-original-navy): If you're the sort of person who wants a slim iPad case but doesn't want to compromise on protection or functionality, the Origami No1 TPU Case is for you. The Original Origami, our most popular iPad Case, is as good as it gets when it comes to enhancing your iPad experience, due to its versatile 5-in-1 folding design that you won’t want to live without. It also packs a punch when it comes to keeping your iPad safe with its shock absorbent TPU shell, internal air pockets and magnetic front cover. But it doesn’t just protect your iPad, the case is also made using our new range of custom 100%  Antibacterial materials to help protect you. It'll never wipe off or lose potency and remain independently  to kill 99.9% of bacteria for the life of the case. It also has a wipe-clean finish and auto sleep-wake functionality to extend your battery life, giving you up to 20% longer use between charges.
-  Updated: 2026-12-05T16:46:07Z
+  Updated: 2026-12-23T14:53:03Z
   Vendor: Pipetto
   Product Type: 
   Availability: Available
@@ -1322,21 +1301,21 @@
   Image: https://cdn.shopify.com/s/files/1/0643/3524/9481/files/ipad-pro-13-2024-origami-no3-pencil-case-black-front-cover-129705767_1.jpg?v=1748908161
   Price: £50.00 GBP
 - [iPad 10th Gen (2022) Origami No3 Pencil Case - Dark Blue](https://iqiom.com/products/ipad-10th-gen-2022-origami-no3-pencil-case-dark-blue)
-  Updated: 2026-11-26T12:42:42Z
+  Updated: 2026-12-21T15:38:50Z
   Vendor: Pipetto
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0643/3524/9481/files/download-2025-06-03T025343.166.png?v=1748908435
   Price: £50.00 GBP
 - [iPad 10th Gen (2022) Origami No1 Original Case - Light Blue](https://iqiom.com/products/ipad-10th-gen-2022-origami-no1-original-case-light-blue): If you're the sort of person who wants a slim iPad case but doesn't want to compromise on protection or functionality, the Origami No1 TPU Case is for you. The Original Origami, our most popular iPad Case, is as good as it gets when it comes to enhancing your iPad experience, due to its versatile 5-in-1 folding design that you won’t want to live without. It also packs a punch when it comes to keeping your iPad safe with its shock absorbent TPU shell, internal air pockets and magnetic front cover. But it doesn’t just protect your iPad, the case is also made using our new range of custom 100%  Antibacterial materials to help protect you. It'll never wipe off or lose potency and remain independently  to kill 99.9% of bacteria for the life of the case. It also has a wipe-clean finish and auto sleep-wake functionality to extend your battery life, giving you up to 20% longer use between charges.
-  Updated: 2026-11-26T12:42:51Z
+  Updated: 2026-12-24T13:56:32Z
   Vendor: Pipetto
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0643/3524/9481/files/download_-_2025-06-02T150229.269.png?v=1749021864
   Price: £45.00 GBP
 - [iPad Air 11 (2024) 10.9 (2022/2020)  Origami No1 Original Case - Black](https://iqiom.com/products/ipad-air-11-2024-10-9-2022-2020-origami-no1-original-case-black)
-  Updated: 2026-12-16T11:35:58Z
+  Updated: 2026-12-18T14:52:06Z
   Vendor: Pipetto
   Product Type: 
   Availability: Available
@@ -1350,14 +1329,14 @@
   Image: https://cdn.shopify.com/s/files/1/0643/3524/9481/files/ipad-pro-13-2024-origami-no3-pencil-case-black-front-cover-129705767_1.jpg?v=1748908161
   Price: £45.00 GBP
 - [iPad Air 11 (2024) iPad Air 10.9 (2022/2020) Origami No1 Original Case - Metallic Purple](https://iqiom.com/products/ipad-air-11-2024-ipad-air-10-9-2022-2020-origami-no1-original-case-metallic-purple)
-  Updated: 2026-11-24T14:06:22Z
+  Updated: 2026-12-19T12:20:57Z
   Vendor: Pipetto
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0643/3524/9481/files/download-2025-06-02T143653.816.png?v=1748864228
   Price: £45.00 GBP
 - [iPad Air 11 (2024) iPad Air 10.9 (2022/2020) Origami No3 Pencil Case - Light Blue](https://iqiom.com/products/ipad-air-11-2024-ipad-air-10-9-2022-2020-origami-no3-pencil-case-light-blue)
-  Updated: 2026-12-16T10:05:36Z
+  Updated: 2026-12-17T18:16:38Z
   Vendor: Pipetto
   Product Type: 
   Availability: Available
@@ -1371,14 +1350,14 @@
   Image: https://cdn.shopify.com/s/files/1/0643/3524/9481/files/ipad-mini-2024-origami-no1-case-black-front-cover-1113984908_1.jpg?v=1748908221
   Price: £45.00 GBP
 - [iPad Pro 11 (2024) Origami No1 Original Case - Dark Blue](https://iqiom.com/products/ipad-pro-11-2024-origami-no1-original-case-dark-blue)
-  Updated: 2026-04-18T13:11:30Z
+  Updated: 2026-12-24T14:59:38Z
   Vendor: Pipetto
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0643/3524/9481/files/813854_5CLargeImage_5C8-2865322279_1.jpg?v=1748908274
   Price: £45.00 GBP
 - [iPad Pro 11 (2024) Origami No3 Pencil Case - Black](https://iqiom.com/products/ipad-pro-11-2024-origami-no3-pencil-case-black)
-  Updated: 2026-05-12T15:10:49Z
+  Updated: 2026-12-17T11:42:56Z
   Vendor: Pipetto
   Product Type: 
   Availability: Available
@@ -1392,7 +1371,7 @@
   Image: https://cdn.shopify.com/s/files/1/0643/3524/9481/files/download-2025-06-03T025343.166.png?v=1748908435
   Price: £45.00 GBP
 - [iPad Air 13 (2024) Origami No1 Original Case - Black](https://iqiom.com/products/ipad-air-13-2024-origami-no1-original-case-black)
-  Updated: 2026-12-07T12:38:57Z
+  Updated: 2026-12-22T16:10:21Z
   Vendor: Pipetto
   Product Type: 
   Availability: Available
@@ -1518,7 +1497,7 @@
   Image: https://cdn.shopify.com/s/files/1/0643/3524/9481/files/uag-uag-metropolis-se-case-for-ipad-pro-13-m4-2024_1.webp?v=1748863763
   Price: £75.00 GBP
 - [Thunderbolt 5 (USB‑C) Pro Cable (1m)](https://iqiom.com/products/thunderbolt-5-usb-c-pro-cable-1m-mdw94zm-a): Featuring a black braided design that coils without tangling, this 1-metre cable supports Thunderbolt 5 data transfer up to 120Gb/s;¹ Thunderbolt 3, Thunderbolt 4 and USB 4 data transfer up to 40Gb/s; USB 3 data transfer up to 10Gb/s; DisplayPort 2.1 video output; and charging up to 240W. Use this cable to connect a Mac with Thunderbolt 3, 4 or 5 (USB-C) ports to Thunderbolt (USB-C) and USB displays and devices such as Studio Display, Pro Display XDR, docks and external drives. You can also use this cable to connect iPhone and iPad models with USB-C to your Mac.
-  Updated: 2026-11-25T16:32:36Z
+  Updated: 2026-12-21T11:01:38Z
   Vendor: Apple
   Product Type: Accessories
   Availability: Available
@@ -1699,13 +1678,20 @@
   Image: https://cdn.shopify.com/s/files/1/0643/3524/9481/files/IMG-18072068_m_jpeg_1.jpg?v=1757469767
   Price: £1,099.00 GBP
 - [iPhone 17 Silicone Case with MagSafe - Anchor Blue](https://iqiom.com/products/iphone-17-silicone-case-with-magsafe-mgew4zm-a): Designed by Apple to complement iPhone 17, the Silicone Case with MagSafe is a delightful way to protect your iPhone. And it securely attaches to the Crossbody Strap, allowing you to conveniently wear your iPhone hands-free. Made with a 45 per cent recycled silicone material, the case has a silky, soft-touch finish on the exterior that feels great in your hand. And on the inside, there’s a soft microfibre lining for even more protection. This case works seamlessly with Camera Control to recognise precise finger movements like clicks and slides. With built-in magnets that align perfectly with iPhone 17, this case offers a magical attach experience and faster wireless charging, every time. When it’s time to charge, just leave the case on your iPhone and snap on your MagSafe charger, or set it on your Qi2.2- or Qi- charger. Like every Apple-designed case, it undergoes thousands of hours of testing throughout the design and manufacturing process. So not only does it look great, it’s built to protect your iPhone from scratches and drops.
-  Updated: 2026-12-07T11:55:11Z
+  Updated: 2026-12-21T14:53:20Z
   Vendor: Apple
   Product Type: Case with MagSafe
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0643/3524/9481/files/IMG-17899408_m_jpeg_1.jpg?v=1757469773
   Price: £49.00 GBP
-[List Continued](https://iqiom.com/a/llms-agent/llms.txt?shop=iq-isle-of-man.myshopify.com&type=PRODUCTS&cursor=eyJsYXN0X2lkIjoxNTM4OTI1Njk0MTY0MSwibGFzdF92YWx1ZSI6IjE1Mzg5MjU2OTQxNjQxIn0%3D)
+- [iPhone Air MagSafe Battery](https://iqiom.com/products/iphone-air-magsafe-battery-mgpg4zm-a): The iPhone Air MagSafe Battery was created exclusively for iPhone Air. Designed to slip into your pocket, it feels great in your hand and adds up to 65 per cent additional charge to iPhone Air — extending battery life further than the battery life of any other iPhone.Attach﻿﻿ the MagSafe Battery to your fully charged iPhone Air for all-day use. To maximise battery life, the combined system will choose the best times to recharge. Or when you need a quick boost, just snap it on for up to 12W of fast wireless charging on the go.For even faster charging of your iPhone Air, attach the MagSafe Battery and connect your iPhone Air to a 25W or higher power adapter at the same time.
+  Updated: 2026-12-11T14:52:57Z
+  Vendor: Apple
+  Product Type: Battery
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0643/3524/9481/files/IMG-17975649_m_png_1.png?v=1757469774
+  Price: £99.00 GBP
+[List Continued](https://iqiom.com/a/llms-agent/llms.txt?shop=iq-isle-of-man.myshopify.com&type=PRODUCTS&cursor=eyJsYXN0X2lkIjoxNTM4OTI1NzM2NzYyNSwibGFzdF92YWx1ZSI6IjE1Mzg5MjU3MzY3NjI1In0%3D)
 
 ## Collections
 
@@ -1746,7 +1732,7 @@
   Updated: 2025-05-27T06:14:01Z
   Total Products: 0
 - [apl_ps_Smart Folio for iPad Air 13-inch](https://iqiom.com/collections/apl-ps-smart-folio-for-ipad-air-13-inch)
-  Updated: 2026-11-12T10:30:25Z
+  Updated: 2026-12-18T10:30:02Z
   Total Products: 4
 - [apl_ps_2024 Apple Watch SE Sport Loop 2nd generation](https://iqiom.com/collections/apl-ps-2024-apple-watch-se-sport-loop-2nd-generation)
   Updated: 2026-11-12T10:30:03Z
@@ -1923,7 +1909,7 @@
   Updated: 2025-05-20T12:17:49Z
   Total Products: 0
 - [apl_ps_2022 Apple Pencil (1st Generation) - Includes USB-C to Apple Pencil Adapter](https://iqiom.com/collections/apl-ps-2022-apple-pencil-1st-generation-includes-usb-c-to-apple-pencil-adapter)
-  Updated: 2026-12-15T12:12:25Z
+  Updated: 2026-12-19T10:30:02Z
   Total Products: 1
 - [apl_ps_2023 Apple Watch Trail Loop](https://iqiom.com/collections/apl-ps-2023-apple-watch-trail-loop)
   Updated: 2025-05-20T12:17:52Z
@@ -2037,7 +2023,7 @@
   Updated: 2026-11-09T10:45:45Z
   Total Products: 32
 - [apl_ps_2025 iPad A16](https://iqiom.com/collections/apl-ps-2025-ipad-a16)
-  Updated: 2026-12-16T12:12:01Z
+  Updated: 2026-12-24T12:11:01Z
   Total Products: 24
 - [apl_ps_Magic Keyboard for iPad Air 13‑inch (M3)](https://iqiom.com/collections/apl-ps-magic-keyboard-for-ipad-air-13-inch-m3)
   Updated: 2026-07-03T07:33:40Z
@@ -2073,7 +2059,7 @@
   Updated: 2025-04-28T13:08:01Z
   Total Products: 0
 - [Deco](https://iqiom.com/collections/deco)
-  Updated: 2026-12-15T12:12:25Z
+  Updated: 2026-12-24T10:30:02Z
   Total Products: 290
 - [iPhone Cases](https://iqiom.com/collections/iphone-cases)
   Updated: 2025-04-23T05:35:12Z
@@ -2172,7 +2158,7 @@
   Updated: 2026-02-12T16:42:14Z
   Total Products: 0
 - [apl_ps_2022 Apple Pencil (1st Generation) - Includes USB-C to Apple Pencil Adapter](https://iqiom.com/collections/apl_ps_2022-apple-pencil-1st-generation-includes-usb-c-to-apple-pencil-adapter)
-  Updated: 2026-12-15T12:12:25Z
+  Updated: 2026-12-19T10:30:02Z
   Total Products: 1
 - [apl_ps_2022 Apple TV Remote](https://iqiom.com/collections/apl_ps_2022-apple-tv-remote)
   Updated: 2025-04-23T05:35:14Z
@@ -2674,7 +2660,7 @@
 ## Policies
 
 - [Privacy Policy](https://iqiom.com/policies/privacy-policy)
-  Updated: 2026-12-15T16:43:33Z
+  Updated: 2026-12-24T05:04:56Z
 - [Shipping Policy](https://iqiom.com/policies/shipping-policy)
   Updated: 2025-04-11T06:21:01Z
 - [Refund Policy](https://iqiom.com/policies/refund-policy)
