@@ -6,12 +6,12 @@
 - Timezone: America/New_York
 - Created At: 2026-10-10T22:38:09Z
 - Contact Email: myequitygroup@gmail.com
-- Updated At: 2026-12-17T00:23:48.285Z
+- Updated At: 2026-12-25T00:23:45.306Z
 
 ## Products
 
 - [Best Dad Ever - Woven Blanket](https://giftsforyou.net/products/best-dad-ever-woven-blanket-shop-238085-1997): Create a unique keepsake with our Heirloom Artwork Woven Blanket. This custom product is lovingly woven on a loom with cozy 100% cotton yarn. It makes an ideal gift for your beloved partner, family members, or dear friends on special occasions like birthdays, anniversaries, or any event where you want to express your love and appreciation in an unforgettable way. Product specifications: Material: 100% cotton yarn and colorful fringe Please note: This product transitions your image into a woven memento. Actual product colors may vary from mockups due to differences in available yarn colors. Each order is lovingly packaged and ready to be cherished for a lifetime!
-  Updated: 2026-12-01T22:07:42Z
+  Updated: 2026-12-17T03:32:23Z
   Vendor: ShineOn Fulfillment
   Product Type: Blanket
   Availability: Available
@@ -29,7 +29,7 @@
     Image: https://cdn.shopify.com/s/files/1/1036/6287/8996/files/best-dad-ever-woven-blanket-9620697.jpg?v=1793127436
     Price: $109.99 USD
 - [To my beautiful daughter, I promise to love you for the rest of my life](https://giftsforyou.net/products/to-my-beautiful-daughter-i-promise-to-love-you-for-the-rest-of-my-life-shop-238085-9917): Imagine her reaction receiving this beautiful Love Knot Necklace. Representing an unbreakable bond between two souls, this piece features a beautiful pendant embellished with premium cubic zirconia crystals. Surprise your loved one with this gorgeous gift today! 14k white gold over stainless steel or 18k yellow gold over stainless steel 6mm round cut cubic zirconia stone Pendant dimensions: 0.6" (15.7mm) height / 0.23" (6mm) width Adjustable chain length: 18" - 22" (45.72cm - 55.88cm) Lobster clasp attachment Your piece is lovingly packaged in a complimentary soft touch box for easy gifting. Elevate your presentation by upgrading to the mahogany style luxury box, which features a brilliant LED spotlight.
-  Updated: 2026-12-01T22:07:42Z
+  Updated: 2026-12-17T03:32:23Z
   Vendor: ShineOn Fulfillment
   Product Type: Jewelry
   Availability: Available
@@ -51,7 +51,7 @@
     Image: https://cdn.shopify.com/s/files/1/1036/6287/8996/files/to-my-beautiful-daughter-i-promise-to-love-you-for-the-rest-of-my-life-8338955.jpg?v=1795854489
     Price: $89.95 USD
 - [To My Beautiful Daughter, Just Hold This To Feel My Love](https://giftsforyou.net/products/to-my-beautiful-daughter-just-hold-this-to-feel-my-love-shop-238085-1859): Imagine her reaction receiving this beautiful Love Knot Necklace. Representing an unbreakable bond between two souls, this piece features a beautiful pendant embellished with premium cubic zirconia crystals. Surprise your loved one with this gorgeous gift today! 14k white gold over stainless steel or 18k yellow gold over stainless steel 6mm round cut cubic zirconia stone Pendant dimensions: 0.6" (15.7mm) height / 0.23" (6mm) width Adjustable chain length: 18" - 22" (45.72cm - 55.88cm) Lobster clasp attachment Your piece is lovingly packaged in a complimentary soft touch box for easy gifting. Elevate your presentation by upgrading to the mahogany style luxury box, which features a brilliant LED spotlight.
-  Updated: 2026-12-01T22:07:42Z
+  Updated: 2026-12-17T03:32:24Z
   Vendor: ShineOn Fulfillment
   Product Type: Jewelry
   Availability: Available
@@ -73,14 +73,14 @@
     Image: https://cdn.shopify.com/s/files/1/1036/6287/8996/files/to-my-beautiful-daughter-just-hold-this-to-feel-my-love-2243651.jpg?v=1795854488
     Price: $89.95 USD
 - [Floral Scripture Love Journal](https://giftsforyou.net/products/floral-scripture-love-journal-shop-238085-7396): What better way to quiet your racing mind than with a clean slate? The Graphic Leather Journal is the perfect accessory for personal reminders, goal setting, or just getting organized. This vegan leather notebook allows you to write on the go thanks to its lightweight design. Plus, swapping between your important pages is easy thanks to the ribbon bookmark and elastic closure band. The unique front is professionally printed with vibrant colors - making your design last as long as your to-do list! Your journal will be custom made upon order and feature a professionally printed design. This present makes for a truly unique and sentimental gift that will be treasured! Product specifications: Vegan leather cover W 5.8" x L 8.5" x ⅝” (14.73cm x 21.59cm x 1.6cm) 100 sheets / 200 lined pages Brown elastic closure band Ribbon bookmark Weight: 11.33 ounces Each order is lovingly packaged and shipped with care!
-  Updated: 2026-12-01T22:07:43Z
+  Updated: 2026-12-17T03:32:24Z
   Vendor: ShineOn Fulfillment
   Product Type: Accessory
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1036/6287/8996/files/floral-scripture-love-journal-4544626.jpg?v=1793127435
   Price: $39.95 USD
 - [To My Granddaughter, I Love You For The Rest Of My Life](https://giftsforyou.net/products/to-my-granddaughter-i-love-you-for-the-rest-of-my-life-shop-238085-5385): Give her the gift that symbolizes your never-ending love. Featuring two lovely hearts embellished with cubic zirconia crystals, this Interlocking Hearts necklace is the perfect accessory for everyday wear. Whether it's a memorable anniversary or a special birthday, make sure to dazzle your special someone by gifting them this stunning necklace. Two heart pendants embellished with CZ crystals High quality polished surgical steel and rose gold finish or 18k yellow gold finish Pendant dimensions: 0.6" (1.5cm) height / 1.1" (2.8cm) width Adjustable length: 18" - 22" (45.72 cm - 55.88 cm) Lobster clasp Your piece is lovingly packaged in a complimentary soft touch box for easy gifting. Elevate your presentation by upgrading to the mahogany style luxury box, which features a brilliant LED spotlight.
-  Updated: 2026-12-01T22:07:43Z
+  Updated: 2026-12-17T03:32:24Z
   Vendor: ShineOn Fulfillment
   Product Type: Jewelry
   Availability: Available
@@ -102,7 +102,7 @@
     Image: https://cdn.shopify.com/s/files/1/1036/6287/8996/files/to-my-granddaughter-i-love-you-for-the-rest-of-my-life-9642123.jpg?v=1793127435
     Price: $94.95 USD
 - [To My Mom, I Will Always Be Your Little Boy](https://giftsforyou.net/products/to-my-mom-i-will-always-be-your-little-boy-shop-238085-3235): Give her the gift that symbolizes your never-ending love. Featuring two lovely hearts embellished with cubic zirconia crystals, this Interlocking Hearts necklace is the perfect accessory for everyday wear. Whether it's a memorable anniversary or a special birthday, make sure to dazzle your special someone by gifting them this stunning necklace. Two heart pendants embellished with CZ crystals High quality polished surgical steel and rose gold finish or 18k yellow gold finish Pendant dimensions: 0.6" (1.5cm) height / 1.1" (2.8cm) width Adjustable length: 18" - 22" (45.72 cm - 55.88 cm) Lobster clasp Your piece is lovingly packaged in a complimentary soft touch box for easy gifting. Elevate your presentation by upgrading to the mahogany style luxury box, which features a brilliant LED spotlight.
-  Updated: 2026-12-01T22:07:43Z
+  Updated: 2026-12-17T03:32:24Z
   Vendor: ShineOn Fulfillment
   Product Type: Jewelry
   Availability: Available
@@ -124,7 +124,7 @@
     Image: https://cdn.shopify.com/s/files/1/1036/6287/8996/files/to-my-mom-i-will-always-be-your-little-boy-9250278.jpg?v=1793127436
     Price: $94.95 USD
 - [To My Mommy, Love From Your Tummy](https://giftsforyou.net/products/to-my-mommy-love-from-your-tummy-shop-238085-8748): Give her the gift that symbolizes your never-ending love. Featuring two lovely hearts embellished with cubic zirconia crystals, this Interlocking Hearts necklace is the perfect accessory for everyday wear. Whether it's a memorable anniversary or a special birthday, make sure to dazzle your special someone by gifting them this stunning necklace. Two heart pendants embellished with CZ crystals High quality polished surgical steel and rose gold finish or 18k yellow gold finish Pendant dimensions: 0.6" (1.5cm) height / 1.1" (2.8cm) width Adjustable length: 18" - 22" (45.72 cm - 55.88 cm) Lobster clasp Your piece is lovingly packaged in a complimentary soft touch box for easy gifting. Elevate your presentation by upgrading to the mahogany style luxury box, which features a brilliant LED spotlight.
-  Updated: 2026-12-01T22:07:43Z
+  Updated: 2026-12-17T03:32:25Z
   Vendor: ShineOn Fulfillment
   Product Type: Jewelry
   Availability: Available
@@ -146,7 +146,7 @@
     Image: https://cdn.shopify.com/s/files/1/1036/6287/8996/files/to-my-mommy-love-from-your-tummy-2459715.jpg?v=1793127430
     Price: $94.95 USD
 - [Acrylic Square Design Grandpa](https://giftsforyou.net/products/acrylic-square-design-grandpa-shop-238085-7749): Combine modern technology and a heartfelt message with our Square Acrylic Plaque!Your design is printed on crystal-clear premium acrylic and will easily become the centerpiece of any room.We offer 2 wooden base options to light up and display your artwork - a corded USB powered LED base, or a battery powered LED base (batteries not included).This product is perfect for loved ones celebrating any special occasion such as holidays, anniversaries, graduations, or “just because”. Let your creativity go wild! Product Specifications: Premium acrylic with UV printed design Acrylic Depth: 0.1" (5mm) Corded Wooden Base LED Features: Full product size: 6.5" (16.5cm) height x 5.9" (15cm) width x 1.8" (4.5cm) depth USB power cord (59.5" length) with attached controller to power on / off and to customize multiple lighting and color options First Class Energy Efficient (Electric current: 0.012A Power: 1 W) Battery Powered LED Base Features Full product size: 7" (17.8cm) height x 5.9" (15cm) width x 1.8" (45cm) depth Battery Powered LED Base uses a single button to customize light options with an On / Off switch located on the bottom of base First Class Energy Efficient (Electric current: 0.012A Power: 1 W)
-  Updated: 2026-12-01T22:07:43Z
+  Updated: 2026-12-17T03:32:25Z
   Vendor: ShineOn Fulfillment
   Product Type: Jewelry
   Availability: Available
@@ -159,7 +159,7 @@
     Availability: Available
     Price: $39.95 USD
 - [To My Daughter, You Will Always Be My Baby Girls](https://giftsforyou.net/products/to-my-daughter-you-will-always-be-my-baby-girls-shop-238085-7590): Imagine her reaction receiving this beautiful Love Knot Necklace. Representing an unbreakable bond between two souls, this piece features a beautiful pendant embellished with premium cubic zirconia crystals. Surprise your loved one with this gorgeous gift today! 14k white gold over stainless steel or 18k yellow gold over stainless steel 6mm round cut cubic zirconia stone Pendant dimensions: 0.6" (15.7mm) height / 0.23" (6mm) width Adjustable chain length: 18" - 22" (45.72cm - 55.88cm) Lobster clasp attachment Your piece is lovingly packaged in a complimentary soft touch box for easy gifting. Elevate your presentation by upgrading to the mahogany style luxury box, which features a brilliant LED spotlight.
-  Updated: 2026-12-01T22:07:44Z
+  Updated: 2026-12-17T03:32:25Z
   Vendor: ShineOn Fulfillment
   Product Type: Jewelry
   Availability: Available
@@ -180,7 +180,7 @@
     Image: https://cdn.shopify.com/s/files/1/1036/6287/8996/files/to-my-daughter-you-will-always-be-my-baby-girls-9993691.jpg?v=1793127435
     Price: $89.95 USD
 - [To My Granddaughter, Always Keep Me In Your Heart,](https://giftsforyou.net/products/to-my-granddaughter-always-keep-me-in-your-heart-shop-238085-9241): Imagine her reaction receiving this beautiful Love Knot Necklace. Representing an unbreakable bond between two souls, this piece features a beautiful pendant embellished with premium cubic zirconia crystals. Surprise your loved one with this gorgeous gift today! 14k white gold over stainless steel or 18k yellow gold over stainless steel 6mm round cut cubic zirconia stone Pendant dimensions: 0.6" (15.7mm) height / 0.23" (6mm) width Adjustable chain length: 18" - 22" (45.72cm - 55.88cm) Lobster clasp attachment Your piece is lovingly packaged in a complimentary soft touch box for easy gifting. Elevate your presentation by upgrading to the mahogany style luxury box, which features a brilliant LED spotlight.
-  Updated: 2026-12-01T22:07:44Z
+  Updated: 2026-12-17T03:32:25Z
   Vendor: ShineOn Fulfillment
   Product Type: Jewelry
   Availability: Available
@@ -199,28 +199,28 @@
     Availability: Available
     Price: $89.95 USD
 - [Adventure Seeker Journal – Wilderness Sunset Notebook](https://giftsforyou.net/products/adventure-seeker-journal-wilderness-sunset-notebook-shop-238085-7250): What better way to quiet your racing mind than with a clean slate? The Graphic Leather Journal is the perfect accessory for personal reminders, goal setting, or just getting organized. This vegan leather notebook allows you to write on the go thanks to its lightweight design. Plus, swapping between your important pages is easy thanks to the ribbon bookmark and elastic closure band. The unique front is professionally printed with vibrant colors - making your design last as long as your to-do list! Your journal will be custom made upon order and feature a professionally printed design. This present makes for a truly unique and sentimental gift that will be treasured! Product specifications: Vegan leather cover W 5.8" x L 8.5" x ⅝” (14.73cm x 21.59cm x 1.6cm) 100 sheets / 200 lined pages Brown elastic closure band Ribbon bookmark Weight: 11.33 ounces Each order is lovingly packaged and shipped with care!
-  Updated: 2026-12-01T22:07:44Z
+  Updated: 2026-12-17T03:32:26Z
   Vendor: ShineOn Fulfillment
   Product Type: Accessory
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1036/6287/8996/files/adventure-seeker-journal-wilderness-sunset-notebook-4005179.jpg?v=1793127430
   Price: $39.95 USD
 - [Keepsake Acrylic Bundle - You Left Pawprints In My Heart](https://giftsforyou.net/products/keepsake-acrylic-bundle-you-left-pawprints-in-my-heart-shop-238085-3602): Combine modern technology and a heartfelt message with our Square Acrylic Plaque!Your design is printed on crystal-clear premium acrylic and will easily become the centerpiece of any room.We offer 2 wooden base options to light up and display your artwork - a corded USB powered LED base, or a battery powered LED base (batteries not included).This product is perfect for loved ones celebrating any special occasion such as holidays, anniversaries, graduations, or “just because”. Let your creativity go wild! Product Specifications: Premium acrylic with UV printed design Acrylic Depth: 0.1" (5mm) Corded Wooden Base LED Features: Full product size: 6.5" (16.5cm) height x 5.9" (15cm) width x 1.8" (4.5cm) depth USB power cord (59.5" length) with attached controller to power on / off and to customize multiple lighting and color options First Class Energy Efficient (Electric current: 0.012A Power: 1 W) Battery Powered LED Base Features Full product size: 7" (17.8cm) height x 5.9" (15cm) width x 1.8" (45cm) depth Battery Powered LED Base uses a single button to customize light options with an On / Off switch located on the bottom of base First Class Energy Efficient (Electric current: 0.012A Power: 1 W)
-  Updated: 2026-12-01T22:07:44Z
+  Updated: 2026-12-17T03:32:26Z
   Vendor: ShineOn Fulfillment
   Product Type: Jewelry
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1036/6287/8996/files/keepsake-acrylic-bundle-you-left-pawprints-in-my-heart-5626236.jpg?v=1793127431
   Price: $39.95 USD
 - [To My Daughter Butterfly Journal - Mom's Love Letter Notebook](https://giftsforyou.net/products/to-my-daughter-butterfly-journal-moms-love-letter-notebook-shop-238085-7468): What better way to quiet your racing mind than with a clean slate? The Graphic Leather Journal is the perfect accessory for personal reminders, goal setting, or just getting organized. This vegan leather notebook allows you to write on the go thanks to its lightweight design. Plus, swapping between your important pages is easy thanks to the ribbon bookmark and elastic closure band. The unique front is professionally printed with vibrant colors - making your design last as long as your to-do list! Your journal will be custom made upon order and feature a professionally printed design. This present makes for a truly unique and sentimental gift that will be treasured! Product specifications: Vegan leather cover W 5.8" x L 8.5" x ⅝” (14.73cm x 21.59cm x 1.6cm) 100 sheets / 200 lined pages Brown elastic closure band Ribbon bookmark Weight: 11.33 ounces Each order is lovingly packaged and shipped with care!
-  Updated: 2026-12-01T22:07:45Z
+  Updated: 2026-12-17T03:32:26Z
   Vendor: ShineOn Fulfillment
   Product Type: Accessory
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1036/6287/8996/files/to-my-daughter-butterfly-journal-moms-love-letter-notebook-3236755.jpg?v=1793127433
   Price: $39.95 USD
 - [To My Daughter, You'll Always Be My Baby Girl](https://giftsforyou.net/products/to-my-daughter-youll-always-be-my-baby-girl-shop-238085-1276): Imagine her reaction receiving this beautiful Love Knot Necklace. Representing an unbreakable bond between two souls, this piece features a beautiful pendant embellished with premium cubic zirconia crystals. Surprise your loved one with this gorgeous gift today! 14k white gold over stainless steel or 18k yellow gold over stainless steel 6mm round cut cubic zirconia stone Pendant dimensions: 0.6" (15.7mm) height / 0.23" (6mm) width Adjustable chain length: 18" - 22" (45.72cm - 55.88cm) Lobster clasp attachment Your piece is lovingly packaged in a complimentary soft touch box for easy gifting. Elevate your presentation by upgrading to the mahogany style luxury box, which features a brilliant LED spotlight.
-  Updated: 2026-12-01T22:07:45Z
+  Updated: 2026-12-17T03:32:27Z
   Vendor: ShineOn Fulfillment
   Product Type: Jewelry
   Availability: Available
@@ -242,21 +242,21 @@
     Image: https://cdn.shopify.com/s/files/1/1036/6287/8996/files/to-my-daughter-youll-always-be-my-baby-girl-6683739.jpg?v=1795854492
     Price: $89.95 USD
 - [Journey Of A Thousand Miles - Graphic Journal](https://giftsforyou.net/products/journey-of-a-thousand-miles-graphic-journal-shop-238085-6796): What better way to quiet your racing mind than with a clean slate? The Graphic Leather Journal is the perfect accessory for personal reminders, goal setting, or just getting organized. This vegan leather notebook allows you to write on the go thanks to its lightweight design. Plus, swapping between your important pages is easy thanks to the ribbon bookmark and elastic closure band. The unique front is professionally printed with vibrant colors - making your design last as long as your to-do list! Your journal will be custom made upon order and feature a professionally printed design. This present makes for a truly unique and sentimental gift that will be treasured! Product specifications: Vegan leather cover W 5.8" x L 8.5" x ⅝” (14.73cm x 21.59cm x 1.6cm) 100 sheets / 200 lined pages Brown elastic closure band Ribbon bookmark Weight: 11.33 ounces Each order is lovingly packaged and shipped with care!
-  Updated: 2026-12-01T22:07:45Z
+  Updated: 2026-12-17T03:32:27Z
   Vendor: ShineOn Fulfillment
   Product Type: Accessory
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1036/6287/8996/files/journey-of-a-thousand-miles-graphic-journal-1446546.jpg?v=1793127436
   Price: $39.95 USD
 - [Father's Legacy Journal –  Tree of Life Notebook](https://giftsforyou.net/products/fathers-legacy-journal-tree-of-life-notebook-shop-238085-5918): What better way to quiet your racing mind than with a clean slate? The Graphic Leather Journal is the perfect accessory for personal reminders, goal setting, or just getting organized. This vegan leather notebook allows you to write on the go thanks to its lightweight design. Plus, swapping between your important pages is easy thanks to the ribbon bookmark and elastic closure band. The unique front is professionally printed with vibrant colors - making your design last as long as your to-do list! Your journal will be custom made upon order and feature a professionally printed design. This present makes for a truly unique and sentimental gift that will be treasured! Product specifications: Vegan leather cover W 5.8" x L 8.5" x ⅝” (14.73cm x 21.59cm x 1.6cm) 100 sheets / 200 lined pages Brown elastic closure band Ribbon bookmark Weight: 11.33 ounces Each order is lovingly packaged and shipped with care!
-  Updated: 2026-12-01T22:07:45Z
+  Updated: 2026-12-17T03:32:27Z
   Vendor: ShineOn Fulfillment
   Product Type: Accessory
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1036/6287/8996/files/fathers-legacy-journal-tree-of-life-notebook-8224956.jpg?v=1793127429
   Price: $39.95 USD
 - [To My Mom, I Know Its Not Easy](https://giftsforyou.net/products/to-my-mom-i-know-its-not-easy-shop-238085-4605): Give her the gift that symbolizes your never-ending love. Featuring two lovely hearts embellished with cubic zirconia crystals, this Interlocking Hearts necklace is the perfect accessory for everyday wear. Whether it's a memorable anniversary or a special birthday, make sure to dazzle your special someone by gifting them this stunning necklace. Two heart pendants embellished with CZ crystals High quality polished surgical steel and rose gold finish or 18k yellow gold finish Pendant dimensions: 0.6" (1.5cm) height / 1.1" (2.8cm) width Adjustable length: 18" - 22" (45.72 cm - 55.88 cm) Lobster clasp Your piece is lovingly packaged in a complimentary soft touch box for easy gifting. Elevate your presentation by upgrading to the mahogany style luxury box, which features a brilliant LED spotlight.
-  Updated: 2026-12-01T22:07:45Z
+  Updated: 2026-12-17T03:32:27Z
   Vendor: ShineOn Fulfillment
   Product Type: Jewelry
   Availability: Available
@@ -278,7 +278,7 @@
     Image: https://cdn.shopify.com/s/files/1/1036/6287/8996/files/to-my-mom-i-know-its-not-easy-6890734.jpg?v=1793127430
     Price: $94.95 USD
 - [To My Daughter, I Will Always Carry You In My Heart](https://giftsforyou.net/products/to-my-daughter-i-will-always-carry-you-in-my-heart-shop-238085-9143): Imagine her reaction receiving this beautiful Love Knot Necklace. Representing an unbreakable bond between two souls, this piece features a beautiful pendant embellished with premium cubic zirconia crystals. Surprise your loved one with this gorgeous gift today! 14k white gold over stainless steel or 18k yellow gold over stainless steel 6mm round cut cubic zirconia stone Pendant dimensions: 0.6" (15.7mm) height / 0.23" (6mm) width Adjustable chain length: 18" - 22" (45.72cm - 55.88cm) Lobster clasp attachment Your piece is lovingly packaged in a complimentary soft touch box for easy gifting. Elevate your presentation by upgrading to the mahogany style luxury box, which features a brilliant LED spotlight.
-  Updated: 2026-12-01T22:07:46Z
+  Updated: 2026-12-17T03:32:28Z
   Vendor: ShineOn Fulfillment
   Product Type: Jewelry
   Availability: Available
@@ -300,7 +300,7 @@
     Image: https://cdn.shopify.com/s/files/1/1036/6287/8996/files/to-my-daughter-i-will-always-carry-you-in-my-heart-7407432.jpg?v=1795854488
     Price: $89.95 USD
 - [To My Bonus Daughter, Always Shine Like The Brightest Star](https://giftsforyou.net/products/to-my-bonus-daughter-always-shine-like-the-brightest-star-shop-238085-9212): Imagine her reaction receiving this beautiful Love Knot Necklace. Representing an unbreakable bond between two souls, this piece features a beautiful pendant embellished with premium cubic zirconia crystals. Surprise your loved one with this gorgeous gift today! 14k white gold over stainless steel or 18k yellow gold over stainless steel 6mm round cut cubic zirconia stone Pendant dimensions: 0.6" (15.7mm) height / 0.23" (6mm) width Adjustable chain length: 18" - 22" (45.72cm - 55.88cm) Lobster clasp attachment Your piece is lovingly packaged in a complimentary soft touch box for easy gifting. Elevate your presentation by upgrading to the mahogany style luxury box, which features a brilliant LED spotlight.
-  Updated: 2026-12-01T22:07:46Z
+  Updated: 2026-12-17T03:32:28Z
   Vendor: ShineOn Fulfillment
   Product Type: Jewelry
   Availability: Available
@@ -321,7 +321,7 @@
     Image: https://cdn.shopify.com/s/files/1/1036/6287/8996/files/to-my-bonus-daughter-always-shine-like-the-brightest-star-2526651.jpg?v=1793127429
     Price: $89.95 USD
 - [To My Beautiful Daughter, You Are Braver Than You Believe](https://giftsforyou.net/products/to-my-beautiful-daughter-you-are-braver-than-you-believe-shop-238085-6497): Imagine her reaction receiving this beautiful Love Knot Necklace. Representing an unbreakable bond between two souls, this piece features a beautiful pendant embellished with premium cubic zirconia crystals. Surprise your loved one with this gorgeous gift today! 14k white gold over stainless steel or 18k yellow gold over stainless steel 6mm round cut cubic zirconia stone Pendant dimensions: 0.6" (15.7mm) height / 0.23" (6mm) width Adjustable chain length: 18" - 22" (45.72cm - 55.88cm) Lobster clasp attachment Your piece is lovingly packaged in a complimentary soft touch box for easy gifting. Elevate your presentation by upgrading to the mahogany style luxury box, which features a brilliant LED spotlight.
-  Updated: 2026-12-01T22:07:46Z
+  Updated: 2026-12-17T03:32:28Z
   Vendor: ShineOn Fulfillment
   Product Type: Jewelry
   Availability: Available
@@ -343,7 +343,7 @@
     Image: https://cdn.shopify.com/s/files/1/1036/6287/8996/files/to-my-beautiful-daughter-you-are-braver-than-you-believe-2911722.jpg?v=1793127430
     Price: $89.95 USD
 - [Family Roots, Celtic Tree Woven Blanket](https://giftsforyou.net/products/family-roots-celtic-tree-woven-blanket-shop-238085-1984): Create a unique keepsake with our Heirloom Artwork Woven Blanket. This custom product is lovingly woven on a loom with cozy 100% cotton yarn. It makes an ideal gift for your beloved partner, family members, or dear friends on special occasions like birthdays, anniversaries, or any event where you want to express your love and appreciation in an unforgettable way. Product specifications: Material: 100% cotton yarn and colorful fringe Please note: This product transitions your image into a woven memento. Actual product colors may vary from mockups due to differences in available yarn colors. Each order is lovingly packaged and ready to be cherished for a lifetime!
-  Updated: 2026-12-01T22:07:46Z
+  Updated: 2026-12-17T03:32:29Z
   Vendor: ShineOn Fulfillment
   Product Type: Blanket
   Availability: Available
@@ -361,7 +361,7 @@
     Image: https://cdn.shopify.com/s/files/1/1036/6287/8996/files/family-roots-celtic-tree-woven-blanket-5903285.jpg?v=1793127436
     Price: $109.99 USD
 - [To My Granddaughter, This Old Woman Will Always Have Your Back](https://giftsforyou.net/products/to-my-granddaughter-this-old-woman-will-always-have-your-back-shop-238085-9880): Give her the gift that symbolizes your never-ending love. Featuring two lovely hearts embellished with cubic zirconia crystals, this Interlocking Hearts necklace is the perfect accessory for everyday wear. Whether it's a memorable anniversary or a special birthday, make sure to dazzle your special someone by gifting them this stunning necklace. Two heart pendants embellished with CZ crystals High quality polished surgical steel and rose gold finish or 18k yellow gold finish Pendant dimensions: 0.6" (1.5cm) height / 1.1" (2.8cm) width Adjustable length: 18" - 22" (45.72 cm - 55.88 cm) Lobster clasp Your piece is lovingly packaged in a complimentary soft touch box for easy gifting. Elevate your presentation by upgrading to the mahogany style luxury box, which features a brilliant LED spotlight.
-  Updated: 2026-12-01T22:07:47Z
+  Updated: 2026-12-17T03:32:29Z
   Vendor: ShineOn Fulfillment
   Product Type: Jewelry
   Availability: Available
@@ -383,7 +383,7 @@
     Image: https://cdn.shopify.com/s/files/1/1036/6287/8996/files/to-my-granddaughter-this-old-woman-will-always-have-your-back-3177324.jpg?v=1793127429
     Price: $94.95 USD
 - [To My Granddaughter, Hold This Tight To Feel My Love](https://giftsforyou.net/products/to-my-granddaughter-hold-this-tight-to-feel-my-love-shop-238085-8477): Imagine her reaction receiving this beautiful Love Knot Necklace. Representing an unbreakable bond between two souls, this piece features a beautiful pendant embellished with premium cubic zirconia crystals. Surprise your loved one with this gorgeous gift today! 14k white gold over stainless steel or 18k yellow gold over stainless steel 6mm round cut cubic zirconia stone Pendant dimensions: 0.6" (15.7mm) height / 0.23" (6mm) width Adjustable chain length: 18" - 22" (45.72cm - 55.88cm) Lobster clasp attachment Your piece is lovingly packaged in a complimentary soft touch box for easy gifting. Elevate your presentation by upgrading to the mahogany style luxury box, which features a brilliant LED spotlight.
-  Updated: 2026-12-01T22:07:47Z
+  Updated: 2026-12-17T03:32:29Z
   Vendor: ShineOn Fulfillment
   Product Type: Jewelry
   Availability: Available
@@ -405,7 +405,7 @@
     Image: https://cdn.shopify.com/s/files/1/1036/6287/8996/files/to-my-granddaughter-hold-this-tight-to-feel-my-love-3091465.jpg?v=1795854488
     Price: $89.95 USD
 - [To My Soulmate, I Love You, Forever & Always](https://giftsforyou.net/products/to-my-soulmate-i-love-you-forever-always-shop-238085-4614): Give her the gift that symbolizes your never-ending love. Featuring two lovely hearts embellished with cubic zirconia crystals, this Interlocking Hearts necklace is the perfect accessory for everyday wear. Whether it's a memorable anniversary or a special birthday, make sure to dazzle your special someone by gifting them this stunning necklace. Two heart pendants embellished with CZ crystals High quality polished surgical steel and rose gold finish or 18k yellow gold finish Pendant dimensions: 0.6" (1.5cm) height / 1.1" (2.8cm) width Adjustable length: 18" - 22" (45.72 cm - 55.88 cm) Lobster clasp Your piece is lovingly packaged in a complimentary soft touch box for easy gifting. Elevate your presentation by upgrading to the mahogany style luxury box, which features a brilliant LED spotlight.
-  Updated: 2026-12-01T22:07:47Z
+  Updated: 2026-12-17T03:32:29Z
   Vendor: ShineOn Fulfillment
   Product Type: Jewelry
   Availability: Available
@@ -427,14 +427,14 @@
     Image: https://cdn.shopify.com/s/files/1/1036/6287/8996/files/to-my-soulmate-i-love-you-forever-always-2346439.jpg?v=1793127437
     Price: $94.95 USD
 - [Keepsake Acrylic Bundle -To my daughter - YOU ARE MY BEST FRIEND](https://giftsforyou.net/products/keepsake-acrylic-bundle-to-my-daughter-you-are-my-best-friend-shop-238085-9990): Combine modern technology and a heartfelt message with our Square Acrylic Plaque!Your design is printed on crystal-clear premium acrylic and will easily become the centerpiece of any room.We offer 2 wooden base options to light up and display your artwork - a corded USB powered LED base, or a battery powered LED base (batteries not included).This product is perfect for loved ones celebrating any special occasion such as holidays, anniversaries, graduations, or “just because”. Let your creativity go wild! Product Specifications: Premium acrylic with UV printed design Acrylic Depth: 0.1" (5mm) Corded Wooden Base LED Features: Full product size: 6.5" (16.5cm) height x 5.9" (15cm) width x 1.8" (4.5cm) depth USB power cord (59.5" length) with attached controller to power on / off and to customize multiple lighting and color options First Class Energy Efficient (Electric current: 0.012A Power: 1 W) Battery Powered LED Base Features Full product size: 7" (17.8cm) height x 5.9" (15cm) width x 1.8" (45cm) depth Battery Powered LED Base uses a single button to customize light options with an On / Off switch located on the bottom of base First Class Energy Efficient (Electric current: 0.012A Power: 1 W)
-  Updated: 2026-12-01T22:07:47Z
+  Updated: 2026-12-17T03:32:30Z
   Vendor: ShineOn Fulfillment
   Product Type: Jewelry
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1036/6287/8996/files/keepsake-acrylic-bundle-to-my-daughter-you-are-my-best-friend-6711388.jpg?v=1793127431
   Price: $39.95 USD
 - [Bohemian Butterfly - Woven Blanket](https://giftsforyou.net/products/bohemian-butterfly-woven-blanket-shop-238085-1301): Create a unique keepsake with our Heirloom Artwork Woven Blanket. This custom product is lovingly woven on a loom with cozy 100% cotton yarn. It makes an ideal gift for your beloved partner, family members, or dear friends on special occasions like birthdays, anniversaries, or any event where you want to express your love and appreciation in an unforgettable way. Product specifications: Material: 100% cotton yarn and colorful fringe Please note: This product transitions your image into a woven memento. Actual product colors may vary from mockups due to differences in available yarn colors. Each order is lovingly packaged and ready to be cherished for a lifetime!
-  Updated: 2026-12-01T22:07:48Z
+  Updated: 2026-12-17T03:32:30Z
   Vendor: ShineOn Fulfillment
   Product Type: Blanket
   Availability: Available
@@ -452,7 +452,7 @@
     Image: https://cdn.shopify.com/s/files/1/1036/6287/8996/files/bohemian-butterfly-woven-blanket-5137577.jpg?v=1793127432
     Price: $109.99 USD
 - [To My Mom, Thank You For Being My Friend](https://giftsforyou.net/products/to-my-mom-thank-you-for-being-my-friend-shop-238085-5648): Give her the gift that symbolizes your never-ending love. Featuring two lovely hearts embellished with cubic zirconia crystals, this Interlocking Hearts necklace is the perfect accessory for everyday wear. Whether it's a memorable anniversary or a special birthday, make sure to dazzle your special someone by gifting them this stunning necklace. Two heart pendants embellished with CZ crystals High quality polished surgical steel and rose gold finish or 18k yellow gold finish Pendant dimensions: 0.6" (1.5cm) height / 1.1" (2.8cm) width Adjustable length: 18" - 22" (45.72 cm - 55.88 cm) Lobster clasp Your piece is lovingly packaged in a complimentary soft touch box for easy gifting. Elevate your presentation by upgrading to the mahogany style luxury box, which features a brilliant LED spotlight.
-  Updated: 2026-12-01T22:07:48Z
+  Updated: 2026-12-17T03:32:30Z
   Vendor: ShineOn Fulfillment
   Product Type: Jewelry
   Availability: Available
@@ -473,7 +473,7 @@
     Image: https://cdn.shopify.com/s/files/1/1036/6287/8996/files/to-my-mom-thank-you-for-being-my-friend-3613716.jpg?v=1795854491
     Price: $94.95 USD
 - [To My Daughter, You Will Never Lose](https://giftsforyou.net/products/to-my-daughter-you-will-never-lose-shop-238085-4946): Imagine her reaction receiving this beautiful Love Knot Necklace. Representing an unbreakable bond between two souls, this piece features a beautiful pendant embellished with premium cubic zirconia crystals. Surprise your loved one with this gorgeous gift today! 14k white gold over stainless steel or 18k yellow gold over stainless steel 6mm round cut cubic zirconia stone Pendant dimensions: 0.6" (15.7mm) height / 0.23" (6mm) width Adjustable chain length: 18" - 22" (45.72cm - 55.88cm) Lobster clasp attachment Your piece is lovingly packaged in a complimentary soft touch box for easy gifting. Elevate your presentation by upgrading to the mahogany style luxury box, which features a brilliant LED spotlight.
-  Updated: 2026-12-01T22:07:48Z
+  Updated: 2026-12-17T03:32:30Z
   Vendor: ShineOn Fulfillment
   Product Type: Jewelry
   Availability: Available
@@ -495,7 +495,7 @@
     Image: https://cdn.shopify.com/s/files/1/1036/6287/8996/files/to-my-daughter-you-will-never-lose-3697715.jpg?v=1793127430
     Price: $89.95 USD
 - [To My Daughter, I'm Always Right Here In Your Heart](https://giftsforyou.net/products/to-my-daughter-im-always-right-here-in-your-heart-shop-238085-5515): Imagine her reaction receiving this beautiful Love Knot Necklace. Representing an unbreakable bond between two souls, this piece features a beautiful pendant embellished with premium cubic zirconia crystals. Surprise your loved one with this gorgeous gift today! 14k white gold over stainless steel or 18k yellow gold over stainless steel 6mm round cut cubic zirconia stone Pendant dimensions: 0.6" (15.7mm) height / 0.23" (6mm) width Adjustable chain length: 18" - 22" (45.72cm - 55.88cm) Lobster clasp attachment Your piece is lovingly packaged in a complimentary soft touch box for easy gifting. Elevate your presentation by upgrading to the mahogany style luxury box, which features a brilliant LED spotlight.
-  Updated: 2026-12-01T22:07:48Z
+  Updated: 2026-12-17T03:32:31Z
   Vendor: ShineOn Fulfillment
   Product Type: Jewelry
   Availability: Available
@@ -517,7 +517,7 @@
     Image: https://cdn.shopify.com/s/files/1/1036/6287/8996/files/to-my-daughter-im-always-right-here-in-your-heart-2358613.jpg?v=1795854494
     Price: $89.95 USD
 - [To My Grandma - Elephant Woven Blanket](https://giftsforyou.net/products/to-my-grandma-elephant-woven-blanket-shop-238085-4341): Create a unique keepsake with our Heirloom Artwork Woven Blanket. This custom product is lovingly woven on a loom with cozy 100% cotton yarn. It makes an ideal gift for your beloved partner, family members, or dear friends on special occasions like birthdays, anniversaries, or any event where you want to express your love and appreciation in an unforgettable way. Product specifications: Material: 100% cotton yarn and colorful fringe Please note: This product transitions your image into a woven memento. Actual product colors may vary from mockups due to differences in available yarn colors. Each order is lovingly packaged and ready to be cherished for a lifetime!
-  Updated: 2026-12-01T22:07:49Z
+  Updated: 2026-12-17T03:32:31Z
   Vendor: ShineOn Fulfillment
   Product Type: Blanket
   Availability: Available
@@ -535,7 +535,7 @@
     Image: https://cdn.shopify.com/s/files/1/1036/6287/8996/files/to-my-grandma-elephant-woven-blanket-1145276.jpg?v=1793127431
     Price: $109.99 USD
 - [To My Mother, Thank You For Always Being There](https://giftsforyou.net/products/to-my-mother-thank-you-for-always-being-there-shop-238085-5515): Give her the gift that symbolizes your never-ending love. Featuring two lovely hearts embellished with cubic zirconia crystals, this Interlocking Hearts necklace is the perfect accessory for everyday wear. Whether it's a memorable anniversary or a special birthday, make sure to dazzle your special someone by gifting them this stunning necklace. Two heart pendants embellished with CZ crystals High quality polished surgical steel and rose gold finish or 18k yellow gold finish Pendant dimensions: 0.6" (1.5cm) height / 1.1" (2.8cm) width Adjustable length: 18" - 22" (45.72 cm - 55.88 cm) Lobster clasp Your piece is lovingly packaged in a complimentary soft touch box for easy gifting. Elevate your presentation by upgrading to the mahogany style luxury box, which features a brilliant LED spotlight.
-  Updated: 2026-12-01T22:07:49Z
+  Updated: 2026-12-17T03:32:31Z
   Vendor: ShineOn Fulfillment
   Product Type: Jewelry
   Availability: Available
@@ -556,14 +556,14 @@
     Image: https://cdn.shopify.com/s/files/1/1036/6287/8996/files/to-my-mother-thank-you-for-always-being-there-2283807.jpg?v=1793127434
     Price: $94.95 USD
 - [Keepsake Acrylic Bundle - mom - I am forever thankful](https://giftsforyou.net/products/keepsake-acrylic-bundle-mom-i-am-forever-thankful-shop-238085-6642): Combine modern technology and a heartfelt message with our Square Acrylic Plaque!Your design is printed on crystal-clear premium acrylic and will easily become the centerpiece of any room.We offer 2 wooden base options to light up and display your artwork - a corded USB powered LED base, or a battery powered LED base (batteries not included).This product is perfect for loved ones celebrating any special occasion such as holidays, anniversaries, graduations, or “just because”. Let your creativity go wild! Product Specifications: Premium acrylic with UV printed design Acrylic Depth: 0.1" (5mm) Corded Wooden Base LED Features: Full product size: 6.5" (16.5cm) height x 5.9" (15cm) width x 1.8" (4.5cm) depth USB power cord (59.5" length) with attached controller to power on / off and to customize multiple lighting and color options First Class Energy Efficient (Electric current: 0.012A Power: 1 W) Battery Powered LED Base Features Full product size: 7" (17.8cm) height x 5.9" (15cm) width x 1.8" (45cm) depth Battery Powered LED Base uses a single button to customize light options with an On / Off switch located on the bottom of base First Class Energy Efficient (Electric current: 0.012A Power: 1 W)
-  Updated: 2026-12-01T22:07:49Z
+  Updated: 2026-12-17T03:32:31Z
   Vendor: ShineOn Fulfillment
   Product Type: Jewelry
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1036/6287/8996/files/keepsake-acrylic-bundle-mom-i-am-forever-thankful-9223683.jpg?v=1795854492
   Price: $39.95 USD
 - [To My Granddaughter, You'll Feel My Love Within This](https://giftsforyou.net/products/to-my-granddaughter-youll-feel-my-love-within-this-shop-238085-3579): Give her the gift that symbolizes your never-ending love. Featuring two lovely hearts embellished with cubic zirconia crystals, this Interlocking Hearts necklace is the perfect accessory for everyday wear. Whether it's a memorable anniversary or a special birthday, make sure to dazzle your special someone by gifting them this stunning necklace. Two heart pendants embellished with CZ crystals High quality polished surgical steel and rose gold finish or 18k yellow gold finish Pendant dimensions: 0.6" (1.5cm) height / 1.1" (2.8cm) width Adjustable length: 18" - 22" (45.72 cm - 55.88 cm) Lobster clasp Your piece is lovingly packaged in a complimentary soft touch box for easy gifting. Elevate your presentation by upgrading to the mahogany style luxury box, which features a brilliant LED spotlight.
-  Updated: 2026-12-01T22:07:49Z
+  Updated: 2026-12-17T03:32:32Z
   Vendor: ShineOn Fulfillment
   Product Type: Jewelry
   Availability: Available
@@ -585,7 +585,7 @@
     Image: https://cdn.shopify.com/s/files/1/1036/6287/8996/files/to-my-granddaughter-youll-feel-my-love-within-this-1997722.jpg?v=1793127430
     Price: $94.95 USD
 - [To My Sister, Thank You For Everything](https://giftsforyou.net/products/to-my-sister-thank-you-for-everything-shop-238085-9125): Give her the gift that symbolizes your never-ending love. Featuring two lovely hearts embellished with cubic zirconia crystals, this Interlocking Hearts necklace is the perfect accessory for everyday wear. Whether it's a memorable anniversary or a special birthday, make sure to dazzle your special someone by gifting them this stunning necklace. Two heart pendants embellished with CZ crystals High quality polished surgical steel and rose gold finish or 18k yellow gold finish Pendant dimensions: 0.6" (1.5cm) height / 1.1" (2.8cm) width Adjustable length: 18" - 22" (45.72 cm - 55.88 cm) Lobster clasp Your piece is lovingly packaged in a complimentary soft touch box for easy gifting. Elevate your presentation by upgrading to the mahogany style luxury box, which features a brilliant LED spotlight.
-  Updated: 2026-12-01T22:07:50Z
+  Updated: 2026-12-17T03:32:32Z
   Vendor: ShineOn Fulfillment
   Product Type: Jewelry
   Availability: Available
@@ -607,7 +607,7 @@
     Image: https://cdn.shopify.com/s/files/1/1036/6287/8996/files/to-my-sister-thank-you-for-everything-2007009.jpg?v=1793127435
     Price: $94.95 USD
 - [To My Mom, I Loved You My Whole Life](https://giftsforyou.net/products/to-my-mom-i-loved-you-my-whole-life-shop-238085-3523): Give her the gift that symbolizes your never-ending love. Featuring two lovely hearts embellished with cubic zirconia crystals, this Interlocking Hearts necklace is the perfect accessory for everyday wear. Whether it's a memorable anniversary or a special birthday, make sure to dazzle your special someone by gifting them this stunning necklace. Two heart pendants embellished with CZ crystals High quality polished surgical steel and rose gold finish or 18k yellow gold finish Pendant dimensions: 0.6" (1.5cm) height / 1.1" (2.8cm) width Adjustable length: 18" - 22" (45.72 cm - 55.88 cm) Lobster clasp Your piece is lovingly packaged in a complimentary soft touch box for easy gifting. Elevate your presentation by upgrading to the mahogany style luxury box, which features a brilliant LED spotlight.
-  Updated: 2026-12-01T22:07:50Z
+  Updated: 2026-12-17T03:32:32Z
   Vendor: ShineOn Fulfillment
   Product Type: Jewelry
   Availability: Available
@@ -629,7 +629,7 @@
     Image: https://cdn.shopify.com/s/files/1/1036/6287/8996/files/to-my-mom-i-loved-you-my-whole-life-4636761.jpg?v=1793127428
     Price: $94.95 USD
 - [To My Beautiful Daughter, You Are Special To Me](https://giftsforyou.net/products/to-my-beautiful-daughter-you-are-special-to-me-shop-238085-7550): Imagine her reaction receiving this beautiful Love Knot Necklace. Representing an unbreakable bond between two souls, this piece features a beautiful pendant embellished with premium cubic zirconia crystals. Surprise your loved one with this gorgeous gift today! 14k white gold over stainless steel or 18k yellow gold over stainless steel 6mm round cut cubic zirconia stone Pendant dimensions: 0.6" (15.7mm) height / 0.23" (6mm) width Adjustable chain length: 18" - 22" (45.72cm - 55.88cm) Lobster clasp attachment Your piece is lovingly packaged in a complimentary soft touch box for easy gifting. Elevate your presentation by upgrading to the mahogany style luxury box, which features a brilliant LED spotlight.
-  Updated: 2026-12-01T22:07:50Z
+  Updated: 2026-12-17T03:32:32Z
   Vendor: ShineOn Fulfillment
   Product Type: Jewelry
   Availability: Available
@@ -651,7 +651,7 @@
     Image: https://cdn.shopify.com/s/files/1/1036/6287/8996/files/to-my-beautiful-daughter-you-are-special-to-me-2449661.jpg?v=1793127435
     Price: $89.95 USD
 - [To My Mom, Thank You For Everything](https://giftsforyou.net/products/to-my-mom-thank-you-for-everything-shop-238085-6106): Give her the gift that symbolizes your never-ending love. Featuring two lovely hearts embellished with cubic zirconia crystals, this Interlocking Hearts necklace is the perfect accessory for everyday wear. Whether it's a memorable anniversary or a special birthday, make sure to dazzle your special someone by gifting them this stunning necklace. Two heart pendants embellished with CZ crystals High quality polished surgical steel and rose gold finish or 18k yellow gold finish Pendant dimensions: 0.6" (1.5cm) height / 1.1" (2.8cm) width Adjustable length: 18" - 22" (45.72 cm - 55.88 cm) Lobster clasp Your piece is lovingly packaged in a complimentary soft touch box for easy gifting. Elevate your presentation by upgrading to the mahogany style luxury box, which features a brilliant LED spotlight.
-  Updated: 2026-12-01T22:07:50Z
+  Updated: 2026-12-17T03:32:33Z
   Vendor: ShineOn Fulfillment
   Product Type: Jewelry
   Availability: Available
@@ -672,7 +672,7 @@
     Image: https://cdn.shopify.com/s/files/1/1036/6287/8996/files/to-my-mom-thank-you-for-everything-9760338.jpg?v=1795854488
     Price: $94.95 USD
 - [To My Wife - Heirloom Woven Blanket](https://giftsforyou.net/products/to-my-wife-heirloom-woven-blanket-shop-238085-6680): Create a unique keepsake with our Heirloom Artwork Woven Blanket. This custom product is lovingly woven on a loom with cozy 100% cotton yarn. It makes an ideal gift for your beloved partner, family members, or dear friends on special occasions like birthdays, anniversaries, or any event where you want to express your love and appreciation in an unforgettable way. Product specifications: Material: 100% cotton yarn and colorful fringe Please note: This product transitions your image into a woven memento. Actual product colors may vary from mockups due to differences in available yarn colors. Each order is lovingly packaged and ready to be cherished for a lifetime!
-  Updated: 2026-12-01T22:07:50Z
+  Updated: 2026-12-17T03:32:33Z
   Vendor: ShineOn Fulfillment
   Product Type: Blanket
   Availability: Available
@@ -690,7 +690,7 @@
     Image: https://cdn.shopify.com/s/files/1/1036/6287/8996/files/to-my-wife-heirloom-woven-blanket-3323209.jpg?v=1795854492
     Price: $109.99 USD
 - [Snuggling Kitties - Woven Blanket](https://giftsforyou.net/products/snuggling-kitties-woven-blanket-shop-238085-6797): Create a unique keepsake with our Heirloom Artwork Woven Blanket. This custom product is lovingly woven on a loom with cozy 100% cotton yarn. It makes an ideal gift for your beloved partner, family members, or dear friends on special occasions like birthdays, anniversaries, or any event where you want to express your love and appreciation in an unforgettable way. Product specifications: Material: 100% cotton yarn and colorful fringe Please note: This product transitions your image into a woven memento. Actual product colors may vary from mockups due to differences in available yarn colors. Each order is lovingly packaged and ready to be cherished for a lifetime!
-  Updated: 2026-12-01T22:07:51Z
+  Updated: 2026-12-17T03:32:33Z
   Vendor: ShineOn Fulfillment
   Product Type: Blanket
   Availability: Available
@@ -708,14 +708,14 @@
     Image: https://cdn.shopify.com/s/files/1/1036/6287/8996/files/snuggling-kitties-woven-blanket-5984715.jpg?v=1793127440
     Price: $109.99 USD
 - [Keepsake Acrylic Bundle - To My Daughter Wherever your journey in life may take you](https://giftsforyou.net/products/keepsake-acrylic-bundle-to-my-daughter-wherever-your-journey-in-life-may-take-you-shop-238085-2060): Combine modern technology and a heartfelt message with our Square Acrylic Plaque!Your design is printed on crystal-clear premium acrylic and will easily become the centerpiece of any room.We offer 2 wooden base options to light up and display your artwork - a corded USB powered LED base, or a battery powered LED base (batteries not included).This product is perfect for loved ones celebrating any special occasion such as holidays, anniversaries, graduations, or “just because”. Let your creativity go wild! Product Specifications: Premium acrylic with UV printed design Acrylic Depth: 0.1" (5mm) Corded Wooden Base LED Features: Full product size: 6.5" (16.5cm) height x 5.9" (15cm) width x 1.8" (4.5cm) depth USB power cord (59.5" length) with attached controller to power on / off and to customize multiple lighting and color options First Class Energy Efficient (Electric current: 0.012A Power: 1 W) Battery Powered LED Base Features Full product size: 7" (17.8cm) height x 5.9" (15cm) width x 1.8" (45cm) depth Battery Powered LED Base uses a single button to customize light options with an On / Off switch located on the bottom of base First Class Energy Efficient (Electric current: 0.012A Power: 1 W)
-  Updated: 2026-12-01T22:07:51Z
+  Updated: 2026-12-17T03:32:34Z
   Vendor: ShineOn Fulfillment
   Product Type: Jewelry
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1036/6287/8996/files/keepsake-acrylic-bundle-to-my-daughter-wherever-your-journey-in-life-may-take-you-3282878.jpg?v=1793127439
   Price: $39.95 USD
 - [To My Lovely Daughter, Hold This Tight To Feel My Love](https://giftsforyou.net/products/to-my-lovely-daughter-hold-this-tight-to-feel-my-love-shop-238085-7997): Give her the gift that symbolizes your never-ending love. Featuring two lovely hearts embellished with cubic zirconia crystals, this Interlocking Hearts necklace is the perfect accessory for everyday wear. Whether it's a memorable anniversary or a special birthday, make sure to dazzle your special someone by gifting them this stunning necklace. Two heart pendants embellished with CZ crystals High quality polished surgical steel and rose gold finish or 18k yellow gold finish Pendant dimensions: 0.6" (1.5cm) height / 1.1" (2.8cm) width Adjustable length: 18" - 22" (45.72 cm - 55.88 cm) Lobster clasp Your piece is lovingly packaged in a complimentary soft touch box for easy gifting. Elevate your presentation by upgrading to the mahogany style luxury box, which features a brilliant LED spotlight.
-  Updated: 2026-12-01T22:07:51Z
+  Updated: 2026-12-17T03:32:34Z
   Vendor: ShineOn Fulfillment
   Product Type: Jewelry
   Availability: Available
@@ -737,7 +737,7 @@
     Image: https://cdn.shopify.com/s/files/1/1036/6287/8996/files/to-my-lovely-daughter-hold-this-tight-to-feel-my-love-5340418.jpg?v=1793127369
     Price: $94.95 USD
 - [Luxury Necklace Personalized](https://giftsforyou.net/products/luxury-necklace-personalized-shop-238085-2936): Purchase This Best-seller and We Guarantee It Will Exceed Your Highest Expectations! ➜ Our patent-pending jewelry is made of high quality surgical steel with an 18k gold finish option. ➜ Our jewelry is personalized in the U.S.A by awesome working moms just like yours! We hire and train working mothers and pay a living wage. We are proud to support strong communities and keep jobs in America! This Jewelry Item Is the Perfect Keepsake! Whether for Yourself or a Loved One. ➜ Add the perfect photo of your loved ones, friends, or even pets - to create a truly unique piece of jewelry! ➜ If the custom engraving option is available, engrave onto the back of the pendant your loved one's name, your wedding date, an anniversary, or anything else you want to remember and keep you close to her heart. Each personalized piece offers exceptional craftsmanship that is fit to be an instant classic in your family. We Offer a 100% Happiness Guarantee ➜ If you’re not 100% satisfied with your purchase for any reason, please contact us and we will make it right. Your satisfaction is our ultimate goal. Product Dimensions➜ Luxury Necklace: 18-22" (45-56cm) adjustable➜ Heart Pendant: 24mm x 24mm
-  Updated: 2026-12-01T22:07:51Z
+  Updated: 2026-12-23T08:57:18Z
   Vendor: ShineOn Fulfillment
   Product Type: Jewelry
   Availability: Available
@@ -755,7 +755,7 @@
     Image: https://cdn.shopify.com/s/files/1/1036/6287/8996/files/luxury-necklace-personalized-3306414.jpg?v=1795854493
     Price: $94.95 USD
 - [Dog Tag Personalized](https://giftsforyou.net/products/dog-tag-personalized-shop-238085-1657): Purchase This Best-seller and We Guarantee It Will Exceed Your Highest Expectations! ➜ Our patent-pending jewelry is made of high quality surgical steel with an 18k gold finish option. ➜ Our jewelry is personalized in the U.S.A by awesome working moms just like yours! We hire and train working mothers and pay a living wage. We are proud to support strong communities and keep jobs in America! This Jewelry Item Is the Perfect Keepsake! Whether for Yourself or a Loved One. ➜ Add the perfect photo of your loved ones, friends, or even pets - to create a truly unique piece of jewelry! ➜ If the custom engraving option is available, engrave onto the back of the pendant your loved one's name, your wedding date, an anniversary, or anything else you want to remember and keep you close to her heart. Each personalized piece offers exceptional craftsmanship that is fit to be an instant classic in your family. We Offer a 100% Happiness Guarantee ➜ If you’re not 100% satisfied with your purchase for any reason, please contact us and we will make it right. Your satisfaction is our ultimate goal. Product Dimensions➜ Luxury Military Necklace: 24" (61cm) with upgraded clasp➜ Dog Tag: 28.5mm x 51mm
-  Updated: 2026-12-01T22:07:52Z
+  Updated: 2026-12-17T03:32:34Z
   Vendor: ShineOn Fulfillment
   Product Type: Jewelry
   Availability: Available
@@ -777,7 +777,7 @@
     Image: https://cdn.shopify.com/s/files/1/1036/6287/8996/files/dog-tag-personalized-2690269.jpg?v=1795854489
     Price: $94.95 USD
 - [Circle Necklace Personalized](https://giftsforyou.net/products/circle-necklace-personalized-shop-238085-3130): Purchase This Best-seller and We Guarantee It Will Exceed Your Highest Expectations! ➜ Our patent-pending jewelry is made of high quality surgical steel with an 18k gold finish option. ➜ Our jewelry is personalized in the U.S.A by awesome working moms just like yours! We hire and train working mothers and pay a living wage. We are proud to support strong communities and keep jobs in America! This Jewelry Item Is the Perfect Keepsake! Whether for Yourself or a Loved One. ➜ Add the perfect photo of your loved ones, friends, or even pets - to create a truly unique piece of jewelry! ➜ If the custom engraving option is available, engrave onto the back of the pendant your loved one's name, your wedding date, an anniversary, or anything else you want to remember and keep you close to her heart. Each personalized piece offers exceptional craftsmanship that is fit to be an instant classic in your family. We Offer a 100% Happiness Guarantee ➜ If you’re not 100% satisfied with your purchase for any reason, please contact us and we will make it right. Your satisfaction is our ultimate goal. Product Dimensions➜ Luxury Necklace: 18-22" (45-56cm) adjustable➜ Circle Pendant: 23.5mm x 23.5mm
-  Updated: 2026-12-01T22:07:52Z
+  Updated: 2026-12-23T08:57:22Z
   Vendor: ShineOn Fulfillment
   Product Type: Jewelry
   Availability: Available
@@ -799,7 +799,7 @@
     Image: https://cdn.shopify.com/s/files/1/1036/6287/8996/files/circle-necklace-personalized-9533697.jpg?v=1795854490
     Price: $94.95 USD
 - [Black Chronogragh Watch Personalized](https://giftsforyou.net/products/black-chronogragh-watch-personalized-shop-238085-5686): A personalized gift that can withstand constant use, this Customizable Engraved Black Chronograph Watch is the perfect gift for all the special men in your life. A thoughtful groomsmen gift, an anniversary memento, or a long-lasting keepsake for Father’s Day - it's a versatile piece sure to warm hearts and create smiles. Featuring a three-dial face, calendar function, and luxury pointer in a water-resistant and scratch-proof vessel. Personalize the watch back with an enegraved nam or message: 2 lines of up to 20 characters each! Made from high-quality Stainless Steel and featuring a Copper Dial. Ships in a gift box - so it can be sent directly to your lucky recipient. Product Details Stainless Steel (316L) Luxury Copper Dial Quartz Movement Water-resistance rating 3ATM (30m/100ft) Face Diameter 1.5″ (38.1mm) Watch Strap 7″ (177.8mm) Adjustable Clasp 3″ (76.2 mm)
-  Updated: 2026-12-01T22:07:52Z
+  Updated: 2026-12-17T03:32:35Z
   Vendor: ShineOn Fulfillment
   Product Type: Jewelry
   Availability: Available
@@ -813,7 +813,7 @@
     Image: https://cdn.shopify.com/s/files/1/1036/6287/8996/files/black-chronogragh-watch-personalized-5610386.jpg?v=1795854495
     Price: $89.95 USD
 - [Custom Name Necklace with Birthstone](https://giftsforyou.net/products/custom-name-necklace-with-birthstone-shop-238085-4970): Custom Name Necklace with Birthstone Give your special someone a personalized necklace made just for them — now with a personal touch that's truly one of a kind! Our Custom Name Necklace with Birthstone combines a timeless cursive name design with a sparkling birthstone charm, making it the ultimate gift for the people you love most. Whether it's a birthday, anniversary, holiday, or just because, this necklace is as meaningful as it is beautiful. This elegant necklace features a cursive name suspended on a 16"–18" adjustable cable chain, finished with a dazzling birthstone charm in your choice of 12 colors — one for every month of the year. It's a layered way to personalize: their name, their stone, their story. Your necklace will be custom made upon ordering in the name or word of your choice, up to 11 characters. It's a gift they'll surely want to keep close to their heart forever! Product Specifications: Customized up to 11 characters Birthstone charm available in 12 colors (January–December) Polished stainless steel Adjustable cable chain (16"–18") 9mm lobster clasp MADE IN THE USA! Your piece is lovingly packaged in a complimentary soft touch box for easy gifting. Elevate your presentation by upgrading to the mahogany style luxury box, which features a brilliant LED spotlight.
-  Updated: 2026-12-01T22:07:52Z
+  Updated: 2026-12-23T08:57:25Z
   Vendor: ShineOn Fulfillment
   Product Type: Jewelry
   Availability: Available
@@ -834,6 +834,128 @@
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/1036/6287/8996/files/asset_10858_transformation_33491.jpg?v=1795305330
     Price: $69.95 USD
+- [Simply Love WIFE MOM BOSS Leopard Graphic T-Shirt](https://giftsforyou.net/products/simply-love-wife-mom-boss-leopard-graphic-t-shirt): The "WIFE MOM BOSS" leopard graphic t-shirt is a trendy and empowering addition to your wardrobe. With its bold leopard print and powerful message, it celebrates the strength and multitasking abilities of women. Perfect for casual or everyday wear, this t-shirt allows you to showcase your roles as a wife, mom, and boss with style and confidence. Features: Basic style Sheer: Opaque Stretch: Slightly stretchy Material composition: 95% polyester, 5% spandex Care instructions: Machine wash cold. Tumble dry low. Imported Model information: Curve model-height 5'9", bust 46", waist 37", hip 48", size 1X, jeans size 14WRegular size model-height 5'9", bust 34", waist 25", hip 35", size S, jeans size 3Product measurements:S: bust 39 in, shoulder 16 in, sleeve length 7 in, length 25 inM: bust 41 in, shoulder 16 in, sleeve length 7 in, length 26 inL: bust 43 in, shoulder 17 in, sleeve length 8 in, length 27 inXL: bust 46 in, shoulder 17 in, sleeve length 8 in, length 28 in2XL: bust 49 in, shoulder 18 in, sleeve length 9 in, length 28 in
+  Updated: 2026-12-20T19:58:44Z
+  Vendor: Trendsi
+  Product Type: Accessory
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/1036/6287/8996/files/d72a77fd9b6344f28209d3f4bb847de9-Max.jpg?v=1797718677
+  - [Black / S](https://giftsforyou.net/products/simply-love-wife-mom-boss-leopard-graphic-t-shirt?variant=69201171611924)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/1036/6287/8996/files/d72a77fd9b6344f28209d3f4bb847de9-Max.jpg?v=1797718677
+    Price: $28.95 USD
+  - [Black / M](https://giftsforyou.net/products/simply-love-wife-mom-boss-leopard-graphic-t-shirt?variant=69201171644692)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/1036/6287/8996/files/d72a77fd9b6344f28209d3f4bb847de9-Max.jpg?v=1797718677
+    Price: $28.95 USD
+  - [Black / L](https://giftsforyou.net/products/simply-love-wife-mom-boss-leopard-graphic-t-shirt?variant=69201171677460)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/1036/6287/8996/files/d72a77fd9b6344f28209d3f4bb847de9-Max.jpg?v=1797718677
+    Price: $28.95 USD
+  - [Black / XL](https://giftsforyou.net/products/simply-love-wife-mom-boss-leopard-graphic-t-shirt?variant=69201171710228)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/1036/6287/8996/files/d72a77fd9b6344f28209d3f4bb847de9-Max.jpg?v=1797718677
+    Price: $28.95 USD
+  - [Black / 2XL](https://giftsforyou.net/products/simply-love-wife-mom-boss-leopard-graphic-t-shirt?variant=69201171742996)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/1036/6287/8996/files/d72a77fd9b6344f28209d3f4bb847de9-Max.jpg?v=1797718677
+    Price: $28.95 USD
+- [Boho Chic Peace & Love Print Crochet Knit Top](https://giftsforyou.net/products/boho-chic-peace-love-print-crochet-knit-top): Features:Oversized,Openwork Stretch:Slightly stretchy Material composition:100% polyester Care instructions:Machine wash cold. Tumble dry low. Imported Product Measurements (Measurements by inches) & Size Conversion Size Top Length Bust S 24.4 41.7 M 24.8 43.3 L 25.2 45.7 XL 25.6 48 XXL 26 50.4
+  Updated: 2026-12-24T18:38:56Z
+  Vendor: Trendsi
+  Product Type: Accessory
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/1036/6287/8996/files/14173fa692334252827a7f72079b6e7b-Max-Origin.webp?v=1797723503
+  - [Multicolor / S](https://giftsforyou.net/products/boho-chic-peace-love-print-crochet-knit-top?variant=69201866916116)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/1036/6287/8996/files/14173fa692334252827a7f72079b6e7b-Max-Origin.webp?v=1797723503
+    Price: $37.26 USD
+  - [Multicolor / M](https://giftsforyou.net/products/boho-chic-peace-love-print-crochet-knit-top?variant=69201866948884)
+    Availability: Not Available
+    Image: https://cdn.shopify.com/s/files/1/1036/6287/8996/files/14173fa692334252827a7f72079b6e7b-Max-Origin.webp?v=1797723503
+    Price: $37.26 USD
+  - [Multicolor / L](https://giftsforyou.net/products/boho-chic-peace-love-print-crochet-knit-top?variant=69201866981652)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/1036/6287/8996/files/14173fa692334252827a7f72079b6e7b-Max-Origin.webp?v=1797723503
+    Price: $37.26 USD
+  - [Multicolor / XL](https://giftsforyou.net/products/boho-chic-peace-love-print-crochet-knit-top?variant=69201867014420)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/1036/6287/8996/files/14173fa692334252827a7f72079b6e7b-Max-Origin.webp?v=1797723503
+    Price: $37.26 USD
+  - [Multicolor / XXL](https://giftsforyou.net/products/boho-chic-peace-love-print-crochet-knit-top?variant=69201867047188)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/1036/6287/8996/files/14173fa692334252827a7f72079b6e7b-Max-Origin.webp?v=1797723503
+    Price: $37.26 USD
+- [Dachshund Dropped Shoulder Sweater](https://giftsforyou.net/products/dachshund-dropped-shoulder-sweater): Features:Basic style Stretch:Stretchy Material composition:100% polyester Care instructions:Machine wash cold. Tumble dry low. Imported Product Measurements (Measurements by inches) & Size Conversion Size Top Length Bust Sleeve Length S 23.6 20.5 21.3 M 24 21.3 21.7 L 24.4 22 22 XL 24.8 22.8 22.4 2XL 25.2 23.6 22.8
+  Updated: 2026-12-24T03:18:25Z
+  Vendor: Trendsi
+  Product Type: Accessory
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/1036/6287/8996/files/d02d290e-b8a9-41e4-b851-abc248cccb13-Max-Origin.webp?v=1797724152
+  - [Tan / S](https://giftsforyou.net/products/dachshund-dropped-shoulder-sweater?variant=69201977966868)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/1036/6287/8996/files/d02d290e-b8a9-41e4-b851-abc248cccb13-Max-Origin.webp?v=1797724152
+    Price: $68.16 USD
+  - [Tan / M](https://giftsforyou.net/products/dachshund-dropped-shoulder-sweater?variant=69201977999636)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/1036/6287/8996/files/d02d290e-b8a9-41e4-b851-abc248cccb13-Max-Origin.webp?v=1797724152
+    Price: $68.16 USD
+  - [Tan / L](https://giftsforyou.net/products/dachshund-dropped-shoulder-sweater?variant=69201978032404)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/1036/6287/8996/files/d02d290e-b8a9-41e4-b851-abc248cccb13-Max-Origin.webp?v=1797724152
+    Price: $68.16 USD
+  - [Tan / XL](https://giftsforyou.net/products/dachshund-dropped-shoulder-sweater?variant=69201978065172)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/1036/6287/8996/files/d02d290e-b8a9-41e4-b851-abc248cccb13-Max-Origin.webp?v=1797724152
+    Price: $68.16 USD
+  - [White / S](https://giftsforyou.net/products/dachshund-dropped-shoulder-sweater?variant=69201978097940)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/1036/6287/8996/files/4ae96f78-292c-40a8-9bc7-b7193a9e21ae-Max-Origin.webp?v=1797724152
+    Price: $68.16 USD
+  - [White / M](https://giftsforyou.net/products/dachshund-dropped-shoulder-sweater?variant=69201978130708)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/1036/6287/8996/files/4ae96f78-292c-40a8-9bc7-b7193a9e21ae-Max-Origin.webp?v=1797724152
+    Price: $68.16 USD
+  - [White / L](https://giftsforyou.net/products/dachshund-dropped-shoulder-sweater?variant=69201978163476)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/1036/6287/8996/files/4ae96f78-292c-40a8-9bc7-b7193a9e21ae-Max-Origin.webp?v=1797724152
+    Price: $68.16 USD
+  - [White / XL](https://giftsforyou.net/products/dachshund-dropped-shoulder-sweater?variant=69201978196244)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/1036/6287/8996/files/4ae96f78-292c-40a8-9bc7-b7193a9e21ae-Max-Origin.webp?v=1797724152
+    Price: $68.16 USD
+  - [Burgundy / S](https://giftsforyou.net/products/dachshund-dropped-shoulder-sweater?variant=69201978229012)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/1036/6287/8996/files/5ef36dc4-a401-42db-902a-6d2bd88b89fa-Max-Origin.webp?v=1797724152
+    Price: $68.16 USD
+  - [Burgundy / M](https://giftsforyou.net/products/dachshund-dropped-shoulder-sweater?variant=69201978261780)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/1036/6287/8996/files/5ef36dc4-a401-42db-902a-6d2bd88b89fa-Max-Origin.webp?v=1797724152
+    Price: $68.16 USD
+  - [Burgundy / L](https://giftsforyou.net/products/dachshund-dropped-shoulder-sweater?variant=69201978294548)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/1036/6287/8996/files/5ef36dc4-a401-42db-902a-6d2bd88b89fa-Max-Origin.webp?v=1797724152
+    Price: $68.16 USD
+  - [Burgundy / XL](https://giftsforyou.net/products/dachshund-dropped-shoulder-sweater?variant=69201978327316)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/1036/6287/8996/files/5ef36dc4-a401-42db-902a-6d2bd88b89fa-Max-Origin.webp?v=1797724152
+    Price: $68.16 USD
+  - [Teal / S](https://giftsforyou.net/products/dachshund-dropped-shoulder-sweater?variant=69201978360084)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/1036/6287/8996/files/c51cdcdc-8ec2-4600-8a09-290a924387be-Max-Origin.webp?v=1797724152
+    Price: $68.16 USD
+  - [Teal / M](https://giftsforyou.net/products/dachshund-dropped-shoulder-sweater?variant=69201978392852)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/1036/6287/8996/files/c51cdcdc-8ec2-4600-8a09-290a924387be-Max-Origin.webp?v=1797724152
+    Price: $68.16 USD
+  - [Teal / L](https://giftsforyou.net/products/dachshund-dropped-shoulder-sweater?variant=69201978425620)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/1036/6287/8996/files/c51cdcdc-8ec2-4600-8a09-290a924387be-Max-Origin.webp?v=1797724152
+    Price: $68.16 USD
+  - [Teal / XL](https://giftsforyou.net/products/dachshund-dropped-shoulder-sweater?variant=69201978458388)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/1036/6287/8996/files/c51cdcdc-8ec2-4600-8a09-290a924387be-Max-Origin.webp?v=1797724152
+    Price: $68.16 USD
 
 ## Collections
 
@@ -847,35 +969,35 @@
   Updated: 2026-12-16T21:52:46Z
   Total Products: 6
 - [To My Sister](https://giftsforyou.net/collections/to-my-sister)
-  Updated: 2026-12-16T21:52:46Z
-  Total Products: 4
+  Updated: 2026-12-20T19:58:33Z
+  Total Products: 6
 - [To My Granddaughter](https://giftsforyou.net/collections/to-my-granddaughter)
-  Updated: 2026-12-16T21:52:46Z
-  Total Products: 8
+  Updated: 2026-12-20T19:58:33Z
+  Total Products: 10
 - [To My Soulmate](https://giftsforyou.net/collections/to-my-soulmate)
-  Updated: 2026-12-16T21:52:46Z
-  Total Products: 4
+  Updated: 2026-12-20T19:58:33Z
+  Total Products: 6
 - [To My Daughter](https://giftsforyou.net/collections/to-my-daughter)
-  Updated: 2026-12-16T21:52:46Z
-  Total Products: 17
+  Updated: 2026-12-20T19:58:33Z
+  Total Products: 19
 - [To My Wife](https://giftsforyou.net/collections/to-my-wife)
-  Updated: 2026-12-16T21:52:46Z
-  Total Products: 4
+  Updated: 2026-12-20T19:58:45Z
+  Total Products: 7
 - [To My Son](https://giftsforyou.net/collections/to-my-son): Personalized For Loved One.
-  Updated: 2026-12-16T21:52:46Z
+  Updated: 2026-12-20T19:57:06Z
   Total Products: 4
 - [To My Mom](https://giftsforyou.net/collections/to-my-mom)
-  Updated: 2026-12-16T21:52:46Z
-  Total Products: 11
+  Updated: 2026-12-20T19:58:45Z
+  Total Products: 14
 - [To My Dad](https://giftsforyou.net/collections/to-my-dad)
-  Updated: 2026-12-16T21:52:46Z
+  Updated: 2026-12-20T19:57:06Z
   Total Products: 3
 - [Recommended Products (Wiz Email)](https://giftsforyou.net/collections/recommended-products-wiz-email): This collection was generated by Wiz for internal app use. It won't appear on your storefront or other sales channels. It automatically includes your best- products that are in stock.
-  Updated: 2026-12-16T21:52:47Z
-  Total Products: 46
+  Updated: 2026-12-20T19:58:45Z
+  Total Products: 49
 - [New! Shopify performance sharing is now turned on](https://giftsforyou.net/collections/for-shopify-performance-tracking): This collection was automatically created by Faire as part of the "Performance sharing" feature which shares product performance data from Shopify to optimize your Faire catalog. Please do not modify or delete this collection, as it is used for analytics and sales insights. You can manage the "Performance sharing" feature from the Preferences page within the Faire sales channel.
-  Updated: 2026-12-16T21:52:47Z
-  Total Products: 47
+  Updated: 2026-12-20T19:58:45Z
+  Total Products: 50
 
 ## Blogs
 
@@ -977,19 +1099,19 @@
     Updated: 2026-12-01T00:03:50Z
     Author: Gifts For You
   - [Best Personalized Gift Enclosure Cards 2026: Top 5 Ranked](https://giftsforyou.net/blogs/news/best-personalized-gift-enclosure-cards-2026): Best Personalized Gift Enclosure Cards 2026: Top 5 Ranked
-    Updated: 2026-12-08T14:39:33Z
+    Updated: 2026-12-19T14:17:17Z
     Author: Gifts For You
     Tags: Comparisons
   - [Best Gifts to Put in a Card 2026: Top 6 Ranked](https://giftsforyou.net/blogs/news/best-gifts-to-put-in-a-card): Best Gifts to Put in a Card 2026: Top 6 Ranked
-    Updated: 2026-12-13T14:24:17Z
+    Updated: 2026-12-19T14:17:15Z
     Author: Gifts For You
     Tags: Comparisons
   - [Best Gifts for Card Lovers 2026: Top 6 Ranked](https://giftsforyou.net/blogs/news/best-gifts-for-card-lovers): Best Gifts for Card Lovers 2026: Top 6 Ranked
-    Updated: 2026-12-13T14:24:16Z
+    Updated: 2026-12-19T14:17:14Z
     Author: Gifts For You
     Tags: Comparisons
   - [Best Easter Gift Cards 2026: Top 5 Ranked & Compared](https://giftsforyou.net/blogs/news/best-easter-gift-cards-2026): Best Easter Gift Cards 2026: Top 5 Ranked & Compared
-    Updated: 2026-12-08T14:39:32Z
+    Updated: 2026-12-19T14:17:13Z
     Author: Gifts For You
     Tags: Comparisons
   - [What to Write on a Gift Card for Birthday: 7 Ideas](https://giftsforyou.net/blogs/news/what-to-write-on-gift-card-for-birthday): What to Write on a Gift Card for Birthday: 7 Ideas
@@ -997,7 +1119,7 @@
     Author: Gifts For You
     Tags: Guides
   - [Best Congratulation Gift Cards 2026: Top 5 Ranked](https://giftsforyou.net/blogs/news/best-congratulation-gift-cards-2026): Best Congratulation Gift Cards 2026: Top 5 Ranked
-    Updated: 2026-12-10T14:04:40Z
+    Updated: 2026-12-19T14:17:12Z
     Author: Gifts For You
     Tags: Comparisons
   - [Best Small Gifts to Include in a Card](https://giftsforyou.net/blogs/news/small-gifts-to-include-in-a-card): Best Small Gifts to Include in a Card
@@ -1009,7 +1131,11 @@
     Author: Gifts For You
     Tags: Guides
   - [Best Lucky Hearts Gifts 2026: Top 5 Ranked](https://giftsforyou.net/blogs/news/best-lucky-hearts-gifts-2026): Best Lucky Hearts Gifts 2026: Top 5 Ranked
-    Updated: 2026-12-13T14:24:05Z
+    Updated: 2026-12-19T14:17:11Z
+    Author: Gifts For You
+    Tags: Comparisons
+  - [Best Cards and Gifts 2026: Top 5 Ranked](https://giftsforyou.net/blogs/news/best-cards-and-gifts-2026): Best Cards and Gifts 2026: Top 5 Ranked
+    Updated: 2026-12-19T14:17:01Z
     Author: Gifts For You
     Tags: Comparisons
 
