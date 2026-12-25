@@ -6,12 +6,12 @@
 - Timezone: America/Chicago
 - Created At: 2025-09-16T19:14:07Z
 - Contact Email: support@merchmadeeasy.com
-- Updated At: 2026-12-17T01:37:34.542Z
+- Updated At: 2026-12-25T01:01:48.727Z
 
 ## Products
 
 - [Photo Tee](https://sofiacamara.merchmadeeasy.com/products/photo-tee): Sofia Camara Photo Tee in white with front print only. 100% ring-spun heavyweight cotton Size Body Length (in) Chest Width (in) S 28 18 M 29 20 L 30 22 XL 31 24 2XL 33 26
-  Updated: 2026-12-16T17:13:12Z
+  Updated: 2026-12-24T02:06:14Z
   Vendor: Sofia Camara Official Store
   Product Type: Apparel
   Availability: Available
@@ -32,14 +32,14 @@
     Availability: Not Available
     Price: $35.00 USD
 - [It's Complicated Hat](https://sofiacamara.merchmadeeasy.com/products/logo-hat): Sofia Camara It's Complicated two tone Hat in white/black. Snapback closure / one size fits most
-  Updated: 2026-12-16T17:13:12Z
+  Updated: 2026-12-25T00:45:28Z
   Vendor: Sofia Camara Official Store
   Product Type: Accessories
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0780/6320/6644/files/SOFIACOMPLICATEDHAT.png?v=1759939839
   Price: $35.00 USD
 - [SC Hoodie](https://sofiacamara.merchmadeeasy.com/products/sc-hoodie): Sofia Camara Initials Hoodie in black with front and back print. 80/20 ring-spun cotton/polyester 3-end fleece with 100% cotton face yarns on solid color recycled polyester from plastic bottles Size Body Length (in) Chest Width (in) Sleeve Length (in) S 27 1/2 23 1/4 36 M 28 1/2 24 1/2 37 L 29 1/2 25 1/2 38 XL 30 1/2 26 3/4 39 2XL 32 28 40
-  Updated: 2026-12-16T17:13:13Z
+  Updated: 2026-12-24T02:06:17Z
   Vendor: Sofia Camara Official Store
   Product Type: Apparel
   Availability: Available
@@ -60,14 +60,14 @@
     Availability: Not Available
     Price: $70.00 USD
 - [The Healing Hearts Club Tote](https://sofiacamara.merchmadeeasy.com/products/the-healing-hearts-club-tote): The Healing Hearts Club Tote in natural with front and back print.
-  Updated: 2026-12-16T17:13:13Z
+  Updated: 2026-12-25T00:45:30Z
   Vendor: Sofia Camara Official Store
   Product Type: Accessories
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0780/6320/6644/files/SCTOTE-2.png?v=1761753420
   Price: $25.00 USD
 - [Healing Hearts Poster (SIGNED)](https://sofiacamara.merchmadeeasy.com/products/healing-hearts-poster-signed): Sofia Camara Healing Hearts Tour Poster! 11x17
-  Updated: 2026-12-16T17:13:13Z
+  Updated: 2026-12-25T00:45:29Z
   Vendor: Sofia Camara Official Store
   Product Type: Accessories
   Availability: Available
