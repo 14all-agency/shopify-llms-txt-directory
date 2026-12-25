@@ -6,7 +6,7 @@
 - Timezone: Asia/Kolkata
 - Created At: 2026-12-17T09:39:32Z
 - Contact Email: thesahibainternational1@gmail.com
-- Updated At: 2026-12-17T22:33:45.450Z
+- Updated At: 2026-12-25T00:15:54.019Z
 
 ## Products
 
@@ -18,7 +18,7 @@
   Image: https://cdn.shopify.com/s/files/1/0699/3956/0511/files/IMG_6496.webp?v=1797503300
   Price: ₹14,999.00 INR
 - [myTVS AP-92 SmartTrack 9-Inch Android Stereo 4GB/64GB | Autocrate](https://autocrate.in/products/mytvs-ap-92-smarttrack-9-inch-android-stereo-4gb-ram-64gb-storage-4g-gps-360-camera-kit-included): Shop the myTVS AP-92 SmartTrack 9-inch Android stereo with 4GB RAM, 64GB storage, 4G, GPS and included 360° camera kit. Confirm vehicle fitment.
-  Updated: 2026-12-17T22:13:07Z
+  Updated: 2026-12-17T22:52:05Z
   Vendor: AUTOCRATE
   Product Type: CAR STEREOS
   Availability: Available
@@ -101,7 +101,7 @@
   Image: https://cdn.shopify.com/s/files/1/0699/3956/0511/files/IMG_6019.jpg?v=1797506712
   Price: ₹1,399.00 INR
 - [UNPLUG UNP-0808EC 8-Inch Active Car Subwoofer | Sahiba Car](https://autocrate.in/products/unplug-unp-0808ec-8-inch-active-car-subwoofer-enclosure-365w-rms-3000w-peak-power): Buy the UNPLUG UNP-0808EC 8-inch active subwoofer enclosure with 365W RMS and 3000W peak power. Check dimensions, wiring and vehicle installation space.
-  Updated: 2026-12-17T20:53:34Z
+  Updated: 2026-12-17T23:34:01Z
   Vendor: UNPLUG
   Product Type: SUBWOOFERS
   Availability: Available
@@ -136,7 +136,7 @@
   Image: https://cdn.shopify.com/s/files/1/0699/3956/0511/files/photo-output_de2e491b-19cb-41fd-bbef-29d333db1710.jpg?v=1797506718
   Price: ₹5,999.00 INR
 - [Soundstream CS.650 + NEXA 450 Speaker Combo | Sahiba Car](https://autocrate.in/products/soundstream-6-5-inch-2-way-component-speaker-cs-650-nexa-450-coaxial-speaker-combo): Soundstream 6.5-inch component speakers for front doors with NEXA 450 coaxial speakers for rear. Check speaker depth and vehicle fitment.
-  Updated: 2026-12-17T19:29:09Z
+  Updated: 2026-12-17T23:34:07Z
   Vendor: SOUNDSTREAM
   Product Type: CAR SPEAKERS
   Availability: Available
@@ -150,7 +150,7 @@
   Image: https://cdn.shopify.com/s/files/1/0699/3956/0511/files/photo-output_d725394b-b558-49ac-8a37-61d26202f9fc.jpg?v=1797506721
   Price: ₹15,290.00 INR
 - [Nakamichi Fidela FDSK230A PRO DSP Amplifier | Sahiba Car](https://autocrate.in/products/nakamichi-fidela-fdsk230a-pro-8-channel-dsp-amplifier-70w-4-output-4ch-in-8ch-out): Nakamichi Fidela FDSK230A PRO DSP amplifier with 8-channel processing, 31-band EQ and optical input. Check channel configuration and system compatibility.
-  Updated: 2026-12-17T21:04:49Z
+  Updated: 2026-12-17T23:34:08Z
   Vendor: Nakamichi
   Product Type: CAR AMPLIFIERS
   Availability: Available
@@ -189,7 +189,7 @@
     Availability: Available
     Price: ₹2,999.00 INR
 - [Unplug UNP-BTW08 8-Inch Active Bass Tube | Sahiba Car](https://autocrate.in/products/unplug-unp-btw08-8-inch-active-bass-tube-300w-rms-built-in-mono-amplifier): Unplug UNP-BTW08 8-inch active bass tube with 300W RMS power handling and built-in mono amplifier. 1-year warranty; check vehicle fitment.
-  Updated: 2026-12-17T19:22:46Z
+  Updated: 2026-12-17T22:34:37Z
   Vendor: UNPLUG
   Product Type: SUBWOOFERS
   Availability: Available
@@ -269,7 +269,7 @@
     Availability: Available
     Price: ₹8,899.00 INR
 - [Pioneer TS-G1610S-2 G Series 6.5-Inch Dual Cone | Sahiba Car](https://autocrate.in/products/pioneer-ts-g1610s-2-g-series-6-5-inch-dual-cone-car-speakers-280w-max-power): Upgrade your in-car entertainment with the Pioneer TS-G1610S-2 G Series 6.5-Inch Dual Cone Car Speakers , engineered to… Shop online at Sahiba Car.
-  Updated: 2026-12-17T19:29:39Z
+  Updated: 2026-12-17T23:39:08Z
   Vendor: PIONEER
   Product Type: CAR SPEAKERS
   Availability: Available
@@ -346,7 +346,7 @@
   Image: https://cdn.shopify.com/s/files/1/0699/3956/0511/files/photo-output_ecc59d95-f6f5-4e59-82fb-aa7e71c471d8.jpg?v=1797506759
   Price: ₹8,399.00 INR
 - [Nakamichi NSH657HR + NSH-CS657HR 6.5 Inch Hi-Res | Sahiba Car](https://autocrate.in/products/nakamichi-nsh657hr-nsh-cs657hr-6-5-inch-hi-res-audio-speaker-combo-coaxial-component-speakers): Upgrade your car audio experience with the Nakamichi NSH657HR + NSH-CS657HR Hi-Res Audio Speaker Combo , a premium… Shop online at Sahiba Car.
-  Updated: 2026-12-17T20:54:21Z
+  Updated: 2026-12-17T22:35:01Z
   Vendor: Nakamichi
   Product Type: CAR SPEAKERS
   Availability: Available
@@ -482,7 +482,7 @@
     Availability: Available
     Price: ₹3,999.00 INR
 - [Unplug BBT 655 6.5-Inch Component Speakers – 80W | Sahiba Car](https://autocrate.in/products/unplug-bbt-655-6-5-inch-component-speakers-80w-rated-power-800w-max-glass-fibre-cone): Upgrade your car audio experience with the Unplug Components BBT 655 6.5-Inch Component Speakers , designed for music… Shop online at Sahiba Car.
-  Updated: 2026-12-17T21:22:11Z
+  Updated: 2026-12-17T23:39:44Z
   Vendor: UNPLUG
   Product Type: CAR SPEAKERS
   Availability: Available
@@ -503,7 +503,7 @@
   Image: https://cdn.shopify.com/s/files/1/0699/3956/0511/files/IMG_4003.jpg?v=1797506787
   Price: ₹2,999.00 INR
 - [Jazz android frame 9inches Android Frame](https://autocrate.in/products/jazz-android-frame-9-inches): Jazz android frame 9inches Android Frame. Check specifications, compatibility and installation details before ordering.
-  Updated: 2026-12-17T19:22:56Z
+  Updated: 2026-12-17T23:39:48Z
   Vendor: Sahiba Car
   Product Type: ANDROID FRAMES
   Availability: Available
@@ -517,7 +517,7 @@
   Image: https://cdn.shopify.com/s/files/1/0699/3956/0511/files/FA2CB843-EDAA-449E-A9FE-11289C1E0821.webp?v=1797506788
   Price: ₹11,299.00 INR
 - [Pioneer New Stereo DMH-AP6850 BT 9 inch Wireless Car Stereo](https://autocrate.in/products/pioneer-dmh-ap6850bt-9-inch-touchscreen-car-stereo-with-wireless-apple-carplay-android-auto): Pioneer DMH-AP6850BT is a 9-inch car stereo with 1024 x 600 touchscreen, wireless Apple CarPlay, Android Auto and 3 x 4V pre-outs. This model has wireless…
-  Updated: 2026-12-17T20:54:59Z
+  Updated: 2026-12-17T22:35:25Z
   Vendor: PIONEER
   Product Type: CAR STEREOS
   Availability: Available
@@ -538,14 +538,14 @@
   Image: https://cdn.shopify.com/s/files/1/0699/3956/0511/files/D21E8F08-0A58-4AD5-98E8-196735F7CDA6.jpg?v=1797506792
   Price: ₹1,150.00 INR
 - [Recoil RLS10 10-Inch 150W RMS Subwoofer | Sahiba Car](https://autocrate.in/products/recoil-rls10-10-inch-ultra-thin-active-under-seat-car-subwoofer-150w-rms-class-d-amplifier-with-bass-remote): Recoil RLS10 is a 10-inch active under-seat subwoofer with 150W RMS Class D amp, RCA and high-level inputs, plus bass remote. Learn more today.
-  Updated: 2026-12-17T19:24:02Z
+  Updated: 2026-12-17T23:39:53Z
   Vendor: Recoil
   Product Type: CAR AMPLIFIERS
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0699/3956/0511/files/IMG_3345.jpg?v=1797506793
   Price: ₹15,999.00 INR
 - [Recoil P610-PRO 10-Channel DSP Amplifier | Sahiba Car](https://autocrate.in/products/recoil-p610-pro-10-channel-dsp-amplifier-with-bluetooth-6-inputs-10-rca-outputs-4-channel-built-in-amplifier): Recoil P610-PRO DSP amplifier with 10 RCA outputs 6 RCA inputs Bluetooth and 4 x 40W RMS at 4 ohms. Built for flexible car audio tuning. Learn more today.
-  Updated: 2026-12-17T21:36:43Z
+  Updated: 2026-12-17T22:35:27Z
   Vendor: Recoil
   Product Type: CAR AMPLIFIERS
   Availability: Available
@@ -587,7 +587,7 @@
   Image: https://cdn.shopify.com/s/files/1/0699/3956/0511/files/IMG_3303.jpg?v=1797506799
   Price: ₹4,299.00 INR
 - [Recoil REM65 Echo Series - 6.5-Inch Component Speakers](https://autocrate.in/products/recoil-rem65-echo-series-6-5-inch-component-speakers-200w-peak-100w-rms): Recoil REM65 Echo Series 6.5-inch 2-way component speakers feature a polypropylene woofer, butyl rubber surround, silk dome tweeter, and triple-level adjustment.
-  Updated: 2026-12-17T21:36:52Z
+  Updated: 2026-12-17T23:40:01Z
   Vendor: Recoil
   Product Type: CAR SPEAKERS
   Availability: Available
@@ -615,7 +615,7 @@
   Image: https://cdn.shopify.com/s/files/1/0699/3956/0511/files/photo-output_50304a99-255b-4779-9afc-d190c9e35669.jpg?v=1797506803
   Price: ₹4,999.00 INR
 - [Fronx Steering Wheel With Paddle Shifters | Sahiba Car](https://autocrate.in/products/maruti-suzuki-fronx-middle-variant-steering-wheel-with-paddle-shifters-multi-function-audio-cruise-control): Maruti Suzuki Fronx steering wheel with audio, phone, voice, cruise controls and + / - paddle shifters. Check wiring compatibility. Learn more today.
-  Updated: 2026-12-17T20:55:11Z
+  Updated: 2026-12-17T22:37:12Z
   Vendor: OEM PARTS
   Product Type: CAR OEM PARTS
   Availability: Available
@@ -741,7 +741,7 @@
   Image: https://cdn.shopify.com/s/files/1/0699/3956/0511/files/photo-output_4ddb184e-43fd-4ff2-975c-3304ebe7a39e.jpg?v=1797506845
   Price: ₹30,399.00 INR
 - [PHILIPS TAC9200 BR 9 Inch Android Car Stereo | 4GB Android C](https://autocrate.in/products/philips-tac9200-br-9-inch-android-car-stereo-4gb-64gb-32-band-dsp-360-camera-dvr): PHILIPS TAC9200 BR 9 Inch Android Car Stereo | 4GB Android Car Stereo. Check specifications and compatibility before ordering.
-  Updated: 2026-12-17T20:11:37Z
+  Updated: 2026-12-17T23:40:42Z
   Vendor: PHILIPS
   Product Type: CAR STEREOS
   Availability: Available
@@ -755,7 +755,7 @@
   Image: https://cdn.shopify.com/s/files/1/0699/3956/0511/files/photo-output_fb852998-5550-4263-86c9-b1f7ce9f8a0b.jpg?v=1797506847
   Price: ₹22,299.00 INR
 - [9 Inch Android Car Stereo 32GB | PHILIPS](https://autocrate.in/products/philips-tac9200-9-inch-android-stereo-wireless-carplay-android-auto-2gb-ram-32gb-storage): Upgrade your car with a PHILIPS 9-inch Android stereo offering wireless Apple CarPlay, Android Auto, Bluetooth 5.0, HD display, and 1080P camera support.
-  Updated: 2026-12-17T20:44:36Z
+  Updated: 2026-12-17T23:40:46Z
   Vendor: PHILIPS
   Product Type: CAR STEREOS
   Availability: Available
@@ -774,7 +774,7 @@
     Availability: Available
     Price: ₹1,349.00 INR
 - [Usb to C cable - Fast Charging Support Car Accessory](https://autocrate.in/products/usb-to-c-cable-fast-charging-support): Usb to C cable - Fast Charging Support Car Accessory. Check specifications, compatibility and installation details before ordering.
-  Updated: 2026-12-17T19:23:09Z
+  Updated: 2026-12-17T22:37:48Z
   Vendor: Sahiba Car
   Product Type: CAR CHARGING ACCESSORIES
   Availability: Available
@@ -844,7 +844,7 @@
   Image: https://cdn.shopify.com/s/files/1/0699/3956/0511/files/photo-output_19a19447-fe8f-4185-8d50-25faab22c4c5.jpg?v=1797506861
   Price: ₹16,999.00 INR
 - [myTVS AP-92 Z-Series 9 Inch Android Car Stereo | Android Car](https://autocrate.in/products/mytvs-ap-92-z-series-9-inch-android-car-stereo-2gb-ram-64gb-rom-wireless-carplay-android-auto): Upgrade your car with the myTVS AP-92 Z-Series 9-inch Android stereo featuring IPS HD touchscreen, 2GB RAM, 64GB storage, wireless Apple CarPlay, Android…
-  Updated: 2026-12-17T19:23:13Z
+  Updated: 2026-12-17T23:41:00Z
   Vendor: myTVS
   Product Type: CAR STEREOS
   Availability: Available
@@ -879,7 +879,7 @@
   Image: https://cdn.shopify.com/s/files/1/0699/3956/0511/files/photo-output_b6808089-df1d-4fc7-b34d-592aade5fb05.jpg?v=1797506867
   Price: ₹15,499.00 INR
 - [Infinity Reference 3004A 4-Channel Car Amplifier | 400W RMS](https://autocrate.in/products/infinity-reference-3004a-4-channel-amplifier-400w-rms-2-ohm-stable-high-level-input): Power your car audio with the Infinity Reference 3004A: 2-ohm stable, factory stereo-ready high-level inputs, adjustable filters and built-in protection.
-  Updated: 2026-12-17T19:23:14Z
+  Updated: 2026-12-17T23:41:04Z
   Vendor: INFINITY
   Product Type: CAR AMPLIFIERS
   Availability: Available
@@ -977,7 +977,7 @@
   Image: https://cdn.shopify.com/s/files/1/0699/3956/0511/files/IMG_9980_1e4059a6-ce4f-45fc-8218-87c488884768.jpg?v=1797506885
   Price: ₹4,299.00 INR
 - [Rear AC Vent Kit With Duct Pipes Fronx | Sahiba Car](https://autocrate.in/products/maruti-suzuki-fronx-original-rear-ac-vent-activation-kit-with-ac-duct-pipes): Buy Maruti Suzuki Fronx Original Rear AC Vent Activation Kit with Ac Duct pipes online at Sahiba Car. Genuine products, competitive prices, fast shipping a
-  Updated: 2026-12-17T19:23:22Z
+  Updated: 2026-12-17T22:39:04Z
   Vendor: OEM PARTS
   Product Type: CAR OEM PARTS
   Availability: Available
@@ -1061,7 +1061,7 @@
   Image: https://cdn.shopify.com/s/files/1/0699/3956/0511/files/2238EE17-AF8A-49E4-9C40-118CF8F56171.jpg?v=1797506898
   Price: ₹899.00 INR
 - [Old creta Frame and coupler 9 Inch Android Dashboard Frame](https://autocrate.in/products/old-creta-frame-and-coupler-9-inch): Old creta Frame and coupler 9 Inch Android Dashboard Frame, featuring precise dashboard fit. See specifications and compatibility details before ordering.
-  Updated: 2026-12-17T19:23:25Z
+  Updated: 2026-12-17T23:41:32Z
   Vendor: Sahiba Car
   Product Type: ANDROID FRAMES
   Availability: Available
@@ -1211,7 +1211,7 @@
   Image: https://cdn.shopify.com/s/files/1/0699/3956/0511/files/21110130-ECF7-4F18-8E5E-84CE2785433A.jpg?v=1797506924
   Price: ₹8,799.00 INR
 - [GLIDER Mg Windsor Android Box to play Android Car Smart Box](https://autocrate.in/products/mg-windsor-android-box-to-play-videos-in-oem-screen-glider-ai-box-4-64gb-octacore): Mg Windsor Android Box to play videos in OEM screen Glider Ai Box 4/64GB Octa-Core. See specifications and compatibility details before ordering.
-  Updated: 2026-12-17T19:23:30Z
+  Updated: 2026-12-17T22:39:34Z
   Vendor: GLIDER
   Product Type: CAR ANDROID BOX
   Availability: Available
@@ -1225,7 +1225,7 @@
   Image: https://cdn.shopify.com/s/files/1/0699/3956/0511/files/18A65C27-9041-4650-84F1-8511EC87A323.jpg?v=1797506926
   Price: ₹4,599.00 INR
 - [Glanza Armrest Genuine OEM Console | MSGA OEM Armrest](https://autocrate.in/products/glanza-armrest-genuine-oem-console-msga-orignal-part-2022-onwards): Glanza Armrest Genuine OEM Console | MSGA Original part 2022 Onwards. Check specifications, compatibility and installation details before ordering.
-  Updated: 2026-12-17T19:23:30Z
+  Updated: 2026-12-17T22:39:36Z
   Vendor: Sahiba Car
   Product Type: CAR OEM PARTS
   Availability: Available
@@ -1488,7 +1488,7 @@
   Image: https://cdn.shopify.com/s/files/1/0699/3956/0511/files/24B92CEA-2CC0-41F7-A778-C9C8B001EBDC.jpg?v=1797506965
   Price: ₹4,499.00 INR
 - [Innova Hycross OEM-Quality ABS Wheel Arch Cladding](https://autocrate.in/products/innova-hycross-oem-quality-wheel-arch-cladding-abs-material-for-proper-finish): Give your Innova Hycross a factory-style finish with durable ABS wheel arch cladding, shaped to complement the arches and help protect against road debris.
-  Updated: 2026-12-17T19:23:38Z
+  Updated: 2026-12-17T22:41:47Z
   Vendor: Sahiba Car
   Product Type: CAR PROTECTION
   Availability: Available
@@ -1940,7 +1940,7 @@
   Image: https://cdn.shopify.com/s/files/1/0699/3956/0511/files/E357E513-9A0E-41CC-9735-C5E3A745F81C_3d5c11b2-5ba4-48e7-911c-46690bd1f8de.jpg?v=1797507061
   Price: ₹14,990.00 INR
 - [Clarion GL700 Android Car Stereo | 9 Inch IPS Display](https://autocrate.in/products/clarion-gl-700-android-stereo-with-carplay-android-auto): Clarion GL700 Android Car Stereo | 9 Inch IPS Display | Wireless Apple CarPlay & Android Auto | 4GB/64GB & 6GB/128GB. Check specifications and compatibility...
-  Updated: 2026-12-17T19:23:53Z
+  Updated: 2026-12-17T22:42:57Z
   Vendor: CLARION
   Product Type: CAR STEREOS
   Availability: Available
@@ -3265,7 +3265,7 @@
 ## Policies
 
 - [Privacy Policy](https://autocrate.in/policies/privacy-policy)
-  Updated: 2026-12-17T09:39:36Z
+  Updated: 2026-12-23T12:39:47Z
 - [Shipping Policy](https://autocrate.in/policies/shipping-policy)
   Updated: 2026-12-17T19:32:30Z
 - [Refund Policy](https://autocrate.in/policies/refund-policy)
