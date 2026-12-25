@@ -6,7 +6,7 @@
 - Timezone: America/Chicago
 - Created At: 2018-01-16T03:31:48Z
 - Contact Email: help@tcou.online
-- Updated At: 2026-12-18T00:21:45.869Z
+- Updated At: 2026-12-25T00:26:25.085Z
 
 ## Products
 
@@ -163,7 +163,7 @@
     Image: https://cdn.shopify.com/s/files/1/2779/2954/products/TCOU-hearttogetherhands.png?v=1680232303
     Price: $100.00 USD
 - [Footwear - SLIPPERS--Heart Open Toe Flats Slippers](https://tcou.net/products/heart-open-toe-flats-slippers): Fit: True to size, order usual size. Heel height: Flats Material: PU Leather, Fluff, Rubber Imported Product Measurements (Measurements by inches) & Size Conversion Size Foot length 36-37(US5-6) 9.1 38-39(US7-8) 9.4 40-41(US9-10) 9.8 42-43(US10.5-11) 10.2
-  Updated: 2026-12-17T00:16:39Z
+  Updated: 2026-12-19T15:06:40Z
   Vendor: Trendsi
   Product Type: SLIPPERS
   Availability: Available
@@ -413,7 +413,7 @@
     Image: https://cdn.shopify.com/s/files/1/2779/2954/files/fc84a7ff-b9f1-4d3b-aa81-1c2666d4bb2a-Max-Origin.webp?v=1769272010
     Price: $18.00 USD
 - [Headgear - Baseball Cap--Embroidered Heart Washed Cotton](https://tcou.net/products/embroidered-heart-washed-cotton-baseball-cap): Pieces: 1-piece Material: Wash cotton Imported Product measurements: Brim 2.95 inBrim width 6.3 inHeight 5.5 inCircumference 22.04 in - 23.62 in (adjustable)
-  Updated: 2026-12-17T00:16:41Z
+  Updated: 2026-12-21T20:37:36Z
   Vendor: Trendsi
   Product Type: HAT
   Availability: Available
@@ -484,7 +484,7 @@
   Image: https://cdn.shopify.com/s/files/1/2779/2954/files/530895ed-9f32-44f6-a786-65166da34815-Max-Origin.webp?v=1769276111
   Price: $16.25 USD
 - [Heart Checkerboard Pattern Round Neck Sweater](https://tcou.net/products/heart-checkerboard-pattern-round-neck-sweater): Features: Basic style Stretch: Slightly stretchy Material composition:100% acrylic Care instructions: Machine wash cold. Tumble dry low. Imported Product Measurements (Measurements by inches) & Size Conversion Size Top Length Bust S 22.8 41.3 M 23.2 42.9 L 23.6 45.3
-  Updated: 2026-12-17T00:16:42Z
+  Updated: 2026-12-23T22:11:46Z
   Vendor: Trendsi
   Product Type: SWEATER
   Availability: Available
@@ -574,7 +574,7 @@
     Image: https://cdn.shopify.com/s/files/1/2779/2954/files/60b167c3e38b4c81bcbae09a795b75f8-Max.jpg?v=1769277337
     Price: $25.25 USD
 - [Printed Open Front Cover-Up](https://tcou.net/products/printed-open-front-cover-up): Features: Basic style Sheer: Opaque Stretch: No stretch Material composition: 100% polyester Care instructions: Machine wash cold. Tumble dry low. Imported Product Measurements (Measurements by inches) & Size Conversion Size Bust Top Length One Size 46.5 34.6
-  Updated: 2026-12-17T00:16:43Z
+  Updated: 2026-12-23T22:11:47Z
   Vendor: Trendsi
   Product Type: cover-up
   Availability: Available
@@ -595,14 +595,14 @@
   Image: https://cdn.shopify.com/s/files/1/2779/2954/files/d72f487c-8c88-445f-a3d9-edf2f9e24c50-Max-Origin.webp?v=1769281472
   Price: $33.50 USD
 - [Handbag--Crochet Hobo Handbag](https://tcou.net/products/crochet-hobo-handbag): Bag size: Medium Material: Polyester fiber Imported Product Measurements (Measurements by inches) & Size Conversion Size Actual Length ONESIZE 14.2
-  Updated: 2026-12-17T00:16:43Z
+  Updated: 2026-12-23T22:11:49Z
   Vendor: Trendsi
   Product Type: HANDBAG
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/2779/2954/files/62b97234bdff4d95a3dba6edde8e6b84-Max-Origin.webp?v=1769281971
   Price: $32.45 USD
 - [Heart Pattern Warm Scarf](https://tcou.net/products/heart-pattern-warm-scarf): Pieces:1-piece Material:Polyester Imported Product Measurements (Measurements by inches) & Size Conversion Size Actual Length One Size 72.8
-  Updated: 2026-12-17T00:16:44Z
+  Updated: 2026-12-23T22:11:50Z
   Vendor: Trendsi
   Product Type: scarf
   Availability: Available
@@ -620,7 +620,7 @@
     Image: https://cdn.shopify.com/s/files/1/2779/2954/files/325e6a2a9c28491ba3674543737acfc6-Max-Origin.webp?v=1769282759
     Price: $21.45 USD
 - [Handbag--Heart Pattern -- Knitted Handbag](https://tcou.net/products/heart-pattern-knitted-handbag): Bag size: Medium Material: Polyester Imported Product Measurements (Measurements by inches) & Size Conversion Size Actual Length One Size 16.5
-  Updated: 2026-12-17T00:16:44Z
+  Updated: 2026-12-23T22:11:51Z
   Vendor: Trendsi
   Product Type: bag
   Availability: Available
@@ -1078,7 +1078,7 @@
     Image: https://cdn.shopify.com/s/files/1/2779/2954/files/1631703924_Magicdustmint.png?v=1769778785
     Price: $30.99 USD
 - [T-shirt -- Low Key Boujee T-Shirt](https://tcou.net/products/low-key-boujee-t-shirt): "Unleash the allure of this USA-made digitally printed tee, crafted from 100% soft ring-spun cotton. Experience the comfort and uniqueness as you embrace the adorability of this Low Key Boujee T-Shirt."
-  Updated: 2026-12-17T00:16:47Z
+  Updated: 2026-12-23T10:10:11Z
   Vendor: MerchMallow
   Product Type: T-SHIRT
   Availability: Available
@@ -1308,7 +1308,7 @@
     Image: https://cdn.shopify.com/s/files/1/2779/2954/files/97863f67-49bd-4495-bf56-c01e962dd4c8-Max.webp?v=1770225761
     Price: $17.55 USD
 - [Sweater -- Fuzzy Heart Shape, Button-Up Cardigan](https://tcou.net/products/fuzzy-heart-shape-button-up-cardigan): Features: Buttoned Stretch: Slightly stretchy Material composition:100% polyester Care instructions: Machine wash cold. Tumble dry low. Imported Product Measurements (Measurements by inches) & Size Conversion Size Top Length Bust Sleeve Length One Size 17.3 32.3 22.4
-  Updated: 2026-12-17T00:16:48Z
+  Updated: 2026-12-23T22:11:52Z
   Vendor: Trendsi
   Product Type: SWEATER
   Availability: Available
@@ -1334,7 +1334,7 @@
     Image: https://cdn.shopify.com/s/files/1/2779/2954/files/c4002f41c00640fc9758c4a9130ae80f-Max-Origin.webp?v=1770225861
     Price: $33.00 USD
 - [Sweater - Big Sleeve Sweater, red heart contrast Trim and Round Neck](https://tcou.net/products/contrast-trim-round-neck-sweater): Features: Basic style Stretch: Slightly stretchy Material composition:100% acrylic Care instructions: Machine wash cold. Tumble dry low. Imported Product Measurements (Measurements by inches) & Size Conversion Size Top Length Shoulder Bust Sleeve Length S 20.9 23.6 42.5 17.3 M 21.3 24 44.1 17.7 L 21.7 24.6 46.5 18.1
-  Updated: 2026-12-17T00:16:48Z
+  Updated: 2026-12-23T22:11:53Z
   Vendor: Trendsi
   Product Type: SWEATER
   Availability: Available
@@ -1352,7 +1352,7 @@
     Image: https://cdn.shopify.com/s/files/1/2779/2954/files/48750c5f998a4cd6bff670291d9e8f6c-Max-Origin.webp?v=1770225952
     Price: $45.00 USD
 - [Heart Pattern, Button-Up Cardigan](https://tcou.net/products/heart-pattern-button-up-cardigan): Features: Buttoned Stretch: Slightly stretchy Material composition:100% acrylic Care instructions: Machine wash cold. Tumble dry low. Imported Product Measurements (Measurements by inches) & Size Conversion Size Top Length Bust Sleeve Length S 20.5 42.5 20.5 M 21.1 44.1 20.9 L 21.7 45.7 21.3 XL 22.2 48 21.7
-  Updated: 2026-12-17T00:16:49Z
+  Updated: 2026-12-23T22:11:54Z
   Vendor: Trendsi
   Product Type: SWEATER
   Availability: Available
@@ -1390,7 +1390,7 @@
     Image: https://cdn.shopify.com/s/files/1/2779/2954/files/05023cd7-6203-4e1f-8687-4b3913152a17-Max-Origin.webp?v=1770226023
     Price: $49.50 USD
 - [Heart--Long Sleeve Sweater-- Scoop Neck](https://tcou.net/products/heart-scoop-neck-long-sleeve-sweater): Features: Basic style Stretch: Moderate stretch Material composition: 100% acrylic Care instructions: Machine wash cold. Tumble dry low. Imported Product Measurements (Measurements by inches) & Size Conversion Size US Top Length Bust Sleeve Length S 4 26.8 42.5 27.6 M 6/8 27.2 44.1 28 L 10/12 27.6 45.7 28.3 XL 14 28 48 28.7
-  Updated: 2026-12-17T00:16:49Z
+  Updated: 2026-12-23T22:11:54Z
   Vendor: Trendsi
   Product Type: SWEATER
   Availability: Available
@@ -1476,14 +1476,14 @@
     Image: https://cdn.shopify.com/s/files/1/2779/2954/files/c3d069d6-8530-490c-b42d-43487bcce828-Max.webp?v=1770226337
     Price: $40.25 USD
 - [Heart Drop Earrings -- Acrylic](https://tcou.net/products/acrylic-heart-drop-earrings): Pieces:1-pair Material: Alloy, Acrylic Care instructions: Avoid wearing during exercise, as sweat will react with the jewelry to produce silver chloride and copper sulfide, which causes the jewelry to deteriorate and corrode over time. Imported Product Measurements (Measurements by inches) & Size Conversion Size Actual Length onesize 3.1
-  Updated: 2026-12-17T00:16:50Z
+  Updated: 2026-12-23T22:11:56Z
   Vendor: Trendsi
   Product Type: earrings
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/2779/2954/files/4acc002b-1a36-4743-8404-8d736cbc17a8-Max-Origin.webp?v=1770226456
   Price: $11.25 USD
 - [Ring - Heart-Shaped Ring -- 18K Gold-Plated](https://tcou.net/products/18k-gold-plated-heart-shaped-ring): Pieces:1-piece Material:18K Gold-Plated, Zircon Care instructions: Avoid wearing during exercise, as sweat will react with the jewelry to produce silver chloride and copper sulfide, which causes the jewelry to deteriorate and corrode over time. Imported Product Measurements (Measurements by inches) & Size Conversion Size Actual Width One Size 0.7
-  Updated: 2026-12-17T00:16:50Z
+  Updated: 2026-12-23T22:11:56Z
   Vendor: Trendsi
   Product Type: ring
   Availability: Available
@@ -1504,7 +1504,7 @@
     Image: https://cdn.shopify.com/s/files/1/2779/2954/files/e429e0ce-4a18-428b-93ac-64ba3d5c66eb-Max.webp?v=1770226770
     Price: $12.85 USD
 - [Vest -- Dressy Vest-- Plaid V-Neck Vest Coat](https://tcou.net/products/plaid-v-neck-vest-coat): Features: Buttoned Thickness: Normal Body: Not lined Material composition: 95% polyester, 5% spandex Care instructions: Machine wash cold. Tumble dry low. Imported Product Measurements (Measurements by inches) & Size Conversion Size US Bust Top Length S 4 37 31.1 M 6/8 38.6 31.5 L 10/12 40.9 31.9 XL 14 43.3 32.3
-  Updated: 2026-12-17T00:16:51Z
+  Updated: 2026-12-23T22:11:56Z
   Vendor: Trendsi
   Product Type: vest
   Availability: Available
@@ -2222,60 +2222,6 @@
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/2779/2954/files/89f4bd60-7fa1-42af-9fae-83249dde7213-Max-Origin.webp?v=1773606199
     Price: $33.22 USD
-- [Pajamas- Onesies, Fuzzy Heart Zip Up Hooded Lounge Jumpsuit](https://tcou.net/products/fuzzy-heart-zip-up-hooded-lounge-jumpsuit): Features: Basic style Sheer: Opaque Stretch: No stretch Material composition: 100% polyester Care instructions: Machine wash cold. Tumble dry low. Imported Product measurements:S:Bust 40.16 in, Shoulder 15.55 in, Top Length 58.27 inM:Bust 41.73 in, Shoulder 15.94 in, Top Length 59.06 inL:Bust 44.09 in, Shoulder 16.34 in, Top Length 59.84 inXL:Bust 46.46 in, Shoulder 16.73 in, Top Length 60.63 in
-  Updated: 2026-12-17T15:39:22Z
-  Vendor: Trendsi
-  Product Type: PAJAMAS-LOUNGE SET
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/2779/2954/files/78bbc043-cc08-4894-9dfe-d080246e54f9-Max.webp?v=1773607602
-  - [Deep Red / S](https://tcou.net/products/fuzzy-heart-zip-up-hooded-lounge-jumpsuit?variant=42615232168023)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/2779/2954/files/78bbc043-cc08-4894-9dfe-d080246e54f9-Max.webp?v=1773607602
-    Price: $42.25 USD
-  - [Deep Red / M](https://tcou.net/products/fuzzy-heart-zip-up-hooded-lounge-jumpsuit?variant=42615232200791)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/2779/2954/files/78bbc043-cc08-4894-9dfe-d080246e54f9-Max.webp?v=1773607602
-    Price: $42.25 USD
-  - [Deep Red / L](https://tcou.net/products/fuzzy-heart-zip-up-hooded-lounge-jumpsuit?variant=42615232233559)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/2779/2954/files/78bbc043-cc08-4894-9dfe-d080246e54f9-Max.webp?v=1773607602
-    Price: $42.25 USD
-  - [Deep Red / XL](https://tcou.net/products/fuzzy-heart-zip-up-hooded-lounge-jumpsuit?variant=42615232266327)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/2779/2954/files/78bbc043-cc08-4894-9dfe-d080246e54f9-Max.webp?v=1773607602
-    Price: $42.25 USD
-  - [Black / S](https://tcou.net/products/fuzzy-heart-zip-up-hooded-lounge-jumpsuit?variant=42615232299095)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/2779/2954/files/a6253197-4891-460f-af72-f9a40c5e85be-Max.webp?v=1773607603
-    Price: $42.25 USD
-  - [Black / M](https://tcou.net/products/fuzzy-heart-zip-up-hooded-lounge-jumpsuit?variant=42615232331863)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/2779/2954/files/a6253197-4891-460f-af72-f9a40c5e85be-Max.webp?v=1773607603
-    Price: $42.25 USD
-  - [Black / L](https://tcou.net/products/fuzzy-heart-zip-up-hooded-lounge-jumpsuit?variant=42615232364631)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/2779/2954/files/a6253197-4891-460f-af72-f9a40c5e85be-Max.webp?v=1773607603
-    Price: $42.25 USD
-  - [Black / XL](https://tcou.net/products/fuzzy-heart-zip-up-hooded-lounge-jumpsuit?variant=42615232397399)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/2779/2954/files/a6253197-4891-460f-af72-f9a40c5e85be-Max.webp?v=1773607603
-    Price: $42.25 USD
-  - [Dark Brown / S](https://tcou.net/products/fuzzy-heart-zip-up-hooded-lounge-jumpsuit?variant=42615232430167)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/2779/2954/files/a25d74b0-e247-40ac-84db-27032c47cac1-Max.webp?v=1773607602
-    Price: $42.25 USD
-  - [Dark Brown / M](https://tcou.net/products/fuzzy-heart-zip-up-hooded-lounge-jumpsuit?variant=42615232462935)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/2779/2954/files/a25d74b0-e247-40ac-84db-27032c47cac1-Max.webp?v=1773607602
-    Price: $42.25 USD
-  - [Dark Brown / L](https://tcou.net/products/fuzzy-heart-zip-up-hooded-lounge-jumpsuit?variant=42615232495703)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/2779/2954/files/a25d74b0-e247-40ac-84db-27032c47cac1-Max.webp?v=1773607602
-    Price: $42.25 USD
-  - [Dark Brown / XL](https://tcou.net/products/fuzzy-heart-zip-up-hooded-lounge-jumpsuit?variant=42615232528471)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/2779/2954/files/a25d74b0-e247-40ac-84db-27032c47cac1-Max.webp?v=1773607602
-    Price: $42.25 USD
 - [Headgear - Heart -- Adjustable Baseball Cap](https://tcou.net/products/heart-adjustable-baseball-cap): Pieces: 1-piece Material: cotton Product Measurements (Measurements by inches) & Size Conversion Size Circumference Actual Height Brim Length Actual Width One Size 21.7-23.2 5.1 3 6.7
   Updated: 2026-12-17T00:16:57Z
   Vendor: Trendsi
@@ -2541,7 +2487,14 @@
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/2779/2954/files/6646467116930160624_2048.jpg?v=1791319723
     Price: $48.93 USD
-[List Continued](https://tcou.net/a/llms-agent/llms.txt?shop=tcou-company.myshopify.com&type=PRODUCTS&cursor=eyJsYXN0X2lkIjo3NjA1MTY4Mjc1NTQzLCJsYXN0X3ZhbHVlIjoiNzYwNTE2ODI3NTU0MyJ9)
+- [Journal – Rainbow of hands Silhouette, making a Heart Design, Hardcover journal -- TCoU -- Beacon Hope - Candle Logo](https://tcou.net/products/hardcover-journal-rainbow-of-hands-silhouette-making-a-heart-design-tcou-beacon-hope-candle-logo): This hardcover journal brings energy and purpose to every page. A matte laminated cover holds a bold, wraparound graphic — a colorful, curved, Rainbow of hands Silhouette, making a Heart Design -- with a TCoU -- Beacon Hope - Candle Logo, against a deep black field, evoking creative bursts. Inside, 150 lined pages (75 sheets) lie on a flexible sewn spine that opens flat for easy writing. Perforated sheets let you tear out notes or sketches without damaging the binding, while vivid printing keeps the neon hues bright over time. Carry it to rehearsals, meetings, or quiet desk sessions; use it for set lists, planning, or freewriting. The compact, durable build stands up to daily wear and keeps your ideas safe.Product features- Matte laminated cover for a smooth, durable finish- Full wraparound bright print with vibrant, crisp colors- Casewrap (sewn) binding that opens flat and adds flexibility- 150 lined pages (75 sheets) with perforations for easy removal- Matte finish; small production barcode on back coverCare instructions- Use a soft, clean and dry cloth to gently brush any dust or dirt off from the center of book outwards.
+  Updated: 2026-12-17T00:17:00Z
+  Vendor: Printify
+  Product Type: journals
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/2779/2954/files/9233474404127546862_2048.jpg?v=1774122642
+  Price: $18.99 USD
+[List Continued](https://tcou.net/a/llms-agent/llms.txt?shop=tcou-company.myshopify.com&type=PRODUCTS&cursor=eyJsYXN0X2lkIjo3NjA1MTk4MjI1NDk1LCJsYXN0X3ZhbHVlIjoiNzYwNTE5ODIyNTQ5NSJ9)
 
 ## Collections
 
@@ -2552,7 +2505,7 @@
   Updated: 2026-12-16T15:57:30Z
   Total Products: 96
 - [Wearing Apparel](https://tcou.net/collections/tcou-take-care-of-you-company-fun-wearing-apparel): What we wear can offer comfort, express personality and carry a message that matters. The TCoU Wearing Apparel collection includes everyday clothing, inspirational designs and fun styles for different ages and preferences. From kindness reminders to comfortable basics and seasonal favorites, these pieces are selected to help shoppers feel comfortable, confident, sometimes a little sassy, and authentically themselves. NOTE: Amazon  Notice Products with titles beginning with “x-Amazon Best Finds” are part of our curated Amazon Best Finds selection. As an Amazon Associate, TCoU earns a small  from qualifying purchases for the referral, at no additional cost to you.
-  Updated: 2026-12-16T15:57:30Z
+  Updated: 2026-12-23T08:01:48Z
   Total Products: 143
 - [x-Amazon Best Finds](https://tcou.net/collections/tcou-x-amazon-best-finds): TCoU Amazon Best Finds features products selected to save shoppers time and make it easier to discover useful, thoughtful and enjoyable items available through Amazon. We look for products that support self-care, simplify everyday tasks, make practical gifts or add a little comfort and fun to life. We try to balance our TCoU collections with some of the Amazon Best Finds we think will support our values.  Disclosure: As an Amazon Associate, TCoU earns from qualifying purchases. TCoU may receive a small  when you purchase through links on this page as a referral, at no additional cost to you. Product prices and availability are determined by Amazon and may change.
   Updated: 2026-12-16T15:57:31Z
