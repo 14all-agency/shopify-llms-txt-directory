@@ -6,7 +6,7 @@
 - Timezone: Europe/London
 - Created At: 2020-10-22T08:25:43Z
 - Contact Email: customer@peterbowenart.co.uk
-- Updated At: 2026-12-17T01:04:40.980Z
+- Updated At: 2026-12-25T01:05:13.665Z
 
 ## Products
 
@@ -18,7 +18,7 @@
   Image: https://cdn.shopify.com/s/files/1/0499/0864/6054/products/il_fullxfull.2360069811_ds94.jpg?v=1779616774
   Price: £198.00 GBP
 - [Silver Leafy Spoons](https://peterbowenart.co.uk/products/vintage-leafy-spoons): Beautifully made stainless steel spoon with leaf design is perfect for our sugar bowls and jam pots.
-  Updated: 2026-12-16T15:39:20Z
+  Updated: 2026-12-19T22:01:27Z
   Vendor: PeterBowenArt
   Product Type: Spoons
   Availability: Available
@@ -77,7 +77,7 @@
   Image: https://cdn.shopify.com/s/files/1/0499/0864/6054/files/IMG_9385.jpg?v=1779616418
   Price: £56.00 GBP
 - [Sugar Bowl Night Sky](https://peterbowenart.co.uk/products/royal-blue-speckled-sugar-bowl-with-silver-leafy-spoon): Royal Blue Speckle Glaze ceramic sugar bowl with matching lid and a stainless steel silver leafy spoon. The inside is finished with a glossy white glaze.Thi...
-  Updated: 2026-12-16T15:39:22Z
+  Updated: 2026-12-19T12:22:06Z
   Vendor: PeterBowenArt
   Product Type: Sugar Bowl
   Availability: Available
@@ -112,7 +112,7 @@
   Image: https://cdn.shopify.com/s/files/1/0499/0864/6054/files/IMG_9904_44d7ccbc-f214-4dad-a848-b95dfc48e19e.jpg?v=1779616175
   Price: £56.00 GBP
 - [Milk Jug Honey Speckle Glaze](https://peterbowenart.co.uk/products/handmade-cream-jug-creamer-honey-speckled-glaze): Lovely modern designed handmade ceramic Cream Jug that holds 1/2 pint 300mL lovingly handcrafted a perfect gift for a loved one
-  Updated: 2026-12-16T15:39:26Z
+  Updated: 2026-12-18T13:45:41Z
   Vendor: PeterBowenArt
   Product Type: Milk Jug
   Availability: Available
@@ -126,7 +126,7 @@
   Image: https://cdn.shopify.com/s/files/1/0499/0864/6054/files/IMG_6200.jpg?v=1779616104
   Price: £44.00 GBP
 - [Butter Dish with Speckled Honey Glaze](https://peterbowenart.co.uk/products/handmade-butter-dish-butter-keeper): Handmade ceramic butter dish with lid in a lovely speckled honey glaze is ideal for keeping butter fresh and easily spreadable
-  Updated: 2026-12-16T15:39:27Z
+  Updated: 2026-12-19T22:47:25Z
   Vendor: PeterBowenArt
   Product Type: Butter Dish
   Availability: Available
@@ -161,7 +161,7 @@
   Image: https://cdn.shopify.com/s/files/1/0499/0864/6054/files/IMG_2747.jpg?v=1779615771
   Price: £54.00 GBP
 - [Sugar Bowl with Spoon Light Speckled Blue](https://peterbowenart.co.uk/products/sugar-bowl-with-spoon-light-speckled-blue): Sugar Bowl with White and light blue speckle an ideal Wedding or Shower Gift.This glazed ceramic sugar bowl with matching lid and a stainless steel spoon
-  Updated: 2026-12-16T15:39:29Z
+  Updated: 2026-12-17T21:37:25Z
   Vendor: PeterBowenArt
   Product Type: Sugar Bowl
   Availability: Available
@@ -244,7 +244,7 @@
   Image: https://cdn.shopify.com/s/files/1/0499/0864/6054/files/IMG_9246.jpg?v=1779615173
   Price: £94.00 GBP
 - [Speckled Green Stoneware Butter Dish](https://peterbowenart.co.uk/products/butter-dish-speckled-green-25694): The Speckled Green Stoneware Butter Dish is a beautifully crafted ceramic piece, designed with both functionality and elegance in mind
-  Updated: 2026-12-16T15:39:36Z
+  Updated: 2026-12-22T00:31:55Z
   Vendor: PeterBowenArt
   Product Type: Butter Dish
   Availability: Available
@@ -286,7 +286,7 @@
   Image: https://cdn.shopify.com/s/files/1/0499/0864/6054/files/IMG_1936_b6486439-2239-4da1-baaa-a5bd57f1be4e.jpg?v=1779614896
   Price: £178.00 GBP
 - [Sugar Bowl Cornish Copper](https://peterbowenart.co.uk/products/cornish-copper-sugar-bowl): Ceramic sugar bowl with matching lid and a stainless steel leafy spoon finished with a cornish copper glaze on the outside and white inside
-  Updated: 2026-12-16T15:39:39Z
+  Updated: 2026-12-18T15:43:56Z
   Vendor: PeterBowenArt
   Product Type: Sugar Bowl
   Availability: Available
@@ -531,7 +531,7 @@
   Image: https://cdn.shopify.com/s/files/1/0499/0864/6054/files/IMG_9348.jpg?v=1771408931
   Price: £168.00 GBP
 - [Speckled Blue Canister](https://peterbowenart.co.uk/products/speckled-blue-cannister): A sleek-looking ceramic canister with lid Honey Speckle semigloss finish with a matching lid with a round knob handle for holding tea or coffee.Each caniste...
-  Updated: 2026-12-16T15:39:56Z
+  Updated: 2026-12-19T12:22:05Z
   Vendor: PeterBowenArt
   Product Type: Cannister
   Availability: Available
@@ -607,13 +607,6 @@
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0499/0864/6054/files/CLTL11.jpg?v=1771408779
   Price: £178.00 GBP
-- [Cookie/Biscuit Jar Canister Celebration Glaze](https://peterbowenart.co.uk/products/celebration-glaze-cookie-biscuit-jar): A unique design handmade cookie jar or biscuit canister makes an ideal housewarming gift or for that someone special a place to hide your chocolate chip cookies or digestives...!
-  Updated: 2026-12-16T15:40:02Z
-  Vendor: PeterBowenArt
-  Product Type: Cannister
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0499/0864/6054/files/IMG_9981.jpg?v=1771408733
-  Price: £54.00 GBP
 - [Butter Dish with Lid Speckled Red Glaze](https://peterbowenart.co.uk/products/butter-dish-with-lid-speckled-red-glaze): Butter dish with lid in a unique Speckled Red glaze for keeping butter fresh and spreadable. Microwave and dishwasher safe earthenware pottery is hand made
   Updated: 2026-12-16T15:40:03Z
   Vendor: PeterBowenArt
@@ -622,7 +615,7 @@
   Image: https://cdn.shopify.com/s/files/1/0499/0864/6054/files/IMG_7979.jpg?v=1779612799
   Price: £56.00 GBP
 - [Toast Rack Speckled Green Glaze](https://peterbowenart.co.uk/products/toast-rack-speckled-green-glaze): Toast Rack design finished in a Speckled Green Glaze to match our Butter Dish for your breakfast table. The extra-wide slots allow for thicker slices of toast.
-  Updated: 2026-12-16T15:40:03Z
+  Updated: 2026-12-23T12:47:52Z
   Vendor: PeterBowenArt
   Product Type: Toast Rack
   Availability: Available
@@ -636,7 +629,7 @@
   Image: https://cdn.shopify.com/s/files/1/0499/0864/6054/files/CLTL11EF-TALL.jpg?v=1771408716
   Price: £379.00 GBP
 - [Salt Pig Honey Speckle Glaze](https://peterbowenart.co.uk/products/salt-pig-honey-speckle-glaze): Handmade Salt Pig in a honey speckle glaze is earthenware pottery is 140mm (5.5 inches) in diameter x 180mm (7 inches) high with a 90mm (3.5 inches) diameter opening
-  Updated: 2026-12-16T15:40:04Z
+  Updated: 2026-12-22T00:30:55Z
   Vendor: PeterBowenArt
   Product Type: Salt Pig
   Availability: Available
@@ -776,14 +769,14 @@
   Image: https://cdn.shopify.com/s/files/1/0499/0864/6054/files/IMG_9077.jpg?v=1771408532
   Price: £118.00 GBP
 - [Stoneware Yellow Butter Dish is beautifully handcrafted](https://peterbowenart.co.uk/products/stoneware-yellow-butter-dish): The stoneware yellow butter dish is beautifully handcrafted with all of the care and attention to detail you can expect from an artisan
-  Updated: 2026-12-16T15:40:16Z
+  Updated: 2026-12-22T15:10:28Z
   Vendor: PeterBowenArt
   Product Type: Butter Dish
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0499/0864/6054/files/IMG_8953.jpg?v=1768905122
   Price: £56.00 GBP
 - [abstract stoneware butter dish](https://peterbowenart.co.uk/products/abstract-stoneware-butter-dish): Each abstract stoneware butter dish lid is individually created with colourful glaze colours with no two ever the same
-  Updated: 2026-12-16T15:40:16Z
+  Updated: 2026-12-18T08:55:55Z
   Vendor: PeterBowenArt
   Product Type: Butter Dish
   Availability: Available
@@ -797,14 +790,14 @@
   Image: https://cdn.shopify.com/s/files/1/0499/0864/6054/files/IMG_9020_3981a3fc-2a28-4563-a791-0aa151b4f63b.jpg?v=1770474048
   Price: £56.00 GBP
 - [Speckled Blue Butter Dish with Handle](https://peterbowenart.co.uk/products/speckled-blue-butter-dish-with-handle): Speckled Blue Butter Dish is a stoneware ceramic butter dish with and handle in the lid.
-  Updated: 2026-12-16T15:40:17Z
+  Updated: 2026-12-17T21:37:32Z
   Vendor: PeterBowenArt
   Product Type: Butter Dish
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0499/0864/6054/files/IMG_9023.jpg?v=1770474045
   Price: £56.00 GBP
 - [Royal Blue Butter Dish with Yellow Lid and Handle](https://peterbowenart.co.uk/products/royal-blue-butter-dish-with-yellow-lid-handle): A royal blue butter dish with yellow lid and a handle on the lid to keep butter fresh, soft and easily spreadable.
-  Updated: 2026-12-16T15:40:18Z
+  Updated: 2026-12-23T11:34:53Z
   Vendor: PeterBowenArt
   Product Type: Butter Dish
   Availability: Available
@@ -831,13 +824,6 @@
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0499/0864/6054/files/IMG_9554.jpg?v=1770473880
   Price: £56.00 GBP
-- [Yellow toast rack handmade and hand glazed](https://peterbowenart.co.uk/products/yellow-toast-rack): The yellow toast rack is crafted from microwave and dishwasher-safe pottery, which is handmade and also individually hand glazed
-  Updated: 2026-12-16T15:40:20Z
-  Vendor: PeterBowenArt
-  Product Type: Toast Rack
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0499/0864/6054/files/IMG_9743_785dfd20-50f9-4442-ae37-92105d18e874.jpg?v=1770473838
-  Price: £44.00 GBP
 - [Confetti glaze toast rack with wide slots for thick toast](https://peterbowenart.co.uk/products/confetti-glaze-toast-rack): Each confetti glaze toast rack is handmade and individually hand glazed, guaranteeing that each piece is unique
   Updated: 2026-12-16T15:40:21Z
   Vendor: PeterBowenArt
@@ -999,7 +985,7 @@
   Image: https://cdn.shopify.com/s/files/1/0499/0864/6054/files/IMG_1851.jpg?v=1779610933
   Price: £65.00 GBP
 - [Stoneware speckled white butter dish](https://peterbowenart.co.uk/products/stoneware-speckled-white-butter-dish): The stoneware speckled white butter dish offers a host of benefits for those who appreciate quality craftsmanship and everyday practicality
-  Updated: 2026-12-16T23:33:15Z
+  Updated: 2026-12-23T11:34:48Z
   Vendor: PeterBowenArt
   Product Type: Butter Dish
   Availability: Available
@@ -1068,10 +1054,10 @@
   Updated: 2026-12-16T15:39:07Z
   Total Products: 1
 - [Handcrafted stoneware butter dishes with lids](https://peterbowenart.co.uk/collections/handcrafted-butter-dishes): These lovely handcrafted butter dishes with lids are designed to hold up to a 500g (16oz) block of butter or two American style butter sticks
-  Updated: 2026-12-16T15:39:08Z
+  Updated: 2026-12-23T12:14:20Z
   Total Products: 35
 - [Ceramic Sugar Bowl with Stainless Steel Leafy Spoon](https://peterbowenart.co.uk/collections/ceramic-sugar-bowls): Beautiful handcrafted ceramic sugar bowls with matching lids and an unusual stainless steel leafy spoon
-  Updated: 2026-12-16T15:39:08Z
+  Updated: 2026-12-20T12:13:21Z
   Total Products: 21
 - [Butter Dish Sets](https://peterbowenart.co.uk/collections/country-kitchen): The Peter Bowen Art country kitchen collection ceramics are handmade from earthenware clay, a strong, durable, natural material. Each item is hand-glazed, with lovely glazes - making each piece unique. The country kitchen collections ceramics are food safe, microwave oven, and dishwasher safe.
   Updated: 2026-12-16T15:39:08Z
@@ -1086,52 +1072,52 @@
   Updated: 2026-12-16T15:39:09Z
   Total Products: 4
 - [Butter Dish, Sugar Bowl and Cream Jug Set](https://peterbowenart.co.uk/collections/butter-dish-sugar-bowl-and-cream-jug-set): Handmade Butter Dish, Sugar Bowl and Cream Jug Set by master craftsman Peter Bowen
-  Updated: 2026-12-16T15:39:09Z
+  Updated: 2026-12-19T12:18:54Z
   Total Products: 39
 - [Handcrafted Silver Teaspoons by Peter Bowen](https://peterbowenart.co.uk/collections/handcrafted-silver-teaspoons-by-peter-bowen): Handcrafted silver teaspoons by Peter Bowen combine elegant design and superb craftsmanship
-  Updated: 2026-12-16T15:39:09Z
+  Updated: 2026-12-20T12:13:21Z
   Total Products: 2
 - [Recommended products (Seguno)](https://peterbowenart.co.uk/collections/recommended-products-seguno): This collection was generated by the Seguno app for use in email marketing and is not available on any sales channels. By default, it is configured to show your best- products that are in stock and not free.
-  Updated: 2026-12-16T15:39:09Z
-  Total Products: 157
+  Updated: 2026-12-24T12:14:10Z
+  Total Products: 155
 - [New Butter Dishes](https://peterbowenart.co.uk/collections/new-butter-dishes)
   Updated: 2026-12-16T15:39:09Z
   Total Products: 14
 - [Birthday Gifts](https://peterbowenart.co.uk/collections/birthday-gifts)
-  Updated: 2026-12-16T15:39:10Z
+  Updated: 2026-12-18T12:17:36Z
   Total Products: 5
 - [Handmade Butter Dishes](https://peterbowenart.co.uk/collections/handmade-butter-dishes)
-  Updated: 2026-12-16T15:39:10Z
+  Updated: 2026-12-20T12:13:21Z
   Total Products: 5
 - [Decorative Ceramic Mantel Clocks](https://peterbowenart.co.uk/collections/decorative-ceramic-mantel-clocks): Decorative ceramic mantel clocks designed and made by hand by Peter Bowen are unique works of art
   Updated: 2026-12-16T15:39:10Z
   Total Products: 3
 - [Canisters](https://peterbowenart.co.uk/collections/cannisters): Sleek-looking ceramic canisters with lid in a range of different glazes with a white inside and matching lid with a round knob handle for holding tea or coffee.Each canister and lid measures 150mm (6 inches) high x 104mm (4 inches) in diameter.
-  Updated: 2026-12-16T15:39:10Z
+  Updated: 2026-12-24T12:14:10Z
   Total Products: 13
 - [Ceramics and Art](https://peterbowenart.co.uk/collections/ceramics-and-art)
-  Updated: 2026-12-16T15:39:10Z
+  Updated: 2026-12-20T12:13:21Z
   Total Products: 29
 - [Ceramic Toast Rack with Extra Wide Slots](https://peterbowenart.co.uk/collections/ceramic-toast-racks): Ceramic toast rack with extra wide slots for thick slices of toast, or toasted bagels
-  Updated: 2026-12-16T15:39:11Z
+  Updated: 2026-12-24T12:14:10Z
   Total Products: 10
 - [Handmade Cookie Jar by Peter Bowen](https://peterbowenart.co.uk/collections/handmade-cookie-jar): In a world full of mass produced kitchenware, choosing a handmade cookie jar is a celebration of quality and individuality
-  Updated: 2026-12-16T15:39:11Z
+  Updated: 2026-12-24T12:14:10Z
   Total Products: 5
 - [Ceramic Salt Pig with food safe glazes](https://peterbowenart.co.uk/collections/ceramic-salt-pig): Ceramic salt pig is beautifully handcrafted and finished with food safe glazes inside and out
   Updated: 2026-12-16T15:39:11Z
   Total Products: 8
 - [Milk Jugs](https://peterbowenart.co.uk/collections/milk-jug): Introducing our Milk Jugs, a modern and elegant addition to your kitchenware collection. These handmade milk jugs have a capacity of 1/2 pint or 300mL, perfect for serving milk or cream with your tea or coffee. Each jug is carefully crafted by hand, ensuring the highest level of quality and attention to detail. The milk jugs are individually hand-glazed with a glossy white glaze on the inside, creating a beautiful contrast with the glaze on the outside. Measuring 125mm (5 inches) in height, 75mm (3 inches) in diameter at the bottom, and 50mm (2 inches) in diameter at the top, these jugs are designed to be used with our sugar bowl and butter dish for a complete set. Not only are these milk jugs aesthetically pleasing, they are also practical, dishwasher and microwave oven safe, making it easy to clean and convenient for everyday use.
-  Updated: 2026-12-16T15:39:11Z
+  Updated: 2026-12-19T12:18:54Z
   Total Products: 12
 - [Fruit Bowls](https://peterbowenart.co.uk/collections/fruit-bowl): Our ceramic fruit bowls are a stylish and practical addition to any kitchen or dining room. Each bowl is carefully crafted from high-quality ceramic, ensuring durability and a timeless aesthetic that complements both modern and traditional interiors. With dimensions of 105mm in height (approximately 4 inches) and a generous 200mm diameter (8 inches), these bowls provide ample space for a variety of fruits, making them perfect for family breakfasts, entertaining guests, or simply adding a decorative touch to your table.
   Updated: 2026-12-16T15:39:11Z
   Total Products: 4
 - [Spoons](https://peterbowenart.co.uk/collections/spoons): Beautifully made stainless steel spoons with leaf designs is perfect for our sugar bowls and jam pots. These are dishwasher safe with a hard anodised finish that will not tarnish. Each spoon measures 12cm (4.75 inches) long.
-  Updated: 2026-12-16T15:39:11Z
+  Updated: 2026-12-20T12:13:21Z
   Total Products: 2
 - [New! Shopify performance sharing is now turned on](https://peterbowenart.co.uk/collections/for-shopify-performance-tracking): This collection was automatically created by Faire as part of the "Performance sharing" feature which shares product performance data from Shopify to optimize your Faire catalog. Please do not modify or delete this collection, as it is used for analytics and sales insights. You can manage the "Performance sharing" feature from the Preferences page within the Faire sales channel.
-  Updated: 2026-12-16T15:39:12Z
+  Updated: 2026-12-24T12:14:10Z
   Total Products: 174
 - [Bargain Basement](https://peterbowenart.co.uk/collections/bargain-basement): The dictionary defines a Bargain Basement as a section of a store (such as the basement) where merchandise is sold at reduced prices
   Updated: 2026-12-16T15:39:12Z
@@ -1635,6 +1621,18 @@
     Updated: 2026-12-16T12:04:16Z
     Author: Peter Bowen
     Tags: artistic homeware, bespoke ceramic designs, butter dishes, ceramic canisters, ceramic mantel clocks, ceramic milk jugs, ceramics, cornish copper butter dish, crafted table accessories, elegant clocks, handmade tableware, mantel clocks, peter bowen, salt pigs, stoneware, stoneware butter dish, tableware, wide slot toast racks, yellow butter dish
+  - [The Artisan Charm of Peter Bowen Stoneware: Exploring Captivating Handmade Tableware from Cornish Copper Butter Dishes to Ceramic Mantel Clocks](https://peterbowenart.co.uk/blogs/peter-bowen-art-news/the-artisan-charm-of-peter-bowen-stoneware-exploring-captivating-handmade-tableware-from-cornish-copper-butter-dishes-to-ceramic-mantel-clocks): The Artisan Charm of Peter Bowen Stoneware: Exploring Captivating Handmade Tableware from Cornish Copper Butter Dishes to Ceramic Mantel Clocks
+    Updated: 2026-12-18T12:20:31Z
+    Author: Peter Bowen
+    Tags: artisan kitchenware, butter dishes, ceramic canisters, ceramic mantel clocks, ceramic milk jugs, ceramics, cornish butter dishes, cornish copper butter dish, craftsmanship in tableware, handmade tableware, mantel clocks, peter bowen, pottery, salt pigs, stoneware, stoneware butter dish, unique home decor ideas, wide slot toast racks, yellow butter dish
+  - [Exploring the Rich Green Speckled Butter Dish Sugar Bowl Set: Uniting Peter Bowen's Handmade Tableware with Stoneware Butter Dishes](https://peterbowenart.co.uk/blogs/peter-bowen-art-news/exploring-the-rich-green-speckled-butter-dish-sugar-bowl-set-uniting-peter-bowens-handmade-tableware-with-stoneware-butter-dishes): Exploring the Rich Green Speckled Butter Dish Sugar Bowl Set: Uniting Peter Bowen's Handmade Tableware with Stoneware Butter Dishes
+    Updated: 2026-12-21T12:03:37Z
+    Author: Peter Bowen
+    Tags: best butter dishes online, butter, butter dishes, ceramic canisters, ceramic mantel clocks, ceramic milk jugs, cornish copper butter dish, dish, handmade pottery, handmade tableware, mantel clocks, peter bowen, peter bowen tableware collection, salt pigs, stoneware butter dish, stoneware set, sugar bowl, tableware, wide slot toast racks, yellow butter dish
+  - [Discovering the Charm of Night Sky Blue: Peter Bowen’s Stoneware Butter Dishes Complemented by Ceramic Mantel Clocks and Handmade Tableware Essentials](https://peterbowenart.co.uk/blogs/peter-bowen-art-news/discovering-the-charm-of-night-sky-blue-peter-bowen-s-stoneware-butter-dishes-complemented-by-ceramic-mantel-clocks-and-handmade-tableware-essentials): Discovering the Charm of Night Sky Blue: Peter Bowen’s Stoneware Butter Dishes Complemented by Ceramic Mantel Clocks and Handmade Tableware Essentials
+    Updated: 2026-12-23T12:04:24Z
+    Author: Peter Bowen
+    Tags: butter dishes, ceramic canisters, ceramic mantel clocks, ceramic milk jugs, ceramics, cornish copper butter dish, handmade pottery, handmade tableware, mantel clocks, night sky blue, peter bowen, peter bowen stoneware, salt pigs, stoneware, stoneware butter dish, tableware, wide slot toast racks, yellow butter dish
 
 ## Store Pages
 
@@ -1664,7 +1662,7 @@
 ## Policies
 
 - [Privacy Policy](https://peterbowenart.co.uk/policies/privacy-policy)
-  Updated: 2026-12-15T16:10:28Z
+  Updated: 2026-12-22T17:17:14Z
 - [Shipping Policy](https://peterbowenart.co.uk/policies/shipping-policy)
   Updated: 2025-10-29T11:12:58Z
 - [Refund Policy](https://peterbowenart.co.uk/policies/refund-policy)
