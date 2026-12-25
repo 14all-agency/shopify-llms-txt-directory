@@ -9,33 +9,33 @@
 - Created At: 2026-08-12T15:20:27Z
 - Contact Email: info@nuvelia-nutrition.de
 - Contact Phone: +4991669965182
-- Updated At: 2026-12-18T01:35:20.499Z
+- Updated At: 2026-12-25T01:40:15.405Z
 
 ## Products
 
 - [GenussSache Daily](https://nuvelia-nutrition.de/products/genusssache-daily): Enzyme hoher Aktivität, kombiniert mit Rutin. Für alle, die bewusst leben, ohne ihr Leben um ihre Ernährung herum zu planen. Eine kleine Routine, die sich in deinen Alltag einfügt, statt ihn zu bestimmen.
-  Updated: 2026-12-06T10:09:36Z
+  Updated: 2026-12-19T08:43:48Z
   Vendor: Nuvelia Nutrition UG
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1082/4020/8204/files/Genuss_Sache_Daily.webp?v=1791814078
   Price: 64,95 € EUR
 - [GenussSache Moments](https://nuvelia-nutrition.de/products/genusssache-moments): Für die Momente, in denen der Bauch nach dem Essen spannt und der Hosenknopf aufgehen möchte, oder in denen du schon ahnst, dass es gleich so weit ist. Pizzaabend, Geschäftsessen oder im Urlaub: Moments kommt einfach mit und passt vor, zu oder nach dem Essen. Mit Niacin, das zur Erhaltung normaler Schleimhäute beiträgt, wie beispielsweise der Darmschleimhaut. Besonderer Hinweis: Wegen des Gehaltes an Myrrhe ist dieses Produkt für schwangere Frauen nicht geeignet.
-  Updated: 2026-12-17T10:39:27Z
+  Updated: 2026-12-19T08:43:48Z
   Vendor: Nuvelia Nutrition UG
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1082/4020/8204/files/Genuss_Sache_Moments.webp?v=1791814031
   Price: 74,95 € EUR
 - [GenussSache Duo](https://nuvelia-nutrition.de/products/genusssache-duo): Genuss Sache Duo: Daily für jeden Tag, Moments für besondere Anlässe. Transparent deklariert, glutenfrei, im Set 10% günstiger.
-  Updated: 2026-12-17T10:39:36Z
+  Updated: 2026-12-19T08:43:49Z
   Vendor: Nuvelia Nutrition UG
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1082/4020/8204/files/GenussSache_Duo_d314b88f-63c1-4b61-bd18-b8897aa6001d.webp?v=1791899521
   Price: 125,90 € EUR
 - [Nuvelia® Genuss Guide](https://nuvelia-nutrition.de/products/nuvelia-genuss-guide): Jahrelang war mein Bauch nach fast jeder Mahlzeit aufgebläht. Blähbauch, Völlegefühl, Abende, an denen ich mitten im Essen nach Hause gehen musste. Ich habe unzählige Ärzte besucht, alles Mögliche weggelassen und trotzdem lange keine Antwort gefunden. In diesem Guide erzähle ich dir meine ganz persönliche Geschichte. Du erfährst meine Alltagstipps, worauf du beim Einkaufen achten kannst, liest interessante Fakten und Mythen und kannst dir mit meiner Hilfe neue Routinen aufbauen. Wenn du dich in meiner Geschichte wiedererkennst, ist dieser Guide für dich. Du bist nicht allein. Katharina, Gründerin von Nuvelia®
-  Updated: 2026-12-05T01:13:47Z
+  Updated: 2026-12-19T08:43:49Z
   Vendor: Nuvelia® Nutrition UG
   Product Type: 
   Availability: Available
