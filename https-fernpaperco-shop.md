@@ -6,7 +6,7 @@
 - Timezone: America/Los_Angeles
 - Created At: 2026-07-23T00:24:20Z
 - Contact Email: youngwilliambrandon15041992@gmail.com
-- Updated At: 2026-12-18T01:22:21.888Z
+- Updated At: 2026-12-25T01:40:11.899Z
 
 ## Products
 
@@ -2313,7 +2313,7 @@
   Image: https://cdn.shopify.com/s/files/1/0674/8861/2439/files/BSM001-01.jpg?v=1790155991
   Price: $9.00 USD
 - [FernPaperCo™ Mouse Pad - Bookshelf | Premium Home & Lifestyle](https://fernpaperco.shop/products/mouse-pad-bookshelf): Shop the authentic FernPaperCo™ Mouse Pad - Bookshelf. Crafted with exceptional quality, timeless design, and unmatched style. Order now from FernPaperCo...
-  Updated: 2026-12-17T07:30:57Z
+  Updated: 2026-12-25T00:02:29Z
   Vendor: FernPaperCo™
   Product Type: Stationery & Office > Planners & Stationery
   Availability: Available
@@ -2355,7 +2355,7 @@
   Image: https://cdn.shopify.com/s/files/1/0674/8861/2439/files/JNE006-01_97730681-2977-42aa-a4df-4cb19bf7b334.jpg?v=1790156002
   Price: $30.60 USD
 - [FernPaperCo™ Keepsake Card Box - Storybook](https://fernpaperco.shop/products/keepsake-card-box-storybook): Shop the authentic FernPaperCo™ Keepsake Card Box - Storybook. Crafted with exceptional quality, timeless design, and unmatched style. Order now from Clove...
-  Updated: 2026-12-17T07:30:59Z
+  Updated: 2026-12-25T00:02:25Z
   Vendor: FernPaperCo™
   Product Type: Stationery & Office > Planners & Stationery
   Availability: Available
@@ -2750,7 +2750,7 @@
   Image: https://cdn.shopify.com/s/files/1/0674/8861/2439/files/TEA025-02.jpg?v=1790156098
   Price: $19.80 USD
 - [FernPaperCo™ Place Cards - Home Sweet Home](https://fernpaperco.shop/products/place-cards-home-sweet-home): Shop the authentic FernPaperCo™ Place Cards - Home Sweet Home. Crafted with exceptional quality, timeless design, and unmatched style. Order now from Clove...
-  Updated: 2026-12-17T07:31:14Z
+  Updated: 2026-12-25T00:02:29Z
   Vendor: FernPaperCo™
   Product Type: Kitchen & Dining > Kitchen Linens
   Availability: Available
@@ -3393,43 +3393,24 @@
   - [Strawberry Fields Beige / King](https://fernpaperco.shop/products/percale-fitted-sheet-strawberry-fields-beige?variant=44332463358039)
     Availability: Available
     Price: $75.60 USD
-- [FernPaperCo™ Cotton Quilt - Lottie | Premium Home & Lifestyle](https://fernpaperco.shop/products/cotton-quilt-lottie): Shop the authentic FernPaperCo™ Cotton Quilt - Lottie. Crafted with exceptional quality, timeless design, and unmatched style. Order now from FernPaperCo...
-  Updated: 2026-12-17T07:31:35Z
-  Vendor: FernPaperCo™
-  Product Type: Bedding & Bath > Blankets & Throws
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0674/8861/2439/files/BDQL06-01.jpg?v=1790156237
-  - [Lottie / Full/Queen](https://fernpaperco.shop/products/cotton-quilt-lottie?variant=44332463390807)
-    Availability: Available
-    Price: $287.10 USD
-  - [Lottie / King](https://fernpaperco.shop/products/cotton-quilt-lottie?variant=44332463423575)
-    Availability: Available
-    Price: $332.10 USD
-- [FernPaperCo™ Embroidered Lumbar Pillow Cover - Strawberry Fields](https://fernpaperco.shop/products/embroidered-lumbar-pillow-cover-strawberry-fields): Shop the authentic FernPaperCo™ Embroidered Lumbar Pillow Cover - Strawberry Fields. Crafted with exceptional quality, timeless design, and unmatched style...
-  Updated: 2026-12-17T07:31:36Z
-  Vendor: FernPaperCo™
-  Product Type: Home Decor > Throw Pillows
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0674/8861/2439/files/PIL230-01.jpg?v=1790156239
-  Price: $102.60 USD
-[List Continued](https://fernpaperco.shop/a/llms-agent/llms.txt?shop=p6u0g9-gm.myshopify.com&type=PRODUCTS&cursor=eyJsYXN0X2lkIjo3NzkxMTc0ODExNzM1LCJsYXN0X3ZhbHVlIjoiNzc5MTE3NDgxMTczNSJ9)
+[List Continued](https://fernpaperco.shop/a/llms-agent/llms.txt?shop=p6u0g9-gm.myshopify.com&type=PRODUCTS&cursor=eyJsYXN0X2lkIjo3NzkxMTc0NzQ2MTk5LCJsYXN0X3ZhbHVlIjoiNzc5MTE3NDc0NjE5OSJ9)
 
 ## Collections
 
 - [Desk & Stationery](https://fernpaperco.shop/collections/desk-stationery): Browse desk and stationery essentials for notes, planning, and everyday organization at Rug2Racks.
-  Updated: 2026-12-16T18:47:23Z
+  Updated: 2026-12-18T12:26:19Z
   Total Products: 74
 - [Calendars & Planners](https://fernpaperco.shop/collections/calendars-planners): Shop calendars and planners for your desk, wall, and daily schedule at Rug2Racks.
-  Updated: 2026-12-16T18:47:23Z
+  Updated: 2026-12-18T12:26:19Z
   Total Products: 26
 - [Home Decor](https://fernpaperco.shop/collections/home-decor): Explore rugs, wallpaper, pillows, furniture, throws, and more home decor at Rug2Racks.
   Updated: 2026-12-16T18:47:23Z
   Total Products: 317
 - [Apparel & Accessories](https://fernpaperco.shop/collections/apparel-accessories): Explore apparel, bags, cases, and everyday accessories at Rug2Racks.
-  Updated: 2026-12-16T18:47:23Z
+  Updated: 2026-12-23T12:26:24Z
   Total Products: 50
 - [Best Sellers](https://fernpaperco.shop/collections/best-sellers)
-  Updated: 2026-12-16T18:47:23Z
+  Updated: 2026-12-23T12:26:24Z
   Total Products: 72
 - [Halloween](https://fernpaperco.shop/collections/halloween)
   Updated: 2026-12-16T18:47:23Z
@@ -3533,6 +3514,15 @@
     Author: Fern Paper Co
   - [How FernPaperCo™ Cross Stitch Letters Cotton Fabric - Linen Embodies Botanical Stationery and Floral Lifestyle Gifts in Artistic Home Decor](https://fernpaperco.shop/blogs/news/how-fernpaperco™-cross-stitch-letters-cotton-fabric-linen-embodies-botanical-stationery-and-floral-lifestyle-gifts-in-artistic-home-decor): How FernPaperCo™ Cross Stitch Letters Cotton Fabric - Linen Embodies Botanical Stationery and Floral Lifestyle Gifts in Artistic Home Decor
     Updated: 2026-12-16T11:03:10Z
+    Author: Fern Paper Co
+  - [Infusing Your Space with FernPaperCo™ Embroidered Pillow Cover - Strawberry Fields Green: Cozy Home Decor Ideas for Fans of Botanical Rugs and Vintage Floral Wallpaper](https://fernpaperco.shop/blogs/news/infusing-your-space-with-fernpaperco™-embroidered-pillow-cover-strawberry-fields-green-cozy-home-decor-ideas-for-fans-of-botanical-rugs-and-vintage-floral-wallpaper): Infusing Your Space with FernPaperCo™ Embroidered Pillow Cover - Strawberry Fields Green: Cozy Home Decor Ideas for Fans of Botanical Rugs and Vintage Floral Wallpaper
+    Updated: 2026-12-21T11:02:30Z
+    Author: Fern Paper Co
+  - [Unleash Your Creative Journey with FernPaperCo™ Milestone Cards: Storybook Treasures and the Art of Botanical Stationery Floral Lifestyle Gifts and Thoughtful Stationery](https://fernpaperco.shop/blogs/news/unleash-your-creative-journey-with-fernpaperco™-milestone-cards-storybook-treasures-and-the-art-of-botanical-stationery-floral-lifestyle-gifts-and-thoughtful-stationery): Unleash Your Creative Journey with FernPaperCo™ Milestone Cards: Storybook Treasures and the Art of Botanical Stationery Floral Lifestyle Gifts and Thoughtful Stationery
+    Updated: 2026-12-22T11:01:08Z
+    Author: Fern Paper Co
+  - [Explore Halloween Magic with FernPaperCo™ Garland Parade: Integrating Botanical Stationery and Illustrated Paper Goods into Your Cozy Home Decor Adventures](https://fernpaperco.shop/blogs/news/explore-halloween-magic-with-fernpaperco™-garland-parade-integrating-botanical-stationery-and-illustrated-paper-goods-into-your-cozy-home-decor-adventures): Explore Halloween Magic with FernPaperCo™ Garland Parade: Integrating Botanical Stationery and Illustrated Paper Goods into Your Cozy Home Decor Adventures
+    Updated: 2026-12-23T11:04:10Z
     Author: Fern Paper Co
 
 ## Store Pages
