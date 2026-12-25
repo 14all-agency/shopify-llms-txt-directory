@@ -6,12 +6,12 @@
 - Timezone: Asia/Shanghai
 - Created At: 2026-06-10T10:44:50Z
 - Contact Email: opptekoki@gmail.com
-- Updated At: 2026-12-17T01:42:20.361Z
+- Updated At: 2026-12-25T01:06:37.142Z
 
 ## Products
 
 - [Pet Dental Cleaning Tablets for Dogs & Cats | PSUQ](https://ps1uq1-td.myshopify.com/products/pet-dental-cleaning-tablets): Explore dissolvable pet dental cleaning tablets for dogs and cats. A convenient addition to your pet's oral care routine. Follow package directions for proper use.
-  Updated: 2026-11-19T12:18:12Z
+  Updated: 2026-12-17T18:06:15Z
   Vendor: PSUQ
   Product Type: 
   Availability: Available
@@ -23,7 +23,7 @@
     Availability: Available
     Price: $29.90 USD
 - [Sisal Cat Sofa Scratching Bed](https://ps1uq1-td.myshopify.com/products/kolant-sisal-sofa-bed): A Refined Space for Scratching, Lounging & Relaxing Give your cat a dedicated space that feels just as considered as the rest of your home. Designed with a soft, rounded silhouette and a warm neutral finish, this elevated cat lounge combines a comfortable resting area with a textured central surface for everyday scratching. Its gently raised plush sides create a cozy, enclosed feel, while the low-profile legs lift the design slightly above the floor. More than just a scratching accessory, its understated appearance makes it a natural addition to thoughtfully styled living spaces. Designed with Comfort & Style in Mind Soft, Rounded Bolster SidesThe generously raised perimeter creates a cozy lounging space where cats can curl up, stretch out, and relax. Textured Central SurfaceThe woven-texture center provides a distinct surface for cats to explore and scratch as part of their daily routine. Elevated Base DesignShort, sturdy-looking support legs give the lounge a raised profile and a more furniture-inspired appearance. Warm, Neutral AestheticThe soft beige finish and simple oval shape complement a variety of home interiors without drawing unnecessary attention. A Dedicated Space for Your CatA thoughtfully designed place for everyday lounging, resting, and scratching. Product Details Product Type: Elevated Cat Scratcher Lounge Shape: Oval Color: Beige Design: Raised Plush Bolster with Textured Center Base: Elevated Leg Design Price: $299.99 A comfortable corner of their own, designed to look at home in yours.
-  Updated: 2026-11-09T02:01:28Z
+  Updated: 2026-12-17T18:06:15Z
   Vendor: PSUQ
   Product Type: 
   Availability: Available
@@ -41,21 +41,21 @@
     Image: https://cdn.shopify.com/s/files/1/0778/3297/8621/files/c3e72cc2414bf2f950dc3cfbfcd6c04f.png?v=1792921236
     Price: $299.99 USD
 - [Pet Dental Cleaning Spray for Dogs & Cats | PSUQ](https://ps1uq1-td.myshopify.com/products/pet-dental-cleaning-spray): description	Make daily pet oral care easier with PSUQ Pet Dental Cleaning Spray. Discover a convenient addition to your pet's everyday care routine.
-  Updated: 2026-11-09T14:36:50Z
+  Updated: 2026-12-17T18:06:16Z
   Vendor: PSUQ
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0778/3297/8621/files/01-main-ad-en.jpg?v=1792930605
   Price: $19.99 USD
 - [Pet Dental Cleaning Effervescent Tablets for Dogs & Cats](https://ps1uq1-td.myshopify.com/products/cleaning-effervescent-tablets)
-  Updated: 2026-11-16T14:44:20Z
+  Updated: 2026-12-17T18:06:16Z
   Vendor: PSUQ
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0778/3297/8621/files/10aeec148c1e955b5099ebf7d81d9295.png?v=1792930958
   Price: $19.99 USD
 - [Portable Plush Cat Cave Bed – Cozy Semi-Enclosed Pet Hideaway](https://ps1uq1-td.myshopify.com/products/portable-plush-cat-cave-bed-cozy-semi-enclosed-pet-hideaway): A Little Hideaway. A Softer Day. Give your pet a cozy corner of their own with the Portable Pet Cave Bed—a covered, plush-lined retreat for curling up at home. Does Your Pet Always Find the Most Sheltered Spot? Curling up beneath your blankets. Turning a quiet corner into their favorite nap spot. Choosing a snug nook over an open cushion. If your pet enjoys tucked-away spaces, a covered bed gives them a dedicated place to settle without borrowing yours. Meet Their New Favorite Nook This portable pet cave bed combines a soft fabric dome with a plush-lined interior and a generous open entrance. Your pet can curl up inside while still keeping an eye on the room. Softness Around Every Curl The fluffy lining and padded resting area create a cozy nest for everyday naps. Green and Red feature cream-colored lining, while Grey has a dark lining with a mixed gray-and-black fluffy rim. A Cozy Corner That Moves With Your Routine Use the fabric top handle to move the empty bed from the living room to a quiet bedroom corner. Set it down on a stable indoor surface and let your pet explore at their own pace. The handle is for moving the empty bed. This is a resting bed, not a pet carrier. Make It Their Own Shape: Gently reshape the bed after unpacking and fluff the lining. Place: Choose a quiet, dry indoor spot on a stable floor. Introduce: Let your pet sniff and explore without forcing them inside. Maintain: Remove loose fur regularly. Follow the attached care label before washing.
-  Updated: 2026-11-16T09:04:55Z
+  Updated: 2026-12-17T18:06:16Z
   Vendor: PSUQ
   Product Type: 
   Availability: Available
@@ -77,7 +77,7 @@
     Image: https://cdn.shopify.com/s/files/1/0778/3297/8621/files/02-bpt-pet-cave-plush-comfort_23b50fd0-c20f-49bd-a92c-4ecb03ea71e4.png?v=1793203499
     Price: $69.99 USD
 - [Foldable Cozy Pet Tent Bed](https://ps1uq1-td.myshopify.com/products/foldable-pet-tent-bed): Their Own Little Hideaway Give your small pet a cozy place that feels like their own. The Foldable Pet Tent Bed pairs a sheltered dome shape with an easy-to-enter arched doorway and a padded resting spot—ready for quiet moments in your home. A Cozy Corner, Just for Them If your pet gravitates toward tucked-away spots, this little tent offers an inviting place to curl up. The front opening lets them step in and out freely, while the raised sides create a more sheltered resting space. Sheltered, with Room to Breathe The tent’s curved shape creates a snug nook. A rear mesh panel adds ventilation, so the inside does not feel completely closed in. A Soft Spot to Settle In The matching padded floor gives small pets a comfortable place to rest, lounge, and watch the room from their own corner. A Simple Setup for Their Space The lightweight tent uses curved support rods to hold its dome shape. Place it on a flat, dry indoor surface where your pet already likes to relax. Choose Their Color Pick Green Warm or Orange Warm. Both options are the same M size, recommended for pets up to 5.5 lb (2.5 kg). Please check your pet’s body length and preferred sleeping position before ordering. Product Details Style: Foldable dome-style pet tent bed Available size: M only Recommended pet weight: Up to 5.5 lb (2.5 kg) Available colors: Green Warm and Orange Warm Design: Arched entrance, padded resting floor, rear mesh panel, curved support rods Suggested placement: Flat, dry indoor surface Frequently Asked Questions Will it fit my cat? This listing offers size M for pets up to 5.5 lb. Please compare the tent with your pet’s length and how much room they like when curled up; weight alone cannot guarantee fit. Which colors can I choose? Green Warm and Orange Warm are the two available options. Is the tent completely enclosed? No. It has an open arched doorway and a rear mesh panel. Make a little room for their favorite new spot. Choose Green Warm or Orange Warm and give your small pet a cozy corner of their own.
-  Updated: 2026-11-03T17:50:03Z
+  Updated: 2026-12-17T18:06:16Z
   Vendor: PSUQ
   Product Type: 
   Availability: Available
@@ -91,14 +91,14 @@
     Image: https://cdn.shopify.com/s/files/1/0778/3297/8621/files/LOGO_2.png?v=1793338088
     Price: $69.99 USD
 - [Wooden Whack-a-Mole Cat Toy – Interactive Cat Puzzle | PSUQ](https://ps1uq1-td.myshopify.com/products/wooden-whack-a-mole-cat-toy): Keep your cat curious and entertained with this interactive wooden whack-a-mole cat toy. Featuring five holes and sliding mouse play, it's a fun way to encourage your cat's natural hunting instincts.
-  Updated: 2026-11-16T20:54:13Z
+  Updated: 2026-12-17T18:06:17Z
   Vendor: PSUQ
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0778/3297/8621/files/My_first_board_Create_a_realistic_lifestyle_ecommerce_photograph_wrCh5G53.jpg?v=1793694525
   Price: $69.99 USD
 - [Wall-Mounted & Floor-Standing Pet Bowl for Cats & Dogs | PSUQ](https://ps1uq1-td.myshopify.com/products/wall-mounted-floor-standing-pet-bowl): Discover the PSUQ pet feeding bowl with a 304 stainless steel insert. Designed for wall-mounted or floor-standing use, suitable for cats and dogs.
-  Updated: 2026-11-16T09:04:05Z
+  Updated: 2026-12-17T18:06:17Z
   Vendor: PSUQ
   Product Type: 
   Availability: Available
@@ -112,14 +112,14 @@
     Image: https://cdn.shopify.com/s/files/1/0778/3297/8621/files/wan25ai-image-edit-671c2733787b4ee9b49f18fc784db632-1.jpg?v=1793801444
     Price: $29.99 USD
 - [Cat Litter Trapping Mat – Anti-Tracking Litter Catcher | PSUQ](https://ps1uq1-td.myshopify.com/products/cat-litter-trapping-mat): Help reduce scattered cat litter with the PSUQ Cat Litter Trapping Mat. Designed to catch loose litter around your cat's litter box and make everyday cleanup easier.
-  Updated: 2026-11-16T09:03:24Z
+  Updated: 2026-12-17T18:06:17Z
   Vendor: PSUQ
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0778/3297/8621/files/28d015d04471e7934f7dba76e9997f9d.jpg?v=1794036094
   Price: $59.99 USD
 - [Foldable Pet Grooming Hammock Stand for Cats & Dogs | PSUQ](https://ps1uq1-td.myshopify.com/products/foldable-pet-grooming-hammock-stand): Make pet bathing and grooming more convenient with the PSUQ Foldable Pet Grooming Hammock Stand. Features a folding metal frame and supportive fabric surface. Available in three colors.
-  Updated: 2026-11-16T09:03:44Z
+  Updated: 2026-12-17T18:06:18Z
   Vendor: PSUQ
   Product Type: 
   Availability: Available
@@ -137,7 +137,7 @@
     Image: https://cdn.shopify.com/s/files/1/0778/3297/8621/files/bf684c4cd83b4b1e188a648d5bb6661b.jpg?v=1794124664
     Price: $69.99 USD
 - [Floating Pet Water Bowl – Anti-Splash Bowl for Cats & Dogs | PSUQ](https://ps1uq1-td.myshopify.com/products/floating-pet-water-bowl): Help reduce water splashes with the PSUQ Floating Pet Water Bowl. Designed with a floating drinking plate for cats and dogs. Available in four colors.
-  Updated: 2026-11-16T08:56:22Z
+  Updated: 2026-12-17T18:06:18Z
   Vendor: PSUQ
   Product Type: 
   Availability: Available
@@ -159,7 +159,7 @@
     Image: https://cdn.shopify.com/s/files/1/0778/3297/8621/files/6ff7d5528715baa848ad7fd10a88c405.jpg?v=1794142463
     Price: $39.99 USD
 - [Center Console Dog Car Seat for Small Dogs | PSUQ](https://ps1uq1-td.myshopify.com/products/center-console-dog-car-seat): Give your small dog a cozy place during car rides with the PSUQ Center Console Dog Car Seat. Features a padded interior, structured sides and convenient attachment straps. Available in black and gray.
-  Updated: 2026-12-16T01:23:43Z
+  Updated: 2026-12-17T18:06:18Z
   Vendor: PSUQ
   Product Type: 
   Availability: Available
@@ -173,7 +173,7 @@
     Image: https://cdn.shopify.com/s/files/1/0778/3297/8621/files/02_5f7caab6-59b9-4032-b090-22b4cb1d8efd.webp?v=1795008515
     Price: $38.88 USD
 - [Cat Grooming Apron for Brushing & Nail Trimming | PSUQ](https://ps1uq1-td.myshopify.com/products/cat-grooming-apron): Make routine cat care more manageable with the PSUQ Cat Grooming Apron. Features a wearable design with leg openings and two thickness options.
-  Updated: 2026-11-16T09:02:46Z
+  Updated: 2026-12-17T18:06:18Z
   Vendor: PSUQ
   Product Type: 
   Availability: Available
@@ -187,7 +187,7 @@
     Image: https://cdn.shopify.com/s/files/1/0778/3297/8621/files/f435297c119c3e1c80acf1f2f88663b3.png?v=1794567892
     Price: $19.99 USD
 - [Reflective Dog Harness S–3XL | PSUQ TrailFit H1](https://ps1uq1-td.myshopify.com/products/psuq-trailfit-h1-reflective-dog-harness): Shop the PSUQ TrailFit H1 reflective dog harness in 6 colors, S–3XL. Breathable, water-resistant fit with a 150 cm matching leash gift.
-  Updated: 2026-11-21T07:30:40Z
+  Updated: 2026-12-17T18:06:19Z
   Vendor: PSUQ
   Product Type: 
   Availability: Available
@@ -337,7 +337,7 @@
     Image: https://cdn.shopify.com/s/files/1/0778/3297/8621/files/13.webp?v=1795004072
     Price: $24.99 USD
 - [Service Dog Vest L–XL | PSUQ TrailGuard H1](https://ps1uq1-td.myshopify.com/products/psuq-trailguard-h1-service-dog-vest): Shop the PSUQ TrailGuard H1 adjustable service dog vest in 8 colors, sizes L–XL. Features a visible SERVICE DOG panel and secure side-release buckle.
-  Updated: 2026-11-23T06:42:53Z
+  Updated: 2026-12-17T18:06:19Z
   Vendor: PSUQ
   Product Type: 
   Availability: Available
@@ -407,7 +407,7 @@
     Image: https://cdn.shopify.com/s/files/1/0778/3297/8621/files/6682ad5515321c55178ad7120c4b46ec_3e61c342-9e27-42cf-a301-afe151b79109.jpg?v=1795160419
     Price: $39.80 USD
 - [3.8L Gravity Pet Water Dispenser | tailkindco](https://ps1uq1-td.myshopify.com/products/3-8l-gravity-pet-water-dispenser): Shop the tailkindco 3.8L gravity pet water dispenser in three colors. A no-electricity, easy-to-clean waterer for cats and small, medium or large dogs.
-  Updated: 2026-11-28T12:20:37Z
+  Updated: 2026-12-17T18:06:19Z
   Vendor: tailkindco
   Product Type: 
   Availability: Available
@@ -425,7 +425,7 @@
     Image: https://cdn.shopify.com/s/files/1/0778/3297/8621/files/ae23adf31426bcb3274de6c9e914d6f3_9687ad91-40d1-4644-b2d1-60f32585c673.jpg?v=1795595454
     Price: $23.80 USD
 - [Christmas Dog Toy 3-Piece Set | tailkindco](https://ps1uq1-td.myshopify.com/products/christmas-dog-toy-3-piece-set): Shop the tailkindco Christmas dog toy 3-piece set in Santa or Snowman styles. Each set includes a plush toy, tennis ball and knotted chew rope.
-  Updated: 2026-11-28T10:31:55Z
+  Updated: 2026-12-17T18:06:20Z
   Vendor: PSUQ
   Product Type: 
   Availability: Available
@@ -439,7 +439,7 @@
     Image: https://cdn.shopify.com/s/files/1/0778/3297/8621/files/8e81ace457c6e8661e2b1ad6f1960eca.jpg?v=1795597136
     Price: $19.99 USD
 - [Women's 2-Piece Contrast Stripe Outfit, Half Zip Long Sleeve Sweatshirt & Drawstring Wide Leg Pants, Loose Casual Lounge Tracksuit for Fall & Winter](https://ps1uq1-td.myshopify.com/products/womens-2-piece-contrast-stripe-outfit-half-zip-long-sleeve-sweatshirt-drawstring-wide-leg-pants-loose-casual-lounge-tracksuit-for-fall-winter)
-  Updated: 2026-12-11T17:29:33Z
+  Updated: 2026-12-17T18:06:20Z
   Vendor: PSUQ
   Product Type: 
   Availability: Available
@@ -605,7 +605,7 @@
     Image: https://cdn.shopify.com/s/files/1/0778/3297/8621/files/999eb5769e7348318c7f0ac7f3d4de36_tplv-fhlh96nyum-origin-jpeg.jpg?v=1796887728
     Price: $79.98 USD
 - [Women European American Retro Elegant Top, Leopard Print Collar Asymmetric Ruffle Detail, Slim Fit Lace Long Sleeve T-Shirt, Design Casual Going Out Blouse](https://ps1uq1-td.myshopify.com/products/women-european-american-retro-elegant-top-leopard-print-collar-asymmetric-ruffle-detail-slim-fit-lace-long-sleeve-t-shirt-design-casual-going-out-blouse)
-  Updated: 2026-12-11T13:37:04Z
+  Updated: 2026-12-17T18:06:20Z
   Vendor: PSUQ
   Product Type: 
   Availability: Available
@@ -623,7 +623,7 @@
     Image: https://cdn.shopify.com/s/files/1/0778/3297/8621/files/93fddf3d4afa405f9b0ed4484a1cbf3f_tplv-fhlh96nyum-origin-jpeg.jpg?v=1796887731
     Price: $47.36 USD
 - [Women Mid Length Lapel Coat, Classic Single Breasted Design, Casual Loose Fit Overcoat, Daily Commute Outerwear for Ladies](https://ps1uq1-td.myshopify.com/products/women-mid-length-lapel-coat-classic-single-breasted-design-casual-loose-fit-overcoat-daily-commute-outerwear-for-ladies)
-  Updated: 2026-12-11T11:06:59Z
+  Updated: 2026-12-17T18:06:20Z
   Vendor: PSUQ
   Product Type: 
   Availability: Available
@@ -749,7 +749,7 @@
     Image: https://cdn.shopify.com/s/files/1/0778/3297/8621/files/d6e9bc1e9f7e4a9d8dcb91d3a0a56ce6_tplv-fhlh96nyum-origin-jpeg.jpg?v=1796887734
     Price: $75.78 USD
 - [Women Cute Sweet Christmas Knit Sweater, Plaid Bow Embroidery Design, Casual Long Sleeve Pullover, Holiday Party Festive Outfit for Ladies Knitwear Womenswear](https://ps1uq1-td.myshopify.com/products/women-cute-sweet-christmas-knit-sweater-plaid-bow-embroidery-design-casual-long-sleeve-pullover-holiday-party-festive-outfit-for-ladies-knitwear-womenswear)
-  Updated: 2026-12-11T12:14:50Z
+  Updated: 2026-12-17T18:06:21Z
   Vendor: PSUQ
   Product Type: 
   Availability: Available
@@ -791,7 +791,7 @@
     Image: https://cdn.shopify.com/s/files/1/0778/3297/8621/files/8331aad02cb443d890cf9172613ed6b4_tplv-fhlh96nyum-origin-jpeg.jpg?v=1796887737
     Price: $67.78 USD
 - [Women Oversized Lazy Thick Knit Cardigan, Casual Loose Long Sleeve Sweater Jacket, Soft Warm Open Front Knit Outerwear for Fall Winter](https://ps1uq1-td.myshopify.com/products/women-oversized-lazy-thick-knit-cardigan-casual-loose-long-sleeve-sweater-jacket-soft-warm-open-front-knit-outerwear-for-fall-winter)
-  Updated: 2026-12-11T10:43:25Z
+  Updated: 2026-12-17T18:06:21Z
   Vendor: PSUQ
   Product Type: 
   Availability: Available
@@ -809,7 +809,7 @@
     Image: https://cdn.shopify.com/s/files/1/0778/3297/8621/files/f3344620d9204103849c6e17bc66df60_tplv-fhlh96nyum-origin-jpeg.jpg?v=1796887739
     Price: $67.36 USD
 - [Women Fashion Lazy Vibe Crochet Knit Shirt, Textured Weave Scoop Neck Design, Slimming Lightweight Long Sleeve Y2K Hot Girl Top, Casual Streetwear Blouse](https://ps1uq1-td.myshopify.com/products/women-fashion-lazy-vibe-crochet-knit-shirt-textured-weave-scoop-neck-design-slimming-lightweight-long-sleeve-y2k-hot-girl-top-casual-streetwear-blouse)
-  Updated: 2026-12-11T12:40:51Z
+  Updated: 2026-12-17T18:06:21Z
   Vendor: PSUQ
   Product Type: 
   Availability: Available
@@ -839,7 +839,7 @@
     Image: https://cdn.shopify.com/s/files/1/0778/3297/8621/files/7e277a6e37d143818b29d4ef73a04340_tplv-fhlh96nyum-origin-jpeg.jpg?v=1796887742
     Price: $40.66 USD
 - [Women Retro Street Style Distressed Washed Denim Flare Jeans, Low Rise Slimming Embroidered Detail Bell Bottom Pants, Casual Y2K Ladies Denim Trousers Womenswear Streetwear](https://ps1uq1-td.myshopify.com/products/women-retro-street-style-distressed-washed-denim-flare-jeans-low-rise-slimming-embroidered-detail-bell-bottom-pants-casual-y2k-ladies-denim-trousers-womenswear-streetwear)
-  Updated: 2026-12-11T09:41:38Z
+  Updated: 2026-12-17T18:06:21Z
   Vendor: PSUQ
   Product Type: 
   Availability: Available
@@ -857,7 +857,7 @@
     Image: https://cdn.shopify.com/s/files/1/0778/3297/8621/files/fecf0ee748754b6e8c5c6b4ffd19e49b_tplv-fhlh96nyum-origin-jpeg.jpg?v=1796887745
     Price: $74.22 USD
 - [Women Sophisticated Commuter Cape Jacket, Mandarin Collar with Chinese Knot Buttons, Long Sleeve Elegant Neo-Chinese Overcoat, Office Casual Outerwear for Ladies](https://ps1uq1-td.myshopify.com/products/women-sophisticated-commuter-cape-jacket-mandarin-collar-with-chinese-knot-buttons-long-sleeve-elegant-neo-chinese-overcoat-office-casual-outerwear-for-ladies)
-  Updated: 2026-12-11T17:49:51Z
+  Updated: 2026-12-17T18:06:22Z
   Vendor: PSUQ
   Product Type: 
   Availability: Available
@@ -879,7 +879,7 @@
     Image: https://cdn.shopify.com/s/files/1/0778/3297/8621/files/e62c2d8319aa4bd9b14c532f8091e349_tplv-fhlh96nyum-origin-jpeg.jpg?v=1796887748
     Price: $70.24 USD
 - [Women's European American Cami Romper, Off Shoulder High Waist Ruched Cinched Slim Fit Solid Color Short Jumpsuit, Casual Party 1-Piece Outfit](https://ps1uq1-td.myshopify.com/products/womens-european-american-cami-romper-off-shoulder-high-waist-ruched-cinched-slim-fit-solid-color-short-jumpsuit-casual-party-1-piece-outfit)
-  Updated: 2026-12-11T17:52:59Z
+  Updated: 2026-12-17T18:06:22Z
   Vendor: PSUQ
   Product Type: 
   Availability: Available
@@ -945,7 +945,7 @@
     Image: https://cdn.shopify.com/s/files/1/0778/3297/8621/files/c3f1ccf39bde4d77a054860c98aa9df9_tplv-fhlh96nyum-origin-jpeg_2c5a2701-3346-434f-ae10-595a102dd8d1.jpg?v=1796887751
     Price: $48.22 USD
 - [Short Double Breasted Wool Blend Coat for Women, Black Trim Lapel Collar Casual Fall Winter Outerwear](https://ps1uq1-td.myshopify.com/products/short-double-breasted-wool-blend-coat-for-women-black-trim-lapel-collar-casual-fall-winter-outerwear)
-  Updated: 2026-12-11T14:24:54Z
+  Updated: 2026-12-17T18:06:22Z
   Vendor: PSUQ
   Product Type: 
   Availability: Available
@@ -1151,7 +1151,7 @@
     Image: https://cdn.shopify.com/s/files/1/0778/3297/8621/files/61fa3cef8c314f16966c225f914efb1e_tplv-fhlh96nyum-origin-jpeg.jpg?v=1796887754
     Price: $79.98 USD
 - [Women's elegant V-neck pleated long sleeved shirt, irregular hem casual slim fit shirt](https://ps1uq1-td.myshopify.com/products/womens-elegant-v-neck-pleated-long-sleeved-shirt-irregular-hem-casual-slim-fit-shirt)
-  Updated: 2026-12-11T10:43:26Z
+  Updated: 2026-12-17T18:06:23Z
   Vendor: PSUQ
   Product Type: 
   Availability: Available
@@ -1173,7 +1173,7 @@
     Image: https://cdn.shopify.com/s/files/1/0778/3297/8621/files/f2e081f530d64130a4f251c8751b926c_tplv-fhlh96nyum-origin-jpeg.jpg?v=1796887757
     Price: $45.98 USD
 - [Women Lace Long Sleeve Jumpsuit, Belted High Waist Wide Leg Formal Party Romper](https://ps1uq1-td.myshopify.com/products/women-lace-long-sleeve-jumpsuit-belted-high-waist-wide-leg-formal-party-romper)
-  Updated: 2026-12-11T14:25:53Z
+  Updated: 2026-12-17T18:06:23Z
   Vendor: PSUQ
   Product Type: 
   Availability: Available
@@ -1211,7 +1211,7 @@
     Image: https://cdn.shopify.com/s/files/1/0778/3297/8621/files/d3b23a5591bd48f890aa7c2c25762759_tplv-fhlh96nyum-origin-jpeg.jpg?v=1796887759
     Price: $71.98 USD
 - [Women's new Chinese style buckle stand up collar lace top, hollowed out front slim fit long sleeved lace base shirt](https://ps1uq1-td.myshopify.com/products/womens-new-chinese-style-buckle-stand-up-collar-lace-top-hollowed-out-front-slim-fit-long-sleeved-lace-base-shirt)
-  Updated: 2026-12-11T10:23:00Z
+  Updated: 2026-12-17T18:06:23Z
   Vendor: PSUQ
   Product Type: 
   Availability: Available
@@ -1233,7 +1233,7 @@
     Image: https://cdn.shopify.com/s/files/1/0778/3297/8621/files/a92ac31857dc4373b3ae982ed32370cc_tplv-fhlh96nyum-origin-jpeg.jpg?v=1796887762
     Price: $41.98 USD
 - [Women's elegant asymmetrical off shoulder top, self tied waist long sleeved shirt](https://ps1uq1-td.myshopify.com/products/womens-elegant-asymmetrical-off-shoulder-top-self-tied-waist-long-sleeved-shirt)
-  Updated: 2026-12-11T12:00:25Z
+  Updated: 2026-12-17T18:06:23Z
   Vendor: PSUQ
   Product Type: 
   Availability: Available
@@ -1255,21 +1255,21 @@
     Image: https://cdn.shopify.com/s/files/1/0778/3297/8621/files/43d17fe4d2e9400cb48f1a536538ef6f_tplv-fhlh96nyum-origin-jpeg_5b1aff54-8e7d-4b94-bf22-acc55de03a3e.jpg?v=1796887764
     Price: $39.98 USD
 - [Women's Chunky Chain Baroque Pearl Necklace, Statement Geometric Square Pendant Choker, Irregular Pearl Link Chain Necklace, Bold Fashion Jewelry](https://ps1uq1-td.myshopify.com/products/womens-chunky-chain-baroque-pearl-necklace-statement-geometric-square-pendant-choker-irregular-pearl-link-chain-necklace-bold-fashion-jewelry): Material: Alloy + Iron + Acrylic Pearl + CopperWeight: 48gSize: 17.7 + 2 inches
-  Updated: 2026-12-11T09:20:21Z
+  Updated: 2026-12-17T18:06:24Z
   Vendor: PSUQ
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0778/3297/8621/files/71cfab2250604b5cbe1f71321c9eac99_tplv-fhlh96nyum-origin-jpeg.jpg?v=1796887767
   Price: $29.60 USD
 - [Women's Vintage French Style Double Layer Pearl Necklace, Elegant Gold Coin Pendant Tassel Choker, Layered Pearl Chain Necklace, Chic Luxury Fashion Jewelry](https://ps1uq1-td.myshopify.com/products/womens-vintage-french-style-double-layer-pearl-necklace-elegant-gold-coin-pendant-tassel-choker-layered-pearl-chain-necklace-chic-luxury-fashion-jewelry): Size: 15.7 + 2 inchesWeight: 12 gramsMaterial: Iron + Artificial Pearl + Glass
-  Updated: 2026-12-11T09:42:48Z
+  Updated: 2026-12-17T18:06:24Z
   Vendor: PSUQ
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0778/3297/8621/files/9c6f5248f12a464481ce7e583ef6b0ef_tplv-fhlh96nyum-origin-jpeg.jpg?v=1796887769
   Price: $24.40 USD
 - [Women's Plus Size Double Breasted  Coat, Long Slim Fit Winter Jacket with Fur Collar, Thick Warm Mid Length Overcoat, Chic Fall Winter Fashion](https://ps1uq1-td.myshopify.com/products/womens-plus-size-double-breasted-coat-long-slim-fit-winter-jacket-with-fur-collar-thick-warm-mid-length-overcoat-chic-fall-winter-fashion)
-  Updated: 2026-12-11T13:37:46Z
+  Updated: 2026-12-17T18:06:24Z
   Vendor: PSUQ
   Product Type: 
   Availability: Available
@@ -1403,7 +1403,7 @@
     Image: https://cdn.shopify.com/s/files/1/0778/3297/8621/files/8bbf6d52a1e74c36a08327b195dc4240_tplv-fhlh96nyum-origin-jpeg.jpg?v=1796887772
     Price: $90.60 USD
 - [Women's Faux Suede Long Sleeve Mini Dress, Stand Collar V Neck A-Line Fall Dress](https://ps1uq1-td.myshopify.com/products/womens-faux-suede-long-sleeve-mini-dress-stand-collar-v-neck-a-line-fall-dress)
-  Updated: 2026-12-11T12:41:10Z
+  Updated: 2026-12-17T18:06:24Z
   Vendor: PSUQ
   Product Type: 
   Availability: Available
@@ -1457,7 +1457,7 @@
     Image: https://cdn.shopify.com/s/files/1/0778/3297/8621/files/fa61484e5ce74dbeba2175068cf20f02_tplv-fhlh96nyum-origin-jpeg_6a3b7aa2-51a4-48c1-88ac-e73e6dcd35ab.jpg?v=1796887775
     Price: $63.98 USD
 - [Women’s Trendy Leopard Print Cami Dress, Boned Cinched Waist, Hollow Lace Lingerie Nightgown Set, Sexy Sleepwear for Honeymoon Valentine’s Day](https://ps1uq1-td.myshopify.com/products/women-s-trendy-leopard-print-cami-dress-boned-cinched-waist-hollow-lace-lingerie-nightgown-set-sexy-sleepwear-for-honeymoon-valentine-s-day)
-  Updated: 2026-12-11T09:33:11Z
+  Updated: 2026-12-17T18:06:25Z
   Vendor: PSUQ
   Product Type: 
   Availability: Available
@@ -1495,7 +1495,7 @@
     Image: https://cdn.shopify.com/s/files/1/0778/3297/8621/files/342a5ba6cc98404481165297849fed5f_tplv-fhlh96nyum-origin-jpeg_eb5578f4-50d7-4330-ad8e-e85a58bf4a10.jpg?v=1796887778
     Price: $45.78 USD
 - [Women’s Elegant Deep V Neck Sleeveless Mini Dress, Ruffle Hem Slim Fit Party Cocktail Dress for Women](https://ps1uq1-td.myshopify.com/products/women-s-elegant-deep-v-neck-sleeveless-mini-dress-ruffle-hem-slim-fit-party-cocktail-dress-for-women)
-  Updated: 2026-12-11T12:01:21Z
+  Updated: 2026-12-17T18:06:25Z
   Vendor: PSUQ
   Product Type: 
   Availability: Available
@@ -1517,7 +1517,7 @@
     Image: https://cdn.shopify.com/s/files/1/0778/3297/8621/files/5895576236c54cb49645fe0488e692bb_tplv-fhlh96nyum-origin-jpeg_8b6c435a-950b-4756-b9a0-fe02b430123d.jpg?v=1796887780
     Price: $41.78 USD
 - [Women’s Chic Floral Print Square Neck Flutter Ruffle Sleeve Short Nightgown, Elegant Casual Sleepwear Loungewear Dress for Indoor](https://ps1uq1-td.myshopify.com/products/women-s-chic-floral-print-square-neck-flutter-ruffle-sleeve-short-nightgown-elegant-casual-sleepwear-loungewear-dress-for-indoor)
-  Updated: 2026-12-11T11:16:21Z
+  Updated: 2026-12-17T18:06:25Z
   Vendor: PSUQ
   Product Type: 
   Availability: Available
@@ -1539,7 +1539,7 @@
     Image: https://cdn.shopify.com/s/files/1/0778/3297/8621/files/ec6d9239ceb24861a712e8e3e35275ec_tplv-fhlh96nyum-origin-jpeg.jpg?v=1796887783
     Price: $43.36 USD
 - [Women’s Festive Christmas Mock Neck Lace Patchwork Dress, Elegant Romantic Slim Dress for Holiday Dinner, Cocktail Party & Date Night](https://ps1uq1-td.myshopify.com/products/women-s-festive-christmas-mock-neck-lace-patchwork-dress-elegant-romantic-slim-dress-for-holiday-dinner-cocktail-party-date-night)
-  Updated: 2026-12-11T11:18:56Z
+  Updated: 2026-12-17T18:06:25Z
   Vendor: PSUQ
   Product Type: 
   Availability: Available
@@ -1593,7 +1593,7 @@
     Image: https://cdn.shopify.com/s/files/1/0778/3297/8621/files/c20f45701abc4109b991d4dc7d6e4028_tplv-fhlh96nyum-origin-jpeg.jpg?v=1796887786
     Price: $70.70 USD
 - [Women's Velvet Floral Mini Dress, Deep V Neck Lace Trim Long Sleeve Bodycon Dress](https://ps1uq1-td.myshopify.com/products/womens-velvet-floral-mini-dress-deep-v-neck-lace-trim-long-sleeve-bodycon-dress)
-  Updated: 2026-12-11T09:10:30Z
+  Updated: 2026-12-17T18:06:26Z
   Vendor: PSUQ
   Product Type: 
   Availability: Available
@@ -1619,7 +1619,7 @@
     Image: https://cdn.shopify.com/s/files/1/0778/3297/8621/files/bd7c049258d0422389ad9263b3a6c42f_tplv-fhlh96nyum-origin-jpeg.jpg?v=1796887789
     Price: $53.98 USD
 - [Women’s Classic Solid V Neck Bodycon Dress, Slim Fitted Solid Color Wrap V Neck Midi Dress for Club, Date Night and Wedding Guest](https://ps1uq1-td.myshopify.com/products/women-s-classic-solid-v-neck-bodycon-dress-slim-fitted-solid-color-wrap-v-neck-midi-dress-for-club-date-night-and-wedding-guest)
-  Updated: 2026-12-11T14:26:08Z
+  Updated: 2026-12-17T18:06:26Z
   Vendor: PSUQ
   Product Type: 
   Availability: Available
@@ -1641,7 +1641,7 @@
     Image: https://cdn.shopify.com/s/files/1/0778/3297/8621/files/e1d4bbfbd8994e2db5db58660882e005_tplv-fhlh96nyum-origin-jpeg.jpg?v=1796887791
     Price: $52.24 USD
 - [Women's half zip sleeveless tennis dress with pockets and built-in shorts for anti glare sports mini dress](https://ps1uq1-td.myshopify.com/products/womens-half-zip-sleeveless-tennis-dress-with-pockets-and-built-in-shorts-for-anti-glare-sports-mini-dress)
-  Updated: 2026-12-11T14:27:35Z
+  Updated: 2026-12-17T18:06:27Z
   Vendor: PSUQ
   Product Type: 
   Availability: Available
@@ -1659,7 +1659,7 @@
     Image: https://cdn.shopify.com/s/files/1/0778/3297/8621/files/64708d1af90b41af8468fc57089525af_tplv-fhlh96nyum-origin-jpeg.jpg?v=1796887794
     Price: $53.98 USD
 - [Women’s Vintage Alt Y2K Butterfly Print V-Neck Crop Knit Top, Casual Fringe Hem Grunge Slim Fit Long Sleeve Tee for Streetwear](https://ps1uq1-td.myshopify.com/products/women-s-vintage-alt-y2k-butterfly-print-v-neck-crop-knit-top-casual-fringe-hem-grunge-slim-fit-long-sleeve-tee-for-streetwear)
-  Updated: 2026-12-11T17:31:57Z
+  Updated: 2026-12-17T18:06:27Z
   Vendor: PSUQ
   Product Type: 
   Availability: Available
@@ -1677,7 +1677,7 @@
     Image: https://cdn.shopify.com/s/files/1/0778/3297/8621/files/ae60136521544941af57e8bb68ff679e_tplv-fhlh96nyum-origin-jpeg.jpg?v=1796887796
     Price: $37.78 USD
 - [Women’s Elegant Bell Sleeve Mermaid Mini Dress, High End Slim Fit Short Party Cocktail Dress for Women](https://ps1uq1-td.myshopify.com/products/women-s-elegant-bell-sleeve-mermaid-mini-dress-high-end-slim-fit-short-party-cocktail-dress-for-women)
-  Updated: 2026-12-11T12:02:48Z
+  Updated: 2026-12-17T18:06:27Z
   Vendor: PSUQ
   Product Type: 
   Availability: Available
@@ -1695,7 +1695,7 @@
     Image: https://cdn.shopify.com/s/files/1/0778/3297/8621/files/02fa67686c724cddaa3f1001b97340be_tplv-fhlh96nyum-origin-jpeg.jpg?v=1796887798
     Price: $63.36 USD
 - [Women’s Off Shoulder Hand Crochet Lace Trim Patchwork Knit Sweater Dress, Detachable Long Sleeve Elegant Bodycon Midi Dress](https://ps1uq1-td.myshopify.com/products/women-s-off-shoulder-hand-crochet-lace-trim-patchwork-knit-sweater-dress-detachable-long-sleeve-elegant-bodycon-midi-dress)
-  Updated: 2026-12-11T11:16:38Z
+  Updated: 2026-12-17T18:06:27Z
   Vendor: PSUQ
   Product Type: 
   Availability: Available
@@ -1717,7 +1717,7 @@
     Image: https://cdn.shopify.com/s/files/1/0778/3297/8621/files/ca0736091a364ccea5fd9aed3f23616c_tplv-fhlh96nyum-origin-jpeg_a8f9b0ad-2dcd-42b7-bacc-022691c46894.jpg?v=1796887801
     Price: $53.96 USD
 - [Women’s Vintage Elegant Mock Neck Puff Sleeve Lace Panel Mermaid Dress, Cinched Waist Slim Fit Party Cocktail Dress](https://ps1uq1-td.myshopify.com/products/women-s-vintage-elegant-mock-neck-puff-sleeve-lace-panel-mermaid-dress-cinched-waist-slim-fit-party-cocktail-dress)
-  Updated: 2026-12-11T13:38:39Z
+  Updated: 2026-12-17T18:06:28Z
   Vendor: PSUQ
   Product Type: 
   Availability: Available
@@ -1783,7 +1783,7 @@
     Image: https://cdn.shopify.com/s/files/1/0778/3297/8621/files/ea9950359e5b4ba5b87b89239b1b82c8_tplv-fhlh96nyum-origin-jpeg.jpg?v=1796887804
     Price: $75.78 USD
 - [Women's Festive Christmas Bandeau Mini Dress Set, 3-Piece Holiday Party Outfit with Santa Hat and 2 Bracelets, Sexy Xmas Costume for Club, Date Night, Holiday Gatherings](https://ps1uq1-td.myshopify.com/products/womens-festive-christmas-bandeau-mini-dress-set-3-piece-holiday-party-outfit-with-santa-hat-and-2-bracelets-sexy-xmas-costume-for-club-date-night-holiday-gatherings)
-  Updated: 2026-12-11T14:26:57Z
+  Updated: 2026-12-17T18:06:28Z
   Vendor: PSUQ
   Product Type: 
   Availability: Available
@@ -1801,7 +1801,7 @@
     Image: https://cdn.shopify.com/s/files/1/0778/3297/8621/files/26537d8a1e35487db6644307cb655b38_tplv-fhlh96nyum-origin-jpeg.jpg?v=1796887806
     Price: $44.22 USD
 - [Women's Winter Soft and Fluffy Home Casual Sleepwear 3-Piece Set, Sleeveless Tank Top+Shorts+Open Collar Woolen Sweater](https://ps1uq1-td.myshopify.com/products/womens-winter-soft-and-fluffy-home-casual-sleepwear-3-piece-set-sleeveless-tank-top-shorts-open-collar-woolen-sweater)
-  Updated: 2026-12-11T17:33:18Z
+  Updated: 2026-12-17T18:06:28Z
   Vendor: PSUQ
   Product Type: 
   Availability: Available
@@ -2007,7 +2007,7 @@
     Image: https://cdn.shopify.com/s/files/1/0778/3297/8621/files/c4b0e329932d46da885878ffd08b67fc_tplv-fhlh96nyum-origin-jpeg.jpg?v=1796887809
     Price: $59.98 USD
 - [Women’s Delicate Lace High Waist Bodycon Skirt, Slimming Hip Wrap Skirt, Elegant Solid Lace Skirt for Date Night Club and Casual Outing](https://ps1uq1-td.myshopify.com/products/women-s-delicate-lace-high-waist-bodycon-skirt-slimming-hip-wrap-skirt-elegant-solid-lace-skirt-for-date-night-club-and-casual-outing)
-  Updated: 2026-12-11T14:26:34Z
+  Updated: 2026-12-17T18:06:28Z
   Vendor: PSUQ
   Product Type: 
   Availability: Available
@@ -2033,7 +2033,7 @@
     Image: https://cdn.shopify.com/s/files/1/0778/3297/8621/files/b63fcdba81384e258adadf77c4e49d23_tplv-fhlh96nyum-origin-jpeg.jpg?v=1796887812
     Price: $45.78 USD
 - [Women's loose casual hoodie with pet pocket, long sleeved kangaroo sports shirt, suitable for cat lovers](https://ps1uq1-td.myshopify.com/products/womens-loose-casual-hoodie-with-pet-pocket-long-sleeved-kangaroo-sports-shirt-suitable-for-cat-lovers)
-  Updated: 2026-12-11T17:32:03Z
+  Updated: 2026-12-17T18:06:29Z
   Vendor: PSUQ
   Product Type: 
   Availability: Available
@@ -2239,7 +2239,7 @@
     Image: https://cdn.shopify.com/s/files/1/0778/3297/8621/files/70e5b5b3fd764b8b9971458b3807e815_tplv-fhlh96nyum-origin-jpeg.jpg?v=1796887816
     Price: $57.98 USD
 - [Women's Coquette V-Neck Lace Panel Slim Blouse, Long Sleeve Faux 2-Piece Tie Waist A-Line Casual Top, Flattering Going Out Womenswear Shirt](https://ps1uq1-td.myshopify.com/products/womens-coquette-v-neck-lace-panel-slim-blouse-long-sleeve-faux-2-piece-tie-waist-a-line-casual-top-flattering-going-out-womenswear-shirt)
-  Updated: 2026-12-11T10:56:12Z
+  Updated: 2026-12-17T18:06:29Z
   Vendor: PSUQ
   Product Type: 
   Availability: Available
@@ -2269,7 +2269,7 @@
     Image: https://cdn.shopify.com/s/files/1/0778/3297/8621/files/3ed93b9d414d41849240a74212657ffe_tplv-fhlh96nyum-origin-jpeg.jpg?v=1796887819
     Price: $51.36 USD
 - [Women’s Cami Boned Cinched Waist Dress, Sexy Hollow Out Lace Lingerie Nightgown Set, Slim Fit Sleepwear for Bedroom](https://ps1uq1-td.myshopify.com/products/women-s-cami-boned-cinched-waist-dress-sexy-hollow-out-lace-lingerie-nightgown-set-slim-fit-sleepwear-for-bedroom)
-  Updated: 2026-12-11T09:07:04Z
+  Updated: 2026-12-17T18:06:29Z
   Vendor: PSUQ
   Product Type: 
   Availability: Available
@@ -2307,7 +2307,7 @@
     Image: https://cdn.shopify.com/s/files/1/0778/3297/8621/files/6073fb3308d24325a1f68ed7ff656f4e_tplv-fhlh96nyum-origin-jpeg.jpg?v=1796887822
     Price: $45.76 USD
 - [Women’s Leopard Print Cami Boned Cinched Waist Dress, Sexy Hollow Out Lace Lingerie Nightgown Set, Slim Fit Bedroom Sleepwear](https://ps1uq1-td.myshopify.com/products/women-s-leopard-print-cami-boned-cinched-waist-dress-sexy-hollow-out-lace-lingerie-nightgown-set-slim-fit-bedroom-sleepwear)
-  Updated: 2026-12-11T11:16:55Z
+  Updated: 2026-12-17T18:06:30Z
   Vendor: PSUQ
   Product Type: 
   Availability: Available
@@ -2361,7 +2361,7 @@
     Image: https://cdn.shopify.com/s/files/1/0778/3297/8621/files/325c07bd54cd4894a79f887fb9907e01_tplv-fhlh96nyum-origin-jpeg_b7fe5d1b-1f27-489a-9f43-41f5c9b3ba51.jpg?v=1796887824
     Price: $45.74 USD
 - [Women's Ruffle V Neck Blouse, Long Puff Sleeve Loose Casual Shirt](https://ps1uq1-td.myshopify.com/products/womens-ruffle-v-neck-blouse-long-puff-sleeve-loose-casual-shirt)
-  Updated: 2026-12-11T13:55:02Z
+  Updated: 2026-12-17T18:06:30Z
   Vendor: PSUQ
   Product Type: 
   Availability: Available
@@ -2487,7 +2487,7 @@
     Image: https://cdn.shopify.com/s/files/1/0778/3297/8621/files/a788a22bb0ba42768ca5555a60a8ccf3_tplv-fhlh96nyum-origin-jpeg.jpg?v=1796887827
     Price: $35.98 USD
 - [Women White Low Waist Drawstring Flared Sweatpants, Y2K Low Rise Micro Bootcut Lounge Pants, Soft Stretch Casual Trousers Match Crop Tops For Daily Streetwear #tiktokshopmademebuyit #flaredpants #y2kfashion #sweatpants](https://ps1uq1-td.myshopify.com/products/women-white-low-waist-drawstring-flared-sweatpants-y2k-low-rise-micro-bootcut-lounge-pants-soft-stretch-casual-trousers-match-crop-tops-for-daily-streetwear-tiktokshopmademebuyit-flaredpants-y2kfashion-sweatpants)
-  Updated: 2026-12-11T12:02:14Z
+  Updated: 2026-12-17T18:06:30Z
   Vendor: PSUQ
   Product Type: 
   Availability: Available
@@ -2580,7 +2580,7 @@
   Updated: 2026-12-16T19:08:35Z
   Total Products: 1
 - [Pet Care](https://ps1uq1-td.myshopify.com/collections/pet-care): Shop pet care essentials at PSUQ. Discover everyday grooming, dental care, hygiene, and cleaning products for your furry friends
-  Updated: 2026-12-16T19:08:35Z
+  Updated: 2026-12-17T12:18:19Z
   Total Products: 9
 - [Toys & Play](https://ps1uq1-td.myshopify.com/collections/toys-play): Shop fun and interactive pet toys at PSUQ. Discover engaging toys and playtime essentials for dogs and cats, designed to keep your furry friends active, entertained, and happy.
   Updated: 2026-12-16T19:08:35Z
@@ -2592,7 +2592,7 @@
   Updated: 2026-12-16T19:08:35Z
   Total Products: 2
 - [Best Sellers](https://ps1uq1-td.myshopify.com/collections/best-sellers): Explore featured pet essentials at PSUQ. Discover carefully selected products for dogs and cats, including pet care, toys, comfort, and everyday supplies.
-  Updated: 2026-12-16T19:08:35Z
+  Updated: 2026-12-17T12:18:19Z
   Total Products: 4
 - [Clothing](https://ps1uq1-td.myshopify.com/collections/clothing)
   Updated: 2026-12-16T19:08:35Z
