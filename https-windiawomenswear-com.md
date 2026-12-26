@@ -87,7 +87,7 @@ your agent can transact everywhere.
 - Contact Email: info@windiawomenswear.com
 - Contact Phone: +64273475657
 - Address: 83B Western Road, Ngongotaha, Rotorua, New Zealand
-- Updated At: 2026-12-18T01:30:21.606Z
+- Updated At: 2026-12-26T01:03:19.981Z
 
 Windia is an online womenswear store at https://windiawomenswear.com, featuring everyday clothing, occasionwear, outerwear, activewear and dancewear.
 
@@ -96,7 +96,7 @@ Use the linked product and collection pages to understand our range. Consult eac
 ## Products
 
 - [Women's Puff-Sleeve Hooded Drawstring Sweatshirt](https://windiawomenswear.com/products/womens-hooded-casual-sweatshirt-puff-sleeve-drawstring-hoodie): Discover Windia's women's hooded sweatshirt with a drawstring hood and stretchy polyester/spandex blend. Nine colours and sizes S–2XL for everyday layering.
-  Updated: 2026-12-16T19:20:24Z
+  Updated: 2026-12-25T00:00:02Z
   Vendor: Sehe Fashion
   Product Type: Hoodie
   Availability: Available
@@ -282,7 +282,7 @@ Use the linked product and collection pages to understand our range. Consult eac
     Image: https://cdn.shopify.com/s/files/1/0792/2430/7909/files/womens-puff-sleeve-drawstring-hooded-sweatshirt-dark-brown-front.webp?v=1796855857
     Price: $49.99 USD
 - [Women's Silk Satin Camisole & Shorts Pajama Set](https://windiawomenswear.com/products/luxurious-mulberry-silk-pajamas-set): Discover Windia's silk satin pajama set with a sleeveless V-neck top and matching shorts. Seven listed colours and sizes M–2XL for relaxed evenings at home.
-  Updated: 2026-12-16T19:20:25Z
+  Updated: 2026-12-25T00:00:03Z
   Vendor: Esa Silk
   Product Type: Pajama Set
   Availability: Available
@@ -400,7 +400,7 @@ Use the linked product and collection pages to understand our range. Consult eac
     Image: https://cdn.shopify.com/s/files/1/0792/2430/7909/files/womens-silk-satin-camisole-shorts-pajama-set-navy-10.webp?v=1796869519
     Price: $162.99 USD
 - [Women's Cropped Sheepskin Leather Bomber Jacket | Windia](https://windiawomenswear.com/products/cropped-sheepskin-leather-bomber): Discover Windia's cropped sheepskin leather jacket with statement lapels, shoulder tabs and buckle detailing. Seven colours and sizes S–L for layered outfits.
-  Updated: 2026-12-16T19:20:25Z
+  Updated: 2026-12-25T00:00:02Z
   Vendor: Hongxia
   Product Type: Jackets
   Availability: Available
@@ -490,7 +490,7 @@ Use the linked product and collection pages to understand our range. Consult eac
     Image: https://cdn.shopify.com/s/files/1/0792/2430/7909/files/cropped-sheepskin-leather-bomber-jackets-image-02.webp?v=1794205817
     Price: $349.99 USD
 - [Wool Coat with Detachable Fox Fur Collar | Windia](https://windiawomenswear.com/products/luxury-wool-coat-with-detachable-fox-fur-collar): Discover Windia's long wool coat with detachable fox fur collar and cuffs, a matching waist belt and polyester lining. Available in four colours, S–L.
-  Updated: 2026-12-16T19:20:25Z
+  Updated: 2026-12-25T00:00:03Z
   Vendor: Hongxia
   Product Type: Coat
   Availability: Available
@@ -508,7 +508,7 @@ Use the linked product and collection pages to understand our range. Consult eac
     Image: https://cdn.shopify.com/s/files/1/0792/2430/7909/files/wool-coat-with-detachable-fox-fur-collar-coat-image-21.webp?v=1794205832
     Price: $459.99 USD
   - [S / Tan](https://windiawomenswear.com/products/luxury-wool-coat-with-detachable-fox-fur-collar?variant=46469955616965)
-    Availability: Available
+    Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/0792/2430/7909/files/wool-coat-with-detachable-fox-fur-collar-coat-image-22.webp?v=1794205781
     Price: $459.99 USD
   - [M / White](https://windiawomenswear.com/products/luxury-wool-coat-with-detachable-fox-fur-collar?variant=46469718081733)
@@ -524,7 +524,7 @@ Use the linked product and collection pages to understand our range. Consult eac
     Image: https://cdn.shopify.com/s/files/1/0792/2430/7909/files/wool-coat-with-detachable-fox-fur-collar-coat-image-21.webp?v=1794205832
     Price: $459.99 USD
   - [M / Tan](https://windiawomenswear.com/products/luxury-wool-coat-with-detachable-fox-fur-collar?variant=46469955649733)
-    Availability: Available
+    Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/0792/2430/7909/files/wool-coat-with-detachable-fox-fur-collar-coat-image-22.webp?v=1794205781
     Price: $459.99 USD
   - [L / White](https://windiawomenswear.com/products/luxury-wool-coat-with-detachable-fox-fur-collar?variant=46469718114501)
@@ -540,11 +540,11 @@ Use the linked product and collection pages to understand our range. Consult eac
     Image: https://cdn.shopify.com/s/files/1/0792/2430/7909/files/wool-coat-with-detachable-fox-fur-collar-coat-image-21.webp?v=1794205832
     Price: $459.99 USD
   - [L / Tan](https://windiawomenswear.com/products/luxury-wool-coat-with-detachable-fox-fur-collar?variant=46469955682501)
-    Availability: Available
+    Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/0792/2430/7909/files/wool-coat-with-detachable-fox-fur-collar-coat-image-22.webp?v=1794205781
     Price: $459.99 USD
 - [Women's Cotton V-Neck Shorts Set | Windia](https://windiawomenswear.com/products/womens-cotton-v-neck-shorts-set): White 100% cotton V-neck shorts set with a short-sleeve top and drawstring shorts. Explore sizes S–L and the garment measurements at Windia.
-  Updated: 2026-12-16T19:20:26Z
+  Updated: 2026-12-25T00:00:05Z
   Vendor: Dongguan Luqi Clothing Co., Ltd.
   Product Type: Shorts Set
   Availability: Available
@@ -562,7 +562,7 @@ Use the linked product and collection pages to understand our range. Consult eac
     Image: https://cdn.shopify.com/s/files/1/0792/2430/7909/files/womens-cotton-v-neck-shorts-set-windia-white-front-main-variant-image.webp?v=1796257437
     Price: $74.99 USD
 - [Women's Cable-Knit Sweater & Pants Set | Windia](https://windiawomenswear.com/products/womens-cashmere-knit-two-piece-set): Discover Windia's beige cable-knit two-piece set with an O-neck, long-sleeve sweater and full-length pants. Regular fit, sizes S–L. Hand wash cold.
-  Updated: 2026-12-16T19:20:26Z
+  Updated: 2026-12-25T00:00:05Z
   Vendor: Guangdong Yini High End Clothing Co., Ltd
   Product Type: Loungewear
   Availability: Available
@@ -580,7 +580,7 @@ Use the linked product and collection pages to understand our range. Consult eac
     Image: https://cdn.shopify.com/s/files/1/0792/2430/7909/files/womens-cable-knit-sweater-pants-two-piece-set-beige-variant-full-view.avif?v=1796180090
     Price: $179.99 USD
 - [Women's Cotton Sleeveless Maxi Dress | Windia](https://windiawomenswear.com/products/cotton-sleeveless-maxi-dress): Shop Windia's cotton sleeveless maxi dress with a tiered A-line skirt and open tie-back detail. Five colours in sizes S–L for easy summer styling.
-  Updated: 2026-12-16T19:20:26Z
+  Updated: 2026-12-25T00:00:05Z
   Vendor: Enyami
   Product Type: Maxi Dresses
   Availability: Available
@@ -646,7 +646,7 @@ Use the linked product and collection pages to understand our range. Consult eac
     Image: https://cdn.shopify.com/s/files/1/0792/2430/7909/files/cotton-sleeveless-maxi-dress-dresses-image-10.webp?v=1794205786
     Price: $119.99 USD
 - [Mulberry Silk Sleepwear Robe Set | Windia](https://windiawomenswear.com/products/luxury-100-mulberry-silk-sleepwear-robe-set): Shop Windia's mulberry silk sleepwear as a two-piece set, night dress or dressing gown. Five colours and sizes M–4XL for elegant evenings at home.
-  Updated: 2026-12-16T19:20:26Z
+  Updated: 2026-12-25T00:00:08Z
   Vendor: Yasha Silk
   Product Type: Sleepwear Set
   Availability: Available
@@ -694,7 +694,7 @@ Use the linked product and collection pages to understand our range. Consult eac
     Availability: Available
     Price: $139.99 USD
   - [Light Blue / 3XL / Dressing Gown](https://windiawomenswear.com/products/luxury-100-mulberry-silk-sleepwear-robe-set?variant=46492668100805)
-    Availability: Available
+    Availability: Not Available
     Price: $179.99 USD
   - [Light Blue / 4XL / 2 Piece Sets](https://windiawomenswear.com/products/luxury-100-mulberry-silk-sleepwear-robe-set?variant=46492668133573)
     Availability: Available
@@ -703,7 +703,7 @@ Use the linked product and collection pages to understand our range. Consult eac
     Availability: Available
     Price: $139.99 USD
   - [Light Blue / 4XL / Dressing Gown](https://windiawomenswear.com/products/luxury-100-mulberry-silk-sleepwear-robe-set?variant=46492668199109)
-    Availability: Available
+    Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/0792/2430/7909/files/mulberry-silk-sleepwear-robe-set-sleepwear-image-17.webp?v=1794205811
     Price: $179.99 USD
   - [Pink / M / 2 Piece Sets](https://windiawomenswear.com/products/luxury-100-mulberry-silk-sleepwear-robe-set?variant=46492668231877)
@@ -749,7 +749,7 @@ Use the linked product and collection pages to understand our range. Consult eac
     Availability: Available
     Price: $139.99 USD
   - [Pink / 3XL / Dressing Gown](https://windiawomenswear.com/products/luxury-100-mulberry-silk-sleepwear-robe-set?variant=46492668690629)
-    Availability: Available
+    Availability: Not Available
     Price: $179.99 USD
   - [Pink / 4XL / 2 Piece Sets](https://windiawomenswear.com/products/luxury-100-mulberry-silk-sleepwear-robe-set?variant=46492668723397)
     Availability: Available
@@ -758,7 +758,7 @@ Use the linked product and collection pages to understand our range. Consult eac
     Availability: Available
     Price: $139.99 USD
   - [Pink / 4XL / Dressing Gown](https://windiawomenswear.com/products/luxury-100-mulberry-silk-sleepwear-robe-set?variant=46492668788933)
-    Availability: Available
+    Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/0792/2430/7909/files/mulberry-silk-sleepwear-robe-set-sleepwear-image-08.webp?v=1794205805
     Price: $179.99 USD
   - [Tan / M / 2 Piece Sets](https://windiawomenswear.com/products/luxury-100-mulberry-silk-sleepwear-robe-set?variant=46492668821701)
@@ -804,7 +804,7 @@ Use the linked product and collection pages to understand our range. Consult eac
     Availability: Available
     Price: $139.99 USD
 - [Sheepskin Leather A-Line Mini Skirt | Windia](https://windiawomenswear.com/products/sheepskin-leather-a-line-mini-skirt-timeless-fashion-staple): Shop Windia's genuine sheepskin leather A-line mini skirt with a buckled waist and pocket details. Listed in Tan and Green, sizes S–XL.
-  Updated: 2026-12-16T19:20:27Z
+  Updated: 2026-12-25T00:00:05Z
   Vendor: Jancoco Max
   Product Type: Skirts
   Availability: Available
@@ -842,7 +842,7 @@ Use the linked product and collection pages to understand our range. Consult eac
     Image: https://cdn.shopify.com/s/files/1/0792/2430/7909/files/sheepskin-leather-a-line-mini-skirt-skirts-image-08.avif?v=1794205784
     Price: $239.99 USD
 - [Mulberry Silk Nightgown with Lace V-Neck, Sleeveless](https://windiawomenswear.com/products/mulberry-silk-nightgown): Shop Windia's mulberry silk nightgown with a lace-trimmed V-neck and crossed back straps. Ten listed colours, sizes XS–3XL, for elegant lounging.
-  Updated: 2026-12-16T19:20:27Z
+  Updated: 2026-12-25T00:00:24Z
   Vendor: Suzhou Yasha Silk Technology Co., Ltd
   Product Type: Nightgown
   Availability: Available
@@ -998,7 +998,7 @@ Use the linked product and collection pages to understand our range. Consult eac
     Availability: Available
     Price: $239.99 USD
 - [Lace Blazer & Pants Set | Women's Two-Piece Suit | Windia](https://windiawomenswear.com/products/lace-office-blazer-pants-set-womens-2-piece-suit): Discover Windia's lace blazer and pants set in Black or White. Notched lapels and wide-leg trousers create an elegant matching look. Listed sizes S–2XL.
-  Updated: 2026-12-16T19:20:27Z
+  Updated: 2026-12-25T00:00:18Z
   Vendor: Shenzhen Ou Sha Li Clothing Co., Ltd.
   Product Type: Blazer & Pant Set
   Availability: Available
@@ -1044,7 +1044,7 @@ Use the linked product and collection pages to understand our range. Consult eac
     Image: https://cdn.shopify.com/s/files/1/0792/2430/7909/files/lace-office-blazer-pants-set-suits-sets-image-02.avif?v=1794205780
     Price: $169.99 USD
 - [Embellished Maxi Dress | Long-Sleeve Evening Dress](https://windiawomenswear.com/products/hot-drilling-maxi-dress-long-sleeve-party-dress-for-women): Shop Windia's embellished long-sleeve maxi dress in Black or Pink. A slim silhouette and sparkling floral details for evening occasions. Listed sizes S–XL.
-  Updated: 2026-12-16T19:20:27Z
+  Updated: 2026-12-25T00:00:05Z
   Vendor: Shenzhen Ou Sha Li Clothing Co., Ltd
   Product Type: Dresses
   Availability: Available
@@ -1082,7 +1082,7 @@ Use the linked product and collection pages to understand our range. Consult eac
     Image: https://cdn.shopify.com/s/files/1/0792/2430/7909/files/hot-drilling-maxi-dress-pink-front-07.webp?v=1794372531
     Price: $179.99 USD
 - [Women's Sheepskin Leather Pants | High-Waist Style | Windia](https://windiawomenswear.com/products/womens-genuine-sheepskin-leather-motorcycle-pants): Shop Windia's Black sheepskin leather fashion pants with a high waist and zipper fly. A sleek look for boots, knits or blouses. Listed sizes S–XL.
-  Updated: 2026-12-16T19:20:28Z
+  Updated: 2026-12-25T00:00:16Z
   Vendor: Haining Jinkeke Clothing Co., Ltd
   Product Type: Pants
   Availability: Available
@@ -1104,7 +1104,7 @@ Use the linked product and collection pages to understand our range. Consult eac
     Image: https://cdn.shopify.com/s/files/1/0792/2430/7909/files/sheepskin-leather-motorcycle-pants-leather-pants-image-02.webp?v=1794205796
     Price: $320.00 USD
 - [Women's Long Wool Coat | Notched Collar | Windia](https://windiawomenswear.com/products/womens-cashmere-wool-coat-elegant-long-double-sided-spring-coat): Discover Windia's long wool coat with notched lapels and full sleeves. An elegant layer for tailored trousers or dresses. Listed sizes S–XL.
-  Updated: 2026-12-16T19:20:28Z
+  Updated: 2026-12-25T00:00:05Z
   Vendor: Tongxiang Longsen Apparel Co., Ltd.
   Product Type: Coat
   Availability: Available
@@ -1238,7 +1238,7 @@ Use the linked product and collection pages to understand our range. Consult eac
     Image: https://cdn.shopify.com/s/files/1/0792/2430/7909/files/womens-elegant-long-wool-coat-with-notched-lapels-pockets-wool-coats-image-06.avif?v=1794205801
     Price: $289.99 USD
 - [Beaded Blazer & Skirt Two-Piece Set | Windia](https://windiawomenswear.com/products/heavy-beaded-blazer-straight-skirt-two-piece-set): Discover Windia's beaded blazer and short skirt set in Black or White. Statement embellishment and an asymmetric jacket hem. Listed sizes S–L.
-  Updated: 2026-12-16T19:20:28Z
+  Updated: 2026-12-25T00:00:24Z
   Vendor: Zhuzhou Shuaitong  Co., Ltd
   Product Type: Blazer & Skirt
   Availability: Available
@@ -1268,7 +1268,7 @@ Use the linked product and collection pages to understand our range. Consult eac
     Image: https://cdn.shopify.com/s/files/1/0792/2430/7909/files/heavy-beaded-blazer-straight-skirt-two-piece-set-suits-sets-image-07.webp?v=1794205834
     Price: $239.00 USD
 - [Formal Blazer & Pants Set for Women | Windia](https://windiawomenswear.com/products/womens-formal-blazer-pants-set-long-sleeve-office-suit): Shop Windia's formal blazer and pants set with embellished edging, a V-neck front and full sleeves. Black and White listed, sizes S–2XL.
-  Updated: 2026-12-16T19:20:28Z
+  Updated: 2026-12-25T00:00:08Z
   Vendor: KIMSHEIN LIMITED
   Product Type: Pant Suits
   Availability: Available
@@ -1314,14 +1314,14 @@ Use the linked product and collection pages to understand our range. Consult eac
     Image: https://cdn.shopify.com/s/files/1/0792/2430/7909/files/formal-blazer-pants-set-suits-sets-image-02.avif?v=1794205837
     Price: $179.99 USD
 - [Mulberry Silk Square Scarf | 90 × 90 cm | Windia](https://windiawomenswear.com/products/100-silk-square-scarf-luxe-mulberry-silk-head-wrap-shawl-for-women): Discover Windia's 90 × 90 cm mulberry silk square scarf. A printed accessory for neck, hair or bag styling, with a smooth, lustrous finish.
-  Updated: 2026-12-16T19:20:29Z
+  Updated: 2026-12-25T00:00:06Z
   Vendor: Shaoxing Keqiao Xinhe Digital Textile Technology Co., Ltd
   Product Type: Scarves
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0792/2430/7909/files/luxe-mulberry-silk-square-scarf-scarves-wraps-image-01.avif?v=1794205780
   Price: $64.99 USD
 - [Latin Dance Dress | Black Silk/Cotton Blend | Windia](https://windiawomenswear.com/products/luxurious-silk-cotton-high-end-latin-dance-dress-for-serious-performer): Discover Windia's Black Latin dance dress with slim shoulder straps, a fitted bodice and flared hem. Listed silk/cotton blend, sizes S–XXL.
-  Updated: 2026-12-16T19:20:29Z
+  Updated: 2026-12-25T00:00:06Z
   Vendor: Zhuzhou Shuaitong  Co., Ltd.
   Product Type: Dancewear
   Availability: Available
@@ -1347,7 +1347,7 @@ Use the linked product and collection pages to understand our range. Consult eac
     Image: https://cdn.shopify.com/s/files/1/0792/2430/7909/files/silk-latin-dance-dress-latin-dance-dresses-image-05.webp?v=1794205783
     Price: $159.99 USD
 - [Cashmere Knitted Pullover | Long Sleeve V-Neck | Windia](https://windiawomenswear.com/products/luxury-slim-fit-long-sleeve-knitted-pullover-100-pure-cashmere-sweater): Discover Windia's cashmere knitted pullover with a V-shaped neckline and long sleeves. White and Beige listed, sizes M–3XL, for simple layered looks.
-  Updated: 2026-12-16T19:20:29Z
+  Updated: 2026-12-25T00:00:06Z
   Vendor: Shenzhen Da Ao Technology Co., Ltd.
   Product Type: Sweater
   Availability: Available
@@ -1393,7 +1393,7 @@ Use the linked product and collection pages to understand our range. Consult eac
     Image: https://cdn.shopify.com/s/files/1/0792/2430/7909/files/luxury-slim-fit-long-sleeve-knitted-pullover-sweaters-pullovers-image-01.avif?v=1794205788
     Price: $399.99 USD
 - [High Waist Scrunch Yoga Leggings | Windia](https://windiawomenswear.com/products/high-waist-scrunch-butt-yoga-leggings-women): Move into your next studio look with Windia's high-waist scrunch yoga leggings. Nylon/spandex, no front seam, five colours and sizes S–XL. Find your pair.
-  Updated: 2026-12-16T19:20:30Z
+  Updated: 2026-12-25T00:00:07Z
   Vendor: Shenzhen Da Ao Technology Co., Ltd.
   Product Type: Leggings
   Availability: Available
@@ -1479,7 +1479,7 @@ Use the linked product and collection pages to understand our range. Consult eac
     Image: https://cdn.shopify.com/s/files/1/0792/2430/7909/files/high-waist-scrunch-butt-yoga-leggings-leggings-image-11.webp?v=1794205794
     Price: $69.99 USD
 - [230GSM Cotton T-Shirt | Drop Shoulder Loose Fit | Windia](https://windiawomenswear.com/products/womens-drop-shoulder-cotton-t-shirt-loose-fit-heavyweight): Discover Windia's heavyweight 230GSM cotton tee with a round neck and drop shoulders. A relaxed everyday layer in listed sizes S–3XL.
-  Updated: 2026-12-16T19:20:30Z
+  Updated: 2026-12-25T00:00:07Z
   Vendor: Hengshui Zhuoma Technology Co., Ltd.
   Product Type: T-shirts
   Availability: Available
@@ -1685,7 +1685,7 @@ Use the linked product and collection pages to understand our range. Consult eac
     Image: https://cdn.shopify.com/s/files/1/0792/2430/7909/files/heavyweight-230gsm-cotton-t-shirt-t-shirts-image-11.avif?v=1794205802
     Price: $59.99 USD
 - [High Waist Leather Skirt | Belted A-Line Style | Windia](https://windiawomenswear.com/products/long-leather-skirt-high-waist-real-leather-skirt): Elevate your wardrobe with Windia's high-waist leather skirt. A belted A-line silhouette and panel details bring polish to Black or Camel looks, in sizes M–2XL.
-  Updated: 2026-12-16T19:20:30Z
+  Updated: 2026-12-25T00:00:07Z
   Vendor: Jancoco Max
   Product Type: Skirts
   Availability: Available
@@ -1723,9 +1723,9 @@ Use the linked product and collection pages to understand our range. Consult eac
     Image: https://cdn.shopify.com/s/files/1/0792/2430/7909/files/womens-high-waist-a-line-leather-skirt-skirts-image-03.webp?v=1794205814
     Price: $269.99 USD
 - [Cashmere Pullover Sweater | Ribbed High Neck | Windia](https://windiawomenswear.com/products/womens-100-cashmere-pullover-sweater): Explore Windia's cashmere pullover with a ribbed high neckline, long sleeves and ribbed hem. Listed 100% cashmere, sizes S–3XL, in twelve colours.
-  Updated: 2026-12-16T19:20:31Z
+  Updated: 2026-12-25T00:00:09Z
   Vendor: Guangzhou Leyee Garment Co., Ltd. Guangzhou Leyee Garment Co., Ltd.
-  Product Type: Sweaters
+  Product Type: Sweater
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0792/2430/7909/files/cashmere-pullover-sweater-sweaters-pullovers-image-01.webp?v=1794205818
   - [S / White Gray](https://windiawomenswear.com/products/womens-100-cashmere-pullover-sweater?variant=46582192603333)
@@ -1878,26 +1878,8 @@ Use the linked product and collection pages to understand our range. Consult eac
   - [2XL / White](https://windiawomenswear.com/products/womens-100-cashmere-pullover-sweater?variant=46582194208965)
     Availability: Available
     Price: $194.99 USD
-- [Casual Two-Piece Knit Set | Wide-Leg Pants | Windia](https://windiawomenswear.com/products/casual-two-piece-knit-sweat-suit-tie-front-top-wide-leg-pants-se): Discover Windia's coordinated knit-look top and wide-leg pants set in White, Beige and Brown. Round neckline, long sleeves and a relaxed outline.
-  Updated: 2026-12-16T19:20:31Z
-  Vendor: Guangzhou Leyee Garment Co., Ltd.
-  Product Type: Loungewear
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0792/2430/7909/files/casual-two-piece-knit-sweat-suit-sets-co-ords-image-01.webp?v=1794205778
-  - [One size / White](https://windiawomenswear.com/products/casual-two-piece-knit-sweat-suit-tie-front-top-wide-leg-pants-se?variant=46584229429445)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0792/2430/7909/files/casual-two-piece-knit-sweat-suit-sets-co-ords-image-07.webp?v=1794205834
-    Price: $139.99 USD
-  - [One size / Beige](https://windiawomenswear.com/products/casual-two-piece-knit-sweat-suit-tie-front-top-wide-leg-pants-se?variant=46584229462213)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0792/2430/7909/files/casual-two-piece-knit-sweat-suit-sets-co-ords-image-09.webp?v=1794205836
-    Price: $139.99 USD
-  - [One size / Brown](https://windiawomenswear.com/products/casual-two-piece-knit-sweat-suit-tie-front-top-wide-leg-pants-se?variant=46584229494981)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0792/2430/7909/files/casual-two-piece-knit-sweat-suit-sets-co-ords-image-05.webp?v=1794205837
-    Price: $139.99 USD
 - [High Waist Leather Shorts | Wide-Leg Style | Windia](https://windiawomenswear.com/products/womens-high-waist-leather-shorts-wide-leg): Explore Windia's high-waist sheepskin leather shorts with a wide-leg shape, front pleats and belt detail. Khaki and Black, listed sizes M–3XL.
-  Updated: 2026-12-16T19:20:31Z
+  Updated: 2026-12-25T00:00:07Z
   Vendor: Haining Jinkeke Clothing Co., Ltd.
   Product Type: Shorts
   Availability: Available
@@ -1943,7 +1925,7 @@ Use the linked product and collection pages to understand our range. Consult eac
     Image: https://cdn.shopify.com/s/files/1/0792/2430/7909/files/high-waist-leather-shorts-wide-leg-shorts-leather-shorts-image-02.avif?v=1794205837
     Price: $169.99 USD
 - [Pearl Silk Satin Lapel Shirt | Long Sleeves | Windia](https://windiawomenswear.com/products/pearl-silk-satin-lapel-shirt): Explore Windia's silk satin shirt with a pointed collar, button front and long sleeves. Listed 100% silk, in Brown, Beige, Orange and Black, sizes S–L.
-  Updated: 2026-12-16T19:20:31Z
+  Updated: 2026-12-25T00:00:09Z
   Vendor: Nanchang Xihui Import And Export Trade Co., Ltd.
   Product Type: Shirts
   Availability: Available
@@ -1997,7 +1979,7 @@ Use the linked product and collection pages to understand our range. Consult eac
     Image: https://cdn.shopify.com/s/files/1/0792/2430/7909/files/pearl-silk-satin-lapel-shirt-black-blouses-shirts-image-04.avif?v=1795756010
     Price: $219.00 USD
 - [Women's Strapless Bandage Mini Dress | Windia](https://windiawomenswear.com/products/womens-strapless-bandage-mini-dress): Turn heads in this Women's Strapless Bandage Mini Dress. Sheath silhouette, illusion detail, polyester-spandex blend. Available in Black, Red & White.
-  Updated: 2026-12-16T19:20:32Z
+  Updated: 2026-12-25T00:00:08Z
   Vendor: Hunan Dance Costume Co.
   Product Type: Dresses
   Availability: Available
@@ -2042,7 +2024,7 @@ Use the linked product and collection pages to understand our range. Consult eac
     Image: https://cdn.shopify.com/s/files/1/0792/2430/7909/files/strapless-bandage-mini-dress-white-mini-dresses-image-07.webp?v=1795755428
     Price: $189.99 USD
 - [Women’s Black Sheepskin Leather Pencil Midi Skirt | Windia](https://windiawomenswear.com/products/black-high-waist-leather-pencil-skirt): Discover a black sheepskin leather pencil skirt with a natural waist, midi length and split detail. Available in XS–L at Windia.
-  Updated: 2026-12-16T19:20:32Z
+  Updated: 2026-12-25T00:00:12Z
   Vendor: Haining Jinkeke Clothing Co., Ltd.
   Product Type: Skirts
   Availability: Available
@@ -2064,7 +2046,7 @@ Use the linked product and collection pages to understand our range. Consult eac
     Image: https://cdn.shopify.com/s/files/1/0792/2430/7909/files/womens-black-sheepskin-leather-pencil-midi-skirt-black-skirts-image-01.avif?v=1795756011
     Price: $239.99 USD
 - [Women's Silk Satin Shirt – Long Sleeve Loose Blouse | Windia](https://windiawomenswear.com/products/womens-silk-satin-shirt-long-sleeve-loose-blouse): Shop Windia's 100% silk satin shirt with long sleeves, a V-neck and relaxed fit. Choose Brown, White, Pink or Gray in sizes M–XL.
-  Updated: 2026-12-16T19:20:32Z
+  Updated: 2026-12-25T00:00:18Z
   Vendor: Nanchang Xihui Import And Export Trade Co., Ltd.
   Product Type: Shirts
   Availability: Available
@@ -2118,7 +2100,7 @@ Use the linked product and collection pages to understand our range. Consult eac
     Image: https://cdn.shopify.com/s/files/1/0792/2430/7909/files/womens-silk-satin-shirt-gray-shirts-image-07.webp?v=1795755430
     Price: $210.99 USD
 - [Women's Mulberry Silk Pajama Set | Windia](https://windiawomenswear.com/products/womens-mulberry-silk-pajama-set-2-piece-sleepwear): Women's mulberry silk pajama set in 100% silk satin, with a V-neck, long sleeves and elastic-waist pants. Choose from 13 colours in XS–M.
-  Updated: 2026-12-16T19:20:32Z
+  Updated: 2026-12-25T00:00:18Z
   Vendor: Huzhou Sangli Silk Co., Ltd
   Product Type: Pajama Sets
   Availability: Available
@@ -2280,7 +2262,7 @@ Use the linked product and collection pages to understand our range. Consult eac
     Image: https://cdn.shopify.com/s/files/1/0792/2430/7909/files/mulberry-silk-pajama-set-light-pink.webp?v=1795921191
     Price: $249.99 USD
 - [Leather High Waist Checkerboard A-Line Maxi Skirt | Windia](https://windiawomenswear.com/products/women-s-leather-high-waist-checkerboard-a-line-maxi-skirt): High-waist sheepskin leather maxi skirt with checkerboard patchwork, an A-line shape, polyester lining and zipper closure. Black or Brown, sizes M–2XL.
-  Updated: 2026-12-16T19:20:33Z
+  Updated: 2026-12-25T00:00:10Z
   Vendor: YUNJIN
   Product Type: Skirts
   Availability: Available
@@ -2322,82 +2304,82 @@ Use the linked product and collection pages to understand our range. Consult eac
 ## Collections
 
 - [Women's T-Shirts](https://windiawomenswear.com/collections/womens-t-shirts): Shop women's T-shirts at Windia. Explore a relaxed 230GSM cotton tee with drop shoulders, plus colour options, measurements and everyday styling ideas.
-  Updated: 2026-12-16T19:20:15Z
+  Updated: 2026-12-22T05:38:42Z
   Total Products: 1
 - [Women's Blouses & Silk Satin Shirts](https://windiawomenswear.com/collections/womens-blouses): Explore women's blouses and silk satin shirts at Windia. Compare relaxed V-neck and button-front styles, with fit and care guidance for work and weekends.
-  Updated: 2026-12-16T19:20:16Z
+  Updated: 2026-12-22T05:38:42Z
   Total Products: 2
 - [Women’s Long Sleeve T-Shirts & Layering Tops](https://windiawomenswear.com/collections/womens-long-sleeve-t-shirts): Shop women’s long sleeve tops at Windia, including a stretch-knit built-in-bra style. Explore colours, compare sizing details and find everyday layering ideas.
-  Updated: 2026-12-16T19:20:16Z
+  Updated: 2026-12-22T05:38:42Z
   Total Products: 1
 - [Women’s Hoodies & Casual Sweatshirts](https://windiawomenswear.com/collections/womens-hoodies): Explore women's hoodies and sweatshirts at Windia, from oversized cotton-blend fleece to modal-blend separates and puff sleeves. Compare fit and fabrics.
-  Updated: 2026-12-16T19:20:16Z
+  Updated: 2026-12-22T05:38:43Z
   Total Products: 3
 - [Women’s Sweaters: Wool & Cashmere Knitwear](https://windiawomenswear.com/collections/womens-sweaters): Explore women’s wool and cashmere sweaters at Windia, from cable knits to collared and high-neck pullovers. Compare each style’s fit, fabric and care details.
-  Updated: 2026-12-16T19:20:16Z
+  Updated: 2026-12-22T05:38:43Z
   Total Products: 4
 - [Women's Jackets & Statement Blazers](https://windiawomenswear.com/collections/womens-jackets): Explore women's jackets and statement blazers at Windia. Compare cropped silhouettes, short wool layers, polar fleece and a lace blazer-and-pants set.
-  Updated: 2026-12-16T19:20:16Z
+  Updated: 2026-12-22T05:38:43Z
   Total Products: 6
 - [Women's Coats, Capes & Ponchos](https://windiawomenswear.com/collections/womens-coats): Explore women's coats, capes and ponchos at Windia. Find long, belted and cropped silhouettes, with sizing and material details for your next layer.
-  Updated: 2026-12-16T19:20:16Z
+  Updated: 2026-12-22T05:38:43Z
   Total Products: 10
 - [Women's Shorts & Shorts Sets](https://windiawomenswear.com/collections/womens-shorts): Explore women's wide-leg leather shorts and a cotton V-neck shorts set at Windia. Compare measurements, styling details and care for your chosen look.
-  Updated: 2026-12-16T19:20:16Z
+  Updated: 2026-12-22T05:38:43Z
   Total Products: 2
 - [Women's Jeans: High-Waist Straight-Leg Denim](https://windiawomenswear.com/collections/womens-jeans): Shop women's high-waist ripped straight-leg jeans in light-wash blue at Windia. Compare S–XL measurements and discover easy denim outfit ideas.
-  Updated: 2026-12-16T19:20:16Z
+  Updated: 2026-12-22T05:38:43Z
   Total Products: 1
 - [Women's Pants & Trouser Sets](https://windiawomenswear.com/collections/womens-pants): Shop women's pants and trouser sets at Windia, from wide-leg knits to leather styles. Compare measurements and check whether your choice is a set or separate.
-  Updated: 2026-12-17T01:53:30Z
-  Total Products: 10
+  Updated: 2026-12-23T08:28:45Z
+  Total Products: 9
 - [Women's Dresses: Mini, Midi, Maxi & Evening Styles](https://windiawomenswear.com/collections/womens-dresses): Explore women's dresses at Windia: knit minis, midi shirt dresses, flowing maxis, backless party styles and embellished evening gowns. Find your next outfit.
-  Updated: 2026-12-16T19:20:17Z
-  Total Products: 15
+  Updated: 2026-12-23T08:30:55Z
+  Total Products: 14
 - [Women's Activewear: Leggings, Sports Bras & Gym Sets](https://windiawomenswear.com/collections/womens-activewear): Explore women's activewear at Windia: high-waist leggings, sports bras, coordinated gym sets and layering pieces. Find your next mix-and-match outfit.
-  Updated: 2026-12-17T01:53:30Z
+  Updated: 2026-12-22T05:38:43Z
   Total Products: 16
 - [Women's Best Sellers: Clothing, Activewear & Bags](https://windiawomenswear.com/collections/best-sellers-most-popular-womens-fashion-windia): Shop Windia's women's Best Sellers edit: satin shirts, checkerboard maxi skirts, two-piece casual sets, yoga leggings and leather shoulder totes.
-  Updated: 2026-12-16T19:20:17Z
-  Total Products: 4
+  Updated: 2026-12-23T08:28:45Z
+  Total Products: 3
 - [Women's Skirts: Mini, Midi & Maxi Styles](https://windiawomenswear.com/collections/womens-skirts-mini-midi-maxi-styles): Shop women's skirts at Windia. Explore leather and suede pencil skirts, A-line mini and maxi styles, and a linen midi. Compare lengths and fit.
-  Updated: 2026-12-16T19:20:17Z
+  Updated: 2026-12-22T05:38:43Z
   Total Products: 12
 - [Women's Nightwear & Sleepwear](https://windiawomenswear.com/collections/nightwear-sleepwear-for-women-windia): Shop women's nightwear at Windia: silk nightgowns, camisole and shorts sets, long pyjamas, robes and cotton lounge sets. Choose your fit and coverage.
-  Updated: 2026-12-16T19:20:17Z
+  Updated: 2026-12-22T05:38:43Z
   Total Products: 6
 - [Women's Fashion & New Arrivals](https://windiawomenswear.com/collections/womens-fashion-new-arrivals-windia): Shop women's fashion at Windia, from dresses and everyday tops to knitwear, activewear and coats. Browse newest-added products and build your next outfit.
-  Updated: 2026-12-16T19:20:17Z
-  Total Products: 32
+  Updated: 2026-12-22T05:38:43Z
+  Total Products: 31
 - [Women's Office Wear & Workwear](https://windiawomenswear.com/collections/sophisticated-office-attire): Explore women's office wear at Windia: satin shirts, a statement maxi skirt and blazer-and-pants sets. Compare fit and coverage for your work wardrobe.
-  Updated: 2026-12-16T19:20:17Z
+  Updated: 2026-12-22T05:38:43Z
   Total Products: 5
 - [Shop All Women's Clothing & Accessories](https://windiawomenswear.com/collections/shop-all-womens-quality-clothing-and-apparel): Shop women's clothing and accessories at Windia. Explore dresses, coats, knitwear, activewear, sleepwear and finishing touches for your next outfit.
-  Updated: 2026-12-16T19:20:17Z
-  Total Products: 100
+  Updated: 2026-12-23T08:30:55Z
+  Total Products: 109
 - [Women's Stage Performance Outfits & Dancewear](https://windiawomenswear.com/collections/stage-performance): Explore women's stage outfits, Latin dance dresses, a black jumpsuit and beaded separates. Compare individual sizing and coverage for your next event.
-  Updated: 2026-12-16T19:20:17Z
+  Updated: 2026-12-22T05:38:43Z
   Total Products: 6
 - [Women's Scarves & Shawls](https://windiawomenswear.com/collections/womens-scarves): Shop women's scarves and shawls: a supplier-listed mulberry silk square scarf and an openwork knitted shawl. Compare dimensions and styling at Windia.
-  Updated: 2026-12-16T19:20:17Z
+  Updated: 2026-12-22T05:38:44Z
   Total Products: 2
 - [Women's Two-Piece Sets & Co-ords](https://windiawomenswear.com/collections/womens-two-piece-sets): Shop women's two-piece sets and co-ords at Windia. Discover jogger outfits, knit sets, lapel suits, beaded skirt sets and matching yoga styles.
-  Updated: 2026-12-16T19:20:18Z
-  Total Products: 6
+  Updated: 2026-12-23T08:28:45Z
+  Total Products: 5
 - [Women's Bodysuits](https://windiawomenswear.com/collections/womens-bodysuits-knit-lace-stretch-windia): Shop women's bodysuits at Windia, from square-neck and zip-front styles to lace and open-bust shapewear. Compare fit, coverage and fastening details.
-  Updated: 2026-12-16T19:20:18Z
-  Total Products: 7
+  Updated: 2026-12-22T05:38:44Z
+  Total Products: 9
 - [Women's Socks](https://windiawomenswear.com/collections/socks): Shop women's cotton ankle socks and studio grip socks at Windia. Explore everyday colours and yoga, Pilates and barre styles, with fit guidance.
-  Updated: 2026-12-16T19:20:18Z
+  Updated: 2026-12-22T05:38:44Z
   Total Products: 3
 - [Women's Blazers & Blazer Sets](https://windiawomenswear.com/collections/womens-blazers): Shop women's blazers and blazer sets at Windia. Discover embellished pants and skirt sets or a rhinestone blazer, with fit and care guidance.
-  Updated: 2026-12-16T19:20:18Z
+  Updated: 2026-12-22T05:38:44Z
   Total Products: 2
 - [Women's Corsets & Corset Tops](https://windiawomenswear.com/collections/womens-corsets-corset-tops): Shop women's corset tops with adjustable straps or strapless mesh and padded cups. Compare light-control styles, sizing and coverage at Windia.
-  Updated: 2026-12-16T19:20:18Z
+  Updated: 2026-12-22T05:38:44Z
   Total Products: 2
 - [Pantyhose](https://windiawomenswear.com/collections/socks-hosiery): Shop women's pantyhose and stockings at Windia. Compare available styles, coverage, materials and size guidance to find your outfit's finishing touch.
-  Updated: 2026-12-16T19:20:19Z
+  Updated: 2026-12-22T05:38:44Z
   Total Products: 1
 
 ## Blogs
@@ -2468,7 +2450,7 @@ Use the linked product and collection pages to understand our range. Consult eac
     Author: Louise Haines
     Tags: accessories, how to style, silk scarf, styling tips, wardrobe essentials
   - [Travel Outfits for Stylish Women That Work | Windia](https://windiawomenswear.com/blogs/news/travel-outfits-for-stylish-women): Travel Outfits for Stylish Women That Work | Windia
-    Updated: 2026-11-26T01:00:04Z
+    Updated: 2026-12-24T09:56:45Z
     Author: Admin
     Tags: Airport Style, Comfortable Travel Style, Knitwear, Layering, Outfit Inspiration, Packing Tips, Travel Capsule Wardrobe, Travel Outfits, Windia Womenswear
   - [Denim for Short Torsos: Rise & Fit Guide | Windia](https://windiawomenswear.com/blogs/news/denim-for-short-torsos-style-guide): Denim for Short Torsos: Rise & Fit Guide | Windia
@@ -2580,7 +2562,7 @@ Use the linked product and collection pages to understand our range. Consult eac
     Author: Admin
     Tags: 2026 Fashion Trends, Evening Dresses, Eveningwear, Event Outfits, Matching Sets, Occasion Wear, Styling Tips, Windia Womenswear
   - [How to Style Wide Leg Jeans: Tops, Shoes & Layers | Windia](https://windiawomenswear.com/blogs/news/how-to-style-wide-leg-jeans): How to Style Wide Leg Jeans: Tops, Shoes & Layers | Windia
-    Updated: 2026-12-14T01:00:09Z
+    Updated: 2026-12-24T09:56:44Z
     Author: Admin
     Tags: Casual Outfits, Day-to-Night Style, Denim Styling, Office Outfits, Outfit Ideas, Styling Tips, Wide Leg Jeans, Windia Womenswear
   - [Which Jeans Lengthen Legs? Rise, Fit & Hem | Windia](https://windiawomenswear.com/blogs/news/which-jeans-lengthen-legs): Which Jeans Lengthen Legs? Rise, Fit & Hem | Windia
@@ -2648,7 +2630,7 @@ Use the linked product and collection pages to understand our range. Consult eac
     Author: Admin
     Tags: Fabric Guide, Garment Care, Silk Buying Guide, silk loungewear, silk pajamas, silk scarf, Silk Sleepwear, Sleepwear, sleepwear gift
   - [10 Travel Cardigan Styles: Layering & Packing | Windia](https://windiawomenswear.com/blogs/news/best-travel-cardigans): 10 Travel Cardigan Styles: Layering & Packing | Windia
-    Updated: 2026-12-14T01:00:12Z
+    Updated: 2026-12-24T09:56:44Z
     Author: Admin
     Tags: #windiawomenswear, Capsule Wardrobe, Cardigan Styling, Knitwear, Layering Tips, Packing Tips, Travel Capsule Wardrobe, Travel Cardigans, Travel Style, Women's Cardigans
   - [How to Style a Silk Blouse: Work to Weekend | Windia](https://windiawomenswear.com/blogs/news/how-to-style-a-silk-blouse): How to Style a Silk Blouse: Work to Weekend | Windia
@@ -2660,7 +2642,7 @@ Use the linked product and collection pages to understand our range. Consult eac
     Author: Admin
     Tags: #windiawomenswear, Coat Styling, Layering Tips, Winter Coat Trends, Winter Fashion, Women's Outerwear, Wool Coats
   - [Wide-Leg vs Straight-Leg Jeans: Fit & Style | Windia](https://windiawomenswear.com/blogs/news/wide-leg-versus-straight-jeans): Wide-Leg vs Straight-Leg Jeans: Fit & Style | Windia
-    Updated: 2026-12-14T01:00:12Z
+    Updated: 2026-12-24T09:56:45Z
     Author: Admin
     Tags: Denim, Denim Styling, Jeans, Jeans Fit Guide, Straight Leg Jeans, Style Guide, Wide Leg Jeans, Women's Fashion
   - [Best Dresses for Vacation: Packing & Style Guide | Windia](https://windiawomenswear.com/blogs/news/best-dresses-for-vacation): Best Dresses for Vacation: Packing & Style Guide | Windia
@@ -2760,7 +2742,7 @@ Use the linked product and collection pages to understand our range. Consult eac
     Author: Admin
     Tags: Fabric Guide, Lounge Robes, Loungewear, Sleepwear, Style Guide, Women's Fashion
   - [5 Polished Travel Outfits for Women: What to Pack | Windia](https://windiawomenswear.com/blogs/news/best-polished-travel-outfits-women): 5 Polished Travel Outfits for Women: What to Pack | Windia
-    Updated: 2026-12-11T01:00:18Z
+    Updated: 2026-12-24T09:56:44Z
     Author: Admin
     Tags: Airport Outfits, Capsule Wardrobe, Packing Tips, Styling Tips, Travel Outfits, Travel Style
   - [Slip Dress Layering Ideas: Outfits for Every Season | Windia](https://windiawomenswear.com/blogs/news/slip-dress-layering-ideas): Slip Dress Layering Ideas: Outfits for Every Season | Windia
@@ -2861,6 +2843,15 @@ Use the linked product and collection pages to understand our range. Consult eac
   - [A Brief History of Iconic Women's Suit Styles](https://windiawomenswear.com/blogs/news/a-brief-history-of-iconic-womens-suit-styles): A Brief History of Iconic Women's Suit Styles
     Updated: 2026-12-17T19:00:35Z
     Author: Windia
+  - [The Educational Guide to Understanding Dress Codes](https://windiawomenswear.com/blogs/news/the-educational-guide-to-understanding-dress-codes): The Educational Guide to Understanding Dress Codes
+    Updated: 2026-12-22T19:00:20Z
+    Author: Windia
+  - [Top Trends in Women's Clothing for This Season](https://windiawomenswear.com/blogs/news/top-trends-in-womens-clothing-for-this-season): Top Trends in Women's Clothing for This Season
+    Updated: 2026-12-23T19:00:41Z
+    Author: Windia
+  - [Mastering Layering Techniques for Women's Clothing](https://windiawomenswear.com/blogs/news/mastering-layering-techniques-for-womens-clothing): Mastering Layering Techniques for Women's Clothing
+    Updated: 2026-12-24T19:00:41Z
+    Author: Windia
 
 ## Store Pages
 
@@ -2871,9 +2862,9 @@ Use the linked product and collection pages to understand our range. Consult eac
 - [Contact Windia | Order, Sizing & Customer Support](https://windiawomenswear.com/pages/contact): Need help with sizing, a product, delivery or an existing order? Contact Windia using the details below. We are a New Zealand-based, online-only wo...
   Updated: 2026-12-11T00:00:41Z
 - [Windia FAQs | Shipping, Returns, Tracking & Sizing](https://windiawomenswear.com/pages/frequently-asked-questions): Find answers to common questions about shopping with Windia, including shipping, tracking, returns, sizing and garment care. Need help with a speci...
-  Updated: 2026-12-11T00:00:42Z
+  Updated: 2026-12-22T22:49:11Z
 - [Track My Windia Order | Tracking & Delivery Help](https://windiawomenswear.com/pages/track-my-order): Looking for your Windia delivery? Use the tracking link in your shipping confirmation email, if your shipping method supports tracking. This page e...
-  Updated: 2026-12-11T00:00:42Z
+  Updated: 2026-12-22T22:49:11Z
 - [Windia Customer Reviews | Fit, Quality & Shopping Feedback](https://windiawomenswear.com/pages/reviews): Read and share feedback about shopping with Windia. From sizing and fabric feel to delivery and customer support, your experience helps other shopp...
   Updated: 2026-12-10T06:46:13Z
 - [Sitemap | Shop & Explore Windia Womenswear](https://windiawomenswear.com/pages/sitemap): Find your way around Windia with quick links to our clothing collections, fashion inspiration and customer information.Jump to the Product SitemapS...
@@ -2882,15 +2873,15 @@ Use the linked product and collection pages to understand our range. Consult eac
 ## Policies
 
 - [Privacy Policy](https://windiawomenswear.com/policies/privacy-policy)
-  Updated: 2026-12-15T20:44:19Z
+  Updated: 2026-12-22T05:38:42Z
 - [Shipping Policy](https://windiawomenswear.com/policies/shipping-policy)
-  Updated: 2026-11-19T21:13:18Z
+  Updated: 2026-12-23T22:41:45Z
 - [Refund Policy](https://windiawomenswear.com/policies/refund-policy)
-  Updated: 2026-12-16T02:45:33Z
+  Updated: 2026-12-22T05:39:44Z
 - [Terms of Service](https://windiawomenswear.com/policies/terms-of-service)
-  Updated: 2026-10-29T02:40:01Z
+  Updated: 2026-12-21T23:23:07Z
 - [Contact Information](https://windiawomenswear.com/policies/contact-information)
-  Updated: 2026-10-27T05:42:58Z
+  Updated: 2026-12-21T23:23:04Z
 
 ## Alternate Currencies & Languages
 
