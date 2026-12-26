@@ -6,7 +6,7 @@
 - Timezone: Europe/London
 - Created At: 2024-12-14T06:52:14Z
 - Contact Email: denham@dccycles.co.uk
-- Updated At: 2026-12-18T01:27:01.566Z
+- Updated At: 2026-12-26T00:16:08.784Z
 
 ## Products
 
@@ -138,7 +138,7 @@
     Availability: Available
     Price: £25.00 GBP
 - [Speed Components 5 Bolt Chainring](https://www.dccycles.co.uk/products/speed-components-5bolt-chainring): SPEED COMPONENT 5BOLT CHAINRING (SKU SCCR5B34T)Offering excellent value for money for young riders new to BMX, the chainring is designed from a
-  Updated: 2026-12-13T11:59:06Z
+  Updated: 2026-12-24T02:25:08Z
   Vendor: SPEED COMPONENTS
   Product Type: 
   Availability: Available
@@ -288,14 +288,14 @@
     Image: https://cdn.shopify.com/s/files/1/0909/0288/8774/files/6d8239d0-51709d_ae96c240df874c729e7fb6e5de744d8e_mv2.jpg?v=1763551108
     Price: £55.00 GBP
 - [ICE HACKER Rear DISK HUB 28H Black](https://www.dccycles.co.uk/products/ice-hacker-rear-disk-hub-28h-black): ICE &#39;&#39;HACKER&#39;&#39; Rear DISK HUB 28H Black (SKU HUB-HACKER28K)When you feel the need for speed!The ICE Hacker Rear hub with its
-  Updated: 2026-12-13T11:59:06Z
+  Updated: 2026-12-25T01:50:44Z
   Vendor: ICE
   Product Type: Hubs - Rear Disc
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0909/0288/8774/files/ice-hacker-rear-disk-hub-28h-black-2030-p.jpg?v=1738839180
   Price: £200.00 GBP
 - [ICE TANK 10mm FRONT HUB 36H BLACK](https://www.dccycles.co.uk/products/ice-tank-10mm-front-hub-36h-black): ICE &#39;&#39;TANK&#39;&#39; 10mm FRONT HUB 36H BLACK (SKU HUB-ICEXP-32R)The ICE Tank front hub. When reliably fast is the only thing that
-  Updated: 2026-12-13T11:59:07Z
+  Updated: 2026-12-23T18:13:24Z
   Vendor: ICE
   Product Type: Hubs Front
   Availability: Available
@@ -316,7 +316,7 @@
     Image: https://cdn.shopify.com/s/files/1/0909/0288/8774/files/ice-tank-20mm-front-hub-36h-black-2034-p.jpg?v=1738839206
     Price: £100.00 GBP
 - [ICE Flyboy Alloy Bars 318mm](https://www.dccycles.co.uk/products/ice-flyboy-alloy-bars-31-8mm): ICE Flyboy Alloy Bars 31.8mm (SKU ice-fb3-55k) Our 6061-T6 Alloy ICE FLYBOY BMX Racing bars are lightweight, sober, and really strong! Up to 5 mm
-  Updated: 2026-12-13T11:59:06Z
+  Updated: 2026-12-18T11:17:58Z
   Vendor: ICE
   Product Type: Handlebars - BMX
   Availability: Available
@@ -433,7 +433,7 @@
     Image: https://cdn.shopify.com/s/files/1/0909/0288/8774/files/Relax-27-Black-down-big_1.png?v=1764521151
     Price: £30.00 GBP
 - [ICE Fast TR27 Carbon rim 20 x160 30 mm Height Tubeless Ready](https://www.dccycles.co.uk/products/ice-fast-tr27-carbon-rim-20-x1-60-30-mm-height-tubeless-ready): ICE Fast TR27 Carbon rim 20 x1.60 30 mm Height Tubeless Ready (SKU RMICETR27-36) NEW ICE CARBON TR27 BMX race Our brand new BMX low profile and
-  Updated: 2026-12-13T11:59:06Z
+  Updated: 2026-12-24T02:25:13Z
   Vendor: ICE
   Product Type: Rims - 20"
   Availability: Available
@@ -510,7 +510,7 @@
   Image: https://cdn.shopify.com/s/files/1/0909/0288/8774/files/ice-swat-1-1-8-carbon-fork-24-20mm-10mm-axle-2104-p.jpg?v=1738839462
   Price: £369.99 GBP
 - [ICE 20 x 1-3/8 Inner Tube with Presta 48mm Valve](https://www.dccycles.co.uk/products/ice20-x-1-3-8-inner-tube-with-presta-48mm-valve): ICE20 X 1-3/8 Inner tube with Presta 48mm valve (SKU TU-ICE20138)BMX inner tubes extremely high-quality BMX inner tube with 48mm long Presta valve,
-  Updated: 2026-12-13T11:59:08Z
+  Updated: 2026-12-21T22:50:06Z
   Vendor: ICE
   Product Type: inner tubes
   Availability: Available
@@ -566,14 +566,14 @@
   Image: https://cdn.shopify.com/s/files/1/0909/0288/8774/files/speed-components-brake-pad-70mm-2208-p.jpg?v=1738839678
   Price: £7.00 GBP
 - [Speed Components Brake Pipe Black](https://www.dccycles.co.uk/products/speed-components-brake-pipe-black): SPEED COMPONENT BRAKE PIPE BLACK (SKU SCBPBLK)The new flexible brake pipe makes it super versatile and easy to fit any Race BMX or MTB, to give a
-  Updated: 2026-12-13T11:59:07Z
+  Updated: 2026-12-24T02:25:15Z
   Vendor: SPEED COMPONENTS
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0909/0288/8774/files/speed-components-brake-pipe-black-2209-p.jpg?v=1738839681
   Price: £5.00 GBP
 - [Speed Components Brake Pipe Blue](https://www.dccycles.co.uk/products/speed-components-brake-pipe-blue): SPEED COMPONENT BRAKE PIPE BLUE (SKU SCBPBLU)The new flexible brake pipe makes it super versatile and easy to fit any Race BMX or MTB, to give a
-  Updated: 2026-12-13T11:59:06Z
+  Updated: 2026-12-24T02:25:16Z
   Vendor: SPEED COMPONENTS
   Product Type: 
   Availability: Available
@@ -594,7 +594,7 @@
   Image: https://cdn.shopify.com/s/files/1/0909/0288/8774/files/speed-components-brake-pipe-green-2212-p.jpg?v=1738839692
   Price: £5.00 GBP
 - [Speed Components Brake Pad Insert 70mm](https://www.dccycles.co.uk/products/speed-components-brake-pad-insert-70mm): SPEED COMPONENTS BRAKE PAD INSERT 70MM (SKU SCBPIN) Speed Component 70mm brake inserts are an easy-fit noise-reducing high-quality pad insert for
-  Updated: 2026-12-13T11:59:07Z
+  Updated: 2026-12-24T02:25:18Z
   Vendor: SPEED COMPONENTS
   Product Type: 
   Availability: Available
@@ -622,7 +622,7 @@
   Image: https://cdn.shopify.com/s/files/1/0909/0288/8774/files/speed-component-integrated-headset-1-1-8-2217-p.jpg?v=1738839711
   Price: £25.00 GBP
 - [Speed Components Power Tugs Black](https://www.dccycles.co.uk/products/speed-component-power-tugs-black): SPEED COMPONENT POWER TUGS BLACK (SKU SCPTBLK)Offering excellent value for money, chain tensioners are designed for wheels with 10mm axle and for
-  Updated: 2026-12-13T11:59:06Z
+  Updated: 2026-12-25T01:50:45Z
   Vendor: SPEED COMPONENTS
   Product Type: 
   Availability: Available
@@ -731,7 +731,7 @@
   Image: https://cdn.shopify.com/s/files/1/0909/0288/8774/files/gusset-components-mx-ss-chain-3-32-black-4777-dv-p.jpg?v=1738840301
   Price: £17.99 GBP
 - [Gusset Components MX SS Chain 1/8&34; Oil Slick](https://www.dccycles.co.uk/products/gusset-components-mx-ss-chain-1-8-oil-slick): Gusset Components MX SS Chain 1/8&quot; Oil Slick (SKU CHGUMX8O)Heavy Duty SS chain, will run 9T. 102LIf you want one of the strongest Single Speed
-  Updated: 2026-12-13T11:59:06Z
+  Updated: 2026-12-23T07:58:02Z
   Vendor: Gusset
   Product Type: Chains
   Availability: Available
@@ -846,7 +846,7 @@
   Image: https://cdn.shopify.com/s/files/1/0909/0288/8774/files/gusset-components-mini-1-er-single-speed-conversion-black-1-4872-p.jpg?v=1738840715
   Price: £22.99 GBP
 - [Gusset Components Lofty XXL Seatpost Black](https://www.dccycles.co.uk/products/gusset-components-lofty-xxl-seatpost-black): Gusset Components Lofty XXL Seatpost Black (SKU SPGUL09K)450mm, Extra Long 6061 Alloy, Twin
-  Updated: 2026-12-13T11:59:07Z
+  Updated: 2026-12-24T02:25:19Z
   Vendor: Gusset
   Product Type: Seatposts
   Availability: Available
@@ -1075,7 +1075,7 @@
   Image: https://cdn.shopify.com/s/files/1/0909/0288/8774/files/shimano-rt86-disc-brake-rotor-203mm-14103-p.jpg?v=1738843524
   Price: £54.99 GBP
 - [Shimano BH90 Hose XTR/XT/SLX](https://www.dccycles.co.uk/products/shimano-bh90-hose-xtr-xt-slx): SHIMANO BH90 HOSE XTR/XT/SLXPremium replacement resin coated hydraulic brake hoseStiff reinforced hose that performs under pressure, keeping your
-  Updated: 2026-12-13T11:59:15Z
+  Updated: 2026-12-23T18:14:26Z
   Vendor: Shimano
   Product Type: Brake Spares - Disc Brake
   Availability: Available
@@ -1105,7 +1105,7 @@
     Image: https://cdn.shopify.com/s/files/1/0909/0288/8774/files/shimano-bh90-hose-xtr-xt-slx-14155-p.jpg?v=1738843556
     Price: £29.99 GBP
 - [KMC K1SL CHAIN 3/32 Narrow](https://www.dccycles.co.uk/products/kmc-k1sl-chain-3-32-narrow): KMC K1SL CHAINused by most of the DC cycles BMX race team. Tryed, tested and provenSize 1/2&quot; X 3/32&quot;&quot;Colour Nickel plated SilverPin
-  Updated: 2026-12-13T11:59:08Z
+  Updated: 2026-12-23T18:13:29Z
   Vendor: KMC
   Product Type: Chains
   Availability: Available
@@ -1196,7 +1196,7 @@
   Image: https://cdn.shopify.com/s/files/1/0909/0288/8774/files/speed-components-relax-saddle-18468-p.jpg?v=1738843671
   Price: £20.00 GBP
 - [Speed Components Cromo Chainring Bolts](https://www.dccycles.co.uk/products/speed-components-cromo-chainring-bolts): Simple yet effective! the Speed Components chain ring bolts are made from the tuff stuff. None of the soft snappy alloy chain ring bolts. These cromo
-  Updated: 2026-12-13T11:59:08Z
+  Updated: 2026-12-24T02:25:28Z
   Vendor: SPEED COMPONENTS
   Product Type: Chainring Bolts
   Availability: Available
@@ -1244,7 +1244,7 @@
     Image: https://cdn.shopify.com/s/files/1/0909/0288/8774/files/gusset-clench-seat-clamp-black-27984-p.jpg?v=1738843718
     Price: £7.99 GBP
 - [Labour](https://www.dccycles.co.uk/products/labour): Workshop labour DC Cycles is a crucial BMX race, Dirt Jump and alternative bike shop, doing all types of bike repair in store in Southampton for any
-  Updated: 2026-12-13T11:59:13Z
+  Updated: 2026-12-24T02:25:28Z
   Vendor: DC Cycles 
   Product Type: 
   Availability: Available
@@ -1359,7 +1359,7 @@
   Image: https://cdn.shopify.com/s/files/1/0909/0288/8774/files/speed-components-power-saddle-mini-28892-p.jpg?v=1738843984
   Price: £30.00 GBP
 - [Warm UP Rollers 20](https://www.dccycles.co.uk/products/warm-up-rollers-2-0): The Warmup is a BMX-specific warm-up and recovery stand (for wheels from 18 to 24) which allows riders optimizing their physical capital during a
-  Updated: 2026-12-13T11:59:08Z
+  Updated: 2026-12-24T02:25:21Z
   Vendor: WARM UP
   Product Type: ROLLERS
   Availability: Available
@@ -1416,7 +1416,7 @@
     Image: https://cdn.shopify.com/s/files/1/0909/0288/8774/files/ice-blade-2-bmx-cranks-29000-p.jpg?v=1738844042
     Price: £170.00 GBP
 - [ICE SLICE Lock-on grips Black grip Black locks](https://www.dccycles.co.uk/products/ice-slice-lock-on-grips-black-grip-black-locks): Even if they can be used for all types of practice, these ICE &#39;&#39;SLICE&#39;&#39; grips were originally designed for Race!Thanks to their fine
-  Updated: 2026-12-13T11:59:08Z
+  Updated: 2026-12-23T18:14:45Z
   Vendor: ICE
   Product Type: Grips - Lock-on Kits
   Availability: Available
@@ -1575,7 +1575,7 @@
   Image: https://cdn.shopify.com/s/files/1/0909/0288/8774/files/speed-components-power-grips-expert-black-30476-1-p.jpg?v=1738845410
   Price: £15.00 GBP
 - [Speed Components Power Pads Disc Shimano](https://www.dccycles.co.uk/products/speed-components-power-pads-disc-shimano): Organic (resin)-Dry conditions-MTB/trekking bike/racing bikeAll disc brake pads have a steal backplate.LifespanAfter assembling, bedding-in your new
-  Updated: 2026-12-13T11:59:10Z
+  Updated: 2026-12-24T02:25:24Z
   Vendor: SPEED COMPONENTS
   Product Type: 
   Availability: Available
@@ -1691,7 +1691,7 @@
   Image: https://cdn.shopify.com/s/files/1/0909/0288/8774/files/odi-vans-lock-on-grips-black-30808-p.webp?v=1738845508
   Price: £29.99 GBP
 - [ODI Vans Lock On Grips Purple](https://www.dccycles.co.uk/products/odi-vans-lock-on-grips-purple): Introducing the all new Vans v2.1 Lock-On Grips, an updated version of the classic design we all know and love. These amazing grips are made from
-  Updated: 2026-12-13T11:59:10Z
+  Updated: 2026-12-23T18:14:04Z
   Vendor: ODI
   Product Type: Grips - Lock-on Kits
   Availability: Available
@@ -1705,7 +1705,7 @@
   Image: https://cdn.shopify.com/s/files/1/0909/0288/8774/files/odi-vans-lock-on-grips-grey-30824-1-p.webp?v=1738845519
   Price: £29.99 GBP
 - [ODI Vans Lock On Grips Blue](https://www.dccycles.co.uk/products/odi-vans-lock-on-grips-blue): Introducing the all new Vans v2.1 Lock-On Grips, an updated version of the classic design we all know and love. These amazing grips are made from
-  Updated: 2026-12-13T11:59:08Z
+  Updated: 2026-12-23T07:58:04Z
   Vendor: ODI
   Product Type: Grips - Lock-on Kits
   Availability: Available
@@ -1719,14 +1719,14 @@
   Image: https://cdn.shopify.com/s/files/1/0909/0288/8774/files/odi-vans-lock-on-grips-red-30840-1-p.webp?v=1738845530
   Price: £29.99 GBP
 - [ODI Ruffian Mini BMX Grips Pink 100mm](https://www.dccycles.co.uk/products/odi-ruffian-mini-bmx-grips-pink-100mm): ODI RUFFIAN BMX GRIPSLooking for something that stands out? Our newest ODI Ruffian Mini Lock-On v2.1 Grip is here to give your ride the look
-  Updated: 2026-12-13T11:59:12Z
+  Updated: 2026-12-20T17:08:45Z
   Vendor: ODI
   Product Type: Grips - Lock-on Kits
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0909/0288/8774/files/odi-ruffian-mini-bmx-grips-pink-100mm-30860-1-p.webp?v=1738845542
   Price: £24.99 GBP
 - [ODI Ruffian Mini BMX Grips Red 100mm](https://www.dccycles.co.uk/products/odi-ruffian-mini-bmx-grips-red-100mm): ODI RUFFIAN BMX GRIPS Looking for something that stands out? Our newest ODI Ruffian Mini Lock-On v2.1 Grip is here to give your ride the look
-  Updated: 2026-12-13T11:59:08Z
+  Updated: 2026-12-21T22:50:01Z
   Vendor: ODI
   Product Type: Grips - Lock-on Kits
   Availability: Available
@@ -1758,7 +1758,7 @@
     Image: https://cdn.shopify.com/s/files/1/0909/0288/8774/files/shimano-saint-cd50-bash-guard-30944-p.jpg?v=1738845587
     Price: £34.99 GBP
 - [Shimano MT200 Disc Brake](https://www.dccycles.co.uk/products/shimano-mt200-disc-brake): Great value fully bled hydraulic disc brake with easily adaptable post-style calliper Fully bled lever and calliper comes without adapters or rotors
-  Updated: 2026-12-13T11:59:12Z
+  Updated: 2026-12-19T15:47:25Z
   Vendor: Shimano
   Product Type: Brake
   Availability: Available
@@ -1811,7 +1811,7 @@
   Image: https://cdn.shopify.com/s/files/1/0909/0288/8774/files/stabiliser-extension-bolt-31092-p.jpg?v=1738845689
   Price: £6.00 GBP
 - [Continental Kryptotal Front Downhill Tyres Soft Compound 29er](https://www.dccycles.co.uk/products/continental-kryptotal-front-downhill-tyres-soft-compoundl): Introducing the Continental Gravity range, designed by riders for riders. The extensive range of full-range tyres has been carefully crafted to cater
-  Updated: 2026-12-13T11:59:08Z
+  Updated: 2026-12-24T02:42:40Z
   Vendor: Continental
   Product Type: Tyres - Off Road
   Availability: Available
@@ -1846,7 +1846,7 @@
   Image: https://cdn.shopify.com/s/files/1/0909/0288/8774/files/odi-reflex-mtb-lock-on-grips-black-31116-p.jpg?v=1738845727
   Price: £27.99 GBP
 - [ODI Reflex MTB Lock On Grips XL Black](https://www.dccycles.co.uk/products/odi-reflex-mtb-lock-on-grips-xl-black): The latest innovation in impact dampening to keep you riding longer and farther. Like having suspension for your handsReflex v2.1 lock on grips have
-  Updated: 2026-12-13T11:59:08Z
+  Updated: 2026-12-23T07:58:08Z
   Vendor: ODI
   Product Type: Grips - Lock-on Kits
   Availability: Available
@@ -2081,7 +2081,7 @@
     Image: https://cdn.shopify.com/s/files/1/0909/0288/8774/files/continental-xynotal-downhill-tyre-soft-compound-47169-p.jpg?v=1738845985
     Price: £79.99 GBP
 - [Continental Argotal Downhill Tyre - Soft Compound](https://www.dccycles.co.uk/products/continental-argotal-downhill-tyre-soft-compound): Continental Gravity range, created from riders for riders.. Developed as a holistic full-range tyre portfolio to cover the modern MTB gravity
-  Updated: 2026-12-13T11:59:09Z
+  Updated: 2026-12-24T02:25:25Z
   Vendor: Continental
   Product Type: Tyres - Off Road
   Availability: Available
@@ -2169,30 +2169,8 @@
     Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/0909/0288/8774/files/100-brisker-cold-weather-glove-47292-1-p.jpg?v=1738846100
     Price: £34.99 GBP
-- [100 Brisker Cold Weather Glove Youth](https://www.dccycles.co.uk/products/100-brisker-cold-weather-glove-youth): Mother Nature has met her match with this low profile glove engineered to keep you going fast in cooler weather. Get the perfect amount of insulation
-  Updated: 2026-12-14T01:55:42Z
-  Vendor: 100%
-  Product Type: Gloves
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0909/0288/8774/files/100-brisker-cold-weather-glove-youth-47300-p.jpg?v=1738846109
-  - [Small](https://www.dccycles.co.uk/products/100-brisker-cold-weather-glove-youth?variant=54085189370182)
-    Availability: Not Available
-    Image: https://cdn.shopify.com/s/files/1/0909/0288/8774/files/100-brisker-cold-weather-glove-youth-47300-p.jpg?v=1738846109
-    Price: £26.99 GBP
-  - [Medium](https://www.dccycles.co.uk/products/100-brisker-cold-weather-glove-youth?variant=54085189402950)
-    Availability: Not Available
-    Image: https://cdn.shopify.com/s/files/1/0909/0288/8774/files/100-brisker-cold-weather-glove-youth-47300-p.jpg?v=1738846109
-    Price: £26.99 GBP
-  - [Large](https://www.dccycles.co.uk/products/100-brisker-cold-weather-glove-youth?variant=54085189435718)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0909/0288/8774/files/100-brisker-cold-weather-glove-youth-47300-p.jpg?v=1738846109
-    Price: £26.99 GBP
-  - [X-Large](https://www.dccycles.co.uk/products/100-brisker-cold-weather-glove-youth?variant=54085189468486)
-    Availability: Not Available
-    Image: https://cdn.shopify.com/s/files/1/0909/0288/8774/files/100-brisker-cold-weather-glove-youth-47300-p.jpg?v=1738846109
-    Price: £26.99 GBP
 - [Shimano MT401 Brake Lever](https://www.dccycles.co.uk/products/shimano-mt401-brake-leaver): SHIMANO MT401 BRAKE LEAVER Economic disc brake lever gives you plenty of power at your finger tips 2-finger alloy lever design for secure grip when
-  Updated: 2026-12-13T11:59:10Z
+  Updated: 2026-12-23T18:13:45Z
   Vendor: Shimano
   Product Type: Brake Spares
   Availability: Available
@@ -2333,14 +2311,14 @@
     Image: https://cdn.shopify.com/s/files/1/0909/0288/8774/files/pdht-x2-cleat.jpg?v=1767889197
     Price: £14.99 GBP
 - [Halo T2 20" Rim](https://www.dccycles.co.uk/products/halo-t2-20-rim): Multi-purpose BMX 20 inch rim
-  Updated: 2026-12-13T11:59:09Z
+  Updated: 2026-12-23T07:58:10Z
   Vendor: Halo
   Product Type: Rims - 24"
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0909/0288/8774/files/rmha-T2-render-k_79c2656b-041b-4da1-a77b-45073b604081.jpg?v=1739115276
   Price: £54.99 GBP
 - [Halo SAS 20" Rim](https://www.dccycles.co.uk/products/halo-sas-20-rim): Multi-purpose heavy-duty 20 inch rim
-  Updated: 2026-12-13T11:59:13Z
+  Updated: 2026-12-24T02:25:25Z
   Vendor: Halo
   Product Type: Rims - 26"
   Availability: Available
@@ -2354,7 +2332,7 @@
     Image: https://cdn.shopify.com/s/files/1/0909/0288/8774/files/rmha-SAS-render-k_8b571a34-efea-4783-b3d8-f8b1d661999a.jpg?v=1739115346
     Price: £59.99 GBP
 - [Tioga T-Bone Seatpost](https://www.dccycles.co.uk/products/tioga-t-bone-seatpost): 6061-T6 Forged Alloy
-  Updated: 2026-12-13T11:59:14Z
+  Updated: 2026-12-25T01:50:48Z
   Vendor: Tioga
   Product Type: Seatposts
   Availability: Available
@@ -2368,7 +2346,7 @@
     Image: https://cdn.shopify.com/s/files/1/0909/0288/8774/files/sptg-t-bone-grp_3_7b752f88-fa64-46d2-98b5-8653378978eb.jpg?v=1739115615
     Price: £34.99 GBP
 - [Halo H-Block tyres](https://www.dccycles.co.uk/products/halo-h-block-tyres): Wire Bead 26 x 2.2" Tyre
-  Updated: 2026-12-13T11:59:10Z
+  Updated: 2026-12-25T01:50:49Z
   Vendor: Halo
   Product Type: Tyres - Off Road - 26"
   Availability: Available
@@ -2418,7 +2396,7 @@
     Image: https://cdn.shopify.com/s/files/1/0909/0288/8774/files/FMSYB190X_1d551587-85ea-41e5-94e1-1a8dae3beee6.jpg?v=1739129154
     Price: £699.99 GBP
 - [Syndyt SYB195 Expert - BMX Race Frame](https://www.dccycles.co.uk/products/syndyt-syb195-expert-bmx-race-frame): BMX race frame with 19.5” Top Tube
-  Updated: 2026-12-13T11:59:11Z
+  Updated: 2026-12-24T02:42:42Z
   Vendor: Syndyt
   Product Type: Frames
   Availability: Available
@@ -2436,7 +2414,7 @@
     Image: https://cdn.shopify.com/s/files/1/0909/0288/8774/files/FMSYB195X_85932fac-b7c0-4353-a298-ed29ffdef97a.jpg?v=1739129160
     Price: £699.99 GBP
 - [Syndyt SYB200 Expert XL - BMX Race Frame](https://www.dccycles.co.uk/products/syndyt-syb200-expert-xl-bmx-race-frame): BMX race frame with 20” Top Tube
-  Updated: 2026-12-13T11:59:11Z
+  Updated: 2026-12-24T02:42:43Z
   Vendor: Syndyt
   Product Type: Frames
   Availability: Available
@@ -2454,7 +2432,7 @@
     Image: https://cdn.shopify.com/s/files/1/0909/0288/8774/files/FMSYB200X_e5d21311-6e68-4ce8-ab64-b6af87e0f26e.jpg?v=1739129166
     Price: £699.99 GBP
 - [Syndyt SYB205 Pro - BMX Race Frame](https://www.dccycles.co.uk/products/syndyt-syb205-pro-bmx-race-frame): BMX race frame with 20.5” Top Tube
-  Updated: 2026-12-13T11:59:10Z
+  Updated: 2026-12-25T01:50:50Z
   Vendor: Syndyt
   Product Type: Frames
   Availability: Available
@@ -2490,7 +2468,7 @@
     Image: https://cdn.shopify.com/s/files/1/0909/0288/8774/files/FMSYB210X_5b065708-1395-4c22-82fa-e7851d818cd3.jpg?v=1739129179
     Price: £699.99 GBP
 - [Syndyt SYB220 Pro 3XL - BMX Race Frame | DC Cycles](https://www.dccycles.co.uk/products/syndyt-syb220-pro-3xl-bmx-race-frame): BMX race frame with 22” Top Tube
-  Updated: 2026-12-13T11:59:12Z
+  Updated: 2026-12-25T01:50:51Z
   Vendor: Syndyt
   Product Type: Frames
   Availability: Available
@@ -2508,7 +2486,7 @@
     Image: https://cdn.shopify.com/s/files/1/0909/0288/8774/files/FMSYB220X_e565c5ed-0e3e-45f8-80f7-fdbb25f8d38d.jpg?v=1739129191
     Price: £699.99 GBP
 - [Syndyt SYB225 Pro 4XL - BMX Race Frame](https://www.dccycles.co.uk/products/syndyt-syb225-pro-4xl-bmx-race-frame): BMX race frame with 22.5” Top Tube
-  Updated: 2026-12-13T11:59:11Z
+  Updated: 2026-12-23T07:58:15Z
   Vendor: Syndyt
   Product Type: Frames
   Availability: Available
@@ -2544,7 +2522,7 @@
     Image: https://cdn.shopify.com/s/files/1/0909/0288/8774/files/FMSYC204X_b2614825-5430-4891-a5c1-eb92c3f3c76f.jpg?v=1739129205
     Price: £699.99 GBP
 - [Syndyt SYB215 Pro 2XL - BMX Race Frame](https://www.dccycles.co.uk/products/syndyt-syb215-pro-2xl-bmx-race-frame): BMX race frame with 21.5” Top Tube
-  Updated: 2026-12-13T11:59:10Z
+  Updated: 2026-12-24T02:42:44Z
   Vendor: Syndyt
   Product Type: Frames
   Availability: Available
@@ -2587,31 +2565,6 @@
     Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/0909/0288/8774/files/LE1027021550_69383.jpg?v=1793920050
     Price: £89.99 GBP
-- [Leatt Gravity 1.0 MTB Helmet Red](https://www.dccycles.co.uk/products/leatt-gravity-1-0-mtb-helmet-red): Ride with confidence and style with the Leatt Gravity 1.0 MTB Helmet! Designed for ultimate safety and great value, this full-face helmet features 360 ̊ Turbine Technology to reduce rotational acceleration and absorb energy upon impact. Plus, with well-ventilated air vents, you'll stay cool on those hotter downhill or bikepark days. Protect your head and brain at an amazing price. Downhill  ASTM polymer shell in three sizes Great ventilation 360° Turbine Technology Reduced peak brain acceleration by up to 30% at impact speeds associated with concussion Reduces peak brain rotational acceleration by up to 40%breakaway visor function for additional rotational impact force reduction Impact foam for superior energy absorption Washable inner liner Optimal neck brace compatibility  and tested: AS/NZS 2063:2008, ASTM F1952–10, EN1078, CPSC 1203 Weight: From 960 ± 50g (2.12 lbs) Sizing #XS (53-54cm – 20 ¾ - 21 ¼") #S (55-56cm – 21 5⁄8 - 22") #M (57-58cm – 22 ½ - 22 ¾") #L (59-60cm – 23 ¼ - 23 5⁄8") #XL (61-62cm – 24 – 24 ½") #XXL (63-64cm – 24 ¾ - 25 1⁄5")
-  Updated: 2026-12-13T11:59:11Z
-  Vendor: LEATT
-  Product Type: HELMET
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0909/0288/8774/files/LEHELMTBGRAV10_65244.jpg?v=1745166223
-  - [SMALL 55cm - 56cm](https://www.dccycles.co.uk/products/leatt-gravity-1-0-mtb-helmet-red?variant=54385234215238)
-    Availability: Not Available
-    Image: https://cdn.shopify.com/s/files/1/0909/0288/8774/files/LEHELMTBGRAV10_65244_01.jpg?v=1745166224
-    Price: £99.99 GBP
-  - [MEDIUM 57cm - 58cm](https://www.dccycles.co.uk/products/leatt-gravity-1-0-mtb-helmet-red?variant=54385234248006)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0909/0288/8774/files/LEHELMTBGRAV10_65244_01.jpg?v=1745166224
-    Price: £99.99 GBP
-  - [LARGE 59cm - 60cm](https://www.dccycles.co.uk/products/leatt-gravity-1-0-mtb-helmet-red?variant=54385234280774)
-    Availability: Not Available
-    Image: https://cdn.shopify.com/s/files/1/0909/0288/8774/files/LEHELMTBGRAV10_65244_01.jpg?v=1745166224
-    Price: £99.99 GBP
-  - [EXTRA LARGE 61cm - 62cm](https://www.dccycles.co.uk/products/leatt-gravity-1-0-mtb-helmet-red?variant=54385234313542)
-    Availability: Not Available
-    Price: £99.99 GBP
-  - [EXTRA SMALL 53cm - 54cm](https://www.dccycles.co.uk/products/leatt-gravity-1-0-mtb-helmet-red?variant=54385234346310)
-    Availability: Not Available
-    Image: https://cdn.shopify.com/s/files/1/0909/0288/8774/files/LEHELMTBGRAV10_65244_01.jpg?v=1745166224
-    Price: £99.99 GBP
 - [Leatt Gravity 1.0 MTB Helmet Red Junior](https://www.dccycles.co.uk/products/leatt-gravity-1-0-mtb-helmet-red-junior): Ride with confidence and style with the Leatt Gravity 1.0 MTB Helmet! Designed for ultimate safety and great value, this full-face helmet features 360 ̊ Turbine Technology to reduce rotational acceleration and absorb energy upon impact. Plus, with well-ventilated air vents, you'll stay cool on those hotter downhill or bikepark days. Protect your head and brain at an amazing price. Downhill  ASTM polymer shell in three sizes Great ventilation 360° Turbine Technology Reduced peak brain acceleration by up to 30% at impact speeds associated with concussion Reduces peak brain rotational acceleration by up to 40%breakaway visor function for additional rotational impact force reduction Impact foam for superior energy absorption Washable inner liner Optimal neck brace compatibility  and tested: AS/NZS 2063:2008, ASTM F1952–10, EN1078, CPSC 1203 Weight: From 960 ± 50g (2.12 lbs)
   Updated: 2026-12-13T11:59:12Z
   Vendor: LEATT
@@ -2662,7 +2615,7 @@
   Image: https://cdn.shopify.com/s/files/1/0909/0288/8774/files/DMR-V12-Yellow_1000x1000_6f8a3087-3dea-4f42-b74a-e6da1bd52e24.webp?v=1751137254
   Price: £60.00 GBP
 - [DMR OiOi Saddle Black Camo](https://www.dccycles.co.uk/products/dmr-oioi-saddle-black-camo): The DMR OiOi Saddle Camo is your stealthy sidekick for tackling tough trails. Crafted with input from The Deakinator, it blends lightweight CroMo rails and superlight foam for a saddle that’s both durable and nimble. Its low-profile, blunt nose design gives you extra climbing room, while the flexible spined base keeps you comfy all day long. Finished in rugged camo, it’s ready to handle whatever the trail throws at you. At just 270g and sized perfectly at 278mm by 147mm, this saddle is built to get you deep behind enemy lines with style and power.
-  Updated: 2026-12-13T11:59:12Z
+  Updated: 2026-12-25T01:50:53Z
   Vendor: DMR
   Product Type: Saddles - BMX & MTB
   Availability: Available
@@ -2697,7 +2650,7 @@
   Image: https://cdn.shopify.com/s/files/1/0909/0288/8774/files/DMR-DJ24-Tyres-Skinwall_1000x1000_3793c6c7-5a36-48d3-b811-51aa12bb3e0c.webp?v=1751901154
   Price: £30.00 GBP
 - [Maxxis DTH BMX Race Tyres 20"](https://www.dccycles.co.uk/products/maxxis-dth-bmx-race-tyres): Experience lightning-fast acceleration with the MAXXIS DTH BMX Race Tyre. Its superlight dual-compound design lets you drop the hammer like a pro, while the clever tread ensures sharp cornering and blazing speed on the straights. Originally crafted for the 2008 Beijing Games, this tyre is built to race and win. Ready to leave the competition in the dust? The MAXXIS DTH BMX Race Tyre now features Silkworm, a tough and exclusive material woven under the tread to boost puncture and tear resistance. This means you can push harder and ride longer without worrying about unexpected flats. Ready to race with extra confidence and durability? The DTH’s got your back!
-  Updated: 2026-12-13T11:59:13Z
+  Updated: 2026-12-21T22:50:02Z
   Vendor: MAXXIS
   Product Type: Tyres - BMX
   Availability: Available
@@ -2794,6 +2747,13 @@
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0909/0288/8774/files/s-l400.png?v=1752090808
     Price: £39.99 GBP
+- [Reverse Components Colab Expert Chain Tensioner](https://www.dccycles.co.uk/products/reverse-components-colab-expert-chain-tensioner): The REVERSE COLAB EXPERT CHAIN TENSIONER makes keeping your chain tight a breeze, even on the wildest rides. With 15mm of easy adjustability, a smart limit stopper, and a super-strong spring, it banishes chain slap and noise for good. Designed for freeride and downhill mountain biking, it’s the perfect partner for our Expert Singlespeed kits with Sprocket Guides, giving you a smooth, reliable ride every time. Say goodbye to chain troubles and hello to hassle-free shredding! Anti-Slip washer creates traction and prevent your tensioner from slipping under vibration (between the interface of the bolt and tensioner) Adjustable limit stopper - the new oversized stopper will keep your tensioner in place and functioning even under bottom-outs. This also sets your positioning with the help of the placement screw and prevents movement under harsh hits. Placement Screw- tensioner comes with a bolt to easily set your tensioner in the optimal position, and allows for removal and re-attachment without losing positioning. Locking bracket- adjusts chainline as well as positioning and is oversized for durability Increased spring tension- holds the tensioner tighter, reduces slap and reduces the chances of slipping a chain Chainline adjustment possible with a single bolt providing 15 mm of lateral adjustment for the perfect chainline. To get your tensioner setup perfectly for your bike - please watch this video.
+  Updated: 2026-12-22T18:57:56Z
+  Vendor: REVERSE COMPONENTS
+  Product Type: Chain Tensioner
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0909/0288/8774/files/Reverse-ColabExpertChainTensionerFRONT.jpg?v=1757603316
+  Price: £169.99 GBP
 - [Reverse Components Colab Chain Tensioner](https://www.dccycles.co.uk/products/reverse-components-colab-chain-tensioner): Simplify your ride and maximize your bikepark time with our SB One collab chain tensioner. Designed for gravity riders who prefer straightforward setups, it replaces the tricky rear derailleur with a smooth, quiet, and reliable chain guide. Easy to install on your derailleur hanger, it keeps your chain tight and ready for every lap—no more waiting around while your friends ski the chairlift again! Just remember to adjust your chain length so your suspension moves freely without hitting the tensioner stop. Ride more, fuss less! If the chain tensioner still moves at a tightening torque of 16 Nm, it can be increased up to a maximum of 28 Nm.Spare Parts:Pulley set (part-no.: 90511)Derailleur hanger screw (part-no.: 40269)
   Updated: 2026-12-13T11:59:14Z
   Vendor: REVERSE COMPONENTS
@@ -2801,15 +2761,36 @@
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0909/0288/8774/files/Reverse-ColabChainTensioner.webp?v=1757603841
   Price: £94.99 GBP
-[List Continued](https://www.dccycles.co.uk/a/llms-agent/llms.txt?shop=dc-cycles-1.myshopify.com&type=PRODUCTS&cursor=eyJsYXN0X2lkIjoxNTE0NzcxNjExNjgwNiwibGFzdF92YWx1ZSI6IjE1MTQ3NzE2MTE2ODA2In0%3D)
+- [Reverse Components Single Speed Kits 13T](https://www.dccycles.co.uk/products/reverse-components-single-speed-kits-13t): Transform your bike into a sleek single-speed machine with the Reverse Components Single Speed Kit 13t! Designed to fit Shimano-HG freewheel bodies, this kit includes seven spacers so you can perfectly align your cog for a smooth, straight chain line. The extra-wide 7 mm flange ensures stronger, gentler power transfer, protecting your freewheel from damage—because who wants a bent wheel messing with their ride? Available in various sizes, this 13t cog is your ticket to a fuss-free, fun ride with style and durability built in. - For Shimano HG- Flange: 7 mm- Cog: 13T- Tooth thickness: 1.8 mm- Weight: 49 g (+/- 5% weight tolerance)- 7 spacers included- Lock ring in matching color- Compatible: 1 by 11-speed chains (1/8" or 3/32" chains)- Material: Aluminium (Spacer) / Steel (Cog)
+  Updated: 2026-12-22T19:01:06Z
+  Vendor: REVERSE COMPONENTS
+  Product Type: Cassette Spares
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0909/0288/8774/files/REVERSE-SINGLESPEEDKITBLACK.jpg?v=1757604443
+  Price: £36.99 GBP
+- [M-Wave Rotterdam L Toptube Bag](https://www.dccycles.co.uk/products/m-wave-rotterdam-l-toptube-bag): Stay organized on your ride with the M-WAVE Rotterdam L Toptube Bag — a lightweight, semi-rigid companion that clips effortlessly onto most diamond bike frames using three Velcro straps. This black nylon pouch keeps your valuables in plain sight and within easy reach. The clear, touch-sensitive top lets you scroll through your phone without stopping. With its tough reinforced base and reflective detailing, it’s ready to roll rain or shine, adding a splash of convenience and safety to your cycle adventures.
+  Updated: 2026-12-13T11:59:10Z
+  Vendor: M-WAVE
+  Product Type: BAGS
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0909/0288/8774/files/BAMWRTTLK_1.jpg?v=1757949040
+  Price: £9.99 GBP
+- [Shimano CN-LG500 Link Glide HG-X Chain with Quick Link, 9/10/11-Speed](https://www.dccycles.co.uk/products/shimano-cn-lg500-link-glide-hg-x-chain-with-quick-link-9-10-11-speed): Get ready to glide smoothly with the SHIMANO CN-LG500 Link Glide HG-X chain! Designed for 9, 10, and 11-speed LINKGLIDE drivetrains, it ensures seamless gear contact and quiet, efficient pedaling even under heavy load. Weighing just 257 grams, it arrives with a Quick Link for speedy, tool-free chain assembly. Durable and reliable, this chain keeps you rolling with style. Product Type Chains Speed 11 Speed Speed 10 Speed Speed 9 Speed Discipline MTB Colour Silver Size 138 Link
+  Updated: 2026-12-13T11:59:12Z
+  Vendor: Shimano
+  Product Type: Chains
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0909/0288/8774/files/cnlg500138q_1.jpg?v=1757949619
+  Price: £29.99 GBP
+[List Continued](https://www.dccycles.co.uk/a/llms-agent/llms.txt?shop=dc-cycles-1.myshopify.com&type=PRODUCTS&cursor=eyJsYXN0X2lkIjoxNTE1MzE3ODQ3Njg3MCwibGFzdF92YWx1ZSI6IjE1MTUzMTc4NDc2ODcwIn0%3D)
 
 ## Collections
 
 - [BOX BMX](https://www.dccycles.co.uk/collections/box-bmx): After two decades of professional racing that led to multiple BMX and MTB championships, Toby Henderson established Box® with the intention of pioneering innovative paths and introducing progressive products. The company's deep-rooted ties to Southern California's racing scene are an integral part of its identity, fundamentally shaping its distinct style. These defining attributes, coupled with the brand's commitment to "Be Different," extend their benefits not only to World Cup champions but also to enthusiasts. Box Components was born from a spirit of rebellion and driven by an ambitious mission to reshape the landscape by introducing innovative concepts and top-tier products. This approach, coupled with their unwavering commitment to individuality, has established their enduring influence within the BMX and MTB communities.
-  Updated: 2026-12-09T12:31:33Z
+  Updated: 2026-12-22T12:25:10Z
   Total Products: 104
 - [All Products](https://www.dccycles.co.uk/collections/all-products): Shop race BMX and MTB parts, protection and clothing from top brands at DC Cycles Southampton. UK delivery £5.99 on all orders.
-  Updated: 2026-12-15T12:30:57Z
+  Updated: 2026-12-25T12:15:33Z
   Total Products: 1634
 - [SPEED COMPONENTS](https://www.dccycles.co.uk/collections/speed-components)
   Updated: 2026-12-09T12:31:33Z
@@ -2818,10 +2799,10 @@
   Updated: 2026-11-18T23:33:26Z
   Total Products: 0
 - [MTB & DH](https://www.dccycles.co.uk/collections/mtb-dh)
-  Updated: 2026-12-15T12:30:57Z
+  Updated: 2026-12-25T12:15:33Z
   Total Products: 282
 - [Protection](https://www.dccycles.co.uk/collections/protection)
-  Updated: 2026-12-09T12:31:33Z
+  Updated: 2026-12-25T12:15:33Z
   Total Products: 13
 - [HALO](https://www.dccycles.co.uk/collections/halo): Rolling confidently on over 20 years of manufacturing, Halo continues to go from strength to strength Offering a range of hand-built and award-winning wheels which encompasses all disciplines, Halo has an option for everyone. Developed in the UK | Ridden Everywhere
   Updated: 2026-11-19T13:36:04Z
@@ -2830,13 +2811,13 @@
   Updated: 2026-07-01T11:26:55Z
   Total Products: 5
 - [All Things Race BMX](https://www.dccycles.co.uk/collections/all-things-bmx): Race BMX frames, wheels, tyres, cranks and protection from Box, ICE, Tioga, Maxxis and Speed Components. UK delivery or collect trackside at race weekends.
-  Updated: 2026-12-15T12:30:57Z
-  Total Products: 304
+  Updated: 2026-12-25T12:15:33Z
+  Total Products: 301
 - [All Things MTB](https://www.dccycles.co.uk/collections/all-things-mtb): Mountain bike parts and protection from DMR, Leatt, Shimano, Hope and Renthal. Delivered across the UK or fitted in our Southampton workshop.
-  Updated: 2026-12-15T12:30:57Z
+  Updated: 2026-12-25T12:15:33Z
   Total Products: 282
 - [Helmets](https://www.dccycles.co.uk/collections/helmets)
-  Updated: 2026-12-09T12:31:33Z
+  Updated: 2026-12-25T12:15:33Z
   Total Products: 13
 - [Bottom Bracket Spares](https://www.dccycles.co.uk/collections/bottom-bracket-spares)
   Updated: 2026-06-07T12:04:37Z
@@ -2848,10 +2829,10 @@
   Updated: 2026-06-07T12:04:37Z
   Total Products: 1
 - [Brake](https://www.dccycles.co.uk/collections/brake)
-  Updated: 2026-11-28T20:59:26Z
+  Updated: 2026-12-20T12:22:56Z
   Total Products: 10
 - [Brake - V-Brake](https://www.dccycles.co.uk/collections/brake-v-brake)
-  Updated: 2026-12-09T12:31:33Z
+  Updated: 2026-12-21T12:26:18Z
   Total Products: 7
 - [Brake Levers - BMX](https://www.dccycles.co.uk/collections/brake-levers-bmx)
   Updated: 2026-11-28T20:56:19Z
@@ -2860,7 +2841,7 @@
   Updated: 2026-10-06T11:24:25Z
   Total Products: 4
 - [Brake Spares - Disc Brake](https://www.dccycles.co.uk/collections/brake-spares-disc-brake)
-  Updated: 2026-12-11T12:36:03Z
+  Updated: 2026-12-20T12:22:56Z
   Total Products: 17
 - [Cable Spares](https://www.dccycles.co.uk/collections/cable-spares)
   Updated: 2026-12-09T12:31:33Z
@@ -2869,7 +2850,7 @@
   Updated: 2026-11-28T20:59:21Z
   Total Products: 6
 - [Cassette Spares](https://www.dccycles.co.uk/collections/cassette-spares)
-  Updated: 2026-06-07T12:04:39Z
+  Updated: 2026-12-22T19:01:07Z
   Total Products: 25
 - [Chain Accessories](https://www.dccycles.co.uk/collections/chain-accessories)
   Updated: 2026-06-07T12:04:39Z
@@ -2884,7 +2865,7 @@
   Updated: 2026-11-28T20:57:15Z
   Total Products: 6
 - [Chain Tensioner](https://www.dccycles.co.uk/collections/chain-tensioner)
-  Updated: 2026-11-28T20:57:24Z
+  Updated: 2026-12-22T18:57:35Z
   Total Products: 9
 - [Chainring Spares](https://www.dccycles.co.uk/collections/chainring-spares)
   Updated: 2026-06-07T12:04:40Z
@@ -2947,7 +2928,7 @@
   Updated: 2026-06-07T12:04:53Z
   Total Products: 7
 - [Gloves](https://www.dccycles.co.uk/collections/gloves)
-  Updated: 2026-12-09T12:31:33Z
+  Updated: 2026-12-21T12:26:18Z
   Total Products: 16
 - [Grip Spares](https://www.dccycles.co.uk/collections/grip-spares)
   Updated: 2026-06-07T12:04:45Z
@@ -2956,13 +2937,13 @@
   Updated: 2026-10-17T18:27:57Z
   Total Products: 14
 - [Grips - Lock-on Kits](https://www.dccycles.co.uk/collections/grips-lock-on-kits)
-  Updated: 2026-12-13T11:43:32Z
+  Updated: 2026-12-22T12:25:10Z
   Total Products: 40
 - [Grips - Standard](https://www.dccycles.co.uk/collections/grips-standard)
   Updated: 2026-06-07T12:04:45Z
   Total Products: 3
 - [Handlebars - BMX](https://www.dccycles.co.uk/collections/handlebars-bmx)
-  Updated: 2026-11-28T20:57:30Z
+  Updated: 2026-12-18T12:36:34Z
   Total Products: 10
 - [Handlebars - MTB 22.2 & 25.4mm](https://www.dccycles.co.uk/collections/handlebars-mtb-22-2-25-4mm)
   Updated: 2026-06-07T12:05:22Z
@@ -2971,13 +2952,13 @@
   Updated: 2026-06-07T12:04:46Z
   Total Products: 3
 - [Headset Spares](https://www.dccycles.co.uk/collections/headset-spares)
-  Updated: 2026-11-20T12:33:53Z
+  Updated: 2026-12-22T12:25:10Z
   Total Products: 7
 - [Handlebars - MTB 35mm](https://www.dccycles.co.uk/collections/handlebars-mtb-35mm)
   Updated: 2026-11-28T21:30:02Z
   Total Products: 4
 - [HELMET](https://www.dccycles.co.uk/collections/helmet)
-  Updated: 2026-12-09T12:31:33Z
+  Updated: 2026-12-25T12:15:33Z
   Total Products: 13
 - [Headsets - Threadless](https://www.dccycles.co.uk/collections/headsets-threadless)
   Updated: 2026-11-28T21:30:02Z
@@ -3091,7 +3072,7 @@
   Updated: 2026-11-28T21:30:10Z
   Total Products: 1
 - [ROLLERS](https://www.dccycles.co.uk/collections/rollers)
-  Updated: 2026-12-10T17:10:25Z
+  Updated: 2026-12-19T12:25:26Z
   Total Products: 1
 - [Saddles - BMX & MTB](https://www.dccycles.co.uk/collections/saddles-bmx-mtb)
   Updated: 2026-11-28T20:56:24Z
@@ -3109,13 +3090,13 @@
   Updated: 2026-12-06T12:24:09Z
   Total Products: 5
 - [Seatposts - Pivotal](https://www.dccycles.co.uk/collections/seatposts-pivotal)
-  Updated: 2026-10-31T11:19:56Z
+  Updated: 2026-12-19T12:25:26Z
   Total Products: 3
 - [Spokes](https://www.dccycles.co.uk/collections/spokes)
   Updated: 2026-06-07T12:04:55Z
   Total Products: 16
 - [Spokes - Nipples](https://www.dccycles.co.uk/collections/spokes-nipples)
-  Updated: 2026-11-20T12:33:53Z
+  Updated: 2026-12-20T12:22:56Z
   Total Products: 6
 - [Stem Spares](https://www.dccycles.co.uk/collections/stem-spares)
   Updated: 2026-11-28T21:29:03Z
@@ -3133,7 +3114,7 @@
   Updated: 2026-06-07T12:04:56Z
   Total Products: 2
 - [Race BMX Tyres](https://www.dccycles.co.uk/collections/tyres-bmx)
-  Updated: 2026-11-28T21:00:19Z
+  Updated: 2026-12-22T12:25:10Z
   Total Products: 17
 - [Tyres - Cross & Gravel](https://www.dccycles.co.uk/collections/tyres-cross-gravel)
   Updated: 2026-06-07T12:04:57Z
@@ -3205,7 +3186,7 @@
   Updated: 2026-11-28T21:28:55Z
   Total Products: 4
 - [DC Cycles](https://www.dccycles.co.uk/collections/dc-cycles)
-  Updated: 2026-12-11T12:36:03Z
+  Updated: 2026-12-22T12:25:10Z
   Total Products: 33
 - [DMR](https://www.dccycles.co.uk/collections/dmr)
   Updated: 2026-12-09T12:31:33Z
@@ -3241,10 +3222,10 @@
   Updated: 2026-06-07T12:05:03Z
   Total Products: 2
 - [Gusset](https://www.dccycles.co.uk/collections/gusset)
-  Updated: 2026-11-28T21:29:01Z
+  Updated: 2026-12-22T12:25:10Z
   Total Products: 149
 - [Gusset Components](https://www.dccycles.co.uk/collections/gusset-components)
-  Updated: 2026-11-28T21:30:02Z
+  Updated: 2026-12-19T12:25:26Z
   Total Products: 131
 - [Gusset Grips](https://www.dccycles.co.uk/collections/gusset-grips)
   Updated: 2026-11-28T21:29:52Z
@@ -3253,7 +3234,7 @@
   Updated: 2026-11-18T12:26:29Z
   Total Products: 31
 - [ICE](https://www.dccycles.co.uk/collections/ice)
-  Updated: 2026-12-12T12:34:16Z
+  Updated: 2026-12-22T12:25:10Z
   Total Products: 103
 - [INSIGHT](https://www.dccycles.co.uk/collections/insight)
   Updated: 2026-10-17T18:28:14Z
@@ -3271,7 +3252,7 @@
   Updated: 2026-11-28T21:29:11Z
   Total Products: 7
 - [LEATT](https://www.dccycles.co.uk/collections/leatt)
-  Updated: 2026-12-09T12:31:33Z
+  Updated: 2026-12-25T12:15:33Z
   Total Products: 51
 - [KMC](https://www.dccycles.co.uk/collections/kmc)
   Updated: 2026-07-23T11:25:12Z
@@ -3283,7 +3264,7 @@
   Updated: 2026-11-28T21:29:53Z
   Total Products: 9
 - [MAXXIS](https://www.dccycles.co.uk/collections/maxxis)
-  Updated: 2026-11-28T21:29:52Z
+  Updated: 2026-12-22T12:25:10Z
   Total Products: 8
 - [Misc](https://www.dccycles.co.uk/collections/misc)
   Updated: 2026-06-07T12:05:06Z
@@ -3295,7 +3276,7 @@
   Updated: 2026-11-28T20:58:28Z
   Total Products: 4
 - [ODI](https://www.dccycles.co.uk/collections/odi)
-  Updated: 2026-12-11T12:36:03Z
+  Updated: 2026-12-22T12:25:10Z
   Total Products: 30
 - [ON GUARD](https://www.dccycles.co.uk/collections/on-guard)
   Updated: 2026-11-28T21:29:59Z
@@ -3310,13 +3291,13 @@
   Updated: 2026-12-03T12:31:26Z
   Total Products: 9
 - [REVERSE COMPONENTS](https://www.dccycles.co.uk/collections/reverse-components)
-  Updated: 2026-10-17T18:28:33Z
+  Updated: 2026-12-22T19:01:07Z
   Total Products: 3
 - [SD](https://www.dccycles.co.uk/collections/sd)
   Updated: 2026-11-18T12:26:29Z
   Total Products: 7
 - [Shimano](https://www.dccycles.co.uk/collections/shimano)
-  Updated: 2026-12-11T12:36:03Z
+  Updated: 2026-12-20T12:22:56Z
   Total Products: 64
 - [SRAM](https://www.dccycles.co.uk/collections/sram)
   Updated: 2026-12-09T12:31:33Z
@@ -3334,7 +3315,7 @@
   Updated: 2026-06-07T12:05:08Z
   Total Products: 1
 - [Tioga](https://www.dccycles.co.uk/collections/tioga)
-  Updated: 2026-11-28T21:00:17Z
+  Updated: 2026-12-18T12:36:34Z
   Total Products: 14
 - [Tubolito](https://www.dccycles.co.uk/collections/tubolito)
   Updated: 2026-06-07T12:05:09Z
@@ -3343,7 +3324,7 @@
   Updated: 2026-11-28T21:00:19Z
   Total Products: 7
 - [WARM UP](https://www.dccycles.co.uk/collections/warm-up)
-  Updated: 2026-12-10T17:10:25Z
+  Updated: 2026-12-19T12:25:26Z
   Total Products: 1
 - [YST](https://www.dccycles.co.uk/collections/yst)
   Updated: 2026-09-30T11:22:25Z
@@ -3352,10 +3333,10 @@
   Updated: 2026-12-12T12:34:16Z
   Total Products: 76
 - [Parts](https://www.dccycles.co.uk/collections/parts): Frames, forks, cranks, chains, hubs, rims, tyres, brakes and grips for race BMX and mountain bikes, with UK delivery from Southampton.
-  Updated: 2026-12-12T12:34:16Z
+  Updated: 2026-12-25T12:15:33Z
   Total Products: 427
 - [Protection](https://www.dccycles.co.uk/collections/protection-1)
-  Updated: 2026-12-09T12:31:33Z
+  Updated: 2026-12-25T12:15:33Z
   Total Products: 54
 - [LOCK](https://www.dccycles.co.uk/collections/lock)
   Updated: 2026-10-17T18:46:44Z
@@ -3409,7 +3390,7 @@
   Updated: 2026-11-20T12:33:53Z
   Total Products: 12
 - [Race BMX - Braking](https://www.dccycles.co.uk/collections/race-bmx-braking)
-  Updated: 2026-12-13T11:43:32Z
+  Updated: 2026-12-22T12:25:10Z
   Total Products: 56
 - [Race BMX - Frames](https://www.dccycles.co.uk/collections/race-bmx-frames)
   Updated: 2026-11-28T21:00:17Z
@@ -3418,10 +3399,10 @@
   Updated: 2026-12-09T12:31:33Z
   Total Products: 20
 - [Brake Spares](https://www.dccycles.co.uk/collections/brake-spares)
-  Updated: 2026-11-28T20:59:19Z
+  Updated: 2026-12-22T12:25:10Z
   Total Products: 6
 - [Brake Spares](https://www.dccycles.co.uk/collections/brake-spares-1)
-  Updated: 2026-11-28T20:59:19Z
+  Updated: 2026-12-22T12:25:10Z
   Total Products: 6
 - [INFINI](https://www.dccycles.co.uk/collections/infini)
   Updated: 2026-10-17T18:28:14Z
@@ -3436,13 +3417,13 @@
   Updated: 2026-12-02T12:34:49Z
   Total Products: 5
 - [inner tubes](https://www.dccycles.co.uk/collections/inner-tubes)
-  Updated: 2026-12-09T12:31:33Z
+  Updated: 2026-12-22T12:25:10Z
   Total Products: 5
 - [Cogs](https://www.dccycles.co.uk/collections/cogs)
-  Updated: 2026-11-25T12:34:00Z
+  Updated: 2026-12-22T12:25:10Z
   Total Products: 2
 - [Cogs](https://www.dccycles.co.uk/collections/cogs-1)
-  Updated: 2026-11-25T12:34:00Z
+  Updated: 2026-12-22T12:25:10Z
   Total Products: 2
 - [ELVEDES](https://www.dccycles.co.uk/collections/elvedes)
   Updated: 2026-06-07T15:42:17Z
@@ -3475,13 +3456,13 @@
   Updated: 2026-12-09T12:31:33Z
   Total Products: 2
 - [Drivetrain](https://www.dccycles.co.uk/collections/drivetrain)
-  Updated: 2026-12-12T12:34:16Z
+  Updated: 2026-12-25T12:15:33Z
   Total Products: 184
 - [Goggles](https://www.dccycles.co.uk/collections/goggles)
   Updated: 2026-11-28T21:28:51Z
   Total Products: 23
 - [Clothing](https://www.dccycles.co.uk/collections/clothing)
-  Updated: 2026-12-09T12:31:33Z
+  Updated: 2026-12-21T12:26:18Z
   Total Products: 40
 - [Hubs](https://www.dccycles.co.uk/collections/hubs)
   Updated: 2026-11-28T20:57:27Z
@@ -3490,7 +3471,7 @@
   Updated: 2026-11-28T21:30:10Z
   Total Products: 48
 - [Wheels](https://www.dccycles.co.uk/collections/wheels): Shop bike wheels and components for MTB, BMX and trail riding. Explore complete wheels, hubs, rims, spokes, tyres, inner tubes, freewheels, rear cogs, rim tape, valve caps and hub spares built for strength, speed and reliability.
-  Updated: 2026-12-03T12:31:26Z
+  Updated: 2026-12-22T12:25:10Z
   Total Products: 63
 - [TRUVATIV](https://www.dccycles.co.uk/collections/truvativ)
   Updated: 2026-11-28T21:00:18Z
@@ -3508,10 +3489,10 @@
   Updated: 2026-12-11T12:36:03Z
   Total Products: 22
 - [FREEWHEEL](https://www.dccycles.co.uk/collections/freewheel)
-  Updated: 2026-11-28T21:00:15Z
+  Updated: 2026-12-25T12:15:33Z
   Total Products: 6
 - [FREEWHEEL](https://www.dccycles.co.uk/collections/freewheel-1)
-  Updated: 2026-11-28T21:00:15Z
+  Updated: 2026-12-25T12:15:33Z
   Total Products: 6
 - [CASSETTE](https://www.dccycles.co.uk/collections/cassette)
   Updated: 2026-12-11T12:36:03Z
@@ -3526,7 +3507,7 @@
   Updated: 2026-06-07T18:21:14Z
   Total Products: 8
 - [STURMEY ARCHER](https://www.dccycles.co.uk/collections/sturmey-archer)
-  Updated: 2026-06-07T19:38:15Z
+  Updated: 2026-12-25T12:15:33Z
   Total Products: 1
 - [PANNIER RACK](https://www.dccycles.co.uk/collections/pannier-rack)
   Updated: 2026-06-07T19:47:14Z
@@ -3547,7 +3528,7 @@
   Updated: 2026-06-07T19:51:38Z
   Total Products: 1
 - [Sitewide ](https://www.dccycles.co.uk/collections/on-)
-  Updated: 2026-12-15T12:30:57Z
+  Updated: 2026-12-25T12:15:33Z
   Total Products: 1629
 - [SALT](https://www.dccycles.co.uk/collections/salt)
   Updated: 2026-11-28T20:59:12Z
@@ -3568,7 +3549,7 @@
   Updated: 2026-06-07T20:50:42Z
   Total Products: 1
 - [100%](https://www.dccycles.co.uk/collections/100)
-  Updated: 2026-12-09T12:31:33Z
+  Updated: 2026-12-21T12:26:18Z
   Total Products: 41
 - [Rims](https://www.dccycles.co.uk/collections/rims)
   Updated: 2026-10-20T11:22:22Z
@@ -3598,10 +3579,10 @@
   Updated: 2026-08-17T11:31:15Z
   Total Products: 1
 - [All Tyres](https://www.dccycles.co.uk/collections/all-tyres)
-  Updated: 2026-12-13T11:43:32Z
+  Updated: 2026-12-22T12:25:10Z
   Total Products: 62
 - [Tyres - BMX](https://www.dccycles.co.uk/collections/tyres-bmx-1)
-  Updated: 2026-11-28T21:00:19Z
+  Updated: 2026-12-22T12:25:10Z
   Total Products: 16
 - [Tyres](https://www.dccycles.co.uk/collections/tyres)
   Updated: 2026-12-03T12:31:26Z
@@ -3631,7 +3612,7 @@
   Updated: 2026-11-18T23:28:59Z
   Total Products: 1
 - [](https://www.dccycles.co.uk/collections/)
-  Updated: 2026-12-11T12:36:03Z
+  Updated: 2026-12-22T12:25:10Z
   Total Products: 30
 - [BOX MTB](https://www.dccycles.co.uk/collections/box-mtb)
   Updated: 2026-11-19T16:50:29Z
@@ -3652,10 +3633,10 @@
   Updated: 2026-12-06T12:24:09Z
   Total Products: 22
 - [Steering](https://www.dccycles.co.uk/collections/steering)
-  Updated: 2026-11-28T20:57:30Z
+  Updated: 2026-12-18T12:36:34Z
   Total Products: 52
 - [Protection](https://www.dccycles.co.uk/collections/protection-gear)
-  Updated: 2026-12-09T12:31:33Z
+  Updated: 2026-12-25T12:15:33Z
   Total Products: 59
 - [Accessories](https://www.dccycles.co.uk/collections/accessories)
   Updated: 2026-11-27T22:01:58Z
@@ -3696,7 +3677,7 @@
 - [Contact and Find Us in Southampton](https://www.dccycles.co.uk/pages/contact): If you have any questions please get in touch. Phone: 02381845996 (11.00am - 5.00pm) Location: Mobile service covering Southampton and the surround...
   Updated: 2026-11-27T20:31:59Z
 - [Bike Repair and Servicing in Southampton](https://www.dccycles.co.uk/pages/workshop): DC Cycles: Bike Repair & Service in Southampton Looking for the best bike repair and service in Southampton? Look no further than DC Cycles! Our fr...
-  Updated: 2026-11-30T18:54:23Z
+  Updated: 2026-12-22T11:11:07Z
 - [Terms and Conditions](https://www.dccycles.co.uk/pages/terms-and-conditions): Terms and Conditions These terms and conditions govern your use of our website. Please read these terms in full before you use this website. If you...
   Updated: 2024-12-22T13:41:27Z
 - [Privacy Policy](https://www.dccycles.co.uk/pages/privacy-policy): Privacy Policy This privacy policy sets out how DC Cycles uses and protects any information that you give DC Cycles when you use this website. DC C...
@@ -3715,7 +3696,7 @@
 ## Policies
 
 - [Privacy Policy](https://www.dccycles.co.uk/policies/privacy-policy)
-  Updated: 2026-12-15T17:21:19Z
+  Updated: 2026-12-24T19:48:29Z
 - [Shipping Policy](https://www.dccycles.co.uk/policies/shipping-policy)
   Updated: 2026-11-19T16:41:40Z
 - [Refund Policy](https://www.dccycles.co.uk/policies/refund-policy)
