@@ -6,7 +6,7 @@
 - Timezone: Asia/Kolkata
 - Created At: 2024-04-08T22:46:48Z
 - Contact Email: info@saltl.in
-- Updated At: 2026-12-18T01:47:39.941Z
+- Updated At: 2026-12-26T01:21:53.243Z
 
 ## Products
 
@@ -39,7 +39,7 @@
   Image: https://cdn.shopify.com/s/files/1/0697/5261/9243/files/Artisanal_Black_Pepper_Salt_Jar.png?v=1794653893
   Price: ₹380.00 INR
 - [Chilli Lime Cocktail Salt | Premium Cocktail Rimming Salt | SALTL](https://saltl.in/products/chilli-lime-cocktail-salt): Add a zesty kick to every drink with SALTL Chilli Lime Cocktail Salt. Crafted with real lime, chilli, and premium sea salt for cocktails, mocktails, margaritas, Palomas, and more.
-  Updated: 2026-12-16T16:54:02Z
+  Updated: 2026-12-20T09:17:16Z
   Vendor: Saltl
   Product Type: 
   Availability: Available
@@ -112,10 +112,10 @@
 ## Collections
 
 - [THE PURE SALT COLLECTION](https://saltl.in/collections/salts): Shop SALTL's flavoured salts: Roasted Garlic, Naga Chilli, Spanish Rosemary & more. Handcrafted in India, free shipping across the country.
-  Updated: 2026-12-16T15:48:57Z
+  Updated: 2026-12-21T12:16:58Z
   Total Products: 14
 - [THE COCKTAIL COLLECTION](https://saltl.in/collections/cocktail-salts): Handcrafted cocktail rimming salts for margaritas, tequila & mocktails. Restaurant-quality presentation for home bars. Free shipping in India.
-  Updated: 2026-12-16T15:48:57Z
+  Updated: 2026-12-21T12:16:58Z
   Total Products: 5
 - [THE SEASONING COLLECTION](https://saltl.in/collections/seasoning-salts): Premium seasoning salts for daily cooking balanced blends that add depth without overpowering your food. Made in India, shipped nationwide.
   Updated: 2026-12-16T15:48:57Z
@@ -130,7 +130,7 @@
   Updated: 2026-12-16T15:48:57Z
   Total Products: 1
 - [BEST SELLERS](https://saltl.in/collections/best-sellers): Discover SALTL’s best sellers premium salts, seasonings and thoughtfully chosen kitchen essentials made to elevate everyday cooking and drinking rituals.
-  Updated: 2026-12-16T15:48:57Z
+  Updated: 2026-12-21T12:16:58Z
   Total Products: 4
 - [NEW ARRIVAL](https://saltl.in/collections/new-arrival): Discover what’s new at SALTL freshly introduced salts, flavours, ingredients and kitchen essentials, thoughtfully chosen for the modern table.
   Updated: 2026-12-16T15:48:57Z
@@ -169,6 +169,9 @@
     Author: Daksh Veer
   - [Finishing Salt: How Flavoured Salt Transforms Food & Cocktails | SALTL](https://saltl.in/blogs/blog/the-art-of-finishing-how-the-right-salt-can-transform-a-dish): Finishing Salt: How Flavoured Salt Transforms Food & Cocktails | SALTL
     Updated: 2026-09-22T08:53:36Z
+    Author: Daksh Veer
+  - [Flavoured Salt: Easy Ways to Elevate Everyday Cooking | SALTL](https://saltl.in/blogs/blog/flavoured-salt-the-small-ingredient-that-can-change-an-entire-dish): Flavoured Salt: Easy Ways to Elevate Everyday Cooking | SALTL
+    Updated: 2026-12-23T10:35:18Z
     Author: Daksh Veer
 - [Recipes](https://saltl.in/blogs/recipes)
   - [Chilli Lime Margarita Recipe | SALTL Cocktail Salt](https://saltl.in/blogs/recipes/the-perfect-margarita-a-chilli-lime-twist): Chilli Lime Margarita Recipe | SALTL Cocktail Salt
