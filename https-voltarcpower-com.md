@@ -6,7 +6,7 @@
 - Timezone: America/Toronto
 - Created At: 2025-09-19T13:59:29Z
 - Contact Email: contact@voltarcpower.com
-- Updated At: 2026-12-18T00:26:54.570Z
+- Updated At: 2026-12-26T00:22:43.625Z
 
 ## Products
 
@@ -2383,6 +2383,10 @@
   - [Hidden Compressed Air Leaks: Energy & Cost Impact](https://voltarcpower.com/blogs/news/the-hidden-cost-of-compressed-air-leaks-how-industrial-facilities-waste-energy-and-money): Hidden Compressed Air Leaks: Energy & Cost Impact
     Updated: 2026-12-11T16:45:22Z
     Author: Amit Singh
+  - [Before Your Generator Arrives: 7 Site Preparation Details Every Business Should Check](https://voltarcpower.com/blogs/news/before-your-generator-arrives-7-site-preparation-details-every-business-should-check)
+    Updated: 2026-12-21T15:02:50Z
+    Author: Amit Singh
+    Tags: Generator, Industrial Generator
 
 ## Store Pages
 
