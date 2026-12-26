@@ -6,7 +6,7 @@
 - Timezone: Asia/Shanghai
 - Created At: 2026-11-04T13:46:48Z
 - Contact Email: 261111286@qq.com
-- Updated At: 2026-12-18T01:48:47.373Z
+- Updated At: 2026-12-26T00:17:09.174Z
 
 ## Products
 
@@ -403,6 +403,18 @@
     Updated: 2026-12-15T13:01:42Z
     Author: YANGMING
     Tags: Pegboard displays, Retail buying guides, Retail display hooks
+  - [Supermarket Shelf Depth | Should You Go Deeper?](https://ymeeng.com/blogs/新闻/supermarket-shelf-depth-and-facings): Supermarket Shelf Depth | Should You Go Deeper?
+    Updated: 2026-12-25T15:55:55Z
+    Author: YANGMING
+    Tags: Retail buying guides, Shelf depth, Supermarket shelving
+  - [Gondola Shelving Run Length | Four Bays on a 4 m Wall](https://ymeeng.com/blogs/新闻/gondola-shelving-run-length): Gondola Shelving Run Length | Four Bays on a 4 m Wall
+    Updated: 2026-12-25T15:55:55Z
+    Author: YANGMING
+    Tags: Gondola shelving, Retail buying guides, Store layout
+  - [Warehouse Shelving for Cartons | How Many Boxes Fit?](https://ymeeng.com/blogs/新闻/warehouse-shelving-carton-fit): Warehouse Shelving for Cartons | How Many Boxes Fit?
+    Updated: 2026-12-25T15:55:55Z
+    Author: YANGMING
+    Tags: Carton storage, Order picking, Warehouse shelving
 
 ## Store Pages
 
