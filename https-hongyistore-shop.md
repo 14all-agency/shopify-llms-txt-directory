@@ -6,7 +6,7 @@
 - Timezone: Asia/Hong_Kong
 - Created At: 2026-09-09T03:23:48Z
 - Contact Email: Huziyi05@outlook.com
-- Updated At: 2026-12-18T01:09:18.056Z
+- Updated At: 2026-12-26T01:03:30.034Z
 
 ## Products
 
@@ -18,7 +18,7 @@
   Image: https://cdn.shopify.com/s/files/1/1007/9420/4462/files/20260927140452_1410_24.jpg?v=1790658095
   Price: $23.50 USD
 - [DIY Punch Needle Bow Coaster Kit - Makes 6 | HONGYI](https://hongyistore.shop/products/diy-punch-needle-bow-coaster-kit-beginner-punch-needle-embroidery-craft-set-makes-6-coasters-all-inclusive-kit): Create 6 unique bow coasters with this HONGYI beginner punch needle kit. Includes pre-printed fabric, tools, and yarn for a complete, easy-to-follow craft project.
-  Updated: 2026-12-17T10:20:23Z
+  Updated: 2026-12-23T18:40:47Z
   Vendor: HONGYI
   Product Type: 
   Availability: Available
@@ -579,6 +579,27 @@
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1007/9420/4462/files/Generate_product_display_image_529e3f33.jpg?v=1797244197
   Price: $26.90 USD
+- [48-needle knitting machine cylinder knitting wool machine DIY creation hand crank knitting machine knitting sweater hat scarf](https://hongyistore.shop/products/48-needle-knitting-machine-cylinder-knitting-wool-machine-diy-creation-hand-crank-knitting-machine-knitting-sweater-hat-scarf): Manual Knitting Machine for Hats and Scarves – Easy DIY Knitting Loom for Beginners and Adults Create your own cozy knitted accessories with this easy-to-use manual knitting machine! Designed for convenient DIY crafting, this hand-operated knitting loom helps you make stylish hats, scarves, and other handmade knitwear without complicated knitting techniques. Simply thread the yarn, turn the hand crank, and enjoy watching your creations take shape. Product Features 1. Easy Hand-Crank OperationEnjoy a simple and enjoyable knitting experience with the manual crank design. No complicated skills or professional knitting experience are required, making it suitable for beginners and experienced crafters alike. 2. Create Hats, Scarves and MorePerfect for making a variety of handmade accessories, including cozy winter hats, warm scarves, neck warmers, and other creative knitting projects. Explore different yarn colors and patterns to create personalized designs. 3. Beginner-Friendly DIY CraftingAn excellent choice for anyone interested in learning to knit. The easy-to-operate design makes handmade knitting more accessible and enjoyable for adults, beginners, and DIY enthusiasts. 4. Creative and Relaxing HobbyTurn your favorite yarn into beautiful handmade creations while enjoying a relaxing crafting activity. Great for family craft time, weekend DIY projects, and creative hobbies. 5. A Thoughtful Gift for Craft LoversA practical and creative gift for knitting enthusiasts, DIY lovers, and anyone who enjoys making handmade accessories. Ideal for birthdays, Christmas, holidays, and other special occasions. Product Highlights Manual hand-crank knitting machine Easy-to-use knitting loom design Suitable for DIY hats, scarves, and accessories Beginner-friendly operation Perfect for home crafting and handmade projects Enjoy creative knitting with your favorite yarn Start creating your own handmade knitted accessories and bring your DIY ideas to life!
+  Updated: 2026-12-23T18:51:30Z
+  Vendor: HONGYI
+  Product Type: 
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/1007/9420/4462/files/IMG_0417.jpg?v=1797700379
+  Price: $79.90 USD
+- [Highland Cow Yarn Holder, Cute Yarn Storage Organizer for Knitting and Crochet Supplies, Craft Gift](https://hongyistore.shop/products/highland-cow-yarn-holder-cute-yarn-storage-organizer-for-knitting-and-crochet-supplies-craft-gift): Bring a Touch of Highland Charm to Your Craft Space! Add a little fun and personality to your crafting area with this adorable Highland Cow Yarn Holder. Featuring a fluffy brown Highland cow design with cute horns, expressive eyes, and a charming appearance, this unique yarn organizer combines practical storage with decorative appeal. 1. Cute Highland Cow DesignInspired by the beloved Highland cow, this yarn holder features a distinctive shaggy look and playful details. It makes a delightful addition to your craft room, sewing corner, or home decor. 2. Practical Yarn Storage & DispensingDesigned to hold a ball of yarn inside its body, this yarn holder helps keep your yarn organized while allowing it to feed smoothly through the opening. It helps reduce tangles and keeps your yarn within easy reach while knitting or crocheting. 3. Convenient Tool StorageThe top opening provides convenient space for storing crochet hooks, scissors, and other small crafting accessories, helping keep your essential tools organized and accessible. 4. Durable Resin ConstructionMade from resin, this decorative yarn holder features a sturdy structure and detailed design. Its compact size makes it easy to place on a desk, craft table, or shelf. 5. A Creative Gift for Craft LoversA charming gift idea for knitting enthusiasts, crochet lovers, and DIY craft fans. Perfect for birthdays, Christmas, holidays, or anyone who enjoys adding cute and practical accessories to their crafting space. Product Specifications: Product Name: Highland Cow Yarn Holder Material: Resin Size: 20 × 12 × 12 cm / 7.87 × 4.72 × 4.72 inches Design: Highland Cow Usage: Yarn Storage, Knitting, Crocheting, Craft Organization Make Every Crafting Moment More Fun with This Adorable Highland Cow Yarn Holder!
+  Updated: 2026-12-25T03:48:02Z
+  Vendor: HONGYI
+  Product Type: 
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/1007/9420/4462/files/3d6f51a4.jpg?v=1798169413
+  Price: $34.90 USD
+- [Alpaca Yarn Holder, Cute Yarn Dispenser with Built-In Crochet Hook & Scissors Storage, Knitting Organizer for Craft Lovers, Yarn Storage Stand for Crocheting and Knitting](https://hongyistore.shop/products/alpaca-yarn-holder-cute-yarn-dispenser-with-built-in-crochet-hook-scissors-storage-knitting-organizer-for-craft-lovers-yarn-storage-stand-for-crocheting-and-knitting): Add a Touch of Cuteness to Your Crafting Space with This Alpaca Yarn Holder! Bring charm and convenience to your knitting and crochet projects with this adorable Alpaca Yarn Holder. Featuring a cute alpaca design, a spacious yarn storage compartment, and convenient slots for craft tools, this decorative yarn organizer combines functionality and style, making every crafting session more enjoyable. 1. Adorable Alpaca DesignFeaturing a charming alpaca shape with cute facial details and a warm natural wood-look appearance, this yarn holder adds a playful decorative touch to your craft room, desk, or knitting corner. It is both a practical organizer and a lovely display piece. 2. Convenient Yarn Storage and DispensingThe body features a built-in compartment designed to hold a yarn ball. Simply place your yarn inside and pull the yarn through the front dispensing opening for convenient access while knitting or crocheting. It helps keep yarn organized and reduces tangling during crafting. 3. Built-In Craft Tool OrganizerThe top features dedicated openings for storing crochet hooks, scissors, and other small crafting tools. Keep your essential accessories together and within easy reach while working on your favorite DIY projects. 4. Durable Resin ConstructionMade of resin with carefully designed details, this alpaca yarn holder offers a sturdy structure and an attractive appearance. Its compact design fits conveniently on desks, shelves, craft tables, and workspaces. 5. A Thoughtful Gift for Craft LoversA wonderful gift idea for knitting enthusiasts, crochet lovers, and DIY craft fans. Perfect for birthdays, Christmas, holidays, or anyone who enjoys creative hobbies and cute craft accessories. Product Specifications: Product Name: Alpaca Yarn Holder Material: Resin Design: Cute Alpaca Size: 19 × 10.5 × 19.5 cm / 7.48 × 4.13 × 7.68 inches Usage: Yarn Storage, Knitting, Crocheting, Craft Tool Organization Make Your Crafting Space More Organized and Adorable with This Charming Alpaca Yarn Holder!
+  Updated: 2026-12-25T03:55:56Z
+  Vendor: HONGYI
+  Product Type: 
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/1007/9420/4462/files/91eec583.jpg?v=1798170559
+  Price: $39.90 USD
 
 ## Collections
 
@@ -603,6 +624,12 @@
 - [DIY Refrigerator sticker](https://hongyistore.shop/collections/diy-refrigerator-sticker)
   Updated: 2026-12-16T21:18:20Z
   Total Products: 1
+- [Hand-cranked knitting machine](https://hongyistore.shop/collections/hand-cranked-knitting-machine)
+  Updated: 2026-12-20T04:26:56Z
+  Total Products: 1
+- [yarn rack](https://hongyistore.shop/collections/yarn-rack)
+  Updated: 2026-12-25T03:56:06Z
+  Total Products: 2
 
 ## Blogs
 
@@ -684,6 +711,15 @@
     Author: HONGYI
   - [DIY Punch Needle Kit to Create Your Baby Penguin: A Beginner's Delight](https://hongyistore.shop/blogs/新闻/diy-punch-needle-kit-to-create-your-baby-penguin-a-beginners-delight): DIY Punch Needle Kit to Create Your Baby Penguin: A Beginner's Delight
     Updated: 2026-12-16T08:02:11Z
+    Author: HONGYI
+  - [Transform Your Coffee Table with a DIY Punch Needle Kit Using Stylish Coaster Designs](https://hongyistore.shop/blogs/新闻/transform-your-coffee-table-with-a-diy-punch-needle-kit-using-stylish-coaster-designs): Transform Your Coffee Table with a DIY Punch Needle Kit Using Stylish Coaster Designs
+    Updated: 2026-12-19T08:00:37Z
+    Author: HONGYI
+  - [Punch Needle Kit Essentials: Craft Stylish Coasters with Our DIY Bow Coaster Set](https://hongyistore.shop/blogs/新闻/punch-needle-kit-essentials-craft-stylish-coasters-with-our-diy-bow-coaster-set): Punch Needle Kit Essentials: Craft Stylish Coasters with Our DIY Bow Coaster Set
+    Updated: 2026-12-21T08:02:08Z
+    Author: HONGYI
+  - [Exploring Punch Needle Kits for DIY Tufted Yarn Coasters](https://hongyistore.shop/blogs/新闻/exploring-punch-needle-kits-for-diy-tufted-yarn-coasters): Exploring Punch Needle Kits for DIY Tufted Yarn Coasters
+    Updated: 2026-12-23T08:02:01Z
     Author: HONGYI
 
 ## Store Pages
