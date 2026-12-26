@@ -6,12 +6,12 @@
 - Timezone: America/Chicago
 - Created At: 2026-11-30T04:00:56Z
 - Contact Email: morgan.hicks95@gmail.com
-- Updated At: 2026-12-18T06:01:48.416Z
+- Updated At: 2026-12-26T00:21:00.214Z
 
 ## Products
 
 - [Weighted Sleep Eye Mask with Earplugs | Little Good Finds](https://littlegoodfinds.us/products/gravity-weighted-sleep-eye-mask-and-earplugs-all-in-one-memory-foam-full-coverage-eye-mask): Block out light and drift off in comfort with this weighted memory foam sleep eye mask with earplugs. Shop now at Little Good Finds.
-  Updated: 2026-12-17T04:59:12Z
+  Updated: 2026-12-19T12:25:23Z
   Vendor: The Fidget Games
   Product Type: Self-Care & Wellness
   Availability: Available
@@ -83,7 +83,7 @@
     Image: https://cdn.shopify.com/s/files/1/0775/4088/4659/files/b92b6dd8-6c40-4182-bbe7-52e10d4bda56.jpg?v=1796741058
     Price: $21.01 USD
 - [Castor Oil Lash Serum | Little Good Finds](https://littlegoodfinds.us/products/castor-oil-lash-growth-serum): Nourish lashes and brows with this castor oil lash serum with aloe and tea tree. Shop now at Little Good Finds.
-  Updated: 2026-12-17T04:59:14Z
+  Updated: 2026-12-20T02:17:11Z
   Vendor: The Fidget Games
   Product Type: Lashes & Brows
   Availability: Available
@@ -163,7 +163,7 @@
   Image: https://cdn.shopify.com/s/files/1/0775/4088/4659/files/769e5a60-33ab-405d-80b9-af9106f1818e.jpg?v=1796741803
   Price: $95.00 USD
 - [Whipped Tallow & Honey Balm | Little Good Finds](https://littlegoodfinds.us/products/herb-infused-whipped-grass-fed-beef-tallow-honey-balm-natural-grass-fed-tallow-face-body-moisturizer-dry-skin-barrier-repair-nourishing-body-butter-cream): A whipped grass-fed tallow and honey balm for dry skin. Rich, nourishing moisture for face and body. Shop now.
-  Updated: 2026-12-17T04:59:15Z
+  Updated: 2026-12-20T02:27:54Z
   Vendor: The Fidget Games
   Product Type: Body Care & Bath
   Availability: Available
@@ -358,7 +358,7 @@
   Image: https://cdn.shopify.com/s/files/1/0775/4088/4659/files/b879ee68-5117-4363-9e32-adc728d2a3bf.jpg?v=1796742345
   Price: $33.26 USD
 - [Copper Peptide Serum for Face & Neck | Little Good Finds](https://littlegoodfinds.us/products/amz-copper-peptide-skin-improving-serum-contains-copper-peptides-gentle-and-non-sticky-can-be-used-morning-and-night-dropper-for-controlled-dosing): Copper peptide serum with hydrolysed collagen for smoother-looking skin. Gentle, non-sticky. Shop now.
-  Updated: 2026-12-17T04:59:19Z
+  Updated: 2026-12-20T00:26:03Z
   Vendor: The Fidget Games
   Product Type: Skincare
   Availability: Available
@@ -501,7 +501,7 @@
   Image: https://cdn.shopify.com/s/files/1/0775/4088/4659/files/968c8e42-e8d8-40c6-a10d-ab9d19f35bd2.jpg?v=1796743291
   Price: $21.74 USD
 - [Collagen Repair Hair Mask - 227 g | Little Good Finds](https://littlegoodfinds.us/products/collagen-repair-hair-mask): A collagen repair hair mask with keratin and avocado oil for soft, smooth, healthy-looking hair. Shop now.
-  Updated: 2026-12-17T04:59:22Z
+  Updated: 2026-12-20T00:25:03Z
   Vendor: The Fidget Games
   Product Type: Hair Care & Scalp Care
   Availability: Available
@@ -515,7 +515,7 @@
   Image: https://cdn.shopify.com/s/files/1/0775/4088/4659/files/0612367c-f314-4c33-95bf-ae2963ab0220.jpg?v=1796743344
   Price: $29.99 USD
 - [Tranexamic Acid Brightening Serum | Little Good Finds](https://littlegoodfinds.us/products/brightening-white-light-spot-tranexamic-acid-solution-brightening-skin-color): Tranexamic acid brightening serum for a more even, radiant-looking skin tone. 30 ml. Shop now.
-  Updated: 2026-12-18T02:57:26Z
+  Updated: 2026-12-20T00:45:04Z
   Vendor: The Fidget Games
   Product Type: Skincare
   Availability: Available
@@ -554,7 +554,7 @@
   Image: https://cdn.shopify.com/s/files/1/0775/4088/4659/files/d3490985-7acf-4454-a459-7a468133d29d.jpg?v=1796743429
   Price: $23.80 USD
 - [Brightening Facial Serum | Little Good Finds](https://littlegoodfinds.us/products/brightening-facial-serum): A brightening facial serum in four formulas: turmeric, psoralea, vitamin and collagen. 30 ml. Shop now.
-  Updated: 2026-12-18T02:32:35Z
+  Updated: 2026-12-20T00:43:04Z
   Vendor: The Fidget Games
   Product Type: Skincare
   Availability: Available
@@ -597,7 +597,7 @@
   Image: https://cdn.shopify.com/s/files/1/0775/4088/4659/files/a90033ef-5ff6-4e46-915d-93e01fd51945_trans.jpg?v=1796743719
   Price: $25.38 USD
 - [Vitamin C Day and Vitamin A Night Serum](https://littlegoodfinds.us/products/vitamin-c-day-and-vitamin-a-night-serum): Vitamin C Day and Vitamin A Night Serum for the morning, vitamin A for the night. One dual serum set for brighter, smoother-looking skin.
-  Updated: 2026-12-17T22:26:11Z
+  Updated: 2026-12-20T00:36:03Z
   Vendor: The Fidget Games
   Product Type: Skincare
   Availability: Available
@@ -638,13 +638,13 @@
 ## Policies
 
 - [Privacy Policy](https://littlegoodfinds.us/policies/privacy-policy)
-  Updated: 2026-12-15T20:19:53Z
+  Updated: 2026-12-23T19:03:20Z
 - [Shipping Policy](https://littlegoodfinds.us/policies/shipping-policy)
-  Updated: 2026-12-10T08:20:33Z
+  Updated: 2026-12-19T05:02:21Z
 - [Refund Policy](https://littlegoodfinds.us/policies/refund-policy)
-  Updated: 2026-12-10T08:19:35Z
+  Updated: 2026-12-20T03:59:39Z
 - [Terms of Service](https://littlegoodfinds.us/policies/terms-of-service)
-  Updated: 2026-12-10T08:20:06Z
+  Updated: 2026-12-19T05:02:21Z
 - [Contact Information](https://littlegoodfinds.us/policies/contact-information)
   Updated: 2026-12-10T08:22:05Z
 
