@@ -6,7 +6,7 @@
 - Timezone: Asia/Karachi
 - Created At: 2026-02-23T15:47:43Z
 - Contact Email: petvetmart@gmail.com
-- Updated At: 2026-12-18T01:09:05.470Z
+- Updated At: 2026-12-26T01:25:59.409Z
 
 ## Products
 
@@ -72,7 +72,7 @@
     Image: https://cdn.shopify.com/s/files/1/0986/3577/6299/files/collapsible_military_pet_carrier.jpg?v=1773696798
     Price: $84.99 USD
 - [Pet Travel Organizer Bag | Food & Supplies Storage | Pet Vet Mart](https://www.petvetmart.com/products/pet-travel-organizer-bag): 600D Oxford pet travel bag with large main compartment, mesh pockets & side pouches. Fits food, snacks & toys for dogs, cats & small pets. 14.5×8×12 in.
-  Updated: 2026-12-17T17:36:21Z
+  Updated: 2026-12-23T18:50:35Z
   Vendor: Pet Zen
   Product Type: 0
   Availability: Available
@@ -104,7 +104,7 @@
   Image: https://cdn.shopify.com/s/files/1/0986/3577/6299/files/Plush_penguin_toy.webp?v=1785325612
   Price: $19.99 USD
 - [LightHound LED Dog Harness – USB Rechargeable Reflective Safety Vest | Pet Vet Mart](https://www.petvetmart.com/products/lighthound-led-dog-harness): Shop the LightHound LED dog harness with 8 colors, 6 light modes, 360° reflective visibility & 12-hr rechargeable battery. Adjustable, durable & weather-resistant.
-  Updated: 2026-12-17T23:34:41Z
+  Updated: 2026-12-26T00:14:01Z
   Vendor: Wags & Whiskers Pet Supply
   Product Type: Pet Collars, Harnesses & Leashes
   Availability: Available
@@ -112,35 +112,35 @@
   - [Lighthound Harness / Large](https://www.petvetmart.com/products/lighthound-led-dog-harness?variant=52962076623147)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0986/3577/6299/files/LED-Light-Up-Dog-Harness-_-USB.jpg?v=1782412945
-    Price: $72.99 USD
+    Price: $73.99 USD
   - [Lighthound Harness / Small](https://www.petvetmart.com/products/lighthound-led-dog-harness?variant=52962076655915)
     Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/0986/3577/6299/files/LED-Light-Up-Dog-Harness-_-USB.jpg?v=1782412945
-    Price: $72.99 USD
+    Price: $73.99 USD
   - [Lighthound Harness With Leash / Large](https://www.petvetmart.com/products/lighthound-led-dog-harness?variant=52962076688683)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0986/3577/6299/files/Pink-LED-Light-Up-Dog-Harness.jpg?v=1782413069
-    Price: $89.99 USD
+    Price: $98.99 USD
   - [Lighthound Harness With Leash / Medium](https://www.petvetmart.com/products/lighthound-led-dog-harness?variant=52962076721451)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0986/3577/6299/files/Pink-LED-Light-Up-Dog-Harness.jpg?v=1782413069
-    Price: $89.99 USD
+    Price: $98.99 USD
   - [Lighthound Harness / Medium](https://www.petvetmart.com/products/lighthound-led-dog-harness?variant=52962076754219)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0986/3577/6299/files/LED-Light-Up-Dog-Harness-_-USB.jpg?v=1782412945
-    Price: $72.99 USD
+    Price: $73.99 USD
   - [Lighthound Harness / X-Large](https://www.petvetmart.com/products/lighthound-led-dog-harness?variant=52962076786987)
-    Availability: Available
+    Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/0986/3577/6299/files/LED-Light-Up-Dog-Harness-_-USB.jpg?v=1782412945
-    Price: $72.99 USD
+    Price: $73.99 USD
   - [Lighthound Harness With Leash / Small](https://www.petvetmart.com/products/lighthound-led-dog-harness?variant=52962076819755)
     Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/0986/3577/6299/files/Pink-LED-Light-Up-Dog-Harness.jpg?v=1782413069
     Price: $84.99 USD
   - [Lighthound Harness With Leash / X-Large](https://www.petvetmart.com/products/lighthound-led-dog-harness?variant=52962076852523)
-    Availability: Available
+    Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/0986/3577/6299/files/Pink-LED-Light-Up-Dog-Harness.jpg?v=1782413069
-    Price: $72.99 USD
+    Price: $73.99 USD
 - [Straight Pet Grooming Shear Model A – 7.5" & 8" | Stainless Steel](https://www.petvetmart.com/products/pet-grooming-shear): A straight shear in 7.5" & 8" – stainless steel, ergonomic handle, fine-tipped blade. For dogs, cats & small pets. $89.00 at Pet Vet Mart.
   Updated: 2026-12-17T17:36:23Z
   Vendor: Zora Shears
@@ -156,7 +156,7 @@
     Image: https://cdn.shopify.com/s/files/1/0986/3577/6299/files/Pet_Grooming_Straighter.jpg?v=1785325792
     Price: $89.00 USD
 - [Puracy Pet Stain & Odor Remover – Enzyme Cleaner, Non-Toxic, No-Rinse](https://www.petvetmart.com/products/puracy-pet-stain-odor-remover): Puracy enzyme pet stain & odor remover tackles urine, vomit & feces on carpet, fabric & upholstery. Non-toxic, plant-based, no-rinse formula. 25 oz spray.
-  Updated: 2026-12-17T17:36:22Z
+  Updated: 2026-12-23T05:29:06Z
   Vendor: Puracy
   Product Type: Pet
   Availability: Available
@@ -181,21 +181,21 @@
   Image: https://cdn.shopify.com/s/files/1/0986/3577/6299/files/3AC479CBD6D58D0F71338432FA449721.jpg?v=1775120920
   Price: $17.06 USD
 - [Omega Pawz Liquid Omega-3 Fish Oil for Dogs & Cats | Dr. Ruth Roberts](https://www.petvetmart.com/products/omega-pawz-liquid-omega-3-fish-oil-dogs-cats): Omega Pawz by Dr. Ruth Roberts – 8 fl oz liquid fish oil with 725mg EPA & 475mg DHA per serving. All-natural, lemon-flavored daily supplement for dogs and cats.
-  Updated: 2026-12-17T21:13:56Z
+  Updated: 2026-12-23T20:55:17Z
   Vendor: Dr. Ruth Roberts
   Product Type: Animals & Pet Supplies
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0986/3577/6299/files/Omega.png?v=1775121033
   Price: $39.00 USD
 - [Pet's Daily Wellness Formula | Glandular-Free Dog & Cat Multivitamin – Dr. Ruth Roberts](https://www.petvetmart.com/products/pets-daily-wellness-formula): Dr. Ruth Roberts' glandular-free daily multivitamin powder for dogs & cats. Free of pork & beef organs. Packed with vitamins, minerals & taurine. Mixes with any diet. $54.
-  Updated: 2026-12-18T01:08:35Z
+  Updated: 2026-12-24T13:04:16Z
   Vendor: Dr. Ruth Roberts
   Product Type: Vitamins & Supplements
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0986/3577/6299/files/Pets_Daily_wellness_formula.png?v=1775121090
   Price: $54.00 USD
 - [Holistic Total Body Support | Vet-Formulated Pet Multivitamin for Dogs & Cats](https://www.petvetmart.com/products/multivitamin-glandular-support-for-dogs-and-cats): Give your pet daily nutritional support with HTBS—a vet-formulated powdered multivitamin & glandular supplement for dogs & cats by Dr. Ruth Roberts, DVM. Shop now!
-  Updated: 2026-12-17T17:36:22Z
+  Updated: 2026-12-24T18:07:38Z
   Vendor: Dr. Ruth Roberts
   Product Type: Vitamins & Supplements
   Availability: Available
@@ -216,46 +216,46 @@
   Image: https://cdn.shopify.com/s/files/1/0986/3577/6299/files/gimars-6-in-1-professional-stainless-steel-safety-pet-grooming-scissors-pet-supplies-dailysale-630207.jpg?v=1775422290
   Price: $39.00 USD
 - [Pet-Safe Grass Seed – Tall Fescue & Clover Mix for Dogs](https://www.petvetmart.com/products/pet-safe-grass-seed-mix): blends Tall Fescue & White Dutch Clover to resist urine burn, repair bare spots, and stay green with less water. Safe for dogs and cats. No chemicals.
-  Updated: 2026-12-17T17:36:18Z
+  Updated: 2026-12-21T14:31:14Z
   Vendor: Earthwise Seed
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0986/3577/6299/files/pet-safe-grass-seed-mix.png?v=1784828577
-  - [1/2 lb -Covers 200 sq. ft. (bare) / 500 sq. ft. (overseed)](https://www.petvetmart.com/products/pet-safe-grass-seed-mix?variant=53161110503723)
+  - [1/2 lb - Covers 100 sq ft (bare) / 200 sq ft (overseed)](https://www.petvetmart.com/products/pet-safe-grass-seed-mix?variant=53161110503723)
     Availability: Not Available
     Price: $13.95 USD
-  - [1lb - Covers 400 sq. ft. (bare) / 1000sq. ft. (overseed)](https://www.petvetmart.com/products/pet-safe-grass-seed-mix?variant=53161110536491)
+  - [1 lb - Covers 200 sq ft (bare) / 400 sq ft (overseed)](https://www.petvetmart.com/products/pet-safe-grass-seed-mix?variant=53161110536491)
     Availability: Available
     Price: $19.95 USD
-  - [5lb -Covers 2000sq. ft. (bare) / 5000 sq. ft. (overseed)](https://www.petvetmart.com/products/pet-safe-grass-seed-mix?variant=53161110569259)
+  - [5 lb - Covers 1,000 sq ft (bare) / 2,000 sq ft (overseed)](https://www.petvetmart.com/products/pet-safe-grass-seed-mix?variant=53161110569259)
     Availability: Available
     Price: $59.95 USD
   - [Easy-Spread Seed Shaker - Covers 2000sq. ft. (bare) / 5000sq. ft. (overseed)](https://www.petvetmart.com/products/pet-safe-grass-seed-mix?variant=67928575738155)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0986/3577/6299/files/7EFDFF7C-071B-4A1D-9896-E3DD9F32E671.png?v=1793208899
     Price: $64.95 USD
-  - [25lb -Covers 10000sq. ft. (bare) / 25000 sq. ft. (overseed)](https://www.petvetmart.com/products/pet-safe-grass-seed-mix?variant=53161110602027)
+  - [25 lb - Covers 5,000 sq ft (bare) / 10,000 sq ft (overseed)](https://www.petvetmart.com/products/pet-safe-grass-seed-mix?variant=53161110602027)
     Availability: Available
     Price: $219.95 USD
-  - [50lb - Covers 20000sq. ft. (bare) / 1/2 Acre  (overseed)](https://www.petvetmart.com/products/pet-safe-grass-seed-mix?variant=53161110634795)
+  - [50 lb - Covers 10,000 sq ft (bare) / 20,000 sq ft (overseed)](https://www.petvetmart.com/products/pet-safe-grass-seed-mix?variant=53161110634795)
     Availability: Available
     Price: $399.95 USD
 - [Dog Multivitamin Chews with Glucosamine & Probiotics – 90ct](https://www.petvetmart.com/products/10-in-1-dog-multivitamin-soft-chews-chicken-flavor): 10-in-1 dog multivitamin soft chews – 90ct. Made in USA, vet-. Glucosamine, probiotics, krill oil & vitamins for joint, gut, skin & immune health.
-  Updated: 2026-12-18T00:39:35Z
+  Updated: 2026-12-26T00:21:46Z
   Vendor: Googipet
   Product Type: Dog Supplies
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0986/3577/6299/files/Googipet_10-in-1_Multivitamin.png?v=1784830516
   Price: $29.99 USD
 - [Dog Probiotic Chews 6 Billion CFU | Gut, Immune & Digestive Support](https://www.petvetmart.com/products/probiotic-chews-for-dogs-googipet): 3-in-1 dog probiotic chews with 6B CFU, prebiotics & postbiotics. NASC-, vet-, Made in USA. Duck flavor, 90 soft chews. Non-GMO.
-  Updated: 2026-12-18T01:06:27Z
+  Updated: 2026-12-26T01:18:07Z
   Vendor: Googipet
   Product Type: Dog Supplies
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0986/3577/6299/files/Dog_supplement_containers.jpg?v=1784829508
   Price: $29.99 USD
 - [Soft daily chews with Glucosamine HCl, MSM, EPAX® Omega-3, FruiteX-B® & Green Lipped Mussel. NASC , all-natural, made in USA. For all breeds & ages. 90ct.](https://www.petvetmart.com/products/agility-plus-hip-joint-chews-dogs-90ct): Soft daily chews with Glucosamine HCl, MSM, EPAX® Omega-3, FruiteX-B® & Green Lipped Mussel. NASC , all-natural, made in USA. For all breeds & ages. 90ct.
-  Updated: 2026-12-18T01:06:26Z
+  Updated: 2026-12-26T01:14:36Z
   Vendor: Googipet
   Product Type: 
   Availability: Available
@@ -283,14 +283,14 @@
     Image: https://cdn.shopify.com/s/files/1/0986/3577/6299/files/Open_Farm_Rawmix_dog_food_item.jpg?v=1784133952
     Price: $97.99 USD
 - [Fish Treat Topper for Dogs & Cats | Wild-Caught Walleye](https://www.petvetmart.com/products/fish-treat-topper-walleye-dog-cat): Fish Treat Topper — 100% wild-caught walleye powder, single-ingredient, 74% protein, omega-3 rich. Low-allergen, dry food form. Made in USA. For dogs & cats.
-  Updated: 2026-12-17T17:36:17Z
+  Updated: 2026-12-23T12:34:14Z
   Vendor: Farm To Pet
   Product Type: Topper
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0986/3577/6299/files/farm-pet_-toppers.png?v=1784829282
   Price: $15.95 USD
 - [Chicken Dog Food Topper | Single-Ingredient, Human-Grade](https://www.petvetmart.com/products/chicken-treat-topper): Chicken Treat Topper: 100% human-grade chicken breast powder, 80% protein, 3 cal/tsp. Grain-free, single-ingredient. For dogs & cats. Made in USA.
-  Updated: 2026-12-17T17:36:15Z
+  Updated: 2026-12-25T17:38:56Z
   Vendor: Farm To Pet
   Product Type: Topper
   Availability: Available
@@ -338,16 +338,16 @@
     Availability: Available
     Price: $3.19 USD
 - [Chicken Chips Dog Treats | Farm to Pet | Pet Vet Mart](https://www.petvetmart.com/products/chicken-chips-dog-treats): Shop Farm to Pet Chicken Chips: crunchy, single-ingredient chicken dog treats made in the USA. 7 calories per chip. Choose 4 oz or 12 oz pouches.
-  Updated: 2026-12-17T21:39:16Z
+  Updated: 2026-12-25T23:45:57Z
   Vendor: Farm To Pet
   Product Type: Chip
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0986/3577/6299/files/Package_of_Farm_to_Pet_Chicken_Chips.png?v=1791115525
-  - [Standard 4oz](https://www.petvetmart.com/products/chicken-chips-dog-treats?variant=54943500665131)
+  - [4 oz](https://www.petvetmart.com/products/chicken-chips-dog-treats?variant=54943500665131)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0986/3577/6299/files/Package_of_Farm_to_Pet_Chicken_Chips.png?v=1791115525
     Price: $13.95 USD
-  - [Value 12oz](https://www.petvetmart.com/products/chicken-chips-dog-treats?variant=54943500697899)
+  - [12 oz Value](https://www.petvetmart.com/products/chicken-chips-dog-treats?variant=54943500697899)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0986/3577/6299/files/Package_of_Farm_to_Pet_Chicken_Chip.png?v=1791115778
     Price: $29.95 USD
@@ -397,21 +397,21 @@
     Image: https://cdn.shopify.com/s/files/1/0986/3577/6299/files/Stainless_steel_bowl_with_orange.jpg?v=1786103502
     Price: $15.98 USD
 - [Flea & Tick Chews for Dogs, 170 Count | Pet Vet Mart](https://www.petvetmart.com/products/flea-tick-chews): Explore Yuma’s chicken-flavor flea and tick soft chews for dogs. 170-count tub with B-complex vitamins, neem, coriander and flax seed. Made in the USA.
-  Updated: 2026-12-18T00:55:51Z
+  Updated: 2026-12-25T23:00:32Z
   Vendor: Zamzamas
   Product Type: Pet Pest Control Supplies & Dogs
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0986/3577/6299/files/Yuma_s_Flea_Tick_Prevention_Immune_Chews.jpg?v=1791114398
   Price: $21.99 USD
 - [Herbal Defense Powder – Natural Flea & Tick Support for Dogs & Cats](https://www.petvetmart.com/products/herbal-defense-powder-flea-tick-dogs-cats): Herbal Defense Powder: vet-designed, 100% natural oral supplement that deters fleas, ticks & mosquitoes in dogs & cats. No chemicals. 4 oz.
-  Updated: 2026-12-17T20:45:16Z
+  Updated: 2026-12-23T19:04:46Z
   Vendor: Adore Pet
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0986/3577/6299/files/Herbal_Defense_Powder.png?v=1787603942
   Price: $29.99 USD
 - [Pets Omega-3 Salmon Oil Soft Chews for Dogs – Skin, Coat & Itch Relief | 120 Chews by Makondo Pets.](https://www.petvetmart.com/products/omega-3-fish-oil-chews-dogs): Vet-formulated salmon oil soft chews for dogs with EPA, DHA, Biotin & Zinc. Supports skin, coat, joints & immunity. 120 chews. Made in USA. All breeds & ages.
-  Updated: 2026-12-17T17:36:21Z
+  Updated: 2026-12-23T08:40:05Z
   Vendor: Makondo Pets
   Product Type: Pet Vitamins and Supplements
   Availability: Available
@@ -425,14 +425,14 @@
   Image: https://cdn.shopify.com/s/files/1/0986/3577/6299/files/Prenatal_Multivitamin_for_Dogs_Cats.png?v=1786645461
   Price: $24.95 USD
 - [West Paw Rawbiotic Bites Beef Dog Food Topper | Freeze-Dried, Probiotic-Rich | Pet Vet Mart](https://www.petvetmart.com/products/west-paw-rawbiotic-bites-beef-dog-food-topper): West Paw Rawbiotic Bites Beef is a freeze-dried dog food topper with raw beef proteins, fermented probiotics, real fruits & veggies. No fillers. 6.4 oz. USA-made.
-  Updated: 2026-12-17T17:36:23Z
+  Updated: 2026-12-23T20:27:06Z
   Vendor: West Paw
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0986/3577/6299/files/West_Paw_Rawbiotic_Bites_for_dogs.jpg?v=1787659689
   Price: $19.95 USD
 - [West Paw Rawbiotic Bites Chicken Dog Food Topper | Freeze-Dried, Probiotic, Grain-Free](https://www.petvetmart.com/products/west-paw-rawbiotic-bites-chicken-dog-food-topper): West Paw Rawbiotic Bites Chicken Dog Food Topper (6.4 oz) – freeze-dried raw chicken with fermented probiotics, real fruits & veggies. No gluten, grain, soy, or artificial additives. USA-made. Sprinkle over any kibble.
-  Updated: 2026-12-17T17:36:24Z
+  Updated: 2026-12-24T20:14:22Z
   Vendor: West Paw
   Product Type: 
   Availability: Available
@@ -520,7 +520,7 @@
     Availability: Available
     Price: $15.00 USD
 - [Blue Buffalo  Chicken and Brown Rice Dry Dog Food](https://www.petvetmart.com/products/blue-buffalo--chicken-and-brown-rice-dry-dog-food): Formulated for the health and well-being of dogs, BLUE Life Protection Formula Chicken & Brown Rice Recipe is made with the finest natural ingredients enhanced with vitamins, minerals and other nutrients. Starting with delicious, high-quality deboned chicken, it features antioxidant-rich fruits and veggies and wholesome whole grains. Formulated With The Finest Natural Ingredients Real Deboned Chicken First Ingredient NO Chicken (or Poultry) By-Product Meals NO Corn, Wheat or Soy NO Artificial Flavors or Preservative Ingredients Deboned Chicken, Chicken Meal, Brown Rice, Oatmeal, Barley, Peas, Chicken Fat (preserved with Mixed Tocopherols), Dried Tomato Pomace, Natural Flavor, Flaxseed (source of Omega 3 & 6 Fatty Acids), Dried Yeast, Salt, Direct Dehydrated Alfalfa Pellets, Potassium Chloride, Dried Chicory Root, Alfalfa Nutrient Concentrate, Calcium Carbonate, Choline Chloride, L-Threonine, DL-Methionine, preserved with Mixed Tocopherols, Dried Sweet Potatoes, Carrots, Taurine, Zinc Amino Acid Chelate, Zinc Sulfate, Vegetable Juice for color, Ferrous Sulfate, Vitamin E Supplement, Iron Amino Acid Chelate, Glucosamine Hydrochloride, Blueberries, Cranberries, Barley Grass, Parsley, Turmeric, Dried Kelp, Yucca Schidigera Extract, Niacin (Vitamin B3), Calcium Pantothenate (Vitamin B5), Copper Sulfate, Biotin (Vitamin B7), L-Ascorbyl-2-Polyphosphate (source of Vitamin C), L-Lysine, Vitamin A Supplement, Copper Amino Acid Chelate, Manganese Sulfate, Manganese Amino Acid Chelate, Thiamine Mononitrate (Vitamin B1), Riboflavin (Vitamin B2), Vitamin D3 Supplement, Vitamin B12 Supplement, Pyridoxine Hydrochloride (Vitamin B6), Calcium Iodate, Folic Acid (Vitamin B9), Sodium Selenite, Oil of Rosemary
-  Updated: 2026-12-17T17:36:15Z
+  Updated: 2026-12-23T19:11:40Z
   Vendor: The Family Pet
   Product Type: Dry Dog Food
   Availability: Available
@@ -535,7 +535,7 @@
     Availability: Available
     Price: $72.99 USD
 - [Hill's Science Diet  Urinary & Hairball Control Chicken Recipe Dry Cat Food](https://www.petvetmart.com/products/hills-science-diet--urinary-hairball-control-chicken-recipe-dry-cat-food): Cat food that supports the entire urinary system with optimal levels of magnesium A good source of natural fiber to help comfortably reduce hairballs in cats Supports healthy skin and coat with omega-6s and vitamin E High-quality protein to help your cat maintain muscle Made with natural ingredients Made in the USA with global ingredients you can trust #1 Veterinarian Recommended Hill's Science Diet Urinary Hairball Control  dry cat food supports the health of the whole urinary system and helps avoid hairball formation. Supports the health of the whole urinary system with optimal levels of magnesium Natural fiber comfortably reduces hairballs High quality fiber, fatty acids and antioxidants to support healthy digestion, skin & coat and a strong immune system Highly digestible, high quality protein to help maintain lean muscle Additional info: At Hill's we have been studying how nutrition supports cat health. We learned that a healthy urinary system is vital to overall health and how natural fiber comfortably reduces hairballs. Recommended for:  cats 1 - 6 years to help support the health of the urinary system and reduce hairballs. Not recommended for: Kittens and pregnant or nursing cats. During pregnancy or nursing, cats should be switched to Hill’s Science Diet Kitten or Hill's Science Diet Kitten Indoor dry cat food. Ingredients: Chicken, Whole Grain Wheat, Corn Gluten Meal, Pork Fat, Powdered Cellulose, Wheat Gluten, Chicken Liver Flavor, Dried Beet Pulp, Soybean Oil, Lactic Acid, Calcium Sulfate, Fish Oil, Choline Chloride, Potassium Chloride, L-Lysine, Iodized Salt, Dicalcium Phosphate, Taurine, vitamins (Vitamin E Supplement, L-Ascorbyl-2-Polyphosphate (source of Vitamin C), Niacin Supplement, Thiamine Mononitrate, Vitamin A Supplement, Calcium Pantothenate, Riboflavin Supplement, Biotin, Vitamin B12 Supplement, Pyridoxine Hydrochloride, Folic Acid, Vitamin D3 Supplement), Potassium Citrate, minerals (Ferrous Sulfate, Zinc Oxide, Copper Sulfate, Manganous Oxide, Calcium Iodate, Sodium Selenite), L-Carnitine, Mixed Tocopherols for freshness, Natural Flavors, Green Peas, Apples, Cranberries, Carrots, Broccoli, Beta-Carotene.
-  Updated: 2026-12-17T17:36:18Z
+  Updated: 2026-12-24T15:45:37Z
   Vendor: The Family Pet
   Product Type: Dry Cat Food
   Availability: Available
@@ -550,7 +550,7 @@
     Availability: Available
     Price: $78.99 USD
 - [Hill's Science Diet  Chicken & Barley Recipe Dry Dog Food Bag](https://www.petvetmart.com/products/hills-science-diet--chicken-barley-recipe-dry-dog-food-bag): Hill's Science Diet  dry dog food is specially formulated to fuel the energy needs of dogs during the prime of their life. Made with high quality, easy-to-digest ingredients. Omega-6s & Vitamin E for beautiful skin & coat High-quality protein for lean muscles Natural fibers for healthy digestion Additional info: Great tasting natural* nutrition for a long, happy life. With a wagging tail and licks on your face, no one can say hello like your dog. Because every moment you spend together is special, we strive to give you more of them. With natural ingredients and the right nutrients, Hill's Science Diet is precisely prepared to offer your dog the nutrition he needs for lifelong health and happiness.We make every bag of our dry dog food in our own US facilities with highest quality ingredients from North America, Europe and New Zealand. These ingredients must meet our strict requirements for purity and nutrient content, which exceed industry standards.You can make a difference in the lives of shelter pets. With every purchase of Science Diet you help feed over 100,000 homeless pets every day, 365 days a year.Learn more at hillsfoodshelterlove.com.*plus vitamins, minerals and amino acids Recommended for:  dogs 1 - 6 years of age. Not recommended for: Puppies and pregnant or nursing dogs. During pregnancy or nursing, dogs should be switched to Hill’s Science Diet Puppy, Hill’s Science Diet Puppy Small Bites or Hill’s Science Diet Puppy Small Paws dry dog food.
-  Updated: 2026-12-17T17:36:18Z
+  Updated: 2026-12-19T16:40:36Z
   Vendor: The Family Pet
   Product Type: Dry Dog Food
   Availability: Available
@@ -625,7 +625,7 @@
   Updated: 2026-12-16T19:57:58Z
   Total Products: 5
 - [Smart Pet Tech](https://www.petvetmart.com/collections/smart-pet-technology): Shop innovative smart pet technology at PetVetMart. GPS trackers, automatic feeders, pet cameras, and health monitors to keep your pets safe and healthy.
-  Updated: 2026-12-16T19:57:58Z
+  Updated: 2026-12-24T11:40:55Z
   Total Products: 1
 - [Feeding & Hydration](https://www.petvetmart.com/collections/pet-feeding-accessories): Shop premium pet food, feeding bowls, slow feeders & accessories at PetVetMart. Quality nutrition & feeding solutions for dogs & cats. Free shipping!
   Updated: 2026-12-16T19:57:58Z
@@ -634,19 +634,19 @@
   Updated: 2026-12-16T19:57:58Z
   Total Products: 3
 - [Travel and Safety Essentials For Pets](https://www.petvetmart.com/collections/pet-travel-and-safety-essentials): Shop pet travel and outdoor gear at PetVetMart. Airline- carriers, car safety equipment, hiking gear, and portable accessories for adventures.
-  Updated: 2026-12-16T19:57:59Z
+  Updated: 2026-12-24T11:40:55Z
   Total Products: 10
 - [Daily Pet Essentials](https://www.petvetmart.com/collections/pet-care-essentials): Shop essential pet supplies at PetVetMart. Food, bowls, beds, leashes, grooming tools & more. Everything your dog or cat needs for daily care.
   Updated: 2026-12-16T19:57:59Z
   Total Products: 18
 - [Harnesses & Walk Gear](https://www.petvetmart.com/collections/pet-collars-leashes-harnesses): Shop premium dog collars, leashes, and harnesses at PetVetMart. Find adjustable, no-pull, and reflective options for safe, comfortable walks.
-  Updated: 2026-12-16T19:57:59Z
+  Updated: 2026-12-24T11:40:55Z
   Total Products: 6
 - [Animals and Pet Supplies](https://www.petvetmart.com/collections/animal-pet-supplies): Shop top-rated pet supplies for dogs, cats & more. Grooming, toys, beds, collars, smart tech, vet essentials & food — all at Pet Vet Mart.
-  Updated: 2026-12-16T19:57:59Z
+  Updated: 2026-12-24T11:40:55Z
   Total Products: 47
 - [Dog Supplies](https://www.petvetmart.com/collections/dog-supplies): Shop premium dog supplies at Pet Vet Mart — travel accessories, harnesses, beds, feeders & more. Vet-, fast US shipping. Find everything your dog needs!
-  Updated: 2026-12-16T19:57:59Z
+  Updated: 2026-12-24T11:40:55Z
   Total Products: 44
 - [Cat Supplies](https://www.petvetmart.com/collections/cat-supplies): Shop top-rated cat supplies at Pet Vet Mart — food, litter, toys, grooming & travel gear. Vet-trusted products for happy, healthy cats. Free shipping available.
   Updated: 2026-12-16T19:57:59Z
@@ -658,7 +658,7 @@
   Updated: 2026-12-16T19:57:59Z
   Total Products: 35
 - [Best  Pet Supplies](https://www.petvetmart.com/collections/best--pet-supplies): Shop Pet Vet Mart's best  pet supplies — vet- food, toys, grooming, travel gear & smart pet tech. Top-rated products for dogs & cats.
-  Updated: 2026-12-16T19:57:59Z
+  Updated: 2026-12-24T11:40:55Z
   Total Products: 47
 - [Farm Animal Supplies](https://www.petvetmart.com/collections/farm-animal-supplies): Shop vet-grade farm animal supplies for horses, cattle & goats at Pet Vet Mart. Surgical tools, medications, grooming & more. Fast US shipping.
   Updated: 2026-12-16T19:57:59Z
