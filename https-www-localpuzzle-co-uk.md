@@ -6,7 +6,7 @@
 - Timezone: Europe/London
 - Created At: 2024-01-21T23:25:32Z
 - Contact Email: info@localpuzzle.co.uk
-- Updated At: 2026-12-18T01:17:20.244Z
+- Updated At: 2026-12-26T01:08:30.605Z
 
 Local Puzzle is a UK-based jigsaw puzzle brand creating distinctive illustrated puzzles celebrating places, landmarks and communities people know and love. Our puzzles are designed to create an emotional connection with familiar places, making them more than a traditional jigsaw puzzle.
 
@@ -487,7 +487,7 @@ The brand's core idea is simple: reconnect people with the places they love, pie
 ## Policies
 
 - [Privacy Policy](https://www.localpuzzle.co.uk/policies/privacy-policy)
-  Updated: 2026-12-15T18:37:57Z
+  Updated: 2026-12-23T07:54:49Z
 - [Shipping Policy](https://www.localpuzzle.co.uk/policies/shipping-policy)
   Updated: 2025-05-20T23:53:59Z
 - [Refund Policy](https://www.localpuzzle.co.uk/policies/refund-policy)
