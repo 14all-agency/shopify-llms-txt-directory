@@ -8,7 +8,7 @@
 - Timezone: America/New_York
 - Created At: 2025-10-02T05:11:23Z
 - Contact Email: support@hugsgifts.com
-- Updated At: 2026-12-18T01:25:20.474Z
+- Updated At: 2026-12-26T00:16:41.751Z
 
 ## Products
 
@@ -27,7 +27,7 @@
   Image: https://cdn.shopify.com/s/files/1/0669/6317/7549/files/f17eb77d-0a22-4b10-81c0-37bc8859573c.webp?v=1796693598
   Price: $89.99 USD
 - [Titanium Smart Health Ring](https://hugsgifts.com/products/titanium-smart-health-ring): Discover the Titanium Smart Health Ring for effortless wellness tracking. Monitor heart rate, sleep, and stress in a lightweight design. Shop yours today.
-  Updated: 2026-12-18T01:18:11Z
+  Updated: 2026-12-25T22:30:16Z
   Vendor: Holiday Hugs Gift Shop
   Product Type: 
   Availability: Available
@@ -51,7 +51,7 @@
     Availability: Available
     Price: $49.99 USD
   - [RoseGold_9](https://hugsgifts.com/products/titanium-smart-health-ring?variant=68113326178381)
-    Availability: Not Available
+    Availability: Available
     Price: $49.99 USD
   - [RoseGold_10](https://hugsgifts.com/products/titanium-smart-health-ring?variant=68113326211149)
     Availability: Available
@@ -69,14 +69,14 @@
     Availability: Available
     Price: $49.99 USD
 - [Ergonomic Neck Massager Pillow](https://hugsgifts.com/products/3-in-1-neck-massager-pillow-with-heat): Discover instant relief with the Ergonomic Neck Massager Pillow. Melt away desk tension with heat and memory foam. Shop now for a 30-day money-back guarantee.
-  Updated: 2026-12-18T01:18:11Z
+  Updated: 2026-12-25T22:27:12Z
   Vendor: Holiday Hugs Gift Shop
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0669/6317/7549/files/1796021519006-o9ohunis92p.webp?v=1796694023
   Price: $79.99 USD
 - [Freestanding Bucket Towel Warmer - Grey](https://hugsgifts.com/products/bucket-towel-warmer): Freestanding Bucket Towel Warmer: Bring consistent warmth and spa-like comfort to your daily routine. Order yours today with our risk-free trial!
-  Updated: 2026-12-17T22:57:16Z
+  Updated: 2026-12-25T22:36:16Z
   Vendor: Holiday Hugs Gift Shop
   Product Type: 
   Availability: Available
@@ -90,7 +90,7 @@
   Image: https://cdn.shopify.com/s/files/1/0669/6317/7549/files/66a0c84d-6d40-4c37-8bb7-1ce2b73070aa.webp?v=1796692883
   Price: $109.99 USD
 - [Heated Massage Reclining Stadium Seat](https://hugsgifts.com/products/heated-massage-reclining-stadium-seat): Discover the Heated Massage Reclining Stadium Seat for soothing warmth and comfort on cold bleachers. Enjoy game day with a 30-day trial. Shop now.
-  Updated: 2026-12-17T10:30:16Z
+  Updated: 2026-12-25T02:36:16Z
   Vendor: Holiday Hugs Gift Shop
   Product Type: 
   Availability: Available
@@ -99,17 +99,17 @@
 
 ## Collections
 
-- [Home page](https://hugsgifts.com/collections/frontpage)
-  Updated: 2026-12-16T16:42:05Z
+- [Home page](https://hugsgifts.com/collections/frontpage): Welcome to Holiday Hugs Gifts. Shop cozy, heartfelt gifts and thoughtful keepsakes made to warm hearts all season long. Find the perfect present today.
+  Updated: 2026-12-19T21:33:35Z
   Total Products: 5
-- [Christmas Gifts](https://hugsgifts.com/collections/christmas-gifts)
-  Updated: 2026-12-16T16:42:05Z
+- [Christmas Gifts](https://hugsgifts.com/collections/christmas-gifts): Holiday Hugs Gifts: your stop for cozy, thoughtful holiday gifts for family, friends, and coworkers. Wrap up a little warmth and shop now.
+  Updated: 2026-12-19T21:32:59Z
   Total Products: 1
-- [Best seller](https://hugsgifts.com/collections/best-seller)
-  Updated: 2026-12-16T16:42:05Z
+- [Best seller](https://hugsgifts.com/collections/best-seller): Shop best- gifts at Holiday Hugs Gifts. Discover cozy, heartfelt favorites everyone loves giving and receiving. Wrap up something special today.
+  Updated: 2026-12-19T21:32:11Z
   Total Products: 12
 - [New Arrivals](https://hugsgifts.com/collections/new-arrivals)
-  Updated: 2026-12-16T16:42:05Z
+  Updated: 2026-12-19T21:34:16Z
   Total Products: 7
 - [Mini Pocket Printers](https://hugsgifts.com/collections/mini-pocket-printers): Shop portable, inkless mini pocket printers and complete sticker printer bundles. Print custom stickers, notes, and photos straight from your phone via Bluetooth—no ink or toner required.
   Updated: 2026-12-16T16:42:06Z
@@ -171,6 +171,22 @@
     Tags: ai printer, christmas, christmas gifts, gift, gift ideas, kids gifts
   - [AI Printer Gift Ideas for a Creative Christmas](https://hugsgifts.com/blogs/news/ai-printer-gift-ideas-for-a-creative-christmas): AI Printer Gift Ideas for a Creative Christmas
     Updated: 2026-12-15T12:01:41Z
+    Author: Holiday Hugs Gift Store
+    Tags: ai printer, christmas, christmas gifts, gift, gift ideas, kids gifts
+  - [Thoughtful Christmas Gifts for Couples to Strengthen Bonds](https://hugsgifts.com/blogs/news/thoughtful-christmas-gifts-for-couples-to-strengthen-bonds): Thoughtful Christmas Gifts for Couples to Strengthen Bonds
+    Updated: 2026-12-18T12:00:29Z
+    Author: Holiday Hugs Gift Store
+    Tags: ai printer, christmas, christmas gifts, gift, gift ideas, kids gifts
+  - [Trendy Kids Gifts This Christmas Season to Delight](https://hugsgifts.com/blogs/news/trendy-kids-gifts-this-christmas-season-to-delight): Trendy Kids Gifts This Christmas Season to Delight
+    Updated: 2026-12-19T12:01:15Z
+    Author: Holiday Hugs Gift Store
+    Tags: ai printer, christmas, christmas gifts, gift, gift ideas, kids gifts
+  - [Creating Memorable Kids Moments with Unique Christmas Gifts](https://hugsgifts.com/blogs/news/creating-memorable-kids-moments-with-unique-christmas-gifts): Creating Memorable Kids Moments with Unique Christmas Gifts
+    Updated: 2026-12-22T12:01:41Z
+    Author: Holiday Hugs Gift Store
+    Tags: ai printer, christmas, christmas gifts, gift, gift ideas, kids gifts
+  - [Innovative AI Printer Christmas Ideas to Amaze Friends and Family](https://hugsgifts.com/blogs/news/innovative-ai-printer-christmas-ideas-to-amaze-friends-and-family): Innovative AI Printer Christmas Ideas to Amaze Friends and Family
+    Updated: 2026-12-25T12:00:28Z
     Author: Holiday Hugs Gift Store
     Tags: ai printer, christmas, christmas gifts, gift, gift ideas, kids gifts
 
