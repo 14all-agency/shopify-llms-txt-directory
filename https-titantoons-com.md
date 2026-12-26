@@ -6,7 +6,7 @@
 - Timezone: Asia/Dubai
 - Created At: 2026-06-03T15:50:47Z
 - Contact Email: customerservice@titantoons.com
-- Updated At: 2026-12-18T01:22:40.249Z
+- Updated At: 2026-12-26T01:39:38.026Z
 
 ## Products
 
@@ -32,7 +32,7 @@
   Image: https://cdn.shopify.com/s/files/1/0992/5918/7475/files/Playtime_Bandit_Heeler_Hero_Dad_14-Inch_Premium_Cotton_Plush_by_Titantoons.jpg?v=1784403813
   Price: $39.99 USD
 - [Get Chilli Heeler Caring Mom 14-Inch Plush](https://titantoons.com/products/comforting-chilli-heeler-caring-mom-14-inch-premium-cotton-plush-by-titantoons): Meet the Chilli Heeler Caring Mom plush from Titan Toons! This soft 14-inch premium cotton plush is perfect for fans and collectors. Shop now!
-  Updated: 2026-12-16T21:04:43Z
+  Updated: 2026-12-20T22:57:32Z
   Vendor: Titan Toons
   Product Type: Plush
   Availability: Available
@@ -163,7 +163,7 @@
     Availability: Available
     Price: $39.99 USD
 - [Order Official Frozen Anna Plush for Kids](https://titantoons.com/products/official-disney-frozen-princess-anna-premium-cotton-plush-by-titantoons-available-in-16-inch-20-inch): Let your little Frozen fan enjoy magical adventures with the Official Disney Anna Plush! Soft premium cotton, kid-friendly design, and 16-inch & 20-inch sizes. Shop now!
-  Updated: 2026-12-16T21:04:49Z
+  Updated: 2026-12-24T00:49:05Z
   Vendor: Titan Toons
   Product Type: Plush
   Availability: Available
@@ -229,7 +229,7 @@
     Availability: Available
     Price: $489.99 USD
 - [Level Up Your Collection with Twilight Sparkle Plush](https://titantoons.com/products/official-my-little-pony-twilight-sparkle-premium-cotton-plush-by-titantoons-available-in-8-inch-to-20-inch): Show off your My Little Pony fandom with a premium cotton Twilight Sparkle plush. Pick your size and bring home your favourite today!
-  Updated: 2026-12-16T21:04:50Z
+  Updated: 2026-12-22T16:16:06Z
   Vendor: Titan Toons
   Product Type: Plush
   Availability: Available
@@ -283,7 +283,7 @@
     Availability: Available
     Price: $89.99 USD
 - [Get Official My Little Pony Fluttershy Plush](https://titantoons.com/products/official-my-little-pony-fluttershy-premium-cotton-plush-by-titantoons-available-in-8-inch-to-20-inch): Add the Fluttershy plush to your My Little Pony collection. Choose from 8–20 inch sizes and enjoy a soft, premium cotton design. Shop now!
-  Updated: 2026-12-16T21:04:52Z
+  Updated: 2026-12-18T18:46:38Z
   Vendor: Titan Toons
   Product Type: Plush
   Availability: Available
@@ -319,7 +319,7 @@
     Availability: Available
     Price: $89.99 USD
 - [Buy Official My Little Pony Applejack Plush](https://titantoons.com/products/official-my-little-pony-applejack-premium-cotton-plush-by-titantoons-available-in-8-inch-to-20-inch): Looking for a My Little Pony gift? Choose an adorable Applejack plush in your favorite size and surprise a fan with a cuddly companion. Shop today!
-  Updated: 2026-12-17T02:28:07Z
+  Updated: 2026-12-20T17:25:57Z
   Vendor: Titan Toons
   Product Type: Plush
   Availability: Available
@@ -355,7 +355,7 @@
     Availability: Available
     Price: $499.99 USD
 - [Official Pokémon Pikachu Premium Cotton Plush by Titantoons – 8-Inch](https://titantoons.com/products/official-pokemon-pikachu-premium-cotton-plush-by-titantoons-8-inch): "Pika-Chuu!" Bring home the undisputed icon of the Pokémon world. Whether you’re a long-time trainer who remembers exploring the Kanto region on a Game Boy, or a parent looking for the ultimate companion for a toddler, this premium Pikachu plush is ready to join your squad. Standing at a perfectly portable 20cm, this Electric-type favorite transitions effortlessly from active daytime battles to cozy bedtime snuggles.
-  Updated: 2026-12-16T21:04:54Z
+  Updated: 2026-12-24T20:01:52Z
   Vendor: Titan Toons
   Product Type: Plush
   Availability: Available
@@ -369,7 +369,7 @@
   Image: https://cdn.shopify.com/s/files/1/0992/5918/7475/files/Wobbuffet.png?v=1780859192
   Price: $29.99 USD
 - [Official Pokémon Psyduck Premium Cotton Plush by Titantoons – 10-Inch](https://titantoons.com/products/official-pokemon-psyduck-premium-cotton-plush-by-titantoons-10-inch): Embrace the confusion with the world's most lovable, headache-prone Water-type Pokémon! Psyduck has captured hearts for decades with his perpetually dazed expression and his iconic pose—clutching his head to keep his psychic powers at bay. Recreated in an ultra-soft, high-end design, this 25cm Psyduck plush radiates absolute charm and relatability.
-  Updated: 2026-12-16T21:04:54Z
+  Updated: 2026-12-19T16:44:26Z
   Vendor: Titan Toons
   Product Type: Plush
   Availability: Available
@@ -404,7 +404,7 @@
   Image: https://cdn.shopify.com/s/files/1/0992/5918/7475/files/Piplup.png?v=1780860859
   Price: $29.99 USD
 - [Official Pokémon Ekans Premium Cotton Plush by Titantoons – 8.5-Inch](https://titantoons.com/products/official-pokemon-ekans-premium-cotton-plush-by-titantoons-8-5-inch): Prepare for trouble! Bring home the definitive classic poison-type snake. Ekans holds a legendary nostalgic spot in the hearts of long-time Pokémon anime fans as one of Team Rocket's most iconic and loyal partners. Recreated in a beautiful, entirely soft design, this 22cm plush captures Ekans in his signature coiled defensive posture, complete with his yellow rattle tail.
-  Updated: 2026-12-16T21:04:56Z
+  Updated: 2026-12-21T20:52:55Z
   Vendor: Titan Toons
   Product Type: Plush
   Availability: Available
@@ -425,7 +425,7 @@
   Image: https://cdn.shopify.com/s/files/1/0992/5918/7475/files/Gastly.png?v=1780861587
   Price: $29.99 USD
 - [Official Pokémon Gengar Premium Cotton Plush by Titantoons – 9.5-Inch](https://titantoons.com/products/official-pokemon-gengar-premium-cotton-plush-by-titantoons-9-5-inch): Step into the shadows with the ultimate icon of sinister charm! Gengar is arguably one of the most popular Pokémon across the entire franchise, loved by long-time gamers, anime fans, and young trainers alike. Famous for hiding in the shadows and wearing a perpetually mischievous, wide-toothed grin, this premium 24cm plush brings Gengar's distinct round silhouette and iconic red eyes to life.
-  Updated: 2026-12-17T13:41:26Z
+  Updated: 2026-12-24T04:42:07Z
   Vendor: Titan Toons
   Product Type: Plush
   Availability: Available
@@ -446,7 +446,7 @@
   Image: https://cdn.shopify.com/s/files/1/0992/5918/7475/files/Kyogre.png?v=1780862376
   Price: $29.99 USD
 - [Official Pokémon Cubone Premium Cotton Plush by Titantoons – 10-Inch](https://titantoons.com/products/official-pokemon-cubone-premium-cotton-plush-by-titantoons-10-inch): Bring home the most touching and deeply nostalgic story in the Pokémon world. Known as the "Lonely Pokémon," Cubone has won the hearts of generations of fans due to his emotional backstory, his signature skull helmet, and the little bone club he carries. Standing at a comforting 26cm, this premium cotton plush perfectly captures his endearing look, blending raw emotional charm with a beautifully crafted design.
-  Updated: 2026-12-16T21:04:59Z
+  Updated: 2026-12-26T00:23:47Z
   Vendor: Titan Toons
   Product Type: Plush
   Availability: Available
@@ -460,7 +460,7 @@
   Image: https://cdn.shopify.com/s/files/1/0992/5918/7475/files/Growlithe.png?v=1780912387
   Price: $29.99 USD
 - [Official Pokémon Charmeleon Premium Cotton Plush by Titantoons – 8-Inch](https://titantoons.com/products/official-pokemon-charmeleon-premium-cotton-plush-by-titantoons-8-inch): "Char-meleon!" Turn up the heat with the ultimate symbol of starter evolution determination. As the fierce middle stage of the classic Charmander line, Charmeleon is universally loved for his sharp attitude, fiery spirit, and raw battle-ready confidence. Standing at a perfectly scaled 20cm, this premium cotton plush captures his intense gaze and iconic head ridge in a beautifully tailored, ultra-soft format.
-  Updated: 2026-12-16T21:05:00Z
+  Updated: 2026-12-21T13:39:51Z
   Vendor: Titan Toons
   Product Type: Plush
   Availability: Available
@@ -474,12 +474,12 @@
   Image: https://cdn.shopify.com/s/files/1/0992/5918/7475/files/Dragonite.png?v=1780912830
   Price: $29.99 USD
 - [Official Pokémon Vulpix Premium Cotton Plush by Titantoons – 9.5-Inch](https://titantoons.com/products/official-pokemon-vulpix-premium-cotton-plush-by-titantoons-9-5-inch): Bring home the unmatched elegance and charm of the world's favorite six-tailed fox. Celebrated for her beautiful crimson coat, elegant curls, and graceful Fire-type nature, Vulpix is a legendary icon across every single generation of the Pokémon franchise. Standing at a beautifully balanced 24cm, this premium plush captures her serene expression and distinctive locks in an ultra-soft, luxury cotton format.
-  Updated: 2026-12-16T21:05:01Z
+  Updated: 2026-12-25T18:15:08Z
   Vendor: Titan Toons
   Product Type: Plush
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0992/5918/7475/files/Vulpix.png?v=1780913007
-  Price: $24.99 USD
+  Price: $34.99 USD
 - [Official Pokémon Jolteon Premium Cotton Plush by Titantoons – 11-Inch](https://titantoons.com/products/official-pokemon-jolteon-premium-cotton-plush-by-titantoons-11-inch): "Jolt-eon!" Unleash a crackle of pure electric energy upon your collection. As one of the original and most popular Eevee evolutions from the Kanto region, Jolteon is famous for his lightning-fast speed and his striking, spiky thunderbolt fur. Standing at an impressive 28cm, this premium plush masterfully reimagines his sharp, edgy design into a beautifully soft, completely huggable cotton masterpiece.
   Updated: 2026-12-16T21:05:01Z
   Vendor: Titan Toons
@@ -516,7 +516,7 @@
   Image: https://cdn.shopify.com/s/files/1/0992/5918/7475/files/Dratini.png?v=1780914935
   Price: $29.99 USD
 - [Official Pokémon Jigglypuff Premium Cotton Plush by Titantoons – 8-Inch](https://titantoons.com/products/official-pokemon-jigglypuff-premium-cotton-plush-by-titantoons-8-inch): "Jiggly-puff, Jiggly... puff!" Don't fall asleep around this legendary star of the anime. Famous for her beautiful lullabies, hilarious temper, and signature marker-microphone pranks, Jigglypuff is an absolute fan-favorite across every single generation of the franchise. Standing at a perfectly round 20cm, this premium Balloon Pokémon plush captures her massive green eyes and iconic curly hair tuft in an ultra-soft, luxury cotton format.
-  Updated: 2026-12-16T21:05:02Z
+  Updated: 2026-12-19T19:30:16Z
   Vendor: Titan Toons
   Product Type: Plush
   Availability: Available
@@ -537,7 +537,7 @@
   Image: https://cdn.shopify.com/s/files/1/0992/5918/7475/files/Clefairy.png?v=1780915346
   Price: $29.99 USD
 - [Official Pokémon Charizard Premium Cotton Plush by Titantoons – 11-Inch](https://titantoons.com/products/official-pokemon-charizard-premium-cotton-plush-by-titantoons-11-inch): Awaken the undisputed powerhouse of the Kanto region! As one of the most legendary and iconic Pokémon across the entire global franchise, Charizard is deeply revered by veteran trainers, competitive gamers, and young fans alike. Famous for his fierce battle-ready spirit and unstoppable fire attacks, this Flame Pokémon is reimagined here in a majestic, ultra-soft 28cm plush format that perfectly balances raw draconic power with premium comfort.
-  Updated: 2026-12-16T21:05:03Z
+  Updated: 2026-12-18T13:21:50Z
   Vendor: Titan Toons
   Product Type: Plush
   Availability: Available
@@ -572,14 +572,14 @@
   Image: https://cdn.shopify.com/s/files/1/0992/5918/7475/files/Eevee.png?v=1780918991
   Price: $29.99 USD
 - [Official Pokémon Wartortle Premium Cotton Plush by Titantoons – 8.5-Inch](https://titantoons.com/products/official-pokemon-wartortle-premium-cotton-plush-by-titantoons-8-5-inch): "War-tortle!" Turn up the battle-ready nostalgia with the definitive classic middle evolution. As the fierce, honorable middle stage of the legendary Squirtle line, Wartortle is universally loved for its tough attitude, sharp scratch markings, and its magnificent, cloud-like ears and tail which symbolize longevity and wisdom. Standing at a perfectly proportioned 22cm, this premium plush brings this iconic Kanto warrior to life in an ultra-soft, luxury cotton format.
-  Updated: 2026-12-16T21:05:05Z
+  Updated: 2026-12-22T14:29:35Z
   Vendor: Titan Toons
   Product Type: Plush
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0992/5918/7475/files/Wartortle.png?v=1780919111
   Price: $49.99 USD
 - [Batman: Hush (Black Version) 1/12 Scale Collectible Action Figure by CT Toys](https://titantoons.com/products/batman-hush-black-version-1-12-scale-collectible-action-figure-by-ct-toys): Bring the dark, tactical realism of Gotham City straight to your display shelf. Inspired by Jim Lee’s legendary artwork in the seminal comic arc Batman: Hush, this 1/12 scale masterpiece by CT Toys captures the Caped Crusader in his definitive black-and-grey crimefighting suit. Engineered for maximum poseability and striking comic-accuracy, this figure is built specifically for  collectors, toy photographers, and display enthusiasts who demand elite articulation and premium aesthetics.
-  Updated: 2026-12-16T21:05:05Z
+  Updated: 2026-12-18T04:29:36Z
   Vendor: Titan Toons
   Product Type: Figures
   Availability: Available
@@ -734,14 +734,14 @@
   Image: https://cdn.shopify.com/s/files/1/0992/5918/7475/files/DC_Comics_Batman_Beyond_Shining_Version_1_12_Scale_Precision_Assembly_Figure_by_Blokees.webp?v=1784394522
   Price: $96.95 USD
 - [DC Comics Nightwing (Shining Version) 1/12 Scale Precision Assembly Figure by Blokees](https://titantoons.com/products/dc-comics-nightwing-shining-version-1-12-scale-precision-assembly-figure-by-blokees): Bring Gotham’s most agile protector to your desk with a revolutionary snap-fit hobby experience. Blokees brings Dick Grayson into their elite, high-detail lineup with a specialized assembly-style action figure that perfectly bridges the gap between quick-build model kits and high-end collectibles. Engineered specifically for  builders, toy photographers, and DC Comics fans, this pre-painted figure offers crisp, modular part separation and an instantly satisfying, tool-free build process.
-  Updated: 2026-12-16T21:05:10Z
+  Updated: 2026-12-19T19:06:18Z
   Vendor: Titan Toons
   Product Type: Figures
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0992/5918/7475/files/DC_Comics_Nightwing_Shining_Version_1_12_Scale_Precision_Assembly_Figure_by_Blokees.webp?v=1784394415
   Price: $69.95 USD
 - [The Joker: The Dark Knight Edition (No. 051) 1/12 Scale Collectible Action Figure](https://titantoons.com/products/the-joker-the-dark-knight-edition-no-051-1-12-scale-collectible-action-figure): Bring the definitive cinematic depiction of chaos directly to your display shelf. This premium 1/12 scale action figure capturing the ultimate psychological antagonist is a masterpiece of precision engineering. Meticulously designed for  collectors, high-end toy photographers, and franchise purists, this figure delivers unmatched articulation fluidity, sharp likeness detailing, and a massive array of iconic, high-stakes storytelling accessories.
-  Updated: 2026-12-18T01:17:56Z
+  Updated: 2026-12-20T01:30:33Z
   Vendor: Titan Toons
   Product Type: Figures
   Availability: Available
@@ -801,7 +801,7 @@
     Image: https://cdn.shopify.com/s/files/1/0992/5918/7475/files/Batman_Arkham_Knight_Soldier_Warrior_Edition_1_12_Scale_Premium_Action_Figures_by_LPZZ_1q.jpg?v=1784392887
     Price: $299.95 USD
 - [Marvel Captain America 47.5cm Full Metal Prop Replica Shield](https://titantoons.com/products/marvel-captain-america-47-5cm-full-metal-prop-replica-shield): Wield the ultimate symbol of liberty, justice, and unbreakable resolve. Crafted from high-grade solid alloy metal, this mid-scale 47.5cm Captain America prop shield perfectly replicates the iconic aerodynamic disk shape worn by the First Avenger. Moving far beyond flimsy plastic or foam costume pieces, this heavy-duty metal replica is engineered specifically for premium collectors, high-end cosplayers, and room decor curators who want a centerpiece with a tangible weight and authentic metallic luster.
-  Updated: 2026-12-16T21:05:11Z
+  Updated: 2026-12-25T20:16:57Z
   Vendor: Titan Toons
   Product Type: 
   Availability: Available
@@ -959,7 +959,7 @@
   Image: https://cdn.shopify.com/s/files/1/0992/5918/7475/files/DC_Heroes_The_Flash_Amazing_Yamaguchi_No.042_Revoltech_Action_Figure_by_Kaiyodo.png?v=1784389556
   Price: $495.00 USD
 - [DC Comics The Flash (Justice League Movie Series) Mafex No.058 Action Figure](https://titantoons.com/products/dc-comics-the-flash-justice-league-movie-series-mafex-no-058-action-figure): Capture the lightning-fast, breakout star of the Justice League directly on your display. From the legendary designers at Medicom Toy comes the highly sought-after Mafex No.058 premium action figure dedicated to The Flash, based on his sleek cinematic appearance. Meticulously engineered for  collectors, high-end toy photographers, and DC Universe purists, this figure perfectly strikes the balance between intricate, screen-accurate costume aesthetics and highly fluid poseability without sacrificing structural integrity.
-  Updated: 2026-12-16T21:05:17Z
+  Updated: 2026-12-23T18:40:03Z
   Vendor: Titan Toons
   Product Type: Figures
   Availability: Available
@@ -1024,14 +1024,14 @@
     Image: https://cdn.shopify.com/s/files/1/0992/5918/7475/files/Marvel_Studios_Iron_Man_Hall_of_Armor_Series_MK1_to_MK7_Independent_Releases_Definitive_All-In_Bundle_1_12_Scale_Premium_Action_Figures_by_FondJoy_7.jpg?v=1784387661
     Price: $49.95 USD
 - [Marvel Studios Iron Man Mark IV & Interactive Suit-Up Gantry (Iron Man 2 Edition) 1/10 Scale Premium Deluxe Box Set by ZD Toys](https://titantoons.com/products/marvel-studios-iron-man-mark-iv-interactive-suit-up-gantry-iron-man-2-edition-1-10-scale-premium-deluxe-box-set-by-zd-toys): Step inside Tony Stark’s high-tech workshop and experience the ultimate mechanical evolution. From the master engineering team at ZD Toys comes an extraordinary, officially licensed 1/10 scale deluxe display set dedicated to Iron Man 2: the sleek Iron Man Mark IV paired with the incredibly detailed, multi-axis Suit-Up Gantry. This massive box set perfectly bridges structural robotic complexity with premium action figure design. Engineered specifically for  collectors, high-end toy photographers, and Marvel cinematic purists, this deluxe setup transforms your display shelf into a living Stark Industries laboratory.
-  Updated: 2026-12-16T21:05:18Z
+  Updated: 2026-12-26T00:24:56Z
   Vendor: Titan Toons
   Product Type: Figures
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0992/5918/7475/files/Marvel_Studios_Iron_Man_Mark_IV_Interactive_Suit-Up_Gantry_Iron_Man_2_Edition_1_10_Scale_Premium_Deluxe_Box_Set_by_ZD_Toys.jpg?v=1784387454
   Price: $129.95 USD
 - [Marvel Studios Iron Man Mark VI & Interactive Suit-Up Gantry (The Avengers / Iron Man 2 Edition) 1/10 Scale Premium Deluxe Box Set by ZD Toys](https://titantoons.com/products/marvel-studios-iron-man-mark-vi-interactive-suit-up-gantry-the-avengers-iron-man-2-edition-1-10-scale-premium-deluxe-box-set-by-zd-toys): Recreate the iconic mid-air deployment and mechanical assembly of Tony Stark's ultimate heavy-artillery armor. From the master engineering team at ZD Toys comes the highly anticipated 1/10 scale deluxe workshop set: the legendary Iron Man Mark VI paired with the incredibly detailed, multi-axis Suit-Up Gantry. Capturing the high-octane mechanical complexity from Iron Man 2 and The Avengers, this massive premium box set is engineered specifically for  collectors, high-end toy photographers, and Marvel cinematic purists who demand absolute mechanical precision, screen-accurate proportions, and an undeniable museum-grade presence.
-  Updated: 2026-12-16T21:05:19Z
+  Updated: 2026-12-21T19:10:31Z
   Vendor: Titan Toons
   Product Type: Figures
   Availability: Available
@@ -1052,7 +1052,7 @@
   Image: https://cdn.shopify.com/s/files/1/0992/5918/7475/files/Marvel_Comics_Daredevil_Classic_Comic_Version_No._223_1_12_Scale_Premium_Action_Figure_by_CT_Toys.jpg?v=1784387185
   Price: $69.95 USD
 - [Marvel Universe Variant Play Arts Kai: Magneto 26cm Premium Action Figure by Square Enix](https://titantoons.com/products/marvel-universe-variant-play-arts-kai-magneto-26cm-premium-action-figure-by-square-enix): Bury your opposition beneath a storm of crushed steel and absolute magnetic authority. From the visionary design house at Square Enix comes a spectacular, officially licensed masterpiece from the acclaimed Marvel Universe Variant Play Arts Kai lineup: the Master of Magnetism, Magneto. Standing at an imposing, heavy-set physical volume, this premium figure perfectly merges his iconic comic-book silhouette with Square Enix’s signature stylized, hyper-detailed mechanical aesthetic. It is an absolute holy grail for  collectors, high-end toy photographers, and X-Men purists who demand jaw-dropping shelf presence and boundary-pushing design.
-  Updated: 2026-12-16T21:05:19Z
+  Updated: 2026-12-25T05:48:07Z
   Vendor: Titan Toons
   Product Type: Figures
   Availability: Available
@@ -1094,28 +1094,28 @@
   Image: https://cdn.shopify.com/s/files/1/0992/5918/7475/files/2GOODCO_1_12_Scale_LED_Light_Interactive_Annular_Suit_Gantry_Circular_Workshop_Diorama_Set.jpg?v=1784385813
   Price: $149.95 USD
 - [Attack on Titan: Reiner Braun - The Armored Titan Amazing Yamaguchi No.042 Revoltech High Quality Replica Action Figure by Kaiyodo](https://titantoons.com/products/attack-on-titan-reiner-braun-the-armored-titan-amazing-yamaguchi-no-042-revoltech-action-figure-by-kaiyodo): Breach the walls and crush humanity beneath an unstoppable wall of hardened muscle and bone. From the master engineering teams at Kaiyodo comes a towering, highly anticipated addition to the legendary Amazing Yamaguchi line: the devastating Armored Titan from Attack on Titan. Designed by master sculptor Katsuhisa Yamaguchi, this premium figure perfectly merges the terrifying, raw physical power of Reiner Braun's Titan form with an unprecedented, boundary-pushing articulation matrix. Crafted specifically for high-end toy photographers,  collectors, and anime purists, this release delivers the definitive, heavy-artillery centerpiece for your collection.
-  Updated: 2026-12-16T21:05:21Z
+  Updated: 2026-12-25T02:29:03Z
   Vendor: Titan Toons
   Product Type: Figures
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0992/5918/7475/files/Attack_on_Titan_Reiner_Braun_-_The_Armored_Titan_Amazing_Yamaguchi_No.042_Revoltech_Action_Figure_by_Kaiyodo.webp?v=1784385469
   Price: $79.95 USD
 - [Attack on Titan: Eren Yeager (Attack Titan Form) Amazing Yamaguchi No.041 Revoltech High Quality Replica Action Figure by Kaiyodo](https://titantoons.com/products/attack-on-titan-eren-yeager-attack-titan-form-amazing-yamaguchi-no-041-revoltech-action-figure-by-kaiyodo): Advance toward absolute freedom and tear down the walls of oppression. From the legendary engineering teams at Kaiyodo comes a spectacular, highly anticipated masterpiece in the Amazing Yamaguchi lineup: Eren Yeager in his iconic, feral Attack Titan form. Designed by master sculptor Katsuhisa Yamaguchi, this premium action figure captures the raw, unbridled kinetic energy and terrifying physical power of humanity's last hope turned ultimate vanguard. Crafted specifically for high-end toy photographers,  anime collectors, and Attack on Titan purists, this release offers an unmatched brawling articulation matrix that brings the high-stakes combat of the series straight to your shelf display.
-  Updated: 2026-12-16T21:05:21Z
+  Updated: 2026-12-22T22:13:25Z
   Vendor: Titan Toons
   Product Type: Figures
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0992/5918/7475/files/Attack_on_Titan_Eren_Yeager_Attack_Titan_Form_Amazing_Yamaguchi_No.041_Revoltech_Action_Figure_by_Kaiyodo.webp?v=1784385288
   Price: $79.95 USD
 - [Attack on Titan: Annie Leonhart - The Female Titan Amazing Yamaguchi No.043 Revoltech High Quality Replica Action Figure by Kaiyodo](https://titantoons.com/products/attack-on-titan-annie-leonhart-the-female-titan-amazing-yamaguchi-no-043-revoltech-action-figure-by-kaiyodo): Strike with lethal, high-velocity martial arts precision and outmaneuver all of humanity. From the visionary engineering team at Kaiyodo comes a breathtaking, powerhouse addition to the legendary Amazing Yamaguchi lineup: the deadly and agile Female Titan from Attack on Titan. Designed by master sculptor Katsuhisa Yamaguchi, this premium action figure masterfully captures the lean, athletic anatomy of Annie Leonhart's Titan form while pushing the boundaries of figure engineering. Crafted specifically for high-end toy photographers,  collectors, and anime purists, this release provides the definitive street-level and colossal brawler for your display shelf.
-  Updated: 2026-12-16T21:05:22Z
+  Updated: 2026-12-25T19:05:52Z
   Vendor: Titan Toons
   Product Type: Figures
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0992/5918/7475/files/Attack_on_Titan_Annie_Leonhart_-_The_Female_Titan_Amazing_Yamaguchi_No.043_Revoltech_Action_Figure_by_Kaiyodo.jpg?v=1784381956
   Price: $79.95 USD
 - [Attack on Titan: Bertholdt Hoover - The Colossal Titan Mega Sofvi Advance MS021 Premium Vinyl Figure by Kaiyodo](https://titantoons.com/products/attack-on-titan-bertholdt-hoover-the-colossal-titan-mega-sofvi-advance-ms021-premium-vinyl-figure-by-kaiyodo): Peer over the walls and remind humanity of the terror of their absolute insignificance. From the master artisans at Kaiyodo comes a staggering, museum-grade masterpiece in the elite Mega Sofvi Advance lineup: the definitive Colossal Titan from Attack on Titan. Moving far away from standard small-scale figures, this massive premium vinyl release is sculpted by the legendary Takayuki Takeya, capturing the horrific, skinless majesty of Bertholdt Hoover’s god of destruction. Crafted specifically for  high-end collectors, anime purists, and luxury display galleries, this towering figure commands absolute authority over any room it occupies.
-  Updated: 2026-12-16T21:05:22Z
+  Updated: 2026-12-25T13:09:48Z
   Vendor: Titan Toons
   Product Type: Figures
   Availability: Available
@@ -1150,42 +1150,42 @@
   Image: https://cdn.shopify.com/s/files/1/0992/5918/7475/files/Attack_on_Titan_Mikasa_Ackerman_ArtFX_J_Renewal_Package_Ver._1_8_Scale_Premium_Statue_by_Kotobukiya.webp?v=1784380300
   Price: $99.95 USD
 - [Attack on Titan: Mikasa Ackerman & Eren Yeager "A Kiss of Death" Final Farewell Scene 1/8 Scale Limited Edition Resin Diorama Statue by LC Studio](https://titantoons.com/products/attack-on-titan-mikasa-ackerman-eren-yeager-a-kiss-of-death-final-farewell-scene-1-8-scale-limited-edition-resin-diorama-statue-by-lc-studio): Immortalize the most heartbreaking, emotionally shattering climax in anime history. From the master artisans at LC Studio comes a museum-grade, limited edition resin masterpiece capturing the poignant final farewell between Mikasa Ackerman and Eren Yeager from the Attack on Titan finale. Moving far beyond traditional plastic figures, this elite Garage Kit (GK) replica diorama is sculpted with painstaking accuracy, meticulously framing the deep tragedy, unconditional love, and ultimate sacrifice that defined the 2000-year saga. Engineered explicitly for high-end  collectors, luxury art galleries, and true series purists, this rare  piece serves as the definitive emotional anchor for any prestigious collection.
-  Updated: 2026-12-16T21:05:23Z
+  Updated: 2026-12-25T12:21:07Z
   Vendor: Titan Toons
   Product Type: Figures
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0992/5918/7475/files/Attack_on_Titan_Mikasa_Ackerman_Eren_Yeager_A_Kiss_of_Death_Final_Farewell_Scene_1_8_Scale_Limited_Edition_Resin_Diorama_Statue_by_LC_Studio.jpg?v=1784380188
   Price: $119.95 USD
 - [Attack on Titan: Commander Erwin Smith (Figma No.446) Highly Poseable Premium Action Figure by Max Factory](https://titantoons.com/products/attack-on-titan-commander-erwin-smith-figma-no-446-highly-poseable-premium-action-figure-by-max-factory): Lead the charge, scream your heart out, and sacrifice everything for humanity's future. From the master engineers at Max Factory comes the highly sought-after, premium entry in the elite Figma lineup: the visionary commander of the Scout Regiment, Erwin Smith. Celebrated for its seamless blend of sleek anime accuracy and top-tier articulation, this figure allows  collectors, high-end toy photographers, and Attack on Titan purists to effortlessly capture Erwin’s commanding presence, unyielding resolve, and strategic brilliance directly on their display shelf.
-  Updated: 2026-12-16T21:05:24Z
+  Updated: 2026-12-25T05:38:36Z
   Vendor: Titan Toons
   Product Type: Figures
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0992/5918/7475/files/Attack_on_Titan_Commander_Erwin_Smith_Figma_No.446_Highly_Poseable_Premium_Action_Figure_by_Max_Factory.jpg?v=1784380084
   Price: $69.95 USD
 - [Attack on Titan: Mikasa Ackerman (Battle Damaged / Scout Uniform) Premium Scale Figure Statue by SanSan Studio](https://titantoons.com/products/attack-on-titan-mikasa-ackerman-battle-damaged-scout-uniform-premium-scale-figure-statue-by-sansan-studio): Bring the unyielding fury and quiet intensity of humanity’s most elite vanguard to your shelf. This spectacular 30cm premium scale statue by SanSan Studio showcases Mikasa Ackerman standing tall in her signature Scout Regiment uniform following a brutal battle. Captured with realistic facial battle damage, a wind-swept stride, and dual unsheathed steel blades, this highly detailed masterpiece is crafted specifically for  anime collectors, manga purists, and high-end display galleries who demand stunning character accuracy and authentic environmental presence.
-  Updated: 2026-12-16T21:05:24Z
+  Updated: 2026-12-20T06:56:57Z
   Vendor: Titan Toons
   Product Type: Figures
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0992/5918/7475/files/Attack_on_Titan_Mikasa_Ackerman_Battle_Damaged_Scout_Uniform_Premium_Scale_Figure_Statue_by_SanSan_Studio.jpg?v=1784379980
   Price: $99.95 USD
 - [Attack on Titan: Mikasa Ackerman (Figma No.203) Highly Poseable Premium Action Figure by Max Factory](https://titantoons.com/products/attack-on-titan-mikasa-ackerman-figma-no-203-highly-poseable-premium-action-figure-by-max-factory): Defend humanity's survival with unparalleled tactical grace and deadly martial arts precision. From the master engineers at Max Factory comes one of the most iconic and highly sought-after entries in the elite Figma lineup: humanity's most gifted vanguard, Mikasa Ackerman. Celebrated for its flawless blend of clean anime accuracy and industry-leading articulation, this premium figure allows  collectors, high-end toy photographers, and Attack on Titan purists to effortlessly capture Mikasa’s legendary agility, fierce combat stances, and stoic determination directly on their display shelf.
-  Updated: 2026-12-16T21:05:24Z
+  Updated: 2026-12-19T20:39:11Z
   Vendor: Titan Toons
   Product Type: Figures
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0992/5918/7475/files/Attack_on_Titan_Mikasa_Ackerman_Figma_No.203_Highly_Poseable_Premium_Action_Figure_by_Max_Factory.jpg?v=1784379624
   Price: $69.95 USD
 - [Attack on Titan: Eren Yeager (Figma No.207) Highly Poseable Premium Action Figure by Max Factory](https://titantoons.com/products/attack-on-titan-eren-yeager-figma-no-207-highly-poseable-premium-action-figure-by-max-factory): Vow to eradicate every last Titan and fight for the survival of humanity. From the master engineers at Max Factory comes the highly coveted, definitive entry in the elite Figma lineup: the hot-blooded protagonist of the Scout Regiment, Eren Yeager. Perfectly balancing clean anime-accurate aesthetics with an incredibly agile articulation matrix, this figure allows  collectors, high-end toy photographers, and Attack on Titan purists to effortlessly recreate Eren's explosive mid-air combat stances and emotional battle cries directly on their display shelf.
-  Updated: 2026-12-16T21:05:24Z
+  Updated: 2026-12-24T16:04:45Z
   Vendor: Titan Toons
   Product Type: Figures
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0992/5918/7475/files/Attack_on_Titan_Eren_Yeager_Figma_No.207_Highly_Poseable_Premium_Action_Figure_by_Max_Factory.jpg?v=1784379504
   Price: $69.95 USD
 - [Attack on Titan: Captain Levi Ackerman (Figma No.213) Highly Poseable Premium Action Figure by Max Factory](https://titantoons.com/products/attack-on-titan-captain-levi-ackerman-figma-no-213-highly-poseable-premium-action-figure-by-max-factory): Recreate the lightning-fast, high-velocity strikes of humanity's most lethal soldier. From the master engineers at Max Factory comes the highly acclaimed, definitive entry in the elite Figma lineup: Captain Levi Ackerman from Attack on Titan. Renowned for its flawless balance of razor-sharp anime accuracy and industry-leading joint articulation, this premium figure lets  collectors, high-end toy photographers, and series purists capture Levi's peerless combat prowess and cold, analytical stoicism directly on their display shelf.
-  Updated: 2026-12-16T21:05:25Z
+  Updated: 2026-12-23T23:09:51Z
   Vendor: Titan Toons
   Product Type: Figures
   Availability: Available
@@ -1244,7 +1244,7 @@
     Image: https://cdn.shopify.com/s/files/1/0992/5918/7475/files/Attack_on_Titan_Figma_Vehicles_Horse_Version_2.0_Figma_No.490_Premium_Action_Toy_Figure_White_Black_Complete_Set_Options_1.jpg?v=1784378432
     Price: $44.95 USD
 - [Attack on Titan: Armin Arlert (Q-Clay Series) Fully Articulated Action Figure with Interchangeable Faceplates](https://titantoons.com/products/attack-on-titan-armin-arlert-q-clay-series-fully-articulated-action-figure-with-interchangeable-faceplates): Bring the brilliant tactical mind of the Scout Regiment to your desk layout in a perfectly stylized, highly poseable format. From the detailed artisans of the Q-Clay lineup comes this exceptional premium chibi action figure of Armin Arlert from Attack on Titan. Specifically designed to blend compact, expressive anime styling with multi-jointed poseability, this collectible is an absolute must-have for  collectors, high-end toy photographers, and series purists looking to complete the iconic protagonist trio alongside Eren and Mikasa.
-  Updated: 2026-12-16T21:05:27Z
+  Updated: 2026-12-22T16:44:28Z
   Vendor: Titan Toons
   Product Type: Figures
   Availability: Available
@@ -1265,7 +1265,7 @@
   Image: https://cdn.shopify.com/s/files/1/0992/5918/7475/files/Attack_on_Titan_Hange_Zo_Nendoroid_No.1123_Authentic_Fully_Articulated_Premium_Chibi_Figure_by_Good_Smile_Company_2.jpg?v=1784378087
   Price: $64.95 USD
 - [Attack on Titan: Eren Jaeger (The Final Season - Nendoroid No.2000) Authentic Fully Articulated Chibi Figure by Good Smile Company](https://titantoons.com/products/attack-on-titan-eren-jaeger-the-final-season-nendoroid-no-2000-authentic-fully-articulated-chibi-figure-by-good-smile-company): Commemorate a historic milestone in figure collecting with the definitive, hardened version of humanity's ultimate threat. Released as the monumental 2000th entry in Good Smile Company’s legendary flagship lineup, this premium figure captures Eren Jaeger in his older, cold, and calculated appearance from Attack on Titan: The Final Season. Shifting far away from his early idealistic cadet days, this fully poseable masterpiece shrinks his mature, long-haired look into the signature luxury chibi aesthetic. It serves as an unmissable crown jewel for  collectors, high-end toy photographers, and series purists looking to anchor their desktop display with the master of the Rumbling.
-  Updated: 2026-12-16T21:05:27Z
+  Updated: 2026-12-18T12:27:57Z
   Vendor: Titan Toons
   Product Type: Figures
   Availability: Available
@@ -1286,7 +1286,7 @@
   Image: https://cdn.shopify.com/s/files/1/0992/5918/7475/files/Attack_on_Titan_Levi_Ackerman_The_Final_Season_-_Nendoroid_No.2002_Authentic_Fully_Articulated_Chibi_Figure_by_Good_Smile_Company.webp?v=1784377385
   Price: $74.95 USD
 - [Attack on Titan: Levi Ackerman (Nendoroid No.390) Authentic Fully Articulated Premium Chibi Figure by Good Smile Company](https://titantoons.com/products/attack-on-titan-levi-ackerman-nendoroid-no-390-authentic-fully-articulated-premium-chibi-figure-by-good-smile-company): Bring humanity's most lethal, unflappable squad captain straight to your desktop layout. From the legendary figure engineers at Good Smile Company comes the timeless, globally celebrated Nendoroid No.390 entry featuring the Survey Corps captain himself: Levi Ackerman. Capturing his iconic, classic Scout Regiment appearance down into the signature, premium chibi aesthetic, this fully poseable masterpiece balances clean military discipline with incredible action versatility. It is an absolute cornerstone piece for  collectors, high-end toy photographers, and Attack on Titan purists looking to anchor their desk display with the ultimate symbol of humanity's resilience.
-  Updated: 2026-12-16T21:05:28Z
+  Updated: 2026-12-23T23:10:17Z
   Vendor: Titan Toons
   Product Type: Figures
   Availability: Available
@@ -1307,7 +1307,7 @@
   Image: https://cdn.shopify.com/s/files/1/0992/5918/7475/files/One_Piece_Monkey_D._Luffy_Gear_5_Sun_God_Nika_Ver._Authentic_S.H._Figuarts_Fully_Articulated_Action_Figure_by_Bandai_Spirits.jpg?v=1784373119
   Price: $149.95 USD
 - [One Piece: Monkey D. Luffy Gear 5 (Sun God Nika Ver.) WM Studio 25cm Premium Resin Scale Diorama Statue](https://titantoons.com/products/one-piece-monkey-d-luffy-gear-5-sun-god-nika-ver-wm-studio-25cm-premium-resin-scale-diorama-statue): Capture the absolute pinnacle of reality-warping freedom and divine Haki awakening in high-end resin form. From the master artisans at WM Studio comes this phenomenal, museum-grade 25cm scale masterpiece capturing Monkey D. Luffy in his legendary Gear 5 "Sun God Nika" state. Specifically engineered for sophisticated  collectors and high-impact shelf displays, this luxury diorama statue completely moves away from basic plastics, utilizing heavy-duty polystone resin to deliver unparalleled depth, crisp edge geometry, and a dominant physical presence that serves as the ultimate crown jewel for One Piece enthusiasts.
-  Updated: 2026-12-18T00:49:26Z
+  Updated: 2026-12-19T19:46:56Z
   Vendor: Titan Toons
   Product Type: Figures
   Availability: Available
@@ -1551,7 +1551,7 @@
   Image: https://cdn.shopify.com/s/files/1/0992/5918/7475/files/One_Piece_Nami_Wano_Country_Kunoichi_Ver._Authentic_LX_Studio_30cm_11.81-Inch_Premium_PVC_Exhibition_Scale_Statue.jpg?v=1784364003
   Price: $89.95 USD
 - [One Piece: Roronoa Zoro 41-Inch Authentic Replica Bamboo Katana](https://titantoons.com/products/one-piece-roronoa-zoro-41-inch-authentic-replica-bamboo-katana): Unleash the legendary spirit of the Straw Hat Crew’s master swordsman and anchor your collection with the ultimate blades of absolute justice. This premium 41-inch replica katana series brings Roronoa Zoro's iconic arsenal straight from the screen to your hands. Engineered with safe, lightweight, and incredibly durable high-grade bamboo cores, these swords are crafted specifically for convention-safe cosplay, dedicated martial arts training, and striking workspace display setups. Instead of heavy, restricted steel blades, these replicas utilize flawless, dense bamboo elements that retain perfect physical flexibility, paired with high-impact ABS fittings to mirror the canonical aesthetics of Zoro’s legendary swords. Choose your favorite individual blade to anchor your desktop, or embrace the path of the pirate hunter by customizing your own Ultimate 3-Blade Style (Santoryu) Bundle to claim the title of the world's greatest swordsman!
-  Updated: 2026-12-16T21:05:38Z
+  Updated: 2026-12-20T14:36:06Z
   Vendor: Titan Toons
   Product Type: Figures
   Availability: Available
@@ -1659,7 +1659,7 @@
   Image: https://cdn.shopify.com/s/files/1/0992/5918/7475/files/One_Piece_Portgas_D._Ace_Authentic_Sakami_20cm_Premium_Plush_Figure_Fire_Fist_Whitebeard_Commander_Collector.jpg?v=1784361926
   Price: $19.99 USD
 - [One Piece: Going Merry Authentic Sakami 17.7-Inch Premium Luxury Vessel Plush](https://titantoons.com/products/one-piece-going-merry-authentic-sakami-17-7-inch-premium-luxury-vessel-plush): Set sail for grand adventure, deep nostalgia, and cloud-soft comfort with the most beloved vessel on the Grand Line. This authentic 17.7-inch Going Merry plush by Sakami beautifully honors the first official ship of the Straw Hat Pirates. Masterfully engineered to balance high-fidelity narrative detailing with a safe, ultra-huggable design, this official release captures the hearts of both  collectors looking to anchor their display shelves and parents searching for premium, whimsical room decor. It serves as an unforgettable, comforting centerpiece for media lounges, gaming rooms, nurseries, or cozy play spaces.
-  Updated: 2026-12-16T21:05:40Z
+  Updated: 2026-12-23T17:32:57Z
   Vendor: Titan Toons
   Product Type: Plush
   Availability: Available
@@ -1680,7 +1680,7 @@
   Image: https://cdn.shopify.com/s/files/1/0992/5918/7475/files/One_Piece_Sabo_Authentic_Sakami_25cm_Premium_Plush_Figure.jpg?v=1784361786
   Price: $24.99 USD
 - [One Piece: Island Whale Laboon Authentic 25cm Premium Plush Figure](https://titantoons.com/products/one-piece-island-whale-laboon-authentic-25cm-premium-plush-figure): Bring home the heart, grand scale, and deep emotional bonds of the Grand Line with the world's most lovable island whale. This premium 25cm Laboon plush figure beautifully captures the legendary whale who patiently waits at Twin Capes. Masterfully engineered to balance high-fidelity narrative detailing with a safe, ultra-huggable build, this release appeals equally to dedicated  collectors looking to anchor a nostalgic display layout and parents searching for charming, high-quality room decor. It serves as an unmistakable, heartwarming character anchor for media rooms, gaming setups, nurseries, or cozy play spaces.
-  Updated: 2026-12-16T21:05:41Z
+  Updated: 2026-12-19T21:07:07Z
   Vendor: Titan Toons
   Product Type: Plush
   Availability: Available
@@ -1806,61 +1806,61 @@
   Updated: 2026-12-16T19:57:10Z
   Total Products: 0
 - [Playground](https://titantoons.com/collections/playground): Shop official plush toys from Disney, Pixar, Toy Story, and Bluey. Discover soft, huggable collectibles for the whole family. Shop your favourites today!
-  Updated: 2026-12-17T12:17:15Z
+  Updated: 2026-12-25T18:15:09Z
   Total Products: 106
 - [Superhero](https://titantoons.com/collections/superhero): Buy superhero action figures of Marvel and DC at Titan Toons. Discover Batman, Spider-Man, Superman, Iron Man, and more collectible figures for collectors.
-  Updated: 2026-12-17T12:17:15Z
+  Updated: 2026-12-25T12:18:59Z
   Total Products: 64
 - [Invincible](https://titantoons.com/collections/invincible)
   Updated: 2026-12-16T19:57:10Z
   Total Products: 0
 - [Limited drops](https://titantoons.com/collections/limited-drops): Shop exclusive superhero limited drops! Secure rare Marvel, DC, and comic action figures before they  out. Premium grails with limited quantities.
-  Updated: 2026-12-16T19:57:10Z
+  Updated: 2026-12-22T12:25:59Z
   Total Products: 5
 - [Anime](https://titantoons.com/collections/anime): Shop premium anime figures and collectibles from One Piece, Jujutsu Kaisen, Dragon Ball, and Attack on Titan — authentic pieces from Bandai and Good Smile.
-  Updated: 2026-12-17T12:17:15Z
+  Updated: 2026-12-25T12:18:59Z
   Total Products: 212
 - [Marvel](https://titantoons.com/collections/marvel): Unlock premium Marvel Legends action figures featuring iconic heroes and villains. Find must-have collectibles to elevate your Marvel collection. Shop today!
-  Updated: 2026-12-17T12:17:15Z
+  Updated: 2026-12-25T12:18:59Z
   Total Products: 30
 - [DC](https://titantoons.com/collections/dc): Shop DC Multiverse figures and collectibles at Titan Toons. Discover Batman, Joker, Catwoman, Green Arrow, and more premium DC action figures.
-  Updated: 2026-12-16T19:57:10Z
+  Updated: 2026-12-24T12:28:12Z
   Total Products: 39
 - [One piece](https://titantoons.com/collections/one-piece): Get premium One Piece action figures, plush, and model kits featuring Luffy, Kaido, Chopper, and more. Discover authentic Bandai Spirits collectibles.
-  Updated: 2026-12-17T12:17:15Z
+  Updated: 2026-12-21T12:22:23Z
   Total Products: 62
 - [Solo Leveling](https://titantoons.com/collections/solo-leveling): Unleash your collection with premium Solo Leveling figures featuring Sung Jinwoo, Igris, Beru, and iconic Shadow Monarch collectibles. Shop now!
-  Updated: 2026-12-16T19:57:10Z
+  Updated: 2026-12-20T12:21:36Z
   Total Products: 8
 - [Attack on titan](https://titantoons.com/collections/attack-on-titan): Buy Attack on Titan action figures featuring Eren, Levi, Mikasa, and more. Explore authentic Nendoroids and premium Good Smile Company collectibles.
-  Updated: 2026-12-16T19:57:10Z
+  Updated: 2026-12-25T12:18:59Z
   Total Products: 29
 - [Chainsaw Man](https://titantoons.com/collections/chainsaw-man): Elevate your collection with premium Chainsaw Man figures featuring Denji, Power, Makima, and more. Discover iconic anime collectibles. Shop now!
-  Updated: 2026-12-16T19:57:10Z
+  Updated: 2026-12-25T12:18:59Z
   Total Products: 27
 - [Demon Slayer](https://titantoons.com/collections/demon-slayer): Level up your anime collection with premium Demon Slayer figures, plush, and props. Collect Tanjiro, Shinobu, Kokushibo, and more. Explore the collection!
-  Updated: 2026-12-16T19:57:10Z
+  Updated: 2026-12-25T12:18:59Z
   Total Products: 23
 - [Dragon Ball](https://titantoons.com/collections/dragon-ball): Unleash your collection with premium Dragon Ball figures and statues featuring Goku, Vegeta, Gohan, and more. Discover iconic collectibles today!
-  Updated: 2026-12-16T19:57:11Z
+  Updated: 2026-12-20T12:21:36Z
   Total Products: 26
 - [Jujutsu kaisen](https://titantoons.com/collections/jujutsu-kaisen): Explore Jujutsu Kaisen figures and statues featuring Gojo, Sukuna, Itadori, and more. Shop authentic Bandai S.H.Figuarts and SEGA collectibles today!
-  Updated: 2026-12-16T19:57:11Z
+  Updated: 2026-12-22T12:25:59Z
   Total Products: 37
 - [Bluey](https://titantoons.com/collections/bluey): Discover official Bluey plush toys featuring beloved characters like Bluey, Bingo, and Chattermax. Find irresistible, soft, huggable favorites. Shop today!
-  Updated: 2026-12-16T19:57:11Z
+  Updated: 2026-12-21T12:22:23Z
   Total Products: 6
 - [Pokemon](https://titantoons.com/collections/pokemon): Purchase Pokémon plush toys featuring Pikachu, Gengar, Eevee, and more. Discover soft, huggable Pokémon collectibles for fans of all ages. Shop now!
-  Updated: 2026-12-17T12:17:15Z
+  Updated: 2026-12-25T18:15:09Z
   Total Products: 32
 - [Disney](https://titantoons.com/collections/disney): Find your next favorite Disney plush toys featuring iconic characters. Shop authentic, adorable, high-quality collectibles for fans of all ages!
-  Updated: 2026-12-16T19:57:11Z
+  Updated: 2026-12-24T12:28:12Z
   Total Products: 20
 - [PAW Patrol](https://titantoons.com/collections/paw-patrol): Shop official PAW Patrol plush toys featuring lovable rescue pups. Bring home cuddly, adorable, must-have collectibles for your little hero. Get it today!
   Updated: 2026-12-16T19:57:11Z
   Total Products: 14
 - [My Little Pony](https://titantoons.com/collections/my-little-pony): Discover adorable My Little Pony plush toys and huggable collectibles. Shop beloved characters and bring magical, colorful fun to your collection today!
-  Updated: 2026-12-16T19:57:11Z
+  Updated: 2026-12-23T12:25:12Z
   Total Products: 7
 
 ## Blogs
