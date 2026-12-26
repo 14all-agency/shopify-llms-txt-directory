@@ -6,12 +6,12 @@
 - Timezone: Asia/Kolkata
 - Created At: 2026-09-02T17:03:29Z
 - Contact Email: info@perfectpricee.in
-- Updated At: 2026-12-18T01:08:55.402Z
+- Updated At: 2026-12-26T01:07:36.519Z
 
 ## Products
 
 - [Bamboo Sushi Rolling Mat for Homemade Sushi](https://perfectpricee.in/products/perfect-pricee-bamboo-sushi-mat-onigiri-rice-roller-rolling-maker-tool): Make homemade sushi rolls with this reusable bamboo sushi rolling mat. Its flexible bamboo construction helps you roll rice, nori, vegetables and other sushi fillings into neat rolls. Reusable bamboo sushi rolling mat Flexible design for easy rolling Suitable for homemade sushi and rice rolls Compact and easy to store Hand washing recommended
-  Updated: 2026-12-16T19:29:50Z
+  Updated: 2026-12-24T00:53:34Z
   Vendor: Perfect Pricee
   Product Type: 
   Availability: Available
@@ -130,7 +130,7 @@
   Image: https://cdn.shopify.com/s/files/1/0652/2322/9537/files/61J6JEQQ-bL_d85624c1-7ec4-4fb0-889d-fc01868ce096.jpg?v=1788379706
   Price: ₹225.00 INR
 - [Baking & Cooking Tool, for Cake Pastry Cupcake Decoration, Home and Kitchen (Poly, 50)](https://perfectpricee.in/products/perfect-pricee-baking-cooking-tool-for-cake-pastry-cupcake-decoration-home-and-kitchen-poly-50): Brand: Perfect PriceeColor: WhiteFeatures: Clear poly material disposable bags Set of 100 stretch-resistant icing bags. Durable, use for hygiene purpose Professional and Chef preference model number: Pipingbag_EV_02Part Number: Pipingbag_EV_02Details: This pack of 100 sturdy icing bags allows you to conveniently decorate your beautiful baked creations. Can be used with or without nozzle. Simply cut the end of the bag to its desired size. No mess of cleaning.EAN: 0761591141946Package Dimensions: 5.5 x 5.1 x 0.5 inches
-  Updated: 2026-12-16T19:29:55Z
+  Updated: 2026-12-24T00:53:36Z
   Vendor: Perfect Pricee
   Product Type: 
   Availability: Available
@@ -228,7 +228,7 @@
   Image: https://cdn.shopify.com/s/files/1/0652/2322/9537/files/31g2-DmPqDS.jpg?v=1788381120
   Price: ₹189.00 INR
 - [Unicorn Multi Compartment Dual Slot Lunch Bag Double Insulated Tiffin Lunch Bag with Multi Zipper Pockets for School](https://perfectpricee.in/products/ji-and-ja®-multi-compartment-dual-slot-lunch-bag-double-insulated-tiffin-lunch-bag-with-multi-zipper-pockets-for-school-unicorn): Brand: Ji and JaColor: Unicorn Baby PinkFeatures: Use these as carry bags for lunch, lunch box for boys, lunch bag for men, tiffin bags for office, tiffin cover, school lunch bags for girls, jute lunch bag for kids to school, picnic bag, tiffin for school, useful gifts for men, etc. Measuring 10 x 6 x 10 inch in size with easy to carry handles & zip closure, these lunch bags for office have ample storage for your tiffin box & comes with an extra compartment pocket. This lunch box bag for kids & adults can store your meal, fruit, food container, steel bottle, snacks, etc. These lunch tote bag are  to be free of BPA, phthalates & heavy metals. Comes in cool stylish colors with an inner waterproof lining. The design of this lunch bag is simple, and the cute pattern makes this insulated lunch bag more fashionable. It is not only a lunch storage bag, but also a stylish and cute decoration. model number: 2 DIVIDER LUNCH BAG_PTPart Number: 2 DIVIDER LUNCH BAG_PTDetails: These double deck sections could separate cold or warm food. Top Compartment is for fruits, chips, snacks, drinks, bottom Rectangle Compartment could give storage space you need to hold your favorite meals,delies and lunch treat, you could fill the roomy compartments with your lunch boxes, sandwich, food containers, condiments, fruit salad bowls, other office lunch box. The School Lunch Bag is designed for Children,t doesn’t need too large, doesn’t want too heavy, But can meet children's nutritional needs. So we create this small dual compartments lunch bag for kids to seperate warm and cold foods.Package Dimensions: 12.7 x 8.7 x 4.0 inches
-  Updated: 2026-12-16T19:29:59Z
+  Updated: 2026-12-24T00:53:38Z
   Vendor: Ji and Ja
   Product Type: 
   Availability: Available
@@ -263,7 +263,7 @@
   Image: https://cdn.shopify.com/s/files/1/0652/2322/9537/files/41ykUab4hxL.jpg?v=1788381287
   Price: ₹169.00 INR
 - [6-Inch Stainless Steel Cake Icing Spatula](https://perfectpricee.in/products/grizzly-6-angular-professional-steel-cake-palette-knife-icing-spatula-variety-set-cake-decorating-tools): Spread and smooth frosting with this stainless steel cake icing spatula. Its angled palette-knife design helps with cake decorating and moving delicate pastries. Stainless steel cake palette knife Approx. 6-inch angled design Suitable for spreading and smoothing icing Useful for cakes, pies and pastries Compact cake decorating tool
-  Updated: 2026-12-16T19:30:01Z
+  Updated: 2026-12-23T13:25:53Z
   Vendor: Perfect Pricee
   Product Type: 
   Availability: Available
@@ -396,7 +396,7 @@
   Image: https://cdn.shopify.com/s/files/1/0652/2322/9537/files/41XA6hNtTvL.jpg?v=1788382261
   Price: ₹225.00 INR
 - [Triangle Silicone Standing Pencil Case & Desk Organizer](https://perfectpricee.in/products/perfect-pricee-triangle-stand-up-pencil-case-silicone-desk-pen-organizer-large-capacity-zipper-stationery-pouch-portable-school-office-supply-bag-multicolor): Keep stationery organized with this foldable triangle pencil case. Its stand-up design keeps pens and pencils upright and accessible on a desk, while the zipper helps keep contents secure. Triangle stand-up design Silicone construction Zipper closure Suitable for pens, pencils, markers and small stationery Can also be used as a compact organizer
-  Updated: 2026-12-16T19:30:07Z
+  Updated: 2026-12-24T00:53:38Z
   Vendor: Perfect Pricee
   Product Type: 
   Availability: Available
@@ -459,7 +459,7 @@
   Image: https://cdn.shopify.com/s/files/1/0652/2322/9537/files/31gWMfO6xnS.jpg?v=1788421152
   Price: ₹199.00 INR
 - [4-Inch 350W Mini Non-Stick Waffle Maker](https://perfectpricee.in/products/kunya-mini-waffle-maker-4-inch-350-watts-stainless-steel-non-stick-electric-iron-machine-for-individual-belgian-waffles-pan-cakes-paninis-other-snacks): Make individual waffles and quick snacks with this compact 4-inch waffle maker. The 350W appliance has non-stick cooking surfaces and a space-saving design. 4-inch cooking surface 350W power Non-stick cooking surfaces Compact design for small kitchens and easy storage Suitable for waffles and other snack recipes
-  Updated: 2026-12-16T19:30:09Z
+  Updated: 2026-12-24T00:53:39Z
   Vendor: Perfect Pricee
   Product Type: 
   Availability: Available
@@ -508,7 +508,7 @@
   Image: https://cdn.shopify.com/s/files/1/0652/2322/9537/files/81NOXwROz_L_e97fb6c4-2bfe-44bd-a027-2dc43c771035.jpg?v=1788381235
   Price: ₹225.00 INR
 - [Unicorn Double-Insulated Lunch Bag with Multiple Pockets](https://perfectpricee.in/products/ji-and-ja-multi-compartment-dual-slot-lunch-bag-double-insulated-tiffin-lunch-bag-with-multi-zipper-pockets-for-school-unicorn): Carry meals and snacks in this unicorn-themed double-compartment insulated lunch bag. The compact design includes multiple storage areas and a waterproof inner lining. Unicorn Baby Pink design Double compartments Approx. 10 × 6 × 10 inches Extra compartment pocket Easy-carry handles and zip closure Waterproof inner lining
-  Updated: 2026-12-16T19:30:11Z
+  Updated: 2026-12-24T00:53:38Z
   Vendor: Ji and Ja
   Product Type: Kids Essential
   Availability: Available
@@ -571,7 +571,7 @@
   Image: https://cdn.shopify.com/s/files/1/0652/2322/9537/files/616ht7WD-QL.jpg?v=1788379927
   Price: ₹235.00 INR
 - [Dinosaur Double-Insulated Tiffin Lunch Bag with Multiple Pockets](https://perfectpricee.in/products/ji-and-ja-multi-compartment-dual-slot-lunch-bag-double-insulated-tiffin-lunch-bag-with-multi-zipper-pockets-for-school-dinosaur-multi): Carry meals, snacks and drinks in this dinosaur-themed double-compartment insulated lunch bag. Multiple sections provide space for food containers and everyday lunch essentials. Dinosaur Multi design Double compartments Approx. 10 × 6 × 10 inches Extra compartment pocket Handles and zip closure Waterproof inner lining
-  Updated: 2026-12-16T19:30:14Z
+  Updated: 2026-12-24T00:53:37Z
   Vendor: Ji and Ja
   Product Type: Kids Essential
   Availability: Available
@@ -662,7 +662,7 @@
   Image: https://cdn.shopify.com/s/files/1/0652/2322/9537/files/31gWMfO6xnS.jpg?v=1788421152
   Price: ₹199.00 INR
 - [10-Inch Stainless Steel Cake Icing Spatula](https://perfectpricee.in/products/10-inch-straight-professional-steel-cake-palette-knife-icing-spatula-variety-set-cake-decorating-tools): Spread frosting, cream and icing smoothly with this 10-inch straight cake palette knife. Its steel blade is designed for cake decorating and lifting delicate baked goods. 10-inch size Steel construction Straight palette knife design Suitable for frosting, icing, cream and cake decorating Useful for lifting pastries and delicate baked goods
-  Updated: 2026-12-16T19:30:18Z
+  Updated: 2026-12-24T00:53:39Z
   Vendor: Perfect Pricee
   Product Type: 
   Availability: Available
@@ -1658,7 +1658,7 @@
   Image: https://cdn.shopify.com/s/files/1/0652/2322/9537/files/618LQMDbJzL.jpg?v=1790155368
   Price: ₹399.00 INR
 - [Ji and Ja Peace O Cake - Sensory Squeeze Toy - Colors May Vary](https://perfectpricee.in/products/schylling-needoh-peace-o-cake-sensory-squeeze-toy-colors-may-vary): Brand: Ji and Ja Color: Multicolor Features: Playful sweet creations that are fun to squeeze! Peace o’ Cake is layers of sensory squeezable fun wrapped in squishy soft frosting A totally groovy tactile experience Color may vary Release Date: 19-02-2025 model number: POCND Part Number: POCND Details: Nee Doh, the groovy glob of stress ball fun, will help you mellow out. Squeeze it, pull it, smush it. massage it it’s the perfect escape. Feeling stressed? Then you knead Nee Doh. Give it a squeeze and it’ll soothe your soul, calm your nerves and bring calmness to your world. Pick just the right design for you. It’s available in a variety of styles and many bold colors. The line of Nee Doh products are brought to you exclusively by Ji and Ja Toys, the award-winning, world leader in traditional toys and classic fun. For almost 50 years we’ve been reimagining classic toys and gifts to create lasting memories. Everything we do is inspired by the toys that marked our childhoods. We’re dedicated to creating engaging products that will inspire joy and delight in future generations. Timeless. Classic. Fun EAN: 0019649506255 Package Dimensions: 4.6 x 2.7 x 2.7 inches
-  Updated: 2026-12-16T19:31:06Z
+  Updated: 2026-12-24T00:53:40Z
   Vendor: Ji and Ja
   Product Type: Kids Essential
   Availability: Available
