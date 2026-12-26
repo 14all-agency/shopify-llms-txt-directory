@@ -6,7 +6,7 @@
 - Timezone: America/New_York
 - Created At: 2026-10-17T18:46:48Z
 - Contact Email: cjemunsta84@gmail.com
-- Updated At: 2026-12-19T00:47:45.502Z
+- Updated At: 2026-12-26T00:49:46.953Z
 
 ## Products
 
@@ -2806,6 +2806,15 @@
   - [Unlocking Financial Freedom: How Digital Products Can Help You Earn Money from Home](https://lotzafstuff.myshopify.com/blogs/news/unlocking-financial-freedom-how-digital-products-can-help-you-earn-money-from-home): Unlocking Financial Freedom: How Digital Products Can Help You Earn Money from Home
     Updated: 2026-12-16T19:00:35Z
     Author: Volvobeatzz
+  - [Navigating the Digital Product Landscape for Money Online and Financial Freedom](https://lotzafstuff.myshopify.com/blogs/news/navigating-the-digital-product-landscape-for-money-online-and-financial-freedom): Navigating the Digital Product Landscape for Money Online and Financial Freedom
+    Updated: 2026-12-19T19:00:17Z
+    Author: Volvobeatzz
+  - [The Smart Money Guide to Earning Money from Home with Digital Products](https://lotzafstuff.myshopify.com/blogs/news/the-smart-money-guide-to-earning-money-from-home-with-digital-products): The Smart Money Guide to Earning Money from Home with Digital Products
+    Updated: 2026-12-21T19:00:23Z
+    Author: Volvobeatzz
+  - [Common Mistakes to Avoid for Financial Freedom With Money from Home Digital Strategies](https://lotzafstuff.myshopify.com/blogs/news/common-mistakes-to-avoid-for-financial-freedom-with-money-from-home-digital-strategies): Common Mistakes to Avoid for Financial Freedom With Money from Home Digital Strategies
+    Updated: 2026-12-23T19:00:30Z
+    Author: Volvobeatzz
 
 ## Store Pages
 
@@ -2817,15 +2826,15 @@
 ## Policies
 
 - [Privacy Policy](https://lotzafstuff.myshopify.com/policies/privacy-policy)
-  Updated: 2026-12-15T06:35:47Z
+  Updated: 2026-12-24T19:42:01Z
 - [Shipping Policy](https://lotzafstuff.myshopify.com/policies/shipping-policy)
-  Updated: 2026-10-23T20:50:54Z
+  Updated: 2026-12-24T19:43:02Z
 - [Refund Policy](https://lotzafstuff.myshopify.com/policies/refund-policy)
-  Updated: 2026-11-23T01:27:44Z
+  Updated: 2026-12-24T19:43:02Z
 - [Terms of Service](https://lotzafstuff.myshopify.com/policies/terms-of-service)
-  Updated: 2026-10-18T00:08:34Z
+  Updated: 2026-12-24T19:43:03Z
 - [Contact Information](https://lotzafstuff.myshopify.com/policies/contact-information)
-  Updated: 2026-10-18T00:08:56Z
+  Updated: 2026-12-24T19:43:01Z
 
 ## Optional
 
