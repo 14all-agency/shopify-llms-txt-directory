@@ -6,7 +6,7 @@
 - Timezone: Asia/Riyadh
 - Created At: 2024-06-20T07:38:15Z
 - Contact Email: sales@kookiwannabe.com
-- Updated At: 2026-12-18T00:49:25.991Z
+- Updated At: 2026-12-26T00:46:19.586Z
 
 ## Products
 
@@ -47,7 +47,7 @@
     Availability: Not Available
     Price: SAR 129.00 SAR
 - [Illuminated ApparelIAGDT-BLG Glow In The Dark Tshirt - Blue/Green](https://kookiwannabe.com/products/glow-in-the-dark-tshirt-blue-green): Design last up to 5 minutes before fading away Machine washable Draw using the included glow torch Made in UK
-  Updated: 2026-10-19T07:33:35Z
+  Updated: 2026-12-22T12:18:52Z
   Vendor: Illuminated Apparel
   Product Type: T-Shirts
   Availability: Available
@@ -408,7 +408,7 @@ The complete chef outfit is here"
     Availability: Available
     Price: SAR 139.00 SAR
 - [641041 Rubies Cinderella Costume](https://kookiwannabe.com/products/cinderella-costume): Shine like a princess with this stylish Cinderella costume, made of high quality fabric, ideal for celebrations.
-  Updated: 2026-10-19T07:35:26Z
+  Updated: 2026-12-23T14:25:59Z
   Vendor: Rubies
   Product Type: Costumes
   Availability: Available
@@ -423,7 +423,7 @@ The complete chef outfit is here"
     Availability: Available
     Price: SAR 189.00 SAR
 - [888389 Rubies Sleeping Beauty Costume](https://kookiwannabe.com/products/sleeping-beauty-costume): Your daughter will look very elegant and stylish at Halloween party with this beautiful costume
-  Updated: 2026-10-19T07:34:05Z
+  Updated: 2026-12-24T01:33:52Z
   Vendor: Rubies
   Product Type: Costumes
   Availability: Available
@@ -438,7 +438,7 @@ The complete chef outfit is here"
     Availability: Available
     Price: SAR 169.00 SAR
 - [620541 Rubies Snow White Costume](https://kookiwannabe.com/products/snow-white-costume): Try this gorgeous costume design for your little snow white, made of high quality fabrics, ideal for celebrations, especially Halloween
-  Updated: 2026-10-19T07:34:16Z
+  Updated: 2026-12-23T06:13:02Z
   Vendor: Rubies
   Product Type: Costumes
   Availability: Available
@@ -454,7 +454,7 @@ The complete chef outfit is here"
     Price: SAR 129.00 SAR
 - [620975 Rubies Elsa Costume](https://kookiwannabe.com/products/elsa-costume): "It's finally Halloween!
 Let your little girl shine like the stars with this amazing blue Elsa costume"
-  Updated: 2026-10-19T07:33:12Z
+  Updated: 2026-12-23T14:26:02Z
   Vendor: Rubies
   Product Type: Costumes
   Availability: Available
@@ -469,7 +469,7 @@ Let your little girl shine like the stars with this amazing blue Elsa costume"
     Availability: Available
     Price: SAR 129.00 SAR
 - [620977 Rubies Anna Costume](https://kookiwannabe.com/products/anna-costume): An amazing costume, made of high quality fabric and bright colors, your little girl will shine like Anna!
-  Updated: 2026-10-19T07:34:20Z
+  Updated: 2026-12-23T14:26:04Z
   Vendor: Rubies
   Product Type: Costumes
   Availability: Available
@@ -485,7 +485,7 @@ Let your little girl shine like the stars with this amazing blue Elsa costume"
     Price: SAR 129.00 SAR
 - [641040 Rubies Rapunzel Costume](https://kookiwannabe.com/products/rapunzel-costume): "No body will know that she is your daughter!
 With this amazing and shiny Halloween costume"
-  Updated: 2026-10-19T07:33:41Z
+  Updated: 2026-12-24T01:33:53Z
   Vendor: Rubies
   Product Type: Costumes
   Availability: Available
@@ -501,7 +501,7 @@ With this amazing and shiny Halloween costume"
     Price: SAR 189.00 SAR
 - [641038 Rubies Deluxe Sofia Costume](https://kookiwannabe.com/products/deluxe-sofia-costume): "Deluxe Sofia costume will be a perfect choice for the Halloween party!
 Made of high quality fabric and fresh colors"
-  Updated: 2026-10-19T07:33:41Z
+  Updated: 2026-12-23T06:13:07Z
   Vendor: Rubies
   Product Type: Costumes
   Availability: Available
@@ -517,7 +517,7 @@ Made of high quality fabric and fresh colors"
     Price: SAR 189.00 SAR
 - [630646 Rubies Deluxe Alice In Wonderland Costume](https://kookiwannabe.com/products/deluxe-alice-in-wonderland-costume): "Your little girl will look like Alice in wonderland with this Halloween costume!
 High quality fabric."
-  Updated: 2026-10-19T07:33:28Z
+  Updated: 2026-12-23T06:13:14Z
   Vendor: Rubies
   Product Type: Costumes
   Availability: Available
@@ -841,58 +841,58 @@ Available in many sizes"
 ## Collections
 
 - [Swimwear](https://kookiwannabe.com/collections/swimwear): Get ready for sunny days with vibrant swimwear designed for beach adventures and poolside fun—keeping kids comfortable and ready to make a splash!
-  Updated: 2026-12-17T12:14:34Z
+  Updated: 2026-12-25T12:16:54Z
   Total Products: 605
 - [Kids Clothing](https://kookiwannabe.com/collections/clothing): Dress them in joy! Our Kids Clothing Collection blends playful styles, vibrant colors, and cozy comfort for every adventure. From twirls to tumbles, these outfits spark imagination and endless fun—because childhood is all about playing and exploring!
-  Updated: 2026-12-17T12:14:34Z
+  Updated: 2026-12-25T12:16:54Z
   Total Products: 1516
 - [Boys Clothing](https://kookiwannabe.com/collections/boys-clothing): Our Boys Clothing Collection combines cool style, durable fabrics, and everyday comfort. Designed for active days and endless adventures, these outfits let boys move freely, from outdoor play to indoor fun—because growing up should be full of excitement!
-  Updated: 2026-12-17T12:14:34Z
+  Updated: 2026-12-25T12:16:54Z
   Total Products: 564
 - [Girls Clothing](https://kookiwannabe.com/collections/girls-clothing): Our Girls Clothing Collection is all about vibrant style, playful details, and all-day comfort. Whether twirling, exploring, or simply being themselves, these outfits are designed for every moment—because girlhood should be full of joy and self-expression!
-  Updated: 2026-12-17T12:14:34Z
+  Updated: 2026-12-25T12:16:54Z
   Total Products: 925
 - [Boys Tops](https://kookiwannabe.com/collections/boys-tops)
-  Updated: 2026-12-08T12:17:54Z
+  Updated: 2026-12-25T12:16:54Z
   Total Products: 263
 - [Boys Bottoms](https://kookiwannabe.com/collections/boys-bottoms)
-  Updated: 2026-12-08T12:17:54Z
+  Updated: 2026-12-25T12:16:54Z
   Total Products: 87
 - [Boys Costumes](https://kookiwannabe.com/collections/boys-costumes)
   Updated: 2026-08-29T00:24:21Z
   Total Products: 12
 - [Boys Swimwear](https://kookiwannabe.com/collections/boys-swimwear-beach-accessories)
-  Updated: 2026-12-10T12:17:45Z
+  Updated: 2026-12-24T12:25:25Z
   Total Products: 257
 - [Boys Clothing On ](https://kookiwannabe.com/collections/boys-clothing-on-)
-  Updated: 2026-12-09T16:51:38Z
-  Total Products: 213
+  Updated: 2026-12-25T12:16:54Z
+  Total Products: 210
 - [Kids Toys](https://kookiwannabe.com/collections/kids-toys): Let the fun begin! Our Kids Toys Collection is packed with joy, curiosity, and creativity. From cuddly companions to brain-boosting games, these toys spark endless imagination and adventure—making playtime a world of wonder for every little explorer!
-  Updated: 2026-12-17T18:31:42Z
-  Total Products: 1985
+  Updated: 2026-12-25T12:37:08Z
+  Total Products: 1993
 - [Girls Tops](https://kookiwannabe.com/collections/girls-tops)
-  Updated: 2026-12-17T12:14:34Z
+  Updated: 2026-12-25T12:16:54Z
   Total Products: 175
 - [Girls Bottoms](https://kookiwannabe.com/collections/girls-bottoms)
-  Updated: 2026-12-05T12:21:44Z
+  Updated: 2026-12-25T12:16:54Z
   Total Products: 69
 - [Girls Costumes](https://kookiwannabe.com/collections/girls-costumes)
   Updated: 2026-10-16T11:17:23Z
   Total Products: 15
 - [Girls Swimwear](https://kookiwannabe.com/collections/girls-swimwear-beach-accessories)
-  Updated: 2026-12-17T12:14:34Z
+  Updated: 2026-12-25T12:16:54Z
   Total Products: 362
 - [Girls Bags & Wallets](https://kookiwannabe.com/collections/girls-bags-accessories)
-  Updated: 2026-12-15T12:18:14Z
+  Updated: 2026-12-20T12:17:22Z
   Total Products: 270
 - [Girls Clothing On ](https://kookiwannabe.com/collections/girls-clothing-on-)
-  Updated: 2026-12-17T12:14:34Z
-  Total Products: 247
+  Updated: 2026-12-25T12:16:54Z
+  Total Products: 245
 - [Party Supplies](https://kookiwannabe.com/collections/party-supplies): Make every celebration unforgettable! Our Party Supplies Collection brings the magic with vibrant balloons, playful candles, and colorful cutlery. From birthdays to special moments, these fun essentials add joy and sparkle to every party!
-  Updated: 2026-12-17T12:14:34Z
+  Updated: 2026-12-25T12:16:54Z
   Total Products: 1299
 - [Balloons](https://kookiwannabe.com/collections/balloons): Celebrate life's happy moments with our balloon collection! From welcoming a new baby to graduation day, love notes, birthdays, and spooky Halloween fun, we've got party balloons for every occasion. Bright, bouncy, and loved by kids and grown-ups alike.
-  Updated: 2026-12-17T12:14:34Z
+  Updated: 2026-12-25T12:16:54Z
   Total Products: 1155
 - [Birthday Candles](https://kookiwannabe.com/collections/birthday-candles)
   Updated: 2026-10-14T11:32:54Z
@@ -901,16 +901,16 @@ Available in many sizes"
   Updated: 2026-12-16T10:15:56Z
   Total Products: 29
 - [The  Edit](https://kookiwannabe.com/collections/the--edit): Enjoy special savings on selected kids’ clothing, toys, school essentials, swimwear, and more from your favorite brands, including Molo, Tartine et Chocolat, and Marie Raxevsky. Shop your little ones’ favorites for less!
-  Updated: 2026-12-17T12:14:34Z
-  Total Products: 807
+  Updated: 2026-12-25T12:37:47Z
+  Total Products: 799
 - [Boys Bags & Wallets](https://kookiwannabe.com/collections/boys-bags-wallets)
-  Updated: 2026-12-12T12:25:24Z
+  Updated: 2026-12-22T12:21:28Z
   Total Products: 205
 - [Boys Footwear](https://kookiwannabe.com/collections/boys-footwear)
   Updated: 2026-11-29T12:19:49Z
   Total Products: 24
 - [Boys Sleepwear](https://kookiwannabe.com/collections/boys-sleepwear)
-  Updated: 2026-12-16T12:15:45Z
+  Updated: 2026-12-23T12:24:26Z
   Total Products: 87
 - [Boys Underwear](https://kookiwannabe.com/collections/boys-underwear)
   Updated: 2026-10-29T11:22:32Z
@@ -919,7 +919,7 @@ Available in many sizes"
   Updated: 2026-11-26T12:18:34Z
   Total Products: 26
 - [Girls Sleepwear](https://kookiwannabe.com/collections/girls-sleepwear)
-  Updated: 2026-12-17T12:14:34Z
+  Updated: 2026-12-24T12:25:25Z
   Total Products: 108
 - [Girls Underwear](https://kookiwannabe.com/collections/girls-underwear)
   Updated: 2026-12-17T12:14:33Z
@@ -931,16 +931,16 @@ Available in many sizes"
   Updated: 2026-11-27T12:18:46Z
   Total Products: 99
 - [Clothing Accessories](https://kookiwannabe.com/collections/clothing-accessories): Complete their looks with playful flair! Our Clothing Accessories Collection has all the finishing touches—from trendy bags and wallets to fun hair accessories and cool sunglasses. These pieces add personality and style to every outfit, letting kids shine their brightest!
-  Updated: 2026-12-16T12:15:45Z
+  Updated: 2026-12-24T12:25:25Z
   Total Products: 706
 - [Sports Accessories](https://kookiwannabe.com/collections/sports-accessories)
   Updated: 2026-08-29T00:24:21Z
   Total Products: 13
 - [Jewelry & Watches](https://kookiwannabe.com/collections/jewelry): A little sparkle goes a long way! Our Jewelry & Watches Collection is filled with charming pieces that let kids express their unique style. From cute bracelets to colorful watches, these accessories bring a touch of magic to every day.
-  Updated: 2026-12-16T12:15:45Z
+  Updated: 2026-12-24T12:25:25Z
   Total Products: 152
 - [Yporque](https://kookiwannabe.com/collections/yporque)
-  Updated: 2026-12-02T12:23:24Z
+  Updated: 2026-12-24T12:25:25Z
   Total Products: 237
 - [Bonnie Mob](https://kookiwannabe.com/collections/bonnie-mob)
   Updated: 2026-12-09T16:51:38Z
@@ -949,16 +949,16 @@ Available in many sizes"
   Updated: 2026-11-29T12:19:49Z
   Total Products: 49
 - [Kids Bags & Wallets](https://kookiwannabe.com/collections/bags-wallets): Let them carry it in style! Our Bags & Wallets Collection offers practical and playful options for every outing. Whether it’s a cute backpack for school or a colorful wallet for little treasures, these accessories combine fun designs with everyday functions.
-  Updated: 2026-12-15T12:18:14Z
+  Updated: 2026-12-22T12:21:28Z
   Total Products: 413
 - [Molo Kidswear](https://kookiwannabe.com/collections/molo): Shop Molo kidswear: bold Scandinavian prints, GOTS-organic cotton, built to last. Free delivery over SAR 100 — 3 hours in Jeddah, 2–3 days across KSA.
-  Updated: 2026-12-17T12:14:34Z
+  Updated: 2026-12-25T12:16:54Z
   Total Products: 623
 - [Illuminated Apparel](https://kookiwannabe.com/collections/illuminated-apparel)
-  Updated: 2026-11-21T12:16:41Z
+  Updated: 2026-12-23T12:24:26Z
   Total Products: 12
 - [Selfie Clothing](https://kookiwannabe.com/collections/selfie-clothing)
-  Updated: 2026-12-15T12:18:14Z
+  Updated: 2026-12-24T12:25:25Z
   Total Products: 35
 - [Wouf](https://kookiwannabe.com/collections/wouf)
   Updated: 2026-07-27T20:18:58Z
@@ -1018,7 +1018,7 @@ Available in many sizes"
   Updated: 2026-08-29T00:24:21Z
   Total Products: 24
 - [Mia](https://kookiwannabe.com/collections/mia)
-  Updated: 2026-12-14T12:17:46Z
+  Updated: 2026-12-24T12:25:25Z
   Total Products: 39
 - [Barbie](https://kookiwannabe.com/collections/barbie)
   Updated: 2026-12-17T12:14:34Z
@@ -1042,34 +1042,34 @@ Available in many sizes"
   Updated: 2026-08-29T00:24:23Z
   Total Products: 43
 - [Ooly](https://kookiwannabe.com/collections/ooly)
-  Updated: 2026-12-17T12:14:34Z
+  Updated: 2026-12-23T12:24:25Z
   Total Products: 114
 - [Little sleepies](https://kookiwannabe.com/collections/little-sleepies)
   Updated: 2026-12-06T12:19:45Z
   Total Products: 64
 - [Carnival](https://kookiwannabe.com/collections/carnival)
-  Updated: 2026-12-15T12:18:14Z
+  Updated: 2026-12-25T12:16:54Z
   Total Products: 153
 - [Play&Go](https://kookiwannabe.com/collections/playgo)
   Updated: 2026-10-21T17:04:43Z
   Total Products: 17
 - [MOB](https://kookiwannabe.com/collections/mob)
-  Updated: 2026-11-20T21:45:55Z
+  Updated: 2026-12-25T12:36:23Z
   Total Products: 29
 - [LOL](https://kookiwannabe.com/collections/lol)
   Updated: 2026-06-21T22:04:04Z
   Total Products: 7
 - [Qualatex](https://kookiwannabe.com/collections/qualatex)
-  Updated: 2026-12-10T12:17:45Z
+  Updated: 2026-12-25T12:16:54Z
   Total Products: 191
 - [Anagram](https://kookiwannabe.com/collections/anagram)
-  Updated: 2026-12-17T12:14:34Z
+  Updated: 2026-12-24T12:25:25Z
   Total Products: 663
 - [Super Petit](https://kookiwannabe.com/collections/super-petit)
   Updated: 2026-06-08T12:30:24Z
   Total Products: 9
 - [OMY](https://kookiwannabe.com/collections/omy)
-  Updated: 2026-12-17T12:14:34Z
+  Updated: 2026-12-23T12:24:26Z
   Total Products: 78
 - [Poppik](https://kookiwannabe.com/collections/poppik)
   Updated: 2026-06-21T22:03:58Z
@@ -1084,7 +1084,7 @@ Available in many sizes"
   Updated: 2026-10-22T10:53:02Z
   Total Products: 17
 - [Krio Color](https://kookiwannabe.com/collections/krio-color)
-  Updated: 2026-12-01T12:24:40Z
+  Updated: 2026-12-24T12:25:25Z
   Total Products: 18
 - [Moulin Roty](https://kookiwannabe.com/collections/moulin-roty)
   Updated: 2026-12-10T12:17:45Z
@@ -1108,7 +1108,7 @@ Available in many sizes"
   Updated: 2026-06-21T22:04:09Z
   Total Products: 27
 - [Marvel](https://kookiwannabe.com/collections/marvel)
-  Updated: 2026-12-06T12:19:45Z
+  Updated: 2026-12-24T12:25:25Z
   Total Products: 19
 - [Hasbro Games](https://kookiwannabe.com/collections/hasbro-games)
   Updated: 2026-12-11T12:20:27Z
@@ -1117,7 +1117,7 @@ Available in many sizes"
   Updated: 2026-06-21T22:04:13Z
   Total Products: 44
 - [Little Mashers](https://kookiwannabe.com/collections/little-mashers)
-  Updated: 2026-11-29T07:41:34Z
+  Updated: 2026-12-24T12:25:25Z
   Total Products: 8
 - [Jeune Premier](https://kookiwannabe.com/collections/jeune-premier)
   Updated: 2026-08-29T04:29:34Z
@@ -1156,7 +1156,7 @@ Available in many sizes"
   Updated: 2026-12-08T12:17:53Z
   Total Products: 9
 - [Dan & Darci](https://kookiwannabe.com/collections/dan-darci)
-  Updated: 2026-12-17T11:09:13Z
+  Updated: 2026-12-24T12:25:25Z
   Total Products: 56
 - [Mindware](https://kookiwannabe.com/collections/mindware)
   Updated: 2026-06-21T22:04:20Z
@@ -1165,8 +1165,8 @@ Available in many sizes"
   Updated: 2026-12-03T12:26:24Z
   Total Products: 145
 - [Rex London](https://kookiwannabe.com/collections/rex-london)
-  Updated: 2026-12-17T12:14:34Z
-  Total Products: 78
+  Updated: 2026-12-25T12:37:47Z
+  Total Products: 77
 - [Rainbow Loom](https://kookiwannabe.com/collections/rainbow-loom)
   Updated: 2026-06-21T22:04:19Z
   Total Products: 5
@@ -1183,10 +1183,10 @@ Available in many sizes"
   Updated: 2026-06-21T22:04:20Z
   Total Products: 2
 - [Evo](https://kookiwannabe.com/collections/evo)
-  Updated: 2026-09-29T11:16:03Z
+  Updated: 2026-12-23T12:24:26Z
   Total Products: 28
 - [3Doodler](https://kookiwannabe.com/collections/3doodler)
-  Updated: 2026-12-17T18:13:20Z
+  Updated: 2026-12-20T12:17:22Z
   Total Products: 3
 - [Nessi Byrd](https://kookiwannabe.com/collections/nessi-byrd)
   Updated: 2026-07-18T12:39:10Z
@@ -1210,10 +1210,10 @@ Available in many sizes"
   Updated: 2026-11-27T12:18:45Z
   Total Products: 10
 - [Vtech](https://kookiwannabe.com/collections/vtech)
-  Updated: 2026-12-17T11:37:01Z
+  Updated: 2026-12-18T12:19:05Z
   Total Products: 10
 - [Smart Ball](https://kookiwannabe.com/collections/smart-ball)
-  Updated: 2026-12-05T12:21:44Z
+  Updated: 2026-12-19T12:19:04Z
   Total Products: 12
 - [Lulujo](https://kookiwannabe.com/collections/lulujo)
   Updated: 2026-12-11T12:20:27Z
@@ -1222,13 +1222,13 @@ Available in many sizes"
   Updated: 2026-10-30T11:21:57Z
   Total Products: 23
 - [Trixie](https://kookiwannabe.com/collections/trixie): Let your little one’s dreams take flight with Trixie, the charming Belgian-born brand crafted for childhood’s most magical moments. From snuggly newborn must-haves and charming nursery décor to colorful mealtime gear and on-the-go essentials, every piece is thoughtfully designed with creativity, quality, and your child’s joy in mind.
-  Updated: 2026-12-17T12:14:34Z
+  Updated: 2026-12-25T12:16:54Z
   Total Products: 433
 - [Mini Cools](https://kookiwannabe.com/collections/mini-cools)
   Updated: 2026-12-16T12:15:45Z
   Total Products: 73
 - [Girls Activewear](https://kookiwannabe.com/collections/girls-activewear)
-  Updated: 2026-11-20T22:22:32Z
+  Updated: 2026-12-25T12:16:54Z
   Total Products: 23
 - [Stella Cove Swimwear](https://kookiwannabe.com/collections/stella-coves-swimwear)
   Updated: 2026-12-17T12:14:34Z
@@ -1237,43 +1237,43 @@ Available in many sizes"
   Updated: 2026-07-02T10:49:19Z
   Total Products: 48
 - [Art & Craft Toys](https://kookiwannabe.com/collections/arts-crafts)
-  Updated: 2026-12-17T18:31:42Z
-  Total Products: 399
+  Updated: 2026-12-25T12:37:08Z
+  Total Products: 401
 - [Games & Puzzles](https://kookiwannabe.com/collections/games-puzzles)
-  Updated: 2026-12-17T12:14:34Z
+  Updated: 2026-12-24T12:25:25Z
   Total Products: 244
 - [Educational Toys](https://kookiwannabe.com/collections/educational-toys)
-  Updated: 2026-12-17T18:13:20Z
-  Total Products: 233
+  Updated: 2026-12-24T12:25:25Z
+  Total Products: 235
 - [Play Sets & Construction Toys](https://kookiwannabe.com/collections/play-sets-construction-toys)
   Updated: 2026-11-20T19:14:19Z
   Total Products: 229
 - [Electronic Toys](https://kookiwannabe.com/collections/electronic-toys)
-  Updated: 2026-12-17T11:37:01Z
+  Updated: 2026-12-23T12:24:26Z
   Total Products: 98
 - [Girls Toys](https://kookiwannabe.com/collections/girls-toys)
-  Updated: 2026-12-17T18:31:42Z
-  Total Products: 1438
+  Updated: 2026-12-25T12:37:08Z
+  Total Products: 1446
 - [Boys Toys](https://kookiwannabe.com/collections/boys-toys)
-  Updated: 2026-12-17T18:13:20Z
-  Total Products: 1345
+  Updated: 2026-12-25T12:16:54Z
+  Total Products: 1350
 - [Baby Essentials](https://kookiwannabe.com/collections/baby-essentials): Our Baby Essentials Collection wraps your little one in softness, gentle fabrics, and adorable style. From cozy sleep to playful giggles, these essentials are made for every tender moment—because those first years should be filled with love and comfort!
-  Updated: 2026-12-17T12:14:34Z
+  Updated: 2026-12-25T12:16:54Z
   Total Products: 963
 - [TOYS FOR 3-4 YEARS OLD](https://kookiwannabe.com/collections/toys-for-3-4-years-old)
-  Updated: 2026-12-17T12:14:34Z
-  Total Products: 838
+  Updated: 2026-12-25T12:16:54Z
+  Total Products: 840
 - [TOYS FOR 5-8 YEARS OLD](https://kookiwannabe.com/collections/toys-for-5-8-years-old)
-  Updated: 2026-12-17T18:33:29Z
-  Total Products: 1282
+  Updated: 2026-12-25T12:37:08Z
+  Total Products: 1290
 - [TOYS FOR 9-14 YEARS OLD](https://kookiwannabe.com/collections/toys-for-9-14-years-old)
-  Updated: 2026-12-17T18:31:42Z
-  Total Products: 821
+  Updated: 2026-12-25T12:37:08Z
+  Total Products: 832
 - [Lifestyle Accessories](https://kookiwannabe.com/collections/lifestyle-accessories)
   Updated: 2026-12-17T12:14:34Z
   Total Products: 216
 - [Selfie Pyjamas](https://kookiwannabe.com/collections/selfie-pyjamas)
-  Updated: 2026-12-15T12:18:14Z
+  Updated: 2026-12-24T12:25:25Z
   Total Products: 19
 - [Harry Potter Party Supplies](https://kookiwannabe.com/collections/harry-potter-party-supplies)
   Updated: 2026-08-29T04:29:34Z
@@ -1285,7 +1285,7 @@ Available in many sizes"
   Updated: 2026-11-30T12:21:21Z
   Total Products: 16
 - [Birthday Party Supplies](https://kookiwannabe.com/collections/birthday-occasion-party-supplies)
-  Updated: 2026-12-17T12:14:34Z
+  Updated: 2026-12-24T12:25:25Z
   Total Products: 274
 - [Valentine's Balloons](https://kookiwannabe.com/collections/valentine): Get 10% off all your Valentine's balloons and arrangements! Use  code VALENTINE at checkout before this Wednesday, February 12, 2025.
   Updated: 2026-12-02T12:23:24Z
@@ -1306,19 +1306,19 @@ Available in many sizes"
   Updated: 2026-12-02T12:23:24Z
   Total Products: 91
 - [Mothers' &  Fathers' Day Party Supplies](https://kookiwannabe.com/collections/mothers-fathers-day-party-supplies)
-  Updated: 2026-11-18T12:21:50Z
+  Updated: 2026-12-24T12:25:25Z
   Total Products: 48
 - [Electronic Gadgets](https://kookiwannabe.com/collections/electronic-accessories): Explore fun and functional electronic gadgets designed to keep kids entertained and engaged, with tech that adds a playful twist to learning and playtime.
-  Updated: 2026-11-27T12:18:46Z
+  Updated: 2026-12-25T12:36:23Z
   Total Products: 65
 - [Crayola](https://kookiwannabe.com/collections/crayola)
-  Updated: 2026-12-17T12:14:34Z
-  Total Products: 87
+  Updated: 2026-12-24T12:25:25Z
+  Total Products: 88
 - [Marie Raxevsky](https://kookiwannabe.com/collections/marie-raxevsky)
-  Updated: 2026-12-17T12:14:34Z
-  Total Products: 81
+  Updated: 2026-12-24T12:25:25Z
+  Total Products: 80
 - [Costumes & Characters](https://kookiwannabe.com/collections/costumes-characters)
-  Updated: 2026-12-15T12:18:14Z
+  Updated: 2026-12-25T12:16:54Z
   Total Products: 253
 - [New Year Party Supplies](https://kookiwannabe.com/collections/new-year-party-supplies)
   Updated: 2026-09-24T11:15:22Z
@@ -1327,13 +1327,13 @@ Available in many sizes"
   Updated: 2026-12-15T12:18:14Z
   Total Products: 46
 - [School Mealtime Essentials](https://kookiwannabe.com/collections/mealtime-essentials): Discover school mealtime essentials from Trixie, A Little Lovely Company (ALLC), Sprayground, and more. Shop lunch boxes, lunch bags, water bottles, and snack boxes designed to keep every school day organised, fresh, and fun.
-  Updated: 2026-12-15T12:18:14Z
+  Updated: 2026-12-20T12:17:22Z
   Total Products: 312
 - [School Stationery](https://kookiwannabe.com/collections/school-stationery): Premium school stationery and pencil cases that keep desks sorted. Free delivery over SAR 100, within 3 hours in Jeddah, 2 to 3 days across KSA. Discover the full range.
-  Updated: 2026-12-17T12:14:34Z
+  Updated: 2026-12-23T12:24:25Z
   Total Products: 460
 - [School Bags & Backpacks](https://kookiwannabe.com/collections/school-bags-backpacks): Premium kids' school bags and backpacks with fun prints, padded straps and real support. Free delivery over SAR 100, within 3 hours in Jeddah, 2 to 3 days across KSA.
-  Updated: 2026-12-15T12:18:14Z
+  Updated: 2026-12-22T12:21:28Z
   Total Products: 286
 - [Party Tableware](https://kookiwannabe.com/collections/party-tableware)
   Updated: 2026-11-30T12:21:21Z
@@ -1342,8 +1342,8 @@ Available in many sizes"
   Updated: 2026-12-17T12:14:34Z
   Total Products: 101
 - [NEW ARRIVALS](https://kookiwannabe.com/collections/new-arrivals): Discover the latest treasures! Our New Arrivals Collection is brimming with fresh finds—from trendy outfits and playful accessories to must-have toys and school essentials. Bring home the newest styles and fun for every adventure, just in time for today’s little explorers!
-  Updated: 2026-12-17T12:14:34Z
-  Total Products: 137
+  Updated: 2026-12-25T12:16:54Z
+  Total Products: 113
 - [School Essentials on ](https://kookiwannabe.com/collections/school-essentials-on-)
   Updated: 2026-12-17T12:14:34Z
   Total Products: 335
@@ -1354,7 +1354,7 @@ Available in many sizes"
   Updated: 2026-11-25T12:17:32Z
   Total Products: 83
 - [Water Bottles](https://kookiwannabe.com/collections/water-bottles): Leakproof fun kids' water bottles that keep drinks cold all school day. Free delivery over SAR 100, within 3 hours in Jeddah, 2 to 3 days across KSA. Shop now.
-  Updated: 2026-12-15T12:18:14Z
+  Updated: 2026-12-20T12:17:22Z
   Total Products: 152
 - [Lunch Bags](https://kookiwannabe.com/collections/lunch-bags): Insulated kids' lunch bags that keep food cool in the Saudi heat. Free delivery over SAR 100, within 3 hours in Jeddah, 2 to 3 days across KSA. Shop the range.
   Updated: 2026-12-12T12:25:24Z
@@ -1363,7 +1363,7 @@ Available in many sizes"
   Updated: 2026-12-01T12:24:40Z
   Total Products: 159
 - [Arts & Crafts Stationery](https://kookiwannabe.com/collections/arts-crafts-stationery)
-  Updated: 2026-12-17T12:14:34Z
+  Updated: 2026-12-23T12:24:25Z
   Total Products: 206
 - [REX LONDON - Mealtime Essentials](https://kookiwannabe.com/collections/rex-london-lunch-boxes)
   Updated: 2026-12-09T12:20:14Z
@@ -1372,7 +1372,7 @@ Available in many sizes"
   Updated: 2026-11-09T12:21:13Z
   Total Products: 73
 - [Rex London Toys](https://kookiwannabe.com/collections/rex-london-toys)
-  Updated: 2026-12-17T12:14:34Z
+  Updated: 2026-12-25T12:37:08Z
   Total Products: 92
 - [Dock & Bay Accessories](https://kookiwannabe.com/collections/dock-bay-accessories)
   Updated: 2026-12-15T12:18:14Z
@@ -1384,31 +1384,31 @@ Available in many sizes"
   Updated: 2026-10-30T11:21:57Z
   Total Products: 14
 - [All Items](https://kookiwannabe.com/collections/all)
-  Updated: 2026-12-17T18:31:42Z
-  Total Products: 6336
+  Updated: 2026-12-25T12:37:08Z
+  Total Products: 6344
 - [Party Deco](https://kookiwannabe.com/collections/party-deco)
-  Updated: 2026-12-17T12:14:34Z
+  Updated: 2026-12-24T12:25:25Z
   Total Products: 245
 - [All Kids Toys](https://kookiwannabe.com/collections/all-kids-toys): Let the fun begin! Our Kids Toys Collection is packed with joy, curiosity, and creativity. From cuddly companions to brain-boosting games, these toys spark endless imagination and adventure—making playtime a world of wonder for every little explorer!
-  Updated: 2026-12-17T18:31:42Z
-  Total Products: 1985
+  Updated: 2026-12-25T12:37:08Z
+  Total Products: 1993
 - [All Kids Clothing](https://kookiwannabe.com/collections/all-kids-clothing): Dress them in joy! Our Kids Clothing Collection blends playful styles, vibrant colors, and cozy comfort for every adventure. From twirls to tumbles, these outfits spark imagination and endless fun—because childhood is all about playing and exploring!
-  Updated: 2026-12-17T12:14:34Z
+  Updated: 2026-12-25T12:16:54Z
   Total Products: 1516
 - [All Party Supplies](https://kookiwannabe.com/collections/all-party-supplies): Make every celebration unforgettable! Our Party Supplies Collection brings the magic with vibrant balloons, playful candles, and colorful cutlery. From birthdays to special moments, these fun essentials add joy and sparkle to every party!
-  Updated: 2026-12-17T12:14:34Z
+  Updated: 2026-12-25T12:16:54Z
   Total Products: 1299
 - [Kids School Essentials](https://kookiwannabe.com/collections/kids-school-essentials): Premium school essentials for kids: backpacks, lunch boxes, bottles and stationery from Trixie, Sprayground and more. Free delivery over SAR 100 across KSA.
-  Updated: 2026-12-17T12:14:34Z
+  Updated: 2026-12-23T12:24:25Z
   Total Products: 924
 - [All Accessories](https://kookiwannabe.com/collections/all-accessories): Add a little extra fun! Our Accessories Collection is full of playful touches that complete any look. From cute headbands to colorful scarves and playful bags, these charming pieces let kids express their style and creativity in every outfit!
-  Updated: 2026-12-17T12:14:34Z
+  Updated: 2026-12-24T12:25:25Z
   Total Products: 1701
 - [TOYS FOR 15+ YEARS OLD](https://kookiwannabe.com/collections/toys-for-15-years-old)
-  Updated: 2026-12-17T18:13:20Z
+  Updated: 2026-12-25T12:37:08Z
   Total Products: 57
 - [Kidywolf](https://kookiwannabe.com/collections/kidywolf)
-  Updated: 2026-12-17T12:14:34Z
+  Updated: 2026-12-23T12:24:26Z
   Total Products: 47
 - [Molo Accessories](https://kookiwannabe.com/collections/molo-accessories): Shop Molo accessories for kids: backpacks, hats, slides and sandals, and accessories in bold prints. Free delivery over SAR 100 — 3 hours in Jeddah, 2–3 days in KSA.
   Updated: 2026-12-05T12:21:44Z
@@ -1423,43 +1423,43 @@ Available in many sizes"
   Updated: 2026-12-03T12:26:24Z
   Total Products: 39
 - [Trixie Accessories](https://kookiwannabe.com/collections/trixie-accessories)
-  Updated: 2026-12-12T12:25:24Z
+  Updated: 2026-12-22T12:21:28Z
   Total Products: 58
 - [Stella Cove Accessories](https://kookiwannabe.com/collections/stella-cove-accessories)
   Updated: 2026-11-20T19:59:56Z
   Total Products: 22
 - [Mia Accessories](https://kookiwannabe.com/collections/mia-accessories)
-  Updated: 2026-12-14T12:17:46Z
+  Updated: 2026-12-24T12:25:25Z
   Total Products: 33
 - [Trixie School Essentials](https://kookiwannabe.com/collections/trixie-school-essentials): Shop Trixie: soft, animal-led backpacks, lunch boxes and bottles that match. Free delivery over SAR 100, within 3 hours in Jeddah, 2 to 3 days across KSA.
-  Updated: 2026-12-13T12:19:51Z
+  Updated: 2026-12-22T12:21:28Z
   Total Products: 146
 - [Floss & Rock Toys](https://kookiwannabe.com/collections/floss-rock-toys-1)
   Updated: 2026-11-09T12:21:13Z
   Total Products: 121
 - [TOYS FOR 0-2 YEARS OLD](https://kookiwannabe.com/collections/toys-for-0-2-years-old)
-  Updated: 2026-12-17T11:55:37Z
+  Updated: 2026-12-25T12:16:54Z
   Total Products: 288
 - [Roarsome Swimwear](https://kookiwannabe.com/collections/roarsome-swimwear)
   Updated: 2026-11-20T19:38:26Z
   Total Products: 8
 - [FEATURED ITEMS](https://kookiwannabe.com/collections/featured-items)
-  Updated: 2026-12-17T11:09:13Z
-  Total Products: 8
+  Updated: 2026-12-24T12:25:25Z
+  Total Products: 10
 - [Hats & Caps](https://kookiwannabe.com/collections/hats-caps)
   Updated: 2026-12-05T12:21:44Z
   Total Products: 67
 - [Girls' Dresses](https://kookiwannabe.com/collections/girls-dresses)
-  Updated: 2026-12-17T12:14:34Z
+  Updated: 2026-12-25T12:16:54Z
   Total Products: 136
 - [Towels](https://kookiwannabe.com/collections/towels)
-  Updated: 2026-12-15T12:18:14Z
+  Updated: 2026-12-22T12:21:28Z
   Total Products: 193
 - [Halloween Costumes & Party Supplies](https://kookiwannabe.com/collections/halloween): Get ready for a "spooktacular" celebration! Whether hunting for the perfect costume or decorating with frightful designs, our Halloween collection has everything you need for a fun-filled night of trick-or-treating and festivities.
-  Updated: 2026-12-15T12:18:14Z
+  Updated: 2026-12-25T12:16:54Z
   Total Products: 209
 - [Halloween - Featured Items](https://kookiwannabe.com/collections/halloween-featured-items): Get into the spirit with our exclusive Halloween Collection! From playful costumes to party essentials and festive accessories, everything you need for a spook-tacular celebration is here. Unleash the magic of Halloween and make every moment a treat! 🎃🦇
-  Updated: 2026-12-06T12:19:45Z
+  Updated: 2026-12-25T12:16:54Z
   Total Products: 56
 - [Party Supplies - Featured Items](https://kookiwannabe.com/collections/party-supplies-featured-items): From vibrant tableware and festive garlands to chic table runners and fun birthday accessories, we’ve got everything to make your events unforgettable. Whether it’s a birthday bash or a special occasion, we’ve got the perfect pieces to set the scene! 🎈✨
   Updated: 2026-11-30T12:21:21Z
@@ -1468,38 +1468,38 @@ Available in many sizes"
   Updated: 2026-10-12T11:18:17Z
   Total Products: 15
 - [A Little Lovely Company](https://kookiwannabe.com/collections/a-little-lovely-company): Shop A Little Lovely Company: backpacks, lunch boxes, water bottles and more. Free delivery over SAR 100, within 3 hours in Jeddah, 2 to 3 days across KSA.
-  Updated: 2026-12-15T12:18:14Z
+  Updated: 2026-12-20T12:17:22Z
   Total Products: 132
 - [Kids Tops - Girl & Boy](https://kookiwannabe.com/collections/kids-tops-girl-boy)
-  Updated: 2026-11-30T12:21:21Z
+  Updated: 2026-12-23T12:24:26Z
   Total Products: 70
 - [Kids Sleepwear](https://kookiwannabe.com/collections/kids-sleepwear)
-  Updated: 2026-12-17T12:14:34Z
+  Updated: 2026-12-24T12:25:25Z
   Total Products: 155
 - [Beach Bags](https://kookiwannabe.com/collections/beach-bags)
   Updated: 2026-12-12T12:25:24Z
   Total Products: 18
 - [Figures & Characters](https://kookiwannabe.com/collections/figures-characters)
-  Updated: 2026-12-17T12:14:34Z
+  Updated: 2026-12-24T12:25:25Z
   Total Products: 166
 - [Dolls & Princesses](https://kookiwannabe.com/collections/dolls-princesses)
   Updated: 2026-12-17T12:14:34Z
   Total Products: 147
 - [Bonton](https://kookiwannabe.com/collections/bonton)
-  Updated: 2026-12-16T12:15:45Z
+  Updated: 2026-12-25T12:16:54Z
   Total Products: 62
 - [Olga Valentine](https://kookiwannabe.com/collections/olga-valentine)
-  Updated: 2026-11-20T22:22:32Z
+  Updated: 2026-12-25T12:16:54Z
   Total Products: 17
 - [Ambassador](https://kookiwannabe.com/collections/ambassador)
-  Updated: 2026-12-17T07:58:05Z
+  Updated: 2026-12-24T12:25:25Z
   Total Products: 23
 - [Tartine et Chocolat](https://kookiwannabe.com/collections/tartine-et-chocolat)
-  Updated: 2026-12-17T12:14:34Z
+  Updated: 2026-12-20T12:17:22Z
   Total Products: 182
 - [Skillmatics](https://kookiwannabe.com/collections/skillmatics)
-  Updated: 2026-12-17T10:32:53Z
-  Total Products: 20
+  Updated: 2026-12-24T12:25:25Z
+  Total Products: 22
 - [LiT](https://kookiwannabe.com/collections/lit)
   Updated: 2026-11-20T12:15:52Z
   Total Products: 6
@@ -1510,10 +1510,10 @@ Available in many sizes"
   Updated: 2026-12-08T20:18:19Z
   Total Products: 11
 - [Featured Styles](https://kookiwannabe.com/collections/featured-styles)
-  Updated: 2026-12-17T12:14:34Z
+  Updated: 2026-12-25T12:16:54Z
   Total Products: 126
 - [Best- Toys](https://kookiwannabe.com/collections/best--toys)
-  Updated: 2026-12-17T18:31:42Z
+  Updated: 2026-12-25T12:37:47Z
   Total Products: 474
 - [Faith Books & Gifts](https://kookiwannabe.com/collections/faith-books-gifts): Nurture young hearts and minds with faith and knowledge. Discover our collection of meaningful Islamic books and keepsakes for kids, thoughtfully designed to make learning prayers engaging and memorable.
   Updated: 2026-12-08T20:18:19Z
@@ -1522,13 +1522,13 @@ Available in many sizes"
   Updated: 2026-06-21T22:04:33Z
   Total Products: 1
 - [Accessories](https://kookiwannabe.com/collections/accessories): Add a little extra fun! Our Accessories Collection is full of playful touches that complete any look. From cute headbands to colorful scarves and playful bags, these charming pieces let kids express their style and creativity in every outfit!
-  Updated: 2026-12-17T12:14:34Z
+  Updated: 2026-12-24T12:25:25Z
   Total Products: 1606
 - [Trixie Mealtime Essentials](https://kookiwannabe.com/collections/trixie-mealtime-essentials): Turn everyday meals into moments of joy with Trixie Mealtime Essentials. From handy lunch and snack boxes to playful cutlery sets and colorful drinking bottles, every piece is designed with adorable animal friends your kids love. Thoughtfully made to be practical, durable, and fun, this collection makes eating at school or on the go both easy and exciting.
-  Updated: 2026-12-17T12:14:34Z
+  Updated: 2026-12-20T12:17:22Z
   Total Products: 169
 - [Trixie Playtime Essentials](https://kookiwannabe.com/collections/trixie-playtime-essentials): Spark your little ones' imaginations with the Trixie Toddler Toys collection. From soft cuddly friends and wooden playthings to engaging games and activity sets, every toy is designed with curious toddlers in mind. Featuring Trixie’s signature animal characters, these toys inspire creativity, support development, and bring endless joy to playtime while being made to last through every adventure.
-  Updated: 2026-12-11T12:20:27Z
+  Updated: 2026-12-25T12:16:54Z
   Total Products: 150
 - [Hey Clay](https://kookiwannabe.com/collections/hey-clay)
   Updated: 2026-11-26T12:18:34Z
@@ -1540,55 +1540,55 @@ Available in many sizes"
   Updated: 2026-11-14T12:22:00Z
   Total Products: 27
 - [Mealtime Companions](https://kookiwannabe.com/collections/mealtime-companions)
-  Updated: 2026-12-17T12:14:34Z
+  Updated: 2026-12-20T12:17:22Z
   Total Products: 179
 - [School Backpacks - Featured Items](https://kookiwannabe.com/collections/school-backpacks)
-  Updated: 2026-12-15T12:18:14Z
+  Updated: 2026-12-22T12:21:28Z
   Total Products: 197
 - [Trixie Bags & Backpacks](https://kookiwannabe.com/collections/trixie-bags-backpacks): Set them off on every school day with a loyal animal friend by their side. The Trixie School Bags & Backpacks collection brings together playful designs and practical features, making it easy for your kids to carry books and supplies in comfort and style. With sturdy materials, smart details, and adorable animal characters to choose from, these bags turn everyday school journeys into fun-filled adventures.
-  Updated: 2026-12-12T12:25:24Z
+  Updated: 2026-12-22T12:21:28Z
   Total Products: 55
 - [Bathtime Essentials](https://kookiwannabe.com/collections/bathtime-essentials): Wrap your little ones in softness with our Bathtime Essentials. Featuring cozy bathrobes, plush towels, and gentle washcloths, this collection is designed to keep your kids warm, dry, and comfortable after every splash.
-  Updated: 2026-12-17T12:14:34Z
+  Updated: 2026-12-22T12:21:28Z
   Total Products: 52
 - [Bedtime Essentials](https://kookiwannabe.com/collections/bedtime-essentials): Create the perfect bedtime routine with our Bedtime Essentials. From cozy blankets and gentle sleep accessories, this collection is designed to keep kids snug, comfortable, and ready for sweet dreams.
-  Updated: 2026-12-17T11:55:37Z
+  Updated: 2026-12-18T12:19:05Z
   Total Products: 50
 - [Saudi National Day](https://kookiwannabe.com/collections/saudi-national-day): Order for 499 SAR or more between 22 and 26 September, and we’ll take 96 SAR off your total at checkout. No code is needed. Shop now.
-  Updated: 2026-12-17T18:31:42Z
-  Total Products: 7488
+  Updated: 2026-12-25T12:37:08Z
+  Total Products: 7496
 - [Trixie Tableware](https://kookiwannabe.com/collections/trixie-tableware)
-  Updated: 2026-12-17T12:14:34Z
+  Updated: 2026-12-20T12:17:22Z
   Total Products: 33
 - [Trixie Bedtime Essentials](https://kookiwannabe.com/collections/trixie-bedtime-essentials): Turn bedtime into a cozy ritual with Trixie’s bedtime essentials. Soft fabrics, sweet designs, and everything your little one needs to drift off into happy dreams.
   Updated: 2026-12-03T10:32:31Z
   Total Products: 23
 - [Trixie Bathtime Essentials](https://kookiwannabe.com/collections/trixie-bathtime-essentials): Make bath time a joyful splash with Trixie’s bathtime essentials. Gentle textures, playful colors, and all the must-haves to keep your little one smiling from tub to towel.
-  Updated: 2026-12-05T12:21:44Z
+  Updated: 2026-12-22T12:21:28Z
   Total Products: 31
 - [Baby Clothing](https://kookiwannabe.com/collections/baby-clothing)
-  Updated: 2026-12-17T12:14:34Z
+  Updated: 2026-12-24T12:25:25Z
   Total Products: 374
 - [Baby Sleepwear](https://kookiwannabe.com/collections/baby-sleepwear)
   Updated: 2026-12-17T12:14:34Z
   Total Products: 90
 - [Baby Toys](https://kookiwannabe.com/collections/baby-toys)
-  Updated: 2026-12-17T11:55:37Z
+  Updated: 2026-12-25T12:16:54Z
   Total Products: 276
 - [Baby Beach Accessories](https://kookiwannabe.com/collections/baby-beach-accessories)
   Updated: 2026-12-17T12:14:33Z
   Total Products: 50
 - [Baby Mealtime Essentials](https://kookiwannabe.com/collections/baby-mealtime-essentials)
-  Updated: 2026-12-17T12:14:34Z
+  Updated: 2026-12-20T12:17:22Z
   Total Products: 84
 - [Baby Bedtime Essentials](https://kookiwannabe.com/collections/baby-bedtime-essentials)
-  Updated: 2026-12-17T11:55:37Z
+  Updated: 2026-12-18T12:19:05Z
   Total Products: 50
 - [Baby Bathtime Essentials](https://kookiwannabe.com/collections/baby-bathtime-essentials)
   Updated: 2026-12-17T12:14:34Z
   Total Products: 43
 - [Baby Boy Clothing](https://kookiwannabe.com/collections/baby-boy-clothing)
-  Updated: 2026-12-17T12:14:34Z
+  Updated: 2026-12-24T12:25:25Z
   Total Products: 185
 
 ## Store Pages
