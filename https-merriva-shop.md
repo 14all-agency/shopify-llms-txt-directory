@@ -6,7 +6,7 @@
 - Timezone: America/Los_Angeles
 - Created At: 2026-07-23T00:25:43Z
 - Contact Email: gomezroseronald20012001@gmail.com
-- Updated At: 2026-12-18T01:44:08.453Z
+- Updated At: 2026-12-26T01:10:39.843Z
 
 ## Products
 
@@ -157,7 +157,7 @@
   Image: https://cdn.shopify.com/s/files/1/0783/5539/8796/files/2PACK-Lighted-Poinsettia-Flower-and-Xmas-Gift-Christmas-Window-Silhouette-Decoration-Lights-for-Christmas-Party-Home-Patio-Lawn-Garden_9d3c4b91-2f97-47fb-afd1-e66c3d11f44d.b487df5488f.jpg?v=1790357434
   Price: $31.99 USD
 - [Merriva™ 2-Pack Lighted Snowman Christmas Decorations, 80](https://merriva.shop/products/2-pack-lighted-snowman-christmas-decorations-80-warm-white-leds-sparkling-tinsel-fabric-collapsible-for-indoor-or-outdoor-use): Shop the 2-Pack Lighted Snowman Christmas Decorations, 80 W by Merriva™. Elevate your seasonal celebration with premium craftsmanship, festive charm, and tim...
-  Updated: 2026-12-16T19:42:21Z
+  Updated: 2026-12-24T01:21:51Z
   Vendor: Merriva™
   Product Type: Christmas Trees
   Availability: Available
@@ -390,7 +390,7 @@
     Availability: Available
     Price: $249.99 USD
 - [Merriva™ 4-Piece Lighted 3ft Pop-Up Penguin Family](https://merriva.shop/products/best-choice-products-4-piece-lighted-3ft-pop-up-penguin-family-outdoor-christmas-decoration-w-300-led-lights-red): Shop the 4-Piece Lighted 3ft Pop-Up Penguin Family Outdoor by Merriva™. Elevate your seasonal celebration with premium craftsmanship, festive charm, and time...
-  Updated: 2026-12-16T19:42:26Z
+  Updated: 2026-12-25T00:48:08Z
   Vendor: Merriva™
   Product Type: Holiday Lights & Displays
   Availability: Available
@@ -1142,7 +1142,7 @@
   Image: https://cdn.shopify.com/s/files/1/0783/5539/8796/files/Christmas-Krebs-Ornament-Large-Commercial-Grade-Indoor-Outdoor-Shatterproof-Plastic-UV-Water-Resistant-Ball-Ornament-Decorations-Shiny-Blarney-Green_86fd8314-f54d-4d32-ade9-083e25430b.jpg?v=1790357509
   Price: $34.99 USD
 - [Merriva™ Christmas Decoration for Outdoor, Golden Lighted](https://merriva.shop/products/christmas-decoration-for-outdoor-golden-lighted-christmas-deer-reindeer-family-set-3-pcs-christmas-ornament-with-280-warm-lights-for-yard-patio-garden-party-home-decor): Shop the Christmas Decoration for Outdoor, Golden Lighted C by Merriva™. Elevate your seasonal celebration with premium craftsmanship, festive charm, and tim...
-  Updated: 2026-12-16T19:42:32Z
+  Updated: 2026-12-25T00:48:09Z
   Vendor: Merriva™
   Product Type: Christmas Trees
   Availability: Available
@@ -2045,14 +2045,7 @@
   - [Red?](https://merriva.shop/products/indoor-christmas-decoration-classic-iron-nutcracker-ornament?variant=61493876981900)
     Availability: Available
     Price: $243.98 USD
-- [Merriva™ Inge Glas Peach Fruit Food German - Holiday Collection](https://merriva.shop/products/inge-glas-peach-fruit-food-german-glass-christmas-ornament-decoration-free-box): Shop the Inge Glas Peach Fruit Food German Glass Christmas by Merriva™. Elevate your seasonal celebration with premium craftsmanship, festive charm, and time...
-  Updated: 2026-12-16T19:42:57Z
-  Vendor: Merriva™
-  Product Type: Christmas Ornaments
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0783/5539/8796/files/Inge-Glas-Peach-Fruit-Food-German-Glass-Christmas-Ornament-Decoration-FREE-BOX_a9ecf032-be10-4000-aa36-da36ab008c60.c8bc9aeffce77ecfc736b8fd46fcc24f.jpg?v=1790357655
-  Price: $35.95 USD
-[List Continued](https://merriva.shop/a/llms-agent/llms.txt?shop=b1zdm7-3k.myshopify.com&type=PRODUCTS&cursor=eyJsYXN0X2lkIjoxMDYyNDc0NjA2MTk2NCwibGFzdF92YWx1ZSI6IjEwNjI0NzQ2MDYxOTY0In0%3D)
+[List Continued](https://merriva.shop/a/llms-agent/llms.txt?shop=b1zdm7-3k.myshopify.com&type=PRODUCTS&cursor=eyJsYXN0X2lkIjoxMDYyNDc0NjAyOTE5NiwibGFzdF92YWx1ZSI6IjEwNjI0NzQ2MDI5MTk2In0%3D)
 
 ## Collections
 
@@ -2060,7 +2053,7 @@
   Updated: 2026-12-16T19:41:01Z
   Total Products: 1
 - [Christmas Trees](https://merriva.shop/collections/christmas-trees)
-  Updated: 2026-12-16T19:41:01Z
+  Updated: 2026-12-25T12:13:16Z
   Total Products: 79
 - [Holiday Lights & Displays](https://merriva.shop/collections/holiday-lights-displays)
   Updated: 2026-12-16T19:41:01Z
@@ -2078,7 +2071,7 @@
   Updated: 2026-12-16T19:41:02Z
   Total Products: 9
 - [Best Sellers](https://merriva.shop/collections/best-sellers)
-  Updated: 2026-12-16T19:41:02Z
+  Updated: 2026-12-25T12:13:16Z
   Total Products: 64
 
 ## Blogs
@@ -2191,6 +2184,15 @@
     Author: Merriva
   - [Merriva Shatterproof Christmas Ornaments: Elevate Holiday Tree Decor with Waterproof Outdoor Lights and Realistic Artificial Christmas Trees](https://merriva.shop/blogs/news/merriva-shatterproof-christmas-ornaments-elevate-holiday-tree-decor-with-waterproof-outdoor-lights-and-realistic-artificial-christmas-trees): Merriva Shatterproof Christmas Ornaments: Elevate Holiday Tree Decor with Waterproof Outdoor Lights and Realistic Artificial Christmas Trees
     Updated: 2026-12-16T11:03:53Z
+    Author: Merriva
+  - [Illuminate Holiday Home Decor with the Merriva™ LED Twinkling Tinsel Ball Ornament and Discover the Magic of Outdoor Christmas Decorations](https://merriva.shop/blogs/news/illuminate-holiday-home-decor-with-the-merriva™-led-twinkling-tinsel-ball-ornament-and-discover-the-magic-of-outdoor-christmas-decorations): Illuminate Holiday Home Decor with the Merriva™ LED Twinkling Tinsel Ball Ornament and Discover the Magic of Outdoor Christmas Decorations
+    Updated: 2026-12-21T11:03:24Z
+    Author: Merriva
+  - [Illuminate Your Holiday Tree Decor with Merriva™ Lighted Gift Boxes and Waterproof Christmas String Lights](https://merriva.shop/blogs/news/illuminate-your-holiday-tree-decor-with-merriva™-lighted-gift-boxes-and-waterproof-christmas-string-lights): Illuminate Your Holiday Tree Decor with Merriva™ Lighted Gift Boxes and Waterproof Christmas String Lights
+    Updated: 2026-12-22T11:01:51Z
+    Author: Merriva
+  - [Merriva™ Flying Pig Polish Blown Glass Ornament: Elevate Christmas Decorations with Realistic Artificial Trees and Waterproof Lights](https://merriva.shop/blogs/news/merriva™-flying-pig-polish-blown-glass-ornament-elevate-christmas-decorations-with-realistic-artificial-trees-and-waterproof-lights): Merriva™ Flying Pig Polish Blown Glass Ornament: Elevate Christmas Decorations with Realistic Artificial Trees and Waterproof Lights
+    Updated: 2026-12-23T11:04:59Z
     Author: Merriva
 
 ## Store Pages
