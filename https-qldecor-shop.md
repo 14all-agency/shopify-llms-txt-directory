@@ -9,7 +9,7 @@
 - Created At: 2025-09-09T10:58:51Z
 - Contact Email: sales@qldecor.com
 - Contact Phone: +48572008079
-- Updated At: 2026-12-18T01:19:36.488Z
+- Updated At: 2026-12-26T01:32:29.099Z
 
 ## Products
 
@@ -723,7 +723,7 @@
     Image: https://cdn.shopify.com/s/files/1/0951/7308/3484/files/zloty-01_f23944ed-2e05-4d54-bf42-a18b1123b698.png?v=1767339605
     Price: 32,00 zł PLN
 - [Blaty stalowe ze stali nierdzewnej 304 | QLdecor](https://qldecor.shop/products/blaty-stalowe-qldecor): Blaty stalowe QLdecor ze stali nierdzewnej 304, opcjonalnie 316 na zapytanie – trwałe, higieniczne, odporne na wysokie temperatury. Wycena indywidualna.
-  Updated: 2026-12-17T19:51:24Z
+  Updated: 2026-12-23T08:20:13Z
   Vendor: QLdecor
   Product Type: Countertop
   Availability: Available
