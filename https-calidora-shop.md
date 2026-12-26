@@ -6,7 +6,7 @@
 - Timezone: America/New_York
 - Created At: 2026-07-28T08:45:38Z
 - Contact Email: lutebuther339@gmail.com
-- Updated At: 2026-12-18T01:45:19.584Z
+- Updated At: 2026-12-26T01:18:24.578Z
 
 ## Products
 
@@ -1899,7 +1899,7 @@
     Image: https://cdn.shopify.com/s/files/1/1018/0902/9401/files/53004859.jpg?v=1791276186
     Price: $840.00 USD
 - [Emery Black Iron Canopy Bed with Upholstered Headboard | Calidora](https://calidora.shop/products/emery-black-iron-canopy-bed-with-upholstered-headboard-and-footboard): Shop the Calidora Emery Black Iron Canopy Bed with Upholstered Headboard and Footboard, a bed frame for your bedroom. Timeless style and lasting quality.
-  Updated: 2026-12-17T18:28:19Z
+  Updated: 2026-12-24T17:17:03Z
   Vendor: Calidora
   Product Type: Beds & Bed Frames
   Availability: Available
@@ -1913,7 +1913,7 @@
     Image: https://cdn.shopify.com/s/files/1/1018/0902/9401/files/240884-002_FRT_1.jpg?v=1791276191
     Price: $1,739.40 USD
 - [Timothy Club Chair - Accent Chair | Calidora](https://calidora.shop/products/timothy-club-chair): Shop the Calidora Timothy Club Chair, a brass and leather accent chair for your living room. Quality materials and easy, everyday style.
-  Updated: 2026-12-17T18:28:19Z
+  Updated: 2026-12-24T17:17:08Z
   Vendor: Calidora
   Product Type: Accent Chairs
   Availability: Available
@@ -2759,7 +2759,7 @@
   Image: https://cdn.shopify.com/s/files/1/1018/0902/9401/files/235824-001_SID_1.jpg?v=1791276281
   Price: $2,039.40 USD
 - [Alfie 87" Bench Sofa with Brass Casters | Calidora](https://calidora.shop/products/alfie-87-bench-sofa-with-brass-casters): Shop the Calidora Alfie 87" Bench Sofa with Brass Casters, a brass sofa for your living room. Shop home furnishings and decor online.
-  Updated: 2026-12-17T18:28:29Z
+  Updated: 2026-12-24T17:17:03Z
   Vendor: Calidora
   Product Type: Sofas
   Availability: Available
@@ -3391,21 +3391,7 @@
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/1018/0902/9401/files/Clara_Bed-Q-Charcoal_Textured_Linen-1.jpg?v=1791276306
     Price: $1,378.80 USD
-- [Harley Sofa | Calidora](https://calidora.shop/products/harley-sofa): Shop the Calidora Harley Sofa, a brass and oak sofa for your living room. Timeless style and lasting quality.
-  Updated: 2026-12-17T18:28:32Z
-  Vendor: Calidora
-  Product Type: Sofas
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/1018/0902/9401/files/249189-003_FRT_1.jpg?v=1791276309
-  Price: $1,559.40 USD
-- [Lita Dining Chair | Calidora](https://calidora.shop/products/lita-dining-chair): Shop the Calidora Lita Dining Chair, a linen and cane dining chair for your dining room. Shop home furnishings and decor online.
-  Updated: 2026-12-17T18:28:32Z
-  Vendor: Calidora
-  Product Type: Dining Chairs
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/1018/0902/9401/files/100054-006_DET_1.jpg?v=1791276312
-  Price: $359.40 USD
-[List Continued](https://calidora.shop/a/llms-agent/llms.txt?shop=1zjew1-dw.myshopify.com&type=PRODUCTS&cursor=eyJsYXN0X2lkIjoxNTQxOTIxMDEzNzg4MSwibGFzdF92YWx1ZSI6IjE1NDE5MjEwMTM3ODgxIn0%3D)
+[List Continued](https://calidora.shop/a/llms-agent/llms.txt?shop=1zjew1-dw.myshopify.com&type=PRODUCTS&cursor=eyJsYXN0X2lkIjoxNTQxOTIwOTk3NDA0MSwibGFzdF92YWx1ZSI6IjE1NDE5MjA5OTc0MDQxIn0%3D)
 
 ## Collections
 
@@ -3544,6 +3530,15 @@
     Author: Calidora
   - [Enhance Modern Vintage Home Decor with Calidora™ Caroline Carved Wood and Brass Hook Rack: Timeless Living Room Ideas and Bedroom Furniture Tips](https://calidora.shop/blogs/news/enhance-modern-vintage-home-decor-with-calidora™-caroline-carved-wood-and-brass-hook-rack-timeless-living-room-ideas-and-bedroom-furniture-tips): Enhance Modern Vintage Home Decor with Calidora™ Caroline Carved Wood and Brass Hook Rack: Timeless Living Room Ideas and Bedroom Furniture Tips
     Updated: 2026-12-16T11:03:19Z
+    Author: Calidora
+  - [Timeless Home Styling Ideas with Calidora™ Green Scalloped Trio Snack Bowl for a Modern Living Room Aesthetic Featuring Luxury Area Rugs and Vintage Inspired Furniture](https://calidora.shop/blogs/news/timeless-home-styling-ideas-with-calidora™-green-scalloped-trio-snack-bowl-for-a-modern-living-room-aesthetic-featuring-luxury-area-rugs-and-vintage-inspired-furniture): Timeless Home Styling Ideas with Calidora™ Green Scalloped Trio Snack Bowl for a Modern Living Room Aesthetic Featuring Luxury Area Rugs and Vintage Inspired Furniture
+    Updated: 2026-12-21T11:02:43Z
+    Author: Calidora
+  - [Timeless Home Styling Ideas: Elevate Your Living Room Decor with Calidora™ French Grey Baking Dish Set and Vintage Inspired Furniture](https://calidora.shop/blogs/news/timeless-home-styling-ideas-elevate-your-living-room-decor-with-calidora™-french-grey-baking-dish-set-and-vintage-inspired-furniture): Timeless Home Styling Ideas: Elevate Your Living Room Decor with Calidora™ French Grey Baking Dish Set and Vintage Inspired Furniture
+    Updated: 2026-12-22T11:01:19Z
+    Author: Calidora
+  - [Crafting a Timeless Living Room: Integrating the Calidora™ Pressed Floral Ceramic Pitcher into Modern Vintage Home Decor with Luxury Rugs and Vintage Inspired Furniture](https://calidora.shop/blogs/news/crafting-a-timeless-living-room-integrating-the-calidora™-pressed-floral-ceramic-pitcher-into-modern-vintage-home-decor-with-luxury-rugs-and-vintage-inspired-furniture): Crafting a Timeless Living Room: Integrating the Calidora™ Pressed Floral Ceramic Pitcher into Modern Vintage Home Decor with Luxury Rugs and Vintage Inspired Furniture
+    Updated: 2026-12-23T11:04:25Z
     Author: Calidora
 
 ## Store Pages
