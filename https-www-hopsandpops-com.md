@@ -6,14 +6,14 @@
 - Timezone: Asia/Kolkata
 - Created At: 2024-12-18T15:55:45Z
 - Contact Email: support@hopsandpops.com
-- Updated At: 2026-12-19T00:48:38.823Z
+- Updated At: 2026-12-26T00:57:40.515Z
 
 Sitemap containing all images at this link: https://hopsandpops.com/image-sitemap.xml
 
 ## Products
 
 - [Sweetie Puff Puddings, Peekaboo Dessert Plush Set](https://www.hopsandpops.com/products/sweetie-puff-puddings-peekaboo-dessert-plush-set): 🍒 Meet the Sweetie Puff Puddings, the irresistibly soft dessert-themed plushie pals that come with a surprise! Shaped like a winking pudding with adorable cherries and mini roll cakes, this peekaboo plush set is bursting with charm and snuggly fun. Each plush “pudding bag” hides four sweet friends inside—ready to pop out and brighten your day! 🎀 Whether you're decorating a pastel-themed room, collecting kawaii plushies, or gifting someone with a sweet tooth, these chubby dessert buddies deliver cozy vibes and smiles galore. WHY YOU’LL LOVE IT 🍰 Super Soft & Squeezy - Made with ultra-smooth plush and filled with fluffy PP cotton for maximum cuddle satisfaction.🍒 Adorable Dessert Designs - From whipped cream-topped pudding to cherry and cake rolls, each plushie is full of personality.🎁 Perfect for Gifting - Surprise a friend with this delightful dessert pouch—they’ll love the little plushies hidden inside!🧸 Fun & Functional - Great for bedroom decor, plush collectors, or as an interactive toy set.🧵 Quality Stitching - Durable seams and embroidered faces make each plush long-lasting and extra cute. SIZE & MATERIAL 📐 Available Size: 40cm plush pouch (with 4 mini plushies inside)🧵 Material: Soft plush fabric & premium PP cotton filling EASY CARE 🧽 Spot clean with mild soap and warm water🚫 Do not iron or machine wash to preserve plushie shape🌬 Air dry naturally for fresh, fluffy friends! Bring home a Sweetie Puff Pudding today and unwrap the cutest cuddles! 🍮💕
-  Updated: 2026-12-16T23:25:28Z
+  Updated: 2026-12-24T00:46:36Z
   Vendor: Hops & Pops
   Product Type: Peekaboo Plush Sets
   Availability: Available
@@ -27,7 +27,7 @@ Sitemap containing all images at this link: https://hopsandpops.com/image-sitema
     Image: https://cdn.shopify.com/s/files/1/0641/1282/0266/files/hopsandpops-plushies-softtoy-plush-sweetie-puff-puddings-peekaboo-dessert-plush-set-stuffedanimal-brown-469681.jpg?v=1756492625
     Price: $74.09 USD
 - [Surrender Squad, Alien Plush Candy Bags](https://www.hopsandpops.com/products/surrender-squad-alien-plush-candy-bags): 👽 Surrender Squad: Alien Plush Candy Bags Get ready for a cute cosmic invasion with the Surrender Squad Alien Plush Candy Bags an irresistibly soft and squishy collection of alien plushies that come in their own spaceship-style candy pouch! Each set includes five adorable mini alien plush toys with starry eyes, colorful designs, and extra-soft stuffing that makes them perfect for cuddling, collecting, or gifting. Whether you love kawaii plush toys, quirky décor, or space-themed stuffed animals, these intergalactic buddies are here to bring playful energy and comfort to your home. Kids, teens, and collectors alike will fall in love with their unique personalities and snuggly feel. 💚 Why You’ll Love the Surrender Squad ☁️ Super Soft & Squishy: Made from ultra-plush fabric and premium PP cotton for cloud-like comfort. 👾 Five Mini Alien Plushies: Includes 5 cute aliens in green or purple — perfect for gifts or collections. 🛸 Reusable Candy Bag Pouch: Designed like a space candy bag — great for storage, display, or travel. 🎁 Perfect Gift Idea: A must-have plush set for kids, teens, and alien lovers who enjoy fun, cuddly surprises. ✨ Great for Home Décor: Add a touch of kawaii space charm to your room, desk, or sofa. 🧵 High-Quality Craftsmanship: Durable stitching ensures your plush aliens stay soft and huggable for years. 📏 Size & Materials Bag Size: 45 × 35 cm Material: Super-soft plush fabric with premium PP cotton filling 🧽 Easy Care Instructions Spot clean gently with mild soap and water Do not machine wash or iron Air dry in the shade to keep colors bright and vibrant 🚀 Adopt Your Own Alien Crew Bring home this alien plush candy bag set and let the Surrender Squad light up your world with cosmic cuteness. Perfect for birthday gifts, holiday presents, or kawaii plush collections, these cuddly aliens are ready to abduct your heart! 💜👽💚
-  Updated: 2026-12-16T23:25:28Z
+  Updated: 2026-12-24T00:46:37Z
   Vendor: Hops & Pops
   Product Type: Peekaboo Plush Sets
   Availability: Available
@@ -41,14 +41,14 @@ Sitemap containing all images at this link: https://hopsandpops.com/image-sitema
     Image: https://cdn.shopify.com/s/files/1/0641/1282/0266/files/hopsandpops-plushies-softtoy-plush-surrender-squad-alien-pudding-peekaboo-plush-set-alienplush-stuffedanimal-purple-394291.jpg?v=1756493037
     Price: $68.10 USD
 - [Orange Ramen Sausage & Mushroom Peeakaboo Plush Set](https://www.hopsandpops.com/products/orange-ramen-sausage-and-mushroom-peeakaboo-plush-set): 🍜 Say hello to the Ramen Rascals, the softest (and silliest) bowl of noodles you’ll ever snuggle! This quirky 6-piece plushie set includes 2 sausages, 2 mushrooms, and 2 stretchy noodles, all tucked inside a zippered plush ramen bag that looks just like your favorite instant noodles—only way cuter and 100% huggable. 🎁 Perfect for plush collectors, food lovers, or anyone who needs a little extra softness in their day. Whether displayed on a shelf or cuddled during movie night, these foodie friends will spice up your space with comfort and charm! WHY YOU’LL LOVE IT ☁️ Soft & Satisfying - Crafted from velvety plush and stuffed with fluffy PP cotton🍄 6-Piece Set - Includes 2 mushrooms, 2 sausages, and 2 noodles🍜 Plush Ramen Pouch - A soft zipper bag that doubles as cute storage or decor🎉 Great for Gifting - Ideal for birthdays, holidays, or anyone obsessed with plush toys or quirky decor🛋 Display-Worthy - Brightens up beds, shelves, or sofa corners with foodie flair🧵 Made to Last - Durable stitching and quality materials for endless cuddles SIZE & MATERIAL 📐 Bag Size: 14 × 18 inches🧵 Material: Ultra-soft plush with premium PP cotton filling EASY CARE 🧽 Spot clean with a damp cloth and mild soap🚫 Not machine washable🌞 Air dry to maintain softness and shape Snag a Ramen Rascals pack today and turn snack time into snuggle time! 🌭🍄🍜
-  Updated: 2026-12-16T23:25:29Z
+  Updated: 2026-12-23T05:17:33Z
   Vendor: Hops & Pops
   Product Type: Peekaboo Plush Sets
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0641/1282/0266/files/hopsandpops-plushies-softtoy-plush-orange-ramen-sausage-mushroom-peeakaboo-plush-set-stuffedanimal-355664.jpg?v=1756492486
   Price: $64.99 USD
 - [Blue Ramen Buddies, Peekaboo Plush Set](https://www.hopsandpops.com/products/blue-ramen-buddies-peekaboo-plush-set): 🍜 Meet the Ramen Buddies - your new favorite comfort food turned into cuddly companions! This plush noodle pack includes two happy tomatoes, two smiling boiled eggs, and two squishy noodle strands, all packed inside a soft, zippered ramen pouch. It's a playful mix of kawaii and cozy, perfect for anyone who loves plush toys with personality. 🎁 Great as a gift, collectible set, or quirky home decor—because who wouldn’t want a bowl full of plushy joy? WHY YOU’LL LOVE IT ☁️ Ultra-Plush & Hug-Ready - Made with soft-touch fabric and premium PP cotton🍅 Double the Ingredients - Comes with 2 tomatoes, 2 eggs, and 2 noodles for twice the fun🎒 Plush Ramen Pouch - A zippered storage bag that looks just like a real noodle pack🎁 Ideal for Kids & Foodie Fans - A fun and cozy surprise for birthdays, holidays, or just because🛋 Fun Display Piece - Add a pop of personality to any shelf, bed, or sofa🧵 Stitched with Love - High-quality craftsmanship for lasting snuggles and smiles SIZE & MATERIAL 📐 Bag Size: 14 × 18 inches🧵 Material: Soft plush fabric with premium PP cotton filling EASY CARE 🧽 Spot clean with mild soap and warm water🚫 Not machine washable🌞 Air dry for best results and to keep your plushies fluffy Bring home the whole Ramen Buddies squad and turn cuddle time into a noodle-fueled snuggle fest! 🍜🥚🍅🍜
-  Updated: 2026-12-16T23:25:29Z
+  Updated: 2026-12-24T00:46:34Z
   Vendor: Hops & Pops
   Product Type: Peekaboo Plush Sets
   Availability: Available
@@ -85,7 +85,7 @@ Sitemap containing all images at this link: https://hopsandpops.com/image-sitema
     Image: https://cdn.shopify.com/s/files/1/0641/1282/0266/files/hopsandpops-plushies-softtoy-plush-big-eyed-siamese-cat-stuffed-animal-plush-catplush-stuffedanimal-standing-35cm-379135.jpg?v=1756492741
     Price: $104.97 USD
 - [Snooze Paws Sleepy Cat Plushie](https://www.hopsandpops.com/products/snooze-paws-sleepy-cat-plushie): 🐱💤 Meet the Snooze Paws Plush, the dreamiest stuffed animal designed for cozy naps and endless snuggles! With its ultra-soft plush fabric, chubby paws, and adorable sleepy face, this plush cat is the perfect relaxation buddy. Whether you're curling up for a nap, decorating your space, or looking for the ultimate comfort pillow, Snooze Paws is here to keep you warm and cozy. 🎀 Available in two charming colors—pure white and warm brown—this irresistibly soft plushie makes the perfect gift for cat lovers, plush collectors, and anyone who appreciates a little extra cuteness in their life! WHY YOU’LL LOVE IT ☁️ Super Soft & Squishy - Made with premium plush fabric and fluffy PP cotton for maximum comfort.🐾 Adorably Sleepy Design - Featuring a relaxed expression and tiny embroidered details.🎨 Two Cozy Colors - Choose between white or brown to match your style.🎁 Perfect Gift for Plush Lovers - Great for birthdays, holidays, or just because!🛋 Ideal for Decor & Relaxation - Use it as a pillow, a huggable bedtime companion, or a cute room accent.🧵 Durable & Well-Made - High-quality stitching ensures long-lasting fluffiness. SIZE & MATERIAL 📐 Available Sizes: 40cm, 53cm🧵 Material: Super soft plush with premium PP cotton filling EASY CARE 🧽 Hand wash recommended with mild soap and water.🚫 Do not iron or machine wash to maintain shape and softness.🌞 Air dry to keep it fresh and huggable! 🐾💕 Snuggle up with Snooze Paws and drift into dreamland in the softest way possible!
-  Updated: 2026-12-16T23:25:30Z
+  Updated: 2026-12-23T13:14:24Z
   Vendor: Hops & Pops
   Product Type: Animal Kingdom Plushies
   Availability: Available
@@ -305,7 +305,7 @@ Sitemap containing all images at this link: https://hopsandpops.com/image-sitema
     Image: https://cdn.shopify.com/s/files/1/0641/1282/0266/files/hopsandpops-plushies-softtoy-plush-big-eyed-cute-kitten-plush-catplush-stuffedanimal-gray-22cm-814920.jpg?v=1756492978
     Price: $35.13 USD
 - [Chonk Cube Cat Plush – Square Kawaii Cat Pillow](https://www.hopsandpops.com/products/chonk-cube-square-cat-plushies-kawaii-soft-pillows): Chonk Cube: a chubby, square-shaped cat plush that's perfect for hugging, stacking, or snoozing. Ultra-soft, kawaii face. Free US shipping.
-  Updated: 2026-12-16T23:25:31Z
+  Updated: 2026-12-23T05:17:29Z
   Vendor: Hops & Pops
   Product Type: Animal Kingdom Plushies
   Availability: Available
@@ -443,7 +443,7 @@ Sitemap containing all images at this link: https://hopsandpops.com/image-sitema
     Image: https://cdn.shopify.com/s/files/1/0641/1282/0266/files/hopsandpops-plushies-softtoy-plush-tofu-cat-plushies-soft-squishy-cube-companions-catplush-stuffedanimal-biege-20cm-819271.jpg?v=1756492190
     Price: $81.99 USD
 - [Kawaii Tabby Cat Round Soft Plushies Pillows](https://www.hopsandpops.com/products/kawaii-tabby-cat-round-soft-plushies-pillows): Cuddle up with pure comfort and cuteness with the Kawaii Tabby Cat Round Soft Plushie Pillows. These adorably chubby and fat cat plushies are designed to be extra round, squishy, and huggable, making them the perfect companions for naps, relaxation, or simply adding a cozy touch to your space. Each plush features a soft, velvety texture and an irresistibly plump body that fits perfectly in your arms. With gentle embroidered expressions and calming pastel colors, these kawaii cat plushies bring instant warmth and happiness to any room. Whether you are a cat lover, a cat plush collector, or simply someone who enjoys soft, comforting décor, these plush pillows will make every cuddle feel like a moment of calm and joy. 💖 Why You’ll Love It ☁️ Ultra Soft and Huggable: Made with high-quality plush fabric and filled with premium PP cotton for a soft, cloud-like feel. 🐾 Round and Adorable Design: A perfectly plump tabby cat shape that is cute, cuddly, and full of personality. 🎨 Four Kawaii Colors: Choose from brown, gray, white, or pink to match your style and mood. 🎁 Perfect Gift for Cat Lovers: A thoughtful and cozy surprise for kids, teens, and anyone who loves cute plush toys. 🛋 Cute and Functional: Use it as a pillow, armrest, or décor accent for your bed, sofa, or reading nook. 🧵 Durable and Well Made: Expert stitching ensures long-lasting fluffiness and shape retention. 📏 Size and Material Available Sizes: 35 cm, 50 cm, 60 cm Material: Ultra soft plush fabric with high-quality PP cotton filling Colors: Brown, Gray, White, Pink 🧽 Easy Care Hand wash gently with mild soap and cool water Do not machine wash or iron Air dry completely to keep it fresh, fluffy, and soft 🐾 Soft, Round, and Perfect for Snuggles Bring home one of these Kawaii Tabby Cat Round Soft Plushie Pillows and enjoy endless cuddles and comfort. Whether you are gifting it to someone special or keeping it for yourself, this cute round cat plush will brighten your day and make every hug feel magical. 💕🐱
-  Updated: 2026-12-16T23:25:32Z
+  Updated: 2026-12-23T13:14:22Z
   Vendor: Hops & Pops
   Product Type: Animal Kingdom Plushies
   Availability: Available
@@ -512,7 +512,7 @@ Sitemap containing all images at this link: https://hopsandpops.com/image-sitema
     Availability: Available
     Price: $53.48 USD
 - [Bun Bloop Bunny Plushies](https://www.hopsandpops.com/products/bun-bloop-bunny-plushies): 🐰 Say hello to the Bun Bloop Bunnies — delightfully round plushies with expressive little faces and oversized ears that wiggle with charm! These squishy bunny buns come in three different moods: happy, pouty, and curious — making them perfect for every kind of cuddle or display mood. Whether you’re decorating a cozy reading nook or surprising someone special, these fat little bunnies bring instant joy and kawaii vibes to any space. 🎀 Ideal for hugging, stacking, or just squeezing during chill time, these plump rabbit pillows are a dream gift for kids, teens, and plush toy lovers of all ages! WHY YOU’LL LOVE IT ☁️ Ridiculously Soft & Squishy - Made from velvety plush and packed with cloud-like PP cotton.🐇 Too Cute to Handle - Big floppy ears and round bunny bodies with embroidered faces full of personality.😴 Perfect Nap Buddy - Soft, rounded shape fits perfectly in your arms or on your lap.🎁 Mood Matching Styles - Choose from three facial expressions to suit your vibe or collect them all.🏠 Adorable Decor Piece - A charming accent for beds, couches, or desks that makes you smile every time.🧵 Crafted to Last - Reinforced stitching ensures long-lasting snuggliness and shape. SIZE & MATERIAL 📐 Available Sizes: 30cm, 40cm, 50cm🧵 Material: Ultra-soft plush shell with premium PP cotton filling EASY CARE 🧽 Spot clean with a damp cloth and mild soap.🚫 Avoid machine wash or ironing to maintain plush texture.🌬 Air dry in a shaded area to preserve shape and softness. Bring home a Bun Bloop Bunny and add a touch of squishy joy to your plushie collection today! 🤍🎀🐇
-  Updated: 2026-12-16T23:25:33Z
+  Updated: 2026-12-23T13:14:38Z
   Vendor: Hops & Pops
   Product Type: Animal Kingdom Plushies
   Availability: Available
@@ -554,7 +554,7 @@ Sitemap containing all images at this link: https://hopsandpops.com/image-sitema
     Image: https://cdn.shopify.com/s/files/1/0641/1282/0266/files/hopsandpops-plushies-softtoy-plush-bun-bloop-bunny-plushies-rabbitplush-stuffedanimal-happy-30cm-274102.jpg?v=1756492316
     Price: $57.11 USD
 - [Carrot Cuddle Bunny Plush](https://www.hopsandpops.com/products/carrot-cuddle-bunny-plush): 🐰 Meet the Carrot Cuddle Bunny, your new snuggle soulmate! With sparkling heart-shaped eyes, blushy cheeks, and the cutest embroidered carrots on its feet and in its hands, this fluffy friend is ready to charm its way into your heart. Whether you’re decorating your room or in need of a bedtime buddy, this plushie is irresistibly cute and ultra-huggable. 🎀 Perfect for girls who love gentle aesthetics and plushie companions that radiate pure sweetness, this bunny is a dream gift for birthdays, holidays, or just because! WHY YOU’LL LOVE IT ☁️ Ultra-Soft & Cuddly - Crafted from velvety plush fabric with pillowy PP cotton for the best hugs.🌟 Sparkly Kawaii Eyes - Starry-eyed bunny expression adds charm and whimsy.🥕 Carrot Cutie Vibes - Comes with a stitched carrot plush for a playful, cozy look.🛋 Perfect Decor Accent - Add personality to beds, reading nooks, or shelves.🎁 Adored by All Ages - Ideal for kids, teens, and plushie lovers who appreciate a dose of cute. SIZE & MATERIAL 📐 Available Sizes: 35cm, 40cm, 50cm, 80cm🧵 Material: Super soft plush + premium PP cotton stuffing EASY CARE 🧽 Spot clean gently with warm water and mild soap🚫 Do not iron or machine wash🌞 Let air dry to maintain fluffiness and shape Bring home the Carrot Cuddle Bunny and let those sparkly eyes and squishy hugs brighten your day! 💖🐇🥕
-  Updated: 2026-12-16T23:25:33Z
+  Updated: 2026-12-24T00:46:47Z
   Vendor: Hops & Pops
   Product Type: Animal Kingdom Plushies
   Availability: Available
@@ -696,7 +696,7 @@ Sitemap containing all images at this link: https://hopsandpops.com/image-sitema
     Image: https://cdn.shopify.com/s/files/1/0641/1282/0266/files/hopsandpops-plushies-softtoy-plush-squishy-corgi-loaf-plush-dogplush-stuffedanimal-yellow-60cm-399490.jpg?v=1756492476
     Price: $46.99 USD
 - [Chubby Shiba Plush](https://www.hopsandpops.com/products/chubby-shiba-plush): Meet the Chubby Shiba Plush, the squishiest, softest, and most huggable Shiba Inu ever! Designed to bring warmth and cuteness into your home, this plush buddy is perfect for snuggles, naps, and adding a touch of kawaii charm to any space. Available in a soft beige color and three adorable sizes (35cm, 50cm, 70cm), this plush Shiba is ready to be your new best friend! 🐾 Why You’ll Love It ☁️ Super Soft & Squishy - Made with ultra-plush fabric and premium PP cotton filling for maximum comfort.🐶 Adorably Chubby Design - A round, plump Shiba Inu that’s perfect for hugging and squeezing.🎁 Perfect Gift - Ideal for birthdays, Valentine’s, and special occasions for plush lovers of all ages.🛋 Multi-Purpose Cuteness - Use it as a pillow, snuggle buddy, or an adorable room accent.🧵 High-Quality Craftsmanship - Durable stitching ensures long-lasting fluffiness. 📐 Size & Material 📏 Available Sizes - 35cm, 50cm, 70cm to match your cuddling needs.🧵 Material - Ultra-soft plush fabric with premium PP cotton filling for maximum comfort and durability. 🛁 Easy Care 🧽 Hand wash recommended with mild soap and water.🚫 Do not iron or machine wash to maintain shape and softness.🌞 Air dry to keep it fluffy, fresh, and long-lasting! Bring home the Chubby Shiba Plush today and experience endless cuddles and cozy vibes! 🐕✨
-  Updated: 2026-12-16T23:25:35Z
+  Updated: 2026-12-24T00:46:31Z
   Vendor: Hops & Pops
   Product Type: Animal Kingdom Plushies
   Availability: Available
@@ -711,7 +711,7 @@ Sitemap containing all images at this link: https://hopsandpops.com/image-sitema
     Availability: Available
     Price: $115.42 USD
 - [Bubble Shiba Plush](https://www.hopsandpops.com/products/bubble-shiba-plush): 🐶 Meet the Bubble Shiba Plush, an irresistibly soft and chubby companion that’s perfect for snuggles! With its round, cushiony body and adorable Shiba Inu expression, this plush is designed to bring warmth, joy, and ultimate coziness to your home. Whether you're a dog lover, a plush collector, or just in need of a comforting pillow, this fluffy Shiba is here to make your day extra cuddly! Why You’ll Love It ☁️ Super Soft & Squishy - Crafted with ultra-plush fabric and premium PP cotton filling for a cloud-like hug.🐾 Adorably Round Design - A chubby, ball-shaped puppy that’s cute from every angle.🎨 Two Kawaii Colors - Choose between pink or brown, each with an irresistibly cute expression.🎁 Perfect Gift for Dog Lovers - An adorable surprise for birthdays, holidays, or just because!🛋 Great for Decor & Relaxation - Use it as a pillow, cuddle buddy, or a charming addition to your couch or bed.🧵 Durable & Well-Made - High-quality stitching ensures long-lasting fluffiness and durability. Size & Material 📐 Available Sizes: 36cm / 55cm🧵 Material: Soft plush fabric with premium PP cotton filling Easy Care 🧽 Hand wash recommended with mild soap and water.🚫 Do not iron or machine wash to maintain shape and softness.🌞 Air dry to keep it fresh and cuddly! Bring home a Bubble Shiba Plush today and experience the joy of the roundest, softest puppy hug! 🐶💖
-  Updated: 2026-12-16T23:25:35Z
+  Updated: 2026-12-24T00:46:31Z
   Vendor: Hops & Pops
   Product Type: Animal Kingdom Plushies
   Availability: Available
@@ -749,7 +749,7 @@ Sitemap containing all images at this link: https://hopsandpops.com/image-sitema
     Image: https://cdn.shopify.com/s/files/1/0641/1282/0266/files/hopsandpops-plushies-softtoy-plush-bubble-shiba-plush-dogplush-stuffedanimal-pink-close-eyes-36cm-425759.jpg?v=1756492539
     Price: $53.99 USD
 - [Tongue-Out Pup Soft Dog Plush](https://www.hopsandpops.com/products/tongue-out-pup-soft-dog-plush): Meet the Tongue-Out Pup, the ultimate cuddle buddy for dog lovers! With its floppy ears, adorable embroidered eyes, and signature tongue-out expression, this oversized plush is as charming as it is cozy. Designed for maximum huggability, this long, stretchy pup is perfect for lounging, decorating, or snuggling up for a nap. Whether you're a plush collector, a fan of chonky doggos, or just need an ultra-soft pillow, this lovable pup is sure to become your new favorite companion! WHY YOU’LL LOVE IT 🐾 Super Soft & Squishy - Made with premium plush fabric and fluffy PP cotton for an ultra-comfy feel.🦴 Playful Tongue-Out Expression - Adorably designed to bring smiles and warmth.🛏 Perfect for Naps & Lounging - Use as a body pillow, neck support, or cozy bedtime buddy.🎁 Great Gift Idea - A must-have for kids, teens, and plushie lovers of all ages.🧸 Durable & Well-Made - High-quality stitching ensures long-lasting snuggles. SIZE & MATERIAL 📏 Available Sizes: 90cm, 110cm, 130cm🧵 Material: Soft plush with premium PP cotton filling EASY CARE 🧽 Hand wash recommended with mild soap and water.🚫 Do not iron or machine wash to maintain shape and softness.🌞 Air dry to keep it fresh and fluffy! Add the Tongue-Out Pup to your collection today and experience endless cozy cuddles! 🐶💕
-  Updated: 2026-12-16T23:25:35Z
+  Updated: 2026-12-23T13:14:34Z
   Vendor: Hops & Pops
   Product Type: Looong Plushies
   Availability: Available
@@ -1770,7 +1770,7 @@ Sitemap containing all images at this link: https://hopsandpops.com/image-sitema
 ## Policies
 
 - [Privacy Policy](https://www.hopsandpops.com/policies/privacy-policy)
-  Updated: 2026-12-15T16:36:02Z
+  Updated: 2026-12-24T00:41:22Z
 - [Shipping Policy](https://www.hopsandpops.com/policies/shipping-policy)
   Updated: 2025-11-05T07:40:16Z
 - [Refund Policy](https://www.hopsandpops.com/policies/refund-policy)
