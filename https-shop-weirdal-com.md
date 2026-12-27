@@ -6,7 +6,7 @@
 - Timezone: America/Chicago
 - Created At: 2026-04-16T15:39:04Z
 - Contact Email: support@merchmadeeasy.com
-- Updated At: 2026-12-20T00:31:38.873Z
+- Updated At: 2026-12-27T00:35:56.868Z
 
 ## Products
 
@@ -281,7 +281,7 @@
     Availability: Not Available
     Price: $35.00 USD
 - [Modern Accordion Hoodie](https://shop.weirdal.com/products/modern-accordion-hoodie): 50% cotton / 50% polyester pre-shrunk fleece hoodie in black featuring a front pouch pocket
-  Updated: 2026-12-16T18:03:03Z
+  Updated: 2026-12-25T18:10:06Z
   Vendor: "Weird Al" Yankovic
   Product Type: Hoodie
   Availability: Available
@@ -353,7 +353,7 @@
     Availability: Available
     Price: $40.00 USD
 - [Accordion on Fire Tee](https://shop.weirdal.com/products/accordion-on-fire-tee): 100% ringspun cotton t-shirt in black featuring "Weird Al" and a flaming accordion
-  Updated: 2026-12-19T15:45:26Z
+  Updated: 2026-12-21T01:42:21Z
   Vendor: "Weird Al" Yankovic
   Product Type: T-Shirt
   Availability: Available
@@ -401,7 +401,7 @@
     Availability: Available
     Price: $40.00 USD
 - [Bigger & Weirder 2025 Tour Tee](https://shop.weirdal.com/products/bigger-weirder-tour-tee): 100% ringspun cotton t-shirt in black featuring Bigger & Weirder design and 2025 tour dates on the back
-  Updated: 2026-12-19T16:22:22Z
+  Updated: 2026-12-24T03:05:45Z
   Vendor: "Weird Al" Yankovic
   Product Type: T-Shirt
   Availability: Available
@@ -425,7 +425,7 @@
     Availability: Not Available
     Price: $40.00 USD
 - [Bigger & Weirder Camp Ringer Tee](https://shop.weirdal.com/products/bigger-weirder-camp-ringer-tee): Cotton tee featuring Bigger and Weirder design Please note: M & 2XL sizes feature 2025-2026 in the design
-  Updated: 2026-12-19T15:45:27Z
+  Updated: 2026-12-20T22:37:32Z
   Vendor: "Weird Al" Yankovic
   Product Type: T-Shirt
   Availability: Available
@@ -471,7 +471,7 @@
     Availability: Not Available
     Price: $65.00 USD
 - [Accordion Hawaiian Shirt](https://shop.weirdal.com/products/accordion-hawaiian-shirt): 100% viscose button-up Hawaiian-style shirt featuring a unique accordion print
-  Updated: 2026-12-19T23:11:48Z
+  Updated: 2026-12-24T03:05:46Z
   Vendor: "Weird Al" Yankovic
   Product Type: Shirt
   Availability: Available
@@ -501,7 +501,7 @@
     Availability: Available
     Price: $40.00 USD
 - [Logo Bucket Hat](https://shop.weirdal.com/products/logo-bucket-hat): 100% cotton bucket hat in navy or royal blue with "Weird Al" Yankovic logo embroidery
-  Updated: 2026-12-16T18:03:06Z
+  Updated: 2026-12-20T14:57:32Z
   Vendor: "Weird Al" Yankovic
   Product Type: Hat
   Availability: Available
@@ -546,7 +546,7 @@
   Image: https://cdn.shopify.com/s/files/1/0804/1191/8549/files/WAY_Neon_Instrument_Pop_Socket.png?v=1778789554
   Price: $15.00 USD
 - [White and Nerdy Photo Tee](https://shop.weirdal.com/products/white-and-nerdy-photo-tee): 50/50 cotton/polyester unisex t-shirt in black featuring "Weird Al" White and Nerdy artwork printed on the front.
-  Updated: 2026-12-16T18:03:10Z
+  Updated: 2026-12-22T22:49:18Z
   Vendor: "Weird Al" Yankovic
   Product Type: T-Shirt
   Availability: Available
@@ -570,14 +570,14 @@
     Availability: Not Available
     Price: $35.00 USD
 - [Hawaiian Shirt Acrylic Ornament](https://shop.weirdal.com/products/hawaiian-shirt-acrylic-ornament): Acrylic ornament featuring a Weird Al Hawaiian shirt design, tied with black string
-  Updated: 2026-12-19T02:16:15Z
+  Updated: 2026-12-25T18:10:04Z
   Vendor: "Weird Al" Yankovic
   Product Type: Phone Accessories
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0804/1191/8549/files/WAYShirtOrnament.png?v=1790888115
   Price: $15.00 USD
 - [Big Edna's Tee](https://shop.weirdal.com/products/big-ednas-tee): This job stinks! 100% US cotton heavyweight t-shirt in yellow haze, featuring a Big Edna's Burger World design.
-  Updated: 2026-12-19T22:12:26Z
+  Updated: 2026-12-22T22:49:18Z
   Vendor: "Weird Al" Yankovic
   Product Type: T-Shirt
   Availability: Available
@@ -600,46 +600,22 @@
   - [3XL](https://shop.weirdal.com/products/big-ednas-tee?variant=67756713803989)
     Availability: Available
     Price: $35.00 USD
-- [George Newman Hawaiian Shirt](https://shop.weirdal.com/products/george-newman-hawaiian-shirt): 100% rayon, button-down short sleeve Hawaiian shirt. Replica of the shirt worn by George Newman in UHF.
-  Updated: 2026-12-19T19:17:16Z
-  Vendor: "Weird Al" Yankovic
-  Product Type: T-Shirt
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0804/1191/8549/files/WAY_0004_George-Newman-Hawaiian-Tee.png?v=1791909419
-  - [S](https://shop.weirdal.com/products/george-newman-hawaiian-shirt?variant=67756715770069)
-    Availability: Not Available
-    Price: $70.00 USD
-  - [M](https://shop.weirdal.com/products/george-newman-hawaiian-shirt?variant=67756715802837)
-    Availability: Not Available
-    Price: $70.00 USD
-  - [L](https://shop.weirdal.com/products/george-newman-hawaiian-shirt?variant=67756715835605)
-    Availability: Not Available
-    Price: $70.00 USD
-  - [XL](https://shop.weirdal.com/products/george-newman-hawaiian-shirt?variant=67756715868373)
-    Availability: Not Available
-    Price: $70.00 USD
-  - [2XL](https://shop.weirdal.com/products/george-newman-hawaiian-shirt?variant=67756715901141)
-    Availability: Available
-    Price: $70.00 USD
-  - [3XL](https://shop.weirdal.com/products/george-newman-hawaiian-shirt?variant=67756715933909)
-    Availability: Not Available
-    Price: $70.00 USD
 - [UHF Bucket Hat](https://shop.weirdal.com/products/uhf-bucket-hat): 100% cotton bucket hat in medium denim with UHF logo embroidery
-  Updated: 2026-12-16T18:03:11Z
+  Updated: 2026-12-22T22:49:19Z
   Vendor: "Weird Al" Yankovic
   Product Type: Hat
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0804/1191/8549/files/WAY_0001_UHF-Bucket-Hat.png?v=1791909419
   Price: $40.00 USD
 - [Big Edna's Mug](https://shop.weirdal.com/products/big-ednas-mug): Ceramic 10oz mug featuring Big Edna's Burger World design.
-  Updated: 2026-12-16T18:03:12Z
+  Updated: 2026-12-22T22:49:19Z
   Vendor: "Weird Al" Yankovic
   Product Type: Mug
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0804/1191/8549/files/WAY_0006_Big-Edna-Mug.png?v=1791909419
   Price: $25.00 USD
 - [UHF Event Tee](https://shop.weirdal.com/products/uhf-event-tee): Exclusive t-shirt from the special UHF 37th Anniversary event in Los Angeles – few units remain! 100% US cotton heavyweight t-shirt in black, featuring a UHF event design.
-  Updated: 2026-12-17T23:13:38Z
+  Updated: 2026-12-26T16:34:27Z
   Vendor: "Weird Al" Yankovic
   Product Type: T-Shirt
   Availability: Available
@@ -663,21 +639,21 @@
     Availability: Not Available
     Price: $40.00 USD
 - [Weird Album Cup Set](https://shop.weirdal.com/products/weird-album-cup-set): Plastic 16oz novelty cup set, featuring Mandatory Fun, Straight Outta Lynwood, Bad Hair Day, and Dare to Be Stupid album art. Set of 4.
-  Updated: 2026-12-19T03:06:02Z
+  Updated: 2026-12-23T11:42:37Z
   Vendor: "Weird Al" Yankovic
   Product Type: Cups
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0804/1191/8549/files/WAYCupSet.png?v=1794604018
   Price: $15.00 USD
 - [Weird Al  Cards](https://shop.weirdal.com/products/weird-al--cards): Inside this highly collectible box are 10  CARDS featuring gloriously illustrated tributes to some of Al's greatest hits, parodies, and career decisions that somehow worked out. No repeats. No chasing. You get the whole weird collection in one glorious rip. Collecting has never been this easy! WARNING: Viewing may lead to quoting lyrics in public. Proceed at your own risk.
-  Updated: 2026-12-19T22:12:26Z
+  Updated: 2026-12-23T18:08:35Z
   Vendor: "Weird Al" Yankovic
   Product Type:  Cards
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0804/1191/8549/files/WAYTradingCards.png?v=1794604160
   Price: $10.00 USD
 - [UHF - Original Motion Picture Score on CD](https://shop.weirdal.com/products/official-uhf-score-soundtrack-37th-anniversary-cd): Music Composed and Arranged by John Du Prez Available now on CD for the first time since the original release of the movie! John Du Prez’s brilliant score, featuring big, symphonic sounds of major motion picture action sequences to the home-made TV jingles of Spatula City and Plots ‘R Us! Includes 15-page booklet Track Listing UHF Main Title The Big Ball Big Edna / Mash Potato Mountain / Harvey's Party Drive to U62 / Into The Studio / Philo's Atmospherics Day at U62 / Channel 8 / Finger Sting / The Janitor / My Mop Ray Of Hope / Noodles Fanfare / The Executives / Special Bulletin / Noodles Boot / Town Talk Spatula City Nutzy's Clubhouse Nutzy's Clubhouse #2 / Calliope Yums / Special Bulletin #2 Road Runner / Wheel Of Fish Philo's TV Show / Badgers / Conan The Librarian / U62's Success Promo Reel / Big Louie Sting / Harvey #1 / Philo Listens / Harvey #2 U62 Telethon / Telethon Band I / Fletcher Snaps / Telethon Band II / Teri's Kitchen / Telethon Band III / Stanley's Pizza Ghandi II / Teri & R.J. / Channel 8 Night / Thug's Fist The Fight Rambo Gun Sting / Supplies / Sam On Stilts / Stanley's Return Thrashed Thugs / Evil Fletcher Celebration Stanley's Trophy
-  Updated: 2026-12-19T20:54:56Z
+  Updated: 2026-12-26T10:11:39Z
   Vendor: "Weird Al" Yankovic
   Product Type: CD
   Availability: Available
@@ -687,38 +663,38 @@
 ## Collections
 
 - [Home page](https://shop.weirdal.com/collections/frontpage)
-  Updated: 2026-12-19T12:30:40Z
+  Updated: 2026-12-26T12:16:21Z
   Total Products: 39
 - [Apparel](https://shop.weirdal.com/collections/apparel)
-  Updated: 2026-12-19T12:30:40Z
+  Updated: 2026-12-26T12:16:21Z
   Total Products: 39
 - [Accessories](https://shop.weirdal.com/collections/accessories)
-  Updated: 2026-12-19T12:30:40Z
+  Updated: 2026-12-26T12:16:21Z
   Total Products: 21
 - [All](https://shop.weirdal.com/collections/all)
-  Updated: 2026-12-19T12:30:40Z
+  Updated: 2026-12-26T12:16:21Z
   Total Products: 64
 - [The Back Room](https://shop.weirdal.com/collections/the-back-room)
-  Updated: 2026-12-19T12:30:40Z
+  Updated: 2026-12-21T12:21:08Z
   Total Products: 15
 - [The Dare to Be Stupid Collection](https://shop.weirdal.com/collections/the-dare-to-be-stupid-collection)
   Updated: 2026-12-19T12:30:40Z
   Total Products: 4
 - [The Accordion Collection](https://shop.weirdal.com/collections/the-accordion-collection)
-  Updated: 2026-12-19T12:30:40Z
+  Updated: 2026-12-26T12:16:21Z
   Total Products: 6
 - [The Ladies Collection](https://shop.weirdal.com/collections/the-ladies-collection)
-  Updated: 2026-12-16T18:02:49Z
+  Updated: 2026-12-20T12:23:54Z
   Total Products: 4
 - [The Bigger & Weirder Collection](https://shop.weirdal.com/collections/the-bigger-weirder-collection)
-  Updated: 2026-12-19T12:30:40Z
+  Updated: 2026-12-26T12:16:21Z
   Total Products: 17
 - [Featured](https://shop.weirdal.com/collections/featured)
-  Updated: 2026-12-19T12:30:40Z
+  Updated: 2026-12-26T12:16:21Z
   Total Products: 49
 - [UHF](https://shop.weirdal.com/collections/uhf)
-  Updated: 2026-12-19T12:30:40Z
-  Total Products: 10
+  Updated: 2026-12-26T12:16:21Z
+  Total Products: 9
 - [World's Weirdest - Variant Covers](https://shop.weirdal.com/collections/variant-covers)
   Updated: 2026-12-16T18:02:49Z
   Total Products: 4
@@ -729,7 +705,7 @@
   Updated: 2026-12-16T18:02:49Z
   Total Products: 1
 - [Straight Outta Lynwood](https://shop.weirdal.com/collections/straight-outta-lynwood)
-  Updated: 2026-12-18T12:27:42Z
+  Updated: 2026-12-20T12:23:54Z
   Total Products: 5
 - [Straight Outta Lynwood 20th Anniversary](https://shop.weirdal.com/collections/straight-outta-lynwood-20th-anniversary)
   Updated: 2026-12-16T18:02:49Z
@@ -738,13 +714,13 @@
   Updated: 2026-12-16T18:02:49Z
   Total Products: 6
 - [Back in Stock](https://shop.weirdal.com/collections/back-in-stock)
-  Updated: 2026-12-19T12:30:40Z
-  Total Products: 10
+  Updated: 2026-12-26T12:16:21Z
+  Total Products: 9
 - [More Merch](https://shop.weirdal.com/collections/featured-copy)
-  Updated: 2026-12-19T12:30:40Z
+  Updated: 2026-12-26T12:16:21Z
   Total Products: 49
 - [Bigger & Weirder Tour Merch](https://shop.weirdal.com/collections/bigger-weirder-tour-merch)
-  Updated: 2026-12-19T12:30:40Z
+  Updated: 2026-12-26T12:16:21Z
   Total Products: 17
 
 ## Store Pages
