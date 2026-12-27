@@ -6,12 +6,12 @@
 - Timezone: Asia/Kolkata
 - Created At: 2026-06-05T05:13:07Z
 - Contact Email: kshivareskincare@gmail.com
-- Updated At: 2026-12-20T01:22:01.555Z
+- Updated At: 2026-12-27T01:34:13.863Z
 
 ## Products
 
 - [Shop Brightening Glow Serum & Face Serum](https://kshivare.in/products/brightening-glow-serum): Discover Kshivare Brightening Glow Serum, a nourishing face serum designed to hydrate skin and promote a brighter, smoother and radiant-looking complexion. Buy Now!
-  Updated: 2026-12-18T05:10:37Z
+  Updated: 2026-12-25T14:16:16Z
   Vendor: Kshivare Pure
   Product Type: Face Serum
   Availability: Available
@@ -38,7 +38,7 @@
     Availability: Available
     Price: ₹299.00 INR
 - [Hydra Rich Body Cream & Body Cream for Dry Skin](https://kshivare.in/products/hydra-rich-body-cream): Discover Kshivare Hydra Rich Body Cream, enriched with nourishing oils and butters to deeply moisturise dry skin and keep it soft and smooth. Shop Now!
-  Updated: 2026-12-18T05:25:50Z
+  Updated: 2026-12-22T05:39:26Z
   Vendor: Kshivare Pure
   Product Type: Body Cream
   Availability: Available
@@ -77,7 +77,7 @@
     Availability: Available
     Price: ₹319.00 INR
 - [Shop Barrier Balance Cleanser & Face Cleanser](https://kshivare.in/products/barrier-balance-cleanser): Discover Kshivare Barrier Balance Cleanser, a gentle face cleanser that removes impurities while maintaining skin hydration and supporting the skin barrier. Buy Now!
-  Updated: 2026-12-18T05:08:09Z
+  Updated: 2026-12-25T14:16:18Z
   Vendor: Kshivare Pure
   Product Type: Face & Body Cleanser
   Availability: Available
@@ -101,35 +101,35 @@
     Availability: Available
     Price: ₹299.00 INR
 - [Glowing Skin Combo](https://kshivare.in/products/glowing-skin-combo): Glowing skin routine: gentle cleanser, brightening serum for dullness and uneven tone, face & body lotion, plus a free barrier face cream. Christmas price ₹827.
-  Updated: 2026-12-18T05:08:13Z
+  Updated: 2026-12-25T14:16:26Z
   Vendor: Kshivare | Skin Wellness
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1014/2983/8100/files/kshivare-glowing-skin-combo-skincare-set.jpg_949dc303-c22f-48e1-821d-f77a734248c5.jpg?v=1796621374
   Price: ₹827.00 INR
 - [Anti-Aging Combo](https://kshivare.in/products/anti-aging-combo): Cleanser, Hydrating Anti-Ageing Serum and Anti Aging Rice Face Cream for the look of fine lines, plus a free Moisture Boost lotion. Christmas price ₹867.
-  Updated: 2026-12-18T05:08:16Z
+  Updated: 2026-12-25T14:16:26Z
   Vendor: Kshivare | Skin Wellness
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1014/2983/8100/files/kshivare-anti-aging-combo-skincare-set.jpg_6a86fcfe-acd6-4ec4-ae7d-1b581285a5b3.jpg?v=1796471272
   Price: ₹867.00 INR
 - [Dry Skin Combo](https://kshivare.in/products/dry-skin-combo): Dry skin routine for face and body: gentle cleanser, brightening serum and barrier face cream, plus a free Hydra Rich Body Cream. Christmas price ₹977.
-  Updated: 2026-12-17T12:37:41Z
+  Updated: 2026-12-25T14:16:26Z
   Vendor: Kshivare | Skin Wellness
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1014/2983/8100/files/kshivare-dry-skin-combo-skincare-set.jpg_54072c67-c1c3-41e6-a605-a1dddfd2b9f1.jpg?v=1796620958
   Price: ₹977.00 INR
 - [AM Routine Combo](https://kshivare.in/products/am-routine-combo): Morning skincare routine: gentle cleanser, brightening serum and face & body lotion, plus a free Hydra Rich Body Cream. Christmas price ₹827.
-  Updated: 2026-12-18T05:08:11Z
+  Updated: 2026-12-25T14:16:26Z
   Vendor: Kshivare | Skin Wellness
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1014/2983/8100/files/kshivare-am-routine-combo-morning-skincare-set.jpg_f02c4035-c0b0-4adf-8e4d-f0befd49679f.jpg?v=1796470743
   Price: ₹827.00 INR
 - [PM Routine Combo](https://kshivare.in/products/pm-routine-combo): Night skincare routine: gentle cleanser, Hydrating Anti-Aging Serum and Barrier Restore Face Cream, plus a free rice face cream. Christmas price ₹937.
-  Updated: 2026-12-18T05:08:16Z
+  Updated: 2026-12-25T14:16:26Z
   Vendor: Kshivare | Skin Wellness
   Product Type: 
   Availability: Available
@@ -139,7 +139,7 @@
 ## Collections
 
 - [Collection Page](https://kshivare.in/collections/frontpage)
-  Updated: 2026-12-16T20:22:44Z
+  Updated: 2026-12-26T12:15:15Z
   Total Products: 1
 - [Brightening Glow Serum](https://kshivare.in/collections/brightening-glow-serum): Skin doesn't brighten overnight. It brightens when it is well cared for. RiceBright Serum is a daily face serum that helps improve the dullness and uneven skin tone while supporting your skin's natural barrier. Built around Rice Bran Oil, Niacinamide, Alpha-Arbutin and Licorice. The formula combines nourishing plant lipids with proven skincare actives to leave skin looking brighter, smoother and comfortably hydrated. At Kshivare, we believe healthy skin begins beneath the surface. That's why every formulation is designed to nourish the skin barrier first, so your skin feels stronger, softer and naturally radiant over time. Why You'll Love It Helps reduce the dullness and uneven skin tone Supports the skin's natural moisture barrier Leaves skin feeling soft, smooth and well-nourished Lightweight texture that absorbs comfortably without a greasy finish Suitable for everyday use as part of your morning or evening routine Rooted in Ingredients That Matter Rice Bran OilA nutrient-rich botanical oil that helps nourish the skin and support a healthy-looking barrier. NiacinamideHelps improve the uneven skin tone while supporting smoother, more resilient skin. Alpha-Arbutin & LicoriceWork together to promote a brighter, more even-looking complexion. Rosehip Oil & Olive-Derived SqualaneHelp replenish moisture and leave skin feeling soft, supple and comfortable. Tranexamic AcidSupports a more even-looking complexion as part of your daily skincare routine. Texture A lightweight serum that spreads easily, absorbs quickly and layers effortlessly beneath your moisturiser without feeling heavy. Suitable For Normal, dry and combination skin, especially skin that appears dull, uneven or tired. How to Use Apply 2-3 drops to cleansed face and neck. Gently massage until absorbed, then follow with your moisturiser. If using during the day, finish with sunscreen. Rooted Wellness Every Kshivare formulation begins with respect for the skin's natural barrier. Inspired by Indian botanicals and refined through thoughtful formulation science, RiceBright Serum nourishes the skin from its roots, helping reveal healthy-looking radiance that lasts.
   Updated: 2026-12-16T20:22:44Z
@@ -148,10 +148,10 @@
   Updated: 2026-12-16T20:22:44Z
   Total Products: 0
 - [Face Care](https://kshivare.in/collections/face-care): Explore Kshivare face care, including cleansers, serums and face creams made with plant oils, butters and thoughtfully chosen skincare ingredients.
-  Updated: 2026-12-16T20:22:44Z
+  Updated: 2026-12-26T12:15:15Z
   Total Products: 6
 - [Body Care](https://kshivare.in/collections/body-care): Explore Kshivare body care with Sunblessed lotion and Kokum Rich body cream, made with sunflower oil, kokum butter and nourishing plant oils.
-  Updated: 2026-12-16T20:22:44Z
+  Updated: 2026-12-26T12:15:15Z
   Total Products: 3
 
 ## Blogs
@@ -189,6 +189,14 @@
     Updated: 2026-12-16T06:59:56Z
     Author: kshivare Admin
     Tags: barrier repair cream, barrier repair moisturizer, best moisturizer for sensitive skin, damaged skin barrier, gentle cleanser for sensitive skin, how to repair skin barrier, moisturizer for sensitive dry skin, moisturizer for sensitive skin, sensitive skin moisturizer, skin barrier, skin barrier repair cream, what is sensitive skin, what is skin barrier
+  - [Night Skincare Routine for Winter: 4 Essential Steps](https://kshivare.in/blogs/news/night-skincare-routine-for-winter): Night Skincare Routine for Winter: 4 Essential Steps
+    Updated: 2026-12-21T10:58:33Z
+    Author: kshivare Admin
+    Tags: anti aging night cream, Antiageing Rice Cream, best serum for night, night cream for dry skin, night cream for glowing skin, night cream for oily skin, night skincare routine, Night Skincare Routine for Winter, pm skincare routine
+  - [Skincare Routine for 2027: 3 Simple Steps to Follow](https://kshivare.in/blogs/news/skincare-routine-2027): Skincare Routine for 2027: 3 Simple Steps to Follow
+    Updated: 2026-12-23T06:41:50Z
+    Author: kshivare Admin
+    Tags: Barrier Balance Cleanser, Barrier Restore Face Cream, best serum for face, body lotion for winter, new year resolution ideas, skin care routine for beginners, skin care routine for men, Skincare Routine
 
 ## Store Pages
 
