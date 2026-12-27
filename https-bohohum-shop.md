@@ -6,7 +6,7 @@
 - Timezone: America/New_York
 - Created At: 2025-10-03T21:41:59Z
 - Contact Email: contact@greenwich-emporium.com
-- Updated At: 2026-12-19T01:27:08.540Z
+- Updated At: 2026-12-27T01:11:00.877Z
 
 ## Products
 
@@ -164,52 +164,6 @@
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0689/8765/0183/files/b808eb94-d367-417e-aee8-5995b2237222-Max-Origin.webp?v=1794484527
     Price: $79.63 USD
-- [Boho Chic Button-Down Ruffled High-Low Maxi Dress](https://bohohum.shop/products/boho-chic-button-down-ruffled-high-low-maxi-dress): Features:Buttoned,Ruffled Stretch:No stretch Body:Not lined Material composition:100% polyester Care instructions:Machine wash cold. Tumble dry low. Imported Product Measurements (Measurements by inches) & Size Conversion Size Length Waist Hip Bust S 45.3 31.5 38.6 37 M 45.3 33.1 40.2 38.6 L 45.3 35.4 42.5 40.9 XL 45.3 37.8 44.9 43.3 XXL 45.3 40.2 47.2 45.7
-  Updated: 2026-12-16T17:23:07Z
-  Vendor: Trendsi
-  Product Type: 
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0689/8765/0183/files/d3d01fffe9d24350bd47f4162e61e332-Max-Origin.webp?v=1794484585
-  - [Pale Blush / S](https://bohohum.shop/products/boho-chic-button-down-ruffled-high-low-maxi-dress?variant=46508855197831)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0689/8765/0183/files/d3d01fffe9d24350bd47f4162e61e332-Max-Origin.webp?v=1794484585
-    Price: $70.45 USD
-  - [Pale Blush / M](https://bohohum.shop/products/boho-chic-button-down-ruffled-high-low-maxi-dress?variant=46508855230599)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0689/8765/0183/files/d3d01fffe9d24350bd47f4162e61e332-Max-Origin.webp?v=1794484585
-    Price: $70.45 USD
-  - [Pale Blush / L](https://bohohum.shop/products/boho-chic-button-down-ruffled-high-low-maxi-dress?variant=46508855263367)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0689/8765/0183/files/d3d01fffe9d24350bd47f4162e61e332-Max-Origin.webp?v=1794484585
-    Price: $70.45 USD
-  - [Pale Blush / XL](https://bohohum.shop/products/boho-chic-button-down-ruffled-high-low-maxi-dress?variant=46508855296135)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0689/8765/0183/files/d3d01fffe9d24350bd47f4162e61e332-Max-Origin.webp?v=1794484585
-    Price: $70.45 USD
-  - [Pale Blush / XXL](https://bohohum.shop/products/boho-chic-button-down-ruffled-high-low-maxi-dress?variant=46508855328903)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0689/8765/0183/files/d3d01fffe9d24350bd47f4162e61e332-Max-Origin.webp?v=1794484585
-    Price: $70.45 USD
-  - [White / S](https://bohohum.shop/products/boho-chic-button-down-ruffled-high-low-maxi-dress?variant=46508855361671)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0689/8765/0183/files/612c16df62984502979faef1608165bf-Max-Origin.webp?v=1794484585
-    Price: $70.45 USD
-  - [White / M](https://bohohum.shop/products/boho-chic-button-down-ruffled-high-low-maxi-dress?variant=46508855394439)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0689/8765/0183/files/612c16df62984502979faef1608165bf-Max-Origin.webp?v=1794484585
-    Price: $70.45 USD
-  - [White / L](https://bohohum.shop/products/boho-chic-button-down-ruffled-high-low-maxi-dress?variant=46508855427207)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0689/8765/0183/files/612c16df62984502979faef1608165bf-Max-Origin.webp?v=1794484585
-    Price: $70.45 USD
-  - [White / XL](https://bohohum.shop/products/boho-chic-button-down-ruffled-high-low-maxi-dress?variant=46508855459975)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0689/8765/0183/files/612c16df62984502979faef1608165bf-Max-Origin.webp?v=1794484585
-    Price: $70.45 USD
-  - [White / XXL](https://bohohum.shop/products/boho-chic-button-down-ruffled-high-low-maxi-dress?variant=46508855492743)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0689/8765/0183/files/612c16df62984502979faef1608165bf-Max-Origin.webp?v=1794484585
-    Price: $70.45 USD
 - [Boho Geometric Print Ruched Drawstring Mini Dress](https://bohohum.shop/products/boho-geometric-print-ruched-drawstring-mini-dress): Features:Drawstring,Tied,Ruffled,Backless Fit type:Bodycon Stretch:Moderate stretch Material composition:Polyester ≥95% Care instructions:Hand wash cold. Do not tumble dry. Imported Product Measurements (Measurements by inches) & Size Conversion Size Length Bust S 31.5 31.5 M 31.9 33.1 L 32.3 35.4 XL 32.7 37.8 2XL 33.1 40.2
   Updated: 2026-12-16T17:23:08Z
   Vendor: Trendsi
@@ -545,7 +499,7 @@
     Image: https://cdn.shopify.com/s/files/1/0689/8765/0183/files/592f363f-c58d-408a-9962-c605f1378910-Max-Origin.webp?v=1794485900
     Price: $40.12 USD
 - [Decorative Button Longline Coat](https://bohohum.shop/products/decorative-button-longline-coat): Features:Pocketed,Decorative Button,Double-breasted Thickness:Thick Body:Lined Material composition:100% polyester Care instructions:Machine wash cold. Tumble dry low. Imported Product Measurements (Measurements by inches) & Size Conversion Size Top Length Bust Sleeve Length S 49.6 40.2 24 M 50 41.7 24.4 L 50.4 44.1 24.8 XL 50.8 46.5 25.2 XXL 51.2 48.8 25.6
-  Updated: 2026-12-16T17:23:12Z
+  Updated: 2026-12-22T00:05:33Z
   Vendor: Trendsi
   Product Type: 
   Availability: Available
@@ -1451,7 +1405,7 @@
     Image: https://cdn.shopify.com/s/files/1/0689/8765/0183/files/b53e2aa5-eb47-40e7-9279-6bf21d1c5c34-Max.jpg?v=1794487855
     Price: $71.85 USD
 - [Halter Neck Wide Leg Jumpsuit](https://bohohum.shop/products/halter-neck-wide-leg-jumpsuit): Features:Buttoned Material composition:95% polyester, 5% elastane Care instructions:Machine wash cold. Tumble dry low. Imported Product Measurements (Measurements by inches) & Size Conversion Size Waist Bust Top Length Hip S 23.6-38.6 26-35.4 57.9 42.9 M 25.2-40.2 27.6-37 58.3 44.5 L 27.6-42.5 29.9-39.4 59.3 46.9 XL 29.9-44.9 32.3-41.7 60 49.2
-  Updated: 2026-12-16T17:23:24Z
+  Updated: 2026-12-25T09:21:02Z
   Vendor: Trendsi
   Product Type: 
   Availability: Available
@@ -1918,7 +1872,7 @@
     Image: https://cdn.shopify.com/s/files/1/0689/8765/0183/files/c22d194a71bb452cb2ec4851f9127b69-Max-Origin.webp?v=1794489081
     Price: $15.78 USD
 - [18K Gold-Plated Five Layered Necklace](https://bohohum.shop/products/18k-gold-plated-five-layered-necklace): Pieces:1-piece Material:18K Gold-Plated,Alloy Care instructions:Avoid wearing during exercise, as sweat will react with the jewelry to produce silver chloride and copper sulfide, which causes the jewelry to deteriorate and corrode over time. Imported Product Measurements (Measurements by inches) & Size Conversion Size Chain length Extension chain length onesize 14.6 2
-  Updated: 2026-12-18T01:26:45Z
+  Updated: 2026-12-19T05:51:15Z
   Vendor: Trendsi
   Product Type: 
   Availability: Available
@@ -2021,7 +1975,7 @@
     Image: https://cdn.shopify.com/s/files/1/0689/8765/0183/files/7c79063a-f41d-41d1-9b77-b3f11c6bb127-Max-Origin.webp?v=1796935017
     Price: $60.10 USD
 - [Cable-Knit Batwing Sleeve Sweater](https://bohohum.shop/products/cable-knit-batwing-sleeve-sweater): Features:Basic style Stretch:Slightly stretchy Material composition:100% polyester Care instructions:Machine wash cold. Tumble dry low. Imported Product Measurements (Measurements by inches) & Size Conversion Size Bust Top Length Sleeve Length S 45.7 23.6 12.6 M 47.2 24 12.8 L 49.6 24.4 13 XL 52 24.8 13.2
-  Updated: 2026-12-16T17:23:34Z
+  Updated: 2026-12-26T23:22:56Z
   Vendor: Trendsi
   Product Type: 
   Availability: Available
@@ -2107,7 +2061,7 @@
     Image: https://cdn.shopify.com/s/files/1/0689/8765/0183/files/b5d6110b88b9f51dcf07b976d17bbe52-14797a58-v3-Max-Origin.webp?v=1796935332
     Price: $40.92 USD
 - [Full Size Fuzzy V-Neck Button-Side Sweater Dress Plus Size](https://bohohum.shop/products/full-size-fuzzy-v-neck-button-side-sweater-dress-plus-size): Features:Slit,Decorative Button Fit type:Relaxed fit Includes:Accessories not included Stretch:Slightly stretchy Material composition:100% Polyester Care instructions:Hand wash cold. Do not tumble dry. Imported Product Measurements (Measurements by inches) & Size Conversion Size Bust Shoulder Sleeve Length S 36.2 15.4 24.8 M 38.2 15.9 25.2 L 44.1 16.5 25.6 XL 46.1 17.1 26 2XL 47.2 17.7 26.4 3XL 49.2 18.3 26.8
-  Updated: 2026-12-16T17:23:35Z
+  Updated: 2026-12-20T01:38:26Z
   Vendor: Trendsi
   Product Type: 
   Availability: Available
@@ -2185,7 +2139,7 @@
     Image: https://cdn.shopify.com/s/files/1/0689/8765/0183/files/85356dfed1597b72920585ec5498d102-e4e80d96-v3-erase-Max-Origin.webp?v=1796935363
     Price: $52.52 USD
 - [V-Neck Leopard Print Sweater](https://bohohum.shop/products/v-neck-leopard-print-sweater): Features:Asymmetrical,Ribbed,Oversized Fit type:Oversized Stretch:Slightly stretchy Material composition:100% acrylic Care instructions:Hand wash cold. Do not tumble dry. Imported Product Measurements (Measurements by inches) & Size Conversion Size Bust Top Length S 44.1 26.8 M 45.7 27.2 L 48 27.6 XL 50.4 28
-  Updated: 2026-12-16T17:23:35Z
+  Updated: 2026-12-23T21:39:17Z
   Vendor: Trendsi
   Product Type: 
   Availability: Available
@@ -2303,7 +2257,7 @@
     Image: https://cdn.shopify.com/s/files/1/0689/8765/0183/files/5c83a7c1-5233-46f1-b2a6-252487e0a2dd-Max-Origin.webp?v=1796935431
     Price: $44.50 USD
 - [Multi-Color Striped Short Sleeve Pullover Sweater](https://bohohum.shop/products/multi-color-striped-short-sleeve-pullover-sweater): Features:Basic style Stretch:Stretchy Material composition:100% acrylic Care instructions:Machine wash cold. Tumble dry low. Imported Product Measurements (Measurements by inches) & Size Conversion Size Top Length Bust Sleeve Length S 22.8 42.1 7.5 M 23.6 44.5 7.5 L 24.4 46.9 7.5 XL 25.2 50 7.5
-  Updated: 2026-12-17T23:40:56Z
+  Updated: 2026-12-21T17:10:58Z
   Vendor: Trendsi
   Product Type: 
   Availability: Available
@@ -2325,7 +2279,7 @@
     Image: https://cdn.shopify.com/s/files/1/0689/8765/0183/files/d09b0462-be27-4136-a3da-a35eb41e4f04-Max-Origin.webp?v=1797269800
     Price: $56.02 USD
 - [Full Size Boho Chic Leopard Print Fringe Trim Cardigan Plus Size](https://bohohum.shop/products/full-size-boho-chic-leopard-print-fringe-trim-cardigan-plus-size): Features:Fringe,Tassel Fit type:Relaxed fit Includes:Accessories not included Stretch:No stretch Material composition:100% Polyester Care instructions:Hand wash cold. Do not tumble dry. Imported Product Measurements (Measurements by inches) & Size Conversion Size Bust Top Length Sleeve Length S 38.6 26 23.6 M 40.2 26.8 24 L 41.7 27.6 24.4 XL 43.3 28.3 24.8 2XL 44.9 29.1 25.2 3XL 46.5 29.9 25.6
-  Updated: 2026-12-16T17:23:36Z
+  Updated: 2026-12-24T16:17:16Z
   Vendor: Trendsi
   Product Type: 
   Availability: Available
@@ -2459,7 +2413,7 @@
     Image: https://cdn.shopify.com/s/files/1/0689/8765/0183/files/a24c79039fe24faf83908c1eef9f4000-Max-Origin.webp?v=1797270244
     Price: $51.94 USD
 - [Vintage Washed Slim-Fit Denim Jacket](https://bohohum.shop/products/vintage-washed-slim-fit-denim-jacket): Features:Basic style,Buttoned Stretch:No stretch Material composition:95%cotton,5%spandex Care instructions:Machine wash cold. Tumble dry low. Imported Product Measurements (Measurements by inches) & Size Conversion Size Top Length Bust Sleeve Length S 22 37.4 23.6 M 22.8 39.4 24 L 23.6 41.3 24.4 XL 24.4 43.3 24.8 2XL 25.2 45.3 25.2
-  Updated: 2026-12-16T17:23:38Z
+  Updated: 2026-12-21T20:37:37Z
   Vendor: Trendsi
   Product Type: 
   Availability: Available
@@ -2511,7 +2465,7 @@
     Image: https://cdn.shopify.com/s/files/1/0689/8765/0183/files/a98dbb94541f498d8d966826745509ee-Max-Origin.webp?v=1797270285
     Price: $52.18 USD
 - [Double-Breasted Ruffle Hem Jacket](https://bohohum.shop/products/double-breasted-ruffle-hem-jacket): Features:Double-breasted,Ruffled,Seam detail,Buttoned Fit type:Regular type Includes:Accessories not included Closure type:Double-breasted Thickness:Normal Body:Not lined Material composition:100% Polyester Care instructions:Hand wash cold. Do not tumble dry. Imported Product Measurements (Measurements by inches) & Size Conversion Size Bust Top Length Sleeve Length Shoulder S 37.8 26 22.8 15.7 M 39.4 26.4 23.2 16.1 L 41.7 26.8 23.6 16.5 XL 44.1 27.2 24 16.9 2XL 46.5 27.6 24.4 17.3
-  Updated: 2026-12-16T17:23:39Z
+  Updated: 2026-12-26T21:50:41Z
   Vendor: Trendsi
   Product Type: 
   Availability: Available
@@ -2909,7 +2863,7 @@
     Image: https://cdn.shopify.com/s/files/1/0689/8765/0183/files/9a7eb91803bd3f898b9f2c01fa75f903-de3a7f13-v3-Max-Origin.webp?v=1797270446
     Price: $41.66 USD
 - [Leopard Print Fuzzy Longline Outerwear](https://bohohum.shop/products/leopard-print-fuzzy-longline-outerwear): Features:Thermal Fit type:Regular type Closure type:Open front Thickness:Thick Body:Lined Material composition:100% Polyester Care instructions:Hand wash cold. Do not tumble dry. Imported Product Measurements (Measurements by inches) & Size Conversion Size Bust Sleeve Length Top Length S 39.4 22.4 31.5 M 40.9 22.8 31.9 L 43.3 23.2 32.3 XL 45.7 23.6 32.7 2XL 48 24 33.1
-  Updated: 2026-12-16T17:23:40Z
+  Updated: 2026-12-26T17:05:27Z
   Vendor: Trendsi
   Product Type: 
   Availability: Available
@@ -2955,7 +2909,7 @@
     Image: https://cdn.shopify.com/s/files/1/0689/8765/0183/files/ad99ebd3fed5003e9cb03c0936cee7aa-v3-gen-Max-Origin.webp?v=1797270472
     Price: $36.90 USD
 - [Double Breasted Longline Coat](https://bohohum.shop/products/double-breasted-longline-coat): Features:Double-breasted,Seam detail,Belted Fit type:Relaxed fit Includes:Belted Closure type:Double-breasted Thickness:Normal Body:Not lined Material composition:100% Polyester Care instructions:Hand wash cold. Do not tumble dry. Imported Product Measurements (Measurements by inches) & Size Conversion Size Top Length Bust Sleeve Length S 43.7 45.7 25.6 M 44.1 47.2 26 L 44.5 48.8 26.4
-  Updated: 2026-12-16T17:23:41Z
+  Updated: 2026-12-20T19:48:35Z
   Vendor: Trendsi
   Product Type: 
   Availability: Available
@@ -3198,14 +3152,14 @@
   Updated: 2026-12-16T17:23:06Z
   Total Products: 6
 - [Sweaters](https://bohohum.shop/collections/sweaters)
-  Updated: 2026-12-16T17:23:06Z
-  Total Products: 4
+  Updated: 2026-12-26T18:34:19Z
+  Total Products: 13
 - [Tops](https://bohohum.shop/collections/tops)
-  Updated: 2026-12-16T17:23:06Z
-  Total Products: 5
+  Updated: 2026-12-26T18:27:34Z
+  Total Products: 7
 - [Dresses](https://bohohum.shop/collections/dresses)
-  Updated: 2026-12-16T17:23:06Z
-  Total Products: 18
+  Updated: 2026-12-26T18:43:59Z
+  Total Products: 21
 - [Jumpsuits & Rompers](https://bohohum.shop/collections/jumpsuits-rompers)
   Updated: 2026-12-16T17:23:06Z
   Total Products: 10
@@ -3216,47 +3170,47 @@
   Updated: 2026-12-16T17:23:06Z
   Total Products: 9
 - [jewelry](https://bohohum.shop/collections/jewellery)
-  Updated: 2026-12-16T17:23:06Z
-  Total Products: 6
+  Updated: 2026-12-26T18:38:49Z
+  Total Products: 9
 - [Bags](https://bohohum.shop/collections/bags)
-  Updated: 2026-12-16T17:23:06Z
-  Total Products: 3
+  Updated: 2026-12-26T18:36:16Z
+  Total Products: 8
 
 ## Store Pages
 
 - [Contact Us | Greenwich Emporium Customer Support](https://bohohum.shop/pages/contact-us): We'd love to hear from you. Whether you have a question about an order, need help choosing the perfect piece, or want to know more about our polici...
-  Updated: 2026-11-10T09:05:23Z
+  Updated: 2026-12-21T13:18:21Z
 - [Your Privacy Choices](https://bohohum.shop/pages/data-sharing-opt-out): As described in our Privacy Policy, we collect personal information from your interactions with us and our website, including through cookies and s...
   Updated: 2026-01-28T17:35:34Z
 - [Terms of Service](https://bohohum.shop/pages/terms-of-service): Last Updated: July 2026 Welcome to Bohohum. These Terms of Service ("Terms") govern your use of www.bohohum.shop (the "Website"), operated by Kahn ...
-  Updated: 2026-11-10T09:10:09Z
+  Updated: 2026-12-21T13:24:57Z
 - [Track Your Order](https://bohohum.shop/pages/track-your-order)
   Updated: 2025-10-15T14:32:54Z
 - [Returns & Refund Policy](https://bohohum.shop/pages/returns-refund-policy): We want you to love what you ordered. If something isn't right, this policy explains how returns, exchanges, and refunds work at Bohohum. Return Wi...
-  Updated: 2026-11-10T08:22:20Z
+  Updated: 2026-12-21T13:25:50Z
 - [Shipping Policy](https://bohohum.shop/pages/shipping): This Shipping Policy explains how orders placed on www.bohohum.shop are processed, shipped, and delivered. By placing an order with Bohohum, you ag...
-  Updated: 2026-11-10T09:11:43Z
+  Updated: 2026-12-21T13:24:28Z
 - [Frequently Asked Questions (FAQs) | Greenwich Emporium](https://bohohum.shop/pages/faqs): We want your shopping experience at Bohohum to feel simple, transparent, and enjoyable. Below, you’ll find answers to our most common customer ques...
   Updated: 2026-11-10T09:03:16Z
 - [About Us | The Story of Greenwich Emporium](https://bohohum.shop/pages/about-us): Bohemian Style From Yesterday, Reimagined for Today. Welcome to Bohohum, where personal style has room to be expressive, relaxed, and entirely your...
-  Updated: 2026-11-20T13:55:29Z
+  Updated: 2026-12-21T13:19:18Z
 - [Secure Checkout](https://bohohum.shop/pages/secure-checkout): Your security is a priority at Bohohum. This page explains the measures we use to keep your personal and payment information safe every time you sh...
-  Updated: 2026-11-10T08:45:38Z
+  Updated: 2026-12-21T13:23:34Z
 - [Billing Policy](https://bohohum.shop/pages/billing-policy): This Billing Policy explains how payments, charges, and billing matters are handled at Bohohum. Accepted Payment Methods We accept the following pa...
-  Updated: 2026-11-10T08:38:26Z
+  Updated: 2026-12-21T13:25:38Z
 - [Women's Size Chart & Fit Guide](https://bohohum.shop/pages/size-chart): 
   Updated: 2026-08-20T06:29:39Z
 
 ## Policies
 
 - [Privacy Policy](https://bohohum.shop/policies/privacy-policy)
-  Updated: 2026-11-10T09:13:45Z
+  Updated: 2026-12-21T13:21:41Z
 - [Shipping Policy](https://bohohum.shop/policies/shipping-policy)
-  Updated: 2026-11-10T09:11:01Z
+  Updated: 2026-12-21T13:22:33Z
 - [Refund Policy](https://bohohum.shop/policies/refund-policy)
-  Updated: 2026-11-10T08:21:47Z
+  Updated: 2026-12-21T13:21:30Z
 - [Terms of Service](https://bohohum.shop/policies/terms-of-service)
-  Updated: 2026-11-10T09:10:39Z
+  Updated: 2026-12-21T13:21:52Z
 - [Contact Information](https://bohohum.shop/policies/contact-information)
   Updated: 2026-11-09T06:33:59Z
 
