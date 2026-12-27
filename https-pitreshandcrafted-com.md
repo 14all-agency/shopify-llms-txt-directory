@@ -6,12 +6,12 @@
 - Timezone: America/Chicago
 - Created At: 2026-06-20T19:56:13Z
 - Contact Email: pitreshandcrafted2025@gmail.com
-- Updated At: 2026-12-19T01:46:14.757Z
+- Updated At: 2026-12-27T01:14:46.472Z
 
 ## Products
 
-- [Handcrafted Cypress Knee Wooden Bracelet Display Rack | Rustic Stand](https://pitreshandcrafted.com/products/natural-cypress-knee-bracelet-display-rack-rustic-wooden): Handcrafted Louisiana cypress knee bracelet display rack. Torched rustic wood stand, splinter-free sealed finish, and multiple sizes for boutiques or dressers.
-  Updated: 2026-12-17T18:55:12Z
+- [Cypress Knee Bracelet Display Rack | Rustic Louisiana Wood](https://pitreshandcrafted.com/products/natural-cypress-knee-bracelet-display-rack-rustic-wooden): Showcase bracelets with a handcrafted cypress knee bracelet display rack. Smooth, sealed Louisiana bald cypress in unique shapes and sizes from 7 to 42 inches.
+  Updated: 2026-12-25T00:42:50Z
   Vendor: PITRESHANDCRAFTED
   Product Type: Jewelry Stand & Display
   Availability: Available
@@ -47,7 +47,7 @@
     Availability: Available
     Price: $170.00 USD
 - [Handcrafted Alligator Tooth Charm Bracelet | pitreshandcrafted](https://pitreshandcrafted.com/products/genuine-alligator-tooth-charm-beaded-bracelet): Genuine Alligator Tooth Charm Beaded Bracelet – Handmade with raw crystals and chakra glass. Features natural wood or lava beads for essential oils. Shop now!
-  Updated: 2026-12-17T12:12:39Z
+  Updated: 2026-12-24T03:46:21Z
   Vendor: PITRESHANDCRAFTED
   Product Type: Beaded Bracelet
   Availability: Available
@@ -77,14 +77,14 @@
     Image: https://cdn.shopify.com/s/files/1/0824/2518/4484/files/31bbd54348b337374128a291cd1dbc4f5b886f30ee143f881189cb9e0fb016d0.jpg?v=1794797081
     Price: $13.00 USD
 - [Handcrafted Louisiana Alligator Paw Necklace | pitreshandcrafted](https://pitreshandcrafted.com/products/authentic-louisiana-alligator-paw-necklace-genuine-foot): Authentic Louisiana Alligator Paw Necklace offers a unique, genuine alligator paw pendant with adjustable cord. Handcrafted in Louisiana. Shop now!
-  Updated: 2026-12-17T12:12:36Z
+  Updated: 2026-12-24T12:30:04Z
   Vendor: PITRESHANDCRAFTED
   Product Type: Pendant/Charm Necklace
   Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0824/2518/4484/files/9aabb527323b6e04ab9281b2ee8ea72e6acbd4c1d57579ae939250885c44c9d9.png?v=1796663463
+  Image: https://cdn.shopify.com/s/files/1/0824/2518/4484/files/9aabb527323b6e04ab9281b2ee8ea72e6acbd4c1d57579ae939250885c44c9d9.png?v=1798115380
   Price: $15.00 USD
 - [Macrame Alligator Tooth Jewelry Set of 4 | PITRESHANDCRAFTED](https://pitreshandcrafted.com/products/earth-tone-macrame-alligator-tooth-boho-jewelry-set-of-4): Shop authentic Louisiana earth tone macrame alligator tooth jewelry sets of 4. Handwoven in neutral shades with real, naturally processed gator teeth.
-  Updated: 2026-12-17T23:24:56Z
+  Updated: 2026-12-24T03:46:19Z
   Vendor: PITRESHANDCRAFTED
   Product Type: Jewelry Set
   Availability: Available
@@ -102,7 +102,7 @@
     Image: https://cdn.shopify.com/s/files/1/0824/2518/4484/files/b3b2f03b85f7db03c253cd6f0b8f6f32371805ba8c098f29cfeac2effa87365a.jpg?v=1786019676
     Price: $12.00 USD
 - [Real Alligator Tooth Necklace - Kids Braided Leather Cord | Pitres](https://pitreshandcrafted.com/products/real-alligator-tooth-necklace-black-multicolored-leather): Shop genuine alligator tooth necklaces on durable 18-inch braided leather cords in black or vibrant colors. Authentic Louisiana gator pendant made for kids.
-  Updated: 2026-12-17T23:29:18Z
+  Updated: 2026-12-24T03:46:21Z
   Vendor: PITRESHANDCRAFTED
   Product Type: Kids Necklace - Kids
   Availability: Available
@@ -123,7 +123,7 @@
   Image: https://cdn.shopify.com/s/files/1/0824/2518/4484/files/3847f903893dc4d939b79862f1ed666511108388643d5e83f8af58a9aba8d60b.jpg?v=1786019691
   Price: $15.00 USD
 - [Rustic Wood Jewelry Organizer Stand | Cypress Knee Necklace Holder](https://pitreshandcrafted.com/products/rustic-cypress-knee-jewelry-display-natural-wood-earring-ring-organizer): Organize necklaces, rings, and bracelets with handcrafted cypress knee jewelry display stands. Solid natural wood, tangle-free hooks, and unique rustic decor.
-  Updated: 2026-12-17T18:49:54Z
+  Updated: 2026-12-24T03:54:19Z
   Vendor: PITRESHANDCRAFTED
   Product Type: Jewelry Stand & Display
   Availability: Available
@@ -149,11 +149,11 @@
     Image: https://cdn.shopify.com/s/files/1/0824/2518/4484/files/3195d9515bb165647c3a0c98a4b628b892a727e6eac39e1800827240687ff3fd.jpg?v=1794797189
     Price: $145.00 USD
 - [Handcrafted Real Louisiana Alligator Head | pitreshandcrafted](https://pitreshandcrafted.com/products/real-louisiana-alligator-head-taxidermy-cajun-heritage-desk-decor): Real Louisiana Alligator Head Taxidermy offers an authentic slice of bayou heritage with museum-quality craftsmanship. Ethically sourced and ready to display. Shop now!
-  Updated: 2026-12-16T20:24:36Z
+  Updated: 2026-12-24T11:03:12Z
   Vendor: PITRESHANDCRAFTED
   Product Type: Sculpture
   Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0824/2518/4484/files/real-louisiana-alligator-head-taxidermy-dark-hide-natural-teeth.png?v=1794856650
+  Image: https://cdn.shopify.com/s/files/1/0824/2518/4484/files/rn-image_picker_lib_temp_cc138e80-2b9a-4f9c-95de-8cf66fe43614.jpg?v=1798110179
   - [5-6](https://pitreshandcrafted.com/products/real-louisiana-alligator-head-taxidermy-cajun-heritage-desk-decor?variant=49588783775972)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0824/2518/4484/files/rn-image_picker_lib_temp_3b3fae81-e553-4c8d-a80c-6ef3e1ac7777.jpg?v=1794797431
@@ -180,11 +180,11 @@
     Price: $55.00 USD
   - [11-12](https://pitreshandcrafted.com/products/real-louisiana-alligator-head-taxidermy-cajun-heritage-desk-decor?variant=49588784005348)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0824/2518/4484/files/rn-image_picker_lib_temp_cc138e80-2b9a-4f9c-95de-8cf66fe43614.jpg?v=1794797480
+    Image: https://cdn.shopify.com/s/files/1/0824/2518/4484/files/rn-image_picker_lib_temp_cc138e80-2b9a-4f9c-95de-8cf66fe43614.jpg?v=1798110179
     Price: $70.00 USD
   - [12-13](https://pitreshandcrafted.com/products/real-louisiana-alligator-head-taxidermy-cajun-heritage-desk-decor?variant=49588784038116)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0824/2518/4484/files/rn-image_picker_lib_temp_cc138e80-2b9a-4f9c-95de-8cf66fe43614.jpg?v=1794797480
+    Image: https://cdn.shopify.com/s/files/1/0824/2518/4484/files/rn-image_picker_lib_temp_cc138e80-2b9a-4f9c-95de-8cf66fe43614.jpg?v=1798110179
     Price: $85.00 USD
   - [13-14](https://pitreshandcrafted.com/products/real-louisiana-alligator-head-taxidermy-cajun-heritage-desk-decor?variant=49588784103652)
     Availability: Available
@@ -210,15 +210,15 @@
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0824/2518/4484/files/rn-image_picker_lib_temp_ea180f95-5894-4a26-8149-120be9055177.jpg?v=1794797420
     Price: $400.00 USD
-- [Handcrafted Alligator Leather Hat Tags - Pitres Handcrafted](https://pitreshandcrafted.com/products/genuine-alligator-leather-hat-tags-chocolate-brown-sew-on-patches): Genuine Alligator Leather Hat Tags – add a luxurious, rustic touch with authentic chocolate brown patches. Durable and perfect for DIY hat projects. Shop now!
-  Updated: 2026-12-16T20:24:37Z
+- [Alligator Leather Hat Patches - Chocolate Brown | pitreshandcrafted](https://pitreshandcrafted.com/products/genuine-alligator-leather-hat-tags-chocolate-brown-sew-on-patches): Genuine Alligator Leather Hat Tags – add a luxurious, rustic touch with authentic chocolate brown patches. Durable and perfect for DIY hat projects. Shop now!
+  Updated: 2026-12-24T10:27:20Z
   Vendor: PITRESHANDCRAFTED
   Product Type: Patch
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0824/2518/4484/files/6adc265b8a44a87b0cc477430400b3403b22e1622a1f5c8df739a1281e093740.jpg?v=1794797220
   Price: $29.00 USD
 - [Handcrafted Men's Tall Alligator Bifold | pitreshandcrafted](https://pitreshandcrafted.com/products/mens-tall-wallet-handcrafted-alligator-leather-bifold-wallet): Men's Tall Alligator Leather Bifold Wallet - Experience rugged sophistication with genuine Louisiana alligator leather. Features six card slots and a sleek design. Shop now!
-  Updated: 2026-12-16T20:24:37Z
+  Updated: 2026-12-22T01:45:54Z
   Vendor: PITRESHANDCRAFTED
   Product Type: Wallet - Men's
   Availability: Available
@@ -325,15 +325,15 @@
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0824/2518/4484/files/7304c1ba878dfda535538333ffac188735d24fc1efdd015707e1f14b09d45e26.jpg?v=1786021064
     Price: $31.08 USD
-- [Handcrafted Louisiana Alligator Stitchless Long Wallet](https://pitreshandcrafted.com/products/louisiana-alligator-leather-handcrafted-stitchless-long-flat-wallet): Genuine Louisiana Alligator Leather Handcrafted Stitchless Long Flat Wallet offers durable stitchless design and secure antiqued brass snap closure. Shop now!
-  Updated: 2026-12-16T20:24:39Z
+- [Alligator Leather Long Flat Wallet | pitreshandcrafted](https://pitreshandcrafted.com/products/louisiana-alligator-leather-handcrafted-stitchless-long-flat-wallet): Genuine Louisiana Alligator Leather Handcrafted Stitchless Long Flat Wallet offers durable stitchless design and secure antiqued brass snap closure. Shop now!
+  Updated: 2026-12-24T12:34:06Z
   Vendor: PITRESHANDCRAFTED
   Product Type: Long Wallet
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0824/2518/4484/files/4158.jpg?v=1797223093
   Price: $150.00 USD
 - [Handcrafted Louisiana Alligator Scutes | pitreshandcrafted](https://pitreshandcrafted.com/products/alligator-scutes-louisiana-alligator-backbones-vulture-culture): Alligator scutes Louisiana alligator backbones|Vulture Culture offer authentic fossilized Bayou Lafourche specimens. Unique, sterilized, and whitened bones. Shop now!
-  Updated: 2026-12-16T20:24:39Z
+  Updated: 2026-12-26T17:23:17Z
   Vendor: PITRESHANDCRAFTED
   Product Type: Sculpture
   Availability: Available
@@ -518,7 +518,7 @@
     Image: https://cdn.shopify.com/s/files/1/0824/2518/4484/files/8a64f233975b746f1144da05712df5dc6021805df29bd3eb2e9d0fb633f1b23b.jpg?v=1786023697
     Price: $25.00 USD
 - [Louisiana Alligator Tooth Vial Necklace | Pitres Handcrafted](https://pitreshandcrafted.com/products/louisiana-alligator-tooth-vial-necklace-cajun-boutique): Shop authentic Louisiana alligator tooth vial necklaces by Pitres Handcrafted. Hand-assembled with genuine bayou teeth, corked vials, and adjustable cords.
-  Updated: 2026-12-17T23:31:55Z
+  Updated: 2026-12-21T17:02:45Z
   Vendor: PITRESHANDCRAFTED
   Product Type: Pendant/Charm Necklace
   Availability: Available
@@ -546,7 +546,7 @@
   Image: https://cdn.shopify.com/s/files/1/0824/2518/4484/files/def9138ca9aafb1a8e22c1c678b9e04be525b2ff07da1a661f107f9080ab9f07.jpg?v=1794787021
   Price: $65.99 USD
 - [Handcrafted Louisiana Alligator Teeth 12-Pack | pitreshandcrafted](https://pitreshandcrafted.com/products/louisiana-alligator-teeth-12-pack-jewelry-crafts): Louisiana Alligator Teeth 12-Pack for Jewelry & Crafts - Hand-selected authentic teeth for unique, matched pairs. Perfect for statement jewelry. Shop now!
-  Updated: 2026-12-16T20:24:44Z
+  Updated: 2026-12-24T03:52:12Z
   Vendor: PITRESHANDCRAFTED
   Product Type: Craft Supplies
   Availability: Available
@@ -602,7 +602,7 @@
     Image: https://cdn.shopify.com/s/files/1/0824/2518/4484/files/7b648294630f255b70c327c4279939b04eb7cf600812670bb26b4c21a5aab5de.jpg?v=1794787098
     Price: $380.00 USD
 - [Handcrafted Louisiana Alligator Leather Wallet | pitreshandcrafted](https://pitreshandcrafted.com/products/louisiana-alligator-leather-handcrafted-wallet-2): Louisiana Alligator Leather Handcrafted Wallet #2 offers unmatched durability with genuine alligator hide. Features secure brass snap and quick-access coin zipper. Shop now!
-  Updated: 2026-12-16T23:36:25Z
+  Updated: 2026-12-22T01:46:11Z
   Vendor: PITRESHANDCRAFTED
   Product Type: women's wallet
   Availability: Available
@@ -634,7 +634,7 @@
     Image: https://cdn.shopify.com/s/files/1/0824/2518/4484/files/b325a0c566928754b8beecb6d2287c90d487060dd480f0aaee4fa0c6c12de76e_bb17aaf4-5035-4359-8677-242a2da6ea4c.png?v=1796663916
     Price: $270.00 USD
 - [Handcrafted Custom Wood-Burned Cypress Gumbo Oars | pitreshandcrafted](https://pitreshandcrafted.com/products/custom-wood-burned-cypress-gumbo-oars-boil-paddles): Custom Wood-Burned Cypress Gumbo Oars & Boil Paddles - Handcrafted from reclaimed Louisiana cypress for authentic Cajun cooking and unique kitchen decor. Shop now!
-  Updated: 2026-12-16T20:24:45Z
+  Updated: 2026-12-23T19:58:03Z
   Vendor: PITRESHANDCRAFTED
   Product Type: Kitchen Tool/Gadget
   Availability: Available
@@ -699,8 +699,8 @@
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0824/2518/4484/files/1ac90e0d890558df687e3443d9a702f8e15173991520cfc7b0eb6640924115f0.jpg?v=1794785305
     Price: $70.00 USD
-- [Handcrafted Louisiana Alligator Leather Cuff Bracelets](https://pitreshandcrafted.com/products/authentic-louisiana-alligator-leather-cuff-bracelets): Authentic Louisiana Alligator Leather Cuff Bracelets offer rugged, refined style with adjustable snaps for a perfect fit. Shop now!
-  Updated: 2026-12-16T20:24:46Z
+- [Louisiana Alligator Leather Cuff Bracelet | pitreshandcrafted](https://pitreshandcrafted.com/products/authentic-louisiana-alligator-leather-cuff-bracelets): Authentic Louisiana Alligator Leather Cuff Bracelets offer rugged, refined style with adjustable snaps for a perfect fit. Shop now!
+  Updated: 2026-12-24T10:26:56Z
   Vendor: PITRESHANDCRAFTED
   Product Type: Cuff Bracelet
   Availability: Available
@@ -712,7 +712,7 @@
     Availability: Available
     Price: $45.00 USD
 - [Handcrafted Tribal Alligator Tooth Bracelet | PITRESHANDCRAFTED](https://pitreshandcrafted.com/products/tribal-earth-tone-boho-hemp-alligator-tooth-braclets-braid): Tribal & earth tone boho hemp alligator tooth bracelets braid - Wear ancient wisdom and grounded protection. Unique braided leather wraps. Shop now!
-  Updated: 2026-12-16T20:24:46Z
+  Updated: 2026-12-24T03:52:12Z
   Vendor: PITRESHANDCRAFTED
   Product Type: Charm/Dangle Bracelet
   Availability: Available
@@ -734,7 +734,7 @@
     Image: https://cdn.shopify.com/s/files/1/0824/2518/4484/files/a5f7316fbc4d7f75725101173d7494c8898cb390272655928822d60d90358272_8d19730b-7ccf-440e-904a-4a5928b6efa7.jpg?v=1794785206
     Price: $14.00 USD
 - [Handcrafted Decoupage Oyster Shell Dish Set | pitreshandcrafted](https://pitreshandcrafted.com/products/decoupage-oyster-shell-ring-trinket-dish-beach-catchall-set): Decoupage Oyster Shell Ring/trinket dish Beach Catchall Set - Hand-gilded coastal trinket dishes add charm. Customizable designs for your space. Shop now!
-  Updated: 2026-12-16T20:24:46Z
+  Updated: 2026-12-24T17:21:10Z
   Vendor: PITRESHANDCRAFTED
   Product Type: Decorative Plate/Dish/Bowl
   Availability: Available
@@ -817,29 +817,29 @@
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0824/2518/4484/files/587cf592b654dadf6d5791e21e1a0a28943050a2fb4ac40b60c46b29ebb0b364_eb7606e7-a031-462f-82f4-5cf723226e51.jpg?v=1794784906
     Price: $75.00 USD
-- [Handcrafted Large Print KJV Thinline Bible | pitreshandcrafted](https://pitreshandcrafted.com/products/large-print-kjv-thinline-bible-embossed-alligator-front): Large Print KJV Thinline Bible - Embossed Alligator Front offers easy-to-read large print and a sleek thinline design. Shop now!
-  Updated: 2026-12-16T20:24:48Z
+- [Genuine alligator Large Print KJV Thinline Bible | pitreshandcrafted](https://pitreshandcrafted.com/products/large-print-kjv-thinline-bible-embossed-alligator-front): Large Print KJV Thinline Bible real genuine Alligator Front offers easy-to-read large print and a sleek thinline design. Shop now!
+  Updated: 2026-12-24T13:57:20Z
   Vendor: PITRESHANDCRAFTED
   Product Type: Book - 
   Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0824/2518/4484/files/4fb89b74dd69560995dd03b7d1c2d637686b0e0e352f239cc6fa256ab5c05773.jpg?v=1794784918
-  Price: $150.00 USD
-- [Handcrafted Solid Red Cypress Reindeer Charcuterie Board | Pitres](https://pitreshandcrafted.com/products/handcrafted-solid-cypress-reindeer-charcuterie-board): Handcrafted Solid Red Cypress Reindeer Charcuterie Board - a durable, heirloom-grade slab with sculpted antler handle. Perfect for rustic holiday decor. Shop now!
-  Updated: 2026-12-17T12:04:25Z
+  Image: https://cdn.shopify.com/s/files/1/0824/2518/4484/files/handcrafted-genuine-louisiana-alligator-leather-kjv-large-print-thinline-holy-bible-custom-exotic-hide-cover-inlay-southern-heirloom-6064999.jpg?v=1798111818
+  Price: $180.00 USD
+- [Solid Red Cypress Reindeer Charcuterie Board | pitreshandcrafted](https://pitreshandcrafted.com/products/handcrafted-solid-cypress-reindeer-charcuterie-board): Handcrafted Solid Red Cypress Reindeer Charcuterie Board - a durable, heirloom-grade slab with sculpted antler handle. Perfect for rustic holiday decor. Shop now!
+  Updated: 2026-12-24T10:26:56Z
   Vendor: PITRESHANDCRAFTED
   Product Type: Cheese Board
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0824/2518/4484/files/a429ce597199061404bc421087c6144c79d5089d62097d6ec1203ca034eaddb5.png?v=1796664117
   Price: $60.00 USD
 - [Handcrafted Louisiana Wild Alligator Bifold Wallet | pitreshandcrafted](https://pitreshandcrafted.com/products/seamless-louisiana-wild-gator-bifold-wallet-hidden-stitch): Louisiana Wild Alligator Bifold Wallet | Handcrafted genuine exotic leather mens billfold offers a slim-profile design with seamless hidden-stitch construction. Shop now!
-  Updated: 2026-12-16T23:37:08Z
+  Updated: 2026-12-22T01:45:31Z
   Vendor: PITRESHANDCRAFTED
   Product Type: Wallet - Men's
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0824/2518/4484/files/0ec8d44fa7976f2043a84afb6e0a27bec2fe0b8e651d57278d76c05f4a15be41.jpg?v=1794784789
   - [old fashioned leather](https://pitreshandcrafted.com/products/seamless-louisiana-wild-gator-bifold-wallet-hidden-stitch?variant=67522151284964)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0824/2518/4484/files/074b8355e5451ddc1705f921c5cd9d184af053a103e39a7cb235b16c72de3f3d.jpg?v=1794784735
+    Image: https://cdn.shopify.com/s/files/1/0824/2518/4484/files/0d79b01857f7ec551849de4abd729e0bbda1d50bcdd91b86d03f671f17745146.jpg?v=1794784751
     Price: $150.00 USD
   - [ID slot](https://pitreshandcrafted.com/products/seamless-louisiana-wild-gator-bifold-wallet-hidden-stitch?variant=67522151317732)
     Availability: Available
@@ -926,8 +926,8 @@
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0824/2518/4484/files/c6cfda53f61d767090f6de43b6a8c73f1e4a1b5918d4655d85b55ada07df61ae.jpg?v=1794784704
     Price: $450.00 USD
-- [Handcrafted Louisiana Alligator Taxidermy Wall Rack](https://pitreshandcrafted.com/products/louisiana-alligator-taxidermy-animal-head-wood-racks-shelf): Louisiana Alligator Taxidermy Head Wood Wall Rack & Shelf offers authentic bayou heritage and functional wall storage with native cypress wood. Shop now!
-  Updated: 2026-12-16T20:24:50Z
+- [Louisiana Alligator Taxidermy Wall Rack & Shelf | pitreshandcrafted](https://pitreshandcrafted.com/products/louisiana-alligator-taxidermy-animal-head-wood-racks-shelf): Louisiana Alligator Taxidermy Head Wood Wall Rack & Shelf offers authentic bayou heritage and functional wall storage with native cypress wood. Shop now!
+  Updated: 2026-12-24T10:26:56Z
   Vendor: PITRESHANDCRAFTED
   Product Type: Hat Rack
   Availability: Available
@@ -1030,8 +1030,8 @@
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0824/2518/4484/files/70c25b6fb714891c875a2562808185beec686c456ee7bf87b06bd73d7b1f1aa7.jpg?v=1794782777
     Price: $13.00 USD
-- [Handcrafted Louisiana Alligator Leather Cuff Bracelet](https://pitreshandcrafted.com/products/authentic-louisiana-alligator-leather-cuff-bracelet-custom): Authentic Louisiana Alligator Leather Cuff Bracelet - Custom, handcrafted from premium chocolate brown alligator leather. Choose styles with or without genuine teeth. Shop now!
-  Updated: 2026-12-16T20:24:51Z
+- [Custom Alligator Leather Cuff Bracelet | pitreshandcrafted](https://pitreshandcrafted.com/products/authentic-louisiana-alligator-leather-cuff-bracelet-custom): Authentic Louisiana Alligator Leather Cuff Bracelet - Custom, handcrafted from premium chocolate brown alligator leather. Choose styles with or without genuine teeth. Shop now!
+  Updated: 2026-12-24T10:27:01Z
   Vendor: PITRESHANDCRAFTED
   Product Type: Woven/Braided Bracelet
   Availability: Available
@@ -1060,8 +1060,8 @@
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0824/2518/4484/files/e46f71229c613989b0f3016fc461c83113ecd3d249e86a17115ecf82d8293b0c_cdb45ecc-f8e2-494a-86a0-b36fa8ca80b7.jpg?v=1794782657
     Price: $84.30 USD
-- [Handcrafted Authentic Alligator Jawbone Letter Opener](https://pitreshandcrafted.com/products/authentic-alligator-jawbone-letter-openers-rustic-louisiana): Authentic Alligator Jawbone Letter Opener - Handcrafted for smooth, effortless mail opening. Features a rustic Louisiana bayou design. Shop now!
-  Updated: 2026-12-16T20:24:52Z
+- [Alligator Jawbone Letter Opener | pitreshandcrafted](https://pitreshandcrafted.com/products/authentic-alligator-jawbone-letter-openers-rustic-louisiana): Authentic Alligator Jawbone Letter Opener - Handcrafted for smooth, effortless mail opening. Features a rustic Louisiana bayou design. Shop now!
+  Updated: 2026-12-24T10:27:02Z
   Vendor: PITRESHANDCRAFTED
   Product Type: Kitchen/Utility Knife
   Availability: Available
@@ -1347,7 +1347,7 @@
     Image: https://cdn.shopify.com/s/files/1/0824/2518/4484/files/0107aa7842d33f5e1d38e43ee1b970b15d5c3285eb7e65fe4759ba5edcfead37.jpg?v=1794782060
     Price: $70.00 USD
 - [Handcrafted Wood-Burned Scripture Wall Plaque | pitreshandcrafted](https://pitreshandcrafted.com/products/handcrafted-wood-burned-scripture-wall-art-louisiana): Handcrafted Scripture Wall Plaque - Louisiana Cypress Live Edge offers authentic Southern craftsmanship with hand-burned pyrography. Durable, ready to hang. Shop now!
-  Updated: 2026-12-16T20:24:55Z
+  Updated: 2026-12-24T09:31:00Z
   Vendor: PITRESHANDCRAFTED
   Product Type: Wall Accent
   Availability: Available
@@ -1437,7 +1437,7 @@
     Image: https://cdn.shopify.com/s/files/1/0824/2518/4484/files/7b648294630f255b70c327c4279939b04eb7cf600812670bb26b4c21a5aab5de_e6ee0b46-84ba-4019-909b-679915a02774.jpg?v=1794782147
     Price: $185.00 USD
 - [Handcrafted Louisiana Alligator Leather Wristlet & Crossbody Bag](https://pitreshandcrafted.com/products/handcrafted-louisiana-alligator-leather-wristlet-crossbody-bag): Handcrafted Louisiana Alligator Leather Wristlet & Crossbody Bag offers unique, authentic alligator scales and dual carrying styles for versatile, elegant use. Shop now!
-  Updated: 2026-12-16T20:24:55Z
+  Updated: 2026-12-24T09:33:58Z
   Vendor: PITRESHANDCRAFTED
   Product Type: Crossbody Bag - Women's
   Availability: Available
@@ -1497,7 +1497,7 @@
     Image: https://cdn.shopify.com/s/files/1/0824/2518/4484/files/57c7099f751e6535f9e8dfca8cdeaeb1c169e213986c9e9c4909b85626e93277.jpg?v=1794782178
     Price: $25.00 USD
 - [Handcrafted Alligator Tooth Earrings | pitreshandcrafted](https://pitreshandcrafted.com/products/allgator-tooth-earrings-natural-earth-bone-louisiana-plated): Allgator Tooth Earrings offer unique, handcrafted Louisiana bayou style with genuine alligator teeth and plated metal finishes. Shop now!
-  Updated: 2026-12-16T20:24:56Z
+  Updated: 2026-12-23T21:30:26Z
   Vendor: PITRESHANDCRAFTED
   Product Type: Dangle Earrings
   Availability: Available
@@ -1638,8 +1638,8 @@
   - [20 ml](https://pitreshandcrafted.com/products/real-alligator-toe-oddity-jar-wholesale-curio-specimen?variant=67522177958116)
     Availability: Not Available
     Price: $15.00 USD
-- [Handcrafted Louisiana Alligator Toe Necklace | Pitres](https://pitreshandcrafted.com/products/genuine-louisiana-alligator-toe-necklace-curiosity-gift): Genuine Louisiana Alligator Toe Necklace – Handcrafted rustic pendant blending Cajun heritage and nature-inspired charm. Available in multi-color or earth-tone cords. Shop now!
-  Updated: 2026-12-16T20:24:58Z
+- [Genuine Louisiana Alligator Toe Necklace | pitreshandcrafted](https://pitreshandcrafted.com/products/genuine-louisiana-alligator-toe-necklace-curiosity-gift): Genuine Louisiana Alligator Toe Necklace – Handcrafted rustic pendant blending Cajun heritage and nature-inspired charm. Available in multi-color or earth-tone cords. Shop now!
+  Updated: 2026-12-24T10:27:03Z
   Vendor: PITRESHANDCRAFTED
   Product Type: Pendant/Charm Necklace
   Availability: Available
@@ -1652,8 +1652,8 @@
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0824/2518/4484/files/genuine-louisiana-alligator-toe-necklace-rustic-pendants-cords.png?v=1796664707
     Price: $13.00 USD
-- [Handcrafted Authentic Cypress Knees for Decor & Displays](https://pitreshandcrafted.com/products/authentic-cypress-knees-rustic-decor-jewelry-displays): Authentic Cypress Knees: Rustic Decor & Jewelry Displays offer natural, handcrafted charm with smooth finishes and versatile uses. Shop now!
-  Updated: 2026-12-17T07:03:10Z
+- [Authentic Cypress Knees for Decor & Displays | pitreshandcrafted](https://pitreshandcrafted.com/products/authentic-cypress-knees-rustic-decor-jewelry-displays): Authentic Cypress Knees: Rustic Decor & Jewelry Displays offer natural, handcrafted charm with smooth finishes and versatile uses. Shop now!
+  Updated: 2026-12-24T10:27:06Z
   Vendor: PITRESHANDCRAFTED
   Product Type: Jewelry Stand & Display
   Availability: Available
@@ -1775,7 +1775,7 @@
     Availability: Available
     Price: $21.00 USD
 - [Handcrafted Metal Alligator Decorative Tray | pitreshandcrafted](https://pitreshandcrafted.com/products/silver-black-metal-alligator-decorative-tray-crocodile-catchall-dish): Silver & Black Metal Alligator Decorative Tray | Crocodile Catchall Dish - Durable cast metal design with a striking two-tone finish. Perfect for organizing essentials. Shop now!
-  Updated: 2026-12-16T20:25:01Z
+  Updated: 2026-12-24T03:52:11Z
   Vendor: Pitres Handcrafted
   Product Type: Decorative Trays
   Availability: Available
@@ -1807,7 +1807,7 @@
   Image: https://cdn.shopify.com/s/files/1/0824/2518/4484/files/authentic-louisiana-alligator-green-hat-leather-patch.jpg?v=1794773068
   Price: $55.00 USD
 - [Handcrafted Charred Wood & Leather Keepsake Box | pitreshandcrafted](https://pitreshandcrafted.com/products/handcrafted-charred-wood-alligator-leather-keepsake-box-rustic-jewelry-chest): Handcrafted Charred Wood & Alligator Leather Keepsake Box offers rustic charm with charred pine wood and embossed leather. Antique brass hardware adds timeless style. Shop now!
-  Updated: 2026-12-16T20:25:02Z
+  Updated: 2026-12-24T09:30:17Z
   Vendor: pitreshandcrafted
   Product Type: Keepsake Box
   Availability: Available
@@ -1843,7 +1843,7 @@
     Image: https://cdn.shopify.com/s/files/1/0824/2518/4484/files/artisan-hinged-curio-distressed-wood-box-leather-case.jpg?v=1795456773
     Price: $150.00 USD
 - [Hand-Burned Louisiana Wood Ornaments | pitreshandcrafted](https://pitreshandcrafted.com/products/authentic-hand-burned-louisiana-wood-ornaments): Authentic Hand-Burned Louisiana Wood Ornaments offer genuine hand-burned pyrography art. Featuring natural live-edge bark slices, perfect for rustic holiday decor. Shop now!
-  Updated: 2026-12-16T20:25:03Z
+  Updated: 2026-12-24T18:11:18Z
   Vendor: pitreshandcrafted
   Product Type: Holiday Ornaments
   Availability: Available
@@ -1884,8 +1884,8 @@
   - [cow](https://pitreshandcrafted.com/products/authentic-hand-burned-louisiana-wood-ornaments?variant=68368310206692)
     Availability: Available
     Price: $10.00 USD
-- [Handcrafted Reversible Alligator Leather Jewelry Set](https://pitreshandcrafted.com/products/reversible-alligator-leather-wood-resin-18k-gold-plated-pendant-necklaces-earring-set-options): Reversible Alligator Leather & Wood Resin Pendant Necklace and Earring Set | 18k Gold-Plated offers two distinct styles in one artisan piece. Handcrafted Southern luxury. Shop now!
-  Updated: 2026-12-16T20:25:03Z
+- [Reversible Alligator Leather Jewelry Set | pitreshandcrafted](https://pitreshandcrafted.com/products/reversible-alligator-leather-wood-resin-18k-gold-plated-pendant-necklaces-earring-set-options): Reversible Alligator Leather & Wood Resin Pendant Necklace and Earring Set | 18k Gold-Plated offers two distinct styles in one artisan piece. Handcrafted Southern luxury. Shop now!
+  Updated: 2026-12-24T10:27:07Z
   Vendor: pitreshandcrafted
   Product Type: 
   Availability: Available
@@ -1915,7 +1915,7 @@
     Image: https://cdn.shopify.com/s/files/1/0824/2518/4484/files/3461.jpg?v=1795115344
     Price: $15.00 USD
 - [Hand-Burned Christmas Wood Sign | Louisiana Cypress Art | pitreshandcrafted](https://pitreshandcrafted.com/products/hand-burned-christmas-wood-sign-solid-louisiana-sinker-cypress-red-cedar-wall-decor): Handcrafted in South Louisiana on solid sinker cypress & aromatic cedar. 100% hand-burned pyrography Christmas wood signs with vibrant holiday art. Shop now!
-  Updated: 2026-12-17T23:23:37Z
+  Updated: 2026-12-24T09:30:37Z
   Vendor: pitreshandcrafted
   Product Type: 
   Availability: Available
@@ -1937,7 +1937,7 @@
     Image: https://cdn.shopify.com/s/files/1/0824/2518/4484/files/3548.jpg?v=1795485071
     Price: $50.00 USD
 - [Hand-Burned Christmas Wooden Cooking Spatula | pitreshandcrafted](https://pitreshandcrafted.com/products/hand-burned-christmas-wooden-cooking-spatula-flat-edge-cypress-roux-paddle-holiday-kitchen-gift-wooden-utensil): Hand-Burned Christmas Wooden Cooking Spatula - Crafted from solid Louisiana Cypress for durability and charm. Hand-shaped with festive holiday designs. Shop now!
-  Updated: 2026-12-16T20:25:04Z
+  Updated: 2026-12-24T09:30:35Z
   Vendor: pitreshandcrafted
   Product Type: spatula
   Availability: Available
@@ -1984,22 +1984,22 @@
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0824/2518/4484/files/custom-hand-burned-pet-portrait-four-dogs-wood-slab-3.jpg?v=1796673508
     Price: $78.99 USD
-- [Rustic "Peace on Earth" Engraved Wood Sign – Cardinal, Poinsettia & Snowflakes Winter Wall Art - Pitreshandcrafted](https://pitreshandcrafted.com/products/rustic-peace-on-earth-engraved-wood-sign-cardinal-poinsettia-snowflakes-winter-wall-art): Bring the warmth of natural Southern craftsmanship into your seasonal decor with this one-of-a-kind "Peace on Earth" freestanding cypress wood sign. Deeply hand-burned into a substantial, 3-inch-thick slab of solid cypress, this heirloom-quality piece pairs timeless holiday imagery with rugged, organic character. Every detail of the winter scene is richly burned into the natural grain—featuring a winter cardinal perched among lush evergreen branches, a blooming poinsettia, delicate falling snowflakes, and flowing "Peace on Earth" script lettering across the base. Unlike thin, mass-produced plaques, the hefty 3-inch depth allows this piece to stand solidly on its own with no easel, stand, or wall hardware required. To protect the artwork and highlight the warm, natural tones of the cypress, the entire piece is sealed with a protective polyurethane finish. Natural grain patterns, organic edges, and subtle wood checking give this sign genuine rustic charm—ensuring that the piece you receive is truly one of a kind. Why You’ll Love This Piece: • Substantial Solid Cypress: Crafted from genuine, thick-cut cypress wood prized for its warm golden-brown tones, rich grain, and natural durability. • Hefty Self-Standing Design: At 3 inches thick, it sits sturdily on fireplace mantels, entryway consoles, dining tables, kitchen counters, or bookshelves—no hanging or mounting needed. • Intricate Wood-Burned Winter Scene: Deep, high-contrast pyrography showcases a cardinal, evergreen sprigs, a festive winter bloom, snowflakes, and classic holiday script that transitions easily from Christmas into all-winter decor. • Protected & Ready to Display: Finished with a coat of polyurethane to guard against everyday dust, scuffs, and wear while keeping the rustic look intact. • Memorable Handmade Gift: An unforgettable gift for bird lovers, cabin owners, farmhouse decor fans, holiday hosts, or housewarmings. Specifications: • Material: Solid Natural Cypress Wood • Dimensions: Approximately 14" W × 9" H × 3" D • Display Style: Freestanding / Self-Standing (Mantel, Shelf, or Tabletop Sitter) • Finish: Sealed with Protective Polyurethane Care Instructions: • Because this piece is sealed with polyurethane, it is well-protected for indoor display and dry, covered spaces. • For long-term preservation, keep it out of water, rain, and standing moisture. Simply dust gently with a dry or slightly damp soft cloth as needed. Natural Wood Note: Solid cypress has its own organic story—natural variations in grain, subtle surface checking, and rustic edges are intentional characteristics of authentic handmade woodwork. - Pitreshandcrafted
-  Updated: 2026-12-17T06:50:01Z
+- [Peace on Earth Cypress Wood Sign | pitreshandcrafted](https://pitreshandcrafted.com/products/rustic-peace-on-earth-engraved-wood-sign-cardinal-poinsettia-snowflakes-winter-wall-art): Decorate for winter with a hand-burned Peace on Earth cypress sign featuring a cardinal, poinsettia, and snowflakes. Freestanding mantel or shelf decor.
+  Updated: 2026-12-24T12:34:11Z
   Vendor: pitreshandcrafted
   Product Type: Wall Sign
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0824/2518/4484/files/3779.jpg?v=1797490200
   Price: $65.00 USD
-- [Men's Genuine Wild Louisiana Alligator Leather Belt | Pitres Handcrafted](https://pitreshandcrafted.com/products/genuine-wild-louisiana-alligator-leather-mens-belt-classic-standard-large-size): Handcrafted in South Louisiana from 100% genuine wild American alligator hide. Classic standard large fit, natural scale texture, and heirloom durability.
-  Updated: 2026-12-17T23:22:31Z
+- [Wild Louisiana Alligator Leather Men's Belt | pitreshandcrafted](https://pitreshandcrafted.com/products/genuine-wild-louisiana-alligator-leather-mens-belt-classic-standard-large-size): Handcrafted in South Louisiana from 100% genuine wild American alligator hide. Classic standard large fit, natural scale texture, and heirloom durability.
+  Updated: 2026-12-24T10:27:12Z
   Vendor: pitreshandcrafted
   Product Type: Belts
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0824/2518/4484/files/4024_328e3a13-5b16-4c53-aeef-583e0493b646.jpg?v=1797013392
   Price: $200.00 USD
-- [Louisiana wood art, freehand pyrography, hand burned wood sign, Sportsman's Paradise sign, blue sinker cypress alligator, Rippin Lips bass, Laisses Les Bontemps Rouler, fleur de lis wood sign, custom wood burning, custom logo wood sign, rustic cabin decor - Pitreshandcrafted](https://pitreshandcrafted.com/products/louisiana-wood-art-freehand-pyrography-hand-burned-wood-sign-sportsmans-paradise-sign-blue-sinker-cypress-alligator-rippin-lips-bass-laisses-les-bontemps-rouler-fleur-de-lis-wood-sign-custom-wood-burning-custom-logo-wood-sign-rustic-cabin-decor): Stock your shelves with authentic, high-margin Southern wall and tabletop art handcrafted in Cut Off, Louisiana by Pitres Handcrafted. This single-listing wholesale collection brings together our bestselling Louisiana outdoor, wildlife, and Cajun wood-burned plaques alongside Custom and Store Logo options—built for gift shops, Southern boutiques, hunting lodges, bait & tackle shops, western outfitters, marinas, and tourist retailers. 100% FREEHAND PYROGRAPHY — NO LASERS USED. EVER. Every line, feather, scale, shadow, and letter is drawn and burned completely by hand without lasers or CNC machines. Natural wood grain, live edges, knots, and hand-painted accents ensure every piece has unmistakable artisan depth that mass-produced decor cannot match. COLLECTION VARIANTS & DIMENSIONS: • Self-Standing "Sportsman's Paradise" (Pelican & Deer Fleur-de-Lis) — 16.5" W x 11.5" H x 2.5" D (~4+ lbs): Heavyweight, freestanding slab featuring a deer antler cross/fleur-de-lis beside a Louisiana state outline filled with a pelican and marsh sunrise, topped with "Sportsman's Paradise" and a buck silhouette. • Louisiana "Sportsman's Paradise" Hunting Plaque — 12" H x 10" W x 1" D: Rustic vertical plaque depicting a classic bayou hunting scene with ducks in flight, a hunter in a blind, whitetail buck antlers, and bold hand-burned lettering. • "Rippin' Lips" Largemouth Bass Plaque — 10.5" W x 8.5" H x 1" D: Freehand wood-burned and hand-painted leaping bass surrounded by cattails, splashing water, a fishing line, and a fishhook-framed "Rippin' Lips" title. • Blue Louisiana Sinker Cypress Alligator — 15" L x 9.5" W x 1" D: Crafted from prized genuine blue Louisiana sinker cypress with natural blue mineral streaking visible throughout the wood. Features an intricate framed bayou scene of a bull alligator coiled around a moss-draped cross beneath cypress trees with the banner "Strength from the deep, a swamp's prayer." • Small Louisiana Fleur-de-Lis Sign — 13" L x 6.5" H x 1" D: Hand-burned and hand-painted Louisiana state outline accented with cattails, musical notes, a gold-and-white fleur-de-lis, distressed whitewash, and "Laisses Les Bontemps Rouler." • Custom Wood-Burned Design: Freehand custom artwork tailored to your store's region, local wildlife, camp name, or quote. • Custom Business / Store Logo: Turn our hand-burned wood art into branded signage or private-label merchandise with your shop, charter, restaurant, or camp logo. MOUNTING & BACKING POLICY: Pieces ship without pre-installed wall or display backing so retailers and customers can style them on easels, shelves, mantles, or add their preferred hardware. Need backing installed before shipping? Just request it in your order notes or message us. WHOLESALE & CUSTOM ORDERS: Mix and match variants to test bestsellers in your store. For Custom or Logo orders, send your artwork or details via Faire Messenger or pitreshandcrafted2025@gmail.com. - Pitreshandcrafted
-  Updated: 2026-12-18T18:53:17Z
+- [Louisiana Wood Art | Freehand Wood-Burned Signs](https://pitreshandcrafted.com/products/louisiana-wood-art-freehand-pyrography-hand-burned-wood-sign-sportsmans-paradise-sign-blue-sinker-cypress-alligator-rippin-lips-bass-laisses-les-bontemps-rouler-fleur-de-lis-wood-sign-custom-wood-burning-custom-logo-wood-sign-rustic-cabin-decor): Explore Louisiana wildlife and Cajun wood-burned signs, handcrafted in Cut Off. Freehand pyrography with custom designs and business logo options.
+  Updated: 2026-12-24T12:34:18Z
   Vendor: pitreshandcrafted
   Product Type: 
   Availability: Available
@@ -2036,8 +2036,8 @@
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0824/2518/4484/files/4037.jpg?v=1797015503
     Price: $65.00 USD
-- [Genuine Black Wild Alligator Leather Crossbody Purse | Pitres Handcrafted](https://pitreshandcrafted.com/products/genuine-black-wild-louisiana-alligator-leather-crossbody-purse-diamond-quilted-flap-bag-with-gold-hardware): Handcrafted in Louisiana from genuine wild alligator hide. This black quilted crossbody purse features gold-tone hardware, secure zip pockets, and an adjustable strap.
-  Updated: 2026-12-17T23:21:45Z
+- [Black Wild Louisiana Alligator Crossbody Bag | Pitres](https://pitreshandcrafted.com/products/genuine-black-wild-louisiana-alligator-leather-crossbody-purse-diamond-quilted-flap-bag-with-gold-hardware): Handcrafted in Louisiana from genuine wild alligator hide. This black quilted crossbody purse features gold-tone hardware, secure zip pockets, and an adjustable strap.
+  Updated: 2026-12-24T10:27:12Z
   Vendor: pitreshandcrafted
   Product Type: Crossbody Bag - Women's
   Availability: Available
@@ -2050,8 +2050,8 @@
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0824/2518/4484/files/4032_d57cbf65-93b2-400d-bd83-ef896b7547bc.jpg?v=1797015916
     Price: $100.00 USD
-- [Custom Wood Burned Cutting & Charcuterie Board | Pitres Handcrafted](https://pitreshandcrafted.com/products/untitled-dec-11-1-05-pm): Shop custom wood-burned cutting and charcuterie boards by Pitres Handcrafted. 100% freehand pyrography, personalized monograms, and custom logo boards made in Louisiana.
-  Updated: 2026-12-17T23:20:43Z
+- [Custom Wood-Burned Cutting & Charcuterie Boards | pitreshandcrafted](https://pitreshandcrafted.com/products/untitled-dec-11-1-05-pm): Shop custom wood-burned cutting and charcuterie boards by Pitres Handcrafted. 100% freehand pyrography, personalized monograms, and custom logo boards made in Louisiana.
+  Updated: 2026-12-24T10:27:14Z
   Vendor: pitreshandcrafted
   Product Type: cutting board
   Availability: Available
@@ -2088,63 +2088,240 @@
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0824/2518/4484/files/4077_c63c42a8-4b76-4b71-a6c2-9861e6d4d27a.jpg?v=1797127774
     Price: $50.00 USD
-- [Genuine Alligator Tooth Keychain | Handmade in Louisiana](https://pitreshandcrafted.com/products/genuine-alligator-tooth-leather-keychain-handmade-in-louisiana): Genuine Alligator Tooth keychain, hand-assembled in South Louisiana with a thick colored leather strap and antique brass hardware. Each natural tooth is unique.
-  Updated: 2026-12-16T20:25:06Z
+- [Genuine Alligator Tooth & Leather Keychain | pitreshandcrafted](https://pitreshandcrafted.com/products/genuine-alligator-tooth-leather-keychain-handmade-in-louisiana): Carry a piece of the bayou with a genuine Louisiana alligator tooth keychain, handmade with a leather strap. Choose your leather color and charm.
+  Updated: 2026-12-24T12:34:19Z
   Vendor: pitreshandcrafted
   Product Type: Keychain - Unisex
   Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0824/2518/4484/files/4152.jpg?v=1797222559
+  Image: https://cdn.shopify.com/s/files/1/0824/2518/4484/files/4152.jpg?v=1797786511
   - [blinged cross](https://pitreshandcrafted.com/products/genuine-alligator-tooth-leather-keychain-handmade-in-louisiana?variant=68956269347044)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0824/2518/4484/files/4150_28b71946-0d84-45c2-8254-cb98832e58c4.jpg?v=1797222660
+    Image: https://cdn.shopify.com/s/files/1/0824/2518/4484/files/4150_28b71946-0d84-45c2-8254-cb98832e58c4.jpg?v=1797786525
     Price: $6.50 USD
   - [turtle](https://pitreshandcrafted.com/products/genuine-alligator-tooth-leather-keychain-handmade-in-louisiana?variant=68956269379812)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0824/2518/4484/files/4152.jpg?v=1797222559
+    Image: https://cdn.shopify.com/s/files/1/0824/2518/4484/files/4152.jpg?v=1797786511
     Price: $6.50 USD
   - [n/a](https://pitreshandcrafted.com/products/genuine-alligator-tooth-leather-keychain-handmade-in-louisiana?variant=68956269412580)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0824/2518/4484/files/4149_dcdfd40e-cded-4f3b-9424-484eeb085e63.jpg?v=1797222593
+    Image: https://cdn.shopify.com/s/files/1/0824/2518/4484/files/4149_dcdfd40e-cded-4f3b-9424-484eeb085e63.jpg?v=1797786518
     Price: $5.00 USD
+- [Louisiana Blue Crab Wood Burned Plaque | pitreshandcrafted](https://pitreshandcrafted.com/products/louisiana-blue-crab-wood-burned-plaque-vintage-1970s-cypress-wall-art): Hand-burned and hand-painted Louisiana Blue Crab wood plaque crafted from vintage 1970s reclaimed cypress by pitreshandcrafted. A unique piece of bayou history.
+  Updated: 2026-12-24T12:34:24Z
+  Vendor: pitreshandcrafted
+  Product Type: 
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0824/2518/4484/files/4543.jpg?v=1798111486
+  Price: $35.00 USD
+- [New Orleans Fleur de Lis Vintage Cypress Plaque](https://pitreshandcrafted.com/products/new-orleans-fleur-de-lis-wood-plaque-vintage-1970s-cypress-wall-art): Handcrafted by pitreshandcrafted from 1970s reclaimed cypress, this wood plaque features freehand pyrography and hand-painted Mardi Gras detail.
+  Updated: 2026-12-24T12:34:26Z
+  Vendor: pitreshandcrafted
+  Product Type: 
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0824/2518/4484/files/4535.jpg?v=1798111564
+  Price: $35.00 USD
+- [Louisiana Pelican State Wood Plaque | pitreshandcrafted](https://pitreshandcrafted.com/products/louisiana-pelican-state-wood-plaque-vintage-1970s-cypress-wall-art): A hand-burned and hand-painted Louisiana Pelican State wood plaque crafted from authentic vintage 1970s reclaimed cypress by pitreshandcrafted.
+  Updated: 2026-12-24T12:34:31Z
+  Vendor: pitreshandcrafted
+  Product Type: 
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0824/2518/4484/files/4527.jpg?v=1798111618
+  Price: $35.00 USD
+- [Good Vibes Mushroom & Moon Wood Plaque | pitreshandcrafted](https://pitreshandcrafted.com/products/good-vibes-mushroom-moon-wood-plaque-boho-1970s-reclaimed-cypress): Handcrafted from reclaimed 1970s Louisiana cypress, this wood plaque features freehand pyrography and hand-painted boho mushroom and moon details.
+  Updated: 2026-12-24T12:34:33Z
+  Vendor: pitreshandcrafted
+  Product Type: 
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0824/2518/4484/files/4520_105dc9a7-379f-4cdb-b79b-fa8ddd5556e9.jpg?v=1798111709
+  Price: $35.00 USD
+- [Funny Cajun Cat Wood Plaque - You Had Me At Couyon | pitreshandcrafted](https://pitreshandcrafted.com/products/funny-cajun-cat-wood-plaque-you-had-me-at-couyon-1970s-cypress-art): Handcrafted from vintage 1970s reclaimed Louisiana cypress, this freehand wood-burned plaque features a grumpy cat and playful Cajun humor.
+  Updated: 2026-12-24T12:34:35Z
+  Vendor: pitreshandcrafted
+  Product Type: 
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0824/2518/4484/files/4505.jpg?v=1798111745
+  Price: $35.00 USD
+- [Seafood Paddle | Handcrafted Cypress Boil Paddle](https://pitreshandcrafted.com/products/plain-cypress-crawfish-seafood-boil-paddle-louisiana-crafted): Discover our handcrafted seafood paddle, made from natural cypress and perfect for outdoor cooking or coastal kitchen decor.
+  Updated: 2026-12-24T14:01:47Z
+  Vendor: pitreshandcrafted
+  Product Type: 
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0824/2518/4484/files/4616.jpg?v=1798111850
+  - [1.5 foot / wide](https://pitreshandcrafted.com/products/plain-cypress-crawfish-seafood-boil-paddle-louisiana-crafted?variant=69218490581220)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0824/2518/4484/files/4616.jpg?v=1798111850
+    Price: $35.00 USD
+  - [2 foot / wide](https://pitreshandcrafted.com/products/plain-cypress-crawfish-seafood-boil-paddle-louisiana-crafted?variant=69218490613988)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0824/2518/4484/files/4616_d5a0f1f1-4212-458f-80fb-0ba0a8f0d382.jpg?v=1798111943
+    Price: $45.00 USD
+  - [2.5 foot / wide](https://pitreshandcrafted.com/products/plain-cypress-crawfish-seafood-boil-paddle-louisiana-crafted?variant=69218490646756)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0824/2518/4484/files/4619_b56a09bb-d4be-4617-99a9-98cac46edf16.jpg?v=1798111927
+    Price: $50.00 USD
+  - [3 foot / wide](https://pitreshandcrafted.com/products/plain-cypress-crawfish-seafood-boil-paddle-louisiana-crafted?variant=69218490679524)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0824/2518/4484/files/4618.jpg?v=1798111936
+    Price: $55.00 USD
+  - [3.5 foot / wide](https://pitreshandcrafted.com/products/plain-cypress-crawfish-seafood-boil-paddle-louisiana-crafted?variant=69218490712292)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0824/2518/4484/files/4619_b56a09bb-d4be-4617-99a9-98cac46edf16.jpg?v=1798111927
+    Price: $65.00 USD
+  - [1.5 foot / slim](https://pitreshandcrafted.com/products/plain-cypress-crawfish-seafood-boil-paddle-louisiana-crafted?variant=69218548383972)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0824/2518/4484/files/4612_928be92d-cbed-4d4b-9c9e-f7edc3381144.jpg?v=1798111914
+    Price: $35.00 USD
+  - [2 foot / slim](https://pitreshandcrafted.com/products/plain-cypress-crawfish-seafood-boil-paddle-louisiana-crafted?variant=69218548416740)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0824/2518/4484/files/4614_71eab559-ef04-4a80-b3ab-dfd26b304fcb.jpg?v=1798111903
+    Price: $45.00 USD
+  - [2.5 foot / slim](https://pitreshandcrafted.com/products/plain-cypress-crawfish-seafood-boil-paddle-louisiana-crafted?variant=69218548449508)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0824/2518/4484/files/4614_71eab559-ef04-4a80-b3ab-dfd26b304fcb.jpg?v=1798111903
+    Price: $50.00 USD
+  - [3 foot / slim](https://pitreshandcrafted.com/products/plain-cypress-crawfish-seafood-boil-paddle-louisiana-crafted?variant=69218548482276)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0824/2518/4484/files/4614_71eab559-ef04-4a80-b3ab-dfd26b304fcb.jpg?v=1798111903
+    Price: $55.00 USD
+  - [3.5 foot / slim](https://pitreshandcrafted.com/products/plain-cypress-crawfish-seafood-boil-paddle-louisiana-crafted?variant=69218548515044)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0824/2518/4484/files/4620.jpg?v=1798111895
+    Price: $65.00 USD
+- [Custom Seafood Paddle | Engraved Logo & Handcrafted Design](https://pitreshandcrafted.com/products/custom-personalized-engraved-logo-cypress-seafood-boil-paddle-wood-burned-painted): Discover our custom seafood paddle, perfect for gifting. Handcrafted in Louisiana with your logo, these paddles elevate any seafood boil experience.
+  Updated: 2026-12-24T13:59:41Z
+  Vendor: pitreshandcrafted
+  Product Type: seafood paddle
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0824/2518/4484/files/4608_61b30941-a3e0-4d8c-80fe-2daaa6bc6a41.jpg?v=1798112021
+  - [1.5 foot / logo](https://pitreshandcrafted.com/products/custom-personalized-engraved-logo-cypress-seafood-boil-paddle-wood-burned-painted?variant=69219480207588)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0824/2518/4484/files/4603.jpg?v=1798112057
+    Price: $48.00 USD
+  - [2 foot / logo](https://pitreshandcrafted.com/products/custom-personalized-engraved-logo-cypress-seafood-boil-paddle-wood-burned-painted?variant=69219480240356)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0824/2518/4484/files/4608_61b30941-a3e0-4d8c-80fe-2daaa6bc6a41.jpg?v=1798112021
+    Price: $50.00 USD
+  - [2.5 foot / logo](https://pitreshandcrafted.com/products/custom-personalized-engraved-logo-cypress-seafood-boil-paddle-wood-burned-painted?variant=69219480273124)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0824/2518/4484/files/4605_8fa728b0-f2e0-4327-a17d-1d78a82a10a2.jpg?v=1798112002
+    Price: $65.00 USD
+  - [3 foot / logo](https://pitreshandcrafted.com/products/custom-personalized-engraved-logo-cypress-seafood-boil-paddle-wood-burned-painted?variant=69219480305892)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0824/2518/4484/files/4608_61b30941-a3e0-4d8c-80fe-2daaa6bc6a41.jpg?v=1798112021
+    Price: $75.00 USD
+  - [1.5 foot / name/custom/monogram/anything](https://pitreshandcrafted.com/products/custom-personalized-engraved-logo-cypress-seafood-boil-paddle-wood-burned-painted?variant=69219548561636)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0824/2518/4484/files/4612_943f89d9-150c-4c6f-8da1-cabd1b90d524.jpg?v=1798112030
+    Price: $48.00 USD
+  - [1.5 foot / our logo](https://pitreshandcrafted.com/products/custom-personalized-engraved-logo-cypress-seafood-boil-paddle-wood-burned-painted?variant=69219548594404)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0824/2518/4484/files/4602_6452fa2b-d958-4ce0-a44b-17f74e1ce073.jpg?v=1798111993
+    Price: $40.00 USD
+  - [2 foot / name/custom/monogram/anything](https://pitreshandcrafted.com/products/custom-personalized-engraved-logo-cypress-seafood-boil-paddle-wood-burned-painted?variant=69219548627172)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0824/2518/4484/files/4605_8fa728b0-f2e0-4327-a17d-1d78a82a10a2.jpg?v=1798112002
+    Price: $58.00 USD
+  - [2 foot / our logo](https://pitreshandcrafted.com/products/custom-personalized-engraved-logo-cypress-seafood-boil-paddle-wood-burned-painted?variant=69219548659940)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0824/2518/4484/files/4602_6452fa2b-d958-4ce0-a44b-17f74e1ce073.jpg?v=1798111993
+    Price: $55.00 USD
+  - [2.5 foot / name/custom/monogram/anything](https://pitreshandcrafted.com/products/custom-personalized-engraved-logo-cypress-seafood-boil-paddle-wood-burned-painted?variant=69219548692708)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0824/2518/4484/files/4606_6caa9fc5-b469-4084-877b-43d25a9c1abb.jpg?v=1798112012
+    Price: $68.00 USD
+  - [2.5 foot / our logo](https://pitreshandcrafted.com/products/custom-personalized-engraved-logo-cypress-seafood-boil-paddle-wood-burned-painted?variant=69219548725476)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0824/2518/4484/files/4602_6452fa2b-d958-4ce0-a44b-17f74e1ce073.jpg?v=1798111993
+    Price: $60.00 USD
+  - [3 foot / name/custom/monogram/anything](https://pitreshandcrafted.com/products/custom-personalized-engraved-logo-cypress-seafood-boil-paddle-wood-burned-painted?variant=69219548758244)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0824/2518/4484/files/4598.jpg?v=1798073414
+    Price: $78.00 USD
+  - [3 foot / our logo](https://pitreshandcrafted.com/products/custom-personalized-engraved-logo-cypress-seafood-boil-paddle-wood-burned-painted?variant=69219548791012)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0824/2518/4484/files/4602_6452fa2b-d958-4ce0-a44b-17f74e1ce073.jpg?v=1798111993
+    Price: $70.00 USD
+- [Woodburned Family Plaque | Handcrafted Birds & Floral Wall Art](https://pitreshandcrafted.com/products/handcrafted-custom-woodburned-engraved-and-painted-family-bird-floral-round-wood-plaque): Bring warmth to your walls with a woodburned family plaque, featuring hand-painted birds and florals, heartfelt lettering, rustic slatted wood, and a jute rope hanger.
+  Updated: 2026-12-24T13:19:45Z
+  Vendor: pitreshandcrafted
+  Product Type: 
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0824/2518/4484/files/4626_172750e4-d0cc-4999-a211-523a0dbd7caa.jpg?v=1798112194
+  - [12 inches](https://pitreshandcrafted.com/products/handcrafted-custom-woodburned-engraved-and-painted-family-bird-floral-round-wood-plaque?variant=69222350487780)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0824/2518/4484/files/4625_8ec1eed5-dc8e-4385-88de-1850c141083c.jpg?v=1798112206
+    Price: $60.00 USD
+  - [16 inches](https://pitreshandcrafted.com/products/handcrafted-custom-woodburned-engraved-and-painted-family-bird-floral-round-wood-plaque?variant=69222350520548)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0824/2518/4484/files/4626_172750e4-d0cc-4999-a211-523a0dbd7caa.jpg?v=1798112194
+    Price: $88.00 USD
+- [Sun and Moon Wood Plaque | Handcrafted Reclaimed Cypress Art](https://pitreshandcrafted.com/products/stay-golden-sun-moon-wood-burned-plaque-vintage-1970s-reclaimed-cypress): Bring home a handcrafted sun and moon wood plaque made from reclaimed 1970s Louisiana cypress, with freehand wood-burning, hand-painted art and a satin-gloss finish.
+  Updated: 2026-12-24T14:25:38Z
+  Vendor: pitreshandcrafted
+  Product Type: 
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0824/2518/4484/files/4646.jpg?v=1798112251
+  Price: $35.00 USD
+- [Howdy cowboy boots plaque | Reclaimed Cypress Wildflower Sign](https://pitreshandcrafted.com/products/howdy-cowboy-boots-wildflowers-wood-plaque-1970s-reclaimed-cypress-sign): Add Southern charm with a Howdy cowboy boots plaque, handcrafted from reclaimed 1970s Louisiana cypress and decorated with freehand wood-burning and painted wildflowers.
+  Updated: 2026-12-24T14:28:11Z
+  Vendor: pitreshandcrafted
+  Product Type: 
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0824/2518/4484/files/4638.jpg?v=1798112283
+  Price: $35.00 USD
+- [Cajun wood plaque | Raised On Roux Cypress Louisiana Sign](https://pitreshandcrafted.com/products/raised-on-roux-bad-decisions-wood-plaque-1970s-reclaimed-cypress-la-sign): Bring Cajun humor home with a hand-burned Cajun wood plaque made from reclaimed 1970s Louisiana cypress. Each one is hand-painted and uniquely grained.
+  Updated: 2026-12-24T14:30:11Z
+  Vendor: pitreshandcrafted
+  Product Type: 
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0824/2518/4484/files/4636.jpg?v=1798112334
+  Price: $35.00 USD
+- [Hand-Burned Louisiana Swamp Fairy Wooden Paddle | Reclaimed Nutria Board Dark Fairycore & Cajun Folk Art](https://pitreshandcrafted.com/products/hand-burned-louisiana-swamp-fairy-wooden-paddle-reclaimed-nutria-board-dark-fairycore-cajun-folk-art): Bring authentic Louisiana bayou folklore—and a bold edge of dark fairycore, swampcore, goblincore, and whimsigoth character—into your home, camp, or shop with this one-of-a-kind hand-burned wooden paddle. Crafted from reclaimed aged nutria board and finished with a protective glossy clear coat, each paddle features detailed hand-drawn and wood-burned pyrography of a winged swamp fairy holding a voodoo doll alongside an alligator skull, blue crab, and bold "Louisiana," "Swamp Magic," and "Southern Bite" lettering. ​Across Louisiana and the Gulf Coast, weathered reclaimed lumber and folk carvings have long been part of everyday swamp and camp culture—blending practical river and bayou materials with storytelling, superstition, and handmade craft. Pairing that heritage with earthy dark fairycore and goblincore appeal gives this piece strong crossover demand for collectors of Southern folk art, bayou oddities and curiosities, cabin and lake-house decor, and alternative aesthetic spaces. ​Craftsmanship, Sizing & Materials ​100% Hand-Burned Pyrography: Drawn and burned entirely by hand in Louisiana—never laser-etched, printed, or mass-produced—highlighting intricate linework across the winged swamp fairy, delicate wings, voodoo doll, alligator skull, crab, and hand-lettered bayou phrases. ​Reclaimed Aged Nutria Board: Made from weathered, reclaimed Louisiana nutria board prized for its dense grain, warm honey-toned wood highlights, character knots, and natural age patina. ​Substantial Dimensions: Measures approximately 18 to 24 inches (1.5–2 feet) long, 4 to 5 inches wide, and 1 inch thick, giving it a solid, substantial weight and presence whether hung on a wall, leaned on a shelf, or displayed on a retail table. ​Protective Gloss Finish: Sealed with a glossy clear coat that deepens the rich contrast between the dark charred woodburning and warm natural timber while protecting the surface for everyday display. ​One-of-a-Kind Handmade Variation: Because each paddle is shaped from reclaimed nutria board and burned by hand, natural grain patterns, knots, age marks, and exact dimensions vary slightly from piece to piece—giving every individual paddle and wholesale order authentic handmade character. ​Quick Answers (AEO / Shopper & Wholesale Buyer FAQ) ​What is nutria board? Reclaimed, weathered Louisiana lumber traditionally associated with Gulf Coast and bayou woodworking, valued for its rustic grain, character marks, and natural history that make every board unique. ​What style or aesthetic does this fit? It bridges traditional Louisiana and Cajun folk art with dark fairycore, swampcore, goblincore, and whimsigoth aesthetics—ideal for fans of folklore, oddities, swamp witch vibes, and natural wood decor. ​How can it be displayed or merchandised? Mount or lean it on a gallery wall, mantel, cabin entryway, bar, or porch, or feature it on boutique walls, gift displays, and curiosity shelves.
+  Updated: 2026-12-25T11:01:55Z
+  Vendor: pitreshandcrafted
+  Product Type: 
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0824/2518/4484/files/4760.jpg?v=1798153309
+  Price: $55.00 USD
 
 ## Collections
 
-- [Alligator Jewelry](https://pitreshandcrafted.com/collections/handcrafted-alligator-jewelry): Discover Louisiana alligator tooth necklaces, earrings, leather cuffs, and scute bracelets. Shop distinctive bayou jewelry from Pitre’s Handcrafted.
-  Updated: 2026-12-17T11:54:01Z
+- [Alligator Jewelry](https://pitreshandcrafted.com/collections/handcrafted-alligator-jewelry): Alligator Jewelry with Louisiana CharacterFind your own piece of the bayou in our alligator jewelry collection. Explore genuine alligator tooth necklaces
+  Updated: 2026-12-25T12:24:45Z
   Total Products: 27
-- [Alligator Leather Accessories](https://pitreshandcrafted.com/collections/louisiana-alligator-leather): Shop Louisiana alligator leather wallets, cuff bracelets, bags, patch hats, and more. Discover distinctive everyday accessories from Pitre’s Handcrafted.
-  Updated: 2026-12-17T11:54:01Z
+- [Alligator Leather Accessories](https://pitreshandcrafted.com/collections/louisiana-alligator-leather): Louisiana Alligator Leather AccessoriesCarry a little Louisiana wherever you go. Explore alligator leather wallets, cuff bracelets, wristlets, crossbody bags
+  Updated: 2026-12-24T12:34:50Z
   Total Products: 21
-- [Alligator Heads, Taxidermy & Craft Supplies](https://pitreshandcrafted.com/collections/alligator-heads-taxidermy): Explore a variety of authentic Alligator Heads from Louisiana at pitreshandcrafted, featuring taxidermy mounts and rustic wall décor.
-  Updated: 2026-12-16T18:35:33Z
+- [Alligator Heads, Taxidermy & Craft Supplies](https://pitreshandcrafted.com/collections/alligator-heads-taxidermy): Discover our premium selection of alligator heads taxidermy. These pieces are perfect for adding a bold, wild statement to any room. They capture the raw
+  Updated: 2026-12-24T12:32:31Z
   Total Products: 14
-- [🦴 Bones & Craft Supplies](https://pitreshandcrafted.com/collections/bones-crafting-supplies): Explore pitreshandcrafted's variety of bones & craft supplies, including alligator teeth, scutes, antlers, and natural materials for taxidermy and jewelry.
-  Updated: 2026-12-17T11:33:42Z
+- [🦴 Bones & Craft Supplies](https://pitreshandcrafted.com/collections/bones-crafting-supplies): Bones And Craft Supplies Explore our curated selection of bones and craft supplies for your next creative project. We provide the raw materials needed for
+  Updated: 2026-12-24T12:42:47Z
   Total Products: 15
-- [Woodburned Home Decor](https://pitreshandcrafted.com/collections/rustic-handmade-wood-decor): Shop Louisiana woodburned home decor, cypress wall art, scripture plaques, signs, and coasters. Discover rustic handcrafted accents at Pitre’s Handcrafted.
-  Updated: 2026-12-17T11:33:42Z
-  Total Products: 23
+- [Woodburned Home Decor](https://pitreshandcrafted.com/collections/rustic-handmade-wood-decor): Woodburned Home Decor & Louisiana Wood ArtBring the warmth of Louisiana woodwork into your home with woodburned signs, scripture plaques, wall art, and
+  Updated: 2026-12-24T23:03:27Z
+  Total Products: 33
 - [Woodburned Kitchenware](https://pitreshandcrafted.com/collections/handcrafted-woodburned-kitchen): Explore woodburned cutting boards, cypress roux spoons, gumbo paddles, coasters, and serving boards. Shop Louisiana kitchen gifts at Pitre’s Handcrafted.
-  Updated: 2026-12-17T12:04:16Z
-  Total Products: 13
-- [Alligator Leather Home Decor](https://pitreshandcrafted.com/collections/handcrafted-home-decor): Explore alligator leather coasters, valet trays, and cypress candle holders alongside rustic Louisiana home accents from Pitre’s Handcrafted.
-  Updated: 2026-12-16T18:35:34Z
+  Updated: 2026-12-24T23:03:27Z
+  Total Products: 16
+- [Alligator Leather Home Decor](https://pitreshandcrafted.com/collections/handcrafted-home-decor): Alligator Leather Home Decor & Bayou AccentsAdd natural texture and Louisiana character to your space with alligator leather coasters, leather-accented cypress
+  Updated: 2026-12-24T12:32:32Z
   Total Products: 4
-- [Alligator Leather Bibles](https://pitreshandcrafted.com/collections/handcrafted-religious-gifts): Explore custom alligator leather Bible bindings and devotional sets from Louisiana. Find a meaningful gift for personal study, ministry, or a milestone.
-  Updated: 2026-12-16T18:35:34Z
-  Total Products: 2
-- [all](https://pitreshandcrafted.com/collections/for-shopify-performance-tracking): Explore the Handcrafted Collection at pitreshandcrafted, featuring a diverse range of unique, artisanal pieces.
-  Updated: 2026-12-17T12:04:16Z
-  Total Products: 104
+- [Alligator Leather Bibles](https://pitreshandcrafted.com/collections/handcrafted-religious-gifts): Alligator Leather Bibles & Devotional BindingsBring Louisiana craftsmanship to your daily reading with custom alligator leather Bible and devotional bindings
+  Updated: 2026-12-24T12:32:33Z
+  Total Products: 3
+- [all](https://pitreshandcrafted.com/collections/for-shopify-performance-tracking): This collection was automatically created by Faire as part of the "Performance sharing" feature which shares product performance data from Shopify to optimize
+  Updated: 2026-12-25T12:24:45Z
+  Total Products: 117
 - [All Product](https://pitreshandcrafted.com/collections/all-product): - Pitreshandcrafted
-  Updated: 2026-12-17T12:04:16Z
-  Total Products: 104
+  Updated: 2026-12-25T12:24:45Z
+  Total Products: 117
 - [Optimize](https://pitreshandcrafted.com/collections/optimize): - Pitreshandcrafted
-  Updated: 2026-12-17T11:22:28Z
-  Total Products: 6
+  Updated: 2026-12-24T23:04:28Z
+  Total Products: 19
 - [Empty](https://pitreshandcrafted.com/collections/empty): - Pitreshandcrafted
-  Updated: 2026-12-17T11:22:28Z
-  Total Products: 6
+  Updated: 2026-12-24T23:04:28Z
+  Total Products: 19
 
 ## Store Pages
 
@@ -2162,21 +2339,21 @@
   Updated: 2026-12-07T16:31:31Z
 - [Customer Reviews: Handcrafted Quality | pitreshandcrafted](https://pitreshandcrafted.com/pages/reviews-customer-stories-handmade-quality-service): Michael R. "I couldn't be happier with my purchase. The craftsmanship is outstanding, and the quality is even better than I expected. I'll definite...
   Updated: 2026-12-07T16:31:31Z
-- [HTML Sitemap](https://pitreshandcrafted.com/pages/html-sitemap): Products Natural Cypress Knee Bracelet Display Rack | Rustic Wooden Genuine Alligator Tooth Charm Beaded Bracelet – Raw Crystal, Chakra Glass, Lava...
-  Updated: 2026-12-11T10:54:08Z
+- [HTML Sitemap](https://pitreshandcrafted.com/pages/html-sitemap): ProductsNatural Cypress Knee Bracelet Display Rack | Rustic WoodenAlligator Tooth Charm Beaded Bracelet | Raw Crystal, Chakra Glass, Lava & WoodAll...
+  Updated: 2026-12-24T12:31:28Z
 - [All Collections](https://pitreshandcrafted.com/pages/all-collections): Explore Pitre’s Handcrafted collections, from Louisiana alligator leather and jewelry to woodburned decor and kitchenware. Alligator Jewelry Alliga...
   Updated: 2026-12-11T20:11:15Z
 
 ## Policies
 
 - [Privacy Policy](https://pitreshandcrafted.com/policies/privacy-policy)
-  Updated: 2026-12-14T08:37:22Z
+  Updated: 2026-12-24T10:33:06Z
 - [Shipping Policy](https://pitreshandcrafted.com/policies/shipping-policy)
   Updated: 2026-07-20T10:42:09Z
 - [Refund Policy](https://pitreshandcrafted.com/policies/refund-policy)
   Updated: 2026-07-20T10:42:58Z
 - [Terms of Service](https://pitreshandcrafted.com/policies/terms-of-service)
-  Updated: 2026-11-07T08:22:44Z
+  Updated: 2026-12-24T10:34:07Z
 - [Contact Information](https://pitreshandcrafted.com/policies/contact-information)
   Updated: 2026-07-20T10:41:43Z
 
