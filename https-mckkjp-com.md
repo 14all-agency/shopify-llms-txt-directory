@@ -6,7 +6,7 @@
 - Timezone: Asia/Tokyo
 - Created At: 2025-01-22T02:51:28Z
 - Contact Email: support@mckkjp.com
-- Updated At: 2026-12-19T01:34:10.770Z
+- Updated At: 2026-12-27T01:12:34.688Z
 
 ## Products
 
@@ -18,14 +18,14 @@
   Image: https://cdn.shopify.com/s/files/1/0896/2480/5745/files/MCKK_Hand_Wash_be6694b0-8357-422b-bf1f-adb490d4fcca.jpg?v=1772281755
   Price: ￥4,675.00 JPY
 - [淡路島の職人が手仕事で仕上げた天然由来100%のお香｜安息・活力・集中](https://mckkjp.com/products/incense_3set): 淡路島の職人がつくる、人工香料不使用・植物性100％の日本製お香。3種の香りで、集中・安息・活力の“寄り道”体験をお楽しみください。
-  Updated: 2026-12-17T14:20:47Z
+  Updated: 2026-12-26T02:00:57Z
   Vendor: MCKK
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0896/2480/5745/files/mckk-incense-front.jpg?v=1766459217
   Price: ￥2,970.00 JPY
 - [オリジナルショッパー](https://mckkjp.com/products/shopper): サイズ： 高さ200mm×横幅250mm×マチ90mm オリジナルショッパー（紙袋） です。 贈り物でお渡しする際にご利用ください。
-  Updated: 2026-12-17T00:31:38Z
+  Updated: 2026-12-21T12:35:56Z
   Vendor: MCKK｜エムシーケーケー
   Product Type: 
   Availability: Available
@@ -54,7 +54,7 @@
     Availability: Available
     Price: ￥2,640.00 JPY
 - [アロマミスト 100ml｜植物由来100%（※ 水を除く）](https://mckkjp.com/products/aromamist): 香りを「効かせるもの」ではなく、ひとつの行為に入る前の切り替えの所作としてのアロマミストです。 その場の空気が静かに切り替わるような気配を残します。香りが消えていく余韻も楽しんでみてください。 読書や思考、作業に入る前、次の時間へ移るための合図として。
-  Updated: 2026-12-17T00:31:39Z
+  Updated: 2026-12-20T14:19:06Z
   Vendor: MCKK｜エムシーケーケー
   Product Type: 
   Availability: Available
@@ -86,7 +86,7 @@
 ## Collections
 
 - [すべての商品](https://mckkjp.com/collections/all)
-  Updated: 2026-12-18T12:15:34Z
+  Updated: 2026-12-26T12:12:47Z
   Total Products: 7
 
 ## Blogs
@@ -124,6 +124,10 @@
     Updated: 2026-12-01T09:37:50Z
     Author: UrumaErika
     Tags: 文化をひもとく
+  - [路地の奥で、余白を分け合う。奈良・sonatineで開かれた「間（あわい）を歩く」【イベントレポート】](https://mckkjp.com/blogs/column/2026_sonatine-event-report): <p>MCKKが奈良・ならまちのアートスペース「sonatine」と共同で開いた企画展「間（あわい）を歩く」。茶会が開かれた2026年7月12日の様子をたどりながら、MCKKがはじめて手がけた「体験の設計」を振り返ります。</p>
+    Updated: 2026-12-21T21:29:11Z
+    Author: UrumaErika
+    Tags: イベントレポート
 - [お知らせ](https://mckkjp.com/blogs/news)
   - [MCKKの公式WEBサイトを公開しました](https://mckkjp.com/blogs/news/20250501)
     Updated: 2025-07-01T10:28:27Z
