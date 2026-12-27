@@ -6,7 +6,7 @@
 - Timezone: America/Denver
 - Created At: 2026-10-10T21:21:23Z
 - Contact Email: krystalheady6@gmail.com
-- Updated At: 2026-12-20T00:20:14.521Z
+- Updated At: 2026-12-27T00:21:20.343Z
 
 ## Products
 
@@ -319,8 +319,8 @@
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0727/2713/4305/files/1216961138624579722_2048.jpg?v=1793041329
     Price: $24.06 USD
-- [Bright Minds Rise First Day School Shirt](https://tmgqsj-t8.myshopify.com/products/bright-minds-rise-first-day-of-school-t-shirt): Teachers and students wear this bright minds rise tee for first day photos and school events to show bold classroom energy.
-  Updated: 2026-12-16T18:55:51Z
+- [Bright Minds Rise First Day of School T-Shirt | Krystal's Boutique](https://tmgqsj-t8.myshopify.com/products/bright-minds-rise-first-day-of-school-t-shirt): Celebrate a fresh school year with the Bright Minds Rise First Day of School T-Shirt. Perfect for teachers, students, first-day photos, and classroom events. Show off bold classroom spirit with this fun back-to-school shirt from Krystal's Boutique.
+  Updated: 2026-12-21T18:17:20Z
   Vendor: Printify
   Product Type: T-Shirt
   Availability: Available
@@ -1219,8 +1219,8 @@
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0727/2713/4305/files/4190460199179228819_2048.jpg?v=1793296866
     Price: $40.00 USD
-- [Autumn Tree Velveteen Plush Blanket](https://tmgqsj-t8.myshopify.com/products/autumn-tree-velveteen-plush-blanket): This autumn tree velveteen plush blanket brings woodland warmth indoors with a vibrant forest print, soft texture, and medium-heavy feel.
-  Updated: 2026-12-16T18:55:56Z
+- [Autumn Tree Velveteen Plush Blanket | Krystal's Boutique](https://tmgqsj-t8.myshopify.com/products/autumn-tree-velveteen-plush-blanket): Bring the beauty of autumn indoors with this Autumn Tree Velveteen Plush Blanket. Featuring a vibrant woodland forest design and a soft, medium-heavy feel, it's perfect for cozy evenings, seasonal decorating, or thoughtful fall gifting. Shop Krystal's Boutique!
+  Updated: 2026-12-21T18:13:14Z
   Vendor: Printify
   Product Type: All Over Prints
   Availability: Available
@@ -2009,8 +2009,8 @@
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0727/2713/4305/files/thanksgiving-turkey-hoodie-black-oh-snap-three-turkeys-2.jpg?v=1793672347
     Price: $42.77 USD
-- [Thanksgiving Sweatshirt Classic Crewneck](https://tmgqsj-t8.myshopify.com/products/thankful-for-my-little-turkeys-thanksgiving-sweatshirt): Krystal's Boutique offers a thanksgiving sweatshirt featuring a large center chest design, a classic crewneck, and embroidery accents.
-  Updated: 2026-12-16T18:56:03Z
+- [Thankful for My Little Turkeys Thanksgiving Sweatshirt | Krystal's Boutique](https://tmgqsj-t8.myshopify.com/products/thankful-for-my-little-turkeys-thanksgiving-sweatshirt): Celebrate Thanksgiving in a cozy classic crewneck sweatshirt featuring the adorable Thankful for My Little Turkeys design. With a large center-chest graphic and embroidery accents, it's a festive addition to your fall wardrobe. Shop Krystal's Boutique!
+  Updated: 2026-12-21T18:15:27Z
   Vendor: Printify
   Product Type: Sweatshirt
   Availability: Available
@@ -3093,7 +3093,7 @@
   Updated: 2026-12-16T18:55:52Z
   Total Products: 5
 - [Summer Notebooks](https://tmgqsj-t8.myshopify.com/collections/summer-notebooks)
-  Updated: 2026-12-16T18:55:52Z
+  Updated: 2026-12-21T18:05:34Z
   Total Products: 0
 - [Easter & Spring Notebooks](https://tmgqsj-t8.myshopify.com/collections/easter-spring-notebooks): Shop Easter & Spring Notebooks at Krystal's Boutique! Discover cheerful seasonal designs, pretty florals, and charming notebooks for writing, planning, and gifting.
   Updated: 2026-12-16T18:55:52Z
@@ -3102,13 +3102,13 @@
   Updated: 2026-12-16T18:55:52Z
   Total Products: 4
 - [Easter/ Spring Fleece Blankets](https://tmgqsj-t8.myshopify.com/collections/easter-spring-fleece-blankets)
-  Updated: 2026-12-16T18:55:52Z
+  Updated: 2026-12-21T18:06:27Z
   Total Products: 0
 - [Spring Phone Cases](https://tmgqsj-t8.myshopify.com/collections/spring-phone-cases): Shop spring phone cases at Krystal's Boutique! Discover cheerful seasonal designs, fresh colors, floral patterns, and stylish phone accessories.
   Updated: 2026-12-16T18:55:52Z
   Total Products: 1
 - [Everyday Phone Cases](https://tmgqsj-t8.myshopify.com/collections/everyday-phone-cases): Shop everyday phone cases at Krystal's Boutique. Find stylish designs that add personality to your phone and complement your everyday style.
-  Updated: 2026-12-16T18:55:52Z
+  Updated: 2026-12-21T18:07:24Z
   Total Products: 0
 - [Kids Gift Wrap](https://tmgqsj-t8.myshopify.com/collections/kids-gift-wrap): Shop kids gift wrapping paper at Krystal's Boutique! Discover fun, colorful designs for birthdays, holidays, and special celebrations.
   Updated: 2026-12-16T18:55:52Z
@@ -3167,6 +3167,15 @@
     Author: Krystal's Boutique
   - [A Comparative Study of Holidays in Different Cultures](https://tmgqsj-t8.myshopify.com/blogs/news/a-comparative-study-of-holidays-in-different-cultures): A Comparative Study of Holidays in Different Cultures
     Updated: 2026-12-17T08:01:19Z
+    Author: Krystal's Boutique
+  - [Maximize Your Downtime with Smart Holiday Planning](https://tmgqsj-t8.myshopify.com/blogs/news/maximize-your-downtime-with-smart-holiday-planning): Maximize Your Downtime with Smart Holiday Planning
+    Updated: 2026-12-20T08:00:51Z
+    Author: Krystal's Boutique
+  - [The Rise of Solo Travel Holidays: An Explainer](https://tmgqsj-t8.myshopify.com/blogs/news/the-rise-of-solo-travel-holidays-an-explainer): The Rise of Solo Travel Holidays: An Explainer
+    Updated: 2026-12-22T08:02:10Z
+    Author: Krystal's Boutique
+  - [Top Relaxing Holidays for Stress-Free Travel](https://tmgqsj-t8.myshopify.com/blogs/news/top-relaxing-holidays-for-stress-free-travel): Top Relaxing Holidays for Stress-Free Travel
+    Updated: 2026-12-24T08:01:52Z
     Author: Krystal's Boutique
 
 ## Store Pages
