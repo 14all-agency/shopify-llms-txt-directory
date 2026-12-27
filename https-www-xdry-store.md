@@ -6,12 +6,12 @@
 - Timezone: Africa/Cairo
 - Created At: 2025-05-17T17:34:10Z
 - Contact Email: info@xdry.store
-- Updated At: 2026-12-19T00:42:38.509Z
+- Updated At: 2026-12-27T00:34:04.886Z
 
 ## Products
 
 - [Black Microfiber Beach Towel - Sand-Free & Quick-Dry | X-Dry](https://www.xdry.store/products/microfiber-towel-black): Premium black microfiber beach towel in Egypt. Sand-free, ultra-absorbent (1L+ capacity), rapid-drying. Two sizes: 80x130 cm & 110x175 cm. Free pouch included.
-  Updated: 2026-12-15T14:41:54Z
+  Updated: 2026-12-21T16:00:35Z
   Vendor: X-Dry
   Product Type: Beach Towels
   Availability: Available
@@ -113,7 +113,7 @@
     Image: https://cdn.shopify.com/s/files/1/0665/3090/2058/files/model-towel-matching-poncho-color.png?v=1791885837
     Price: E£800.00 EGP
 - [Pink Microfiber Beach Towel - Sand-Free & Quick-Dry | X-Dry](https://www.xdry.store/products/microfiber-towel-pink): Stylish pink microfiber beach towel in Egypt. Sand-free, ultra-absorbent (1L+ capacity), rapid-drying. Two sizes: 80x130 cm & 110x175 cm.
-  Updated: 2026-12-18T15:53:38Z
+  Updated: 2026-12-21T17:54:40Z
   Vendor: X-Dry
   Product Type: Beach Towels
   Availability: Available
@@ -135,7 +135,7 @@
     Image: https://cdn.shopify.com/s/files/1/0665/3090/2058/files/model-wearing-pink-towel.png?v=1791885742
     Price: E£800.00 EGP
 - [Blue Microfiber Beach Towel - Sand-Free & Quick-Dry | X-Dry](https://www.xdry.store/products/microfiber-towel-blue): Vibrant blue microfiber beach towel in Egypt. Sand-free, ultra-absorbent (1L+ capacity), rapid-drying. Two sizes: 80x130 cm & 110x175 cm.
-  Updated: 2026-12-18T12:29:58Z
+  Updated: 2026-12-19T11:02:45Z
   Vendor: X-Dry
   Product Type: Beach Towels
   Availability: Available
@@ -173,7 +173,7 @@
     Image: https://cdn.shopify.com/s/files/1/0665/3090/2058/files/royal-blue-model-towel-with-matched-logo.png?v=1792323831
     Price: E£800.00 EGP
 - [Microfiber Beach Towel - Hot Pink, Sand-Free](https://www.xdry.store/products/microfiber-towel-hotpink): Bold hot pink microfiber beach towel in Egypt. Sand-free, ultra-absorbent (1L+ capacity), rapid-drying. Two sizes: 80x130 cm & 110x175 cm.
-  Updated: 2026-12-15T10:01:36Z
+  Updated: 2026-12-21T15:50:47Z
   Vendor: X-Dry
   Product Type: Beach Towels
   Availability: Available
@@ -225,7 +225,7 @@
     Image: https://cdn.shopify.com/s/files/1/0665/3090/2058/files/model-wearing-pale-aqua-towel.png?v=1791885104
     Price: E£800.00 EGP
 - [Microfiber Beach Towel - Dark Turquoise, Quick-Dry](https://www.xdry.store/products/microfiber-towel-darkturquoise): Stunning dark turquoise microfiber beach towel in Egypt. Sand-free, ultra-absorbent (1L+ capacity), rapid-drying. Two sizes: 80x130 cm & 110x175 cm.
-  Updated: 2026-12-10T21:24:53Z
+  Updated: 2026-12-23T21:22:25Z
   Vendor: X-Dry
   Product Type: Beach Towels
   Availability: Available
@@ -365,7 +365,7 @@
     Availability: Not Available
     Price: E£1,200.00 EGP
 - [Quick-Dry Microfiber Changing Poncho - Grey](https://www.xdry.store/products/microfiber-poncho-grey): Modern grey microfiber poncho for beach & water sports in Egypt. Quick-dry, ultra-absorbent, hands-free changing. Compact & portable design.
-  Updated: 2026-12-18T07:55:56Z
+  Updated: 2026-12-19T20:52:26Z
   Vendor: X-Dry
   Product Type: Beach Poncho
   Availability: Available
@@ -451,7 +451,7 @@
     Image: https://cdn.shopify.com/s/files/1/0665/3090/2058/files/download.png?v=1782466025
     Price: E£1,200.00 EGP
 - [Quick-Dry Microfiber Changing Poncho - Navy Blue](https://www.xdry.store/products/microfiber-poncho-navy-blue): Classic navy blue microfiber poncho for beach & water sports in Egypt. Quick-dry, ultra-absorbent, hands-free changing. Lightweight & portable.
-  Updated: 2026-12-13T09:50:32Z
+  Updated: 2026-12-23T06:51:06Z
   Vendor: X-Dry
   Product Type: Beach Poncho
   Availability: Available
@@ -473,7 +473,7 @@
     Image: https://cdn.shopify.com/s/files/1/0665/3090/2058/files/magnific_use-my-saved-male-charact_bxlaEkR5Y2.png?v=1788171765
     Price: E£1,200.00 EGP
 - [Quick-Dry Microfiber Changing Poncho - Blue](https://www.xdry.store/products/microfiber-poncho-blue): Vibrant blue microfiber poncho for beach & water sports in Egypt. Quick-dry, ultra-absorbent, hands-free changing. Compact & easy to pack.
-  Updated: 2026-12-15T16:27:06Z
+  Updated: 2026-12-23T06:51:05Z
   Vendor: X-Dry
   Product Type: Beach Poncho
   Availability: Available
@@ -511,7 +511,7 @@
     Image: https://cdn.shopify.com/s/files/1/0665/3090/2058/files/magnific_use-my-saved-male-charact_rg7oO8Extc.png?v=1788117408
     Price: E£1,200.00 EGP
 - [Quick-Dry Microfiber Changing Poncho - Hot Pink](https://www.xdry.store/products/microfiber-poncho-hot-pink): Bold hot pink microfiber poncho for beach & water sports in Egypt. Quick-dry, ultra-absorbent, hands-free changing. Stand out at the beach.
-  Updated: 2026-12-14T16:54:06Z
+  Updated: 2026-12-23T06:51:06Z
   Vendor: X-Dry
   Product Type: Beach Poncho
   Availability: Available
@@ -625,7 +625,7 @@
     Image: https://cdn.shopify.com/s/files/1/0665/3090/2058/files/blue-and-pink-pocket-free-poncho-on-blonde-woman.png?v=1792486296
     Price: E£1,200.00 EGP
 - [Microfiber Kangaroo Poncho - Black with Pocket](https://www.xdry.store/products/microfiber-kangaroo-ponchos-black): Premium black kangaroo poncho with front pocket in Egypt. Quick-dry microfiber, ultra-absorbent, hands-free changing. Perfect for beach & surf.
-  Updated: 2026-12-18T15:53:46Z
+  Updated: 2026-12-19T10:25:46Z
   Vendor: X-Dry
   Product Type: Beach Poncho
   Availability: Available
@@ -967,14 +967,14 @@
     Image: https://cdn.shopify.com/s/files/1/0665/3090/2058/files/turquoise-poncho-on-man.png?v=1792080906
     Price: E£1,200.00 EGP
 - [Microfiber Hair Towel - Black, Quick-Dry & Absorbent](https://www.xdry.store/products/hair-towel-black): Premium black microfiber hair towel in Egypt. Ultra-absorbent, quick-drying, reduces frizz. Gentle on all hair types. Lightweight & compact.
-  Updated: 2026-12-15T14:41:53Z
+  Updated: 2026-12-23T21:22:26Z
   Vendor: X-Dry
   Product Type: Hair Towel
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0665/3090/2058/files/dark-navy-hair-towel.png?v=1792058506
   Price: E£200.00 EGP
 - [Quick-Dry Microfiber Hair Towel - Orange](https://www.xdry.store/products/hair-towel-orange): Vibrant orange microfiber hair towel in Egypt. Ultra-absorbent, quick-drying, reduces frizz. Gentle on all hair types. Lightweight & compact.
-  Updated: 2026-12-18T12:29:57Z
+  Updated: 2026-12-23T21:22:25Z
   Vendor: X-Dry
   Product Type: Hair Towel
   Availability: Available
@@ -988,7 +988,7 @@
   Image: https://cdn.shopify.com/s/files/1/0665/3090/2058/files/turquoise-blue-hair-towel.png?v=1792058496
   Price: E£200.00 EGP
 - [Microfiber Hair Towel - Grey, Quick-Dry & Absorbent](https://www.xdry.store/products/hair-towel-grey): Modern grey microfiber hair towel in Egypt. Ultra-absorbent, quick-drying, reduces frizz. Gentle on all hair types. Lightweight & compact.
-  Updated: 2026-12-10T21:25:02Z
+  Updated: 2026-12-20T21:52:42Z
   Vendor: X-Dry
   Product Type: Hair Towel
   Availability: Available
@@ -1063,7 +1063,7 @@
     Image: https://cdn.shopify.com/s/files/1/0665/3090/2058/files/monster-print-poncho-on-blonde-woman.png?v=1792056601
     Price: E£1,700.00 EGP
 - [Microfiber Pocket Poncho - Navy Blue, Changing Robe](https://www.xdry.store/products/microfiber-pocket-ponchos-navy-blue): Classic navy blue poncho with front pocket in Egypt. Quick-dry microfiber, ultra-absorbent. Secure storage for essentials.
-  Updated: 2026-12-17T10:16:22Z
+  Updated: 2026-12-21T00:00:36Z
   Vendor: X-Dry
   Product Type: Beach Poncho
   Availability: Available
@@ -1331,7 +1331,7 @@
     Image: https://cdn.shopify.com/s/files/1/0665/3090/2058/files/magnific__use-my-saved-blonde-female-character-as-the-exact-__55918.png?v=1791992789
     Price: E£1,350.00 EGP
 - [Black Poncho with Pocket - Microfiber Changing Robe | X-Dry](https://www.xdry.store/products/microfiber-pocket-poncho-black): Stylish Black poncho with front pocket in Egypt. Quick-dry microfiber, ultra-absorbent. Convenient storage for essentials.
-  Updated: 2026-12-17T13:06:16Z
+  Updated: 2026-12-23T08:31:52Z
   Vendor: X-Dry
   Product Type: Beach Poncho
   Availability: Available
@@ -1429,7 +1429,7 @@
     Image: https://cdn.shopify.com/s/files/1/0665/3090/2058/files/man-s-blue-poncho-wrinkle-retouch.png?v=1791989438
     Price: E£1,350.00 EGP
 - [Grey Poncho with Pocket - Microfiber Changing Robe | X-Dry](https://www.xdry.store/products/microfiber-pocket-poncho-grey): Stylish Grey poncho with front pocket in Egypt. Quick-dry microfiber, ultra-absorbent. Convenient storage for essentials.
-  Updated: 2026-12-17T06:18:39Z
+  Updated: 2026-12-20T21:52:46Z
   Vendor: X-Dry
   Product Type: Beach Poncho
   Availability: Available
@@ -1503,7 +1503,7 @@
   Image: https://cdn.shopify.com/s/files/1/0665/3090/2058/files/hair-towel-in-slate-blue-gray-with-the-same-model-pose-and-no-text.png?v=1792077234
   Price: E£200.00 EGP
 - [Microfiber Gym Towel with Storage Pocket - Black](https://www.xdry.store/products/multifunctional-microfiber-gym-towel-black): Shop the X-Dry Multifunctional Gym Towel with a built-in storage pocket and gym bench coverage. Your practical companion for cleaner, more convenient workouts.
-  Updated: 2026-12-19T00:40:52Z
+  Updated: 2026-12-21T10:35:06Z
   Vendor: X-Dry
   Product Type: Gym Towels
   Availability: Available
@@ -1542,7 +1542,7 @@
     Image: https://cdn.shopify.com/s/files/1/0665/3090/2058/files/royal-blue-cover-preserving-lime-green-front-trim-with-a-plain-pocket-inset.png?v=1792243349
     Price: E£400.00 EGP
 - [Green Microfiber Beach Towel - Sand-Free & Quick-Dry | X-Dry](https://www.xdry.store/products/microfiber-towel-green): Stunning Green microfiber beach towel in Egypt. Sand-free, ultra-absorbent (1L+ capacity), rapid-drying. Two sizes: 80x130 cm & 110x175 cm.
-  Updated: 2026-12-10T21:25:12Z
+  Updated: 2026-12-23T21:22:26Z
   Vendor: X-Dry
   Product Type: Beach Towels
   Availability: Available
@@ -1598,14 +1598,14 @@
     Image: https://cdn.shopify.com/s/files/1/0665/3090/2058/files/model-wearing-dusty-plum-towel.png?v=1793623127
     Price: E£800.00 EGP
 - [Microfiber Wrap Towel Skirt – Dark Orange | X-Dry](https://www.xdry.store/products/microfiber-wrap-towel-skirt-dark-orange): Meet the X-Dry Microfiber Wrap Towel Skirt in Dark Orange. Adjustable waist ties, an inside pocket, and a one-size wrap fit for beach and pool days.
-  Updated: 2026-12-10T21:25:14Z
+  Updated: 2026-12-19T20:52:31Z
   Vendor: X-Dry
   Product Type: Towel Skirt
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0665/3090/2058/files/orange-wrap-with-white-compression-shirt.png?v=1794307704
   Price: E£850.00 EGP
 - [Microfiber Towel Shorts - Dark Orange](https://www.xdry.store/products/microfiber-towel-shorts-dark-orange): Discover X-Dry Microfiber Towel Shorts, an easy beach and poolside cover-up made from microfiber towel fabric. A fresh addition to your sunny-day wardrobe.
-  Updated: 2026-12-10T21:25:14Z
+  Updated: 2026-12-19T20:52:36Z
   Vendor: X-Dry
   Product Type: Swim Shorts
   Availability: Available
@@ -1623,42 +1623,42 @@
     Image: https://cdn.shopify.com/s/files/1/0665/3090/2058/files/dark-orange-shorts-on-model.png?v=1794388258
     Price: E£950.00 EGP
 - [Microfiber Wrap Towel Skirt – Khaki | X-Dry](https://www.xdry.store/products/microfiber-wrap-towel-skirt-khaki): Meet the X-Dry Microfiber Wrap Towel Skirt in Khaki. Adjustable waist ties, an inside pocket, and a one-size wrap fit for beach and pool days.
-  Updated: 2026-12-10T21:25:15Z
+  Updated: 2026-12-19T20:52:31Z
   Vendor: X-Dry
   Product Type: Towel Skirt
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0665/3090/2058/files/olive-green-wrap-with-white-compression-shirt.png?v=1794307572
   Price: E£850.00 EGP
 - [Microfiber Wrap Towel Skirt – Light Purple | X-Dry](https://www.xdry.store/products/microfiber-wrap-towel-skirt-light-purple): Meet the X-Dry Microfiber Wrap Towel Skirt in Light Purple. Adjustable waist ties, an inside pocket, and a one-size wrap fit for beach and pool days.
-  Updated: 2026-12-10T21:25:15Z
+  Updated: 2026-12-19T20:52:26Z
   Vendor: X-Dry
   Product Type: Towel Skirt
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0665/3090/2058/files/lavender-wrap-with-a-white-compression-shirt_946b5164-fd16-40e2-9086-9ae6ca0d6be2.png?v=1794307538
   Price: E£850.00 EGP
 - [Microfiber Wrap Towel Skirt – Green | X-Dry](https://www.xdry.store/products/microfiber-wrap-towel-skirt-green): Meet the X-Dry Microfiber Wrap Towel Skirt in Green. Adjustable waist ties, an inside pocket, and a one-size wrap fit for beach and pool days.
-  Updated: 2026-12-10T21:25:15Z
+  Updated: 2026-12-19T20:52:26Z
   Vendor: X-Dry
   Product Type: Towel Skirt
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0665/3090/2058/files/grass-green-open-wrap.png?v=1794307897
   Price: E£850.00 EGP
 - [Microfiber Wrap Towel Skirt - Hot Pink](https://www.xdry.store/products/microfiber-wrap-towel-skirt-hot-pink): Meet the X-Dry Microfiber Wrap Towel Skirt in Green. Adjustable waist ties, an inside pocket, and a one-size wrap fit for beach and pool days.
-  Updated: 2026-12-10T21:25:16Z
+  Updated: 2026-12-19T20:52:27Z
   Vendor: X-Dry
   Product Type: Towel Skirt
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0665/3090/2058/files/model-wrap-matched-to-the-open-pocket-color.png?v=1794308463
   Price: E£850.00 EGP
 - [Microfiber Wrap Towel Skirt – Dusty Plum | X-Dry](https://www.xdry.store/products/microfiber-wrap-towel-skirt-dusty-plum): Meet the X-Dry Microfiber Wrap Towel Skirt in Dusty Plum. Adjustable waist ties, an inside pocket, and a one-size wrap fit for beach and pool days.
-  Updated: 2026-12-10T21:25:16Z
+  Updated: 2026-12-19T20:52:30Z
   Vendor: X-Dry
   Product Type: Towel Skirt
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0665/3090/2058/files/dusty-plum-wrap-with-white-compression-shirt.png?v=1794307991
   Price: E£850.00 EGP
 - [Microfiber Towel Shorts - Light Purple](https://www.xdry.store/products/microfiber-towel-short-light-purple): Discover X-Dry Microfiber Towel Shorts, an easy beach and poolside cover-up made from microfiber towel fabric. A fresh addition to your sunny-day wardrobe.
-  Updated: 2026-12-10T21:25:16Z
+  Updated: 2026-12-19T20:52:28Z
   Vendor: X-Dry
   Product Type: Swim Shorts
   Availability: Available
@@ -1676,7 +1676,7 @@
     Image: https://cdn.shopify.com/s/files/1/0665/3090/2058/files/light-purple-shorts-on-model.png?v=1794388271
     Price: E£950.00 EGP
 - [Microfiber Towel Shorts - Khaki](https://www.xdry.store/products/microfiber-towel-short-khaki): Discover X-Dry Microfiber Towel Shorts, an easy beach and poolside cover-up made from microfiber towel fabric. A fresh addition to your sunny-day wardrobe.
-  Updated: 2026-12-10T21:25:17Z
+  Updated: 2026-12-19T20:52:27Z
   Vendor: X-Dry
   Product Type: Swim Shorts
   Availability: Available
@@ -1694,7 +1694,7 @@
     Image: https://cdn.shopify.com/s/files/1/0665/3090/2058/files/khaki-shorts-on-model.png?v=1794388266
     Price: E£950.00 EGP
 - [Microfiber Towel Shorts - Green](https://www.xdry.store/products/microfiber-towel-short-green): Discover X-Dry Microfiber Towel Shorts, an easy beach and poolside cover-up made from microfiber towel fabric. A fresh addition to your sunny-day wardrobe.
-  Updated: 2026-12-10T21:25:17Z
+  Updated: 2026-12-19T20:52:36Z
   Vendor: X-Dry
   Product Type: Swim Shorts
   Availability: Available
@@ -1712,7 +1712,7 @@
     Image: https://cdn.shopify.com/s/files/1/0665/3090/2058/files/green-shorts-on-model.png?v=1794388277
     Price: E£950.00 EGP
 - [Microfiber Towel Shorts - Hot Pink](https://www.xdry.store/products/microfiber-towel-short-hot-pink): Discover X-Dry Microfiber Towel Shorts, an easy beach and poolside cover-up made from microfiber towel fabric. A fresh addition to your sunny-day wardrobe.
-  Updated: 2026-12-10T21:25:18Z
+  Updated: 2026-12-19T20:52:36Z
   Vendor: X-Dry
   Product Type: Swim Shorts
   Availability: Available
@@ -1730,7 +1730,7 @@
     Image: https://cdn.shopify.com/s/files/1/0665/3090/2058/files/model-shorts-matching-the--waistband-and-drawstring_68c9851b-21e1-4e50-9ef4-60d03296db28.png?v=1794388306
     Price: E£950.00 EGP
 - [Microfiber Towel Shorts - Dusty Plum](https://www.xdry.store/products/microfiber-towel-short-dusty-plum): Discover X-Dry Microfiber Towel Shorts, an easy beach and poolside cover-up made from microfiber towel fabric. A fresh addition to your sunny-day wardrobe.
-  Updated: 2026-12-10T21:25:18Z
+  Updated: 2026-12-19T20:52:36Z
   Vendor: X-Dry
   Product Type: Swim Shorts
   Availability: Available
@@ -1754,25 +1754,25 @@
   Updated: 2026-12-10T20:48:32Z
   Total Products: 0
 - [BEACH TOWELS](https://www.xdry.store/collections/large-towel): Shop ultra-absorbent microfiber beach towels in Egypt. Sand-free, compact, rapid-drying technology. Perfect for beach, travel & sports.
-  Updated: 2026-12-18T12:09:14Z
+  Updated: 2026-12-24T12:07:52Z
   Total Products: 14
 - [PONCHOS](https://www.xdry.store/collections/ponchos): Premium microfiber ponchos for beach and water sports in Egypt. Quick-dry, ultra-absorbent, and compact. Perfect for changing at the beach.
-  Updated: 2026-12-18T12:09:14Z
+  Updated: 2026-12-23T12:07:33Z
   Total Products: 14
 - [POCKET PONCHOS](https://www.xdry.store/collections/kangaroo-ponchos): Premium kangaroo ponchos with convenient front pocket in Egypt. Quick-dry microfiber changing robes for beach, surf, and water sports.
-  Updated: 2026-12-18T12:09:14Z
+  Updated: 2026-12-23T12:07:33Z
   Total Products: 20
 - [HAIR TOWEL](https://www.xdry.store/collections/hair-towel): Premium microfiber hair towels in Egypt. Dry your hair faster with ultra-absorbent, lightweight towels. Gentle on all hair types.
-  Updated: 2026-12-16T12:06:05Z
+  Updated: 2026-12-24T12:07:52Z
   Total Products: 10
 - [PRINTED PONCHOS](https://www.xdry.store/collections/printed-poncho): Explore printed microfiber ponchos by X-Dry in Egypt. Quick-drying, absorbent changing robes with distinctive designs for beach, pool and surf days.
   Updated: 2026-12-15T12:09:24Z
   Total Products: 6
 - [GYM TOWELS](https://www.xdry.store/collections/gym-towels): Discover X-Dry microfiber gym towels with built-in storage pockets and bench coverage. Wipe away sweat and keep workout essentials close while you train.
-  Updated: 2026-12-14T12:05:19Z
+  Updated: 2026-12-21T12:04:47Z
   Total Products: 3
 - [All Ponchos](https://www.xdry.store/collections/all-ponchos): Explore X-Dry microfiber ponchos in Egypt. Compare regular, pocket and printed styles for quick-dry comfort and convenient changing at the beach or pool.
-  Updated: 2026-12-18T12:09:14Z
+  Updated: 2026-12-23T12:07:33Z
   Total Products: 40
 - [For Her](https://www.xdry.store/collections/for-her): Discover X-Dry essentials for women. Explore the For Her collection for everyday routines, active days, and relaxing escapes.
   Updated: 2026-12-10T20:48:33Z
@@ -1790,7 +1790,7 @@
 ## Policies
 
 - [Privacy Policy](https://www.xdry.store/policies/privacy-policy)
-  Updated: 2026-12-15T16:10:38Z
+  Updated: 2026-12-22T16:11:05Z
 - [Shipping Policy](https://www.xdry.store/policies/shipping-policy)
   Updated: 2026-11-03T19:00:47Z
 - [Refund Policy](https://www.xdry.store/policies/refund-policy)
