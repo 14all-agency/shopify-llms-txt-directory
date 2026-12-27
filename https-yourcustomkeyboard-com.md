@@ -6,175 +6,237 @@
 - Timezone: Europe/Amsterdam
 - Created At: 2025-12-04T08:40:28Z
 - Contact Email: info@yourcustomkeyboard.com
-- Updated At: 2026-12-20T00:23:22.274Z
+- Updated At: 2026-12-27T00:30:05.159Z
 
 ## Products
 
-- [gmk67 keyboard - Geavanceerd Mechanisch Toetsenbord voor Gamen & Typen](https://yourcustomkeyboard.com/products/gmk67-keyboard): Ervaar ongeëvenaarde prestaties met het GMK67 Keyboard! Dit geavanceerde mechanische toetsenbord is perfect voor gaming en typen, met aanpasbare functies en een stijlvolle uitstraling.
-  Updated: 2026-12-18T20:59:58Z
-  Vendor: YourCustomKeyboard
-  Product Type: keyboard
+- [Plaid Kussen Heerlen 2 St Chenille Stof](https://yourcustomkeyboard.com/products/plaid-kussen-heerlen-2-st-chenille-stof): Verfraai je woonruimte met dit decoratieve sierkussen. Dit comfortabele sierkussen is ontworpen voor gebruik binnenshuis op je bank of bed en is voorzien van een ondersteunende PP-vulling. Het is uitgerust met een praktische rits en is handwasbaar voor eenvoudig onderhoud. Decoratief sierkussen: Dit decoratieve sierkussen is ontworpen om extra comfort en stijl in je huis te brengen. Het dient als een ideaal accent voor je woon- of slaapkamer. Je kunt het op je bank of bed plaatsen om je ruimte direct op te frissen.Lichtgewicht PP-vulling: Het sierkussen wordt compleet geleverd met een ingebouwde vulling van PP. Dit lichtgewicht en duurzame synthetische polymeer helpt het kussen zijn vorm te behouden. Het biedt een zacht en gezellig gevoel waardoor ontspannen op je bank of bed veel aangenamer wordt.Handige geïntegreerde rits: Dit interieurkussen is voorzien van een praktische geïntegreerde rits. Dankzij het slimme ontwerp van dit sierkussen met rits kun je de hoes gemakkelijk verwijderen wanneer dat nodig is. Het zorgt voor een snel en probleemloos gebruik, waardoor het dagelijks onderhoud uiterst eenvoudig is.Gemakkelijk handwasbare hoes: Om je bedkussen er fris en schoon uit te laten zien, is de hoes handwasbaar. Je kunt stof en per ongeluk gemorste vloeistoffen thuis moeiteloos wegwassen. Deze handige functie helpt een hygiënische en gastvrije omgeving in je woonruimtes te behouden.Uitsluitend voor gebruik binnenshuis: Dit decoratieve kussen is uitsluitend ontworpen voor gebruik binnenshuis. Het is een prachtige toevoeging als bankkussen in je woonkamer of als modern bedkussen in je slaapkamer. Dit veelzijdige item past gemakkelijk bij verschillende interieurstijlen. Kleur: CrèmekleurigMateriaal: Chenille StofStofsamenstelling: 100% polyesterVulling: PolypropyleenTotale afmetingen: 35 x 35 cm (B x L)Kussensloop inbegrepen: JaMet de hand wasbaarmet ritsAlleen geschikt voor binnengebruikProductnaam: HEERLENLevering bevat:2 x sierkussen
+  Updated: 2026-12-24T19:02:43Z
+  Vendor: vidaXL
+  Product Type: Sierkussens
   Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/1017/7940/7187/files/Zonder_titel_1200_x_800_px_1.png?v=1780162658
-  Price: € 60,00 EUR
-- [gmk 87 keyboard - RGB verlichting voor optimaal typcomfort en stijl](https://yourcustomkeyboard.com/products/gmk-87-keyboard): Ontdek de GMK 87 keyboard met RGB verlichting voor een unieke typervaring. Perfect voor gamers en schrijvers die stijl en functionaliteit willen combineren!
-  Updated: 2026-12-18T20:59:59Z
-  Vendor: your custom keyboard
-  Product Type: keyboard
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/1017/7940/7187/files/Zonder_titel_1200_x_800_px.png?v=1780161973
-  Price: € 60,00 EUR
-- [Holy Panda Switches voor de Ultieme Typervaring - Ervaar het Verschil](https://yourcustomkeyboard.com/products/holy-panda-switches): Ervaar de ultieme typervaring met onze Holy Panda Switches. Perfect voor gamers en schrijvers. Verbeter je toetsenbord met deze populaire switches en typ sneller en nauwkeuriger!
-  Updated: 2026-12-18T20:59:59Z
-  Vendor: your custom keyboard
-  Product Type: switch
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/1017/7940/7187/files/Ontwerp_zonder_titel_3.png?v=1780159830
-  - [35](https://yourcustomkeyboard.com/products/holy-panda-switches?variant=53849798246739)
+  Image: https://cdn.shopify.com/s/files/1/1017/7940/7187/files/8721451071952_ai-mo-im_en_px16_11.jpg?v=1798047857
+  - [45 x 45 cm / Taupe / Basis](https://yourcustomkeyboard.com/products/plaid-kussen-heerlen-2-st-chenille-stof?variant=69260679217491)
     Availability: Available
-    Price: € 9,30 EUR
-  - [70](https://yourcustomkeyboard.com/products/holy-panda-switches?variant=53849798279507)
+    Image: https://cdn.shopify.com/s/files/1/1017/7940/7187/files/8721451071952_ai-mo-im_en_px16_11.jpg?v=1798047857
+    Price: € 100,99 EUR
+  - [45 x 45 cm / Bruin / Basis](https://yourcustomkeyboard.com/products/plaid-kussen-heerlen-2-st-chenille-stof?variant=69260679250259)
     Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/1017/7940/7187/files/8721451071952_ai-mo-im_en_px16_11.jpg?v=1798047857
+    Price: € 100,99 EUR
+  - [40 x 40 cm / Groen / Ontwerp met bies](https://yourcustomkeyboard.com/products/plaid-kussen-heerlen-2-st-chenille-stof?variant=69260679283027)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/1017/7940/7187/files/8721451135913_mo-im_en_px16_11.jpg?v=1798047856
+    Price: € 104,99 EUR
+  - [45 x 45 cm / Antraciet / Basis](https://yourcustomkeyboard.com/products/plaid-kussen-heerlen-2-st-chenille-stof?variant=69260679315795)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/1017/7940/7187/files/8721451071778_mo-im_en_px16_11.jpg?v=1798047856
+    Price: € 107,99 EUR
+  - [45 x 45 cm / Lichtgrijs / Basis](https://yourcustomkeyboard.com/products/plaid-kussen-heerlen-2-st-chenille-stof?variant=69260679348563)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/1017/7940/7187/files/8721451071778_mo-im_en_px16_11.jpg?v=1798047856
+    Price: € 107,99 EUR
+  - [45 x 45 cm / Donkergrijs / Basis](https://yourcustomkeyboard.com/products/plaid-kussen-heerlen-2-st-chenille-stof?variant=69260679381331)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/1017/7940/7187/files/8721451071778_mo-im_en_px16_11.jpg?v=1798047856
+    Price: € 107,99 EUR
+  - [40 x 40 cm / Lichtblauw / Ontwerp met bies](https://yourcustomkeyboard.com/products/plaid-kussen-heerlen-2-st-chenille-stof?variant=69260679414099)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/1017/7940/7187/files/8721451135913_mo-im_en_px16_11.jpg?v=1798047856
+    Price: € 111,99 EUR
+  - [40 x 40 cm / Blauw / Ontwerp met bies](https://yourcustomkeyboard.com/products/plaid-kussen-heerlen-2-st-chenille-stof?variant=69260679446867)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/1017/7940/7187/files/8721451135913_mo-im_en_px16_11.jpg?v=1798047856
+    Price: € 111,99 EUR
+  - [45 x 45 cm / Crèmekleurig / Basis](https://yourcustomkeyboard.com/products/plaid-kussen-heerlen-2-st-chenille-stof?variant=69260679479635)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/1017/7940/7187/files/8721451071952_ai-mo-im_en_px16_11.jpg?v=1798047857
+    Price: € 111,99 EUR
+  - [45 x 45 cm / Crèmekleurig / Ontwerp met bies](https://yourcustomkeyboard.com/products/plaid-kussen-heerlen-2-st-chenille-stof?variant=69260679512403)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/1017/7940/7187/files/8721451154334_mo-im_en_px16_11.jpg?v=1798047856
+    Price: € 114,99 EUR
+  - [45 x 45 cm / Taupe / Ontwerp met bies](https://yourcustomkeyboard.com/products/plaid-kussen-heerlen-2-st-chenille-stof?variant=69260679545171)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/1017/7940/7187/files/8721451154334_mo-im_en_px16_11.jpg?v=1798047856
+    Price: € 115,99 EUR
+  - [45 x 45 cm / Bruin / Ontwerp met bies](https://yourcustomkeyboard.com/products/plaid-kussen-heerlen-2-st-chenille-stof?variant=69260679577939)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/1017/7940/7187/files/8721451154334_mo-im_en_px16_11.jpg?v=1798047856
+    Price: € 116,99 EUR
+  - [45 x 45 cm / Antraciet / Ontwerp met bies](https://yourcustomkeyboard.com/products/plaid-kussen-heerlen-2-st-chenille-stof?variant=69260679610707)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/1017/7940/7187/files/8721451154150_mo-im_en_px16_11.jpg?v=1798047856
+    Price: € 116,99 EUR
+  - [45 x 45 cm / Groen / Basis](https://yourcustomkeyboard.com/products/plaid-kussen-heerlen-2-st-chenille-stof?variant=69260679643475)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/1017/7940/7187/files/8721451071860_mo-im_en_px16_11.jpg?v=1798047856
+    Price: € 120,99 EUR
+  - [45 x 45 cm / Lichtblauw / Basis](https://yourcustomkeyboard.com/products/plaid-kussen-heerlen-2-st-chenille-stof?variant=69260679676243)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/1017/7940/7187/files/8721451071860_mo-im_en_px16_11.jpg?v=1798047856
+    Price: € 120,99 EUR
+  - [45 x 45 cm / Blauw / Basis](https://yourcustomkeyboard.com/products/plaid-kussen-heerlen-2-st-chenille-stof?variant=69260679709011)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/1017/7940/7187/files/8721451071860_mo-im_en_px16_11.jpg?v=1798047856
+    Price: € 120,99 EUR
+  - [45 x 45 cm / Lichtgrijs / Ontwerp met bies](https://yourcustomkeyboard.com/products/plaid-kussen-heerlen-2-st-chenille-stof?variant=69260679741779)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/1017/7940/7187/files/8721451154150_mo-im_en_px16_11.jpg?v=1798047856
+    Price: € 121,99 EUR
+  - [45 x 45 cm / Donkergrijs / Ontwerp met bies](https://yourcustomkeyboard.com/products/plaid-kussen-heerlen-2-st-chenille-stof?variant=69260679774547)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/1017/7940/7187/files/8721451154150_mo-im_en_px16_11.jpg?v=1798047856
+    Price: € 121,99 EUR
+  - [50 x 50 cm / Crèmekleurig / Basis](https://yourcustomkeyboard.com/products/plaid-kussen-heerlen-2-st-chenille-stof?variant=69260679807315)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/1017/7940/7187/files/8721451071952_ai-mo-im_en_px16_11.jpg?v=1798047857
+    Price: € 126,99 EUR
+  - [50 x 50 cm / Lichtgrijs / Basis](https://yourcustomkeyboard.com/products/plaid-kussen-heerlen-2-st-chenille-stof?variant=69260679840083)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/1017/7940/7187/files/8721451071778_mo-im_en_px16_11.jpg?v=1798047856
+    Price: € 126,99 EUR
+  - [50 x 50 cm / Antraciet / Basis](https://yourcustomkeyboard.com/products/plaid-kussen-heerlen-2-st-chenille-stof?variant=69260679872851)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/1017/7940/7187/files/8721451071778_mo-im_en_px16_11.jpg?v=1798047856
+    Price: € 126,99 EUR
+  - [50 x 50 cm / Taupe / Basis](https://yourcustomkeyboard.com/products/plaid-kussen-heerlen-2-st-chenille-stof?variant=69260679905619)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/1017/7940/7187/files/8721451071952_ai-mo-im_en_px16_11.jpg?v=1798047857
+    Price: € 126,99 EUR
+  - [50 x 50 cm / Donkergrijs / Basis](https://yourcustomkeyboard.com/products/plaid-kussen-heerlen-2-st-chenille-stof?variant=69260679938387)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/1017/7940/7187/files/8721451071778_mo-im_en_px16_11.jpg?v=1798047856
+    Price: € 126,99 EUR
+  - [Dia. 40 cm / Crèmekleurig / Basis](https://yourcustomkeyboard.com/products/plaid-kussen-heerlen-2-st-chenille-stof?variant=69260679971155)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/1017/7940/7187/files/8721451187271_ai-mo-im_en_px16_11.jpg?v=1798047857
     Price: € 13,00 EUR
-  - [110](https://yourcustomkeyboard.com/products/holy-panda-switches?variant=53849798312275)
+  - [Dia. 30 cm / Taupe / Basis](https://yourcustomkeyboard.com/products/plaid-kussen-heerlen-2-st-chenille-stof?variant=69260680003923)
     Availability: Available
-    Price: € 19,00 EUR
-- [Gateron Oil King: Premium Mechanische Toetsels voor Perfect Typen](https://yourcustomkeyboard.com/products/gateron-oil-king): Ervaar de ultieme typervaring met de Gateron Oil King. Deze premium mechanische toetsen bieden superieure prestaties en comfort. Perfect voor gamers en schrijvers!
-  Updated: 2026-12-18T21:00:00Z
-  Vendor: your custom keyboard
-  Product Type: switch
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/1017/7940/7187/files/AIGrijzeAchtergrondafbeelding.png?v=1780156688
-  - [35](https://yourcustomkeyboard.com/products/gateron-oil-king?variant=53849848774995)
+    Image: https://cdn.shopify.com/s/files/1/1017/7940/7187/files/8721451187271_ai-mo-im_en_px16_11.jpg?v=1798047857
+    Price: € 13,00 EUR
+  - [Dia. 30 cm / Crèmekleurig / Basis](https://yourcustomkeyboard.com/products/plaid-kussen-heerlen-2-st-chenille-stof?variant=69260680036691)
     Availability: Available
-    Price: € 26,95 EUR
-  - [70](https://yourcustomkeyboard.com/products/gateron-oil-king?variant=53849848807763)
+    Image: https://cdn.shopify.com/s/files/1/1017/7940/7187/files/8721451187271_ai-mo-im_en_px16_11.jpg?v=1798047857
+    Price: € 13,00 EUR
+  - [Dia. 30 cm / Antraciet / Basis](https://yourcustomkeyboard.com/products/plaid-kussen-heerlen-2-st-chenille-stof?variant=69260680069459)
     Availability: Available
-    Price: € 49,95 EUR
-  - [110](https://yourcustomkeyboard.com/products/gateron-oil-king?variant=53849848840531)
+    Image: https://cdn.shopify.com/s/files/1/1017/7940/7187/files/8721451187158_mo-im_en_px16_11.jpg?v=1798047856
+    Price: € 13,00 EUR
+  - [Dia. 30 cm / Lichtgrijs / Basis](https://yourcustomkeyboard.com/products/plaid-kussen-heerlen-2-st-chenille-stof?variant=69260680102227)
     Availability: Available
-    Price: € 74,95 EUR
-- [Ktt Kang White V3 - Premium Switches voor een Betaalbare Prijs](https://yourcustomkeyboard.com/products/ktt-kang-white-v3): Ontdek de Ktt Kang White V3 - Premium kwaliteit switches voor een betaalbare prijs. Perfect voor gamers en typisten die prestaties en stijl waarderen. Bestel nu!
-  Updated: 2026-12-18T21:00:00Z
-  Vendor: your custom keyboard
-  Product Type: switch
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/1017/7940/7187/files/Ontwerp_zonder_titel_4.png?v=1780160282
-  - [35](https://yourcustomkeyboard.com/products/ktt-kang-white-v3?variant=53849709117779)
+    Image: https://cdn.shopify.com/s/files/1/1017/7940/7187/files/8721451187158_mo-im_en_px16_11.jpg?v=1798047856
+    Price: € 13,00 EUR
+  - [50 x 50 cm / Bruin / Basis](https://yourcustomkeyboard.com/products/plaid-kussen-heerlen-2-st-chenille-stof?variant=69260680134995)
     Availability: Available
-    Price: € 10,00 EUR
-  - [70](https://yourcustomkeyboard.com/products/ktt-kang-white-v3?variant=53849709150547)
+    Image: https://cdn.shopify.com/s/files/1/1017/7940/7187/files/8721451071952_ai-mo-im_en_px16_11.jpg?v=1798047857
+    Price: € 132,99 EUR
+  - [50 x 50 cm / Crèmekleurig / Ontwerp met bies](https://yourcustomkeyboard.com/products/plaid-kussen-heerlen-2-st-chenille-stof?variant=69260680167763)
     Availability: Available
-    Price: € 17,00 EUR
-  - [110](https://yourcustomkeyboard.com/products/ktt-kang-white-v3?variant=53849709183315)
+    Image: https://cdn.shopify.com/s/files/1/1017/7940/7187/files/8721451154334_mo-im_en_px16_11.jpg?v=1798047856
+    Price: € 136,99 EUR
+  - [50 x 50 cm / Lichtgrijs / Ontwerp met bies](https://yourcustomkeyboard.com/products/plaid-kussen-heerlen-2-st-chenille-stof?variant=69260680200531)
     Availability: Available
-    Price: € 24,00 EUR
-- [Outemu Cream Pro schakelaars voor top prestaties in jouw toetsenbord](https://yourcustomkeyboard.com/products/outemu-cream-pro): Maximaliseer de prestaties van jouw toetsenbord met Outemu Cream Pro schakelaars. Ervaar ongeëvenaard comfort en responsiviteit. Upgrade vandaag nog voor optimale gaming!
-  Updated: 2026-12-18T21:00:01Z
-  Vendor: your custom keyboard
-  Product Type: switch
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/1017/7940/7187/files/Ontwerp_zonder_titel_5.png?v=1780160869
-  - [35](https://yourcustomkeyboard.com/products/outemu-cream-pro?variant=53849859293523)
+    Image: https://cdn.shopify.com/s/files/1/1017/7940/7187/files/8721451154150_mo-im_en_px16_11.jpg?v=1798047856
+    Price: € 136,99 EUR
+  - [50 x 50 cm / Antraciet / Ontwerp met bies](https://yourcustomkeyboard.com/products/plaid-kussen-heerlen-2-st-chenille-stof?variant=69260680233299)
     Availability: Available
-    Price: € 11,95 EUR
-  - [70](https://yourcustomkeyboard.com/products/outemu-cream-pro?variant=53849859326291)
+    Image: https://cdn.shopify.com/s/files/1/1017/7940/7187/files/8721451154150_mo-im_en_px16_11.jpg?v=1798047856
+    Price: € 136,99 EUR
+  - [45 x 45 cm / Blauw / Ontwerp met bies](https://yourcustomkeyboard.com/products/plaid-kussen-heerlen-2-st-chenille-stof?variant=69260680266067)
     Availability: Available
-    Price: € 19,95 EUR
-  - [110](https://yourcustomkeyboard.com/products/outemu-cream-pro?variant=53849859359059)
+    Image: https://cdn.shopify.com/s/files/1/1017/7940/7187/files/8721451154242_mo-im_en_px16_11.jpg?v=1798047856
+    Price: € 139,99 EUR
+  - [45 x 45 cm / Lichtblauw / Ontwerp met bies](https://yourcustomkeyboard.com/products/plaid-kussen-heerlen-2-st-chenille-stof?variant=69260680298835)
     Availability: Available
-    Price: € 29,95 EUR
-- [Gateron Milky Yellow Switches - Superieure Snelheid en Reactiviteit](https://yourcustomkeyboard.com/products/gateron-milky-yellow): Ervaar de ultieme typervaring met Gateron Milky Yellow Switches. Deze switches bieden een soepele actie en uitstekende respons. Upgrade je toetsenbord vandaag nog!
-  Updated: 2026-12-18T21:00:01Z
-  Vendor: your custom keyboard
-  Product Type: switch
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/1017/7940/7187/files/Ontwerp_zonder_titel_6.png?v=1783983346
-  - [35](https://yourcustomkeyboard.com/products/gateron-milky-yellow?variant=53849763316051)
+    Image: https://cdn.shopify.com/s/files/1/1017/7940/7187/files/8721451154242_mo-im_en_px16_11.jpg?v=1798047856
+    Price: € 139,99 EUR
+  - [45 x 45 cm / Groen / Ontwerp met bies](https://yourcustomkeyboard.com/products/plaid-kussen-heerlen-2-st-chenille-stof?variant=69260680331603)
     Availability: Available
-    Price: € 10,95 EUR
-  - [70](https://yourcustomkeyboard.com/products/gateron-milky-yellow?variant=53849763348819)
+    Image: https://cdn.shopify.com/s/files/1/1017/7940/7187/files/8721451154242_mo-im_en_px16_11.jpg?v=1798047856
+    Price: € 139,99 EUR
+  - [Dia. 30 cm / Bruin / Basis](https://yourcustomkeyboard.com/products/plaid-kussen-heerlen-2-st-chenille-stof?variant=69260680364371)
     Availability: Available
-    Price: € 18,95 EUR
-  - [110](https://yourcustomkeyboard.com/products/gateron-milky-yellow?variant=53849763381587)
+    Image: https://cdn.shopify.com/s/files/1/1017/7940/7187/files/8721451187271_ai-mo-im_en_px16_11.jpg?v=1798047857
+    Price: € 14,00 EUR
+  - [30 x 30 cm / Antraciet / Ontwerp met bies](https://yourcustomkeyboard.com/products/plaid-kussen-heerlen-2-st-chenille-stof?variant=69260680397139)
     Availability: Available
-    Price: € 27,95 EUR
-- [JSJT Inkt Lotus PBT Keycaps - Perfecte Upgrade voor Jouw Toetsenbord](https://yourcustomkeyboard.com/products/jsjt-inkt-lotus-pbt-keycaps): Meta description: Ontdek de JSJT inkt lotus PBT keycaps voor een unieke typervaring. Verbeter je toetsenbord met deze stijlvolle en duurzame keycaps. Perfect voor gamers en typisten!
-  Updated: 2026-12-18T21:00:02Z
-  Vendor: your custom keyboard
-  Product Type: keycap
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/1017/7940/7187/files/Schermafbeelding2025-12-18175515.png?v=1766076932
-  Price: € 50,00 EUR
-- [JakeTsai flow keycaps - Unieke toetsen voor een verbeterd typ ervaring](https://yourcustomkeyboard.com/products/jaketsai-flow-keycaps): Ervaar de unieke stijl van JakeTsai flow keycaps. Perfect voor gamers en typisten die op zoek zijn naar comfort en esthetiek. Upgrade je toetsenbord vandaag nog!
-  Updated: 2026-12-18T21:00:02Z
-  Vendor: your custom keyboard
-  Product Type: keycap
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/1017/7940/7187/files/Schermafbeelding2025-12-18175127.png?v=1779374255
-  Price: € 50,00 EUR
-- [Black & Gold Marble Keycaps - Luxe toetsenborden voor gamers](https://yourcustomkeyboard.com/products/black-gold-marble-keycaps): Ontdek onze unieke black & gold marble keycaps! Perfect voor gamers en typeliefhebbers die stijl en functionaliteit willen combineren. Upgrade je toetsenbord vandaag nog!
-  Updated: 2026-12-18T21:00:03Z
-  Vendor: your custom keyboard
-  Product Type: keycap
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/1017/7940/7187/files/Schermafbeelding2025-12-18215552.png?v=1779374318
-  Price: € 50,00 EUR
-- [Gradient Lined Keycaps - Verbeter de stijl van uw toetsenbord](https://yourcustomkeyboard.com/products/gradient-lined-keycaps): Ontdek onze gradient lined keycaps voor een unieke en stijlvolle uitstraling van je toetsenbord. Verander je typervaring met kleur en karakter. Koop nu!
-  Updated: 2026-12-18T21:00:03Z
-  Vendor: your custom keyboard
-  Product Type: keycap
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/1017/7940/7187/files/Schermafbeelding_2025-12-18_220341.png?v=1779374361
-  - [Wit](https://yourcustomkeyboard.com/products/gradient-lined-keycaps?variant=52622770700627)
-    Availability: Not Available
-    Price: € 20,00 EUR
-  - [Zwart](https://yourcustomkeyboard.com/products/gradient-lined-keycaps?variant=52622770733395)
+    Image: https://cdn.shopify.com/s/files/1/1017/7940/7187/files/8721451135821_mo-im_en_px16_11.jpg?v=1798047856
+    Price: € 14,00 EUR
+  - [30 x 30 cm / Donkergrijs / Ontwerp met bies](https://yourcustomkeyboard.com/products/plaid-kussen-heerlen-2-st-chenille-stof?variant=69260680429907)
     Availability: Available
-    Price: € 20,00 EUR
-  - [wit gradient grijs](https://yourcustomkeyboard.com/products/gradient-lined-keycaps?variant=52622770766163)
-    Availability: Not Available
-    Price: € 25,00 EUR
-- [Pink love](https://yourcustomkeyboard.com/products/pink-love)
-  Updated: 2026-12-18T21:00:05Z
-  Vendor: your custom keyboard
-  Product Type: 
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/1017/7940/7187/files/FullSizeRender.jpg?v=1790101263
-  Price: € 40,00 EUR
-- [Gold Black Marble Keyboard Set – 65% Compact GMK67 Bundel](https://yourcustomkeyboard.com/products/gold-black-marble-keyboard-set): Ontdek de Gold Black Marble Keyboard Set van Your Custom Keyboard. Luxe 65%-toetsenbord met goudaderring en unieke keycaps; 67 toetsen, losse pijltjestoetsen, compacte bureau-ruimte en stijlvolle, eigenzinnige look.
-  Updated: 2026-12-18T21:00:06Z
-  Vendor: your custom keyboard
-  Product Type: Bundel
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/1017/7940/7187/files/lensia-ai-photo-1790792224704_c040b119-035f-4ef0-ac4c-ca9185eb0f82.jpg?v=1790792248
-  - [hand-lubed](https://yourcustomkeyboard.com/products/gold-black-marble-keyboard-set?variant=55135808389459)
+    Image: https://cdn.shopify.com/s/files/1/1017/7940/7187/files/8721451135821_mo-im_en_px16_11.jpg?v=1798047856
+    Price: € 14,00 EUR
+  - [30 x 30 cm / Taupe / Ontwerp met bies](https://yourcustomkeyboard.com/products/plaid-kussen-heerlen-2-st-chenille-stof?variant=69260680462675)
     Availability: Available
-    Price: € 154,99 EUR
-  - [factory-lubed](https://yourcustomkeyboard.com/products/gold-black-marble-keyboard-set?variant=55135808422227)
+    Image: https://cdn.shopify.com/s/files/1/1017/7940/7187/files/8721451136002_mo-im_en_px16_11.jpg?v=1798047856
+    Price: € 14,00 EUR
+  - [30 x 30 cm / Antraciet / Basis](https://yourcustomkeyboard.com/products/plaid-kussen-heerlen-2-st-chenille-stof?variant=69260680495443)
     Availability: Available
-    Price: € 129,99 EUR
+    Image: https://cdn.shopify.com/s/files/1/1017/7940/7187/files/8721451052333_mo-im_en_px16_12.jpg?v=1798047856
+    Price: € 14,00 EUR
+  - [30 x 30 cm / Lichtgrijs / Ontwerp met bies](https://yourcustomkeyboard.com/products/plaid-kussen-heerlen-2-st-chenille-stof?variant=69260680528211)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/1017/7940/7187/files/8721451135821_mo-im_en_px16_11.jpg?v=1798047856
+    Price: € 14,00 EUR
+  - [30 x 30 cm / Donkergrijs / Basis](https://yourcustomkeyboard.com/products/plaid-kussen-heerlen-2-st-chenille-stof?variant=69260680560979)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/1017/7940/7187/files/8721451052333_mo-im_en_px16_12.jpg?v=1798047856
+    Price: € 14,00 EUR
+  - [30 x 30 cm / Taupe / Basis](https://yourcustomkeyboard.com/products/plaid-kussen-heerlen-2-st-chenille-stof?variant=69260680593747)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/1017/7940/7187/files/8721451042082_ai-mo-im_en_px16_11.jpg?v=1798047856
+    Price: € 14,00 EUR
+  - [30 x 30 cm / Lichtgrijs / Basis](https://yourcustomkeyboard.com/products/plaid-kussen-heerlen-2-st-chenille-stof?variant=69260680626515)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/1017/7940/7187/files/8721451052333_mo-im_en_px16_12.jpg?v=1798047856
+    Price: € 14,00 EUR
+  - [30 x 30 cm / Crèmekleurig / Basis](https://yourcustomkeyboard.com/products/plaid-kussen-heerlen-2-st-chenille-stof?variant=69260680659283)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/1017/7940/7187/files/8721451042082_ai-mo-im_en_px16_11.jpg?v=1798047856
+    Price: € 14,00 EUR
+  - [50 x 50 cm / Taupe / Ontwerp met bies](https://yourcustomkeyboard.com/products/plaid-kussen-heerlen-2-st-chenille-stof?variant=69260680692051)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/1017/7940/7187/files/8721451154334_mo-im_en_px16_11.jpg?v=1798047856
+    Price: € 146,99 EUR
+  - [50 x 50 cm / Donkergrijs / Ontwerp met bies](https://yourcustomkeyboard.com/products/plaid-kussen-heerlen-2-st-chenille-stof?variant=69260680724819)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/1017/7940/7187/files/8721451154150_mo-im_en_px16_11.jpg?v=1798047856
+    Price: € 146,99 EUR
+  - [40 x 80 cm / Crèmekleurig / Basis](https://yourcustomkeyboard.com/products/plaid-kussen-heerlen-2-st-chenille-stof?variant=69260680757587)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/1017/7940/7187/files/8721451067122_mo-im_en_px16_12.jpg?v=1798047856
+    Price: € 148,99 EUR
+  - [30 x 30 cm / Crèmekleurig / Ontwerp met bies](https://yourcustomkeyboard.com/products/plaid-kussen-heerlen-2-st-chenille-stof?variant=69260680790355)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/1017/7940/7187/files/8721451136002_mo-im_en_px16_11.jpg?v=1798047856
+    Price: € 15,00 EUR
+  - [30 x 30 cm / Bruin / Basis](https://yourcustomkeyboard.com/products/plaid-kussen-heerlen-2-st-chenille-stof?variant=69260680823123)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/1017/7940/7187/files/8721451042082_ai-mo-im_en_px16_11.jpg?v=1798047856
+    Price: € 15,00 EUR
 
 ## Collections
 
 - [ Producten - Ontdek Onze Topselectie voor jou](https://yourcustomkeyboard.com/collections/-producten): Meta description: Ontdek onze  producten en verwen jezelf met zorgvuldig geselecteerde artikelen. Shop nu de beste deals uit onze topselectie voor jou!
-  Updated: 2026-12-17T04:27:29Z
-  Total Products: 3
+  Updated: 2026-12-23T17:16:27Z
+  Total Products: 0
 - [keyboards](https://yourcustomkeyboard.com/collections/keyboards): - Your custom keyboard
-  Updated: 2026-12-17T04:27:29Z
-  Total Products: 3
+  Updated: 2026-12-23T17:16:28Z
+  Total Products: 0
 - [kk](https://yourcustomkeyboard.com/collections/kk): - Your custom keyboard
-  Updated: 2026-12-17T04:27:30Z
-  Total Products: 11
+  Updated: 2026-12-23T17:16:28Z
+  Total Products: 0
 - [pro](https://yourcustomkeyboard.com/collections/pro): - Your custom keyboard
-  Updated: 2026-12-17T04:27:30Z
-  Total Products: 4
+  Updated: 2026-12-23T17:16:24Z
+  Total Products: 0
 - [Campagne](https://yourcustomkeyboard.com/collections/campagne): - Your custom keyboard
-  Updated: 2026-12-17T04:27:30Z
-  Total Products: 11
+  Updated: 2026-12-23T17:16:30Z
+  Total Products: 0
 - [Kant-en-klare Builds](https://yourcustomkeyboard.com/collections/kant-en-klare-builds): Geen zin om zelf switches en keycaps uit te zoeken? Kies een van onze kant-en-klare builds — wij hebben de beste combinatie al voor je samengesteld en gebouwd. - Your custom keyboard
-  Updated: 2026-12-17T04:27:30Z
-  Total Products: 2
+  Updated: 2026-12-23T17:16:30Z
+  Total Products: 0
 
 ## Blogs
 
@@ -458,6 +520,18 @@
     Updated: 2026-12-19T00:25:10Z
     Author: your custom keyboard
     Tags: custom keyboard, custom toetsenborden, games, gaming, gaming setup, gaming setup tips, gaming toetsenbord, gepersonaliseerde gaming ervaring, mechanisch toetsenbord, setup, toetsenborden, unieke gaming
+  - [Innovatieve Technologie Liefhebbers Luistert: Custom Xbox Gaming Setup Geheimen](https://yourcustomkeyboard.com/blogs/nieuws/innovatieve-technologie-liefhebbers-luistert-custom-xbox-gaming-setup-geheimen): Innovatieve Technologie Liefhebbers Luistert: Custom Xbox Gaming Setup Geheimen
+    Updated: 2026-12-23T00:05:00Z
+    Author: your custom keyboard
+    Tags: custom keyboard, custom xbox setup, customtoetsenbord, gameopstelling, games, gaming, gaming setup, gamingaccessoires, mechanisch toetsenbord, optimale gameomgeving, toetsenbordmodificatie, xbox
+  - [Bouw de Perfecte Gaming Setup met Een Custom Mechanisch Toetsenbord](https://yourcustomkeyboard.com/blogs/nieuws/bouw-de-perfecte-gaming-setup-met-een-custom-mechanisch-toetsenbord): Bouw de Perfecte Gaming Setup met Een Custom Mechanisch Toetsenbord
+    Updated: 2026-12-25T00:06:53Z
+    Author: your custom keyboard
+    Tags: custom keyboard, custom toetsenbord, games, gaming, gaming setup, gaming toetsenbord, mechanisch gaming toetsenbord, mechanisch toetsenbord, perfecte gaming setup, setup, toetsenbord
+  - [Beste Keuzes voor Je Gaming Setup met Custom Keyboards](https://yourcustomkeyboard.com/blogs/nieuws/beste-keuzes-voor-je-gaming-setup-met-custom-keyboards): Beste Keuzes voor Je Gaming Setup met Custom Keyboards
+    Updated: 2026-12-26T00:28:22Z
+    Author: your custom keyboard
+    Tags: beste gaming toetsenbord, custom keyboard, custom keyboards, customkeyboards, games, gaming, gaming setup, gaming setup verbeteren, mechanisch toetsenbord, mechanische toetsenborden, toetsenbord
 
 ## Store Pages
 
@@ -477,7 +551,7 @@
 ## Policies
 
 - [Privacy Policy](https://yourcustomkeyboard.com/policies/privacy-policy)
-  Updated: 2026-12-15T21:32:26Z
+  Updated: 2026-12-23T17:10:50Z
 - [Shipping Policy](https://yourcustomkeyboard.com/policies/shipping-policy)
   Updated: 2026-09-30T18:47:14Z
 - [Refund Policy](https://yourcustomkeyboard.com/policies/refund-policy)
