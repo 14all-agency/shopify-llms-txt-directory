@@ -6,7 +6,7 @@
 - Timezone: America/Los_Angeles
 - Created At: 2020-04-23T07:14:05Z
 - Contact Email: info@folkmarket.com
-- Updated At: 2026-12-19T01:24:22.257Z
+- Updated At: 2026-12-27T01:06:04.210Z
 
 ## Products
 
@@ -18,21 +18,21 @@
   Image: https://cdn.shopify.com/s/files/1/0288/2535/4314/products/fq5.jpg?v=1612887968
   Price: $250.00 USD
 - [1 Kg Rough White Quartz Crystals | Natural Raw Terminated](https://www.folkmarket.com/products/raw-quartz-crystals): Natural terminated white quartz crystals, 1kg from Pakistan. Untreated raw specimens for collectors, lapidary & crystal healing. Shop wholesale.
-  Updated: 2026-12-16T15:56:11Z
+  Updated: 2026-12-23T22:55:51Z
   Vendor: Folkmarket
   Product Type: Crystals
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0288/2535/4314/products/qc.jpg?v=1736449490
   Price: $250.00 USD
 - [1 Kilogram of Natural Rough Ruby Stone Blocks - Pink Crystals](https://www.folkmarket.com/products/1killo-natural-ruby-blocks): Product Description: 1 KG Parcel of Rough Ruby Blocks – Ideal for Carving and CabbingDiscover the raw beauty of natural ruby blocks in this 1 KG parcel. Featuring hexagonal shapes with distinctive corundum marks, these blocks are perfect for crafting jewelry or enhancing your gemstone collection. With vibrant pink hues and medium-grade clarity, these rough rubies are a versatile and affordable choice. Key Features: Stone Name: Ruby, Corundum Blocks Stone Type: Rough Weight Range: Each piece weighs 1 to 3 grams Total Weight: 1000 grams (1 KG) Number of Pieces: Mixed sizes (lumpsum parcel) Clarity: Medium grade : Untreated, natural Color: Pink Shape: Hexagonal Rough Crystals Origin: Africa Additional Information:These raw ruby crystals are ideal for carving, cabbing, or creating stunning jewelry pieces. Their natural beauty also makes them a great addition to any gemstone collection. Uses for Raw Ruby Crystals: Jewelry making Lapidary projects Collector's items Learn About Corundum and RubiesExpand your knowledge about these exquisite gemstones while enjoying their natural elegance.
-  Updated: 2026-12-16T15:56:11Z
+  Updated: 2026-12-23T21:20:41Z
   Vendor: Folkmarket
   Product Type: Raw Crystals
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0288/2535/4314/products/6756.jpg?v=1712867758
   Price: $380.00 USD
 - [1 Kg Lapis Lazuli Tumbles | Blue Lapis Bulk Wholesale](https://www.folkmarket.com/products/1kglapis-lazuli-tumble): 1 kilogram of blue lapis lazuli tumbled stones. Rich Afghan origin, deep blue with pyrite. Ideal for jewelry making, healing & wholesale buyers.
-  Updated: 2026-12-16T15:56:12Z
+  Updated: 2026-12-23T22:55:52Z
   Vendor: Folkmarket
   Product Type: Crystals
   Availability: Available
@@ -68,7 +68,7 @@
     Availability: Available
     Price: $10.00 USD
 - [Kunzite Crystal Pendants  Silver Sterling 925](https://www.folkmarket.com/products/natural-kunzite-crystal-pendants-deals): Discover the ethereal beauty of natural Kunzite crystal pendants, expertly crafted with genuine sterling silver 925. Each pendant showcases the delicate pink hues and transparent clarity that make Kunzite a treasured gemstone for both collectors and jewelry enthusiasts. Sourced directly from Afghanistan, these untreated crystal pendants feature excellent luster and natural brilliance. Whether you're creating custom jewelry pieces, building your gemstone collection, or seeking wholesale opportunities, our flexible deals offer exceptional value—choose from single pendants or bulk packages of 5 or 10 pieces. Why Choose Our Kunzite Pendants? 100% natural, untreated crystals with authentic certification Premium sterling silver 925 settings for lasting quality Transparent clarity with stunning pink coloration Versatile sizing (15-40mm) perfect for various jewelry designs Wholesale pricing available on multi-piece deals Perfect for jewelry makers, crystal healers, and gemstone collectors seeking authentic, high-quality Kunzite pendants at wholesale prices.
-  Updated: 2026-12-16T15:56:13Z
+  Updated: 2026-12-23T21:20:42Z
   Vendor: Folkmarket
   Product Type: Crystal Pendants
   Availability: Available
@@ -86,7 +86,7 @@
     Image: https://cdn.shopify.com/s/files/1/0288/2535/4314/products/kunzite-crystals.jpg?v=1772034231
     Price: $120.00 USD
 - [Buy Lapis Lazuli 925 Sterling Pendants For ](https://www.folkmarket.com/products/lapis-lazuli-925-sterling-pendants): Shop authentic Sterling Silver Lapis Pendants deals. Handcrafted genuine gemstone jewellery with deep blue hues. Perfect for gifts or personal collection. Free shipping available.
-  Updated: 2026-12-16T15:56:13Z
+  Updated: 2026-12-23T21:20:42Z
   Vendor: Folkmarket
   Product Type: Crystal Pendants
   Availability: Available
@@ -132,7 +132,7 @@
   Image: https://cdn.shopify.com/s/files/1/0288/2535/4314/products/Untitled-177.jpg?v=1679834132
   Price: $60.00 USD
 - [Buy Middle Eastern Beaded Banjara Medallion Online](https://www.folkmarket.com/products/vintage-kuchi-patches): Authentic vintage Kuchi patches featuring traditional Afghan tribal metalwork and embroidery. Perfect for bohemian fashion, crafts, and ethnic décor. Unique handcrafted pieces.
-  Updated: 2026-12-16T15:56:15Z
+  Updated: 2026-12-23T22:55:53Z
   Vendor: Folkmarket
   Product Type: Patches
   Availability: Available
@@ -319,7 +319,7 @@
   Image: https://cdn.shopify.com/s/files/1/0288/2535/4314/products/image_72a6c0e2-000f-43ef-8d23-3582e0373688.png?v=1679834327
   Price: $25.00 USD
 - [Shop Authentic Kuchi Jewelry Set - Turquoise Tribal Necklace Ring Earrings](https://www.folkmarket.com/products/antique-kuchi-gypsy-jewellery-set): Complete vintage Kuchi jewelry set with turquoise stones. Handmade Afghan tribal necklace, earrings & ring. Authentic Pashtun artisan craftsmanship.
-  Updated: 2026-12-16T15:56:21Z
+  Updated: 2026-12-23T22:55:53Z
   Vendor: Folkmarket
   Product Type: Vintage Jewelry
   Availability: Available
@@ -340,14 +340,14 @@
   Image: https://cdn.shopify.com/s/files/1/0288/2535/4314/products/image_45dcc365-d3a5-4c1b-9abb-b334918ac429.jpg?v=1679834379
   Price: $50.00 USD
 - [Buy Tribal kuchi Vintage Handmade Choker Online](https://www.folkmarket.com/products/vintage-kuchi-pendant): Discover the timeless beauty of authentic Pashtun tribal artistry with this stunning Afghani Vintage Kuchi Choker. Each piece tells a story of traditional craftsmanship passed down through generations in the historic city of Peshawar, Pakistan. Why You'll Love This Set: Authentic Vintage Design: Featuring vibrant multicolored glass gemstones set in intricately detailed gillet metal (a lustrous blend of German silver, copper, and brass) Statement-Making Style: The bold 49cm necklace creates a stunning focal point, while the 4cm jhumki earrings add elegant movement and charm 100% Handmade: Meticulously crafted by skilled artisans using traditional techniques, ensuring each piece is truly one-of-a-kind Versatile Bohemian Elegance: Perfect for festivals, special occasions, or adding a touch of ethnic flair to your everyday wardrobe Product Details: This beautiful set features multicolored glass gemstones from Afghanistan, carefully set in gillet metal—a lustrous blend of German silver, copper, and brass. The necklace measures 49cm in length, making it a bold statement piece, while each jhumki earring is 4cm long (8cm for the pair). The complete set weighs 94 grams and includes one necklace and one pair of earrings (2 pieces total). This jewelry represents authentic Pashtun tribal art, handcrafted by skilled artisans in Peshawar, Pakistan. The vintage and tribal style makes it perfect for those who love boho, ethnic, and gypsy-inspired fashion. Each piece is 100% handmade with high-quality materials, ensuring you receive a unique work of art. The Folkmarket Promise:Each piece in our collection celebrates the rich heritage of traditional craftsmanship. When you wear this jewelry set, you're not just accessorizing—you're carrying forward centuries of artistic tradition and supporting skilled artisans who keep these ancient techniques alive. Perfect for collectors of vintage jewelry, bohemian fashion enthusiasts, and anyone who appreciates authentic handcrafted artistry.
-  Updated: 2026-12-16T15:56:23Z
+  Updated: 2026-12-23T03:08:34Z
   Vendor: Folkmarket
   Product Type: Vintage Jewelry
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0288/2535/4314/products/image_d66a7631-6c2e-44b3-9c01-01f9fd98fb76.jpg?v=1679834386
   Price: $120.00 USD
 - [Buy Fashion Statement Boho Tribal Ethnic Afghan Earrings Wholesale](https://www.folkmarket.com/products/kuchi-earring-jhumka): Stunning 12cm handcrafted Kuchi Jhumka earrings with pink glass gemstones. Authentic Pashtun tribal design, gillet metal, 52g. Bold vintage statement earrings from Afghanistan.
-  Updated: 2026-12-16T15:56:23Z
+  Updated: 2026-12-23T22:55:55Z
   Vendor: Folkmarket
   Product Type: Vintage Jewelry
   Availability: Available
@@ -368,7 +368,7 @@
   Image: https://cdn.shopify.com/s/files/1/0288/2535/4314/products/image_b5890fb6-a666-4fb5-bf1d-b33b75d315d7.jpg?v=1679834400
   Price: $12.00 USD
 - [Buy Gypsy Vintage Wedding Drops](https://www.folkmarket.com/products/kuchi-earring-pair-vintage): Authentic Afghan Kuchi earrings set with 2 unique pairs in silver gillet metal. Handmade Pashtun tribal jewelry, 5cm length, 37g total. Vintage bohemian style.
-  Updated: 2026-12-16T15:56:24Z
+  Updated: 2026-12-26T21:24:20Z
   Vendor: folkmarket.com
   Product Type: Vintage Jewelry
   Availability: Available
@@ -381,7 +381,7 @@
   Availability: Available
   Price: $350.00 USD
 - [Natural Lapis Lazulli Beads Strings - DIY Crystals Supply](https://www.folkmarket.com/products/lapis-lazuli-round-beads-wholesale): Natural Lapis Lazuli Gemstone Strand for DIY Crafts Create stunning DIY gemstone crafts with this beautiful strand of natural Lapis Lazuli beads. This third eye chakra lapis lazuli beads are perfect for jewelry making and creative projects, these beads add a touch of elegance and natural charm to your designs.
-  Updated: 2026-12-16T15:56:24Z
+  Updated: 2026-12-23T03:08:32Z
   Vendor: Folkmarket
   Product Type: Crystals
   Availability: Available
@@ -507,14 +507,14 @@
     Availability: Available
     Price: $1,250.00 USD
 - [Buy May Birthstone Gift Box](https://www.folkmarket.com/products/may-green-color-gift-box-vintage-earring-emerald-stone-quartz-specimens): Get this gift box for your loved ones. We have selected May birthstone and May color which is green color. Keeping in mind May green color, we have added one vintage earring pair, natural Swat emerald specimen, Faden Quartz Crystal, Herkimer Diamond Crystal Natural Emerald Stone, Quartz and vintage jewelry  Detail Stone Names: Natural Emerald Stone on Calcite, Quartz Crystal Specimens, Faden Quartz Crystal, Herkimer Diamond. Sizes of Emeralds: 7 grams Herkimer Diamonds: 19 grams Faden Quartz: 1 Piece Quartz Specimen: 1 Piece Shape: : no / 100% natural Origin: Pakistan
-  Updated: 2026-12-16T15:56:28Z
+  Updated: 2026-12-26T21:24:21Z
   Vendor: Folkmarket
   Product Type: Vintage Jewelry
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0288/2535/4314/files/IMG_4604.jpg?v=1734951013
   Price: $70.00 USD
 - [Buy Afghanistan's Nomadic Kuchi Traditional cuff](https://www.folkmarket.com/products/wholesale-turquoise-vintage-bracelet-): Get price on wholesale quantity of hippie nomadic stackable bangle.Stone Name:_____ TurquoiseType: ______ Vintage CuffDimension: ______ Cuff free size | AdjustableTotal Weight: ______ Cuff 60.36 gramsTotal Pieces: ______ 20Metal: ______ Cuff Gillet, a mixture of German silver, copper, and brassTreatment: ______ Cuff NoColor: ______ TurquoiseTradition: ______ Cuff Pashtun Tribal ArtOrigin: ______ Afghan Culture or Pashtun Culture in PakistanOTHER INFO: ______ Cuff 100% handmade by hardworking skilled men of Pakistan
-  Updated: 2026-12-16T15:56:29Z
+  Updated: 2026-12-23T22:55:55Z
   Vendor: Folkmarket
   Product Type: 
   Availability: Available
@@ -613,7 +613,7 @@
     Availability: Available
     Price: $32.00 USD
 - [Custom Made Piece Brass Carved Wooden Spice Jar Set](https://www.folkmarket.com/products/handcrafted-wooden-pot-3-pieces-carved-with-copper): This is very nice beautiful wooden sugar pot crafted by local craftsman. It can be used as a kitchen storage box or spice container or a seasoning jar also. Wooden pot with Brass Work is made of Rosewoo This wooden pot is treated with surface hardeners for longevity. Usage: sugar pot, spice container, seasoning jar, storage box Metal used: Brass Wood: Rosewood
-  Updated: 2026-12-16T15:56:31Z
+  Updated: 2026-12-23T22:55:56Z
   Vendor: Folkmarket
   Product Type: Crafts
   Availability: Available
@@ -693,7 +693,7 @@
   Image: https://cdn.shopify.com/s/files/1/0288/2535/4314/files/2FFD8BBA-AE6C-490F-A005-B08FF84643DB.png?v=1736446856
   Price: $250.00 USD
 - [Buy March Birthstone Aquamarine 925 Silver Pendants](https://www.folkmarket.com/products/aquamarine-crystal-healing-pendants-silver-bulk-): These stunning aquamarine raw pendants 15 pieces bulk have a blue color. The crystals are in natural form with nice deep color. Details of the Tourmaline Pendants: Gemstone: Natural Raw Aquamarine Crystals Total Pieces: 15 Size: 10 mm to 31 mm per piece Cut & Shape: Raw crystals Clarity: Transparent : 100% Natural Color: Blue Origin: Afghanistan Wholesale Offer: Enjoy an attractive  on bulk orders of 100 pendants. Contact us for wholesale inquiries!
-  Updated: 2026-12-16T15:56:33Z
+  Updated: 2026-12-23T21:20:44Z
   Vendor: Folkmarketgems
   Product Type: Crystal Pendants
   Availability: Available
@@ -1005,7 +1005,7 @@
     Availability: Available
     Price: $260.00 USD
 - [Vintage Tribal Adjustable made-to-order Cuff](https://www.folkmarket.com/products/12-pairs-of-vintage-afghan-tribal-cuff): Check out the beauty of these 12 pieces of german silver handmade cuffs, which is a wonderful example of handmade workmanship. It's made from German silver and set with clear synthetic stones, giving it a bold, traditional look. Key Features: Jewelry Type: Handmade cuff/bracelet Style: Vintage | Bohemian Total Pieces: 12 Color: red | Light Blue | Green | dark blue Size: stretchable | Adjustable Metal: German Silver Origin: Pakistan How to Carry Afghani Handcuffs? Wear them as a prominent piece, keeping other jewelry modest. Pair with ethnic clothing, boho dresses, or plain tops to provide contrast. Stack with bangles for a layered tribal appearance. To highlight the cuff, roll up your sleeves or wear sleeveless.
-  Updated: 2026-12-16T15:56:42Z
+  Updated: 2026-12-23T22:55:56Z
   Vendor: Folkmarket.com
   Product Type: Vintage Jewelry
   Availability: Available
@@ -1047,14 +1047,14 @@
   Image: https://cdn.shopify.com/s/files/1/0288/2535/4314/files/vintage_afghani_bracelet.png?v=1755535445
   Price: $179.00 USD
 - [Afghani Kuchi Bracelets Wholesale | Handmade Boho Tribal Cuff Jewelry 10pc](https://www.folkmarket.com/products/vintage-cuff-boho-style): Wholesale set of 10 handmade Afghani Kuchi cuff bracelets in German silver with white stones. Adjustable tribal boho jewelry from Pakistan. Perfect for resale or events.
-  Updated: 2026-12-16T15:56:43Z
+  Updated: 2026-12-23T22:55:57Z
   Vendor: Folkmarket.com
   Product Type: Vintage Jewelry
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0288/2535/4314/files/afghani_jewellery_online_shopping.jpg?v=1755446267
   Price: $150.00 USD
 - [200 carats Aquamarine Raw Crystals  | Bulk Raw Crystals](https://www.folkmarket.com/products/rough-aquamarine-crystals-): Grab this  of raw aquamarine crystals for your any jewelry project Key Features Gemstone Name / Variety: Aquamarine Color: Very Light Blue Type: Natural Total Carat Weight: 40 Grams / 200 carats Sizes and Dimensions: 15 to 20 mm : Bulk Raw Crystal  Cut: Natural Hexagonal Shape Clarity: VS to Eye Clean : No Origin: Pakistan
-  Updated: 2026-12-16T15:56:43Z
+  Updated: 2026-12-23T22:55:57Z
   Vendor: Folkmarket.com
   Product Type: Raw Crystals
   Availability: Available
@@ -1075,7 +1075,7 @@
   Image: https://cdn.shopify.com/s/files/1/0288/2535/4314/files/FF8B853D-B425-4765-B9E2-1626D87BB896.png?v=1754960014
   Price: $280.00 USD
 - [Buy Calcite Pendant Healing Crystal Modify Wholesale ](https://www.folkmarket.com/products/calcite_crystal_pendants): Handcrafted yellow calcite crystal pendants in 925 sterling silver. Set of 43 natural healing stones from Pakistan. Perfect for meditation and emotional balance.
-  Updated: 2026-12-16T15:56:44Z
+  Updated: 2026-12-23T21:20:45Z
   Vendor: Folkmarket.com
   Product Type: Crystal Pendants
   Availability: Available
@@ -1089,7 +1089,7 @@
   Image: https://cdn.shopify.com/s/files/1/0288/2535/4314/files/serpentine_stone.jpg?v=1755677902
   Price: $250.00 USD
 - [Buy 2.81 Carats Cut  Amethyst Stone For Jewelry Online| Loose Cut Gemstone](https://www.folkmarket.com/products/2-81-carats-cut--amethyst-stone-for-jewelry): Check out this beautiful piece of loose-cut amethyst stone. The weight is 2.81 carats. The origin is Brazil. This beautiful piece of amethyst is untreated. It is the birthstone of February.
-  Updated: 2026-12-16T15:56:45Z
+  Updated: 2026-12-24T22:02:23Z
   Vendor: Folkmarket.com
   Product Type: Loose Single Stones
   Availability: Available
@@ -1103,7 +1103,7 @@
   Image: https://cdn.shopify.com/s/files/1/0288/2535/4314/files/rhodolite_ruby.jpg?v=1755786111
   Price: $165.00 USD
 - [Buy 2.81 Carat Oval Amethyst Online- Oval Cut Brazil Origin | Folkmarket](https://www.folkmarket.com/products/2-81-carat-loose-cut-amethyst-gemstone): Beautiful 2.81 carat purple amethyst gemstone from Brazil. Oval shape, concave cut, untreated. Perfect birthstone for February. Certificate available on demand.
-  Updated: 2026-12-16T15:56:45Z
+  Updated: 2026-12-24T22:02:25Z
   Vendor: Folkmarket.com
   Product Type: Loose Single Stones
   Availability: Available
@@ -1117,7 +1117,7 @@
   Image: https://cdn.shopify.com/s/files/1/0288/2535/4314/files/cut_amethyst_stone.jpg?v=1755791619
   Price: $300.00 USD
 - [Buy 925 Sterling Silver Lapis Lazuli Moon Pendants Bulk](https://www.folkmarket.com/products/12-pieces-of-lapis-lazuli): Beautiful 12-piece Lapis Lazuli moon shape pendants in 925 sterling silver. Afghan origin healing crystals with 5-5.5 Mohs hardness. Perfect for jewelry making.
-  Updated: 2026-12-16T15:56:46Z
+  Updated: 2026-12-23T21:20:45Z
   Vendor: Folkmarket.com
   Product Type: Mixed Loose Stones
   Availability: Available
@@ -1131,63 +1131,63 @@
   Image: https://cdn.shopify.com/s/files/1/0288/2535/4314/files/white_topaz_stone.jpg?v=1755841226
   Price: $150.00 USD
 - [Buy Bumblebee Calcite Pendants Silver Sterling Bulk ](https://www.folkmarket.com/products/bumblebee-calcite-made-to-order-crystal-pendant): Natural bumblebee calcite crystal healing pendants made of 925 sterling silver. 60 pieces bundle from Pakistan. Brings joy, confidence & positive energy.
-  Updated: 2026-12-16T15:56:46Z
+  Updated: 2026-12-23T21:20:47Z
   Vendor: Folkmarket.com
   Product Type: Crystal Pendants
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0288/2535/4314/files/calcite_for_sale.jpg?v=1755840752
   Price: $300.00 USD
 - [Buy Natural Stone Afghanite Healing Crystal Pendant Online](https://www.folkmarket.com/products/25-pieces-of-afghanite-crystal-pendants): Beautiful bundle of 25 handcrafted Afghanite healing crystal pendants from Afghanistan. Gray and blue colors, adjustable sizes. Perfect for crystal healing enthusiasts.
-  Updated: 2026-12-16T15:56:47Z
+  Updated: 2026-12-23T21:20:47Z
   Vendor: Folkmarket.com
   Product Type: Crystal Pendants
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0288/2535/4314/files/Afghanite_Crystal_Pendant.png?v=1755841546
   Price: $125.00 USD
 - [30 Pieces Idocrase Healing Crystal Pendants | Rare Green Gemstone Bundle](https://www.folkmarket.com/products/30-pieces-of-idocrase-pendants-healing-crystal-pendants): Discover our bundle of 30 adjustable Idocrase healing crystal pendants from Pakistan. Rare green gemstones symbolizing balance, harmony & spiritual growth.
-  Updated: 2026-12-16T15:56:47Z
+  Updated: 2026-12-23T21:20:48Z
   Vendor: Folkmarket.com
   Product Type: Crystal Pendants
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0288/2535/4314/files/idocrase_gemstone.jpg?v=1755839473
   Price: $150.00 USD
 - [Wholesale Blue Fluorite Healing Crystal Pendants 925 Silver](https://www.folkmarket.com/products/50-pieces-of-flourite): Wholesale blue fluorite crystal pendants from Pakistan. 50 handcrafted healing stone pendants set in authentic 925 sterling silver. Natural untreated gemstones for spiritual wellness.
-  Updated: 2026-12-16T15:56:47Z
+  Updated: 2026-12-23T21:20:48Z
   Vendor: Folkmarket
   Product Type: Crystal Pendants
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0288/2535/4314/files/blue_fluorite_pendant.png?v=1755959816
   Price: $250.00 USD
 - [Buy Natural Aquamarine Pendant | Immune System Boost Crystal](https://www.folkmarket.com/products/50-pieces-of-aquamarine-pendants): Bundle  of 50 natural aquamarine healing crystal pendants made from 925 sterling silver. Untreated blue gemstones from Pakistan. Perfect for March birthstone jewelry.
-  Updated: 2026-12-16T15:56:47Z
+  Updated: 2026-12-23T21:20:48Z
   Vendor: Folkmarket.com
   Product Type: Healing Crystal Pendants
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0288/2535/4314/files/men_s_aquamarine_pendant.jpg?v=1755961442
   Price: $800.00 USD
 - [Buy Customize Agate Healing Pendants - 925 Sterling Silver]](https://www.folkmarket.com/products/47-pieces-of-agate-pendants): Beautiful healing crystal agate pendants made with 925 sterling silver. Natural Pakistani agate gemstones that remove negative energy and enhance love. Perfect for any outfit.
-  Updated: 2026-12-16T15:56:48Z
+  Updated: 2026-12-23T21:20:49Z
   Vendor: Folkmarket.com
   Product Type: Crystal Pendants
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0288/2535/4314/files/brown_agate_pendant.jpg?v=1755962523
   Price: $282.00 USD
 - [Buy Kunzite Crystal Healing Pendant | Inner Peace Jewellery](https://www.folkmarket.com/products/45-pieces-of-kunzite-pendants): Check out the beauty of kunzite heart chakra opening silver pendant. The colour is purple. The origin is Pakistan Key Features: Stone Name: Blue Raw Kunzite Crystal Pendants | Crystal Pendants Total Pieces: 45 Color: Purple : No Metal: 925 silver sterling Origin: Pakistan What is the kunzite stone good for? Kunzite is a pink, lilac, or lilac-hued crystal. It is known for its ability to reduce stress and anxiety. This stone will give you mental relaxation and peace. This is also believed to help with sleep disorders and to neutralize negative energy and stress.
-  Updated: 2026-12-16T15:56:48Z
+  Updated: 2026-12-23T21:20:50Z
   Vendor: Folkmarket.com
   Product Type: Crystal Pendants
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0288/2535/4314/files/kunzite_crystal_pendant.jpg?v=1755962141
   Price: $675.00 USD
 - [Buy Curated Natural Brown Topaz Pendant Jewelry Online](https://www.folkmarket.com/products/custom-made-brown-topaz-crystal-pendant-bulk-lot): Handcrafted brown topaz healing crystal pendants in 925 sterling silver. November birthstone from Pakistan. Set of 50 pieces perfect for healing necklaces.
-  Updated: 2026-12-16T15:56:48Z
+  Updated: 2026-12-23T21:20:50Z
   Vendor: Folkmarket.com
   Product Type: Topaz
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0288/2535/4314/files/Brown_Topaz_Healing_Crystal_Pendants.png?v=1756135011
   Price: $750.00 USD
 - [Customize Clear Quartz Crystal Pendants| Silver Sterling Necklaces - Folkmarket](https://www.folkmarket.com/products/healing-crystal-quartz-pendants-bulk-): Discover 50 untreated Quartz healing crystal pendants from Pakistan. Perfect for Libra & Taurus zodiac signs. Silver sterling metal promotes calm sleep & emotional balance.
-  Updated: 2026-12-16T15:56:48Z
+  Updated: 2026-12-23T21:20:50Z
   Vendor: Folkmarket.com
   Product Type: Healing Crystal Pendants
   Availability: Available
@@ -1208,7 +1208,7 @@
   Image: https://cdn.shopify.com/s/files/1/0288/2535/4314/files/Afghani_Ring.png?v=1756656670
   Price: $75.00 USD
 - [Raw Gemstones For Healing Collection - Raw Tsavorite, Kunzite, Aquamarine,](https://www.folkmarket.com/products/raw-tsavorite-kunzite-aquamarine-healing-collection): This is  of Natural Raw Crystals for Crafts. The crystals included in this package are Aquamarine, aquamarine crystals, tsavorite garnets, kunzite
-  Updated: 2026-12-16T15:56:49Z
+  Updated: 2026-12-23T21:20:51Z
   Vendor: Folkmarket.com
   Product Type: Raw Crystals
   Availability: Available
@@ -1229,14 +1229,14 @@
   Image: https://cdn.shopify.com/s/files/1/0288/2535/4314/files/Boho_Tribal_Jewelry.png?v=1756656786
   Price: $75.00 USD
 - [Buy Quartz Crystal Silver Sterling Pendants Wholesale](https://www.folkmarket.com/products/create-your-own-clear-quartz-point-pendant-silver-chain-energy-amplifier-crystals): This is the package of 15 quartz crystal bulk , which are made from 925 silver sterling and healing stones.
-  Updated: 2026-12-16T15:56:50Z
+  Updated: 2026-12-23T21:20:50Z
   Vendor: Folkmarket.com
   Product Type: Healing Crystal Pendants
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0288/2535/4314/files/background-editor_output_c2aed033-c821-419d-981e-b6e1864ee5e7.png?v=1756590035
   Price: $150.00 USD
 - [15 Moonstone Crystal Pendants | Healing Gemstone Bulk](https://www.folkmarket.com/products/15-pieces-of-healing-crystal-pendants-of-moon-stone): Set of 15 natural moonstone healing crystal pendants. Handcrafted boho style, perfect for resellers, jewelry makers & crystal enthusiasts.
-  Updated: 2026-12-16T15:56:50Z
+  Updated: 2026-12-23T21:20:51Z
   Vendor: Folkmarket
   Product Type: Healing Crystal Pendants
   Availability: Available
@@ -1299,7 +1299,7 @@
   Image: https://cdn.shopify.com/s/files/1/0288/2535/4314/files/Afghan_tribal_old_bracelet.png?v=1758123457
   Price: $200.00 USD
 - [Buy Afghan Tribal Bracelet - Kuchi Jewelry Collection](https://www.folkmarket.com/products/5-pairs-of-afghan-tribal-bracelet):  of 5 Pairs of Afghani Tribal Kuchi Bracelet from Pakistan. Made of synthetic stones and German silver. Handmade vintage tribal jewelry.
-  Updated: 2026-12-16T15:56:53Z
+  Updated: 2026-12-23T22:55:58Z
   Vendor: Folkmarket.com
   Product Type: Vintage Jewelry
   Availability: Available
@@ -1320,28 +1320,28 @@
   Image: https://cdn.shopify.com/s/files/1/0288/2535/4314/files/Afghan_ethnic_rustic_cuff.png?v=1758211591
   Price: $260.00 USD
 - [Buy Handmade Afghan Jewelry Set Online](https://www.folkmarket.com/products/3-sets-of-vintage-tribal-jewelry): Package of 3 sets Afghani Kuchi Jewelry with handmade tribal bracelets and rings. Lapis Lazuli stones, German Silver, adjustable size.
-  Updated: 2026-12-16T15:56:54Z
+  Updated: 2026-12-23T11:04:24Z
   Vendor: Folkmarket.com
   Product Type: Vintage Jewelry
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0288/2535/4314/files/Afghan_ethnic_collector_bracelet.png?v=1758211617
   Price: $180.00 USD
 - [German Silver Traditional Turquoise Kuchi Earrings](https://www.folkmarket.com/products/10-pieces-of-afghani-kuchi-earrings): This is the bundle  of 10 pieces of turquoise cabochon jhumka. Product Specifications Jewelry: Afghani Kuchi Earrings Total pieces: 10 Metal: German Brass Stone: Coral Style: Vintage Boho Gypsy Jewelry Color: Green : Synthetic Origin: Pakistan Frequently Asked Questions What materials are Afghani earrings traditionally made from? Traditional Materials in Afghani Earrings Afghani earrings are usually made from silver, brass, and sometimes decorated with glass stones or gemstones. How can you identify authentic Afghani earrings? Examine Handmade Detailing Authentic earrings often have complex handcrafting with tribal designs and use high-quality metals like silver. What are the key design features of Afghani earrings? Features Of Afghani Jewelry They often feature bold, geometric shapes, dangling elements, and detailed engravings or filigree work. How do you care for and clean Afghani earrings properly? Caring Tips for Afghani Jewelry Clean them gently with a soft cloth and mild soap; avoid harsh chemicals to keep metal and stones intact. What cultural significance do Afghani earrings hold? Cultural Significance of Afghani Earrings They represent traditional Afghan heritage and are often worn during cultural celebrations and weddings.
-  Updated: 2026-12-16T15:56:54Z
+  Updated: 2026-12-23T22:55:58Z
   Vendor: Folkmarket.com
   Product Type: Vintage Jewelry
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0288/2535/4314/files/Afghani_Kuchi_earrings.png?v=1758472713
   Price: $200.00 USD
 - [Buy Glass Tribal Kuchi Jhumka Bell Dangle Jewellery Wholesale ](https://www.folkmarket.com/products/5-pieces-of-afghani-tribal-earrings): Check out an amazing  of 5 Pieces of Afghani Kuchi tribal earrings, which is made from synthetic stones and German silver. Vintage Boho Gypsy Jewelry.
-  Updated: 2026-12-16T15:56:54Z
+  Updated: 2026-12-23T03:08:33Z
   Vendor: Folkmarket.com
   Product Type: Vintage Jewelry
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0288/2535/4314/files/Kuchi_earrings_traditional.png?v=1758472730
   Price: $150.00 USD
 - [Buy Boho Ethnic Tribal earrings | Afghani Jewellery](https://www.folkmarket.com/products/12-pieces-of-vintage-tribal-earrings): This is the  of 12 pieces of handcrafted vintage earrings, which is made from synthetic stones and German silver. Product Specifications Jewelry: Afghani Kuchi Earrings Total pieces: 12 Metal: German Brass Stone: Turquoise Size: Vintage: Boho Gypsy Jewelry Color: Blue : Synthetic Origin: Pakistan What is the origin of Afghani jewelry? Origin of Afghani Jewelry Afghani jewelry dates back thousands of years, originating during the Bronze Age with influences from the Silk Road trade routes. What are the key characteristics of Afghani jewelry? Key Characteristics of Afghani Jewelry It often features intricate designs with filigree work, vibrant semi-precious stones like lapis lazuli, turquoise, and carnelian, and detailed craftsmanship. What is the symbolism behind Afghani jewelry? Symbolism Behind Afghani Jewelry Different stones and designs have symbolic meanings, e.g., lapis lazuli symbolizes protection and good fortune, while turquoise is believed to bring luck and ward off evil spirits. How has Afghani jewelry evolved over time? Evolution of Afghani Jewelry Influences from Mongol invasions and the Mughal Empire introduced new motifs like floral designs and enamel techniques, blending Persian and Indian styles. Why is Afghani jewelry still popular today? Deep Cultural Roots Its beauty, cultural significance, and the use of natural gemstones make it beautiful worldwide as a symbol of Afghan heritage
-  Updated: 2026-12-16T15:56:54Z
+  Updated: 2026-12-23T22:55:58Z
   Vendor: Folkmarket.com
   Product Type: 
   Availability: Available
@@ -1362,7 +1362,7 @@
   Image: https://cdn.shopify.com/s/files/1/0288/2535/4314/files/traditional_Afghan_silver_jewelry_earrings.png?v=1758472778
   Price: $200.00 USD
 - [Buy Ethnic Gypsy Retro Ring Online](https://www.folkmarket.com/products/afghani-tribal-ring): Afghani Tribal Ring  This is the  of 15 pieces of Vintage Kuchi Ring, which are made from synthetic stones and German silver. Key Features: Jewelry Type: Handmade Vintage Ring Style: Vintage | Tribal Total Pieces: 15 Color: Black Size: Stretchable | Adjustable Metal: German Silver Origin: Pakistan Frequently Asked Questions What is synthetic agate and how is it different from natural agate? Synthetic agate is man-made but looks like real agate. It gives the same beauty and style at a lower price. What exactly is German silver, and is it real silver? German silver is an alloy of copper, zinc, and nickel. It is strong and shiny but does not contain real sterling silver. Does synthetic agate fade or change color over time? No, good quality synthetic agate keeps its bright color and glossy look for many years. Is the ring tarnish-resistant or will the German silver turn black? German silver can darken a little with time, but regular cleaning keeps the ring shiny and new. How do I know the ring size will fit if it is adjustable? Afghani Kuchi rings are often made with an adjustable band, so they can fit most finger sizes.
-  Updated: 2026-12-16T15:56:55Z
+  Updated: 2026-12-23T22:55:58Z
   Vendor: Folkmarket.com
   Product Type: Vintage Jewelry
   Availability: Available
@@ -1411,7 +1411,7 @@
   Image: https://cdn.shopify.com/s/files/1/0288/2535/4314/files/Kuchi_necklace_colorful_glass.png?v=1759507657
   Price: $350.00 USD
 - [Buy Embossed Tribal Handcuff ](https://www.folkmarket.com/products/afghani-bracelet-1): Check out the beautiful  of 10 pairs of nomadic gypsy handcuff, it show the ethnic Vintage tribal look, this is best of jewelry lover.s Style: Vintage | Tribal Total: Pieces: 20 Color: Red Stone: Synthetic Coral Size: Stretchable | Adjustable, Open in Back Side Metal: German Silver Origin: Pakistan Frequently asked questions 1.What is German silver? German silver is a mix of copper, nickel, and zinc. It looks like real silver but has no pure silver in it. 2. Will this Afghani handmade cuff fit my wrist? Yes, the bracelet is open at the back and can be adjusted to fit most wrist sizes. 3. Is the red stone real coral? No, it is synthetic coral, made to look like natural coral but more durable and affordable.Jewelry Type: Handmade cuff / Handcrafted bracelet 4. Can I bend the vintage handcuff often? You can adjust it gently to fit, but avoid bending it too much or too often to keep it strong. 5. Will it cause skin reactions? Most people can wear it safely. If you have a nickel allergy, it may cause irritation.
-  Updated: 2026-12-16T15:56:57Z
+  Updated: 2026-12-23T03:08:35Z
   Vendor: Folkmarket.com
   Product Type: Vintage Jewelry
   Availability: Available
@@ -1425,7 +1425,7 @@
   Image: https://cdn.shopify.com/s/files/1/0288/2535/4314/files/Kuchi_handcuff_antique_silver_tone.jpg?v=1759507704
   Price: $250.00 USD
 - [Buy Handmade Ethnic Open Cuff | Folkmarket](https://www.folkmarket.com/products/5-pairs-of-blue-turquoise-afghan): This is a  of 10 pieces of boho bridal bracelet made in the traditional Kuchi jewelry style , carrying the charm of old tribal craftsmanship. It is decorated with a blue turquoise stone, a gem that has been valued for centuries because it's beauty and quality. The bracelet is carefully made from German silver, with handmade patterns that shows the deep culture of tribal jewelry. These handmade Afghani Bracelet can be worn by women of all ages, including young girls and adults, as it suits both everyday wear and special occasions. This Afghani nomadic bracelet is a best choice for engagements, birthdays, cultural gatherings, and also casual days like a beach outing. The size is adjustable. It can easily fit on your wrist. It has a traditional look, you can wear it on both cultural and modern clothing. The turquoise stone, known as the birthstone of December. Although the turquoise is synthetic, it holds the same vibrant look and keeps the traditional style alive. These are from Pakistan , this bracelet carries the spirit of tribal heritage and the skill of artists who have kept these traditions alive for generations. It is a meaningful piece for those who appreciate ethnic jewelry, bohemian style, silver turquoise bracelets, and handmade cultural jewelries. Frequently Asked Questions What is German silver? German silver, also known as nickel silver, is an alloy of copper, nickel, and zinc. It looks like real silver but does not contain actual silver. It is strong, durable, and often used in traditional jewelry. Is the turquoise stone real or synthetic? This Afghani Kuchi Bracelet has a synthetic turquoise stone, polished to give a bright blue finish that resembles with natural turquoise. Will German silver tarnish or lose its shine? German silver does not tarnish like sterling silver, but it may dull slightly with use. A soft dry cloth can restore its shine easily. Is this vintage Afghani bracelet handmade? Yes, it is a handmade Kuchi bracelet, made by skilled artists who continue the traditional tribal jewelry-making methods. When can I wear this bracelet? It is perfect for weddings, engagements, cultural events, birthdays, or casual outings like beach days. It also works beautifully as a bohemian fashion accessory.
-  Updated: 2026-12-16T15:56:58Z
+  Updated: 2026-12-23T03:08:36Z
   Vendor: Folkmarket.com
   Product Type: Vintage Jewelry
   Availability: Available
@@ -1453,7 +1453,7 @@
   Image: https://cdn.shopify.com/s/files/1/0288/2535/4314/files/Kuchi_traditional_silver_cuff_bracelet.png?v=1759596803
   Price: $200.00 USD
 - [Buy One Size Kuchi Handmade Cuff](https://www.folkmarket.com/products/vintage-tribal-handmade-bracelet-afghan-kuchi-tribal-jewelry-wholesale): This is the  of 10 pieces of german silver handcuff which is made from German Silver, strong and shiny. It is a vintage style bracelet made for women of all ages. The design features a blue turquoise stone, giving it a bold and classic look. The stone is synthetic but polished to look like real turquoise. Inspired by Kuchi bracelet, Afghani nomadic jewelry, and boho Gypsy handcuff styles. Best to wear on casual days or at the beach for a free-spirited look. The bracelet size is adjustable, fitting comfortably on the wrist. The blue stone is linked with the December birthstone, making it meaningful for gifting. Handmade in Pakistan, showing fine tribal craft. A perfect pick for small deals, gifts, or a unique vintage tribal bracelet collection.This bracelet is made from German Silver, strong and shiny. It is a vintage style bracelet made for women of all ages. The design features a blue turquoise stone, giving it a bold and classic look. The stone is synthetic but polished to look like real turquoise. Inspired by Kuchi bracelet, Afghani nomadic jewelry, and boho Gypsy handcuff styles. Best to wear on casual days or at the beach for a free-spirited look. The bracelet size is adjustable, fitting comfortably on the wrist. The blue stone is linked with the December birthstone, making it meaningful for gifting. Handmade in Pakistan, showing fine tribal craft. Tending Faqs Insights Is this an authentic Kuchi bracelet or a Kuchi-style design? Yes, it is a beautiful and meaningful gift for anniversaries, birthdays, and special occasions, especially for those who love tribal and boho jewelry. Is the stone a real gemstone or synthetic / artificial? The bracelet features synthetic polished stones, made to look like natural gemstones but at a more affordable price. Is this an authentic Kuchi bracelet or a Kuchi-style design? This bracelet is made in Kuchi-inspired tribal style, carrying the same bold and ethnic design that traditional Afghani nomadic jewelry is known for. What is the metal made of (is it real silver or German silver)? The bracelet is crafted from German Silver, a durable and affordable alloy that looks like silver but is not pure sterling silver. How do I adjust the size to fit my wrist? It comes with an adjustable open-end design so you can gently press or expand it to fit your wrist comfortably. How should I clean and care for this vintage tribal bracelet? Wipe it with a soft dry cloth after wearing. Keep it away from water, perfumes, and harsh chemicals to maintain its shine.
-  Updated: 2026-12-16T15:56:59Z
+  Updated: 2026-12-23T11:04:27Z
   Vendor: Folkmarket.com
   Product Type: Vintage Jewelry
   Availability: Available
@@ -1474,7 +1474,7 @@
   Image: https://cdn.shopify.com/s/files/1/0288/2535/4314/files/Afghan_traditional_necklace_art.png?v=1759838917
   Price: $250.00 USD
 - [Buy Blue Turqoise Teardrop Afghan Choker | Boho Gypsy Necklace](https://www.folkmarket.com/products/5-pieces-of-afghani-vintage-necklace): This is the  of 5 pieces of Vintage Kuchi Tribal Necklace which is handcrafted in German silver and designed for women who love ethnic and bohemian jewelry. This Afghani nomadic necklace has light blue turquoise stones that give it a fresh and unique look. The necklace is adjustable in size, making it easy to fit and comfortable to wear for all ages. These vintage necklaces are perfect for many occasions, it can be styled for engagements, birthdays, beach days, or even casual everyday outfits. Turquoise is the birthstone of December, loved for its soothing blue color and timeless appeal. The stones are treated to dark their brightness while keeping their natural beauty. Frequently Asked Questions 1. Is the turquoise in this necklace natural or treated? This Afghani necklace have a turquoise stones that are treated to darken their light blue color, giving the necklace a bright and unique look. 2. How do I care for turquoise and German silver jewelry? To care for your turquoise necklace in German silver, keep it dry and store it in a soft pouch. Wipe it with a clean cloth to maintain the shine and prevent dullness. 3. Will the silver darken or tarnish over time? Yes, German silver may darken with time, which adds to its vintage look. Regular cleaning with a soft cloth will keep your bohemian jewelry shining. 4. Is the necklace size adjustable and how far? Yes, this adjustable Afghani necklace fits comfortably for most neck sizes, making it easy to wear with both casual outfits and traditional dresses. 5. Will the stone’s color fade with wear or sunlight? The turquoise stones are treated to stay bright. Avoid strong sunlight or chemicals to keep the December birthstone jewelry looking fresh.
-  Updated: 2026-12-16T15:57:00Z
+  Updated: 2026-12-23T03:08:38Z
   Vendor: Folkmarket.com
   Product Type: Vintage Jewelry
   Availability: Available
@@ -1488,7 +1488,7 @@
   Image: https://cdn.shopify.com/s/files/1/0288/2535/4314/files/Afghan_tribal_fashion_statement_ring.png?v=1763220247
   Price: $250.00 USD
 - [Buy Artisian Made Afghan Colourful Rings Vintage Online](https://www.folkmarket.com/products/vintage-tribal-ring): This is the  of 16 Pieces( each design comes in set of 4 pieces)of kuchi jewellery afghani ring each set includes 4 beautifully handcrafted vintage rings made in German silver, each having a different gemstone – coral, turquoise, lapis lazuli, and agate. The adjustable size makes these rings easy to wear for women of all ages and comfortable for everyday use. Each ring is unique in color: the coral ring has a red tone, the turquoise ring shows a fresh light blue shade, the lapis lazuli ring shines with a deep blue hue, and the agate ring adds a black touch. Perfect for many occasions, these rings can be styled for beach days, casual wear, engagements, birthdays, or anniversaries. The gemstones are treated to darken it's color and increase their brightness while keeping the natural beauty of traditional tribal jewelry. Handmade in Pakistan, these rings shows the art of vintage Afghani-style jewelry and the look of bohemian accessories. Lapis lazuli is the birthstone for December and agate for January, making this set a meaningful gift choice. A small  purchase, yet a standout jewelry set that adds color, culture, and character to your look. Frequent Asked Questions 1. What materials are these rings made of? These rings are made of German silver, a durable metal with a vintage-style shine, combined with coral, turquoise, lapis lazuli, and agate gemstones. 2. Are the stones natural or synthetic? The stones are synthetic and treated to darken their colors, giving each ring a bright and unique look. 3. Are the rings adjustable in size? Yes, all four rings are adjustable, making them suitable for women of all ages and comfortable to wear daily. 4. Can I wear these rings for special occasions? Yes, this vintage ring set is perfect for beach days, engagements, birthdays, anniversaries, or casual everyday wear. 5. Where are these rings made? They are handmade in Pakistan, inspired by traditional Afghani tribal jewelry designs.
-  Updated: 2026-12-16T15:57:00Z
+  Updated: 2026-12-23T22:55:58Z
   Vendor: Folkmarket.com
   Product Type: Vintage Jewelry
   Availability: Available
@@ -1580,7 +1580,7 @@
   Updated: 2026-12-16T15:56:13Z
   Total Products: 0
 - [New Arrivals Crafts](https://www.folkmarket.com/collections/new-arrivals): Latest Crystals Deals, vintage jewelry, handicrafts,
-  Updated: 2026-12-18T13:16:34Z
+  Updated: 2026-12-21T02:21:53Z
   Total Products: 197
 - [All Type Jewelry](https://www.folkmarket.com/collections/unique-handmade-jewelry): Shop raw crystal pendants, Afghan Kuchi jewelry, Rose Quartz, Amethyst & gemstone necklaces. Artisan-crafted, wholesale-friendly. Free global shipping available.
   Updated: 2026-12-16T15:56:13Z
@@ -1595,13 +1595,13 @@
   Updated: 2026-12-16T15:56:14Z
   Total Products: 1
 - [Under $500](https://www.folkmarket.com/collections/under-500)
-  Updated: 2026-12-18T13:16:52Z
+  Updated: 2026-12-21T02:21:53Z
   Total Products: 406
 - [Under $300USD](https://www.folkmarket.com/collections/deals-under-300-usd)
-  Updated: 2026-12-18T13:16:52Z
+  Updated: 2026-12-21T02:21:53Z
   Total Products: 367
 - [Deals $100 USD Crystals | Jewelry | Crafts](https://www.folkmarket.com/collections/folkmarket-craft-sales-under-100-usd): Discover crystals, vintage jewelry, handicrafts, packaging supplies, handbags & home decor under $100. Premium artisan products at affordable prices.
-  Updated: 2026-12-18T13:16:52Z
+  Updated: 2026-12-21T02:21:53Z
   Total Products: 200
 - [Turquoise Crystals](https://www.folkmarket.com/collections/turquoise-crystals): Shop natural turquoise crystals, loose stones & jewelry at Folkmarket. Ethically sourced, bohemian-luxury pieces for collectors & healers.
   Updated: 2026-12-16T15:56:14Z
@@ -1610,7 +1610,7 @@
   Updated: 2026-12-16T15:56:14Z
   Total Products: 127
 - [Start Up Crafts Materials](https://www.folkmarket.com/collections/deals-for-beginners): Start Up Material for New Businesses
-  Updated: 2026-12-18T13:16:52Z
+  Updated: 2026-12-21T02:21:53Z
   Total Products: 372
 - [Afghan Vintage Rings](https://www.folkmarket.com/collections/afghan-kuchi-tribal-rings): Shop Afghan Kuchi vintage rings in single pieces & wholesale sets. Handmade in Peshawar with turquoise, coral & lapis lazuli. Buy now at Folkmarket.
   Updated: 2026-12-16T15:56:14Z
@@ -1697,13 +1697,13 @@
   Updated: 2026-12-16T15:56:17Z
   Total Products: 2
 - [All Printing / Packaging](https://www.folkmarket.com/collections/printing-packaging-): Wholesale printing, packaging &  solutions at Folkmarket. Custom boxes, printed stationery, corporate gift sets, tech items & print-on-demand services.
-  Updated: 2026-12-16T15:56:17Z
+  Updated: 2026-12-21T02:21:53Z
   Total Products: 27
 - [Packaging](https://www.folkmarket.com/collections/packaging-supplies): Shop wholesale packaging & shipping supplies with custom design options. Premium quality boxes, mailers, and protective materials at competitive prices for your business.
   Updated: 2026-12-16T15:56:17Z
   Total Products: 5
 - [Promotions and Branding](https://www.folkmarket.com/collections/-items): Custom corporate  items with logo branding. Wholesale ordering available for pens, notebooks, t-shirts, caps, and tote bags. Custom design and material options for your business.
-  Updated: 2026-12-16T15:56:17Z
+  Updated: 2026-12-21T02:21:53Z
   Total Products: 22
 - [Printing](https://www.folkmarket.com/collections/printing): Custom printing services including business cards, flyers, brochures, pharmaceutical packaging, makeup boxes, labels & more. Quality prints at competitive prices.
   Updated: 2026-12-16T15:56:17Z
@@ -1935,7 +1935,7 @@
     Author: Robina Gulzar
     Tags: A to Z Gemstones, Birthstone Guide, Birthstones, December Birthstones
   - [April Birthstone Meaning: Diamond, Quartz & Alternatives](https://www.folkmarket.com/blogs/list-of-birthstones/what-is-april-birthstone): April Birthstone Meaning: Diamond, Quartz & Alternatives
-    Updated: 2026-05-27T09:02:05Z
+    Updated: 2026-12-26T18:04:15Z
     Author: Samina Gulzar
     Tags: A to Z Gemstones, Birthstones
   - [Topaz November Birthstone: Meaning, Colors & Healing Properties](https://www.folkmarket.com/blogs/list-of-birthstones/topaz-november-birthstone): Topaz November Birthstone: Meaning, Colors & Healing Properties
@@ -1983,7 +1983,7 @@
 ## Policies
 
 - [Privacy Policy](https://www.folkmarket.com/policies/privacy-policy)
-  Updated: 2026-12-15T16:54:55Z
+  Updated: 2026-12-23T05:42:48Z
 - [Shipping Policy](https://www.folkmarket.com/policies/shipping-policy)
   Updated: 2026-10-10T18:09:51Z
 - [Refund Policy](https://www.folkmarket.com/policies/refund-policy)
