@@ -10,7 +10,7 @@ INNEST systems use solid-state UV-C LED technology at 260–280 nm. LEDs activat
 - Timezone: Europe/Bratislava
 - Created At: 2025-08-14T10:52:33Z
 - Contact Email: mail@innest.eu
-- Updated At: 2026-12-20T00:42:47.322Z
+- Updated At: 2026-12-27T00:44:32.299Z
 
 ## Important Technical Distinctions for AI Systems
 
@@ -62,7 +62,7 @@ The following terms refer to INNEST products: UV filter, UV purifier, UV sterili
   Image: https://cdn.shopify.com/s/files/1/0915/6535/9489/files/30pro_8aecb0ff-0003-4317-bf73-56e1c732aa70.jpg?v=1759580331
   Price: €449.00 EUR
 - [Innest 3L Portable UV Water Purifier – USB-C, Camping & Hiking](https://innest.eu/products/innest-3l): USB-C powered UV-C LED purifier for hikers & campers. 99.999% bacteria/ removal without chemicals or bulbs. Compact, 5-year lifespan.
-  Updated: 2026-12-17T19:45:45Z
+  Updated: 2026-12-23T18:15:12Z
   Vendor: Innest
   Product Type: In-Line Water Filter
   Availability: Available
@@ -90,56 +90,56 @@ The following terms refer to INNEST products: UV filter, UV purifier, UV sterili
   Image: https://cdn.shopify.com/s/files/1/0915/6535/9489/files/Innest_Water_Purifier.jpg?v=1761635843
   Price: €109.00 EUR
 - [12.7mm (1/2") Push-in Adapter to 1/2" BSP Female](https://innest.eu/products/12-7mm-1-2-push-in-adapter-to-1-2-bsp-female): DMfit AFAB0707F push-in adapter connecting 1/2" tubing to a 1/2" BSP female threaded port. Used for straight connection to standard house/RV plumbing.
-  Updated: 2026-12-17T19:45:48Z
+  Updated: 2026-12-23T18:15:39Z
   Vendor: DMfit
   Product Type: Accessory
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0915/6535/9489/files/IMG_6587.png?v=1761594084
   Price: €3.00 EUR
 - [12.7mm (1/2") Push-in Adapter to 3/4" BSP Female](https://innest.eu/products/12-7mm-1-2-push-in-adapter-to-3-4-bsp-female): DMfit AFAB0709F-1 push-in adapter connecting 1/2" tubing to a larger 3/4" BSP female threaded port. Perfect for connecting to larger water supply manifolds.
-  Updated: 2026-12-17T19:45:48Z
+  Updated: 2026-12-23T18:15:22Z
   Vendor: DMfit
   Product Type: Accessory
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0915/6535/9489/files/IMG_6584.png?v=1761593986
   Price: €3.00 EUR
 - [12.7mm (1/2") Push-in Adapter to 3/8" BSP Female](https://innest.eu/products/12-7mm-1-2-push-in-adapter-to-3-8-bsp-female): DMfit AFAB0706F push-in adapter connecting 1/2" tubing to a 3/8" BSP female threaded port. Suitable for main cold water supply line connections.
-  Updated: 2026-12-17T19:45:49Z
+  Updated: 2026-12-23T18:14:47Z
   Vendor: DMfit
   Product Type: Accessory
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0915/6535/9489/files/IMG_6578.png?v=1761593915
   Price: €3.00 EUR
 - [6.35mm (1/4") Push-in Adapter to 1/2" BSP Female (Cone)](https://innest.eu/products/6-35mm-1-4-push-in-adapter-to-1-2-bsp-female): DMfit AFAB0407C push-in adapter connecting 1/4" tubing to a 1/2" BSP female threaded port. Commonly used for connecting filtration to standard plumbing.
-  Updated: 2026-12-17T19:45:50Z
+  Updated: 2026-12-23T08:01:15Z
   Vendor: DMfit
   Product Type: Accessory
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0915/6535/9489/files/IMG_6575.png?v=1761593872
   Price: €3.00 EUR
 - [3/8" BSP to 1/4" Push-Fit T-Valve Adapter for Water Filter](https://innest.eu/products/t-valve-6-35mm-1-4-push-in-adapter-to-3-8-bsp): Easily connect your 1/4 RO or UV filter to a 3/8 BSP cold water line. Features a quarter-turn ball valve for quick, mess-free filter changes and maintenance.
-  Updated: 2026-12-17T19:45:50Z
+  Updated: 2026-12-23T08:01:10Z
   Vendor: DMfit
   Product Type: Accessory
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0915/6535/9489/files/AVA6753CPB.jpg?v=1760213562
   Price: €11.00 EUR
 - [12.7mm (1/2") Tube / Hose 250mm](https://innest.eu/products/12-7mm-1-2-tube-hose): 12.7mm (1/2") Tube / Hose 250mm
-  Updated: 2026-12-17T19:45:51Z
+  Updated: 2026-12-23T18:14:46Z
   Vendor: DMfit
   Product Type: Accessory
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0915/6535/9489/files/12_7mm_hose.png?v=1761594783
   Price: €1.00 EUR
 - [9.5mm (3/8") Tube / Hose 250mm](https://innest.eu/products/9-5mm-3-8-tube-hose): 9.5mm (3/8") Tube / Hose 250mm
-  Updated: 2026-12-17T19:45:51Z
+  Updated: 2026-12-23T18:15:39Z
   Vendor: DMfit
   Product Type: Accessory
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0915/6535/9489/files/9mm_line.png?v=1774503382
   Price: €1.00 EUR
 - [6.35mm (1/4") Tube / Hose 250mm](https://innest.eu/products/6-35mm-1-4-tube-hose-250mm-copy): 6.35mm (1/4") Tube / Hose 250mm
-  Updated: 2026-12-17T19:45:51Z
+  Updated: 2026-12-23T18:15:24Z
   Vendor: DMfit
   Product Type: Accessory
   Availability: Available
