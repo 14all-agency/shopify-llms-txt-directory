@@ -6,7 +6,7 @@
 - Timezone: America/Los_Angeles
 - Created At: 2026-10-07T08:08:26Z
 - Contact Email: wych200@outlook.com
-- Updated At: 2026-12-20T00:56:39.973Z
+- Updated At: 2026-12-27T00:58:12.605Z
 
 ## Products
 
@@ -92,7 +92,7 @@
 ## Policies
 
 - [Privacy Policy](https://mlleather.com/policies/privacy-policy)
-  Updated: 2026-12-15T14:21:04Z
+  Updated: 2026-12-22T16:07:48Z
 
 ## Optional
 
