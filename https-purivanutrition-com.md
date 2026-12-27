@@ -8,7 +8,7 @@
 - Timezone: America/New_York
 - Created At: 2023-07-14T17:08:41Z
 - Contact Email: sales@puriva.com
-- Updated At: 2026-12-19T00:47:12.930Z
+- Updated At: 2026-12-27T00:45:16.617Z
 
 PurivaNutrition.com is the online store for Puriva Stevia Reb M powder. Customers can explore package sizes, compare current pricing and purchase products for home use, recipe development and commercial food and beverage manufacturing.
 
@@ -16,89 +16,101 @@ The store serves home consumers, bakers, baristas, mixologists, artisan producer
 
 ## Products
 
-- [Stevia Reb M powder, 30 grams | 1,000 servings](https://purivanutrition.com/products/stevia-reb-m-powder-30-grams-1000-servings): Stevia Reb M powder, (Reb-M | Rebaudioside M), 30 grams | 1,000 servings, Puriva Nutrition Ingredients100% Stevia leaf extract, 95%+ pure Reb M (Rebaudioside M) Package size30 grams1,000+ servings per 30 grams (25 milligrams per serving)Sealed in economical, no-frills jarMicro-spoon included (1/32 teaspoon) Source and qualityOur Stevia Reb M is produced through the bioconversion of Reb A using natural enzymes, resulting in an all‑natural, non‑GMO sweetener. Unlike other Reb M sources that rely on GMO inputs or sugarcane substrates, our process delivers a clean, high‑purity ingredient suitable for premium formulations. Kosher certifiedHalal certifiedGluten freeVegan AvailabilityWe supply both consumers and manufacturers.- Standard bulk pack size: 20 kg- Custom repacking available for any quantity- No minimum order requirement- Same-day shipping: Orders placed by 2 p.m. Eastern Time on business days typically ship the same day. Need your order sooner? Check expedited shipping options at checkout for next-day delivery availability. For manufacturersPuriva’s Stevia Reb M provides a clean, sugar‑like sweetness with no calories and no off‑notes. It contains at least 95% Rebaudioside M (Reb M), is non‑GMO, and is free from fillers—ideal for beverages, baked goods, dairy, nutrition products, and other applications. Manufacturers also gain access to our formulation support to help optimize taste, stability, and performance in both new and existing products. We offer a reliable supply backed by technical expertise, responsive service, and a commitment to helping brands differentiate in a competitive market. Contact us for manufacturer and wholesale pricing. FeaturesErythritol‑free Superior sensory profile compared to Reb A, Reb D, and standard stevia extracts Absolutely no fillers, binders, flow agents, anti‑clumping agents, surfactants, colloids, artificial flavors, artificial colors, or other additives
-  Updated: 2026-12-17T16:20:42Z
+- [Stevia Reb M Powder | 30 g jar | 1,200 servings](https://purivanutrition.com/products/stevia-reb-m-powder-30-grams-1000-servings): Shop Puriva Stevia Reb M powder, 30 g jar. 1,200 servings of 25 mg. Includes 1 microspoon. Stevia leaf extract with 95%+ Reb M.
+  Updated: 2026-12-21T01:30:02Z
   Vendor: Puriva
   Product Type: Stevia Reb-M powder
   Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0795/3327/7493/files/3_1.png?v=1786811939
+  Image: https://cdn.shopify.com/s/files/1/0795/3327/7493/files/pn68-30.png?v=1797743102
   Price: $49.99 USD
-- [Stevia Reb M powder, 60 grams | 2,000 servings](https://purivanutrition.com/products/stevia-reb-m-powder-60-grams-2000-servings): Stevia Reb M powder, (Reb-M | Rebaudioside M), 60 grams | 2,000 servings, Puriva Nutrition Ingredients100% Stevia leaf extract, 95%+ pure Reb M (Rebaudioside M) Package size2 ounces (60 grams)2,000+ servings per 60 grams (25 milligrams per serving)Sealed in an economical, no-frills container or bagMicro-spoon included (1/32 teaspoon) Source and qualityOur Stevia Reb M is produced through the bioconversion of Reb A using natural enzymes, resulting in an all‑natural, non‑GMO sweetener. Unlike other Reb M sources that rely on GMO inputs or sugarcane substrates, our process delivers a clean, high‑purity ingredient suitable for premium formulations. Kosher certifiedHalal certifiedGluten freeVegan AvailabilityWe supply both consumers and manufacturers.- Standard bulk pack size: 20 kg- Custom repacking available for any quantity- No minimum order requirement- Same-day shipping: Orders placed by 2 p.m. Eastern Time on business days typically ship the same day. Need your order sooner? Check expedited shipping options at checkout for next-day delivery availability. For manufacturersPuriva’s Stevia Reb M provides a clean, sugar‑like sweetness with no calories and no off‑notes. It contains at least 95% Rebaudioside M (Reb M), is non‑GMO, and is free from fillers—ideal for beverages, baked goods, dairy, nutrition products, and other applications. Manufacturers also gain access to our formulation support to help optimize taste, stability, and performance in both new and existing products. We offer a reliable supply backed by technical expertise, responsive service, and a commitment to helping brands differentiate in a competitive market. Contact us for manufacturer and wholesale pricing. FeaturesErythritol‑free Superior sensory profile compared to Reb A, Reb D, and standard stevia extracts Absolutely no fillers, binders, flow agents, anti‑clumping agents, surfactants, colloids, artificial flavors, artificial colors, or other additives
-  Updated: 2026-12-17T16:20:24Z
+- [Stevia Reb M Powder | 2 × 30 g jars (60 g total) | 2,400 servings](https://purivanutrition.com/products/stevia-reb-m-powder-60-grams-2000-servings): Shop Puriva Stevia Reb M powder, 2 × 30 g jars (60 g total). 2,400 servings of 25 mg. Includes 2 microspoons. Stevia leaf extract with 95%+ Reb M.
+  Updated: 2026-12-21T01:31:06Z
   Vendor: Puriva
   Product Type: Stevia Reb-M powder
   Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0795/3327/7493/files/6.png?v=1786811939
+  Image: https://cdn.shopify.com/s/files/1/0795/3327/7493/files/pn68-60.png?v=1797743152
   Price: $79.99 USD
 - [Stevia Reb M powder, 1 pound | 454 grams](https://purivanutrition.com/products/stevia-reb-m-powder-1-pound-454-grams): Stevia Reb M powder, (Reb-M | Rebaudioside M), 1 pound | 454 grams, Puriva Nutrition Ingredients100% Stevia leaf extract, 95%+ pure Reb M (Rebaudioside M) Package sizeOne pound (454 grams)Sealed in an economical, no-frills container or bag Source and qualityOur Stevia Reb M is produced through the bioconversion of Reb A using natural enzymes, resulting in an all‑natural, non‑GMO sweetener. Unlike other Reb M sources that rely on GMO inputs or sugarcane substrates, our process delivers a clean, high‑purity ingredient suitable for premium formulations. Kosher certifiedHalal certifiedGluten freeVegan AvailabilityWe supply both consumers and manufacturers.- Standard bulk pack size: 20 kg- Custom repacking available for any quantity- No minimum order requirement- Same-day shipping: Orders placed by 2 p.m. Eastern Time on business days typically ship the same day. Need your order sooner? Check expedited shipping options at checkout for next-day delivery availability. For manufacturersPuriva’s Stevia Reb M provides a clean, sugar‑like sweetness with no calories and no off‑notes. It contains at least 95% Rebaudioside M (Reb M), is non‑GMO, and is free from fillers—ideal for beverages, baked goods, dairy, nutrition products, and other applications. Manufacturers also gain access to our formulation support to help optimize taste, stability, and performance in both new and existing products. We offer a reliable supply backed by technical expertise, responsive service, and a commitment to helping brands differentiate in a competitive market. Contact us for manufacturer and wholesale pricing. FeaturesErythritol‑free Superior sensory profile compared to Reb A, Reb D, and standard stevia extracts Absolutely no fillers, binders, flow agents, anti‑clumping agents, surfactants, colloids, artificial flavors, artificial colors, or other additives
-  Updated: 2026-12-17T16:18:56Z
+  Updated: 2026-12-24T11:43:08Z
   Vendor: Puriva
   Product Type: Stevia Reb-M powder
   Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0795/3327/7493/files/Stevia_Rebaudioside_M_-_1_pound_-_Puriva_Nutrition_FRONT.png?v=1785711726
+  Image: https://cdn.shopify.com/s/files/1/0795/3327/7493/files/Puriva-Stevia-Reb-M-454g-Front.png?v=1798069288
   Price: $199.99 USD
-- [Stevia Reb M powder, 100 grams | 4,000 servings](https://purivanutrition.com/products/stevia-reb-m-powder-100-grams-4000-servings): Stevia Reb M powder, (Reb-M | Rebaudioside M), 100 grams | 4,000 servings, Puriva Nutrition Ingredients100% Stevia leaf extract, 95%+ pure Reb M (Rebaudioside M) Package size100 g (3.53 oz) resealable jar4,000 servings per jar (25 mg per serving)Micro-spoon included (1/32 teaspoon) Source and qualityOur Stevia Reb M is produced through the bioconversion of Reb A using natural enzymes, resulting in an all‑natural, non‑GMO sweetener. Unlike other Reb M sources that rely on GMO inputs or sugarcane substrates, our process delivers a clean, high‑purity ingredient suitable for premium formulations. Kosher certifiedHalal certifiedGluten freeVegan AvailabilityWe supply both consumers and manufacturers.- Standard bulk pack size: 20 kg- Custom repacking available for any quantity- No minimum order requirement- Same-day shipping: Orders placed by 2 p.m. Eastern Time on business days typically ship the same day. Need your order sooner? Check expedited shipping options at checkout for next-day delivery availability.
-  Updated: 2026-12-18T21:15:29Z
+- [Stevia Reb M Powder | 100 g jar | 4,000 servings](https://purivanutrition.com/products/stevia-reb-m-powder-100-grams-4000-servings): Shop Puriva Stevia Reb M powder, 100 g jar. 4,000 servings of 25 mg. Includes 1 microspoon. Stevia leaf extract with 95%+ Reb M.
+  Updated: 2026-12-23T01:55:39Z
   Vendor: Puriva
   Product Type: Stevia Reb-M powder
   Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0795/3327/7493/files/Stevia_Rebaudioside_M_-_100_grams_Jar_-_Puriva_Nutrition_FRONT.png?v=1797567069
+  Image: https://cdn.shopify.com/s/files/1/0795/3327/7493/files/pn68-100.png?v=1797743373
   Price: $104.99 USD
 - [Stevia Reb M powder, 1 kilogram | 2.2 pounds](https://purivanutrition.com/products/stevia-reb-m-powder-1-kilogram): Stevia Reb M powder, (Reb-M | Rebaudioside M), 1 Kilogram | 2.2 Pounds, Puriva Nutrition Ingredients100% Stevia leaf extract, 95%+ pure Reb M (Rebaudioside M) Package size1 kilogram (1,000 grams / 2.2 lbs)Sealed in an economical, no-frills container or bag Source and qualityOur Stevia Reb M is produced through the bioconversion of Reb A using natural enzymes, resulting in an all‑natural, non‑GMO sweetener. Unlike other Reb M sources that rely on GMO inputs or sugarcane substrates, our process delivers a clean, high‑purity ingredient suitable for premium formulations. Kosher certifiedHalal certifiedGluten freeVegan AvailabilityWe supply both consumers and manufacturers. - Standard bulk pack size: 20 kg - Custom repacking available for any quantity - No minimum order requirement - Same-day shipping: Orders placed by 2 p.m. Eastern Time on business days typically ship the same day. Need your order sooner? Check expedited shipping options at checkout for next-day delivery availability. For manufacturersPuriva’s Stevia Reb M provides a clean, sugar‑like sweetness with no calories and no off‑notes. It contains at least 95% Rebaudioside M (Reb M), is non‑GMO, and is free from fillers—ideal for beverages, baked goods, dairy, nutrition products, and other applications. Manufacturers also gain access to our formulation support to help optimize taste, stability, and performance in both new and existing products. We offer a reliable supply backed by technical expertise, responsive service, and a commitment to helping brands differentiate in a competitive market. Contact us for manufacturer and wholesale pricing. FeaturesErythritol‑free Superior sensory profile compared to Reb A, Reb D, and standard stevia extracts Absolutely no fillers, binders, flow agents, anti‑clumping agents, surfactants, colloids, artificial flavors, artificial colors, or other additives
-  Updated: 2026-12-17T16:17:22Z
+  Updated: 2026-12-22T00:08:47Z
   Vendor: Puriva
   Product Type: Stevia Reb-M powder
   Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0795/3327/7493/files/Stevia_Rebaudioside_M_-_1_Kilogram_-_Puriva_Nutrition_FRONT_47213712-97ad-482d-b626-13d4e39e64c3.png?v=1782923676
+  Image: https://cdn.shopify.com/s/files/1/0795/3327/7493/files/puriva-reb-m-1kg-01-front.png?v=1797747424
   Price: $299.99 USD
 - [Stevia Reb M powder, 5 kilograms | 11 pounds](https://purivanutrition.com/products/stevia-reb-m-powder-5-kilograms): Stevia Reb M powder, (Reb-M | Rebaudioside M), 5 Kilograms | 11 Pounds, Puriva Nutrition Ingredients100% Stevia leaf extract, 95%+ pure Reb M (Rebaudioside M) Package size5 kilograms (5,000 grams / 11 lbs)Sealed in an economical, no-frills container or bag Source and qualityOur Stevia Reb M is produced through the bioconversion of Reb A using natural enzymes, resulting in an all‑natural, non‑GMO sweetener. Unlike other Reb M sources that rely on GMO inputs or sugarcane substrates, our process delivers a clean, high‑purity ingredient suitable for premium formulations. Kosher certifiedHalal certifiedGluten freeVegan AvailabilityWe supply both consumers and manufacturers. - Standard bulk pack size: 20 kg - Custom repacking available for any quantity - No minimum order requirement - Same-day shipping: Orders placed by 2 p.m. Eastern Time on business days typically ship the same day. Need your order sooner? Check expedited shipping options at checkout for next-day delivery availability. For manufacturersPuriva’s Stevia Reb M provides a clean, sugar‑like sweetness with no calories and no off‑notes. It contains at least 95% Rebaudioside M (Reb M), is non‑GMO, and is free from fillers—ideal for beverages, baked goods, dairy, nutrition products, and other applications. Manufacturers also gain access to our formulation support to help optimize taste, stability, and performance in both new and existing products. We offer a reliable supply backed by technical expertise, responsive service, and a commitment to helping brands differentiate in a competitive market. Contact us for manufacturer and wholesale pricing. FeaturesErythritol‑free Superior sensory profile compared to Reb A, Reb D, and standard stevia extracts Absolutely no fillers, binders, flow agents, anti‑clumping agents, surfactants, colloids, artificial flavors, artificial colors, or other additives
-  Updated: 2026-12-17T16:17:03Z
+  Updated: 2026-12-25T02:29:08Z
   Vendor: Puriva
   Product Type: Stevia Reb-M powder
   Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0795/3327/7493/files/Stevia_Rebaudioside_M_-_5_Kilograms_-_Puriva_Nutrition_FRONT_5d74c40a-2d2a-4c23-b29c-36c8f61e4e4e.png?v=1782923558
+  Image: https://cdn.shopify.com/s/files/1/0795/3327/7493/files/puriva-reb-m-5kg-01-front.png?v=1797747487
   Price: $1,249.99 USD
 - [Stevia Reb M powder, 10 kilograms | 22 pounds](https://purivanutrition.com/products/stevia-reb-m-powder-10-kilograms): Stevia Reb M powder, (Reb-M | Rebaudioside M), 10 Kilograms | 22 Pounds, Puriva Nutrition Ingredients100% Stevia leaf extract, 95%+ pure Reb M (Rebaudioside M) Package size10 kilograms (10,000 grams / 22 lbs)Sealed in an economical, no-frills container or bag Source and qualityOur Stevia Reb M is produced through the bioconversion of Reb A using natural enzymes, resulting in an all‑natural, non‑GMO sweetener. Unlike other Reb M sources that rely on GMO inputs or sugarcane substrates, our process delivers a clean, high‑purity ingredient suitable for premium formulations. Kosher certifiedHalal certifiedGluten freeVegan AvailabilityWe supply both consumers and manufacturers. - Standard bulk pack size: 20 kg- Custom repacking available for any quantity- No minimum order requirement- Same-day shipping: Orders placed by 2 p.m. Eastern Time on business days typically ship the same day. Need your order sooner? Check expedited shipping options at checkout for next-day delivery availability. For manufacturersPuriva’s Stevia Reb M provides a clean, sugar‑like sweetness with no calories and no off‑notes. It contains at least 95% Rebaudioside M (Reb M), is non‑GMO, and is free from fillers—ideal for beverages, baked goods, dairy, nutrition products, and other applications. Manufacturers also gain access to our formulation support to help optimize taste, stability, and performance in both new and existing products. We offer a reliable supply backed by technical expertise, responsive service, and a commitment to helping brands differentiate in a competitive market. Contact us for manufacturer and wholesale pricing. FeaturesErythritol‑free Superior sensory profile compared to Reb A, Reb D, and standard stevia extracts Absolutely no fillers, binders, flow agents, anti‑clumping agents, surfactants, colloids, artificial flavors, artificial colors, or other additives
-  Updated: 2026-12-17T16:16:47Z
+  Updated: 2026-12-21T01:31:08Z
   Vendor: Puriva
   Product Type: Stevia Reb-M powder
   Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0795/3327/7493/files/Stevia_Reb_M_10_kg_-_Puriva_Nutrition_a7378bdf-4cbe-45fa-959c-f89dd99e60c6.png?v=1782578478
+  Image: https://cdn.shopify.com/s/files/1/0795/3327/7493/files/puriva-reb-m-10kg-01-front.png?v=1797747530
   Price: $1,999.99 USD
 - [Stevia Reb M powder, 20 kilograms | 44.1 pounds](https://purivanutrition.com/products/stevia-reb-m-powder-20-kilograms): Stevia Reb M powder, (Reb-M | Rebaudioside M), 20 Kilograms | 44.1 Pounds, Puriva Nutrition Ingredients100% Stevia leaf extract, 95%+ pure Reb M (Rebaudioside M) Package size20 kilograms (20,000 grams / 44.1 lbs)Sealed in a 20 kg drum Source and qualityOur Stevia Reb M is produced through the bioconversion of Reb A using natural enzymes, resulting in an all‑natural, non‑GMO sweetener. Unlike other Reb M sources that rely on GMO inputs or sugarcane substrates, our process delivers a clean, high‑purity ingredient suitable for premium formulations. Kosher certifiedHalal certifiedGluten freeVegan AvailabilityWe supply both consumers and manufacturers.- Standard bulk pack size: 20 kg- Custom repacking available for any quantity- No minimum order requirement- Orders placed by 2 p.m. Eastern Time on business days typically ship the same day. For next-day delivery, check expedited shipping options at checkout. For manufacturersPuriva’s Stevia Reb M provides a clean, sugar‑like sweetness with no calories and no off‑notes. It contains at least 95% Rebaudioside M (Reb M), is non‑GMO, and is free from fillers—ideal for beverages, baked goods, dairy, nutrition products, and other applications. Manufacturers also gain access to our formulation support to help optimize taste, stability, and performance in both new and existing products. We offer a reliable supply backed by technical expertise, responsive service, and a commitment to helping brands differentiate in a competitive market. Contact us for manufacturer and wholesale pricing. FeaturesErythritol‑free Superior sensory profile compared to Reb A, Reb D, and standard stevia extracts Absolutely no fillers, binders, flow agents, anti‑clumping agents, surfactants, colloids, artificial flavors, artificial colors, or other additives
-  Updated: 2026-12-17T16:15:33Z
+  Updated: 2026-12-21T01:31:06Z
   Vendor: Puriva
   Product Type: Stevia Reb-M powder
   Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0795/3327/7493/files/Stevia_Reb_M_20_kg_-_Puriva_Nutrition_52b7dc95-da1e-4e71-b755-81919b24d918.png?v=1782578392
+  Image: https://cdn.shopify.com/s/files/1/0795/3327/7493/files/puriva-reb-m-20kg-01-front.png?v=1797747577
   Price: $3,749.99 USD
-- [Stevia Reb M powder, 90 grams | 3,000 servings](https://purivanutrition.com/products/stevia-reb-m-powder-90-grams-3000-servings): Stevia Reb M powder, (Reb-M | Rebaudioside M), 90 grams | 3,000 servings, Puriva Nutrition Ingredients100% Stevia leaf extract, 95%+ pure Reb M (Rebaudioside M) Package size90 grams (3-pack, 30 gram bottles)3,000+ servings per 90 grams (25 milligrams per serving)Sealed in economical, no-frills jarsMicro-spoon included (1/32 teaspoon) Source and qualityOur Stevia Reb M is produced through the bioconversion of Reb A using natural enzymes, resulting in an all‑natural, non‑GMO sweetener. Unlike other Reb M sources that rely on GMO inputs or sugarcane substrates, our process delivers a clean, high‑purity ingredient suitable for premium formulations. Kosher certifiedHalal certifiedGluten freeVegan AvailabilityWe supply both consumers and manufacturers.- Standard bulk pack size: 20 kg- Custom repacking available for any quantity- No minimum order requirement- Same-day shipping: Orders placed by 2 p.m. Eastern Time on business days typically ship the same day. Need your order sooner? Check expedited shipping options at checkout for next-day delivery availability. For manufacturersPuriva’s Stevia Reb M provides a clean, sugar‑like sweetness with no calories and no off‑notes. It contains at least 95% Rebaudioside M (Reb M), is non‑GMO, and is free from fillers—ideal for beverages, baked goods, dairy, nutrition products, and other applications. Manufacturers also gain access to our formulation support to help optimize taste, stability, and performance in both new and existing products. We offer a reliable supply backed by technical expertise, responsive service, and a commitment to helping brands differentiate in a competitive market. Contact us for manufacturer and wholesale pricing. FeaturesErythritol‑free Superior sensory profile compared to Reb A, Reb D, and standard stevia extracts Absolutely no fillers, binders, flow agents, anti‑clumping agents, surfactants, colloids, artificial flavors, artificial colors, or other additives
-  Updated: 2026-12-17T16:15:10Z
+- [Stevia Reb M Powder | 3 × 30 g jars (90 g total) | 3,600 servings](https://purivanutrition.com/products/stevia-reb-m-powder-90-grams-3000-servings): Shop Puriva Stevia Reb M powder, 3 × 30 g jars (90 g total). 3,600 servings of 25 mg. Includes 3 microspoons. Stevia leaf extract with 95%+ Reb M.
+  Updated: 2026-12-21T01:30:05Z
   Vendor: Puriva
   Product Type: Stevia Reb-M powder
   Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0795/3327/7493/files/1_1.png?v=1786811939
+  Image: https://cdn.shopify.com/s/files/1/0795/3327/7493/files/pn68-90.png?v=1797743287
   Price: $99.99 USD
 
 ## Collections
 
 - [Stevia Reb M](https://purivanutrition.com/collections/stevia-reb-m): Pure Stevia Reb M (Rebaudioside M) Our Stevia Reb M is produced through the bioconversion of Reb A using natural enzymes, resulting in an all‑natural, non‑GMO sweetener. Unlike other Reb M sources that rely on GMO inputs or sugarcane substrates, our process delivers a clean, high‑purity ingredient suitable for premium formulations.
-  Updated: 2026-12-18T04:21:22Z
+  Updated: 2026-12-25T12:15:06Z
   Total Products: 10
 - [Stevia Reb M for Consumers](https://purivanutrition.com/collections/stevia-reb-m-for-consumers): From morning coffee to kitchen recipes, Puriva's Stevia Reb M delivers robust, sugar-like taste.
-  Updated: 2026-12-16T16:29:17Z
+  Updated: 2026-12-20T12:12:42Z
   Total Products: 3
 - [Stevia Reb M for Manufacturers](https://purivanutrition.com/collections/stevia-reb-m-for-manufacturers): Manufacturers now have a , clean-label sweetening platform for beverages, baked goods, and functional brands.
-  Updated: 2026-12-18T23:21:43Z
+  Updated: 2026-12-25T12:15:06Z
   Total Products: 6
 - [Stevia Reb M for Artisans](https://purivanutrition.com/collections/stevia-reb-m-for-artisans): More chefs, baristas, and mixologists turn to Puriva’s Stevia Reb M for a clean sweetness that elevates flavors without compromise.
-  Updated: 2026-12-18T04:21:22Z
+  Updated: 2026-12-23T12:19:28Z
   Total Products: 4
 - [Featured](https://purivanutrition.com/collections/featured)
-  Updated: 2026-12-18T04:21:22Z
+  Updated: 2026-12-25T12:15:06Z
   Total Products: 4
 - [Stevia Reb M | $15 off 1st order + Free U.S. Shipping](https://purivanutrition.com/collections/stevia-reb-m-15-off): From morning coffee to kitchen recipes, Puriva's Stevia Reb M delivers robust, sugar-like taste.
-  Updated: 2026-12-16T16:29:17Z
+  Updated: 2026-12-20T12:12:42Z
+  Total Products: 3
+- [Single jars](https://purivanutrition.com/collections/single-jars)
+  Updated: 2026-12-23T22:29:35Z
+  Total Products: 2
+- [Multipacks](https://purivanutrition.com/collections/multipacks)
+  Updated: 2026-12-24T00:08:30Z
+  Total Products: 2
+- [Larger sizes](https://purivanutrition.com/collections/larger-sizes)
+  Updated: 2026-12-23T22:31:22Z
+  Total Products: 2
+- [Bulk](https://purivanutrition.com/collections/bulk)
+  Updated: 2026-12-25T12:15:06Z
   Total Products: 3
 
 ## Store Pages
