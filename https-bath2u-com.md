@@ -6,12 +6,12 @@
 - Timezone: Asia/Kuala_Lumpur
 - Created At: 2022-10-06T05:47:12Z
 - Contact Email: sales@bath2u.com
-- Updated At: 2026-12-19T01:00:16.732Z
+- Updated At: 2026-12-27T00:59:41.328Z
 
 ## Products
 
 - [2-way Wall Bib Tap Brass Chrome - Prophex](https://bath2u.com/products/2-way-wall-bib-tap-brass-chrome-prophex)
-  Updated: 2026-10-29T18:50:23Z
+  Updated: 2026-12-23T04:07:44Z
   Vendor: Bath2u
   Product Type: Bib Tap
   Availability: Available
@@ -35,7 +35,7 @@
     Availability: Available
     Price: RM 50.00 MYR
 - [DOCASA A6000 Ceramic PTRAP STRAP 200MM 250MM 300MM Smart Toilet Bowl Set Auto Sensor Dual Flush Tankless Water Closet](https://bath2u.com/products/docasa-smart-intelligent-one-piece-water-closet): Specification : Dimension: L 490mm x W 385mm x H 675mm Material Ceramic Bowl size: L 490mm x W 385mm x H 675mm Smart Intelligent One Piece Water Closet Flush Type: Syphonic Jet Flushing System: Remote x2 /Knob x 2 /Sensor Kick x 1 Water Resistant: ipx4(Repels Splasing Water) Water Cistern: Built-in(4.5L) Power Supply: AC/Backup Battery Seat Cover: Dual Spray/Thermal/ Air Dryer Inlet: Flexi Hose 3/4 (600mm Length) Water Pressure: Min.0.25/Max. 0.75 (Mpa) c/w Grease Connector, LED High-Definition Digital Screen, Atmosphere light Foam Bubble when Flushing For Better Flushing and Prevent Smell at Bathroom Warranty: 1 Year Fitting / 5 Year ceramic ware Function : Seat Cover: LED Display - Auto Flip Seat Heating: 4 Level(Off/34C/45C/55C) Air Drying: 4 Level(Off/34C/45C/55C) Foam: Liquid Replacement Bidet Function : Hip Clean/ Female Washing/ Temperature: Off/34C/37C/40C Move Washing(Massage Function)/ Nozzle Cleaning(Adjustable) UV Sterilisation/ Infrared Irradiation
-  Updated: 2026-10-27T04:11:52Z
+  Updated: 2026-12-23T23:46:32Z
   Vendor: DOCASA
   Product Type: Smart Toilet WC
   Availability: Available
@@ -53,28 +53,28 @@
     Availability: Available
     Price: RM 3,200.00 MYR
 - [DOCASA B436 360mm Wall Hung Wash Basin come with single pre-punched tap hole, overflow & cap](https://bath2u.com/products/docasa-wall-hung-wash-basin-come-with-single-pre-punched-tap-hole-overflow-cap): Features Compact wall hung basin ideal for small spaces Premium ceramic construction with glossy white finish Single pre-punched tap hole for easy faucet installation Modern minimalist design suitable for bathrooms, dining areas, and outdoor wash areas Space-saving wall mounted installation Durable, stain-resistant, and easy-to-clean surface Perfect for residential and commercial use Compact size ideal for powder rooms and hand washing stations Specifications Brand: DOCASA Model: B436 Type: Wall Hung Basin Material: Ceramic Colour: White Finish: Glossy Tap Hole: Yes Overflow: Yes Installation: Wall Hung Basin Size: 360 (L) × 435 (W) × 155 (H) mm Warranty: 6 Months Package Content 1 × Wall Hung Basin 1 × Fixing Kit
-  Updated: 2026-10-27T04:11:52Z
+  Updated: 2026-12-23T12:00:51Z
   Vendor: DOCASA
   Product Type: Wall Hung Basin
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0555/1859/3108/files/Screenshot2026-06-25132611.png?v=1782365272
   Price: RM 88.00 MYR
 - [DOCASA FSB100 850mm Floor Standing Ceramic Wash Basin | Premium White Bathroom Sink with Tap Hole, Overflow & Cap](https://bath2u.com/products/docasa-floor-standing-wash-basin-come-with-single-pre-punched-tap-hole-overflow-cap): Features Elegant floor standing wash basin with a seamless modern design Premium ceramic construction with smooth glossy white finish Single pre-punched tap hole for easy faucet installation Built-in overflow with overflow cap for enhanced safety One-piece floor standing design conceals plumbing for a clean appearance Durable, stain-resistant, and easy-to-clean ceramic surface Spacious basin suitable for daily use Ideal for residential and commercial bathrooms Specifications Brand: DOCASA Model: FSB100 Type: Floor Standing Wash Basin Material: Ceramic Colour: White Finish: Glossy Installation: Floor Standing Tap Hole: Single Pre-punched Overflow: Yes (c/w Overflow Cap) Basin Size: 495 (L) × 495 (W) × 850 (H) mm Warranty: 6 Months Package Content 1 × Floor Standing Wash Basin 1 × Overflow Cap 1 × Fixing Kit
-  Updated: 2026-10-27T04:11:52Z
+  Updated: 2026-12-23T04:08:08Z
   Vendor: DOCASA
   Product Type: Freestanding Basin
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0555/1859/3108/files/Screenshot2026-06-25145508.png?v=1782374385
   Price: RM 1,600.00 MYR
 - [DOCASA FSB200 855mm Floor Standing Ceramic Wash Basin | Premium White Bathroom Sink with Tap Hole, Overflow & Cap](https://bath2u.com/products/docasa-floor-standing-wash-basin-come-with-single-pre-punched-tap-hole-overflow-cap-1): Features Elegant floor standing wash basin with a seamless modern design Premium ceramic construction with smooth glossy white finish Single pre-punched tap hole for easy faucet installation Built-in overflow with overflow cap for enhanced safety One-piece floor standing design conceals plumbing for a clean appearance Durable, stain-resistant, and easy-to-clean ceramic surface Spacious basin suitable for daily use Ideal for residential and commercial bathrooms Specifications Brand: DOCASA Model: FSB200 Type: Floor Standing Wash Basin Material: Ceramic Colour: White Finish: Glossy Installation: Floor Standing Tap Hole: Single Pre-punched Overflow: Yes (c/w Overflow Cap) Basin Size: 505 (L) × 450 (W) × 855 (H) mm Warranty: 6 Months Package Content 1 × Floor Standing Wash Basin 1 × Overflow Cap 1 × Fixing Kit
-  Updated: 2026-10-27T04:11:52Z
+  Updated: 2026-12-23T04:08:08Z
   Vendor: DOCASA
   Product Type: Freestanding Basin
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0555/1859/3108/files/Screenshot2026-06-25153613.png?v=1782375340
   Price: RM 1,600.00 MYR
 - [DOCASA A180 298mm Children One Piece Washdown Water Closet come with Dual Flush (3/6L)](https://bath2u.com/products/docasa-children-one-piece-washdown-water-closet-come-with-dual-flush-3-6l): Material: Ceramic Colour: White Finish: Glossy Dimension: 515 (L) x 298 (W) x 530 (H) mmS-Trap: 185mmP-Trap: 100mm Optional : - Soft Close Seat & Cover
-  Updated: 2026-10-27T04:11:52Z
+  Updated: 2026-12-23T04:08:07Z
   Vendor: DOCASA
   Product Type: Children WC
   Availability: Available
@@ -95,7 +95,7 @@
   Image: https://cdn.shopify.com/s/files/1/0555/1859/3108/files/Screenshot_2026-06-24_143536.png?v=1782292867
   Price: RM 216.00 MYR
 - [DOCASA SC-BS-D Round White Manual Bidet Seat and Cover](https://bath2u.com/products/docasa-round-white-manual-bidet-seat-and-cover): Material: Plastic Dimension: 365 (W) x 500 (L) x 85 (H) mm Colour: White
-  Updated: 2026-10-27T04:11:52Z
+  Updated: 2026-12-23T12:00:50Z
   Vendor: DOCASA
   Product Type: Bidet Seat & Cover
   Availability: Available
@@ -109,7 +109,7 @@
   Image: https://cdn.shopify.com/s/files/1/0555/1859/3108/files/Screenshot2026-06-25154430.png?v=1782375069
   Price: RM 336.00 MYR
 - [DOCASA SC-BS-O 365mm White Round Manual Bidet Seat and Cover](https://bath2u.com/products/docasa-white-round-manual-bidet-seat-and-cover-1): Material: Plastic Dimension: 365 (W) x 475 (L) x 95 (H) mm Colour: White
-  Updated: 2026-10-27T04:11:52Z
+  Updated: 2026-12-23T12:00:49Z
   Vendor: DOCASA
   Product Type: Bidet Seat & Cover
   Availability: Available
@@ -123,49 +123,49 @@
   Image: https://cdn.shopify.com/s/files/1/0555/1859/3108/files/Screenshot2026-06-25151051.png?v=1782374322
   Price: RM 304.00 MYR
 - [DOCASA 1090 410mm Ceramic White Round Counter Top Basin | Modern Wash Sink for Bathroom & Bilik Air](https://bath2u.com/products/docasa-white-round-counter-top-wash-basin): Features Modern countertop basin with a sleek and elegant design Premium ceramic construction with a smooth glossy white finish Spacious bowl for comfortable everyday use Above counter installation enhances contemporary bathroom aesthetics Durable, stain-resistant, and scratch-resistant ceramic surface Easy-to-clean non-porous finish for long-lasting hygiene Suitable for bathrooms, vanity counters, powder rooms, and commercial washrooms Ideal for residential and commercial applications Specifications Brand: DOCASA Model: 1090 Type: Counter Top Basin Material: Ceramic Colour: White Finish: Glossy Installation: Counter Top Tap Hole: No Overflow: No Basin Size: 410 (L) × 410 (W) × 145 (H) mm Package Content 1 × Counter Top Basin Warranty: 6 Months
-  Updated: 2026-10-27T04:11:52Z
+  Updated: 2026-12-23T23:46:27Z
   Vendor: DOCASA
   Product Type: Counter Top Basin
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0555/1859/3108/files/Screenshot2026-06-24134021.png?v=1782289236
   Price: RM 352.00 MYR
 - [DOCASA 215F 310mm White Round Counter Top Wash Basin](https://bath2u.com/products/docasa-white-round-counter-top-wash-basin-1): Material: Ceramic Size: 310 (W) x 310 (L) x 165 (H) mm Type: Counter Top Colour: White Finish: Glossy
-  Updated: 2026-10-27T04:11:52Z
+  Updated: 2026-12-23T23:46:28Z
   Vendor: DOCASA
   Product Type: Counter Top Basin
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0555/1859/3108/files/Screenshot_2026-06-24_142707.png?v=1782291719
   Price: RM 192.00 MYR
 - [DOCASA 218 415mm White Round Counter Top Wash White Basin come with overflow & cap](https://bath2u.com/products/docasa-white-round-counter-top-wash-basin-come-with-overflow-cap): Material: Ceramic Size: 415 (W) x 415 (L) x 165 (H) mm Type: Counter Top Colour: White Finish: Glossy
-  Updated: 2026-10-27T04:11:52Z
+  Updated: 2026-12-23T23:46:28Z
   Vendor: DOCASA
   Product Type: Counter Top Basin
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0555/1859/3108/files/Screenshot2026-06-25115936.png?v=1782363189
   Price: RM 192.00 MYR
 - [DOCASA 6050SR 602mm  White Semi Recessed Wash White Basin come with single pre-punched tap hole, overflow & cap](https://bath2u.com/products/docasa-white-semi-recessed-wash-basin-come-with-single-pre-punched-tap-hole-overflow-cap): Material: Ceramic Size: 602 (W) x 450 (L) x 160 (H) mm Type: Semi Recessed Colour: White Finish: Glossy Note: Tap is not included
-  Updated: 2026-10-27T04:11:53Z
+  Updated: 2026-12-23T12:00:49Z
   Vendor: DOCASA
   Product Type: Semi Recessed Basin
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0555/1859/3108/files/Screenshot2026-06-24145701.png?v=1782356256
   Price: RM 400.00 MYR
 - [DOCASA 5045SR 500mm White Semi Recessed Wash White Basin come with single pre-punched tap hole & overflow](https://bath2u.com/products/docasa-white-semi-recessed-wash-basin-come-with-single-pre-punched-tap-hole-overflow): Material: Ceramic Size: 500 (W) x 450 (L) x 157 (H) mm Type: Semi Recessed Colour: White Finish: Glossy Note: Tap is not included
-  Updated: 2026-10-27T04:11:53Z
+  Updated: 2026-12-23T12:00:51Z
   Vendor: DOCASA
   Product Type: Semi Recessed Basin
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0555/1859/3108/files/Screenshot2026-06-25121614.png?v=1782363885
   Price: RM 384.00 MYR
 - [DOCASA K382 755 White Counter Top Wash White Basin come with single pre-punched tap hole, overflow & cap](https://bath2u.com/products/docasa-white-counter-top-wash-basin-come-with-single-pre-punched-tap-hole-overflow-cap): Material: Ceramic Size: 755 (W) x 422 (L) x 145 (H) mm Type: Counter Top Colour: White Finish: Glossy Note: Tap is not included
-  Updated: 2026-10-27T04:11:53Z
+  Updated: 2026-12-23T04:08:06Z
   Vendor: DOCASA
   Product Type: Counter Top Basin
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0555/1859/3108/files/Screenshot2026-06-24144831.png?v=1782355465
   Price: RM 560.00 MYR
 - [DOCASA K427 710mm Counter Top Wash White Basin come with single pre-punched tap hole, overflow & cap](https://bath2u.com/products/counter-top-wash-basin-come-with-single-pre-punched-tap-hole-overflow-cap): Material: Ceramic Dimension: 710 (W) x 420 (L) x 140 (H) mm Type: Counter Top Colour: White Finish: Glossy Note: Tap is not included
-  Updated: 2026-10-27T04:11:53Z
+  Updated: 2026-12-23T04:08:06Z
   Vendor: DOCASA
   Product Type: Counter Top Basin
   Availability: Available
@@ -179,21 +179,21 @@
   Image: https://cdn.shopify.com/s/files/1/0555/1859/3108/files/Screenshot2026-06-26114832.png?v=1782448478
   Price: RM 1,160.00 MYR
 - [DOCASA B536 515mm Wall Hung Wash White Basin come with single pre-punched tap hole, overflow & cap](https://bath2u.com/products/docasa-wall-hung-wash-basin-come-with-single-pre-punched-tap-hole-overflow-cap-1): Material: Ceramic Size: 515 (W) x 360 (L) x 160 (H) mm Type: Wall Hung Colour: White Finish: Glossy Note: Tap is not include
-  Updated: 2026-10-27T04:11:53Z
+  Updated: 2026-12-23T23:46:30Z
   Vendor: DOCASA
   Product Type: Wall Hung Basin
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0555/1859/3108/files/Screenshot2026-06-25124203.png?v=1782364168
   Price: RM 96.00 MYR
 - [DOCASA BP201 840mm Pedestal Basin White single Pre-punched Tap Hole c/w Overflow](https://bath2u.com/products/docasa-840mm-pedestal-basin-single-pre-punched-tap-hole-c-w-overflow): DOCASA BP201 840mm Pedestal Basin White single Pre-punched Tap Hole c/w Overflow Features Premium ceramic construction Glossy white finish Floor-standing pedestal basin Single pre-punched tap hole Built-in overflow Durable and easy to clean Suitable for residential and commercial bathrooms Specifications Brand: DOCASA Model: BP201 Type: Pedestal Basin Material: Ceramic Colour: White Dimensions: 435 (L) × 545 (W) × 840 (H) mm Tap Hole: Single Pre-punched Overflow: Yes Package Contents 1 × Pedestal 1 × Overflow Basin 1 × Fixing Kit
-  Updated: 2026-10-27T04:11:53Z
+  Updated: 2026-12-23T12:00:51Z
   Vendor: DOCASA
   Product Type: Pedestal Basin
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0555/1859/3108/files/Screenshot2026-06-25114907.png?v=1782365070
   Price: RM 256.00 MYR
 - [DOCASA BP511 850mm Pedestal Basin White single Pre-punched Tap Hole c/w Overflow](https://bath2u.com/products/docasa-850mm-pedestal-basin-single-pre-punched-tap-hole-c-w-overflow): Features Premium ceramic construction Glossy white finish Floor-standing pedestal basin Single pre-punched tap hole Built-in overflow Durable and easy to clean Suitable for residential and commercial bathrooms Specifications Brand: DOCASA Model: BP511 Type: Pedestal Basin Material: Ceramic Colour: White Dimensions: 490 (L) × 435 (W) × 850 (H) mm Tap Hole: Single Pre-punched Overflow: Yes Package Contents 1 × Pedestal 1 × Overflow Basin 1 × Fixing Kit
-  Updated: 2026-10-27T04:11:53Z
+  Updated: 2026-12-23T12:00:54Z
   Vendor: DOCASA
   Product Type: Pedestal Basin
   Availability: Available
@@ -207,7 +207,7 @@
   Image: https://cdn.shopify.com/s/files/1/0555/1859/3108/files/Gemini_Generated_Image_feak0xfeak0xfeak.png?v=1782445560
   Price: RM 144.00 MYR
 - [DOCASA A411 350mm Kids Pedestal Basin White single Pre-punched Tap Hole c/w Overflow](https://bath2u.com/products/docasa-kids-pedestal-basin-single-pre-punched-tap-hole-c-w-overflow): Material: Ceramic Colour: WhiteWidth: 350mmLength: 425mmHeight: 510mmPackage Content:- 1x Pedestal- 1x Overflow Basin- 1x Fixing KitsNote: Tap is not included
-  Updated: 2026-10-27T04:11:53Z
+  Updated: 2026-12-23T12:00:54Z
   Vendor: DOCASA
   Product Type: Pedestal Basin
   Availability: Available
@@ -242,7 +242,7 @@
   Image: https://cdn.shopify.com/s/files/1/0555/1859/3108/files/Screenshot2026-06-26101431.png?v=1782445264
   Price: RM 22.40 MYR
 - [DOCASA 1046 450mm Flower Counter Top Wash White Basin | Modern Wash Sink for Bathroom & Bilik Ai](https://bath2u.com/products/docasa-flower-counter-top-wash-basin-come-with-single-pre-punched-tap-hole-cap): Features Modern countertop basin with a sleek and elegant design Premium ceramic construction with a smooth glossy white finish Spacious bowl for comfortable everyday use Above counter installation enhances contemporary bathroom aesthetics Durable, stain-resistant, and scratch-resistant ceramic surface Easy-to-clean non-porous finish for long-lasting hygiene Suitable for bathrooms, vanity counters, powder rooms, and commercial washrooms Ideal for residential and commercial applications Specifications Brand: DOCASA Model: 1046 Type: Counter Top Basin Material: Ceramic Colour: White Finish: Glossy Installation: Counter Top Tap Hole: No Overflow: No Basin Size: 450 (L) × 450 (W) × 180 (H) mm Package Content 1 × Counter Top Basin Warranty: 6 Months
-  Updated: 2026-10-27T04:11:53Z
+  Updated: 2026-12-23T23:46:29Z
   Vendor: DOCASA
   Product Type: Counter Top Basin
   Availability: Available
@@ -274,17 +274,17 @@
 ## Collections
 
 - [Home page](https://bath2u.com/collections/frontpage)
-  Updated: 2026-12-08T04:04:33Z
+  Updated: 2026-12-25T12:08:16Z
   Total Products: 366
 - [Featured Products](https://bath2u.com/collections/featured-products)
-  Updated: 2026-11-26T08:39:37Z
+  Updated: 2026-12-25T12:08:16Z
   Total Products: 356
 - [Toilet Seat](https://bath2u.com/collections/toilet-seat): Upgrade your bathroom with our toilet seat covers collections, designed for comfort, hygiene, and everyday use. Our products are made with durable materials for long-lasting performance and easy cleaning. We offer toilet seat covers from trusted brands like Sorento, Docasa, Saniware and Johnson Suisse suitable for most standard toilet bowls. Find the right fit for your bathroom and enjoy a cleaner, more comfortable experience.
   Updated: 2026-11-06T04:26:30Z
   Total Products: 12
 - [Wall Hung Basin](https://bath2u.com/collections/wall-hung-basin): Sleek & Minimalist Wall-Hung Basins Maximize your bathroom’s physical floor space and achieve a clean, floating aesthetic with our premium collection of wall-hung basins. Mounted directly to the wall framework without the need for a countertop or vanity cabinet, wall-mounted sinks are the ultimate design choice for compact powder rooms, minimalist en-suites, or commercial restrooms where easy floor maintenance is an absolute priority. Wall-Hung Basin Buying Guide: Installation Essentials Because a wall-hung basin lacks support underneath, planning your structural anchoring and pipe routing accurately ensures a lifetime of safe, dependable use: Wall Structure & Load Bearing: Wall-mounted ceramic sinks can be heavy, especially when completely filled with water. They must be securely anchored into a solid concrete/brick wall or a reinforced internal wall stud framework. Avoid mounting heavy basins directly to hollow plasterboard or unsupported drywall panels. Exposed Plumbing Aesthetics: Since the underside of a wall-hung sink is fully visible, your choice of waste pipe matters. Upgrade your setup from a standard flexible plastic hose to a beautiful solid brass or matte black Bottle Trap to transform necessary plumbing drainage into a sleek, intentional design feature. Optional Full or Semi-Pedestals: If you prefer to completely hide your hot/cold inlet valves and waste plumbing traps altogether, consider pairing your sink with a matching ceramic semi-pedestal (shroud) or full floor-standing pedestal for a completely flushed, seamless look. Authorized Premium Brands with Ready Stock Structural mounting integrity and durable vitrified glaze formulas are essential for wall-hung fixtures. We carry ready stock and provide authorized distribution in Malaysia for these top-tier plumbing brands: Sorento & Docasa: Renowned for commercial-grade structural engineering, delivering robust wall-hung models with precision-molded anchor points and thick, scratch-resistant vitrified glazes built for heavy daily use. Alfred Victoria & Asher: Highly acclaimed for contemporary design flair, offering ultra-sleek, thin-walled compact sinks and geometric mini-basins engineered beautifully for modern powder rooms. Itto & Felice: Outstanding choices providing practical everyday utility, featuring built-in soap decks, integrated tap holes, and deep-bowl anti-splash curves that fit budget-friendly and high-end layouts alike. Unsure if your bathroom wall can safely support a wall-hung layout? Let our technical team take a look. Contact our BATH2U experts via WhatsApp today for a free structural assessment, hardware compatibility checks, or an installation service quote!
-  Updated: 2026-12-16T08:11:41Z
-  Total Products: 54
+  Updated: 2026-12-22T14:31:53Z
+  Total Products: 57
 - [Freestanding Basin](https://bath2u.com/collections/freestanding-basin): Freestanding sinks, also referred to as pedestal sinks, has been increasing. These unique sinks stand out in any bathroom. These sinks are comprised of two pieces, the leg, or pedestal, and the sink basin. They are connected to the wall behind the basin. Unlike standard vanity sinks, the drain and supply pipes must enter the sink from the wall instead of the floor.
   Updated: 2026-11-25T06:18:22Z
   Total Products: 9
@@ -313,8 +313,8 @@
   Updated: 2026-12-01T12:15:11Z
   Total Products: 55
 - [Basin Cabinet](https://bath2u.com/collections/bathroom-cabinet): Premium Basin Cabinets & Vanity Units Elevate your bathroom’s functionality and aesthetics with our curated collection of premium basin cabinets. Serving as the perfect anchor for modern bathrooms, a well-designed vanity unit seamlessly combines essential washing functionality with smart, concealed storage to keep your space clutter-free and pristine. Discover the Perfect Type for Your Space Whether you are designing a compact powder room or a spacious master ensuite, we offer precision-engineered configurations to match your layout: Wall-Hung / Floating Cabinets: Ideal for creating a sleek, minimalist look. By lifting the cabinet off the floor, these units maximize visible floor space, making your bathroom feel larger and significantly easier to clean. Floor-Standing Cabinets: The classic choice for maximum storage capacity. These robust units sit directly on the floor, providing deep drawers or cupboards to comfortably house all your family essentials, plumbing connections, and heavier items. Compact Vanities: Specifically engineered for tight spaces, narrow corridors, or powder rooms, offering a space-saving footprint without sacrificing style or utility. Quick Buying Guide: What to Consider To ensure technical accuracy and long-term satisfaction, keep these essential factors in mind before making your selection: Material & Moisture Resistance: Bathrooms are high-humidity environments. Opt for high-quality, water-resistant materials such as solid aluminum, premium PVC, or moisture-treated MDF to prevent warping, swelling, and water damage over time. Size & Plumbing Layout: Always accurately measure your available wall width and projection depth. Ensure the internal cabinet configuration aligns seamlessly with your existing bottle trap, waste pipe, and hot/cold water inlets. Storage Configuration: Choose between soft-closing drawers (perfect for quick access to smaller toiletries) or traditional cabinet doors (better for stacking taller cleaning bottles and spare towels). Authorized Premium Brands Quality and material durability are paramount when it comes to wet-area furniture. As a trusted supplier in Malaysia, we are proud to offer ready stock and authorized distributions from the industry's leading brands: Sorento | Docasa | Mocha | Itto | Alfred Victoria All our cabinets feature premium soft-close hinges, durable finishes, and contemporary designs crafted to complement modern brassware and ceramic basins perfectly. Need assistance with dimensions or custom setups? Reach out to our BATH2U experts today via WhatsApp to verify compatibility, check stock availability, or receive a personalized installation quote!
-  Updated: 2026-11-27T04:56:31Z
-  Total Products: 48
+  Updated: 2026-12-26T15:06:57Z
+  Total Products: 52
 - [Basin Waste](https://bath2u.com/collections/basin-waste): A basin waste is a channel designed to enable water in your basin to run off safely, regardless of the sinks design. The basin waste will also allow you to block the pipes of your sink, allowing it to fill up with water.
   Updated: 2026-11-06T04:26:13Z
   Total Products: 24
@@ -322,7 +322,7 @@
   Updated: 2026-11-26T12:27:38Z
   Total Products: 75
 - [Exposed Rain Shower Set](https://bath2u.com/collections/exposed-shower): Upgrade your bathroom with an exposed rain shower set engineered to deliver a consistent, full-coverage shower experience with versatile daily operation. This complete wall-mounted shower system features an overhead rain shower head and a multi-function handheld sprayer connected via a flexible, tangle-free shower hose. Designed for straightforward surface-mounted installation without embedding pipework into the wall, it connects directly to standard hot and cold water supply lines, making it an ideal choice for bathroom renovations, modernizations, and new property setups across Malaysia. Featuring smooth divert controls to switch effortlessly between overhead rainfall and hand spray modes, this practical shower fixture combines solid mechanical reliability, easy cleaning maintenance, and comfortable water flow for everyday residential and commercial use.
-  Updated: 2026-11-26T06:28:47Z
+  Updated: 2026-12-25T12:08:16Z
   Total Products: 24
 - [Bidet Spray](https://bath2u.com/collections/bidet-spray): A bidet spray, also known as a bidet shower or bidet hose, is a device that is used to clean the perianal area after using the toilet. It typically consists of a hose or nozzle that is connected to a water supply, and a lever or button that controls the flow of water. The water is used to clean the anus and surrounding area, reducing the need for toilet paper. Bidet sprays are commonly found in countries where the bidet culture is popular. It can also be retrofitted to existing toilets or integrated into new toilet designs. They can come in a variety of styles and finishes, from modern to traditional and can be made of different materials such as brass, chrome, nickel and more.
   Updated: 2026-11-26T08:39:34Z
@@ -334,7 +334,7 @@
   Updated: 2026-11-26T08:39:33Z
   Total Products: 15
 - [Hand Shower](https://bath2u.com/collections/hand-shower): A typical hand shower is a flexible hose that attaches to a portable shower head. It means you can actually take the shower head off where it sits, hold it in your hand, and move the spray around wherever you need it to go.
-  Updated: 2026-11-26T06:28:47Z
+  Updated: 2026-12-19T04:30:42Z
   Total Products: 15
 - [Tall Tap](https://bath2u.com/collections/tall-tap): Tall taps are frequently referred to as high-rise taps while you are shopping for home design supplies at home design stores or online. In a modern bathroom, the most common argument for selecting tall faucets is the installation of a vessel sink.
   Updated: 2026-11-26T08:39:32Z
@@ -385,7 +385,7 @@
   Updated: 2026-11-06T04:26:12Z
   Total Products: 11
 - [Shower](https://bath2u.com/collections/shower): A shower is a plumbing fixture that is designed to spray water over a person's body, typically used for personal hygiene. Showers can be installed in a bathroom or shower stall and typically consist of a showerhead attached to a water supply, a drain, and a curtain or door to contain the water. The showerhead can be fixed or handheld, and may have various settings such as spray patterns and water pressure. Some showers also have built-in features such as body jets and steam generators for added comfort. Showers are available in a wide range of styles, from basic and functional to luxurious and high-tech, and can be made from various materials like chrome, stainless steel, brushed nickel, and more.
-  Updated: 2026-12-10T12:12:24Z
+  Updated: 2026-12-25T12:08:16Z
   Total Products: 122
 - [Tap](https://bath2u.com/collections/tap): A tap, also known as a faucet, is a plumbing device that controls the flow of water in a sink, bathtub, or shower. Taps typically consist of a handle or lever that controls the flow of water, and a spout that directs the water into the sink or bathtub. Taps can come in a variety of styles, from traditional to modern, and can be made of different materials such as brass, chrome, nickel, and stainless steel. Some taps have a single handle or lever that controls both the flow and temperature of the water, while others have separate controls for hot and cold water. Taps can also have different features such as self-closing, sensor-activated, 2-way, bidet spray and more
   Updated: 2026-11-26T08:39:32Z
@@ -521,20 +521,20 @@ Meta description: Shop LED mirrors in Malaysia for homes, apartments, hotels and
   Updated: 2026-11-06T04:26:19Z
   Total Products: 0
 - [Wall Hung Basin Cabinet](https://bath2u.com/collections/wall-hung-basin-cabinet): Sleek & Space-Saving Wall-Hung Basin Cabinets Transform your bathroom into a minimalist sanctuary with our range of floating / wall-hung basin cabinets. By lifting the vanity layout off the floor, these contemporary units maximize your visible floor area, make under-cabinet cleaning effortless, and provide highly customizable installation heights tailored specifically to your family's comfort. Wall-Hung Buying Guide: Critical Technical Factors Installing a floating vanity requires a bit more structural planning than a standard floor-standing model. Keep these important considerations in mind before completing your selection: Wall Strength & Reinforcement: Because floating cabinets carry the combined weight of the cabinet, the solid ceramic/glass basin, full water volume, and downward pressure from users, they must be securely anchored. Ensure your bathroom features a solid brick/concrete wall or a heavily reinforced timber/metal stud structure behind the tiles. Concealed Plumbing Layout: For the ultimate floating appearance, bottle traps and waste drainage configurations should ideally pass directly through the back wall rather than down into the floor. Double-check your plumbing rough-in dimensions before finalizing your model choice. Cabinet Material Integrity: Since the underside of a floating cabinet is fully exposed to rising steam and splashing water from nearby floor drains, prioritizing high-grade moisture resistance is non-negotiable. Look for premium multi-layer aluminum or specialized waterproof PVC frameworks. Authorized Premium Brands When choosing a wall-mounted fixture, structural durability and hinge integrity are vital. We are proud to distribute ready stock of wall-hung vanities from Malaysia's most trusted bathroom furniture manufacturers: Alfred Victoria: Acclaimed for providing highly design-forward, complete luxury sets that often arrive fully integrated with matching counter-top basins and custom-selected designer mixers. Sorento: Renowned for engineered precision, offering heavy-duty structural mountings alongside premium soft-close drawer tracking systems that handle daily wear with ease. Docasa: Outstanding options featuring contemporary matte, metallic, and modern wood-grain finishes constructed from robust, water-proof aluminum builds designed for longevity. Duvena: Highly practical and space-efficient configurations featuring durable glass-top options or integrated ceramic basins optimized for narrow bathroom floorplans. Unsure if your bathroom wall can safely support a floating vanity setup? Let our technical team help! Contact our BATH2U specialists via WhatsApp today. We can review
-  Updated: 2026-11-27T04:56:31Z
-  Total Products: 34
+  Updated: 2026-12-26T13:28:27Z
+  Total Products: 48
 - [Vanity Basin](https://bath2u.com/collections/vanity-basin): A vanity basin, also known as a bathroom sink or lavatory, is a type of plumbing fixture that is installed in a bathroom or powder room for washing hands, face, and other small items. It is usually made of materials such as ceramic, porcelain, stainless steel, or glass, and can come in a variety of shapes, sizes, and styles to suit different design preferences and needs. The basin is typically mounted on a vanity or countertop, which may also include storage cabinets or drawers for holding toiletries and other bathroom essentials. Some vanity basins may also have an integrated faucet, while others require a separate faucet installation. Vanity basins can be found in both residential and commercial settings, and are an essential part of any functional bathroom or restroom.
-  Updated: 2026-11-06T04:26:31Z
-  Total Products: 0
+  Updated: 2026-12-22T14:31:53Z
+  Total Products: 1
 - [DELUXE WATER SOLUTIONS](https://bath2u.com/collections/brand-deluxe): Deluxe Water Tank Reliable & Hygienic Water Storage Solutions in Malaysia Deluxe Water Tank is one of Malaysia’s most trusted names in premium water storage solutions, bringing decades of manufacturing expertise to both residential and industrial markets. Known for their uncompromised quality and durability, Deluxe offers a comprehensive range of water storage solutions, from heavy-duty Polyethylene (PE) poly tanks to premium SUS 304 and 316 Stainless Steel water tanks. Engineered specifically to withstand Malaysia’s tropical weather, Deluxe tanks are UV-stabilized, leak-proof, and designed to prevent algae and bacterial growth. Fully  by SPAN and IKRAM, Deluxe Water Tanks guarantee safe, clean, and non-toxic water storage for drinking, rainwater harvesting, and emergency backups. Why Choose Deluxe Water Tank? Premium Materials Choose from food-grade, BPA-free Polyethylene or rust-resistant Stainless Steel for long-lasting, hygienic water storage. Weather & UV Resistant Built tough to endure direct sunlight and harsh weather without cracking, fading, or degrading over time. Versatile Sizing Available in a wide variety of capacities and shapes (including space-saving slim & tall designs) to fit any home, roof, or commercial facility.  Safety Rigorously tested and  by Malaysian regulatory bodies (SPAN & IKRAM) for total peace of mind. As an authorised distributor, we have ready stock available in Malaysia—reach out to our BATH2U experts today to discuss your requirements and receive a customized quote!
   Updated: 2026-11-06T04:26:17Z
   Total Products: 11
 - [Alfred Victoria](https://bath2u.com/collections/brand-alfred-victoria): /* Container to keep everything neat and centered */ .brand-container { max-width: 1000px; margin: 0 auto; font-family: Arial, sans-serif; color: #333; line-height: 1.6; padding: 20px; } /* Typography styling */ .brand-title { font-size: 28px; font-style: italic; margin-bottom: 10px; } .brand-subtitle { font-weight: bold; font-size: 16px; margin-bottom: 40px; } /* Flexbox layout for the logo and description */ .brand-content-row { display: flex; align-items: center; /* Aligns items vertically in the middle */ /*gap: 40px; Space between logo and text */ /*margin-bottom: 10px; */ } .brand-logo { flex: 0 0 35%; /* Logo takes up 35% of the width */ text-align: center; } .brand-logo img { max-width: 100%; height: auto; } .brand-description { flex: 1; /*Text takes up the remaining space */ } /* Features list styling */ .brand-features h3 { font-size: 18px; margin-bottom: 15px; } .brand-features ul { margin-bottom: 20px; padding-left: 20px; } .brand-features li { margin-bottom: 10px; } .brand-cta { margin-top: 10px; } /* Mobile Responsiveness */ @media (max-width: 768px) { .brand-content-row { flex-direction: column; /* Stacks logo on top of text on mobile */ text-align: left; } .brand-logo { flex: 1; width: 80%; /* Shrinks logo slightly on mobile */ margin: 0 auto 20px auto; } } Alfred Victoria: Premium UK Bathroom & Kitchen Fittings in Malaysia Alfred Victoria is a renowned UK-based manufacturer bringing over two decades of expertise in premium sanitary fittings to the Malaysian market. Established in 1998, the brand specializes in the design and production of top-tier brassware for basins, showers, and baths, alongside innovative, modern kitchen solutions. Now operating locally as Alfred Victoria Asia with a headquarters in Sungai Buloh, Selangor, the brand bridges British design heritage with dedicated local support for Malaysian homeowners, interior designers, and commercial developers. Why Choose Alfred Victoria? Premium Brassware: High-quality, durable materials designed to withstand daily use while maintaining a luxurious finish. Innovative Design: Ground-breaking aesthetics and cutting-edge technology tailored for modern bathroom and kitchen spaces. Local Accessibility: Direct access to European-grade sanitary ware right here in Malaysia, ensuring reliable supply and localized customer service. As an authorised distributor, we have ready stock available in Malaysia—reach out to our BATH2U experts today to discuss your requirements and receive a customized quote!
-  Updated: 2026-11-06T04:26:12Z
+  Updated: 2026-12-25T12:08:16Z
   Total Products: 30
 - [Brand](https://bath2u.com/collections/brand): asdasdasdas
-  Updated: 2026-12-10T12:12:24Z
-  Total Products: 445
+  Updated: 2026-12-19T08:03:29Z
+  Total Products: 446
 - [Arte Deluxe](https://bath2u.com/collections/brand-arte-deluxe): Arte Deluxe: Exquisite Kitchen & Bathroom Essentials for Modern Malaysian Homes Arte Deluxe is a premier destination for high-quality, contemporary kitchen accessories and bathroom fixtures. Designed to elevate the functionality and aesthetic of any home, Arte Deluxe offers an exquisite selection of sanitary ware, ranging from premium nano-coated stainless steel kitchen sinks to elegant farmhouse-style ceramic basins. Known for combining practical durability with modern design trends, Arte Deluxe products are meticulously crafted to meet the diverse needs of both residential and commercial spaces. Whether you are aiming for a sleek, modern aesthetic or a warm, timeless look, Arte Deluxe provides reliable and stylish solutions that perfectly complement today’s interior styles. Why Choose Arte Deluxe? Contemporary Designs: Featuring modern favorites like multifunctional waterfall sinks, sleek undermount designs, and classic farmhouse basins. Premium Quality: Built using robust, high-grade materials designed for long-lasting durability, easy maintenance, and everyday wear resistance. Versatile Selection: A comprehensive range of kitchen and bathroom essentials that integrate seamlessly into any renovation or architectural project. Aesthetic Appeal: Products engineered to deliver an immediate visual upgrade, adding a touch of luxury and sophistication to your daily routines. As an authorised distributor, we have ready stock available in Malaysia—reach out to our BATH2U experts today to discuss your requirements and receive a customized quote!
   Updated: 2026-11-06T17:25:54Z
   Total Products: 14
@@ -557,8 +557,8 @@ Meta description: Shop LED mirrors in Malaysia for homes, apartments, hotels and
   Updated: 2026-11-06T04:26:24Z
   Total Products: 7
 - [ONIMI](https://bath2u.com/collections/brand-onimi): Onimi Premium Taps, Showers & Modern Bathroom Fittings in Malaysia Dedicated to elevating daily rituals through refined design, Onimi offers a distinguished collection of premium tapware, shower systems, and bathroom fittings to the Malaysian market. Blending sophisticated visual appeal with robust, heavy-duty engineering, Onimi provides the perfect finishing touches for creating a highly functional, modern sanctuary. Whether you are curating a cozy, warm minimalist bathroom or outfitting a sleek contemporary en-suite, Onimi’s meticulously crafted fixtures seamlessly integrate into your carefully planned layout. Their products are designed not just for aesthetic harmony, but for exacting technical accuracy, ensuring a flawless fit, finish, and water delivery experience in every installation. Why Choose Onimi? Warm Minimalist Aesthetics Characterized by clean silhouettes, elegant contours, and striking premium finishes that perfectly complement and elevate modern interior styling. Precision Installation Engineered for exact technical accuracy, their basin mixers are perfectly proportioned for seamless installation directly onto the basin's tap hole, ensuring a clean, uncluttered vanity setup. Exceptional Shower Performance Their modern rain shower columns and handheld sets are optimized to deliver a deeply relaxing, spa-like bathing experience with consistent, high-volume water coverage. Enduring Durability Expertly forged from high-grade, corrosion-resistant materials and equipped with reliable internal cartridges to guarantee a 100% drip-free lifespan in demanding wet environments. As an authorised distributor, we have ready stock available in Malaysia—reach out to our BATH2U experts today to discuss your requirements and receive a customized quote!
-  Updated: 2026-12-10T12:12:24Z
-  Total Products: 262
+  Updated: 2026-12-19T08:03:29Z
+  Total Products: 263
 - [OUTAI](https://bath2u.com/collections/brand-outai)
   Updated: 2026-11-06T04:26:25Z
   Total Products: 1
@@ -626,8 +626,8 @@ Meta description: Shop LED mirrors in Malaysia for homes, apartments, hotels and
   Updated: 2026-11-06T04:26:24Z
   Total Products: 0
 - [Sanitaryware](https://bath2u.com/collections/sanitaryware)
-  Updated: 2026-12-16T08:11:41Z
-  Total Products: 297
+  Updated: 2026-12-26T15:06:58Z
+  Total Products: 300
 - [Flush Button](https://bath2u.com/collections/flush-button): A flush button is the user interface on modern toilet cisterns that activates the flush fitting inside the tank. It replaces the traditional lever handle and is commonly used in water-saving, dual-flush toilet systems. Flush buttons are designed for smooth operation, better water control, and improved efficiency in everyday use, helping to reduce water consumption while maintaining strong flushing performance. This collection features trusted brands such as Docasa, Sorento, Johnson Suisse, and Saniware, offering durable and reliable flush button systems suitable for both residential and commercial bathrooms.
   Updated: 2026-11-06T04:26:18Z
   Total Products: 0
@@ -644,7 +644,7 @@ Meta description: Shop LED mirrors in Malaysia for homes, apartments, hotels and
   Updated: 2026-11-06T04:26:13Z
   Total Products: 48
 - [JOHNSON SUISSE](https://bath2u.com/collections/johnson-suisse): Johnson Suisse Premium Sanitary Ware & Modern Bathroom Solutions in Malaysia Operating in Malaysia since 1964, Johnson Suisse is a leading name in the sanitary ware industry, providing homes and commercial spaces with complete, premium bathroom solutions. Acquired by Spain's Roca Group in 2006, the brand combines cutting-edge global expertise with a deep understanding of local market needs. Whether you are outfitting a high-end commercial project or sourcing fixtures that perfectly complement a modern, contemporary, and warm minimalist interior design aesthetic, Johnson Suisse delivers unparalleled elegance and functionality. Their products are meticulously crafted from durable, scratch-resistant vitreous china and polished with high-quality glaze for a flawless finish. Why Choose Johnson Suisse? Lifetime Warranty Their premium vitreous china products carry a lifetime warranty against manufacturing defects, ensuring your bathroom retains its sparkling functionality for generations. Global Standards, Local Presence As a recognized market leader with local manufacturing in Malaysia, they offer rapid local supply while maintaining rigorous international quality benchmarks. Comprehensive Range From sleek water closets featuring seamless wrapover seat designs to exactingly proportioned basins, bathtubs, and accessories, they offer a complete solution for any bathroom layout. Durable & Scratch-Resistant Expertly crafted ceramics are polished with high-quality glaze, specifically designed to resist daily wear and tear while retaining a clean, hygienic surface. As an authorised distributor, we have ready stock available in Malaysia—reach out to our BATH2U experts today to discuss your requirements and receive a customized quote!
-  Updated: 2026-12-16T08:11:41Z
+  Updated: 2026-12-19T04:30:42Z
   Total Products: 231
 - [DOCASA](https://bath2u.com/collections/brand-docasa): Docasa Premium Sanitary Ware, Kitchen Appliances & Bathroom Fittings in Malaysia Elevate your home with Docasa Malaysia, your trusted brand for premium sanitary ware, kitchen appliances, and bathroom fittings. Combining contemporary design with reliable, everyday functionality, Docasa is dedicated to meeting the demanding styling and durability needs of the modern Malaysian household. Why Choose Docasa? Contemporary Aesthetics Perfectly suited for modern and warm minimalist interiors, offering sleek, clean-lined designs that effortlessly elevate the visual appeal of any kitchen or bathroom. Comprehensive Range From luxurious bathtubs and one-piece water closets featuring seamless designs to high-quality faucets and accessories, Docasa offers a complete styling solution. Durable Construction Expertly crafted from premium materials, including heavy-duty stainless steel for kitchen sinks and scratch-resistant ceramics, ensuring long-lasting performance. Precision Engineering Designed with exacting technical accuracy in mind, ensuring components seamlessly integrate into your designated vanity and basin measurements for a perfect fit. As an authorised distributor, we have ready stock available in Malaysia—reach out to our BATH2U experts today to discuss your requirements and receive a customized quote!
   Updated: 2026-12-17T12:09:39Z
@@ -713,7 +713,7 @@ Meta description: Shop LED mirrors in Malaysia for homes, apartments, hotels and
   Updated: 2026-12-16T08:11:41Z
   Total Products: 208
 - [Year End Sales](https://bath2u.com/collections/sales-2026): Up to 90% OFF selected Bathroom, Kitchen & Water SolutionsLimited-time offers • While stocks last • Terms & Condition Applied
-  Updated: 2026-12-16T07:30:16Z
+  Updated: 2026-12-25T12:08:16Z
   Total Products: 41
 - [Inset Basin](https://bath2u.com/collections/inset-basin): Inset Basin
   Updated: 2026-11-06T04:26:21Z
@@ -737,8 +737,8 @@ Meta description: Shop LED mirrors in Malaysia for homes, apartments, hotels and
   Updated: 2026-11-06T04:26:24Z
   Total Products: 0
 - [LED MIRROR CABINET](https://bath2u.com/collections/led-mirror-cabinet): Shop our range of LED mirror cabinets, combining bathroom storage, mirror functionality and modern lighting in one practical design. Ideal for homes, apartments, hotels, condominiums and commercial washrooms, LED mirror cabinets help create a clean, organised and contemporary bathroom space. Designed for everyday convenience, our bathroom mirror cabinets with LED lights provide useful storage for toiletries while adding bright, practical illumination around the mirror area. Browse our collection of LED mirror cabinets, bathroom mirror cabinets and illuminated bathroom cabinets in Malaysia in a variety of sizes and modern designs.
-  Updated: 2026-11-25T06:18:16Z
-  Total Products: 2
+  Updated: 2026-12-26T15:06:58Z
+  Total Products: 8
 - [Valve & Flexible Hose](https://bath2u.com/collections/valve-flexible-hose): Shop our range of valves and flexible hoses for reliable connection to bathroom fittings, taps, basins, toilets, bidets and other plumbing fixtures. Suitable for residential, commercial and renovation projects, these essential plumbing components help provide a secure and practical water connection. Our selection includes angle valves, stop valves, flexible connector hoses and bathroom fitting hoses in various sizes and connection types to suit different installation requirements. Browse our collection of bathroom valves, flexible hoses and plumbing connectors in Malaysia for dependable everyday installation and replacement needs.
   Updated: 2026-11-26T08:39:31Z
   Total Products: 8
@@ -776,8 +776,8 @@ Meta description: Shop LED mirrors in Malaysia for homes, apartments, hotels and
   Updated: 2026-11-06T04:26:32Z
   Total Products: 1
 - [FONTERA](https://bath2u.com/collections/fontera)
-  Updated: 2026-11-06T04:26:19Z
-  Total Products: 0
+  Updated: 2026-12-26T15:06:58Z
+  Total Products: 16
 - [Kitchen Hood and Hob](https://bath2u.com/collections/kitchen-hood-and-hob): Bringing complete culinary harmony and high-performance ventilation to the heart of the home, integrated kitchen hood and hob sets pair powerful extraction with precise cooking control in one cohesive package. Designed to streamline appliance selection, these matching bundles align high-airflow cooker hoods with high-efficiency gas burner or induction hob surfaces, ensuring thermal output and grease capture capacity are perfectly synchronized. Engineered to eliminate heavy cooking smoke, airborne grease, and intense heat, this combination keeps kitchen air fresh and cabinetry free from residue. Ideal for modern residential kitchens, luxury wet and dry kitchen layouts, and contemporary home renovations across Malaysia, these matching appliance packages deliver elevated aesthetic symmetry paired with effortless daily cooking performance.
   Updated: 2026-11-06T04:26:23Z
   Total Products: 12
@@ -869,7 +869,7 @@ Meta description: Shop LED mirrors in Malaysia for homes, apartments, hotels and
   Updated: 2026-11-11T02:07:11Z
   Total Products: 9
 - [BATH2U BLACK FRIDAY SALES](https://bath2u.com/collections/black-friday-sales): BATH2U BLACK FRIDAY IS HERE 🖤 Score up to 50% OFF on selected top brands, PLUS enjoy an EXTRA 10% OFF automatically at checkout! 🛒✨ Don't sleep on these deals—tap the link in bio to shop now before your favorites  out. T&Cs apply. Valid on selected brands only.
-  Updated: 2026-12-17T12:09:39Z
+  Updated: 2026-12-25T12:08:16Z
   Total Products: 966
 
 ## Blogs
