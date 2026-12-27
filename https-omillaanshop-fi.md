@@ -6,7 +6,7 @@
 - Timezone: Europe/Helsinki
 - Created At: 2024-04-30T05:49:45Z
 - Contact Email: myynti@omillaanshop.fi
-- Updated At: 2026-12-19T01:25:43.988Z
+- Updated At: 2026-12-27T00:17:43.098Z
 
 ## Products
 
@@ -386,7 +386,7 @@
     Availability: Available
     Price: 100,00 € EUR
 - [Kissat t-paita](https://omillaanshop.fi/products/kissat-t-paita): Design: kissakuvat Kia Tamminen, logo Vilho Koski The 100% cotton unisex classic tee will help you land a more structured look. It sits nicely, maintains sharp lines around the edges, and goes perfectly with layered streetwear outfits. Plus, it's extra trendy now! • 100% cotton• Sport Grey is 90% cotton, 10% polyester• Ash Grey is 99% cotton, 1% polyester• Heather colors are 50% cotton, 50% polyester• Fabric weight: 5.0–5.3 oz/yd² (170-180 g/m²) • Open-end yarn• Tubular fabric• Taped neck and shoulders• Double seam at sleeves and bottom hem• Blank product sourced from Honduras, Nicaragua, Haiti, Dominican Republic, Bangladesh, MexicoDisclaimers: • Due to the fabric properties, the White color variant may appear off-white rather than bright white.• Dark color speckles throughout the fabric are expected for the color Natural.This product is made especially for you as soon as you place an order, which is why it takes us a bit longer to deliver it to you. Making products on demand instead of in bulk helps reduce overproduction, so thank you for making thoughtful purchasing decisions!Age restrictions: For adultsEU Warranty: 2 yearsOther compliance information: Meets the flammability, lead, cadmium, phthalates and formaldehyde level requirements.In compliance with the General Product Safety Regulation (GPSR), Omillaan osuuskunta ensures that all consumer products offered are safe and meet EU standards. For any product safety related inquiries or concerns, please contact us at info@omillaan.fi or write to us Yliopistonkatu 58 B 3krsTampere 33100Finland. Size guide LENGTH (inches) WIDTH (inches) SLEEVE LENGTH (inches) S 28 18 15 ⅝ M 29 20 17 L 30 22 18 ½ XL 31 24 20 2XL 32 26 21 ½ 3XL 33 28 22 ¾ 4XL 34 30 24 ¼ 5XL 35 32 25 ¼ LENGTH (cm) WIDTH (cm) SLEEVE LENGTH (cm) S 71.1 45.7 39.7 M 73.7 50.8 43.2 L 76.2 55.9 47 XL 78.7 61 50.8 2XL 81.3 66 54.6 3XL 83.8 71.1 58 4XL 86.4 76.2 61.5 5XL 89 81.3 64.3
-  Updated: 2026-12-17T12:53:47Z
+  Updated: 2026-12-25T01:30:43Z
   Vendor: Omillaan osuuskunta
   Product Type: 
   Availability: Available
@@ -424,7 +424,7 @@
     Image: https://cdn.shopify.com/s/files/1/0847/7763/2091/files/unisex-classic-tee-sand-front-6aeaeb27974c0.jpg?v=1793780537
     Price: 40,00 € EUR
 - [Aivottomat pipo](https://omillaanshop.fi/products/aivottomat-pipo): A snug, form-fitting beanie. It's not only a great head-warming piece but a staple accessory in anyone's wardrobe. • 100% Turbo Acrylic • 12″ (30 cm) in length • Hypoallergenic • Unisex style • Hand washable • Blank product sourced from Vietnam, Bangladesh or the Republic of Korea This product is made especially for you as soon as you place an order, which is why it takes us a bit longer to deliver it to you. Making products on demand instead of in bulk helps reduce overproduction, so thank you for making thoughtful purchasing decisions! Age restrictions: For adults EU Warranty: 2 years Other compliance information: Meets the lead, cadmium, phthalates and bisphenols level requirements. In compliance with the General Product Safety Regulation (GPSR), Omillaan osuuskunta ensures that all consumer products offered are safe and meet EU standards. For any product safety related inquiries or concerns, please contact us at info@omillaan.fi or write to us Yliopistonkatu 58 B 3krs Tampere 33100 Finland .
-  Updated: 2026-12-18T10:15:47Z
+  Updated: 2026-12-24T01:58:19Z
   Vendor: Omillaan osuuskunta
   Product Type: 
   Availability: Available
@@ -586,7 +586,7 @@
     Image: https://cdn.shopify.com/s/files/1/0847/7763/2091/files/large-eco-tote-oyster-front-6af1aa8e6ce39.jpg?v=1794222747
     Price: 30,00 € EUR
 - [Kissat kestokassi (long)](https://omillaanshop.fi/products/kissat-kestokassi-long): Design: kissakuvat Kia Tamminen, logo Vilho Koski Say goodbye to plastic, and bag your goodies in this organic cotton tote bag. There’s more than enough room for groceries, books, and anything in between.• 100%  organic cotton 3/1 twill• Fabric weight: 8 oz/yd² (272 g/m²)• Dimensions: 16″ × 14 ½″ × 5″ (40.6 cm × 35.6 cm × 12.7 cm)• Weight limit: 30 lbs (13.6 kg)• 1″ (2.5 cm) wide dual straps, 24.5″ (62.2 cm) length• Open main compartment• Blank product sourced from IndiaThis product is made especially for you as soon as you place an order, which is why it takes us a bit longer to deliver it to you. Making products on demand instead of in bulk helps reduce overproduction, so thank you for making thoughtful purchasing decisions!Age restrictions: For adultsEU Warranty: 2 yearsOther compliance information: Meets the azo dyes and formaldehyde level requirements.In compliance with the General Product Safety Regulation (GPSR), Omillaan osuuskunta and SINDEN VENTURES LIMITED ensure that all consumer products offered are safe and meet EU standards. For any product safety related inquiries or concerns, please contact our EU representative at gpsr@sindenventures.com. You can also write to us at Yliopistonkatu 58 B 3krsTampere 33100Finland or Markou Evgenikou 11, Mesa Geitonia, 4002, Limassol, Cyprus.
-  Updated: 2026-12-17T12:53:49Z
+  Updated: 2026-12-25T01:30:44Z
   Vendor: Omillaan osuuskunta
   Product Type: 
   Availability: Available
@@ -600,7 +600,7 @@
     Image: https://cdn.shopify.com/s/files/1/0847/7763/2091/files/eco-tote-bag-oyster-front-6af1ab12b1ad3.jpg?v=1794222879
     Price: 30,00 € EUR
 - [Aivottomat T-paita](https://omillaanshop.fi/products/aivottomat-t-paita): The 100% cotton unisex classic tee will help you land a more structured look. It sits nicely, maintains sharp lines around the edges, and goes perfectly with layered streetwear outfits. Plus, it's extra trendy now! • 100% cotton • Sport Grey is 90% cotton, 10% polyester • Ash Grey is 99% cotton, 1% polyester • Heather colors are 50% cotton, 50% polyester • Fabric weight: 5.0–5.3 oz/yd² (170-180 g/m²) • Open-end yarn • Tubular fabric • Taped neck and shoulders • Double seam at sleeves and bottom hem • Blank product sourced from Honduras, Nicaragua, Haiti, Dominican Republic, Bangladesh, Mexico Disclaimers: • Due to the fabric properties, the White color variant may appear off-white rather than bright white. • Dark color speckles throughout the fabric are expected for the color Natural. This product is made especially for you as soon as you place an order, which is why it takes us a bit longer to deliver it to you. Making products on demand instead of in bulk helps reduce overproduction, so thank you for making thoughtful purchasing decisions! • Traceability: - Knitting—Honduras, the Dominican Republic - Dyeing—Honduras, the Dominican Republic - Manufacturing—Nicaragua, Honduras, Haiti, El Salvador, or the Dominican Republic • Contains 0% recycled polyester • Contains 0% dangerous substances Age restrictions: For adults EU Warranty: 2 years Other compliance information: Meets the flammability, lead, cadmium, phthalates and formaldehyde level requirements. In compliance with the General Product Safety Regulation (GPSR), Omillaan osuuskunta ensures that all consumer products offered are safe and meet EU standards. For any product safety related inquiries or concerns, please contact us at info@omillaan.fi or write to us Yliopistonkatu 58 B 3krs Tampere 33100 Finland .Size guide LENGTH (inches) WIDTH (inches) SLEEVE LENGTH (inches) S 28 18 15 ⅝ M 29 20 17 L 30 22 18 ½ XL 31 24 20 2XL 32 26 21 ½ 3XL 33 28 22 ¾ LENGTH (cm) WIDTH (cm) SLEEVE LENGTH (cm) S 71.1 45.7 39.7 M 73.7 50.8 43.2 L 76.2 55.9 47 XL 78.7 61 50.8 2XL 81.3 66 54.6 3XL 83.8 71.1 58
-  Updated: 2026-12-17T12:53:49Z
+  Updated: 2026-12-24T01:58:29Z
   Vendor: Omillaan osuuskunta
   Product Type: 
   Availability: Available
@@ -660,14 +660,14 @@
     Image: https://cdn.shopify.com/s/files/1/0847/7763/2091/files/unisex-classic-tee-black-front-6af4576d64dfd.jpg?v=1794398076
     Price: 40,00 € EUR
 - [(Point of ) Aivottomat pipo](https://omillaanshop.fi/products/aivottomat-pipo-point-of-): A snug, form-fitting beanie. It's not only a great head-warming piece but a staple accessory in anyone's wardrobe. • 100% Turbo Acrylic • 12″ (30 cm) in length • Hypoallergenic • Unisex style • Hand washable • Blank product sourced from Vietnam, Bangladesh or the Republic of Korea This product is made especially for you as soon as you place an order, which is why it takes us a bit longer to deliver it to you. Making products on demand instead of in bulk helps reduce overproduction, so thank you for making thoughtful purchasing decisions! Age restrictions: For adults EU Warranty: 2 years Other compliance information: Meets the lead, cadmium, phthalates and bisphenols level requirements. In compliance with the General Product Safety Regulation (GPSR), Omillaan osuuskunta ensures that all consumer products offered are safe and meet EU standards. For any product safety related inquiries or concerns, please contact us at info@omillaan.fi or write to us Yliopistonkatu 58 B 3krs Tampere 33100 Finland .
-  Updated: 2026-12-17T12:53:50Z
+  Updated: 2026-12-24T01:58:19Z
   Vendor: Omillaan osuuskunta
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0847/7763/2091/files/cuffed-beanie-black-front-6aeaeeba30222.jpg?v=1793781447
   Price: 35,00 € EUR
 - [(Point of ) Kissat t-paita](https://omillaanshop.fi/products/kissat-t-paita-point-of-): Design: kissakuvat Kia Tamminen, logo Vilho Koski The 100% cotton unisex classic tee will help you land a more structured look. It sits nicely, maintains sharp lines around the edges, and goes perfectly with layered streetwear outfits. Plus, it's extra trendy now! • 100% cotton• Sport Grey is 90% cotton, 10% polyester• Ash Grey is 99% cotton, 1% polyester• Heather colors are 50% cotton, 50% polyester• Fabric weight: 5.0–5.3 oz/yd² (170-180 g/m²) • Open-end yarn• Tubular fabric• Taped neck and shoulders• Double seam at sleeves and bottom hem• Blank product sourced from Honduras, Nicaragua, Haiti, Dominican Republic, Bangladesh, MexicoDisclaimers: • Due to the fabric properties, the White color variant may appear off-white rather than bright white.• Dark color speckles throughout the fabric are expected for the color Natural.This product is made especially for you as soon as you place an order, which is why it takes us a bit longer to deliver it to you. Making products on demand instead of in bulk helps reduce overproduction, so thank you for making thoughtful purchasing decisions!Age restrictions: For adultsEU Warranty: 2 yearsOther compliance information: Meets the flammability, lead, cadmium, phthalates and formaldehyde level requirements.In compliance with the General Product Safety Regulation (GPSR), Omillaan osuuskunta ensures that all consumer products offered are safe and meet EU standards. For any product safety related inquiries or concerns, please contact us at info@omillaan.fi or write to us Yliopistonkatu 58 B 3krsTampere 33100Finland. Size guide LENGTH (inches) WIDTH (inches) SLEEVE LENGTH (inches) S 28 18 15 ⅝ M 29 20 17 L 30 22 18 ½ XL 31 24 20 2XL 32 26 21 ½ 3XL 33 28 22 ¾ 4XL 34 30 24 ¼ 5XL 35 32 25 ¼ LENGTH (cm) WIDTH (cm) SLEEVE LENGTH (cm) S 71.1 45.7 39.7 M 73.7 50.8 43.2 L 76.2 55.9 47 XL 78.7 61 50.8 2XL 81.3 66 54.6 3XL 83.8 71.1 58 4XL 86.4 76.2 61.5 5XL 89 81.3 64.3
-  Updated: 2026-12-17T12:53:50Z
+  Updated: 2026-12-25T01:30:43Z
   Vendor: Omillaan osuuskunta
   Product Type: 
   Availability: Available
@@ -723,7 +723,7 @@
   Availability: Available
   Price: 15,00 € EUR
 - [Avaimenperä, Pinssit ja Heijastimet](https://omillaanshop.fi/products/avaimenpera-pinssit-ja-heijastimet)
-  Updated: 2026-12-17T12:53:52Z
+  Updated: 2026-12-21T09:47:22Z
   Vendor: Omillaan osuuskunta
   Product Type: 
   Availability: Available
@@ -743,13 +743,13 @@
   Updated: 2026-12-16T21:12:10Z
   Total Products: 5
 - [Taidetuotteet](https://omillaanshop.fi/collections/taidetuotteet)
-  Updated: 2026-12-16T21:12:11Z
+  Updated: 2026-12-21T12:24:07Z
   Total Products: 21
 - [Kirja](https://omillaanshop.fi/collections/kirja)
   Updated: 2026-12-16T21:12:11Z
   Total Products: 3
 - [Catalog](https://omillaanshop.fi/collections/all)
-  Updated: 2026-12-18T12:29:06Z
+  Updated: 2026-12-21T12:24:07Z
   Total Products: 55
 - [Omillaan osuuskunnan tuotteet](https://omillaanshop.fi/collections/omillaan-osuuskunnan-tuotteet)
   Updated: 2026-12-16T21:12:11Z
@@ -761,8 +761,8 @@
   Updated: 2026-12-16T21:12:11Z
   Total Products: 0
 - [Palvelut](https://omillaanshop.fi/collections/palvelut)
-  Updated: 2026-12-16T21:12:12Z
-  Total Products: 0
+  Updated: 2026-12-24T09:40:00Z
+  Total Products: 1
 - [Lahjakortit](https://omillaanshop.fi/collections/lahjakortit)
   Updated: 2026-12-16T21:12:12Z
   Total Products: 1
@@ -785,17 +785,12 @@
   Updated: 2026-12-16T21:12:13Z
   Total Products: 0
 
-## Blogs
-
-- [News](https://omillaanshop.fi/blogs/news)
-  - [Joululahjojen viimeiset tilauspäivät 2026](https://omillaanshop.fi/blogs/news/joululahjat-2026-tarkista-viimeiset-tilauspaivat): Joululahjojen viimeiset tilauspäivät 2026
-    Updated: 2026-11-12T15:46:40Z
-    Author: Riku Seppälä
-
 ## Store Pages
 
 - [Contact](https://omillaanshop.fi/pages/contact)
   Updated: 2024-04-30T05:49:46Z
+- [Tietosuojavalintasi](https://omillaanshop.fi/pages/data-sharing-opt-out): Kuten tietosuojakäytännössämme kuvataan, keräämme henkilötietoja vuorovaikutuksestasi kanssamme ja verkkosivustollamme, mukaan lukien evästeiden ja...
+  Updated: 2026-12-24T09:37:31Z
 - [Collabs ](https://omillaanshop.fi/pages/collab): 
   Updated: 2026-07-20T14:45:43Z
 - [Suunnittele omat tuotteesi](https://omillaanshop.fi/pages/customizer): Tällä sivulla voit suunnitella ja muokata omat tuotteesi. .
@@ -806,13 +801,13 @@
 ## Policies
 
 - [Privacy Policy](https://omillaanshop.fi/policies/privacy-policy)
-  Updated: 2026-12-15T16:29:18Z
+  Updated: 2026-12-22T07:57:37Z
 - [Shipping Policy](https://omillaanshop.fi/policies/shipping-policy)
-  Updated: 2026-11-04T10:12:23Z
+  Updated: 2026-12-22T07:58:38Z
 - [Refund Policy](https://omillaanshop.fi/policies/refund-policy)
-  Updated: 2026-11-04T10:13:02Z
+  Updated: 2026-12-22T07:58:37Z
 - [Terms of Service](https://omillaanshop.fi/policies/terms-of-service)
-  Updated: 2026-11-04T10:12:49Z
+  Updated: 2026-12-22T07:58:38Z
 - [Contact Information](https://omillaanshop.fi/policies/contact-information)
   Updated: 2026-11-04T10:12:36Z
 
