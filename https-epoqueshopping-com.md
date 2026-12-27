@@ -6,7 +6,7 @@
 - Timezone: Europe/Rome
 - Created At: 2024-08-09T09:48:39Z
 - Contact Email: gracesrl71@gmail.com
-- Updated At: 2026-12-19T01:43:44.774Z
+- Updated At: 2026-12-27T01:13:45.670Z
 
 ## Products
 
@@ -46,11 +46,11 @@
   Image: https://cdn.shopify.com/s/files/1/0864/7904/4939/files/d9a11ce7fe2d3851975129a80d00c3f6_71f9d9d6-2b47-4b63-83fb-092eb1a1677b.jpg?v=1795427892
   Price: 79,90 € EUR
 - [VBS8GL09 Tracolla VALENTINO Rosso 0000000023](https://epoqueshopping.com/products/vbs8gl09-tracolla-valentino-rosso-0000000023): Borsa a spalla Never in ecopellechiusura con pattalogo frontaledotata di tracolla in tessutodimensioni 27x20x11 cmLa borsa a spalla Never in ecopelle unisce stile e funzionalità con una chiusura a patta sicura e un logo frontale distintivo. Dotata di una pratica tracolla in tessuto, offre comfort e versatilità per l’uso quotidiano. Le dimensioni compatte di 27x20x11 cm la rendono ideale per portare con sé l’essenziale senza rinunciare all’eleganza.
-  Updated: 2026-12-02T09:09:25Z
+  Updated: 2026-12-23T11:14:47Z
   Vendor: VALENTINO
   Product Type: Tracolla
   Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0864/7904/4939/files/c49c2ccb2f7ed8f4ce1952d7ed06e2a1_13a677ce-b979-4242-bf8f-2f5da85994ab.jpg?v=1795427968
+  Image: https://cdn.shopify.com/s/files/1/0864/7904/4939/files/f768041f0c33b5f36fea938ec09a4875.jpg?v=1795427969
   Price: 89,90 € EUR
 - [BYVS05BX   Trolley Byblos Blu 0000000027](https://epoqueshopping.com/products/byvs05bx-trolley-byblos-blu-0000000027): Identità e materiali Il BYVS05BX Trolley Byblos Blu è un trolley grande in policarbonato, identificato dal modello BYVS05BX. Il colore indicato è blu. Dimensioni e caratteristiche Misure: 46 cm di larghezza, 77 cm di altezza e 29 cm di profondità. Maniglie superiore e laterale per la presa e il sollevamento. Ruote silenziose multidirezionali. Interno organizzato in scomparto superiore e scomparto inferiore, separati da un divisorio. Chiusura con cerniere e combinazione a tre cifre con funzione TSA. Utilizzo Il BYVS05BX Trolley è indicato per chi cerca un bagaglio grande con misure dichiarate di 46 × 77 × 29 cm. Gli scomparti superiore e inferiore con divisorio permettono di organizzare il contenuto in due sezioni. Le maniglie su due lati sono utili per afferrare e sollevare il trolley; le ruote multidirezionali consentono di spostarlo in diverse direzioni. La chiusura a combinazione di tre cifre con funzione TSA è una caratteristica da considerare quando si sceglie un bagaglio con chiusura integrata. Contenuto e cura Le informazioni disponibili descrivono il trolley e le sue caratteristiche, ma non specificano accessori inclusi, peso, capacità in litri, istruzioni di pulizia o garanzia.
   Updated: 2026-12-02T09:09:25Z
@@ -81,11 +81,11 @@
   Image: https://cdn.shopify.com/s/files/1/0864/7904/4939/files/b754080eea862a65a82985fc456aa060_394ff91a-8acc-438a-80c1-bfef05076f8c.jpg?v=1795428109
   Price: 42,00 € EUR
 - [20252 Zaino RVZ Ravizzoni Nero 0000000061](https://epoqueshopping.com/products/20252-zaino-rvz-ravizzoni-nero-0000000061): Lo Zaino firmato Ravizzoni, realizzato in tessuto impermeabile e durevole, presenta un design ergonomico facile da indossare, utilizzabile sia come zaino che come borsone. Dispone di tre tasche frontali con zip, cuciture rinforzate, spallaci e maniglia superiore e laterale imbottiti, inoltre è caratterizzato da lato posteriore in materiale a rete traspirante con fascia posteriore progettata per essere fissata al bagaglio al mano, porta USB e laptop.DETTAGLI PRODOTTOMateriale: TessutoFodera: TessutoChiusura: ZipSpallacci removibili e regolabiliDimensioni: 40x20x25cm
-  Updated: 2026-12-02T09:09:27Z
+  Updated: 2026-12-23T11:15:08Z
   Vendor: RVZ Ravizzoni
   Product Type: Zaino
   Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0864/7904/4939/files/d3b1c60eb839833d5ad977d7fb98b4c6.jpg?v=1795428115
+  Image: https://cdn.shopify.com/s/files/1/0864/7904/4939/files/53ab89074d8c0f2e1df3caf20dffae21.jpg?v=1795428116
   Price: 56,00 € EUR
 - [50053 Zaino-Borsone RVZ Ravizzoni Blu 0000000062](https://epoqueshopping.com/products/50053-zaino-borsone-rvz-ravizzoni-blu-0000000062): Zaino-borsone CABIN SIZE realizzato in poliestere impermeabile, dotato di spallacci imbottiti e maniglie superiore e laterale con imbottitura per un trasporto confortevole.Include una cerniera antifurto, porta USB, tasca dedicata per laptop e fascia elastica per fissarlo al carrello trolley. L’interno è organizzato con scomparti per oggetti e indumenti. Versatile, può essere utilizzato sia come zaino che come borsone. Misure: 52x38x20cm Capacità: 42Lt Caratteristiche del prodotto: Materiale poliestere durevole Porta USB e laptop Organizer interno Fascia elastica per carrello trolley
   Updated: 2026-12-02T09:09:28Z
@@ -109,11 +109,11 @@
   Image: https://cdn.shopify.com/s/files/1/0864/7904/4939/files/616436bc92fe10044d1b97711683816e.jpg?v=1795428166
   Price: 65,00 € EUR
 - [8188  Ombrello Moschino Giallo 0000000066](https://epoqueshopping.com/products/8188-ombrello-moschino-giallo-0000000066): Dettagli prodotto Stampa Moschino Teddy Bear con cuore Manigliotto Cinturino con bottone automatico Copriombrello con stampa Tessuto Principale: 100% Poliesteresku: DRP8188SUPERMINIA
-  Updated: 2026-12-02T09:09:28Z
+  Updated: 2026-12-23T23:15:40Z
   Vendor: Moschino
   Product Type: Ombrello
   Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0864/7904/4939/files/fc31c8b3d3a47f2b18b14ebc079d7eb2.jpg?v=1795428178
+  Image: https://cdn.shopify.com/s/files/1/0864/7904/4939/files/7984afa3a8f7c62a84d22b08adf34c4a.jpg?v=1795428179
   Price: 70,00 € EUR
 - [8188  Ombrello Moschino Rosa 0000000066](https://epoqueshopping.com/products/8188-ombrello-moschino-rosa-0000000066): Dettagli prodotto Stampa Moschino Teddy Bear con cuore Manigliotto Cinturino con bottone automatico Copriombrello con stampa Tessuto Principale: 100% Poliesteresku: DRP8188SUPERMINIA
   Updated: 2026-12-02T09:09:28Z
@@ -130,11 +130,11 @@
   Image: https://cdn.shopify.com/s/files/1/0864/7904/4939/files/fc31c8b3d3a47f2b18b14ebc079d7eb2_0413f29b-29fe-4a55-8f57-0a55659730c1.jpg?v=1795428190
   Price: 70,00 € EUR
 - [8188  Ombrello Moschino Beige 0000000066](https://epoqueshopping.com/products/8188-ombrello-moschino-beige-0000000066): Dettagli prodotto Stampa Moschino Teddy Bear con cuore Manigliotto Cinturino con bottone automatico Copriombrello con stampa Tessuto Principale: 100% Poliesteresku: DRP8188SUPERMINIA
-  Updated: 2026-12-02T09:09:29Z
+  Updated: 2026-12-23T11:15:54Z
   Vendor: Moschino
   Product Type: Ombrello
   Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0864/7904/4939/files/fc31c8b3d3a47f2b18b14ebc079d7eb2_074b9fa5-8e2c-4509-be75-52ea14b413a0.jpg?v=1795428198
+  Image: https://cdn.shopify.com/s/files/1/0864/7904/4939/files/fc143ff853e39ad9a9a907b9d5b58c3a.jpg?v=1795428199
   Price: 70,00 € EUR
 - [8188  Ombrello Moschino Nero 0000000066](https://epoqueshopping.com/products/8188-ombrello-moschino-nero-0000000066): Dettagli prodotto Stampa Moschino Teddy Bear con cuore Manigliotto Cinturino con bottone automatico Copriombrello con stampa Tessuto Principale: 100% Poliesteresku: DRP8188SUPERMINIA
   Updated: 2026-12-02T09:09:29Z
@@ -158,11 +158,11 @@
   Image: https://cdn.shopify.com/s/files/1/0864/7904/4939/files/5c9c8937bb2d214b2d211cd0e770952b_e1541423-05d1-42ca-bcda-c3fdc03799a3.png?v=1797418878
   Price: 78,00 € EUR
 - [8981 Ombrello Moschino Rosso 0000000069](https://epoqueshopping.com/products/8981-ombrello-moschino-rosso-0000000069): Dettagli prodotto Stampa Moschino Manigliotto Cinturino con bottone automatico Copriombrello con stampa Tessuto Principale: 100% Poliestere
-  Updated: 2026-12-02T22:30:40Z
+  Updated: 2026-12-23T23:16:27Z
   Vendor: Moschino
   Product Type: Ombrello
   Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0864/7904/4939/files/a967e7a6d85a361ec33fecf86237824f.jpg?v=1796207433
+  Image: https://cdn.shopify.com/s/files/1/0864/7904/4939/files/8f1d230d7487d16a3316c7b1b6d9b668.jpg?v=1796207436
   Price: 65,00 € EUR
 - [8981 Ombrello Moschino Nero 0000000069](https://epoqueshopping.com/products/8981-ombrello-moschino-nero-0000000069): Dettagli prodotto Stampa Moschino Manigliotto Cinturino con bottone automatico Copriombrello con stampa Tessuto Principale: 100% Poliestere
   Updated: 2026-12-02T22:30:34Z
@@ -179,11 +179,11 @@
   Image: https://cdn.shopify.com/s/files/1/0864/7904/4939/files/a967e7a6d85a361ec33fecf86237824f_5c8dc9aa-7f89-4556-aba8-d9b824b202af.jpg?v=1796207439
   Price: 65,00 € EUR
 - [8981 Ombrello Moschino Blu 0000000069](https://epoqueshopping.com/products/8981-ombrello-moschino-blu-0000000069): Dettagli prodotto Stampa Moschino Manigliotto Cinturino con bottone automatico Copriombrello con stampa Tessuto Principale: 100% Poliestere
-  Updated: 2026-12-02T22:30:22Z
+  Updated: 2026-12-23T23:16:51Z
   Vendor: Moschino
   Product Type: Ombrello
   Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0864/7904/4939/files/a967e7a6d85a361ec33fecf86237824f_9effb4ea-bb79-436b-b8e9-d76ce99e8430.jpg?v=1796207415
+  Image: https://cdn.shopify.com/s/files/1/0864/7904/4939/files/d61f6cddd8183bfd1c7ed7b9c628aa43.jpg?v=1796207417
   Price: 65,00 € EUR
 - [8981 Ombrello Moschino Giallo 0000000069](https://epoqueshopping.com/products/8981-ombrello-moschino-giallo-0000000069): Dettagli prodotto Stampa Moschino Manigliotto Cinturino con bottone automatico Copriombrello con stampa Tessuto Principale: 100% Poliestere
   Updated: 2026-12-02T22:30:31Z
@@ -221,7 +221,7 @@
   Image: https://cdn.shopify.com/s/files/1/0864/7904/4939/files/9b26a042df76f390e73313a0d8a75b68_c369488f-3372-4221-8a6b-eb60923006c9.jpg?v=1795687552
   Price: 229,00 € EUR
 - [17148B BORSA A MANO Nannini Nero 0000000090](https://epoqueshopping.com/products/17148b-borsa-a-mano-nannini-nero-0000000090): Borsa a spalla e tracolla Nannini Firenze Irma. Borsa realizzata in vera pelle e leopardo di alta qualità. Ampia tasca principale chiusa da zip, tasca interne per piccoli oggetti. Tracolla amovibile.Materiale: 100% pelleDimensione: 40x23x12 cm
-  Updated: 2026-12-02T09:09:33Z
+  Updated: 2026-12-24T02:32:03Z
   Vendor: Nannini
   Product Type: BORSA A MANO
   Availability: Available
@@ -249,7 +249,7 @@
   Image: https://cdn.shopify.com/s/files/1/0864/7904/4939/files/16b69eaf56a4948a548b2b3e16c233c9.jpg?v=1795687658
   Price: 219,00 € EUR
 - [18538 BORSE A TRACOLLA Nannini Nero 0000000102](https://epoqueshopping.com/products/18538-borse-a-tracolla-nannini-nero-0000000102): Borsa da donna Nannini realizzata in pelle con inserti in colore a contrasto, modello con tracolla e charm cromato pendente dal manicoCollezione: Autunno Inverno 2025/26Descrizione: NANNINI Marisa Borsa a Mano c/Tracolla in Pelle 18538 Nero/RossoCodice: 18538 Nero/RossoMateriale: PelleColore: Nero/RossoMisure: 28x13x21 cm– Il colore reale del prodotto può lievemente differire da quello in foto
-  Updated: 2026-12-02T09:09:34Z
+  Updated: 2026-12-22T09:18:12Z
   Vendor: Nannini
   Product Type: BORSE A TRACOLLA
   Availability: Available
@@ -263,7 +263,7 @@
   Image: https://cdn.shopify.com/s/files/1/0864/7904/4939/files/7ed06ab41d008580850427354b5b7b0d.jpg?v=1795428536
   Price: 139,00 € EUR
 - [18771 BORSA A MANO Nannini Cuoio 0000000111](https://epoqueshopping.com/products/18771-borsa-a-mano-nannini-cuoio-0000000111): Borsa a mano Sveva Nannini Tracolla con chiusura zipCuoio 100% Misure : 22x20x16 cm
-  Updated: 2026-12-02T09:09:35Z
+  Updated: 2026-12-24T02:32:05Z
   Vendor: Nannini
   Product Type: BORSA A MANO
   Availability: Available
@@ -284,7 +284,7 @@
   Image: https://cdn.shopify.com/s/files/1/0864/7904/4939/files/6bf4b0f65371d907677361a084c69006_d2812572-0078-4e66-a174-cc82ef4f3063.jpg?v=1795687778
   Price: 70,00 € EUR
 - [4K2521 Decollette 4US PACIOTTI Nero 0000000123](https://epoqueshopping.com/products/4k2521-decollette-4us-paciotti-nero-0000000123): 4US 4K2537Il Tronchetto firmato 4us by Paciotti, realizzato in ecopelle nera combinano eleganza e funzionalità offrendoti una calzata confortevole grazie a materiali sintetici di alta qualità. La loro struttura resistente garantisce durabilità, mentre il design sofisticato si adatta perfettamente a look sia casual che più formali, ideale per chi cerca stile e praticità in un unico modello. Presenta un tacco a stiletto alto 10cm con particolare dettaglio dorato.DETTAGLI PRODOTTOMateriale: EcopelleFodera: EcopelleSottopiede: EcopelleAltezza Tacco: 10cmChiusura: ZipFondo: GommaComposizioneGambale : Sintetico
-  Updated: 2026-12-02T09:09:37Z
+  Updated: 2026-12-25T01:36:08Z
   Vendor: 4US PACIOTTI
   Product Type: Decollette
   Availability: Available
@@ -799,7 +799,7 @@
   Image: https://cdn.shopify.com/s/files/1/0864/7904/4939/files/d0e77fe28de16e4e448e3b308c1ff768.jpg?v=1795429532
   Price: 14,50 € EUR
 - [0000000247 Decollete Manila Grace Argento 0000000247](https://epoqueshopping.com/products/0000000247-decollete-manila-grace-argento-0000000247): Decollete Manila Grace Argento Eleganti e RaffinateDecollete Manila Grace: décolleté argento con tacco alto 99 cm e punta sfilata .
-  Updated: 2026-12-02T09:09:53Z
+  Updated: 2026-12-23T16:19:49Z
   Vendor: Manila Grace
   Product Type: Decollete
   Availability: Available
@@ -1331,7 +1331,7 @@
   Image: https://cdn.shopify.com/s/files/1/0864/7904/4939/files/0415b2ac04ce3d093196912b26b3395f_17ffb766-67c6-4147-8fd2-f02014ee8450.jpg?v=1795429970
   Price: 79,00 € EUR
 - [D35RPG  Sandalo Geox Rosa 0000000290](https://epoqueshopping.com/products/d35rpg-sandalo-geox-rosa-0000000290): Marca: GeoxColore del produttore: BlackSistema di chiusura: FibbiaTipo di punta:ApertaTipo di tacco: Tacco largoUso sportivo: Da giornoMade in: ItaliaStagione Primavera-EstateFodera cuero sintéticoSoletta PelleSuola GommaTipo di chiusura FibbiaAltezza del tacco 8 cmTipo di punta puntera abierta
-  Updated: 2026-12-02T09:09:59Z
+  Updated: 2026-12-24T15:41:57Z
   Vendor: Geox
   Product Type: Sandalo
   Availability: Available
@@ -1346,11 +1346,11 @@
     Availability: Available
     Price: 119,90 € EUR
 - [D35RPG  Sandalo Geox Nero 0000000290](https://epoqueshopping.com/products/d35rpg-sandalo-geox-nero-0000000290): Marca: GeoxColore del produttore: BlackSistema di chiusura: FibbiaTipo di punta:ApertaTipo di tacco: Tacco largoUso sportivo: Da giornoMade in: ItaliaStagione Primavera-EstateFodera cuero sintéticoSoletta PelleSuola GommaTipo di chiusura FibbiaAltezza del tacco 8 cmTipo di punta puntera abierta
-  Updated: 2026-12-02T09:09:59Z
+  Updated: 2026-12-24T15:41:57Z
   Vendor: Geox
   Product Type: Sandalo
   Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0864/7904/4939/files/10bb47a9af6b2e80dd70afd1d17d3e8d_5a09e2ca-b9df-4c34-900f-d59789ce6589.jpg?v=1795430001
+  Image: https://cdn.shopify.com/s/files/1/0864/7904/4939/files/10bb47a9af6b2e80dd70afd1d17d3e8d_9ee03ac5-4768-457f-bef5-9c763b625fee.jpg?v=1795430002
   - [37 / Nero](https://epoqueshopping.com/products/d35rpg-sandalo-geox-nero-0000000290?variant=59424607076683)
     Availability: Available
     Price: 119,90 € EUR
@@ -1364,7 +1364,7 @@
     Availability: Available
     Price: 119,90 € EUR
 - [D35RNE Sandalo Geox Beige 0000000291](https://epoqueshopping.com/products/d35rne-sandalo-geox-beige-0000000291): Marca: GeoxColore del produttore: BlackSistema di chiusura: FibbiaTipo di punta:ApertaTipo di tacco: Tacco largoUso sportivo: Da giornoMade in: ItaliaStagione Primavera-EstateFodera cuero sintéticoSoletta PelleSuola GommaTipo di chiusura FibbiaAltezza del tacco 8 cmTipo di punta puntera abierta
-  Updated: 2026-12-02T09:10:00Z
+  Updated: 2026-12-24T15:41:58Z
   Vendor: Geox
   Product Type: Sandalo
   Availability: Available
@@ -1376,7 +1376,7 @@
     Availability: Available
     Price: 119,90 € EUR
 - [U35EYB SNEAKERS Geox Blu 0000000292](https://epoqueshopping.com/products/u35eyb-sneakers-geox-blu-0000000292): Sneaker uomo impermeabile e traspirante, dal design outdoor. Realizzata in materiale effetto pelle bottalata e scamosciato, qui proposta in una combinazione di nero e blu navy, Delray ABX è garanzia di benessere e protezione anche in caso di maltempo. Dotata di lacci elastici per consentire un'ottima adattabilità al piede, è un modello dallo stile disinvolto e attuale, da indossare in città o nel tempo libero.Tomaia: 48% Sintetico-30% Tessuto-22% PelleFodera: 87% Tessuto-13% SinteticoCOMPOSIZIONE100% Sintetico
-  Updated: 2026-12-02T09:10:00Z
+  Updated: 2026-12-24T15:41:58Z
   Vendor: Geox
   Product Type: SNEAKERS
   Availability: Available
@@ -1505,11 +1505,11 @@
   Image: https://cdn.shopify.com/s/files/1/0864/7904/4939/files/569dcb742b9e9113d88bf1987294d7fd_e5c34c38-3be7-4a64-a932-a787c00b7bd1.jpg?v=1795430121
   Price: 129,00 € EUR
 - [U36G5A  STIVALETTO Geox Nero 0000000301](https://epoqueshopping.com/products/u36g5a-stivaletto-geox-nero-0000000301): Stivaletto uomo stringato dal dna cittadino, che offre comfort e ammortizzazione ottimali. Qui proposto in un'intramontabile variante nera, ha una tomaia realizzata in morbida pelle liscia dal gusto contemporaneo. Vero must-have del guardaroba maschile, Walk Pleasure assicura una camminata leggera e piacevole da mattina a sera.Informazioni su questo articolo Materiale esterno: Pelle Fodera: Sintetico Materiale suola: Gomma Chiusura: Stringata Altezza tacco: 3 cm Tipo di tacco: Tacco a blocco Larghezza scarpa: Medium
-  Updated: 2026-12-02T09:10:02Z
+  Updated: 2026-12-24T15:41:58Z
   Vendor: Geox
   Product Type: STIVALETTO
   Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0864/7904/4939/files/52130dd2590b9aebaf6dae5996097c45.jpg?v=1795798833
+  Image: https://cdn.shopify.com/s/files/1/0864/7904/4939/files/6e7e3dbad070198d43b83428465f1e8a.jpg?v=1795798834
   - [40 / Nero](https://epoqueshopping.com/products/u36g5a-stivaletto-geox-nero-0000000301?variant=59424629227851)
     Availability: Available
     Price: 169,90 € EUR
@@ -1791,17 +1791,17 @@
 ## Collections
 
 - [Donna](https://epoqueshopping.com/collections/donna): - Epoque - Donna
-  Updated: 2026-12-16T11:03:43Z
+  Updated: 2026-12-22T09:18:50Z
   Total Products: 399
 - [Uomo](https://epoqueshopping.com/collections/uomo): - Epoque - Uomo
-  Updated: 2026-12-16T11:11:42Z
-  Total Products: 227
+  Updated: 2026-12-23T11:13:00Z
+  Total Products: 226
 - [Marsupi uomo](https://epoqueshopping.com/collections/marsupi-uomo): - Epoque - Marsupi uomo
   Updated: 2026-12-02T10:25:13Z
   Total Products: 3
 - [Unisex adulto](https://epoqueshopping.com/collections/unisex-adulto): - Epoque - Unisex adulto
-  Updated: 2026-12-15T10:49:09Z
-  Total Products: 61
+  Updated: 2026-12-24T15:33:19Z
+  Total Products: 60
 - [Stivali e stivaletti uomo](https://epoqueshopping.com/collections/stivali-e-stivaletti-uomo): - Epoque - Stivali e stivaletti uomo
   Updated: 2026-12-02T10:25:14Z
   Total Products: 0
@@ -1815,20 +1815,20 @@
   Updated: 2026-12-07T19:01:08Z
   Total Products: 20
 - [Accessori Donna](https://epoqueshopping.com/collections/accessori-donna-firmati-ynot-e-latelier-du-sac): Ecco una versione più chiara e approfondita del testo:Scopri su Grace Srl un'ampia selezione di **accessori donna** firmati Ynot? e L'Atelier Du Sac. Esplora la collezione L'Atelier Du Sac e lasciati conquistare da borse, portafogli e piccola pelletteria, pensati per aggiungere un tocco di eleganza e raffinatezza al tuo look quotidiano. **L'Atelier Du Sac** offre design ricercati e materiali di qualità, combinando stile e funzionalità per soddisfare ogni esigenza. Trova l'accessorio perfetto per esprimere la tua personalità con un semplice click. - Epoque - Accessori Donna Firmati Ynot? e L'Atelier Du Sac
-  Updated: 2026-12-16T11:13:07Z
-  Total Products: 33
+  Updated: 2026-12-23T11:13:09Z
+  Total Products: 14
 - [Mocassini uomo](https://epoqueshopping.com/collections/mocassini-uomo): - Epoque - Mocassini uomo
   Updated: 2026-12-15T11:21:40Z
   Total Products: 2
 - [Cinture uomo](https://epoqueshopping.com/collections/cinture-uomo): - Epoque - Cinture uomo
-  Updated: 2026-12-16T11:16:36Z
-  Total Products: 9
+  Updated: 2026-12-23T11:13:00Z
+  Total Products: 8
 - [Sneaker basse uomo](https://epoqueshopping.com/collections/sneaker-basse-uomo): - Epoque - Sneaker basse uomo
   Updated: 2026-12-02T10:25:14Z
   Total Products: 0
 - [Borse a tracolla uomo](https://epoqueshopping.com/collections/borse-a-tracolla-uomo): Esplora la nostra collezione di borse a tracolla uomo firmate 4US Paciotti, Ynot?, Valentino e MomoDesign. Trova la tua 4us paciotti tracolla ideale. 16 modelli esclusivi per ogni stile. Scopri la borsa Paciotti tracolla perfetta. - Epoque - Borse a tracolla uomo
-  Updated: 2026-12-10T11:05:55Z
-  Total Products: 17
+  Updated: 2026-12-23T11:13:51Z
+  Total Products: 10
 - [Portafogli uomo](https://epoqueshopping.com/collections/portafogli-uomo): - Epoque - Portafogli uomo
   Updated: 2026-12-02T10:25:14Z
   Total Products: 0
@@ -1842,8 +1842,8 @@
   Updated: 2026-12-02T10:25:14Z
   Total Products: 0
 - [Pochette uomo](https://epoqueshopping.com/collections/borse-a-mano-uomo): Grace Srl ti invita a esplorare l'esclusiva collezione di borse a mano da uomo, pensate per l'uomo moderno che non rinuncia a stile e funzionalità. Scopri modelli raffinati e versatili, perfetti per ogni occasione. Al momento, è disponibile un elegante borsone Ynot da uomo, ideale per viaggi o per la palestra, che unisce design distintivo e praticità. Utilizza i nostri filtri di ricerca per individuare facilmente la borsa che meglio si adatta al tuo stile personale e alle tue esigenze. Trova la tua nuova borsa a mano preferita e completa il tuo look con un tocco di classe. - Epoque - Borse a mano uomo
-  Updated: 2026-12-10T11:08:43Z
-  Total Products: 49
+  Updated: 2026-12-23T11:13:59Z
+  Total Products: 24
 - [Anfibi uomo](https://epoqueshopping.com/collections/anfibi-uomo): Ecco una versione più dettagliata del testo, mantenendo un tono naturale:Scopri l'assortimento di **anfibi uomo Geox** offerto da Grace Srl. Esplora la nostra vasta selezione online e trova il modello perfetto per il tuo stile e le tue esigenze. Gli **anfibi Geox** combinano design moderno, materiali di alta qualità e la tecnologia traspirante che contraddistingue il marchio, garantendo comfort e durata nel tempo. Che tu stia cercando un look casual, robusto o elegante, la nostra collezione offre opzioni per ogni occasione. Approfitta della comodità dell'acquisto online e scegli subito il tuo paio di **anfibi** ideale. - Epoque - Anfibi uomo
   Updated: 2026-12-15T11:01:27Z
   Total Products: 1
@@ -1857,7 +1857,7 @@
   Updated: 2026-12-02T10:25:14Z
   Total Products: 11
 - [Borse donna](https://epoqueshopping.com/collections/borse-donna): - Epoque - Borse donna
-  Updated: 2026-12-12T10:46:39Z
+  Updated: 2026-12-22T09:18:50Z
   Total Products: 124
 - [Borse a Spalla Donna](https://epoqueshopping.com/collections/borse-a-spalla-donna-pash-bag-ynot-paciotti-4us-e-nannini): Esplora 47 borse a spalla donna. Scopri Pash Bag, Ynot?, Paciotti 4US, L’Atelier Du Sac e Nannini borsa. Varietà di stili e colori. - Epoque - Borse a Spalla Donna Pash Bag Ynot Paciotti 4US e Nannini
   Updated: 2026-12-11T18:17:02Z
@@ -1890,7 +1890,7 @@
   Updated: 2026-12-15T10:49:12Z
   Total Products: 14
 - [Nannini](https://epoqueshopping.com/collections/nannini): Ogni borsa Nannini racconta una storia di passione, precisione e qualità senza pari. Dall'accurata selezione delle pelli pregiate all'abilità dei nostri artigiani esperti, realizziamo molto più che semplici accessori: creiamo esperienze che durano tutta la vita. - Epoque - Nannini
-  Updated: 2026-12-15T10:49:13Z
+  Updated: 2026-12-22T09:18:50Z
   Total Products: 70
 - [Furla](https://epoqueshopping.com/collections/furla): - Epoque - Furla
   Updated: 2026-12-02T10:25:15Z
@@ -1917,8 +1917,8 @@
   Updated: 2026-12-02T10:25:15Z
   Total Products: 0
 - [Ungaro](https://epoqueshopping.com/collections/ungaro): - Epoque - Ungaro
-  Updated: 2026-12-09T09:38:14Z
-  Total Products: 3
+  Updated: 2026-12-23T11:13:00Z
+  Total Products: 2
 - [MomoDesign](https://epoqueshopping.com/collections/momodesign): - Epoque - MomoDesign
   Updated: 2026-12-02T10:25:15Z
   Total Products: 0
@@ -1932,14 +1932,14 @@
   Updated: 2026-12-02T10:25:15Z
   Total Products: 3
 - [Acciaio](https://epoqueshopping.com/collections/acciaio): Grace Srl presenta Acciaio: la collezione online di borse in acciaio. Tracolle, monospalla, pochette e messenger unisex. Scopri la qualità Fabiana Acciaio.
-  Updated: 2026-12-10T09:16:07Z
-  Total Products: 97
+  Updated: 2026-12-23T11:13:58Z
+  Total Products: 68
 - [Michael Kors](https://epoqueshopping.com/collections/michael-kors): Michael Kors su Grace Srl: scopri 7 borse da donna firmate Michael Kors. Eleganza e stile inconfondibile a portata di click.
   Updated: 2026-12-02T10:25:15Z
   Total Products: 1
 - [Love To Love](https://epoqueshopping.com/collections/love-to-love): Grace Srl presenta Love To Love: 13 modelli di sandali, tronchetti, stivaletti, anfibi e decollete da donna. Scopri la collezione completa online!
-  Updated: 2026-12-09T09:36:56Z
-  Total Products: 11
+  Updated: 2026-12-23T11:11:38Z
+  Total Products: 10
 - [Jeep](https://epoqueshopping.com/collections/jeep): Collezione Jeep di Grace Srl: stivaletti e polacchini da uomo e donna. Scopri calzature resistenti e di tendenza firmate Jeep.
   Updated: 2026-12-15T10:49:08Z
   Total Products: 6
@@ -1965,8 +1965,8 @@
   Updated: 2026-12-02T10:25:16Z
   Total Products: 3
 - [Manila Grace](https://epoqueshopping.com/collections/manila-grace): Manila Grace su Grace Srl: scopri la collezione con borse, shopping bag, portafogli, tracolle, sneakers e zaini. Esplora ora 19 prodotti!
-  Updated: 2026-12-09T09:38:19Z
-  Total Products: 13
+  Updated: 2026-12-23T11:13:01Z
+  Total Products: 10
 - [Tua Braccialini](https://epoqueshopping.com/collections/tua-braccialini): Grace Srl presenta Tua Braccialini: 29 calzature femminili. Stivaletti, sandali, stivali e mocassini per completare ogni tuo outfit con stile.
   Updated: 2026-12-16T10:10:19Z
   Total Products: 19
@@ -2016,8 +2016,8 @@
   Updated: 2026-12-02T10:25:16Z
   Total Products: 3
 - [ElleSSE](https://epoqueshopping.com/collections/ellesse): ElleSSE su Grace Srl: scopri 10 modelli di sneakers e ciabatte Ellesse per uomo e donna. Ampia scelta di calzature originali Ellesse online.
-  Updated: 2026-12-09T09:36:06Z
-  Total Products: 11
+  Updated: 2026-12-23T11:12:56Z
+  Total Products: 8
 - [BRACCIALINI](https://epoqueshopping.com/collections/braccialini): BRACCIALINI su Grace Srl: scopri 14 modelli di sandali e stivali da donna. Collezione di calzature eleganti e alla moda firmata BRACCIALINI.
   Updated: 2026-12-02T10:25:17Z
   Total Products: 0
@@ -2034,17 +2034,17 @@
   Updated: 2026-12-02T10:25:17Z
   Total Products: 0
 - [Borse e Accessori](https://epoqueshopping.com/collections/borse-e-accessori): Grace Srl Borse e Accessori: vasta selezione di borse a spalla, tracolle Furla, shopping Nannini, zaini 4US Paciotti e molto altro. Scopri 1914 prodotti!
-  Updated: 2026-12-16T11:12:34Z
-  Total Products: 311
+  Updated: 2026-12-23T11:14:07Z
+  Total Products: 138
 - [Sisley](https://epoqueshopping.com/collections/sisley): Sneakers Sisley Uomo su Grace Srl. Scopri un modello esclusivo: Sisley 8G5UM7084-908. Calzature di alta qualità per il tuo stile unico.
   Updated: 2026-12-02T10:25:17Z
   Total Products: 3
 - [Idee Regalo](https://epoqueshopping.com/collections/idee-regalo): Idee Regalo da Grace Srl: 40 prodotti tra Furla borse, scarpe, portafogli e Cromia shopping. Scopri tracolle, décolleté, sneakers e molto altro!
-  Updated: 2026-12-16T11:09:47Z
-  Total Products: 10
+  Updated: 2026-12-23T11:10:48Z
+  Total Products: 4
 - [Saldi Invernali](https://epoqueshopping.com/collections/saldi-invernali): Saldi Invernali su Grace Srl: scopri 171 prodotti tra borse L'Atelier Du Sac, portafogli 4US Paciotti, stivali Geox, cappelli Pash Bag e Ynot?.
-  Updated: 2026-12-16T11:12:31Z
-  Total Products: 329
+  Updated: 2026-12-23T11:14:08Z
+  Total Products: 229
 - [EVT TIME](https://epoqueshopping.com/collections/evt-time): Grace Srl presenta EVT TIME: orologi da uomo di design. Scopri l'esclusiva collezione Evt Time su Grace Srl.
   Updated: 2026-12-02T10:25:17Z
   Total Products: 0
@@ -2058,35 +2058,35 @@
   Updated: 2026-12-02T10:25:17Z
   Total Products: 0
 - [Ultimi arrivi](https://epoqueshopping.com/collections/tutto): La collezione Ultimi arrivi di Grace Srl propone borse, sandali, orologi e accessori donna di marchi come Ynot?, Nannini, Gattinoni e 4US Paciotti.
-  Updated: 2026-12-16T11:11:42Z
-  Total Products: 687
+  Updated: 2026-12-24T15:33:19Z
+  Total Products: 685
 - [Valigeria](https://epoqueshopping.com/collections/valigeria): La collezione Valigeria di Grace Srl offre trolley Ynot?, Valentino e Securitech. Disponibili modelli unisex per adulti in varie misure, grande, media e piccola.
   Updated: 2026-12-09T18:01:02Z
   Total Products: 38
 - [Trolley](https://epoqueshopping.com/collections/trolley): La collezione Trolley di Epoque propone quarantuno articoli da viaggio firmati Bric’s e Icon, con modelli in vari colori tra cui nero, blu, rosa, verde e oliva.
-  Updated: 2026-12-16T11:12:11Z
-  Total Products: 77
+  Updated: 2026-12-23T11:14:09Z
+  Total Products: 41
 - [Tracolla](https://epoqueshopping.com/collections/tracolla): La collezione Tracolla di Epoque propone cinquantatré modelli firmati Roccobarocco, Pollini, Icon e Refrigiwear in varianti colore argento, beige e militare.
-  Updated: 2026-12-16T11:12:23Z
-  Total Products: 65
+  Updated: 2026-12-23T11:12:16Z
+  Total Products: 26
 - [Accessori](https://epoqueshopping.com/collections/accessori): La collezione Accessori di Epoque propone ombrelli Moschino, portafogli Nannini e orologi firmati Gattinoni o EVS Time in diverse varianti cromatiche e modelli.
-  Updated: 2026-12-16T11:12:35Z
-  Total Products: 48
+  Updated: 2026-12-23T11:14:10Z
+  Total Products: 24
 - [Borsello Uomo](https://epoqueshopping.com/collections/borsello-uomo): La collezione Borsello Uomo di Epoque propone borselli, monospalla e portafogli in pelle Steel. La selezione include modelli nei colori testa di moro, blu e nero.
-  Updated: 2026-12-09T16:48:38Z
-  Total Products: 33
-- [Borsone](https://epoqueshopping.com/collections/borsone): 13 - Epoque
-  Updated: 2026-12-09T09:40:05Z
-  Total Products: 3
-- [Beauty](https://epoqueshopping.com/collections/beauty): La collezione Beauty di Epoque propone beauty case firmati Bric’s e Roncato. La selezione include modelli eleganti in pelle o tessuto nei colori bianco, blu e nero.
-  Updated: 2026-12-16T11:12:46Z
+  Updated: 2026-12-23T11:13:51Z
   Total Products: 13
+- [Borsone](https://epoqueshopping.com/collections/borsone): 13 - Epoque
+  Updated: 2026-12-23T11:10:08Z
+  Total Products: 1
+- [Beauty](https://epoqueshopping.com/collections/beauty): La collezione Beauty di Epoque propone beauty case firmati Bric’s e Roncato. La selezione include modelli eleganti in pelle o tessuto nei colori bianco, blu e nero.
+  Updated: 2026-12-23T11:14:28Z
+  Total Products: 7
 - [Sacca](https://epoqueshopping.com/collections/sacca): La collezione Sacca di Epoque propone borse raffinate di marchi come L Atelier du Sac, CNC e V73 in tonalità avorio, nero, cipria e bianco per ogni occasione.
-  Updated: 2026-12-09T09:39:31Z
-  Total Products: 30
+  Updated: 2026-12-23T11:13:59Z
+  Total Products: 23
 - [Just Cavalli](https://epoqueshopping.com/collections/just-cavalli): La collezione Just Cavalli presso Epoque propone una selezione di borse a spalla e shopping bag nei colori nero e rubino realizzate con materiali di alta qualità.
-  Updated: 2026-12-09T09:32:53Z
-  Total Products: 4
+  Updated: 2026-12-23T11:08:03Z
+  Total Products: 2
 - [Pollini](https://epoqueshopping.com/collections/pollini): - Epoque
   Updated: 2026-12-02T10:25:18Z
   Total Products: 2
@@ -2100,11 +2100,11 @@
   Updated: 2026-12-07T18:30:47Z
   Total Products: 7
 - [Sneakers](https://epoqueshopping.com/collections/sneakers): Sneakers - Epoque
-  Updated: 2026-12-09T09:38:20Z
-  Total Products: 72
+  Updated: 2026-12-23T11:13:02Z
+  Total Products: 65
 - [Hobo](https://epoqueshopping.com/collections/hobo): Hobo - Epoque
-  Updated: 2026-12-09T09:36:10Z
-  Total Products: 20
+  Updated: 2026-12-23T11:14:08Z
+  Total Products: 7
 - [Tronchetto](https://epoqueshopping.com/collections/tronchetto): Tronchetto - Epoque
   Updated: 2026-12-02T10:25:18Z
   Total Products: 2
@@ -2112,14 +2112,14 @@
   Updated: 2026-12-02T10:25:18Z
   Total Products: 5
 - [No sconto](https://epoqueshopping.com/collections/no-sconto): - Epoque
-  Updated: 2026-12-16T11:13:41Z
-  Total Products: 1023
+  Updated: 2026-12-24T15:42:46Z
+  Total Products: 510
 - [Porsche Design](https://epoqueshopping.com/collections/porsche-design): - Epoque
-  Updated: 2026-12-09T09:34:46Z
-  Total Products: 9
+  Updated: 2026-12-23T11:09:45Z
+  Total Products: 5
 - [Borsa Medico](https://epoqueshopping.com/collections/borsa-medico): Borsa Medico - Epoque
-  Updated: 2026-12-09T09:36:29Z
-  Total Products: 1
+  Updated: 2026-12-23T11:11:16Z
+  Total Products: 0
 - [Borsa 24 ore](https://epoqueshopping.com/collections/borsa-24-ore): Borsa 24 ore - Epoque
   Updated: 2026-12-02T10:25:18Z
   Total Products: 1
@@ -2160,8 +2160,8 @@
   Updated: 2026-12-02T10:25:18Z
   Total Products: 6
 - [Roncato](https://epoqueshopping.com/collections/roncato): La collezione Roncato presso Epoque comprende una selezione di borselli e beauty case funzionali disponibili in varianti di colore nero, grigio e blu notte.
-  Updated: 2026-12-15T10:49:06Z
-  Total Products: 3
+  Updated: 2026-12-24T15:33:19Z
+  Total Products: 2
 - [Stephan](https://epoqueshopping.com/collections/stephan): - Epoque
   Updated: 2026-12-02T10:25:19Z
   Total Products: 4
@@ -2208,17 +2208,17 @@
   Updated: 2026-12-02T10:25:19Z
   Total Products: 2
 - [Borsa lavoro](https://epoqueshopping.com/collections/borsa-lavoro): Borsa lavoro - Epoque
-  Updated: 2026-12-09T09:32:13Z
-  Total Products: 5
+  Updated: 2026-12-23T11:13:54Z
+  Total Products: 2
 - [Kbas](https://epoqueshopping.com/collections/kbas): Kabas propone borse pensate per chi ricerca eleganza e praticità nella vita di tutti i giorni. Caratterizzate da linee pulite e un'estetica  - Epoque
   Updated: 2026-12-02T10:25:19Z
   Total Products: 6
 - [ellesse primavera/estate 2025](https://epoqueshopping.com/collections/ellesse-primavera-estate-2026): La collezione ellesse primavera estate 2025 su Epoque propone calzature donna e sneakers sportive in vari colori come rosso, rosa, bianco e blu per ogni stile.
-  Updated: 2026-12-09T09:36:06Z
-  Total Products: 5
+  Updated: 2026-12-23T11:10:44Z
+  Total Products: 3
 - [Saldi oxitalia](https://epoqueshopping.com/collections/saldi-oxitalia): Epoque presenta i Saldi Oxitalia con borse donna firmate Pash Bag e L’Atelier du Sac. La collezione include tracolle e sacche eleganti in vari colori e modelli.
-  Updated: 2026-12-15T10:49:12Z
-  Total Products: 69
+  Updated: 2026-12-23T11:13:52Z
+  Total Products: 30
 - [Tua Braccialini](https://epoqueshopping.com/collections/tua-braccialini-1): La collezione Tua Braccialini su Epoque propone calzature eleganti come sandali, ballerine e décolleté che completano outfit con borse donna e borse Valentino.
   Updated: 2026-12-16T10:10:19Z
   Total Products: 19
@@ -2250,8 +2250,8 @@
   Updated: 2026-12-02T10:25:20Z
   Total Products: 6
 - [RVZ Ravizzoni](https://epoqueshopping.com/collections/rvz-ravizzoni): La collezione RVZ Ravizzoni di Epoque propone trolley resistenti in vari colori e dimensioni. L assortimento include calzature donna e borse per ogni viaggio.
-  Updated: 2026-12-16T11:12:13Z
-  Total Products: 58
+  Updated: 2026-12-23T11:14:01Z
+  Total Products: 29
 - [Manila Grace saldi](https://epoqueshopping.com/collections/manila-grace-saldi): La collezione Manila Grace saldi su Epoque propone calzature donna come sneakers colorate e accessori esclusivi per completare outfit ricercati a prezzi speciali.
   Updated: 2026-12-02T10:25:20Z
   Total Products: 10
@@ -2277,14 +2277,14 @@
   Updated: 2026-12-02T10:25:20Z
   Total Products: 6
 - [Petelle](https://epoqueshopping.com/collections/petelle): Il negozio Epoque propone la collezione Petelle con calzature uomo e stivaletti in vari colori come cognac e nero per integrare borse Nannini e borse Valentino.
-  Updated: 2026-12-16T11:13:19Z
-  Total Products: 49
+  Updated: 2026-12-23T11:13:00Z
+  Total Products: 7
 - [Borsa mare](https://epoqueshopping.com/collections/borsa-mare): Borsa mare - Epoque
   Updated: 2026-12-09T09:38:30Z
   Total Products: 3
 - [Chanel](https://epoqueshopping.com/collections/chanel): Chanel - Epoque
-  Updated: 2026-12-02T10:25:20Z
-  Total Products: 9
+  Updated: 2026-12-23T11:13:07Z
+  Total Products: 8
 - [Tulipano](https://epoqueshopping.com/collections/tulipano): La collezione Tulipano di Epoque propone calzature donna eleganti come sandali e chanel in vari colori. L assortimento include modelli in denim, argento e nero.
   Updated: 2026-12-02T10:25:20Z
   Total Products: 9
@@ -2298,14 +2298,14 @@
   Updated: 2026-12-02T10:25:21Z
   Total Products: 0
 - [Ombrello](https://epoqueshopping.com/collections/ombrello): Ombrello - Epoque
-  Updated: 2026-12-16T11:12:15Z
-  Total Products: 25
+  Updated: 2026-12-23T11:13:48Z
+  Total Products: 14
 - [VJC Versace](https://epoqueshopping.com/collections/vjc-versace): - Epoque
   Updated: 2026-12-02T10:25:21Z
   Total Products: 1
 - [Portachiavi](https://epoqueshopping.com/collections/portachiavi): Portachiavi - Epoque
-  Updated: 2026-12-02T10:25:21Z
-  Total Products: 13
+  Updated: 2026-12-23T11:13:58Z
+  Total Products: 11
 - [Emporio Armani](https://epoqueshopping.com/collections/emporio-armani): - Epoque
   Updated: 2026-12-09T09:35:26Z
   Total Products: 1
@@ -2610,17 +2610,17 @@
   Updated: 2026-12-02T10:25:25Z
   Total Products: 0
 - [Pochetta](https://epoqueshopping.com/collections/pochetta): Pochetta - Epoque
-  Updated: 2026-12-16T11:13:02Z
-  Total Products: 50
+  Updated: 2026-12-23T11:13:59Z
+  Total Products: 27
 - [Borse tracolla donna](https://epoqueshopping.com/collections/borsa-tracolla): BORSA TRACOLLA - Epoque
   Updated: 2026-12-02T10:25:25Z
   Total Products: 0
 - [Sandalo](https://epoqueshopping.com/collections/sandalo): Sandalo - Epoque
-  Updated: 2026-12-09T09:33:38Z
-  Total Products: 31
+  Updated: 2026-12-23T11:08:52Z
+  Total Products: 30
 - [BORSA SHOPPING](https://epoqueshopping.com/collections/borsa-shopping): BORSA SHOPPING - Epoque
-  Updated: 2026-12-16T11:12:25Z
-  Total Products: 87
+  Updated: 2026-12-23T11:13:58Z
+  Total Products: 33
 - [sneak](https://epoqueshopping.com/collections/sneak): - Epoque
   Updated: 2026-12-02T10:25:25Z
   Total Products: 0
@@ -2736,8 +2736,8 @@
   Updated: 2026-12-02T10:25:27Z
   Total Products: 0
 - [zaino](https://epoqueshopping.com/collections/zaino-1): - Epoque
-  Updated: 2026-12-16T11:13:19Z
-  Total Products: 11
+  Updated: 2026-12-23T11:14:03Z
+  Total Products: 4
 - [zaino](https://epoqueshopping.com/collections/zaino-2): - Epoque
   Updated: 2026-12-02T10:25:27Z
   Total Products: 0
@@ -2928,8 +2928,8 @@
   Updated: 2026-12-02T10:25:29Z
   Total Products: 0
 - [borsa a mano](https://epoqueshopping.com/collections/borsa-a-mano-2)
-  Updated: 2026-12-16T11:12:19Z
-  Total Products: 33
+  Updated: 2026-12-23T11:13:13Z
+  Total Products: 13
 - [borsa a mano](https://epoqueshopping.com/collections/borsa-a-mano-3)
   Updated: 2026-12-02T10:25:30Z
   Total Products: 0
@@ -2946,8 +2946,8 @@
   Updated: 2026-12-02T10:25:30Z
   Total Products: 0
 - [BORSA SPALLA](https://epoqueshopping.com/collections/borsa-spalla): BORSA SPALLA
-  Updated: 2026-12-16T11:12:27Z
-  Total Products: 41
+  Updated: 2026-12-23T11:14:06Z
+  Total Products: 21
 - [borsa tra](https://epoqueshopping.com/collections/borsa-tra)
   Updated: 2026-12-02T10:25:30Z
   Total Products: 0
@@ -2955,8 +2955,8 @@
   Updated: 2026-12-02T10:25:30Z
   Total Products: 0
 - [BORSA TRACOLLA](https://epoqueshopping.com/collections/borsa-tracolla-1): BORSA TRACOLLA
-  Updated: 2026-12-16T11:12:55Z
-  Total Products: 126
+  Updated: 2026-12-23T11:14:07Z
+  Total Products: 51
 - [sneakers](https://epoqueshopping.com/collections/sneakers-2)
   Updated: 2026-12-02T10:25:30Z
   Total Products: 0
@@ -2994,8 +2994,8 @@
   Updated: 2026-12-02T10:25:31Z
   Total Products: 0
 - [Portafogli donna](https://epoqueshopping.com/collections/portafogli-donna)
-  Updated: 2026-12-16T11:13:07Z
-  Total Products: 41
+  Updated: 2026-12-23T11:13:09Z
+  Total Products: 20
 - [portafogli](https://epoqueshopping.com/collections/portafogli)
   Updated: 2026-12-02T10:25:31Z
   Total Products: 0
@@ -3057,7 +3057,7 @@
   Updated: 2026-12-02T10:25:32Z
   Total Products: 0
 - [Tracolla Donna](https://epoqueshopping.com/collections/tracolla-donna)
-  Updated: 2026-12-09T16:48:44Z
+  Updated: 2026-12-22T09:18:50Z
   Total Products: 52
 - [Sciarpe Uomo](https://epoqueshopping.com/collections/sciarpe-uomo-2)
   Updated: 2026-12-05T10:47:15Z
@@ -3135,8 +3135,8 @@
   Updated: 2026-12-02T10:25:33Z
   Total Products: 0
 - [Portafoglio](https://epoqueshopping.com/collections/portafoglio): Portafoglio
-  Updated: 2026-12-16T11:13:07Z
-  Total Products: 102
+  Updated: 2026-12-23T11:14:01Z
+  Total Products: 53
 - [Borsone viaggio](https://epoqueshopping.com/collections/borsone-viaggio)
   Updated: 2026-12-02T10:25:33Z
   Total Products: 0
@@ -3144,20 +3144,20 @@
   Updated: 2026-12-02T10:25:33Z
   Total Products: 15
 - [Bauletto](https://epoqueshopping.com/collections/bauletto): Bauletto
-  Updated: 2026-12-16T11:00:54Z
-  Total Products: 5
+  Updated: 2026-12-23T11:14:29Z
+  Total Products: 2
 - [Marsupio](https://epoqueshopping.com/collections/marsupio): Marsupio
-  Updated: 2026-12-09T09:37:28Z
-  Total Products: 6
+  Updated: 2026-12-23T11:12:11Z
+  Total Products: 3
 - [Sciarpa uomo](https://epoqueshopping.com/collections/sciarpa-uomo): Sciarpa uomo
-  Updated: 2026-12-02T10:25:33Z
-  Total Products: 8
+  Updated: 2026-12-23T11:14:02Z
+  Total Products: 7
 - [Secchiello](https://epoqueshopping.com/collections/secchiello): Secchiello
-  Updated: 2026-12-09T09:37:07Z
-  Total Products: 11
+  Updated: 2026-12-23T11:11:43Z
+  Total Products: 2
 - [Ciabatta](https://epoqueshopping.com/collections/ciabatta): Ciabatta
-  Updated: 2026-12-02T10:25:33Z
-  Total Products: 6
+  Updated: 2026-12-23T11:12:56Z
+  Total Products: 5
 - [Orologio](https://epoqueshopping.com/collections/orologio): Orologio
   Updated: 2026-12-09T09:35:26Z
   Total Products: 3
@@ -3165,8 +3165,8 @@
   Updated: 2026-12-02T10:25:33Z
   Total Products: 5
 - [Cappello uomo](https://epoqueshopping.com/collections/cappello-uomo): Cappello uomo
-  Updated: 2026-12-02T10:25:33Z
-  Total Products: 5
+  Updated: 2026-12-23T11:14:02Z
+  Total Products: 4
 - [Sciarpa e cappello donna](https://epoqueshopping.com/collections/sciarpa-e-cappello-donna): Sciarpa e cappello donna
   Updated: 2026-12-02T10:25:33Z
   Total Products: 9
@@ -3183,20 +3183,20 @@
   Updated: 2026-12-02T10:25:33Z
   Total Products: 10
 - [Zaini donna](https://epoqueshopping.com/collections/tronchetti-donna-copia)
-  Updated: 2026-12-16T11:09:40Z
-  Total Products: 7
+  Updated: 2026-12-23T11:14:03Z
+  Total Products: 1
 - [zaini uomo](https://epoqueshopping.com/collections/zaini)
-  Updated: 2026-12-16T11:12:35Z
-  Total Products: 327
+  Updated: 2026-12-23T11:14:10Z
+  Total Products: 226
 - [Zaino donna](https://epoqueshopping.com/collections/borse-shopping-donna-copia): - Epoque - Borse shopping donna
-  Updated: 2026-12-16T11:09:12Z
-  Total Products: 11
+  Updated: 2026-12-23T11:14:03Z
+  Total Products: 3
 - [Zaini Uomo](https://epoqueshopping.com/collections/pochette-uomo-copia): Grace Srl ti invita a esplorare l'esclusiva collezione di borse a mano da uomo, pensate per l'uomo moderno che non rinuncia a stile e funzionalità. Scopri modelli raffinati e versatili, perfetti per ogni occasione. Al momento, è disponibile un elegante borsone Ynot da uomo, ideale per viaggi o per la palestra, che unisce design distintivo e praticità. Utilizza i nostri filtri di ricerca per individuare facilmente la borsa che meglio si adatta al tuo stile personale e alle tue esigenze. Trova la tua nuova borsa a mano preferita e completa il tuo look con un tocco di classe. - Epoque - Borse a mano uomo
-  Updated: 2026-12-10T11:12:16Z
-  Total Products: 11
+  Updated: 2026-12-23T11:14:00Z
+  Total Products: 10
 - [Zaini uomo](https://epoqueshopping.com/collections/zaini-uomo)
-  Updated: 2026-12-10T11:14:20Z
-  Total Products: 11
+  Updated: 2026-12-23T11:14:00Z
+  Total Products: 10
 - [Cintura uomo](https://epoqueshopping.com/collections/cintura-uomo): Cintura uomo
   Updated: 2026-12-16T11:11:42Z
   Total Products: 5
