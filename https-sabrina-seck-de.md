@@ -6,7 +6,7 @@
 - Timezone: Europe/Berlin
 - Created At: 2025-10-16T17:13:43Z
 - Contact Email: exklusive-art@gmx.de
-- Updated At: 2026-12-20T01:35:34.913Z
+- Updated At: 2026-12-28T01:23:21.867Z
 
 ## Products
 
@@ -417,35 +417,35 @@
   Image: https://cdn.shopify.com/s/files/1/0997/5437/7565/files/Gizmo_1.jpg?v=1761320553
   Price: 2.900,00 € EUR
 - [happy fools](https://sabrina-seck.de/products/happy-fools): Unikat Acryl auf Leinwand/Keilrahmen Größe: 80 cm x 80 cm Oft fragt man sich, was sich die Schöpfer einiger Charaktere nur dabei gedacht haben. So sprudelt mancher nutzloser Mist über unsere Bildschirme und vernebelt einem das Hirn. Bei andauerndem Konsum hilft nur noch Fröhlichkeit und das nicht ernst nehmen der Lage. Ansonsten endet man als "fröhliche Dummköpfe", was vielleicht auch ein Segen sein kann...oder auch nicht?!
-  Updated: 2026-12-17T15:20:42Z
+  Updated: 2026-12-23T08:44:41Z
   Vendor: Sabrina Seck
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0997/5437/7565/files/happyfools_1.jpg?v=1761321100
   Price: 3.500,00 € EUR
 - [billionaires](https://sabrina-seck.de/products/billionaires): Unikat Acryl auf Leinwand/Keilrahmen Größe: 140 cm x 120 cm Da sind sie...die heißbegehrten Milliardäre aus der Cartoon-Welt. Sie alle horten ihr Geld und wissen genau, wie man es dem anderen ab knüpft. Und wie sie das machen, kann man in jeder einzelnen Folge mit staunen verfolgen. Vielleicht kann man noch was lernen?...:-)
-  Updated: 2026-12-17T15:20:43Z
+  Updated: 2026-12-23T08:44:45Z
   Vendor: Sabrina Seck
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0997/5437/7565/files/billionaires_1.jpg?v=1761322402
   Price: 4.500,00 € EUR
 - [wild & lucky](https://sabrina-seck.de/products/wild-lucky): Unikat Acryl auf Leinwand/Keilrahmen Größe: 140 cm x 100 cm Im Wilden Westen gibt es nur einen Sheriff.Mit seinem treuen Freund beschützt er alle vor Banditen und Schurken.Er galoppiert wild durch die weiten Steppen des Wilden Westens und genießt es, frei und glücklich zu sein..:-)
-  Updated: 2026-12-17T15:20:43Z
+  Updated: 2026-12-23T08:44:47Z
   Vendor: Sabrina Seck
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0997/5437/7565/files/wildandlucky_1.jpg?v=1761323973
   Price: 4.500,00 € EUR
 - [you reap what you sow](https://sabrina-seck.de/products/you-reap-what-you-sow): Unikat Acryl und Stoff auf Leinwand/Keilrahmen Größe: 110 cm x 90 cm "Man erntet, was man sät" ist ein Sprichwort, was viele kennen und der Wahrheit ziemlich nahekommt. Dies trifft auf viele Bereiche zu. Dagobert hat das Richtige gesät und freut sich jetzt über seine Ernte. Doch nicht nur seine Samen sind magisch, sondern auch der Hintergrund dieses Werkes.Zuerst wurde die auf Keilrahmen aufgezogene Leinwand mit einem metallisch/farbigen Stoff beklebt. Dieser Stoff schimmert in bunten Farben, je nach Bewegung und Lichteinfall. Mal sind die Dollarscheine gut zu sehen und mal überwiegt der farbige Schimmer. Auf diesem Stoff wurde das Motiv mit Acryl gemalt und verleiht dem Werk etwas "magisches"...:-)
-  Updated: 2026-12-17T15:20:44Z
+  Updated: 2026-12-23T08:44:49Z
   Vendor: Sabrina Seck
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0997/5437/7565/files/youreapwhatyousow_1.jpg?v=1761325550
   Price: 3.200,00 € EUR
 - [don`t worry - just dance](https://sabrina-seck.de/products/don-t-worry-just-dance): Unikat Acryl auf Leinwand/Keilrahmen Größe: 100 cm x 80 cm Es gibt manchmal Momente im Leben, die einem Sorgen bereiten und den Alltag schwierig werden lassen. Es gibt jedoch auch viele Möglichkeiten, sich abzulenken, positiv zu denken und manche Sorgen einfach zu vergessen oder sich ihnen entgegenzustellen. Das können Familie oder Freunde sein. Oder man dreht die Musik auf, gibt sich ihr hin, um den Rhythmus zu fühlen, einfach zu tanzen und sich ins Gedächtnis zu rufen, wie schön das Leben eigentlich ist und dass es für fast jedes Problem eine Lösung gibt.Der Keilrahmen hat eine Tiefe von 8 cm.
-  Updated: 2026-12-17T15:20:45Z
+  Updated: 2026-12-23T08:44:50Z
   Vendor: Sabrina Seck
   Product Type: 
   Availability: Available
@@ -613,70 +613,70 @@
   Image: https://cdn.shopify.com/s/files/1/0997/5437/7565/files/Umbra_1.jpg?v=1761588344
   Price: 3.500,00 € EUR
 - [Olaf](https://sabrina-seck.de/products/olaf): Unikat Acryl auf Leinwand/Keilrahmen Größe: 80 cm x 80 cm In meinem Werk verschmelzen Ausdruckskraft und Realismus mit lebhaften Farben und dynamischer Textur. Acrylfarben, Marker und Kreide vereinen sich zu einem intensiven Blick, der die Seele einfängt. Ich wollte Emotion und Persönlichkeit eines Wesens offenbaren und gleichzeitig eine emotionale Verbindung schaffen. Diese Energie wird einem Zuhause Wärme und Charakter verleihen.
-  Updated: 2026-12-17T15:21:12Z
+  Updated: 2026-12-24T03:07:22Z
   Vendor: Sabrina Seck
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0997/5437/7565/files/Olaf_1.jpg?v=1761590747
   Price: 2.900,00 € EUR
 - [Mika](https://sabrina-seck.de/products/mika): Unikat Acryl auf Leinwand/Keilrahmen Größe: 100 cm x 70 cm Mika, ein wunderschöner Stubentiger..Durch Digitalsicherung und je nach Monitoreinstellung kann es zu leichten Farbabweichungen kommen.Ränder bemalt, somit ein sofortiges Aufhängen möglich.
-  Updated: 2026-12-17T15:21:13Z
+  Updated: 2026-12-24T03:07:24Z
   Vendor: Sabrina Seck
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0997/5437/7565/files/Mika_1.jpg?v=1761590957
   Price: 1.800,00 € EUR
 - [Shiva](https://sabrina-seck.de/products/shiva): Unikat Acryl auf Leinwand/Keilrahmen Größe: 80 cm x 80 cm Shiva - Der König unter den Tigern. Wenn auch seine weiße Färbung auf einen genetischen Defekt hindeutet und somit keine eigene Rasse darstellt, ist diese weiße Unterart des Bengalischen Tigers nicht weniger majestätisch. Ganz im Gegenteil. Umso seltener ist dieses tolle Tier in freier Wildbahn anzutreffen.
-  Updated: 2026-12-17T15:21:13Z
+  Updated: 2026-12-24T03:07:26Z
   Vendor: Sabrina Seck
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0997/5437/7565/files/Shiva_1.jpg?v=1761591290
   Price: 3.200,00 € EUR
 - [Felix](https://sabrina-seck.de/products/felix): Unikat Acryl auf Leinwand/Keilrahmen Größe: 80 cm x 80 cm Was mag wohl durch Felix pelzigen Kopf gehen, wenn er nach einer gelungenen Jagt sich die Pfötchen leckt und interessiert in den Himmel schaut?Sind es die Sterne, die sein Interesse wecken oder genießt er einfach den lauen Wind, der durch sein Fell weht? Wir können nur vermuten, was ihn so verträumt schauen lässt und genießen selbst den Anblick seines ausdrucksstarken Pelzgesichts.
-  Updated: 2026-12-17T15:21:14Z
+  Updated: 2026-12-24T03:07:28Z
   Vendor: Sabrina Seck
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0997/5437/7565/files/Felix_1.jpg?v=1761592146
   Price: 2.200,00 € EUR
 - [Kian](https://sabrina-seck.de/products/kian): Unikat Acryl auf Leinwand/Keilrahmen Größe: 80 cm x 80 cm Auf samtweichen Pfoten kommt der schneeweiße Kater Kian daher. Schnurrend drückt er sich ans Bein, sein Schwanz wedelt fordernd hin und her. Seine Augen, so groß wie zwei Monde und von einem tiefen blau, schauen einem bis tief in die Seele. Wer kann dem Drang schon widerstehen, ihm sein samtweiches Fell zu streicheln und sich der Nähe zwischen Mensch und Tier hinzugeben?
-  Updated: 2026-12-17T15:21:14Z
+  Updated: 2026-12-24T03:07:29Z
   Vendor: Sabrina Seck
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0997/5437/7565/files/Kian_1.jpg?v=1761592422
   Price: 2.200,00 € EUR
 - [Byakko](https://sabrina-seck.de/products/byakko): Unikat Acryl auf Leinwand/Keilrahmen Größe: 120 cm x 100 cm Byakko bedeutet "weißer Tiger".Byakko ist ein himmlischer weißer Tiger, der sieben der 28 chinesischen Sternbilder umfasst und somit ein Viertel des Himmels einnimmt.
-  Updated: 2026-12-17T15:21:15Z
+  Updated: 2026-12-24T03:07:30Z
   Vendor: Sabrina Seck
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0997/5437/7565/files/byakko.jpg?v=1761592807
   Price: 3.700,00 € EUR
 - [alertness](https://sabrina-seck.de/products/alertness): Unikat Acryl auf Leinwand/Keilrahmen Größe: 120 cm x 120 cm In meinem Werk habe ich kräftige Akrylfarben genutzt, um drei majestätische Großkatzen auf eine lebendige, fast surreale Weise darzustellen. Die Kombination von abstrakten und realistischen Stilen betont die Einzigartigkeit und Stärke jeder Katze. Die lebendigen Farben und dynamischen Spritzer drücken Energie und Lebenskraft aus, die jede Umgebung beleben. Dieses Gemälde symbolisiert die wachsame und kraftvolle Natur der Großkatzen, und bringt ein fesselndes und energetisches Element in jeden Raum.
-  Updated: 2026-12-17T15:21:15Z
+  Updated: 2026-12-24T03:07:40Z
   Vendor: Sabrina Seck
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0997/5437/7565/files/alertness_1.jpg?v=1761594039
   Price: 5.200,00 € EUR
 - [silent power](https://sabrina-seck.de/products/silent-power): Unikat Acryl auf Leinwand/Keilrahmen Größe: 100 cm x 100 cm Der Tiger ist die größte Katze der Welt. Sie ist nicht nur atemberaubend schön, sondern auch ein Raubtier, was leider gefährdet ist. In diesem Gemälde wollte ich die kraftvolle Stille und die majestätische Ausstrahlung eines Tigers einfangen. Die dynamischen, fast chaotischen Spritzer um den Tiger herum unterstreichen seine wilde Natur und die intensive Präsenz seiner Erscheinung. Mit abstrakten und realistischen Elementen lade ich den Betrachter ein, die emotionale Tiefe und die physische Schönheit dieser ehrfürchtigen Kreatur zu spüren. Dieses Kunstwerk vermittelt ein Gefühl von kraftvoller Ruhe und erhebender Energie für jeden Raum
-  Updated: 2026-12-17T15:21:16Z
+  Updated: 2026-12-24T03:07:33Z
   Vendor: Sabrina Seck
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0997/5437/7565/files/silentpower_1.jpg?v=1761594451
   Price: 3.900,00 € EUR
 - [greeting](https://sabrina-seck.de/products/greeting): Unikat Acryl auf Leinwand/Keilrahmen Größe: 100 cm x 100 cm Der Löwe ist die zweitgrößte Katze der Welt und lebt in Rudeln. Zum Sozialverhalten der großen und traumhaft schönen Raubkatzen gehört das gegenseitige Austauschen des Rudelgeruches, auch "Greeting" genannt. Dies erreichen sie durch das gegenseitige Kopf- und Körperreiben.Durch Digitalisierung und je nach Monitoreinstellung kann es zu leichten Farbabweichungen kommen.
-  Updated: 2026-12-17T15:21:16Z
+  Updated: 2026-12-24T03:07:35Z
   Vendor: Sabrina Seck
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0997/5437/7565/files/lionlove_1.jpg?v=1761596340
   Price: 3.700,00 € EUR
 - [king size](https://sabrina-seck.de/products/king-size): Unikat Acryl auf Leinwand/Keilrahmen Größe: 100 cm x 100 cm In diesem Werk habe ich die majestätische Kraft und innere Wildheit des Löwen mit einer Explosion aus Farben eingefangen. Durch die Mischung aus abstrakten und realistischen Elementen wollte ich zeigen, wie lebendig und vielschichtig auch eine tierische Persönlichkeit sein kann. Die leuchtenden Farben bringen Energie und Dynamik in jeden Raum und erinnern daran, mutig und stolz durchs Leben zu gehen, so wie stets der Löwe.
-  Updated: 2026-12-17T15:21:17Z
+  Updated: 2026-12-24T03:07:35Z
   Vendor: Sabrina Seck
   Product Type: 
   Availability: Available
@@ -739,21 +739,21 @@
   Image: https://cdn.shopify.com/s/files/1/0997/5437/7565/files/love_2.jpg?v=1761829848
   Price: 3.800,00 € EUR
 - [Catwoman reloaded](https://sabrina-seck.de/products/catwoman-reloaded): Unikat Acryl auf Leinwand/Keilrahmen Größe: 110 cm x 110 cm Catwoman kommt mit neu aufgeladenem Selbstbewusstsein und Kampfgeist zurück. Nach einer kurzen Auszeit ist sie bereit für neue Aufgaben und Herausforderungen.
-  Updated: 2026-12-17T15:21:24Z
+  Updated: 2026-12-23T08:44:53Z
   Vendor: Sabrina Seck
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0997/5437/7565/files/catwomanreloaded_1.jpg?v=1761843251
   Price: 4.500,00 € EUR
 - [kitty care](https://sabrina-seck.de/products/kitty-care): Unikat Acryl und Resin auf Holzleinwand Größe: 100 cm x 70 cm Auch Kitty braucht ihre Katzenpflege, ganz besonders nach der Jagd...:-)Das Werk wurde auf einer Holzleinwand mit Acryl gemalt und mit UV-beständigen Epodex-Resin überzogen.Das Epodex wirkt, als wäre das Werk hinter einer Glasscheibe. Dementsprechende Spiegelungen beim Fotografieren waren somit leider nicht zu vermeiden.
-  Updated: 2026-12-17T15:21:25Z
+  Updated: 2026-12-23T08:44:54Z
   Vendor: Sabrina Seck
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0997/5437/7565/files/kittycare_1.jpg?v=1761846612
   Price: 3.500,00 € EUR
 - [see you later](https://sabrina-seck.de/products/see-you-later): Unikat Acryl und Resin auf Leinwand/Keilrahmen Größe: 90 cm x 90 cm Die Katze ist nicht nur ein Ass in der Jagd, sondern auch im Rachefeldzug. Ist ihre Rache am geplanten Tag nicht möglich, handelt sie frei nach dem Motto: Aufgeschoben ist nicht aufgehoben. Bis später...:-)Die Arbeit habe ich mit einer Schicht Harz überzogen. Das hinterlässt einen wunderbaren Glanz, ähnlich wie bei einer Glasscheibe.
-  Updated: 2026-12-17T15:21:25Z
+  Updated: 2026-12-23T08:44:54Z
   Vendor: Sabrina Seck
   Product Type: 
   Availability: Available
@@ -767,35 +767,35 @@
   Image: https://cdn.shopify.com/s/files/1/0997/5437/7565/files/daydream_2_-1.jpg?v=1761848003
   Price: 4.100,00 € EUR
 - [cat in love](https://sabrina-seck.de/products/cat-in-love): Unikat Acryl auf Leinwand/Keilrahmen Größe: 140 cm x 140 cm Inspiriert von Comics und Popkultur, fängt dieses Gemälde intensiv die Emotionen einer romantischen Dynamik ein, denn die beiden können sich der gegenseitigen Anziehungskraft nicht entziehen. Die Figuren stehen für Leidenschaft und Stärke, eingebunden in die Realität mit einem Hauch von Realismus. Mein Werk strahlt Energie aus und bringt lebendige Farben und Liebe ins Zuhause.Das Werk wurde mit Harz überzogen und verleiht ihm zusätzliche Exklusivität.
-  Updated: 2026-12-17T15:21:26Z
+  Updated: 2026-12-23T08:44:55Z
   Vendor: Sabrina Seck
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0997/5437/7565/files/catinlove_1_kleinn.jpg?v=1761854287
   Price: 9.900,00 € EUR
 - [sunset cat](https://sabrina-seck.de/products/sunset-cat): Unikat Acryl auf Leinwand/Keilrahmen Größe: 150 cm x 150 cm In diesem Werk fange ich die Essenz einer faszinierenden Figur ein, eingetaucht in lebendige Farben, die einen kraftvollen Hintergrund bilden. Die dynamische Kombination aus Comic-Stil und futuristischer Ästhetik spiegelt eine zeitgemäße Pop-Art Vision wider. Acryl und Lack fließen zusammen, um die vibrierende Energie und starken Emotionen einzufangen. Diese Arbeit strahlt eine lebensbejahende Aura aus, die jeden Raum mit Spannung und Charisma erfüllen wird.Auch wenn die Katze eher im Dunkeln agiert, genießt sie die laue Wärme des Sonnenuntergangs.
-  Updated: 2026-12-17T15:21:26Z
+  Updated: 2026-12-23T08:44:55Z
   Vendor: Sabrina Seck
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0997/5437/7565/files/sunsetcat.jpg?v=1761931599
   Price: 9.900,00 € EUR
 - [ready to fight](https://sabrina-seck.de/products/ready-to-fight): Unikat Acryl und Resin auf Leinwand/Keilrahmen Größe: 140 cm x 100 cm In diesem Kunstwerk vermische ich Dynamik und Stärke, um eine lebhafte Emotion zu erwecken. Mit Acryl und Harz habe ich die kraftvolle Haltung der kämpferischen CAT dargestellt, die in der Tradition von Comics und Pop-Art steht. Die Verbindung von Realismus und figurativer Darstellung macht das Bild zu etwas Besonderem. Starke Kontraste und knallige Farben bringen Energie und Antrieb in jeden Raum. Es ist eine Ode an Mut und Entschlossenheit, an Selbstbewusstsein und an den Power der Frau.Das Harz als Abschlussversiegelung verleiht dem Werk einen exklusiven Glanz
-  Updated: 2026-12-17T15:21:27Z
+  Updated: 2026-12-23T08:44:56Z
   Vendor: Sabrina Seck
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0997/5437/7565/files/readytofight_1_-klein.jpg?v=1761934640
   Price: 7.900,00 € EUR
 - [Batman](https://sabrina-seck.de/products/batman): Unikat Acryl auf Leinwand/Keilrahmen Größe: 100 cm x 100 cm In meiner Arbeit wollte ich Kraft, Entschlossenheit und die düstere Aura von Batman einfangen, eingebettet in das lebendige Feuer eines Hintergrunds, der die Intensität der Comicwelt widerspiegelt. Die gleichnamige Uhr soll das Kunstwerk komplementieren. Die Verwendung von Acryl ermöglicht scharfe Kontraste und tiefe Farbsättigung, die das dramatische Flair und die pop-artistische Verve perfekt zur Geltung bringen. Dieses Bild wird in jedem Raum, in dem es hängt, ein kraftvolles Statement setzen und die Betrachter mit seiner energiegeladenen Präsenz faszinieren.
-  Updated: 2026-12-17T15:21:27Z
+  Updated: 2026-12-23T08:45:03Z
   Vendor: Sabrina Seck
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0997/5437/7565/files/BATMAN_1.jpg?v=1761938313
   Price: 3.900,00 € EUR
 - [hero dogs](https://sabrina-seck.de/products/hero-dogs): Unikat Acryl und Resin auf Leinwand/Keilrahmen Größe: 180 cm x 120 cm In dieser lebhaften Darstellung hat die Künstlerin zwei stolze Hunde in Superhelden-Kostümen verewigt. Ihre wachsamen Blicke, eingefangen in kräftigem Acryl unter einem Harz-Finish, symbolisieren Mut und Treue. Diese Arbeit vereint Comic-Stil mit realistischen Zügen, um jene unerschütterliche Verbindung zwischen Mensch und Tier zu feiern. Die Farben knallen förmlich von der Leinwand und bringen eine dynamische Energie in jeden Raum – ein Tribut an die heldenhaften Qualitäten unserer vierbeinigen Freunde.Das Werk in beeindruckender Größe wurde mit einer Resin-Schicht überzogen und ist aufhängefertig
-  Updated: 2026-12-17T15:21:28Z
+  Updated: 2026-12-23T08:44:56Z
   Vendor: Sabrina Seck
   Product Type: 
   Availability: Available
@@ -816,14 +816,14 @@
   Image: https://cdn.shopify.com/s/files/1/0997/5437/7565/files/stanundollie_1.jpg?v=1762181528
   Price: 2.600,00 € EUR
 - [Fidele](https://sabrina-seck.de/products/fidele): Unikat Acryl auf Leinwand/Keilrahme Größe: 80 cm x 120 cm Der Name Fidele bedeutet "Treu".Ränder bemalt, Aufhängen ohne Rahmung möglich.Durch Digitalisierung und je nach Monitorauflösung kann es zu leichten Farbabweichungen kommen.
-  Updated: 2026-12-17T15:21:34Z
+  Updated: 2026-12-27T01:34:00Z
   Vendor: Sabrina Seck
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0997/5437/7565/files/fidele.png?v=1762278848
   Price: 3.500,00 € EUR
 - [Milagro](https://sabrina-seck.de/products/milagro): Unikat Acryl auf Leinwand/Keilrahmen Größe: 100 cm x 100 cm Milagro bedeutet "Wunder". Stiere sind imposante, kräftige und starke Tiere, gepaart mit innerer Ruhe und Freundlichkeit. Die Verwendung von kräftigen, leuchtenden Acrylfarben betont die rohe Energie und das unbändige Wesen des Tieres, spielerisch umgesetzt durch dynamische Farbspritzer und fließende Linien. Diese Komposition ist nicht einfach nur ein Bild; es ist ein Feuerwerk der Gefühle, das jede Umgebung mit Kraft und Farbe bereichert.
-  Updated: 2026-12-17T15:21:35Z
+  Updated: 2026-12-27T01:33:59Z
   Vendor: Sabrina Seck
   Product Type: 
   Availability: Available
@@ -879,21 +879,21 @@
   Image: https://cdn.shopify.com/s/files/1/0997/5437/7565/files/igor.jpg?v=1762715810
   Price: 2.900,00 € EUR
 - [spirit](https://sabrina-seck.de/products/spirit): Unikat Acryl auf Leinwand/Keilrahmen Größe: 140 cm x 120 cm Es gibt fast nichts Schöneres, als der Anblick eines Pferdes. Sie in Bewegung zu sehen, wie sich jeder einzelner Muskel bewegt und wie elegant sie dabei bleiben, ist beinahe unvergleichlich.
-  Updated: 2026-12-17T15:21:44Z
+  Updated: 2026-12-27T01:34:01Z
   Vendor: Sabrina Seck
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0997/5437/7565/files/spirit1-singulart.png?v=1763039103
   Price: 2.900,00 € EUR
 - [Melrose](https://sabrina-seck.de/products/melrose): Unikat Acryl auf Leinwand/Keilrahmen Größe: 100 cm x 70 cm Das Pferd ist immer wieder eine Freude, es zu malen. Die spielenden Muskeln, die majestätische Größe, die im Wind wehende Mähne. Eine wunderbare Schöpfung...
-  Updated: 2026-12-17T15:21:45Z
+  Updated: 2026-12-27T01:34:01Z
   Vendor: Sabrina Seck
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0997/5437/7565/files/Melrose_1.jpg?v=1763039669
   Price: 2.000,00 € EUR
 - [Balios](https://sabrina-seck.de/products/balios): Unikat Acryl auf Leinwand/Keilrahmen Größe: 160 cm x 100 cm Mythen und Legenden versprühen eine Faszination, der man kaum entgehen kann. So ist auch Balios ein mythologisches Pferd. Balios gehörte Achilles und war Sohn des Westwindes Zephyr.
-  Updated: 2026-12-17T15:21:45Z
+  Updated: 2026-12-27T01:34:01Z
   Vendor: Sabrina Seck
   Product Type: 
   Availability: Available
@@ -921,77 +921,77 @@
   Image: https://cdn.shopify.com/s/files/1/0997/5437/7565/files/winterwonderalnd2_1.jpg?v=1763045383
   Price: 1.900,00 € EUR
 - [colorful stripes](https://sabrina-seck.de/products/colorful-stripes): Unikat Acryl auf Leinwand/Keilrahmen Größe: 140 cm x 120 cm Dieses Werk kann in zwei Varianten aufgehängt werden. Entweder sind die farbigen Streifen horizontal oder vertikal zu betrachten. Doch egal, welche Variante zum Tragen kommt, dieses farbige Werk bringt die Wände zum Strahlen.
-  Updated: 2026-12-18T02:11:15Z
+  Updated: 2026-12-27T01:34:01Z
   Vendor: Sabrina Seck
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0997/5437/7565/files/colorfulstripes_1.jpg?v=1763045960
   Price: 3.900,00 € EUR
 - [sunrise in the forest](https://sabrina-seck.de/products/sunrise-in-the-forest): Unikat Acryl auf Leinwand/Keilrahmen Größe: 70 cm x 120 cm Es ist früh am morgen, die Sonne ist gerade aufgegangen. Die Strahlen erhellen soeben das dichte Gestrüpp des Waldes. Der Morgennebel schlängelt durch das Geäst wie ein unsichtbarer Geist. Die ersten Vögel singen ihr Lied, der Tau glitzert in der Helligkeit der ersten Sonnenstrahlen. Der Wald erwacht zum Leben....
-  Updated: 2026-12-18T02:11:15Z
+  Updated: 2026-12-27T01:34:01Z
   Vendor: Sabrina Seck
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0997/5437/7565/files/sunriseintheforest_1.jpg?v=1763046300
   Price: 2.400,00 € EUR
 - [playground](https://sabrina-seck.de/products/playground): Unikt Acryl auf Leinwand/Keilrahmen Größe: 75 cm x 115 cm Die Sonne scheint, die saftig grüne Wiese ist übersät mit Blumen, die Vögel singen ihr Lied. Man hört Kinder spielen, Hunde bellen, Menschen reden oder lachen. Die Luft ist erfüllt mit Harmonie und Glück. Jeder genießt den Augenblick, den lauwarmen Wind, den Duft der Natur, die in ihren schönsten Farben leuchtet.
-  Updated: 2026-12-18T02:11:16Z
+  Updated: 2026-12-27T01:34:01Z
   Vendor: Sabrina Seck
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0997/5437/7565/files/playground_1.jpg?v=1763046747
   Price: 2.600,00 € EUR
 - [city lights](https://sabrina-seck.de/products/city-lights): Unikat Acryl auf Leinwand/Keilrahmen Größe: 70 cm x 100 cm Reklame, Laternen und Ampeln. Lichter, die die Geschäfte von innen heraus beleuchten. Blinkende Schilder, die einen zum Eintreten animieren. Brennendes Licht, aus den Häusern auf die Straße strahlt. Aus der Ferne betrachtet einen Schauspiel vieler Farben, die eine Stadt wie eine Kirmes erscheinen lassen.
-  Updated: 2026-12-18T02:11:16Z
+  Updated: 2026-12-27T01:34:01Z
   Vendor: Sabrina Seck
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0997/5437/7565/files/citylights_1.jpg?v=1763054943
   Price: 1.900,00 € EUR
 - [theatre](https://sabrina-seck.de/products/theatre): Unikat Acryl auf Leinwand/Keilrahmen Größe: 70 cm x 100 cm Der Vorhang geht auf, das Publikum applaudiert und warten gespannt auf das, was sich ihnen zeigen wird. Die Scheinwerfer erleuchten die Bühne, die Anspannung steigt. Die Musik beginnt zu spielen, die Kulisse wird heruntergefahren, eine liebliche Stimme erfüllt den Saal und die Gedanken lösen sich aus ihrem Teufelskreis des Alltags.
-  Updated: 2026-12-18T02:11:17Z
+  Updated: 2026-12-27T01:34:01Z
   Vendor: Sabrina Seck
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0997/5437/7565/files/theatre_1.jpg?v=1763055279
   Price: 2.200,00 € EUR
 - [past shadows](https://sabrina-seck.de/products/past-shadows): Unikat Acryl auf Leinwand/Keilrahmen Größe: 60 cm x 60 cm In diesem expressiven Acrylgemälde verschmelze ich kräftige Farben mit dynamischen Bewegungen, um eine kraftvolle emotionale Wirkung zu erzeugen. Das Werk spielt mit der Idee von Licht und Dunkelheit, der Vergangenheit und dem möglichen Neuanfang. Die leuchtenden Gelb-, Rot- und Orangetöne stehen im Kontrast zu tiefem Schwarz und Weiß und laden den Betrachter ein, eigene Emotionen und Gedanken zu reflektieren. Dieses Bild bringt Energie und Inspiration in jedes Heim.
-  Updated: 2026-12-18T02:11:17Z
+  Updated: 2026-12-27T01:34:02Z
   Vendor: Sabrina Seck
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0997/5437/7565/files/pastshadows_1.jpg?v=1763055678
   Price: 1.900,00 € EUR
 - [am Hafen](https://sabrina-seck.de/products/am-hafen): Unikat Acryl auf Leinwand/Keilrahmen Größe: 70 cm x 100 cm In diesem Werk habe ich die pulsierende Energie eines belebten Hafens durch abstrakte Acrylfarben eingefangen. Die intensiven Blau- und Rotnoten gegenüber den lebendigen Gelb- und Weißtönen reflektieren das Wirrwarr und die Dynamik des Ortes. Diese Komposition lädt dazu ein, sich in den Tiefen der Farben zu verlieren und die emotionale Bewegung, die der Hafen darstellt, zu spüren. In Ihrem Zuhause wird dieses Bild eine Aura von Energie und Inspiration ausstrahlen, die jeden Raum belebt.
-  Updated: 2026-12-18T02:11:18Z
+  Updated: 2026-12-27T01:34:01Z
   Vendor: Sabrina Seck
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0997/5437/7565/files/amhafen_1_-klein.jpg?v=1763055922
   Price: 2.200,00 € EUR
 - [sunset](https://sabrina-seck.de/products/sunset): Unikat Acryl auf Leinwand/Keilrahmen Größe: 70 cm x 120 cm Dieses Werk strahlt in voller Farbenpracht und spielt mit dem Licht. Es erinnert an einen Sonnenuntergang, der die Welt in eine Farbpalette taucht und Töne hervorbringt, so schön wie sie in der Natur nur sein können.
-  Updated: 2026-12-18T02:11:18Z
+  Updated: 2026-12-27T01:34:01Z
   Vendor: Sabrina Seck
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0997/5437/7565/files/sunset_1.jpg?v=1763056685
   Price: 2.900,00 € EUR
 - [Winter am See](https://sabrina-seck.de/products/winter-am-see): Unikat Acryl auf Leinwand/Keilrahmen Größe: 50 cm x 50 cm Mit Acrylfarben habe ich hier eine abstrakte Winterlandschaft am See geschaffen, die Ruhe und Kälte zugleich einfängt. Die kühlen Blautöne und das zarte Weiß spiegeln das stille Wasser und den frostigen Himmel wider, während die dunklen Nuancen und orangefarbene Akzente Energie und Leben unter der Oberfläche zeigen. Der Nebel hält sich hartneckig. Dieses Werk bringt eine friedvolle, zugleich dynamische Atmosphäre in jeden Raum.
-  Updated: 2026-12-18T02:11:19Z
+  Updated: 2026-12-27T01:34:02Z
   Vendor: Sabrina Seck
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0997/5437/7565/files/winteramsee_1_-klein.jpg?v=1763057606
   Price: 1.600,00 € EUR
 - [hinterm Horizont](https://sabrina-seck.de/products/hinterm-horizont): Unikat Acryl auf Leinwand/Keilrahmen Größe: 60 cm x 80 cm In diesem Werk habe ich mit kräftigen Acrylfarben meine Gefühle in eine abstrakte Form gebracht. Die lebendigen Rot-, Blau- und Gelbtöne strahlen Energie und Leben aus, als ob ein Horizont voller Möglichkeiten vor einem liegt. Es soll Mut machen, das Unbekannte zu erkunden und mit Optimismus in die Zukunft zu blicken. Dieses Bild bringt Dynamik und positive Kraft in jeden Raum.
-  Updated: 2026-12-18T02:11:19Z
+  Updated: 2026-12-27T01:34:01Z
   Vendor: Sabrina Seck
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0997/5437/7565/files/hintermHorizont_1_-klein.jpg?v=1763057924
   Price: 1.600,00 € EUR
 - [into the light](https://sabrina-seck.de/products/into-the-light): Unikat Acryl auf Leinwand/Keilrahmen Größe: 90 cm x 110 cm In diesem Werk verschmelzen kräftige Farben und dynamische Striche zu einem lebendigen Ausdruck urbaner Energie und Emotionen. Ich habe Akryl benutzt, um diese Szenerie mit einer Baumstruktur in der Mitte, umspielt von energiegeladenen Gelb- und Orangetönen und durchzogen von schwarz-weißen Elementen, die Kontrast und Tiefenwirkung erzeugen, zu gestalten. Dieses Bild soll ein Gefühl der Bewegung und des stetigen Wandels in modernen städtischen Umgebungen einfangen und reflektieren. Es wird eine lebendige und begeisternde Energie in jedes Zuhause bringen.
-  Updated: 2026-12-18T02:11:19Z
+  Updated: 2026-12-27T01:34:02Z
   Vendor: Sabrina Seck
   Product Type: 
   Availability: Available
@@ -1040,7 +1040,7 @@
   Image: https://cdn.shopify.com/s/files/1/0997/5437/7565/files/wonderfulday_1_-klein.jpg?v=1767604562
   Price: 3.200,00 € EUR
 - [Mithras](https://sabrina-seck.de/products/mithras): Unikat Acryl auf Leinwand/Keilrahmen Größe: 100 cm x 120 cm Mithras ist ein göttlicher Name, der in Verbindung mit dem Stier steht.Dieses Werk ist voller Energie und Kraft, die ich mit lebendigen Acrylfarben zum Ausdruck bringen wollte. Der Stier symbolisiert Stärke und Leidenschaft, während die expressiven Farbspritzer und abstrakten Elemente den impulsiven, ungezügelten Kampfgeist widerspiegeln. Es soll Ihren Raum mit Dynamik und Entschlossenheit erfüllen, fast als käme dieser lebendige Puls direkt zu Ihnen nach Hause. Ein aufregendes Zusammenspiel von Realismus und Pop-Art, das Emotionen weckt!
-  Updated: 2026-12-18T02:11:24Z
+  Updated: 2026-12-27T01:34:02Z
   Vendor: Sabrina Seck
   Product Type: 
   Availability: Available
@@ -1061,7 +1061,7 @@
   Image: https://cdn.shopify.com/s/files/1/0997/5437/7565/files/Bonnie_1_-klein.jpg?v=1772193202
   Price: 3.900,00 € EUR
 - [Paulchen first...](https://sabrina-seck.de/products/paulchen-first): Unikat Acryl auf Leinwand/Keilrahmen Größe: 140 cm x 80 cm Dieses Werk zeigt Paulchen in seiner coolsten, stylischsten Version – ein Zeichen von Selbstbewusstsein und Charme. So hat er sich das Statement des US-Präsidenten zu Eigen gemacht. Und manchmal sollten wir das auch tun und einfach an uns selbst denken...:-)Die knalligen Farben und Comic-Elemente strahlen Lebensfreude und Energie aus, während die Pop-Art-Ästhetik dem Bild einen frechen und modernen Flair verleiht. Mit viel Spaß habe ich Dynamik und Witz eingefangen, die deinem Raum eine lebendige, positive Atmosphäre verleihen werden!
-  Updated: 2026-12-18T02:11:26Z
+  Updated: 2026-12-23T08:44:56Z
   Vendor: Sabrina Seck
   Product Type: 
   Availability: Available
@@ -1089,7 +1089,7 @@
   Image: https://cdn.shopify.com/s/files/1/0997/5437/7565/files/kings_1_-klein.jpg?v=1775052829
   Price: 7.900,00 € EUR
 - [Hydra Evolution IV](https://sabrina-seck.de/products/hydra-evolution-iv): Unikat Acryl auf Leinwand/Keilrahmen Größe: 120 cm x 120 cm Mit Acryl und Blattgold habe ich in diesem Werk pure Lebendigkeit eingefangen. Jede Farbe strahlt Emotionen aus, die sich wild um das Gesicht winden – eine Explosion von Individualität und Kraft. Die Verbindung von abstrakten Formen und figurativer Darstellung symbolisiert innere Freiheit und die Schönheit des Andersseins. Dieses Bild bringt Energie und positive Dynamik in jeden Raum, den es füllt.
-  Updated: 2026-12-18T02:11:28Z
+  Updated: 2026-12-27T01:34:02Z
   Vendor: Sabrina Seck
   Product Type: 
   Availability: Available
@@ -1110,14 +1110,14 @@
   Image: https://cdn.shopify.com/s/files/1/0997/5437/7565/files/HydraXXII_1_-klein.jpg?v=1775648798
   Price: 5.500,00 € EUR
 - [serielles Unikat - longing fly](https://sabrina-seck.de/products/serielles-unikat-longing-fly): Bild "longing fly" (2026, serielles Unikat), gerahmt Limitierte Auflage 50 Exemplare, nummeriert und handsigniert, mit Zertifikat. Gerahmt in naturfarbener Massivholzleiste mit Schattenfuge. Größe: ca. 63 cm x 63 cm Serielles Unikat, 2026. Jedes Exemplar ist einzigartig. Ich überarbeite nachträglich jedes Bild mit Acrylfarbe, so dass individuelle farbliche oder erhabene Akzente entstehen. Bei diesem Werk werde ich die Farbspritzer sowie die geraden Linien erneut auf Leinwand bringen.Edition im Fine Art Giclée-Verfahren direkt auf Künstlerleinwand übertragen und auf Keilrahmen gespannt. Von mir mit Acrylfarbe handüberarbeitet. Original: 2026, Acryl auf Leinwand, Format 100 x 100 cm.
-  Updated: 2026-12-18T02:11:29Z
+  Updated: 2026-12-27T01:34:03Z
   Vendor: Sabrina Seck
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0997/5437/7565/files/longingtofly_1_1.jpg?v=1775934410
   Price: 690,00 € EUR
 - [serielles Unikat - Hydra Evolution IV](https://sabrina-seck.de/products/hydra-evolution-iv-1): Bild "Hydra Evolution IV" (2025, serielles Unikat), gerahmt Limitierte Auflage 50 Exemplare, nummeriert und handsigniert, mit Zertifikat. Gerahmt in naturfarbener Massivholzleiste mit Schattenfuge. Größe: ca. 63 cm x 63 cm Serielles Unikat, 2025. Jedes Exemplar ist einzigartig. Ich überarbeite nachträglich jedes Bild mit goldenem Blattmetall, so dass auch der Hintergrund beim Druck ebenso goldfarbend glänzt wie das Original. Edition im Fine Art Giclée-Verfahren direkt auf Künstlerleinwand übertragen und auf Keilrahmen gespannt. Von mir mit Acrylfarbe handüberarbeitet. Original: 2025, Acryl auf Leinwand, Format 120 x 120 cm.
-  Updated: 2026-12-18T02:11:29Z
+  Updated: 2026-12-27T01:34:02Z
   Vendor: Sabrina Seck
   Product Type: 
   Availability: Available
@@ -1131,28 +1131,28 @@
   Image: https://cdn.shopify.com/s/files/1/0997/5437/7565/files/HydraXXII_1_-klein.jpg?v=1775648798
   Price: 690,00 € EUR
 - [serielles Unikat - kindred soul](https://sabrina-seck.de/products/serielles-unikat-kindred-soul): Bild "kindred soul" (2026, serielles Unikat), gerahmt Limitierte Auflage 50 Exemplare, nummeriert und handsigniert, mit Zertifikat. Gerahmt in naturfarbener Massivholzleiste mit Schattenfuge. Größe: ca. 63 cm x 63 cm Serielles Unikat, 2026. Jedes Exemplar ist einzigartig. Ich überarbeite nachträglich jedes Bild mit Acrylglitzer (gold oder silberfarbend), so dass das wunderschöne Funkeln nicht nur auf dem Original, sondern auch auf Deinem Druck vorhanden ist. Edition im Fine Art Giclée-Verfahren direkt auf Künstlerleinwand übertragen und auf Keilrahmen gespannt. Von mir mit Acrylfarbe handüberarbeitet. Original: 2026, Acryl auf Leinwand, Format 110 x 110 cm.
-  Updated: 2026-12-18T02:11:30Z
+  Updated: 2026-12-27T01:34:03Z
   Vendor: Sabrina Seck
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0997/5437/7565/files/kindredsouls_1_-klein_34030fab-d4a3-42a8-8218-10879e15073f.jpg?v=1775938122
   Price: 690,00 € EUR
 - [serielles Unikat - the moment](https://sabrina-seck.de/products/serielles-unikat-the-moment): Bild "the moment" (2026, serielles Unikat), gerahmt Limitierte Auflage 50 Exemplare, nummeriert und handsigniert, mit Zertifikat. Gerahmt in naturfarbener Massivholzleiste mit Schattenfuge. Größe: ca. 63 cm x 63 cm Serielles Unikat, 2026. Jedes Exemplar ist einzigartig. Ich überarbeite nachträglich jedes Bild mit Acrylfarbe, so das individuelle farbliche Azente entstehen.. Edition im Fine Art Giclée-Verfahren direkt auf Künstlerleinwand übertragen und auf Keilrahmen gespannt. Von mir mit Acrylfarbe handüberarbeitet. Original: 2025, Acryl auf Leinwand, Format 90 x 90 cm.
-  Updated: 2026-12-18T02:11:31Z
+  Updated: 2026-12-27T01:34:02Z
   Vendor: Sabrina Seck
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0997/5437/7565/files/themoment-klein.jpg?v=1775938862
   Price: 690,00 € EUR
 - [serielles Unikat - Hydra XXI](https://sabrina-seck.de/products/serielles-unikat-hydra-xxi): Bild "Hydra XXI" (2025, serielles Unikat), gerahmt Limitierte Auflage 50 Exemplare, nummeriert und handsigniert, mit Zertifikat. Gerahmt in naturfarbener Massivholzleiste mit Schattenfuge. Größe: ca. 63 cm x 63 cm Serielles Unikat, 2025. Jedes Exemplar ist einzigartig. Serielles Unikat, 2026. Jedes Exemplar ist einzigartig. Ich überarbeite nachträglich die Konturen mit Acrylicliner oder Acrylmarker, so dass jeder Druck individuell und ein Unikat ist.Edition im Fine Art Giclée-Verfahren direkt auf Künstlerleinwand übertragen und auf Keilrahmen gespannt. Von mir mit Acrylfarbe handüberarbeitet. Original: 2025, Acryl auf Leinwand, Format 120 x 120 cm.
-  Updated: 2026-12-18T02:11:31Z
+  Updated: 2026-12-27T01:34:03Z
   Vendor: Sabrina Seck
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0997/5437/7565/files/HydraXXI_1_-klein_f7fb049e-f9e5-42a9-8919-34ae8ac8dd19.jpg?v=1775939320
   Price: 690,00 € EUR
 - [flying force](https://sabrina-seck.de/products/flying-force): Unikat Acryl auf Leinwand/Keilrahmen Größe: 150 cm x 100 cm In diesem Werk habe ich mich vom Stil her an meine Hydra-Serie gelehnt. Ich habe die majestätischen Vögel vereint, um Stärke und Freiheit auszudrücken. Mit leuchtenden Acrylfarben und dynamischen Linien verschmelzen abstrakte und figurative Elemente, die Energie und Lebendigkeit vermitteln. Dieses Bild bringt eine wilde, beflügelnde Kraft in jeden Raum, die Mut und Entschlossenheit entfacht. Es soll inspirieren und die Seele beflügeln!
-  Updated: 2026-12-18T02:11:32Z
+  Updated: 2026-12-24T03:07:37Z
   Vendor: Sabrina Seck
   Product Type: 
   Availability: Available
@@ -1383,7 +1383,7 @@
   Image: https://cdn.shopify.com/s/files/1/0997/5437/7565/files/unbridled_spirit_1_-klein.jpg?v=1797419931
   Price: 9.900,00 € EUR
 - [beyond words - Ausdrucksstarkes Frauenporträt in moderner Pop-Art](https://sabrina-seck.de/products/beyond-words-ausdrucksstarkes-frauenportrat-in-moderner-pop-art): Unikat Acrylfarbe auf Leinwand/Keilrahmen Größe: 80 cm x 80 cm Nicht jeder Gedanke braucht Worte. Manchmal genügt ein einziger Blick, um mehr auszudrücken, als Sprache vermitteln kann. Mit "Beyond words" erschafft die Künstlerin Sabrina Seck ein modernes Frauenporträt, das zwischen Selbstbewusstsein, Unnahbarkeit und emotionaler Tiefe balanciert. Der seitwärts gerichtete Blick lässt Raum für eigene Interpretationen und macht das Unausgesprochene zum Mittelpunkt des Werkes. Intensive Violett- und Magentatöne treffen auf leuchtendes Orange, strahlende Gelb und kühle Blaunuancen. Fließende Farbverläufe, dynamische Pinselstriche und expressive Konturen verbinden figurative Malerei mit Elementen zeitgenössischer PopArt. ein charakterstarkes Kunstwerk für Menschen, die Individualität, Persönlichkeit und emotionale Ausdruckskraft in moderner Kunst schätzen.
-  Updated: 2026-12-18T12:07:15Z
+  Updated: 2026-12-23T08:44:58Z
   Vendor: Sabrina Seck
   Product Type: 
   Availability: Available
@@ -1469,7 +1469,7 @@
 - [Versand -/Lieferbedingungen](https://sabrina-seck.de/pages/versand-lieferbedingungen): Ich versende weltweit kostenlos. Für den Versand ins nichteuropäische Ausland (z.B. USA; Kanada usw.): Die Werke werden vom Keilrahmen getrennt bzw...
   Updated: 2025-10-18T18:49:20Z
 - [Partnergalerien/Kooperationspartner](https://sabrina-seck.de/pages/partner): Kooperationspartner Kooperation mit Avantgarde Acoustic - Auf dem Weltmarkt führende Hornlautsprecher-Systeme Avantgarde Acoustic Ausgewählte Motiv...
-  Updated: 2026-12-16T09:44:28Z
+  Updated: 2026-12-20T18:19:56Z
 - [über mich](https://sabrina-seck.de/pages/uber-mich): VITA Die Leidenschaft für die Malerei begleitet mich seit meiner Kindheit. Bereits in der Grundschule konnte ich meine Lehrer und Mitschüler mit me...
   Updated: 2025-10-18T19:57:41Z
 - [Ausstellungen/Events](https://sabrina-seck.de/pages/ausstellungen-events): AUSSTELLUNGEN 2027 April 2027 World Art Dubai - (Ort und genaues Datum wird noch festgelegt) ______________________________________________________...
