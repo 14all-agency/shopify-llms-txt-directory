@@ -8,7 +8,7 @@
 - Timezone: Europe/Berlin
 - Created At: 2024-08-28T15:17:32Z
 - Contact Email: contact@gradefruit.com
-- Updated At: 2026-12-21T00:48:51.536Z
+- Updated At: 2026-12-28T00:53:10.181Z
 
 ## Products
 
@@ -148,7 +148,7 @@
     Availability: Available
     Price: $19.00 USD
 - [Cinematic V3 – Punchy Cinematic Colors](https://gradefruit.com/products/cinematic-v3): Expand your creative options with a brand new collection of punchy looks, each offering a unique cinematic touch.
-  Updated: 2026-12-17T17:35:49Z
+  Updated: 2026-12-22T19:25:28Z
   Vendor: GRADEFRUIT
   Product Type: LUTs
   Availability: Available
@@ -478,7 +478,7 @@
     Availability: Available
     Price: $19.00 USD
 - [Master Bundle – 500+ Cinematic LUTs and Lightroom Presets in One Collection](https://gradefruit.com/products/master-bundle): Not sure which pack fits your style? Get everything and explore the entire Gradefruit collection. Available as LUTs and Lightroom presets. FREE BONUS editing assets included when you opt for both, giving you more than 1,600 files!
-  Updated: 2026-12-17T17:35:58Z
+  Updated: 2026-12-27T21:36:35Z
   Vendor: GRADEFRUIT
   Product Type: Bundle
   Availability: Available
@@ -544,13 +544,13 @@
   Updated: 2026-12-16T22:18:25Z
   Total Products: 0
 - [LUTs](https://gradefruit.com/collections/luts): Transform your photos and videos with our premium LUT packs! Designed for photographers, videographers, and creators, our LUTs offer stunning color grading options to elevate your visuals effortlessly. Perfect for all skill levels!
-  Updated: 2026-12-16T22:18:25Z
+  Updated: 2026-12-23T12:17:26Z
   Total Products: 34
 - [Bundles](https://gradefruit.com/collections/bundles): Experience the incredible value and versatility of our bundles. Each bundle offers you a wide range of styles and looks to enhance your creative projects. Perfect for creatives who want a comprehensive set of color correction tools while benefiting from large bundle discounts. Everything works on desktop computers and mobile devices.
   Updated: 2026-12-16T22:18:26Z
   Total Products: 1
 - [Lightroom Presets](https://gradefruit.com/collections/lightroom-presets): Enhance your photos instantly with our professional Lightroom Presets! Designed for photographers of all levels, our presets deliver stunning edits with just one click. Perfect for creating vibrant, consistent, and polished images!
-  Updated: 2026-12-16T22:18:26Z
+  Updated: 2026-12-23T12:17:26Z
   Total Products: 34
 
 ## Store Pages
@@ -571,7 +571,7 @@
 ## Policies
 
 - [Privacy Policy](https://gradefruit.com/policies/privacy-policy)
-  Updated: 2026-12-15T16:24:31Z
+  Updated: 2026-12-23T20:04:37Z
 - [Shipping Policy](https://gradefruit.com/policies/shipping-policy)
   Updated: 2024-11-14T13:57:48Z
 - [Refund Policy](https://gradefruit.com/policies/refund-policy)
