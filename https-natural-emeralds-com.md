@@ -6,7 +6,7 @@
 - Timezone: Europe/Prague
 - Created At: 2023-05-17T10:22:34Z
 - Contact Email: eyezsayitall1@gmail.com
-- Updated At: 2026-12-20T01:12:10.236Z
+- Updated At: 2026-12-28T01:04:43.548Z
 
 ## Products
 
@@ -1009,7 +1009,14 @@
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0765/3405/5214/files/25_ct-swat-emerald-lot.jpg?v=1797245576
   Price: $280.00 USD
-[List Continued](https://natural-emeralds.com/a/llms-agent/llms.txt?shop=4759a1.myshopify.com&type=PRODUCTS&cursor=eyJsYXN0X2lkIjoxNTU2NTAwMDQ0MjE1OCwibGFzdF92YWx1ZSI6IjE1NTY1MDAwNDQyMTU4In0%3D)
+- [Swat Emerald Rough 84.70 ct | Natural Emeralds](https://natural-emeralds.com/products/84-carats-raw-emerald--for-lapidary): Explore an 84.70-carat Swat emerald rough parcel from Pakistan, with 1–12.70 ct pieces, minor oil  and potential for cabochons or collecting.
+  Updated: 2026-12-21T23:16:55Z
+  Vendor: Natural Emeralds
+  Product Type: Rough Emeralds
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0765/3405/5214/files/swat-emerald-crystal-raw.jpg?v=1797851658
+  Price: $1,700.00 USD
+[List Continued](https://natural-emeralds.com/a/llms-agent/llms.txt?shop=4759a1.myshopify.com&type=PRODUCTS&cursor=eyJsYXN0X2lkIjoxNTU4ODE1NDM3NjQ5NCwibGFzdF92YWx1ZSI6IjE1NTg4MTU0Mzc2NDk0In0%3D)
 
 ## Collections
 
@@ -1017,14 +1024,14 @@
   Updated: 2026-12-16T16:22:21Z
   Total Products: 16
 - [Rough Emerald Gemstones | Uncut Emerald Parcels](https://natural-emeralds.com/collections/natural-raw-emerald-stones): Sourcing natural raw emerald stones for cutting from Swat Emeralds, Panjshir, Colombian Emeralds, Zambian and more. Explore also Emerald Minerals / Crystals ethically sourced, untreated in varied sizes and qualities.
-  Updated: 2026-12-16T16:22:21Z
-  Total Products: 59
+  Updated: 2026-12-21T11:21:04Z
+  Total Products: 60
 - [Loose Emerald Stones](https://natural-emeralds.com/collections/natural-cut-loose-emerald-stones): Shop natural loose emerald stones — faceted, calibrated, and custom cut. Sourced from Swat, Panjshir, Zambia & Colombia. Wholesale & retail pricing available.
   Updated: 2026-12-16T16:22:21Z
   Total Products: 65
 - [Swat Emeralds](https://natural-emeralds.com/collections/natural-swat-emeralds): Shop vivid green Swat Emeralds — rough, loose, and cut stones sourced directly from Pakistan's Swat Valley. Wholesale & retail prices available.
-  Updated: 2026-12-16T16:22:22Z
-  Total Products: 73
+  Updated: 2026-12-21T11:21:04Z
+  Total Products: 74
 - [Panjshir Emeralds](https://natural-emeralds.com/collections/natural-panjshir-emeralds): Explore natural Panjshir Emeralds from Afghanistan — rough and loose stones with deep green clarity. Direct from mine, wholesale prices available.
   Updated: 2026-12-16T16:22:22Z
   Total Products: 37
@@ -1038,23 +1045,23 @@
   Updated: 2026-12-16T16:22:22Z
   Total Products: 7
 - [New Arrivals](https://natural-emeralds.com/collections/new-arrivals): Discover our latest emerald arrivals — freshly sourced rough and loose stones from Swat, Panjshir, Zambia & Colombia. Updated regularly, wholesale available.
-  Updated: 2026-12-16T16:22:22Z
-  Total Products: 67
+  Updated: 2026-12-21T11:21:04Z
+  Total Products: 68
 - [Emerald Jewelry](https://natural-emeralds.com/collections/emerald-jewelry): Shop handcrafted emerald jewelry set with natural stones from Swat, Panjshir, Colombia & Zambia. Rings, necklaces, earrings — custom orders welcome.
   Updated: 2026-12-16T16:22:22Z
   Total Products: 34
 - [All Natural Emerald Gemstones – Rough, Loose and Cut](https://natural-emeralds.com/collections/all-emeralds): Browse our full collection of natural emeralds — rough, loose, faceted, and jewelry. Sourced from Swat, Panjshir, Zambia, Colombia & more.
-  Updated: 2026-12-16T16:22:22Z
-  Total Products: 124
+  Updated: 2026-12-21T11:21:04Z
+  Total Products: 125
 - [Fine Mineral Specimens](https://natural-emeralds.com/collections/emerald-fine-specimens): Explore fine mineral specimens, emerald crystals on natural matrix, and Swat emerald parcels for mineral collections, display, and geological study.
   Updated: 2026-12-16T16:22:22Z
   Total Products: 10
 - [Emerald Crystals](https://natural-emeralds.com/collections/emerald-crystals): Emerald Crystals for Collectors and Lapidary Artists Explore emerald crystals with an eye for natural character, specimen appeal, and creative possibility. Whether you collect mineral specimens, shape cabochons, or assess rough for faceting, choosing a crystal starts with understanding what makes the individual piece interesting: its form, green color, transparency, inclusions, and condition. For collectors, a crystal’s appeal may lie in its recognizable faces, preserved termination, or relationship with the surrounding matrix. Lapidary artists look beyond the surface to consider workable areas and the shape a piece might support. If your main goal is cutting material rather than a display specimen, compare the options in our rough emerald gemstones collection. Choosing Emerald Crystals for Your Collection A beautiful specimen does not need to be flawless. Natural inclusions, growth features, and contrasting host rock can give emerald crystals their individual identity. When comparing pieces, review the stated dimensions and weight alongside photographs, and pay attention to any visible chips, broken ends, or repairs disclosed in the listing. To better understand the features you are examining, read our guide to emerald formation and internal crystal structure. Knowing how a crystal developed can add another layer of interest to a collector’s display. Emerald Crystals for Lapidary Work and Faceting Not every emerald crystal is suitable for faceting. A promising outer shape does not guarantee a clean interior, a particular finished weight, or a successful cutting result. Before choosing a piece for lapidary work, assess transparency, fracture placement, color distribution, dimensions, and the amount of usable material. Faceting candidates need enough sound, sufficiently transparent material for the planned design. Other pieces may be better considered for cabochons, carving, or preservation as specimens, depending on their condition. Our guide to evaluating a rough emerald before buying offers further reading for comparing potential purchases. Prefer a gemstone that has already been shaped and polished? Browse our loose emerald stones to explore finished alternatives. For crystals, use each individual listing’s specifications and disclosures rather than assuming every piece is cutting grade or untreated. Frequently Asked Questions About Emerald Crystals What should collectors look for in emerald crystals? Consider crystal form, color, visible growth features, termination condition, matrix, and overall presentation. Check the dimensions and any disclosed damage or repairs. The most appealing piece depends on whether you value an intact crystal, an interesting association, or a specimen from a documented locality. Can all emerald crystals be faceted? No. Faceting suitability depends on the usable transparent material inside the crystal, not just its weight or external appearance. Fractures, inclusions, and the planned cutting orientation can limit the finished result. Seek an experienced cutter’s assessment before buying a valuable specimen specifically for faceting. What is the difference between a collector specimen and faceting rough? A collector specimen is valued primarily for its natural appearance and mineralogical interest. Faceting rough is selected for its potential to produce a polished gemstone. A piece can have both qualities, but cutting permanently changes the crystal and may remove features that make it desirable as a specimen. How do I choose emerald crystals for cabochons or carving? Look for material with a shape, color, and sound working area suited to your design. Lower transparency does not automatically rule out a cabochon or carving, but fractures and structural weaknesses still matter. Plan the project around the individual piece rather than its total weight alone. Are emerald crystals always untreated? No. A natural crystal shape does not establish  status. Review the individual listing for  disclosures and any supporting laboratory documentation. If  information is not stated, ask for clarification before purchasing. How should I care for emerald crystal specimens? Handle specimens gently, protect exposed crystal edges, and store pieces separately to prevent knocks and abrasion. Avoid ultrasonic or steam cleaning and harsh chemicals. Cleaning should take account of the crystal’s condition, any treatments, and the surrounding matrix; seek specialist advice for fragile specimens.
-  Updated: 2026-12-16T16:22:22Z
-  Total Products: 29
+  Updated: 2026-12-21T11:21:04Z
+  Total Products: 30
 - [Cabbing Grade Rough Emeralds](https://natural-emeralds.com/collections/cabbing-rough-emeralds)
-  Updated: 2026-12-16T16:22:22Z
-  Total Products: 31
+  Updated: 2026-12-21T11:21:04Z
+  Total Products: 32
 - [Faceting Grade Rough Emeralds](https://natural-emeralds.com/collections/faceting-rough-emeralds)
   Updated: 2026-12-16T16:22:23Z
   Total Products: 40
@@ -1266,7 +1273,7 @@
 ## Policies
 
 - [Privacy Policy](https://natural-emeralds.com/policies/privacy-policy)
-  Updated: 2026-12-15T16:11:11Z
+  Updated: 2026-12-23T06:20:09Z
 - [Shipping Policy](https://natural-emeralds.com/policies/shipping-policy)
   Updated: 2025-02-22T18:54:47Z
 - [Refund Policy](https://natural-emeralds.com/policies/refund-policy)
