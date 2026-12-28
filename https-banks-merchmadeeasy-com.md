@@ -6,19 +6,19 @@
 - Timezone: America/Chicago
 - Created At: 2022-03-23T15:53:03Z
 - Contact Email: support@merchmadeeasy.com
-- Updated At: 2026-12-21T01:14:40.156Z
+- Updated At: 2026-12-28T01:22:09.366Z
 
 ## Products
 
 - [Serpentina Vinyl](https://banks.merchmadeeasy.com/products/serpentina-lp-white-pre-order): BANKS' 2022 vinyl, pressed on opaque white vinyl
-  Updated: 2026-12-16T15:01:53Z
+  Updated: 2026-12-26T04:07:17Z
   Vendor: BANKS
   Product Type: Vinyl
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0635/4403/3526/files/SerpentinaVinyl.png?v=1725389218
   Price: $34.98 USD
 - [Serpentina Hoodie - White](https://banks.merchmadeeasy.com/products/banks-white-hoodie): Front and back print with "Serpentina" artwork. 80/20 cotton/polyester blend fleece with 100% cotton face
-  Updated: 2026-12-16T15:01:54Z
+  Updated: 2026-12-24T14:40:00Z
   Vendor: BANKS
   Product Type: Hoodie
   Availability: Available
@@ -42,7 +42,7 @@
     Availability: Available
     Price: $39.00 USD
 - [Eyes Tee](https://banks.merchmadeeasy.com/products/eyes-tees): Banks Eyes Tee, available in white or black! 100% combed ring spun cotton
-  Updated: 2026-12-16T15:01:54Z
+  Updated: 2026-12-24T14:40:00Z
   Vendor: BANKS
   Product Type: T-Shirt
   Availability: Available
@@ -84,7 +84,7 @@
     Availability: Available
     Price: $25.00 USD
 - [Tracklist Hoodie](https://banks.merchmadeeasy.com/products/serpentina-tracklist-hoodie): Front and back print with "Serpentina" track list artwork. 80/20 cotton/polyester blend fleece with 100% cotton face
-  Updated: 2026-12-16T15:01:54Z
+  Updated: 2026-12-24T14:40:00Z
   Vendor: BANKS
   Product Type: Hoodie
   Availability: Available
@@ -108,7 +108,7 @@
     Availability: Available
     Price: $45.00 USD
 - [Serpentina Portrait Tee](https://banks.merchmadeeasy.com/products/face-tee): A black t-shirt with a portrait of BANKS on the front with Serpentina text. 100% combed ring spun cotton
-  Updated: 2026-12-16T15:01:54Z
+  Updated: 2026-12-24T14:40:00Z
   Vendor: BANKS
   Product Type: T-Shirt
   Availability: Available
@@ -132,7 +132,7 @@
     Availability: Available
     Price: $25.00 USD
 - [Meteorite Tee](https://banks.merchmadeeasy.com/products/meteorite-tee): White tee with meteorite artwork and lyrics 100% combed ring spun cotton
-  Updated: 2026-12-16T15:01:55Z
+  Updated: 2026-12-24T14:40:00Z
   Vendor: BANKS
   Product Type: T-Shirt
   Availability: Available
@@ -156,7 +156,7 @@
     Availability: Available
     Price: $25.00 USD
 - [Plant Eyes Tee](https://banks.merchmadeeasy.com/products/plant-eyes-tee): BANKS Plant Eyes Tee 100% combed ring spun cotton
-  Updated: 2026-12-16T15:01:56Z
+  Updated: 2026-12-24T14:40:00Z
   Vendor: BANKS
   Product Type: T-Shirt
   Availability: Available
@@ -180,7 +180,7 @@
     Availability: Available
     Price: $20.00 USD
 - [New Name Long Sleeve](https://banks.merchmadeeasy.com/products/write-my-new-name-down-long-sleeve): Black long sleeve shirt featuring the Eyes design on the front and "someone write my new name down" printed on the sleeves. 100% Airlume combed and ring-spun cotton
-  Updated: 2026-12-16T15:01:56Z
+  Updated: 2026-12-24T14:40:00Z
   Vendor: BANKS
   Product Type: Long Sleeve
   Availability: Available
@@ -204,14 +204,14 @@
     Availability: Not Available
     Price: $35.00 USD
 - [Serpentina Sticker](https://banks.merchmadeeasy.com/products/serpentina-sticker): Serpentina album art sticker.
-  Updated: 2026-12-16T15:01:57Z
+  Updated: 2026-12-24T14:40:00Z
   Vendor: BANKS
   Product Type: Sticker
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0635/4403/3526/products/serpentina-cover-artwork-sticker_Banks.jpg?v=1652882472
   Price: $5.00 USD
 - [Meteorite Long Sleeve](https://banks.merchmadeeasy.com/products/banks-original-art-print-long-sleeve): Green tee with original "We're Already In Bed" art print. 100% ring spun cotton
-  Updated: 2026-12-16T15:01:57Z
+  Updated: 2026-12-24T14:40:00Z
   Vendor: BANKS
   Product Type: Long Sleeve
   Availability: Available
@@ -235,7 +235,7 @@
     Availability: Available
     Price: $35.00 USD
 - [Serpentina Hoodie - Black](https://banks.merchmadeeasy.com/products/banks-black-hoodie): Front and back print with "Serpentina" artwork. 80/20 cotton/polyester blend fleece with 100% cotton face
-  Updated: 2026-12-16T15:01:58Z
+  Updated: 2026-12-24T14:40:00Z
   Vendor: BANKS
   Product Type: Hoodie
   Availability: Available
@@ -259,7 +259,7 @@
     Availability: Available
     Price: $45.00 USD
 - [Serpentina Tie Dye Tee](https://banks.merchmadeeasy.com/products/serpentina-tie-dye-tee): Banks "Serpentina" photo graphic on red and black tie dye tee.
-  Updated: 2026-12-16T15:01:58Z
+  Updated: 2026-12-24T14:40:00Z
   Vendor: BANKS
   Product Type: T-Shirt
   Availability: Available
@@ -277,7 +277,7 @@
     Availability: Not Available
     Price: $20.00 USD
 - [Serpentina Tour Tee](https://banks.merchmadeeasy.com/products/serpentina-tour-tee): BANKS Photo tee from the Serpentina tour Tour cities on the back 100% combed ring spun cotton Shoulder to shoulder taping
-  Updated: 2026-12-16T15:01:58Z
+  Updated: 2026-12-24T14:40:00Z
   Vendor: BANKS
   Product Type: T-Shirt
   Availability: Available
@@ -298,14 +298,14 @@
     Availability: Available
     Price: $20.00 USD
 - [BANKS Face Cover](https://banks.merchmadeeasy.com/products/banks-mask): Black reusable face cover with the BANKS logo
-  Updated: 2026-12-16T15:02:00Z
+  Updated: 2026-12-24T14:40:01Z
   Vendor: BANKS
   Product Type: Mask
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0635/4403/3526/products/banksmask_3a8816a1-ae14-4ccc-9d89-266b775552b8.png?v=1680113502
   Price: $3.99 USD
 - [Serpentina Anniversary Cropped Tee](https://banks.merchmadeeasy.com/products/serpentina-anniversary-cropped-tee): Celebrating BANKS' Serpentina Anniversary with this cropped, black tee! 100% combed ringspun cotton
-  Updated: 2026-12-16T15:02:02Z
+  Updated: 2026-12-24T14:40:01Z
   Vendor: BANKS
   Product Type: T-Shirt
   Availability: Available
@@ -323,7 +323,7 @@
     Availability: Available
     Price: $25.00 USD
 - [The Altar CD](https://banks.merchmadeeasy.com/products/the-altar-cd): Altar CD by BANKS
-  Updated: 2026-12-16T15:02:03Z
+  Updated: 2026-12-24T14:40:01Z
   Vendor: BANKS
   Product Type: CD
   Availability: Available
@@ -332,7 +332,7 @@
 - [Mineral Wash Photo Tee](https://banks.merchmadeeasy.com/products/goddess-anniversary-tee): BANKS photo tee in black and white
 
 100% pre-shrunk heavyweight cotton
-  Updated: 2026-12-16T15:02:04Z
+  Updated: 2026-12-24T14:40:01Z
   Vendor: BANKS
   Product Type: T-Shirt
   Availability: Available
@@ -356,21 +356,21 @@
     Availability: Not Available
     Price: $25.00 USD
 - [Off With Her Head Poster](https://banks.merchmadeeasy.com/products/off-with-her-head-poster): 24x18" poster of BANKS from the Off With Her Head release
-  Updated: 2026-12-17T19:42:50Z
+  Updated: 2026-12-24T14:40:01Z
   Vendor: BANKS
   Product Type: Poster
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0635/4403/3526/files/BANKS_OWHH_Poster.png?v=1737067323
   Price: $30.00 USD
 - [Off With Her Head - Standard Vinyl](https://banks.merchmadeeasy.com/products/off-with-her-head-mauve-vinyl): "Off With Her Head" Vinyl by BANKS. The vinyl itself is displayed in a rich mauve color.
-  Updated: 2026-12-19T01:30:37Z
+  Updated: 2026-12-24T14:40:01Z
   Vendor: BANKS
   Product Type: Vinyl
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0635/4403/3526/files/BANKS_OWHH_Vinyl.png?v=1736959864
   Price: $34.98 USD
 - [Icon Tee](https://banks.merchmadeeasy.com/products/icon-tee): White t-shirt with 'OFF WITH HER HEAD' text, a cross, and BANKS in cursive script on the front in black screenprint
-  Updated: 2026-12-16T15:02:06Z
+  Updated: 2026-12-24T14:40:01Z
   Vendor: BANKS
   Product Type: T-Shirt
   Availability: Available
@@ -394,7 +394,7 @@
     Availability: Available
     Price: $40.00 USD
 - [Vertical Tank](https://banks.merchmadeeasy.com/products/vertical-tank): This image features a sleek, white tank top made from 100% ring-spun cotton, emphasizing both comfort and style. The tank top is presented in a semi-fitted cut, tailored to accentuate the body shape while providing a loose and flattering fit.
-  Updated: 2026-12-16T15:02:06Z
+  Updated: 2026-12-24T14:40:01Z
   Vendor: BANKS
   Product Type: Tank Top
   Availability: Available
@@ -415,7 +415,7 @@
     Availability: Available
     Price: $35.00 USD
 - [Off With Her Head Tour Tee](https://banks.merchmadeeasy.com/products/off-with-her-head-tour-tee): 100% heavyweight cotton t-shirt 2025 tour dates on the back Unisex
-  Updated: 2026-12-16T15:02:07Z
+  Updated: 2026-12-24T14:40:01Z
   Vendor: BANKS
   Product Type: T-Shirt
   Availability: Available
@@ -439,7 +439,7 @@
     Availability: Available
     Price: $40.00 USD
 - [Delulu Hoodie](https://banks.merchmadeeasy.com/products/delulu-hoodie): i o n l y w a n n a b e w i t h y o u 50/50 cotton/polyester hoodie in Ash Grey
-  Updated: 2026-12-16T15:02:07Z
+  Updated: 2026-12-24T14:40:01Z
   Vendor: BANKS
   Product Type: Hoodie
   Availability: Available
@@ -463,14 +463,14 @@
     Availability: Available
     Price: $60.00 USD
 - [Off With Her Head - CD (Signed)](https://banks.merchmadeeasy.com/products/off-with-her-head-cd-copy): Limited signed quantity now available. The brand new studio album from BANKS. The CD edition features exclusive artwork and lyrics. Tracklist: Guillotine I  Your Ex-Girlfriend (feat. Doechii) Love Is Unkind Delulu Move Stay Best Friends Meddle In The Mold Direction Make It Up River Off With Her Head Release Date: February 28, 2025
-  Updated: 2026-12-16T15:02:08Z
+  Updated: 2026-12-24T14:40:01Z
   Vendor: BANKS
   Product Type: CD
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0635/4403/3526/files/BANKSSignedCD.png?v=1749654843
   Price: $25.00 USD
 - [Off With Her Head Tour Long Sleeve](https://banks.merchmadeeasy.com/products/off-with-her-head-tour-long-sleeve): 100% cotton long sleeve in black Off With Her Head typeface on the front 2025 tour dates on the back Unisex
-  Updated: 2026-12-20T17:21:36Z
+  Updated: 2026-12-24T14:40:01Z
   Vendor: BANKS
   Product Type: Long Sleeve
   Availability: Available
@@ -494,7 +494,7 @@
     Availability: Available
     Price: $30.00 USD
 - [Off With Her Head Tour Crewneck](https://banks.merchmadeeasy.com/products/off-with-her-head-tour-crewneck): 50/50 cotton/polyester crewneck sweatshirt in black Banks Tour typeface on the front Unisex
-  Updated: 2026-12-16T15:02:09Z
+  Updated: 2026-12-24T14:40:01Z
   Vendor: BANKS
   Product Type: Sweatshirt
   Availability: Available
@@ -518,7 +518,7 @@
     Availability: Not Available
     Price: $50.00 USD
 - [Off With Her Head Photo Tee - Black](https://banks.merchmadeeasy.com/products/off-with-her-head-photo-tee): 100% heavyweight cotton t-shirt in black Off With Her Head photo on the front in black and white Unisex
-  Updated: 2026-12-19T16:49:57Z
+  Updated: 2026-12-24T14:40:01Z
   Vendor: BANKS
   Product Type: T-Shirt
   Availability: Available
@@ -542,21 +542,21 @@
     Availability: Not Available
     Price: $30.00 USD
 - [Off With Her Head Hat | Official BANKS Merch Store](https://banks.merchmadeeasy.com/products/off-with-her-head-hat): A dark gray washed baseball cap with red embroidered text reading 'Off With Her Head' on the front
-  Updated: 2026-12-16T15:02:10Z
+  Updated: 2026-12-24T14:40:02Z
   Vendor: BANKS
   Product Type: Hat
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0635/4403/3526/files/BANKSHATNEW_1_5fed1fee-7415-42ad-8674-4a606d020e3f.png?v=1784150280
   Price: $35.00 USD
 - [Watch Me Burn Candle](https://banks.merchmadeeasy.com/products/burn-candle): I'll be your candle, watch me burn The bestselling candle is back and better than ever in a larger size, a sandalwood scent, and lyrics from Burn on the front. BANKS logo on the back in slate grey. Once the candle is empty, reuse the glass Get up to 30 hours of clean, long-lasting burn time and reuse the glass after. 8.5 oz. Scent: Sandalwood **Avoid touching the jar after the candle has been burning for a while. The glass is not insulated and can become very hot during use**
-  Updated: 2026-12-16T15:02:10Z
+  Updated: 2026-12-24T14:40:02Z
   Vendor: BANKS
   Product Type: Accessories
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0635/4403/3526/files/BANKSCandle_369ec056-7187-4085-9b23-11d4b6ce541d.png?v=1784150234
   Price: $30.00 USD
 - [Off With Her Head Tote Bag](https://banks.merchmadeeasy.com/products/off-with-her-head-tote-bag): 100% cotton canvas tote with black printed text reading "OFF WITH HER HEAD" and a cross graphic with BANKS in cursive script
-  Updated: 2026-12-20T17:21:36Z
+  Updated: 2026-12-24T14:40:02Z
   Vendor: BANKS
   Product Type: Tote
   Availability: Available
@@ -566,16 +566,16 @@
 ## Collections
 
 - [Home page](https://banks.merchmadeeasy.com/collections/frontpage)
-  Updated: 2026-12-20T12:16:21Z
+  Updated: 2026-12-26T12:14:46Z
   Total Products: 58
 - [Apparel](https://banks.merchmadeeasy.com/collections/apparel)
-  Updated: 2026-12-20T12:16:21Z
+  Updated: 2026-12-22T12:23:13Z
   Total Products: 24
 - [Music](https://banks.merchmadeeasy.com/collections/music)
-  Updated: 2026-12-20T12:16:21Z
+  Updated: 2026-12-26T12:14:46Z
   Total Products: 14
 - [Accessories](https://banks.merchmadeeasy.com/collections/accessories)
-  Updated: 2026-12-19T12:20:11Z
+  Updated: 2026-12-22T12:23:13Z
   Total Products: 32
 - [Digital Albums](https://banks.merchmadeeasy.com/collections/digital-albums)
   Updated: 2026-12-16T15:01:53Z
@@ -584,10 +584,10 @@
   Updated: 2026-12-16T15:01:53Z
   Total Products: 0
 - [All](https://banks.merchmadeeasy.com/collections/all)
-  Updated: 2026-12-20T12:16:21Z
+  Updated: 2026-12-26T12:14:46Z
   Total Products: 77
 - [NEW](https://banks.merchmadeeasy.com/collections/new)
-  Updated: 2026-12-20T12:16:21Z
+  Updated: 2026-12-22T12:23:13Z
   Total Products: 10
 - [FROM THE VAULT](https://banks.merchmadeeasy.com/collections/from-the-vault-drop-1)
   Updated: 2026-12-16T17:45:00Z
@@ -596,10 +596,10 @@
   Updated: 2026-12-16T17:45:00Z
   Total Products: 2
 - [Featured](https://banks.merchmadeeasy.com/collections/featured)
-  Updated: 2026-12-20T12:16:21Z
+  Updated: 2026-12-22T12:23:13Z
   Total Products: 32
 - [Tees](https://banks.merchmadeeasy.com/collections/tees)
-  Updated: 2026-12-20T12:16:21Z
+  Updated: 2026-12-22T12:23:13Z
   Total Products: 18
 - [$40 Hoodies](https://banks.merchmadeeasy.com/collections/40-hoodies)
   Updated: 2026-12-16T15:01:54Z
@@ -608,16 +608,16 @@
   Updated: 2026-12-16T15:01:54Z
   Total Products: 2
 - [2025 Tour ](https://banks.merchmadeeasy.com/collections/2025-tour-)
-  Updated: 2026-12-20T12:16:21Z
+  Updated: 2026-12-22T12:23:13Z
   Total Products: 3
 - [BFCM Additional Markdowns](https://banks.merchmadeeasy.com/collections/bfcm-additional-markdowns)
-  Updated: 2026-12-16T17:45:01Z
+  Updated: 2026-12-26T12:14:46Z
   Total Products: 12
 - [Serpentina](https://banks.merchmadeeasy.com/collections/serpentina): "This album was made mostly during covid. I lived alone at the time and therefore lived in my head. It was a really hard time. I put it all into music and learning how to produce, so I’m so grateful I had the time for it. My friend Tala came to stay with me for a few weeks and I remember so many magical late nights dancing on my couch listening to what we had just stayed up for days creating. I remember the hikes I took while writing. How I found my favorite rock to sit on. And a random swing on a tree that kind of freaked me out cuz it coulda been a horror story. But I ended up swinging on it and it was alllllll good. In general, I worked through a lot of crud I kept in my belly with this album, and fell in love with myself again :) it helped me turn a page and open up to lightness. I am forever grateful. And I LOVE the songs.. i hope more and more people discover Serpentina and her beauty. I love u all so much. "
-  Updated: 2026-12-16T17:45:01Z
+  Updated: 2026-12-26T12:14:46Z
   Total Products: 16
 - [EasyGift All Products](https://banks.merchmadeeasy.com/collections/easygift-all-products): EasyGift all products collection
-  Updated: 2026-12-20T12:16:21Z
+  Updated: 2026-12-26T12:14:46Z
   Total Products: 75
 - [Goddess 10th Anniversary Collection](https://banks.merchmadeeasy.com/collections/goddess-10th-anniversary-collection)
   Updated: 2026-12-17T12:17:48Z
@@ -626,28 +626,28 @@
   Updated: 2026-12-16T15:01:54Z
   Total Products: 0
 - [Off With Her Head](https://banks.merchmadeeasy.com/collections/off-with-her-head)
-  Updated: 2026-12-20T12:16:21Z
+  Updated: 2026-12-22T12:23:13Z
   Total Products: 16
 - [Off With Her Head Tour Merch](https://banks.merchmadeeasy.com/collections/off-with-her-head-tour-merch)
-  Updated: 2026-12-20T12:16:21Z
+  Updated: 2026-12-22T12:23:13Z
   Total Products: 8
 - [Music & Prints](https://banks.merchmadeeasy.com/collections/music-prints)
-  Updated: 2026-12-20T12:16:21Z
+  Updated: 2026-12-26T12:14:46Z
   Total Products: 24
 - [Signature Collection](https://banks.merchmadeeasy.com/collections/signature-collection)
   Updated: 2026-12-16T17:45:01Z
   Total Products: 13
 - [](https://banks.merchmadeeasy.com/collections/)
-  Updated: 2026-12-20T12:16:21Z
+  Updated: 2026-12-22T12:23:13Z
   Total Products: 24
 - [National Vinyl Record Day](https://banks.merchmadeeasy.com/collections/national-vinyl-record-day)
-  Updated: 2026-12-20T12:16:21Z
+  Updated: 2026-12-26T12:14:46Z
   Total Products: 2
 - [VINYL](https://banks.merchmadeeasy.com/collections/vinyl)
-  Updated: 2026-12-20T12:16:21Z
+  Updated: 2026-12-26T12:14:46Z
   Total Products: 8
 - [Black Friday ](https://banks.merchmadeeasy.com/collections/black-friday-)
-  Updated: 2026-12-20T12:16:21Z
+  Updated: 2026-12-22T12:23:13Z
   Total Products: 62
 
 ## Store Pages
