@@ -6,7 +6,7 @@
 - Timezone: America/Chicago
 - Created At: 2024-05-06T11:58:58Z
 - Contact Email: imrangulzar1110@gmail.com
-- Updated At: 2026-12-20T01:15:38.576Z
+- Updated At: 2026-12-28T01:03:12.579Z
 
 ## Products
 
@@ -148,7 +148,7 @@
   Image: https://cdn.shopify.com/s/files/1/0876/6668/8311/files/Rough_moonstone.jpg?v=1769868755
   Price: $750.00 USD
 - [One Kg Rough Black Tourmaline Crystals ](https://www.gemstoneinsider.com/products/one-kg-rough-black-tourmaline-crystals): One Kg Rough Black Tourmaline Crystals Key Features Of Black Tourmaline Crystals Stone: Tourmaline Sizes : Under 10 mm to 40 mm Clarity: Excellent Good quality Total: 1 KG : No Origin: Skardu Pakistan These raw black tourmaline crystals have good sizes and excellent thickness for cutting. Good size cabochons , sugar loaf or faceted opaque gem can be made. Black tourmaline raw crystals are perfect for lapidary work such as cabbing, carving, or faceting even. What Is Black Tourmaline Good For? It guards one against negative energies. It protects the user from psychic attacks and electromagnetic radiation. Black Tourmaline creates stability and grounds you in the Earth’s energy field. This stone relaxes nerves, removes fear, supports emotional health.
-  Updated: 2026-12-17T04:56:19Z
+  Updated: 2026-12-27T01:03:13Z
   Vendor: Gemstone Insider
   Product Type: Facet Grade Rough Stones
   Availability: Available
@@ -487,7 +487,7 @@ In conclusion, even if lemon quartz and citrine are both yellow quartz, their sh
   Image: https://cdn.shopify.com/s/files/1/0876/6668/8311/files/Cut_Sphene_Stone.jpg?v=1760561681
   Price: $450.00 USD
 - [100-Carat Facet Grade Rough Rhodolite Garnet](https://www.gemstoneinsider.com/products/100-carat-facet-grade-rough-rhodolite-garnet): Buy this 100 carat facet grade rough rhodolite garnet from Madagascar Key Feature Of Rough Rhodolite Garnet Stone: Rhodolite Garnet Total Weight : 100 Carat Clarity: Si ,Vs Color: Reddish Purple : No Shape: Rough Average Weight: 6.6 Carat per piece Origin : Madagascar The stone is a Natural Rhodolite Garnet with a clarity of SI (Slightly Included) to VS (Very Slightly Included). It exhibits a reddish-purple color, making it quite striking. The total weight is 100 carats, with an average weight of 6.6 carats per piece. The garnet has not undergone any treatments and originates from Madagascar. The stones have a good thickness for cutting, making them ideal for high-quality gemstone faceting. What is the color quality of the rough garnet? The color quality of this rough rhodolite garnet is reddish purple, displaying the rich and vibrant tone typical of premium Madagascar material. With no , the color is completely natural, and its deep purplish-red hue gives each piece a beautiful, authentic appearance highly valued by gem cutters and collectors. Is the rough suitable for cutting or faceting? Yes, this rough rhodolite garnet is suitable for cutting and faceting. With SI to VS clarity, most pieces have good transparency and minimal inclusions, making them ideal for faceting. The reddish-purple color, natural (untreated) quality, and average weight of 6.6 carats per piece from Madagascar indicate strong crystal formation and excellent potential for fine gemstone cutting.
-  Updated: 2026-12-17T04:56:34Z
+  Updated: 2026-12-25T01:39:56Z
   Vendor: Gemstone Insider
   Product Type: Facet Grade Rough Stones
   Availability: Available
@@ -578,7 +578,7 @@ In conclusion, even if lemon quartz and citrine are both yellow quartz, their sh
   Image: https://cdn.shopify.com/s/files/1/0876/6668/8311/files/Facet_Grade_Raw_Emerald.jpg?v=1760390397
   Price: $1,200.00 USD
 - [100 Grams Rough Rhodolite Garnets](https://www.gemstoneinsider.com/products/100-grams-rhodolite-garnet-rough-perfect-for-cutting): Grab this natural cut Red Garnet for Faceting . This Stone has rare Unique Purple Reddish Color. These stones are under gram upto 4 gram .Their best and good color make them perfect for Cutting.You can make From it jewelry like ring ,pendant and earings after cutting and Polishing Product Details Stone: Natural Rhodolite GarnetClarity:Si ,VsColor: Reddish PurpleTotal:100 grams : No Origin: Madagascar Average Weight:under gram upto 4 gram per pieceShape: Good thickness for cutting Natural Rhodolite Garnet from Madagascar, known for its striking reddish-purple hue. This lot totals 100 grams and contains pieces ranging from under 1 gram up to 4 grams each, making them ideal for precision cutting. The stones exhibit good clarity, ranging from SI to VS, and have a solid thickness suited for gemstone crafting. No treatments have been applied, preserving their natural beauty and value. Properties Of Red Garnet? Rarity: High-quality Red Garnet are rare, especially those with intense and for good purpalish Red color Color: The vibrant, rich dark Red color due to it highly sought after, with more vivid colors commanding higher prices. Clarity: .The degree of clarity of the typical garnet depends on the type of the mineral. For instance, while red garnet may come in almandine, pyrope or rhodolite varieties, it is rare to see eye-visible inclusions in the material. Indeed, it is quite normal that some kinds of orange garnets such as spessartine and hessonite contain inclusions which can be noticed with the naked eye. Cut and Carat: Well-cut Garnet that maximize brilliance Origin: Red Garnets from renowned locations like Madagascar.
-  Updated: 2026-12-17T04:56:38Z
+  Updated: 2026-12-24T02:34:36Z
   Vendor: Gemstone Insider
   Product Type: Facet Grade Rough Stones
   Availability: Available
@@ -592,7 +592,7 @@ In conclusion, even if lemon quartz and citrine are both yellow quartz, their sh
   Image: https://cdn.shopify.com/s/files/1/0876/6668/8311/files/WhatsAppImage2025-04-07at14.53.49_2ee54326.jpg?v=1744020187
   Price: $1,200.00 USD
 - [17.85 Carat Intense Green Swat Rough Emeralds](https://www.gemstoneinsider.com/products/17-85-carat-rough-emerald-for-cutting): You can purchase a small lot of green emeralds in their uncut state which suits the process of faceting. The stones originate from Pakistan where they are obtained as natural untreated crystals. Key Features Of Rough Emerald Stones. Stone Name_______________________ EmeraldTotal Weight______________________ 17.85 CaratSizes_____________________________ 1 carat upto 2.60 caratColour ___________________________ Rich GreenOrigin ___________________________ Swat Pakistan
-  Updated: 2026-12-17T04:56:39Z
+  Updated: 2026-12-24T02:34:37Z
   Vendor: Gemstone Insider
   Product Type: Emerald
   Availability: Available
@@ -725,7 +725,7 @@ In conclusion, even if lemon quartz and citrine are both yellow quartz, their sh
   Image: https://cdn.shopify.com/s/files/1/0876/6668/8311/files/WhatsAppImage2025-05-08at16.37.40_928e1eea.jpg?v=1746704871
   Price: $5,000.00 USD
 - [50 Grams Rough Mali Garnet For Faceting](https://www.gemstoneinsider.com/products/natural-50-grams-mali-garnet-rare-raw-faceting-rough-crystals): Buy Natural 50 gram mali Garnet raw faceting rough crystals - rare. Key Features Of Rare Mali Garnet . Stone Name : Mali Garnet.Total Weight : 50 GramSizes : under gram upto 1.1 gram Colors: green, light green, dark green, brownish-green, yellowish-green. : No Clarity: Semi Transparent to Si (Slightly Included)Origin : Mali This parcel of 50 grams natural Mali Garnet rough has alluring color variations of green, light green, dark green, brownish-green and yellowish-green. They are suitable in faceting, collecting or metaphysical use and each stone is under 1 gram or within a range between 1 under to about 1.1 grams. The garnets are directly sourced in Mali, it is completely untreated and natural, displaying its natural beauty. The transparentness varies between semi-clear and is a little bit included (SI) on every individual work. Mali Garnet is an expensive and sought-after form, whose colors are bright and brilliant-and ideal to use as a lapidary artist or fancy gems collector.
-  Updated: 2026-12-17T04:56:46Z
+  Updated: 2026-12-25T01:39:58Z
   Vendor: Gemstone Insider
   Product Type: Facet Grade Rough Stones
   Availability: Available
@@ -746,7 +746,7 @@ In conclusion, even if lemon quartz and citrine are both yellow quartz, their sh
   Image: https://cdn.shopify.com/s/files/1/0876/6668/8311/files/rough_emerald.jpg?v=1755860358
   Price: $3,000.00 USD
 - [18 Carat Mix Colour Loose Spinels Stones](https://www.gemstoneinsider.com/products/18-carat-mix-colour-loose-spinels): Buy these 18 carat natural mix colour eye clean spinel stone to make jewellery. Key Features Of Loose Spinel Stones. Stone Name: Spinel Weight: 18 carats Colour: mix colour Spinels. Dimensions: 6 to 3.5mm Clarity:99% eye👁 clean. : No Origin: Burma The Spinel is made of 18 carat and has a beautiful combination of colors such that it shows its original liveliness and glory. Measuring between 6 and 3.5mm, each stone is selected very carefully and keeps an extraordinary quality as well as being very attractive. Its clarity is eye-clean impressive at 99%. Raw and fully natural, this Spinel has been mined as raw material and sent straight into our factory. Burma is one of the sources of the finest gemstones ever found in this world. The roughness of the stone does not subtract its originality and uniqueness and thus it becomes a much sought after variety by collectors and jewelry aficionados. This Spinel with its various colors is aptly a blend of beauty, purity as well as origin.
-  Updated: 2026-12-17T04:56:47Z
+  Updated: 2026-12-23T16:26:29Z
   Vendor: Gemstone Insider
   Product Type: Loose Gemstones
   Availability: Available
@@ -760,7 +760,7 @@ In conclusion, even if lemon quartz and citrine are both yellow quartz, their sh
   Image: https://cdn.shopify.com/s/files/1/0876/6668/8311/files/Natural_Emeralds.jpg?v=1753470344
   Price: $2,500.00 USD
 - [500 Carat Rough Red Garnet For Cutting](https://www.gemstoneinsider.com/products/500-carat-natural-rough-red-garnet): Buy 500 Carat Natural Red Garnet, with Excellent Luster | Faceting Grade Gem. Key Features Of Rough Red Garnets. Stone Name: Red Garnet Weight: 500 Carat.  : No Size: 2 +ct upto 9 Carat Colour: Red Clarity:Si. Origin: Madagascar. The red garnet with a size of 500 carat is one of the facinating and outstanding gemstones with great luster because of its beauty description. It has a deep red color that is quite vibrant, yet elegant, suitable to make up jewelry pieces of high quality. This garnet is to be taken directly out of nature and is not treated in any way so its purity is limited to the natural samples of garnet. The stone is refined and therefore requires minimum wastage together with maximizing the brilliance by the gem cutters. As a collector, jeweler or enthusiast in gems, this garnet has size and quality. Thanks to its awesome clarity and intense color, it stands out as an expensive jewel in any gem series or when adapted as custom jewel.
-  Updated: 2026-12-17T04:56:48Z
+  Updated: 2026-12-24T02:34:39Z
   Vendor: Gemstone Insider
   Product Type: Facet Grade Rough Stones
   Availability: Available
@@ -781,14 +781,14 @@ In conclusion, even if lemon quartz and citrine are both yellow quartz, their sh
   Image: https://cdn.shopify.com/s/files/1/0876/6668/8311/files/raw_peridot_rough.jpg?v=1770027859
   Price: $520.00 USD
 - [45 Grams / 225 Carat Facet Grade Garnet Rough Stones](https://www.gemstoneinsider.com/products/45-grams-natural-rough-red-garnet-with-good-luster-faceting-grade-gem): Stone Name: Red Garnet Weight: 45 grams / 225 carat  : No Size: under one gram to 1.45gram Colour: Red Clarity: Si to Vs Origin: Madagascar Dimension: 4.5x3.9mm,13.2x9.2mm This is a stunning parcel of natural Red Garnet gemstones with a total weight of 45 grams. The sizes in this lot range from under one gram up to 1.45 grams, offering a nice variety of pieces for different purposes. The stones display a rich red colour, with clarity ranging from SI to VS, making them attractive and suitable for cutting or collecting. These Garnets are completely natural and untreated, ensuring their originality and value. They originate from Madagascar, a well-known source for high-quality Garnets. Some sample dimensions from this parcel include 4.5 × 3.9 mm and 13.2 × 9.2 mm. This lot is perfect for gemstone cutters, collectors, and jewellery makers who are looking for genuine, natural Red Garnet with excellent color and quality.
-  Updated: 2026-12-17T04:56:49Z
+  Updated: 2026-12-24T02:34:40Z
   Vendor: Gemstone Insider
   Product Type: Facet Grade Rough Stones
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0876/6668/8311/files/facet_grade_garnet_rough.jpg?v=1770026558
   Price: $250.00 USD
 - [39.62 Grams / 200 Carat Rhodolite Rough Garnet Stones](https://www.gemstoneinsider.com/products/39-62-grams-rhodolite-garnet-rough-perfect-for-cutting): Stone: Natural Rhodolite Garnet Clarity: Si ,Vs Color: Reddish Purple Total:39.62 grams / 200 Carat : No Origin: Madagascar Average Weight: under gram up-to 1.8 gram per piece Shape: Good thickness for cutting This is a fine parcel of natural Rhodolite Garnet gemstones with a total weight of 39.62 grams. The stones display a beautiful reddish-purple color, which is highly sought after in Garnets. The clarity ranges from SI to VS, making many pieces clean and suitable for quality cutting. Each stone has an average weight ranging from under one gram up to 1.8 grams per piece, giving a nice variety within the parcel. These Rhodolite Garnets are completely natural and untreated, guaranteeing their authenticity. They come from Madagascar, a source known worldwide for producing premium Garnets. The pieces also have good thickness, making them ideal for cutting into fine faceted gemstones. This lot is perfect for gem cutters, collectors, and jewelry makers looking for natural, high-quality Rhodolite Garnet directly from the source. Properties Of Red Garnet? Rarity: High-quality Red Garnet are rare, especially those with intense and for good purplish Red color Color: The vibrant, rich dark Red color due to it highly sought after, with more vivid colours commanding higher prices. Clarity: .The degree of clarity of the typical garnet depends on the type of the mineral. For instance, while red garnet may come in almandine, pyrope or rhodolite varieties, it is rare to see eye-visible inclusions in the material. Indeed, it is quite normal that some kinds of orange garnets such as spessartine and hessonite contain inclusions which can be noticed with the naked eye. Cut and Carat: Well-cut Garnet that maximize brilliance Origin: Red Garnets from renowned locations like Madagascar.
-  Updated: 2026-12-17T04:56:49Z
+  Updated: 2026-12-23T07:44:37Z
   Vendor: Gemstone Insider
   Product Type: Facet Grade Rough Stones
   Availability: Available
@@ -1131,7 +1131,7 @@ In conclusion, even if lemon quartz and citrine are both yellow quartz, their sh
   Image: https://cdn.shopify.com/s/files/1/0876/6668/8311/files/golden_pyrite_lapis.jpg?v=1770140550
   Price: $280.00 USD
 - [155 Gram Raw Lapis Lazuli for Lapidary Work](https://www.gemstoneinsider.com/products/155-gram-raw-lapis-lazuli-with-golden-pyrite): This set includes two raw Lapis Lazuli pieces weighing 111.5 grams and 43.9 grams. The stones feature a beautiful sky blue colour with natural golden Pyrite inclusions that add a unique and attractive appearance. Completely natural and untreated, these pieces are ideal for collectors, crystal enthusiasts, or as meaningful September birthstones. Is rough lapis treated? No, this rough Lapis Lazuli is completely natural and untreated. Are white spots (calcite) bad? How much pyrite is good? White spots (calcite) are a natural part of Lapis Lazuli and are not necessarily bad. The most desirable pieces have a strong blue colour with balanced golden Pyrite flecks. A moderate, well-distributed amount of Pyrite is considered good because it enhances the beauty without overpowering the stone. Is Afghan (Sar-e-Sang) lapis better than Chilean/Russian? Lapis Lazuli from Afghanistan, Chile, and Russia is beautiful in its own way. However, Afghan (Sar-e-Sang) Lapis Lazuli is especially admired worldwide for its rich colour, better clarity, and the striking beauty of its golden Pyrite inclusions, which make it a favourite among collectors and enthusiasts.
-  Updated: 2026-12-17T04:57:11Z
+  Updated: 2026-12-23T16:26:30Z
   Vendor: Gemstone Insider
   Product Type: Lapidary Rough
   Availability: Available
@@ -1371,7 +1371,7 @@ In conclusion, even if lemon quartz and citrine are both yellow quartz, their sh
 ## Policies
 
 - [Privacy Policy](https://www.gemstoneinsider.com/policies/privacy-policy)
-  Updated: 2026-12-15T16:12:21Z
+  Updated: 2026-12-24T06:24:59Z
 - [Shipping Policy](https://www.gemstoneinsider.com/policies/shipping-policy)
   Updated: 2025-11-05T18:19:43Z
 - [Refund Policy](https://www.gemstoneinsider.com/policies/refund-policy)
