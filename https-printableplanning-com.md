@@ -8,14 +8,14 @@
 - Timezone: America/New_York
 - Created At: 2015-09-24T16:58:17Z
 - Contact Email: support@printableplanning.com
-- Updated At: 2026-12-21T01:51:45.951Z
+- Updated At: 2026-12-28T04:48:30.026Z
 
 Printable Planning is an online shop offering digital, printable PDF forms and checklists created to help with everyday organization and life management. The store focuses on practical, functional printables such as meal planners, budgeting and finance logs, bill trackers, care and household records, and general planning tools. All products are digital downloads delivered after purchase. No physical items are sold or shipped.
 
 ## Products
 
 - [Rainbow Weekly Meal Planner with Grocery List | Printable PDF](https://printableplanning.com/products/rainbow-weekly-meal-planning-page-with-grocery-list): Plan breakfast, lunch, snacks, and dinner with side dishes for seven days with a colorful printable weekly meal planner and detachable grocery list.
-  Updated: 2026-12-10T22:36:19Z
+  Updated: 2026-12-23T09:37:26Z
   Vendor: Artistically Invited
   Product Type: Meal Planning
   Availability: Available
@@ -43,7 +43,7 @@ Printable Planning is an online shop offering digital, printable PDF forms and c
   Image: https://cdn.shopify.com/s/files/1/1004/0126/products/Transaction_Register_-_Printable_Planning.jpg?v=1558039046
   Price: $5.95 USD
 - [Yearly Bill Payment Tracker | Printable Annual Checklist](https://printableplanning.com/products/bill-payment-tracker-log-full-year): Printable yearly bill payment tracker with due dates and January–December columns. See paid and upcoming bills together on one annual checklist.
-  Updated: 2026-12-10T22:36:21Z
+  Updated: 2026-12-23T09:37:27Z
   Vendor: Artistically Invited
   Product Type: Financial Sheets
   Availability: Available
@@ -78,14 +78,14 @@ Printable Planning is an online shop offering digital, printable PDF forms and c
   Image: https://cdn.shopify.com/s/files/1/1004/0126/files/SmoothieRecipePages-4perpageGreen-PrintablePlanning.jpg?v=1687202061
   Price: $3.95 USD
 - [Special Delivery from Santa Claus - Personalized Gift Tags - Printable](https://printableplanning.com/products/special-delivery-from-santa-claus-personalized-gift-tags-printable): Personalize your gifts with Printable Special Delivery from Santa Claus Gift Tags. Add a vintage touch with your child's name for the perfect holiday presents.
-  Updated: 2026-12-10T22:36:22Z
+  Updated: 2026-12-23T00:10:01Z
   Vendor: Artistically Invited
   Product Type: Holiday and Occasion
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1004/0126/files/SpecialDeliveryfromSantaClaus-PersonalizedGiftTags-PrintablePlanning2.jpg?v=1687844036
   Price: $5.95 USD
 - [Debt & Collections Tracker for Creditors | Printable PDF](https://printableplanning.com/products/collections-and-debts-to-be-paid-tracking-sheet-printable): Organize collection accounts, creditors, balances, payment arrangements, credit reporting, contact details, and paid-in-full status.
-  Updated: 2026-12-10T22:36:23Z
+  Updated: 2026-12-23T09:37:32Z
   Vendor: Artistically Invited
   Product Type: Financial Sheets
   Availability: Available
@@ -127,7 +127,7 @@ Printable Planning is an online shop offering digital, printable PDF forms and c
   Image: https://cdn.shopify.com/s/files/1/1004/0126/files/SpecialDeliveryfromSantaClaus-RoundPersonalizedGiftTagsorStickers12up-EXAMPLE-PrintablePlanning.jpg?v=1687885535
   Price: $5.95 USD
 - [Printable Guest List RSVP Organizer - Event Planning for Any Occasion](https://printableplanning.com/products/guest-list-rsvp-organizer-event-planning-printable): Stay organized with the Printable Guest List RSVP Organizer - Event Planning. Track names, contact info., RSVPs, & attendance with ease. Perfect for all events.
-  Updated: 2026-12-10T22:36:25Z
+  Updated: 2026-12-23T09:37:34Z
   Vendor: Artistically Invited
   Product Type: Holiday and Occasion
   Availability: Available
@@ -176,14 +176,14 @@ Printable Planning is an online shop offering digital, printable PDF forms and c
   Image: https://cdn.shopify.com/s/files/1/1004/0126/files/ChristmasGiftPlanningList-HolidayOrganizer-PrintablePlanning.jpg?v=1687885561
   Price: $5.95 USD
 - [Nanny Log Daily Infant Care Sheet | Blue & Green Printable PDF](https://printableplanning.com/products/nanny-log-daily-infant-care-sheet-printable): Track diaper changes, feedings, naps, activities, special care, supplies, and notes with this blue and green printable daily infant nanny log.
-  Updated: 2026-12-10T22:36:30Z
+  Updated: 2026-12-24T05:27:42Z
   Vendor: Artistically Invited
   Product Type: Caregiver Forms
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1004/0126/products/Nanny_Log_-_Daily_Care_Sheet_-_Boy_Blue_Green_-_Printable_Planning.jpg?v=1564501501
   Price: $5.95 USD
 - [Nanny Log Daily Infant Care Sheet | Pink & Yellow Printable PDF](https://printableplanning.com/products/nanny-log-daily-infant-care-sheet-pink-yellow-printable): Use this pink and yellow printable nanny log to record feedings, diapers, naps, tummy time, activities, special care, supplies, and daily notes.
-  Updated: 2026-12-10T22:36:31Z
+  Updated: 2026-12-23T09:37:28Z
   Vendor: Artistically Invited
   Product Type: Caregiver Forms
   Availability: Available
@@ -204,14 +204,14 @@ Printable Planning is an online shop offering digital, printable PDF forms and c
   Image: https://cdn.shopify.com/s/files/1/1004/0126/files/SpecialDeliveryfromSantaClaus-PinkRoundPersonalizedGiftTagsorStickers12up-EXAMPLE-PrintablePlanning.jpg?v=1687885563
   Price: $5.95 USD
 - [Baby Log - Daily Infant Care Sheet - Blue and Green - Printable](https://printableplanning.com/products/baby-log-daily-infant-care-sheet-blue-green-printable): A printable Baby Log - Daily Infant Care Sheet - Blue and Green page for new parents or a caregiver for keeping track of the daily care of an infant. This caregiver's tracking sheet allows you to log a lot of information while caring for a baby. This printable page tracks diaper changes, feedings, nap times, mood, and tummy time. It also logs activities, special care, and special concerns. There is also a section for knowing and logging what supplies are running low and a section for any additional notes. All of the sections are clearly defined, and the subcategories are color coded in blue and green. There is room on the left side of these sheets for you to use a 3-hole punch to organize your pages in a binder. SPECIFICATIONS & BENEFITS: 8.5" x 11" printable PDF page. Offset to the right to allow for a 3-hole punch. Simple and clean. Clear categories. Color coding ideal for boy babies. Print a new printable Baby Log - Daily Infant Care Sheet - Blue and Green page every day or as needed.
-  Updated: 2026-12-10T22:36:33Z
+  Updated: 2026-12-23T09:37:29Z
   Vendor: Artistically Invited
   Product Type: Caregiver Forms
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1004/0126/products/Baby_Log_-_Daily_Infant_Care_Sheet_Blue_Green_-_Printable_Planning.jpg?v=1564705721
   Price: $5.95 USD
 - [Baby Log - Daily Infant Care Sheet - Pink and Yellow - Printable](https://printableplanning.com/products/baby-log-daily-infant-care-sheet-pink-yellow-printable): A printable Baby Log - Daily Infant Care Sheet - Pink and Yellow page for new parents or a caregiver for keeping track of the daily care of an infant. This caregiver's tracking sheet allows you to log a lot of information while caring for a baby. This printable page tracks diaper changes, feedings, nap times, mood, and tummy time. It also logs activities, special care, and special concerns. There is also a section for knowing and logging what supplies are running low and a section for any additional notes. All of the sections are clearly defined, and the subcategories are color coded in pink and yellow. There is room on the left side of these sheets for you to use a 3-hole punch to organize your pages in a binder. SPECIFICATIONS & BENEFITS: 8.5" x 11" printable PDF page. Offset to the right to allow for a 3-hole punch. Simple and clean. Clear categories. Color coding ideal for girl babies. Print a new printable Baby Log - Daily Infant Care Sheet - Pink and Yellow page every day or as needed.
-  Updated: 2026-12-10T22:36:34Z
+  Updated: 2026-12-24T05:27:42Z
   Vendor: Artistically Invited
   Product Type: Caregiver Forms
   Availability: Available
@@ -281,7 +281,7 @@ Printable Planning is an online shop offering digital, printable PDF forms and c
   Image: https://cdn.shopify.com/s/files/1/1004/0126/files/ToddlerChoreChart-BlueandGreenDailyTasks-PrintablePlanning.jpg?v=1687800072
   Price: $7.95 USD
 - [Printable Personalized Christmas Holiday Tree Red Green Bookmarks](https://printableplanning.com/products/personalized-christmas-holiday-tree-red-green-bookmarks-printable): Personalize these printable Christmas holiday tree bookmarks with names and a message. Perfect DIY gift idea for kids and students, printable for easy use.
-  Updated: 2026-12-10T22:36:39Z
+  Updated: 2026-12-23T19:47:26Z
   Vendor: Artistically Invited
   Product Type: Bookmarks
   Availability: Available
@@ -372,7 +372,7 @@ Printable Planning is an online shop offering digital, printable PDF forms and c
   Image: https://cdn.shopify.com/s/files/1/1004/0126/files/Teacher_sGradeSheet-GradeSchoolElementaryApple-PrintablePlanning.jpg?v=1687301494
   Price: $5.95 USD
 - [Debt Snowball & Yearly Bill Tracker Bundle | Printable PDF](https://printableplanning.com/products/debt-snowball-sheet-debt-payoff-plan-and-bill-payment-tracker-log-printable-bundle): Plan debt payoff order, track balances, and mark monthly bills paid with printable debt snowball, payoff plan, and yearly bill tracker pages.
-  Updated: 2026-12-10T22:36:44Z
+  Updated: 2026-12-23T09:37:30Z
   Vendor: Artistically Invited
   Product Type: Financial Sheets
   Availability: Available
@@ -393,14 +393,14 @@ Printable Planning is an online shop offering digital, printable PDF forms and c
   Image: https://cdn.shopify.com/s/files/1/1004/0126/files/WebsiteUsernamesandPasswordsSheetOrganizer-PrintablePlanning.jpg?v=1686944903
   Price: $5.95 USD
 - [Daily Food and Nutrition Tracking Sheet - PDF](https://printableplanning.com/products/daily-food-content-tracking-sheet-printable): Printable daily food tracking sheet PDF for logging portions, calories, fat, sodium, carbs, sugar, protein, and daily nutrition totals.
-  Updated: 2026-12-10T22:36:45Z
+  Updated: 2026-12-23T19:47:23Z
   Vendor: Artistically Invited
   Product Type: Diet and Exercise
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1004/0126/products/Daily_Food_Tracking_Sheet_2_-_Printable_Planning.jpg?v=1564501323
   Price: $5.95 USD
 - [Meal Planning by Food Content Planner Page - Printable](https://printableplanning.com/products/meal-planning-by-food-content-planner-page-printable): Printable Meal Planning by Food Content Planner Page that helps you to plan out your meals that keep track of your calorie, fat, saturated fat, sodium, carbohydrates, sugar, and protein intake by meal. This page helps you log your portions and your food or beverage elements for healthy eating. At the bottom of each section is a place to add up all your totals for the planned meal. Meal planning takes time, so these sheets are meant to give you a log to sit down and plan out your meals and food measurements ahead of time. SPECIFICATIONS & BENEFITS: 8.5" x 11" printable PDF page. 2 Meal plans per page. Tracks: food/beverage item, portion, calories, fat, saturated fat, sodium, carbohydrates, sugar, and protein. Total your food content meal counts at the bottom. Print a new printable Meal Planning by Food Content Planner Page every day or as needed. This sheet is meant as a guide or log for people who are counting food contents as part of a diet or healthy eating. This sheet in no way is dieting advice or a dieting suggestion. Please consult a doctor before beginning any diet.
-  Updated: 2026-12-10T22:36:45Z
+  Updated: 2026-12-23T19:47:24Z
   Vendor: Artistically Invited
   Product Type: Diet and Exercise
   Availability: Available
@@ -435,7 +435,7 @@ Printable Planning is an online shop offering digital, printable PDF forms and c
   Image: https://cdn.shopify.com/s/files/1/1004/0126/files/Popcorn2RoundYouMakeMyHeartPopFavorStickers12up-EXAMPLE-PrintablePlanning.jpg?v=1687885537
   Price: $5.95 USD
 - [Housekeeping Log - Detailed Cleaning Service Tracking - Printable](https://printableplanning.com/products/housekeeping-log-detailed-cleaning-service-tracking-printable): A printable Housekeeping Log - Details Cleaning Service Tracking page for homeowners and cleaning professionals to use to log the cleaning services performed in a home. This detailed services tracking sheet can be used for either a homeowner to check off what they would like to have done, or for a cleaning professional or housekeeper to log what they have cleaned on the day of their service. This sheet is divided into most major rooms and areas, detailing specific duties for these spaces, and each section allows space to write in additional entries not already listed. There is a notes section at the bottom with a space for writing what supplies are needed. The very bottom has a section for both the professional and the homeowner to sign. There is room on the left side of these sheets for you to use a 3-hole punch to organize your pages in a binder. SPECIFICATIONS & BENEFITS: 8.5" x 11" printable PDF page. Offset to the right to allow for a 3-hole punch. Simple and clean. Clear categories for duties and services. Section for supplies needed. Print a new printable Housekeeping Log - Details Cleaning Service Tracking page every day or as needed.
-  Updated: 2026-12-10T22:36:47Z
+  Updated: 2026-12-24T05:27:43Z
   Vendor: Artistically Invited
   Product Type: Housekeeper Forms
   Availability: Available
@@ -477,7 +477,7 @@ Printable Planning is an online shop offering digital, printable PDF forms and c
   Image: https://cdn.shopify.com/s/files/1/1004/0126/products/Pet_Report_Card_-_Daily_Care_Sheet_Blue_Green_-_Printable_Planning_c67c6460-5ffa-48c0-80f8-629365dd4a1b.jpg?v=1686174163
   Price: $5.95 USD
 - [Pet Sitter Care Log & Report Card | Pink & Yellow Printable](https://printableplanning.com/products/pet-report-card-daily-care-sheet-pink-yellow-printable): Record feeding, potty breaks, sleep, activities, mood, , concerns, supplies, and notes with this pink and yellow printable pet sitter log.
-  Updated: 2026-12-10T22:36:49Z
+  Updated: 2026-12-23T00:09:58Z
   Vendor: Artistically Invited
   Product Type: Caregiver Forms
   Availability: Available
@@ -1093,7 +1093,7 @@ Printable Planning is an online shop offering digital, printable PDF forms and c
   Image: https://cdn.shopify.com/s/files/1/1004/0126/files/PersonalizedHeartCupcakePinkBlueandPurpleBookmarks5-up-PrintablePlanning.jpg?v=1686328176
   Price: $5.95 USD
 - [Personalized Blank Piano and Vocals Sheet Music PDF](https://printableplanning.com/products/personalized-blank-piano-and-vocals-sheet-music-printable): Printable blank piano and vocals sheet music PDF with editable title and name fields, grand staff layout, and room for 3-hole punch binding.
-  Updated: 2026-12-10T22:37:21Z
+  Updated: 2026-12-23T00:09:59Z
   Vendor: Artistically Invited
   Product Type: Miscellaneous
   Availability: Available
@@ -1451,7 +1451,7 @@ Printable Planning is an online shop offering digital, printable PDF forms and c
 ## Policies
 
 - [Privacy Policy](https://printableplanning.com/policies/privacy-policy)
-  Updated: 2026-12-15T16:09:09Z
+  Updated: 2026-12-22T15:15:48Z
 - [Contact Information](https://printableplanning.com/policies/contact-information)
   Updated: 2025-06-24T21:58:22Z
 
