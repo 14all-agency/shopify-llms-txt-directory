@@ -6,7 +6,7 @@
 - Timezone: Asia/Kolkata
 - Created At: 2026-02-02T05:40:43Z
 - Contact Email: kavya.aaradhya@gmail.com
-- Updated At: 2026-12-20T01:20:23.454Z
+- Updated At: 2026-12-28T01:08:30.146Z
 
 ## Products
 
@@ -32,7 +32,7 @@
     Availability: Not Available
     Price: ₹3,200.00 INR
 - [Black Cotton Poplin Poorna Midi Dress For Women](https://singaarabykavya.com/products/black-cotton-poplin-poorna-midi-dress): Shop Black Cotton Poplin Poorna Midi Dress For Women featuring breathable poplin fabric, elegant comfort & timeless style. Order today now!
-  Updated: 2026-12-17T09:05:30Z
+  Updated: 2026-12-23T15:46:29Z
   Vendor: Singaarabykavya
   Product Type: 
   Availability: Available
@@ -121,7 +121,7 @@
     Availability: Available
     Price: ₹2,100.00 INR
 - [Green Handloom Khadi Cotton Pakshi Midi Dress For Women](https://singaarabykavya.com/products/green-handloom-khadi-cotton-pakshi-midi-dress): Buy Green Handloom Khadi Cotton Pakshi Midi Dress For Women handcrafted from premium Khadi cotton. Shop today for timeless comfort & style!
-  Updated: 2026-12-17T09:05:31Z
+  Updated: 2026-12-24T02:16:35Z
   Vendor: Singaarabykavya
   Product Type: 
   Availability: Available
@@ -142,7 +142,7 @@
     Availability: Not Available
     Price: ₹3,500.00 INR
 - [Purple Handloom Khadi Cotton Nimbe Dress For Women](https://singaarabykavya.com/products/purple-handloom-khadi-cotton-nimbe-dress): Buy Purple Handloom Khadi Cotton Nimbe Dress for Women crafted with breathable Khadi cotton & artisan detailing. Order yours today online!
-  Updated: 2026-12-17T09:05:31Z
+  Updated: 2026-12-24T02:16:41Z
   Vendor: Singaarabykavya
   Product Type: 
   Availability: Available
@@ -184,7 +184,7 @@
     Availability: Not Available
     Price: ₹3,900.00 INR
 - [Black Cotton Mul Krishna Jamdani Dress For Women](https://singaarabykavya.com/products/black-cotton-mul-krishna-jamdani-dress): Discover Black Cotton Mul Krishna Jamdani Dress For Women with handcrafted Jamdani weaving, breathable comfort & timeless elegance. Shop now!
-  Updated: 2026-12-17T09:05:32Z
+  Updated: 2026-12-23T15:46:35Z
   Vendor: Singaarabykavya
   Product Type: 
   Availability: Available
@@ -425,7 +425,7 @@
     Availability: Available
     Price: ₹1,600.00 INR
 - [White & Indigo Handloom Kora Cotton Avani Shibori Top For Women](https://singaarabykavya.com/products/white-indigo-handloom-kora-cotton-avani-shibori-top): Buy White & Indigo Handloom Kora Cotton Avani Shibori Top For Women for handcrafted comfort, breathable fabric & timeless style. Shop now!
-  Updated: 2026-12-17T09:05:36Z
+  Updated: 2026-12-25T01:08:32Z
   Vendor: Singaarabykavya
   Product Type: 
   Availability: Available
