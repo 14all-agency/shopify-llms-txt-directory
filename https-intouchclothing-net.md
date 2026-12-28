@@ -6,902 +6,16 @@
 - Timezone: America/Los_Angeles
 - Created At: 2015-09-23T17:57:14Z
 - Contact Email: info@intouchclothing.net
-- Updated At: 2026-12-21T01:12:02.567Z
+- Updated At: 2026-12-28T01:12:31.563Z
 
 ## Products
 
-- [Slender Supplex 7-Inch Short | Women's Activewear | Intouch Clothing](https://intouchclothing.net/products/7-inch-supplex-bike-short): Moisture-wicking, 4-way stretch, quick-dry CoolMax gusset, 7-inch inseam, 86% Supplex, USA-made.
-  Updated: 2026-12-10T21:37:19Z
-  Vendor: 0
-  Product Type: Activewear
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/1003/0520/products/1583-Black_Side.jpg?v=1541457568
-  - [Extra Small](https://intouchclothing.net/products/7-inch-supplex-bike-short?variant=8738968323)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/1003/0520/products/1583.jpg?v=1557425562
-    Price: $22.95 USD
-  - [Small](https://intouchclothing.net/products/7-inch-supplex-bike-short?variant=8738968387)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/1003/0520/products/DSC05164_FRONT.jpg?v=1541457568
-    Price: $22.95 USD
-  - [Medium](https://intouchclothing.net/products/7-inch-supplex-bike-short?variant=8738968451)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/1003/0520/products/DSC05167_SIDE.jpg?v=1541457568
-    Price: $22.95 USD
-  - [Large](https://intouchclothing.net/products/7-inch-supplex-bike-short?variant=8738968579)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/1003/0520/products/1583-Black_Side.jpg?v=1541457568
-    Price: $22.95 USD
-  - [Extra Large](https://intouchclothing.net/products/7-inch-supplex-bike-short?variant=21091076230)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/1003/0520/products/DSC05168_BACK.jpg?v=1541457568
-    Price: $22.95 USD
-- [High Impact Capri Legging | Supplex Activewear | Intouch Clothing](https://intouchclothing.net/products/premium-supplex-mid-calf-legging): Shop our form-fitting Supplex capri legging. 4-way stretch, quick-dry, and made in the USA. Built for high-impact workouts and maximum support.
-  Updated: 2026-12-10T21:37:19Z
-  Vendor: 0
-  Product Type: Activewear
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/1003/0520/products/1561_BLCK-LS.jpg?v=1541090447
-  - [XS](https://intouchclothing.net/products/premium-supplex-mid-calf-legging?variant=8738970627)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/1003/0520/products/1561_BLCK-LS.jpg?v=1541090447
-    Price: $38.50 USD
-  - [Small](https://intouchclothing.net/products/premium-supplex-mid-calf-legging?variant=8738970691)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/1003/0520/products/1561_BLCK-LS.jpg?v=1541090447
-    Price: $38.50 USD
-  - [Medium](https://intouchclothing.net/products/premium-supplex-mid-calf-legging?variant=8738970755)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/1003/0520/products/1561_BLCK-LS.jpg?v=1541090447
-    Price: $38.50 USD
-  - [Large](https://intouchclothing.net/products/premium-supplex-mid-calf-legging?variant=8738970819)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/1003/0520/products/1561_BLCK-LS.jpg?v=1541090447
-    Price: $38.50 USD
-  - [XL](https://intouchclothing.net/products/premium-supplex-mid-calf-legging?variant=8738970883)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/1003/0520/products/1561_BLCK-LS.jpg?v=1541090447
-    Price: $38.50 USD
-- [Supplex Bike Short | 5-Inch Women's Activewear | Intouch Clothing](https://intouchclothing.net/products/5-inch-supplex-bike-short): Slimming, 4-way stretch, medium rise, 90% Supplex 10% Spandex, USA-made — great for yoga, gym, or biking.
-  Updated: 2026-12-10T21:37:19Z
-  Vendor: Intouch Clothing
-  Product Type: Activewear
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/1003/0520/products/blackshortsjpg.jpg?v=1451414753
-  - [Small](https://intouchclothing.net/products/5-inch-supplex-bike-short?variant=9312239107)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/1003/0520/products/blackshortsjpg.jpg?v=1451414753
-    Price: $26.99 USD
-  - [XS](https://intouchclothing.net/products/5-inch-supplex-bike-short?variant=33246825926)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/1003/0520/products/blackshortsjpg.jpg?v=1451414753
-    Price: $26.99 USD
-  - [Medium](https://intouchclothing.net/products/5-inch-supplex-bike-short?variant=39828048871495)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/1003/0520/products/7360-2_grande_0743df6b-62d9-4869-a2fc-bf761c707692.png?v=1451414748
-    Price: $26.99 USD
-  - [Large](https://intouchclothing.net/products/5-inch-supplex-bike-short?variant=39828048904263)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/1003/0520/products/7360-1_copy_grande_1c1fc69e-e525-4c2a-a1c8-d58a2471e418.png?v=1451414750
-    Price: $26.99 USD
-  - [X-Large](https://intouchclothing.net/products/5-inch-supplex-bike-short?variant=39828048937031)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/1003/0520/products/7360-2_grande_0743df6b-62d9-4869-a2fc-bf761c707692.png?v=1451414748
-    Price: $26.99 USD
-- [Combed Cotton Spandex Legging | Women's Activewear | Intouch Clothing](https://intouchclothing.net/products/combed-cotton-spandex-legging): Breathable, stretchy, naturally soft, 90% combed cotton 10% spandex, made in Los Angeles — fashion and workout ready.
-  Updated: 2026-12-10T21:37:20Z
-  Vendor: 0
-  Product Type: Activewear
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/1003/0520/products/8668_black.jpg?v=1548097299
-  - [Navy / Large](https://intouchclothing.net/products/combed-cotton-spandex-legging?variant=8739046659)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/1003/0520/products/8668-NAVY.jpg?v=1548097299
-    Price: $20.50 USD
-  - [Navy / XL](https://intouchclothing.net/products/combed-cotton-spandex-legging?variant=8739046723)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/1003/0520/products/8668-NAVY.jpg?v=1548097299
-    Price: $20.50 USD
-  - [Navy / Small](https://intouchclothing.net/products/combed-cotton-spandex-legging?variant=8739046531)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/1003/0520/products/8668-NAVY.jpg?v=1548097299
-    Price: $20.50 USD
-  - [Navy / Medium](https://intouchclothing.net/products/combed-cotton-spandex-legging?variant=8739046595)
-    Availability: Not Available
-    Image: https://cdn.shopify.com/s/files/1/1003/0520/products/8668-NAVY.jpg?v=1548097299
-    Price: $20.50 USD
-  - [Heather Grey / Large](https://intouchclothing.net/products/combed-cotton-spandex-legging?variant=8739044611)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/1003/0520/products/DSC05095_FRONT.jpg?v=1548097299
-    Price: $20.50 USD
-  - [Heather Grey / XL](https://intouchclothing.net/products/combed-cotton-spandex-legging?variant=8739044675)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/1003/0520/products/DSC05095_FRONT.jpg?v=1548097299
-    Price: $20.50 USD
-  - [Heather Grey / Small](https://intouchclothing.net/products/combed-cotton-spandex-legging?variant=8739044483)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/1003/0520/products/DSC05095_FRONT.jpg?v=1548097299
-    Price: $20.50 USD
-  - [Heather Grey / Medium](https://intouchclothing.net/products/combed-cotton-spandex-legging?variant=8739044547)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/1003/0520/products/DSC05095_FRONT.jpg?v=1548097299
-    Price: $20.50 USD
-  - [White / Large](https://intouchclothing.net/products/combed-cotton-spandex-legging?variant=8739044355)
-    Availability: Not Available
-    Image: https://cdn.shopify.com/s/files/1/1003/0520/products/DSC05124_front.jpg?v=1548097299
-    Price: $20.50 USD
-  - [White / XL](https://intouchclothing.net/products/combed-cotton-spandex-legging?variant=8739044419)
-    Availability: Not Available
-    Image: https://cdn.shopify.com/s/files/1/1003/0520/products/DSC05124_front.jpg?v=1548097299
-    Price: $20.50 USD
-  - [White / Small](https://intouchclothing.net/products/combed-cotton-spandex-legging?variant=8739044227)
-    Availability: Not Available
-    Image: https://cdn.shopify.com/s/files/1/1003/0520/products/DSC05124_front.jpg?v=1548097299
-    Price: $20.50 USD
-  - [White / Medium](https://intouchclothing.net/products/combed-cotton-spandex-legging?variant=8739044291)
-    Availability: Not Available
-    Image: https://cdn.shopify.com/s/files/1/1003/0520/products/DSC05124_front.jpg?v=1548097299
-    Price: $20.50 USD
-  - [Electric Pink / Large](https://intouchclothing.net/products/combed-cotton-spandex-legging?variant=8739045123)
-    Availability: Not Available
-    Image: https://cdn.shopify.com/s/files/1/1003/0520/products/EPINK.jpg?v=1548097299
-    Price: $20.50 USD
-  - [Electric Pink / XL](https://intouchclothing.net/products/combed-cotton-spandex-legging?variant=8739045187)
-    Availability: Not Available
-    Image: https://cdn.shopify.com/s/files/1/1003/0520/products/EPINK.jpg?v=1548097299
-    Price: $20.50 USD
-  - [Electric Pink / Small](https://intouchclothing.net/products/combed-cotton-spandex-legging?variant=8739044995)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/1003/0520/products/EPINK.jpg?v=1548097299
-    Price: $20.50 USD
-  - [Electric Pink / Medium](https://intouchclothing.net/products/combed-cotton-spandex-legging?variant=8739045059)
-    Availability: Not Available
-    Image: https://cdn.shopify.com/s/files/1/1003/0520/products/EPINK.jpg?v=1548097299
-    Price: $20.50 USD
-  - [Black / Large](https://intouchclothing.net/products/combed-cotton-spandex-legging?variant=8739044099)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/1003/0520/products/8668_Black_FRONT.jpg?v=1548097299
-    Price: $20.50 USD
-  - [Black / XL](https://intouchclothing.net/products/combed-cotton-spandex-legging?variant=8739044163)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/1003/0520/products/8668_Black_FRONT.jpg?v=1548097299
-    Price: $20.50 USD
-  - [Black / Small](https://intouchclothing.net/products/combed-cotton-spandex-legging?variant=8739043971)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/1003/0520/products/8668_Black_FRONT.jpg?v=1548097299
-    Price: $20.50 USD
-  - [Black / Medium](https://intouchclothing.net/products/combed-cotton-spandex-legging?variant=8739044035)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/1003/0520/products/8668_Black_FRONT.jpg?v=1548097299
-    Price: $20.50 USD
-- [Beyond Clean Karma Organic Shorts | Women's Activewear | Intouch Clothing](https://intouchclothing.net/products/beyond-clean-karma-womens-organic-shorts): 90% organic cotton, 5-3/4" inseam, comfortable waistband, mid-thigh length, USA-made — perfect for fitness or casual wear.
-  Updated: 2026-12-17T17:37:16Z
-  Vendor: 0
-  Product Type: Activewear
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/1003/0520/products/Y9r2TjgASWC8._UX900_TTW.JPG?v=1516732476
-  - [Black / Small](https://intouchclothing.net/products/beyond-clean-karma-womens-organic-shorts?variant=8739157123)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/1003/0520/products/DSC04253_FRONT.jpg?v=1516732476
-    Price: $32.99 USD
-  - [White / Small](https://intouchclothing.net/products/beyond-clean-karma-womens-organic-shorts?variant=8739157187)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/1003/0520/products/DSC04228_FRONT_fc0b6533-f924-416e-9e5e-12e6590cec20.jpg?v=1516732476
-    Price: $32.99 USD
-  - [Black / Medium](https://intouchclothing.net/products/beyond-clean-karma-womens-organic-shorts?variant=8739157251)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/1003/0520/products/DSC04253_FRONT.jpg?v=1516732476
-    Price: $32.99 USD
-  - [White / Medium](https://intouchclothing.net/products/beyond-clean-karma-womens-organic-shorts?variant=8739157315)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/1003/0520/products/DSC04228_FRONT_fc0b6533-f924-416e-9e5e-12e6590cec20.jpg?v=1516732476
-    Price: $32.99 USD
-  - [Black / Large](https://intouchclothing.net/products/beyond-clean-karma-womens-organic-shorts?variant=8739157379)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/1003/0520/products/DSC04253_FRONT.jpg?v=1516732476
-    Price: $32.99 USD
-  - [White / Large](https://intouchclothing.net/products/beyond-clean-karma-womens-organic-shorts?variant=8739157443)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/1003/0520/products/DSC04228_FRONT_fc0b6533-f924-416e-9e5e-12e6590cec20.jpg?v=1516732476
-    Price: $32.99 USD
-  - [Black / XLarge](https://intouchclothing.net/products/beyond-clean-karma-womens-organic-shorts?variant=8739157507)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/1003/0520/products/DSC04253_FRONT.jpg?v=1516732476
-    Price: $32.99 USD
-  - [White / XLarge](https://intouchclothing.net/products/beyond-clean-karma-womens-organic-shorts?variant=8739157571)
-    Availability: Not Available
-    Image: https://cdn.shopify.com/s/files/1/1003/0520/products/DSC04228_FRONT_fc0b6533-f924-416e-9e5e-12e6590cec20.jpg?v=1516732476
-    Price: $32.99 USD
-- [Cotton Spandex Capri Legging | Women's Activewear | Intouch Clothing](https://intouchclothing.net/products/cotton-spandex-capri-legging): Lightweight combed cotton capri, 90% cotton 10% spandex, moisture-wicking, breathable, USA-made — great for yoga or gym.
-  Updated: 2026-12-10T21:37:22Z
-  Vendor: In Touch Clothing
-  Product Type: Activewear
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/1003/0520/products/8333-COFFEE-LS.jpg?v=1527091145
-  - [Black / Small](https://intouchclothing.net/products/cotton-spandex-capri-legging?variant=8739160835)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/1003/0520/products/8333_Black_BACK.jpg?v=1527091145
-    Price: $29.50 USD
-  - [Black / Medium](https://intouchclothing.net/products/cotton-spandex-capri-legging?variant=8739161411)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/1003/0520/products/8333_Black_BACK.jpg?v=1527091145
-    Price: $29.50 USD
-  - [Black / Large](https://intouchclothing.net/products/cotton-spandex-capri-legging?variant=8739162563)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/1003/0520/products/8333_Black_BACK.jpg?v=1527091145
-    Price: $29.50 USD
-  - [Black / XLarge](https://intouchclothing.net/products/cotton-spandex-capri-legging?variant=8739163715)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/1003/0520/products/8333_Black_BACK.jpg?v=1527091145
-    Price: $29.50 USD
-- [High Impact Supplex Legging | Women's Activewear | Intouch Clothing](https://intouchclothing.net/products/premium-supplex-full-length-legging): Compression fit, Cool Wave gussets, quick-dry, 90% Supplex 10% Spandex, 4-way stretch, USA-made.
-  Updated: 2026-12-10T21:37:22Z
-  Vendor: 0
-  Product Type: Activewear
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/1003/0520/products/8668_black_lifestyle.jpg?v=1541090168
-  - [XS](https://intouchclothing.net/products/premium-supplex-full-length-legging?variant=8739172419)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/1003/0520/products/8668_black_lifestyle.jpg?v=1541090168
-    Price: $54.99 USD
-  - [Small](https://intouchclothing.net/products/premium-supplex-full-length-legging?variant=8739172547)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/1003/0520/products/8668_black_lifestyle.jpg?v=1541090168
-    Price: $54.99 USD
-  - [Medium](https://intouchclothing.net/products/premium-supplex-full-length-legging?variant=8739172611)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/1003/0520/products/8668_black_lifestyle.jpg?v=1541090168
-    Price: $54.99 USD
-  - [Large](https://intouchclothing.net/products/premium-supplex-full-length-legging?variant=8739172675)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/1003/0520/products/8668_black_lifestyle.jpg?v=1541090168
-    Price: $54.99 USD
-  - [XL](https://intouchclothing.net/products/premium-supplex-full-length-legging?variant=8739172739)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/1003/0520/products/8668_black_lifestyle.jpg?v=1541090168
-    Price: $54.99 USD
-- [Electronic Gift Card | Intouch Clothing](https://intouchclothing.net/products/gift-card): Give the gift of choice. Intouch Clothing gift cards delivered by email, no processing fees, redeemable at checkout.
-  Updated: 2026-12-10T21:37:26Z
-  Vendor: Intouch Clothing
-  Product Type: Gift Card
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/1003/0520/products/itgc.jpg?v=1482274955
-  - [$25.00 Gift Card](https://intouchclothing.net/products/gift-card?variant=9207199939)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/1003/0520/products/25.jpg?v=1482274955
-    Price: $25.00 USD
-  - [$50.00 Gift Card](https://intouchclothing.net/products/gift-card?variant=9207200003)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/1003/0520/products/50.jpg?v=1482274955
-    Price: $50.00 USD
-  - [$100.00 Gift Card](https://intouchclothing.net/products/gift-card?variant=9207200067)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/1003/0520/products/100.jpg?v=1482274955
-    Price: $100.00 USD
-  - [$200 Gift Card](https://intouchclothing.net/products/gift-card?variant=12698047302)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/1003/0520/products/200.jpg?v=1482274955
-    Price: $200.00 USD
-- [Organic Lime Trim Shorts | Women's Activewear | Intouch Clothing](https://intouchclothing.net/products/fitwearusa-3-inch-lime-trim-shorts): Shop our organic lime trim shorts. Lightweight, breathable, and made in the USA. Perfect for workouts, yoga, or casual everyday wear.
-  Updated: 2026-12-10T21:37:27Z
-  Vendor: Intouch Clothing
-  Product Type: Activewear
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/1003/0520/products/ORG03.jpg?v=1451415181
-  - [Small](https://intouchclothing.net/products/fitwearusa-3-inch-lime-trim-shorts?variant=11087935238)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/1003/0520/products/ORG032.jpg?v=1451415182
-    Price: $14.99 USD
-  - [Medium](https://intouchclothing.net/products/fitwearusa-3-inch-lime-trim-shorts?variant=39828097466439)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/1003/0520/products/ORG032.jpg?v=1451415182
-    Price: $14.99 USD
-  - [Large](https://intouchclothing.net/products/fitwearusa-3-inch-lime-trim-shorts?variant=39828097499207)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/1003/0520/products/ORG032.jpg?v=1451415182
-    Price: $14.99 USD
-  - [X-Large](https://intouchclothing.net/products/fitwearusa-3-inch-lime-trim-shorts?variant=39828097531975)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/1003/0520/products/ORG032.jpg?v=1451415182
-    Price: $14.99 USD
-- [Organic Suzie Pants & Capris 2-Pack | Women's Activewear | Intouch Clothing](https://intouchclothing.net/products/2-pack-of-the-organic-lulu-pants-capris): Shop our Organic Suzie Pants and Capris 2-pack. Soft, stretchy, and made in the USA. Get two versatile styles in one great value bundle.
-  Updated: 2026-12-10T21:37:30Z
-  Vendor: Intouch Clothing
-  Product Type: Activewear
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/1003/0520/products/Organic_pant_and_capri_post_workout_fb9d411c-9f0d-4a72-9622-4bf0daabd8bb.jpg?v=1464461119
-  - [Small/Medium](https://intouchclothing.net/products/2-pack-of-the-organic-lulu-pants-capris?variant=17295385862)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/1003/0520/products/DSC09455_as_Smart_Object-1.jpg?v=1464461119
-    Price: $148.00 USD
-  - [Large/XL](https://intouchclothing.net/products/2-pack-of-the-organic-lulu-pants-capris?variant=17295385926)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/1003/0520/products/Meg_organic_Capri_2.jpg?v=1464461120
-    Price: $148.00 USD
-- [Tummy Control Yoga Pants | UPF 50 Women's Activewear | Intouch Clothing](https://intouchclothing.net/products/skinny-suzie-tummy-control-yoga-pants): Slimming tummy control, UPF 50, moisture-wicking, 88% nylon 12% Lycra, shape-retaining, full length.
-  Updated: 2026-12-10T21:37:30Z
-  Vendor: Intouch Clothing
-  Product Type: 
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/1003/0520/products/liliy-2pk.jpg?v=1521587887
-  - [Black / Small](https://intouchclothing.net/products/skinny-suzie-tummy-control-yoga-pants?variant=3381146845205)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/1003/0520/products/9005_tiger__pant_FB.jpg?v=1521587887
-    Price: $65.00 USD
-  - [Black / Medium](https://intouchclothing.net/products/skinny-suzie-tummy-control-yoga-pants?variant=28875965254)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/1003/0520/products/9005_tiger__pant_FB.jpg?v=1521587887
-    Price: $65.00 USD
-  - [Black / Large](https://intouchclothing.net/products/skinny-suzie-tummy-control-yoga-pants?variant=39828098383943)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/1003/0520/products/9005_tiger__pant_FB.jpg?v=1521587887
-    Price: $65.00 USD
-  - [Black / X-Large](https://intouchclothing.net/products/skinny-suzie-tummy-control-yoga-pants?variant=39828098416711)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/1003/0520/products/9005_tiger__pant_FB.jpg?v=1521587887
-    Price: $65.00 USD
-- [French Terry Triblend Pocket Hoodie | Women's Casual Wear | Intouch Clothing](https://intouchclothing.net/products/french-terry-cut-sleeve-hoodie): Lightweight triblend hoodie, front pouch pocket, adjustable drawstring, 50% poly 25% rayon 25% cotton, LA-made.
-  Updated: 2026-12-10T21:37:32Z
-  Vendor: Intouch Clothing
-  Product Type: Activewear
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/1003/0520/products/4144-LS_2.jpg?v=1536682855
-  - [Vintage Denim / Small](https://intouchclothing.net/products/french-terry-cut-sleeve-hoodie?variant=19059832518)
-    Availability: Not Available
-    Image: https://cdn.shopify.com/s/files/1/1003/0520/products/DSC00205.jpg?v=1536682855
-    Price: $4.99 USD
-  - [Vintage Denim / Medium](https://intouchclothing.net/products/french-terry-cut-sleeve-hoodie?variant=19059832710)
-    Availability: Not Available
-    Image: https://cdn.shopify.com/s/files/1/1003/0520/products/DSC00205.jpg?v=1536682855
-    Price: $4.99 USD
-  - [Vintage Denim / Large](https://intouchclothing.net/products/french-terry-cut-sleeve-hoodie?variant=19059832902)
-    Availability: Not Available
-    Image: https://cdn.shopify.com/s/files/1/1003/0520/products/DSC00205.jpg?v=1536682855
-    Price: $4.99 USD
-  - [Vintage Black / Small](https://intouchclothing.net/products/french-terry-cut-sleeve-hoodie?variant=19059832582)
-    Availability: Not Available
-    Image: https://cdn.shopify.com/s/files/1/1003/0520/products/4144_Black-_hoodie-terry.jpg?v=1536682855
-    Price: $4.99 USD
-  - [Vintage Black / Medium](https://intouchclothing.net/products/french-terry-cut-sleeve-hoodie?variant=19059832774)
-    Availability: Not Available
-    Image: https://cdn.shopify.com/s/files/1/1003/0520/products/4144_Black-_hoodie-terry.jpg?v=1536682855
-    Price: $4.99 USD
-  - [Vintage Black / Large](https://intouchclothing.net/products/french-terry-cut-sleeve-hoodie?variant=19059832966)
-    Availability: Not Available
-    Image: https://cdn.shopify.com/s/files/1/1003/0520/products/4144_Black-_hoodie-terry.jpg?v=1536682855
-    Price: $4.99 USD
-  - [Vintage Grey / Small](https://intouchclothing.net/products/french-terry-cut-sleeve-hoodie?variant=19059832646)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/1003/0520/products/DSC00186.jpg?v=1536682855
-    Price: $4.99 USD
-  - [Vintage Grey / Medium](https://intouchclothing.net/products/french-terry-cut-sleeve-hoodie?variant=19059832838)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/1003/0520/products/DSC00186.jpg?v=1536682855
-    Price: $4.99 USD
-  - [Vintage Grey / Large](https://intouchclothing.net/products/french-terry-cut-sleeve-hoodie?variant=19059833030)
-    Availability: Not Available
-    Image: https://cdn.shopify.com/s/files/1/1003/0520/products/DSC00186.jpg?v=1536682855
-    Price: $4.99 USD
-- [Moon Phase Organic Tank | Racerback | USA-Made | Intouch Clothing](https://intouchclothing.net/products/moon-phase-organic-tank): Loose flowy organic cotton racerback tank, 100%  organic cotton, soft and breathable, made in Los Angeles.
-  Updated: 2026-12-10T21:38:02Z
-  Vendor: Intouch Clothing
-  Product Type: 
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/1003/0520/products/moonphase-back.jpg?v=1559600930
-  - [Small / Black](https://intouchclothing.net/products/moon-phase-organic-tank?variant=17278263885895)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/1003/0520/products/moonphase-back.jpg?v=1559600930
-    Price: $27.00 USD
-  - [Medium / Black](https://intouchclothing.net/products/moon-phase-organic-tank?variant=17278263918663)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/1003/0520/products/moonphase-back.jpg?v=1559600930
-    Price: $27.00 USD
-  - [Large / Black](https://intouchclothing.net/products/moon-phase-organic-tank?variant=17278263951431)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/1003/0520/products/moonphase-back.jpg?v=1559600930
-    Price: $27.00 USD
-  - [XL / Black](https://intouchclothing.net/products/moon-phase-organic-tank?variant=17278263984199)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/1003/0520/products/moonphase-back.jpg?v=1559600930
-    Price: $27.00 USD
-- [Organic Cotton Yoga Tank | Hand Dyed Racerback | Intouch Clothing](https://intouchclothing.net/products/crystal-wash-chambray-organic-cotton-yoga-tank): Shop our hand-dyed organic cotton yoga tank. Racerback design, thick straps, and a straight hem. Each piece is unique. Made in California from 100% organic cotton.
-  Updated: 2026-12-10T21:38:04Z
-  Vendor: Intouch Clothing
-  Product Type: Organic
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/1003/0520/products/3195-CrystalWashFront.jpg?v=1588527306
-  - [Small / Crystal Wash Chambray](https://intouchclothing.net/products/crystal-wash-chambray-organic-cotton-yoga-tank?variant=32168829452359)
-    Availability: Not Available
-    Image: https://cdn.shopify.com/s/files/1/1003/0520/products/3195-CrystalWashFront.jpg?v=1588527306
-    Price: $20.00 USD
-  - [Medium / Crystal Wash Chambray](https://intouchclothing.net/products/crystal-wash-chambray-organic-cotton-yoga-tank?variant=32168829583431)
-    Availability: Not Available
-    Image: https://cdn.shopify.com/s/files/1/1003/0520/products/3195-CrystalWashFront.jpg?v=1588527306
-    Price: $20.00 USD
-  - [Large / Crystal Wash Chambray](https://intouchclothing.net/products/crystal-wash-chambray-organic-cotton-yoga-tank?variant=32168829681735)
-    Availability: Not Available
-    Image: https://cdn.shopify.com/s/files/1/1003/0520/products/3195-CrystalWashFront.jpg?v=1588527306
-    Price: $20.00 USD
-  - [XL / Crystal Wash Chambray](https://intouchclothing.net/products/crystal-wash-chambray-organic-cotton-yoga-tank?variant=32168864055367)
-    Availability: Not Available
-    Image: https://cdn.shopify.com/s/files/1/1003/0520/products/3195-CrystalWashFront.jpg?v=1588527306
-    Price: $20.00 USD
-  - [X-Small / Crystal Wash Chambray](https://intouchclothing.net/products/crystal-wash-chambray-organic-cotton-yoga-tank?variant=54004325187868)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/1003/0520/products/3195-CrystalWashFront.jpg?v=1588527306
-    Price: $20.00 USD
-- [Neo-Leggings with Waist Band Support | Sculpting | Intouch Clothing](https://intouchclothing.net/products/neo-leggings): Sculpting leggings with integrated Neo-Waist Band, flexible, breathable, flattering silhouette, made in Los Angeles.
-  Updated: 2026-12-10T21:38:05Z
-  Vendor: Intouch Clothing
-  Product Type: Activewear
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/1003/0520/files/neo-leggings_front.png?v=1774812367
-  - [Small / Black](https://intouchclothing.net/products/neo-leggings?variant=49116515205404)
-    Availability: Available
-    Price: $60.00 USD
-  - [Small / Gray](https://intouchclothing.net/products/neo-leggings?variant=49116515238172)
-    Availability: Available
-    Price: $60.00 USD
-  - [Small / Navy](https://intouchclothing.net/products/neo-leggings?variant=49116515270940)
-    Availability: Available
-    Price: $60.00 USD
-  - [Small / Rose gold](https://intouchclothing.net/products/neo-leggings?variant=49116515303708)
-    Availability: Not Available
-    Price: $60.00 USD
-  - [Small / Sand](https://intouchclothing.net/products/neo-leggings?variant=49116515336476)
-    Availability: Not Available
-    Price: $60.00 USD
-  - [Small / Plum](https://intouchclothing.net/products/neo-leggings?variant=49116515369244)
-    Availability: Available
-    Price: $60.00 USD
-  - [Small / Charcoal](https://intouchclothing.net/products/neo-leggings?variant=49116515402012)
-    Availability: Available
-    Price: $60.00 USD
-  - [Small / Mauve](https://intouchclothing.net/products/neo-leggings?variant=49116515434780)
-    Availability: Not Available
-    Price: $60.00 USD
-  - [Medium / Black](https://intouchclothing.net/products/neo-leggings?variant=49116515467548)
-    Availability: Available
-    Price: $60.00 USD
-  - [Medium / Gray](https://intouchclothing.net/products/neo-leggings?variant=49116515500316)
-    Availability: Available
-    Price: $60.00 USD
-  - [Medium / Navy](https://intouchclothing.net/products/neo-leggings?variant=49116515533084)
-    Availability: Available
-    Price: $60.00 USD
-  - [Medium / Rose gold](https://intouchclothing.net/products/neo-leggings?variant=49116515565852)
-    Availability: Available
-    Price: $60.00 USD
-  - [Medium / Sand](https://intouchclothing.net/products/neo-leggings?variant=49116515598620)
-    Availability: Not Available
-    Price: $60.00 USD
-  - [Medium / Plum](https://intouchclothing.net/products/neo-leggings?variant=49116515631388)
-    Availability: Available
-    Price: $60.00 USD
-  - [Medium / Charcoal](https://intouchclothing.net/products/neo-leggings?variant=49116515664156)
-    Availability: Available
-    Price: $60.00 USD
-  - [Medium / Mauve](https://intouchclothing.net/products/neo-leggings?variant=49116515696924)
-    Availability: Not Available
-    Price: $60.00 USD
-  - [Large / Black](https://intouchclothing.net/products/neo-leggings?variant=49116515729692)
-    Availability: Available
-    Price: $60.00 USD
-  - [Large / Gray](https://intouchclothing.net/products/neo-leggings?variant=49116515762460)
-    Availability: Available
-    Price: $60.00 USD
-  - [Large / Navy](https://intouchclothing.net/products/neo-leggings?variant=49116515795228)
-    Availability: Available
-    Price: $60.00 USD
-  - [Large / Rose gold](https://intouchclothing.net/products/neo-leggings?variant=49116515827996)
-    Availability: Available
-    Price: $60.00 USD
-  - [Large / Sand](https://intouchclothing.net/products/neo-leggings?variant=49116515860764)
-    Availability: Not Available
-    Price: $60.00 USD
-  - [Large / Plum](https://intouchclothing.net/products/neo-leggings?variant=49116515893532)
-    Availability: Available
-    Price: $60.00 USD
-  - [Large / Charcoal](https://intouchclothing.net/products/neo-leggings?variant=49116515926300)
-    Availability: Available
-    Price: $60.00 USD
-  - [Large / Mauve](https://intouchclothing.net/products/neo-leggings?variant=49116515959068)
-    Availability: Available
-    Price: $60.00 USD
-  - [XL / Black](https://intouchclothing.net/products/neo-leggings?variant=49116515991836)
-    Availability: Available
-    Price: $60.00 USD
-  - [XL / Gray](https://intouchclothing.net/products/neo-leggings?variant=49116516024604)
-    Availability: Available
-    Price: $60.00 USD
-  - [XL / Navy](https://intouchclothing.net/products/neo-leggings?variant=49116516057372)
-    Availability: Not Available
-    Price: $60.00 USD
-  - [XL / Rose gold](https://intouchclothing.net/products/neo-leggings?variant=49116516090140)
-    Availability: Available
-    Price: $60.00 USD
-  - [XL / Sand](https://intouchclothing.net/products/neo-leggings?variant=49116516122908)
-    Availability: Available
-    Price: $60.00 USD
-  - [XL / Plum](https://intouchclothing.net/products/neo-leggings?variant=49116516155676)
-    Availability: Available
-    Price: $60.00 USD
-  - [XL / Charcoal](https://intouchclothing.net/products/neo-leggings?variant=49116516188444)
-    Availability: Not Available
-    Price: $60.00 USD
-  - [XL / Mauve](https://intouchclothing.net/products/neo-leggings?variant=49116516221212)
-    Availability: Available
-    Price: $60.00 USD
-  - [XXL / Black](https://intouchclothing.net/products/neo-leggings?variant=49116516253980)
-    Availability: Available
-    Price: $60.00 USD
-  - [XXL / Gray](https://intouchclothing.net/products/neo-leggings?variant=49116516286748)
-    Availability: Available
-    Price: $60.00 USD
-  - [XXL / Navy](https://intouchclothing.net/products/neo-leggings?variant=49116516319516)
-    Availability: Available
-    Price: $60.00 USD
-  - [XXL / Rose gold](https://intouchclothing.net/products/neo-leggings?variant=49116516352284)
-    Availability: Available
-    Price: $60.00 USD
-  - [XXL / Sand](https://intouchclothing.net/products/neo-leggings?variant=49116516385052)
-    Availability: Available
-    Price: $60.00 USD
-  - [XXL / Plum](https://intouchclothing.net/products/neo-leggings?variant=49116516417820)
-    Availability: Not Available
-    Price: $60.00 USD
-  - [XXL / Charcoal](https://intouchclothing.net/products/neo-leggings?variant=49116516450588)
-    Availability: Available
-    Price: $60.00 USD
-  - [XXL / Mauve](https://intouchclothing.net/products/neo-leggings?variant=49116516483356)
-    Availability: Not Available
-    Price: $60.00 USD
-- [Stylish Crop Tank Top - Organic Cotton Comfort](https://intouchclothing.net/products/crop-tank-top): Discover the perfect blend of style and comfort with our organic cotton crop tank top. Ideal for layering or a casual chic look.
-  Updated: 2026-12-10T21:38:06Z
-  Vendor: Intouch Clothing
-  Product Type: fitwear
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/1003/0520/files/DSC07681.jpg?v=1757388414
-  - [Stone / Small](https://intouchclothing.net/products/crop-tank-top?variant=51067583267100)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/1003/0520/files/DSC07699.jpg?v=1757388434
-    Price: $24.95 USD
-  - [Stone / Medium](https://intouchclothing.net/products/crop-tank-top?variant=51067583299868)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/1003/0520/files/DSC07699.jpg?v=1757388434
-    Price: $24.95 USD
-  - [Stone / Large](https://intouchclothing.net/products/crop-tank-top?variant=51067583332636)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/1003/0520/files/DSC07699.jpg?v=1757388434
-    Price: $24.95 USD
-  - [Stone / XL](https://intouchclothing.net/products/crop-tank-top?variant=51067583365404)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/1003/0520/files/DSC07699.jpg?v=1757388434
-    Price: $24.95 USD
-  - [Azure / Small](https://intouchclothing.net/products/crop-tank-top?variant=51067583398172)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/1003/0520/files/DSC07354.jpg?v=1757388422
-    Price: $24.95 USD
-  - [Azure / Medium](https://intouchclothing.net/products/crop-tank-top?variant=51067583430940)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/1003/0520/files/DSC07354.jpg?v=1757388422
-    Price: $24.95 USD
-  - [Azure / Large](https://intouchclothing.net/products/crop-tank-top?variant=51067583463708)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/1003/0520/files/DSC07354.jpg?v=1757388422
-    Price: $24.95 USD
-  - [Azure / XL](https://intouchclothing.net/products/crop-tank-top?variant=51067583496476)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/1003/0520/files/DSC07354.jpg?v=1757388422
-    Price: $24.95 USD
-  - [Sand / Small](https://intouchclothing.net/products/crop-tank-top?variant=51067583529244)
-    Availability: Not Available
-    Price: $24.95 USD
-  - [Sand / Medium](https://intouchclothing.net/products/crop-tank-top?variant=51067583562012)
-    Availability: Available
-    Price: $24.95 USD
-  - [Sand / Large](https://intouchclothing.net/products/crop-tank-top?variant=51067583594780)
-    Availability: Available
-    Price: $24.95 USD
-  - [Sand / XL](https://intouchclothing.net/products/crop-tank-top?variant=51067583627548)
-    Availability: Available
-    Price: $24.95 USD
-  - [Black / Small](https://intouchclothing.net/products/crop-tank-top?variant=51067583791388)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/1003/0520/files/DSC07880.jpg?v=1757388427
-    Price: $24.95 USD
-  - [Black / Medium](https://intouchclothing.net/products/crop-tank-top?variant=51067583824156)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/1003/0520/files/DSC07880.jpg?v=1757388427
-    Price: $24.95 USD
-  - [Black / Large](https://intouchclothing.net/products/crop-tank-top?variant=51067583856924)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/1003/0520/files/DSC07880.jpg?v=1757388427
-    Price: $24.95 USD
-  - [Black / XL](https://intouchclothing.net/products/crop-tank-top?variant=51067583889692)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/1003/0520/files/DSC07880.jpg?v=1757388427
-    Price: $24.95 USD
-  - [Cactus / Small](https://intouchclothing.net/products/crop-tank-top?variant=51067584053532)
-    Availability: Not Available
-    Price: $24.95 USD
-  - [Cactus / Medium](https://intouchclothing.net/products/crop-tank-top?variant=51067584086300)
-    Availability: Available
-    Price: $24.95 USD
-  - [Cactus / Large](https://intouchclothing.net/products/crop-tank-top?variant=51067584119068)
-    Availability: Available
-    Price: $24.95 USD
-  - [Cactus / XL](https://intouchclothing.net/products/crop-tank-top?variant=51067584151836)
-    Availability: Available
-    Price: $24.95 USD
-  - [Beige / Small](https://intouchclothing.net/products/crop-tank-top?variant=51067584184604)
-    Availability: Not Available
-    Price: $24.95 USD
-  - [Beige / Medium](https://intouchclothing.net/products/crop-tank-top?variant=51067584217372)
-    Availability: Available
-    Price: $24.95 USD
-  - [Beige / Large](https://intouchclothing.net/products/crop-tank-top?variant=51067584250140)
-    Availability: Available
-    Price: $24.95 USD
-  - [Beige / XL](https://intouchclothing.net/products/crop-tank-top?variant=51067584282908)
-    Availability: Available
-    Price: $24.95 USD
-- [Cozy Organic Cotton Jersey - Eco Friendly Apparel](https://intouchclothing.net/products/organic-cotton-jersey): Stay warm and stylish in our organic cotton jersey, perfect for autumn with a comfy oversized fit and eco-friendly dyes.
-  Updated: 2026-12-10T21:38:06Z
-  Vendor: Intouch Clothing
-  Product Type: Organic
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/1003/0520/files/DSC07288.jpg?v=1757388393
-  - [White / Small](https://intouchclothing.net/products/organic-cotton-jersey?variant=51151398306076)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/1003/0520/files/DSC07891.jpg?v=1757388401
-    Price: $37.99 USD
-  - [White / Medium](https://intouchclothing.net/products/organic-cotton-jersey?variant=51151398338844)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/1003/0520/files/DSC07891.jpg?v=1757388401
-    Price: $37.99 USD
-  - [White / Large](https://intouchclothing.net/products/organic-cotton-jersey?variant=51151398371612)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/1003/0520/files/DSC07891.jpg?v=1757388401
-    Price: $37.99 USD
-  - [White / X-Large](https://intouchclothing.net/products/organic-cotton-jersey?variant=51151398404380)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/1003/0520/files/DSC07891.jpg?v=1757388401
-    Price: $37.99 USD
-  - [Coffee / Small](https://intouchclothing.net/products/organic-cotton-jersey?variant=51151398437148)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/1003/0520/files/DSC07288.jpg?v=1757388393
-    Price: $37.99 USD
-  - [Coffee / Medium](https://intouchclothing.net/products/organic-cotton-jersey?variant=51151398469916)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/1003/0520/files/DSC07288.jpg?v=1757388393
-    Price: $37.99 USD
-  - [Coffee / Large](https://intouchclothing.net/products/organic-cotton-jersey?variant=51151398502684)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/1003/0520/files/DSC07288.jpg?v=1757388393
-    Price: $37.99 USD
-  - [Coffee / X-Large](https://intouchclothing.net/products/organic-cotton-jersey?variant=51151398535452)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/1003/0520/files/DSC07288.jpg?v=1757388393
-    Price: $37.99 USD
-  - [Stone / Small](https://intouchclothing.net/products/organic-cotton-jersey?variant=51151398568220)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/1003/0520/files/DSC07761_5f428898-4ce6-493a-88e8-f6dfb70b27f9.jpg?v=1757388396
-    Price: $37.99 USD
-  - [Stone / Medium](https://intouchclothing.net/products/organic-cotton-jersey?variant=51151398600988)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/1003/0520/files/DSC07761_5f428898-4ce6-493a-88e8-f6dfb70b27f9.jpg?v=1757388396
-    Price: $37.99 USD
-  - [Stone / Large](https://intouchclothing.net/products/organic-cotton-jersey?variant=51151398633756)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/1003/0520/files/DSC07761_5f428898-4ce6-493a-88e8-f6dfb70b27f9.jpg?v=1757388396
-    Price: $37.99 USD
-  - [Stone / X-Large](https://intouchclothing.net/products/organic-cotton-jersey?variant=51151398666524)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/1003/0520/files/DSC07761_5f428898-4ce6-493a-88e8-f6dfb70b27f9.jpg?v=1757388396
-    Price: $37.99 USD
-  - [GREY / Small](https://intouchclothing.net/products/organic-cotton-jersey?variant=54004437778716)
-    Availability: Available
-    Price: $37.99 USD
-  - [GREY / Medium](https://intouchclothing.net/products/organic-cotton-jersey?variant=54004437811484)
-    Availability: Not Available
-    Price: $37.99 USD
-  - [GREY / Large](https://intouchclothing.net/products/organic-cotton-jersey?variant=54004437844252)
-    Availability: Not Available
-    Price: $37.99 USD
-  - [GREY / X-Large](https://intouchclothing.net/products/organic-cotton-jersey?variant=54004437877020)
-    Availability: Not Available
-    Price: $37.99 USD
-- [Relax Hoodie - Cozy Comfort for Everyday Calm](https://intouchclothing.net/products/relax-hoodie): Discover the Relax Hoodie, designed for a comforting embrace that alleviates anxiety and stress with its soft cotton fabric and spacious pockets.
-  Updated: 2026-12-10T21:38:06Z
-  Vendor: Intouch Clothing
-  Product Type: orgnic
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/1003/0520/files/DSC07893.jpg?v=1757388341
-  - [White / Small](https://intouchclothing.net/products/relax-hoodie?variant=51151577481500)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/1003/0520/files/DSC07893.jpg?v=1757388341
-    Price: $40.00 USD
-  - [White / Medium](https://intouchclothing.net/products/relax-hoodie?variant=51151577514268)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/1003/0520/files/DSC07893.jpg?v=1757388341
-    Price: $40.00 USD
-  - [White / Large](https://intouchclothing.net/products/relax-hoodie?variant=51151577547036)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/1003/0520/files/DSC07893.jpg?v=1757388341
-    Price: $40.00 USD
-  - [White / X-Large](https://intouchclothing.net/products/relax-hoodie?variant=51151577579804)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/1003/0520/files/DSC07893.jpg?v=1757388341
-    Price: $40.00 USD
-  - [Stone / Small](https://intouchclothing.net/products/relax-hoodie?variant=51151577612572)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/1003/0520/files/DSC08065.jpg?v=1757388348
-    Price: $40.50 USD
-  - [Stone / Medium](https://intouchclothing.net/products/relax-hoodie?variant=51151577645340)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/1003/0520/files/DSC08065.jpg?v=1757388348
-    Price: $40.50 USD
-  - [Stone / Large](https://intouchclothing.net/products/relax-hoodie?variant=51151577678108)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/1003/0520/files/DSC08065.jpg?v=1757388348
-    Price: $40.50 USD
-  - [Stone / X-Large](https://intouchclothing.net/products/relax-hoodie?variant=51151577710876)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/1003/0520/files/DSC08065.jpg?v=1757388348
-    Price: $40.50 USD
-  - [Coffe / Small](https://intouchclothing.net/products/relax-hoodie?variant=51151577743644)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/1003/0520/files/DSC07633.jpg?v=1757388353
-    Price: $40.50 USD
-  - [Coffe / Medium](https://intouchclothing.net/products/relax-hoodie?variant=51151577776412)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/1003/0520/files/DSC07633.jpg?v=1757388353
-    Price: $40.50 USD
-  - [Coffe / Large](https://intouchclothing.net/products/relax-hoodie?variant=51151577809180)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/1003/0520/files/DSC07633.jpg?v=1757388353
-    Price: $40.50 USD
-  - [Coffe / X-Large](https://intouchclothing.net/products/relax-hoodie?variant=51151577841948)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/1003/0520/files/DSC07633.jpg?v=1757388353
-    Price: $40.50 USD
-  - [Navy / Small](https://intouchclothing.net/products/relax-hoodie?variant=51151577874716)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/1003/0520/files/DSC08002.jpg?v=1757388358
-    Price: $40.50 USD
-  - [Navy / Medium](https://intouchclothing.net/products/relax-hoodie?variant=51151577907484)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/1003/0520/files/DSC08002.jpg?v=1757388358
-    Price: $40.50 USD
-  - [Navy / Large](https://intouchclothing.net/products/relax-hoodie?variant=51151577940252)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/1003/0520/files/DSC08002.jpg?v=1757388358
-    Price: $40.50 USD
-  - [Navy / X-Large](https://intouchclothing.net/products/relax-hoodie?variant=51151577973020)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/1003/0520/files/DSC08002.jpg?v=1757388358
-    Price: $40.50 USD
-  - [Geode / Small](https://intouchclothing.net/products/relax-hoodie?variant=51151588524316)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/1003/0520/files/DSC07963.jpg?v=1757388386
-    Price: $40.50 USD
-  - [Geode / Medium](https://intouchclothing.net/products/relax-hoodie?variant=51151590850844)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/1003/0520/files/DSC07963.jpg?v=1757388386
-    Price: $40.50 USD
-  - [Geode / Large](https://intouchclothing.net/products/relax-hoodie?variant=51151591080220)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/1003/0520/files/DSC07963.jpg?v=1757388386
-    Price: $40.50 USD
-  - [Geode / X-Large](https://intouchclothing.net/products/relax-hoodie?variant=51151591145756)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/1003/0520/files/DSC07963.jpg?v=1757388386
-    Price: $40.50 USD
-- [Sexy straps leggings](https://intouchclothing.net/products/sexy-straps-leggings): These sexy straps leggings blend design and comfort, crafted from soft, breathable cotton for all-day wear. The unique strap details add a bold, fashionable edge, enhancing your silhouette while offering flexibility and support. Perfect for both casual outings and active moments, they combine expert construction with stylish appeal.
-  Updated: 2026-12-10T21:38:10Z
-  Vendor: Intouch Clothing
-  Product Type: 
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/1003/0520/files/dc7cf4e6-6b07-44f7-93fe-82e18c6245cf.jpg?v=1758926528
-  - [Small](https://intouchclothing.net/products/sexy-straps-leggings?variant=53057353089308)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/1003/0520/files/dc7cf4e6-6b07-44f7-93fe-82e18c6245cf.jpg?v=1758926528
-    Price: $60.00 USD
-  - [Medium](https://intouchclothing.net/products/sexy-straps-leggings?variant=53057353122076)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/1003/0520/files/dc7cf4e6-6b07-44f7-93fe-82e18c6245cf.jpg?v=1758926528
-    Price: $60.00 USD
-  - [Large](https://intouchclothing.net/products/sexy-straps-leggings?variant=53057353154844)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/1003/0520/files/dc7cf4e6-6b07-44f7-93fe-82e18c6245cf.jpg?v=1758926528
-    Price: $60.00 USD
-  - [XL](https://intouchclothing.net/products/sexy-straps-leggings?variant=53057353187612)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/1003/0520/files/dc7cf4e6-6b07-44f7-93fe-82e18c6245cf.jpg?v=1758926528
-    Price: $60.00 USD
-- [Sirene Mesh Bra](https://intouchclothing.net/products/sirene-mesh-bra): Elevate your swimwear collection with our stunning black bikini top, expertly crafted from a high-quality stretchy fabric that ensures a comfortable and flattering fit for all body types. This swimwear bra features a chic mesh sirene design, adding a touch of elegance and sophistication to your beach or poolside look. The breathable material allows for optimal movement and flexibility, making it perfect for swimming, sunbathing, or beach volleyball. With its versatile black hue, this bikini top pairs effortlessly with any bottom, allowing you to mix and match for a personalized style. Embrace confidence and comfort this summer with a bikini top that combines functionality with fashion.
-  Updated: 2026-12-10T21:38:10Z
-  Vendor: Atletike
-  Product Type: Swimwear
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/1003/0520/files/3001-RED.jpg?v=1769291852
-  - [Small / Black](https://intouchclothing.net/products/sirene-mesh-bra?variant=53787298201884)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/1003/0520/files/sirene-bra.jpg?v=1769292644
-    Price: $80.00 USD
-  - [Small / Red](https://intouchclothing.net/products/sirene-mesh-bra?variant=53787298234652)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/1003/0520/files/bra-red.jpg?v=1769292644
-    Price: $80.00 USD
-  - [Medium / Black](https://intouchclothing.net/products/sirene-mesh-bra?variant=53787298267420)
-    Availability: Not Available
-    Image: https://cdn.shopify.com/s/files/1/1003/0520/files/3001-RED.jpg?v=1769291852
-    Price: $80.00 USD
-  - [Medium / Red](https://intouchclothing.net/products/sirene-mesh-bra?variant=53787298300188)
-    Availability: Not Available
-    Image: https://cdn.shopify.com/s/files/1/1003/0520/files/3001-RED.jpg?v=1769291852
-    Price: $80.00 USD
-  - [Large / Black](https://intouchclothing.net/products/sirene-mesh-bra?variant=53787298332956)
-    Availability: Not Available
-    Image: https://cdn.shopify.com/s/files/1/1003/0520/files/3001-BLK.jpg?v=1769292644
-    Price: $80.00 USD
-  - [Large / Red](https://intouchclothing.net/products/sirene-mesh-bra?variant=53787298365724)
-    Availability: Not Available
-    Image: https://cdn.shopify.com/s/files/1/1003/0520/files/3001-BLK.jpg?v=1769292644
-    Price: $80.00 USD
-  - [XS / Black](https://intouchclothing.net/products/sirene-mesh-bra?variant=53787298398492)
-    Availability: Not Available
-    Image: https://cdn.shopify.com/s/files/1/1003/0520/files/sirene-bra.jpg?v=1769292644
-    Price: $80.00 USD
-  - [XS / Red](https://intouchclothing.net/products/sirene-mesh-bra?variant=53787298431260)
-    Availability: Not Available
-    Image: https://cdn.shopify.com/s/files/1/1003/0520/files/bra-red.jpg?v=1769292644
-    Price: $80.00 USD
-- [100% Organic Cotton Racer Tank Top | Intouch Clothing](https://intouchclothing.net/products/100-organic-cotton-racer-tank-top): Shop our 100% GOTS- organic cotton racer tank top in White and Pale Yellow. Made in LA, designed for movement and everyday wear.
-  Updated: 2026-12-10T21:38:14Z
-  Vendor: Intouch Clothing
-  Product Type: Tank Top
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/1003/0520/files/X67_WHITE_F.jpg?v=1784501127
-  - [White / Small](https://intouchclothing.net/products/100-organic-cotton-racer-tank-top?variant=54323561955612)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/1003/0520/files/X67_WHITE_F.jpg?v=1784501127
-    Price: $38.00 USD
-  - [White / Medium](https://intouchclothing.net/products/100-organic-cotton-racer-tank-top?variant=54323561988380)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/1003/0520/files/X67_WHITE_F.jpg?v=1784501127
-    Price: $38.00 USD
-  - [White / Large](https://intouchclothing.net/products/100-organic-cotton-racer-tank-top?variant=54323562021148)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/1003/0520/files/X67_WHITE_F.jpg?v=1784501127
-    Price: $38.00 USD
-  - [White / XL](https://intouchclothing.net/products/100-organic-cotton-racer-tank-top?variant=54323562053916)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/1003/0520/files/X67_WHITE_F.jpg?v=1784501127
-    Price: $38.00 USD
-  - [sun / Small](https://intouchclothing.net/products/100-organic-cotton-racer-tank-top?variant=54323562086684)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/1003/0520/files/pale-yellow-racer-tank-top-front.png?v=1784501143
-    Price: $38.00 USD
-  - [sun / Medium](https://intouchclothing.net/products/100-organic-cotton-racer-tank-top?variant=54323562119452)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/1003/0520/files/pale-yellow-racer-tank-top-front.png?v=1784501143
-    Price: $38.00 USD
-  - [sun / Large](https://intouchclothing.net/products/100-organic-cotton-racer-tank-top?variant=54323562152220)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/1003/0520/files/pale-yellow-racer-tank-top-front.png?v=1784501143
-    Price: $38.00 USD
-  - [sun / XL](https://intouchclothing.net/products/100-organic-cotton-racer-tank-top?variant=54323562184988)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/1003/0520/files/pale-yellow-racer-tank-top-front.png?v=1784501143
-    Price: $38.00 USD
-- [Organic Cotton Spandex Leggings | Intouch Clothing](https://intouchclothing.net/products/organic-cotton-spandex-leggings-1): Shop our 95% organic cotton, 5% spandex leggings in Black and Mocha. Soft, stretchy, and sustainably made in Los Angeles.
-  Updated: 2026-12-19T03:12:15Z
+- [Organic Cotton Leggings | Intouch Clothing](https://intouchclothing.net/products/organic-cotton-spandex-leggings-1): Shop our 95% organic cotton, 5% spandex leggings in Black and Mocha. Soft, stretchy, and sustainably made in Los Angeles.
+  Updated: 2026-12-27T19:39:12Z
   Vendor: Intouch Clothing
   Product Type: Leggings
   Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/1003/0520/files/leggings_blk.jpg?v=1785125545
+  Image: https://cdn.shopify.com/s/files/1/1003/0520/files/Intouch-Mocha-Leggings-Outdoor-Yoga.png?v=1798400272
   - [Black / Small](https://intouchclothing.net/products/organic-cotton-spandex-leggings-1?variant=54348715557148)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/1003/0520/files/leggings_blk.jpg?v=1785125545
@@ -935,11 +49,11 @@
     Image: https://cdn.shopify.com/s/files/1/1003/0520/files/mocha.jpg?v=1785125543
     Price: $59.00 USD
 - [Organic Cotton Bike Shorts | Intouch Clothing](https://intouchclothing.net/products/organic-cotton-bike-shorts): Shop our 95% organic cotton, 5% spandex bike shorts in Black and Mocha. Soft, stretchy, and sustainably made in Los Angeles.
-  Updated: 2026-12-19T03:11:09Z
+  Updated: 2026-12-27T20:00:41Z
   Vendor: Intouch Clothing
   Product Type: Shorts
   Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/1003/0520/files/bike-mocha.jpg?v=1785126343
+  Image: https://cdn.shopify.com/s/files/1/1003/0520/files/Intouch-Mocha-Bike-Shorts-Outdoor.png?v=1798401609
   - [Mocha / Small](https://intouchclothing.net/products/organic-cotton-bike-shorts?variant=54353499848988)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/1003/0520/files/bike-mocha.jpg?v=1785126343
@@ -973,11 +87,11 @@
     Image: https://cdn.shopify.com/s/files/1/1003/0520/files/image_fd0079c9-1728-4efb-bc62-ad18320174b8.png?v=1785126496
     Price: $42.00 USD
 - [Organic Cotton Capri Leggings | Intouch Clothing](https://intouchclothing.net/products/organic-cotton-capri-leggings): Shop our 95% organic cotton, 5% spandex capri leggings in Black and Mocha. Soft, stretchy, and sustainably made in Los Angeles.
-  Updated: 2026-12-19T03:09:42Z
+  Updated: 2026-12-27T20:00:41Z
   Vendor: Intouch Clothing
   Product Type: Leggings
   Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/1003/0520/files/capri_mocha.jpg?v=1785126696
+  Image: https://cdn.shopify.com/s/files/1/1003/0520/files/Intouch-Black-Capri-Leggings-Outdoor.png?v=1798401610
   - [Mocha / Small](https://intouchclothing.net/products/organic-cotton-capri-leggings?variant=54348727550236)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/1003/0520/files/capri_mocha.jpg?v=1785126696
@@ -1011,11 +125,11 @@
     Image: https://cdn.shopify.com/s/files/1/1003/0520/files/capri_black.jpg?v=1785126699
     Price: $48.00 USD
 - [Organic Cotton Racerback Tank | Intouch Clothing](https://intouchclothing.net/products/organic-cotton-racerback-tank): Shop our 100% organic cotton racerback tank in Oatmeal and White. Soft, breathable, and sustainably made in Los Angeles.
-  Updated: 2026-12-10T21:38:16Z
+  Updated: 2026-12-27T20:00:41Z
   Vendor: Intouch Clothing
   Product Type: Tops
   Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/1003/0520/files/tank_top.jpg?v=1785127017
+  Image: https://cdn.shopify.com/s/files/1/1003/0520/files/Intouch-Natural-Racerback-Tank-Outdoor.png?v=1798401610
   - [White / Small](https://intouchclothing.net/products/organic-cotton-racerback-tank?variant=54348735512860)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/1003/0520/files/white-front.jpg?v=1785127344
@@ -1049,11 +163,11 @@
     Image: https://cdn.shopify.com/s/files/1/1003/0520/files/tank_top.jpg?v=1785127017
     Price: $28.00 USD
 - [Organic Cotton Sports Bra | Intouch Clothing](https://intouchclothing.net/products/organic-cotton-sports-bra): Shop our 95% organic cotton, 5% spandex sports bra with organic pads in Black and Mocha. Sustainably made in Los Angeles.
-  Updated: 2026-12-19T03:07:59Z
+  Updated: 2026-12-27T20:00:41Z
   Vendor: Intouch Clothing
   Product Type: Sports Bra
   Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/1003/0520/files/bramocha.jpg?v=1785293756
+  Image: https://cdn.shopify.com/s/files/1/1003/0520/files/Intouch-Black-Organic-Cotton-Bra-Outdoor.png?v=1798400978
   - [Black / Small](https://intouchclothing.net/products/organic-cotton-sports-bra?variant=54353606181148)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/1003/0520/files/black_Bra.jpg?v=1785294519
@@ -1086,42 +200,99 @@
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/1003/0520/files/bramocha.jpg?v=1785293756
     Price: $44.00 USD
+- [Organic Cotton Ribbon Shorts | Intouch Clothing](https://intouchclothing.net/products/organic-cotton-ribbon-shorts): High-rise organic cotton ribbon shorts with ruched sides and adjustable ties. Available in Black, Mocha and Navy, sizes S–XL.
+  Updated: 2026-12-27T19:39:12Z
+  Vendor: Intouch Clothing
+  Product Type: Shorts
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/1003/0520/files/Intouch-Mocha-Ribbon-Shorts-Outdoor.png?v=1798400323
+  - [Black / Small](https://intouchclothing.net/products/organic-cotton-ribbon-shorts?variant=55253067432220)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/1003/0520/files/Organic-Cotton-Ribbon-Shorts-Black-Front.png?v=1798345843
+    Price: $50.00 USD
+  - [Black / Medium](https://intouchclothing.net/products/organic-cotton-ribbon-shorts?variant=55253067464988)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/1003/0520/files/Organic-Cotton-Ribbon-Shorts-Black-Front.png?v=1798345843
+    Price: $50.00 USD
+  - [Black / Large](https://intouchclothing.net/products/organic-cotton-ribbon-shorts?variant=55253067497756)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/1003/0520/files/Organic-Cotton-Ribbon-Shorts-Black-Front.png?v=1798345843
+    Price: $50.00 USD
+  - [Black / X-Large](https://intouchclothing.net/products/organic-cotton-ribbon-shorts?variant=55253067530524)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/1003/0520/files/Organic-Cotton-Ribbon-Shorts-Black-Front.png?v=1798345843
+    Price: $50.00 USD
+  - [Mocha / Small](https://intouchclothing.net/products/organic-cotton-ribbon-shorts?variant=55253067563292)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/1003/0520/files/Organic-Cotton-Ribbon-Shorts-Mocha-Front.png?v=1798345844
+    Price: $50.00 USD
+  - [Mocha / Medium](https://intouchclothing.net/products/organic-cotton-ribbon-shorts?variant=55253067596060)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/1003/0520/files/Organic-Cotton-Ribbon-Shorts-Mocha-Front.png?v=1798345844
+    Price: $50.00 USD
+  - [Mocha / Large](https://intouchclothing.net/products/organic-cotton-ribbon-shorts?variant=55253067628828)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/1003/0520/files/Organic-Cotton-Ribbon-Shorts-Mocha-Front.png?v=1798345844
+    Price: $50.00 USD
+  - [Mocha / X-Large](https://intouchclothing.net/products/organic-cotton-ribbon-shorts?variant=55253067661596)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/1003/0520/files/Organic-Cotton-Ribbon-Shorts-Mocha-Front.png?v=1798345844
+    Price: $50.00 USD
+  - [Navy / Small](https://intouchclothing.net/products/organic-cotton-ribbon-shorts?variant=55253067694364)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/1003/0520/files/Organic-Cotton-Ribbon-Shorts-Navy-Front.png?v=1798345845
+    Price: $50.00 USD
+  - [Navy / Medium](https://intouchclothing.net/products/organic-cotton-ribbon-shorts?variant=55253067727132)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/1003/0520/files/Organic-Cotton-Ribbon-Shorts-Navy-Front.png?v=1798345845
+    Price: $50.00 USD
+  - [Navy / Large](https://intouchclothing.net/products/organic-cotton-ribbon-shorts?variant=55253067759900)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/1003/0520/files/Organic-Cotton-Ribbon-Shorts-Navy-Front.png?v=1798345845
+    Price: $50.00 USD
+  - [Navy / X-Large](https://intouchclothing.net/products/organic-cotton-ribbon-shorts?variant=55253067792668)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/1003/0520/files/Organic-Cotton-Ribbon-Shorts-Navy-Front.png?v=1798345845
+    Price: $50.00 USD
 
 ## Collections
 
 - [Active Bras](https://intouchclothing.net/collections/active-bras): Our active bras fit your active lifestyle! The Intouch collection of sport bras cover just about any physical activity you participate in.
-  Updated: 2026-12-13T12:00:43Z
+  Updated: 2026-12-27T06:13:50Z
   Total Products: 23
 - [Active Pants](https://intouchclothing.net/collections/active-pants): Intouch Clothing carries a vast line of active pants for the active woman. Yoga, running, the gym are just a few of the things covered in our collection. Shop yoga pants, yoga capris, organic pants, leggings.
-  Updated: 2026-12-19T03:15:14Z
+  Updated: 2026-12-27T16:10:14Z
   Total Products: 106
 - [Active Shorts](https://intouchclothing.net/collections/active-shorts): Intouch Clothing carries a full line of women's athletic shorts, bike shorts and gym shorts for a variety of activities including yoga, biking, gym, and running
-  Updated: 2026-12-18T12:01:46Z
-  Total Products: 32
+  Updated: 2026-12-27T06:23:28Z
+  Total Products: 33
 - [Casual Tops](https://intouchclothing.net/collections/casual-tops): The Intouch collection of casual tops is sure to appease even the most discerning woman. From our ECO products to our thermal line, there's something for you.
-  Updated: 2026-12-10T20:07:41Z
+  Updated: 2026-12-27T06:15:20Z
   Total Products: 63
 - [Eco Friendly](https://intouchclothing.net/collections/eco-friendly): Discover the benefits of organic cotton for your skin and body. Shop our Eco-Friendly collection — hypoallergenic, breathable, soft, and chemical-free clothing.
-  Updated: 2026-12-18T12:01:46Z
-  Total Products: 5
+  Updated: 2026-12-27T16:10:14Z
+  Total Products: 6
 - [Gift Cards](https://intouchclothing.net/collections/gift-cards-1)
-  Updated: 2026-12-10T20:07:41Z
+  Updated: 2026-12-27T06:17:10Z
   Total Products: 1
 - [All](https://intouchclothing.net/collections/all)
-  Updated: 2026-12-19T03:16:57Z
-  Total Products: 291
+  Updated: 2026-12-27T16:10:14Z
+  Total Products: 292
 - [SWIMWEAR](https://intouchclothing.net/collections/swimwear)
-  Updated: 2026-12-19T03:16:57Z
+  Updated: 2026-12-27T06:10:54Z
   Total Products: 15
 - [ACTIVEWEAR](https://intouchclothing.net/collections/activewear): Our Activewear Collection is designed for movement, confidence, and everyday performance. Crafted in Los Angeles using high-quality, breathable fabrics, each piece blends comfort with a sleek, modern aesthetic. From sculpting leggings to supportive tops, every design is made to move with your body—whether you're training, stretching, or on the go. With a focus on clean lines, durable construction, and flattering fits, this collection delivers both functionality and elevated style. Thoughtfully produced with attention to detail, our activewear transitions effortlessly from workout to lifestyle, empowering you to feel strong, confident, and unstoppable.
-  Updated: 2026-12-10T20:07:41Z
+  Updated: 2026-12-27T06:19:45Z
   Total Products: 12
 - [Default example products](https://intouchclothing.net/collections/asset-pack-68113072130-example-products)
   Updated: 2026-12-19T03:16:35Z
   Total Products: 3
 - [Default example products](https://intouchclothing.net/collections/asset-pack-68113039362-example-products)
-  Updated: 2026-12-19T03:15:34Z
+  Updated: 2026-12-27T06:23:28Z
   Total Products: 4
+- [Women’s Organic Activewear](https://intouchclothing.net/collections/womens-organic-activewear): Explore women’s organic cotton activewear, including leggings, bike shorts, sports bras, and tops. Designed and made in Los Angeles, California.
+  Updated: 2026-12-27T16:10:14Z
+  Total Products: 6
 
 ## Blogs
 
@@ -1571,6 +742,27 @@
   - [Maximizing Comfort and Eco-Friendliness with the Crystal Wash Chambray Yoga Tank](https://intouchclothing.net/blogs/news/maximizing-comfort-and-eco-friendliness-with-the-crystal-wash-chambray-yoga-tank): Maximizing Comfort and Eco-Friendliness with the Crystal Wash Chambray Yoga Tank
     Updated: 2026-12-20T12:02:50Z
     Author: intouch clothing
+  - [Elevate Your Workout Routine: The High Impact Power of Supplex Capri Fitness Apparel](https://intouchclothing.net/blogs/news/elevate-your-workout-routine-the-high-impact-power-of-supplex-capri-fitness-apparel): Elevate Your Workout Routine: The High Impact Power of Supplex Capri Fitness Apparel
+    Updated: 2026-12-21T12:03:52Z
+    Author: intouch clothing
+  - [The Ultimate Guide to Styling Crop Tank Tops for Any Occasion](https://intouchclothing.net/blogs/news/the-ultimate-guide-to-styling-crop-tank-tops-for-any-occasion): The Ultimate Guide to Styling Crop Tank Tops for Any Occasion
+    Updated: 2026-12-22T12:40:23Z
+    Author: intouch clothing
+  - [Exploring the Benefits of Organic Cotton Capri Leggings for Daily Comfort](https://intouchclothing.net/blogs/news/exploring-the-benefits-of-organic-cotton-capri-leggings-for-daily-comfort): Exploring the Benefits of Organic Cotton Capri Leggings for Daily Comfort
+    Updated: 2026-12-23T12:02:57Z
+    Author: intouch clothing
+  - [Find Your Perfect Relaxation Companion with the Ultimate Comfort of the Relax Hoodie](https://intouchclothing.net/blogs/news/find-your-perfect-relaxation-companion-with-the-ultimate-comfort-of-the-relax-hoodie): Find Your Perfect Relaxation Companion with the Ultimate Comfort of the Relax Hoodie
+    Updated: 2026-12-24T12:04:17Z
+    Author: intouch clothing
+  - [Elevate Your Fitness Routine with the Breathable Comfort of Organic Cotton Racerback Tanks](https://intouchclothing.net/blogs/news/elevate-your-fitness-routine-with-the-breathable-comfort-of-organic-cotton-racerback-tanks): Elevate Your Fitness Routine with the Breathable Comfort of Organic Cotton Racerback Tanks
+    Updated: 2026-12-25T12:02:58Z
+    Author: intouch clothing
+  - [Why Beyond Clean Karma Organic Shorts Are a Must-Have for Sustainable Fashion Enthusiasts](https://intouchclothing.net/blogs/news/why-beyond-clean-karma-organic-shorts-are-a-must-have-for-sustainable-fashion-enthusiasts): Why Beyond Clean Karma Organic Shorts Are a Must-Have for Sustainable Fashion Enthusiasts
+    Updated: 2026-12-26T12:02:49Z
+    Author: intouch clothing
+  - [How to Style an Organic Cotton Racerback Tank for Workouts and Everyday Wear](https://intouchclothing.net/blogs/news/how-to-style-an-organic-cotton-racerback-tank-for-workouts-and-everyday-wear): How to Style an Organic Cotton Racerback Tank for Workouts and Everyday Wear
+    Updated: 2026-12-27T15:20:28Z
+    Author: intouch clothing
 
 ## Store Pages
 
@@ -1583,7 +775,7 @@
 - [Contact Us](https://intouchclothing.net/pages/contact-us): 5946 1/2 Whittier Blvd Los Angeles CA 90022 Please direct all inquiries to info@Intouchclothing.net Hours of Operation:Monday - Thursday 8 am - 4 p...
   Updated: 2025-08-15T22:41:37Z
 - [Frequently Asked Questions](https://intouchclothing.net/pages/frequently-asked-questions): Q: I want to sign up for the newsletter, but I am worried about unwanted e-mail spam.A: There's no need to worry. Your information will never be di...
-  Updated: 2015-10-09T13:48:41Z
+  Updated: 2026-12-27T05:18:37Z
 - [Terms & Conditions](https://intouchclothing.net/pages/terms-conditions): InTouchClothing.com maintains this site (http://www.InTouchClothing.com) for your entertainment, information, education, and communication. Please ...
   Updated: 2015-10-01T01:51:27Z
 - [Size Chart](https://intouchclothing.net/pages/size-chart): Please Note: Our size chart is for general sizing reference only. Measurements may vary slightly depending on style.Women's Size Chart Men's Tee Sh...
@@ -1592,8 +784,8 @@
   Updated: 2019-07-22T22:43:41Z
 - [Privacy Policy](https://intouchclothing.net/pages/privacy-policy): What information do we collect? We collect information from you when you register on our site, place an order, subscribe to our newsletter, respond...
   Updated: 2015-10-01T01:53:34Z
-- [About Us](https://intouchclothing.net/pages/about-us-1): Our Story Born and raised in the heart of Los Angeles, California, Intouch Clothing is more than a brand — it's a movement rooted in craftsmanship,...
-  Updated: 2026-03-28T02:26:20Z
+- [About Us](https://intouchclothing.net/pages/about-us-1): About Us – Intouchclothing Organic Clothing. Sustainable Living. Made in the USA. At Intouchclothing, we believe that what we wear matters—not only...
+  Updated: 2026-12-25T00:50:28Z
 - [Become an ](https://intouchclothing.net/pages/become-an-): Login here
   Updated: 2015-10-01T02:19:36Z
 - [.](https://intouchclothing.net/pages/pop-up-test): LET'S STAY IN TOUCH! Sign up for our newsletter to get the scoop on our new apparel, special sales and fitness & fashion inspiration! We'll send yo...
@@ -1622,15 +814,17 @@
   Updated: 2026-08-11T04:32:35Z
 - [Wholesale Registration](https://intouchclothing.net/pages/wholesale-registration): #wholesaleRegistrationForm > [data-ps-form-view] { display: none; } #wholesaleRegistrationForm[data-ps-active-view="entry"] > [data-ps-form-view="e...
   Updated: 2026-12-17T05:47:41Z
+- [Order Tracking](https://intouchclothing.net/pages/order-tracking): This is the Order Tracking page
+  Updated: 2026-12-25T01:58:42Z
 
 ## Policies
 
 - [Privacy Policy](https://intouchclothing.net/policies/privacy-policy)
   Updated: 2019-07-08T08:59:51Z
 - [Shipping Policy](https://intouchclothing.net/policies/shipping-policy)
-  Updated: 2025-10-08T18:56:05Z
+  Updated: 2026-12-27T04:54:33Z
 - [Refund Policy](https://intouchclothing.net/policies/refund-policy)
-  Updated: 2025-10-08T18:58:09Z
+  Updated: 2026-12-25T00:33:05Z
 - [Terms of Service](https://intouchclothing.net/policies/terms-of-service)
   Updated: 2019-07-08T08:59:51Z
 - [Contact Information](https://intouchclothing.net/policies/contact-information)
