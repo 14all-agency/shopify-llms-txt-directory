@@ -9,7 +9,7 @@
 - Created At: 2023-04-26T05:16:10Z
 - Contact Email: joliestoreuae@gmail.com
 - Contact Phone: +971502963596
-- Updated At: 2026-12-21T16:45:27.627Z
+- Updated At: 2026-12-28T20:45:24.620Z
 
 ## Products
 
@@ -297,20 +297,6 @@
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0752/8720/0065/files/SOME-BY-MI-Bye-Bye-Blackhead-30-Days-Miracle-Green-Tea-Tox-Bubble-Cleanser-120-g-SOME-BY-MI-JOLIE_S-132736656.jpg?v=1795888979
   Price: AED 80.00 AED
-- [GOODAL Green Tangerine Vita C Cream 50 ml | JOLIES UAE](https://www.jolies.ae/products/goodal-green-tangerine-vita-c-dark-spot-care-cream-50-ml): Shop GOODAL Green Tangerine Vita C Dark Spot Care Cream 50 ml for moisturising and improving the appearance of dullness and uneven tone.
-  Updated: 2026-12-16T19:14:01Z
-  Vendor: GOODAL
-  Product Type: Face Moisturizer
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0752/8720/0065/files/GOODAL-Green-Tangerine-Vita-C-Dark-Spot-Care-Cream-50-ML-GOODAL-JOLIE_S-132736920.jpg?v=1795888986
-  Price: AED 90.00 AED
-- [GOODAL Green Tangerine Vita C Cleanser 150 ml | JOLIES UAE](https://www.jolies.ae/products/goodal-green-tangerine-vita-c-cleansing-foam-150-ml): Shop GOODAL Green Tangerine Vita C Cleansing Foam 150 ml for removing daily impurities and supporting a clean, refreshed complexion.
-  Updated: 2026-12-16T19:14:01Z
-  Vendor: GOODAL
-  Product Type: Facial Cleanser
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0752/8720/0065/files/GOODAL-Green-Tangerine-Vita-C-Cleansing-Foam-150-ML-GOODAL-JOLIE_S-132737385.png?v=1795888994
-  Price: AED 90.00 AED
 - [ANUA Peach 77 Niacin Enriched Cream 50 ml | JOLIES UAE](https://www.jolies.ae/products/anua-peach-77-niacin-enriched-cream-50ml): Shop ANUA Peach 77 Niacin Enriched Cream 50 ml, a moisturiser for hydration and improving the appearance of dull or uneven skin.
   Updated: 2026-12-16T19:14:02Z
   Vendor: ANUA
@@ -417,7 +403,7 @@
   Image: https://cdn.shopify.com/s/files/1/0752/8720/0065/files/Mixsoon-Bean-Essence-50-ml-mixsoon-JOLIE_S-132767079.jpg?v=1795889037
   Price: AED 115.00 AED
 - [St Dalfour Philpina Cream and Soap | JOLIE'S UAE](https://www.jolies.ae/products/st-dalfour-philpina-beauty-whitening-strong-formula-cream-soap): Shop St Dalfour Philpina Cream and Soap at JOLIE'S UAE. Choose the full set or individual cream and soap options for a coordinated skincare routine.
-  Updated: 2026-12-16T19:14:07Z
+  Updated: 2026-12-25T14:52:27Z
   Vendor: St Dalfour
   Product Type: Bar Soap
   Availability: Available
@@ -434,20 +420,6 @@
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0752/8720/0065/files/St-Dalfour-Philpina-Beauty-Whitening-Strong-Formula-Cream-_-Soap-St-Dalfour-JOLIE_S-133904119.jpg?v=1795889695
     Price: AED 150.00 AED
-- [GOODAL Vitamin C Eye Cream 30 ml | JOLIES UAE](https://www.jolies.ae/products/goodal-vitamin-c-dark-circle-eye-cream): Shop GOODAL Vitamin C Dark Circle Eye Cream 30 ml for moisturising the eye area and improving the appearance of dullness.
-  Updated: 2026-12-16T19:14:07Z
-  Vendor: GOODAL
-  Product Type: EYE CREAM
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0752/8720/0065/files/GOODAL-Vitamin-C-Dark-Circle-Eye-Cream-30-ml-Goodal-JOLIE_S-132881013.jpg?v=1795889368
-  Price: AED 90.00 AED
-- [GOODAL Green Tangerine Vita C Toner 300 ml | JOLIES UAE](https://www.jolies.ae/products/goodal-green-tangerine-vita-c-toner): Shop GOODAL Green Tangerine Vita C Toner 300 ml, a hydrating toner for refreshing dull or uneven-looking skin.
-  Updated: 2026-12-16T19:14:07Z
-  Vendor: GOODAL
-  Product Type: Toner
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0752/8720/0065/files/GOODAL-Green-Tangerine-Vita-C-Toner-300-ml-Goodal-JOLIE_S-132881424.webp?v=1795889375
-  Price: AED 90.00 AED
 - [COSRX Ultra Light Invisible Sunscreen 50 ml | JOLIES UAE](https://www.jolies.ae/products/ultra-light-invisible-sunscreen-50-ml): Shop COSRX Ultra Light Invisible Sunscreen 50 ml, a lightweight transparent sunscreen for comfortable daily UV protection.
   Updated: 2026-12-16T19:14:08Z
   Vendor: COSRX
@@ -771,7 +743,7 @@
   Image: https://cdn.shopify.com/s/files/1/0752/8720/0065/files/DR.ALTHEA-147-Barrier-Cream-50-ML-DR-ALTHEA-JOLIE_S-166759484.jpg?v=1795889929
   Price: AED 100.00 AED
 - [MEDICUBE Collagen Jelly Cream | JOLIE'S UAE](https://www.jolies.ae/products/medicube-collagen-jelly-cream): Shop MEDICUBE Collagen Jelly Cream at JOLIE'S UAE. Find product details, usage information and current availability for convenient online beauty shopping.
-  Updated: 2026-12-16T19:14:26Z
+  Updated: 2026-12-25T00:23:14Z
   Vendor: Medicube
   Product Type: CREAM
   Availability: Available
@@ -813,7 +785,7 @@
   Image: https://cdn.shopify.com/s/files/1/0752/8720/0065/files/DR.ALTHEA-Pure-Grinding-Cleansing-Balm-DR-ALTHEA-JOLIE_S-166792979.png?v=1795890009
   Price: AED 110.00 AED
 - [MEDICUBE Collagen Night Wrapping Mask 75 ml | JOLIES UAE](https://www.jolies.ae/products/collagen-night-wrapping-mask): Shop MEDICUBE Collagen Night Wrapping Mask 75 ml, an overnight facial mask designed to support hydration and a smooth-looking finish.
-  Updated: 2026-12-16T19:14:28Z
+  Updated: 2026-12-25T00:23:14Z
   Vendor: Medicube
   Product Type: Skin Care Masks & Peels
   Availability: Available
@@ -1064,14 +1036,14 @@
   Image: https://cdn.shopify.com/s/files/1/0752/8720/0065/files/MEDICUBE-Ultimate-Collagen-Skin-Care-Combo-Medicube-JOLIE_S-202259756.png?v=1795891521
   Price: AED 900.00 AED
 - [MEDICUBE AGE-R Vita C Pro Ampoule 20 ml | JOLIES UAE](https://www.jolies.ae/products/age-r-vita-c-pro-ampoule-20-ml): Shop MEDICUBE AGE-R Vita C Pro Ampoule 20 ml, a concentrated antioxidant  for dullness and uneven-looking skin tone.
-  Updated: 2026-12-16T19:14:39Z
+  Updated: 2026-12-25T00:23:15Z
   Vendor: Medicube
   Product Type: Face Serum
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0752/8720/0065/files/AGE-R-Vita-C-Pro-Ampoule_-20-ml-Medicube-JOLIE_S-195066334.png?v=1795890424
   Price: AED 90.00 AED
 - [MEDICUBE Deep Vita C Capsule Cream 55 g | JOLIES UAE](https://www.jolies.ae/products/deep-vita-c-capsule-cream): Shop MEDICUBE Deep Vita C Capsule Cream 55 g, a moisturising cream for hydration and improving the appearance of dull skin.
-  Updated: 2026-12-16T19:14:39Z
+  Updated: 2026-12-25T00:23:16Z
   Vendor: Medicube
   Product Type: Medicube
   Availability: Available
@@ -1099,7 +1071,7 @@
   Image: https://cdn.shopify.com/s/files/1/0752/8720/0065/files/Hydro-Cera-nol-Real-Deep-Mask-1-Box-_4-pcs_-Biodance-JOLIE_S-195136087.png?v=1795890479
   Price: AED 100.00 AED
 - [MEDICUBE Glutathione Glow Serum 30g - JOLIE'S](https://www.jolies.ae/products/medicube-glutathione-glow-serum-30g): Medicube Achieve brighter, more even-toned skin with the MEDICUBE Glutathione Glow Serum! Infused with  JOLIE'S
-  Updated: 2026-12-16T19:14:41Z
+  Updated: 2026-12-25T00:23:17Z
   Vendor: Medicube
   Product Type: SERUM
   Availability: Available
@@ -1127,7 +1099,7 @@
   Image: https://cdn.shopify.com/s/files/1/0752/8720/0065/files/MEDICUBE-Vita-C-Daily-Quick-Mask-Medicube-JOLIE_S-195141619.png?v=1795890495
   Price: AED 100.00 AED
 - [MEDICUBE Deep Vita C Pads 70 pcs | JOLIES UAE](https://www.jolies.ae/products/medicube-deep-vita-c-pad-70-pads): Shop MEDICUBE Deep Vita C Pads, 70 pre-soaked toner pads for hydration and improving the appearance of dull or uneven skin.
-  Updated: 2026-12-16T19:14:42Z
+  Updated: 2026-12-25T00:23:17Z
   Vendor: Medicube
   Product Type: Toner Pads
   Availability: Available
@@ -1266,13 +1238,6 @@
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0752/8720/0065/files/ANUA-Heartleaf-Cleansing-Foam-_-Soothing-Toner-Set-Anua-JOLIE_S-195633459.jpg?v=1795890553
   Price: AED 161.00 AED
-- [GOODAL Cleansing Foam, Toner, Serum and | JOLIE'S UAE](https://www.jolies.ae/products/goodal-cleansing-foam-toner-serum-and-cream-set): Shop GOODAL Cleansing Foam, Toner, Serum and at JOLIE'S UAE. View product information, routine guidance and current availability online.
-  Updated: 2026-12-16T19:14:49Z
-  Vendor: GOODAL
-  Product Type: Skin Care Kits & Sets
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0752/8720/0065/files/GOODAL-Cleansing-Foam_-Toner_-Serum-and-Cream-Set-Goodal-JOLIE_S-195633569.jpg?v=1795890555
-  Price: AED 234.00 AED
 - [SKIN1004 Toner,Ampoule & Serum Set | JOLIE'S UAE](https://www.jolies.ae/products/skin1004-toner-ampoule-serum-set): Shop SKIN1004 Toner,Ampoule & Serum Set at JOLIE'S UAE. View product information, routine guidance and current availability online.
   Updated: 2026-12-16T19:14:49Z
   Vendor: SKIN 1004
@@ -1294,13 +1259,6 @@
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0752/8720/0065/files/SKIN1004-Madagascar-Centella-Poremizing-Quick-Clay-Set-SKIN-1004-JOLIE_S-195633833.jpg?v=1795890560
   Price: AED 282.00 AED
-- [GOODAL Toner, Serum & Cream | JOLIE'S UAE](https://www.jolies.ae/products/goodal-toner-serum-cream): Shop GOODAL Toner, Serum & Cream at JOLIE'S UAE. View product information, routine guidance and current availability online.
-  Updated: 2026-12-16T19:14:50Z
-  Vendor: GOODAL
-  Product Type: Skin Care Kits & Sets
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0752/8720/0065/files/GOODAL-Toner_-Serum-_-Cream-Goodal-JOLIE_S-195633988.jpg?v=1795890562
-  Price: AED 206.00 AED
 - [MIXSOON Water Hyaluronic acid, Centella | JOLIE'S UAE](https://www.jolies.ae/products/mixsoon-water-hyaluronic-acid-centella-asiastica-bean-essence-set): Shop MIXSOON Water Hyaluronic acid, Centella at JOLIE'S UAE. View product information, routine guidance and current availability online.
   Updated: 2026-12-16T19:14:50Z
   Vendor: mixsoon
@@ -1315,27 +1273,6 @@
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0752/8720/0065/files/MIXSOON-Cleansing-Water_-Glucan-Essence-_-Centella-Asiatica-Essence-mixsoon-JOLIE_S-195634262.jpg?v=1795890568
   Price: AED 304.00 AED
-- [GOODAL Green Tangerine Vita C Toner and | JOLIE'S UAE](https://www.jolies.ae/products/goodal-green-tangerine-vita-c-toner-and-cream): Shop GOODAL Green Tangerine Vita C Toner and at JOLIE'S UAE. View product information, routine guidance and current availability online.
-  Updated: 2026-12-16T19:14:51Z
-  Vendor: GOODAL
-  Product Type: Skin Care Kits & Sets
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0752/8720/0065/files/GOODAL-Green-Tangerine-Vita-C-Toner-and-CREAM-Goodal-JOLIE_S-195634311.jpg?v=1795890569
-  Price: AED 149.00 AED
-- [GOODAL Cleansing Foam & Tone Up Cream | JOLIE'S UAE](https://www.jolies.ae/products/goodal-cleansing-foam-tone-up-cream): Shop GOODAL Cleansing Foam & Tone Up Cream at JOLIE'S UAE. View product information, routine guidance and current availability online.
-  Updated: 2026-12-16T19:14:52Z
-  Vendor: GOODAL
-  Product Type: Skin Care Kits & Sets
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0752/8720/0065/files/GOODAL-Cleansing-Foam-_-Tone-Up-Cream-Goodal-JOLIE_S-195634427.jpg?v=1795890571
-  Price: AED 128.00 AED
-- [GOODAL Toner, Cleansing Foam & Cream Set | JOLIE'S UAE](https://www.jolies.ae/products/goodal-toner-cleansing-foam-cream-set): Shop GOODAL Toner, Cleansing Foam & Cream Set at JOLIE'S UAE. View product information, routine guidance and current availability online.
-  Updated: 2026-12-16T19:14:52Z
-  Vendor: GOODAL
-  Product Type: Skin Care Kits & Sets
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0752/8720/0065/files/GOODAL-Toner_-Cleansing-Foam-_-Cream-Set-Goodal-JOLIE_S-195634554.jpg?v=1795890573
-  Price: AED 213.00 AED
 - [ROUND LAB Toner, Serum and Cleansing Balm | JOLIE'S UAE](https://www.jolies.ae/products/round-lab-toner-serum-and-cleansing-balm-set): Shop ROUND LAB Toner, Serum and Cleansing Balm at JOLIE'S UAE. View product information, routine guidance and current availability online.
   Updated: 2026-12-16T19:14:52Z
   Vendor: Round lab
@@ -1406,13 +1343,6 @@
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0752/8720/0065/files/MIXSOON-Bean-Essence_-Bean-Cream-and-Bean-Toner-Set-mixsoon-JOLIE_S-195635125.jpg?v=1795890594
   Price: AED 299.00 AED
-- [GOODAL Green Tangerine Vita-C Dark Spot Care | JOLIE'S UAE](https://www.jolies.ae/products/goodal-green-tangerine-vita-c-dark-spot-care-set): Shop GOODAL Green Tangerine Vita-C Dark Spot Care at JOLIE'S UAE. View product information, routine guidance and current availability online.
-  Updated: 2026-12-16T19:14:56Z
-  Vendor: GOODAL
-  Product Type: Skin Care Kits & Sets
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0752/8720/0065/files/GOODAL-Green-Tangerine-Vita-C-Dark-Spot-Care-Set-Goodal-JOLIE_S-195635227.jpg?v=1795890596
-  Price: AED 148.00 AED
 - [COSRX Advanced Snail Mucin Gel Cleanser & | JOLIE'S UAE](https://www.jolies.ae/products/cosrx-advanced-snail-mucin-gel-cleanser-anua-77-clear-pads-set): Shop COSRX Advanced Snail Mucin Gel Cleanser & at JOLIE'S UAE. View product information, routine guidance and current availability online.
   Updated: 2026-12-16T19:14:56Z
   Vendor: Anua and Cosrx
@@ -1939,7 +1869,7 @@
   Image: https://cdn.shopify.com/s/files/1/0752/8720/0065/files/MEDICUBE-PDRN-Collagen-Exosome-Shot-7500-Medicube-JOLIE_S-201530182.png?v=1795891079
   Price: AED 99.00 AED
 - [MEDICUBE Deep Vita A Retinol Serum | JOLIE'S UAE](https://www.jolies.ae/products/medicube-deep-vita-a-retinol-serum): Shop MEDICUBE Deep Vita A Retinol Serum at JOLIE'S UAE. View product information, routine guidance and current availability online.
-  Updated: 2026-12-16T19:15:25Z
+  Updated: 2026-12-25T00:23:18Z
   Vendor: Medicube
   Product Type: SERUM
   Availability: Available
@@ -1974,14 +1904,14 @@
   Image: https://cdn.shopify.com/s/files/1/0752/8720/0065/files/MEDICUBE-Super-Cica-Deep-Cleansing-Balm-100ml-Medicube-JOLIE_S-201532565.png?v=1795891134
   Price: AED 100.00 AED
 - [MEDICUBE Glow Booster Serum | JOLIE'S UAE](https://www.jolies.ae/products/medicube-glow-booster-serum): Shop MEDICUBE Glow Booster Serum at JOLIE'S UAE. View product information, routine guidance and current availability online.
-  Updated: 2026-12-16T19:15:27Z
+  Updated: 2026-12-25T00:23:18Z
   Vendor: Medicube
   Product Type: SERUM
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0752/8720/0065/files/MEDICUBE-Glow-Booster-Serum-15-ML-Medicube-JOLIE_S-201535557.png?v=1795891146
   Price: AED 90.00 AED
 - [MEDICUBE Collagen Firming Sun Cream | JOLIE'S UAE](https://www.jolies.ae/products/medicube-collagen-firming-sun-cream): Shop MEDICUBE Collagen Firming Sun Cream at JOLIE'S UAE. View product information, routine guidance and current availability online.
-  Updated: 2026-12-16T19:15:27Z
+  Updated: 2026-12-25T00:23:19Z
   Vendor: Medicube
   Product Type: sun cream
   Availability: Available
@@ -2030,7 +1960,7 @@
   Image: https://cdn.shopify.com/s/files/1/0752/8720/0065/files/Medicube-PDRN-Lip-Sleeping-Mask-_10g_-Medicube-JOLIE_S-201540068.jpg?v=1795891212
   Price: AED 60.00 AED
 - [MEDICUBE Deep Lifting Peptide Eye Cream | JOLIE'S UAE](https://www.jolies.ae/products/medicube-deep-lifting-peptide-eye-cream-30ml-renewal): Shop MEDICUBE Deep Lifting Peptide Eye Cream at JOLIE'S UAE. View product information, routine guidance and current availability online.
-  Updated: 2026-12-16T19:15:30Z
+  Updated: 2026-12-25T00:23:19Z
   Vendor: Medicube
   Product Type: Eye Cream
   Availability: Available
@@ -2149,7 +2079,7 @@
   Image: https://cdn.shopify.com/s/files/1/0752/8720/0065/files/0.1_-Gentle-Retinol-Serum-30-ml-Dr.-Althea-JOLIE_S-201994769.png?v=1795891386
   Price: AED 99.00 AED
 - [MEDICUBE Deep Vita C | JOLIE'S UAE](https://www.jolies.ae/products/medicube-deep-vita-c-5-pcs-set): Shop MEDICUBE Deep Vita C at JOLIE'S UAE. View product information, routine guidance and current availability online.
-  Updated: 2026-12-16T19:15:37Z
+  Updated: 2026-12-24T01:00:14Z
   Vendor: Medicube
   Product Type: Cosmetic Sets
   Availability: Available
@@ -2310,7 +2240,7 @@
   Image: https://cdn.shopify.com/s/files/1/0752/8720/0065/files/MEDICUBE-Azelaic-Acid-_-Niacinamide-Deep-Clean-Foam-Cleanser-120-gm-Medicube-JOLIE_S-202620456.png?v=1795891681
   Price: AED 80.00 AED
 - [MEDICUBE Azelaic Acid Exosome Shot Serum | JOLIE'S UAE](https://www.jolies.ae/products/medicube-azelaic-acid-exosome-shot-serum-2000-7500-30-ml): Shop MEDICUBE Azelaic Acid Exosome Shot Serum at JOLIE'S UAE. View product information, routine guidance and current availability online.
-  Updated: 2026-12-16T23:34:44Z
+  Updated: 2026-12-25T00:23:20Z
   Vendor: Medicube
   Product Type: Face Serum
   Availability: Available
@@ -2466,7 +2396,7 @@
   Image: https://cdn.shopify.com/s/files/1/0752/8720/0065/files/EQQUALBERRY-Green-Aid-Aloe-PDRN-Calming-Serum-30-ml-EQQUALBERRY-JOLIE_S-203026670.png?v=1795891915
   Price: AED 90.00 AED
 - [MEDICUBE AGE R Booster Pro Mini | JOLIE'S UAE](https://www.jolies.ae/products/medicube-age-r-booster-pro-mini): Shop MEDICUBE AGE R Booster Pro Mini at JOLIE'S UAE. View product information, routine guidance and current availability online.
-  Updated: 2026-12-16T23:34:57Z
+  Updated: 2026-12-25T00:23:19Z
   Vendor: Medicube
   Product Type: Skin Care Tools
   Availability: Available
@@ -3037,7 +2967,77 @@
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0752/8720/0065/files/Numbuzin-No.3-Blue-Bio-Retinol-Pore-Refining-Serum-30ml-Numbuzin-JOLIE_S-203575045.jpg?v=1795893096
   Price: AED 99.00 AED
-[List Continued](https://www.jolies.ae/a/llms-agent/llms.txt?shop=joliesuae.myshopify.com&type=PRODUCTS&cursor=eyJsYXN0X2lkIjoxMDA2MzAzMDk3NjgzMywibGFzdF92YWx1ZSI6IjEwMDYzMDMwOTc2ODMzIn0%3D)
+- [Numbuzin No.2 Rose PDRN Collagen 2X Plumping | JOLIE'S UAE](https://www.jolies.ae/products/numbuzin-no-2-rose-pdrn-collagen-2x-plumping-serum-collagen-shot-30ml): Shop Numbuzin No.2 Rose PDRN Collagen 2X Plumping at JOLIE'S UAE. View product information, routine guidance and current availability online.
+  Updated: 2026-12-16T23:35:25Z
+  Vendor: Numbuzin
+  Product Type: Face Serum
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0752/8720/0065/files/Numbuzin-No.2-Rose-PDRN-Collagen-2X-Plumping-Serum-_-Collagen-Shot-30ml-Numbuzin-JOLIE_S-203570740.jpg?v=1795893135
+  Price: AED 99.00 AED
+- [NUMBUZIN No.5+ Vitamin Glutathione Dark Spot | JOLIE'S UAE](https://www.jolies.ae/products/numbuzin-no-5-vitamin-glutathione-dark-spot-cream): Shop NUMBUZIN No.5+ Vitamin Glutathione Dark Spot at JOLIE'S UAE. View product information, routine guidance and current availability online.
+  Updated: 2026-12-16T23:35:26Z
+  Vendor: Numbuzin
+  Product Type: CREAM
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0752/8720/0065/files/NUMBUZIN-No.5_-Vitamin-Glutathione-Dark-Spot-Cream-Numbuzin-JOLIE_S-203573553.png?v=1795893292
+  Price: AED 105.00 AED
+- [SKIN1004 Madagascar Centella Poremizing | JOLIE'S UAE](https://www.jolies.ae/products/skin1004-madagascar-centella-poremizing-light-gel-cream): Shop SKIN1004 Madagascar Centella Poremizing at JOLIE'S UAE. View product information, routine guidance and current availability online.
+  Updated: 2026-12-16T23:35:26Z
+  Vendor: SKIN 1004
+  Product Type: Cream
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0752/8720/0065/files/SKIN1004-Madagascar-Centella-Poremizing-Light-Gel-Cream-SKIN-1004-JOLIE_S-203574096.jpg?v=1795893300
+  Price: AED 90.00 AED
+- [Skala Hair  Cream 2in1 Maracuja e | JOLIE'S UAE](https://www.jolies.ae/products/skala-hair--cream-2in1-maracuja-e-oleo-pataua-1000ml): Shop Skala Hair  Cream 2in1 Maracuja e at JOLIE'S UAE. View product information, routine guidance and current availability online.
+  Updated: 2026-12-16T23:35:26Z
+  Vendor: SKALA
+  Product Type: Hair 
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0752/8720/0065/files/Skala-Hair--Cream-2in1-Maracuja-e-Oleo-Pataua-1000g-SKALA-JOLIE_S-203696114.png?v=1795893311
+  Price: AED 50.00 AED
+- [Skala Hair  Cream 2in1 Mais Cachos | JOLIE'S UAE](https://www.jolies.ae/products/skala-hair--cream-2in1-mais-cachos-1000ml): Shop Skala Hair  Cream 2in1 Mais Cachos at JOLIE'S UAE. View product information, routine guidance and current availability online.
+  Updated: 2026-12-16T23:35:27Z
+  Vendor: SKALA
+  Product Type: Hair 
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0752/8720/0065/files/Skala-Hair--Cream-2in1-Mais-Cachos-1000g-SKALA-JOLIE_S-203696254.png?v=1795893315
+  Price: AED 50.00 AED
+- [Skala Hair  Cream 2in1 Mais Lisos | JOLIE'S UAE](https://www.jolies.ae/products/skala-hair--cream-2in1-mais-lisos-1000g): Shop Skala Hair  Cream 2in1 Mais Lisos at JOLIE'S UAE. View product information, routine guidance and current availability online.
+  Updated: 2026-12-16T23:35:27Z
+  Vendor: SKALA
+  Product Type: Hair 
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0752/8720/0065/files/Skala-Hair--Cream-2in1-Mais-Lisos-1000g-SKALA-JOLIE_S-203696316.png?v=1795893318
+  Price: AED 50.00 AED
+- [Skala Mayonnaise Hair  Conditioning | JOLIE'S UAE](https://www.jolies.ae/products/skala-mayonnaise-hair--conditioning-cream-1000g): Shop Skala Mayonnaise Hair  Conditioning at JOLIE'S UAE. View product information, routine guidance and current availability online.
+  Updated: 2026-12-16T23:35:28Z
+  Vendor: SKALA
+  Product Type: Hair Mask
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0752/8720/0065/files/Skala-Mayonnaise-Hair--Conditioning-Cream-1000g-SKALA-JOLIE_S-203696434.jpg?v=1795893320
+  Price: AED 50.00 AED
+- [Skala Bomba De Vitaminas Cream | JOLIE'S UAE](https://www.jolies.ae/products/skala-bomba-de-vitaminas-cream-1000g): Shop Skala Bomba De Vitaminas Cream at JOLIE'S UAE. View product information, routine guidance and current availability online.
+  Updated: 2026-12-16T23:35:28Z
+  Vendor: SKALA
+  Product Type: Hair Mask
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0752/8720/0065/files/Skala-Bomba-De-Vitaminas-Cream-1000g-SKALA-JOLIE_S-203696593.jpg?v=1795893322
+  Price: AED 50.00 AED
+- [Skala Abacate Cream | JOLIE'S UAE](https://www.jolies.ae/products/skala-abacate-cream-1000g): Shop Skala Abacate Cream at JOLIE'S UAE. View product information, routine guidance and current availability online.
+  Updated: 2026-12-16T23:35:28Z
+  Vendor: SKALA
+  Product Type: Hair Mask
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0752/8720/0065/files/Skala-Abacate-Cream-1000g-SKALA-JOLIE_S-203696687.jpg?v=1795893324
+  Price: AED 50.00 AED
+- [Skala Divino Potao Cream | JOLIE'S UAE](https://www.jolies.ae/products/skala-divino-potao-cream-1000g): Shop Skala Divino Potao Cream at JOLIE'S UAE. View product information, routine guidance and current availability online.
+  Updated: 2026-12-16T23:35:29Z
+  Vendor: SKALA
+  Product Type: Hair Mask
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0752/8720/0065/files/Skala-Divino-Potao-Cream-1000g-SKALA-JOLIE_S-203696719.jpg?v=1795893325
+  Price: AED 50.00 AED
+[List Continued](https://www.jolies.ae/a/llms-agent/llms.txt?shop=joliesuae.myshopify.com&type=PRODUCTS&cursor=eyJsYXN0X2lkIjoxMDA4MDIwODAyNzk2OSwibGFzdF92YWx1ZSI6IjEwMDgwMjA4MDI3OTY5In0%3D)
 
 ## Collections
 
@@ -3048,7 +3048,7 @@
   Updated: 2026-12-16T16:04:29Z
   Total Products: 86
 - [Skin Care](https://www.jolies.ae/collections/skin-care): Shop cleansers, serums, moisturizers, sunscreens, masks and skin care routines online in the UAE at JOLIE'S. UAE and international delivery available.
-  Updated: 2026-12-16T16:04:29Z
+  Updated: 2026-12-26T17:39:45Z
   Total Products: 580
 - [Makeup](https://www.jolies.ae/collections/makeup): Shop makeup online in the UAE, including foundation, eyeshadow, lip, brow, contour and setting products from a range of beauty brands.
   Updated: 2026-12-16T16:04:29Z
@@ -3060,7 +3060,7 @@
   Updated: 2026-12-16T16:04:29Z
   Total Products: 0
 - [Best Sellers](https://www.jolies.ae/collections/best-sellers): Shop popular skincare, hair care, treatments and beauty sets online in the UAE. Explore selected in-stock products available from JOLIE'S.
-  Updated: 2026-12-16T16:04:29Z
+  Updated: 2026-12-24T12:11:16Z
   Total Products: 184
 - [Hair Dryer](https://www.jolies.ae/collections/hair-dryer): Shop professional hair dryers online in the UAE. Compare available wattages, designs and features for everyday or salon-style drying.
   Updated: 2026-12-16T16:04:29Z
@@ -3069,7 +3069,7 @@
   Updated: 2026-12-16T16:04:29Z
   Total Products: 0
 - [Skin Care Kit](https://www.jolies.ae/collections/skin-care-travel-kit): Shop skincare kits, starter sets and travel-size routines for cleansing, hydration and targeted care, with delivery across the UAE.
-  Updated: 2026-12-16T16:04:29Z
+  Updated: 2026-12-26T17:39:45Z
   Total Products: 126
 - [Hair Care Gift Set](https://www.jolies.ae/collections/hair-care-gift-set): Shop hair care gift sets in the UAE with shampoos, conditioners, masks and treatments. Compare curated sets and order online from JOLIE'S.
   Updated: 2026-12-16T16:04:29Z
@@ -3081,13 +3081,13 @@
   Updated: 2026-12-16T16:04:29Z
   Total Products: 9
 - [Premium products](https://www.jolies.ae/collections/premium-products): - JOLIE'S
-  Updated: 2026-12-16T16:04:30Z
+  Updated: 2026-12-26T17:39:45Z
   Total Products: 389
 - [Normal products](https://www.jolies.ae/collections/premium-products-copy): - JOLIE'S
-  Updated: 2026-12-18T12:11:00Z
+  Updated: 2026-12-26T17:39:39Z
   Total Products: 326
 - [HAIR COLOR](https://www.jolies.ae/collections/hair-color): Shop professional hair colour, permanent colour creams, bleaching powders and highlighting products at JOLIE’S UAE. Explore natural, ash, golden, brown, red, platinum and creative shades for salon-inspired colour results.
-  Updated: 2026-12-16T16:04:30Z
+  Updated: 2026-12-24T12:11:16Z
   Total Products: 6
 
 ## Blogs
