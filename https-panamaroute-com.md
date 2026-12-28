@@ -6,7 +6,7 @@
 - Timezone: Europe/Rome
 - Created At: 2025-04-23T15:52:29Z
 - Contact Email: stefano@panamaroute.com
-- Updated At: 2026-12-20T01:02:24.079Z
+- Updated At: 2026-12-28T00:57:12.326Z
 
 ## Products
 
@@ -1203,7 +1203,7 @@
     Availability: Not Available
     Price: 67,00 € EUR
 - [GARY 06 Grigio melange](https://panamaroute.com/products/gary-06-grigio-melange-copia): Cardigan con tasche
-  Updated: 2026-12-18T18:46:34Z
+  Updated: 2026-12-25T02:07:40Z
   Vendor: Panama Route
   Product Type: 
   Availability: Available
@@ -1467,7 +1467,7 @@
     Availability: Not Available
     Price: 335,00 € EUR
 - [HENRY 06 Grigio melange](https://panamaroute.com/products/henry-06-grigio-melange-1): Jogger in felpa
-  Updated: 2026-12-18T18:46:35Z
+  Updated: 2026-12-25T02:07:42Z
   Vendor: Panama Route
   Product Type: 
   Availability: Available
@@ -1875,7 +1875,7 @@
     Availability: Not Available
     Price: 159,00 € EUR
 - [ETIENNE 26 Tabacco](https://panamaroute.com/products/etienne-26-latte-copia): Pantaloni con laccio e tasconi in cotone pesante
-  Updated: 2026-12-18T18:46:34Z
+  Updated: 2026-12-23T08:22:33Z
   Vendor: Panama Route
   Product Type: 
   Availability: Available
