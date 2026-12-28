@@ -10,12 +10,12 @@
 - Contact Email: a.motschenbacher@retourify.de
 - Contact Phone: +4995116094240
 - Address: Geisfelder Straße 16, 96050 Bamberg
-- Updated At: 2026-12-20T00:47:41.928Z
+- Updated At: 2026-12-28T00:44:49.252Z
 
 ## Products
 
 - [25€ Retourify-Gutschein online kaufen | Retourify](https://www.retourify.de/products/25-retourify-gutschein): Der Retourify-Gutschein im Wert von 25€ – das perfekte Last-Minute-Geschenk für Entdecker von B-Ware & Sonderposten. Jetzt einlösen!
-  Updated: 2026-12-18T03:29:43Z
+  Updated: 2026-12-23T05:30:55Z
   Vendor: Retourify
   Product Type: Gutscheine
   Availability: Available
@@ -113,7 +113,7 @@
   Image: https://cdn.shopify.com/s/files/1/0658/7852/4168/files/usb-ladegerat-netzteil-stecker-5v1a-slim-usb-netzstecker-steckdosenadapter-schwarz-oder-weiss-neuware-759131.webp?v=1748691132
   Price: 4,99 € EUR
 - [Hanuri Matratzensauger SVC-202 Neuware kaufen | Retourify](https://www.retourify.de/products/hanuri-matratzensauger-svc-202-600-watt-uvc-licht-sehr-kompakt-und-saugstark-b-ware): Hanuri Matratzensauger SVC-202 mit 600 Watt, UVC-Licht & starker Saugkraft, Neuware. Jetzt günstig bei Retourify sichern!
-  Updated: 2026-12-18T03:29:52Z
+  Updated: 2026-12-23T13:31:38Z
   Vendor: Hanuri
   Product Type: Matratzensauger
   Availability: Available
@@ -301,7 +301,7 @@
   Image: https://cdn.shopify.com/s/files/1/0658/7852/4168/files/sockelleistenschneider-lux-tools-comfort-max-5-mm-materialstarke-45-90-grad-winkel-neuware-6109961.jpg?v=1758788344
   Price: 9,55 € EUR
 - [Emil Lux Bilderrahmen silber 18x24cm Neuware | Retourify](https://www.retourify.de/products/bilderrahmen-silber-von-emil-lux-fur-fotos-in-18x24-cm-neuware): Bilderrahmen silber von Emil Lux für Fotos in 18x24 cm, Neuware. Jetzt günstig bei Retourify sichern!
-  Updated: 2026-12-18T03:29:45Z
+  Updated: 2026-12-23T13:05:26Z
   Vendor: Emil Lux
   Product Type: Hausdekoration innen
   Availability: Available
@@ -316,7 +316,6 @@
     Price: 16,95 € EUR
   - [5-er Vorratspack](https://www.retourify.de/products/bilderrahmen-silber-von-emil-lux-fur-fotos-in-18x24-cm-neuware?variant=50654979129608)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0658/7852/4168/files/bilderrahmen-silber-von-emil-lux-fur-fotos-in-18x24-cm-neuware-4253172.png?v=1758788355
     Price: 21,95 € EUR
 - [Royalty Line Küchenhelfer Set 6-teilig Neuware | Retourify](https://www.retourify.de/products/royalty-kuechenhelfer-set-6-teilig): Royalty Line Küchenhelfer-Set, 6-teilig, Modell RLU03, Neuware für jede Küche. Jetzt günstig bei Retourify sichern!
   Updated: 2026-12-18T03:30:03Z
@@ -550,7 +549,7 @@
   Image: https://cdn.shopify.com/s/files/1/0658/7852/4168/files/yh-steam-deck-dockingstation-6-in-1-usb-30-hdmi-gigabit-neu-8013404.webp?v=1758787343
   Price: 29,95 € EUR
 - [Jabra Elite 65t Ersatzteile Defekt kaufen | Retourify](https://www.retourify.de/products/jabra-elite-65t-true-wireless-in-ear-kopfhorer-bis-zu-15-stunden-akku-b-ware): Jabra Elite 65t Ersatzteile: Ladecase intakt, Akkus der Inears defekt – Defektware für Bastler. Jetzt sichern!
-  Updated: 2026-12-18T03:29:56Z
+  Updated: 2026-12-23T13:31:40Z
   Vendor: Jabra
   Product Type: Defektartikel - Teileträger
   Availability: Available
@@ -613,7 +612,7 @@
   Image: https://cdn.shopify.com/s/files/1/0658/7852/4168/files/gopro-floaty-unterwasser-gehause-fur-gopro-hero-5-6-7-8-wasserfest-neu-1208889.png?v=1758787300
   Price: 19,95 € EUR
 - [Kimiso K12 Bluetooth Lautsprecher Neuware | Retourify](https://www.retourify.de/products/kimiso-k12-bluetooth-lautsprecher-uhr-innenthermometer-neu): Kimiso K12 Bluetooth-Lautsprecher, weiß, mit Akku, multifunktional, Neuware. Jetzt günstig sichern!
-  Updated: 2026-12-18T03:29:56Z
+  Updated: 2026-12-23T13:31:43Z
   Vendor: Kimiso
   Product Type: Lautsprecher
   Availability: Available
@@ -634,7 +633,7 @@
   Image: https://cdn.shopify.com/s/files/1/0658/7852/4168/files/hopcd-ir-infrarot-fulllichtfeld-wasserdicht-nach-ip66-b-ware-9556994.png?v=1758787285
   Price: 19,95 € EUR
 - [Hyper Hyperdrive USB-C Hub iPad Neuware | Retourify](https://www.retourify.de/products/hyper-hyperdrive-4in1-usb-c-hub-fur-ipad-pro-neuware): Hyper Hyperdrive 4in1 USB-C Hub für iPad Pro/Air, Neuware. Jetzt günstig bei Retourify sichern!
-  Updated: 2026-12-18T03:29:55Z
+  Updated: 2026-12-22T10:11:46Z
   Vendor: Hyper
   Product Type: Computerzubehör
   Availability: Available
@@ -690,7 +689,7 @@
     Image: https://cdn.shopify.com/s/files/1/0658/7852/4168/files/country-side-grillschutzhulle-zwei-grossen-top-b-ware-4202187.png?v=1758787334
     Price: 11,95 € EUR
 - [SPTA Schleifscheiben Set 100tlg Neuware | Retourify](https://www.retourify.de/products/spta-100-tlg-schleifscheiben-set-150-mm-durchmesser-versch-kornungen-neu): SPTA 100-teiliges Schleifscheiben-Set, 150mm, 10 Körnungen von 40-2000, Neuware. Jetzt günstig sichern!
-  Updated: 2026-12-18T03:30:04Z
+  Updated: 2026-12-23T13:03:23Z
   Vendor: SPTA
   Product Type: Heimwerken
   Availability: Available
@@ -705,7 +704,6 @@
     Price: 17,95 € EUR
   - [10-er Sparset - Nur bei Retourify!](https://www.retourify.de/products/spta-100-tlg-schleifscheiben-set-150-mm-durchmesser-versch-kornungen-neu?variant=58669222953224)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0658/7852/4168/files/spta-100-tlg-schleifscheiben-set-150-mm-durchmesser-rabattiert-neu-4873079.png?v=1758787300
     Price: 79,95 € EUR
 - [Maxxmee Push-up Board B-Ware kaufen | Retourify](https://www.retourify.de/products/maxxmee-push-up-board-gezieltes-muskeltraining-b-ware): Maxxmee Push-up Board für gezieltes Muskeltraining, klappbar, geprüfte B-Ware. Jetzt günstig sichern!
   Updated: 2026-12-18T03:29:58Z
@@ -799,7 +797,7 @@
   Image: https://cdn.shopify.com/s/files/1/0658/7852/4168/files/IMG_20251009_114150_071a98d1-0584-40c7-9bda-66d102c19029.jpg?v=1760010462
   Price: 6,99 € EUR
 - [Eglo Vedra 1 LED Deckenlampe Neuware | Retourify](https://www.retourify.de/products/eglo-vedra-1-led-deckenlampe-380-lumen-warmweiss-neu): Eglo Vedra 1 LED Deckenlampe, 380 Lumen, warmweiß, Neuware. Jetzt günstig bei Retourify sichern!
-  Updated: 2026-12-18T03:29:49Z
+  Updated: 2026-12-23T05:30:53Z
   Vendor: Eglo
   Product Type: Deckenlampen
   Availability: Available
@@ -819,7 +817,7 @@
   Image: https://cdn.shopify.com/s/files/1/0658/7852/4168/files/2-Kopie-Photoroom.jpg?v=1761245226
   Price: 15,95 € EUR
 - [Eglo 32118 LED Stripes Neuware | Retourify](https://www.retourify.de/products/eglo-32118-led-stripes-neuware): Eglo 32118 LED Stripes, warmweiß, Neuware – für gemütliche Atmosphäre. Jetzt günstig bei Retourify sichern!
-  Updated: 2026-12-18T03:29:49Z
+  Updated: 2026-12-23T05:30:55Z
   Vendor: Eglo
   Product Type: Beleuchtung innen
   Availability: Available
@@ -854,7 +852,7 @@
   Image: https://cdn.shopify.com/s/files/1/0658/7852/4168/files/IMG_20251031_144850.jpg?v=1761919917
   Price: 18,95 € EUR
 - [Orbisana Gymnastikball 65cm Neuware | Retourify](https://www.retourify.de/products/orbisana-gymnastikball-65-cm-inkl-65-ubungen-neu): Orbisana Gymnastikball, 65 cm, inkl. 65 Übungen, Neuware – Training für Rücken & Bauch. Jetzt sichern!
-  Updated: 2026-12-18T03:30:01Z
+  Updated: 2026-12-23T13:31:43Z
   Vendor: Orbisana
   Product Type: Körperpflege Wellness
   Availability: Available
@@ -909,13 +907,6 @@
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0658/7852/4168/files/51bYftHKS1L._AC_SL1500_-Kopie-Photoroom.jpg?v=1763397421
   Price: 9,80 € EUR
-- [Reality Stehleuchte Leavy Chrom B-Ware | Retourify](https://www.retourify.de/products/reality-stehleuchte-leavy-chrom-1800-mm-x-700-mm-x-700-mm-b-ware): Reality Stehleuchte Leavy in Chrom, Blattform-Design, geprüfte B-Ware. Jetzt günstig bei Retourify sichern!
-  Updated: 2026-12-18T03:30:02Z
-  Vendor: Reality Leuchten GmbH
-  Product Type: Beleuchtung innen
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0658/7852/4168/files/24df1229-834e-46e2-a483-9e8ddf447d00_1920x1920-Photoroom.jpg?v=1763463272
-  Price: 74,93 € EUR
 - [Gourmetmaxx Wasserkocher 11009 B-Ware | Retourify](https://www.retourify.de/products/gourmetmaxx-wasserkocher-11009-modernes-frostglas-design-top-b-ware): Gourmetmaxx Wasserkocher 11009 im modernen Frostglas-Design, geprüfte B-Ware. Jetzt günstig bei Retourify sichern!
   Updated: 2026-12-18T03:29:51Z
   Vendor: Gourmetmaxx
@@ -1025,7 +1016,7 @@
   Image: https://cdn.shopify.com/s/files/1/0658/7852/4168/files/IMG_20260120_131803.jpg?v=1768912568
   Price: 29,95 € EUR
 - [Maxxmee Mini Wurfscheibe Frisbee Neuware | Retourify](https://www.retourify.de/products/maxxmee-mini-wurfscheibe-leuchtende-farben-neu): Maxxmee Mini-Wurfscheibe Frisbee, ca. 6cm, leuchtende Farben, Neuware. Spaß für Park, Strand & Wasser.
-  Updated: 2026-12-18T03:29:58Z
+  Updated: 2026-12-23T13:31:44Z
   Vendor: DS Produkte
   Product Type: Freizeit - Spiel und Spaß
   Availability: Available
@@ -1046,7 +1037,7 @@
   Image: https://cdn.shopify.com/s/files/1/0658/7852/4168/files/rn-image_picker_lib_temp_1c559316-6c6e-498c-ac32-886a8de8656b.png?v=1772108275
   Price: 13,85 € EUR
 - [Schultertasche Collezione Alessandro Neuware | Retourify](https://www.retourify.de/products/schultertasche-umhangetasche-neu-collezione-alessandro-made-in-italy): Schultertasche Umhängetasche Collezione Alessandro, elegant, Made in Italy, Neuware. Jetzt günstig sichern!
-  Updated: 2026-12-18T03:30:03Z
+  Updated: 2026-12-23T13:31:45Z
   Vendor: Collezione Alessandro
   Product Type: Camping / Outdoor
   Availability: Available
@@ -1137,12 +1128,19 @@
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0658/7852/4168/files/ebay_6e670ceb-97cc-4871-b460-c12c6b711f71.jpg?v=1793718583
   Price: 11,95 € EUR
-[List Continued](https://www.retourify.de/a/llms-agent/llms.txt?shop=retourify.myshopify.com&type=PRODUCTS&cursor=eyJsYXN0X2lkIjoxMjQxNjcyMzM4NjYzMiwibGFzdF92YWx1ZSI6IjEyNDE2NzIzMzg2NjMyIn0%3D)
+- [VEVOR Münzzähler KSW550-1 B-Ware kaufen | Retourify](https://www.retourify.de/products/vevor-munzzahler-ksw550-1-b-ware-elektrischer-munzsortierer-mit-reporting-funktion): VEVOR Münzzähler KSW550-1 als geprüfte B-Ware: funktionsgetestet, günstig reduziert. Schneller Versand aus Lichtenfels – jetzt bei Retourify sichern.
+  Updated: 2026-12-23T02:50:33Z
+  Vendor: VEVOR
+  Product Type: Bürogeräte
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0658/7852/4168/files/ebay_56421484-bf61-4588-81d7-bc586ad8f249.jpg?v=1797950581
+  Price: 74,69 € EUR
+[List Continued](https://www.retourify.de/a/llms-agent/llms.txt?shop=retourify.myshopify.com&type=PRODUCTS&cursor=eyJsYXN0X2lkIjoxMjYxNjc3MjkxMTM2OCwibGFzdF92YWx1ZSI6IjEyNjE2NzcyOTExMzY4In0%3D)
 
 ## Collections
 
 - [Haushalt Elektro](https://www.retourify.de/collections/haushalt-elektro): Elektro-Retourenware & B-Ware für die Küche und den Haushalt – geprüft, transparent bewertet, bis zu 70% günstiger. Jetzt Sonderposten sichern.
-  Updated: 2026-12-17T17:28:08Z
+  Updated: 2026-12-22T12:14:30Z
   Total Products: 26
 - [Freizeit - Spiel und Spaß](https://www.retourify.de/collections/freizeit): Freizeitartikel und Spielwaren als Retourenware & B-Ware – geprüft, transparent bewertet, bis zu 70% günstiger. Jetzt Sonderposten sichern.
   Updated: 2026-12-17T17:28:09Z
@@ -1175,13 +1173,13 @@
   Updated: 2026-12-16T20:18:47Z
   Total Products: 0
 - [Das Neueste im Shop...](https://www.retourify.de/collections/das-neueste): Nach nachhaltigen, preisbewussten Lösungen suchst Du? Unsere Kollektion „Das Neueste im Shop...“ bietet geprüfte Retourenware mit hoher Qualität und Design. Entdecke jetzt bei Retourify Deine Bezugsquelle für nachhaltige Schnäppchen!
-  Updated: 2026-12-17T17:28:10Z
-  Total Products: 35
+  Updated: 2026-12-22T15:05:29Z
+  Total Products: 36
 - [Dekoration und Basteln](https://www.retourify.de/collections/dekoration-basteln): Dekoartikel und Bastelbedarf als Retourenware & B-Ware – geprüft, transparent bewertet, bis zu 70% günstiger. Jetzt Sonderposten sichern.
   Updated: 2026-12-16T20:18:47Z
   Total Products: 11
 - [Hifi - Multimedia](https://www.retourify.de/collections/hifi-multimedia): Hifi- und Multimedia-Technik als Retourenware & B-Ware – geprüft, transparent bewertet, bis zu 70% günstiger. Jetzt Sonderposten sichern.
-  Updated: 2026-12-16T20:18:47Z
+  Updated: 2026-12-22T12:14:30Z
   Total Products: 18
 - [Gutscheine](https://www.retourify.de/collections/gutscheine): Machen Sie Anderen unkompliziert eine Freude... mit einem Gutschein von Retourify! Artikel bei Retourify | Schnelle Lieferung | Attraktive Bundles | Geprüfte B Ware und Retourenware | Versandkostenfrei schon ab 49 Euro! | Retourify
   Updated: 2026-12-16T20:18:48Z
@@ -1190,8 +1188,8 @@
   Updated: 2026-12-17T17:28:07Z
   Total Products: 7
 - [Bürogeräte - Büroartikel](https://www.retourify.de/collections/buero): Bürogeräte und Büroartikel als Retourenware & B-Ware – geprüft, transparent bewertet, bis zu 70% günstiger. Jetzt Sonderposten sichern.
-  Updated: 2026-12-17T17:28:10Z
-  Total Products: 12
+  Updated: 2026-12-22T15:05:29Z
+  Total Products: 13
 - [_Gaming](https://www.retourify.de/collections/gaming): Frustriert von hohen Kosten und schneller Technikveraltung? Mit unserer Gaming-Kollektion findest Du nachhaltige, preiswerte Gaming-Alternativen. Jetzt bei Retourify sichern!
   Updated: 2026-12-16T20:18:48Z
   Total Products: 1
@@ -1490,14 +1488,14 @@
   Updated: 2026-12-16T20:19:04Z
   Total Products: 9
 - [_Preisupdates - täglich aktualisiert](https://www.retourify.de/collections/preisupdates-taglich-aktualisiert): Artikel bei Retourify | Schnelle Lieferung | Attraktive Bundles | Geprüfte B Ware und Retourenware | Versandkostenfrei schon ab 49 Euro! | Retourify
-  Updated: 2026-12-17T17:28:10Z
-  Total Products: 230
+  Updated: 2026-12-22T14:50:37Z
+  Total Products: 231
 - [Optionize Add-ons](https://www.retourify.de/collections/optionize-add-ons): Artikel bei Retourify | Schnelle Lieferung | Attraktive Bundles | Geprüfte B Ware und Retourenware | Versandkostenfrei schon ab 49 Euro! | Retourify
-  Updated: 2026-12-17T17:28:10Z
-  Total Products: 244
+  Updated: 2026-12-22T14:50:37Z
+  Total Products: 245
 - [All products](https://www.retourify.de/collections/all): Artikel bei Retourify | Schnelle Lieferung | Attraktive Bundles | Geprüfte B Ware und Retourenware | Versandkostenfrei schon ab 49 Euro! | Retourify
-  Updated: 2026-12-17T17:28:10Z
-  Total Products: 269
+  Updated: 2026-12-22T14:50:37Z
+  Total Products: 270
 - [_Weihnachtsdeko - Fertigsets](https://www.retourify.de/collections/weihnachten-fertigsets): Weihnachtsdeko stressfrei gestalten mit unseren Weihnachtsdeko - Fertigsets. Schnell und nachhaltig dekorieren, dabei Geld sparen. Jetzt bei Retourify bestellen!
   Updated: 2026-12-16T20:19:04Z
   Total Products: 5
@@ -1505,8 +1503,8 @@
   Updated: 2026-12-16T20:19:04Z
   Total Products: 1
 - [AVADA - Best Sellers](https://www.retourify.de/collections/avada-best-sellers)
-  Updated: 2026-12-17T17:28:10Z
-  Total Products: 244
+  Updated: 2026-12-22T14:50:37Z
+  Total Products: 245
 - [Schnapper 5,- bis 10,- Euro](https://www.retourify.de/collections/schnapper-bis-10-euro): Hochwertige Retouren und geprüfte B-Ware zum Sparpreis in unserer Schnapper 5,- bis 10,- Euro. Top-Qualität ohne Kompromisse. Jetzt nachhaltige Deals sichern bei Retourify!
   Updated: 2026-12-17T17:28:09Z
   Total Products: 36
@@ -1526,8 +1524,8 @@
   Updated: 2026-12-16T20:19:06Z
   Total Products: 11
 - [B-Ware](https://www.retourify.de/collections/b-ware): Geprüfte B-Ware und Sonderposten stark reduziert – deutlich günstiger als Neuware, mit klarer Zustandsbeschreibung. Jetzt bei Retourify entdecken.
-  Updated: 2026-12-17T17:28:50Z
-  Total Products: 30
+  Updated: 2026-12-22T14:52:33Z
+  Total Products: 31
 - [Gebrauchtware und C-Ware](https://www.retourify.de/collections/gebrauchtware-und-c-ware): Stark reduzierte Gebrauchtware & C-Ware bei Retourify. Ehrlich beschriebene Mängel, geprüfte Funktion & maximale Ersparnis. Jetzt nachhaltig sparen!
   Updated: 2026-12-16T20:19:06Z
   Total Products: 13
@@ -1687,13 +1685,13 @@
 ## Policies
 
 - [Privacy Policy](https://www.retourify.de/policies/privacy-policy)
-  Updated: 2026-12-19T04:04:22Z
+  Updated: 2026-12-27T05:07:47Z
 - [Shipping Policy](https://www.retourify.de/policies/shipping-policy)
   Updated: 2026-09-15T15:32:45Z
 - [Refund Policy](https://www.retourify.de/policies/refund-policy)
-  Updated: 2026-12-17T15:06:45Z
+  Updated: 2026-12-24T14:47:59Z
 - [Terms of Service](https://www.retourify.de/policies/terms-of-service)
-  Updated: 2026-12-19T04:04:02Z
+  Updated: 2026-12-24T14:44:26Z
 - [Contact Information](https://www.retourify.de/policies/contact-information)
   Updated: 2023-05-05T13:40:01Z
 
