@@ -6,12 +6,12 @@
 - Timezone: America/Chicago
 - Created At: 2022-03-12T22:57:06Z
 - Contact Email: support@merchmadeeasy.com
-- Updated At: 2026-12-20T00:28:51.378Z
+- Updated At: 2026-12-28T00:29:16.512Z
 
 ## Products
 
 - [Love You to Death Vinyl](https://juliacole.merchmadeeasy.com/products/love-you-to-death-vinyl): Love You to Death by Julia Cole available on vinyl Tracklist Love You To Death Diamondback Day Late & A Buck Short At My Wedding Treat Me Like Dirt Big Picture Daddy Daughter Dance What It Takes What Could Go Wrong Hunting Boots Give & Take Gunshy Heaven On A Sunday Spicy
-  Updated: 2026-12-17T01:36:32Z
+  Updated: 2026-12-21T19:51:32Z
   Vendor: Julia Cole
   Product Type: Vinyl
   Availability: Available
@@ -25,14 +25,14 @@
   Image: https://cdn.shopify.com/s/files/1/0613/5925/9840/files/LYTDCD_71cc0df2-0228-458f-99c4-08ce1a1cf9e4.png?v=1775497949
   Price: $9.98 USD
 - [Love You to Death Vinyl (Signed)](https://juliacole.merchmadeeasy.com/products/love-you-to-death-vinyl-signed): Cover signed by Julia Cole Love You to Death by Julia Cole available on vinyl Tracklist Love You To Death Diamondback Day Late & A Buck Short At My Wedding Treat Me Like Dirt Big Picture Daddy Daughter Dance What It Takes What Could Go Wrong Hunting Boots Give & Take Gunshy Heaven On A Sunday Spicy
-  Updated: 2026-12-19T15:53:05Z
+  Updated: 2026-12-27T05:46:02Z
   Vendor: Julia Cole
   Product Type: Vinyl
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0613/5925/9840/files/LYTDVinylSigned_2de4b781-ef4d-4af7-9e94-2fbc6a694ad0.png?v=1775497970
   Price: $39.98 USD
 - [Love You to Death CD (Signed)](https://juliacole.merchmadeeasy.com/products/love-you-to-death-cd-signed): Inner sleeve signed by Julia Love You to Death by Julia Cole available on CD Tracklist Love You To Death Diamondback Day Late & A Buck Short At My Wedding Treat Me Like Dirt Big Picture Daddy Daughter Dance What It Takes What Could Go Wrong Hunting Boots Give & Take Gunshy Heaven On A Sunday Spicy
-  Updated: 2026-12-19T23:20:35Z
+  Updated: 2026-12-22T13:33:16Z
   Vendor: Julia Cole
   Product Type: CD
   Availability: Available
@@ -98,7 +98,7 @@
   Image: https://cdn.shopify.com/s/files/1/0613/5925/9840/files/JULIA_Dance_Card_front.png?v=1781287469
   Price: $8.00 USD
 - [Love You To Death Photo Tee](https://juliacole.merchmadeeasy.com/products/love-you-to-death-photo-tee): Love You To Death album cover on the front 100% Cotton tee in Black Unisex
-  Updated: 2026-12-19T18:33:16Z
+  Updated: 2026-12-23T01:47:07Z
   Vendor: Julia Cole
   Product Type: T-Shirt
   Availability: Available
@@ -119,14 +119,14 @@
     Availability: Available
     Price: $35.00 USD
 - [Buck Short Hat](https://juliacole.merchmadeeasy.com/products/buck-short-hat): 5 panel two-tone trucker hat in natural/red. Day Late and a Buck Short embroidery on front, Julia Cole logo embroidery on reverse
-  Updated: 2026-12-19T18:33:11Z
+  Updated: 2026-12-23T01:47:07Z
   Vendor: Julia Cole
   Product Type: Hat
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0613/5925/9840/files/167965_2_310564_d.png?v=1791034452
   Price: $35.00 USD
 - [Sisterhood Country Crewneck](https://juliacole.merchmadeeasy.com/products/sisterhood-country-crewneck): Sisterhood Country design on the front Navy sweatshirt 80/20 cotton/polyester Unisex
-  Updated: 2026-12-19T18:33:20Z
+  Updated: 2026-12-23T01:47:07Z
   Vendor: Julia Cole
   Product Type: Sweatshirt
   Availability: Available
@@ -147,14 +147,14 @@
     Availability: Available
     Price: $60.00 USD
 - [White Bandana](https://juliacole.merchmadeeasy.com/products/white-bandana): Julia Cole logo printed on the front in a paisley pattern 100% cotton 22x22"
-  Updated: 2026-12-17T01:36:35Z
+  Updated: 2026-12-23T01:47:07Z
   Vendor: Julia Cole
   Product Type: Bandana
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0613/5925/9840/files/JuliaColeWhiteBandana_a0ae58a1-9eb9-40b8-8c55-c4256ac27b3e.png?v=1791558223
   Price: $15.00 USD
 - [Love You To Death Maroon Tee](https://juliacole.merchmadeeasy.com/products/love-you-to-death-maroon-tee): Love You To Death 100% cotton tee in Maroon Unisex
-  Updated: 2026-12-17T01:36:35Z
+  Updated: 2026-12-23T01:47:08Z
   Vendor: Julia Cole
   Product Type: T-Shirt
   Availability: Available
@@ -181,30 +181,37 @@
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0613/5925/9840/files/JCLogoKeychain1.png?v=1793826027
   Price: $5.00 USD
+- [A Day Late & A Buck Short Bracelet Set](https://juliacole.merchmadeeasy.com/products/a-day-late-a-buck-short-bracelet-set): 1 x A Day Late Friendship Bracelet 1 x A Buck Short Friendship Bracelet
+  Updated: 2026-12-22T04:37:18Z
+  Vendor: Julia Cole
+  Product Type: Bracelet
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0613/5925/9840/files/JC_Bracelet_Set_fbd09f1a-0f14-4f39-b22c-d7bd34cfccf6.png?v=1797870528
+  Price: $15.00 USD
 
 ## Collections
 
 - [Home page](https://juliacole.merchmadeeasy.com/collections/frontpage)
-  Updated: 2026-12-19T12:13:35Z
-  Total Products: 16
+  Updated: 2026-12-27T12:13:38Z
+  Total Products: 17
 - [Apparel](https://juliacole.merchmadeeasy.com/collections/apparel)
-  Updated: 2026-12-16T16:35:33Z
+  Updated: 2026-12-23T12:14:50Z
   Total Products: 7
 - [Accessories](https://juliacole.merchmadeeasy.com/collections/accessories)
-  Updated: 2026-12-16T16:35:33Z
-  Total Products: 5
+  Updated: 2026-12-21T21:15:36Z
+  Total Products: 6
 - [All](https://juliacole.merchmadeeasy.com/collections/all)
-  Updated: 2026-12-19T12:13:35Z
-  Total Products: 23
+  Updated: 2026-12-27T12:13:38Z
+  Total Products: 26
 - [Music](https://juliacole.merchmadeeasy.com/collections/music)
-  Updated: 2026-12-19T12:13:35Z
+  Updated: 2026-12-27T12:13:38Z
   Total Products: 5
 - [Love You to Death](https://juliacole.merchmadeeasy.com/collections/love-you-to-death)
-  Updated: 2026-12-19T12:13:35Z
+  Updated: 2026-12-27T12:13:38Z
   Total Products: 9
 - [EG All Products - DO NOT EDIT](https://juliacole.merchmadeeasy.com/collections/eg-all-products-do-not-edit): Please do not edit this collection, as the  logic requires this to be configured as EG creates it. Veuillez ne pas modifier cette collection, car la logique de remise exige qu'elle soit configurée telle que créée par EG. Bitte bearbeiten Sie diese Kollektion nicht, da die Rabattlogik erfordert, dass sie so konfiguriert bleibt, wie sie von EG erstellt wurde. No edite esta colección, ya que la lógica de descuento requiere que esté configurada tal como la crea EG. Non modificare questa collezione, perché la logica dello sconto richiede che rimanga configurata così come viene creata da EG. Não edite esta coleção, pois a lógica de desconto exige que ela seja configurada exatamente como criada pela EG. Bewerk deze collectie niet, omdat de kortingslogica vereist dat deze zo blijft zoals EG deze aanmaakt. このコレクションは編集しないでください。割引ロジックの都合上、EG が作成した状態のままにしておく必要があります。 请不要编辑此系列，因为折扣逻辑要求其保持由 EG 创建时的配置。 請不要編輯此系列，因為折扣邏輯要求其保持 EG 建立時的設定。 이 컬렉션은 EG가 생성한 구성 그대로 유지해야 하므로 수정하지 마십시오.
-  Updated: 2026-12-19T12:13:35Z
-  Total Products: 24
+  Updated: 2026-12-27T12:13:38Z
+  Total Products: 27
 
 ## Store Pages
 
