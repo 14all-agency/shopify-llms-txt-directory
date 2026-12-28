@@ -10,7 +10,7 @@
 - Contact Email: info@lotties.de
 - Contact Phone: +49 9444 97800
 - Address: Gewerbestraße 12, 93354 Siegenburg, Deutschland
-- Updated At: 2026-12-21T00:47:13.691Z
+- Updated At: 2026-12-28T00:51:47.605Z
 
 ## Products
 
@@ -492,7 +492,11 @@
   Price: 7,95 € EUR
 - [Kissen mit 150g Allergiker geeignet | jetzt bei Lotties bestellen!](https://www.lotties.de/products/kinder-kopfkissen-baumwolle-150g): Kissen mit 150g Allergiker geeignet ✓ geeignet für Hausstaub- /Tierhaarallergiker ✓ Besonders flauschig werden die Betten im Trockner ✓ jetzt online kaufen!
   Price: 42,95 € EUR
-[List Continued](https://www.lotties.de/a/llms-agent/llms.txt?shop=644855-f5.myshopify.com&type=PRODUCTS&cursor=eyJsYXN0X2lkIjo5Njk4OTc3NzEwMzQ2LCJsYXN0X3ZhbHVlIjoiOTY5ODk3NzcxMDM0NiJ9)
+- [Hauptkatalog | bei Lotties Naturtextilien besorgen und stöbern!](https://www.lotties.de/products/lotties-katalog): Hauptkatalog ✓ blättern ✓ lesen und entdecken ✓ aktuellen Hauptkatalog ✓ Produkte und tolle Tipps ✓ alles aus Bio ✓ jetzt schnell & einfach rein schauen!
+  Price: 0,00 € EUR
+- [Geschenkset Neugeborenes Blau](https://www.lotties.de/products/geschenkset-neugeborenes-blau): Lotties Geschenkset für Neugeborene: Kuscheliger Waschlappen, Badetuch, Wickelbody mit Häubchen und Handschuhen. 100% kbA-Baumwolle, maschinenwaschbar
+  Price: 54,95 € EUR
+[List Continued](https://www.lotties.de/a/llms-agent/llms.txt?shop=644855-f5.myshopify.com&type=PRODUCTS&cursor=eyJsYXN0X2lkIjo5NzAyMDg0NDc3MTk0LCJsYXN0X3ZhbHVlIjoiOTcwMjA4NDQ3NzE5NCJ9)
 
 ## Collections
 
