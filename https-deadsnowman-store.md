@@ -6,7 +6,7 @@
 - Timezone: America/Detroit
 - Created At: 2026-12-05T07:49:22Z
 - Contact Email: marco.brown@marcorpinc.com
-- Updated At: 2026-12-20T00:20:30.540Z
+- Updated At: 2026-12-28T00:20:35.618Z
 
 ## Products
 
@@ -191,7 +191,7 @@
   Image: https://cdn.shopify.com/s/files/1/1043/7240/4505/files/embroidered-tactical-patches-black-rectangle-3.5x2.25-front-6b13cef55d5dc.jpg?v=1796460292
   Price: $9.35 USD
 - [Can cooler](https://deadsnowman.store/products/can-cooler): Add a personal touch to your sipping sessions! This dual-side can cooler comes in two sizes to fit your regular and slim cans. Crafted from high-grade synthetic rubber, it keeps your drinks cool and your hands warm. • Made from neoprene • Waterproof • Dual-size customization • Ribbed seams • Regular 5″ × 4″ (12 × 10 cm), or slim 6.5″ × 3.2″ (17 × 8 cm) • Spot clean as needed • Blank product sourced from China and printed in the US This product is made on demand. No minimums.
-  Updated: 2026-12-07T12:45:17Z
+  Updated: 2026-12-21T11:10:05Z
   Vendor: My Store
   Product Type: 
   Availability: Available
@@ -205,21 +205,21 @@
     Image: https://cdn.shopify.com/s/files/1/1043/7240/4505/files/can-cooler-white-slim-12-oz-front-6b13e21717a44.jpg?v=1796465201
     Price: $3.84 USD
 - [Pom-Pom Beanie](https://deadsnowman.store/products/pom-pom-beanie): Expand your wardrobe with a classic embroidered beanie. Finished with a pom-pom on top, it offers tons of warmth and comfort, and is destined to find its way into all your favorite cold-weather looks. • 100% acrylic • 12″ (30.5 cm) knit • Fold-over 3″ (7.6 cm) cuff • Pom-pom on top • One size fits most • Blank product sourced from Vietnam
-  Updated: 2026-12-05T23:11:50Z
+  Updated: 2026-12-21T11:10:04Z
   Vendor: My Store
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1043/7240/4505/files/pom-pom-knit-cap-black-front-6b13e61094779.jpg?v=1796466206
   Price: $15.95 USD
 - [Under Armour® Backpack](https://deadsnowman.store/products/under-armour-backpack): Your go-to backpack for work, workouts, and everything in between. Water-resistant with a soft-lined laptop sleeve, expandable storage, and a balanced strap system for all-day comfort. • 93% polyester, 7% nylon • Highly water-resistant and stain-resistant UA Storm fabric • Dimensions: H 20.1″ (51.1 cm), W 12.6″ (32 cm), D 6.6″ (16.8 cm) • Capacity: 7.24 gal. (27.4 l) • LEVELED™ strap system for an even weight distribution • Soft-lined laptop pocket that fits a 16″ laptop • Side water bottle pocket that fits a 32 oz. bottle • Secure zip front pockets • Blank product sourced from Cambodia
-  Updated: 2026-12-06T05:47:56Z
+  Updated: 2026-12-21T11:10:02Z
   Vendor: My Store
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1043/7240/4505/files/under-armour-backpack-black-product-details-6b13e6923397b.jpg?v=1796466336
   Price: $68.61 USD
 - [Men’s slides](https://deadsnowman.store/products/men-s-slides): What’s a summer without comfy, open-toed shoes? Get yourself these men’s slides as an addition to your summery outfits. The cushioned upper strap and textured footbed make these slides an excellent choice for the season’s activities. • Cushioned faux leather upper strap • Lightweight polyurethane (PU) outsole • Contoured, textured footbed • Stitched around the upper perimeter for extra durability • Spot clean only • Printed, cut, and handmade • Blank product sourced from China Important: This product is available in the following countries: United States, Canada, Australia, United Kingdom, New Zealand, Japan, Austria, Andorra, Belgium, Bulgaria, Croatia, Czech Republic, Denmark, Estonia, Finland, France, Germany, Greece, Holy See (Vatican city), Hungary, Iceland, Ireland, Italy, Latvia, Lithuania, Liechtenstein, Luxemburg, Malta, Monaco, Netherlands, Norway, Poland, Portugal, San Marino, Slovakia, Slovenia, Switzerland, Spain, Sweden, and Turkey. If your shipping address is outside these countries, please choose a different product. Disclaimer: The shoes will have a glue-like smell when opening the box. The smell will disappear a few days after the shoes are unpacked.
-  Updated: 2026-12-05T23:11:50Z
+  Updated: 2026-12-21T11:09:55Z
   Vendor: My Store
   Product Type: 
   Availability: Available
@@ -261,7 +261,7 @@
     Image: https://cdn.shopify.com/s/files/1/1043/7240/4505/files/mens-slides-black-front-6b13e9d058f91.jpg?v=1796467174
     Price: $36.47 USD
 - [Heavyweight letterman jacket](https://deadsnowman.store/products/heavyweight-letterman-jacket): Channel a timeless varsity look with this heavyweight letterman jacket. Designed for cooler days, it combines a structured feel with a soft interior that keeps you comfortable on the go. The contrast sleeves and classic snap buttons make it easy to style for everyday wear. · Cotton-poly blend with a soft cotton-faced exterior · Medium-heavy fabric: 9.73 oz./yd.² (330 g/m²) · Regular fit for easy layering · Brushed fleece interior for added warmth · Contrast sleeves and snap button front · Ribbed collar, cuffs, and waistband · Sewn-in label · Blank product sourced from Pakistan
-  Updated: 2026-12-07T13:25:19Z
+  Updated: 2026-12-21T11:09:53Z
   Vendor: My Store
   Product Type: 
   Availability: Available
@@ -291,14 +291,14 @@
     Image: https://cdn.shopify.com/s/files/1/1043/7240/4505/files/unisex-heavyweight-letterman-jacket-jet-black-fire-red-front-6b13ea9b0e301.jpg?v=1796467367
     Price: $67.80 USD
 - [Tapered stainless steel tumbler](https://deadsnowman.store/products/tapered-stainless-steel-tumbler): Stay sippin’ in style. This 20-oz stainless steel tumbler keeps your drinks hot or cold on the go with a sleek, glossy finish and a spill-resistant lid. Perfect for daily commutes, workouts, or cozy mornings. • Tapered stainless steel body • Transparent press-in plastic lid • Capacity: 20 oz (600 ml) • Height: 6.77″ (17.20 cm) • Diameter: 2.83″–3.39″ (7.20 cm–8.60 cm) • Weight: 11.04 oz (313 g) • Double-walled vacuum seal insulation • Glossy finish • Dishwasher-safe • Blank product sourced from China
-  Updated: 2026-12-07T16:37:49Z
+  Updated: 2026-12-21T11:09:52Z
   Vendor: My Store
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1043/7240/4505/files/tapered-stainless-steel-tumbler-20-oz-white-20oz-front-6b13eb11921d5.jpg?v=1796467494
   Price: $27.47 USD
 - [Flag](https://deadsnowman.store/products/flag): Designed to deliver vibrant colors on both sides through dye sublimation, it offers a stylish and versatile way to make a statement-whether you're representing a brand, celebrating a cause, or adding a personal touch to your garden, storefront, or event space. - 100% polyester -Lightweight fabric - Available in three sizes: 12″ × 18″, 24″ × 36″, 36″ × 60″ - Decoration method: Dye sublimation -Print on both sides - Hemmed edges Disclaimers: - Does not include a flagpole or fastening system - Flag's cut-and-sew construction may cause slight variations in final dimensions
-  Updated: 2026-12-05T23:11:50Z
+  Updated: 2026-12-21T11:09:50Z
   Vendor: My Store
   Product Type: 
   Availability: Available
@@ -2592,23 +2592,23 @@
 
 - [News](https://deadsnowman.store/blogs/news)
   - [How to Style a Graphic Tee: 5 Outfits | Dead Snowman](https://deadsnowman.store/blogs/news/how-to-style-a-graphic-tee-5-easy-streetwear-outfits): How to Style a Graphic Tee: 5 Outfits | Dead Snowman
-    Updated: 2026-12-15T06:47:28Z
+    Updated: 2026-12-20T08:30:00Z
     Author: marco brown
     Tags: Everyday Style, Graphic Tees, Layering Outfits, Outfit Ideas, Streetwear Styling
   - [How to Style a Hoodie: Outfits & Fit Tips | Dead Snowman](https://deadsnowman.store/blogs/news/how-to-style-a-hoodie-everyday-outfits-and-fit-tips): How to Style a Hoodie: Outfits & Fit Tips | Dead Snowman
-    Updated: 2026-12-15T06:47:28Z
+    Updated: 2026-12-20T08:30:00Z
     Author: marco brown
     Tags: Casual Outfits, Hoodie Fit Guide, Hoodie Outfits, Layering Tips, Streetwear Styling
   - [How to Style Joggers: 5 Everyday Outfits | Dead Snowman](https://deadsnowman.store/blogs/news/how-to-style-joggers-5-everyday-outfits-beyond-the-gym): How to Style Joggers: 5 Everyday Outfits | Dead Snowman
-    Updated: 2026-12-15T06:47:30Z
+    Updated: 2026-12-20T08:30:00Z
     Author: marco brown
     Tags: Casual Outfit Ideas, Everyday Streetwear, How to Style Joggers, Jogger Fit Tips, Jogger Outfits
   - [How to Style a Letterman Jacket: 5 Outfits | Dead Snowman](https://deadsnowman.store/blogs/news/how-to-style-a-letterman-jacket-5-easy-outfit-ideas): How to Style a Letterman Jacket: 5 Outfits | Dead Snowman
-    Updated: 2026-12-15T06:47:29Z
+    Updated: 2026-12-20T08:30:01Z
     Author: marco brown
     Tags: Casual Outfit Ideas, Layering Tips, Letterman Jacket Outfits, Streetwear Styling, Varsity Jacket Styling
   - [How to Style a Windbreaker: Outfit Guide | Dead Snowman](https://deadsnowman.store/blogs/news/how-to-style-a-windbreaker-everyday-layering-made-easy): How to Style a Windbreaker: Outfit Guide | Dead Snowman
-    Updated: 2026-12-15T06:47:29Z
+    Updated: 2026-12-20T08:30:01Z
     Author: marco brown
     Tags: Casual Outfit Ideas, Jacket Fit Tips, Lightweight Layering, Streetwear Styling, Windbreaker Outfits
 
