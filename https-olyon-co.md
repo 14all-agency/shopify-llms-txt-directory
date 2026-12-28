@@ -6,7 +6,7 @@
 - Timezone: America/New_York
 - Created At: 2025-05-02T03:16:55Z
 - Contact Email: support@olyon.co
-- Updated At: 2026-12-20T01:21:30.364Z
+- Updated At: 2026-12-28T00:55:33.639Z
 
 ## Products
 
@@ -179,7 +179,7 @@
   Image: https://cdn.shopify.com/s/files/1/0934/4955/2188/files/1.webp?v=1793696984
   Price: $59.00 USD
 - [Harmony 7-in-1 Smart Rabbit Vibrator | Olyon](https://olyon.co/products/harmony-rabbit-vibrator-7-in-1-thrusting-swaying-rolling-vibration-suction-heating-app-control): Discover Harmony, a 7-in-1 rabbit vibrator combining multiple movements, vibration, suction and warming, with both device and compatible app controls.
-  Updated: 2026-12-16T23:15:56Z
+  Updated: 2026-12-27T05:21:09Z
   Vendor: Olyon
   Product Type: Rabbit Vibrator
   Availability: Available
@@ -585,7 +585,7 @@
   Image: https://cdn.shopify.com/s/files/1/0934/4955/2188/files/unnamed_3_ef2ef81e-9665-41a0-b999-a4883b1965fe.jpg?v=1793699694
   Price: $76.00 USD
 - [Medusa  Toy – Dual-Function Clitoral Vibrator | Olyon](https://olyon.co/products/medusa-dual-function-touch-lick-vibrator): Explore the Medusa  toy from Olyon. Compare dimensions and see how its compact design combines independently controlled vibration and tongue-style motion.
-  Updated: 2026-12-18T18:54:49Z
+  Updated: 2026-12-27T05:21:09Z
   Vendor: Olyon
   Product Type: Clitoral Vibrator
   Availability: Available
@@ -903,8 +903,8 @@
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0934/4955/2188/files/unnamed_1_f6760cf3-f830-4e16-a12b-81f6c8f8830d.jpg?v=1793699577
     Price: $59.00 USD
-- [Axis Telescoping Vibrator | Olyon](https://olyon.co/products/olyon-axis-telescoping-vibrator): Shop Axis, a telescoping vibrator combining adjustable movement and vibration in one versatile design with simple personalized control.
-  Updated: 2026-12-16T23:16:08Z
+- [Axis Telescoping Vibrator – 10 Speeds & 10 Levels | Olyon](https://olyon.co/products/olyon-axis-telescoping-vibrator): Explore the Olyon Axis telescoping vibrator with 10 movement settings and 10 vibration levels. Use each function independently or together.
+  Updated: 2026-12-21T02:31:50Z
   Vendor: Olyon
   Product Type: Telescoping Vibrator
   Availability: Available
@@ -1037,7 +1037,7 @@
     Image: https://cdn.shopify.com/s/files/1/0934/4955/2188/files/592c12ce1e7a07a2539cfd11a9c76471.webp?v=1793095457
     Price: $99.00 USD
 - [USB Magnetic Charging Cable, 6 mm Pins | Olyon](https://olyon.co/products/magnetic-charging-cable-6-mm-pin-spacing): Shop Olyon's USB magnetic charging cable with a 6 mm two-pin connector, TPE cable, and 5V/1A rating. Check device compatibility before ordering.
-  Updated: 2026-12-16T23:16:11Z
+  Updated: 2026-12-27T05:16:12Z
   Vendor: Olyon
   Product Type: USB Charging Cable
   Availability: Available
@@ -1058,7 +1058,7 @@
   Image: https://cdn.shopify.com/s/files/1/0934/4955/2188/files/1_1_16c8de22-59de-4e1d-b8be-1f19c794fcda.webp?v=1794203596
   Price: $64.00 USD
 - [USB Magnetic Charging Cable, 5 mm Pins | Olyon](https://olyon.co/products/usb-magnetic-charging-cable-5-mm-pin-spacing): Shop Olyon's USB magnetic charging cable with a 5 mm two-pin connector, TPE cable, and 5V/1A rating. Check device compatibility before ordering.
-  Updated: 2026-12-16T23:16:12Z
+  Updated: 2026-12-27T05:16:12Z
   Vendor: Olyon
   Product Type: USB Charging Cable
   Availability: Available
@@ -1180,11 +1180,11 @@
     Updated: 2026-12-10T14:10:23Z
     Author: Olyon
   - [Vibrator Chargers: Compatibility & Care | Olyon](https://olyon.co/blogs/news/the-guide-to-your-vibrator-charger): Vibrator Chargers: Compatibility & Care | Olyon
-    Updated: 2026-12-15T12:11:31Z
+    Updated: 2026-12-23T02:14:19Z
     Author: Olyon
     Tags: Olyon, vibrator charger
-  - [Clitoral Suction Toys: Beginner's Guide | Olyon](https://olyon.co/blogs/news/the-quiet-revolution-guide-best-clitoral-suction-toys-for-beginne): Clitoral Suction Toys: Beginner's Guide | Olyon
-    Updated: 2026-12-18T07:05:03Z
+  - [Clitoral Suction Toys for Beginners: Settings & Tips | Olyon](https://olyon.co/blogs/news/the-quiet-revolution-guide-best-clitoral-suction-toys-for-beginne): Clitoral Suction Toys for Beginners: Settings & Tips | Olyon
+    Updated: 2026-12-23T02:14:19Z
     Author: Olyon
     Tags: Beginner, vibrator, wellness
   - [ Toys for Sensitive Skin: Materials & Care | Olyon](https://olyon.co/blogs/news/best-dildo-for-sensitive-skin-safe-soft-guide):  Toys for Sensitive Skin: Materials & Care | Olyon
@@ -1231,7 +1231,7 @@
     Author: Olyon
     Tags: app controlled  toys, app controlled vibrator for couples, couples vibrator,  wellness
   - [Intimate Self-Care for Women: A Simple Guide | Olyon](https://olyon.co/blogs/news/intimate-self-care-for-women): Intimate Self-Care for Women: A Simple Guide | Olyon
-    Updated: 2026-12-10T14:10:14Z
+    Updated: 2026-12-27T13:37:38Z
     Author: Olyon
   - [Prostate Massager for Beginners: Safety & First Steps](https://olyon.co/blogs/news/how-to-use-a-prostate-massager-beginners-guide): Prostate Massager for Beginners: Safety & First Steps
     Updated: 2026-12-10T14:10:12Z
@@ -1478,6 +1478,37 @@
   - [Compact vs. Full-Size Wand Vibrators: What to Measure](https://olyon.co/blogs/news/wand-vibrator-size-compact-vs-full-size): Compact vs. Full-Size Wand Vibrators: What to Measure
     Updated: 2026-12-19T14:30:03Z
     Author: Olyon
+  - [Corded vs. Cordless Wand Vibrators: Which Should You Buy?](https://olyon.co/blogs/news/corded-vs-cordless-wand-vibrator): Corded vs. Cordless Wand Vibrators: Which Should You Buy?
+    Updated: 2026-12-20T15:43:11Z
+    Author: Olyon
+    Tags: Buying Guides, Wand Vibrators
+  - [Compact vs. Dual-Stimulation Air-Pulse Toys: Fit & Controls](https://olyon.co/blogs/news/compact-vs-dual-stimulation-air-pulse-toy): Compact vs. Dual-Stimulation Air-Pulse Toys: Fit & Controls
+    Updated: 2026-12-21T14:30:03Z
+    Author: Olyon
+    Tags: Air-Pulse, Buying Guide, Product Comparison
+  - [Rechargeable vs. Replaceable-Battery Vibrators: Buying Guide](https://olyon.co/blogs/news/rechargeable-vs-replaceable-battery-vibrators): Rechargeable vs. Replaceable-Battery Vibrators: Buying Guide
+    Updated: 2026-12-22T14:30:03Z
+    Author: Olyon
+    Tags: Battery & Charging, Buying Guide, Vibrators
+  - [9 Vibration Modes vs. 9 Intensity Levels | Olyon](https://olyon.co/blogs/news/vibration-modes-vs-intensity-levels): 9 Vibration Modes vs. 9 Intensity Levels | Olyon
+    Updated: 2026-12-23T14:30:04Z
+    Author: Olyon
+    Tags: Buying Guide, Vibration Modes, Vibrator Controls
+  - [Bendable vs. Fixed-Shape Vibrators: Buying Guide | Olyon](https://olyon.co/blogs/news/bendable-vs-fixed-shape-vibrators): Bendable vs. Fixed-Shape Vibrators: Buying Guide | Olyon
+    Updated: 2026-12-24T14:45:11Z
+    Author: Olyon
+  - [ Toy Warranties vs. Returns: Buying Guide | Olyon](https://olyon.co/blogs/news/-toy-warranty-vs-return-policy):  Toy Warranties vs. Returns: Buying Guide | Olyon
+    Updated: 2026-12-25T14:35:12Z
+    Author: Olyon
+    Tags: Buying Guides, Product Care, Returns and Warranties
+  - [Removable vs. Fixed Masturbator Sleeves: Care Guide](https://olyon.co/blogs/news/removable-vs-fixed-masturbator-sleeves): Removable vs. Fixed Masturbator Sleeves: Care Guide
+    Updated: 2026-12-26T14:32:38Z
+    Author: Olyon
+    Tags: Buying Guide, Care & Maintenance, Male Masturbators
+  - [Discreet Shipping vs. Billing for  Toys | Olyon](https://olyon.co/blogs/news/discreet-shipping-vs-discreet-billing): Discreet Shipping vs. Billing for  Toys | Olyon
+    Updated: 2026-12-27T15:46:20Z
+    Author: Olyon
+    Tags: Discreet Shipping, Privacy, Shopping Guide
 
 ## Store Pages
 
