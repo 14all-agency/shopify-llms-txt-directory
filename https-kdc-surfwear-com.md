@@ -6,7 +6,7 @@
 - Timezone: Europe/Paris
 - Created At: 2026-02-17T08:15:22Z
 - Contact Email: contact@kdc-surfwear.com
-- Updated At: 2026-12-21T00:26:59.013Z
+- Updated At: 2026-12-28T00:28:02.844Z
 
 ## Products
 
@@ -47,7 +47,7 @@
     Image: https://cdn.shopify.com/s/files/1/0995/9984/3675/files/bas-Bikini-surf-KDC_8f8fb788-2c8b-4b62-8ef7-342183381ff7.jpg?v=1771399859
     Price: 15,71 € EUR
 - [Poncho surf 100 % coton terry – BIGOU | KDC Surfwear](https://kdc-surfwear.com/products/poncho-surf-coton-bigou): Poncho surf 100% coton terry double face. Capuche large, ouvertures latérales pour se changer. Idéal surf, kitesurf, plage. Taille unique adulte. KDC Surfwear.
-  Updated: 2026-12-19T13:53:07Z
+  Updated: 2026-12-27T15:20:12Z
   Vendor: KDC-Surfwear
   Product Type: Poncho
   Availability: Available
@@ -101,7 +101,7 @@
     Image: https://cdn.shopify.com/s/files/1/0995/9984/3675/files/sweatshirt-KDC-logo3D.jpg?v=1771399946
     Price: 25,00 € EUR
 - [Sweatshirt surf coton bio – OCEANHOLIC | KDC Surfwear](https://kdc-surfwear.com/products/sweat-oceanholic-ethique-equitable-fabrique-au-portugal): Sweatshirt surf coton bio pour amoureux de l’océan. Made in Portugal, éthique & équitable. Style lifestyle surf et kitesurf. Marque française KDC Surfwear.
-  Updated: 2026-12-17T17:41:46Z
+  Updated: 2026-12-23T11:46:37Z
   Vendor: KDC-Surfwear
   Product Type: Sweatshirt
   Availability: Available
@@ -111,7 +111,7 @@
     Image: https://cdn.shopify.com/s/files/1/0995/9984/3675/files/sweatshirt-KDC-oceanholic.jpg?v=1771399946
     Price: 25,00 € EUR
   - [Extra Large](https://kdc-surfwear.com/products/sweat-oceanholic-ethique-equitable-fabrique-au-portugal?variant=52406030565723)
-    Availability: Available
+    Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/0995/9984/3675/files/sweatshirt-KDC-oceanholic.jpg?v=1771399946
     Price: 25,00 € EUR
 - [Sticker Boardfinder – retrouvez votre planche | KDC Surfwear](https://kdc-surfwear.com/products/boardfinder-sticker-identification): Sticker d'identification KDC à coller sur votre surf, kite ou paddle, pour qu'on puisse vous rendre votre planche si vous la perdez.
@@ -258,7 +258,7 @@
     Image: https://cdn.shopify.com/s/files/1/0995/9984/3675/files/legging-yoga-surf-uluwatu-noir.jpg?v=1771400032
     Price: 59,00 € EUR
 - [Brassière sport recyclée ECONYL® noire – Uluwatu | KDC Surfwear](https://kdc-surfwear.com/products/brassiere-uluwatu-noire): Brassière yoga et surf recyclée ECONYL® noire : nylon recyclé filets de pêche, Stretch 4D, résistant UV & chlore. KDC Surfwear.
-  Updated: 2026-12-17T17:41:50Z
+  Updated: 2026-12-23T08:43:55Z
   Vendor: KDC-Surfwear
   Product Type: Brasière
   Availability: Available
@@ -284,7 +284,7 @@
     Image: https://cdn.shopify.com/s/files/1/0995/9984/3675/files/brassiere-yoga-surf-uluwatu-noir.jpg?v=1773228908
     Price: 49,00 € EUR
 - [Legging sport recyclé ECONYL® – Kuta | KDC Surfwear](https://kdc-surfwear.com/products/legging-kuta): Legging yoga et sport recyclé ECONYL® coloré : nylon recyclé filets de pêche, Stretch 4D, résistant UV & sel. Éco-responsable. KDC Surfwear.
-  Updated: 2026-12-17T17:41:51Z
+  Updated: 2026-12-23T08:44:00Z
   Vendor: KDC-Surfwear
   Product Type: Legging
   Availability: Available
@@ -310,7 +310,7 @@
     Image: https://cdn.shopify.com/s/files/1/0995/9984/3675/files/legging-yoga-surf-kuta.jpg?v=1773228448
     Price: 59,00 € EUR
 - [Brassière sport recyclée ECONYL® – Kuta | KDC Surfwear](https://kdc-surfwear.com/products/brassiere-kuta): Brassière yoga et sport recyclée ECONYL® colorée : nylon recyclé filets de pêche, Stretch 4D, résistant UV & sel. KDC Surfwear.
-  Updated: 2026-12-17T17:41:51Z
+  Updated: 2026-12-23T08:44:00Z
   Vendor: KDC-Surfwear
   Product Type: Brasière
   Availability: Available
@@ -328,7 +328,7 @@
     Image: https://cdn.shopify.com/s/files/1/0995/9984/3675/files/brassiere-yoga-surf-kuta.jpg?v=1771400042
     Price: 49,00 € EUR
 - [Legging sport recyclé ECONYL® – Keramas | KDC Surfwear](https://kdc-surfwear.com/products/legging-keramas): Legging yoga et kitesurf recyclé ECONYL® : nylon recyclé filets de pêche, Stretch 4D, résistant UV, chlore & sel. Éco-responsable. KDC Surfwear.
-  Updated: 2026-12-17T17:41:52Z
+  Updated: 2026-12-23T08:44:01Z
   Vendor: KDC-Surfwear
   Product Type: Legging
   Availability: Available
@@ -354,7 +354,7 @@
     Image: https://cdn.shopify.com/s/files/1/0995/9984/3675/files/legging-yoga-surf-keramas.jpg?v=1773227978
     Price: 59,00 € EUR
 - [Brassière sport recyclée ECONYL® – Keramas | KDC Surfwear](https://kdc-surfwear.com/products/brassiere-keramas): Brassière yoga et kitesurf recyclée ECONYL® : nylon recyclé filets de pêche, Stretch 4D, résistant UV, chlore & sel. KDC Surfwear.
-  Updated: 2026-12-17T17:41:52Z
+  Updated: 2026-12-23T08:44:04Z
   Vendor: KDC-Surfwear
   Product Type: Brasière
   Availability: Available
@@ -576,7 +576,7 @@
     Image: https://cdn.shopify.com/s/files/1/0995/9984/3675/files/Boardshort-kitesurf-bouteille-recycle-KDC-ouside.jpg?v=1771400098
     Price: 59,00 € EUR
 - [Short de bain homme recyclé – ICON | KDC Surfwear](https://kdc-surfwear.com/products/short-de-bain-icon-recycle): Short de bain homme recyclé avec poches et filet intérieur : Stretch4D, séchage rapide, ultra léger. Pour la plage, la piscine et le bateau.
-  Updated: 2026-12-17T17:41:57Z
+  Updated: 2026-12-22T14:18:26Z
   Vendor: KDC-Surfwear
   Product Type: Short de Bain
   Availability: Available
@@ -719,7 +719,7 @@
     Image: https://cdn.shopify.com/s/files/1/0995/9984/3675/files/Bikini-recycle-econyl-KDC-Armo-2-scaled.jpg?v=1771400130
     Price: 35,00 € EUR
 - [Legging sport recyclé ECONYL® – Gili | KDC Surfwear](https://kdc-surfwear.com/products/legging-gili-recycle): Legging yoga et sport recyclé ECONYL® : nylon recyclé filets de pêche, Stretch 4D, résistant UV & sel. Idéal yoga, surf, kitesurf. KDC Surfwear.
-  Updated: 2026-12-17T17:42:00Z
+  Updated: 2026-12-23T08:44:06Z
   Vendor: KDC-Surfwear
   Product Type: Legging
   Availability: Available
@@ -745,7 +745,7 @@
     Image: https://cdn.shopify.com/s/files/1/0995/9984/3675/files/legging-yoga-recycled-gili--scaled.jpg?v=1771400137
     Price: 59,00 € EUR
 - [Brassière sport recyclée ECONYL® – Gili | KDC Surfwear](https://kdc-surfwear.com/products/brassiere-yoga-gili): Brassière yoga et sport recyclée ECONYL® : nylon recyclé filets de pêche, Stretch 4D, résistant UV & sel. Idéal yoga, surf, kitesurf. KDC Surfwear.
-  Updated: 2026-12-17T17:42:01Z
+  Updated: 2026-12-23T08:44:04Z
   Vendor: KDC-Surfwear
   Product Type: Brasière
   Availability: Available
@@ -962,13 +962,13 @@
     Image: https://cdn.shopify.com/s/files/1/0995/9984/3675/files/Boardshort_surf_Tropic_KDC_2.png?v=1775115757
     Price: 59,00 € EUR
 - [Boardshort surf homme recyclé 18'' – SLOW | KDC Surfwear](https://kdc-surfwear.com/products/boardshort-de-surf-slow-18inch-recycled): Boardshort stretch à séchage rapide, hyper léger, fabriqué à partir de bouteilles plastique recyclées pour le surf, le wake, le stand up paddle, le kitesurf ou sur la plage.
-  Updated: 2026-12-17T17:42:05Z
+  Updated: 2026-12-24T23:29:25Z
   Vendor: KDC-Surfwear
   Product Type: Boardshort Homme
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0995/9984/3675/files/KDC-boardshort-slow.jpg?v=1771400180
   - [Extra Large](https://kdc-surfwear.com/products/boardshort-de-surf-slow-18inch-recycled?variant=52406045409627)
-    Availability: Available
+    Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/0995/9984/3675/files/Boardshort_de_surf_slow_recycled.webp?v=1782304127
     Price: 59,00 € EUR
   - [Extra Small](https://kdc-surfwear.com/products/boardshort-de-surf-slow-18inch-recycled?variant=52406045442395)
@@ -1083,7 +1083,7 @@
 ## Collections
 
 - [Line-up](https://kdc-surfwear.com/collections/line-up): Collection au line-up
-  Updated: 2026-12-20T12:25:49Z
+  Updated: 2026-12-25T12:15:31Z
   Total Products: 12
 - [Accessoires](https://kdc-surfwear.com/collections/accessoires): Accessoires KDC : ponchos, casquettes, mugs, gourdes, stickers et porte-clés en néoprène recyclé. Idées cadeaux pour riders.
   Updated: 2026-12-17T05:15:49Z
@@ -1098,7 +1098,7 @@
   Updated: 2026-12-17T05:15:50Z
   Total Products: 1
 - [Boardshorts Homme](https://kdc-surfwear.com/collections/boardshort-homme-long-court-pour-surf-kitesurf): Boardshorts surf & kitesurf homme en bouteilles plastique recyclées. Stretch4D, séchage rapide, ultra légers. Marque française éco-engagée.
-  Updated: 2026-12-20T12:25:49Z
+  Updated: 2026-12-25T12:15:31Z
   Total Products: 12
 - [Boardshort Femme](https://kdc-surfwear.com/collections/boardshort-femme-long-court-surf-kitesurf): Boardshorts femme pour le surf et le kitesurf, en bouteilles recyclées. Stretch4D, séchage rapide, poche zippée. Marque française éco-engagée.
   Updated: 2026-12-17T05:15:50Z
@@ -1107,10 +1107,10 @@
   Updated: 2026-12-18T12:42:04Z
   Total Products: 12
 - [Bons Plans](https://kdc-surfwear.com/collections/soldes-boardshort-bikini-hoodies-teeshirts-kdc): Fins de série et bons plans KDC Surfwear : boardshorts, bikinis, hoodies et t-shirts éco-responsables jusqu'à -70 %.
-  Updated: 2026-12-17T05:15:50Z
+  Updated: 2026-12-23T12:24:30Z
   Total Products: 11
 - [Ponchos Surf](https://kdc-surfwear.com/collections/poncho-serviette): Ponchos de surf en coton éponge 380 g/m² certifié OEKO-TEX®, pour se changer facilement et rester au chaud après la session.
-  Updated: 2026-12-20T12:25:49Z
+  Updated: 2026-12-23T12:24:30Z
   Total Products: 2
 - [Hoodies](https://kdc-surfwear.com/collections/hoodies): Hoodies surf unisexes imprimés en France, parfaits avant et après la session de surf ou de kitesurf. Marque française éco-engagée.
   Updated: 2026-12-17T05:15:51Z
@@ -1128,7 +1128,7 @@
   Updated: 2026-12-17T05:15:51Z
   Total Products: 2
 - [Sweatshirts](https://kdc-surfwear.com/collections/sweatshirt): Sweatshirts surf en coton bio OEKO-TEX®, fabriqués au Portugal de façon éthique et équitable. Pour les riders de la côte Atlantique.
-  Updated: 2026-12-17T05:15:51Z
+  Updated: 2026-12-23T12:24:30Z
   Total Products: 3
 - [Tshirts femme](https://kdc-surfwear.com/collections/tshirt-femme): T-shirts surf femme en coton bio OEKO-TEX®, fabriqués au Portugal. Doux, éthiques et équitables. Marque française éco-engagée.
   Updated: 2026-12-17T05:15:52Z
@@ -1137,16 +1137,16 @@
   Updated: 2026-12-17T05:15:52Z
   Total Products: 1
 - [Shorts de bain](https://kdc-surfwear.com/collections/short-de-bain): Shorts de bain homme en bouteilles plastique recyclées : stretch, légers, séchage rapide. Pour la plage, la piscine et le bateau.
-  Updated: 2026-12-17T05:15:52Z
+  Updated: 2026-12-23T12:24:30Z
   Total Products: 2
 - [Maillots recyclés](https://kdc-surfwear.com/collections/maillot-recycle): Maillots de bain, boardshorts et bikinis en matières recyclées : bouteilles plastique et filets de pêche. Techniques et éco-responsables.
-  Updated: 2026-12-20T12:25:49Z
+  Updated: 2026-12-25T12:15:31Z
   Total Products: 21
 - [Leggings et brassières](https://kdc-surfwear.com/collections/legging-brassiere-sport-yoga): Leggings et brassières de yoga et de sport en ECONYL® recyclé (filets de pêche). Stretch 4D, résistants aux UV, au chlore et au sel.
   Updated: 2026-12-17T05:15:52Z
   Total Products: 8
 - [Boardshorts Homme – Smart](https://kdc-surfwear.com/collections/boardshorts-homme-smart)
-  Updated: 2026-12-20T12:25:49Z
+  Updated: 2026-12-25T12:15:31Z
   Total Products: 12
 - [Boardshorts Femme – Smart](https://kdc-surfwear.com/collections/boardshorts-femme-smart)
   Updated: 2026-12-17T05:15:53Z
@@ -1158,13 +1158,13 @@
   Updated: 2026-12-17T05:15:53Z
   Total Products: 8
 - [Textile – Smart](https://kdc-surfwear.com/collections/textile-smart)
-  Updated: 2026-12-17T05:15:53Z
+  Updated: 2026-12-23T12:24:30Z
   Total Products: 7
 - [Maillots Recyclés – Smart](https://kdc-surfwear.com/collections/maillots-recycles-smart)
-  Updated: 2026-12-20T12:25:49Z
+  Updated: 2026-12-25T12:15:31Z
   Total Products: 21
 - [Accessoires &amp; Lifestyle – Smart](https://kdc-surfwear.com/collections/accessoires-amp-lifestyle-smart)
-  Updated: 2026-12-20T12:25:49Z
+  Updated: 2026-12-23T12:24:30Z
   Total Products: 12
 - [Bikinis, leggings, brassières, maillots en matières recyclées](https://kdc-surfwear.com/collections/bikinis-leggings-brassieres-maillots-en-matieres-recyclees): Bikinis, leggings et brassières en nylon ECONYL® issu de filets de pêche recyclés. Pour le surf, le kitesurf et le yoga. Marque française.
   Updated: 2026-12-18T12:42:04Z
