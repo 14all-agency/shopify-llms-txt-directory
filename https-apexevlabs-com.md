@@ -6,12 +6,12 @@
 - Timezone: Asia/Hong_Kong
 - Created At: 2026-07-17T10:31:35Z
 - Contact Email: apexevlabs@gmail.com
-- Updated At: 2026-12-21T00:28:47.423Z
+- Updated At: 2026-12-28T00:30:03.566Z
 
 ## Products
 
 - [Tesla Touchscreen Swivel Mount – 360° Tilt & Rotate | Apex EV Labs](https://apexevlabs.com/products/apex-360-cockpit-swivel-screen-mount-kit): Eliminate sun glare and improve ergonomics with the Apex 360° swivel screen mount for Tesla. Aerospace-grade aluminum, zero wobble, no permanent modifications.
-  Updated: 2026-12-20T22:33:42Z
+  Updated: 2026-12-26T03:23:06Z
   Vendor: Apex EV Labs
   Product Type: 
   Availability: Available
@@ -99,7 +99,7 @@
     Availability: Available
     Price: $1,109.00 USD
 - [Tesla Model 3 Highland Custom Color DRL Upgrade | Apex EV Labs](https://apexevlabs.com/products/tesla-model-3-highland-custom-color-drl-upgrade): Upgrade your 2024–2025 Tesla Model 3 Highland DRLs with custom color LED motherboards. Easy drop-in swap — Yellow, Red, Blue, Orange & more. Ships in the USA.
-  Updated: 2026-12-16T20:00:39Z
+  Updated: 2026-12-24T11:42:22Z
   Vendor: Apex EV Labs
   Product Type: 
   Availability: Available
@@ -144,7 +144,7 @@
     Availability: Available
     Price: $409.00 USD
 - [Tesla Model Y Juniper Centre Console Fridge | Apex EV Labs](https://apexevlabs.com/products/apex-centre-console-fridge-tesla-model-y-juniper): Drop-in fridge for the Tesla Model Y Juniper rear console. Cools and heats, plug-and-play, no cutting. Fits 2025–2026 Juniper only.
-  Updated: 2026-12-16T20:00:40Z
+  Updated: 2026-12-26T01:48:51Z
   Vendor: Apex EV Labs
   Product Type: Interior Upgrade
   Availability: Available
@@ -622,7 +622,7 @@
     Availability: Available
     Price: $339.99 USD
 - [Apex AutoShade Pro™ | Automatic Retractable Windshield Sunshade for Tesla & Any Car](https://apexevlabs.com/products/apex-autoshade-pro): Block heat before it builds. The Apex AutoShade Pro deploys in one touch, retracts flush when you drive, and is custom-cut for Tesla Model 3, Model Y, Model S, Model X — or any car. No tools, no folding, no oven cabin.
-  Updated: 2026-12-20T21:32:40Z
+  Updated: 2026-12-27T21:22:03Z
   Vendor: Apex EV Labs
   Product Type: Sunshade
   Availability: Available
@@ -733,7 +733,7 @@
     Availability: Available
     Price: $309.00 USD
 - [Magnetic Mini Head Buddy - Tesla Car Interior Figurine](https://apexevlabs.com/products/magnetic-mini-head-buddy): Fun magnetic mini head figurine for your car's interior. Snaps onto Tesla and most vehicle dashboards. A quirky collectible gift for car lovers.
-  Updated: 2026-12-20T20:20:24Z
+  Updated: 2026-12-27T23:37:02Z
   Vendor: Apex EV Labs
   Product Type: 
   Availability: Available
@@ -833,7 +833,7 @@
     Availability: Available
     Price: $449.99 USD
 - [Apex T9 Cyber Steering Wheel™ | Rotary Control Wheel for Tesla Model 3 & Model Y](https://apexevlabs.com/products/untitled-aug29_17-22-33): Cybertruck-inspired design. Rotary control. A completely different cockpit. Give your Tesla's interior a radical new look with the Apex T9 Cyber Steering Wheel™, a Cybertruck-inspired steering wheel designed specifically for the Tesla Model 3 Highland (2024–2026) and Model Y Juniper (2025–2026). The T9 replaces the conventional steering-wheel experience with a futuristic squircle-style design and integrated rotary controls, bringing essential driving functions directly to your fingertips. Built for Tesla owners who want more than a cosmetic upgrade, the T9 transforms the steering wheel into the centerpiece of the cockpit. Cybertruck-Inspired. Tesla-Integrated. The distinctive geometric silhouette takes inspiration from the Cybertruck's steering interface while being developed around the newer, stalkless Tesla cockpit. Its clean, minimalist construction keeps the cabin looking factory-inspired while giving the driver a completely different visual and tactile experience. Dual Rotary Control System The standout feature of the T9 is its integrated rotary control system. Left Control Knob Designed for quick access to key vehicle functions, including: Driving-mode switching Turn signals Horn Power-folding mirrors Door opening Passenger-seat adjustment Right Control Knob Provides intuitive gear selection: D — Drive R — Reverse P — Park The result is a cleaner steering interface with essential controls positioned directly where you need them. A New Way to Control Your Tesla The T9 isn't simply a different-shaped steering wheel. It's a complete reinterpretation of the modern Tesla cockpit — combining a Cybertruck-inspired silhouette, integrated rotary controls and a minimalist interface into one premium upgrade. Designed for the New Tesla Generation Compatible with: ✅ Tesla Model 3 Highland — 2024–2026✅ Tesla Model Y Juniper — 2025–2026 Not compatible with:❌ Pre-Highland Model 3❌ Pre-Juniper Model Y A number of aftermarket Cybertruck-style wheels on the market are designed for older Model 3/Y generations, so making your new fitment extremely prominent is important. For example, some competing products explicitly exclude 2024+ Model 3 and 2025+ Model Y, while newer products are now being offered specifically for Highland/Juniper. ⚙️ Key Features CYBERTRUCK-INSPIRED DESIGNA futuristic squircle-style steering wheel that completely changes the appearance of your Tesla cockpit. INTEGRATED ROTARY CONTROLSPurpose-built rotary controls provide an intuitive alternative to the conventional steering interface. INTUITIVE GEAR CONTROLD, R and P functions are integrated into the right-side rotary controller. MULTI-FUNCTION LEFT CONTROLAccess key functions such as indicators, horn and other vehicle controls from the left-side controller. MINIMALIST COCKPITA clean, simplified interface designed to complement Tesla's modern, stalkless interior. PREMIUM OEM-INSPIRED FINISHDesigned to look integrated with the factory Tesla interior rather than like a universal aftermarket accessory.
-  Updated: 2026-12-16T20:00:50Z
+  Updated: 2026-12-25T10:30:21Z
   Vendor: Apex EV Labs
   Product Type: 
   Availability: Available
@@ -924,7 +924,7 @@
     Image: https://cdn.shopify.com/s/files/1/0799/7695/6135/files/apex-alcantara-kit-orange.jpg?v=1788191951
     Price: $339.00 USD
 - [Tesla Cyberstick Vent Fragrance Diffuser | Apex EV Labs](https://apexevlabs.com/products/apex-cyberstick-vent-fragrance-diffuser): Flush-mount fragrance diffuser for the refreshed Model 3 and 2025 Model Y air outlet. Three scents included. 288 reviews, 5.0 stars.
-  Updated: 2026-12-16T20:00:51Z
+  Updated: 2026-12-26T13:12:36Z
   Vendor: Apex EV Labs
   Product Type: Interior Accessories
   Availability: Available
@@ -1024,7 +1024,7 @@
   Image: https://cdn.shopify.com/s/files/1/0799/7695/6135/files/1ee6f42d-22b4-4940-ba6c-00f2e2e89adc.jpg?v=1789051122
   Price: $59.00 USD
 - [Apex AutoCover™ – Automatic Solar Car Cover with Remote | Apex EV Labs](https://apexevlabs.com/products/apex-autocover-automatic-solar-car-cover): Press once and your car is covered in 10 seconds. Solar-charged, 4-layer waterproof cover with touch alarm. Sized to your car, free worldwide shipping.
-  Updated: 2026-12-18T20:45:08Z
+  Updated: 2026-12-22T02:18:28Z
   Vendor: Apex EV Labs
   Product Type: Car Cover
   Availability: Available
@@ -1060,7 +1060,7 @@
   Image: https://cdn.shopify.com/s/files/1/0799/7695/6135/files/pullshade-01.jpg?v=1790261148
   Price: $149.00 USD
 - [Tesla Center Console USB-C Hub 65W | Model 3 & Y | Apex](https://apexevlabs.com/products/apex-powerdock-65w-tesla-center-console-charging-hub): 65W USB-C + 30W Lightning retractable cables plus spare USB-C & USB-A, flush in your Model 3 Highland / Model Y Juniper console. Slides in, no tools. Free shipping.
-  Updated: 2026-12-16T20:00:54Z
+  Updated: 2026-12-23T05:51:13Z
   Vendor: Apex EV Labs
   Product Type: Tesla Charging Accessories
   Availability: Available
@@ -1226,7 +1226,7 @@
     Availability: Available
     Price: $49.40 USD
 - [Relentless Drive Ultimate Dash Duster | Apex EV Labs](https://apexevlabs.com/products/relentless-drive-ultimate-dash-duster): 14-inch microfiber duster for dashboards, vents and trim. Soft on delicate surfaces, hand washable, fits in most gloveboxes.
-  Updated: 2026-12-16T20:00:56Z
+  Updated: 2026-12-23T15:39:53Z
   Vendor: Relentless Drive
   Product Type: Car Cleaning
   Availability: Available
@@ -1322,19 +1322,19 @@
   Updated: 2026-12-16T18:15:36Z
   Total Products: 0
 - [Tesla Model S](https://apexevlabs.com/collections/tesla-model-s): Shop premium carbon fiber and Alcantara interior upgrades for Tesla Model S. Precision-crafted components for a luxury cabin experience.
-  Updated: 2026-12-20T12:27:00Z
+  Updated: 2026-12-27T12:27:59Z
   Total Products: 8
 - [Tesla Model 3](https://apexevlabs.com/collections/tesla-model-3): Shop premium interior/exterior upgrades for Tesla Model 3. Precision-crafted components for a luxury cabin experience.
-  Updated: 2026-12-20T12:27:00Z
+  Updated: 2026-12-27T12:27:59Z
   Total Products: 22
 - [Tesla Model X](https://apexevlabs.com/collections/tesla-model-x): Shop premium carbon fiber and Alcantara interior upgrades for Tesla Model X. Precision-crafted components for a luxury SUV cabin experience.
-  Updated: 2026-12-20T12:27:00Z
+  Updated: 2026-12-27T12:27:59Z
   Total Products: 8
 - [Tesla Model Y](https://apexevlabs.com/collections/tesla-model-y): Shop premium interior/exterior upgrades for Tesla Model Y. Precision-crafted components for a luxury crossover cabin experience.
-  Updated: 2026-12-20T12:27:00Z
+  Updated: 2026-12-27T12:27:59Z
   Total Products: 23
 - [Upgrades Under $200](https://apexevlabs.com/collections/upgrades-under-200): Shop the best Tesla upgrades under $200. Affordable interior mods, accessories, and lighting for Model 3 & Model Y. Fitment confirmed before you order.
-  Updated: 2026-12-20T12:27:00Z
+  Updated: 2026-12-27T12:27:59Z
   Total Products: 39
 - [Lighting](https://apexevlabs.com/collections/lighting): Shop RGB ambient lighting, BSD alert strips, and illuminated door handles for Tesla Model 3 & Model Y. Premium lighting upgrades from Apex.
   Updated: 2026-12-16T18:15:37Z
@@ -1349,43 +1349,43 @@
   Updated: 2026-12-16T18:15:37Z
   Total Products: 28
 - [Best Sellers](https://apexevlabs.com/collections/best-sellers): Our best- upgrades, ranked by real sales.
-  Updated: 2026-12-20T12:27:00Z
+  Updated: 2026-12-27T12:27:59Z
   Total Products: 10
 - [Steering Wheels](https://apexevlabs.com/collections/steering-wheels): Upgrade your Tesla interior with our collection of premium aftermarket steering wheels, featuring sporty yoke designs, carbon fiber finishes, and luxurious Nappa leather options. Designed for Tesla enthusiasts who want a more personalized and performance-inspired driving experience.
-  Updated: 2026-12-16T18:15:37Z
+  Updated: 2026-12-26T12:17:08Z
   Total Products: 4
 - [Tesla Cybertruck](https://apexevlabs.com/collections/tesla-cybertruck): Upgrades that fit the Cybertruck: the custom-cut AutoShade Pro, the starlight sunshade, and universal cabin accessories.
-  Updated: 2026-12-20T12:27:00Z
+  Updated: 2026-12-27T12:27:59Z
   Total Products: 9
 - [New in](https://apexevlabs.com/collections/new-in): The newest Apex EV Labs releases.
-  Updated: 2026-12-19T12:29:35Z
+  Updated: 2026-12-24T12:34:36Z
   Total Products: 9
 - [Winter](https://apexevlabs.com/collections/winter): Frost, ice and snow protection for cold mornings — and the gear that keeps your car comfortable all year.
   Updated: 2026-12-16T18:15:37Z
   Total Products: 2
 - [Sunshades & Covers](https://apexevlabs.com/collections/sunshades-covers)
-  Updated: 2026-12-20T12:27:00Z
+  Updated: 2026-12-27T12:27:59Z
   Total Products: 9
 - [Interior Style](https://apexevlabs.com/collections/interior-style)
-  Updated: 2026-12-20T12:27:00Z
+  Updated: 2026-12-27T12:27:59Z
   Total Products: 7
 - [Charging & Keys](https://apexevlabs.com/collections/charging-keys)
-  Updated: 2026-12-16T18:15:38Z
+  Updated: 2026-12-24T12:34:36Z
   Total Products: 4
 - [Car Care & Cleaning](https://apexevlabs.com/collections/car-care-safety)
   Updated: 2026-12-18T12:31:34Z
   Total Products: 11
 - [Screens & Mounts](https://apexevlabs.com/collections/screens-mounts)
-  Updated: 2026-12-19T12:29:35Z
+  Updated: 2026-12-26T12:17:08Z
   Total Products: 5
 - [Storage & Comfort](https://apexevlabs.com/collections/storage-comfort)
   Updated: 2026-12-16T18:15:38Z
   Total Products: 3
 - [Cart upsell (best sellers, cheap)](https://apexevlabs.com/collections/cart-upsell)
-  Updated: 2026-12-20T12:27:00Z
+  Updated: 2026-12-27T12:27:59Z
   Total Products: 11
 - [Black Friday — all products (gift rule)](https://apexevlabs.com/collections/bf-all-products)
-  Updated: 2026-12-20T12:27:00Z
+  Updated: 2026-12-27T12:27:59Z
   Total Products: 79
 - [Car Cleaning](https://apexevlabs.com/collections/car-cleaning): Brushes, towels, dusters, glass tools and a cordless blower for cleaning your car inside and out.
   Updated: 2026-12-18T12:31:34Z
