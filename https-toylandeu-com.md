@@ -12,12 +12,12 @@
 - Contact Email: Toys@toylandeu.com
 - Contact Phone: 19492595481
 - Address: 6547 North Academy Boulevard
-- Updated At: 2026-12-20T01:01:20.180Z
+- Updated At: 2026-12-28T01:02:09.165Z
 
 ## Products
 
 - [Advanced Remote Control Helicopter Model with Intelligent Return](https://toylandeu.com/products/rc-intelligent-rc-helicopter-with-auto-return-follow-me-feature): Experience Unmatched Control with the Advanced Remote Control Helicopter Model Prepare to be amazed  - ToylandEU
-  Updated: 2026-12-15T18:54:16Z
+  Updated: 2026-12-24T21:59:02Z
   Vendor: ToylandEU
   Product Type: Remote Control Helicopters
   Availability: Available
@@ -31,7 +31,7 @@
     Image: https://cdn.shopify.com/s/files/1/0757/9693/9091/files/Advanced-Remote-Control-Helicopter-Model-with-Intelligent-Return-50123809718611.webp?v=1792150718
     Price: $125.61 USD
 - [Marble Maze Wooden Puzzle Kit - DIY Mechanical Self-Assembly Toy for](https://toylandeu.com/products/diy-marble-run-puzzle-kit-engaging-wooden-maze-construction-toy-for-teens-adults): Unleash Creativity  Marble Maze Wooden Puzzle Kit Embark on a journey of fun and innovation  - ToylandEU
-  Updated: 2026-12-15T18:54:17Z
+  Updated: 2026-12-24T21:59:07Z
   Vendor: ToylandEU
   Product Type: Interlocking Blocks
   Availability: Available
@@ -45,14 +45,14 @@
     Image: https://cdn.shopify.com/s/files/1/0757/9693/9091/files/Marble-Maze-Wooden-Puzzle-Kit-DIY-Mechanical-Self-Assembly-Toy-for-50123810079059.webp?v=1792150726
     Price: $124.07 USD
 - [Marble Maze Building Blocks Set for Educational Fun and Learning -](https://toylandeu.com/products/moc-creative-marble-maze-building-blocks-set-for-family-fun-learning): Unlock Creativity with Marble Maze Building Blocks! Spark educational fun and learning with  - ToylandEU
-  Updated: 2026-12-15T18:54:17Z
+  Updated: 2026-12-24T21:59:07Z
   Vendor: ToylandEU
   Product Type: Interlocking Blocks
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0757/9693/9091/files/Marble-Maze-Building-Blocks-Set-for-Educational-Fun-and-Learning-50123810439507.webp?v=1792150725
   Price: $70.79 USD
 - [Dino-Themed Marble Run Building Blocks Set - 62 Pieces with Slides,](https://toylandeu.com/products/moc-dino-adventure-marble-run-set-62-piece-building-blocks-for-kids): Unleash Prehistoric Fun with the Dino-Themed Marble Run Building Blocks Set! Embark on a thrilling  - ToylandEU
-  Updated: 2026-12-15T18:54:18Z
+  Updated: 2026-12-24T21:59:03Z
   Vendor: ToylandEU
   Product Type: Interlocking Blocks
   Availability: Available
@@ -66,28 +66,28 @@
     Image: https://cdn.shopify.com/s/files/1/0757/9693/9091/files/Dino-Themed-Marble-Run-Building-Blocks-Set-62-Pieces-with-Slides-50123810931027.webp?v=1792150725
     Price: $52.43 USD
 - [Rainbow Tensegrity Marble Run Building Block Set with Motorized](https://toylandeu.com/products/colorful-tensegrity-marble-run-set-with-motorized-ball-stem-fun): Explore Limitless Creativity with the Rainbow Tensegrity Marble Run Building Block Set! Unleash the  - ToylandEU
-  Updated: 2026-12-15T18:54:18Z
+  Updated: 2026-12-24T21:59:07Z
   Vendor: ToylandEU
   Product Type: Interlocking Blocks
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0757/9693/9091/files/Rainbow-Tensegrity-Marble-Run-Building-Block-Set-with-Motorized-50123811127635.webp?v=1792150725
   Price: $296.52 USD
 - [Electric Marble Wheel Building Blocks Set with Roaster Ball Lift Track](https://toylandeu.com/products/moc-electric-marble-wheel-building-blocks-with-lift-track-for-endless-fun): Unleash Creativity with the Electric Marble Wheel Building Blocks Set Get ready to embark on a  - ToylandEU
-  Updated: 2026-12-15T18:54:19Z
+  Updated: 2026-12-24T21:59:06Z
   Vendor: ToylandEU
   Product Type: Interlocking Blocks
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0757/9693/9091/files/Electric-Marble-Wheel-Building-Blocks-Set-with-Roaster-Ball-Lift-Track-50123811553619.webp?v=1792150733
   Price: $76.92 USD
 - [Rainbow Marble Run Building Blocks Set for Adults - DIY Tensegrity](https://toylandeu.com/products/rc-diy-rainbow-marble-run-set-with-remote-control-for-creative-adults): Experience Endless Creativity with the Rainbow Marble Run Building Blocks Set Unleash your  - ToylandEU
-  Updated: 2026-12-15T18:54:19Z
+  Updated: 2026-12-24T21:59:06Z
   Vendor: ToylandEU
   Product Type: Remote Control Toys
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0757/9693/9091/files/Rainbow-Marble-Run-Building-Blocks-Set-for-Adults-DIY-Tensegrity-50123811782995.webp?v=1792150733
   Price: $478.42 USD
 - [Marble Run Building Blocks Maze Toy Set for Kids Educational Pipeline](https://toylandeu.com/products/moc-creative-marble-run-building-blocks-set-fun-educational-maze-toy): Unleash Creativity with the Marble Run Building Blocks Maze Toy Set Embark on a journey of  - ToylandEU
-  Updated: 2026-12-15T18:54:20Z
+  Updated: 2026-12-24T21:59:09Z
   Vendor: ToylandEU
   Product Type: Interlocking Blocks
   Availability: Available
@@ -125,7 +125,7 @@
     Image: https://cdn.shopify.com/s/files/1/0757/9693/9091/files/Marble-Run-Building-Blocks-Maze-Toy-Set-for-Kids-Educational-Pipeline-50123812831571.webp?v=1792150740
     Price: $48.67 USD
 - [EC135 Brushless Remote Control Helicopter - 6CH Double Paddle Aileron](https://toylandeu.com/products/rc-ultimate-ec135-brushless-6ch-rc-helicopter-for-aerial-adventures): Experience Ultimate Control with the EC135 Brushless Remote Control Helicopter Remote Distance:  - ToylandEU
-  Updated: 2026-12-15T18:54:20Z
+  Updated: 2026-12-24T21:59:06Z
   Vendor: ToylandEU
   Product Type: Remote Control Toys
   Availability: Available
@@ -139,7 +139,7 @@
     Image: https://cdn.shopify.com/s/files/1/0757/9693/9091/files/EC135-Brushless-Remote-Control-Helicopter-6CH-Double-Paddle-Aileron-50123821973843.webp?v=1792150740
     Price: $338.99 USD
 - [RC Helicopter | 80 cm XY002 Dual Propeller | Toylandeu™](https://toylandeu.com/products/rc-80cm-led-dual-propeller-rc-helicopter-fly-with-anti-crash-tech): XY002 80 cm RC helicopter with dual propeller, LED lights and a 150 m range plus anti-crash design. Bring the fun home. Add it to your cart at Toylandeu™.
-  Updated: 2026-12-20T01:00:01Z
+  Updated: 2026-12-24T21:59:08Z
   Vendor: ToylandEU
   Product Type: Remote Control Toys
   Availability: Available
@@ -241,7 +241,7 @@
     Image: https://cdn.shopify.com/s/files/1/0757/9693/9091/files/RC-Helicopter-80-cm-XY002-Dual-Propeller-Toylandeu-50123835179347.webp?v=1793553739
     Price: $206.99 USD
 - [Alloy RC Helicopter 3.5CH 80cm Extra Large Remote Control Aircraft](https://toylandeu.com/products/rc-extra-large-remote-control-alloy-helicopter-ultimate-flying-fun): Experience the Thrill of Flight with the  RC Helicopter Take playtime to new heights with the  - ToylandEU
-  Updated: 2026-12-15T18:54:21Z
+  Updated: 2026-12-24T21:59:05Z
   Vendor: ToylandEU
   Product Type: Remote Control Toys
   Availability: Available
@@ -319,7 +319,7 @@
     Image: https://cdn.shopify.com/s/files/1/0757/9693/9091/files/Alloy-RC-Helicopter-3-5CH-80cm-Extra-Large-Remote-Control-Aircraft-50123828986195.webp?v=1792150753
     Price: $257.59 USD
 - [70cm 4K WiFi FPV RC Helicopter with Obstacle Avoidance & LED Lights -](https://toylandeu.com/products/rc-4k-wifi-fpv-rc-helicopter-with-led-lights-obstacle-avoidance-for-kids): Experience the Ultimate Adventure with the 70cm 4K WiFi FPV RC Helicopter Immersive FPV Experience:  - ToylandEU
-  Updated: 2026-12-15T18:54:21Z
+  Updated: 2026-12-24T21:59:07Z
   Vendor: ToylandEU
   Product Type: Remote Control Toys
   Availability: Available
@@ -333,7 +333,7 @@
     Image: https://cdn.shopify.com/s/files/1/0757/9693/9091/files/70cm-4K-WiFi-FPV-RC-Helicopter-with-Obstacle-Avoidance-LED-Lights-50123826364755.webp?v=1792150747
     Price: $129.50 USD
 - [Dual Motor RC Airplane Kit with Remote Control - DIY Foam Glider Toy](https://toylandeu.com/products/rc-diy-dual-motor-remote-control-airplane-kit-fun-foam-glider-toy): Experience Thrilling Adventures with the Dual Motor RC Airplane Kit! Unleash Your Inner Pilot: Dive  - ToylandEU
-  Updated: 2026-12-15T18:54:22Z
+  Updated: 2026-12-24T21:59:08Z
   Vendor: ToylandEU
   Product Type: Remote Control Toys
   Availability: Available
@@ -355,7 +355,7 @@
     Image: https://cdn.shopify.com/s/files/1/0757/9693/9091/files/Dual-Motor-RC-Airplane-Kit-with-Remote-Control-DIY-Foam-Glider-Toy-50123829739859.webp?v=1792150761
     Price: $143.76 USD
 - [Ultimate Aerobatic Mini RC Airplane - Ready-to-Fly 150mm Wingspan](https://toylandeu.com/products/rc-advanced-mini-aerobatic-rc-drone-easy-to-use-lightweight-150mm-wingspan-epp-foam-build): Experience the Thrill of Aerobatics with the Ultimate Mini RC Airplane! Ready-to-Fly: NoEnName_Null  - ToylandEU
-  Updated: 2026-12-15T18:54:22Z
+  Updated: 2026-12-24T21:59:06Z
   Vendor: ToylandEU
   Product Type: Remote Control Toys
   Availability: Available
@@ -373,14 +373,14 @@
     Image: https://cdn.shopify.com/s/files/1/0757/9693/9091/files/Ultimate-Aerobatic-Mini-RC-Airplane-Ready-to-Fly-150mm-Wingspan-50123830952275.webp?v=1792150761
     Price: $101.17 USD
 - [Foam Glider 6-Channel RC Aircraft Model with Electric Assembly -](https://toylandeu.com/products/rc-ultimate-foam-glider-6-channel-rc-aircraft-for-outdoor-adventures): Experience the Ultimate Outdoor Fun with the Foam Glider RC Aircraft Model! High-Quality Build:  - ToylandEU
-  Updated: 2026-12-15T18:54:23Z
+  Updated: 2026-12-24T21:59:05Z
   Vendor: ToylandEU
   Product Type: Remote Control Toys
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0757/9693/9091/files/Foam-Glider-6-Channel-RC-Aircraft-Model-with-Electric-Assembly-50123832754515.webp?v=1792150761
   Price: $675.30 USD
 - [WLtoys F949S 3Ch RC Airplane with Gyroscope - Ready-to-Fly Outdoor](https://toylandeu.com/products/rc-wltoys-f949s-gyroscopic-rc-airplane-ready-to-fly-fun-for-everyone): Experience the Thrill of Flight with WLtoys F949S RC Airplane Equipped with a Gyroscope for  - ToylandEU
-  Updated: 2026-12-15T18:54:23Z
+  Updated: 2026-12-24T21:59:09Z
   Vendor: ToylandEU
   Product Type: Remote Control Toys
   Availability: Available
@@ -536,7 +536,7 @@
     Availability: Available
     Price: $145.57 USD
 - [Ultimate F22S Raptor 3D6G RC Airplane with Gyroscope - Outdoor Flying](https://toylandeu.com/products/rc-experience-the-thrill-of-f22s-raptor-3d6g-rc-airplane-fly-high): Experience Thrilling Outdoor Adventures with the Ultimate F22S Raptor 3D6G RC Airplane! Advanced  - ToylandEU
-  Updated: 2026-12-15T18:54:24Z
+  Updated: 2026-12-24T21:59:10Z
   Vendor: ToylandEU
   Product Type: Remote Control Toys
   Availability: Available
@@ -606,7 +606,7 @@
     Image: https://cdn.shopify.com/s/files/1/0757/9693/9091/files/Ultimate-F22S-Raptor-3D6G-RC-Airplane-with-Gyroscope-Outdoor-Flying-50123840782675.webp?v=1792150779
     Price: $114.50 USD
 - [RC Fighter Ranger600 3CH Aerobatic RC Plane - Ready-to-Fly Foam](https://toylandeu.com/products/rc-thrilling-3ch-rc-fighter-ranger600-aerobatic-plane-ready-to-fly-fun): Experience Thrilling Aerobatics with the RC Fighter Ranger600 Aerobatic RC Plane! Ready-to-Fly: Get  - ToylandEU
-  Updated: 2026-12-15T18:54:24Z
+  Updated: 2026-12-24T21:59:06Z
   Vendor: ToylandEU
   Product Type: Remote Control Toys
   Availability: Available
@@ -620,7 +620,7 @@
     Image: https://cdn.shopify.com/s/files/1/0757/9693/9091/files/RC-Thrilling-3CH-RC-Fighter-Ranger600-Aerobatic-Plane-Ready-to-Fly-Fun-ToylandEU-50123842650451.webp?v=1750920819
     Price: $181.03 USD
 - [Ultimate Volantex Spitfire EPP 400mm RC Warbird with Aerobatic Key](https://toylandeu.com/products/rc-aerobatic-volantex-spitfire-epp-400mm-rc-warbird-fly-like-a-pro): Experience Thrilling s with the Ultimate Volantex Spitfire EPP 400mm RC Warbird! Unleash  - ToylandEU
-  Updated: 2026-12-15T18:54:24Z
+  Updated: 2026-12-24T21:59:07Z
   Vendor: ToylandEU
   Product Type: Remote Control Toys
   Availability: Available
@@ -638,7 +638,7 @@
     Image: https://cdn.shopify.com/s/files/1/0757/9693/9091/files/Ultimate-Volantex-Spitfire-EPP-400mm-RC-Warbird-with-Aerobatic-Key-50123843961171.webp?v=1792150785
     Price: $218.08 USD
 - [6CH Dual Brushless RC Helicopter | 120-150 m Range | Toylandeu™](https://toylandeu.com/products/rc-ultimate-6ch-brushless-rc-helicopter-with-app-control-3d-technology): 6CH dual brushless RC helicopter with a 120-150 m range, app control and 3D optical flow. Discover more at Toylandeu™ and add it to your collection today.
-  Updated: 2026-12-15T18:54:25Z
+  Updated: 2026-12-24T21:59:07Z
   Vendor: ToylandEU
   Product Type: Remote Control Toys
   Availability: Available
@@ -651,7 +651,7 @@
     Availability: Available
     Price: $226.99 USD
 - [FMS 64mm F-16 "Battle Falcon" V2 PNP Remote Control Aircraft Model -](https://toylandeu.com/products/rc-fms-64mm-f-16-battle-falcon-v2-pnp-rc-plane-with-navigation-lights): Experience Thrilling Aerial Adventures with the FMS 64mm F-16 "Battle Falcon" V2 PNP Remote Control  - ToylandEU
-  Updated: 2026-12-15T18:54:25Z
+  Updated: 2026-12-24T21:59:07Z
   Vendor: ToylandEU
   Product Type: Remote Control Toys
   Availability: Available
@@ -665,14 +665,14 @@
     Image: https://cdn.shopify.com/s/files/1/0757/9693/9091/files/FMS-64mm-F-16-Battle-Falcon-V2-PNP-Remote-Control-Aircraft-Model-50123846386003.webp?v=1792150791
     Price: $641.11 USD
 - [Beginner's Guide RC Glider Model  Volantex 600mm Fixed Wing Aircraft](https://toylandeu.com/products/rc-volantex-600mm-rc-glider-unleash-your-flying-skills-with-our-beginner-friendly-aircraft): Experience the Thrill of Flight with the Volantex 600mm Fixed Wing Aircraft Embark on your aviation  - ToylandEU
-  Updated: 2026-12-15T18:54:26Z
+  Updated: 2026-12-24T21:59:09Z
   Vendor: ToylandEU
   Product Type: Remote Control Toys
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0757/9693/9091/files/Beginner-s-Guide-RC-Glider-Model-Volantex-600mm-Fixed-Wing-Aircraft-50123855266131.webp?v=1792150791
   Price: $322.23 USD
 - [RC Airplane Glider Toy for Boys - Brushless Motor, Remote Control](https://toylandeu.com/products/rc-high-flying-remote-control-glider-for-kids-brushless-motor-fun): Experience High-Flying Adventures with the RC Airplane Glider Toy for Boys Main Features: Brushless  - ToylandEU
-  Updated: 2026-12-15T18:54:26Z
+  Updated: 2026-12-24T21:59:06Z
   Vendor: ToylandEU
   Product Type: Remote Control Toys
   Availability: Available
@@ -686,14 +686,14 @@
     Image: https://cdn.shopify.com/s/files/1/0757/9693/9091/files/RC-Airplane-Glider-Toy-for-Boys-Brushless-Motor-Remote-Control-50123850121555.webp?v=1792150791
     Price: $268.63 USD
 - [Ultimate Volantex Ranger600 RC Plane - Ready-to-Fly Outdoor Aircraft](https://toylandeu.com/products/rc-experience-the-thrill-with-volantex-ranger600-rc-plane-ready-to-fly): Unleash Your Flying Skills with the Ultimate Volantex Ranger600 RC Plane! Ready-to-Fly Outdoor  - ToylandEU
-  Updated: 2026-12-15T18:54:26Z
+  Updated: 2026-12-24T21:59:06Z
   Vendor: ToylandEU
   Product Type: Remote Control Toys
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0757/9693/9091/files/Ultimate-Volantex-Ranger600-RC-Plane-Ready-to-Fly-Outdoor-Aircraft-50123855954259.webp?v=1792150806
   Price: $244.63 USD
 - [Sky Master F959s 3CH RC Airplane with Gyro - Ready-to-Fly Glider for](https://toylandeu.com/products/rc-beginner-friendly-sky-master-f959s-rc-airplane-with-gyro-stability): Experience the Skies with Sky Master F959s 3CH  Airplane Embark on your journey into the world of  - ToylandEU
-  Updated: 2026-12-15T18:54:27Z
+  Updated: 2026-12-24T21:59:08Z
   Vendor: ToylandEU
   Product Type: Remote Control Toys
   Availability: Available
@@ -715,7 +715,7 @@
     Image: https://cdn.shopify.com/s/files/1/0757/9693/9091/files/Sky-Master-F959s-3CH-RC-Airplane-with-Gyro-Ready-to-Fly-Glider-for-50123857035603.webp?v=1792150806
     Price: $189.68 USD
 - [Shapeshift Robot 3D Action Figure Assembly Game Toy - Kids'](https://toylandeu.com/products/shapeshift-robot-3d-buildable-action-figure-toy-for-family-fun): Experience Endless Fun with the Shapeshift Robot 3D Action Figure Assembly Game Toy Get ready to  - ToylandEU
-  Updated: 2026-12-15T18:54:27Z
+  Updated: 2026-12-24T21:59:08Z
   Vendor: ToylandEU
   Product Type: Action Figures
   Availability: Available
@@ -769,7 +769,7 @@
     Image: https://cdn.shopify.com/s/files/1/0757/9693/9091/files/Shapeshift-Robot-3D-Action-Figure-Assembly-Game-Toy-Kids-50123858903379.webp?v=1792150813
     Price: $29.27 USD
 - [Demon Slayer Anime Character Action Figures Set - PVC Figurines](https://toylandeu.com/products/pvc-action-figures-set-collectible-anime-characters-for-kids): Discover the World of Demon Slayer Anime Characters! Unleash the Excitement: Bring home the beloved  - ToylandEU
-  Updated: 2026-12-15T18:54:28Z
+  Updated: 2026-12-24T21:59:08Z
   Vendor: ToylandEU
   Product Type: Action Figures
   Availability: Available
@@ -827,7 +827,7 @@
     Image: https://cdn.shopify.com/s/files/1/0757/9693/9091/files/PVC-Action-Figures-Set-Collectible-Anime-Characters-for-Kids-ToylandEU-50123861164371.webp?v=1750920711
     Price: $33.82 USD
 - [Demon Slayer Anime  17cm Muzan Akaza Gyoumei Sabito Doll Action](https://toylandeu.com/products/17cm-action-figures-muzan-akaza-gyoumei-sabito-collection): Four 17 cm PVC action figures from Kimetsu no Yaiba (Muzan, Akaza, Gyoumei, Sabito); unisex, for display or play; suitable for ages 6+, eco-packaging.
-  Updated: 2026-12-15T18:54:28Z
+  Updated: 2026-12-24T21:59:09Z
   Vendor: ToylandEU
   Product Type: Action Figures
   Availability: Available
@@ -884,7 +884,7 @@
     Availability: Available
     Price: $30.69 USD
 - [Avengers Mini Figure Set | Spider-Man Launcher | Toylandeu™](https://toylandeu.com/products/avengers-mini-anime-action-figures-set-spider-man-launcher-heroes): Marvel Avengers mini figure set with a Spider-Man launcher, Iron Man and Captain America, plus Thor, for young superhero fans. See more at Toylandeu™.
-  Updated: 2026-12-15T18:54:29Z
+  Updated: 2026-12-24T21:59:08Z
   Vendor: ToylandEU
   Product Type: Action Figures
   Availability: Available
@@ -922,7 +922,7 @@
     Image: https://cdn.shopify.com/s/files/1/0757/9693/9091/files/Avengers-Mini-Figure-Set-Spider-Man-Launcher-Toylandeu-50123862409555.webp?v=1793553697
     Price: $33.82 USD
 - [Adaptable Shapeshift Robot Action Figure Toy  3D Print Model for Kids](https://toylandeu.com/products/versatile-3d-printed-adaptable-robot-action-figure-for-kids): Unleash Endless Adventures with the Adaptable Shapeshift Robot Action Figure Toy Transformative  - ToylandEU
-  Updated: 2026-12-15T18:54:29Z
+  Updated: 2026-12-24T21:59:08Z
   Vendor: ToylandEU
   Product Type: Action Figures
   Availability: Available
@@ -980,125 +980,87 @@
     Image: https://cdn.shopify.com/s/files/1/0757/9693/9091/files/Adaptable-Shapeshift-Robot-Action-Figure-Toy-3D-Print-Model-for-Kids-50123867554131.webp?v=1792150845
     Price: $29.65 USD
 - [Super Mario Bros PVC Action Figure Toys Set - 6pcs Luigi Yoshi Donkey](https://toylandeu.com/products/super-bros-6-piece-pvc-action-figure-set-luigi-yoshi-more): Experience the Adventure with the Super Mario Bros PVC Action Figure Toys Set Embark on a thrilling  - ToylandEU
-  Updated: 2026-12-15T18:54:30Z
+  Updated: 2026-12-24T21:59:05Z
   Vendor: ToylandEU
   Product Type: Action Figures
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0757/9693/9091/files/Super-Mario-Bros-PVC-Action-Figure-Toys-Set-6pcs-Luigi-Yoshi-Donkey-50123863327059.webp?v=1792150825
   Price: $43.90 USD
-- [Elite Special Forces Building Blocks Military Toy Set - ToylandEU](https://toylandeu.com/products/moc-ultimate-military-mission-building-blocks-set-with-action-figures): Unleash Your Inner Hero with the Elite Special Forces Building Blocks Military Toy Set! Immerse  - ToylandEU
-  Updated: 2026-12-15T18:54:30Z
-  Vendor: ToylandEU
-  Product Type: Interlocking Blocks
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0757/9693/9091/files/Elite-Special-Forces-Building-Blocks-Military-Toy-Set-ToylandEU-50123867717971.webp?v=1792150845
-  - [Yellow](https://toylandeu.com/products/moc-ultimate-military-mission-building-blocks-set-with-action-figures?variant=49041337385299)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0757/9693/9091/files/Elite-Special-Forces-Building-Blocks-Military-Toy-Set-ToylandEU-50123868078419.webp?v=1792150845
-    Price: $32.28 USD
-  - [Blue](https://toylandeu.com/products/moc-ultimate-military-mission-building-blocks-set-with-action-figures?variant=49041337450835)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0757/9693/9091/files/Elite-Special-Forces-Building-Blocks-Military-Toy-Set-ToylandEU-50123868111187.webp?v=1792150845
-    Price: $28.67 USD
-  - [GRAY](https://toylandeu.com/products/moc-ultimate-military-mission-building-blocks-set-with-action-figures?variant=49041337516371)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0757/9693/9091/files/Elite-Special-Forces-Building-Blocks-Military-Toy-Set-ToylandEU-50123868012883.webp?v=1792150845
-    Price: $28.75 USD
-  - [Red](https://toylandeu.com/products/moc-ultimate-military-mission-building-blocks-set-with-action-figures?variant=49041337549139)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0757/9693/9091/files/Elite-Special-Forces-Building-Blocks-Military-Toy-Set-ToylandEU-50123867947347.webp?v=1792150845
-    Price: $28.73 USD
-  - [green](https://toylandeu.com/products/moc-ultimate-military-mission-building-blocks-set-with-action-figures?variant=49041337614675)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0757/9693/9091/files/Elite-Special-Forces-Building-Blocks-Military-Toy-Set-ToylandEU-50123867881811.webp?v=1792150845
-    Price: $28.45 USD
-  - [wood](https://toylandeu.com/products/moc-ultimate-military-mission-building-blocks-set-with-action-figures?variant=49041337680211)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0757/9693/9091/files/Elite-Special-Forces-Building-Blocks-Military-Toy-Set-ToylandEU-50123867816275.webp?v=1792150845
-    Price: $28.73 USD
-  - [black](https://toylandeu.com/products/moc-ultimate-military-mission-building-blocks-set-with-action-figures?variant=49041337712979)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0757/9693/9091/files/Elite-Special-Forces-Building-Blocks-Military-Toy-Set-ToylandEU-50123867783507.webp?v=1792150845
-    Price: $32.28 USD
-  - [WHITE](https://toylandeu.com/products/moc-ultimate-military-mission-building-blocks-set-with-action-figures?variant=49041337778515)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0757/9693/9091/files/Elite-Special-Forces-Building-Blocks-Military-Toy-Set-ToylandEU-50123867717971.webp?v=1792150845
-    Price: $32.28 USD
-[List Continued](https://toylandeu.com/a/llms-agent/llms.txt?shop=5b3581-2.myshopify.com&type=PRODUCTS&cursor=eyJsYXN0X2lkIjo5MzMzMDY4MzAwNjI3LCJsYXN0X3ZhbHVlIjoiOTMzMzA2ODMwMDYyNyJ9)
+[List Continued](https://toylandeu.com/a/llms-agent/llms.txt?shop=5b3581-2.myshopify.com&type=PRODUCTS&cursor=eyJsYXN0X2lkIjo5MzMzMDY4MjM1MDkxLCJsYXN0X3ZhbHVlIjoiOTMzMzA2ODIzNTA5MSJ9)
 
 ## Collections
 
 - [Water Toys | Water , Slides & Bubble Makers](https://toylandeu.com/collections/summer-water-toys): Water , slip n slides, bubble machines & more. Everything for backyard splash days. Free shipping!
-  Updated: 2026-12-19T09:49:27Z
+  Updated: 2026-12-28T00:26:11Z
   Total Products: 605
 - [Toy Cars & Trucks](https://toylandeu.com/collections/cars-trucks): Race cars, monster trucks & everyday rides built for real play. Durable, fun & ready for adventure.
-  Updated: 2026-12-19T16:03:42Z
-  Total Products: 797
+  Updated: 2026-12-27T04:07:56Z
+  Total Products: 788
 - [Dolls](https://toylandeu.com/collections/dolls): Realistic and classic dolls in every skin tone, size & style. Play that reflects every child. Shop now!
-  Updated: 2026-12-19T22:42:34Z
-  Total Products: 1502
+  Updated: 2026-12-27T12:10:24Z
+  Total Products: 1503
 - [Educational Toys](https://toylandeu.com/collections/educational): Montessori sets, sensory boards & skill-building toys. Learning made fun for toddlers & kids. Shop now!
-  Updated: 2026-12-19T10:25:45Z
+  Updated: 2026-12-27T11:02:20Z
   Total Products: 238
 - [Best  Products](https://toylandeu.com/collections/best--products): Discover our Best  Products collection, featuring the hottest items that everyone is raving about!  Toyland EU - Free Shipping Worldwide.
-  Updated: 2026-12-19T22:42:34Z
-  Total Products: 61905
+  Updated: 2026-12-28T00:26:11Z
+  Total Products: 61806
 - [Newest Products](https://toylandeu.com/collections/newest-products): Newest Products Discover our Newest Products, where excitement meets innovation! This exclusive collection features the latest toys and more.
-  Updated: 2026-12-19T22:42:34Z
-  Total Products: 61912
+  Updated: 2026-12-28T00:26:11Z
+  Total Products: 61813
 - [Wooden Toys](https://toylandeu.com/collections/wooden-toys): Sustainable wooden toys, blocks & puzzles built for imaginative, screen-free play. Shop now!
-  Updated: 2026-12-19T10:33:59Z
-  Total Products: 787
+  Updated: 2026-12-26T09:45:09Z
+  Total Products: 788
 - [Toy Planes](https://toylandeu.com/collections/planes): RC planes, gliders & classic model aircraft for young pilots. Shop the skies today!
-  Updated: 2026-12-19T10:57:36Z
+  Updated: 2026-12-26T09:31:52Z
   Total Products: 246
 - [Kids Play Kitchen Toys](https://toylandeu.com/collections/kitchen): Play kitchens, pretend food & cooking sets for imaginative role play. Shop now!
-  Updated: 2026-12-19T17:36:32Z
+  Updated: 2026-12-26T09:45:09Z
   Total Products: 119
 - [Bath Toys](https://toylandeu.com/collections/bath-toys): Fun, safe bath toys that turn bathtime into playtime. Shop now!
-  Updated: 2026-12-17T01:18:13Z
+  Updated: 2026-12-21T05:17:56Z
   Total Products: 91
 - [Construction Toys | Building Sets & RC Construction Vehicles](https://toylandeu.com/collections/construction): Shop construction toys — hands-on building sets and RC construction vehicles like excavators & cranes. Educational, engaging play. Shop now!
-  Updated: 2026-12-19T10:17:41Z
-  Total Products: 342
+  Updated: 2026-12-25T09:33:44Z
+  Total Products: 340
 - [Farm Toys](https://toylandeu.com/collections/farming): Tractors, farm animals & barnyard playsets for hours of farm-life fun. Shop now!
-  Updated: 2026-12-19T10:25:45Z
-  Total Products: 153
+  Updated: 2026-12-27T04:07:51Z
+  Total Products: 152
 - [Toddler & Preschool Toys | Early Learning & Development](https://toylandeu.com/collections/toddler-toys): Shop toddler and preschool toys — safe, non-toxic toys that build early learning skills through hands-on, sensory play. Shop now!
-  Updated: 2026-12-19T10:25:45Z
+  Updated: 2026-12-27T11:02:20Z
   Total Products: 238
 - [Teddy Bears](https://toylandeu.com/collections/teddy-bears): Classic teddy bears in every size, ready for a lifetime of hugs. Shop now!
-  Updated: 2026-12-19T09:42:16Z
+  Updated: 2026-12-22T12:14:06Z
   Total Products: 123
 - [Plush Toys](https://toylandeu.com/collections/plush-toys): Soft, huggable plushies and stuffed animals for kids of all ages. Shop now!
-  Updated: 2026-12-19T12:14:46Z
-  Total Products: 1937
+  Updated: 2026-12-27T12:10:25Z
+  Total Products: 1933
 - [Kids Musical Instruments](https://toylandeu.com/collections/musical-instruments): Guitars, keyboards, drums & xylophones for little musicians. Shop now!
-  Updated: 2026-12-19T10:14:27Z
+  Updated: 2026-12-21T06:39:09Z
   Total Products: 175
 - [Puzzles](https://toylandeu.com/collections/puzzles): Jigsaw, 3D & wooden puzzles for all ages. Screen-free fun, shop now!
-  Updated: 2026-12-19T10:33:59Z
+  Updated: 2026-12-26T12:09:04Z
   Total Products: 790
 - [Board Games & Card Games](https://toylandeu.com/collections/games): Board games, card games & party games for the whole family. Shop now!
-  Updated: 2026-12-19T12:14:46Z
+  Updated: 2026-12-27T06:01:38Z
   Total Products: 995
 - [STEM Toys](https://toylandeu.com/collections/experiments-science): Science kits, coding robots & engineering sets that make learning fun. Shop now!
-  Updated: 2026-12-19T11:03:17Z
+  Updated: 2026-12-27T11:02:20Z
   Total Products: 700
 - [Art & Writing Supplies](https://toylandeu.com/collections/writing-tools): Markers, sketchbooks & craft kits for young creators. Shop now!
-  Updated: 2026-12-19T10:58:36Z
+  Updated: 2026-12-26T09:49:49Z
   Total Products: 816
 - [Craft Kits](https://toylandeu.com/collections/crafts): DIY craft kits, jewellery making & clay sets for creative hands-on fun. Shop now!
-  Updated: 2026-12-15T18:54:20Z
+  Updated: 2026-12-23T16:16:57Z
   Total Products: 12
 - [Baby Toys](https://toylandeu.com/collections/baby-toys): Safe sensory toys, rattles & teethers for newborns and infants. Shop now!
-  Updated: 2026-12-19T20:34:06Z
-  Total Products: 3150
+  Updated: 2026-12-27T06:01:20Z
+  Total Products: 3146
 - [Kids Wall Decor](https://toylandeu.com/collections/wall-design): Wall stickers, decals & posters for nurseries and playrooms. Shop now!
-  Updated: 2026-12-19T09:42:05Z
+  Updated: 2026-12-21T09:17:49Z
   Total Products: 60
 - [Sports Training Gear](https://toylandeu.com/collections/sports-training): Agility ladders, cones & fitness gear to train smarter and play harder. Shop now!
-  Updated: 2026-12-18T20:28:31Z
+  Updated: 2026-12-25T09:08:31Z
   Total Products: 398
 - [NEW](https://toylandeu.com/collections/new): Shop the latest new toys, games & collectibles at Toyland EU. Fresh arrivals updated regularly across all categories. See what's new!
   Updated: 2026-12-15T18:54:20Z
@@ -1107,101 +1069,101 @@
   Updated: 2026-12-15T18:54:21Z
   Total Products: 5
 - [Stickers](https://toylandeu.com/collections/stickers): Sticker books, reward stickers & holographic sets for kids. Shop now!
-  Updated: 2026-12-19T09:42:05Z
+  Updated: 2026-12-23T16:01:04Z
   Total Products: 100
 - [Kids Boots](https://toylandeu.com/collections/boots): Wellies, snow boots & waterproof styles built for every kind of weather. Shop now!
-  Updated: 2026-12-15T18:54:21Z
+  Updated: 2026-12-21T12:05:47Z
   Total Products: 351
 - [Kids Sandals](https://toylandeu.com/collections/sandals): Lightweight velcro sandals & flip flops for warm-weather fun. Shop now!
-  Updated: 2026-12-19T05:27:34Z
+  Updated: 2026-12-21T06:09:41Z
   Total Products: 81
 - [Kids Footwear](https://toylandeu.com/collections/all-footwear): Trainers, school shoes, boots & sandals for every season. Shop now!
-  Updated: 2026-12-19T05:27:34Z
+  Updated: 2026-12-26T09:31:41Z
   Total Products: 427
 - [Kids Art Supplies](https://toylandeu.com/collections/art): Paint sets, drawing kits & colouring supplies for young artists. Shop now!
-  Updated: 2026-12-19T10:58:35Z
+  Updated: 2026-12-23T16:00:41Z
   Total Products: 139
 - [RC Toys](https://toylandeu.com/collections/rc-toys-remote-control-toys-hand-controlled): RC cars, drones & trucks for thrilling remote control fun. Shop now!
-  Updated: 2026-12-19T10:59:27Z
+  Updated: 2026-12-26T09:31:52Z
   Total Products: 1160
 - [Toy Trains](https://toylandeu.com/collections/trains): Wooden and electric train sets for toddlers, kids & collectors. Shop now!
-  Updated: 2026-12-19T11:04:30Z
+  Updated: 2026-12-25T09:42:18Z
   Total Products: 217
 - [Robot Toys](https://toylandeu.com/collections/robots): Programmable and coding robots that teach tech through play. Shop now!
-  Updated: 2026-12-19T22:42:34Z
+  Updated: 2026-12-25T09:43:57Z
   Total Products: 584
 - [Kids Coats & Jackets](https://toylandeu.com/collections/coats-jackets): Winter coats, rain jackets & fleeces built to keep kids warm and dry. Shop now!
-  Updated: 2026-12-19T10:13:50Z
+  Updated: 2026-12-24T06:53:39Z
   Total Products: 131
 - [Buy 1 Get 1 Free Toyland EU Toy Gift Cards](https://toylandeu.com/collections/gift-card-black-friday-best-black-friday-toy-): Looking for the best Black Friday toy deals? Don't miss out on our gift certificate offer! Buy 1 Get 1 Free on all Toyland Toy Gift Cards.
   Updated: 2026-12-15T18:54:22Z
   Total Products: 1
 - [Kites](https://toylandeu.com/collections/kites): Stunt kites, delta kites & novelty flyers for park & beach days. Shop now!
-  Updated: 2026-12-18T07:26:07Z
+  Updated: 2026-12-21T05:37:54Z
   Total Products: 179
 - [Puppets](https://toylandeu.com/collections/puppets): Hand puppets, finger puppets & marionettes for creative storytelling. Shop now!
-  Updated: 2026-12-19T10:04:53Z
+  Updated: 2026-12-23T09:48:56Z
   Total Products: 95
 - [Kids Backpacks](https://toylandeu.com/collections/backpacks-rucksacks): Durable backpacks & character bags for school and everyday adventures. Shop now!
-  Updated: 2026-12-19T10:04:44Z
-  Total Products: 473
+  Updated: 2026-12-27T09:59:30Z
+  Total Products: 471
 - [Action Figures](https://toylandeu.com/collections/converter-figures-robot-toys-for-kids): Superhero, anime & movie action figures for kids and collectors alike. Shop now!
-  Updated: 2026-12-19T16:56:21Z
-  Total Products: 2841
+  Updated: 2026-12-27T12:10:25Z
+  Total Products: 2843
 - [Costumes & Cosplay | Halloween, KPop Demon Hunters & More](https://toylandeu.com/collections/creative-halloween-costumes): Shop costumes for every occasion — Halloween, cosplay & KPop Demon Hunters costumes (Rumi, Zoey, Mira) for kids and fans. Shop now!
-  Updated: 2026-12-19T12:14:46Z
-  Total Products: 2182
+  Updated: 2026-12-27T12:10:24Z
+  Total Products: 2185
 - [Personalized Sports Gear](https://toylandeu.com/collections/personalized-kids-sports-gear): Custom name & number jerseys for kids and adults. The perfect sports gift. Shop now!
-  Updated: 2026-12-19T10:04:32Z
+  Updated: 2026-12-21T04:56:26Z
   Total Products: 172
 - [TT Shop](https://toylandeu.com/collections/usa-tiktok-shipping): Shop trending toys, plush, and collectibles from ToylandEU™'s TT Shop collection, curated for fast USA shipping.
-  Updated: 2026-12-19T07:58:35Z
+  Updated: 2026-12-24T02:31:49Z
   Total Products: 1051
 - [Cross Stitch Kits](https://toylandeu.com/collections/cross-stitch): Cross stitch kits & embroidery sets for beginners and pros alike. Shop now!
-  Updated: 2026-12-19T06:18:18Z
+  Updated: 2026-12-26T10:18:51Z
   Total Products: 97
 - [Punch Needle & Needlepoint](https://toylandeu.com/collections/punch-needle-needlepoint): Relaxing punch needle & needlepoint kits for teens and adults. Shop now!
-  Updated: 2026-12-15T18:54:24Z
+  Updated: 2026-12-21T02:50:05Z
   Total Products: 34
 - [Kids Smart Watches](https://toylandeu.com/collections/kids-smart-watches): GPS tracking, fitness & camera watches built safe for kids. Shop now!
   Updated: 2026-12-15T18:54:24Z
   Total Products: 4
 - [Building Block Sets | Compatible Bricks & MOC Kits](https://toylandeu.com/collections/moc-blocks-bricks): Shop building block sets and compatible brick kits — MOC builds, Technic-style sets & more. A great alternative for builders of all ages. Shop now!
-  Updated: 2026-12-19T11:17:07Z
-  Total Products: 890
+  Updated: 2026-12-27T11:02:20Z
+  Total Products: 889
 - [title parking descrip](https://toylandeu.com/collections/title-parking-descrip)
   Updated: 2026-12-15T18:54:24Z
   Total Products: 0
 - [Inflatables](https://toylandeu.com/collections/inflatables-summer-toys): Pool floats, bouncy castles & water slides for backyard summer fun. Shop now!
-  Updated: 2026-12-19T10:19:22Z
+  Updated: 2026-12-28T00:26:11Z
   Total Products: 858
 - [USA Tariff-Free Toys](https://toylandeu.com/collections/usa-domestic-shipping): Toys shipped to the USA with no import duties or hidden fees. Shop now!
-  Updated: 2026-12-19T22:42:34Z
+  Updated: 2026-12-27T12:10:25Z
   Total Products: 24583
 - [Phonics & Math Toys](https://toylandeu.com/collections/language-math): Alphabet puzzles, math games & phonics toys for early learners. Shop now!
-  Updated: 2026-12-19T10:33:59Z
+  Updated: 2026-12-24T18:45:10Z
   Total Products: 687
 - [Montessori Toys](https://toylandeu.com/collections/montessori): Wooden, sensory & practical-life toys for child-led learning. Shop now!
-  Updated: 2026-12-19T10:25:45Z
+  Updated: 2026-12-27T11:02:20Z
   Total Products: 238
 - [Labubu Gear](https://toylandeu.com/collections/labubu-style-clothes-accessories): Labubu figures, plush toys & blind boxes for collectors and fans. Shop now!
-  Updated: 2026-12-15T18:54:25Z
+  Updated: 2026-12-21T12:14:37Z
   Total Products: 175
 - [Officially Licensed Team Fan Gear | NFL, NBA, MLB, NHL, MLS & NCAA](https://toylandeu.com/collections/nfl-nba-mlb-nhl-mls-ncaa): Shop officially licensed NFL, NBA, MLB, NHL, MLS & NCAA team fan gear — license plate frames, mugs, flags, apparel & more. Free worldwide shipping. Shop now!
-  Updated: 2026-12-19T12:14:46Z
+  Updated: 2026-12-22T12:14:06Z
   Total Products: 20041
 - [APPPlaza - Best Sellers](https://toylandeu.com/collections/appplaza-best-sellers): Browse ToylandEU™'s best- toys, collectibles, and children's products across every category - customer favorites loved worldwide.
-  Updated: 2026-12-19T22:42:34Z
-  Total Products: 61919
+  Updated: 2026-12-28T00:26:11Z
+  Total Products: 61820
 - [Winter Gear](https://toylandeu.com/collections/winter): Thermal hats, gloves & scarves to keep kids warm all winter. Shop now!
-  Updated: 2026-12-19T05:27:34Z
+  Updated: 2026-12-24T06:53:39Z
   Total Products: 356
 - [Reborn Baby Dolls | Lifelike Realistic Newborn Dolls](https://toylandeu.com/collections/reborn-dolls): Shop lifelike reborn baby dolls — realistic newborn dolls in silicone & cloth-body styles. Handcrafted detail, perfect for collectors & gifts. Shop now!
-  Updated: 2026-12-19T20:34:06Z
+  Updated: 2026-12-26T10:37:27Z
   Total Products: 309
 - [Die-Cast Toy Vehicles | Cars, Trucks & Collectible Models](https://toylandeu.com/collections/die-cast-toys): Shop die-cast toy vehicles — cars, trucks & collectible models for kids and collectors. Unique gifts built to last. Shop now!
-  Updated: 2026-12-19T16:03:42Z
-  Total Products: 3071
+  Updated: 2026-12-27T12:10:24Z
+  Total Products: 3022
 - [new descrip](https://toylandeu.com/collections/new-descrip)
   Updated: 2026-12-15T18:54:26Z
   Total Products: 62
@@ -1209,37 +1171,37 @@
   Updated: 2026-12-15T18:54:26Z
   Total Products: 403
 - [Funko Pop Figures](https://toylandeu.com/collections/funko): Funko Pop vinyl figures from movies, TV, gaming & anime. Shop now!
-  Updated: 2026-12-19T12:14:46Z
-  Total Products: 1482
+  Updated: 2026-12-27T12:10:24Z
+  Total Products: 1480
 - [bulk edit 1](https://toylandeu.com/collections/bulk-edit-1): dsfadsaf
-  Updated: 2026-12-19T10:04:23Z
+  Updated: 2026-12-26T12:09:04Z
   Total Products: 76
 - [Minifigures](https://toylandeu.com/collections/minifigs-1): Rare & popular minifigs for builders, kids and collectors. Shop now!
-  Updated: 2026-12-18T19:00:14Z
-  Total Products: 4021
+  Updated: 2026-12-27T12:10:25Z
+  Total Products: 4017
 - [DIY Kits](https://toylandeu.com/collections/kits): Weaving, painting & sand art kits for fun, creative play. Shop now!
-  Updated: 2026-12-15T18:54:27Z
+  Updated: 2026-12-21T02:49:41Z
   Total Products: 27
 - [Custom Bobbleheads](https://toylandeu.com/collections/custom-bobble-heads): Personalised bobblehead figures for birthdays, weddings & unique gifts. Shop now!
-  Updated: 2026-12-15T18:54:27Z
+  Updated: 2026-12-21T02:44:45Z
   Total Products: 5
 - [collective](https://toylandeu.com/collections/collective)
-  Updated: 2026-12-19T18:29:10Z
-  Total Products: 21132
+  Updated: 2026-12-27T16:07:51Z
+  Total Products: 21028
 - [Calming & Sensory Toys | Fidget Spinners & Sensory Tools](https://toylandeu.com/collections/calming-sensory-toys-fidget-spinners-stress-relief): Shop calming and sensory toys including fidget spinners, sensory boards, and ADHD-friendly fidget toys. Support focus and comfort. Shop now!
-  Updated: 2026-12-19T18:29:10Z
-  Total Products: 450
+  Updated: 2026-12-27T13:23:17Z
+  Total Products: 448
 - [Best Sellers](https://toylandeu.com/collections/best-sellers): Our top 25 most-loved toys, updated daily. See what's trending now. Shop now!
-  Updated: 2026-12-20T01:01:09Z
-  Total Products: 24
+  Updated: 2026-12-28T01:01:02Z
+  Total Products: 25
 - [Kids Shoes](https://toylandeu.com/collections/shoes): Sneakers, school shoes & sandals for boys, girls and toddlers. Shop now!
-  Updated: 2026-12-19T11:17:06Z
+  Updated: 2026-12-26T09:31:41Z
   Total Products: 186
 - [Coloring & Activity Books](https://toylandeu.com/collections/coloring-activity-books): A collection of coloring books, color-by-number books, and drawing/activity books for kids, teens, and adults looking for a relaxing, screen-free creative outlet.
-  Updated: 2026-12-15T18:54:28Z
+  Updated: 2026-12-23T17:15:35Z
   Total Products: 43
 - [Toy Blasters, Archery & Gel  | Foam Darts, Airsoft & Bows](https://toylandeu.com/collections/toy-blasters-gel--foam-darts-airsoft-slingshots): Foam dart blasters, gel ball blasters, airsoft pistols and rifles, and slingshots for outdoor target practice and backyard battle games.
-  Updated: 2026-12-19T11:02:13Z
+  Updated: 2026-12-27T06:49:56Z
   Total Products: 656
 
 ## Blogs
@@ -2635,6 +2597,38 @@
     Updated: 2026-12-19T02:30:46Z
     Author: T. Holland 
     Tags: en, hanukkah gifts for kids
+  - [Kid-Friendly Cosplay Makeup: What's Safe and How to Use It](https://toylandeu.com/blogs/articles/kid-friendly-cosplay-makeup): How to choose kid-friendly cosplay makeup: what to check on the label, how to patch test, easy looks by age, and how to remove it without irritation.
+    Updated: 2026-12-20T02:00:28Z
+    Author: T. Holland 
+    Tags: en, kid friendly cosplay makeup
+  - [Paper Circuits for Kids: Easy Light-Up Projects to Start With](https://toylandeu.com/blogs/articles/paper-circuits-for-kids): How to make a paper circuit with kids: the materials, a step-by-step LED card, fixes for a light that won't turn on, and battery safety for ages 8 and up.
+    Updated: 2026-12-21T01:01:19Z
+    Author: T. Holland 
+    Tags: en, paper circuits for kids
+  - [RC Car Calibration: How to Set Up Your ESC and Transmitter](https://toylandeu.com/blogs/articles/rc-car-calibration): RC car calibration made simple: the ESC set-button routine for neutral, full throttle and brake, safety checks first, and fixes when the car still creeps.
+    Updated: 2026-12-22T01:30:41Z
+    Author: T. Holland 
+    Tags: en, rc car calibration
+  - [Returning International Orders: A US Buyer's Guide](https://toylandeu.com/blogs/articles/returning-international-orders): How to return an international order from the US: what to check before you buy, who pays shipping and duties, customs forms, tracking, and getting your refund.
+    Updated: 2026-12-23T01:01:02Z
+    Author: T. Holland 
+    Tags: en, returning international orders
+  - [Is It Safe to Buy Toys Online? A Parent's Checklist](https://toylandeu.com/blogs/articles/is-it-safe-to-buy-toys-online): Buying toys online can be safe when you know who sells it, what the label says and whether it's been recalled. Here's the checklist U.S. parents can use.
+    Updated: 2026-12-24T04:00:17Z
+    Author: T. Holland 
+    Tags: en, is it safe to buy toys online
+  - [RC Boat Safety: A Parent's Guide to Water, Batteries and Retrieval](https://toylandeu.com/blogs/articles/rc-boat-safety): RC boat safety for families: where to run, who watches the water, how to charge and store batteries, and how to get a stalled boat back without anyone swimming.
+    Updated: 2026-12-25T01:01:10Z
+    Author: T. Holland 
+    Tags: en, rc boat safety
+  - [Travel With Dolls: How to Pack, Carry and Fly With Them](https://toylandeu.com/blogs/articles/travel-with-dolls): Travel with dolls without lost shoes or cracked faces: what TSA allows, how to choose a doll carrier, and how to pack outfits and collectibles safely.
+    Updated: 2026-12-26T03:30:22Z
+    Author: T. Holland 
+    Tags: en, travel with dolls
+  - [Toy Import Duties in the USA: What You'll Actually Pay](https://toylandeu.com/blogs/articles/toy-import-duties-usa): Most China-made toys owe 12.5% US import duty. See rates by country, extra fees, the gift rule and worked examples before you order your next toy.
+    Updated: 2026-12-27T03:30:12Z
+    Author: T. Holland 
+    Tags: en, toy import duties usa
 
 ## Store Pages
 
