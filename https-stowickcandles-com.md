@@ -8,26 +8,26 @@
 - Timezone: America/Los_Angeles
 - Created At: 2023-11-28T06:29:44Z
 - Contact Email: stowickcandles@gmail.com
-- Updated At: 2026-12-20T00:21:10.054Z
+- Updated At: 2026-12-28T00:23:56.239Z
 
 ## Products
 
 - [Handcrafted Alpenglow Citrus Tumbler Candle](https://stowickcandles.com/products/alpenglow-candle): Alpenglow Citrus Tumbler Candle hand poured in Portland. Our best  winter citrus candle made from soy and coconut wax.
-  Updated: 2026-12-16T16:49:30Z
+  Updated: 2026-12-23T22:38:34Z
   Vendor: Stowick
   Product Type: Soy wax candle
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0576/4064/8782/files/alpenglow_tumbler_candle.jpg?v=1764832968
   Price: $30.00 USD
 - [City of Roses Scented Candle | Rose Garden Home Fragrance](https://stowickcandles.com/products/city-of-roses-candle): City of roses tumbler candle made with pure soy and coconut wax hand poured in Oregon. Home fragrance made with notes of freshly cut roses, petrichor and ozone.
-  Updated: 2026-12-16T16:49:30Z
+  Updated: 2026-12-23T22:38:30Z
   Vendor: Stowick
   Product Type: Soy wax candle
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0576/4064/8782/files/city-of-roses-candle.png?v=1764826607
   Price: $30.00 USD
 - [Handcrafted Dulce De Leche Tumbler Candle](https://stowickcandles.com/products/dulce-de-leche-tumbler-candle): Indulge your senses in our Dulce De Leche Tumbler Candle made from pure soy and coconut wax. Hand poured in Portland, Oregon
-  Updated: 2026-12-16T16:49:31Z
+  Updated: 2026-12-23T22:38:36Z
   Vendor: Stowick
   Product Type: Soy wax candle
   Availability: Available
@@ -47,29 +47,22 @@
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0576/4064/8782/files/roasted_chestnut_main.jpg?v=1764914712
   Price: $30.00 USD
-- [Butterscotch and Sandalwood Tumbler Candle Made in Oregon](https://stowickcandles.com/products/butterscotch-sandalwood): The perfect combination, this butterscotch and sandalwood tumbler candle is made from pure soy and coconut wax
-  Updated: 2026-12-16T16:49:32Z
-  Vendor: Stowick
-  Product Type: Soy wax candle
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0576/4064/8782/files/butterscotch_and_sandalwood_tumbler_candle_stowick.png?v=1762468336
-  Price: $30.00 USD
 - [Frasier Fir Soy Wax Candle](https://stowickcandles.com/products/frasier-fir): A soft blend of your favorite Christmas fragrance. This candle is made with pure soy and coconut wax for a cleaner burn.
-  Updated: 2026-12-16T16:49:32Z
+  Updated: 2026-12-23T22:38:39Z
   Vendor: Stowick
   Product Type: Soy wax candle
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0576/4064/8782/files/Fraser_fir_tumbler_candle_main.jpg?v=1762994348
   Price: $30.00 USD
 - [Refreshing Grapefruit Tumbler Candle Eco Friendly](https://stowickcandles.com/products/grapefruit): Surround your senses in this refreshing grapefruit tumbler candle made from pure soy and coconut wax for a cleaner burn
-  Updated: 2026-12-16T16:49:33Z
+  Updated: 2026-12-23T22:38:32Z
   Vendor: Stowick
   Product Type: Soy wax candle
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0576/4064/8782/files/grapefruit-candle.jpg?v=1762942171
   Price: $30.00 USD
 - [Cinnamon Woods Soy Coconut Wax Candle](https://stowickcandles.com/products/cinnamon-woods): This Cinnamon Woods Tumbler Candle is a creamy and woody blend of cinnamon bark and wood, perfect for the outdoor enthusiast and gourmand fragrance lover.
-  Updated: 2026-12-16T16:49:33Z
+  Updated: 2026-12-23T22:38:38Z
   Vendor: Stowick
   Product Type: Soy wax candle
   Availability: Available
@@ -83,14 +76,14 @@
   Image: https://cdn.shopify.com/s/files/1/0576/4064/8782/files/pecan_praline_tumbler_candle.jpg?v=1764043360
   Price: $30.00 USD
 - [Lemon Zest Soy Coconut Wax Tumbler Candle](https://stowickcandles.com/products/lemon-zest-tumbler-candle): Refreshing Lemon Zest Tumbler Candle made with pure soy and coconut wax. Bright citrus fragrance for an energizing atmosphere. Handcrafted in Oregon by Stowick Candles
-  Updated: 2026-12-16T16:49:34Z
+  Updated: 2026-12-23T22:38:42Z
   Vendor: Stowick
   Product Type: Soy wax candle
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0576/4064/8782/files/lemon_zest_tumbler_candle_main_2.jpg?v=1769118141
   Price: $30.00 USD
 - [Farmers Market Soy Coconut Wax Candle](https://stowickcandles.com/products/farmers-market-tumbler-candle): Farmers Market Tumbler Candle captures fresh-picked veggies and blooming herbs in pure soy and coconut wax. A vibrant, garden-fresh fragrance handcrafted in Oregon by Stowick Candles
-  Updated: 2026-12-16T16:49:34Z
+  Updated: 2026-12-23T22:38:34Z
   Vendor: Stowick
   Product Type: Soy wax candle
   Availability: Available
@@ -118,18 +111,11 @@
   Image: https://cdn.shopify.com/s/files/1/0576/4064/8782/files/butterscotch_sandalwood_mini_candle_main.png?v=1767911280
   Price: $10.00 USD
 - [Bergamot And White Tea Soy Tumbler Candle](https://stowickcandles.com/products/bergamot-and-white-tea-tumbler-candle): A refreshing blend of bergamot and white tea. This bergamot and white tea tumbler candle is handmade with pure soy and coconut wax
-  Updated: 2026-12-16T16:49:36Z
+  Updated: 2026-12-23T22:38:37Z
   Vendor: Stowick
   Product Type: Soy wax candle
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0576/4064/8782/files/bergamot_and_white_tea_tumbler_candle_1.jpg?v=1762754165
-  Price: $30.00 USD
-- [Sweet Huckle Soy Coconut Wax Candle](https://stowickcandles.com/products/sweet-huckleberry-tumbler-candle): Sweet Huckleberry Tumbler Candle captures wild Pacific Northwest berries in pure soy and coconut wax. A fruity, nostalgic fragrance handcrafted in Oregon by Stowick Candles
-  Updated: 2026-12-16T16:49:36Z
-  Vendor: Stowick
-  Product Type: Soy wax candle
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0576/4064/8782/files/sweet_Huckelberry_tumbler_candle_main.jpg?v=1762942046
   Price: $30.00 USD
 - [Oregon Trail Mini Candle | Scented With Soy & Coconut Wax | Stowick](https://stowickcandles.com/products/the-oregon-trail-mini-candle): The Oregon Trail Mini Candle evokes adventure with earthy woods, tobacco, leather and bourbon. Pure soy and coconut wax in a travel-ready size. Handcrafted in Oregon by Stowick Candles
   Updated: 2026-12-16T16:49:37Z
@@ -174,7 +160,7 @@
   Image: https://cdn.shopify.com/s/files/1/0576/4064/8782/files/pumpkin_cold_foam_tumbler_candle_main.jpg?v=1762758032
   Price: $30.00 USD
 - [Hand Poured Fall And Santal Tumbler Candle](https://stowickcandles.com/products/fall-and-santal-tumbler-candle): Our Fall and Santal tumbler candle is the perfect blend of a crisp fall day with a cozy cabin feel. Made with pure soy and coconut wax.
-  Updated: 2026-12-16T16:49:39Z
+  Updated: 2026-12-23T22:38:36Z
   Vendor: Stowick
   Product Type: Soy wax candle
   Availability: Available
@@ -223,14 +209,14 @@
   Image: https://cdn.shopify.com/s/files/1/0576/4064/8782/files/French_vanilla_mini_candle.jpg?v=1762655036
   Price: $10.00 USD
 - [Lump of Coal Tumbler Candle | Funny Christmas gift | White Elephant](https://stowickcandles.com/products/lump-of-coal-tumbler-candle): Our Lump of Coal Tumbler candle smells just like a campfire with notes of firewood, oud, and smoke. The perfect Christmas gift for your friends or coworkers!
-  Updated: 2026-12-16T23:29:45Z
+  Updated: 2026-12-23T22:38:39Z
   Vendor: Stowick
   Product Type: Soy wax candle
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0576/4064/8782/files/lump_of_coal_tumbler_candle_5.png?v=1765145853
   Price: $30.00 USD
 - [Lumber Scented Pure Soy Wax Candle | Hardware Store Fragrance](https://stowickcandles.com/products/hardware-store-tumbler-candle): Hand poured Hardware Store lumber scented tumbler candle made in small batches with pure soy wax.
-  Updated: 2026-12-16T17:07:17Z
+  Updated: 2026-12-23T22:38:40Z
   Vendor: Stowick
   Product Type: Soy wax candle
   Availability: Available
@@ -342,14 +328,14 @@
   Image: https://cdn.shopify.com/s/files/1/0576/4064/8782/files/Pecan_praline_wax_melts_main.jpg?v=1767828627
   Price: $5.00 USD
 - [French Vanilla Soy Candle | Warm Gourmand Home Fragrance](https://stowickcandles.com/products/french-vanilla-tumbler-candle): Hand poured French vanilla tumbler candle 9oz | Made with pure soy and coconut wax in small batches in the Pacific Northwest
-  Updated: 2026-12-16T16:49:48Z
+  Updated: 2026-12-23T22:38:41Z
   Vendor: Stowick
   Product Type: Soy wax candle
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0576/4064/8782/files/french_vanilla_tumbler_candle_6.jpg?v=1767843396
   Price: $30.00 USD
 - [Cinnamon Vanilla Soy Candle | Spiced Gourmand Jar Tumbler](https://stowickcandles.com/products/cinnamon-vanilla-tumbler-candle): Cinnamon Vanilla Tumbler Candle: 9oz modern classic fragrance with notes of cassia cinnamon, vanilla bean & sugar. Pure soy and coconut wax. Warm and timeless.
-  Updated: 2026-12-16T16:49:48Z
+  Updated: 2026-12-23T22:38:41Z
   Vendor: Stowick
   Product Type: Soy wax candle
   Availability: Available
@@ -370,36 +356,29 @@
   Image: https://cdn.shopify.com/s/files/1/0576/4064/8782/files/gooey_almond_butter_cake_wax_melts_main.png?v=1768084939
   Price: $5.00 USD
 - [Houseplant inspired gifts - Stowick scented coconut soy wax candle](https://stowickcandles.com/products/houseplant-tumbler-candle): Shop our Houseplant Candle — a natural soy & coconut wax candle with notes of succulent, fresh vine, bamboo & petrichor. Phthalate-free, dye-free & hand-poured in the Pacific Northwest. The perfect gift for plant lovers, housewarming, or anyone who loves clean, botanical home fragrance. Free of harsh chemicals.
-  Updated: 2026-12-16T16:49:49Z
+  Updated: 2026-12-23T22:38:42Z
   Vendor: Stowick
   Product Type: Soy wax candle
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0576/4064/8782/files/houseplant_tumbler_candle.jpg?v=1778011848
   Price: $30.00 USD
-- [Christmas tree cake gifts - Stowick vanilla Christmas cake candle](https://stowickcandles.com/products/vanilla-christmas-cake-tumbler-candle): Shop our Houseplant Candle — a natural soy & coconut wax candle with notes of succulent, fresh vine, bamboo & petrichor. Phthalate-free, dye-free & hand-poured in the Pacific Northwest. The perfect gift for plant lovers, housewarming, or anyone who loves clean, botanical home fragrance. Free of harsh chemicals.
-  Updated: 2026-12-17T23:20:36Z
-  Vendor: Stowick
-  Product Type: Soy wax candle
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0576/4064/8782/files/Vanilla_Christmas_cake_tumbler_candle_main.jpg?v=1795896095
-  Price: $30.00 USD
 
 ## Collections
 
 - [Shop All Products](https://stowickcandles.com/collections/all-products): Premium handcrafted candles and wax melts from Portland, Oregon. Shop all small-batch soy and coconut wax candles, mini candles, and flameless wax melts.
-  Updated: 2026-12-17T12:12:13Z
+  Updated: 2026-12-27T22:13:15Z
   Total Products: 61
 - [Shop Wax Melts](https://stowickcandles.com/collections/wax-melts): Handcrafted wax melts made with pure soy wax. Flameless, long-lasting home scents made in the Pacific Northwest with natural ingredients for your wax warmer.
   Updated: 2026-12-16T16:49:19Z
   Total Products: 16
 - [Shop Scented Candles](https://stowickcandles.com/collections/candles): Small-batch artisan scented candles handcrafted in Portland, Oregon. Pacific Northwest-inspired luxury home fragrance made with pure soy and coconut wax.
-  Updated: 2026-12-17T12:12:13Z
+  Updated: 2026-12-27T22:13:15Z
   Total Products: 45
 - [Mini Candles](https://stowickcandles.com/collections/mini-candles): Shop our best  mini soy and coconut wax candles. Perfect for small spaces, travel, and gifts. Artisan scents handcrafted in the Pacific Northwest.
-  Updated: 2026-12-16T16:49:20Z
+  Updated: 2026-12-27T22:12:37Z
   Total Products: 12
 - [Tumbler Candles](https://stowickcandles.com/collections/tumbler-candles): Premium tumbler candles handcrafted in the Pacific Northwest with pure soy-coconut wax blend. Phthalate-free, dye-free luxury home fragrance in elegant glass jars.
-  Updated: 2026-12-17T12:12:13Z
+  Updated: 2026-12-27T22:13:15Z
   Total Products: 30
 
 ## Blogs
@@ -422,7 +401,7 @@
 ## Policies
 
 - [Privacy Policy](https://stowickcandles.com/policies/privacy-policy)
-  Updated: 2026-12-15T16:55:18Z
+  Updated: 2026-12-23T15:45:58Z
 - [Shipping Policy](https://stowickcandles.com/policies/shipping-policy)
   Updated: 2026-12-02T03:12:05Z
 - [Refund Policy](https://stowickcandles.com/policies/refund-policy)
