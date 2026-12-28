@@ -6,7 +6,7 @@
 - Timezone: Europe/London
 - Created At: 2020-02-25T10:19:46Z
 - Contact Email: support@paisleyautocare.com
-- Updated At: 2026-12-20T01:31:37.495Z
+- Updated At: 2026-12-28T01:01:27.769Z
 
 ## Products
 
@@ -43,7 +43,7 @@
   Image: https://cdn.shopify.com/s/files/1/0336/7403/5338/products/Coolant-Antifreeze-Change-Paisley-Autocare-LTD-1655382544.jpg?v=1736271421
   Price: £49.99 GBP
 - [Expert ADAS Calibration Services for Reliable Performance](https://paisleyautocare.co.uk/products/adas-calibration): Ensure your vehicle's safety with expert ADAS calibration. Get precise calibration for optimal performance and safety features.
-  Updated: 2026-12-17T14:31:48Z
+  Updated: 2026-12-20T19:58:08Z
   Vendor: Paisley Autocare LTD
   Product Type: 
   Availability: Available
@@ -75,7 +75,7 @@
     Availability: Available
     Price: £92.00 GBP
 - [Class 4 MOT in Paisley | £39.99 | Paisley Autocare](https://paisleyautocare.co.uk/products/mot): Book a Class 4 MOT in Paisley for £39.99. VOSA- testing, qualified technicians, and a free retest subject to T&amp;Cs.
-  Updated: 2026-12-19T13:32:14Z
+  Updated: 2026-12-21T12:07:54Z
   Vendor: Paisley Autocare
   Product Type: MOT
   Availability: Available
@@ -93,7 +93,7 @@
     Availability: Available
     Price: £59.99 GBP
 - [Standard Service | Car Service Every 12,000 Miles](https://paisleyautocare.co.uk/products/full-service): Book a Standard Service with OEM-spec parts and oil. Includes 12,000-mile checks, fluid top-ups, brakes, tyres, suspension and more.
-  Updated: 2026-12-17T14:31:53Z
+  Updated: 2026-12-21T16:30:16Z
   Vendor: Paisley Autocare LTD
   Product Type: Car Service
   Availability: Available
@@ -189,7 +189,7 @@
     Availability: Available
     Price: £184.99 GBP
 - [Standard Service And MOT  - Save £20 Now!](https://paisleyautocare.co.uk/products/std-service-mot-): Save £20 on Standard Service And MOT . Was £239.99, now only £219.99. Get your car serviced and MOT done at an unbeatable price. Book today!
-  Updated: 2026-12-18T07:28:35Z
+  Updated: 2026-12-26T19:31:37Z
   Vendor: Paisley Autocare LTD
   Product Type: Car Service
   Availability: Available
@@ -207,7 +207,7 @@
     Availability: Available
     Price: £239.99 GBP
 - [Brake Fluid Change - Paisley Autocare](https://paisleyautocare.co.uk/products/brake-fluid-change-service): Paisley Autocare: Brake Fluid Change Service At Paisley Autocare, we understand the critical role  - Paisley Autocare
-  Updated: 2026-12-17T14:31:50Z
+  Updated: 2026-12-24T22:06:08Z
   Vendor: Paisley Autocare
   Product Type: Car Service
   Availability: Available
@@ -274,7 +274,7 @@
 ## Collections
 
 - [Car Servicing Paisley](https://paisleyautocare.co.uk/collections/car-servicing-paisley): Get top-quality car servicing paisley. Our experienced team ensures your vehicle runs smoothly and safely.
-  Updated: 2026-12-18T12:17:56Z
+  Updated: 2026-12-27T12:12:51Z
   Total Products: 15
 - [Car Brakes](https://paisleyautocare.co.uk/collections/car-brakes): Want to know more about car brakes? This guide covers everything you need to know about car brakes, from types to maintenance.
   Updated: 2026-12-16T15:43:13Z
@@ -283,7 +283,7 @@
   Updated: 2026-12-16T15:43:14Z
   Total Products: 0
 - [Car Servicing](https://paisleyautocare.co.uk/collections/service): Discover the essential aspects of car servicing. Learn how regular car servicing enhances performance and extends your vehicle's lifespan.
-  Updated: 2026-12-18T12:17:56Z
+  Updated: 2026-12-27T12:12:51Z
   Total Products: 4
 - [Tyres](https://paisleyautocare.co.uk/collections/tyres): Looking for new car tyres? Find a wide range of tyres at unbeatable prices. Get free delivery & fitting. Order now online or visit us in-store.
   Updated: 2026-12-16T15:43:14Z
@@ -1301,7 +1301,7 @@
 ## Policies
 
 - [Privacy Policy](https://paisleyautocare.co.uk/policies/privacy-policy)
-  Updated: 2026-12-15T16:24:53Z
+  Updated: 2026-12-22T17:07:54Z
 - [Shipping Policy](https://paisleyautocare.co.uk/policies/shipping-policy)
   Updated: 2024-05-15T10:11:56Z
 - [Refund Policy](https://paisleyautocare.co.uk/policies/refund-policy)
