@@ -6,7 +6,7 @@
 - Timezone: America/New_York
 - Created At: 2026-04-18T14:51:11Z
 - Contact Email: thedailygrindhouse2026@gmail.com
-- Updated At: 2026-12-20T00:30:43.586Z
+- Updated At: 2026-12-28T00:26:38.272Z
 
 ## Products
 
@@ -211,8 +211,8 @@
   - [Whole Bean / 12 LB](https://thedailygrindhouse.com/products/french-vanilla?variant=49110410428658)
     Availability: Available
     Price: $169.99 USD
-- [Hazelnut Flavored Ground Coffee | Medium Roast | The Daily Grindhouse](https://thedailygrindhouse.com/products/hazelnut): A timeless classic — our Hazelnut flavored coffee is the one that started it all for flavored coffee lovers everywhere. Nutty, smooth, and naturally sweet, it
-  Updated: 2026-12-17T18:31:48Z
+- [Hazelnut Flavored Ground Coffee | Medium Roast](https://thedailygrindhouse.com/products/hazelnut): A timeless classic — our Hazelnut flavored coffee is the one that started it all for flavored coffee lovers everywhere. Nutty, smooth, and naturally sweet, it
+  Updated: 2026-12-26T15:21:47Z
   Vendor: The Daily Grindhouse
   Product Type: coffee
   Availability: Available
@@ -3723,8 +3723,8 @@
   Updated: 2026-12-16T18:23:58Z
   Total Products: 2
 - [Best of The Daily Grindhouse](https://thedailygrindhouse.com/collections/best-of-the-daily-grindhouse): Shop our most popular coffees — bestselling roasts, fan-favorite blends, and specialty picks. The fastest way to find what The Daily Grindhouse is known for.
-  Updated: 2026-12-16T18:23:58Z
-  Total Products: 12
+  Updated: 2026-12-26T15:29:58Z
+  Total Products: 15
 - [Gifts](https://thedailygrindhouse.com/collections/gifts): Shop the perfect coffee gifts — sample packs, specialty roasts, premium mugs & branded merch. Curated for real coffee lovers. Free shipping available.
   Updated: 2026-12-16T18:23:59Z
   Total Products: 1
@@ -3912,7 +3912,7 @@
     Author: Matthew Pacharis
     Tags: best coffee for cold brew, brewing guide, coffee tips, cold brew, cold brew concentrate, dark roast, medium roast
   - [The Best High Caffeine Coffee | The Daily Grindhouse](https://thedailygrindhouse.com/blogs/coffee/the-best-high-caffeine-coffee-for-when-you-need-the-real-thing): The Best High Caffeine Coffee | The Daily Grindhouse
-    Updated: 2026-07-30T00:21:47Z
+    Updated: 2026-12-26T15:23:17Z
     Author: Matthew Pacharis
     Tags: caffeine, coffee tips, energy, high caffeine coffee, Max Caf, Robusta, strongest coffee
   - [Matcha vs. Coffee: Which One Is Right for You? | The Daily Grindhouse](https://thedailygrindhouse.com/blogs/coffee/matcha-vs-coffee-which-one-is-right-for-you): Matcha vs. Coffee: Which One Is Right for You? | The Daily Grindhouse
@@ -4099,7 +4099,7 @@
 - [Did You Find Our Gift Card? | The Daily Grindhouse](https://thedailygrindhouse.com/pages/gift-card-found): First of all — lucky you! That card in your hand is a gift from The Daily Grindhouse, a specialty coffee and tea roaster dedicated to bringing you ...
   Updated: 2026-08-11T20:56:23Z
 - [About The Daily Grindhouse | Fresh Roasted Coffee & Tea](https://thedailygrindhouse.com/pages/about-the-daily-grindhouse): About The Daily GrindhouseGood coffee should feel personal. It should have a story, a sense of place, and a little room for you to make it your own...
-  Updated: 2026-11-04T01:33:13Z
+  Updated: 2026-12-26T15:25:35Z
 - [Frequently Asked Questions | The Daily Grindhouse](https://thedailygrindhouse.com/pages/faq): Is your coffee roasted to order? Yes. Our coffee is roasted after your order is received, then shipped by our roasting partner. That means a little...
   Updated: 2026-11-29T17:42:01Z
 
