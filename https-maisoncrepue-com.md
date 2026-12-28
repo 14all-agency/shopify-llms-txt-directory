@@ -6,7 +6,7 @@
 - Timezone: Europe/Paris
 - Created At: 2026-08-12T13:05:00Z
 - Contact Email: chicetbio@maisoncrepue.com
-- Updated At: 2026-12-21T01:03:16.770Z
+- Updated At: 2026-12-28T01:05:14.380Z
 
 ## Products
 
@@ -240,7 +240,7 @@ La Poudre de Moringa Bio Maison Crépue est l'un des superaliments les plus comp
   Image: https://cdn.shopify.com/s/files/1/1073/3620/4619/files/Le_pouvoir_des_huiles_naturelles_Maison_Crepue_page_01.png?v=1793181288
   Price: 9,99 € EUR
 - [Sac Bandoulière Femme Téléphone Cuir](https://maisoncrepue.com/products/ef-909668e794ab86e7c7c856b5eb6fb17053e4802fd8570c8b03310e9cc3ffc270): Livraison prévue entre 20 et 30 jours.
-  Updated: 2026-12-18T18:20:30Z
+  Updated: 2026-12-25T02:00:39Z
   Vendor: Maison Crepue
   Product Type: Sac
   Availability: Available
@@ -248,99 +248,99 @@ La Poudre de Moringa Bio Maison Crépue est l'un des superaliments les plus comp
   - [Sac pour téléphone / Bleu](https://maisoncrepue.com/products/ef-909668e794ab86e7c7c856b5eb6fb17053e4802fd8570c8b03310e9cc3ffc270?variant=59152953540939)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/1073/3620/4619/files/O1CN01ImIizs2EtN9YXW6bX__2217469648802-0-cib.jpg?v=1793964991
-    Price: 23,54 € EUR
+    Price: 23,68 € EUR
   - [Ensemble de sacs à bandoulière / Jaune](https://maisoncrepue.com/products/ef-909668e794ab86e7c7c856b5eb6fb17053e4802fd8570c8b03310e9cc3ffc270?variant=59152953573707)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/1073/3620/4619/files/O1CN01XWdinC2EtN9XS7iRI__2217469648802-0-cib.jpg?v=1793964991
-    Price: 30,44 € EUR
+    Price: 30,65 € EUR
   - [Mini porte-monnaie rond / Rose](https://maisoncrepue.com/products/ef-909668e794ab86e7c7c856b5eb6fb17053e4802fd8570c8b03310e9cc3ffc270?variant=59152953606475)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/1073/3620/4619/files/O1CN01TIp66B2EtN9OmLew1__2217469648802-0-cib.jpg?v=1793964991
-    Price: 8,30 € EUR
+    Price: 8,38 € EUR
   - [Sac pour téléphone / Noir](https://maisoncrepue.com/products/ef-909668e794ab86e7c7c856b5eb6fb17053e4802fd8570c8b03310e9cc3ffc270?variant=59152953639243)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/1073/3620/4619/files/O1CN01DOsMwj2EtN9WLrYd1__2217469648802-0-cib.jpg?v=1793964992
-    Price: 23,54 € EUR
+    Price: 23,68 € EUR
   - [Mini porte-monnaie rond / Noir](https://maisoncrepue.com/products/ef-909668e794ab86e7c7c856b5eb6fb17053e4802fd8570c8b03310e9cc3ffc270?variant=59152953672011)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/1073/3620/4619/files/O1CN01LzJcyD2EtN9XYkqmT__2217469648802-0-cib.jpg?v=1793964991
-    Price: 8,30 € EUR
+    Price: 8,38 € EUR
   - [Ensemble de sacs à bandoulière / Rose](https://maisoncrepue.com/products/ef-909668e794ab86e7c7c856b5eb6fb17053e4802fd8570c8b03310e9cc3ffc270?variant=59152953704779)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/1073/3620/4619/files/O1CN019cFshl1WajuG1kDFI__2200742872805-0-cib.jpg?v=1793964991
-    Price: 30,44 € EUR
+    Price: 30,65 € EUR
   - [Ensemble de sacs à bandoulière / Rouge](https://maisoncrepue.com/products/ef-909668e794ab86e7c7c856b5eb6fb17053e4802fd8570c8b03310e9cc3ffc270?variant=59152953737547)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/1073/3620/4619/files/O1CN01gtlQ5T2EtN9UMUqml__2217469648802-0-cib.jpg?v=1793964992
-    Price: 30,44 € EUR
+    Price: 30,65 € EUR
   - [Sac pour téléphone / Jaune](https://maisoncrepue.com/products/ef-909668e794ab86e7c7c856b5eb6fb17053e4802fd8570c8b03310e9cc3ffc270?variant=59152953770315)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/1073/3620/4619/files/O1CN01zL4Kak2EtN9X5XckT__2217469648802-0-cib.jpg?v=1793964991
-    Price: 23,54 € EUR
+    Price: 23,68 € EUR
   - [Mini porte-monnaie rond / Vert](https://maisoncrepue.com/products/ef-909668e794ab86e7c7c856b5eb6fb17053e4802fd8570c8b03310e9cc3ffc270?variant=59152953803083)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/1073/3620/4619/files/O1CN018LP8ka2EtN9YKgYmL__2217469648802-0-cib.jpg?v=1793964992
-    Price: 8,30 € EUR
+    Price: 8,38 € EUR
   - [Ensemble de sacs à bandoulière / Bleu](https://maisoncrepue.com/products/ef-909668e794ab86e7c7c856b5eb6fb17053e4802fd8570c8b03310e9cc3ffc270?variant=59152953835851)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/1073/3620/4619/files/O1CN01APidn32EtN9YXZBvG__2217469648802-0-cib.jpg?v=1793964992
-    Price: 30,44 € EUR
+    Price: 30,65 € EUR
   - [Mini porte-monnaie rond / Abricot](https://maisoncrepue.com/products/ef-909668e794ab86e7c7c856b5eb6fb17053e4802fd8570c8b03310e9cc3ffc270?variant=59152953868619)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/1073/3620/4619/files/O1CN01xMTtbi1wrqmq0IYu9__3841116362-0-cib.jpg?v=1793964991
-    Price: 8,30 € EUR
+    Price: 8,38 € EUR
   - [Sac pour téléphone / Abricot](https://maisoncrepue.com/products/ef-909668e794ab86e7c7c856b5eb6fb17053e4802fd8570c8b03310e9cc3ffc270?variant=59152953901387)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/1073/3620/4619/files/O1CN014Qg1nU2EtN9WAloiD__2217469648802-0-cib.jpg?v=1793964991
-    Price: 23,54 € EUR
+    Price: 23,68 € EUR
   - [Sac pour téléphone / Rouge](https://maisoncrepue.com/products/ef-909668e794ab86e7c7c856b5eb6fb17053e4802fd8570c8b03310e9cc3ffc270?variant=59152953934155)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/1073/3620/4619/files/O1CN019CpUHU2EtN9TF2mBS__2217469648802-0-cib.jpg?v=1793964991
-    Price: 23,54 € EUR
+    Price: 23,68 € EUR
   - [Ensemble de sacs à bandoulière / Noir](https://maisoncrepue.com/products/ef-909668e794ab86e7c7c856b5eb6fb17053e4802fd8570c8b03310e9cc3ffc270?variant=59152953966923)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/1073/3620/4619/files/O1CN01UGC7VU1Waju6lvOAe__2200742872805-0-cib.jpg?v=1793964991
-    Price: 30,44 € EUR
+    Price: 30,65 € EUR
   - [Ensemble de sacs à bandoulière / Violet](https://maisoncrepue.com/products/ef-909668e794ab86e7c7c856b5eb6fb17053e4802fd8570c8b03310e9cc3ffc270?variant=59152953999691)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/1073/3620/4619/files/O1CN01i4pW552EtN9YKhphf__2217469648802-0-cib_a808289e-0b95-4ad1-b193-a7da8372d00d.jpg?v=1793964991
-    Price: 30,44 € EUR
+    Price: 30,65 € EUR
   - [Sac pour téléphone / Violet](https://maisoncrepue.com/products/ef-909668e794ab86e7c7c856b5eb6fb17053e4802fd8570c8b03310e9cc3ffc270?variant=59152954032459)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/1073/3620/4619/files/O1CN01Lw1KVA2EtN9Z6mTKN__2217469648802-0-cib.jpg?v=1793964991
-    Price: 23,54 € EUR
+    Price: 23,68 € EUR
   - [Ensemble de sacs à bandoulière / Vert](https://maisoncrepue.com/products/ef-909668e794ab86e7c7c856b5eb6fb17053e4802fd8570c8b03310e9cc3ffc270?variant=59152954065227)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/1073/3620/4619/files/O1CN01QwlDDE2EtN9Z6ljeW__2217469648802-0-cib.jpg?v=1793964991
-    Price: 30,44 € EUR
+    Price: 30,65 € EUR
   - [Sac pour téléphone / Rose](https://maisoncrepue.com/products/ef-909668e794ab86e7c7c856b5eb6fb17053e4802fd8570c8b03310e9cc3ffc270?variant=59152954097995)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/1073/3620/4619/files/O1CN01mqskWX2EtN9U1rGSJ__2217469648802-0-cib.jpg?v=1793964991
-    Price: 23,54 € EUR
+    Price: 23,68 € EUR
   - [Mini porte-monnaie rond / Bleu](https://maisoncrepue.com/products/ef-909668e794ab86e7c7c856b5eb6fb17053e4802fd8570c8b03310e9cc3ffc270?variant=59152954130763)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/1073/3620/4619/files/O1CN01mbDT2f2EtN9WAlLXW__2217469648802-0-cib.jpg?v=1793964991
-    Price: 8,30 € EUR
+    Price: 8,38 € EUR
   - [Mini porte-monnaie rond / Violet](https://maisoncrepue.com/products/ef-909668e794ab86e7c7c856b5eb6fb17053e4802fd8570c8b03310e9cc3ffc270?variant=59152954163531)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/1073/3620/4619/files/O1CN01SvUlHd2EtN9X5V4hS__2217469648802-0-cib.jpg?v=1793964991
-    Price: 8,30 € EUR
+    Price: 8,38 € EUR
   - [Ensemble de sacs à bandoulière / Abricot](https://maisoncrepue.com/products/ef-909668e794ab86e7c7c856b5eb6fb17053e4802fd8570c8b03310e9cc3ffc270?variant=59152954196299)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/1073/3620/4619/files/O1CN01WbeYoV2EtN9WLslSk__2217469648802-0-cib.jpg?v=1793964992
-    Price: 30,44 € EUR
+    Price: 30,65 € EUR
   - [Sac pour téléphone / Vert](https://maisoncrepue.com/products/ef-909668e794ab86e7c7c856b5eb6fb17053e4802fd8570c8b03310e9cc3ffc270?variant=59152954229067)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/1073/3620/4619/files/O1CN01yNP0CJ2EtN9Z6l8D2__2217469648802-0-cib.jpg?v=1793964992
-    Price: 23,54 € EUR
+    Price: 23,68 € EUR
   - [Mini porte-monnaie rond / Jaune](https://maisoncrepue.com/products/ef-909668e794ab86e7c7c856b5eb6fb17053e4802fd8570c8b03310e9cc3ffc270?variant=59152954261835)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/1073/3620/4619/files/O1CN01WNuRTA1wrqmoZUNTx__3841116362-0-cib.jpg?v=1793964991
-    Price: 8,30 € EUR
+    Price: 8,38 € EUR
   - [Mini porte-monnaie rond / Rouge](https://maisoncrepue.com/products/ef-909668e794ab86e7c7c856b5eb6fb17053e4802fd8570c8b03310e9cc3ffc270?variant=59152954294603)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/1073/3620/4619/files/O1CN013bx0Ml2EtN9X5WLoM__2217469648802-0-cib.jpg?v=1793964991
-    Price: 8,30 € EUR
+    Price: 8,38 € EUR
 - [Pack Fête des célibataires  – baume pousse et volume ,spray hydratant et appareil de massage](https://maisoncrepue.com/products/pack-fete-des-celibataires-11-novembre): Le 11 novembre, prenez un moment pour vousDécouvrez le pack Fête des célibataires Maison Crépue : trois essentiels réunis à 20 €, pour vous faire plaisir ou offrir une attention.Votre pack comprend Un baume de 250 ml Un spray de 100 ml Un appareil de massage Édition limitée à 10 packs, dans la limite des stocks disponibles.Les trois articles sont inclus dans le prix du pack.
   Updated: 2026-12-18T18:20:30Z
   Vendor: Maison Crépue
@@ -404,7 +404,7 @@ La Poudre de Moringa Bio Maison Crépue est l'un des superaliments les plus comp
   Updated: 2026-12-17T12:36:14Z
   Total Products: 9
 - [Gamme capillaire miracle pouss pouss](https://maisoncrepue.com/collections/womens-casual-wear-example-products): Découvrez la gamme capillaire Pouss Pouss : baume, huile et spray démêlant pour accompagner votre routine de soins des cheveux crépus et bouclés.
-  Updated: 2026-12-19T19:00:07Z
+  Updated: 2026-12-25T02:00:41Z
   Total Products: 9
 - [MODE](https://maisoncrepue.com/collections/mode): Explorez l’univers mode de Maison Crépue. Découvrez notre sélection et trouvez les pièces qui accompagnent votre style au quotidien.
   Updated: 2026-12-17T12:36:15Z
@@ -416,7 +416,7 @@ La Poudre de Moringa Bio Maison Crépue est l'un des superaliments les plus comp
   Updated: 2026-12-17T12:36:15Z
   Total Products: 3
 - [Sacs à main](https://maisoncrepue.com/collections/accessoires): - Maison Crepue
-  Updated: 2026-12-19T19:00:07Z
+  Updated: 2026-12-25T02:00:41Z
   Total Products: 4
 - [ACCESSOIRES](https://maisoncrepue.com/collections/accessoires-1): - Maison Crepue
   Updated: 2026-12-17T12:36:16Z
@@ -864,6 +864,15 @@ La Poudre de Moringa Bio Maison Crépue est l'un des superaliments les plus comp
   - [Cadeau beauté de Noël : découvrez le Pack Pousse Noël](https://maisoncrepue.com/blogs/actualites/cadeau-noel-pack-pousse-noel): Cadeau beauté de Noël : découvrez le Pack Pousse Noël
     Updated: 2026-12-20T08:00:03Z
     Author: Edith FEUMOE
+  - [Tenues de réveillon colorées : 8 idées à composer](https://maisoncrepue.com/blogs/actualites/tenues-reveillon-colorees): Tenues de réveillon colorées : 8 idées à composer
+    Updated: 2026-12-22T08:00:05Z
+    Author: Edith FEUMOE
+  - [Sacs et chaussures de fêtes : allier style et confort](https://maisoncrepue.com/blogs/actualites/sacs-chaussures-accessoires-fetes): Sacs et chaussures de fêtes : allier style et confort
+    Updated: 2026-12-24T08:00:02Z
+    Author: Edith FEUMOE
+  - [Marques après les boutons : une routine douce après les fêtes](https://maisoncrepue.com/blogs/actualites/apres-fetes-marques-boutons): Marques après les boutons : une routine douce après les fêtes
+    Updated: 2026-12-26T08:00:01Z
+    Author: Edith FEUMOE
   - [Comment Faire Revivre Vos Cheveux Après un Traitement Chimiques](https://maisoncrepue.com/blogs/actualites/comment-faire-revivre-vos-cheveux-apres-un-traitement-chimiques): Comment Faire Revivre Vos Cheveux Après un Traitement Chimiques
     Updated: 2026-11-30T08:02:11Z
     Author: User
@@ -890,6 +899,18 @@ La Poudre de Moringa Bio Maison Crépue est l'un des superaliments les plus comp
     Author: User
   - [Questions Fréquentes sur l'histoire du Dessert Botté: Comment S'adapter à Chaque Saison Observer les variations historiques](https://maisoncrepue.com/blogs/actualites/questions-frequentes-sur-lhistoire-du-dessert-botte-comment-sadapter-a-chaque-saison-observer-les-variations-historiques): Questions Fréquentes sur l'histoire du Dessert Botté: Comment S'adapter à Chaque Saison Observer les variations historiques
     Updated: 2026-12-19T08:01:06Z
+    Author: User
+  - [Guide Pratique pour Parfaire votre Implantation Capillaire pour des Cheveux Resplendissants](https://maisoncrepue.com/blogs/actualites/guide-pratique-pour-parfaire-votre-implantation-capillaire-pour-des-cheveux-resplendissants): Guide Pratique pour Parfaire votre Implantation Capillaire pour des Cheveux Resplendissants
+    Updated: 2026-12-21T08:02:36Z
+    Author: User
+  - [Meilleurs fabricants de cosmétiques en gros en France en 2026](https://maisoncrepue.com/blogs/actualites/meilleurs-fabricants-de-cosmetiques-en-gros-en-france): Meilleurs fabricants de cosmétiques en gros en France en 2026
+    Updated: 2026-12-21T18:12:49Z
+    Author: Edith FEUMOE
+  - [Les Grands Événements Ecologiques et Sobres émotion comme Miroir d'Evolution Technologique et De Réception Us off y croisan](https://maisoncrepue.com/blogs/actualites/les-grands-evenements-ecologiques-et-sobres-emotion-comme-miroir-devolution-technologique-et-de-reception-us-off-y-croisan): Les Grands Événements Ecologiques et Sobres émotion comme Miroir d'Evolution Technologique et De Réception Us off y croisan
+    Updated: 2026-12-23T08:02:28Z
+    Author: User
+  - [évolution Féminines : exploration Crisolofiques observer les reconfigure pas ol finaux opor  L'origine Lum se fait Horizon pour vos Strategies avec Souhait Supérieure et Epaule Sculptée sensibilité du secteur une rentrée vibrato](https://maisoncrepue.com/blogs/actualites/evolution-feminines-exploration-crisolofiques-observer-les-reconfigure-pas-ol-finaux-opor-lorigine-lum-se-fait-horizon-pour-vos-strategies-avec-souhait-superieure-et-epaule-sculptee-sensibilite-du-secteur-une-rentree-vibrato): évolution Féminines : exploration Crisolofiques observer les reconfigure pas ol finaux opor  L'origine Lum se fait Horizon pour vos Strategies avec Souhait Supérieure et Epaule Sculptée sensibilité du secteur une rentrée vibrato
+    Updated: 2026-12-26T08:01:10Z
     Author: User
 
 ## Store Pages
