@@ -6,7 +6,7 @@
 - Timezone: America/Bogota
 - Created At: 2026-05-28T21:11:21Z
 - Contact Email: creativita.110@gmail.com
-- Updated At: 2026-12-20T00:25:36.476Z
+- Updated At: 2026-12-28T00:18:54.021Z
 
 ## Products
 
@@ -2808,7 +2808,7 @@
   Updated: 2026-12-17T23:53:27Z
   Total Products: 37
 - [SALUD Y BELLEZA](https://shopcreativita.com/collections/salud-y-bienestar): Explora cuidado capilar, productos corporales y suplementos en Creativita Shop. Consulta presentación y modo de uso de cada referencia en Colombia.
-  Updated: 2026-12-19T22:51:59Z
+  Updated: 2026-12-26T19:33:47Z
   Total Products: 148
 - [OFERTAS Y DESCUENTOS](https://shopcreativita.com/collections/ofertas-y-descuentos): Explora las ofertas de Creativita Shop en perfumes, calzado y otros artículos del catálogo. Compara precios y condiciones de cada referencia.
   Updated: 2026-12-17T16:22:30Z
@@ -3041,6 +3041,18 @@
     Updated: 2026-12-18T00:26:03Z
     Author: CREATIVITA SHOP
     Tags: como elegir perfumes, compras, compras online, confianza en productos de perfumería, consejos de compra, elección de fragancias, estilo de vida, moda y tecnologia, ofertas y descuentos, perfumería, productos de belleza, salud y belleza, tendencias, tenis y calzado
+  - [Nuevas innovaciones en calzado y cómo sumarlas a tu estilo de vida](https://shopcreativita.com/blogs/estilo-bienestar-y-tendencias/nuevas-innovaciones-en-calzado-y-como-sumarlas-a-tu-estilo-de-vida): Nuevas innovaciones en calzado y cómo sumarlas a tu estilo de vida
+    Updated: 2026-12-21T00:42:27Z
+    Author: CREATIVITA SHOP
+    Tags: calzado, cómo integrar calzado en tu vida, compras, compras online, estilo, estilo de vida, innovaciones en calzado, moda y tecnologia, nuevas tendencias de compras, ofertas y descuentos, perfumería, salud y belleza, tendencias, tendencias de moda, tenis y calzado, zapatos sostenibles
+  - [Ideas claves para aprovechar las alternativas actuales de compras online](https://shopcreativita.com/blogs/estilo-bienestar-y-tendencias/ideas-claves-para-aprovechar-las-alternativas-actuales-de-compras-online): Ideas claves para aprovechar las alternativas actuales de compras online
+    Updated: 2026-12-23T00:29:28Z
+    Author: CREATIVITA SHOP
+    Tags: alternativas de compra digital, comercio electrónico, compras, compras digitales, compras online, estilo de vida, moda y tecnologia, ofertas y descuentos, online, perfumería, salud y belleza, tendencias, tendencias de compras online, tenis y calzado, tiendas virtuales
+  - [Secretos del estilo de vida actual que le dan valor a tus compras online](https://shopcreativita.com/blogs/estilo-bienestar-y-tendencias/secretos-del-estilo-de-vida-actual-que-le-dan-valor-a-tus-compras-online): Secretos del estilo de vida actual que le dan valor a tus compras online
+    Updated: 2026-12-25T00:28:21Z
+    Author: CREATIVITA SHOP
+    Tags: compras, compras online, consumo consciente, estilo, estilo de vida, estilo de vida actual, moda sostenible, moda y tecnologia, ofertas y descuentos, perfumería, salud y belleza, tendencias, tendencias de compras online, tenis y calzado
 
 ## Store Pages
 
