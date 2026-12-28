@@ -9,87 +9,87 @@
 - Created At: 2023-02-25T10:04:29Z
 - Contact Email: valentin.nittbaur@unocconi.com
 - Address: Römersteinweg 21, 70794 Filderstadt
-- Updated At: 2026-12-21T01:00:07.964Z
+- Updated At: 2026-12-28T01:06:40.415Z
 
 ## Products
 
-- [Duschrinne Joulia 3-Rohr mit Wärmetauscher (37 %)](https://unocconi.com/products/joulia-inline-3-rohr): Duschrinne Joulia 3-Rohr mit Wärmetauscher: 37 % Wärmerückgewinnung, 89 mm Bautiefe, DVGW-zertifiziert. 20 % Steuerbonus (§ 35c) mit Fachbetrieb möglich.
-  Updated: 2026-12-20T16:45:29Z
+- [Duschrinne Joulia 3-Rohr mit Wärmetauscher | Unocconi](https://unocconi.com/products/joulia-inline-3-rohr): Duschrinne Joulia 3-Rohr mit Wärmetauscher: 37 % Wärmerückgewinnung, 89 mm Bautiefe, DVGW-zertifiziert. 20 % Steuerbonus (§ 35c) mit Fachbetrieb möglich.
+  Updated: 2026-12-27T18:40:47Z
   Vendor: Joulia
   Product Type: Duschrinne mit Wärmetauscher
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0726/4377/2735/files/Unocconi_3_Rohr_Duschrinne.png?v=1797776540
-  - [wandseitige Montage / geschliffene Abdeckung / mit Turbulatoren](https://unocconi.com/products/joulia-inline-3-rohr?variant=49757039198536)
-    Availability: Available
-    Price: 2.546,00 € EUR
   - [wandseitige Montage / geschliffene Abdeckung / ohne Turbulatoren](https://unocconi.com/products/joulia-inline-3-rohr?variant=49757039165768)
     Availability: Available
     Price: 2.476,00 € EUR
-  - [wandseitige Montage / geschliffene Abdeckung mit Haarsieb / mit Turbulatoren](https://unocconi.com/products/joulia-inline-3-rohr?variant=49757039395144)
+  - [wandseitige Montage / geschliffene Abdeckung / mit Turbulatoren](https://unocconi.com/products/joulia-inline-3-rohr?variant=49757039198536)
     Availability: Available
-    Price: 2.713,00 € EUR
+    Price: 2.546,00 € EUR
   - [wandseitige Montage / geschliffene Abdeckung mit Haarsieb / ohne Turbulatoren](https://unocconi.com/products/joulia-inline-3-rohr?variant=49757039362376)
     Availability: Available
     Price: 2.643,00 € EUR
-  - [wandseitige Montage / polierte Abdeckung / mit Turbulatoren](https://unocconi.com/products/joulia-inline-3-rohr?variant=49757039264072)
+  - [wandseitige Montage / geschliffene Abdeckung mit Haarsieb / mit Turbulatoren](https://unocconi.com/products/joulia-inline-3-rohr?variant=49757039395144)
     Availability: Available
-    Price: 2.668,00 € EUR
+    Price: 2.713,00 € EUR
   - [wandseitige Montage / polierte Abdeckung / ohne Turbulatoren](https://unocconi.com/products/joulia-inline-3-rohr?variant=49757039231304)
     Availability: Available
     Price: 2.598,00 € EUR
-  - [wandseitige Montage / matte Abdeckung / mit Turbulatoren](https://unocconi.com/products/joulia-inline-3-rohr?variant=49757039329608)
+  - [wandseitige Montage / polierte Abdeckung / mit Turbulatoren](https://unocconi.com/products/joulia-inline-3-rohr?variant=49757039264072)
     Availability: Available
-    Price: 2.613,00 € EUR
+    Price: 2.668,00 € EUR
   - [wandseitige Montage / matte Abdeckung / ohne Turbulatoren](https://unocconi.com/products/joulia-inline-3-rohr?variant=49757039296840)
     Availability: Available
     Price: 2.543,00 € EUR
-  - [raumseitige Montage / geschliffene Abdeckung / mit Turbulatoren](https://unocconi.com/products/joulia-inline-3-rohr?variant=49757039460680)
+  - [wandseitige Montage / matte Abdeckung / mit Turbulatoren](https://unocconi.com/products/joulia-inline-3-rohr?variant=49757039329608)
     Availability: Available
-    Price: 2.546,00 € EUR
+    Price: 2.613,00 € EUR
   - [raumseitige Montage / geschliffene Abdeckung / ohne Turbulatoren](https://unocconi.com/products/joulia-inline-3-rohr?variant=49757039427912)
     Availability: Available
     Price: 2.476,00 € EUR
-  - [raumseitige Montage / geschliffene Abdeckung mit Haarsieb / mit Turbulatoren](https://unocconi.com/products/joulia-inline-3-rohr?variant=49757039657288)
+  - [raumseitige Montage / geschliffene Abdeckung / mit Turbulatoren](https://unocconi.com/products/joulia-inline-3-rohr?variant=49757039460680)
     Availability: Available
-    Price: 2.713,00 € EUR
+    Price: 2.546,00 € EUR
   - [raumseitige Montage / geschliffene Abdeckung mit Haarsieb / ohne Turbulatoren](https://unocconi.com/products/joulia-inline-3-rohr?variant=49757039624520)
     Availability: Available
     Price: 2.643,00 € EUR
-  - [raumseitige Montage / polierte Abdeckung / mit Turbulatoren](https://unocconi.com/products/joulia-inline-3-rohr?variant=49757039526216)
+  - [raumseitige Montage / geschliffene Abdeckung mit Haarsieb / mit Turbulatoren](https://unocconi.com/products/joulia-inline-3-rohr?variant=49757039657288)
     Availability: Available
-    Price: 2.668,00 € EUR
+    Price: 2.713,00 € EUR
   - [raumseitige Montage / polierte Abdeckung / ohne Turbulatoren](https://unocconi.com/products/joulia-inline-3-rohr?variant=49757039493448)
     Availability: Available
     Price: 2.598,00 € EUR
-  - [raumseitige Montage / matte Abdeckung / mit Turbulatoren](https://unocconi.com/products/joulia-inline-3-rohr?variant=49757039591752)
+  - [raumseitige Montage / polierte Abdeckung / mit Turbulatoren](https://unocconi.com/products/joulia-inline-3-rohr?variant=49757039526216)
     Availability: Available
-    Price: 2.613,00 € EUR
+    Price: 2.668,00 € EUR
   - [raumseitige Montage / matte Abdeckung / ohne Turbulatoren](https://unocconi.com/products/joulia-inline-3-rohr?variant=49757039558984)
     Availability: Available
     Price: 2.543,00 € EUR
-- [Duschrohr mit Wärmetauscher Recoup 170 cm (63 %)](https://unocconi.com/products/duschrohr-counter-flow-170cm): Duschrohr mit Wärmetauscher Recoup 170 cm: 63 % Wärmerückgewinnung, 10 Jahre Garantie, Montage-Set. 20 % Steuerbonus (§ 35c) mit Fachbetrieb möglich.
-  Updated: 2026-12-20T17:23:00Z
+  - [raumseitige Montage / matte Abdeckung / mit Turbulatoren](https://unocconi.com/products/joulia-inline-3-rohr?variant=49757039591752)
+    Availability: Available
+    Price: 2.613,00 € EUR
+- [Duschrohr mit Wärmetauscher Recoup 170 cm | Unocconi](https://unocconi.com/products/duschrohr-counter-flow-170cm): Duschrohr mit Wärmetauscher Recoup 170 cm: 63 % Wärmerückgewinnung, 10 Jahre Garantie, Montage-Set. 20 % Steuerbonus (§ 35c) mit Fachbetrieb möglich.
+  Updated: 2026-12-27T13:47:10Z
   Vendor: Recoup
   Product Type: Duschrohr mit Wärmetauscher
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0726/4377/2735/files/Unocconi_Duschrohr_170cm.png?v=1797776577
   Price: 882,00 € EUR
-- [Duschrohr mit Wärmetauscher Recoup 210 cm (69 %)](https://unocconi.com/products/duschrohr-counter-flow-210cm): Duschrohr mit Wärmetauscher Recoup 210 cm: 69 % Wärmerückgewinnung, 10 Jahre Garantie, Montage-Set. 20 % Steuerbonus (§ 35c) mit Fachbetrieb möglich.
-  Updated: 2026-12-20T17:23:00Z
+- [Duschrohr mit Wärmetauscher Recoup 210 cm | Unocconi](https://unocconi.com/products/duschrohr-counter-flow-210cm): Duschrohr mit Wärmetauscher Recoup 210 cm: 69 % Wärmerückgewinnung, 10 Jahre Garantie, Montage-Set. 20 % Steuerbonus (§ 35c) mit Fachbetrieb möglich.
+  Updated: 2026-12-27T13:47:10Z
   Vendor: Recoup
   Product Type: Duschrohr mit Wärmetauscher
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0726/4377/2735/files/Unocconi_Duschrohr_210cm.png?v=1797776577
   Price: 930,00 € EUR
-- [Duschrohr mit Wärmetauscher Recoup 210 cm HF (53 %)](https://unocconi.com/products/duschrohr-counter-flow-hf): Duschrohr Recoup 210 cm HF für Regenduschen: 53 % Wärmerückgewinnung beim Duschen, 10 Jahre Garantie. 20 % Steuerbonus (§ 35c) mit Fachbetrieb möglich.
-  Updated: 2026-12-20T17:23:00Z
+- [Duschrohr 210 cm HF mit Wärmetauscher | Unocconi](https://unocconi.com/products/duschrohr-counter-flow-hf): Duschrohr 210 cm HF mit Wärmetauscher für Regenduschen: bis 53 % Wärmerückgewinnung, ohne Strom, 10 Jahre Garantie. Jetzt bei Unocconi kaufen.
+  Updated: 2026-12-27T13:53:46Z
   Vendor: Recoup
   Product Type: Duschrohr mit Wärmetauscher
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0726/4377/2735/files/Unocconi_Duschrohr_210cm_HF.png?v=1797776577
   Price: 1.088,00 € EUR
-- [Duschrinne Joulia 10-Rohr mit Wärmetauscher (60 %)](https://unocconi.com/products/joulia-twinline-10-rohr): Duschrinne Joulia 10-Rohr: 60 % Wärmerückgewinnung beim Duschen, das stärkste Modell. DVGW-zertifiziert, 20 % Steuerbonus (§ 35c) mit Fachbetrieb möglich.
-  Updated: 2026-12-20T16:45:30Z
+- [Duschrinne Joulia 10-Rohr mit Wärmetauscher | Unocconi](https://unocconi.com/products/joulia-twinline-10-rohr): Duschrinne Joulia 10-Rohr mit Wärmetauscher: bis 60 % Wärmerückgewinnung, DVGW-zertifiziert. Unser stärkstes Modell für Neubau und Badsanierung.
+  Updated: 2026-12-27T13:53:46Z
   Vendor: Joulia
   Product Type: Duschrinne mit Wärmetauscher
   Availability: Available
@@ -106,8 +106,8 @@
   - [raumseitige Montage / lang (917 mm)](https://unocconi.com/products/joulia-twinline-10-rohr?variant=49829021024584)
     Availability: Available
     Price: 4.040,00 € EUR
-- [Duschrinne Joulia 6-Rohr mit Wärmetauscher (53 %)](https://unocconi.com/products/joulia-twinline-6-rohr): Duschrinne Joulia 6-Rohr mit Wärmetauscher: 53 % Wärmerückgewinnung, 89 mm Bautiefe, DVGW-zertifiziert. 20 % Steuerbonus (§ 35c) mit Fachbetrieb möglich.
-  Updated: 2026-12-20T16:45:29Z
+- [Duschrinne Joulia 6-Rohr mit Wärmetauscher | Unocconi](https://unocconi.com/products/joulia-twinline-6-rohr): Duschrinne Joulia 6-Rohr mit Wärmetauscher: 53 % Wärmerückgewinnung, 89 mm Bautiefe, DVGW-zertifiziert. 20 % Steuerbonus (§ 35c) mit Fachbetrieb möglich.
+  Updated: 2026-12-27T13:47:09Z
   Vendor: Joulia
   Product Type: Duschrinne mit Wärmetauscher
   Availability: Available
@@ -124,86 +124,86 @@
   - [raumseitige Montage / lang (917 mm)](https://unocconi.com/products/joulia-twinline-6-rohr?variant=49829021778248)
     Availability: Available
     Price: 3.707,00 € EUR
-- [Duschrinne Joulia 5-Rohr mit Wärmetauscher (49 %)](https://unocconi.com/products/joulia-inline-5-rohr): Duschrinne Joulia 5-Rohr mit Wärmetauscher: 49 % Wärmerückgewinnung, 120 mm Bautiefe, DVGW-zertifiziert. 20 % Steuerbonus (§ 35c) mit Fachbetrieb möglich.
-  Updated: 2026-12-20T16:45:29Z
+- [Duschrinne Joulia 5-Rohr mit Wärmetauscher | Unocconi](https://unocconi.com/products/joulia-inline-5-rohr): Duschrinne Joulia 5-Rohr mit Wärmetauscher: 49 % Wärmerückgewinnung, 120 mm Bautiefe, DVGW-zertifiziert. 20 % Steuerbonus (§ 35c) mit Fachbetrieb möglich.
+  Updated: 2026-12-27T18:40:47Z
   Vendor: Joulia
   Product Type: Duschrinne mit Wärmetauscher
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0726/4377/2735/files/Unocconi_5_Rohr_Duschrinne.png?v=1797776577
-  - [wandseitige Montage / geschliffene Abdeckung / mit Turbulatoren](https://unocconi.com/products/joulia-inline-5-rohr?variant=49829040226632)
-    Availability: Available
-    Price: 3.005,00 € EUR
   - [wandseitige Montage / geschliffene Abdeckung / ohne Turbulatoren](https://unocconi.com/products/joulia-inline-5-rohr?variant=49829040259400)
     Availability: Available
     Price: 2.893,00 € EUR
-  - [wandseitige Montage / geschliffene Abdeckung mit Haarsieb / mit Turbulatoren](https://unocconi.com/products/joulia-inline-5-rohr?variant=49829040292168)
+  - [wandseitige Montage / geschliffene Abdeckung / mit Turbulatoren](https://unocconi.com/products/joulia-inline-5-rohr?variant=49829040226632)
     Availability: Available
-    Price: 3.172,00 € EUR
+    Price: 3.005,00 € EUR
   - [wandseitige Montage / geschliffene Abdeckung mit Haarsieb / ohne Turbulatoren](https://unocconi.com/products/joulia-inline-5-rohr?variant=49829040324936)
     Availability: Available
     Price: 3.060,00 € EUR
-  - [wandseitige Montage / polierte Abdeckung / mit Turbulatoren](https://unocconi.com/products/joulia-inline-5-rohr?variant=49829040357704)
+  - [wandseitige Montage / geschliffene Abdeckung mit Haarsieb / mit Turbulatoren](https://unocconi.com/products/joulia-inline-5-rohr?variant=49829040292168)
     Availability: Available
-    Price: 3.127,00 € EUR
+    Price: 3.172,00 € EUR
   - [wandseitige Montage / polierte Abdeckung / ohne Turbulatoren](https://unocconi.com/products/joulia-inline-5-rohr?variant=49829040390472)
     Availability: Available
     Price: 3.015,00 € EUR
-  - [wandseitige Montage / matte Abdeckung / mit Turbulatoren](https://unocconi.com/products/joulia-inline-5-rohr?variant=49829040423240)
+  - [wandseitige Montage / polierte Abdeckung / mit Turbulatoren](https://unocconi.com/products/joulia-inline-5-rohr?variant=49829040357704)
     Availability: Available
-    Price: 3.072,00 € EUR
+    Price: 3.127,00 € EUR
   - [wandseitige Montage / matte Abdeckung / ohne Turbulatoren](https://unocconi.com/products/joulia-inline-5-rohr?variant=49829040456008)
     Availability: Available
     Price: 2.960,00 € EUR
-  - [raumseitige Montage / geschliffene Abdeckung / mit Turbulatoren](https://unocconi.com/products/joulia-inline-5-rohr?variant=49829040488776)
+  - [wandseitige Montage / matte Abdeckung / mit Turbulatoren](https://unocconi.com/products/joulia-inline-5-rohr?variant=49829040423240)
     Availability: Available
-    Price: 3.005,00 € EUR
+    Price: 3.072,00 € EUR
   - [raumseitige Montage / geschliffene Abdeckung / ohne Turbulatoren](https://unocconi.com/products/joulia-inline-5-rohr?variant=49829040521544)
     Availability: Available
     Price: 2.893,00 € EUR
-  - [raumseitige Montage / geschliffene Abdeckung mit Haarsieb / mit Turbulatoren](https://unocconi.com/products/joulia-inline-5-rohr?variant=49829040554312)
+  - [raumseitige Montage / geschliffene Abdeckung / mit Turbulatoren](https://unocconi.com/products/joulia-inline-5-rohr?variant=49829040488776)
     Availability: Available
-    Price: 3.172,00 € EUR
+    Price: 3.005,00 € EUR
   - [raumseitige Montage / geschliffene Abdeckung mit Haarsieb / ohne Turbulatoren](https://unocconi.com/products/joulia-inline-5-rohr?variant=49829040587080)
     Availability: Available
     Price: 3.060,00 € EUR
-  - [raumseitige Montage / polierte Abdeckung / mit Turbulatoren](https://unocconi.com/products/joulia-inline-5-rohr?variant=49829040619848)
+  - [raumseitige Montage / geschliffene Abdeckung mit Haarsieb / mit Turbulatoren](https://unocconi.com/products/joulia-inline-5-rohr?variant=49829040554312)
     Availability: Available
-    Price: 3.127,00 € EUR
+    Price: 3.172,00 € EUR
   - [raumseitige Montage / polierte Abdeckung / ohne Turbulatoren](https://unocconi.com/products/joulia-inline-5-rohr?variant=49829040652616)
     Availability: Available
     Price: 3.015,00 € EUR
-  - [raumseitige Montage / matte Abdeckung / mit Turbulatoren](https://unocconi.com/products/joulia-inline-5-rohr?variant=49829040685384)
+  - [raumseitige Montage / polierte Abdeckung / mit Turbulatoren](https://unocconi.com/products/joulia-inline-5-rohr?variant=49829040619848)
     Availability: Available
-    Price: 3.072,00 € EUR
+    Price: 3.127,00 € EUR
   - [raumseitige Montage / matte Abdeckung / ohne Turbulatoren](https://unocconi.com/products/joulia-inline-5-rohr?variant=49829040718152)
     Availability: Available
     Price: 2.960,00 € EUR
-- [Duschrinne 3-Rohr mit Wärmetauscher für Naturstein](https://unocconi.com/products/duschrinne-joulia-3-rohr-mit-exklusivem-bodenbelag): Duschrinne Joulia 3-Rohr für Fein- und Naturstein: 37 % Wärmerückgewinnung, 89 mm Einbautiefe, DVGW. 20 % Steuerbonus (§ 35c) mit Fachbetrieb möglich.
-  Updated: 2026-12-20T15:35:28Z
+  - [raumseitige Montage / matte Abdeckung / mit Turbulatoren](https://unocconi.com/products/joulia-inline-5-rohr?variant=49829040685384)
+    Availability: Available
+    Price: 3.072,00 € EUR
+- [Duschrinne 3-Rohr mit Wärmetauscher, Naturstein | Unocconi](https://unocconi.com/products/duschrinne-joulia-3-rohr-mit-exklusivem-bodenbelag): Duschrinne Joulia 3-Rohr für Fein- und Naturstein: bis 37 % Wärmerückgewinnung mit Wärmetauscher, DVGW-zertifiziert. Jetzt bei Unocconi.
+  Updated: 2026-12-27T18:40:47Z
   Vendor: Joulia
   Product Type: Duschrinne mit Wärmetauscher
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0726/4377/2735/files/Unocconi_3_Rohr_Duschrinne_fuer_exklusive_Bodenbelaege.png?v=1797776577
-  - [raumseitige Montage / mit Turbulatoren](https://unocconi.com/products/duschrinne-joulia-3-rohr-mit-exklusivem-bodenbelag?variant=51490616934728)
-    Availability: Available
-    Price: 2.815,00 € EUR
   - [raumseitige Montage / ohne Turbulatoren](https://unocconi.com/products/duschrinne-joulia-3-rohr-mit-exklusivem-bodenbelag?variant=51490616967496)
     Availability: Available
     Price: 2.745,00 € EUR
-- [Duschrinne 5-Rohr mit Wärmetauscher für Naturstein](https://unocconi.com/products/duschrinne-joulia-5-rohr-mit-exklusivem-bodenbelag): Duschrinne Joulia 5-Rohr für Fein- und Naturstein: 49 % Wärmerückgewinnung, 120 mm Einbautiefe, DVGW. 20 % Steuerbonus (§ 35c) mit Fachbetrieb möglich.
-  Updated: 2026-12-20T15:35:28Z
+  - [raumseitige Montage / mit Turbulatoren](https://unocconi.com/products/duschrinne-joulia-3-rohr-mit-exklusivem-bodenbelag?variant=51490616934728)
+    Availability: Available
+    Price: 2.815,00 € EUR
+- [Duschrinne 5-Rohr mit Wärmetauscher, Naturstein | Unocconi](https://unocconi.com/products/duschrinne-joulia-5-rohr-mit-exklusivem-bodenbelag): Duschrinne Joulia 5-Rohr für Fein- und Naturstein: bis 49 % Wärmerückgewinnung mit Wärmetauscher, DVGW-zertifiziert. Jetzt bei Unocconi.
+  Updated: 2026-12-27T18:40:48Z
   Vendor: Joulia
   Product Type: Duschrinne mit Wärmetauscher
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0726/4377/2735/files/Unocconi_5_Rohr_Duschrinne_fuer_exklusive_Bodenbelaege.png?v=1797776578
-  - [raumseitige Montage / mit Turbulatoren](https://unocconi.com/products/duschrinne-joulia-5-rohr-mit-exklusivem-bodenbelag?variant=51490658386248)
-    Availability: Available
-    Price: 3.566,00 € EUR
   - [raumseitige Montage / ohne Turbulatoren](https://unocconi.com/products/duschrinne-joulia-5-rohr-mit-exklusivem-bodenbelag?variant=51490658419016)
     Availability: Available
     Price: 3.474,00 € EUR
-- [Duschplatte Original mit Wärmetauscher – 499 €](https://unocconi.com/products/duschplatte-original): Duschplatte Original mit Bambus-Trittplatte: 37,6 % Wirkungsgrad, 499 €, 5 Jahre Garantie. In 30 Minuten selbst eingebaut, ohne Umbau und ohne Strom.
-  Updated: 2026-12-20T17:23:01Z
+  - [raumseitige Montage / mit Turbulatoren](https://unocconi.com/products/duschrinne-joulia-5-rohr-mit-exklusivem-bodenbelag?variant=51490658386248)
+    Availability: Available
+    Price: 3.566,00 € EUR
+- [Duschplatte Original mit Wärmetauscher | Unocconi](https://unocconi.com/products/duschplatte-original): Duschplatte für den Duschboden: wärmt das Kaltwasser mit dem ablaufenden Duschwasser vor. 37,6 % Wirkungsgrad, 499 €, in 30 Minuten selbst eingebaut.
+  Updated: 2026-12-27T19:21:28Z
   Vendor: Unocconi
   Product Type: Duschplatte mit Wärmetauscher
   Availability: Available
@@ -221,14 +221,14 @@
     Availability: Available
     Price: 499,00 € EUR
 - [Duschplatte Pure mit Wärmetauscher – 349 €](https://unocconi.com/products/duschplatte-pure): Duschplatte Pure mit Edelstahl-Trittplatte: 37,6 % Wirkungsgrad, 349 €, 5 Jahre Garantie. In 30 Minuten selbst eingebaut, ohne Umbau und ohne Strom.
-  Updated: 2026-12-20T17:23:01Z
+  Updated: 2026-12-23T17:19:13Z
   Vendor: Unocconi
   Product Type: Duschplatte mit Wärmetauscher
   Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0726/4377/2735/files/Duschplatte_Pure.png?v=1791746049
+  Image: https://cdn.shopify.com/s/files/1/0726/4377/2735/files/Duschplatte_Pure.png?v=1798031091
   - [110 cm / Montageset & Reinigungszubehör](https://unocconi.com/products/duschplatte-pure?variant=53909183922504)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0726/4377/2735/files/Duschplatte_15.png?v=1787754366
+    Image: https://cdn.shopify.com/s/files/1/0726/4377/2735/files/Duschplatte_15.png?v=1798031093
     Price: 349,00 € EUR
   - [120 cm / Montageset & Reinigungszubehör](https://unocconi.com/products/duschplatte-pure?variant=53909183955272)
     Availability: Available
@@ -239,8 +239,8 @@
   - [140 cm / Montageset & Reinigungszubehör](https://unocconi.com/products/duschplatte-pure?variant=53909184020808)
     Availability: Available
     Price: 349,00 € EUR
-- [Duschplatte mit Wärmetauscher: Pure und Original](https://unocconi.com/products/duschplatte-uebersicht): Duschplatte mit Wärmetauscher: 37,6 % Wirkungsgrad. Pure 349 €, Original mit Bambus 499 €. 5 Jahre Garantie, § 35c bei Einbau durch Fachbetrieb.
-  Updated: 2026-12-20T17:29:42Z
+- [Duschplatte mit Wärmetauscher: Pure und Original | Unocconi](https://unocconi.com/products/duschplatte-uebersicht): Duschplatte mit Wärmetauscher: 37,6 % Wirkungsgrad. Pure 349 €, Original mit Bambus 499 €. 5 Jahre Garantie, § 35c bei Einbau durch Fachbetrieb.
+  Updated: 2026-12-27T13:47:11Z
   Vendor: Unocconi
   Product Type: Duschplatte mit Wärmetauscher
   Availability: Available
@@ -251,7 +251,7 @@
     Price: 499,00 € EUR
   - [110 cm / Edelstahl schwarz](https://unocconi.com/products/duschplatte-uebersicht?variant=54343393149256)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0726/4377/2735/files/Unocconi_Duschplatte_Pure.png?v=1787764022
+    Image: https://cdn.shopify.com/s/files/1/0726/4377/2735/files/Unocconi_Duschplatte_Pure.png?v=1798031093
     Price: 349,00 € EUR
   - [120 cm / Bambus](https://unocconi.com/products/duschplatte-uebersicht?variant=53910967583048)
     Availability: Available
@@ -259,7 +259,7 @@
     Price: 499,00 € EUR
   - [120 cm / Edelstahl schwarz](https://unocconi.com/products/duschplatte-uebersicht?variant=54343393182024)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0726/4377/2735/files/Unocconi_Duschplatte_Pure.png?v=1787764022
+    Image: https://cdn.shopify.com/s/files/1/0726/4377/2735/files/Unocconi_Duschplatte_Pure.png?v=1798031093
     Price: 349,00 € EUR
   - [130 cm / Bambus](https://unocconi.com/products/duschplatte-uebersicht?variant=53910967615816)
     Availability: Available
@@ -267,7 +267,7 @@
     Price: 499,00 € EUR
   - [130 cm / Edelstahl schwarz](https://unocconi.com/products/duschplatte-uebersicht?variant=54343393214792)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0726/4377/2735/files/Unocconi_Duschplatte_Pure.png?v=1787764022
+    Image: https://cdn.shopify.com/s/files/1/0726/4377/2735/files/Unocconi_Duschplatte_Pure.png?v=1798031093
     Price: 349,00 € EUR
   - [140 cm / Bambus](https://unocconi.com/products/duschplatte-uebersicht?variant=53910967648584)
     Availability: Available
@@ -275,10 +275,10 @@
     Price: 499,00 € EUR
   - [140 cm / Edelstahl schwarz](https://unocconi.com/products/duschplatte-uebersicht?variant=54343393247560)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0726/4377/2735/files/Unocconi_Duschplatte_Pure.png?v=1787764022
+    Image: https://cdn.shopify.com/s/files/1/0726/4377/2735/files/Unocconi_Duschplatte_Pure.png?v=1798031093
     Price: 349,00 € EUR
-- [Wärmetauscher-Set für die Dusche ohne Trittplatte](https://unocconi.com/products/waermetauscher-set): Wärmetauscher, Montageset und Schlauch im Paket für 307 €. Ohne Trittplatte, mit 110 bis 140 cm Schlauchlänge zum Nachrüsten Ihrer Dusche.
-  Updated: 2026-12-20T21:24:19Z
+- [Wärmetauscher-Set für die Dusche ohne Trittplatte | Unocconi](https://unocconi.com/products/waermetauscher-set): Wärmetauscher, Montageset und Schlauch im Paket für 307 €. Ohne Trittplatte, mit 110 bis 140 cm Schlauchlänge zum Nachrüsten Ihrer Dusche.
+  Updated: 2026-12-27T13:47:11Z
   Vendor: Unocconi
   Product Type: Duschplatte mit Wärmetauscher
   Availability: Available
@@ -299,22 +299,16 @@
 ## Collections
 
 - [Duschrinnen mit Wärmetauscher](https://unocconi.com/collections/shop-duschrinnen-mit-warmetauscher): Duschrinnen mit Wärmetauscher: Joulia 3- bis 10-Rohr, 37–60 % Wärmerückgewinnung. Swiss Made, DVGW-zertifiziert, 20 % Steuerermäßigung (§ 35c).
-  Updated: 2026-12-20T17:24:21Z
+  Updated: 2026-12-27T13:47:57Z
   Total Products: 6
 - [Duschrohre mit Wärmetauscher](https://unocconi.com/collections/shop-fallrohr-mit-warmetauscher): Duschrohre mit Wärmetauscher: Recoup 170 cm, 210 cm und 210 cm HF, 53–69 % Wärmerückgewinnung, 10 Jahre Garantie, 20 % Steuerermäßigung (§ 35c).
-  Updated: 2026-12-20T17:24:21Z
+  Updated: 2026-12-22T20:29:20Z
   Total Products: 3
 - [Alle Produkte](https://unocconi.com/collections/shop): Duschplatten ab 349 €, Duschrohre ab 882 € und Duschrinnen ab 2.476 € mit Wärmetauscher kaufen. Bis 69 % Wirkungsgrad, Versand nach DE und AT.
-  Updated: 2026-12-20T14:44:53Z
+  Updated: 2026-12-27T13:47:57Z
   Total Products: 11
-- [Duschrinne 5-Rohr mit Wärmetauscher](https://unocconi.com/collections/duschrinne-joulia-5-rohr): Duschrinne 5-Rohr mit integriertem Wärmetauscher: 49 % Wärmerückgewinnung bei 120 mm Einbautiefe. DVGW-zertifiziert, 20 % Steuerermäßigung (§ 35c).
-  Updated: 2026-12-16T17:53:27Z
-  Total Products: 2
-- [Duschrinne 3-Rohr mit Wärmetauscher](https://unocconi.com/collections/duschrinne-3-rohr-mit-warmetauscher): Duschrinne 3-Rohr mit integriertem Wärmetauscher: 37 % Wärmerückgewinnung bei nur 89 mm Einbautiefe. DVGW-zertifiziert, 20 % Steuerermäßigung (§ 35c).
-  Updated: 2026-12-16T17:53:27Z
-  Total Products: 2
 - [Duschplatten mit Wärmetauscher](https://unocconi.com/collections/duschplatten-mit-warmetauscher): Duschplatten mit Wärmetauscher kaufen: Wärmerückgewinnung in 30 Minuten nachrüsten – ohne Handwerker, auch zur Miete. Ab 349 €, 5 Jahre Garantie.
-  Updated: 2026-12-20T20:46:48Z
+  Updated: 2026-12-27T13:47:57Z
   Total Products: 3
 
 ## Blogs
@@ -336,7 +330,7 @@
     Updated: 2026-12-20T17:54:52Z
     Author: Valentin Nittbaur
   - [Wärmerückgewinnung beim Duschen: Technik und Nutzen](https://unocconi.com/blogs/blog-warmeruckgewinnung-beim-duschen/warmeruckgewinnung-beim-duschen): Wärmerückgewinnung beim Duschen: Technik und Nutzen
-    Updated: 2026-12-20T19:16:24Z
+    Updated: 2026-12-27T18:50:20Z
     Author: Valentin Nittbaur
   - [Förderung der Duschwasser-Wärmerückgewinnung (DWRG)](https://unocconi.com/blogs/blog-warmeruckgewinnung-beim-duschen/forderung-der-duschwasser-warmeruckgewinnung): Förderung der Duschwasser-Wärmerückgewinnung (DWRG)
     Updated: 2026-12-20T17:54:52Z
@@ -363,28 +357,28 @@
     Updated: 2026-12-20T17:54:54Z
     Author: Valentin Nittbaur
   - [Unocconi bei p!kster: Wärmerückgewinnung beim Duschen](https://unocconi.com/blogs/blog-warmeruckgewinnung-beim-duschen/pikster): Unocconi bei p!kster: Wärmerückgewinnung beim Duschen
-    Updated: 2026-12-20T17:54:54Z
+    Updated: 2026-12-27T18:50:20Z
     Author: Valentin Nittbaur
   - [Dein Energiewerk GmbH: Energieberatung und Sanierung](https://unocconi.com/blogs/blog-warmeruckgewinnung-beim-duschen/dein-energiewerk-gmbh): Dein Energiewerk GmbH: Energieberatung und Sanierung
-    Updated: 2026-12-20T17:54:54Z
+    Updated: 2026-12-27T18:50:20Z
     Author: Valentin Nittbaur
   - [Was kostet Duschen wirklich? Warmwasserkosten 2026](https://unocconi.com/blogs/blog-warmeruckgewinnung-beim-duschen/wie-viel-kostet-duschen-wirklich-die-versteckten-kosten-einer-taeglichen-dusche-im-jahr-2026): Was kostet Duschen wirklich? Warmwasserkosten 2026
-    Updated: 2026-12-20T17:54:54Z
+    Updated: 2026-12-21T17:29:35Z
     Author: Valentin Nittbaur
   - [Wärmerückgewinnung in der SHK-Branche: Chancen](https://unocconi.com/blogs/blog-warmeruckgewinnung-beim-duschen/warmeruckgewinnung-in-der-shk-branche-chancen-fur-installationsbetriebe): Wärmerückgewinnung in der SHK-Branche: Chancen
-    Updated: 2026-12-20T19:14:41Z
+    Updated: 2026-12-21T17:47:05Z
     Author: Valentin Nittbaur
   - [Durchlauferhitzer mit Wärmerückgewinnung ergänzen](https://unocconi.com/blogs/blog-warmeruckgewinnung-beim-duschen/die-perfekte-ergaenzung-zum-durchlauferhitzer-waermerueckgewinnung-beim-duschen): Durchlauferhitzer mit Wärmerückgewinnung ergänzen
     Updated: 2026-12-20T19:14:41Z
     Author: Valentin Nittbaur
   - [Badsanierung Stuttgart: Walz Badmanufaktur & Unocconi](https://unocconi.com/blogs/blog-warmeruckgewinnung-beim-duschen/walz-badmanufaktur): Badsanierung Stuttgart: Walz Badmanufaktur & Unocconi
-    Updated: 2026-12-20T19:14:41Z
+    Updated: 2026-12-27T18:50:20Z
     Author: Valentin Nittbaur
   - [Wärmerückgewinnung beim Duschen: einfach erklärt](https://unocconi.com/blogs/blog-warmeruckgewinnung-beim-duschen/einfach-erklaert): Wärmerückgewinnung beim Duschen: einfach erklärt
-    Updated: 2026-12-20T19:14:40Z
+    Updated: 2026-12-21T17:35:23Z
     Author: Steffen Nittbaur
   - [Schmidt-Bad-Heizung GmbH setzt auf Wärmerückgewinnung](https://unocconi.com/blogs/blog-warmeruckgewinnung-beim-duschen/schmidt-bad-heizung-gmbh): Schmidt-Bad-Heizung GmbH setzt auf Wärmerückgewinnung
-    Updated: 2026-12-20T17:54:55Z
+    Updated: 2026-12-27T18:50:20Z
     Author: Valentin Nittbaur
   - [Dusche nachrüsten: Wärmerückgewinnung beim Duschen](https://unocconi.com/blogs/blog-warmeruckgewinnung-beim-duschen/dusche-nachrusten-und-energie-sparen-so-funktioniert-warmeruckgewinnung-beim-duschen): Dusche nachrüsten: Wärmerückgewinnung beim Duschen
     Updated: 2026-12-20T19:14:42Z
@@ -393,14 +387,14 @@
     Updated: 2026-12-20T19:14:41Z
     Author: Valentin Nittbaur
   - [Referenz Hotel Terrace Engelberg – Wärmerückgewinnung](https://unocconi.com/blogs/blog-warmeruckgewinnung-beim-duschen/referenzprojekt-waermerueckgewinnung-beim-duschen-hotel-terrace-engelberg): Referenz Hotel Terrace Engelberg – Wärmerückgewinnung
-    Updated: 2026-12-20T19:14:40Z
+    Updated: 2026-12-27T18:50:20Z
     Author: Valentin Nittbaur
   - [Nachhaltigkeit im Handwerk: Chancen für SHK-Betriebe](https://unocconi.com/blogs/blog-warmeruckgewinnung-beim-duschen/nachhaltigkeit-im-handwerk): Nachhaltigkeit im Handwerk: Chancen für SHK-Betriebe
     Updated: 2026-12-20T19:14:40Z
     Author: Steffen Nittbaur
     Tags: Beratung, Handwerk, SHK
   - [Duschwasser-Wärmerückgewinnung: Leitfaden mit Fakten](https://unocconi.com/blogs/blog-warmeruckgewinnung-beim-duschen/duschwasser-waermerueckgewinnung-leitfaden): Duschwasser-Wärmerückgewinnung: Leitfaden mit Fakten
-    Updated: 2026-12-20T19:14:42Z
+    Updated: 2026-12-27T18:50:20Z
     Author: Steffen Nittbaur
     Tags: Duschwasser-Wärmerückgewinnung, Grundlagen, Leitfaden
 
@@ -411,9 +405,9 @@
 - [Datenschutzerklärung (DSGVO) | Unocconi GmbH](https://unocconi.com/pages/datenschutz): 1. Allgemeine Hinweise und Grundsätze der Datenverarbeitung Wir freuen uns, dass Sie unsere Website besuchen. Der Schutz Ihrer Privatsphäre und der...
   Updated: 2026-12-20T20:27:30Z
 - [Versandbedingungen und Lieferzeiten | Unocconi GmbH](https://unocconi.com/pages/versandbedingungen-unocconi-gmbh): Wir bieten Ihnen einen zuverlässigen und versicherten Versandservice mit DHL, UPS oder FedEx für Ihre Bestellungen an. Unsere Produkte werden sorgf...
-  Updated: 2026-12-20T17:29:42Z
-- [Kontakt und Beratung | Unocconi GmbH, Filderstadt](https://unocconi.com/pages/kontakt-unocconi-gmbh): 
-  Updated: 2026-12-20T17:29:42Z
+  Updated: 2026-12-21T16:48:08Z
+- [Kontakt und Beratung zur Wärmerückgewinnung | Unocconi](https://unocconi.com/pages/kontakt-unocconi-gmbh): 
+  Updated: 2026-12-27T17:43:31Z
 - [Duschrinne Wärmetauscher: Zertifikate, Downloads | Unocconi](https://unocconi.com/pages/zertifikate-und-downloads-duschrinnen-mit-integriertem-waermetauscher): 
   Updated: 2026-12-20T17:29:42Z
 - [Duschrinne mit Wärmetauscher: Montage, Reinigung | Unocconi](https://unocconi.com/pages/reinigung-und-montage-duschrinnen-mit-waermetauscher): 
@@ -429,15 +423,15 @@
 - [Über uns: Unocconi GmbH aus Filderstadt | Unocconi](https://unocconi.com/pages/ueber-uns-unocconi-gmbh): 
   Updated: 2026-12-16T17:10:15Z
 - [AGB und Widerrufsrecht | Unocconi GmbH](https://unocconi.com/pages/agb): §1 Allgemeines, Geltungsbereich 1.1. Diese Allgemeinen Geschäftsbedingungen (AGB) der Firma Unocconi GmbH, Römersteinweg 21, 70794 Filderstadt (Ver...
-  Updated: 2026-12-20T18:03:34Z
+  Updated: 2026-12-21T16:58:27Z
 - [Duschrohr mit Wärmerückgewinnung ab 882 € | Unocconi](https://unocconi.com/pages/duschrohr-ubersicht): 
   Updated: 2026-12-20T19:14:43Z
 - [Duschrohr mit Wärmetauscher montieren: Anleitung | Unocconi](https://unocconi.com/pages/montage-duschrohr-warmetauscher): 
   Updated: 2026-11-28T18:00:14Z
 - [Duschrohr Wärmetauscher: Zertifikate, Downloads | Unocconi](https://unocconi.com/pages/fallrohr-waermetauscher-zertifikate-downloads): 
   Updated: 2026-12-20T17:22:28Z
-- [Duschrinne mit Wärmerückgewinnung ab 2.476 € | Unocconi](https://unocconi.com/pages/duschrinne-ubersicht): 
-  Updated: 2026-12-20T19:14:43Z
+- [Duschrinne mit Wärmerückgewinnung: 37–60 % Wärme zurück](https://unocconi.com/pages/duschrinne-ubersicht): 
+  Updated: 2026-12-27T19:21:28Z
 - [Unocconi Partner werden oder Fachbetrieb finden](https://unocconi.com/pages/unocconi-partner): Loading store locator from Stockist store locator...
   Updated: 2026-12-15T20:42:37Z
 - [Wir finden Ihren Unocconi Partner](https://unocconi.com/pages/unocconi-partner-finden): .upl{max-width:1100px;margin:0 auto;padding:48px 20px}.upl h2{font-size:clamp(24px,3vw,34px);line-height:1.2;margin:0 0 8px}.upl p{font-size:16px;m...
@@ -450,10 +444,6 @@
   Updated: 2026-12-20T14:44:25Z
 - [Koch-Bautechnik Energieberatung Riedlingen | Unocconi Partner](https://unocconi.com/pages/partner-koch-bautechnik-energieberatung): 
   Updated: 2026-12-20T14:44:25Z
-- [Duschrohr mit Wärmetauscher kaufen: alle Modelle | Unocconi](https://unocconi.com/pages/shop-counter-flow-duschrohr-mit-warmetauscher): 
-  Updated: 2026-12-20T14:02:57Z
-- [Duschrinne mit Wärmetauscher kaufen: alle Modelle | Unocconi](https://unocconi.com/pages/shop-joulia-duschrinnen-mit-warmetauscher): 
-  Updated: 2026-12-16T19:36:50Z
 - [e0 Energiekonzepte – Wärmerückgewinnung beim Duschen](https://unocconi.com/pages/partner-e0-energiekonzepte): 
   Updated: 2026-10-27T21:13:54Z
 - [Götz Haustechnik – Wärmerückgewinnung beim Duschen](https://unocconi.com/pages/partner-goetz-haustechnik): 
@@ -474,8 +464,8 @@
   Updated: 2026-12-08T21:00:08Z
 - [Handelsvertreter für Wärmerückgewinnung werden](https://unocconi.com/pages/partner-werden): 
   Updated: 2026-12-20T15:12:00Z
-- [Förderung Wärmerückgewinnung Dusche: BEG, § 35c](https://unocconi.com/pages/beg-foerderung): 
-  Updated: 2026-12-20T16:46:43Z
+- [Förderung Wärmerückgewinnung Dusche: BEG, § 35c | Unocconi](https://unocconi.com/pages/beg-foerderung): 
+  Updated: 2026-12-27T13:47:57Z
 - [IGETEC – Wärmerückgewinnung beim Duschen](https://unocconi.com/pages/partner-igetec): 
   Updated: 2026-12-08T15:51:34Z
 - [Walz Badmanufaktur – Wärmerückgewinnung beim Duschen](https://unocconi.com/pages/partner-walz-badmanufaktur): 
@@ -506,10 +496,8 @@
   Updated: 2026-12-20T14:45:54Z
 - [Duschplatte: Einbau kostenlos prüfen lassen | Unocconi](https://unocconi.com/pages/kostenlose-prufung-ihrer-einbausituation): 
   Updated: 2026-12-20T16:46:43Z
-- [Duschplatte mit Wärmetauscher montieren: Anleitung | Unocconi](https://unocconi.com/pages/montage-unocconi-duschplatte-mit-waermetauscher): 
-  Updated: 2026-12-08T15:51:34Z
-- [Duschplatte mit Wärmetauscher kaufen: 2 Modelle | Unocconi](https://unocconi.com/pages/shop-duschplatten-mit-waermetauscher): 
-  Updated: 2026-12-20T16:46:43Z
+- [Duschplatte mit Wärmetauscher montieren | Unocconi](https://unocconi.com/pages/montage-unocconi-duschplatte-mit-waermetauscher): 
+  Updated: 2026-12-27T12:03:28Z
 - [Ingenieurbüro Schmidt – Wärmerückgewinnung Dusche](https://unocconi.com/pages/ingenieurbuero-schmidt): 
   Updated: 2026-10-27T21:15:30Z
 - [KillerKonzept Energieberatung – Wärmerückgewinnung](https://unocconi.com/pages/partner-killerkonzept-energieberatung): 
@@ -519,9 +507,11 @@
 - [DevaEnergia Ludwigswinkel – Energieberater & Architekt](https://unocconi.com/pages/partner-devaenergia): 
   Updated: 2026-12-08T15:51:35Z
 - [Garantie: Duschrohr, Duschrinne, Duschplatte | Unocconi](https://unocconi.com/pages/garantie): Auf die Systeme in unserem Shop geben die jeweiligen Hersteller eine freiwillige Garantie. Ihre gesetzlichen Gewährleistungsrechte gegenüber der Un...
-  Updated: 2026-12-20T16:46:43Z
+  Updated: 2026-12-27T18:22:47Z
 - [Produktfakten: Wirkungsgrad, Preise, Garantie | Unocconi](https://unocconi.com/pages/produktfakten): Hier finden Sie die wichtigsten Werte aller Unocconi-Produkte auf einen Blick. Alle Preise inkl. MwSt. Stand: Dezember 2026.Unocconi auf einen Blic...
-  Updated: 2026-12-16T15:31:30Z
+  Updated: 2026-12-21T16:19:46Z
+- [Karriere bei Unocconi: Initiativbewerbung und Vertrieb](https://unocconi.com/pages/karriere-seite): 
+  Updated: 2026-12-27T23:32:13Z
 
 ## Policies
 
