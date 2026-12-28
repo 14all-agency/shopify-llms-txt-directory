@@ -6,7 +6,7 @@
 - Timezone: America/Chicago
 - Created At: 2026-01-06T15:56:29Z
 - Contact Email: admin@freedomkettlecorn.com
-- Updated At: 2026-12-21T01:03:21.247Z
+- Updated At: 2026-12-28T01:03:35.103Z
 
 ## Products
 
@@ -86,7 +86,7 @@
     Availability: Available
     Price: $139.99 USD
 - [Cinnamon Toast Kettle Corn – Gourmet Cinnamon Sugar Popcorn | Freedom Kettle Corn](https://www.freedomkettlecorn.com/products/cinnamon-toast): Freshly popped kettle corn coated with sweet cinnamon sugar flavor and a satisfying crunch. Freedom Cinnamon Toast Kettle Corn tastes just like your favorite cinnamon toast treat.
-  Updated: 2026-12-17T15:49:21Z
+  Updated: 2026-12-25T21:38:01Z
   Vendor: Freedom Kettle Corn Of Arkansas
   Product Type: Popcorn
   Availability: Available
@@ -188,7 +188,7 @@
     Availability: Available
     Price: $11.99 USD
 - [White Cheddar Jalapeño Kettle Corn – Spicy Gourmet Popcorn | Freedom Kettle Corn](https://www.freedomkettlecorn.com/products/white-cheddar-jalapeno): Bold white cheddar meets zesty jalapeño heat in Freedom White Cheddar Jalapeño Kettle Corn for a savory, spicy gourmet popcorn with the perfect crunch.
-  Updated: 2026-12-17T00:54:02Z
+  Updated: 2026-12-21T18:33:06Z
   Vendor: Freedom Kettle Corn Of Arkansas
   Product Type: Popcorn
   Availability: Available
@@ -204,7 +204,7 @@
     Availability: Available
     Price: $11.99 USD
 - [Garlic Parmesan Popcorn – Bold No-Sugar Gourmet Snack | Freedom Kettle Corn](https://www.freedomkettlecorn.com/products/garlic-parmesan): Bold roasted garlic and aged Parmesan on fresh-popped popcorn — no sugar, all flavor. A savory gourmet snack handcrafted in small batches in Arkansas.
-  Updated: 2026-12-17T00:54:03Z
+  Updated: 2026-12-21T18:33:06Z
   Vendor: Freedom Kettle Corn Of Arkansas
   Product Type: Popcorn
   Availability: Available
@@ -256,7 +256,7 @@
     Availability: Available
     Price: $13.99 USD
 - [Classic Sweet & Salty Kettle Corn | Freedom Kettle Corn](https://www.freedomkettlecorn.com/products/classic-kettle-corn): Enjoy the timeless taste of Freedom Classic Kettle Corn, freshly popped with the perfect balance of sweet and salty flavor. Light, crispy, and handcrafted in small batches for an irresistible snack everyone loves.
-  Updated: 2026-12-18T17:38:55Z
+  Updated: 2026-12-21T23:10:24Z
   Vendor: Freedom Kettle Corn Of Arkansas
   Product Type: Popcorn
   Availability: Available
@@ -295,7 +295,7 @@
     Availability: Available
     Price: $109.99 USD
 - [Sweet White Cheddar Kettle Corn – Creamy Gourmet Popcorn | Freedom Kettle Corn](https://www.freedomkettlecorn.com/products/sweet-white-cheddar): Creamy white cheddar meets sweet kettle corn in this irresistible gourmet snack. Fresh-popped in small batches in Arkansas by Freedom Kettle Corn.
-  Updated: 2026-12-18T17:38:55Z
+  Updated: 2026-12-21T18:33:06Z
   Vendor: Freedom Kettle Corn Of Arkansas
   Product Type: Popcorn
   Availability: Available
@@ -326,7 +326,7 @@
     Availability: Available
     Price: $12.99 USD
 - [Spicy Cheddar Kettle Corn – Bold Gourmet Popcorn | Freedom Kettle Corn](https://www.freedomkettlecorn.com/products/spicy-cheddar): Freshly popped kettle corn coated with rich cheddar cheese and zesty spices. Freedom Spicy Cheddar Kettle Corn delivers the perfect balance of cheesy flavor and satisfying heat.
-  Updated: 2026-12-17T00:54:05Z
+  Updated: 2026-12-25T21:38:35Z
   Vendor: Freedom Kettle Corn Of Arkansas
   Product Type: Popcorn
   Availability: Available
@@ -364,7 +364,7 @@
     Availability: Available
     Price: $89.99 USD
 - [Apple Pie Kettle Corn – Sweet Cinnamon Snack Popcorn | Freedom Kettle Corn](https://www.freedomkettlecorn.com/products/apple-pie): Sweet apple, warm cinnamon, and crunchy kettle corn come together in this delicious gourmet snack. Freshly popped and full of cozy bakery-inspired flavor.
-  Updated: 2026-12-17T00:54:06Z
+  Updated: 2026-12-21T18:33:03Z
   Vendor: Freedom Kettle Corn Of Arkansas
   Product Type: Popcorn
   Availability: Available
@@ -394,7 +394,7 @@
     Availability: Available
     Price: $13.99 USD
 - [Sharp Cheddar Popcorn – Bold No-Sugar Gourmet Snack | Freedom Kettle Corn](https://www.freedomkettlecorn.com/products/sharp-cheddar): Intense, tangy sharp cheddar on fresh-popped popcorn — no sugar, non-GMO. The bold savory snack for serious cheese lovers, handcrafted in Arkansas.
-  Updated: 2026-12-18T17:38:56Z
+  Updated: 2026-12-21T18:32:56Z
   Vendor: Freedom Kettle Corn Of Arkansas
   Product Type: Popcorn
   Availability: Available
@@ -444,7 +444,7 @@
   Image: https://cdn.shopify.com/s/files/1/0645/8019/0269/files/kettle-corn-cake_2c789975-50cd-4ff4-98f9-2061a9a563c3.png?v=1794512880
   Price: $34.99 USD
 - [Pumpkin Pie Kettle Corn – Warm Spiced Fall Popcorn | Freedom Kettle Corn](https://www.freedomkettlecorn.com/products/pumpkin-pie-ketle-corn): Cinnamon, nutmeg, and clove meet sweet-salty kettle corn in this cozy seasonal treat. Freedom Pumpkin Pie Kettle Corn is the perfect fall snack or holiday gift.
-  Updated: 2026-12-17T00:54:08Z
+  Updated: 2026-12-25T21:40:21Z
   Vendor: Freedom Kettle Corn Of Arkansas
   Product Type: Popcorn
   Availability: Available
@@ -483,31 +483,31 @@
 ## Collections
 
 - [Home page](https://www.freedomkettlecorn.com/collections/frontpage)
-  Updated: 2026-12-20T12:17:07Z
+  Updated: 2026-12-22T12:18:13Z
   Total Products: 24
 - [All Popcorn](https://www.freedomkettlecorn.com/collections/imported-products): Shop all gourmet kettle corn from Freedom Kettle Corn of Arkansas. Sweet, savory, spicy & seasonal flavors handcrafted fresh in small batches. Order online!
-  Updated: 2026-12-20T12:17:07Z
+  Updated: 2026-12-22T12:18:13Z
   Total Products: 24
 - [Sweet](https://www.freedomkettlecorn.com/collections/sweet-popcorn): Shop handcrafted sweet kettle corn from Freedom Kettle Corn of Arkansas. Classic caramel, cinnamon, and more. Order online for fresh-popped gourmet flavor.
-  Updated: 2026-12-19T12:17:37Z
+  Updated: 2026-12-22T12:18:13Z
   Total Products: 13
 - [Savory](https://www.freedomkettlecorn.com/collections/savory-popcorn): Explore savory gourmet kettle corn from Freedom Kettle Corn of Arkansas. Bold, handcrafted flavors made fresh in small batches. Order online today!
-  Updated: 2026-12-19T12:17:37Z
+  Updated: 2026-12-22T12:18:13Z
   Total Products: 4
 - [Spicy](https://www.freedomkettlecorn.com/collections/spicy-popcorn): Turn up the heat with Freedom Kettle Corn's spicy flavors. Handcrafted in small batches in Arkansas for bold, fiery snacking. Order online today!
-  Updated: 2026-12-17T12:16:07Z
+  Updated: 2026-12-22T12:18:13Z
   Total Products: 4
 - [Bulk Party Bags](https://www.freedomkettlecorn.com/collections/party-bags): Order bulk kettle corn party bags from Freedom Kettle Corn of Arkansas. Perfect for events, weddings & parties. Fresh, handcrafted gourmet popcorn. Order now!
-  Updated: 2026-12-20T12:17:07Z
+  Updated: 2026-12-22T12:18:13Z
   Total Products: 4
 - [Multi Packs](https://www.freedomkettlecorn.com/collections/multi-packs): Try multiple flavors with Freedom Kettle Corn multi packs. Handcrafted gourmet kettle corn from Arkansas. Perfect for sampling & gifting. Order online!
   Updated: 2026-12-18T12:17:20Z
   Total Products: 4
 - [Seasonal](https://www.freedomkettlecorn.com/collections/seasonal): Shop limited-time seasonal kettle corn from Freedom Kettle Corn of Arkansas. Handcrafted gourmet flavors available for a limited time only. Order before they're gone!
-  Updated: 2026-12-16T17:55:48Z
+  Updated: 2026-12-22T12:18:13Z
   Total Products: 4
 - [New! Shopify performance sharing is now turned on](https://www.freedomkettlecorn.com/collections/for-shopify-performance-tracking): This collection was automatically created by Faire as part of the "Performance sharing" feature which shares product performance data from Shopify to optimize your Faire catalog. Please do not modify or delete this collection, as it is used for analytics and sales insights. You can manage the "Performance sharing" feature from the Preferences page within the Faire sales channel.
-  Updated: 2026-12-20T12:17:07Z
+  Updated: 2026-12-22T12:18:13Z
   Total Products: 27
 
 ## Store Pages
@@ -522,7 +522,7 @@
 ## Policies
 
 - [Privacy Policy](https://www.freedomkettlecorn.com/policies/privacy-policy)
-  Updated: 2026-12-15T18:06:21Z
+  Updated: 2026-12-27T01:17:11Z
 - [Refund Policy](https://www.freedomkettlecorn.com/policies/refund-policy)
   Updated: 2026-04-15T17:19:55Z
 - [Terms of Service](https://www.freedomkettlecorn.com/policies/terms-of-service)
