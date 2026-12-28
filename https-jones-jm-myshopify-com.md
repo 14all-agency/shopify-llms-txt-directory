@@ -6,7 +6,7 @@
 - Timezone: America/New_York
 - Created At: 2025-01-12T05:43:12Z
 - Contact Email: hello424242@gmail.com
-- Updated At: 2026-12-20T01:06:04.991Z
+- Updated At: 2026-12-28T00:54:06.448Z
 
 ## Products
 
@@ -161,7 +161,7 @@
 ## Policies
 
 - [Privacy Policy](https://jones-jm.myshopify.com/policies/privacy-policy)
-  Updated: 2026-12-15T17:20:58Z
+  Updated: 2026-12-24T04:24:50Z
 - [Shipping Policy](https://jones-jm.myshopify.com/policies/shipping-policy)
   Updated: 2025-07-27T01:32:57Z
 - [Refund Policy](https://jones-jm.myshopify.com/policies/refund-policy)
