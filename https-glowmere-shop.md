@@ -6,7 +6,7 @@
 - Timezone: America/Los_Angeles
 - Created At: 2026-08-08T11:39:53Z
 - Contact Email: gilebrooks@gmail.com
-- Updated At: 2026-12-20T00:22:38.739Z
+- Updated At: 2026-12-28T00:22:23.036Z
 
 ## Products
 
@@ -1696,6 +1696,15 @@
     Author: Glowmere
   - [Illuminate Modern Living: The Glowmere™ Artemis Cream Table Lamp With Creative Layering Tips for Cozy Bedrooms and Small Spaces](https://glowmere.shop/blogs/news/illuminate-modern-living-the-glowmere™-artemis-cream-table-lamp-with-creative-layering-tips-for-cozy-bedrooms-and-small-spaces): Illuminate Modern Living: The Glowmere™ Artemis Cream Table Lamp With Creative Layering Tips for Cozy Bedrooms and Small Spaces
     Updated: 2026-12-16T11:04:35Z
+    Author: Glowmere
+  - [Discover the Glowmere™ Serena Lamp: Your Guide to Dimmable Ceramic Base Table Lamps and Layered Lighting for a Cozy Bedroom](https://glowmere.shop/blogs/news/discover-the-glowmere™-serena-lamp-your-guide-to-dimmable-ceramic-base-table-lamps-and-layered-lighting-for-a-cozy-bedroom): Discover the Glowmere™ Serena Lamp: Your Guide to Dimmable Ceramic Base Table Lamps and Layered Lighting for a Cozy Bedroom
+    Updated: 2026-12-21T11:04:00Z
+    Author: Glowmere
+  - [Glowmere™ Artemis Cream: Unravel Modern Living Room Lighting with Accent Table Lamps and Creative Patio Ideas](https://glowmere.shop/blogs/news/glowmere™-artemis-cream-unravel-modern-living-room-lighting-with-accent-table-lamps-and-creative-patio-ideas): Glowmere™ Artemis Cream: Unravel Modern Living Room Lighting with Accent Table Lamps and Creative Patio Ideas
+    Updated: 2026-12-22T11:02:18Z
+    Author: Glowmere
+  - [How to Achieve Mid-Century Modern Lighting with Glowmere™: A Guide on Layering Aesthetic Bedside Table Lamps and Contemporary Home Lighting](https://glowmere.shop/blogs/news/how-to-achieve-mid-century-modern-lighting-with-glowmere™-a-guide-on-layering-aesthetic-bedside-table-lamps-and-contemporary-home-lighting): How to Achieve Mid-Century Modern Lighting with Glowmere™: A Guide on Layering Aesthetic Bedside Table Lamps and Contemporary Home Lighting
+    Updated: 2026-12-23T11:05:24Z
     Author: Glowmere
 
 ## Store Pages
