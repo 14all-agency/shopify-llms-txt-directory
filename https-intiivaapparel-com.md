@@ -6,7 +6,7 @@
 - Timezone: America/Los_Angeles
 - Created At: 2024-05-02T19:13:32Z
 - Contact Email: intiiva1@gmail.com
-- Updated At: 2026-12-21T00:19:13.082Z
+- Updated At: 2026-12-28T00:26:51.641Z
 
 ## Products
 
@@ -3579,7 +3579,7 @@
 ## Policies
 
 - [Privacy Policy](https://intiivaapparel.com/policies/privacy-policy)
-  Updated: 2026-12-15T16:35:09Z
+  Updated: 2026-12-24T02:31:16Z
 - [Shipping Policy](https://intiivaapparel.com/policies/shipping-policy)
   Updated: 2025-12-02T01:18:08Z
 - [Refund Policy](https://intiivaapparel.com/policies/refund-policy)
