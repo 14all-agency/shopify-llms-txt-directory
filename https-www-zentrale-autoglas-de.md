@@ -6,7 +6,7 @@
 - Timezone: Europe/Berlin
 - Created At: 2023-12-08T07:33:19Z
 - Contact Email: post@zentrale-autoglas.de
-- Updated At: 2026-12-21T00:40:59.275Z
+- Updated At: 2026-12-28T00:41:00.232Z
 
 ## Collections
 
