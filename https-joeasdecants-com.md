@@ -6,7 +6,7 @@
 - Timezone: America/New_York
 - Created At: 2025-03-26T00:24:38Z
 - Contact Email: joeadecants@gmail.com
-- Updated At: 2026-12-21T00:41:15.248Z
+- Updated At: 2026-12-28T00:46:02.529Z
 
 Joe A.’s Decants
 [!IMPORTANT]
@@ -137,7 +137,7 @@ This document provides a structured overview of our offerings, brand standards, 
     Availability: Not Available
     Price: $59.00 USD
 - [Baraonda](https://joeasdecants.com/products/baraonda): Top Notes: Ambrette (Musk Mallow) Mid Notes: Rose Base Notes: Ambroxan, Whiskey, Musk, Woody Notes
-  Updated: 2026-11-21T01:57:51Z
+  Updated: 2026-12-27T01:11:12Z
   Vendor: Nasomatto
   Product Type: Baraonda
   Availability: Available
@@ -2192,7 +2192,7 @@ This document provides a structured overview of our offerings, brand standards, 
     Availability: Available
     Price: $50.00 USD
 - [Search](https://joeasdecants.com/products/search): Top Notes: Lime, Lemon, Mandarin Orange Mid Notes: Olibanum, Elemi, Black Pepper Base Notes: Cade Oil, Vetiver, Guaiac Wood
-  Updated: 2026-11-21T02:01:56Z
+  Updated: 2026-12-27T01:11:14Z
   Vendor: Amouage
   Product Type: Search
   Availability: Available
@@ -2447,7 +2447,7 @@ This document provides a structured overview of our offerings, brand standards, 
     Availability: Available
     Price: $39.00 USD
 - [40 Knots](https://joeasdecants.com/products/40-knots): Top Notes: Seawater, Salt Mid Notes: Green Notes Base Notes: Woody Notes, Cedar
-  Updated: 2026-12-08T15:24:41Z
+  Updated: 2026-12-27T01:11:17Z
   Vendor: Xerjoff
   Product Type: 40 Knots
   Availability: Available
@@ -2507,7 +2507,7 @@ This document provides a structured overview of our offerings, brand standards, 
     Availability: Available
     Price: $43.00 USD
 - [Monthly Gold Membership](https://joeasdecants.com/products/gold-membership_0): With Joe A.'s Gold Membership, you gain access to exclusive products, blogs, and information from Joe A. himself!
-  Updated: 2026-12-14T20:27:10Z
+  Updated: 2026-12-22T23:16:51Z
   Vendor: Joe A.'s Decants
   Product Type: Monthly Gold Membership
   Availability: Available
@@ -2529,7 +2529,7 @@ This document provides a structured overview of our offerings, brand standards, 
     Availability: Not Available
     Price: $65.00 USD
 - [A*Men Pure Havane](https://joeasdecants.com/products/a-men-pure-havane): Top Notes: White Honey, Tobacco Mid Notes: Vanille, Cacao, Patchouli Base Notes: Amber, French Labdanum, Styrax
-  Updated: 2026-11-27T04:05:25Z
+  Updated: 2026-12-27T01:11:17Z
   Vendor: Mugler
   Product Type: A*Men Pure Havane
   Availability: Available
@@ -2619,7 +2619,7 @@ This document provides a structured overview of our offerings, brand standards, 
     Availability: Not Available
     Price: $25.00 USD
 - [Commodity Whiskey](https://joeasdecants.com/products/commodity-whiskey): Top Notes: Violet, Black Currant, Plum Mid Notes: Lavender, Wormwood, Patchouli, Saffron Base Notes: Oak, Ambergris, Mahogany, Vanilla, Cedar, Vetiver
-  Updated: 2026-11-21T02:02:26Z
+  Updated: 2026-12-27T01:11:18Z
   Vendor: Commodity
   Product Type: Commodity Whiskey
   Availability: Available
@@ -2754,7 +2754,7 @@ This document provides a structured overview of our offerings, brand standards, 
     Availability: Not Available
     Price: $13.00 USD
 - [Plum In Cognac](https://joeasdecants.com/products/plum-in-cognac): Top Notes: Plum, Cinnamon, Immortelle, Osmanthus Mid Notes: Labdanum, Rum, Peru Balsam Base Notes: Vanilla, Haitian Vetiver
-  Updated: 2026-11-21T02:02:46Z
+  Updated: 2026-12-27T01:11:18Z
   Vendor: Scents of Wood
   Product Type: Plum In Cognac
   Availability: Available
@@ -3255,7 +3255,7 @@ This document provides a structured overview of our offerings, brand standards, 
   Updated: 2026-12-07T12:19:23Z
   Total Products: 59
 - [All Products](https://joeasdecants.com/collections/catalog): All of Joe A.'s Products.
-  Updated: 2026-12-18T12:18:31Z
+  Updated: 2026-12-27T12:25:59Z
   Total Products: 2212
 - [The Adventurer](https://joeasdecants.com/collections/the-adventurer)
   Updated: 2026-12-07T12:19:23Z
@@ -3705,7 +3705,7 @@ This document provides a structured overview of our offerings, brand standards, 
 ## Policies
 
 - [Privacy Policy](https://joeasdecants.com/policies/privacy-policy)
-  Updated: 2026-12-15T15:43:47Z
+  Updated: 2026-12-24T13:14:59Z
 - [Shipping Policy](https://joeasdecants.com/policies/shipping-policy)
   Updated: 2025-05-28T02:51:51Z
 - [Refund Policy](https://joeasdecants.com/policies/refund-policy)
