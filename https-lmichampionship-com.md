@@ -6,7 +6,7 @@
 - Timezone: Asia/Karachi
 - Created At: 2026-11-11T17:54:50Z
 - Contact Email: maherammar1616@gmail.com
-- Updated At: 2026-12-20T01:28:20.667Z
+- Updated At: 2026-12-28T00:17:07.393Z
 
 ## Products
 
@@ -249,14 +249,14 @@
   Image: https://cdn.shopify.com/s/files/1/0856/7432/8279/files/1.webp?v=1794419938
   Price: $125.00 USD
 - [AEW MJF American Championship Belt Wrestling Title Belt](https://lmichampionship.com/products/aew-mjf-american-championship-belt): Own AEW MJF American Championship belt with premium quality. Ideal for collectors and AEW enthusiasts. Shop now for a standout piece.
-  Updated: 2026-12-17T02:00:52Z
+  Updated: 2026-12-25T01:33:57Z
   Vendor: LMI Championship Belts
   Product Type: Championship Belt
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0856/7432/8279/files/1_c2a083d4-9e0d-4d02-b641-4297bf5a90de.webp?v=1794419942
   Price: $140.00 USD
 - [AEW Jack Perry TNT Championship Belt 2mm Brass](https://lmichampionship.com/products/aew-jack-perry-belt): Own AEW Jack Perry TNT Championship belt with premium quality. Ideal for collectors and AEW enthusiasts. Shop now for a standout piece.
-  Updated: 2026-12-17T02:00:53Z
+  Updated: 2026-12-25T01:33:58Z
   Vendor: LMI Championship Belts
   Product Type: Championship Belt
   Availability: Available
@@ -762,14 +762,14 @@
   Image: https://cdn.shopify.com/s/files/1/0856/7432/8279/files/1_cd8f5bcc-c504-47ef-9a21-f7fc9d693675.png?v=1794420029
   Price: $145.00 USD
 - [Cleveland Guardians WWE Legacy MLB Championship Belt 2MM Brass](https://lmichampionship.com/products/cleveland-guardians-wwe-legacy-mlb-championship-belt): The Cleveland Guardians WWE Legacy MLB Championship Belt is a unique collectible that merges the excitement of professional wrestling with the heritage of Major League Baseball. Fans of both
-  Updated: 2026-12-17T02:01:10Z
+  Updated: 2026-12-25T01:33:59Z
   Vendor: LMI Championship Belts
   Product Type: Championship Belt
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0856/7432/8279/files/1_0b22ea67-6a55-4f67-865f-e39d25990240.png?v=1794420031
   Price: $145.00 USD
 - [Cincinnati Reds WWE Legacy MLB Championship Belt 2MM Brass](https://lmichampionship.com/products/cincinnati-reds-wwe-legacy-mlb-championship-belt): Celebrate the Cincinnati Reds with a WWE Legacy Championship Belt crafted from durable 2MM brass. Perfect for fans and collectors of both sports.
-  Updated: 2026-12-17T02:01:11Z
+  Updated: 2026-12-25T01:34:00Z
   Vendor: LMI Championship Belts
   Product Type: Championship Belt
   Availability: Available
@@ -940,7 +940,7 @@
   Image: https://cdn.shopify.com/s/files/1/0856/7432/8279/files/1_2.webp?v=1794420068
   Price: $150.00 USD
 - [Crown Jewel 2025 Perth Championship Belt WWE Replica Title Belt](https://lmichampionship.com/products/crown-jewel-2025-perth-championship-belt-wwe-replica-title): Celebrate WWE Crown Jewel 2025 Perth with this premium Replica Championship Belt, available in 2mm brass or 6mm diecast plates. Crafted with high detail and authenticity, perfect for collectors and WWE fans worldwide.
-  Updated: 2026-12-17T02:01:17Z
+  Updated: 2026-12-23T16:14:46Z
   Vendor: LMI Championship Belts
   Product Type: Championship Belt
   Availability: Available
@@ -952,7 +952,7 @@
     Availability: Available
     Price: $150.00 USD
 - [John Cena Farewell Tour 2025 San Diego Championship Belt Wrestling 2mm Brass](https://lmichampionship.com/products/john-cena-farewell-tour-2025-san-diego-championship-belt-wrestling): Celebrate the unforgettable legacy of John Cena with this fan-made replica championship belt inspired by the Farewell Tour 2025 event in San Diego
-  Updated: 2026-12-17T02:01:17Z
+  Updated: 2026-12-23T07:36:41Z
   Vendor: LMI Championship Belts
   Product Type: Championship Belt
   Availability: Available
@@ -1038,12 +1038,19 @@
   Image: https://cdn.shopify.com/s/files/1/0856/7432/8279/files/F88D6C11-26C5-4CA2-BFEF-DE589A386154.jpg?v=1794420081
   Price: $320.00 USD
 - [AEW Jack Perry 4mm Brass TNT Championship Belt](https://lmichampionship.com/products/aew-jack-perry-tnt-championship-belt-4mm-brass-copy): Own AEW Jack Perry TNT Championship belt with premium quality. Ideal for collectors and AEW enthusiasts. Shop now for a standout piece.
-  Updated: 2026-12-17T02:01:19Z
+  Updated: 2026-12-24T02:02:17Z
   Vendor: LMI Championship Belts
   Product Type: Championship Belt
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0856/7432/8279/files/1_f5709e14-fe6c-4970-92c1-05f4b9eb6f41.png?v=1794420082
   Price: $155.00 USD
+- [Men's Burgundy Crocodile-Embossed Leather Jacket](https://lmichampionship.com/products/mens-burgundy-crocodile-embossed-leather-jacket): Shop our men's burgundy crocodile-embossed leather jacket with brown trim, silver-tone zip and tailored fit. Bold style for evenings and weekends.
+  Updated: 2026-12-25T12:41:56Z
+  Vendor: LMI Championship Belts
+  Product Type: Leather Jacket
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0856/7432/8279/files/1.jpg?v=1798200884
+  Price: $212.00 USD
 
 ## Collections
 
@@ -1135,6 +1142,15 @@
     Author: Lmi Championship Belts
   - [AJ Styles 10th Anniversary Signature Belt: Celebrating a Decade of Iconic Custom Championship Belts and WWE Titles](https://lmichampionship.com/blogs/news/aj-styles-10th-anniversary-signature-belt-celebrating-a-decade-of-iconic-custom-championship-belts-and-wwe-titles): AJ Styles 10th Anniversary Signature Belt: Celebrating a Decade of Iconic Custom Championship Belts and WWE Titles
     Updated: 2026-12-19T00:11:12Z
+    Author: Lmi Championship Belts
+  - [Exploring the IWGP Version 4 Masterpiece Uniting Custom Wrestling Belts and WWE Championship Titles](https://lmichampionship.com/blogs/news/exploring-the-iwgp-version-4-masterpiece-uniting-custom-wrestling-belts-and-wwe-championship-titles): Exploring the IWGP Version 4 Masterpiece Uniting Custom Wrestling Belts and WWE Championship Titles
+    Updated: 2026-12-21T00:51:42Z
+    Author: Lmi Championship Belts
+  - [The Evolution of John Cena's Impact on Custom Championship Belts in the San Diego Farewell Tour 2026](https://lmichampionship.com/blogs/news/the-evolution-of-john-cenas-impact-on-custom-championship-belts-in-the-san-diego-farewell-tour-2026): The Evolution of John Cena's Impact on Custom Championship Belts in the San Diego Farewell Tour 2026
+    Updated: 2026-12-24T00:05:30Z
+    Author: Lmi Championship Belts
+  - [Exploring the Craftsmanship of Undisputed Championship Belt Wrestling Replica: A Gateway to Custom Championship Belts WWE Titles](https://lmichampionship.com/blogs/news/exploring-the-craftsmanship-of-undisputed-championship-belt-wrestling-replica-a-gateway-to-custom-championship-belts-wwe-titles): Exploring the Craftsmanship of Undisputed Championship Belt Wrestling Replica: A Gateway to Custom Championship Belts WWE Titles
+    Updated: 2026-12-26T00:21:38Z
     Author: Lmi Championship Belts
 
 ## Store Pages
