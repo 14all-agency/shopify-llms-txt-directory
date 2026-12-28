@@ -6,7 +6,7 @@
 - Timezone: Etc/UTC
 - Created At: 2016-05-30T17:04:53Z
 - Contact Email: daria@daria.is
-- Updated At: 2026-12-20T00:46:46.312Z
+- Updated At: 2026-12-28T00:45:21.554Z
 
 Daria.is - Íslensk netverslun með breiðu úrvali af förðunarvörum, snyrtispeglum, ilmkertum, brúnkuvörum og fatnaði. Við bjóðum vörur frá vörumerkjum eins og L.A. Girl, Tan-Luxe, Marc Inbane, MakeUp Eraser og fleiri. Verslun í Firði Hafnarfirði og sending um allt Ísland.
 
@@ -89,14 +89,14 @@ Daria.is - Íslensk netverslun með breiðu úrvali af förðunarvörum, snyrtis
   Image: https://cdn.shopify.com/s/files/1/1319/3093/products/SPEGILL_ME_6_LED_PERU_LJ_SUM_Svartur_-_Dar_a.png?v=1755190060
   Price: kr 11,900.00 ISK
 - [SPEGILL MEÐ 9 LED PERU LJÓSUM (Silfur)](https://daria.is/products/spegill-med-led-peru-ljosum-stor-silfur): Hægt að breyta birtu ljósanna í bæði warm white og cool white, mjög góð birta af ljósunum. Dimmanleg ljós Speglinum fylgir snúra sem stungið er í samband í innstungu Spegillinn er 43.5X37cm Álrammi: Spegillinn er byggður utan um álramma sem er bæði léttur og endingargóður. Í verslun okkar Firði Hafnarfirði erum við með alla spegla og vörur til sýnis, einnig sendum við hvert á land sem er.
-  Updated: 2026-12-17T14:48:07Z
+  Updated: 2026-12-22T11:23:56Z
   Vendor: Vanity beauty accessories
   Product Type: spegill
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1319/3093/products/nyr_spegill_silvur_2.jpg?v=1739460305
   Price: kr 18,490.00 ISK
 - [SPEGILL MEÐ 9 LED PERU LJÓSUM (Svartur) - Makeup spegill - Förðunarspegill](https://daria.is/products/spegill-med-led-peru-ljosum-stor-9-ljosa-svartur): Hægt að breyta birtu ljósanna í bæði warm white og cool white, mjög góð birta af ljósunum. Dimmanleg ljós Speglinum fylgir snúra sem stungið er í samband í innstungu Spegillinn er 43.5X37cm Álrammi: Spegillinn er byggður utan um álramma sem er bæði léttur og endingargóður. Í verslun okkar Firði Hafnarfirði erum við með alla spegla og vörur til sýnis, einnig sendum við hvert á land sem er.
-  Updated: 2026-12-19T15:27:46Z
+  Updated: 2026-12-22T15:48:16Z
   Vendor: Vanity beauty accessories
   Product Type: spegill
   Availability: Available
@@ -152,26 +152,19 @@ Daria.is - Íslensk netverslun með breiðu úrvali af förðunarvörum, snyrtis
   Image: https://cdn.shopify.com/s/files/1/1319/3093/products/Turquoise.png?v=1739460361
   Price: kr 3,590.00 ISK
 - [PARIS SPEGILL 50 X 60 CM (SVARTUR) - Hollywood spegill - Makeup spegill](https://daria.is/products/spegill-med-14-led-peru-ljosum-svartur-forpontun): Fullkomnaðu snyrtiaðstöðuna með þessum æðislega spegil. LED perurnar gefa frá sér mjög góða birtu sem auðveldar förðunina og tryggir að allar litir birtist rétt. Þær eru einnig orkusparandi og endast lengi. Hægt er að breyta birtu ljósanna í bæði Warm White og Cool White Dimmanleg Led ljós Lítill stækkunarspegill með X10 stækkun fylgir með sem festist á spegilinn með segul. Hægt er að taka lappirnar af og hengja spegilinn uppá vegg Álrammi: Spegillinn er byggður utan um álramma sem er bæði léttur og endingargóður. Spegillinn er 50cm á hæð og 60cm á breidd. Speglinum fylgir snúra sem stungið er í samband í innstungu Í verslun okkar Firði Hafnarfirði erum við með alla spegla og vörur til sýnis, einnig sendum við hvert á land sem er.
-  Updated: 2026-12-18T18:19:56Z
+  Updated: 2026-12-22T14:51:21Z
   Vendor: Vanity beauty accessories
   Product Type: spegill
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1319/3093/files/paris_hollywood_fordunarspegill_svartur_makeup_spegill.webp?v=1773137023
   Price: kr 27,900.00 ISK
 - [PARIS SPEGILL 50 X 60 CM (SILFUR)-Hollywood spegill-makeup spegill](https://daria.is/products/spegill-med-14-led-peru-ljosum-silfur-forpontun): Fullkomnaðu snyrtiaðstöðuna með þessum æðislega spegil. LED perurnar gefa frá sér mjög góða birtu sem auðveldar förðunina og tryggir að allar litir birtist rétt. Þær eru einnig orkusparandi og endast lengi. Hægt er að breyta birtu ljósanna í bæði Warm White og Cool White Dimmanleg Led ljós Lítill stækkunarspegill með X10 stækkun fylgir með sem festist á spegilinn með segul. Hægt er að taka lappirnar af og hengja spegilinn uppá vegg Álrammi: Spegillinn er byggður utan um álramma sem er bæði léttur og endingargóður. Spegillinn er 50cm á hæð og 60cm á breidd. Speglinum fylgir snúra sem stungið er í samband í innstungu Í verslun okkar Firði Hafnarfirði erum við með alla spegla og vörur til sýnis, einnig sendum við hvert á land sem er.
-  Updated: 2026-12-19T22:49:53Z
+  Updated: 2026-12-23T14:24:46Z
   Vendor: Vanity beauty accessories
   Product Type: spegill
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1319/3093/products/paris_f_r_unarspegill_me_led_lj_sum-makeup_spegill-silfur-hollywood_spegill.jpg?v=1773137008
   Price: kr 27,900.00 ISK
-- [Makeup Taska Svört](https://daria.is/products/makeup-taska-svort): Falleg Svört Makeup taska til að ferðast með förðunarvörur, mjög falleg ofaná snyrtiborð. Lengd: 36 cm Breidd: 22 cm Hæð: 24.5 cm
-  Updated: 2026-12-19T00:42:15Z
-  Vendor: Daría
-  Product Type: Makeup töskur
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/1319/3093/products/canva_best_1.png?v=1739460337
-  Price: kr 12,900.00 ISK
 - [Activated Charcoal Tooth Polish Sweet Mint](https://daria.is/products/activated-charcoal-tooth-polish-sweet-mint): Nýtt frá Carboncoco, tannhvíttundarduftið vinsæla fæst núna með mintubragði ! Pitch-black powder to whiten your teeth? Yes! Activated charcoal is the secret ingredient. It's an oxidized version of charcoal and can be used to effectively whiten teeth. It removes external stains from your teeth without the toxic chemical ingredients used in commercial tooth whitening. This tooth whitening promotes good oral health and can change the pH in the mouth, helping to reduce things that cause cavities, gum disease and bad breath.Carbon Coco is a 100% Natural Teeth Whitener. It naturally whiten teeth, polishes teeth, strengthens enamel and detoxifies your mouth without any chemicals and added nasties. All by simply dipping a wet toothbrush into the fine black dust. Brush in small gentle circles for two minutes. Spit it out carefully, rinse really well and you’re done. Your mouth will feel amazingly clean…..What’s in it? 100% Organic Coconut Shell Activated Charcoal with a hint of bentonite powder and lemon myrtle. Deodorise Prevent Bad Breath Remove Plaque Prevent Harmful Bacteria Growth
   Updated: 2026-12-11T01:58:43Z
   Vendor: Carbon Coco
@@ -180,21 +173,21 @@ Daria.is - Íslensk netverslun með breiðu úrvali af förðunarvörum, snyrtis
   Image: https://cdn.shopify.com/s/files/1/1319/3093/products/Jar_Mint_Spill_1024x1024_f537e237-fa88-4f79-9a89-19abf99e3a1e.png?v=1739460359
   Price: kr 3,003.00 ISK
 - [Spegill með 24 LED ljósum og stækkun X1 X2 X3 (Hvítur)](https://daria.is/products/spegill-med-24-led-ljosum-og-staekkun-x1-x2-x3): Sniðugur förðunar spegill með 24 Led ljósum sem hægt er að dimma. Á vinstri hlið spegilsins er 2X og 3X stækkun Hægt er að halla speglinum aftur. USB snúra fylgir með og hægt er að tengja hana í rafmagn, fartölvu eða hleðslubanka til að kveikja á led ljósum, einnig er hægt að nota 4 AA batterí. 31cm á hæð, breidd 17 cm með lokaða hliðarspegla og um 34cm með hliðarspegla opna. Í verslun okkar Firði Hafnarfirði erum við með alla spegla og vörur til sýnis, einnig sendum við hvert á land sem er.
-  Updated: 2026-12-18T15:26:25Z
+  Updated: 2026-12-22T14:29:17Z
   Vendor: Vanity beauty accessories
   Product Type: spegill
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1319/3093/products/f_r_unarspegill_me_led_lj_sum.jpg?v=1739460392
   Price: kr 5,990.00 ISK
 - [SPEGILL MEÐ 24 LED LJÓSUM OG STÆKKUN X1 X2 X3 (Svartur)](https://daria.is/products/spegill-med-24-led-ljosum-og-staekkun-x1-x2-x3-svartur): Sniðugur förðunar spegill með 24 Led ljósum sem hægt er að dimma. Á vinstri hlið spegilsins er 2X og 3X stækkun Hægt er að halla speglinum aftur. USB snúra fylgir með og hægt er að tengja hana í rafmagn, fartölvu eða hleðslubanka til að kveikja á led ljósum, einnig er hægt að nota 4 AA batterí. 31cm á hæð, breidd 17 cm með lokaða hliðarspegla og um 34cm með hliðarspegla opna. Í verslun okkar Firði Hafnarfirði erum við með alla spegla og vörur til sýnis, einnig sendum við hvert á land sem er.
-  Updated: 2026-12-16T23:22:25Z
+  Updated: 2026-12-23T17:37:57Z
   Vendor: Vanity beauty accessories
   Product Type: spegill
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1319/3093/products/f_r_unarspegill_me_led_lj_sum_svartur.jpg?v=1739460395
   Price: kr 5,990.00 ISK
 - [Hollywood Spegill 56.5 X 70 cm (silfur) - Förðunarspegill Led ljós](https://daria.is/products/hollywood-spegill-56-5-x-70-cm): ----- Ný útgáfa af Hollywood speglinum ----- Í nýrri útgáfunni er hægt að hengja spegilinn upp á vegg og komið usb tengi á hliðinni til að hlaða síma. Spegill með 12 Led perum sem gefa mjög góða birtu Hægt er að breyta í hvíta, bláa og gula birtu Dimmanleg Ledljós Lítill stækkunarspegill X10 fylgir með Speglinum fylgir snúra sem stungið er í samband í innstungu Álrammi: Spegillinn er byggður utan um álramma sem er bæði léttur og endingargóður. Spegillinn er 56.5cm á hæð og 70cm á breidd Í verslun okkar Firði Hafnarfirði erum við með alla spegla og vörur til sýnis, einnig sendum við hvert á land sem er.
-  Updated: 2026-12-19T13:20:46Z
+  Updated: 2026-12-23T13:26:35Z
   Vendor: Vanity beauty accessories
   Product Type: spegill
   Availability: Available
@@ -229,7 +222,7 @@ Daria.is - Íslensk netverslun með breiðu úrvali af förðunarvörum, snyrtis
   Image: https://cdn.shopify.com/s/files/1/1319/3093/products/2574868-6.jpg?v=1739460454
   Price: kr 4,590.00 ISK
 - [Hvítur/Silfur spegill með led ljósum USB snúra og 4 AA](https://daria.is/products/hvitur-silfur-spegill-med-led-ljosum-usb-snura-og-4-aa): Sniðugur förðunar spegill með Led ljósum sem hægt er að dimma. Stækkunarspegill fylgir með sem er með sogskálum að aftan og hægt að taka af speglinum, hann stækkar X 10 USB snúra fylgir með og hægt er að tengja hana í rafmagn, fartölvu eða hleðslubanka til að kveikja á led ljósum. Hæð 31 cm Breidd 17 cm Batterí fylgja ekki með. Í verslun okkar Firði Hafnarfirði erum við með alla spegla og vörur til sýnis, einnig sendum við hvert á land sem er.
-  Updated: 2026-12-14T13:22:39Z
+  Updated: 2026-12-21T13:41:12Z
   Vendor: Vanity beauty accessories
   Product Type: spegill
   Availability: Available
@@ -257,7 +250,7 @@ Daria.is - Íslensk netverslun með breiðu úrvali af förðunarvörum, snyrtis
   Image: https://cdn.shopify.com/s/files/1/1319/3093/products/perle-de-soleil_1024x1024_f7d43aa2-31c9-41b4-847f-3be150efe61e.jpg?v=1739460460
   Price: kr 8,337.00 ISK
 - [Hollywood Spegill 56.5 X 70 cm (svartur) - Förðunarspegill](https://daria.is/products/svartur-hollywood-spegill-56-5-x-70-cm): ----- Ný útgáfa af Hollywood speglinum ----- Í nýrri útgáfunni er hægt að hengja spegilinn upp á vegg og komið usb tengi á hliðinni til að hlaða síma. Spegill með 12 Led perum sem gefa mjög góða birtu Hægt er að breyta í hvíta, bláa og gula birtu Dimmanleg Ledljós Lítill stækkunarspegill X10 fylgir með Álrammi: Spegillinn er byggður utan um álramma sem er bæði léttur og endingargóður. Speglinum fylgir snúra sem stungið er í samband í innstungu Spegillinn er 56.5cm á hæð og 70cm á breidd Í verslun okkar Firði Hafnarfirði erum við með alla spegla og vörur til sýnis, einnig sendum við hvert á land sem er.
-  Updated: 2026-12-18T19:26:26Z
+  Updated: 2026-12-23T12:58:16Z
   Vendor: Vanity beauty accessories
   Product Type: spegill
   Availability: Available
@@ -271,7 +264,7 @@ Daria.is - Íslensk netverslun með breiðu úrvali af förðunarvörum, snyrtis
   Image: https://cdn.shopify.com/s/files/1/1319/3093/products/creme-solaire1_c69c8b36-2cba-4092-8c9d-aae03f1a9a82.jpg?v=1739460476
   Price: kr 12,380.00 ISK
 - [LIP MOUSSE VELVET LIP COLOR (10 litir)](https://daria.is/products/lip-mousse-velvet-lip-color-10-litir): Lip Mousse Velvet Lip Color is whipped into a creamy texture that feels so light and comfortable, you'll barely know it's there. The velvety formula goes on buttery soft, giving a seamless finish with maximum color payoff that wears down evenly throughout the day. Non-sticky, and non-drying, your lips will feel pillow soft and extra hydrated from added vitamin E. The unique teardrop applicator features a center well that holds extra product for full coverage color and even application that hugs your lip curves. Whipped, creamy lip color Non-sticky, non-drying formula Vitamin E enriched formula Teardrop applicator with a center well Cruelty free
-  Updated: 2026-12-11T01:58:49Z
+  Updated: 2026-12-23T20:42:46Z
   Vendor: L.A. Girl
   Product Type: Varalitur
   Availability: Available
@@ -397,7 +390,7 @@ Daria.is - Íslensk netverslun með breiðu úrvali af förðunarvörum, snyrtis
     Image: https://cdn.shopify.com/s/files/1/1319/3093/files/black.webp?v=1739460515
     Price: kr 795.00 ISK
 - [FANATIC BLUSH PALETTE (2 Litir)](https://daria.is/products/fanatic-blush-palette-2-litir): Are you a blush fanatic? Yeah, us too! Our Fanatic Blush collection features two, 4-pan blush palettes in a range of cheeky colors that leave you blushing. Blushed Babe will have you feeling pretty in pink or go for Island Hottie if warm corals are your thing. You can even mix and match shades to create your own custom look! The sleek compact case and full-sized mirror make these palettes your ultimate travel companion and vanity space saver. One swipe and you’ll be a fan too! Matte & satin finishes Soft & pigmented formula 4 color palette Travel-friendly compact case Cruelty-free, paraben-free & vegan
-  Updated: 2026-12-18T15:46:46Z
+  Updated: 2026-12-23T20:42:45Z
   Vendor: L.A. Girl
   Product Type: Palletta
   Availability: Available
@@ -569,7 +562,7 @@ Daria.is - Íslensk netverslun með breiðu úrvali af förðunarvörum, snyrtis
     Image: https://cdn.shopify.com/s/files/1/1319/3093/files/drama.webp?v=1739460538
     Price: kr 845.00 ISK
 - [ULTIMATE INTENSE STAY AUTO LIPLINER (4 Litir)](https://daria.is/products/ultimate-intense-stay-auto-lipliner-4-litir): Define lips with long lasting color! The extremely soft formula is smudge-proof, anti-feathering and sets to a matte finish. Ergonomic gel grip allows comfort and ease of application in a quick twist. Dermatologist tested and free of preservatives.
-  Updated: 2026-12-18T15:46:45Z
+  Updated: 2026-12-23T11:52:11Z
   Vendor: L.A. Girl
   Product Type: lip liner
   Availability: Available
@@ -595,7 +588,7 @@ Daria.is - Íslensk netverslun með breiðu úrvali af förðunarvörum, snyrtis
     Image: https://cdn.shopify.com/s/files/1/1319/3093/files/nonstopnude.webp?v=1739460527
     Price: kr 845.00 ISK
 - [SHOCKWAVE LIPLINER (12 Litir)](https://daria.is/products/shockwave-lipliner-4-litir): You might want to take a seat before you swatch, because the Shockwave Lipliners will have you shook. Shockingly bold colors glide on creamy pigment with a full coverage finish that lasts up to 8 hours. Electrify your look with a vivid, statement lip from the Neon collection, or find your nude go-to lipliner from the Nude collection that will literally complement any look. The soft plastic pencil can be sharpened with a regular sharpener for precise application every time. Get ready to create looks that shock. Smudge-proof glide on gel lipliner Available in neon or nude finishes Up to 8-hour wear Water-resistant Soft plastic can be sharpened Cruelty-free & paraben-free
-  Updated: 2026-12-18T17:40:26Z
+  Updated: 2026-12-23T20:42:45Z
   Vendor: L.A. Girl
   Product Type: lip liner
   Availability: Available
@@ -864,7 +857,7 @@ Daria.is - Íslensk netverslun með breiðu úrvali af förðunarvörum, snyrtis
   Image: https://cdn.shopify.com/s/files/1/1319/3093/files/GPB403_prod_altimg1_1024x1024_5b0eae80-6307-417c-b1b2-dbf041b52f6f.webp?v=1739460551
   Price: kr 895.00 ISK
 - [PRO FACE MATTE PRESSED POWDER (6 Litir)](https://daria.is/products/pro-face-matte-pressed-powder-3-litir): Get a flawless finish with PRO.face Matte Pressed Powder. Control oil and cover imperfections with a long-wearing, matte finish powder. The sheer coverage is buildable so you can go natural or layer it up for more coverage. For maximum, opaque application, wear over your liquid foundation for a full coverage look that sets down for an even longer lasting wear. This travel-friendly compact includes a sponge applicator and built-in mirror for on-the-go touch ups. Matte, pressed powder Sheer to medium coverage Oil controlling, fragrance-free formula Wear alone or over liquid foundation Added vitamin E Mirror & sponge applicator included Cruelty-free, paraben-free & vegan
-  Updated: 2026-12-19T12:34:05Z
+  Updated: 2026-12-23T20:42:45Z
   Vendor: L.A. Girl
   Product Type: púður
   Availability: Available
@@ -935,7 +928,7 @@ Daria.is - Íslensk netverslun með breiðu úrvali af förðunarvörum, snyrtis
     Availability: Available
     Price: kr 1,195.00 ISK
 - [PRETTY & PLUMP PLUMPING LIPSTICK (10 Litir)](https://daria.is/products/pretty-plump-plumping-lipstick-10-litir): No need to pout to get what you want because we've already got what you need. The Pretty & Plump Lipstick will amplify your lips by increasing circulation, while adding color for a fuller, poutier look. Everyone will glance twice thinking "are they real" but those lips are all yours. Each one of the 10 pretty shades include vitamin E and shea butter for the softest lips out there. Don't worry if you're a little sensitive, the mild, minty tingle feels super fresh without the burn. So pout it out, because there's nothing a little lipstick can't fix. 10 Smooth, Creamy Lip Colors Enhances Lips for a Plump Looking Pout Moisturizes with Vitamin E and Shea Butter Mild, Minty Tingle
-  Updated: 2026-12-18T17:40:26Z
+  Updated: 2026-12-23T20:42:46Z
   Vendor: L.A. Girl
   Product Type: Varalitur
   Availability: Available
@@ -981,7 +974,7 @@ Daria.is - Íslensk netverslun með breiðu úrvali af förðunarvörum, snyrtis
     Image: https://cdn.shopify.com/s/files/1/1319/3093/files/heated.webp?v=1739460565
     Price: kr 895.00 ISK
 - [SWEET LIP SCRUB](https://daria.is/products/sweet-lip-scrub): Treat your lips without the calories using the Sweet Lip Scrub. Apply a small amount of scrub and buff in a circular motion to reveal softer, smoother lips. Wipe away the excess and you’re good to go! Jojoba seed oil, shea butter, grape seed and sunflower seed oil condition lips and add hydration to make sure you’re prepped and ready for lipstick, kissing, or snapping an insta-worthy selfie. Sweet! Buff away dry skin Reveal softer, smoother lips Added jojoba seed oil, shea butter, grape seed oil & sunflower seed oil hydrate lips Cruelty-free, paraben-free & vegan
-  Updated: 2026-12-11T01:58:55Z
+  Updated: 2026-12-22T20:19:32Z
   Vendor: L.A. Girl
   Product Type: vara skrúbbur
   Availability: Available
@@ -1009,7 +1002,7 @@ Daria.is - Íslensk netverslun með breiðu úrvali af förðunarvörum, snyrtis
     Image: https://cdn.shopify.com/s/files/1/1319/3093/files/espresso.webp?v=1739460566
     Price: kr 995.00 ISK
 - [VELVET HIGHLIGHTER STICK (3 Litir)](https://daria.is/products/velvet-contour-stick-3-litir): Contouring made easy with the Velvet Contour Stick Collection. This luxurious formula is paraben free with added jojoba seed oil, shea butter, cocoa seed butter and grape seed oil. The soft powdery finish blends beautifully to create the perfect contour and sculpted look! Collection includes 3 highlighters, 10 blushes and 3 bronzers. HOW TO USE Highlight: Select a highlighter shade and apply in a vertical line along the bridge of the nose and along the high point your cheekbones.Blush: Apply blush shade to the apples of your cheeks and blend.Bronzer: Apply bronzer shade directly below the blush color along the hollow of your cheekbones and blend.
-  Updated: 2026-12-18T15:46:49Z
+  Updated: 2026-12-23T20:42:47Z
   Vendor: L.A. Girl
   Product Type: highlighter
   Availability: Available
@@ -1095,7 +1088,7 @@ Daria.is - Íslensk netverslun með breiðu úrvali af förðunarvörum, snyrtis
     Image: https://cdn.shopify.com/s/files/1/1319/3093/files/lipglossbreathless.webp?v=1739460575
     Price: kr 845.00 ISK
 - [PRO BRUSHES (21 Bursti)](https://daria.is/products/pro-brushes-21-bursti): L.A. Girl Pro.Brushes are hand crafted by skilled brush masters, featuring custom glistening lacquered handles made of authentic birch wood from sustainable forests. Exceptional, high quality, soft synthetic hair provides excellent pickup & payoff for precise application. Cruelty Free & Vegan Friendly
-  Updated: 2026-12-19T14:17:33Z
+  Updated: 2026-12-23T20:42:46Z
   Vendor: L.A. Girl
   Product Type: bursti
   Availability: Available
@@ -1185,28 +1178,28 @@ Daria.is - Íslensk netverslun með breiðu úrvali af förðunarvörum, snyrtis
     Image: https://cdn.shopify.com/s/files/1/1319/3093/files/aLIPBRUSH.webp?v=1739460598
     Price: kr 795.00 ISK
 - [Snyrtitaska hvít](https://daria.is/products/snyrtitaska-hvit): Sniðug snyrtitaska sem hægt er að geyma mikið af snyrtivörum Auðveld að ferðast með 23X12X12 cm
-  Updated: 2026-12-12T10:52:15Z
+  Updated: 2026-12-26T13:24:45Z
   Vendor: Daría
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1319/3093/files/Untitleddesign-2023-11-02T144337.614.png?v=1739460630
   Price: kr 2,990.00 ISK
 - [Snyrtitaska svört](https://daria.is/products/snyrtitaska-svort): Sniðug snyrtitaska sem hægt er að geyma mikið af snyrtivörum Auðveld að ferðast með 23X12X12 cm
-  Updated: 2026-12-13T14:55:30Z
+  Updated: 2026-12-23T17:38:53Z
   Vendor: Daría
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1319/3093/files/Untitleddesign-2023-11-02T144254.948.png?v=1739460628
   Price: kr 2,990.00 ISK
 - [Snyrtitaska bleik](https://daria.is/products/snyrtitaska-bleik): Sniðug snyrtitaska sem hægt er að geyma mikið af snyrtivörum Auðveld að ferðast með 23X12X12 cm
-  Updated: 2026-12-12T10:52:15Z
+  Updated: 2026-12-26T13:24:45Z
   Vendor: Daría
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1319/3093/files/Untitleddesign-2023-11-02T144116.421.png?v=1739460629
   Price: kr 2,990.00 ISK
 - [London Spegill (Rose Gold) - Makeup spegill með led ljósum](https://daria.is/products/spegill-med-6-led-peru-ljosum-rose-gold): Hægt er að breyta í hvíta, bláa og gula birtu Mjög góð birta er af ljósunum Dimmanleg ljós X10 stækkunarspegill fylgir Spegillinn er 37cm á hæð og 25cm á breidd Álrammi: Spegillinn er byggður utan um álramma sem er bæði léttur og endingargóður. Speglinum fylgir rafmagnssnúra sem stungið er í samband í innstungu Í verslun okkar Firði Hafnarfirði erum við með alla spegla og vörur til sýnis, einnig sendum við hvert á land sem er.
-  Updated: 2026-12-17T16:01:06Z
+  Updated: 2026-12-23T17:44:05Z
   Vendor: Vanity beauty accessories
   Product Type: spegill
   Availability: Available
@@ -1245,7 +1238,7 @@ Daria.is - Íslensk netverslun með breiðu úrvali af förðunarvörum, snyrtis
     Image: https://cdn.shopify.com/s/files/1/1319/3093/files/GBP34x_prod_img_main_3_1024x1024_f3771b7c-c50f-4ce1-9f3b-221f11919d40.webp?v=1739460637
     Price: kr 945.00 ISK
 - [LIP OIL NOURISHING GLOSS (6 Litir)](https://daria.is/products/lip-oil-nourishing-gloss-6-litir): L.A. Girl Lip Oil is sending a lifeline to your lips! Boosted with hydrating rosehip fruit oil and vitamin E, lips will feel softer, smoother, and plumped with hydration. All shades apply sheer, but if you’re feeling extra, opt for one of the shimmers to add a subtle sparkle. BTW, these smell amazing, but don’t take our word for it. Each shade is infused with its own scent that is obsession worthy. You’ll need one for your bag, your desk, your car, your vanity… you get what we mean. Apply alone or pair it with a lipliner for that effortlessly put together look. Moisturizes lips with a glossy shine Glossy & shimmer formulas Includes: vitamin E, rosehip fruit oil, sodium hyaluronate Doe foot applicator wand Cruelty-free, paraben free & vegan Try the leave on Lip Mask  at night to get maximum hydration for your lips. How to Apply Apply the lip oil directly to lips following along with your natural lip shape. Can be worn alone, with lipliner, or over lip color for extra shine and hydration.
-  Updated: 2026-12-11T01:58:59Z
+  Updated: 2026-12-23T11:36:16Z
   Vendor: L.A. Girl
   Product Type: 
   Availability: Available
@@ -1276,7 +1269,7 @@ Daria.is - Íslensk netverslun með breiðu úrvali af förðunarvörum, snyrtis
   Image: https://cdn.shopify.com/s/files/1/1319/3093/files/mi-1951_f87fbf3a-96d0-4226-ac17-9478f4a7dbd3_3e3abd07-ed97-4d2f-8885-8b3d04cecc10.jpg?v=1739460645
   Price: kr 5,690.00 ISK
 - [Milan Spegill 160X60 cm (Silfur)](https://daria.is/products/milan-spegill-160x60-cm-silfur): Spegill með 22 Led perum sem gefa frá sér góða birtu Bæði hægt að láta hann standa upp við vegg og einnig hengja uppá vegg, lóðrétt og lárétt. Hægt er að breyta í hvíta, bláa og gula birtu Dimmanleg Ledljós Speglinum fylgir snúra sem stungið er í samband í innstungu, gúmmí er undir speglinum fyrir grip ef að spegillinn á að standa við vegg, hægt er að taka gúmmíið af ef hengja á hann upp. Álrammi: Spegillinn er byggður utan um álramma sem er bæði léttur og endingargóður. Spegillinn er 160cm á hæð og 60cm á breidd Í verslun okkar Firði Hafnarfirði erum við með alla spegla og vörur til sýnis, einnig sendum við hvert á land sem er.
-  Updated: 2026-12-11T01:59:02Z
+  Updated: 2026-12-23T15:11:25Z
   Vendor: Vanity beauty accessories
   Product Type: spegill
   Availability: Available
@@ -1307,7 +1300,7 @@ Daria.is - Íslensk netverslun með breiðu úrvali af förðunarvörum, snyrtis
     Availability: Not Available
     Price: kr 870.00 ISK
 - [Ferðaspegill með Led lýsingu](https://daria.is/products/ferdaspegill-med-led-lysingu): Sniðugur ferðaspegill með 3X og 5X stækkun á annarri hliðinni og venjulegum spegli á hinni hliðinni. Hægt er að breyta í hvíta, bláa og gula birtu, Warm light, Natural White og Cool white. Dimmanleg ljós. Hægt er að hlaða spegilinn, 1000mah rafhlaða, usb snúra fylgir með. Sleep mode: Ljósin slökkna þegar hann er lokaður og kveikna aftur þegar hann er opnaður. Hæð 25cm Breidd 19 cm Í verslun okkar Firði Hafnarfirði erum við með alla spegla og vörur til sýnis, einnig sendum við hvert á land sem er.
-  Updated: 2026-12-19T13:39:51Z
+  Updated: 2026-12-24T12:34:16Z
   Vendor: Vanity beauty accessories
   Product Type: spegill
   Availability: Available
@@ -1381,19 +1374,12 @@ Daria.is - Íslensk netverslun með breiðu úrvali af förðunarvörum, snyrtis
     Availability: Available
     Price: kr 14,900.00 ISK
 - [LASHVANA AUGNHÁR MISTY D CURL](https://daria.is/products/lashvana-augnhar-misty-d-curl): DIY cluster augnhárin koma í fjórum mismunandi lengdum ( 10mm, 12mm, 14mm & 16mm ). 40 stk í pakka. Vegan & Cruelty free Vatns & Svitaheld Endurnýtanleg augnhár Endast í allt að 5-10 daga Ofurþunnt band Hönnuð með þægindi í huga
-  Updated: 2026-12-19T14:10:02Z
+  Updated: 2026-12-23T12:30:31Z
   Vendor: lashvana
   Product Type: augnhár
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1319/3093/files/MistyC.webp?v=1739460872
   Price: kr 2,995.00 ISK
-- [Förðunartaska með Led spegli (Svört)](https://daria.is/products/fordunartaska-med-led-spegli-svort): Æðisleg förðunartaska með Led ljósum og spegli Þessi snyrtitaska er frábær fyrir þá sem vilja halda snyrtivörunum sínum í lagi og á öruggum stað, bæði á ferð og heima við. Taskan er með margskiptum hólfum, þar á meðal vatnsheldum vösum sem tryggja að förðunar- og snyrtivörur þínar haldist öruggar, skipulagðar og aðgengilegar Lykilatriði: Spegil með LED-ljósum: Innbyggður spegill með LED-ljósum sem gefur frá sér mjög góða birtu, 3 birtustillingar,Cool white/Warm white/Natura white sem er einnig hægt að dimma Gott Geymslupláss: Nægilega stór til að geyma allar helstu snyrtivörur, svo sem bursta, förðunarvörur, húðvörur og hárvörur. Vatnsheld Hönnun: Yfirborðsefni sem þolir vatn verndar vörurnar þínar, jafnvel við raka eða vatnsslettur. Ferðavæn Stærð: Létt og meðfærileg Sniðug Hólfaskipting: Margskipt hólf tryggja gott skipulag á mismunandi vörum, auðvelt að breyta stærð hólfanna. Burstavasi: Sér burstavasi fylgir með sem heldur burstunum þínum á sínum stað Taskan er 26X11 cm á stærð Endurhlaðanleg 2000mah rafhlaða fyrir led ljós, snúra fylgir með
-  Updated: 2026-12-19T17:29:36Z
-  Vendor: Vanity beauty accessories
-  Product Type: förðunartaska
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/1319/3093/files/fordunartaska_med_led_spegil_spegli_svort_1080.png?v=1739460941
-  Price: kr 12,900.00 ISK
 - [Brightening Setting Powder](https://daria.is/products/brightening-setting-powder): This setting powder brightens and blurs, subtly color correcting your look while softening pores and fine lines. Available in 3 shades, it holds your makeup in place all day, leaving you with a bright, silky matte finish.
   Updated: 2026-12-11T01:59:08Z
   Vendor: L.A. Girl
@@ -1514,7 +1500,7 @@ Daria.is - Íslensk netverslun með breiðu úrvali af förðunarvörum, snyrtis
   Image: https://cdn.shopify.com/s/files/1/1319/3093/files/GEB198_prod_altimg_1.webp?v=1739461019
   Price: kr 745.00 ISK
 - [Sheer Tint Lip Balm (2 litir)](https://daria.is/products/sheer-tint-lip-balm-2-litir): Nourish your lips with our Hydrating Sheer Tint Lip Balms! These lip balms are easy to apply and formulated with lip-loving ingredients to condition, hydrate, and add a hint of color with one swipe. This moisture-boosting lip balm builds to a natural sheer finish and is available in six complementary shades, perfect for all occasions. Sheer Tinted Finish Ultra-Hydrating Formula Conditions Lips and Improves Moisture Lip-Loving Ingredients Formulated with lip-loving ingredients: shea butter, avocado oil, sunflower oil & vitamin E to nourish, hydrate & condition the lips and provide a long-wearing moisture boost. Shea Butter Avocado Oil Sunflower Oil Vitamin E
-  Updated: 2026-12-11T01:59:10Z
+  Updated: 2026-12-23T11:36:16Z
   Vendor: L.A. Girl
   Product Type: Varalitur
   Availability: Available
@@ -1556,7 +1542,7 @@ Daria.is - Íslensk netverslun með breiðu úrvali af förðunarvörum, snyrtis
     Image: https://cdn.shopify.com/s/files/1/1319/3093/files/GLC876_prod_img.webp?v=1739461035
     Price: kr 845.00 ISK
 - [Glossy Plumping Lipgloss](https://daria.is/products/glossy-plumping-lipgloss): Plump it up with Glossy Plumping Lipgloss! This non-sticky, high-shine, lip plumper formula creates a warm tingling sensation that increases circulation to your lips, instantly adding volume for fuller looking lips. Vitamin E and aloe vera lock in moisture to keep lips soft and naturally plump with hydration for the most kissably-plush pout. Available in pigmented cream colors and sheer shimmer finishes that are perfect to wear alone or over your favorite L.A. Girl lipsticks and lipliners. Glossy Plumping Lipgloss is here plump you up! Pro Tip: Want added fullness to your favorite lipstick? Add a lighter color of Glossy Plumping Lipgloss to the center of your lips, which will add shine and fullness. Plumping lip gloss Non-sticky, high-shine formula Pigmented cream and sheer shimmer finishes Warm, tingling sensation Added vitamin E & aloe vera to hydrate lips Cruelty-free & paraben free formula
-  Updated: 2026-12-11T01:59:11Z
+  Updated: 2026-12-23T11:36:21Z
   Vendor: L.A. Girl
   Product Type: Varalitur
   Availability: Available
@@ -1597,7 +1583,7 @@ Daria.is - Íslensk netverslun með breiðu úrvali af förðunarvörum, snyrtis
     Availability: Not Available
     Price: kr 5,070.00 ISK
 - [Miami Spegill 40 X 50 CM (2 litir) - Förðunarspegill með Led ljósum](https://daria.is/products/miami-spegill-40-x-50-cm-2-litir): Fáðu faglega lýsingu heima hjá þér með Miami förðunarspeglinum – fullkominn spegill fyrir daglega snyrtingu og förðun Við eigum Miami spegilinn til í 2 litum, hvítann og silfur Eiginleikar: Stærð: 40 x 50 cm Bæði hægt að láta standa á snyrtiborði og hengja uppá vegg 12 LED perur: Gefa bjarta og jafna lýsingu – Veldu milli 3 birtustillinga – Cool White, Warm White og Natural White – til að fá nákvæma förðunarlýsingu fyrir allar aðstæður Snertistýring: Auðveld stilling á birtu og birtustigi með einum snertihnappi Símahaldari: Haltu símanum innan seilingar – horfðu á kennslumyndbönd, hlustaðu á tónlist eða fylgstu með samfélagsmiðlum á meðan þú undirbýrð þig USB-A og USB-C tengi: Hleðslutengimöguleikar fyrir flest snjalltæki Stílhrein hönnun: Hentar jafnt í svefnherbergi sem og á snyrtiborðið – hægt að hafa frístandandi eða festa á vegg Álrammi: Spegillinn er byggður utan um álramma sem er bæði léttur og endingargóður. Speglinum fylgir snúra sem stungið er í samband í innstungu Í verslun okkar Firði Hafnarfirði erum við með alla spegla og vörur til sýnis, einnig sendum við hvert á land sem er.
-  Updated: 2026-12-19T15:12:17Z
+  Updated: 2026-12-21T11:12:25Z
   Vendor: Vanity beauty accessories
   Product Type: spegill
   Availability: Available
@@ -1609,28 +1595,28 @@ Daria.is - Íslensk netverslun með breiðu úrvali af förðunarvörum, snyrtis
     Availability: Not Available
     Price: kr 22,900.00 ISK
 - [Dubai Spegill 91 X 61 cm (Hvítur)](https://daria.is/products/dubai-spegill-91-x-61-cm-hvitur): Dubai spegillinn er nú fáanlegur í nýrri og enn glæsilegri útgáfu með mjúklega ávölum hornum. Nýja hönnunin gefur speglinum mýkra og fágaðra útlit sem fellur einstaklega vel inn í nútímaleg svefnherbergi, fataherbergi og snyrtiaðstöðu. Fullkomnaðu snyrtiaðstöðuna með þessum æðislega spegli. Með björtu, jöfnu ljósi og þremur litahitastillingum færðu nákvæmari förðun, snyrtilegri vinnuaðstöðu og fallegra rými. Stærð: 91cm á breidd og 61cm á hæð LED perurnar gefa frá sér mjög góða birtu sem auðveldar förðunina og tryggir að allar litir birtist rétt. Þær eru einnig orkusparandi og endast lengi. Veldu milli 3 birtustillinga - Cool White, Warm White og Natural White - til að fá nákvæma förðunarlýsingu fyrir allar aðstæður Dimmanleg Led ljós Lítill stækkunarspegill með X10 stækkun fylgir með Hægt er að taka lappirnar af og hengja spegilinn uppá vegg Álrammi: Spegillinn er byggður utan um álramma sem er bæði léttur og endingargóður. Speglinum fylgir snúra sem stungið er í samband í innstungu Í verslun okkar Firði Hafnarfirði erum við með alla spegla og vörur til sýnis, einnig sendum við hvert á land sem er.
-  Updated: 2026-12-19T17:23:35Z
+  Updated: 2026-12-23T13:53:56Z
   Vendor: Vanity beauty accessories
   Product Type: spegill
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1319/3093/files/Hollywood_spegill-Dubai-stor_fordunarspegill_med_ljosum.jpg?v=1777203415
   Price: kr 41,900.00 ISK
 - [Tokyo Spegill 101 X 61 cm (Hvítur)](https://daria.is/products/tokyo-spegill-101-x-61-cm-hvitur): Fullkomnaðu snyrtiaðstöðuna með þessum æðislega spegli. Með björtu, jöfnu ljósi og þremur litahitastillingum færðu nákvæmari förðun, snyrtilegri vinnuaðstöðu og fallegra rými. Stærð: 101 cm á breidd og 61cm á hæð LED lýsingin gefur frá sér mjög góða birtu sem auðveldar förðunina og tryggir að allar litir birtist rétt. Lýsingin er einnig orkusparandi og endist lengi. Veldu milli 3 birtustillinga - Cool White, Warm White og Natural White - til að fá nákvæma förðunarlýsingu fyrir allar aðstæður Dimmanleg Led ljós Lítill stækkunarspegill með X10 stækkun fylgir með Hægt er að taka lappirnar af og hengja spegilinn uppá vegg Álrammi: Spegillinn er byggður utan um álramma sem er bæði léttur og endingargóður. Speglinum fylgir snúra sem stungið er í samband í innstungu Í verslun okkar Firði Hafnarfirði erum við með alla spegla og vörur til sýnis, einnig sendum við hvert á land sem er.
-  Updated: 2026-12-18T15:16:06Z
+  Updated: 2026-12-23T17:00:04Z
   Vendor: Vanity beauty accessories
   Product Type: spegill
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1319/3093/files/hviturfordunarspegillmedljosum_storspegillmedljosum_makeupspegillnr1_68cc18cd-6ac4-4d63-903c-473eda6ca2ae.png?v=1758296784
   Price: kr 43,900.00 ISK
 - [L.A. Spegill 56.5 X 70 CM (Hvítur)](https://daria.is/products/l-a-spegill-56-5-x-70-cm-hvitur): Fullkomnaðu snyrtiaðstöðuna með þessum æðislega spegli. Með björtu, jöfnu ljósi og þremur litahitastillingum færðu nákvæmari förðun, snyrtilegri vinnuaðstöðu og fallegra rými. Stærð: 70cm á hæð og 56.5cm á breidd LED lýsingin gefur frá sér mjög góða birtu sem auðveldar förðunina og tryggir að allar litir birtist rétt. Lýsingin er einnig orkusparandi og endist lengi. Veldu milli 3 birtustillinga - Cool White, Warm White og Natural White - til að fá nákvæma förðunarlýsingu fyrir allar aðstæður Dimmanleg Led ljós Lítill stækkunarspegill með X10 stækkun fylgir með Hægt er að taka lappirnar af og hengja spegilinn uppá vegg Álrammi: Spegillinn er byggður utan um álramma sem er bæði léttur og endingargóður. Speglinum fylgir snúra sem stungið er í samband í innstungu Í verslun okkar Firði Hafnarfirði erum við með alla spegla og vörur til sýnis, einnig sendum við hvert á land sem er.
-  Updated: 2026-12-18T15:58:57Z
+  Updated: 2026-12-23T18:17:07Z
   Vendor: Vanity beauty accessories
   Product Type: spegill
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1319/3093/files/hviturfordunarspegillmedljosum_storspegillmedljosum_makeupspegill_vanitybeautyaccessories.png?v=1758301832
   Price: kr 33,900.00 ISK
 - [foxy c curl](https://daria.is/products/foxy-d-curl): DIY cluster augnhárin koma í fjórum mismunandi lengdum ( 10mm, 12mm, 14mm & 16mm ). 40 stk í pakka. Vegan & Cruelty free Vatns & Svitaheld Endurnýtanleg augnhár Endast í allt að 5-10 daga Ofurþunnt band Hönnuð með þægindi í huga
-  Updated: 2026-12-19T18:22:56Z
+  Updated: 2026-12-23T17:50:26Z
   Vendor: lashvana
   Product Type: augnhár
   Availability: Available
@@ -1934,7 +1920,7 @@ Daria.is - Íslensk netverslun með breiðu úrvali af förðunarvörum, snyrtis
     Availability: Available
     Price: kr 12,900.00 ISK
 - [Junk Deluxe polo bolur svartur](https://daria.is/products/junk-deluxe-polo-bolur-svartur): Simple polo shirt from JUNK de LUXE made of 100% breathable cotton. Plain-coloured and with a discreet, embroidered logo on the left side of the chest as well as ribbed edges on the sleeves and the collar. Button placket with two buttons and a small logo patch on the bottom left. The polo is made in relaxed fit, which is a bit more loose and provides some room for movement. Quality: 100% Cotton
-  Updated: 2026-12-16T12:59:31Z
+  Updated: 2026-12-22T17:12:56Z
   Vendor: Junk Deluxe
   Product Type: Bolir
   Availability: Available
@@ -1958,7 +1944,7 @@ Daria.is - Íslensk netverslun með breiðu úrvali af förðunarvörum, snyrtis
     Availability: Available
     Price: kr 12,900.00 ISK
 - [Junk Deluxe polo bolur army](https://daria.is/products/junk-deluxe-polo-bolur-army): Simple polo shirt from JUNK de LUXE made of 100% breathable cotton. Plain-coloured and with a discreet, embroidered logo on the left side of the chest as well as ribbed edges on the sleeves and the collar. Button placket with two buttons and a small logo patch on the bottom left. The polo is made in relaxed fit, which is a bit more loose and provides some room for movement. Quality: 100% Cotton
-  Updated: 2026-12-15T17:27:07Z
+  Updated: 2026-12-22T17:39:05Z
   Vendor: Junk Deluxe
   Product Type: Bolir
   Availability: Available
@@ -2003,7 +1989,7 @@ Daria.is - Íslensk netverslun með breiðu úrvali af förðunarvörum, snyrtis
     Availability: Available
     Price: kr 12,900.00 ISK
 - [Bison polo bolur svartur](https://daria.is/products/bison-polo-bolur-svartur): Classic polo shirt from Bison in a soft cotton quality, which retains its shape. The polo is plain-coloured and with a breast pocket with an embroidered logo on the left side of the chest. Made in comfort fit, which is loose and provides plenty of room for movement. The polo has interesting colour detailing on the collar and the sleeves, which gives an extra dimension to the look. Quality: 50% Cotton, 50% Polyester
-  Updated: 2026-12-11T01:59:22Z
+  Updated: 2026-12-22T17:38:51Z
   Vendor: Bison
   Product Type: Bolir
   Availability: Available
@@ -2024,13 +2010,13 @@ Daria.is - Íslensk netverslun með breiðu úrvali af förðunarvörum, snyrtis
     Availability: Available
     Price: kr 9,900.00 ISK
 - [Superflex overshirt](https://daria.is/products/superflex-overshirt): Super cool and modern overshirt from Lindbergh White. Simple and clean design with few but functional details such as two open side pockets. Stylish design that makes this overshirt easy to style in many different ways. Comes in smaller sizes made for teens. This product is made with Superflex, which gives it several great functions: Extra elasticity 100% freedom of movement Maximum comfort for all day wear Quality: 75% Polyester, 3% Elastane, 22% Viscose
-  Updated: 2026-12-18T16:44:37Z
+  Updated: 2026-12-21T13:08:16Z
   Vendor: Lindbergh
   Product Type: Yfirskyrtur
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1319/3093/files/250891.webp?v=1765811391
   - [M](https://daria.is/products/superflex-overshirt?variant=47528702738649)
-    Availability: Available
+    Availability: Not Available
     Price: kr 23,900.00 ISK
   - [L](https://daria.is/products/superflex-overshirt?variant=47528702771417)
     Availability: Available
@@ -2044,27 +2030,6 @@ Daria.is - Íslensk netverslun með breiðu úrvali af förðunarvörum, snyrtis
   - [S](https://daria.is/products/superflex-overshirt?variant=47601948426457)
     Availability: Available
     Price: kr 23,900.00 ISK
-- [Kyle peysa](https://daria.is/products/kyle-peysa): Resteröds has been making practical, honest knitwear since 1935. The Kyle is a dark blue rib-knit men's cardigan with a V-neck and four matching buttons. Made from 80% wool and 20% polyamide, the wool provides warmth and breathability while the polyamide adds strength and shape retention. The rib pattern adds texture and freedom of movement, and ribbed trims at the cuffs and hem help maintain the fit. Soft without being heavy, it is a simple choice for both everyday wear and more formal occasions.
-  Updated: 2026-12-11T01:59:23Z
-  Vendor: Resteröds
-  Product Type: Peysur
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/1319/3093/files/fit-1600x2000x100.webp?v=1763916098
-  - [S](https://daria.is/products/kyle-peysa?variant=47528705720537)
-    Availability: Available
-    Price: kr 16,900.00 ISK
-  - [M](https://daria.is/products/kyle-peysa?variant=47528705753305)
-    Availability: Not Available
-    Price: kr 16,900.00 ISK
-  - [L](https://daria.is/products/kyle-peysa?variant=47528705786073)
-    Availability: Not Available
-    Price: kr 16,900.00 ISK
-  - [XL](https://daria.is/products/kyle-peysa?variant=47528705818841)
-    Availability: Not Available
-    Price: kr 16,900.00 ISK
-  - [XXL](https://daria.is/products/kyle-peysa?variant=47528705851609)
-    Availability: Not Available
-    Price: kr 16,900.00 ISK
 - [Woody skyrta](https://daria.is/products/woody-skyrta): Resteröds Woody shirt is made from 100% cotton in a classic grey color. This comfortable and durable shirt combines timeless style with everyday practicality, making it a versatile addition to your wardrobe. Crafted with attention to quality and detail, it offers a perfect fit and soft feel, ideal for any casual occasion.
   Updated: 2026-12-11T01:59:23Z
   Vendor: Resteröds
@@ -2350,7 +2315,7 @@ Daria.is - Íslensk netverslun með breiðu úrvali af förðunarvörum, snyrtis
     Availability: Available
     Price: kr 17,900.00 ISK
 - [Bosweel Herraskyrta Modern fit ljósblá](https://daria.is/products/bosweel-herraskyrta-modern-fit-ljosbla): Regular fit Cut away collar Um vöruna Efni: 98% bómull, 2% elastan Upplýsingar um vöru Þessi klassíska skyrta er nauðsynleg í fataskápnum. Hún er með venjulega álagningu og hnappaskrafa. Skyrtan er úr hágæða efni sem er bæði þægilegt og endingargott. Hún er fullkomin bæði fyrir óformleg og formleg tilefni. Lykileiginleikar Venjuleg álagning Hnappaskrafi Sérkenni Langan ermar
-  Updated: 2026-12-11T01:59:27Z
+  Updated: 2026-12-21T15:49:58Z
   Vendor: Bosweel
   Product Type: Skyrtur
   Availability: Available
@@ -2371,7 +2336,7 @@ Daria.is - Íslensk netverslun með breiðu úrvali af förðunarvörum, snyrtis
     Availability: Not Available
     Price: kr 17,900.00 ISK
 - [Bosweel Herraskyrta Modern fit dökkblá](https://daria.is/products/bosweel-herraskyrta-modern-fit-dokkbla): Regular fit Cut away collar Um vöruna Efni: 98% bómull, 2% elastan Upplýsingar um vöru Þessi klassíska skyrta er nauðsynleg í fataskápnum. Hún er með venjulega álagningu og hnappaskrafa. Skyrtan er úr hágæða efni sem er bæði þægilegt og endingargott. Hún er fullkomin bæði fyrir óformleg og formleg tilefni. Lykileiginleikar Venjuleg álagning Hnappaskrafi Sérkenni Langan ermar
-  Updated: 2026-12-11T01:59:27Z
+  Updated: 2026-12-23T13:18:16Z
   Vendor: Bosweel
   Product Type: Skyrtur
   Availability: Available
@@ -2389,7 +2354,7 @@ Daria.is - Íslensk netverslun með breiðu úrvali af förðunarvörum, snyrtis
     Availability: Not Available
     Price: kr 17,900.00 ISK
   - [46](https://daria.is/products/bosweel-herraskyrta-modern-fit-dokkbla?variant=47528851767513)
-    Availability: Available
+    Availability: Not Available
     Price: kr 17,900.00 ISK
   - [48](https://daria.is/products/bosweel-herraskyrta-modern-fit-dokkbla?variant=47528851800281)
     Availability: Not Available
@@ -2419,7 +2384,7 @@ Daria.is - Íslensk netverslun með breiðu úrvali af förðunarvörum, snyrtis
     Availability: Available
     Price: kr 13,900.00 ISK
 - [bosswik belti brúnt](https://daria.is/products/bosswik-belti-brunt): 35 mm Grain lined with split
-  Updated: 2026-12-11T01:59:27Z
+  Updated: 2026-12-20T16:22:22Z
   Vendor: Bosswik
   Product Type: Belti og axlabönd
   Availability: Available
@@ -2431,7 +2396,7 @@ Daria.is - Íslensk netverslun með breiðu úrvali af förðunarvörum, snyrtis
     Availability: Available
     Price: kr 13,900.00 ISK
   - [95](https://daria.is/products/bosswik-belti-brunt?variant=47542407332057)
-    Availability: Available
+    Availability: Not Available
     Price: kr 13,900.00 ISK
   - [100](https://daria.is/products/bosswik-belti-brunt?variant=47542407364825)
     Availability: Available
@@ -2446,7 +2411,7 @@ Daria.is - Íslensk netverslun með breiðu úrvali af förðunarvörum, snyrtis
     Availability: Available
     Price: kr 13,900.00 ISK
 - [bosswik belti army ribbon](https://daria.is/products/bosswik-belti-army-ribbon): An attractive 35 mm elastic braided belt, crafted in Denmark. Made with leather vegetable tanned Italian full grain leather,  by Leather Working Group. The modern belt has a shiny silver buckle, which is sewn onto the belt.
-  Updated: 2026-12-19T12:09:01Z
+  Updated: 2026-12-22T17:03:56Z
   Vendor: Bosswik
   Product Type: Belti og axlabönd
   Availability: Available
@@ -2509,7 +2474,7 @@ Daria.is - Íslensk netverslun með breiðu úrvali af förðunarvörum, snyrtis
   Image: https://cdn.shopify.com/s/files/1/1319/3093/files/f7cd1b03-787b-4c93-a69a-78415e26c3931670005638308LINDBERGHMenBlackBeanie1.jpg?v=1764259106
   Price: kr 3,900.00 ISK
 - [Superflex gallabuxur dökkar](https://daria.is/products/superflex-gallabuxur-dokkar): Gallabuxur frá Bison í einfaldri og klassískri hönnun. Buxurnar eru úr þægilegri bómullarblöndu með teygju og eru með tapered fit sniði, með þægilegu sniði yfir læri sem mjókkar niður eftir skálmunum. Vandaðar gallabuxur sem eru framleiddar í Evrópu. Buxurnar eru úr Superflex efni sem býður upp á sérstaklega góða eiginleika: Aukin teygja 100% hreyfifrelsi Hámarksþægindi allan daginn Efni: 81% bómull, 17% pólýester, 2% elastan.
-  Updated: 2026-12-19T13:44:21Z
+  Updated: 2026-12-23T13:07:26Z
   Vendor: Bison
   Product Type: Buxur
   Availability: Available
@@ -2518,7 +2483,7 @@ Daria.is - Íslensk netverslun með breiðu úrvali af förðunarvörum, snyrtis
     Availability: Not Available
     Price: kr 16,900.00 ISK
   - [30 / 31](https://daria.is/products/superflex-gallabuxur-dokkar?variant=47785193767129)
-    Availability: Available
+    Availability: Not Available
     Price: kr 16,900.00 ISK
   - [30 / 32](https://daria.is/products/superflex-gallabuxur-dokkar?variant=47785193799897)
     Availability: Not Available
@@ -2548,7 +2513,7 @@ Daria.is - Íslensk netverslun með breiðu úrvali af förðunarvörum, snyrtis
     Availability: Available
     Price: kr 16,900.00 ISK
   - [32 / 34](https://daria.is/products/superflex-gallabuxur-dokkar?variant=47785194094809)
-    Availability: Available
+    Availability: Not Available
     Price: kr 16,900.00 ISK
   - [32 / 36](https://daria.is/products/superflex-gallabuxur-dokkar?variant=47785194160345)
     Availability: Not Available
@@ -2605,7 +2570,7 @@ Daria.is - Íslensk netverslun með breiðu úrvali af förðunarvörum, snyrtis
     Availability: Available
     Price: kr 18,900.00 ISK
 - [Förðunartaska með Led spegli - Stór](https://daria.is/products/fordunartaska-med-led-spegli-stor): Ferðasnyrtitaska með LED spegli - Stílhrein, vatnsheld og fullkomin í ferðalagið Láttu förðunina heppnast í fyrsta skipti - hvort sem þú ert heima, í vinnunni eða á hótelherbergi með slæmu ljósi.Þessi ferðasnyrtitaska sameinar rúmgott geymslupláss og innbyggðan LED-spegil með stillanlegri birtu, þannig að þú sérð alltaf hvað þú ert að gera. Taskan opnast alveg upp svo þú sérð alla snyrtivörurnar í einu, og innra skipulagið heldur öllu snyrtilegu og öruggu í ferðalögum. Fullkomin fyrir daglega notkun, helgarferðir og lengri frí. Stærð 37x26x12 cm Helstu eiginleikar Spegill með LED-ljósum: Innbyggður spegill með LED-ljósum sem gefur frá sér mjög góða birtu, 3 birtustillingar,Cool white/Warm white/Natura white sem er einnig hægt að dimma Hleðslubatterí sem dugar um 8 klst Gott Geymslupláss: Nægilega stór til að geyma allar helstu snyrtivörur, svo sem bursta, förðunarvörur, húðvörur og hárvörur. Vatnsheld Hönnun: Yfirborðsefni sem þolir vatn verndar vörurnar þínar, jafnvel við raka eða vatnsslettur. Fullkomin í ferðalagiðÞægilegt handfang og sterkur rennilás - auðvelt að grípa með sér í tösku, handfarangur fyrir flug eða í bílinn. Teygja að aftan til að festa á ferðatösku rennur auðveldlega yfir handfangið á ferðatöskunni svo taskan situr stöðug ofan á. Sniðug Hólfaskipting: Margskipt hólf tryggja gott skipulag á mismunandi vörum, auðvelt að breyta stærð hólfanna. Burstavasi: Sér burstavasi fylgir með sem heldur burstunum þínum á sínum stað Frábær gjafahugmyndVinsæl gjöf fyrir konur sem elska snyrtivörur, förðun og skipulag - hvort sem er fyrir afmæli, jólin eða bara “af því bara”.
-  Updated: 2026-12-18T17:07:38Z
+  Updated: 2026-12-26T13:24:45Z
   Vendor: Vanity beauty accessories
   Product Type: förðunartaska
   Availability: Available
@@ -2650,7 +2615,52 @@ Daria.is - Íslensk netverslun með breiðu úrvali af förðunarvörum, snyrtis
   - [XXL](https://daria.is/products/liam-knit-zipper-peysa?variant=47577260982489)
     Availability: Not Available
     Price: kr 16,900.00 ISK
-[List Continued](https://daria.is/a/llms-agent/llms.txt?shop=flawless-is.myshopify.com&type=PRODUCTS&cursor=eyJsYXN0X2lkIjo5Mzg0NzUyOTcxOTkzLCJsYXN0X3ZhbHVlIjoiOTM4NDc1Mjk3MTk5MyJ9)
+- [KAÐLA PEYSA](https://daria.is/products/kadla-peysa)
+  Updated: 2026-12-11T01:59:31Z
+  Vendor: JACKS
+  Product Type: Peysur
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/1319/3093/files/3-831035-LTSTONEMEL-S_1-2zipcableknit_LTStoneMel_S.webp?v=1764944643
+  - [M](https://daria.is/products/kadla-peysa?variant=47577262588121)
+    Availability: Not Available
+    Price: kr 11,900.00 ISK
+  - [L](https://daria.is/products/kadla-peysa?variant=47577262620889)
+    Availability: Not Available
+    Price: kr 11,900.00 ISK
+  - [XL](https://daria.is/products/kadla-peysa?variant=47577262653657)
+    Availability: Available
+    Price: kr 11,900.00 ISK
+  - [XXL](https://daria.is/products/kadla-peysa?variant=47577262686425)
+    Availability: Not Available
+    Price: kr 11,900.00 ISK
+- [lindbergh jakkaföt navy](https://daria.is/products/lindbergh-jakkafot-navy): Classic suit from Lindbergh White. Please note that this product runs small, so we recommend sizing up.The trousers are classic suit trousers with pressed centre creases and jetted back pockets with buttons. The front closes with a button and hidden zipper.The jacket is in a classic cut and closes with two buttons in front. There are double vents on the back for extra freedom of movement and four buttons at the edge of the sleeve. The jacket also has three inside pockets.The suit is made in slim fit, so it is a bit tighter on the body than a regular fit.Please note that this is a full suit and the trousers and blazer are sold as one piece. If you want to buy them separately, please find the suit trousers here and the suit jacket here.Find the matching waistcoat here. Quality: 38% Polyester, 30% Recycled polyester, 30% Viscose, 2% Elastane
+  Updated: 2026-12-11T01:59:31Z
+  Vendor: Lindbergh
+  Product Type: Jakkaföt
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/1319/3093/files/45627.webp?v=1765293714
+  - [S/48](https://daria.is/products/lindbergh-jakkafot-navy?variant=47586811707609)
+    Availability: Available
+    Price: kr 42,900.00 ISK
+  - [M/50](https://daria.is/products/lindbergh-jakkafot-navy?variant=47586811740377)
+    Availability: Available
+    Price: kr 42,900.00 ISK
+  - [L/52](https://daria.is/products/lindbergh-jakkafot-navy?variant=47586811773145)
+    Availability: Available
+    Price: kr 42,900.00 ISK
+  - [XL/54](https://daria.is/products/lindbergh-jakkafot-navy?variant=47586811805913)
+    Availability: Available
+    Price: kr 42,900.00 ISK
+  - [2XL/56](https://daria.is/products/lindbergh-jakkafot-navy?variant=47586811838681)
+    Availability: Available
+    Price: kr 42,900.00 ISK
+  - [3XL/58](https://daria.is/products/lindbergh-jakkafot-navy?variant=47586811871449)
+    Availability: Not Available
+    Price: kr 42,900.00 ISK
+  - [4XL/60](https://daria.is/products/lindbergh-jakkafot-navy?variant=47586811904217)
+    Availability: Available
+    Price: kr 42,900.00 ISK
+[List Continued](https://daria.is/a/llms-agent/llms.txt?shop=flawless-is.myshopify.com&type=PRODUCTS&cursor=eyJsYXN0X2lkIjo5Mzg3OTk2NTEyNDczLCJsYXN0X3ZhbHVlIjoiOTM4Nzk5NjUxMjQ3MyJ9)
 
 ## Collections
 
@@ -2661,19 +2671,19 @@ Daria.is - Íslensk netverslun með breiðu úrvali af förðunarvörum, snyrtis
   Updated: 2026-12-10T20:08:28Z
   Total Products: 0
 - [Við mælum með](https://daria.is/collections/vid-maelum-med)
-  Updated: 2026-12-19T12:02:00Z
+  Updated: 2026-12-27T12:05:37Z
   Total Products: 11
 - [b.tan](https://daria.is/collections/b-tan)
   Updated: 2026-12-10T20:08:28Z
   Total Products: 0
 - [Nýtt](https://daria.is/collections/nytt)
-  Updated: 2026-12-19T12:02:00Z
+  Updated: 2026-12-27T12:05:37Z
   Total Products: 515
 - [The Balm](https://daria.is/collections/the-balm)
   Updated: 2026-12-10T20:08:28Z
   Total Products: 0
 - [Aukahlutir](https://daria.is/collections/skart-og-aukahlutir)
-  Updated: 2026-12-19T12:02:00Z
+  Updated: 2026-12-27T12:05:37Z
   Total Products: 30
 - [Ecco Bella](https://daria.is/collections/ecco-bella)
   Updated: 2026-12-10T20:08:29Z
@@ -2691,13 +2701,13 @@ Daria.is - Íslensk netverslun með breiðu úrvali af förðunarvörum, snyrtis
   Updated: 2026-12-10T20:08:29Z
   Total Products: 0
 - [augnhár](https://daria.is/collections/augnhar)
-  Updated: 2026-12-17T12:01:54Z
+  Updated: 2026-12-24T12:03:57Z
   Total Products: 19
 - [varalitir](https://daria.is/collections/varalitir)
-  Updated: 2026-12-19T12:02:00Z
+  Updated: 2026-12-25T12:01:46Z
   Total Products: 14
 - [Pallettur](https://daria.is/collections/pallettur)
-  Updated: 2026-12-19T12:02:00Z
+  Updated: 2026-12-24T12:03:57Z
   Total Products: 1
 - [Maskarar](https://daria.is/collections/maskarar)
   Updated: 2026-12-10T20:08:29Z
@@ -2709,7 +2719,7 @@ Daria.is - Íslensk netverslun með breiðu úrvali af förðunarvörum, snyrtis
   Updated: 2026-12-10T20:08:29Z
   Total Products: 0
 - [Highlight og Contour](https://daria.is/collections/highlight-og-contour)
-  Updated: 2026-12-19T12:02:00Z
+  Updated: 2026-12-25T12:01:46Z
   Total Products: 3
 - [Bebella](https://daria.is/collections/bebella)
   Updated: 2026-12-10T20:08:29Z
@@ -2733,7 +2743,7 @@ Daria.is - Íslensk netverslun með breiðu úrvali af förðunarvörum, snyrtis
   Updated: 2026-12-10T20:08:30Z
   Total Products: 6
 - [Speglar](https://daria.is/collections/speglar): Förðunarspeglar Mikið úrval af æðislegum förðunarspeglum Fullkomnaðu förðunaraðstöðuna með Led ljósa spegil
-  Updated: 2026-12-19T12:02:00Z
+  Updated: 2026-12-27T12:05:37Z
   Total Products: 28
 - [Carbon Coco](https://daria.is/collections/carbon-coco)
   Updated: 2026-12-10T20:08:30Z
@@ -2793,10 +2803,10 @@ Daria.is - Íslensk netverslun með breiðu úrvali af förðunarvörum, snyrtis
   Updated: 2026-12-10T20:08:31Z
   Total Products: 0
 - [Best  Products](https://daria.is/collections/best--products)
-  Updated: 2026-12-19T12:02:00Z
+  Updated: 2026-12-27T12:05:37Z
   Total Products: 705
 - [Newest Products](https://daria.is/collections/newest-products)
-  Updated: 2026-12-19T12:02:00Z
+  Updated: 2026-12-27T12:05:37Z
   Total Products: 705
 - [Moroccananoil](https://daria.is/collections/moroccananoil)
   Updated: 2026-12-10T20:08:31Z
@@ -2805,7 +2815,7 @@ Daria.is - Íslensk netverslun með breiðu úrvali af förðunarvörum, snyrtis
   Updated: 2026-12-10T20:08:32Z
   Total Products: 0
 - [Jólagjafir](https://daria.is/collections/jolagjafir)
-  Updated: 2026-12-19T12:02:00Z
+  Updated: 2026-12-27T12:05:37Z
   Total Products: 43
 - [GlamGlow](https://daria.is/collections/glamglow)
   Updated: 2026-12-10T20:08:32Z
@@ -2814,7 +2824,7 @@ Daria.is - Íslensk netverslun með breiðu úrvali af förðunarvörum, snyrtis
   Updated: 2026-12-10T20:08:32Z
   Total Products: 0
 - [makeup töskur](https://daria.is/collections/makeup-toskur): Skoðaðu úrvalið okkar af förðunartöskum, makeup töskum og snyrtitöskum í mismunandi stærðum og útfærslum. Töskurnar eru hannaðar til að halda snyrtivörum, förðunarvörum og fylgihlutum vel skipulögðum, hvort sem er heima eða á ferðinni.
-  Updated: 2026-12-19T12:02:00Z
+  Updated: 2026-12-27T12:05:37Z
   Total Products: 10
 - [iphone 5](https://daria.is/collections/iphone-5)
   Updated: 2026-12-10T20:08:32Z
@@ -2835,43 +2845,43 @@ Daria.is - Íslensk netverslun með breiðu úrvali af förðunarvörum, snyrtis
   Updated: 2026-12-10T20:08:33Z
   Total Products: 0
 - [Ilmvötn og Body Spray](https://daria.is/collections/ilmvotn-og-body-spray)
-  Updated: 2026-12-19T12:02:00Z
+  Updated: 2026-12-24T12:03:57Z
   Total Products: 12
 - [Escentric Molecules](https://daria.is/collections/escentric-molecules)
   Updated: 2026-12-10T20:08:33Z
   Total Products: 1
 - [Kjólar](https://daria.is/collections/kjolar)
-  Updated: 2026-12-19T12:02:00Z
+  Updated: 2026-12-25T12:01:46Z
   Total Products: 38
 - [buxur](https://daria.is/collections/buxur)
-  Updated: 2026-12-19T12:02:00Z
+  Updated: 2026-12-25T12:01:46Z
   Total Products: 48
 - [Leggings](https://daria.is/collections/leggings)
   Updated: 2026-12-10T20:08:33Z
   Total Products: 1
 - [Samfestingar](https://daria.is/collections/samfestingar)
-  Updated: 2026-12-18T12:02:36Z
+  Updated: 2026-12-27T12:05:37Z
   Total Products: 2
 - [Toppar](https://daria.is/collections/toppar)
-  Updated: 2026-12-19T12:01:58Z
+  Updated: 2026-12-23T12:02:02Z
   Total Products: 14
 - [Yfirhafnir](https://daria.is/collections/yfirhafnir)
-  Updated: 2026-12-19T12:02:00Z
+  Updated: 2026-12-24T12:03:57Z
   Total Products: 24
 - [Peysur](https://daria.is/collections/peysur)
-  Updated: 2026-12-19T12:02:00Z
+  Updated: 2026-12-23T12:02:02Z
   Total Products: 22
 - [Samfellur](https://daria.is/collections/samfellur)
   Updated: 2026-12-10T20:08:34Z
   Total Products: 0
 - [Fatnaður](https://daria.is/collections/fatnadur)
-  Updated: 2026-12-19T12:02:00Z
+  Updated: 2026-12-27T12:05:37Z
   Total Products: 309
 - [Skyrtur](https://daria.is/collections/skyrtur)
-  Updated: 2026-12-19T12:02:00Z
+  Updated: 2026-12-25T12:01:46Z
   Total Products: 66
 - [Bolir](https://daria.is/collections/bolir)
-  Updated: 2026-12-19T12:02:00Z
+  Updated: 2026-12-24T12:03:57Z
   Total Products: 57
 - [Glamcor](https://daria.is/collections/glamcor)
   Updated: 2026-12-10T20:08:34Z
@@ -2907,7 +2917,7 @@ Daria.is - Íslensk netverslun með breiðu úrvali af förðunarvörum, snyrtis
   Updated: 2026-12-10T20:08:35Z
   Total Products: 0
 - [SPO-filter-cee5b992b0d8b661e96cfd7c427e3b13](https://daria.is/collections/spo-filter-cee5b992b0d8b661e96cfd7c427e3b13)
-  Updated: 2026-12-19T12:02:00Z
+  Updated: 2026-12-27T12:05:37Z
   Total Products: 34
 - [Grímur](https://daria.is/collections/grimur)
   Updated: 2026-12-10T20:08:36Z
@@ -2919,7 +2929,7 @@ Daria.is - Íslensk netverslun með breiðu úrvali af förðunarvörum, snyrtis
   Updated: 2026-12-10T20:08:36Z
   Total Products: 1
 - [jólagjafir 2021](https://daria.is/collections/jolagjafir-2020)
-  Updated: 2026-12-19T12:02:00Z
+  Updated: 2026-12-27T12:05:37Z
   Total Products: 40
 - [bomb dagatöl](https://daria.is/collections/bomb-dagatol)
   Updated: 2026-12-10T20:08:36Z
@@ -2931,10 +2941,10 @@ Daria.is - Íslensk netverslun með breiðu úrvali af förðunarvörum, snyrtis
   Updated: 2026-12-10T20:08:36Z
   Total Products: 0
 - [Töskur og veski](https://daria.is/collections/toskur-og-veski)
-  Updated: 2026-12-13T12:02:20Z
+  Updated: 2026-12-22T12:02:44Z
   Total Products: 4
 - [Eyrnalokkar hálsmen og skart](https://daria.is/collections/eyrnalokkar-og-halsmen)
-  Updated: 2026-12-10T20:08:36Z
+  Updated: 2026-12-23T12:02:02Z
   Total Products: 15
 - [Hárskraut](https://daria.is/collections/harskraut)
   Updated: 2026-12-10T20:08:37Z
@@ -2943,16 +2953,16 @@ Daria.is - Íslensk netverslun með breiðu úrvali af förðunarvörum, snyrtis
   Updated: 2026-12-10T20:08:37Z
   Total Products: 0
 - [Húfur og Hattar](https://daria.is/collections/hufur-og-hattar)
-  Updated: 2026-12-19T12:02:00Z
+  Updated: 2026-12-24T12:03:57Z
   Total Products: 7
 - [Liberte](https://daria.is/collections/liberte)
-  Updated: 2026-12-19T12:02:00Z
+  Updated: 2026-12-23T12:02:02Z
   Total Products: 7
 - [Jólagjafir 20-21](https://daria.is/collections/jolagjafir-2021)
-  Updated: 2026-12-19T12:02:00Z
+  Updated: 2026-12-27T12:05:37Z
   Total Products: 41
 - [Vinsælar jólagjafir](https://daria.is/collections/vinsaelar-jolagjafir)
-  Updated: 2026-12-19T12:02:00Z
+  Updated: 2026-12-27T12:05:37Z
   Total Products: 12
 - [Marc Inbane](https://daria.is/collections/marc-inbane)
   Updated: 2026-12-10T20:08:37Z
@@ -2961,22 +2971,22 @@ Daria.is - Íslensk netverslun með breiðu úrvali af förðunarvörum, snyrtis
   Updated: 2026-12-10T20:08:37Z
   Total Products: 0
 - [jólagjafir 2023](https://daria.is/collections/jolagjafir-2025): jólagjöfin fyrir hana, ýmsar sniðugar jólagjafir
-  Updated: 2026-12-19T12:02:00Z
+  Updated: 2026-12-27T12:05:37Z
   Total Products: 74
 - [Plus size](https://daria.is/collections/plus-size)
   Updated: 2026-12-10T20:08:38Z
   Total Products: 0
 - [b.young](https://daria.is/collections/b-young): b.young er danskt kvenfatamerki með fjölbreytt úrval af kjólum, bolum, blússum, peysum, buxum og jökkum. Merkið sameinar kvenleg snið, nútímalegan skandinavískan stíl og þægindi og hentar vel bæði hversdags og við fínni tilefni.
-  Updated: 2026-12-19T12:02:00Z
+  Updated: 2026-12-24T12:03:57Z
   Total Products: 69
 - [Ichi](https://daria.is/collections/ichi)
-  Updated: 2026-12-18T12:02:36Z
+  Updated: 2026-12-25T12:01:46Z
   Total Products: 32
 - [Blazer](https://daria.is/collections/blazer)
-  Updated: 2026-12-19T12:02:00Z
+  Updated: 2026-12-24T12:03:57Z
   Total Products: 26
 - [Snyrtivörur](https://daria.is/collections/snyrtivorur)
-  Updated: 2026-12-19T12:02:00Z
+  Updated: 2026-12-27T12:05:37Z
   Total Products: 120
 - [Förðunarvörur](https://daria.is/collections/fordunarvorur)
   Updated: 2026-12-18T12:02:36Z
@@ -2985,49 +2995,49 @@ Daria.is - Íslensk netverslun með breiðu úrvali af förðunarvörum, snyrtis
   Updated: 2026-12-10T20:08:38Z
   Total Products: 10
 - [Húðvörur](https://daria.is/collections/hudvorur)
-  Updated: 2026-12-14T12:03:08Z
+  Updated: 2026-12-25T12:01:46Z
   Total Products: 35
 - [Efri hluti](https://daria.is/collections/efri-hluti)
-  Updated: 2026-12-19T12:02:00Z
+  Updated: 2026-12-25T12:01:46Z
   Total Products: 191
 - [Neðri hluti](https://daria.is/collections/nedri-hluti)
-  Updated: 2026-12-19T12:02:00Z
+  Updated: 2026-12-25T12:01:46Z
   Total Products: 63
 - [Fransa](https://daria.is/collections/fransa)
   Updated: 2026-12-10T20:08:42Z
   Total Products: 0
 - [L.A. Girl](https://daria.is/collections/l-a-girl)
-  Updated: 2026-12-19T12:02:00Z
+  Updated: 2026-12-25T12:01:46Z
   Total Products: 43
 - [L.A. Girl varir](https://daria.is/collections/l-a-girl-varir)
-  Updated: 2026-12-10T20:08:42Z
+  Updated: 2026-12-24T12:03:57Z
   Total Products: 3
 - [Pils](https://daria.is/collections/pils)
-  Updated: 2026-12-19T12:02:00Z
+  Updated: 2026-12-24T12:03:55Z
   Total Products: 14
 - [Pulz](https://daria.is/collections/pulz)
   Updated: 2026-12-10T20:08:42Z
   Total Products: 0
 - [Vanity beauty accessories](https://daria.is/collections/vanity-beauty-accessories): Vanity Beauty Accessories býður upp á fjölbreytt úrval af snyrtispeglum, Hollywood speglum og LED speglum fyrir heimilið. Speglarnir sameina fallega hönnun, góða lýsingu og hagnýta eiginleika sem gera þá tilvalda fyrir förðun, hárgreiðslu og daglega snyrtingu.
-  Updated: 2026-12-19T12:02:00Z
+  Updated: 2026-12-27T12:05:37Z
   Total Products: 17
 - [Cream](https://daria.is/collections/cream): Cream er danskt kvenfatamerki með fjölbreytt úrval af kjólum, blússum, bolum, peysum, buxum og gallabuxum. Merkið er þekkt fyrir kvenleg snið, falleg smáatriði og afslappaðan skandinavískan stíl sem hentar bæði hversdags og við fínni tilefni.
-  Updated: 2026-12-19T12:02:00Z
+  Updated: 2026-12-24T12:03:57Z
   Total Products: 58
 - [Soaked](https://daria.is/collections/soaked): Soaked er danskt kvenfatamerki með nútímalegan og kvenlegan stíl. Úrvalið inniheldur meðal annars kjóla, boli, toppa, peysur og buxur með áherslu á falleg snið, smáatriði og fatnað sem hentar bæði hversdags og við fínni tilefni.
-  Updated: 2026-12-19T12:02:00Z
+  Updated: 2026-12-24T12:03:55Z
   Total Products: 7
 - [Lashvana](https://daria.is/collections/lashvana): Quicklashes eru augnhár sem þú setur á þig sjálf/ur í rólegheitunum heima og endast í allt að 5-10 daga. Augnhárin okkar eru vegan & cruelty free, vatns & svitaþolin og eru gerð úr hágæða PBT trefjum. Þú getur tekið augnhárin af hvenær sem er og endurnýtt þau aftur.  Gervi augnhár, eye lash extension, starter kit, byrjendapakki
-  Updated: 2026-12-19T12:02:00Z
+  Updated: 2026-12-24T12:03:57Z
   Total Products: 31
 - [Útsala](https://daria.is/collections/utsala)
   Updated: 2026-12-10T20:08:42Z
   Total Products: 0
 - [Kaffe](https://daria.is/collections/kaffe): Kaffe er danskt kvenfatamerki með fjölbreytt úrval af kjólum, buxum, gallabuxum, bolum, blússum, peysum og jökkum. Merkið sameinar nútímalegan skandinavískan stíl, kvenleg snið og þægindi og hentar bæði fyrir hversdagsnotkun og fínni tilefni.
-  Updated: 2026-12-19T12:02:00Z
+  Updated: 2026-12-25T12:01:46Z
   Total Products: 64
 - [Culture](https://daria.is/collections/culture): Culture er danskt kvenfatamerki sem sameinar kvenlegan stíl, nútímaleg snið og falleg smáatriði. Úrvalið spannar allt frá bolum, blússum og peysum yfir í kjóla og buxur og hentar vel bæði hversdags og við fínni tilefni.
-  Updated: 2026-12-19T12:02:00Z
+  Updated: 2026-12-24T12:03:55Z
   Total Products: 55
 - [Útsala 50%](https://daria.is/collections/utsala-50)
   Updated: 2026-12-10T20:08:43Z
@@ -3042,67 +3052,67 @@ Daria.is - Íslensk netverslun með breiðu úrvali af förðunarvörum, snyrtis
   Updated: 2026-12-10T20:08:43Z
   Total Products: 13
 - [Herrafatnaður](https://daria.is/collections/herrar)
-  Updated: 2026-12-19T12:02:00Z
+  Updated: 2026-12-25T12:01:46Z
   Total Products: 168
 - [Herrar skyrtur](https://daria.is/collections/herrar-skyrtur)
-  Updated: 2026-12-19T12:02:00Z
+  Updated: 2026-12-24T12:03:57Z
   Total Products: 37
 - [Herrar nýjar vörur](https://daria.is/collections/herrar-nyjar-vorur)
-  Updated: 2026-12-19T12:02:00Z
+  Updated: 2026-12-25T12:01:46Z
   Total Products: 178
 - [Herrar yfirhafnir](https://daria.is/collections/herrar-yfirhafnir)
-  Updated: 2026-12-19T12:02:00Z
+  Updated: 2026-12-25T12:01:46Z
   Total Products: 15
 - [Herrar Jakkaföt](https://daria.is/collections/herrar-jakkafot)
-  Updated: 2026-12-18T12:02:36Z
+  Updated: 2026-12-24T12:03:57Z
   Total Products: 14
 - [Herrar yfirskyrtur](https://daria.is/collections/herrar-yfirskyrtur)
-  Updated: 2026-12-19T12:02:00Z
+  Updated: 2026-12-24T12:03:57Z
   Total Products: 10
 - [Herrar peysur](https://daria.is/collections/herrar-peysur)
-  Updated: 2026-12-19T12:02:00Z
+  Updated: 2026-12-24T12:03:57Z
   Total Products: 25
 - [herrar bolir](https://daria.is/collections/herrar-bolir)
-  Updated: 2026-12-19T12:02:00Z
+  Updated: 2026-12-25T12:01:46Z
   Total Products: 29
 - [Herrar buxur og gallabuxur](https://daria.is/collections/herrar-buxur-og-gallabuxur)
-  Updated: 2026-12-19T12:02:00Z
+  Updated: 2026-12-24T12:03:57Z
   Total Products: 27
 - [Herrar Náttföt](https://daria.is/collections/herrar-nattfot)
   Updated: 2026-12-10T20:08:43Z
   Total Products: 1
 - [Herrar aukahlutir,húfur og treflar](https://daria.is/collections/herrar-aukahlutir-hufur-og-treflar)
-  Updated: 2026-12-19T12:02:00Z
+  Updated: 2026-12-24T12:03:57Z
   Total Products: 8
 - [jólagjafahugmyndir 2026](https://daria.is/collections/jolagjafahugmyndir-2026)
-  Updated: 2026-12-19T12:02:00Z
+  Updated: 2026-12-27T12:05:37Z
   Total Products: 69
 - [herrar skór](https://daria.is/collections/herrar-skor)
   Updated: 2026-12-10T20:08:44Z
   Total Products: 2
 - [Herrar Blazer](https://daria.is/collections/herrar-blazer)
-  Updated: 2026-12-18T12:02:36Z
+  Updated: 2026-12-22T12:02:44Z
   Total Products: 9
 - [70% afsláttur](https://daria.is/collections/70-afslattur): Verslaðu vörur á 70% afslætti hjá Daría. Takmarkað magn í boði.
   Updated: 2026-12-10T20:08:44Z
   Total Products: 6
 - [Ilmolíur](https://daria.is/collections/ilmoliur)
-  Updated: 2026-12-19T12:02:00Z
+  Updated: 2026-12-24T12:03:57Z
   Total Products: 8
 - [Herrar Bindi og Slaufur](https://daria.is/collections/bindi-og-slaufur)
-  Updated: 2026-12-10T20:08:44Z
+  Updated: 2026-12-24T12:03:57Z
   Total Products: 3
 - [Herrar Belti og axlarbönd](https://daria.is/collections/bindi-og-axlarbond)
-  Updated: 2026-12-16T12:02:13Z
+  Updated: 2026-12-24T12:03:57Z
   Total Products: 9
 - [Raaw Alchemy](https://daria.is/collections/raaw-alchemy): RAAW Alchemy er verðlaunað danskt clean beauty og ilmvatnsmerki stofnað af Trice Angie Christiansen. Vörurnar eru hannaðar með lífrænum, sjálfbærum og villtum hráefnum, þar á meðal sjávarbotnum og öflugum jurtaútdráttum. Húðvörurnar eru háþjappaðar og fjölnota, en ilmvötnin eru unisex og unnin úr náttúrulegum efnum. Skandínavísk hönnun, hrein innihaldsefni og sjálfbær lúxus í hverri flösku.
-  Updated: 2026-12-19T12:02:00Z
+  Updated: 2026-12-24T12:03:57Z
   Total Products: 20
 - [ilmvötn](https://daria.is/collections/ilmvotn)
-  Updated: 2026-12-19T12:02:00Z
+  Updated: 2026-12-24T12:03:57Z
   Total Products: 10
 - [Ilmtæki og Ilmolíur](https://daria.is/collections/ilmtaeki-og-ilmoliur): Ilmtæki og ilmolíur frá Lunora. Þráðlaus kaldlofts ilmtæki með Bluetooth og hágæða ilmolíur fyrir heimilið og vinnustaðinn.
-  Updated: 2026-12-19T12:02:00Z
+  Updated: 2026-12-25T12:01:46Z
   Total Products: 17
 - [ny](https://daria.is/collections/ny)
   Updated: 2026-12-10T20:08:44Z
@@ -3114,67 +3124,67 @@ Daria.is - Íslensk netverslun með breiðu úrvali af förðunarvörum, snyrtis
   Updated: 2026-12-10T20:08:44Z
   Total Products: 0
 - [Útsala Herrar](https://daria.is/collections/utsala-herrar)
-  Updated: 2026-12-19T12:01:58Z
+  Updated: 2026-12-20T12:04:00Z
   Total Products: 10
 - [Signal](https://daria.is/collections/signal): Signal er danskt herramerki með áherslu á nútímalegan skandinavískan stíl, góð snið og vönduð efni. Úrvalið sameinar afslappaðan hversdagsfatnað og aðeins fágaðri flíkur sem henta vel við fjölbreytt tilefni.
-  Updated: 2026-12-17T12:01:54Z
+  Updated: 2026-12-23T12:02:02Z
   Total Products: 6
 - [Matinique](https://daria.is/collections/matinique): Matinique er danskt herramerki sem sameinar klassískan stíl og nútímalega skandinavíska hönnun. Merkið er þekkt fyrir góð snið, vönduð efni og fatnað sem hentar jafnt í vinnuna, hversdags og við fínni tilefni.
-  Updated: 2026-12-19T12:02:00Z
+  Updated: 2026-12-25T12:01:46Z
   Total Products: 37
 - [Clean Cut Copenhagen](https://daria.is/collections/clean-cut-copenhagen): Clean Cut Copenhagen er danskt herramerki sem sameinar hreina skandinavíska hönnun, góð snið og vönduð efni. Úrvalið einkennist af einföldum og nútímalegum fatnaði sem auðvelt er að nota bæði hversdags og við aðeins fínni tilefni.
-  Updated: 2026-12-19T12:02:00Z
+  Updated: 2026-12-24T12:03:57Z
   Total Products: 27
 - [Bison](https://daria.is/collections/bison): Bison er danskt herramerki sem býður upp á klassískan og þægilegan herrafatnað fyrir hversdagsnotkun. Merkið er sérstaklega þekkt fyrir góð snið, vönduð efni og fatnað sem sameinar þægindi og tímalausan stíl.
-  Updated: 2026-12-19T12:02:00Z
+  Updated: 2026-12-24T12:03:55Z
   Total Products: 7
 - [Pre End](https://daria.is/collections/pre-end): Pre End er danskt herramerki sem býður upp á fjölbreyttan fatnað fyrir nútímalegan og afslappaðan stíl. Úrvalið spannar meðal annars boli, pólóskyrtur, peysur, jakka og blazer með áherslu á góð snið, þægindi og vandaðan frágang.
-  Updated: 2026-12-19T12:02:00Z
+  Updated: 2026-12-24T12:03:57Z
   Total Products: 23
 - [Canson](https://daria.is/collections/canson): Canson býður upp á klassískan og vandaðan herrafatnað með áherslu á yfirhafnir, þægindi og tímalaust útlit. Hönnunin er einföld og fáguð og hentar vel fyrir íslenskt veður og daglega notkun.
   Updated: 2026-12-10T20:08:45Z
   Total Products: 1
 - [Clipper](https://daria.is/collections/clipper): Clipper býður upp á klassískan herrafatnað með áherslu á þægindi, góð efni og tímalaus snið. Vörurnar henta vel fyrir hversdagsklæðnað og þá sem vilja einfaldan og fágaðan stíl.
-  Updated: 2026-12-10T20:08:45Z
+  Updated: 2026-12-23T12:02:02Z
   Total Products: 1
 - [Monti](https://daria.is/collections/monti): Monti býður upp á klassíska og stílhreina fylgihluti fyrir herra, þar á meðal bindi, slaufur og axlabönd. Áhersla er lögð á vandað útlit, góð efni og falleg smáatriði sem fullkomna klæðnaðinn, hvort sem er fyrir vinnu, veislur eða önnur fínni tilefni.
-  Updated: 2026-12-16T12:02:13Z
+  Updated: 2026-12-24T12:03:57Z
   Total Products: 6
 - [JBS](https://daria.is/collections/jbs)
-  Updated: 2026-12-19T12:02:00Z
+  Updated: 2026-12-24T12:03:57Z
   Total Products: 6
 - [LEE](https://daria.is/collections/lee): Lee er bandarískt fatamerki með yfir 100 ára sögu og er sérstaklega þekkt fyrir gallabuxur, denim og klassískan hversdagsfatnað. Merkið sameinar tímalausan stíl, góð snið og vandaðan frágang með áherslu á þægindi og endingu.
   Updated: 2026-12-10T20:08:45Z
   Total Products: 3
 - [Montana](https://daria.is/collections/montana): Montana er danskt vörumerki með yfir 65 ára reynslu af hönnun og framleiðslu leðurvara. Merkið sameinar tímalausa skandinavíska hönnun, vönduð efni og góðan frágang með áherslu á gæði og endingu.
-  Updated: 2026-12-19T12:02:00Z
+  Updated: 2026-12-24T12:03:57Z
   Total Products: 7
 - [Lindbergh](https://daria.is/collections/lindbergh): Lindbergh er danskt herramerki sem sameinar nútímalegan skandinavískan stíl, góð snið og vandaðan frágang. Úrvalið spannar allt frá bolum, peysum og skyrtum yfir í jakka og buxur og hentar vel fyrir bæði hversdagsklæðnað og aðeins fínni tilefni.
-  Updated: 2026-12-19T12:02:00Z
+  Updated: 2026-12-22T12:02:44Z
   Total Products: 27
 - [Jacks](https://daria.is/collections/jacks): Jacks býður upp á klassískan og afslappaðan herrastíl með áherslu á þægindi, góð efni og einfalt útlit. Vörurnar henta vel í hversdagsklæðnað og eru auðveldar að para við annan fatnað.
   Updated: 2026-12-10T20:08:45Z
   Total Products: 1
 - [Resteröds](https://daria.is/collections/resterods): Resteröds er sænskt herramerki með langa sögu sem einkennist af tímalausri skandinavískri hönnun, góðum efnum og miklum þægindum. Vörurnar eru hannaðar fyrir hversdagsnotkun með áherslu á einfaldan stíl, gott snið og vandaðan frágang.
-  Updated: 2026-12-10T20:08:45Z
+  Updated: 2026-12-24T12:03:57Z
   Total Products: 3
 - [Bosswik](https://daria.is/collections/bosswik): Bosswik er danskt vörumerki sem sérhæfir sig í vönduðum beltum og fylgihlutum fyrir herra. Áhersla er lögð á klassíska hönnun, góð efni og vandaðan frágang sem gerir beltin að góðum valkosti bæði hversdags og við fínni klæðnað.
-  Updated: 2026-12-16T12:02:13Z
+  Updated: 2026-12-23T12:02:02Z
   Total Products: 4
 - [Bosweel](https://daria.is/collections/bosweel): Bosweel er danskt herramerki sem hefur lengi verið þekkt fyrir vandaðar skyrtur, klassískan stíl og góð snið. Skyrturnar eru hannaðar með áherslu á þægindi, góð efni og vandaðan frágang og henta jafnt í vinnuna sem við fínni tilefni.
-  Updated: 2026-12-10T20:08:45Z
+  Updated: 2026-12-24T12:03:57Z
   Total Products: 8
 - [Junk Deluxe](https://daria.is/collections/junk-deluxe): Junk Deluxe er danskt herramerki sem sameinar klassískan stíl og nútímalegt útlit. Vörurnar eru þekktar fyrir góð snið, þægindi og vandaðan frágang, fatnaður sem hentar jafnt hversdags sem við fínni tilefni.
-  Updated: 2026-12-17T12:01:54Z
+  Updated: 2026-12-23T12:02:02Z
   Total Products: 4
 - [Blend](https://daria.is/collections/blend): Blend býður upp á vandaðan herrafatnað í afslöppuðum, nútímalegum stíl. Þægileg snið, klassísk hönnun og fatnaður sem auðvelt er að nota við bæði hversdagsleg og fínni tilefni.
-  Updated: 2026-12-19T12:02:00Z
+  Updated: 2026-12-24T12:03:57Z
   Total Products: 4
 - [Million Dollar Facial](https://daria.is/collections/million-dollar-facial): Million dollar MEDI+ húðvörurnar eru breskar. Vísindalega háþróuð húðvörulína sem er hönnuð til að hámarka húðheilsu og skila raunverulegum mælanlegum árangri. Vörurnar eru margverðlaunaðar og hafa hlotið alþjóðlega viðurkenningu í leiðandi fag- og lífstílsmiðlum á borð við Vogue, Vanity Fair og Tatler. Hvers vegna að velja million dollar MEDI + vörurnar? Klínísk virkni: Línan inniheldur 22 sérhæfðar djúpvirkar húðvörur (e. cosmeceuticals) og innihalda mjög mikið magn virkra innihaldsefna. Sérhæfð nálgun: Vörurnar henta öllum aldurshópum og húðgerðum, með markvissar lausnir gegn öldrun, ójöfnum húðtón og umhverfisáhrifum eins og til dæmis UVA og UVB geislum sólar. Fyrirbyggjandi og endurnýjandi: Örvar náttúrulega endurnýjun húðarinnar og viðheldur árangri.
-  Updated: 2026-12-10T20:08:46Z
+  Updated: 2026-12-25T12:01:46Z
   Total Products: 8
 - [Saint Tropez](https://daria.is/collections/saint-tropez)
-  Updated: 2026-12-19T12:02:00Z
+  Updated: 2026-12-23T12:02:02Z
   Total Products: 6
 - [Ivy Copenhagen](https://daria.is/collections/ivy-copenhagen)
   Updated: 2026-12-10T20:08:46Z
@@ -3183,7 +3193,7 @@ Daria.is - Íslensk netverslun með breiðu úrvali af förðunarvörum, snyrtis
   Updated: 2026-12-13T12:02:21Z
   Total Products: 2
 - [Montana leðurtöskur](https://daria.is/collections/montana-ledurtoskur): MONTANA EST. 1957 Montana hefur frá árinu 1957 sameinað tímalausa hönnun og notagildi. Danskt fjölskyldumerki með rætur í skandinavískri hönnunarhefð og áherslu á vandaðar leðurtöskur og fylgihluti.
-  Updated: 2026-12-19T12:02:00Z
+  Updated: 2026-12-24T12:03:57Z
   Total Products: 7
 
 ## Store Pages
