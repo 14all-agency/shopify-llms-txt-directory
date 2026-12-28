@@ -6,12 +6,12 @@
 - Timezone: Asia/Karachi
 - Created At: 2023-07-31T11:42:42Z
 - Contact Email: folkmarketgems@gmail.com
-- Updated At: 2026-12-20T01:16:16.246Z
+- Updated At: 2026-12-28T01:08:37.682Z
 
 ## Products
 
 - [3mm Natural Calibrated Round Ruby](https://www.gemstonesfinder.com/products/natural-calibrated-round-ruby): Natural Calibrated Round Ruby Total weight: 10 carats Shape: Round Size: 3mm Origin: Mozambique Excellent clarity and luster Free shipping worldwide
-  Updated: 2026-12-16T23:30:02Z
+  Updated: 2026-12-27T19:37:14Z
   Vendor: Gemstones Finder
   Product Type: Loose Gemstones
   Availability: Available
@@ -23,19 +23,19 @@
   Availability: Available
   Price: $1,200.00 USD
 - [3mm Natural Calibrated Round Zambian Emeralds](https://www.gemstonesfinder.com/products/natural-calibrated-round-emeralds): Natural Calibrated Round Emeralds Total weight: 10 carats Shape: Round Size: 3mm Origin: Zambia Excellent clarity and luster Free shipping worldwide
-  Updated: 2026-12-16T23:30:02Z
+  Updated: 2026-12-27T19:37:16Z
   Vendor: Gemstones Finder
   Product Type: Loose Gemstones
   Availability: Available
   Price: $750.00 USD
 - [4mm 100% Natural Flawless Round Calibrated Tsavorite Garnet Lot](https://www.gemstonesfinder.com/products/100-natural-flawless-round-calibrated-tsavorite-lot): 100% Natural Flawless Round Calibrated Tsavorite Lot Weight: 10 carats Shape: Round Size: 4mm Origin: Kenya : None Clarity: Eyes clean to Loupe clean
-  Updated: 2026-12-16T23:30:02Z
+  Updated: 2026-12-27T19:57:09Z
   Vendor: Gemstones Finder
   Product Type: Loose Gemstones
   Availability: Available
   Price: $750.00 USD
 - [4.18 Carats Beautiful Natural Columbian Emerald](https://www.gemstonesfinder.com/products/4-18-carats-beautiful-natural-columbian-emerald): 4.18 Carats Beautiful Natural Columbian EmeraldTotal weight: 4.18 CaratDimension: 9.93 x 8.91 x 7.75 mmExcellent LusterOrigin: Columbia
-  Updated: 2026-12-16T23:30:04Z
+  Updated: 2026-12-27T19:57:12Z
   Vendor: Gemstones Finder
   Product Type: Emerald Gemstone
   Availability: Available
@@ -118,7 +118,7 @@
   Image: https://cdn.shopify.com/s/files/1/0803/8583/5314/products/rs2.jpg?v=1703101758
   Price: $475.00 USD
 - [2.3 Carats 100% Natural Peridot Pair from Pakistan](https://www.gemstonesfinder.com/products/2-3-carats-100-natural-peridot-pair-from-pakistan): 2.3 Carats 100% Natural Peridot Pair from PakistanTotal weight: 2.3 CaratsDimension: 6.100 x 6.100 x 4.200mmClarity: VVSTreatment: NoneOrigin: Pakistan
-  Updated: 2026-12-16T23:30:12Z
+  Updated: 2026-12-27T19:57:19Z
   Vendor: Gemstones Finder
   Product Type: Peridots
   Availability: Available
@@ -131,13 +131,13 @@
   Availability: Available
   Price: $1,000.00 USD
 - [Rare 7.80 Carats Kashmir Sapphire Trapiche](https://www.gemstonesfinder.com/products/rare-7-80-carats-kashmir-sapphire-trapiche): Rare 7.80 Carats Kashmir Sapphire TrapicheTotal weight: 7.80 CaratsDimension: 11.500 x 11.040 x 4.730mmTreatment: NoneOrigin: Azad Kashmir, Pakistan
-  Updated: 2026-12-16T23:30:16Z
+  Updated: 2026-12-28T00:48:32Z
   Vendor: Gemstones Finder
   Product Type: Sapphire Gemstone
   Availability: Available
   Price: $350.00 USD
 - [500 grams 100% Natural Morganite for Faceting](https://www.gemstonesfinder.com/products/500-grams-100-natural-morganite-for-faceting): 100% Natural Morganite for FacetingTotal weight: 500 gramsSize: 5 carats plusOrigin: Afghanistan
-  Updated: 2026-12-16T23:30:16Z
+  Updated: 2026-12-27T19:57:25Z
   Vendor: Gemstones Finder
   Product Type: Morganite
   Availability: Available
@@ -189,7 +189,7 @@
   Image: https://cdn.shopify.com/s/files/1/0803/8583/5314/files/361CC649-EA20-4799-98AE-98FC4F2FFE28.jpg?v=1716067124
   Price: $350.00 USD
 - [20 carats Natural Rough Kashmir Rubies for faceting into 1mm size](https://www.gemstonesfinder.com/products/natural-rough-kashmir-rubies-for-faceting): Get the  of natural pigeon blood raw ruby stones for faceting. They are tiny raw rubies which will be cut into 1mm size. The color is excellent and they aboslutely free from any kind of  done on them. They are earthly mined from Kashmir Pakistan. Kashmir is popular for producing the world class sapphires and ruby stones. Key Features Of Mali Garnets Stone Name: ____ Rare Rough Rubies Total Weight: ____ 20 carats Average Size: Under 1 carat size Color: ____ Red pigeon blood Quality: ___ Si : ____ No Origin: ____ Kashmir Pakistan
-  Updated: 2026-12-16T23:30:21Z
+  Updated: 2026-12-24T01:35:14Z
   Vendor: Gemstones Finder
   Product Type: Ruby
   Availability: Available
@@ -231,35 +231,35 @@
   Image: https://cdn.shopify.com/s/files/1/0803/8583/5314/files/Natural_Peridot_Stones.jpg?v=1756747902
   Price: $350.00 USD
 - [19.40 Carat Natural Purplish-Pink Kashmir Sapphire – Oval & Emerald Cut Stones](https://www.gemstonesfinder.com/products/19-40-carat-natural-kashmir-sapphire-cut-stones-): This exceptional collection of natural Kashmir sapphires has a total combined weight of 19.40 carats, featuring a mix of oval and emerald-cut faceted stones. Each stone in the lot weight under Carat upto 1.80 carats, making them ideal for rings, earrings, or small custom jewelry pieces. These sapphires showcase a rare and captivating purplish-pink warmth and elegance. With slight inclusions, the stones maintain a natural appeal while still offering good clarity and brilliance. Sourced from Pakistan, these sapphires are completely untreated, preserving their genuine character and value. Known as the Birthstone for September, this parcel is perfect for collectors, designers, or gemstone enthusiasts looking for unique natural sapphires from a renowned origin. 1. How can I verify a sapphire is truly from Kashmir and not just labelled as such? Your product lists the sapphire's origin as Pakistan, which is key for clarity. While traditional Kashmir sapphires are historically linked to the Zanskar region of Indian-administered Kashmir, northern Pakistan—especially regions like Neelum Valley and Gilgit-Baltistan—is also known for producing fine sapphires that are often referred to as "Kashmir-type" due to their similar geologic formation. This product assures: Natural, untreated sapphires Origin: Pakistan (a region known for sapphire mining) 2. Why does the origin of Kashmir matter — and how much value does it add? The Kashmir name carries a legendary reputation in the gem world. Buyers associate it with rare, velvety-textured sapphires and deep royal or purplish-blue hues. This sapphires are described as having a purplish-pink. which is highly unusual and exotic for sapphires from the region—likely making them even more intriguing to collectors and jewelry designers looking for unique color varieties. This product highlights: Sapphires from a recognized Kashmir-source region Rare purplish-pink color, which adds uniqueness Naturally untreated stones—no heat or enhancements 3. How important is the quality of the cut in Kashmir sapphires? This sapphires come in oval and emerald cuts, both of which are excellent choices for showcasing the color zoning and brilliance of sapphire. Emerald cuts, in particular, emphasize clarity and depth, while ovals can enhance color saturation and spread. These cuts are especially appealing in smaller sizes, such as the under Carat Upto -1.80 carat range your parcel includes. This product ensures: Elegant oval and emerald cuts ideal for high-end settingsSmaller sizes (under carat each) perfect for earrings, rings, and matched setsGood balance of clarity and cut for natural stones with slight inclusions
-  Updated: 2026-12-16T23:30:23Z
+  Updated: 2026-12-24T01:35:17Z
   Vendor: Gemstones Finder
   Product Type: Loose Gemstones
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0803/8583/5314/files/Natural_Kashmir_Sapphire.jpg?v=1756754644
   Price: $1,200.00 USD
 - [1.35 Carat Emerald Cut Natural Vivid Green Emerald](https://www.gemstonesfinder.com/products/1-35-carat-cut-emerald-untreated-stone): This stunning 1.35-carat natural emerald features a classic emerald cut that enhances the stone’s vivid green color and internal glow. Its rich, vibrant green hue is beautifully saturated, making it an ideal centerpiece for fine jewelry. The stone has slight natural inclusions, typical of genuine emeralds, and adds to its authenticity and unique character. Sourced from Pakistan, a respected origin for high-quality emeralds, this gem comes with no treatments, preserving its natural structure and color. As the birthstone for May, this single cut stone is perfect for collectors or those seeking a meaningful, one-of-a-kind gemstone for custom jewelry creation. 1. How can I be sure this emerald is natural and untreated? This emerald is clearly stated to be 100% natural and untreated, which is a major assurance for buyers seeking authenticity. Most emeralds on the market are typically treated with oils or resins to improve clarity—so offering an untreated stone sets your product apart. Additionally, its slightly included clarity is consistent with natural emeralds, which often contain internal "gardens" (jardin). These inclusions, when not overwhelming, are proof of a natural gem and distinguish it from synthetic or heavily treated emeralds. This product highlights: No treatments applied Natural inclusions verifying authenticity Single-stone piece – easier to certify if needed 2. How do the 4 Cs—Color, Clarity, Cut, Carat—affect the value of this emerald? This emerald stands out on several fronts when it comes to the 4 Cs: Color: The stone is described as Vivid Green, which is the most prized emerald color—deep, saturated, and intense. This is the top factor affecting value.Clarity: It is slightly included, which is considered excellent for emeralds. Most buyers accept minor inclusions as long as the stone is still transparent and lively.Cut: The emerald cut (rectangular step cut) is classic for emeralds and enhances color while protecting the stone’s structure. It also minimizes visibility of internal inclusions.Carat: At 1.35 carats, the size is ideal for a center stone in rings or pendants. It's a highly wearable size that balances presence and practicality. This product delivers: Excellent vivid green color Traditional emerald cut for optimal beauty Good clarity with only slight inclusions 1.35 carats — a premium yet practical size 3. Does the origin of this emerald (Pakistan) matter, and how does it affect value? Pakistan—especially regions like Swat Valley—is recognized for producing high-quality emeralds with vivid green tones and good clarity. The origin does influence pricing and perception, but Pakistani emeralds have gained growing respect in the gem market. Because your stone is untreated and vivid green, it holds considerable value regardless of origin, especially for buyers looking for natural, affordable alternatives to Colombian stones. This emerald’s origin : Natural Pakistani origin – respected source of high-grade emeralds Excellent color and no treatments, adding value beyond geography Good  for both collectors and designers
-  Updated: 2026-12-16T23:30:23Z
+  Updated: 2026-12-24T01:35:19Z
   Vendor: Gemstones Finder
   Product Type: Loose Gemstones
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0803/8583/5314/files/Natural_Emerald_1.jpg?v=1756756536
   Price: $450.00 USD
 - [0.80 Carats Emerald Cut Natural Vivid Green Emerald Stone](https://www.gemstonesfinder.com/products/0-80-carats-emerald-cut-green-emerald-stone): This exquisite 0.80 carat natural emerald showcases a timeless emerald cut, designed to enhance its elegant shape and inner glow. With a vivid green color that stands out for its richness and intensity, this gemstone carries a slightly included clarity—an authentic hallmark of natural emeralds. Sourced from the mines of Pakistan, it remains untreated, preserving its natural beauty without any enhancements. As the birthstone for May, it holds both aesthetic and symbolic significance, making it a meaningful addition to any jewelry piece. Offered as a single cut stone, this emerald is ideal for custom rings, pendants, or as a standout collector’s gem. 1. What should I look for when buying a cut emerald? When buying a cut emerald, you want to focus on factors like color, clarity, cut, origin, and whether it's treated. Your emerald meets several high standards: it has a vivid green color, which is one of the most desirable hues in the emerald market. The emerald cut is a traditional and elegant choice that enhances both the color and shape of the stone while minimizing visible inclusions. At 0.80 carats, this stone offers a perfect balance for fine jewelry without being too small or overwhelming. It also has a slightly included clarity, which is common and expected in natural emeralds, adding to its authenticity. Overall, this stone checks the essential boxes for anyone looking for a quality, naturally beautiful emerald. 2. How do I know if an emerald is treated or natural? This emerald is clearly labeled as untreated, meaning it has undergone no enhancement or filling processes—an important point for collectors and purists. Untreated emeralds are rarer and often more valuable than treated ones, especially when paired with strong color and natural beauty, like in this case. Additionally, the emerald is described as natural, which means it is not synthetic or lab-created. These are crucial details for anyone seeking authenticity and long-term value in a gemstone. 3. How important is origin when purchasing an emerald? Origin can influence the value, quality perception, and even the color tone of an emerald. This particular stone originates from Pakistan, a country known for producing fine emeralds with vibrant green hues and good clarity. While Colombian emeralds may have more brand recognition, Pakistani emeralds are respected in the gem world and can offer exceptional quality—especially when untreated and naturally vivid in color, as is the case with this piece. So, origin here supports the stone’s credibility without inflating the price due to overhyped sourcing.
-  Updated: 2026-12-16T23:30:23Z
+  Updated: 2026-12-24T01:35:23Z
   Vendor: Gemstones Finder
   Product Type: Loose Gemstones
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0803/8583/5314/files/Green_Emerald.jpg?v=1756818547
   Price: $300.00 USD
 - [0.65 Carats Emerald Cut Natural Vivid Green Emerald Stone](https://www.gemstonesfinder.com/products/0-65-carats-emerald-cut-stone): This exquisite 0.65 carat gemstone is a natural emerald, expertly shaped in a classic emerald cut that enhances its elegance and depth. It showcases a vivid green color, known for its rich and vibrant hue that adds timeless beauty to any jewelry piece. With slightly included clarity, the stone reflects the natural formation of emeralds, offering unique character and authenticity. Mined from the renowned gemstone sources of Pakistan, this emerald remains untreated, preserving its natural allure without any artificial enhancements. As the birthstone for May, it carries symbolic meaning and personal significance, making it a thoughtful gift or a meaningful addition to your collection. Offered as a single cut stone, it is ideal for creating custom rings, pendants, or cherished heirlooms. 1. What should I look for when buying a cut emerald? When purchasing a cut emerald, the most important factors are color, cut, clarity, carat weight, and authenticity. This particular emerald weighs 0.65 carats, a versatile size that works beautifully in custom rings, earrings, or pendants. It is expertly shaped in a classic emerald cut, a style known for enhancing both the color and clarity of the stone while offering a timeless, elegant look. The stone boasts a vivid green color—one of the most desirable qualities in an emerald, indicating rich saturation and high value. It has a slightly included clarity, which is typical and expected in natural emeralds, adding character without significantly affecting its beauty. Since the emerald is natural and untreated, it retains its full originality, making it a great choice for those who prioritize genuine, unenhanced gemstones. Overall, this emerald meets all the essential criteria for a high-quality, -worthy cut emerald. 2. How can I tell if an emerald is treated or natural? Many emeralds on the market are treated—commonly with oils or resins—to enhance clarity. However, your emerald is clearly listed as having undergone no treatments, which means it is 100% natural and free from any artificial enhancements. This is a significant advantage, as untreated emeralds are far rarer and more valuable, particularly when they display such a vivid green color. The absence of treatments also gives this emerald greater long-term value and appeal for collectors and buyers who prefer natural beauty over artificially enhanced stones. Always buying from sellers who disclose  information—like in this case—is a best practice when shopping for emeralds. 3. Does origin matter when buying a cut emerald? Yes, origin can influence the desirability and value of an emerald. This stone originates from Pakistan, a reputable source known for producing emeralds with strong color saturation and good clarity. While Colombian emeralds are the most famous, Pakistani emeralds have gained recognition for offering excellent quality—often with less markup in price. The combination of vivid color, untreated condition, and known origin from Pakistan gives this emerald strong credibility and makes it a valuable option for anyone looking for a natural, ethically sourced gemstone.
-  Updated: 2026-12-16T23:30:24Z
+  Updated: 2026-12-24T01:35:24Z
   Vendor: GemstonesFinder
   Product Type: Loose Gemstones
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0803/8583/5314/files/Natura_Emerald.jpg?v=1756827930
   Price: $300.00 USD
 - [0.50 Carats Emerald Cut Natural Vivid Green Emerald Stone](https://www.gemstonesfinder.com/products/0-50-carats-emerald-cut-stone-): This 0.50 carat natural emerald is a stunning gemstone, cut in the timeless emerald shape to highlight its deep color and classic appeal. Featuring a vivid green hue, it offers rich saturation and brightness that stands out beautifully in any setting. The stone has a slightly included clarity, which is characteristic of genuine emeralds and adds to its unique charm and authenticity. Mined from Pakistan, a reputable source of fine emeralds, this gem has undergone no treatments, ensuring it remains in its pure, natural state. As the birthstone for May, it carries personal and symbolic meaning, making it a thoughtful choice for gifting or custom jewelry. Offered as a single cut stone, it is ideal for use in rings, pendants, or bespoke designs. 1. What should I look for when buying a cut emerald stone? When buying a cut emerald, the most critical factors are color, clarity, cut, carat weight, and whether the stone is natural and untreated. This emerald meets those key criteria exceptionally well. It weight 0.50 carats, making it a versatile size suitable for both fine and minimalist jewelry. The emerald cut enhances the stone’s brilliance while providing a sleek, timeless look. It features a vivid green color, which is the most highly sought-after hue in emeralds, known for its rich saturation and intensity. The clarity is described as slightly included, which is typical and completely acceptable for natural emeralds, as these inclusions are part of the stone’s natural character. Overall, this emerald offers a beautiful balance of quality, elegance, and authenticity—ideal for buyers looking for a genuine and valuable gemstone. 2. How can I tell if an emerald is treated or natural? This emerald is explicitly stated to be natural and untreated, which means it has undergone no oiling or enhancement procedures—a rare and valuable feature in the emerald market. Most commercial emeralds are treated with oils or resins to improve clarity, but this stone retains its natural appearance and structure. The untreated status significantly enhances its value, especially when paired with its vivid color and respectable clarity. Since the  status is clearly disclosed, you can buy with confidence, knowing you're getting a gem in its purest form. 3. Does origin and certification matter when buying a cut emerald stone? Yes, origin and transparency matter, especially when it comes to assessing a gemstone’s quality and long-term value. This emerald originates from Pakistan, a respected source for emeralds known for producing stones with vibrant color and natural clarity. While Colombian emeralds often dominate headlines, Pakistani emeralds are gaining strong recognition for offering comparable quality with excellent value. While certification isn’t mentioned in your product data, the fact that the origin,  status, and clarity are openly disclosed adds credibility. If you're offering or planning to provide a certificate, that would only strengthen buyer confidence further. Final Summary (This Specific Product) 0.50 Carats Emerald Cut Natural Vivid Green Emerald Stone: Features a desirable emerald cut and vivid green color Offers slightly included clarity, natural and authentic Is completely untreated, which adds rarity and value Is sourced from Pakistan, a reputable emerald-producing region Makes an ideal choice for May birthstone jewelry or custom fine pieces
-  Updated: 2026-12-16T23:30:24Z
+  Updated: 2026-12-24T01:35:25Z
   Vendor: Gemstones Finder
   Product Type: Loose Gemstones
   Availability: Available
@@ -280,7 +280,7 @@
   Image: https://cdn.shopify.com/s/files/1/0803/8583/5314/files/Green_Tourmaline6.jpg?v=1756852647
   Price: $900.00 USD
 - [2 Carats Cushion Cut Blue Sapphire – Natural from Sri Lanka](https://www.gemstonesfinder.com/products/2-carats-sapphire-single-stone-): This exquisite single Blue Sapphire weighs 2 carats and is beautifully crafted in a cushion cut that enhances its brilliance and depth. Displaying a vivid greenish-blue hue with clarity ranging from eye clean to very slightly included, the stone reflects both elegance and rarity. Originating from Sri Lanka, one of the world’s most renowned sources of fine sapphires, this gem is 100% natural with no indications of heating, making it highly valuable and desirable. As the traditional birthstone for September, this sapphire is a perfect choice for fine jewelry, collectors, and anyone seeking a unique and untreated natural gemstone. 1. Is the sapphire natural and untreated—or is there evidence of heating or other treatments? This Blue Sapphire is 100% natural with no indications of heating or treatments. Untreated sapphires are significantly rarer and more valuable compared to heated ones. This makes your stone highly desirable for collectors, jewelers, and gemstone enthusiasts seeking authenticity.
-  Updated: 2026-12-16T23:30:25Z
+  Updated: 2026-12-25T01:03:39Z
   Vendor: GemstonesFinder
   Product Type: Loose Gemstones
   Availability: Available
@@ -301,14 +301,14 @@
   Image: https://cdn.shopify.com/s/files/1/0803/8583/5314/files/Sea_Foam_Tourmaline2.jpg?v=1756926334
   Price: $1,800.00 USD
 - [19 Carats Cushion Cut Blue Aquamarine Single Stone ](https://www.gemstonesfinder.com/products/19-carats-cushion-aquamarine-single-stone-): 19-carat cushion cut aquamarine features a captivating blue hue and exceptional eye-clean clarity. Expertly shaped into a cushion cut, the stone measures approximately 16.35 x 13.36 x 12.40 mm, offering impressive size and brilliance. Sourced from Madagascar, this 100% natural and untreated gem is a true rarity. As the birthstone for March, it makes a meaningful and elegant choice for fine jewelry settings, whether in a statement ring, pendant, or as part of a collector's gem collection.
-  Updated: 2026-12-16T23:30:25Z
+  Updated: 2026-12-24T01:35:26Z
   Vendor: GemstonesFinder
   Product Type: Loose Gemstones
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0803/8583/5314/files/Aquamarine_Stone.jpg?v=1756927581
   Price: $600.00 USD
 - [70 Carats Ruby Light Tourmaline Stones – Mixed Cuts Jewelry Size](https://www.gemstonesfinder.com/products/70-carats-ruby-light-tourmaline-stones): This stunning 70-carat collection of ruby light tourmaline stones features a vibrant mix of pink and red hues, offering a beautiful range of tones ideal for fine jewelry. The lot includes 93 individual stones in a variety of elegant cuts, including cushion cut, pear shape, and emerald cut, each sized between 3 to 5 mm. These stones are slightly included, adding natural character to their brilliance, and are 100% natural and untreated, sourced directly from Afghanistan. Perfect for custom rings, earrings, or multi-stone designs, these tourmalines are also associated with the birth month of March, making them a meaningful and versatile choice for jewelers and collectors alike. What is the best cut for ruby light tourmaline to maximize its color and brilliance? The best cut for ruby light tourmaline to maximize its color and brilliance depends on the stone’s natural shape and clarity, and in this 70-carat lot, a variety of expertly crafted cuts are used — including cushion cut, pear shape, Oval Shape and emerald cut. Each of these cuts enhances the pink to red tones uniquely: cushion cuts bring out depth and softness in color, pear shapes add elegance and sparkle, while emerald cuts emphasize clarity and structure. Since the stones are slightly included and sized between 3 to 5 mm, these specific cuts help balance brilliance and color display, making them ideal for refined jewelry settings.
-  Updated: 2026-12-16T23:30:26Z
+  Updated: 2026-12-25T01:03:41Z
   Vendor: GemstonesFinder
   Product Type: Loose Gemstones
   Availability: Available
@@ -378,7 +378,7 @@
   Image: https://cdn.shopify.com/s/files/1/0803/8583/5314/files/Swiss_Blue_Topaz.jpg?v=1757532544
   Price: $400.00 USD
 - [23 Carats Emerald Cut Rhodolite Garnet Stones ](https://www.gemstonesfinder.com/products/23-carats-emerald-cut-rhodolite-garnet-stones-): This exquisite 23 carats  features stunning emerald cut Rhodolite Garnet stones, each approximately 7x5x3.3 mm in size. Radiating a deep red hue, these gems boast exceptional clarity ranging from eye-clean to loupe-clean, showcasing their superior quality. Sourced from the gem-rich lands of Madagascar, Rhodolite Garnet is also recognized as the birthstone for January, making this collection a meaningful and vibrant addition for collectors and jewelry designers alike.
-  Updated: 2026-12-16T23:30:29Z
+  Updated: 2026-12-24T01:35:28Z
   Vendor: Gemstones Finder
   Product Type: Loose Gemstones
   Availability: Available
@@ -406,7 +406,7 @@
   Image: https://cdn.shopify.com/s/files/1/0803/8583/5314/files/Natural_Peridot_Stone.jpg?v=1757696498
   Price: $500.00 USD
 - [18 Carat Radiant Cut Amethyst Stone Pair – Natural Purple Gem  from Brazil](https://www.gemstonesfinder.com/products/18-carat-radiant-cut-amethyst-loose-stones): This 18 carat pair of radiant cut Amethyst stones showcases a rich purple hue, with one gem measuring 12 x 12 x 10 mm and the other 12 x 12 x 9.5 mm. Mined from Brazil and left untreated to preserve their natural beauty, these stones feature slight inclusions that enhance their authenticity and charm. Known as the birthstone for February, this Amethyst pair offers a striking and meaningful choice for elegant custom jewelry or thoughtful gifting.
-  Updated: 2026-12-16T23:30:30Z
+  Updated: 2026-12-25T01:03:41Z
   Vendor: Gemstones Finder
   Product Type: Loose Gemstones
   Availability: Available
@@ -490,7 +490,7 @@
   Image: https://cdn.shopify.com/s/files/1/0803/8583/5314/files/Rubellite_Tourmaline.jpg?v=1758650475
   Price: $2,800.00 USD
 - [5 Carat Oval Cut Blue Sapphire – Loose Stone ](https://www.gemstonesfinder.com/products/5-carat-blue-sapphire-loose-stone-): This exquisite 5 carat Oval Cut Blue Sapphire is a true treasure, showcasing a deep, captivating blue color that reflects the timeless elegance of this beloved gemstone. Mined from the renowned gem-rich lands of Sri Lanka, this sapphire is a natural beauty with slight inclusions that speak to its authenticity and organic formation. As the birthstone for September, it carries special meaning for those born in that month, symbolizing wisdom, loyalty, and protection. Untreated and in its purest form, this stone measures 12.60 x 8.50 x 4 mm, making it a perfect centerpiece for a luxurious custom jewelry creation or a standout collector’s item.
-  Updated: 2026-12-16T23:30:34Z
+  Updated: 2026-12-24T01:35:28Z
   Vendor: Gemstones Finder
   Product Type: Loose Gemstones
   Availability: Available
@@ -504,7 +504,7 @@
   Image: https://cdn.shopify.com/s/files/1/0803/8583/5314/files/Green_Cut_Tourmaline.jpg?v=1758736487
   Price: $1,550.00 USD
 - [11 Carat Octagon Cut Bi-Colour Tourmaline – Single Stone ](https://www.gemstonesfinder.com/products/11-carat-tourmaline-single-stone-): Check Out the rare beauty of this 11 carat Octagon cut bi-colour Tourmaline, a striking single stone sourced from the mines of Afghanistan. This captivating gem features a unique blend of green and black tones, creating a dramatic contrast that highlights its natural character. Measuring 22.8 x 8.4 x 6 mm, the stone showcases a fascinating clarity that is half opaque and half cat’s eye, offering a mesmerizing play of light and texture. As the birthstone for October, this one-of-a-kind Tourmaline makes a meaningful and visually stunning addition to any custom jewelry piece or gemstone collection.
-  Updated: 2026-12-16T23:30:39Z
+  Updated: 2026-12-25T01:03:43Z
   Vendor: Gemstones Finder
   Product Type: Loose Gemstones
   Availability: Available
@@ -553,14 +553,14 @@
   Image: https://cdn.shopify.com/s/files/1/0803/8583/5314/files/Cut_Spessartite_Garnet.jpg?v=1759253034
   Price: $400.00 USD
 - [3.98 Carat Octagonal Cut Zambian Emerald – Single Stone ](https://www.gemstonesfinder.com/products/3-98-carat-zambian-emerald-single-stone-): Key Features Of Cut Emerald Stones. Stone Name : Emerald Total Weight : 3.98 Carat Treatmen : No Colour : green Clarity : eye clean Dimension : 9.34 x 9.24 x 6.32 mm Total Peaces : 1 Origin : Zambia This exquisite 3.98 carat emerald features a striking octagonal cut that showcases its vibrant green hue, characteristic of good-quality Zambian origin. With dimensions measuring 9.34 x 9.24 x 6.32 mm, the stone presents a bold and elegant appearance. Known as the birthstone of May, this emerald holds symbolic value and natural beauty. The clarity is near to eye clean, offering a clear and captivating look with no visible inclusions to the unaided eye. Untreated and 100% natural, this single piece gemstone is an exceptional choice for collectors or anyone seeking a unique center stone for a bespoke jewelry creation.
-  Updated: 2026-12-16T23:30:41Z
+  Updated: 2026-12-27T19:57:31Z
   Vendor: Gemstones Finder
   Product Type: Loose Gemstones
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0803/8583/5314/files/Zambian_Cut_Emerald.jpg?v=1759332529
   Price: $5,000.00 USD
 - [4.20 Carat Oval Cut Green Tourmaline – 3 Stones ](https://www.gemstonesfinder.com/products/4-20-carat-green-tourmaline-3-stones-): Key Features Of Cut Tourmaline Stones. Stone Name : tourmaline Total Weight : 4.20 Carat  : No Colour : green Sizes : 1.15 carat , 1.20 carat , 1.85 carat Dimension :9 to 7.40 mm. Total Peaces : 3 Origin : Afghanistan This 4.20 carat set of green tourmalines showcases three beautifully matched oval cut stones, each ranging in size from 9 to 7.40 mm. Sourced from the rich gem deposits of Afghanistan, these October birthstones radiate a lively green hue and exhibit near to eye clean clarity, offering excellent brilliance with minimal visible inclusions. Completely natural and untreated, this trio of tourmalines is ideal for elegant custom jewelry designs, whether for a matching set or a standout centerpiece.
-  Updated: 2026-12-16T23:30:41Z
+  Updated: 2026-12-27T19:57:31Z
   Vendor: Gemstones Finder
   Product Type: Loose Gemstones
   Availability: Available
@@ -602,7 +602,7 @@
   Image: https://cdn.shopify.com/s/files/1/0803/8583/5314/files/Cut_Tasovrite_Garnet.jpg?v=1760027966
   Price: $3,400.00 USD
 - [18 Carat Multiple Cut Natural Sphene – Small Wholesale ](https://www.gemstonesfinder.com/products/18-carat-cut-sphene-small-wholesale-): Key Features Of Cut Sphene Stones Stone Name: Sphene Weight: 18 Carat Clarity : Slightly Inclusion Dimension: 8.8×8.8×4.2mm and 6×6×3.7mm, Birth month: August : no, Colour: Golden Green Origin: Pakistan This 18 carat small wholesale  features natural Sphene gemstones in a vibrant golden green hue, known for their exceptional fire and brilliance. Originating from Pakistan, these stones are untreated and retain their natural charm, with slight inclusions that are typical of genuine Sphene. As the birthstone for August, they make a meaningful choice for custom jewellery or personal collections. The gemstones come in multiple cuts with dimensions of 8.8×8.8×4.2mm and 6×6×3.7mm, offering versatility for a range of design applications.
-  Updated: 2026-12-16T23:30:43Z
+  Updated: 2026-12-25T01:03:44Z
   Vendor: Gemstones Finder
   Product Type: Loose Gemstones
   Availability: Available
@@ -616,42 +616,42 @@
   Image: https://cdn.shopify.com/s/files/1/0803/8583/5314/files/Rutile_Cut_Peridot.jpg?v=1760125432
   Price: $790.00 USD
 - [2.30 Carat Oval Shape Blue Ceylon Sapphire – Single Stone ](https://www.gemstonesfinder.com/products/2-30-carat-ceylon-sapphire-single-stone-): Key Features of Ceylon Sapphire . Stone Name : Sapphire Total Weight : 2.30 Carat Colour : Blue  : No Origin : Sri Lanka Birth month : September Dimension : 9*7*3.8mm Check out the timeless elegance with this 2 carat oval shape Blue Ceylon Sapphire, a gemstone cherished for its royal blue hue and natural brilliance. Mined from the rich deposits of Sri Lanka (Ceylon), this sapphire showcases a captivating light blue color that reflects both beauty and sophistication. As the birthstone for September, it symbolizes wisdom, truth, and serenity, making it a meaningful choice for jewelry lovers. With slightly included clarity, the stone maintains its natural charm and brilliance, perfect for custom jewelry or gemstone collection. This authentic, natural blue sapphire is an ideal centerpiece for a luxury ring, pendant, or heirloom design.
-  Updated: 2026-12-16T23:30:43Z
+  Updated: 2026-12-25T01:03:45Z
   Vendor: Gemstones Finder
   Product Type: Loose Gemstones
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0803/8583/5314/files/Ceylon_Sapphire.jpg?v=1760290009
   Price: $550.00 USD
 - [225 Carat Multiple Cut Kunzite Stone Bulk Wholesale ](https://www.gemstonesfinder.com/products/225-carat-multiple-cut-kunzite-stone-bulk-wholesale-): Key Features Of Cut Kunzite Stones Stone Name : Kunzite Total Weight : 225 Carat Sizes : Average 2 Carat Dimension : 12×5.9×5 mm to 6×4.3×4.1 mm Colour : Green , Golden , Pink Shape and Cut : Triangle cut , pair shape , round shape, oval shape and cushion cut Origin : Pakistan Check out the radiant beauty of 225 carats of multiple cut Kunzite stones, a premium wholesale  perfect for jewelers, collectors, and gemstone enthusiasts. Each piece displays a mesmerizing blend of green, pink, and golden hues, showcasing Kunzite’s natural brilliance and delicate charm. Mined from the rich gemstone regions of Pakistan, these stones are 100% natural and untreated, ensuring their authenticity and purity. Known as the birthstone for February, Kunzite represents love, peace, and emotional balance, making it a meaningful and elegant choice for fine jewelry. With a clarity of 98% eye clean and dimensions ranging from 12×5.9×5 mm to 6×4.3×4.1 mm, these well-cut stones exhibit exceptional transparency and sparkle, ideal for good-quality jewelry designs or gemstone collections.
-  Updated: 2026-12-16T23:30:43Z
+  Updated: 2026-12-26T16:13:24Z
   Vendor: Gemstones Finder
   Product Type: Loose Gemstones
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0803/8583/5314/files/Cut_Kunzite_Stones.jpg?v=1760290645
   Price: $1,500.00 USD
 - [27 Carat Cushion Cut Apatite Stone Small Wholesale ](https://www.gemstonesfinder.com/products/27-carat-cushion-cut-apatite-stone-small-wholesale-): Key Features Of Cut Apatite Stones Stone Name : Apatite Total Weight : 27 Carat Dimension : 10 to 7 mm, Colour : blue  : No Shape and Cut : Cushion cut Origin : madagascar Embrace the oceanic beauty of this 27 carat cushion cut Apatite stone lot, a stunning small wholesale  ideal for jewelry makers and gemstone collectors. Featuring a vivid blue color reminiscent of tropical waters, each stone reflects natural brilliance and depth. Mined from the rich gemstone regions of Pakistan, these Apatites are 100% natural and untreated, preserving their authentic charm and energy. As the birthstone for March, Apatite is known to inspire creativity, clarity, and confidence. With slightly included clarity and dimensions ranging from 10 to 7 mm, these beautifully cut stones are perfect for crafting elegant rings, pendants, or designer jewelry collections.
-  Updated: 2026-12-16T23:30:44Z
+  Updated: 2026-12-26T16:13:24Z
   Vendor: Gemstones Finder
   Product Type: Loose Gemstones
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0803/8583/5314/files/Natural_Apatite.jpg?v=1760294040
   Price: $650.00 USD
 - [85 Carat Unique Bi-Color Natural Spodumene Kunzite | Single Stone ](https://www.gemstonesfinder.com/products/85-carat-unique-bi-color-natural-spodumene-kunzite-single-stone-): Description: Gemstone: Natural Spodumene (Kunzite)Weight: 85 CaratsDimensions: 28 × 18.5 × 17.2 mmColour: Rare Bi-Color Peach and PinkShape & Cut: Emerald CutClarity: Eye CleanTreatment: 100% Natural (No )Special Feature: Exceptional size with striking bi-color zoning and elegant step-cut brillianceIdeal For: High-end jewelry, collector’s gemstone, or custom statement piece Is this Kunzite eye-clean and suitable for jewelry? Yes, this Kunzite is eye-clean, natural, and suitable for jewelry use. It features an emerald cut, excellent clarity, and durable proportions, making it ideal for high-end jewelry or a statement piece.
-  Updated: 2026-12-16T23:30:44Z
+  Updated: 2026-12-25T01:03:46Z
   Vendor: Gemstones Finder
   Product Type: Loose Gemstones
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0803/8583/5314/files/WhatsAppImage2026-01-25at21.13.38.jpg?v=1769360479
   Price: $3,000.00 USD
 - [23 Carat Kunzite Faceted Gemstone | Single Stone ](https://www.gemstonesfinder.com/products/23-carat-kunzite-faceted-gemstone): Description: Gemstone: Natural KunziteWeight: 23 CaratsDimensions: 17 × 14 × 12 mmCut: Faceted CutClarity: Approximately 95% CleanAppearance: Bright, well-faceted with attractive brillianceUse: Suitable for fine jewelry or a custom-designed piece Origin : Afghanistan
-  Updated: 2026-12-16T23:30:44Z
+  Updated: 2026-12-24T01:35:29Z
   Vendor: Gemstones Finder
   Product Type: Loose Gemstones
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0803/8583/5314/files/Loose_Kunzite_Stone.jpg?v=1769361251
   Price: $500.00 USD
 - [6 Carat Loose Tourmaline | Single Stone ](https://www.gemstonesfinder.com/products/6-carat-faceted-natural-tourmaline): Description: Gemstone: Natural TourmalineWeight: 6 CaratsDimensions: 13 × 11 × 6.5 mmCut: Faceted CutClarity: IncludedColour : Bluish GreenTreatment: None (Untreated)Origin: AfghanistanAppearance: Attractive natural colour with lively facetingUse: Suitable for jewellery or gemstone collections
-  Updated: 2026-12-16T23:30:44Z
+  Updated: 2026-12-24T01:35:31Z
   Vendor: Gemstones Finder
   Product Type: Loose Gemstones
   Availability: Available
@@ -791,20 +791,48 @@
     Availability: Available
     Price: $2,200.00 USD
 - [Natural Ametrine 9.7 ct, Brazil | Loose Gem](https://www.gemstonesfinder.com/products/natural-ametrine-9-7-carat-emerald-cut): natural 9.7 carat ametrine from Brazil, emerald cut, 14 x 10.5 x 7.2 mm. Purple and golden bicolor quartz with free shipping.
-  Updated: 2026-12-19T18:13:46Z
+  Updated: 2026-12-26T16:08:52Z
   Vendor: Gemstones Finder
   Product Type: Loose Gemstone
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0803/8583/5314/files/IMG_7645.jpg?v=1797702531
   Price: $300.00 USD
 - [Natural Beryl Set 5.6 ct: Panjshir Emerald, Heliodor, Goshenite](https://www.gemstonesfinder.com/products/natural-beryl-variety-set-5-6-carats-panjshir-emerald-heliodor-and-two-goshenite): Four natural beryls, 5.6 carats total: Panjshir emerald, Brazilian heliodor and two goshenites. A collector's beryl variety set with free shipping.
-  Updated: 2026-12-19T18:20:06Z
+  Updated: 2026-12-26T16:08:52Z
   Vendor: Gemstones Finder
   Product Type: Loose Gemstone Set
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0803/8583/5314/files/IMG_7653.jpg?v=1797703897
   Price: $750.00 USD
-[List Continued](https://www.gemstonesfinder.com/a/llms-agent/llms.txt?shop=2be459-2.myshopify.com&type=PRODUCTS&cursor=eyJsYXN0X2lkIjoxNTYwMzkxNzEyNzk4NiwibGFzdF92YWx1ZSI6IjE1NjAzOTE3MTI3OTg2In0%3D)
+- [Untreated Natural Peridot 8.1 ct, Pakistan | Loose Gem](https://www.gemstonesfinder.com/products/natural-peridot-8-1-carat-cushion-cut-loose-gemstone-from-pakistan): Untreated natural 8.1 carat peridot from Pakistan, cushion cut, 10.5 x 12 x 8.5 mm. Vivid olive-green August birthstone with free shipping.
+  Updated: 2026-12-26T16:08:51Z
+  Vendor: Gemstones Finder
+  Product Type: Loose Gemstone
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0803/8583/5314/files/IMG_7669.jpg?v=1797795459
+  Price: $350.00 USD
+- [Green Tourmaline Pair, 4.40 ct | Untreated Emerald Cut](https://www.gemstonesfinder.com/products/8x5-mm-emerald-cut-tourmaline-stones): Explore a natural green tourmaline pair from Afghanistan: 4.40 ct, emerald cut, untreated, with near eye-clean clarity for custom jewelry designs.
+  Updated: 2026-12-24T10:51:21Z
+  Vendor: Gemstones Finder
+  Product Type: Loose Gemstones
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0803/8583/5314/files/natural-tourmaline-pair.jpg?v=1797850174
+  Price: $350.00 USD
+- [Natural Peridot Fancy Cut Pair 3.25 ct | Loose Gemstones](https://www.gemstonesfinder.com/products/natural-peridot-fancy-cut-pair-3-25-carats): Natural peridot pair, 3.25 carats total, 7.8 x 5.7 x 4.1 mm each. Eye-clean to loupe-clean fancy cuts, ready for earrings or custom jewelry.
+  Updated: 2026-12-26T16:08:51Z
+  Vendor: Gemstones Finder
+  Product Type: Loose Gemstone Pair
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0803/8583/5314/files/3.25Carats-peridot-pair.jpg?v=1797850960
+  Price: $500.00 USD
+- [Watermelon Tourmaline Slices Pairs 19 ct, Afghanistan](https://www.gemstonesfinder.com/products/natural-watermelon-tourmaline-slices-pairs-19-carats-afghanistan): Natural watermelon tourmaline slices in pairs from Afghanistan, 19 carats total. Vivid pink and green bicolor gemstones for earrings and custom jewelry.
+  Updated: 2026-12-27T19:57:32Z
+  Vendor: Gemstones Finder
+  Product Type: Loose Gemstone Pairs
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0803/8583/5314/files/tourmaline-slices-pairs-afghan_c58845d3-da8c-4c7d-a8da-b5adc659b607.jpg?v=1797851032
+  Price: $350.00 USD
+[List Continued](https://www.gemstonesfinder.com/a/llms-agent/llms.txt?shop=2be459-2.myshopify.com&type=PRODUCTS&cursor=eyJsYXN0X2lkIjoxNTYwODQwNDQ3NjIxMCwibGFzdF92YWx1ZSI6IjE1NjA4NDA0NDc2MjEwIn0%3D)
 
 ## Collections
 
@@ -818,8 +846,8 @@
   Updated: 2026-12-16T16:52:21Z
   Total Products: 2
 - [Emeralds](https://www.gemstonesfinder.com/collections/real-emerald-stones): Discover premium emerald loose gems & rough emeralds. May birthstone collection featuring Colombian, Zambian & Brazilian emeralds. Expert healing stones.
-  Updated: 2026-12-19T18:13:48Z
-  Total Products: 18
+  Updated: 2026-12-27T18:15:13Z
+  Total Products: 3
 - [Sapphires](https://www.gemstonesfinder.com/collections/raw-cut-sapphire-stones-for-): Discover premium loose sapphires & polished stones. September birthstone collection featuring natural sapphire gems. Expert-curated loose stones for jewelry making.
   Updated: 2026-12-16T16:52:21Z
   Total Products: 27
@@ -836,11 +864,11 @@
   Updated: 2026-12-16T16:52:22Z
   Total Products: 7
 - [Tourmaline](https://www.gemstonesfinder.com/collections/tourmaline-gemstones): Discover premium tourmaline gemstones in vibrant colors. Raw and loose tourmaline stones for jewelry making. October birthstone collection with authentic gems!
-  Updated: 2026-12-16T16:52:22Z
-  Total Products: 21
+  Updated: 2026-12-26T18:11:45Z
+  Total Products: 24
 - [Peridots](https://www.gemstonesfinder.com/collections/peridot-rough-loose-stones): Explore a stunning collection of Peridot stones at GemstonesFinder. Choose from a variety of options including Facet Rough, Lapidary Rough Peridots, Loose Peridots, and Peridot Crystals. Peridot Stone Deals available in bulk with competitive price.  Shop now for high-quality, handpicked Peridots to add a touch of brilliance to your designs.
-  Updated: 2026-12-16T16:52:22Z
-  Total Products: 13
+  Updated: 2026-12-26T19:37:05Z
+  Total Products: 16
 - [Garnet](https://www.gemstonesfinder.com/collections/garnet-rough-stones-loose-garnets): Browse loose garnets in green, orange, and red-purple varieties, including tsavorite, spessartite, rhodolite, and rough Mali garnet. Choose from single cut stones, pairs, larger lots, and rough material for lapidary work.
   Updated: 2026-12-16T16:52:22Z
   Total Products: 17
@@ -857,82 +885,82 @@
   Updated: 2026-12-16T16:52:22Z
   Total Products: 9
 - [Gemstone Accessories](https://www.gemstonesfinder.com/collections/gemstone-accessories): Find all types of natural gemstone accessories here at a very reasonable prices.
-  Updated: 2026-12-16T16:52:22Z
+  Updated: 2026-12-27T18:58:13Z
   Total Products: 1
 - [Faceted Cut Loose Gemstones](https://www.gemstonesfinder.com/collections/faceted-gemstones): Explore Natural loose cut gemstones, birthstones, colored stones for jewelry making. Natural emeralds, rubies, sapphires & more.  quality, competitive prices, fast shipping.
-  Updated: 2026-12-19T17:57:32Z
-  Total Products: 21
+  Updated: 2026-12-26T16:14:04Z
+  Total Products: 27
 - [New Arrival Gems](https://www.gemstonesfinder.com/collections/new-arrivals-gemstones): Shop our latest gemstone arrivals! Discover rare precious stones, healing crystals & natural gems.  authentic with free shipping over $50.
-  Updated: 2026-12-19T18:08:00Z
-  Total Products: 87
+  Updated: 2026-12-27T18:58:15Z
+  Total Products: 88
 - [Apatite](https://www.gemstonesfinder.com/collections/buy-apatite-gemstones): Shop premium Apatite gemstones at Gemstones Finder. Natural blue & green crystals, healing stones, jewelry grade specimens. Expert curation, fast shipping, satisfaction .
   Updated: 2026-12-16T16:52:23Z
   Total Products: 4
 - [Lapis Lazulli](https://www.gemstonesfinder.com/collections/buy-lapis-lazulli-wholesale): Discover authentic Lapis Lazuli stones wholesale. Premium quality crystals, healing stones & gemstones. Fast shipping, bulk pricing available.
-  Updated: 2026-12-16T16:52:23Z
+  Updated: 2026-12-27T18:58:15Z
   Total Products: 3
 - [Loose Precious Stones](https://www.gemstonesfinder.com/collections/loose-precious-stones): Shop loose gemstones in a variety of colors, shapes, and sizes, from individual sapphires and emeralds to mixed stone lots. Browse each listing for its cut, carat weight, and stated origin where provided.
-  Updated: 2026-12-19T18:13:48Z
-  Total Products: 74
+  Updated: 2026-12-27T18:58:17Z
+  Total Products: 79
 - [Loose Emeralds](https://www.gemstonesfinder.com/collections/loose-emeralds): Explore loose emeralds for jewelry projects. Review individual emerald gemstone listings for measurements, carat weight,  details, and availability.
-  Updated: 2026-12-16T16:52:23Z
+  Updated: 2026-12-27T18:58:20Z
   Total Products: 0
 - [Loose Peridots](https://www.gemstonesfinder.com/collections/loose-peridots): Shop loose peridots, including green Pakistani stones, gemstone pairs, and a cushion-cut peridot. Compare sizes, carat weights, and individual listing details.
-  Updated: 2026-12-16T16:52:23Z
+  Updated: 2026-12-27T18:58:14Z
   Total Products: 4
 - [Loose Sapphires](https://www.gemstonesfinder.com/collections/loose-sapphires): Explore loose sapphires for custom jewelry. Check sapphire gemstone listings for color, measurements, carat weight, disclosed treatments, and availability.
-  Updated: 2026-12-16T16:52:23Z
+  Updated: 2026-12-27T18:58:23Z
   Total Products: 0
 - [Loose Aquamarine](https://www.gemstonesfinder.com/collections/loose-aquamarine): Explore loose aquamarine for gemstone jewelry projects. Compare individual stone measurements, carat weights, photographs, and  disclosures when listed.
-  Updated: 2026-12-16T16:52:23Z
+  Updated: 2026-12-27T18:58:25Z
   Total Products: 0
 - [Loose Rubies](https://www.gemstonesfinder.com/collections/loose-rubies): Explore loose rubies for custom jewelry designs. Review ruby gemstone photographs, dimensions, carat weights,  disclosures, and current availability.
-  Updated: 2026-12-16T16:52:23Z
+  Updated: 2026-12-27T18:58:24Z
   Total Products: 0
 - [Loose Garnets](https://www.gemstonesfinder.com/collections/loose-garnets): Explore loose garnets for jewelry making. Compare garnet variety, photographs, dimensions, carat weight, and disclosed treatments in available stone listings.
-  Updated: 2026-12-16T16:52:23Z
+  Updated: 2026-12-27T18:58:26Z
   Total Products: 0
 - [Loose Amethyst](https://www.gemstonesfinder.com/collections/loose-amethyst): Explore loose amethyst for custom gemstone jewelry. Review photographs, stone dimensions, carat weights,  information, and available amethyst listings.
-  Updated: 2026-12-16T16:52:23Z
+  Updated: 2026-12-27T18:58:21Z
   Total Products: 0
 - [Loose Morganite](https://www.gemstonesfinder.com/collections/loose-morganite): Explore loose morganite for jewelry design. Check individual morganite listings for photographs, dimensions, carat weight,  details, and availability.
-  Updated: 2026-12-16T16:52:23Z
+  Updated: 2026-12-27T18:58:22Z
   Total Products: 0
 - [Loose Spinels](https://www.gemstonesfinder.com/collections/loose-spinels): Shop loose spinels, including Burmese red spinel and small-stone parcels. Compare 2–4 mm options, bulk deals, and individual gemstone listing details.
-  Updated: 2026-12-16T16:52:24Z
+  Updated: 2026-12-27T18:58:17Z
   Total Products: 3
 - [Loose Tourmaline](https://www.gemstonesfinder.com/collections/loose-tourmaline): Explore loose tourmaline for gemstone jewelry. Review available tourmaline listings for photographs, dimensions, carat weight, and disclosed  details.
-  Updated: 2026-12-16T16:52:24Z
-  Total Products: 0
+  Updated: 2026-12-27T18:58:16Z
+  Total Products: 1
 - [Loose Tanzanite](https://www.gemstonesfinder.com/collections/loose-tanzanite): Explore loose tanzanite for a custom jewelry project. Compare gemstone photographs, measurements, carat weight,  disclosures, and available listings.
-  Updated: 2026-12-16T16:52:24Z
+  Updated: 2026-12-27T18:58:24Z
   Total Products: 0
 - [Loose Topaz](https://www.gemstonesfinder.com/collections/loose-topaz): Explore loose topaz for gemstone jewelry designs. Review available topaz listings for photographs, dimensions, carat weights, and disclosed treatments.
-  Updated: 2026-12-16T16:52:24Z
+  Updated: 2026-12-27T18:58:29Z
   Total Products: 0
 - [Loose Citrine](https://www.gemstonesfinder.com/collections/loose-citrine): Explore loose citrine for jewelry making and custom settings. Check gemstone photographs, dimensions, carat weights,  details, and available listings.
-  Updated: 2026-12-16T16:52:24Z
+  Updated: 2026-12-27T18:58:22Z
   Total Products: 0
 - [Loose Opals](https://www.gemstonesfinder.com/collections/loose-opals): Explore loose opals for a custom gemstone setting. Review available opal listings for photographs, dimensions, carat weight, and  or construction details.
-  Updated: 2026-12-16T16:52:24Z
+  Updated: 2026-12-27T18:58:20Z
   Total Products: 0
 - [Loose Sphene](https://www.gemstonesfinder.com/collections/loose-sphene): Explore loose sphene, also called titanite, including a 3.29-carat oval stone from Madagascar. Review gemstone photographs, measurements, and listing details.
-  Updated: 2026-12-16T16:52:24Z
+  Updated: 2026-12-27T18:58:18Z
   Total Products: 1
 - [Loose Zircons](https://www.gemstonesfinder.com/collections/loose-zircons): Explore loose zircon gemstones for jewelry projects. Review available listings for stone photographs, dimensions, carat weight, and disclosed treatments.
-  Updated: 2026-12-16T16:52:24Z
+  Updated: 2026-12-27T18:58:28Z
   Total Products: 0
 - [Cabochons](https://www.gemstonesfinder.com/collections/cabochons): Explore gemstone cabochons for jewelry making and collecting. Compare stone shapes, dimensions, and listing details when planning your next custom setting.
-  Updated: 2026-12-16T16:52:24Z
-  Total Products: 0
+  Updated: 2026-12-27T18:58:19Z
+  Total Products: 1
 - [Tumbled Gemstones](https://www.gemstonesfinder.com/collections/tumbled-gemstones-1): Explore tumbled gemstones for collecting, display, and creative projects. Review stone types, sizes, quantities, and finish details in each available listing.
-  Updated: 2026-12-16T16:52:24Z
+  Updated: 2026-12-27T18:58:29Z
   Total Products: 0
 - [Gemstone Beads](https://www.gemstonesfinder.com/collections/gemstone-beads-1): Explore gemstone beads for necklaces, bracelets, and beading projects. Compare bead sizes, hole dimensions, shapes, and strand or pack quantities when listed.
-  Updated: 2026-12-16T16:52:25Z
+  Updated: 2026-12-27T18:58:27Z
   Total Products: 0
 - [Cabbing Rough](https://www.gemstonesfinder.com/collections/cabbing-rough)
-  Updated: 2026-12-16T16:52:25Z
+  Updated: 2026-12-27T18:58:27Z
   Total Products: 0
 
 ## Blogs
@@ -1149,11 +1177,11 @@
 ## Policies
 
 - [Privacy Policy](https://www.gemstonesfinder.com/policies/privacy-policy)
-  Updated: 2026-12-15T09:53:12Z
+  Updated: 2026-12-23T12:24:41Z
 - [Shipping Policy](https://www.gemstonesfinder.com/policies/shipping-policy)
-  Updated: 2023-08-03T22:19:25Z
+  Updated: 2026-12-26T18:34:34Z
 - [Refund Policy](https://www.gemstonesfinder.com/policies/refund-policy)
-  Updated: 2025-12-08T12:08:04Z
+  Updated: 2026-12-26T18:33:43Z
 - [Terms of Service](https://www.gemstonesfinder.com/policies/terms-of-service)
   Updated: 2023-08-03T22:19:25Z
 - [Contact Information](https://www.gemstonesfinder.com/policies/contact-information)
