@@ -6,10 +6,16 @@
 - Timezone: Europe/Berlin
 - Created At: 2026-05-02T20:36:05Z
 - Contact Email: deniz@sammelsucht-shop.de
-- Updated At: 2026-12-20T00:41:48.366Z
+- Updated At: 2026-12-28T00:33:05.773Z
 
 ## Products
 
+- [Alola-Digdri SSP 208 Stürmische Funken kaufen | Sammelsucht](https://sammelsucht-shop.de/products/alola-digdri-ssp-208-sturmische-funken): Alola-Digdri (SSP 208) Stürmische Funken – bei Sammelsucht sorgfältig geprüft und sicher verpackt, Versand aus Deutschland. 🔎 Hinweis zu den Produktbildern Bei Angeboten mit mehreren verfügbaren Exemplaren kann die gelieferte Karte geringfügig vom Produktbild abweichen. Du erhältst aber immer dieselbe Edition, Kartennummer, Sprache und den angegebenen Zustand. 📦 Versand & Kombiversand Jede Karte wird sorgfältig geprüft und sicher verpackt. Bei mehreren Artikeln versenden wir selbstverständlich im Kombiversand. ⭐ Weitere Karten entdecken Schau gerne in unserem Shop vorbei – wir listen laufend neue Pokémon-Einzelkarten, Promos und Sammlerstücke. ⚠️ Nicht für Kinder unter 3 Jahren geeignet. Erstickungsgefahr durch verschluckbare Kleinteile.
+  Updated: 2026-12-20T17:36:42Z
+  Vendor: Sammelsucht
+  Product Type: Sammelkarte
+  Availability: Available
+  Price: 8,58 € EUR
 - [Anziehungsnetz RCL 207 Clash der Rebellen kaufen | Sammelsucht](https://sammelsucht-shop.de/products/anziehungsnetz-207-192-secret-rare-clash-der-rebellen-de-nm-pokemon): Anziehungsnetz 207/192 Secret Rare Clash der Rebellen DE NM Pokémon – bei Sammelsucht sorgfältig geprüft und sicher verpackt, Versand aus Deutschland. 🔎 Hinweis zu den Produktbildern Bei Angeboten mit mehreren verfügbaren Exemplaren kann die gelieferte Karte geringfügig vom Produktbild abweichen. Du erhältst aber immer dieselbe Edition, Kartennummer, Sprache und den angegebenen Zustand. 📦 Versand & Kombiversand Jede Karte wird sorgfältig geprüft und sicher verpackt. Bei mehreren Artikeln versenden wir selbstverständlich im Kombiversand. ⭐ Weitere Karten entdecken Schau gerne in unserem Shop vorbei – wir listen laufend neue Pokémon-Einzelkarten, Promos und Sammlerstücke. ⚠️ Nicht für Kinder unter 3 Jahren geeignet. Erstickungsgefahr durch verschluckbare Kleinteile.
   Updated: 2026-12-18T22:14:30Z
   Vendor: Sammelsucht
@@ -17,6 +23,20 @@
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1045/8726/4331/files/57_fc06c67b-11ea-4b8e-9f57-e340f455df45.jpg?v=1779371679
   Price: 5,49 € EUR
+- [Ambidiffel PFL 107 Fatale Flammen kaufen | Sammelsucht](https://sammelsucht-shop.de/products/ambidiffel-pfl-107-fatale-flammen-pokemon-karte-deutsch-near-mint): Ambidiffel PFL 107 Fatale Flammen (Deutsch) jetzt bei Sammelsucht sichern! ✓ Geprüfter Zustand ✓ Schneller Versand aus Deutschland ✓ Kombiversand
+  Updated: 2026-12-20T17:36:43Z
+  Vendor: Sammelsucht
+  Product Type: Sammelkarte
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/1045/8726/4331/files/57_b9259ab9-33d0-4ce8-a513-8bc2b8e862e5.jpg?v=1779371688
+  Price: 2,91 € EUR
+- [Aquapolis Evoli Deutsch PSA9 POP kaufen | Sammelsucht](https://sammelsucht-shop.de/products/aquapolis-evoli-deutsch-psa9-pop-3): Aquapolis Evoli Deutsch PSA9 POP – zertifiziert & bewertet, jetzt bei Sammelsucht sichern! Geprüfter Versand aus Deutschland.
+  Updated: 2026-12-20T20:36:01Z
+  Vendor: Sammelsucht
+  Product Type: Sammelkarte
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/1045/8726/4331/files/57_01e91bcc-353e-448c-bdfd-a20d91602c93.png?v=1779371715
+  Price: 342,99 € EUR
 - [Anissa PAR 243 Paradoxrift kaufen | Sammelsucht](https://sammelsucht-shop.de/products/anissa-par-243-paradoxrift-pokemon-karte-deutsch-near-mint): Anissa PAR 243 Paradoxrift (Deutsch) jetzt bei Sammelsucht sichern! ✓ Geprüfter Zustand ✓ Schneller Versand aus Deutschland ✓ Kombiversand
   Updated: 2026-12-19T19:17:36Z
   Vendor: Sammelsucht
@@ -45,6 +65,13 @@
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1045/8726/4331/files/57_1110b985-19f7-4bfb-bea9-50a7f9ce24ec.jpg?v=1779371754
   Price: 1,99 € EUR
+- [Barschuft WHT 108 Weiße Flammen kaufen | Sammelsucht](https://sammelsucht-shop.de/products/barschuft-wht-108-weisse-flammen-pokemon-karte-deutsch-near-mint): Barschuft WHT 108 Weiße Flammen (Deutsch) jetzt bei Sammelsucht sichern! ✓ Geprüfter Zustand ✓ Schneller Versand aus Deutschland ✓ Kombiversand
+  Updated: 2026-12-20T17:36:44Z
+  Vendor: Sammelsucht
+  Product Type: Sammelkarte
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/1045/8726/4331/files/57_fcfd9b46-4460-4af9-a465-fd3b5ece5903.jpg?v=1779371757
+  Price: 10,64 € EUR
 - [Arbeiterin SIT 209 Silberne Sturmwinde kaufen | Sammelsucht](https://sammelsucht-shop.de/products/arbeiterin-sit-209-silberne-sturmwinde-pokemon-karte-deutsch-near-mint): Arbeiterin SIT 209 Silberne Sturmwinde (Deutsch) jetzt bei Sammelsucht sichern! ✓ Geprüfter Zustand ✓ Schneller Versand aus Deutschland ✓ Kombiversand
   Updated: 2026-12-19T18:30:06Z
   Vendor: Sammelsucht
@@ -59,6 +86,20 @@
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1045/8726/4331/files/57_086d5633-98fd-4fde-badd-b70e9fb27504.jpg?v=1779371763
   Price: 5,89 € EUR
+- [Bisasam MEG 133 Mega-Entwicklung kaufen | Sammelsucht](https://sammelsucht-shop.de/products/bisasam-meg-133-mega-entwicklung-pokemon-karte-deutsch-near-mint): Bisasam MEG 133 Mega-Entwicklung (Deutsch) jetzt bei Sammelsucht sichern! ✓ Geprüfter Zustand ✓ Schneller Versand aus Deutschland ✓ Kombiversand
+  Updated: 2026-12-20T17:38:40Z
+  Vendor: Sammelsucht
+  Product Type: Sammelkarte
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/1045/8726/4331/files/57_815c8192-865a-415e-af70-9013494c9dd1.jpg?v=1779371769
+  Price: 31,24 € EUR
+- [Arktos JTG 161 Reisegefährten kaufen | Sammelsucht](https://sammelsucht-shop.de/products/arktos-jtg-161-reisegefahrten-pokemon-karte-deutsch-near-mint): Arktos JTG 161 Reisegefährten (Deutsch) jetzt bei Sammelsucht sichern! ✓ Geprüfter Zustand ✓ Schneller Versand aus Deutschland ✓ Kombiversand
+  Updated: 2026-12-20T17:38:39Z
+  Vendor: Sammelsucht
+  Product Type: Sammelkarte
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/1045/8726/4331/files/57_24d7f7cb-19d3-4412-a8c1-be48d3571e13.jpg?v=1779371771
+  Price: 31,24 € EUR
 - [Amura PAL 266 Entwicklungen in Paldea kaufen | Sammelsucht](https://sammelsucht-shop.de/products/amura-pal-266-entwicklungen-in-paldea-pokemon-karte-deutsch-near-mint): Amura PAL 266 Entwicklungen in Paldea (Deutsch) jetzt bei Sammelsucht sichern! ✓ Geprüfter Zustand ✓ Schneller Versand aus Deutschland ✓ Kombiversand
   Updated: 2026-12-18T22:36:36Z
   Vendor: Sammelsucht
@@ -66,6 +107,34 @@
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1045/8726/4331/files/57_a9be3d7f-821b-44d9-a3e6-dac6f9996fe3.jpg?v=1779371774
   Price: 7,99 € EUR
+- [Amagarga POR 092 Optimale Ordnung kaufen | Sammelsucht](https://sammelsucht-shop.de/products/amagarga-por-092-optimale-ordnung-pokemon-karte-deutsch-near-mint): Amagarga POR 092 Optimale Ordnung (Deutsch) jetzt bei Sammelsucht sichern! ✓ Geprüfter Zustand ✓ Schneller Versand aus Deutschland ✓ Kombiversand
+  Updated: 2026-12-20T14:01:21Z
+  Vendor: Sammelsucht
+  Product Type: Sammelkarte
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/1045/8726/4331/files/57_65e0546f-d156-4a21-b989-fdb5b937e9a5.jpg?v=1779371777
+  Price: 4,99 € EUR
+- [Bauz POR 090 Optimale Ordnung kaufen | Sammelsucht](https://sammelsucht-shop.de/products/bauz-por-090-optimale-ordnung-pokemon-karte-deutsch-near-mint): Bauz POR 090 Optimale Ordnung (Deutsch) jetzt bei Sammelsucht sichern! ✓ Geprüfter Zustand ✓ Schneller Versand aus Deutschland ✓ Kombiversand
+  Updated: 2026-12-20T14:01:22Z
+  Vendor: Sammelsucht
+  Product Type: Sammelkarte
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/1045/8726/4331/files/57_53069895-790e-41ab-b298-fb459656250c.jpg?v=1779371786
+  Price: 5,99 € EUR
+- [Aokis Staraptor ASC 249 Erhabene Helden kaufen | Sammelsucht](https://sammelsucht-shop.de/products/aokis-staraptor-asc-249erhabene-helden): Aokis Staraptor (ASC 249)Erhabene Helden – bei Sammelsucht sorgfältig geprüft und sicher verpackt, Versand aus Deutschland. 🔎 Hinweis zu den Produktbildern Bei Angeboten mit mehreren verfügbaren Exemplaren kann die gelieferte Karte geringfügig vom Produktbild abweichen. Du erhältst aber immer dieselbe Edition, Kartennummer, Sprache und den angegebenen Zustand. 📦 Versand & Kombiversand Jede Karte wird sorgfältig geprüft und sicher verpackt. Bei mehreren Artikeln versenden wir selbstverständlich im Kombiversand. ⭐ Weitere Karten entdecken Schau gerne in unserem Shop vorbei – wir listen laufend neue Pokémon-Einzelkarten, Promos und Sammlerstücke. ⚠️ Nicht für Kinder unter 3 Jahren geeignet. Erstickungsgefahr durch verschluckbare Kleinteile.
+  Updated: 2026-12-20T14:01:25Z
+  Vendor: Sammelsucht
+  Product Type: Sammelkarte
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/1045/8726/4331/files/57_f566a946-03e6-4fe4-b229-c7fb56a787ee.jpg?v=1779371799
+  Price: 7,99 € EUR
+- [Benesaru SFA 072 Nebel der Sagen kaufen | Sammelsucht](https://sammelsucht-shop.de/products/benesaru-sfa-072-nebel-der-sagen-pokemon-karte-deutsch-near-mint): Benesaru SFA 072 Nebel der Sagen (Deutsch) jetzt bei Sammelsucht sichern! ✓ Geprüfter Zustand ✓ Schneller Versand aus Deutschland ✓ Kombiversand
+  Updated: 2026-12-20T17:38:39Z
+  Vendor: Sammelsucht
+  Product Type: Sammelkarte
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/1045/8726/4331/files/57_2763cfb6-6f5c-4c57-8a53-fbe9e2cdd29e.jpg?v=1779371808
+  Price: 31,24 € EUR
 - [Eisenhaupt ex 206/162 Special Illustration Rare Gewalten der Zeit kaufen | Sammelsucht](https://sammelsucht-shop.de/products/eisenhaupt-ex-206-162-special-illustration-rare-gewalten-der-zeit-de-nm-psa-9): Eisenhaupt ex 206/162 Special Illustration Rare Gewalten der Zeit – zertifiziert & bewertet, jetzt bei Sammelsucht sichern! Geprüfter Versand aus Deutschland.
   Updated: 2026-12-18T22:45:26Z
   Vendor: Sammelsucht
@@ -101,6 +170,13 @@
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1045/8726/4331/files/57_0597a6c4-7037-4d2d-ac4a-c35edac6374e.jpg?v=1779992269
   Price: 9,99 € EUR
+- [Habitak MEG 151 Mega-Entwicklung kaufen | Sammelsucht](https://sammelsucht-shop.de/products/habitak-151-132-illustration-rare-mega-entwicklung-de-nm-pokemon): Habitak 151/132 Illustration Rare Mega-Entwicklung DE NM Pokémon – bei Sammelsucht sorgfältig geprüft und sicher verpackt, Versand aus Deutschland. 🔎 Hinweis zu den Produktbildern Bei Angeboten mit mehreren verfügbaren Exemplaren kann die gelieferte Karte geringfügig vom Produktbild abweichen. Du erhältst aber immer dieselbe Edition, Kartennummer, Sprache und den angegebenen Zustand. 📦 Versand & Kombiversand Jede Karte wird sorgfältig geprüft und sicher verpackt. Bei mehreren Artikeln versenden wir selbstverständlich im Kombiversand. ⭐ Weitere Karten entdecken Schau gerne in unserem Shop vorbei – wir listen laufend neue Pokémon-Einzelkarten, Promos und Sammlerstücke. ⚠️ Nicht für Kinder unter 3 Jahren geeignet. Erstickungsgefahr durch verschluckbare Kleinteile.
+  Updated: 2026-12-20T17:36:52Z
+  Vendor: Sammelsucht
+  Product Type: Sammelkarte
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/1045/8726/4331/files/57_b3b75b9c-6af7-4b95-ac0b-28804aaf5fec.jpg?v=1779992278
+  Price: 9,09 € EUR
 - [Sophora CRE 217 Schaurige Herrschaft kaufen | Sammelsucht](https://sammelsucht-shop.de/products/sophora-217-198-rainbow-rare-schaurige-herrschaft-de-nm-pokemon): Sophora 217/198 Rainbow Rare Schaurige Herrschaft DE NM Pokémon – bei Sammelsucht sorgfältig geprüft und sicher verpackt, Versand aus Deutschland. 🔎 Hinweis zu den Produktbildern Bei Angeboten mit mehreren verfügbaren Exemplaren kann die gelieferte Karte geringfügig vom Produktbild abweichen. Du erhältst aber immer dieselbe Edition, Kartennummer, Sprache und den angegebenen Zustand. 📦 Versand & Kombiversand Jede Karte wird sorgfältig geprüft und sicher verpackt. Bei mehreren Artikeln versenden wir selbstverständlich im Kombiversand. ⭐ Weitere Karten entdecken Schau gerne in unserem Shop vorbei – wir listen laufend neue Pokémon-Einzelkarten, Promos und Sammlerstücke. ⚠️ Nicht für Kinder unter 3 Jahren geeignet. Erstickungsgefahr durch verschluckbare Kleinteile.
   Updated: 2026-12-19T18:39:08Z
   Vendor: Sammelsucht
@@ -108,6 +184,13 @@
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1045/8726/4331/files/57_14f31c7d-a016-4fea-81a8-e9d2a3f2edc4.jpg?v=1779992281
   Price: 11,49 € EUR
+- [Washakwil BLK 155/086 kaufen | Sammelsucht](https://sammelsucht-shop.de/products/washakwil-blk-155-086-de): Washakwil BLK 155/086 (Deutsch) jetzt bei Sammelsucht sichern! ✓ Geprüfter Zustand ✓ Schneller Versand aus Deutschland ✓ Kombiversand
+  Updated: 2026-12-20T17:40:19Z
+  Vendor: Sammelsucht
+  Product Type: Sammelkarte
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/1045/8726/4331/files/57_349971b0-6349-4486-9dd9-abb8b8a2f703.jpg?v=1779992284
+  Price: 15,79 € EUR
 - [Mega Latias m1S 079 Mega Symphonia kaufen | Sammelsucht](https://sammelsucht-shop.de/products/mega-latias-079-063-ultra-rare-mega-symphonia-jp-nm-pokemon): Mega Latias 079/063 Ultra Rare Mega Symphonia JP NM Pokémon – bei Sammelsucht sorgfältig geprüft und sicher verpackt, Versand aus Deutschland. 🔎 Hinweis zu den Produktbildern Bei Angeboten mit mehreren verfügbaren Exemplaren kann die gelieferte Karte geringfügig vom Produktbild abweichen. Du erhältst aber immer dieselbe Edition, Kartennummer, Sprache und den angegebenen Zustand. 📦 Versand & Kombiversand Jede Karte wird sorgfältig geprüft und sicher verpackt. Bei mehreren Artikeln versenden wir selbstverständlich im Kombiversand. ⭐ Weitere Karten entdecken Schau gerne in unserem Shop vorbei – wir listen laufend neue Pokémon-Einzelkarten, Promos und Sammlerstücke. ⚠️ Nicht für Kinder unter 3 Jahren geeignet. Erstickungsgefahr durch verschluckbare Kleinteile.
   Updated: 2026-12-20T00:19:50Z
   Vendor: Sammelsucht
@@ -115,6 +198,27 @@
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1045/8726/4331/files/57_2cba0d12-099f-4739-82a6-ecf14b5fffce.jpg?v=1779992290
   Price: 8,00 € EUR
+- [Pokémon Schallquap BLK-103 Illustration Rare kaufen | Sammelsucht](https://sammelsucht-shop.de/products/pokemon-schallquap-blk-103-illustration-rare-deutsch-nm): Pokémon Schallquap BLK-103 Illustration Rare (Deutsch) jetzt bei Sammelsucht sichern! ✓ Geprüfter Zustand ✓ Schneller Versand aus Deutschland ✓ Kombiversand
+  Updated: 2026-12-20T17:12:18Z
+  Vendor: Sammelsucht
+  Product Type: Sammelkarte
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/1045/8726/4331/files/2107579369.jpg?v=1784567218
+  Price: 29,99 € EUR
+- [Marshadow (Marshadow) — MEG 146 — Illustration Rare — Deutsch — Near Mint (NM) kaufen | Sammelsucht](https://sammelsucht-shop.de/products/marshadow-marshadow-meg-146-illustration-rare-deutsch-near-mint-nm): Marshadow (Marshadow) — MEG 146 — Illustration Rare — Deutsch — Near Mint (NM) (Deutsch) jetzt bei Sammelsucht sichern! ✓ Geprüfter Zustand ✓ Schneller Versand aus Deutschland ✓ Kombiversand
+  Updated: 2026-12-23T00:01:55Z
+  Vendor: Sammelsucht
+  Product Type: Sammelkarte
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/1045/8726/4331/files/57_259ffd3c-d047-4a89-8005-130b5b9c4490.jpg?v=1779992313
+  Price: 15,79 € EUR
+- [Zurrokex WHT 138 Weiße Flammen kaufen | Sammelsucht](https://sammelsucht-shop.de/products/zurrokex-138-086-illustration-rare-weisse-flammen-de-nm-pokemon): Zurrokex 138/086 Illustration Rare Weiße Flammen DE NM Pokémon – bei Sammelsucht sorgfältig geprüft und sicher verpackt, Versand aus Deutschland. 🔎 Hinweis zu den Produktbildern Bei Angeboten mit mehreren verfügbaren Exemplaren kann die gelieferte Karte geringfügig vom Produktbild abweichen. Du erhältst aber immer dieselbe Edition, Kartennummer, Sprache und den angegebenen Zustand. 📦 Versand & Kombiversand Jede Karte wird sorgfältig geprüft und sicher verpackt. Bei mehreren Artikeln versenden wir selbstverständlich im Kombiversand. ⭐ Weitere Karten entdecken Schau gerne in unserem Shop vorbei – wir listen laufend neue Pokémon-Einzelkarten, Promos und Sammlerstücke. ⚠️ Nicht für Kinder unter 3 Jahren geeignet. Erstickungsgefahr durch verschluckbare Kleinteile.
+  Updated: 2026-12-20T17:40:21Z
+  Vendor: Sammelsucht
+  Product Type: Sammelkarte
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/1045/8726/4331/files/57_b84830e6-75e0-4d63-8b96-1fbdcd3a8a56.jpg?v=1779992317
+  Price: 20,94 € EUR
 - [Woingenau V SSH 191 Schwert & Schild kaufen | Sammelsucht](https://sammelsucht-shop.de/products/woingenau-v-191-202-ultra-rare-schwert-schild-de-nm-pokemon): Woingenau V 191/202 Ultra Rare Schwert & Schild DE NM Pokémon – bei Sammelsucht sorgfältig geprüft und sicher verpackt, Versand aus Deutschland. 🔎 Hinweis zu den Produktbildern Bei Angeboten mit mehreren verfügbaren Exemplaren kann die gelieferte Karte geringfügig vom Produktbild abweichen. Du erhältst aber immer dieselbe Edition, Kartennummer, Sprache und den angegebenen Zustand. 📦 Versand & Kombiversand Jede Karte wird sorgfältig geprüft und sicher verpackt. Bei mehreren Artikeln versenden wir selbstverständlich im Kombiversand. ⭐ Weitere Karten entdecken Schau gerne in unserem Shop vorbei – wir listen laufend neue Pokémon-Einzelkarten, Promos und Sammlerstücke. ⚠️ Nicht für Kinder unter 3 Jahren geeignet. Erstickungsgefahr durch verschluckbare Kleinteile.
   Updated: 2026-12-20T00:29:26Z
   Vendor: Sammelsucht
@@ -129,6 +233,41 @@
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1045/8726/4331/files/57_46c326b0-9fe8-4454-88d6-3622c7f16aea.jpg?v=1779992334
   Price: 7,49 € EUR
+- [Kobalium GX 106/181 Ultra Rare Team Up kaufen | Sammelsucht](https://sammelsucht-shop.de/products/kobalium-gx-106-181-ultra-rare-team-up-de-nm-pokemon): Kobalium GX 106/181 Ultra Rare Team Up (Deutsch) jetzt bei Sammelsucht sichern! ✓ Geprüfter Zustand ✓ Schneller Versand aus Deutschland ✓ Kombiversand
+  Updated: 2026-12-20T15:09:02Z
+  Vendor: Sammelsucht
+  Product Type: Sammelkarte
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/1045/8726/4331/files/57_8f78e2ff-cbe1-4799-85ed-d45fa03458be.jpg?v=1779992340
+  Price: 7,99 € EUR
+- [Flampivian BLK 098 Schwarze Blitze kaufen | Sammelsucht](https://sammelsucht-shop.de/products/flampivian-098-086-illustration-rare-schwarze-blitze-de-nm-pokemon): Flampivian 098/086 Illustration Rare Schwarze Blitze DE NM Pokémon – bei Sammelsucht sorgfältig geprüft und sicher verpackt, Versand aus Deutschland. 🔎 Hinweis zu den Produktbildern Bei Angeboten mit mehreren verfügbaren Exemplaren kann die gelieferte Karte geringfügig vom Produktbild abweichen. Du erhältst aber immer dieselbe Edition, Kartennummer, Sprache und den angegebenen Zustand. 📦 Versand & Kombiversand Jede Karte wird sorgfältig geprüft und sicher verpackt. Bei mehreren Artikeln versenden wir selbstverständlich im Kombiversand. ⭐ Weitere Karten entdecken Schau gerne in unserem Shop vorbei – wir listen laufend neue Pokémon-Einzelkarten, Promos und Sammlerstücke. ⚠️ Nicht für Kinder unter 3 Jahren geeignet. Erstickungsgefahr durch verschluckbare Kleinteile.
+  Updated: 2026-12-20T17:39:24Z
+  Vendor: Sammelsucht
+  Product Type: Sammelkarte
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/1045/8726/4331/files/57_ca197654-9dc5-4f9c-9270-1071266c980b.jpg?v=1779992346
+  Price: 15,79 € EUR
+- [Knuddeluff PFL 105 Fatale Flammen kaufen | Sammelsucht](https://sammelsucht-shop.de/products/knuddeluff-105-094-illustration-rare-fatale-flammen-de-nm-pokemon): Knuddeluff 105/094 Illustration Rare Fatale Flammen DE NM Pokémon – bei Sammelsucht sorgfältig geprüft und sicher verpackt, Versand aus Deutschland. 🔎 Hinweis zu den Produktbildern Bei Angeboten mit mehreren verfügbaren Exemplaren kann die gelieferte Karte geringfügig vom Produktbild abweichen. Du erhältst aber immer dieselbe Edition, Kartennummer, Sprache und den angegebenen Zustand. 📦 Versand & Kombiversand Jede Karte wird sorgfältig geprüft und sicher verpackt. Bei mehreren Artikeln versenden wir selbstverständlich im Kombiversand. ⭐ Weitere Karten entdecken Schau gerne in unserem Shop vorbei – wir listen laufend neue Pokémon-Einzelkarten, Promos und Sammlerstücke. ⚠️ Nicht für Kinder unter 3 Jahren geeignet. Erstickungsgefahr durch verschluckbare Kleinteile.
+  Updated: 2026-12-20T17:37:40Z
+  Vendor: Sammelsucht
+  Product Type: Sammelkarte
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/1045/8726/4331/files/57_6c3e0413-6d51-4cbe-b488-860d28612bbb.jpg?v=1779992349
+  Price: 7,03 € EUR
+- [Gladiantri BLK 142 Schwarze Blitze kaufen | Sammelsucht](https://sammelsucht-shop.de/products/gladiantri-142-086-illustration-rare-schwarze-blitze-de-nm-pokemon): Gladiantri 142/086 Illustration Rare Schwarze Blitze DE NM Pokémon – bei Sammelsucht sorgfältig geprüft und sicher verpackt, Versand aus Deutschland. 🔎 Hinweis zu den Produktbildern Bei Angeboten mit mehreren verfügbaren Exemplaren kann die gelieferte Karte geringfügig vom Produktbild abweichen. Du erhältst aber immer dieselbe Edition, Kartennummer, Sprache und den angegebenen Zustand. 📦 Versand & Kombiversand Jede Karte wird sorgfältig geprüft und sicher verpackt. Bei mehreren Artikeln versenden wir selbstverständlich im Kombiversand. ⭐ Weitere Karten entdecken Schau gerne in unserem Shop vorbei – wir listen laufend neue Pokémon-Einzelkarten, Promos und Sammlerstücke. ⚠️ Nicht für Kinder unter 3 Jahren geeignet. Erstickungsgefahr durch verschluckbare Kleinteile.
+  Updated: 2026-12-20T17:36:51Z
+  Vendor: Sammelsucht
+  Product Type: Sammelkarte
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/1045/8726/4331/files/57_dea2c169-2b8a-436d-ab18-4292cb87c9ea.jpg?v=1779992356
+  Price: 10,64 € EUR
+- [Sonnfel GG15/GG70 Illustration Rare Zenit der Könige kaufen | Sammelsucht](https://sammelsucht-shop.de/products/sonnfel-gg15-gg70-illustration-rare-zenit-der-konige-de-nm-pokemon): Sonnfel GG15/GG70 Illustration Rare Zenit der Könige (Deutsch) jetzt bei Sammelsucht sichern! ✓ Geprüfter Zustand ✓ Schneller Versand aus Deutschland ✓ Kombiversand
+  Updated: 2026-12-20T17:40:17Z
+  Vendor: Sammelsucht
+  Product Type: Sammelkarte
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/1045/8726/4331/files/57_9a7199bc-b496-4d5f-9660-bf24db3c5c04.jpg?v=1779992358
+  Price: 15,79 € EUR
 - [Schülerin FST 262 Fusionsangriff kaufen | Sammelsucht](https://sammelsucht-shop.de/products/schulerin-262-264-ultra-rare-fusionsangriff-de-nm-pokemon): Schülerin 262/264 Ultra Rare Fusionsangriff DE NM Pokémon – bei Sammelsucht sorgfältig geprüft und sicher verpackt, Versand aus Deutschland. 🔎 Hinweis zu den Produktbildern Bei Angeboten mit mehreren verfügbaren Exemplaren kann die gelieferte Karte geringfügig vom Produktbild abweichen. Du erhältst aber immer dieselbe Edition, Kartennummer, Sprache und den angegebenen Zustand. 📦 Versand & Kombiversand Jede Karte wird sorgfältig geprüft und sicher verpackt. Bei mehreren Artikeln versenden wir selbstverständlich im Kombiversand. ⭐ Weitere Karten entdecken Schau gerne in unserem Shop vorbei – wir listen laufend neue Pokémon-Einzelkarten, Promos und Sammlerstücke. ⚠️ Nicht für Kinder unter 3 Jahren geeignet. Erstickungsgefahr durch verschluckbare Kleinteile.
   Updated: 2026-12-20T00:24:31Z
   Vendor: Sammelsucht
@@ -136,6 +275,13 @@
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1045/8726/4331/files/57_567bc152-2822-40d8-9d45-daaa81b9130e.jpg?v=1779992364
   Price: 5,00 € EUR
+- [Cynthias Roserade DRI 184 Ewige Rivalen kaufen | Sammelsucht](https://sammelsucht-shop.de/products/cynthias-roserade-184-182-illustration-rare-ewige-rivalen-de-nm-pokemon): Cynthias Roserade 184/182 Illustration Rare Ewige Rivalen DE NM Pokémon – bei Sammelsucht sorgfältig geprüft und sicher verpackt, Versand aus Deutschland. 🔎 Hinweis zu den Produktbildern Bei Angeboten mit mehreren verfügbaren Exemplaren kann die gelieferte Karte geringfügig vom Produktbild abweichen. Du erhältst aber immer dieselbe Edition, Kartennummer, Sprache und den angegebenen Zustand. 📦 Versand & Kombiversand Jede Karte wird sorgfältig geprüft und sicher verpackt. Bei mehreren Artikeln versenden wir selbstverständlich im Kombiversand. ⭐ Weitere Karten entdecken Schau gerne in unserem Shop vorbei – wir listen laufend neue Pokémon-Einzelkarten, Promos und Sammlerstücke. ⚠️ Nicht für Kinder unter 3 Jahren geeignet. Erstickungsgefahr durch verschluckbare Kleinteile.
+  Updated: 2026-12-20T17:39:21Z
+  Vendor: Sammelsucht
+  Product Type: Sammelkarte
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/1045/8726/4331/files/57_9ce566bc-1c7f-402d-bb69-9c20a934cd9e.jpg?v=1779992373
+  Price: 13,21 € EUR
 - [Despotar BST 154 Kampfstile kaufen | Sammelsucht](https://sammelsucht-shop.de/products/despotar-154-163-ultra-rare-kampfstile-de-nm-pokemon): Despotar 154/163 Ultra Rare Kampfstile DE NM Pokémon – bei Sammelsucht sorgfältig geprüft und sicher verpackt, Versand aus Deutschland. 🔎 Hinweis zu den Produktbildern Bei Angeboten mit mehreren verfügbaren Exemplaren kann die gelieferte Karte geringfügig vom Produktbild abweichen. Du erhältst aber immer dieselbe Edition, Kartennummer, Sprache und den angegebenen Zustand. 📦 Versand & Kombiversand Jede Karte wird sorgfältig geprüft und sicher verpackt. Bei mehreren Artikeln versenden wir selbstverständlich im Kombiversand. ⭐ Weitere Karten entdecken Schau gerne in unserem Shop vorbei – wir listen laufend neue Pokémon-Einzelkarten, Promos und Sammlerstücke. ⚠️ Nicht für Kinder unter 3 Jahren geeignet. Erstickungsgefahr durch verschluckbare Kleinteile.
   Updated: 2026-12-19T23:51:08Z
   Vendor: Sammelsucht
@@ -150,6 +296,34 @@
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1045/8726/4331/files/57_dff26069-abee-427d-9471-b39d8d70b3e7.jpg?v=1779992385
   Price: 24,99 € EUR
+- [Team Rocket’s Hundemon DRI 191 Ewige Rivalen kaufen | Sammelsucht](https://sammelsucht-shop.de/products/team-rocket-s-hundemon-dri-191-ewige-rivalen-pokemon-karte-deutsch): Team Rocket’s Hundemon DRI 191 Ewige Rivalen Pokémon Karte Deutsch – bei Sammelsucht sorgfältig geprüft und sicher verpackt, Versand aus Deutschland. 🔎 Hinweis zu den Produktbildern Bei Angeboten mit mehreren verfügbaren Exemplaren kann die gelieferte Karte geringfügig vom Produktbild abweichen. Du erhältst aber immer dieselbe Edition, Kartennummer, Sprache und den angegebenen Zustand. 📦 Versand & Kombiversand Jede Karte wird sorgfältig geprüft und sicher verpackt. Bei mehreren Artikeln versenden wir selbstverständlich im Kombiversand. ⭐ Weitere Karten entdecken Schau gerne in unserem Shop vorbei – wir listen laufend neue Pokémon-Einzelkarten, Promos und Sammlerstücke. ⚠️ Nicht für Kinder unter 3 Jahren geeignet. Erstickungsgefahr durch verschluckbare Kleinteile.
+  Updated: 2026-12-20T17:12:15Z
+  Vendor: Sammelsucht
+  Product Type: Sammelkarte
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/1045/8726/4331/files/57_00b61aeb-1727-4b3f-b03a-a64be33bf6c0.jpg?v=1779992391
+  Price: 14,49 € EUR
+- [Resladero 175/091 Shiny Rare Paldeas Schicksale kaufen | Sammelsucht](https://sammelsucht-shop.de/products/resladero-175-091-shiny-rare-paldeas-schicksale-de-nm-pokemon): Resladero 175/091 Shiny Rare Paldeas Schicksale (Deutsch) jetzt bei Sammelsucht sichern! ✓ Geprüfter Zustand ✓ Schneller Versand aus Deutschland ✓ Kombiversand
+  Updated: 2026-12-20T19:40:20Z
+  Vendor: Sammelsucht
+  Product Type: Sammelkarte
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/1045/8726/4331/files/57_fff48ff2-e0ff-4575-952f-37d571ccaea0.jpg?v=1779992397
+  Price: 15,27 € EUR
+- [Ferkokel WHT 097 Weiße Flammen kaufen | Sammelsucht](https://sammelsucht-shop.de/products/ferkokel-097-086-illustration-rare-weisse-flammen-de-nm-pokemon): Ferkokel 097/086 Illustration Rare Weiße Flammen DE NM Pokémon – bei Sammelsucht sorgfältig geprüft und sicher verpackt, Versand aus Deutschland. 🔎 Hinweis zu den Produktbildern Bei Angeboten mit mehreren verfügbaren Exemplaren kann die gelieferte Karte geringfügig vom Produktbild abweichen. Du erhältst aber immer dieselbe Edition, Kartennummer, Sprache und den angegebenen Zustand. 📦 Versand & Kombiversand Jede Karte wird sorgfältig geprüft und sicher verpackt. Bei mehreren Artikeln versenden wir selbstverständlich im Kombiversand. ⭐ Weitere Karten entdecken Schau gerne in unserem Shop vorbei – wir listen laufend neue Pokémon-Einzelkarten, Promos und Sammlerstücke. ⚠️ Nicht für Kinder unter 3 Jahren geeignet. Erstickungsgefahr durch verschluckbare Kleinteile.
+  Updated: 2026-12-20T17:39:23Z
+  Vendor: Sammelsucht
+  Product Type: Sammelkarte
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/1045/8726/4331/files/57_a31e78e2-7c34-4518-a1ec-18345d7a25bf.jpg?v=1779992409
+  Price: 15,79 € EUR
+- [Chelast GG31/GG70 Illustration Rare Zenit der Könige kaufen | Sammelsucht](https://sammelsucht-shop.de/products/chelast-gg31-gg70-illustration-rare-zenit-der-konige-de-nm-pokemon): Chelast GG31/GG70 Illustration Rare Zenit der Könige (Deutsch) jetzt bei Sammelsucht sichern! ✓ Geprüfter Zustand ✓ Schneller Versand aus Deutschland ✓ Kombiversand
+  Updated: 2026-12-20T17:12:16Z
+  Vendor: Sammelsucht
+  Product Type: Sammelkarte
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/1045/8726/4331/files/57_12471f3a-8327-4529-a131-4419eb6595dc.jpg?v=1779992412
+  Price: 19,99 € EUR
 - [Victini BST 144 Kampfstile kaufen | Sammelsucht](https://sammelsucht-shop.de/products/victini-144-163-ultra-rare-kampfstile-de-nm-pokemon): Victini 144/163 Ultra Rare Kampfstile DE NM Pokémon – bei Sammelsucht sorgfältig geprüft und sicher verpackt, Versand aus Deutschland. 🔎 Hinweis zu den Produktbildern Bei Angeboten mit mehreren verfügbaren Exemplaren kann die gelieferte Karte geringfügig vom Produktbild abweichen. Du erhältst aber immer dieselbe Edition, Kartennummer, Sprache und den angegebenen Zustand. 📦 Versand & Kombiversand Jede Karte wird sorgfältig geprüft und sicher verpackt. Bei mehreren Artikeln versenden wir selbstverständlich im Kombiversand. ⭐ Weitere Karten entdecken Schau gerne in unserem Shop vorbei – wir listen laufend neue Pokémon-Einzelkarten, Promos und Sammlerstücke. ⚠️ Nicht für Kinder unter 3 Jahren geeignet. Erstickungsgefahr durch verschluckbare Kleinteile.
   Updated: 2026-12-20T00:29:26Z
   Vendor: Sammelsucht
@@ -206,12 +380,40 @@
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1045/8726/4331/files/57_edaf27b8-a0c1-4d00-8d9b-4b6d23175f63.jpg?v=1779992460
   Price: 5,49 € EUR
+- [Stahlos VIV 176 Farbenschock kaufen | Sammelsucht](https://sammelsucht-shop.de/products/stahlos-176-185-ultra-rare-farbenschock-de-nm-pokemon): Stahlos 176/185 Ultra Rare Farbenschock DE NM Pokémon – bei Sammelsucht sorgfältig geprüft und sicher verpackt, Versand aus Deutschland. 🔎 Hinweis zu den Produktbildern Bei Angeboten mit mehreren verfügbaren Exemplaren kann die gelieferte Karte geringfügig vom Produktbild abweichen. Du erhältst aber immer dieselbe Edition, Kartennummer, Sprache und den angegebenen Zustand. 📦 Versand & Kombiversand Jede Karte wird sorgfältig geprüft und sicher verpackt. Bei mehreren Artikeln versenden wir selbstverständlich im Kombiversand. ⭐ Weitere Karten entdecken Schau gerne in unserem Shop vorbei – wir listen laufend neue Pokémon-Einzelkarten, Promos und Sammlerstücke. ⚠️ Nicht für Kinder unter 3 Jahren geeignet. Erstickungsgefahr durch verschluckbare Kleinteile.
+  Updated: 2026-12-20T15:09:02Z
+  Vendor: Sammelsucht
+  Product Type: Sammelkarte
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/1045/8726/4331/files/57_0fd15910-5724-4bc1-a950-603e24e8767e.jpg?v=1779992475
+  Price: 7,99 € EUR
 - [Schüler FST 276 Fusionsangriff kaufen | Sammelsucht](https://sammelsucht-shop.de/products/schuler-fst-276-fusionsangriff-pokemon-karte-deutsch-near-mint): Schüler FST 276 Fusionsangriff (Deutsch) jetzt bei Sammelsucht sichern! ✓ Geprüfter Zustand ✓ Schneller Versand aus Deutschland ✓ Kombiversand
   Updated: 2026-12-19T18:37:45Z
   Vendor: Sammelsucht
   Product Type: Sammelkarte
   Availability: Available
   Price: 4,99 € EUR
+- [Jugong 097/094 Illustration Rare Fatale Flammen kaufen | Sammelsucht](https://sammelsucht-shop.de/products/jugong-097-094-illustration-rare-fatale-flammen-de-nm-pokemon): Jugong 097/094 Illustration Rare Fatale Flammen (Deutsch) jetzt bei Sammelsucht sichern! ✓ Geprüfter Zustand ✓ Schneller Versand aus Deutschland ✓ Kombiversand
+  Updated: 2026-12-20T17:37:37Z
+  Vendor: Sammelsucht
+  Product Type: Sammelkarte
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/1045/8726/4331/files/57_0d39f810-8368-45d2-9830-25b44037c30a.jpg?v=1779992481
+  Price: 5,50 € EUR
+- [Wommel 172/162 Illustration Rare Gewalten der Zeit kaufen | Sammelsucht](https://sammelsucht-shop.de/products/wommel-172-162-illustration-rare-gewalten-der-zeit-de-nm-pokemon): Wommel 172/162 Illustration Rare Gewalten der Zeit (Deutsch) jetzt bei Sammelsucht sichern! ✓ Geprüfter Zustand ✓ Schneller Versand aus Deutschland ✓ Kombiversand
+  Updated: 2026-12-20T16:08:51Z
+  Vendor: Sammelsucht
+  Product Type: Sammelkarte
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/1045/8726/4331/files/57_b12e6bd9-ce1c-4898-a710-2bb3154705cb.jpg?v=1779992484
+  Price: 9,99 € EUR
+- [Urgl SHF SV30 Glänzendes Schicksal kaufen | Sammelsucht](https://sammelsucht-shop.de/products/urgl-sv030-sv122-shiny-rare-glanzendes-schicksal-de-nm-pokemon): Urgl SV030/SV122 Shiny Rare Glänzendes Schicksal DE NM Pokémon – bei Sammelsucht sorgfältig geprüft und sicher verpackt, Versand aus Deutschland. 🔎 Hinweis zu den Produktbildern Bei Angeboten mit mehreren verfügbaren Exemplaren kann die gelieferte Karte geringfügig vom Produktbild abweichen. Du erhältst aber immer dieselbe Edition, Kartennummer, Sprache und den angegebenen Zustand. 📦 Versand & Kombiversand Jede Karte wird sorgfältig geprüft und sicher verpackt. Bei mehreren Artikeln versenden wir selbstverständlich im Kombiversand. ⭐ Weitere Karten entdecken Schau gerne in unserem Shop vorbei – wir listen laufend neue Pokémon-Einzelkarten, Promos und Sammlerstücke. ⚠️ Nicht für Kinder unter 3 Jahren geeignet. Erstickungsgefahr durch verschluckbare Kleinteile.
+  Updated: 2026-12-20T19:40:23Z
+  Vendor: Sammelsucht
+  Product Type: Sammelkarte
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/1045/8726/4331/files/57_1e5f9e9e-3a8a-4a22-9a44-4a34b79842ec.jpg?v=1779992487
+  Price: 5,50 € EUR
 - [Professor Antiquas Vitalität PAR 239 Paradoxrift kaufen | Sammelsucht](https://sammelsucht-shop.de/products/professor-antiquas-vitalitat-239-182-ultra-rare-paradoxrift-de-nm-pokemon): Professor Antiquas Vitalität 239/182 Ultra Rare Paradoxrift DE NM Pokémon – bei Sammelsucht sorgfältig geprüft und sicher verpackt, Versand aus Deutschland. 🔎 Hinweis zu den Produktbildern Bei Angeboten mit mehreren verfügbaren Exemplaren kann die gelieferte Karte geringfügig vom Produktbild abweichen. Du erhältst aber immer dieselbe Edition, Kartennummer, Sprache und den angegebenen Zustand. 📦 Versand & Kombiversand Jede Karte wird sorgfältig geprüft und sicher verpackt. Bei mehreren Artikeln versenden wir selbstverständlich im Kombiversand. ⭐ Weitere Karten entdecken Schau gerne in unserem Shop vorbei – wir listen laufend neue Pokémon-Einzelkarten, Promos und Sammlerstücke. ⚠️ Nicht für Kinder unter 3 Jahren geeignet. Erstickungsgefahr durch verschluckbare Kleinteile.
   Updated: 2026-12-20T00:24:21Z
   Vendor: Sammelsucht
@@ -233,12 +435,26 @@
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1045/8726/4331/files/karte_132_ac3183d9-6f1c-43dd-af37-6d740a05195e.jpg?v=1785640034
   Price: 4,99 € EUR
+- [Sanaconda SHF SV71 Glänzendes Schicksal kaufen | Sammelsucht](https://sammelsucht-shop.de/products/sanaconda-sv071-sv122-shiny-rare-glanzendes-schicksal-de-nm-pokemon): Sanaconda SV071/SV122 Shiny Rare Glänzendes Schicksal DE NM Pokémon – bei Sammelsucht sorgfältig geprüft und sicher verpackt, Versand aus Deutschland. 🔎 Hinweis zu den Produktbildern Bei Angeboten mit mehreren verfügbaren Exemplaren kann die gelieferte Karte geringfügig vom Produktbild abweichen. Du erhältst aber immer dieselbe Edition, Kartennummer, Sprache und den angegebenen Zustand. 📦 Versand & Kombiversand Jede Karte wird sorgfältig geprüft und sicher verpackt. Bei mehreren Artikeln versenden wir selbstverständlich im Kombiversand. ⭐ Weitere Karten entdecken Schau gerne in unserem Shop vorbei – wir listen laufend neue Pokémon-Einzelkarten, Promos und Sammlerstücke. ⚠️ Nicht für Kinder unter 3 Jahren geeignet. Erstickungsgefahr durch verschluckbare Kleinteile.
+  Updated: 2026-12-20T19:39:45Z
+  Vendor: Sammelsucht
+  Product Type: Sammelkarte
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/1045/8726/4331/files/57_7f79bb5b-d550-4dbe-9b92-2ce27f1e8764.jpg?v=1779992514
+  Price: 4,99 € EUR
 - [Susuki LOR 207 Verlorener Ursprung kaufen | Sammelsucht](https://sammelsucht-shop.de/products/susuki-207-196-rainbow-rare-verlorener-ursprung-de-nm-pokemon): Susuki 207/196 Rainbow Rare Verlorener Ursprung DE NM Pokémon – bei Sammelsucht sorgfältig geprüft und sicher verpackt, Versand aus Deutschland. 🔎 Hinweis zu den Produktbildern Bei Angeboten mit mehreren verfügbaren Exemplaren kann die gelieferte Karte geringfügig vom Produktbild abweichen. Du erhältst aber immer dieselbe Edition, Kartennummer, Sprache und den angegebenen Zustand. 📦 Versand & Kombiversand Jede Karte wird sorgfältig geprüft und sicher verpackt. Bei mehreren Artikeln versenden wir selbstverständlich im Kombiversand. ⭐ Weitere Karten entdecken Schau gerne in unserem Shop vorbei – wir listen laufend neue Pokémon-Einzelkarten, Promos und Sammlerstücke. ⚠️ Nicht für Kinder unter 3 Jahren geeignet. Erstickungsgefahr durch verschluckbare Kleinteile.
   Updated: 2026-12-19T18:39:22Z
   Vendor: Sammelsucht
   Product Type: Sammelkarte
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1045/8726/4331/files/57_0b042996-f586-42b2-8352-bd15e0c417eb.jpg?v=1779992531
+  Price: 4,99 € EUR
+- [Team Rockets Maritellit DRI 198 Ewige Rivalen kaufen | Sammelsucht](https://sammelsucht-shop.de/products/team-rockets-maritellit-198-182-illustration-rare-ewige-rivalen-de-nm-pokemon): Team Rockets Maritellit 198/182 Illustration Rare Ewige Rivalen DE NM Pokémon – bei Sammelsucht sorgfältig geprüft und sicher verpackt, Versand aus Deutschland. 🔎 Hinweis zu den Produktbildern Bei Angeboten mit mehreren verfügbaren Exemplaren kann die gelieferte Karte geringfügig vom Produktbild abweichen. Du erhältst aber immer dieselbe Edition, Kartennummer, Sprache und den angegebenen Zustand. 📦 Versand & Kombiversand Jede Karte wird sorgfältig geprüft und sicher verpackt. Bei mehreren Artikeln versenden wir selbstverständlich im Kombiversand. ⭐ Weitere Karten entdecken Schau gerne in unserem Shop vorbei – wir listen laufend neue Pokémon-Einzelkarten, Promos und Sammlerstücke. ⚠️ Nicht für Kinder unter 3 Jahren geeignet. Erstickungsgefahr durch verschluckbare Kleinteile.
+  Updated: 2026-12-20T15:55:28Z
+  Vendor: Sammelsucht
+  Product Type: Sammelkarte
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/1045/8726/4331/files/57_e7b760ff-1b38-40c4-9f58-11932caf39c8.jpg?v=1779992540
   Price: 4,99 € EUR
 - [Sanaconda V FST 252 Fusionsangriff kaufen | Sammelsucht](https://sammelsucht-shop.de/products/sanaconda-v-fst-252-fusionsangriff-pokemon-karte-deutsch-near-mint): Sanaconda V FST 252 Fusionsangriff (Deutsch) jetzt bei Sammelsucht sichern! ✓ Geprüfter Zustand ✓ Schneller Versand aus Deutschland ✓ Kombiversand
   Updated: 2026-12-18T23:09:46Z
@@ -254,6 +470,20 @@
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1045/8726/4331/files/57_ea088957-e339-4bf3-b4a9-19aa56fd0329.jpg?v=1779992586
   Price: 8,49 € EUR
+- [Grypheldis WHT 145 Weiße Flammen kaufen | Sammelsucht](https://sammelsucht-shop.de/products/grypheldis-wht-145-weisse-flammen-pokemon-karte-deutsch-near-mint): Grypheldis WHT 145 Weiße Flammen (Deutsch) jetzt bei Sammelsucht sichern! ✓ Geprüfter Zustand ✓ Schneller Versand aus Deutschland ✓ Kombiversand
+  Updated: 2026-12-20T17:36:52Z
+  Vendor: Sammelsucht
+  Product Type: Sammelkarte
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/1045/8726/4331/files/57_fd0528f7-d6c4-41e1-8fea-c54a13310935.jpg?v=1779992589
+  Price: 10,64 € EUR
+- [Flampion 097/086 Illustration Rare Schwarze Blitze kaufen | Sammelsucht](https://sammelsucht-shop.de/products/flampion-097-086-illustration-rare-schwarze-blitze-de-nm-pokemon): Flampion 097/086 Illustration Rare Schwarze Blitze (Deutsch) jetzt bei Sammelsucht sichern! ✓ Geprüfter Zustand ✓ Schneller Versand aus Deutschland ✓ Kombiversand
+  Updated: 2026-12-20T17:39:24Z
+  Vendor: Sammelsucht
+  Product Type: Sammelkarte
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/1045/8726/4331/files/57_7d89f5dc-ce50-4621-972b-33ad39261d50.jpg?v=1779992592
+  Price: 15,79 € EUR
 - [Delion VIV 195 Farbenschock kaufen | Sammelsucht](https://sammelsucht-shop.de/products/delion-viv-195-farbenschock-pokemon-karte-deutsch-near-mint): Delion VIV 195 Farbenschock (Deutsch) jetzt bei Sammelsucht sichern! ✓ Geprüfter Zustand ✓ Schneller Versand aus Deutschland ✓ Kombiversand
   Updated: 2026-12-19T18:32:05Z
   Vendor: Sammelsucht
@@ -261,6 +491,13 @@
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1045/8726/4331/files/57_c7fe7ba1-6f3b-4ff7-8d96-7d6eb2bd8c65.jpg?v=1779992604
   Price: 7,99 € EUR
+- [Elezeba WHT 114 Weiße Flammen kaufen | Sammelsucht](https://sammelsucht-shop.de/products/elezeba-wht-114-weisse-flammen-pokemon-karte-deutsch-near-mint): Elezeba WHT 114 Weiße Flammen (Deutsch) jetzt bei Sammelsucht sichern! ✓ Geprüfter Zustand ✓ Schneller Versand aus Deutschland ✓ Kombiversand
+  Updated: 2026-12-20T17:39:22Z
+  Vendor: Sammelsucht
+  Product Type: Sammelkarte
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/1045/8726/4331/files/karte_061_6bcaa508-21b6-42c3-ade3-84e1953a8ed6.jpg?v=1789596841
+  Price: 20,94 € EUR
 - [Papella VIV 197 Farbenschock kaufen | Sammelsucht](https://sammelsucht-shop.de/products/papella-viv-197-farbenschock-pokemon-karte-deutsch-near-mint): Papella VIV 197 Farbenschock (Deutsch) jetzt bei Sammelsucht sichern! ✓ Geprüfter Zustand ✓ Schneller Versand aus Deutschland ✓ Kombiversand
   Updated: 2026-12-19T18:36:25Z
   Vendor: Sammelsucht
@@ -268,6 +505,27 @@
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1045/8726/4331/files/57_ac958ba0-0196-49c4-b173-7aa420bdf3b0.jpg?v=1779992618
   Price: 9,00 € EUR
+- [Piccolente WHT 109 Weiße Flammen kaufen | Sammelsucht](https://sammelsucht-shop.de/products/piccolente-109-086-illustration-rare-weisse-flammen-de-nm-pokemon): Piccolente 109/086 Illustration Rare Weiße Flammen DE NM Pokémon – bei Sammelsucht sorgfältig geprüft und sicher verpackt, Versand aus Deutschland. 🔎 Hinweis zu den Produktbildern Bei Angeboten mit mehreren verfügbaren Exemplaren kann die gelieferte Karte geringfügig vom Produktbild abweichen. Du erhältst aber immer dieselbe Edition, Kartennummer, Sprache und den angegebenen Zustand. 📦 Versand & Kombiversand Jede Karte wird sorgfältig geprüft und sicher verpackt. Bei mehreren Artikeln versenden wir selbstverständlich im Kombiversand. ⭐ Weitere Karten entdecken Schau gerne in unserem Shop vorbei – wir listen laufend neue Pokémon-Einzelkarten, Promos und Sammlerstücke. ⚠️ Nicht für Kinder unter 3 Jahren geeignet. Erstickungsgefahr durch verschluckbare Kleinteile.
+  Updated: 2026-12-20T17:40:13Z
+  Vendor: Sammelsucht
+  Product Type: Sammelkarte
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/1045/8726/4331/files/57_741e2eca-1a12-41ab-9a43-ced249671760.jpg?v=1779992624
+  Price: 41,54 € EUR
+- [Toxiped BLK 132 Schwarze Blitze kaufen | Sammelsucht](https://sammelsucht-shop.de/products/toxiped-blk-132-schwarze-blitze-pokemon-karte-deutsch-near-mint): Toxiped BLK 132 Schwarze Blitze (Deutsch) jetzt bei Sammelsucht sichern! ✓ Geprüfter Zustand ✓ Schneller Versand aus Deutschland ✓ Kombiversand
+  Updated: 2026-12-20T17:38:34Z
+  Vendor: Sammelsucht
+  Product Type: Sammelkarte
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/1045/8726/4331/files/57_432a6ee0-274b-4573-bf33-a4777b2a46dd.jpg?v=1779992631
+  Price: 10,64 € EUR
+- [Paldea-Felino PFL 102 Fatale Flammen kaufen | Sammelsucht](https://sammelsucht-shop.de/products/paldea-felino-102-094-illustration-rare-fatale-flammen-de-nm-pokemon): Paldea-Felino 102/094 Illustration Rare Fatale Flammen DE NM Pokémon – bei Sammelsucht sorgfältig geprüft und sicher verpackt, Versand aus Deutschland. 🔎 Hinweis zu den Produktbildern Bei Angeboten mit mehreren verfügbaren Exemplaren kann die gelieferte Karte geringfügig vom Produktbild abweichen. Du erhältst aber immer dieselbe Edition, Kartennummer, Sprache und den angegebenen Zustand. 📦 Versand & Kombiversand Jede Karte wird sorgfältig geprüft und sicher verpackt. Bei mehreren Artikeln versenden wir selbstverständlich im Kombiversand. ⭐ Weitere Karten entdecken Schau gerne in unserem Shop vorbei – wir listen laufend neue Pokémon-Einzelkarten, Promos und Sammlerstücke. ⚠️ Nicht für Kinder unter 3 Jahren geeignet. Erstickungsgefahr durch verschluckbare Kleinteile.
+  Updated: 2026-12-20T17:37:44Z
+  Vendor: Sammelsucht
+  Product Type: Sammelkarte
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/1045/8726/4331/files/57_f89beb0b-bf0c-4e1b-823d-ac2beb432b75.jpg?v=1779992638
+  Price: 5,49 € EUR
 - [Mega Schlapor ex PFL 128 Fatale Flammen kaufen | Sammelsucht](https://sammelsucht-shop.de/products/mega-schlapor-ex-pfl-128-fatale-flammen-pokemon-karte-deutsch-near-mint): Mega Schlapor ex PFL 128 Fatale Flammen (Deutsch) jetzt bei Sammelsucht sichern! ✓ Geprüfter Zustand ✓ Schneller Versand aus Deutschland ✓ Kombiversand
   Updated: 2026-12-18T23:03:30Z
   Vendor: Sammelsucht
@@ -275,6 +533,13 @@
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1045/8726/4331/files/57_d094b065-0a90-4320-89bf-3e5e23934b4e.jpg?v=1779992641
   Price: 18,99 € EUR
+- [Roserade LOR TG02 Verlorener Ursprung kaufen | Sammelsucht](https://sammelsucht-shop.de/products/roserade-lor-tg02-verlorener-ursprung-pokemon-karte-deutsch-near-mint): Roserade LOR TG02 Verlorener Ursprung (Deutsch) jetzt bei Sammelsucht sichern! ✓ Geprüfter Zustand ✓ Schneller Versand aus Deutschland ✓ Kombiversand
+  Updated: 2026-12-20T17:37:48Z
+  Vendor: Sammelsucht
+  Product Type: Sammelkarte
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/1045/8726/4331/files/57_4205b87d-bb1e-493c-b35f-6c017a3e810b.jpg?v=1779992653
+  Price: 3,94 € EUR
 - [Melanies Überzeugung CRE 216 Schaurige Herrschaft kaufen | Sammelsucht](https://sammelsucht-shop.de/products/melanies-uberzeugung-cre-216-schaurige-herrschaft-pokemon-karte-deutsch-near-min): Melanies Überzeugung CRE 216 Schaurige Herrschaft Pokémon Karte Deutsch Near Min – bei Sammelsucht sorgfältig geprüft und sicher verpackt, Versand aus Deutschland. 🔎 Hinweis zu den Produktbildern Bei Angeboten mit mehreren verfügbaren Exemplaren kann die gelieferte Karte geringfügig vom Produktbild abweichen. Du erhältst aber immer dieselbe Edition, Kartennummer, Sprache und den angegebenen Zustand. 📦 Versand & Kombiversand Jede Karte wird sorgfältig geprüft und sicher verpackt. Bei mehreren Artikeln versenden wir selbstverständlich im Kombiversand. ⭐ Weitere Karten entdecken Schau gerne in unserem Shop vorbei – wir listen laufend neue Pokémon-Einzelkarten, Promos und Sammlerstücke. ⚠️ Nicht für Kinder unter 3 Jahren geeignet. Erstickungsgefahr durch verschluckbare Kleinteile.
   Updated: 2026-12-19T18:41:45Z
   Vendor: Sammelsucht
@@ -282,6 +547,13 @@
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1045/8726/4331/files/57_3ee2ac0f-61cf-4c44-aa5c-1a2330363529.jpg?v=1779992658
   Price: 7,99 € EUR
+- [Kecleon SSP 213 Stürmische Funken kaufen | Sammelsucht](https://sammelsucht-shop.de/products/kecleon-ssp-213-sturmische-funken-pokemon-karte-deutsch-near-mint): Kecleon SSP 213 Stürmische Funken (Deutsch) jetzt bei Sammelsucht sichern! ✓ Geprüfter Zustand ✓ Schneller Versand aus Deutschland ✓ Kombiversand
+  Updated: 2026-12-20T17:37:37Z
+  Vendor: Sammelsucht
+  Product Type: Sammelkarte
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/1045/8726/4331/files/57_98cd1831-2b86-45a5-8d5a-6ad1746454a5.jpg?v=1779992666
+  Price: 6,00 € EUR
 - [Frida SIT 204 Silberne Sturmwinde kaufen | Sammelsucht](https://sammelsucht-shop.de/products/frida-sit-204-silberne-sturmwinde-pokemon-karte-deutsch-near-mint): Frida SIT 204 Silberne Sturmwinde (Deutsch) jetzt bei Sammelsucht sichern! ✓ Geprüfter Zustand ✓ Schneller Versand aus Deutschland ✓ Kombiversand
   Updated: 2026-12-19T18:33:01Z
   Vendor: Sammelsucht
@@ -289,6 +561,13 @@
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1045/8726/4331/files/57_9cd68bcc-886b-4adb-b914-a2ee3c7bc0e1.jpg?v=1779992669
   Price: 6,49 € EUR
+- [Echnatoll 123/082 Illustration Rare Weiße Flammen kaufen | Sammelsucht](https://sammelsucht-shop.de/products/echnatoll-123-082-illustration-rare-weisse-flammen-de-nm-pokemon): Echnatoll 123/082 Illustration Rare Weiße Flammen (Deutsch) jetzt bei Sammelsucht sichern! ✓ Geprüfter Zustand ✓ Schneller Versand aus Deutschland ✓ Kombiversand
+  Updated: 2026-12-20T17:12:17Z
+  Vendor: Sammelsucht
+  Product Type: Sammelkarte
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/1045/8726/4331/files/57_ff34fdc4-f42a-4101-b406-bc2ce568828c.jpg?v=1779992671
+  Price: 49,99 € EUR
 - [Galar-Gorgasonn V CPA 71 Weg des Champs kaufen | Sammelsucht](https://sammelsucht-shop.de/products/galar-gorgasonn-v-cpa-71-weg-des-champs-pokemon-karte-deutsch-near-mint): Galar-Gorgasonn V CPA 71 Weg des Champs (Deutsch) jetzt bei Sammelsucht sichern! ✓ Geprüfter Zustand ✓ Schneller Versand aus Deutschland ✓ Kombiversand
   Updated: 2026-12-20T00:02:46Z
   Vendor: Sammelsucht
@@ -296,6 +575,13 @@
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1045/8726/4331/files/2086224085.jpg?v=1784648578
   Price: 3,49 € EUR
+- [Mortcha TWM 171 Maskerade im Zwielicht kaufen | Sammelsucht](https://sammelsucht-shop.de/products/mortcha-twm-171-maskerade-im-zwielicht-pokemon-karte-deutsch-near-mint): Mortcha TWM 171 Maskerade im Zwielicht (Deutsch) jetzt bei Sammelsucht sichern! ✓ Geprüfter Zustand ✓ Schneller Versand aus Deutschland ✓ Kombiversand
+  Updated: 2026-12-20T15:21:15Z
+  Vendor: Sammelsucht
+  Product Type: Sammelkarte
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/1045/8726/4331/files/karte_370.jpg?v=1792266376
+  Price: 4,49 € EUR
 - [Feelinara VMAX EVS 075 Drachenwandel kaufen | Sammelsucht](https://sammelsucht-shop.de/products/feelinara-vmax-evs-075-drachenwandel-pokemon-karte-deutsch-near-mint): Feelinara VMAX EVS 075 Drachenwandel (Deutsch) jetzt bei Sammelsucht sichern! ✓ Geprüfter Zustand ✓ Schneller Versand aus Deutschland ✓ Kombiversand
   Updated: 2026-12-19T23:51:31Z
   Vendor: Sammelsucht
@@ -317,6 +603,13 @@
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1045/8726/4331/files/karte_002_ed564ef1-56b6-4aad-b3b4-b155bd6eaab7.jpg?v=1792230568
   Price: 3,99 € EUR
+- [Skarabaks PAL 215 Entwicklungen in Paldea kaufen | Sammelsucht](https://sammelsucht-shop.de/products/skarabaks-pal-215-entwicklungen-in-paldea-pokemon-karte-deutsch-near-mint): Skarabaks PAL 215 Entwicklungen in Paldea (Deutsch) jetzt bei Sammelsucht sichern! ✓ Geprüfter Zustand ✓ Schneller Versand aus Deutschland ✓ Kombiversand
+  Updated: 2026-12-20T17:38:30Z
+  Vendor: Sammelsucht
+  Product Type: Sammelkarte
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/1045/8726/4331/files/57_8a4cf530-3127-4c37-b86e-5bfceeb51cf5.jpg?v=1779992744
+  Price: 6,00 € EUR
 - [Ciphermaniacs Decodierung TEF 198 Gewalten der Zeit kaufen | Sammelsucht](https://sammelsucht-shop.de/products/ciphermaniacs-decodierung-198-162-ultra-rare-gewalten-der-zeit-de-nm-pokemon): Ciphermaniacs Decodierung 198/162 Ultra Rare Gewalten der Zeit DE NM Pokémon – bei Sammelsucht sorgfältig geprüft und sicher verpackt, Versand aus Deutschland. 🔎 Hinweis zu den Produktbildern Bei Angeboten mit mehreren verfügbaren Exemplaren kann die gelieferte Karte geringfügig vom Produktbild abweichen. Du erhältst aber immer dieselbe Edition, Kartennummer, Sprache und den angegebenen Zustand. 📦 Versand & Kombiversand Jede Karte wird sorgfältig geprüft und sicher verpackt. Bei mehreren Artikeln versenden wir selbstverständlich im Kombiversand. ⭐ Weitere Karten entdecken Schau gerne in unserem Shop vorbei – wir listen laufend neue Pokémon-Einzelkarten, Promos und Sammlerstücke. ⚠️ Nicht für Kinder unter 3 Jahren geeignet. Erstickungsgefahr durch verschluckbare Kleinteile.
   Updated: 2026-12-19T23:50:51Z
   Vendor: Sammelsucht
@@ -331,6 +624,27 @@
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1045/8726/4331/files/karte_124_7aa2b329-017a-4961-b9c6-c5ed7c76574b.jpg?v=1785640795
   Price: 3,81 € EUR
+- [Galar-Mauzinger SHF SV87 Glänzendes Schicksal kaufen | Sammelsucht](https://sammelsucht-shop.de/products/galar-mauzinger-sv087-sv122-shiny-rare-glanzendes-schicksal-de-nm-pokemon): Galar-Mauzinger SV087/SV122 Shiny Rare Glänzendes Schicksal DE NM Pokémon – bei Sammelsucht sorgfältig geprüft und sicher verpackt, Versand aus Deutschland. 🔎 Hinweis zu den Produktbildern Bei Angeboten mit mehreren verfügbaren Exemplaren kann die gelieferte Karte geringfügig vom Produktbild abweichen. Du erhältst aber immer dieselbe Edition, Kartennummer, Sprache und den angegebenen Zustand. 📦 Versand & Kombiversand Jede Karte wird sorgfältig geprüft und sicher verpackt. Bei mehreren Artikeln versenden wir selbstverständlich im Kombiversand. ⭐ Weitere Karten entdecken Schau gerne in unserem Shop vorbei – wir listen laufend neue Pokémon-Einzelkarten, Promos und Sammlerstücke. ⚠️ Nicht für Kinder unter 3 Jahren geeignet. Erstickungsgefahr durch verschluckbare Kleinteile.
+  Updated: 2026-12-20T19:40:15Z
+  Vendor: Sammelsucht
+  Product Type: Sammelkarte
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/1045/8726/4331/files/57_a6301254-ec6b-48fb-8582-bf2a8ea4a81d.jpg?v=1779992768
+  Price: 5,49 € EUR
+- [Voltrel 145/091 Shiny Rare Paldeas Schicksale kaufen | Sammelsucht](https://sammelsucht-shop.de/products/voltrel-145-091-shiny-rare-paldeas-schicksale-de-nm-pokemon): Voltrel 145/091 Shiny Rare Paldeas Schicksale (Deutsch) jetzt bei Sammelsucht sichern! ✓ Geprüfter Zustand ✓ Schneller Versand aus Deutschland ✓ Kombiversand
+  Updated: 2026-12-20T19:40:23Z
+  Vendor: Sammelsucht
+  Product Type: Sammelkarte
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/1045/8726/4331/files/57_0813e9c8-d3ca-497f-80a3-88121df5984c.jpg?v=1779992778
+  Price: 3,43 € EUR
+- [Togedemaru 104/094 Illustration Rare Fatale Flammen kaufen | Sammelsucht](https://sammelsucht-shop.de/products/togedemaru-104-094-illustration-rare-fatale-flammen-de-nm-pokemon): Togedemaru 104/094 Illustration Rare Fatale Flammen (Deutsch) jetzt bei Sammelsucht sichern! ✓ Geprüfter Zustand ✓ Schneller Versand aus Deutschland ✓ Kombiversand
+  Updated: 2026-12-20T17:38:34Z
+  Vendor: Sammelsucht
+  Product Type: Sammelkarte
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/1045/8726/4331/files/57_b0fcf7d9-106d-465d-a4c4-4327ecabb75e.jpg?v=1779992784
+  Price: 3,43 € EUR
 - [Stadionruine LOR 215 Verlorener Ursprung kaufen | Sammelsucht](https://sammelsucht-shop.de/products/stadionruine-215-196-secret-rare-verlorener-ursprung-de-nm-pokemon): Stadionruine 215/196 Secret Rare Verlorener Ursprung DE NM Pokémon – bei Sammelsucht sorgfältig geprüft und sicher verpackt, Versand aus Deutschland. 🔎 Hinweis zu den Produktbildern Bei Angeboten mit mehreren verfügbaren Exemplaren kann die gelieferte Karte geringfügig vom Produktbild abweichen. Du erhältst aber immer dieselbe Edition, Kartennummer, Sprache und den angegebenen Zustand. 📦 Versand & Kombiversand Jede Karte wird sorgfältig geprüft und sicher verpackt. Bei mehreren Artikeln versenden wir selbstverständlich im Kombiversand. ⭐ Weitere Karten entdecken Schau gerne in unserem Shop vorbei – wir listen laufend neue Pokémon-Einzelkarten, Promos und Sammlerstücke. ⚠️ Nicht für Kinder unter 3 Jahren geeignet. Erstickungsgefahr durch verschluckbare Kleinteile.
   Updated: 2026-12-18T22:26:30Z
   Vendor: Sammelsucht
@@ -338,6 +652,13 @@
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1045/8726/4331/files/57_2daf39cd-bf6c-48fc-a7be-35c6237e6081.jpg?v=1779992791
   Price: 5,49 € EUR
+- [Kappalores PFL 095 Fatale Flammen kaufen | Sammelsucht](https://sammelsucht-shop.de/products/kappalores-095-094-illustration-rare-fatale-flammen-de-nm-pokemon): Kappalores 095/094 Illustration Rare Fatale Flammen DE NM Pokémon – bei Sammelsucht sorgfältig geprüft und sicher verpackt, Versand aus Deutschland. 🔎 Hinweis zu den Produktbildern Bei Angeboten mit mehreren verfügbaren Exemplaren kann die gelieferte Karte geringfügig vom Produktbild abweichen. Du erhältst aber immer dieselbe Edition, Kartennummer, Sprache und den angegebenen Zustand. 📦 Versand & Kombiversand Jede Karte wird sorgfältig geprüft und sicher verpackt. Bei mehreren Artikeln versenden wir selbstverständlich im Kombiversand. ⭐ Weitere Karten entdecken Schau gerne in unserem Shop vorbei – wir listen laufend neue Pokémon-Einzelkarten, Promos und Sammlerstücke. ⚠️ Nicht für Kinder unter 3 Jahren geeignet. Erstickungsgefahr durch verschluckbare Kleinteile.
+  Updated: 2026-12-20T15:09:04Z
+  Vendor: Sammelsucht
+  Product Type: Sammelkarte
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/1045/8726/4331/files/57_bba14116-27c1-45ec-9aa4-d4b9e9108926.jpg?v=1779992793
+  Price: 2,99 € EUR
 - [Cassiopeia SFA 086 Nebel der Sagen kaufen | Sammelsucht](https://sammelsucht-shop.de/products/cassiopeia-086-064-ultra-rare-nebel-der-sagen-de-nm-pokemon): Cassiopeia 086/064 Ultra Rare Nebel der Sagen DE NM Pokémon – bei Sammelsucht sorgfältig geprüft und sicher verpackt, Versand aus Deutschland. 🔎 Hinweis zu den Produktbildern Bei Angeboten mit mehreren verfügbaren Exemplaren kann die gelieferte Karte geringfügig vom Produktbild abweichen. Du erhältst aber immer dieselbe Edition, Kartennummer, Sprache und den angegebenen Zustand. 📦 Versand & Kombiversand Jede Karte wird sorgfältig geprüft und sicher verpackt. Bei mehreren Artikeln versenden wir selbstverständlich im Kombiversand. ⭐ Weitere Karten entdecken Schau gerne in unserem Shop vorbei – wir listen laufend neue Pokémon-Einzelkarten, Promos und Sammlerstücke. ⚠️ Nicht für Kinder unter 3 Jahren geeignet. Erstickungsgefahr durch verschluckbare Kleinteile.
   Updated: 2026-12-19T19:46:06Z
   Vendor: Sammelsucht
@@ -345,6 +666,27 @@
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1045/8726/4331/files/57_c8743156-2a98-4589-9c6d-d342a5d3499f.jpg?v=1779992802
   Price: 3,00 € EUR
+- [Castellith PAR 183 Paradoxrift kaufen | Sammelsucht](https://sammelsucht-shop.de/products/castellith-par-183-paradoxrift-pokemon-karte-deutsch-near-mint): Castellith PAR 183 Paradoxrift (Deutsch) jetzt bei Sammelsucht sichern! ✓ Geprüfter Zustand ✓ Schneller Versand aus Deutschland ✓ Kombiversand
+  Updated: 2026-12-20T17:36:45Z
+  Vendor: Sammelsucht
+  Product Type: Sammelkarte
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/1045/8726/4331/files/57_62cc2410-74ae-4d67-959e-9ae9d6656bd7.jpg?v=1779992815
+  Price: 4,46 € EUR
+- [Somnivora BLK 117 Schwarze Blitze kaufen | Sammelsucht](https://sammelsucht-shop.de/products/somnivora-blk-117-schwarze-blitze-pokemon-karte-deutsch-near-mint): Somnivora BLK 117 Schwarze Blitze (Deutsch) jetzt bei Sammelsucht sichern! ✓ Geprüfter Zustand ✓ Schneller Versand aus Deutschland ✓ Kombiversand
+  Updated: 2026-12-20T17:40:17Z
+  Vendor: Sammelsucht
+  Product Type: Sammelkarte
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/1045/8726/4331/files/57_47472b9c-89fa-4c96-9520-a6f45011f99d.jpg?v=1779992830
+  Price: 15,80 € EUR
+- [Hisui-Voltobal CRZ GG01 Zenit der Könige kaufen | Sammelsucht](https://sammelsucht-shop.de/products/hisui-voltobal-crz-gg01-zenit-der-konige-pokemon-karte-deutsch-near-mint): Hisui-Voltobal CRZ GG01 Zenit der Könige (Deutsch) jetzt bei Sammelsucht sichern! ✓ Geprüfter Zustand ✓ Schneller Versand aus Deutschland ✓ Kombiversand
+  Updated: 2026-12-20T17:36:53Z
+  Vendor: Sammelsucht
+  Product Type: Sammelkarte
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/1045/8726/4331/files/57_a2c12b20-727b-487e-aa59-5857a9e287e4.jpg?v=1779992832
+  Price: 10,64 € EUR
 [List Continued](https://sammelsucht-shop.de/a/llms-agent/llms.txt?shop=d0wkdt-vw.myshopify.com&type=PRODUCTS&cursor=eyJsYXN0X2lkIjoxNTc2MTcxNjk2OTgwMywibGFzdF92YWx1ZSI6IjE1NzYxNzE2OTY5ODAzIn0%3D)
 
 ## Collections
