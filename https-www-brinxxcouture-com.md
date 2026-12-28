@@ -6,7 +6,7 @@
 - Timezone: America/New_York
 - Created At: 2022-09-21T14:43:25Z
 - Contact Email: support@brinxxcouture.com
-- Updated At: 2026-12-20T01:01:51.543Z
+- Updated At: 2026-12-28T00:56:04.386Z
 
 ## Products
 
@@ -109,7 +109,7 @@
     Availability: Available
     Price: $79.99 USD
 - [Bodycon Sweater Dress With Knot Detail](https://www.brinxxcouture.com/products/bba2-24-bwd92223x-id-55591a): Bodycon Sweater Dress With Knot Detail. Dresses for Women Bodycon Sweater Dress With Knot Detail Plus Size. Affordable Luxury Free Shipping. Brinxx Couture
-  Updated: 2026-12-16T16:37:33Z
+  Updated: 2026-12-23T00:40:09Z
   Vendor: Brinxx Couture
   Product Type: Default
   Availability: Available
@@ -603,7 +603,7 @@
   Image: https://cdn.shopify.com/s/files/1/0625/5509/5222/files/Silver-Moissanite-Tennis-Bracelet-Brinxx-Couture-2353.jpg?v=1709271051
   Price: $250.00 USD
 - [1 Carat Moissanite Heart Ring](https://www.brinxxcouture.com/products/lifelong-journey-1-carat-moissanite-heart-ring): Stunning 1 carat Moissanite heart ring in platinum-plated sterling silver. Comes with certificate of authenticity and limited warranty. Perfect for any occasion.
-  Updated: 2026-12-16T16:37:39Z
+  Updated: 2026-12-23T12:59:30Z
   Vendor: Brinxx Couture
   Product Type: 
   Availability: Available
@@ -637,14 +637,14 @@
     Image: https://cdn.shopify.com/s/files/1/0625/5509/5222/files/1-Carat-Moissanite-Heart-Ring-Brinxx-Couture-7936.jpg?v=1730298377
     Price: $199.99 USD
 - [1 Carat Moissanite Heart Pendant Necklace - Brinxx Couture](https://www.brinxxcouture.com/products/1-carat-moissanite-heart-pendant-necklace): This stunning necklace features a 1 carat heart-shaped moissanite stone that sparkles brilliantly. The pendant is crafted in 925 sterling silver and plated with platinum for a luxurious finish. The necklace comes with a 16-inch chain and an additional 2-inch extension chain, so you can wear it at the length that best suits you. This necklace is the perfect gift for a special occasion or simply to show your loved one how much you care.
-  Updated: 2026-12-16T16:37:40Z
+  Updated: 2026-12-23T12:59:27Z
   Vendor: Brinxx Couture
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0625/5509/5222/files/1-Carat-Moissanite-Heart-Pendant-Necklace-Brinxx-Couture-5021.jpg?v=1730298398
   Price: $199.99 USD
 - [Sterling Silver Cross Moissanite Necklace - Brinxx Couture](https://www.brinxxcouture.com/products/sterling-silver-cross-moissanite-necklace): Embrace your faith with our Sterling Silver Cross Moissanite Necklace! Made with high-quality sterling silver and sparkling moissanite stones, a stylish symbol.
-  Updated: 2026-12-16T16:37:40Z
+  Updated: 2026-12-25T17:21:35Z
   Vendor: Brinxx Couture
   Product Type: 
   Availability: Available
