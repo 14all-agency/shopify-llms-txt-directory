@@ -6,12 +6,12 @@
 - Timezone: Asia/Tokyo
 - Created At: 2026-02-05T00:34:10Z
 - Contact Email: shichifuku@7fukut.jp
-- Updated At: 2026-12-20T01:08:36.839Z
+- Updated At: 2026-12-28T00:57:32.330Z
 
 ## Products
 
 - [ホテルリゾート ハンドタオル](https://shichifuku-towel.com/products/001363100): 耐久性に優れた高級ホテル仕様。さっぱりとした清潔感のある肌触り。やわらかな色から都会的でシックな色まで豊富なカラーをご用意しました。認定番号：第２００８－０２８号
-  Updated: 2026-12-17T08:54:31Z
+  Updated: 2026-12-25T05:50:36Z
   Vendor: 七福タオル公式通販｜今治タオル オンラインショップ
   Product Type: 
   Availability: Available
@@ -81,7 +81,7 @@
     Image: https://cdn.shopify.com/s/files/1/0946/0603/3197/files/1_657f4a9c-b016-459c-ab7c-d5577b67853e.jpg?v=1789354790
     Price: ￥1,100.00 JPY
 - [ホテルリゾート フェイスタオル](https://shichifuku-towel.com/products/001363001): 耐久性に優れた高級ホテル仕様。さっぱりとした清潔感のある肌触り。やわらかな色から都会的でシックな色まで豊富なカラーをご用意しました。認定番号：第２００８－０２８号
-  Updated: 2026-12-19T11:26:51Z
+  Updated: 2026-12-26T02:05:45Z
   Vendor: 七福タオル公式通販｜今治タオル オンラインショップ
   Product Type: 
   Availability: Available
@@ -99,7 +99,7 @@
     Image: https://cdn.shopify.com/s/files/1/0946/0603/3197/files/1_6b66f5d1-7ca6-446b-a5b7-524a45a4f97d.jpg?v=1789355011
     Price: ￥2,200.00 JPY
   - [ライトベージュ](https://shichifuku-towel.com/products/001363001?variant=52348206743853)
-    Availability: Available
+    Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/0946/0603/3197/files/1_8aa4c138-85b6-4e52-9cd7-6ebec0458261.jpg?v=1789355048
     Price: ￥2,200.00 JPY
   - [ライトグレー](https://shichifuku-towel.com/products/001363001?variant=52348206776621)
@@ -131,7 +131,7 @@
     Image: https://cdn.shopify.com/s/files/1/0946/0603/3197/files/1_92d9d905-ef65-4f07-a774-f8984a54f5af.jpg?v=1789355111
     Price: ￥2,200.00 JPY
   - [バイオレットブルー](https://shichifuku-towel.com/products/001363001?variant=52348207005997)
-    Availability: Available
+    Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/0946/0603/3197/files/1_81402e7e-edca-4a89-ba96-e2cd21515082.jpg?v=1789355122
     Price: ￥2,200.00 JPY
   - [ワインレッド](https://shichifuku-towel.com/products/001363001?variant=52348207038765)
@@ -143,7 +143,7 @@
     Image: https://cdn.shopify.com/s/files/1/0946/0603/3197/files/1_bb690406-4701-4151-b82c-2ce0c0930032.jpg?v=1789355139
     Price: ￥2,200.00 JPY
 - [ホテルリゾート バスタオル](https://shichifuku-towel.com/products/001363002): 耐久性に優れた高級ホテル仕様。さっぱりとした清潔感のある肌触り。やわらかな色から都会的でシックな色まで豊富なカラーをご用意しました。認定番号：第２００８－０２８号
-  Updated: 2026-12-18T03:14:06Z
+  Updated: 2026-12-26T02:05:46Z
   Vendor: 七福タオル公式通販｜今治タオル オンラインショップ
   Product Type: 
   Availability: Available
@@ -177,7 +177,7 @@
     Image: https://cdn.shopify.com/s/files/1/0946/0603/3197/files/1_c6037ece-3c68-4d88-8f6c-2f5f36812f6b.jpg?v=1789353914
     Price: ￥5,500.00 JPY
   - [オフホワイト](https://shichifuku-towel.com/products/001363002?variant=52348207333677)
-    Availability: Not Available
+    Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0946/0603/3197/files/1_05d2cd23-de73-4315-a407-f8fda3357093.jpg?v=1789353920
     Price: ￥5,500.00 JPY
   - [ペールブルー](https://shichifuku-towel.com/products/001363002?variant=52348207366445)
@@ -208,7 +208,7 @@
     Availability: Not Available
     Price: ￥5,500.00 JPY
 - [ホテルリゾート バスマット](https://shichifuku-towel.com/products/001363003): 耐久性に優れた高級ホテル仕様。さっぱりとした清潔感のある肌触り。やわらかな色から都会的でシックな色まで豊富なカラーをご用意しました。認定番号：第２００８－０２８号
-  Updated: 2026-12-18T01:06:16Z
+  Updated: 2026-12-25T23:50:35Z
   Vendor: 七福タオル公式通販｜今治タオル オンラインショップ
   Product Type: 
   Availability: Available
@@ -242,7 +242,7 @@
     Image: https://cdn.shopify.com/s/files/1/0946/0603/3197/files/1_1a6b1360-b5f0-439d-a844-7d21f1cd1496.jpg?v=1789354250
     Price: ￥3,300.00 JPY
   - [オリーブグレー](https://shichifuku-towel.com/products/001363003?variant=52348207694125)
-    Availability: Available
+    Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/0946/0603/3197/files/1_0c0cf91d-0bdb-4d96-9c7f-4742815b0f3d.jpg?v=1789354264
     Price: ￥3,300.00 JPY
   - [オフホワイト](https://shichifuku-towel.com/products/001363003?variant=52348207726893)
@@ -278,7 +278,7 @@
     Image: https://cdn.shopify.com/s/files/1/0946/0603/3197/files/1_711408b8-2f9a-4fcf-91b0-35a145836b5f.jpg?v=1789354385
     Price: ￥3,300.00 JPY
 - [ホテルリゾート プチバスマット](https://shichifuku-towel.com/products/001363005): 耐久性に優れた高級ホテル仕様。さっぱりとした清潔感のある肌触り。やわらかな色から都会的でシックな色まで豊富なカラーをご用意しました。認定番号：第２００８－０２８号
-  Updated: 2026-12-18T02:12:06Z
+  Updated: 2026-12-27T21:21:35Z
   Vendor: 七福タオル公式通販｜今治タオル オンラインショップ
   Product Type: 
   Availability: Available
@@ -345,7 +345,7 @@
     Availability: Not Available
     Price: ￥2,200.00 JPY
 - [ホテルリゾート スポーツタオル](https://shichifuku-towel.com/products/001363006): 耐久性に優れた高級ホテル仕様。さっぱりとした清潔感のある肌触り。やわらかな色から都会的でシックな色まで豊富なカラーをご用意しました。認定番号：第２００８－０２８号
-  Updated: 2026-12-18T01:05:46Z
+  Updated: 2026-12-24T00:20:36Z
   Vendor: 七福タオル公式通販｜今治タオル オンラインショップ
   Product Type: 
   Availability: Available
@@ -395,11 +395,11 @@
     Image: https://cdn.shopify.com/s/files/1/0946/0603/3197/files/1_619ab4e9-8ab3-4d7a-a673-c1163990e72c.jpg?v=1789353590
     Price: ￥2,750.00 JPY
   - [ブラウン](https://shichifuku-towel.com/products/001363006?variant=52348208808237)
-    Availability: Available
+    Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/0946/0603/3197/files/1_d6b910b7-2e95-4240-929b-0534a91004da.jpg?v=1789353619
     Price: ￥2,750.00 JPY
 - [ノーヴィ ハンドタオル](https://shichifuku-towel.com/products/004534100): 細番手の糸を使用したやさしい肌触りと、軽い使い心地が特徴。薄手で持ち運びや収納の際もかさばらず、便利で実用的なタオルです。やわらかで上品なカラーをご用意しました。認定番号：第２０１７－１５５２号
-  Updated: 2026-12-18T22:40:15Z
+  Updated: 2026-12-25T05:50:31Z
   Vendor: 七福タオル公式通販｜今治タオル オンラインショップ
   Product Type: 
   Availability: Available
@@ -453,13 +453,13 @@
     Image: https://cdn.shopify.com/s/files/1/0946/0603/3197/files/1_5ed94df7-1e19-4e25-9754-4c423772fe88.jpg?v=1789454123
     Price: ￥550.00 JPY
 - [ノーヴィ フェイスタオル](https://shichifuku-towel.com/products/004534001): 細番手の糸を使用したやさしい肌触りと、軽い使い心地が特徴。薄手で持ち運びや収納の際もかさばらず、便利で実用的なタオルです。やわらかで上品なカラーをご用意しました。認定番号：第２０１７－１５５２号
-  Updated: 2026-12-18T22:16:55Z
+  Updated: 2026-12-26T02:05:32Z
   Vendor: 七福タオル公式通販｜今治タオル オンラインショップ
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0946/0603/3197/files/FT_d397560b-f055-4a5d-a256-20c66bd2efff.jpg?v=1789454238
   - [バーミリオン](https://shichifuku-towel.com/products/004534001?variant=52348209266989)
-    Availability: Not Available
+    Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0946/0603/3197/files/1_9be41e88-6410-4cd3-9e30-e81d23506449.jpg?v=1789454257
     Price: ￥1,100.00 JPY
   - [プルシャンブルー](https://shichifuku-towel.com/products/004534001?variant=52348209299757)
@@ -507,7 +507,7 @@
     Image: https://cdn.shopify.com/s/files/1/0946/0603/3197/files/1_cef654ee-6526-4478-8bf3-bdc327332572.jpg?v=1789454380
     Price: ￥1,100.00 JPY
 - [ノーヴィ バスタオル](https://shichifuku-towel.com/products/004534002): 細番手の糸を使用したやさしい肌触りと、軽い使い心地が特徴。薄手で持ち運びや収納の際もかさばらず、便利で実用的なタオルです。やわらかで上品なカラーをご用意しました。認定番号：第２０１７－１５５２号
-  Updated: 2026-12-18T22:16:56Z
+  Updated: 2026-12-24T23:50:36Z
   Vendor: 七福タオル公式通販｜今治タオル オンラインショップ
   Product Type: 
   Availability: Available
@@ -579,7 +579,7 @@
     Image: https://cdn.shopify.com/s/files/1/0946/0603/3197/files/1_128b5cad-69ad-4a4a-9d58-ca60a448be84.jpg?v=1789359947
     Price: ￥2,200.00 JPY
 - [ボニー ハンカチタオル](https://shichifuku-towel.com/products/005341004): フェアトレードのオーガニックコットンを使用したラインナップ。異国情緒漂うカラフルなカラーをモダンなヘリンボーン柄に落とし込んだ表面と、シンプル使いもできる裏面の奥深いカラーをお楽しみください。本製品はｂｉｏＲｅプロジェクトのオーガニックコットンを使用しています。ｂｉｏＲｅプロジェクトとは…スイスのＲｅｍｅｉ社が１９９１年からインドとタンザニアで行っているプロジェクトです。生産利益の一部と寄付金を「ｂｉｏＲｅ基金」として、生産者と地域を支援しています。 認定番号：第２０２３－１０５６号
-  Updated: 2026-12-17T08:54:34Z
+  Updated: 2026-12-22T00:46:46Z
   Vendor: 七福タオル公式通販｜今治タオル オンラインショップ
   Product Type: 
   Availability: Available
@@ -633,7 +633,7 @@
     Image: https://cdn.shopify.com/s/files/1/0946/0603/3197/files/1_86e93c40-93a0-41b8-9ffd-b88cce02ba2f.jpg?v=1789360115
     Price: ￥880.00 JPY
 - [マジョリカ フェイスタオル](https://shichifuku-towel.com/products/005704001): ふっくら無撚糸と杢糸での多彩な織りあがり。凹凸感が魅力の英国ヴィクトリア朝のタイル柄。 認定番号：第２０２５－１８９２号
-  Updated: 2026-12-17T08:54:35Z
+  Updated: 2026-12-23T10:42:52Z
   Vendor: 七福タオル公式通販｜今治タオル オンラインショップ
   Product Type: 
   Availability: Available
@@ -661,7 +661,7 @@
     Image: https://cdn.shopify.com/s/files/1/0946/0603/3197/files/1_0d0f003f-2d3f-4a0e-b61f-66cbabaa1b79.jpg?v=1789360208
     Price: ￥4,950.00 JPY
 - [マジョリカ ハンカチタオル](https://shichifuku-towel.com/products/005704004): ふっくら無撚糸と杢糸での多彩な織りあがり。凹凸感が魅力の英国ヴィクトリア朝のタイル柄。 認定番号：第２０２５－１８９２号
-  Updated: 2026-12-17T08:54:36Z
+  Updated: 2026-12-27T10:58:26Z
   Vendor: 七福タオル公式通販｜今治タオル オンラインショップ
   Product Type: 
   Availability: Available
@@ -689,7 +689,7 @@
     Image: https://cdn.shopify.com/s/files/1/0946/0603/3197/files/1_5f56aa6f-c66c-4c0f-b4dc-ef379660fcad.jpg?v=1789360397
     Price: ￥1,100.00 JPY
 - [モニ フェイスタオル](https://shichifuku-towel.com/products/005717001): ６色の糸を組み合わせた色とりどりの花々。ふんわりと咲くやわらかな風合いのジャガード織りです。 認定番号：第２０２５－１９６５号
-  Updated: 2026-12-18T22:40:16Z
+  Updated: 2026-12-26T02:05:37Z
   Vendor: 七福タオル公式通販｜今治タオル オンラインショップ
   Product Type: 
   Availability: Available
@@ -703,7 +703,7 @@
     Image: https://cdn.shopify.com/s/files/1/0946/0603/3197/files/1_b70ae1c8-4fa1-43ac-89dd-b18d0726cdda.jpg?v=1789457360
     Price: ￥2,200.00 JPY
 - [モニ バスタオル](https://shichifuku-towel.com/products/005717002): ６色の糸を組み合わせた色とりどりの花々。ふんわりと咲くやわらかな風合いのジャガード織りです。 認定番号：第２０２５－１９６５号
-  Updated: 2026-12-17T08:54:36Z
+  Updated: 2026-12-25T08:50:26Z
   Vendor: 七福タオル公式通販｜今治タオル オンラインショップ
   Product Type: 
   Availability: Available
@@ -717,7 +717,7 @@
     Image: https://cdn.shopify.com/s/files/1/0946/0603/3197/files/1_02d861f4-57e9-441f-90d7-c92fed1422c7.jpg?v=1789457181
     Price: ￥4,950.00 JPY
 - [モニ ハンカチタオル](https://shichifuku-towel.com/products/005717004): ６色の糸を組み合わせた色とりどりの花々。ふんわりと咲くやわらかな風合いのジャガード織りです。 認定番号：第２０２５－１９６５号
-  Updated: 2026-12-17T23:50:46Z
+  Updated: 2026-12-27T10:58:26Z
   Vendor: 七福タオル公式通販｜今治タオル オンラインショップ
   Product Type: 
   Availability: Available
@@ -731,7 +731,7 @@
     Image: https://cdn.shopify.com/s/files/1/0946/0603/3197/files/1_b050ad0d-8487-4945-85c0-ffae44e36cc3.jpg?v=1789457237
     Price: ￥880.00 JPY
 - [モニ ハンドタオル](https://shichifuku-towel.com/products/005717100): ６色の糸を組み合わせた色とりどりの花々。ふんわりと咲くやわらかな風合いのジャガード織りです。 認定番号：第２０２５－１９６５号
-  Updated: 2026-12-17T08:54:37Z
+  Updated: 2026-12-25T23:35:37Z
   Vendor: 七福タオル公式通販｜今治タオル オンラインショップ
   Product Type: 
   Availability: Available
@@ -745,7 +745,7 @@
     Image: https://cdn.shopify.com/s/files/1/0946/0603/3197/files/1_b9360641-fa3e-4a5b-bc24-b619ea5569d3.jpg?v=1789457304
     Price: ￥1,100.00 JPY
 - [モニ 紙帯付きハンカチ](https://shichifuku-towel.com/products/005717255): ６色の糸を組み合わせた色とりどりの花々。ふんわりと咲くやわらかな風合いのジャガード織りです。 認定番号：第２０２５－１９６５号
-  Updated: 2026-12-17T08:54:37Z
+  Updated: 2026-12-21T07:11:05Z
   Vendor: 七福タオル公式通販｜今治タオル オンラインショップ
   Product Type: 
   Availability: Available
@@ -759,7 +759,7 @@
     Image: https://cdn.shopify.com/s/files/1/0946/0603/3197/files/1_94fe052a-7448-4e5d-afe5-b436c307d91e.jpg?v=1789633652
     Price: ￥880.00 JPY
 - [グラッド フェイスタオル](https://shichifuku-towel.com/products/005725001): “幸せを呼ぶ贈り物”をテーマに趣向を凝らしたギフトボックス柄。色彩を重ねたギンガムチェックがカラフルな彩りです。 認定番号：第２０２５－１９８３号
-  Updated: 2026-12-17T08:54:37Z
+  Updated: 2026-12-23T10:42:42Z
   Vendor: 七福タオル公式通販｜今治タオル オンラインショップ
   Product Type: 
   Availability: Available
@@ -787,7 +787,7 @@
     Image: https://cdn.shopify.com/s/files/1/0946/0603/3197/files/1_317819ea-c7a5-4282-9150-403aefeefa7f.jpg?v=1789351554
     Price: ￥3,850.00 JPY
 - [グラッド ハンカチタオル](https://shichifuku-towel.com/products/005725004): “幸せを呼ぶ贈り物”をテーマに趣向を凝らしたギフトボックス柄。色彩を重ねたギンガムチェックがカラフルな彩りです。 認定番号：第２０２５－１９８３号
-  Updated: 2026-12-17T08:54:38Z
+  Updated: 2026-12-27T10:58:36Z
   Vendor: 七福タオル公式通販｜今治タオル オンラインショップ
   Product Type: 
   Availability: Available
@@ -826,7 +826,7 @@
     Availability: Available
     Price: ￥770.00 JPY
 - [モダンリゾート ハンドタオル](https://shichifuku-towel.com/products/004028100): 甘撚糸を贅沢に使用したリッチなカラータオル。ボリューム感のあるふかふかな肌触りと抜群の吸水性で快適な使い心地。色選びからこだわって作りました。認定番号：第２０１４－１５２３号
-  Updated: 2026-12-17T08:54:39Z
+  Updated: 2026-12-26T02:05:45Z
   Vendor: 七福タオル公式通販｜今治タオル オンラインショップ
   Product Type: 
   Availability: Available
@@ -896,7 +896,7 @@
     Image: https://cdn.shopify.com/s/files/1/0946/0603/3197/files/1_ae27ac20-b3e8-4a19-a8ae-6e10977f82c6.jpg?v=1789362317
     Price: ￥1,100.00 JPY
 - [モダンリゾート フェイスタオル](https://shichifuku-towel.com/products/004028001): 甘撚糸を贅沢に使用したリッチなカラータオル。ボリューム感のあるふかふかな肌触りと抜群の吸水性で快適な使い心地。色選びからこだわって作りました。認定番号：第２０１４－１５２３号
-  Updated: 2026-12-17T23:35:47Z
+  Updated: 2026-12-26T02:05:46Z
   Vendor: 七福タオル公式通販｜今治タオル オンラインショップ
   Product Type: 
   Availability: Available
@@ -918,7 +918,7 @@
     Image: https://cdn.shopify.com/s/files/1/0946/0603/3197/files/1_1e67a38d-7e3f-4706-ae7b-fb907a28c2e7.jpg?v=1789362578
     Price: ￥2,200.00 JPY
   - [レッド](https://shichifuku-towel.com/products/004028001?variant=52348212248877)
-    Availability: Not Available
+    Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0946/0603/3197/files/1_d9d38fb8-dc9c-4b59-9198-72883f5a6ec4.jpg?v=1789362583
     Price: ￥2,200.00 JPY
   - [パープル](https://shichifuku-towel.com/products/004028001?variant=52348212281645)
@@ -966,7 +966,7 @@
     Image: https://cdn.shopify.com/s/files/1/0946/0603/3197/files/1_ff2b5d4e-3173-431c-8791-c388049a9b69.jpg?v=1789362767
     Price: ￥2,200.00 JPY
 - [モダンリゾート バスタオル](https://shichifuku-towel.com/products/004028002): 甘撚糸を贅沢に使用したリッチなカラータオル。ボリューム感のあるふかふかな肌触りと抜群の吸水性で快適な使い心地。色選びからこだわって作りました。認定番号：第２０１４－１５２３号
-  Updated: 2026-12-18T00:05:55Z
+  Updated: 2026-12-26T02:05:46Z
   Vendor: 七福タオル公式通販｜今治タオル オンラインショップ
   Product Type: 
   Availability: Available
@@ -1000,7 +1000,7 @@
     Image: https://cdn.shopify.com/s/files/1/0946/0603/3197/files/1_5b950e68-a64e-42ea-a458-80af486535af.jpg?v=1789361683
     Price: ￥5,500.00 JPY
   - [ミントグリーン](https://shichifuku-towel.com/products/004028002?variant=52348212904237)
-    Availability: Available
+    Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/0946/0603/3197/files/1_36211ee2-4bcc-4dc2-9224-b03475d2c152.jpg?v=1789361691
     Price: ￥5,500.00 JPY
   - [オフホワイト](https://shichifuku-towel.com/products/004028002?variant=52348212937005)
@@ -1016,7 +1016,7 @@
     Image: https://cdn.shopify.com/s/files/1/0946/0603/3197/files/1_615acda0-0df5-4fe3-8c58-84c44faa5848.jpg?v=1789361716
     Price: ￥5,500.00 JPY
   - [ローズピンク](https://shichifuku-towel.com/products/004028002?variant=52348213035309)
-    Availability: Available
+    Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/0946/0603/3197/files/1_2755de35-2697-4cda-810f-534a165a3a9b.jpg?v=1789361722
     Price: ￥5,500.00 JPY
   - [スモークオレンジ](https://shichifuku-towel.com/products/004028002?variant=52348213068077)
@@ -1036,7 +1036,7 @@
     Image: https://cdn.shopify.com/s/files/1/0946/0603/3197/files/1_b54a5632-4153-4816-a8bc-4404539e0a95.jpg?v=1789361752
     Price: ￥5,500.00 JPY
 - [モダンリゾート バスマット](https://shichifuku-towel.com/products/004028003): 甘撚糸を贅沢に使用したリッチなカラータオル。ボリューム感のあるふかふかな肌触りと抜群の吸水性で快適な使い心地。色選びからこだわって作りました。認定番号：第２０１４－１５２３号
-  Updated: 2026-12-18T02:50:41Z
+  Updated: 2026-12-25T23:50:35Z
   Vendor: 七福タオル公式通販｜今治タオル オンラインショップ
   Product Type: 
   Availability: Available
@@ -1106,7 +1106,7 @@
     Image: https://cdn.shopify.com/s/files/1/0946/0603/3197/files/1_8287e1e9-fed3-491e-9315-52a7016cb7cb.jpg?v=1789362038
     Price: ￥3,300.00 JPY
 - [モダンリゾート プチバスマット](https://shichifuku-towel.com/products/004028005): 甘撚糸を贅沢に使用したリッチなカラータオル。ボリューム感のあるふかふかな肌触りと抜群の吸水性で快適な使い心地。色選びからこだわって作りました。認定番号：第２０１４－１５２３号
-  Updated: 2026-12-18T01:05:58Z
+  Updated: 2026-12-25T23:35:36Z
   Vendor: 七福タオル公式通販｜今治タオル オンラインショップ
   Product Type: 
   Availability: Available
@@ -1176,7 +1176,7 @@
     Image: https://cdn.shopify.com/s/files/1/0946/0603/3197/files/1_e032a365-52d1-4098-94dd-6a03c478a1d5.jpg?v=1789363055
     Price: ￥2,200.00 JPY
 - [モダンリゾート スポーツタオル](https://shichifuku-towel.com/products/004028006): 甘撚糸を贅沢に使用したリッチなカラータオル。ボリューム感のあるふかふかな肌触りと抜群の吸水性で快適な使い心地。色選びからこだわって作りました。認定番号：第２０１４－１５２３号
-  Updated: 2026-12-17T08:54:40Z
+  Updated: 2026-12-24T00:05:47Z
   Vendor: 七福タオル公式通販｜今治タオル オンラインショップ
   Product Type: 
   Availability: Available
@@ -1246,7 +1246,7 @@
     Image: https://cdn.shopify.com/s/files/1/0946/0603/3197/files/1_8fe46c9e-8177-4d66-a8fe-ea1f19863f16.jpg?v=1789360687
     Price: ￥2,750.00 JPY
 - [ネオ・リバイブ クロス](https://shichifuku-towel.com/products/004356016): 残り糸を組み合わせて作った、環境にやさしい自然派タオル。２０２３年２月よりリニューアル。房をなくし、サイズを少し小さくすることにより、よりシンプルで使い勝手がよくなりました。通常のタオルの２倍の糸を使っていて、吸水性も抜群。生産ロットにより様々な色目を生み出す、一期一会のタオルです。
-  Updated: 2026-12-19T12:02:16Z
+  Updated: 2026-12-26T02:05:33Z
   Vendor: 七福タオル公式通販｜今治タオル オンラインショップ
   Product Type: 
   Availability: Available
@@ -1264,35 +1264,35 @@
     Image: https://cdn.shopify.com/s/files/1/0946/0603/3197/files/1_82340c85-f6ec-42ac-8cd5-34dc82ab4ad2.jpg?v=1789603594
     Price: ￥440.00 JPY
 - [ネオ・リバイブ フェイスタオル](https://shichifuku-towel.com/products/004356001): 残り糸を組み合わせて作った、環境にやさしい自然派タオル。２０２３年２月よりリニューアル。房をなくし、サイズを少し小さくすることにより、よりシンプルで使い勝手がよくなりました。通常のタオルの２倍の糸を使っていて、吸水性も抜群。生産ロットにより様々な色目を生み出す、一期一会のタオルです。
-  Updated: 2026-12-19T12:02:12Z
+  Updated: 2026-12-25T14:36:56Z
   Vendor: 七福タオル公式通販｜今治タオル オンラインショップ
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0946/0603/3197/files/1_8082ca5c-8f55-43ac-8765-e74ea77eb065.jpg?v=1789603720
   Price: ￥1,100.00 JPY
 - [ネオ・リバイブ バスタオル](https://shichifuku-towel.com/products/004356002): 残り糸を組み合わせて作った、環境にやさしい自然派タオル。２０２３年２月よりリニューアル。房をなくし、サイズを少し小さくすることにより、よりシンプルで使い勝手がよくなりました。通常のタオルの２倍の糸を使っていて、吸水性も抜群。生産ロットにより様々な色目を生み出す、一期一会のタオルです。
-  Updated: 2026-12-19T22:14:17Z
+  Updated: 2026-12-27T10:58:26Z
   Vendor: 七福タオル公式通販｜今治タオル オンラインショップ
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0946/0603/3197/files/1_add4f16b-09c8-42f9-9354-f71f74c8b616.jpg?v=1789603644
   Price: ￥2,750.00 JPY
 - [ネオ・リバイブ バスマット](https://shichifuku-towel.com/products/004356003): 残り糸を組み合わせて作った、環境にやさしい自然派タオル。２０２３年２月よりリニューアル。房をなくし、サイズを少し小さくすることにより、よりシンプルで使い勝手がよくなりました。通常のタオルの２倍の糸を使っていて、吸水性も抜群。生産ロットにより様々な色目を生み出す、一期一会のタオルです。
-  Updated: 2026-12-18T01:05:58Z
+  Updated: 2026-12-25T02:35:46Z
   Vendor: 七福タオル公式通販｜今治タオル オンラインショップ
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0946/0603/3197/files/1_ce3873eb-f4fa-4ec7-9302-f41c591e2319.jpg?v=1789603683
   Price: ￥2,200.00 JPY
 - [ネオ・リバイブ プチバスマット](https://shichifuku-towel.com/products/004356005): 残り糸を組み合わせて作った、環境にやさしい自然派タオル。２０２３年２月よりリニューアル。房をなくし、サイズを少し小さくすることにより、よりシンプルで使い勝手がよくなりました。通常のタオルの２倍の糸を使っていて、吸水性も抜群。生産ロットにより様々な色目を生み出す、一期一会のタオルです。
-  Updated: 2026-12-19T12:02:22Z
+  Updated: 2026-12-26T02:05:32Z
   Vendor: 七福タオル公式通販｜今治タオル オンラインショップ
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0946/0603/3197/files/1_48417c9d-81be-4117-ae31-b264dbc06db7.jpg?v=1789603758
   Price: ￥1,320.00 JPY
 - [ペロ フェイスタオル](https://shichifuku-towel.com/products/005525001): 表面のシャーリングがベロアのようななめらかな肌触り。裏側は贅沢なふんわり感を、リバーシブルに楽しめる仕上がりです。認定番号：第２０２４－１３５５号
-  Updated: 2026-12-17T08:54:42Z
+  Updated: 2026-12-25T08:35:26Z
   Vendor: 七福タオル公式通販｜今治タオル オンラインショップ
   Product Type: 
   Availability: Available
@@ -1314,7 +1314,7 @@
     Image: https://cdn.shopify.com/s/files/1/0946/0603/3197/files/1_6ab23716-8331-4cbe-a1eb-2d56bf77c933.jpg?v=1789352028
     Price: ￥2,200.00 JPY
 - [ペロ バスタオル](https://shichifuku-towel.com/products/005525002): 表面のシャーリングがベロアのようななめらかな肌触り。裏側は贅沢なふんわり感を、リバーシブルに楽しめる仕上がりです。認定番号：第２０２４－１３５５号
-  Updated: 2026-12-17T08:54:42Z
+  Updated: 2026-12-26T00:05:26Z
   Vendor: 七福タオル公式通販｜今治タオル オンラインショップ
   Product Type: 
   Availability: Available
@@ -1336,7 +1336,7 @@
     Image: https://cdn.shopify.com/s/files/1/0946/0603/3197/files/1_bb982c41-019e-423b-a100-493b12d6087e.jpg?v=1789351828
     Price: ￥4,950.00 JPY
 - [ペロ ハンカチタオル](https://shichifuku-towel.com/products/005525004): 表面のシャーリングがベロアのようななめらかな肌触り。裏側は贅沢なふんわり感を、リバーシブルに楽しめる仕上がりです。認定番号：第２０２４－１３５５号
-  Updated: 2026-12-17T08:54:42Z
+  Updated: 2026-12-26T02:05:32Z
   Vendor: 七福タオル公式通販｜今治タオル オンラインショップ
   Product Type: 
   Availability: Available
@@ -1380,7 +1380,7 @@
     Image: https://cdn.shopify.com/s/files/1/0946/0603/3197/files/1_b0141354-c206-4177-812a-2360cb9ae41d.jpg?v=1789352335
     Price: ￥880.00 JPY
 - [アミィ ヘアタオル](https://shichifuku-towel.com/products/005115240): やわらかくなめらかな風合いでリラックスタイムを豊かにします。厳選された超長綿とコットンの再生繊維キュプラからできた中空糸を使用し、吸水性、速乾性に優れています。また、表面がなめらかなので髪への摩擦・ダメージを軽減します。 認定番号：第２０２１－９８０号 ※本商品は専用ボックス入りです。専用ボックスごと別売りのギフトボックスに入れることはできません。
-  Updated: 2026-12-17T08:54:43Z
+  Updated: 2026-12-25T07:51:05Z
   Vendor: 七福タオル公式通販｜今治タオル オンラインショップ
   Product Type: 
   Availability: Available
@@ -1454,7 +1454,7 @@
     Availability: Not Available
     Price: ￥1,100.00 JPY
 - [ファーン フェイスタオル](https://shichifuku-towel.com/products/001204001): マイクロファイバー混の糸を使い、ほどよいボリューム感と包み込むようなやわらかさが特徴です。吸水性と速乾性に優れ、使い勝手も抜群。暮らしになじむナチュラルなカラーを取り揃えました。認定番号：第２００７－０３１号
-  Updated: 2026-12-17T08:54:44Z
+  Updated: 2026-12-26T02:05:46Z
   Vendor: 七福タオル公式通販｜今治タオル オンラインショップ
   Product Type: 
   Availability: Available
@@ -1567,7 +1567,7 @@
     Image: https://cdn.shopify.com/s/files/1/0946/0603/3197/files/1_46920fd2-3593-4ba3-80f0-63a91b8ea706.jpg?v=1789604440
     Price: ￥2,750.00 JPY
 - [レンヌ バスタオル](https://shichifuku-towel.com/products/005524002): 無撚糸とバンブーレーヨンを織り合わせたボリューム感と、天然素材がもたらす落ち着いた色合いのミックス感のある風合いが絶妙なタオルです。認定番号：第２０２４－１０６３号
-  Updated: 2026-12-17T08:54:44Z
+  Updated: 2026-12-25T00:05:46Z
   Vendor: 七福タオル公式通販｜今治タオル オンラインショップ
   Product Type: 
   Availability: Available
@@ -1627,7 +1627,7 @@
     Image: https://cdn.shopify.com/s/files/1/0946/0603/3197/files/1_15cd72ae-3a25-4cb4-9f57-d1e5498ec9a1.jpg?v=1789604529
     Price: ￥4,950.00 JPY
 - [オプス ハンドタオル](https://shichifuku-towel.com/products/005526100): 多色の糸が織りなす色彩豊かなドット柄。ふわふわ感と吸水の利便性を兼ね備えた、両面無撚糸の贅沢なタオルです。認定番号：第２０２４－１１４７号
-  Updated: 2026-12-17T08:54:45Z
+  Updated: 2026-12-22T02:50:26Z
   Vendor: 七福タオル公式通販｜今治タオル オンラインショップ
   Product Type: 
   Availability: Available
@@ -1649,7 +1649,7 @@
     Image: https://cdn.shopify.com/s/files/1/0946/0603/3197/files/1_d0e8149f-4047-4792-860c-b42878f4ad66.jpg?v=1789602608
     Price: ￥1,320.00 JPY
 - [オプス フェイスタオル](https://shichifuku-towel.com/products/005526001): 多色の糸が織りなす色彩豊かなドット柄。ふわふわ感と吸水の利便性を兼ね備えた、両面無撚糸の贅沢なタオルです。認定番号：第２０２４－１１４７号
-  Updated: 2026-12-18T22:40:06Z
+  Updated: 2026-12-26T02:05:46Z
   Vendor: 七福タオル公式通販｜今治タオル オンラインショップ
   Product Type: 
   Availability: Available
@@ -1671,7 +1671,7 @@
     Image: https://cdn.shopify.com/s/files/1/0946/0603/3197/files/1_4c1e9103-2051-479f-8937-3182e55482b2.jpg?v=1789603138
     Price: ￥2,420.00 JPY
 - [オプス バスタオル](https://shichifuku-towel.com/products/005526002): 多色の糸が織りなす色彩豊かなドット柄。ふわふわ感と吸水の利便性を兼ね備えた、両面無撚糸の贅沢なタオルです。認定番号：第２０２４－１１４７号
-  Updated: 2026-12-19T03:55:46Z
+  Updated: 2026-12-25T07:51:15Z
   Vendor: 七福タオル公式通販｜今治タオル オンラインショップ
   Product Type: 
   Availability: Available
@@ -1693,7 +1693,7 @@
     Image: https://cdn.shopify.com/s/files/1/0946/0603/3197/files/1_ae1f0d80-670d-4b10-8544-decd5c31d0a6.jpg?v=1789602427
     Price: ￥5,500.00 JPY
 - [オプス ハンカチタオル](https://shichifuku-towel.com/products/005526004): 多色の糸が織りなす色彩豊かなドット柄。ふわふわ感と吸水の利便性を兼ね備えた、両面無撚糸の贅沢なタオルです。認定番号：第２０２４－１１４７号
-  Updated: 2026-12-17T08:54:46Z
+  Updated: 2026-12-22T05:20:37Z
   Vendor: 七福タオル公式通販｜今治タオル オンラインショップ
   Product Type: 
   Availability: Available
@@ -1737,7 +1737,7 @@
     Image: https://cdn.shopify.com/s/files/1/0946/0603/3197/files/1_d8ed888e-707c-4596-8cb0-a2115f290a3a.jpg?v=1789633243
     Price: ￥990.00 JPY
 - [ミッシュ フェイスタオル](https://shichifuku-towel.com/products/005546001): 多色ジャガードで丁寧に織り上げたツイード調タオル。優雅な色合いと、特許技法が生み出すふっくらとした独特の風合いが魅力です。贅沢なボリュームとやわらかな肌ざわりが、日常に上質なリラックスを添えてくれます。細部までこだわりを込めた、心まで満たされる一枚です。認定番号：第２０２４－１２１３号
-  Updated: 2026-12-17T08:54:46Z
+  Updated: 2026-12-24T14:45:26Z
   Vendor: 七福タオル公式通販｜今治タオル オンラインショップ
   Product Type: 
   Availability: Available
@@ -1751,7 +1751,7 @@
     Image: https://cdn.shopify.com/s/files/1/0946/0603/3197/files/1_c7faab5a-5ea9-4ba5-bbe6-80e6e1fb17ea.jpg?v=1789604207
     Price: ￥3,080.00 JPY
 - [ミッシュ バスタオル](https://shichifuku-towel.com/products/005546002): 多色ジャガードで丁寧に織り上げたツイード調タオル。優雅な色合いと、特許技法が生み出すふっくらとした独特の風合いが魅力です。贅沢なボリュームとやわらかな肌ざわりが、日常に上質なリラックスを添えてくれます。細部までこだわりを込めた、心まで満たされる一枚です。認定番号：第２０２４－１２１３号
-  Updated: 2026-12-17T08:54:47Z
+  Updated: 2026-12-22T03:05:36Z
   Vendor: 七福タオル公式通販｜今治タオル オンラインショップ
   Product Type: 
   Availability: Available
@@ -1765,7 +1765,7 @@
     Image: https://cdn.shopify.com/s/files/1/0946/0603/3197/files/1_dbbfd4a9-e13d-4321-aa54-ed46e6ea2ab4.jpg?v=1789604027
     Price: ￥7,700.00 JPY
 - [ミッシュ ハンカチタオル](https://shichifuku-towel.com/products/005546004): 多色ジャガードで丁寧に織り上げたツイード調タオル。優雅な色合いと、特許技法が生み出すふっくらとした独特の風合いが魅力です。贅沢なボリュームとやわらかな肌ざわりが、日常に上質なリラックスを添えてくれます。細部までこだわりを込めた、心まで満たされる一枚です。認定番号：第２０２４－１２１３号
-  Updated: 2026-12-17T08:54:47Z
+  Updated: 2026-12-25T23:50:26Z
   Vendor: 七福タオル公式通販｜今治タオル オンラインショップ
   Product Type: 
   Availability: Available
@@ -1779,7 +1779,7 @@
     Image: https://cdn.shopify.com/s/files/1/0946/0603/3197/files/1_f1ab153e-6c4a-4ac0-ad11-873654d24275.jpg?v=1789604094
     Price: ￥1,320.00 JPY
 - [ミッシュ タオルケット](https://shichifuku-towel.com/products/005546009): ハイブランド志向の高い技法で、ワンランク上の仕上がり。ミックスジャガードを駆使したツイード風パイルが特徴。上品・大人のくつろぎタイムに。認定番号：第２０２４－１２１３号
-  Updated: 2026-12-17T08:54:47Z
+  Updated: 2026-12-25T05:20:45Z
   Vendor: 七福タオル公式通販｜今治タオル オンラインショップ
   Product Type: 
   Availability: Available
@@ -1793,7 +1793,7 @@
     Image: https://cdn.shopify.com/s/files/1/0946/0603/3197/files/1_6d12b6a9-6bd8-4f9d-a64d-627d5a6897a4.jpg?v=1789603892
     Price: ￥22,000.00 JPY
 - [ミッシュ タオルブランケット](https://shichifuku-towel.com/products/005546253): 多色ジャガードで丁寧に織り上げたツイード調タオル。優雅な色合いと、特許技法が生み出すふっくらとした独特の風合いが魅力です。贅沢なボリュームとやわらかな肌ざわりが、日常に上質なリラックスを添えてくれます。細部までこだわりを込めた、心まで満たされる一枚です。認定番号：第２０２４－１２１３号
-  Updated: 2026-12-17T08:54:47Z
+  Updated: 2026-12-26T02:05:45Z
   Vendor: 七福タオル公式通販｜今治タオル オンラインショップ
   Product Type: 
   Availability: Available
@@ -1829,7 +1829,7 @@
     Image: https://cdn.shopify.com/s/files/1/0946/0603/3197/files/1_57f6ef04-a416-4340-96d0-04bf2ff1cecd.jpg?v=1789603429
     Price: ￥2,090.00 JPY
 - [ラディ フェイスタオル](https://shichifuku-towel.com/products/005724001): ミックスの色糸が織りなすファンシーツイード調。華やかなチェック柄と粒状ネップ糸の上品さが優美。 認定番号：第２０２５－１７４３号
-  Updated: 2026-12-17T08:54:48Z
+  Updated: 2026-12-25T01:29:15Z
   Vendor: 七福タオル公式通販｜今治タオル オンラインショップ
   Product Type: 
   Availability: Available
@@ -1843,7 +1843,7 @@
     Image: https://cdn.shopify.com/s/files/1/0946/0603/3197/files/1_a070b9d9-e3cb-4fcd-8f55-31b950cf4fa8.jpg?v=1789363384
     Price: ￥2,420.00 JPY
 - [ラディ バスタオル](https://shichifuku-towel.com/products/005724002): ミックスの色糸が織りなすファンシーツイード調。華やかなチェック柄と粒状ネップ糸の上品さが優美。 認定番号：第２０２５－１７４３号
-  Updated: 2026-12-17T08:54:49Z
+  Updated: 2026-12-23T00:21:06Z
   Vendor: 七福タオル公式通販｜今治タオル オンラインショップ
   Product Type: 
   Availability: Available
@@ -1857,7 +1857,7 @@
     Image: https://cdn.shopify.com/s/files/1/0946/0603/3197/files/1_26fba81e-a0f8-4f94-a6bb-8e9b7817f87c.jpg?v=1789363212
     Price: ￥5,500.00 JPY
 - [ラディ ハンカチタオル](https://shichifuku-towel.com/products/005724004): ミックスの色糸が織りなすファンシーツイード調。華やかなチェック柄と粒状ネップ糸の上品さが優美。 認定番号：第２０２５－１７４３号
-  Updated: 2026-12-17T08:54:49Z
+  Updated: 2026-12-23T01:20:56Z
   Vendor: 七福タオル公式通販｜今治タオル オンラインショップ
   Product Type: 
   Availability: Available
@@ -1899,7 +1899,7 @@
     Image: https://cdn.shopify.com/s/files/1/0946/0603/3197/files/1_717f1cc7-bcf0-4c2d-be19-be8a70806174.jpg?v=1789633720
     Price: ￥990.00 JPY
 - [ヴィラスイート フェイスタオル](https://shichifuku-towel.com/products/005726001): 軽やかで肌にそっと寄り添う、ソフトでしなやかな肌心地。南国のラグジュアリーヴィラをイメージさせる格子パイルが拭き心地のいいホテル仕様のタオルです。毎日のバスタイムに快適さと癒しのひとときをプラス。 認定番号：第２０２５－１９５２号
-  Updated: 2026-12-17T08:54:50Z
+  Updated: 2026-12-26T02:05:41Z
   Vendor: 七福タオル公式通販｜今治タオル オンラインショップ
   Product Type: 
   Availability: Available
@@ -1948,8 +1948,8 @@
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0946/0603/3197/files/1_a0bb3af4-c5b0-42e0-952a-3ed2d86c5b0e.jpg?v=1789603519
     Price: ￥3,520.00 JPY
-- [カーブ ストール](https://shichifuku-towel.com/products/006027243): 二重ガーゼが空気を含み、ふんわりと柔らかい肌触りです。極細超長綿を１００％使用し、通気性・吸湿性に優れているので季節を問わず快適にお使いいただけます。大判サイズでストールだけでなくひざ掛けなど幅広く使える便利な一枚です。 認定番号：第２０２１－９９７号 ※専用ボックス入りの商品です。ギフトボックスには入れられませんのでご注意ください。
-  Updated: 2026-12-17T08:54:51Z
+- [カーブ ストール](https://shichifuku-towel.com/products/006027243): 二重ガーゼが空気を含み、ふんわりと柔らかい肌触りです。通気性・吸湿性に優れているので季節を問わず快適にお使いいただけます。大判サイズでストールだけでなくひざ掛けなど幅広く使える便利な一枚です。 認定番号：第２０２１－９９７号 ※専用ボックス入りの商品です。ギフトボックスには入れられませんのでご注意ください。
+  Updated: 2026-12-25T14:10:54Z
   Vendor: 七福タオル公式通販｜今治タオル オンラインショップ
   Product Type: 
   Availability: Available
@@ -2074,7 +2074,7 @@
   Image: https://cdn.shopify.com/s/files/1/0946/0603/3197/files/1_0bfa5a98-4467-4069-b30e-6d49afd49f39.jpg?v=1789603338
   Price: ￥2,860.00 JPY
 - [ミッシュ ハンドタオル](https://shichifuku-towel.com/products/005546100): 多色ジャガードで丁寧に織り上げたツイード調タオル。優雅な色合いと、特許技法が生み出すふっくらとした独特の風合いが魅力です。贅沢なボリュームとやわらかな肌ざわりが、日常に上質なリラックスを添えてくれます。細部までこだわりを込めた、心まで満たされる一枚です。認定番号：第２０２４－１２１３号
-  Updated: 2026-12-17T08:54:55Z
+  Updated: 2026-12-26T02:05:35Z
   Vendor: 七福タオル公式通販｜今治タオル オンラインショップ
   Product Type: 
   Availability: Available
@@ -2102,7 +2102,7 @@
   Image: https://cdn.shopify.com/s/files/1/0946/0603/3197/files/IMG_7829.jpg?v=1790734556
   Price: ￥330.00 JPY
 - [ルミナス ヘアタオル](https://shichifuku-towel.com/products/005785240): やわらかくなめらかな風合いでリラックスタイムを豊かにします。厳選された超長綿とコットンの再生繊維キュプラからできた中空糸を使用し、吸水性、速乾性に優れています。表面がなめらかなので髪への摩擦・ダメージを軽減します。 認定番号：第２０２６－５３３号 ※本商品は専用ボックス入りです。専用ボックスごと別売りのギフトボックスに入れることはできません。
-  Updated: 2026-12-17T08:54:56Z
+  Updated: 2026-12-26T01:57:36Z
   Vendor: 七福タオル公式通販｜今治タオル オンラインショップ
   Product Type: 
   Availability: Available
@@ -2120,7 +2120,7 @@
     Image: https://cdn.shopify.com/s/files/1/0946/0603/3197/files/1_caba018d-bdfd-4f5d-ac73-a8b01b1ee17c.jpg?v=1790553045
     Price: ￥2,420.00 JPY
 - [レンヌ ハンカチタオル](https://shichifuku-towel.com/products/005524004): 無撚糸とバンブーレーヨンを織り合わせたボリューム感と、天然素材がもたらす落ち着いた色合いのミックス感のある風合いが絶妙なタオルです。認定番号：第２０２４－１０６３号
-  Updated: 2026-12-17T08:54:56Z
+  Updated: 2026-12-26T02:05:36Z
   Vendor: 七福タオル公式通販｜今治タオル オンラインショップ
   Product Type: 
   Availability: Available
@@ -2150,7 +2150,7 @@
     Image: https://cdn.shopify.com/s/files/1/0946/0603/3197/files/1_57e60eba-0301-4853-8167-417b87c5417f.jpg?v=1790554057
     Price: ￥990.00 JPY
 - [レフティア バスタオル](https://shichifuku-towel.com/products/005848002): 「朝焼けの光を受けた水面」「昼の陽が降り注ぐ水面」「夜の月明かりを映す水面」に、移ろいゆく木の葉の影を、深みのある色使いで表現しました。光沢が美しいシャーリング加工で表現したデザインタオルです。認定番号：第２０２６－２１１０号
-  Updated: 2026-12-17T08:54:56Z
+  Updated: 2026-12-25T07:50:45Z
   Vendor: 七福タオル公式通販｜今治タオル オンラインショップ
   Product Type: 
   Availability: Available
@@ -2168,7 +2168,7 @@
     Image: https://cdn.shopify.com/s/files/1/0946/0603/3197/files/1_9c5101ca-4267-4a3a-aa7a-0f2f87d5cff0.jpg?v=1791959295
     Price: ￥4,950.00 JPY
 - [レフティア フェイスタオル](https://shichifuku-towel.com/products/005848001): 「朝焼けの光を受けた水面」「昼の陽が降り注ぐ水面」「夜の月明かりを映す水面」に、移ろいゆく木の葉の影を、深みのある色使いで表現しました。光沢が美しいシャーリング加工で表現したデザインタオルです。認定番号：第２０２６－２１１０号
-  Updated: 2026-12-17T08:54:56Z
+  Updated: 2026-12-26T02:05:36Z
   Vendor: 七福タオル公式通販｜今治タオル オンラインショップ
   Product Type: 
   Availability: Available
@@ -2186,7 +2186,7 @@
     Image: https://cdn.shopify.com/s/files/1/0946/0603/3197/files/1_d05fe52e-c35c-4e26-8f4f-925abeb54435.jpg?v=1791958952
     Price: ￥2,200.00 JPY
 - [レフティア ハンドタオル](https://shichifuku-towel.com/products/005848100): 「朝焼けの光を受けた水面」「昼の陽が降り注ぐ水面」「夜の月明かりを映す水面」に、移ろいゆく木の葉の影を、深みのある色使いで表現しました。光沢が美しいシャーリング加工で表現したデザインタオルです。認定番号：第２０２６－２１１０号
-  Updated: 2026-12-17T08:54:57Z
+  Updated: 2026-12-25T07:51:02Z
   Vendor: 七福タオル公式通販｜今治タオル オンラインショップ
   Product Type: 
   Availability: Available
@@ -2204,7 +2204,7 @@
     Image: https://cdn.shopify.com/s/files/1/0946/0603/3197/files/1_ee16517d-6ef9-4c2b-8424-a7816150f4a9.jpg?v=1791958298
     Price: ￥1,100.00 JPY
 - [レフティア ハンカチタオル](https://shichifuku-towel.com/products/005848004): 「朝焼けの光を受けた水面」「昼の陽が降り注ぐ水面」「夜の月明かりを映す水面」に、移ろいゆく木の葉の影を、深みのある色使いで表現しました。光沢が美しいシャーリング加工で表現したデザインタオルです。認定番号：第２０２６－２１１０号
-  Updated: 2026-12-17T08:54:57Z
+  Updated: 2026-12-22T05:05:37Z
   Vendor: 七福タオル公式通販｜今治タオル オンラインショップ
   Product Type: 
   Availability: Available
@@ -2222,7 +2222,7 @@
     Image: https://cdn.shopify.com/s/files/1/0946/0603/3197/files/1_ef417408-7f95-4f83-9086-3f8dad6b7f3c.jpg?v=1791956499
     Price: ￥880.00 JPY
 - [ピエット フェイスタオル](https://shichifuku-towel.com/products/005849001): 新感覚のパッチワーク千鳥格子柄。ふんわりとした無撚糸の柔らかさと、繊細な甘撚糸の透け感を一枚に表現しました。軽やな肌触りと吸水性を兼ね備えた使いやすさが特徴です。認定番号：第２０２６－２０１５号
-  Updated: 2026-12-17T08:54:57Z
+  Updated: 2026-12-21T00:20:56Z
   Vendor: 七福タオル公式通販｜今治タオル オンラインショップ
   Product Type: 
   Availability: Available
@@ -2240,7 +2240,7 @@
     Image: https://cdn.shopify.com/s/files/1/0946/0603/3197/files/1_2cac34a9-eab3-4609-8285-0ee15c87aa4b.jpg?v=1791964350
     Price: ￥2,420.00 JPY
 - [ピエット バスタオル](https://shichifuku-towel.com/products/005849002): 新感覚のパッチワーク千鳥格子柄。ふんわりとした無撚糸の柔らかさと、繊細な甘撚糸の透け感を一枚に表現しました。軽やな肌触りと吸水性を兼ね備えた使いやすさが特徴です。認定番号：第２０２６－２０１５号
-  Updated: 2026-12-17T08:54:57Z
+  Updated: 2026-12-25T02:19:31Z
   Vendor: 七福タオル公式通販｜今治タオル オンラインショップ
   Product Type: 
   Availability: Available
@@ -2258,7 +2258,7 @@
     Image: https://cdn.shopify.com/s/files/1/0946/0603/3197/files/1_fdad3b2e-f0ef-4601-9b1f-59d0997200aa.jpg?v=1791964649
     Price: ￥5,500.00 JPY
 - [ピエット ハンカチタオル](https://shichifuku-towel.com/products/005849004): 新感覚のパッチワーク千鳥格子柄。ふんわりとした無撚糸の柔らかさと、繊細な甘撚糸の透け感を一枚に表現しました。軽やな肌触りと吸水性を兼ね備えた使いやすさが特徴です。認定番号：第２０２６－２０１５号
-  Updated: 2026-12-17T08:54:58Z
+  Updated: 2026-12-25T23:35:36Z
   Vendor: 七福タオル公式通販｜今治タオル オンラインショップ
   Product Type: 
   Availability: Available
@@ -2276,7 +2276,7 @@
     Image: https://cdn.shopify.com/s/files/1/0946/0603/3197/files/1_bdd86d08-73c7-487a-96d2-19020d66ec81.jpg?v=1791963382
     Price: ￥990.00 JPY
 - [ピエット ハンドタオル](https://shichifuku-towel.com/products/005849100): 新感覚のパッチワーク千鳥格子柄。ふんわりとした無撚糸の柔らかさと、繊細な甘撚糸の透け感を一枚に表現しました。軽やな肌触りと吸水性を兼ね備えた使いやすさが特徴です。認定番号：第２０２６－２０１５号
-  Updated: 2026-12-17T08:54:58Z
+  Updated: 2026-12-24T08:10:05Z
   Vendor: 七福タオル公式通販｜今治タオル オンラインショップ
   Product Type: 
   Availability: Available
@@ -2322,7 +2322,7 @@
     Image: https://cdn.shopify.com/s/files/1/0946/0603/3197/files/1_d246036b-4dc2-4b02-9706-27d08e221d00.jpg?v=1791966175
     Price: ￥6,600.00 JPY
 - [シャルル ハンカチタオル](https://shichifuku-towel.com/products/005850004): 上品なツイード調の贅沢な肌心地。多色の糸の組み合わせでリッチな風合いを表現したタオルです。今治の織り技術が魅せる匠の技で立体感のあるデザインに仕上げました。表情豊かなこだわりのシリーズです。認定番号：第２０２６－２１７８号
-  Updated: 2026-12-18T00:05:46Z
+  Updated: 2026-12-25T23:50:25Z
   Vendor: 七福タオル公式通販｜今治タオル オンラインショップ
   Product Type: 
   Availability: Available
@@ -2405,22 +2405,8 @@
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0946/0603/3197/files/1_e6004e0f-e5dd-4541-8929-2d40cd963c82.jpg?v=1795678604
     Price: ￥19,800.00 JPY
-- [2027御年賀タオル　ノーヴィ ハンドタオル](https://shichifuku-towel.com/products/005901100): 2027年干支の「未」を刺繍した、新年のご挨拶にぴったりのタオルです。細番手の糸を使用したやさしい肌触りと、軽い使い心地が特徴。薄手で持ち運びや収納の際もかさばらず、便利で実用的なタオルです。認定番号：第２０２６ー２６６４号
-  Updated: 2026-12-17T08:55:01Z
-  Vendor: 七福タオル公式通販｜今治タオル オンラインショップ
-  Product Type: 
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0946/0603/3197/files/1614cb289291c96a112f34dfc5e988ce_99a117fc-8ff1-4510-9b6e-c031be73a70c.jpg?v=1795674192
-  - [アイボリー](https://shichifuku-towel.com/products/005901100?variant=68347079098669)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0946/0603/3197/files/1_4200ad4d-38be-45b1-8b9f-87c7db50fea6.jpg?v=1795674197
-    Price: ￥770.00 JPY
-  - [アップルグリーン](https://shichifuku-towel.com/products/005901100?variant=68347079131437)
-    Availability: Not Available
-    Image: https://cdn.shopify.com/s/files/1/0946/0603/3197/files/1_73da6dd3-c87c-4d5f-b4a4-6b79b74fbaf1.jpg?v=1795674202
-    Price: ￥770.00 JPY
 - [ラディ タオルブランケット](https://shichifuku-towel.com/products/005724253): ミックスの色糸が織りなすファンシーツイード調。華やかなチェック柄と粒状ネップ糸の上品さが優美。 認定番号：第２０２５－１７４３号
-  Updated: 2026-12-17T08:55:01Z
+  Updated: 2026-12-22T23:35:51Z
   Vendor: 七福タオル公式通販｜今治タオル オンラインショップ
   Product Type: 
   Availability: Available
@@ -2433,8 +2419,8 @@
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0946/0603/3197/files/1_b8d24456-527f-4169-86d7-90e1804d334b.jpg?v=1795761334
     Price: ￥9,900.00 JPY
-- [ラディ ルームスリッパ](https://shichifuku-towel.com/products/005724103): タオル生地を使用したルームスリッパです。ミックスの色糸が織りなすファンシーツイード調。華やかなチェック柄と粒状ネップ糸の上品さが優美。 ※ギフトボックス、のし紙は対象外の商品となります。ご注意ください。
-  Updated: 2026-12-17T08:55:02Z
+- [ラディ ルームスリッパ](https://shichifuku-towel.com/products/005724103): タオル生地を使用したルームスリッパです。ミックスの色糸が織りなすファンシーツイード調。華やかなチェック柄と粒状ネップ糸の上品さが優美。 ※こちらの商品は、ギフトボックス・のし紙の対象外となりますので、ご了承ください。
+  Updated: 2026-12-24T14:31:36Z
   Vendor: 七福タオル公式通販｜今治タオル オンラインショップ
   Product Type: 
   Availability: Available
@@ -2447,8 +2433,8 @@
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0946/0603/3197/files/1_17639778-a951-4f13-96a9-e470f3f0f06b.jpg?v=1796102874
     Price: ￥4,290.00 JPY
-- [ラディ 前開きスリッパ](https://shichifuku-towel.com/products/005724258): タオル生地を使用した前開きのスリッパです。ミックスの色糸が織りなすファンシーツイード調。華やかなチェック柄と粒状ネップ糸の上品さが優美。 ※ギフトボックス、のし紙は対象外の商品となります。ご注意ください。
-  Updated: 2026-12-17T08:55:02Z
+- [ラディ 前開きスリッパ](https://shichifuku-towel.com/products/005724258): タオル生地を使用した前開きのスリッパです。ミックスの色糸が織りなすファンシーツイード調。華やかなチェック柄と粒状ネップ糸の上品さが優美。 ※こちらの商品は、ギフトボックス・のし紙の対象外となりますので、ご了承ください。
+  Updated: 2026-12-24T14:33:13Z
   Vendor: 七福タオル公式通販｜今治タオル オンラインショップ
   Product Type: 
   Availability: Available
@@ -2461,42 +2447,147 @@
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0946/0603/3197/files/1_b42ec91f-9bc5-490e-99fb-907a82b176f1.jpg?v=1796103325
     Price: ￥3,960.00 JPY
-[List Continued](https://shichifuku-towel.com/a/llms-agent/llms.txt?shop=shichifuku-towel.myshopify.com&type=PRODUCTS&cursor=eyJsYXN0X2lkIjoxNTQ4NTE0Mzc0NDgxMywibGFzdF92YWx1ZSI6IjE1NDg1MTQzNzQ0ODEzIn0%3D)
+- [福袋2027梅セットA ギフト](https://shichifuku-towel.com/products/900789999): バスタオル2枚とフェイスタオル1枚のお得な福袋です。 【カラー】バスタオル：ブルーグリーン1枚 & ミントグリーン1枚、フェイスタオル：ブルーグリーン1枚 甘撚糸を贅沢に使用したリッチなカラータオル。ボリューム感のあるふかふかな肌触りと抜群の吸水性で快適な使い心地。色選びからこだわって作りました。認定番号：第２０１４－１５２３号 ※こちらの商品は、ギフトボックス・のし紙の対象外となりますので、ご了承ください。
+  Updated: 2026-12-25T02:20:25Z
+  Vendor: 七福タオル公式通販｜今治タオル オンラインショップ
+  Product Type: 
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0946/0603/3197/files/1_6dbc55dd-850b-4599-9d04-b1c994af9a5c.jpg?v=1798009031
+  Price: ￥11,000.00 JPY
+- [福袋2027梅セットB ギフト](https://shichifuku-towel.com/products/900790999): バスタオル2枚とフェイスタオル1枚のお得な福袋です。 【カラー】バスタオル：サーモンピンク1枚 & ローズピンク1枚、フェイスタオル：サーモンピンク1枚 甘撚糸を贅沢に使用したリッチなカラータオル。ボリューム感のあるふかふかな肌触りと抜群の吸水性で快適な使い心地。色選びからこだわって作りました。認定番号：第２０１４－１５２３号 ※こちらの商品は、ギフトボックス・のし紙の対象外となりますので、ご了承ください。
+  Updated: 2026-12-25T05:20:26Z
+  Vendor: 七福タオル公式通販｜今治タオル オンラインショップ
+  Product Type: 
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0946/0603/3197/files/2_f3294ada-6117-4588-be64-29187980287b.jpg?v=1798011610
+  Price: ￥11,000.00 JPY
+- [福袋2027梅セットC ギフト](https://shichifuku-towel.com/products/900791999): バスタオル2枚とフェイスタオル1枚のお得な福袋です。 【カラー】バスタオル：イエローグリーン1枚 & スモークオレンジ1枚、フェイスタオル：イエローグリーン1枚 甘撚糸を贅沢に使用したリッチなカラータオル。ボリューム感のあるふかふかな肌触りと抜群の吸水性で快適な使い心地。色選びからこだわって作りました。認定番号：第２０１４－１５２３号 ※こちらの商品は、ギフトボックス・のし紙の対象外となりますので、ご了承ください。
+  Updated: 2026-12-25T05:20:30Z
+  Vendor: 七福タオル公式通販｜今治タオル オンラインショップ
+  Product Type: 
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0946/0603/3197/files/3_7c373003-be4e-4bf1-9297-48c951571ed0.jpg?v=1798013292
+  Price: ￥11,000.00 JPY
+- [福袋2027梅セットD ギフト](https://shichifuku-towel.com/products/900792999): バスタオル2枚とフェイスタオル1枚のお得な福袋です。 【カラー】バスタオル：パープル1枚 & サーモンピンク1枚、フェイスタオル：パープル1枚 甘撚糸を贅沢に使用したリッチなカラータオル。ボリューム感のあるふかふかな肌触りと抜群の吸水性で快適な使い心地。色選びからこだわって作りました。認定番号：第２０１４－１５２３号 ※こちらの商品は、ギフトボックス・のし紙の対象外となりますので、ご了承ください。
+  Updated: 2026-12-25T05:20:30Z
+  Vendor: 七福タオル公式通販｜今治タオル オンラインショップ
+  Product Type: 
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0946/0603/3197/files/4_e77e3514-0872-4f43-a1c6-b45f7ee2be94.jpg?v=1798013471
+  Price: ￥11,000.00 JPY
+- [福袋2027梅セットE ギフト](https://shichifuku-towel.com/products/900793999): バスタオル2枚とフェイスタオル1枚のお得な福袋です。 【カラー】バスタオル：イエローグリーン2枚、フェイスタオル：イエローグリーン1枚 甘撚糸を贅沢に使用したリッチなカラータオル。ボリューム感のあるふかふかな肌触りと抜群の吸水性で快適な使い心地。色選びからこだわって作りました。認定番号：第２０１４－１５２３号 ※こちらの商品は、ギフトボックス・のし紙の対象外となりますので、ご了承ください。
+  Updated: 2026-12-25T05:20:30Z
+  Vendor: 七福タオル公式通販｜今治タオル オンラインショップ
+  Product Type: 
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0946/0603/3197/files/5_87bdee0c-4808-414f-a0bf-ccdf720f4633.jpg?v=1798013585
+  Price: ￥11,000.00 JPY
+- [福袋2027竹セットA ギフト](https://shichifuku-towel.com/products/900794999): バスタオル4枚とフェイスタオル2枚のお得な福袋です。 【カラー】バスタオル：ブルーグリーン2枚 & ミントグリーン2枚、フェイスタオル：ブルーグリーン1枚 & ミントグリーン1枚 甘撚糸を贅沢に使用したリッチなカラータオル。ボリューム感のあるふかふかな肌触りと抜群の吸水性で快適な使い心地。色選びからこだわって作りました。認定番号：第２０１４－１５２３号 ※こちらの商品は、ギフトボックス・のし紙の対象外となりますので、ご了承ください。
+  Updated: 2026-12-25T05:20:26Z
+  Vendor: 七福タオル公式通販｜今治タオル オンラインショップ
+  Product Type: 
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0946/0603/3197/files/1_a2774bdb-a4fc-4ea9-9262-64c3724410bf.jpg?v=1798013718
+  Price: ￥22,000.00 JPY
+- [福袋2027竹セットB ギフト](https://shichifuku-towel.com/products/900795999): バスタオル4枚とフェイスタオル2枚のお得な福袋です。 【カラー】バスタオル：サーモンピンク2枚 & ローズピンク2枚、フェイスタオル：サーモンピンク1枚 & ローズピンク1枚 甘撚糸を贅沢に使用したリッチなカラータオル。ボリューム感のあるふかふかな肌触りと抜群の吸水性で快適な使い心地。色選びからこだわって作りました。認定番号：第２０１４－１５２３号 ※こちらの商品は、ギフトボックス・のし紙の対象外となりますので、ご了承ください。
+  Updated: 2026-12-25T05:20:30Z
+  Vendor: 七福タオル公式通販｜今治タオル オンラインショップ
+  Product Type: 
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0946/0603/3197/files/2_af85917b-d64a-47cb-841b-fad70ae8f4d3.jpg?v=1798013939
+  Price: ￥22,000.00 JPY
+- [福袋2027竹セットC ギフト](https://shichifuku-towel.com/products/900796999): バスタオル4枚とフェイスタオル2枚のお得な福袋です。 【カラー】バスタオル：イエローグリーン2枚 & スモークオレンジ2枚、フェイスタオル：イエローグリーン1枚 & スモークオレンジ1枚 甘撚糸を贅沢に使用したリッチなカラータオル。ボリューム感のあるふかふかな肌触りと抜群の吸水性で快適な使い心地。色選びからこだわって作りました。認定番号：第２０１４－１５２３号 ※こちらの商品は、ギフトボックス・のし紙の対象外となりますので、ご了承ください。
+  Updated: 2026-12-25T05:20:30Z
+  Vendor: 七福タオル公式通販｜今治タオル オンラインショップ
+  Product Type: 
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0946/0603/3197/files/3_54468ee3-4332-47c5-a2df-5fe14c259f65.jpg?v=1798014085
+  Price: ￥22,000.00 JPY
+- [福袋2027竹セットD ギフト](https://shichifuku-towel.com/products/900797999): バスタオル4枚とフェイスタオル2枚のお得な福袋です。 【カラー】バスタオル：パープル2枚 & サーモンピンク2枚、フェイスタオル：パープル1枚 & サーモンピンク1枚 甘撚糸を贅沢に使用したリッチなカラータオル。ボリューム感のあるふかふかな肌触りと抜群の吸水性で快適な使い心地。色選びからこだわって作りました。認定番号：第２０１４－１５２３号 ※ギフトボックス、のし紙は対象外の商品となります。ご注意ください。
+  Updated: 2026-12-25T05:20:35Z
+  Vendor: 七福タオル公式通販｜今治タオル オンラインショップ
+  Product Type: 
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0946/0603/3197/files/4_7814a644-0661-4c29-8487-eac7fa60b26a.jpg?v=1798014283
+  Price: ￥22,000.00 JPY
+- [福袋2027竹セットE ギフト](https://shichifuku-towel.com/products/900798999): バスタオル4枚とフェイスタオル2枚のお得な福袋です。 【カラー】バスタオル：イエローグリーン4枚、フェイスタオル：イエローグリーン2枚 甘撚糸を贅沢に使用したリッチなカラータオル。ボリューム感のあるふかふかな肌触りと抜群の吸水性で快適な使い心地。色選びからこだわって作りました。認定番号：第２０１４－１５２３号 ※こちらの商品は、ギフトボックス・のし紙の対象外となりますので、ご了承ください。
+  Updated: 2026-12-25T05:20:35Z
+  Vendor: 七福タオル公式通販｜今治タオル オンラインショップ
+  Product Type: 
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0946/0603/3197/files/5_113a0117-159c-45bf-8869-d7b40b1a4737.jpg?v=1798014526
+  Price: ￥22,000.00 JPY
+- [福袋2027松セットA ギフト](https://shichifuku-towel.com/products/900799999): バスタオル6枚とフェイスタオル3枚のお得な福袋です。 【カラー】バスタオル：ブルーグリーン3枚 & ミントグリーン3枚、フェイスタオル：ブルーグリーン2枚 & ミントグリーン1枚 甘撚糸を贅沢に使用したリッチなカラータオル。ボリューム感のあるふかふかな肌触りと抜群の吸水性で快適な使い心地。色選びからこだわって作りました。認定番号：第２０１４－１５２３号 ※こちらの商品は、ギフトボックス・のし紙の対象外となりますので、ご了承ください。
+  Updated: 2026-12-25T05:20:35Z
+  Vendor: 七福タオル公式通販｜今治タオル オンラインショップ
+  Product Type: 
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0946/0603/3197/files/1_f8aadb56-abf6-4799-9359-d752020f557c.jpg?v=1798014637
+  Price: ￥33,000.00 JPY
+- [福袋2027松セットB ギフト](https://shichifuku-towel.com/products/900800999): バスタオル6枚とフェイスタオル3枚のお得な福袋です。 【カラー】バスタオル：サーモンピンク3枚 & ローズピンク3枚、フェイスタオル：サーモンピンク2枚 & ローズピンク1枚 甘撚糸を贅沢に使用したリッチなカラータオル。ボリューム感のあるふかふかな肌触りと抜群の吸水性で快適な使い心地。色選びからこだわって作りました。認定番号：第２０１４－１５２３号 ※こちらの商品は、ギフトボックス・のし紙の対象外となりますので、ご了承ください。
+  Updated: 2026-12-25T05:20:35Z
+  Vendor: 七福タオル公式通販｜今治タオル オンラインショップ
+  Product Type: 
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0946/0603/3197/files/2_421c6119-0cfc-436d-b947-7dd581be3375.jpg?v=1798014786
+  Price: ￥33,000.00 JPY
+- [福袋2027松セットC ギフト](https://shichifuku-towel.com/products/900801999): バスタオル6枚とフェイスタオル3枚のお得な福袋です。 【カラー】バスタオル：イエローグリーン3枚 & スモークオレンジ3枚、フェイスタオル：イエローグリーン2枚 & スモークオレンジ1枚 甘撚糸を贅沢に使用したリッチなカラータオル。ボリューム感のあるふかふかな肌触りと抜群の吸水性で快適な使い心地。色選びからこだわって作りました。認定番号：第２０１４－１５２３号 ※こちらの商品は、ギフトボックス・のし紙の対象外となりますので、ご了承ください。
+  Updated: 2026-12-25T05:20:35Z
+  Vendor: 七福タオル公式通販｜今治タオル オンラインショップ
+  Product Type: 
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0946/0603/3197/files/3_2325461a-07ce-4247-8360-e1a7570b2e57.jpg?v=1798014956
+  Price: ￥33,000.00 JPY
+- [福袋2027松セットD ギフト](https://shichifuku-towel.com/products/900802999): バスタオル6枚とフェイスタオル3枚のお得な福袋です。 【カラー】バスタオル：パープル3枚 & サーモンピンク3枚、フェイスタオル：パープル2枚 & サーモンピンク1枚 甘撚糸を贅沢に使用したリッチなカラータオル。ボリューム感のあるふかふかな肌触りと抜群の吸水性で快適な使い心地。色選びからこだわって作りました。認定番号：第２０１４－１５２３号 ※こちらの商品は、ギフトボックス・のし紙の対象外となりますので、ご了承ください。
+  Updated: 2026-12-25T05:20:36Z
+  Vendor: 七福タオル公式通販｜今治タオル オンラインショップ
+  Product Type: 
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0946/0603/3197/files/4_f08c13c2-5dc0-4c85-8c1c-d37a6945f961.jpg?v=1798015113
+  Price: ￥33,000.00 JPY
+- [福袋2027松セットE ギフト](https://shichifuku-towel.com/products/900803999): バスタオル6枚とフェイスタオル3枚のお得な福袋です。 【カラー】バスタオル：イエローグリーン6枚、フェイスタオル：イエローグリーン3枚 甘撚糸を贅沢に使用したリッチなカラータオル。ボリューム感のあるふかふかな肌触りと抜群の吸水性で快適な使い心地。色選びからこだわって作りました。認定番号：第２０１４－１５２３号 ※こちらの商品は、ギフトボックス・のし紙の対象外となりますので、ご了承ください。
+  Updated: 2026-12-25T05:20:40Z
+  Vendor: 七福タオル公式通販｜今治タオル オンラインショップ
+  Product Type: 
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0946/0603/3197/files/5_60b36d3a-6270-48b3-b1d0-5c789960e1b6.jpg?v=1798015275
+  Price: ￥33,000.00 JPY
+[List Continued](https://shichifuku-towel.com/a/llms-agent/llms.txt?shop=shichifuku-towel.myshopify.com&type=PRODUCTS&cursor=eyJsYXN0X2lkIjoxNTUyNzQxNTM4MjMxNywibGFzdF92YWx1ZSI6IjE1NTI3NDE1MzgyMzE3In0%3D)
 
 ## Collections
 
 - [フェイスタオル](https://shichifuku-towel.com/collections/facetowel)
-  Updated: 2026-12-19T12:21:49Z
-  Total Products: 27
+  Updated: 2026-12-26T12:13:58Z
+  Total Products: 42
 - [おしぼりタオル](https://shichifuku-towel.com/collections/osiboritaoru)
   Updated: 2026-12-16T18:23:03Z
   Total Products: 0
 - [紙帯付きハンカチ](https://shichifuku-towel.com/collections/zhi-dai-fu-kihankati)
-  Updated: 2026-12-16T18:23:04Z
+  Updated: 2026-12-25T06:14:55Z
   Total Products: 6
 - [ミニバスタオル](https://shichifuku-towel.com/collections/minibasutaoru)
-  Updated: 2026-12-16T18:23:04Z
+  Updated: 2026-12-21T12:15:02Z
   Total Products: 2
 - [ヘアバンド](https://shichifuku-towel.com/collections/heabando)
   Updated: 2026-12-16T18:23:04Z
   Total Products: 1
 - [ヘアタオル](https://shichifuku-towel.com/collections/hairtowel)
-  Updated: 2026-12-16T18:23:04Z
+  Updated: 2026-12-26T12:13:58Z
   Total Products: 2
 - [プチバスマット](https://shichifuku-towel.com/collections/putibasumatuto)
-  Updated: 2026-12-19T12:21:49Z
+  Updated: 2026-12-20T12:17:24Z
   Total Products: 3
 - [ホテルリゾート](https://shichifuku-towel.com/collections/hotel-resort): 高級ホテルの使い心地を日常へ。さっぱりとした清潔感のある肌触りと、毎日使いたくなる丈夫さが魅力のシリーズです。やわらかな色から都会的でシックな色まで、暮らしに合わせて選べる豊富なカラーを揃えました。
-  Updated: 2026-12-19T12:21:49Z
+  Updated: 2026-12-25T12:18:10Z
   Total Products: 6
 - [ノーヴィ](https://shichifuku-towel.com/collections/novy): 細番手の糸で織り上げた、やさしい肌触りと軽い使い心地のタオル。薄手でかさばりにくく、持ち運びにも収納にも便利です。やわらかで上品なカラーが暮らしになじみ、毎日のさまざまな場面で気軽に使えます。
-  Updated: 2026-12-19T12:21:49Z
+  Updated: 2026-12-25T06:14:40Z
   Total Products: 4
 - [モダンリゾート](https://shichifuku-towel.com/collections/modern-resort): 甘撚糸を贅沢に使い、ふかふかとしたボリューム感に仕上げたカラータオル。しっかり水分を吸い取る心地よさと、こだわりの色彩が魅力です。毎日のバスタイムを、少し豊かなリラックスのひとときへと誘います。
-  Updated: 2026-12-18T12:18:49Z
-  Total Products: 6
+  Updated: 2026-12-25T05:15:36Z
+  Total Products: 21
 - [ハンドタオル](https://shichifuku-towel.com/collections/handtowel)
-  Updated: 2026-12-16T18:23:04Z
+  Updated: 2026-12-25T12:18:10Z
   Total Products: 18
 - [ギフト](https://shichifuku-towel.com/collections/gift)
   Updated: 2026-12-17T12:15:50Z
@@ -2517,10 +2608,10 @@
   Updated: 2026-12-16T18:23:04Z
   Total Products: 1
 - [タオルケット](https://shichifuku-towel.com/collections/towel-blanket)
-  Updated: 2026-12-16T18:23:05Z
+  Updated: 2026-12-25T12:18:10Z
   Total Products: 3
 - [ハンカチタオル](https://shichifuku-towel.com/collections/handkerchief-towel)
-  Updated: 2026-12-18T12:18:49Z
+  Updated: 2026-12-27T12:23:07Z
   Total Products: 19
 - [サーナ](https://shichifuku-towel.com/collections/sana): 二重ガーゼのさらりと軽い風合いが心地よい、大判サイズのストール。肩に掛けたり、ひざ掛けや日よけにしたりと、暮らしのさまざまな場面で活躍します。気軽に洗えて清潔に使える、贈り物にもおすすめの一枚です。
   Updated: 2026-12-16T18:23:05Z
@@ -2532,8 +2623,8 @@
   Updated: 2026-12-16T18:23:05Z
   Total Products: 2
 - [バスタオル](https://shichifuku-towel.com/collections/bath-towel)
-  Updated: 2026-12-19T12:21:49Z
-  Total Products: 21
+  Updated: 2026-12-27T12:23:07Z
+  Total Products: 36
 - [カーブ](https://shichifuku-towel.com/collections/curve): 極細の超長綿を１００％使い、空気を含む二重ガーゼに仕上げたストール。ふんわりとやわらかな肌触りと、優れた通気性・吸湿性が魅力です。季節を問わず心地よく、大判サイズでひざ掛けなどにも幅広く使えます。
   Updated: 2026-12-16T18:23:05Z
   Total Products: 1
@@ -2547,55 +2638,55 @@
   Updated: 2026-12-16T18:23:05Z
   Total Products: 2
 - [ラディ](https://shichifuku-towel.com/collections/ruddy): 色糸のミックスが華やかな、ファンシーツイード調のシリーズ。チェック柄に粒状のネップ糸を組み合わせ、上品で優美な表情に仕上げました。手に取るたびに色と織りの豊かさを楽しめる、暮らしのアクセントになる一枚です。
-  Updated: 2026-12-18T12:18:49Z
+  Updated: 2026-12-25T12:18:10Z
   Total Products: 10
 - [ミッシュ](https://shichifuku-towel.com/collections/misch): 多色ジャガードで織り上げた、優雅な色合いのツイード調タオル。特許技法によるふっくらとした風合いと、贅沢なボリューム感が魅力です。表情豊かな織りとやわらかな肌触りで、日常に上質なくつろぎを添えます。
-  Updated: 2026-12-17T12:15:50Z
+  Updated: 2026-12-25T12:18:10Z
   Total Products: 6
 - [タオルブランケット](https://shichifuku-towel.com/collections/towel-like-blanket)
   Updated: 2026-12-16T18:23:05Z
   Total Products: 2
 - [オプス](https://shichifuku-towel.com/collections/opus): 多色の糸が織りなす、色彩豊かなドット柄のタオル。両面に無撚糸を使い、ふわふわとした贅沢な肌触りに仕上げました。見た目の楽しさと水分を吸い取る使いやすさを兼ね備え、毎日の暮らしに明るい彩りを添えます。
-  Updated: 2026-12-16T18:23:05Z
+  Updated: 2026-12-25T12:18:10Z
   Total Products: 5
 - [レンヌ](https://shichifuku-towel.com/collections/rennes): 無撚糸とバンブーレーヨンを織り合わせ、豊かなボリューム感に仕上げたタオル。落ち着いた色合いが混ざり合う、奥行きのある表情も魅力です。肌に触れる心地よさと穏やかな彩りが、いつもの暮らしにくつろぎを添えます。
-  Updated: 2026-12-16T18:23:06Z
+  Updated: 2026-12-21T12:15:02Z
   Total Products: 4
 - [ファーン](https://shichifuku-towel.com/collections/fan): マイクロファイバーを混ぜた糸が生む、ほどよいボリューム感と包み込まれるようなやわらかさ。吸水性と速乾性を兼ね備え、毎日心地よく使えるタオルです。暮らしになじむナチュラルな色合いで、水まわりを穏やかに彩ります。
-  Updated: 2026-12-16T18:23:06Z
+  Updated: 2026-12-25T12:18:10Z
   Total Products: 3
 - [カーヤ](https://shichifuku-towel.com/collections/kaya): コットン１００％の二重ガーゼで仕立てた、やさしい触り心地のスリムストール。表のラインと裏の無地、重なる色の透け感がさりげないアクセントになります。ふわりと軽やかにまとえ、専用ボックス入りで贈り物にもおすすめです。
   Updated: 2026-12-16T18:23:06Z
   Total Products: 2
 - [アミィ](https://shichifuku-towel.com/collections/amy): 厳選した超長綿とキュプラからできた中空糸を使ったヘアタオル。吸水性と速乾性に優れ、なめらかな表面が髪への摩擦を抑えます。やわらかな風合いに包まれながら、お風呂上がりのヘアケアを心地よく楽しめます。
-  Updated: 2026-12-16T18:23:06Z
+  Updated: 2026-12-25T12:18:10Z
   Total Products: 1
 - [ペロ](https://shichifuku-towel.com/collections/pello): 表面はシャーリング加工によるベロアのようななめらかさ、裏面は贅沢なふんわり感。一枚で異なる肌触りを楽しめる、リバーシブル仕立てのタオルです。その日の気分や好みに合わせて、心地よい面を選んで使えます。
   Updated: 2026-12-16T18:23:06Z
   Total Products: 4
 - [ネオ・リバイブ](https://shichifuku-towel.com/collections/neo-revive): 残り糸を組み合わせて織り上げた、環境への思いを形にしたタオル。たっぷりの糸を使った吸水性と、生産ロットごとに変わる色合いが魅力です。同じシリーズでも出会うたびに表情が異なる、一期一会の楽しさを届けます。
-  Updated: 2026-12-18T12:18:49Z
+  Updated: 2026-12-27T12:23:07Z
   Total Products: 6
 - [バスマット](https://shichifuku-towel.com/collections/bathmat)
-  Updated: 2026-12-18T12:18:49Z
+  Updated: 2026-12-25T12:18:10Z
   Total Products: 4
 - [クロス](https://shichifuku-towel.com/collections/cloth)
-  Updated: 2026-12-18T12:18:49Z
+  Updated: 2026-12-25T12:18:10Z
   Total Products: 2
 - [スポーツタオル](https://shichifuku-towel.com/collections/sports-towel)
-  Updated: 2026-12-16T18:23:06Z
+  Updated: 2026-12-24T12:25:19Z
   Total Products: 2
 - [グラッド](https://shichifuku-towel.com/collections/glad): 「幸せを呼ぶ贈り物」をテーマに、ギフトボックスを描いたタオル。色彩を重ねたギンガムチェックが、カラフルで楽しい表情を生み出します。日々の暮らしに明るさを添える一枚は、大切な人への気持ちを伝える贈り物にも。
-  Updated: 2026-12-18T12:18:49Z
+  Updated: 2026-12-27T12:23:07Z
   Total Products: 5
 - [モニ](https://shichifuku-towel.com/collections/moni): ６色の糸で色とりどりの花々を描いた、華やかなジャガード織りのタオル。ふんわりと咲く花のような、やわらかな風合いが魅力です。使うたびに明るい気分になれる彩りで、日常の何気ないひとときに楽しさを添えます。
-  Updated: 2026-12-16T18:23:06Z
+  Updated: 2026-12-27T12:23:07Z
   Total Products: 6
 - [マジョリカ](https://shichifuku-towel.com/collections/majolica): 英国ヴィクトリア朝のタイル柄をモチーフにした、表情豊かなタオル。ふっくらとした無撚糸と杢糸を組み合わせ、多彩な織りと心地よい凹凸感に仕上げました。クラシカルな意匠が、いつもの空間にさりげない華やぎを添えます。
-  Updated: 2026-12-16T18:23:06Z
+  Updated: 2026-12-27T12:23:07Z
   Total Products: 4
 - [ボニー](https://shichifuku-towel.com/collections/bonny): フェアトレードのオーガニックコットンを使ったシリーズ。異国情緒を感じるカラフルな色彩を、モダンなヘリンボーン柄で表現しました。華やかな表面と奥深い色合いの裏面で、気分に合わせて異なる表情を楽しめます。
-  Updated: 2026-12-16T18:23:06Z
+  Updated: 2026-12-23T12:19:04Z
   Total Products: 4
 - [ヴェルッコ](https://shichifuku-towel.com/collections/verko)
   Updated: 2026-12-16T18:23:06Z
@@ -2607,65 +2698,68 @@
   Updated: 2026-12-16T18:23:07Z
   Total Products: 1
 - [【タオル】ランキング](https://shichifuku-towel.com/collections/ranking)
-  Updated: 2026-12-19T12:21:49Z
+  Updated: 2026-12-25T12:18:10Z
   Total Products: 5
 - [ミニバスタオル・スポーツタオル](https://shichifuku-towel.com/collections/mini-bathtowel_sports-towel)
-  Updated: 2026-12-16T18:23:07Z
+  Updated: 2026-12-24T12:25:19Z
   Total Products: 4
 - [プチバスマット・バスマット](https://shichifuku-towel.com/collections/petit-bathmat_bathmat)
-  Updated: 2026-12-19T12:21:49Z
+  Updated: 2026-12-25T12:18:10Z
   Total Products: 6
 - [スポーツ・アウトドア](https://shichifuku-towel.com/collections/sports-and-outdoors)
-  Updated: 2026-12-19T12:21:49Z
+  Updated: 2026-12-25T12:18:10Z
   Total Products: 7
 - [旅行](https://shichifuku-towel.com/collections/travel)
-  Updated: 2026-12-19T12:21:49Z
+  Updated: 2026-12-21T12:15:02Z
   Total Products: 6
 - [キッチン](https://shichifuku-towel.com/collections/kitchen)
-  Updated: 2026-12-18T12:18:49Z
+  Updated: 2026-12-25T12:18:10Z
   Total Products: 5
 - [リラックス・睡眠グッズ](https://shichifuku-towel.com/collections/relaxation-and-sleep-products)
-  Updated: 2026-12-16T18:23:07Z
+  Updated: 2026-12-26T12:13:58Z
   Total Products: 5
 - [ギフトセット](https://shichifuku-towel.com/collections/giftset)
   Updated: 2026-12-16T18:23:07Z
   Total Products: 8
 - [ルミナス](https://shichifuku-towel.com/collections/luminous): 超長綿とコットンの再生繊維キュプラによる中空糸を使用したヘアタオル。水分を吸い取りやすく乾きやすい、毎日のヘアケアにうれしい一枚です。なめらかでやわらかな肌触りが髪への摩擦を抑え、くつろぎの時間に寄り添います。
-  Updated: 2026-12-16T18:23:07Z
+  Updated: 2026-12-26T12:13:58Z
   Total Products: 1
 - [ハンカチ](https://shichifuku-towel.com/collections/handkerchief)
-  Updated: 2026-12-16T18:23:07Z
+  Updated: 2026-12-25T06:14:55Z
   Total Products: 4
 - [すべての商品](https://shichifuku-towel.com/collections/すべての商品)
-  Updated: 2026-12-19T12:21:49Z
-  Total Products: 105
+  Updated: 2026-12-27T12:23:07Z
+  Total Products: 120
 - [タオルランキングv2](https://shichifuku-towel.com/collections/タオルランキングv2)
-  Updated: 2026-12-19T12:21:49Z
-  Total Products: 100
+  Updated: 2026-12-27T12:23:07Z
+  Total Products: 115
 - [レフティア](https://shichifuku-towel.com/collections/lehtia): 朝焼け、昼の陽ざし、月明かり。それぞれの光を映す水面と、移ろう木の葉の影を深みのある色使いで表現しました。シャーリング加工による美しい光沢が、自然の情景を引き立てる、眺めても楽しめるデザインタオルです。
-  Updated: 2026-12-16T18:23:07Z
+  Updated: 2026-12-25T12:18:10Z
   Total Products: 4
 - [ピエット](https://shichifuku-towel.com/collections/piette): パッチワークのように千鳥格子を組み合わせた、新鮮なデザインのタオル。無撚糸のふんわりとしたやわらかさと、甘撚糸の繊細な透け感を一枚に表現しました。軽やかな肌触りと吸水性を備え、毎日使いやすいシリーズです。
-  Updated: 2026-12-16T18:23:07Z
+  Updated: 2026-12-25T12:18:10Z
   Total Products: 4
 - [シャルル](https://shichifuku-towel.com/collections/charles): 多色の糸を組み合わせ、上品なツイード調に仕上げたタオル。今治の織り技術が生み出す立体感と、リッチな風合いが魅力です。色と織りが重なり合う表情を楽しみながら、毎日の暮らしに贅沢な肌心地を取り入れられます。
   Updated: 2026-12-16T18:23:08Z
   Total Products: 4
 - [寒い季節におすすめ](https://shichifuku-towel.com/collections/winter): 寒い季節におすすめのタオルを七福タオル公式通販で。ミッシュ・ラディ・レンヌ・オプスの4シリーズから、バスタオル、フェイスタオル、ハンカチタオル、タオルブランケットなどを集めました。毎日の暮らしに寄り添う一枚を見つけてください。
-  Updated: 2026-12-18T12:18:49Z
+  Updated: 2026-12-25T12:18:10Z
   Total Products: 27
 - [無地タオル](https://shichifuku-towel.com/collections/plain-towels): 七福タオルの無地の今治タオルを一覧でご紹介。バスタオル、フェイスタオル、ハンドタオルなど、毎日使う一枚をサイズや色から選べます。
-  Updated: 2026-12-19T12:21:49Z
-  Total Products: 25
+  Updated: 2026-12-26T12:13:58Z
+  Total Products: 40
 - [柄物のタオル](https://shichifuku-towel.com/collections/patterned-towels): 七福タオルの柄物の今治タオルを一覧でご紹介。バスタオル、フェイスタオル、ハンカチタオルなど、柄や色の組み合わせからお気に入りの一枚を選べます。
-  Updated: 2026-12-18T12:18:49Z
+  Updated: 2026-12-27T12:23:07Z
   Total Products: 51
 - [2027御年賀タオル](https://shichifuku-towel.com/collections/2027newyeartowel): 2027年干支の「未」を刺繍した、新年のご挨拶にぴったりのタオルです。
-  Updated: 2026-12-16T18:23:08Z
+  Updated: 2026-12-25T06:14:55Z
   Total Products: 3
 - [スリッパ](https://shichifuku-towel.com/collections/slippers): タオル生地を使用したスリッパ
-  Updated: 2026-12-16T18:23:08Z
+  Updated: 2026-12-23T12:19:04Z
   Total Products: 2
+- [2027年福袋](https://shichifuku-towel.com/collections/2027-fukubukuro)
+  Updated: 2026-12-25T05:15:36Z
+  Total Products: 15
 
 ## Blogs
 
@@ -2697,6 +2791,9 @@
   - [【クーポン利用で10%OFF】福替えキャンペーンを開催いたします！](https://shichifuku-towel.com/blogs/news/26-fukuage)
     Updated: 2026-11-30T15:00:04Z
     Author: 勇輝中町
+  - [年末年始休業のお知らせ](https://shichifuku-towel.com/blogs/news/年末年始休業のお知らせ)
+    Updated: 2026-12-23T08:47:40Z
+    Author: タオル七福
 
 ## Store Pages
 
