@@ -10,7 +10,7 @@ Kurostash es una tienda en línea que vende figuras de acción, peluches, cajas 
 - Timezone: America/Los_Angeles
 - Created At: 2026-06-18T04:03:56Z
 - Contact Email: denicezura@kurostash.com
-- Updated At: 2026-12-21T00:29:53.905Z
+- Updated At: 2026-12-28T00:33:44.695Z
 
 KURO STASH
 Kurostash es una tienda en línea que vende figuras de acción, peluches, cajas sorpresa, sets armables y accesorios de escritorio/setup, todos inspirados en videojuegos y anime. La tienda está conectada a varios proveedores y los productos están inspirados en franquicias populares de videojuegos y anime — ninguno es mercancía licenciada. La tienda envía desde varios proveedores, con la mayoría de los pedidos llegando en 2-3 semanas. Kurostash atiende principalmente a coleccionistas y gamers en Estados Unidos, con contenido disponible en inglés y español.
@@ -40,7 +40,7 @@ Políticas
 ## Products
 
 - [Lámpara de noche Sanrio TV retro | Kuro Stash](https://www.kurostash.com/products/lampara-serie-kawaii-sanrio-character-tv-channel): Lámpara de noche Sanrio en forma de TV retro con Cinnamoroll, Kuromi o Hello Kitty. Luz kawaii para tu escritorio.
-  Updated: 2026-12-20T05:28:52Z
+  Updated: 2026-12-27T05:33:51Z
   Vendor: LANGBOWANG
   Product Type: 
   Availability: Available
@@ -58,7 +58,7 @@ Políticas
     Image: https://cdn.shopify.com/s/files/1/0676/3993/5075/files/Hello_Kity_Kawaii_Sanrio_Character_TV_Kuro_Stash.webp?v=1783528820
     Price: 35,00 $ USD
 - [Caja sorpresa Sanrio Fox Island y Blue Flutter](https://www.kurostash.com/products/familia-sanrio-caja-fox-island-y-blue-flutter-serie-caja-sorpresa): Caja sorpresa Sanrio Fox Island y Blue Flutter: peluches con cara de vinilo de Kuromi, My Melody, Cinnamoroll y Hello Kitty.
-  Updated: 2026-12-20T05:28:52Z
+  Updated: 2026-12-27T05:33:51Z
   Vendor: Miniso
   Product Type: 
   Availability: Available
@@ -108,35 +108,35 @@ Políticas
     Image: https://cdn.shopify.com/s/files/1/0676/3993/5075/files/Sb23adf823bf54644a7e87048d50a19f6B_36d1a671-3e24-4ede-82b5-397fc1a37721.webp?v=1783529220
     Price: 25,00 $ USD
 - [Caja sorpresa Cinnamoroll Cooking Cabin | Kuro Stash](https://www.kurostash.com/products/cinnamoroll-blind-box-cooking-cabin-series): Caja sorpresa de Cinnamoroll, serie Cooking Cabin: figuras de Sanrio con accesorios de cocina en miniatura. ¡Descubre cuál te toca!
-  Updated: 2026-12-20T05:28:52Z
+  Updated: 2026-12-27T05:33:51Z
   Vendor: Miniso
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0676/3993/5075/files/Cinnamoroll_Caja_sorpresa_serie_Cooking_Cabin_Kuro_Stash.jpg?v=1783530357
   Price: 30,00 $ USD
 - [Peluche dragón Morax Zhongli 67 cm – Genshin Impact](https://www.kurostash.com/products/67cm-peluche-dragon-morax): Peluche de dragón Morax (Zhongli) de Genshin Impact, 67 cm de felpa suave. Ideal para abrazar, decorar o regalar.
-  Updated: 2026-12-20T05:28:51Z
+  Updated: 2026-12-27T05:33:51Z
   Vendor: Kuro Stash
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0676/3993/5075/files/Peluche_drago_kuro_stash.webp?v=1791235609
   Price: 35,00 $ USD
 - [Bloques armadura robótica roja y dorada 29 cm](https://www.kurostash.com/products/2700-piezas-iron-hero-bloques-de-construccion-coleccionable): Set de bloques de armadura robótica roja y dorada, más de 2600 piezas y 29 cm de alto. Un reto de armado para exhibir.
-  Updated: 2026-12-20T05:28:51Z
+  Updated: 2026-12-27T05:33:51Z
   Vendor: Kuro Stash
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0676/3993/5075/files/Bloques_de_contrucci_n_Iron_Hero_coleccionable_Kuro_Stash_1.webp?v=1788214746
   Price: 150,00 $ USD
 - [Bloques Barca dragón 2453 piezas | Kuro Stash](https://www.kurostash.com/products/2453-piezas-bloques-de-construccion-barca-dragon-estilo-chino): Bloques de construcción Barca dragón de 2453 piezas con dragón central y manual a color. Un reto de armado ideal para exhibir.
-  Updated: 2026-12-20T05:28:51Z
+  Updated: 2026-12-27T05:33:51Z
   Vendor: KAVOWORLD
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0676/3993/5075/files/Bloques_de_contruccion_Barca_dragon_coleccionable_Kuro_Stash_1.webp?v=1788214745
   Price: 195,00 $ USD
 - [Caja sorpresa peluches Stitch animales | Kuro Stash](https://www.kurostash.com/products/caja-sorpresa-serie-stitch-animal): Caja sorpresa de peluches de Stitch disfrazado de animales: león, tigre, oso y más. Suaves y coleccionables. ¡Descubre cuál te toca!
-  Updated: 2026-12-20T05:28:52Z
+  Updated: 2026-12-27T05:33:51Z
   Vendor: Bandai
   Product Type: 
   Availability: Available
@@ -150,7 +150,7 @@ Políticas
     Image: https://cdn.shopify.com/s/files/1/0676/3993/5075/files/6_Cajas_sorpresa_Stitch_Animals_Kuro_Stash_13ab5401-fab9-4950-9ff2-65db030c2546.webp?v=1788214746
     Price: 75,00 $ USD
 - [Figura Hollow Knight en PVC | Kuro Stash](https://www.kurostash.com/products/hollow-knight-serie-de-figuras): Figura de Hollow Knight en PVC: el Caballero en versión clásica o en escena de batalla. Ideal para tu vitrina o setup gamer.
-  Updated: 2026-12-20T05:28:52Z
+  Updated: 2026-12-27T05:33:51Z
   Vendor: HEROCROSS
   Product Type: 
   Availability: Available
@@ -184,7 +184,7 @@ Políticas
     Image: https://cdn.shopify.com/s/files/1/0676/3993/5075/files/Figura_de_coleccion_Hollow_Knight_Hornet_Kuro_Stash_0ab26327-5d9d-4612-b4c9-ad80cc0973f3.webp?v=1783398845
     Price: 35,00 $ USD
 - [Figuras Link y Zelda a caballo – Breath of the Wild](https://www.kurostash.com/products/figuras-de-accion-zelda-y-link-botw): Set de figuras de Link y Zelda a caballo (Breath of the Wild), articuladas, con espada, escudo, arco y más accesorios.
-  Updated: 2026-12-20T05:28:52Z
+  Updated: 2026-12-27T05:33:52Z
   Vendor: Bandai
   Product Type: 
   Availability: Available
@@ -202,14 +202,14 @@ Políticas
     Image: https://cdn.shopify.com/s/files/1/0676/3993/5075/files/Figuras_de_accion_Link_BOTW_DX_Kuro_Stash_1.webp?v=1788214746
     Price: 45,00 $ USD
 - [Soporte de vidrio para mando PS5, PS4, Xbox y Switch](https://www.kurostash.com/products/soporte-de-controles-comandos-ps5-xbox-ps4-gamepad): Soporte de vidrio para mando de PS5, PS4, Xbox y Switch. 28 × 19 × 18 cm, estable y decorativo para tu setup.
-  Updated: 2026-12-20T05:28:51Z
+  Updated: 2026-12-27T05:33:51Z
   Vendor: Royaldraid
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0676/3993/5075/files/Soporte_para_Mandos_God_of_War_Kuro_Stash.webp?v=1788214746
   Price: 45,00 $ USD
 - [Figura figma Link Tears of the Kingdom | Kuro Stash](https://www.kurostash.com/products/figura-figma-link-totk): Figura figma de Link (Zelda: Tears of the Kingdom), articulada, con Espada Maestra, escudo, capa y peana.
-  Updated: 2026-12-20T05:28:52Z
+  Updated: 2026-12-27T05:33:51Z
   Vendor: GOOD SMILE COMPANY
   Product Type: 
   Availability: Available
@@ -231,14 +231,14 @@ Políticas
     Image: https://cdn.shopify.com/s/files/1/0676/3993/5075/files/S9b5b10f004834a1f8daab29eee9753c7F_db115df9-6c3d-4326-b2af-218251a2a24f.webp?v=1783539894
     Price: 68,00 $ USD
 - [Figura Cartethyia 26 cm – Wuthering Waves](https://www.kurostash.com/products/figura-de-accion-26cm-wuthering-waves-cartethyia): Figura de Cartethyia de Wuthering Waves, 26 cm en PVC, con alas extendidas y gran detalle. Ideal para tu vitrina.
-  Updated: 2026-12-20T05:28:51Z
+  Updated: 2026-12-27T05:33:52Z
   Vendor: Kuro Stash
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0676/3993/5075/files/Figura_de_coleccion_Cartethyia_Kuro_Stash_1.webp?v=1788214747
   Price: 120,00 $ USD
 - [Bloques Dragón de Hielo motorizado 1646 piezas](https://www.kurostash.com/products/bloques-de-construccion-dragon-de-hielo): Bloques Dragón de Hielo de 1646 piezas con motor que mueve la cabeza y ojos iluminados. Reto para constructores avanzados.
-  Updated: 2026-12-20T05:28:51Z
+  Updated: 2026-12-27T05:33:51Z
   Vendor: FUNXINEE
   Product Type: 
   Availability: Available
@@ -252,7 +252,7 @@ Políticas
     Image: https://cdn.shopify.com/s/files/1/0676/3993/5075/files/FUNXINEE_1646_piezas_Bloques_de_construcci_n_con_motor_electrico_Drag_n_de_hielo_Kuro_Stash.jpg?v=1797274565
     Price: 145,00 $ USD
 - [Caja sorpresa Neo Eden muñeca articulada 1/6](https://www.kurostash.com/products/caja-sorpresa-neo-eden-light-nightmare-twin): Caja sorpresa Neo Eden Light Nightmare Twin: muñeca articulada 1/6 en PVC, con ediciones secretas. ¡Descubre cuál te toca!
-  Updated: 2026-12-20T05:28:52Z
+  Updated: 2026-12-27T05:46:06Z
   Vendor: XiDonDon
   Product Type: 
   Availability: Available
@@ -282,7 +282,7 @@ Políticas
     Image: https://cdn.shopify.com/s/files/1/0676/3993/5075/files/Sa4fa500e7da047b99fc3fb3732771004u.webp?v=1797274565
     Price: 28,47 $ USD
 - [Soporte para audífonos anime Sakura Card Captor | Kuro Stash](https://www.kurostash.com/products/soporte-audifonos-anime-kawaii): Soporte para audífonos con diseño anime kawaii. Ordena tu escritorio gamer y decora tu espacio. En 4 colores.
-  Updated: 2026-12-20T05:28:52Z
+  Updated: 2026-12-27T05:33:51Z
   Vendor: TLXT
   Product Type: 
   Availability: Available
@@ -304,14 +304,14 @@ Políticas
     Image: https://cdn.shopify.com/s/files/1/0676/3993/5075/files/S5f1878488e084d11ba0979992f4cc74bw.webp?v=1797274565
     Price: 80,00 $ USD
 - [Paraguas cosplay Navia – Genshin Impact | Kuro Stash](https://www.kurostash.com/products/paraguas-cosplay-navia): Paraguas de Navia para cosplay (Genshin Impact). Accesorio fiel al personaje para convenciones y sesiones de fotos.
-  Updated: 2026-12-20T05:28:52Z
+  Updated: 2026-12-27T05:33:51Z
   Vendor: Wetrose
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0676/3993/5075/files/Sb0854604159b424fb7cefc430675e721U.webp?v=1797274565
   Price: 115,00 $ USD
 - [Mousepad Augusta – Wuthering Waves | Kuro Stash](https://www.kurostash.com/products/mousepad-augusta-wuthering-waves): Mousepad de Augusta (Wuthering Waves) con base antideslizante e impresión HD. 20 diseños, hasta 100×50 cm.
-  Updated: 2026-12-20T05:28:51Z
+  Updated: 2026-12-27T05:33:51Z
   Vendor: BuDuCoost
   Product Type: 
   Availability: Available
@@ -517,7 +517,7 @@ Políticas
     Image: https://cdn.shopify.com/s/files/1/0676/3993/5075/files/S967e70f750654bd8bea5820a40f77cccz.webp?v=1797274685
     Price: 24,00 $ USD
 - [Pines esmaltados de Maomao, 6 diseños | Kuro Stash](https://www.kurostash.com/products/pines-maomao): Pines esmaltados de Maomao, 6 diseños (Los diarios de la boticaria). Decora tu mochila o chaqueta con tu anime favorito.
-  Updated: 2026-12-20T05:28:52Z
+  Updated: 2026-12-27T05:33:51Z
   Vendor: Miss Zoe
   Product Type: 
   Availability: Available
@@ -561,7 +561,7 @@ Políticas
     Image: https://cdn.shopify.com/s/files/1/0676/3993/5075/files/Sc1ba2ef63b7148f1b3d0ab2e99e277523.webp?v=1794092990
     Price: 18,00 $ USD
 - [Pintura con diamantes Maomao y Jinshi | Kuro Stash](https://www.kurostash.com/products/pintura-diamantes-maomao-jinshi): Kit de pintura con diamantes de Maomao y Jinshi. 22 diseños, piezas redondas o cuadradas, de 20×30 a 50×70 cm.
-  Updated: 2026-12-20T05:28:47Z
+  Updated: 2026-12-27T05:33:50Z
   Vendor: KAYOU
   Product Type: 
   Availability: Available
@@ -767,7 +767,7 @@ Políticas
     Image: https://cdn.shopify.com/s/files/1/0676/3993/5075/files/Sf2075548be3449b08d655d746c5acf04P.webp?v=1797274744
     Price: 60,00 $ USD
 - [Peluca cosplay Maomao con moños y trenzas | Kuro Stash](https://www.kurostash.com/products/peluca-cosplay-maomao): Peluca cosplay de Maomao con moños y trenzas (Los diarios de la boticaria). Set de 6 peinados, talla única.
-  Updated: 2026-12-20T05:28:51Z
+  Updated: 2026-12-27T05:33:51Z
   Vendor: DOKIDOKI
   Product Type: 
   Availability: Available
@@ -796,7 +796,7 @@ Políticas
   Image: https://cdn.shopify.com/s/files/1/0676/3993/5075/files/S48da500ab076451396220893510019b9K.webp?v=1797274565
   Price: 70,00 $ USD
 - [Sticker holográfico tarjeta – Los diarios de la boticaria](https://www.kurostash.com/products/sticker-tarjeta-anime-apothecary-diaries-holografico): Sticker holográfico para tarjeta con diseño de Los diarios de la boticaria. Personaliza tu tarjeta de débito o crédito.
-  Updated: 2026-12-20T05:28:52Z
+  Updated: 2026-12-27T05:33:51Z
   Vendor: Magic Shark
   Product Type: 
   Availability: Available
@@ -922,7 +922,7 @@ Políticas
     Image: https://cdn.shopify.com/s/files/1/0676/3993/5075/files/S503b9f244d4546d79e27eaa8978654a6u.webp?v=1797274565
     Price: 6,50 $ USD
 - [Pintura con diamantes Los diarios de la boticaria](https://www.kurostash.com/products/pintura-diamantes-diarios-de-la-boticaria): Kit de pintura con diamantes de Los diarios de la boticaria: 23 diseños, piezas redondas o cuadradas, de 20×30 a 50×70 cm.
-  Updated: 2026-12-20T05:28:51Z
+  Updated: 2026-12-27T05:33:51Z
   Vendor: KAYOU
   Product Type: 
   Availability: Available
@@ -1128,7 +1128,7 @@ Políticas
     Image: https://cdn.shopify.com/s/files/1/0676/3993/5075/files/Sc8ff87ebbf724955bf7d0754120f47ac8.webp?v=1797274625
     Price: 16,99 $ USD
 - [Disfraz cosplay Maomao – Los diarios de la boticaria](https://www.kurostash.com/products/partial-ready-for-ship-maomao-cosplay-costume-the-apothecary-diaries-xs-3xl-dokidoki-sr-mao-mao-upgraded-dress-plus-size): Disfraz cosplay de Maomao (Los diarios de la boticaria): chaqueta, falda y top. Tallas XS a 4XL. Ideal para convenciones.
-  Updated: 2026-12-20T05:28:51Z
+  Updated: 2026-12-27T05:33:50Z
   Vendor: DOKIDOKI
   Product Type: 
   Availability: Available
