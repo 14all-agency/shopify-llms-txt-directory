@@ -8,12 +8,12 @@
 - Timezone: America/Los_Angeles
 - Created At: 2026-01-20T04:00:01Z
 - Contact Email: vistar.wang@gmail.com
-- Updated At: 2026-12-20T00:50:16.665Z
+- Updated At: 2026-12-28T00:49:56.365Z
 
 ## Products
 
 - [Dawn 160ml Double-Walled Espresso Cup | 1988 Coffee](https://www.1988coffee.com/products/dawn-espresso-cups-double-walled-stainless-steel-80ml): Choose a 160ml double-walled stainless steel espresso cup in seven colors. Sized for double espresso, cortado, flat white, and other small drinks. Shop now.
-  Updated: 2026-12-16T18:01:23Z
+  Updated: 2026-12-22T07:29:45Z
   Vendor: 1988 Coffee
   Product Type: Espresso Cup
   Availability: Available
@@ -47,22 +47,22 @@
     Image: https://cdn.shopify.com/s/files/1/0689/4419/9757/files/16-100_5d0b2535-a576-4142-a8c6-218149a09966.jpg?v=1794386825
     Price: $13.19 USD
 - [Star-Track WDT Needle Distributor 58mm](https://www.1988coffee.com/products/black-myth-planetary-wdt-tool-rotary-needle-distributor-58mm): 10-needle rotary WDT tool for consistent espresso puck prep. Eliminates clumps, 58mm fit, walnut handle.
-  Updated: 2026-12-16T18:01:24Z
+  Updated: 2026-12-22T07:58:57Z
   Vendor: 1988 Coffee
   Product Type: WDT Needle Distributor
   Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0689/4419/9757/files/O1CN017OY0P91aDA1VYrl8P__0-item_pic.webp?v=1793006750
+  Image: https://cdn.shopify.com/s/files/1/0689/4419/9757/files/O1CN017OY0P91aDA1VYrl8P__0-item_pic.webp?v=1797926324
   - [Star-Track Needle Distributor—58mm Universal / Aluminum](https://www.1988coffee.com/products/black-myth-planetary-wdt-tool-rotary-needle-distributor-58mm?variant=42774968270925)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0689/4419/9757/files/15-100_a590be70-e0f7-4d2d-95b7-0132ae0f93fe.jpg?v=1793006752
+    Image: https://cdn.shopify.com/s/files/1/0689/4419/9757/files/15-100_a590be70-e0f7-4d2d-95b7-0132ae0f93fe.jpg?v=1797926322
     Price: $64.80 USD
   - [Star-Track Needle Distributor—53/54mm Universal / Aluminum](https://www.1988coffee.com/products/black-myth-planetary-wdt-tool-rotary-needle-distributor-58mm?variant=42774968303693)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0689/4419/9757/files/14-100_fd35033c-c133-4632-831f-4a681ec5b44d.jpg?v=1793006754
+    Image: https://cdn.shopify.com/s/files/1/0689/4419/9757/files/14-100_fd35033c-c133-4632-831f-4a681ec5b44d.jpg?v=1797926324
     Price: $64.80 USD
   - [Star-Track Needle Distributor—51mm Universal / Aluminum](https://www.1988coffee.com/products/black-myth-planetary-wdt-tool-rotary-needle-distributor-58mm?variant=42774968336461)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0689/4419/9757/files/13-100_5ee4a0e3-46a3-4f9c-b380-ddca90b4d672.jpg?v=1793006753
+    Image: https://cdn.shopify.com/s/files/1/0689/4419/9757/files/13-100_5ee4a0e3-46a3-4f9c-b380-ddca90b4d672.jpg?v=1797926326
     Price: $64.80 USD
 - [Cloud Fall 3-in-1 Distributor Tamper Walnut](https://www.1988coffee.com/products/walnut-wood-3-in-1-espresso-tamper-distributor-set): All-in-one gravity distributor and tamper combo with walnut side handles. Saves counter space, consistent pucks.
   Updated: 2026-12-16T18:01:24Z
@@ -83,7 +83,7 @@
     Image: https://cdn.shopify.com/s/files/1/0689/4419/9757/files/13-100_eabc6906-a73a-4243-a116-5ea618629f6f.jpg?v=1787836005
     Price: $34.79 USD
 - [Espresso Tamping Mat for Coffee Station](https://www.1988coffee.com/products/silicone-espresso-tamping-mat-coffee-bar-station-organizer): Non-slip silicone tamping mat with corner pocket for tamper and tools. Heat-resistant, easy to clean. For 58mm portafilters.
-  Updated: 2026-12-16T18:01:24Z
+  Updated: 2026-12-25T17:21:08Z
   Vendor: 1988 Coffee
   Product Type: Espresso Tamping Mat
   Availability: Available
@@ -95,7 +95,7 @@
   - [Drain Bar Mat (Small Size)](https://www.1988coffee.com/products/silicone-espresso-tamping-mat-coffee-bar-station-organizer?variant=42775904616525)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0689/4419/9757/files/16_2-100.jpg?v=1787835782
-    Price: $4.79 USD
+    Price: $8.49 USD
   - [Drain Bar Mat (Medium Size)](https://www.1988coffee.com/products/silicone-espresso-tamping-mat-coffee-bar-station-organizer?variant=42775904649293)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0689/4419/9757/files/16_3-100.jpg?v=1787835565
@@ -125,7 +125,7 @@
     Image: https://cdn.shopify.com/s/files/1/0689/4419/9757/files/14-100_1_5da4eddc-3864-480d-9c30-8e9304713e0e.jpg?v=1787835748
     Price: $8.39 USD
 - [Espresso Puck Screen | 51mm, 53/54mm & 58mm](https://www.1988coffee.com/products/espresso-filter-basket-58mm-portafilter-basket-double-layer-coffee-basket-precision-filter-basket-18g-coffee-basket-22g-espresso-basket): Compare Dual Dispersion puck screen options in 51mm, 53/54mm and 58mm. Check dimensions, basket headspace and package details before ordering.
-  Updated: 2026-12-16T18:01:25Z
+  Updated: 2026-12-25T17:21:11Z
   Vendor: 1988 Coffee
   Product Type: Espresso Puck Screen
   Availability: Available
@@ -133,17 +133,17 @@
   - [Dual Dispersion Screen  (0.8mm)-58mm universal](https://www.1988coffee.com/products/espresso-filter-basket-58mm-portafilter-basket-double-layer-coffee-basket-precision-filter-basket-18g-coffee-basket-22g-espresso-basket?variant=42775913791565)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0689/4419/9757/files/15-100_566091a5-6403-454c-bd81-b3611a2897ba.jpg?v=1787835536
-    Price: $5.99 USD
+    Price: $6.03 USD
   - [Dual Dispersion Screen  (0.8mm)-53/54mm universal](https://www.1988coffee.com/products/espresso-filter-basket-58mm-portafilter-basket-double-layer-coffee-basket-precision-filter-basket-18g-coffee-basket-22g-espresso-basket?variant=42775913824333)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0689/4419/9757/files/13-100_9625b5fe-2910-4307-9419-31396945eb9b.jpg?v=1787835675
-    Price: $5.99 USD
+    Price: $6.03 USD
   - [Dual Dispersion Screen  (0.8mm)-51mm universal](https://www.1988coffee.com/products/espresso-filter-basket-58mm-portafilter-basket-double-layer-coffee-basket-precision-filter-basket-18g-coffee-basket-22g-espresso-basket?variant=42775913857101)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0689/4419/9757/files/14-100_9a252f5e-c364-4daa-9cec-2fb891b1fdfe.jpg?v=1787835402
-    Price: $5.99 USD
-- [S-Bottom Gravity Espresso Distributor – Self-Leveling](https://www.1988coffee.com/products/gravity-self-leveling-coffee-distributor-adaptive-height-espresso-distribution-tool-54mm-58mm-universal-distribution-hammer-set): Curved base auto-levels on any coffee bed. No spinning technique needed. Compatible with 51/53/54/58mm portafilters. $20.39.
-  Updated: 2026-12-16T18:01:25Z
+    Price: $6.03 USD
+- [S-Bottom Gravity Espresso Distributor – Self-Leveling](https://www.1988coffee.com/products/gravity-self-leveling-coffee-distributor-adaptive-height-espresso-distribution-tool-54mm-58mm-universal-distribution-hammer-set): Curved base auto-levels on any coffee bed. No spinning technique needed. Compatible with 51/53/54/58mm portafilters. $24.58.
+  Updated: 2026-12-25T17:21:13Z
   Vendor: 1988 Coffee
   Product Type: Espresso Distributor
   Availability: Available
@@ -151,29 +151,29 @@
   - [S-Bottom Gravity Espresso Distributor 58mm universal-black](https://www.1988coffee.com/products/gravity-self-leveling-coffee-distributor-adaptive-height-espresso-distribution-tool-54mm-58mm-universal-distribution-hammer-set?variant=42775922311245)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0689/4419/9757/files/15-100_9acac760-5d03-4147-b8a9-5e2ee0e20fa9.jpg?v=1787835396
-    Price: $20.39 USD
+    Price: $24.58 USD
   - [S-Bottom Gravity Espresso Distributor 54mm universal-black](https://www.1988coffee.com/products/gravity-self-leveling-coffee-distributor-adaptive-height-espresso-distribution-tool-54mm-58mm-universal-distribution-hammer-set?variant=42775922344013)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0689/4419/9757/files/14-100_8e8eafe4-045c-43ba-b7f0-6e02a72394c0.jpg?v=1787835654
-    Price: $20.39 USD
+    Price: $24.58 USD
   - [S-Bottom Gravity Espresso Distributor 54mm universal-silver](https://www.1988coffee.com/products/gravity-self-leveling-coffee-distributor-adaptive-height-espresso-distribution-tool-54mm-58mm-universal-distribution-hammer-set?variant=42775922376781)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0689/4419/9757/files/15_2-100_5b2babf8-dc62-456d-80e7-abc086b173d9.jpg?v=1787835483
-    Price: $20.39 USD
+    Price: $24.58 USD
   - [S-Bottom Gravity Espresso Distributor 51mm universal-black](https://www.1988coffee.com/products/gravity-self-leveling-coffee-distributor-adaptive-height-espresso-distribution-tool-54mm-58mm-universal-distribution-hammer-set?variant=42775922409549)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0689/4419/9757/files/13-100_4f9965aa-bd20-4d2e-b02c-35d40311d750.jpg?v=1787835959
-    Price: $20.39 USD
+    Price: $24.58 USD
   - [S-Bottom Gravity Espresso Distributor 58mm universal-silver](https://www.1988coffee.com/products/gravity-self-leveling-coffee-distributor-adaptive-height-espresso-distribution-tool-54mm-58mm-universal-distribution-hammer-set?variant=42832792289357)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0689/4419/9757/files/16-100_29963841-0527-40e0-9681-1decdc0dc3f6.jpg?v=1787835743
-    Price: $20.39 USD
+    Price: $24.58 USD
   - [S-Bottom Gravity Espresso Distributor 51mm universal-silver](https://www.1988coffee.com/products/gravity-self-leveling-coffee-distributor-adaptive-height-espresso-distribution-tool-54mm-58mm-universal-distribution-hammer-set?variant=42832792485965)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0689/4419/9757/files/15_-100_1_79858314-663a-4834-b712-d25cb4bc6917.jpg?v=1787835611
-    Price: $20.39 USD
+    Price: $24.58 USD
 - [Black Myth 58mm 30LB Impact Tamper | 1988 Coffee](https://www.1988coffee.com/products/constant-force-tamper-impact-tamper-30lb-tamper-spring-rebound-tamper-espresso-tamper-set-barista-tools): 58mm impact-rebound espresso tamper calibrated to 30 lb for repeatable puck prep. Choose the tamper-only option or a 58mm tool bundle.
-  Updated: 2026-12-16T18:01:25Z
+  Updated: 2026-12-26T08:29:16Z
   Vendor: 1988 Coffee
   Product Type: Espresso Tamper
   Availability: Available
@@ -199,7 +199,7 @@
     Image: https://cdn.shopify.com/s/files/1/0689/4419/9757/files/14-100_b51664ac-b845-4dd2-a64e-b62d9f7e4208.jpg?v=1787835774
     Price: $74.40 USD
 - [Phantom Latte Art Milk Pitcher | Listed 600ml Option](https://www.1988coffee.com/products/milk-pitcher-latte-art-pitcher-milk-frothing-pitcher-espresso-milk-jug-precision-spout-milk-cup-600ml-milk-pitcher): Choose a Phantom latte art milk pitcher in Frosted Black, Wilderness Green, or Sand Beige White. Listed 600ml option with a narrow spout.
-  Updated: 2026-12-16T18:01:26Z
+  Updated: 2026-12-26T08:27:46Z
   Vendor: 1988 Coffee
   Product Type: Milk Pitcher
   Availability: Available
@@ -217,7 +217,7 @@
     Image: https://cdn.shopify.com/s/files/1/0689/4419/9757/files/15-100_86e0e855-b05a-492e-abfc-bc1d2d59080f.jpg?v=1787835480
     Price: $28.79 USD
 - [Solid Walnut Espresso Tamper 58mm with Stand | COFFEECONCEPT](https://www.1988coffee.com/products/walnut-wood-espresso-tamper-58mm-stainless-steel-consistent-pressure): Handcrafted solid walnut handle espresso tamper set with matching accessories. 58mm precision fit, natural wood grain.
-  Updated: 2026-12-16T18:01:26Z
+  Updated: 2026-12-26T08:27:56Z
   Vendor: 1988 Coffee
   Product Type: Espresso Puck Prep Set
   Availability: Available
@@ -239,7 +239,7 @@
     Image: https://cdn.shopify.com/s/files/1/0689/4419/9757/files/13-100_1_0db93a3b-7b61-4f4b-86d2-1678a073c61e.jpg?v=1787835594
     Price: $39.59 USD
 - [Diamond Faceted Milk Pitcher for Latte Art](https://www.1988coffee.com/products/milk-pitcher-latte-art-pitcher-milk-frothing-pitcher-diamond-milk-jug-stainless-steel-milk-cup-coffee-milk-pitcher-with-scale): Unique diamond-cut stainless steel milk pitcher. Faceted grip, precision spout for latte art. 350ml & 600ml sizes.
-  Updated: 2026-12-16T18:01:26Z
+  Updated: 2026-12-26T08:28:56Z
   Vendor: 1988 Coffee
   Product Type: Milk Pitcher
   Availability: Available
@@ -269,7 +269,7 @@
     Image: https://cdn.shopify.com/s/files/1/0689/4419/9757/files/16-100.jpg?v=1787835654
     Price: $29.99 USD
 - [Walnut Espresso Tool Organizer Stand](https://www.1988coffee.com/products/walnut-wood-coffee-tool-storage-stand-for-tamper-distributor): Handcrafted walnut storage stand with multiple slots for tampers, distributors, and accessories. Coffee station centerpiece.
-  Updated: 2026-12-16T18:01:26Z
+  Updated: 2026-12-26T08:27:57Z
   Vendor: 1988 Coffee
   Product Type: Espresso Puck Prep Set
   Availability: Available
@@ -291,7 +291,7 @@
     Image: https://cdn.shopify.com/s/files/1/0689/4419/9757/files/14_2-100_67655d8a-ddfc-4b4c-aa57-908012e96107.jpg?v=1787832895
     Price: $20.39 USD
 - [Magnetic Dosing Ring | 51mm, 53/54mm & 58mm](https://www.1988coffee.com/products/coffee-dosing-ring-magnetic-dosing-funnel-anti-fly-powder-ring-grinder-powder-receiver-58mm-dosing-ring): Shop magnetic dosing rings in 51mm, 53/54mm, and 58mm options, in black or silver. Check basket rim fit and  before use.
-  Updated: 2026-12-16T18:01:27Z
+  Updated: 2026-12-25T17:21:20Z
   Vendor: 1988 Coffee
   Product Type: Coffee Dosing Accessory
   Availability: Available
@@ -299,15 +299,15 @@
   - [Magnetic Powder Ring - Black 【58mm Universal】](https://www.1988coffee.com/products/coffee-dosing-ring-magnetic-dosing-funnel-anti-fly-powder-ring-grinder-powder-receiver-58mm-dosing-ring?variant=42783086248013)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0689/4419/9757/files/58-1_c05a2981-e734-4c5b-adbb-900c439d5769.jpg?v=1787832905
-    Price: $9.59 USD
+    Price: $11.59 USD
   - [Magnetic Powder Ring - Black [53/54mmUniversal ]](https://www.1988coffee.com/products/coffee-dosing-ring-magnetic-dosing-funnel-anti-fly-powder-ring-grinder-powder-receiver-58mm-dosing-ring?variant=42783086280781)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0689/4419/9757/files/53-54-1_184479bb-191e-486b-a817-2d508e6a4dfc.jpg?v=1787832906
-    Price: $9.59 USD
+    Price: $11.05 USD
   - [Magnetic Powder Ring - Black 【51mm Universal】](https://www.1988coffee.com/products/coffee-dosing-ring-magnetic-dosing-funnel-anti-fly-powder-ring-grinder-powder-receiver-58mm-dosing-ring?variant=42783086313549)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0689/4419/9757/files/51-1_aa559804-3857-4f16-b462-03eca38350ab.jpg?v=1787832908
-    Price: $9.59 USD
+    Price: $10.50 USD
   - [Magnetic Powder Ring - Silver 【53/54mm Universal】](https://www.1988coffee.com/products/coffee-dosing-ring-magnetic-dosing-funnel-anti-fly-powder-ring-grinder-powder-receiver-58mm-dosing-ring?variant=42819463708749)
     Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/0689/4419/9757/files/53-54-1_c4154acc-01eb-408a-b6c2-d995912d097f.jpg?v=1787832908
@@ -321,7 +321,7 @@
     Image: https://cdn.shopify.com/s/files/1/0689/4419/9757/files/51-1_3fafc977-6fdb-4612-b42e-0551f10a9f6f.jpg?v=1787832911
     Price: $9.59 USD
 - [Espresso Filter Paper | 51mm, 53/54mm & 58mm](https://www.1988coffee.com/products/coffee-filter-paper-portafilter-filter-paper-espresso-filter-paper-secondary-filter-paper-58mm-filter-paper): Shop round espresso filter paper in 51mm, 53/54mm, and 58mm selections. Measure your portafilter basket before choosing a size.
-  Updated: 2026-12-16T18:01:27Z
+  Updated: 2026-12-26T08:28:16Z
   Vendor: 1988 Coffee
   Product Type: Espresso Filter Paper
   Availability: Available
@@ -366,7 +366,7 @@
     Image: https://cdn.shopify.com/s/files/1/0689/4419/9757/files/14_2-100_720e1a9e-cde8-46c4-aa19-0d6e3dba8ce4.jpg?v=1787835821
     Price: $11.99 USD
 - [Vertical-Striped Gravity Espresso Distributor](https://www.1988coffee.com/products/coffee-distributor-gravity-distributor-self-weight-distributor-vertical-striped-distributor-espresso-tamper-set): Shop black or silver vertical-striped gravity espresso distributor options in 51mm, 53/54mm, and 58mm. Check current variant pricing and availability.
-  Updated: 2026-12-16T18:01:28Z
+  Updated: 2026-12-25T17:21:41Z
   Vendor: 1988 Coffee
   Product Type: Espresso Distributor
   Availability: Available
@@ -374,27 +374,27 @@
   - [Striped self-weighting powder applicator black - 58mm](https://www.1988coffee.com/products/coffee-distributor-gravity-distributor-self-weight-distributor-vertical-striped-distributor-espresso-tamper-set?variant=42783193202765)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0689/4419/9757/files/20260325112312_494_496.jpg?v=1787835954
-    Price: $19.19 USD
+    Price: $22.81 USD
   - [Striped self-weighting powder applicator black - 53/54mm](https://www.1988coffee.com/products/coffee-distributor-gravity-distributor-self-weight-distributor-vertical-striped-distributor-espresso-tamper-set?variant=42783193235533)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0689/4419/9757/files/20260325112313_495_496.jpg?v=1787835879
-    Price: $19.19 USD
+    Price: $22.81 USD
   - [Striped self-weighting powder applicator black - 51mm](https://www.1988coffee.com/products/coffee-distributor-gravity-distributor-self-weight-distributor-vertical-striped-distributor-espresso-tamper-set?variant=42783193268301)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0689/4419/9757/files/20260325112314_496_496.jpg?v=1787835756
-    Price: $19.19 USD
+    Price: $22.81 USD
   - [Striped self-weighting powder applicator silver - 58mm](https://www.1988coffee.com/products/coffee-distributor-gravity-distributor-self-weight-distributor-vertical-striped-distributor-espresso-tamper-set?variant=42783193301069)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0689/4419/9757/files/111.jpg?v=1787835934
-    Price: $19.19 USD
+    Price: $22.81 USD
   - [Striped self-weighting powder applicator silver - 53/54mm](https://www.1988coffee.com/products/coffee-distributor-gravity-distributor-self-weight-distributor-vertical-striped-distributor-espresso-tamper-set?variant=42783193333837)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0689/4419/9757/files/20260325112315_498_496.jpg?v=1787835949
-    Price: $19.19 USD
+    Price: $22.81 USD
   - [Striped self-weighting powder applicator silver - 51mm](https://www.1988coffee.com/products/coffee-distributor-gravity-distributor-self-weight-distributor-vertical-striped-distributor-espresso-tamper-set?variant=42783193366605)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0689/4419/9757/files/20260325112314_497_496.jpg?v=1787835740
-    Price: $19.19 USD
+    Price: $22.81 USD
   - [Self-weight gravity powder combination set - Black 58mm](https://www.1988coffee.com/products/coffee-distributor-gravity-distributor-self-weight-distributor-vertical-striped-distributor-espresso-tamper-set?variant=42783193595981)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0689/4419/9757/files/h58.png?v=1787835802
@@ -420,7 +420,7 @@
     Image: https://cdn.shopify.com/s/files/1/0689/4419/9757/files/s51.png?v=1787835677
     Price: $50.40 USD
 - [100ml Espresso Measuring Cup with Spout | 1988 Coffee](https://www.1988coffee.com/products/espresso-measuring-cup-volcano-extraction-cup-coffee-shot-glass-milk-pitcher-stainless-steel-measuring-cup): Measure espresso volume in a 100ml stainless steel cup with a visible scale, stable base, side handle, and pour spout. Available in four finishes. Shop now.
-  Updated: 2026-12-17T00:22:08Z
+  Updated: 2026-12-26T08:29:16Z
   Vendor: 1988 Coffee
   Product Type: Espresso Shot Glass
   Availability: Available
@@ -442,7 +442,7 @@
     Image: https://cdn.shopify.com/s/files/1/0689/4419/9757/files/13-100_2.jpg?v=1787835625
     Price: $7.19 USD
 - [Cute Bear Tamper Set with Walnut Stand](https://www.1988coffee.com/products/coffee-tamper-set-cute-bear-tamper-walnut-tamper-base-coffee-tool-storage-espresso-tamper): Adorable bear-shaped tamper set with solid walnut storage stand. Great gift for espresso lovers. 58mm fit.
-  Updated: 2026-12-16T18:01:28Z
+  Updated: 2026-12-25T17:21:21Z
   Vendor: 1988 Coffee
   Product Type: Espresso Puck Prep Set
   Availability: Available
@@ -450,13 +450,13 @@
   - [Cute Bear Solid Wood Stand - Small Size【58 Universal】](https://www.1988coffee.com/products/coffee-tamper-set-cute-bear-tamper-walnut-tamper-base-coffee-tool-storage-espresso-tamper?variant=42785488371789)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0689/4419/9757/files/14-100_1.jpg?v=1787835395
-    Price: $28.79 USD
+    Price: $31.47 USD
   - [Cute Bear Solid Wood Stand - Large Size【58 Universal】](https://www.1988coffee.com/products/coffee-tamper-set-cute-bear-tamper-walnut-tamper-base-coffee-tool-storage-espresso-tamper?variant=42785488404557)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0689/4419/9757/files/13-100_1.jpg?v=1787835783
     Price: $34.79 USD
 - [Espresso Tamper + WDT Tool Set – 2-in-1 Puck Prep](https://www.1988coffee.com/products/espresso-tamper-set-wdt): Compare 51mm, 53/54mm and 58mm options for this espresso tamper and WDT set. Check basket fit, package details and availability before ordering.
-  Updated: 2026-12-16T18:01:29Z
+  Updated: 2026-12-26T08:28:37Z
   Vendor: 1988 Coffee
   Product Type: Espresso Puck Prep Set
   Availability: Available
@@ -474,7 +474,7 @@
     Image: https://cdn.shopify.com/s/files/1/0689/4419/9757/files/14-100.jpg?v=1787835457
     Price: $34.79 USD
 - [Sawada Wide-Mouth Latte Art Cup Ceramic](https://www.1988coffee.com/products/sawada-cup-latte-art-cup-coffee-cup-and-saucer-ceramic-coffee-cup-espresso-latte-cup): Wide-mouth ceramic cup for latte art practice. Inspired by Sawada pro design. Thick walls, premium ceramic feel.
-  Updated: 2026-12-16T18:01:29Z
+  Updated: 2026-12-26T08:28:53Z
   Vendor: 1988 Coffee
   Product Type: Espresso Cup
   Availability: Available
@@ -500,7 +500,7 @@
     Image: https://cdn.shopify.com/s/files/1/0689/4419/9757/files/20260327182039_672_496.jpg?v=1787835431
     Price: $13.19 USD
 - [Muyu Espresso Tamper | 51mm, 53/54mm & 58mm](https://www.1988coffee.com/products/constant-force-tamper-consistent-pressure-tamper-walnut-coffee-tamper-espresso-tamper-balanced-spring-tamper): Shop the Muyu espresso tamper in 51mm, 53/54mm, and 58mm selections. Check your basket measurement and choose the listed size before ordering.
-  Updated: 2026-12-18T03:33:46Z
+  Updated: 2026-12-26T08:28:12Z
   Vendor: 1988 Coffee
   Product Type: Espresso Tamper
   Availability: Available
@@ -518,7 +518,7 @@
     Image: https://cdn.shopify.com/s/files/1/0689/4419/9757/files/20260327165134_653_496.jpg?v=1787835391
     Price: $28.79 USD
 - [Airtight Coffee Canister – Vacuum Seal Valve](https://www.1988coffee.com/products/coffee-canister-coffee-bean-storage-airtight-coffee-container-one-way-valve-coffee-jar): Keep coffee beans fresh 3x longer. Stainless steel vacuum-seal canister with one-way CO2 valve. 1.2L & 1.5L.
-  Updated: 2026-12-16T18:01:29Z
+  Updated: 2026-12-25T17:21:42Z
   Vendor: 1988 Coffee
   Product Type: Coffee Storage
   Availability: Available
@@ -526,25 +526,25 @@
   - [Coffee Seal Can - 1.2L Milky White](https://www.1988coffee.com/products/coffee-canister-coffee-bean-storage-airtight-coffee-container-one-way-valve-coffee-jar?variant=42785879588941)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0689/4419/9757/files/66sw1.2.png?v=1787835524
-    Price: $14.39 USD
+    Price: $15.39 USD
   - [Coffee Seal Can - 1.2L Frosted Black](https://www.1988coffee.com/products/coffee-canister-coffee-bean-storage-airtight-coffee-container-one-way-valve-coffee-jar?variant=42785879621709)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0689/4419/9757/files/66sh1.2.png?v=1787835548
-    Price: $14.39 USD
+    Price: $15.39 USD
   - [Coffee Seal Can - 1.2L Stainless Steel](https://www.1988coffee.com/products/coffee-canister-coffee-bean-storage-airtight-coffee-container-one-way-valve-coffee-jar?variant=42785879654477)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0689/4419/9757/files/66sy1.2.png?v=1787835728
-    Price: $14.39 USD
+    Price: $15.39 USD
   - [Coffee Seal Can - 1.5L Milky White](https://www.1988coffee.com/products/coffee-canister-coffee-bean-storage-airtight-coffee-container-one-way-valve-coffee-jar?variant=42785879687245)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0689/4419/9757/files/66mw1.5.png?v=1787836268
-    Price: $14.39 USD
+    Price: $15.93 USD
   - [Coffee Seal Can - 1.5L Frosted Black](https://www.1988coffee.com/products/coffee-canister-coffee-bean-storage-airtight-coffee-container-one-way-valve-coffee-jar?variant=42785879720013)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0689/4419/9757/files/66mh1.5.png?v=1787835687
-    Price: $14.39 USD
+    Price: $15.93 USD
 - [Bell Milk Pitcher 350/500ml Latte Art](https://www.1988coffee.com/products/bell-milk-pitcher-500ml-stainless-steel-latte-art-steaming-jug): Classic bell-shaped stainless steel milk pitcher for smooth latte art. Beginner-friendly spout. 350ml & 500ml sizes.
-  Updated: 2026-12-16T18:01:30Z
+  Updated: 2026-12-25T17:21:41Z
   Vendor: 1988 Coffee
   Product Type: Milk Pitcher
   Availability: Available
@@ -552,41 +552,41 @@
   - [Espresso Milk Frothing Pitcher - 500ml Sand Beige](https://www.1988coffee.com/products/bell-milk-pitcher-500ml-stainless-steel-latte-art-steaming-jug?variant=42785974779981)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0689/4419/9757/files/20260327142254_635_496.jpg?v=1787835814
-    Price: $15.59 USD
+    Price: $18.31 USD
   - [Espresso Milk Frothing Pitcher - 350ml Sand Beige](https://www.1988coffee.com/products/bell-milk-pitcher-500ml-stainless-steel-latte-art-steaming-jug?variant=42785974812749)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0689/4419/9757/files/20260327142253_632_496.jpg?v=1787835874
-    Price: $13.19 USD
+    Price: $17.01 USD
   - [Espresso Milk Frothing Pitcher - 500ml Frosted Black](https://www.1988coffee.com/products/bell-milk-pitcher-500ml-stainless-steel-latte-art-steaming-jug?variant=42785974845517)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0689/4419/9757/files/20260327142255_636_496.jpg?v=1787835436
-    Price: $15.59 USD
+    Price: $18.31 USD
   - [Espresso Milk Frothing Pitcher - 350ml Frosted Black](https://www.1988coffee.com/products/bell-milk-pitcher-500ml-stainless-steel-latte-art-steaming-jug?variant=42785974878285)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0689/4419/9757/files/20260327142253_633_496.jpg?v=1787835984
-    Price: $13.19 USD
+    Price: $17.01 USD
   - [Espresso Milk Frothing Pitcher - 500ml Original Color](https://www.1988coffee.com/products/bell-milk-pitcher-500ml-stainless-steel-latte-art-steaming-jug?variant=42785974911053)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0689/4419/9757/files/20260327142254_634_496.jpg?v=1787835518
-    Price: $15.59 USD
+    Price: $18.31 USD
   - [Espresso Milk Frothing Pitcher - 350ml Original Color](https://www.1988coffee.com/products/bell-milk-pitcher-500ml-stainless-steel-latte-art-steaming-jug?variant=42785974943821)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0689/4419/9757/files/20260327142252_631_496.jpg?v=1787835451
-    Price: $13.19 USD
+    Price: $17.01 USD
   - [Espresso Milk Frothing Pitcher - Sand Beige Set](https://www.1988coffee.com/products/bell-milk-pitcher-500ml-stainless-steel-latte-art-steaming-jug?variant=42785974976589)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0689/4419/9757/files/20260327163904_650_496.jpg?v=1787835846
-    Price: $27.59 USD
+    Price: $33.09 USD
   - [Espresso Milk Frothing Pitcher - Frosted Black Set](https://www.1988coffee.com/products/bell-milk-pitcher-500ml-stainless-steel-latte-art-steaming-jug?variant=42785975009357)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0689/4419/9757/files/20260327142252_630_496.jpg?v=1787835856
-    Price: $27.59 USD
+    Price: $33.09 USD
   - [Espresso Milk Frothing Pitcher - Original Color Set](https://www.1988coffee.com/products/bell-milk-pitcher-500ml-stainless-steel-latte-art-steaming-jug?variant=42785975042125)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0689/4419/9757/files/20260327163904_649_496.jpg?v=1787835851
-    Price: $27.59 USD
+    Price: $33.09 USD
 - [Eagle Beak Latte Art Milk Pitcher | 400/600ml Options](https://www.1988coffee.com/products/eagle-beak-latte-art-milk-pitcher-304-stainless-steel-400ml-600ml): Compare Eagle Beak latte art milk pitcher options labeled V-Spout with 400ml or 600ml wording. Check product documentation, price and availability before ordering.
-  Updated: 2026-12-16T18:01:30Z
+  Updated: 2026-12-26T08:26:46Z
   Vendor: 1988 Coffee
   Product Type: Coffee Tools
   Availability: Available
@@ -608,7 +608,7 @@
     Image: https://cdn.shopify.com/s/files/1/0689/4419/9757/files/20260327105906_588_496_6f2750bc-b71f-4227-b961-7e2d301c435a.jpg?v=1787835435
     Price: $29.99 USD
 - [Gravity Espresso Distributor 51/53/58mm | 1988 Coffee](https://www.1988coffee.com/products/coffee-distributor-gravity-coffee-tamper-espresso-distribution-tool-walnut-coffee-tool-self-dumping-tamper): Self-leveling walnut espresso distributor in 51mm, 53/54mm, and 58mm sizes. Match your basket diameter to improve puck prep and reduce channeling.
-  Updated: 2026-12-16T18:01:30Z
+  Updated: 2026-12-25T17:21:26Z
   Vendor: 1988 Coffee
   Product Type: Espresso Distributor
   Availability: Available
@@ -616,15 +616,15 @@
   - [Cloud Drop Gravity Coffee Distributor - Universal 58mm](https://www.1988coffee.com/products/coffee-distributor-gravity-coffee-tamper-espresso-distribution-tool-walnut-coffee-tool-self-dumping-tamper?variant=42786041528397)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0689/4419/9757/files/20260326172025_538_496.jpg?v=1787835828
-    Price: $29.99 USD
+    Price: $33.63 USD
   - [Cloud Drop Gravity Coffee Distributor - Universal 53/54mm](https://www.1988coffee.com/products/coffee-distributor-gravity-coffee-tamper-espresso-distribution-tool-walnut-coffee-tool-self-dumping-tamper?variant=42786041561165)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0689/4419/9757/files/20260326172025_537_496.jpg?v=1787836011
-    Price: $29.99 USD
+    Price: $33.63 USD
   - [Cloud Drop Gravity Coffee Distributor - Universal 51mm](https://www.1988coffee.com/products/coffee-distributor-gravity-coffee-tamper-espresso-distribution-tool-walnut-coffee-tool-self-dumping-tamper?variant=42786041593933)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0689/4419/9757/files/20260326172024_536_496.jpg?v=1787835825
-    Price: $29.99 USD
+    Price: $33.63 USD
 - [Coffee Vacuum 3.0 Cordless Dual-Use Cleaner](https://www.1988coffee.com/products/coffee-vacuum-3-0-cordless-handheld-blow-suck-dual-use-high-power-ultra-strong-suction): Cordless dual-mode coffee cleaner — blow & suction. High-power motor, 5 nozzles, USB-C rechargeable. For espresso setups.
   Updated: 2026-12-16T18:01:30Z
   Vendor: 1988 Coffee
@@ -645,7 +645,7 @@
     Availability: Not Available
     Price: $62.41 USD
 - [350ml Glass French Press | 1988 Coffee](https://www.1988coffee.com/products/household-coffee-press-manual-coffee-pot): Brew full-bodied coffee with a compact 350ml glass French press and reusable metal mesh filter. A simple single-serve brewer for home or office. Shop online.
-  Updated: 2026-12-16T18:01:31Z
+  Updated: 2026-12-22T07:31:01Z
   Vendor: 1988 Coffee
   Product Type: Coffee Maker
   Availability: Available
@@ -658,46 +658,46 @@
   Updated: 2026-12-16T17:08:38Z
   Total Products: 0
 - [Tamping & Distribution Tools](https://www.1988coffee.com/collections/tamping-distribution-tools): Shop gravity coffee distributors, constant force tampers, and walnut-base espresso tools. Eliminate channeling and pull consistent shots with every puck preparation.
-  Updated: 2026-12-18T12:13:27Z
+  Updated: 2026-12-25T05:20:30Z
   Total Products: 11
 - [Latte Art & Milk Frothing Tools](https://www.1988coffee.com/collections/latte-art-milk-frothing-tools): Stainless steel milk pitchers for latte art — bell shape for beginners, eagle beak for precision pours. 304 stainless steel in 350ml, 400ml, 500ml, and 600ml sizes.
-  Updated: 2026-12-16T17:08:39Z
+  Updated: 2026-12-25T05:20:16Z
   Total Products: 4
 - [Cups & Storage Containers](https://www.1988coffee.com/collections/cups-storage-containers-1): Shop professional latte art cups, airtight coffee bean storage canisters, and accessories. Designed for specialty coffee lovers who care about freshness and.
-  Updated: 2026-12-16T17:08:39Z
+  Updated: 2026-12-25T05:20:14Z
   Total Products: 4
 - [Dosing & Extraction Accessories](https://www.1988coffee.com/collections/dosing-extraction-accessories): Magnetic dosing rings, portafilter filter papers, and extraction accessories for consistent espresso. Fits 51mm, 53mm, 54mm, and 58mm portafilter baskets.
-  Updated: 2026-12-16T17:08:39Z
+  Updated: 2026-12-25T12:11:27Z
   Total Products: 4
 - [Cleaning & Helper Tools](https://www.1988coffee.com/collections/cleaning-helper-tools): Keep your espresso setup clean and performing at its best. Shop portafilter brushes, group head tools, and maintenance accessories for home and café espresso.
   Updated: 2026-12-16T17:08:39Z
   Total Products: 1
 - [OPEN - Best Sellers](https://www.1988coffee.com/collections/avada-best-sellers): Discover the OPEN best sellers collection featuring top-rated products loved by customers worldwide. Explore quality and popularity all in one place.
-  Updated: 2026-12-18T12:13:27Z
+  Updated: 2026-12-25T12:11:27Z
   Total Products: 26
 - [Breville Barista Express Accessories | 54mm Upgrades](https://www.1988coffee.com/collections/breville-barista-express): Upgrade your Breville Barista Express with 54mm-compatible tampers, gravity distributors, WDT tools, and puck prep accessories.
-  Updated: 2026-12-18T12:13:27Z
+  Updated: 2026-12-25T12:11:27Z
   Total Products: 25
 - [Breville Bambino Accessories | 54mm Tampers & Espresso Tools](https://www.1988coffee.com/collections/breville-bambino): Shop 54mm tampers, distributors, and WDT tools for Breville Bambino and Bambino Plus. Better puck prep for better shots.
-  Updated: 2026-12-18T12:13:27Z
+  Updated: 2026-12-25T12:11:27Z
   Total Products: 23
 - [DeLonghi Dedica Accessories | 51mm Tampers & Upgrade Kit](https://www.1988coffee.com/collections/delonghi-dedica): Upgrade your DeLonghi Dedica with 51mm tampers, WDT tools, puck screens, and espresso accessories for cleaner shots.
-  Updated: 2026-12-18T12:13:27Z
+  Updated: 2026-12-25T12:11:27Z
   Total Products: 23
 - [58mm Portafilter Accessories | Precision Tampers, Distributors & WDT Tools](https://www.1988coffee.com/collections/58mm-portafilter): Shop 58mm portafilter accessories: precision tampers, WDT tools, gravity distributors, and puck screens for better espresso.
-  Updated: 2026-12-18T12:13:27Z
+  Updated: 2026-12-25T12:11:27Z
   Total Products: 25
 - [Smart Products Filter Index - Do not delete](https://www.1988coffee.com/collections/globofilter-best--products-index): Browse COFFEECONCEPT coffee tools, espresso accessories, brewing gear, tampers, distributors, WDT tools, milk pitchers, and manual coffee makers.
-  Updated: 2026-12-18T12:13:27Z
+  Updated: 2026-12-25T12:11:27Z
   Total Products: 26
 - [Manual Coffee Press & Glass Coffee Makers](https://www.1988coffee.com/collections/cjcoffee): Discover the 350ml coffee press for smooth, rich coffee at home. A compact manual brewer with glass design, ideal for daily use and easy cleanup.
   Updated: 2026-12-16T17:08:40Z
   Total Products: 1
 - [All Products (AI Product Description-ChatGPT)](https://www.1988coffee.com/collections/all-products-ai-product-description-chatgpt): Bulk Description Generator This hidden collection is created exclusively to help you generate product descriptions for all your products at once—it remains hidden from your storefront. Steps to Generate All Product Descriptions: Start on the Home Screen: Open the app's home screen and follow the easy flow for content generation. Select "Entire Collection" to be redirected to the collection order page and click Start. Select Your Collection: Choose this collection All Products (AI Product Description-ChatGPT) for which you want to generate descriptions. Generate Descriptions: Click the Generate button to automatically create new product descriptions for all the products in the selected collection. This streamlined process lets you update your product details quickly and efficiently, boosting your store's SEO and customer engagement without affecting your live storefront.
-  Updated: 2026-12-18T12:13:27Z
+  Updated: 2026-12-25T12:11:27Z
   Total Products: 26
 - [StoreRank.ai All Products](https://www.1988coffee.com/collections/storerank-ai-all-products)
-  Updated: 2026-12-18T12:13:27Z
+  Updated: 2026-12-25T12:11:27Z
   Total Products: 26
 - [Muyu Walnut Espresso Tamper](https://www.1988coffee.com/collections/shop-muyu-walnut-tamper): Choose the Universal 53/54 mm option if it matches your basket. Check the basket maker’s sizing guidance if you use a replacement basket.
   Updated: 2026-12-18T12:13:27Z
@@ -747,7 +747,7 @@
     Author: Shopify API
     Tags: coffee, espresso, home barista, latte art
   - [Espresso Extraction Ratio: 18 g In, 36 g Out at 1:2](https://www.1988coffee.com/blogs/news/espresso-extraction-ratio-guide-dose-yield-time): Espresso Extraction Ratio: 18 g In, 36 g Out at 1:2
-    Updated: 2026-12-18T16:23:35Z
+    Updated: 2026-12-21T03:47:25Z
     Author: 1988 Coffee
     Tags: Brew ratio, Espresso, Troubleshooting
   - [Espresso Puck Prep Guide: WDT, Distribution and Tamping](https://www.1988coffee.com/blogs/news/espresso-puck-prep-wdt-distribution-tamping-guide): Espresso Puck Prep Guide: WDT, Distribution and Tamping
@@ -771,7 +771,7 @@
     Author: Shopify API
     Tags: brewing guide, coffee, coffee tools, home barista
   - [Office Coffee: Make a Cup and Leave the Kitchen Clear](https://www.1988coffee.com/blogs/news/how-to-brew-coffee-at-office-complete-guide): Office Coffee: Make a Cup and Leave the Kitchen Clear
-    Updated: 2026-12-19T16:17:00Z
+    Updated: 2026-12-21T03:47:25Z
     Author: 1988 Coffee
     Tags: brewing guide, coffee, coffee tools, home barista
   - [What Is a WDT Tool? Espresso Distribution Guide | COFFEECONCEPT](https://www.1988coffee.com/blogs/news/what-is-a-wdt-tool-and-why-every-espresso-lover-needs-one): What Is a WDT Tool? Espresso Distribution Guide | COFFEECONCEPT
@@ -838,9 +838,9 @@
     Updated: 2026-12-04T08:10:35Z
     Author: Cosmos Fang
     Tags: acaia, budget, espresso, gear review, scale
-  - [DeLonghi Dedica Upgrade Guide: 51mm Accessories to Buy First](https://www.1988coffee.com/blogs/news/delonghi-dedica-upgrade-guide): DeLonghi Dedica Upgrade Guide: 51mm Accessories to Buy First
-    Updated: 2026-11-19T10:00:59Z
-    Author: Cosmos Fang
+  - [DeLonghi Dedica Upgrades: Check Before Buying 51 mm Tools](https://www.1988coffee.com/blogs/news/delonghi-dedica-upgrade-guide): DeLonghi Dedica Upgrades: Check Before Buying 51 mm Tools
+    Updated: 2026-12-25T17:30:43Z
+    Author: 1988 Coffee
     Tags: 51mm, DeLonghi Dedica, Espresso Accessories, Upgrade Guide
   - [Breville Barista Express Accessories and the 54 mm Tamper](https://www.1988coffee.com/blogs/news/breville-barista-express-accessories): Breville Barista Express Accessories and the 54 mm Tamper
     Updated: 2026-12-11T08:56:02Z
@@ -874,9 +874,9 @@
   - [A Comparative Review: Why Dawn Double-Walled Espresso Cups Stand Out](https://www.1988coffee.com/blogs/news/a-comparative-review-why-dawn-double-walled-espresso-cups-stand-out-in-the-market): A Comparative Review: Why Dawn Double-Walled Espresso Cups Stand Out
     Updated: 2026-11-19T10:01:00Z
     Author: COFFEECONCEPT
-  - [Creating the Perfect Espresso Ritual: Essential Pairings with Dawn 160](https://www.1988coffee.com/blogs/news/creating-the-perfect-espresso-ritual-essential-pairings-with-dawn-160-ml-stainless-steel-demitasse-cups): Creating the Perfect Espresso Ritual: Essential Pairings with Dawn 160
-    Updated: 2026-11-19T10:01:00Z
-    Author: COFFEECONCEPT
+  - [What to Serve With Espresso: Water and a Small Bite](https://www.1988coffee.com/blogs/news/creating-the-perfect-espresso-ritual-essential-pairings-with-dawn-160-ml-stainless-steel-demitasse-cups): What to Serve With Espresso: Water and a Small Bite
+    Updated: 2026-12-22T03:17:30Z
+    Author: 1988 Coffee
   - [Motta Milk Jug Guide 2026 | Tips for Perfect Latte Art](https://www.1988coffee.com/blogs/news/motta-milk-jug-latte-art-guide-2026-8414-48): Motta Milk Jug Guide 2026 | Tips for Perfect Latte Art
     Updated: 2026-11-19T10:01:00Z
     Author: Adam Wang
@@ -886,12 +886,12 @@
   - [The Art of Brewing: Mastering the Perfect Espresso and Milk Cup](https://www.1988coffee.com/blogs/news/the-art-of-brewing-mastering-the-perfect-espresso-and-milk-cup): The Art of Brewing: Mastering the Perfect Espresso and Milk Cup
     Updated: 2026-11-19T10:01:00Z
     Author: coffee concept
-  - [Exploring Espresso and Milk Cup Adventures A Comprehensive Guide to Coffee Culture](https://www.1988coffee.com/blogs/news/exploring-espresso-and-milk-cup-adventures-a-comprehensive-guide-to-coffee-culture): Exploring Espresso and Milk Cup Adventures A Comprehensive Guide to Coffee Culture
-    Updated: 2026-11-19T10:01:00Z
-    Author: coffee concept
-  - [From Espresso Machines to Milk Cup Fables Unveiling the Coffee Culture](https://www.1988coffee.com/blogs/news/from-espresso-machines-to-milk-cup-fables-unveiling-the-coffee-culture): From Espresso Machines to Milk Cup Fables Unveiling the Coffee Culture
-    Updated: 2026-11-19T10:01:00Z
-    Author: coffee concept
+  - [How to Plan a Coffee Crawl With Two Café Stops](https://www.1988coffee.com/blogs/news/exploring-espresso-and-milk-cup-adventures-a-comprehensive-guide-to-coffee-culture): How to Plan a Coffee Crawl With Two Café Stops
+    Updated: 2026-12-24T09:30:29Z
+    Author: 1988 Coffee
+  - [Coffee Conversation Starters: Ask About the Cup](https://www.1988coffee.com/blogs/news/from-espresso-machines-to-milk-cup-fables-unveiling-the-coffee-culture): Coffee Conversation Starters: Ask About the Cup
+    Updated: 2026-12-23T03:47:16Z
+    Author: 1988 Coffee
   - [How to Use, Clean, and Maintain Your De'Longhi Espresso Machine](https://www.1988coffee.com/blogs/news/how-to-use-clean-maintain-delonghi-espresso-machine): How to Use, Clean, and Maintain Your De'Longhi Espresso Machine
     Updated: 2026-11-19T10:01:00Z
     Author: COFFEECONCEPT
@@ -931,9 +931,9 @@
     Updated: 2026-11-19T10:01:00Z
     Author: Cosmos Fang
     Tags: Bitter Espresso, Espresso, Home Barista, Troubleshooting
-  - [Understanding the Espresso and Milk Cup Legacy A Deep Dive into Coffee's Past](https://www.1988coffee.com/blogs/news/understanding-the-espresso-and-milk-cup-legacy-a-deep-dive-into-coffees-past): Understanding the Espresso and Milk Cup Legacy A Deep Dive into Coffee's Past
-    Updated: 2026-11-19T10:01:00Z
-    Author: coffee concept
+  - [A Demitasse Is a Small Cup for After-Dinner Coffee](https://www.1988coffee.com/blogs/news/understanding-the-espresso-and-milk-cup-legacy-a-deep-dive-into-coffees-past): A Demitasse Is a Small Cup for After-Dinner Coffee
+    Updated: 2026-12-25T04:16:55Z
+    Author: 1988 Coffee
   - [WDT Tool vs Distributor vs Tamper: What to Buy First](https://www.1988coffee.com/blogs/news/wdt-tool-vs-distributor-vs-tamper): WDT Tool vs Distributor vs Tamper: What to Buy First
     Updated: 2026-12-04T08:10:43Z
     Author: Cosmos Fang
@@ -1072,11 +1072,11 @@
     Author: 1988 Coffee
     Tags: Buying guide, Espresso accessories, Latte tools
   - [New Espresso Machine? A 7-Day Plan for Your First Week](https://www.1988coffee.com/blogs/news/new-espresso-machine-first-week): New Espresso Machine? A 7-Day Plan for Your First Week
-    Updated: 2026-12-17T03:00:59Z
+    Updated: 2026-12-21T13:20:12Z
     Author: 1988 Coffee
     Tags: Beginners, Coffee Journal, Home espresso
   - [Holiday Coffee Bar: Use a Two-Guest Order Card](https://www.1988coffee.com/blogs/news/holiday-coffee-bar-order-card): Holiday Coffee Bar: Use a Two-Guest Order Card
-    Updated: 2026-12-17T03:00:59Z
+    Updated: 2026-12-21T13:20:20Z
     Author: 1988 Coffee
     Tags: Coffee Journal, Home espresso, Hosting
   - [Pack Away Espresso Tools With a Cabinet Tray](https://www.1988coffee.com/blogs/news/pack-away-espresso-tools): Pack Away Espresso Tools With a Cabinet Tray
@@ -1100,25 +1100,69 @@
     Author: 1988 Coffee
     Tags: Coffee Journal, Home espresso, Kitchen organization
   - [How to Wrap a Mug: Leave Room for the Handle](https://www.1988coffee.com/blogs/news/how-to-wrap-a-mug-and-saucer): How to Wrap a Mug: Leave Room for the Handle
-    Updated: 2026-12-18T03:19:10Z
+    Updated: 2026-12-21T13:20:24Z
     Author: 1988 Coffee
     Tags: Coffee gifts, Coffee Journal, Home espresso
   - [58 vs 58.5 mm Tamper: Check Your IMS or VST Basket](https://www.1988coffee.com/blogs/news/58-vs-58-5-mm-tamper): 58 vs 58.5 mm Tamper: Check Your IMS or VST Basket
-    Updated: 2026-12-18T16:20:55Z
+    Updated: 2026-12-21T03:47:24Z
     Author: 1988 Coffee
     Tags: Buying guide, Espresso accessories, Tampers
   - [French Press Sizes: Divide the Pour by Your Mug Fill](https://www.1988coffee.com/blogs/news/french-press-sizes-cups-vs-mugs): French Press Sizes: Divide the Pour by Your Mug Fill
-    Updated: 2026-12-18T16:24:05Z
+    Updated: 2026-12-21T03:47:25Z
     Author: 1988 Coffee
     Tags: Buying guide, Coffee at home, French press
   - [De’Longhi Tamper Size: When to Look for 51 mm](https://www.1988coffee.com/blogs/news/delonghi-tamper-size): De’Longhi Tamper Size: When to Look for 51 mm
-    Updated: 2026-12-19T16:05:46Z
+    Updated: 2026-12-21T03:47:26Z
     Author: 1988 Coffee
     Tags: De’Longhi, Espresso accessories, Tampers
   - [Coffee Photography Ideas: One Cup, Three Photos](https://www.1988coffee.com/blogs/news/coffee-photography-ideas-at-home): Coffee Photography Ideas: One Cup, Three Photos
-    Updated: 2026-12-19T16:17:45Z
+    Updated: 2026-12-21T03:47:24Z
     Author: 1988 Coffee
     Tags: Coffee at home, Coffee Journal, Espresso cups
+  - [Coffee Mug Exchange Game: One Rule for a Friendly Swap](https://www.1988coffee.com/blogs/news/coffee-mug-exchange-game): Coffee Mug Exchange Game: One Rule for a Friendly Swap
+    Updated: 2026-12-21T03:47:24Z
+    Author: 1988 Coffee
+    Tags: Coffee at home, Coffee gifts, Coffee Journal
+  - [Coffee Journal Template: Save a Drink on One Card](https://www.1988coffee.com/blogs/news/coffee-journal-template): Coffee Journal Template: Save a Drink on One Card
+    Updated: 2026-12-22T03:17:31Z
+    Author: 1988 Coffee
+    Tags: Coffee at home, Coffee Journal, Drink recipe cards
+  - [Affogato Bar at Home: Scoop When Guests Are Ready](https://www.1988coffee.com/blogs/news/affogato-bar-at-home): Affogato Bar at Home: Scoop When Guests Are Ready
+    Updated: 2026-12-22T03:17:30Z
+    Author: 1988 Coffee
+    Tags: Affogato, Coffee at home, Coffee Journal
+  - [Home Coffee Bar Menu: Pair Each Drink With a Cup](https://www.1988coffee.com/blogs/news/home-coffee-bar-menu): Home Coffee Bar Menu: Pair Each Drink With a Cup
+    Updated: 2026-12-23T03:47:08Z
+    Author: 1988 Coffee
+    Tags: Coffee at home, Coffee bar, Coffee Journal
+  - [How to Pack Mugs for Moving: Wrap Each Cup Separately](https://www.1988coffee.com/blogs/news/how-to-pack-mugs-for-moving): How to Pack Mugs for Moving: Wrap Each Cup Separately
+    Updated: 2026-12-23T03:47:08Z
+    Author: 1988 Coffee
+    Tags: Coffee at home, Coffee Journal, Coffee mugs
+  - [Coffee Mug Flower Arrangement: Frame a Vase With a Cup](https://www.1988coffee.com/blogs/news/coffee-mug-flower-arrangement): Coffee Mug Flower Arrangement: Frame a Vase With a Cup
+    Updated: 2026-12-24T09:30:38Z
+    Author: 1988 Coffee
+    Tags: Coffee at home, Coffee Journal, Coffee table
+  - [Guest Room Coffee Station: Leave a Note and a Tray](https://www.1988coffee.com/blogs/news/guest-room-coffee-station): Guest Room Coffee Station: Leave a Note and a Tray
+    Updated: 2026-12-24T09:30:29Z
+    Author: 1988 Coffee
+    Tags: Coffee at home, Coffee Journal, Hosting
+  - [Coffee Gift Basket Ideas: A Favorite Bag and a Plan](https://www.1988coffee.com/blogs/news/coffee-gift-basket-ideas): Coffee Gift Basket Ideas: A Favorite Bag and a Plan
+    Updated: 2026-12-25T04:16:55Z
+    Author: 1988 Coffee
+    Tags: Coffee at home, Coffee gifts, Coffee Journal
+  - [How Many Coffee Mugs Do You Need? Count Between Washes](https://www.1988coffee.com/blogs/news/how-many-coffee-mugs-do-you-need): How Many Coffee Mugs Do You Need? Count Between Washes
+    Updated: 2026-12-25T04:16:55Z
+    Author: 1988 Coffee
+    Tags: Coffee at home, Coffee Journal, Kitchen organization
+  - [Coffee Ice Cubes: Freeze Cooled Coffee, Then Add Milk](https://www.1988coffee.com/blogs/news/how-to-make-coffee-ice-cubes): Coffee Ice Cubes: Freeze Cooled Coffee, Then Add Milk
+    Updated: 2026-12-25T16:48:09Z
+    Author: 1988 Coffee
+    Tags: Coffee at home, Coffee Journal, Iced coffee
+  - [Cortado vs. Macchiato: Equal Parts or a Spoonful?](https://www.1988coffee.com/blogs/news/cortado-vs-macchiato): Cortado vs. Macchiato: Equal Parts or a Spoonful?
+    Updated: 2026-12-25T17:12:30Z
+    Author: 1988 Coffee
+    Tags: Coffee Journal, Espresso, Milk drinks
 - [Coffee Tool](https://www.1988coffee.com/blogs/coffee-tool)
   - [Best Milk Pitchers for Latte Art 2026](https://www.1988coffee.com/blogs/coffee-tool/best-milk-pitcher-latte-art-2026): Best Milk Pitchers for Latte Art 2026
     Updated: 2026-11-19T10:01:00Z
