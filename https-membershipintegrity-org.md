@@ -6,7 +6,7 @@
 - Timezone: America/New_York
 - Created At: 2026-06-26T10:06:58Z
 - Contact Email: larolyn.young@gmail.com
-- Updated At: 2026-12-20T00:36:52.169Z
+- Updated At: 2026-12-28T00:34:14.847Z
 
 ## Collections
 
@@ -267,7 +267,16 @@
     Updated: 2026-12-17T07:20:16Z
     Author: Membership Integrity
   - [Nonprofit Background Checks Demystified](https://membershipintegrity.org/blogs/news/nonprofit-background-checks-demystified): Nonprofit Background Checks Demystified
-    Updated: 2026-12-20T00:09:08Z
+    Updated: 2026-12-20T04:34:13Z
+    Author: Membership Integrity
+  - [Strengthening Member Integrity through Effective Screening](https://membershipintegrity.org/blogs/news/strengthening-member-integrity-through-effective-screening): Strengthening Member Integrity through Effective Screening
+    Updated: 2026-12-23T01:37:09Z
+    Author: Membership Integrity
+  - [Onboarding New Members with Confidence and Care](https://membershipintegrity.org/blogs/news/onboarding-new-members-with-confidence-and-care): Onboarding New Members with Confidence and Care
+    Updated: 2026-12-24T23:39:09Z
+    Author: Membership Integrity
+  - [Governance Strategies for Fraternal Organizations](https://membershipintegrity.org/blogs/news/governance-strategies-for-fraternal-organizations): Governance Strategies for Fraternal Organizations
+    Updated: 2026-12-27T20:42:09Z
     Author: Membership Integrity
 
 ## Store Pages
