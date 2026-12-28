@@ -9,7 +9,7 @@
 - Created At: 2020-11-02T16:08:42Z
 - Contact Email: claudiamadaleno@sarahmaier.store
 - Contact Phone: +351913522163
-- Updated At: 2026-12-20T00:48:05.733Z
+- Updated At: 2026-12-28T00:46:45.618Z
 
 ## Products
 
@@ -473,7 +473,7 @@ Simple and elegant lines, the white color combined with the white sole, are the
     Availability: Available
     Price: €270.00 EUR
 - [CUBA 01 Raffia Hat by Sarah Maier made in France](https://sarahmaier.store/products/cuba-01-raffia): Summer escapes are the best time to add some spice to your outfits. CUBA 01 will do the job for you and make all men's heads turn! Made of extra-fine ivory raffia th
-  Updated: 2026-12-17T13:52:19Z
+  Updated: 2026-12-23T03:45:25Z
   Vendor: Sarah Maier
   Product Type: ACCESSORIES
   Availability: Available
@@ -531,7 +531,7 @@ Five card slots (two in front, two in the back, and one on top)
 Color: Black
 Sarah Maier gold-pressed brand
 Mad
-  Updated: 2026-12-17T13:52:21Z
+  Updated: 2026-12-23T03:45:28Z
   Vendor: SarahMaier
   Product Type: ACCESSORIES - MAN
   Availability: Available
@@ -543,7 +543,7 @@ Five card slots (two in front, two in the back, and one on top)
 Color: Blue
 Sarah Maier gold-pressed brand
 Made
-  Updated: 2026-12-17T13:52:21Z
+  Updated: 2026-12-23T11:39:46Z
   Vendor: Sarah Maier
   Product Type: ACCESSORIES - MAN
   Availability: Available
