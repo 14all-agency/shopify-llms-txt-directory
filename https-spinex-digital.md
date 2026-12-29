@@ -6,7 +6,7 @@
 - Timezone: Europe/Warsaw
 - Created At: 2024-10-28T22:50:21Z
 - Contact Email: contact@spinex.digital
-- Updated At: 2026-12-21T00:31:33.623Z
+- Updated At: 2026-12-29T00:27:47.242Z
 
 SpineX is an educational platform specializing in personalized, fitness-based scoliosis training. The SpineX™ 3D Scoliosis Method combines unilateral strength training, 3D de-rotation principles, individualized assessment, and progressive exercise programming to help teenagers and adults manage scoliosis through evidence-informed, non-surgical exercise.
 
@@ -34,12 +34,12 @@ SpineX is an educational platform specializing in personalized, fitness-based sc
   Image: https://cdn.shopify.com/s/files/1/0911/6634/3507/files/ChatGPT_Image_Jul_20_2026_08_13_06_PM.png?v=1784571222
   Price: €38.00 EUR
 - [12-Week Personalized Scoliosis Training Program | SpineX](https://spinex.digital/products/spinex-3d-scoliosis-method): Build strength and movement control with 12 weeks of personalized online scoliosis training, individual assessment, technique review and WhatsApp support.
-  Updated: 2026-12-17T12:36:11Z
+  Updated: 2026-12-28T19:26:08Z
   Vendor: SpineX
   Product Type: Digital Product
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0911/6634/3507/files/X-ray_comparison_of_scoliosis_before_and_after.jpg?v=1784021441
-  Price: €3,000.00 EUR
+  Price: €1,500.00 EUR
 - [4-Week Personalized Scoliosis Training Program | SpineX](https://spinex.digital/products/spinex-3d-scoliosis-method-4-week): Start four weeks of personalized online scoliosis training with an individual home assessment, exercise programming, technique review and WhatsApp support.
   Updated: 2026-12-17T12:36:11Z
   Vendor: SpineX
@@ -54,7 +54,7 @@ SpineX is an educational platform specializing in personalized, fitness-based sc
   Updated: 2026-12-16T22:08:40Z
   Total Products: 1
 - [Scoliosis](https://spinex.digital/collections/scoliosis): Explore SpineX personalized scoliosis programs and the Surgery-Avoidance Assessment, designed around individual spinal and muscular asymmetries.
-  Updated: 2026-12-16T22:08:41Z
+  Updated: 2026-12-28T19:26:09Z
   Total Products: 3
 - [Kyphosis](https://spinex.digital/collections/kyphosis): Explore SpineX kyphosis training programs and the Hunchback Blueprint for building upper-back strength, mobility and posture awareness.
   Updated: 2026-12-16T22:08:41Z
@@ -505,6 +505,42 @@ SpineX is an educational platform specializing in personalized, fitness-based sc
     Updated: 2026-12-20T22:28:30Z
     Author: Kamil, founder of SpineX
     Tags:  scoliosis, Nutrition guidance, Spinal fusion, Strength training
+  - [My Teen With Scoliosis Looks Weak. Can a Strength Program Help?](https://spinex.digital/blogs/news/spinex-my-teen-with-scoliosis-looks-weak-can-a-strength-program-help): My Teen With Scoliosis Looks Weak. Can a Strength Program Help?
+    Updated: 2026-12-23T20:11:30Z
+    Author: Kamil, founder of SpineX
+    Tags: Online scoliosis assessment, Parent guide, Strength training, Teen scoliosis
+  - [After Spinal Fusion: How to Discuss Symptoms With a Strength Coach](https://spinex.digital/blogs/news/spinex-how-should-adults-discuss-symptoms-with-a-strength-coach-after-spinal-fusion): After Spinal Fusion: How to Discuss Symptoms With a Strength Coach
+    Updated: 2026-12-23T20:11:13Z
+    Author: Kamil, founder of SpineX
+    Tags:  scoliosis, Online strength coaching, Scoliosis assessment, Spinal fusion
+  - [Why Pulling the Shoulders Back Can Still Leave a Teen Looking Rounded](https://spinex.digital/blogs/news/spinex-my-child-keeps-pulling-their-shoulders-back-but-still-looks-rounded-what-are-we-missing): Why Pulling the Shoulders Back Can Still Leave a Teen Looking Rounded
+    Updated: 2026-12-23T20:10:46Z
+    Author: Kamil, founder of SpineX
+    Tags: Hunchback Blueprint, Kyphosis, Rounded upper back, Teen posture
+  - [When Should Adults With Scoliosis Increase Their Training Weights?](https://spinex.digital/blogs/news/spinex-when-should-adults-with-scoliosis-increase-their-training-weights): When Should Adults With Scoliosis Increase Their Training Weights?
+    Updated: 2026-12-23T20:10:07Z
+    Author: Kamil, founder of SpineX
+    Tags:  scoliosis, Online coaching, Resistance progression, Unilateral strength training
+  - [How Can I Improve Forward Head Posture at Home?](https://spinex.digital/blogs/news/spinex-how-can-i-improve-forward-head-posture-at-home): How Can I Improve Forward Head Posture at Home?
+    Updated: 2026-12-23T20:09:42Z
+    Author: Kamil, founder of SpineX
+    Tags:  posture, Forward head posture, Home training, Upper-back mobility
+  - [Should My Exercise Form Look Different After Spinal Fusion?](https://spinex.digital/blogs/news/spinex-should-my-exercise-form-look-different-after-spinal-fusion): Should My Exercise Form Look Different After Spinal Fusion?
+    Updated: 2026-12-23T20:09:20Z
+    Author: Kamil, founder of SpineX
+    Tags:  scoliosis, Exercise technique, Online strength coaching, Spinal fusion
+  - [Can Side Planks Help With Scoliosis? A Guide for Parents](https://spinex.digital/blogs/news/spinex-can-side-planks-help-with-scoliosis): Can Side Planks Help With Scoliosis? A Guide for Parents
+    Updated: 2026-12-23T20:08:54Z
+    Author: Kamil, founder of SpineX
+    Tags: Scoliosis assessment, Side plank, Teen scoliosis, Unilateral strength training
+  - [Do Posture Correctors Help Rounded Shoulders? | SpineX](https://spinex.digital/blogs/news/spinex-do-posture-correctors-help-rounded-shoulders): Do Posture Correctors Help Rounded Shoulders? | SpineX
+    Updated: 2026-12-23T20:08:34Z
+    Author: Kamil, founder of SpineX
+    Tags: Posture correctors, Posture training, Rounded shoulders, Upper-back mobility
+  - [How to Start Strength Training After Spinal Fusion](https://spinex.digital/blogs/news/spinex-how-do-i-start-strength-training-after-spinal-fusion): How to Start Strength Training After Spinal Fusion
+    Updated: 2026-12-23T20:08:13Z
+    Author: Kamil, founder of SpineX
+    Tags:  scoliosis, Online assessment, Spinal fusion, Strength training
 
 ## Store Pages
 
@@ -786,6 +822,32 @@ SpineX is an educational platform specializing in personalized, fitness-based sc
   Updated: 2026-12-20T11:19:58Z
 - [Yoga Block De-rotation Drill](https://spinex.digital/pages/yoga-block-derotation-drill)
   Updated: 2026-12-20T20:24:02Z
+- [Back Extension (Hands on Chest)](https://spinex.digital/pages/back-extension-hands-on-chest)
+  Updated: 2026-12-28T13:28:48Z
+- [Lumbar Scoliosis Stretch (Left Leg)](https://spinex.digital/pages/lumbar-scoliosis-stretch-left-leg)
+  Updated: 2026-12-28T13:28:49Z
+- [Side Stretch on Machine](https://spinex.digital/pages/side-stretch-on-machine)
+  Updated: 2026-12-28T13:28:49Z
+- [Crawl Stretch](https://spinex.digital/pages/crawl-stretch)
+  Updated: 2026-12-28T13:28:49Z
+- [Unilateral Lying Leg Curl](https://spinex.digital/pages/unilateral-lying-leg-curl)
+  Updated: 2026-12-28T14:46:19Z
+- [Standing Calf Stretch on Wall](https://spinex.digital/pages/standing-calf-stretch-on-wall)
+  Updated: 2026-12-28T14:46:22Z
+- [Unilateral Leg Extension](https://spinex.digital/pages/unilateral-leg-extension)
+  Updated: 2026-12-28T14:46:25Z
+- [Standing Quad Stretch](https://spinex.digital/pages/standing-quad-stretch)
+  Updated: 2026-12-28T14:46:27Z
+- [Single Leg Calf Raise](https://spinex.digital/pages/single-leg-calf-raise)
+  Updated: 2026-12-28T14:46:30Z
+- [Figure 4 Stretch](https://spinex.digital/pages/figure-4-stretch)
+  Updated: 2026-12-28T14:46:33Z
+- [Resistance Band Hip Adduction](https://spinex.digital/pages/resistance-band-hip-adduction)
+  Updated: 2026-12-28T14:46:35Z
+- [Sumo Squat with Kettlebell](https://spinex.digital/pages/sumo-squat-with-kettlebell)
+  Updated: 2026-12-28T14:50:37Z
+- [Towel Hamstring Curl](https://spinex.digital/pages/towel-hamstring-curl)
+  Updated: 2026-12-28T14:54:00Z
 
 ## Policies
 
