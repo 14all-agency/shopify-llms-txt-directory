@@ -6,14 +6,14 @@
 - Timezone: Europe/Istanbul
 - Created At: 2023-10-09T12:08:55Z
 - Contact Email: flavours@juicyolive.com
-- Updated At: 2026-12-21T00:41:18.234Z
+- Updated At: 2026-12-29T00:29:33.153Z
 
 Boost your health with our high polyphenol, cold pressed extra virgin olive oil. Lab-tested for purity and flavor. Shop our premium collection today!
 
 ## Products
 
 - [Organic Extra Virgin Olive Oil - Relish & Smooth](https://juicyolive.com/products/organic-early-harvest-extra-virgin-olive-oil-relish-smooth):  organic early-harvest extra virgin olive oil from Troy. Lab- 440 mg/kg polyphenols, cold-pressed with gentle, silky, rounded notes.
-  Updated: 2026-12-18T10:13:56Z
+  Updated: 2026-12-26T08:12:30Z
   Vendor: Juicy Olive Squeezed
   Product Type: Standard Items
   Availability: Available
@@ -43,43 +43,43 @@ Boost your health with our high polyphenol, cold pressed extra virgin olive oil.
     Image: https://cdn.shopify.com/s/files/1/0554/2277/9478/files/RS-BOTTLE-TRIPLE-OL_-_01_-_02.webp?v=1786015741
     Price: $150.45 USD
   - [1 L / Single](https://juicyolive.com/products/organic-early-harvest-extra-virgin-olive-oil-relish-smooth?variant=44967450116182)
-    Availability: Available
+    Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/0554/2277/9478/files/RS-1L-TIN-OL.webp?v=1784873919
     Price: $73.00 USD
   - [1 L / Duo (Save 5%)](https://juicyolive.com/products/organic-early-harvest-extra-virgin-olive-oil-relish-smooth?variant=45132681052246)
-    Availability: Available
+    Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/0554/2277/9478/files/RS-1L-TIN-PERS-DOUBLE-OL_-_01_-_02.webp?v=1786015741
     Price: $114.00 USD
   - [1 L / Trio (Save 10%)](https://juicyolive.com/products/organic-early-harvest-extra-virgin-olive-oil-relish-smooth?variant=45132681085014)
-    Availability: Available
+    Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/0554/2277/9478/files/RS-TIN_1_-TRIOS-PERSPECTIVE-OL_-_01_-_02.webp?v=1786015741
     Price: $162.00 USD
   - [1 L / Duo (Save 10%)](https://juicyolive.com/products/organic-early-harvest-extra-virgin-olive-oil-relish-smooth?variant=45773684342870)
-    Availability: Available
+    Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/0554/2277/9478/files/RS-1L-TIN-PERS-DOUBLE-OL_-_01_-_02.webp?v=1786015741
     Price: $131.40 USD
   - [1 L / Duo (15%)](https://juicyolive.com/products/organic-early-harvest-extra-virgin-olive-oil-relish-smooth?variant=45773684375638)
-    Availability: Available
+    Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/0554/2277/9478/files/RS-1L-TIN-PERS-DOUBLE-OL_-_01_-_02.webp?v=1786015741
     Price: $144.50 USD
   - [1 L / Trio (15%)](https://juicyolive.com/products/organic-early-harvest-extra-virgin-olive-oil-relish-smooth?variant=45773684408406)
-    Availability: Available
+    Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/0554/2277/9478/files/RS-TIN_1_-TRIOS-PERSPECTIVE-OL_-_01_-_02.webp?v=1786015741
     Price: $186.15 USD
   - [2 L / Single](https://juicyolive.com/products/organic-early-harvest-extra-virgin-olive-oil-relish-smooth?variant=44967450148950)
-    Availability: Available
+    Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/0554/2277/9478/files/RS-2L-TIN-PERS-OL.webp?v=1784873919
     Price: $117.00 USD
   - [2 L / Duo (Save 5%)](https://juicyolive.com/products/organic-early-harvest-extra-virgin-olive-oil-relish-smooth?variant=45132681117782)
-    Availability: Available
+    Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/0554/2277/9478/files/RS-2L-TIN-PERS-DOUBLE-OL_-_01_-_02.webp?v=1786015741
     Price: $212.80 USD
   - [2 L / Trio (Save 10%)](https://juicyolive.com/products/organic-early-harvest-extra-virgin-olive-oil-relish-smooth?variant=45132681150550)
-    Availability: Available
+    Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/0554/2277/9478/files/RS-TIN_2_-TRIOS-PERSPECTIVE-OL_-_01_-_02.webp?v=1786015741
     Price: $302.40 USD
   - [2 L / Duo (Save 10%)](https://juicyolive.com/products/organic-early-harvest-extra-virgin-olive-oil-relish-smooth?variant=45773684441174)
-    Availability: Available
+    Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/0554/2277/9478/files/RS-2L-TIN-PERS-DOUBLE-OL_-_01_-_02.webp?v=1786015741
     Price: $210.60 USD
   - [2 L / Duo (15%)](https://juicyolive.com/products/organic-early-harvest-extra-virgin-olive-oil-relish-smooth?variant=45773684473942)
@@ -91,7 +91,7 @@ Boost your health with our high polyphenol, cold pressed extra virgin olive oil.
     Image: https://cdn.shopify.com/s/files/1/0554/2277/9478/files/RS-TIN_2_-TRIOS-PERSPECTIVE-OL_-_01_-_02.webp?v=1786015741
     Price: $298.35 USD
 - [Organic Extra Virgin Olive Oil - Mild & Flavorous](https://juicyolive.com/products/organic-early-harvest-extra-virgin-olive-oil-mild-flavorous):  organic early-harvest extra virgin olive oil from Troy. Lab- 620 mg/kg polyphenols, cold-pressed with fresh, balanced herbaceous notes.
-  Updated: 2026-12-17T21:50:13Z
+  Updated: 2026-12-26T08:12:30Z
   Vendor: Juicy Olive Squeezed
   Product Type: Standard Items
   Availability: Available
@@ -169,7 +169,7 @@ Boost your health with our high polyphenol, cold pressed extra virgin olive oil.
     Image: https://cdn.shopify.com/s/files/1/0554/2277/9478/files/MF-TIN_2_-TRIOS-PERSPECTIVE-OL_-_01_-_02.webp?v=1786015741
     Price: $331.50 USD
 - [Organic Extra Virgin Olive Oil - Fruity & Full-Bodied](https://juicyolive.com/products/organic-early-harvest-extra-virgin-olive-oil-fruity-full-bodied):  organic early August EVOO. 840 mg/kg polyphenols, free acidity ≤0.2%. Bold, peppery finish. Cold pressed within 2 hours, below 22°C.
-  Updated: 2026-12-17T21:50:13Z
+  Updated: 2026-12-26T08:12:37Z
   Vendor: Juicy Olive Squeezed
   Product Type: Standard Items
   Availability: Available
@@ -250,13 +250,13 @@ Boost your health with our high polyphenol, cold pressed extra virgin olive oil.
 ## Collections
 
 - [Products](https://juicyolive.com/collections/shop): Discover premium Turkish DOP Extra Virgin Olive Oil. HPLC lab tested for high phenolic content and cold pressed for purity. Shop our elite 500ml bottle now.
-  Updated: 2026-12-16T17:36:46Z
+  Updated: 2026-12-26T09:15:10Z
   Total Products: 67
 - [Special Offers](https://juicyolive.com/collections/special-offers)
   Updated: 2026-12-17T13:06:18Z
   Total Products: 74
 - [Main Products](https://juicyolive.com/collections/main-products): Shop single-estate organic extra virgin olive oils from Turkey. Lab-tested up to 840 mg/kg polyphenols across 3 profiles: Fruity, Mild, and Smooth. Free shipping.
-  Updated: 2026-12-16T16:34:43Z
+  Updated: 2026-12-23T12:08:56Z
   Total Products: 18
 
 ## Blogs
@@ -299,7 +299,7 @@ Boost your health with our high polyphenol, cold pressed extra virgin olive oil.
     Author: Merve Hossaini
     Tags: EDUCATION, Extra Virgin Olive Oil, Olive Oil History
   - [The 5 Types of Olive Oil - How to Avoid the Wrong One](https://juicyolive.com/blogs/article/the-5-types-of-olive-oil-how-to-avoid-buying-the-wrong-one): The 5 Types of Olive Oil - How to Avoid the Wrong One
-    Updated: 2026-12-16T19:01:35Z
+    Updated: 2026-12-28T07:32:02Z
     Author: Houman Hosseini
     Tags: EDUCATION, Extra Virgin Olive Oil, Olive Oil Types, Pomace Olive Oil, Refined Olive Oil
   - [Pomegranate-Glazed Roasted Cauliflower Recipe](https://juicyolive.com/blogs/article/pomegranate-glazed-roasted-cauliflower): Pomegranate-Glazed Roasted Cauliflower Recipe
@@ -310,8 +310,8 @@ Boost your health with our high polyphenol, cold pressed extra virgin olive oil.
     Updated: 2026-12-16T19:01:41Z
     Author: Merve Hossaini
     Tags: Early Harvest Olive Oil, EDUCATION, Extra Virgin Olive Oil, Olive Oil Benefits, Olive Oil Production
-  - [Olive Oil Polyphenols: 840, 620 & 440 mg/kg Explained](https://juicyolive.com/blogs/article/polyphenol-olive-oil-guide): Olive Oil Polyphenols: 840, 620 & 440 mg/kg Explained
-    Updated: 2026-12-16T19:01:41Z
+  - [High-Polyphenol Olive Oil: What Do the mg/kg Levels Mean?](https://juicyolive.com/blogs/article/polyphenol-olive-oil-guide): High-Polyphenol Olive Oil: What Do the mg/kg Levels Mean?
+    Updated: 2026-12-25T20:09:24Z
     Author: Hessam Mousavi
     Tags: EDUCATION, Extra Virgin Olive Oil, High Polyphenol Olive Oil, Olive Oil Benefits
   - [Troy Region Olive Oil: Single-Estate Turkish EVOO](https://juicyolive.com/blogs/article/troy-region-olive-oil): Troy Region Olive Oil: Single-Estate Turkish EVOO
@@ -322,12 +322,12 @@ Boost your health with our high polyphenol, cold pressed extra virgin olive oil.
     Updated: 2026-12-16T19:01:41Z
     Author: Hessam Mousavi
     Tags: Buying Guide, EDUCATION, Olive Oil Quality, Premium Olive Oil
-  - [Olive Oil Shot Benefits: Does a Daily Shot Actually Work?](https://juicyolive.com/blogs/article/olive-oil-shot-benefits-guide): Olive Oil Shot Benefits: Does a Daily Shot Actually Work?
-    Updated: 2026-12-16T19:01:41Z
+  - [Olive Oil Shot Benefits: Morning & Empty Stomach](https://juicyolive.com/blogs/article/olive-oil-shot-benefits-guide): Olive Oil Shot Benefits: Morning & Empty Stomach
+    Updated: 2026-12-25T20:14:33Z
     Author: Houman Hosseini
     Tags: EDUCATION, Extra Virgin Olive Oil, Olive Oil Benefits, Olive Oil Shots
-  - [Low Acidity Olive Oil: What Does 0.2% Acidity Mean?](https://juicyolive.com/blogs/article/low-acidity-olive-oil-guide): Low Acidity Olive Oil: What Does 0.2% Acidity Mean?
-    Updated: 2026-12-16T19:01:46Z
+  - [Low Acidity Olive Oil: 0.2%, 0.5% or 0.8%?](https://juicyolive.com/blogs/article/low-acidity-olive-oil-guide): Low Acidity Olive Oil: 0.2%, 0.5% or 0.8%?
+    Updated: 2026-12-28T07:34:52Z
     Author: Houman Hosseini
     Tags: EDUCATION, Extra Virgin Olive Oil, Low Acidity Olive Oil, Olive Oil Quality
   - [Buy High-Polyphenol Olive Oil: 5 Things to Check First](https://juicyolive.com/blogs/article/how-to-choose-high-polyphenol-olive-oil-guide): Buy High-Polyphenol Olive Oil: 5 Things to Check First
@@ -339,7 +339,7 @@ Boost your health with our high polyphenol, cold pressed extra virgin olive oil.
     Author: Hessam Mousavi
     Tags: Buying Guide, EDUCATION, Single Origin Olive Oil, Turkish Olive Oil
   - [How to Read an Olive Oil Lab Report | Juicy Olive](https://juicyolive.com/blogs/article/how-to-read-an-olive-oil-lab-report): How to Read an Olive Oil Lab Report | Juicy Olive
-    Updated: 2026-12-16T19:01:46Z
+    Updated: 2026-12-27T22:18:25Z
     Author: Hessam Mousavi
     Tags: EDUCATION, High Polyphenol Olive Oil, Olive Oil Lab Reports, Olive Oil Quality
   - [Where Does the Best Olive Oil Come From? Producer Guide](https://juicyolive.com/blogs/article/best-olive-oil-producer-vs-country-of-origin): Where Does the Best Olive Oil Come From? Producer Guide
@@ -359,15 +359,15 @@ Boost your health with our high polyphenol, cold pressed extra virgin olive oil.
     Author: Houman Hosseini
     Tags: LIFESTYLE, Olive Oil Gifts, Premium Olive Oil
   - [What Is Refined Olive Oil? Refined vs. Extra Virgin](https://juicyolive.com/blogs/article/what-is-refined-olive-oil): What Is Refined Olive Oil? Refined vs. Extra Virgin
-    Updated: 2026-12-16T19:01:57Z
+    Updated: 2026-12-27T22:18:30Z
     Author: Houman Hosseini
     Tags: EDUCATION, Olive Oil Types, Refined Olive Oil
   - [Early Harvest vs Late Harvest Olive Oil | Juicy Olive](https://juicyolive.com/blogs/article/early-harvest-vs-later-harvest-olive-oil): Early Harvest vs Late Harvest Olive Oil | Juicy Olive
     Updated: 2026-12-16T19:01:57Z
     Author: Houman Hosseini
     Tags: Early Harvest Olive Oil, EDUCATION, Olive Oil Production
-  - [Can You Cook With Extra Virgin Olive Oil? | Juicy Olive](https://juicyolive.com/blogs/article/can-you-cook-with-extra-virgin-olive-oil): Can You Cook With Extra Virgin Olive Oil? | Juicy Olive
-    Updated: 2026-12-16T19:02:03Z
+  - [Can You Cook With Extra Virgin Olive Oil? Heat & Smoke Point](https://juicyolive.com/blogs/article/can-you-cook-with-extra-virgin-olive-oil): Can You Cook With Extra Virgin Olive Oil? Heat & Smoke Point
+    Updated: 2026-12-25T20:15:39Z
     Author: Houman Hosseini
     Tags: EDUCATION, Extra Virgin Olive Oil, Gourmet Cooking
   - [What Does Cold-Pressed Olive Oil Mean? | Juicy Olive](https://juicyolive.com/blogs/article/what-does-cold-pressed-olive-oil-mean): What Does Cold-Pressed Olive Oil Mean? | Juicy Olive
@@ -387,11 +387,11 @@ Boost your health with our high polyphenol, cold pressed extra virgin olive oil.
     Author: Houman Hosseini
     Tags: Buying Guide, EDUCATION, Olive Oil Storage
   - [Pomace Olive Oil vs Extra Virgin Olive Oil](https://juicyolive.com/blogs/article/pomace-olive-oil-vs-extra-virgin-olive-oil): Pomace Olive Oil vs Extra Virgin Olive Oil
-    Updated: 2026-12-16T19:02:29Z
+    Updated: 2026-12-27T22:08:43Z
     Author: Houman Hosseini
     Tags: EDUCATION, Olive Oil Types, Pomace Olive Oil
   - [How to Tell Real Olive Oil From Fake or Blended Oil](https://juicyolive.com/blogs/article/how-to-tell-real-olive-oil-from-fake-or-blended-oil): How to Tell Real Olive Oil From Fake or Blended Oil
-    Updated: 2026-12-16T19:02:29Z
+    Updated: 2026-12-25T20:26:33Z
     Author: Houman Hosseini
     Tags: Buying Guide, EDUCATION, Olive Oil Quality
   - [Luxury Olive Oil Gifts & Gift Sets: A Buyer’s Guide](https://juicyolive.com/blogs/article/luxury-olive-oil-gifts-and-gift-sets): Luxury Olive Oil Gifts & Gift Sets: A Buyer’s Guide
@@ -452,9 +452,9 @@ Boost your health with our high polyphenol, cold pressed extra virgin olive oil.
 - [Single-Estate Organic Olive Oil](https://juicyolive.com/pages/single-estate-organic-olive-oil): 
   Updated: 2026-09-03T08:59:09Z
 - [Our Team](https://juicyolive.com/pages/about-our-team): .jo-team-page { max-width: 1080px; margin: 0 auto; padding: 0 20px 60px 20px; color: #242b26; line-height: 1.8; box-sizing: border-box; } .jo-heade...
-  Updated: 2026-10-07T09:43:28Z
+  Updated: 2026-12-27T21:18:23Z
 - [High-Polyphenol Olive Oil USA: Buy Online](https://juicyolive.com/pages/buy-high-polyphenol-olive-oil-usa): .jo-us-page { max-width: 1080px; margin: 0 auto; padding: 0 20px 60px 20px; color: #242b26; line-height: 1.8; box-sizing: border-box; } .jo-header-...
-  Updated: 2026-12-12T14:09:51Z
+  Updated: 2026-12-27T21:18:23Z
 - [Olive Oil Wholesale & Bulk Supply from Türkiye | ASK FARMS](https://juicyolive.com/pages/olive-oil-wholesale): 
   Updated: 2026-11-19T15:38:30Z
 - [Bulk Olive Oil Supplier | IBC & Flexitank | ASK FARMS](https://juicyolive.com/pages/bulk-olive-oil): 
@@ -477,7 +477,7 @@ Boost your health with our high polyphenol, cold pressed extra virgin olive oil.
 - [Terms of Service](https://juicyolive.com/policies/terms-of-service)
   Updated: 2023-10-25T17:18:49Z
 - [Contact Information](https://juicyolive.com/policies/contact-information)
-  Updated: 2023-10-23T13:58:56Z
+  Updated: 2026-12-27T21:19:07Z
 
 https://www.instagram.com/juicy__olive/
 
