@@ -6,7 +6,7 @@
 - Timezone: America/New_York
 - Created At: 2026-04-22T19:01:04Z
 - Contact Email: support@maxcgo.com
-- Updated At: 2026-12-21T01:07:41.818Z
+- Updated At: 2026-12-29T00:49:58.740Z
 
 MaxCgo offers honeycomb TPE comfort seat cushions for everyday sitting. Explore the Standard and Extra Large sizes for use at work, at home, in a wheelchair, and outdoors. For current product details, availability, and pricing, refer to the official MaxCgo website.
 
@@ -119,36 +119,36 @@ MaxCgo offers honeycomb TPE comfort seat cushions for everyday sitting. Explore 
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0958/1215/7755/files/generated-image_ca5c366f-6762-42a8-805a-28755dccc1fd.png?v=1794932899
     Price: $41.99 USD
-- [Portable Heated Blanket: Zip-Up USB Heated Shawl Comfort](https://www.maxcgo.com/products/usb-heated-shawl): Experience hands-free comfort with our Zip-Up USB Heated Shawl. Stay cozy while you work with this innovative portable heated blanket!
-  Updated: 2026-12-20T18:10:46Z
+- [Hooded USB Heated Shawl Blanket – 8 Zones, Gift Box | Maxcgo](https://www.maxcgo.com/products/usb-heated-shawl): Hooded zip-up USB heated shawl with 8 heating zones and 3 heat levels, now in a gift box. $69 shawl only, or $94 with a real 20,000mAh power bank.
+  Updated: 2026-12-28T18:03:54Z
   Vendor: MaxCgo
-  Product Type: Heated Seat Cushion
+  Product Type: Heated Shawl
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0958/1215/7755/files/generated-image_429b5045-15f0-4a85-8dd5-81eaa56aa78d.png?v=1797267694
   - [Beige / Shawl Only / One Size](https://www.maxcgo.com/products/usb-heated-shawl?variant=67852288196923)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0958/1215/7755/files/generated-image_3863bb65-8ce5-43ac-9674-e47c47af9a2e.png?v=1797267694
-    Price: $59.99 USD
+    Price: $69.00 USD
   - [Beige / Shawl + 20,000mAh Power Bank / One Size](https://www.maxcgo.com/products/usb-heated-shawl?variant=67869113876795)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0958/1215/7755/files/generated-image_3863bb65-8ce5-43ac-9674-e47c47af9a2e.png?v=1797267694
-    Price: $84.99 USD
+    Price: $94.00 USD
   - [Brown / Shawl Only / One Size](https://www.maxcgo.com/products/usb-heated-shawl?variant=67852288164155)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0958/1215/7755/files/generated-image_37fae607-71e6-48ac-9e32-c41300ad84fa.png?v=1797267694
-    Price: $59.99 USD
+    Price: $69.00 USD
   - [Brown / Shawl + 20,000mAh Power Bank / One Size](https://www.maxcgo.com/products/usb-heated-shawl?variant=67869113844027)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0958/1215/7755/files/generated-image_37fae607-71e6-48ac-9e32-c41300ad84fa.png?v=1797267694
-    Price: $84.99 USD
-  - [Green / Shawl Only / One Size](https://www.maxcgo.com/products/usb-heated-shawl?variant=68213588263227)
+    Price: $94.00 USD
+  - [Burgundy / Shawl Only / One Size](https://www.maxcgo.com/products/usb-heated-shawl?variant=68316858483003)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0958/1215/7755/files/generated-image_69c7ee99-58f6-4a5e-8920-3073eaf92bd4.png?v=1797267694
-    Price: $59.99 USD
-  - [Green / Shawl + 20,000mAh Power Bank / One Size](https://www.maxcgo.com/products/usb-heated-shawl?variant=68213588230459)
+    Image: https://cdn.shopify.com/s/files/1/0958/1215/7755/files/generated-image_a3568e4a-4206-4357-b285-46170b0c9423.png?v=1797937564
+    Price: $69.00 USD
+  - [Burgundy / Shawl + 20,000mAh Power Bank / One Size](https://www.maxcgo.com/products/usb-heated-shawl?variant=68316858515771)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0958/1215/7755/files/generated-image_69c7ee99-58f6-4a5e-8920-3073eaf92bd4.png?v=1797267694
-    Price: $84.99 USD
+    Image: https://cdn.shopify.com/s/files/1/0958/1215/7755/files/generated-image_a3568e4a-4206-4357-b285-46170b0c9423.png?v=1797937564
+    Price: $94.00 USD
 - [20,000mAh Power Bank for USB Heated Shawl | MaxCgo](https://www.maxcgo.com/products/ultra-slim-10-000mah-power-bank): Stay powered with this beige 20,000mAh power bank for your MaxCgo USB heated shawl and compatible phones. Shawl and phone sold separately.
   Updated: 2026-12-16T23:59:08Z
   Vendor: Maxcgo
@@ -715,10 +715,10 @@ MaxCgo offers honeycomb TPE comfort seat cushions for everyday sitting. Explore 
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0958/1215/7755/files/generated-image_8391aa4b-1cb3-4bcf-999e-fe06d39220a9.png?v=1797541404
     Price: $84.99 USD
-- [Premium Bubble Rabbit Fur Heated Shawl – Soft USB Warming Blanket](https://www.maxcgo.com/products/bubble-rabbit-fur-heated-shawl): Premium comfort: Maxcgo bubble rabbit fur heated shawl, soft white fur, USB powered, smart constant temperature. Add a real 20,000mAh power bank. Free tracked shipping.
-  Updated: 2026-12-20T06:32:32Z
+- [Premium Bubble Rabbit Fur Heated Shawl – Soft USB Warming Blanket](https://www.maxcgo.com/products/bubble-rabbit-fur-heated-shawl): Premium bubble rabbit fur heated shawl in White or Gray, double-layer and USB powered. $89 shawl only, or $114 with a real 20,000mAh power bank.
+  Updated: 2026-12-28T18:04:03Z
   Vendor: Maxcgo
-  Product Type: 
+  Product Type: Heated Shawl
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0958/1215/7755/files/generated-image_4f142b46-b080-4985-a1ee-af30a80bf86b.png?v=1797619550
   - [White / Shawl Only](https://www.maxcgo.com/products/bubble-rabbit-fur-heated-shawl?variant=68267681907003)
@@ -737,10 +737,10 @@ MaxCgo offers honeycomb TPE comfort seat cushions for everyday sitting. Explore 
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0958/1215/7755/files/generated-image_4513bce4-9c28-4cb9-b0c1-d96c7d73cb19.png?v=1797707796
     Price: $114.00 USD
-- [App-Controlled Heated Socks with 2 Power Banks](https://www.maxcgo.com/products/app-heated-socks): Keep feet cozy with premium cotton heated socks, app control and 3 heat levels. Includes two 5,000mAh power banks for up to 8 hours of warmth.
-  Updated: 2026-12-18T21:33:46Z
+- [App-Controlled Heated Socks – 2 Power Banks Included | Maxcgo](https://www.maxcgo.com/products/app-heated-socks): Keep feet cozy with premium cotton heated socks, app control and 3 heat levels. Includes two 5,000mAh power banks for up to 8 hours of warmth.
+  Updated: 2026-12-28T06:03:32Z
   Vendor: MaxCgo
-  Product Type: 
+  Product Type: Heated Socks
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0958/1215/7755/files/app.png?v=1797622978
   Price: $115.00 USD
@@ -762,14 +762,80 @@ MaxCgo offers honeycomb TPE comfort seat cushions for everyday sitting. Explore 
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0958/1215/7755/files/generated-image_c4ded5a1-b269-415a-8964-b35b79c3dcf3.png?v=1797699004
     Price: $249.00 USD
+- [Electric Glass Polisher - Dual-Brush Wine Glass Polishing](https://www.maxcgo.com/products/electric-glass-polisher): Electric glass polisher with dual brushes for wine glasses. Fast, streak-free shine at home. Coconut White or Matte Black.
+  Updated: 2026-12-28T06:01:35Z
+  Vendor: MaxCgo
+  Product Type: 
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0958/1215/7755/files/generated-image_ad7550fd-6a22-4c10-8d12-e43135578572.png?v=1798398482
+  - [Coconut White / American Standard](https://www.maxcgo.com/products/electric-glass-polisher?variant=68428204147003)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0958/1215/7755/files/generated-image_ad7550fd-6a22-4c10-8d12-e43135578572.png?v=1798398482
+    Price: $59.99 USD
+  - [Matte carbon black / American Standard](https://www.maxcgo.com/products/electric-glass-polisher?variant=68428204179771)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0958/1215/7755/files/generated-image_408c875f-c8c1-4988-9e0b-03308d542559.png?v=1798398740
+    Price: $59.99 USD
+- [USB Heated Shawl Stand-Up Collar – 3 Heat Settings](https://www.maxcgo.com/products/usb-heated-shawl-stand-collar): USB heated shawl with stand-up collar, 3 heat settings, zip front. Khaki, Red or Green. Add real 20,000mAh power bank for only $25 more.
+  Updated: 2026-12-28T18:05:06Z
+  Vendor: MaxCgo
+  Product Type: 
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0958/1215/7755/files/generated-image_37eb7432-0a4c-4780-bc19-457faaa47323.png?v=1798396073
+  - [Khaki / Shawl Only](https://www.maxcgo.com/products/usb-heated-shawl-stand-collar?variant=68428203917627)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0958/1215/7755/files/generated-image_e191b435-d01a-4903-bfb5-e0aaffcd5f30.png?v=1798396073
+    Price: $59.99 USD
+  - [Red / Shawl Only](https://www.maxcgo.com/products/usb-heated-shawl-stand-collar?variant=68428204343611)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0958/1215/7755/files/generated-image_0c5751f4-b4b8-472d-8035-3b2db1074bcb.png?v=1798396072
+    Price: $59.99 USD
+  - [Green / Shawl Only](https://www.maxcgo.com/products/usb-heated-shawl-stand-collar?variant=68428204409147)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0958/1215/7755/files/generated-image_96c3430b-f173-4238-a862-a9b8b01edefc.png?v=1798396072
+    Price: $59.99 USD
+  - [Khaki / Shawl + 20,000mAh Power Bank](https://www.maxcgo.com/products/usb-heated-shawl-stand-collar?variant=68428234391867)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0958/1215/7755/files/generated-image_7f373fef-b897-4bdb-9619-a529626af30f.png?v=1798396304
+    Price: $84.99 USD
+  - [Red / Shawl + 20,000mAh Power Bank](https://www.maxcgo.com/products/usb-heated-shawl-stand-collar?variant=68428234424635)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0958/1215/7755/files/generated-image_512c2ceb-98da-422e-a8d0-04f873229ec6.png?v=1798396304
+    Price: $84.99 USD
+  - [Green / Shawl + 20,000mAh Power Bank](https://www.maxcgo.com/products/usb-heated-shawl-stand-collar?variant=68428234457403)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0958/1215/7755/files/generated-image_92c9e093-8c0d-4048-8750-dbf4809bf5ce.png?v=1798396304
+    Price: $84.99 USD
+- [Heated Seat Cushion with Backrest – Digital Display, 9 Levels](https://www.maxcgo.com/products/heated-seat-cushion-backrest-digital-display): Heated seat cushion with backrest and digital display: 9 heat levels, separate seat and back controls, US plug. Four colors. Measure your chair before ordering.
+  Updated: 2026-12-28T18:03:40Z
+  Vendor: MaxCgo
+  Product Type: Heated Seat Cushion
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0958/1215/7755/files/generated-image_f37b1fb5-1f3d-424f-ac5d-115db1f0c230.png?v=1798401099
+  - [Off-White / US Plug · Digital Display](https://www.maxcgo.com/products/heated-seat-cushion-backrest-digital-display?variant=68428207489339)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0958/1215/7755/files/generated-image_041cf60e-f861-4351-bcf2-2d7262de536f.png?v=1798401102
+    Price: $59.00 USD
+  - [Dark Gray / US Plug · Digital Display](https://www.maxcgo.com/products/heated-seat-cushion-backrest-digital-display?variant=68428207554875)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0958/1215/7755/files/generated-image_59eb77d0-1de9-4639-aef2-2baa4672761e.png?v=1798401103
+    Price: $59.00 USD
+  - [Burgundy / US Plug · Digital Display](https://www.maxcgo.com/products/heated-seat-cushion-backrest-digital-display?variant=68428207685947)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0958/1215/7755/files/generated-image_fcc86cbc-e4b9-41d0-abf6-cd3bf15e3fc7.png?v=1798401103
+    Price: $59.00 USD
+  - [Khaki / US Plug · Digital Display](https://www.maxcgo.com/products/heated-seat-cushion-backrest-digital-display?variant=68428207751483)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0958/1215/7755/files/generated-image_9aa6d725-baef-47df-80e5-1d7a880fa2a1.png?v=1798401103
+    Price: $59.00 USD
 
 ## Collections
 
 - [All](https://www.maxcgo.com/collections/all)
-  Updated: 2026-12-19T19:18:12Z
-  Total Products: 56
+  Updated: 2026-12-28T06:04:01Z
+  Total Products: 61
 - [Heated Products](https://www.maxcgo.com/collections/heated-products): Shop Maxcgo heated comfort products: heated shawl, vest, jacket, shoulder wrap, scarf and booties. Real 20,000mAh power bank options. Free tracked shipping.
-  Updated: 2026-12-19T19:18:12Z
+  Updated: 2026-12-28T06:04:01Z
   Total Products: 13
 
 ## Blogs
@@ -933,6 +999,19 @@ MaxCgo offers honeycomb TPE comfort seat cushions for everyday sitting. Explore 
   - [Tips on Fitting a Honeycomb TPE Seat Cushion with Your Existing Chair](https://www.maxcgo.com/blogs/maxcgo-blog/tips-on-fitting-a-honeycomb-tpe-seat-cushion-with-your-existing-chair): Tips on Fitting a Honeycomb TPE Seat Cushion with Your Existing Chair
     Updated: 2026-12-19T18:48:22Z
     Author: MaxCgo
+  - [The Role of Cover Options in Maintaining Cushion Durability and Ease of Cleaning](https://www.maxcgo.com/blogs/maxcgo-blog/the-role-of-cover-options-in-maintaining-cushion-durability-and-ease-of-cleaning): The Role of Cover Options in Maintaining Cushion Durability and Ease of Cleaning
+    Updated: 2026-12-27T20:59:59Z
+    Author: MaxCgo
+  - [How to Pair Breathable Seat Cushions with Various Interior and Exterior Spaces](https://www.maxcgo.com/blogs/maxcgo-blog/how-to-pair-breathable-seat-cushions-with-various-interior-and-exterior-spaces): How to Pair Breathable Seat Cushions with Various Interior and Exterior Spaces
+    Updated: 2026-12-27T20:59:59Z
+    Author: MaxCgo
+  - [How Long Does a Real 20,000mAh Power Bank Run a Heated Shawl?](https://www.maxcgo.com/blogs/maxcgo-blog/how-long-20000mah-power-bank-heated-shawl)
+    Updated: 2026-12-28T04:57:07Z
+    Author: Maxcgo
+    Tags: heated shawl, power bank
+  - [Pros and Cons of Different Seat Cushions Such as Honeycomb TPE and More](https://www.maxcgo.com/blogs/maxcgo-blog/pros-and-cons-of-different-seat-cushions-such-as-honeycomb-tpe-and-more): Pros and Cons of Different Seat Cushions Such as Honeycomb TPE and More
+    Updated: 2026-12-27T21:00:09Z
+    Author: MaxCgo
 
 ## Store Pages
 
@@ -956,7 +1035,7 @@ MaxCgo offers honeycomb TPE comfort seat cushions for everyday sitting. Explore 
 - [Privacy Policy](https://www.maxcgo.com/policies/privacy-policy)
   Updated: 2026-11-24T18:33:08Z
 - [Shipping Policy](https://www.maxcgo.com/policies/shipping-policy)
-  Updated: 2026-12-16T09:03:47Z
+  Updated: 2026-12-23T17:22:21Z
 - [Refund Policy](https://www.maxcgo.com/policies/refund-policy)
   Updated: 2026-05-07T10:11:25Z
 - [Terms of Service](https://www.maxcgo.com/policies/terms-of-service)
