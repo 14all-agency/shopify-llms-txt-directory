@@ -83,7 +83,7 @@ your agent can transact everywhere.
 - Timezone: America/Chicago
 - Created At: 2023-04-11T17:41:16Z
 - Contact Email: support@merchmadeeasy.com
-- Updated At: 2026-12-22T00:34:26.202Z
+- Updated At: 2026-12-29T00:38:53.098Z
 
 ## Products
 
@@ -1322,7 +1322,7 @@ your agent can transact everywhere.
     Availability: Available
     Price: $35.00 USD
 - [50th Anniversary Eagle Zip Hoodie](https://foreigner.merchmadeeasy.com/products/50th-anniversary-eagle-zip-hoodie): 50/50 cotton/poly fleece zip hoodie in heather dark grey Size Chart Size Body Length (in) Chest Width (in) Sleeve Length (in) S 28 20 34 1/4 M 29 22 35 1/4 L 30 24 36 1/4 XL 31 26 37 1/4 2XL 32 28 37 1/4 3XL 33 30 38 1/4
-  Updated: 2026-12-17T03:23:58Z
+  Updated: 2026-12-24T15:49:51Z
   Vendor: Foreigner
   Product Type: Hoodie
   Availability: Available
@@ -1381,7 +1381,7 @@ your agent can transact everywhere.
   Image: https://cdn.shopify.com/s/files/1/0751/1683/9232/files/FOR18MoCal.png?v=1780943527
   Price: $20.00 USD
 - [Orchestral Tee](https://foreigner.merchmadeeasy.com/products/orchestral-tee): 100% ringspun cotton t-shirt in black
-  Updated: 2026-12-18T15:06:54Z
+  Updated: 2026-12-23T01:13:38Z
   Vendor: Foreigner
   Product Type: T-Shirt
   Availability: Available
@@ -1405,7 +1405,7 @@ your agent can transact everywhere.
     Availability: Available
     Price: $20.00 USD
 - [Orchestral Long Sleeve](https://foreigner.merchmadeeasy.com/products/orchestral-long-sleeve): 100% ringspun cotton long sleeve t-shirt in black
-  Updated: 2026-12-18T15:06:54Z
+  Updated: 2026-12-23T01:13:38Z
   Vendor: Foreigner
   Product Type: Long Sleeve Tee
   Availability: Available
@@ -1420,14 +1420,14 @@ your agent can transact everywhere.
     Availability: Available
     Price: $30.00 USD
 - [Orchestral Tote](https://foreigner.merchmadeeasy.com/products/orchestral-tote): 100% cotton tote in black
-  Updated: 2026-12-17T03:24:00Z
+  Updated: 2026-12-23T01:13:48Z
   Vendor: Foreigner
   Product Type: Tote
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0751/1683/9232/files/FOR_Orch_Tote.png?v=1782852215
   Price: $10.00 USD
 - [Head Games Tee](https://foreigner.merchmadeeasy.com/products/head-games-tee): 100% ringspun cotton t-shirt in natural Size Chart Size Body Length (in) Chest Width (in) S 28 18 M 29 20 L 30 22 XL 31 24 2XL 32 26 3XL 33 28
-  Updated: 2026-12-18T15:06:55Z
+  Updated: 2026-12-23T01:13:48Z
   Vendor: Foreigner
   Product Type: T-Shirt
   Availability: Available
@@ -1451,7 +1451,7 @@ your agent can transact everywhere.
     Availability: Available
     Price: $35.00 USD
 - [Double Vision Tee](https://foreigner.merchmadeeasy.com/products/double-vision-tee): 100% ringspun cotton t-shirt in natural Size Chart Size Body Length (in) Chest Width (in) S 28 18 M 29 20 L 30 22 XL 31 24 2XL 32 26 3XL 33 28
-  Updated: 2026-12-18T15:06:55Z
+  Updated: 2026-12-24T15:49:56Z
   Vendor: Foreigner
   Product Type: T-Shirt
   Availability: Available
@@ -1475,7 +1475,7 @@ your agent can transact everywhere.
     Availability: Available
     Price: $35.00 USD
 - [Fire & Ice Jukebox Tee](https://foreigner.merchmadeeasy.com/products/fire-ice-jukebox-tee): 100% ringspun cotton t-shirt in black Size Chart Size Body Length (in) Chest Width (in) S 28 18 M 29 20 L 30 22 XL 31 24 2XL 32 26 3XL 33 28
-  Updated: 2026-12-18T15:06:55Z
+  Updated: 2026-12-24T15:49:55Z
   Vendor: Foreigner
   Product Type: T-Shirt
   Availability: Available
@@ -1499,14 +1499,14 @@ your agent can transact everywhere.
     Availability: Available
     Price: $35.00 USD
 - [In The Eye Of The Storm - Black Vinyl LP](https://foreigner.merchmadeeasy.com/products/in-the-eye-of-the-storm-black-vinyl-lp): In The Eye Of The Storm was recorded live in New York on September 6th & 7th, 2025 as the soundtrack to a film celebrating Foreigner’s 50th anniversary. The album features an electric performance of the hits executed on Ellis Island, and a stunning acoustic presentation from the rooftop of Dumbo House overlooking Brooklyn Bridge which includes a very special rendition of Simon & Garfunkel’s ‘Bridge Over Troubled Water.' Tracklist Double Vision Feels Like the First Time I Want to Know What Love Is Hot Blooded Blue Morning, Blue Day Fool for You Anyway Juke Box Hero Bridge Over Troubled Water
-  Updated: 2026-12-17T03:24:01Z
+  Updated: 2026-12-23T01:13:49Z
   Vendor: Foreigner
   Product Type: Vinyl
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0751/1683/9232/files/FOREotSVinyl.png?v=1785510994
   Price: $25.00 USD
 - [Head Games Deluxe Vinyl (2026 Re-mix)](https://foreigner.merchmadeeasy.com/products/head-games-deluxe-vinyl-2026-re-mix): Please note: this is a pre-order item. Orders containing this item will ship on or around October 30, 2026. Celebrate 50 years of the iconic rock band FOREIGNER with newly re-mixed and remastered Super Deluxe editions of their multi-platinum 1979 album HEAD GAMES. Track Listing Side 1 Dirty White Boy Love On The Telephone Women I'll Get Even With You Seventeen Side 2 Head Games The Modern Day Blinded By Science Do What You Like Rev On The Red Line
-  Updated: 2026-12-17T03:24:02Z
+  Updated: 2026-12-23T01:13:49Z
   Vendor: Foreigner
   Product Type: Vinyl
   Availability: Available
@@ -1540,10 +1540,10 @@ your agent can transact everywhere.
 ## Collections
 
 - [Home page](https://foreigner.merchmadeeasy.com/collections/frontpage)
-  Updated: 2026-12-19T12:10:52Z
+  Updated: 2026-12-25T12:09:36Z
   Total Products: 152
 - [Apparel](https://foreigner.merchmadeeasy.com/collections/apparel)
-  Updated: 2026-12-18T15:05:48Z
+  Updated: 2026-12-25T12:09:36Z
   Total Products: 76
 - [Accessories](https://foreigner.merchmadeeasy.com/collections/accessories)
   Updated: 2026-12-19T12:10:52Z
@@ -1555,7 +1555,7 @@ your agent can transact everywhere.
   Updated: 2026-12-16T15:49:31Z
   Total Products: 16
 - [Tour Merch](https://foreigner.merchmadeeasy.com/collections/tour-merch)
-  Updated: 2026-12-19T12:10:52Z
+  Updated: 2026-12-25T12:09:36Z
   Total Products: 118
 - [Hot Blooded](https://foreigner.merchmadeeasy.com/collections/hot-blooded)
   Updated: 2026-12-16T15:49:31Z
@@ -1582,13 +1582,13 @@ your agent can transact everywhere.
   Updated: 2026-12-19T12:10:52Z
   Total Products: 51
 - [All](https://foreigner.merchmadeeasy.com/collections/all)
-  Updated: 2026-12-19T12:10:52Z
+  Updated: 2026-12-25T12:09:36Z
   Total Products: 159
 - [](https://foreigner.merchmadeeasy.com/collections/)
   Updated: 2026-12-16T15:49:32Z
   Total Products: 43
 - [Best Sellers](https://foreigner.merchmadeeasy.com/collections/best-sellers)
-  Updated: 2026-12-19T12:10:52Z
+  Updated: 2026-12-25T12:09:36Z
   Total Products: 159
 - [Holiday](https://foreigner.merchmadeeasy.com/collections/holiday)
   Updated: 2026-12-16T15:49:32Z
@@ -1627,13 +1627,13 @@ your agent can transact everywhere.
   Updated: 2026-12-16T15:49:33Z
   Total Products: 0
 - [Tees](https://foreigner.merchmadeeasy.com/collections/tees)
-  Updated: 2026-12-18T15:05:48Z
+  Updated: 2026-12-25T12:09:36Z
   Total Products: 58
 - [2025 World Tour Merch](https://foreigner.merchmadeeasy.com/collections/2025-world-tour-merch)
   Updated: 2026-12-18T15:05:48Z
   Total Products: 19
 - [New Arrivals](https://foreigner.merchmadeeasy.com/collections/new-arrivals)
-  Updated: 2026-12-19T12:10:52Z
+  Updated: 2026-12-25T12:09:36Z
   Total Products: 159
 - [Red Stickers](https://foreigner.merchmadeeasy.com/collections/red-stickers)
   Updated: 2026-12-18T15:05:48Z
@@ -1651,7 +1651,7 @@ your agent can transact everywhere.
   Updated: 2026-12-16T15:49:33Z
   Total Products: 5
 - [EasyGift All Products](https://foreigner.merchmadeeasy.com/collections/easygift-all-products): EasyGift all products collection
-  Updated: 2026-12-19T12:10:52Z
+  Updated: 2026-12-25T12:09:36Z
   Total Products: 159
 - [BFCM 2025](https://foreigner.merchmadeeasy.com/collections/bfcm-2025)
   Updated: 2026-12-18T15:05:48Z
@@ -1663,7 +1663,7 @@ your agent can transact everywhere.
   Updated: 2026-12-16T15:49:33Z
   Total Products: 7
 - [2026 Tour Merch](https://foreigner.merchmadeeasy.com/collections/2026-tour-merch)
-  Updated: 2026-12-18T15:05:48Z
+  Updated: 2026-12-25T12:09:36Z
   Total Products: 16
 - [Double Vision - BOGO 50%](https://foreigner.merchmadeeasy.com/collections/double-vision-bogo-50): Buy a Foreigner x Lynyrd Skynyrd Tee, Get another tee 50% off! Now through 4/19
   Updated: 2026-12-18T15:05:48Z
@@ -1678,10 +1678,10 @@ your agent can transact everywhere.
   Updated: 2026-12-16T15:49:34Z
   Total Products: 3
 - [$40](https://foreigner.merchmadeeasy.com/collections/40)
-  Updated: 2026-12-16T15:49:34Z
+  Updated: 2026-12-25T12:09:36Z
   Total Products: 9
 - [$20](https://foreigner.merchmadeeasy.com/collections/20)
-  Updated: 2026-12-18T15:05:48Z
+  Updated: 2026-12-25T12:09:36Z
   Total Products: 42
 - [$10 & Under](https://foreigner.merchmadeeasy.com/collections/10-under)
   Updated: 2026-12-19T12:10:52Z
@@ -1690,7 +1690,7 @@ your agent can transact everywhere.
   Updated: 2026-12-18T12:11:38Z
   Total Products: 14
 - [$20.26 Tees](https://foreigner.merchmadeeasy.com/collections/20-26-tees)
-  Updated: 2026-12-18T15:25:33Z
+  Updated: 2026-12-25T12:09:36Z
   Total Products: 18
 
 ## Store Pages
