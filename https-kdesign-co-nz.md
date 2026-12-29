@@ -6,7 +6,7 @@
 - Timezone: Pacific/Auckland
 - Created At: 2024-10-07T20:11:51Z
 - Contact Email: k@kdesign.co.nz
-- Updated At: 2026-12-21T01:01:15.717Z
+- Updated At: 2026-12-29T01:05:58.628Z
 
 ## Products
 
@@ -581,7 +581,7 @@
 ## Policies
 
 - [Privacy Policy](https://kdesign.co.nz/policies/privacy-policy)
-  Updated: 2026-12-15T16:19:36Z
+  Updated: 2026-12-23T12:38:39Z
 
 ## Optional
 
