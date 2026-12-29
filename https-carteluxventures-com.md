@@ -6,7 +6,7 @@
 - Timezone: Europe/Paris
 - Created At: 2026-08-24T11:32:05Z
 - Contact Email: support@carteluxventures.com
-- Updated At: 2026-12-22T01:03:10.166Z
+- Updated At: 2026-12-29T01:07:29.901Z
 
 ## Products
 
@@ -487,12 +487,12 @@
   Image: https://cdn.shopify.com/s/files/1/1102/9469/6274/files/Carolina-Herrera-Good-Girl-Blush-Eau-de-Parfum-2-7-oz.469a433ffe8f2afbecf9cc3c5d952a69_5da60ed1-13e7-4375-84e1-2fbb0a508a33.jpg?v=1795281561
   Price: $76.00 USD
 - [Giorgio Armani My Way Parfum for Women](https://carteluxventures.com/products/my-way-parfum-by-giorgio-armani-for-women): Tuberose and blue iris meet orange flower and bergamot in Giorgio Armani My Way Parfum, resting on cedarwood, bourbon vanilla and soft white musk.
-  Updated: 2026-12-07T15:14:56Z
+  Updated: 2026-12-25T09:24:05Z
   Vendor: GIORGIO ARMANI
   Product Type: Perfume
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1102/9469/6274/files/s-l1600_124d2069-4a8f-410a-bfb8-d1744bfe3aad.webp?v=1795281562
-  Price: $52.50 USD
+  Price: $81.95 USD
 - [Giorgio Armani Acqua di Giò Eau de Toilette 6.7 oz](https://carteluxventures.com/products/giorgio-armani-acqua-di-gio-6-7oz-men-s-eau-de-toilette): Marine notes, Calabrian bergamot and neroli brighten Armani Acqua di Giò Eau de Toilette, with rosemary and patchouli. Explore the listed 6.7 oz size.
   Updated: 2026-11-28T10:14:36Z
   Vendor: GIORGIO ARMANI
@@ -1502,12 +1502,12 @@
   Image: https://cdn.shopify.com/s/files/1/1102/9469/6274/files/s-l500_de1316ef-6221-4af8-916c-80820e808d33.jpg?v=1795281668
   Price: $43.87 USD
 - [Nutrafol Women Hair Wellness Supplement 120 Capsules](https://carteluxventures.com/products/nutrafol-woman-supplement-120-capsules): Nutrafol Women pairs marine collagen, botanical extracts, vitamins and minerals in a 120-capsule bottle, a 30-day supply at the listed four-capsule serving.
-  Updated: 2026-12-07T15:44:11Z
+  Updated: 2026-12-22T19:02:29Z
   Vendor: Nutrafol
   Product Type: food product
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1102/9469/6274/files/s-l500_8d874c0d-475d-4205-b110-e13d45c2a825.jpg?v=1795281668
-  Price: $45.10 USD
+  Price: $59.95 USD
 - [Morning Kick Strawberry Lemonade Supplement Drink Mix](https://carteluxventures.com/products/total-wellness-roundhouse-provisions-strawberry-lemonade-morning-kick-drink-mix): Strawberry Lemonade Morning Kick combines greens, prebiotic fiber, probiotics and ashwagandha in a drink mix, with bovine collagen peptides in the formula.
   Updated: 2026-12-07T15:44:51Z
   Vendor: Veloura LLC
@@ -1708,13 +1708,13 @@
   Updated: 2026-12-14T20:33:17Z
   Total Products: 105
 - [Women’s Fragrances](https://carteluxventures.com/collections/women-s-fragrances)
-  Updated: 2026-12-08T17:57:53Z
+  Updated: 2026-12-25T09:23:56Z
   Total Products: 119
 - [Unisex Fragrances](https://carteluxventures.com/collections/unisex-fragrances)
   Updated: 2026-12-14T18:21:46Z
   Total Products: 45
 - [Vitamins & Supplements](https://carteluxventures.com/collections/vitamins-supplements)
-  Updated: 2026-12-08T10:08:48Z
+  Updated: 2026-12-22T19:02:30Z
   Total Products: 12
 
 ## Blogs
