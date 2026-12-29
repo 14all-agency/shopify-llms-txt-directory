@@ -6,12 +6,12 @@
 - Timezone: Asia/Taipei
 - Created At: 2020-05-06T12:41:58Z
 - Contact Email: evan5471@gmail.com
-- Updated At: 2026-12-22T00:30:15.299Z
+- Updated At: 2026-12-29T00:31:01.844Z
 
 ## Products
 
 - [Molly](https://aprilmint.com/products/molly): EDITOR'S NOTE APRIL MINT's 'Molly' one-piece is designed to turn heads on and off the beach - just slip on the matching skirt to style it as a bodysuit at night. The puffed front is enhanced by an elasticated top and draws attention to your style. Complement yours with overside hats and sunglasses. ALL ABOUT MINT ECO LUXE Super soft & breathable, all made from recycled materials and ocean-friendly. Ocean biodegradable materials Made from recycled PET bottles Chlorine resistant and antibacterial SPF 50+ protection 80% nylon / 20% spandex DETAILS & CARE Hand wash or dry clean Lotion, sunscreen, oil, and chlorine can cause discoloration of this item; this is not a manufacturing defect. Please follow the care instructions to keep your swimwear in the best condition. Imported SIZE & FIT Fits true to size, take your normal size Model is 177cm / 5'9" (Bust 87cm; Waist 61cm; Hips 89cm), wearing size S View Product measurements DELIVERY & RETURN Express: USD $0 Delivery between 9 am-8 pm, Monday to Friday Receive your purchases in 2-3 working days after your order has been accepted Delivery information for shipping to US Try your purchase on in the comfort of your own home and let us know straight away if you’d like a different size or a refund and we’ll collect from your home, work, or an alternative address. Find out more about our Shipping & return.
-  Updated: 2026-12-16T15:56:52Z
+  Updated: 2026-12-23T23:08:26Z
   Vendor: April Mint
   Product Type: one piece
   Availability: Available
@@ -297,7 +297,7 @@
     Availability: Available
     Price: $69.00 USD
 - [Fiona Hand Made Resort Wheat Hat](https://aprilmint.com/products/fiona-hat): EDITOR'S NOTE "Fiona" hat is meticulously woven from wheat in a structured wide-brim silhouette that's chic and protective. It's finished with black trim that's intricately folded and tied in an sculptural bow. DETAILS & CARE Material : Wheat straw DELIVERY & RETURN Express: USD $0 Delivery between 9 am-8 pm, Monday to Friday Receive your purchases in 2-3 working days after your order has been accepted Delivery information for shipping to US Try your purchase on in the comfort of your own home and let us know straight away if you’d like a different size or a refund and we’ll collect from your home, work, or an alternative address. Find out more about our Shipping & return.
-  Updated: 2026-12-16T15:57:02Z
+  Updated: 2026-12-23T03:22:47Z
   Vendor: April Mint
   Product Type: Hats
   Availability: Available
@@ -332,7 +332,7 @@
     Image: https://cdn.shopify.com/s/files/1/0381/5912/2565/products/IMG_0428.heic?v=1657320942
     Price: $540.00 USD
 - [Evan Wheat Vistor](https://aprilmint.com/products/evan-wheat-vistor): EDITOR'S NOTE "Evan"s visor is ideal for keeping the sun's rays off your face when you're enjoying an alfresco lunch or summer stroll. Made from lightweight wheat, it's reinforced with cotton trims and has a wide structured brim. The elasticated panel ensures it'll easily slip on without pulling your hair or feeling uncomfortably tight.It comes with two color and great for street or beach. DETAILS & CARE Material : Wheat straw DELIVERY & RETURN Express: USD $0 Delivery between 9 am-8 pm, Monday to Friday Receive your purchases in 2-3 working days after your order has been accepted Delivery information for shipping to US Try your purchase on in the comfort of your own home and let us know straight away if you’d like a different size or a refund and we’ll collect from your home, work, or an alternative address. Find out more about our Shipping & return.
-  Updated: 2026-12-16T15:57:03Z
+  Updated: 2026-12-23T03:22:49Z
   Vendor: April Mint
   Product Type: Hats
   Availability: Available
@@ -346,7 +346,7 @@
     Image: https://cdn.shopify.com/s/files/1/0381/5912/2565/products/Evan_-6.jpg?v=1633423245
     Price: $149.00 USD
 - [Maryam](https://aprilmint.com/products/maryam-underwired-swimsuit): EDITOR'S NOTE Maryam's swimsuit is minimal, chic, and versatile - it'll even look good styled as a bodysuit with tonal pants. Made in Los Angeles, it has thin shoulder straps and defined underwired cups influenced by vintage fashion. ALL ABOUT MINT ECO LUXE Super soft & breathable Ocean biodegradable materials Made from recycled PET bottles Chlorine resistant and antibacterial SPF 50+ protection 80% nylon / 20% spandex SIZE & FIT Fits true to size, take your normal size View Product measurements DELIVERY & RETURN Express: USD $0 Delivery between 9 am-8 pm, Monday to Friday Receive your purchases in 2-3 working days after your order has been accepted Delivery information for shipping to US Try your purchase on in the comfort of your own home and let us know straight away if you’d like a different size or a refund and we’ll collect from your home, work, or an alternative address. Find out more about our Shipping & return.
-  Updated: 2026-12-16T15:57:03Z
+  Updated: 2026-12-23T23:08:24Z
   Vendor: April Mint Los Angeles
   Product Type: One-Pieces
   Availability: Available
@@ -516,14 +516,14 @@
     Availability: Available
     Price: $149.00 USD
 - [Coco Hand Made Hat](https://aprilmint.com/products/coco-hand-made-hat): EDITOR'S NOTE APRIL MINT's has been design in Los Angeles from wheat that will shimmer so beautifully in the sun. It has a wide black grosgrain band.Best for summer outfit with swimwear and cover-ups. DETAILS & CARE Fabric: 61% polyester, 30% polyamide, 9% cotton This item has been imported Material : Wheat, black grosgrain DELIVERY & RETURN Express: USD $0 Delivery between 9 am-8 pm, Monday to Friday Receive your purchases in 2-3 working days after your order has been accepted Delivery information for shipping to US Try your purchase on in the comfort of your own home and let us know straight away if you’d like a different size or a refund and we’ll collect from your home, work, or an alternative address. Find out more about our Shipping & return.
-  Updated: 2026-12-16T15:57:05Z
+  Updated: 2026-12-23T03:22:51Z
   Vendor: April Mint
   Product Type: Hats
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0381/5912/2565/products/5a6aaea4-bf6d-41b2-be2f-b20c0b10e9e92.jpg?v=1654678446
   Price: $159.00 USD
 - [Cici Straw Sun Hat](https://aprilmint.com/products/cici-straw-sunhat): EDITOR'S NOTE A floppy hat is essential when it comes to staying cool and keeping the sun off your face. APRIL MINTl's 'Cici' style is woven from lightweight straw. Fill it with clothes to preserve the shape when stowing it in a suitcase. DETAILS & CARE Material : Straw DELIVERY & RETURN Express: USD $0 Delivery between 9 am-8 pm, Monday to Friday Receive your purchases in 2-3 working days after your order has been accepted Delivery information for shipping to US Try your purchase on in the comfort of your own home and let us know straight away if you’d like a different size or a refund and we’ll collect from your home, work, or an alternative address. Find out more about our Shipping & return.
-  Updated: 2026-12-16T15:57:05Z
+  Updated: 2026-12-23T03:22:53Z
   Vendor: April Mint
   Product Type: Hats
   Availability: Available
@@ -537,7 +537,7 @@
   Image: https://cdn.shopify.com/s/files/1/0381/5912/2565/products/PHOTO-2022-06-07-20-17-10.jpg?v=1753648706
   Price: $128.00 USD
 - [Fifi trimmed straw visor](https://aprilmint.com/products/fifi-embellished-trimmed-straw-visor): Practical and chic, Fifi's visor will become a must-have when packing for sun-soaked getaways. It's woven from lightweight raffia and trimmed.
-  Updated: 2026-12-16T15:57:06Z
+  Updated: 2026-12-23T03:22:55Z
   Vendor: April Mint
   Product Type: 
   Availability: Available
@@ -574,7 +574,7 @@
     Image: https://cdn.shopify.com/s/files/1/0381/5912/2565/products/IMG_4793.jpg?v=1772182430
     Price: $69.00 USD
 - [Barry trimmed wool fedora](https://aprilmint.com/products/barry-trimmed-wool-fedora): EDITOR'S NOTE Barry tweed-trimmed fedora hats are handcrafted using couture-like precision and traditional wood-blocking techniques. Designed exclusively for APRIL MINT, this fedora is made from wool-blend felt trimmed with trimmed . DETAILS & CARE Material : Wool-blend DELIVERY & RETURN Express: USD $0 Delivery between 9 am-8 pm, Monday to Friday Receive your purchases in 2-3 working days after your order has been accepted Delivery information for shipping to US Try your purchase on in the comfort of your own home and let us know straight away if you’d like a different size or a refund and we’ll collect from your home, work, or an alternative address. Find out more about our Shipping & return.
-  Updated: 2026-12-16T15:57:07Z
+  Updated: 2026-12-23T03:22:56Z
   Vendor: April Mint
   Product Type: Hats
   Availability: Available
@@ -623,7 +623,7 @@
     Availability: Available
     Price: $159.00 USD
 - [Albee Grosgrain-trimmed Wool Boater Hat](https://aprilmint.com/products/albee-grosgrain-trimmed-wool-boater-hat): EDITOR'S NOTE Albee Grosgrain-trimmed wool boater hat is always a fashionable (and practical) choice on hot days. In typical APRIL MINT style shimmer so beautifully in the sun. It has a wide black grosgrain band and easy for style. DETAILS & CARE Material : Wool Black grosgrain band DELIVERY & RETURN Express: USD $0 Delivery between 9 am-8 pm, Monday to Friday Receive your purchases in 2-3 working days after your order has been accepted Delivery information for shipping to US Try your purchase on in the comfort of your own home and let us know straight away if you’d like a different size or a refund and we’ll collect from your home, work, or an alternative address. Find out more about our Shipping & return.
-  Updated: 2026-12-16T15:57:07Z
+  Updated: 2026-12-23T03:22:56Z
   Vendor: April Mint
   Product Type: Hats
   Availability: Available
@@ -649,7 +649,7 @@
     Image: https://cdn.shopify.com/s/files/1/0381/5912/2565/products/78b385caa99f0ad8838eab8aa171969f_77f7875f-79f3-4e1b-ae76-c60a41cdbb88.jpg?v=1674125736
     Price: $149.00 USD
 - [Fifi Nude Floral Mesh Lace Bra](https://aprilmint.com/products/fifi-nude-floral-mesh-lace-bra): EDITOR'S NOTE Add lace to your lingerie with this nude floral bralette. DETAILS & CARE Adjustable straps Mesh panel Strappy detail Floral lace fabric Matching thong available Machine washable. Material: Cup: 90% Nylon, 10% Elastane.Wings: 85% Nylon, 15% Elastane.Decoration: 100% Polyester. DELIVERY & RETURN Express: USD $0 Delivery between 9 am-8 pm, Monday to Friday Receive your purchases in 2-3 working days after your order has been accepted Delivery information for shipping to US Try your purchase on in the comfort of your own home and let us know straight away if you’d like a different size or a refund and we’ll collect from your home, work, or an alternative address. Find out more about our Shipping & return.
-  Updated: 2026-12-16T15:57:08Z
+  Updated: 2026-12-23T03:22:58Z
   Vendor: April Mint
   Product Type: lingerie
   Availability: Available
@@ -667,7 +667,7 @@
     Image: https://cdn.shopify.com/s/files/1/0381/5912/2565/products/IMG_6673.png?v=1674146901
     Price: $119.00 USD
 - [Bianka Plus Hand Made Wheat Hat with Black Ribbon](https://aprilmint.com/products/bianka-plus-hand-made-wheat-hat-with-black-ribbon): EDITOR'S NOTE "Bianka Plus" hat is woven from lightweight wheat in a CURVE-brimmed silhouette - perfect for keeping your face and décolletage protected from the sun. It's simple drapes elegantly over a loose waves and with black ribbon. DETAILS & CARE Material : Wheat straw DELIVERY & RETURN Express: USD $0 Delivery between 9 am-8 pm, Monday to Friday Receive your purchases in 2-3 working days after your order has been accepted Delivery information for shipping to US Try your purchase on in the comfort of your own home and let us know straight away if you’d like a different size or a refund and we’ll collect from your home, work, or an alternative address. Find out more about our Shipping & return.
-  Updated: 2026-12-16T15:57:08Z
+  Updated: 2026-12-23T03:23:00Z
   Vendor: April Mint
   Product Type: Hats
   Availability: Available
@@ -712,7 +712,7 @@
     Image: https://cdn.shopify.com/s/files/1/0381/5912/2565/files/IMG_1441.jpg?v=1683624543
     Price: $49.00 USD
 - [Erica Hand Made Wheat Hat](https://aprilmint.com/products/erica-hand-made-wheat-hat): "Erica " hat is woven from lightweight wheat perfect for keeping your face and décolletage protected from the sun. It's simple drapes elegantly. DETAILS & CARE Material : Wheat straw DELIVERY & RETURN Express: USD $0 Delivery between 9 am-8 pm, Monday to Friday Receive your purchases in 2-3 working days after your order has been accepted Delivery information for shipping to US Try your purchase on in the comfort of your own home and let us know straight away if you’d like a different size or a refund and we’ll collect from your home, work, or an alternative address. Find out more about our Shipping & return.
-  Updated: 2026-12-16T15:57:09Z
+  Updated: 2026-12-23T03:23:00Z
   Vendor: April Mint
   Product Type: Hats
   Availability: Available
@@ -761,7 +761,7 @@
     Image: https://cdn.shopify.com/s/files/1/0381/5912/2565/files/IMG_6793.jpg?v=1708000981
     Price: $119.00 USD
 - [Fifi Nude Floral Mesh Lace Brief](https://aprilmint.com/products/fifi-nude-floral-mesh-lace-brief): EDITOR'S NOTE Add lace to your lingerie with this nude floral bralette. DETAILS & CARE Mesh panel Strappy detail Floral lace fabric Matching bra available Machine washable. Material: Cup: 90% Nylon, 10% Elastane.Wings: 85% Nylon, 15% Elastane.Decoration: 100% Polyester. DELIVERY & RETURN Express: USD $0 Delivery between 9 am-8 pm, Monday to Friday Receive your purchases in 2-3 working days after your order has been accepted Delivery information for shipping to US Try your purchase on in the comfort of your own home and let us know straight away if you’d like a different size or a refund and we’ll collect from your home, work, or an alternative address. Find out more about our Shipping & return.
-  Updated: 2026-12-16T15:57:10Z
+  Updated: 2026-12-23T03:23:03Z
   Vendor: April Mint
   Product Type: lingerie
   Availability: Available
@@ -1176,7 +1176,7 @@
 ## Policies
 
 - [Privacy Policy](https://aprilmint.com/policies/privacy-policy)
-  Updated: 2026-12-15T17:09:02Z
+  Updated: 2026-12-23T10:00:28Z
 - [Shipping Policy](https://aprilmint.com/policies/shipping-policy)
   Updated: 2025-02-14T23:32:26Z
 - [Refund Policy](https://aprilmint.com/policies/refund-policy)
