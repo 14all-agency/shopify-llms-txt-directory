@@ -6,7 +6,7 @@
 - Timezone: America/Chicago
 - Created At: 2026-03-12T08:34:46Z
 - Contact Email: dalisa@littlededi.com
-- Updated At: 2026-12-22T00:18:16.816Z
+- Updated At: 2026-12-29T00:19:40.247Z
 
 ## Products
 
@@ -18,21 +18,21 @@
   Image: https://cdn.shopify.com/s/files/1/0813/3073/3274/files/01_1.png?v=1781776526
   Price: $17.90 USD
 - [Dalisa Bench Hood Gym Towel – 100% Turkish Cotton – Non-Slip Hooded Design for Weight Benches – 450 GSM – 19.7" x 51.2" – Ultra-Absorbent, Quick-Dry Workout Towel – Made in Türkiye – Lime Green](https://littlededi.com/products/dalisa-bench-hood-gym-towel-100-turkish-cotton-non-slip-hooded-design-for-weight-benches-450-gsm-19-7-x-51-2-ultra-absorbent-quick-dry-workout-towel-made-in-turkiye-lime-green): Bright, bold, and built for performance. The Dalisa Bench Hood Gym Towel in Lime Green is more than just a towel; it’s a training essential made for athletes who bring energy to every session. Crafted from 100% Turkish cotton at 450 GSM, it delivers spa-level softness with the durability needed for daily use. Its signature feature is a 5.9" hood pocket that keeps the towel securely anchored to your gym bench, so it stays in place no matter how intense the workout gets. Sized at 19.7" x 51.2", it offers full coverage and a reliable hygiene barrier on shared surfaces. Lime Green makes a bold statement in any gym setting. It’s fresh, high-energy, and hard to miss, just like your training style. A 3.9" embroidery-ready border lets you personalize it with a name, logo, or mantra. Made in Türkiye with premium cotton and a modern design approach, this towel is the perfect upgrade for serious gym-goers.
-  Updated: 2026-12-16T17:57:04Z
+  Updated: 2026-12-28T03:55:07Z
   Vendor: Little Dedi
   Product Type: Gym Towel
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0813/3073/3274/files/01.jpg?v=1777774175
   Price: $19.90 USD
 - [DALISA Organic Cotton Yoga Mat 24x67, Reversible & Seamless, Super Soft Sustainable Exercise Mat with Non-Slip Support, Includes Cotton Carry Bag - Cream/Mocha](https://littlededi.com/products/dalisa-organic-cotton-yoga-mat-24x67-reversible-seamless-super-soft-sustainable-exercise-mat-with-non-slip-support-includes-cotton-carry-bag-cream-mocha): The DALISA Organic Cotton Yoga Mat is designed for comfort, stability, and everyday mindfulness. Made with OCS  organic cotton and a durable yarn filling, it offers a super soft surface that feels gentle on the skin while providing reliable support. The reversible, seamless construction helps the mat stay flat, and the included non-slip support piece improves stability on smooth floors. Finished in an elegant Cream and mocha color combination, this sustainable yoga mat comes packed in a reusable cotton carry bag-perfect for yoga, pilates, stretching, and light workouts at home or in the studio.
-  Updated: 2026-12-21T03:53:03Z
+  Updated: 2026-12-27T03:56:15Z
   Vendor: Little Dedi
   Product Type: Yoga Mat
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0813/3073/3274/files/Image1.png?v=1777774247
   Price: $59.90 USD
 - [Reversible Acrylic Knitted Baby Blanket, 30x40 in, Cloud Smoke Blue](https://littlededi.com/products/little-dedi-baby-blanket-30x40-in-soft-reversible-acrylic-knit-blanket-with-bow-oeko-tex--cloud-smoke-blue): The Little Dedi Stars baby blanket in the elegant has been designed with attention to detail and combines comfort, safety and timeless design in one. Made from high-quality acrylic yarn, this blanket is particularly soft, skin-friendly and breathable - ideal for delicate baby skin. With a size of 80 x 100 cm, it is perfect for everyday life with your baby - whether in the pram, cot, in the baby cradle or on the go. The double layer knit structure provides a comfortable warmth without overheating while providing an exceptionally soft touch. Thanks to the double-sided usability, you get two stylish looks in one blanket: one side with cute star motifs in antique rose, the other side in a simple beige tone. The blanket is Oeko-Tex Standard 100  (16.HTR.76756 | Hohenstein), which means that it has been rigorously tested for harmful substances and meets the highest standards for health and safety - a soothing feeling for parents. The baby blanket is lovingly packaged with a stylish bow - it is therefore also an ideal gift for a birth, christening or baby shower. Weighing only 350 g, it is lightweight, easy to clean and dimensionally stable - even after many washes at 40 °C.
-  Updated: 2026-12-19T03:53:56Z
+  Updated: 2026-12-28T03:55:06Z
   Vendor: Little Dedi
   Product Type: Baby Blanket
   Availability: Available
@@ -53,14 +53,14 @@
   Image: https://cdn.shopify.com/s/files/1/0813/3073/3274/files/0-1_16f7f09e-f365-450f-9c99-b785cdb9ae16.png?v=1777775125
   Price: $19.99 USD
 - [Tencel Lyocell Knitted Baby Blanket, 30x40 in, Grey Blue](https://littlededi.com/products/little-dedi-hypoallergenic-baby-blanket-30x40-inches-grey-blue-oeko-tex®--thermal-regulating-silky-soft-knit-neutral-for-girls-boys-swaddle-toddler-or-receiving-blanket): Crafted with love and care, our TENCEL Lyocell Baby Knit Blanket provides unmatched comfort for your precious little one. Made from 100% sustainable TENCEL Lyocell fibers, it offers a smooth, non-irritating touch on delicate baby skin while promoting a clean and healthy environment. Perfect for modern families, this lightweight and breathable blanket is versatile for use in pushchairs, strollers, car seats, cradles, high chairs, or even during hospital visits. Thoughtfully packaged in a recycled gift box, it’s a perfect blend of style, practicality, and sustainability for parents who value comfort and care for the planet.
-  Updated: 2026-12-21T03:53:07Z
+  Updated: 2026-12-28T03:55:03Z
   Vendor: Little Dedi
   Product Type: Baby Blanket
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0813/3073/3274/files/Image1_719653d7-201e-4934-bb2b-35d19f61156c.png?v=1777776609
   Price: $29.90 USD
 - [TENCEL Lyocell Knitted Baby Blanket, 30x40 in, Sage Green](https://littlededi.com/products/little-dedi-hypoallergenic-baby-blanket-30x40-inches-green-oeko-tex®--thermal-regulating-silky-soft-knit-in-sage-for-girls-boys-swaddle-toddler-or-receiving-blanket): Crafted with love and care, our TENCEL Lyocell Baby Knit Blanket provides unmatched comfort for your precious little one. Made from 100% sustainable TENCEL Lyocell fibers, it offers a smooth, non-irritating touch on delicate baby skin while promoting a clean and healthy environment. Perfect for modern families, this lightweight and breathable blanket is versatile for use in pushchairs, strollers, car seats, cradles, high chairs, or even during hospital visits. Thoughtfully packaged in a recycled gift box, it’s a perfect blend of style, practicality, and sustainability for parents who value comfort and care for the planet.
-  Updated: 2026-12-20T03:52:35Z
+  Updated: 2026-12-28T03:55:06Z
   Vendor: Little Dedi
   Product Type: Baby Blanket
   Availability: Available
@@ -109,42 +109,42 @@
   Image: https://cdn.shopify.com/s/files/1/0813/3073/3274/files/Image1_fb2a1b12-d5cf-4ecb-b2e1-7afd7e7e7046.png?v=1777775891
   Price: $34.90 USD
 - [100% Organic Cotton Knitted Baby Blanket with Gift Box, 30 x 40 in, Aegean Blue](https://littlededi.com/products/little-dedi-100-organic-cotton-baby-knitted-blanket-with-gift-box-soft-toddler-crib-stroller-blanket-neutral-swaddle-and-receiving-blanket-for-newborns-30x40-aegean-blue): The Little Dedi knitted baby blanket is made from 100% organic cotton in Aegean Blue. This soft, 30 x 40 inch blanket is designed for newborns and toddlers and comes with a gift box, making it a thoughtful choice for welcoming a new baby.
-  Updated: 2026-12-21T03:53:04Z
+  Updated: 2026-12-27T03:56:15Z
   Vendor: Little Dedi
   Product Type: Baby Blanket
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0813/3073/3274/files/Image1_9878deba-f1af-49a2-9a7c-b627f97b3866.png?v=1777775965
   Price: $34.90 USD
 - [Little Dedi 100% Organic Cotton GOTS  Baby Knitted Blanket with Gift Box - Soft Toddler, Crib, Stroller Blanket - Neutral Swaddle and Receiving Blanket for Newborns, 30"x40", Lavender Frost](https://littlededi.com/products/little-dedi-100-organic-cotton-gots--baby-knitted-blanket-with-gift-box-soft-toddler-crib-stroller-blanket-neutral-swaddle-and-receiving-blanket-for-newborns-30x40-lavender-frost): Wrap your baby in unmatched comfort and warmth with our 100% Organic Cotton Knitted Baby Blanket. Lovingly crafted from GOTS- organic cotton, this breathable and hypoallergenic blanket ensures your baby's delicate skin stays safe and cozy. Designed with a timeless cable knit pattern, it’s not just a practical nursery item but also a stylish addition to your home. Whether you're at home or on the go, this versatile blanket is perfect for keeping your little one snug in the crib, stroller, car seat, or during tummy time. This blanket is thoughtfully sized at 30"x40", making it ideal for newborns and toddlers alike. Its neutral and elegant color palette ensures it complements any nursery theme, while being suitable for both boys and girls. With a focus on eco-friendliness and sustainability, it’s crafted from organic materials and designed to last, making it a product you can feel good about using every day. Whether you're swaddling a newborn, keeping your toddler warm on a chilly walk, or gifting it to new parents, this blanket is as versatile as it is luxurious. It’s lightweight yet warm, making it suitable for all seasons. Plus, its durable construction ensures it withstands frequent washes without losing its softness or shape. Packaged in a premium, reusable gift box, it’s perfect for baby showers, holidays, or as a thoughtful present for expecting parents. Elevate your nursery essentials with this timeless, eco-friendly blanket that combines comfort, practicality, and style. It’s more than just a blanket; it’s a cherished piece that parents will treasure for years to come.
-  Updated: 2026-12-21T03:53:01Z
+  Updated: 2026-12-28T03:55:02Z
   Vendor: Little Dedi
   Product Type: Baby Blanket
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0813/3073/3274/files/MainImage_2.png?v=1781776852
   Price: $34.90 USD
 - [Little Dedi 100% Organic Cotton GOTS  Baby Knitted Blanket with Gift Box - Soft Toddler, Crib, Stroller Blanket - Neutral Swaddle and Receiving Blanket for Newborns, 30"x40", Grey Blue](https://littlededi.com/products/little-dedi-100-organic-cotton-gots--baby-knitted-blanket-with-gift-box-soft-toddler-crib-stroller-blanket-neutral-swaddle-and-receiving-blanket-for-newborns-30x40-grey-blue): Wrap your baby in unmatched comfort and warmth with our 100% Organic Cotton Knitted Baby Blanket. Lovingly crafted from GOTS- organic cotton, this breathable and hypoallergenic blanket ensures your baby's delicate skin stays safe and cozy. Designed with a timeless cable knit pattern, it’s not just a practical nursery item but also a stylish addition to your home. Whether you're at home or on the go, this versatile blanket is perfect for keeping your little one snug in the crib, stroller, car seat, or during tummy time. This blanket is thoughtfully sized at 30"x40", making it ideal for newborns and toddlers alike. Its neutral and elegant color palette ensures it complements any nursery theme, while being suitable for both boys and girls. With a focus on eco-friendliness and sustainability, it’s crafted from organic materials and designed to last, making it a product you can feel good about using every day. Whether you're swaddling a newborn, keeping your toddler warm on a chilly walk, or gifting it to new parents, this blanket is as versatile as it is luxurious. It’s lightweight yet warm, making it suitable for all seasons. Plus, its durable construction ensures it withstands frequent washes without losing its softness or shape. Packaged in a premium, reusable gift box, it’s perfect for baby showers, holidays, or as a thoughtful present for expecting parents. Elevate your nursery essentials with this timeless, eco-friendly blanket that combines comfort, practicality, and style. It’s more than just a blanket; it’s a cherished piece that parents will treasure for years to come.
-  Updated: 2026-12-20T03:52:32Z
+  Updated: 2026-12-28T03:55:02Z
   Vendor: Little Dedi
   Product Type: Baby Blanket
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0813/3073/3274/files/02_885a410e-b7e5-44ed-acbb-f35a3314d12b.png?v=1777776212
   Price: $34.90 USD
 - [Little Dedi 100% Organic Cotton Baby Knitted Blanket with Gift Box - Soft Toddler, Crib, Stroller Blanket - Neutral Swaddle and Receiving Blanket for Newborns, 30"x40", Pepper Green](https://littlededi.com/products/little-dedi-100-organic-cotton-baby-knitted-blanket-with-gift-box-soft-toddler-crib-stroller-blanket-neutral-swaddle-and-receiving-blanket-for-newborns-30x40-pepper-green): Wrap your baby in unmatched comfort and warmth with our 100% Organic Cotton Knitted Baby Blanket. Lovingly crafted from GOTS- organic cotton, this breathable and hypoallergenic blanket ensures your baby's delicate skin stays safe and cozy. Designed with a timeless cable knit pattern, it’s not just a practical nursery item but also a stylish addition to your home. Whether you're at home or on the go, this versatile blanket is perfect for keeping your little one snug in the crib, stroller, car seat, or during tummy time. This blanket is thoughtfully sized at 30"x40", making it ideal for newborns and toddlers alike. Its neutral and elegant color palette ensures it complements any nursery theme, while being suitable for both boys and girls. With a focus on eco-friendliness and sustainability, it’s crafted from organic materials and designed to last, making it a product you can feel good about using every day. Whether you're swaddling a newborn, keeping your toddler warm on a chilly walk, or gifting it to new parents, this blanket is as versatile as it is luxurious. It’s lightweight yet warm, making it suitable for all seasons. Plus, its durable construction ensures it withstands frequent washes without losing its softness or shape. Packaged in a premium, reusable gift box, it’s perfect for baby showers, holidays, or as a thoughtful present for expecting parents. Elevate your nursery essentials with this timeless, eco-friendly blanket that combines comfort, practicality, and style. It’s more than just a blanket; it’s a cherished piece that parents will treasure for years to come.
-  Updated: 2026-12-21T03:53:08Z
+  Updated: 2026-12-28T03:55:07Z
   Vendor: Little Dedi
   Product Type: Baby Blanket
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0813/3073/3274/files/01_51622340-1fa7-4111-95c6-323acc88cddb.png?v=1777776278
   Price: $34.90 USD
 - [Little Dedi 100% Organic Cotton Baby Knitted Blanket with Gift Box - Soft Toddler, Crib, Stroller Blanket - Neutral Swaddle and Receiving Blanket for Newborns, 30"x40", Sage](https://littlededi.com/products/little-dedi-100-organic-cotton-baby-knitted-blanket-with-gift-box-soft-toddler-crib-stroller-blanket-neutral-swaddle-and-receiving-blanket-for-newborns-30x40-sage): Wrap your baby in unmatched comfort and warmth with our 100% Organic Cotton Knitted Baby Blanket. Lovingly crafted from GOTS- organic cotton, this breathable and hypoallergenic blanket ensures your baby's delicate skin stays safe and cozy. Designed with a timeless cable knit pattern, it’s not just a practical nursery item but also a stylish addition to your home. Whether you're at home or on the go, this versatile blanket is perfect for keeping your little one snug in the crib, stroller, car seat, or during tummy time. This blanket is thoughtfully sized at 30"x40", making it ideal for newborns and toddlers alike. Its neutral and elegant color palette ensures it complements any nursery theme, while being suitable for both boys and girls. With a focus on eco-friendliness and sustainability, it’s crafted from organic materials and designed to last, making it a product you can feel good about using every day. Whether you're swaddling a newborn, keeping your toddler warm on a chilly walk, or gifting it to new parents, this blanket is as versatile as it is luxurious. It’s lightweight yet warm, making it suitable for all seasons. Plus, its durable construction ensures it withstands frequent washes without losing its softness or shape. Packaged in a premium, reusable gift box, it’s perfect for baby showers, holidays, or as a thoughtful present for expecting parents. Elevate your nursery essentials with this timeless, eco-friendly blanket that combines comfort, practicality, and style. It’s more than just a blanket; it’s a cherished piece that parents will treasure for years to come.
-  Updated: 2026-12-20T03:52:36Z
+  Updated: 2026-12-28T03:55:06Z
   Vendor: Little Dedi
   Product Type: Baby Blanket
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0813/3073/3274/files/01_c1bd86d6-aa95-4e56-81e1-9af7de1ab509.jpg?v=1777776330
   Price: $34.90 USD
 - [Little Dedi 100% Organic Cotton Baby Knitted Blanket with Gift Box - Soft Toddler, Crib, Stroller Blanket - Neutral Swaddle and Receiving Blanket for Newborns, 30"x40", White](https://littlededi.com/products/little-dedi-100-organic-cotton-baby-knitted-blanket-with-gift-box-soft-toddler-crib-stroller-blanket-neutral-swaddle-and-receiving-blanket-for-newborns-30x40-white): Wrap your baby in unmatched comfort and warmth with our 100% Organic Cotton Knitted Baby Blanket. Lovingly crafted from GOTS- organic cotton, this breathable and hypoallergenic blanket ensures your baby's delicate skin stays safe and cozy. Designed with a timeless cable knit pattern, it’s not just a practical nursery item but also a stylish addition to your home. Whether you're at home or on the go, this versatile blanket is perfect for keeping your little one snug in the crib, stroller, car seat, or during tummy time. This blanket is thoughtfully sized at 30"x40", making it ideal for newborns and toddlers alike. Its neutral and elegant color palette ensures it complements any nursery theme, while being suitable for both boys and girls. With a focus on eco-friendliness and sustainability, it’s crafted from organic materials and designed to last, making it a product you can feel good about using every day. Whether you're swaddling a newborn, keeping your toddler warm on a chilly walk, or gifting it to new parents, this blanket is as versatile as it is luxurious. It’s lightweight yet warm, making it suitable for all seasons. Plus, its durable construction ensures it withstands frequent washes without losing its softness or shape. Packaged in a premium, reusable gift box, it’s perfect for baby showers, holidays, or as a thoughtful present for expecting parents. Elevate your nursery essentials with this timeless, eco-friendly blanket that combines comfort, practicality, and style. It’s more than just a blanket; it’s a cherished piece that parents will treasure for years to come.
-  Updated: 2026-12-20T03:52:37Z
+  Updated: 2026-12-27T03:56:15Z
   Vendor: Little Dedi
   Product Type: Baby Blanket
   Availability: Available
@@ -165,56 +165,56 @@
   Image: https://cdn.shopify.com/s/files/1/0813/3073/3274/files/01_df9abd51-b3d3-4c3e-969e-6efd00c50db2.png?v=1777777597
   Price: $39.90 USD
 - [Little Dedi Small Pet Blanket - 100% Organic Cotton, Double Layer Plush Sherpa, Soft Plush, Pink Jacquard Paw Knit, 30"x38", Ideal Cat Blanket - Soft and Warm](https://littlededi.com/products/little-dedi-small-pet-blanket-100-organic-cotton-double-layer-plush-sherpa-soft-plush-pink-jacquard-paw-knit-30x38-ideal-cat-blanket-soft-and-warm): Introducing the Little Dedi Down Throw Blanket Pet, a premium pawz pet blanket designed to provide your pets with utmost comfort and warmth. This small pet blanket serves as a perfect cat in blanket, designed specifically for small pets including cats and dogs. It also doubles as a dog bed blanket, providing a perfect resting spot for your furry friend. The Little Dedi blanket is made from 100% organic cotton, making it a safe option for your pets. This organic receiving blanket is soft and gentle on your pet's skin, ensuring they remain comfortable at all times. The double layer plush sherpa adds an extra layer of warmth, making it an ideal blanket dog for colder months. The blanket features a cute paw print design that your pets will love. The soft plush makes it a perfect soft blanket for cats and dogs alike. This dog blanket small is also machine washable, making it easy to clean and maintain. This pet couch blanket is not only practical but also stylish, adding a touch of elegance to your pet's belongings. This blanket is a perfect solution for pet parents looking for an organic blanket babies, or cotton baby blankets for their fur babies. The blanket is also perfect as a pet blanket dog washable, making it easy to keep clean and fresh for your pets. The blanket is small enough to be used as a small cat blanket for carrier or an extra small dog blanket. It also serves as a perfect pet blanket cat for your feline friends. The Little Dedi Down Throw Blanket Pet, a pawz pet blanket is a must-have for any pet parent. Whether you're looking for a cat blanket, a dog blanket, or just a small pet blanket, this blanket is a perfect choice. With its premium quality and cute design, your pets are sure to love this blanket. So why wait? Order now and provide your pets with the comfort and warmth they deserve.
-  Updated: 2026-12-20T03:52:36Z
+  Updated: 2026-12-28T03:55:04Z
   Vendor: Little Dedi
   Product Type: Pet Blanket
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0813/3073/3274/files/710V23We5L._AC_SX679_f265306a-a2e2-468a-bb73-fa0220ab021c.jpg?v=1776768045
   Price: $39.90 USD
 - [Little Dedi Soft Baby Blanket Gift Set Green– Includes Soft Knit Pointelle Blanket 30"x40", Baby Hat, Gloves & Booties – Eco-Friendly Newborn Essentials in Gift Box](https://littlededi.com/products/little-dedi-soft-baby-blanket-gift-set-green-includes-soft-knit-pointelle-blanket-30x40-baby-hat-gloves-booties-eco-friendly-newborn-essentials-in-gift-box): Wrap your little one in the ultimate blend of luxury, safety, and sustainability with the Dilara Tencel Newborn Set. This beautifully crafted set includes a super-soft, eco-friendly Tencel knit blanket (80x100 cm), an adorable baby hat, cozy gloves, and matching booties, all designed with a delicate pointelle pattern that exudes elegance and charm.  to meet OEKO-TEX 100 Class 1 standards for babies, this set guarantees that every piece is free from harmful substances, providing the safest choice for your newborn's delicate skin. Whether for everyday use or a special gift, this set ensures comfort, care, and peace of mind for new parents. The Tencel material is renowned for its silky softness, natural breathability, and eco-friendly properties, ensuring your baby stays comfortable and snug in any season. This set is not only practical but also an ideal gift for baby showers, new parents, or special occasions, as it comes packaged in a premium reusable gift box, ready to impress. Key Features: OEKO-TEX 100 Class 1 : Ensures the highest safety standards for babies, free from harmful substances and safe for sensitive skin. Eco-Friendly & Sustainable: Made with 100% Tencel, a biodegradable fiber sourced sustainably for environmentally conscious families. Complete Newborn Essentials: Includes a blanket, hat, gloves, and booties to cover all your baby’s needs in their early days. Charming Pointelle Design: Adds an elegant touch, making this set a keepsake to cherish. Perfect Gift Packaging: Comes in a beautifully designed gift box, ready for gifting or keepsake storage. Gentle on Baby’s Skin: Tencel’s natural properties ensure a soft and irritation-free experience for your baby. Give your little one the gift of comfort, safety, and care with this thoughtfully curated Dilara Tencel Newborn Set – where sustainability meets luxury and safety.
-  Updated: 2026-12-16T17:57:21Z
+  Updated: 2026-12-24T02:17:46Z
   Vendor: Little Dedi
   Product Type: Baby Gift Set
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0813/3073/3274/files/01_639f4dbc-9afa-4215-8795-dd31f902afe0.jpg?v=1777777674
   Price: $39.90 USD
 - [Little Dedi Soft Baby Knitted Blanket - Soft Toddler, Crib, Stroller Blanket - Neutral Swaddle and Receiving Blanket for Newborns, 30 x 40 in Pink Design: Hearts](https://littlededi.com/products/little-dedi-soft-baby-knitted-blanket-soft-toddler-crib-stroller-blanket-neutral-swaddle-and-receiving-blanket-for-newborns-30-x-40-in-pink-design-hearts): Wrap your baby in unmatched comfort and warmth with our 100% Acrylic Knitted Baby Blanket.
-  Updated: 2026-12-20T03:52:32Z
+  Updated: 2026-12-27T03:56:11Z
   Vendor: Little Dedi
   Product Type: Baby Blanket
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0813/3073/3274/files/01.png?v=1777774372
   Price: $17.90 USD
 - [Little Dedi Soft Baby Knitted Blanket - Soft Toddler, Crib, Stroller Blanket - Neutral Swaddle and Receiving Blanket for Newborns, 30 x 40 in, Smoke Blue Design: Hearts](https://littlededi.com/products/little-dedi-soft-baby-knitted-blanket-soft-toddler-crib-stroller-blanket-neutral-swaddle-and-receiving-blanket-for-newborns-30-x-40-in-smoke-blue-design-hearts): Wrap your baby in unmatched comfort and warmth with our 100% Acrylic Knitted Baby Blanket.
-  Updated: 2026-12-21T03:53:02Z
+  Updated: 2026-12-28T03:55:08Z
   Vendor: Little Dedi
   Product Type: Baby Blanket
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0813/3073/3274/files/01_07cb21eb-32f3-4fb8-b290-c89ddcd5a7a5.png?v=1777774428
   Price: $16.90 USD
 - [Little Dedi Soft Baby Knitted Blanket - Soft Toddler, Crib, Stroller Blanket - Neutral Swaddle and Receiving Blanket for Newborns, 30"x40", Light Grey](https://littlededi.com/products/little-dedi-soft-baby-knitted-blanket-soft-toddler-crib-stroller-blanket-neutral-swaddle-and-receiving-blanket-for-newborns-30x40-light-grey): Wrap your baby in unmatched comfort and warmth with our 100% Acrylic Knitted Baby Blanket. This breathable and hypoallergenic blanket ensures your baby's delicate skin stays safe and cozy. Designed with a timeless cable knit pattern, it’s not just a practical nursery item but also a stylish addition to your home. Whether you're at home or on the go, this versatile blanket is perfect for keeping your little one snug in the crib, stroller, car seat, or during tummy time. This blanket is thoughtfully sized at 30"x40", making it ideal for newborns and toddlers alike. Its neutral and elegant color palette ensures it complements any nursery theme, while being suitable for both boys and girls. With a focus on eco-friendliness and sustainability, it’s crafted from organic materials and designed to last, making it a product you can feel good about using every day. Whether you're swaddling a newborn, keeping your toddler warm on a chilly walk, or gifting it to new parents, this blanket is as versatile as it is luxurious. It’s lightweight yet warm, making it suitable for all seasons. Plus, its durable construction ensures it withstands frequent washes without losing its softness or shape. Packaged with an elegant ribbon, it’s perfect for baby showers, holidays, or as a thoughtful present for expecting parents. Elevate your nursery essentials with this timeless, eco-friendly blanket that combines comfort, practicality, and style. It’s more than just a blanket; it’s a cherished piece that parents will treasure for years to come.
-  Updated: 2026-12-20T03:52:36Z
+  Updated: 2026-12-28T03:55:03Z
   Vendor: Little Dedi
   Product Type: Baby Blanket
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0813/3073/3274/files/01_d4e4a0da-72f1-4c53-becc-465e5b09ae3f.png?v=1777774493
   Price: $17.90 USD
 - [Soft Knitted Baby Receiving Blanket, 30x40 in, Mocha Meringue](https://littlededi.com/products/little-dedi-soft-baby-knitted-blanket-soft-toddler-crib-stroller-blanket-neutral-swaddle-and-receiving-blanket-for-newborns-30x40-mocha-meringue): The Little Dedi soft knitted baby blanket brings a neutral Mocha Meringue touch to everyday moments with your little one. Sized 30 x 40 inches, this receiving blanket is designed for newborns and toddlers and offers a simple, versatile addition to your baby essentials.
-  Updated: 2026-12-20T03:52:25Z
+  Updated: 2026-12-28T03:55:06Z
   Vendor: Little Dedi
   Product Type: Baby Blanket
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0813/3073/3274/files/01_410dcc8e-b2d1-4632-a118-03ccd937b0bd.png?v=1777774701
   Price: $17.90 USD
 - [Little Dedi Alina Pink Baby Blanket – Soft Knitted Blanket for Babies 31 x 39 in, – Cuddly & Breathable – Oeko-TEX  – Ideal for Newborns, Strollers & Cribs](https://littlededi.com/products/little-dedi-alina-pink-baby-blanket-soft-knitted-blanket-for-babies-31-x-39-in-cuddly-breathable-oeko-tex--ideal-for-newborns-strollers-cribs): Discover the perfect blend of comfort and love with our luxurious baby blanket – the ultimate gift for any newborn. Made from 100% premium acrylic, our blanket offers unmatched softness, warmth, and a uniquely breathable and flexible structure that gently adapts to your baby's every movement. Adorned with elegant engraved stars, it’s not only a cozy companion but also a stylish addition to any nursery. Personalize the blanket for a heartfelt touch that warmly welcomes the newest member of the family.
-  Updated: 2026-12-20T03:52:37Z
+  Updated: 2026-12-25T03:57:56Z
   Vendor: Little Dedi
   Product Type: Baby Blanket
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0813/3073/3274/files/01_e9ca67f3-3144-4710-b126-fb4fc6c21ca6.png?v=1777774793
   Price: $17.90 USD
 - [Little Dedi Alina Soft Knitted Baby Blanket, 30 x 40 in, Smoky Blue – Soft & Breathable – Oeko-Tex  – Lightweight & Cuddly – Perfect for Newborns, Toddlers, Cribs & Strollers](https://littlededi.com/products/little-dedi-alina-soft-knitted-baby-blanket-30-x-40-in-smoky-blue-soft-breathable-oeko-tex--lightweight-cuddly-perfect-for-newborns-toddlers-cribs-strollers): Discover the perfect blend of comfort and love with our luxurious baby blanket – the ultimate gift for any newborn. Made from 100% premium acrylic, our blanket offers unmatched softness, warmth, and a uniquely breathable and flexible structure that gently adapts to your baby's every movement. Adorned with elegant engraved stars, it’s not only a cozy companion but also a stylish addition to any nursery. Personalize the blanket for a heartfelt touch that warmly welcomes the newest member of the family.
-  Updated: 2026-12-21T03:53:05Z
+  Updated: 2026-12-27T03:56:15Z
   Vendor: Little Dedi
   Product Type: Baby Blanket
   Availability: Available
