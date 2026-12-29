@@ -6,12 +6,12 @@
 - Timezone: America/Chicago
 - Created At: 2024-06-17T20:31:32Z
 - Contact Email: support@merchmadeeasy.com
-- Updated At: 2026-12-21T00:28:56.393Z
+- Updated At: 2026-12-29T00:20:52.522Z
 
 ## Products
 
 - [Mid-Twenties Crisis CD](https://dylanmarlowe.merchmadeeasy.com/products/pre-order-mid-twenties-crisis-cd): Tracklist: Heaven’s Sake Deer On The Wall Mid-Twenties Crisis Heart Brakes Stick to My  Hungover In A Deer Stand Hang It Up Shop Radio Devil On My Shoulder I Never Miss There Goes That Boys Back Home You Did It Too Bat Outta Hell The Fence
-  Updated: 2026-12-17T22:41:17Z
+  Updated: 2026-12-28T19:03:20Z
   Vendor: Dylan Marlowe Store
   Product Type: CD
   Availability: Available
@@ -102,7 +102,7 @@
     Availability: Not Available
     Price: $25.00 USD
 - [Acres Quarter Zip Sweatshirt](https://dylanmarlowe.merchmadeeasy.com/products/acres-quarter-zip): Premium black quarter zip fleece sweatshirt ACRES logo patch embroidered on the front chest Dylan Marlowe logo embroidered on the back neck 80% Cotton, 20% Recycled Polyester 8.25 oz SIZE CHART Size Body Length (in) Chest Width (Laid Flat) S 27 20 M 28 22 L 29 24 XL 30 26 2XL 31 28
-  Updated: 2026-12-18T20:44:27Z
+  Updated: 2026-12-28T19:53:41Z
   Vendor: Dylan Marlowe Store
   Product Type: Outerwear
   Availability: Available
@@ -168,14 +168,14 @@
     Availability: Available
     Price: $35.00 USD
 - [Embroidered Duck Hat](https://dylanmarlowe.merchmadeeasy.com/products/embroidered-duck-hat): Specialty patch on the front Forest/Walnut hat with rope detail 100% cotton Adjustable sizing with snapback closure
-  Updated: 2026-12-19T20:36:06Z
+  Updated: 2026-12-21T21:52:16Z
   Vendor: Dylan Marlowe Store
   Product Type: Hat
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0659/1352/0286/files/Mockup_0003_DM_Duck_Snapback.png?v=1783018471
   Price: $40.00 USD
 - [Duck Hoodie](https://dylanmarlowe.merchmadeeasy.com/products/duck-hoodie): Duck Hoodie in Sand with front and back print 80% Cotton / 20% Polyester Unisex
-  Updated: 2026-12-17T22:41:22Z
+  Updated: 2026-12-23T02:02:28Z
   Vendor: Dylan Marlowe Store
   Product Type: Hoodie
   Availability: Available
@@ -196,14 +196,14 @@
     Availability: Available
     Price: $65.00 USD
 - [Dylan Marlowe Vinyl (Signed)](https://dylanmarlowe.merchmadeeasy.com/products/dylan-marlowe-vinyl-signed): Pre-order Dylan's new album, Dylan Marlowe, on Forest Green vinyl out 11.6 Signed Gatefold jacket with lyrics and a handwritten note from Dylan inside. Tracklist to be announced
-  Updated: 2026-12-18T13:58:16Z
+  Updated: 2026-12-27T02:51:55Z
   Vendor: Dylan Marlowe Store
   Product Type: Vinyl
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0659/1352/0286/files/DM_Album_SignedVinylMockup_2000x2000_848933e0-2e7a-43c3-9fc0-086505aa7d3b.png?v=1788889114
   Price: $44.98 USD
 - [Dylan Marlowe CD (Signed)](https://dylanmarlowe.merchmadeeasy.com/products/dylan-marlowe-cd-signed): Pre-order Dylan's new album, Dylan Marlowe, on CD out 11.6 Signed by Dylan Tracklist to be announced
-  Updated: 2026-12-18T20:48:21Z
+  Updated: 2026-12-28T19:03:25Z
   Vendor: Dylan Marlowe Store
   Product Type: CD
   Availability: Available
@@ -213,31 +213,31 @@
 ## Collections
 
 - [ALL](https://dylanmarlowe.merchmadeeasy.com/collections/all-1)
-  Updated: 2026-12-20T12:11:37Z
+  Updated: 2026-12-28T12:09:44Z
   Total Products: 42
 - [APPAREL](https://dylanmarlowe.merchmadeeasy.com/collections/apparel)
   Updated: 2026-12-19T12:12:35Z
   Total Products: 14
 - [ACCESSORIES](https://dylanmarlowe.merchmadeeasy.com/collections/accessories)
-  Updated: 2026-12-20T12:11:37Z
+  Updated: 2026-12-22T12:15:16Z
   Total Products: 7
 - [Music](https://dylanmarlowe.merchmadeeasy.com/collections/music)
-  Updated: 2026-12-19T12:12:35Z
+  Updated: 2026-12-28T12:09:44Z
   Total Products: 4
 - [NEW ARRIVALS](https://dylanmarlowe.merchmadeeasy.com/collections/new-arrivals)
-  Updated: 2026-12-20T12:11:37Z
+  Updated: 2026-12-22T12:15:16Z
   Total Products: 12
 - [All Merch](https://dylanmarlowe.merchmadeeasy.com/collections/all-excluding-music)
-  Updated: 2026-12-20T12:11:37Z
+  Updated: 2026-12-22T12:15:16Z
   Total Products: 9
 - [Mid-Twenties Crisis Anniversary](https://dylanmarlowe.merchmadeeasy.com/collections/mid-twenties-crisis-anniversary)
-  Updated: 2026-12-18T02:14:21Z
+  Updated: 2026-12-24T12:12:39Z
   Total Products: 5
 - [Black Friday ](https://dylanmarlowe.merchmadeeasy.com/collections/black-friday-)
-  Updated: 2026-12-20T12:11:37Z
+  Updated: 2026-12-22T12:15:16Z
   Total Products: 10
 - [Dylan Marlowe](https://dylanmarlowe.merchmadeeasy.com/collections/dylan-marlowe)
-  Updated: 2026-12-19T12:12:35Z
+  Updated: 2026-12-28T12:09:44Z
   Total Products: 2
 
 ## Store Pages
