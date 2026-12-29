@@ -83,7 +83,7 @@ your agent can transact everywhere.
 - Timezone: America/Chicago
 - Created At: 2026-09-01T15:10:34Z
 - Contact Email: support@merchmadeeasy.com
-- Updated At: 2026-12-21T01:01:47.337Z
+- Updated At: 2026-12-29T00:55:12.403Z
 
 ## Products
 
@@ -112,7 +112,7 @@ your agent can transact everywhere.
     Availability: Available
     Price: $30.00 USD
 - [Lyin' Tee](https://mojobrookzz.merchmadeeasy.com/products/lyin-tee): 100% cotton heavyweight tee in black with a photo print on the front and text design on the back
-  Updated: 2026-12-17T01:02:14Z
+  Updated: 2026-12-25T18:27:22Z
   Vendor: Mojo Brookzz
   Product Type: T-Shirt
   Availability: Available
@@ -170,10 +170,10 @@ your agent can transact everywhere.
 ## Collections
 
 - [Home page](https://mojobrookzz.merchmadeeasy.com/collections/frontpage)
-  Updated: 2026-12-18T12:32:10Z
+  Updated: 2026-12-26T12:19:15Z
   Total Products: 5
 - [Apparel](https://mojobrookzz.merchmadeeasy.com/collections/apparel)
-  Updated: 2026-12-18T12:32:10Z
+  Updated: 2026-12-26T12:19:15Z
   Total Products: 3
 - [Accessories](https://mojobrookzz.merchmadeeasy.com/collections/accessories)
   Updated: 2026-12-16T19:27:15Z
@@ -185,7 +185,7 @@ your agent can transact everywhere.
   Updated: 2026-12-16T19:27:15Z
   Total Products: 0
 - [All](https://mojobrookzz.merchmadeeasy.com/collections/all)
-  Updated: 2026-12-18T12:32:10Z
+  Updated: 2026-12-26T12:19:15Z
   Total Products: 4
 
 ## Store Pages
