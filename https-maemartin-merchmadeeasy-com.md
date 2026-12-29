@@ -83,86 +83,86 @@ your agent can transact everywhere.
 - Timezone: America/Chicago
 - Created At: 2026-02-20T20:48:59Z
 - Contact Email: support@merchmadeeasy.com
-- Updated At: 2026-12-21T01:31:58.714Z
+- Updated At: 2026-12-29T01:05:14.560Z
 
 ## Products
 
 - [Bear Portal Hoodie](https://maemartin.merchmadeeasy.com/products/bear-portal-hoodie): 80/20 cotton/recycled polyester hoodie in army green
-  Updated: 2026-12-16T17:36:52Z
+  Updated: 2026-12-21T15:00:05Z
   Vendor: Mae Martin
   Product Type: Hoodie
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0794/9081/0102/files/MAEM_0000_167058_1_307299_d-_1.png?v=1772646833
   - [S](https://maemartin.merchmadeeasy.com/products/bear-portal-hoodie?variant=50080406962422)
     Availability: Available
-    Price: $65.00 USD
+    Price: $50.00 USD
   - [M](https://maemartin.merchmadeeasy.com/products/bear-portal-hoodie?variant=50080406995190)
     Availability: Available
-    Price: $65.00 USD
+    Price: $50.00 USD
   - [L](https://maemartin.merchmadeeasy.com/products/bear-portal-hoodie?variant=50080407027958)
     Availability: Available
-    Price: $65.00 USD
+    Price: $50.00 USD
   - [XL](https://maemartin.merchmadeeasy.com/products/bear-portal-hoodie?variant=50080407060726)
     Availability: Available
-    Price: $65.00 USD
+    Price: $50.00 USD
   - [2XL](https://maemartin.merchmadeeasy.com/products/bear-portal-hoodie?variant=50080407093494)
     Availability: Available
-    Price: $65.00 USD
+    Price: $50.00 USD
   - [3XL](https://maemartin.merchmadeeasy.com/products/bear-portal-hoodie?variant=50080407126262)
     Availability: Available
-    Price: $65.00 USD
+    Price: $50.00 USD
 - [Bear Portal Tour Tee](https://maemartin.merchmadeeasy.com/products/bear-portal-tour-tee): 50% cotton / 50% polyester tee in black
-  Updated: 2026-12-16T17:36:52Z
+  Updated: 2026-12-25T03:30:43Z
   Vendor: Mae Martin
   Product Type: T-Shirt
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0794/9081/0102/files/MAEM_0002_167057_1_307298_d.png?v=1772646833
   - [S](https://maemartin.merchmadeeasy.com/products/bear-portal-tour-tee?variant=50080434127094)
     Availability: Available
-    Price: $40.00 USD
+    Price: $20.26 USD
   - [M](https://maemartin.merchmadeeasy.com/products/bear-portal-tour-tee?variant=50080434159862)
     Availability: Available
-    Price: $40.00 USD
+    Price: $20.26 USD
   - [L](https://maemartin.merchmadeeasy.com/products/bear-portal-tour-tee?variant=50080434192630)
     Availability: Available
-    Price: $40.00 USD
+    Price: $20.26 USD
   - [XL](https://maemartin.merchmadeeasy.com/products/bear-portal-tour-tee?variant=50080434225398)
     Availability: Available
-    Price: $40.00 USD
+    Price: $20.26 USD
   - [2XL](https://maemartin.merchmadeeasy.com/products/bear-portal-tour-tee?variant=50080434258166)
     Availability: Available
-    Price: $40.00 USD
+    Price: $20.26 USD
   - [3XL](https://maemartin.merchmadeeasy.com/products/bear-portal-tour-tee?variant=50080434290934)
     Availability: Available
-    Price: $40.00 USD
+    Price: $20.26 USD
 - [Bear Portal Hat](https://maemartin.merchmadeeasy.com/products/bear-portal-hat): 100% cotton twill 6-panel hat with adjustable hook-and-loop closure
-  Updated: 2026-12-16T17:36:53Z
+  Updated: 2026-12-24T02:12:14Z
   Vendor: Mae Martin
   Product Type: Hat
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0794/9081/0102/files/MAEM_0004_166965_1_307101_d-_1.png?v=1772646832
-  Price: $40.00 USD
+  Price: $30.00 USD
 - [The Possum Tour Poster](https://maemartin.merchmadeeasy.com/products/the-possum-tour-poster): 18x24" poster
-  Updated: 2026-12-16T17:36:53Z
+  Updated: 2026-12-24T02:14:16Z
   Vendor: Mae Martin
   Product Type: Poster
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0794/9081/0102/files/MAEM_Poster.png?v=1772649232
-  Price: $10.00 USD
+  Price: $7.50 USD
 
 ## Collections
 
 - [Home page](https://maemartin.merchmadeeasy.com/collections/frontpage)
-  Updated: 2026-12-18T16:16:37Z
+  Updated: 2026-12-25T12:27:23Z
   Total Products: 4
 - [Apparel](https://maemartin.merchmadeeasy.com/collections/apparel)
-  Updated: 2026-12-16T17:36:39Z
+  Updated: 2026-12-25T12:27:23Z
   Total Products: 2
 - [Accessories](https://maemartin.merchmadeeasy.com/collections/accessories)
-  Updated: 2026-12-16T17:36:39Z
+  Updated: 2026-12-21T15:00:08Z
   Total Products: 2
 - [All](https://maemartin.merchmadeeasy.com/collections/all)
-  Updated: 2026-12-16T17:36:39Z
+  Updated: 2026-12-25T12:27:23Z
   Total Products: 4
 
 ## Store Pages
