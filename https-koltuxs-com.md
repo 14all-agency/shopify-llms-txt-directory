@@ -6,7 +6,7 @@
 - Timezone: Europe/Istanbul
 - Created At: 2026-06-10T10:24:28Z
 - Contact Email: info@koltuxs.com
-- Updated At: 2026-12-22T01:11:59.213Z
+- Updated At: 2026-12-29T01:29:43.311Z
 
 ## Products
 
@@ -326,7 +326,7 @@
   Image: https://cdn.shopify.com/s/files/1/0822/0973/4884/files/mayorka1.png?v=1786690351
   Price: ₺0,00 TRY
 - [Prada Yemek Odası Takımı](https://koltuxs.com/products/prada-yemek-odasi-takimi): Ferah krem rengin zarafetini dikey kanal detaylı silindir ayaklar, panjurlu kapak tasarımları ve gizli ambiyans aydınlatmalarıyla buluşturan Prada Yemek Odası Takımı, yemek alanlarınıza modern ve şık bir atmosfer kazandırır. Tamamı %100 MDF malzemeden üretilen takım; özgün masası, şık konsolu ve aydınlatmalı aynasıyla estetik ve fonksiyonelliği kusursuz bir şekilde bir araya getirir. Ürün Açıklaması Modern tasarım çizgisini zarif detaylarla harmanlayan Prada Yemek Odası Takımı, yaşam alanınızda hem dikkat çekici bir odak noktası hem de konforlu bir kullanım alanı yaratır. Takımın merkezinde yer alan masa, dikey yivli silindir ayak tasarımı ve geniş üst yüzeyi ile hem dayanıklılık hem de estetik bir duruş sergiler. Geniş hacimli konsolu, panjurlu ve çerçeveli kapak kombinasyonu, zarif metal kulpları ve alt kısmındaki gizli ambiyans aydınlatmasıyla ortama sıcak ve modern bir ışıltı katar. Takımı tamamlayan organik formlu, arkadan aydınlatmalı özel tasarım aynası ve şık sandalyeleri ile yemek odası dekorasyonunuzu estetik bir bütünlüğe kavuşturur. Birinci sınıf %100 MDF gövde yapısı ile üretilen Prada, kalitesi ve zamansız tasarımıyla uzun yıllar boyunca keyifli sofralarınıza eşlik eder. Ürün Özellikleri %100 MDF gövde ve malzeme yapısı Dikey kanal desenli silindir ayaklı özgün yemek masası tasarımı Panjurlu ve çerçeveli kapak detaylarına sahip geniş konsol Konsol üzerinde şık ve modern metal kulplar Konsol altında sıcaklık sunan gizli ambiyans aydınlatmaları Organik formlu, arkadan aydınlatmalı dekoratif duvar aynası Ferah krem renk tonları ve zarif tasarım çizgileri Dayanıklı, kaliteli ve uzun ömürlü yapı Takım İçeriği Yemek Masası Konsol Konsol Aynası Sandalyeler
-  Updated: 2026-12-17T10:55:15Z
+  Updated: 2026-12-27T00:43:16Z
   Vendor: Koltuxs
   Product Type: 
   Availability: Available
@@ -690,7 +690,7 @@
   Image: https://cdn.shopify.com/s/files/1/0822/0973/4884/files/EkranResmi2026-08-1511.52.14.png?v=1786783970
   Price: ₺0,00 TRY
 - [New Lilyum Yemek Odası Takımı](https://koltuxs.com/products/new-lilyum-yemek-odasi-takimi): New Lilyum Yemek Odası Takımı Zamansız Tasarım, Doğal Şıklık Modern yaşam alanları için özel olarak tasarlanan New Lilyum Yemek Odası Takımı, organik formları, güçlü geometrik detayları ve sıcak ceviz tonuyla yaşam alanlarına sofistike bir karakter kazandırır. Yumuşak hatlara sahip yemek masası, heykelsi ayak tasarımı ve minimal konsol ünitesiyle estetik ve fonksiyonelliği aynı koleksiyonda buluşturur. Doğadan ilham alan tasarım dili sayesinde New Lilyum, hem modern hem de çağdaş dekorasyon stillerine kusursuz uyum sağlar. Kaliteli işçiliği ve zarif detaylarıyla yıllarca keyifle kullanabileceğiniz premium bir yemek odası deneyimi sunar. Ürün Özellikleri Modern ve organik tasarım anlayışı Özel ceviz renk ahşap görünümü Yuvarlatılmış köşelere sahip geniş yemek masası Heykelsi çift silindirik masa ayağı tasarımı Geniş depolama alanına sahip konsol LED aydınlatmalı dekoratif ayna Estetik detaylarla zenginleştirilmiş modern tasarım Dayanıklı gövde yapısı Kolay temizlenebilir yüzey Uzun ömürlü kullanım Takım İçeriği Yemek Masası Konsol LED'li Konsol Aynası Sandalyeler fiyata dahil değildir. İsteğe bağlı olarak siparişe eklenebilir. Tasarım Detayları New Lilyum'un en dikkat çekici unsuru, masa ayaklarında kullanılan heykelsi silindirik formdur. Yuvarlatılmış tabla ile birleşen bu özel tasarım, ürüne güçlü ve dengeli bir görünüm kazandırırken yaşam alanlarında dekoratif bir odak noktası oluşturur. Minimal çizgilere sahip konsol ise kulpsuz kapak yapısı ve geniş depolama alanıyla hem estetik hem de fonksiyonel kullanım sunar. LED aydınlatmalı aynası, bulunduğu ortama sıcak ve modern bir atmosfer kazandırır. Kullanım Avantajları Geniş aile yemekleri için ideal masa ölçüsü Günlük kullanıma uygun sağlam yapı Modern, İskandinav ve Japandi dekorasyon stilleriyle uyumlu Geniş depolama alanı sayesinde düzenli kullanım Premium görünüm sunan özel tasarım detayları Zamansız tasarımı sayesinde uzun yıllar modasını korur Bakım Önerileri Ürünün uzun ömürlü kullanımını korumak için yüzeyi hafif nemli ve yumuşak bir bez ile temizleyiniz. Kimyasal içerikli temizlik ürünleri ve aşındırıcı yüzey temizleyicileri kullanılması tavsiye edilmez.
-  Updated: 2026-12-17T10:55:29Z
+  Updated: 2026-12-27T00:43:17Z
   Vendor: Koltuxs
   Product Type: 
   Availability: Available
@@ -725,7 +725,7 @@
   Image: https://cdn.shopify.com/s/files/1/0822/0973/4884/files/EkranResmi2026-08-2100.22.49.png?v=1787261084
   Price: ₺0,00 TRY
 - [Begonvil Yemek Odası](https://koltuxs.com/products/begonvil-yemek-odasi): Ürün Açıklaması Begonvil Yemek Odası, modern tasarım anlayışını doğal ahşap dokular ve zarif hasır detaylarla buluşturarak yaşam alanlarınıza ferah ve sıcak bir atmosfer kazandırır. Oval yemek masası, ergonomik sandalyeleri ve estetik konsolu ile hem günlük kullanıma hem de özel davet sofralarına şıklık katar. Krem ve doğal meşe tonlarının uyumu, yumuşak hatlara sahip tasarım dili ve dekoratif aynalarıyla Begonvil Yemek Odası; Japandi, İskandinav ve modern dekorasyon tarzlarını benimseyen yaşam alanları için ideal bir seçimdir. Öne Çıkan Özellikler Modern ve doğal tasarım Oval formda geniş yemek masası Hasır detaylı şık konsol tasarımı Ergonomik ve konforlu sandalyeler Dayanıklı masif ahşap ayak yapısı Silinebilir kaliteli döşemelik kumaş Geniş depolama alanına sahip konsol Zamansız ve estetik görünüm Takım İçeriği 1 Adet Yemek Masası 6 Adet Sandalye 1 Adet Konsol 2 Adet Dekoratif Ayna Dekoratif aksesuarlar görsel amaçlıdır. Teknik Bilgiler Gövde: MDF ve doğal ahşap kaplama Ayaklar: Masif ahşap Sandalye İskeleti: Masif ahşap Kumaş: Silinebilir döşemelik kumaş Renk: Kırık beyaz, doğal meşe ve yeşil tonları Yüzey: Kolay temizlenebilir Kullanım Avantajları Geniş aile sofraları için ideal kullanım Şık konsol ile ekstra depolama alanı Yuvarlatılmış hatları sayesinde güvenli ve estetik tasarım Modern ve doğal dekorasyonlara uyum sağlar Günlük kullanıma uygun sağlam yapı Bakım Önerileri Hafif nemli mikrofiber bez ile temizleyiniz. Kimyasal temizleyici kullanmayınız. Ahşap yüzeyleri uzun süre suyla temas ettirmeyiniz. Doğrudan güneş ışığına uzun süre maruz bırakılmaması tavsiye edilir.
-  Updated: 2026-12-17T10:55:30Z
+  Updated: 2026-12-27T00:43:18Z
   Vendor: Koltuxs
   Product Type: 
   Availability: Available
@@ -767,7 +767,7 @@
   Image: https://cdn.shopify.com/s/files/1/0822/0973/4884/files/EkranResmi2026-08-2100.41.27.png?v=1787262179
   Price: ₺0,00 TRY
 - [Frezya Koltuk Takımı](https://koltuxs.com/products/frezya-koltuk-takimi)
-  Updated: 2026-12-17T10:55:32Z
+  Updated: 2026-12-23T15:54:45Z
   Vendor: Koltuxs
   Product Type: 
   Availability: Available
@@ -795,14 +795,14 @@
   Image: https://cdn.shopify.com/s/files/1/0822/0973/4884/files/EkranResmi2026-08-2101.16.17.png?v=1787264308
   Price: ₺0,00 TRY
 - [Lotus Yemek Odası Takımı](https://koltuxs.com/products/lotus-yemek-odasi-takimi)
-  Updated: 2026-12-17T10:55:33Z
+  Updated: 2026-12-27T00:43:18Z
   Vendor: Koltuxs
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0822/0973/4884/files/EkranResmi2026-08-2101.19.13.png?v=1787264419
   Price: ₺0,00 TRY
 - [Lotus Koltuk Takımı](https://koltuxs.com/products/lotus-koltuk-takimi-1)
-  Updated: 2026-12-17T10:55:33Z
+  Updated: 2026-12-23T15:54:46Z
   Vendor: Koltuxs
   Product Type: 
   Availability: Available
