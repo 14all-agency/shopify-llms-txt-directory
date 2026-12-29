@@ -6,7 +6,7 @@
 - Timezone: Europe/Amsterdam
 - Created At: 2025-12-07T00:30:26Z
 - Contact Email: info@femeniqa.com
-- Updated At: 2026-12-22T00:19:23.224Z
+- Updated At: 2026-12-29T00:20:16.939Z
 
 ## Products
 
@@ -517,7 +517,7 @@
     Image: https://cdn.shopify.com/s/files/1/0970/1995/3495/files/014b1f3e2bb3468a9ba455c7b90fb9c7.jpg?v=1775387693
     Price: $74.99 USD
 - [Plus Size Long Sleeve Pleated Midi Dress | Femeniqa](https://femeniqa.com/products/sophie-long-sleeve-pleated-dress): Shop our plus size long sleeve pleated midi dress in sizes S–3XL. Flattering fit and all-day comfort. Free US shipping & 30-day returns.
-  Updated: 2026-12-17T22:23:30Z
+  Updated: 2026-12-28T15:31:57Z
   Vendor: Femeniqa
   Product Type: Dresses
   Availability: Available
@@ -863,7 +863,7 @@
     Image: https://cdn.shopify.com/s/files/1/0970/1995/3495/files/b45a2beffe6e49c29331849eab8f5771.jpg?v=1775387693
     Price: $91.99 USD
 - [Plus Size Belted Knit Midi Sweater Dress | Femeniqa](https://femeniqa.com/products/diane-knitted-midi-dress-with-belt-and-high-neck): Shop our plus size belted knit midi sweater dress in sizes XS–3XL. Flattering fit and all-day comfort. Free US shipping & 30-day returns.
-  Updated: 2026-12-17T22:23:31Z
+  Updated: 2026-12-28T15:32:00Z
   Vendor: Femeniqa
   Product Type: Dresses
   Availability: Available
@@ -897,7 +897,7 @@
     Image: https://cdn.shopify.com/s/files/1/0970/1995/3495/files/YJ684-YS_1.jpg?v=1775387693
     Price: $80.99 USD
 - [Plus Size Mock Neck Long Sleeve Maxi Dress | Femeniqa](https://femeniqa.com/products/donna-timeless-long-dress): Shop our plus size mock neck long sleeve maxi dress in sizes S–3XL. Flattering fit and all-day comfort. Free US shipping & 30-day returns.
-  Updated: 2026-12-17T22:23:32Z
+  Updated: 2026-12-28T15:31:59Z
   Vendor: Femeniqa
   Product Type: Dresses
   Availability: Available
@@ -1257,7 +1257,7 @@
     Image: https://cdn.shopify.com/s/files/1/0970/1995/3495/files/Dark-Green_ee431850-116f-4d07-8942-6f5b71a0a518.jpg?v=1775387695
     Price: $80.99 USD
 - [Plus Size Cut-Out Shoulder Belted Jacket | Femeniqa](https://femeniqa.com/products/cut-out-shoulder-jacket-black): Shop our plus size cut-out shoulder belted jacket in sizes XS–XL. Easy layering piece for fall and winter. Free US shipping & 30-day returns.
-  Updated: 2026-12-17T22:23:34Z
+  Updated: 2026-12-28T15:32:00Z
   Vendor: Femeniqa
   Product Type: Jackets & Blazers
   Availability: Available
@@ -2039,7 +2039,7 @@
     Image: https://cdn.shopify.com/s/files/1/0970/1995/3495/files/e9d361e4a2e14fc1a0960ffbb72c6d3b.jpg?v=1775387697
     Price: $63.99 USD
 - [Plus Size Long Sleeve Romper Dress | Femeniqa](https://femeniqa.com/products/nova): Shop our plus size long sleeve romper dress in sizes S–3XL. Flattering fit and all-day comfort. Free US shipping & 30-day returns.
-  Updated: 2026-12-17T22:23:37Z
+  Updated: 2026-12-28T15:32:01Z
   Vendor: Femeniqa
   Product Type: Dresses
   Availability: Available
