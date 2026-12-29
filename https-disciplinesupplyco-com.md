@@ -6,7 +6,7 @@
 - Timezone: America/Chicago
 - Created At: 2026-08-08T21:22:58Z
 - Contact Email: antonio588samuels@gmail.com
-- Updated At: 2026-12-21T18:17:42.343Z
+- Updated At: 2026-12-29T00:19:28.137Z
 
 ## Products
 
@@ -227,7 +227,7 @@
     Image: https://cdn.shopify.com/s/files/1/0738/5618/8460/files/16473928579007357029_2048.jpg?v=1796099074
     Price: $29.98 USD
 - [iPhone Case - Black Motivational No Excuses, 15–17](https://disciplinesupplyco.com/products/iphone-17-air-17-pro-max-16-15-case-black-motivational-no-excuses): NO EXCUSES PHONE CASE No excuses. Just execution. The NO EXCUSES Phone Case is designed for people who are tired of putting things off and ready to take action. Its bold orange design turns your everyday phone into a constant reminder to stop making excuses and start getting things done. These flexible, super-slim cases provide a flawless fit and translate your ideas into high-detail designs. With their slim lines, glossy finish, and lightweight construction, they’re the perfect accessory that complements your phone’s aesthetics. Please note: Colors on the very outside edge of the print area may appear faded. .: Material: Lexan polycarbonate plastic.: Super slim design and glossy premium finish.: Durable and impact resistant material.: Supports wireless charging.: Blank product sourced from China.: iPhone 17 series models now available! 📱 COMPATIBILITY Available for select Apple iPhone models: • iPhone 15• iPhone 15 Plus• iPhone 15 Pro• iPhone 15 Pro Max• iPhone 16• iPhone 16 Plus• iPhone 16 Pro• iPhone 16 Pro Max• iPhone 17• iPhone 17 Air• iPhone 17 Pro• iPhone 17 Pro Max Please select your exact iPhone model before ordering.
-  Updated: 2026-12-19T14:51:25Z
+  Updated: 2026-12-25T18:25:45Z
   Vendor: Discipline Supply Co.
   Product Type: Phone Case
   Availability: Available
@@ -348,11 +348,11 @@
 - [Privacy Policy | Discipline Supply Co.](https://disciplinesupplyco.com/pages/privacy-policy): .dsc-policy { background-color: #0a0a0a; color: #e8e8e8; font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif; max-width: 860px; margin: 0 a...
   Updated: 2026-08-17T03:03:25Z
 - [Refund Policy | Discipline Supply Co.](https://disciplinesupplyco.com/pages/refund-policy): .dsc-policy { background-color: #0a0a0a; color: #e8e8e8; font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif; max-width: 860px; margin: 0 a...
-  Updated: 2026-08-17T02:55:55Z
+  Updated: 2026-12-22T07:35:04Z
 - [Terms of Service | Discipline Supply Co.](https://disciplinesupplyco.com/pages/terms-of-service): .dsc-policy { background-color: #0a0a0a; color: #e8e8e8; font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif; max-width: 860px; margin: 0 a...
   Updated: 2026-08-17T02:56:45Z
 - [Shipping Policy | Discipline Supply Co.](https://disciplinesupplyco.com/pages/shipping-policy): .dsc-policy { background-color: #0a0a0a; color: #e8e8e8; font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif; max-width: 860px; margin: 0 a...
-  Updated: 2026-08-17T02:58:08Z
+  Updated: 2026-12-21T18:30:01Z
 - [Legal Notice | Discipline Supply Co.](https://disciplinesupplyco.com/pages/legal-notice): .dsc-policy { background-color: #0a0a0a; color: #e8e8e8; font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif; max-width: 860px; margin: 0 a...
   Updated: 2026-08-17T02:58:45Z
 - [About Us](https://disciplinesupplyco.com/pages/about-us): Discipline Supply Co.Discipline isn't a personality trait. It's a practice.Discipline Supply Co. was built for the people who show up every day — n...
@@ -361,7 +361,7 @@
 ## Policies
 
 - [Privacy Policy](https://disciplinesupplyco.com/policies/privacy-policy)
-  Updated: 2026-12-15T12:56:57Z
+  Updated: 2026-12-22T07:28:08Z
 - [Shipping Policy](https://disciplinesupplyco.com/policies/shipping-policy)
   Updated: 2026-08-17T02:14:45Z
 - [Refund Policy](https://disciplinesupplyco.com/policies/refund-policy)
@@ -369,7 +369,7 @@
 - [Terms of Service](https://disciplinesupplyco.com/policies/terms-of-service)
   Updated: 2026-08-17T01:33:02Z
 - [Contact Information](https://disciplinesupplyco.com/policies/contact-information)
-  Updated: 2026-08-17T02:03:28Z
+  Updated: 2026-12-22T07:29:48Z
 
 ## Optional
 
