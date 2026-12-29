@@ -6,12 +6,12 @@
 - Timezone: Europe/Paris
 - Created At: 2022-04-11T17:58:45Z
 - Contact Email: contact@spiritumparis.com
-- Updated At: 2026-12-21T00:36:58.216Z
+- Updated At: 2026-12-29T00:39:44.381Z
 
 ## Products
 
 - [1 │ SOLAR SOUL 100ml: Parfum de Niche Boisé](https://www.spiritum-paris.com/products/solar-soul-100ml): Solar Soul est une fragrance boisée-ambrée aux notes de figue, rose, immortelle et oud signée Bertrand Duchaufour. Le talisman des audacieux.
-  Updated: 2026-12-19T19:20:26Z
+  Updated: 2026-12-21T17:18:15Z
   Vendor: spiritum
   Product Type: Eau de parfum
   Availability: Available
@@ -25,7 +25,7 @@
   Image: https://cdn.shopify.com/s/files/1/0640/1487/6891/files/2-astral-twin-100ml-3012832.png?v=1797778868
   Price: 195,00 € EUR
 - [3 │ WISDOM UNIVERSE 100ml: Parfum de niche](https://www.spiritum-paris.com/products/wisdom-universe-100ml): Wisdom Universe est le parfum du chiffre 3, boisé-ambré aux notes de rose, safran, jasmin et oud. Une profusion de fleurs et de baumes sacrés.
-  Updated: 2026-12-20T15:01:09Z
+  Updated: 2026-12-23T19:37:25Z
   Vendor: Spiritum Paris
   Product Type: Eau de parfum
   Availability: Available
@@ -39,14 +39,14 @@
   Image: https://cdn.shopify.com/s/files/1/0640/1487/6891/files/8-mystic-warrior-100ml-5933434.webp?v=1797778866
   Price: 195,00 € EUR
 - [9 │ FINAL SPIRIT 100ml](https://www.spiritum-paris.com/products/9-final-spirit-100ml): Découvrez Final Spirit une fragrance boisée et gourmande avec des notes de cerise, datte, tabac, vanille et oud.
-  Updated: 2026-12-20T15:01:07Z
+  Updated: 2026-12-26T14:19:16Z
   Vendor: spiritum
   Product Type: Eau de parfum
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0640/1487/6891/files/9-final-spirit-100ml-9534769.webp?v=1797778866
   Price: 195,00 € EUR
 - [5 │ THE GUARDIAN MASTER 100ml](https://www.spiritum-paris.com/products/the-guardian-master-100ml): Le parfum du chiffre 5 ; libre, aventurier et protecteur. Un accord épicé boisé aux notes de cardamome, poivre, muscade et oliban : L'énergie du voyageur.
-  Updated: 2026-12-20T15:01:08Z
+  Updated: 2026-12-24T10:15:01Z
   Vendor: spiritum
   Product Type: Eau de parfum
   Availability: Available
@@ -109,7 +109,7 @@
   Image: https://cdn.shopify.com/s/files/1/0640/1487/6891/products/echantillon-1-solar-soul-8319841.jpg?v=1779106523
   Price: 8,00 € EUR
 - [Echantillon - 2 │ ASTRAL TWIN 2.5ml](https://www.spiritum-paris.com/products/echantillon-astral-twin-100ml): Echantillon - 2,5ml Pour découvrir notre parfum Astral Twin Aromatique aux notes de bergamote, lavande et cyprès par Philippe Paparella-Paris.
-  Updated: 2026-12-16T17:03:24Z
+  Updated: 2026-12-26T10:44:06Z
   Vendor: spiritum
   Product Type: 
   Availability: Available
@@ -172,7 +172,7 @@
   Image: https://cdn.shopify.com/s/files/1/0640/1487/6891/files/shamanism-100ml-3656006.jpg?v=1788001454
   Price: 205,00 € EUR
 - [CARTE CADEAU -- SPIRITUM  PARIS](https://www.spiritum-paris.com/products/carte-cadeau-spiritum-paris): La carte cadeau Spiritum Paris offre une expérience olfactive unique, permettant à vos proches de choisir parmi notre collection exclusive de fragrances.
-  Updated: 2026-12-16T17:03:28Z
+  Updated: 2026-12-23T05:16:40Z
   Vendor: Spiritum Paris
   Product Type: 
   Availability: Available
@@ -229,7 +229,7 @@
   Image: https://cdn.shopify.com/s/files/1/0640/1487/6891/files/33-cosmos-guide-100ml-5514556.jpg?v=1788001458
   Price: 225,00 € EUR
 - [Eau de parfum haut de gamme - Parfum de niche exploratoire](https://www.spiritum-paris.com/products/discovery-set-x-4-master-numbers): Découvrez le coffret eau de parfum MASTER NUMBERS de Spiritum Paris, alliant les essences vibratoires des Nombres Maîtres et Shamanism.
-  Updated: 2026-12-16T17:03:30Z
+  Updated: 2026-12-28T13:48:05Z
   Vendor: spiritumm
   Product Type: Eau de parfum
   Availability: Available
@@ -257,7 +257,7 @@
   Image: https://cdn.shopify.com/s/files/1/0640/1487/6891/files/tantrism-100ml-3158838.jpg?v=1779106520
   Price: 205,00 € EUR
 - [Eau de parfum haut de gamme - Parfum de niche inspirant](https://www.spiritum-paris.com/products/discovery-set-x-16-numerus-x-master-numbers-x-prism-collections): Découvrez la collection d'eau de parfum Numerus, une symphonie olfactive inspirée par des forces cosmiques et spirituelles. Chaque fragrance éveille vos sens.
-  Updated: 2026-12-16T17:03:31Z
+  Updated: 2026-12-22T15:02:15Z
   Vendor: spiritumm
   Product Type: Eau de parfum
   Availability: Available
@@ -324,21 +324,21 @@
 
 - [PARFUMS DE NICHE](https://www.spiritum-paris.com/collections/parfums-de-niche): 20 parfums de niche Spiritum Paris : numérologie, sacré, initiatique. Trouvez votre fragrance
 signature.
-  Updated: 2026-12-20T12:07:34Z
+  Updated: 2026-12-27T12:05:25Z
   Total Products: 21
 - [NOS COFFRETS DÉCOUVERTE](https://www.spiritum-paris.com/collections/discovery-set): Explorez Spiritum Paris avec nos coffrets découverte de 4, 9 ou 16 échantillons de parfum de niche. Collections NUMERUS, Master Numbers, Sacred et PRISM. Bon d'achat 20€ inclus.
-  Updated: 2026-12-16T17:00:38Z
+  Updated: 2026-12-26T12:04:48Z
   Total Products: 24
 - [COLLECTION BOUGIES](https://www.spiritum-paris.com/collections/bougies): Découvrez les bougies de niche Spiritum Paris. Des créations olfactives pour transformer votre espace en sanctuaire et accompagner vos rituels.
   Updated: 2026-12-16T17:00:38Z
   Total Products: 3
 - [ECHANTILLONS UNIT 2,5ml](https://www.spiritum-paris.com/collections/echantillons-parfum-niche): Testez Spiritum Paris en 2,5ml : 19 échantillons de parfum de niche à l'unité. Choisissez votre fragrance signature avant d'investir dans votre flacon.
-  Updated: 2026-12-16T17:00:38Z
+  Updated: 2026-12-26T12:04:48Z
   Total Products: 19
 - [COLLECTION NUMERUS](https://www.spiritum-paris.com/collections/parfums-collection-numerus): 9 parfums de niche, 9 archétypes numérologiques. La Collection
 NUMERUS de Spiritum Paris : trouvez la fragrance qui résonne avec votre
 chemin de vie.
-  Updated: 2026-12-20T12:07:34Z
+  Updated: 2026-12-27T12:05:25Z
   Total Products: 9
 - [COLLECTION SACRED](https://www.spiritum-paris.com/collections/collection-sacred): Sacred F et Sacred M : la Collection Sacred de Spiritum Paris. Énergie sacrée, signature olfactive & extrait de parfum oud de niche.
   Updated: 2026-12-16T17:00:38Z
@@ -350,16 +350,16 @@ chemin de vie.
   Updated: 2026-12-16T17:00:39Z
   Total Products: 3
 - [Bestsellers](https://www.spiritum-paris.com/collections/bestsellers): Découvrez nos bestsellers : Shamanism, Oud Extrait, L'Eau Spiritum et bougies parfumées. Les créations iconiques de notre maison de parfumerie de niche.
-  Updated: 2026-12-18T12:13:17Z
+  Updated: 2026-12-23T12:08:42Z
   Total Products: 8
 - [FLORAL](https://www.spiritum-paris.com/collections/floral): Découvrez la Collection Floral Spiritum Paris : rose, jasmin, iris et fleur d'oranger sublimés en fragrances de niche spirituelles, entre élégance et intuition.
-  Updated: 2026-12-16T17:00:39Z
+  Updated: 2026-12-24T12:09:00Z
   Total Products: 5
 - [OUD](https://www.spiritum-paris.com/collections/oud): Parfums oud de niche Spiritum Paris : bois précieux, encens et résines sacrées. Une collection spirituelle au sillage profond, dont notre Shamanism Oud Extrait.
-  Updated: 2026-12-20T12:07:34Z
+  Updated: 2026-12-27T12:05:25Z
   Total Products: 8
 - [GOURMAND](https://www.spiritum-paris.com/collections/gourmand): Parfums gourmands de niche Spiritum Paris : caramel, chocolat, vanille et miel sublimés en fragrances spirituelles. Le plaisir sensoriel comme rituel intérieur.
-  Updated: 2026-12-20T12:07:34Z
+  Updated: 2026-12-27T12:05:25Z
   Total Products: 7
 - [EXTRAITS](https://www.spiritum-paris.com/collections/extraits): Les Extraits de Parfum Spiritum : concentration supérieure, intensité rare et tenue exceptionnelle. La haute parfumerie de niche dans sa forme la plus pure.
   Updated: 2026-12-16T17:00:40Z
