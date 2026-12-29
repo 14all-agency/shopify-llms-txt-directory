@@ -6,19 +6,19 @@
 - Timezone: Australia/Brisbane
 - Created At: 2025-08-12T02:25:30Z
 - Contact Email: info@dolciecare.com
-- Updated At: 2026-12-21T00:43:05.650Z
+- Updated At: 2026-12-29T00:41:43.165Z
 
 ## Products
 
 - [Rosehip Seed Oil Serum — Hydrating, Brightening & Smoothing](https://dolciecare.com/products/rosehip-oil-30ml-natural-ordinary-rosehip-oil-for-face-firming-facial-skin-care-serums-moisturizer-face-oil-beauty-and-health): Rosehip Seed Oil Serum 30ml — a lightweight, fast-absorbing facial oil for hydration and a smooth, radiant-looking finish. Free shipping Australia-wide.
-  Updated: 2026-12-16T20:49:55Z
+  Updated: 2026-12-26T04:40:36Z
   Vendor: Dolcie Care
   Product Type: Face Serums
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0774/3841/9165/files/2c24c42bd3c9567a15c04169b20fe279.jpg?v=1756791913
   Price: $30.99 AUD
 - [Vitamin C & Hyaluronic Acid Face Serum — 30/50 ml](https://dolciecare.com/products/vitaminc-face-whitening-serum-spot-serum-anti-aging-whitening-brightening-dark-spots-freckle-remove-healsdryskin-hyaluronic-acid): Refresh dull skin with vitamin c & hyaluronic acid face serum. Brightens tone, deeply hydrates for plumper feel, and softens fine lines.
-  Updated: 2026-12-16T20:49:56Z
+  Updated: 2026-12-26T04:36:03Z
   Vendor: Dolcie Care
   Product Type: Face Serums
   Availability: Available
@@ -32,14 +32,14 @@
     Image: https://cdn.shopify.com/s/files/1/0774/3841/9165/files/ca9cd513adcc746cd9f98049d6a707a6.jpg?v=1756960100
     Price: $55.99 AUD
 - [Retinol Serum Firming Essence — Lifting Hydrating & Soothing](https://dolciecare.com/products/retinol-face-serum-deep-moisturizing-younger-fade-fine-line-lifting-firming-repair-smooth-tighten-serum-hyaluronic-acid-serum): Lift, hydrate and soothe with retinol serum firming essence. Fast-absorbing formula boosts elasticity, softens fine lines, and calms stressed skin.
-  Updated: 2026-12-16T20:49:56Z
+  Updated: 2026-12-26T04:40:36Z
   Vendor: Dolcie Care
   Product Type: Face Serums
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0774/3841/9165/files/cba0fcc3250d20e6cd05ebf4714e0683.jpg?v=1756960060
   Price: $28.99 AUD
 - [Reusable Ice Face Roller — De-Puffing, Soothing & Glow](https://dolciecare.com/products/silicone-ice-mold-for-face-beauty-facial-ice-cube-mold-ice-roller-for-face-and-eye-icing-gua-sha-face-massage-skin-care-tool): De-puff and soothe with a reusable ice face roller. Instant cooling refresh; reduces morning puffiness and preps skin for makeup—mess-free and refillable.
-  Updated: 2026-12-16T20:49:56Z
+  Updated: 2026-12-26T04:40:44Z
   Vendor: Dolcie Care
   Product Type: Skin Care Rollers
   Availability: Available
@@ -65,7 +65,7 @@
     Image: https://cdn.shopify.com/s/files/1/0774/3841/9165/files/72fe788541f35b7d414361685b3a147b.jpg?v=1756791914
     Price: $27.99 AUD
 - [Gold Peel-Off Face Mask — Purify Pores & Hydrate 80g](https://dolciecare.com/products/gold-peel-off-face-mask-gentle-oil-control-face-mask-moisturizing-purify-pores-facial-mask-removes-dirt-tearing-mask-skin-care): Reset skin with a gold peel-off face mask that purifies pores, lifts impurities, and hydrates for a fresh glow—leaving skin soft, smooth, radiant.
-  Updated: 2026-12-20T03:37:45Z
+  Updated: 2026-12-28T04:26:17Z
   Vendor: Dolcie Care
   Product Type: Skin Care Masks & Peels
   Availability: Available
@@ -83,7 +83,7 @@
     Image: https://cdn.shopify.com/s/files/1/0774/3841/9165/files/0572cbf301e6c26eec6cbfe7ee51d3db.jpg?v=1756960189
     Price: $47.99 AUD
 - [Biotin Hair Mask — With Collagen & Keratin 30g](https://dolciecare.com/products/biotin-moisturizing-hair-mask-containing-collagen-and-natural-keratin-strongly-restores-frizzy-hair-and-deeply-nourishes-hair): Biotin hair mask with collagen and keratin to deeply condition, reduce frizz and boost softness and shine. Free tracked shipping Australia-wide.
-  Updated: 2026-12-16T20:49:57Z
+  Updated: 2026-12-26T04:40:38Z
   Vendor: YOUNGCOME
   Product Type: Hair Masks
   Availability: Available
@@ -97,7 +97,7 @@
     Image: https://cdn.shopify.com/s/files/1/0774/3841/9165/files/5aa9ee045187868c9bdacacce12ac3a3.jpg?v=1756960155
     Price: $42.99 AUD
 - [Collagen & Hyaluronic Acid Night  — 30/60/100g](https://dolciecare.com/products/collagen-hyaluronic-acid-skin-care-anti-wrinkle-moisturizing-anti-aging-night-shrink-pores-whitening-smooth-anti-aging): Wake to bouncier, smoother skin with collagen & hyaluronic acid night . Deeply hydrates, softens fine lines and brightens—no heavy feel.
-  Updated: 2026-12-16T20:49:57Z
+  Updated: 2026-12-26T23:59:06Z
   Vendor: YOUNGCOME
   Product Type: Anti-Aging Skin Care
   Availability: Available
@@ -115,7 +115,7 @@
     Image: https://cdn.shopify.com/s/files/1/0774/3841/9165/files/1ceee09f1d70bc39426d5107065940ed.jpg?v=1756791915
     Price: $44.99 AUD
 - [LAIKOU Sakura Skincare Set — Brightening 6-Piece](https://dolciecare.com/products/sakura-cleanser-rich-foam-deep-clean-remove-grease-improve-oily-face-wash-cream-gentle-moisturizing-remove-blackhead-cleanser): LAIKOU Sakura facial cleanser for a fresh, comfortable cleanse that helps balance oil and moisture. Lightweight for morning and evening use.
-  Updated: 2026-12-18T04:34:05Z
+  Updated: 2026-12-26T04:40:46Z
   Vendor: LAIKOU
   Product Type: Facial Cleansers
   Availability: Available
@@ -129,7 +129,7 @@
     Image: https://cdn.shopify.com/s/files/1/0774/3841/9165/files/c44a2f3d4fcf5158cb7ca40f244daaee.jpg?v=1756799805
     Price: $55.99 AUD
 - [Long-Wear Concealer — Lightweight, Oil-Control, Brightening](https://dolciecare.com/products/liquid-concealer-matte-high-coverage-waterproof-oil-control-moisturizing-long-lasting-concealer-professional-face-makeup): long-wear concealer that brightens, conceals & controls shine. Lightweight, buildable, water- and sweat-resistant with a soft, natural finish in 6 shades.
-  Updated: 2026-12-20T04:27:08Z
+  Updated: 2026-12-28T04:29:20Z
   Vendor: MAXFINE
   Product Type: Foundations & Concealers
   Availability: Available
@@ -159,7 +159,7 @@
     Image: https://cdn.shopify.com/s/files/1/0774/3841/9165/files/316b28b59f7bfc90dd267f96ac8e03a3.jpg?v=1757053788
     Price: $23.99 AUD
 - [Ginger Hair Serum Oil — Nourishing Scalp & Hair Care](https://dolciecare.com/products/hair-growth-serum-fast-growing-hair-essential-oil-beauty-hair-care-10-20-40ml-dense-regrowth-ginger-hair-promoting-regeneration): Ginger hair serum oil to nourish scalp and strands, reduce dryness and support softer, glossier-looking hair. Lightweight for daily use.
-  Updated: 2026-12-16T20:49:58Z
+  Updated: 2026-12-26T04:40:59Z
   Vendor: Dolcie Care
   Product Type: Hair Loss Treatments
   Availability: Available
@@ -177,14 +177,14 @@
     Image: https://cdn.shopify.com/s/files/1/0774/3841/9165/files/4cc582f78a4424e2df5f4a0cd319c990.jpg?v=1757050991
     Price: $36.99 AUD
 - [LAIKOU Sakura Eye Serum Roller — Hydrating & Brightening](https://dolciecare.com/products/sakura-eye-serum-eye-roller-massage-hyaluronic-acid-skin-care-eye-bags-cream-moisturizing-dark-circles-15ml): LAIKOU Sakura Eye Serum Roller 15ml with hyaluronic acid and niacinamide. Cooling roller helps de-puff and soften the look of fine lines.
-  Updated: 2026-12-16T20:49:58Z
+  Updated: 2026-12-26T04:40:55Z
   Vendor: LAIKOU
   Product Type: Eye Creams
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0774/3841/9165/files/a421d436d230d36f2154ce94f3ac3259.jpg?v=1756800806
   Price: $31.99 AUD
 - [Laikou Hydrogel Eye Patches — Sakura or Gold Snail 50pcs](https://dolciecare.com/products/japan-sakura-or-snail-eye-mask-fade-dark-circles-hydrating-moisturizing-care-eyes-mask-face-care-product-1): LAIKOU hydrogel eye patches in Sakura or Gold Snail to hydrate and refresh the under-eye area. Gentle for daily use, free shipping Australia-wide.
-  Updated: 2026-12-16T20:49:58Z
+  Updated: 2026-12-26T04:40:59Z
   Vendor: LAIKOU
   Product Type: Skin Care Masks & Peels
   Availability: Available
@@ -198,7 +198,7 @@
     Image: https://cdn.shopify.com/s/files/1/0774/3841/9165/files/36e8805e35f9ca88a689e426bf774484_528b00d8-457a-4b59-a12b-fdf5fe8b7e66.jpg?v=1756800807
     Price: $40.99 AUD
 - [Laikou Hydrating Facial Serum — Sakura or Rose 100ml](https://dolciecare.com/products/cherry-blossom-or-rose-essence-solution-moisturizing-facial-care-brighten-tighten-hydrating-repair-soothe-soften-100ml): laikou hydrating facial serum in Sakura or Rose delivers deep hydration, balances and nourishes for soft, glowing skin—lightweight 100ml value size.
-  Updated: 2026-12-19T04:32:36Z
+  Updated: 2026-12-26T04:41:02Z
   Vendor: LAIKOU
   Product Type: Face Serums
   Availability: Available
@@ -212,7 +212,7 @@
     Image: https://cdn.shopify.com/s/files/1/0774/3841/9165/files/4ba6064f2b9d43388d9603cc4fcf0574.jpg?v=1757051729
     Price: $47.99 AUD
 - [jaysuing summer tanning cream — long-lasting bronzer 100g](https://dolciecare.com/products/jaysuing-summer-tanning-cream-long-lasting-bronzer-100g): jaysuing summer tanning cream delivers a natural, streak-free glow. Buildable color, fast-drying and hydrating; use as sunless tan or booster. 100g.
-  Updated: 2026-12-16T20:49:59Z
+  Updated: 2026-12-27T04:30:52Z
   Vendor: Jaysuing
   Product Type: Self Tanner
   Availability: Available
@@ -226,7 +226,7 @@
     Image: https://cdn.shopify.com/s/files/1/0774/3841/9165/files/4ab026be4d1450a4d89e6ad446ef263f.jpg?v=1757316884
     Price: $34.99 AUD
 - [PURC Keratin  1000ml | Dolcie Care](https://dolciecare.com/products/purc-keratin--brazilian-straightening-1000ml): purc keratin  smooths frizz, reduces volume & boosts shine. Salon-grade results in ~30 minutes; lasts up to 3 months with sulfate-free care.
-  Updated: 2026-12-18T09:06:36Z
+  Updated: 2026-12-27T04:30:56Z
   Vendor: PURC
   Product Type: Hair Permanents & Straighteners
   Availability: Available
@@ -252,14 +252,14 @@
     Image: https://cdn.shopify.com/s/files/1/0774/3841/9165/files/3f30e701099adc46581cd7d06bc676ca.jpg?v=1757316075
     Price: $203.99 AUD
 - [OCEAURA Collagen Lifting Body Oil — Firming Feel, Silky Glow](https://dolciecare.com/products/collagen-lifting-body-oil-firming-body-oil-compact-body-oil-massage-oil-body-oil-women-collagen-skin-tightening-100ml): Nourish, smooth, and boost a healthy-looking glow with a lightweight body oil infused with collagen, vitamin C (ascorbic acid), and botanical extracts.
-  Updated: 2026-12-16T20:50:00Z
+  Updated: 2026-12-26T04:12:18Z
   Vendor: OCEAURA
   Product Type: Body Oil
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0774/3841/9165/files/aad511d96b4837e47b91e3842cd5c2e8.jpg?v=1758002514
   Price: $40.99 AUD
 - [Rice Water Shampoo Bar | Dolcie Care](https://dolciecare.com/products/rice-shampoo-bar-natural-organic-rice-soap-for-hair-growth-deep-cleansing-solid-shampoo-and-conditioner-bar-oil-control): Upgrade wash day with a compact, travel-friendly shampoo bar infused with rice extract (rice water).
-  Updated: 2026-12-16T20:50:00Z
+  Updated: 2026-12-26T04:41:15Z
   Vendor: Dolcie Care
   Product Type: Shampoo
   Availability: Available
@@ -277,7 +277,7 @@
     Image: https://cdn.shopify.com/s/files/1/0774/3841/9165/files/b3ebac2c4306ce5ae58f8efdf3e29672.jpg?v=1758004267
     Price: $29.99 AUD
 - [PURC Hair Growth Spray 30ml | Dolcie Care](https://dolciecare.com/products/hair-growth-spray-hair-loss--oil-for-men-women-ginger-fast-hair-regrowth-thinning-hair-care-products): A lightweight daily scalp mist designed to refresh the scalp and support the look of thicker, fuller hair over time.
-  Updated: 2026-12-16T20:50:01Z
+  Updated: 2026-12-26T04:41:32Z
   Vendor: PURC
   Product Type: Hair Loss Treatments
   Availability: Available
@@ -307,7 +307,7 @@
     Image: https://cdn.shopify.com/s/files/1/0774/3841/9165/files/ca48cd0b6bde85774a9c1b6a8be3fba3.jpg?v=1758193262
     Price: $245.99 AUD
 - [PURC Morocco Argan Oil Set | Dolcie Care](https://dolciecare.com/products/morocco-argan-oil-shampoo-conditioner-set-amino-acid-keratin-smoothing-repair-damaged-hair--sulfate-free-hair-care): A gentle, sulfate-free duo that deeply cleanses and nourishes for silky, satin-smooth hair.
-  Updated: 2026-12-16T20:50:01Z
+  Updated: 2026-12-26T04:41:20Z
   Vendor: PURC
   Product Type: Shampoo & Conditioner Sets
   Availability: Available
@@ -325,7 +325,7 @@
     Image: https://cdn.shopify.com/s/files/1/0774/3841/9165/files/0218f59ef5db5004be6d75e35edc4329.jpg?v=1758190443
     Price: $75.99 AUD
 - [PURC Brazilian Keratin  100ml | Dolcie Care](https://dolciecare.com/products/brazilian-keratin-hair--keratin-straightening-curly-hair-smoothing-repair-permed-damaged-hair-care-products): Salon-grade smoothing for frizz control, easier blowouts, and mirror-like shine.
-  Updated: 2026-12-16T20:50:01Z
+  Updated: 2026-12-28T22:48:18Z
   Vendor: PURC
   Product Type: Keratin & Smoothing Treatments
   Availability: Available
@@ -347,7 +347,7 @@
     Image: https://cdn.shopify.com/s/files/1/0774/3841/9165/files/S6a69dc01b5874dae89db17f8bb6cec292.webp?v=1758174427
     Price: $53.99 AUD
 - [EELHOE Hair Repair Spray - Anti-Frizz Smoothing Serum](https://dolciecare.com/products/hair-repair-spray-essential-anti-frizz-spray-smoothing-hair-straighten-serum-scalp--nourishing-hair-spray-150ml): Nourishes for enhanced luster and noticeably softer feel. Strengthens to correct and help prevent split ends; deeply conditions damaged, fragile hair.
-  Updated: 2026-12-16T20:50:02Z
+  Updated: 2026-12-26T04:41:36Z
   Vendor: EELHOE
   Product Type: Hair Styling Products
   Availability: Available
@@ -361,7 +361,7 @@
     Image: https://cdn.shopify.com/s/files/1/0774/3841/9165/files/0f8a842709c7edf68a1501786366f1a6.jpg?v=1758613120
     Price: $60.99 AUD
 - [YESNOW Bubble Body Wash 500ml | Dolcie Care](https://dolciecare.com/products/fruit-fresh-moisturizing-bubble-body-wash-500ml-milk-citrus-peach-avocado-shower-gel-gentle-cleansing-skin-whitening-bath-lotion): Moisturizing Body Wash – Milk, Citrus, Peach & Avocado Fragrances Transform your daily shower into a refreshing skincare ritual with this Moisturizing
-  Updated: 2026-12-16T20:50:02Z
+  Updated: 2026-12-26T04:41:29Z
   Vendor: YESNOW
   Product Type: Body Wash
   Availability: Available
@@ -375,7 +375,7 @@
     Image: https://cdn.shopify.com/s/files/1/0774/3841/9165/files/0493223983c0c5ff0a4ff7c4a4d45d7b.jpg?v=1758612296
     Price: $52.99 AUD
 - [JOMTAM Amino Acid Cleanser 100g | Dolcie Care](https://dolciecare.com/products/amino-acid-facial-cleanser-niacinamide-deep-cleaning-oil-control-moisturizing-shrink-pore-remove-acne-whitening-facial-skin-care): Dispense an appropriate amount into your palm and lather with water. Massage gently in circular motions, then rinse thoroughly with clean, warm water.
-  Updated: 2026-12-16T20:50:03Z
+  Updated: 2026-12-26T04:41:37Z
   Vendor: JOMTAM
   Product Type: Facial Cleansers
   Availability: Available
@@ -389,7 +389,7 @@
     Image: https://cdn.shopify.com/s/files/1/0774/3841/9165/files/677c080bb5a3e75efa4468b0268fd117.jpg?v=1758592401
     Price: $79.99 AUD
 - [Niacinamide Perfume Shower Gel 500ml | Dolcie Care](https://dolciecare.com/products/niacinamide-perfume-shower-gel-body-wash-brightening-exfoliating-smoothing-gentle-cleansing-moisturizing-bath-lotion-women-men): Brightening • Exfoliating • Smoothing • Gentle Cleansing • Moisturizing • For Women & Men Effects Fresh, rich foam that gently cleanses without stripping.
-  Updated: 2026-12-16T20:50:03Z
+  Updated: 2026-12-26T04:41:36Z
   Vendor: Dolcie Care
   Product Type: Body Wash
   Availability: Available
@@ -407,7 +407,7 @@
     Image: https://cdn.shopify.com/s/files/1/0774/3841/9165/files/b11ff8a73d53788bbb4ba0117c1fc4c8.jpg?v=1758610123
     Price: $49.99 AUD
 - [Natural Jade Cooling Eye Mask | Dolcie Care](https://dolciecare.com/products/natural-jade-eye-face-mask-massager-cooling-sleep-eye-facial-mask-relax-sleep-massager-cold-therapy-mask-spa-beauty-tool): Eye & Face Mask – Reusable Cooling Stone Mask for Relaxation & Sleep Comfort Relax and refresh with the Natural Jade Eye & Face Mask.
-  Updated: 2026-12-16T20:50:03Z
+  Updated: 2026-12-26T04:41:41Z
   Vendor: Dolcie Care
   Product Type: Massage Rollers
   Availability: Available
@@ -429,7 +429,7 @@
     Image: https://cdn.shopify.com/s/files/1/0774/3841/9165/files/284e1e977b1b9574b852aab64e2bbf3f.jpg?v=1765525827
     Price: $59.99 AUD
 - [FENYI Sakura Peeling Gel 60g | Dolcie Care](https://dolciecare.com/products/sakura-face-deep-cleaning-exfoliating-gel-skin-care-whitening-moisturizer-repair-facial-scrub-skin-care-60g): Supports deep cleansing of pores and removal of excess surface buildup. Helps improve skin texture and refresh dull-looking skin.
-  Updated: 2026-12-16T20:50:04Z
+  Updated: 2026-12-27T04:30:40Z
   Vendor: FENYI
   Product Type: Facial Cleansers
   Availability: Available
@@ -447,7 +447,7 @@
     Image: https://cdn.shopify.com/s/files/1/0774/3841/9165/files/3b37877f50ccc24c0a4f6ccd2120c0d2.jpg?v=1765525830
     Price: $86.99 AUD
 - [EUQEE Essential Oil 10ml | Dolcie Care](https://dolciecare.com/products/10ml-natural-plant-essential-oil-with-dropper-for-diffuser-humidifier-lavender-jasmine-eucalyptus-vanilla-essential-oils): Pure Essential Oil – Aromatherapy Oil for Diffusers, Humidifiers & DIY Projects Create a relaxing atmosphere with EUQEE Pure Essential Oil, a versatile
-  Updated: 2026-12-20T07:45:13Z
+  Updated: 2026-12-27T23:11:51Z
   Vendor: EUQEE
   Product Type: Essential Oil Singles
   Availability: Available
@@ -577,7 +577,7 @@
     Image: https://cdn.shopify.com/s/files/1/0774/3841/9165/files/021781f2618b25b06ed5aaa2f763385e.jpg?v=1765525845
     Price: $22.99 AUD
 - [Natural Jade Cooling Eye Mask – Reusable Stone Eye Mask](https://dolciecare.com/products/cooling-jade-eye-mask-massager-natural-jade-eye-mask-eye-eye-for-eye-relax-sleep-massager-mask-tools-mask-care-stone-face-sleep): Natural Jade Sleep Eye Mask – Cooling Eye Massage Mask for Relaxation & Sleep Comfort Relax tired eyes and unwind naturally with the Natural Jade Sleep
-  Updated: 2026-12-16T20:50:04Z
+  Updated: 2026-12-26T04:42:06Z
   Vendor: Dolcie Care
   Product Type: Acupressure Mats & Cushions
   Availability: Available
@@ -591,49 +591,49 @@
     Image: https://cdn.shopify.com/s/files/1/0774/3841/9165/files/2935e42854d58acc8f91ecbcd3a9126a.jpg?v=1765553225
     Price: $49.99 AUD
 - [Rose Quartz Jade Eye Mask | Dolcie Care](https://dolciecare.com/products/rose-quartz-jade-eye-mask-facial-cooling-mask-massage-relaxation-beauty-spa-sleep-care-tool-jade-sleep-eye-mask-blindfold): Natural Jade Sleep Eye Mask – Cooling Stone Eye Mask for Relaxation & Facial Massage Relax and unwind with the Natural Jade Sleep Eye Mask, crafted
-  Updated: 2026-12-16T20:50:05Z
+  Updated: 2026-12-26T04:41:45Z
   Vendor: Dolcie Care
   Product Type: Eye Pillows
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0774/3841/9165/files/7f680087bf5cbe9d076683aade58b742.jpg?v=1765539699
   Price: $80.99 AUD
 - [EELHOE Collagen Neck Cream 31g | Dolcie Care](https://dolciecare.com/products/collagen-neck-cream-lightens-neck-fine-lines-wrinkles-anti-aging-lifts-tightens-skin-moisturizing-neck-whitening-cream): Collagen Neck Firming Cream – Hydrating Anti-Wrinkle Neck & Décolletage Moisturizer Give your neck and décolletage the care they deserve with this
-  Updated: 2026-12-16T20:50:05Z
+  Updated: 2026-12-26T11:50:59Z
   Vendor: EELHOE
   Product Type: Body Balms
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0774/3841/9165/files/c0b4adc5a332efbd49101ee47b53994d.jpg?v=1765534152
   Price: $35.99 AUD
 - [West & Month Rosehip Oil – Natural Facial Oil for Firming](https://dolciecare.com/products/rosehip-oil-30ml-natural-ordinary-rosehip-oil-for-face-firming-facial-skin-care-serums-moisturizer-face-oil-beauty-and-health-1): Rosehip Facial Oil This natural rosehip oil is formulated to deeply hydrate, nourish, and improve overall skin texture.
-  Updated: 2026-12-16T20:50:05Z
+  Updated: 2026-12-26T04:42:25Z
   Vendor: WESTMONTH
   Product Type: Face Serums
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0774/3841/9165/files/2c24c42bd3c9567a15c04169b20fe279_053a9200-b4dc-40c6-9582-1b4a4d79effb.jpg?v=1765790369
   Price: $34.99 AUD
 - [BIOAQUA Hydrolyzed Pearl Facial Essence Emulsion Hydrating](https://dolciecare.com/products/bioaqua-hydrolyzed-pearl-essence-emulsion-face-serum-skin-care-freshing-moisturizing-hydrating-face-care-serum): Lightweight Hydrating Moisturizing Emulsion Refresh your daily skincare routine with BIOAQUA Hydrolyzed Pearl Facial Essence, a lightweight
-  Updated: 2026-12-16T20:50:06Z
+  Updated: 2026-12-26T04:42:26Z
   Vendor: BIOAQUA
   Product Type: Face Serums
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0774/3841/9165/files/d7520314b8796e70b22ddd5455e766bb.jpg?v=1765790372
   Price: $39.99 AUD
 - [LEASPRETTY HIFU RF EMS Lifting Gel Ultrasonic Firming](https://dolciecare.com/products/new-1-pcs-hifu-gel-rf-ems-lifting-massager-gel-ultrasonic-body-lifting-facial-skin-care-firming-tighten-anti-wrinkles-gel-100ml): HIFU RF EMS Conductive Lifting Massage Gel for Face & Body (100ml) Enhance your beauty device treatments with this Conductive Lifting Massage Gel
-  Updated: 2026-12-16T20:50:06Z
+  Updated: 2026-12-26T04:42:27Z
   Vendor: LEASPRETTY
   Product Type: Skin Cleansing Brushes & Systems
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0774/3841/9165/files/a7c0ab55e30b82dfd19edc8361b5cbe4.jpg?v=1765795903
   Price: $48.99 AUD
 - [Organic Magnesium Oil Spray 60ml | Dolcie Care](https://dolciecare.com/products/organic-magnesium-oil-spray-100-natural-relaxing-body-oil-deep-relaxation-moisturizing-muscle-relax-body-health-care-spray): Magnesium Oil Spray for Daily Body Care (60ml) Refresh your daily wellness routine with this Magnesium Oil Spray, a lightweight topical body spray
-  Updated: 2026-12-16T20:50:08Z
+  Updated: 2026-12-26T04:42:31Z
   Vendor: Dolcie Care
   Product Type: Massage Oil
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0774/3841/9165/files/56b11c38a8e55ec3698fe4ac273a2dd3.jpg?v=1765791652
   Price: $34.99 AUD
 - [MAXFINE Waterproof Liquid Foundation & Concealer](https://dolciecare.com/products/liquid-foundation-effective-concealer-waterproof-sweat-resistant-makeup-professional-cosmetics): Liquid Foundation & Concealer Achieve a smooth, even-looking complexion with MAXFINE Liquid Foundation & Concealer.
-  Updated: 2026-12-20T04:26:36Z
+  Updated: 2026-12-28T04:28:51Z
   Vendor: MAXFINE
   Product Type: Foundations
   Availability: Available
@@ -687,7 +687,7 @@
     Image: https://cdn.shopify.com/s/files/1/0774/3841/9165/files/82555b7255d856d1897d30dbd1380225.jpg?v=1766036810
     Price: $27.99 AUD
 - [Resin Facial Massage Roller for Face Neck and Eye Lifting](https://dolciecare.com/products/roller-for-face-neck-eye-resin-facial-massage-instrumenr-health-care-scraping-board-musclee-beauty-skincare-tools): Product Description This resin facial massage roller is designed to support daily skincare routines by gently massaging the face, neck, and eye area.
-  Updated: 2026-12-20T04:27:16Z
+  Updated: 2026-12-28T04:29:20Z
   Vendor: Dolcie Care
   Product Type: Skin Care Rollers
   Availability: Available
@@ -757,21 +757,21 @@
     Image: https://cdn.shopify.com/s/files/1/0774/3841/9165/files/4920849e6e48655dce5b18f53eed5bb6.jpg?v=1766036819
     Price: $21.99 AUD
 - [Double Chin Shaper Face Lifting Strap – Facial Tightening](https://dolciecare.com/products/double-chin-shaper-face-lifting-tightening-strap-facial-skin-care-tool-for-women-summer-essentials-skincare-tools): Enhance your skincare routine with this Double Chin Shaper Face Lifting Strap designed to support facial contouring and skin tightening.
-  Updated: 2026-12-16T20:50:09Z
+  Updated: 2026-12-26T04:43:05Z
   Vendor: Dolcie Care
   Product Type: Skin Care Tools
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0774/3841/9165/files/aa684d4d93b47024d23ab4812d8b0625.jpg?v=1773046452
   Price: $39.99 AUD
 - [Beef Tallow Skin Balm – Grass Fed Tallow & Wild Honey Face](https://dolciecare.com/products/60g-beef-tallow-paste-for-skin-care-beef-neck-balm-grass-fed-tallow-wild-honey-face-and-body): Care Balm – 60g This nourishing Beef Tallow Balm is formulated to support deep hydration and skin care for both face and body.
-  Updated: 2026-12-16T20:50:09Z
+  Updated: 2026-12-26T04:42:52Z
   Vendor: Dolcie Care
   Product Type: Body Balms
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0774/3841/9165/files/eac892038c700dc20560e02e90ec9f0c.jpg?v=1773045058
   Price: $48.99 AUD
 - [EELHOE Self Tanning Spray – Sunless Bronzing Body Mist](https://dolciecare.com/products/hazel-glowing-tanning-spray-sun-bronzer-suntan-body-lotion-sunbed-tanning-products-moisturizing-sunless-self-tanner-spray): Natural Sunless Bronzing Glow Achieve a natural-looking bronzed glow without sun exposure using the EELHOE Self Tanning Spray.
-  Updated: 2026-12-16T20:50:10Z
+  Updated: 2026-12-26T04:43:08Z
   Vendor: EELHOE
   Product Type: Self Tanner
   Availability: Available
@@ -785,28 +785,28 @@
     Image: https://cdn.shopify.com/s/files/1/0774/3841/9165/files/28e815cf76db643266dea5101aea83eb.jpg?v=1775640570
     Price: $47.99 AUD
 - [Coconut Oil Moisturizing Body & Hair Oil – Deep Hydration](https://dolciecare.com/products/250ml-coconut-oil-sooth-dry-skin-lighten-fine-lines-face-massage-oil-nourishes-hair-removes-frizz-hair-care-oil-firming-body-oil): Oil – Face, Body & Hair Care (250ml) Nourish your skin and hair with this multi-purpose Coconut Oil, designed to provide deep hydration
-  Updated: 2026-12-16T20:50:10Z
+  Updated: 2026-12-26T04:43:06Z
   Vendor: Dolcie Care
   Product Type: Body Oil
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0774/3841/9165/files/ec12d6ed1faab8a4350bf96630fd2f03.jpg?v=1775459947
-  Price: $42.99 AUD
+  Price: $46.99 AUD
 - [Bronzing Face Drops – Gradual Self Tanning Serum for Face](https://dolciecare.com/products/30ml-bronzing-face-drops-fake-tan-peptide-serums-hydrating-makeup-face-tanning-drops-self-tanner-drops-for-face-and-body): & Body Tanning Drops (30ml) Enhance your natural glow with these Bronzing Tanning Drops, designed to give your skin a gradual, sun-kissed look without
-  Updated: 2026-12-16T20:50:11Z
+  Updated: 2026-12-26T04:43:05Z
   Vendor: Dolcie Care
   Product Type: Self Tanner
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0774/3841/9165/files/b122acfa93951fba69a4ad378e3d37ed.jpg?v=1775459947
   Price: $33.99 AUD
 - [Beef Tallow Face & Body Cream – Deep Moisturizing & Skin](https://dolciecare.com/products/beef-tallow-face-cream-repair-damaged-skin-moisturizing-grass-fed-body-lotion-rejuvenation-firming-lifting-nourishing-skin-care): Moisturizing Face & Body Cream (50g) Nourish and protect your skin with this rich Beef Tallow Cream, formulated to provide deep hydration and support
-  Updated: 2026-12-16T20:50:11Z
+  Updated: 2026-12-26T04:43:02Z
   Vendor: Dolcie Care
   Product Type: Body Balms
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0774/3841/9165/files/488b614ffafd3bca1502e0e3367b3050.jpg?v=1775459985
   Price: $51.99 AUD
 - [10 Sets Water Soluble Collagen Facial Mask Sheets](https://dolciecare.com/products/10sets-water-soluble-collagen-film-gel-facial-mask-paper-anti-aging-moisturizing-wrinkle-remover-face-filler-firming-face-care): Collagen Soluble Film Facial Mask Set (10 Sets) Upgrade your skincare routine with this innovative Collagen Soluble Film Mask, designed to deliver deep
-  Updated: 2026-12-16T20:50:12Z
+  Updated: 2026-12-26T04:43:08Z
   Vendor: Dolcie Care
   Product Type: Skin Care Masks & Peels
   Availability: Available
@@ -820,7 +820,7 @@
     Image: https://cdn.shopify.com/s/files/1/0774/3841/9165/files/a6a0b8d45157d0377f732313a933b369.jpg?v=1775460278
     Price: $42.99 AUD
 - [Cleansing Green Tea Mask Clay Stick Oil Control Anti-Acne](https://dolciecare.com/products/cleansing-green-tea-mask-clay-stick-oil-control-anti-acne-whitening-seaweed-mask-skin-care): PurifyMist™ Green Tea Cleansing Stick Mask Refresh your skincare routine with the PurifyMist™ Green Tea Cleansing Stick Mask.
-  Updated: 2026-12-16T20:50:13Z
+  Updated: 2026-12-26T04:43:05Z
   Vendor: Dolcie Care
   Product Type: Skin Care Masks & Peels
   Availability: Available
@@ -834,7 +834,7 @@
     Image: https://cdn.shopify.com/s/files/1/0774/3841/9165/files/8be4c374ea8f90a8acd1c74a6f169424.jpg?v=1782191996
     Price: $27.99 AUD
 - [Essential Oil for Diffuser & Humidifier – Vanilla, Lavender](https://dolciecare.com/products/vanilla-lavender-jasmine-eucalyptus-sweet-orange-patchouli-lemongrass-cinnamon-rosemary-rose-citronella-essential-oil): MAYJAM Pure Essential Oil for Aromatherapy, Diffuser & DIY Enjoy the natural aroma of MAYJAM Pure Essential Oil, crafted for aromatherapy, home
-  Updated: 2026-12-19T04:32:10Z
+  Updated: 2026-12-26T04:43:55Z
   Vendor: MAYJAM
   Product Type: Essential Oil Blends
   Availability: Available
@@ -964,7 +964,7 @@
     Image: https://cdn.shopify.com/s/files/1/0774/3841/9165/files/2129205df8c2d3c6ccf074b09b2ead79.jpg?v=1782781123
     Price: $22.99 AUD
 - [Day & Night Retinol & Collagen Face Cream – Hydrating](https://dolciecare.com/products/retinol-cream-promotes-skin-elasticity-and-luster-nourishing-nourishing-and-locking-moisture-to-improve-skin-texture): Revitalise your skincare routine with the Retinol Face Cream, a lightweight facial moisturiser designed to hydrate, nourish, and leave your skin
-  Updated: 2026-12-20T04:27:06Z
+  Updated: 2026-12-28T04:29:08Z
   Vendor: Dolcie Care
   Product Type: Face Moisturizers
   Availability: Available
@@ -978,7 +978,7 @@
     Image: https://cdn.shopify.com/s/files/1/0774/3841/9165/files/ee4a3379efcf7611a2fa0f378eec142a.jpg?v=1783568361
     Price: $44.99 AUD
 - [Gold Collagen Crystal Eye Masks – Hydrating & Firming Under](https://dolciecare.com/products/20pcs-10pairs-gold-collagen-crystal-eye-mask-skincare-eye-patches-firming-moisturizing-nourishing-eye-skin-care-products): Refresh and hydrate your under-eye area with Gold Collagen Crystal Eye Masks.
-  Updated: 2026-12-16T20:50:14Z
+  Updated: 2026-12-28T04:29:06Z
   Vendor: Dolcie Care
   Product Type: Skin Care Masks & Peels
   Availability: Available
@@ -1000,7 +1000,7 @@
     Image: https://cdn.shopify.com/s/files/1/0774/3841/9165/files/ce3302cc7b712e5d8d78ec18c8064f26.jpg?v=1783568365
     Price: $31.99 AUD
 - [Keratin Hair Repair Mask – Biotin & Collagen Deep](https://dolciecare.com/products/hair-repairs-hair-mask-biotin-collagen-keratin--hairs-conditioner-hair-essential-oil-nourishing-for-dry-damaged): Restore softness and shine with this Keratin Hair Repair Mask, a nourishing deep conditioning  formulated with keratin, biotin, and collagen.
-  Updated: 2026-12-18T04:33:57Z
+  Updated: 2026-12-27T04:30:31Z
   Vendor: Dolcie Care
   Product Type: Hair Masks
   Availability: Available
@@ -1014,7 +1014,7 @@
     Image: https://cdn.shopify.com/s/files/1/0774/3841/9165/files/d1ae27b7f6d5453354ce9c26558fdb15.jpg?v=1783568369
     Price: $34.99 AUD
 - [Hyaluronic Acid Face Cream – Hydrating & Firming Moisturiser](https://dolciecare.com/products/instant-face-lift-cream-with-hyaluronic-acid-for-wrinkles-firming-solution): Give your skin a boost of hydration with the Hyaluronic Acid Face Cream.
-  Updated: 2026-12-20T10:39:36Z
+  Updated: 2026-12-26T04:44:51Z
   Vendor: Dolcie Care
   Product Type: Face Moisturizers
   Availability: Available
@@ -1028,7 +1028,7 @@
     Image: https://cdn.shopify.com/s/files/1/0774/3841/9165/files/089959275df1188ecde1beb9d102a4ea.jpg?v=1783568372
     Price: $45.99 AUD
 - [Retinol Firming Face Cream – Hydrating & Nourishing](https://dolciecare.com/products/retinol-lifting-firming-cream-repairing-moisturizing-nourishing-cream-brightening-skin-facial-cream-anti-aging-face-skin-care): Refresh and nourish your skin with the Retinol Firming Face Cream. Free tracked shipping Australia-wide, no minimum spend.
-  Updated: 2026-12-17T04:31:36Z
+  Updated: 2026-12-28T04:29:26Z
   Vendor: Dolcie Care
   Product Type: Face Moisturizers
   Availability: Available
@@ -1050,14 +1050,14 @@
     Image: https://cdn.shopify.com/s/files/1/0774/3841/9165/files/c1ff9152764a906b9b2b5dd167c1c7ac.jpg?v=1783568371
     Price: $44.99 AUD
 - [PHATOIL Pure Essential Oil – Aromatherapy Oil for Diffusers](https://dolciecare.com/products/100ml-natural-essential-oil-for-aromatherapy-lemongrass-eucalyptus-lavender-peppermint-fragrance-essential-oils): 100ml Pure Essential Oil – Aromatherapy Oil for Diffusers & Humidifiers Create a relaxing and refreshing atmosphere with PHATOIL 100ml Pure Essential Oil.
-  Updated: 2026-12-18T12:59:15Z
+  Updated: 2026-12-26T04:44:51Z
   Vendor: PHATOIL
   Product Type: Essential Oil Singles
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0774/3841/9165/files/2a0ddeaee78e3eb2c46c8e3605509324.jpg?v=1783568369
   Price: $43.99 AUD
 - [Retinol Collagen Face Cream – Deep Hydrating & Moisturising](https://dolciecare.com/products/retinol-collagen-facial-care-moisturizing-cream-deep-hydration-suitable-for-dry-aging-face-cream-moisturizing-skin-repair): Restore lasting moisture to your skin with the Retinol Collagen Face Cream.
-  Updated: 2026-12-20T04:27:09Z
+  Updated: 2026-12-28T04:29:06Z
   Vendor: Dolcie Care
   Product Type: Face Moisturizers
   Availability: Available
@@ -1079,7 +1079,7 @@
     Image: https://cdn.shopify.com/s/files/1/0774/3841/9165/files/36de048804d72845973ae20dfb69b36e.jpg?v=1783568366
     Price: $54.99 AUD
 - [LAKERAIN Collagen Multi Balm Stick – Hydrating Wrinkle](https://dolciecare.com/products/moisturizing-wrinkle-bounce-multi-balm-collagen-multi-balm-stick-wrinkle-bounce-balm-multi-cream-dull-cosmetics-korean): Keep your skin hydrated and glowing throughout the day with the LAKERAIN Collagen Multi Balm Stick.
-  Updated: 2026-12-17T04:31:32Z
+  Updated: 2026-12-27T04:30:39Z
   Vendor: LAKERAIN
   Product Type: Face Moisturizers
   Availability: Available
@@ -1093,7 +1093,7 @@
     Image: https://cdn.shopify.com/s/files/1/0774/3841/9165/files/ef6d5be0429ef089bd1c3d822fcbf667.jpg?v=1783568371
     Price: $43.99 AUD
 - [Roller Fragrance Oil | Dolcie Care](https://dolciecare.com/products/10ml-womens-roller-fragrance-oil-coconut-vanilla-bubble-gum-bright-crystal-bombshell-midnight-rose-angel-aroma-oils): Enjoy your favourite scent wherever you go with the 10ml Women's Roller Fragrance Oil.
-  Updated: 2026-12-20T04:27:13Z
+  Updated: 2026-12-28T01:35:17Z
   Vendor: Dolcie Care
   Product Type: Perfume Oils
   Availability: Available
@@ -1223,7 +1223,7 @@
     Image: https://cdn.shopify.com/s/files/1/0774/3841/9165/files/5571351ee54e9e1044e7394e13cae124.jpg?v=1783568376
     Price: $20.99 AUD
 - [Snail Collagen Moisturising Cream & Eye Serum Set](https://dolciecare.com/products/skincare-snail-cream-collagen-cream-anti-aging-whiten-skin-face-cream-fade-dark-eye-circles-remove-eye-bags-eye-serum): Refresh your daily skincare routine with the Snail Collagen Moisturising Cream & Eye Serum Set.
-  Updated: 2026-12-20T08:41:21Z
+  Updated: 2026-12-27T06:47:17Z
   Vendor: Dolcie Care
   Product Type: Skin Care Kits & Sets
   Availability: Available
@@ -1345,7 +1345,7 @@
     Image: https://cdn.shopify.com/s/files/1/0774/3841/9165/files/S6c39abb701e9427bb5581c4d4f2ac968v.webp?v=1783908099
     Price: $160.99 AUD
 - [ALXFRESH Wild Caught Omega-3 Fish Oil Softgels – High EPA](https://dolciecare.com/products/alxfresh-wild-caught-omega-3-fish-oil-120-60-soft-gels-3600mg-high-epa-1300mg-dha-900mg-non-gmo-gluten-free-dietery-supplement): Support your daily wellness routine with ALXFRESH Wild Caught Omega-3 Fish Oil Softgels.
-  Updated: 2026-12-16T20:50:19Z
+  Updated: 2026-12-23T04:26:26Z
   Vendor: ALXFRESH
   Product Type: Omega Fatty Acids
   Availability: Available
@@ -1373,7 +1373,7 @@
     Image: https://cdn.shopify.com/s/files/1/0774/3841/9165/files/S8921c5fa089b4c19a40f536292c36372c.webp?v=1783909687
     Price: $179.99 AUD
 - [ALXFRESH Magnesium Glycinate 500mg Capsules – High](https://dolciecare.com/products/magnesium-glycinate-500mg-capsules-high-absorption-with-zinc-vitamin-d3-b6-support-dietery-supplement-stress-anxiety-relief): Support your daily wellness routine with ALXFRESH Magnesium Glycinate 500mg Capsules.
-  Updated: 2026-12-18T04:33:58Z
+  Updated: 2026-12-28T04:28:51Z
   Vendor: ALXFRESH
   Product Type: Magnesium
   Availability: Available
@@ -1403,7 +1403,7 @@
     Image: https://cdn.shopify.com/s/files/1/0774/3841/9165/files/S7e3dacbd52a94881bd96cdc25b1e13af8.webp?v=1783909687
     Price: $147.99 AUD
 - [ALXFRESH Potassium Iodide Capsules – Thyroid Health & Daily](https://dolciecare.com/products/potassium-iodide-capsules-225-mg-pure-potassium-iodide-tablets-for-radiation-exposure-for-kids-adults): Support your daily wellness routine with ALXFRESH Potassium Iodide Capsules.
-  Updated: 2026-12-20T09:07:46Z
+  Updated: 2026-12-28T23:17:17Z
   Vendor: ALXFRESH
   Product Type: Minerals
   Availability: Available
@@ -1734,60 +1734,6 @@
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0774/3841/9165/files/S35ff0f00230141798be0614f20aad042m.webp?v=1783909693
     Price: $180.99 AUD
-- [HIQILI Tea Tree Essential Oil 100ml – 100% Pure Steam](https://dolciecare.com/products/hiqili-100ml-tea-tree-essential-oils-for-diffuser-humidifier-aromatherapy-massage-aromatic-oil-for-candles-making-soap-hair-care): Refresh your daily wellness routine with HIQILI Tea Tree Essential Oil.
-  Updated: 2026-12-16T20:50:22Z
-  Vendor: HIQILI
-  Product Type: Essential Oil Singles
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0774/3841/9165/files/Sfe03343fc42f4ed198757b6f3bc538e8r.webp?v=1783933612
-  - [Lemon / 100ml](https://dolciecare.com/products/hiqili-100ml-tea-tree-essential-oils-for-diffuser-humidifier-aromatherapy-massage-aromatic-oil-for-candles-making-soap-hair-care?variant=48165404999901)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0774/3841/9165/files/S4d88bc2ecbb84231b2f60126c3766ad4i.webp?v=1783933357
-    Price: $64.99 AUD
-  - [Peppermint / 100ml](https://dolciecare.com/products/hiqili-100ml-tea-tree-essential-oils-for-diffuser-humidifier-aromatherapy-massage-aromatic-oil-for-candles-making-soap-hair-care?variant=48165405032669)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0774/3841/9165/files/S7081073f21c3448fb8547ec304a919d3J.webp?v=1783933357
-    Price: $66.99 AUD
-  - [Ylang Ylang / 100ml](https://dolciecare.com/products/hiqili-100ml-tea-tree-essential-oils-for-diffuser-humidifier-aromatherapy-massage-aromatic-oil-for-candles-making-soap-hair-care?variant=48165405065437)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0774/3841/9165/files/S9115483bfdfd48d487f7abb741e38f13p.webp?v=1783933357
-    Price: $65.99 AUD
-  - [True Lavender / 100ml](https://dolciecare.com/products/hiqili-100ml-tea-tree-essential-oils-for-diffuser-humidifier-aromatherapy-massage-aromatic-oil-for-candles-making-soap-hair-care?variant=48165405098205)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0774/3841/9165/files/S5500b849909443669d11a3f92c9f6fddd.webp?v=1783933357
-    Price: $64.99 AUD
-  - [Sweet Orange / 100ml](https://dolciecare.com/products/hiqili-100ml-tea-tree-essential-oils-for-diffuser-humidifier-aromatherapy-massage-aromatic-oil-for-candles-making-soap-hair-care?variant=48165405130973)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0774/3841/9165/files/S49a18e2902384867869c9d1228e1bf69Q.webp?v=1783933357
-    Price: $60.99 AUD
-  - [Vanilla / 100ml](https://dolciecare.com/products/hiqili-100ml-tea-tree-essential-oils-for-diffuser-humidifier-aromatherapy-massage-aromatic-oil-for-candles-making-soap-hair-care?variant=48165405163741)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0774/3841/9165/files/S7d795b2fd20340139a1f13220faa1f84A.webp?v=1783933358
-    Price: $69.99 AUD
-  - [Frankincense / 100ml](https://dolciecare.com/products/hiqili-100ml-tea-tree-essential-oils-for-diffuser-humidifier-aromatherapy-massage-aromatic-oil-for-candles-making-soap-hair-care?variant=48165405196509)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0774/3841/9165/files/Sb8dee2e720b0487ab9724a41c0e21dd31.webp?v=1783933357
-    Price: $65.99 AUD
-  - [Jasmine / 100ml](https://dolciecare.com/products/hiqili-100ml-tea-tree-essential-oils-for-diffuser-humidifier-aromatherapy-massage-aromatic-oil-for-candles-making-soap-hair-care?variant=48165405229277)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0774/3841/9165/files/S3aa12d0ec87748cdba86ddb4aa24e875q.webp?v=1783933357
-    Price: $58.99 AUD
-  - [Rose / 100ml](https://dolciecare.com/products/hiqili-100ml-tea-tree-essential-oils-for-diffuser-humidifier-aromatherapy-massage-aromatic-oil-for-candles-making-soap-hair-care?variant=48165405262045)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0774/3841/9165/files/S9107d5a169194633beb85faff4664ea3K.webp?v=1783933358
-    Price: $58.99 AUD
-  - [Sandalwood / 100ml](https://dolciecare.com/products/hiqili-100ml-tea-tree-essential-oils-for-diffuser-humidifier-aromatherapy-massage-aromatic-oil-for-candles-making-soap-hair-care?variant=48165405294813)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0774/3841/9165/files/Sac2c8525e8bd44499a256fb9a8dcb709l.webp?v=1783933358
-    Price: $85.99 AUD
-  - [Globulus Eucalyptus / 100ml](https://dolciecare.com/products/hiqili-100ml-tea-tree-essential-oils-for-diffuser-humidifier-aromatherapy-massage-aromatic-oil-for-candles-making-soap-hair-care?variant=48165405327581)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0774/3841/9165/files/S8ac0a0ac509e44cc8d793a263870241ev.webp?v=1783933357
-    Price: $66.99 AUD
-  - [Tea Tree / 100ml](https://dolciecare.com/products/hiqili-100ml-tea-tree-essential-oils-for-diffuser-humidifier-aromatherapy-massage-aromatic-oil-for-candles-making-soap-hair-care?variant=48165405360349)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0774/3841/9165/files/S5630e62dd3c042e49fa4db170d5c90a6g.webp?v=1783933358
-    Price: $68.99 AUD
 - [14-in-1 Eye Health Supplement Capsules – Astaxanthin, Lutein](https://dolciecare.com/products/14-in-1-eye-health-supplement-60-capsules-contain-astaxanthin-lutein-zeaxanthin-relieve-daily-fatigue-and-visual-comfort): Support your daily eye wellness with this 14-in-1 Eye Health Supplement.
   Updated: 2026-12-16T20:50:23Z
   Vendor: Dolcie Care
@@ -1832,13 +1778,6 @@
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0774/3841/9165/files/S2fd533a4c92b4b448a2e1a7aa6be5d16B.webp?v=1783933357
     Price: $151.99 AUD
-- [Aloe Vera Natural Facial Cleansing Soap – Handmade Essential](https://dolciecare.com/products/aloe-vera-smooth-cleansing-natural-soap-cleansing-smooth-handmade-essential-oil-soap100g): Refresh your skincare routine with the Aloe Vera Natural Facial Cleansing Soap.
-  Updated: 2026-12-16T20:50:23Z
-  Vendor: Dolcie Care
-  Product Type: Bar Soap
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0774/3841/9165/files/S36dd33e83f5d4d29bdbfdcb23056c5e9L.webp?v=1783933358
-  Price: $25.99 AUD
 - [Usman Grass & Platycladus Herbal Shampoo Bar – Natural](https://dolciecare.com/products/usman-grass-platycladus-shampoo-bar-for-hair-growth-natural-herbal-soap-for-hair-loss-controls-oil-strengthens-roots-shampoo): Refresh your hair care routine with the Usman Grass & Platycladus Herbal Shampoo Bar.
   Updated: 2026-12-17T04:31:16Z
   Vendor: Dolcie Care
@@ -1855,7 +1794,7 @@
     Availability: Available
     Price: $56.99 AUD
 - [Greensure Moringa Capsules – Organic Moringa Leaf Supplement](https://dolciecare.com/products/greensure-moringa-oil-promote-metabolism-support-weight-loss-repairs-damaged-cells-alleviates-inflammation-cardiovascular-health): Support your everyday wellness with Greensure Moringa Capsules, made with premium organic moringa leaf powder.
-  Updated: 2026-12-18T04:33:57Z
+  Updated: 2026-12-27T13:53:14Z
   Vendor: Greensure
   Product Type: Herbal Supplements
   Availability: Available
@@ -1885,7 +1824,7 @@
     Image: https://cdn.shopify.com/s/files/1/0774/3841/9165/files/S9417b10d47d142a7b136dd2c70a3d7e8a.webp?v=1783933358
     Price: $164.99 AUD
 - [Xemenry Turmeric Curcumin 95% Capsules – Antioxidant & Daily](https://dolciecare.com/products/turmeric-curcumin-capsules-contains-95-curcumin-energy-supplement-support-bone-joint-health-anti-inflammatory-antioxidant): Support your daily wellness routine with Xemenry Turmeric Curcumin 95% Capsules.
-  Updated: 2026-12-20T04:26:46Z
+  Updated: 2026-12-27T04:30:23Z
   Vendor: XEMENRY
   Product Type: Herbal Supplements
   Availability: Available
@@ -1907,7 +1846,7 @@
     Availability: Available
     Price: $125.99 AUD
 - [XMSJ Himalayan Shilajit Capsules – Trace Minerals & Fulvic](https://dolciecare.com/products/150-pcs-original-himalaya-shilajit-capsule-in-trace-minerals-fulvic-acid-for-energy-muscle-strength-immunity-endurance-for-men): Support your daily wellness routine with XMSJ Himalayan Shilajit Capsules.
-  Updated: 2026-12-17T04:31:25Z
+  Updated: 2026-12-21T04:27:33Z
   Vendor: XMSJ
   Product Type: Minerals
   Availability: Available
@@ -1941,7 +1880,7 @@
     Availability: Available
     Price: $62.99 AUD
 - [LGRAMER 99% Aloe Vera Gel – Deep Hydration & Moisturising](https://dolciecare.com/products/99-aloe-vera-gel-deep-hydration-and-moisturizing-facial-leave-in-gel-shrink-pores-sleep-mask-korean-skincare-products-300g): Refresh and deeply hydrate your skin with LGRAMER 99% Aloe Vera Gel. Free tracked shipping Australia-wide, no minimum spend.
-  Updated: 2026-12-16T20:50:25Z
+  Updated: 2026-12-24T01:15:49Z
   Vendor: LGRAMER
   Product Type: Lotions & Moisturizers
   Availability: Available
@@ -2013,7 +1952,81 @@
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0774/3841/9165/files/S254a24ebfb534e71b3b8668091f9c5d5C.webp?v=1785147216
     Price: $154.99 AUD
-[List Continued](https://dolciecare.com/a/llms-agent/llms.txt?shop=6cey7f-he.myshopify.com&type=PRODUCTS&cursor=eyJsYXN0X2lkIjo5NTkwMDA1NjI5MTQ5LCJsYXN0X3ZhbHVlIjoiOTU5MDAwNTYyOTE0OSJ9)
+- [Pslalae 15-in-1 Lung Health Formula – Respiratory, Immune](https://dolciecare.com/products/lung-detox-cleanse-15-in-1-lung-health-formula-for-respiratory-immune-and-mucus-support-supplement): Comprehensive 15-in-1 Lung & Respiratory Wellness Formula Pslalae 15-in-1 Lung Health Formula is a premium herbal supplement designed to support
+  Updated: 2026-12-16T20:50:26Z
+  Vendor: PSLALAE
+  Product Type: Herbal Supplements
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0774/3841/9165/files/S784d896ea6bd40a189e5bd7b92bddb3aY.webp?v=1785147216
+  - [30 Capsules](https://dolciecare.com/products/lung-detox-cleanse-15-in-1-lung-health-formula-for-respiratory-immune-and-mucus-support-supplement?variant=48264534589661)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0774/3841/9165/files/S33eb00f1fee54be7a7c7d0c810ce773fp.webp?v=1785147216
+    Price: $35.99 AUD
+  - [60 Capsules](https://dolciecare.com/products/lung-detox-cleanse-15-in-1-lung-health-formula-for-respiratory-immune-and-mucus-support-supplement?variant=48264534556893)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0774/3841/9165/files/S784d896ea6bd40a189e5bd7b92bddb3aY.webp?v=1785147216
+    Price: $42.99 AUD
+  - [120 Capsules](https://dolciecare.com/products/lung-detox-cleanse-15-in-1-lung-health-formula-for-respiratory-immune-and-mucus-support-supplement?variant=48264534622429)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0774/3841/9165/files/S794c0cb28b5942acacf7ee826a633cdfK.webp?v=1785147217
+    Price: $50.99 AUD
+- [SNGHWE Krill Oil 2000mg Omega-3 Capsules – EPA, DHA](https://dolciecare.com/products/2000mg-krill-oil-phospholipid-omega-3-epa-dha-phospholipids-and-astaxanthin-for-joint-brain-immune-and-cardiac-support-diet): Premium Antarctic Krill Oil for Daily Wellness SNGHWE Krill Oil 2000mg Capsules deliver a premium source of Omega-3 fatty acids, EPA, DHA
+  Updated: 2026-12-16T20:50:26Z
+  Vendor: SNGHWE
+  Product Type: Omega Fatty Acids
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0774/3841/9165/files/Sfdaa66be2f36436ca5c8340f31e5edacc.webp?v=1785147216
+  - [10 capsules](https://dolciecare.com/products/2000mg-krill-oil-phospholipid-omega-3-epa-dha-phospholipids-and-astaxanthin-for-joint-brain-immune-and-cardiac-support-diet?variant=48264534327517)
+    Availability: Available
+    Price: $35.99 AUD
+  - [30 capsules](https://dolciecare.com/products/2000mg-krill-oil-phospholipid-omega-3-epa-dha-phospholipids-and-astaxanthin-for-joint-brain-immune-and-cardiac-support-diet?variant=48264534360285)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0774/3841/9165/files/S8891a30afbd940e284a022907ff34fe1m.webp?v=1785147216
+    Price: $40.99 AUD
+  - [60 capsules](https://dolciecare.com/products/2000mg-krill-oil-phospholipid-omega-3-epa-dha-phospholipids-and-astaxanthin-for-joint-brain-immune-and-cardiac-support-diet?variant=48264534393053)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0774/3841/9165/files/Sfdaa66be2f36436ca5c8340f31e5edacc.webp?v=1785147216
+    Price: $46.99 AUD
+  - [120 capsules](https://dolciecare.com/products/2000mg-krill-oil-phospholipid-omega-3-epa-dha-phospholipids-and-astaxanthin-for-joint-brain-immune-and-cardiac-support-diet?variant=48264534425821)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0774/3841/9165/files/S78cc042b209b461cab048b1e264b807ec.webp?v=1785147216
+    Price: $54.99 AUD
+  - [120 capsules x 2 bottles](https://dolciecare.com/products/2000mg-krill-oil-phospholipid-omega-3-epa-dha-phospholipids-and-astaxanthin-for-joint-brain-immune-and-cardiac-support-diet?variant=48264534458589)
+    Availability: Available
+    Price: $80.99 AUD
+  - [120 capsules x 3 bottles](https://dolciecare.com/products/2000mg-krill-oil-phospholipid-omega-3-epa-dha-phospholipids-and-astaxanthin-for-joint-brain-immune-and-cardiac-support-diet?variant=48264534491357)
+    Availability: Available
+    Price: $103.99 AUD
+  - [120 capsules x 4 bottles](https://dolciecare.com/products/2000mg-krill-oil-phospholipid-omega-3-epa-dha-phospholipids-and-astaxanthin-for-joint-brain-immune-and-cardiac-support-diet?variant=48264534524125)
+    Availability: Available
+    Price: $122.99 AUD
+- [PSLALAE Acetyl L-Carnitine 1500mg Capsules – Daily Energy](https://dolciecare.com/products/acetyl-l-carnitine-capsules-1500-mg-supports-energy-metabolism-boosts-energy-and-enhances-memory-and-concentration): Fuel Your Energy, Focus & Everyday Performance PSLALAE Acetyl L-Carnitine 1500mg Capsules are formulated to support healthy energy production
+  Updated: 2026-12-16T20:50:26Z
+  Vendor: PSLALAE
+  Product Type: Single Amino Acid Supplements
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0774/3841/9165/files/S92fcbf5fa1494622a5c73d4f9ce64788W.webp?v=1785147217
+  - [30 capsules](https://dolciecare.com/products/acetyl-l-carnitine-capsules-1500-mg-supports-energy-metabolism-boosts-energy-and-enhances-memory-and-concentration?variant=48264535179485)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0774/3841/9165/files/Sce937e16489e4ebca525599f927739bfg.webp?v=1785147217
+    Price: $35.99 AUD
+  - [60 capsules](https://dolciecare.com/products/acetyl-l-carnitine-capsules-1500-mg-supports-energy-metabolism-boosts-energy-and-enhances-memory-and-concentration?variant=48264535212253)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0774/3841/9165/files/S839355da03054fd0a3b83c47c290c6c2s.webp?v=1785147218
+    Price: $42.99 AUD
+  - [120 capsules](https://dolciecare.com/products/acetyl-l-carnitine-capsules-1500-mg-supports-energy-metabolism-boosts-energy-and-enhances-memory-and-concentration?variant=48264535245021)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0774/3841/9165/files/S92fcbf5fa1494622a5c73d4f9ce64788W.webp?v=1785147217
+    Price: $49.99 AUD
+  - [60 capsules x 3 bottles](https://dolciecare.com/products/acetyl-l-carnitine-capsules-1500-mg-supports-energy-metabolism-boosts-energy-and-enhances-memory-and-concentration?variant=48264535277789)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0774/3841/9165/files/S3a71f7a12d5d4fc1983c7d7f2d031791p.webp?v=1785147218
+    Price: $69.99 AUD
+  - [120 capsules x 3 bottles](https://dolciecare.com/products/acetyl-l-carnitine-capsules-1500-mg-supports-energy-metabolism-boosts-energy-and-enhances-memory-and-concentration?variant=48264535146717)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0774/3841/9165/files/S17ddd9c86fb24954a8b6e57501f331a1s.webp?v=1785147218
+    Price: $77.99 AUD
+[List Continued](https://dolciecare.com/a/llms-agent/llms.txt?shop=6cey7f-he.myshopify.com&type=PRODUCTS&cursor=eyJsYXN0X2lkIjo5NTkwMDA1NzkyOTg5LCJsYXN0X3ZhbHVlIjoiOTU5MDAwNTc5Mjk4OSJ9)
 
 ## Collections
 
@@ -2021,46 +2034,37 @@
   Updated: 2026-12-16T17:07:41Z
   Total Products: 0
 - [Dolcie Facial Cleanser Collection](https://dolciecare.com/collections/dolcie-facial-cleanser-collection): Shop facial cleansers, exfoliating gels and toners at Dolcie Care to remove daily build-up and leave skin feeling fresh. Free shipping Australia-wide.
-  Updated: 2026-12-16T17:07:41Z
+  Updated: 2026-12-21T21:59:56Z
   Total Products: 7
-- [Dolcie Sunscreen Collection](https://dolciecare.com/collections/dolcie-sunscreen-collection): Sun care for everyday Australian conditions. Shop sunscreen and sun-care products at Dolcie Care, with free tracked shipping and no minimum spend.
-  Updated: 2026-12-16T17:07:41Z
-  Total Products: 0
-- [Dolcie Hydration Care Collection](https://dolciecare.com/collections/dolcie-hydration-care-collection): Hydration-focused skincare for dry or tight-feeling skin — moisturisers, hydrating serums and creams. Free tracked shipping Australia-wide.
-  Updated: 2026-12-16T17:07:41Z
-  Total Products: 0
 - [Dolcie Hair Care Collection](https://dolciecare.com/collections/dolcie-hair-care-collection): Shop shampoos, conditioners, hair masks, serums and scalp care at Dolcie Care, plus hair-support supplements. Free shipping Australia-wide.
-  Updated: 2026-12-18T03:54:05Z
-  Total Products: 36
+  Updated: 2026-12-23T23:29:17Z
+  Total Products: 38
 - [Dolcie Care - Self Care Starts Here](https://dolciecare.com/collections/self-care-starts-here): Everyday self-care made simple: face serums, moisturisers, eye care, masks, body oils and skincare sets. Free tracked shipping Australia-wide.
-  Updated: 2026-12-17T20:05:16Z
+  Updated: 2026-12-26T12:03:35Z
   Total Products: 60
 - [Dolcie Care - Sensitive & Reactive Skin Care](https://dolciecare.com/collections/sensitive-reactive-skin-care): Gentle-feeling cleansers, serums, moisturisers, toners and masks for easily unsettled skin. Patch test first. Free shipping Australia-wide.
-  Updated: 2026-12-18T03:54:08Z
+  Updated: 2026-12-26T12:03:25Z
   Total Products: 137
 - [Dolcie Care - Body Care & Renewal](https://dolciecare.com/collections/body-exfoliation-renewal): Body oils, moisturisers, balms, washes and exfoliating treatments for softer, smoother-feeling skin. Free tracked shipping Australia-wide.
-  Updated: 2026-12-18T03:54:01Z
-  Total Products: 51
-- [Dolcie Care - Overnight Skin Therapy Collection](https://dolciecare.com/collections/overnight-skin-therapy): Night-time skincare for the last step of your evening routine — overnight masks, creams and treatments. Free tracked shipping Australia-wide.
-  Updated: 2026-12-16T17:07:42Z
-  Total Products: 0
+  Updated: 2026-12-26T12:03:37Z
+  Total Products: 52
 - [Dolcie Care - Wellness & Aromatherapy Collection](https://dolciecare.com/collections/wellness-aromatherapy-care): Wellness and aromatherapy essentials alongside everyday skincare — serums, moisturisers, masks and body care. Free shipping Australia-wide.
-  Updated: 2026-12-17T20:15:56Z
+  Updated: 2026-12-26T12:03:25Z
   Total Products: 101
 - [Anti-Aging Collection — Smooth, Firm & Brighten](https://dolciecare.com/collections/anti-aging-collection-smooth-firm-amp-brighten): Targeted skincare for smoother, firmer-looking and more radiant-looking skin: serums, overnight masks, eye patches and facial tools.
-  Updated: 2026-12-18T03:54:08Z
+  Updated: 2026-12-26T12:03:17Z
   Total Products: 80
 - [Dolcie Care Make-Up Collection — Everyday Glow, Effortless Glam](https://dolciecare.com/collections/dolcie-care-make-up-collection-everyday-glow-effortless-glam): Everyday make-up and lash care: mascaras, foundations, concealers, lip care and lash and brow serums. Free tracked shipping Australia-wide.
   Updated: 2026-12-17T20:15:55Z
   Total Products: 12
 - [Dolcie Care - Premium Health Supplements](https://dolciecare.com/collections/supplements): Shop vitamins, minerals, herbal supplements, collagen, probiotics and omega fatty acids. Free tracked shipping Australia-wide, no minimum spend.
-  Updated: 2026-12-18T22:27:10Z
+  Updated: 2026-12-27T12:32:40Z
   Total Products: 177
 - [All Products](https://dolciecare.com/collections/all-products): Shop the full Dolcie Care range: skincare, hair care, body care, make-up, supplements and self-care devices. Free shipping, no minimum spend.
-  Updated: 2026-12-18T21:43:06Z
-  Total Products: 466
+  Updated: 2026-12-29T00:17:00Z
+  Total Products: 447
 - [Self-Care Devices & Equipment](https://dolciecare.com/collections/self-care-devices-equipment): Self-care devices for home routines, including LED light therapy, scalp-care caps and skincare tools. Free tracked shipping Australia-wide.
-  Updated: 2026-12-18T03:53:44Z
+  Updated: 2026-12-22T12:29:57Z
   Total Products: 13
 
 ## Blogs
@@ -3075,7 +3079,7 @@
 - [Contact Dolcie Care | Brisbane, Australia](https://dolciecare.com/pages/contact): Contact Dolcie Care Email: info@dolciecare.com Address: Level 1, 241 Adelaide Street, Brisbane City QLD 4000 Support hours: Monday–Friday, 9am–5pm ...
   Updated: 2026-12-12T06:01:48Z
 - [Shipping & Returns | Dolcie Care](https://dolciecare.com/pages/shipping-returns): Shipping Costs At Dolcie Care, we are pleased to offer FREE shipping on all orders. Free Worldwide Tracked Shipping: FREE shipping is included on a...
-  Updated: 2026-12-12T06:01:50Z
+  Updated: 2026-12-26T11:59:36Z
 - [Dolcie Blogs | Skincare, Hair Care & Wellness Guides](https://dolciecare.com/pages/dolcie-blogs): Dolcie Care Blog — Skincare, Hair Care and Wellness Guides Welcome to Dolcie Blogs, your home for practical skincare, hair care, beauty and wellnes...
   Updated: 2026-12-14T03:30:47Z
 - [Privacy Policy | Dolcie Care](https://dolciecare.com/pages/privacy-policy): Dolcie Care (“we,” “us”) respects your privacy. This notice explains how we handle personal information when you use dolciecare.com and our service...
@@ -3087,18 +3091,18 @@
 - [Your Privacy Choices | Dolcie Care](https://dolciecare.com/pages/data-sharing-opt-out): As described in our Privacy Policy, we collect personal information from your interactions with us and our website, including through cookies and s...
   Updated: 2026-12-12T06:01:54Z
 - [FAQ | Dolcie Care](https://dolciecare.com/pages/faq): Quick answers about delivery, tracking, returns and contacting Dolcie Care. For the full details, see our Shipping & Returns page. How much is ship...
-  Updated: 2026-12-12T06:01:55Z
+  Updated: 2026-12-26T11:59:33Z
 - [About Us | Dolcie Care Brisbane](https://dolciecare.com/pages/about-us): Dolcie Care is a Brisbane-based online store for skincare, supplements and personal care products, delivered Australia-wide. What we  Our range...
   Updated: 2026-12-12T06:01:57Z
-- [Shop The Reels](https://dolciecare.com/pages/shop-the-reels): As seen in our reels, tap a product to shop it.YOUNGCOME Collagen Night  – Hyaluronic Acid Moisturiser, 30g/60g/100gNiacinamide Perfume Sh...
-  Updated: 2026-12-20T14:57:35Z
+- [Shop The Reels | Dolcie Care](https://dolciecare.com/pages/shop-the-reels): As seen in our reels, tap a product to shop it.EUQEE Natural Plant Essential Oil with Dropper for Diffuser 10mlMini Massage Gun – Portable Percussi...
+  Updated: 2026-12-28T10:31:38Z
 
 ## Policies
 
 - [Privacy Policy](https://dolciecare.com/policies/privacy-policy)
-  Updated: 2026-09-17T09:57:39Z
+  Updated: 2026-12-22T08:13:14Z
 - [Refund Policy](https://dolciecare.com/policies/refund-policy)
-  Updated: 2026-09-17T09:59:53Z
+  Updated: 2026-12-22T08:13:45Z
 - [Terms of Service](https://dolciecare.com/policies/terms-of-service)
   Updated: 2026-09-17T09:56:06Z
 - [Contact Information](https://dolciecare.com/policies/contact-information)
