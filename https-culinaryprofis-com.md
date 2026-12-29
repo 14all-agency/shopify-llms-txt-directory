@@ -6,7 +6,7 @@
 - Timezone: Europe/Zurich
 - Created At: 2024-01-30T09:21:20Z
 - Contact Email: info@culinaryprofis.com
-- Updated At: 2026-12-22T00:55:40.652Z
+- Updated At: 2026-12-29T00:55:42.417Z
 
 ## Products
 
@@ -25,35 +25,35 @@
   Image: https://cdn.shopify.com/s/files/1/0858/7300/0754/files/pro-cut-kg-12-fs-12-meat-grinder-8113725.jpg?v=1781360915
   Price: $760.00 USD
 - [Pro-Cut KSDS-12 12" Stainless Steel Deli Slicer 1/3 HP | CulinaryProfis](https://culinaryprofis.com/products/pro-cut-ksds-12-12-blade-stainless-steel-deli-slicer): Pro-Cut KSDS-12 12" deli slicer with Italian chromium blade, 1/3 HP motor, 45° gravity feed. All stainless steel. Commercial grade.
-  Updated: 2026-11-15T00:02:15Z
+  Updated: 2026-12-23T16:15:37Z
   Vendor: Pro-Cut
   Product Type: Deli Slicer
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0858/7300/0754/files/pro-cut-ksds-12-12-blade-stainless-steel-deli-slicer-3991293.jpg?v=1781360919
   Price: $1,099.00 USD
 - [Pro-Cut KG-12-SS #12 Stainless Steel Meat Grinder 7 lbs/min | CulinaryProfis](https://culinaryprofis.com/products/pro-cut-kg-12-ss-12-stainless-steel-meat-grinder): Pro-Cut KG-12-SS #12 stainless steel meat grinder, 7+ lbs/min capacity. Rust-resistant, steel gear transmission. Commercial grade for restaurants.
-  Updated: 2026-11-15T00:02:15Z
+  Updated: 2026-12-23T16:15:39Z
   Vendor: Pro-Cut
   Product Type: meat grinder
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0858/7300/0754/files/pro-cut-kg-12-ss-12-stainless-steel-meat-grinder-6134012.jpg?v=1781360922
   Price: $749.00 USD
 - [Pro-Cut KDS-12 12" Deli Slicer 1/3 HP Aluminum Alloy | CulinaryProfis](https://culinaryprofis.com/products/pro-cut-kds-12-12-blade-deli-slicer): Pro-Cut KDS-12 12" deli slicer with Italian chromium blade, 1/3 HP motor, built-in sharpener. Aluminum alloy finish. Commercial grade.
-  Updated: 2026-11-15T00:02:16Z
+  Updated: 2026-12-23T16:15:41Z
   Vendor: Pro-Cut
   Product Type: Deli Slicer
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0858/7300/0754/files/pro-cut-kds-12-12-blade-deli-slicer-9158965.jpg?v=1781360924
   Price: $955.00 USD
 - [Pro-Cut KDS-10 10" Deli Slicer 1/3 HP Aluminum Alloy | CulinaryProfis](https://culinaryprofis.com/products/pro-cut-kds-10-10-blade-deli-slicer): Pro-Cut KDS-10 10" deli slicer with Italian chromium blade, 1/3 HP motor, built-in sharpener. Aluminum alloy. Commercial grade.
-  Updated: 2026-11-15T00:02:19Z
+  Updated: 2026-12-23T16:15:43Z
   Vendor: Pro-Cut
   Product Type: Meat Slicers
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0858/7300/0754/files/pro-cut-kds-10-10-blade-deli-slicer-6929275.jpg?v=1781360928
   Price: $790.00 USD
 - [Pro-Cut KT-8 Meat Tenderizer - CulinaryProfis](https://culinaryprofis.com/products/pro-cut-kt-8-meat-tenderizer): The Pro-Cut KT-8 Meat Tenderizer is a valuable asset for processing meat in restaurants and supermarkets. Its 3/4 horsepower motor allows for  - CulinaryProfis
-  Updated: 2026-11-15T00:02:20Z
+  Updated: 2026-12-23T16:15:44Z
   Vendor: Pro-Cut
   Product Type: Meat Tenderizers
   Availability: Available
@@ -67,91 +67,91 @@
   Image: https://cdn.shopify.com/s/files/1/0858/7300/0754/files/pro-cut-kg-22-w-22-1-hp-meat-grinder-2396476.jpg?v=1781360936
   Price: $1,758.00 USD
 - [Pro-Cut KG-22W-XP #22 2 HP Meat Grinder - High Performance | CulinaryProfis](https://culinaryprofis.com/products/pro-cut-kg-22w-xp-22-2-hp-meat-grinder): Pro-Cut KG-22W-XP #22 meat grinder with 2 HP motor. High-performance commercial grade for heavy-duty meat processing.
-  Updated: 2026-11-15T00:02:20Z
+  Updated: 2026-12-23T16:15:45Z
   Vendor: Pro-Cut
   Product Type: Meat Grinder
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0858/7300/0754/files/pro-cut-kg-22w-xp-22-2-hp-meat-grinder-2412107.jpg?v=1781360938
   Price: $2,168.00 USD
 - [Pro-Cut KG-22W-SS #22 Stainless Steel 1 HP Meat Grinder | CulinaryProfis](https://culinaryprofis.com/products/pro-cut-kg-22w-ss-22-stainless-steel-1-hp-meat-grinder): Pro-Cut KG-22W-SS #22 stainless steel meat grinder, 1 HP motor. Rust-resistant, commercial grade for professional kitchens.
-  Updated: 2026-11-15T00:02:21Z
+  Updated: 2026-12-23T16:15:46Z
   Vendor: Pro-Cut
   Product Type: Meat Grinder
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0858/7300/0754/files/pro-cut-kg-22w-ss-22-stainless-steel-1-hp-meat-grinder-5311064.jpg?v=1781360939
   Price: $1,990.00 USD
 - [Pro-Cut KMS-12 12" Gear Driven Deli Slicer - Commercial Grade | CulinaryProfis](https://culinaryprofis.com/products/pro-cut-kms-12-12-blade-gear-driven-slicer): Pro-Cut KMS-12 12" gear driven deli slicer. Commercial grade with precision slicing. Professional kitchen equipment.
-  Updated: 2026-11-15T00:02:21Z
+  Updated: 2026-12-23T16:15:48Z
   Vendor: Pro-Cut
   Product Type: Driven Slicer
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0858/7300/0754/files/pro-cut-kms-12-12-blade-gear-driven-slicer-4941622.jpg?v=1781360941
   Price: $1,879.00 USD
 - [Pro-Cut KG-32 #32 3 HP Meat Grinder - Heavy Duty Commercial | CulinaryProfis](https://culinaryprofis.com/products/pro-cut-kg-32-32-3-hp-meat-grinder): Pro-Cut KG-32 #32 meat grinder with 3 HP motor. Heavy-duty commercial grade for high-volume meat processing operations.
-  Updated: 2026-11-15T00:02:25Z
+  Updated: 2026-12-23T16:15:48Z
   Vendor: Pro-Cut
   Product Type: Meat Grinder
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0858/7300/0754/files/pro-cut-kg-32-32-3-hp-meat-grinder-1921934.jpg?v=1781360946
   Price: $3,671.00 USD
 - [Pro-Cut KMS-13 13" Gear Driven Deli Slicer - Commercial Grade | CulinaryProfis](https://culinaryprofis.com/products/pro-cut-kms-13-13-blade-gear-driven-slicer): Pro-Cut KMS-13 13" gear driven deli slicer. Commercial grade with precision slicing. Professional kitchen equipment.
-  Updated: 2026-11-15T00:02:25Z
+  Updated: 2026-12-23T07:37:29Z
   Vendor: Pro-Cut
   Product Type: Driven Slicer
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0858/7300/0754/files/pro-cut-kms-13-13-blade-gear-driven-slicer-6123344.jpg?v=1781360949
   Price: $2,262.00 USD
 - [Pro-Cut KG-32-MP #32 Single Phase Meat Grinder - Commercial | CulinaryProfis](https://culinaryprofis.com/products/pro-cut-kg-32-mp-32-single-phase-meat-grinder): Pro-Cut KG-32-MP #32 single phase meat grinder. Commercial grade for professional kitchens. Heavy-duty meat processing.
-  Updated: 2026-11-15T00:02:25Z
+  Updated: 2026-12-23T07:37:32Z
   Vendor: Pro-Cut
   Product Type: Meat Grinder
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0858/7300/0754/files/pro-cut-kg-32-mp-32-single-phase-meat-grinder-5826222.jpg?v=1781360950
   Price: $4,070.00 USD
 - [Pro-Cut KSP-116 1.5 HP Aluminum Band Saw - Commercial Meat Saw | CulinaryProfis](https://culinaryprofis.com/products/pro-cut-ksp-116-1-5-hp-aluminum-band-saw): Pro-Cut KSP-116 1.5 HP aluminum band saw. Commercial grade for cutting meat, bones. Professional butcher shop equipment.
-  Updated: 2026-12-20T18:25:48Z
+  Updated: 2026-12-23T16:15:49Z
   Vendor: Pro-Cut
   Product Type: Band Saw
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0858/7300/0754/files/pro-cut-ksp-116-15-hp-aluminum-band-saw-1153378.jpg?v=1781360954
   Price: $4,408.00 USD
 - [Pro-Cut KG‐22W‐XP‐SS #22 Stainless Steel Meat Grinder | CulinaryProfis](https://culinaryprofis.com/products/pro-cut-kg-22w-xp-ss-22-stainless-steel-meat-grinder): Pro-Cut KG‐22W‐XP‐SS #22 stainless steel meat grinder. High-performance commercial grade. Rust-resistant for professional use.
-  Updated: 2026-11-15T00:02:30Z
+  Updated: 2026-12-23T16:15:49Z
   Vendor: Pro-Cut
   Product Type: Meat Grinder
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0858/7300/0754/files/pro-cut-kg22wxpss-22-stainless-steel-meat-grinder-6192453.jpg?v=1781360959
   Price: $2,371.00 USD
 - [Pro-Cut KS-116 1.5 HP Stainless Steel Band Saw - Commercial | CulinaryProfis](https://culinaryprofis.com/products/pro-cut-ks-116-1-5-hp-stainless-steel-band-saw): Pro-Cut KS-116 1.5 HP stainless steel band saw. Commercial grade for cutting meat, bones. Professional butcher equipment.
-  Updated: 2026-12-20T18:25:47Z
+  Updated: 2026-12-23T16:15:51Z
   Vendor: Pro-Cut
   Product Type: Band Saw
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0858/7300/0754/files/pro-cut-ks-116-15-hp-stainless-steel-band-saw-3377792.jpg?v=1781360962
   Price: $7,508.00 USD
 - [Pro-Cut KS-120 3 HP 220V Stainless Steel Band Saw - Heavy Duty | CulinaryProfis](https://culinaryprofis.com/products/pro-cut-ks-120-3-hp-220v-stainless-steel-band-saw): Pro-Cut KS-120 3 HP 220V stainless steel band saw. Heavy-duty commercial grade for high-volume meat cutting operations.
-  Updated: 2026-12-20T18:25:47Z
+  Updated: 2026-12-23T07:37:33Z
   Vendor: Pro-Cut
   Product Type: Band Saw
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0858/7300/0754/files/pro-cut-ks-120-3-hp-220v-stainless-steel-band-saw-4045391.jpg?v=1781360965
   Price: $7,960.00 USD
 - [Pro-Cut KMG-32 7.5 HP Meat Mixer Grinder - Commercial Grade | CulinaryProfis](https://culinaryprofis.com/products/pro-cut-kmg-32-7-5-hp-meat-mixer-grinder): Pro-Cut KMG-32 7.5 HP meat mixer grinder. Heavy-duty commercial grade for mixing and grinding. Professional meat processing.
-  Updated: 2026-11-15T00:02:30Z
+  Updated: 2026-12-23T21:39:17Z
   Vendor: Pro-Cut
   Product Type: Mixer Grinder
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0858/7300/0754/files/pro-cut-kmg-32-75-hp-meat-mixer-grinder-2455676.jpg?v=1781360968
   Price: $11,079.00 USD
 - [Pro-Cut KG-32-XP #32 5 HP Meat Grinder - High Performance | CulinaryProfis](https://culinaryprofis.com/products/pro-cut-kg-32-xp-32-5-hp-meat-grinder): Pro-Cut KG-32-XP #32 5 HP meat grinder. High-performance commercial grade for heavy-duty meat processing operations.
-  Updated: 2026-11-15T00:02:30Z
+  Updated: 2026-12-23T21:39:45Z
   Vendor: Pro-Cut
   Product Type: Meat Grinder
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0858/7300/0754/files/pro-cut-kg-32-xp-32-5-hp-meat-grinder-4252177.jpg?v=1781360975
   Price: $5,067.00 USD
 - [Pro-Cut KS-116-V2 1.5 HP 220V Stainless Steel Band Saw | CulinaryProfis](https://culinaryprofis.com/products/pro-cut-ks-116-v2-1-5-hp-220v-stainless-steel-band-saw): Pro-Cut KS-116-V2 1.5 HP 220V stainless steel band saw. Commercial grade for cutting meat, bones. Professional equipment.
-  Updated: 2026-12-20T18:25:48Z
+  Updated: 2026-12-23T16:15:52Z
   Vendor: Pro-Cut
   Product Type: Band Saw
   Availability: Available
@@ -333,28 +333,28 @@
   Image: https://cdn.shopify.com/s/files/1/0858/7300/0754/files/omcan-usa-47418-trento-spiral-dough-mixers-9477422.png?v=1770508446
   Price: $4,719.65 USD
 - [Omcan Trento 13 in Gear-Driven Meat Slicer MS-IT-0330-C | CulinaryProfis](https://culinaryprofis.com/products/omcan-usa-38917-trento-meat-slicers): Trento MS-IT-0330-C 13 in gear-driven meat slicer, 0.47 HP, manual feed. NSF and cETLus . Made in Italy for professional kitchens.
-  Updated: 2026-11-15T00:02:57Z
+  Updated: 2026-12-25T21:53:23Z
   Vendor: OMCAN
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0858/7300/0754/files/omcan-usa-38917-trento-meat-slicers-3180636.png?v=1770508634
   Price: $8,108.21 USD
 - [Omcan Trento 14 in Horizontal Gear-Driven Meat Slicer | CulinaryProfis](https://culinaryprofis.com/products/omcan-usa-39631-trento-meat-slicers): Trento MS-IT-0350-H horizontal gear-driven meat slicer with 14 in blade and 0.4 HP motor. Made in Italy for butcher shops and delis.
-  Updated: 2026-11-15T00:02:55Z
+  Updated: 2026-12-25T21:53:23Z
   Vendor: OMCAN
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0858/7300/0754/files/omcan-usa-39631-trento-meat-slicers-9811679.png?v=1770508271
   Price: $8,717.76 USD
 - [Omcan Trento 12.3 in Horizontal Gear-Driven Meat Slicer | CulinaryProfis](https://culinaryprofis.com/products/omcan-usa-44006-trento-meat-slicers): Trento S Series MS-IT-0313-H horizontal meat slicer with 12.3 in gear-driven blade. Built in Italy for professional butchers.
-  Updated: 2026-11-15T00:02:55Z
+  Updated: 2026-12-25T21:53:23Z
   Vendor: OMCAN
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0858/7300/0754/files/omcan-usa-44006-trento-meat-slicers-8877265.png?v=1787690210
   Price: $5,047.03 USD
 - [Omcan 10839 Manual Dough Divider, 30 Piece, 6.6 lb | CulinaryProfis](https://culinaryprofis.com/products/omcan-usa-10839-dough-dividers-rounders): Omcan 10839 manual dough divider. Cuts up to 6.6 lb of dough into 30 even pieces in seconds, for rolls, buns and more.
-  Updated: 2026-11-15T00:02:55Z
+  Updated: 2026-12-23T07:37:34Z
   Vendor: OMCAN
   Product Type: 
   Availability: Available
@@ -396,21 +396,21 @@
   Image: https://cdn.shopify.com/s/files/1/0858/7300/0754/files/omcan-usa-47287-trento-spiral-dough-mixers-8534434.png?v=1770507909
   Price: $4,072.82 USD
 - [Omcan Trento 13 in Gear-Driven Meat Slicer MS-IT-0330-F | CulinaryProfis](https://culinaryprofis.com/products/omcan-usa-31438-trento-meat-slicers): Trento MS-IT-0330-F 13 in gear-driven meat slicer. Heavy-duty Italian slicer for delis, grocery stores and food service.
-  Updated: 2026-11-15T00:03:00Z
+  Updated: 2026-12-25T21:53:23Z
   Vendor: OMCAN
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0858/7300/0754/files/omcan-usa-31438-trento-meat-slicers-7470359.png?v=1770508329
   Price: $6,889.12 USD
 - [Omcan Trento 15 in Horizontal Gear-Driven Meat Slicer | CulinaryProfis](https://culinaryprofis.com/products/omcan-usa-38915-trento-meat-slicers): Trento S-Series MS-IT-0370-H 15 in horizontal gear-driven slicer, 2/5 HP, for fresh meat. cETLus . Made in Italy.
-  Updated: 2026-11-15T00:03:00Z
+  Updated: 2026-12-25T21:53:24Z
   Vendor: OMCAN
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0858/7300/0754/files/omcan-usa-38915-trento-meat-slicers-5644445.png?v=1787690210
   Price: $9,936.84 USD
 - [Omcan Trento 13 in Automatic Gear-Driven Meat Slicer | CulinaryProfis](https://culinaryprofis.com/products/omcan-usa-39477-trento-meat-slicers): Trento MS-IT-0330-N 13 in automatic gear-driven meat slicer, 2/3 HP, 120 V single phase. Made in Italy for busy food service.
-  Updated: 2026-12-20T18:25:46Z
+  Updated: 2026-12-25T21:53:24Z
   Vendor: OMCAN
   Product Type: 
   Availability: Available
@@ -424,7 +424,7 @@
   Image: https://cdn.shopify.com/s/files/1/0858/7300/0754/files/omcan-usa-44135-dough-sheeters-6382710.png?v=1770508566
   Price: $6,698.90 USD
 - [Omcan Trento 13 in Belt-Driven Meat Slicer, 0.5 HP | CulinaryProfis](https://culinaryprofis.com/products/omcan-usa-46163-trento-meat-slicers): Trento MS-IT-330-CE 13 in belt-driven slicer, 0.5 HP. Hard-chromed blade, built-in sharpener, anodized aluminum body. For busy delis.
-  Updated: 2026-11-15T00:03:04Z
+  Updated: 2026-12-25T21:53:24Z
   Vendor: OMCAN
   Product Type: 
   Availability: Available
@@ -438,7 +438,7 @@
   Image: https://cdn.shopify.com/s/files/1/0858/7300/0754/files/omcan-usa-48582-trento-dough-dividers-rounders-5819762.png?v=1787690210
   Price: $17,314.43 USD
 - [Omcan Trento 14.5 in Volano Flywheel Slicer, Semi-Automatic | CulinaryProfis](https://culinaryprofis.com/products/omcan-usa-47707-trento-meat-slicers): Trento MS-IT-0370-SA Volano flywheel slicer with 14.5 in chromium-plated blade. Semi-automatic and hand-built in Italy.
-  Updated: 2026-12-20T18:25:47Z
+  Updated: 2026-12-25T21:53:24Z
   Vendor: OMCAN
   Product Type: 
   Availability: Available
@@ -452,14 +452,14 @@
   Image: https://cdn.shopify.com/s/files/1/0858/7300/0754/files/omcan-usa-47582-trento-dough-dividers-rounders-6831053.png?v=1787690210
   Price: $16,763.58 USD
 - [Omcan Trento 14 in Belt-Driven Meat Slicer MS-IT-0350 | CulinaryProfis](https://culinaryprofis.com/products/omcan-usa-39583-trento-meat-slicers): Trento MS-IT-0350 14 in belt-driven meat slicer with built-in sharpener and 0 to 16 mm slice thickness. Heavy-duty electric slicer.
-  Updated: 2026-11-15T00:03:07Z
+  Updated: 2026-12-25T21:53:24Z
   Vendor: OMCAN
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0858/7300/0754/files/omcan-usa-39583-trento-meat-slicers-8803601.png?v=1787690210
   Price: $4,266.81 USD
 - [Omcan Trento 15 in Horizontal Meat Slicer, Red | CulinaryProfis](https://culinaryprofis.com/products/omcan-usa-49532-trento-meat-slicers): Trento MS-IT-0370-H-R horizontal meat slicer in red. 15 in gear-driven blade, manual feed. Made in Italy for butcher shops and meat rooms.
-  Updated: 2026-11-15T00:03:06Z
+  Updated: 2026-12-25T21:53:25Z
   Vendor: OMCAN
   Product Type: Meat Slicers
   Availability: Available
@@ -473,7 +473,7 @@
   Image: https://cdn.shopify.com/s/files/1/0858/7300/0754/files/omcan-usa-43560-planetary-mixers-2621194.png?v=1770507548
   Price: $3,164.29 USD
 - [Omcan Trento 12 in Automatic Belt-Driven Meat Slicer | CulinaryProfis](https://culinaryprofis.com/products/omcan-usa-13654-trento-meat-slicers): Trento MS-IT-0300-A 12 in automatic belt-driven slicer with dual motors and gravity feed. Built for high-volume kitchens.
-  Updated: 2026-11-15T00:03:10Z
+  Updated: 2026-12-25T21:53:25Z
   Vendor: OMCAN
   Product Type: 
   Availability: Available
@@ -487,7 +487,7 @@
   Image: https://cdn.shopify.com/s/files/1/0858/7300/0754/files/omcan-usa-48580-trento-dough-dividers-rounders-1817017.png?v=1787690211
   Price: $29,065.94 USD
 - [Omcan Trento 12 in Belt-Driven Meat Slicer, 0.5 HP | CulinaryProfis](https://culinaryprofis.com/products/omcan-usa-46162-trento-meat-slicers): Trento MS-IT-0300-CE 12 in belt-driven meat slicer with hard-chromed blade, 0.5 HP. CE . For delis, butcher shops and restaurants.
-  Updated: 2026-11-15T00:03:10Z
+  Updated: 2026-12-25T21:53:25Z
   Vendor: OMCAN
   Product Type: 
   Availability: Available
@@ -578,7 +578,7 @@
   Image: https://cdn.shopify.com/s/files/1/0858/7300/0754/files/omcan-usa-47580-trento-dough-dividers-rounders-5097401.png?v=1787690248
   Price: $28,515.09 USD
 - [Omcan Trento 14.5 in Automatic Volano Flywheel Slicer | CulinaryProfis](https://culinaryprofis.com/products/omcan-usa-47706-trento-meat-slicers): Trento OMAS Volano MS-IT-0370-A automatic flywheel slicer with 14.5 in blade. Classic Italian design, made in Italy.
-  Updated: 2026-12-20T18:25:47Z
+  Updated: 2026-12-25T21:53:25Z
   Vendor: OMCAN
   Product Type: 
   Availability: Available
@@ -592,7 +592,7 @@
   Image: https://cdn.shopify.com/s/files/1/0858/7300/0754/files/omcan-usa-48581-trento-dough-dividers-rounders-7066520.png?v=1787690248
   Price: $29,065.94 USD
 - [Omcan Countertop Reversible Dough Sheeter BE-CN-2083-CSS | CulinaryProfis](https://culinaryprofis.com/products/omcan-usa-42154-dough-sheeters): Omcan BE-CN-2083-CSS countertop reversible dough sheeter. Turns tough dough blocks into even sheets in seconds.
-  Updated: 2026-12-20T18:25:41Z
+  Updated: 2026-12-23T07:37:36Z
   Vendor: OMCAN
   Product Type: 
   Availability: Available
@@ -606,7 +606,7 @@
   Image: https://cdn.shopify.com/s/files/1/0858/7300/0754/files/omcan-usa-19999-planetary-mixers-8312599.png?v=1787690248
   Price: $17,569.72 USD
 - [Omcan Trento 14 in Belt-Driven Meat Slicer, Red | CulinaryProfis](https://culinaryprofis.com/products/omcan-usa-13637-trento-meat-slicers): Trento MS-IT-0350-L 14 in belt-driven meat slicer with manual gravity feed. Made in Italy for cafes, delis and light-duty kitchens.
-  Updated: 2026-11-15T00:03:26Z
+  Updated: 2026-12-25T21:53:26Z
   Vendor: OMCAN
   Product Type: Meat Slicers
   Availability: Available
@@ -809,28 +809,28 @@
   Image: https://cdn.shopify.com/s/files/1/0858/7300/0754/files/sirman-katana-6-1-hp-horizontal-bowl-chopper-10-lbs-capacity-40793058-6484010.jpg?v=1774200013
   Price: $5,069.00 USD
 - [Sirman LEONARDO 370 EVO BS2 TOP 15" Cured Meat Slicer | Straight Feed](https://culinaryprofis.com/products/sirman-16377108sna-leonardo-370-evo-bs2-top-15-full-size-straight-feed-slicer-for-cured-meat): Sirman LEONARDO 370 EVO BS2 TOP 15" cured meat slicer with double-feed carriage, straight feed, IP 67 controls. 120V commercial for delis and charcuterie.
-  Updated: 2026-11-15T00:03:52Z
+  Updated: 2026-12-24T02:29:44Z
   Vendor: Sirman
   Product Type: Meat Slicers
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0858/7300/0754/files/sirman-leonardo-370-evo-bs2-top-15-straight-feed-cured-meat-slicer-05-hp-16377108sna-2091578.jpg?v=1774199891
   Price: $4,901.00 USD
 - [Sirman GALILEO 350 EVO TOP 14" Heavy-Duty Deli Slicer | Aluminum Knobs](https://culinaryprofis.com/products/sirman-16354028sna-galileo-350-evo-top-14-blade-full-size-heavy-duty-deli-slicer-with-aluminum-knobs): Sirman GALILEO 350 EVO TOP 14" deli slicer with 0.55 HP motor, dual-stage cam, aluminum knobs, IP 67 controls. 120V commercial for retail delis.
-  Updated: 2026-11-15T00:03:57Z
+  Updated: 2026-12-25T01:34:30Z
   Vendor: Sirman
   Product Type: Meat Slicers
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0858/7300/0754/files/sirman-galileo-350-evo-top-14-heavy-duty-deli-slicer-055-hp-aluminum-knobs-16354028sna-2800374.jpg?v=1774199889
   Price: $4,604.00 USD
 - [Sirman PALLADIO 330 EVO Automec VV 13" Automatic Meat Slicer | Variable Speed](https://culinaryprofis.com/products/sirman-153349gubvfna-palladio-330-evo-automec-vv-13-blade-automatic-slicer-variable-speed): Sirman PALLADIO 330 EVO Automec VV 13" automatic meat slicer with variable speed, 10-speed control, auto-adjust technology. 120V commercial for high-volume.
-  Updated: 2026-11-15T00:03:52Z
+  Updated: 2026-12-24T02:29:46Z
   Vendor: Sirman
   Product Type: Meat Slicers
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0858/7300/0754/files/sirman-palladio-330-evo-automec-vv-13-automatic-meat-slicer-variable-speed-153349gubvfna-6757668.jpg?v=1774199956
   Price: $6,207.00 USD
 - [Sirman LEONARDO 370 EVO VCS TOP 15" Fresh Meat Slicer | Straight Feed](https://culinaryprofis.com/products/sirman-16377508sna-leonardo-370-evo-vcs-top-15-full-size-straight-feed-slicer-for-fresh-meat-made-to-order): Sirman LEONARDO 370 EVO VCS TOP 15" fresh meat slicer with double-feed carriage, straight feed, IP 67 controls. 120V commercial for meat departments.
-  Updated: 2026-11-15T00:03:52Z
+  Updated: 2026-12-24T02:29:47Z
   Vendor: Sirman
   Product Type: Meat Slicers
   Availability: Available
@@ -851,7 +851,7 @@
   Image: https://cdn.shopify.com/s/files/1/0858/7300/0754/files/sirman-biga-50-spiral-mixer.jpg?v=1787690325
   Price: $5,824.50 USD
 - [Sirman Palladio 330 EVO TOP Commercial Meat Slicer 13" | NSF ](https://culinaryprofis.com/products/sirman-15334528sna-palladio-330-evo-top-13-meat-slicer): Sirman Palladio 330 EVO TOP 13" commercial meat slicer. NSF , IP67 controls, 0.5 HP motor, zero blade exposure. Built for delis, restaurants & butcher shops.
-  Updated: 2026-11-15T00:03:55Z
+  Updated: 2026-12-24T02:29:49Z
   Vendor: Sirman
   Product Type: Meat Slicers
   Availability: Available
@@ -886,35 +886,35 @@
   Image: https://cdn.shopify.com/s/files/1/0858/7300/0754/files/sirman-40153006tna-is-25-idra-hydraulic-sausage-stuffer-220v-3phase-5233185.jpg?v=1774199949
   Price: $6,168.00 USD
 - [Sirman Mantegna 350 Commercial Meat Slicer 14" | Straight Feed Cured Meat](https://culinaryprofis.com/products/sirman-1535r2208sna-mantegna-350-bs-top-rossa-14-blade-straight-feed-slicer-for-cured-meat-red-finish): Sirman Mantegna 350 BS Top Rossa 14" straight-feed commercial meat slicer. NSF , IP67 controls, 0.5 HP motor. Built for delis, restaurants & butcher shops.
-  Updated: 2026-11-15T00:04:00Z
+  Updated: 2026-12-25T01:34:32Z
   Vendor: Sirman
   Product Type: Meat Slicers
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0858/7300/0754/files/sirman-mantegna-350-commercial-meat-slicer-14-straight-feed-cured-meat-red-finish-5123304.jpg?v=1774199837
   Price: $3,732.00 USD
 - [Sirman HERCULES 40 2 HP Spiral Dough Mixer 43 Qt | Commercial 220V](https://culinaryprofis.com/products/sirman-40874056-hercules-40-spiral-dough-mixer-220v): Sirman HERCULES 40 spiral dough mixer with 2 HP motor, 43 qt bowl, 71 lbs capacity. ETL  for commercial bakeries and pizzerias. 220V.
-  Updated: 2026-11-15T00:04:00Z
+  Updated: 2026-12-23T16:15:52Z
   Vendor: Sirman
   Product Type: Dough Mixers
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0858/7300/0754/files/sirman-hercules-40-2-hp-spiral-dough-mixer-43-qt-71-lbs-220v-40874056-1578844.jpg?v=1774199949
   Price: $3,792.00 USD
 - [Sirman Mantegna 350 Commercial Meat Slicer 14" | Fresh Meat Straight Feed](https://culinaryprofis.com/products/sirman-15352508sna-mantegna-350-vcs-top-14-blade-straight-feed-slicer-for-fresh-meat): Sirman Mantegna 350 VCS TOP 14" straight-feed commercial meat slicer for fresh meat. NSF , IP67 controls, 0.5 HP. Built for butcher shops & restaurants.
-  Updated: 2026-11-15T00:04:04Z
+  Updated: 2026-12-25T01:34:34Z
   Vendor: Sirman
   Product Type: Meat Slicers
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0858/7300/0754/files/sirman-mantegna-350-commercial-meat-slicer-14-straight-feed-fresh-meat-05-hp-1648416.jpg?v=1774199837
   Price: $3,531.00 USD
 - [Sirman P-ROLL 420/2 PLUS Dough Roller 250 pcs/hr | NSF  Countertop](https://culinaryprofis.com/products/sirman-40074228-p-roll-420-2-plus-dough-roller): Sirman P-ROLL 420/2 PLUS countertop dough roller with 0.33 HP motor, 250 pcs/hr output, non-stick rollers. NSF , stainless steel. 110V commercial.
-  Updated: 2026-11-15T00:04:04Z
+  Updated: 2026-12-23T16:15:54Z
   Vendor: Sirman
   Product Type: Dough Equipment
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0858/7300/0754/files/sirman-p-roll-4202-plus-033-hp-countertop-dough-roller-250-pcshr-40074228-5359888.jpg?v=1774199836
   Price: $2,977.00 USD
 - [Sirman P-ROLL 420/2 RP PLUS Dough Roller 250pcs/hr NSF | CulinaryProfis](https://culinaryprofis.com/products/sirman-40074258-p-roll-420-2-rp-plus-dough-roller): Sirman P-ROLL 420/2 RP PLUS countertop dough roller with 0.33 HP motor, 250 pcs/hr, non-stick rollers. NSF , stainless steel. 110V commercial.
-  Updated: 2026-11-15T00:04:05Z
+  Updated: 2026-12-23T16:15:54Z
   Vendor: Sirman
   Product Type: Dough Equipment
   Availability: Available
@@ -1103,7 +1103,7 @@
   Image: https://cdn.shopify.com/s/files/1/0858/7300/0754/files/ankarsrum-pasta-cutter-fettuccine-6mm-9200260.jpg?v=1774199771
   Price: $144.95 USD
 - [Pasta Roller Attachment - Smooth Lasagna Sheets](https://culinaryprofis.com/products/ankarsrum-pasta-roller-lasagna): Roll fresh pasta dough into even sheets with a premium pasta roller attachment ideal for lasagna, ravioli, and homemade pasta recipes.
-  Updated: 2026-11-15T00:04:37Z
+  Updated: 2026-12-23T16:15:54Z
   Vendor: Ankarsrum
   Product Type: Mixer Attachment
   Availability: Available
@@ -1117,7 +1117,7 @@
   Image: https://cdn.shopify.com/s/files/1/0858/7300/0754/files/3-additional-drums_920900044.jpg?v=1790792937
   Price: $129.95 USD
 - [Spaghetti Pasta Cutter - Fresh Homemade Pasta](https://culinaryprofis.com/products/ankarsrum-pasta-cutter-spaghetti-2mm): Make authentic 2mm spaghetti at home with a precision pasta cutter attachment that creates consistent strands for fresh, restaurant-quality meals.
-  Updated: 2026-11-15T00:04:35Z
+  Updated: 2026-12-23T16:15:55Z
   Vendor: Ankarsrum
   Product Type: Mixer Attachment
   Availability: Available
@@ -1152,7 +1152,7 @@
   Image: https://cdn.shopify.com/s/files/1/0858/7300/0754/files/0bfd73ab-ebe2-4d09-b0c5-3330746ac721_17302e31-18ca-4dd5-80ee-84708a2e6d14.jpg?v=1781256771
   Price: $1,736.00 USD
 - [Stand Mixer Beater Set - Complete Mixing Bundle](https://culinaryprofis.com/products/ankarsrum-premium-beater-set-bowl-complete): Upgrade your stand mixer with a premium beater set and bowl for effortless whipping, mixing, and baking with reliable everyday performance.
-  Updated: 2026-12-07T08:52:56Z
+  Updated: 2026-12-25T21:53:26Z
   Vendor: Ankarsrum
   Product Type: Mixer Accessories
   Availability: Available
@@ -1463,7 +1463,7 @@
   Image: https://cdn.shopify.com/s/files/1/0858/7300/0754/files/BakeMax-BMHBD01-36-Division-Hand-Bun-Divider.webp?v=1783789363
   Price: $6,275.00 USD
 - [BakeMax BMMDM01 Mini Dough Moulder – 2,000 Pcs/Hr, 1HP Motor](https://culinaryprofis.com/products/bakemax-bmmdm01-mini-dough-moulder-2-000-pcs-hr-1hp-motor): Streamline your artisan baking process with the BakeMax BMMDM01 Floor Model Electric Automatic Mini Dough Moulder — designed to deliver high-capacity.
-  Updated: 2026-12-20T18:25:39Z
+  Updated: 2026-12-23T07:37:38Z
   Vendor: BakeMax
   Product Type: 
   Availability: Available
@@ -1537,35 +1537,35 @@
     Image: https://cdn.shopify.com/s/files/1/0858/7300/0754/files/BakeMax-BMMSM12-Commercial-12-Inch-Gravity-Feed-Electric-Meat-Slicer.webp?v=1783789509
     Price: $1,975.00 USD
 - [BakeMax BMPM007 7-Qt Countertop Planetary Mixer – 5-Speed](https://culinaryprofis.com/products/bakemax-bmpm007-7-qt-countertop-planetary-mixer-5-speed): The BakeMax BMPM007 7-Quart Countertop Planetary Mixer is built for commercial-grade performance in a compact footprint. Perfect for small bakeries.
-  Updated: 2026-11-15T00:05:30Z
+  Updated: 2026-12-23T07:37:37Z
   Vendor: BakeMax
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0858/7300/0754/files/BakeMax-BMPM007-Countertop-7Qt-Planetary-Mixer.webp?v=1783789534
   Price: $3,095.00 USD
 - [BakeMax BMPM012 12-Qt 3-Speed Gear Driven Planetary Mixer](https://culinaryprofis.com/products/bakemax-bmpm012-12-qt-3-speed-gear-driven-planetary-mixer): Mix like a pro in any commercial kitchen with the BakeMax BMPM012 12-Quart Countertop Gear Driven Planetary Mixer. Built tough for daily demands, this.
-  Updated: 2026-11-15T00:05:30Z
+  Updated: 2026-12-23T07:37:39Z
   Vendor: BakeMax
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0858/7300/0754/files/BakeMax-BMPM012-Countertop-3-Speed-12Qt-Planetary-Mixer_1.webp?v=1783789541
   Price: $4,620.00 USD
 - [BakeMax BMPM020 20 Qt. Heavy Duty Floor Planetary Mixer – 3 Speed](https://culinaryprofis.com/products/bakemax-bmpm020-20-qt-heavy-duty-floor-planetary-mixer-3-speed): Upgrade your commercial kitchen with the BakeMax BMPM020 20 Qt. Planetary Mixer — a high-performance, gear-driven mixer built to tackle stiff doughs.
-  Updated: 2026-11-15T00:05:35Z
+  Updated: 2026-12-23T07:37:40Z
   Vendor: BakeMax
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0858/7300/0754/files/BakeMax-BMPM020-Floor-Model-3-Speed-20Qt-Planetary-Mixer.webp?v=1783789551
   Price: $6,875.00 USD
 - [BakeMax BMPM030 30 Qt Floor Model 3-Speed Planetary Mixer](https://culinaryprofis.com/products/bakemax-bmpm030-30-qt-floor-model-3-speed-planetary-mixer): BakeMax BMPM030 Commercial Floor Model 30 Qt Planetary Mixer – Gear Driven & Built to Perform
-  Updated: 2026-11-15T00:05:35Z
+  Updated: 2026-12-23T07:37:39Z
   Vendor: BakeMax
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0858/7300/0754/files/BakeMax-BMPM030-Floor-Model-3-Speed-30Qt-Planetary-Mixer-scaled.webp?v=1783789562
   Price: $11,095.00 USD
 - [BakeMax BMPM040 40Qt Commercial 3-Speed Floor Planetary Mixer](https://culinaryprofis.com/products/bakemax-bmpm040-40qt-commercial-3-speed-floor-planetary-mixer): Maximize performance, power, and precision with the BakeMax BMPM040, a gear-driven 40-quart commercial planetary mixer built for heavy-duty, high-volume.
-  Updated: 2026-11-15T00:05:35Z
+  Updated: 2026-12-23T07:37:42Z
   Vendor: BakeMax
   Product Type: 
   Availability: Available
@@ -1579,7 +1579,7 @@
   Image: https://cdn.shopify.com/s/files/1/0858/7300/0754/files/BakeMax-BMPM060-Floor-Model-4-Speed-60Qt-Planetary-Mixer.webp?v=1783789582
   Price: $27,135.00 USD
 - [BakeMax BMPM080 80 Qt Heavy-Duty Floor Planetary Mixer – 4-Speed,…](https://culinaryprofis.com/products/bakemax-bmpm080-80-qt-heavy-duty-floor-planetary-mixer-4-speed-4-hp): Take on your largest mixing tasks with the powerful and dependable BakeMax BMPM080 Floor Model Planetary Mixer. Built for heavy-duty commercial use, this.
-  Updated: 2026-11-15T00:05:35Z
+  Updated: 2026-12-23T07:37:43Z
   Vendor: BakeMax
   Product Type: 
   Availability: Available
@@ -1593,14 +1593,14 @@
   Image: https://cdn.shopify.com/s/files/1/0858/7300/0754/files/BakeMax-BMPM120-Floor-Model-4-Speed-120Qt-Planetary-Mixer.webp?v=1783789601
   Price: $59,022.00 USD
 - [BakeMax BMPM60B 60 Qt. Floor Model 3-Speed Planetary Mixer – Belt…](https://culinaryprofis.com/products/bakemax-bmpm60b-60-qt-floor-model-3-speed-planetary-mixer-belt-driven): Built to mix with power, precision, and consistency, the BakeMax BMPM60B Floor Model Planetary Mixer is your go-to solution for high-volume dough and.
-  Updated: 2026-11-15T00:05:40Z
+  Updated: 2026-12-23T07:37:43Z
   Vendor: BakeMax
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0858/7300/0754/files/BakeMax-BMPM060B-Floor-Model-3-Speed-60Qt-Planetary-Mixer_1.webp?v=1783789610
   Price: $24,590.00 USD
 - [BakeMax BMPME20 20 Qt Gear-Driven Planetary Mixer | 3-Speed Floor…](https://culinaryprofis.com/products/bakemax-bmpme20-20-qt-gear-driven-planetary-mixer-3-speed-floor-model): Maximize performance and consistency in your kitchen with the BakeMax BMPME20 Floor Model 20-Quart Planetary Mixer. Built tough for commercial use, this.
-  Updated: 2026-11-15T00:05:40Z
+  Updated: 2026-12-23T07:37:42Z
   Vendor: BakeMax
   Product Type: 
   Availability: Available
@@ -1643,7 +1643,7 @@
     Image: https://cdn.shopify.com/s/files/1/0858/7300/0754/files/sunmix-easy10-nero-profondo.jpg?v=1787690742
     Price: $2,640.00 USD
 - [Sunmix EVO6 Spiral Mixer | 8.5 Qt Touchscreen Dough Mixer](https://culinaryprofis.com/products/sunmix-evo6-8-5qt-spiral-mixer): Sunmix EVO6 Italian spiral dough mixer, 13 lb capacity, touchscreen, infrared temp sensor, LED bowl. In stock in 3 colors, ships from Miami, FL.
-  Updated: 2026-12-20T17:16:58Z
+  Updated: 2026-12-24T08:10:41Z
   Vendor: Sunmix
   Product Type: Spiral Dough Mixers
   Availability: Available
@@ -1733,7 +1733,7 @@
     Image: https://cdn.shopify.com/s/files/1/0858/7300/0754/files/sunmix-moon300-bianco-puro.jpg?v=1787690777
     Price: $4,510.00 USD
 - [Sunmix MOON 1000 Dough Rounder | 1 to 30 oz Dough Balls](https://culinaryprofis.com/products/sunmix-moon-1000-dough-rounder): Sunmix MOON 1000 automatic dough rounder. Dough balls from 1 oz (30 g) to 30 oz (850 g), pizza to bread loaves, four speeds, 110 V single phase. Made in Italy.
-  Updated: 2026-12-21T18:57:07Z
+  Updated: 2026-12-28T12:41:44Z
   Vendor: Sunmix
   Product Type: Dough Rounders
   Availability: Available
@@ -1741,15 +1741,15 @@
   - [Ruby Red (Rosso Rubino)](https://culinaryprofis.com/products/sunmix-moon-1000-dough-rounder?variant=51616595050802)
     Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/0858/7300/0754/files/sunmix-moon1000-rosso-rubino.jpg?v=1787690777
-    Price: $5,410.00 USD
+    Price: $5,690.00 USD
   - [Deep Black (Nero Profondo)](https://culinaryprofis.com/products/sunmix-moon-1000-dough-rounder?variant=51616595083570)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0858/7300/0754/files/sunmix-moon-30-1000g-dough-rounderballer-434435_3d9e75f6-3678-482e-b7b9-12d071940e52.jpg?v=1793136615
-    Price: $5,410.00 USD
+    Price: $5,690.00 USD
   - [Pure White (Bianco Puro)](https://culinaryprofis.com/products/sunmix-moon-1000-dough-rounder?variant=51616595116338)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0858/7300/0754/files/sunmix-moon1000-bianco-puro.jpg?v=1787690777
-    Price: $5,410.00 USD
+    Price: $5,690.00 USD
 - [Sunmix NOVA 15 Dough Divider | 15 Pieces Per Cycle](https://culinaryprofis.com/products/sunmix-nova-15-dough-divider): Sunmix NOVA 15 Italian dough divider. 15 equal larger pieces per stroke. Pairs with MOON rounders for a full dough line. In stock, ships from Miami, FL.
   Updated: 2026-12-20T17:17:00Z
   Vendor: Sunmix
@@ -1950,116 +1950,116 @@
     Image: https://cdn.shopify.com/s/files/1/0858/7300/0754/files/combo-nova-moon1000-w.jpg?v=1795118149
     Price: $12,641.00 USD
 - [TOP Shredder GS-1 Commercial Cheese Shredder | Made in USA](https://culinaryprofis.com/products/top-shredder-gs-1-commercial-cheese-shredder): TOP Shredder GS-1 commercial cheese shredder, made in Illinois. Shreds 25 to 50+ lbs (11 to 23 kg) of block cheese a minute. Five motors, seven blades, UL and NSF .
-  Updated: 2026-12-16T19:03:06Z
+  Updated: 2026-12-24T08:22:30Z
   Vendor: TOP Shredder
   Product Type: Cheese Shredders
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0858/7300/0754/files/top-shredder-gs-1-manual-cheese-shredder.jpg?v=1796558254
   - [1.5 HP, 115 V single phase / 3/32 in (2.4 mm)](https://culinaryprofis.com/products/top-shredder-gs-1-commercial-cheese-shredder?variant=68872793162034)
     Availability: Available
-    Price: $4,895.00 USD
+    Price: $4,500.00 USD
   - [1.5 HP, 115 V single phase / 5/32 in (4 mm)](https://culinaryprofis.com/products/top-shredder-gs-1-commercial-cheese-shredder?variant=68872793194802)
     Availability: Available
-    Price: $4,895.00 USD
+    Price: $4,500.00 USD
   - [1.5 HP, 115 V single phase / 3/16 in (4.8 mm)](https://culinaryprofis.com/products/top-shredder-gs-1-commercial-cheese-shredder?variant=68872793227570)
     Availability: Available
-    Price: $4,895.00 USD
+    Price: $4,500.00 USD
   - [1.5 HP, 115 V single phase / 1/4 in (6.4 mm)](https://culinaryprofis.com/products/top-shredder-gs-1-commercial-cheese-shredder?variant=68872793260338)
     Availability: Available
-    Price: $4,895.00 USD
+    Price: $4,500.00 USD
   - [1.5 HP, 115 V single phase / 5/16 in (7.9 mm)](https://culinaryprofis.com/products/top-shredder-gs-1-commercial-cheese-shredder?variant=68872793293106)
     Availability: Available
-    Price: $4,895.00 USD
+    Price: $4,500.00 USD
   - [1.5 HP, 115 V single phase / 1/2 in (12.7 mm)](https://culinaryprofis.com/products/top-shredder-gs-1-commercial-cheese-shredder?variant=68872793325874)
     Availability: Available
-    Price: $4,895.00 USD
+    Price: $4,500.00 USD
   - [1.5 HP, 115 V single phase / Grater](https://culinaryprofis.com/products/top-shredder-gs-1-commercial-cheese-shredder?variant=68872793358642)
     Availability: Available
-    Price: $4,895.00 USD
+    Price: $4,500.00 USD
   - [2 HP, 230 V single phase / 3/32 in (2.4 mm)](https://culinaryprofis.com/products/top-shredder-gs-1-commercial-cheese-shredder?variant=68872793391410)
     Availability: Available
-    Price: $5,495.00 USD
+    Price: $5,100.00 USD
   - [2 HP, 230 V single phase / 5/32 in (4 mm)](https://culinaryprofis.com/products/top-shredder-gs-1-commercial-cheese-shredder?variant=68872793424178)
     Availability: Available
-    Price: $5,495.00 USD
+    Price: $5,100.00 USD
   - [2 HP, 230 V single phase / 3/16 in (4.8 mm)](https://culinaryprofis.com/products/top-shredder-gs-1-commercial-cheese-shredder?variant=68872793456946)
     Availability: Available
-    Price: $5,495.00 USD
+    Price: $5,100.00 USD
   - [2 HP, 230 V single phase / 1/4 in (6.4 mm)](https://culinaryprofis.com/products/top-shredder-gs-1-commercial-cheese-shredder?variant=68872793489714)
     Availability: Available
-    Price: $5,495.00 USD
+    Price: $5,100.00 USD
   - [2 HP, 230 V single phase / 5/16 in (7.9 mm)](https://culinaryprofis.com/products/top-shredder-gs-1-commercial-cheese-shredder?variant=68872793522482)
     Availability: Available
-    Price: $5,495.00 USD
+    Price: $5,100.00 USD
   - [2 HP, 230 V single phase / 1/2 in (12.7 mm)](https://culinaryprofis.com/products/top-shredder-gs-1-commercial-cheese-shredder?variant=68872793555250)
     Availability: Available
-    Price: $5,495.00 USD
+    Price: $5,100.00 USD
   - [2 HP, 230 V single phase / Grater](https://culinaryprofis.com/products/top-shredder-gs-1-commercial-cheese-shredder?variant=68872793588018)
     Availability: Available
-    Price: $5,495.00 USD
+    Price: $5,100.00 USD
   - [2 HP, 208/230 V three phase / 3/32 in (2.4 mm)](https://culinaryprofis.com/products/top-shredder-gs-1-commercial-cheese-shredder?variant=68872793620786)
     Availability: Available
-    Price: $5,395.00 USD
+    Price: $5,000.00 USD
   - [2 HP, 208/230 V three phase / 5/32 in (4 mm)](https://culinaryprofis.com/products/top-shredder-gs-1-commercial-cheese-shredder?variant=68872793653554)
     Availability: Available
-    Price: $5,395.00 USD
+    Price: $5,000.00 USD
   - [2 HP, 208/230 V three phase / 3/16 in (4.8 mm)](https://culinaryprofis.com/products/top-shredder-gs-1-commercial-cheese-shredder?variant=68872793686322)
     Availability: Available
-    Price: $5,395.00 USD
+    Price: $5,000.00 USD
   - [2 HP, 208/230 V three phase / 1/4 in (6.4 mm)](https://culinaryprofis.com/products/top-shredder-gs-1-commercial-cheese-shredder?variant=68872793719090)
     Availability: Available
-    Price: $5,395.00 USD
+    Price: $5,000.00 USD
   - [2 HP, 208/230 V three phase / 5/16 in (7.9 mm)](https://culinaryprofis.com/products/top-shredder-gs-1-commercial-cheese-shredder?variant=68872793751858)
     Availability: Available
-    Price: $5,395.00 USD
+    Price: $5,000.00 USD
   - [2 HP, 208/230 V three phase / 1/2 in (12.7 mm)](https://culinaryprofis.com/products/top-shredder-gs-1-commercial-cheese-shredder?variant=68872793784626)
     Availability: Available
-    Price: $5,395.00 USD
+    Price: $5,000.00 USD
   - [2 HP, 208/230 V three phase / Grater](https://culinaryprofis.com/products/top-shredder-gs-1-commercial-cheese-shredder?variant=68872793817394)
     Availability: Available
-    Price: $5,395.00 USD
+    Price: $5,000.00 USD
   - [3 HP, 208/230 V three phase / 3/32 in (2.4 mm)](https://culinaryprofis.com/products/top-shredder-gs-1-commercial-cheese-shredder?variant=68872793850162)
     Availability: Available
-    Price: $5,695.00 USD
+    Price: $5,300.00 USD
   - [3 HP, 208/230 V three phase / 5/32 in (4 mm)](https://culinaryprofis.com/products/top-shredder-gs-1-commercial-cheese-shredder?variant=68872793882930)
     Availability: Available
-    Price: $5,695.00 USD
+    Price: $5,300.00 USD
   - [3 HP, 208/230 V three phase / 3/16 in (4.8 mm)](https://culinaryprofis.com/products/top-shredder-gs-1-commercial-cheese-shredder?variant=68872793915698)
     Availability: Available
-    Price: $5,695.00 USD
+    Price: $5,300.00 USD
   - [3 HP, 208/230 V three phase / 1/4 in (6.4 mm)](https://culinaryprofis.com/products/top-shredder-gs-1-commercial-cheese-shredder?variant=68872793948466)
     Availability: Available
-    Price: $5,695.00 USD
+    Price: $5,300.00 USD
   - [3 HP, 208/230 V three phase / 5/16 in (7.9 mm)](https://culinaryprofis.com/products/top-shredder-gs-1-commercial-cheese-shredder?variant=68872793981234)
     Availability: Available
-    Price: $5,695.00 USD
+    Price: $5,300.00 USD
   - [3 HP, 208/230 V three phase / 1/2 in (12.7 mm)](https://culinaryprofis.com/products/top-shredder-gs-1-commercial-cheese-shredder?variant=68872794014002)
     Availability: Available
-    Price: $5,695.00 USD
+    Price: $5,300.00 USD
   - [3 HP, 208/230 V three phase / Grater](https://culinaryprofis.com/products/top-shredder-gs-1-commercial-cheese-shredder?variant=68872794046770)
     Availability: Available
-    Price: $5,695.00 USD
+    Price: $5,300.00 USD
   - [5 HP, 208/230 V three phase / 3/32 in (2.4 mm)](https://culinaryprofis.com/products/top-shredder-gs-1-commercial-cheese-shredder?variant=68872794079538)
     Availability: Available
-    Price: $5,895.00 USD
+    Price: $5,500.00 USD
   - [5 HP, 208/230 V three phase / 5/32 in (4 mm)](https://culinaryprofis.com/products/top-shredder-gs-1-commercial-cheese-shredder?variant=68872794112306)
     Availability: Available
-    Price: $5,895.00 USD
+    Price: $5,500.00 USD
   - [5 HP, 208/230 V three phase / 3/16 in (4.8 mm)](https://culinaryprofis.com/products/top-shredder-gs-1-commercial-cheese-shredder?variant=68872794145074)
     Availability: Available
-    Price: $5,895.00 USD
+    Price: $5,500.00 USD
   - [5 HP, 208/230 V three phase / 1/4 in (6.4 mm)](https://culinaryprofis.com/products/top-shredder-gs-1-commercial-cheese-shredder?variant=68872794177842)
     Availability: Available
-    Price: $5,895.00 USD
+    Price: $5,500.00 USD
   - [5 HP, 208/230 V three phase / 5/16 in (7.9 mm)](https://culinaryprofis.com/products/top-shredder-gs-1-commercial-cheese-shredder?variant=68872794210610)
     Availability: Available
-    Price: $5,895.00 USD
+    Price: $5,500.00 USD
   - [5 HP, 208/230 V three phase / 1/2 in (12.7 mm)](https://culinaryprofis.com/products/top-shredder-gs-1-commercial-cheese-shredder?variant=68872794243378)
     Availability: Available
-    Price: $5,895.00 USD
+    Price: $5,500.00 USD
   - [5 HP, 208/230 V three phase / Grater](https://culinaryprofis.com/products/top-shredder-gs-1-commercial-cheese-shredder?variant=68872794276146)
     Availability: Available
-    Price: $5,895.00 USD
+    Price: $5,500.00 USD
 [List Continued](https://culinaryprofis.com/a/llms-agent/llms.txt?shop=4509aa-2.myshopify.com&type=PRODUCTS&cursor=eyJsYXN0X2lkIjoxNTU1MzM2MDk4NjQxOCwibGFzdF92YWx1ZSI6IjE1NTUzMzYwOTg2NDE4In0%3D)
 
 ## Collections
@@ -2083,7 +2083,7 @@
   Updated: 2026-11-27T20:13:14Z
   Total Products: 80
 - [Ankarsrum](https://culinaryprofis.com/collections/ankarsrum-original-stand-mixers-accessories): Shop stand mixer attachments and accessories including pasta tools, mixers, bowls, and food prep essentials designed to expand your kitchen capabilities.
-  Updated: 2026-11-27T20:13:14Z
+  Updated: 2026-12-25T09:53:19Z
   Total Products: 52
 - [Chef Favorites](https://culinaryprofis.com/collections/chef-favorites): Shop our curated Chef Favorites collection — top-rated commercial kitchen equipment trusted by culinary professionals. Free US shipping, no sales tax.
   Updated: 2026-11-27T20:13:14Z
@@ -2095,7 +2095,7 @@
   Updated: 2026-11-27T20:13:14Z
   Total Products: 112
 - [Best Sellers](https://culinaryprofis.com/collections/best-sellers): Discover our most loved products, chosen by customers who know quality. From powerful juicers and premium kitchen machines to efficient cooling and refrigeration solutions, these are the items our customers keep coming back to. Each product in this collection has earned its place through outstanding performance, reliability, and real customer reviews.
-  Updated: 2026-12-11T18:30:43Z
+  Updated: 2026-12-28T12:41:45Z
   Total Products: 37
 - [Google Shopping Selected Products](https://culinaryprofis.com/collections/google-shopping-selected-products)
   Updated: 2026-11-28T16:44:40Z
@@ -2107,7 +2107,7 @@
   Updated: 2026-11-27T20:13:15Z
   Total Products: 26
 - [Spiral Dough Mixers](https://culinaryprofis.com/collections/spiral-dough-mixers): Commercial spiral mixers for pizzerias and bakeries, led by Italian-built Sunmix countertop and floor models. Authorized US Sunmix dealer, shipped from Miami.
-  Updated: 2026-12-10T21:17:31Z
+  Updated: 2026-12-24T12:15:04Z
   Total Products: 50
 - [Meat Mixers & Grinders](https://culinaryprofis.com/collections/meat-mixers-grinders): Butcher-grade meat grinders and mixers from Pro-Cut and Sirman. Countertop to 7.5 HP mixer-grinders, with guidance on sizing and cleaning.
   Updated: 2026-11-27T20:13:15Z
@@ -2116,7 +2116,7 @@
   Updated: 2026-11-27T20:13:15Z
   Total Products: 6
 - [Dough Processing Equipment](https://culinaryprofis.com/collections/dough-processing-equipment): Commercial dough processing equipment from BakeMax, Omcan, Sirman, Axis and Ampto. Sheeters, dividers, rounders, presses and moulders explained.
-  Updated: 2026-12-11T18:30:43Z
+  Updated: 2026-12-28T12:41:45Z
   Total Products: 57
 - [Mixer Attachments & Accessories](https://culinaryprofis.com/collections/mixer-attachments-accessories): Genuine Ankarsrum attachments — pasta rollers and cutters, grain mill, mincer, vegetable cutter, ice cream maker, beaters and bowls.
   Updated: 2026-12-07T22:50:05Z
@@ -2128,10 +2128,10 @@
   Updated: 2026-11-27T20:13:15Z
   Total Products: 10
 - [-eligible (MIX5 — excludes Ankarsrum)](https://culinaryprofis.com/collections/-eligible-mix5-excludes-ankarsrum): Utility collection powering the MIX5  scope. Automatically contains every product whose vendor is not Ankarsrum (MAP-restricted). Do not delete while MIX5 references it.
-  Updated: 2026-12-11T18:30:43Z
+  Updated: 2026-12-28T12:41:45Z
   Total Products: 3950
 - [Sunmix Spiral Mixers & Dough Equipment](https://culinaryprofis.com/collections/sunmix): Shop every Sunmix mixer: EASY and EVO countertop spiral mixers on 110V, floor mixers and rounders. Authorized US dealer, shipped from Miami.
-  Updated: 2026-12-20T17:24:19Z
+  Updated: 2026-12-28T12:41:45Z
   Total Products: 33
 - [Meat Slicers](https://culinaryprofis.com/collections/meat-slicers): Commercial meat, cheese and bread slicers from the Italian makers we trust — Sirman, Omcan and Pro-Cut. From compact countertop slicers for delis and pizzerias to heavy-duty flywheel machines.
   Updated: 2026-11-27T20:13:15Z
@@ -2140,7 +2140,7 @@
   Updated: 2026-11-27T20:13:15Z
   Total Products: 15
 - [Dough Rounders & Dividers](https://culinaryprofis.com/collections/dough-rounders-dividers): Sunmix MOON dough rounders and NOVA dough dividers for pizzerias and bakeries. Even dough balls without the hand work. Authorized US Sunmix dealer.
-  Updated: 2026-12-11T18:30:43Z
+  Updated: 2026-12-28T12:41:45Z
   Total Products: 38
 - [Dough Sheeters & Presses](https://culinaryprofis.com/collections/dough-sheeters-presses): Dough sheeters and pizza dough presses for bakeries and pizzerias.
   Updated: 2026-11-27T20:13:15Z
@@ -2161,7 +2161,7 @@
   Updated: 2026-12-09T21:05:17Z
   Total Products: 4
 - [Sunmix EVO Line Digital Spiral Mixers](https://culinaryprofis.com/collections/sunmix-evo-line): Sunmix EVO6, EVO10, EVO15 and EVO20 countertop spiral mixers with touchscreen, 20-recipe memory and infrared dough temperature sensor. Made in Italy.
-  Updated: 2026-12-10T21:17:31Z
+  Updated: 2026-12-24T12:15:04Z
   Total Products: 4
 - [Sunmix Floor Spiral Mixers](https://culinaryprofis.com/collections/sunmix-floor-mixers): Sunmix floor spiral mixers for busy pizzerias — Top Line SUN40/50/60 and digital SMART40/50/60. 84 to 132 lbs of dough on single-phase 220V. Italian-built.
   Updated: 2026-12-04T12:18:58Z
@@ -2179,7 +2179,7 @@
   Updated: 2026-12-03T08:44:52Z
   Total Products: 3
 - [Google Feed - Mixers, Slicers and Dough Equipment](https://culinaryprofis.com/collections/google-shopping-mixers): Feed source for Google Shopping via Simprosys. Contains every ACTIVE product in the store: mixers, slicers, meat grinders, dough sheeters, dividers, rounders and moulders, plus attachments. Do not curate this by hand. If a product should not be advertised, set it to Draft in Shopify and it drops out of the feed on the next sync.
-  Updated: 2026-12-11T18:30:43Z
+  Updated: 2026-12-28T12:41:45Z
   Total Products: 3271
 - [ZZ DO NOT USE - abandoned feed test](https://culinaryprofis.com/collections/google-feed-all-active): Do not point any product feed at this collection. It was created in error on 10 Sep 2026 and matches every product in the store including drafts and archived items. Safe to delete.
   Updated: 2026-11-28T16:47:09Z
@@ -2215,16 +2215,16 @@
   Updated: 2026-12-03T10:13:19Z
   Total Products: 4
 - [110V Countertop Spiral Mixers](https://culinaryprofis.com/collections/110v-countertop-spiral-mixers): Spiral dough mixers that run on a normal 110 V outlet, 13 lbs (6 kg) to 33 lbs (15 kg) a batch. Made in Italy, no electrician needed.
-  Updated: 2026-12-10T21:17:31Z
+  Updated: 2026-12-24T12:15:04Z
   Total Products: 6
 - [Sunmix Combos](https://culinaryprofis.com/collections/black-friday-sunmix-combos): Sunmix mixer, divider and dough rounder combos. Delivered together, free curbside freight, made in Italy.
   Updated: 2026-12-07T12:16:43Z
   Total Products: 9
 - [TOP Shredder](https://culinaryprofis.com/collections/top-shredder): Shop TOP Shredder commercial cheese shredders and accessories at Culinary Professionals. Made in Illinois, UL and NSF .
-  Updated: 2026-12-07T11:40:24Z
+  Updated: 2026-12-25T08:07:05Z
   Total Products: 11
 - [Cheese Shredders](https://culinaryprofis.com/collections/cheese-shredders): Commercial cheese shredders for pizzerias and restaurants. Shred whole blocks of cheese in-house.
-  Updated: 2026-12-06T16:22:07Z
+  Updated: 2026-12-24T08:22:31Z
   Total Products: 3
 
 ## Blogs
@@ -2348,6 +2348,9 @@
     Updated: 2026-12-20T18:32:02Z
     Author: CulinaryProfis Editorial Team
     Tags: bread dough, spiral mixer, Sunmix
+  - [Meat Grinder vs Meat Mixer: Which Do You Need?](https://culinaryprofis.com/blogs/guides/meat-grinder-or-meat-mixer): Meat Grinder vs Meat Mixer: Which Do You Need?
+    Updated: 2026-12-25T08:04:07Z
+    Author: CulinaryProfis Editorial Team
 - [Recipes](https://culinaryprofis.com/blogs/recipes)
   - [How to Make Focaccia with a Sunmix Spiral Mixer](https://culinaryprofis.com/blogs/recipes/how-to-make-focaccia-with-a-sunmix-spiral-mixer): How to Make Focaccia with a Sunmix Spiral Mixer
     Updated: 2026-12-06T12:44:41Z
@@ -2378,12 +2381,12 @@
   Updated: 2026-11-13T19:43:54Z
 - [Return and Refund Policy](https://culinaryprofis.com/pages/return-and-refund-policy): At Culinary Profis, our priority is your satisfaction. We have designed this return and refund policy to ensure that you have a clear understanding...
   Updated: 2026-12-20T17:57:25Z
-- [Shipping Policy](https://culinaryprofis.com/pages/shipping-policy): Key Information Free Shipping: On parcel orders over $200 within the 48 contiguous states. Freight items are excluded, see below Order Cutoff: 5 PM...
-  Updated: 2026-12-20T17:57:26Z
+- [Shipping Policy](https://culinaryprofis.com/pages/shipping-policy): Key Information Shipping Cost: Shown at checkout before you pay. Some freight items are quoted after your order, see below Order Cutoff: 5 PM MST O...
+  Updated: 2026-12-25T09:53:28Z
 - [Billing Terms and Conditions](https://culinaryprofis.com/pages/biling-terms-and-conditions): Billing Terms and Conditions Secure Sockets Layer (128-Bit SSL Security)At Culinary Profis, your security is our priority. Our website uses Secure ...
   Updated: 2026-08-17T07:24:47Z
 - [Payment Policy](https://culinaryprofis.com/pages/payment-policy): Accepted Payments:We accept the following forms of payment: Credit cards (Visa, MasterCard, American Express, and Discover) Debit cards Shop Pay Go...
-  Updated: 2026-11-28T11:57:45Z
+  Updated: 2026-12-25T09:53:27Z
 - [Disclaimer](https://culinaryprofis.com/pages/disclaimer-1): DISCLAIMER Last updated January 15, 2024 WEBSITE DISCLAIMER The information provided by JM & HUBER VENTURES LLC ("we," "us," or "our") on https://w...
   Updated: 2024-07-04T14:00:09Z
 - [Privacy Policy](https://culinaryprofis.com/pages/privacy-policy-1): Last updated: January 15, 2025 This Privacy Policy describes how Culinary Profis (the "Site", "we", "us", or "our") collects, uses, and discloses y...
@@ -2422,7 +2425,7 @@
 ## Policies
 
 - [Privacy Policy](https://culinaryprofis.com/policies/privacy-policy)
-  Updated: 2026-12-15T17:07:34Z
+  Updated: 2026-12-24T00:41:05Z
 - [Shipping Policy](https://culinaryprofis.com/policies/shipping-policy)
   Updated: 2026-12-20T17:55:19Z
 - [Refund Policy](https://culinaryprofis.com/policies/refund-policy)
