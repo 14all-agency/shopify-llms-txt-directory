@@ -29,12 +29,12 @@ Kundservice: customerservice@gaitline.com
 - Timezone: Europe/Stockholm
 - Created At: 2022-09-16T10:15:55Z
 - Contact Email: customerservice@gaitline.com
-- Updated At: 2026-12-22T00:54:01.132Z
+- Updated At: 2026-12-29T01:04:00.907Z
 
 ## Products
 
 - [Track Knit - marinblå | Skor på nätet | GaitLine](https://gaitline.se/products/track-knit-navy-white): GaitLine Track Knit mörkblå: Idealiska för utflykter, jobb, aktiviteter och dagligt bruk. Unik SGL-teknologi ger bra dämpning och komfort på asfalt och betong. Köp nu
-  Updated: 2026-12-21T13:58:57Z
+  Updated: 2026-12-28T17:19:41Z
   Vendor: Gaitline
   Product Type: Shoes
   Availability: Available
@@ -226,7 +226,7 @@ Kundservice: customerservice@gaitline.com
     Availability: Not Available
     Price: 2 199,00 kr SEK
 - [Sinober TRX - mosgrön/svart | Skor på nätet | GaitLine](https://gaitline.se/products/sinober-trx-yeti-black): GaitLine Sinober TRX skor i mosgrön: Norsk SGL-teknologi, premium, mocka med gummiförstärkning. Tål väder och vind, TRX-sula för stabilt grepp. Köp nu
-  Updated: 2026-12-17T13:25:26Z
+  Updated: 2026-12-28T10:04:51Z
   Vendor: Gaitline
   Product Type: Shoes
   Availability: Available
@@ -406,47 +406,47 @@ Kundservice: customerservice@gaitline.com
     Availability: Not Available
     Price: 1 999,00 kr SEK
 - [Track Lthr - vit | Skor på nätet | GaitLine | Skinnskor](https://gaitline.se/products/track-lthr-white-white-white): GaitLine Track Lthr, vit: Klassisk, elegant skinnsko med perfekt passform. Norsk SGL-teknologi för bra dämpning och stöd, idealisk för hårda underlag. Kolla in alla
-  Updated: 2026-12-17T14:09:03Z
+  Updated: 2026-12-28T18:16:16Z
   Vendor: Gaitline
   Product Type: Shoes
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0626/9580/1008/products/Track-Leather-White-White-White-1.jpg?v=1664438347
   - [White/White/White / 36](https://gaitline.se/products/track-lthr-white-white-white?variant=42037475442864)
     Availability: Available
-    Price: 2 099,00 kr SEK
+    Price: 1 049,50 kr SEK
   - [White/White/White / 36.5](https://gaitline.se/products/track-lthr-white-white-white?variant=42037475475632)
     Availability: Not Available
-    Price: 2 099,00 kr SEK
+    Price: 1 049,50 kr SEK
   - [White/White/White / 37.5](https://gaitline.se/products/track-lthr-white-white-white?variant=42037475508400)
     Availability: Available
-    Price: 2 099,00 kr SEK
+    Price: 1 049,50 kr SEK
   - [White/White/White / 38](https://gaitline.se/products/track-lthr-white-white-white?variant=42037475541168)
     Availability: Available
-    Price: 2 099,00 kr SEK
+    Price: 1 049,50 kr SEK
   - [White/White/White / 38.5](https://gaitline.se/products/track-lthr-white-white-white?variant=42037475573936)
     Availability: Available
-    Price: 2 099,00 kr SEK
+    Price: 1 049,50 kr SEK
   - [White/White/White / 39](https://gaitline.se/products/track-lthr-white-white-white?variant=42037475606704)
     Availability: Available
-    Price: 2 099,00 kr SEK
+    Price: 1 049,50 kr SEK
   - [White/White/White / 40](https://gaitline.se/products/track-lthr-white-white-white?variant=42037475639472)
     Availability: Available
-    Price: 2 099,00 kr SEK
+    Price: 1 049,50 kr SEK
   - [White/White/White / 40.5](https://gaitline.se/products/track-lthr-white-white-white?variant=42037475672240)
     Availability: Available
-    Price: 2 099,00 kr SEK
+    Price: 1 049,50 kr SEK
   - [White/White/White / 41](https://gaitline.se/products/track-lthr-white-white-white?variant=42037475705008)
     Availability: Available
-    Price: 2 099,00 kr SEK
+    Price: 1 049,50 kr SEK
   - [White/White/White / 42](https://gaitline.se/products/track-lthr-white-white-white?variant=42037475737776)
     Availability: Available
-    Price: 2 099,00 kr SEK
+    Price: 1 049,50 kr SEK
   - [White/White/White / 42.5](https://gaitline.se/products/track-lthr-white-white-white?variant=43260345122992)
     Availability: Available
-    Price: 2 099,00 kr SEK
+    Price: 1 049,50 kr SEK
   - [White/White/White / 43](https://gaitline.se/products/track-lthr-white-white-white?variant=43260345155760)
     Availability: Available
-    Price: 2 099,00 kr SEK
+    Price: 1 049,50 kr SEK
 - [Silver Mid TRX - djupbrun | Vinterskor på nätet | GaitLine](https://gaitline.se/products/silver-mid-trx-root-white): GaitLine Silver Mid vinterskor, djupbrun. Bekväm, varm vintersko med mockaovandel för vattenresistens, foder, PU-dämpning, SGL-teknologi och TRX-sula. Köp nu
   Updated: 2026-12-16T22:49:03Z
   Vendor: Gaitline
@@ -508,7 +508,7 @@ Kundservice: customerservice@gaitline.com
     Availability: Not Available
     Price: 2 399,00 kr SEK
 - [Sinober TRX - zebra/vit | Skor på nätet | GaitLine](https://gaitline.se/products/sinober-trx-zebra-white-specles): GaitLine Sinober TRX skor zebra/vit: Norsk SGL-teknologi, premium, läder med gummiförstärkning. Tål väder och vind, TRX-sula för stabilt grepp. Köp nu
-  Updated: 2026-12-16T22:49:03Z
+  Updated: 2026-12-28T10:35:17Z
   Vendor: Gaitline
   Product Type: Shoes
   Availability: Available
@@ -760,7 +760,7 @@ Kundservice: customerservice@gaitline.com
     Availability: Not Available
     Price: 2 199,00 kr SEK
 - [Silver Mid TRX - mörkbrun | Vinterskor på nätet | GaitLine](https://gaitline.se/products/silver-mid-trx-dk-brown-white-specles): GaitLine Silver Mid vinterskor, mörkbrun. Bekväm, varm vintersko med skinnovandel för vattenresistens, foder, PU-dämpning, SGL-teknologi och TRX-sula. Köp nu
-  Updated: 2026-12-16T22:49:07Z
+  Updated: 2026-12-23T18:17:25Z
   Vendor: Gaitline
   Product Type: Shoes
   Availability: Available
@@ -820,125 +820,125 @@ Kundservice: customerservice@gaitline.com
     Availability: Not Available
     Price: 2 399,00 kr SEK
 - [Skor för breda fötter – Advance PRO | Gaitline](https://gaitline.se/products/advance-pro-black-white): Advance PRO är vår bredaste sneaker, med 4 mm extra utrymme i framfoten. Dämpning och stöd för dig som står och går hela dagen. Fri frakt över 1 500 kr.
-  Updated: 2026-12-16T22:49:07Z
+  Updated: 2026-12-28T19:55:36Z
   Vendor: Gaitline
   Product Type: Shoes
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0626/9580/1008/products/Advance-PRO-Black-White-1.jpg?v=1664439210
   - [Black/White / 36](https://gaitline.se/products/advance-pro-black-white?variant=42037516861616)
     Availability: Available
-    Price: 2 399,00 kr SEK
+    Price: 719,70 kr SEK
   - [Black/White / 36.5](https://gaitline.se/products/advance-pro-black-white?variant=42037516894384)
     Availability: Not Available
-    Price: 2 399,00 kr SEK
+    Price: 719,70 kr SEK
   - [Black/White / 37.5](https://gaitline.se/products/advance-pro-black-white?variant=42037516927152)
     Availability: Available
-    Price: 2 399,00 kr SEK
+    Price: 719,70 kr SEK
   - [Black/White / 38](https://gaitline.se/products/advance-pro-black-white?variant=42037516959920)
     Availability: Available
-    Price: 2 399,00 kr SEK
+    Price: 719,70 kr SEK
   - [Black/White / 38.5](https://gaitline.se/products/advance-pro-black-white?variant=42037516992688)
     Availability: Not Available
-    Price: 2 399,00 kr SEK
+    Price: 719,70 kr SEK
   - [Black/White / 39](https://gaitline.se/products/advance-pro-black-white?variant=42037517025456)
     Availability: Not Available
-    Price: 2 399,00 kr SEK
+    Price: 719,70 kr SEK
   - [Black/White / 40](https://gaitline.se/products/advance-pro-black-white?variant=42037517058224)
-    Availability: Available
-    Price: 2 399,00 kr SEK
+    Availability: Not Available
+    Price: 719,70 kr SEK
   - [Black/White / 40.5](https://gaitline.se/products/advance-pro-black-white?variant=42037517090992)
-    Availability: Available
-    Price: 2 399,00 kr SEK
+    Availability: Not Available
+    Price: 719,70 kr SEK
   - [Black/White / 41](https://gaitline.se/products/advance-pro-black-white?variant=42037517123760)
     Availability: Not Available
-    Price: 2 399,00 kr SEK
+    Price: 719,70 kr SEK
   - [Black/White / 42](https://gaitline.se/products/advance-pro-black-white?variant=42037517156528)
     Availability: Not Available
-    Price: 2 399,00 kr SEK
+    Price: 719,70 kr SEK
   - [Black/White / 42.5](https://gaitline.se/products/advance-pro-black-white?variant=42037517189296)
     Availability: Not Available
-    Price: 2 399,00 kr SEK
+    Price: 719,70 kr SEK
   - [Black/White / 43](https://gaitline.se/products/advance-pro-black-white?variant=42037517222064)
     Availability: Not Available
-    Price: 2 399,00 kr SEK
+    Price: 719,70 kr SEK
   - [Black/White / 44](https://gaitline.se/products/advance-pro-black-white?variant=42037517254832)
     Availability: Not Available
-    Price: 2 399,00 kr SEK
+    Price: 719,70 kr SEK
   - [Black/White / 44.5](https://gaitline.se/products/advance-pro-black-white?variant=42037517287600)
     Availability: Not Available
-    Price: 2 399,00 kr SEK
+    Price: 719,70 kr SEK
   - [Black/White / 45](https://gaitline.se/products/advance-pro-black-white?variant=42037517320368)
     Availability: Not Available
-    Price: 2 399,00 kr SEK
+    Price: 719,70 kr SEK
   - [Black/White / 45.5](https://gaitline.se/products/advance-pro-black-white?variant=42037517353136)
     Availability: Not Available
-    Price: 2 399,00 kr SEK
+    Price: 719,70 kr SEK
   - [Black/White / 46](https://gaitline.se/products/advance-pro-black-white?variant=42037517385904)
     Availability: Not Available
-    Price: 2 399,00 kr SEK
+    Price: 719,70 kr SEK
   - [Black/White / 47](https://gaitline.se/products/advance-pro-black-white?variant=42037517418672)
     Availability: Not Available
-    Price: 2 399,00 kr SEK
+    Price: 719,70 kr SEK
 - [Kikut TRX - mörkbrun/ | Vinterskor på nätet | GaitLine](https://gaitline.se/products/kikut-trx-dk-brown-vanilla-specles): GaitLine Kikut TRX skor brun: marknadens mest bekväma vinterskor. Patenterad SGL-teknologi, varm isolering, mockaskinn och kraftig sula för grepp. Köp nu.
-  Updated: 2026-12-16T22:49:08Z
+  Updated: 2026-12-28T07:00:37Z
   Vendor: Gaitline
   Product Type: Shoes
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0626/9580/1008/products/Kikut-TRX-Dk-Brown-Vanilla-Specles-1.jpg?v=1664439239
   - [DK Brown/Vanilla/Specles / 36](https://gaitline.se/products/kikut-trx-dk-brown-vanilla-specles?variant=42037518074032)
     Availability: Available
-    Price: 2 499,00 kr SEK
+    Price: 749,70 kr SEK
   - [DK Brown/Vanilla/Specles / 36.5](https://gaitline.se/products/kikut-trx-dk-brown-vanilla-specles?variant=42037518106800)
     Availability: Available
-    Price: 2 499,00 kr SEK
+    Price: 749,70 kr SEK
   - [DK Brown/Vanilla/Specles / 37.5](https://gaitline.se/products/kikut-trx-dk-brown-vanilla-specles?variant=42037518139568)
     Availability: Available
-    Price: 2 499,00 kr SEK
+    Price: 749,70 kr SEK
   - [DK Brown/Vanilla/Specles / 38](https://gaitline.se/products/kikut-trx-dk-brown-vanilla-specles?variant=42037518172336)
-    Availability: Available
-    Price: 2 499,00 kr SEK
+    Availability: Not Available
+    Price: 749,70 kr SEK
   - [DK Brown/Vanilla/Specles / 38.5](https://gaitline.se/products/kikut-trx-dk-brown-vanilla-specles?variant=42037518205104)
     Availability: Not Available
-    Price: 2 499,00 kr SEK
+    Price: 749,70 kr SEK
   - [DK Brown/Vanilla/Specles / 39](https://gaitline.se/products/kikut-trx-dk-brown-vanilla-specles?variant=42037518237872)
     Availability: Not Available
-    Price: 2 499,00 kr SEK
+    Price: 749,70 kr SEK
   - [DK Brown/Vanilla/Specles / 40](https://gaitline.se/products/kikut-trx-dk-brown-vanilla-specles?variant=42037518270640)
     Availability: Not Available
-    Price: 2 499,00 kr SEK
+    Price: 749,70 kr SEK
   - [DK Brown/Vanilla/Specles / 40.5](https://gaitline.se/products/kikut-trx-dk-brown-vanilla-specles?variant=42037518303408)
     Availability: Not Available
-    Price: 2 499,00 kr SEK
+    Price: 749,70 kr SEK
   - [DK Brown/Vanilla/Specles / 41](https://gaitline.se/products/kikut-trx-dk-brown-vanilla-specles?variant=42037518336176)
     Availability: Not Available
-    Price: 2 499,00 kr SEK
+    Price: 749,70 kr SEK
   - [DK Brown/Vanilla/Specles / 42](https://gaitline.se/products/kikut-trx-dk-brown-vanilla-specles?variant=42037518368944)
     Availability: Not Available
-    Price: 2 499,00 kr SEK
+    Price: 749,70 kr SEK
   - [DK Brown/Vanilla/Specles / 42.5](https://gaitline.se/products/kikut-trx-dk-brown-vanilla-specles?variant=42037518401712)
     Availability: Not Available
-    Price: 2 499,00 kr SEK
+    Price: 749,70 kr SEK
   - [DK Brown/Vanilla/Specles / 43](https://gaitline.se/products/kikut-trx-dk-brown-vanilla-specles?variant=42037518434480)
     Availability: Not Available
-    Price: 2 499,00 kr SEK
+    Price: 749,70 kr SEK
   - [DK Brown/Vanilla/Specles / 44](https://gaitline.se/products/kikut-trx-dk-brown-vanilla-specles?variant=42037518467248)
     Availability: Not Available
-    Price: 2 499,00 kr SEK
+    Price: 749,70 kr SEK
   - [DK Brown/Vanilla/Specles / 44.5](https://gaitline.se/products/kikut-trx-dk-brown-vanilla-specles?variant=42037518500016)
     Availability: Not Available
-    Price: 2 499,00 kr SEK
+    Price: 749,70 kr SEK
   - [DK Brown/Vanilla/Specles / 45](https://gaitline.se/products/kikut-trx-dk-brown-vanilla-specles?variant=42037518532784)
     Availability: Not Available
-    Price: 2 499,00 kr SEK
+    Price: 749,70 kr SEK
   - [DK Brown/Vanilla/Specles / 45.5](https://gaitline.se/products/kikut-trx-dk-brown-vanilla-specles?variant=42037518565552)
     Availability: Not Available
-    Price: 2 499,00 kr SEK
+    Price: 749,70 kr SEK
   - [DK Brown/Vanilla/Specles / 46](https://gaitline.se/products/kikut-trx-dk-brown-vanilla-specles?variant=42037518598320)
     Availability: Not Available
-    Price: 2 499,00 kr SEK
+    Price: 749,70 kr SEK
   - [DK Brown/Vanilla/Specles / 47](https://gaitline.se/products/kikut-trx-dk-brown-vanilla-specles?variant=42037518631088)
     Availability: Not Available
-    Price: 2 499,00 kr SEK
+    Price: 749,70 kr SEK
 - [Tracer TRX WP - svart | Vattentäta skor på nätet | GaitLine](https://gaitline.se/products/tracer-trx-wp-black-black-charcoal): Tracer TRX WP svarta skor GaitLine. Patenterad teknologi, vattentätt membran och PU-förstärkningar. Bra dämpning och ankelstöd. Perfekt för höst och vinter. Köp nu
   Updated: 2026-12-16T22:49:08Z
   Vendor: Gaitline
@@ -1000,7 +1000,7 @@ Kundservice: customerservice@gaitline.com
     Availability: Not Available
     Price: 2 399,00 kr SEK
 - [World Cup PRO - svart/vit | Skor på nätet | GaitLine](https://gaitline.se/products/world-cup-pro-black-white): GaitLine World Cup PRO skor - Svart/Vit: innovativ SGL-teknologi för topprestanda. Ignite PRO-material, lätt, andas, bra dämpning, idealisk för asfalt. Köp nu
-  Updated: 2026-12-21T07:00:17Z
+  Updated: 2026-12-28T10:32:36Z
   Vendor: Gaitline
   Product Type: Shoes
   Availability: Available
@@ -1060,7 +1060,7 @@ Kundservice: customerservice@gaitline.com
     Availability: Not Available
     Price: 2 399,00 kr SEK
   - [Black/White / 47.5](https://gaitline.se/products/world-cup-pro-black-white?variant=43884267307184)
-    Availability: Available
+    Availability: Not Available
     Price: 2 399,00 kr SEK
 - [Track Lthr - ljusbeige | Skor på nätet | GaitLine | Skinnskor](https://gaitline.se/products/track-lthr-tan-vanilla-gold): GaitLine Track Lthr, beige: Klassisk, elegant skinnsko med perfekt passform. Norsk SGL-teknologi för bra dämpning och stöd, idealisk för hårda underlag. Kolla in alla
   Updated: 2026-12-16T22:49:09Z
@@ -1165,7 +1165,7 @@ Kundservice: customerservice@gaitline.com
     Availability: Not Available
     Price: 2 199,00 kr SEK
 - [World Cup PRO - Svart/Svart | Skor på nätet | GaitLine](https://gaitline.se/products/world-cup-pro-black-black-black): GaitLine World Cup PRO skor - Helsvart: innovativ SGL-teknologi för topprestanda. Ignite PRO-material, lätt, andas, bra dämpning, idealisk för asfalt. Köp nu
-  Updated: 2026-12-21T13:16:40Z
+  Updated: 2026-12-28T17:09:56Z
   Vendor: Gaitline
   Product Type: Shoes
   Availability: Available
@@ -1225,10 +1225,10 @@ Kundservice: customerservice@gaitline.com
     Availability: Not Available
     Price: 2 399,00 kr SEK
   - [Black/Black/Black / 47.5](https://gaitline.se/products/world-cup-pro-black-black-black?variant=44195490005168)
-    Availability: Available
+    Availability: Not Available
     Price: 2 399,00 kr SEK
 - [Track Lthr - lDjup brun | Skor på nätet | GaitLine | Skinnskor](https://gaitline.se/products/track-lthr-deep-tan-white-gold): GaitLine Track Lthr, Djup brun: Klassisk, elegant skinnsko med perfekt passform. Norsk SGL-teknologi för bra dämpning och stöd, idealisk för hårda underlag. Kolla alla
-  Updated: 2026-12-16T22:49:12Z
+  Updated: 2026-12-28T10:04:51Z
   Vendor: Gaitline
   Product Type: Shoes
   Availability: Available
@@ -1237,10 +1237,10 @@ Kundservice: customerservice@gaitline.com
     Availability: Available
     Price: 2 099,00 kr SEK
   - [Deep Tan/White/Gold / 36.5](https://gaitline.se/products/track-lthr-deep-tan-white-gold?variant=42708759609520)
-    Availability: Available
+    Availability: Not Available
     Price: 2 099,00 kr SEK
   - [Deep Tan/White/Gold / 37.5](https://gaitline.se/products/track-lthr-deep-tan-white-gold?variant=42708759642288)
-    Availability: Available
+    Availability: Not Available
     Price: 2 099,00 kr SEK
   - [Deep Tan/White/Gold / 38](https://gaitline.se/products/track-lthr-deep-tan-white-gold?variant=42708759675056)
     Availability: Available
@@ -1288,7 +1288,7 @@ Kundservice: customerservice@gaitline.com
     Availability: Not Available
     Price: 2 099,00 kr SEK
 - [Flow SP Sandal - svart | Sandaler online | GaitLine](https://gaitline.se/products/flow-sp-sandal-black-black-black): GaitLine Flow SP Sandal i svart. Sulan har innovativ SGL-teknologi för topp prestanda. Sandal för både korta promenader och långa sträckor. Slitstarkt material. Köp nu
-  Updated: 2026-12-16T22:49:12Z
+  Updated: 2026-12-28T13:57:37Z
   Vendor: Gaitline
   Product Type: Sandals
   Availability: Available
@@ -1327,7 +1327,7 @@ Kundservice: customerservice@gaitline.com
     Availability: Available
     Price: 1 999,00 kr SEK
 - [Lunar Lite - svart | Skor på nätet | GaitLine](https://gaitline.se/products/lunar-lite-black-black-black): GaitLine Lunar Lite - svart: vår lättaste och mest luftiga sko. Innovativ SGL-teknologi för topp prestanda. Material som andas, bra dämpning, perfekt för asfalt. Köp nu.
-  Updated: 2026-12-21T13:34:25Z
+  Updated: 2026-12-28T09:15:07Z
   Vendor: Gaitline
   Product Type: Shoes
   Availability: Available
@@ -1390,7 +1390,7 @@ Kundservice: customerservice@gaitline.com
     Availability: Available
     Price: 2 199,00 kr SEK
 - [Haven LX Sandal - helsvart | Sandaler online | GaitLine](https://gaitline.se/products/haven-lx-sandal-black-black-black): GaitLine Haven LX Sandal i svart. Sulan har innovativ norsk SGL-teknologi för topp prestanda. Sandal för både korta promenader och långa sträckor. Slitstarkt material. Köp nu
-  Updated: 2026-12-21T13:36:35Z
+  Updated: 2026-12-28T15:42:27Z
   Vendor: Gaitline
   Product Type: Sandals
   Availability: Available
@@ -1420,7 +1420,7 @@ Kundservice: customerservice@gaitline.com
     Availability: Available
     Price: 2 199,00 kr SEK
 - [Advance Lite – helvit | Lätt, luftig och stödjande sneaker | Gaitline](https://gaitline.se/products/advance-lite-white-white-white): Sneakern Advance Lite i vit från Gaitline är lätt, luftig och stilren. Sulan har patenterad norsk teknologi som balanserar foten och kroppen optimalt. Fri frakt över 1 500 kr
-  Updated: 2026-12-21T13:29:26Z
+  Updated: 2026-12-23T10:20:26Z
   Vendor: Gaitline
   Product Type: Shoes
   Availability: Available
@@ -1483,70 +1483,70 @@ Kundservice: customerservice@gaitline.com
     Availability: Available
     Price: 2 299,00 kr SEK
 - [Gaitline Lunar Lite – Lättviktssneaker för vardagen](https://gaitline.se/products/lunar-lite-ebony-black-silver-white): Lunar Lite balanserar kroppen steg för steg, dag efter dag. Andningsbart mesh och Sensory Gaitline Technology™ för korta och långa distanser. Fri frakt över 1500 kr.
-  Updated: 2026-12-17T10:23:36Z
+  Updated: 2026-12-28T22:14:26Z
   Vendor: Gaitline
   Product Type: Shoes
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0626/9580/1008/files/Lunar-Lite-Ebony-Black-Silver-White-1_d5d3c2f0-1400-42e9-902d-1b7725962cb8.jpg?v=1707476566
   - [Ebony/Black/Silver/White / 36](https://gaitline.se/products/lunar-lite-ebony-black-silver-white?variant=43171525525680)
     Availability: Available
-    Price: 2 199,00 kr SEK
+    Price: 1 099,50 kr SEK
   - [Ebony/Black/Silver/White / 36.5](https://gaitline.se/products/lunar-lite-ebony-black-silver-white?variant=43171525558448)
     Availability: Available
-    Price: 2 199,00 kr SEK
+    Price: 1 099,50 kr SEK
   - [Ebony/Black/Silver/White / 37.5](https://gaitline.se/products/lunar-lite-ebony-black-silver-white?variant=43171525591216)
     Availability: Available
-    Price: 2 199,00 kr SEK
+    Price: 1 099,50 kr SEK
   - [Ebony/Black/Silver/White / 38](https://gaitline.se/products/lunar-lite-ebony-black-silver-white?variant=43171525623984)
     Availability: Available
-    Price: 2 199,00 kr SEK
+    Price: 1 099,50 kr SEK
   - [Ebony/Black/Silver/White / 38.5](https://gaitline.se/products/lunar-lite-ebony-black-silver-white?variant=43171525656752)
     Availability: Available
-    Price: 2 199,00 kr SEK
+    Price: 1 099,50 kr SEK
   - [Ebony/Black/Silver/White / 39](https://gaitline.se/products/lunar-lite-ebony-black-silver-white?variant=43171525689520)
     Availability: Available
-    Price: 2 199,00 kr SEK
+    Price: 1 099,50 kr SEK
   - [Ebony/Black/Silver/White / 40](https://gaitline.se/products/lunar-lite-ebony-black-silver-white?variant=43171525722288)
     Availability: Available
-    Price: 2 199,00 kr SEK
+    Price: 1 099,50 kr SEK
   - [Ebony/Black/Silver/White / 40.5](https://gaitline.se/products/lunar-lite-ebony-black-silver-white?variant=43171525755056)
     Availability: Available
-    Price: 2 199,00 kr SEK
+    Price: 1 099,50 kr SEK
   - [Ebony/Black/Silver/White / 41](https://gaitline.se/products/lunar-lite-ebony-black-silver-white?variant=43171525787824)
-    Availability: Available
-    Price: 2 199,00 kr SEK
+    Availability: Not Available
+    Price: 1 099,50 kr SEK
   - [Ebony/Black/Silver/White / 42](https://gaitline.se/products/lunar-lite-ebony-black-silver-white?variant=43171525820592)
     Availability: Not Available
-    Price: 2 199,00 kr SEK
+    Price: 1 099,50 kr SEK
   - [Ebony/Black/Silver/White / 42.5](https://gaitline.se/products/lunar-lite-ebony-black-silver-white?variant=43171525853360)
     Availability: Not Available
-    Price: 2 199,00 kr SEK
+    Price: 1 099,50 kr SEK
   - [Ebony/Black/Silver/White / 43](https://gaitline.se/products/lunar-lite-ebony-black-silver-white?variant=43171525886128)
     Availability: Not Available
-    Price: 2 199,00 kr SEK
+    Price: 1 099,50 kr SEK
   - [Ebony/Black/Silver/White / 44](https://gaitline.se/products/lunar-lite-ebony-black-silver-white?variant=43171525918896)
-    Availability: Available
-    Price: 2 199,00 kr SEK
+    Availability: Not Available
+    Price: 1 099,50 kr SEK
   - [Ebony/Black/Silver/White / 44.5](https://gaitline.se/products/lunar-lite-ebony-black-silver-white?variant=43171525951664)
     Availability: Available
-    Price: 2 199,00 kr SEK
+    Price: 1 099,50 kr SEK
   - [Ebony/Black/Silver/White / 45](https://gaitline.se/products/lunar-lite-ebony-black-silver-white?variant=43171525984432)
     Availability: Not Available
-    Price: 2 199,00 kr SEK
+    Price: 1 099,50 kr SEK
   - [Ebony/Black/Silver/White / 45.5](https://gaitline.se/products/lunar-lite-ebony-black-silver-white?variant=43171526017200)
     Availability: Not Available
-    Price: 2 199,00 kr SEK
+    Price: 1 099,50 kr SEK
   - [Ebony/Black/Silver/White / 46](https://gaitline.se/products/lunar-lite-ebony-black-silver-white?variant=43171526049968)
     Availability: Not Available
-    Price: 2 199,00 kr SEK
+    Price: 1 099,50 kr SEK
   - [Ebony/Black/Silver/White / 47](https://gaitline.se/products/lunar-lite-ebony-black-silver-white?variant=43171526082736)
     Availability: Not Available
-    Price: 2 199,00 kr SEK
+    Price: 1 099,50 kr SEK
   - [Ebony/Black/Silver/White / 47.5](https://gaitline.se/products/lunar-lite-ebony-black-silver-white?variant=43884207702192)
-    Availability: Available
-    Price: 2 199,00 kr SEK
+    Availability: Not Available
+    Price: 1 099,50 kr SEK
 - [Gaitline Lunar Lite – Lättviktssneaker för vardagen](https://gaitline.se/products/lunar-lite-white-white-white): Lunar Lite balanserar kroppen steg för steg, dag efter dag. Andningsbart mesh och Sensory Gaitline Technology™ för korta och långa distanser. Fri frakt över 1500 kr.
-  Updated: 2026-12-18T15:46:56Z
+  Updated: 2026-12-27T19:17:27Z
   Vendor: Gaitline
   Product Type: Shoes
   Availability: Available
@@ -1609,7 +1609,7 @@ Kundservice: customerservice@gaitline.com
     Availability: Available
     Price: 2 199,00 kr SEK
 - [Flow SP Sandal - vit | Sandaler online | GaitLine](https://gaitline.se/products/flow-sp-sandal-white-white-lunar): GaitLine Flow SP Sandal i vit. Sulan har innovativ SGL-teknologi för topp prestanda. Sandal för både korta promenader och långa sträckor. Slitstarkt material. Köp nu
-  Updated: 2026-12-16T22:49:14Z
+  Updated: 2026-12-27T11:32:35Z
   Vendor: Gaitline
   Product Type: Sandals
   Availability: Available
@@ -1816,7 +1816,7 @@ Kundservice: customerservice@gaitline.com
     Availability: Not Available
     Price: 2 299,00 kr SEK
 - [Advance Lite – Svart | Lätt, luftig och stödjande sneaker | Gaitline](https://gaitline.se/products/advance-lite-black-black-black): Sneakern Advance Lite i Svart från Gaitline är lätt, luftig och stilren. Sulan har patenterad norsk teknologi som balanserar foten och kroppen optimalt. Fri frakt över 1 500 kr.
-  Updated: 2026-12-16T22:49:15Z
+  Updated: 2026-12-22T11:21:16Z
   Vendor: Gaitline
   Product Type: Shoes
   Availability: Available
@@ -1879,7 +1879,7 @@ Kundservice: customerservice@gaitline.com
     Availability: Available
     Price: 2 299,00 kr SEK
 - [Gravel Lite WP - Black/Black/Black](https://gaitline.se/products/gravel-lite-wp-black-black-black): Stad. Natur. Oavsett. Gravel Lite är utvecklad för dig som inte låter vädret bestämma. Vattentät, lätt och redo för allt – från stadens gator till grusvägar, från vardag till helg. Sensory Gaitline Technology™ håller kroppen i balans oavsett underlag. Du väljer inte mellan stil och funktion. Med Gaitline får du båda.
-  Updated: 2026-12-17T15:13:57Z
+  Updated: 2026-12-27T22:55:11Z
   Vendor: Gaitline
   Product Type: Shoes
   Availability: Available
@@ -1942,68 +1942,68 @@ Kundservice: customerservice@gaitline.com
     Availability: Available
     Price: 2 499,00 kr SEK
 - [Kikut Lite - DK Brown/Vanilla/Specles](https://gaitline.se/products/kikut-lite-dk-brown-vanilla-specles): Kikut Lite har en modern design med inspiration hämtad från den klassiska fjällstöveln. Överdelen är tillverkad i en vacker mocka. Insidan av skon är fodrad med ett lätt syntetmaterial med hög isolering så att du håller dig varm på fötterna. Tungan sys med extra flikar för att förhindra att vatten och snö kommer in i skon. Sulan har ett extra starkt mönster för bra grepp på hala och våta ytor. En fantastisk vinterstövel som passar lika bra i staden som i bergen. Vi rekommenderar regelbunden impregnering av den här skon för att bibehålla dess vattenavvisande funktion. Färg: DK Brown/Vanilla/Speckles
-  Updated: 2026-12-21T13:29:11Z
+  Updated: 2026-12-28T21:52:36Z
   Vendor: Gaitline
   Product Type: Shoes
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0626/9580/1008/files/GaitLine2024-08-28_011.jpg?v=1727081390
   - [DK Brown/Vanilla/Specles / 36](https://gaitline.se/products/kikut-lite-dk-brown-vanilla-specles?variant=43828048101552)
     Availability: Available
-    Price: 2 799,00 kr SEK
+    Price: 1 679,40 kr SEK
   - [DK Brown/Vanilla/Specles / 36.5](https://gaitline.se/products/kikut-lite-dk-brown-vanilla-specles?variant=43828048134320)
     Availability: Available
-    Price: 2 799,00 kr SEK
+    Price: 1 679,40 kr SEK
   - [DK Brown/Vanilla/Specles / 37.5](https://gaitline.se/products/kikut-lite-dk-brown-vanilla-specles?variant=43828048167088)
     Availability: Available
-    Price: 2 799,00 kr SEK
+    Price: 1 679,40 kr SEK
   - [DK Brown/Vanilla/Specles / 38](https://gaitline.se/products/kikut-lite-dk-brown-vanilla-specles?variant=43828048199856)
     Availability: Available
-    Price: 2 799,00 kr SEK
+    Price: 1 679,40 kr SEK
   - [DK Brown/Vanilla/Specles / 38.5](https://gaitline.se/products/kikut-lite-dk-brown-vanilla-specles?variant=43828048232624)
     Availability: Not Available
-    Price: 2 799,00 kr SEK
+    Price: 1 679,40 kr SEK
   - [DK Brown/Vanilla/Specles / 39](https://gaitline.se/products/kikut-lite-dk-brown-vanilla-specles?variant=43828048265392)
-    Availability: Available
-    Price: 2 799,00 kr SEK
+    Availability: Not Available
+    Price: 1 679,40 kr SEK
   - [DK Brown/Vanilla/Specles / 40](https://gaitline.se/products/kikut-lite-dk-brown-vanilla-specles?variant=43828048298160)
     Availability: Not Available
-    Price: 2 799,00 kr SEK
+    Price: 1 679,40 kr SEK
   - [DK Brown/Vanilla/Specles / 40.5](https://gaitline.se/products/kikut-lite-dk-brown-vanilla-specles?variant=43828048330928)
-    Availability: Available
-    Price: 2 799,00 kr SEK
+    Availability: Not Available
+    Price: 1 679,40 kr SEK
   - [DK Brown/Vanilla/Specles / 41](https://gaitline.se/products/kikut-lite-dk-brown-vanilla-specles?variant=43828048363696)
     Availability: Available
-    Price: 2 799,00 kr SEK
+    Price: 1 679,40 kr SEK
   - [DK Brown/Vanilla/Specles / 42](https://gaitline.se/products/kikut-lite-dk-brown-vanilla-specles?variant=43828048396464)
     Availability: Available
-    Price: 2 799,00 kr SEK
+    Price: 1 679,40 kr SEK
   - [DK Brown/Vanilla/Specles / 42.5](https://gaitline.se/products/kikut-lite-dk-brown-vanilla-specles?variant=43828048429232)
     Availability: Available
-    Price: 2 799,00 kr SEK
+    Price: 1 679,40 kr SEK
   - [DK Brown/Vanilla/Specles / 43](https://gaitline.se/products/kikut-lite-dk-brown-vanilla-specles?variant=43828048462000)
-    Availability: Available
-    Price: 2 799,00 kr SEK
+    Availability: Not Available
+    Price: 1 679,40 kr SEK
   - [DK Brown/Vanilla/Specles / 44](https://gaitline.se/products/kikut-lite-dk-brown-vanilla-specles?variant=43828048494768)
     Availability: Available
-    Price: 2 799,00 kr SEK
+    Price: 1 679,40 kr SEK
   - [DK Brown/Vanilla/Specles / 44.5](https://gaitline.se/products/kikut-lite-dk-brown-vanilla-specles?variant=43828048527536)
     Availability: Available
-    Price: 2 799,00 kr SEK
+    Price: 1 679,40 kr SEK
   - [DK Brown/Vanilla/Specles / 45](https://gaitline.se/products/kikut-lite-dk-brown-vanilla-specles?variant=43828048560304)
     Availability: Available
-    Price: 2 799,00 kr SEK
+    Price: 1 679,40 kr SEK
   - [DK Brown/Vanilla/Specles / 45.5](https://gaitline.se/products/kikut-lite-dk-brown-vanilla-specles?variant=43828048593072)
     Availability: Available
-    Price: 2 799,00 kr SEK
+    Price: 1 679,40 kr SEK
   - [DK Brown/Vanilla/Specles / 46](https://gaitline.se/products/kikut-lite-dk-brown-vanilla-specles?variant=43828048625840)
     Availability: Available
-    Price: 2 799,00 kr SEK
+    Price: 1 679,40 kr SEK
   - [DK Brown/Vanilla/Specles / 47](https://gaitline.se/products/kikut-lite-dk-brown-vanilla-specles?variant=43828048658608)
     Availability: Available
-    Price: 2 799,00 kr SEK
+    Price: 1 679,40 kr SEK
   - [DK Brown/Vanilla/Specles / 47.5](https://gaitline.se/products/kikut-lite-dk-brown-vanilla-specles?variant=43828048691376)
     Availability: Available
-    Price: 2 799,00 kr SEK
+    Price: 1 679,40 kr SEK
 - [Silver Mid TRX 2.0 - Wheat/Wheat/Natural](https://gaitline.se/products/silver-mid-trx-2-0-wheat-wheat-natural): Silver Mid TRX är den ultimata vinterskon. Med sin ovandel i mjukt läder och ett fodrat innerskikt håller den dina fötter komfortabla och varma även i kallt väder. Yttersulan har uppgraderats med ett nytt mönster och en mjukare gummiblandning, som ger mycket bra grepp på alla typer av underlag - särskilt på våta, hårda ytor som till exempel gatsten och plattor. Trots att detta är en robust vintersko känns skon lätt och bekväm på foten. Vi rekommenderar regelbunden impregnering av den här skon för att bibehålla dess vattenavvisande funktion. Färg: Wheat/Wheat/Natural
   Updated: 2026-12-21T10:23:55Z
   Vendor: Gaitline
@@ -2131,7 +2131,7 @@ Kundservice: customerservice@gaitline.com
     Availability: Not Available
     Price: 2 799,00 kr SEK
 - [Tracer Lite WP - Black/Black/Black](https://gaitline.se/products/tracer-lite-wp-black-black-black): Tracer Lite har förbättrad yttersula för bra grepp. Tracer Lite har ett vattentätt membran som säkerställer att dina fötter håller sig torra i alla väderförhållanden. Ovandelen är gjord av ett slitstarkt Cordura mesh-material med extra PU-förstärkning i häl och tå. Mellansålen har vårt nya IGNITE sålskum som är lätt och ger fantastisk dämpning. Med ett specialdesignat yttersulsmönster och en mjukare gummiblandning ger det en unik greppförmåga även på krävande underlag i fjällen eller på våta hårda underlag i staden. Plösen och hälkappan har ett extra lager skum så att du inte känner tryck mot foten när du snörar på dig kängorna. Det medelhöga skaftet ger dig god stabilitet i fotleden oavsett vilket underlag du rör dig på. Tracer Lite WP är en perfekt höst- och vintersko som tål turer i terräng samtidigt som den trivs bra i urbana miljöer. Vi rekommenderar regelbunden impregnering av den här skon för att bibehålla dess vattenavvisande funktion. Färg: Black/Black/Black
-  Updated: 2026-12-20T18:57:41Z
+  Updated: 2026-12-28T13:57:26Z
   Vendor: Gaitline
   Product Type: Shoes
   Availability: Available
@@ -2257,7 +2257,7 @@ Kundservice: customerservice@gaitline.com
     Availability: Not Available
     Price: 2 399,00 kr SEK
 - [World Cup PRO - White/White/White](https://gaitline.se/products/world-cup-pro-white-white-white): World Cup PRO är vår topmodell med maximal respons och demping, perfekt för dig som står och går i timmar. Den är också idealisk för återhämtning och långa dagar, och är bland våra bredaste modeller för extra komfort. Den kombinerar slitstark kvalitet med överlägsen stötdämpning, tack vare vår patenterade SGL-teknologi och IGNITE PRO skum i mellansålen, som säkerställer låg vikt och lång hållbarhet. Häl och mellansula är förstärkta med TPU för god stabilitet, medan den ventilerande, 3D-strickade överlägget ger elasticitet och komfort. Designad för att tåla 12 timmar i rörelse är denna sko perfekt för idrottare, vårdpersonal, butikspersonal och andra som behöver pålitliga, stödjande skor för långa arbetspass. Färg: White/White/White
-  Updated: 2026-12-21T13:29:25Z
+  Updated: 2026-12-28T13:22:57Z
   Vendor: Gaitline
   Product Type: Shoes
   Availability: Available
@@ -2311,7 +2311,7 @@ Kundservice: customerservice@gaitline.com
     Availability: Available
     Price: 2 399,00 kr SEK
   - [White/White/White / 46](https://gaitline.se/products/world-cup-pro-white-white-white?variant=43828053082288)
-    Availability: Not Available
+    Availability: Available
     Price: 2 399,00 kr SEK
   - [White/White/White / 47](https://gaitline.se/products/world-cup-pro-white-white-white?variant=43828053115056)
     Availability: Available
@@ -2320,14 +2320,14 @@ Kundservice: customerservice@gaitline.com
     Availability: Not Available
     Price: 2 399,00 kr SEK
 - [Cleaning Kit](https://gaitline.se/products/cleaning-kit): Cleaning Kit från Springyard är en praktisk allt-i-ett-lösning för effektiv skovård. Satsen innehåller en vattenbaserad och miljövänlig rengöringsgel som avlägsnar ingrodd smuts och ger skorna en fräsch doft, samtidigt som den förlänger livslängden. Den passar för alla typer av material och är helt PFAS-fri. Rengöringsborsten är tillverkad av 100% bok med fast syntetisk borst, perfekt för att hantera både ingrodd smuts och smutsiga sulor. Den slitstarka mikrofiberduken kan tvättas och har en praktisk ögla för enkel förvaring. Detta set ger dig allt du behöver för att hålla dina skor rena och fina, oavsett material. Perfekt för dig som vill ta hand om dina skor på ett skonsamt och effektivt sätt!
-  Updated: 2026-12-16T22:49:19Z
+  Updated: 2026-12-28T18:29:06Z
   Vendor: Gaitline
   Product Type: Cleaning
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0626/9580/1008/files/510301_springyard_active_cleaning_kit_0-1200x1200.jpg?v=1736419684
   Price: 189,00 kr SEK
 - [SportGrip Runsafe broddar](https://gaitline.se/products/sportgrip-runsafe-brodder): Springyard SportGrip är helfotsbroddar med 3M-reflex som ger dig extra säkerhet i mörkret, perfekt för både promenader och löpning på snö, is och dåligt vinterföre. Broddarna har  utbytbara dubbar i slitstarkt volframkarbid – fyra under framfoten och två under hälen – för att säkra bra grepp på hala underlag. Broddarna är tillverkade i slitstark naturgummi som ger en tät passform, och de sitter bra även vid intensiv användning, vilket gör dem idealiska för både långa promenader och snabba löprundor. SportGrip-broddarna är enkla att ta av och på, och passar de flesta skor. OBS: Observera att naturgummit kan färga av sig på ljusa skor, och vi rekommenderar att undvika användning på barmark för att minska slitage. Detta är det perfekta valet för dig som vill upprätthålla aktiviteten på vinterföre – oavsett om du går eller springer.
-  Updated: 2026-12-16T22:49:19Z
+  Updated: 2026-12-27T10:50:25Z
   Vendor: Springyard
   Product Type: Various
   Availability: Available
@@ -2405,7 +2405,7 @@ Kundservice: customerservice@gaitline.com
     Availability: Not Available
     Price: 2 299,00 kr SEK
 - [Gaitline Nova Lite – Klassisk sneaker i mocka](https://gaitline.se/products/nova-lite-bamboo-leaf-vanilla): Nova Lite i mocka och mesh med Sensory Gaitline Technology™. Retrostil för vardagen – utvecklad för dig som vill ha båda. Fri frakt över 1500 kr.
-  Updated: 2026-12-16T22:49:19Z
+  Updated: 2026-12-27T11:05:46Z
   Vendor: Gaitline
   Product Type: Shoes
   Availability: Available
@@ -2465,7 +2465,7 @@ Kundservice: customerservice@gaitline.com
     Availability: Not Available
     Price: 2 299,00 kr SEK
 - [Gaitline Nova Lite – Klassisk sneaker i mocka](https://gaitline.se/products/nova-lite-earth-canteen-vanilla): Nova Lite i mocka och mesh med Sensory Gaitline Technology™. Retrostil för vardagen – utvecklad för dig som vill ha båda. Fri frakt över 1500 kr.
-  Updated: 2026-12-16T22:49:20Z
+  Updated: 2026-12-27T09:05:46Z
   Vendor: Gaitline
   Product Type: Shoes
   Availability: Available
@@ -2588,7 +2588,7 @@ Kundservice: customerservice@gaitline.com
     Availability: Not Available
     Price: 2 399,00 kr SEK
 - [World Cup PRO - Olive Oak/Vanilla/White](https://gaitline.se/products/world-cup-pro-olive-oak-vanilla-white): World Cup PRO är vår topmodell med maximal respons och demping, perfekt för dig som står och går i timmar. Den är också idealisk för återhämtning och långa dagar, och är bland våra bredaste modeller för extra komfort. Den kombinerar slitstark kvalitet med överlägsen stötdämpning, tack vare vår patenterade SGL-teknologi och IGNITE PRO skum i mellansålen, som säkerställer låg vikt och lång hållbarhet. Häl och mellansula är förstärkta med TPU för god stabilitet, medan den ventilerande, 3D-strickade överlägget ger elasticitet och komfort. Designad för att tåla 12 timmar i rörelse är denna sko perfekt för idrottare, vårdpersonal, butikspersonal och andra som behöver pålitliga, stödjande skor för långa arbetspass. Färg: Olive Oak/Vanilla/White
-  Updated: 2026-12-16T22:49:20Z
+  Updated: 2026-12-28T08:15:52Z
   Vendor: Gaitline
   Product Type: Shoes
   Availability: Available
@@ -2651,7 +2651,7 @@ Kundservice: customerservice@gaitline.com
     Availability: Not Available
     Price: 2 399,00 kr SEK
 - [Lunar Lite - Blue Monument/White](https://gaitline.se/products/lunar-lite-blue-monument-white): Upplev Gaitlines lättaste och mest andningsbara sneaker — perfekt för en aktiv vardag. Vår bästsäljande sko är utformad för att klara både korta och långa sträckor. Den har utmärkt andningsförmåga, idealisk för varma dagar. Med en ovandel i tunt och luftigt nylonmesh, kombinerat med vårt innovativa IGNITE-skum, väger Lunar Lite endast 270 gram i storlek 40. Den patenterade Sensory Gaitline Technology™ i sulan balanserar foten och kroppen optimalt, vilket är särskilt användbart på hårda och plana underlag. För att säkerställa god passform och stabilitet är hälen och mellanfoten förstärkta med TPU. Valet av material i sulan ger lång hållbarhet, vilket innebär att du kan gå många fler mil med dem. Oavsett om det gäller dagligt bruk, storstadsresor, nattpass eller festivaler, erbjuder dessa skor det stöd och den komfort du behöver. Skorna levereras med extra skosnören i annan färg för att matcha olika outfits. Färg: Blue Monument/White
-  Updated: 2026-12-16T22:49:20Z
+  Updated: 2026-12-28T16:39:05Z
   Vendor: Gaitline
   Product Type: Shoes
   Availability: Available
@@ -2702,7 +2702,7 @@ Kundservice: customerservice@gaitline.com
     Availability: Not Available
     Price: 2 199,00 kr SEK
   - [Blue Monument/White / 45.5](https://gaitline.se/products/lunar-lite-blue-monument-white?variant=44185142853808)
-    Availability: Available
+    Availability: Not Available
     Price: 2 199,00 kr SEK
   - [Blue Monument/White / 46](https://gaitline.se/products/lunar-lite-blue-monument-white?variant=44185142886576)
     Availability: Not Available
@@ -2777,196 +2777,196 @@ Kundservice: customerservice@gaitline.com
     Availability: Not Available
     Price: 2 199,00 kr SEK
 - [Advance Lite – Svart | Lätt, luftig och stödjande sneaker | Gaitline](https://gaitline.se/products/advance-lite-black-white): Sneakern Advance Lite i Svart från Gaitline är lätt, luftig och stilren. Sulan har patenterad norsk teknologi som balanserar foten och kroppen optimalt. Fri frakt över 1 500 kr.
-  Updated: 2026-12-17T10:23:36Z
+  Updated: 2026-12-28T21:13:06Z
   Vendor: Gaitline
   Product Type: Shoes
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0626/9580/1008/files/AdvLite-Black-White1.jpg?v=1738332588
   - [Black/White / 36](https://gaitline.se/products/advance-lite-black-white?variant=44185146130608)
     Availability: Available
-    Price: 2 299,00 kr SEK
+    Price: 1 379,40 kr SEK
   - [Black/White / 36.5](https://gaitline.se/products/advance-lite-black-white?variant=44185146163376)
     Availability: Available
-    Price: 2 299,00 kr SEK
+    Price: 1 379,40 kr SEK
   - [Black/White / 37.5](https://gaitline.se/products/advance-lite-black-white?variant=44185146196144)
     Availability: Available
-    Price: 2 299,00 kr SEK
+    Price: 1 379,40 kr SEK
   - [Black/White / 38](https://gaitline.se/products/advance-lite-black-white?variant=44185146228912)
     Availability: Available
-    Price: 2 299,00 kr SEK
+    Price: 1 379,40 kr SEK
   - [Black/White / 38.5](https://gaitline.se/products/advance-lite-black-white?variant=44185146261680)
     Availability: Available
-    Price: 2 299,00 kr SEK
+    Price: 1 379,40 kr SEK
   - [Black/White / 39](https://gaitline.se/products/advance-lite-black-white?variant=44185146294448)
     Availability: Available
-    Price: 2 299,00 kr SEK
+    Price: 1 379,40 kr SEK
   - [Black/White / 40](https://gaitline.se/products/advance-lite-black-white?variant=44185146327216)
     Availability: Available
-    Price: 2 299,00 kr SEK
+    Price: 1 379,40 kr SEK
   - [Black/White / 40.5](https://gaitline.se/products/advance-lite-black-white?variant=44185146359984)
     Availability: Available
-    Price: 2 299,00 kr SEK
+    Price: 1 379,40 kr SEK
   - [Black/White / 41](https://gaitline.se/products/advance-lite-black-white?variant=44185146392752)
     Availability: Available
-    Price: 2 299,00 kr SEK
+    Price: 1 379,40 kr SEK
   - [Black/White / 42](https://gaitline.se/products/advance-lite-black-white?variant=44185146425520)
     Availability: Available
-    Price: 2 299,00 kr SEK
+    Price: 1 379,40 kr SEK
   - [Black/White / 42.5](https://gaitline.se/products/advance-lite-black-white?variant=44185146458288)
     Availability: Available
-    Price: 2 299,00 kr SEK
+    Price: 1 379,40 kr SEK
   - [Black/White / 43](https://gaitline.se/products/advance-lite-black-white?variant=44185146491056)
     Availability: Available
-    Price: 2 299,00 kr SEK
+    Price: 1 379,40 kr SEK
   - [Black/White / 44](https://gaitline.se/products/advance-lite-black-white?variant=44185146523824)
     Availability: Available
-    Price: 2 299,00 kr SEK
+    Price: 1 379,40 kr SEK
   - [Black/White / 44.5](https://gaitline.se/products/advance-lite-black-white?variant=44185146556592)
     Availability: Available
-    Price: 2 299,00 kr SEK
+    Price: 1 379,40 kr SEK
   - [Black/White / 45](https://gaitline.se/products/advance-lite-black-white?variant=44185146589360)
     Availability: Available
-    Price: 2 299,00 kr SEK
+    Price: 1 379,40 kr SEK
   - [Black/White / 45.5](https://gaitline.se/products/advance-lite-black-white?variant=44185146622128)
     Availability: Not Available
-    Price: 2 299,00 kr SEK
+    Price: 1 379,40 kr SEK
   - [Black/White / 46](https://gaitline.se/products/advance-lite-black-white?variant=44185146654896)
     Availability: Available
-    Price: 2 299,00 kr SEK
+    Price: 1 379,40 kr SEK
   - [Black/White / 47](https://gaitline.se/products/advance-lite-black-white?variant=44185146687664)
     Availability: Available
-    Price: 2 299,00 kr SEK
+    Price: 1 379,40 kr SEK
   - [Black/White / 47.5](https://gaitline.se/products/advance-lite-black-white?variant=44185146720432)
     Availability: Available
-    Price: 2 299,00 kr SEK
+    Price: 1 379,40 kr SEK
 - [Advance Lite – Grön | Lätt, luftig och stödjande sneaker | Gaitline](https://gaitline.se/products/advance-lite-ocean-spray-shadow-white): Sneakern Advance Lite i Grönt från Gaitline är lätt, luftig och stilren. Sulan har patenterad norsk teknologi som balanserar foten och kroppen optimalt. Fri frakt över 1 500 kr.
-  Updated: 2026-12-17T09:45:36Z
+  Updated: 2026-12-28T19:13:36Z
   Vendor: Gaitline
   Product Type: Shoes
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0626/9580/1008/files/GaitLine2025-01-20_01_a6644aec-ef4b-4251-a1dd-f7955f31d628.jpg?v=1738332615
   - [Ocean Spray/Shadow/White / 36](https://gaitline.se/products/advance-lite-ocean-spray-shadow-white?variant=44185147015344)
     Availability: Available
-    Price: 2 299,00 kr SEK
+    Price: 1 149,50 kr SEK
   - [Ocean Spray/Shadow/White / 36.5](https://gaitline.se/products/advance-lite-ocean-spray-shadow-white?variant=44185147048112)
     Availability: Available
-    Price: 2 299,00 kr SEK
+    Price: 1 149,50 kr SEK
   - [Ocean Spray/Shadow/White / 37.5](https://gaitline.se/products/advance-lite-ocean-spray-shadow-white?variant=44185147080880)
     Availability: Available
-    Price: 2 299,00 kr SEK
+    Price: 1 149,50 kr SEK
   - [Ocean Spray/Shadow/White / 38](https://gaitline.se/products/advance-lite-ocean-spray-shadow-white?variant=44185147113648)
     Availability: Available
-    Price: 2 299,00 kr SEK
+    Price: 1 149,50 kr SEK
   - [Ocean Spray/Shadow/White / 38.5](https://gaitline.se/products/advance-lite-ocean-spray-shadow-white?variant=44185147146416)
     Availability: Available
-    Price: 2 299,00 kr SEK
+    Price: 1 149,50 kr SEK
   - [Ocean Spray/Shadow/White / 39](https://gaitline.se/products/advance-lite-ocean-spray-shadow-white?variant=44185147179184)
     Availability: Available
-    Price: 2 299,00 kr SEK
+    Price: 1 149,50 kr SEK
   - [Ocean Spray/Shadow/White / 40](https://gaitline.se/products/advance-lite-ocean-spray-shadow-white?variant=44185147211952)
     Availability: Available
-    Price: 2 299,00 kr SEK
+    Price: 1 149,50 kr SEK
   - [Ocean Spray/Shadow/White / 40.5](https://gaitline.se/products/advance-lite-ocean-spray-shadow-white?variant=44185147244720)
     Availability: Available
-    Price: 2 299,00 kr SEK
+    Price: 1 149,50 kr SEK
   - [Ocean Spray/Shadow/White / 41](https://gaitline.se/products/advance-lite-ocean-spray-shadow-white?variant=44185147277488)
     Availability: Available
-    Price: 2 299,00 kr SEK
+    Price: 1 149,50 kr SEK
   - [Ocean Spray/Shadow/White / 42](https://gaitline.se/products/advance-lite-ocean-spray-shadow-white?variant=44185147310256)
     Availability: Available
-    Price: 2 299,00 kr SEK
+    Price: 1 149,50 kr SEK
   - [Ocean Spray/Shadow/White / 42.5](https://gaitline.se/products/advance-lite-ocean-spray-shadow-white?variant=44185147343024)
     Availability: Not Available
-    Price: 2 299,00 kr SEK
+    Price: 1 149,50 kr SEK
   - [Ocean Spray/Shadow/White / 43](https://gaitline.se/products/advance-lite-ocean-spray-shadow-white?variant=44185147375792)
     Availability: Not Available
-    Price: 2 299,00 kr SEK
+    Price: 1 149,50 kr SEK
   - [Ocean Spray/Shadow/White / 44](https://gaitline.se/products/advance-lite-ocean-spray-shadow-white?variant=44185147408560)
     Availability: Not Available
-    Price: 2 299,00 kr SEK
+    Price: 1 149,50 kr SEK
   - [Ocean Spray/Shadow/White / 44.5](https://gaitline.se/products/advance-lite-ocean-spray-shadow-white?variant=44185147441328)
     Availability: Not Available
-    Price: 2 299,00 kr SEK
+    Price: 1 149,50 kr SEK
   - [Ocean Spray/Shadow/White / 45](https://gaitline.se/products/advance-lite-ocean-spray-shadow-white?variant=44185147474096)
-    Availability: Available
-    Price: 2 299,00 kr SEK
+    Availability: Not Available
+    Price: 1 149,50 kr SEK
   - [Ocean Spray/Shadow/White / 45.5](https://gaitline.se/products/advance-lite-ocean-spray-shadow-white?variant=44185147506864)
     Availability: Available
-    Price: 2 299,00 kr SEK
+    Price: 1 149,50 kr SEK
   - [Ocean Spray/Shadow/White / 46](https://gaitline.se/products/advance-lite-ocean-spray-shadow-white?variant=44185147539632)
     Availability: Not Available
-    Price: 2 299,00 kr SEK
+    Price: 1 149,50 kr SEK
   - [Ocean Spray/Shadow/White / 47](https://gaitline.se/products/advance-lite-ocean-spray-shadow-white?variant=44185147572400)
     Availability: Available
-    Price: 2 299,00 kr SEK
+    Price: 1 149,50 kr SEK
   - [Ocean Spray/Shadow/White / 47.5](https://gaitline.se/products/advance-lite-ocean-spray-shadow-white?variant=44185147605168)
     Availability: Not Available
-    Price: 2 299,00 kr SEK
+    Price: 1 149,50 kr SEK
 - [Advance Lite – Ljusblå | Lätt, luftig och stödjande sneaker | Gaitline](https://gaitline.se/products/advance-lite-infinity-blue-blue-white): Sneakern Advance Lite i ljusblått från Gaitline är lätt, luftig och stilren. Sulan har patenterad norsk teknologi som balanserar foten och kroppen optimalt. Fri frakt över 1 500 kr.
-  Updated: 2026-12-21T10:24:05Z
+  Updated: 2026-12-28T22:13:56Z
   Vendor: Gaitline
   Product Type: Shoes
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0626/9580/1008/files/GaitLine2025-01-20_02_26139cce-6a82-4bf8-aa23-e687baeefec9.jpg?v=1738332642
   - [Infinity Blue/Blue/White / 36](https://gaitline.se/products/advance-lite-infinity-blue-blue-white?variant=44185147998384)
     Availability: Available
-    Price: 2 299,00 kr SEK
+    Price: 1 149,50 kr SEK
   - [Infinity Blue/Blue/White / 36.5](https://gaitline.se/products/advance-lite-infinity-blue-blue-white?variant=44185148031152)
     Availability: Available
-    Price: 2 299,00 kr SEK
+    Price: 1 149,50 kr SEK
   - [Infinity Blue/Blue/White / 37.5](https://gaitline.se/products/advance-lite-infinity-blue-blue-white?variant=44185148063920)
     Availability: Available
-    Price: 2 299,00 kr SEK
+    Price: 1 149,50 kr SEK
   - [Infinity Blue/Blue/White / 38](https://gaitline.se/products/advance-lite-infinity-blue-blue-white?variant=44185148096688)
     Availability: Available
-    Price: 2 299,00 kr SEK
+    Price: 1 149,50 kr SEK
   - [Infinity Blue/Blue/White / 38.5](https://gaitline.se/products/advance-lite-infinity-blue-blue-white?variant=44185148129456)
     Availability: Available
-    Price: 2 299,00 kr SEK
+    Price: 1 149,50 kr SEK
   - [Infinity Blue/Blue/White / 39](https://gaitline.se/products/advance-lite-infinity-blue-blue-white?variant=44185148162224)
     Availability: Available
-    Price: 2 299,00 kr SEK
+    Price: 1 149,50 kr SEK
   - [Infinity Blue/Blue/White / 40](https://gaitline.se/products/advance-lite-infinity-blue-blue-white?variant=44185148194992)
     Availability: Available
-    Price: 2 299,00 kr SEK
+    Price: 1 149,50 kr SEK
   - [Infinity Blue/Blue/White / 40.5](https://gaitline.se/products/advance-lite-infinity-blue-blue-white?variant=44185148227760)
     Availability: Available
-    Price: 2 299,00 kr SEK
+    Price: 1 149,50 kr SEK
   - [Infinity Blue/Blue/White / 41](https://gaitline.se/products/advance-lite-infinity-blue-blue-white?variant=44185148260528)
-    Availability: Available
-    Price: 2 299,00 kr SEK
+    Availability: Not Available
+    Price: 1 149,50 kr SEK
   - [Infinity Blue/Blue/White / 42](https://gaitline.se/products/advance-lite-infinity-blue-blue-white?variant=44185148293296)
     Availability: Available
-    Price: 2 299,00 kr SEK
+    Price: 1 149,50 kr SEK
   - [Infinity Blue/Blue/White / 42.5](https://gaitline.se/products/advance-lite-infinity-blue-blue-white?variant=44185148326064)
     Availability: Not Available
-    Price: 2 299,00 kr SEK
+    Price: 1 149,50 kr SEK
   - [Infinity Blue/Blue/White / 43](https://gaitline.se/products/advance-lite-infinity-blue-blue-white?variant=44185148358832)
     Availability: Not Available
-    Price: 2 299,00 kr SEK
+    Price: 1 149,50 kr SEK
   - [Infinity Blue/Blue/White / 44](https://gaitline.se/products/advance-lite-infinity-blue-blue-white?variant=44185148391600)
     Availability: Not Available
-    Price: 2 299,00 kr SEK
+    Price: 1 149,50 kr SEK
   - [Infinity Blue/Blue/White / 44.5](https://gaitline.se/products/advance-lite-infinity-blue-blue-white?variant=44185148424368)
     Availability: Not Available
-    Price: 2 299,00 kr SEK
+    Price: 1 149,50 kr SEK
   - [Infinity Blue/Blue/White / 45](https://gaitline.se/products/advance-lite-infinity-blue-blue-white?variant=44185148457136)
     Availability: Not Available
-    Price: 2 299,00 kr SEK
+    Price: 1 149,50 kr SEK
   - [Infinity Blue/Blue/White / 45.5](https://gaitline.se/products/advance-lite-infinity-blue-blue-white?variant=44185148489904)
     Availability: Not Available
-    Price: 2 299,00 kr SEK
+    Price: 1 149,50 kr SEK
   - [Infinity Blue/Blue/White / 46](https://gaitline.se/products/advance-lite-infinity-blue-blue-white?variant=44185148522672)
     Availability: Not Available
-    Price: 2 299,00 kr SEK
+    Price: 1 149,50 kr SEK
   - [Infinity Blue/Blue/White / 47](https://gaitline.se/products/advance-lite-infinity-blue-blue-white?variant=44185148555440)
     Availability: Available
-    Price: 2 299,00 kr SEK
+    Price: 1 149,50 kr SEK
   - [Infinity Blue/Blue/White / 47.5](https://gaitline.se/products/advance-lite-infinity-blue-blue-white?variant=44185148588208)
     Availability: Available
-    Price: 2 299,00 kr SEK
+    Price: 1 149,50 kr SEK
 - [Flow SP Sandal – plum | med stöd och dämpning | Gaitline](https://gaitline.se/products/flow-sp-sandal-lt-plum-vanilla-magnet): Gaitline Flow SP-sandal i plum. Patenterad norsk sulteknologi. För dig som gillar den luftiga känslan hos en sandal, men vill ha stödet som en sko ger. Fri frakt över 1500 kr.
-  Updated: 2026-12-21T13:29:31Z
+  Updated: 2026-12-27T10:22:10Z
   Vendor: Gaitline
   Product Type: Sandals
   Availability: Available
@@ -2993,7 +2993,7 @@ Kundservice: customerservice@gaitline.com
     Availability: Available
     Price: 1 999,00 kr SEK
   - [Lt. Plum/Vanilla/Magnet / 43](https://gaitline.se/products/flow-sp-sandal-lt-plum-vanilla-magnet?variant=44185149866160)
-    Availability: Available
+    Availability: Not Available
     Price: 1 999,00 kr SEK
   - [Lt. Plum/Vanilla/Magnet / 44](https://gaitline.se/products/flow-sp-sandal-lt-plum-vanilla-magnet?variant=44185149898928)
     Availability: Not Available
@@ -3005,7 +3005,7 @@ Kundservice: customerservice@gaitline.com
     Availability: Available
     Price: 1 999,00 kr SEK
 - [Flow SP Sandal - Burnt Olive/Sage/Vanilla](https://gaitline.se/products/flow-sp-sandal-burnt-olive-sage-vanilla): En perfekt sandal för vardagsbruk! Låt inte fel sko förstöra stadslivet, vardagspromenaden eller konsertupplevelsen. Denna passar alla som gillar den luftiga känslan en sandal ger, men vill ha stödet som en sko ger.Flow SP Sandal har en avancerad mellansula konstruerad på exakt samma sätt som alla Gaitline-skor. Materialet i sulan består av IGNITE-skum som är lätt och ger fantastisk stötdämpning. Fotbädden är speciellt utformad för att ge bra stöd för fotvalvet samtidigt som den gör att dina fötter sitter bra i sandalen. Remmarna är tillverkade av slitstarkt material för extra bekvämlighet.Denna sandalfavorit är gjord för att klara många timmar av aktivitet, både på asfalt, grus och strand! Färg: Burnt Olive/Sage/Vanilla
-  Updated: 2026-12-18T07:38:35Z
+  Updated: 2026-12-26T12:36:46Z
   Vendor: Gaitline
   Product Type: Sandals
   Availability: Available
@@ -3020,7 +3020,7 @@ Kundservice: customerservice@gaitline.com
     Availability: Not Available
     Price: 1 999,00 kr SEK
   - [Burnt Olive/Sage/Vanilla / 39](https://gaitline.se/products/flow-sp-sandal-burnt-olive-sage-vanilla?variant=44185150226608)
-    Availability: Available
+    Availability: Not Available
     Price: 1 999,00 kr SEK
   - [Burnt Olive/Sage/Vanilla / 40](https://gaitline.se/products/flow-sp-sandal-burnt-olive-sage-vanilla?variant=44185150259376)
     Availability: Available
@@ -3074,7 +3074,7 @@ Kundservice: customerservice@gaitline.com
     Availability: Available
     Price: 1 999,00 kr SEK
 - [K8 LX Sandal - Black/Black/black](https://gaitline.se/products/kate-lx-sandal-black-black-black): Upptäck K8 LX, vår mest eleganta sandal, perfekt för sommarens äventyr. Den här sandalen erbjuder det bästa från två världar – luftig som en sandal, men med samma avancerade stöd som en Gaitline-sko. Den har en enkel och ren design samt en mellansula som garanterar komfort hela dagen. Smala läderremmar ger sandalen ett elegant uttryck, och tillsammans med vårt innovativa IGNITE-skum ger den fantastisk dämpning och energi för både korta och långa promenader. Den patenterade Sensory Gaitline Technology™ i sulan balanserar foten och kroppen optimalt, vilket är särskilt användbart på hårda och platta ytor. Fotbädden har extra fotvalvsstöd som ger stabilitet och passform. Materialvalet i sulan säkerställer lång livslängd, vilket betyder att du kan gå många extra mil med dessa. Perfekt för dagligt bruk eller som resesällskap. Färg: Black/Black/Black
-  Updated: 2026-12-21T08:36:46Z
+  Updated: 2026-12-28T18:57:26Z
   Vendor: Gaitline
   Product Type: Sandals
   Availability: Available
@@ -3152,77 +3152,77 @@ Kundservice: customerservice@gaitline.com
     Availability: Not Available
     Price: 1 999,00 kr SEK
 - [Shoe Wipes](https://gaitline.se/products/shoe-wipes): Smidig och effektiv skorengöring på språng! Våra praktiska rengöringsdukar från Springyard är perfekta för alla som vill hålla sina skor rena och fina, även när tiden är knapp. Individuellt förpackade med fräsch doft och i perfekt storlek – ett "måste" i både väskan och i bilen. Egenskaper: Tar bort smuts och fläckar från alla typer av skor - perfekt för vita sneakers och ljusa sandaler Enkel och snabb rengöring som ger synliga resultat på nolltid Tvåsidigt material: använd den mjuka sidan för vanlig rengöring och den mönstrade sidan för svåra fläckar Passar för både slätt läder och syntetiska material Vattenbaserad och miljövänlig PFAS-fri Klar att använda omedelbart - inget vatten eller extra produkter behövs Håll dina skor i toppskick var du än är! Varje förpackning innehåller 12 individuellt förpackade dukar som ger omedelbar rengöring och fräschhet.
-  Updated: 2026-12-16T22:49:24Z
+  Updated: 2026-12-28T18:32:06Z
   Vendor: Springyard
   Product Type: Various
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0626/9580/1008/files/Springyard-ShoeWipes-1200x1200.jpg?v=1741868361
   Price: 79,00 kr SEK
 - [Kikut Lite - DK Olive/Vanilla/Speckles](https://gaitline.se/products/kikut-lite-dk-olive-vanilla-speckles): Kikut Lite har en modern design med inspiration hämtad från den klassiska fjällstöveln. Överdelen är tillverkad i en vacker mocka. Insidan av skon är fodrad med ett lätt syntetmaterial med hög isolering så att du håller dig varm på fötterna. Tungan sys med extra flikar för att förhindra att vatten och snö kommer in i skon. Sulan har ett extra starkt mönster för bra grepp på hala och våta ytor. En fantastisk vinterstövel som passar lika bra i staden som i bergen. Vi rekommenderar regelbunden impregnering av den här skon för att bibehålla dess vattenavvisande funktion. Färg: DK Olive/Vanilla/Speckles
-  Updated: 2026-12-21T08:26:56Z
+  Updated: 2026-12-28T19:59:59Z
   Vendor: Gaitline
   Product Type: Vintersko
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0626/9580/1008/files/GaitLine2023-11-13_12.jpg?v=1762770463
   - [DK Olive/Vanilla/Speckles / 36](https://gaitline.se/products/kikut-lite-dk-olive-vanilla-speckles?variant=44656632266928)
     Availability: Available
-    Price: 2 799,00 kr SEK
+    Price: 1 679,40 kr SEK
   - [DK Olive/Vanilla/Speckles / 36.5](https://gaitline.se/products/kikut-lite-dk-olive-vanilla-speckles?variant=44656632299696)
     Availability: Available
-    Price: 2 799,00 kr SEK
+    Price: 1 679,40 kr SEK
   - [DK Olive/Vanilla/Speckles / 37.5](https://gaitline.se/products/kikut-lite-dk-olive-vanilla-speckles?variant=44656632332464)
     Availability: Available
-    Price: 2 799,00 kr SEK
+    Price: 1 679,40 kr SEK
   - [DK Olive/Vanilla/Speckles / 38](https://gaitline.se/products/kikut-lite-dk-olive-vanilla-speckles?variant=44656632365232)
     Availability: Available
-    Price: 2 799,00 kr SEK
+    Price: 1 679,40 kr SEK
   - [DK Olive/Vanilla/Speckles / 38.5](https://gaitline.se/products/kikut-lite-dk-olive-vanilla-speckles?variant=44656632398000)
     Availability: Available
-    Price: 2 799,00 kr SEK
+    Price: 1 679,40 kr SEK
   - [DK Olive/Vanilla/Speckles / 39](https://gaitline.se/products/kikut-lite-dk-olive-vanilla-speckles?variant=44656632430768)
     Availability: Available
-    Price: 2 799,00 kr SEK
+    Price: 1 679,40 kr SEK
   - [DK Olive/Vanilla/Speckles / 40](https://gaitline.se/products/kikut-lite-dk-olive-vanilla-speckles?variant=44656632463536)
     Availability: Available
-    Price: 2 799,00 kr SEK
+    Price: 1 679,40 kr SEK
   - [DK Olive/Vanilla/Speckles / 40.5](https://gaitline.se/products/kikut-lite-dk-olive-vanilla-speckles?variant=44656632496304)
     Availability: Available
-    Price: 2 799,00 kr SEK
+    Price: 1 679,40 kr SEK
   - [DK Olive/Vanilla/Speckles / 41](https://gaitline.se/products/kikut-lite-dk-olive-vanilla-speckles?variant=44656632529072)
     Availability: Available
-    Price: 2 799,00 kr SEK
+    Price: 1 679,40 kr SEK
   - [DK Olive/Vanilla/Speckles / 42](https://gaitline.se/products/kikut-lite-dk-olive-vanilla-speckles?variant=44656632561840)
     Availability: Available
-    Price: 2 799,00 kr SEK
+    Price: 1 679,40 kr SEK
   - [DK Olive/Vanilla/Speckles / 42.5](https://gaitline.se/products/kikut-lite-dk-olive-vanilla-speckles?variant=44656632594608)
     Availability: Available
-    Price: 2 799,00 kr SEK
+    Price: 1 679,40 kr SEK
   - [DK Olive/Vanilla/Speckles / 43](https://gaitline.se/products/kikut-lite-dk-olive-vanilla-speckles?variant=44656632627376)
     Availability: Available
-    Price: 2 799,00 kr SEK
+    Price: 1 679,40 kr SEK
   - [DK Olive/Vanilla/Speckles / 44](https://gaitline.se/products/kikut-lite-dk-olive-vanilla-speckles?variant=44656632660144)
     Availability: Available
-    Price: 2 799,00 kr SEK
+    Price: 1 679,40 kr SEK
   - [DK Olive/Vanilla/Speckles / 44.5](https://gaitline.se/products/kikut-lite-dk-olive-vanilla-speckles?variant=44656632692912)
     Availability: Available
-    Price: 2 799,00 kr SEK
+    Price: 1 679,40 kr SEK
   - [DK Olive/Vanilla/Speckles / 45](https://gaitline.se/products/kikut-lite-dk-olive-vanilla-speckles?variant=44656632725680)
     Availability: Available
-    Price: 2 799,00 kr SEK
+    Price: 1 679,40 kr SEK
   - [DK Olive/Vanilla/Speckles / 45.5](https://gaitline.se/products/kikut-lite-dk-olive-vanilla-speckles?variant=44656632758448)
     Availability: Available
-    Price: 2 799,00 kr SEK
+    Price: 1 679,40 kr SEK
   - [DK Olive/Vanilla/Speckles / 46](https://gaitline.se/products/kikut-lite-dk-olive-vanilla-speckles?variant=44656632791216)
     Availability: Available
-    Price: 2 799,00 kr SEK
+    Price: 1 679,40 kr SEK
   - [DK Olive/Vanilla/Speckles / 47](https://gaitline.se/products/kikut-lite-dk-olive-vanilla-speckles?variant=44656632823984)
     Availability: Available
-    Price: 2 799,00 kr SEK
+    Price: 1 679,40 kr SEK
   - [DK Olive/Vanilla/Speckles / 47.5](https://gaitline.se/products/kikut-lite-dk-olive-vanilla-speckles?variant=44656632856752)
     Availability: Available
-    Price: 2 799,00 kr SEK
+    Price: 1 679,40 kr SEK
 - [Tracer Lite WP - Warm Sand/Falcon/Black/Speckles](https://gaitline.se/products/tracer-lite-wp-warm-sand-falcon-black-speckles): Tracer Lite har förbättrad yttersula för bra grepp. Tracer Lite har ett vattentätt membran som säkerställer att dina fötter håller sig torra i alla väderförhållanden. Ovandelen är gjord av ett slitstarkt Cordura mesh-material med extra PU-förstärkning i häl och tå. Mellansålen har vårt nya IGNITE sålskum som är lätt och ger fantastisk dämpning. Med ett specialdesignat yttersulsmönster och en mjukare gummiblandning ger det en unik greppförmåga även på krävande underlag i fjällen eller på våta hårda underlag i staden. Plösen och hälkappan har ett extra lager skum så att du inte känner tryck mot foten när du snörar på dig kängorna. Det medelhöga skaftet ger dig god stabilitet i fotleden oavsett vilket underlag du rör dig på. Tracer Lite WP är en perfekt höst- och vintersko som tål turer i terräng samtidigt som den trivs bra i urbana miljöer. Vi rekommenderar regelbunden impregnering av den här skon för att bibehålla dess vattenavvisande funktion. Farge: Warm Sand/Falcon/Black/Speckles
-  Updated: 2026-12-18T13:24:31Z
+  Updated: 2026-12-23T11:20:16Z
   Vendor: Gaitline
   Product Type: Vanntette sko
   Availability: Available
@@ -3285,7 +3285,7 @@ Kundservice: customerservice@gaitline.com
     Availability: Available
     Price: 2 799,00 kr SEK
 - [Advance Lite – beige| Lätt, luftig och stödjande sneaker | Gaitline](https://gaitline.se/products/advance-lite-nude-vanilla-white): Sneakern Advance Lite i beige från Gaitline är lätt, luftig och stilren. Sulan har patenterad norsk teknologi som balanserar foten och kroppen optimalt. Fri frakt över 1 500 kr.
-  Updated: 2026-12-16T22:49:24Z
+  Updated: 2026-12-27T22:37:12Z
   Vendor: Gaitline
   Product Type: Sneakers
   Availability: Available
@@ -3334,13 +3334,13 @@ Kundservice: customerservice@gaitline.com
   Updated: 2026-12-16T16:24:24Z
   Total Products: 1
 - [OrderlyEmails - Recommended Products](https://gaitline.se/collections/orderlyemails-recommended-products): This collection is used by the OrderlyEmails app, to make product recommendations in your notification emails, which automatically update over time. This service is currenty provided for FREE, with any theme purchase. Recommended products shown in your email are automatically updated every 4 hours, to match this collection. By default, your Best- products (that are in stock & not already purchased) will be recommended. You can modify the rules below to change which products are recommended. Products at the top of the list are more likely to be shown. To enable/disable recommendations in your emails, login to the OrderlyEmails app (Shopify Admin -> Apps) and add the "Recommended products" section to an email in the editor. Note: This collection is "hidden", it is not be visible on your website.
-  Updated: 2026-12-20T12:16:23Z
-  Total Products: 112
+  Updated: 2026-12-28T12:46:49Z
+  Total Products: 110
 - [Shop](https://gaitline.se/collections/shop)
-  Updated: 2026-12-20T12:16:23Z
+  Updated: 2026-12-28T12:46:49Z
   Total Products: 109
 - [Health & Lifestyle](https://gaitline.se/collections/health-lifestyle)
-  Updated: 2026-12-19T12:19:19Z
+  Updated: 2026-12-27T12:22:20Z
   Total Products: 21
 - [Sport & Lifestyle](https://gaitline.se/collections/sport-lifestyle)
   Updated: 2026-12-16T16:24:25Z
@@ -3352,16 +3352,16 @@ Kundservice: customerservice@gaitline.com
   Updated: 2026-12-16T16:24:25Z
   Total Products: 0
 - [Dam](https://gaitline.se/collections/dam): I kategorin damskor hittar du alla skor, sneakers, sandaler och vinterskor i storlekarna 36-43.Alla Gaitline-skor är i princip unisex. Design, storlek och passform fungerar både för herr och dam.
-  Updated: 2026-12-20T12:16:23Z
+  Updated: 2026-12-28T12:46:49Z
   Total Products: 171
 - [Herr](https://gaitline.se/collections/herr): I kategorin herrskor hittar du alla skor, sneakers, sandaler och vinterskor i storlekarna 36-47.Alla Gaitline-skor är i princip unisex. Design, storlek och passform fungerar både för herr och dam.
-  Updated: 2026-12-20T12:16:23Z
+  Updated: 2026-12-28T12:46:49Z
   Total Products: 138
 - [Sandals](https://gaitline.se/collections/sandals)
   Updated: 2026-12-19T12:19:19Z
   Total Products: 14
 - [Fall/Winter](https://gaitline.se/collections/fall-winter)
-  Updated: 2026-12-20T12:16:23Z
+  Updated: 2026-12-28T12:46:49Z
   Total Products: 68
 - [RouteTRX](https://gaitline.se/collections/routetrx): Route TRX från GaitLine är en robust och mångsidig vandringssko. Ovandelen är i slitstarkt nylon och vattenavvisande membran. Perfekt för grus, asfalt, skog och mark.
   Updated: 2026-12-16T16:24:25Z
@@ -3370,13 +3370,13 @@ Kundservice: customerservice@gaitline.com
   Updated: 2026-12-16T16:24:25Z
   Total Products: 2
 - [Nyheter](https://gaitline.se/collections/nyheter): I kategorin nyheter hittar du säsongens skor, sandaler och boots i storlek 36-47. Vi vill påpeka att alla Gaitline-skor i grunden är unisex. Design, storlek och passform fungerar över könen.
-  Updated: 2026-12-16T16:24:25Z
+  Updated: 2026-12-28T12:46:49Z
   Total Products: 20
 - [Vinterskor](https://gaitline.se/collections/vinterskor)
-  Updated: 2026-12-20T12:16:23Z
+  Updated: 2026-12-27T12:22:20Z
   Total Products: 27
 - [Sko med Ignite Pro](https://gaitline.se/collections/ignite-pro)
-  Updated: 2026-12-16T16:24:25Z
+  Updated: 2026-12-28T12:46:49Z
   Total Products: 38
 - [BlackWeek20%](https://gaitline.se/collections/blackweek20)
   Updated: 2026-12-16T16:24:25Z
@@ -3406,16 +3406,16 @@ Kundservice: customerservice@gaitline.com
   Updated: 2026-12-19T12:19:19Z
   Total Products: 25
 - [Track Knit och Track Leather](https://gaitline.se/collections/track): GaitLine Track Knit och Track Leather skor: Dina vardagsskor, arbetsskor, utflyktsskor och stadsskor. Bra dämpning och patenterad SGL-teknologi för komfort. Perfekt på asfalt och betong. Kolla utbudet!
-  Updated: 2026-12-18T12:19:40Z
+  Updated: 2026-12-27T12:22:20Z
   Total Products: 15
 - [Float 2.0](https://gaitline.se/collections/float-2-0): GaitLine Float 2.0: idrottsutövares favoritskor! Norskt patenterad SGL-teknologi, optimal dämpning och passform med TPU-stöd. Perfekt på hårda underlag. Se urvalet
   Updated: 2026-12-16T16:24:26Z
   Total Products: 14
 - [Advance PRO](https://gaitline.se/collections/advance-pro): Innovativa skor från GaitLine, med unik, norsk teknologi för optimal prestanda. Lätta, andas, perfekta på asfalt. IGNITE PRO skum för bra dämpning. Se utbudet!
-  Updated: 2026-12-16T16:24:26Z
+  Updated: 2026-12-26T23:00:12Z
   Total Products: 6
 - [World Cup PRO](https://gaitline.se/collections/world-cup-pro): Innovativa norska skor från GaitLine. SGL-teknologi för optimal passform & prestanda. IGNITE PRO ger bra dämpning och studs. Låg vikt och andas. Se sortimentet
-  Updated: 2026-12-16T16:24:26Z
+  Updated: 2026-12-28T12:46:49Z
   Total Products: 20
 - [Motion Retro](https://gaitline.se/collections/motion-retro): GaitLine Motion Retro: inspirerad av 90-talets sneakers! Mjukt mockaskinn, Patenterad SGL-teknologi, optimalt stöd och passform, stadsskor. Se alla
   Updated: 2026-12-16T16:24:26Z
@@ -3433,10 +3433,10 @@ Kundservice: customerservice@gaitline.com
   Updated: 2026-12-16T16:24:26Z
   Total Products: 4
 - [Kikut](https://gaitline.se/collections/kikut-trx): GaitLine Kikut TRX kombinerar bekväma vinterskor med klassisk bergskänga-design. Patenterad SGL-teknologi, varm isolering och kraftig sula för grepp. Se urval
-  Updated: 2026-12-16T16:24:26Z
+  Updated: 2026-12-27T12:22:20Z
   Total Products: 9
 - [Sinober TRX](https://gaitline.se/collections/sinober-trx): GaitLine Sinober TRX skor: Mode möter funktion! Norskt, SGL-teknologi, premiumläder med gummiförstärkning, TRX-sula för stabilt grepp. Tål väder! Se utbudet
-  Updated: 2026-12-16T16:24:26Z
+  Updated: 2026-12-26T05:14:30Z
   Total Products: 8
 - [Bounce](https://gaitline.se/collections/bounce): Bounce models
   Updated: 2026-12-16T16:24:26Z
@@ -3448,10 +3448,10 @@ Kundservice: customerservice@gaitline.com
   Updated: 2026-12-19T12:19:19Z
   Total Products: 9
 - [Everyday](https://gaitline.se/collections/everyday)
-  Updated: 2026-12-16T16:24:27Z
+  Updated: 2026-12-26T23:00:12Z
   Total Products: 30
 - [Leather](https://gaitline.se/collections/laderskor): Våra skinn-sneakers kännetecknas av förstklassig kvalitet. De är utrustade med SGL-teknologi för att göra stadsvandringar och arbete till en dröm. Skorna har en passform som känns bekväm direkt ur lådan, utan behov av inbrottstid. Mängden skum runt mellanfoten och hälen har ökats för att maximera komforten under hela dagen. Det italienska lädret är noggrant utvalt från de bästa och certifierade italienska leverantörerna. Utforska denna kollektion för en perfekt kombination av förstklassig komfort och tidlös stil.
-  Updated: 2026-12-18T12:19:40Z
+  Updated: 2026-12-27T12:22:20Z
   Total Products: 16
 - [Tursko](https://gaitline.se/collections/hiking-trail): Route og Tracer designet for å holde føttene tørre og komfortable selv i våte og krevende omgivelser. Enten du er en dedikert turgåer, en ivrig stiutforsker eller en generell friluftsentusiast, kan du stole på at modellene Route og Tracer gir deg den nødvendige støtten, funksjonaliteten og komforten for alle dine utendørs eventyr. 2.0 versjonene har en ny gummi-såle for deg som krever bedre grep på våte og glatte underlag.
   Updated: 2026-12-16T16:24:27Z
@@ -3460,28 +3460,28 @@ Kundservice: customerservice@gaitline.com
   Updated: 2026-12-16T16:24:27Z
   Total Products: 2
 - [Outlet](https://gaitline.se/collections/outlet-50): Samma stöd. Lägre pris. Här hittar du utgående modeller, färger från tidigare säsonger och de sista paren av skor som inte kommer tillbaka i sortimentet. Allt till nedsatt pris. Priset är nytt, men skorna är desamma. Alla har den patenterade SGL-tekniken, som rätar upp hälen, stödjer fotvalvet och fördelar kroppsvikten genom framfoten, så att kroppen håller sig i balans genom långa dagar på benen. Utbudet är begränsat, och många modeller finns bara i ett fåtal storlekar. När ett par är slut är det borta för alltid. Alla skor är unisex.
-  Updated: 2026-12-16T16:24:27Z
+  Updated: 2026-12-26T23:00:12Z
   Total Products: 12
 - [Outlet 40%](https://gaitline.se/collections/outlet-40)
   Updated: 2026-12-16T16:24:27Z
   Total Products: 13
 - [Arbetsskor](https://gaitline.se/collections/arbetsskor): Hur tar du hand om dina fötter under en hektisk arbetsdag? 8 av 10 kunder svarade att Gaitline hade en positiv effekt på deras fysiska hälsa och prestation i vardagen. Hitta dina nästa arbetsskor hos Gaitline. World Cup PRO är vår jobbfavorit! En mjuk och responsiv Ignite PRO mellansula, som gör skon lätt och bekväm hela dagen. Lunar Lite rekommenderas för dem som önskar en smidigare och mer luftig sneaker. Nova Lite är en klassisk favorit med designinspiration från 90-talet. Blandning av mocka och mesh-material ger fantastisk passform, stabilitet och god andningsförmåga. En gemensam nämnare för alla våra skor är att de har den unika SGL-teknologin som gör dem perfekta för hårda och platta underlag. Du kommer garanterat märka en skillnad!
-  Updated: 2026-12-16T16:24:27Z
+  Updated: 2026-12-27T12:22:20Z
   Total Products: 17
 - [Vinterkängor för herr](https://gaitline.se/collections/vinterkangor-herr): Upptäck våra vinterskor för män från GaitLine i suede och slätt läder. Isolerade för att hålla dig varm och bekväm i kylan. Köp nu.
-  Updated: 2026-12-16T16:24:27Z
+  Updated: 2026-12-26T23:00:13Z
   Total Products: 12
 - [Vinterkängor för dam](https://gaitline.se/collections/vinterkangor-dam): Upptäck våra vinterskor för dam från GaitLine i suede och slätt läder. Isolerade för att hålla dig varm och bekväm i kylan. Köp nu.
-  Updated: 2026-12-16T16:24:27Z
+  Updated: 2026-12-26T23:00:13Z
   Total Products: 15
 - [Alla produkter](https://gaitline.se/collections/alle-produkter)
-  Updated: 2026-12-20T12:16:23Z
+  Updated: 2026-12-28T12:46:49Z
   Total Products: 119
 - [Sneakers](https://gaitline.se/collections/sneakers)
-  Updated: 2026-12-18T12:19:40Z
+  Updated: 2026-12-28T12:46:49Z
   Total Products: 65
 - [Track Black Week 40%](https://gaitline.se/collections/track-black-week-40)
-  Updated: 2026-12-18T12:19:40Z
+  Updated: 2026-12-27T12:22:20Z
   Total Products: 12
 - [Route TRX 1.0](https://gaitline.se/collections/route-trx-1-0)
   Updated: 2026-12-16T16:24:27Z
@@ -3502,25 +3502,25 @@ Kundservice: customerservice@gaitline.com
   Updated: 2026-12-16T16:24:28Z
   Total Products: 2
 - [Silver Mid 1.0 og Kikut](https://gaitline.se/collections/silver-mid-1-0-og-kikut)
-  Updated: 2026-12-16T16:24:28Z
+  Updated: 2026-12-27T12:22:20Z
   Total Products: 16
 - [Husets favoriter](https://gaitline.se/collections/husets-favoriter)
-  Updated: 2026-12-16T16:24:28Z
+  Updated: 2026-12-26T23:00:13Z
   Total Products: 9
 - [Salg 30%](https://gaitline.se/collections/salg-30)
   Updated: 2026-12-16T16:24:28Z
   Total Products: 7
 - [Salg 40%](https://gaitline.se/collections/salg-40)
-  Updated: 2026-12-16T16:24:28Z
+  Updated: 2026-12-26T23:00:13Z
   Total Products: 26
 - [Rea](https://gaitline.se/collections/gaitline-rea): Så här filtrerar du på din storlek: Välj önskad storlek Klicka på "Tillgänglighet" och välj "I lager" Nu visas alla modeller med din önskade storlek i lager Se nyheter här
-  Updated: 2026-12-16T16:24:28Z
-  Total Products: 0
+  Updated: 2026-12-28T12:46:49Z
+  Total Products: 12
 - [Herr - nyheter](https://gaitline.se/collections/man-nyankomna)
-  Updated: 2026-12-16T16:24:28Z
+  Updated: 2026-12-28T12:46:49Z
   Total Products: 19
 - [Dam Nyheter](https://gaitline.se/collections/kvinnor-nyankomna)
-  Updated: 2026-12-16T16:24:28Z
+  Updated: 2026-12-28T12:46:49Z
   Total Products: 20
 - [Herr - vandringsskor](https://gaitline.se/collections/man-vandringsskor): Vandringsskor från Gaitline designade för att hålla fötterna torra och bekväma även i blöta och krävande miljöer. Dessa är designade för vardagens utmaningar, perfekta för arbete eller promenader i stad och natur. Lätta, smidiga och naturligtvis vattentäta för att klara alla typer av väder.
   Updated: 2026-12-20T12:16:23Z
@@ -3532,20 +3532,20 @@ Kundservice: customerservice@gaitline.com
   Updated: 2026-12-20T12:16:23Z
   Total Products: 15
 - [Herr - Sneakers](https://gaitline.se/collections/herr-sneakers): Med innovativa sulor och andningsbara material är Gaitlines sneakers det perfekta valet för aktiva män. Alla våra sneakers är utformade för att ge optimal stöd precis där du behöver det, oavsett om du är på jobbet, storstadsresa eller har långa dagar på hårda underlag som asfalt och betong.
-  Updated: 2026-12-16T16:24:28Z
+  Updated: 2026-12-28T12:46:49Z
   Total Products: 72
 - [Dam | Sneakers](https://gaitline.se/collections/dam-sneakers): Med innovativa sulor och andningsbara material är Gaitline sneakers det perfekta valet för aktiva kvinnor.
-  Updated: 2026-12-16T16:24:28Z
+  Updated: 2026-12-28T12:46:49Z
   Total Products: 86
 - [Dam | Läderskor](https://gaitline.se/collections/dam-laderskor)
-  Updated: 2026-12-18T12:19:40Z
+  Updated: 2026-12-27T12:22:20Z
   Total Products: 16
 - [Herr - Rea](https://gaitline.se/collections/herr-rea): Så här filtrerar du på din storlek: Välj önskad storlek Klicka på "Tillgänglighet" och välj "I lager" Nu visas alla modeller med din önskade storlek i lager Se nyheter här
-  Updated: 2026-12-16T16:24:28Z
-  Total Products: 0
+  Updated: 2026-12-28T12:46:49Z
+  Total Products: 11
 - [Dam | Rea](https://gaitline.se/collections/dam-rea): Så här filtrerar du på din storlek: Välj önskad storlek Klicka på "Tillgänglighet" och välj "I lager" Nu visas alla modeller med din önskade storlek i lager Se nyheter här
-  Updated: 2026-12-16T16:24:29Z
-  Total Products: 0
+  Updated: 2026-12-28T12:46:49Z
+  Total Products: 12
 - [Herr - Sandaler](https://gaitline.se/collections/herr-sandaler)
   Updated: 2026-12-19T12:19:19Z
   Total Products: 9
@@ -3553,22 +3553,22 @@ Kundservice: customerservice@gaitline.com
   Updated: 2026-12-19T12:19:19Z
   Total Products: 14
 - [Alle produkter uten salg](https://gaitline.se/collections/alle-produkter-uten-salg)
-  Updated: 2026-12-20T12:16:23Z
-  Total Products: 164
+  Updated: 2026-12-28T12:46:49Z
+  Total Products: 152
 - [Lunar Lite](https://gaitline.se/collections/lunar-lite): Lunar Lite är vår bästsäljare. Utvecklad för långa dagar på asfalt och betong och skapad för både korta och långa sträckor, med god ventilation som gör den perfekt för varma dagar.Med patenterad Sensory Gaitline Technology (SGL™) balanseras foten och kroppen på hårda och plana underlag. Förstärkningar i häl och mellanfot ger en stabil passform, medan materialvalet i sulan ger lång hållbarhet.Ett självklart val för jobbet, fritiden, storstadsresor och långa dagar på språng. Trygg, väl beprövad och alltid med dig – hela dagen.
-  Updated: 2026-12-16T16:24:29Z
+  Updated: 2026-12-26T23:00:15Z
   Total Products: 13
 - [Advance Lite](https://gaitline.se/collections/advance-lite): Lätt på foten, med lite mer utrymme. Advance Lite har en något bredare passform än de flesta Gaitline-modeller, precis som World Cup PRO och Advance PRO. En andningsbar, sömlös stickad ovandel och responsiv dämpning håller dig bekväm hela dagen, medan vår patenterade Sensory Gaitline Technology™ och förstärkningar i häl och mellanfot ger stöd i varje steg. Ren och mångsidig design. Komfort för vardagen.
-  Updated: 2026-12-16T16:24:29Z
+  Updated: 2026-12-28T12:46:49Z
   Total Products: 12
 - [Fall/Winter](https://gaitline.se/collections/fall-winter-1)
-  Updated: 2026-12-20T12:16:23Z
+  Updated: 2026-12-27T12:22:20Z
   Total Products: 51
 - [Black Week 2024](https://gaitline.se/collections/black-week-2024)
-  Updated: 2026-12-18T12:19:40Z
+  Updated: 2026-12-27T12:22:20Z
   Total Products: 67
 - [Skovård](https://gaitline.se/collections/skovard): Gaitline erbjuder skovård från Springyard. Vi har impregneringsspray som skyddar mot väder och vind, robusta vinterbroddar som ger dig säkerhet på is, snö och svåra förhållanden, och ett mångsidigt rengöringsset som ser till att dina skor håller sig fräscha och fina!
-  Updated: 2026-12-16T16:24:29Z
+  Updated: 2026-12-28T12:46:49Z
   Total Products: 5
 - [Valentine's Day](https://gaitline.se/collections/valentines-day): Utforska vårt utbud av rosa skor och sandaler från Gaitline. Sulan är progressiv och stödjer foten exakt där du behöver det. Det är därför vi kallar den "The World's Most Supportive Shoe". Ignite PRO-sulan ger en unik känsla av dämpning och låg vikt. Den perfekta presenten till alla hjärtans dag - eller kanske som en gåva till dig själv? Kom ihåg att impregnera skorna för optimalt skydd mot vatten och smuts.
   Updated: 2026-12-16T16:24:29Z
@@ -3577,10 +3577,10 @@ Kundservice: customerservice@gaitline.com
   Updated: 2026-12-16T16:24:29Z
   Total Products: 1
 - [SS25](https://gaitline.se/collections/ss25)
-  Updated: 2026-12-19T12:19:19Z
+  Updated: 2026-12-28T12:46:49Z
   Total Products: 27
 - [Nova Lite](https://gaitline.se/collections/nova-lite): Nova Lite är en mångsidig vardagssneaker för asfalt och hårda underlag, inspirerad av 2000-talets ikoniska retrostil. Ovandelen i mocka och andningsbar mesh ger ett uttryck som fungerar lika bra på jobbet som på fritiden, medan det lätta IGNITE-sulskummet ger god dämpning hela dagen.Med patenterad Sensory Gaitline Technology™ (SGL™) balanseras foten och kroppen, och förstärkningar i häl och mellanfot ger stabilitet – timme efter timme.Ett självklart val när du vill kombinera stil och komfort. Skorna levereras med extra skosnören i en annan färg, så att du enkelt kan matcha dem med din outfit.
-  Updated: 2026-12-16T16:24:29Z
+  Updated: 2026-12-28T12:46:49Z
   Total Products: 9
 - [Bekväma skor](https://gaitline.se/collections/bekvama-skor): Den 17 maj firar Norge sin nationaldag med folkfester, barnparader och mycket firande över hela landet. Det är en dag då många norrmän klär sig i bunad - traditionella folkdräkter, och går i parad genom gatorna med norska flaggor. Skor och sandaler från Gaitline håller dig gående 12 timmar i sträck!
   Updated: 2026-12-16T16:24:29Z
@@ -3595,13 +3595,13 @@ Kundservice: customerservice@gaitline.com
   Updated: 2026-12-16T16:24:29Z
   Total Products: 7
 - [FW25](https://gaitline.se/collections/fw25)
-  Updated: 2026-12-20T12:16:23Z
+  Updated: 2026-12-28T12:46:49Z
   Total Products: 29
 - [Exclude from ads](https://gaitline.se/collections/exclude-from-ads)
-  Updated: 2026-12-20T12:16:23Z
+  Updated: 2026-12-28T12:46:49Z
   Total Products: 125
 - [FW25 til ads](https://gaitline.se/collections/fw25-til-ads)
-  Updated: 2026-12-16T16:24:30Z
+  Updated: 2026-12-28T12:46:49Z
   Total Products: 12
 - [Gravel Lite](https://gaitline.se/collections/gravel-lite): Den perfekta sneakern för urban hiking.Staden. Naturen. Allt däremellan. Gravel Lite WP tar dig dit du ska, oavsett väder.Höstens nya version har fått ny vaddering, förbättrat hälgrepp och nya material på insidan. Mer komfort. Samma driv. Med patenterad Sensory Gaitline Technology™ balanseras foten och kroppen, även på hårda och plana underlag. Resultatet? Du går längre – utan att kroppen får betala priset.IGNITE-skum i mellansulan ger enastående dämpning och låg vikt. TPU-förstärkningar i häl och mellanfot håller dig stabil, steg efter steg, mil efter mil.Den grova yttersulan med halkskyddande mönster ger bra grepp, var du än rör dig.Lätta. Smidiga. Vattentäta. Redo för vad dagen än bjuder på.Skorna levereras med extra skosnören i en annan färg, så att du enkelt kan matcha dem med din outfit.Vi rekommenderar regelbunden impregnering för att behålla den vattenavvisande funktionen.
   Updated: 2026-12-16T16:24:30Z
@@ -3610,49 +3610,49 @@ Kundservice: customerservice@gaitline.com
   Updated: 2026-12-20T12:16:23Z
   Total Products: 3
 - [Black Week 2025](https://gaitline.se/collections/black-week-2025)
-  Updated: 2026-12-19T12:19:19Z
+  Updated: 2026-12-28T12:46:49Z
   Total Products: 46
 - [SS26](https://gaitline.se/collections/ss26)
-  Updated: 2026-12-16T16:24:30Z
+  Updated: 2026-12-26T23:00:16Z
   Total Products: 14
 - [Vinterskorkampanj](https://gaitline.se/collections/vinterskorkampanj)
-  Updated: 2026-12-20T12:16:23Z
+  Updated: 2026-12-27T12:22:20Z
   Total Products: 6
 - [Mid-Season  2026](https://gaitline.se/collections/mid-season--2026)
-  Updated: 2026-12-20T12:16:23Z
+  Updated: 2026-12-27T12:22:20Z
   Total Products: 9
 - [SS26](https://gaitline.se/collections/ss26-1)
-  Updated: 2026-12-16T16:24:30Z
+  Updated: 2026-12-26T23:00:16Z
   Total Products: 14
 - [Eclipse Elite](https://gaitline.se/collections/eclipse-elite): Byggd för dem som aldrig gör saker till hälften. Eclipse är vidareutvecklingen av vår bästsäljare Lunar Lite – samma läst, samma fördelar du litar på, men stramats åt i ett renare, mer sofistikerat uttryck. För utseendet spelar roll när du aldrig kopplar av. Designad för långa dagar på asfalt och betong, och klarar både korta och långa distanser med god ventilation för varma dagar. Med Sensory Gaitline Technology™ balanseras foten och kroppen på hårda och platta underlag. Förstärkningar i häl och mellanfot säkrar en stabil passform, medan materialvalet i sulan ger lång livslängd – byggd för att hålla jämna steg med ditt tempo. Där Lunar Lite är den trygga favoriten, är Eclipse ett statement. Ett naturligt val för jobbet, möten, resor och allt du ska hinna med däremellan – utan att kompromissa med vare sig funktion eller stil. Move smarter. Go further.
   Updated: 2026-12-16T16:24:30Z
   Total Products: 4
 - [Full Price Products by Sales & Discounts](https://gaitline.se/collections/full-price-products-by-sales-discounts)
-  Updated: 2026-12-20T12:16:23Z
-  Total Products: 164
+  Updated: 2026-12-28T12:46:49Z
+  Total Products: 152
 - [Vitt](https://gaitline.se/collections/vitt)
-  Updated: 2026-12-18T12:19:40Z
+  Updated: 2026-12-27T12:22:20Z
   Total Products: 9
 - [FW 26](https://gaitline.se/collections/fw-26)
-  Updated: 2026-12-16T16:24:30Z
+  Updated: 2026-12-28T12:46:49Z
   Total Products: 20
 - [Höstskor för vandring och stad](https://gaitline.se/collections/hostskor-for-vandring-och-stad): Hitta höstskor för vandring och stad. Vattentäta vandringsskor och lätta sneakers med patenterat Gaitline SGL Technology som håller hela dagen. Utvecklad i Oslo.
-  Updated: 2026-12-20T12:16:23Z
+  Updated: 2026-12-28T12:46:49Z
   Total Products: 75
 - [Vattentäta skor](https://gaitline.se/collections/vattentata-skor): Vattentäta skor från Gaitline med PFAS-fritt membran och patenterad SGL-sula. Unisex, stl. 36–47,5. Håll fötterna torra utan att tumma på stödet.
   Updated: 2026-12-20T12:16:23Z
   Total Products: 15
 - [Emils höstfavoriter](https://gaitline.se/collections/emils-hostfavoriter): Se de fyra skorna som Emil Gukild har på sig mellan träningspassen – från lätt stöd till vinterklara modeller med Arctic Grip. Hitta dina höstfavoriter.
-  Updated: 2026-12-16T16:24:30Z
+  Updated: 2026-12-28T12:46:49Z
   Total Products: 17
 - [Små storlekar](https://gaitline.se/collections/sma-storlekar): Gaitline-skor för vuxna i storlek 36, 36,5 och 37. Samma patenterade SGL-stöd och dämpning, bara i mindre storlekar. Alla modeller är unisex.
-  Updated: 2026-12-20T12:16:23Z
-  Total Products: 75
+  Updated: 2026-12-28T12:46:49Z
+  Total Products: 74
 - [Sinober](https://gaitline.se/collections/sinober): Sinober Lite är en varm vintersko i nubuck med Thinsulate-foder, arctic grip och patenterad SGL-teknologi. Gjord för kalla dagar på hårda underlag.
-  Updated: 2026-12-16T16:24:31Z
+  Updated: 2026-12-26T05:14:30Z
   Total Products: 4
 - [Black Week Rea](https://gaitline.se/collections/black-week-rea)
-  Updated: 2026-12-19T12:19:19Z
+  Updated: 2026-12-28T12:46:49Z
   Total Products: 41
 - [Helsorta Skor](https://gaitline.se/collections/helsorta-skor): Helsvarta skor är ett mångsidigt val för dig som vill ha ett rent och diskret uttryck, oavsett om du bär dem på jobbet, på promenaden eller till vardags. De passar lika bra till en mörk arbetsgarderob som till en avslappnad stil och är ett självklart val för dig som föredrar svart från sula till ovandel. Här hittar du helsvarta Gaitline-skor med vår SGL-teknik, för dig som vill kombinera ett tidlöst uttryck med komfort hela dagen.
   Updated: 2026-12-20T12:16:23Z
@@ -3661,7 +3661,7 @@ Kundservice: customerservice@gaitline.com
   Updated: 2026-12-16T16:24:31Z
   Total Products: 14
 - [Årets sista rea](https://gaitline.se/collections/arets-sista-rea): Mellandagarna är tiden för långa promenader, lugna dagar och presentkort som ska användas. Nu får du upp till 70 % på utvalda Gaitline-skor. Använd ditt presentkort, eller börja det nya året med något som din kropp kommer att uppskatta. Alla skor har den patenterade SGL-tekniken, som rätar upp hälen, stödjer fotvalvet och fördelar kroppsvikten genom framfoten. Steg för steg, hela året. Utbudet är begränsat, och populära storlekar tar snabbt slut. Alla skor är unisex.
-  Updated: 2026-12-18T12:19:40Z
+  Updated: 2026-12-28T12:46:49Z
   Total Products: 12
 
 ## Blogs
@@ -3784,9 +3784,9 @@ Kundservice: customerservice@gaitline.com
 ## Policies
 
 - [Shipping Policy](https://gaitline.se/policies/shipping-policy)
-  Updated: 2026-11-11T14:41:13Z
+  Updated: 2026-12-23T08:03:00Z
 - [Contact Information](https://gaitline.se/policies/contact-information)
-  Updated: 2026-11-11T14:41:22Z
+  Updated: 2026-12-23T08:03:00Z
 
 ## Optional
 
